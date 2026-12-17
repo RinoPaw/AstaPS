@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "WebLevelPlatformType.proto";
+import "WebLevelSearchFilterGroup.proto";
+import "WebLevelSearchSortType.proto";
+
+message WebLevelSearchReq {
+  string lang = 1;
+  string GFJELIIDJAA = 2;
+  string keyword = 3;
+  uint32 DAJPHEKJOHF = 4;
+  WebLevelPlatformType platform_type = 5;
+  WebLevelSearchSortType sort_type = 6;
+  repeated WebLevelSearchFilterGroup filter_group_list = 7;
+  repeated string CJHCGHPHCKC = 8;
+  repeated string EAPJFDNKIMH = 9;
+  string request_id = 10;
+  bytes JHCIDMDGNJM = 11;
+  uint64 _creator_uid = 12;
+  bool OGKMAPMLKPF = 13;
+  bool COOFHHEBEIF = 14;
+  bool NHGNIIENEMO = 15;
+  bool MKBGAOEAFKL = 16;
+  bool HDLLLIBOGCD = 17;
+}

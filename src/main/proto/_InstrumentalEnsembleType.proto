@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _InstrumentalEnsembleType {
+  _InstrumentalEnsembleType_INSTRUMENTAL_ENSEMBLE_LISTENER = 0;
+  _InstrumentalEnsembleType_INSTRUMENTAL_ENSEMBLE_PERFORMER = 1;
+}

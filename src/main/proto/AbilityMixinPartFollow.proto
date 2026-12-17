@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinPartFollow {
+  repeated uint32 PBJBNLENPHD = 10;
+}

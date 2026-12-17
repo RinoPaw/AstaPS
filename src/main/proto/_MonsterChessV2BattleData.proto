@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_MonsterChessV2BattleDataOuterClass";
+
+import "CCAJLBKFPPG.proto";
+import "_MonsterChessV2CardStarUpInfo.proto";
+import "_MonsterChessV2DrawCard.proto";
+import "_MonsterChessV2Phase.proto";
+
+message _MonsterChessV2BattleData {
+  repeated uint32 FMLAKDNBMOB = 1;
+  _MonsterChessV2CardStarUpInfo _leader_card_star_up_info = 2;
+  repeated _MonsterChessV2DrawCard _draw_card_list__f8 = 3;
+  uint32 _infinite_win_num = 4;
+  uint32 MKLJHJJICGL = 5;
+  repeated CCAJLBKFPPG KAOBCJNHINA = 6;
+  _MonsterChessV2Phase _stage_phase = 7;
+  bool _is_infinite = 8;
+  uint32 DEPNLBHPMHK = 9;
+  uint32 FFMKLBNHKFH = 10;
+  uint32 _cur_round_num = 11;
+  repeated _MonsterChessV2DrawCard _draw_card_list = 12;
+  repeated uint32 _win_round_list = 13;
+  repeated uint32 PPEOFFBIAAE = 14;
+  uint32 PEJHKFJEBEM = 15;
+  uint32 BJKNBBADHIG = 378;
+  uint32 PHAFLBMKMBE = 1743;
+}

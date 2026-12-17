@@ -1,13 +1,44 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
+
+import "AGGPLGEJKDD.proto";
 import "BeyondGachaTypeState.proto";
-import "_BeyondGachaInfo.proto";
-// Pinned 7.2 reference; unresolved field names retained.
+import "BeyondGachaWishInfo.proto";
+import "_BeyondGachaUpInfo.proto";
+
+// CmdId: 72
 message _GetBeyondGachaInfoRsp {
-  uint32 verify_code = 3;
-  bool is_under_minors_restrict = 6;
-  bool is_under_general_restrict = 11;
-  BeyondGachaTypeState gacha_type_state = 13;
-  int32 retcode = 14;
-  repeated _BeyondGachaInfo _beyond_gacha_info_list = 15;
+  message BeyondGachaInfoEntry {
+    uint32 IBBFIPONDLB = 1;
+    uint32 preview_id = 2;
+    uint32 daily_gacha_times = 3;
+    uint32 CAMKOBLMHNI = 4;
+    uint32 KPHBODGJFBH = 5;
+    uint32 cost_item_num = 6;
+    BeyondGachaWishInfo IGHBDNFEPHP = 7;
+    repeated AGGPLGEJKDD BJJCPMOMJKD = 8;
+    uint32 schedule_id = 9;
+    uint32 cost_item_id = 10;
+    repeated _BeyondGachaUpInfo LFABGJJKJLO = 11;
+    repeated _BeyondGachaUpInfo BFNODDNDGCH = 12;
+    uint32 _beyond_gacha_type = 13;
+    uint32 end_time = 14;
+    uint32 begin_time = 15;
+    string KKNOHJJDFJM = 234;
+    string LFCBAFGPIGP = 294;
+    string FMAPLLGNPEG = 526;
+    uint32 AGNHIPDHCFK = 621;
+    string EBIOLKDKFPA = 807;
+    uint32 BEAEFOOMDPP = 901;
+    string LACPEKGIBDE = 1105;
+    uint32 GCBMCALPKIM = 1728;
+    string MFDIIPCDOBI = 1842;
+  }
+  BeyondGachaTypeState gacha_type_state = 2;
+  repeated _GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;
+  int32 retcode = 9;
+  uint32 verify_code = 10;
+  bool EFKFJHLMKLG = 11;
+  bool CFBBFNGADFC = 14;
 }

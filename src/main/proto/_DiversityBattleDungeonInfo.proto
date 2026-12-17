@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _DiversityBattleDungeonInfo {
+  uint32 AHBBMKILLID = 2;
+  uint32 difficulty_id = 4;
+  repeated uint32 LMDBOFCNKEA = 5;
+  uint32 level_id = 10;
+}

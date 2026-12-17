@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalPointConfigData.proto";
+
+message BeyondLocalLevelDummyPointListData {
+  repeated BeyondLocalPointConfigData dummy_points = 1;
+}

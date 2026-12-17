@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondMonsterSkillEditCardDataConfig {
+  bool NDDLJJHJAON = 1;
+  bool face_target = 2;
+  bool PCHBMMFOBAA = 3;
+  bool LOJKLCJPNEK = 4;
+  bool DJFCBIAFCPP = 5;
+}

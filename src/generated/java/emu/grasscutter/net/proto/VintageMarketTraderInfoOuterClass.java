@@ -31,6 +31,12 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 trader_id = 1;</code>
+     * @return The traderId.
+     */
+    int getTraderId();
+
+    /**
      * <code>repeated .ItemParam available_item_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
@@ -53,12 +59,6 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getAvailableItemListOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 trader_id = 1;</code>
-     * @return The traderId.
-     */
-    int getTraderId();
   }
   /**
    * Protobuf type {@code VintageMarketTraderInfo}
@@ -103,6 +103,17 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.VintageMarketTraderInfoOuterClass.VintageMarketTraderInfo.class, emu.grasscutter.net.proto.VintageMarketTraderInfoOuterClass.VintageMarketTraderInfo.Builder.class);
     }
 
+    public static final int TRADER_ID_FIELD_NUMBER = 1;
+    private int traderId_ = 0;
+    /**
+     * <code>uint32 trader_id = 1;</code>
+     * @return The traderId.
+     */
+    @java.lang.Override
+    public int getTraderId() {
+      return traderId_;
+    }
+
     public static final int AVAILABLE_ITEM_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> availableItemList_;
@@ -142,17 +153,6 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getAvailableItemListOrBuilder(
         int index) {
       return availableItemList_.get(index);
-    }
-
-    public static final int TRADER_ID_FIELD_NUMBER = 1;
-    private int traderId_ = 0;
-    /**
-     * <code>uint32 trader_id = 1;</code>
-     * @return The traderId.
-     */
-    @java.lang.Override
-    public int getTraderId() {
-      return traderId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -216,10 +216,10 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.VintageMarketTraderInfoOuterClass.VintageMarketTraderInfo other = (emu.grasscutter.net.proto.VintageMarketTraderInfoOuterClass.VintageMarketTraderInfo) obj;
 
-      if (!getAvailableItemListList()
-          .equals(other.getAvailableItemListList())) return false;
       if (getTraderId()
           != other.getTraderId()) return false;
+      if (!getAvailableItemListList()
+          .equals(other.getAvailableItemListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +231,12 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TRADER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTraderId();
       if (getAvailableItemListCount() > 0) {
         hash = (37 * hash) + AVAILABLE_ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAvailableItemListList().hashCode();
       }
-      hash = (37 * hash) + TRADER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTraderId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,14 +368,14 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        traderId_ = 0;
         if (availableItemListBuilder_ == null) {
           availableItemList_ = java.util.Collections.emptyList();
         } else {
           availableItemList_ = null;
           availableItemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        traderId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -410,9 +410,9 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.VintageMarketTraderInfoOuterClass.VintageMarketTraderInfo result) {
         if (availableItemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             availableItemList_ = java.util.Collections.unmodifiableList(availableItemList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.availableItemList_ = availableItemList_;
         } else {
@@ -422,7 +422,7 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
 
       private void buildPartial0(emu.grasscutter.net.proto.VintageMarketTraderInfoOuterClass.VintageMarketTraderInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.traderId_ = traderId_;
         }
       }
@@ -439,11 +439,14 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VintageMarketTraderInfoOuterClass.VintageMarketTraderInfo other) {
         if (other == emu.grasscutter.net.proto.VintageMarketTraderInfoOuterClass.VintageMarketTraderInfo.getDefaultInstance()) return this;
+        if (other.getTraderId() != 0) {
+          setTraderId(other.getTraderId());
+        }
         if (availableItemListBuilder_ == null) {
           if (!other.availableItemList_.isEmpty()) {
             if (availableItemList_.isEmpty()) {
               availableItemList_ = other.availableItemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureAvailableItemListIsMutable();
               availableItemList_.addAll(other.availableItemList_);
@@ -456,7 +459,7 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
               availableItemListBuilder_.dispose();
               availableItemListBuilder_ = null;
               availableItemList_ = other.availableItemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               availableItemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetAvailableItemListFieldBuilder() : null;
@@ -464,9 +467,6 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
               availableItemListBuilder_.addAllMessages(other.availableItemList_);
             }
           }
-        }
-        if (other.getTraderId() != 0) {
-          setTraderId(other.getTraderId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -494,7 +494,7 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 traderId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -527,12 +527,44 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
+      private int traderId_ ;
+      /**
+       * <code>uint32 trader_id = 1;</code>
+       * @return The traderId.
+       */
+      @java.lang.Override
+      public int getTraderId() {
+        return traderId_;
+      }
+      /**
+       * <code>uint32 trader_id = 1;</code>
+       * @param value The traderId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTraderId(int value) {
+
+        traderId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 trader_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTraderId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        traderId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> availableItemList_ =
         java.util.Collections.emptyList();
       private void ensureAvailableItemListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           availableItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(availableItemList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -676,7 +708,7 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
       public Builder clearAvailableItemList() {
         if (availableItemListBuilder_ == null) {
           availableItemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           availableItemListBuilder_.clear();
@@ -753,44 +785,12 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
           availableItemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   availableItemList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           availableItemList_ = null;
         }
         return availableItemListBuilder_;
-      }
-
-      private int traderId_ ;
-      /**
-       * <code>uint32 trader_id = 1;</code>
-       * @return The traderId.
-       */
-      @java.lang.Override
-      public int getTraderId() {
-        return traderId_;
-      }
-      /**
-       * <code>uint32 trader_id = 1;</code>
-       * @param value The traderId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTraderId(int value) {
-
-        traderId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 trader_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTraderId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        traderId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:VintageMarketTraderInfo)
@@ -859,9 +859,9 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035VintageMarketTraderInfo.proto\032\017ItemPar" +
-      "am.proto\"U\n\027VintageMarketTraderInfo\022\'\n\023a" +
-      "vailable_item_list\030\002 \003(\0132\n.ItemParam\022\021\n\t" +
-      "trader_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "am.proto\"U\n\027VintageMarketTraderInfo\022\021\n\tt" +
+      "rader_id\030\001 \001(\r\022\'\n\023available_item_list\030\002 " +
+      "\003(\0132\n.ItemParamB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -874,7 +874,7 @@ public final class VintageMarketTraderInfoOuterClass extends com.google.protobuf
     internal_static_VintageMarketTraderInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VintageMarketTraderInfo_descriptor,
-        new java.lang.String[] { "AvailableItemList", "TraderId", });
+        new java.lang.String[] { "TraderId", "AvailableItemList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

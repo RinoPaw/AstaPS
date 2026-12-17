@@ -31,10 +31,10 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_finish = 3;</code>
-     * @return The isFinish.
+     * <code>uint32 id = 1;</code>
+     * @return The id.
      */
-    boolean getIsFinish();
+    int getId();
 
     /**
      * <code>uint32 max_score = 2;</code>
@@ -43,10 +43,10 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
     int getMaxScore();
 
     /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
+     * <code>bool is_finish = 3;</code>
+     * @return The isFinish.
      */
-    int getId();
+    boolean getIsFinish();
   }
   /**
    * Protobuf type {@code BartenderLevelInfo}
@@ -90,15 +90,15 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.class, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder.class);
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 3;
-    private boolean isFinish_ = false;
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
     /**
-     * <code>bool is_finish = 3;</code>
-     * @return The isFinish.
+     * <code>uint32 id = 1;</code>
+     * @return The id.
      */
     @java.lang.Override
-    public boolean getIsFinish() {
-      return isFinish_;
+    public int getId() {
+      return id_;
     }
 
     public static final int MAX_SCORE_FIELD_NUMBER = 2;
@@ -112,15 +112,15 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
       return maxScore_;
     }
 
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
+    public static final int IS_FINISH_FIELD_NUMBER = 3;
+    private boolean isFinish_ = false;
     /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
+     * <code>bool is_finish = 3;</code>
+     * @return The isFinish.
      */
     @java.lang.Override
-    public int getId() {
-      return id_;
+    public boolean getIsFinish() {
+      return isFinish_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo other = (emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo) obj;
 
-      if (getIsFinish()
-          != other.getIsFinish()) return false;
-      if (getMaxScore()
-          != other.getMaxScore()) return false;
       if (getId()
           != other.getId()) return false;
+      if (getMaxScore()
+          != other.getMaxScore()) return false;
+      if (getIsFinish()
+          != other.getIsFinish()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxScore();
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinish());
-      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxScore();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isFinish_ = false;
-        maxScore_ = 0;
         id_ = 0;
+        maxScore_ = 0;
+        isFinish_ = false;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isFinish_ = isFinish_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.maxScore_ = maxScore_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.id_ = id_;
+          result.isFinish_ = isFinish_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo other) {
         if (other == emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.getDefaultInstance()) return this;
-        if (other.getIsFinish() != false) {
-          setIsFinish(other.getIsFinish());
+        if (other.getId() != 0) {
+          setId(other.getId());
         }
         if (other.getMaxScore() != 0) {
           setMaxScore(other.getMaxScore());
         }
-        if (other.getId() != 0) {
-          setId(other.getId());
+        if (other.getIsFinish() != false) {
+          setIsFinish(other.getIsFinish());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,7 +435,7 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -445,7 +445,7 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
               } // case 16
               case 24: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,34 +465,34 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private boolean isFinish_ ;
+      private int id_ ;
       /**
-       * <code>bool is_finish = 3;</code>
-       * @return The isFinish.
+       * <code>uint32 id = 1;</code>
+       * @return The id.
        */
       @java.lang.Override
-      public boolean getIsFinish() {
-        return isFinish_;
+      public int getId() {
+        return id_;
       }
       /**
-       * <code>bool is_finish = 3;</code>
-       * @param value The isFinish to set.
+       * <code>uint32 id = 1;</code>
+       * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setIsFinish(boolean value) {
+      public Builder setId(int value) {
 
-        isFinish_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_finish = 3;</code>
+       * <code>uint32 id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsFinish() {
+      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        isFinish_ = false;
+        id_ = 0;
         onChanged();
         return this;
       }
@@ -529,34 +529,34 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private int id_ ;
+      private boolean isFinish_ ;
       /**
-       * <code>uint32 id = 1;</code>
-       * @return The id.
+       * <code>bool is_finish = 3;</code>
+       * @return The isFinish.
        */
       @java.lang.Override
-      public int getId() {
-        return id_;
+      public boolean getIsFinish() {
+        return isFinish_;
       }
       /**
-       * <code>uint32 id = 1;</code>
-       * @param value The id to set.
+       * <code>bool is_finish = 3;</code>
+       * @param value The isFinish to set.
        * @return This builder for chaining.
        */
-      public Builder setId(int value) {
+      public Builder setIsFinish(boolean value) {
 
-        id_ = value;
+        isFinish_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 id = 1;</code>
+       * <code>bool is_finish = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder clearIsFinish() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        id_ = 0;
+        isFinish_ = false;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030BartenderLevelInfo.proto\"F\n\022BartenderL" +
-      "evelInfo\022\021\n\tis_finish\030\003 \001(\010\022\021\n\tmax_score" +
-      "\030\002 \001(\r\022\n\n\002id\030\001 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "evelInfo\022\n\n\002id\030\001 \001(\r\022\021\n\tmax_score\030\002 \001(\r\022" +
+      "\021\n\tis_finish\030\003 \001(\010B\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class BartenderLevelInfoOuterClass extends com.google.protobuf.Gene
     internal_static_BartenderLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BartenderLevelInfo_descriptor,
-        new java.lang.String[] { "IsFinish", "MaxScore", "Id", });
+        new java.lang.String[] { "Id", "MaxScore", "IsFinish", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

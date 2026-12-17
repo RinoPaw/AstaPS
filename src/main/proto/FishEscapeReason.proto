@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum FishEscapeReason {
+  FishEscapeReason_FISN_ESCAPE_NONE = 0;
+  FishEscapeReason_FISH_ESCAPE_SHOCKED = 1;
+  FishEscapeReason_FISH_ESCAPE_UNHOOK = 2;
+}

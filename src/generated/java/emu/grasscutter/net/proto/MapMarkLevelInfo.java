@@ -31,27 +31,27 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord> 
-        getLevelRecordListList();
+    java.util.List<emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry> 
+        getRecordListList();
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
-    emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord getLevelRecordList(int index);
+    emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry getRecordList(int index);
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
-    int getLevelRecordListCount();
+    int getRecordListCount();
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecordOrBuilder> 
-        getLevelRecordListOrBuilderList();
+    java.util.List<? extends emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder> 
+        getRecordListOrBuilderList();
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
-    emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecordOrBuilder getLevelRecordListOrBuilder(
+    emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder getRecordListOrBuilder(
         int index);
   }
   /**
@@ -76,7 +76,7 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _MapMarkLevelInfo() {
-      LevelRecordList_ = java.util.Collections.emptyList();
+      recordList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -97,45 +97,632 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.class, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.Builder.class);
     }
 
-    public static final int _LEVEL_RECORD_LIST_FIELD_NUMBER = 10;
+    public interface RecordEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_MapMarkLevelInfo.RecordEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>float LNHLAPGIEAM = 8;</code>
+       * @return The lNHLAPGIEAM.
+       */
+      float getLNHLAPGIEAM();
+
+      /**
+       * <code>uint32 score = 11;</code>
+       * @return The score.
+       */
+      int getScore();
+
+      /**
+       * <code>uint32 BGEDGBFGDPP = 15;</code>
+       * @return The bGEDGBFGDPP.
+       */
+      int getBGEDGBFGDPP();
+    }
+    /**
+     * Protobuf type {@code _MapMarkLevelInfo.RecordEntry}
+     */
+    public static final class RecordEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_MapMarkLevelInfo.RecordEntry)
+        RecordEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "RecordEntry");
+      }
+      // Use RecordEntry.newBuilder() to construct.
+      private RecordEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private RecordEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.MapMarkLevelInfo.internal_static__MapMarkLevelInfo_RecordEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.MapMarkLevelInfo.internal_static__MapMarkLevelInfo_RecordEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.MapMarkLevelInfo.internal_static__MapMarkLevelInfo_RecordEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.class, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder.class);
+      }
+
+      public static final int LNHLAPGIEAM_FIELD_NUMBER = 8;
+      private float lNHLAPGIEAM_ = 0F;
+      /**
+       * <code>float LNHLAPGIEAM = 8;</code>
+       * @return The lNHLAPGIEAM.
+       */
+      @java.lang.Override
+      public float getLNHLAPGIEAM() {
+        return lNHLAPGIEAM_;
+      }
+
+      public static final int SCORE_FIELD_NUMBER = 11;
+      private int score_ = 0;
+      /**
+       * <code>uint32 score = 11;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+
+      public static final int BGEDGBFGDPP_FIELD_NUMBER = 15;
+      private int bGEDGBFGDPP_ = 0;
+      /**
+       * <code>uint32 BGEDGBFGDPP = 15;</code>
+       * @return The bGEDGBFGDPP.
+       */
+      @java.lang.Override
+      public int getBGEDGBFGDPP() {
+        return bGEDGBFGDPP_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (java.lang.Float.floatToRawIntBits(lNHLAPGIEAM_) != 0) {
+          output.writeFloat(8, lNHLAPGIEAM_);
+        }
+        if (score_ != 0) {
+          output.writeUInt32(11, score_);
+        }
+        if (bGEDGBFGDPP_ != 0) {
+          output.writeUInt32(15, bGEDGBFGDPP_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (java.lang.Float.floatToRawIntBits(lNHLAPGIEAM_) != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeFloatSize(8, lNHLAPGIEAM_);
+        }
+        if (score_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(11, score_);
+        }
+        if (bGEDGBFGDPP_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(15, bGEDGBFGDPP_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry other = (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry) obj;
+
+        if (java.lang.Float.floatToIntBits(getLNHLAPGIEAM())
+            != java.lang.Float.floatToIntBits(
+                other.getLNHLAPGIEAM())) return false;
+        if (getScore()
+            != other.getScore()) return false;
+        if (getBGEDGBFGDPP()
+            != other.getBGEDGBFGDPP()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + LNHLAPGIEAM_FIELD_NUMBER;
+        hash = (53 * hash) + java.lang.Float.floatToIntBits(
+            getLNHLAPGIEAM());
+        hash = (37 * hash) + SCORE_FIELD_NUMBER;
+        hash = (53 * hash) + getScore();
+        hash = (37 * hash) + BGEDGBFGDPP_FIELD_NUMBER;
+        hash = (53 * hash) + getBGEDGBFGDPP();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _MapMarkLevelInfo.RecordEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_MapMarkLevelInfo.RecordEntry)
+          emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.MapMarkLevelInfo.internal_static__MapMarkLevelInfo_RecordEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.MapMarkLevelInfo.internal_static__MapMarkLevelInfo_RecordEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.class, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          lNHLAPGIEAM_ = 0F;
+          score_ = 0;
+          bGEDGBFGDPP_ = 0;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.MapMarkLevelInfo.internal_static__MapMarkLevelInfo_RecordEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry build() {
+          emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry buildPartial() {
+          emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry result = new emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.lNHLAPGIEAM_ = lNHLAPGIEAM_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.score_ = score_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.bGEDGBFGDPP_ = bGEDGBFGDPP_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry other) {
+          if (other == emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.getDefaultInstance()) return this;
+          if (java.lang.Float.floatToRawIntBits(other.getLNHLAPGIEAM()) != 0) {
+            setLNHLAPGIEAM(other.getLNHLAPGIEAM());
+          }
+          if (other.getScore() != 0) {
+            setScore(other.getScore());
+          }
+          if (other.getBGEDGBFGDPP() != 0) {
+            setBGEDGBFGDPP(other.getBGEDGBFGDPP());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 69: {
+                  lNHLAPGIEAM_ = input.readFloat();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 69
+                case 88: {
+                  score_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 88
+                case 120: {
+                  bGEDGBFGDPP_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 120
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private float lNHLAPGIEAM_ ;
+        /**
+         * <code>float LNHLAPGIEAM = 8;</code>
+         * @return The lNHLAPGIEAM.
+         */
+        @java.lang.Override
+        public float getLNHLAPGIEAM() {
+          return lNHLAPGIEAM_;
+        }
+        /**
+         * <code>float LNHLAPGIEAM = 8;</code>
+         * @param value The lNHLAPGIEAM to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLNHLAPGIEAM(float value) {
+
+          lNHLAPGIEAM_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>float LNHLAPGIEAM = 8;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLNHLAPGIEAM() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          lNHLAPGIEAM_ = 0F;
+          onChanged();
+          return this;
+        }
+
+        private int score_ ;
+        /**
+         * <code>uint32 score = 11;</code>
+         * @return The score.
+         */
+        @java.lang.Override
+        public int getScore() {
+          return score_;
+        }
+        /**
+         * <code>uint32 score = 11;</code>
+         * @param value The score to set.
+         * @return This builder for chaining.
+         */
+        public Builder setScore(int value) {
+
+          score_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 score = 11;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearScore() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          score_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int bGEDGBFGDPP_ ;
+        /**
+         * <code>uint32 BGEDGBFGDPP = 15;</code>
+         * @return The bGEDGBFGDPP.
+         */
+        @java.lang.Override
+        public int getBGEDGBFGDPP() {
+          return bGEDGBFGDPP_;
+        }
+        /**
+         * <code>uint32 BGEDGBFGDPP = 15;</code>
+         * @param value The bGEDGBFGDPP to set.
+         * @return This builder for chaining.
+         */
+        public Builder setBGEDGBFGDPP(int value) {
+
+          bGEDGBFGDPP_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 BGEDGBFGDPP = 15;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearBGEDGBFGDPP() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          bGEDGBFGDPP_ = 0;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_MapMarkLevelInfo.RecordEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_MapMarkLevelInfo.RecordEntry)
+      private static final emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry();
+      }
+
+      public static emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<RecordEntry>
+          PARSER = new com.google.protobuf.AbstractParser<RecordEntry>() {
+        @java.lang.Override
+        public RecordEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<RecordEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<RecordEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int RECORD_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord> LevelRecordList_;
+    private java.util.List<emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry> recordList_;
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord> getLevelRecordListList() {
-      return LevelRecordList_;
+    public java.util.List<emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry> getRecordListList() {
+      return recordList_;
     }
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecordOrBuilder> 
-        getLevelRecordListOrBuilderList() {
-      return LevelRecordList_;
+    public java.util.List<? extends emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder> 
+        getRecordListOrBuilderList() {
+      return recordList_;
     }
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
     @java.lang.Override
-    public int getLevelRecordListCount() {
-      return LevelRecordList_.size();
+    public int getRecordListCount() {
+      return recordList_.size();
     }
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord getLevelRecordList(int index) {
-      return LevelRecordList_.get(index);
+    public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry getRecordList(int index) {
+      return recordList_.get(index);
     }
     /**
-     * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+     * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecordOrBuilder getLevelRecordListOrBuilder(
+    public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder getRecordListOrBuilder(
         int index) {
-      return LevelRecordList_.get(index);
+      return recordList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -152,8 +739,8 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < LevelRecordList_.size(); i++) {
-        output.writeMessage(10, LevelRecordList_.get(i));
+      for (int i = 0; i < recordList_.size(); i++) {
+        output.writeMessage(11, recordList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -161,10 +748,10 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
 
           {
-            final int count = LevelRecordList_.size();
+            final int count = recordList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(LevelRecordList_.get(i));
+                .computeMessageSizeNoTag(recordList_.get(i));
             }
             size += 1 * count;
           }
@@ -192,8 +779,8 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo other = (emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo) obj;
 
-      if (!getLevelRecordListList()
-          .equals(other.getLevelRecordListList())) return false;
+      if (!getRecordListList()
+          .equals(other.getRecordListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,9 +792,9 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getLevelRecordListCount() > 0) {
-        hash = (37 * hash) + _LEVEL_RECORD_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getLevelRecordListList().hashCode();
+      if (getRecordListCount() > 0) {
+        hash = (37 * hash) + RECORD_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRecordListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -340,11 +927,11 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (LevelRecordListBuilder_ == null) {
-          LevelRecordList_ = java.util.Collections.emptyList();
+        if (recordListBuilder_ == null) {
+          recordList_ = java.util.Collections.emptyList();
         } else {
-          LevelRecordList_ = null;
-          LevelRecordListBuilder_.clear();
+          recordList_ = null;
+          recordListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         return this;
@@ -380,14 +967,14 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo result) {
-        if (LevelRecordListBuilder_ == null) {
+        if (recordListBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            LevelRecordList_ = java.util.Collections.unmodifiableList(LevelRecordList_);
+            recordList_ = java.util.Collections.unmodifiableList(recordList_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.LevelRecordList_ = LevelRecordList_;
+          result.recordList_ = recordList_;
         } else {
-          result.LevelRecordList_ = LevelRecordListBuilder_.build();
+          result.recordList_ = recordListBuilder_.build();
         }
       }
 
@@ -407,29 +994,29 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo other) {
         if (other == emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.getDefaultInstance()) return this;
-        if (LevelRecordListBuilder_ == null) {
-          if (!other.LevelRecordList_.isEmpty()) {
-            if (LevelRecordList_.isEmpty()) {
-              LevelRecordList_ = other.LevelRecordList_;
+        if (recordListBuilder_ == null) {
+          if (!other.recordList_.isEmpty()) {
+            if (recordList_.isEmpty()) {
+              recordList_ = other.recordList_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureLevelRecordListIsMutable();
-              LevelRecordList_.addAll(other.LevelRecordList_);
+              ensureRecordListIsMutable();
+              recordList_.addAll(other.recordList_);
             }
             onChanged();
           }
         } else {
-          if (!other.LevelRecordList_.isEmpty()) {
-            if (LevelRecordListBuilder_.isEmpty()) {
-              LevelRecordListBuilder_.dispose();
-              LevelRecordListBuilder_ = null;
-              LevelRecordList_ = other.LevelRecordList_;
+          if (!other.recordList_.isEmpty()) {
+            if (recordListBuilder_.isEmpty()) {
+              recordListBuilder_.dispose();
+              recordListBuilder_ = null;
+              recordList_ = other.recordList_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              LevelRecordListBuilder_ = 
+              recordListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetLevelRecordListFieldBuilder() : null;
+                   internalGetRecordListFieldBuilder() : null;
             } else {
-              LevelRecordListBuilder_.addAllMessages(other.LevelRecordList_);
+              recordListBuilder_.addAllMessages(other.recordList_);
             }
           }
         }
@@ -457,19 +1044,19 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 82: {
-                emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord m =
+              case 90: {
+                emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.parser(),
+                        emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.parser(),
                         extensionRegistry);
-                if (LevelRecordListBuilder_ == null) {
-                  ensureLevelRecordListIsMutable();
-                  LevelRecordList_.add(m);
+                if (recordListBuilder_ == null) {
+                  ensureRecordListIsMutable();
+                  recordList_.add(m);
                 } else {
-                  LevelRecordListBuilder_.addMessage(m);
+                  recordListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,238 +1074,238 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord> LevelRecordList_ =
+      private java.util.List<emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry> recordList_ =
         java.util.Collections.emptyList();
-      private void ensureLevelRecordListIsMutable() {
+      private void ensureRecordListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          LevelRecordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord>(LevelRecordList_);
+          recordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry>(recordList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecordOrBuilder> LevelRecordListBuilder_;
+          emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder> recordListBuilder_;
 
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord> getLevelRecordListList() {
-        if (LevelRecordListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(LevelRecordList_);
+      public java.util.List<emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry> getRecordListList() {
+        if (recordListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(recordList_);
         } else {
-          return LevelRecordListBuilder_.getMessageList();
+          return recordListBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public int getLevelRecordListCount() {
-        if (LevelRecordListBuilder_ == null) {
-          return LevelRecordList_.size();
+      public int getRecordListCount() {
+        if (recordListBuilder_ == null) {
+          return recordList_.size();
         } else {
-          return LevelRecordListBuilder_.getCount();
+          return recordListBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord getLevelRecordList(int index) {
-        if (LevelRecordListBuilder_ == null) {
-          return LevelRecordList_.get(index);
+      public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry getRecordList(int index) {
+        if (recordListBuilder_ == null) {
+          return recordList_.get(index);
         } else {
-          return LevelRecordListBuilder_.getMessage(index);
+          return recordListBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public Builder setLevelRecordList(
-          int index, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord value) {
-        if (LevelRecordListBuilder_ == null) {
+      public Builder setRecordList(
+          int index, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry value) {
+        if (recordListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureLevelRecordListIsMutable();
-          LevelRecordList_.set(index, value);
+          ensureRecordListIsMutable();
+          recordList_.set(index, value);
           onChanged();
         } else {
-          LevelRecordListBuilder_.setMessage(index, value);
+          recordListBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public Builder setLevelRecordList(
-          int index, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder builderForValue) {
-        if (LevelRecordListBuilder_ == null) {
-          ensureLevelRecordListIsMutable();
-          LevelRecordList_.set(index, builderForValue.build());
+      public Builder setRecordList(
+          int index, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder builderForValue) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
+          recordList_.set(index, builderForValue.build());
           onChanged();
         } else {
-          LevelRecordListBuilder_.setMessage(index, builderForValue.build());
+          recordListBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public Builder addLevelRecordList(emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord value) {
-        if (LevelRecordListBuilder_ == null) {
+      public Builder addRecordList(emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry value) {
+        if (recordListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureLevelRecordListIsMutable();
-          LevelRecordList_.add(value);
+          ensureRecordListIsMutable();
+          recordList_.add(value);
           onChanged();
         } else {
-          LevelRecordListBuilder_.addMessage(value);
+          recordListBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public Builder addLevelRecordList(
-          int index, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord value) {
-        if (LevelRecordListBuilder_ == null) {
+      public Builder addRecordList(
+          int index, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry value) {
+        if (recordListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureLevelRecordListIsMutable();
-          LevelRecordList_.add(index, value);
+          ensureRecordListIsMutable();
+          recordList_.add(index, value);
           onChanged();
         } else {
-          LevelRecordListBuilder_.addMessage(index, value);
+          recordListBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public Builder addLevelRecordList(
-          emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder builderForValue) {
-        if (LevelRecordListBuilder_ == null) {
-          ensureLevelRecordListIsMutable();
-          LevelRecordList_.add(builderForValue.build());
+      public Builder addRecordList(
+          emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder builderForValue) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
+          recordList_.add(builderForValue.build());
           onChanged();
         } else {
-          LevelRecordListBuilder_.addMessage(builderForValue.build());
+          recordListBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public Builder addLevelRecordList(
-          int index, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder builderForValue) {
-        if (LevelRecordListBuilder_ == null) {
-          ensureLevelRecordListIsMutable();
-          LevelRecordList_.add(index, builderForValue.build());
+      public Builder addRecordList(
+          int index, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder builderForValue) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
+          recordList_.add(index, builderForValue.build());
           onChanged();
         } else {
-          LevelRecordListBuilder_.addMessage(index, builderForValue.build());
+          recordListBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public Builder addAllLevelRecordList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord> values) {
-        if (LevelRecordListBuilder_ == null) {
-          ensureLevelRecordListIsMutable();
+      public Builder addAllRecordList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry> values) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, LevelRecordList_);
+              values, recordList_);
           onChanged();
         } else {
-          LevelRecordListBuilder_.addAllMessages(values);
+          recordListBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public Builder clearLevelRecordList() {
-        if (LevelRecordListBuilder_ == null) {
-          LevelRecordList_ = java.util.Collections.emptyList();
+      public Builder clearRecordList() {
+        if (recordListBuilder_ == null) {
+          recordList_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          LevelRecordListBuilder_.clear();
+          recordListBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public Builder removeLevelRecordList(int index) {
-        if (LevelRecordListBuilder_ == null) {
-          ensureLevelRecordListIsMutable();
-          LevelRecordList_.remove(index);
+      public Builder removeRecordList(int index) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
+          recordList_.remove(index);
           onChanged();
         } else {
-          LevelRecordListBuilder_.remove(index);
+          recordListBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder getLevelRecordListBuilder(
+      public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder getRecordListBuilder(
           int index) {
-        return internalGetLevelRecordListFieldBuilder().getBuilder(index);
+        return internalGetRecordListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecordOrBuilder getLevelRecordListOrBuilder(
+      public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder getRecordListOrBuilder(
           int index) {
-        if (LevelRecordListBuilder_ == null) {
-          return LevelRecordList_.get(index);  } else {
-          return LevelRecordListBuilder_.getMessageOrBuilder(index);
+        if (recordListBuilder_ == null) {
+          return recordList_.get(index);  } else {
+          return recordListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecordOrBuilder> 
-           getLevelRecordListOrBuilderList() {
-        if (LevelRecordListBuilder_ != null) {
-          return LevelRecordListBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder> 
+           getRecordListOrBuilderList() {
+        if (recordListBuilder_ != null) {
+          return recordListBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(LevelRecordList_);
+          return java.util.Collections.unmodifiableList(recordList_);
         }
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder addLevelRecordListBuilder() {
-        return internalGetLevelRecordListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.getDefaultInstance());
+      public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder addRecordListBuilder() {
+        return internalGetRecordListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder addLevelRecordListBuilder(
+      public emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder addRecordListBuilder(
           int index) {
-        return internalGetLevelRecordListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.getDefaultInstance());
+        return internalGetRecordListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated ._MapMarkRecord _level_record_list = 10;</code>
+       * <code>repeated ._MapMarkLevelInfo.RecordEntry record_list = 11;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder> 
-           getLevelRecordListBuilderList() {
-        return internalGetLevelRecordListFieldBuilder().getBuilderList();
+      public java.util.List<emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder> 
+           getRecordListBuilderList() {
+        return internalGetRecordListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecordOrBuilder> 
-          internalGetLevelRecordListFieldBuilder() {
-        if (LevelRecordListBuilder_ == null) {
-          LevelRecordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecord.Builder, emu.grasscutter.net.proto.MapMarkRecord._MapMarkRecordOrBuilder>(
-                  LevelRecordList_,
+          emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder> 
+          internalGetRecordListFieldBuilder() {
+        if (recordListBuilder_ == null) {
+          recordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntry.Builder, emu.grasscutter.net.proto.MapMarkLevelInfo._MapMarkLevelInfo.RecordEntryOrBuilder>(
+                  recordList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          LevelRecordList_ = null;
+          recordList_ = null;
         }
-        return LevelRecordListBuilder_;
+        return recordListBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_MapMarkLevelInfo)
@@ -777,6 +1364,11 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__MapMarkLevelInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__MapMarkLevelInfo_RecordEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__MapMarkLevelInfo_RecordEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,24 +1378,30 @@ public final class MapMarkLevelInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027_MapMarkLevelInfo.proto\032\024_MapMarkRecor" +
-      "d.proto\"@\n\021_MapMarkLevelInfo\022+\n\022_level_r" +
-      "ecord_list\030\n \003(\0132\017._MapMarkRecordB\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "\n\027_MapMarkLevelInfo.proto\"\220\001\n\021_MapMarkLe" +
+      "velInfo\0223\n\013record_list\030\013 \003(\0132\036._MapMarkL" +
+      "evelInfo.RecordEntry\032F\n\013RecordEntry\022\023\n\013L" +
+      "NHLAPGIEAM\030\010 \001(\002\022\r\n\005score\030\013 \001(\r\022\023\n\013BGEDG" +
+      "BFGDPP\030\017 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.MapMarkRecord.getDescriptor(),
         });
     internal_static__MapMarkLevelInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__MapMarkLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__MapMarkLevelInfo_descriptor,
-        new java.lang.String[] { "LevelRecordList", });
+        new java.lang.String[] { "RecordList", });
+    internal_static__MapMarkLevelInfo_RecordEntry_descriptor =
+      internal_static__MapMarkLevelInfo_descriptor.getNestedType(0);
+    internal_static__MapMarkLevelInfo_RecordEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__MapMarkLevelInfo_RecordEntry_descriptor,
+        new java.lang.String[] { "LNHLAPGIEAM", "Score", "BGEDGBFGDPP", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.MapMarkRecord.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

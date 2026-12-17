@@ -5,11 +5,12 @@ option java_package = "emu.grasscutter.net.proto";
 import "BattlePassMission.proto";
 import "BattlePassSchedule.proto";
 
+// CmdId: 4438
 message BattlePassAllDataNotify {
-  repeated BattlePassMission mission_list = 4;
-  BattlePassSchedule cur_schedule = 9;
-  uint32 _battle_pass_plan = 12;
-  bool HBHFBAGFADF = 10;
-  bool is_viewed = 13;
+  bool ABLMPALDOFI = 1;
+  repeated BattlePassMission mission_list = 3;
+  bool is_viewed = 4;
   bool have_cur_schedule = 5;
+  BattlePassSchedule cur_schedule = 7;
+  uint32 _battle_pass_plan = 14;
 }

@@ -1,0 +1,39 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CNDBHNCAMAI.proto";
+import "_BeyondClientCombatInfoFilterConfigTemplate.proto";
+import "_BeyondClientCustomSkillConfigTemplate.proto";
+import "_BeyondClientEffectTimelineConfigTemplate.proto";
+import "_BeyondClientEntityAiConfigTemplate.proto";
+import "_BeyondClientEntityGlobalValueConfigTemplate.proto";
+import "_BeyondClientEnvironmentConfigTemplate.proto";
+import "_BeyondClientFrogprintConfigTemplate.proto";
+import "_BeyondClientLightConfigTemplate.proto";
+import "_BeyondClientMinimapMarkConfigTemplate.proto";
+import "_BeyondClientMonsterCustomSkillConfigTemplate.proto";
+import "_BeyondClientNameplateConfigTemplate.proto";
+import "_BeyondClientRichtextConfigTemplate.proto";
+import "_BeyondClientTalkConfigTemplate.proto";
+import "_BeyondClientVehicleBasicParamConfigTemplate.proto";
+
+message BeyondClientConfigTemplatePayload {
+  CNDBHNCAMAI CCBKJGIOGKC = 1;
+  oneof detail {
+    _BeyondClientFrogprintConfigTemplate beyond_client_frogprint_config_template = 12;
+    _BeyondClientNameplateConfigTemplate beyond_client_nameplate_config_template = 13;
+    _BeyondClientTalkConfigTemplate beyond_client_talk_config_template = 14;
+    _BeyondClientRichtextConfigTemplate beyond_client_richtext_config_template = 15;
+    _BeyondClientMinimapMarkConfigTemplate beyond_client_minimap_mark_config_template = 16;
+    _BeyondClientEnvironmentConfigTemplate beyond_client_environment_config_template = 17;
+    _BeyondClientLightConfigTemplate beyond_client_light_config_template = 18;
+    _BeyondClientMonsterCustomSkillConfigTemplate beyond_client_monster_custom_skill_config_template = 19;
+    _BeyondClientEntityAiConfigTemplate beyond_client_entity_ai_config_template = 20;
+    _BeyondClientEntityGlobalValueConfigTemplate beyond_client_entity_global_value_config_template = 21;
+    _BeyondClientEffectTimelineConfigTemplate beyond_client_effect_timeline_config_template = 32;
+    _BeyondClientCustomSkillConfigTemplate beyond_client_custom_skill_config_template = 33;
+    _BeyondClientVehicleBasicParamConfigTemplate beyond_client_vehicle_basic_param_config_template = 35;
+    _BeyondClientCombatInfoFilterConfigTemplate beyond_client_combat_info_filter_config_template = 36;
+  }
+}

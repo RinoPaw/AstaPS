@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "LIEDMPJGMED.proto";
+import "BeyondSkillJumpInterval.proto";
 
 message _BranchJump {
-  repeated LIEDMPJGMED PEDAILGLAIF = 1;
+  repeated BeyondSkillJumpInterval intervals = 1;
 }

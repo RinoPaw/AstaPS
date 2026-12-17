@@ -37,8 +37,8 @@ final class AchievementGoalRequestProtocolTest {
     @Test
     void canonicalCategoryGiftReachesGoalBoundaryThroughDispatch() {
         new GameServerPacketHandler(PacketHandler.class)
-                .handle(session, 29257, new byte[0], HexFormat.of().parseHex("1a010a"));
-        assertEquals(29257, PacketOpcodes.TakeAchievementGoalRewardReq);
+                .handle(session, 22499, new byte[0], HexFormat.of().parseHex("42010a"));
+        assertEquals(22499, PacketOpcodes.TakeAchievementGoalRewardReq);
         assertEquals(1, achievements.calls);
         assertEquals(List.of(10), achievements.ids);
     }
@@ -48,30 +48,30 @@ final class AchievementGoalRequestProtocolTest {
         var descriptor = TakeAchievementGoalRewardReq.getDescriptor();
         assertEquals(1, descriptor.getFields().size());
         var field = descriptor.findFieldByName("id_list");
-        assertEquals(3, field.getNumber());
+        assertEquals(8, field.getNumber());
         assertTrue(field.isRepeated());
         assertTrue(field.isPacked());
         assertEquals("UINT32", field.getType().name());
         assertEquals(
                 List.of(10),
-                TakeAchievementGoalRewardReq.parseFrom(HexFormat.of().parseHex("1a010a"))
+                TakeAchievementGoalRewardReq.parseFrom(HexFormat.of().parseHex("42010a"))
                         .getIdListList());
         assertArrayEquals(
-                HexFormat.of().parseHex("1a010a"),
+                HexFormat.of().parseHex("42010a"),
                 TakeAchievementGoalRewardReq.newBuilder().addIdList(10).build().toByteArray());
     }
 
     @ParameterizedTest
     @ValueSource(
             strings = {
-                "1a010a",
-                "180a",
-                "08011a010a",
-                "1a010a2001",
-                "1a010a220178",
-                "1a010a2d01000000",
-                "1a010a08ffffffffffffffffff01",
-                "1a010a290100000000000000"
+                "42010a",
+                "400a",
+                "080142010a",
+                "42010a2001",
+                "42010a220178",
+                "42010a2d01000000",
+                "42010a08ffffffffffffffffff01",
+                "42010a290100000000000000"
             })
     void packedUnpackedAndUnknownFieldsAreAccepted(String hex) throws Exception {
         handle(HexFormat.of().parseHex(hex));
@@ -85,29 +85,29 @@ final class AchievementGoalRequestProtocolTest {
             strings = {
                 "",
                 "52010a",
-                "1a010a00",
-                "1a010a8080",
-                "1a010a1c",
-                "1a020a",
-                "1d0a000000",
-                "1c",
-                "1a0100",
-                "1a020a0a",
-                "1a010a180a",
-                "18ffffffff0f",
-                "188a80808010",
-                "188a808080808080808002",
-                "1a8080808008",
-                "1a81808080100a",
-                "0a80808080101a010a",
+                "42010a00",
+                "42010a8080",
+                "42010a44",
+                "42020a",
+                "450a000000",
+                "44",
+                "420100",
+                "42020a0a",
+                "42010a400a",
+                "40ffffffff0f",
+                "408a80808010",
+                "408a808080808080808002",
+                "428080808008",
+                "4281808080100a",
+                "0a808080801042010a",
                 "0a8080808010",
-                "0b1a010a0c",
-                "1a010a0b0c",
+                "0b42010a0c",
+                "42010a0b0c",
                 "f0808080100a",
                 "f280808010010a",
                 "00",
-                "1a010a0880808080808080808002",
-                "1a010a08ffffffffffffffffff7f"
+                "42010a0880808080808080808002",
+                "42010a08ffffffffffffffffff7f"
             })
     void malformedMissingDuplicateAndOutOfRangeIdsNeverReachRewards(String hex) throws Exception {
         handle(HexFormat.of().parseHex(hex));
@@ -133,11 +133,11 @@ final class AchievementGoalRequestProtocolTest {
     @Test
     void missingPlayerOrAchievementsFailsClosed() throws Exception {
         session.player = null;
-        handle(HexFormat.of().parseHex("1a010a"));
+        handle(HexFormat.of().parseHex("42010a"));
         rejected();
         session.sent.clear();
         session.player = allocate(RecordingPlayer.class);
-        handle(HexFormat.of().parseHex("1a010a"));
+        handle(HexFormat.of().parseHex("42010a"));
         rejected();
     }
 
@@ -155,7 +155,7 @@ final class AchievementGoalRequestProtocolTest {
     private static byte[] batch(int size) throws Exception {
         var bytes = new ByteArrayOutputStream();
         var output = CodedOutputStream.newInstance(bytes);
-        for (int i = 1; i <= size; i++) output.writeUInt32(3, i);
+        for (int i = 1; i <= size; i++) output.writeUInt32(8, i);
         output.flush();
         return bytes.toByteArray();
     }

@@ -31,6 +31,10 @@ public final class GetReliquaryLockGeneralOptionReqOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
   }
   /**
+   * <pre>
+   * CmdId: 26978
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryLockGeneralOptionReq}
    */
   public static final class GetReliquaryLockGeneralOptionReq extends
@@ -218,6 +222,10 @@ public final class GetReliquaryLockGeneralOptionReqOuterClass extends com.google
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26978
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryLockGeneralOptionReq}
      */
     public static final class Builder extends

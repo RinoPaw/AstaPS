@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "FriendEnterHomeOption.proto";
 
+// CmdId: 23655
 message SetFriendEnterHomeOptionReq {
-  FriendEnterHomeOption option = 9;
+  FriendEnterHomeOption option = 3;
 }

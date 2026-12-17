@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiProgressBarBgImageData.proto";
+import "BeyondLocalUiStyleStateData.proto";
+
+message BeyondLocalUiProgressBarStyleData {
+  int32 style_type = 501;
+  uint32 CEHEDKLGAJL = 502;
+  BeyondLocalUiProgressBarBgImageData bg_image_edit_data = 503;
+  BeyondLocalUiStyleStateData CNGGNAJINAA = 504;
+  BeyondLocalUiStyleStateData FLIHIBOCLMF = 505;
+}

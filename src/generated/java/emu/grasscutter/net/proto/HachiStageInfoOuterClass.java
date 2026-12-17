@@ -37,16 +37,16 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
     int getStageId();
 
     /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
-     */
-    int getOpenTime();
-
-    /**
      * <code>bool is_open = 2;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
+
+    /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    int getOpenTime();
 
     /**
      * <code>bool is_finished = 4;</code>
@@ -107,17 +107,6 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
       return stageId_;
     }
 
-    public static final int OPEN_TIME_FIELD_NUMBER = 3;
-    private int openTime_ = 0;
-    /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
-     */
-    @java.lang.Override
-    public int getOpenTime() {
-      return openTime_;
-    }
-
     public static final int IS_OPEN_FIELD_NUMBER = 2;
     private boolean isOpen_ = false;
     /**
@@ -127,6 +116,17 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public boolean getIsOpen() {
       return isOpen_;
+    }
+
+    public static final int OPEN_TIME_FIELD_NUMBER = 3;
+    private int openTime_ = 0;
+    /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    @java.lang.Override
+    public int getOpenTime() {
+      return openTime_;
     }
 
     public static final int IS_FINISHED_FIELD_NUMBER = 4;
@@ -212,10 +212,10 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
 
       if (getStageId()
           != other.getStageId()) return false;
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
       if (getIsFinished()
           != other.getIsFinished()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -231,11 +231,11 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinished());
@@ -371,8 +371,8 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
         super.clear();
         bitField0_ = 0;
         stageId_ = 0;
-        openTime_ = 0;
         isOpen_ = false;
+        openTime_ = 0;
         isFinished_ = false;
         return this;
       }
@@ -411,10 +411,10 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
           result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.openTime_ = openTime_;
+          result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.openTime_ = openTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isFinished_ = isFinished_;
@@ -436,11 +436,11 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
-        }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
+        }
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
         }
         if (other.getIsFinished() != false) {
           setIsFinished(other.getIsFinished());
@@ -476,12 +476,12 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
@@ -538,38 +538,6 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private int openTime_ ;
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @return The openTime.
-       */
-      @java.lang.Override
-      public int getOpenTime() {
-        return openTime_;
-      }
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @param value The openTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOpenTime(int value) {
-
-        openTime_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        openTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean isOpen_ ;
       /**
        * <code>bool is_open = 2;</code>
@@ -587,7 +555,7 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -596,8 +564,40 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int openTime_ ;
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return The openTime.
+       */
+      @java.lang.Override
+      public int getOpenTime() {
+        return openTime_;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @param value The openTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOpenTime(int value) {
+
+        openTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOpenTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        openTime_ = 0;
         onChanged();
         return this;
       }
@@ -700,8 +700,8 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024HachiStageInfo.proto\"[\n\016HachiStageInfo" +
-      "\022\020\n\010stage_id\030\001 \001(\r\022\021\n\topen_time\030\003 \001(\r\022\017\n" +
-      "\007is_open\030\002 \001(\010\022\023\n\013is_finished\030\004 \001(\010B\033\n\031e" +
+      "\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\021\n\to" +
+      "pen_time\030\003 \001(\r\022\023\n\013is_finished\030\004 \001(\010B\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +713,7 @@ public final class HachiStageInfoOuterClass extends com.google.protobuf.Generate
     internal_static_HachiStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HachiStageInfo_descriptor,
-        new java.lang.String[] { "StageId", "OpenTime", "IsOpen", "IsFinished", });
+        new java.lang.String[] { "StageId", "IsOpen", "OpenTime", "IsFinished", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

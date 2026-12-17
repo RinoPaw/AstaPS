@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message MOIDNMKAAJO {
+  uint32 use_time = 8;
+  bool is_open = 9;
+  uint32 level_id = 11;
+  bool is_finish = 15;
+}

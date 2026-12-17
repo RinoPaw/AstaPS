@@ -31,6 +31,18 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stop_begin_time = 1;</code>
+     * @return The stopBeginTime.
+     */
+    int getStopBeginTime();
+
+    /**
+     * <code>uint32 stop_end_time = 2;</code>
+     * @return The stopEndTime.
+     */
+    int getStopEndTime();
+
+    /**
      * <code>string url = 3;</code>
      * @return The url.
      */
@@ -53,18 +65,6 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
      */
     com.google.protobuf.ByteString
         getContentMsgBytes();
-
-    /**
-     * <code>uint32 stop_end_time = 2;</code>
-     * @return The stopEndTime.
-     */
-    int getStopEndTime();
-
-    /**
-     * <code>uint32 stop_begin_time = 1;</code>
-     * @return The stopBeginTime.
-     */
-    int getStopBeginTime();
   }
   /**
    * Protobuf type {@code StopServerInfo}
@@ -108,6 +108,28 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
       return emu.grasscutter.net.proto.StopServerInfoOuterClass.internal_static_StopServerInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.class, emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.Builder.class);
+    }
+
+    public static final int STOP_BEGIN_TIME_FIELD_NUMBER = 1;
+    private int stopBeginTime_ = 0;
+    /**
+     * <code>uint32 stop_begin_time = 1;</code>
+     * @return The stopBeginTime.
+     */
+    @java.lang.Override
+    public int getStopBeginTime() {
+      return stopBeginTime_;
+    }
+
+    public static final int STOP_END_TIME_FIELD_NUMBER = 2;
+    private int stopEndTime_ = 0;
+    /**
+     * <code>uint32 stop_end_time = 2;</code>
+     * @return The stopEndTime.
+     */
+    @java.lang.Override
+    public int getStopEndTime() {
+      return stopEndTime_;
     }
 
     public static final int URL_FIELD_NUMBER = 3;
@@ -188,28 +210,6 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
       }
     }
 
-    public static final int STOP_END_TIME_FIELD_NUMBER = 2;
-    private int stopEndTime_ = 0;
-    /**
-     * <code>uint32 stop_end_time = 2;</code>
-     * @return The stopEndTime.
-     */
-    @java.lang.Override
-    public int getStopEndTime() {
-      return stopEndTime_;
-    }
-
-    public static final int STOP_BEGIN_TIME_FIELD_NUMBER = 1;
-    private int stopBeginTime_ = 0;
-    /**
-     * <code>uint32 stop_begin_time = 1;</code>
-     * @return The stopBeginTime.
-     */
-    @java.lang.Override
-    public int getStopBeginTime() {
-      return stopBeginTime_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -278,14 +278,14 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo other = (emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo) obj;
 
+      if (getStopBeginTime()
+          != other.getStopBeginTime()) return false;
+      if (getStopEndTime()
+          != other.getStopEndTime()) return false;
       if (!getUrl()
           .equals(other.getUrl())) return false;
       if (!getContentMsg()
           .equals(other.getContentMsg())) return false;
-      if (getStopEndTime()
-          != other.getStopEndTime()) return false;
-      if (getStopBeginTime()
-          != other.getStopBeginTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -297,14 +297,14 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STOP_BEGIN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStopBeginTime();
+      hash = (37 * hash) + STOP_END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStopEndTime();
       hash = (37 * hash) + URL_FIELD_NUMBER;
       hash = (53 * hash) + getUrl().hashCode();
       hash = (37 * hash) + CONTENT_MSG_FIELD_NUMBER;
       hash = (53 * hash) + getContentMsg().hashCode();
-      hash = (37 * hash) + STOP_END_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStopEndTime();
-      hash = (37 * hash) + STOP_BEGIN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStopBeginTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -436,10 +436,10 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        stopBeginTime_ = 0;
+        stopEndTime_ = 0;
         url_ = "";
         contentMsg_ = "";
-        stopEndTime_ = 0;
-        stopBeginTime_ = 0;
         return this;
       }
 
@@ -474,16 +474,16 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.url_ = url_;
+          result.stopBeginTime_ = stopBeginTime_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.contentMsg_ = contentMsg_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.stopEndTime_ = stopEndTime_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.url_ = url_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.stopBeginTime_ = stopBeginTime_;
+          result.contentMsg_ = contentMsg_;
         }
       }
 
@@ -499,21 +499,21 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo other) {
         if (other == emu.grasscutter.net.proto.StopServerInfoOuterClass.StopServerInfo.getDefaultInstance()) return this;
-        if (!other.getUrl().isEmpty()) {
-          url_ = other.url_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        if (!other.getContentMsg().isEmpty()) {
-          contentMsg_ = other.contentMsg_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getStopBeginTime() != 0) {
+          setStopBeginTime(other.getStopBeginTime());
         }
         if (other.getStopEndTime() != 0) {
           setStopEndTime(other.getStopEndTime());
         }
-        if (other.getStopBeginTime() != 0) {
-          setStopBeginTime(other.getStopBeginTime());
+        if (!other.getUrl().isEmpty()) {
+          url_ = other.url_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getContentMsg().isEmpty()) {
+          contentMsg_ = other.contentMsg_;
+          bitField0_ |= 0x00000008;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -541,22 +541,22 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
                 break;
               case 8: {
                 stopBeginTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 stopEndTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 url_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
                 contentMsg_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               default: {
@@ -575,6 +575,70 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
         return this;
       }
       private int bitField0_;
+
+      private int stopBeginTime_ ;
+      /**
+       * <code>uint32 stop_begin_time = 1;</code>
+       * @return The stopBeginTime.
+       */
+      @java.lang.Override
+      public int getStopBeginTime() {
+        return stopBeginTime_;
+      }
+      /**
+       * <code>uint32 stop_begin_time = 1;</code>
+       * @param value The stopBeginTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStopBeginTime(int value) {
+
+        stopBeginTime_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stop_begin_time = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStopBeginTime() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stopBeginTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int stopEndTime_ ;
+      /**
+       * <code>uint32 stop_end_time = 2;</code>
+       * @return The stopEndTime.
+       */
+      @java.lang.Override
+      public int getStopEndTime() {
+        return stopEndTime_;
+      }
+      /**
+       * <code>uint32 stop_end_time = 2;</code>
+       * @param value The stopEndTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStopEndTime(int value) {
+
+        stopEndTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stop_end_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStopEndTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        stopEndTime_ = 0;
+        onChanged();
+        return this;
+      }
 
       private java.lang.Object url_ = "";
       /**
@@ -619,7 +683,7 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         url_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -629,7 +693,7 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearUrl() {
         url_ = getDefaultInstance().getUrl();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -643,7 +707,7 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         url_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -691,7 +755,7 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         contentMsg_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -701,7 +765,7 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearContentMsg() {
         contentMsg_ = getDefaultInstance().getContentMsg();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -715,71 +779,7 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         contentMsg_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private int stopEndTime_ ;
-      /**
-       * <code>uint32 stop_end_time = 2;</code>
-       * @return The stopEndTime.
-       */
-      @java.lang.Override
-      public int getStopEndTime() {
-        return stopEndTime_;
-      }
-      /**
-       * <code>uint32 stop_end_time = 2;</code>
-       * @param value The stopEndTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStopEndTime(int value) {
-
-        stopEndTime_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stop_end_time = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStopEndTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        stopEndTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int stopBeginTime_ ;
-      /**
-       * <code>uint32 stop_begin_time = 1;</code>
-       * @return The stopBeginTime.
-       */
-      @java.lang.Override
-      public int getStopBeginTime() {
-        return stopBeginTime_;
-      }
-      /**
-       * <code>uint32 stop_begin_time = 1;</code>
-       * @param value The stopBeginTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStopBeginTime(int value) {
-
-        stopBeginTime_ = value;
         bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stop_begin_time = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStopBeginTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        stopBeginTime_ = 0;
         onChanged();
         return this;
       }
@@ -850,9 +850,9 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024StopServerInfo.proto\"b\n\016StopServerInfo" +
-      "\022\013\n\003url\030\003 \001(\t\022\023\n\013content_msg\030\004 \001(\t\022\025\n\rst" +
-      "op_end_time\030\002 \001(\r\022\027\n\017stop_begin_time\030\001 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\022\027\n\017stop_begin_time\030\001 \001(\r\022\025\n\rstop_end_ti" +
+      "me\030\002 \001(\r\022\013\n\003url\030\003 \001(\t\022\023\n\013content_msg\030\004 \001" +
+      "(\tB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -863,7 +863,7 @@ public final class StopServerInfoOuterClass extends com.google.protobuf.Generate
     internal_static_StopServerInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_StopServerInfo_descriptor,
-        new java.lang.String[] { "Url", "ContentMsg", "StopEndTime", "StopBeginTime", });
+        new java.lang.String[] { "StopBeginTime", "StopEndTime", "Url", "ContentMsg", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

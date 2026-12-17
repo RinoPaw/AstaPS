@@ -31,6 +31,10 @@ public final class EndCameraSceneLookNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
   }
   /**
+   * <pre>
+   * CmdId: 6740
+   * </pre>
+   *
    * Protobuf type {@code EndCameraSceneLookNotify}
    */
   public static final class EndCameraSceneLookNotify extends
@@ -218,6 +222,10 @@ public final class EndCameraSceneLookNotifyOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6740
+     * </pre>
+     *
      * Protobuf type {@code EndCameraSceneLookNotify}
      */
     public static final class Builder extends

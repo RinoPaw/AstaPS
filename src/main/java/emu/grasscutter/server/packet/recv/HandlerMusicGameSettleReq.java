@@ -3,18 +3,18 @@ package emu.grasscutter.server.packet.recv;
 import emu.grasscutter.game.activity.musicgame.*;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.net.packet.*;
-import emu.grasscutter.net.proto.MusicGameSettleReqOuterClass.MusicGameSettleReq;
+import emu.grasscutter.net.proto.MusicGameBookSettleReq._MusicGameBookSettleReq;
 import emu.grasscutter.net.proto.RetcodeOuterClass;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.send.*;
 import lombok.val;
 
-@Opcodes(PacketOpcodes.MusicGameSettleReq)
+@Opcodes(PacketOpcodes._MusicGameBookSettleReq)
 public class HandlerMusicGameSettleReq extends PacketHandler {
 
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
-        val req = MusicGameSettleReq.parseFrom(payload);
+        val req = _MusicGameBookSettleReq.parseFrom(payload);
 
         val activityManager = session.getPlayer().getActivityManager();
 
@@ -38,14 +38,14 @@ public class HandlerMusicGameSettleReq extends PacketHandler {
                     .getActivityManager()
                     .triggerWatcher(
                             WatcherTriggerType.TRIGGER_FLEUR_FAIR_MUSIC_GAME_REACH_SCORE,
-                            String.valueOf(req.getMusicBasicId()),
+                            String.valueOf(req.getBeatmapId()),
                             String.valueOf(req.getScore()));
 
             isNewRecord =
                     handler.setMusicGameRecord(
                             playerData,
                             MusicGamePlayerData.MusicGameRecord.of()
-                                    .musicId(req.getMusicBasicId())
+                                    .musicId(req.getBeatmapId())
                                     .maxCombo(req.getMaxCombo())
                                     .maxScore(req.getScore())
                                     .build());
@@ -59,12 +59,12 @@ public class HandlerMusicGameSettleReq extends PacketHandler {
                     playerData,
                     MusicGamePlayerData.CustomBeatmapRecord.of()
                             .musicShareId(req.getUgcGuid())
-                            .score(req.getMaxCombo())
-                            .settle(req.getIsSaveScore())
+                            .score(req.getScore())
+                            .settle(req.getIsFinished())
                             .build());
         }
 
         session.send(
-                new PacketMusicGameSettleRsp(req.getMusicBasicId(), req.getUgcGuid(), isNewRecord));
+                new PacketMusicGameSettleRsp(req.getBeatmapId(), req.getUgcGuid(), isNewRecord));
     }
 }

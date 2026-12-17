@@ -31,6 +31,12 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
+     */
+    int getDayIndex();
+
+    /**
      * <code>repeated uint32 finished_delivery_quest_index = 2;</code>
      * @return A list containing the finishedDeliveryQuestIndex.
      */
@@ -46,12 +52,6 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
      * @return The finishedDeliveryQuestIndex at the given index.
      */
     int getFinishedDeliveryQuestIndex(int index);
-
-    /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
-     */
-    int getDayIndex();
 
     /**
      * <code>bool is_taken_reward = 3;</code>
@@ -102,6 +102,17 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
               emu.grasscutter.net.proto.DeliveryActivityDetailInfoOuterClass.DeliveryActivityDetailInfo.class, emu.grasscutter.net.proto.DeliveryActivityDetailInfoOuterClass.DeliveryActivityDetailInfo.Builder.class);
     }
 
+    public static final int DAY_INDEX_FIELD_NUMBER = 1;
+    private int dayIndex_ = 0;
+    /**
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
+     */
+    @java.lang.Override
+    public int getDayIndex() {
+      return dayIndex_;
+    }
+
     public static final int FINISHED_DELIVERY_QUEST_INDEX_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList finishedDeliveryQuestIndex_ =
@@ -131,17 +142,6 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
       return finishedDeliveryQuestIndex_.getInt(index);
     }
     private int finishedDeliveryQuestIndexMemoizedSerializedSize = -1;
-
-    public static final int DAY_INDEX_FIELD_NUMBER = 1;
-    private int dayIndex_ = 0;
-    /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
-     */
-    @java.lang.Override
-    public int getDayIndex() {
-      return dayIndex_;
-    }
 
     public static final int IS_TAKEN_REWARD_FIELD_NUMBER = 3;
     private boolean isTakenReward_ = false;
@@ -232,10 +232,10 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.DeliveryActivityDetailInfoOuterClass.DeliveryActivityDetailInfo other = (emu.grasscutter.net.proto.DeliveryActivityDetailInfoOuterClass.DeliveryActivityDetailInfo) obj;
 
-      if (!getFinishedDeliveryQuestIndexList()
-          .equals(other.getFinishedDeliveryQuestIndexList())) return false;
       if (getDayIndex()
           != other.getDayIndex()) return false;
+      if (!getFinishedDeliveryQuestIndexList()
+          .equals(other.getFinishedDeliveryQuestIndexList())) return false;
       if (getIsTakenReward()
           != other.getIsTakenReward()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -249,12 +249,12 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getDayIndex();
       if (getFinishedDeliveryQuestIndexCount() > 0) {
         hash = (37 * hash) + FINISHED_DELIVERY_QUEST_INDEX_FIELD_NUMBER;
         hash = (53 * hash) + getFinishedDeliveryQuestIndexList().hashCode();
       }
-      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getDayIndex();
       hash = (37 * hash) + IS_TAKEN_REWARD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsTakenReward());
@@ -389,8 +389,8 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        finishedDeliveryQuestIndex_ = emptyIntList();
         dayIndex_ = 0;
+        finishedDeliveryQuestIndex_ = emptyIntList();
         isTakenReward_ = false;
         return this;
       }
@@ -426,11 +426,11 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.DeliveryActivityDetailInfoOuterClass.DeliveryActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          finishedDeliveryQuestIndex_.makeImmutable();
-          result.finishedDeliveryQuestIndex_ = finishedDeliveryQuestIndex_;
+          result.dayIndex_ = dayIndex_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dayIndex_ = dayIndex_;
+          finishedDeliveryQuestIndex_.makeImmutable();
+          result.finishedDeliveryQuestIndex_ = finishedDeliveryQuestIndex_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isTakenReward_ = isTakenReward_;
@@ -449,19 +449,19 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DeliveryActivityDetailInfoOuterClass.DeliveryActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.DeliveryActivityDetailInfoOuterClass.DeliveryActivityDetailInfo.getDefaultInstance()) return this;
+        if (other.getDayIndex() != 0) {
+          setDayIndex(other.getDayIndex());
+        }
         if (!other.finishedDeliveryQuestIndex_.isEmpty()) {
           if (finishedDeliveryQuestIndex_.isEmpty()) {
             finishedDeliveryQuestIndex_ = other.finishedDeliveryQuestIndex_;
             finishedDeliveryQuestIndex_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureFinishedDeliveryQuestIndexIsMutable();
             finishedDeliveryQuestIndex_.addAll(other.finishedDeliveryQuestIndex_);
           }
           onChanged();
-        }
-        if (other.getDayIndex() != 0) {
-          setDayIndex(other.getDayIndex());
         }
         if (other.getIsTakenReward() != false) {
           setIsTakenReward(other.getIsTakenReward());
@@ -492,7 +492,7 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
                 break;
               case 8: {
                 dayIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -533,12 +533,44 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
       }
       private int bitField0_;
 
+      private int dayIndex_ ;
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @return The dayIndex.
+       */
+      @java.lang.Override
+      public int getDayIndex() {
+        return dayIndex_;
+      }
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @param value The dayIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDayIndex(int value) {
+
+        dayIndex_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDayIndex() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        dayIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList finishedDeliveryQuestIndex_ = emptyIntList();
       private void ensureFinishedDeliveryQuestIndexIsMutable() {
         if (!finishedDeliveryQuestIndex_.isModifiable()) {
           finishedDeliveryQuestIndex_ = makeMutableCopy(finishedDeliveryQuestIndex_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <code>repeated uint32 finished_delivery_quest_index = 2;</code>
@@ -575,7 +607,7 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
 
         ensureFinishedDeliveryQuestIndexIsMutable();
         finishedDeliveryQuestIndex_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -588,7 +620,7 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
 
         ensureFinishedDeliveryQuestIndexIsMutable();
         finishedDeliveryQuestIndex_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -602,7 +634,7 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
         ensureFinishedDeliveryQuestIndexIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, finishedDeliveryQuestIndex_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -612,39 +644,7 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
        */
       public Builder clearFinishedDeliveryQuestIndex() {
         finishedDeliveryQuestIndex_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int dayIndex_ ;
-      /**
-       * <code>uint32 day_index = 1;</code>
-       * @return The dayIndex.
-       */
-      @java.lang.Override
-      public int getDayIndex() {
-        return dayIndex_;
-      }
-      /**
-       * <code>uint32 day_index = 1;</code>
-       * @param value The dayIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDayIndex(int value) {
-
-        dayIndex_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 day_index = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDayIndex() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        dayIndex_ = 0;
         onChanged();
         return this;
       }
@@ -747,8 +747,8 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n DeliveryActivityDetailInfo.proto\"o\n\032De" +
-      "liveryActivityDetailInfo\022%\n\035finished_del" +
-      "ivery_quest_index\030\002 \003(\r\022\021\n\tday_index\030\001 \001" +
+      "liveryActivityDetailInfo\022\021\n\tday_index\030\001 " +
+      "\001(\r\022%\n\035finished_delivery_quest_index\030\002 \003" +
       "(\r\022\027\n\017is_taken_reward\030\003 \001(\010B\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
@@ -761,7 +761,7 @@ public final class DeliveryActivityDetailInfoOuterClass extends com.google.proto
     internal_static_DeliveryActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DeliveryActivityDetailInfo_descriptor,
-        new java.lang.String[] { "FinishedDeliveryQuestIndex", "DayIndex", "IsTakenReward", });
+        new java.lang.String[] { "DayIndex", "FinishedDeliveryQuestIndex", "IsTakenReward", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

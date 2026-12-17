@@ -43,18 +43,18 @@ final class AchievementClaimProtocolTest {
     @Test
     void nativeClaimRoutesToTheRewardBoundary() throws Exception {
         var router = new GameServerPacketHandler(PacketHandler.class);
-        router.handle(session, 4716, new byte[0], HexFormat.of().parseHex("6203f98005"));
-        assertEquals(4716, PacketOpcodes.TakeAchievementRewardReq);
+        router.handle(session, 5933, new byte[0], HexFormat.of().parseHex("2a03f98005"));
+        assertEquals(5933, PacketOpcodes.TakeAchievementRewardReq);
         assertEquals(List.of(82041), achievements.claimed);
         assertEquals(1, achievements.calls);
     }
 
     @Test
-    void generatedRequestUsesNativeField12() throws Exception {
+    void generatedRequestUsesNativeField5() throws Exception {
         assertEquals(
-                12,
+                5,
                 TakeAchievementRewardReq.getDescriptor().findFieldByName("id_list").getNumber());
-        var nativeFixture = HexFormat.of().parseHex("6203f98005");
+        var nativeFixture = HexFormat.of().parseHex("2a03f98005");
         assertEquals(
                 List.of(82041), TakeAchievementRewardReq.parseFrom(nativeFixture).getIdListList());
         assertArrayEquals(
@@ -63,7 +63,7 @@ final class AchievementClaimProtocolTest {
     }
 
     @ParameterizedTest
-    @ValueSource(strings = {"6203f98005", "60f98005", "08016203f98005", "6203f980051801"})
+    @ValueSource(strings = {"2a03f98005", "28f98005", "08012a03f98005", "2a03f980051801"})
     void packedUnpackedAndUnknownFieldsAreAccepted(String hex) throws Exception {
         handle(hex);
         assertEquals(List.of(82041), achievements.claimed);
@@ -75,14 +75,14 @@ final class AchievementClaimProtocolTest {
             strings = {
                 "",
                 "5203f98005",
-                "6203f980",
-                "65f9800500",
-                "64",
-                "620100",
-                "6206f98005f98005",
-                "6203f9800500",
-                "6203f980058080",
-                "6203f980051c"
+                "2a03f980",
+                "2df9800500",
+                "2c",
+                "2a0100",
+                "2a06f98005f98005",
+                "2a03f9800500",
+                "2a03f980058080",
+                "2a03f980051c"
             })
     void malformedMissingAndDuplicateIdsCannotReachRewards(String hex) throws Exception {
         handle(hex);
@@ -113,26 +113,26 @@ final class AchievementClaimProtocolTest {
         achievements.invalid.clear();
         achievements.eligible = false;
         session.sent.clear();
-        handle("6203f98005");
+        handle("2a03f98005");
         assertRejected();
     }
 
     @Test
     void missingPlayerOrAchievementStateIsRejected() throws Exception {
         session.player = null;
-        handle("6203f98005");
+        handle("2a03f98005");
         assertRejected();
         var player = allocate(RecordingPlayer.class);
         session.player = player;
         session.sent.clear();
-        handle("6203f98005");
+        handle("2a03f98005");
         assertRejected();
     }
 
     @Test
     void retryCannotDeliverRewardsTwice() throws Exception {
-        handle("6203f98005");
-        handle("6203f98005");
+        handle("2a03f98005");
+        handle("2a03f98005");
         assertEquals(1, achievements.calls);
         assertEquals(1, session.sent.size());
         assertEquals(
@@ -144,20 +144,20 @@ final class AchievementClaimProtocolTest {
     void responseBuildersUseNativeSuccessAndErrorFields() throws Exception {
         var item = ItemParam.newBuilder().setItemId(201).setCount(5).build();
         var success = new PacketTakeAchievementRewardRsp(List.of(82041), List.of(item));
-        assertEquals(21155, success.getOpcode());
-        assertArrayEquals(HexFormat.of().parseHex("3203f98005620508c9011005"), success.getData());
+        assertEquals(97, success.getOpcode());
+        assertArrayEquals(HexFormat.of().parseHex("1a0508c90110056203f98005"), success.getData());
         var error = new PacketTakeAchievementRewardRsp();
-        assertEquals(21155, error.getOpcode());
+        assertEquals(97, error.getOpcode());
         var decoded = TakeAchievementRewardRsp.parseFrom(error.getData());
         assertEquals(Retcode.RET_REWARD_HAS_TAKEN_VALUE, decoded.getRetcode());
         assertEquals(0, decoded.getIdListCount());
         assertEquals(0, decoded.getItemListCount());
         assertEquals(
-                2, TakeAchievementRewardRsp.getDescriptor().findFieldByName("retcode").getNumber());
+                14, TakeAchievementRewardRsp.getDescriptor().findFieldByName("retcode").getNumber());
         assertEquals(
-                6, TakeAchievementRewardRsp.getDescriptor().findFieldByName("id_list").getNumber());
+                12, TakeAchievementRewardRsp.getDescriptor().findFieldByName("id_list").getNumber());
         assertEquals(
-                12,
+                3,
                 TakeAchievementRewardRsp.getDescriptor().findFieldByName("item_list").getNumber());
     }
 
@@ -175,7 +175,7 @@ final class AchievementClaimProtocolTest {
     private static byte[] batch(int size) throws Exception {
         var bytes = new ByteArrayOutputStream();
         var output = CodedOutputStream.newInstance(bytes);
-        for (int i = 0; i < size; i++) output.writeUInt32(12, 82041 + i);
+        for (int i = 0; i < size; i++) output.writeUInt32(5, 82041 + i);
         output.flush();
         return bytes.toByteArray();
     }

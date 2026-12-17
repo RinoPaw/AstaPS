@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_QuestSceneryState.proto";
+
+message _QuestScenery {
+  _QuestSceneryState state = 1;
+  uint32 _quest_sub_scenery_id = 2;
+  uint32 _quest_scenery_id = 5;
+}

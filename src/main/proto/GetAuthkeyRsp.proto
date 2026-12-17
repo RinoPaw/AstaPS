@@ -2,11 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 25294
 message GetAuthkeyRsp {
-  string game_biz = 5;
-  string auth_appid = 12;
-  string authkey = 1;
-  uint32 sign_type = 13;
-  int32 retcode = 2;
-  uint32 authkey_ver = 4;
+  uint32 authkey_ver = 1;
+  string auth_appid = 2;
+  uint32 sign_type = 5;
+  string authkey = 6;
+  int32 retcode = 9;
+  string game_biz = 11;
 }

@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "FireworksLaunchParamType.proto";
 
 message FireworksLaunchParam {
-  FireworksLaunchParamType type = 5;
-  int32 value = 7;
+  FireworksLaunchParamType type = 7;
+  int32 value = 11;
 }

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondMonsterAiParamTemplateData__Local.proto";
+
+message _BeyondMonsterAiParamTemplateProperty {
+  BeyondMonsterAiParamTemplateData__Local data = 1;
+}

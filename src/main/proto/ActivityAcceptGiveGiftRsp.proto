@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ActivityAcceptGiftResultInfo.proto";
+
+// CmdId: 3645
+message ActivityAcceptGiveGiftRsp {
+  uint32 schedule_id = 1;
+  int32 retcode = 6;
+  ActivityAcceptGiftResultInfo accept_gift_result_info = 15;
+}

@@ -31,47 +31,51 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> 
         getInfoListList();
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo getInfoList(int index);
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     int getInfoListCount();
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfoOrBuilder> 
         getInfoListOrBuilderList();
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfoOrBuilder getInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+     * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
      * @return A list containing the localAvatarAlertedMonsterList.
      */
     java.util.List<java.lang.Integer> getLocalAvatarAlertedMonsterListList();
     /**
-     * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+     * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
      * @return The count of localAvatarAlertedMonsterList.
      */
     int getLocalAvatarAlertedMonsterListCount();
     /**
-     * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+     * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
      * @param index The index of the element to return.
      * @return The localAvatarAlertedMonsterList at the given index.
      */
     int getLocalAvatarAlertedMonsterList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 20522
+   * </pre>
+   *
    * Protobuf type {@code EntityAiSyncNotify}
    */
   public static final class EntityAiSyncNotify extends
@@ -115,18 +119,18 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.EntityAiSyncNotifyOuterClass.EntityAiSyncNotify.class, emu.grasscutter.net.proto.EntityAiSyncNotifyOuterClass.EntityAiSyncNotify.Builder.class);
     }
 
-    public static final int INFO_LIST_FIELD_NUMBER = 15;
+    public static final int INFO_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> infoList_;
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> getInfoListList() {
       return infoList_;
     }
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfoOrBuilder> 
@@ -134,21 +138,21 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
       return infoList_;
     }
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     @java.lang.Override
     public int getInfoListCount() {
       return infoList_.size();
     }
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo getInfoList(int index) {
       return infoList_.get(index);
     }
     /**
-     * <code>repeated .AiSyncInfo info_list = 15;</code>
+     * <code>repeated .AiSyncInfo info_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfoOrBuilder getInfoListOrBuilder(
@@ -156,12 +160,12 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
       return infoList_.get(index);
     }
 
-    public static final int LOCAL_AVATAR_ALERTED_MONSTER_LIST_FIELD_NUMBER = 2;
+    public static final int LOCAL_AVATAR_ALERTED_MONSTER_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList localAvatarAlertedMonsterList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+     * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
      * @return A list containing the localAvatarAlertedMonsterList.
      */
     @java.lang.Override
@@ -170,14 +174,14 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
       return localAvatarAlertedMonsterList_;
     }
     /**
-     * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+     * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
      * @return The count of localAvatarAlertedMonsterList.
      */
     public int getLocalAvatarAlertedMonsterListCount() {
       return localAvatarAlertedMonsterList_.size();
     }
     /**
-     * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+     * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
      * @param index The index of the element to return.
      * @return The localAvatarAlertedMonsterList at the given index.
      */
@@ -201,20 +205,29 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < infoList_.size(); i++) {
+        output.writeMessage(2, infoList_.get(i));
+      }
       if (getLocalAvatarAlertedMonsterListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(localAvatarAlertedMonsterListMemoizedSerializedSize);
       }
       for (int i = 0; i < localAvatarAlertedMonsterList_.size(); i++) {
         output.writeUInt32NoTag(localAvatarAlertedMonsterList_.getInt(i));
       }
-      for (int i = 0; i < infoList_.size(); i++) {
-        output.writeMessage(15, infoList_.get(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = infoList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(infoList_.get(i));
+            }
+            size += 1 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < localAvatarAlertedMonsterList_.size(); i++) {
@@ -229,15 +242,6 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         }
         localAvatarAlertedMonsterListMemoizedSerializedSize = dataSize;
       }
-
-          {
-            final int count = infoList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(infoList_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -383,6 +387,10 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20522
+     * </pre>
+     *
      * Protobuf type {@code EntityAiSyncNotify}
      */
     public static final class Builder extends
@@ -549,23 +557,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
-                int v = input.readUInt32();
-                ensureLocalAvatarAlertedMonsterListIsMutable();
-                localAvatarAlertedMonsterList_.addInt(v);
-                break;
-              } // case 16
               case 18: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureLocalAvatarAlertedMonsterListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  localAvatarAlertedMonsterList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 18
-              case 122: {
                 emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.parser(),
@@ -577,7 +569,23 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
                   infoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 18
+              case 88: {
+                int v = input.readUInt32();
+                ensureLocalAvatarAlertedMonsterListIsMutable();
+                localAvatarAlertedMonsterList_.addInt(v);
+                break;
+              } // case 88
+              case 90: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureLocalAvatarAlertedMonsterListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  localAvatarAlertedMonsterList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -608,7 +616,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo, emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder, emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfoOrBuilder> infoListBuilder_;
 
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> getInfoListList() {
         if (infoListBuilder_ == null) {
@@ -618,7 +626,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public int getInfoListCount() {
         if (infoListBuilder_ == null) {
@@ -628,7 +636,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo getInfoList(int index) {
         if (infoListBuilder_ == null) {
@@ -638,7 +646,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public Builder setInfoList(
           int index, emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo value) {
@@ -653,7 +661,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public Builder setInfoList(
           int index, emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder builderForValue) {
@@ -667,7 +675,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public Builder addInfoList(emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo value) {
         if (infoListBuilder_ == null) {
@@ -681,7 +689,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public Builder addInfoList(
           int index, emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo value) {
@@ -696,7 +704,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public Builder addInfoList(
           emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder builderForValue) {
@@ -710,7 +718,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public Builder addInfoList(
           int index, emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder builderForValue) {
@@ -724,7 +732,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public Builder addAllInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo> values) {
@@ -739,7 +747,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public Builder clearInfoList() {
         if (infoListBuilder_ == null) {
@@ -752,7 +760,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public Builder removeInfoList(int index) {
         if (infoListBuilder_ == null) {
@@ -765,14 +773,14 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder getInfoListBuilder(
           int index) {
         return internalGetInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfoOrBuilder getInfoListOrBuilder(
           int index) {
@@ -782,7 +790,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfoOrBuilder> 
            getInfoListOrBuilderList() {
@@ -793,14 +801,14 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder addInfoListBuilder() {
         return internalGetInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder addInfoListBuilder(
           int index) {
@@ -808,7 +816,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .AiSyncInfo info_list = 15;</code>
+       * <code>repeated .AiSyncInfo info_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder> 
            getInfoListBuilderList() {
@@ -837,7 +845,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+       * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
        * @return A list containing the localAvatarAlertedMonsterList.
        */
       public java.util.List<java.lang.Integer>
@@ -846,14 +854,14 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return localAvatarAlertedMonsterList_;
       }
       /**
-       * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+       * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
        * @return The count of localAvatarAlertedMonsterList.
        */
       public int getLocalAvatarAlertedMonsterListCount() {
         return localAvatarAlertedMonsterList_.size();
       }
       /**
-       * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+       * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
        * @param index The index of the element to return.
        * @return The localAvatarAlertedMonsterList at the given index.
        */
@@ -861,7 +869,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return localAvatarAlertedMonsterList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+       * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The localAvatarAlertedMonsterList to set.
        * @return This builder for chaining.
@@ -876,7 +884,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+       * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
        * @param value The localAvatarAlertedMonsterList to add.
        * @return This builder for chaining.
        */
@@ -889,7 +897,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+       * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
        * @param values The localAvatarAlertedMonsterList to add.
        * @return This builder for chaining.
        */
@@ -903,7 +911,7 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 local_avatar_alerted_monster_list = 2;</code>
+       * <code>repeated uint32 local_avatar_alerted_monster_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearLocalAvatarAlertedMonsterList() {
@@ -980,8 +988,8 @@ public final class EntityAiSyncNotifyOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030EntityAiSyncNotify.proto\032\020AiSyncInfo.p" +
       "roto\"_\n\022EntityAiSyncNotify\022\036\n\tinfo_list\030" +
-      "\017 \003(\0132\013.AiSyncInfo\022)\n!local_avatar_alert" +
-      "ed_monster_list\030\002 \003(\rB\033\n\031emu.grasscutter" +
+      "\002 \003(\0132\013.AiSyncInfo\022)\n!local_avatar_alert" +
+      "ed_monster_list\030\013 \003(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

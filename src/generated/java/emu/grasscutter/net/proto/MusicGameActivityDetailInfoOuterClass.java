@@ -31,30 +31,6 @@ public final class MusicGameActivityDetailInfoOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> 
-        getNCCMPNEBJLAList();
-    /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getNCCMPNEBJLA(int index);
-    /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    int getNCCMPNEBJLACount();
-    /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
-        getNCCMPNEBJLAOrBuilderList();
-    /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getNCCMPNEBJLAOrBuilder(
-        int index);
-
-    /**
      * <code>map&lt;uint32, .MusicGameRecord&gt; music_game_record_map = 1;</code>
      */
     int getMusicGameRecordMapCount();
@@ -89,27 +65,51 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         int key);
 
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> 
-        getEPEEHJNIPNBList();
+        getJJHPPKNLBBJList();
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
-    emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getEPEEHJNIPNB(int index);
+    emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getJJHPPKNLBBJ(int index);
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
-    int getEPEEHJNIPNBCount();
+    int getJJHPPKNLBBJCount();
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
-        getEPEEHJNIPNBOrBuilderList();
+        getJJHPPKNLBBJOrBuilderList();
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
-    emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getEPEEHJNIPNBOrBuilder(
+    emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getJJHPPKNLBBJOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> 
+        getPIHLHILKJJHList();
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getPIHLHILKJJH(int index);
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    int getPIHLHILKJJHCount();
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
+        getPIHLHILKJJHOrBuilderList();
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getPIHLHILKJJHOrBuilder(
         int index);
   }
   /**
@@ -134,8 +134,8 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       super(builder);
     }
     private MusicGameActivityDetailInfo() {
-      nCCMPNEBJLA_ = java.util.Collections.emptyList();
-      ePEEHJNIPNB_ = java.util.Collections.emptyList();
+      jJHPPKNLBBJ_ = java.util.Collections.emptyList();
+      pIHLHILKJJH_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -166,47 +166,6 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       return emu.grasscutter.net.proto.MusicGameActivityDetailInfoOuterClass.internal_static_MusicGameActivityDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.MusicGameActivityDetailInfoOuterClass.MusicGameActivityDetailInfo.class, emu.grasscutter.net.proto.MusicGameActivityDetailInfoOuterClass.MusicGameActivityDetailInfo.Builder.class);
-    }
-
-    public static final int NCCMPNEBJLA_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> nCCMPNEBJLA_;
-    /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> getNCCMPNEBJLAList() {
-      return nCCMPNEBJLA_;
-    }
-    /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
-        getNCCMPNEBJLAOrBuilderList() {
-      return nCCMPNEBJLA_;
-    }
-    /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    @java.lang.Override
-    public int getNCCMPNEBJLACount() {
-      return nCCMPNEBJLA_.size();
-    }
-    /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getNCCMPNEBJLA(int index) {
-      return nCCMPNEBJLA_.get(index);
-    }
-    /**
-     * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getNCCMPNEBJLAOrBuilder(
-        int index) {
-      return nCCMPNEBJLA_.get(index);
     }
 
     public static final int MUSIC_GAME_RECORD_MAP_FIELD_NUMBER = 1;
@@ -288,45 +247,86 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       return map.get(key);
     }
 
-    public static final int EPEEHJNIPNB_FIELD_NUMBER = 20001;
+    public static final int JJHPPKNLBBJ_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> ePEEHJNIPNB_;
+    private java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> jJHPPKNLBBJ_;
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> getEPEEHJNIPNBList() {
-      return ePEEHJNIPNB_;
+    public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> getJJHPPKNLBBJList() {
+      return jJHPPKNLBBJ_;
     }
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
-        getEPEEHJNIPNBOrBuilderList() {
-      return ePEEHJNIPNB_;
+        getJJHPPKNLBBJOrBuilderList() {
+      return jJHPPKNLBBJ_;
     }
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
     @java.lang.Override
-    public int getEPEEHJNIPNBCount() {
-      return ePEEHJNIPNB_.size();
+    public int getJJHPPKNLBBJCount() {
+      return jJHPPKNLBBJ_.size();
     }
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getEPEEHJNIPNB(int index) {
-      return ePEEHJNIPNB_.get(index);
+    public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getJJHPPKNLBBJ(int index) {
+      return jJHPPKNLBBJ_.get(index);
     }
     /**
-     * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+     * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getEPEEHJNIPNBOrBuilder(
+    public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getJJHPPKNLBBJOrBuilder(
         int index) {
-      return ePEEHJNIPNB_.get(index);
+      return jJHPPKNLBBJ_.get(index);
+    }
+
+    public static final int PIHLHILKJJH_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> pIHLHILKJJH_;
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> getPIHLHILKJJHList() {
+      return pIHLHILKJJH_;
+    }
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
+        getPIHLHILKJJHOrBuilderList() {
+      return pIHLHILKJJH_;
+    }
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    @java.lang.Override
+    public int getPIHLHILKJJHCount() {
+      return pIHLHILKJJH_.size();
+    }
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getPIHLHILKJJH(int index) {
+      return pIHLHILKJJH_.get(index);
+    }
+    /**
+     * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getPIHLHILKJJHOrBuilder(
+        int index) {
+      return pIHLHILKJJH_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -349,11 +349,11 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
           internalGetMusicGameRecordMap(),
           MusicGameRecordMapDefaultEntryHolder.defaultEntry,
           1);
-      for (int i = 0; i < nCCMPNEBJLA_.size(); i++) {
-        output.writeMessage(20000, nCCMPNEBJLA_.get(i));
+      for (int i = 0; i < jJHPPKNLBBJ_.size(); i++) {
+        output.writeMessage(2, jJHPPKNLBBJ_.get(i));
       }
-      for (int i = 0; i < ePEEHJNIPNB_.size(); i++) {
-        output.writeMessage(20001, ePEEHJNIPNB_.get(i));
+      for (int i = 0; i < pIHLHILKJJH_.size(); i++) {
+        output.writeMessage(3, pIHLHILKJJH_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -371,21 +371,21 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       }
 
           {
-            final int count = nCCMPNEBJLA_.size();
+            final int count = jJHPPKNLBBJ_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(nCCMPNEBJLA_.get(i));
+                .computeMessageSizeNoTag(jJHPPKNLBBJ_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
 
           {
-            final int count = ePEEHJNIPNB_.size();
+            final int count = pIHLHILKJJH_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(ePEEHJNIPNB_.get(i));
+                .computeMessageSizeNoTag(pIHLHILKJJH_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       return size;
     }
@@ -411,12 +411,12 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       }
       emu.grasscutter.net.proto.MusicGameActivityDetailInfoOuterClass.MusicGameActivityDetailInfo other = (emu.grasscutter.net.proto.MusicGameActivityDetailInfoOuterClass.MusicGameActivityDetailInfo) obj;
 
-      if (!getNCCMPNEBJLAList()
-          .equals(other.getNCCMPNEBJLAList())) return false;
       if (!internalGetMusicGameRecordMap().equals(
           other.internalGetMusicGameRecordMap())) return false;
-      if (!getEPEEHJNIPNBList()
-          .equals(other.getEPEEHJNIPNBList())) return false;
+      if (!getJJHPPKNLBBJList()
+          .equals(other.getJJHPPKNLBBJList())) return false;
+      if (!getPIHLHILKJJHList()
+          .equals(other.getPIHLHILKJJHList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -428,17 +428,17 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getNCCMPNEBJLACount() > 0) {
-        hash = (37 * hash) + NCCMPNEBJLA_FIELD_NUMBER;
-        hash = (53 * hash) + getNCCMPNEBJLAList().hashCode();
-      }
       if (!internalGetMusicGameRecordMap().getMap().isEmpty()) {
         hash = (37 * hash) + MUSIC_GAME_RECORD_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetMusicGameRecordMap().hashCode();
       }
-      if (getEPEEHJNIPNBCount() > 0) {
-        hash = (37 * hash) + EPEEHJNIPNB_FIELD_NUMBER;
-        hash = (53 * hash) + getEPEEHJNIPNBList().hashCode();
+      if (getJJHPPKNLBBJCount() > 0) {
+        hash = (37 * hash) + JJHPPKNLBBJ_FIELD_NUMBER;
+        hash = (53 * hash) + getJJHPPKNLBBJList().hashCode();
+      }
+      if (getPIHLHILKJJHCount() > 0) {
+        hash = (37 * hash) + PIHLHILKJJH_FIELD_NUMBER;
+        hash = (53 * hash) + getPIHLHILKJJHList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -593,19 +593,19 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (nCCMPNEBJLABuilder_ == null) {
-          nCCMPNEBJLA_ = java.util.Collections.emptyList();
-        } else {
-          nCCMPNEBJLA_ = null;
-          nCCMPNEBJLABuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
         internalGetMutableMusicGameRecordMap().clear();
-        if (ePEEHJNIPNBBuilder_ == null) {
-          ePEEHJNIPNB_ = java.util.Collections.emptyList();
+        if (jJHPPKNLBBJBuilder_ == null) {
+          jJHPPKNLBBJ_ = java.util.Collections.emptyList();
         } else {
-          ePEEHJNIPNB_ = null;
-          ePEEHJNIPNBBuilder_.clear();
+          jJHPPKNLBBJ_ = null;
+          jJHPPKNLBBJBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        if (pIHLHILKJJHBuilder_ == null) {
+          pIHLHILKJJH_ = java.util.Collections.emptyList();
+        } else {
+          pIHLHILKJJH_ = null;
+          pIHLHILKJJHBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
         return this;
@@ -641,29 +641,29 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.MusicGameActivityDetailInfoOuterClass.MusicGameActivityDetailInfo result) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            nCCMPNEBJLA_ = java.util.Collections.unmodifiableList(nCCMPNEBJLA_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+        if (jJHPPKNLBBJBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            jJHPPKNLBBJ_ = java.util.Collections.unmodifiableList(jJHPPKNLBBJ_);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
-          result.nCCMPNEBJLA_ = nCCMPNEBJLA_;
+          result.jJHPPKNLBBJ_ = jJHPPKNLBBJ_;
         } else {
-          result.nCCMPNEBJLA_ = nCCMPNEBJLABuilder_.build();
+          result.jJHPPKNLBBJ_ = jJHPPKNLBBJBuilder_.build();
         }
-        if (ePEEHJNIPNBBuilder_ == null) {
+        if (pIHLHILKJJHBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0)) {
-            ePEEHJNIPNB_ = java.util.Collections.unmodifiableList(ePEEHJNIPNB_);
+            pIHLHILKJJH_ = java.util.Collections.unmodifiableList(pIHLHILKJJH_);
             bitField0_ = (bitField0_ & ~0x00000004);
           }
-          result.ePEEHJNIPNB_ = ePEEHJNIPNB_;
+          result.pIHLHILKJJH_ = pIHLHILKJJH_;
         } else {
-          result.ePEEHJNIPNB_ = ePEEHJNIPNBBuilder_.build();
+          result.pIHLHILKJJH_ = pIHLHILKJJHBuilder_.build();
         }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.MusicGameActivityDetailInfoOuterClass.MusicGameActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.musicGameRecordMap_ = internalGetMusicGameRecordMap().build(MusicGameRecordMapDefaultEntryHolder.defaultEntry);
         }
       }
@@ -680,58 +680,58 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MusicGameActivityDetailInfoOuterClass.MusicGameActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.MusicGameActivityDetailInfoOuterClass.MusicGameActivityDetailInfo.getDefaultInstance()) return this;
-        if (nCCMPNEBJLABuilder_ == null) {
-          if (!other.nCCMPNEBJLA_.isEmpty()) {
-            if (nCCMPNEBJLA_.isEmpty()) {
-              nCCMPNEBJLA_ = other.nCCMPNEBJLA_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+        internalGetMutableMusicGameRecordMap().mergeFrom(
+            other.internalGetMusicGameRecordMap());
+        bitField0_ |= 0x00000001;
+        if (jJHPPKNLBBJBuilder_ == null) {
+          if (!other.jJHPPKNLBBJ_.isEmpty()) {
+            if (jJHPPKNLBBJ_.isEmpty()) {
+              jJHPPKNLBBJ_ = other.jJHPPKNLBBJ_;
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
-              ensureNCCMPNEBJLAIsMutable();
-              nCCMPNEBJLA_.addAll(other.nCCMPNEBJLA_);
+              ensureJJHPPKNLBBJIsMutable();
+              jJHPPKNLBBJ_.addAll(other.jJHPPKNLBBJ_);
             }
             onChanged();
           }
         } else {
-          if (!other.nCCMPNEBJLA_.isEmpty()) {
-            if (nCCMPNEBJLABuilder_.isEmpty()) {
-              nCCMPNEBJLABuilder_.dispose();
-              nCCMPNEBJLABuilder_ = null;
-              nCCMPNEBJLA_ = other.nCCMPNEBJLA_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              nCCMPNEBJLABuilder_ = 
+          if (!other.jJHPPKNLBBJ_.isEmpty()) {
+            if (jJHPPKNLBBJBuilder_.isEmpty()) {
+              jJHPPKNLBBJBuilder_.dispose();
+              jJHPPKNLBBJBuilder_ = null;
+              jJHPPKNLBBJ_ = other.jJHPPKNLBBJ_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              jJHPPKNLBBJBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetNCCMPNEBJLAFieldBuilder() : null;
+                   internalGetJJHPPKNLBBJFieldBuilder() : null;
             } else {
-              nCCMPNEBJLABuilder_.addAllMessages(other.nCCMPNEBJLA_);
+              jJHPPKNLBBJBuilder_.addAllMessages(other.jJHPPKNLBBJ_);
             }
           }
         }
-        internalGetMutableMusicGameRecordMap().mergeFrom(
-            other.internalGetMusicGameRecordMap());
-        bitField0_ |= 0x00000002;
-        if (ePEEHJNIPNBBuilder_ == null) {
-          if (!other.ePEEHJNIPNB_.isEmpty()) {
-            if (ePEEHJNIPNB_.isEmpty()) {
-              ePEEHJNIPNB_ = other.ePEEHJNIPNB_;
+        if (pIHLHILKJJHBuilder_ == null) {
+          if (!other.pIHLHILKJJH_.isEmpty()) {
+            if (pIHLHILKJJH_.isEmpty()) {
+              pIHLHILKJJH_ = other.pIHLHILKJJH_;
               bitField0_ = (bitField0_ & ~0x00000004);
             } else {
-              ensureEPEEHJNIPNBIsMutable();
-              ePEEHJNIPNB_.addAll(other.ePEEHJNIPNB_);
+              ensurePIHLHILKJJHIsMutable();
+              pIHLHILKJJH_.addAll(other.pIHLHILKJJH_);
             }
             onChanged();
           }
         } else {
-          if (!other.ePEEHJNIPNB_.isEmpty()) {
-            if (ePEEHJNIPNBBuilder_.isEmpty()) {
-              ePEEHJNIPNBBuilder_.dispose();
-              ePEEHJNIPNBBuilder_ = null;
-              ePEEHJNIPNB_ = other.ePEEHJNIPNB_;
+          if (!other.pIHLHILKJJH_.isEmpty()) {
+            if (pIHLHILKJJHBuilder_.isEmpty()) {
+              pIHLHILKJJHBuilder_.dispose();
+              pIHLHILKJJHBuilder_ = null;
+              pIHLHILKJJH_ = other.pIHLHILKJJH_;
               bitField0_ = (bitField0_ & ~0x00000004);
-              ePEEHJNIPNBBuilder_ = 
+              pIHLHILKJJHBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetEPEEHJNIPNBFieldBuilder() : null;
+                   internalGetPIHLHILKJJHFieldBuilder() : null;
             } else {
-              ePEEHJNIPNBBuilder_.addAllMessages(other.ePEEHJNIPNB_);
+              pIHLHILKJJHBuilder_.addAllMessages(other.pIHLHILKJJH_);
             }
           }
         }
@@ -765,35 +765,35 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
                     MusicGameRecordMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableMusicGameRecordMap().ensureBuilderMap().put(
                     musicGameRecordMap__.getKey(), musicGameRecordMap__.getValue());
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
-              case 160002: {
+              case 18: {
                 emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.parser(),
                         extensionRegistry);
-                if (nCCMPNEBJLABuilder_ == null) {
-                  ensureNCCMPNEBJLAIsMutable();
-                  nCCMPNEBJLA_.add(m);
+                if (jJHPPKNLBBJBuilder_ == null) {
+                  ensureJJHPPKNLBBJIsMutable();
+                  jJHPPKNLBBJ_.add(m);
                 } else {
-                  nCCMPNEBJLABuilder_.addMessage(m);
+                  jJHPPKNLBBJBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
-              case 160010: {
+              } // case 18
+              case 26: {
                 emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.parser(),
                         extensionRegistry);
-                if (ePEEHJNIPNBBuilder_ == null) {
-                  ensureEPEEHJNIPNBIsMutable();
-                  ePEEHJNIPNB_.add(m);
+                if (pIHLHILKJJHBuilder_ == null) {
+                  ensurePIHLHILKJJHIsMutable();
+                  pIHLHILKJJH_.add(m);
                 } else {
-                  ePEEHJNIPNBBuilder_.addMessage(m);
+                  pIHLHILKJJHBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160010
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -810,240 +810,6 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return this;
       }
       private int bitField0_;
-
-      private java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> nCCMPNEBJLA_ =
-        java.util.Collections.emptyList();
-      private void ensureNCCMPNEBJLAIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          nCCMPNEBJLA_ = new java.util.ArrayList<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo>(nCCMPNEBJLA_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> nCCMPNEBJLABuilder_;
-
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> getNCCMPNEBJLAList() {
-        if (nCCMPNEBJLABuilder_ == null) {
-          return java.util.Collections.unmodifiableList(nCCMPNEBJLA_);
-        } else {
-          return nCCMPNEBJLABuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public int getNCCMPNEBJLACount() {
-        if (nCCMPNEBJLABuilder_ == null) {
-          return nCCMPNEBJLA_.size();
-        } else {
-          return nCCMPNEBJLABuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getNCCMPNEBJLA(int index) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          return nCCMPNEBJLA_.get(index);
-        } else {
-          return nCCMPNEBJLABuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public Builder setNCCMPNEBJLA(
-          int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureNCCMPNEBJLAIsMutable();
-          nCCMPNEBJLA_.set(index, value);
-          onChanged();
-        } else {
-          nCCMPNEBJLABuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public Builder setNCCMPNEBJLA(
-          int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          ensureNCCMPNEBJLAIsMutable();
-          nCCMPNEBJLA_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          nCCMPNEBJLABuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public Builder addNCCMPNEBJLA(emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureNCCMPNEBJLAIsMutable();
-          nCCMPNEBJLA_.add(value);
-          onChanged();
-        } else {
-          nCCMPNEBJLABuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public Builder addNCCMPNEBJLA(
-          int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureNCCMPNEBJLAIsMutable();
-          nCCMPNEBJLA_.add(index, value);
-          onChanged();
-        } else {
-          nCCMPNEBJLABuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public Builder addNCCMPNEBJLA(
-          emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          ensureNCCMPNEBJLAIsMutable();
-          nCCMPNEBJLA_.add(builderForValue.build());
-          onChanged();
-        } else {
-          nCCMPNEBJLABuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public Builder addNCCMPNEBJLA(
-          int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          ensureNCCMPNEBJLAIsMutable();
-          nCCMPNEBJLA_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          nCCMPNEBJLABuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public Builder addAllNCCMPNEBJLA(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> values) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          ensureNCCMPNEBJLAIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, nCCMPNEBJLA_);
-          onChanged();
-        } else {
-          nCCMPNEBJLABuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public Builder clearNCCMPNEBJLA() {
-        if (nCCMPNEBJLABuilder_ == null) {
-          nCCMPNEBJLA_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          nCCMPNEBJLABuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public Builder removeNCCMPNEBJLA(int index) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          ensureNCCMPNEBJLAIsMutable();
-          nCCMPNEBJLA_.remove(index);
-          onChanged();
-        } else {
-          nCCMPNEBJLABuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder getNCCMPNEBJLABuilder(
-          int index) {
-        return internalGetNCCMPNEBJLAFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getNCCMPNEBJLAOrBuilder(
-          int index) {
-        if (nCCMPNEBJLABuilder_ == null) {
-          return nCCMPNEBJLA_.get(index);  } else {
-          return nCCMPNEBJLABuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
-           getNCCMPNEBJLAOrBuilderList() {
-        if (nCCMPNEBJLABuilder_ != null) {
-          return nCCMPNEBJLABuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(nCCMPNEBJLA_);
-        }
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder addNCCMPNEBJLABuilder() {
-        return internalGetNCCMPNEBJLAFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder addNCCMPNEBJLABuilder(
-          int index) {
-        return internalGetNCCMPNEBJLAFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .UgcMusicBriefInfo NCCMPNEBJLA = 20000;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder> 
-           getNCCMPNEBJLABuilderList() {
-        return internalGetNCCMPNEBJLAFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
-          internalGetNCCMPNEBJLAFieldBuilder() {
-        if (nCCMPNEBJLABuilder_ == null) {
-          nCCMPNEBJLABuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder>(
-                  nCCMPNEBJLA_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          nCCMPNEBJLA_ = null;
-        }
-        return nCCMPNEBJLABuilder_;
-      }
 
       private static final class MusicGameRecordMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecordOrBuilder, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord> {
         @java.lang.Override
@@ -1073,7 +839,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         if (musicGameRecordMap_ == null) {
           musicGameRecordMap_ = new com.google.protobuf.MapFieldBuilder<>(musicGameRecordMapConverter);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return musicGameRecordMap_;
       }
@@ -1131,7 +897,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return musicGameRecordMapConverter.build(map.get(key));
       }
       public Builder clearMusicGameRecordMap() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         internalGetMutableMusicGameRecordMap().clear();
         return this;
       }
@@ -1151,7 +917,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord>
           getMutableMusicGameRecordMap() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         return internalGetMutableMusicGameRecordMap().ensureMessageMap();
       }
       /**
@@ -1164,7 +930,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutableMusicGameRecordMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         return this;
       }
       /**
@@ -1178,7 +944,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         }
         internalGetMutableMusicGameRecordMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         return this;
       }
       /**
@@ -1199,238 +965,472 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
         return (emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord.Builder) entry;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> ePEEHJNIPNB_ =
+      private java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> jJHPPKNLBBJ_ =
         java.util.Collections.emptyList();
-      private void ensureEPEEHJNIPNBIsMutable() {
+      private void ensureJJHPPKNLBBJIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          jJHPPKNLBBJ_ = new java.util.ArrayList<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo>(jJHPPKNLBBJ_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> jJHPPKNLBBJBuilder_;
+
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> getJJHPPKNLBBJList() {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(jJHPPKNLBBJ_);
+        } else {
+          return jJHPPKNLBBJBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public int getJJHPPKNLBBJCount() {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          return jJHPPKNLBBJ_.size();
+        } else {
+          return jJHPPKNLBBJBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getJJHPPKNLBBJ(int index) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          return jJHPPKNLBBJ_.get(index);
+        } else {
+          return jJHPPKNLBBJBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public Builder setJJHPPKNLBBJ(
+          int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureJJHPPKNLBBJIsMutable();
+          jJHPPKNLBBJ_.set(index, value);
+          onChanged();
+        } else {
+          jJHPPKNLBBJBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public Builder setJJHPPKNLBBJ(
+          int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          ensureJJHPPKNLBBJIsMutable();
+          jJHPPKNLBBJ_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          jJHPPKNLBBJBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public Builder addJJHPPKNLBBJ(emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureJJHPPKNLBBJIsMutable();
+          jJHPPKNLBBJ_.add(value);
+          onChanged();
+        } else {
+          jJHPPKNLBBJBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public Builder addJJHPPKNLBBJ(
+          int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureJJHPPKNLBBJIsMutable();
+          jJHPPKNLBBJ_.add(index, value);
+          onChanged();
+        } else {
+          jJHPPKNLBBJBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public Builder addJJHPPKNLBBJ(
+          emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          ensureJJHPPKNLBBJIsMutable();
+          jJHPPKNLBBJ_.add(builderForValue.build());
+          onChanged();
+        } else {
+          jJHPPKNLBBJBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public Builder addJJHPPKNLBBJ(
+          int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          ensureJJHPPKNLBBJIsMutable();
+          jJHPPKNLBBJ_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          jJHPPKNLBBJBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public Builder addAllJJHPPKNLBBJ(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> values) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          ensureJJHPPKNLBBJIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, jJHPPKNLBBJ_);
+          onChanged();
+        } else {
+          jJHPPKNLBBJBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public Builder clearJJHPPKNLBBJ() {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          jJHPPKNLBBJ_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          jJHPPKNLBBJBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public Builder removeJJHPPKNLBBJ(int index) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          ensureJJHPPKNLBBJIsMutable();
+          jJHPPKNLBBJ_.remove(index);
+          onChanged();
+        } else {
+          jJHPPKNLBBJBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder getJJHPPKNLBBJBuilder(
+          int index) {
+        return internalGetJJHPPKNLBBJFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getJJHPPKNLBBJOrBuilder(
+          int index) {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          return jJHPPKNLBBJ_.get(index);  } else {
+          return jJHPPKNLBBJBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
+           getJJHPPKNLBBJOrBuilderList() {
+        if (jJHPPKNLBBJBuilder_ != null) {
+          return jJHPPKNLBBJBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(jJHPPKNLBBJ_);
+        }
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder addJJHPPKNLBBJBuilder() {
+        return internalGetJJHPPKNLBBJFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder addJJHPPKNLBBJBuilder(
+          int index) {
+        return internalGetJJHPPKNLBBJFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .UgcMusicBriefInfo JJHPPKNLBBJ = 2;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder> 
+           getJJHPPKNLBBJBuilderList() {
+        return internalGetJJHPPKNLBBJFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
+          internalGetJJHPPKNLBBJFieldBuilder() {
+        if (jJHPPKNLBBJBuilder_ == null) {
+          jJHPPKNLBBJBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder>(
+                  jJHPPKNLBBJ_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          jJHPPKNLBBJ_ = null;
+        }
+        return jJHPPKNLBBJBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> pIHLHILKJJH_ =
+        java.util.Collections.emptyList();
+      private void ensurePIHLHILKJJHIsMutable() {
         if (!((bitField0_ & 0x00000004) != 0)) {
-          ePEEHJNIPNB_ = new java.util.ArrayList<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo>(ePEEHJNIPNB_);
+          pIHLHILKJJH_ = new java.util.ArrayList<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo>(pIHLHILKJJH_);
           bitField0_ |= 0x00000004;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> ePEEHJNIPNBBuilder_;
+          emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> pIHLHILKJJHBuilder_;
 
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> getEPEEHJNIPNBList() {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(ePEEHJNIPNB_);
+      public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> getPIHLHILKJJHList() {
+        if (pIHLHILKJJHBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(pIHLHILKJJH_);
         } else {
-          return ePEEHJNIPNBBuilder_.getMessageList();
+          return pIHLHILKJJHBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public int getEPEEHJNIPNBCount() {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          return ePEEHJNIPNB_.size();
+      public int getPIHLHILKJJHCount() {
+        if (pIHLHILKJJHBuilder_ == null) {
+          return pIHLHILKJJH_.size();
         } else {
-          return ePEEHJNIPNBBuilder_.getCount();
+          return pIHLHILKJJHBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getEPEEHJNIPNB(int index) {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          return ePEEHJNIPNB_.get(index);
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo getPIHLHILKJJH(int index) {
+        if (pIHLHILKJJHBuilder_ == null) {
+          return pIHLHILKJJH_.get(index);
         } else {
-          return ePEEHJNIPNBBuilder_.getMessage(index);
+          return pIHLHILKJJHBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public Builder setEPEEHJNIPNB(
+      public Builder setPIHLHILKJJH(
           int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
-        if (ePEEHJNIPNBBuilder_ == null) {
+        if (pIHLHILKJJHBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureEPEEHJNIPNBIsMutable();
-          ePEEHJNIPNB_.set(index, value);
+          ensurePIHLHILKJJHIsMutable();
+          pIHLHILKJJH_.set(index, value);
           onChanged();
         } else {
-          ePEEHJNIPNBBuilder_.setMessage(index, value);
+          pIHLHILKJJHBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public Builder setEPEEHJNIPNB(
+      public Builder setPIHLHILKJJH(
           int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          ensureEPEEHJNIPNBIsMutable();
-          ePEEHJNIPNB_.set(index, builderForValue.build());
+        if (pIHLHILKJJHBuilder_ == null) {
+          ensurePIHLHILKJJHIsMutable();
+          pIHLHILKJJH_.set(index, builderForValue.build());
           onChanged();
         } else {
-          ePEEHJNIPNBBuilder_.setMessage(index, builderForValue.build());
+          pIHLHILKJJHBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public Builder addEPEEHJNIPNB(emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
-        if (ePEEHJNIPNBBuilder_ == null) {
+      public Builder addPIHLHILKJJH(emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
+        if (pIHLHILKJJHBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureEPEEHJNIPNBIsMutable();
-          ePEEHJNIPNB_.add(value);
+          ensurePIHLHILKJJHIsMutable();
+          pIHLHILKJJH_.add(value);
           onChanged();
         } else {
-          ePEEHJNIPNBBuilder_.addMessage(value);
+          pIHLHILKJJHBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public Builder addEPEEHJNIPNB(
+      public Builder addPIHLHILKJJH(
           int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo value) {
-        if (ePEEHJNIPNBBuilder_ == null) {
+        if (pIHLHILKJJHBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureEPEEHJNIPNBIsMutable();
-          ePEEHJNIPNB_.add(index, value);
+          ensurePIHLHILKJJHIsMutable();
+          pIHLHILKJJH_.add(index, value);
           onChanged();
         } else {
-          ePEEHJNIPNBBuilder_.addMessage(index, value);
+          pIHLHILKJJHBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public Builder addEPEEHJNIPNB(
+      public Builder addPIHLHILKJJH(
           emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          ensureEPEEHJNIPNBIsMutable();
-          ePEEHJNIPNB_.add(builderForValue.build());
+        if (pIHLHILKJJHBuilder_ == null) {
+          ensurePIHLHILKJJHIsMutable();
+          pIHLHILKJJH_.add(builderForValue.build());
           onChanged();
         } else {
-          ePEEHJNIPNBBuilder_.addMessage(builderForValue.build());
+          pIHLHILKJJHBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public Builder addEPEEHJNIPNB(
+      public Builder addPIHLHILKJJH(
           int index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder builderForValue) {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          ensureEPEEHJNIPNBIsMutable();
-          ePEEHJNIPNB_.add(index, builderForValue.build());
+        if (pIHLHILKJJHBuilder_ == null) {
+          ensurePIHLHILKJJHIsMutable();
+          pIHLHILKJJH_.add(index, builderForValue.build());
           onChanged();
         } else {
-          ePEEHJNIPNBBuilder_.addMessage(index, builderForValue.build());
+          pIHLHILKJJHBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public Builder addAllEPEEHJNIPNB(
+      public Builder addAllPIHLHILKJJH(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo> values) {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          ensureEPEEHJNIPNBIsMutable();
+        if (pIHLHILKJJHBuilder_ == null) {
+          ensurePIHLHILKJJHIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, ePEEHJNIPNB_);
+              values, pIHLHILKJJH_);
           onChanged();
         } else {
-          ePEEHJNIPNBBuilder_.addAllMessages(values);
+          pIHLHILKJJHBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public Builder clearEPEEHJNIPNB() {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          ePEEHJNIPNB_ = java.util.Collections.emptyList();
+      public Builder clearPIHLHILKJJH() {
+        if (pIHLHILKJJHBuilder_ == null) {
+          pIHLHILKJJH_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
-          ePEEHJNIPNBBuilder_.clear();
+          pIHLHILKJJHBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public Builder removeEPEEHJNIPNB(int index) {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          ensureEPEEHJNIPNBIsMutable();
-          ePEEHJNIPNB_.remove(index);
+      public Builder removePIHLHILKJJH(int index) {
+        if (pIHLHILKJJHBuilder_ == null) {
+          ensurePIHLHILKJJHIsMutable();
+          pIHLHILKJJH_.remove(index);
           onChanged();
         } else {
-          ePEEHJNIPNBBuilder_.remove(index);
+          pIHLHILKJJHBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder getEPEEHJNIPNBBuilder(
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder getPIHLHILKJJHBuilder(
           int index) {
-        return internalGetEPEEHJNIPNBFieldBuilder().getBuilder(index);
+        return internalGetPIHLHILKJJHFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getEPEEHJNIPNBOrBuilder(
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder getPIHLHILKJJHOrBuilder(
           int index) {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          return ePEEHJNIPNB_.get(index);  } else {
-          return ePEEHJNIPNBBuilder_.getMessageOrBuilder(index);
+        if (pIHLHILKJJHBuilder_ == null) {
+          return pIHLHILKJJH_.get(index);  } else {
+          return pIHLHILKJJHBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
-           getEPEEHJNIPNBOrBuilderList() {
-        if (ePEEHJNIPNBBuilder_ != null) {
-          return ePEEHJNIPNBBuilder_.getMessageOrBuilderList();
+           getPIHLHILKJJHOrBuilderList() {
+        if (pIHLHILKJJHBuilder_ != null) {
+          return pIHLHILKJJHBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(ePEEHJNIPNB_);
+          return java.util.Collections.unmodifiableList(pIHLHILKJJH_);
         }
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder addEPEEHJNIPNBBuilder() {
-        return internalGetEPEEHJNIPNBFieldBuilder().addBuilder(
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder addPIHLHILKJJHBuilder() {
+        return internalGetPIHLHILKJJHFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
-      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder addEPEEHJNIPNBBuilder(
+      public emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder addPIHLHILKJJHBuilder(
           int index) {
-        return internalGetEPEEHJNIPNBFieldBuilder().addBuilder(
+        return internalGetPIHLHILKJJHFieldBuilder().addBuilder(
             index, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .UgcMusicBriefInfo EPEEHJNIPNB = 20001;</code>
+       * <code>repeated .UgcMusicBriefInfo PIHLHILKJJH = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder> 
-           getEPEEHJNIPNBBuilderList() {
-        return internalGetEPEEHJNIPNBFieldBuilder().getBuilderList();
+           getPIHLHILKJJHBuilderList() {
+        return internalGetPIHLHILKJJHFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
           emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder> 
-          internalGetEPEEHJNIPNBFieldBuilder() {
-        if (ePEEHJNIPNBBuilder_ == null) {
-          ePEEHJNIPNBBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+          internalGetPIHLHILKJJHFieldBuilder() {
+        if (pIHLHILKJJHBuilder_ == null) {
+          pIHLHILKJJHBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfo.Builder, emu.grasscutter.net.proto.UgcMusicBriefInfoOuterClass.UgcMusicBriefInfoOrBuilder>(
-                  ePEEHJNIPNB_,
+                  pIHLHILKJJH_,
                   ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
-          ePEEHJNIPNB_ = null;
+          pIHLHILKJJH_ = null;
         }
-        return ePEEHJNIPNBBuilder_;
+        return pIHLHILKJJHBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:MusicGameActivityDetailInfo)
@@ -1505,14 +1505,14 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
     java.lang.String[] descriptorData = {
       "\n!MusicGameActivityDetailInfo.proto\032\025Mus" +
       "icGameRecord.proto\032\027UgcMusicBriefInfo.pr" +
-      "oto\"\225\002\n\033MusicGameActivityDetailInfo\022)\n\013N" +
-      "CCMPNEBJLA\030\240\234\001 \003(\0132\022.UgcMusicBriefInfo\022S" +
-      "\n\025music_game_record_map\030\001 \003(\01324.MusicGam" +
-      "eActivityDetailInfo.MusicGameRecordMapEn" +
-      "try\022)\n\013EPEEHJNIPNB\030\241\234\001 \003(\0132\022.UgcMusicBri" +
-      "efInfo\032K\n\027MusicGameRecordMapEntry\022\013\n\003key" +
-      "\030\001 \001(\r\022\037\n\005value\030\002 \001(\0132\020.MusicGameRecord:" +
-      "\0028\001B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "oto\"\221\002\n\033MusicGameActivityDetailInfo\022S\n\025m" +
+      "usic_game_record_map\030\001 \003(\01324.MusicGameAc" +
+      "tivityDetailInfo.MusicGameRecordMapEntry" +
+      "\022\'\n\013JJHPPKNLBBJ\030\002 \003(\0132\022.UgcMusicBriefInf" +
+      "o\022\'\n\013PIHLHILKJJH\030\003 \003(\0132\022.UgcMusicBriefIn" +
+      "fo\032K\n\027MusicGameRecordMapEntry\022\013\n\003key\030\001 \001" +
+      "(\r\022\037\n\005value\030\002 \001(\0132\020.MusicGameRecord:\0028\001B" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1525,7 +1525,7 @@ emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord defaultValue
     internal_static_MusicGameActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MusicGameActivityDetailInfo_descriptor,
-        new java.lang.String[] { "NCCMPNEBJLA", "MusicGameRecordMap", "EPEEHJNIPNB", });
+        new java.lang.String[] { "MusicGameRecordMap", "JJHPPKNLBBJ", "PIHLHILKJJH", });
     internal_static_MusicGameActivityDetailInfo_MusicGameRecordMapEntry_descriptor =
       internal_static_MusicGameActivityDetailInfo_descriptor.getNestedType(0);
     internal_static_MusicGameActivityDetailInfo_MusicGameRecordMapEntry_fieldAccessorTable = new

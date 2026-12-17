@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CityReputationExploreInfo.proto";
+import "CityReputationHuntInfo.proto";
+import "CityReputationQuestInfo.proto";
+import "CityReputationRequestInfo.proto";
+
+message CityReputationInfo {
+  CityReputationHuntInfo hunt_info = 3;
+  uint32 next_refresh_time = 4;
+  uint32 total_accept_request_num = 5;
+  CityReputationQuestInfo quest_info = 6;
+  uint32 _transform_level_reward_list = 7;
+  uint32 level = 8;
+  repeated uint32 JLNLAMCLMBE = 9;
+  uint32 exp = 10;
+  CityReputationRequestInfo request_info = 11;
+  CityReputationExploreInfo explore_info = 13;
+  repeated uint32 taken_level_reward_list = 14;
+}

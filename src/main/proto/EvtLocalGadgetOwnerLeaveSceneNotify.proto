@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_LifeByOwnerType.proto";
+
+// CmdId: 4009
+message EvtLocalGadgetOwnerLeaveSceneNotify {
+  repeated _LifeByOwnerType _life_by_owner_type_list = 5;
+  uint32 entity_id = 12;
+}

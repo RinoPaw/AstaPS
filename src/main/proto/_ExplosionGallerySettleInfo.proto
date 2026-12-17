@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeGroupPlayerInfo.proto";
+
+message _ExplosionGallerySettleInfo {
+  HomeGroupPlayerInfo player_info = 11;
+  uint32 count = 14;
+}

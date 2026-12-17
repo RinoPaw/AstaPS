@@ -2,8 +2,11 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "MNKIILLGHDC.proto";
-
 message _BoltbugAbyssDetailInfo {
-  repeated MNKIILLGHDC level_info_list = 5;
+  message LevelInfoEntry {
+    uint32 min_finish_time = 6;
+    bool is_open = 8;
+    uint32 level_id = 13;
+  }
+  repeated _BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;
 }

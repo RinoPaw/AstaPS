@@ -31,23 +31,6 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 skill_id_list = 2;</code>
-     * @return A list containing the skillIdList.
-     */
-    java.util.List<java.lang.Integer> getSkillIdListList();
-    /**
-     * <code>repeated uint32 skill_id_list = 2;</code>
-     * @return The count of skillIdList.
-     */
-    int getSkillIdListCount();
-    /**
-     * <code>repeated uint32 skill_id_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The skillIdList at the given index.
-     */
-    int getSkillIdList(int index);
-
-    /**
      * <code>repeated .SumoAvatarInfo avatar_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SumoAvatarInfoOuterClass.SumoAvatarInfo> 
@@ -70,6 +53,23 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
      */
     emu.grasscutter.net.proto.SumoAvatarInfoOuterClass.SumoAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
         int index);
+
+    /**
+     * <code>repeated uint32 skill_id_list = 2;</code>
+     * @return A list containing the skillIdList.
+     */
+    java.util.List<java.lang.Integer> getSkillIdListList();
+    /**
+     * <code>repeated uint32 skill_id_list = 2;</code>
+     * @return The count of skillIdList.
+     */
+    int getSkillIdListCount();
+    /**
+     * <code>repeated uint32 skill_id_list = 2;</code>
+     * @param index The index of the element to return.
+     * @return The skillIdList at the given index.
+     */
+    int getSkillIdList(int index);
   }
   /**
    * Protobuf type {@code SumoTeamData}
@@ -93,8 +93,8 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private SumoTeamData() {
-      skillIdList_ = emptyIntList();
       avatarInfoList_ = java.util.Collections.emptyList();
+      skillIdList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,36 +114,6 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.class, emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.Builder.class);
     }
-
-    public static final int SKILL_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList skillIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 skill_id_list = 2;</code>
-     * @return A list containing the skillIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getSkillIdListList() {
-      return skillIdList_;
-    }
-    /**
-     * <code>repeated uint32 skill_id_list = 2;</code>
-     * @return The count of skillIdList.
-     */
-    public int getSkillIdListCount() {
-      return skillIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 skill_id_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The skillIdList at the given index.
-     */
-    public int getSkillIdList(int index) {
-      return skillIdList_.getInt(index);
-    }
-    private int skillIdListMemoizedSerializedSize = -1;
 
     public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
@@ -185,6 +155,36 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
         int index) {
       return avatarInfoList_.get(index);
     }
+
+    public static final int SKILL_ID_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList skillIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 skill_id_list = 2;</code>
+     * @return A list containing the skillIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getSkillIdListList() {
+      return skillIdList_;
+    }
+    /**
+     * <code>repeated uint32 skill_id_list = 2;</code>
+     * @return The count of skillIdList.
+     */
+    public int getSkillIdListCount() {
+      return skillIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 skill_id_list = 2;</code>
+     * @param index The index of the element to return.
+     * @return The skillIdList at the given index.
+     */
+    public int getSkillIdList(int index) {
+      return skillIdList_.getInt(index);
+    }
+    private int skillIdListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -262,10 +262,10 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData other = (emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData) obj;
 
-      if (!getSkillIdListList()
-          .equals(other.getSkillIdListList())) return false;
       if (!getAvatarInfoListList()
           .equals(other.getAvatarInfoListList())) return false;
+      if (!getSkillIdListList()
+          .equals(other.getSkillIdListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -277,13 +277,13 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getSkillIdListCount() > 0) {
-        hash = (37 * hash) + SKILL_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getSkillIdListList().hashCode();
-      }
       if (getAvatarInfoListCount() > 0) {
         hash = (37 * hash) + AVATAR_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarInfoListList().hashCode();
+      }
+      if (getSkillIdListCount() > 0) {
+        hash = (37 * hash) + SKILL_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getSkillIdListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -416,14 +416,14 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        skillIdList_ = emptyIntList();
         if (avatarInfoListBuilder_ == null) {
           avatarInfoList_ = java.util.Collections.emptyList();
         } else {
           avatarInfoList_ = null;
           avatarInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
+        skillIdList_ = emptyIntList();
         return this;
       }
 
@@ -458,9 +458,9 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData result) {
         if (avatarInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             avatarInfoList_ = java.util.Collections.unmodifiableList(avatarInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.avatarInfoList_ = avatarInfoList_;
         } else {
@@ -470,7 +470,7 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
 
       private void buildPartial0(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           skillIdList_.makeImmutable();
           result.skillIdList_ = skillIdList_;
         }
@@ -488,22 +488,11 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData other) {
         if (other == emu.grasscutter.net.proto.SumoTeamDataOuterClass.SumoTeamData.getDefaultInstance()) return this;
-        if (!other.skillIdList_.isEmpty()) {
-          if (skillIdList_.isEmpty()) {
-            skillIdList_ = other.skillIdList_;
-            skillIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureSkillIdListIsMutable();
-            skillIdList_.addAll(other.skillIdList_);
-          }
-          onChanged();
-        }
         if (avatarInfoListBuilder_ == null) {
           if (!other.avatarInfoList_.isEmpty()) {
             if (avatarInfoList_.isEmpty()) {
               avatarInfoList_ = other.avatarInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureAvatarInfoListIsMutable();
               avatarInfoList_.addAll(other.avatarInfoList_);
@@ -516,7 +505,7 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
               avatarInfoListBuilder_.dispose();
               avatarInfoListBuilder_ = null;
               avatarInfoList_ = other.avatarInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               avatarInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetAvatarInfoListFieldBuilder() : null;
@@ -524,6 +513,17 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
               avatarInfoListBuilder_.addAllMessages(other.avatarInfoList_);
             }
           }
+        }
+        if (!other.skillIdList_.isEmpty()) {
+          if (skillIdList_.isEmpty()) {
+            skillIdList_ = other.skillIdList_;
+            skillIdList_.makeImmutable();
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureSkillIdListIsMutable();
+            skillIdList_.addAll(other.skillIdList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -595,96 +595,12 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList skillIdList_ = emptyIntList();
-      private void ensureSkillIdListIsMutable() {
-        if (!skillIdList_.isModifiable()) {
-          skillIdList_ = makeMutableCopy(skillIdList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 skill_id_list = 2;</code>
-       * @return A list containing the skillIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getSkillIdListList() {
-        skillIdList_.makeImmutable();
-        return skillIdList_;
-      }
-      /**
-       * <code>repeated uint32 skill_id_list = 2;</code>
-       * @return The count of skillIdList.
-       */
-      public int getSkillIdListCount() {
-        return skillIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 skill_id_list = 2;</code>
-       * @param index The index of the element to return.
-       * @return The skillIdList at the given index.
-       */
-      public int getSkillIdList(int index) {
-        return skillIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 skill_id_list = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The skillIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSkillIdList(
-          int index, int value) {
-
-        ensureSkillIdListIsMutable();
-        skillIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 skill_id_list = 2;</code>
-       * @param value The skillIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addSkillIdList(int value) {
-
-        ensureSkillIdListIsMutable();
-        skillIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 skill_id_list = 2;</code>
-       * @param values The skillIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllSkillIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureSkillIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, skillIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 skill_id_list = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSkillIdList() {
-        skillIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.SumoAvatarInfoOuterClass.SumoAvatarInfo> avatarInfoList_ =
         java.util.Collections.emptyList();
       private void ensureAvatarInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           avatarInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SumoAvatarInfoOuterClass.SumoAvatarInfo>(avatarInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -828,7 +744,7 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
           avatarInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           avatarInfoListBuilder_.clear();
@@ -905,12 +821,96 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
           avatarInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.SumoAvatarInfoOuterClass.SumoAvatarInfo, emu.grasscutter.net.proto.SumoAvatarInfoOuterClass.SumoAvatarInfo.Builder, emu.grasscutter.net.proto.SumoAvatarInfoOuterClass.SumoAvatarInfoOrBuilder>(
                   avatarInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           avatarInfoList_ = null;
         }
         return avatarInfoListBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList skillIdList_ = emptyIntList();
+      private void ensureSkillIdListIsMutable() {
+        if (!skillIdList_.isModifiable()) {
+          skillIdList_ = makeMutableCopy(skillIdList_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 skill_id_list = 2;</code>
+       * @return A list containing the skillIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getSkillIdListList() {
+        skillIdList_.makeImmutable();
+        return skillIdList_;
+      }
+      /**
+       * <code>repeated uint32 skill_id_list = 2;</code>
+       * @return The count of skillIdList.
+       */
+      public int getSkillIdListCount() {
+        return skillIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 skill_id_list = 2;</code>
+       * @param index The index of the element to return.
+       * @return The skillIdList at the given index.
+       */
+      public int getSkillIdList(int index) {
+        return skillIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 skill_id_list = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The skillIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSkillIdList(
+          int index, int value) {
+
+        ensureSkillIdListIsMutable();
+        skillIdList_.setInt(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 skill_id_list = 2;</code>
+       * @param value The skillIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSkillIdList(int value) {
+
+        ensureSkillIdListIsMutable();
+        skillIdList_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 skill_id_list = 2;</code>
+       * @param values The skillIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllSkillIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureSkillIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, skillIdList_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 skill_id_list = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSkillIdList() {
+        skillIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:SumoTeamData)
@@ -979,9 +979,9 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022SumoTeamData.proto\032\024SumoAvatarInfo.pro" +
-      "to\"P\n\014SumoTeamData\022\025\n\rskill_id_list\030\002 \003(" +
-      "\r\022)\n\020avatar_info_list\030\001 \003(\0132\017.SumoAvatar" +
-      "InfoB\033\n\031emu.grasscutter.net.protob\006proto" +
+      "to\"P\n\014SumoTeamData\022)\n\020avatar_info_list\030\001" +
+      " \003(\0132\017.SumoAvatarInfo\022\025\n\rskill_id_list\030\002" +
+      " \003(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -994,7 +994,7 @@ public final class SumoTeamDataOuterClass extends com.google.protobuf.GeneratedF
     internal_static_SumoTeamData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SumoTeamData_descriptor,
-        new java.lang.String[] { "SkillIdList", "AvatarInfoList", });
+        new java.lang.String[] { "AvatarInfoList", "SkillIdList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.SumoAvatarInfoOuterClass.getDescriptor();
   }

@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "MapAreaInfo.proto";
 
+// CmdId: 2979
 message MapAreaChangeNotify {
-  repeated MapAreaInfo map_area_info_list = 14;
+  repeated MapAreaInfo map_area_info_list = 6;
 }

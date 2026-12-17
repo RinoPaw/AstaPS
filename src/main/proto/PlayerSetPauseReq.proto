@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 830
 message PlayerSetPauseReq {
-  bool is_paused = 12;
+  bool is_paused = 9;
 }

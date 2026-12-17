@@ -43,6 +43,10 @@ public final class QuestQuickLaunchReq extends com.google.protobuf.GeneratedFile
     int getQuestId();
   }
   /**
+   * <pre>
+   * CmdId: 24880
+   * </pre>
+   *
    * Protobuf type {@code _QuestQuickLaunchReq}
    */
   public static final class _QuestQuickLaunchReq extends
@@ -280,6 +284,10 @@ public final class QuestQuickLaunchReq extends com.google.protobuf.GeneratedFile
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24880
+     * </pre>
+     *
      * Protobuf type {@code _QuestQuickLaunchReq}
      */
     public static final class Builder extends

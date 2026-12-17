@@ -1,0 +1,128 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AvatarDisturberComp.proto";
+import "BeyondCompType.proto";
+import "BeyondEnumType.proto";
+import "BeyondSceneOptionState.proto";
+import "BulletMoveComp.proto";
+import "CountDownComp.proto";
+import "CustomSkillComp.proto";
+import "DFMNLAPMOBK.proto";
+import "DropGatherComp.proto";
+import "ECPMPDEBFGJ.proto";
+import "EIOADNHKGIL.proto";
+import "EMGJOIEJJDB.proto";
+import "EnmityComp.proto";
+import "EquipStuffBagComp.proto";
+import "HitDetectionComp.proto";
+import "IFGGCPHDMLJ.proto";
+import "JDHLPMLFKHM.proto";
+import "MCDBGFKFJMJ.proto";
+import "MKOJCOCABIE.proto";
+import "MonsterAiComp.proto";
+import "MonsterPatrolComp.proto";
+import "MoveComp.proto";
+import "NGICLLLNLOM.proto";
+import "NPNAKMMOADI.proto";
+import "NameplateComp.proto";
+import "ScanEntityComp.proto";
+import "StuffBagComp.proto";
+import "TalkComp.proto";
+import "Vector.proto";
+import "VehicleComp.proto";
+import "_SubSwitchComp.proto";
+
+message BeyondSceneComponentSnapshot {
+  message CameraComp {
+  }
+  message ClientTriggerComp {
+    repeated IFGGCPHDMLJ CHKDIIHBPOK = 1;
+  }
+  message CollisionComp {
+    repeated MCDBGFKFJMJ GKODGPDJDKC = 5;
+  }
+  message CombatInfoFilterComp {
+    int32 template_id = 1;
+  }
+  message CustomValueComp {
+    repeated NGICLLLNLOM MDIGKJJAEAB = 1;
+  }
+  message EffectComp {
+    repeated DFMNLAPMOBK CDCBJHADFDO = 1;
+  }
+  message FollowMoveComp {
+    uint32 target = 1;
+    string OCNGAPLFOGO = 2;
+    Vector LNEAIGFMGKE = 3;
+    Vector BIPIOEHBEAK = 4;
+    BeyondEnumType follow_coordinate_system = 5;
+    BeyondEnumType follow_type = 6;
+    uint32 NHMLHHGHMCL = 7;
+    EIOADNHKGIL GDDEONALDAM = 8;
+  }
+  message HitboxComp {
+    repeated NPNAKMMOADI ELOECLNKIFP = 1;
+  }
+  message LightGroupComp {
+    repeated JDHLPMLFKHM OEIMEJGHAFG = 1;
+  }
+  message MinimapMarkComp {
+    repeated ECPMPDEBFGJ IGCKHCEDDGP = 1;
+  }
+  message MonsterDisturberComp {
+    int32 JGEJGILLCAL = 1;
+  }
+  message OptionComp {
+    repeated BeyondSceneOptionState option_list = 1;
+  }
+  message PushColliderComp {
+    repeated MCDBGFKFJMJ GKODGPDJDKC = 5;
+  }
+  message RoleStatusComp {
+    repeated MKOJCOCABIE slot_list = 1;
+  }
+  message SoundEffectComp {
+    repeated EMGJOIEJJDB OJBIDAIDCKP = 1;
+  }
+  message TimerComp {
+  }
+  bool is_active = 1;
+  BeyondCompType comp_type = 2;
+  oneof detail {
+    BeyondSceneComponentSnapshot.CustomValueComp custom_value_comp = 11;
+    BeyondSceneComponentSnapshot.TimerComp timer_comp = 13;
+    MoveComp move_comp = 14;
+    BeyondSceneComponentSnapshot.ClientTriggerComp client_trigger_comp = 15;
+    BeyondSceneComponentSnapshot.EffectComp effect_comp = 16;
+    BeyondSceneComponentSnapshot.CollisionComp collision_comp = 18;
+    BeyondSceneComponentSnapshot.FollowMoveComp follow_move_comp = 19;
+    BulletMoveComp bullet_move_comp = 21;
+    HitDetectionComp hit_detection_comp = 22;
+    BeyondSceneComponentSnapshot.CameraComp camera_comp = 23;
+    BeyondSceneComponentSnapshot.RoleStatusComp role_status_comp = 24;
+    AvatarDisturberComp avatar_disturber_comp = 25;
+    CountDownComp count_down_comp = 26;
+    BeyondSceneComponentSnapshot.OptionComp option_comp = 27;
+    BeyondSceneComponentSnapshot.HitboxComp hitbox_comp = 28;
+    CustomSkillComp custom_skill_comp = 29;
+    EnmityComp enmity_comp = 31;
+    NameplateComp nameplate_comp = 32;
+    TalkComp talk_comp = 33;
+    BeyondSceneComponentSnapshot.SoundEffectComp sound_effect_comp = 34;
+    MonsterPatrolComp monster_patrol_comp = 35;
+    BeyondSceneComponentSnapshot.MinimapMarkComp minimap_mark_comp = 37;
+    StuffBagComp stuff_bag_comp = 38;
+    EquipStuffBagComp equip_stuff_bag_comp = 39;
+    DropGatherComp drop_gather_comp = 40;
+    BeyondSceneComponentSnapshot.LightGroupComp light_group_comp = 41;
+    ScanEntityComp scan_entity_comp = 42;
+    _SubSwitchComp sub_switch_comp = 43;
+    MonsterAiComp monster_ai_comp = 44;
+    VehicleComp vehicle_comp = 45;
+    BeyondSceneComponentSnapshot.CombatInfoFilterComp combat_info_filter_comp = 46;
+    BeyondSceneComponentSnapshot.MonsterDisturberComp monster_disturber_comp = 47;
+    BeyondSceneComponentSnapshot.PushColliderComp push_collider_comp = 48;
+  }
+}

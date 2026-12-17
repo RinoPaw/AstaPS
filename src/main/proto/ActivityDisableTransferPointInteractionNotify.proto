@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+// CmdId: 20062
+message ActivityDisableTransferPointInteractionNotify {
+  Uint32Pair scene_point_pair = 1;
+  bool is_disable = 2;
+}

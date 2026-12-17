@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGGameBriefData.proto";
+
+// CmdId: 2790
+message GCGGameBriefDataNotify {
+  GCGGameBriefData gcg_brief_data = 7;
+  bool is_new_game = 11;
+}

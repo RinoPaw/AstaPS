@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_Mvm2PvpInfoOuterClass";
+
+import "Mvm2PvpMatchRecord.proto";
+
+message _Mvm2PvpInfo {
+  Mvm2PvpMatchRecord record = 2;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum SealBattleType {
+  SealBattleType_SEAL_BATTLE_KEEP_ALIVE = 0;
+  SealBattleType_SEAL_BATTLE_KILL_MONSTER = 1;
+  SealBattleType_SEAL_BATTLE_ENERGY_CHARGE = 2;
+}

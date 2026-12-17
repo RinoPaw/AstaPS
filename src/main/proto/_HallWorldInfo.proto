@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _HallWorldInfo {
+  uint64 LELJCNPGMEA = 1;
   bool is_enter_edit_mode = 2;
-  uint32 GNNMNEGOHDN = 3;
-  uint64 IGBAONPMDHF = 1;
+  uint32 slot_id = 3;
 }

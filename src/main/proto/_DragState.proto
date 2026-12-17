@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message _DragState {
+  float GEIKLMNLFBB = 4;
+  bool MNHMCGLNDCF = 7;
+  float PHINDIIIIFN = 8;
+  float EFGGGJJKBMF = 10;
+  Vector OEHCLMGGFHG = 15;
+}

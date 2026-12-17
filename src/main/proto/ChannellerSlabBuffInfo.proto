@@ -2,12 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "ChannelerSlabBuffSchemeInfo.proto";
 import "ChannellerSlabAssistInfo.proto";
+import "KLLFNNHAOHK.proto";
 
 message ChannellerSlabBuffInfo {
-  ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;
   repeated uint32 buff_id_list = 1;
-  ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;
+  KLLFNNHAOHK CFELFKMBEAP = 2;
+  KLLFNNHAOHK OEHFEPLNEJA = 3;
   repeated ChannellerSlabAssistInfo assist_info_list = 4;
 }

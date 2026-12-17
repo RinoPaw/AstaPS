@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "_ActivityAvatarInfo.proto";
 
 message _HolidayResortBattleLevelInfo {
-  repeated _ActivityAvatarInfo avatar_list = 12;
+  repeated _ActivityAvatarInfo avatar_list = 3;
 }

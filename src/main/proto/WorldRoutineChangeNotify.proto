@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "WorldRoutineInfo.proto";
+
+// CmdId: 22290
+message WorldRoutineChangeNotify {
+  WorldRoutineInfo routine_info = 2;
+  uint32 routine_type = 5;
+}

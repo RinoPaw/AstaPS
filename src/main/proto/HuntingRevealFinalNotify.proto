@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HuntingPair.proto";
+import "Vector.proto";
+
+// CmdId: 27844
+message HuntingRevealFinalNotify {
+  HuntingPair hunting_pair = 2;
+  Vector final_position = 7;
+  uint32 finished_group_id = 12;
+}

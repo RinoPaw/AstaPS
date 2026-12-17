@@ -6,8 +6,8 @@ import "MathQuaternion.proto";
 import "Vector.proto";
 
 message _FixedMoverInfo {
-  Vector IMFDIHLBFEN = 2;
-  MathQuaternion MGIHDBMCCPK = 20001;
-  Vector OHMBANGLFIJ = 1;
-  float LAIKIBMMJKD = 3;
+  Vector CDINHMFKANH = 1;
+  Vector BBEPGIAAONJ = 2;
+  float AIIHGBOHJBL = 3;
+  MathQuaternion LHMDNFLEJLL = 4;
 }

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message AbilityMixinNormalTrackObject {
+  uint32 route_id = 2;
+  uint32 PMBOPJPNGMK = 7;
+  Vector rot = 8;
+  float index = 10;
+  Vector pos = 13;
+  bool NHNPPCEPENP = 15;
+}

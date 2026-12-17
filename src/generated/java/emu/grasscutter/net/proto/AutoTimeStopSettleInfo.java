@@ -31,28 +31,28 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 2;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>bool is_new_record = 4;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
-
-    /**
      * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 EEJFHMGENNI = 3;</code>
-     * @return The eEJFHMGENNI.
+     * <code>uint32 score = 2;</code>
+     * @return The score.
      */
-    int getEEJFHMGENNI();
+    int getScore();
+
+    /**
+     * <code>uint32 CEPJKEDBPGD = 3;</code>
+     * @return The cEPJKEDBPGD.
+     */
+    int getCEPJKEDBPGD();
+
+    /**
+     * <code>bool is_new_record = 4;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
   }
   /**
    * Protobuf type {@code _AutoTimeStopSettleInfo}
@@ -96,28 +96,6 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.AutoTimeStopSettleInfo._AutoTimeStopSettleInfo.class, emu.grasscutter.net.proto.AutoTimeStopSettleInfo._AutoTimeStopSettleInfo.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 2;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 2;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 4;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
-    }
-
     public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_ = 0;
     /**
@@ -129,15 +107,37 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       return levelId_;
     }
 
-    public static final int EEJFHMGENNI_FIELD_NUMBER = 3;
-    private int eEJFHMGENNI_ = 0;
+    public static final int SCORE_FIELD_NUMBER = 2;
+    private int score_ = 0;
     /**
-     * <code>uint32 EEJFHMGENNI = 3;</code>
-     * @return The eEJFHMGENNI.
+     * <code>uint32 score = 2;</code>
+     * @return The score.
      */
     @java.lang.Override
-    public int getEEJFHMGENNI() {
-      return eEJFHMGENNI_;
+    public int getScore() {
+      return score_;
+    }
+
+    public static final int CEPJKEDBPGD_FIELD_NUMBER = 3;
+    private int cEPJKEDBPGD_ = 0;
+    /**
+     * <code>uint32 CEPJKEDBPGD = 3;</code>
+     * @return The cEPJKEDBPGD.
+     */
+    @java.lang.Override
+    public int getCEPJKEDBPGD() {
+      return cEPJKEDBPGD_;
+    }
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 4;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -160,8 +160,8 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       if (score_ != 0) {
         output.writeUInt32(2, score_);
       }
-      if (eEJFHMGENNI_ != 0) {
-        output.writeUInt32(3, eEJFHMGENNI_);
+      if (cEPJKEDBPGD_ != 0) {
+        output.writeUInt32(3, cEPJKEDBPGD_);
       }
       if (isNewRecord_ != false) {
         output.writeBool(4, isNewRecord_);
@@ -178,9 +178,9 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, score_);
       }
-      if (eEJFHMGENNI_ != 0) {
+      if (cEPJKEDBPGD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, eEJFHMGENNI_);
+          .computeUInt32Size(3, cEPJKEDBPGD_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -210,14 +210,14 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.AutoTimeStopSettleInfo._AutoTimeStopSettleInfo other = (emu.grasscutter.net.proto.AutoTimeStopSettleInfo._AutoTimeStopSettleInfo) obj;
 
-      if (getScore()
-          != other.getScore()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getEEJFHMGENNI()
-          != other.getEEJFHMGENNI()) return false;
+      if (getScore()
+          != other.getScore()) return false;
+      if (getCEPJKEDBPGD()
+          != other.getCEPJKEDBPGD()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +229,15 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getScore();
+      hash = (37 * hash) + CEPJKEDBPGD_FIELD_NUMBER;
+      hash = (53 * hash) + getCEPJKEDBPGD();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + EEJFHMGENNI_FIELD_NUMBER;
-      hash = (53 * hash) + getEEJFHMGENNI();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,10 +369,10 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        score_ = 0;
-        isNewRecord_ = false;
         levelId_ = 0;
-        eEJFHMGENNI_ = 0;
+        score_ = 0;
+        cEPJKEDBPGD_ = 0;
+        isNewRecord_ = false;
         return this;
       }
 
@@ -407,16 +407,16 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.AutoTimeStopSettleInfo._AutoTimeStopSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.score_ = score_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.levelId_ = levelId_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.score_ = score_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.cEPJKEDBPGD_ = cEPJKEDBPGD_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.eEJFHMGENNI_ = eEJFHMGENNI_;
+          result.isNewRecord_ = isNewRecord_;
         }
       }
 
@@ -432,17 +432,17 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AutoTimeStopSettleInfo._AutoTimeStopSettleInfo other) {
         if (other == emu.grasscutter.net.proto.AutoTimeStopSettleInfo._AutoTimeStopSettleInfo.getDefaultInstance()) return this;
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
-        }
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (other.getEEJFHMGENNI() != 0) {
-          setEEJFHMGENNI(other.getEEJFHMGENNI());
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
+        }
+        if (other.getCEPJKEDBPGD() != 0) {
+          setCEPJKEDBPGD(other.getCEPJKEDBPGD());
+        }
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -470,22 +470,22 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 score_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                eEJFHMGENNI_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                cEPJKEDBPGD_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -505,6 +505,38 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int score_ ;
       /**
        * <code>uint32 score = 2;</code>
@@ -522,7 +554,7 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       public Builder setScore(int value) {
 
         score_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -531,8 +563,40 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         score_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int cEPJKEDBPGD_ ;
+      /**
+       * <code>uint32 CEPJKEDBPGD = 3;</code>
+       * @return The cEPJKEDBPGD.
+       */
+      @java.lang.Override
+      public int getCEPJKEDBPGD() {
+        return cEPJKEDBPGD_;
+      }
+      /**
+       * <code>uint32 CEPJKEDBPGD = 3;</code>
+       * @param value The cEPJKEDBPGD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCEPJKEDBPGD(int value) {
+
+        cEPJKEDBPGD_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 CEPJKEDBPGD = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCEPJKEDBPGD() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        cEPJKEDBPGD_ = 0;
         onChanged();
         return this;
       }
@@ -554,7 +618,7 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -563,72 +627,8 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int eEJFHMGENNI_ ;
-      /**
-       * <code>uint32 EEJFHMGENNI = 3;</code>
-       * @return The eEJFHMGENNI.
-       */
-      @java.lang.Override
-      public int getEEJFHMGENNI() {
-        return eEJFHMGENNI_;
-      }
-      /**
-       * <code>uint32 EEJFHMGENNI = 3;</code>
-       * @param value The eEJFHMGENNI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEEJFHMGENNI(int value) {
-
-        eEJFHMGENNI_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 EEJFHMGENNI = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEEJFHMGENNI() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        eEJFHMGENNI_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -699,9 +699,9 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_AutoTimeStopSettleInfo.proto\"f\n\027_Auto" +
-      "TimeStopSettleInfo\022\r\n\005score\030\002 \001(\r\022\025\n\ris_" +
-      "new_record\030\004 \001(\010\022\020\n\010level_id\030\001 \001(\r\022\023\n\013EE" +
-      "JFHMGENNI\030\003 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "TimeStopSettleInfo\022\020\n\010level_id\030\001 \001(\r\022\r\n\005" +
+      "score\030\002 \001(\r\022\023\n\013CEPJKEDBPGD\030\003 \001(\r\022\025\n\ris_n" +
+      "ew_record\030\004 \001(\010B\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +713,7 @@ public final class AutoTimeStopSettleInfo extends com.google.protobuf.GeneratedF
     internal_static__AutoTimeStopSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AutoTimeStopSettleInfo_descriptor,
-        new java.lang.String[] { "Score", "IsNewRecord", "LevelId", "EEJFHMGENNI", });
+        new java.lang.String[] { "LevelId", "Score", "CEPJKEDBPGD", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

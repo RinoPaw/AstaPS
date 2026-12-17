@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 4437
 message HomeAvatarCostumeChangeNotify {
-  uint32 avatar_id = 2;
-  uint32 costume_id = 4;
+  uint32 avatar_id = 1;
+  uint32 costume_id = 12;
 }

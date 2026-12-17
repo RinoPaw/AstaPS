@@ -31,12 +31,16 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_new = 8;</code>
+     * <code>bool is_new = 12;</code>
      * @return The isNew.
      */
     boolean getIsNew();
   }
   /**
+   * <pre>
+   * CmdId: 21990
+   * </pre>
+   *
    * Protobuf type {@code GachaSimpleInfoNotify}
    */
   public static final class GachaSimpleInfoNotify extends
@@ -78,10 +82,10 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.GachaSimpleInfoNotifyOuterClass.GachaSimpleInfoNotify.class, emu.grasscutter.net.proto.GachaSimpleInfoNotifyOuterClass.GachaSimpleInfoNotify.Builder.class);
     }
 
-    public static final int IS_NEW_FIELD_NUMBER = 8;
+    public static final int IS_NEW_FIELD_NUMBER = 12;
     private boolean isNew_ = false;
     /**
-     * <code>bool is_new = 8;</code>
+     * <code>bool is_new = 12;</code>
      * @return The isNew.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isNew_ != false) {
-        output.writeBool(8, isNew_);
+        output.writeBool(12, isNew_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
       int size = 0;
       if (isNew_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isNew_);
+          .computeBoolSize(12, isNew_);
       }
       return size;
     }
@@ -252,6 +256,10 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21990
+     * </pre>
+     *
      * Protobuf type {@code GachaSimpleInfoNotify}
      */
     public static final class Builder extends
@@ -363,11 +371,11 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 96: {
                 isNew_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +395,7 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
 
       private boolean isNew_ ;
       /**
-       * <code>bool is_new = 8;</code>
+       * <code>bool is_new = 12;</code>
        * @return The isNew.
        */
       @java.lang.Override
@@ -395,7 +403,7 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
         return isNew_;
       }
       /**
-       * <code>bool is_new = 8;</code>
+       * <code>bool is_new = 12;</code>
        * @param value The isNew to set.
        * @return This builder for chaining.
        */
@@ -407,7 +415,7 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool is_new = 8;</code>
+       * <code>bool is_new = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNew() {
@@ -483,7 +491,7 @@ public final class GachaSimpleInfoNotifyOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033GachaSimpleInfoNotify.proto\"\'\n\025GachaSi" +
-      "mpleInfoNotify\022\016\n\006is_new\030\010 \001(\010B\033\n\031emu.gr" +
+      "mpleInfoNotify\022\016\n\006is_new\030\014 \001(\010B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

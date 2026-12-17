@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "MaterilaInfo.proto";
 
+// CmdId: 3980
 message DestroyMaterialReq {
-  repeated MaterilaInfo material_list = 14;
+  repeated MaterilaInfo material_list = 10;
 }

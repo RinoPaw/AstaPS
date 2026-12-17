@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondDefaultActiveRoleStatusConfig.proto";
+
+message _RoleStatusDutyExtra {
+  repeated BeyondDefaultActiveRoleStatusConfig AFJJHLPFDML = 1;
+}

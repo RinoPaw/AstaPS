@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 8155
 message ExitTransPointRegionNotify {
-  uint32 point_id = 2;
-  uint32 scene_id = 8;
+  uint32 scene_id = 4;
+  uint32 point_id = 5;
 }

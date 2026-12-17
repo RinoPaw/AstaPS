@@ -13,8 +13,8 @@ import emu.grasscutter.game.player.TeamManager;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.BeyondAvatarCostumeDataNotifyOuterClass.BeyondAvatarCostumeDataNotify;
-import emu.grasscutter.net.proto.HJAACFCDPDEOuterClass.HJAACFCDPDE;
-import emu.grasscutter.net.proto.NJCGFHDEGGOOuterClass.NJCGFHDEGGO;
+import emu.grasscutter.net.proto.BeyondChangeHallAvatarReqOuterClass.BeyondChangeHallAvatarReq;
+import emu.grasscutter.net.proto.BeyondChangeHallAvatarRspOuterClass.BeyondChangeHallAvatarRsp;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.game.GameSession;
@@ -53,9 +53,9 @@ final class BeyondAvatarSystemTest {
     }
 
     @Test
-    void capturedCharacterChangeSelectsAnOwnedAvatarAndRepliesWithItsGuid() throws Exception {
-        byte[] request = HexFormat.of().parseHex("78b9808080b08901");
-        long guid = HJAACFCDPDE.parseFrom(request).getMLCOHNLKLIK();
+    void characterChangeSelectsAnOwnedAvatarAndRepliesWithItsGuid() throws Exception {
+        byte[] request = HexFormat.of().parseHex("38b9808080b08901");
+        long guid = BeyondChangeHallAvatarReq.parseFrom(request).getAvatarGuid();
         player.storage.getAvatars().put(123, new RecordingAvatar(123, guid));
         player.setSceneId(3);
         var packets = new ArrayList<BasePacket>();
@@ -73,11 +73,11 @@ final class BeyondAvatarSystemTest {
                         PacketHead.newBuilder().setClientSequenceId(29229).build().toByteArray(),
                         request);
         var packet = packets.getFirst();
-        assertEquals(26780, packet.getOpcode());
+        assertEquals(3615, packet.getOpcode());
         assertEquals(29229, PacketHead.parseFrom(packet.getHeader()).getClientSequenceId());
-        var reply = NJCGFHDEGGO.parseFrom(packet.getData());
+        var reply = BeyondChangeHallAvatarRsp.parseFrom(packet.getData());
         assertEquals(0, reply.getRetcode());
-        assertEquals(guid, reply.getMLCOHNLKLIK());
+        assertEquals(guid, reply.getAvatarGuid());
         assertEquals(guid, player.getBeyondAvatarGuid());
         assertEquals(1, player.saves);
         assertFalse(player.isBeyondPartyActive());
@@ -135,7 +135,7 @@ final class BeyondAvatarSystemTest {
             assertEquals(outfit, BeyondAvatarSystem.outfit(reloaded));
         }
         var packet = new PacketBeyondAvatarCostumeDataNotify(player);
-        assertEquals(24800, packet.getOpcode());
+        assertEquals(26274, packet.getOpcode());
         var data = BeyondAvatarCostumeDataNotify.parseFrom(packet.getData());
         assertEquals(2, data.getAvatarDataListCount());
         assertTrue(

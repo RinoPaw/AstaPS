@@ -5,7 +5,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.Player.SceneLoadState;
 import java.util.List;
 
-/** Single-player native entry driven by 7.2 LeyLineChallengeEnterReq (CmdId 20391). */
+/** Single-player native entry driven by the generated LeyLineChallengeEnterReq. */
 public final class StygianNativeEntry {
     private StygianNativeEntry() {}
 

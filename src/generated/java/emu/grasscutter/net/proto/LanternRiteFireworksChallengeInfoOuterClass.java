@@ -31,6 +31,12 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 challenge_id = 1;</code>
+     * @return The challengeId.
+     */
+    int getChallengeId();
+
+    /**
      * <code>uint32 best_score = 2;</code>
      * @return The bestScore.
      */
@@ -41,12 +47,6 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
      * @return The isFullScore.
      */
     boolean getIsFullScore();
-
-    /**
-     * <code>uint32 challenge_id = 1;</code>
-     * @return The challengeId.
-     */
-    int getChallengeId();
   }
   /**
    * Protobuf type {@code LanternRiteFireworksChallengeInfo}
@@ -90,6 +90,17 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
               emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.class, emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.Builder.class);
     }
 
+    public static final int CHALLENGE_ID_FIELD_NUMBER = 1;
+    private int challengeId_ = 0;
+    /**
+     * <code>uint32 challenge_id = 1;</code>
+     * @return The challengeId.
+     */
+    @java.lang.Override
+    public int getChallengeId() {
+      return challengeId_;
+    }
+
     public static final int BEST_SCORE_FIELD_NUMBER = 2;
     private int bestScore_ = 0;
     /**
@@ -110,17 +121,6 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
     @java.lang.Override
     public boolean getIsFullScore() {
       return isFullScore_;
-    }
-
-    public static final int CHALLENGE_ID_FIELD_NUMBER = 1;
-    private int challengeId_ = 0;
-    /**
-     * <code>uint32 challenge_id = 1;</code>
-     * @return The challengeId.
-     */
-    @java.lang.Override
-    public int getChallengeId() {
-      return challengeId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
       }
       emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo other = (emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo) obj;
 
+      if (getChallengeId()
+          != other.getChallengeId()) return false;
       if (getBestScore()
           != other.getBestScore()) return false;
       if (getIsFullScore()
           != other.getIsFullScore()) return false;
-      if (getChallengeId()
-          != other.getChallengeId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CHALLENGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getChallengeId();
       hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getBestScore();
       hash = (37 * hash) + IS_FULL_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFullScore());
-      hash = (37 * hash) + CHALLENGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getChallengeId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        challengeId_ = 0;
         bestScore_ = 0;
         isFullScore_ = false;
-        challengeId_ = 0;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
       private void buildPartial0(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bestScore_ = bestScore_;
+          result.challengeId_ = challengeId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isFullScore_ = isFullScore_;
+          result.bestScore_ = bestScore_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.challengeId_ = challengeId_;
+          result.isFullScore_ = isFullScore_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo other) {
         if (other == emu.grasscutter.net.proto.LanternRiteFireworksChallengeInfoOuterClass.LanternRiteFireworksChallengeInfo.getDefaultInstance()) return this;
+        if (other.getChallengeId() != 0) {
+          setChallengeId(other.getChallengeId());
+        }
         if (other.getBestScore() != 0) {
           setBestScore(other.getBestScore());
         }
         if (other.getIsFullScore() != false) {
           setIsFullScore(other.getIsFullScore());
-        }
-        if (other.getChallengeId() != 0) {
-          setChallengeId(other.getChallengeId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,17 +435,17 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
                 break;
               case 8: {
                 challengeId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isFullScore_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,6 +465,38 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
       }
       private int bitField0_;
 
+      private int challengeId_ ;
+      /**
+       * <code>uint32 challenge_id = 1;</code>
+       * @return The challengeId.
+       */
+      @java.lang.Override
+      public int getChallengeId() {
+        return challengeId_;
+      }
+      /**
+       * <code>uint32 challenge_id = 1;</code>
+       * @param value The challengeId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChallengeId(int value) {
+
+        challengeId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 challenge_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChallengeId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        challengeId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int bestScore_ ;
       /**
        * <code>uint32 best_score = 2;</code>
@@ -482,7 +514,7 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
       public Builder setBestScore(int value) {
 
         bestScore_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -491,7 +523,7 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearBestScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         bestScore_ = 0;
         onChanged();
         return this;
@@ -514,7 +546,7 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
       public Builder setIsFullScore(boolean value) {
 
         isFullScore_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -523,40 +555,8 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearIsFullScore() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isFullScore_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int challengeId_ ;
-      /**
-       * <code>uint32 challenge_id = 1;</code>
-       * @return The challengeId.
-       */
-      @java.lang.Override
-      public int getChallengeId() {
-        return challengeId_;
-      }
-      /**
-       * <code>uint32 challenge_id = 1;</code>
-       * @param value The challengeId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChallengeId(int value) {
-
-        challengeId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 challenge_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChallengeId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        challengeId_ = 0;
+        isFullScore_ = false;
         onChanged();
         return this;
       }
@@ -627,9 +627,9 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
   static {
     java.lang.String[] descriptorData = {
       "\n\'LanternRiteFireworksChallengeInfo.prot" +
-      "o\"d\n!LanternRiteFireworksChallengeInfo\022\022" +
-      "\n\nbest_score\030\002 \001(\r\022\025\n\ris_full_score\030\003 \001(" +
-      "\010\022\024\n\014challenge_id\030\001 \001(\rB\033\n\031emu.grasscutt" +
+      "o\"d\n!LanternRiteFireworksChallengeInfo\022\024" +
+      "\n\014challenge_id\030\001 \001(\r\022\022\n\nbest_score\030\002 \001(\r" +
+      "\022\025\n\ris_full_score\030\003 \001(\010B\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -641,7 +641,7 @@ public final class LanternRiteFireworksChallengeInfoOuterClass extends com.googl
     internal_static_LanternRiteFireworksChallengeInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LanternRiteFireworksChallengeInfo_descriptor,
-        new java.lang.String[] { "BestScore", "IsFullScore", "ChallengeId", });
+        new java.lang.String[] { "ChallengeId", "BestScore", "IsFullScore", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

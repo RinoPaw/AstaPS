@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalMirrorChipTemplateData.proto";
+import "BeyondLocalMirrorChipTrialDataData.proto";
+
+message BeyondLocalArchiveMirrorChipCollection {
+  repeated BeyondLocalMirrorChipTemplateData template_list = 1;
+  repeated BeyondLocalMirrorChipTrialDataData trial_data_list = 2;
+}

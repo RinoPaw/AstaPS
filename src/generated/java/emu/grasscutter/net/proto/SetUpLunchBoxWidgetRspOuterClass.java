@@ -31,27 +31,31 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.LunchBoxData lunch_box_data = 12;</code>
+     * <code>.LunchBoxData lunch_box_data = 7;</code>
      * @return Whether the lunchBoxData field is set.
      */
     boolean hasLunchBoxData();
     /**
-     * <code>.LunchBoxData lunch_box_data = 12;</code>
+     * <code>.LunchBoxData lunch_box_data = 7;</code>
      * @return The lunchBoxData.
      */
     emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData getLunchBoxData();
     /**
-     * <code>.LunchBoxData lunch_box_data = 12;</code>
+     * <code>.LunchBoxData lunch_box_data = 7;</code>
      */
     emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder getLunchBoxDataOrBuilder();
 
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 23096
+   * </pre>
+   *
    * Protobuf type {@code SetUpLunchBoxWidgetRsp}
    */
   public static final class SetUpLunchBoxWidgetRsp extends
@@ -94,10 +98,10 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int LUNCH_BOX_DATA_FIELD_NUMBER = 12;
+    public static final int LUNCH_BOX_DATA_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData lunchBoxData_;
     /**
-     * <code>.LunchBoxData lunch_box_data = 12;</code>
+     * <code>.LunchBoxData lunch_box_data = 7;</code>
      * @return Whether the lunchBoxData field is set.
      */
     @java.lang.Override
@@ -105,7 +109,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.LunchBoxData lunch_box_data = 12;</code>
+     * <code>.LunchBoxData lunch_box_data = 7;</code>
      * @return The lunchBoxData.
      */
     @java.lang.Override
@@ -113,17 +117,17 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
       return lunchBoxData_ == null ? emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
     }
     /**
-     * <code>.LunchBoxData lunch_box_data = 12;</code>
+     * <code>.LunchBoxData lunch_box_data = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder getLunchBoxDataOrBuilder() {
       return lunchBoxData_ == null ? emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 9;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 9;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -145,23 +149,23 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(9, retcode_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getLunchBoxData());
+        output.writeMessage(7, getLunchBoxData());
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(11, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, retcode_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getLunchBoxData());
+          .computeMessageSize(7, getLunchBoxData());
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -309,6 +313,10 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23096
+     * </pre>
+     *
      * Protobuf type {@code SetUpLunchBoxWidgetRsp}
      */
     public static final class Builder extends
@@ -442,18 +450,18 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 72: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 98: {
+              case 58: {
                 input.readMessage(
                     internalGetLunchBoxDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
+              } // case 58
+              case 88: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +483,14 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder> lunchBoxDataBuilder_;
       /**
-       * <code>.LunchBoxData lunch_box_data = 12;</code>
+       * <code>.LunchBoxData lunch_box_data = 7;</code>
        * @return Whether the lunchBoxData field is set.
        */
       public boolean hasLunchBoxData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 12;</code>
+       * <code>.LunchBoxData lunch_box_data = 7;</code>
        * @return The lunchBoxData.
        */
       public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData getLunchBoxData() {
@@ -493,7 +501,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 12;</code>
+       * <code>.LunchBoxData lunch_box_data = 7;</code>
        */
       public Builder setLunchBoxData(emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData value) {
         if (lunchBoxDataBuilder_ == null) {
@@ -507,7 +515,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 12;</code>
+       * <code>.LunchBoxData lunch_box_data = 7;</code>
        */
       public Builder setLunchBoxData(
           emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder builderForValue) {
@@ -521,7 +529,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 12;</code>
+       * <code>.LunchBoxData lunch_box_data = 7;</code>
        */
       public Builder mergeLunchBoxData(emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData value) {
         if (lunchBoxDataBuilder_ == null) {
@@ -542,7 +550,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 12;</code>
+       * <code>.LunchBoxData lunch_box_data = 7;</code>
        */
       public Builder clearLunchBoxData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +563,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 12;</code>
+       * <code>.LunchBoxData lunch_box_data = 7;</code>
        */
       public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder getLunchBoxDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +571,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
         return internalGetLunchBoxDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 12;</code>
+       * <code>.LunchBoxData lunch_box_data = 7;</code>
        */
       public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder getLunchBoxDataOrBuilder() {
         if (lunchBoxDataBuilder_ != null) {
@@ -574,7 +582,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 12;</code>
+       * <code>.LunchBoxData lunch_box_data = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder> 
@@ -592,7 +600,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -600,7 +608,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -612,7 +620,7 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>int32 retcode = 9;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -689,8 +697,8 @@ public final class SetUpLunchBoxWidgetRspOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034SetUpLunchBoxWidgetRsp.proto\032\022LunchBox" +
       "Data.proto\"P\n\026SetUpLunchBoxWidgetRsp\022%\n\016" +
-      "lunch_box_data\030\014 \001(\0132\r.LunchBoxData\022\017\n\007r" +
-      "etcode\030\t \001(\005B\033\n\031emu.grasscutter.net.prot" +
+      "lunch_box_data\030\007 \001(\0132\r.LunchBoxData\022\017\n\007r" +
+      "etcode\030\013 \001(\005B\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

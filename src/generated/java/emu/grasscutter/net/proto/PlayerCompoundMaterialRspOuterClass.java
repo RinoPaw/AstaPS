@@ -31,27 +31,31 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.CompoundQueueData compound_que_data = 11;</code>
+     * <code>.CompoundQueueData compound_que_data = 4;</code>
      * @return Whether the compoundQueData field is set.
      */
     boolean hasCompoundQueData();
     /**
-     * <code>.CompoundQueueData compound_que_data = 11;</code>
+     * <code>.CompoundQueueData compound_que_data = 4;</code>
      * @return The compoundQueData.
      */
     emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData getCompoundQueData();
     /**
-     * <code>.CompoundQueueData compound_que_data = 11;</code>
+     * <code>.CompoundQueueData compound_que_data = 4;</code>
      */
     emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder getCompoundQueDataOrBuilder();
 
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 21953
+   * </pre>
+   *
    * Protobuf type {@code PlayerCompoundMaterialRsp}
    */
   public static final class PlayerCompoundMaterialRsp extends
@@ -94,10 +98,10 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
     }
 
     private int bitField0_;
-    public static final int COMPOUND_QUE_DATA_FIELD_NUMBER = 11;
+    public static final int COMPOUND_QUE_DATA_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData compoundQueData_;
     /**
-     * <code>.CompoundQueueData compound_que_data = 11;</code>
+     * <code>.CompoundQueueData compound_que_data = 4;</code>
      * @return Whether the compoundQueData field is set.
      */
     @java.lang.Override
@@ -105,7 +109,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.CompoundQueueData compound_que_data = 11;</code>
+     * <code>.CompoundQueueData compound_que_data = 4;</code>
      * @return The compoundQueData.
      */
     @java.lang.Override
@@ -113,17 +117,17 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
       return compoundQueData_ == null ? emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.getDefaultInstance() : compoundQueData_;
     }
     /**
-     * <code>.CompoundQueueData compound_que_data = 11;</code>
+     * <code>.CompoundQueueData compound_que_data = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder getCompoundQueDataOrBuilder() {
       return compoundQueData_ == null ? emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.getDefaultInstance() : compoundQueData_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 8;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -145,23 +149,23 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getCompoundQueData());
+        output.writeMessage(4, getCompoundQueData());
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getCompoundQueData());
+          .computeMessageSize(4, getCompoundQueData());
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
       }
       return size;
     }
@@ -309,6 +313,10 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21953
+     * </pre>
+     *
      * Protobuf type {@code PlayerCompoundMaterialRsp}
      */
     public static final class Builder extends
@@ -442,18 +450,18 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 64: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 90: {
+              case 34: {
                 input.readMessage(
                     internalGetCompoundQueDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
+              } // case 34
+              case 96: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +483,14 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder> compoundQueDataBuilder_;
       /**
-       * <code>.CompoundQueueData compound_que_data = 11;</code>
+       * <code>.CompoundQueueData compound_que_data = 4;</code>
        * @return Whether the compoundQueData field is set.
        */
       public boolean hasCompoundQueData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.CompoundQueueData compound_que_data = 11;</code>
+       * <code>.CompoundQueueData compound_que_data = 4;</code>
        * @return The compoundQueData.
        */
       public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData getCompoundQueData() {
@@ -493,7 +501,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.CompoundQueueData compound_que_data = 11;</code>
+       * <code>.CompoundQueueData compound_que_data = 4;</code>
        */
       public Builder setCompoundQueData(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData value) {
         if (compoundQueDataBuilder_ == null) {
@@ -507,7 +515,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.CompoundQueueData compound_que_data = 11;</code>
+       * <code>.CompoundQueueData compound_que_data = 4;</code>
        */
       public Builder setCompoundQueData(
           emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder builderForValue) {
@@ -521,7 +529,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.CompoundQueueData compound_que_data = 11;</code>
+       * <code>.CompoundQueueData compound_que_data = 4;</code>
        */
       public Builder mergeCompoundQueData(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData value) {
         if (compoundQueDataBuilder_ == null) {
@@ -542,7 +550,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.CompoundQueueData compound_que_data = 11;</code>
+       * <code>.CompoundQueueData compound_que_data = 4;</code>
        */
       public Builder clearCompoundQueData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +563,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.CompoundQueueData compound_que_data = 11;</code>
+       * <code>.CompoundQueueData compound_que_data = 4;</code>
        */
       public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder getCompoundQueDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +571,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
         return internalGetCompoundQueDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CompoundQueueData compound_que_data = 11;</code>
+       * <code>.CompoundQueueData compound_que_data = 4;</code>
        */
       public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder getCompoundQueDataOrBuilder() {
         if (compoundQueDataBuilder_ != null) {
@@ -574,7 +582,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.CompoundQueueData compound_que_data = 11;</code>
+       * <code>.CompoundQueueData compound_que_data = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder> 
@@ -592,7 +600,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -600,7 +608,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -612,7 +620,7 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -689,8 +697,8 @@ public final class PlayerCompoundMaterialRspOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037PlayerCompoundMaterialRsp.proto\032\027Compo" +
       "undQueueData.proto\"[\n\031PlayerCompoundMate" +
-      "rialRsp\022-\n\021compound_que_data\030\013 \001(\0132\022.Com" +
-      "poundQueueData\022\017\n\007retcode\030\010 \001(\005B\033\n\031emu.g" +
+      "rialRsp\022-\n\021compound_que_data\030\004 \001(\0132\022.Com" +
+      "poundQueueData\022\017\n\007retcode\030\014 \001(\005B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

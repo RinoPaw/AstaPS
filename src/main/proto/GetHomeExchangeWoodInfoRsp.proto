@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeExchangeWoodInfo.proto";
+
+// CmdId: 4732
+message GetHomeExchangeWoodInfoRsp {
+  repeated HomeExchangeWoodInfo wood_info_list = 3;
+  int32 retcode = 12;
+}

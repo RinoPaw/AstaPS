@@ -31,12 +31,16 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 bargain_id = 12;</code>
+     * <code>uint32 bargain_id = 7;</code>
      * @return The bargainId.
      */
     int getBargainId();
   }
   /**
+   * <pre>
+   * CmdId: 1809
+   * </pre>
+   *
    * Protobuf type {@code GetBargainDataReq}
    */
   public static final class GetBargainDataReq extends
@@ -78,10 +82,10 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.GetBargainDataReqOuterClass.GetBargainDataReq.class, emu.grasscutter.net.proto.GetBargainDataReqOuterClass.GetBargainDataReq.Builder.class);
     }
 
-    public static final int BARGAIN_ID_FIELD_NUMBER = 12;
+    public static final int BARGAIN_ID_FIELD_NUMBER = 7;
     private int bargainId_ = 0;
     /**
-     * <code>uint32 bargain_id = 12;</code>
+     * <code>uint32 bargain_id = 7;</code>
      * @return The bargainId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (bargainId_ != 0) {
-        output.writeUInt32(12, bargainId_);
+        output.writeUInt32(7, bargainId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (bargainId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, bargainId_);
+          .computeUInt32Size(7, bargainId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1809
+     * </pre>
+     *
      * Protobuf type {@code GetBargainDataReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 56: {
                 bargainId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
 
       private int bargainId_ ;
       /**
-       * <code>uint32 bargain_id = 12;</code>
+       * <code>uint32 bargain_id = 7;</code>
        * @return The bargainId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
         return bargainId_;
       }
       /**
-       * <code>uint32 bargain_id = 12;</code>
+       * <code>uint32 bargain_id = 7;</code>
        * @param value The bargainId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 bargain_id = 12;</code>
+       * <code>uint32 bargain_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearBargainId() {
@@ -482,7 +490,7 @@ public final class GetBargainDataReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027GetBargainDataReq.proto\"\'\n\021GetBargainD" +
-      "ataReq\022\022\n\nbargain_id\030\014 \001(\rB\033\n\031emu.grassc" +
+      "ataReq\022\022\n\nbargain_id\030\007 \001(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,10 +31,10 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_open = 3;</code>
-     * @return The isOpen.
+     * <code>uint32 minigame_id = 1;</code>
+     * @return The minigameId.
      */
-    boolean getIsOpen();
+    int getMinigameId();
 
     /**
      * <code>uint32 open_time = 2;</code>
@@ -43,10 +43,10 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
     int getOpenTime();
 
     /**
-     * <code>uint32 minigame_id = 1;</code>
-     * @return The minigameId.
+     * <code>bool is_open = 3;</code>
+     * @return The isOpen.
      */
-    int getMinigameId();
+    boolean getIsOpen();
 
     /**
      * <code>.FleurFairBalloonInfo balloon_info = 11;</code>
@@ -181,15 +181,15 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
           detailCase_);
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 3;
-    private boolean isOpen_ = false;
+    public static final int MINIGAME_ID_FIELD_NUMBER = 1;
+    private int minigameId_ = 0;
     /**
-     * <code>bool is_open = 3;</code>
-     * @return The isOpen.
+     * <code>uint32 minigame_id = 1;</code>
+     * @return The minigameId.
      */
     @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
+    public int getMinigameId() {
+      return minigameId_;
     }
 
     public static final int OPEN_TIME_FIELD_NUMBER = 2;
@@ -203,15 +203,15 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
       return openTime_;
     }
 
-    public static final int MINIGAME_ID_FIELD_NUMBER = 1;
-    private int minigameId_ = 0;
+    public static final int IS_OPEN_FIELD_NUMBER = 3;
+    private boolean isOpen_ = false;
     /**
-     * <code>uint32 minigame_id = 1;</code>
-     * @return The minigameId.
+     * <code>bool is_open = 3;</code>
+     * @return The isOpen.
      */
     @java.lang.Override
-    public int getMinigameId() {
-      return minigameId_;
+    public boolean getIsOpen() {
+      return isOpen_;
     }
 
     public static final int BALLOON_INFO_FIELD_NUMBER = 11;
@@ -391,12 +391,12 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo other = (emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo) obj;
 
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (getMinigameId()
           != other.getMinigameId()) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
         case 11:
@@ -425,13 +425,13 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MINIGAME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMinigameId();
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
-      hash = (37 * hash) + MINIGAME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMinigameId();
       switch (detailCase_) {
         case 11:
           hash = (37 * hash) + BALLOON_INFO_FIELD_NUMBER;
@@ -579,9 +579,9 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isOpen_ = false;
-        openTime_ = 0;
         minigameId_ = 0;
+        openTime_ = 0;
+        isOpen_ = false;
         if (balloonInfoBuilder_ != null) {
           balloonInfoBuilder_.clear();
         }
@@ -628,13 +628,13 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.minigameId_ = minigameId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.openTime_ = openTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.minigameId_ = minigameId_;
+          result.isOpen_ = isOpen_;
         }
       }
 
@@ -667,14 +667,14 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo other) {
         if (other == emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo.getDefaultInstance()) return this;
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
+        if (other.getMinigameId() != 0) {
+          setMinigameId(other.getMinigameId());
         }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
         }
-        if (other.getMinigameId() != 0) {
-          setMinigameId(other.getMinigameId());
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
         }
         switch (other.getDetailCase()) {
           case BALLOON_INFO: {
@@ -719,7 +719,7 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 minigameId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -729,7 +729,7 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
               } // case 16
               case 24: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 90: {
@@ -785,34 +785,34 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
 
       private int bitField0_;
 
-      private boolean isOpen_ ;
+      private int minigameId_ ;
       /**
-       * <code>bool is_open = 3;</code>
-       * @return The isOpen.
+       * <code>uint32 minigame_id = 1;</code>
+       * @return The minigameId.
        */
       @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
+      public int getMinigameId() {
+        return minigameId_;
       }
       /**
-       * <code>bool is_open = 3;</code>
-       * @param value The isOpen to set.
+       * <code>uint32 minigame_id = 1;</code>
+       * @param value The minigameId to set.
        * @return This builder for chaining.
        */
-      public Builder setIsOpen(boolean value) {
+      public Builder setMinigameId(int value) {
 
-        isOpen_ = value;
+        minigameId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_open = 3;</code>
+       * <code>uint32 minigame_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsOpen() {
+      public Builder clearMinigameId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        isOpen_ = false;
+        minigameId_ = 0;
         onChanged();
         return this;
       }
@@ -849,34 +849,34 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private int minigameId_ ;
+      private boolean isOpen_ ;
       /**
-       * <code>uint32 minigame_id = 1;</code>
-       * @return The minigameId.
+       * <code>bool is_open = 3;</code>
+       * @return The isOpen.
        */
       @java.lang.Override
-      public int getMinigameId() {
-        return minigameId_;
+      public boolean getIsOpen() {
+        return isOpen_;
       }
       /**
-       * <code>uint32 minigame_id = 1;</code>
-       * @param value The minigameId to set.
+       * <code>bool is_open = 3;</code>
+       * @param value The isOpen to set.
        * @return This builder for chaining.
        */
-      public Builder setMinigameId(int value) {
+      public Builder setIsOpen(boolean value) {
 
-        minigameId_ = value;
+        isOpen_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 minigame_id = 1;</code>
+       * <code>bool is_open = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMinigameId() {
+      public Builder clearIsOpen() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        minigameId_ = 0;
+        isOpen_ = false;
         onChanged();
         return this;
       }
@@ -1369,8 +1369,8 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
       "\n\033FleurFairMinigameInfo.proto\032\032FleurFair" +
       "BalloonInfo.proto\032\027FleurFairFallInfo.pro" +
       "to\032\034FleurFairMusicGameInfo.proto\"\341\001\n\025Fle" +
-      "urFairMinigameInfo\022\017\n\007is_open\030\003 \001(\010\022\021\n\to" +
-      "pen_time\030\002 \001(\r\022\023\n\013minigame_id\030\001 \001(\r\022-\n\014b" +
+      "urFairMinigameInfo\022\023\n\013minigame_id\030\001 \001(\r\022" +
+      "\021\n\topen_time\030\002 \001(\r\022\017\n\007is_open\030\003 \001(\010\022-\n\014b" +
       "alloon_info\030\013 \001(\0132\025.FleurFairBalloonInfo" +
       "H\000\022\'\n\tfall_info\030\014 \001(\0132\022.FleurFairFallInf" +
       "oH\000\022-\n\nmusic_info\030\r \001(\0132\027.FleurFairMusic" +
@@ -1389,7 +1389,7 @@ public final class FleurFairMinigameInfoOuterClass extends com.google.protobuf.G
     internal_static_FleurFairMinigameInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FleurFairMinigameInfo_descriptor,
-        new java.lang.String[] { "IsOpen", "OpenTime", "MinigameId", "BalloonInfo", "FallInfo", "MusicInfo", "Detail", });
+        new java.lang.String[] { "MinigameId", "OpenTime", "IsOpen", "BalloonInfo", "FallInfo", "MusicInfo", "Detail", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.FleurFairBalloonInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.FleurFairFallInfoOuterClass.getDescriptor();

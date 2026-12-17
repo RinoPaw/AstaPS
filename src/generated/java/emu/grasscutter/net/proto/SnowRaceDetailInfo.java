@@ -31,25 +31,25 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-     * @return Whether the nFFJFIEHDLH field is set.
+     * <code>uint32 GPDHJPIOPCJ = 2;</code>
+     * @return The gPDHJPIOPCJ.
      */
-    boolean hasNFFJFIEHDLH();
-    /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-     * @return The nFFJFIEHDLH.
-     */
-    emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK getNFFJFIEHDLH();
-    /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-     */
-    emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder getNFFJFIEHDLHOrBuilder();
+    int getGPDHJPIOPCJ();
 
     /**
-     * <code>uint32 EHDNIFLECDH = 20001;</code>
-     * @return The eHDNIFLECDH.
+     * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+     * @return Whether the dGMMOHENCKK field is set.
      */
-    int getEHDNIFLECDH();
+    boolean hasDGMMOHENCKK();
+    /**
+     * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+     * @return The dGMMOHENCKK.
+     */
+    emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK getDGMMOHENCKK();
+    /**
+     * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+     */
+    emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGKOrBuilder getDGMMOHENCKKOrBuilder();
   }
   /**
    * Protobuf type {@code _SnowRaceDetailInfo}
@@ -94,41 +94,41 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
-    public static final int NFFJFIEHDLH_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK nFFJFIEHDLH_;
+    public static final int GPDHJPIOPCJ_FIELD_NUMBER = 2;
+    private int gPDHJPIOPCJ_ = 0;
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-     * @return Whether the nFFJFIEHDLH field is set.
+     * <code>uint32 GPDHJPIOPCJ = 2;</code>
+     * @return The gPDHJPIOPCJ.
      */
     @java.lang.Override
-    public boolean hasNFFJFIEHDLH() {
+    public int getGPDHJPIOPCJ() {
+      return gPDHJPIOPCJ_;
+    }
+
+    public static final int DGMMOHENCKK_FIELD_NUMBER = 12;
+    private emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK dGMMOHENCKK_;
+    /**
+     * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+     * @return Whether the dGMMOHENCKK field is set.
+     */
+    @java.lang.Override
+    public boolean hasDGMMOHENCKK() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-     * @return The nFFJFIEHDLH.
+     * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+     * @return The dGMMOHENCKK.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK getNFFJFIEHDLH() {
-      return nFFJFIEHDLH_ == null ? emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.getDefaultInstance() : nFFJFIEHDLH_;
+    public emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK getDGMMOHENCKK() {
+      return dGMMOHENCKK_ == null ? emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.getDefaultInstance() : dGMMOHENCKK_;
     }
     /**
-     * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
+     * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder getNFFJFIEHDLHOrBuilder() {
-      return nFFJFIEHDLH_ == null ? emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.getDefaultInstance() : nFFJFIEHDLH_;
-    }
-
-    public static final int EHDNIFLECDH_FIELD_NUMBER = 20001;
-    private int eHDNIFLECDH_ = 0;
-    /**
-     * <code>uint32 EHDNIFLECDH = 20001;</code>
-     * @return The eHDNIFLECDH.
-     */
-    @java.lang.Override
-    public int getEHDNIFLECDH() {
-      return eHDNIFLECDH_;
+    public emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGKOrBuilder getDGMMOHENCKKOrBuilder() {
+      return dGMMOHENCKK_ == null ? emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.getDefaultInstance() : dGMMOHENCKK_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -145,23 +145,23 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getNFFJFIEHDLH());
+      if (gPDHJPIOPCJ_ != 0) {
+        output.writeUInt32(2, gPDHJPIOPCJ_);
       }
-      if (eHDNIFLECDH_ != 0) {
-        output.writeUInt32(20001, eHDNIFLECDH_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(12, getDGMMOHENCKK());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (gPDHJPIOPCJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, gPDHJPIOPCJ_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getNFFJFIEHDLH());
-      }
-      if (eHDNIFLECDH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, eHDNIFLECDH_);
+          .computeMessageSize(12, getDGMMOHENCKK());
       }
       return size;
     }
@@ -187,13 +187,13 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       }
       emu.grasscutter.net.proto.SnowRaceDetailInfo._SnowRaceDetailInfo other = (emu.grasscutter.net.proto.SnowRaceDetailInfo._SnowRaceDetailInfo) obj;
 
-      if (hasNFFJFIEHDLH() != other.hasNFFJFIEHDLH()) return false;
-      if (hasNFFJFIEHDLH()) {
-        if (!getNFFJFIEHDLH()
-            .equals(other.getNFFJFIEHDLH())) return false;
+      if (getGPDHJPIOPCJ()
+          != other.getGPDHJPIOPCJ()) return false;
+      if (hasDGMMOHENCKK() != other.hasDGMMOHENCKK()) return false;
+      if (hasDGMMOHENCKK()) {
+        if (!getDGMMOHENCKK()
+            .equals(other.getDGMMOHENCKK())) return false;
       }
-      if (getEHDNIFLECDH()
-          != other.getEHDNIFLECDH()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasNFFJFIEHDLH()) {
-        hash = (37 * hash) + NFFJFIEHDLH_FIELD_NUMBER;
-        hash = (53 * hash) + getNFFJFIEHDLH().hashCode();
+      hash = (37 * hash) + GPDHJPIOPCJ_FIELD_NUMBER;
+      hash = (53 * hash) + getGPDHJPIOPCJ();
+      if (hasDGMMOHENCKK()) {
+        hash = (37 * hash) + DGMMOHENCKK_FIELD_NUMBER;
+        hash = (53 * hash) + getDGMMOHENCKK().hashCode();
       }
-      hash = (37 * hash) + EHDNIFLECDH_FIELD_NUMBER;
-      hash = (53 * hash) + getEHDNIFLECDH();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,19 +341,19 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetNFFJFIEHDLHFieldBuilder();
+          internalGetDGMMOHENCKKFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nFFJFIEHDLH_ = null;
-        if (nFFJFIEHDLHBuilder_ != null) {
-          nFFJFIEHDLHBuilder_.dispose();
-          nFFJFIEHDLHBuilder_ = null;
+        gPDHJPIOPCJ_ = 0;
+        dGMMOHENCKK_ = null;
+        if (dGMMOHENCKKBuilder_ != null) {
+          dGMMOHENCKKBuilder_.dispose();
+          dGMMOHENCKKBuilder_ = null;
         }
-        eHDNIFLECDH_ = 0;
         return this;
       }
 
@@ -387,15 +387,15 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
 
       private void buildPartial0(emu.grasscutter.net.proto.SnowRaceDetailInfo._SnowRaceDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nFFJFIEHDLH_ = nFFJFIEHDLHBuilder_ == null
-              ? nFFJFIEHDLH_
-              : nFFJFIEHDLHBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.gPDHJPIOPCJ_ = gPDHJPIOPCJ_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.eHDNIFLECDH_ = eHDNIFLECDH_;
+          result.dGMMOHENCKK_ = dGMMOHENCKKBuilder_ == null
+              ? dGMMOHENCKK_
+              : dGMMOHENCKKBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +412,11 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SnowRaceDetailInfo._SnowRaceDetailInfo other) {
         if (other == emu.grasscutter.net.proto.SnowRaceDetailInfo._SnowRaceDetailInfo.getDefaultInstance()) return this;
-        if (other.hasNFFJFIEHDLH()) {
-          mergeNFFJFIEHDLH(other.getNFFJFIEHDLH());
+        if (other.getGPDHJPIOPCJ() != 0) {
+          setGPDHJPIOPCJ(other.getGPDHJPIOPCJ());
         }
-        if (other.getEHDNIFLECDH() != 0) {
-          setEHDNIFLECDH(other.getEHDNIFLECDH());
+        if (other.hasDGMMOHENCKK()) {
+          mergeDGMMOHENCKK(other.getDGMMOHENCKK());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -442,18 +442,18 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 160002: {
-                input.readMessage(
-                    internalGetNFFJFIEHDLHFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              case 16: {
+                gPDHJPIOPCJ_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
-              case 160008: {
-                eHDNIFLECDH_ = input.readUInt32();
+              } // case 16
+              case 98: {
+                input.readMessage(
+                    internalGetDGMMOHENCKKFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -471,155 +471,155 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK nFFJFIEHDLH_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder> nFFJFIEHDLHBuilder_;
+      private int gPDHJPIOPCJ_ ;
       /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-       * @return Whether the nFFJFIEHDLH field is set.
-       */
-      public boolean hasNFFJFIEHDLH() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-       * @return The nFFJFIEHDLH.
-       */
-      public emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK getNFFJFIEHDLH() {
-        if (nFFJFIEHDLHBuilder_ == null) {
-          return nFFJFIEHDLH_ == null ? emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.getDefaultInstance() : nFFJFIEHDLH_;
-        } else {
-          return nFFJFIEHDLHBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-       */
-      public Builder setNFFJFIEHDLH(emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK value) {
-        if (nFFJFIEHDLHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          nFFJFIEHDLH_ = value;
-        } else {
-          nFFJFIEHDLHBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-       */
-      public Builder setNFFJFIEHDLH(
-          emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder builderForValue) {
-        if (nFFJFIEHDLHBuilder_ == null) {
-          nFFJFIEHDLH_ = builderForValue.build();
-        } else {
-          nFFJFIEHDLHBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-       */
-      public Builder mergeNFFJFIEHDLH(emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK value) {
-        if (nFFJFIEHDLHBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            nFFJFIEHDLH_ != null &&
-            nFFJFIEHDLH_ != emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.getDefaultInstance()) {
-            getNFFJFIEHDLHBuilder().mergeFrom(value);
-          } else {
-            nFFJFIEHDLH_ = value;
-          }
-        } else {
-          nFFJFIEHDLHBuilder_.mergeFrom(value);
-        }
-        if (nFFJFIEHDLH_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-       */
-      public Builder clearNFFJFIEHDLH() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        nFFJFIEHDLH_ = null;
-        if (nFFJFIEHDLHBuilder_ != null) {
-          nFFJFIEHDLHBuilder_.dispose();
-          nFFJFIEHDLHBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder getNFFJFIEHDLHBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetNFFJFIEHDLHFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder getNFFJFIEHDLHOrBuilder() {
-        if (nFFJFIEHDLHBuilder_ != null) {
-          return nFFJFIEHDLHBuilder_.getMessageOrBuilder();
-        } else {
-          return nFFJFIEHDLH_ == null ?
-              emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.getDefaultInstance() : nFFJFIEHDLH_;
-        }
-      }
-      /**
-       * <code>.LKEKPAMJHDK NFFJFIEHDLH = 20000;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder> 
-          internalGetNFFJFIEHDLHFieldBuilder() {
-        if (nFFJFIEHDLHBuilder_ == null) {
-          nFFJFIEHDLHBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDK.Builder, emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.LKEKPAMJHDKOrBuilder>(
-                  getNFFJFIEHDLH(),
-                  getParentForChildren(),
-                  isClean());
-          nFFJFIEHDLH_ = null;
-        }
-        return nFFJFIEHDLHBuilder_;
-      }
-
-      private int eHDNIFLECDH_ ;
-      /**
-       * <code>uint32 EHDNIFLECDH = 20001;</code>
-       * @return The eHDNIFLECDH.
+       * <code>uint32 GPDHJPIOPCJ = 2;</code>
+       * @return The gPDHJPIOPCJ.
        */
       @java.lang.Override
-      public int getEHDNIFLECDH() {
-        return eHDNIFLECDH_;
+      public int getGPDHJPIOPCJ() {
+        return gPDHJPIOPCJ_;
       }
       /**
-       * <code>uint32 EHDNIFLECDH = 20001;</code>
-       * @param value The eHDNIFLECDH to set.
+       * <code>uint32 GPDHJPIOPCJ = 2;</code>
+       * @param value The gPDHJPIOPCJ to set.
        * @return This builder for chaining.
        */
-      public Builder setEHDNIFLECDH(int value) {
+      public Builder setGPDHJPIOPCJ(int value) {
 
-        eHDNIFLECDH_ = value;
+        gPDHJPIOPCJ_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 GPDHJPIOPCJ = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGPDHJPIOPCJ() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        gPDHJPIOPCJ_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK dGMMOHENCKK_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK, emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.Builder, emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGKOrBuilder> dGMMOHENCKKBuilder_;
+      /**
+       * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+       * @return Whether the dGMMOHENCKK field is set.
+       */
+      public boolean hasDGMMOHENCKK() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+       * @return The dGMMOHENCKK.
+       */
+      public emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK getDGMMOHENCKK() {
+        if (dGMMOHENCKKBuilder_ == null) {
+          return dGMMOHENCKK_ == null ? emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.getDefaultInstance() : dGMMOHENCKK_;
+        } else {
+          return dGMMOHENCKKBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+       */
+      public Builder setDGMMOHENCKK(emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK value) {
+        if (dGMMOHENCKKBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          dGMMOHENCKK_ = value;
+        } else {
+          dGMMOHENCKKBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 EHDNIFLECDH = 20001;</code>
-       * @return This builder for chaining.
+       * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
        */
-      public Builder clearEHDNIFLECDH() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        eHDNIFLECDH_ = 0;
+      public Builder setDGMMOHENCKK(
+          emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.Builder builderForValue) {
+        if (dGMMOHENCKKBuilder_ == null) {
+          dGMMOHENCKK_ = builderForValue.build();
+        } else {
+          dGMMOHENCKKBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+       */
+      public Builder mergeDGMMOHENCKK(emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK value) {
+        if (dGMMOHENCKKBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            dGMMOHENCKK_ != null &&
+            dGMMOHENCKK_ != emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.getDefaultInstance()) {
+            getDGMMOHENCKKBuilder().mergeFrom(value);
+          } else {
+            dGMMOHENCKK_ = value;
+          }
+        } else {
+          dGMMOHENCKKBuilder_.mergeFrom(value);
+        }
+        if (dGMMOHENCKK_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+       */
+      public Builder clearDGMMOHENCKK() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        dGMMOHENCKK_ = null;
+        if (dGMMOHENCKKBuilder_ != null) {
+          dGMMOHENCKKBuilder_.dispose();
+          dGMMOHENCKKBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+       */
+      public emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.Builder getDGMMOHENCKKBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return internalGetDGMMOHENCKKFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+       */
+      public emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGKOrBuilder getDGMMOHENCKKOrBuilder() {
+        if (dGMMOHENCKKBuilder_ != null) {
+          return dGMMOHENCKKBuilder_.getMessageOrBuilder();
+        } else {
+          return dGMMOHENCKK_ == null ?
+              emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.getDefaultInstance() : dGMMOHENCKK_;
+        }
+      }
+      /**
+       * <code>.EOHBMOGKKGK DGMMOHENCKK = 12;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK, emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.Builder, emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGKOrBuilder> 
+          internalGetDGMMOHENCKKFieldBuilder() {
+        if (dGMMOHENCKKBuilder_ == null) {
+          dGMMOHENCKKBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK, emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGK.Builder, emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.EOHBMOGKKGKOrBuilder>(
+                  getDGMMOHENCKK(),
+                  getParentForChildren(),
+                  isClean());
+          dGMMOHENCKK_ = null;
+        }
+        return dGMMOHENCKKBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_SnowRaceDetailInfo)
@@ -687,25 +687,25 @@ public final class SnowRaceDetailInfo extends com.google.protobuf.GeneratedFile 
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\031_SnowRaceDetailInfo.proto\032\021LKEKPAMJHDK" +
-      ".proto\"Q\n\023_SnowRaceDetailInfo\022#\n\013NFFJFIE" +
-      "HDLH\030\240\234\001 \001(\0132\014.LKEKPAMJHDK\022\025\n\013EHDNIFLECD" +
-      "H\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "\n\031_SnowRaceDetailInfo.proto\032\021EOHBMOGKKGK" +
+      ".proto\"M\n\023_SnowRaceDetailInfo\022\023\n\013GPDHJPI" +
+      "OPCJ\030\002 \001(\r\022!\n\013DGMMOHENCKK\030\014 \001(\0132\014.EOHBMO" +
+      "GKKGKB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.getDescriptor(),
         });
     internal_static__SnowRaceDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__SnowRaceDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SnowRaceDetailInfo_descriptor,
-        new java.lang.String[] { "NFFJFIEHDLH", "EHDNIFLECDH", });
+        new java.lang.String[] { "GPDHJPIOPCJ", "DGMMOHENCKK", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.LKEKPAMJHDKOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.EOHBMOGKKGKOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

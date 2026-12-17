@@ -31,18 +31,22 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _trace_effect_id = 6;</code>
+     * <code>uint32 _trace_effect_id = 11;</code>
      * @return The traceEffectId.
      */
     int getTraceEffectId();
 
     /**
-     * <code>uint64 avatar_guid = 4;</code>
+     * <code>uint64 avatar_guid = 13;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
   }
   /**
+   * <pre>
+   * CmdId: 22468
+   * </pre>
+   *
    * Protobuf type {@code _AvatarChangeTraceEffectReq}
    */
   public static final class _AvatarChangeTraceEffectReq extends
@@ -84,10 +88,10 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.AvatarChangeTraceEffectReq._AvatarChangeTraceEffectReq.class, emu.grasscutter.net.proto.AvatarChangeTraceEffectReq._AvatarChangeTraceEffectReq.Builder.class);
     }
 
-    public static final int _TRACE_EFFECT_ID_FIELD_NUMBER = 6;
+    public static final int _TRACE_EFFECT_ID_FIELD_NUMBER = 11;
     private int TraceEffectId_ = 0;
     /**
-     * <code>uint32 _trace_effect_id = 6;</code>
+     * <code>uint32 _trace_effect_id = 11;</code>
      * @return The traceEffectId.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
       return TraceEffectId_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 4;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 13;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 4;</code>
+     * <code>uint64 avatar_guid = 13;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(4, avatarGuid_);
-      }
       if (TraceEffectId_ != 0) {
-        output.writeUInt32(6, TraceEffectId_);
+        output.writeUInt32(11, TraceEffectId_);
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(13, avatarGuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, avatarGuid_);
-      }
       if (TraceEffectId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, TraceEffectId_);
+          .computeUInt32Size(11, TraceEffectId_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(13, avatarGuid_);
       }
       return size;
     }
@@ -280,6 +284,10 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22468
+     * </pre>
+     *
      * Protobuf type {@code _AvatarChangeTraceEffectReq}
      */
     public static final class Builder extends
@@ -398,16 +406,16 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 32: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 48: {
+              case 88: {
                 TraceEffectId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 88
+              case 104: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +435,7 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
 
       private int TraceEffectId_ ;
       /**
-       * <code>uint32 _trace_effect_id = 6;</code>
+       * <code>uint32 _trace_effect_id = 11;</code>
        * @return The traceEffectId.
        */
       @java.lang.Override
@@ -435,7 +443,7 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
         return TraceEffectId_;
       }
       /**
-       * <code>uint32 _trace_effect_id = 6;</code>
+       * <code>uint32 _trace_effect_id = 11;</code>
        * @param value The traceEffectId to set.
        * @return This builder for chaining.
        */
@@ -447,7 +455,7 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 _trace_effect_id = 6;</code>
+       * <code>uint32 _trace_effect_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearTraceEffectId() {
@@ -459,7 +467,7 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 4;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -467,7 +475,7 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 4;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -479,7 +487,7 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 4;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -556,7 +564,7 @@ public final class AvatarChangeTraceEffectReq extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_AvatarChangeTraceEffectReq.proto\"L\n\033_" +
       "AvatarChangeTraceEffectReq\022\030\n\020_trace_eff" +
-      "ect_id\030\006 \001(\r\022\023\n\013avatar_guid\030\004 \001(\004B\033\n\031emu" +
+      "ect_id\030\013 \001(\r\022\023\n\013avatar_guid\030\r \001(\004B\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

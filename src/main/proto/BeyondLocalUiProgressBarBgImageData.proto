@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiVector2Data.proto";
+
+message BeyondLocalUiProgressBarBgImageData {
+  uint32 GGDKGHEFKNN = 501;
+  BeyondLocalUiVector2Data position_offset = 502;
+  BeyondLocalUiVector2Data size_delta = 503;
+  BeyondLocalUiVector2Data local_scale = 504;
+}

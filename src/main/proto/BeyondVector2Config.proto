@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "BeyondVector2ConfigOuterClass";
+
+message BeyondVector2Config {
+  float x = 1;
+  float y = 2;
+}

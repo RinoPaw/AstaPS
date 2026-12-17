@@ -24,23 +24,23 @@ import java.util.HexFormat;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
-/** Verified 7.2 bindings for world revival and entity drowning (#287). */
+/** Verified 7.3 bindings for world revival and entity drowning (#287). */
 final class WorldPlayerReviveProtocolTest {
     @Test
-    void reviveAndDrownHandlersBindVerifiedSevenTwoOpcodes() {
+    void reviveAndDrownHandlersBindVerifiedSevenThreeOpcodes() {
         var reviveAnno = HandlerWorldPlayerReviveReq.class.getAnnotation(Opcodes.class);
         assertNotNull(reviveAnno);
-        assertEquals(21369, reviveAnno.value());
+        assertEquals(343, reviveAnno.value());
 
         var drownAnno = HandlerSceneEntityDrownReq.class.getAnnotation(Opcodes.class);
         assertNotNull(drownAnno);
-        assertEquals(1724, drownAnno.value());
+        assertEquals(5203, drownAnno.value());
     }
 
     @Test
     void sceneEntityDrownReqUsesFieldFour() throws Exception {
         // Field 4 varint 33554433 (0x02000001): tag (4<<3)|0 = 0x20.
-        var req = SceneEntityDrownReq.parseFrom(HexFormat.of().parseHex("2081808010"));
+        var req = SceneEntityDrownReq.parseFrom(HexFormat.of().parseHex("0881808010"));
         assertEquals(0x02000001, req.getEntityId());
     }
 

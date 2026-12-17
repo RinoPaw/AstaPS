@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "PlayTeamEntityInfo.proto";
 
+// CmdId: 3540
 message SyncScenePlayTeamEntityNotify {
-  repeated PlayTeamEntityInfo entity_info_list = 15;
-  uint32 scene_id = 1;
+  uint32 scene_id = 3;
+  repeated PlayTeamEntityInfo entity_info_list = 8;
 }

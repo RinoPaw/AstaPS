@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 25406
 message DestroyMaterialRsp {
-  repeated uint32 item_count_list = 9;
-  repeated uint32 item_id_list = 10;
-  int32 retcode = 12;
+  int32 retcode = 6;
+  repeated uint32 item_id_list = 12;
+  repeated uint32 item_count_list = 13;
 }

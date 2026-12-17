@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ItemParam.proto";
 
+// CmdId: 22924
 message AvatarUpgradeReq {
-  repeated ItemParam item_param_list = 8;
-  uint64 avatar_guid = 2;
+  repeated ItemParam item_param_list = 1;
+  uint64 avatar_guid = 6;
 }

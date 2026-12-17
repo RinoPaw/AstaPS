@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24260
+message _GCGPickFinishedNotify {
+  fixed32 close_time = 3;
+  uint32 JFHCOFONJKB = 8;
+  bool LHJCNFAICFC = 9;
+}

@@ -31,24 +31,28 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 12;</code>
-     * @return The retcode.
+     * <code>uint32 level = 11;</code>
+     * @return The level.
      */
-    int getRetcode();
+    int getLevel();
 
     /**
-     * <code>uint32 reward_id = 2;</code>
+     * <code>uint32 reward_id = 13;</code>
      * @return The rewardId.
      */
     int getRewardId();
 
     /**
-     * <code>uint32 level = 8;</code>
-     * @return The level.
+     * <code>int32 retcode = 15;</code>
+     * @return The retcode.
      */
-    int getLevel();
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 23147
+   * </pre>
+   *
    * Protobuf type {@code TakePlayerLevelRewardRsp}
    */
   public static final class TakePlayerLevelRewardRsp extends
@@ -90,21 +94,21 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.TakePlayerLevelRewardRspOuterClass.TakePlayerLevelRewardRsp.class, emu.grasscutter.net.proto.TakePlayerLevelRewardRspOuterClass.TakePlayerLevelRewardRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
-    private int retcode_ = 0;
+    public static final int LEVEL_FIELD_NUMBER = 11;
+    private int level_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
-     * @return The retcode.
+     * <code>uint32 level = 11;</code>
+     * @return The level.
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public int getLevel() {
+      return level_;
     }
 
-    public static final int REWARD_ID_FIELD_NUMBER = 2;
+    public static final int REWARD_ID_FIELD_NUMBER = 13;
     private int rewardId_ = 0;
     /**
-     * <code>uint32 reward_id = 2;</code>
+     * <code>uint32 reward_id = 13;</code>
      * @return The rewardId.
      */
     @java.lang.Override
@@ -112,15 +116,15 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
       return rewardId_;
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 8;
-    private int level_ = 0;
+    public static final int RETCODE_FIELD_NUMBER = 15;
+    private int retcode_ = 0;
     /**
-     * <code>uint32 level = 8;</code>
-     * @return The level.
+     * <code>int32 retcode = 15;</code>
+     * @return The retcode.
      */
     @java.lang.Override
-    public int getLevel() {
-      return level_;
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (rewardId_ != 0) {
-        output.writeUInt32(2, rewardId_);
-      }
       if (level_ != 0) {
-        output.writeUInt32(8, level_);
+        output.writeUInt32(11, level_);
+      }
+      if (rewardId_ != 0) {
+        output.writeUInt32(13, rewardId_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (rewardId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, rewardId_);
-      }
       if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, level_);
+          .computeUInt32Size(11, level_);
+      }
+      if (rewardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, rewardId_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.TakePlayerLevelRewardRspOuterClass.TakePlayerLevelRewardRsp other = (emu.grasscutter.net.proto.TakePlayerLevelRewardRspOuterClass.TakePlayerLevelRewardRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
-      if (getRewardId()
-          != other.getRewardId()) return false;
       if (getLevel()
           != other.getLevel()) return false;
+      if (getRewardId()
+          != other.getRewardId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +207,12 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + REWARD_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRewardId();
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getLevel();
+      hash = (37 * hash) + REWARD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRewardId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23147
+     * </pre>
+     *
      * Protobuf type {@code TakePlayerLevelRewardRsp}
      */
     public static final class Builder extends
@@ -340,9 +348,9 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
-        rewardId_ = 0;
         level_ = 0;
+        rewardId_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -377,13 +385,13 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
       private void buildPartial0(emu.grasscutter.net.proto.TakePlayerLevelRewardRspOuterClass.TakePlayerLevelRewardRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.level_ = level_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.rewardId_ = rewardId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.level_ = level_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -399,14 +407,14 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TakePlayerLevelRewardRspOuterClass.TakePlayerLevelRewardRsp other) {
         if (other == emu.grasscutter.net.proto.TakePlayerLevelRewardRspOuterClass.TakePlayerLevelRewardRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
         }
         if (other.getRewardId() != 0) {
           setRewardId(other.getRewardId());
         }
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +440,21 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 88: {
+                level_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 88
+              case 104: {
                 rewardId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 64: {
-                level_ = input.readUInt32();
+              } // case 104
+              case 120: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 64
-              case 96: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 96
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,41 +472,41 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private int retcode_ ;
+      private int level_ ;
       /**
-       * <code>int32 retcode = 12;</code>
-       * @return The retcode.
+       * <code>uint32 level = 11;</code>
+       * @return The level.
        */
       @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      public int getLevel() {
+        return level_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
-       * @param value The retcode to set.
+       * <code>uint32 level = 11;</code>
+       * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setRetcode(int value) {
+      public Builder setLevel(int value) {
 
-        retcode_ = value;
+        level_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>uint32 level = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearLevel() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
+        level_ = 0;
         onChanged();
         return this;
       }
 
       private int rewardId_ ;
       /**
-       * <code>uint32 reward_id = 2;</code>
+       * <code>uint32 reward_id = 13;</code>
        * @return The rewardId.
        */
       @java.lang.Override
@@ -506,7 +514,7 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
         return rewardId_;
       }
       /**
-       * <code>uint32 reward_id = 2;</code>
+       * <code>uint32 reward_id = 13;</code>
        * @param value The rewardId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +526,7 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 reward_id = 2;</code>
+       * <code>uint32 reward_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRewardId() {
@@ -528,34 +536,34 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
         return this;
       }
 
-      private int level_ ;
+      private int retcode_ ;
       /**
-       * <code>uint32 level = 8;</code>
-       * @return The level.
+       * <code>int32 retcode = 15;</code>
+       * @return The retcode.
        */
       @java.lang.Override
-      public int getLevel() {
-        return level_;
+      public int getRetcode() {
+        return retcode_;
       }
       /**
-       * <code>uint32 level = 8;</code>
-       * @param value The level to set.
+       * <code>int32 retcode = 15;</code>
+       * @param value The retcode to set.
        * @return This builder for chaining.
        */
-      public Builder setLevel(int value) {
+      public Builder setRetcode(int value) {
 
-        level_ = value;
+        retcode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level = 8;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevel() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        level_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +634,8 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036TakePlayerLevelRewardRsp.proto\"M\n\030Take" +
-      "PlayerLevelRewardRsp\022\017\n\007retcode\030\014 \001(\005\022\021\n" +
-      "\treward_id\030\002 \001(\r\022\r\n\005level\030\010 \001(\rB\033\n\031emu.g" +
+      "PlayerLevelRewardRsp\022\r\n\005level\030\013 \001(\r\022\021\n\tr" +
+      "eward_id\030\r \001(\r\022\017\n\007retcode\030\017 \001(\005B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class TakePlayerLevelRewardRspOuterClass extends com.google.protobu
     internal_static_TakePlayerLevelRewardRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TakePlayerLevelRewardRsp_descriptor,
-        new java.lang.String[] { "Retcode", "RewardId", "Level", });
+        new java.lang.String[] { "Level", "RewardId", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

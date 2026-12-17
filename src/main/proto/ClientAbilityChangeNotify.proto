@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "AbilityInvokeEntry.proto";
 
+// CmdId: 27029
 message ClientAbilityChangeNotify {
-  repeated AbilityInvokeEntry invokes = 12;
-  bool is_init_hash = 8;
-  uint32 entity_id = 2;
+  repeated AbilityInvokeEntry invokes = 1;
+  uint32 entity_id = 6;
+  bool is_init_hash = 11;
 }

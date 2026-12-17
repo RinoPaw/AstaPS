@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message BeyondPCGPrefabConfigDataTransformationInteval {
+  BeyondVector3Config min_offset = 1;
+  BeyondVector3Config EABNEBKANOA = 2;
+  BeyondVector3Config KCMDBILIEID = 3;
+  BeyondVector3Config BBAPBPJFAFA = 4;
+  float PMPKDKEDJIG = 5;
+  float LHLMJCKMPCM = 6;
+}

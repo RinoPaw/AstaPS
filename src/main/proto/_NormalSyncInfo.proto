@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "IHPAJHCDDIF.proto";
+import "HBBGBFKLJEO.proto";
 
 message _NormalSyncInfo {
-  IHPAJHCDDIF BFKACDGIBAI = 20000;
+  HBBGBFKLJEO KFDOOGEPMIA = 1;
 }

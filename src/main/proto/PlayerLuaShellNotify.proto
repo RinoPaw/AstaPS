@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LuaShellType.proto";
+
+// CmdId: 8382
+message PlayerLuaShellNotify {
+  bytes lua_shell = 3;
+  uint32 use_type = 5;
+  uint32 id = 10;
+  LuaShellType shell_type = 13;
+}

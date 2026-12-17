@@ -5,8 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "BattlePassRewardTakeOption.proto";
 import "ItemParam.proto";
 
+// CmdId: 2220
 message TakeBattlePassRewardRsp {
-  repeated ItemParam item_list = 14;
-  repeated BattlePassRewardTakeOption take_option_list = 5;
-  int32 retcode = 1;
+  int32 retcode = 3;
+  repeated BattlePassRewardTakeOption take_option_list = 4;
+  repeated ItemParam item_list = 10;
 }

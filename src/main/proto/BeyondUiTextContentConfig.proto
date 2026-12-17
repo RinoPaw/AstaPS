@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiTextContentSegmentConfig.proto";
+
+message BeyondUiTextContentConfig {
+  string text = 1;
+  repeated BeyondUiTextContentSegmentConfig FGDKHGEHOBC = 2;
+}

@@ -7,14 +7,15 @@ import "OneoffGatherPointDetectorData.proto";
 import "SkyCrystalDetectorQuickUseResult.proto";
 import "_ClientDetectorResult.proto";
 
+// CmdId: 8825
 message QuickUseWidgetRsp {
-  int32 retcode = 10;
-  uint32 material_id = 9;
-  uint32 KHEMKPBBNHC = 4;
+  int32 retcode = 4;
+  uint32 material_id = 7;
+  uint32 client_sequence = 12;
   oneof param {
-    OneoffGatherPointDetectorData detector_data = 11;
-    ClientCollectorData client_collector_data = 1;
-    SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 2168;
-    _ClientDetectorResult client_detector_result = 9577;
+    ClientCollectorData client_collector_data = 10;
+    OneoffGatherPointDetectorData detector_data = 15;
+    _ClientDetectorResult client_detector_result = 6380;
+    SkyCrystalDetectorQuickUseResult sky_crystal_detector_quick_use_result = 17587;
   }
 }

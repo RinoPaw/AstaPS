@@ -25,7 +25,7 @@ import emu.grasscutter.net.proto.AbilityMetaAddAbilityOuterClass.AbilityMetaAddA
 import emu.grasscutter.net.proto.AbilityMetaModifierChangeOuterClass.AbilityMetaModifierChange;
 import emu.grasscutter.net.proto.AbilityMetaReInitOverrideMapOuterClass.AbilityMetaReInitOverrideMap;
 import emu.grasscutter.net.proto.AbilityMetaSetKilledStateOuterClass.AbilityMetaSetKilledState;
-import emu.grasscutter.net.proto.AbilityMetaSpecialEnergyOuterClass;
+import emu.grasscutter.net.proto.AbilityMetaAddSpecialEnergyValueOuterClass;
 import emu.grasscutter.net.proto.AbilityMetaUpdateMoonOvergrowValueOuterClass.AbilityMetaUpdateMoonOvergrowValue;
 import emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry;
 import emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString;
@@ -647,7 +647,7 @@ public final class AbilityManager extends BasePlayerManager {
         var entity = this.player.getScene().getEntityById(invoke.getEntityId());
         if (entity == null) entity = this.player.getTeamManager().getEntity();
 
-        entity.getGlobalAbilityValues().put(TeamManager.VERDANT_DEW, update.getFOMPMBNENPH());
+        entity.getGlobalAbilityValues().put(TeamManager.VERDANT_DEW, update.getValue());
         entity.onAbilityValueUpdate();
         try {
             LaumaC1HealHelper.onMoonBloom(this.player);
@@ -658,8 +658,8 @@ public final class AbilityManager extends BasePlayerManager {
     private void handleAddSpecialEnergy(AbilityInvokeEntry invoke)
             throws InvalidProtocolBufferException {
         var head = invoke.getHead();
-        AbilityMetaSpecialEnergyOuterClass.AbilityMetaSpecialEnergy abilityMetaSpecialEnergy =
-                AbilityMetaSpecialEnergyOuterClass.AbilityMetaSpecialEnergy.parseFrom(
+        AbilityMetaAddSpecialEnergyValueOuterClass.AbilityMetaAddSpecialEnergyValue abilityMetaSpecialEnergy =
+                AbilityMetaAddSpecialEnergyValueOuterClass.AbilityMetaAddSpecialEnergyValue.parseFrom(
                         invoke.getAbilityData());
         var entity = this.player.getScene().getEntityById(invoke.getEntityId());
         if (entity == null) {
@@ -668,7 +668,7 @@ public final class AbilityManager extends BasePlayerManager {
         }
         var target = this.player.getScene().getEntityById(head.getTargetId());
         if (target == null) target = entity;
-        float specialEnergyAdd = abilityMetaSpecialEnergy.getValue();
+        float specialEnergyAdd = abilityMetaSpecialEnergy.getSpecialEnergyDelta();
         if (NyxHelper.isSkirkEntity(target) && target instanceof EntityAvatar) {
             // Client often sends 0: ability JSON has ratio=0.0 alongside
             // value=Pickable_Energy_Revive,

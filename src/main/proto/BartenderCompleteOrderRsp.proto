@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BartenderCompleteOrderRsp {
+  int32 retcode = 1;
+  uint32 quest_id = 2;
+  uint32 formula_id = 3;
+  repeated uint32 affix_list = 4;
+  uint32 finish_order_id = 5;
+  bool is_new = 6;
+}

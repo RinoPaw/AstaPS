@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 9689
+message BeyondReplyHallInvitationReq {
+  bool is_agree = 2;
+  uint32 music_basic_id = 5;
+  uint64 _hall_passcode = 9;
+  uint64 LGOFMKEPANA = 12;
+  bool JABEKCNBPLI = 13;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BNEBDDAIJJD.proto";
+
+message ICCNHGINJCK {
+  repeated uint32 LHGIKNOFHPL = 1;
+  uint32 CGCMBDALDLL = 2;
+  repeated BNEBDDAIJJD DPBLMFOFGDD = 3;
+}

@@ -31,24 +31,28 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 14;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 npc_id = 8;</code>
+     * <code>uint32 npc_id = 1;</code>
      * @return The npcId.
      */
     int getNpcId();
 
     /**
-     * <code>uint32 parent_quest_id = 10;</code>
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>uint32 parent_quest_id = 11;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
   }
   /**
+   * <pre>
+   * CmdId: 28734
+   * </pre>
+   *
    * Protobuf type {@code QuestDestroyNpcRsp}
    */
   public static final class QuestDestroyNpcRsp extends
@@ -90,21 +94,10 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.QuestDestroyNpcRspOuterClass.QuestDestroyNpcRsp.class, emu.grasscutter.net.proto.QuestDestroyNpcRspOuterClass.QuestDestroyNpcRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 14;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int NPC_ID_FIELD_NUMBER = 8;
+    public static final int NPC_ID_FIELD_NUMBER = 1;
     private int npcId_ = 0;
     /**
-     * <code>uint32 npc_id = 8;</code>
+     * <code>uint32 npc_id = 1;</code>
      * @return The npcId.
      */
     @java.lang.Override
@@ -112,10 +105,21 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
       return npcId_;
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 3;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 11;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 10;</code>
+     * <code>uint32 parent_quest_id = 11;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
@@ -138,13 +142,13 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (npcId_ != 0) {
-        output.writeUInt32(8, npcId_);
-      }
-      if (parentQuestId_ != 0) {
-        output.writeUInt32(10, parentQuestId_);
+        output.writeUInt32(1, npcId_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(3, retcode_);
+      }
+      if (parentQuestId_ != 0) {
+        output.writeUInt32(11, parentQuestId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +156,15 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (npcId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, npcId_);
-      }
-      if (parentQuestId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, parentQuestId_);
+          .computeUInt32Size(1, npcId_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(3, retcode_);
+      }
+      if (parentQuestId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, parentQuestId_);
       }
       return size;
     }
@@ -186,10 +190,10 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.QuestDestroyNpcRspOuterClass.QuestDestroyNpcRsp other = (emu.grasscutter.net.proto.QuestDestroyNpcRspOuterClass.QuestDestroyNpcRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getNpcId()
           != other.getNpcId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (getParentQuestId()
           != other.getParentQuestId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +207,10 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + NPC_ID_FIELD_NUMBER;
       hash = (53 * hash) + getNpcId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + PARENT_QUEST_ID_FIELD_NUMBER;
       hash = (53 * hash) + getParentQuestId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -307,6 +311,10 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28734
+     * </pre>
+     *
      * Protobuf type {@code QuestDestroyNpcRsp}
      */
     public static final class Builder extends
@@ -340,8 +348,8 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         npcId_ = 0;
+        retcode_ = 0;
         parentQuestId_ = 0;
         return this;
       }
@@ -377,10 +385,10 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.QuestDestroyNpcRspOuterClass.QuestDestroyNpcRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.npcId_ = npcId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.npcId_ = npcId_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.parentQuestId_ = parentQuestId_;
@@ -399,11 +407,11 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QuestDestroyNpcRspOuterClass.QuestDestroyNpcRsp other) {
         if (other == emu.grasscutter.net.proto.QuestDestroyNpcRspOuterClass.QuestDestroyNpcRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getNpcId() != 0) {
           setNpcId(other.getNpcId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         if (other.getParentQuestId() != 0) {
           setParentQuestId(other.getParentQuestId());
@@ -432,21 +440,21 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 8: {
                 npcId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 24: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 80: {
+              } // case 24
+              case 88: {
                 parentQuestId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
-              case 112: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 112
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,41 +472,9 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int npcId_ ;
       /**
-       * <code>uint32 npc_id = 8;</code>
+       * <code>uint32 npc_id = 1;</code>
        * @return The npcId.
        */
       @java.lang.Override
@@ -506,31 +482,63 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
         return npcId_;
       }
       /**
-       * <code>uint32 npc_id = 8;</code>
+       * <code>uint32 npc_id = 1;</code>
        * @param value The npcId to set.
        * @return This builder for chaining.
        */
       public Builder setNpcId(int value) {
 
         npcId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 npc_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNpcId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        npcId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 npc_id = 8;</code>
+       * <code>int32 retcode = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNpcId() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        npcId_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
 
       private int parentQuestId_ ;
       /**
-       * <code>uint32 parent_quest_id = 10;</code>
+       * <code>uint32 parent_quest_id = 11;</code>
        * @return The parentQuestId.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
         return parentQuestId_;
       }
       /**
-       * <code>uint32 parent_quest_id = 10;</code>
+       * <code>uint32 parent_quest_id = 11;</code>
        * @param value The parentQuestId to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 10;</code>
+       * <code>uint32 parent_quest_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestId() {
@@ -626,8 +634,8 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030QuestDestroyNpcRsp.proto\"N\n\022QuestDestr" +
-      "oyNpcRsp\022\017\n\007retcode\030\016 \001(\005\022\016\n\006npc_id\030\010 \001(" +
-      "\r\022\027\n\017parent_quest_id\030\n \001(\rB\033\n\031emu.grassc" +
+      "oyNpcRsp\022\016\n\006npc_id\030\001 \001(\r\022\017\n\007retcode\030\003 \001(" +
+      "\005\022\027\n\017parent_quest_id\030\013 \001(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class QuestDestroyNpcRspOuterClass extends com.google.protobuf.Gene
     internal_static_QuestDestroyNpcRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_QuestDestroyNpcRsp_descriptor,
-        new java.lang.String[] { "Retcode", "NpcId", "ParentQuestId", });
+        new java.lang.String[] { "NpcId", "Retcode", "ParentQuestId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

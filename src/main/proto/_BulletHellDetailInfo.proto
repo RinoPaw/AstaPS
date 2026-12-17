@@ -2,8 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "IKJLKLMCEHM.proto";
-
 message _BulletHellDetailInfo {
-  repeated IKJLKLMCEHM level_info_list = 1;
+  message LevelInfoEntry {
+    uint32 level_id = 1;
+    bool is_open = 2;
+    bool is_finish = 3;
+    uint32 score = 4;
+  }
+  repeated _BulletHellDetailInfo.LevelInfoEntry level_info_list = 1;
 }

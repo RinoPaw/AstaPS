@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanV6CardDeleteRspOuterClass";
+
+// CmdId: 8975
+message _LanV6CardDeleteRsp {
+  int32 retcode = 4;
+  repeated uint64 card_guid_list = 9;
+}

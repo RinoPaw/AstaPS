@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondEquipStuffAffixActiveType.proto";
+import "BeyondEquipStuffAffixBaseConfig.proto";
+import "BeyondEquipStuffAffixDescriptionType.proto";
+import "BeyondEquipStuffAffixValueType.proto";
+import "BeyondFloatLimitPairConfig.proto";
+
+message _BeyondEquipStuffAffixConfigTemplate {
+  BeyondEquipStuffAffixBaseConfig affix_base_config = 1;
+  BeyondEquipStuffAffixActiveType active_type = 2;
+  BeyondEquipStuffAffixValueType value_type = 3;
+  BeyondFloatLimitPairConfig CBADAAHNMOD = 4;
+  float NKDDBJBINAA = 5;
+  BeyondEquipStuffAffixDescriptionType description_type = 6;
+  string description = 7;
+  BeyondConfigReferenceConfig IFMKHAIDOEC = 8;
+}

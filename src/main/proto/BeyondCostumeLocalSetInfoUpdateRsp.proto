@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 21651
+message BeyondCostumeLocalSetInfoUpdateRsp {
+  uint32 BCJKJCHGCHE = 4;
+  uint32 KALFEBAALEO = 8;
+  uint64 avatar_guid = 11;
+  int32 retcode = 15;
+}

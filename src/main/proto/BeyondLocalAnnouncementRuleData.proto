@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalTierScoreConfigData.proto";
+
+message BeyondLocalAnnouncementRuleData {
+  bool is_active = 1;
+  string custom_announcement = 2;
+  bool is_valid_when_enter_by_room = 3;
+  uint32 GGACGEDMGBC = 4;
+  repeated BeyondLocalTierScoreConfigData PIBJILGGEFH = 501;
+}

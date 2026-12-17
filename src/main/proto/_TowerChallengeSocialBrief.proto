@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _TowerChallengeSocialBrief {
+  uint32 NEKBNKBEEOE = 1;
+  uint32 JBAAKKGDHBE = 3;
+  uint32 CCHLBAEIPNG = 5;
+}

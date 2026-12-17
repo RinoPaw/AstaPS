@@ -31,27 +31,31 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Birthday birthday = 5;</code>
+     * <code>int32 retcode = 2;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>.Birthday birthday = 9;</code>
      * @return Whether the birthday field is set.
      */
     boolean hasBirthday();
     /**
-     * <code>.Birthday birthday = 5;</code>
+     * <code>.Birthday birthday = 9;</code>
      * @return The birthday.
      */
     emu.grasscutter.net.proto.BirthdayOuterClass.Birthday getBirthday();
     /**
-     * <code>.Birthday birthday = 5;</code>
+     * <code>.Birthday birthday = 9;</code>
      */
     emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder getBirthdayOrBuilder();
-
-    /**
-     * <code>int32 retcode = 1;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 7143
+   * </pre>
+   *
    * Protobuf type {@code SetPlayerBirthdayRsp}
    */
   public static final class SetPlayerBirthdayRsp extends
@@ -94,10 +98,21 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
     }
 
     private int bitField0_;
-    public static final int BIRTHDAY_FIELD_NUMBER = 5;
+    public static final int RETCODE_FIELD_NUMBER = 2;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 2;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int BIRTHDAY_FIELD_NUMBER = 9;
     private emu.grasscutter.net.proto.BirthdayOuterClass.Birthday birthday_;
     /**
-     * <code>.Birthday birthday = 5;</code>
+     * <code>.Birthday birthday = 9;</code>
      * @return Whether the birthday field is set.
      */
     @java.lang.Override
@@ -105,7 +120,7 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Birthday birthday = 5;</code>
+     * <code>.Birthday birthday = 9;</code>
      * @return The birthday.
      */
     @java.lang.Override
@@ -113,22 +128,11 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
       return birthday_ == null ? emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
     }
     /**
-     * <code>.Birthday birthday = 5;</code>
+     * <code>.Birthday birthday = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder getBirthdayOrBuilder() {
       return birthday_ == null ? emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance() : birthday_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 1;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 1;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -146,10 +150,10 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
+        output.writeInt32(2, retcode_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getBirthday());
+        output.writeMessage(9, getBirthday());
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +161,11 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
+          .computeInt32Size(2, retcode_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getBirthday());
+          .computeMessageSize(9, getBirthday());
       }
       return size;
     }
@@ -187,13 +191,13 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.SetPlayerBirthdayRspOuterClass.SetPlayerBirthdayRsp other = (emu.grasscutter.net.proto.SetPlayerBirthdayRspOuterClass.SetPlayerBirthdayRsp) obj;
 
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (hasBirthday() != other.hasBirthday()) return false;
       if (hasBirthday()) {
         if (!getBirthday()
             .equals(other.getBirthday())) return false;
       }
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +209,12 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (hasBirthday()) {
         hash = (37 * hash) + BIRTHDAY_FIELD_NUMBER;
         hash = (53 * hash) + getBirthday().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -309,6 +313,10 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7143
+     * </pre>
+     *
      * Protobuf type {@code SetPlayerBirthdayRsp}
      */
     public static final class Builder extends
@@ -348,12 +356,12 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         birthday_ = null;
         if (birthdayBuilder_ != null) {
           birthdayBuilder_.dispose();
           birthdayBuilder_ = null;
         }
-        retcode_ = 0;
         return this;
       }
 
@@ -387,15 +395,15 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
 
       private void buildPartial0(emu.grasscutter.net.proto.SetPlayerBirthdayRspOuterClass.SetPlayerBirthdayRsp result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.retcode_ = retcode_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.birthday_ = birthdayBuilder_ == null
               ? birthday_
               : birthdayBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +420,11 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SetPlayerBirthdayRspOuterClass.SetPlayerBirthdayRsp other) {
         if (other == emu.grasscutter.net.proto.SetPlayerBirthdayRspOuterClass.SetPlayerBirthdayRsp.getDefaultInstance()) return this;
-        if (other.hasBirthday()) {
-          mergeBirthday(other.getBirthday());
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (other.hasBirthday()) {
+          mergeBirthday(other.getBirthday());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -442,18 +450,18 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 16: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 42: {
+              } // case 16
+              case 74: {
                 input.readMessage(
                     internalGetBirthdayFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 42
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -471,18 +479,50 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.BirthdayOuterClass.Birthday birthday_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BirthdayOuterClass.Birthday, emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder, emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder> birthdayBuilder_;
       /**
-       * <code>.Birthday birthday = 5;</code>
+       * <code>.Birthday birthday = 9;</code>
        * @return Whether the birthday field is set.
        */
       public boolean hasBirthday() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Birthday birthday = 5;</code>
+       * <code>.Birthday birthday = 9;</code>
        * @return The birthday.
        */
       public emu.grasscutter.net.proto.BirthdayOuterClass.Birthday getBirthday() {
@@ -493,7 +533,7 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.Birthday birthday = 5;</code>
+       * <code>.Birthday birthday = 9;</code>
        */
       public Builder setBirthday(emu.grasscutter.net.proto.BirthdayOuterClass.Birthday value) {
         if (birthdayBuilder_ == null) {
@@ -502,12 +542,12 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
         } else {
           birthdayBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Birthday birthday = 5;</code>
+       * <code>.Birthday birthday = 9;</code>
        */
       public Builder setBirthday(
           emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder builderForValue) {
@@ -516,16 +556,16 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
         } else {
           birthdayBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Birthday birthday = 5;</code>
+       * <code>.Birthday birthday = 9;</code>
        */
       public Builder mergeBirthday(emu.grasscutter.net.proto.BirthdayOuterClass.Birthday value) {
         if (birthdayBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             birthday_ != null &&
             birthday_ != emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.getDefaultInstance()) {
             getBirthdayBuilder().mergeFrom(value);
@@ -536,16 +576,16 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
           birthdayBuilder_.mergeFrom(value);
         }
         if (birthday_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Birthday birthday = 5;</code>
+       * <code>.Birthday birthday = 9;</code>
        */
       public Builder clearBirthday() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         birthday_ = null;
         if (birthdayBuilder_ != null) {
           birthdayBuilder_.dispose();
@@ -555,15 +595,15 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.Birthday birthday = 5;</code>
+       * <code>.Birthday birthday = 9;</code>
        */
       public emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder getBirthdayBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetBirthdayFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Birthday birthday = 5;</code>
+       * <code>.Birthday birthday = 9;</code>
        */
       public emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder getBirthdayOrBuilder() {
         if (birthdayBuilder_ != null) {
@@ -574,7 +614,7 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.Birthday birthday = 5;</code>
+       * <code>.Birthday birthday = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BirthdayOuterClass.Birthday, emu.grasscutter.net.proto.BirthdayOuterClass.Birthday.Builder, emu.grasscutter.net.proto.BirthdayOuterClass.BirthdayOrBuilder> 
@@ -588,38 +628,6 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
           birthday_ = null;
         }
         return birthdayBuilder_;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 1;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 1;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:SetPlayerBirthdayRsp)
@@ -688,8 +696,8 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032SetPlayerBirthdayRsp.proto\032\016Birthday.p" +
-      "roto\"D\n\024SetPlayerBirthdayRsp\022\033\n\010birthday" +
-      "\030\005 \001(\0132\t.Birthday\022\017\n\007retcode\030\001 \001(\005B\033\n\031em" +
+      "roto\"D\n\024SetPlayerBirthdayRsp\022\017\n\007retcode\030" +
+      "\002 \001(\005\022\033\n\010birthday\030\t \001(\0132\t.BirthdayB\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -702,7 +710,7 @@ public final class SetPlayerBirthdayRspOuterClass extends com.google.protobuf.Ge
     internal_static_SetPlayerBirthdayRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SetPlayerBirthdayRsp_descriptor,
-        new java.lang.String[] { "Birthday", "Retcode", });
+        new java.lang.String[] { "Retcode", "Birthday", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BirthdayOuterClass.getDescriptor();
   }

@@ -31,46 +31,46 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector spawn_pos = 11;</code>
-     * @return Whether the spawnPos field is set.
+     * <code>uint32 costume_id = 6;</code>
+     * @return The costumeId.
      */
-    boolean hasSpawnPos();
-    /**
-     * <code>.Vector spawn_pos = 11;</code>
-     * @return The spawnPos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos();
-    /**
-     * <code>.Vector spawn_pos = 11;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder();
+    int getCostumeId();
 
     /**
-     * <code>.Vector spawn_rot = 5;</code>
-     * @return Whether the spawnRot field is set.
-     */
-    boolean hasSpawnRot();
-    /**
-     * <code>.Vector spawn_rot = 5;</code>
-     * @return The spawnRot.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnRot();
-    /**
-     * <code>.Vector spawn_rot = 5;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnRotOrBuilder();
-
-    /**
-     * <code>uint32 avatar_id = 14;</code>
+     * <code>uint32 avatar_id = 8;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>uint32 costume_id = 7;</code>
-     * @return The costumeId.
+     * <code>.Vector spawn_rot = 12;</code>
+     * @return Whether the spawnRot field is set.
      */
-    int getCostumeId();
+    boolean hasSpawnRot();
+    /**
+     * <code>.Vector spawn_rot = 12;</code>
+     * @return The spawnRot.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnRot();
+    /**
+     * <code>.Vector spawn_rot = 12;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnRotOrBuilder();
+
+    /**
+     * <code>.Vector spawn_pos = 14;</code>
+     * @return Whether the spawnPos field is set.
+     */
+    boolean hasSpawnPos();
+    /**
+     * <code>.Vector spawn_pos = 14;</code>
+     * @return The spawnPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos();
+    /**
+     * <code>.Vector spawn_pos = 14;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder();
   }
   /**
    * Protobuf type {@code HomeNpcData}
@@ -115,62 +115,21 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int SPAWN_POS_FIELD_NUMBER = 11;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnPos_;
+    public static final int COSTUME_ID_FIELD_NUMBER = 6;
+    private int costumeId_ = 0;
     /**
-     * <code>.Vector spawn_pos = 11;</code>
-     * @return Whether the spawnPos field is set.
+     * <code>uint32 costume_id = 6;</code>
+     * @return The costumeId.
      */
     @java.lang.Override
-    public boolean hasSpawnPos() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector spawn_pos = 11;</code>
-     * @return The spawnPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos() {
-      return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
-    }
-    /**
-     * <code>.Vector spawn_pos = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder() {
-      return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
+    public int getCostumeId() {
+      return costumeId_;
     }
 
-    public static final int SPAWN_ROT_FIELD_NUMBER = 5;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnRot_;
-    /**
-     * <code>.Vector spawn_rot = 5;</code>
-     * @return Whether the spawnRot field is set.
-     */
-    @java.lang.Override
-    public boolean hasSpawnRot() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.Vector spawn_rot = 5;</code>
-     * @return The spawnRot.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnRot() {
-      return spawnRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnRot_;
-    }
-    /**
-     * <code>.Vector spawn_rot = 5;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnRotOrBuilder() {
-      return spawnRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnRot_;
-    }
-
-    public static final int AVATAR_ID_FIELD_NUMBER = 14;
+    public static final int AVATAR_ID_FIELD_NUMBER = 8;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 14;</code>
+     * <code>uint32 avatar_id = 8;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -178,15 +137,56 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
       return avatarId_;
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 7;
-    private int costumeId_ = 0;
+    public static final int SPAWN_ROT_FIELD_NUMBER = 12;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnRot_;
     /**
-     * <code>uint32 costume_id = 7;</code>
-     * @return The costumeId.
+     * <code>.Vector spawn_rot = 12;</code>
+     * @return Whether the spawnRot field is set.
      */
     @java.lang.Override
-    public int getCostumeId() {
-      return costumeId_;
+    public boolean hasSpawnRot() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector spawn_rot = 12;</code>
+     * @return The spawnRot.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnRot() {
+      return spawnRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnRot_;
+    }
+    /**
+     * <code>.Vector spawn_rot = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnRotOrBuilder() {
+      return spawnRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnRot_;
+    }
+
+    public static final int SPAWN_POS_FIELD_NUMBER = 14;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnPos_;
+    /**
+     * <code>.Vector spawn_pos = 14;</code>
+     * @return Whether the spawnPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasSpawnPos() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.Vector spawn_pos = 14;</code>
+     * @return The spawnPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos() {
+      return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
+    }
+    /**
+     * <code>.Vector spawn_pos = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder() {
+      return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -203,37 +203,37 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(5, getSpawnRot());
-      }
       if (costumeId_ != 0) {
-        output.writeUInt32(7, costumeId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getSpawnPos());
+        output.writeUInt32(6, costumeId_);
       }
       if (avatarId_ != 0) {
-        output.writeUInt32(14, avatarId_);
+        output.writeUInt32(8, avatarId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(12, getSpawnRot());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(14, getSpawnPos());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getSpawnRot());
-      }
       if (costumeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, costumeId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getSpawnPos());
+          .computeUInt32Size(6, costumeId_);
       }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, avatarId_);
+          .computeUInt32Size(8, avatarId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(12, getSpawnRot());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, getSpawnPos());
       }
       return size;
     }
@@ -259,20 +259,20 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.HomeNpcDataOuterClass.HomeNpcData other = (emu.grasscutter.net.proto.HomeNpcDataOuterClass.HomeNpcData) obj;
 
-      if (hasSpawnPos() != other.hasSpawnPos()) return false;
-      if (hasSpawnPos()) {
-        if (!getSpawnPos()
-            .equals(other.getSpawnPos())) return false;
-      }
+      if (getCostumeId()
+          != other.getCostumeId()) return false;
+      if (getAvatarId()
+          != other.getAvatarId()) return false;
       if (hasSpawnRot() != other.hasSpawnRot()) return false;
       if (hasSpawnRot()) {
         if (!getSpawnRot()
             .equals(other.getSpawnRot())) return false;
       }
-      if (getAvatarId()
-          != other.getAvatarId()) return false;
-      if (getCostumeId()
-          != other.getCostumeId()) return false;
+      if (hasSpawnPos() != other.hasSpawnPos()) return false;
+      if (hasSpawnPos()) {
+        if (!getSpawnPos()
+            .equals(other.getSpawnPos())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -284,18 +284,18 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasSpawnPos()) {
-        hash = (37 * hash) + SPAWN_POS_FIELD_NUMBER;
-        hash = (53 * hash) + getSpawnPos().hashCode();
-      }
+      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCostumeId();
+      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAvatarId();
       if (hasSpawnRot()) {
         hash = (37 * hash) + SPAWN_ROT_FIELD_NUMBER;
         hash = (53 * hash) + getSpawnRot().hashCode();
       }
-      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAvatarId();
-      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCostumeId();
+      if (hasSpawnPos()) {
+        hash = (37 * hash) + SPAWN_POS_FIELD_NUMBER;
+        hash = (53 * hash) + getSpawnPos().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -426,26 +426,26 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetSpawnPosFieldBuilder();
           internalGetSpawnRotFieldBuilder();
+          internalGetSpawnPosFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        spawnPos_ = null;
-        if (spawnPosBuilder_ != null) {
-          spawnPosBuilder_.dispose();
-          spawnPosBuilder_ = null;
-        }
+        costumeId_ = 0;
+        avatarId_ = 0;
         spawnRot_ = null;
         if (spawnRotBuilder_ != null) {
           spawnRotBuilder_.dispose();
           spawnRotBuilder_ = null;
         }
-        avatarId_ = 0;
-        costumeId_ = 0;
+        spawnPos_ = null;
+        if (spawnPosBuilder_ != null) {
+          spawnPosBuilder_.dispose();
+          spawnPosBuilder_ = null;
+        }
         return this;
       }
 
@@ -479,24 +479,24 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
 
       private void buildPartial0(emu.grasscutter.net.proto.HomeNpcDataOuterClass.HomeNpcData result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.spawnPos_ = spawnPosBuilder_ == null
-              ? spawnPos_
-              : spawnPosBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.costumeId_ = costumeId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.avatarId_ = avatarId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.spawnRot_ = spawnRotBuilder_ == null
               ? spawnRot_
               : spawnRotBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.avatarId_ = avatarId_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.costumeId_ = costumeId_;
+          result.spawnPos_ = spawnPosBuilder_ == null
+              ? spawnPos_
+              : spawnPosBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -513,17 +513,17 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeNpcDataOuterClass.HomeNpcData other) {
         if (other == emu.grasscutter.net.proto.HomeNpcDataOuterClass.HomeNpcData.getDefaultInstance()) return this;
-        if (other.hasSpawnPos()) {
-          mergeSpawnPos(other.getSpawnPos());
-        }
-        if (other.hasSpawnRot()) {
-          mergeSpawnRot(other.getSpawnRot());
+        if (other.getCostumeId() != 0) {
+          setCostumeId(other.getCostumeId());
         }
         if (other.getAvatarId() != 0) {
           setAvatarId(other.getAvatarId());
         }
-        if (other.getCostumeId() != 0) {
-          setCostumeId(other.getCostumeId());
+        if (other.hasSpawnRot()) {
+          mergeSpawnRot(other.getSpawnRot());
+        }
+        if (other.hasSpawnPos()) {
+          mergeSpawnPos(other.getSpawnPos());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -549,30 +549,30 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 48: {
+                costumeId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 48
+              case 64: {
+                avatarId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
+              case 98: {
                 input.readMessage(
                     internalGetSpawnRotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 42
-              case 56: {
-                costumeId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
-              case 90: {
+              } // case 98
+              case 114: {
                 input.readMessage(
                     internalGetSpawnPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 90
-              case 112: {
-                avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -590,137 +590,82 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnPos_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> spawnPosBuilder_;
+      private int costumeId_ ;
       /**
-       * <code>.Vector spawn_pos = 11;</code>
-       * @return Whether the spawnPos field is set.
+       * <code>uint32 costume_id = 6;</code>
+       * @return The costumeId.
        */
-      public boolean hasSpawnPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+      @java.lang.Override
+      public int getCostumeId() {
+        return costumeId_;
       }
       /**
-       * <code>.Vector spawn_pos = 11;</code>
-       * @return The spawnPos.
+       * <code>uint32 costume_id = 6;</code>
+       * @param value The costumeId to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos() {
-        if (spawnPosBuilder_ == null) {
-          return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
-        } else {
-          return spawnPosBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector spawn_pos = 11;</code>
-       */
-      public Builder setSpawnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (spawnPosBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          spawnPos_ = value;
-        } else {
-          spawnPosBuilder_.setMessage(value);
-        }
+      public Builder setCostumeId(int value) {
+
+        costumeId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 11;</code>
+       * <code>uint32 costume_id = 6;</code>
+       * @return This builder for chaining.
        */
-      public Builder setSpawnPos(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (spawnPosBuilder_ == null) {
-          spawnPos_ = builderForValue.build();
-        } else {
-          spawnPosBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector spawn_pos = 11;</code>
-       */
-      public Builder mergeSpawnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (spawnPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            spawnPos_ != null &&
-            spawnPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getSpawnPosBuilder().mergeFrom(value);
-          } else {
-            spawnPos_ = value;
-          }
-        } else {
-          spawnPosBuilder_.mergeFrom(value);
-        }
-        if (spawnPos_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector spawn_pos = 11;</code>
-       */
-      public Builder clearSpawnPos() {
+      public Builder clearCostumeId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        spawnPos_ = null;
-        if (spawnPosBuilder_ != null) {
-          spawnPosBuilder_.dispose();
-          spawnPosBuilder_ = null;
-        }
+        costumeId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int avatarId_ ;
+      /**
+       * <code>uint32 avatar_id = 8;</code>
+       * @return The avatarId.
+       */
+      @java.lang.Override
+      public int getAvatarId() {
+        return avatarId_;
+      }
+      /**
+       * <code>uint32 avatar_id = 8;</code>
+       * @param value The avatarId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarId(int value) {
+
+        avatarId_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector spawn_pos = 11;</code>
+       * <code>uint32 avatar_id = 8;</code>
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getSpawnPosBuilder() {
-        bitField0_ |= 0x00000001;
+      public Builder clearAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        avatarId_ = 0;
         onChanged();
-        return internalGetSpawnPosFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector spawn_pos = 11;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder() {
-        if (spawnPosBuilder_ != null) {
-          return spawnPosBuilder_.getMessageOrBuilder();
-        } else {
-          return spawnPos_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
-        }
-      }
-      /**
-       * <code>.Vector spawn_pos = 11;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetSpawnPosFieldBuilder() {
-        if (spawnPosBuilder_ == null) {
-          spawnPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getSpawnPos(),
-                  getParentForChildren(),
-                  isClean());
-          spawnPos_ = null;
-        }
-        return spawnPosBuilder_;
+        return this;
       }
 
       private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnRot_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> spawnRotBuilder_;
       /**
-       * <code>.Vector spawn_rot = 5;</code>
+       * <code>.Vector spawn_rot = 12;</code>
        * @return Whether the spawnRot field is set.
        */
       public boolean hasSpawnRot() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector spawn_rot = 5;</code>
+       * <code>.Vector spawn_rot = 12;</code>
        * @return The spawnRot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnRot() {
@@ -731,7 +676,7 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector spawn_rot = 5;</code>
+       * <code>.Vector spawn_rot = 12;</code>
        */
       public Builder setSpawnRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (spawnRotBuilder_ == null) {
@@ -740,12 +685,12 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           spawnRotBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector spawn_rot = 5;</code>
+       * <code>.Vector spawn_rot = 12;</code>
        */
       public Builder setSpawnRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -754,16 +699,16 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
         } else {
           spawnRotBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector spawn_rot = 5;</code>
+       * <code>.Vector spawn_rot = 12;</code>
        */
       public Builder mergeSpawnRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (spawnRotBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             spawnRot_ != null &&
             spawnRot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getSpawnRotBuilder().mergeFrom(value);
@@ -774,16 +719,16 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
           spawnRotBuilder_.mergeFrom(value);
         }
         if (spawnRot_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector spawn_rot = 5;</code>
+       * <code>.Vector spawn_rot = 12;</code>
        */
       public Builder clearSpawnRot() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         spawnRot_ = null;
         if (spawnRotBuilder_ != null) {
           spawnRotBuilder_.dispose();
@@ -793,15 +738,15 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Vector spawn_rot = 5;</code>
+       * <code>.Vector spawn_rot = 12;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getSpawnRotBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetSpawnRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector spawn_rot = 5;</code>
+       * <code>.Vector spawn_rot = 12;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnRotOrBuilder() {
         if (spawnRotBuilder_ != null) {
@@ -812,7 +757,7 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.Vector spawn_rot = 5;</code>
+       * <code>.Vector spawn_rot = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -828,68 +773,123 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
         return spawnRotBuilder_;
       }
 
-      private int avatarId_ ;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector spawnPos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> spawnPosBuilder_;
       /**
-       * <code>uint32 avatar_id = 14;</code>
-       * @return The avatarId.
+       * <code>.Vector spawn_pos = 14;</code>
+       * @return Whether the spawnPos field is set.
        */
-      @java.lang.Override
-      public int getAvatarId() {
-        return avatarId_;
+      public boolean hasSpawnPos() {
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>uint32 avatar_id = 14;</code>
-       * @param value The avatarId to set.
-       * @return This builder for chaining.
+       * <code>.Vector spawn_pos = 14;</code>
+       * @return The spawnPos.
        */
-      public Builder setAvatarId(int value) {
-
-        avatarId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getSpawnPos() {
+        if (spawnPosBuilder_ == null) {
+          return spawnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
+        } else {
+          return spawnPosBuilder_.getMessage();
+        }
       }
       /**
-       * <code>uint32 avatar_id = 14;</code>
-       * @return This builder for chaining.
+       * <code>.Vector spawn_pos = 14;</code>
        */
-      public Builder clearAvatarId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        avatarId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int costumeId_ ;
-      /**
-       * <code>uint32 costume_id = 7;</code>
-       * @return The costumeId.
-       */
-      @java.lang.Override
-      public int getCostumeId() {
-        return costumeId_;
-      }
-      /**
-       * <code>uint32 costume_id = 7;</code>
-       * @param value The costumeId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCostumeId(int value) {
-
-        costumeId_ = value;
+      public Builder setSpawnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (spawnPosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          spawnPos_ = value;
+        } else {
+          spawnPosBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 costume_id = 7;</code>
-       * @return This builder for chaining.
+       * <code>.Vector spawn_pos = 14;</code>
        */
-      public Builder clearCostumeId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        costumeId_ = 0;
+      public Builder setSpawnPos(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (spawnPosBuilder_ == null) {
+          spawnPos_ = builderForValue.build();
+        } else {
+          spawnPosBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.Vector spawn_pos = 14;</code>
+       */
+      public Builder mergeSpawnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (spawnPosBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            spawnPos_ != null &&
+            spawnPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getSpawnPosBuilder().mergeFrom(value);
+          } else {
+            spawnPos_ = value;
+          }
+        } else {
+          spawnPosBuilder_.mergeFrom(value);
+        }
+        if (spawnPos_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector spawn_pos = 14;</code>
+       */
+      public Builder clearSpawnPos() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        spawnPos_ = null;
+        if (spawnPosBuilder_ != null) {
+          spawnPosBuilder_.dispose();
+          spawnPosBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector spawn_pos = 14;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getSpawnPosBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetSpawnPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector spawn_pos = 14;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSpawnPosOrBuilder() {
+        if (spawnPosBuilder_ != null) {
+          return spawnPosBuilder_.getMessageOrBuilder();
+        } else {
+          return spawnPos_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : spawnPos_;
+        }
+      }
+      /**
+       * <code>.Vector spawn_pos = 14;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetSpawnPosFieldBuilder() {
+        if (spawnPosBuilder_ == null) {
+          spawnPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getSpawnPos(),
+                  getParentForChildren(),
+                  isClean());
+          spawnPos_ = null;
+        }
+        return spawnPosBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:HomeNpcData)
@@ -958,9 +958,9 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021HomeNpcData.proto\032\014Vector.proto\"l\n\013Hom" +
-      "eNpcData\022\032\n\tspawn_pos\030\013 \001(\0132\007.Vector\022\032\n\t" +
-      "spawn_rot\030\005 \001(\0132\007.Vector\022\021\n\tavatar_id\030\016 " +
-      "\001(\r\022\022\n\ncostume_id\030\007 \001(\rB\033\n\031emu.grasscutt" +
+      "eNpcData\022\022\n\ncostume_id\030\006 \001(\r\022\021\n\tavatar_i" +
+      "d\030\010 \001(\r\022\032\n\tspawn_rot\030\014 \001(\0132\007.Vector\022\032\n\ts" +
+      "pawn_pos\030\016 \001(\0132\007.VectorB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -973,7 +973,7 @@ public final class HomeNpcDataOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_HomeNpcData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeNpcData_descriptor,
-        new java.lang.String[] { "SpawnPos", "SpawnRot", "AvatarId", "CostumeId", });
+        new java.lang.String[] { "CostumeId", "AvatarId", "SpawnRot", "SpawnPos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

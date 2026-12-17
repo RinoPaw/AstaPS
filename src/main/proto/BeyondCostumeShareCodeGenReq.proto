@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25964
+message BeyondCostumeShareCodeGenReq {
+  string FAFKELGHKBE = 2;
+  bool PBKKHGHPOBD = 4;
+}

@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "MapMarkPoint.proto";
 
+// CmdId: 28887
 message MarkMapReq {
   enum Operation {
     Operation_ADD = 0;
@@ -11,7 +12,7 @@ message MarkMapReq {
     Operation_DEL = 2;
     Operation_GET = 3;
   }
-  MapMarkPoint mark = 3;
-  MapMarkPoint old = 6;
-  MarkMapReq.Operation op = 2;
+  MarkMapReq.Operation op = 1;
+  MapMarkPoint mark = 6;
+  MapMarkPoint old = 10;
 }

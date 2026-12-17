@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message UgcMusicNote {
-  uint32 end_time = 11;
-  uint32 start_time = 12;
+  uint32 start_time = 4;
+  uint32 end_time = 6;
 }

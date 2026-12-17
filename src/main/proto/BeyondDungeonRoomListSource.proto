@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondDungeonRoomListSource {
+  BeyondDungeonRoomListSource_NONE = 0;
+  BeyondDungeonRoomListSource_STARRED_DUNGEON = 1;
+  BeyondDungeonRoomListSource_STARRED_ROOM = 2;
+  BeyondDungeonRoomListSource_OWNER = 3;
+  BeyondDungeonRoomListSource_HISTORY = 4;
+  BeyondDungeonRoomListSource_SEARCH = 5;
+  BeyondDungeonRoomListSource_OFFICIAL = 6;
+  BeyondDungeonRoomListSource_TEMPLATE = 7;
+}

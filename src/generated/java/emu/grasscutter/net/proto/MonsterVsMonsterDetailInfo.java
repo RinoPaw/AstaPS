@@ -31,27 +31,27 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ> 
+    java.util.List<emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry> 
         getLevelInfoListList();
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ getLevelInfoList(int index);
+    emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry getLevelInfoList(int index);
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJOrBuilder getLevelInfoListOrBuilder(
+    emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,1111 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.class, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.Builder.class);
     }
 
+    public interface LevelInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_MonsterVsMonsterDetailInfo.LevelInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+
+      /**
+       * <code>bool is_unlock = 2;</code>
+       * @return The isUnlock.
+       */
+      boolean getIsUnlock();
+
+      /**
+       * <code>bool is_played = 3;</code>
+       * @return The isPlayed.
+       */
+      boolean getIsPlayed();
+
+      /**
+       * <code>bool is_finished = 4;</code>
+       * @return The isFinished.
+       */
+      boolean getIsFinished();
+
+      /**
+       * <code>uint32 KFLCAEJAJJG = 5;</code>
+       * @return The kFLCAEJAJJG.
+       */
+      int getKFLCAEJAJJG();
+
+      /**
+       * <code>uint32 OJCPCJIDPNJ = 6;</code>
+       * @return The oJCPCJIDPNJ.
+       */
+      int getOJCPCJIDPNJ();
+
+      /**
+       * <code>uint32 OELKJKNNNHK = 7;</code>
+       * @return The oELKJKNNNHK.
+       */
+      int getOELKJKNNNHK();
+
+      /**
+       * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+       * @return A list containing the fAJFDEJLDJJ.
+       */
+      java.util.List<java.lang.Integer> getFAJFDEJLDJJList();
+      /**
+       * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+       * @return The count of fAJFDEJLDJJ.
+       */
+      int getFAJFDEJLDJJCount();
+      /**
+       * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+       * @param index The index of the element to return.
+       * @return The fAJFDEJLDJJ at the given index.
+       */
+      int getFAJFDEJLDJJ(int index);
+    }
+    /**
+     * Protobuf type {@code _MonsterVsMonsterDetailInfo.LevelInfoEntry}
+     */
+    public static final class LevelInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_MonsterVsMonsterDetailInfo.LevelInfoEntry)
+        LevelInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelInfoEntry");
+      }
+      // Use LevelInfoEntry.newBuilder() to construct.
+      private LevelInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelInfoEntry() {
+        fAJFDEJLDJJ_ = emptyIntList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo.internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo.internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo.internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder.class);
+      }
+
+      public static final int LEVEL_ID_FIELD_NUMBER = 1;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      public static final int IS_UNLOCK_FIELD_NUMBER = 2;
+      private boolean isUnlock_ = false;
+      /**
+       * <code>bool is_unlock = 2;</code>
+       * @return The isUnlock.
+       */
+      @java.lang.Override
+      public boolean getIsUnlock() {
+        return isUnlock_;
+      }
+
+      public static final int IS_PLAYED_FIELD_NUMBER = 3;
+      private boolean isPlayed_ = false;
+      /**
+       * <code>bool is_played = 3;</code>
+       * @return The isPlayed.
+       */
+      @java.lang.Override
+      public boolean getIsPlayed() {
+        return isPlayed_;
+      }
+
+      public static final int IS_FINISHED_FIELD_NUMBER = 4;
+      private boolean isFinished_ = false;
+      /**
+       * <code>bool is_finished = 4;</code>
+       * @return The isFinished.
+       */
+      @java.lang.Override
+      public boolean getIsFinished() {
+        return isFinished_;
+      }
+
+      public static final int KFLCAEJAJJG_FIELD_NUMBER = 5;
+      private int kFLCAEJAJJG_ = 0;
+      /**
+       * <code>uint32 KFLCAEJAJJG = 5;</code>
+       * @return The kFLCAEJAJJG.
+       */
+      @java.lang.Override
+      public int getKFLCAEJAJJG() {
+        return kFLCAEJAJJG_;
+      }
+
+      public static final int OJCPCJIDPNJ_FIELD_NUMBER = 6;
+      private int oJCPCJIDPNJ_ = 0;
+      /**
+       * <code>uint32 OJCPCJIDPNJ = 6;</code>
+       * @return The oJCPCJIDPNJ.
+       */
+      @java.lang.Override
+      public int getOJCPCJIDPNJ() {
+        return oJCPCJIDPNJ_;
+      }
+
+      public static final int OELKJKNNNHK_FIELD_NUMBER = 7;
+      private int oELKJKNNNHK_ = 0;
+      /**
+       * <code>uint32 OELKJKNNNHK = 7;</code>
+       * @return The oELKJKNNNHK.
+       */
+      @java.lang.Override
+      public int getOELKJKNNNHK() {
+        return oELKJKNNNHK_;
+      }
+
+      public static final int FAJFDEJLDJJ_FIELD_NUMBER = 8;
+      @SuppressWarnings("serial")
+      private com.google.protobuf.Internal.IntList fAJFDEJLDJJ_ =
+          emptyIntList();
+      /**
+       * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+       * @return A list containing the fAJFDEJLDJJ.
+       */
+      @java.lang.Override
+      public java.util.List<java.lang.Integer>
+          getFAJFDEJLDJJList() {
+        return fAJFDEJLDJJ_;
+      }
+      /**
+       * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+       * @return The count of fAJFDEJLDJJ.
+       */
+      public int getFAJFDEJLDJJCount() {
+        return fAJFDEJLDJJ_.size();
+      }
+      /**
+       * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+       * @param index The index of the element to return.
+       * @return The fAJFDEJLDJJ at the given index.
+       */
+      public int getFAJFDEJLDJJ(int index) {
+        return fAJFDEJLDJJ_.getInt(index);
+      }
+      private int fAJFDEJLDJJMemoizedSerializedSize = -1;
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        getSerializedSize();
+        if (levelId_ != 0) {
+          output.writeUInt32(1, levelId_);
+        }
+        if (isUnlock_ != false) {
+          output.writeBool(2, isUnlock_);
+        }
+        if (isPlayed_ != false) {
+          output.writeBool(3, isPlayed_);
+        }
+        if (isFinished_ != false) {
+          output.writeBool(4, isFinished_);
+        }
+        if (kFLCAEJAJJG_ != 0) {
+          output.writeUInt32(5, kFLCAEJAJJG_);
+        }
+        if (oJCPCJIDPNJ_ != 0) {
+          output.writeUInt32(6, oJCPCJIDPNJ_);
+        }
+        if (oELKJKNNNHK_ != 0) {
+          output.writeUInt32(7, oELKJKNNNHK_);
+        }
+        if (getFAJFDEJLDJJList().size() > 0) {
+          output.writeUInt32NoTag(66);
+          output.writeUInt32NoTag(fAJFDEJLDJJMemoizedSerializedSize);
+        }
+        for (int i = 0; i < fAJFDEJLDJJ_.size(); i++) {
+          output.writeUInt32NoTag(fAJFDEJLDJJ_.getInt(i));
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, levelId_);
+        }
+        if (isUnlock_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(2, isUnlock_);
+        }
+        if (isPlayed_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(3, isPlayed_);
+        }
+        if (isFinished_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(4, isFinished_);
+        }
+        if (kFLCAEJAJJG_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(5, kFLCAEJAJJG_);
+        }
+        if (oJCPCJIDPNJ_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(6, oJCPCJIDPNJ_);
+        }
+        if (oELKJKNNNHK_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(7, oELKJKNNNHK_);
+        }
+        {
+          int dataSize = 0;
+          for (int i = 0; i < fAJFDEJLDJJ_.size(); i++) {
+            dataSize += com.google.protobuf.CodedOutputStream
+              .computeUInt32SizeNoTag(fAJFDEJLDJJ_.getInt(i));
+          }
+          size += dataSize;
+          if (!getFAJFDEJLDJJList().isEmpty()) {
+            size += 1;
+            size += com.google.protobuf.CodedOutputStream
+                .computeInt32SizeNoTag(dataSize);
+          }
+          fAJFDEJLDJJMemoizedSerializedSize = dataSize;
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry other = (emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry) obj;
+
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (getIsUnlock()
+            != other.getIsUnlock()) return false;
+        if (getIsPlayed()
+            != other.getIsPlayed()) return false;
+        if (getIsFinished()
+            != other.getIsFinished()) return false;
+        if (getKFLCAEJAJJG()
+            != other.getKFLCAEJAJJG()) return false;
+        if (getOJCPCJIDPNJ()
+            != other.getOJCPCJIDPNJ()) return false;
+        if (getOELKJKNNNHK()
+            != other.getOELKJKNNNHK()) return false;
+        if (!getFAJFDEJLDJJList()
+            .equals(other.getFAJFDEJLDJJList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (37 * hash) + IS_UNLOCK_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsUnlock());
+        hash = (37 * hash) + IS_PLAYED_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsPlayed());
+        hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsFinished());
+        hash = (37 * hash) + KFLCAEJAJJG_FIELD_NUMBER;
+        hash = (53 * hash) + getKFLCAEJAJJG();
+        hash = (37 * hash) + OJCPCJIDPNJ_FIELD_NUMBER;
+        hash = (53 * hash) + getOJCPCJIDPNJ();
+        hash = (37 * hash) + OELKJKNNNHK_FIELD_NUMBER;
+        hash = (53 * hash) + getOELKJKNNNHK();
+        if (getFAJFDEJLDJJCount() > 0) {
+          hash = (37 * hash) + FAJFDEJLDJJ_FIELD_NUMBER;
+          hash = (53 * hash) + getFAJFDEJLDJJList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _MonsterVsMonsterDetailInfo.LevelInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_MonsterVsMonsterDetailInfo.LevelInfoEntry)
+          emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo.internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo.internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          levelId_ = 0;
+          isUnlock_ = false;
+          isPlayed_ = false;
+          isFinished_ = false;
+          kFLCAEJAJJG_ = 0;
+          oJCPCJIDPNJ_ = 0;
+          oELKJKNNNHK_ = 0;
+          fAJFDEJLDJJ_ = emptyIntList();
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo.internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry build() {
+          emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry result = new emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.levelId_ = levelId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.isUnlock_ = isUnlock_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.isPlayed_ = isPlayed_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.isFinished_ = isFinished_;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.kFLCAEJAJJG_ = kFLCAEJAJJG_;
+          }
+          if (((from_bitField0_ & 0x00000020) != 0)) {
+            result.oJCPCJIDPNJ_ = oJCPCJIDPNJ_;
+          }
+          if (((from_bitField0_ & 0x00000040) != 0)) {
+            result.oELKJKNNNHK_ = oELKJKNNNHK_;
+          }
+          if (((from_bitField0_ & 0x00000080) != 0)) {
+            fAJFDEJLDJJ_.makeImmutable();
+            result.fAJFDEJLDJJ_ = fAJFDEJLDJJ_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.getDefaultInstance()) return this;
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          if (other.getIsUnlock() != false) {
+            setIsUnlock(other.getIsUnlock());
+          }
+          if (other.getIsPlayed() != false) {
+            setIsPlayed(other.getIsPlayed());
+          }
+          if (other.getIsFinished() != false) {
+            setIsFinished(other.getIsFinished());
+          }
+          if (other.getKFLCAEJAJJG() != 0) {
+            setKFLCAEJAJJG(other.getKFLCAEJAJJG());
+          }
+          if (other.getOJCPCJIDPNJ() != 0) {
+            setOJCPCJIDPNJ(other.getOJCPCJIDPNJ());
+          }
+          if (other.getOELKJKNNNHK() != 0) {
+            setOELKJKNNNHK(other.getOELKJKNNNHK());
+          }
+          if (!other.fAJFDEJLDJJ_.isEmpty()) {
+            if (fAJFDEJLDJJ_.isEmpty()) {
+              fAJFDEJLDJJ_ = other.fAJFDEJLDJJ_;
+              fAJFDEJLDJJ_.makeImmutable();
+              bitField0_ |= 0x00000080;
+            } else {
+              ensureFAJFDEJLDJJIsMutable();
+              fAJFDEJLDJJ_.addAll(other.fAJFDEJLDJJ_);
+            }
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  isUnlock_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  isPlayed_ = input.readBool();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                case 32: {
+                  isFinished_ = input.readBool();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 32
+                case 40: {
+                  kFLCAEJAJJG_ = input.readUInt32();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 40
+                case 48: {
+                  oJCPCJIDPNJ_ = input.readUInt32();
+                  bitField0_ |= 0x00000020;
+                  break;
+                } // case 48
+                case 56: {
+                  oELKJKNNNHK_ = input.readUInt32();
+                  bitField0_ |= 0x00000040;
+                  break;
+                } // case 56
+                case 64: {
+                  int v = input.readUInt32();
+                  ensureFAJFDEJLDJJIsMutable();
+                  fAJFDEJLDJJ_.addInt(v);
+                  break;
+                } // case 64
+                case 66: {
+                  int length = input.readRawVarint32();
+                  int limit = input.pushLimit(length);
+                  ensureFAJFDEJLDJJIsMutable();
+                  while (input.getBytesUntilLimit() > 0) {
+                    fAJFDEJLDJJ_.addInt(input.readUInt32());
+                  }
+                  input.popLimit(limit);
+                  break;
+                } // case 66
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isUnlock_ ;
+        /**
+         * <code>bool is_unlock = 2;</code>
+         * @return The isUnlock.
+         */
+        @java.lang.Override
+        public boolean getIsUnlock() {
+          return isUnlock_;
+        }
+        /**
+         * <code>bool is_unlock = 2;</code>
+         * @param value The isUnlock to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsUnlock(boolean value) {
+
+          isUnlock_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_unlock = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsUnlock() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isUnlock_ = false;
+          onChanged();
+          return this;
+        }
+
+        private boolean isPlayed_ ;
+        /**
+         * <code>bool is_played = 3;</code>
+         * @return The isPlayed.
+         */
+        @java.lang.Override
+        public boolean getIsPlayed() {
+          return isPlayed_;
+        }
+        /**
+         * <code>bool is_played = 3;</code>
+         * @param value The isPlayed to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsPlayed(boolean value) {
+
+          isPlayed_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_played = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsPlayed() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          isPlayed_ = false;
+          onChanged();
+          return this;
+        }
+
+        private boolean isFinished_ ;
+        /**
+         * <code>bool is_finished = 4;</code>
+         * @return The isFinished.
+         */
+        @java.lang.Override
+        public boolean getIsFinished() {
+          return isFinished_;
+        }
+        /**
+         * <code>bool is_finished = 4;</code>
+         * @param value The isFinished to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsFinished(boolean value) {
+
+          isFinished_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_finished = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsFinished() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          isFinished_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int kFLCAEJAJJG_ ;
+        /**
+         * <code>uint32 KFLCAEJAJJG = 5;</code>
+         * @return The kFLCAEJAJJG.
+         */
+        @java.lang.Override
+        public int getKFLCAEJAJJG() {
+          return kFLCAEJAJJG_;
+        }
+        /**
+         * <code>uint32 KFLCAEJAJJG = 5;</code>
+         * @param value The kFLCAEJAJJG to set.
+         * @return This builder for chaining.
+         */
+        public Builder setKFLCAEJAJJG(int value) {
+
+          kFLCAEJAJJG_ = value;
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 KFLCAEJAJJG = 5;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearKFLCAEJAJJG() {
+          bitField0_ = (bitField0_ & ~0x00000010);
+          kFLCAEJAJJG_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int oJCPCJIDPNJ_ ;
+        /**
+         * <code>uint32 OJCPCJIDPNJ = 6;</code>
+         * @return The oJCPCJIDPNJ.
+         */
+        @java.lang.Override
+        public int getOJCPCJIDPNJ() {
+          return oJCPCJIDPNJ_;
+        }
+        /**
+         * <code>uint32 OJCPCJIDPNJ = 6;</code>
+         * @param value The oJCPCJIDPNJ to set.
+         * @return This builder for chaining.
+         */
+        public Builder setOJCPCJIDPNJ(int value) {
+
+          oJCPCJIDPNJ_ = value;
+          bitField0_ |= 0x00000020;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 OJCPCJIDPNJ = 6;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearOJCPCJIDPNJ() {
+          bitField0_ = (bitField0_ & ~0x00000020);
+          oJCPCJIDPNJ_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int oELKJKNNNHK_ ;
+        /**
+         * <code>uint32 OELKJKNNNHK = 7;</code>
+         * @return The oELKJKNNNHK.
+         */
+        @java.lang.Override
+        public int getOELKJKNNNHK() {
+          return oELKJKNNNHK_;
+        }
+        /**
+         * <code>uint32 OELKJKNNNHK = 7;</code>
+         * @param value The oELKJKNNNHK to set.
+         * @return This builder for chaining.
+         */
+        public Builder setOELKJKNNNHK(int value) {
+
+          oELKJKNNNHK_ = value;
+          bitField0_ |= 0x00000040;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 OELKJKNNNHK = 7;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearOELKJKNNNHK() {
+          bitField0_ = (bitField0_ & ~0x00000040);
+          oELKJKNNNHK_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private com.google.protobuf.Internal.IntList fAJFDEJLDJJ_ = emptyIntList();
+        private void ensureFAJFDEJLDJJIsMutable() {
+          if (!fAJFDEJLDJJ_.isModifiable()) {
+            fAJFDEJLDJJ_ = makeMutableCopy(fAJFDEJLDJJ_);
+          }
+          bitField0_ |= 0x00000080;
+        }
+        /**
+         * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+         * @return A list containing the fAJFDEJLDJJ.
+         */
+        public java.util.List<java.lang.Integer>
+            getFAJFDEJLDJJList() {
+          fAJFDEJLDJJ_.makeImmutable();
+          return fAJFDEJLDJJ_;
+        }
+        /**
+         * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+         * @return The count of fAJFDEJLDJJ.
+         */
+        public int getFAJFDEJLDJJCount() {
+          return fAJFDEJLDJJ_.size();
+        }
+        /**
+         * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+         * @param index The index of the element to return.
+         * @return The fAJFDEJLDJJ at the given index.
+         */
+        public int getFAJFDEJLDJJ(int index) {
+          return fAJFDEJLDJJ_.getInt(index);
+        }
+        /**
+         * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+         * @param index The index to set the value at.
+         * @param value The fAJFDEJLDJJ to set.
+         * @return This builder for chaining.
+         */
+        public Builder setFAJFDEJLDJJ(
+            int index, int value) {
+
+          ensureFAJFDEJLDJJIsMutable();
+          fAJFDEJLDJJ_.setInt(index, value);
+          bitField0_ |= 0x00000080;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+         * @param value The fAJFDEJLDJJ to add.
+         * @return This builder for chaining.
+         */
+        public Builder addFAJFDEJLDJJ(int value) {
+
+          ensureFAJFDEJLDJJIsMutable();
+          fAJFDEJLDJJ_.addInt(value);
+          bitField0_ |= 0x00000080;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+         * @param values The fAJFDEJLDJJ to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllFAJFDEJLDJJ(
+            java.lang.Iterable<? extends java.lang.Integer> values) {
+          ensureFAJFDEJLDJJIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, fAJFDEJLDJJ_);
+          bitField0_ |= 0x00000080;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 FAJFDEJLDJJ = 8;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearFAJFDEJLDJJ() {
+          fAJFDEJLDJJ_ = emptyIntList();
+          bitField0_ = (bitField0_ & ~0x00000080);
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_MonsterVsMonsterDetailInfo.LevelInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_MonsterVsMonsterDetailInfo.LevelInfoEntry)
+      private static final emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelInfoEntry>() {
+        @java.lang.Override
+        public LevelInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ> levelInfoList_;
+    private java.util.List<emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry> levelInfoList_;
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ> getLevelInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ getLevelInfoList(int index) {
+    public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+     * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJOrBuilder getLevelInfoListOrBuilder(
+    public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
     }
@@ -458,9 +1526,9 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ m =
+                emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.parser(),
+                        emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.parser(),
                         extensionRegistry);
                 if (levelInfoListBuilder_ == null) {
                   ensureLevelInfoListIsMutable();
@@ -487,22 +1555,22 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ> levelInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ>(levelInfoList_);
+          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry>(levelInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJOrBuilder> levelInfoListBuilder_;
+          emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ> getLevelInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelInfoList_);
         } else {
@@ -510,7 +1578,7 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,9 +1588,9 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ getLevelInfoList(int index) {
+      public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);
         } else {
@@ -530,10 +1598,10 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ value) {
+          int index, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -545,10 +1613,10 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.set(index, builderForValue.build());
@@ -559,9 +1627,9 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public Builder addLevelInfoList(emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ value) {
+      public Builder addLevelInfoList(emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -573,10 +1641,10 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ value) {
+          int index, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -588,10 +1656,10 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder builderForValue) {
+          emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(builderForValue.build());
@@ -602,10 +1670,10 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(index, builderForValue.build());
@@ -616,10 +1684,10 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addAllLevelInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry> values) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1699,7 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +1712,7 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,16 +1725,16 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder getLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJOrBuilder getLevelInfoListOrBuilder(
+      public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
           int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);  } else {
@@ -674,9 +1742,9 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder> 
            getLevelInfoListOrBuilderList() {
         if (levelInfoListBuilder_ != null) {
           return levelInfoListBuilder_.getMessageOrBuilderList();
@@ -685,33 +1753,33 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder addLevelInfoListBuilder() {
+      public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.getDefaultInstance());
+            emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder addLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.getDefaultInstance());
+            index, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .OCECKEMKIGJ level_info_list = 1;</code>
+       * <code>repeated ._MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder> 
            getLevelInfoListBuilderList() {
         return internalGetLevelInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJOrBuilder> 
+          emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder> 
           internalGetLevelInfoListFieldBuilder() {
         if (levelInfoListBuilder_ == null) {
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJ.Builder, emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.OCECKEMKIGJOrBuilder>(
+              emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.MonsterVsMonsterDetailInfo._MonsterVsMonsterDetailInfo.LevelInfoEntryOrBuilder>(
                   levelInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +1845,11 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__MonsterVsMonsterDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,16 +1859,19 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_MonsterVsMonsterDetailInfo.proto\032\021OCE" +
-      "CKEMKIGJ.proto\"D\n\033_MonsterVsMonsterDetai" +
-      "lInfo\022%\n\017level_info_list\030\001 \003(\0132\014.OCECKEM" +
-      "KIGJB\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\n!_MonsterVsMonsterDetailInfo.proto\"\227\002\n\033" +
+      "_MonsterVsMonsterDetailInfo\022D\n\017level_inf" +
+      "o_list\030\001 \003(\0132+._MonsterVsMonsterDetailIn" +
+      "fo.LevelInfoEntry\032\261\001\n\016LevelInfoEntry\022\020\n\010" +
+      "level_id\030\001 \001(\r\022\021\n\tis_unlock\030\002 \001(\010\022\021\n\tis_" +
+      "played\030\003 \001(\010\022\023\n\013is_finished\030\004 \001(\010\022\023\n\013KFL" +
+      "CAEJAJJG\030\005 \001(\r\022\023\n\013OJCPCJIDPNJ\030\006 \001(\r\022\023\n\013O" +
+      "ELKJKNNNHK\030\007 \001(\r\022\023\n\013FAJFDEJLDJJ\030\010 \003(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.getDescriptor(),
         });
     internal_static__MonsterVsMonsterDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -803,8 +1879,13 @@ public final class MonsterVsMonsterDetailInfo extends com.google.protobuf.Genera
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__MonsterVsMonsterDetailInfo_descriptor,
         new java.lang.String[] { "LevelInfoList", });
+    internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_descriptor =
+      internal_static__MonsterVsMonsterDetailInfo_descriptor.getNestedType(0);
+    internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__MonsterVsMonsterDetailInfo_LevelInfoEntry_descriptor,
+        new java.lang.String[] { "LevelId", "IsUnlock", "IsPlayed", "IsFinished", "KFLCAEJAJJG", "OJCPCJIDPNJ", "OELKJKNNNHK", "FAJFDEJLDJJ", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.OCECKEMKIGJOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

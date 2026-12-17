@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 1234
 message MarkNewNotify {
-  repeated uint32 id_list = 14;
-  uint32 mark_new_type = 7;
+  repeated uint32 id_list = 10;
+  uint32 mark_new_type = 13;
 }

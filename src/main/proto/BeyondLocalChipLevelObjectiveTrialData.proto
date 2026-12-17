@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalOneLevelObjectiveTrialData.proto";
+
+message BeyondLocalChipLevelObjectiveTrialData {
+  repeated BeyondLocalOneLevelObjectiveTrialData OLOMMJDKHKP = 1;
+  string chip_name = 501;
+  bool NNLBLHHPKPG = 502;
+  uint32 MEGPAKJPBJE = 503;
+  uint32 PINMHBIFKAC = 504;
+  bool HOJCGONLOPB = 505;
+}

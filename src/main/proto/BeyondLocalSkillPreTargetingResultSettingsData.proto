@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalBlueprintReferenceData.proto";
+
+message BeyondLocalSkillPreTargetingResultSettingsData {
+  bool NGOMPHGOLGA = 501;
+  float max_duration = 502;
+  int32 KPGBMBCPFML = 503;
+  int32 MOBBGEEHAKN = 504;
+  BeyondLocalBlueprintReferenceData filter_blueprint_reference = 505;
+}

@@ -31,16 +31,16 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cost_time = 2;</code>
-     * @return The costTime.
-     */
-    int getCostTime();
-
-    /**
      * <code>uint32 difficulty = 1;</code>
      * @return The difficulty.
      */
     int getDifficulty();
+
+    /**
+     * <code>uint32 cost_time = 2;</code>
+     * @return The costTime.
+     */
+    int getCostTime();
 
     /**
      * <code>bool is_open = 3;</code>
@@ -90,17 +90,6 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
               emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.class, emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.Builder.class);
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 2;
-    private int costTime_ = 0;
-    /**
-     * <code>uint32 cost_time = 2;</code>
-     * @return The costTime.
-     */
-    @java.lang.Override
-    public int getCostTime() {
-      return costTime_;
-    }
-
     public static final int DIFFICULTY_FIELD_NUMBER = 1;
     private int difficulty_ = 0;
     /**
@@ -110,6 +99,17 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
     @java.lang.Override
     public int getDifficulty() {
       return difficulty_;
+    }
+
+    public static final int COST_TIME_FIELD_NUMBER = 2;
+    private int costTime_ = 0;
+    /**
+     * <code>uint32 cost_time = 2;</code>
+     * @return The costTime.
+     */
+    @java.lang.Override
+    public int getCostTime() {
+      return costTime_;
     }
 
     public static final int IS_OPEN_FIELD_NUMBER = 3;
@@ -186,10 +186,10 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo other = (emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo) obj;
 
-      if (getCostTime()
-          != other.getCostTime()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
+      if (getCostTime()
+          != other.getCostTime()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +203,10 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCostTime();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
+      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCostTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
@@ -341,8 +341,8 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        costTime_ = 0;
         difficulty_ = 0;
+        costTime_ = 0;
         isOpen_ = false;
         return this;
       }
@@ -378,10 +378,10 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
       private void buildPartial0(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.costTime_ = costTime_;
+          result.difficulty_ = difficulty_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.difficulty_ = difficulty_;
+          result.costTime_ = costTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isOpen_ = isOpen_;
@@ -400,11 +400,11 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo other) {
         if (other == emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.getDefaultInstance()) return this;
-        if (other.getCostTime() != 0) {
-          setCostTime(other.getCostTime());
-        }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
+        }
+        if (other.getCostTime() != 0) {
+          setCostTime(other.getCostTime());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
@@ -435,12 +435,12 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
                 break;
               case 8: {
                 difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -465,38 +465,6 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private int costTime_ ;
-      /**
-       * <code>uint32 cost_time = 2;</code>
-       * @return The costTime.
-       */
-      @java.lang.Override
-      public int getCostTime() {
-        return costTime_;
-      }
-      /**
-       * <code>uint32 cost_time = 2;</code>
-       * @param value The costTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCostTime(int value) {
-
-        costTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cost_time = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCostTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        costTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int difficulty_ ;
       /**
        * <code>uint32 difficulty = 1;</code>
@@ -514,7 +482,7 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
       public Builder setDifficulty(int value) {
 
         difficulty_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,8 +491,40 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         difficulty_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int costTime_ ;
+      /**
+       * <code>uint32 cost_time = 2;</code>
+       * @return The costTime.
+       */
+      @java.lang.Override
+      public int getCostTime() {
+        return costTime_;
+      }
+      /**
+       * <code>uint32 cost_time = 2;</code>
+       * @param value The costTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCostTime(int value) {
+
+        costTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cost_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        costTime_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
   static {
     java.lang.String[] descriptorData = {
       "\n\"DuelHeartLevelDifficultyInfo.proto\"V\n\034" +
-      "DuelHeartLevelDifficultyInfo\022\021\n\tcost_tim" +
-      "e\030\002 \001(\r\022\022\n\ndifficulty\030\001 \001(\r\022\017\n\007is_open\030\003" +
+      "DuelHeartLevelDifficultyInfo\022\022\n\ndifficul" +
+      "ty\030\001 \001(\r\022\021\n\tcost_time\030\002 \001(\r\022\017\n\007is_open\030\003" +
       " \001(\010B\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };
@@ -641,7 +641,7 @@ public final class DuelHeartLevelDifficultyInfoOuterClass extends com.google.pro
     internal_static_DuelHeartLevelDifficultyInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DuelHeartLevelDifficultyInfo_descriptor,
-        new java.lang.String[] { "CostTime", "Difficulty", "IsOpen", });
+        new java.lang.String[] { "Difficulty", "CostTime", "IsOpen", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

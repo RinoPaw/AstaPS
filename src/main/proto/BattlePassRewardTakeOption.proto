@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "BattlePassRewardTag.proto";
 
 message BattlePassRewardTakeOption {
-  BattlePassRewardTag tag = 12;
-  uint32 option_idx = 2;
-  uint32 _battle_pass_plan = 14;
+  BattlePassRewardTag tag = 4;
+  uint32 option_idx = 9;
+  uint32 _battle_pass_plan = 13;
 }

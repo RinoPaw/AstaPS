@@ -31,11 +31,23 @@ public final class SceneAreaWeatherNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+     * <code>uint32 climate_type = 1;</code>
+     * @return The climateType.
+     */
+    int getClimateType();
+
+    /**
+     * <code>float trans_duration = 4;</code>
+     * @return The transDuration.
+     */
+    float getTransDuration();
+
+    /**
+     * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
      */
     int getWeatherValueMapCount();
     /**
-     * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+     * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
      */
     boolean containsWeatherValueMap(
         int key);
@@ -46,12 +58,12 @@ public final class SceneAreaWeatherNotifyOuterClass extends com.google.protobuf.
     java.util.Map<java.lang.Integer, java.lang.String>
     getWeatherValueMap();
     /**
-     * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+     * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.String>
     getWeatherValueMapMap();
     /**
-     * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+     * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
      */
     /* nullable */
 java.lang.String getWeatherValueMapOrDefault(
@@ -59,36 +71,28 @@ java.lang.String getWeatherValueMapOrDefault(
         /* nullable */
 java.lang.String defaultValue);
     /**
-     * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+     * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
      */
     java.lang.String getWeatherValueMapOrThrow(
         int key);
 
     /**
-     * <code>uint32 climate_type = 9;</code>
-     * @return The climateType.
-     */
-    int getClimateType();
-
-    /**
-     * <code>float trans_duration = 6;</code>
-     * @return The transDuration.
-     */
-    float getTransDuration();
-
-    /**
-     * <code>uint32 weather_area_id = 3;</code>
+     * <code>uint32 weather_area_id = 9;</code>
      * @return The weatherAreaId.
      */
     int getWeatherAreaId();
 
     /**
-     * <code>uint32 weather_gadget_id = 10;</code>
+     * <code>uint32 weather_gadget_id = 14;</code>
      * @return The weatherGadgetId.
      */
     int getWeatherGadgetId();
   }
   /**
+   * <pre>
+   * CmdId: 22995
+   * </pre>
+   *
    * Protobuf type {@code SceneAreaWeatherNotify}
    */
   public static final class SceneAreaWeatherNotify extends
@@ -127,7 +131,7 @@ java.lang.String defaultValue);
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 5:
+        case 6:
           return internalGetWeatherValueMap();
         default:
           throw new RuntimeException(
@@ -142,7 +146,29 @@ java.lang.String defaultValue);
               emu.grasscutter.net.proto.SceneAreaWeatherNotifyOuterClass.SceneAreaWeatherNotify.class, emu.grasscutter.net.proto.SceneAreaWeatherNotifyOuterClass.SceneAreaWeatherNotify.Builder.class);
     }
 
-    public static final int WEATHER_VALUE_MAP_FIELD_NUMBER = 5;
+    public static final int CLIMATE_TYPE_FIELD_NUMBER = 1;
+    private int climateType_ = 0;
+    /**
+     * <code>uint32 climate_type = 1;</code>
+     * @return The climateType.
+     */
+    @java.lang.Override
+    public int getClimateType() {
+      return climateType_;
+    }
+
+    public static final int TRANS_DURATION_FIELD_NUMBER = 4;
+    private float transDuration_ = 0F;
+    /**
+     * <code>float trans_duration = 4;</code>
+     * @return The transDuration.
+     */
+    @java.lang.Override
+    public float getTransDuration() {
+      return transDuration_;
+    }
+
+    public static final int WEATHER_VALUE_MAP_FIELD_NUMBER = 6;
     private static final class WeatherValueMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.String> defaultEntry =
@@ -169,7 +195,7 @@ java.lang.String defaultValue);
       return internalGetWeatherValueMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+     * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
      */
     @java.lang.Override
     public boolean containsWeatherValueMap(
@@ -186,14 +212,14 @@ java.lang.String defaultValue);
       return getWeatherValueMapMap();
     }
     /**
-     * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+     * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.String> getWeatherValueMapMap() {
       return internalGetWeatherValueMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+     * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -207,7 +233,7 @@ java.lang.String defaultValue) {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+     * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
      */
     @java.lang.Override
     public java.lang.String getWeatherValueMapOrThrow(
@@ -221,32 +247,10 @@ java.lang.String defaultValue) {
       return map.get(key);
     }
 
-    public static final int CLIMATE_TYPE_FIELD_NUMBER = 9;
-    private int climateType_ = 0;
-    /**
-     * <code>uint32 climate_type = 9;</code>
-     * @return The climateType.
-     */
-    @java.lang.Override
-    public int getClimateType() {
-      return climateType_;
-    }
-
-    public static final int TRANS_DURATION_FIELD_NUMBER = 6;
-    private float transDuration_ = 0F;
-    /**
-     * <code>float trans_duration = 6;</code>
-     * @return The transDuration.
-     */
-    @java.lang.Override
-    public float getTransDuration() {
-      return transDuration_;
-    }
-
-    public static final int WEATHER_AREA_ID_FIELD_NUMBER = 3;
+    public static final int WEATHER_AREA_ID_FIELD_NUMBER = 9;
     private int weatherAreaId_ = 0;
     /**
-     * <code>uint32 weather_area_id = 3;</code>
+     * <code>uint32 weather_area_id = 9;</code>
      * @return The weatherAreaId.
      */
     @java.lang.Override
@@ -254,10 +258,10 @@ java.lang.String defaultValue) {
       return weatherAreaId_;
     }
 
-    public static final int WEATHER_GADGET_ID_FIELD_NUMBER = 10;
+    public static final int WEATHER_GADGET_ID_FIELD_NUMBER = 14;
     private int weatherGadgetId_ = 0;
     /**
-     * <code>uint32 weather_gadget_id = 10;</code>
+     * <code>uint32 weather_gadget_id = 14;</code>
      * @return The weatherGadgetId.
      */
     @java.lang.Override
@@ -279,31 +283,35 @@ java.lang.String defaultValue) {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (weatherAreaId_ != 0) {
-        output.writeUInt32(3, weatherAreaId_);
+      if (climateType_ != 0) {
+        output.writeUInt32(1, climateType_);
+      }
+      if (java.lang.Float.floatToRawIntBits(transDuration_) != 0) {
+        output.writeFloat(4, transDuration_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetWeatherValueMap(),
           WeatherValueMapDefaultEntryHolder.defaultEntry,
-          5);
-      if (java.lang.Float.floatToRawIntBits(transDuration_) != 0) {
-        output.writeFloat(6, transDuration_);
-      }
-      if (climateType_ != 0) {
-        output.writeUInt32(9, climateType_);
+          6);
+      if (weatherAreaId_ != 0) {
+        output.writeUInt32(9, weatherAreaId_);
       }
       if (weatherGadgetId_ != 0) {
-        output.writeUInt32(10, weatherGadgetId_);
+        output.writeUInt32(14, weatherGadgetId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (weatherAreaId_ != 0) {
+      if (climateType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, weatherAreaId_);
+          .computeUInt32Size(1, climateType_);
+      }
+      if (java.lang.Float.floatToRawIntBits(transDuration_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(4, transDuration_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.String> entry
            : internalGetWeatherValueMap().getMap().entrySet()) {
@@ -313,19 +321,15 @@ java.lang.String defaultValue) {
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(5, weatherValueMap__);
+            .computeMessageSize(6, weatherValueMap__);
       }
-      if (java.lang.Float.floatToRawIntBits(transDuration_) != 0) {
+      if (weatherAreaId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(6, transDuration_);
-      }
-      if (climateType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, climateType_);
+          .computeUInt32Size(9, weatherAreaId_);
       }
       if (weatherGadgetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, weatherGadgetId_);
+          .computeUInt32Size(14, weatherGadgetId_);
       }
       return size;
     }
@@ -351,13 +355,13 @@ java.lang.String defaultValue) {
       }
       emu.grasscutter.net.proto.SceneAreaWeatherNotifyOuterClass.SceneAreaWeatherNotify other = (emu.grasscutter.net.proto.SceneAreaWeatherNotifyOuterClass.SceneAreaWeatherNotify) obj;
 
-      if (!internalGetWeatherValueMap().equals(
-          other.internalGetWeatherValueMap())) return false;
       if (getClimateType()
           != other.getClimateType()) return false;
       if (java.lang.Float.floatToIntBits(getTransDuration())
           != java.lang.Float.floatToIntBits(
               other.getTransDuration())) return false;
+      if (!internalGetWeatherValueMap().equals(
+          other.internalGetWeatherValueMap())) return false;
       if (getWeatherAreaId()
           != other.getWeatherAreaId()) return false;
       if (getWeatherGadgetId()
@@ -373,15 +377,15 @@ java.lang.String defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetWeatherValueMap().getMap().isEmpty()) {
-        hash = (37 * hash) + WEATHER_VALUE_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetWeatherValueMap().hashCode();
-      }
       hash = (37 * hash) + CLIMATE_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getClimateType();
       hash = (37 * hash) + TRANS_DURATION_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getTransDuration());
+      if (!internalGetWeatherValueMap().getMap().isEmpty()) {
+        hash = (37 * hash) + WEATHER_VALUE_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetWeatherValueMap().hashCode();
+      }
       hash = (37 * hash) + WEATHER_AREA_ID_FIELD_NUMBER;
       hash = (53 * hash) + getWeatherAreaId();
       hash = (37 * hash) + WEATHER_GADGET_ID_FIELD_NUMBER;
@@ -484,6 +488,10 @@ java.lang.String defaultValue) {
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22995
+     * </pre>
+     *
      * Protobuf type {@code SceneAreaWeatherNotify}
      */
     public static final class Builder extends
@@ -499,7 +507,7 @@ java.lang.String defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 5:
+          case 6:
             return internalGetWeatherValueMap();
           default:
             throw new RuntimeException(
@@ -510,7 +518,7 @@ java.lang.String defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 5:
+          case 6:
             return internalGetMutableWeatherValueMap();
           default:
             throw new RuntimeException(
@@ -539,9 +547,9 @@ java.lang.String defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableWeatherValueMap().clear();
         climateType_ = 0;
         transDuration_ = 0F;
+        internalGetMutableWeatherValueMap().clear();
         weatherAreaId_ = 0;
         weatherGadgetId_ = 0;
         return this;
@@ -578,14 +586,14 @@ java.lang.String defaultValue) {
       private void buildPartial0(emu.grasscutter.net.proto.SceneAreaWeatherNotifyOuterClass.SceneAreaWeatherNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.weatherValueMap_ = internalGetWeatherValueMap();
-          result.weatherValueMap_.makeImmutable();
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.climateType_ = climateType_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.transDuration_ = transDuration_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.weatherValueMap_ = internalGetWeatherValueMap();
+          result.weatherValueMap_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.weatherAreaId_ = weatherAreaId_;
@@ -607,15 +615,15 @@ java.lang.String defaultValue) {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SceneAreaWeatherNotifyOuterClass.SceneAreaWeatherNotify other) {
         if (other == emu.grasscutter.net.proto.SceneAreaWeatherNotifyOuterClass.SceneAreaWeatherNotify.getDefaultInstance()) return this;
-        internalGetMutableWeatherValueMap().mergeFrom(
-            other.internalGetWeatherValueMap());
-        bitField0_ |= 0x00000001;
         if (other.getClimateType() != 0) {
           setClimateType(other.getClimateType());
         }
         if (java.lang.Float.floatToRawIntBits(other.getTransDuration()) != 0) {
           setTransDuration(other.getTransDuration());
         }
+        internalGetMutableWeatherValueMap().mergeFrom(
+            other.internalGetWeatherValueMap());
+        bitField0_ |= 0x00000004;
         if (other.getWeatherAreaId() != 0) {
           setWeatherAreaId(other.getWeatherAreaId());
         }
@@ -646,35 +654,35 @@ java.lang.String defaultValue) {
               case 0:
                 done = true;
                 break;
-              case 24: {
-                weatherAreaId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              case 8: {
+                climateType_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 42: {
+              } // case 8
+              case 37: {
+                transDuration_ = input.readFloat();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 37
+              case 50: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.String>
                 weatherValueMap__ = input.readMessage(
                     WeatherValueMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableWeatherValueMap().getMutableMap().put(
                     weatherValueMap__.getKey(), weatherValueMap__.getValue());
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 42
-              case 53: {
-                transDuration_ = input.readFloat();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 53
+              } // case 50
               case 72: {
-                climateType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                weatherAreaId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 72
-              case 80: {
+              case 112: {
                 weatherGadgetId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 80
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -691,6 +699,70 @@ java.lang.String defaultValue) {
         return this;
       }
       private int bitField0_;
+
+      private int climateType_ ;
+      /**
+       * <code>uint32 climate_type = 1;</code>
+       * @return The climateType.
+       */
+      @java.lang.Override
+      public int getClimateType() {
+        return climateType_;
+      }
+      /**
+       * <code>uint32 climate_type = 1;</code>
+       * @param value The climateType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClimateType(int value) {
+
+        climateType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 climate_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClimateType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        climateType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private float transDuration_ ;
+      /**
+       * <code>float trans_duration = 4;</code>
+       * @return The transDuration.
+       */
+      @java.lang.Override
+      public float getTransDuration() {
+        return transDuration_;
+      }
+      /**
+       * <code>float trans_duration = 4;</code>
+       * @param value The transDuration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTransDuration(float value) {
+
+        transDuration_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float trans_duration = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTransDuration() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        transDuration_ = 0F;
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.String> weatherValueMap_;
@@ -711,7 +783,7 @@ java.lang.String defaultValue) {
         if (!weatherValueMap_.isMutable()) {
           weatherValueMap_ = weatherValueMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return weatherValueMap_;
       }
@@ -719,7 +791,7 @@ java.lang.String defaultValue) {
         return internalGetWeatherValueMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+       * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
        */
       @java.lang.Override
       public boolean containsWeatherValueMap(
@@ -736,14 +808,14 @@ java.lang.String defaultValue) {
         return getWeatherValueMapMap();
       }
       /**
-       * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+       * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.String> getWeatherValueMapMap() {
         return internalGetWeatherValueMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+       * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -757,7 +829,7 @@ java.lang.String defaultValue) {
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+       * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
        */
       @java.lang.Override
       public java.lang.String getWeatherValueMapOrThrow(
@@ -771,13 +843,13 @@ java.lang.String defaultValue) {
         return map.get(key);
       }
       public Builder clearWeatherValueMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         internalGetMutableWeatherValueMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+       * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
        */
       public Builder removeWeatherValueMap(
           int key) {
@@ -792,11 +864,11 @@ java.lang.String defaultValue) {
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.String>
           getMutableWeatherValueMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         return internalGetMutableWeatherValueMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+       * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
        */
       public Builder putWeatherValueMap(
           int key,
@@ -805,87 +877,23 @@ java.lang.String defaultValue) {
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutableWeatherValueMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         return this;
       }
       /**
-       * <code>map&lt;uint32, string&gt; weather_value_map = 5;</code>
+       * <code>map&lt;uint32, string&gt; weather_value_map = 6;</code>
        */
       public Builder putAllWeatherValueMap(
           java.util.Map<java.lang.Integer, java.lang.String> values) {
         internalGetMutableWeatherValueMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-
-      private int climateType_ ;
-      /**
-       * <code>uint32 climate_type = 9;</code>
-       * @return The climateType.
-       */
-      @java.lang.Override
-      public int getClimateType() {
-        return climateType_;
-      }
-      /**
-       * <code>uint32 climate_type = 9;</code>
-       * @param value The climateType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClimateType(int value) {
-
-        climateType_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 climate_type = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClimateType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        climateType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private float transDuration_ ;
-      /**
-       * <code>float trans_duration = 6;</code>
-       * @return The transDuration.
-       */
-      @java.lang.Override
-      public float getTransDuration() {
-        return transDuration_;
-      }
-      /**
-       * <code>float trans_duration = 6;</code>
-       * @param value The transDuration to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTransDuration(float value) {
-
-        transDuration_ = value;
         bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float trans_duration = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTransDuration() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        transDuration_ = 0F;
-        onChanged();
         return this;
       }
 
       private int weatherAreaId_ ;
       /**
-       * <code>uint32 weather_area_id = 3;</code>
+       * <code>uint32 weather_area_id = 9;</code>
        * @return The weatherAreaId.
        */
       @java.lang.Override
@@ -893,7 +901,7 @@ java.lang.String defaultValue) {
         return weatherAreaId_;
       }
       /**
-       * <code>uint32 weather_area_id = 3;</code>
+       * <code>uint32 weather_area_id = 9;</code>
        * @param value The weatherAreaId to set.
        * @return This builder for chaining.
        */
@@ -905,7 +913,7 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
-       * <code>uint32 weather_area_id = 3;</code>
+       * <code>uint32 weather_area_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeatherAreaId() {
@@ -917,7 +925,7 @@ java.lang.String defaultValue) {
 
       private int weatherGadgetId_ ;
       /**
-       * <code>uint32 weather_gadget_id = 10;</code>
+       * <code>uint32 weather_gadget_id = 14;</code>
        * @return The weatherGadgetId.
        */
       @java.lang.Override
@@ -925,7 +933,7 @@ java.lang.String defaultValue) {
         return weatherGadgetId_;
       }
       /**
-       * <code>uint32 weather_gadget_id = 10;</code>
+       * <code>uint32 weather_gadget_id = 14;</code>
        * @param value The weatherGadgetId to set.
        * @return This builder for chaining.
        */
@@ -937,7 +945,7 @@ java.lang.String defaultValue) {
         return this;
       }
       /**
-       * <code>uint32 weather_gadget_id = 10;</code>
+       * <code>uint32 weather_gadget_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearWeatherGadgetId() {
@@ -1018,11 +1026,11 @@ java.lang.String defaultValue) {
   static {
     java.lang.String[] descriptorData = {
       "\n\034SceneAreaWeatherNotify.proto\"\373\001\n\026Scene" +
-      "AreaWeatherNotify\022G\n\021weather_value_map\030\005" +
-      " \003(\0132,.SceneAreaWeatherNotify.WeatherVal" +
-      "ueMapEntry\022\024\n\014climate_type\030\t \001(\r\022\026\n\016tran" +
-      "s_duration\030\006 \001(\002\022\027\n\017weather_area_id\030\003 \001(" +
-      "\r\022\031\n\021weather_gadget_id\030\n \001(\r\0326\n\024WeatherV" +
+      "AreaWeatherNotify\022\024\n\014climate_type\030\001 \001(\r\022" +
+      "\026\n\016trans_duration\030\004 \001(\002\022G\n\021weather_value" +
+      "_map\030\006 \003(\0132,.SceneAreaWeatherNotify.Weat" +
+      "herValueMapEntry\022\027\n\017weather_area_id\030\t \001(" +
+      "\r\022\031\n\021weather_gadget_id\030\016 \001(\r\0326\n\024WeatherV" +
       "alueMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\t" +
       ":\0028\001B\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
@@ -1036,7 +1044,7 @@ java.lang.String defaultValue) {
     internal_static_SceneAreaWeatherNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneAreaWeatherNotify_descriptor,
-        new java.lang.String[] { "WeatherValueMap", "ClimateType", "TransDuration", "WeatherAreaId", "WeatherGadgetId", });
+        new java.lang.String[] { "ClimateType", "TransDuration", "WeatherValueMap", "WeatherAreaId", "WeatherGadgetId", });
     internal_static_SceneAreaWeatherNotify_WeatherValueMapEntry_descriptor =
       internal_static_SceneAreaWeatherNotify_descriptor.getNestedType(0);
     internal_static_SceneAreaWeatherNotify_WeatherValueMapEntry_fieldAccessorTable = new

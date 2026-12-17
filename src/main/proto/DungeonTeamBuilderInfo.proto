@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DungeonTeamBuilderDetailInfo.proto";
+import "DungeonTeamBuilderType.proto";
+import "LeyLineChallengeTeamBuilderPlayer.proto";
+
+// CmdId: 2978
+message DungeonTeamBuilderInfo {
+  repeated LeyLineChallengeTeamBuilderPlayer player_info_list = 3;
+  uint32 owner_uid = 9;
+  DungeonTeamBuilderDetailInfo detail_info = 13;
+  fixed64 KOJAALNIALM = 14;
+  DungeonTeamBuilderType builder_type = 15;
+}

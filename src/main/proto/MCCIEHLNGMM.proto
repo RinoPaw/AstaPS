@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_PinName.proto";
+
+message MCCIEHLNGMM {
+  uint32 PMBOPJPNGMK = 1;
+  _PinName KABCDKIBNGL = 2;
+  _PinName KFCKCAAAHFL = 3;
+}

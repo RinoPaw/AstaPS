@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ShopGoods.proto";
+
+// CmdId: 29398
+message BeyondShopGiftSendRsp {
+  string NNBCKPEFHGF = 4;
+  uint32 buy_count = 5;
+  uint32 JHBCKCIIBKK = 6;
+  int32 retcode = 8;
+  uint32 template_id = 9;
+  ShopGoods goods = 10;
+  uint32 shop_type = 13;
+  uint32 IOMENDLNFLA = 15;
+}

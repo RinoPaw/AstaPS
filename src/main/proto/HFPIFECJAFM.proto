@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "JOONMANPEHN.proto";
+import "KMMFEKOFNKG.proto";
+
+message HFPIFECJAFM {
+  float BPBIMEEFNAI = 1;
+  repeated uint32 HAHFFKBKEIO = 2;
+  repeated uint32 PANKCGFCLJM = 3;
+  repeated JOONMANPEHN MKGPKAFKAPJ = 4;
+  repeated KMMFEKOFNKG GHDNFBOPHEL = 5;
+}

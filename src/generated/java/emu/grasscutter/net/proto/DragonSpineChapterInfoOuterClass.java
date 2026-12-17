@@ -37,6 +37,18 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
     int getChapterId();
 
     /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
+     * <code>uint32 progress = 3;</code>
+     * @return The progress.
+     */
+    int getProgress();
+
+    /**
      * <code>uint32 finished_mission_num = 4;</code>
      * @return The finishedMissionNum.
      */
@@ -47,18 +59,6 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
      * @return The openTime.
      */
     int getOpenTime();
-
-    /**
-     * <code>uint32 progress = 3;</code>
-     * @return The progress.
-     */
-    int getProgress();
-
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
   }
   /**
    * Protobuf type {@code DragonSpineChapterInfo}
@@ -113,6 +113,28 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
       return chapterId_;
     }
 
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
+    public static final int PROGRESS_FIELD_NUMBER = 3;
+    private int progress_ = 0;
+    /**
+     * <code>uint32 progress = 3;</code>
+     * @return The progress.
+     */
+    @java.lang.Override
+    public int getProgress() {
+      return progress_;
+    }
+
     public static final int FINISHED_MISSION_NUM_FIELD_NUMBER = 4;
     private int finishedMissionNum_ = 0;
     /**
@@ -133,28 +155,6 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
     @java.lang.Override
     public int getOpenTime() {
       return openTime_;
-    }
-
-    public static final int PROGRESS_FIELD_NUMBER = 3;
-    private int progress_ = 0;
-    /**
-     * <code>uint32 progress = 3;</code>
-     * @return The progress.
-     */
-    @java.lang.Override
-    public int getProgress() {
-      return progress_;
-    }
-
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -236,14 +236,14 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
 
       if (getChapterId()
           != other.getChapterId()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
+      if (getProgress()
+          != other.getProgress()) return false;
       if (getFinishedMissionNum()
           != other.getFinishedMissionNum()) return false;
       if (getOpenTime()
           != other.getOpenTime()) return false;
-      if (getProgress()
-          != other.getProgress()) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -257,15 +257,15 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CHAPTER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getChapterId();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
+      hash = (37 * hash) + PROGRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getProgress();
       hash = (37 * hash) + FINISHED_MISSION_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getFinishedMissionNum();
       hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOpenTime();
-      hash = (37 * hash) + PROGRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getProgress();
-      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsOpen());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -398,10 +398,10 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         chapterId_ = 0;
+        isOpen_ = false;
+        progress_ = 0;
         finishedMissionNum_ = 0;
         openTime_ = 0;
-        progress_ = 0;
-        isOpen_ = false;
         return this;
       }
 
@@ -439,16 +439,16 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
           result.chapterId_ = chapterId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.finishedMissionNum_ = finishedMissionNum_;
+          result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.openTime_ = openTime_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.progress_ = progress_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.finishedMissionNum_ = finishedMissionNum_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.openTime_ = openTime_;
         }
       }
 
@@ -467,17 +467,17 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
         if (other.getChapterId() != 0) {
           setChapterId(other.getChapterId());
         }
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
+        }
+        if (other.getProgress() != 0) {
+          setProgress(other.getProgress());
+        }
         if (other.getFinishedMissionNum() != 0) {
           setFinishedMissionNum(other.getFinishedMissionNum());
         }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
-        }
-        if (other.getProgress() != 0) {
-          setProgress(other.getProgress());
-        }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -510,22 +510,22 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 progress_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 finishedMissionNum_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -577,6 +577,70 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
         return this;
       }
 
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int progress_ ;
+      /**
+       * <code>uint32 progress = 3;</code>
+       * @return The progress.
+       */
+      @java.lang.Override
+      public int getProgress() {
+        return progress_;
+      }
+      /**
+       * <code>uint32 progress = 3;</code>
+       * @param value The progress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setProgress(int value) {
+
+        progress_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 progress = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProgress() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        progress_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int finishedMissionNum_ ;
       /**
        * <code>uint32 finished_mission_num = 4;</code>
@@ -594,7 +658,7 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
       public Builder setFinishedMissionNum(int value) {
 
         finishedMissionNum_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -603,7 +667,7 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearFinishedMissionNum() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         finishedMissionNum_ = 0;
         onChanged();
         return this;
@@ -626,7 +690,7 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
       public Builder setOpenTime(int value) {
 
         openTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -635,72 +699,8 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        openTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int progress_ ;
-      /**
-       * <code>uint32 progress = 3;</code>
-       * @return The progress.
-       */
-      @java.lang.Override
-      public int getProgress() {
-        return progress_;
-      }
-      /**
-       * <code>uint32 progress = 3;</code>
-       * @param value The progress to set.
-       * @return This builder for chaining.
-       */
-      public Builder setProgress(int value) {
-
-        progress_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 progress = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearProgress() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        progress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        isOpen_ = false;
+        openTime_ = 0;
         onChanged();
         return this;
       }
@@ -771,10 +771,10 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034DragonSpineChapterInfo.proto\"\200\001\n\026Drago" +
-      "nSpineChapterInfo\022\022\n\nchapter_id\030\001 \001(\r\022\034\n" +
-      "\024finished_mission_num\030\004 \001(\r\022\021\n\topen_time" +
-      "\030\005 \001(\r\022\020\n\010progress\030\003 \001(\r\022\017\n\007is_open\030\002 \001(" +
-      "\010B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "nSpineChapterInfo\022\022\n\nchapter_id\030\001 \001(\r\022\017\n" +
+      "\007is_open\030\002 \001(\010\022\020\n\010progress\030\003 \001(\r\022\034\n\024fini" +
+      "shed_mission_num\030\004 \001(\r\022\021\n\topen_time\030\005 \001(" +
+      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -785,7 +785,7 @@ public final class DragonSpineChapterInfoOuterClass extends com.google.protobuf.
     internal_static_DragonSpineChapterInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DragonSpineChapterInfo_descriptor,
-        new java.lang.String[] { "ChapterId", "FinishedMissionNum", "OpenTime", "Progress", "IsOpen", });
+        new java.lang.String[] { "ChapterId", "IsOpen", "Progress", "FinishedMissionNum", "OpenTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

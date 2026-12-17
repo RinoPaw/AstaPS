@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EvtBeingHitInfo.proto";
+import "ForwardType.proto";
+
+// CmdId: 26106
+message EvtBeingHitsCombineNotify {
+  ForwardType forward_type = 8;
+  repeated EvtBeingHitInfo evt_being_hit_info_list = 9;
+}

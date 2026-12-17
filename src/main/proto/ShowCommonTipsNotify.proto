@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 29091
 message ShowCommonTipsNotify {
-  string content = 13;
-  string title = 7;
-  uint32 close_time = 14;
+  string content = 7;
+  string title = 8;
+  uint32 close_time = 9;
 }

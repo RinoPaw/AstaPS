@@ -31,18 +31,22 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_locked = 12;</code>
+     * <code>bool is_locked = 6;</code>
      * @return The isLocked.
      */
     boolean getIsLocked();
 
     /**
-     * <code>uint32 combine_id = 2;</code>
+     * <code>uint32 combine_id = 8;</code>
      * @return The combineId.
      */
     int getCombineId();
   }
   /**
+   * <pre>
+   * CmdId: 22998
+   * </pre>
+   *
    * Protobuf type {@code CombineFormulaDataNotify}
    */
   public static final class CombineFormulaDataNotify extends
@@ -84,10 +88,10 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.CombineFormulaDataNotifyOuterClass.CombineFormulaDataNotify.class, emu.grasscutter.net.proto.CombineFormulaDataNotifyOuterClass.CombineFormulaDataNotify.Builder.class);
     }
 
-    public static final int IS_LOCKED_FIELD_NUMBER = 12;
+    public static final int IS_LOCKED_FIELD_NUMBER = 6;
     private boolean isLocked_ = false;
     /**
-     * <code>bool is_locked = 12;</code>
+     * <code>bool is_locked = 6;</code>
      * @return The isLocked.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
       return isLocked_;
     }
 
-    public static final int COMBINE_ID_FIELD_NUMBER = 2;
+    public static final int COMBINE_ID_FIELD_NUMBER = 8;
     private int combineId_ = 0;
     /**
-     * <code>uint32 combine_id = 2;</code>
+     * <code>uint32 combine_id = 8;</code>
      * @return The combineId.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (combineId_ != 0) {
-        output.writeUInt32(2, combineId_);
-      }
       if (isLocked_ != false) {
-        output.writeBool(12, isLocked_);
+        output.writeBool(6, isLocked_);
+      }
+      if (combineId_ != 0) {
+        output.writeUInt32(8, combineId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (combineId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, combineId_);
-      }
       if (isLocked_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isLocked_);
+          .computeBoolSize(6, isLocked_);
+      }
+      if (combineId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, combineId_);
       }
       return size;
     }
@@ -280,6 +284,10 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22998
+     * </pre>
+     *
      * Protobuf type {@code CombineFormulaDataNotify}
      */
     public static final class Builder extends
@@ -398,16 +406,16 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 16: {
-                combineId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 96: {
+              case 48: {
                 isLocked_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 48
+              case 64: {
+                combineId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +435,7 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
 
       private boolean isLocked_ ;
       /**
-       * <code>bool is_locked = 12;</code>
+       * <code>bool is_locked = 6;</code>
        * @return The isLocked.
        */
       @java.lang.Override
@@ -435,7 +443,7 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
         return isLocked_;
       }
       /**
-       * <code>bool is_locked = 12;</code>
+       * <code>bool is_locked = 6;</code>
        * @param value The isLocked to set.
        * @return This builder for chaining.
        */
@@ -447,7 +455,7 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>bool is_locked = 12;</code>
+       * <code>bool is_locked = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsLocked() {
@@ -459,7 +467,7 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
 
       private int combineId_ ;
       /**
-       * <code>uint32 combine_id = 2;</code>
+       * <code>uint32 combine_id = 8;</code>
        * @return The combineId.
        */
       @java.lang.Override
@@ -467,7 +475,7 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
         return combineId_;
       }
       /**
-       * <code>uint32 combine_id = 2;</code>
+       * <code>uint32 combine_id = 8;</code>
        * @param value The combineId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +487,7 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 combine_id = 2;</code>
+       * <code>uint32 combine_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearCombineId() {
@@ -555,8 +563,8 @@ public final class CombineFormulaDataNotifyOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036CombineFormulaDataNotify.proto\"A\n\030Comb" +
-      "ineFormulaDataNotify\022\021\n\tis_locked\030\014 \001(\010\022" +
-      "\022\n\ncombine_id\030\002 \001(\rB\033\n\031emu.grasscutter.n" +
+      "ineFormulaDataNotify\022\021\n\tis_locked\030\006 \001(\010\022" +
+      "\022\n\ncombine_id\030\010 \001(\rB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

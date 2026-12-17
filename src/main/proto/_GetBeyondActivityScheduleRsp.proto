@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondActivityScheduleInfo.proto";
+
+// CmdId: 31389
+message _GetBeyondActivityScheduleRsp {
+  repeated _BeyondActivityScheduleInfo activity_schedule_list = 1;
+  int32 retcode = 6;
+}

@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+message _TpsMercenariesRecordInfo {
+  message WeaponEntry {
+    uint32 _use_weapon_id = 1;
+    repeated uint32 accessory_id_list = 2;
+    repeated Uint32Pair affix_list = 3;
+  }
+  uint32 level_id = 1;
+  uint32 score = 2;
+  uint32 finish_time = 3;
+  uint32 use_time = 4;
+  uint32 difficulty_id = 5;
+  repeated uint32 _debuff_id_list = 6;
+  repeated _TpsMercenariesRecordInfo.WeaponEntry weapon_list = 7;
+  uint32 left_time = 8;
+  bool AAIIODMGOCM = 9;
+  uint32 OIAKGONPFDP = 10;
+  uint32 HLNFGGLKGFD = 11;
+}

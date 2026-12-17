@@ -31,31 +31,31 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> 
         getPhotoPosDataListList();
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData getPhotoPosDataList(int index);
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     int getPhotoPosDataListCount();
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosDataOrBuilder> 
         getPhotoPosDataListOrBuilderList();
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosDataOrBuilder getPhotoPosDataListOrBuilder(
         int index);
 
     /**
-     * <code>bool is_content_closed = 10;</code>
+     * <code>bool is_content_closed = 11;</code>
      * @return The isContentClosed.
      */
     boolean getIsContentClosed();
@@ -103,18 +103,18 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.PhotoActivityDetailInfoOuterClass.PhotoActivityDetailInfo.class, emu.grasscutter.net.proto.PhotoActivityDetailInfoOuterClass.PhotoActivityDetailInfo.Builder.class);
     }
 
-    public static final int PHOTO_POS_DATA_LIST_FIELD_NUMBER = 9;
+    public static final int PHOTO_POS_DATA_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> photoPosDataList_;
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> getPhotoPosDataListList() {
       return photoPosDataList_;
     }
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosDataOrBuilder> 
@@ -122,21 +122,21 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
       return photoPosDataList_;
     }
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     @java.lang.Override
     public int getPhotoPosDataListCount() {
       return photoPosDataList_.size();
     }
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData getPhotoPosDataList(int index) {
       return photoPosDataList_.get(index);
     }
     /**
-     * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+     * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosDataOrBuilder getPhotoPosDataListOrBuilder(
@@ -144,10 +144,10 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
       return photoPosDataList_.get(index);
     }
 
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 10;
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 11;
     private boolean isContentClosed_ = false;
     /**
-     * <code>bool is_content_closed = 10;</code>
+     * <code>bool is_content_closed = 11;</code>
      * @return The isContentClosed.
      */
     @java.lang.Override
@@ -170,10 +170,10 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < photoPosDataList_.size(); i++) {
-        output.writeMessage(9, photoPosDataList_.get(i));
+        output.writeMessage(6, photoPosDataList_.get(i));
       }
       if (isContentClosed_ != false) {
-        output.writeBool(10, isContentClosed_);
+        output.writeBool(11, isContentClosed_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,7 +190,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
           }
       if (isContentClosed_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isContentClosed_);
+          .computeBoolSize(11, isContentClosed_);
       }
       return size;
     }
@@ -493,7 +493,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 74: {
+              case 50: {
                 emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.parser(),
@@ -505,12 +505,12 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
                   photoPosDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
-              case 80: {
+              } // case 50
+              case 88: {
                 isContentClosed_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -541,7 +541,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData, emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.Builder, emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosDataOrBuilder> photoPosDataListBuilder_;
 
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> getPhotoPosDataListList() {
         if (photoPosDataListBuilder_ == null) {
@@ -551,7 +551,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public int getPhotoPosDataListCount() {
         if (photoPosDataListBuilder_ == null) {
@@ -561,7 +561,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData getPhotoPosDataList(int index) {
         if (photoPosDataListBuilder_ == null) {
@@ -571,7 +571,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public Builder setPhotoPosDataList(
           int index, emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData value) {
@@ -586,7 +586,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public Builder setPhotoPosDataList(
           int index, emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.Builder builderForValue) {
@@ -600,7 +600,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public Builder addPhotoPosDataList(emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData value) {
         if (photoPosDataListBuilder_ == null) {
@@ -614,7 +614,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public Builder addPhotoPosDataList(
           int index, emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData value) {
@@ -629,7 +629,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public Builder addPhotoPosDataList(
           emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.Builder builderForValue) {
@@ -643,7 +643,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public Builder addPhotoPosDataList(
           int index, emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.Builder builderForValue) {
@@ -657,7 +657,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public Builder addAllPhotoPosDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData> values) {
@@ -672,7 +672,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public Builder clearPhotoPosDataList() {
         if (photoPosDataListBuilder_ == null) {
@@ -685,7 +685,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public Builder removePhotoPosDataList(int index) {
         if (photoPosDataListBuilder_ == null) {
@@ -698,14 +698,14 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.Builder getPhotoPosDataListBuilder(
           int index) {
         return internalGetPhotoPosDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosDataOrBuilder getPhotoPosDataListOrBuilder(
           int index) {
@@ -715,7 +715,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosDataOrBuilder> 
            getPhotoPosDataListOrBuilderList() {
@@ -726,14 +726,14 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.Builder addPhotoPosDataListBuilder() {
         return internalGetPhotoPosDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.getDefaultInstance());
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.Builder addPhotoPosDataListBuilder(
           int index) {
@@ -741,7 +741,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.getDefaultInstance());
       }
       /**
-       * <code>repeated .PhotoPosData photo_pos_data_list = 9;</code>
+       * <code>repeated .PhotoPosData photo_pos_data_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PhotoPosDataOuterClass.PhotoPosData.Builder> 
            getPhotoPosDataListBuilderList() {
@@ -764,7 +764,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
 
       private boolean isContentClosed_ ;
       /**
-       * <code>bool is_content_closed = 10;</code>
+       * <code>bool is_content_closed = 11;</code>
        * @return The isContentClosed.
        */
       @java.lang.Override
@@ -772,7 +772,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return isContentClosed_;
       }
       /**
-       * <code>bool is_content_closed = 10;</code>
+       * <code>bool is_content_closed = 11;</code>
        * @param value The isContentClosed to set.
        * @return This builder for chaining.
        */
@@ -784,7 +784,7 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>bool is_content_closed = 10;</code>
+       * <code>bool is_content_closed = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsContentClosed() {
@@ -861,8 +861,8 @@ public final class PhotoActivityDetailInfoOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035PhotoActivityDetailInfo.proto\032\022PhotoPo" +
       "sData.proto\"`\n\027PhotoActivityDetailInfo\022*" +
-      "\n\023photo_pos_data_list\030\t \003(\0132\r.PhotoPosDa" +
-      "ta\022\031\n\021is_content_closed\030\n \001(\010B\033\n\031emu.gra" +
+      "\n\023photo_pos_data_list\030\006 \003(\0132\r.PhotoPosDa" +
+      "ta\022\031\n\021is_content_closed\030\013 \001(\010B\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

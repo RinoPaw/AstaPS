@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "SandwormLevel.proto";
+
+message INNLOCJCOPF {
+  uint32 level_id = 3;
+  SandwormLevel PFJAJEDMGGL = 9;
+}

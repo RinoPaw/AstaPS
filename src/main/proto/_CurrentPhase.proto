@@ -2,9 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "DEGDFAOEICK.proto";
+import "BeyondReferenceCategory.proto";
 
 message _CurrentPhase {
-  uint32 EMBJNKGJLFN = 2;
-  DEGDFAOEICK KKFBGJGDAJI = 20001;
+  BeyondReferenceCategory HFEOPMBNFCC = 1;
+  uint32 MGHIPCHMOHF = 2;
 }

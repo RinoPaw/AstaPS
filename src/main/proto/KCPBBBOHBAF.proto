@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HFMFJMBIGAP.proto";
+import "Mvm2PvpMatchRecord.proto";
+import "Uint32Pair.proto";
+
+message KCPBBBOHBAF {
+  uint32 IDFALMOAEEL = 2;
+  uint32 BMDKONIPBBE = 5;
+  repeated Uint32Pair CFKEECBDCFG = 6;
+  repeated HFMFJMBIGAP HFJLHJKAGGB = 7;
+  bool BCOPJFNIGHP = 8;
+  uint64 LCCJGOKNNBM = 10;
+  bool is_open = 11;
+  repeated Mvm2PvpMatchRecord record_list = 12;
+  uint32 PKPIDLOJNIB = 13;
+  repeated Uint32Pair LOPKNNCGFDL = 15;
+}

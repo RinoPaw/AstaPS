@@ -1,11 +1,12 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_UgcV2OfficialLevelDataOuterClass";
 
 message _UgcV2OfficialLevelData {
   uint32 level_id = 1;
-  uint64 _level_guid = 5;
   uint32 best_score = 2;
   bool is_level_open = 3;
   bool is_finished = 4;
+  uint64 _level_guid = 5;
 }

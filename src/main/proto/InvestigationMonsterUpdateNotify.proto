@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "InvestigationMonster.proto";
 
+// CmdId: 24762
 message InvestigationMonsterUpdateNotify {
-  InvestigationMonster investigation_monster = 12;
-  bool JDEPBCMJPOP = 20000;
+  bool GALHIMDBFDA = 10;
+  InvestigationMonster investigation_monster = 11;
 }

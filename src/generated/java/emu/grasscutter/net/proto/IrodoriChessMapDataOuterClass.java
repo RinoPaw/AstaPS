@@ -31,6 +31,12 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 best_score = 1;</code>
+     * @return The bestScore.
+     */
+    int getBestScore();
+
+    /**
      * <code>repeated uint32 equiped_card_list = 2;</code>
      * @return A list containing the equipedCardList.
      */
@@ -48,6 +54,12 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
     int getEquipedCardList(int index);
 
     /**
+     * <code>uint32 map_id = 3;</code>
+     * @return The mapId.
+     */
+    int getMapId();
+
+    /**
      * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
      * @return Whether the entranceDetailInfo field is set.
      */
@@ -61,18 +73,6 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
      * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
      */
     emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder getEntranceDetailInfoOrBuilder();
-
-    /**
-     * <code>uint32 map_id = 3;</code>
-     * @return The mapId.
-     */
-    int getMapId();
-
-    /**
-     * <code>uint32 best_score = 1;</code>
-     * @return The bestScore.
-     */
-    int getBestScore();
   }
   /**
    * Protobuf type {@code IrodoriChessMapData}
@@ -118,6 +118,17 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
+    public static final int BEST_SCORE_FIELD_NUMBER = 1;
+    private int bestScore_ = 0;
+    /**
+     * <code>uint32 best_score = 1;</code>
+     * @return The bestScore.
+     */
+    @java.lang.Override
+    public int getBestScore() {
+      return bestScore_;
+    }
+
     public static final int EQUIPED_CARD_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList equipedCardList_ =
@@ -148,6 +159,17 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
     }
     private int equipedCardListMemoizedSerializedSize = -1;
 
+    public static final int MAP_ID_FIELD_NUMBER = 3;
+    private int mapId_ = 0;
+    /**
+     * <code>uint32 map_id = 3;</code>
+     * @return The mapId.
+     */
+    @java.lang.Override
+    public int getMapId() {
+      return mapId_;
+    }
+
     public static final int ENTRANCE_DETAIL_INFO_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo entranceDetailInfo_;
     /**
@@ -172,28 +194,6 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder getEntranceDetailInfoOrBuilder() {
       return entranceDetailInfo_ == null ? emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.getDefaultInstance() : entranceDetailInfo_;
-    }
-
-    public static final int MAP_ID_FIELD_NUMBER = 3;
-    private int mapId_ = 0;
-    /**
-     * <code>uint32 map_id = 3;</code>
-     * @return The mapId.
-     */
-    @java.lang.Override
-    public int getMapId() {
-      return mapId_;
-    }
-
-    public static final int BEST_SCORE_FIELD_NUMBER = 1;
-    private int bestScore_ = 0;
-    /**
-     * <code>uint32 best_score = 1;</code>
-     * @return The bestScore.
-     */
-    @java.lang.Override
-    public int getBestScore() {
-      return bestScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -281,17 +281,17 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData other = (emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData) obj;
 
+      if (getBestScore()
+          != other.getBestScore()) return false;
       if (!getEquipedCardListList()
           .equals(other.getEquipedCardListList())) return false;
+      if (getMapId()
+          != other.getMapId()) return false;
       if (hasEntranceDetailInfo() != other.hasEntranceDetailInfo()) return false;
       if (hasEntranceDetailInfo()) {
         if (!getEntranceDetailInfo()
             .equals(other.getEntranceDetailInfo())) return false;
       }
-      if (getMapId()
-          != other.getMapId()) return false;
-      if (getBestScore()
-          != other.getBestScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -303,18 +303,18 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getBestScore();
       if (getEquipedCardListCount() > 0) {
         hash = (37 * hash) + EQUIPED_CARD_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getEquipedCardListList().hashCode();
       }
+      hash = (37 * hash) + MAP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMapId();
       if (hasEntranceDetailInfo()) {
         hash = (37 * hash) + ENTRANCE_DETAIL_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getEntranceDetailInfo().hashCode();
       }
-      hash = (37 * hash) + MAP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMapId();
-      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getBestScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -452,14 +452,14 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bestScore_ = 0;
         equipedCardList_ = emptyIntList();
+        mapId_ = 0;
         entranceDetailInfo_ = null;
         if (entranceDetailInfoBuilder_ != null) {
           entranceDetailInfoBuilder_.dispose();
           entranceDetailInfoBuilder_ = null;
         }
-        mapId_ = 0;
-        bestScore_ = 0;
         return this;
       }
 
@@ -494,21 +494,21 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.bestScore_ = bestScore_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           equipedCardList_.makeImmutable();
           result.equipedCardList_ = equipedCardList_;
-        }
-        int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.entranceDetailInfo_ = entranceDetailInfoBuilder_ == null
-              ? entranceDetailInfo_
-              : entranceDetailInfoBuilder_.build();
-          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.mapId_ = mapId_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.bestScore_ = bestScore_;
+          result.entranceDetailInfo_ = entranceDetailInfoBuilder_ == null
+              ? entranceDetailInfo_
+              : entranceDetailInfoBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -525,25 +525,25 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData other) {
         if (other == emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance()) return this;
+        if (other.getBestScore() != 0) {
+          setBestScore(other.getBestScore());
+        }
         if (!other.equipedCardList_.isEmpty()) {
           if (equipedCardList_.isEmpty()) {
             equipedCardList_ = other.equipedCardList_;
             equipedCardList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureEquipedCardListIsMutable();
             equipedCardList_.addAll(other.equipedCardList_);
           }
           onChanged();
         }
-        if (other.hasEntranceDetailInfo()) {
-          mergeEntranceDetailInfo(other.getEntranceDetailInfo());
-        }
         if (other.getMapId() != 0) {
           setMapId(other.getMapId());
         }
-        if (other.getBestScore() != 0) {
-          setBestScore(other.getBestScore());
+        if (other.hasEntranceDetailInfo()) {
+          mergeEntranceDetailInfo(other.getEntranceDetailInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -571,7 +571,7 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
                 break;
               case 8: {
                 bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -599,7 +599,7 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
                 input.readMessage(
                     internalGetEntranceDetailInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               default: {
@@ -619,12 +619,44 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
+      private int bestScore_ ;
+      /**
+       * <code>uint32 best_score = 1;</code>
+       * @return The bestScore.
+       */
+      @java.lang.Override
+      public int getBestScore() {
+        return bestScore_;
+      }
+      /**
+       * <code>uint32 best_score = 1;</code>
+       * @param value The bestScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBestScore(int value) {
+
+        bestScore_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 best_score = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBestScore() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        bestScore_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList equipedCardList_ = emptyIntList();
       private void ensureEquipedCardListIsMutable() {
         if (!equipedCardList_.isModifiable()) {
           equipedCardList_ = makeMutableCopy(equipedCardList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <code>repeated uint32 equiped_card_list = 2;</code>
@@ -661,7 +693,7 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
 
         ensureEquipedCardListIsMutable();
         equipedCardList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -674,7 +706,7 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
 
         ensureEquipedCardListIsMutable();
         equipedCardList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -688,7 +720,7 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
         ensureEquipedCardListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, equipedCardList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -698,128 +730,9 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
        */
       public Builder clearEquipedCardList() {
         equipedCardList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo entranceDetailInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder> entranceDetailInfoBuilder_;
-      /**
-       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
-       * @return Whether the entranceDetailInfo field is set.
-       */
-      public boolean hasEntranceDetailInfo() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
-       * @return The entranceDetailInfo.
-       */
-      public emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo getEntranceDetailInfo() {
-        if (entranceDetailInfoBuilder_ == null) {
-          return entranceDetailInfo_ == null ? emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.getDefaultInstance() : entranceDetailInfo_;
-        } else {
-          return entranceDetailInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
-       */
-      public Builder setEntranceDetailInfo(emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo value) {
-        if (entranceDetailInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          entranceDetailInfo_ = value;
-        } else {
-          entranceDetailInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
-       */
-      public Builder setEntranceDetailInfo(
-          emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder builderForValue) {
-        if (entranceDetailInfoBuilder_ == null) {
-          entranceDetailInfo_ = builderForValue.build();
-        } else {
-          entranceDetailInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
-       */
-      public Builder mergeEntranceDetailInfo(emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo value) {
-        if (entranceDetailInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            entranceDetailInfo_ != null &&
-            entranceDetailInfo_ != emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.getDefaultInstance()) {
-            getEntranceDetailInfoBuilder().mergeFrom(value);
-          } else {
-            entranceDetailInfo_ = value;
-          }
-        } else {
-          entranceDetailInfoBuilder_.mergeFrom(value);
-        }
-        if (entranceDetailInfo_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
-       */
-      public Builder clearEntranceDetailInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        entranceDetailInfo_ = null;
-        if (entranceDetailInfoBuilder_ != null) {
-          entranceDetailInfoBuilder_.dispose();
-          entranceDetailInfoBuilder_ = null;
-        }
         onChanged();
         return this;
-      }
-      /**
-       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
-       */
-      public emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder getEntranceDetailInfoBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetEntranceDetailInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
-       */
-      public emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder getEntranceDetailInfoOrBuilder() {
-        if (entranceDetailInfoBuilder_ != null) {
-          return entranceDetailInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return entranceDetailInfo_ == null ?
-              emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.getDefaultInstance() : entranceDetailInfo_;
-        }
-      }
-      /**
-       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder> 
-          internalGetEntranceDetailInfoFieldBuilder() {
-        if (entranceDetailInfoBuilder_ == null) {
-          entranceDetailInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder>(
-                  getEntranceDetailInfo(),
-                  getParentForChildren(),
-                  isClean());
-          entranceDetailInfo_ = null;
-        }
-        return entranceDetailInfoBuilder_;
       }
 
       private int mapId_ ;
@@ -854,36 +767,123 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private int bestScore_ ;
+      private emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo entranceDetailInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder> entranceDetailInfoBuilder_;
       /**
-       * <code>uint32 best_score = 1;</code>
-       * @return The bestScore.
+       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
+       * @return Whether the entranceDetailInfo field is set.
        */
-      @java.lang.Override
-      public int getBestScore() {
-        return bestScore_;
+      public boolean hasEntranceDetailInfo() {
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>uint32 best_score = 1;</code>
-       * @param value The bestScore to set.
-       * @return This builder for chaining.
+       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
+       * @return The entranceDetailInfo.
        */
-      public Builder setBestScore(int value) {
-
-        bestScore_ = value;
+      public emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo getEntranceDetailInfo() {
+        if (entranceDetailInfoBuilder_ == null) {
+          return entranceDetailInfo_ == null ? emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.getDefaultInstance() : entranceDetailInfo_;
+        } else {
+          return entranceDetailInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
+       */
+      public Builder setEntranceDetailInfo(emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo value) {
+        if (entranceDetailInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          entranceDetailInfo_ = value;
+        } else {
+          entranceDetailInfoBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 best_score = 1;</code>
-       * @return This builder for chaining.
+       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
        */
-      public Builder clearBestScore() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        bestScore_ = 0;
+      public Builder setEntranceDetailInfo(
+          emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder builderForValue) {
+        if (entranceDetailInfoBuilder_ == null) {
+          entranceDetailInfo_ = builderForValue.build();
+        } else {
+          entranceDetailInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
+       */
+      public Builder mergeEntranceDetailInfo(emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo value) {
+        if (entranceDetailInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            entranceDetailInfo_ != null &&
+            entranceDetailInfo_ != emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.getDefaultInstance()) {
+            getEntranceDetailInfoBuilder().mergeFrom(value);
+          } else {
+            entranceDetailInfo_ = value;
+          }
+        } else {
+          entranceDetailInfoBuilder_.mergeFrom(value);
+        }
+        if (entranceDetailInfo_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
+       */
+      public Builder clearEntranceDetailInfo() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        entranceDetailInfo_ = null;
+        if (entranceDetailInfoBuilder_ != null) {
+          entranceDetailInfoBuilder_.dispose();
+          entranceDetailInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
+       */
+      public emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder getEntranceDetailInfoBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetEntranceDetailInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
+       */
+      public emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder getEntranceDetailInfoOrBuilder() {
+        if (entranceDetailInfoBuilder_ != null) {
+          return entranceDetailInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return entranceDetailInfo_ == null ?
+              emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.getDefaultInstance() : entranceDetailInfo_;
+        }
+      }
+      /**
+       * <code>.IrodoriChessEntranceDetailInfo entrance_detail_info = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder> 
+          internalGetEntranceDetailInfoFieldBuilder() {
+        if (entranceDetailInfoBuilder_ == null) {
+          entranceDetailInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfo.Builder, emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.IrodoriChessEntranceDetailInfoOrBuilder>(
+                  getEntranceDetailInfo(),
+                  getParentForChildren(),
+                  isClean());
+          entranceDetailInfo_ = null;
+        }
+        return entranceDetailInfoBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:IrodoriChessMapData)
@@ -953,10 +953,10 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031IrodoriChessMapData.proto\032$IrodoriChes" +
       "sEntranceDetailInfo.proto\"\223\001\n\023IrodoriChe" +
-      "ssMapData\022\031\n\021equiped_card_list\030\002 \003(\r\022=\n\024" +
-      "entrance_detail_info\030\004 \001(\0132\037.IrodoriChes" +
-      "sEntranceDetailInfo\022\016\n\006map_id\030\003 \001(\r\022\022\n\nb" +
-      "est_score\030\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "ssMapData\022\022\n\nbest_score\030\001 \001(\r\022\031\n\021equiped" +
+      "_card_list\030\002 \003(\r\022\016\n\006map_id\030\003 \001(\r\022=\n\024entr" +
+      "ance_detail_info\030\004 \001(\0132\037.IrodoriChessEnt" +
+      "ranceDetailInfoB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -969,7 +969,7 @@ public final class IrodoriChessMapDataOuterClass extends com.google.protobuf.Gen
     internal_static_IrodoriChessMapData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IrodoriChessMapData_descriptor,
-        new java.lang.String[] { "EquipedCardList", "EntranceDetailInfo", "MapId", "BestScore", });
+        new java.lang.String[] { "BestScore", "EquipedCardList", "MapId", "EntranceDetailInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.IrodoriChessEntranceDetailInfoOuterClass.getDescriptor();
   }

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalUiWindowFrameContainerSingleData {
+  string name = 501;
+  bool is_default_active = 502;
+}

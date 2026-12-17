@@ -31,6 +31,63 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
+     */
+    int getLevelId();
+
+    /**
+     * <code>bool is_level_open = 2;</code>
+     * @return The isLevelOpen.
+     */
+    boolean getIsLevelOpen();
+
+    /**
+     * <code>uint32 JBIJIJPCFJD = 3;</code>
+     * @return The jBIJIJPCFJD.
+     */
+    int getJBIJIJPCFJD();
+
+    /**
+     * <code>uint32 JKJKMGCPNPB = 4;</code>
+     * @return The jKJKMGCPNPB.
+     */
+    int getJKJKMGCPNPB();
+
+    /**
+     * <code>uint32 PNMHLGHEOCE = 5;</code>
+     * @return The pNMHLGHEOCE.
+     */
+    int getPNMHLGHEOCE();
+
+    /**
+     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+     * @return Whether the singleBestTeamInfo field is set.
+     */
+    boolean hasSingleBestTeamInfo();
+    /**
+     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+     * @return The singleBestTeamInfo.
+     */
+    emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData getSingleBestTeamInfo();
+    /**
+     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+     */
+    emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder getSingleBestTeamInfoOrBuilder();
+
+    /**
+     * <code>uint32 BPKMNGAMLDI = 7;</code>
+     * @return The bPKMNGAMLDI.
+     */
+    int getBPKMNGAMLDI();
+
+    /**
+     * <code>uint32 ANIONDKIFJH = 8;</code>
+     * @return The aNIONDKIFJH.
+     */
+    int getANIONDKIFJH();
+
+    /**
      * <code>repeated .CoinCollectTeamInfoData double_best_team_info_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData> 
@@ -55,79 +112,22 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
         int index);
 
     /**
-     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-     * @return Whether the singleBestTeamInfo field is set.
+     * <code>bool CLLOABDLOBL = 10;</code>
+     * @return The cLLOABDLOBL.
      */
-    boolean hasSingleBestTeamInfo();
-    /**
-     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-     * @return The singleBestTeamInfo.
-     */
-    emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData getSingleBestTeamInfo();
-    /**
-     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-     */
-    emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder getSingleBestTeamInfoOrBuilder();
+    boolean getCLLOABDLOBL();
 
     /**
-     * <code>uint32 FIJFFHDFDLI = 20000;</code>
-     * @return The fIJFFHDFDLI.
+     * <code>bool HIMDPKPBPAD = 11;</code>
+     * @return The hIMDPKPBPAD.
      */
-    int getFIJFFHDFDLI();
+    boolean getHIMDPKPBPAD();
 
     /**
-     * <code>uint32 HCLMGNDDHKH = 20001;</code>
-     * @return The hCLMGNDDHKH.
+     * <code>bool GNLJLKFOMLM = 12;</code>
+     * @return The gNLJLKFOMLM.
      */
-    int getHCLMGNDDHKH();
-
-    /**
-     * <code>bool DEELGNJPPHJ = 20002;</code>
-     * @return The dEELGNJPPHJ.
-     */
-    boolean getDEELGNJPPHJ();
-
-    /**
-     * <code>bool ADEGHEENPMB = 20003;</code>
-     * @return The aDEGHEENPMB.
-     */
-    boolean getADEGHEENPMB();
-
-    /**
-     * <code>bool MHKPMMIOIFO = 20004;</code>
-     * @return The mHKPMMIOIFO.
-     */
-    boolean getMHKPMMIOIFO();
-
-    /**
-     * <code>bool is_level_open = 2;</code>
-     * @return The isLevelOpen.
-     */
-    boolean getIsLevelOpen();
-
-    /**
-     * <code>uint32 CLLFHBFHJFB = 20005;</code>
-     * @return The cLLFHBFHJFB.
-     */
-    int getCLLFHBFHJFB();
-
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
-
-    /**
-     * <code>uint32 MCGGMMLPIJP = 20006;</code>
-     * @return The mCGGMMLPIJP.
-     */
-    int getMCGGMMLPIJP();
-
-    /**
-     * <code>uint32 PBPMOMAKDDM = 20007;</code>
-     * @return The pBPMOMAKDDM.
-     */
-    int getPBPMOMAKDDM();
+    boolean getGNLJLKFOMLM();
   }
   /**
    * Protobuf type {@code CoinCollectLevelData}
@@ -173,6 +173,109 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
     }
 
     private int bitField0_;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
+    }
+
+    public static final int IS_LEVEL_OPEN_FIELD_NUMBER = 2;
+    private boolean isLevelOpen_ = false;
+    /**
+     * <code>bool is_level_open = 2;</code>
+     * @return The isLevelOpen.
+     */
+    @java.lang.Override
+    public boolean getIsLevelOpen() {
+      return isLevelOpen_;
+    }
+
+    public static final int JBIJIJPCFJD_FIELD_NUMBER = 3;
+    private int jBIJIJPCFJD_ = 0;
+    /**
+     * <code>uint32 JBIJIJPCFJD = 3;</code>
+     * @return The jBIJIJPCFJD.
+     */
+    @java.lang.Override
+    public int getJBIJIJPCFJD() {
+      return jBIJIJPCFJD_;
+    }
+
+    public static final int JKJKMGCPNPB_FIELD_NUMBER = 4;
+    private int jKJKMGCPNPB_ = 0;
+    /**
+     * <code>uint32 JKJKMGCPNPB = 4;</code>
+     * @return The jKJKMGCPNPB.
+     */
+    @java.lang.Override
+    public int getJKJKMGCPNPB() {
+      return jKJKMGCPNPB_;
+    }
+
+    public static final int PNMHLGHEOCE_FIELD_NUMBER = 5;
+    private int pNMHLGHEOCE_ = 0;
+    /**
+     * <code>uint32 PNMHLGHEOCE = 5;</code>
+     * @return The pNMHLGHEOCE.
+     */
+    @java.lang.Override
+    public int getPNMHLGHEOCE() {
+      return pNMHLGHEOCE_;
+    }
+
+    public static final int SINGLE_BEST_TEAM_INFO_FIELD_NUMBER = 6;
+    private emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData singleBestTeamInfo_;
+    /**
+     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+     * @return Whether the singleBestTeamInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasSingleBestTeamInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+     * @return The singleBestTeamInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData getSingleBestTeamInfo() {
+      return singleBestTeamInfo_ == null ? emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance() : singleBestTeamInfo_;
+    }
+    /**
+     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder getSingleBestTeamInfoOrBuilder() {
+      return singleBestTeamInfo_ == null ? emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance() : singleBestTeamInfo_;
+    }
+
+    public static final int BPKMNGAMLDI_FIELD_NUMBER = 7;
+    private int bPKMNGAMLDI_ = 0;
+    /**
+     * <code>uint32 BPKMNGAMLDI = 7;</code>
+     * @return The bPKMNGAMLDI.
+     */
+    @java.lang.Override
+    public int getBPKMNGAMLDI() {
+      return bPKMNGAMLDI_;
+    }
+
+    public static final int ANIONDKIFJH_FIELD_NUMBER = 8;
+    private int aNIONDKIFJH_ = 0;
+    /**
+     * <code>uint32 ANIONDKIFJH = 8;</code>
+     * @return The aNIONDKIFJH.
+     */
+    @java.lang.Override
+    public int getANIONDKIFJH() {
+      return aNIONDKIFJH_;
+    }
+
     public static final int DOUBLE_BEST_TEAM_INFO_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData> doubleBestTeamInfoList_;
@@ -214,140 +317,37 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       return doubleBestTeamInfoList_.get(index);
     }
 
-    public static final int SINGLE_BEST_TEAM_INFO_FIELD_NUMBER = 6;
-    private emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData singleBestTeamInfo_;
+    public static final int CLLOABDLOBL_FIELD_NUMBER = 10;
+    private boolean cLLOABDLOBL_ = false;
     /**
-     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-     * @return Whether the singleBestTeamInfo field is set.
+     * <code>bool CLLOABDLOBL = 10;</code>
+     * @return The cLLOABDLOBL.
      */
     @java.lang.Override
-    public boolean hasSingleBestTeamInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-     * @return The singleBestTeamInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData getSingleBestTeamInfo() {
-      return singleBestTeamInfo_ == null ? emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance() : singleBestTeamInfo_;
-    }
-    /**
-     * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder getSingleBestTeamInfoOrBuilder() {
-      return singleBestTeamInfo_ == null ? emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance() : singleBestTeamInfo_;
+    public boolean getCLLOABDLOBL() {
+      return cLLOABDLOBL_;
     }
 
-    public static final int FIJFFHDFDLI_FIELD_NUMBER = 20000;
-    private int fIJFFHDFDLI_ = 0;
+    public static final int HIMDPKPBPAD_FIELD_NUMBER = 11;
+    private boolean hIMDPKPBPAD_ = false;
     /**
-     * <code>uint32 FIJFFHDFDLI = 20000;</code>
-     * @return The fIJFFHDFDLI.
+     * <code>bool HIMDPKPBPAD = 11;</code>
+     * @return The hIMDPKPBPAD.
      */
     @java.lang.Override
-    public int getFIJFFHDFDLI() {
-      return fIJFFHDFDLI_;
+    public boolean getHIMDPKPBPAD() {
+      return hIMDPKPBPAD_;
     }
 
-    public static final int HCLMGNDDHKH_FIELD_NUMBER = 20001;
-    private int hCLMGNDDHKH_ = 0;
+    public static final int GNLJLKFOMLM_FIELD_NUMBER = 12;
+    private boolean gNLJLKFOMLM_ = false;
     /**
-     * <code>uint32 HCLMGNDDHKH = 20001;</code>
-     * @return The hCLMGNDDHKH.
+     * <code>bool GNLJLKFOMLM = 12;</code>
+     * @return The gNLJLKFOMLM.
      */
     @java.lang.Override
-    public int getHCLMGNDDHKH() {
-      return hCLMGNDDHKH_;
-    }
-
-    public static final int DEELGNJPPHJ_FIELD_NUMBER = 20002;
-    private boolean dEELGNJPPHJ_ = false;
-    /**
-     * <code>bool DEELGNJPPHJ = 20002;</code>
-     * @return The dEELGNJPPHJ.
-     */
-    @java.lang.Override
-    public boolean getDEELGNJPPHJ() {
-      return dEELGNJPPHJ_;
-    }
-
-    public static final int ADEGHEENPMB_FIELD_NUMBER = 20003;
-    private boolean aDEGHEENPMB_ = false;
-    /**
-     * <code>bool ADEGHEENPMB = 20003;</code>
-     * @return The aDEGHEENPMB.
-     */
-    @java.lang.Override
-    public boolean getADEGHEENPMB() {
-      return aDEGHEENPMB_;
-    }
-
-    public static final int MHKPMMIOIFO_FIELD_NUMBER = 20004;
-    private boolean mHKPMMIOIFO_ = false;
-    /**
-     * <code>bool MHKPMMIOIFO = 20004;</code>
-     * @return The mHKPMMIOIFO.
-     */
-    @java.lang.Override
-    public boolean getMHKPMMIOIFO() {
-      return mHKPMMIOIFO_;
-    }
-
-    public static final int IS_LEVEL_OPEN_FIELD_NUMBER = 2;
-    private boolean isLevelOpen_ = false;
-    /**
-     * <code>bool is_level_open = 2;</code>
-     * @return The isLevelOpen.
-     */
-    @java.lang.Override
-    public boolean getIsLevelOpen() {
-      return isLevelOpen_;
-    }
-
-    public static final int CLLFHBFHJFB_FIELD_NUMBER = 20005;
-    private int cLLFHBFHJFB_ = 0;
-    /**
-     * <code>uint32 CLLFHBFHJFB = 20005;</code>
-     * @return The cLLFHBFHJFB.
-     */
-    @java.lang.Override
-    public int getCLLFHBFHJFB() {
-      return cLLFHBFHJFB_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
-    }
-
-    public static final int MCGGMMLPIJP_FIELD_NUMBER = 20006;
-    private int mCGGMMLPIJP_ = 0;
-    /**
-     * <code>uint32 MCGGMMLPIJP = 20006;</code>
-     * @return The mCGGMMLPIJP.
-     */
-    @java.lang.Override
-    public int getMCGGMMLPIJP() {
-      return mCGGMMLPIJP_;
-    }
-
-    public static final int PBPMOMAKDDM_FIELD_NUMBER = 20007;
-    private int pBPMOMAKDDM_ = 0;
-    /**
-     * <code>uint32 PBPMOMAKDDM = 20007;</code>
-     * @return The pBPMOMAKDDM.
-     */
-    @java.lang.Override
-    public int getPBPMOMAKDDM() {
-      return pBPMOMAKDDM_;
+    public boolean getGNLJLKFOMLM() {
+      return gNLJLKFOMLM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -370,35 +370,35 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       if (isLevelOpen_ != false) {
         output.writeBool(2, isLevelOpen_);
       }
+      if (jBIJIJPCFJD_ != 0) {
+        output.writeUInt32(3, jBIJIJPCFJD_);
+      }
+      if (jKJKMGCPNPB_ != 0) {
+        output.writeUInt32(4, jKJKMGCPNPB_);
+      }
+      if (pNMHLGHEOCE_ != 0) {
+        output.writeUInt32(5, pNMHLGHEOCE_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(6, getSingleBestTeamInfo());
+      }
+      if (bPKMNGAMLDI_ != 0) {
+        output.writeUInt32(7, bPKMNGAMLDI_);
+      }
+      if (aNIONDKIFJH_ != 0) {
+        output.writeUInt32(8, aNIONDKIFJH_);
       }
       for (int i = 0; i < doubleBestTeamInfoList_.size(); i++) {
         output.writeMessage(9, doubleBestTeamInfoList_.get(i));
       }
-      if (fIJFFHDFDLI_ != 0) {
-        output.writeUInt32(20000, fIJFFHDFDLI_);
+      if (cLLOABDLOBL_ != false) {
+        output.writeBool(10, cLLOABDLOBL_);
       }
-      if (hCLMGNDDHKH_ != 0) {
-        output.writeUInt32(20001, hCLMGNDDHKH_);
+      if (hIMDPKPBPAD_ != false) {
+        output.writeBool(11, hIMDPKPBPAD_);
       }
-      if (dEELGNJPPHJ_ != false) {
-        output.writeBool(20002, dEELGNJPPHJ_);
-      }
-      if (aDEGHEENPMB_ != false) {
-        output.writeBool(20003, aDEGHEENPMB_);
-      }
-      if (mHKPMMIOIFO_ != false) {
-        output.writeBool(20004, mHKPMMIOIFO_);
-      }
-      if (cLLFHBFHJFB_ != 0) {
-        output.writeUInt32(20005, cLLFHBFHJFB_);
-      }
-      if (mCGGMMLPIJP_ != 0) {
-        output.writeUInt32(20006, mCGGMMLPIJP_);
-      }
-      if (pBPMOMAKDDM_ != 0) {
-        output.writeUInt32(20007, pBPMOMAKDDM_);
+      if (gNLJLKFOMLM_ != false) {
+        output.writeBool(12, gNLJLKFOMLM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -412,9 +412,29 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isLevelOpen_);
       }
+      if (jBIJIJPCFJD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, jBIJIJPCFJD_);
+      }
+      if (jKJKMGCPNPB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, jKJKMGCPNPB_);
+      }
+      if (pNMHLGHEOCE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, pNMHLGHEOCE_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, getSingleBestTeamInfo());
+      }
+      if (bPKMNGAMLDI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, bPKMNGAMLDI_);
+      }
+      if (aNIONDKIFJH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, aNIONDKIFJH_);
       }
 
           {
@@ -425,37 +445,17 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
             }
             size += 1 * count;
           }
-      if (fIJFFHDFDLI_ != 0) {
+      if (cLLOABDLOBL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, fIJFFHDFDLI_);
+          .computeBoolSize(10, cLLOABDLOBL_);
       }
-      if (hCLMGNDDHKH_ != 0) {
+      if (hIMDPKPBPAD_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, hCLMGNDDHKH_);
+          .computeBoolSize(11, hIMDPKPBPAD_);
       }
-      if (dEELGNJPPHJ_ != false) {
+      if (gNLJLKFOMLM_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, dEELGNJPPHJ_);
-      }
-      if (aDEGHEENPMB_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20003, aDEGHEENPMB_);
-      }
-      if (mHKPMMIOIFO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20004, mHKPMMIOIFO_);
-      }
-      if (cLLFHBFHJFB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, cLLFHBFHJFB_);
-      }
-      if (mCGGMMLPIJP_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20006, mCGGMMLPIJP_);
-      }
-      if (pBPMOMAKDDM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20007, pBPMOMAKDDM_);
+          .computeBoolSize(12, gNLJLKFOMLM_);
       }
       return size;
     }
@@ -481,33 +481,33 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.CoinCollectLevelDataOuterClass.CoinCollectLevelData other = (emu.grasscutter.net.proto.CoinCollectLevelDataOuterClass.CoinCollectLevelData) obj;
 
-      if (!getDoubleBestTeamInfoListList()
-          .equals(other.getDoubleBestTeamInfoListList())) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
+      if (getIsLevelOpen()
+          != other.getIsLevelOpen()) return false;
+      if (getJBIJIJPCFJD()
+          != other.getJBIJIJPCFJD()) return false;
+      if (getJKJKMGCPNPB()
+          != other.getJKJKMGCPNPB()) return false;
+      if (getPNMHLGHEOCE()
+          != other.getPNMHLGHEOCE()) return false;
       if (hasSingleBestTeamInfo() != other.hasSingleBestTeamInfo()) return false;
       if (hasSingleBestTeamInfo()) {
         if (!getSingleBestTeamInfo()
             .equals(other.getSingleBestTeamInfo())) return false;
       }
-      if (getFIJFFHDFDLI()
-          != other.getFIJFFHDFDLI()) return false;
-      if (getHCLMGNDDHKH()
-          != other.getHCLMGNDDHKH()) return false;
-      if (getDEELGNJPPHJ()
-          != other.getDEELGNJPPHJ()) return false;
-      if (getADEGHEENPMB()
-          != other.getADEGHEENPMB()) return false;
-      if (getMHKPMMIOIFO()
-          != other.getMHKPMMIOIFO()) return false;
-      if (getIsLevelOpen()
-          != other.getIsLevelOpen()) return false;
-      if (getCLLFHBFHJFB()
-          != other.getCLLFHBFHJFB()) return false;
-      if (getLevelId()
-          != other.getLevelId()) return false;
-      if (getMCGGMMLPIJP()
-          != other.getMCGGMMLPIJP()) return false;
-      if (getPBPMOMAKDDM()
-          != other.getPBPMOMAKDDM()) return false;
+      if (getBPKMNGAMLDI()
+          != other.getBPKMNGAMLDI()) return false;
+      if (getANIONDKIFJH()
+          != other.getANIONDKIFJH()) return false;
+      if (!getDoubleBestTeamInfoListList()
+          .equals(other.getDoubleBestTeamInfoListList())) return false;
+      if (getCLLOABDLOBL()
+          != other.getCLLOABDLOBL()) return false;
+      if (getHIMDPKPBPAD()
+          != other.getHIMDPKPBPAD()) return false;
+      if (getGNLJLKFOMLM()
+          != other.getGNLJLKFOMLM()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -519,38 +519,38 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getDoubleBestTeamInfoListCount() > 0) {
-        hash = (37 * hash) + DOUBLE_BEST_TEAM_INFO_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getDoubleBestTeamInfoListList().hashCode();
-      }
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + IS_LEVEL_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsLevelOpen());
+      hash = (37 * hash) + JBIJIJPCFJD_FIELD_NUMBER;
+      hash = (53 * hash) + getJBIJIJPCFJD();
+      hash = (37 * hash) + JKJKMGCPNPB_FIELD_NUMBER;
+      hash = (53 * hash) + getJKJKMGCPNPB();
+      hash = (37 * hash) + PNMHLGHEOCE_FIELD_NUMBER;
+      hash = (53 * hash) + getPNMHLGHEOCE();
       if (hasSingleBestTeamInfo()) {
         hash = (37 * hash) + SINGLE_BEST_TEAM_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getSingleBestTeamInfo().hashCode();
       }
-      hash = (37 * hash) + FIJFFHDFDLI_FIELD_NUMBER;
-      hash = (53 * hash) + getFIJFFHDFDLI();
-      hash = (37 * hash) + HCLMGNDDHKH_FIELD_NUMBER;
-      hash = (53 * hash) + getHCLMGNDDHKH();
-      hash = (37 * hash) + DEELGNJPPHJ_FIELD_NUMBER;
+      hash = (37 * hash) + BPKMNGAMLDI_FIELD_NUMBER;
+      hash = (53 * hash) + getBPKMNGAMLDI();
+      hash = (37 * hash) + ANIONDKIFJH_FIELD_NUMBER;
+      hash = (53 * hash) + getANIONDKIFJH();
+      if (getDoubleBestTeamInfoListCount() > 0) {
+        hash = (37 * hash) + DOUBLE_BEST_TEAM_INFO_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getDoubleBestTeamInfoListList().hashCode();
+      }
+      hash = (37 * hash) + CLLOABDLOBL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getDEELGNJPPHJ());
-      hash = (37 * hash) + ADEGHEENPMB_FIELD_NUMBER;
+          getCLLOABDLOBL());
+      hash = (37 * hash) + HIMDPKPBPAD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getADEGHEENPMB());
-      hash = (37 * hash) + MHKPMMIOIFO_FIELD_NUMBER;
+          getHIMDPKPBPAD());
+      hash = (37 * hash) + GNLJLKFOMLM_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getMHKPMMIOIFO());
-      hash = (37 * hash) + IS_LEVEL_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsLevelOpen());
-      hash = (37 * hash) + CLLFHBFHJFB_FIELD_NUMBER;
-      hash = (53 * hash) + getCLLFHBFHJFB();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + MCGGMMLPIJP_FIELD_NUMBER;
-      hash = (53 * hash) + getMCGGMMLPIJP();
-      hash = (37 * hash) + PBPMOMAKDDM_FIELD_NUMBER;
-      hash = (53 * hash) + getPBPMOMAKDDM();
+          getGNLJLKFOMLM());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -681,36 +681,36 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetDoubleBestTeamInfoListFieldBuilder();
           internalGetSingleBestTeamInfoFieldBuilder();
+          internalGetDoubleBestTeamInfoListFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        levelId_ = 0;
+        isLevelOpen_ = false;
+        jBIJIJPCFJD_ = 0;
+        jKJKMGCPNPB_ = 0;
+        pNMHLGHEOCE_ = 0;
+        singleBestTeamInfo_ = null;
+        if (singleBestTeamInfoBuilder_ != null) {
+          singleBestTeamInfoBuilder_.dispose();
+          singleBestTeamInfoBuilder_ = null;
+        }
+        bPKMNGAMLDI_ = 0;
+        aNIONDKIFJH_ = 0;
         if (doubleBestTeamInfoListBuilder_ == null) {
           doubleBestTeamInfoList_ = java.util.Collections.emptyList();
         } else {
           doubleBestTeamInfoList_ = null;
           doubleBestTeamInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        singleBestTeamInfo_ = null;
-        if (singleBestTeamInfoBuilder_ != null) {
-          singleBestTeamInfoBuilder_.dispose();
-          singleBestTeamInfoBuilder_ = null;
-        }
-        fIJFFHDFDLI_ = 0;
-        hCLMGNDDHKH_ = 0;
-        dEELGNJPPHJ_ = false;
-        aDEGHEENPMB_ = false;
-        mHKPMMIOIFO_ = false;
-        isLevelOpen_ = false;
-        cLLFHBFHJFB_ = 0;
-        levelId_ = 0;
-        mCGGMMLPIJP_ = 0;
-        pBPMOMAKDDM_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000100);
+        cLLOABDLOBL_ = false;
+        hIMDPKPBPAD_ = false;
+        gNLJLKFOMLM_ = false;
         return this;
       }
 
@@ -745,9 +745,9 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.CoinCollectLevelDataOuterClass.CoinCollectLevelData result) {
         if (doubleBestTeamInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000100) != 0)) {
             doubleBestTeamInfoList_ = java.util.Collections.unmodifiableList(doubleBestTeamInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000100);
           }
           result.doubleBestTeamInfoList_ = doubleBestTeamInfoList_;
         } else {
@@ -757,42 +757,42 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
 
       private void buildPartial0(emu.grasscutter.net.proto.CoinCollectLevelDataOuterClass.CoinCollectLevelData result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.levelId_ = levelId_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isLevelOpen_ = isLevelOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.jBIJIJPCFJD_ = jBIJIJPCFJD_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.jKJKMGCPNPB_ = jKJKMGCPNPB_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.pNMHLGHEOCE_ = pNMHLGHEOCE_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.singleBestTeamInfo_ = singleBestTeamInfoBuilder_ == null
               ? singleBestTeamInfo_
               : singleBestTeamInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.fIJFFHDFDLI_ = fIJFFHDFDLI_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.hCLMGNDDHKH_ = hCLMGNDDHKH_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.dEELGNJPPHJ_ = dEELGNJPPHJ_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.aDEGHEENPMB_ = aDEGHEENPMB_;
-        }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.mHKPMMIOIFO_ = mHKPMMIOIFO_;
+          result.bPKMNGAMLDI_ = bPKMNGAMLDI_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isLevelOpen_ = isLevelOpen_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.cLLFHBFHJFB_ = cLLFHBFHJFB_;
+          result.aNIONDKIFJH_ = aNIONDKIFJH_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.levelId_ = levelId_;
+          result.cLLOABDLOBL_ = cLLOABDLOBL_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.mCGGMMLPIJP_ = mCGGMMLPIJP_;
+          result.hIMDPKPBPAD_ = hIMDPKPBPAD_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.pBPMOMAKDDM_ = pBPMOMAKDDM_;
+          result.gNLJLKFOMLM_ = gNLJLKFOMLM_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -809,11 +809,35 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CoinCollectLevelDataOuterClass.CoinCollectLevelData other) {
         if (other == emu.grasscutter.net.proto.CoinCollectLevelDataOuterClass.CoinCollectLevelData.getDefaultInstance()) return this;
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
+        }
+        if (other.getIsLevelOpen() != false) {
+          setIsLevelOpen(other.getIsLevelOpen());
+        }
+        if (other.getJBIJIJPCFJD() != 0) {
+          setJBIJIJPCFJD(other.getJBIJIJPCFJD());
+        }
+        if (other.getJKJKMGCPNPB() != 0) {
+          setJKJKMGCPNPB(other.getJKJKMGCPNPB());
+        }
+        if (other.getPNMHLGHEOCE() != 0) {
+          setPNMHLGHEOCE(other.getPNMHLGHEOCE());
+        }
+        if (other.hasSingleBestTeamInfo()) {
+          mergeSingleBestTeamInfo(other.getSingleBestTeamInfo());
+        }
+        if (other.getBPKMNGAMLDI() != 0) {
+          setBPKMNGAMLDI(other.getBPKMNGAMLDI());
+        }
+        if (other.getANIONDKIFJH() != 0) {
+          setANIONDKIFJH(other.getANIONDKIFJH());
+        }
         if (doubleBestTeamInfoListBuilder_ == null) {
           if (!other.doubleBestTeamInfoList_.isEmpty()) {
             if (doubleBestTeamInfoList_.isEmpty()) {
               doubleBestTeamInfoList_ = other.doubleBestTeamInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000100);
             } else {
               ensureDoubleBestTeamInfoListIsMutable();
               doubleBestTeamInfoList_.addAll(other.doubleBestTeamInfoList_);
@@ -826,7 +850,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
               doubleBestTeamInfoListBuilder_.dispose();
               doubleBestTeamInfoListBuilder_ = null;
               doubleBestTeamInfoList_ = other.doubleBestTeamInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000100);
               doubleBestTeamInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetDoubleBestTeamInfoListFieldBuilder() : null;
@@ -835,38 +859,14 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
             }
           }
         }
-        if (other.hasSingleBestTeamInfo()) {
-          mergeSingleBestTeamInfo(other.getSingleBestTeamInfo());
+        if (other.getCLLOABDLOBL() != false) {
+          setCLLOABDLOBL(other.getCLLOABDLOBL());
         }
-        if (other.getFIJFFHDFDLI() != 0) {
-          setFIJFFHDFDLI(other.getFIJFFHDFDLI());
+        if (other.getHIMDPKPBPAD() != false) {
+          setHIMDPKPBPAD(other.getHIMDPKPBPAD());
         }
-        if (other.getHCLMGNDDHKH() != 0) {
-          setHCLMGNDDHKH(other.getHCLMGNDDHKH());
-        }
-        if (other.getDEELGNJPPHJ() != false) {
-          setDEELGNJPPHJ(other.getDEELGNJPPHJ());
-        }
-        if (other.getADEGHEENPMB() != false) {
-          setADEGHEENPMB(other.getADEGHEENPMB());
-        }
-        if (other.getMHKPMMIOIFO() != false) {
-          setMHKPMMIOIFO(other.getMHKPMMIOIFO());
-        }
-        if (other.getIsLevelOpen() != false) {
-          setIsLevelOpen(other.getIsLevelOpen());
-        }
-        if (other.getCLLFHBFHJFB() != 0) {
-          setCLLFHBFHJFB(other.getCLLFHBFHJFB());
-        }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
-        }
-        if (other.getMCGGMMLPIJP() != 0) {
-          setMCGGMMLPIJP(other.getMCGGMMLPIJP());
-        }
-        if (other.getPBPMOMAKDDM() != 0) {
-          setPBPMOMAKDDM(other.getPBPMOMAKDDM());
+        if (other.getGNLJLKFOMLM() != false) {
+          setGNLJLKFOMLM(other.getGNLJLKFOMLM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -894,21 +894,46 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isLevelOpen_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 24: {
+                jBIJIJPCFJD_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                jKJKMGCPNPB_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                pNMHLGHEOCE_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               case 50: {
                 input.readMessage(
                     internalGetSingleBestTeamInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 50
+              case 56: {
+                bPKMNGAMLDI_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 64: {
+                aNIONDKIFJH_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
               case 74: {
                 emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData m =
                     input.readMessage(
@@ -922,46 +947,21 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
                 }
                 break;
               } // case 74
-              case 160000: {
-                fIJFFHDFDLI_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              case 80: {
+                cLLOABDLOBL_ = input.readBool();
+                bitField0_ |= 0x00000200;
                 break;
-              } // case 160000
-              case 160008: {
-                hCLMGNDDHKH_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160008
-              case 160016: {
-                dEELGNJPPHJ_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160016
-              case 160024: {
-                aDEGHEENPMB_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 160024
-              case 160032: {
-                mHKPMMIOIFO_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 160032
-              case 160040: {
-                cLLFHBFHJFB_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 160040
-              case 160048: {
-                mCGGMMLPIJP_ = input.readUInt32();
+              } // case 80
+              case 88: {
+                hIMDPKPBPAD_ = input.readBool();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 160048
-              case 160056: {
-                pBPMOMAKDDM_ = input.readUInt32();
+              } // case 88
+              case 96: {
+                gNLJLKFOMLM_ = input.readBool();
                 bitField0_ |= 0x00000800;
                 break;
-              } // case 160056
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -979,12 +979,355 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isLevelOpen_ ;
+      /**
+       * <code>bool is_level_open = 2;</code>
+       * @return The isLevelOpen.
+       */
+      @java.lang.Override
+      public boolean getIsLevelOpen() {
+        return isLevelOpen_;
+      }
+      /**
+       * <code>bool is_level_open = 2;</code>
+       * @param value The isLevelOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsLevelOpen(boolean value) {
+
+        isLevelOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_level_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsLevelOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isLevelOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int jBIJIJPCFJD_ ;
+      /**
+       * <code>uint32 JBIJIJPCFJD = 3;</code>
+       * @return The jBIJIJPCFJD.
+       */
+      @java.lang.Override
+      public int getJBIJIJPCFJD() {
+        return jBIJIJPCFJD_;
+      }
+      /**
+       * <code>uint32 JBIJIJPCFJD = 3;</code>
+       * @param value The jBIJIJPCFJD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJBIJIJPCFJD(int value) {
+
+        jBIJIJPCFJD_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JBIJIJPCFJD = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJBIJIJPCFJD() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        jBIJIJPCFJD_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int jKJKMGCPNPB_ ;
+      /**
+       * <code>uint32 JKJKMGCPNPB = 4;</code>
+       * @return The jKJKMGCPNPB.
+       */
+      @java.lang.Override
+      public int getJKJKMGCPNPB() {
+        return jKJKMGCPNPB_;
+      }
+      /**
+       * <code>uint32 JKJKMGCPNPB = 4;</code>
+       * @param value The jKJKMGCPNPB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJKJKMGCPNPB(int value) {
+
+        jKJKMGCPNPB_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JKJKMGCPNPB = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJKJKMGCPNPB() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        jKJKMGCPNPB_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pNMHLGHEOCE_ ;
+      /**
+       * <code>uint32 PNMHLGHEOCE = 5;</code>
+       * @return The pNMHLGHEOCE.
+       */
+      @java.lang.Override
+      public int getPNMHLGHEOCE() {
+        return pNMHLGHEOCE_;
+      }
+      /**
+       * <code>uint32 PNMHLGHEOCE = 5;</code>
+       * @param value The pNMHLGHEOCE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPNMHLGHEOCE(int value) {
+
+        pNMHLGHEOCE_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 PNMHLGHEOCE = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPNMHLGHEOCE() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        pNMHLGHEOCE_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData singleBestTeamInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder> singleBestTeamInfoBuilder_;
+      /**
+       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+       * @return Whether the singleBestTeamInfo field is set.
+       */
+      public boolean hasSingleBestTeamInfo() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+       * @return The singleBestTeamInfo.
+       */
+      public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData getSingleBestTeamInfo() {
+        if (singleBestTeamInfoBuilder_ == null) {
+          return singleBestTeamInfo_ == null ? emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance() : singleBestTeamInfo_;
+        } else {
+          return singleBestTeamInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+       */
+      public Builder setSingleBestTeamInfo(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData value) {
+        if (singleBestTeamInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          singleBestTeamInfo_ = value;
+        } else {
+          singleBestTeamInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+       */
+      public Builder setSingleBestTeamInfo(
+          emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder builderForValue) {
+        if (singleBestTeamInfoBuilder_ == null) {
+          singleBestTeamInfo_ = builderForValue.build();
+        } else {
+          singleBestTeamInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+       */
+      public Builder mergeSingleBestTeamInfo(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData value) {
+        if (singleBestTeamInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            singleBestTeamInfo_ != null &&
+            singleBestTeamInfo_ != emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance()) {
+            getSingleBestTeamInfoBuilder().mergeFrom(value);
+          } else {
+            singleBestTeamInfo_ = value;
+          }
+        } else {
+          singleBestTeamInfoBuilder_.mergeFrom(value);
+        }
+        if (singleBestTeamInfo_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+       */
+      public Builder clearSingleBestTeamInfo() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        singleBestTeamInfo_ = null;
+        if (singleBestTeamInfoBuilder_ != null) {
+          singleBestTeamInfoBuilder_.dispose();
+          singleBestTeamInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+       */
+      public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder getSingleBestTeamInfoBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return internalGetSingleBestTeamInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+       */
+      public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder getSingleBestTeamInfoOrBuilder() {
+        if (singleBestTeamInfoBuilder_ != null) {
+          return singleBestTeamInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return singleBestTeamInfo_ == null ?
+              emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance() : singleBestTeamInfo_;
+        }
+      }
+      /**
+       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder> 
+          internalGetSingleBestTeamInfoFieldBuilder() {
+        if (singleBestTeamInfoBuilder_ == null) {
+          singleBestTeamInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder>(
+                  getSingleBestTeamInfo(),
+                  getParentForChildren(),
+                  isClean());
+          singleBestTeamInfo_ = null;
+        }
+        return singleBestTeamInfoBuilder_;
+      }
+
+      private int bPKMNGAMLDI_ ;
+      /**
+       * <code>uint32 BPKMNGAMLDI = 7;</code>
+       * @return The bPKMNGAMLDI.
+       */
+      @java.lang.Override
+      public int getBPKMNGAMLDI() {
+        return bPKMNGAMLDI_;
+      }
+      /**
+       * <code>uint32 BPKMNGAMLDI = 7;</code>
+       * @param value The bPKMNGAMLDI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBPKMNGAMLDI(int value) {
+
+        bPKMNGAMLDI_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 BPKMNGAMLDI = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBPKMNGAMLDI() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        bPKMNGAMLDI_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int aNIONDKIFJH_ ;
+      /**
+       * <code>uint32 ANIONDKIFJH = 8;</code>
+       * @return The aNIONDKIFJH.
+       */
+      @java.lang.Override
+      public int getANIONDKIFJH() {
+        return aNIONDKIFJH_;
+      }
+      /**
+       * <code>uint32 ANIONDKIFJH = 8;</code>
+       * @param value The aNIONDKIFJH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setANIONDKIFJH(int value) {
+
+        aNIONDKIFJH_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 ANIONDKIFJH = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearANIONDKIFJH() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        aNIONDKIFJH_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData> doubleBestTeamInfoList_ =
         java.util.Collections.emptyList();
       private void ensureDoubleBestTeamInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000100) != 0)) {
           doubleBestTeamInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData>(doubleBestTeamInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000100;
          }
       }
 
@@ -1128,7 +1471,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
       public Builder clearDoubleBestTeamInfoList() {
         if (doubleBestTeamInfoListBuilder_ == null) {
           doubleBestTeamInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000100);
           onChanged();
         } else {
           doubleBestTeamInfoListBuilder_.clear();
@@ -1205,7 +1548,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
           doubleBestTeamInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder>(
                   doubleBestTeamInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000100) != 0),
                   getParentForChildren(),
                   isClean());
           doubleBestTeamInfoList_ = null;
@@ -1213,441 +1556,98 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
         return doubleBestTeamInfoListBuilder_;
       }
 
-      private emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData singleBestTeamInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder> singleBestTeamInfoBuilder_;
+      private boolean cLLOABDLOBL_ ;
       /**
-       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-       * @return Whether the singleBestTeamInfo field is set.
-       */
-      public boolean hasSingleBestTeamInfo() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-       * @return The singleBestTeamInfo.
-       */
-      public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData getSingleBestTeamInfo() {
-        if (singleBestTeamInfoBuilder_ == null) {
-          return singleBestTeamInfo_ == null ? emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance() : singleBestTeamInfo_;
-        } else {
-          return singleBestTeamInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-       */
-      public Builder setSingleBestTeamInfo(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData value) {
-        if (singleBestTeamInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          singleBestTeamInfo_ = value;
-        } else {
-          singleBestTeamInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-       */
-      public Builder setSingleBestTeamInfo(
-          emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder builderForValue) {
-        if (singleBestTeamInfoBuilder_ == null) {
-          singleBestTeamInfo_ = builderForValue.build();
-        } else {
-          singleBestTeamInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-       */
-      public Builder mergeSingleBestTeamInfo(emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData value) {
-        if (singleBestTeamInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            singleBestTeamInfo_ != null &&
-            singleBestTeamInfo_ != emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance()) {
-            getSingleBestTeamInfoBuilder().mergeFrom(value);
-          } else {
-            singleBestTeamInfo_ = value;
-          }
-        } else {
-          singleBestTeamInfoBuilder_.mergeFrom(value);
-        }
-        if (singleBestTeamInfo_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-       */
-      public Builder clearSingleBestTeamInfo() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        singleBestTeamInfo_ = null;
-        if (singleBestTeamInfoBuilder_ != null) {
-          singleBestTeamInfoBuilder_.dispose();
-          singleBestTeamInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-       */
-      public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder getSingleBestTeamInfoBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetSingleBestTeamInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-       */
-      public emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder getSingleBestTeamInfoOrBuilder() {
-        if (singleBestTeamInfoBuilder_ != null) {
-          return singleBestTeamInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return singleBestTeamInfo_ == null ?
-              emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.getDefaultInstance() : singleBestTeamInfo_;
-        }
-      }
-      /**
-       * <code>.CoinCollectTeamInfoData single_best_team_info = 6;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder> 
-          internalGetSingleBestTeamInfoFieldBuilder() {
-        if (singleBestTeamInfoBuilder_ == null) {
-          singleBestTeamInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoData.Builder, emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.CoinCollectTeamInfoDataOrBuilder>(
-                  getSingleBestTeamInfo(),
-                  getParentForChildren(),
-                  isClean());
-          singleBestTeamInfo_ = null;
-        }
-        return singleBestTeamInfoBuilder_;
-      }
-
-      private int fIJFFHDFDLI_ ;
-      /**
-       * <code>uint32 FIJFFHDFDLI = 20000;</code>
-       * @return The fIJFFHDFDLI.
+       * <code>bool CLLOABDLOBL = 10;</code>
+       * @return The cLLOABDLOBL.
        */
       @java.lang.Override
-      public int getFIJFFHDFDLI() {
-        return fIJFFHDFDLI_;
+      public boolean getCLLOABDLOBL() {
+        return cLLOABDLOBL_;
       }
       /**
-       * <code>uint32 FIJFFHDFDLI = 20000;</code>
-       * @param value The fIJFFHDFDLI to set.
+       * <code>bool CLLOABDLOBL = 10;</code>
+       * @param value The cLLOABDLOBL to set.
        * @return This builder for chaining.
        */
-      public Builder setFIJFFHDFDLI(int value) {
+      public Builder setCLLOABDLOBL(boolean value) {
 
-        fIJFFHDFDLI_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 FIJFFHDFDLI = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFIJFFHDFDLI() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        fIJFFHDFDLI_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int hCLMGNDDHKH_ ;
-      /**
-       * <code>uint32 HCLMGNDDHKH = 20001;</code>
-       * @return The hCLMGNDDHKH.
-       */
-      @java.lang.Override
-      public int getHCLMGNDDHKH() {
-        return hCLMGNDDHKH_;
-      }
-      /**
-       * <code>uint32 HCLMGNDDHKH = 20001;</code>
-       * @param value The hCLMGNDDHKH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHCLMGNDDHKH(int value) {
-
-        hCLMGNDDHKH_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 HCLMGNDDHKH = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHCLMGNDDHKH() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        hCLMGNDDHKH_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean dEELGNJPPHJ_ ;
-      /**
-       * <code>bool DEELGNJPPHJ = 20002;</code>
-       * @return The dEELGNJPPHJ.
-       */
-      @java.lang.Override
-      public boolean getDEELGNJPPHJ() {
-        return dEELGNJPPHJ_;
-      }
-      /**
-       * <code>bool DEELGNJPPHJ = 20002;</code>
-       * @param value The dEELGNJPPHJ to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDEELGNJPPHJ(boolean value) {
-
-        dEELGNJPPHJ_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool DEELGNJPPHJ = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDEELGNJPPHJ() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        dEELGNJPPHJ_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean aDEGHEENPMB_ ;
-      /**
-       * <code>bool ADEGHEENPMB = 20003;</code>
-       * @return The aDEGHEENPMB.
-       */
-      @java.lang.Override
-      public boolean getADEGHEENPMB() {
-        return aDEGHEENPMB_;
-      }
-      /**
-       * <code>bool ADEGHEENPMB = 20003;</code>
-       * @param value The aDEGHEENPMB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setADEGHEENPMB(boolean value) {
-
-        aDEGHEENPMB_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool ADEGHEENPMB = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearADEGHEENPMB() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        aDEGHEENPMB_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean mHKPMMIOIFO_ ;
-      /**
-       * <code>bool MHKPMMIOIFO = 20004;</code>
-       * @return The mHKPMMIOIFO.
-       */
-      @java.lang.Override
-      public boolean getMHKPMMIOIFO() {
-        return mHKPMMIOIFO_;
-      }
-      /**
-       * <code>bool MHKPMMIOIFO = 20004;</code>
-       * @param value The mHKPMMIOIFO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMHKPMMIOIFO(boolean value) {
-
-        mHKPMMIOIFO_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool MHKPMMIOIFO = 20004;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMHKPMMIOIFO() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        mHKPMMIOIFO_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isLevelOpen_ ;
-      /**
-       * <code>bool is_level_open = 2;</code>
-       * @return The isLevelOpen.
-       */
-      @java.lang.Override
-      public boolean getIsLevelOpen() {
-        return isLevelOpen_;
-      }
-      /**
-       * <code>bool is_level_open = 2;</code>
-       * @param value The isLevelOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsLevelOpen(boolean value) {
-
-        isLevelOpen_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_level_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsLevelOpen() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        isLevelOpen_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int cLLFHBFHJFB_ ;
-      /**
-       * <code>uint32 CLLFHBFHJFB = 20005;</code>
-       * @return The cLLFHBFHJFB.
-       */
-      @java.lang.Override
-      public int getCLLFHBFHJFB() {
-        return cLLFHBFHJFB_;
-      }
-      /**
-       * <code>uint32 CLLFHBFHJFB = 20005;</code>
-       * @param value The cLLFHBFHJFB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCLLFHBFHJFB(int value) {
-
-        cLLFHBFHJFB_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 CLLFHBFHJFB = 20005;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCLLFHBFHJFB() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        cLLFHBFHJFB_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
+        cLLOABDLOBL_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>bool CLLOABDLOBL = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearCLLOABDLOBL() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        levelId_ = 0;
+        cLLOABDLOBL_ = false;
         onChanged();
         return this;
       }
 
-      private int mCGGMMLPIJP_ ;
+      private boolean hIMDPKPBPAD_ ;
       /**
-       * <code>uint32 MCGGMMLPIJP = 20006;</code>
-       * @return The mCGGMMLPIJP.
+       * <code>bool HIMDPKPBPAD = 11;</code>
+       * @return The hIMDPKPBPAD.
        */
       @java.lang.Override
-      public int getMCGGMMLPIJP() {
-        return mCGGMMLPIJP_;
+      public boolean getHIMDPKPBPAD() {
+        return hIMDPKPBPAD_;
       }
       /**
-       * <code>uint32 MCGGMMLPIJP = 20006;</code>
-       * @param value The mCGGMMLPIJP to set.
+       * <code>bool HIMDPKPBPAD = 11;</code>
+       * @param value The hIMDPKPBPAD to set.
        * @return This builder for chaining.
        */
-      public Builder setMCGGMMLPIJP(int value) {
+      public Builder setHIMDPKPBPAD(boolean value) {
 
-        mCGGMMLPIJP_ = value;
+        hIMDPKPBPAD_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MCGGMMLPIJP = 20006;</code>
+       * <code>bool HIMDPKPBPAD = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMCGGMMLPIJP() {
+      public Builder clearHIMDPKPBPAD() {
         bitField0_ = (bitField0_ & ~0x00000400);
-        mCGGMMLPIJP_ = 0;
+        hIMDPKPBPAD_ = false;
         onChanged();
         return this;
       }
 
-      private int pBPMOMAKDDM_ ;
+      private boolean gNLJLKFOMLM_ ;
       /**
-       * <code>uint32 PBPMOMAKDDM = 20007;</code>
-       * @return The pBPMOMAKDDM.
+       * <code>bool GNLJLKFOMLM = 12;</code>
+       * @return The gNLJLKFOMLM.
        */
       @java.lang.Override
-      public int getPBPMOMAKDDM() {
-        return pBPMOMAKDDM_;
+      public boolean getGNLJLKFOMLM() {
+        return gNLJLKFOMLM_;
       }
       /**
-       * <code>uint32 PBPMOMAKDDM = 20007;</code>
-       * @param value The pBPMOMAKDDM to set.
+       * <code>bool GNLJLKFOMLM = 12;</code>
+       * @param value The gNLJLKFOMLM to set.
        * @return This builder for chaining.
        */
-      public Builder setPBPMOMAKDDM(int value) {
+      public Builder setGNLJLKFOMLM(boolean value) {
 
-        pBPMOMAKDDM_ = value;
+        gNLJLKFOMLM_ = value;
         bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PBPMOMAKDDM = 20007;</code>
+       * <code>bool GNLJLKFOMLM = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPBPMOMAKDDM() {
+      public Builder clearGNLJLKFOMLM() {
         bitField0_ = (bitField0_ & ~0x00000800);
-        pBPMOMAKDDM_ = 0;
+        gNLJLKFOMLM_ = false;
         onChanged();
         return this;
       }
@@ -1718,17 +1718,17 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032CoinCollectLevelData.proto\032\035CoinCollec" +
-      "tTeamInfoData.proto\"\356\002\n\024CoinCollectLevel" +
-      "Data\022<\n\032double_best_team_info_list\030\t \003(\013" +
-      "2\030.CoinCollectTeamInfoData\0227\n\025single_bes" +
-      "t_team_info\030\006 \001(\0132\030.CoinCollectTeamInfoD" +
-      "ata\022\025\n\013FIJFFHDFDLI\030\240\234\001 \001(\r\022\025\n\013HCLMGNDDHK" +
-      "H\030\241\234\001 \001(\r\022\025\n\013DEELGNJPPHJ\030\242\234\001 \001(\010\022\025\n\013ADEG" +
-      "HEENPMB\030\243\234\001 \001(\010\022\025\n\013MHKPMMIOIFO\030\244\234\001 \001(\010\022\025" +
-      "\n\ris_level_open\030\002 \001(\010\022\025\n\013CLLFHBFHJFB\030\245\234\001" +
-      " \001(\r\022\020\n\010level_id\030\001 \001(\r\022\025\n\013MCGGMMLPIJP\030\246\234" +
-      "\001 \001(\r\022\025\n\013PBPMOMAKDDM\030\247\234\001 \001(\rB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "tTeamInfoData.proto\"\336\002\n\024CoinCollectLevel" +
+      "Data\022\020\n\010level_id\030\001 \001(\r\022\025\n\ris_level_open\030" +
+      "\002 \001(\010\022\023\n\013JBIJIJPCFJD\030\003 \001(\r\022\023\n\013JKJKMGCPNP" +
+      "B\030\004 \001(\r\022\023\n\013PNMHLGHEOCE\030\005 \001(\r\0227\n\025single_b" +
+      "est_team_info\030\006 \001(\0132\030.CoinCollectTeamInf" +
+      "oData\022\023\n\013BPKMNGAMLDI\030\007 \001(\r\022\023\n\013ANIONDKIFJ" +
+      "H\030\010 \001(\r\022<\n\032double_best_team_info_list\030\t " +
+      "\003(\0132\030.CoinCollectTeamInfoData\022\023\n\013CLLOABD" +
+      "LOBL\030\n \001(\010\022\023\n\013HIMDPKPBPAD\030\013 \001(\010\022\023\n\013GNLJL" +
+      "KFOMLM\030\014 \001(\010B\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1740,7 +1740,7 @@ public final class CoinCollectLevelDataOuterClass extends com.google.protobuf.Ge
     internal_static_CoinCollectLevelData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CoinCollectLevelData_descriptor,
-        new java.lang.String[] { "DoubleBestTeamInfoList", "SingleBestTeamInfo", "FIJFFHDFDLI", "HCLMGNDDHKH", "DEELGNJPPHJ", "ADEGHEENPMB", "MHKPMMIOIFO", "IsLevelOpen", "CLLFHBFHJFB", "LevelId", "MCGGMMLPIJP", "PBPMOMAKDDM", });
+        new java.lang.String[] { "LevelId", "IsLevelOpen", "JBIJIJPCFJD", "JKJKMGCPNPB", "PNMHLGHEOCE", "SingleBestTeamInfo", "BPKMNGAMLDI", "ANIONDKIFJH", "DoubleBestTeamInfoList", "CLLOABDLOBL", "HIMDPKPBPAD", "GNLJLKFOMLM", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.CoinCollectTeamInfoDataOuterClass.getDescriptor();
   }

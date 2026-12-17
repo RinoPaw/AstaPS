@@ -2,11 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 24889
 message UnlockPersonalLineRsp {
-  int32 retcode = 5;
-  uint32 personal_line_id = 8;
+  int32 retcode = 4;
+  uint32 personal_line_id = 7;
   oneof param {
-    uint32 level = 9;
-    uint32 chapter_id = 1;
+    uint32 level = 6;
+    uint32 chapter_id = 11;
   }
 }

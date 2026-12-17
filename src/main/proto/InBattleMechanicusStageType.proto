@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum InBattleMechanicusStageType {
+  InBattleMechanicusStageType_IN_BATTLE_MECHANICUS_STAGE_NONE = 0;
+  InBattleMechanicusStageType_IN_BATTLE_MECHANICUS_STAGE_BUILD = 1;
+  InBattleMechanicusStageType_IN_BATTLE_MECHANICUS_STAGE_CARD_FLIP = 2;
+  InBattleMechanicusStageType_IN_BATTLE_MECHANICUS_STAGE_KILL = 3;
+}

@@ -31,7 +31,7 @@ public final class CharMasterSettleInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 reward_id = 4;</code>
+     * <code>uint32 reward_id = 14;</code>
      * @return The rewardId.
      */
     int getRewardId();
@@ -78,10 +78,10 @@ public final class CharMasterSettleInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.CharMasterSettleInfo._CharMasterSettleInfo.class, emu.grasscutter.net.proto.CharMasterSettleInfo._CharMasterSettleInfo.Builder.class);
     }
 
-    public static final int REWARD_ID_FIELD_NUMBER = 4;
+    public static final int REWARD_ID_FIELD_NUMBER = 14;
     private int rewardId_ = 0;
     /**
-     * <code>uint32 reward_id = 4;</code>
+     * <code>uint32 reward_id = 14;</code>
      * @return The rewardId.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class CharMasterSettleInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (rewardId_ != 0) {
-        output.writeUInt32(4, rewardId_);
+        output.writeUInt32(14, rewardId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class CharMasterSettleInfo extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (rewardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, rewardId_);
+          .computeUInt32Size(14, rewardId_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class CharMasterSettleInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 112: {
                 rewardId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class CharMasterSettleInfo extends com.google.protobuf.GeneratedFil
 
       private int rewardId_ ;
       /**
-       * <code>uint32 reward_id = 4;</code>
+       * <code>uint32 reward_id = 14;</code>
        * @return The rewardId.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class CharMasterSettleInfo extends com.google.protobuf.GeneratedFil
         return rewardId_;
       }
       /**
-       * <code>uint32 reward_id = 4;</code>
+       * <code>uint32 reward_id = 14;</code>
        * @param value The rewardId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class CharMasterSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 reward_id = 4;</code>
+       * <code>uint32 reward_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearRewardId() {
@@ -482,7 +482,7 @@ public final class CharMasterSettleInfo extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\033_CharMasterSettleInfo.proto\"*\n\025_CharMa" +
-      "sterSettleInfo\022\021\n\treward_id\030\004 \001(\rB\033\n\031emu" +
+      "sterSettleInfo\022\021\n\treward_id\030\016 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

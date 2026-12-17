@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MusicGameBookSettings.proto";
+
+// CmdId: 28644
+message MusicGameBookSaveSettingsReq {
+  MusicGameBookSettings setting = 7;
+}

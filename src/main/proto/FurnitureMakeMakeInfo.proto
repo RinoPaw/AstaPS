@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message FurnitureMakeMakeInfo {
-  uint32 make_count = 5;
-  uint32 furniture_id = 2;
+  uint32 make_count = 4;
+  uint32 furniture_id = 14;
 }

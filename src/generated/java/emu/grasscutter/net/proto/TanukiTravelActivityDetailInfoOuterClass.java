@@ -55,16 +55,16 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
         int index);
 
     /**
-     * <code>bool is_content_closed = 3;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
-
-    /**
      * <code>uint32 finished_level_index = 2;</code>
      * @return The finishedLevelIndex.
      */
     int getFinishedLevelIndex();
+
+    /**
+     * <code>bool is_content_closed = 3;</code>
+     * @return The isContentClosed.
+     */
+    boolean getIsContentClosed();
   }
   /**
    * Protobuf type {@code TanukiTravelActivityDetailInfo}
@@ -150,17 +150,6 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
       return tanukiTravelLevelDataList_.get(index);
     }
 
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 3;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 3;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
-    }
-
     public static final int FINISHED_LEVEL_INDEX_FIELD_NUMBER = 2;
     private int finishedLevelIndex_ = 0;
     /**
@@ -170,6 +159,17 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
     @java.lang.Override
     public int getFinishedLevelIndex() {
       return finishedLevelIndex_;
+    }
+
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 3;
+    private boolean isContentClosed_ = false;
+    /**
+     * <code>bool is_content_closed = 3;</code>
+     * @return The isContentClosed.
+     */
+    @java.lang.Override
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -242,10 +242,10 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
 
       if (!getTanukiTravelLevelDataListList()
           .equals(other.getTanukiTravelLevelDataListList())) return false;
-      if (getIsContentClosed()
-          != other.getIsContentClosed()) return false;
       if (getFinishedLevelIndex()
           != other.getFinishedLevelIndex()) return false;
+      if (getIsContentClosed()
+          != other.getIsContentClosed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -261,11 +261,11 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
         hash = (37 * hash) + TANUKI_TRAVEL_LEVEL_DATA_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTanukiTravelLevelDataListList().hashCode();
       }
+      hash = (37 * hash) + FINISHED_LEVEL_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getFinishedLevelIndex();
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
-      hash = (37 * hash) + FINISHED_LEVEL_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getFinishedLevelIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -404,8 +404,8 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
           tanukiTravelLevelDataListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        isContentClosed_ = false;
         finishedLevelIndex_ = 0;
+        isContentClosed_ = false;
         return this;
       }
 
@@ -453,10 +453,10 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
       private void buildPartial0(emu.grasscutter.net.proto.TanukiTravelActivityDetailInfoOuterClass.TanukiTravelActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          result.finishedLevelIndex_ = finishedLevelIndex_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.finishedLevelIndex_ = finishedLevelIndex_;
+          result.isContentClosed_ = isContentClosed_;
         }
       }
 
@@ -498,11 +498,11 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
             }
           }
         }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
-        }
         if (other.getFinishedLevelIndex() != 0) {
           setFinishedLevelIndex(other.getFinishedLevelIndex());
+        }
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -543,12 +543,12 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
               } // case 10
               case 16: {
                 finishedLevelIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -802,38 +802,6 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
         return tanukiTravelLevelDataListBuilder_;
       }
 
-      private boolean isContentClosed_ ;
-      /**
-       * <code>bool is_content_closed = 3;</code>
-       * @return The isContentClosed.
-       */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
-      }
-      /**
-       * <code>bool is_content_closed = 3;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_content_closed = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isContentClosed_ = false;
-        onChanged();
-        return this;
-      }
-
       private int finishedLevelIndex_ ;
       /**
        * <code>uint32 finished_level_index = 2;</code>
@@ -851,7 +819,7 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
       public Builder setFinishedLevelIndex(int value) {
 
         finishedLevelIndex_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -860,8 +828,40 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearFinishedLevelIndex() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         finishedLevelIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isContentClosed_ ;
+      /**
+       * <code>bool is_content_closed = 3;</code>
+       * @return The isContentClosed.
+       */
+      @java.lang.Override
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
+      }
+      /**
+       * <code>bool is_content_closed = 3;</code>
+       * @param value The isContentClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsContentClosed(boolean value) {
+
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_content_closed = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isContentClosed_ = false;
         onChanged();
         return this;
       }
@@ -935,8 +935,8 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
       "TanukiTravelLevelData.proto\"\230\001\n\036TanukiTr" +
       "avelActivityDetailInfo\022=\n\035tanuki_travel_" +
       "level_data_list\030\001 \003(\0132\026.TanukiTravelLeve" +
-      "lData\022\031\n\021is_content_closed\030\003 \001(\010\022\034\n\024fini" +
-      "shed_level_index\030\002 \001(\rB\033\n\031emu.grasscutte" +
+      "lData\022\034\n\024finished_level_index\030\002 \001(\r\022\031\n\021i" +
+      "s_content_closed\030\003 \001(\010B\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -949,7 +949,7 @@ public final class TanukiTravelActivityDetailInfoOuterClass extends com.google.p
     internal_static_TanukiTravelActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TanukiTravelActivityDetailInfo_descriptor,
-        new java.lang.String[] { "TanukiTravelLevelDataList", "IsContentClosed", "FinishedLevelIndex", });
+        new java.lang.String[] { "TanukiTravelLevelDataList", "FinishedLevelIndex", "IsContentClosed", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.TanukiTravelLevelDataOuterClass.getDescriptor();
   }

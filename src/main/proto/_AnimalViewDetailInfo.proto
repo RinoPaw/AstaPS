@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "BDHAKJPIEPA.proto";
+import "IHHGJEEDKMP.proto";
 
 message _AnimalViewDetailInfo {
-  repeated BDHAKJPIEPA BIGLJFPGMEC = 20000;
+  repeated IHHGJEEDKMP IBPBBPMAHIN = 1;
 }

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FMHOOGOLAPO.proto";
+
+message DGOFDDBBBPG {
+  repeated FMHOOGOLAPO avatar_list = 1;
+}

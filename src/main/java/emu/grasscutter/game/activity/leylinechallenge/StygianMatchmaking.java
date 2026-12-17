@@ -11,7 +11,7 @@ import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.server.game.GameServer;
 import java.util.*;
 
-/** Restricted to the three resource-backed Stygian dungeon queues (20003-20005), using 7.2.0 CmdIDs. */
+/** Restricted to the three resource-backed Stygian dungeon queues (20003-20005). */
 public final class StygianMatchmaking {
     private static final Map<GameServer, StygianMatchmaking> INSTANCES = new HashMap<>();
 

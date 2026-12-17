@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message AsterMidCampInfo {
-  Vector pos = 2;
   uint32 camp_id = 1;
+  Vector pos = 2;
 }

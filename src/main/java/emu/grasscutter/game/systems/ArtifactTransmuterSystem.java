@@ -206,7 +206,7 @@ public final class ArtifactTransmuterSystem {
                 | ArithmeticException e) {
             rsp.setRetcode(Retcode.RET_FAIL_VALUE);
         }
-        send(player, PacketOpcodes.ReliquaryOfferExtractRsp, sequence, rsp.build());
+        send(player, PacketOpcodes.GetReliquaryOfferingRsp, sequence, rsp.build());
     }
 
     public static void handleDefine(Player player, byte[] payload) {
@@ -287,7 +287,7 @@ public final class ArtifactTransmuterSystem {
                 | ArithmeticException e) {
             rsp.setRetcode(Retcode.RET_FAIL_VALUE);
         }
-        send(player, PacketOpcodes.ReliquaryOfferDefineRsp, sequence, rsp.build());
+        send(player, PacketOpcodes.GetReliquaryPurchaseRsp, sequence, rsp.build());
     }
 
     public static void repairInventoryDefinedTemplates(Player player) {

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "JKBMCIBFDGB.proto";
+
+message PCOMDONCOAN {
+  repeated JKBMCIBFDGB MLGMLJKDNIC = 10;
+}

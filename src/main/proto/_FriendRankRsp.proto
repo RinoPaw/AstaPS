@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_FriendRankGroup.proto";
+
+// CmdId: 36655
+message _FriendRankRsp {
+  repeated uint32 GCDBGKEONEB = 5;
+  int32 retcode = 8;
+  repeated _FriendRankGroup _friend_rank_group_list = 14;
+}

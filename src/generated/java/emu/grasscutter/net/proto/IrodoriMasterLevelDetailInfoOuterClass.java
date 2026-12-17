@@ -37,10 +37,10 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
     int getDiffculty();
 
     /**
-     * <code>uint32 min_finish_time = 4;</code>
-     * @return The minFinishTime.
+     * <code>bool is_have_try = 2;</code>
+     * @return The isHaveTry.
      */
-    int getMinFinishTime();
+    boolean getIsHaveTry();
 
     /**
      * <code>bool is_finish = 3;</code>
@@ -49,10 +49,10 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
     boolean getIsFinish();
 
     /**
-     * <code>bool is_have_try = 2;</code>
-     * @return The isHaveTry.
+     * <code>uint32 min_finish_time = 4;</code>
+     * @return The minFinishTime.
      */
-    boolean getIsHaveTry();
+    int getMinFinishTime();
   }
   /**
    * Protobuf type {@code IrodoriMasterLevelDetailInfo}
@@ -107,15 +107,15 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
       return diffculty_;
     }
 
-    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 4;
-    private int minFinishTime_ = 0;
+    public static final int IS_HAVE_TRY_FIELD_NUMBER = 2;
+    private boolean isHaveTry_ = false;
     /**
-     * <code>uint32 min_finish_time = 4;</code>
-     * @return The minFinishTime.
+     * <code>bool is_have_try = 2;</code>
+     * @return The isHaveTry.
      */
     @java.lang.Override
-    public int getMinFinishTime() {
-      return minFinishTime_;
+    public boolean getIsHaveTry() {
+      return isHaveTry_;
     }
 
     public static final int IS_FINISH_FIELD_NUMBER = 3;
@@ -129,15 +129,15 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
       return isFinish_;
     }
 
-    public static final int IS_HAVE_TRY_FIELD_NUMBER = 2;
-    private boolean isHaveTry_ = false;
+    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 4;
+    private int minFinishTime_ = 0;
     /**
-     * <code>bool is_have_try = 2;</code>
-     * @return The isHaveTry.
+     * <code>uint32 min_finish_time = 4;</code>
+     * @return The minFinishTime.
      */
     @java.lang.Override
-    public boolean getIsHaveTry() {
-      return isHaveTry_;
+    public int getMinFinishTime() {
+      return minFinishTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -212,12 +212,12 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
 
       if (getDiffculty()
           != other.getDiffculty()) return false;
-      if (getMinFinishTime()
-          != other.getMinFinishTime()) return false;
-      if (getIsFinish()
-          != other.getIsFinish()) return false;
       if (getIsHaveTry()
           != other.getIsHaveTry()) return false;
+      if (getIsFinish()
+          != other.getIsFinish()) return false;
+      if (getMinFinishTime()
+          != other.getMinFinishTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,14 +231,14 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + DIFFCULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDiffculty();
-      hash = (37 * hash) + MIN_FINISH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getMinFinishTime();
-      hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsFinish());
       hash = (37 * hash) + IS_HAVE_TRY_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsHaveTry());
+      hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsFinish());
+      hash = (37 * hash) + MIN_FINISH_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getMinFinishTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -371,9 +371,9 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
         super.clear();
         bitField0_ = 0;
         diffculty_ = 0;
-        minFinishTime_ = 0;
-        isFinish_ = false;
         isHaveTry_ = false;
+        isFinish_ = false;
+        minFinishTime_ = 0;
         return this;
       }
 
@@ -411,13 +411,13 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
           result.diffculty_ = diffculty_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.minFinishTime_ = minFinishTime_;
+          result.isHaveTry_ = isHaveTry_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isFinish_ = isFinish_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isHaveTry_ = isHaveTry_;
+          result.minFinishTime_ = minFinishTime_;
         }
       }
 
@@ -436,14 +436,14 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
         if (other.getDiffculty() != 0) {
           setDiffculty(other.getDiffculty());
         }
-        if (other.getMinFinishTime() != 0) {
-          setMinFinishTime(other.getMinFinishTime());
+        if (other.getIsHaveTry() != false) {
+          setIsHaveTry(other.getIsHaveTry());
         }
         if (other.getIsFinish() != false) {
           setIsFinish(other.getIsFinish());
         }
-        if (other.getIsHaveTry() != false) {
-          setIsHaveTry(other.getIsHaveTry());
+        if (other.getMinFinishTime() != 0) {
+          setMinFinishTime(other.getMinFinishTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -476,7 +476,7 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
               } // case 8
               case 16: {
                 isHaveTry_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -486,7 +486,7 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
               } // case 24
               case 32: {
                 minFinishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -538,34 +538,34 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private int minFinishTime_ ;
+      private boolean isHaveTry_ ;
       /**
-       * <code>uint32 min_finish_time = 4;</code>
-       * @return The minFinishTime.
+       * <code>bool is_have_try = 2;</code>
+       * @return The isHaveTry.
        */
       @java.lang.Override
-      public int getMinFinishTime() {
-        return minFinishTime_;
+      public boolean getIsHaveTry() {
+        return isHaveTry_;
       }
       /**
-       * <code>uint32 min_finish_time = 4;</code>
-       * @param value The minFinishTime to set.
+       * <code>bool is_have_try = 2;</code>
+       * @param value The isHaveTry to set.
        * @return This builder for chaining.
        */
-      public Builder setMinFinishTime(int value) {
+      public Builder setIsHaveTry(boolean value) {
 
-        minFinishTime_ = value;
+        isHaveTry_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 min_finish_time = 4;</code>
+       * <code>bool is_have_try = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMinFinishTime() {
+      public Builder clearIsHaveTry() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        minFinishTime_ = 0;
+        isHaveTry_ = false;
         onChanged();
         return this;
       }
@@ -602,34 +602,34 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private boolean isHaveTry_ ;
+      private int minFinishTime_ ;
       /**
-       * <code>bool is_have_try = 2;</code>
-       * @return The isHaveTry.
+       * <code>uint32 min_finish_time = 4;</code>
+       * @return The minFinishTime.
        */
       @java.lang.Override
-      public boolean getIsHaveTry() {
-        return isHaveTry_;
+      public int getMinFinishTime() {
+        return minFinishTime_;
       }
       /**
-       * <code>bool is_have_try = 2;</code>
-       * @param value The isHaveTry to set.
+       * <code>uint32 min_finish_time = 4;</code>
+       * @param value The minFinishTime to set.
        * @return This builder for chaining.
        */
-      public Builder setIsHaveTry(boolean value) {
+      public Builder setMinFinishTime(int value) {
 
-        isHaveTry_ = value;
+        minFinishTime_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_have_try = 2;</code>
+       * <code>uint32 min_finish_time = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsHaveTry() {
+      public Builder clearMinFinishTime() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        isHaveTry_ = false;
+        minFinishTime_ = 0;
         onChanged();
         return this;
       }
@@ -701,8 +701,8 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"IrodoriMasterLevelDetailInfo.proto\"r\n\034" +
       "IrodoriMasterLevelDetailInfo\022\021\n\tdiffcult" +
-      "y\030\001 \001(\r\022\027\n\017min_finish_time\030\004 \001(\r\022\021\n\tis_f" +
-      "inish\030\003 \001(\010\022\023\n\013is_have_try\030\002 \001(\010B\033\n\031emu." +
+      "y\030\001 \001(\r\022\023\n\013is_have_try\030\002 \001(\010\022\021\n\tis_finis" +
+      "h\030\003 \001(\010\022\027\n\017min_finish_time\030\004 \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -714,7 +714,7 @@ public final class IrodoriMasterLevelDetailInfoOuterClass extends com.google.pro
     internal_static_IrodoriMasterLevelDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IrodoriMasterLevelDetailInfo_descriptor,
-        new java.lang.String[] { "Diffculty", "MinFinishTime", "IsFinish", "IsHaveTry", });
+        new java.lang.String[] { "Diffculty", "IsHaveTry", "IsFinish", "MinFinishTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

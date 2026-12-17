@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinModifyDamage {
+  uint32 entity_id = 4;
+  bool IFNIGNPEEDG = 12;
+  uint32 IMOEHOELMDJ = 13;
+}

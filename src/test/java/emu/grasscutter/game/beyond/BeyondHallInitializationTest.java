@@ -9,7 +9,7 @@ import emu.grasscutter.data.excels.scene.BeyondHallData;
 import emu.grasscutter.data.excels.scene.SceneData;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.proto.BeyondHallAuthMode._BeyondHallAuthMode;
-import emu.grasscutter.net.proto.LFPJDBOHNNFOuterClass.LFPJDBOHNNF;
+import emu.grasscutter.net.proto.BeyondHallDataNotifyOuterClass.BeyondHallDataNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallDataNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallUnlockNotify;
 import emu.grasscutter.utils.FileUtils;
@@ -41,9 +41,9 @@ final class BeyondHallInitializationTest {
                             FileUtils.getExcelPath("SceneExcelConfigData.json"), SceneData.class))
                 GameData.getSceneDataMap().put(row.getId(), row);
             var packet = new PacketBeyondHallUnlockNotify();
-            assertEquals(26451, packet.getOpcode());
+            assertEquals(22067, packet.getOpcode());
             var wire = CodedInputStream.newInstance(packet.getData());
-            assertEquals(18, wire.readTag()); // CABLCBALLKD.BBBMGBABKKI, packed uint32 field 2.
+            assertEquals(106, wire.readTag()); // Packed template IDs at field 13.
             var ids = CodedInputStream.newInstance(wire.readByteArray());
             var actual = new java.util.ArrayList<Integer>();
             while (!ids.isAtEnd()) actual.add(ids.readUInt32());
@@ -64,17 +64,17 @@ final class BeyondHallInitializationTest {
         player.setUid(1099);
         player.setSceneId(2811);
         var packet = new PacketBeyondHallDataNotify(player);
-        assertEquals(20764, packet.getOpcode());
-        var data = LFPJDBOHNNF.parseFrom(packet.getData()).getCNLCIBODPKN();
+        assertEquals(3238, packet.getOpcode());
+        var data = BeyondHallDataNotify.parseFrom(packet.getData()).getHallData();
         assertEquals((1099L << 32) | 2811, data.getHallGuid());
-        assertEquals(1099, data.getBHHLAKCIKDG());
-        assertEquals("千星奇域公共大厅", data.getMHEHLOLFJMO().getPANIBIBDGAI());
-        var hall = data.getIDBNNGJHNGL().getDMPKBFGCNAJ();
+        assertEquals(1099, data.getOwnerUid());
+        assertEquals("千星奇域公共大厅", data.getDescription().getName());
+        var hall = data.getLayout().getPlacement();
         assertEquals(List.of(1099), hall.getPlayerUidListList());
         assertEquals(
-                _BeyondHallAuthMode.Value.HallAuthModeFreedom, hall.getCEBKMJFLDHD().getAuthMode());
-        assertEquals(0, hall.getHPCIHIGCEBE());
+                _BeyondHallAuthMode._BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM, hall.getAccess().getAuthMode());
+        assertEquals(0, hall.getTemplateId());
         var wire = CodedInputStream.newInstance(packet.getData());
-        assertEquals(26, wire.readTag()); // The current hall is field 3 of the native notification.
+        assertEquals(10, wire.readTag()); // The current hall is field 1 of the native notification.
     }
 }

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiVector2Config.proto";
+
+message BeyondUiWindowFrameTabInteractConfig {
+  bool IBDBOHAGOHJ = 1;
+  BeyondUiVector2Config KOAJKPOBDID = 2;
+  BeyondUiVector2Config PNHPKABBAFH = 3;
+  bool CNFEMNGIMAI = 4;
+  BeyondUiVector2Config LCNDHPONIEJ = 5;
+  BeyondUiVector2Config JBAGMNJMGAE = 6;
+  uint32 click_audio = 7;
+  int32 KJECCIADLKB = 8;
+  int32 CKCDPBCCCCD = 9;
+  bool BDPOEEFCJDO = 10;
+}

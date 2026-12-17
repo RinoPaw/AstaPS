@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 23596
+message BeyondGachaGiftBlessTextCheckReq {
+  string bless_text = 12;
+}

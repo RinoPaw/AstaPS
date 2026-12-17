@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum InstructionPinTagKind {
+  InstructionPinTagKind_NONE = 0;
+  InstructionPinTagKind_IS_MUST_LINK = 1;
+  InstructionPinTagKind_IS_INVISIBLE = 2;
+  InstructionPinTagKind_IS_NOT_CHAIN_GENERICS = 3;
+  InstructionPinTagKind_IS_NODE_TYPE_MODIFIER = 4;
+  InstructionPinTagKind_MP_ACTION_ID = 5;
+  InstructionPinTagKind_SIGNAL_NAME = 6;
+  InstructionPinTagKind_FUNCTION = 7;
+  InstructionPinTagKind_GENERICS_PIN_DICT_KEY = 8;
+  InstructionPinTagKind_GENERICS_PIN_DICT_VALUE = 9;
+  InstructionPinTagKind_GENERICS_PIN_DICT_KIND = 10;
+  InstructionPinTagKind_GENERICS_PIN_DICT_KEY_LIST = 11;
+  InstructionPinTagKind_GENERICS_PIN_DICT_VALUE_LIST = 12;
+  InstructionPinTagKind_SELECT_STRUCT = 13;
+  InstructionPinTagKind_SET_STRUCT_MEMBER_ACTIVE_CONTROLLER = 14;
+  InstructionPinTagKind_SET_STRUCT_MEMBER_MEMBER = 15;
+  InstructionPinTagKind_SELECT_SET_STRUCT_MEMBER_ACTIVE_IN_PARAM_LIST = 16;
+}

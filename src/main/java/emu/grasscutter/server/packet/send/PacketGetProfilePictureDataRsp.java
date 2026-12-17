@@ -7,7 +7,7 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.GetProfilePictureDataRspOuterClass.GetProfilePictureDataRsp;
 import java.util.Collection;
 
-/** Current portrait and frame choices, using the 7.2 native response layout. */
+/** Current portrait and frame choices. */
 public final class PacketGetProfilePictureDataRsp extends BasePacket {
     public PacketGetProfilePictureDataRsp(Player player) {
         this(player, 0);

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _TeyvatFlightSettleInfo {
+  uint32 LNGINMGFEFC = 1;
+  uint32 level_id = 2;
+  uint32 JBDIDBNJPIL = 4;
+  bool is_new_record = 8;
+  uint32 score = 10;
+  uint32 GNAOOHLFPFA = 12;
+  uint32 DDAIPIKEHCG = 13;
+}

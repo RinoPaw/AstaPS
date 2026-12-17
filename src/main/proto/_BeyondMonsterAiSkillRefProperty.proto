@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalMonsterAiSkillRefData.proto";
+
+message _BeyondMonsterAiSkillRefProperty {
+  BeyondLocalMonsterAiSkillRefData data = 1;
+}

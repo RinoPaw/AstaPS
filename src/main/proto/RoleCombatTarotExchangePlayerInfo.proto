@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message RoleCombatTarotExchangePlayerInfo {
+  uint32 tarot_card_id = 2;
+  bool is_confirmed = 4;
+  uint32 is_selected = 7;
+  uint32 uid = 13;
+  repeated uint32 wish_tarot_id_list = 15;
+}

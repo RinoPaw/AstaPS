@@ -31,53 +31,57 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>int32 retcode = 4;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemListList();
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
         int index);
 
     /**
-     * <code>repeated int32 ANAMNOCEICO = 11;</code>
-     * @return A list containing the aNAMNOCEICO.
+     * <code>repeated int32 unknown_list = 14;</code>
+     * @return A list containing the unknownList.
      */
-    java.util.List<java.lang.Integer> getANAMNOCEICOList();
+    java.util.List<java.lang.Integer> getUnknownListList();
     /**
-     * <code>repeated int32 ANAMNOCEICO = 11;</code>
-     * @return The count of aNAMNOCEICO.
+     * <code>repeated int32 unknown_list = 14;</code>
+     * @return The count of unknownList.
      */
-    int getANAMNOCEICOCount();
+    int getUnknownListCount();
     /**
-     * <code>repeated int32 ANAMNOCEICO = 11;</code>
+     * <code>repeated int32 unknown_list = 14;</code>
      * @param index The index of the element to return.
-     * @return The aNAMNOCEICO at the given index.
+     * @return The unknownList at the given index.
      */
-    int getANAMNOCEICO(int index);
-
-    /**
-     * <code>int32 retcode = 8;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
+    int getUnknownList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 3250
+   * </pre>
+   *
    * Protobuf type {@code TakeCompoundOutputRsp}
    */
   public static final class TakeCompoundOutputRsp extends
@@ -100,7 +104,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
     }
     private TakeCompoundOutputRsp() {
       itemList_ = java.util.Collections.emptyList();
-      aNAMNOCEICO_ = emptyIntList();
+      unknownList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,18 +125,29 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.TakeCompoundOutputRspOuterClass.TakeCompoundOutputRsp.class, emu.grasscutter.net.proto.TakeCompoundOutputRspOuterClass.TakeCompoundOutputRsp.Builder.class);
     }
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 5;
+    public static final int RETCODE_FIELD_NUMBER = 4;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 4;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int ITEM_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -140,21 +155,21 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_list = 5;</code>
+     * <code>repeated .ItemParam item_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
@@ -162,46 +177,35 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
       return itemList_.get(index);
     }
 
-    public static final int ANAMNOCEICO_FIELD_NUMBER = 11;
+    public static final int UNKNOWN_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aNAMNOCEICO_ =
+    private com.google.protobuf.Internal.IntList unknownList_ =
         emptyIntList();
     /**
-     * <code>repeated int32 ANAMNOCEICO = 11;</code>
-     * @return A list containing the aNAMNOCEICO.
+     * <code>repeated int32 unknown_list = 14;</code>
+     * @return A list containing the unknownList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getANAMNOCEICOList() {
-      return aNAMNOCEICO_;
+        getUnknownListList() {
+      return unknownList_;
     }
     /**
-     * <code>repeated int32 ANAMNOCEICO = 11;</code>
-     * @return The count of aNAMNOCEICO.
+     * <code>repeated int32 unknown_list = 14;</code>
+     * @return The count of unknownList.
      */
-    public int getANAMNOCEICOCount() {
-      return aNAMNOCEICO_.size();
+    public int getUnknownListCount() {
+      return unknownList_.size();
     }
     /**
-     * <code>repeated int32 ANAMNOCEICO = 11;</code>
+     * <code>repeated int32 unknown_list = 14;</code>
      * @param index The index of the element to return.
-     * @return The aNAMNOCEICO at the given index.
+     * @return The unknownList at the given index.
      */
-    public int getANAMNOCEICO(int index) {
-      return aNAMNOCEICO_.getInt(index);
+    public int getUnknownList(int index) {
+      return unknownList_.getInt(index);
     }
-    private int aNAMNOCEICOMemoizedSerializedSize = -1;
-
-    public static final int RETCODE_FIELD_NUMBER = 8;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 8;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
+    private int unknownListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -218,23 +222,27 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(5, itemList_.get(i));
-      }
       if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
+        output.writeInt32(4, retcode_);
       }
-      if (getANAMNOCEICOList().size() > 0) {
-        output.writeUInt32NoTag(90);
-        output.writeUInt32NoTag(aNAMNOCEICOMemoizedSerializedSize);
+      for (int i = 0; i < itemList_.size(); i++) {
+        output.writeMessage(10, itemList_.get(i));
       }
-      for (int i = 0; i < aNAMNOCEICO_.size(); i++) {
-        output.writeInt32NoTag(aNAMNOCEICO_.getInt(i));
+      if (getUnknownListList().size() > 0) {
+        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(unknownListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < unknownList_.size(); i++) {
+        output.writeInt32NoTag(unknownList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, retcode_);
+      }
 
           {
             final int count = itemList_.size();
@@ -244,23 +252,19 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
             }
             size += 1 * count;
           }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
-      }
       {
         int dataSize = 0;
-        for (int i = 0; i < aNAMNOCEICO_.size(); i++) {
+        for (int i = 0; i < unknownList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt32SizeNoTag(aNAMNOCEICO_.getInt(i));
+            .computeInt32SizeNoTag(unknownList_.getInt(i));
         }
         size += dataSize;
-        if (!getANAMNOCEICOList().isEmpty()) {
+        if (!getUnknownListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        aNAMNOCEICOMemoizedSerializedSize = dataSize;
+        unknownListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -286,12 +290,12 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.TakeCompoundOutputRspOuterClass.TakeCompoundOutputRsp other = (emu.grasscutter.net.proto.TakeCompoundOutputRspOuterClass.TakeCompoundOutputRsp) obj;
 
-      if (!getItemListList()
-          .equals(other.getItemListList())) return false;
-      if (!getANAMNOCEICOList()
-          .equals(other.getANAMNOCEICOList())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getItemListList()
+          .equals(other.getItemListList())) return false;
+      if (!getUnknownListList()
+          .equals(other.getUnknownListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -303,16 +307,16 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getItemListCount() > 0) {
         hash = (37 * hash) + ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemListList().hashCode();
       }
-      if (getANAMNOCEICOCount() > 0) {
-        hash = (37 * hash) + ANAMNOCEICO_FIELD_NUMBER;
-        hash = (53 * hash) + getANAMNOCEICOList().hashCode();
+      if (getUnknownListCount() > 0) {
+        hash = (37 * hash) + UNKNOWN_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnknownListList().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -411,6 +415,10 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3250
+     * </pre>
+     *
      * Protobuf type {@code TakeCompoundOutputRsp}
      */
     public static final class Builder extends
@@ -444,15 +452,15 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        aNAMNOCEICO_ = emptyIntList();
-        retcode_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
+        unknownList_ = emptyIntList();
         return this;
       }
 
@@ -487,9 +495,9 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.TakeCompoundOutputRspOuterClass.TakeCompoundOutputRsp result) {
         if (itemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             itemList_ = java.util.Collections.unmodifiableList(itemList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.itemList_ = itemList_;
         } else {
@@ -499,12 +507,12 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
 
       private void buildPartial0(emu.grasscutter.net.proto.TakeCompoundOutputRspOuterClass.TakeCompoundOutputRsp result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          aNAMNOCEICO_.makeImmutable();
-          result.aNAMNOCEICO_ = aNAMNOCEICO_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
+          unknownList_.makeImmutable();
+          result.unknownList_ = unknownList_;
         }
       }
 
@@ -520,11 +528,14 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TakeCompoundOutputRspOuterClass.TakeCompoundOutputRsp other) {
         if (other == emu.grasscutter.net.proto.TakeCompoundOutputRspOuterClass.TakeCompoundOutputRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (itemListBuilder_ == null) {
           if (!other.itemList_.isEmpty()) {
             if (itemList_.isEmpty()) {
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureItemListIsMutable();
               itemList_.addAll(other.itemList_);
@@ -537,7 +548,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
               itemListBuilder_.dispose();
               itemListBuilder_ = null;
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               itemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetItemListFieldBuilder() : null;
@@ -546,19 +557,16 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
             }
           }
         }
-        if (!other.aNAMNOCEICO_.isEmpty()) {
-          if (aNAMNOCEICO_.isEmpty()) {
-            aNAMNOCEICO_ = other.aNAMNOCEICO_;
-            aNAMNOCEICO_.makeImmutable();
-            bitField0_ |= 0x00000002;
+        if (!other.unknownList_.isEmpty()) {
+          if (unknownList_.isEmpty()) {
+            unknownList_ = other.unknownList_;
+            unknownList_.makeImmutable();
+            bitField0_ |= 0x00000004;
           } else {
-            ensureANAMNOCEICOIsMutable();
-            aNAMNOCEICO_.addAll(other.aNAMNOCEICO_);
+            ensureUnknownListIsMutable();
+            unknownList_.addAll(other.unknownList_);
           }
           onChanged();
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -584,7 +592,12 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 32: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 32
+              case 82: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -596,28 +609,23 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 64: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 88: {
+              } // case 82
+              case 112: {
                 int v = input.readInt32();
-                ensureANAMNOCEICOIsMutable();
-                aNAMNOCEICO_.addInt(v);
+                ensureUnknownListIsMutable();
+                unknownList_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureANAMNOCEICOIsMutable();
+                ensureUnknownListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  aNAMNOCEICO_.addInt(input.readInt32());
+                  unknownList_.addInt(input.readInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -635,12 +643,44 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
         java.util.Collections.emptyList();
       private void ensureItemListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           itemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(itemList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -648,7 +688,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -658,7 +698,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -668,7 +708,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -678,7 +718,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -693,7 +733,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -707,7 +747,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -721,7 +761,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -736,7 +776,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -750,7 +790,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -764,7 +804,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -779,12 +819,12 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           itemListBuilder_.clear();
@@ -792,7 +832,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -805,14 +845,14 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -822,7 +862,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -833,14 +873,14 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -848,7 +888,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 5;</code>
+       * <code>repeated .ItemParam item_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -861,7 +901,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
           itemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   itemList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           itemList_ = null;
@@ -869,118 +909,86 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
         return itemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList aNAMNOCEICO_ = emptyIntList();
-      private void ensureANAMNOCEICOIsMutable() {
-        if (!aNAMNOCEICO_.isModifiable()) {
-          aNAMNOCEICO_ = makeMutableCopy(aNAMNOCEICO_);
+      private com.google.protobuf.Internal.IntList unknownList_ = emptyIntList();
+      private void ensureUnknownListIsMutable() {
+        if (!unknownList_.isModifiable()) {
+          unknownList_ = makeMutableCopy(unknownList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated int32 ANAMNOCEICO = 11;</code>
-       * @return A list containing the aNAMNOCEICO.
+       * <code>repeated int32 unknown_list = 14;</code>
+       * @return A list containing the unknownList.
        */
       public java.util.List<java.lang.Integer>
-          getANAMNOCEICOList() {
-        aNAMNOCEICO_.makeImmutable();
-        return aNAMNOCEICO_;
+          getUnknownListList() {
+        unknownList_.makeImmutable();
+        return unknownList_;
       }
       /**
-       * <code>repeated int32 ANAMNOCEICO = 11;</code>
-       * @return The count of aNAMNOCEICO.
+       * <code>repeated int32 unknown_list = 14;</code>
+       * @return The count of unknownList.
        */
-      public int getANAMNOCEICOCount() {
-        return aNAMNOCEICO_.size();
+      public int getUnknownListCount() {
+        return unknownList_.size();
       }
       /**
-       * <code>repeated int32 ANAMNOCEICO = 11;</code>
+       * <code>repeated int32 unknown_list = 14;</code>
        * @param index The index of the element to return.
-       * @return The aNAMNOCEICO at the given index.
+       * @return The unknownList at the given index.
        */
-      public int getANAMNOCEICO(int index) {
-        return aNAMNOCEICO_.getInt(index);
+      public int getUnknownList(int index) {
+        return unknownList_.getInt(index);
       }
       /**
-       * <code>repeated int32 ANAMNOCEICO = 11;</code>
+       * <code>repeated int32 unknown_list = 14;</code>
        * @param index The index to set the value at.
-       * @param value The aNAMNOCEICO to set.
+       * @param value The unknownList to set.
        * @return This builder for chaining.
        */
-      public Builder setANAMNOCEICO(
+      public Builder setUnknownList(
           int index, int value) {
 
-        ensureANAMNOCEICOIsMutable();
-        aNAMNOCEICO_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 11;</code>
-       * @param value The aNAMNOCEICO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addANAMNOCEICO(int value) {
-
-        ensureANAMNOCEICOIsMutable();
-        aNAMNOCEICO_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 11;</code>
-       * @param values The aNAMNOCEICO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllANAMNOCEICO(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureANAMNOCEICOIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, aNAMNOCEICO_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearANAMNOCEICO() {
-        aNAMNOCEICO_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 8;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 8;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
+        ensureUnknownListIsMutable();
+        unknownList_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>repeated int32 unknown_list = 14;</code>
+       * @param value The unknownList to add.
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder addUnknownList(int value) {
+
+        ensureUnknownListIsMutable();
+        unknownList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 unknown_list = 14;</code>
+       * @param values The unknownList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUnknownList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureUnknownListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, unknownList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 unknown_list = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnknownList() {
+        unknownList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -1051,10 +1059,10 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033TakeCompoundOutputRsp.proto\032\017ItemParam" +
-      ".proto\"\\\n\025TakeCompoundOutputRsp\022\035\n\titem_" +
-      "list\030\005 \003(\0132\n.ItemParam\022\023\n\013ANAMNOCEICO\030\013 " +
-      "\003(\005\022\017\n\007retcode\030\010 \001(\005B\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      ".proto\"]\n\025TakeCompoundOutputRsp\022\017\n\007retco" +
+      "de\030\004 \001(\005\022\035\n\titem_list\030\n \003(\0132\n.ItemParam\022" +
+      "\024\n\014unknown_list\030\016 \003(\005B\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1066,7 +1074,7 @@ public final class TakeCompoundOutputRspOuterClass extends com.google.protobuf.G
     internal_static_TakeCompoundOutputRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TakeCompoundOutputRsp_descriptor,
-        new java.lang.String[] { "ItemList", "ANAMNOCEICO", "Retcode", });
+        new java.lang.String[] { "Retcode", "ItemList", "UnknownList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

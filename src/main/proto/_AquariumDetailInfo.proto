@@ -2,32 +2,32 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "IIOFHFIDENJ.proto";
+import "OINNNOOAODN.proto";
 import "Uint32Pair.proto";
 import "_AquariumDivingLevelEvent.proto";
 import "_AquariumDivingTaskInfo.proto";
 
 message _AquariumDetailInfo {
-  repeated uint32 MDCCIIFACFK = 20000;
-  repeated uint32 PMJLEBGOILE = 20001;
-  repeated uint32 HFGLFBIEAAM = 20002;
-  repeated Uint32Pair FKCIFOHLLBM = 20003;
-  repeated _AquariumDivingTaskInfo task_list = 12;
-  repeated uint32 OIECMONFHBM = 20004;
-  repeated uint32 GCCOJAGHNKJ = 20005;
-  repeated IIOFHFIDENJ FLPPKAACIAA = 20006;
-  repeated Uint32Pair item_count_list = 14;
-  repeated uint32 PAEGHMOCAME = 20007;
-  repeated _AquariumDivingLevelEvent PCJNHLNMKFL = 20008;
-  uint32 FOPBJKEMJPF = 20009;
-  uint32 stage_id = 1;
-  uint32 DGJCEMANOCM = 20010;
-  uint32 JMBAEDIMHFN = 20011;
-  bool AKNKPOEJHBO = 20012;
-  bool LABPMPANIDK = 20013;
-  bool OAOKCCGGMGB = 20014;
-  bool PHIFBJJBPLK = 20015;
-  uint32 EDMCKBNOELC = 20016;
-  uint32 IMDGIKDEBOD = 20017;
-  uint32 NAOEDFPLOAE = 20018;
+  repeated Uint32Pair item_count_list = 1;
+  uint32 KMMIKECIIAF = 2;
+  uint32 CBEBICBPDGC = 3;
+  repeated uint32 MCHPEIBOEOL = 4;
+  repeated Uint32Pair PPMBCKEPCMJ = 5;
+  uint32 HGDDHIDOFFF = 6;
+  uint32 BHFKKOGJGKD = 7;
+  bool OJNMBOLAHHF = 8;
+  bool MMMPKHGIJKH = 9;
+  uint32 stage_id = 10;
+  bool GALEHNIBMOL = 11;
+  uint32 FHDGAKBCEPM = 12;
+  repeated uint32 HJJDCHBELMA = 13;
+  repeated uint32 GFGEGGNGGLC = 14;
+  repeated _AquariumDivingTaskInfo task_list = 15;
+  bool BBPALEEABIK = 426;
+  repeated OINNNOOAODN EMLEOALMCHI = 1042;
+  repeated uint32 DKDFHBGFAKI = 1269;
+  uint32 JKKIAEIHKFG = 1558;
+  repeated uint32 MEIPOGDIPPO = 1628;
+  repeated uint32 NOKPGNHKJIG = 1905;
+  repeated _AquariumDivingLevelEvent JPIMAPKOABJ = 1919;
 }

@@ -31,51 +31,55 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> 
         getPendingListList();
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo getPendingList(int index);
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     int getPendingListCount();
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder> 
         getPendingListOrBuilderList();
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder getPendingListOrBuilder(
         int index);
 
     /**
-     * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+     * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
      * @return Whether the rewardEvent field is set.
      */
     boolean hasRewardEvent();
     /**
-     * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+     * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
      * @return The rewardEvent.
      */
     emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo getRewardEvent();
     /**
-     * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+     * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
      */
     emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder getRewardEventOrBuilder();
 
     /**
-     * <code>bool is_event_trigger = 3;</code>
+     * <code>bool is_event_trigger = 14;</code>
      * @return The isEventTrigger.
      */
     boolean getIsEventTrigger();
   }
   /**
+   * <pre>
+   * CmdId: 26918
+   * </pre>
+   *
    * Protobuf type {@code HomeAvatarRewardEventNotify}
    */
   public static final class HomeAvatarRewardEventNotify extends
@@ -119,18 +123,18 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
     }
 
     private int bitField0_;
-    public static final int PENDING_LIST_FIELD_NUMBER = 12;
+    public static final int PENDING_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> pendingList_;
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> getPendingListList() {
       return pendingList_;
     }
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder> 
@@ -138,21 +142,21 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       return pendingList_;
     }
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     @java.lang.Override
     public int getPendingListCount() {
       return pendingList_.size();
     }
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo getPendingList(int index) {
       return pendingList_.get(index);
     }
     /**
-     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+     * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder getPendingListOrBuilder(
@@ -160,10 +164,10 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       return pendingList_.get(index);
     }
 
-    public static final int REWARD_EVENT_FIELD_NUMBER = 15;
+    public static final int REWARD_EVENT_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo rewardEvent_;
     /**
-     * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+     * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
      * @return Whether the rewardEvent field is set.
      */
     @java.lang.Override
@@ -171,7 +175,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+     * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
      * @return The rewardEvent.
      */
     @java.lang.Override
@@ -179,17 +183,17 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       return rewardEvent_ == null ? emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.getDefaultInstance() : rewardEvent_;
     }
     /**
-     * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+     * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder getRewardEventOrBuilder() {
       return rewardEvent_ == null ? emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.getDefaultInstance() : rewardEvent_;
     }
 
-    public static final int IS_EVENT_TRIGGER_FIELD_NUMBER = 3;
+    public static final int IS_EVENT_TRIGGER_FIELD_NUMBER = 14;
     private boolean isEventTrigger_ = false;
     /**
-     * <code>bool is_event_trigger = 3;</code>
+     * <code>bool is_event_trigger = 14;</code>
      * @return The isEventTrigger.
      */
     @java.lang.Override
@@ -211,23 +215,19 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isEventTrigger_ != false) {
-        output.writeBool(3, isEventTrigger_);
-      }
       for (int i = 0; i < pendingList_.size(); i++) {
-        output.writeMessage(12, pendingList_.get(i));
+        output.writeMessage(8, pendingList_.get(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getRewardEvent());
+        output.writeMessage(12, getRewardEvent());
+      }
+      if (isEventTrigger_ != false) {
+        output.writeBool(14, isEventTrigger_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isEventTrigger_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isEventTrigger_);
-      }
 
           {
             final int count = pendingList_.size();
@@ -239,7 +239,11 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
           }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getRewardEvent());
+          .computeMessageSize(12, getRewardEvent());
+      }
+      if (isEventTrigger_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, isEventTrigger_);
       }
       return size;
     }
@@ -394,6 +398,10 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26918
+     * </pre>
+     *
      * Protobuf type {@code HomeAvatarRewardEventNotify}
      */
     public static final class Builder extends
@@ -574,12 +582,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 24: {
-                isEventTrigger_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 98: {
+              case 66: {
                 emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.parser(),
@@ -591,14 +594,19 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
                   pendingListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
-              case 122: {
+              } // case 66
+              case 98: {
                 input.readMessage(
                     internalGetRewardEventFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 122
+              } // case 98
+              case 112: {
+                isEventTrigger_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -629,7 +637,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
           emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder> pendingListBuilder_;
 
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> getPendingListList() {
         if (pendingListBuilder_ == null) {
@@ -639,7 +647,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public int getPendingListCount() {
         if (pendingListBuilder_ == null) {
@@ -649,7 +657,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo getPendingList(int index) {
         if (pendingListBuilder_ == null) {
@@ -659,7 +667,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public Builder setPendingList(
           int index, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo value) {
@@ -674,7 +682,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public Builder setPendingList(
           int index, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder builderForValue) {
@@ -688,7 +696,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public Builder addPendingList(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo value) {
         if (pendingListBuilder_ == null) {
@@ -702,7 +710,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public Builder addPendingList(
           int index, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo value) {
@@ -717,7 +725,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public Builder addPendingList(
           emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder builderForValue) {
@@ -731,7 +739,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public Builder addPendingList(
           int index, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder builderForValue) {
@@ -745,7 +753,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public Builder addAllPendingList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo> values) {
@@ -760,7 +768,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public Builder clearPendingList() {
         if (pendingListBuilder_ == null) {
@@ -773,7 +781,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public Builder removePendingList(int index) {
         if (pendingListBuilder_ == null) {
@@ -786,14 +794,14 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder getPendingListBuilder(
           int index) {
         return internalGetPendingListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder getPendingListOrBuilder(
           int index) {
@@ -803,7 +811,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder> 
            getPendingListOrBuilderList() {
@@ -814,14 +822,14 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder addPendingListBuilder() {
         return internalGetPendingListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder addPendingListBuilder(
           int index) {
@@ -829,7 +837,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
             index, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 12;</code>
+       * <code>repeated .HomeAvatarRewardEventInfo pending_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder> 
            getPendingListBuilderList() {
@@ -854,14 +862,14 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder> rewardEventBuilder_;
       /**
-       * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+       * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
        * @return Whether the rewardEvent field is set.
        */
       public boolean hasRewardEvent() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+       * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
        * @return The rewardEvent.
        */
       public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo getRewardEvent() {
@@ -872,7 +880,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+       * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
        */
       public Builder setRewardEvent(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo value) {
         if (rewardEventBuilder_ == null) {
@@ -886,7 +894,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+       * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
        */
       public Builder setRewardEvent(
           emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder builderForValue) {
@@ -900,7 +908,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+       * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
        */
       public Builder mergeRewardEvent(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo value) {
         if (rewardEventBuilder_ == null) {
@@ -921,7 +929,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+       * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
        */
       public Builder clearRewardEvent() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -934,7 +942,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+       * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder getRewardEventBuilder() {
         bitField0_ |= 0x00000002;
@@ -942,7 +950,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return internalGetRewardEventFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+       * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
        */
       public emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder getRewardEventOrBuilder() {
         if (rewardEventBuilder_ != null) {
@@ -953,7 +961,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>.HomeAvatarRewardEventInfo reward_event = 15;</code>
+       * <code>.HomeAvatarRewardEventInfo reward_event = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfoOrBuilder> 
@@ -971,7 +979,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
 
       private boolean isEventTrigger_ ;
       /**
-       * <code>bool is_event_trigger = 3;</code>
+       * <code>bool is_event_trigger = 14;</code>
        * @return The isEventTrigger.
        */
       @java.lang.Override
@@ -979,7 +987,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return isEventTrigger_;
       }
       /**
-       * <code>bool is_event_trigger = 3;</code>
+       * <code>bool is_event_trigger = 14;</code>
        * @param value The isEventTrigger to set.
        * @return This builder for chaining.
        */
@@ -991,7 +999,7 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>bool is_event_trigger = 3;</code>
+       * <code>bool is_event_trigger = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEventTrigger() {
@@ -1068,10 +1076,10 @@ public final class HomeAvatarRewardEventNotifyOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!HomeAvatarRewardEventNotify.proto\032\037Hom" +
       "eAvatarRewardEventInfo.proto\"\233\001\n\033HomeAva" +
-      "tarRewardEventNotify\0220\n\014pending_list\030\014 \003" +
+      "tarRewardEventNotify\0220\n\014pending_list\030\010 \003" +
       "(\0132\032.HomeAvatarRewardEventInfo\0220\n\014reward" +
-      "_event\030\017 \001(\0132\032.HomeAvatarRewardEventInfo" +
-      "\022\030\n\020is_event_trigger\030\003 \001(\010B\033\n\031emu.grassc" +
+      "_event\030\014 \001(\0132\032.HomeAvatarRewardEventInfo" +
+      "\022\030\n\020is_event_trigger\030\016 \001(\010B\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

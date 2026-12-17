@@ -7,7 +7,7 @@ import emu.grasscutter.net.proto.SetReliquaryStarStateRsp._SetReliquaryStarState
 /** SetReliquaryStarStateRsp. */
 public class PacketSetReliquaryStarStateRsp extends BasePacket {
     public PacketSetReliquaryStarStateRsp(long guid, boolean starred) {
-        super(PacketOpcodes.SetReliquaryStarStateRsp);
+        super(PacketOpcodes._SetReliquaryStarStateRsp);
         this.setData(
                 _SetReliquaryStarStateRsp.newBuilder()
                         .setTargetReliquaryGuid(guid)

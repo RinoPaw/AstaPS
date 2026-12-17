@@ -48,7 +48,7 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
     int getFinishedPostureIdList(int index);
 
     /**
-     * <code>uint32 _goal_id = 2;</code>
+     * <code>uint32 _goal_id = 5;</code>
      * @return The goalId.
      */
     int getGoalId();
@@ -126,10 +126,10 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
     }
     private int FinishedPostureIdListMemoizedSerializedSize = -1;
 
-    public static final int _GOAL_ID_FIELD_NUMBER = 2;
+    public static final int _GOAL_ID_FIELD_NUMBER = 5;
     private int GoalId_ = 0;
     /**
-     * <code>uint32 _goal_id = 2;</code>
+     * <code>uint32 _goal_id = 5;</code>
      * @return The goalId.
      */
     @java.lang.Override
@@ -152,9 +152,6 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (GoalId_ != 0) {
-        output.writeUInt32(2, GoalId_);
-      }
       if (getFinishedPostureIdListList().size() > 0) {
         output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(FinishedPostureIdListMemoizedSerializedSize);
@@ -162,14 +159,13 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
       for (int i = 0; i < FinishedPostureIdList_.size(); i++) {
         output.writeUInt32NoTag(FinishedPostureIdList_.getInt(i));
       }
+      if (GoalId_ != 0) {
+        output.writeUInt32(5, GoalId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (GoalId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, GoalId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < FinishedPostureIdList_.size(); i++) {
@@ -183,6 +179,10 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
               .computeInt32SizeNoTag(dataSize);
         }
         FinishedPostureIdListMemoizedSerializedSize = dataSize;
+      }
+      if (GoalId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, GoalId_);
       }
       return size;
     }
@@ -454,11 +454,6 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 16: {
-                GoalId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
               case 32: {
                 int v = input.readUInt32();
                 ensureFinishedPostureIdListIsMutable();
@@ -475,6 +470,11 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
                 input.popLimit(limit);
                 break;
               } // case 34
+              case 40: {
+                GoalId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -578,7 +578,7 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
 
       private int GoalId_ ;
       /**
-       * <code>uint32 _goal_id = 2;</code>
+       * <code>uint32 _goal_id = 5;</code>
        * @return The goalId.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
         return GoalId_;
       }
       /**
-       * <code>uint32 _goal_id = 2;</code>
+       * <code>uint32 _goal_id = 5;</code>
        * @param value The goalId to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 _goal_id = 2;</code>
+       * <code>uint32 _goal_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearGoalId() {
@@ -676,7 +676,7 @@ public final class AdventurerStatuePhotoGoalInfo extends com.google.protobuf.Gen
       "\n$_AdventurerStatuePhotoGoalInfo.proto\"U" +
       "\n\036_AdventurerStatuePhotoGoalInfo\022!\n\031_fin" +
       "ished_posture_id_list\030\004 \003(\r\022\020\n\010_goal_id\030" +
-      "\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 29738
 message UpdatePlayerShowNameCardListRsp {
-  repeated uint32 show_name_card_id_list = 8;
-  int32 retcode = 7;
+  repeated uint32 show_name_card_id_list = 3;
+  int32 retcode = 5;
 }

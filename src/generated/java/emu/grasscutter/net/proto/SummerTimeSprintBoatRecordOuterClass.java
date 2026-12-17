@@ -31,6 +31,24 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_touched = 1;</code>
+     * @return The isTouched.
+     */
+    boolean getIsTouched();
+
+    /**
+     * <code>uint32 best_score = 2;</code>
+     * @return The bestScore.
+     */
+    int getBestScore();
+
+    /**
+     * <code>uint32 start_time = 3;</code>
+     * @return The startTime.
+     */
+    int getStartTime();
+
+    /**
      * <code>repeated uint32 watcher_id_list = 4;</code>
      * @return A list containing the watcherIdList.
      */
@@ -52,24 +70,6 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
      * @return The groupId.
      */
     int getGroupId();
-
-    /**
-     * <code>bool is_touched = 1;</code>
-     * @return The isTouched.
-     */
-    boolean getIsTouched();
-
-    /**
-     * <code>uint32 best_score = 2;</code>
-     * @return The bestScore.
-     */
-    int getBestScore();
-
-    /**
-     * <code>uint32 start_time = 3;</code>
-     * @return The startTime.
-     */
-    int getStartTime();
   }
   /**
    * Protobuf type {@code SummerTimeSprintBoatRecord}
@@ -114,6 +114,39 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
               emu.grasscutter.net.proto.SummerTimeSprintBoatRecordOuterClass.SummerTimeSprintBoatRecord.class, emu.grasscutter.net.proto.SummerTimeSprintBoatRecordOuterClass.SummerTimeSprintBoatRecord.Builder.class);
     }
 
+    public static final int IS_TOUCHED_FIELD_NUMBER = 1;
+    private boolean isTouched_ = false;
+    /**
+     * <code>bool is_touched = 1;</code>
+     * @return The isTouched.
+     */
+    @java.lang.Override
+    public boolean getIsTouched() {
+      return isTouched_;
+    }
+
+    public static final int BEST_SCORE_FIELD_NUMBER = 2;
+    private int bestScore_ = 0;
+    /**
+     * <code>uint32 best_score = 2;</code>
+     * @return The bestScore.
+     */
+    @java.lang.Override
+    public int getBestScore() {
+      return bestScore_;
+    }
+
+    public static final int START_TIME_FIELD_NUMBER = 3;
+    private int startTime_ = 0;
+    /**
+     * <code>uint32 start_time = 3;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public int getStartTime() {
+      return startTime_;
+    }
+
     public static final int WATCHER_ID_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList watcherIdList_ =
@@ -153,39 +186,6 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
     @java.lang.Override
     public int getGroupId() {
       return groupId_;
-    }
-
-    public static final int IS_TOUCHED_FIELD_NUMBER = 1;
-    private boolean isTouched_ = false;
-    /**
-     * <code>bool is_touched = 1;</code>
-     * @return The isTouched.
-     */
-    @java.lang.Override
-    public boolean getIsTouched() {
-      return isTouched_;
-    }
-
-    public static final int BEST_SCORE_FIELD_NUMBER = 2;
-    private int bestScore_ = 0;
-    /**
-     * <code>uint32 best_score = 2;</code>
-     * @return The bestScore.
-     */
-    @java.lang.Override
-    public int getBestScore() {
-      return bestScore_;
-    }
-
-    public static final int START_TIME_FIELD_NUMBER = 3;
-    private int startTime_ = 0;
-    /**
-     * <code>uint32 start_time = 3;</code>
-     * @return The startTime.
-     */
-    @java.lang.Override
-    public int getStartTime() {
-      return startTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -280,16 +280,16 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.SummerTimeSprintBoatRecordOuterClass.SummerTimeSprintBoatRecord other = (emu.grasscutter.net.proto.SummerTimeSprintBoatRecordOuterClass.SummerTimeSprintBoatRecord) obj;
 
-      if (!getWatcherIdListList()
-          .equals(other.getWatcherIdListList())) return false;
-      if (getGroupId()
-          != other.getGroupId()) return false;
       if (getIsTouched()
           != other.getIsTouched()) return false;
       if (getBestScore()
           != other.getBestScore()) return false;
       if (getStartTime()
           != other.getStartTime()) return false;
+      if (!getWatcherIdListList()
+          .equals(other.getWatcherIdListList())) return false;
+      if (getGroupId()
+          != other.getGroupId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -301,12 +301,6 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getWatcherIdListCount() > 0) {
-        hash = (37 * hash) + WATCHER_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getWatcherIdListList().hashCode();
-      }
-      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGroupId();
       hash = (37 * hash) + IS_TOUCHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsTouched());
@@ -314,6 +308,12 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
       hash = (53 * hash) + getBestScore();
       hash = (37 * hash) + START_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getStartTime();
+      if (getWatcherIdListCount() > 0) {
+        hash = (37 * hash) + WATCHER_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getWatcherIdListList().hashCode();
+      }
+      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGroupId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -445,11 +445,11 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        watcherIdList_ = emptyIntList();
-        groupId_ = 0;
         isTouched_ = false;
         bestScore_ = 0;
         startTime_ = 0;
+        watcherIdList_ = emptyIntList();
+        groupId_ = 0;
         return this;
       }
 
@@ -484,20 +484,20 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.SummerTimeSprintBoatRecordOuterClass.SummerTimeSprintBoatRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isTouched_ = isTouched_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.bestScore_ = bestScore_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           watcherIdList_.makeImmutable();
           result.watcherIdList_ = watcherIdList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.groupId_ = groupId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isTouched_ = isTouched_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.bestScore_ = bestScore_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.startTime_ = startTime_;
+          result.groupId_ = groupId_;
         }
       }
 
@@ -513,20 +513,6 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SummerTimeSprintBoatRecordOuterClass.SummerTimeSprintBoatRecord other) {
         if (other == emu.grasscutter.net.proto.SummerTimeSprintBoatRecordOuterClass.SummerTimeSprintBoatRecord.getDefaultInstance()) return this;
-        if (!other.watcherIdList_.isEmpty()) {
-          if (watcherIdList_.isEmpty()) {
-            watcherIdList_ = other.watcherIdList_;
-            watcherIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureWatcherIdListIsMutable();
-            watcherIdList_.addAll(other.watcherIdList_);
-          }
-          onChanged();
-        }
-        if (other.getGroupId() != 0) {
-          setGroupId(other.getGroupId());
-        }
         if (other.getIsTouched() != false) {
           setIsTouched(other.getIsTouched());
         }
@@ -535,6 +521,20 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
         }
         if (other.getStartTime() != 0) {
           setStartTime(other.getStartTime());
+        }
+        if (!other.watcherIdList_.isEmpty()) {
+          if (watcherIdList_.isEmpty()) {
+            watcherIdList_ = other.watcherIdList_;
+            watcherIdList_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureWatcherIdListIsMutable();
+            watcherIdList_.addAll(other.watcherIdList_);
+          }
+          onChanged();
+        }
+        if (other.getGroupId() != 0) {
+          setGroupId(other.getGroupId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -562,17 +562,17 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
                 break;
               case 8: {
                 isTouched_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 startTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
@@ -593,7 +593,7 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
               } // case 34
               case 40: {
                 groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -613,12 +613,108 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
       }
       private int bitField0_;
 
+      private boolean isTouched_ ;
+      /**
+       * <code>bool is_touched = 1;</code>
+       * @return The isTouched.
+       */
+      @java.lang.Override
+      public boolean getIsTouched() {
+        return isTouched_;
+      }
+      /**
+       * <code>bool is_touched = 1;</code>
+       * @param value The isTouched to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsTouched(boolean value) {
+
+        isTouched_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_touched = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsTouched() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isTouched_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int bestScore_ ;
+      /**
+       * <code>uint32 best_score = 2;</code>
+       * @return The bestScore.
+       */
+      @java.lang.Override
+      public int getBestScore() {
+        return bestScore_;
+      }
+      /**
+       * <code>uint32 best_score = 2;</code>
+       * @param value The bestScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBestScore(int value) {
+
+        bestScore_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 best_score = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBestScore() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        bestScore_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int startTime_ ;
+      /**
+       * <code>uint32 start_time = 3;</code>
+       * @return The startTime.
+       */
+      @java.lang.Override
+      public int getStartTime() {
+        return startTime_;
+      }
+      /**
+       * <code>uint32 start_time = 3;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(int value) {
+
+        startTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 start_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        startTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList watcherIdList_ = emptyIntList();
       private void ensureWatcherIdListIsMutable() {
         if (!watcherIdList_.isModifiable()) {
           watcherIdList_ = makeMutableCopy(watcherIdList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
       }
       /**
        * <code>repeated uint32 watcher_id_list = 4;</code>
@@ -655,7 +751,7 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
 
         ensureWatcherIdListIsMutable();
         watcherIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -668,7 +764,7 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
 
         ensureWatcherIdListIsMutable();
         watcherIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -682,7 +778,7 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
         ensureWatcherIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, watcherIdList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -692,7 +788,7 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
        */
       public Builder clearWatcherIdList() {
         watcherIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -714,7 +810,7 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
       public Builder setGroupId(int value) {
 
         groupId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -723,104 +819,8 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        groupId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isTouched_ ;
-      /**
-       * <code>bool is_touched = 1;</code>
-       * @return The isTouched.
-       */
-      @java.lang.Override
-      public boolean getIsTouched() {
-        return isTouched_;
-      }
-      /**
-       * <code>bool is_touched = 1;</code>
-       * @param value The isTouched to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsTouched(boolean value) {
-
-        isTouched_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_touched = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsTouched() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isTouched_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int bestScore_ ;
-      /**
-       * <code>uint32 best_score = 2;</code>
-       * @return The bestScore.
-       */
-      @java.lang.Override
-      public int getBestScore() {
-        return bestScore_;
-      }
-      /**
-       * <code>uint32 best_score = 2;</code>
-       * @param value The bestScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBestScore(int value) {
-
-        bestScore_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 best_score = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBestScore() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        bestScore_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int startTime_ ;
-      /**
-       * <code>uint32 start_time = 3;</code>
-       * @return The startTime.
-       */
-      @java.lang.Override
-      public int getStartTime() {
-        return startTime_;
-      }
-      /**
-       * <code>uint32 start_time = 3;</code>
-       * @param value The startTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStartTime(int value) {
-
-        startTime_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 start_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStartTime() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        startTime_ = 0;
+        groupId_ = 0;
         onChanged();
         return this;
       }
@@ -891,10 +891,10 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n SummerTimeSprintBoatRecord.proto\"\203\001\n\032S" +
-      "ummerTimeSprintBoatRecord\022\027\n\017watcher_id_" +
-      "list\030\004 \003(\r\022\020\n\010group_id\030\005 \001(\r\022\022\n\nis_touch" +
-      "ed\030\001 \001(\010\022\022\n\nbest_score\030\002 \001(\r\022\022\n\nstart_ti" +
-      "me\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "ummerTimeSprintBoatRecord\022\022\n\nis_touched\030" +
+      "\001 \001(\010\022\022\n\nbest_score\030\002 \001(\r\022\022\n\nstart_time\030" +
+      "\003 \001(\r\022\027\n\017watcher_id_list\030\004 \003(\r\022\020\n\010group_" +
+      "id\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -906,7 +906,7 @@ public final class SummerTimeSprintBoatRecordOuterClass extends com.google.proto
     internal_static_SummerTimeSprintBoatRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SummerTimeSprintBoatRecord_descriptor,
-        new java.lang.String[] { "WatcherIdList", "GroupId", "IsTouched", "BestScore", "StartTime", });
+        new java.lang.String[] { "IsTouched", "BestScore", "StartTime", "WatcherIdList", "GroupId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

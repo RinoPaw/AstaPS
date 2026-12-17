@@ -4,13 +4,13 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.inventory.GameItem;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
-import emu.grasscutter.net.proto.BDCGCFADGKBOuterClass.BDCGCFADGKB;
-import emu.grasscutter.net.proto.BHPINMNMLDIOuterClass.BHPINMNMLDI;
-import emu.grasscutter.net.proto.BMMLJLLBLFAOuterClass.BMMLJLLBLFA;
+import emu.grasscutter.net.proto.BeyondOwnedDrawingInfoOuterClass.BeyondOwnedDrawingInfo;
+import emu.grasscutter.net.proto.BeyondOwnedPoseInfoOuterClass.BeyondOwnedPoseInfo;
+import emu.grasscutter.net.proto.BeyondOwnedSuitInfoOuterClass.BeyondOwnedSuitInfo;
 import emu.grasscutter.net.proto.BeyondOwnedCostumeInfoOuterClass.BeyondOwnedCostumeInfo;
-import emu.grasscutter.net.proto.GMHCCPBEBGBOuterClass.GMHCCPBEBGB;
-import emu.grasscutter.net.proto.KPIHCLPPNAPOuterClass.KPIHCLPPNAP;
-import emu.grasscutter.net.proto.PLAMDHLIDCCOuterClass.PLAMDHLIDCC;
+import emu.grasscutter.net.proto.BeyondOwnedTransferEffectInfoOuterClass.BeyondOwnedTransferEffectInfo;
+import emu.grasscutter.net.proto.BeyondOwnedEmojiInfoOuterClass.BeyondOwnedEmojiInfo;
+import emu.grasscutter.net.proto.BeyondCostumeInfoNotifyOuterClass.BeyondCostumeInfoNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallTemplatesNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondHallUnlockNotify;
 import emu.grasscutter.server.packet.send.PacketBeyondInventoryDataNotify;
@@ -144,10 +144,10 @@ public final class BeyondInventorySystem {
         }
     }
 
-    public static PLAMDHLIDCC snapshot(Player player) {
+    public static BeyondCostumeInfoNotify snapshot(Player player) {
         synchronized (player) {
             var state = player.getBeyondInventory();
-            var data = PLAMDHLIDCC.newBuilder().putAllNFDNIEOLBOE(state.getMaterials());
+            var data = BeyondCostumeInfoNotify.newBuilder().putAllMaterialMap(state.getMaterials());
             // Starting appearance remains available on accounts that have never run a grant
             // command.
             var costumes = new TreeMap<>(state.getCostumes());
@@ -162,41 +162,41 @@ public final class BeyondInventorySystem {
                         .forEach(piece -> costumes.putIfAbsent(piece.getCostumeId(), 0));
             }
             costumes.forEach((id, time) ->
-                    data.addGGLPFPHKDLF(
+                    data.addCostumeList(
                             BeyondOwnedCostumeInfo.newBuilder()
                                     .setCostumeId(id)
                                     .setObtainTime(time)));
             sorted(state.getSuits())
                     .forEach((id, time) ->
-                            data.addHFEGJAEDANM(
-                                    BMMLJLLBLFA
+                            data.addSuitList(
+                                    BeyondOwnedSuitInfo
                                             .newBuilder()
-                                            .setEEBNPDMBDPF(id)
+                                            .setSuitId(id)
                                             .setObtainTime(time)));
             sorted(state.getDrawings())
                     .forEach((id, time) ->
-                            data.addDEJPKKGFBIB(
-                                    BDCGCFADGKB
+                            data.addDrawingList(
+                                    BeyondOwnedDrawingInfo
                                             .newBuilder()
-                                            .setKBIAOLBOADB(id)
+                                            .setDrawingId(id)
                                             .setObtainTime(time)));
             sorted(state.getPoses())
                     .forEach((id, time) ->
-                            data.addAHKINKOGLJN(
-                                    BHPINMNMLDI.newBuilder().setPoseId(id).setObtainTime(time)));
+                            data.addPoseList(
+                                    BeyondOwnedPoseInfo.newBuilder().setPoseId(id).setObtainTime(time)));
             sorted(state.getEmojis())
                     .forEach((id, time) ->
-                            data.addMMBNDNKGEDD(
-                                    KPIHCLPPNAP
+                            data.addEmojiList(
+                                    BeyondOwnedEmojiInfo
                                             .newBuilder()
-                                            .setBGLLMEOJFOO(id)
+                                            .setEmojiId(id)
                                             .setObtainTime(time)));
             sorted(state.getTransferEffects())
                     .forEach((id, time) ->
-                            data.addLAINGBDDAIG(
-                                    GMHCCPBEBGB
+                            data.addTransferEffectList(
+                                    BeyondOwnedTransferEffectInfo
                                             .newBuilder()
-                                            .setBIMBAFAEBNC(id)
+                                            .setTransferEffectId(id)
                                             .setObtainTime(time)));
             return data.build();
         }

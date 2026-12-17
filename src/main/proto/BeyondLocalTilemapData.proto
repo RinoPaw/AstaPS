@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CJEPJLECEKL.proto";
+import "EHNFPPKPLPD.proto";
+import "FHJFBLMACEE.proto";
+
+message BeyondLocalTilemapData {
+  uint32 guid = 1;
+  EHNFPPKPLPD MIHGDIIOLOM = 2;
+  CJEPJLECEKL HMGGJKHOKMN = 3;
+  repeated FHJFBLMACEE HNDKMAGFBMJ = 4;
+}

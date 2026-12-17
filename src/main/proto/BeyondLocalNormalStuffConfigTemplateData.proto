@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalConfigReferenceData.proto";
+import "BeyondLocalStuffBaseConfigData.proto";
+
+message BeyondLocalNormalStuffConfigTemplateData {
+  BeyondLocalStuffBaseConfigData stuff_base = 1;
+  uint32 stack_limit = 2;
+  bool PIIBDHAMGND = 3;
+  bool GGOFEPDAENJ = 4;
+  bool KLHBPOPBFAE = 5;
+  float use_cd = 6;
+  float group_use_cd = 7;
+  repeated BeyondLocalConfigReferenceData LOCFOMEEMLJ = 8;
+}

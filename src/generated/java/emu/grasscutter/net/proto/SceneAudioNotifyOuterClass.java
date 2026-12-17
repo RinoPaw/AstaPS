@@ -31,21 +31,58 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 param1 = 3;</code>
+     * <code>repeated uint32 param1 = 2;</code>
      * @return A list containing the param1.
      */
     java.util.List<java.lang.Integer> getParam1List();
     /**
-     * <code>repeated uint32 param1 = 3;</code>
+     * <code>repeated uint32 param1 = 2;</code>
      * @return The count of param1.
      */
     int getParam1Count();
     /**
-     * <code>repeated uint32 param1 = 3;</code>
+     * <code>repeated uint32 param1 = 2;</code>
      * @param index The index of the element to return.
      * @return The param1 at the given index.
      */
     int getParam1(int index);
+
+    /**
+     * <code>uint32 source_uid = 3;</code>
+     * @return The sourceUid.
+     */
+    int getSourceUid();
+
+    /**
+     * <code>int32 type = 4;</code>
+     * @return The type.
+     */
+    int getType();
+
+    /**
+     * <code>repeated string param3 = 8;</code>
+     * @return A list containing the param3.
+     */
+    java.util.List<java.lang.String>
+        getParam3List();
+    /**
+     * <code>repeated string param3 = 8;</code>
+     * @return The count of param3.
+     */
+    int getParam3Count();
+    /**
+     * <code>repeated string param3 = 8;</code>
+     * @param index The index of the element to return.
+     * @return The param3 at the given index.
+     */
+    java.lang.String getParam3(int index);
+    /**
+     * <code>repeated string param3 = 8;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the param3 at the given index.
+     */
+    com.google.protobuf.ByteString
+        getParam3Bytes(int index);
 
     /**
      * <code>repeated float param2 = 10;</code>
@@ -65,54 +102,21 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
     float getParam2(int index);
 
     /**
-     * <code>repeated string param3 = 2;</code>
-     * @return A list containing the param3.
-     */
-    java.util.List<java.lang.String>
-        getParam3List();
-    /**
-     * <code>repeated string param3 = 2;</code>
-     * @return The count of param3.
-     */
-    int getParam3Count();
-    /**
-     * <code>repeated string param3 = 2;</code>
-     * @param index The index of the element to return.
-     * @return The param3 at the given index.
-     */
-    java.lang.String getParam3(int index);
-    /**
-     * <code>repeated string param3 = 2;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the param3 at the given index.
-     */
-    com.google.protobuf.ByteString
-        getParam3Bytes(int index);
-
-    /**
-     * <code>int32 type = 9;</code>
-     * @return The type.
-     */
-    int getType();
-
-    /**
-     * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 1;</code>
+     * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 15;</code>
      * @return The enum numeric value on the wire for businessType.
      */
     int getBusinessTypeValue();
     /**
-     * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 1;</code>
+     * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 15;</code>
      * @return The businessType.
      */
     emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType getBusinessType();
-
-    /**
-     * <code>uint32 source_uid = 8;</code>
-     * @return The sourceUid.
-     */
-    int getSourceUid();
   }
   /**
+   * <pre>
+   * CmdId: 4834
+   * </pre>
+   *
    * Protobuf type {@code SceneAudioNotify}
    */
   public static final class SceneAudioNotify extends
@@ -135,9 +139,9 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
     }
     private SceneAudioNotify() {
       param1_ = emptyIntList();
-      param2_ = emptyFloatList();
       param3_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
+      param2_ = emptyFloatList();
       businessType_ = 0;
     }
 
@@ -276,12 +280,12 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       // @@protoc_insertion_point(enum_scope:SceneAudioNotify._SceneAudioBusinessType)
     }
 
-    public static final int PARAM1_FIELD_NUMBER = 3;
+    public static final int PARAM1_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList param1_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 param1 = 3;</code>
+     * <code>repeated uint32 param1 = 2;</code>
      * @return A list containing the param1.
      */
     @java.lang.Override
@@ -290,14 +294,14 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       return param1_;
     }
     /**
-     * <code>repeated uint32 param1 = 3;</code>
+     * <code>repeated uint32 param1 = 2;</code>
      * @return The count of param1.
      */
     public int getParam1Count() {
       return param1_.size();
     }
     /**
-     * <code>repeated uint32 param1 = 3;</code>
+     * <code>repeated uint32 param1 = 2;</code>
      * @param index The index of the element to return.
      * @return The param1 at the given index.
      */
@@ -305,6 +309,65 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       return param1_.getInt(index);
     }
     private int param1MemoizedSerializedSize = -1;
+
+    public static final int SOURCE_UID_FIELD_NUMBER = 3;
+    private int sourceUid_ = 0;
+    /**
+     * <code>uint32 source_uid = 3;</code>
+     * @return The sourceUid.
+     */
+    @java.lang.Override
+    public int getSourceUid() {
+      return sourceUid_;
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 4;
+    private int type_ = 0;
+    /**
+     * <code>int32 type = 4;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public int getType() {
+      return type_;
+    }
+
+    public static final int PARAM3_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList param3_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
+    /**
+     * <code>repeated string param3 = 8;</code>
+     * @return A list containing the param3.
+     */
+    public com.google.protobuf.ProtocolStringList
+        getParam3List() {
+      return param3_;
+    }
+    /**
+     * <code>repeated string param3 = 8;</code>
+     * @return The count of param3.
+     */
+    public int getParam3Count() {
+      return param3_.size();
+    }
+    /**
+     * <code>repeated string param3 = 8;</code>
+     * @param index The index of the element to return.
+     * @return The param3 at the given index.
+     */
+    public java.lang.String getParam3(int index) {
+      return param3_.get(index);
+    }
+    /**
+     * <code>repeated string param3 = 8;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the param3 at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getParam3Bytes(int index) {
+      return param3_.getByteString(index);
+    }
 
     public static final int PARAM2_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
@@ -336,81 +399,22 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
     }
     private int param2MemoizedSerializedSize = -1;
 
-    public static final int PARAM3_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList param3_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
-    /**
-     * <code>repeated string param3 = 2;</code>
-     * @return A list containing the param3.
-     */
-    public com.google.protobuf.ProtocolStringList
-        getParam3List() {
-      return param3_;
-    }
-    /**
-     * <code>repeated string param3 = 2;</code>
-     * @return The count of param3.
-     */
-    public int getParam3Count() {
-      return param3_.size();
-    }
-    /**
-     * <code>repeated string param3 = 2;</code>
-     * @param index The index of the element to return.
-     * @return The param3 at the given index.
-     */
-    public java.lang.String getParam3(int index) {
-      return param3_.get(index);
-    }
-    /**
-     * <code>repeated string param3 = 2;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the param3 at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getParam3Bytes(int index) {
-      return param3_.getByteString(index);
-    }
-
-    public static final int TYPE_FIELD_NUMBER = 9;
-    private int type_ = 0;
-    /**
-     * <code>int32 type = 9;</code>
-     * @return The type.
-     */
-    @java.lang.Override
-    public int getType() {
-      return type_;
-    }
-
-    public static final int BUSINESS_TYPE_FIELD_NUMBER = 1;
+    public static final int BUSINESS_TYPE_FIELD_NUMBER = 15;
     private int businessType_ = 0;
     /**
-     * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 1;</code>
+     * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 15;</code>
      * @return The enum numeric value on the wire for businessType.
      */
     @java.lang.Override public int getBusinessTypeValue() {
       return businessType_;
     }
     /**
-     * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 1;</code>
+     * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 15;</code>
      * @return The businessType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType getBusinessType() {
       emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType result = emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType.forNumber(businessType_);
       return result == null ? emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType.UNRECOGNIZED : result;
-    }
-
-    public static final int SOURCE_UID_FIELD_NUMBER = 8;
-    private int sourceUid_ = 0;
-    /**
-     * <code>uint32 source_uid = 8;</code>
-     * @return The sourceUid.
-     */
-    @java.lang.Override
-    public int getSourceUid() {
-      return sourceUid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -428,24 +432,21 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (businessType_ != emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType._SceneAudioBusinessType_NORMAL.getNumber()) {
-        output.writeEnum(1, businessType_);
-      }
-      for (int i = 0; i < param3_.size(); i++) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, param3_.getRaw(i));
-      }
       if (getParam1List().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(param1MemoizedSerializedSize);
       }
       for (int i = 0; i < param1_.size(); i++) {
         output.writeUInt32NoTag(param1_.getInt(i));
       }
       if (sourceUid_ != 0) {
-        output.writeUInt32(8, sourceUid_);
+        output.writeUInt32(3, sourceUid_);
       }
       if (type_ != 0) {
-        output.writeInt32(9, type_);
+        output.writeInt32(4, type_);
+      }
+      for (int i = 0; i < param3_.size(); i++) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 8, param3_.getRaw(i));
       }
       if (getParam2List().size() > 0) {
         output.writeUInt32NoTag(82);
@@ -454,22 +455,13 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       for (int i = 0; i < param2_.size(); i++) {
         output.writeFloatNoTag(param2_.getFloat(i));
       }
+      if (businessType_ != emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType._SceneAudioBusinessType_NORMAL.getNumber()) {
+        output.writeEnum(15, businessType_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (businessType_ != emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType._SceneAudioBusinessType_NORMAL.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, businessType_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < param3_.size(); i++) {
-          dataSize += computeStringSizeNoTag(param3_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getParam3List().size();
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < param1_.size(); i++) {
@@ -486,11 +478,19 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       }
       if (sourceUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, sourceUid_);
+          .computeUInt32Size(3, sourceUid_);
       }
       if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, type_);
+          .computeInt32Size(4, type_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < param3_.size(); i++) {
+          dataSize += computeStringSizeNoTag(param3_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getParam3List().size();
       }
       {
         int dataSize = 0;
@@ -502,6 +502,10 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
               .computeInt32SizeNoTag(dataSize);
         }
         param2MemoizedSerializedSize = dataSize;
+      }
+      if (businessType_ != emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType._SceneAudioBusinessType_NORMAL.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(15, businessType_);
       }
       return size;
     }
@@ -529,15 +533,15 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
 
       if (!getParam1List()
           .equals(other.getParam1List())) return false;
-      if (!getParam2List()
-          .equals(other.getParam2List())) return false;
-      if (!getParam3List()
-          .equals(other.getParam3List())) return false;
-      if (getType()
-          != other.getType()) return false;
-      if (businessType_ != other.businessType_) return false;
       if (getSourceUid()
           != other.getSourceUid()) return false;
+      if (getType()
+          != other.getType()) return false;
+      if (!getParam3List()
+          .equals(other.getParam3List())) return false;
+      if (!getParam2List()
+          .equals(other.getParam2List())) return false;
+      if (businessType_ != other.businessType_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -553,20 +557,20 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         hash = (37 * hash) + PARAM1_FIELD_NUMBER;
         hash = (53 * hash) + getParam1List().hashCode();
       }
-      if (getParam2Count() > 0) {
-        hash = (37 * hash) + PARAM2_FIELD_NUMBER;
-        hash = (53 * hash) + getParam2List().hashCode();
-      }
+      hash = (37 * hash) + SOURCE_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getSourceUid();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getType();
       if (getParam3Count() > 0) {
         hash = (37 * hash) + PARAM3_FIELD_NUMBER;
         hash = (53 * hash) + getParam3List().hashCode();
       }
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getType();
+      if (getParam2Count() > 0) {
+        hash = (37 * hash) + PARAM2_FIELD_NUMBER;
+        hash = (53 * hash) + getParam2List().hashCode();
+      }
       hash = (37 * hash) + BUSINESS_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + businessType_;
-      hash = (37 * hash) + SOURCE_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getSourceUid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -665,6 +669,10 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4834
+     * </pre>
+     *
      * Protobuf type {@code SceneAudioNotify}
      */
     public static final class Builder extends
@@ -699,12 +707,12 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         param1_ = emptyIntList();
-        param2_ = emptyFloatList();
+        sourceUid_ = 0;
+        type_ = 0;
         param3_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        type_ = 0;
+        param2_ = emptyFloatList();
         businessType_ = 0;
-        sourceUid_ = 0;
         return this;
       }
 
@@ -743,21 +751,21 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
           result.param1_ = param1_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          param2_.makeImmutable();
-          result.param2_ = param2_;
+          result.sourceUid_ = sourceUid_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           param3_.makeImmutable();
           result.param3_ = param3_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.type_ = type_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.businessType_ = businessType_;
+          param2_.makeImmutable();
+          result.param2_ = param2_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.sourceUid_ = sourceUid_;
+          result.businessType_ = businessType_;
         }
       }
 
@@ -784,35 +792,35 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
           }
           onChanged();
         }
-        if (!other.param2_.isEmpty()) {
-          if (param2_.isEmpty()) {
-            param2_ = other.param2_;
-            param2_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureParam2IsMutable();
-            param2_.addAll(other.param2_);
-          }
-          onChanged();
+        if (other.getSourceUid() != 0) {
+          setSourceUid(other.getSourceUid());
+        }
+        if (other.getType() != 0) {
+          setType(other.getType());
         }
         if (!other.param3_.isEmpty()) {
           if (param3_.isEmpty()) {
             param3_ = other.param3_;
-            bitField0_ |= 0x00000004;
+            bitField0_ |= 0x00000008;
           } else {
             ensureParam3IsMutable();
             param3_.addAll(other.param3_);
           }
           onChanged();
         }
-        if (other.getType() != 0) {
-          setType(other.getType());
+        if (!other.param2_.isEmpty()) {
+          if (param2_.isEmpty()) {
+            param2_ = other.param2_;
+            param2_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureParam2IsMutable();
+            param2_.addAll(other.param2_);
+          }
+          onChanged();
         }
         if (other.businessType_ != 0) {
           setBusinessTypeValue(other.getBusinessTypeValue());
-        }
-        if (other.getSourceUid() != 0) {
-          setSourceUid(other.getSourceUid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -838,23 +846,13 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 8: {
-                businessType_ = input.readEnum();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 18: {
-                ensureParam3IsMutable();
-                param3_.add(input.readStringRequireUtf8());
-                break;
-              } // case 18
-              case 24: {
+              case 16: {
                 int v = input.readUInt32();
                 ensureParam1IsMutable();
                 param1_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureParam1IsMutable();
@@ -863,17 +861,22 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
-              case 64: {
+              } // case 18
+              case 24: {
                 sourceUid_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 72: {
+              } // case 24
+              case 32: {
                 type_ = input.readInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 72
+              } // case 32
+              case 66: {
+                ensureParam3IsMutable();
+                param3_.add(input.readStringRequireUtf8());
+                break;
+              } // case 66
               case 85: {
                 float v = input.readFloat();
                 ensureParam2IsMutable();
@@ -891,6 +894,11 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
                 input.popLimit(limit);
                 break;
               } // case 82
+              case 120: {
+                businessType_ = input.readEnum();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -916,7 +924,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 param1 = 3;</code>
+       * <code>repeated uint32 param1 = 2;</code>
        * @return A list containing the param1.
        */
       public java.util.List<java.lang.Integer>
@@ -925,14 +933,14 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         return param1_;
       }
       /**
-       * <code>repeated uint32 param1 = 3;</code>
+       * <code>repeated uint32 param1 = 2;</code>
        * @return The count of param1.
        */
       public int getParam1Count() {
         return param1_.size();
       }
       /**
-       * <code>repeated uint32 param1 = 3;</code>
+       * <code>repeated uint32 param1 = 2;</code>
        * @param index The index of the element to return.
        * @return The param1 at the given index.
        */
@@ -940,7 +948,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         return param1_.getInt(index);
       }
       /**
-       * <code>repeated uint32 param1 = 3;</code>
+       * <code>repeated uint32 param1 = 2;</code>
        * @param index The index to set the value at.
        * @param value The param1 to set.
        * @return This builder for chaining.
@@ -955,7 +963,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 param1 = 3;</code>
+       * <code>repeated uint32 param1 = 2;</code>
        * @param value The param1 to add.
        * @return This builder for chaining.
        */
@@ -968,7 +976,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 param1 = 3;</code>
+       * <code>repeated uint32 param1 = 2;</code>
        * @param values The param1 to add.
        * @return This builder for chaining.
        */
@@ -982,7 +990,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 param1 = 3;</code>
+       * <code>repeated uint32 param1 = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam1() {
@@ -992,18 +1000,193 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
+      private int sourceUid_ ;
+      /**
+       * <code>uint32 source_uid = 3;</code>
+       * @return The sourceUid.
+       */
+      @java.lang.Override
+      public int getSourceUid() {
+        return sourceUid_;
+      }
+      /**
+       * <code>uint32 source_uid = 3;</code>
+       * @param value The sourceUid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSourceUid(int value) {
+
+        sourceUid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 source_uid = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSourceUid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        sourceUid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int type_ ;
+      /**
+       * <code>int32 type = 4;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public int getType() {
+        return type_;
+      }
+      /**
+       * <code>int32 type = 4;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(int value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 type = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        type_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList param3_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureParam3IsMutable() {
+        if (!param3_.isModifiable()) {
+          param3_ = new com.google.protobuf.LazyStringArrayList(param3_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated string param3 = 8;</code>
+       * @return A list containing the param3.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getParam3List() {
+        param3_.makeImmutable();
+        return param3_;
+      }
+      /**
+       * <code>repeated string param3 = 8;</code>
+       * @return The count of param3.
+       */
+      public int getParam3Count() {
+        return param3_.size();
+      }
+      /**
+       * <code>repeated string param3 = 8;</code>
+       * @param index The index of the element to return.
+       * @return The param3 at the given index.
+       */
+      public java.lang.String getParam3(int index) {
+        return param3_.get(index);
+      }
+      /**
+       * <code>repeated string param3 = 8;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the param3 at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getParam3Bytes(int index) {
+        return param3_.getByteString(index);
+      }
+      /**
+       * <code>repeated string param3 = 8;</code>
+       * @param index The index to set the value at.
+       * @param value The param3 to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParam3(
+          int index, java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        ensureParam3IsMutable();
+        param3_.set(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string param3 = 8;</code>
+       * @param value The param3 to add.
+       * @return This builder for chaining.
+       */
+      public Builder addParam3(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        ensureParam3IsMutable();
+        param3_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string param3 = 8;</code>
+       * @param values The param3 to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllParam3(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureParam3IsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, param3_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string param3 = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParam3() {
+        param3_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string param3 = 8;</code>
+       * @param value The bytes of the param3 to add.
+       * @return This builder for chaining.
+       */
+      public Builder addParam3Bytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        ensureParam3IsMutable();
+        param3_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.FloatList param2_ = emptyFloatList();
       private void ensureParam2IsMutable() {
         if (!param2_.isModifiable()) {
           param2_ = makeMutableCopy(param2_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
       }
       private void ensureParam2IsMutable(int capacity) {
         if (!param2_.isModifiable()) {
           param2_ = makeMutableCopy(param2_, capacity);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
       }
       /**
        * <code>repeated float param2 = 10;</code>
@@ -1040,7 +1223,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
 
         ensureParam2IsMutable();
         param2_.setFloat(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1053,7 +1236,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
 
         ensureParam2IsMutable();
         param2_.addFloat(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1067,7 +1250,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         ensureParam2IsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, param2_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1077,175 +1260,32 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearParam2() {
         param2_ = emptyFloatList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.LazyStringArrayList param3_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureParam3IsMutable() {
-        if (!param3_.isModifiable()) {
-          param3_ = new com.google.protobuf.LazyStringArrayList(param3_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated string param3 = 2;</code>
-       * @return A list containing the param3.
-       */
-      public com.google.protobuf.ProtocolStringList
-          getParam3List() {
-        param3_.makeImmutable();
-        return param3_;
-      }
-      /**
-       * <code>repeated string param3 = 2;</code>
-       * @return The count of param3.
-       */
-      public int getParam3Count() {
-        return param3_.size();
-      }
-      /**
-       * <code>repeated string param3 = 2;</code>
-       * @param index The index of the element to return.
-       * @return The param3 at the given index.
-       */
-      public java.lang.String getParam3(int index) {
-        return param3_.get(index);
-      }
-      /**
-       * <code>repeated string param3 = 2;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the param3 at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getParam3Bytes(int index) {
-        return param3_.getByteString(index);
-      }
-      /**
-       * <code>repeated string param3 = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The param3 to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParam3(
-          int index, java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        ensureParam3IsMutable();
-        param3_.set(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string param3 = 2;</code>
-       * @param value The param3 to add.
-       * @return This builder for chaining.
-       */
-      public Builder addParam3(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        ensureParam3IsMutable();
-        param3_.add(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string param3 = 2;</code>
-       * @param values The param3 to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllParam3(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureParam3IsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, param3_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string param3 = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParam3() {
-        param3_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000004);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string param3 = 2;</code>
-       * @param value The bytes of the param3 to add.
-       * @return This builder for chaining.
-       */
-      public Builder addParam3Bytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        ensureParam3IsMutable();
-        param3_.add(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      private int type_ ;
-      /**
-       * <code>int32 type = 9;</code>
-       * @return The type.
-       */
-      @java.lang.Override
-      public int getType() {
-        return type_;
-      }
-      /**
-       * <code>int32 type = 9;</code>
-       * @param value The type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setType(int value) {
-
-        type_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 type = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        type_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
 
       private int businessType_ = 0;
       /**
-       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 1;</code>
+       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 15;</code>
        * @return The enum numeric value on the wire for businessType.
        */
       @java.lang.Override public int getBusinessTypeValue() {
         return businessType_;
       }
       /**
-       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 1;</code>
+       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 15;</code>
        * @param value The enum numeric value on the wire for businessType to set.
        * @return This builder for chaining.
        */
       public Builder setBusinessTypeValue(int value) {
         businessType_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 1;</code>
+       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 15;</code>
        * @return The businessType.
        */
       @java.lang.Override
@@ -1254,57 +1294,25 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
         return result == null ? emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 1;</code>
+       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 15;</code>
        * @param value The businessType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setBusinessType(emu.grasscutter.net.proto.SceneAudioNotifyOuterClass.SceneAudioNotify._SceneAudioBusinessType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         businessType_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 1;</code>
+       * <code>.SceneAudioNotify._SceneAudioBusinessType business_type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearBusinessType() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        businessType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int sourceUid_ ;
-      /**
-       * <code>uint32 source_uid = 8;</code>
-       * @return The sourceUid.
-       */
-      @java.lang.Override
-      public int getSourceUid() {
-        return sourceUid_;
-      }
-      /**
-       * <code>uint32 source_uid = 8;</code>
-       * @param value The sourceUid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSourceUid(int value) {
-
-        sourceUid_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 source_uid = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSourceUid() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        sourceUid_ = 0;
+        businessType_ = 0;
         onChanged();
         return this;
       }
@@ -1375,10 +1383,10 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026SceneAudioNotify.proto\"\224\002\n\020SceneAudioN" +
-      "otify\022\016\n\006param1\030\003 \003(\r\022\016\n\006param2\030\n \003(\002\022\016\n" +
-      "\006param3\030\002 \003(\t\022\014\n\004type\030\t \001(\005\022@\n\rbusiness_" +
-      "type\030\001 \001(\0162).SceneAudioNotify._SceneAudi" +
-      "oBusinessType\022\022\n\nsource_uid\030\010 \001(\r\"l\n\027_Sc" +
+      "otify\022\016\n\006param1\030\002 \003(\r\022\022\n\nsource_uid\030\003 \001(" +
+      "\r\022\014\n\004type\030\004 \001(\005\022\016\n\006param3\030\010 \003(\t\022\016\n\006param" +
+      "2\030\n \003(\002\022@\n\rbusiness_type\030\017 \001(\0162).SceneAu" +
+      "dioNotify._SceneAudioBusinessType\"l\n\027_Sc" +
       "eneAudioBusinessType\022\"\n\036_SceneAudioBusin" +
       "essType_NORMAL\020\000\022-\n)_SceneAudioBusinessT" +
       "ype_INSTRUMENT_WIDGET\020\001B\033\n\031emu.grasscutt" +
@@ -1393,7 +1401,7 @@ public final class SceneAudioNotifyOuterClass extends com.google.protobuf.Genera
     internal_static_SceneAudioNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneAudioNotify_descriptor,
-        new java.lang.String[] { "Param1", "Param2", "Param3", "Type", "BusinessType", "SourceUid", });
+        new java.lang.String[] { "Param1", "SourceUid", "Type", "Param3", "Param2", "BusinessType", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

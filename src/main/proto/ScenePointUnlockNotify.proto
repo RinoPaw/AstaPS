@@ -2,10 +2,11 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 8687
 message ScenePointUnlockNotify {
-  repeated uint32 point_list = 4;
-  repeated uint32 unhide_point_list = 7;
-  repeated uint32 locked_point_list = 10;
-  repeated uint32 hide_point_list = 2;
-  uint32 scene_id = 9;
+  repeated uint32 hide_point_list = 1;
+  repeated uint32 point_list = 2;
+  repeated uint32 unhide_point_list = 4;
+  uint32 scene_id = 11;
+  repeated uint32 locked_point_list = 15;
 }

@@ -5,10 +5,11 @@ option java_package = "emu.grasscutter.net.proto";
 import "_LimitedRegionInfo.proto";
 import "_MapLayerInfo.proto";
 
+// CmdId: 1351
 message SceneDataNotify {
   repeated string level_config_name_list = 1;
-  _LimitedRegionInfo _limited_region_info = 3;
-  repeated uint32 scene_tag_id_list = 11;
-  _MapLayerInfo _map_layer_info = 6;
-  uint32 scene_id = 7;
+  repeated uint32 scene_tag_id_list = 2;
+  _MapLayerInfo _map_layer_info = 10;
+  _LimitedRegionInfo _limited_region_info = 12;
+  uint32 scene_id = 14;
 }

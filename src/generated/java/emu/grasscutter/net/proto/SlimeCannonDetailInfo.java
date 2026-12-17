@@ -31,25 +31,25 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo> 
         getLevelInfoListList();
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo getLevelInfoList(int index);
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfoOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfoOrBuilder getLevelInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.SlimeCannonDetailInfo._SlimeCannonDetailInfo.class, emu.grasscutter.net.proto.SlimeCannonDetailInfo._SlimeCannonDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 5;
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo> levelInfoList_;
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
       return levelInfoList_;
     }
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+     * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfoOrBuilder getLevelInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(5, levelInfoList_.get(i));
+        output.writeMessage(12, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 98: {
                 emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.parser(),
@@ -469,7 +469,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
           emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo, emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.Builder, emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfoOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo value) {
@@ -545,7 +545,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public Builder setLevelInfoList(
           int index, emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public Builder addLevelInfoList(emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo value) {
         if (levelInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo value) {
@@ -588,7 +588,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public Builder addLevelInfoList(
           emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public Builder addLevelInfoList(
           int index, emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public Builder addAllLevelInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo> values) {
@@ -631,7 +631,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfoOrBuilder getLevelInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfoOrBuilder> 
            getLevelInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.Builder addLevelInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
             index, emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 5;</code>
+       * <code>repeated ._SlimeCannonLevelInfo level_info_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SlimeCannonLevelInfo._SlimeCannonLevelInfo.Builder> 
            getLevelInfoListBuilderList() {
@@ -788,7 +788,7 @@ public final class SlimeCannonDetailInfo extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\034_SlimeCannonDetailInfo.proto\032\033_SlimeCa" +
       "nnonLevelInfo.proto\"I\n\026_SlimeCannonDetai" +
-      "lInfo\022/\n\017level_info_list\030\005 \003(\0132\026._SlimeC" +
+      "lInfo\022/\n\017level_info_list\030\014 \003(\0132\026._SlimeC" +
       "annonLevelInfoB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };

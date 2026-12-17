@@ -9,7 +9,8 @@ import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.game.GameSession;
 
-@Opcodes(PacketOpcodes.BeyondLeaveHallReq)
+// Avoid changing scenes until the reply has a verified wire ID.
+@Opcodes(value = PacketOpcodes.BeyondLeaveHallReq, disabled = PacketOpcodes.BeyondLeaveHallRsp <= 0)
 public final class HandlerBeyondLeaveHallReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {

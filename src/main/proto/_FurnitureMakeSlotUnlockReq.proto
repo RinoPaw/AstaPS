@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 1339
+message _FurnitureMakeSlotUnlockReq {
+  uint32 _furniture_make_slot_num = 14;
+}

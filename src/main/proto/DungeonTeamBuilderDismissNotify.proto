@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DungeonTeamBuilderDismissReason.proto";
+import "DungeonTeamBuilderType.proto";
+
+// CmdId: 8724
+message DungeonTeamBuilderDismissNotify {
+  DungeonTeamBuilderType builder_type = 5;
+  DungeonTeamBuilderDismissReason reason = 14;
+}

@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ShowAvatarInfo.proto";
 
+// CmdId: 24655
 message GetFriendShowAvatarInfoRsp {
-  repeated ShowAvatarInfo show_avatar_info_list = 12;
-  int32 retcode = 7;
-  uint32 uid = 9;
+  uint32 uid = 6;
+  int32 retcode = 9;
+  repeated ShowAvatarInfo show_avatar_info_list = 10;
 }

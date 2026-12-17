@@ -31,65 +31,69 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector rotation = 12;</code>
-     * @return Whether the rotation field is set.
+     * <code>uint32 entity_id = 2;</code>
+     * @return The entityId.
      */
-    boolean hasRotation();
-    /**
-     * <code>.Vector rotation = 12;</code>
-     * @return The rotation.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getRotation();
-    /**
-     * <code>.Vector rotation = 12;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotationOrBuilder();
+    int getEntityId();
 
     /**
-     * <code>repeated uint32 item_id_list = 5;</code>
+     * <code>repeated uint32 item_id_list = 7;</code>
      * @return A list containing the itemIdList.
      */
     java.util.List<java.lang.Integer> getItemIdListList();
     /**
-     * <code>repeated uint32 item_id_list = 5;</code>
+     * <code>repeated uint32 item_id_list = 7;</code>
      * @return The count of itemIdList.
      */
     int getItemIdListCount();
     /**
-     * <code>repeated uint32 item_id_list = 5;</code>
+     * <code>repeated uint32 item_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The itemIdList at the given index.
      */
     int getItemIdList(int index);
 
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector rotation = 11;</code>
+     * @return Whether the rotation field is set.
+     */
+    boolean hasRotation();
+    /**
+     * <code>.Vector rotation = 11;</code>
+     * @return The rotation.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getRotation();
+    /**
+     * <code>.Vector rotation = 11;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotationOrBuilder();
+
+    /**
+     * <code>.Vector position = 12;</code>
      * @return Whether the position field is set.
      */
     boolean hasPosition();
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 12;</code>
      * @return The position.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition();
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 12;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder();
 
     /**
-     * <code>bool AJDBEGMCGKD = 15;</code>
-     * @return The aJDBEGMCGKD.
+     * <code>bool JNBBFPLHEJG = 15;</code>
+     * @return The jNBBFPLHEJG.
      */
-    boolean getAJDBEGMCGKD();
-
-    /**
-     * <code>uint32 entity_id = 14;</code>
-     * @return The entityId.
-     */
-    int getEntityId();
+    boolean getJNBBFPLHEJG();
   }
   /**
+   * <pre>
+   * CmdId: 20454
+   * </pre>
+   *
    * Protobuf type {@code DropHintNotify}
    */
   public static final class DropHintNotify extends
@@ -133,38 +137,23 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
     }
 
     private int bitField0_;
-    public static final int ROTATION_FIELD_NUMBER = 12;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector rotation_;
+    public static final int ENTITY_ID_FIELD_NUMBER = 2;
+    private int entityId_ = 0;
     /**
-     * <code>.Vector rotation = 12;</code>
-     * @return Whether the rotation field is set.
+     * <code>uint32 entity_id = 2;</code>
+     * @return The entityId.
      */
     @java.lang.Override
-    public boolean hasRotation() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector rotation = 12;</code>
-     * @return The rotation.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRotation() {
-      return rotation_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rotation_;
-    }
-    /**
-     * <code>.Vector rotation = 12;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotationOrBuilder() {
-      return rotation_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rotation_;
+    public int getEntityId() {
+      return entityId_;
     }
 
-    public static final int ITEM_ID_LIST_FIELD_NUMBER = 5;
+    public static final int ITEM_ID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList itemIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 item_id_list = 5;</code>
+     * <code>repeated uint32 item_id_list = 7;</code>
      * @return A list containing the itemIdList.
      */
     @java.lang.Override
@@ -173,14 +162,14 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
       return itemIdList_;
     }
     /**
-     * <code>repeated uint32 item_id_list = 5;</code>
+     * <code>repeated uint32 item_id_list = 7;</code>
      * @return The count of itemIdList.
      */
     public int getItemIdListCount() {
       return itemIdList_.size();
     }
     /**
-     * <code>repeated uint32 item_id_list = 5;</code>
+     * <code>repeated uint32 item_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The itemIdList at the given index.
      */
@@ -189,10 +178,36 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
     }
     private int itemIdListMemoizedSerializedSize = -1;
 
-    public static final int POSITION_FIELD_NUMBER = 7;
+    public static final int ROTATION_FIELD_NUMBER = 11;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector rotation_;
+    /**
+     * <code>.Vector rotation = 11;</code>
+     * @return Whether the rotation field is set.
+     */
+    @java.lang.Override
+    public boolean hasRotation() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector rotation = 11;</code>
+     * @return The rotation.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRotation() {
+      return rotation_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rotation_;
+    }
+    /**
+     * <code>.Vector rotation = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotationOrBuilder() {
+      return rotation_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rotation_;
+    }
+
+    public static final int POSITION_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector position_;
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 12;</code>
      * @return Whether the position field is set.
      */
     @java.lang.Override
@@ -200,7 +215,7 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 12;</code>
      * @return The position.
      */
     @java.lang.Override
@@ -208,33 +223,22 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
       return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
     }
     /**
-     * <code>.Vector position = 7;</code>
+     * <code>.Vector position = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder() {
       return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
     }
 
-    public static final int AJDBEGMCGKD_FIELD_NUMBER = 15;
-    private boolean aJDBEGMCGKD_ = false;
+    public static final int JNBBFPLHEJG_FIELD_NUMBER = 15;
+    private boolean jNBBFPLHEJG_ = false;
     /**
-     * <code>bool AJDBEGMCGKD = 15;</code>
-     * @return The aJDBEGMCGKD.
+     * <code>bool JNBBFPLHEJG = 15;</code>
+     * @return The jNBBFPLHEJG.
      */
     @java.lang.Override
-    public boolean getAJDBEGMCGKD() {
-      return aJDBEGMCGKD_;
-    }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 14;
-    private int entityId_ = 0;
-    /**
-     * <code>uint32 entity_id = 14;</code>
-     * @return The entityId.
-     */
-    @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
+    public boolean getJNBBFPLHEJG() {
+      return jNBBFPLHEJG_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -252,29 +256,33 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (entityId_ != 0) {
+        output.writeUInt32(2, entityId_);
+      }
       if (getItemIdListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(itemIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < itemIdList_.size(); i++) {
         output.writeUInt32NoTag(itemIdList_.getInt(i));
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(7, getPosition());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getRotation());
+        output.writeMessage(11, getRotation());
       }
-      if (entityId_ != 0) {
-        output.writeUInt32(14, entityId_);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(12, getPosition());
       }
-      if (aJDBEGMCGKD_ != false) {
-        output.writeBool(15, aJDBEGMCGKD_);
+      if (jNBBFPLHEJG_ != false) {
+        output.writeBool(15, jNBBFPLHEJG_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, entityId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < itemIdList_.size(); i++) {
@@ -289,21 +297,17 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         }
         itemIdListMemoizedSerializedSize = dataSize;
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getPosition());
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getRotation());
+          .computeMessageSize(11, getRotation());
       }
-      if (entityId_ != 0) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, entityId_);
+          .computeMessageSize(12, getPosition());
       }
-      if (aJDBEGMCGKD_ != false) {
+      if (jNBBFPLHEJG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, aJDBEGMCGKD_);
+          .computeBoolSize(15, jNBBFPLHEJG_);
       }
       return size;
     }
@@ -329,22 +333,22 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.DropHintNotifyOuterClass.DropHintNotify other = (emu.grasscutter.net.proto.DropHintNotifyOuterClass.DropHintNotify) obj;
 
+      if (getEntityId()
+          != other.getEntityId()) return false;
+      if (!getItemIdListList()
+          .equals(other.getItemIdListList())) return false;
       if (hasRotation() != other.hasRotation()) return false;
       if (hasRotation()) {
         if (!getRotation()
             .equals(other.getRotation())) return false;
       }
-      if (!getItemIdListList()
-          .equals(other.getItemIdListList())) return false;
       if (hasPosition() != other.hasPosition()) return false;
       if (hasPosition()) {
         if (!getPosition()
             .equals(other.getPosition())) return false;
       }
-      if (getAJDBEGMCGKD()
-          != other.getAJDBEGMCGKD()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
+      if (getJNBBFPLHEJG()
+          != other.getJNBBFPLHEJG()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -356,23 +360,23 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasRotation()) {
-        hash = (37 * hash) + ROTATION_FIELD_NUMBER;
-        hash = (53 * hash) + getRotation().hashCode();
-      }
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
       if (getItemIdListCount() > 0) {
         hash = (37 * hash) + ITEM_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemIdListList().hashCode();
+      }
+      if (hasRotation()) {
+        hash = (37 * hash) + ROTATION_FIELD_NUMBER;
+        hash = (53 * hash) + getRotation().hashCode();
       }
       if (hasPosition()) {
         hash = (37 * hash) + POSITION_FIELD_NUMBER;
         hash = (53 * hash) + getPosition().hashCode();
       }
-      hash = (37 * hash) + AJDBEGMCGKD_FIELD_NUMBER;
+      hash = (37 * hash) + JNBBFPLHEJG_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getAJDBEGMCGKD());
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
+          getJNBBFPLHEJG());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -471,6 +475,10 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20454
+     * </pre>
+     *
      * Protobuf type {@code DropHintNotify}
      */
     public static final class Builder extends
@@ -511,19 +519,19 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        entityId_ = 0;
+        itemIdList_ = emptyIntList();
         rotation_ = null;
         if (rotationBuilder_ != null) {
           rotationBuilder_.dispose();
           rotationBuilder_ = null;
         }
-        itemIdList_ = emptyIntList();
         position_ = null;
         if (positionBuilder_ != null) {
           positionBuilder_.dispose();
           positionBuilder_ = null;
         }
-        aJDBEGMCGKD_ = false;
-        entityId_ = 0;
+        jNBBFPLHEJG_ = false;
         return this;
       }
 
@@ -557,28 +565,28 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
 
       private void buildPartial0(emu.grasscutter.net.proto.DropHintNotifyOuterClass.DropHintNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.rotation_ = rotationBuilder_ == null
-              ? rotation_
-              : rotationBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           itemIdList_.makeImmutable();
           result.itemIdList_ = itemIdList_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.rotation_ = rotationBuilder_ == null
+              ? rotation_
+              : rotationBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.position_ = positionBuilder_ == null
               ? position_
               : positionBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.aJDBEGMCGKD_ = aJDBEGMCGKD_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.entityId_ = entityId_;
+          result.jNBBFPLHEJG_ = jNBBFPLHEJG_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -595,8 +603,8 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DropHintNotifyOuterClass.DropHintNotify other) {
         if (other == emu.grasscutter.net.proto.DropHintNotifyOuterClass.DropHintNotify.getDefaultInstance()) return this;
-        if (other.hasRotation()) {
-          mergeRotation(other.getRotation());
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
         }
         if (!other.itemIdList_.isEmpty()) {
           if (itemIdList_.isEmpty()) {
@@ -609,14 +617,14 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
           }
           onChanged();
         }
+        if (other.hasRotation()) {
+          mergeRotation(other.getRotation());
+        }
         if (other.hasPosition()) {
           mergePosition(other.getPosition());
         }
-        if (other.getAJDBEGMCGKD() != false) {
-          setAJDBEGMCGKD(other.getAJDBEGMCGKD());
-        }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
+        if (other.getJNBBFPLHEJG() != false) {
+          setJNBBFPLHEJG(other.getJNBBFPLHEJG());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -642,13 +650,18 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 16: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 56: {
                 int v = input.readUInt32();
                 ensureItemIdListIsMutable();
                 itemIdList_.addInt(v);
                 break;
-              } // case 40
-              case 42: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureItemIdListIsMutable();
@@ -657,29 +670,24 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
-              case 58: {
-                input.readMessage(
-                    internalGetPositionFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
-                break;
               } // case 58
-              case 98: {
+              case 90: {
                 input.readMessage(
                     internalGetRotationFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 90
+              case 98: {
+                input.readMessage(
+                    internalGetPositionFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
                 break;
               } // case 98
-              case 112: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 112
               case 120: {
-                aJDBEGMCGKD_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                jNBBFPLHEJG_ = input.readBool();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 120
               default: {
@@ -699,18 +707,134 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 2;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 2;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList itemIdList_ = emptyIntList();
+      private void ensureItemIdListIsMutable() {
+        if (!itemIdList_.isModifiable()) {
+          itemIdList_ = makeMutableCopy(itemIdList_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 item_id_list = 7;</code>
+       * @return A list containing the itemIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getItemIdListList() {
+        itemIdList_.makeImmutable();
+        return itemIdList_;
+      }
+      /**
+       * <code>repeated uint32 item_id_list = 7;</code>
+       * @return The count of itemIdList.
+       */
+      public int getItemIdListCount() {
+        return itemIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 item_id_list = 7;</code>
+       * @param index The index of the element to return.
+       * @return The itemIdList at the given index.
+       */
+      public int getItemIdList(int index) {
+        return itemIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 item_id_list = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The itemIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemIdList(
+          int index, int value) {
+
+        ensureItemIdListIsMutable();
+        itemIdList_.setInt(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 item_id_list = 7;</code>
+       * @param value The itemIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addItemIdList(int value) {
+
+        ensureItemIdListIsMutable();
+        itemIdList_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 item_id_list = 7;</code>
+       * @param values The itemIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllItemIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureItemIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, itemIdList_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 item_id_list = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemIdList() {
+        itemIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector rotation_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotationBuilder_;
       /**
-       * <code>.Vector rotation = 12;</code>
+       * <code>.Vector rotation = 11;</code>
        * @return Whether the rotation field is set.
        */
       public boolean hasRotation() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector rotation = 12;</code>
+       * <code>.Vector rotation = 11;</code>
        * @return The rotation.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRotation() {
@@ -721,7 +845,7 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.Vector rotation = 12;</code>
+       * <code>.Vector rotation = 11;</code>
        */
       public Builder setRotation(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotationBuilder_ == null) {
@@ -730,12 +854,12 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         } else {
           rotationBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector rotation = 12;</code>
+       * <code>.Vector rotation = 11;</code>
        */
       public Builder setRotation(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -744,16 +868,16 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         } else {
           rotationBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector rotation = 12;</code>
+       * <code>.Vector rotation = 11;</code>
        */
       public Builder mergeRotation(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotationBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             rotation_ != null &&
             rotation_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getRotationBuilder().mergeFrom(value);
@@ -764,16 +888,16 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
           rotationBuilder_.mergeFrom(value);
         }
         if (rotation_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector rotation = 12;</code>
+       * <code>.Vector rotation = 11;</code>
        */
       public Builder clearRotation() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         rotation_ = null;
         if (rotationBuilder_ != null) {
           rotationBuilder_.dispose();
@@ -783,15 +907,15 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.Vector rotation = 12;</code>
+       * <code>.Vector rotation = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotationBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetRotationFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector rotation = 12;</code>
+       * <code>.Vector rotation = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotationOrBuilder() {
         if (rotationBuilder_ != null) {
@@ -802,7 +926,7 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.Vector rotation = 12;</code>
+       * <code>.Vector rotation = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -818,102 +942,18 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         return rotationBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList itemIdList_ = emptyIntList();
-      private void ensureItemIdListIsMutable() {
-        if (!itemIdList_.isModifiable()) {
-          itemIdList_ = makeMutableCopy(itemIdList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 item_id_list = 5;</code>
-       * @return A list containing the itemIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getItemIdListList() {
-        itemIdList_.makeImmutable();
-        return itemIdList_;
-      }
-      /**
-       * <code>repeated uint32 item_id_list = 5;</code>
-       * @return The count of itemIdList.
-       */
-      public int getItemIdListCount() {
-        return itemIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 item_id_list = 5;</code>
-       * @param index The index of the element to return.
-       * @return The itemIdList at the given index.
-       */
-      public int getItemIdList(int index) {
-        return itemIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 item_id_list = 5;</code>
-       * @param index The index to set the value at.
-       * @param value The itemIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setItemIdList(
-          int index, int value) {
-
-        ensureItemIdListIsMutable();
-        itemIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 item_id_list = 5;</code>
-       * @param value The itemIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addItemIdList(int value) {
-
-        ensureItemIdListIsMutable();
-        itemIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 item_id_list = 5;</code>
-       * @param values The itemIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllItemIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureItemIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, itemIdList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 item_id_list = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearItemIdList() {
-        itemIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
       private emu.grasscutter.net.proto.VectorOuterClass.Vector position_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> positionBuilder_;
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 12;</code>
        * @return Whether the position field is set.
        */
       public boolean hasPosition() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 12;</code>
        * @return The position.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition() {
@@ -924,7 +964,7 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 12;</code>
        */
       public Builder setPosition(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (positionBuilder_ == null) {
@@ -933,12 +973,12 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         } else {
           positionBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 12;</code>
        */
       public Builder setPosition(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -947,16 +987,16 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         } else {
           positionBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 12;</code>
        */
       public Builder mergePosition(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (positionBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             position_ != null &&
             position_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPositionBuilder().mergeFrom(value);
@@ -967,16 +1007,16 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
           positionBuilder_.mergeFrom(value);
         }
         if (position_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 12;</code>
        */
       public Builder clearPosition() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         position_ = null;
         if (positionBuilder_ != null) {
           positionBuilder_.dispose();
@@ -986,15 +1026,15 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 12;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPositionBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetPositionFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 12;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder() {
         if (positionBuilder_ != null) {
@@ -1005,7 +1045,7 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.Vector position = 7;</code>
+       * <code>.Vector position = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1021,66 +1061,34 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
         return positionBuilder_;
       }
 
-      private boolean aJDBEGMCGKD_ ;
+      private boolean jNBBFPLHEJG_ ;
       /**
-       * <code>bool AJDBEGMCGKD = 15;</code>
-       * @return The aJDBEGMCGKD.
+       * <code>bool JNBBFPLHEJG = 15;</code>
+       * @return The jNBBFPLHEJG.
        */
       @java.lang.Override
-      public boolean getAJDBEGMCGKD() {
-        return aJDBEGMCGKD_;
+      public boolean getJNBBFPLHEJG() {
+        return jNBBFPLHEJG_;
       }
       /**
-       * <code>bool AJDBEGMCGKD = 15;</code>
-       * @param value The aJDBEGMCGKD to set.
+       * <code>bool JNBBFPLHEJG = 15;</code>
+       * @param value The jNBBFPLHEJG to set.
        * @return This builder for chaining.
        */
-      public Builder setAJDBEGMCGKD(boolean value) {
+      public Builder setJNBBFPLHEJG(boolean value) {
 
-        aJDBEGMCGKD_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool AJDBEGMCGKD = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAJDBEGMCGKD() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        aJDBEGMCGKD_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 14;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 14;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
+        jNBBFPLHEJG_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 entity_id = 14;</code>
+       * <code>bool JNBBFPLHEJG = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEntityId() {
+      public Builder clearJNBBFPLHEJG() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        entityId_ = 0;
+        jNBBFPLHEJG_ = false;
         onChanged();
         return this;
       }
@@ -1151,10 +1159,10 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024DropHintNotify.proto\032\014Vector.proto\"\204\001\n" +
-      "\016DropHintNotify\022\031\n\010rotation\030\014 \001(\0132\007.Vect" +
-      "or\022\024\n\014item_id_list\030\005 \003(\r\022\031\n\010position\030\007 \001" +
-      "(\0132\007.Vector\022\023\n\013AJDBEGMCGKD\030\017 \001(\010\022\021\n\tenti" +
-      "ty_id\030\016 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "\016DropHintNotify\022\021\n\tentity_id\030\002 \001(\r\022\024\n\014it" +
+      "em_id_list\030\007 \003(\r\022\031\n\010rotation\030\013 \001(\0132\007.Vec" +
+      "tor\022\031\n\010position\030\014 \001(\0132\007.Vector\022\023\n\013JNBBFP" +
+      "LHEJG\030\017 \001(\010B\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1167,7 +1175,7 @@ public final class DropHintNotifyOuterClass extends com.google.protobuf.Generate
     internal_static_DropHintNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DropHintNotify_descriptor,
-        new java.lang.String[] { "Rotation", "ItemIdList", "Position", "AJDBEGMCGKD", "EntityId", });
+        new java.lang.String[] { "EntityId", "ItemIdList", "Rotation", "Position", "JNBBFPLHEJG", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

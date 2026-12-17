@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondHandbookTaskStatus {
+  BeyondHandbookTaskStatus_UNFINISHED = 0;
+  BeyondHandbookTaskStatus_FINISHED = 1;
+  BeyondHandbookTaskStatus_TAKEN_REWARD = 2;
+}

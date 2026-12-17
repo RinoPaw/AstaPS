@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiVector2Config.proto";
+
+message BeyondUiBuffListLayoutConfig {
+  int32 JMNDNHHKFBD = 1;
+  int32 alignment = 2;
+  BeyondUiVector2Config item_size = 3;
+  BeyondUiVector2Config GBNGMNDILBH = 4;
+  BeyondUiVector2Config JKILCBLHOEH = 5;
+  BeyondUiVector2Config NGJEPKPJLPJ = 6;
+  int32 horizontal_alignment = 7;
+  int32 vertical_alignment = 8;
+  int32 DFHFKEDIOKJ = 9;
+  uint32 fixed_count = 10;
+  int32 AKKDBELBIBE = 11;
+}

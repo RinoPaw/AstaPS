@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 8547
 message UpdatePlayerShowNameCardListReq {
-  repeated uint32 show_name_card_id_list = 15;
+  repeated uint32 show_name_card_id_list = 11;
 }

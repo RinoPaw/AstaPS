@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message _AttachShootHelperBydEffectEntry {
+  uint32 CLEFHMLGNIM = 1;
+  BeyondVector3Config LNEAIGFMGKE = 2;
+  BeyondVector3Config BIPIOEHBEAK = 3;
+  float NCMDLLPBLEJ = 5;
+  BeyondEnumType PPDODNLMGHI = 6;
+  float LGDIFPCIAJO = 7;
+  float BNNFACGLONM = 8;
+  BeyondConfigReferenceConfig JPPNLBNCKLK = 9;
+  bool NENHBMCHEBE = 10;
+}

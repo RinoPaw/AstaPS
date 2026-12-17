@@ -31,17 +31,23 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 param_list = 4;</code>
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>repeated uint32 param_list = 6;</code>
      * @return A list containing the paramList.
      */
     java.util.List<java.lang.Integer> getParamListList();
     /**
-     * <code>repeated uint32 param_list = 4;</code>
+     * <code>repeated uint32 param_list = 6;</code>
      * @return The count of paramList.
      */
     int getParamListCount();
     /**
-     * <code>repeated uint32 param_list = 4;</code>
+     * <code>repeated uint32 param_list = 6;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
@@ -52,14 +58,12 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
      * @return The targetUid.
      */
     int getTargetUid();
-
-    /**
-     * <code>int32 retcode = 7;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 8499
+   * </pre>
+   *
    * Protobuf type {@code TryEnterHomeRsp}
    */
   public static final class TryEnterHomeRsp extends
@@ -102,12 +106,23 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.TryEnterHomeRspOuterClass.TryEnterHomeRsp.class, emu.grasscutter.net.proto.TryEnterHomeRspOuterClass.TryEnterHomeRsp.Builder.class);
     }
 
-    public static final int PARAM_LIST_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 3;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int PARAM_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList paramList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 param_list = 4;</code>
+     * <code>repeated uint32 param_list = 6;</code>
      * @return A list containing the paramList.
      */
     @java.lang.Override
@@ -116,14 +131,14 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       return paramList_;
     }
     /**
-     * <code>repeated uint32 param_list = 4;</code>
+     * <code>repeated uint32 param_list = 6;</code>
      * @return The count of paramList.
      */
     public int getParamListCount() {
       return paramList_.size();
     }
     /**
-     * <code>repeated uint32 param_list = 4;</code>
+     * <code>repeated uint32 param_list = 6;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
@@ -143,17 +158,6 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       return targetUid_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 7;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -169,15 +173,15 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (retcode_ != 0) {
+        output.writeInt32(3, retcode_);
+      }
       if (getParamListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(paramListMemoizedSerializedSize);
       }
       for (int i = 0; i < paramList_.size(); i++) {
         output.writeUInt32NoTag(paramList_.getInt(i));
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
       }
       if (targetUid_ != 0) {
         output.writeUInt32(11, targetUid_);
@@ -186,6 +190,10 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(3, retcode_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < paramList_.size(); i++) {
@@ -199,10 +207,6 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
               .computeInt32SizeNoTag(dataSize);
         }
         paramListMemoizedSerializedSize = dataSize;
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
       }
       if (targetUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -232,12 +236,12 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.TryEnterHomeRspOuterClass.TryEnterHomeRsp other = (emu.grasscutter.net.proto.TryEnterHomeRspOuterClass.TryEnterHomeRsp) obj;
 
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getParamListList()
           .equals(other.getParamListList())) return false;
       if (getTargetUid()
           != other.getTargetUid()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -249,14 +253,14 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getParamListCount() > 0) {
         hash = (37 * hash) + PARAM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getParamListList().hashCode();
       }
       hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
       hash = (53 * hash) + getTargetUid();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -355,6 +359,10 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8499
+     * </pre>
+     *
      * Protobuf type {@code TryEnterHomeRsp}
      */
     public static final class Builder extends
@@ -388,9 +396,9 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         paramList_ = emptyIntList();
         targetUid_ = 0;
-        retcode_ = 0;
         return this;
       }
 
@@ -425,14 +433,14 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.TryEnterHomeRspOuterClass.TryEnterHomeRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.retcode_ = retcode_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           paramList_.makeImmutable();
           result.paramList_ = paramList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.targetUid_ = targetUid_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
+          result.targetUid_ = targetUid_;
         }
       }
 
@@ -448,11 +456,14 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TryEnterHomeRspOuterClass.TryEnterHomeRsp other) {
         if (other == emu.grasscutter.net.proto.TryEnterHomeRspOuterClass.TryEnterHomeRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (!other.paramList_.isEmpty()) {
           if (paramList_.isEmpty()) {
             paramList_ = other.paramList_;
             paramList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureParamListIsMutable();
             paramList_.addAll(other.paramList_);
@@ -461,9 +472,6 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
         }
         if (other.getTargetUid() != 0) {
           setTargetUid(other.getTargetUid());
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -489,13 +497,18 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 24: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 24
+              case 48: {
                 int v = input.readUInt32();
                 ensureParamListIsMutable();
                 paramList_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureParamListIsMutable();
@@ -504,15 +517,10 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
-              case 56: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
+              } // case 50
               case 88: {
                 targetUid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 88
               default: {
@@ -532,15 +540,47 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
       private void ensureParamListIsMutable() {
         if (!paramList_.isModifiable()) {
           paramList_ = makeMutableCopy(paramList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 param_list = 4;</code>
+       * <code>repeated uint32 param_list = 6;</code>
        * @return A list containing the paramList.
        */
       public java.util.List<java.lang.Integer>
@@ -549,14 +589,14 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
         return paramList_;
       }
       /**
-       * <code>repeated uint32 param_list = 4;</code>
+       * <code>repeated uint32 param_list = 6;</code>
        * @return The count of paramList.
        */
       public int getParamListCount() {
         return paramList_.size();
       }
       /**
-       * <code>repeated uint32 param_list = 4;</code>
+       * <code>repeated uint32 param_list = 6;</code>
        * @param index The index of the element to return.
        * @return The paramList at the given index.
        */
@@ -564,7 +604,7 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
         return paramList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 param_list = 4;</code>
+       * <code>repeated uint32 param_list = 6;</code>
        * @param index The index to set the value at.
        * @param value The paramList to set.
        * @return This builder for chaining.
@@ -574,12 +614,12 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
 
         ensureParamListIsMutable();
         paramList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 4;</code>
+       * <code>repeated uint32 param_list = 6;</code>
        * @param value The paramList to add.
        * @return This builder for chaining.
        */
@@ -587,12 +627,12 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
 
         ensureParamListIsMutable();
         paramList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 4;</code>
+       * <code>repeated uint32 param_list = 6;</code>
        * @param values The paramList to add.
        * @return This builder for chaining.
        */
@@ -601,17 +641,17 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
         ensureParamListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, paramList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 4;</code>
+       * <code>repeated uint32 param_list = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
         paramList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -633,7 +673,7 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
       public Builder setTargetUid(int value) {
 
         targetUid_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -642,40 +682,8 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        targetUid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 7;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 7;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
+        targetUid_ = 0;
         onChanged();
         return this;
       }
@@ -746,8 +754,8 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025TryEnterHomeRsp.proto\"J\n\017TryEnterHomeR" +
-      "sp\022\022\n\nparam_list\030\004 \003(\r\022\022\n\ntarget_uid\030\013 \001" +
-      "(\r\022\017\n\007retcode\030\007 \001(\005B\033\n\031emu.grasscutter.n" +
+      "sp\022\017\n\007retcode\030\003 \001(\005\022\022\n\nparam_list\030\006 \003(\r\022" +
+      "\022\n\ntarget_uid\030\013 \001(\rB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -759,7 +767,7 @@ public final class TryEnterHomeRspOuterClass extends com.google.protobuf.Generat
     internal_static_TryEnterHomeRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TryEnterHomeRsp_descriptor,
-        new java.lang.String[] { "ParamList", "TargetUid", "Retcode", });
+        new java.lang.String[] { "Retcode", "ParamList", "TargetUid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

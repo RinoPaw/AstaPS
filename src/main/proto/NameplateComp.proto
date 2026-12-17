@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "_CurrentPhase.proto";
 
 message NameplateComp {
-  repeated int32 HEMLPIJAGIL = 1;
-  repeated _CurrentPhase KBNICINGGBH = 2;
+  repeated int32 JBMNAEGHBMF = 1;
+  repeated _CurrentPhase GJDAFMEEKOO = 2;
 }

@@ -31,7 +31,7 @@ public final class AbilityActionSetRandomOverrideMapValueOuterClass extends com.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float random_value = 1;</code>
+     * <code>float random_value = 14;</code>
      * @return The randomValue.
      */
     float getRandomValue();
@@ -78,10 +78,10 @@ public final class AbilityActionSetRandomOverrideMapValueOuterClass extends com.
               emu.grasscutter.net.proto.AbilityActionSetRandomOverrideMapValueOuterClass.AbilityActionSetRandomOverrideMapValue.class, emu.grasscutter.net.proto.AbilityActionSetRandomOverrideMapValueOuterClass.AbilityActionSetRandomOverrideMapValue.Builder.class);
     }
 
-    public static final int RANDOM_VALUE_FIELD_NUMBER = 1;
+    public static final int RANDOM_VALUE_FIELD_NUMBER = 14;
     private float randomValue_ = 0F;
     /**
-     * <code>float random_value = 1;</code>
+     * <code>float random_value = 14;</code>
      * @return The randomValue.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class AbilityActionSetRandomOverrideMapValueOuterClass extends com.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (java.lang.Float.floatToRawIntBits(randomValue_) != 0) {
-        output.writeFloat(1, randomValue_);
+        output.writeFloat(14, randomValue_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class AbilityActionSetRandomOverrideMapValueOuterClass extends com.
       int size = 0;
       if (java.lang.Float.floatToRawIntBits(randomValue_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1, randomValue_);
+          .computeFloatSize(14, randomValue_);
       }
       return size;
     }
@@ -364,11 +364,11 @@ public final class AbilityActionSetRandomOverrideMapValueOuterClass extends com.
               case 0:
                 done = true;
                 break;
-              case 13: {
+              case 117: {
                 randomValue_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 13
+              } // case 117
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -388,7 +388,7 @@ public final class AbilityActionSetRandomOverrideMapValueOuterClass extends com.
 
       private float randomValue_ ;
       /**
-       * <code>float random_value = 1;</code>
+       * <code>float random_value = 14;</code>
        * @return The randomValue.
        */
       @java.lang.Override
@@ -396,7 +396,7 @@ public final class AbilityActionSetRandomOverrideMapValueOuterClass extends com.
         return randomValue_;
       }
       /**
-       * <code>float random_value = 1;</code>
+       * <code>float random_value = 14;</code>
        * @param value The randomValue to set.
        * @return This builder for chaining.
        */
@@ -408,7 +408,7 @@ public final class AbilityActionSetRandomOverrideMapValueOuterClass extends com.
         return this;
       }
       /**
-       * <code>float random_value = 1;</code>
+       * <code>float random_value = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearRandomValue() {
@@ -485,7 +485,7 @@ public final class AbilityActionSetRandomOverrideMapValueOuterClass extends com.
     java.lang.String[] descriptorData = {
       "\n,AbilityActionSetRandomOverrideMapValue" +
       ".proto\">\n&AbilityActionSetRandomOverride" +
-      "MapValue\022\024\n\014random_value\030\001 \001(\002B\033\n\031emu.gr" +
+      "MapValue\022\024\n\014random_value\030\016 \001(\002B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

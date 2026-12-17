@@ -31,79 +31,79 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
-     * @return Whether the hGLPHFNBEDC field is set.
+     * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
+     * @return Whether the nAAOEPBOEBI field is set.
      */
-    boolean hasHGLPHFNBEDC();
+    boolean hasNAAOEPBOEBI();
     /**
-     * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
-     * @return The hGLPHFNBEDC.
+     * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
+     * @return The nAAOEPBOEBI.
      */
-    emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB getHGLPHFNBEDC();
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getNAAOEPBOEBI();
     /**
-     * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
+     * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
      */
-    emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENBOrBuilder getHGLPHFNBEDCOrBuilder();
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getNAAOEPBOEBIOrBuilder();
 
     /**
-     * <code>._AutochessRecordSocialBrief best_record = 9;</code>
-     * @return Whether the bestRecord field is set.
-     */
-    boolean hasBestRecord();
-    /**
-     * <code>._AutochessRecordSocialBrief best_record = 9;</code>
-     * @return The bestRecord.
-     */
-    emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief getBestRecord();
-    /**
-     * <code>._AutochessRecordSocialBrief best_record = 9;</code>
-     */
-    emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder getBestRecordOrBuilder();
-
-    /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief> 
         getRecordListList();
     /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief getRecordList(int index);
     /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     int getRecordListCount();
     /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> 
         getRecordListOrBuilderList();
     /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder getRecordListOrBuilder(
         int index);
 
     /**
-     * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-     * @return Whether the oNNMHEPKCIL field is set.
+     * <code>uint32 NHACJJOFMJM = 4;</code>
+     * @return The nHACJJOFMJM.
      */
-    boolean hasONNMHEPKCIL();
-    /**
-     * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-     * @return The oNNMHEPKCIL.
-     */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getONNMHEPKCIL();
-    /**
-     * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-     */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getONNMHEPKCILOrBuilder();
+    int getNHACJJOFMJM();
 
     /**
-     * <code>uint32 JMGKOJGILKC = 20002;</code>
-     * @return The jMGKOJGILKC.
+     * <code>._AutochessRecordSocialBrief best_record = 8;</code>
+     * @return Whether the bestRecord field is set.
      */
-    int getJMGKOJGILKC();
+    boolean hasBestRecord();
+    /**
+     * <code>._AutochessRecordSocialBrief best_record = 8;</code>
+     * @return The bestRecord.
+     */
+    emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief getBestRecord();
+    /**
+     * <code>._AutochessRecordSocialBrief best_record = 8;</code>
+     */
+    emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder getBestRecordOrBuilder();
+
+    /**
+     * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+     * @return Whether the cGILGBIDDCO field is set.
+     */
+    boolean hasCGILGBIDDCO();
+    /**
+     * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+     * @return The cGILGBIDDCO.
+     */
+    emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC getCGILGBIDDCO();
+    /**
+     * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+     */
+    emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKCOrBuilder getCGILGBIDDCOOrBuilder();
   }
   /**
    * Protobuf type {@code _AutochessLevelInfo}
@@ -149,70 +149,44 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
-    public static final int HGLPHFNBEDC_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB hGLPHFNBEDC_;
+    public static final int NAAOEPBOEBI_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair nAAOEPBOEBI_;
     /**
-     * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
-     * @return Whether the hGLPHFNBEDC field is set.
+     * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
+     * @return Whether the nAAOEPBOEBI field is set.
      */
     @java.lang.Override
-    public boolean hasHGLPHFNBEDC() {
+    public boolean hasNAAOEPBOEBI() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
-     * @return The hGLPHFNBEDC.
+     * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
+     * @return The nAAOEPBOEBI.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB getHGLPHFNBEDC() {
-      return hGLPHFNBEDC_ == null ? emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.getDefaultInstance() : hGLPHFNBEDC_;
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getNAAOEPBOEBI() {
+      return nAAOEPBOEBI_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : nAAOEPBOEBI_;
     }
     /**
-     * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
+     * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENBOrBuilder getHGLPHFNBEDCOrBuilder() {
-      return hGLPHFNBEDC_ == null ? emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.getDefaultInstance() : hGLPHFNBEDC_;
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getNAAOEPBOEBIOrBuilder() {
+      return nAAOEPBOEBI_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : nAAOEPBOEBI_;
     }
 
-    public static final int BEST_RECORD_FIELD_NUMBER = 9;
-    private emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief bestRecord_;
-    /**
-     * <code>._AutochessRecordSocialBrief best_record = 9;</code>
-     * @return Whether the bestRecord field is set.
-     */
-    @java.lang.Override
-    public boolean hasBestRecord() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>._AutochessRecordSocialBrief best_record = 9;</code>
-     * @return The bestRecord.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief getBestRecord() {
-      return bestRecord_ == null ? emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.getDefaultInstance() : bestRecord_;
-    }
-    /**
-     * <code>._AutochessRecordSocialBrief best_record = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder getBestRecordOrBuilder() {
-      return bestRecord_ == null ? emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.getDefaultInstance() : bestRecord_;
-    }
-
-    public static final int RECORD_LIST_FIELD_NUMBER = 10;
+    public static final int RECORD_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief> recordList_;
     /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief> getRecordListList() {
       return recordList_;
     }
     /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> 
@@ -220,21 +194,21 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       return recordList_;
     }
     /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     @java.lang.Override
     public int getRecordListCount() {
       return recordList_.size();
     }
     /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief getRecordList(int index) {
       return recordList_.get(index);
     }
     /**
-     * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
+     * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder getRecordListOrBuilder(
@@ -242,41 +216,67 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       return recordList_.get(index);
     }
 
-    public static final int ONNMHEPKCIL_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair oNNMHEPKCIL_;
+    public static final int NHACJJOFMJM_FIELD_NUMBER = 4;
+    private int nHACJJOFMJM_ = 0;
     /**
-     * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-     * @return Whether the oNNMHEPKCIL field is set.
+     * <code>uint32 NHACJJOFMJM = 4;</code>
+     * @return The nHACJJOFMJM.
      */
     @java.lang.Override
-    public boolean hasONNMHEPKCIL() {
+    public int getNHACJJOFMJM() {
+      return nHACJJOFMJM_;
+    }
+
+    public static final int BEST_RECORD_FIELD_NUMBER = 8;
+    private emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief bestRecord_;
+    /**
+     * <code>._AutochessRecordSocialBrief best_record = 8;</code>
+     * @return Whether the bestRecord field is set.
+     */
+    @java.lang.Override
+    public boolean hasBestRecord() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>._AutochessRecordSocialBrief best_record = 8;</code>
+     * @return The bestRecord.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief getBestRecord() {
+      return bestRecord_ == null ? emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.getDefaultInstance() : bestRecord_;
+    }
+    /**
+     * <code>._AutochessRecordSocialBrief best_record = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder getBestRecordOrBuilder() {
+      return bestRecord_ == null ? emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.getDefaultInstance() : bestRecord_;
+    }
+
+    public static final int CGILGBIDDCO_FIELD_NUMBER = 10;
+    private emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC cGILGBIDDCO_;
+    /**
+     * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+     * @return Whether the cGILGBIDDCO field is set.
+     */
+    @java.lang.Override
+    public boolean hasCGILGBIDDCO() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-     * @return The oNNMHEPKCIL.
+     * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+     * @return The cGILGBIDDCO.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getONNMHEPKCIL() {
-      return oNNMHEPKCIL_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : oNNMHEPKCIL_;
+    public emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC getCGILGBIDDCO() {
+      return cGILGBIDDCO_ == null ? emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.getDefaultInstance() : cGILGBIDDCO_;
     }
     /**
-     * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
+     * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getONNMHEPKCILOrBuilder() {
-      return oNNMHEPKCIL_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : oNNMHEPKCIL_;
-    }
-
-    public static final int JMGKOJGILKC_FIELD_NUMBER = 20002;
-    private int jMGKOJGILKC_ = 0;
-    /**
-     * <code>uint32 JMGKOJGILKC = 20002;</code>
-     * @return The jMGKOJGILKC.
-     */
-    @java.lang.Override
-    public int getJMGKOJGILKC() {
-      return jMGKOJGILKC_;
+    public emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKCOrBuilder getCGILGBIDDCOOrBuilder() {
+      return cGILGBIDDCO_ == null ? emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.getDefaultInstance() : cGILGBIDDCO_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -293,28 +293,28 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(9, getBestRecord());
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(2, getNAAOEPBOEBI());
       }
       for (int i = 0; i < recordList_.size(); i++) {
-        output.writeMessage(10, recordList_.get(i));
+        output.writeMessage(3, recordList_.get(i));
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getHGLPHFNBEDC());
+      if (nHACJJOFMJM_ != 0) {
+        output.writeUInt32(4, nHACJJOFMJM_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(8, getBestRecord());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(20001, getONNMHEPKCIL());
-      }
-      if (jMGKOJGILKC_ != 0) {
-        output.writeUInt32(20002, jMGKOJGILKC_);
+        output.writeMessage(10, getCGILGBIDDCO());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getBestRecord());
+          .computeMessageSize(2, getNAAOEPBOEBI());
       }
 
           {
@@ -325,17 +325,17 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
             }
             size += 1 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (nHACJJOFMJM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getHGLPHFNBEDC());
+          .computeUInt32Size(4, nHACJJOFMJM_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(8, getBestRecord());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getONNMHEPKCIL());
-      }
-      if (jMGKOJGILKC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, jMGKOJGILKC_);
+          .computeMessageSize(10, getCGILGBIDDCO());
       }
       return size;
     }
@@ -361,25 +361,25 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       }
       emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo other = (emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo) obj;
 
-      if (hasHGLPHFNBEDC() != other.hasHGLPHFNBEDC()) return false;
-      if (hasHGLPHFNBEDC()) {
-        if (!getHGLPHFNBEDC()
-            .equals(other.getHGLPHFNBEDC())) return false;
+      if (hasNAAOEPBOEBI() != other.hasNAAOEPBOEBI()) return false;
+      if (hasNAAOEPBOEBI()) {
+        if (!getNAAOEPBOEBI()
+            .equals(other.getNAAOEPBOEBI())) return false;
       }
+      if (!getRecordListList()
+          .equals(other.getRecordListList())) return false;
+      if (getNHACJJOFMJM()
+          != other.getNHACJJOFMJM()) return false;
       if (hasBestRecord() != other.hasBestRecord()) return false;
       if (hasBestRecord()) {
         if (!getBestRecord()
             .equals(other.getBestRecord())) return false;
       }
-      if (!getRecordListList()
-          .equals(other.getRecordListList())) return false;
-      if (hasONNMHEPKCIL() != other.hasONNMHEPKCIL()) return false;
-      if (hasONNMHEPKCIL()) {
-        if (!getONNMHEPKCIL()
-            .equals(other.getONNMHEPKCIL())) return false;
+      if (hasCGILGBIDDCO() != other.hasCGILGBIDDCO()) return false;
+      if (hasCGILGBIDDCO()) {
+        if (!getCGILGBIDDCO()
+            .equals(other.getCGILGBIDDCO())) return false;
       }
-      if (getJMGKOJGILKC()
-          != other.getJMGKOJGILKC()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -391,24 +391,24 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasHGLPHFNBEDC()) {
-        hash = (37 * hash) + HGLPHFNBEDC_FIELD_NUMBER;
-        hash = (53 * hash) + getHGLPHFNBEDC().hashCode();
-      }
-      if (hasBestRecord()) {
-        hash = (37 * hash) + BEST_RECORD_FIELD_NUMBER;
-        hash = (53 * hash) + getBestRecord().hashCode();
+      if (hasNAAOEPBOEBI()) {
+        hash = (37 * hash) + NAAOEPBOEBI_FIELD_NUMBER;
+        hash = (53 * hash) + getNAAOEPBOEBI().hashCode();
       }
       if (getRecordListCount() > 0) {
         hash = (37 * hash) + RECORD_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getRecordListList().hashCode();
       }
-      if (hasONNMHEPKCIL()) {
-        hash = (37 * hash) + ONNMHEPKCIL_FIELD_NUMBER;
-        hash = (53 * hash) + getONNMHEPKCIL().hashCode();
+      hash = (37 * hash) + NHACJJOFMJM_FIELD_NUMBER;
+      hash = (53 * hash) + getNHACJJOFMJM();
+      if (hasBestRecord()) {
+        hash = (37 * hash) + BEST_RECORD_FIELD_NUMBER;
+        hash = (53 * hash) + getBestRecord().hashCode();
       }
-      hash = (37 * hash) + JMGKOJGILKC_FIELD_NUMBER;
-      hash = (53 * hash) + getJMGKOJGILKC();
+      if (hasCGILGBIDDCO()) {
+        hash = (37 * hash) + CGILGBIDDCO_FIELD_NUMBER;
+        hash = (53 * hash) + getCGILGBIDDCO().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -539,25 +539,20 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetHGLPHFNBEDCFieldBuilder();
-          internalGetBestRecordFieldBuilder();
+          internalGetNAAOEPBOEBIFieldBuilder();
           internalGetRecordListFieldBuilder();
-          internalGetONNMHEPKCILFieldBuilder();
+          internalGetBestRecordFieldBuilder();
+          internalGetCGILGBIDDCOFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hGLPHFNBEDC_ = null;
-        if (hGLPHFNBEDCBuilder_ != null) {
-          hGLPHFNBEDCBuilder_.dispose();
-          hGLPHFNBEDCBuilder_ = null;
-        }
-        bestRecord_ = null;
-        if (bestRecordBuilder_ != null) {
-          bestRecordBuilder_.dispose();
-          bestRecordBuilder_ = null;
+        nAAOEPBOEBI_ = null;
+        if (nAAOEPBOEBIBuilder_ != null) {
+          nAAOEPBOEBIBuilder_.dispose();
+          nAAOEPBOEBIBuilder_ = null;
         }
         if (recordListBuilder_ == null) {
           recordList_ = java.util.Collections.emptyList();
@@ -565,13 +560,18 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
           recordList_ = null;
           recordListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        oNNMHEPKCIL_ = null;
-        if (oNNMHEPKCILBuilder_ != null) {
-          oNNMHEPKCILBuilder_.dispose();
-          oNNMHEPKCILBuilder_ = null;
+        bitField0_ = (bitField0_ & ~0x00000002);
+        nHACJJOFMJM_ = 0;
+        bestRecord_ = null;
+        if (bestRecordBuilder_ != null) {
+          bestRecordBuilder_.dispose();
+          bestRecordBuilder_ = null;
         }
-        jMGKOJGILKC_ = 0;
+        cGILGBIDDCO_ = null;
+        if (cGILGBIDDCOBuilder_ != null) {
+          cGILGBIDDCOBuilder_.dispose();
+          cGILGBIDDCOBuilder_ = null;
+        }
         return this;
       }
 
@@ -606,9 +606,9 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo result) {
         if (recordListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             recordList_ = java.util.Collections.unmodifiableList(recordList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.recordList_ = recordList_;
         } else {
@@ -620,25 +620,25 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.hGLPHFNBEDC_ = hGLPHFNBEDCBuilder_ == null
-              ? hGLPHFNBEDC_
-              : hGLPHFNBEDCBuilder_.build();
+          result.nAAOEPBOEBI_ = nAAOEPBOEBIBuilder_ == null
+              ? nAAOEPBOEBI_
+              : nAAOEPBOEBIBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.nHACJJOFMJM_ = nHACJJOFMJM_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.bestRecord_ = bestRecordBuilder_ == null
               ? bestRecord_
               : bestRecordBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.oNNMHEPKCIL_ = oNNMHEPKCILBuilder_ == null
-              ? oNNMHEPKCIL_
-              : oNNMHEPKCILBuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.jMGKOJGILKC_ = jMGKOJGILKC_;
+          result.cGILGBIDDCO_ = cGILGBIDDCOBuilder_ == null
+              ? cGILGBIDDCO_
+              : cGILGBIDDCOBuilder_.build();
+          to_bitField0_ |= 0x00000004;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -655,17 +655,14 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo other) {
         if (other == emu.grasscutter.net.proto.AutochessLevelInfo._AutochessLevelInfo.getDefaultInstance()) return this;
-        if (other.hasHGLPHFNBEDC()) {
-          mergeHGLPHFNBEDC(other.getHGLPHFNBEDC());
-        }
-        if (other.hasBestRecord()) {
-          mergeBestRecord(other.getBestRecord());
+        if (other.hasNAAOEPBOEBI()) {
+          mergeNAAOEPBOEBI(other.getNAAOEPBOEBI());
         }
         if (recordListBuilder_ == null) {
           if (!other.recordList_.isEmpty()) {
             if (recordList_.isEmpty()) {
               recordList_ = other.recordList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureRecordListIsMutable();
               recordList_.addAll(other.recordList_);
@@ -678,7 +675,7 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
               recordListBuilder_.dispose();
               recordListBuilder_ = null;
               recordList_ = other.recordList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
               recordListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetRecordListFieldBuilder() : null;
@@ -687,11 +684,14 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
             }
           }
         }
-        if (other.hasONNMHEPKCIL()) {
-          mergeONNMHEPKCIL(other.getONNMHEPKCIL());
+        if (other.getNHACJJOFMJM() != 0) {
+          setNHACJJOFMJM(other.getNHACJJOFMJM());
         }
-        if (other.getJMGKOJGILKC() != 0) {
-          setJMGKOJGILKC(other.getJMGKOJGILKC());
+        if (other.hasBestRecord()) {
+          mergeBestRecord(other.getBestRecord());
+        }
+        if (other.hasCGILGBIDDCO()) {
+          mergeCGILGBIDDCO(other.getCGILGBIDDCO());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -717,14 +717,14 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 74: {
+              case 18: {
                 input.readMessage(
-                    internalGetBestRecordFieldBuilder().getBuilder(),
+                    internalGetNAAOEPBOEBIFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 74
-              case 82: {
+              } // case 18
+              case 26: {
                 emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.parser(),
@@ -736,26 +736,26 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
                   recordListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 160002: {
-                input.readMessage(
-                    internalGetHGLPHFNBEDCFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
+              } // case 26
+              case 32: {
+                nHACJJOFMJM_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 160002
-              case 160010: {
+              } // case 32
+              case 66: {
                 input.readMessage(
-                    internalGetONNMHEPKCILFieldBuilder().getBuilder(),
+                    internalGetBestRecordFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160010
-              case 160016: {
-                jMGKOJGILKC_ = input.readUInt32();
+              } // case 66
+              case 82: {
+                input.readMessage(
+                    internalGetCGILGBIDDCOFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160016
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -773,137 +773,403 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB hGLPHFNBEDC_;
+      private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair nAAOEPBOEBI_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB, emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.Builder, emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENBOrBuilder> hGLPHFNBEDCBuilder_;
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> nAAOEPBOEBIBuilder_;
       /**
-       * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
-       * @return Whether the hGLPHFNBEDC field is set.
+       * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
+       * @return Whether the nAAOEPBOEBI field is set.
        */
-      public boolean hasHGLPHFNBEDC() {
+      public boolean hasNAAOEPBOEBI() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
-       * @return The hGLPHFNBEDC.
+       * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
+       * @return The nAAOEPBOEBI.
        */
-      public emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB getHGLPHFNBEDC() {
-        if (hGLPHFNBEDCBuilder_ == null) {
-          return hGLPHFNBEDC_ == null ? emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.getDefaultInstance() : hGLPHFNBEDC_;
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getNAAOEPBOEBI() {
+        if (nAAOEPBOEBIBuilder_ == null) {
+          return nAAOEPBOEBI_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : nAAOEPBOEBI_;
         } else {
-          return hGLPHFNBEDCBuilder_.getMessage();
+          return nAAOEPBOEBIBuilder_.getMessage();
         }
       }
       /**
-       * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
+       * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
        */
-      public Builder setHGLPHFNBEDC(emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB value) {
-        if (hGLPHFNBEDCBuilder_ == null) {
+      public Builder setNAAOEPBOEBI(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (nAAOEPBOEBIBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          hGLPHFNBEDC_ = value;
+          nAAOEPBOEBI_ = value;
         } else {
-          hGLPHFNBEDCBuilder_.setMessage(value);
+          nAAOEPBOEBIBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
+       * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
        */
-      public Builder setHGLPHFNBEDC(
-          emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.Builder builderForValue) {
-        if (hGLPHFNBEDCBuilder_ == null) {
-          hGLPHFNBEDC_ = builderForValue.build();
+      public Builder setNAAOEPBOEBI(
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (nAAOEPBOEBIBuilder_ == null) {
+          nAAOEPBOEBI_ = builderForValue.build();
         } else {
-          hGLPHFNBEDCBuilder_.setMessage(builderForValue.build());
+          nAAOEPBOEBIBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
+       * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
        */
-      public Builder mergeHGLPHFNBEDC(emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB value) {
-        if (hGLPHFNBEDCBuilder_ == null) {
+      public Builder mergeNAAOEPBOEBI(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (nAAOEPBOEBIBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            hGLPHFNBEDC_ != null &&
-            hGLPHFNBEDC_ != emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.getDefaultInstance()) {
-            getHGLPHFNBEDCBuilder().mergeFrom(value);
+            nAAOEPBOEBI_ != null &&
+            nAAOEPBOEBI_ != emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance()) {
+            getNAAOEPBOEBIBuilder().mergeFrom(value);
           } else {
-            hGLPHFNBEDC_ = value;
+            nAAOEPBOEBI_ = value;
           }
         } else {
-          hGLPHFNBEDCBuilder_.mergeFrom(value);
+          nAAOEPBOEBIBuilder_.mergeFrom(value);
         }
-        if (hGLPHFNBEDC_ != null) {
+        if (nAAOEPBOEBI_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
+       * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
        */
-      public Builder clearHGLPHFNBEDC() {
+      public Builder clearNAAOEPBOEBI() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        hGLPHFNBEDC_ = null;
-        if (hGLPHFNBEDCBuilder_ != null) {
-          hGLPHFNBEDCBuilder_.dispose();
-          hGLPHFNBEDCBuilder_ = null;
+        nAAOEPBOEBI_ = null;
+        if (nAAOEPBOEBIBuilder_ != null) {
+          nAAOEPBOEBIBuilder_.dispose();
+          nAAOEPBOEBIBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
+       * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
        */
-      public emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.Builder getHGLPHFNBEDCBuilder() {
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getNAAOEPBOEBIBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetHGLPHFNBEDCFieldBuilder().getBuilder();
+        return internalGetNAAOEPBOEBIFieldBuilder().getBuilder();
       }
       /**
-       * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
+       * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
        */
-      public emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENBOrBuilder getHGLPHFNBEDCOrBuilder() {
-        if (hGLPHFNBEDCBuilder_ != null) {
-          return hGLPHFNBEDCBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getNAAOEPBOEBIOrBuilder() {
+        if (nAAOEPBOEBIBuilder_ != null) {
+          return nAAOEPBOEBIBuilder_.getMessageOrBuilder();
         } else {
-          return hGLPHFNBEDC_ == null ?
-              emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.getDefaultInstance() : hGLPHFNBEDC_;
+          return nAAOEPBOEBI_ == null ?
+              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : nAAOEPBOEBI_;
         }
       }
       /**
-       * <code>.KLCNKCBIENB HGLPHFNBEDC = 20000;</code>
+       * <code>.Uint32Pair NAAOEPBOEBI = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB, emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.Builder, emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENBOrBuilder> 
-          internalGetHGLPHFNBEDCFieldBuilder() {
-        if (hGLPHFNBEDCBuilder_ == null) {
-          hGLPHFNBEDCBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB, emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENB.Builder, emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.KLCNKCBIENBOrBuilder>(
-                  getHGLPHFNBEDC(),
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+          internalGetNAAOEPBOEBIFieldBuilder() {
+        if (nAAOEPBOEBIBuilder_ == null) {
+          nAAOEPBOEBIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
+                  getNAAOEPBOEBI(),
                   getParentForChildren(),
                   isClean());
-          hGLPHFNBEDC_ = null;
+          nAAOEPBOEBI_ = null;
         }
-        return hGLPHFNBEDCBuilder_;
+        return nAAOEPBOEBIBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief> recordList_ =
+        java.util.Collections.emptyList();
+      private void ensureRecordListIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          recordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief>(recordList_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> recordListBuilder_;
+
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief> getRecordListList() {
+        if (recordListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(recordList_);
+        } else {
+          return recordListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public int getRecordListCount() {
+        if (recordListBuilder_ == null) {
+          return recordList_.size();
+        } else {
+          return recordListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief getRecordList(int index) {
+        if (recordListBuilder_ == null) {
+          return recordList_.get(index);
+        } else {
+          return recordListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public Builder setRecordList(
+          int index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief value) {
+        if (recordListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureRecordListIsMutable();
+          recordList_.set(index, value);
+          onChanged();
+        } else {
+          recordListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public Builder setRecordList(
+          int index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder builderForValue) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
+          recordList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          recordListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public Builder addRecordList(emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief value) {
+        if (recordListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureRecordListIsMutable();
+          recordList_.add(value);
+          onChanged();
+        } else {
+          recordListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public Builder addRecordList(
+          int index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief value) {
+        if (recordListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureRecordListIsMutable();
+          recordList_.add(index, value);
+          onChanged();
+        } else {
+          recordListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public Builder addRecordList(
+          emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder builderForValue) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
+          recordList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          recordListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public Builder addRecordList(
+          int index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder builderForValue) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
+          recordList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          recordListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public Builder addAllRecordList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief> values) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, recordList_);
+          onChanged();
+        } else {
+          recordListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public Builder clearRecordList() {
+        if (recordListBuilder_ == null) {
+          recordList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          recordListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public Builder removeRecordList(int index) {
+        if (recordListBuilder_ == null) {
+          ensureRecordListIsMutable();
+          recordList_.remove(index);
+          onChanged();
+        } else {
+          recordListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder getRecordListBuilder(
+          int index) {
+        return internalGetRecordListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder getRecordListOrBuilder(
+          int index) {
+        if (recordListBuilder_ == null) {
+          return recordList_.get(index);  } else {
+          return recordListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> 
+           getRecordListOrBuilderList() {
+        if (recordListBuilder_ != null) {
+          return recordListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(recordList_);
+        }
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder addRecordListBuilder() {
+        return internalGetRecordListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder addRecordListBuilder(
+          int index) {
+        return internalGetRecordListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._AutochessRecordSocialBrief record_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder> 
+           getRecordListBuilderList() {
+        return internalGetRecordListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> 
+          internalGetRecordListFieldBuilder() {
+        if (recordListBuilder_ == null) {
+          recordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder>(
+                  recordList_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          recordList_ = null;
+        }
+        return recordListBuilder_;
+      }
+
+      private int nHACJJOFMJM_ ;
+      /**
+       * <code>uint32 NHACJJOFMJM = 4;</code>
+       * @return The nHACJJOFMJM.
+       */
+      @java.lang.Override
+      public int getNHACJJOFMJM() {
+        return nHACJJOFMJM_;
+      }
+      /**
+       * <code>uint32 NHACJJOFMJM = 4;</code>
+       * @param value The nHACJJOFMJM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNHACJJOFMJM(int value) {
+
+        nHACJJOFMJM_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 NHACJJOFMJM = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNHACJJOFMJM() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        nHACJJOFMJM_ = 0;
+        onChanged();
+        return this;
       }
 
       private emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief bestRecord_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> bestRecordBuilder_;
       /**
-       * <code>._AutochessRecordSocialBrief best_record = 9;</code>
+       * <code>._AutochessRecordSocialBrief best_record = 8;</code>
        * @return Whether the bestRecord field is set.
        */
       public boolean hasBestRecord() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>._AutochessRecordSocialBrief best_record = 9;</code>
+       * <code>._AutochessRecordSocialBrief best_record = 8;</code>
        * @return The bestRecord.
        */
       public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief getBestRecord() {
@@ -914,7 +1180,7 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>._AutochessRecordSocialBrief best_record = 9;</code>
+       * <code>._AutochessRecordSocialBrief best_record = 8;</code>
        */
       public Builder setBestRecord(emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief value) {
         if (bestRecordBuilder_ == null) {
@@ -923,12 +1189,12 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
         } else {
           bestRecordBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>._AutochessRecordSocialBrief best_record = 9;</code>
+       * <code>._AutochessRecordSocialBrief best_record = 8;</code>
        */
       public Builder setBestRecord(
           emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder builderForValue) {
@@ -937,16 +1203,16 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
         } else {
           bestRecordBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>._AutochessRecordSocialBrief best_record = 9;</code>
+       * <code>._AutochessRecordSocialBrief best_record = 8;</code>
        */
       public Builder mergeBestRecord(emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief value) {
         if (bestRecordBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             bestRecord_ != null &&
             bestRecord_ != emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.getDefaultInstance()) {
             getBestRecordBuilder().mergeFrom(value);
@@ -957,16 +1223,16 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
           bestRecordBuilder_.mergeFrom(value);
         }
         if (bestRecord_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._AutochessRecordSocialBrief best_record = 9;</code>
+       * <code>._AutochessRecordSocialBrief best_record = 8;</code>
        */
       public Builder clearBestRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         bestRecord_ = null;
         if (bestRecordBuilder_ != null) {
           bestRecordBuilder_.dispose();
@@ -976,15 +1242,15 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._AutochessRecordSocialBrief best_record = 9;</code>
+       * <code>._AutochessRecordSocialBrief best_record = 8;</code>
        */
       public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder getBestRecordBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetBestRecordFieldBuilder().getBuilder();
       }
       /**
-       * <code>._AutochessRecordSocialBrief best_record = 9;</code>
+       * <code>._AutochessRecordSocialBrief best_record = 8;</code>
        */
       public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder getBestRecordOrBuilder() {
         if (bestRecordBuilder_ != null) {
@@ -995,7 +1261,7 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>._AutochessRecordSocialBrief best_record = 9;</code>
+       * <code>._AutochessRecordSocialBrief best_record = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> 
@@ -1011,389 +1277,123 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
         return bestRecordBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief> recordList_ =
-        java.util.Collections.emptyList();
-      private void ensureRecordListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          recordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief>(recordList_);
-          bitField0_ |= 0x00000004;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> recordListBuilder_;
-
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief> getRecordListList() {
-        if (recordListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(recordList_);
-        } else {
-          return recordListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public int getRecordListCount() {
-        if (recordListBuilder_ == null) {
-          return recordList_.size();
-        } else {
-          return recordListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief getRecordList(int index) {
-        if (recordListBuilder_ == null) {
-          return recordList_.get(index);
-        } else {
-          return recordListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public Builder setRecordList(
-          int index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief value) {
-        if (recordListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureRecordListIsMutable();
-          recordList_.set(index, value);
-          onChanged();
-        } else {
-          recordListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public Builder setRecordList(
-          int index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder builderForValue) {
-        if (recordListBuilder_ == null) {
-          ensureRecordListIsMutable();
-          recordList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          recordListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public Builder addRecordList(emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief value) {
-        if (recordListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureRecordListIsMutable();
-          recordList_.add(value);
-          onChanged();
-        } else {
-          recordListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public Builder addRecordList(
-          int index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief value) {
-        if (recordListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureRecordListIsMutable();
-          recordList_.add(index, value);
-          onChanged();
-        } else {
-          recordListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public Builder addRecordList(
-          emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder builderForValue) {
-        if (recordListBuilder_ == null) {
-          ensureRecordListIsMutable();
-          recordList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          recordListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public Builder addRecordList(
-          int index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder builderForValue) {
-        if (recordListBuilder_ == null) {
-          ensureRecordListIsMutable();
-          recordList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          recordListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public Builder addAllRecordList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief> values) {
-        if (recordListBuilder_ == null) {
-          ensureRecordListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, recordList_);
-          onChanged();
-        } else {
-          recordListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public Builder clearRecordList() {
-        if (recordListBuilder_ == null) {
-          recordList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-        } else {
-          recordListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public Builder removeRecordList(int index) {
-        if (recordListBuilder_ == null) {
-          ensureRecordListIsMutable();
-          recordList_.remove(index);
-          onChanged();
-        } else {
-          recordListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder getRecordListBuilder(
-          int index) {
-        return internalGetRecordListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder getRecordListOrBuilder(
-          int index) {
-        if (recordListBuilder_ == null) {
-          return recordList_.get(index);  } else {
-          return recordListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> 
-           getRecordListOrBuilderList() {
-        if (recordListBuilder_ != null) {
-          return recordListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(recordList_);
-        }
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder addRecordListBuilder() {
-        return internalGetRecordListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder addRecordListBuilder(
-          int index) {
-        return internalGetRecordListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._AutochessRecordSocialBrief record_list = 10;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder> 
-           getRecordListBuilderList() {
-        return internalGetRecordListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder> 
-          internalGetRecordListFieldBuilder() {
-        if (recordListBuilder_ == null) {
-          recordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBrief.Builder, emu.grasscutter.net.proto.AutochessRecordSocialBrief._AutochessRecordSocialBriefOrBuilder>(
-                  recordList_,
-                  ((bitField0_ & 0x00000004) != 0),
-                  getParentForChildren(),
-                  isClean());
-          recordList_ = null;
-        }
-        return recordListBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair oNNMHEPKCIL_;
+      private emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC cGILGBIDDCO_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> oNNMHEPKCILBuilder_;
+          emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC, emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.Builder, emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKCOrBuilder> cGILGBIDDCOBuilder_;
       /**
-       * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-       * @return Whether the oNNMHEPKCIL field is set.
+       * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+       * @return Whether the cGILGBIDDCO field is set.
        */
-      public boolean hasONNMHEPKCIL() {
-        return ((bitField0_ & 0x00000008) != 0);
+      public boolean hasCGILGBIDDCO() {
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-       * @return The oNNMHEPKCIL.
+       * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+       * @return The cGILGBIDDCO.
        */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getONNMHEPKCIL() {
-        if (oNNMHEPKCILBuilder_ == null) {
-          return oNNMHEPKCIL_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : oNNMHEPKCIL_;
+      public emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC getCGILGBIDDCO() {
+        if (cGILGBIDDCOBuilder_ == null) {
+          return cGILGBIDDCO_ == null ? emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.getDefaultInstance() : cGILGBIDDCO_;
         } else {
-          return oNNMHEPKCILBuilder_.getMessage();
+          return cGILGBIDDCOBuilder_.getMessage();
         }
       }
       /**
-       * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
+       * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
        */
-      public Builder setONNMHEPKCIL(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (oNNMHEPKCILBuilder_ == null) {
+      public Builder setCGILGBIDDCO(emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC value) {
+        if (cGILGBIDDCOBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          oNNMHEPKCIL_ = value;
+          cGILGBIDDCO_ = value;
         } else {
-          oNNMHEPKCILBuilder_.setMessage(value);
+          cGILGBIDDCOBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-       */
-      public Builder setONNMHEPKCIL(
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (oNNMHEPKCILBuilder_ == null) {
-          oNNMHEPKCIL_ = builderForValue.build();
-        } else {
-          oNNMHEPKCILBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-       */
-      public Builder mergeONNMHEPKCIL(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (oNNMHEPKCILBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            oNNMHEPKCIL_ != null &&
-            oNNMHEPKCIL_ != emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance()) {
-            getONNMHEPKCILBuilder().mergeFrom(value);
-          } else {
-            oNNMHEPKCIL_ = value;
-          }
-        } else {
-          oNNMHEPKCILBuilder_.mergeFrom(value);
-        }
-        if (oNNMHEPKCIL_ != null) {
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-       */
-      public Builder clearONNMHEPKCIL() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        oNNMHEPKCIL_ = null;
-        if (oNNMHEPKCILBuilder_ != null) {
-          oNNMHEPKCILBuilder_.dispose();
-          oNNMHEPKCILBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getONNMHEPKCILBuilder() {
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return internalGetONNMHEPKCILFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getONNMHEPKCILOrBuilder() {
-        if (oNNMHEPKCILBuilder_ != null) {
-          return oNNMHEPKCILBuilder_.getMessageOrBuilder();
-        } else {
-          return oNNMHEPKCIL_ == null ?
-              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : oNNMHEPKCIL_;
-        }
-      }
-      /**
-       * <code>.Uint32Pair ONNMHEPKCIL = 20001;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-          internalGetONNMHEPKCILFieldBuilder() {
-        if (oNNMHEPKCILBuilder_ == null) {
-          oNNMHEPKCILBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
-                  getONNMHEPKCIL(),
-                  getParentForChildren(),
-                  isClean());
-          oNNMHEPKCIL_ = null;
-        }
-        return oNNMHEPKCILBuilder_;
-      }
-
-      private int jMGKOJGILKC_ ;
-      /**
-       * <code>uint32 JMGKOJGILKC = 20002;</code>
-       * @return The jMGKOJGILKC.
-       */
-      @java.lang.Override
-      public int getJMGKOJGILKC() {
-        return jMGKOJGILKC_;
-      }
-      /**
-       * <code>uint32 JMGKOJGILKC = 20002;</code>
-       * @param value The jMGKOJGILKC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJMGKOJGILKC(int value) {
-
-        jMGKOJGILKC_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JMGKOJGILKC = 20002;</code>
-       * @return This builder for chaining.
+       * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
        */
-      public Builder clearJMGKOJGILKC() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        jMGKOJGILKC_ = 0;
+      public Builder setCGILGBIDDCO(
+          emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.Builder builderForValue) {
+        if (cGILGBIDDCOBuilder_ == null) {
+          cGILGBIDDCO_ = builderForValue.build();
+        } else {
+          cGILGBIDDCOBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+       */
+      public Builder mergeCGILGBIDDCO(emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC value) {
+        if (cGILGBIDDCOBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            cGILGBIDDCO_ != null &&
+            cGILGBIDDCO_ != emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.getDefaultInstance()) {
+            getCGILGBIDDCOBuilder().mergeFrom(value);
+          } else {
+            cGILGBIDDCO_ = value;
+          }
+        } else {
+          cGILGBIDDCOBuilder_.mergeFrom(value);
+        }
+        if (cGILGBIDDCO_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+       */
+      public Builder clearCGILGBIDDCO() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        cGILGBIDDCO_ = null;
+        if (cGILGBIDDCOBuilder_ != null) {
+          cGILGBIDDCOBuilder_.dispose();
+          cGILGBIDDCOBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+       */
+      public emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.Builder getCGILGBIDDCOBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetCGILGBIDDCOFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+       */
+      public emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKCOrBuilder getCGILGBIDDCOOrBuilder() {
+        if (cGILGBIDDCOBuilder_ != null) {
+          return cGILGBIDDCOBuilder_.getMessageOrBuilder();
+        } else {
+          return cGILGBIDDCO_ == null ?
+              emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.getDefaultInstance() : cGILGBIDDCO_;
+        }
+      }
+      /**
+       * <code>.LPJMEOOIPKC CGILGBIDDCO = 10;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC, emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.Builder, emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKCOrBuilder> 
+          internalGetCGILGBIDDCOFieldBuilder() {
+        if (cGILGBIDDCOBuilder_ == null) {
+          cGILGBIDDCOBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC, emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKC.Builder, emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.LPJMEOOIPKCOrBuilder>(
+                  getCGILGBIDDCO(),
+                  getParentForChildren(),
+                  isClean());
+          cGILGBIDDCO_ = null;
+        }
+        return cGILGBIDDCOBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_AutochessLevelInfo)
@@ -1461,20 +1461,20 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\031_AutochessLevelInfo.proto\032\021KLCNKCBIENB" +
+      "\n\031_AutochessLevelInfo.proto\032\021LPJMEOOIPKC" +
       ".proto\032\020Uint32Pair.proto\032!_AutochessReco" +
-      "rdSocialBrief.proto\"\333\001\n\023_AutochessLevelI" +
-      "nfo\022#\n\013HGLPHFNBEDC\030\240\234\001 \001(\0132\014.KLCNKCBIENB" +
-      "\0221\n\013best_record\030\t \001(\0132\034._AutochessRecord" +
-      "SocialBrief\0221\n\013record_list\030\n \003(\0132\034._Auto" +
-      "chessRecordSocialBrief\022\"\n\013ONNMHEPKCIL\030\241\234" +
-      "\001 \001(\0132\013.Uint32Pair\022\025\n\013JMGKOJGILKC\030\242\234\001 \001(" +
-      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "rdSocialBrief.proto\"\325\001\n\023_AutochessLevelI" +
+      "nfo\022 \n\013NAAOEPBOEBI\030\002 \001(\0132\013.Uint32Pair\0221\n" +
+      "\013record_list\030\003 \003(\0132\034._AutochessRecordSoc" +
+      "ialBrief\022\023\n\013NHACJJOFMJM\030\004 \001(\r\0221\n\013best_re" +
+      "cord\030\010 \001(\0132\034._AutochessRecordSocialBrief" +
+      "\022!\n\013CGILGBIDDCO\030\n \001(\0132\014.LPJMEOOIPKCB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.Uint32PairOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.AutochessRecordSocialBrief.getDescriptor(),
         });
@@ -1483,9 +1483,9 @@ public final class AutochessLevelInfo extends com.google.protobuf.GeneratedFile 
     internal_static__AutochessLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AutochessLevelInfo_descriptor,
-        new java.lang.String[] { "HGLPHFNBEDC", "BestRecord", "RecordList", "ONNMHEPKCIL", "JMGKOJGILKC", });
+        new java.lang.String[] { "NAAOEPBOEBI", "RecordList", "NHACJJOFMJM", "BestRecord", "CGILGBIDDCO", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.KLCNKCBIENBOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.LPJMEOOIPKCOuterClass.getDescriptor();
     emu.grasscutter.net.proto.Uint32PairOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AutochessRecordSocialBrief.getDescriptor();
   }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_EffigyChallengeV4RestartEndReasonOuterClass";
+
+enum _EffigyChallengeV4RestartEndReason {
+  _EffigyChallengeV4RestartEndReason_EFFIGY_CHALLENGE_V4_RESTART_END_REASON_NONE = 0;
+  _EffigyChallengeV4RestartEndReason_EFFIGY_CHALLENGE_V4_RESTART_END_REASON_TIMEOUT = 1;
+  _EffigyChallengeV4RestartEndReason_EFFIGY_CHALLENGE_V4_RESTART_END_REASON_REJECT = 2;
+}

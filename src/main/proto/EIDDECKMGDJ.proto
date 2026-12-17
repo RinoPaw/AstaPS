@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DJPHOHLKCKA.proto";
+
+message EIDDECKMGDJ {
+  uint32 stage = 4;
+  repeated DJPHOHLKCKA CJHPOEGBCLK = 7;
+  uint32 HOHNFKODMCO = 13;
+  uint32 level_id = 15;
+}

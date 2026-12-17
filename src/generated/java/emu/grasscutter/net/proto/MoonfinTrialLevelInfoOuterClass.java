@@ -31,16 +31,16 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 open_time = 2;</code>
-     * @return The openTime.
-     */
-    int getOpenTime();
-
-    /**
      * <code>uint32 best_record = 1;</code>
      * @return The bestRecord.
      */
     int getBestRecord();
+
+    /**
+     * <code>uint32 open_time = 2;</code>
+     * @return The openTime.
+     */
+    int getOpenTime();
   }
   /**
    * Protobuf type {@code MoonfinTrialLevelInfo}
@@ -84,17 +84,6 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.MoonfinTrialLevelInfoOuterClass.MoonfinTrialLevelInfo.class, emu.grasscutter.net.proto.MoonfinTrialLevelInfoOuterClass.MoonfinTrialLevelInfo.Builder.class);
     }
 
-    public static final int OPEN_TIME_FIELD_NUMBER = 2;
-    private int openTime_ = 0;
-    /**
-     * <code>uint32 open_time = 2;</code>
-     * @return The openTime.
-     */
-    @java.lang.Override
-    public int getOpenTime() {
-      return openTime_;
-    }
-
     public static final int BEST_RECORD_FIELD_NUMBER = 1;
     private int bestRecord_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public int getBestRecord() {
       return bestRecord_;
+    }
+
+    public static final int OPEN_TIME_FIELD_NUMBER = 2;
+    private int openTime_ = 0;
+    /**
+     * <code>uint32 open_time = 2;</code>
+     * @return The openTime.
+     */
+    @java.lang.Override
+    public int getOpenTime() {
+      return openTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.MoonfinTrialLevelInfoOuterClass.MoonfinTrialLevelInfo other = (emu.grasscutter.net.proto.MoonfinTrialLevelInfoOuterClass.MoonfinTrialLevelInfo) obj;
 
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (getBestRecord()
           != other.getBestRecord()) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + BEST_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + getBestRecord();
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        openTime_ = 0;
         bestRecord_ = 0;
+        openTime_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.MoonfinTrialLevelInfoOuterClass.MoonfinTrialLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.openTime_ = openTime_;
+          result.bestRecord_ = bestRecord_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.bestRecord_ = bestRecord_;
+          result.openTime_ = openTime_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MoonfinTrialLevelInfoOuterClass.MoonfinTrialLevelInfo other) {
         if (other == emu.grasscutter.net.proto.MoonfinTrialLevelInfoOuterClass.MoonfinTrialLevelInfo.getDefaultInstance()) return this;
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
-        }
         if (other.getBestRecord() != 0) {
           setBestRecord(other.getBestRecord());
+        }
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 bestRecord_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private int openTime_ ;
-      /**
-       * <code>uint32 open_time = 2;</code>
-       * @return The openTime.
-       */
-      @java.lang.Override
-      public int getOpenTime() {
-        return openTime_;
-      }
-      /**
-       * <code>uint32 open_time = 2;</code>
-       * @param value The openTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOpenTime(int value) {
-
-        openTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 open_time = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        openTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int bestRecord_ ;
       /**
        * <code>uint32 best_record = 1;</code>
@@ -473,7 +441,7 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
       public Builder setBestRecord(int value) {
 
         bestRecord_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearBestRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         bestRecord_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int openTime_ ;
+      /**
+       * <code>uint32 open_time = 2;</code>
+       * @return The openTime.
+       */
+      @java.lang.Override
+      public int getOpenTime() {
+        return openTime_;
+      }
+      /**
+       * <code>uint32 open_time = 2;</code>
+       * @param value The openTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOpenTime(int value) {
+
+        openTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 open_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOpenTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        openTime_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033MoonfinTrialLevelInfo.proto\"?\n\025Moonfin" +
-      "TrialLevelInfo\022\021\n\topen_time\030\002 \001(\r\022\023\n\013bes" +
-      "t_record\030\001 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "TrialLevelInfo\022\023\n\013best_record\030\001 \001(\r\022\021\n\to" +
+      "pen_time\030\002 \001(\rB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class MoonfinTrialLevelInfoOuterClass extends com.google.protobuf.G
     internal_static_MoonfinTrialLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MoonfinTrialLevelInfo_descriptor,
-        new java.lang.String[] { "OpenTime", "BestRecord", });
+        new java.lang.String[] { "BestRecord", "OpenTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

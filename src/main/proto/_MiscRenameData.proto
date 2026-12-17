@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_MiscRenameInfo.proto";
+
+message _MiscRenameData {
+  repeated _MiscRenameInfo _misc_rename_info_list = 12;
+}

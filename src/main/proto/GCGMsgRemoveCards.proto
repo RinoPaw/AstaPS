@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGReason.proto";
+import "GCGZoneType.proto";
+
+message GCGMsgRemoveCards {
+  repeated uint32 card_guid_list = 7;
+  uint32 controller_id = 10;
+  GCGReason reason = 11;
+  GCGZoneType zone = 14;
+}

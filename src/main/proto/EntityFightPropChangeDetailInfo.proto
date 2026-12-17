@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_DetailAbilityInfo.proto";
+import "_DetailBeyondInfo.proto";
+
+message EntityFightPropChangeDetailInfo {
+  oneof detail {
+    _DetailBeyondInfo detail_beyond_info = 12;
+    _DetailAbilityInfo detail_ability_info = 14;
+  }
+}

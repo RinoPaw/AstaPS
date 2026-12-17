@@ -31,6 +31,17 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>.GadgetBornType born_type = 1;</code>
+     * @return The enum numeric value on the wire for bornType.
+     */
+    int getBornTypeValue();
+    /**
+     * <code>.GadgetBornType born_type = 1;</code>
+     * @return The bornType.
+     */
+    emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType getBornType();
+
+    /**
      * <code>.CreateGadgetInfo.Chest chest = 2;</code>
      * @return Whether the chest field is set.
      */
@@ -44,17 +55,6 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
      * <code>.CreateGadgetInfo.Chest chest = 2;</code>
      */
     emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.ChestOrBuilder getChestOrBuilder();
-
-    /**
-     * <code>.GadgetBornType born_type = 1;</code>
-     * @return The enum numeric value on the wire for bornType.
-     */
-    int getBornTypeValue();
-    /**
-     * <code>.GadgetBornType born_type = 1;</code>
-     * @return The bornType.
-     */
-    emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType getBornType();
   }
   /**
    * Protobuf type {@code CreateGadgetInfo}
@@ -104,16 +104,16 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>bool is_show_cutscene = 2;</code>
-       * @return The isShowCutscene.
-       */
-      boolean getIsShowCutscene();
-
-      /**
        * <code>uint32 chest_drop_id = 1;</code>
        * @return The chestDropId.
        */
       int getChestDropId();
+
+      /**
+       * <code>bool is_show_cutscene = 2;</code>
+       * @return The isShowCutscene.
+       */
+      boolean getIsShowCutscene();
     }
     /**
      * Protobuf type {@code CreateGadgetInfo.Chest}
@@ -157,17 +157,6 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
                 emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest.class, emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest.Builder.class);
       }
 
-      public static final int IS_SHOW_CUTSCENE_FIELD_NUMBER = 2;
-      private boolean isShowCutscene_ = false;
-      /**
-       * <code>bool is_show_cutscene = 2;</code>
-       * @return The isShowCutscene.
-       */
-      @java.lang.Override
-      public boolean getIsShowCutscene() {
-        return isShowCutscene_;
-      }
-
       public static final int CHEST_DROP_ID_FIELD_NUMBER = 1;
       private int chestDropId_ = 0;
       /**
@@ -177,6 +166,17 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
       @java.lang.Override
       public int getChestDropId() {
         return chestDropId_;
+      }
+
+      public static final int IS_SHOW_CUTSCENE_FIELD_NUMBER = 2;
+      private boolean isShowCutscene_ = false;
+      /**
+       * <code>bool is_show_cutscene = 2;</code>
+       * @return The isShowCutscene.
+       */
+      @java.lang.Override
+      public boolean getIsShowCutscene() {
+        return isShowCutscene_;
       }
 
       private byte memoizedIsInitialized = -1;
@@ -235,10 +235,10 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
         }
         emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest other = (emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest) obj;
 
-        if (getIsShowCutscene()
-            != other.getIsShowCutscene()) return false;
         if (getChestDropId()
             != other.getChestDropId()) return false;
+        if (getIsShowCutscene()
+            != other.getIsShowCutscene()) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
         return true;
       }
@@ -250,11 +250,11 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
         }
         int hash = 41;
         hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + CHEST_DROP_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getChestDropId();
         hash = (37 * hash) + IS_SHOW_CUTSCENE_FIELD_NUMBER;
         hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
             getIsShowCutscene());
-        hash = (37 * hash) + CHEST_DROP_ID_FIELD_NUMBER;
-        hash = (53 * hash) + getChestDropId();
         hash = (29 * hash) + getUnknownFields().hashCode();
         memoizedHashCode = hash;
         return hash;
@@ -386,8 +386,8 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
-          isShowCutscene_ = false;
           chestDropId_ = 0;
+          isShowCutscene_ = false;
           return this;
         }
 
@@ -422,10 +422,10 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
         private void buildPartial0(emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest result) {
           int from_bitField0_ = bitField0_;
           if (((from_bitField0_ & 0x00000001) != 0)) {
-            result.isShowCutscene_ = isShowCutscene_;
+            result.chestDropId_ = chestDropId_;
           }
           if (((from_bitField0_ & 0x00000002) != 0)) {
-            result.chestDropId_ = chestDropId_;
+            result.isShowCutscene_ = isShowCutscene_;
           }
         }
 
@@ -441,11 +441,11 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
 
         public Builder mergeFrom(emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest other) {
           if (other == emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest.getDefaultInstance()) return this;
-          if (other.getIsShowCutscene() != false) {
-            setIsShowCutscene(other.getIsShowCutscene());
-          }
           if (other.getChestDropId() != 0) {
             setChestDropId(other.getChestDropId());
+          }
+          if (other.getIsShowCutscene() != false) {
+            setIsShowCutscene(other.getIsShowCutscene());
           }
           this.mergeUnknownFields(other.getUnknownFields());
           onChanged();
@@ -473,12 +473,12 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
                   break;
                 case 8: {
                   chestDropId_ = input.readUInt32();
-                  bitField0_ |= 0x00000002;
+                  bitField0_ |= 0x00000001;
                   break;
                 } // case 8
                 case 16: {
                   isShowCutscene_ = input.readBool();
-                  bitField0_ |= 0x00000001;
+                  bitField0_ |= 0x00000002;
                   break;
                 } // case 16
                 default: {
@@ -498,38 +498,6 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
         }
         private int bitField0_;
 
-        private boolean isShowCutscene_ ;
-        /**
-         * <code>bool is_show_cutscene = 2;</code>
-         * @return The isShowCutscene.
-         */
-        @java.lang.Override
-        public boolean getIsShowCutscene() {
-          return isShowCutscene_;
-        }
-        /**
-         * <code>bool is_show_cutscene = 2;</code>
-         * @param value The isShowCutscene to set.
-         * @return This builder for chaining.
-         */
-        public Builder setIsShowCutscene(boolean value) {
-
-          isShowCutscene_ = value;
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>bool is_show_cutscene = 2;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearIsShowCutscene() {
-          bitField0_ = (bitField0_ & ~0x00000001);
-          isShowCutscene_ = false;
-          onChanged();
-          return this;
-        }
-
         private int chestDropId_ ;
         /**
          * <code>uint32 chest_drop_id = 1;</code>
@@ -547,7 +515,7 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
         public Builder setChestDropId(int value) {
 
           chestDropId_ = value;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
           return this;
         }
@@ -556,8 +524,40 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
          * @return This builder for chaining.
          */
         public Builder clearChestDropId() {
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           chestDropId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isShowCutscene_ ;
+        /**
+         * <code>bool is_show_cutscene = 2;</code>
+         * @return The isShowCutscene.
+         */
+        @java.lang.Override
+        public boolean getIsShowCutscene() {
+          return isShowCutscene_;
+        }
+        /**
+         * <code>bool is_show_cutscene = 2;</code>
+         * @param value The isShowCutscene to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsShowCutscene(boolean value) {
+
+          isShowCutscene_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_show_cutscene = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsShowCutscene() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isShowCutscene_ = false;
           onChanged();
           return this;
         }
@@ -614,6 +614,24 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
+    public static final int BORN_TYPE_FIELD_NUMBER = 1;
+    private int bornType_ = 0;
+    /**
+     * <code>.GadgetBornType born_type = 1;</code>
+     * @return The enum numeric value on the wire for bornType.
+     */
+    @java.lang.Override public int getBornTypeValue() {
+      return bornType_;
+    }
+    /**
+     * <code>.GadgetBornType born_type = 1;</code>
+     * @return The bornType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType getBornType() {
+      emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType result = emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType.forNumber(bornType_);
+      return result == null ? emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType.UNRECOGNIZED : result;
+    }
+
     public static final int CHEST_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest chest_;
     /**
@@ -638,24 +656,6 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.ChestOrBuilder getChestOrBuilder() {
       return chest_ == null ? emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest.getDefaultInstance() : chest_;
-    }
-
-    public static final int BORN_TYPE_FIELD_NUMBER = 1;
-    private int bornType_ = 0;
-    /**
-     * <code>.GadgetBornType born_type = 1;</code>
-     * @return The enum numeric value on the wire for bornType.
-     */
-    @java.lang.Override public int getBornTypeValue() {
-      return bornType_;
-    }
-    /**
-     * <code>.GadgetBornType born_type = 1;</code>
-     * @return The bornType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType getBornType() {
-      emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType result = emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType.forNumber(bornType_);
-      return result == null ? emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -714,12 +714,12 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo other = (emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo) obj;
 
+      if (bornType_ != other.bornType_) return false;
       if (hasChest() != other.hasChest()) return false;
       if (hasChest()) {
         if (!getChest()
             .equals(other.getChest())) return false;
       }
-      if (bornType_ != other.bornType_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -731,12 +731,12 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + BORN_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + bornType_;
       if (hasChest()) {
         hash = (37 * hash) + CHEST_FIELD_NUMBER;
         hash = (53 * hash) + getChest().hashCode();
       }
-      hash = (37 * hash) + BORN_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + bornType_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -874,12 +874,12 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bornType_ = 0;
         chest_ = null;
         if (chestBuilder_ != null) {
           chestBuilder_.dispose();
           chestBuilder_ = null;
         }
-        bornType_ = 0;
         return this;
       }
 
@@ -913,15 +913,15 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.bornType_ = bornType_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.chest_ = chestBuilder_ == null
               ? chest_
               : chestBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.bornType_ = bornType_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -938,11 +938,11 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo other) {
         if (other == emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.getDefaultInstance()) return this;
-        if (other.hasChest()) {
-          mergeChest(other.getChest());
-        }
         if (other.bornType_ != 0) {
           setBornTypeValue(other.getBornTypeValue());
+        }
+        if (other.hasChest()) {
+          mergeChest(other.getChest());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -970,14 +970,14 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 bornType_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetChestFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               default: {
@@ -997,6 +997,58 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
+      private int bornType_ = 0;
+      /**
+       * <code>.GadgetBornType born_type = 1;</code>
+       * @return The enum numeric value on the wire for bornType.
+       */
+      @java.lang.Override public int getBornTypeValue() {
+        return bornType_;
+      }
+      /**
+       * <code>.GadgetBornType born_type = 1;</code>
+       * @param value The enum numeric value on the wire for bornType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBornTypeValue(int value) {
+        bornType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GadgetBornType born_type = 1;</code>
+       * @return The bornType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType getBornType() {
+        emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType result = emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType.forNumber(bornType_);
+        return result == null ? emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.GadgetBornType born_type = 1;</code>
+       * @param value The bornType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setBornType(emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        bornType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GadgetBornType born_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBornType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        bornType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest chest_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest, emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest.Builder, emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.ChestOrBuilder> chestBuilder_;
@@ -1005,7 +1057,7 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
        * @return Whether the chest field is set.
        */
       public boolean hasChest() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.CreateGadgetInfo.Chest chest = 2;</code>
@@ -1028,7 +1080,7 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
         } else {
           chestBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1042,7 +1094,7 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
         } else {
           chestBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1051,7 +1103,7 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder mergeChest(emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest value) {
         if (chestBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             chest_ != null &&
             chest_ != emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest.getDefaultInstance()) {
             getChestBuilder().mergeFrom(value);
@@ -1062,7 +1114,7 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
           chestBuilder_.mergeFrom(value);
         }
         if (chest_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -1071,7 +1123,7 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
        * <code>.CreateGadgetInfo.Chest chest = 2;</code>
        */
       public Builder clearChest() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         chest_ = null;
         if (chestBuilder_ != null) {
           chestBuilder_.dispose();
@@ -1084,7 +1136,7 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
        * <code>.CreateGadgetInfo.Chest chest = 2;</code>
        */
       public emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.CreateGadgetInfo.Chest.Builder getChestBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetChestFieldBuilder().getBuilder();
       }
@@ -1114,58 +1166,6 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
           chest_ = null;
         }
         return chestBuilder_;
-      }
-
-      private int bornType_ = 0;
-      /**
-       * <code>.GadgetBornType born_type = 1;</code>
-       * @return The enum numeric value on the wire for bornType.
-       */
-      @java.lang.Override public int getBornTypeValue() {
-        return bornType_;
-      }
-      /**
-       * <code>.GadgetBornType born_type = 1;</code>
-       * @param value The enum numeric value on the wire for bornType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBornTypeValue(int value) {
-        bornType_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GadgetBornType born_type = 1;</code>
-       * @return The bornType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType getBornType() {
-        emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType result = emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType.forNumber(bornType_);
-        return result == null ? emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.GadgetBornType born_type = 1;</code>
-       * @param value The bornType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setBornType(emu.grasscutter.net.proto.GadgetBornTypeOuterClass.GadgetBornType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        bornType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GadgetBornType born_type = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBornType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        bornType_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:CreateGadgetInfo)
@@ -1239,11 +1239,11 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026CreateGadgetInfo.proto\032\024GadgetBornType" +
-      ".proto\"\230\001\n\020CreateGadgetInfo\022&\n\005chest\030\002 \001" +
-      "(\0132\027.CreateGadgetInfo.Chest\022\"\n\tborn_type" +
-      "\030\001 \001(\0162\017.GadgetBornType\0328\n\005Chest\022\030\n\020is_s" +
-      "how_cutscene\030\002 \001(\010\022\025\n\rchest_drop_id\030\001 \001(" +
-      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      ".proto\"\230\001\n\020CreateGadgetInfo\022\"\n\tborn_type" +
+      "\030\001 \001(\0162\017.GadgetBornType\022&\n\005chest\030\002 \001(\0132\027" +
+      ".CreateGadgetInfo.Chest\0328\n\005Chest\022\025\n\rches" +
+      "t_drop_id\030\001 \001(\r\022\030\n\020is_show_cutscene\030\002 \001(" +
+      "\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1255,13 +1255,13 @@ public final class CreateGadgetInfoOuterClass extends com.google.protobuf.Genera
     internal_static_CreateGadgetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CreateGadgetInfo_descriptor,
-        new java.lang.String[] { "Chest", "BornType", });
+        new java.lang.String[] { "BornType", "Chest", });
     internal_static_CreateGadgetInfo_Chest_descriptor =
       internal_static_CreateGadgetInfo_descriptor.getNestedType(0);
     internal_static_CreateGadgetInfo_Chest_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CreateGadgetInfo_Chest_descriptor,
-        new java.lang.String[] { "IsShowCutscene", "ChestDropId", });
+        new java.lang.String[] { "ChestDropId", "IsShowCutscene", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GadgetBornTypeOuterClass.getDescriptor();
   }

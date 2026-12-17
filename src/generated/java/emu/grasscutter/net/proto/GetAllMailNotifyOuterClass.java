@@ -31,12 +31,16 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_collected = 1;</code>
+     * <code>bool is_collected = 8;</code>
      * @return The isCollected.
      */
     boolean getIsCollected();
   }
   /**
+   * <pre>
+   * CmdId: 28162
+   * </pre>
+   *
    * Protobuf type {@code GetAllMailNotify}
    */
   public static final class GetAllMailNotify extends
@@ -78,10 +82,10 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.GetAllMailNotifyOuterClass.GetAllMailNotify.class, emu.grasscutter.net.proto.GetAllMailNotifyOuterClass.GetAllMailNotify.Builder.class);
     }
 
-    public static final int IS_COLLECTED_FIELD_NUMBER = 1;
+    public static final int IS_COLLECTED_FIELD_NUMBER = 8;
     private boolean isCollected_ = false;
     /**
-     * <code>bool is_collected = 1;</code>
+     * <code>bool is_collected = 8;</code>
      * @return The isCollected.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isCollected_ != false) {
-        output.writeBool(1, isCollected_);
+        output.writeBool(8, isCollected_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
       int size = 0;
       if (isCollected_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isCollected_);
+          .computeBoolSize(8, isCollected_);
       }
       return size;
     }
@@ -252,6 +256,10 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28162
+     * </pre>
+     *
      * Protobuf type {@code GetAllMailNotify}
      */
     public static final class Builder extends
@@ -363,11 +371,11 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 64: {
                 isCollected_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +395,7 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
 
       private boolean isCollected_ ;
       /**
-       * <code>bool is_collected = 1;</code>
+       * <code>bool is_collected = 8;</code>
        * @return The isCollected.
        */
       @java.lang.Override
@@ -395,7 +403,7 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
         return isCollected_;
       }
       /**
-       * <code>bool is_collected = 1;</code>
+       * <code>bool is_collected = 8;</code>
        * @param value The isCollected to set.
        * @return This builder for chaining.
        */
@@ -407,7 +415,7 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>bool is_collected = 1;</code>
+       * <code>bool is_collected = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsCollected() {
@@ -483,7 +491,7 @@ public final class GetAllMailNotifyOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026GetAllMailNotify.proto\"(\n\020GetAllMailNo" +
-      "tify\022\024\n\014is_collected\030\001 \001(\010B\033\n\031emu.grassc" +
+      "tify\022\024\n\014is_collected\030\010 \001(\010B\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

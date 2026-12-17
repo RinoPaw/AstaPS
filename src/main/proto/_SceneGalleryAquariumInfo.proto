@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DIHHIMPGKMO.proto";
+import "Uint32Pair.proto";
+import "Vector.proto";
+import "_AquariumDivingBagDetail.proto";
+import "_AquariumDivingCompassInfo.proto";
+import "_AquariumDivingTaskProgress.proto";
+
+message _SceneGalleryAquariumInfo {
+  repeated Uint32Pair DKGHNAABODM = 1;
+  repeated Vector _escape_point_pos_list = 2;
+  repeated _AquariumDivingTaskProgress _task_progress_list = 3;
+  _AquariumDivingCompassInfo _aquarium_diving_compass_info = 5;
+  bool KGGLJKBIBKD = 6;
+  _AquariumDivingBagDetail _bag_detail = 8;
+  uint32 _bait_count = 10;
+  repeated uint32 _escape_point_id_list = 11;
+  DIHHIMPGKMO GOPIBICIBOA = 14;
+}

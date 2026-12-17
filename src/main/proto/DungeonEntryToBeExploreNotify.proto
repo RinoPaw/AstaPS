@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 26587
 message DungeonEntryToBeExploreNotify {
-  uint32 scene_id = 4;
-  uint32 dungeon_entry_scene_point_id = 6;
-  uint32 dungeon_entry_config_id = 15;
+  uint32 scene_id = 6;
+  uint32 dungeon_entry_scene_point_id = 7;
+  uint32 dungeon_entry_config_id = 11;
 }

@@ -31,22 +31,28 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CFLAKMKGAMO = 20000;</code>
-     * @return The cFLAKMKGAMO.
-     */
-    int getCFLAKMKGAMO();
-
-    /**
-     * <code>uint32 use_time = 14;</code>
+     * <code>uint32 use_time = 1;</code>
      * @return The useTime.
      */
     int getUseTime();
 
     /**
-     * <code>uint32 collect_num = 13;</code>
+     * <code>uint32 collect_num = 2;</code>
      * @return The collectNum.
      */
     int getCollectNum();
+
+    /**
+     * <code>uint32 GJLKGGNJOBP = 3;</code>
+     * @return The gJLKGGNJOBP.
+     */
+    int getGJLKGGNJOBP();
+
+    /**
+     * <code>uint32 BHGKAJLFMFI = 5;</code>
+     * @return The bHGKAJLFMFI.
+     */
+    int getBHGKAJLFMFI();
 
     /**
      * <code>.GalleryStopReason reason = 8;</code>
@@ -60,28 +66,22 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
 
     /**
-     * <code>uint32 IMONKEJDJCA = 20001;</code>
-     * @return The iMONKEJDJCA.
+     * <code>uint32 _max_collect_num = 12;</code>
+     * @return The maxCollectNum.
      */
-    int getIMONKEJDJCA();
+    int getMaxCollectNum();
 
     /**
-     * <code>uint32 score = 6;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>bool is_new_record = 3;</code>
+     * <code>bool is_new_record = 13;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 _max_collect_num = 2;</code>
-     * @return The maxCollectNum.
+     * <code>uint32 score = 15;</code>
+     * @return The score.
      */
-    int getMaxCollectNum();
+    int getScore();
   }
   /**
    * Protobuf type {@code _NodkraiTourParkourSettleInfo}
@@ -126,21 +126,10 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.NodkraiTourParkourSettleInfo._NodkraiTourParkourSettleInfo.class, emu.grasscutter.net.proto.NodkraiTourParkourSettleInfo._NodkraiTourParkourSettleInfo.Builder.class);
     }
 
-    public static final int CFLAKMKGAMO_FIELD_NUMBER = 20000;
-    private int cFLAKMKGAMO_ = 0;
-    /**
-     * <code>uint32 CFLAKMKGAMO = 20000;</code>
-     * @return The cFLAKMKGAMO.
-     */
-    @java.lang.Override
-    public int getCFLAKMKGAMO() {
-      return cFLAKMKGAMO_;
-    }
-
-    public static final int USE_TIME_FIELD_NUMBER = 14;
+    public static final int USE_TIME_FIELD_NUMBER = 1;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 14;</code>
+     * <code>uint32 use_time = 1;</code>
      * @return The useTime.
      */
     @java.lang.Override
@@ -148,15 +137,37 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
       return useTime_;
     }
 
-    public static final int COLLECT_NUM_FIELD_NUMBER = 13;
+    public static final int COLLECT_NUM_FIELD_NUMBER = 2;
     private int collectNum_ = 0;
     /**
-     * <code>uint32 collect_num = 13;</code>
+     * <code>uint32 collect_num = 2;</code>
      * @return The collectNum.
      */
     @java.lang.Override
     public int getCollectNum() {
       return collectNum_;
+    }
+
+    public static final int GJLKGGNJOBP_FIELD_NUMBER = 3;
+    private int gJLKGGNJOBP_ = 0;
+    /**
+     * <code>uint32 GJLKGGNJOBP = 3;</code>
+     * @return The gJLKGGNJOBP.
+     */
+    @java.lang.Override
+    public int getGJLKGGNJOBP() {
+      return gJLKGGNJOBP_;
+    }
+
+    public static final int BHGKAJLFMFI_FIELD_NUMBER = 5;
+    private int bHGKAJLFMFI_ = 0;
+    /**
+     * <code>uint32 BHGKAJLFMFI = 5;</code>
+     * @return The bHGKAJLFMFI.
+     */
+    @java.lang.Override
+    public int getBHGKAJLFMFI() {
+      return bHGKAJLFMFI_;
     }
 
     public static final int REASON_FIELD_NUMBER = 8;
@@ -177,32 +188,21 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
     }
 
-    public static final int IMONKEJDJCA_FIELD_NUMBER = 20001;
-    private int iMONKEJDJCA_ = 0;
+    public static final int _MAX_COLLECT_NUM_FIELD_NUMBER = 12;
+    private int MaxCollectNum_ = 0;
     /**
-     * <code>uint32 IMONKEJDJCA = 20001;</code>
-     * @return The iMONKEJDJCA.
+     * <code>uint32 _max_collect_num = 12;</code>
+     * @return The maxCollectNum.
      */
     @java.lang.Override
-    public int getIMONKEJDJCA() {
-      return iMONKEJDJCA_;
+    public int getMaxCollectNum() {
+      return MaxCollectNum_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 6;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 6;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 13;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 3;</code>
+     * <code>bool is_new_record = 13;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -210,15 +210,15 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
       return isNewRecord_;
     }
 
-    public static final int _MAX_COLLECT_NUM_FIELD_NUMBER = 2;
-    private int MaxCollectNum_ = 0;
+    public static final int SCORE_FIELD_NUMBER = 15;
+    private int score_ = 0;
     /**
-     * <code>uint32 _max_collect_num = 2;</code>
-     * @return The maxCollectNum.
+     * <code>uint32 score = 15;</code>
+     * @return The score.
      */
     @java.lang.Override
-    public int getMaxCollectNum() {
-      return MaxCollectNum_;
+    public int getScore() {
+      return score_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -235,65 +235,65 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (MaxCollectNum_ != 0) {
-        output.writeUInt32(2, MaxCollectNum_);
+      if (useTime_ != 0) {
+        output.writeUInt32(1, useTime_);
       }
-      if (isNewRecord_ != false) {
-        output.writeBool(3, isNewRecord_);
+      if (collectNum_ != 0) {
+        output.writeUInt32(2, collectNum_);
       }
-      if (score_ != 0) {
-        output.writeUInt32(6, score_);
+      if (gJLKGGNJOBP_ != 0) {
+        output.writeUInt32(3, gJLKGGNJOBP_);
+      }
+      if (bHGKAJLFMFI_ != 0) {
+        output.writeUInt32(5, bHGKAJLFMFI_);
       }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         output.writeEnum(8, reason_);
       }
-      if (collectNum_ != 0) {
-        output.writeUInt32(13, collectNum_);
+      if (MaxCollectNum_ != 0) {
+        output.writeUInt32(12, MaxCollectNum_);
       }
-      if (useTime_ != 0) {
-        output.writeUInt32(14, useTime_);
+      if (isNewRecord_ != false) {
+        output.writeBool(13, isNewRecord_);
       }
-      if (cFLAKMKGAMO_ != 0) {
-        output.writeUInt32(20000, cFLAKMKGAMO_);
-      }
-      if (iMONKEJDJCA_ != 0) {
-        output.writeUInt32(20001, iMONKEJDJCA_);
+      if (score_ != 0) {
+        output.writeUInt32(15, score_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (MaxCollectNum_ != 0) {
+      if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, MaxCollectNum_);
+          .computeUInt32Size(1, useTime_);
       }
-      if (isNewRecord_ != false) {
+      if (collectNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isNewRecord_);
+          .computeUInt32Size(2, collectNum_);
       }
-      if (score_ != 0) {
+      if (gJLKGGNJOBP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, score_);
+          .computeUInt32Size(3, gJLKGGNJOBP_);
+      }
+      if (bHGKAJLFMFI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, bHGKAJLFMFI_);
       }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(8, reason_);
       }
-      if (collectNum_ != 0) {
+      if (MaxCollectNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, collectNum_);
+          .computeUInt32Size(12, MaxCollectNum_);
       }
-      if (useTime_ != 0) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, useTime_);
+          .computeBoolSize(13, isNewRecord_);
       }
-      if (cFLAKMKGAMO_ != 0) {
+      if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, cFLAKMKGAMO_);
-      }
-      if (iMONKEJDJCA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, iMONKEJDJCA_);
+          .computeUInt32Size(15, score_);
       }
       return size;
     }
@@ -319,21 +319,21 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.NodkraiTourParkourSettleInfo._NodkraiTourParkourSettleInfo other = (emu.grasscutter.net.proto.NodkraiTourParkourSettleInfo._NodkraiTourParkourSettleInfo) obj;
 
-      if (getCFLAKMKGAMO()
-          != other.getCFLAKMKGAMO()) return false;
       if (getUseTime()
           != other.getUseTime()) return false;
       if (getCollectNum()
           != other.getCollectNum()) return false;
+      if (getGJLKGGNJOBP()
+          != other.getGJLKGGNJOBP()) return false;
+      if (getBHGKAJLFMFI()
+          != other.getBHGKAJLFMFI()) return false;
       if (reason_ != other.reason_) return false;
-      if (getIMONKEJDJCA()
-          != other.getIMONKEJDJCA()) return false;
-      if (getScore()
-          != other.getScore()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (getMaxCollectNum()
           != other.getMaxCollectNum()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (getScore()
+          != other.getScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -345,23 +345,23 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CFLAKMKGAMO_FIELD_NUMBER;
-      hash = (53 * hash) + getCFLAKMKGAMO();
       hash = (37 * hash) + USE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUseTime();
       hash = (37 * hash) + COLLECT_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getCollectNum();
+      hash = (37 * hash) + GJLKGGNJOBP_FIELD_NUMBER;
+      hash = (53 * hash) + getGJLKGGNJOBP();
+      hash = (37 * hash) + BHGKAJLFMFI_FIELD_NUMBER;
+      hash = (53 * hash) + getBHGKAJLFMFI();
       hash = (37 * hash) + REASON_FIELD_NUMBER;
       hash = (53 * hash) + reason_;
-      hash = (37 * hash) + IMONKEJDJCA_FIELD_NUMBER;
-      hash = (53 * hash) + getIMONKEJDJCA();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
+      hash = (37 * hash) + _MAX_COLLECT_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxCollectNum();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + _MAX_COLLECT_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxCollectNum();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -493,14 +493,14 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cFLAKMKGAMO_ = 0;
         useTime_ = 0;
         collectNum_ = 0;
+        gJLKGGNJOBP_ = 0;
+        bHGKAJLFMFI_ = 0;
         reason_ = 0;
-        iMONKEJDJCA_ = 0;
-        score_ = 0;
-        isNewRecord_ = false;
         MaxCollectNum_ = 0;
+        isNewRecord_ = false;
+        score_ = 0;
         return this;
       }
 
@@ -535,28 +535,28 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.NodkraiTourParkourSettleInfo._NodkraiTourParkourSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.cFLAKMKGAMO_ = cFLAKMKGAMO_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.useTime_ = useTime_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.collectNum_ = collectNum_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.gJLKGGNJOBP_ = gJLKGGNJOBP_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.reason_ = reason_;
+          result.bHGKAJLFMFI_ = bHGKAJLFMFI_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.iMONKEJDJCA_ = iMONKEJDJCA_;
+          result.reason_ = reason_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.score_ = score_;
+          result.MaxCollectNum_ = MaxCollectNum_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.MaxCollectNum_ = MaxCollectNum_;
+          result.score_ = score_;
         }
       }
 
@@ -572,29 +572,29 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.NodkraiTourParkourSettleInfo._NodkraiTourParkourSettleInfo other) {
         if (other == emu.grasscutter.net.proto.NodkraiTourParkourSettleInfo._NodkraiTourParkourSettleInfo.getDefaultInstance()) return this;
-        if (other.getCFLAKMKGAMO() != 0) {
-          setCFLAKMKGAMO(other.getCFLAKMKGAMO());
-        }
         if (other.getUseTime() != 0) {
           setUseTime(other.getUseTime());
         }
         if (other.getCollectNum() != 0) {
           setCollectNum(other.getCollectNum());
         }
+        if (other.getGJLKGGNJOBP() != 0) {
+          setGJLKGGNJOBP(other.getGJLKGGNJOBP());
+        }
+        if (other.getBHGKAJLFMFI() != 0) {
+          setBHGKAJLFMFI(other.getBHGKAJLFMFI());
+        }
         if (other.reason_ != 0) {
           setReasonValue(other.getReasonValue());
         }
-        if (other.getIMONKEJDJCA() != 0) {
-          setIMONKEJDJCA(other.getIMONKEJDJCA());
-        }
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
+        if (other.getMaxCollectNum() != 0) {
+          setMaxCollectNum(other.getMaxCollectNum());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getMaxCollectNum() != 0) {
-          setMaxCollectNum(other.getMaxCollectNum());
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -620,46 +620,46 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
+              case 8: {
+                useTime_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
               case 16: {
-                MaxCollectNum_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                collectNum_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
+                gJLKGGNJOBP_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 40: {
+                bHGKAJLFMFI_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
+              case 64: {
+                reason_ = input.readEnum();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 64
+              case 96: {
+                MaxCollectNum_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 96
+              case 104: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 24
-              case 48: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 48
-              case 64: {
-                reason_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
-              case 104: {
-                collectNum_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
               } // case 104
-              case 112: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+              case 120: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
                 break;
-              } // case 112
-              case 160000: {
-                cFLAKMKGAMO_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160000
-              case 160008: {
-                iMONKEJDJCA_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160008
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -677,41 +677,9 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private int cFLAKMKGAMO_ ;
-      /**
-       * <code>uint32 CFLAKMKGAMO = 20000;</code>
-       * @return The cFLAKMKGAMO.
-       */
-      @java.lang.Override
-      public int getCFLAKMKGAMO() {
-        return cFLAKMKGAMO_;
-      }
-      /**
-       * <code>uint32 CFLAKMKGAMO = 20000;</code>
-       * @param value The cFLAKMKGAMO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCFLAKMKGAMO(int value) {
-
-        cFLAKMKGAMO_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 CFLAKMKGAMO = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCFLAKMKGAMO() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        cFLAKMKGAMO_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 14;</code>
+       * <code>uint32 use_time = 1;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -719,23 +687,23 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 14;</code>
+       * <code>uint32 use_time = 1;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
       public Builder setUseTime(int value) {
 
         useTime_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 use_time = 14;</code>
+       * <code>uint32 use_time = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearUseTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         useTime_ = 0;
         onChanged();
         return this;
@@ -743,7 +711,7 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
 
       private int collectNum_ ;
       /**
-       * <code>uint32 collect_num = 13;</code>
+       * <code>uint32 collect_num = 2;</code>
        * @return The collectNum.
        */
       @java.lang.Override
@@ -751,24 +719,88 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
         return collectNum_;
       }
       /**
-       * <code>uint32 collect_num = 13;</code>
+       * <code>uint32 collect_num = 2;</code>
        * @param value The collectNum to set.
        * @return This builder for chaining.
        */
       public Builder setCollectNum(int value) {
 
         collectNum_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 collect_num = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCollectNum() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        collectNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gJLKGGNJOBP_ ;
+      /**
+       * <code>uint32 GJLKGGNJOBP = 3;</code>
+       * @return The gJLKGGNJOBP.
+       */
+      @java.lang.Override
+      public int getGJLKGGNJOBP() {
+        return gJLKGGNJOBP_;
+      }
+      /**
+       * <code>uint32 GJLKGGNJOBP = 3;</code>
+       * @param value The gJLKGGNJOBP to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGJLKGGNJOBP(int value) {
+
+        gJLKGGNJOBP_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 collect_num = 13;</code>
+       * <code>uint32 GJLKGGNJOBP = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCollectNum() {
+      public Builder clearGJLKGGNJOBP() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        collectNum_ = 0;
+        gJLKGGNJOBP_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int bHGKAJLFMFI_ ;
+      /**
+       * <code>uint32 BHGKAJLFMFI = 5;</code>
+       * @return The bHGKAJLFMFI.
+       */
+      @java.lang.Override
+      public int getBHGKAJLFMFI() {
+        return bHGKAJLFMFI_;
+      }
+      /**
+       * <code>uint32 BHGKAJLFMFI = 5;</code>
+       * @param value The bHGKAJLFMFI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBHGKAJLFMFI(int value) {
+
+        bHGKAJLFMFI_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 BHGKAJLFMFI = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBHGKAJLFMFI() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        bHGKAJLFMFI_ = 0;
         onChanged();
         return this;
       }
@@ -788,7 +820,7 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
        */
       public Builder setReasonValue(int value) {
         reason_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -809,7 +841,7 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
        */
       public Builder setReason(emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         reason_ = value.getNumber();
         onChanged();
         return this;
@@ -819,79 +851,47 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearReason() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         reason_ = 0;
         onChanged();
         return this;
       }
 
-      private int iMONKEJDJCA_ ;
+      private int MaxCollectNum_ ;
       /**
-       * <code>uint32 IMONKEJDJCA = 20001;</code>
-       * @return The iMONKEJDJCA.
+       * <code>uint32 _max_collect_num = 12;</code>
+       * @return The maxCollectNum.
        */
       @java.lang.Override
-      public int getIMONKEJDJCA() {
-        return iMONKEJDJCA_;
+      public int getMaxCollectNum() {
+        return MaxCollectNum_;
       }
       /**
-       * <code>uint32 IMONKEJDJCA = 20001;</code>
-       * @param value The iMONKEJDJCA to set.
+       * <code>uint32 _max_collect_num = 12;</code>
+       * @param value The maxCollectNum to set.
        * @return This builder for chaining.
        */
-      public Builder setIMONKEJDJCA(int value) {
+      public Builder setMaxCollectNum(int value) {
 
-        iMONKEJDJCA_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 IMONKEJDJCA = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIMONKEJDJCA() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        iMONKEJDJCA_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int score_ ;
-      /**
-       * <code>uint32 score = 6;</code>
-       * @return The score.
-       */
-      @java.lang.Override
-      public int getScore() {
-        return score_;
-      }
-      /**
-       * <code>uint32 score = 6;</code>
-       * @param value The score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScore(int value) {
-
-        score_ = value;
+        MaxCollectNum_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 _max_collect_num = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearScore() {
+      public Builder clearMaxCollectNum() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        score_ = 0;
+        MaxCollectNum_ = 0;
         onChanged();
         return this;
       }
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 3;</code>
+       * <code>bool is_new_record = 13;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -899,7 +899,7 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 3;</code>
+       * <code>bool is_new_record = 13;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -911,7 +911,7 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool is_new_record = 3;</code>
+       * <code>bool is_new_record = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -921,34 +921,34 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
         return this;
       }
 
-      private int MaxCollectNum_ ;
+      private int score_ ;
       /**
-       * <code>uint32 _max_collect_num = 2;</code>
-       * @return The maxCollectNum.
+       * <code>uint32 score = 15;</code>
+       * @return The score.
        */
       @java.lang.Override
-      public int getMaxCollectNum() {
-        return MaxCollectNum_;
+      public int getScore() {
+        return score_;
       }
       /**
-       * <code>uint32 _max_collect_num = 2;</code>
-       * @param value The maxCollectNum to set.
+       * <code>uint32 score = 15;</code>
+       * @param value The score to set.
        * @return This builder for chaining.
        */
-      public Builder setMaxCollectNum(int value) {
+      public Builder setScore(int value) {
 
-        MaxCollectNum_ = value;
+        score_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _max_collect_num = 2;</code>
+       * <code>uint32 score = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMaxCollectNum() {
+      public Builder clearScore() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        MaxCollectNum_ = 0;
+        score_ = 0;
         onChanged();
         return this;
       }
@@ -1019,13 +1019,13 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n#_NodkraiTourParkourSettleInfo.proto\032\027G" +
-      "alleryStopReason.proto\"\330\001\n\035_NodkraiTourP" +
-      "arkourSettleInfo\022\025\n\013CFLAKMKGAMO\030\240\234\001 \001(\r\022" +
-      "\020\n\010use_time\030\016 \001(\r\022\023\n\013collect_num\030\r \001(\r\022\"" +
-      "\n\006reason\030\010 \001(\0162\022.GalleryStopReason\022\025\n\013IM" +
-      "ONKEJDJCA\030\241\234\001 \001(\r\022\r\n\005score\030\006 \001(\r\022\025\n\ris_n" +
-      "ew_record\030\003 \001(\010\022\030\n\020_max_collect_num\030\002 \001(" +
-      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "alleryStopReason.proto\"\324\001\n\035_NodkraiTourP" +
+      "arkourSettleInfo\022\020\n\010use_time\030\001 \001(\r\022\023\n\013co" +
+      "llect_num\030\002 \001(\r\022\023\n\013GJLKGGNJOBP\030\003 \001(\r\022\023\n\013" +
+      "BHGKAJLFMFI\030\005 \001(\r\022\"\n\006reason\030\010 \001(\0162\022.Gall" +
+      "eryStopReason\022\030\n\020_max_collect_num\030\014 \001(\r\022" +
+      "\025\n\ris_new_record\030\r \001(\010\022\r\n\005score\030\017 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1037,7 +1037,7 @@ public final class NodkraiTourParkourSettleInfo extends com.google.protobuf.Gene
     internal_static__NodkraiTourParkourSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__NodkraiTourParkourSettleInfo_descriptor,
-        new java.lang.String[] { "CFLAKMKGAMO", "UseTime", "CollectNum", "Reason", "IMONKEJDJCA", "Score", "IsNewRecord", "MaxCollectNum", });
+        new java.lang.String[] { "UseTime", "CollectNum", "GJLKGGNJOBP", "BHGKAJLFMFI", "Reason", "MaxCollectNum", "IsNewRecord", "Score", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.getDescriptor();
   }

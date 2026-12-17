@@ -31,16 +31,16 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 value = 2;</code>
-     * @return The value.
-     */
-    int getValue();
-
-    /**
      * <code>uint32 key = 1;</code>
      * @return The key.
      */
     int getKey();
+
+    /**
+     * <code>int32 value = 2;</code>
+     * @return The value.
+     */
+    int getValue();
   }
   /**
    * Protobuf type {@code _BeyondActivityWatcherVar}
@@ -84,17 +84,6 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.class, emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.Builder.class);
     }
 
-    public static final int VALUE_FIELD_NUMBER = 2;
-    private int value_ = 0;
-    /**
-     * <code>int32 value = 2;</code>
-     * @return The value.
-     */
-    @java.lang.Override
-    public int getValue() {
-      return value_;
-    }
-
     public static final int KEY_FIELD_NUMBER = 1;
     private int key_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
     @java.lang.Override
     public int getKey() {
       return key_;
+    }
+
+    public static final int VALUE_FIELD_NUMBER = 2;
+    private int value_ = 0;
+    /**
+     * <code>int32 value = 2;</code>
+     * @return The value.
+     */
+    @java.lang.Override
+    public int getValue() {
+      return value_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar other = (emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar) obj;
 
-      if (getValue()
-          != other.getValue()) return false;
       if (getKey()
           != other.getKey()) return false;
+      if (getValue()
+          != other.getValue()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getValue();
       hash = (37 * hash) + KEY_FIELD_NUMBER;
       hash = (53 * hash) + getKey();
+      hash = (37 * hash) + VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + getValue();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        value_ = 0;
         key_ = 0;
+        value_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.value_ = value_;
+          result.key_ = key_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.key_ = key_;
+          result.value_ = value_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar other) {
         if (other == emu.grasscutter.net.proto.BeyondActivityWatcherVar._BeyondActivityWatcherVar.getDefaultInstance()) return this;
-        if (other.getValue() != 0) {
-          setValue(other.getValue());
-        }
         if (other.getKey() != 0) {
           setKey(other.getKey());
+        }
+        if (other.getValue() != 0) {
+          setValue(other.getValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
                 break;
               case 8: {
                 key_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 value_ = input.readInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private int value_ ;
-      /**
-       * <code>int32 value = 2;</code>
-       * @return The value.
-       */
-      @java.lang.Override
-      public int getValue() {
-        return value_;
-      }
-      /**
-       * <code>int32 value = 2;</code>
-       * @param value The value to set.
-       * @return This builder for chaining.
-       */
-      public Builder setValue(int value) {
-
-        value_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 value = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearValue() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        value_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int key_ ;
       /**
        * <code>uint32 key = 1;</code>
@@ -473,7 +441,7 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
       public Builder setKey(int value) {
 
         key_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearKey() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         key_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int value_ ;
+      /**
+       * <code>int32 value = 2;</code>
+       * @return The value.
+       */
+      @java.lang.Override
+      public int getValue() {
+        return value_;
+      }
+      /**
+       * <code>int32 value = 2;</code>
+       * @param value The value to set.
+       * @return This builder for chaining.
+       */
+      public Builder setValue(int value) {
+
+        value_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 value = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearValue() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        value_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\037_BeyondActivityWatcherVar.proto\"7\n\031_Be" +
-      "yondActivityWatcherVar\022\r\n\005value\030\002 \001(\005\022\013\n" +
-      "\003key\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "yondActivityWatcherVar\022\013\n\003key\030\001 \001(\r\022\r\n\005v" +
+      "alue\030\002 \001(\005B\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class BeyondActivityWatcherVar extends com.google.protobuf.Generate
     internal_static__BeyondActivityWatcherVar_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondActivityWatcherVar_descriptor,
-        new java.lang.String[] { "Value", "Key", });
+        new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

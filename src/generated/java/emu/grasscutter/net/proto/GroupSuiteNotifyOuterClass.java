@@ -31,11 +31,11 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
      */
     int getGroupMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
      */
     boolean containsGroupMap(
         int key);
@@ -46,23 +46,27 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getGroupMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getGroupMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
      */
     int getGroupMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
      */
     int getGroupMapOrThrow(
         int key);
   }
   /**
+   * <pre>
+   * CmdId: 6495
+   * </pre>
+   *
    * Protobuf type {@code GroupSuiteNotify}
    */
   public static final class GroupSuiteNotify extends
@@ -101,7 +105,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 11:
+        case 6:
           return internalGetGroupMap();
         default:
           throw new RuntimeException(
@@ -116,7 +120,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.GroupSuiteNotifyOuterClass.GroupSuiteNotify.class, emu.grasscutter.net.proto.GroupSuiteNotifyOuterClass.GroupSuiteNotify.Builder.class);
     }
 
-    public static final int GROUP_MAP_FIELD_NUMBER = 11;
+    public static final int GROUP_MAP_FIELD_NUMBER = 6;
     private static final class GroupMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -143,7 +147,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
       return internalGetGroupMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
      */
     @java.lang.Override
     public boolean containsGroupMap(
@@ -160,14 +164,14 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
       return getGroupMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getGroupMapMap() {
       return internalGetGroupMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
      */
     @java.lang.Override
     public int getGroupMapOrDefault(
@@ -179,7 +183,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+     * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
      */
     @java.lang.Override
     public int getGroupMapOrThrow(
@@ -212,7 +216,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
           output,
           internalGetGroupMap(),
           GroupMapDefaultEntryHolder.defaultEntry,
-          11);
+          6);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -225,7 +229,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(11, groupMap__);
+            .computeMessageSize(6, groupMap__);
       }
       return size;
     }
@@ -366,6 +370,10 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6495
+     * </pre>
+     *
      * Protobuf type {@code GroupSuiteNotify}
      */
     public static final class Builder extends
@@ -381,7 +389,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 6:
             return internalGetGroupMap();
           default:
             throw new RuntimeException(
@@ -392,7 +400,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 6:
             return internalGetMutableGroupMap();
           default:
             throw new RuntimeException(
@@ -500,7 +508,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 90: {
+              case 50: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 groupMap__ = input.readMessage(
                     GroupMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -508,7 +516,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
                     groupMap__.getKey(), groupMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -553,7 +561,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
         return internalGetGroupMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
        */
       @java.lang.Override
       public boolean containsGroupMap(
@@ -570,14 +578,14 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
         return getGroupMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getGroupMapMap() {
         return internalGetGroupMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
        */
       @java.lang.Override
       public int getGroupMapOrDefault(
@@ -589,7 +597,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
        */
       @java.lang.Override
       public int getGroupMapOrThrow(
@@ -609,7 +617,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
        */
       public Builder removeGroupMap(
           int key) {
@@ -628,7 +636,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
         return internalGetMutableGroupMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
        */
       public Builder putGroupMap(
           int key,
@@ -641,7 +649,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; group_map = 11;</code>
+       * <code>map&lt;uint32, uint32&gt; group_map = 6;</code>
        */
       public Builder putAllGroupMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -722,7 +730,7 @@ public final class GroupSuiteNotifyOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026GroupSuiteNotify.proto\"w\n\020GroupSuiteNo" +
-      "tify\0222\n\tgroup_map\030\013 \003(\0132\037.GroupSuiteNoti" +
+      "tify\0222\n\tgroup_map\030\006 \003(\0132\037.GroupSuiteNoti" +
       "fy.GroupMapEntry\032/\n\rGroupMapEntry\022\013\n\003key" +
       "\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"

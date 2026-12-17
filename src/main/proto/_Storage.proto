@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KGMPFJMLCOF.proto";
+
+message _Storage {
+  repeated KGMPFJMLCOF ELCPCJMAKHA = 15;
+}

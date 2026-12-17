@@ -31,22 +31,22 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 param = 14;</code>
+     * <code>uint32 add_progress = 3;</code>
+     * @return The addProgress.
+     */
+    int getAddProgress();
+
+    /**
+     * <code>uint32 param = 8;</code>
      * @return The param.
      */
     int getParam();
 
     /**
-     * <code>uint32 content_type = 8;</code>
+     * <code>uint32 content_type = 14;</code>
      * @return The contentType.
      */
     int getContentType();
-
-    /**
-     * <code>uint32 add_progress = 6;</code>
-     * @return The addProgress.
-     */
-    int getAddProgress();
   }
   /**
    * Protobuf type {@code _QuestProgressInfo}
@@ -90,10 +90,21 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.class, emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder.class);
     }
 
-    public static final int PARAM_FIELD_NUMBER = 14;
+    public static final int ADD_PROGRESS_FIELD_NUMBER = 3;
+    private int addProgress_ = 0;
+    /**
+     * <code>uint32 add_progress = 3;</code>
+     * @return The addProgress.
+     */
+    @java.lang.Override
+    public int getAddProgress() {
+      return addProgress_;
+    }
+
+    public static final int PARAM_FIELD_NUMBER = 8;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 14;</code>
+     * <code>uint32 param = 8;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -101,26 +112,15 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       return param_;
     }
 
-    public static final int CONTENT_TYPE_FIELD_NUMBER = 8;
+    public static final int CONTENT_TYPE_FIELD_NUMBER = 14;
     private int contentType_ = 0;
     /**
-     * <code>uint32 content_type = 8;</code>
+     * <code>uint32 content_type = 14;</code>
      * @return The contentType.
      */
     @java.lang.Override
     public int getContentType() {
       return contentType_;
-    }
-
-    public static final int ADD_PROGRESS_FIELD_NUMBER = 6;
-    private int addProgress_ = 0;
-    /**
-     * <code>uint32 add_progress = 6;</code>
-     * @return The addProgress.
-     */
-    @java.lang.Override
-    public int getAddProgress() {
-      return addProgress_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,13 +138,13 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (addProgress_ != 0) {
-        output.writeUInt32(6, addProgress_);
-      }
-      if (contentType_ != 0) {
-        output.writeUInt32(8, contentType_);
+        output.writeUInt32(3, addProgress_);
       }
       if (param_ != 0) {
-        output.writeUInt32(14, param_);
+        output.writeUInt32(8, param_);
+      }
+      if (contentType_ != 0) {
+        output.writeUInt32(14, contentType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (addProgress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, addProgress_);
-      }
-      if (contentType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, contentType_);
+          .computeUInt32Size(3, addProgress_);
       }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, param_);
+          .computeUInt32Size(8, param_);
+      }
+      if (contentType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, contentType_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo other = (emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo) obj;
 
+      if (getAddProgress()
+          != other.getAddProgress()) return false;
       if (getParam()
           != other.getParam()) return false;
       if (getContentType()
           != other.getContentType()) return false;
-      if (getAddProgress()
-          != other.getAddProgress()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ADD_PROGRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getAddProgress();
       hash = (37 * hash) + PARAM_FIELD_NUMBER;
       hash = (53 * hash) + getParam();
       hash = (37 * hash) + CONTENT_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getContentType();
-      hash = (37 * hash) + ADD_PROGRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getAddProgress();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        addProgress_ = 0;
         param_ = 0;
         contentType_ = 0;
-        addProgress_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.param_ = param_;
+          result.addProgress_ = addProgress_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.contentType_ = contentType_;
+          result.param_ = param_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.addProgress_ = addProgress_;
+          result.contentType_ = contentType_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo other) {
         if (other == emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.getDefaultInstance()) return this;
+        if (other.getAddProgress() != 0) {
+          setAddProgress(other.getAddProgress());
+        }
         if (other.getParam() != 0) {
           setParam(other.getParam());
         }
         if (other.getContentType() != 0) {
           setContentType(other.getContentType());
-        }
-        if (other.getAddProgress() != 0) {
-          setAddProgress(other.getAddProgress());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,19 +432,19 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 24: {
                 addProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 24
               case 64: {
-                contentType_ = input.readUInt32();
+                param_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 64
               case 112: {
-                param_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                contentType_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 112
               default: {
@@ -464,73 +464,9 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int param_ ;
-      /**
-       * <code>uint32 param = 14;</code>
-       * @return The param.
-       */
-      @java.lang.Override
-      public int getParam() {
-        return param_;
-      }
-      /**
-       * <code>uint32 param = 14;</code>
-       * @param value The param to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParam(int value) {
-
-        param_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 param = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParam() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        param_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int contentType_ ;
-      /**
-       * <code>uint32 content_type = 8;</code>
-       * @return The contentType.
-       */
-      @java.lang.Override
-      public int getContentType() {
-        return contentType_;
-      }
-      /**
-       * <code>uint32 content_type = 8;</code>
-       * @param value The contentType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setContentType(int value) {
-
-        contentType_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 content_type = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearContentType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        contentType_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int addProgress_ ;
       /**
-       * <code>uint32 add_progress = 6;</code>
+       * <code>uint32 add_progress = 3;</code>
        * @return The addProgress.
        */
       @java.lang.Override
@@ -538,24 +474,88 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
         return addProgress_;
       }
       /**
-       * <code>uint32 add_progress = 6;</code>
+       * <code>uint32 add_progress = 3;</code>
        * @param value The addProgress to set.
        * @return This builder for chaining.
        */
       public Builder setAddProgress(int value) {
 
         addProgress_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 add_progress = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAddProgress() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        addProgress_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int param_ ;
+      /**
+       * <code>uint32 param = 8;</code>
+       * @return The param.
+       */
+      @java.lang.Override
+      public int getParam() {
+        return param_;
+      }
+      /**
+       * <code>uint32 param = 8;</code>
+       * @param value The param to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParam(int value) {
+
+        param_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 param = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParam() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        param_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int contentType_ ;
+      /**
+       * <code>uint32 content_type = 14;</code>
+       * @return The contentType.
+       */
+      @java.lang.Override
+      public int getContentType() {
+        return contentType_;
+      }
+      /**
+       * <code>uint32 content_type = 14;</code>
+       * @param value The contentType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentType(int value) {
+
+        contentType_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 add_progress = 6;</code>
+       * <code>uint32 content_type = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAddProgress() {
+      public Builder clearContentType() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        addProgress_ = 0;
+        contentType_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\030_QuestProgressInfo.proto\"O\n\022_QuestProg" +
-      "ressInfo\022\r\n\005param\030\016 \001(\r\022\024\n\014content_type\030" +
-      "\010 \001(\r\022\024\n\014add_progress\030\006 \001(\rB\033\n\031emu.grass" +
+      "ressInfo\022\024\n\014add_progress\030\003 \001(\r\022\r\n\005param\030" +
+      "\010 \001(\r\022\024\n\014content_type\030\016 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class QuestProgressInfo extends com.google.protobuf.GeneratedFile {
     internal_static__QuestProgressInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__QuestProgressInfo_descriptor,
-        new java.lang.String[] { "Param", "ContentType", "AddProgress", });
+        new java.lang.String[] { "AddProgress", "Param", "ContentType", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

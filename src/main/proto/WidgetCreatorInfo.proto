@@ -6,7 +6,7 @@ import "WidgetCreateLocationInfo.proto";
 import "WidgetCreatorOpType.proto";
 
 message WidgetCreatorInfo {
-  WidgetCreateLocationInfo location_info = 12;
-  WidgetCreatorOpType op_type = 3;
-  uint32 entity_id = 10;
+  uint32 entity_id = 1;
+  WidgetCreatorOpType op_type = 4;
+  WidgetCreateLocationInfo location_info = 9;
 }

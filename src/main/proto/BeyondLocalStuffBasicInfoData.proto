@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondLocalBlueprintReferenceData.proto";
+import "BeyondLocalStuffValueConfigData.proto";
+
+message BeyondLocalStuffBasicInfoData {
+  uint32 stack_limit = 1;
+  repeated BeyondLocalStuffValueConfigData value_list = 2;
+  bool KOCLKCPPDPJ = 3;
+  BeyondEnumType rarity = 4;
+  BeyondEnumType category = 5;
+  BeyondLocalBlueprintReferenceData blueprint_reference = 6;
+  string description = 501;
+  bool has_currency_value = 502;
+}

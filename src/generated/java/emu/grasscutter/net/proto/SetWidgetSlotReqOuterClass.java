@@ -31,52 +31,56 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @return A list containing the tagList.
      */
     java.util.List<emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag> getTagListList();
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @return The count of tagList.
      */
     int getTagListCount();
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @param index The index of the element to return.
      * @return The tagList at the given index.
      */
     emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag getTagList(int index);
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @return A list containing the enum numeric values on the wire for tagList.
      */
     java.util.List<java.lang.Integer>
     getTagListValueList();
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @param index The index of the value to return.
      * @return The enum numeric value on the wire of tagList at the given index.
      */
     int getTagListValue(int index);
 
     /**
-     * <code>uint32 material_id = 5;</code>
-     * @return The materialId.
-     */
-    int getMaterialId();
-
-    /**
-     * <code>.WidgetSlotOp op = 4;</code>
+     * <code>.WidgetSlotOp op = 8;</code>
      * @return The enum numeric value on the wire for op.
      */
     int getOpValue();
     /**
-     * <code>.WidgetSlotOp op = 4;</code>
+     * <code>.WidgetSlotOp op = 8;</code>
      * @return The op.
      */
     emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp getOp();
+
+    /**
+     * <code>uint32 material_id = 14;</code>
+     * @return The materialId.
+     */
+    int getMaterialId();
   }
   /**
+   * <pre>
+   * CmdId: 26578
+   * </pre>
+   *
    * Protobuf type {@code SetWidgetSlotReq}
    */
   public static final class SetWidgetSlotReq extends
@@ -120,7 +124,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.SetWidgetSlotReqOuterClass.SetWidgetSlotReq.class, emu.grasscutter.net.proto.SetWidgetSlotReqOuterClass.SetWidgetSlotReq.Builder.class);
     }
 
-    public static final int TAG_LIST_FIELD_NUMBER = 11;
+    public static final int TAG_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList tagList_ =
         emptyIntList();
@@ -134,7 +138,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
               }
             };
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @return A list containing the tagList.
      */
     @java.lang.Override
@@ -143,7 +147,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag>(tagList_, tagList_converter_);
     }
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @return The count of tagList.
      */
     @java.lang.Override
@@ -151,7 +155,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
       return tagList_.size();
     }
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @param index The index of the element to return.
      * @return The tagList at the given index.
      */
@@ -160,7 +164,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
       return tagList_converter_.convert(tagList_.getInt(index));
     }
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @return A list containing the enum numeric values on the wire for tagList.
      */
     @java.lang.Override
@@ -169,7 +173,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
       return tagList_;
     }
     /**
-     * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+     * <code>repeated .WidgetSlotTag tag_list = 3;</code>
      * @param index The index of the value to return.
      * @return The enum numeric value on the wire of tagList at the given index.
      */
@@ -179,33 +183,33 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
     }
     private int tagListMemoizedSerializedSize;
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 5;
-    private int materialId_ = 0;
-    /**
-     * <code>uint32 material_id = 5;</code>
-     * @return The materialId.
-     */
-    @java.lang.Override
-    public int getMaterialId() {
-      return materialId_;
-    }
-
-    public static final int OP_FIELD_NUMBER = 4;
+    public static final int OP_FIELD_NUMBER = 8;
     private int op_ = 0;
     /**
-     * <code>.WidgetSlotOp op = 4;</code>
+     * <code>.WidgetSlotOp op = 8;</code>
      * @return The enum numeric value on the wire for op.
      */
     @java.lang.Override public int getOpValue() {
       return op_;
     }
     /**
-     * <code>.WidgetSlotOp op = 4;</code>
+     * <code>.WidgetSlotOp op = 8;</code>
      * @return The op.
      */
     @java.lang.Override public emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp getOp() {
       emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp result = emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.forNumber(op_);
       return result == null ? emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.UNRECOGNIZED : result;
+    }
+
+    public static final int MATERIAL_ID_FIELD_NUMBER = 14;
+    private int materialId_ = 0;
+    /**
+     * <code>uint32 material_id = 14;</code>
+     * @return The materialId.
+     */
+    @java.lang.Override
+    public int getMaterialId() {
+      return materialId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -223,31 +227,23 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
-        output.writeEnum(4, op_);
-      }
-      if (materialId_ != 0) {
-        output.writeUInt32(5, materialId_);
-      }
       if (getTagListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(tagListMemoizedSerializedSize);
       }
       for (int i = 0; i < tagList_.size(); i++) {
         output.writeEnumNoTag(tagList_.getInt(i));
       }
+      if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
+        output.writeEnum(8, op_);
+      }
+      if (materialId_ != 0) {
+        output.writeUInt32(14, materialId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(4, op_);
-      }
-      if (materialId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, materialId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < tagList_.size(); i++) {
@@ -259,6 +255,14 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
           size += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(dataSize);
         }tagListMemoizedSerializedSize = dataSize;
+      }
+      if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(8, op_);
+      }
+      if (materialId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, materialId_);
       }
       return size;
     }
@@ -285,9 +289,9 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
       emu.grasscutter.net.proto.SetWidgetSlotReqOuterClass.SetWidgetSlotReq other = (emu.grasscutter.net.proto.SetWidgetSlotReqOuterClass.SetWidgetSlotReq) obj;
 
       if (!tagList_.equals(other.tagList_)) return false;
+      if (op_ != other.op_) return false;
       if (getMaterialId()
           != other.getMaterialId()) return false;
-      if (op_ != other.op_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -303,10 +307,10 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         hash = (37 * hash) + TAG_LIST_FIELD_NUMBER;
         hash = (53 * hash) + tagList_.hashCode();
       }
-      hash = (37 * hash) + MATERIAL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMaterialId();
       hash = (37 * hash) + OP_FIELD_NUMBER;
       hash = (53 * hash) + op_;
+      hash = (37 * hash) + MATERIAL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMaterialId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -405,6 +409,10 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26578
+     * </pre>
+     *
      * Protobuf type {@code SetWidgetSlotReq}
      */
     public static final class Builder extends
@@ -439,8 +447,8 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         tagList_ = emptyIntList();
-        materialId_ = 0;
         op_ = 0;
+        materialId_ = 0;
         return this;
       }
 
@@ -479,10 +487,10 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
           result.tagList_ = tagList_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.materialId_ = materialId_;
+          result.op_ = op_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.op_ = op_;
+          result.materialId_ = materialId_;
         }
       }
 
@@ -509,11 +517,11 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
           }
           onChanged();
         }
-        if (other.getMaterialId() != 0) {
-          setMaterialId(other.getMaterialId());
-        }
         if (other.op_ != 0) {
           setOpValue(other.getOpValue());
+        }
+        if (other.getMaterialId() != 0) {
+          setMaterialId(other.getMaterialId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -539,23 +547,13 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 32: {
-                op_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 40: {
-                materialId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 40
-              case 88: {
+              case 24: {
                 int tmpRaw = input.readEnum();
                 ensureTagListIsMutable();
                 tagList_.addInt(tmpRaw);
                 break;
-              } // case 88
-              case 90: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureTagListIsMutable();
@@ -564,7 +562,17 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
+              } // case 26
+              case 64: {
+                op_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
+              case 112: {
+                materialId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -590,7 +598,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @return A list containing the tagList.
        */
       public java.util.List<emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag> getTagListList() {
@@ -598,14 +606,14 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
             emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag>(tagList_, tagList_converter_);
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @return The count of tagList.
        */
       public int getTagListCount() {
         return tagList_.size();
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @param index The index of the element to return.
        * @return The tagList at the given index.
        */
@@ -613,7 +621,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return tagList_converter_.convert(tagList_.getInt(index));
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The tagList to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
@@ -628,7 +636,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @param value The tagList to add.
        * @return This builder for chaining.
        */
@@ -640,7 +648,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @param values The tagList to add.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -655,7 +663,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
@@ -665,7 +673,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @return A list containing the enum numeric values on the wire for tagList.
        */
       public java.util.List<java.lang.Integer>
@@ -674,7 +682,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return tagList_;
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @param index The index of the value to return.
        * @return The enum numeric value on the wire of tagList at the given index.
        */
@@ -682,7 +690,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return tagList_.getInt(index);
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The enum numeric value on the wire for tagList to set.
        * @return This builder for chaining.
@@ -695,7 +703,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @param value The enum numeric value on the wire for tagList to add.
        * @return This builder for chaining.
        */
@@ -706,7 +714,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .WidgetSlotTag tag_list = 11;</code>
+       * <code>repeated .WidgetSlotTag tag_list = 3;</code>
        * @param values The enum numeric values on the wire for tagList to add.
        * @return This builder for chaining.
        */
@@ -720,59 +728,27 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private int materialId_ ;
-      /**
-       * <code>uint32 material_id = 5;</code>
-       * @return The materialId.
-       */
-      @java.lang.Override
-      public int getMaterialId() {
-        return materialId_;
-      }
-      /**
-       * <code>uint32 material_id = 5;</code>
-       * @param value The materialId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaterialId(int value) {
-
-        materialId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 material_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaterialId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        materialId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int op_ = 0;
       /**
-       * <code>.WidgetSlotOp op = 4;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @return The enum numeric value on the wire for op.
        */
       @java.lang.Override public int getOpValue() {
         return op_;
       }
       /**
-       * <code>.WidgetSlotOp op = 4;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @param value The enum numeric value on the wire for op to set.
        * @return This builder for chaining.
        */
       public Builder setOpValue(int value) {
         op_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.WidgetSlotOp op = 4;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @return The op.
        */
       @java.lang.Override
@@ -781,25 +757,57 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
         return result == null ? emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.UNRECOGNIZED : result;
       }
       /**
-       * <code>.WidgetSlotOp op = 4;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @param value The op to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setOp(emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         op_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.WidgetSlotOp op = 4;</code>
+       * <code>.WidgetSlotOp op = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearOp() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         op_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int materialId_ ;
+      /**
+       * <code>uint32 material_id = 14;</code>
+       * @return The materialId.
+       */
+      @java.lang.Override
+      public int getMaterialId() {
+        return materialId_;
+      }
+      /**
+       * <code>uint32 material_id = 14;</code>
+       * @param value The materialId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaterialId(int value) {
+
+        materialId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 material_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaterialId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        materialId_ = 0;
         onChanged();
         return this;
       }
@@ -871,9 +879,9 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n\026SetWidgetSlotReq.proto\032\022WidgetSlotOp.p" +
       "roto\032\023WidgetSlotTag.proto\"d\n\020SetWidgetSl" +
-      "otReq\022 \n\010tag_list\030\013 \003(\0162\016.WidgetSlotTag\022" +
-      "\023\n\013material_id\030\005 \001(\r\022\031\n\002op\030\004 \001(\0162\r.Widge" +
-      "tSlotOpB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "otReq\022 \n\010tag_list\030\003 \003(\0162\016.WidgetSlotTag\022" +
+      "\031\n\002op\030\010 \001(\0162\r.WidgetSlotOp\022\023\n\013material_i" +
+      "d\030\016 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -887,7 +895,7 @@ public final class SetWidgetSlotReqOuterClass extends com.google.protobuf.Genera
     internal_static_SetWidgetSlotReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SetWidgetSlotReq_descriptor,
-        new java.lang.String[] { "TagList", "MaterialId", "Op", });
+        new java.lang.String[] { "TagList", "Op", "MaterialId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.WidgetSlotOpOuterClass.getDescriptor();
     emu.grasscutter.net.proto.WidgetSlotTagOuterClass.getDescriptor();

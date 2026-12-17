@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalDutyCustomSkillItemData.proto";
+
+message BeyondLocalDutyCustomSkillConfigData {
+  bool NPEPJDEPHGO = 1;
+  BeyondLocalDutyCustomSkillItemData BNIGFEFHDJP = 2;
+  int32 custom_skill_count = 3;
+  repeated BeyondLocalDutyCustomSkillItemData PIHGODIGABM = 4;
+  int32 CBBBJDMACKD = 5;
+  repeated BeyondLocalDutyCustomSkillItemData IPHDALCCEEI = 6;
+  bool CBAFMKLKCJB = 7;
+  BeyondLocalDutyCustomSkillItemData CGPOOLEDLGJ = 8;
+  int32 FEKHCDHJAHE = 9;
+  repeated BeyondLocalDutyCustomSkillItemData DNLEPILCKCO = 10;
+  bool PFLMDFIOODP = 11;
+  BeyondLocalDutyCustomSkillItemData MNCNHHCMLIG = 12;
+}

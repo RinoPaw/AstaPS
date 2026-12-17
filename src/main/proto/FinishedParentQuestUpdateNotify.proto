@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ParentQuest.proto";
 
+// CmdId: 27103
 message FinishedParentQuestUpdateNotify {
-  repeated ParentQuest parent_quest_list = 2;
+  repeated ParentQuest parent_quest_list = 9;
 }

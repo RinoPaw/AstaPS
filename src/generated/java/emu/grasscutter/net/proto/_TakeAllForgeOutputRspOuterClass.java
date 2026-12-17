@@ -31,51 +31,27 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> 
         getOutputItemListList();
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOutputItemList(int index);
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     int getOutputItemListCount();
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
         getOutputItemListOrBuilderList();
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOutputItemListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> 
-        getExtraOutputItemListList();
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getExtraOutputItemList(int index);
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    int getExtraOutputItemListCount();
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
-        getExtraOutputItemListOrBuilderList();
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getExtraOutputItemListOrBuilder(
         int index);
 
     /**
@@ -103,29 +79,57 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         int index);
 
     /**
-     * <code>repeated int32 unknown_list = 3;</code>
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> 
+        getExtraOutputItemListList();
+    /**
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getExtraOutputItemList(int index);
+    /**
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    int getExtraOutputItemListCount();
+    /**
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
+        getExtraOutputItemListOrBuilderList();
+    /**
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getExtraOutputItemListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated int32 unknown_list = 12;</code>
      * @return A list containing the unknownList.
      */
     java.util.List<java.lang.Integer> getUnknownListList();
     /**
-     * <code>repeated int32 unknown_list = 3;</code>
+     * <code>repeated int32 unknown_list = 12;</code>
      * @return The count of unknownList.
      */
     int getUnknownListCount();
     /**
-     * <code>repeated int32 unknown_list = 3;</code>
+     * <code>repeated int32 unknown_list = 12;</code>
      * @param index The index of the element to return.
      * @return The unknownList at the given index.
      */
     int getUnknownList(int index);
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 21246
+   * </pre>
+   *
    * Protobuf type {@code _TakeAllForgeOutputRsp}
    */
   public static final class _TakeAllForgeOutputRsp extends
@@ -148,8 +152,8 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
     }
     private _TakeAllForgeOutputRsp() {
       outputItemList_ = java.util.Collections.emptyList();
-      extraOutputItemList_ = java.util.Collections.emptyList();
       returnItemList_ = java.util.Collections.emptyList();
+      extraOutputItemList_ = java.util.Collections.emptyList();
       unknownList_ = emptyIntList();
     }
 
@@ -171,18 +175,18 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto._TakeAllForgeOutputRspOuterClass._TakeAllForgeOutputRsp.class, emu.grasscutter.net.proto._TakeAllForgeOutputRspOuterClass._TakeAllForgeOutputRsp.Builder.class);
     }
 
-    public static final int OUTPUT_ITEM_LIST_FIELD_NUMBER = 14;
+    public static final int OUTPUT_ITEM_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> outputItemList_;
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getOutputItemListList() {
       return outputItemList_;
     }
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
@@ -190,67 +194,26 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
       return outputItemList_;
     }
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     @java.lang.Override
     public int getOutputItemListCount() {
       return outputItemList_.size();
     }
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOutputItemList(int index) {
       return outputItemList_.get(index);
     }
     /**
-     * <code>repeated .ItemHint output_item_list = 14;</code>
+     * <code>repeated .ItemHint output_item_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOutputItemListOrBuilder(
         int index) {
       return outputItemList_.get(index);
-    }
-
-    public static final int EXTRA_OUTPUT_ITEM_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> extraOutputItemList_;
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getExtraOutputItemListList() {
-      return extraOutputItemList_;
-    }
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
-        getExtraOutputItemListOrBuilderList() {
-      return extraOutputItemList_;
-    }
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    @java.lang.Override
-    public int getExtraOutputItemListCount() {
-      return extraOutputItemList_.size();
-    }
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getExtraOutputItemList(int index) {
-      return extraOutputItemList_.get(index);
-    }
-    /**
-     * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getExtraOutputItemListOrBuilder(
-        int index) {
-      return extraOutputItemList_.get(index);
     }
 
     public static final int RETURN_ITEM_LIST_FIELD_NUMBER = 8;
@@ -294,12 +257,53 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
       return returnItemList_.get(index);
     }
 
-    public static final int UNKNOWN_LIST_FIELD_NUMBER = 3;
+    public static final int EXTRA_OUTPUT_ITEM_LIST_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> extraOutputItemList_;
+    /**
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getExtraOutputItemListList() {
+      return extraOutputItemList_;
+    }
+    /**
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
+        getExtraOutputItemListOrBuilderList() {
+      return extraOutputItemList_;
+    }
+    /**
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    @java.lang.Override
+    public int getExtraOutputItemListCount() {
+      return extraOutputItemList_.size();
+    }
+    /**
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getExtraOutputItemList(int index) {
+      return extraOutputItemList_.get(index);
+    }
+    /**
+     * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getExtraOutputItemListOrBuilder(
+        int index) {
+      return extraOutputItemList_.get(index);
+    }
+
+    public static final int UNKNOWN_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList unknownList_ =
         emptyIntList();
     /**
-     * <code>repeated int32 unknown_list = 3;</code>
+     * <code>repeated int32 unknown_list = 12;</code>
      * @return A list containing the unknownList.
      */
     @java.lang.Override
@@ -308,14 +312,14 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
       return unknownList_;
     }
     /**
-     * <code>repeated int32 unknown_list = 3;</code>
+     * <code>repeated int32 unknown_list = 12;</code>
      * @return The count of unknownList.
      */
     public int getUnknownListCount() {
       return unknownList_.size();
     }
     /**
-     * <code>repeated int32 unknown_list = 3;</code>
+     * <code>repeated int32 unknown_list = 12;</code>
      * @param index The index of the element to return.
      * @return The unknownList at the given index.
      */
@@ -324,10 +328,10 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
     }
     private int unknownListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 13;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -350,29 +354,56 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < outputItemList_.size(); i++) {
+        output.writeMessage(3, outputItemList_.get(i));
+      }
+      for (int i = 0; i < returnItemList_.size(); i++) {
+        output.writeMessage(8, returnItemList_.get(i));
+      }
+      for (int i = 0; i < extraOutputItemList_.size(); i++) {
+        output.writeMessage(11, extraOutputItemList_.get(i));
+      }
       if (getUnknownListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(unknownListMemoizedSerializedSize);
       }
       for (int i = 0; i < unknownList_.size(); i++) {
         output.writeInt32NoTag(unknownList_.getInt(i));
       }
-      for (int i = 0; i < returnItemList_.size(); i++) {
-        output.writeMessage(8, returnItemList_.get(i));
-      }
       if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
-      }
-      for (int i = 0; i < extraOutputItemList_.size(); i++) {
-        output.writeMessage(13, extraOutputItemList_.get(i));
-      }
-      for (int i = 0; i < outputItemList_.size(); i++) {
-        output.writeMessage(14, outputItemList_.get(i));
+        output.writeInt32(13, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = outputItemList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(outputItemList_.get(i));
+            }
+            size += 1 * count;
+          }
+
+          {
+            final int count = returnItemList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(returnItemList_.get(i));
+            }
+            size += 1 * count;
+          }
+
+          {
+            final int count = extraOutputItemList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(extraOutputItemList_.get(i));
+            }
+            size += 1 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < unknownList_.size(); i++) {
@@ -387,37 +418,10 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         }
         unknownListMemoizedSerializedSize = dataSize;
       }
-
-          {
-            final int count = returnItemList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(returnItemList_.get(i));
-            }
-            size += 1 * count;
-          }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+          .computeInt32Size(13, retcode_);
       }
-
-          {
-            final int count = extraOutputItemList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(extraOutputItemList_.get(i));
-            }
-            size += 1 * count;
-          }
-
-          {
-            final int count = outputItemList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(outputItemList_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -444,10 +448,10 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
 
       if (!getOutputItemListList()
           .equals(other.getOutputItemListList())) return false;
-      if (!getExtraOutputItemListList()
-          .equals(other.getExtraOutputItemListList())) return false;
       if (!getReturnItemListList()
           .equals(other.getReturnItemListList())) return false;
+      if (!getExtraOutputItemListList()
+          .equals(other.getExtraOutputItemListList())) return false;
       if (!getUnknownListList()
           .equals(other.getUnknownListList())) return false;
       if (getRetcode()
@@ -467,13 +471,13 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         hash = (37 * hash) + OUTPUT_ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOutputItemListList().hashCode();
       }
-      if (getExtraOutputItemListCount() > 0) {
-        hash = (37 * hash) + EXTRA_OUTPUT_ITEM_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getExtraOutputItemListList().hashCode();
-      }
       if (getReturnItemListCount() > 0) {
         hash = (37 * hash) + RETURN_ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getReturnItemListList().hashCode();
+      }
+      if (getExtraOutputItemListCount() > 0) {
+        hash = (37 * hash) + EXTRA_OUTPUT_ITEM_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getExtraOutputItemListList().hashCode();
       }
       if (getUnknownListCount() > 0) {
         hash = (37 * hash) + UNKNOWN_LIST_FIELD_NUMBER;
@@ -579,6 +583,10 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21246
+     * </pre>
+     *
      * Protobuf type {@code _TakeAllForgeOutputRsp}
      */
     public static final class Builder extends
@@ -619,18 +627,18 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
           outputItemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        if (extraOutputItemListBuilder_ == null) {
-          extraOutputItemList_ = java.util.Collections.emptyList();
-        } else {
-          extraOutputItemList_ = null;
-          extraOutputItemListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000002);
         if (returnItemListBuilder_ == null) {
           returnItemList_ = java.util.Collections.emptyList();
         } else {
           returnItemList_ = null;
           returnItemListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        if (extraOutputItemListBuilder_ == null) {
+          extraOutputItemList_ = java.util.Collections.emptyList();
+        } else {
+          extraOutputItemList_ = null;
+          extraOutputItemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
         unknownList_ = emptyIntList();
@@ -677,23 +685,23 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         } else {
           result.outputItemList_ = outputItemListBuilder_.build();
         }
-        if (extraOutputItemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
-            extraOutputItemList_ = java.util.Collections.unmodifiableList(extraOutputItemList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
-          }
-          result.extraOutputItemList_ = extraOutputItemList_;
-        } else {
-          result.extraOutputItemList_ = extraOutputItemListBuilder_.build();
-        }
         if (returnItemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             returnItemList_ = java.util.Collections.unmodifiableList(returnItemList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.returnItemList_ = returnItemList_;
         } else {
           result.returnItemList_ = returnItemListBuilder_.build();
+        }
+        if (extraOutputItemListBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            extraOutputItemList_ = java.util.Collections.unmodifiableList(extraOutputItemList_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.extraOutputItemList_ = extraOutputItemList_;
+        } else {
+          result.extraOutputItemList_ = extraOutputItemListBuilder_.build();
         }
       }
 
@@ -746,37 +754,11 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
             }
           }
         }
-        if (extraOutputItemListBuilder_ == null) {
-          if (!other.extraOutputItemList_.isEmpty()) {
-            if (extraOutputItemList_.isEmpty()) {
-              extraOutputItemList_ = other.extraOutputItemList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-            } else {
-              ensureExtraOutputItemListIsMutable();
-              extraOutputItemList_.addAll(other.extraOutputItemList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.extraOutputItemList_.isEmpty()) {
-            if (extraOutputItemListBuilder_.isEmpty()) {
-              extraOutputItemListBuilder_.dispose();
-              extraOutputItemListBuilder_ = null;
-              extraOutputItemList_ = other.extraOutputItemList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-              extraOutputItemListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetExtraOutputItemListFieldBuilder() : null;
-            } else {
-              extraOutputItemListBuilder_.addAllMessages(other.extraOutputItemList_);
-            }
-          }
-        }
         if (returnItemListBuilder_ == null) {
           if (!other.returnItemList_.isEmpty()) {
             if (returnItemList_.isEmpty()) {
               returnItemList_ = other.returnItemList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureReturnItemListIsMutable();
               returnItemList_.addAll(other.returnItemList_);
@@ -789,12 +771,38 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
               returnItemListBuilder_.dispose();
               returnItemListBuilder_ = null;
               returnItemList_ = other.returnItemList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
               returnItemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetReturnItemListFieldBuilder() : null;
             } else {
               returnItemListBuilder_.addAllMessages(other.returnItemList_);
+            }
+          }
+        }
+        if (extraOutputItemListBuilder_ == null) {
+          if (!other.extraOutputItemList_.isEmpty()) {
+            if (extraOutputItemList_.isEmpty()) {
+              extraOutputItemList_ = other.extraOutputItemList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureExtraOutputItemListIsMutable();
+              extraOutputItemList_.addAll(other.extraOutputItemList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.extraOutputItemList_.isEmpty()) {
+            if (extraOutputItemListBuilder_.isEmpty()) {
+              extraOutputItemListBuilder_.dispose();
+              extraOutputItemListBuilder_ = null;
+              extraOutputItemList_ = other.extraOutputItemList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              extraOutputItemListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetExtraOutputItemListFieldBuilder() : null;
+            } else {
+              extraOutputItemListBuilder_.addAllMessages(other.extraOutputItemList_);
             }
           }
         }
@@ -836,20 +844,17 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 24: {
-                int v = input.readInt32();
-                ensureUnknownListIsMutable();
-                unknownList_.addInt(v);
-                break;
-              } // case 24
               case 26: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureUnknownListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  unknownList_.addInt(input.readInt32());
+                emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
+                        extensionRegistry);
+                if (outputItemListBuilder_ == null) {
+                  ensureOutputItemListIsMutable();
+                  outputItemList_.add(m);
+                } else {
+                  outputItemListBuilder_.addMessage(m);
                 }
-                input.popLimit(limit);
                 break;
               } // case 26
               case 66: {
@@ -865,12 +870,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
                 }
                 break;
               } // case 66
-              case 96: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 96
-              case 106: {
+              case 90: {
                 emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
@@ -882,20 +882,28 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
                   extraOutputItemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
-              case 114: {
-                emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
-                        extensionRegistry);
-                if (outputItemListBuilder_ == null) {
-                  ensureOutputItemListIsMutable();
-                  outputItemList_.add(m);
-                } else {
-                  outputItemListBuilder_.addMessage(m);
-                }
+              } // case 90
+              case 96: {
+                int v = input.readInt32();
+                ensureUnknownListIsMutable();
+                unknownList_.addInt(v);
                 break;
-              } // case 114
+              } // case 96
+              case 98: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureUnknownListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  unknownList_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 98
+              case 104: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -926,7 +934,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> outputItemListBuilder_;
 
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getOutputItemListList() {
         if (outputItemListBuilder_ == null) {
@@ -936,7 +944,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public int getOutputItemListCount() {
         if (outputItemListBuilder_ == null) {
@@ -946,7 +954,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOutputItemList(int index) {
         if (outputItemListBuilder_ == null) {
@@ -956,7 +964,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public Builder setOutputItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -971,7 +979,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public Builder setOutputItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -985,7 +993,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public Builder addOutputItemList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
         if (outputItemListBuilder_ == null) {
@@ -999,7 +1007,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public Builder addOutputItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -1014,7 +1022,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public Builder addOutputItemList(
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1028,7 +1036,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public Builder addOutputItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1042,7 +1050,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public Builder addAllOutputItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
@@ -1057,7 +1065,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public Builder clearOutputItemList() {
         if (outputItemListBuilder_ == null) {
@@ -1070,7 +1078,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public Builder removeOutputItemList(int index) {
         if (outputItemListBuilder_ == null) {
@@ -1083,14 +1091,14 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder getOutputItemListBuilder(
           int index) {
         return internalGetOutputItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOutputItemListOrBuilder(
           int index) {
@@ -1100,7 +1108,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
            getOutputItemListOrBuilderList() {
@@ -1111,14 +1119,14 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addOutputItemListBuilder() {
         return internalGetOutputItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addOutputItemListBuilder(
           int index) {
@@ -1126,7 +1134,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
             index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint output_item_list = 14;</code>
+       * <code>repeated .ItemHint output_item_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder> 
            getOutputItemListBuilderList() {
@@ -1147,246 +1155,12 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return outputItemListBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> extraOutputItemList_ =
-        java.util.Collections.emptyList();
-      private void ensureExtraOutputItemListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          extraOutputItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint>(extraOutputItemList_);
-          bitField0_ |= 0x00000002;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> extraOutputItemListBuilder_;
-
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getExtraOutputItemListList() {
-        if (extraOutputItemListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(extraOutputItemList_);
-        } else {
-          return extraOutputItemListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public int getExtraOutputItemListCount() {
-        if (extraOutputItemListBuilder_ == null) {
-          return extraOutputItemList_.size();
-        } else {
-          return extraOutputItemListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getExtraOutputItemList(int index) {
-        if (extraOutputItemListBuilder_ == null) {
-          return extraOutputItemList_.get(index);
-        } else {
-          return extraOutputItemListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public Builder setExtraOutputItemList(
-          int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
-        if (extraOutputItemListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureExtraOutputItemListIsMutable();
-          extraOutputItemList_.set(index, value);
-          onChanged();
-        } else {
-          extraOutputItemListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public Builder setExtraOutputItemList(
-          int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
-        if (extraOutputItemListBuilder_ == null) {
-          ensureExtraOutputItemListIsMutable();
-          extraOutputItemList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          extraOutputItemListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public Builder addExtraOutputItemList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
-        if (extraOutputItemListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureExtraOutputItemListIsMutable();
-          extraOutputItemList_.add(value);
-          onChanged();
-        } else {
-          extraOutputItemListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public Builder addExtraOutputItemList(
-          int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
-        if (extraOutputItemListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureExtraOutputItemListIsMutable();
-          extraOutputItemList_.add(index, value);
-          onChanged();
-        } else {
-          extraOutputItemListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public Builder addExtraOutputItemList(
-          emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
-        if (extraOutputItemListBuilder_ == null) {
-          ensureExtraOutputItemListIsMutable();
-          extraOutputItemList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          extraOutputItemListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public Builder addExtraOutputItemList(
-          int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
-        if (extraOutputItemListBuilder_ == null) {
-          ensureExtraOutputItemListIsMutable();
-          extraOutputItemList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          extraOutputItemListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public Builder addAllExtraOutputItemList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
-        if (extraOutputItemListBuilder_ == null) {
-          ensureExtraOutputItemListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, extraOutputItemList_);
-          onChanged();
-        } else {
-          extraOutputItemListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public Builder clearExtraOutputItemList() {
-        if (extraOutputItemListBuilder_ == null) {
-          extraOutputItemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-        } else {
-          extraOutputItemListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public Builder removeExtraOutputItemList(int index) {
-        if (extraOutputItemListBuilder_ == null) {
-          ensureExtraOutputItemListIsMutable();
-          extraOutputItemList_.remove(index);
-          onChanged();
-        } else {
-          extraOutputItemListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder getExtraOutputItemListBuilder(
-          int index) {
-        return internalGetExtraOutputItemListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getExtraOutputItemListOrBuilder(
-          int index) {
-        if (extraOutputItemListBuilder_ == null) {
-          return extraOutputItemList_.get(index);  } else {
-          return extraOutputItemListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
-           getExtraOutputItemListOrBuilderList() {
-        if (extraOutputItemListBuilder_ != null) {
-          return extraOutputItemListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(extraOutputItemList_);
-        }
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addExtraOutputItemListBuilder() {
-        return internalGetExtraOutputItemListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addExtraOutputItemListBuilder(
-          int index) {
-        return internalGetExtraOutputItemListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ItemHint extra_output_item_list = 13;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder> 
-           getExtraOutputItemListBuilderList() {
-        return internalGetExtraOutputItemListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
-          internalGetExtraOutputItemListFieldBuilder() {
-        if (extraOutputItemListBuilder_ == null) {
-          extraOutputItemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder>(
-                  extraOutputItemList_,
-                  ((bitField0_ & 0x00000002) != 0),
-                  getParentForChildren(),
-                  isClean());
-          extraOutputItemList_ = null;
-        }
-        return extraOutputItemListBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> returnItemList_ =
         java.util.Collections.emptyList();
       private void ensureReturnItemListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           returnItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint>(returnItemList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -1530,7 +1304,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
       public Builder clearReturnItemList() {
         if (returnItemListBuilder_ == null) {
           returnItemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           returnItemListBuilder_.clear();
@@ -1607,12 +1381,246 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
           returnItemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder>(
                   returnItemList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           returnItemList_ = null;
         }
         return returnItemListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> extraOutputItemList_ =
+        java.util.Collections.emptyList();
+      private void ensureExtraOutputItemListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          extraOutputItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint>(extraOutputItemList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> extraOutputItemListBuilder_;
+
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getExtraOutputItemListList() {
+        if (extraOutputItemListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(extraOutputItemList_);
+        } else {
+          return extraOutputItemListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public int getExtraOutputItemListCount() {
+        if (extraOutputItemListBuilder_ == null) {
+          return extraOutputItemList_.size();
+        } else {
+          return extraOutputItemListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getExtraOutputItemList(int index) {
+        if (extraOutputItemListBuilder_ == null) {
+          return extraOutputItemList_.get(index);
+        } else {
+          return extraOutputItemListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public Builder setExtraOutputItemList(
+          int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
+        if (extraOutputItemListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureExtraOutputItemListIsMutable();
+          extraOutputItemList_.set(index, value);
+          onChanged();
+        } else {
+          extraOutputItemListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public Builder setExtraOutputItemList(
+          int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
+        if (extraOutputItemListBuilder_ == null) {
+          ensureExtraOutputItemListIsMutable();
+          extraOutputItemList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          extraOutputItemListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public Builder addExtraOutputItemList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
+        if (extraOutputItemListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureExtraOutputItemListIsMutable();
+          extraOutputItemList_.add(value);
+          onChanged();
+        } else {
+          extraOutputItemListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public Builder addExtraOutputItemList(
+          int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
+        if (extraOutputItemListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureExtraOutputItemListIsMutable();
+          extraOutputItemList_.add(index, value);
+          onChanged();
+        } else {
+          extraOutputItemListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public Builder addExtraOutputItemList(
+          emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
+        if (extraOutputItemListBuilder_ == null) {
+          ensureExtraOutputItemListIsMutable();
+          extraOutputItemList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          extraOutputItemListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public Builder addExtraOutputItemList(
+          int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
+        if (extraOutputItemListBuilder_ == null) {
+          ensureExtraOutputItemListIsMutable();
+          extraOutputItemList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          extraOutputItemListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public Builder addAllExtraOutputItemList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
+        if (extraOutputItemListBuilder_ == null) {
+          ensureExtraOutputItemListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, extraOutputItemList_);
+          onChanged();
+        } else {
+          extraOutputItemListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public Builder clearExtraOutputItemList() {
+        if (extraOutputItemListBuilder_ == null) {
+          extraOutputItemList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          extraOutputItemListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public Builder removeExtraOutputItemList(int index) {
+        if (extraOutputItemListBuilder_ == null) {
+          ensureExtraOutputItemListIsMutable();
+          extraOutputItemList_.remove(index);
+          onChanged();
+        } else {
+          extraOutputItemListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder getExtraOutputItemListBuilder(
+          int index) {
+        return internalGetExtraOutputItemListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getExtraOutputItemListOrBuilder(
+          int index) {
+        if (extraOutputItemListBuilder_ == null) {
+          return extraOutputItemList_.get(index);  } else {
+          return extraOutputItemListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
+           getExtraOutputItemListOrBuilderList() {
+        if (extraOutputItemListBuilder_ != null) {
+          return extraOutputItemListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(extraOutputItemList_);
+        }
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addExtraOutputItemListBuilder() {
+        return internalGetExtraOutputItemListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addExtraOutputItemListBuilder(
+          int index) {
+        return internalGetExtraOutputItemListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .ItemHint extra_output_item_list = 11;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder> 
+           getExtraOutputItemListBuilderList() {
+        return internalGetExtraOutputItemListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
+          internalGetExtraOutputItemListFieldBuilder() {
+        if (extraOutputItemListBuilder_ == null) {
+          extraOutputItemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder>(
+                  extraOutputItemList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          extraOutputItemList_ = null;
+        }
+        return extraOutputItemListBuilder_;
       }
 
       private com.google.protobuf.Internal.IntList unknownList_ = emptyIntList();
@@ -1623,7 +1631,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated int32 unknown_list = 3;</code>
+       * <code>repeated int32 unknown_list = 12;</code>
        * @return A list containing the unknownList.
        */
       public java.util.List<java.lang.Integer>
@@ -1632,14 +1640,14 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return unknownList_;
       }
       /**
-       * <code>repeated int32 unknown_list = 3;</code>
+       * <code>repeated int32 unknown_list = 12;</code>
        * @return The count of unknownList.
        */
       public int getUnknownListCount() {
         return unknownList_.size();
       }
       /**
-       * <code>repeated int32 unknown_list = 3;</code>
+       * <code>repeated int32 unknown_list = 12;</code>
        * @param index The index of the element to return.
        * @return The unknownList at the given index.
        */
@@ -1647,7 +1655,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return unknownList_.getInt(index);
       }
       /**
-       * <code>repeated int32 unknown_list = 3;</code>
+       * <code>repeated int32 unknown_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The unknownList to set.
        * @return This builder for chaining.
@@ -1662,7 +1670,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated int32 unknown_list = 3;</code>
+       * <code>repeated int32 unknown_list = 12;</code>
        * @param value The unknownList to add.
        * @return This builder for chaining.
        */
@@ -1675,7 +1683,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated int32 unknown_list = 3;</code>
+       * <code>repeated int32 unknown_list = 12;</code>
        * @param values The unknownList to add.
        * @return This builder for chaining.
        */
@@ -1689,7 +1697,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated int32 unknown_list = 3;</code>
+       * <code>repeated int32 unknown_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnknownList() {
@@ -1701,7 +1709,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 13;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -1709,7 +1717,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 13;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -1721,7 +1729,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1798,10 +1806,10 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034_TakeAllForgeOutputRsp.proto\032\016ItemHint" +
       ".proto\"\264\001\n\026_TakeAllForgeOutputRsp\022#\n\020out" +
-      "put_item_list\030\016 \003(\0132\t.ItemHint\022)\n\026extra_" +
-      "output_item_list\030\r \003(\0132\t.ItemHint\022#\n\020ret" +
-      "urn_item_list\030\010 \003(\0132\t.ItemHint\022\024\n\014unknow" +
-      "n_list\030\003 \003(\005\022\017\n\007retcode\030\014 \001(\005B=\n\031emu.gra" +
+      "put_item_list\030\003 \003(\0132\t.ItemHint\022#\n\020return" +
+      "_item_list\030\010 \003(\0132\t.ItemHint\022)\n\026extra_out" +
+      "put_item_list\030\013 \003(\0132\t.ItemHint\022\024\n\014unknow" +
+      "n_list\030\014 \003(\005\022\017\n\007retcode\030\r \001(\005B=\n\031emu.gra" +
       "sscutter.net.protoB _TakeAllForgeOutputR" +
       "spOuterClassb\006proto3"
     };
@@ -1815,7 +1823,7 @@ public final class _TakeAllForgeOutputRspOuterClass extends com.google.protobuf.
     internal_static__TakeAllForgeOutputRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TakeAllForgeOutputRsp_descriptor,
-        new java.lang.String[] { "OutputItemList", "ExtraOutputItemList", "ReturnItemList", "UnknownList", "Retcode", });
+        new java.lang.String[] { "OutputItemList", "ReturnItemList", "ExtraOutputItemList", "UnknownList", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemHintOuterClass.getDescriptor();
   }

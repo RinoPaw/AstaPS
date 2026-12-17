@@ -543,6 +543,10 @@ public final class AbilityInvokeArgumentOuterClass extends com.google.protobuf.G
      * <code>AbilityInvokeArgument_ABILITY_MIXIN_DISABLE_ALL_COLLIDER = 168;</code>
      */
     AbilityInvokeArgument_ABILITY_MIXIN_DISABLE_ALL_COLLIDER(168),
+    /**
+     * <code>AbilityInvokeArgument_ABILITY_MIXIN_VOXEL_ROCK_EXCAVATION = 169;</code>
+     */
+    AbilityInvokeArgument_ABILITY_MIXIN_VOXEL_ROCK_EXCAVATION(169),
     UNRECOGNIZED(-1),
     ;
 
@@ -1067,6 +1071,10 @@ public final class AbilityInvokeArgumentOuterClass extends com.google.protobuf.G
      * <code>AbilityInvokeArgument_ABILITY_MIXIN_DISABLE_ALL_COLLIDER = 168;</code>
      */
     public static final int AbilityInvokeArgument_ABILITY_MIXIN_DISABLE_ALL_COLLIDER_VALUE = 168;
+    /**
+     * <code>AbilityInvokeArgument_ABILITY_MIXIN_VOXEL_ROCK_EXCAVATION = 169;</code>
+     */
+    public static final int AbilityInvokeArgument_ABILITY_MIXIN_VOXEL_ROCK_EXCAVATION_VALUE = 169;
 
 
     public final int getNumber() {
@@ -1221,6 +1229,7 @@ public final class AbilityInvokeArgumentOuterClass extends com.google.protobuf.G
         case 166: return AbilityInvokeArgument_ABILITY_MIXIN_MONSTER_FIXED_WARPING;
         case 167: return AbilityInvokeArgument_ABILITY_MIXIN_MODIFY_BE_HIT_NEW_ELEMENT_REACTION_DAMAGE_COUNT;
         case 168: return AbilityInvokeArgument_ABILITY_MIXIN_DISABLE_ALL_COLLIDER;
+        case 169: return AbilityInvokeArgument_ABILITY_MIXIN_VOXEL_ROCK_EXCAVATION;
         default: return null;
       }
     }
@@ -1286,7 +1295,7 @@ public final class AbilityInvokeArgumentOuterClass extends com.google.protobuf.G
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033AbilityInvokeArgument.proto*\343>\n\025Abilit" +
+      "\n\033AbilityInvokeArgument.proto*\243?\n\025Abilit" +
       "yInvokeArgument\022&\n\"AbilityInvokeArgument" +
       "_ABILITY_NONE\020\000\0226\n2AbilityInvokeArgument" +
       "_ABILITY_META_MODIFIER_CHANGE\020\001\022F\nBAbili" +
@@ -1487,8 +1496,10 @@ public final class AbilityInvokeArgumentOuterClass extends com.google.protobuf.G
       "ilityInvokeArgument_ABILITY_MIXIN_MODIFY" +
       "_BE_HIT_NEW_ELEMENT_REACTION_DAMAGE_COUN" +
       "T\020\247\001\022=\n8AbilityInvokeArgument_ABILITY_MI" +
-      "XIN_DISABLE_ALL_COLLIDER\020\250\001B\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "XIN_DISABLE_ALL_COLLIDER\020\250\001\022>\n9AbilityIn" +
+      "vokeArgument_ABILITY_MIXIN_VOXEL_ROCK_EX" +
+      "CAVATION\020\251\001B\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondSkillType.proto";
+
+message BeyondLocalSkillBaseConfigData {
+  BeyondSkillType skill_type = 4;
+  uint32 KJDAFJKJJPK = 5;
+  uint32 LIIGMFBCHAG = 6;
+  uint32 HBCHNAAIILL = 7;
+}

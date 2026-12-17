@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BrickBreakerPlayerBattleInfo.proto";
+import "BrickBreakerStageType.proto";
+
+message BrickBreakerStageInfo {
+  BrickBreakerStageType stage_type = 4;
+  uint32 level_id = 12;
+  repeated BrickBreakerPlayerBattleInfo battle_info_list = 13;
+}

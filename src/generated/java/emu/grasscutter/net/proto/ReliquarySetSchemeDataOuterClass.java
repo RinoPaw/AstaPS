@@ -31,57 +31,57 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> 
-        getCustomSchemeListList();
-    /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getCustomSchemeList(int index);
-    /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    int getCustomSchemeListCount();
-    /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
-        getCustomSchemeListOrBuilderList();
-    /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getCustomSchemeListOrBuilder(
-        int index);
-
-    /**
-     * <code>uint32 reliquary_set_id = 8;</code>
+     * <code>uint32 reliquary_set_id = 4;</code>
      * @return The reliquarySetId.
      */
     int getReliquarySetId();
 
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> 
         getDefaultSchemeListList();
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getDefaultSchemeList(int index);
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     int getDefaultSchemeListCount();
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
         getDefaultSchemeListOrBuilderList();
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getDefaultSchemeListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> 
+        getCustomSchemeListList();
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getCustomSchemeList(int index);
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    int getCustomSchemeListCount();
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
+        getCustomSchemeListOrBuilderList();
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getCustomSchemeListOrBuilder(
         int index);
   }
   /**
@@ -106,8 +106,8 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ReliquarySetSchemeData() {
-      customSchemeList_ = java.util.Collections.emptyList();
       defaultSchemeList_ = java.util.Collections.emptyList();
+      customSchemeList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -128,51 +128,10 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.class, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder.class);
     }
 
-    public static final int CUSTOM_SCHEME_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> customSchemeList_;
-    /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> getCustomSchemeListList() {
-      return customSchemeList_;
-    }
-    /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
-        getCustomSchemeListOrBuilderList() {
-      return customSchemeList_;
-    }
-    /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    @java.lang.Override
-    public int getCustomSchemeListCount() {
-      return customSchemeList_.size();
-    }
-    /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getCustomSchemeList(int index) {
-      return customSchemeList_.get(index);
-    }
-    /**
-     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getCustomSchemeListOrBuilder(
-        int index) {
-      return customSchemeList_.get(index);
-    }
-
-    public static final int RELIQUARY_SET_ID_FIELD_NUMBER = 8;
+    public static final int RELIQUARY_SET_ID_FIELD_NUMBER = 4;
     private int reliquarySetId_ = 0;
     /**
-     * <code>uint32 reliquary_set_id = 8;</code>
+     * <code>uint32 reliquary_set_id = 4;</code>
      * @return The reliquarySetId.
      */
     @java.lang.Override
@@ -180,18 +139,18 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       return reliquarySetId_;
     }
 
-    public static final int DEFAULT_SCHEME_LIST_FIELD_NUMBER = 11;
+    public static final int DEFAULT_SCHEME_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> defaultSchemeList_;
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> getDefaultSchemeListList() {
       return defaultSchemeList_;
     }
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
@@ -199,26 +158,67 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       return defaultSchemeList_;
     }
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     @java.lang.Override
     public int getDefaultSchemeListCount() {
       return defaultSchemeList_.size();
     }
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getDefaultSchemeList(int index) {
       return defaultSchemeList_.get(index);
     }
     /**
-     * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+     * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getDefaultSchemeListOrBuilder(
         int index) {
       return defaultSchemeList_.get(index);
+    }
+
+    public static final int CUSTOM_SCHEME_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> customSchemeList_;
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> getCustomSchemeListList() {
+      return customSchemeList_;
+    }
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
+        getCustomSchemeListOrBuilderList() {
+      return customSchemeList_;
+    }
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    @java.lang.Override
+    public int getCustomSchemeListCount() {
+      return customSchemeList_.size();
+    }
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getCustomSchemeList(int index) {
+      return customSchemeList_.get(index);
+    }
+    /**
+     * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getCustomSchemeListOrBuilder(
+        int index) {
+      return customSchemeList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -235,31 +235,22 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < customSchemeList_.size(); i++) {
-        output.writeMessage(4, customSchemeList_.get(i));
-      }
       if (reliquarySetId_ != 0) {
-        output.writeUInt32(8, reliquarySetId_);
+        output.writeUInt32(4, reliquarySetId_);
       }
       for (int i = 0; i < defaultSchemeList_.size(); i++) {
-        output.writeMessage(11, defaultSchemeList_.get(i));
+        output.writeMessage(5, defaultSchemeList_.get(i));
+      }
+      for (int i = 0; i < customSchemeList_.size(); i++) {
+        output.writeMessage(7, customSchemeList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = customSchemeList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(customSchemeList_.get(i));
-            }
-            size += 1 * count;
-          }
       if (reliquarySetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, reliquarySetId_);
+          .computeUInt32Size(4, reliquarySetId_);
       }
 
           {
@@ -267,6 +258,15 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(defaultSchemeList_.get(i));
+            }
+            size += 1 * count;
+          }
+
+          {
+            final int count = customSchemeList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(customSchemeList_.get(i));
             }
             size += 1 * count;
           }
@@ -294,12 +294,12 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData other = (emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData) obj;
 
-      if (!getCustomSchemeListList()
-          .equals(other.getCustomSchemeListList())) return false;
       if (getReliquarySetId()
           != other.getReliquarySetId()) return false;
       if (!getDefaultSchemeListList()
           .equals(other.getDefaultSchemeListList())) return false;
+      if (!getCustomSchemeListList()
+          .equals(other.getCustomSchemeListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -311,15 +311,15 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getCustomSchemeListCount() > 0) {
-        hash = (37 * hash) + CUSTOM_SCHEME_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getCustomSchemeListList().hashCode();
-      }
       hash = (37 * hash) + RELIQUARY_SET_ID_FIELD_NUMBER;
       hash = (53 * hash) + getReliquarySetId();
       if (getDefaultSchemeListCount() > 0) {
         hash = (37 * hash) + DEFAULT_SCHEME_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDefaultSchemeListList().hashCode();
+      }
+      if (getCustomSchemeListCount() > 0) {
+        hash = (37 * hash) + CUSTOM_SCHEME_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getCustomSchemeListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -452,19 +452,19 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (customSchemeListBuilder_ == null) {
-          customSchemeList_ = java.util.Collections.emptyList();
-        } else {
-          customSchemeList_ = null;
-          customSchemeListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
         reliquarySetId_ = 0;
         if (defaultSchemeListBuilder_ == null) {
           defaultSchemeList_ = java.util.Collections.emptyList();
         } else {
           defaultSchemeList_ = null;
           defaultSchemeListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        if (customSchemeListBuilder_ == null) {
+          customSchemeList_ = java.util.Collections.emptyList();
+        } else {
+          customSchemeList_ = null;
+          customSchemeListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
         return this;
@@ -500,29 +500,29 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData result) {
-        if (customSchemeListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            customSchemeList_ = java.util.Collections.unmodifiableList(customSchemeList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.customSchemeList_ = customSchemeList_;
-        } else {
-          result.customSchemeList_ = customSchemeListBuilder_.build();
-        }
         if (defaultSchemeListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             defaultSchemeList_ = java.util.Collections.unmodifiableList(defaultSchemeList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.defaultSchemeList_ = defaultSchemeList_;
         } else {
           result.defaultSchemeList_ = defaultSchemeListBuilder_.build();
         }
+        if (customSchemeListBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            customSchemeList_ = java.util.Collections.unmodifiableList(customSchemeList_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.customSchemeList_ = customSchemeList_;
+        } else {
+          result.customSchemeList_ = customSchemeListBuilder_.build();
+        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.reliquarySetId_ = reliquarySetId_;
         }
       }
@@ -539,32 +539,6 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData other) {
         if (other == emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.getDefaultInstance()) return this;
-        if (customSchemeListBuilder_ == null) {
-          if (!other.customSchemeList_.isEmpty()) {
-            if (customSchemeList_.isEmpty()) {
-              customSchemeList_ = other.customSchemeList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureCustomSchemeListIsMutable();
-              customSchemeList_.addAll(other.customSchemeList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.customSchemeList_.isEmpty()) {
-            if (customSchemeListBuilder_.isEmpty()) {
-              customSchemeListBuilder_.dispose();
-              customSchemeListBuilder_ = null;
-              customSchemeList_ = other.customSchemeList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              customSchemeListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetCustomSchemeListFieldBuilder() : null;
-            } else {
-              customSchemeListBuilder_.addAllMessages(other.customSchemeList_);
-            }
-          }
-        }
         if (other.getReliquarySetId() != 0) {
           setReliquarySetId(other.getReliquarySetId());
         }
@@ -572,7 +546,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
           if (!other.defaultSchemeList_.isEmpty()) {
             if (defaultSchemeList_.isEmpty()) {
               defaultSchemeList_ = other.defaultSchemeList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureDefaultSchemeListIsMutable();
               defaultSchemeList_.addAll(other.defaultSchemeList_);
@@ -585,12 +559,38 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
               defaultSchemeListBuilder_.dispose();
               defaultSchemeListBuilder_ = null;
               defaultSchemeList_ = other.defaultSchemeList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
               defaultSchemeListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetDefaultSchemeListFieldBuilder() : null;
             } else {
               defaultSchemeListBuilder_.addAllMessages(other.defaultSchemeList_);
+            }
+          }
+        }
+        if (customSchemeListBuilder_ == null) {
+          if (!other.customSchemeList_.isEmpty()) {
+            if (customSchemeList_.isEmpty()) {
+              customSchemeList_ = other.customSchemeList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureCustomSchemeListIsMutable();
+              customSchemeList_.addAll(other.customSchemeList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.customSchemeList_.isEmpty()) {
+            if (customSchemeListBuilder_.isEmpty()) {
+              customSchemeListBuilder_.dispose();
+              customSchemeListBuilder_ = null;
+              customSchemeList_ = other.customSchemeList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              customSchemeListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetCustomSchemeListFieldBuilder() : null;
+            } else {
+              customSchemeListBuilder_.addAllMessages(other.customSchemeList_);
             }
           }
         }
@@ -618,25 +618,12 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 34: {
-                emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.parser(),
-                        extensionRegistry);
-                if (customSchemeListBuilder_ == null) {
-                  ensureCustomSchemeListIsMutable();
-                  customSchemeList_.add(m);
-                } else {
-                  customSchemeListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 34
-              case 64: {
+              case 32: {
                 reliquarySetId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 64
-              case 90: {
+              } // case 32
+              case 42: {
                 emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.parser(),
@@ -648,7 +635,20 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
                   defaultSchemeListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
+              } // case 42
+              case 58: {
+                emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.parser(),
+                        extensionRegistry);
+                if (customSchemeListBuilder_ == null) {
+                  ensureCustomSchemeListIsMutable();
+                  customSchemeList_.add(m);
+                } else {
+                  customSchemeListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -666,243 +666,9 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> customSchemeList_ =
-        java.util.Collections.emptyList();
-      private void ensureCustomSchemeListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          customSchemeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme>(customSchemeList_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> customSchemeListBuilder_;
-
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> getCustomSchemeListList() {
-        if (customSchemeListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(customSchemeList_);
-        } else {
-          return customSchemeListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public int getCustomSchemeListCount() {
-        if (customSchemeListBuilder_ == null) {
-          return customSchemeList_.size();
-        } else {
-          return customSchemeListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getCustomSchemeList(int index) {
-        if (customSchemeListBuilder_ == null) {
-          return customSchemeList_.get(index);
-        } else {
-          return customSchemeListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public Builder setCustomSchemeList(
-          int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
-        if (customSchemeListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureCustomSchemeListIsMutable();
-          customSchemeList_.set(index, value);
-          onChanged();
-        } else {
-          customSchemeListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public Builder setCustomSchemeList(
-          int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
-        if (customSchemeListBuilder_ == null) {
-          ensureCustomSchemeListIsMutable();
-          customSchemeList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          customSchemeListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public Builder addCustomSchemeList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
-        if (customSchemeListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureCustomSchemeListIsMutable();
-          customSchemeList_.add(value);
-          onChanged();
-        } else {
-          customSchemeListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public Builder addCustomSchemeList(
-          int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
-        if (customSchemeListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureCustomSchemeListIsMutable();
-          customSchemeList_.add(index, value);
-          onChanged();
-        } else {
-          customSchemeListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public Builder addCustomSchemeList(
-          emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
-        if (customSchemeListBuilder_ == null) {
-          ensureCustomSchemeListIsMutable();
-          customSchemeList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          customSchemeListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public Builder addCustomSchemeList(
-          int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
-        if (customSchemeListBuilder_ == null) {
-          ensureCustomSchemeListIsMutable();
-          customSchemeList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          customSchemeListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public Builder addAllCustomSchemeList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> values) {
-        if (customSchemeListBuilder_ == null) {
-          ensureCustomSchemeListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, customSchemeList_);
-          onChanged();
-        } else {
-          customSchemeListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public Builder clearCustomSchemeList() {
-        if (customSchemeListBuilder_ == null) {
-          customSchemeList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          customSchemeListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public Builder removeCustomSchemeList(int index) {
-        if (customSchemeListBuilder_ == null) {
-          ensureCustomSchemeListIsMutable();
-          customSchemeList_.remove(index);
-          onChanged();
-        } else {
-          customSchemeListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder getCustomSchemeListBuilder(
-          int index) {
-        return internalGetCustomSchemeListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getCustomSchemeListOrBuilder(
-          int index) {
-        if (customSchemeListBuilder_ == null) {
-          return customSchemeList_.get(index);  } else {
-          return customSchemeListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
-           getCustomSchemeListOrBuilderList() {
-        if (customSchemeListBuilder_ != null) {
-          return customSchemeListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(customSchemeList_);
-        }
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder addCustomSchemeListBuilder() {
-        return internalGetCustomSchemeListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder addCustomSchemeListBuilder(
-          int index) {
-        return internalGetCustomSchemeListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder> 
-           getCustomSchemeListBuilderList() {
-        return internalGetCustomSchemeListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
-          internalGetCustomSchemeListFieldBuilder() {
-        if (customSchemeListBuilder_ == null) {
-          customSchemeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder>(
-                  customSchemeList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          customSchemeList_ = null;
-        }
-        return customSchemeListBuilder_;
-      }
-
       private int reliquarySetId_ ;
       /**
-       * <code>uint32 reliquary_set_id = 8;</code>
+       * <code>uint32 reliquary_set_id = 4;</code>
        * @return The reliquarySetId.
        */
       @java.lang.Override
@@ -910,23 +676,23 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return reliquarySetId_;
       }
       /**
-       * <code>uint32 reliquary_set_id = 8;</code>
+       * <code>uint32 reliquary_set_id = 4;</code>
        * @param value The reliquarySetId to set.
        * @return This builder for chaining.
        */
       public Builder setReliquarySetId(int value) {
 
         reliquarySetId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 reliquary_set_id = 8;</code>
+       * <code>uint32 reliquary_set_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearReliquarySetId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         reliquarySetId_ = 0;
         onChanged();
         return this;
@@ -935,9 +701,9 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
       private java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> defaultSchemeList_ =
         java.util.Collections.emptyList();
       private void ensureDefaultSchemeListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           defaultSchemeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme>(defaultSchemeList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -945,7 +711,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
           emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> defaultSchemeListBuilder_;
 
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> getDefaultSchemeListList() {
         if (defaultSchemeListBuilder_ == null) {
@@ -955,7 +721,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public int getDefaultSchemeListCount() {
         if (defaultSchemeListBuilder_ == null) {
@@ -965,7 +731,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getDefaultSchemeList(int index) {
         if (defaultSchemeListBuilder_ == null) {
@@ -975,7 +741,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public Builder setDefaultSchemeList(
           int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
@@ -990,7 +756,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public Builder setDefaultSchemeList(
           int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
@@ -1004,7 +770,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public Builder addDefaultSchemeList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
         if (defaultSchemeListBuilder_ == null) {
@@ -1018,7 +784,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public Builder addDefaultSchemeList(
           int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
@@ -1033,7 +799,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public Builder addDefaultSchemeList(
           emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
@@ -1047,7 +813,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public Builder addDefaultSchemeList(
           int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
@@ -1061,7 +827,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public Builder addAllDefaultSchemeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> values) {
@@ -1076,12 +842,12 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public Builder clearDefaultSchemeList() {
         if (defaultSchemeListBuilder_ == null) {
           defaultSchemeList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           defaultSchemeListBuilder_.clear();
@@ -1089,7 +855,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public Builder removeDefaultSchemeList(int index) {
         if (defaultSchemeListBuilder_ == null) {
@@ -1102,14 +868,14 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder getDefaultSchemeListBuilder(
           int index) {
         return internalGetDefaultSchemeListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getDefaultSchemeListOrBuilder(
           int index) {
@@ -1119,7 +885,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
            getDefaultSchemeListOrBuilderList() {
@@ -1130,14 +896,14 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder addDefaultSchemeListBuilder() {
         return internalGetDefaultSchemeListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder addDefaultSchemeListBuilder(
           int index) {
@@ -1145,7 +911,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
             index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquaryLockScheme default_scheme_list = 11;</code>
+       * <code>repeated .ReliquaryLockScheme default_scheme_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder> 
            getDefaultSchemeListBuilderList() {
@@ -1158,12 +924,246 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
           defaultSchemeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder>(
                   defaultSchemeList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           defaultSchemeList_ = null;
         }
         return defaultSchemeListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> customSchemeList_ =
+        java.util.Collections.emptyList();
+      private void ensureCustomSchemeListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          customSchemeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme>(customSchemeList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> customSchemeListBuilder_;
+
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> getCustomSchemeListList() {
+        if (customSchemeListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(customSchemeList_);
+        } else {
+          return customSchemeListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public int getCustomSchemeListCount() {
+        if (customSchemeListBuilder_ == null) {
+          return customSchemeList_.size();
+        } else {
+          return customSchemeListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getCustomSchemeList(int index) {
+        if (customSchemeListBuilder_ == null) {
+          return customSchemeList_.get(index);
+        } else {
+          return customSchemeListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public Builder setCustomSchemeList(
+          int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
+        if (customSchemeListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureCustomSchemeListIsMutable();
+          customSchemeList_.set(index, value);
+          onChanged();
+        } else {
+          customSchemeListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public Builder setCustomSchemeList(
+          int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
+        if (customSchemeListBuilder_ == null) {
+          ensureCustomSchemeListIsMutable();
+          customSchemeList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          customSchemeListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public Builder addCustomSchemeList(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
+        if (customSchemeListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureCustomSchemeListIsMutable();
+          customSchemeList_.add(value);
+          onChanged();
+        } else {
+          customSchemeListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public Builder addCustomSchemeList(
+          int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
+        if (customSchemeListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureCustomSchemeListIsMutable();
+          customSchemeList_.add(index, value);
+          onChanged();
+        } else {
+          customSchemeListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public Builder addCustomSchemeList(
+          emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
+        if (customSchemeListBuilder_ == null) {
+          ensureCustomSchemeListIsMutable();
+          customSchemeList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          customSchemeListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public Builder addCustomSchemeList(
+          int index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
+        if (customSchemeListBuilder_ == null) {
+          ensureCustomSchemeListIsMutable();
+          customSchemeList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          customSchemeListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public Builder addAllCustomSchemeList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme> values) {
+        if (customSchemeListBuilder_ == null) {
+          ensureCustomSchemeListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, customSchemeList_);
+          onChanged();
+        } else {
+          customSchemeListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public Builder clearCustomSchemeList() {
+        if (customSchemeListBuilder_ == null) {
+          customSchemeList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          customSchemeListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public Builder removeCustomSchemeList(int index) {
+        if (customSchemeListBuilder_ == null) {
+          ensureCustomSchemeListIsMutable();
+          customSchemeList_.remove(index);
+          onChanged();
+        } else {
+          customSchemeListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder getCustomSchemeListBuilder(
+          int index) {
+        return internalGetCustomSchemeListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getCustomSchemeListOrBuilder(
+          int index) {
+        if (customSchemeListBuilder_ == null) {
+          return customSchemeList_.get(index);  } else {
+          return customSchemeListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
+           getCustomSchemeListOrBuilderList() {
+        if (customSchemeListBuilder_ != null) {
+          return customSchemeListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(customSchemeList_);
+        }
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder addCustomSchemeListBuilder() {
+        return internalGetCustomSchemeListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder addCustomSchemeListBuilder(
+          int index) {
+        return internalGetCustomSchemeListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .ReliquaryLockScheme custom_scheme_list = 7;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder> 
+           getCustomSchemeListBuilderList() {
+        return internalGetCustomSchemeListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
+          internalGetCustomSchemeListFieldBuilder() {
+        if (customSchemeListBuilder_ == null) {
+          customSchemeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder>(
+                  customSchemeList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          customSchemeList_ = null;
+        }
+        return customSchemeListBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:ReliquarySetSchemeData)
@@ -1233,9 +1233,9 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034ReliquarySetSchemeData.proto\032\031Reliquar" +
       "yLockScheme.proto\"\227\001\n\026ReliquarySetScheme" +
-      "Data\0220\n\022custom_scheme_list\030\004 \003(\0132\024.Reliq" +
-      "uaryLockScheme\022\030\n\020reliquary_set_id\030\010 \001(\r" +
-      "\0221\n\023default_scheme_list\030\013 \003(\0132\024.Reliquar" +
+      "Data\022\030\n\020reliquary_set_id\030\004 \001(\r\0221\n\023defaul" +
+      "t_scheme_list\030\005 \003(\0132\024.ReliquaryLockSchem" +
+      "e\0220\n\022custom_scheme_list\030\007 \003(\0132\024.Reliquar" +
       "yLockSchemeB\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
@@ -1249,7 +1249,7 @@ public final class ReliquarySetSchemeDataOuterClass extends com.google.protobuf.
     internal_static_ReliquarySetSchemeData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ReliquarySetSchemeData_descriptor,
-        new java.lang.String[] { "CustomSchemeList", "ReliquarySetId", "DefaultSchemeList", });
+        new java.lang.String[] { "ReliquarySetId", "DefaultSchemeList", "CustomSchemeList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.getDescriptor();
   }

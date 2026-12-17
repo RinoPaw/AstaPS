@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalVector2Data.proto";
+import "FDMNBEOHOIM.proto";
+
+message BeyondLocalNameplateProgressBarData {
+  int32 shape = 501;
+  int32 style = 502;
+  int32 color = 503;
+  FDMNBEOHOIM curr_progress = 504;
+  FDMNBEOHOIM min_value = 505;
+  FDMNBEOHOIM max_value = 506;
+  string name = 507;
+  bool smooth = 508;
+  BeyondLocalVector2Data size = 509;
+  BeyondLocalVector2Data offset = 510;
+  float smooth_time = 511;
+}

@@ -55,6 +55,10 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 7178
+   * </pre>
+   *
    * Protobuf type {@code TakeBattlePassRewardReq}
    */
   public static final class TakeBattlePassRewardReq extends
@@ -307,6 +311,10 @@ public final class TakeBattlePassRewardReqOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7178
+     * </pre>
+     *
      * Protobuf type {@code TakeBattlePassRewardReq}
      */
     public static final class Builder extends

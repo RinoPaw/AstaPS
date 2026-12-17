@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLevelConfigTeamConfig.proto";
+
+message GLHOFNPADHJ {
+  repeated BeyondLevelConfigTeamConfig FALOAPGPIDH = 1;
+}

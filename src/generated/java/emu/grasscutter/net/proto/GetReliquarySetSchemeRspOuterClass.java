@@ -31,36 +31,40 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> 
         getSetSchemeListList();
     /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData getSetSchemeList(int index);
     /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     int getSetSchemeListCount();
     /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeDataOrBuilder> 
         getSetSchemeListOrBuilderList();
     /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeDataOrBuilder getSetSchemeListOrBuilder(
         int index);
+
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 8955
+   * </pre>
+   *
    * Protobuf type {@code GetReliquarySetSchemeRsp}
    */
   public static final class GetReliquarySetSchemeRsp extends
@@ -103,29 +107,18 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.GetReliquarySetSchemeRspOuterClass.GetReliquarySetSchemeRsp.class, emu.grasscutter.net.proto.GetReliquarySetSchemeRspOuterClass.GetReliquarySetSchemeRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 11;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int SET_SCHEME_LIST_FIELD_NUMBER = 14;
+    public static final int SET_SCHEME_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> setSchemeList_;
     /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> getSetSchemeListList() {
       return setSchemeList_;
     }
     /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeDataOrBuilder> 
@@ -133,26 +126,37 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       return setSchemeList_;
     }
     /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     @java.lang.Override
     public int getSetSchemeListCount() {
       return setSchemeList_.size();
     }
     /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData getSetSchemeList(int index) {
       return setSchemeList_.get(index);
     }
     /**
-     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+     * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeDataOrBuilder getSetSchemeListOrBuilder(
         int index) {
       return setSchemeList_.get(index);
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 14;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -169,20 +173,16 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
-      }
       for (int i = 0; i < setSchemeList_.size(); i++) {
-        output.writeMessage(14, setSchemeList_.get(i));
+        output.writeMessage(11, setSchemeList_.get(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(14, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
-      }
 
           {
             final int count = setSchemeList_.size();
@@ -192,6 +192,10 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
             }
             size += 1 * count;
           }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(14, retcode_);
+      }
       return size;
     }
     @java.lang.Override
@@ -216,10 +220,10 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.GetReliquarySetSchemeRspOuterClass.GetReliquarySetSchemeRsp other = (emu.grasscutter.net.proto.GetReliquarySetSchemeRspOuterClass.GetReliquarySetSchemeRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (!getSetSchemeListList()
           .equals(other.getSetSchemeListList())) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +235,12 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       if (getSetSchemeListCount() > 0) {
         hash = (37 * hash) + SET_SCHEME_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSetSchemeListList().hashCode();
       }
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -335,6 +339,10 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8955
+     * </pre>
+     *
      * Protobuf type {@code GetReliquarySetSchemeRsp}
      */
     public static final class Builder extends
@@ -368,14 +376,14 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         if (setSchemeListBuilder_ == null) {
           setSchemeList_ = java.util.Collections.emptyList();
         } else {
           setSchemeList_ = null;
           setSchemeListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
         return this;
       }
 
@@ -410,9 +418,9 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GetReliquarySetSchemeRspOuterClass.GetReliquarySetSchemeRsp result) {
         if (setSchemeListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             setSchemeList_ = java.util.Collections.unmodifiableList(setSchemeList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.setSchemeList_ = setSchemeList_;
         } else {
@@ -422,7 +430,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
 
       private void buildPartial0(emu.grasscutter.net.proto.GetReliquarySetSchemeRspOuterClass.GetReliquarySetSchemeRsp result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.retcode_ = retcode_;
         }
       }
@@ -439,14 +447,11 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetReliquarySetSchemeRspOuterClass.GetReliquarySetSchemeRsp other) {
         if (other == emu.grasscutter.net.proto.GetReliquarySetSchemeRspOuterClass.GetReliquarySetSchemeRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (setSchemeListBuilder_ == null) {
           if (!other.setSchemeList_.isEmpty()) {
             if (setSchemeList_.isEmpty()) {
               setSchemeList_ = other.setSchemeList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureSetSchemeListIsMutable();
               setSchemeList_.addAll(other.setSchemeList_);
@@ -459,7 +464,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
               setSchemeListBuilder_.dispose();
               setSchemeListBuilder_ = null;
               setSchemeList_ = other.setSchemeList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               setSchemeListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetSetSchemeListFieldBuilder() : null;
@@ -467,6 +472,9 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
               setSchemeListBuilder_.addAllMessages(other.setSchemeList_);
             }
           }
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -492,12 +500,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 88: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 88
-              case 114: {
+              case 90: {
                 emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.parser(),
@@ -509,7 +512,12 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
                   setSchemeListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 90
+              case 112: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,44 +535,12 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> setSchemeList_ =
         java.util.Collections.emptyList();
       private void ensureSetSchemeListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           setSchemeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData>(setSchemeList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -572,7 +548,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeDataOrBuilder> setSchemeListBuilder_;
 
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> getSetSchemeListList() {
         if (setSchemeListBuilder_ == null) {
@@ -582,7 +558,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public int getSetSchemeListCount() {
         if (setSchemeListBuilder_ == null) {
@@ -592,7 +568,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData getSetSchemeList(int index) {
         if (setSchemeListBuilder_ == null) {
@@ -602,7 +578,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public Builder setSetSchemeList(
           int index, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData value) {
@@ -617,7 +593,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public Builder setSetSchemeList(
           int index, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder builderForValue) {
@@ -631,7 +607,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public Builder addSetSchemeList(emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData value) {
         if (setSchemeListBuilder_ == null) {
@@ -645,7 +621,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public Builder addSetSchemeList(
           int index, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData value) {
@@ -660,7 +636,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public Builder addSetSchemeList(
           emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder builderForValue) {
@@ -674,7 +650,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public Builder addSetSchemeList(
           int index, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder builderForValue) {
@@ -688,7 +664,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public Builder addAllSetSchemeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData> values) {
@@ -703,12 +679,12 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public Builder clearSetSchemeList() {
         if (setSchemeListBuilder_ == null) {
           setSchemeList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           setSchemeListBuilder_.clear();
@@ -716,7 +692,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public Builder removeSetSchemeList(int index) {
         if (setSchemeListBuilder_ == null) {
@@ -729,14 +705,14 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder getSetSchemeListBuilder(
           int index) {
         return internalGetSetSchemeListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeDataOrBuilder getSetSchemeListOrBuilder(
           int index) {
@@ -746,7 +722,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeDataOrBuilder> 
            getSetSchemeListOrBuilderList() {
@@ -757,14 +733,14 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder addSetSchemeListBuilder() {
         return internalGetSetSchemeListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder addSetSchemeListBuilder(
           int index) {
@@ -772,7 +748,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 14;</code>
+       * <code>repeated .ReliquarySetSchemeData set_scheme_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder> 
            getSetSchemeListBuilderList() {
@@ -785,12 +761,44 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
           setSchemeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeData.Builder, emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.ReliquarySetSchemeDataOrBuilder>(
                   setSchemeList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           setSchemeList_ = null;
         }
         return setSchemeListBuilder_;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:GetReliquarySetSchemeRsp)
@@ -860,8 +868,8 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036GetReliquarySetSchemeRsp.proto\032\034Reliqu" +
       "arySetSchemeData.proto\"]\n\030GetReliquarySe" +
-      "tSchemeRsp\022\017\n\007retcode\030\013 \001(\005\0220\n\017set_schem" +
-      "e_list\030\016 \003(\0132\027.ReliquarySetSchemeDataB\033\n" +
+      "tSchemeRsp\0220\n\017set_scheme_list\030\013 \003(\0132\027.Re" +
+      "liquarySetSchemeData\022\017\n\007retcode\030\016 \001(\005B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -874,7 +882,7 @@ public final class GetReliquarySetSchemeRspOuterClass extends com.google.protobu
     internal_static_GetReliquarySetSchemeRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetReliquarySetSchemeRsp_descriptor,
-        new java.lang.String[] { "Retcode", "SetSchemeList", });
+        new java.lang.String[] { "SetSchemeList", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ReliquarySetSchemeDataOuterClass.getDescriptor();
   }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeAvatarSnapshotList.proto";
+
+message LeyLineChallengeAvatarSnapshots {
+  repeated LeyLineChallengeAvatarSnapshotList snapshot_list = 7;
+  uint32 schedule_id = 8;
+}

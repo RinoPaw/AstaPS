@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FHEOKMNHCEL.proto";
+
+message CEIFLIDGAHN {
+  repeated FHEOKMNHCEL level_info_list = 1;
+}

@@ -31,18 +31,22 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>uint32 costume_id = 4;</code>
+     * <code>uint32 costume_id = 12;</code>
      * @return The costumeId.
      */
     int getCostumeId();
   }
   /**
+   * <pre>
+   * CmdId: 4437
+   * </pre>
+   *
    * Protobuf type {@code HomeAvatarCostumeChangeNotify}
    */
   public static final class HomeAvatarCostumeChangeNotify extends
@@ -84,10 +88,10 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
               emu.grasscutter.net.proto.HomeAvatarCostumeChangeNotifyOuterClass.HomeAvatarCostumeChangeNotify.class, emu.grasscutter.net.proto.HomeAvatarCostumeChangeNotifyOuterClass.HomeAvatarCostumeChangeNotify.Builder.class);
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 2;
+    public static final int AVATAR_ID_FIELD_NUMBER = 1;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 2;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
       return avatarId_;
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 4;
+    public static final int COSTUME_ID_FIELD_NUMBER = 12;
     private int costumeId_ = 0;
     /**
-     * <code>uint32 costume_id = 4;</code>
+     * <code>uint32 costume_id = 12;</code>
      * @return The costumeId.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarId_ != 0) {
-        output.writeUInt32(2, avatarId_);
+        output.writeUInt32(1, avatarId_);
       }
       if (costumeId_ != 0) {
-        output.writeUInt32(4, costumeId_);
+        output.writeUInt32(12, costumeId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
       int size = 0;
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, avatarId_);
+          .computeUInt32Size(1, avatarId_);
       }
       if (costumeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, costumeId_);
+          .computeUInt32Size(12, costumeId_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4437
+     * </pre>
+     *
      * Protobuf type {@code HomeAvatarCostumeChangeNotify}
      */
     public static final class Builder extends
@@ -397,16 +405,16 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 32: {
+              } // case 8
+              case 96: {
                 costumeId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +434,7 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -458,7 +466,7 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
 
       private int costumeId_ ;
       /**
-       * <code>uint32 costume_id = 4;</code>
+       * <code>uint32 costume_id = 12;</code>
        * @return The costumeId.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
         return costumeId_;
       }
       /**
-       * <code>uint32 costume_id = 4;</code>
+       * <code>uint32 costume_id = 12;</code>
        * @param value The costumeId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 costume_id = 4;</code>
+       * <code>uint32 costume_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostumeId() {
@@ -555,7 +563,7 @@ public final class HomeAvatarCostumeChangeNotifyOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#HomeAvatarCostumeChangeNotify.proto\"F\n" +
       "\035HomeAvatarCostumeChangeNotify\022\021\n\tavatar" +
-      "_id\030\002 \001(\r\022\022\n\ncostume_id\030\004 \001(\rB\033\n\031emu.gra" +
+      "_id\030\001 \001(\r\022\022\n\ncostume_id\030\014 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5927
+message _TakeTribalReputationLevelRewardRsp {
+  uint32 _tribal_reputation_id = 5;
+  int32 retcode = 7;
+  uint32 level = 8;
+}

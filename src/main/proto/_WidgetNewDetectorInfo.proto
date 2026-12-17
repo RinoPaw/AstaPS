@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _WidgetNewDetectorInfo {
+  repeated uint32 area_id_list = 3;
+  uint32 _detector_level = 5;
+}

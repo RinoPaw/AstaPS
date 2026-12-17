@@ -31,21 +31,25 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.SceneEntityInfo entity_info = 13;</code>
+     * <code>.SceneEntityInfo entity_info = 6;</code>
      * @return Whether the entityInfo field is set.
      */
     boolean hasEntityInfo();
     /**
-     * <code>.SceneEntityInfo entity_info = 13;</code>
+     * <code>.SceneEntityInfo entity_info = 6;</code>
      * @return The entityInfo.
      */
     emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo getEntityInfo();
     /**
-     * <code>.SceneEntityInfo entity_info = 13;</code>
+     * <code>.SceneEntityInfo entity_info = 6;</code>
      */
     emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getEntityInfoOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 26251
+   * </pre>
+   *
    * Protobuf type {@code AvatarTraceEffectChangeNotify}
    */
   public static final class AvatarTraceEffectChangeNotify extends
@@ -88,10 +92,10 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
     }
 
     private int bitField0_;
-    public static final int ENTITY_INFO_FIELD_NUMBER = 13;
+    public static final int ENTITY_INFO_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo entityInfo_;
     /**
-     * <code>.SceneEntityInfo entity_info = 13;</code>
+     * <code>.SceneEntityInfo entity_info = 6;</code>
      * @return Whether the entityInfo field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.SceneEntityInfo entity_info = 13;</code>
+     * <code>.SceneEntityInfo entity_info = 6;</code>
      * @return The entityInfo.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
       return entityInfo_ == null ? emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.getDefaultInstance() : entityInfo_;
     }
     /**
-     * <code>.SceneEntityInfo entity_info = 13;</code>
+     * <code>.SceneEntityInfo entity_info = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getEntityInfoOrBuilder() {
@@ -129,7 +133,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getEntityInfo());
+        output.writeMessage(6, getEntityInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getEntityInfo());
+          .computeMessageSize(6, getEntityInfo());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26251
+     * </pre>
+     *
      * Protobuf type {@code AvatarTraceEffectChangeNotify}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 50: {
                 input.readMessage(
                     internalGetEntityInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 106
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> entityInfoBuilder_;
       /**
-       * <code>.SceneEntityInfo entity_info = 13;</code>
+       * <code>.SceneEntityInfo entity_info = 6;</code>
        * @return Whether the entityInfo field is set.
        */
       public boolean hasEntityInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 13;</code>
+       * <code>.SceneEntityInfo entity_info = 6;</code>
        * @return The entityInfo.
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo getEntityInfo() {
@@ -453,7 +461,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 13;</code>
+       * <code>.SceneEntityInfo entity_info = 6;</code>
        */
       public Builder setEntityInfo(emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo value) {
         if (entityInfoBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 13;</code>
+       * <code>.SceneEntityInfo entity_info = 6;</code>
        */
       public Builder setEntityInfo(
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 13;</code>
+       * <code>.SceneEntityInfo entity_info = 6;</code>
        */
       public Builder mergeEntityInfo(emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo value) {
         if (entityInfoBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 13;</code>
+       * <code>.SceneEntityInfo entity_info = 6;</code>
        */
       public Builder clearEntityInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 13;</code>
+       * <code>.SceneEntityInfo entity_info = 6;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder getEntityInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
         return internalGetEntityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 13;</code>
+       * <code>.SceneEntityInfo entity_info = 6;</code>
        */
       public emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder getEntityInfoOrBuilder() {
         if (entityInfoBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>.SceneEntityInfo entity_info = 13;</code>
+       * <code>.SceneEntityInfo entity_info = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfo.Builder, emu.grasscutter.net.proto.SceneEntityInfoOuterClass.SceneEntityInfoOrBuilder> 
@@ -617,7 +625,7 @@ public final class AvatarTraceEffectChangeNotifyOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#AvatarTraceEffectChangeNotify.proto\032\025S" +
       "ceneEntityInfo.proto\"F\n\035AvatarTraceEffec" +
-      "tChangeNotify\022%\n\013entity_info\030\r \001(\0132\020.Sce" +
+      "tChangeNotify\022%\n\013entity_info\030\006 \001(\0132\020.Sce" +
       "neEntityInfoB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };

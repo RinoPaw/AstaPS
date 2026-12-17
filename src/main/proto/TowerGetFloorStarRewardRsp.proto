@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 21155
 message TowerGetFloorStarRewardRsp {
-  int32 retcode = 5;
-  uint32 floor_id = 12;
+  uint32 floor_id = 9;
+  int32 retcode = 11;
 }

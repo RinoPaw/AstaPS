@@ -31,76 +31,76 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>float BCJFIBCJJMD = 2;</code>
+     * @return The bCJFIBCJJMD.
+     */
+    float getBCJFIBCJJMD();
+
+    /**
+     * <code>uint32 BGJMABNCEGH = 4;</code>
+     * @return The bGJMABNCEGH.
+     */
+    int getBGJMABNCEGH();
+
+    /**
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> 
         getCardResultListList();
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult getCardResultList(int index);
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     int getCardResultListCount();
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder> 
         getCardResultListOrBuilderList();
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder getCardResultListOrBuilder(
         int index);
 
     /**
-     * <code>float blue_vote_ratio = 20000;</code>
-     * @return The blueVoteRatio.
+     * <code>uint32 DPGJFMABNFK = 6;</code>
+     * @return The dPGJFMABNFK.
      */
-    float getBlueVoteRatio();
+    int getDPGJFMABNFK();
 
     /**
-     * <code>uint32 _streaming_video_id = 1;</code>
+     * <code>float FCICMOEHDOK = 7;</code>
+     * @return The fCICMOEHDOK.
+     */
+    float getFCICMOEHDOK();
+
+    /**
+     * <code>uint32 _streaming_video_id = 8;</code>
      * @return The streamingVideoId.
      */
     int getStreamingVideoId();
 
     /**
-     * <code>uint32 game_id = 14;</code>
+     * <code>uint32 game_id = 10;</code>
      * @return The gameId.
      */
     int getGameId();
 
     /**
-     * <code>uint32 winner_team_id = 20001;</code>
-     * @return The winnerTeamId.
+     * <code>uint32 GANJGJGNPNC = 11;</code>
+     * @return The gANJGJGNPNC.
      */
-    int getWinnerTeamId();
+    int getGANJGJGNPNC();
 
     /**
-     * <code>float red_vote_ratio = 20002;</code>
-     * @return The redVoteRatio.
+     * <code>uint32 BIJBCOAKNAA = 14;</code>
+     * @return The bIJBCOAKNAA.
      */
-    float getRedVoteRatio();
-
-    /**
-     * <code>uint32 blue_team_id = 20003;</code>
-     * @return The blueTeamId.
-     */
-    int getBlueTeamId();
-
-    /**
-     * <code>uint32 state = 20004;</code>
-     * @return The state.
-     */
-    int getState();
-
-    /**
-     * <code>uint32 red_team_id = 20005;</code>
-     * @return The redTeamId.
-     */
-    int getRedTeamId();
+    int getBIJBCOAKNAA();
   }
   /**
    * Protobuf type {@code GamblingChessGameInfo}
@@ -145,18 +145,40 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.class, emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.Builder.class);
     }
 
-    public static final int CARD_RESULT_LIST_FIELD_NUMBER = 8;
+    public static final int BCJFIBCJJMD_FIELD_NUMBER = 2;
+    private float bCJFIBCJJMD_ = 0F;
+    /**
+     * <code>float BCJFIBCJJMD = 2;</code>
+     * @return The bCJFIBCJJMD.
+     */
+    @java.lang.Override
+    public float getBCJFIBCJJMD() {
+      return bCJFIBCJJMD_;
+    }
+
+    public static final int BGJMABNCEGH_FIELD_NUMBER = 4;
+    private int bGJMABNCEGH_ = 0;
+    /**
+     * <code>uint32 BGJMABNCEGH = 4;</code>
+     * @return The bGJMABNCEGH.
+     */
+    @java.lang.Override
+    public int getBGJMABNCEGH() {
+      return bGJMABNCEGH_;
+    }
+
+    public static final int CARD_RESULT_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> cardResultList_;
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> getCardResultListList() {
       return cardResultList_;
     }
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder> 
@@ -164,21 +186,21 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       return cardResultList_;
     }
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public int getCardResultListCount() {
       return cardResultList_.size();
     }
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult getCardResultList(int index) {
       return cardResultList_.get(index);
     }
     /**
-     * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+     * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder getCardResultListOrBuilder(
@@ -186,21 +208,32 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       return cardResultList_.get(index);
     }
 
-    public static final int BLUE_VOTE_RATIO_FIELD_NUMBER = 20000;
-    private float blueVoteRatio_ = 0F;
+    public static final int DPGJFMABNFK_FIELD_NUMBER = 6;
+    private int dPGJFMABNFK_ = 0;
     /**
-     * <code>float blue_vote_ratio = 20000;</code>
-     * @return The blueVoteRatio.
+     * <code>uint32 DPGJFMABNFK = 6;</code>
+     * @return The dPGJFMABNFK.
      */
     @java.lang.Override
-    public float getBlueVoteRatio() {
-      return blueVoteRatio_;
+    public int getDPGJFMABNFK() {
+      return dPGJFMABNFK_;
     }
 
-    public static final int _STREAMING_VIDEO_ID_FIELD_NUMBER = 1;
+    public static final int FCICMOEHDOK_FIELD_NUMBER = 7;
+    private float fCICMOEHDOK_ = 0F;
+    /**
+     * <code>float FCICMOEHDOK = 7;</code>
+     * @return The fCICMOEHDOK.
+     */
+    @java.lang.Override
+    public float getFCICMOEHDOK() {
+      return fCICMOEHDOK_;
+    }
+
+    public static final int _STREAMING_VIDEO_ID_FIELD_NUMBER = 8;
     private int StreamingVideoId_ = 0;
     /**
-     * <code>uint32 _streaming_video_id = 1;</code>
+     * <code>uint32 _streaming_video_id = 8;</code>
      * @return The streamingVideoId.
      */
     @java.lang.Override
@@ -208,10 +241,10 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       return StreamingVideoId_;
     }
 
-    public static final int GAME_ID_FIELD_NUMBER = 14;
+    public static final int GAME_ID_FIELD_NUMBER = 10;
     private int gameId_ = 0;
     /**
-     * <code>uint32 game_id = 14;</code>
+     * <code>uint32 game_id = 10;</code>
      * @return The gameId.
      */
     @java.lang.Override
@@ -219,59 +252,26 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       return gameId_;
     }
 
-    public static final int WINNER_TEAM_ID_FIELD_NUMBER = 20001;
-    private int winnerTeamId_ = 0;
+    public static final int GANJGJGNPNC_FIELD_NUMBER = 11;
+    private int gANJGJGNPNC_ = 0;
     /**
-     * <code>uint32 winner_team_id = 20001;</code>
-     * @return The winnerTeamId.
+     * <code>uint32 GANJGJGNPNC = 11;</code>
+     * @return The gANJGJGNPNC.
      */
     @java.lang.Override
-    public int getWinnerTeamId() {
-      return winnerTeamId_;
+    public int getGANJGJGNPNC() {
+      return gANJGJGNPNC_;
     }
 
-    public static final int RED_VOTE_RATIO_FIELD_NUMBER = 20002;
-    private float redVoteRatio_ = 0F;
+    public static final int BIJBCOAKNAA_FIELD_NUMBER = 14;
+    private int bIJBCOAKNAA_ = 0;
     /**
-     * <code>float red_vote_ratio = 20002;</code>
-     * @return The redVoteRatio.
+     * <code>uint32 BIJBCOAKNAA = 14;</code>
+     * @return The bIJBCOAKNAA.
      */
     @java.lang.Override
-    public float getRedVoteRatio() {
-      return redVoteRatio_;
-    }
-
-    public static final int BLUE_TEAM_ID_FIELD_NUMBER = 20003;
-    private int blueTeamId_ = 0;
-    /**
-     * <code>uint32 blue_team_id = 20003;</code>
-     * @return The blueTeamId.
-     */
-    @java.lang.Override
-    public int getBlueTeamId() {
-      return blueTeamId_;
-    }
-
-    public static final int STATE_FIELD_NUMBER = 20004;
-    private int state_ = 0;
-    /**
-     * <code>uint32 state = 20004;</code>
-     * @return The state.
-     */
-    @java.lang.Override
-    public int getState() {
-      return state_;
-    }
-
-    public static final int RED_TEAM_ID_FIELD_NUMBER = 20005;
-    private int redTeamId_ = 0;
-    /**
-     * <code>uint32 red_team_id = 20005;</code>
-     * @return The redTeamId.
-     */
-    @java.lang.Override
-    public int getRedTeamId() {
-      return redTeamId_;
+    public int getBIJBCOAKNAA() {
+      return bIJBCOAKNAA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -288,40 +288,44 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (StreamingVideoId_ != 0) {
-        output.writeUInt32(1, StreamingVideoId_);
+      if (java.lang.Float.floatToRawIntBits(bCJFIBCJJMD_) != 0) {
+        output.writeFloat(2, bCJFIBCJJMD_);
+      }
+      if (bGJMABNCEGH_ != 0) {
+        output.writeUInt32(4, bGJMABNCEGH_);
       }
       for (int i = 0; i < cardResultList_.size(); i++) {
-        output.writeMessage(8, cardResultList_.get(i));
+        output.writeMessage(5, cardResultList_.get(i));
+      }
+      if (dPGJFMABNFK_ != 0) {
+        output.writeUInt32(6, dPGJFMABNFK_);
+      }
+      if (java.lang.Float.floatToRawIntBits(fCICMOEHDOK_) != 0) {
+        output.writeFloat(7, fCICMOEHDOK_);
+      }
+      if (StreamingVideoId_ != 0) {
+        output.writeUInt32(8, StreamingVideoId_);
       }
       if (gameId_ != 0) {
-        output.writeUInt32(14, gameId_);
+        output.writeUInt32(10, gameId_);
       }
-      if (java.lang.Float.floatToRawIntBits(blueVoteRatio_) != 0) {
-        output.writeFloat(20000, blueVoteRatio_);
+      if (gANJGJGNPNC_ != 0) {
+        output.writeUInt32(11, gANJGJGNPNC_);
       }
-      if (winnerTeamId_ != 0) {
-        output.writeUInt32(20001, winnerTeamId_);
-      }
-      if (java.lang.Float.floatToRawIntBits(redVoteRatio_) != 0) {
-        output.writeFloat(20002, redVoteRatio_);
-      }
-      if (blueTeamId_ != 0) {
-        output.writeUInt32(20003, blueTeamId_);
-      }
-      if (state_ != 0) {
-        output.writeUInt32(20004, state_);
-      }
-      if (redTeamId_ != 0) {
-        output.writeUInt32(20005, redTeamId_);
+      if (bIJBCOAKNAA_ != 0) {
+        output.writeUInt32(14, bIJBCOAKNAA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (StreamingVideoId_ != 0) {
+      if (java.lang.Float.floatToRawIntBits(bCJFIBCJJMD_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, StreamingVideoId_);
+          .computeFloatSize(2, bCJFIBCJJMD_);
+      }
+      if (bGJMABNCEGH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, bGJMABNCEGH_);
       }
 
           {
@@ -332,33 +336,29 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
             }
             size += 1 * count;
           }
+      if (dPGJFMABNFK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, dPGJFMABNFK_);
+      }
+      if (java.lang.Float.floatToRawIntBits(fCICMOEHDOK_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(7, fCICMOEHDOK_);
+      }
+      if (StreamingVideoId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, StreamingVideoId_);
+      }
       if (gameId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, gameId_);
+          .computeUInt32Size(10, gameId_);
       }
-      if (java.lang.Float.floatToRawIntBits(blueVoteRatio_) != 0) {
+      if (gANJGJGNPNC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20000, blueVoteRatio_);
+          .computeUInt32Size(11, gANJGJGNPNC_);
       }
-      if (winnerTeamId_ != 0) {
+      if (bIJBCOAKNAA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, winnerTeamId_);
-      }
-      if (java.lang.Float.floatToRawIntBits(redVoteRatio_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20002, redVoteRatio_);
-      }
-      if (blueTeamId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, blueTeamId_);
-      }
-      if (state_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, state_);
-      }
-      if (redTeamId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, redTeamId_);
+          .computeUInt32Size(14, bIJBCOAKNAA_);
       }
       return size;
     }
@@ -384,26 +384,26 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo other = (emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo) obj;
 
+      if (java.lang.Float.floatToIntBits(getBCJFIBCJJMD())
+          != java.lang.Float.floatToIntBits(
+              other.getBCJFIBCJJMD())) return false;
+      if (getBGJMABNCEGH()
+          != other.getBGJMABNCEGH()) return false;
       if (!getCardResultListList()
           .equals(other.getCardResultListList())) return false;
-      if (java.lang.Float.floatToIntBits(getBlueVoteRatio())
+      if (getDPGJFMABNFK()
+          != other.getDPGJFMABNFK()) return false;
+      if (java.lang.Float.floatToIntBits(getFCICMOEHDOK())
           != java.lang.Float.floatToIntBits(
-              other.getBlueVoteRatio())) return false;
+              other.getFCICMOEHDOK())) return false;
       if (getStreamingVideoId()
           != other.getStreamingVideoId()) return false;
       if (getGameId()
           != other.getGameId()) return false;
-      if (getWinnerTeamId()
-          != other.getWinnerTeamId()) return false;
-      if (java.lang.Float.floatToIntBits(getRedVoteRatio())
-          != java.lang.Float.floatToIntBits(
-              other.getRedVoteRatio())) return false;
-      if (getBlueTeamId()
-          != other.getBlueTeamId()) return false;
-      if (getState()
-          != other.getState()) return false;
-      if (getRedTeamId()
-          != other.getRedTeamId()) return false;
+      if (getGANJGJGNPNC()
+          != other.getGANJGJGNPNC()) return false;
+      if (getBIJBCOAKNAA()
+          != other.getBIJBCOAKNAA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -415,28 +415,28 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + BCJFIBCJJMD_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getBCJFIBCJJMD());
+      hash = (37 * hash) + BGJMABNCEGH_FIELD_NUMBER;
+      hash = (53 * hash) + getBGJMABNCEGH();
       if (getCardResultListCount() > 0) {
         hash = (37 * hash) + CARD_RESULT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getCardResultListList().hashCode();
       }
-      hash = (37 * hash) + BLUE_VOTE_RATIO_FIELD_NUMBER;
+      hash = (37 * hash) + DPGJFMABNFK_FIELD_NUMBER;
+      hash = (53 * hash) + getDPGJFMABNFK();
+      hash = (37 * hash) + FCICMOEHDOK_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getBlueVoteRatio());
+          getFCICMOEHDOK());
       hash = (37 * hash) + _STREAMING_VIDEO_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStreamingVideoId();
       hash = (37 * hash) + GAME_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGameId();
-      hash = (37 * hash) + WINNER_TEAM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getWinnerTeamId();
-      hash = (37 * hash) + RED_VOTE_RATIO_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getRedVoteRatio());
-      hash = (37 * hash) + BLUE_TEAM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getBlueTeamId();
-      hash = (37 * hash) + STATE_FIELD_NUMBER;
-      hash = (53 * hash) + getState();
-      hash = (37 * hash) + RED_TEAM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRedTeamId();
+      hash = (37 * hash) + GANJGJGNPNC_FIELD_NUMBER;
+      hash = (53 * hash) + getGANJGJGNPNC();
+      hash = (37 * hash) + BIJBCOAKNAA_FIELD_NUMBER;
+      hash = (53 * hash) + getBIJBCOAKNAA();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -568,21 +568,21 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bCJFIBCJJMD_ = 0F;
+        bGJMABNCEGH_ = 0;
         if (cardResultListBuilder_ == null) {
           cardResultList_ = java.util.Collections.emptyList();
         } else {
           cardResultList_ = null;
           cardResultListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        blueVoteRatio_ = 0F;
+        bitField0_ = (bitField0_ & ~0x00000004);
+        dPGJFMABNFK_ = 0;
+        fCICMOEHDOK_ = 0F;
         StreamingVideoId_ = 0;
         gameId_ = 0;
-        winnerTeamId_ = 0;
-        redVoteRatio_ = 0F;
-        blueTeamId_ = 0;
-        state_ = 0;
-        redTeamId_ = 0;
+        gANJGJGNPNC_ = 0;
+        bIJBCOAKNAA_ = 0;
         return this;
       }
 
@@ -617,9 +617,9 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo result) {
         if (cardResultListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             cardResultList_ = java.util.Collections.unmodifiableList(cardResultList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.cardResultList_ = cardResultList_;
         } else {
@@ -629,29 +629,29 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
 
       private void buildPartial0(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.blueVoteRatio_ = blueVoteRatio_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.bCJFIBCJJMD_ = bCJFIBCJJMD_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.StreamingVideoId_ = StreamingVideoId_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.bGJMABNCEGH_ = bGJMABNCEGH_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.gameId_ = gameId_;
+          result.dPGJFMABNFK_ = dPGJFMABNFK_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.winnerTeamId_ = winnerTeamId_;
+          result.fCICMOEHDOK_ = fCICMOEHDOK_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.redVoteRatio_ = redVoteRatio_;
+          result.StreamingVideoId_ = StreamingVideoId_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.blueTeamId_ = blueTeamId_;
+          result.gameId_ = gameId_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.state_ = state_;
+          result.gANJGJGNPNC_ = gANJGJGNPNC_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.redTeamId_ = redTeamId_;
+          result.bIJBCOAKNAA_ = bIJBCOAKNAA_;
         }
       }
 
@@ -667,11 +667,17 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo other) {
         if (other == emu.grasscutter.net.proto.GamblingChessGameInfoOuterClass.GamblingChessGameInfo.getDefaultInstance()) return this;
+        if (java.lang.Float.floatToRawIntBits(other.getBCJFIBCJJMD()) != 0) {
+          setBCJFIBCJJMD(other.getBCJFIBCJJMD());
+        }
+        if (other.getBGJMABNCEGH() != 0) {
+          setBGJMABNCEGH(other.getBGJMABNCEGH());
+        }
         if (cardResultListBuilder_ == null) {
           if (!other.cardResultList_.isEmpty()) {
             if (cardResultList_.isEmpty()) {
               cardResultList_ = other.cardResultList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureCardResultListIsMutable();
               cardResultList_.addAll(other.cardResultList_);
@@ -684,7 +690,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
               cardResultListBuilder_.dispose();
               cardResultListBuilder_ = null;
               cardResultList_ = other.cardResultList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               cardResultListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetCardResultListFieldBuilder() : null;
@@ -693,8 +699,11 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
             }
           }
         }
-        if (java.lang.Float.floatToRawIntBits(other.getBlueVoteRatio()) != 0) {
-          setBlueVoteRatio(other.getBlueVoteRatio());
+        if (other.getDPGJFMABNFK() != 0) {
+          setDPGJFMABNFK(other.getDPGJFMABNFK());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getFCICMOEHDOK()) != 0) {
+          setFCICMOEHDOK(other.getFCICMOEHDOK());
         }
         if (other.getStreamingVideoId() != 0) {
           setStreamingVideoId(other.getStreamingVideoId());
@@ -702,20 +711,11 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         if (other.getGameId() != 0) {
           setGameId(other.getGameId());
         }
-        if (other.getWinnerTeamId() != 0) {
-          setWinnerTeamId(other.getWinnerTeamId());
+        if (other.getGANJGJGNPNC() != 0) {
+          setGANJGJGNPNC(other.getGANJGJGNPNC());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getRedVoteRatio()) != 0) {
-          setRedVoteRatio(other.getRedVoteRatio());
-        }
-        if (other.getBlueTeamId() != 0) {
-          setBlueTeamId(other.getBlueTeamId());
-        }
-        if (other.getState() != 0) {
-          setState(other.getState());
-        }
-        if (other.getRedTeamId() != 0) {
-          setRedTeamId(other.getRedTeamId());
+        if (other.getBIJBCOAKNAA() != 0) {
+          setBIJBCOAKNAA(other.getBIJBCOAKNAA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -741,12 +741,17 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 8: {
-                StreamingVideoId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              case 21: {
+                bCJFIBCJJMD_ = input.readFloat();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 66: {
+              } // case 21
+              case 32: {
+                bGJMABNCEGH_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 42: {
                 emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.parser(),
@@ -758,42 +763,37 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
                   cardResultListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
-              case 112: {
-                gameId_ = input.readUInt32();
+              } // case 42
+              case 48: {
+                dPGJFMABNFK_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 112
-              case 160005: {
-                blueVoteRatio_ = input.readFloat();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160005
-              case 160008: {
-                winnerTeamId_ = input.readUInt32();
+              } // case 48
+              case 61: {
+                fCICMOEHDOK_ = input.readFloat();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160008
-              case 160021: {
-                redVoteRatio_ = input.readFloat();
+              } // case 61
+              case 64: {
+                StreamingVideoId_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160021
-              case 160024: {
-                blueTeamId_ = input.readUInt32();
+              } // case 64
+              case 80: {
+                gameId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160024
-              case 160032: {
-                state_ = input.readUInt32();
+              } // case 80
+              case 88: {
+                gANJGJGNPNC_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 160032
-              case 160040: {
-                redTeamId_ = input.readUInt32();
+              } // case 88
+              case 112: {
+                bIJBCOAKNAA_ = input.readUInt32();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160040
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -811,12 +811,76 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private float bCJFIBCJJMD_ ;
+      /**
+       * <code>float BCJFIBCJJMD = 2;</code>
+       * @return The bCJFIBCJJMD.
+       */
+      @java.lang.Override
+      public float getBCJFIBCJJMD() {
+        return bCJFIBCJJMD_;
+      }
+      /**
+       * <code>float BCJFIBCJJMD = 2;</code>
+       * @param value The bCJFIBCJJMD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBCJFIBCJJMD(float value) {
+
+        bCJFIBCJJMD_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float BCJFIBCJJMD = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBCJFIBCJJMD() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        bCJFIBCJJMD_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private int bGJMABNCEGH_ ;
+      /**
+       * <code>uint32 BGJMABNCEGH = 4;</code>
+       * @return The bGJMABNCEGH.
+       */
+      @java.lang.Override
+      public int getBGJMABNCEGH() {
+        return bGJMABNCEGH_;
+      }
+      /**
+       * <code>uint32 BGJMABNCEGH = 4;</code>
+       * @param value The bGJMABNCEGH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBGJMABNCEGH(int value) {
+
+        bGJMABNCEGH_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 BGJMABNCEGH = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBGJMABNCEGH() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        bGJMABNCEGH_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> cardResultList_ =
         java.util.Collections.emptyList();
       private void ensureCardResultListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           cardResultList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult>(cardResultList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -824,7 +888,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder> cardResultListBuilder_;
 
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> getCardResultListList() {
         if (cardResultListBuilder_ == null) {
@@ -834,7 +898,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public int getCardResultListCount() {
         if (cardResultListBuilder_ == null) {
@@ -844,7 +908,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult getCardResultList(int index) {
         if (cardResultListBuilder_ == null) {
@@ -854,7 +918,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder setCardResultList(
           int index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult value) {
@@ -869,7 +933,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder setCardResultList(
           int index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder builderForValue) {
@@ -883,7 +947,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addCardResultList(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult value) {
         if (cardResultListBuilder_ == null) {
@@ -897,7 +961,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addCardResultList(
           int index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult value) {
@@ -912,7 +976,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addCardResultList(
           emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder builderForValue) {
@@ -926,7 +990,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addCardResultList(
           int index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder builderForValue) {
@@ -940,7 +1004,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder addAllCardResultList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult> values) {
@@ -955,12 +1019,12 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder clearCardResultList() {
         if (cardResultListBuilder_ == null) {
           cardResultList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           cardResultListBuilder_.clear();
@@ -968,7 +1032,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public Builder removeCardResultList(int index) {
         if (cardResultListBuilder_ == null) {
@@ -981,14 +1045,14 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder getCardResultListBuilder(
           int index) {
         return internalGetCardResultListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder getCardResultListOrBuilder(
           int index) {
@@ -998,7 +1062,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder> 
            getCardResultListOrBuilderList() {
@@ -1009,14 +1073,14 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder addCardResultListBuilder() {
         return internalGetCardResultListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.getDefaultInstance());
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder addCardResultListBuilder(
           int index) {
@@ -1024,7 +1088,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.getDefaultInstance());
       }
       /**
-       * <code>repeated .GamblingChessCardResult card_result_list = 8;</code>
+       * <code>repeated .GamblingChessCardResult card_result_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder> 
            getCardResultListBuilderList() {
@@ -1037,7 +1101,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
           cardResultListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResultOrBuilder>(
                   cardResultList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           cardResultList_ = null;
@@ -1045,41 +1109,73 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return cardResultListBuilder_;
       }
 
-      private float blueVoteRatio_ ;
+      private int dPGJFMABNFK_ ;
       /**
-       * <code>float blue_vote_ratio = 20000;</code>
-       * @return The blueVoteRatio.
+       * <code>uint32 DPGJFMABNFK = 6;</code>
+       * @return The dPGJFMABNFK.
        */
       @java.lang.Override
-      public float getBlueVoteRatio() {
-        return blueVoteRatio_;
+      public int getDPGJFMABNFK() {
+        return dPGJFMABNFK_;
       }
       /**
-       * <code>float blue_vote_ratio = 20000;</code>
-       * @param value The blueVoteRatio to set.
+       * <code>uint32 DPGJFMABNFK = 6;</code>
+       * @param value The dPGJFMABNFK to set.
        * @return This builder for chaining.
        */
-      public Builder setBlueVoteRatio(float value) {
+      public Builder setDPGJFMABNFK(int value) {
 
-        blueVoteRatio_ = value;
-        bitField0_ |= 0x00000002;
+        dPGJFMABNFK_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>float blue_vote_ratio = 20000;</code>
+       * <code>uint32 DPGJFMABNFK = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBlueVoteRatio() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        blueVoteRatio_ = 0F;
+      public Builder clearDPGJFMABNFK() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        dPGJFMABNFK_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private float fCICMOEHDOK_ ;
+      /**
+       * <code>float FCICMOEHDOK = 7;</code>
+       * @return The fCICMOEHDOK.
+       */
+      @java.lang.Override
+      public float getFCICMOEHDOK() {
+        return fCICMOEHDOK_;
+      }
+      /**
+       * <code>float FCICMOEHDOK = 7;</code>
+       * @param value The fCICMOEHDOK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFCICMOEHDOK(float value) {
+
+        fCICMOEHDOK_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float FCICMOEHDOK = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFCICMOEHDOK() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        fCICMOEHDOK_ = 0F;
         onChanged();
         return this;
       }
 
       private int StreamingVideoId_ ;
       /**
-       * <code>uint32 _streaming_video_id = 1;</code>
+       * <code>uint32 _streaming_video_id = 8;</code>
        * @return The streamingVideoId.
        */
       @java.lang.Override
@@ -1087,23 +1183,23 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return StreamingVideoId_;
       }
       /**
-       * <code>uint32 _streaming_video_id = 1;</code>
+       * <code>uint32 _streaming_video_id = 8;</code>
        * @param value The streamingVideoId to set.
        * @return This builder for chaining.
        */
       public Builder setStreamingVideoId(int value) {
 
         StreamingVideoId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _streaming_video_id = 1;</code>
+       * <code>uint32 _streaming_video_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearStreamingVideoId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000020);
         StreamingVideoId_ = 0;
         onChanged();
         return this;
@@ -1111,7 +1207,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
 
       private int gameId_ ;
       /**
-       * <code>uint32 game_id = 14;</code>
+       * <code>uint32 game_id = 10;</code>
        * @return The gameId.
        */
       @java.lang.Override
@@ -1119,184 +1215,88 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
         return gameId_;
       }
       /**
-       * <code>uint32 game_id = 14;</code>
+       * <code>uint32 game_id = 10;</code>
        * @param value The gameId to set.
        * @return This builder for chaining.
        */
       public Builder setGameId(int value) {
 
         gameId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 game_id = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGameId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        gameId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int winnerTeamId_ ;
-      /**
-       * <code>uint32 winner_team_id = 20001;</code>
-       * @return The winnerTeamId.
-       */
-      @java.lang.Override
-      public int getWinnerTeamId() {
-        return winnerTeamId_;
-      }
-      /**
-       * <code>uint32 winner_team_id = 20001;</code>
-       * @param value The winnerTeamId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setWinnerTeamId(int value) {
-
-        winnerTeamId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 winner_team_id = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWinnerTeamId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        winnerTeamId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private float redVoteRatio_ ;
-      /**
-       * <code>float red_vote_ratio = 20002;</code>
-       * @return The redVoteRatio.
-       */
-      @java.lang.Override
-      public float getRedVoteRatio() {
-        return redVoteRatio_;
-      }
-      /**
-       * <code>float red_vote_ratio = 20002;</code>
-       * @param value The redVoteRatio to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRedVoteRatio(float value) {
-
-        redVoteRatio_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float red_vote_ratio = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRedVoteRatio() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        redVoteRatio_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private int blueTeamId_ ;
-      /**
-       * <code>uint32 blue_team_id = 20003;</code>
-       * @return The blueTeamId.
-       */
-      @java.lang.Override
-      public int getBlueTeamId() {
-        return blueTeamId_;
-      }
-      /**
-       * <code>uint32 blue_team_id = 20003;</code>
-       * @param value The blueTeamId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBlueTeamId(int value) {
-
-        blueTeamId_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 blue_team_id = 20003;</code>
+       * <code>uint32 game_id = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBlueTeamId() {
+      public Builder clearGameId() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        blueTeamId_ = 0;
+        gameId_ = 0;
         onChanged();
         return this;
       }
 
-      private int state_ ;
+      private int gANJGJGNPNC_ ;
       /**
-       * <code>uint32 state = 20004;</code>
-       * @return The state.
+       * <code>uint32 GANJGJGNPNC = 11;</code>
+       * @return The gANJGJGNPNC.
        */
       @java.lang.Override
-      public int getState() {
-        return state_;
+      public int getGANJGJGNPNC() {
+        return gANJGJGNPNC_;
       }
       /**
-       * <code>uint32 state = 20004;</code>
-       * @param value The state to set.
+       * <code>uint32 GANJGJGNPNC = 11;</code>
+       * @param value The gANJGJGNPNC to set.
        * @return This builder for chaining.
        */
-      public Builder setState(int value) {
+      public Builder setGANJGJGNPNC(int value) {
 
-        state_ = value;
+        gANJGJGNPNC_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 state = 20004;</code>
+       * <code>uint32 GANJGJGNPNC = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearState() {
+      public Builder clearGANJGJGNPNC() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        state_ = 0;
+        gANJGJGNPNC_ = 0;
         onChanged();
         return this;
       }
 
-      private int redTeamId_ ;
+      private int bIJBCOAKNAA_ ;
       /**
-       * <code>uint32 red_team_id = 20005;</code>
-       * @return The redTeamId.
+       * <code>uint32 BIJBCOAKNAA = 14;</code>
+       * @return The bIJBCOAKNAA.
        */
       @java.lang.Override
-      public int getRedTeamId() {
-        return redTeamId_;
+      public int getBIJBCOAKNAA() {
+        return bIJBCOAKNAA_;
       }
       /**
-       * <code>uint32 red_team_id = 20005;</code>
-       * @param value The redTeamId to set.
+       * <code>uint32 BIJBCOAKNAA = 14;</code>
+       * @param value The bIJBCOAKNAA to set.
        * @return This builder for chaining.
        */
-      public Builder setRedTeamId(int value) {
+      public Builder setBIJBCOAKNAA(int value) {
 
-        redTeamId_ = value;
+        bIJBCOAKNAA_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 red_team_id = 20005;</code>
+       * <code>uint32 BIJBCOAKNAA = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRedTeamId() {
+      public Builder clearBIJBCOAKNAA() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        redTeamId_ = 0;
+        bIJBCOAKNAA_ = 0;
         onChanged();
         return this;
       }
@@ -1367,15 +1367,14 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033GamblingChessGameInfo.proto\032\035GamblingC" +
-      "hessCardResult.proto\"\210\002\n\025GamblingChessGa" +
-      "meInfo\0222\n\020card_result_list\030\010 \003(\0132\030.Gambl" +
-      "ingChessCardResult\022\031\n\017blue_vote_ratio\030\240\234" +
-      "\001 \001(\002\022\033\n\023_streaming_video_id\030\001 \001(\r\022\017\n\007ga" +
-      "me_id\030\016 \001(\r\022\030\n\016winner_team_id\030\241\234\001 \001(\r\022\030\n" +
-      "\016red_vote_ratio\030\242\234\001 \001(\002\022\026\n\014blue_team_id\030" +
-      "\243\234\001 \001(\r\022\017\n\005state\030\244\234\001 \001(\r\022\025\n\013red_team_id\030" +
-      "\245\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "hessCardResult.proto\"\367\001\n\025GamblingChessGa" +
+      "meInfo\022\023\n\013BCJFIBCJJMD\030\002 \001(\002\022\023\n\013BGJMABNCE" +
+      "GH\030\004 \001(\r\0222\n\020card_result_list\030\005 \003(\0132\030.Gam" +
+      "blingChessCardResult\022\023\n\013DPGJFMABNFK\030\006 \001(" +
+      "\r\022\023\n\013FCICMOEHDOK\030\007 \001(\002\022\033\n\023_streaming_vid" +
+      "eo_id\030\010 \001(\r\022\017\n\007game_id\030\n \001(\r\022\023\n\013GANJGJGN" +
+      "PNC\030\013 \001(\r\022\023\n\013BIJBCOAKNAA\030\016 \001(\rB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1387,7 +1386,7 @@ public final class GamblingChessGameInfoOuterClass extends com.google.protobuf.G
     internal_static_GamblingChessGameInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GamblingChessGameInfo_descriptor,
-        new java.lang.String[] { "CardResultList", "BlueVoteRatio", "StreamingVideoId", "GameId", "WinnerTeamId", "RedVoteRatio", "BlueTeamId", "State", "RedTeamId", });
+        new java.lang.String[] { "BCJFIBCJJMD", "BGJMABNCEGH", "CardResultList", "DPGJFMABNFK", "FCICMOEHDOK", "StreamingVideoId", "GameId", "GANJGJGNPNC", "BIJBCOAKNAA", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.getDescriptor();
   }

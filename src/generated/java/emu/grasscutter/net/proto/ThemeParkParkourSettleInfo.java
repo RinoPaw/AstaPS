@@ -31,16 +31,16 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 1;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool OABFNCIAGMK = 14;</code>
-     * @return The oABFNCIAGMK.
+     * <code>bool HIGOHMMHOLM = 13;</code>
+     * @return The hIGOHMMHOLM.
      */
-    boolean getOABFNCIAGMK();
+    boolean getHIGOHMMHOLM();
   }
   /**
    * Protobuf type {@code _ThemeParkParkourSettleInfo}
@@ -84,10 +84,10 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.ThemeParkParkourSettleInfo._ThemeParkParkourSettleInfo.class, emu.grasscutter.net.proto.ThemeParkParkourSettleInfo._ThemeParkParkourSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 1;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -95,15 +95,15 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
       return levelId_;
     }
 
-    public static final int OABFNCIAGMK_FIELD_NUMBER = 14;
-    private boolean oABFNCIAGMK_ = false;
+    public static final int HIGOHMMHOLM_FIELD_NUMBER = 13;
+    private boolean hIGOHMMHOLM_ = false;
     /**
-     * <code>bool OABFNCIAGMK = 14;</code>
-     * @return The oABFNCIAGMK.
+     * <code>bool HIGOHMMHOLM = 13;</code>
+     * @return The hIGOHMMHOLM.
      */
     @java.lang.Override
-    public boolean getOABFNCIAGMK() {
-      return oABFNCIAGMK_;
+    public boolean getHIGOHMMHOLM() {
+      return hIGOHMMHOLM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +121,10 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (levelId_ != 0) {
-        output.writeUInt32(1, levelId_);
+        output.writeUInt32(12, levelId_);
       }
-      if (oABFNCIAGMK_ != false) {
-        output.writeBool(14, oABFNCIAGMK_);
+      if (hIGOHMMHOLM_ != false) {
+        output.writeBool(13, hIGOHMMHOLM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
       int size = 0;
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, levelId_);
+          .computeUInt32Size(12, levelId_);
       }
-      if (oABFNCIAGMK_ != false) {
+      if (hIGOHMMHOLM_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, oABFNCIAGMK_);
+          .computeBoolSize(13, hIGOHMMHOLM_);
       }
       return size;
     }
@@ -164,8 +164,8 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
 
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getOABFNCIAGMK()
-          != other.getOABFNCIAGMK()) return false;
+      if (getHIGOHMMHOLM()
+          != other.getHIGOHMMHOLM()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -179,9 +179,9 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + OABFNCIAGMK_FIELD_NUMBER;
+      hash = (37 * hash) + HIGOHMMHOLM_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOABFNCIAGMK());
+          getHIGOHMMHOLM());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -314,7 +314,7 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
         super.clear();
         bitField0_ = 0;
         levelId_ = 0;
-        oABFNCIAGMK_ = false;
+        hIGOHMMHOLM_ = false;
         return this;
       }
 
@@ -352,7 +352,7 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
           result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.oABFNCIAGMK_ = oABFNCIAGMK_;
+          result.hIGOHMMHOLM_ = hIGOHMMHOLM_;
         }
       }
 
@@ -371,8 +371,8 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (other.getOABFNCIAGMK() != false) {
-          setOABFNCIAGMK(other.getOABFNCIAGMK());
+        if (other.getHIGOHMMHOLM() != false) {
+          setHIGOHMMHOLM(other.getHIGOHMMHOLM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -398,16 +398,16 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 96: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 112: {
-                oABFNCIAGMK_ = input.readBool();
+              } // case 96
+              case 104: {
+                hIGOHMMHOLM_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>uint32 level_id = 12;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>uint32 level_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -457,34 +457,34 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
         return this;
       }
 
-      private boolean oABFNCIAGMK_ ;
+      private boolean hIGOHMMHOLM_ ;
       /**
-       * <code>bool OABFNCIAGMK = 14;</code>
-       * @return The oABFNCIAGMK.
+       * <code>bool HIGOHMMHOLM = 13;</code>
+       * @return The hIGOHMMHOLM.
        */
       @java.lang.Override
-      public boolean getOABFNCIAGMK() {
-        return oABFNCIAGMK_;
+      public boolean getHIGOHMMHOLM() {
+        return hIGOHMMHOLM_;
       }
       /**
-       * <code>bool OABFNCIAGMK = 14;</code>
-       * @param value The oABFNCIAGMK to set.
+       * <code>bool HIGOHMMHOLM = 13;</code>
+       * @param value The hIGOHMMHOLM to set.
        * @return This builder for chaining.
        */
-      public Builder setOABFNCIAGMK(boolean value) {
+      public Builder setHIGOHMMHOLM(boolean value) {
 
-        oABFNCIAGMK_ = value;
+        hIGOHMMHOLM_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool OABFNCIAGMK = 14;</code>
+       * <code>bool HIGOHMMHOLM = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOABFNCIAGMK() {
+      public Builder clearHIGOHMMHOLM() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        oABFNCIAGMK_ = false;
+        hIGOHMMHOLM_ = false;
         onChanged();
         return this;
       }
@@ -555,8 +555,8 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n!_ThemeParkParkourSettleInfo.proto\"D\n\033_" +
-      "ThemeParkParkourSettleInfo\022\020\n\010level_id\030\001" +
-      " \001(\r\022\023\n\013OABFNCIAGMK\030\016 \001(\010B\033\n\031emu.grasscu" +
+      "ThemeParkParkourSettleInfo\022\020\n\010level_id\030\014" +
+      " \001(\r\022\023\n\013HIGOHMMHOLM\030\r \001(\010B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -568,7 +568,7 @@ public final class ThemeParkParkourSettleInfo extends com.google.protobuf.Genera
     internal_static__ThemeParkParkourSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ThemeParkParkourSettleInfo_descriptor,
-        new java.lang.String[] { "LevelId", "OABFNCIAGMK", });
+        new java.lang.String[] { "LevelId", "HIGOHMMHOLM", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

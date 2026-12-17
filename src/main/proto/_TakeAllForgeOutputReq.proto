@@ -3,5 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 option java_outer_classname = "_TakeAllForgeOutputReqOuterClass";
 
+// CmdId: 25423
 message _TakeAllForgeOutputReq {
 }

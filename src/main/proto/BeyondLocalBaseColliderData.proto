@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondColliderShapeType.proto";
+import "BeyondLocalColliderBoxData.proto";
+import "BeyondLocalColliderCapsuleData.proto";
+import "BeyondLocalColliderCylinderData.proto";
+import "BeyondLocalColliderSphereData.proto";
+
+message BeyondLocalBaseColliderData {
+  BeyondColliderShapeType shape_type = 1;
+  bool is_show = 2;
+  string OCNGAPLFOGO = 3;
+  string name = 502;
+  int32 index = 503;
+  oneof detail {
+    BeyondLocalColliderBoxData box_data = 11;
+    BeyondLocalColliderSphereData sphere_data = 12;
+    BeyondLocalColliderCapsuleData capsule_data = 13;
+    BeyondLocalColliderCylinderData cylinder_data = 14;
+  }
+}

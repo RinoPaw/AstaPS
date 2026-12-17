@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "NIBHHNGHJKG.proto";
+
+message HLAEMDEBMOG {
+  repeated uint32 LABGNNMDIPA = 2;
+  bool NEDGHLFPGJM = 8;
+  repeated NIBHHNGHJKG LFOAPMKEGCD = 10;
+  uint32 MNIKCJJEOOC = 14;
+}

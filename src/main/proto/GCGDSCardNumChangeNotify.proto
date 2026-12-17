@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5333
+message GCGDSCardNumChangeNotify {
+  uint32 card_id = 5;
+  uint32 num = 11;
+}

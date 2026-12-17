@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTimePointConfig.proto";
+
+message BeyondTimePointInfoFloatConfig {
+  float value = 1;
+  BeyondTimePointConfig card_id = 2;
+}

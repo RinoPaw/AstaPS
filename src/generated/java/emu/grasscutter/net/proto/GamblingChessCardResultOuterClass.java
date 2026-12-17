@@ -31,16 +31,16 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 count = 1;</code>
+     * <code>uint32 card_id = 5;</code>
+     * @return The cardId.
+     */
+    int getCardId();
+
+    /**
+     * <code>uint32 count = 6;</code>
      * @return The count.
      */
     int getCount();
-
-    /**
-     * <code>uint32 FCONJGIFCAO = 20000;</code>
-     * @return The fCONJGIFCAO.
-     */
-    int getFCONJGIFCAO();
   }
   /**
    * Protobuf type {@code GamblingChessCardResult}
@@ -84,26 +84,26 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.class, emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.Builder.class);
     }
 
-    public static final int COUNT_FIELD_NUMBER = 1;
+    public static final int CARD_ID_FIELD_NUMBER = 5;
+    private int cardId_ = 0;
+    /**
+     * <code>uint32 card_id = 5;</code>
+     * @return The cardId.
+     */
+    @java.lang.Override
+    public int getCardId() {
+      return cardId_;
+    }
+
+    public static final int COUNT_FIELD_NUMBER = 6;
     private int count_ = 0;
     /**
-     * <code>uint32 count = 1;</code>
+     * <code>uint32 count = 6;</code>
      * @return The count.
      */
     @java.lang.Override
     public int getCount() {
       return count_;
-    }
-
-    public static final int FCONJGIFCAO_FIELD_NUMBER = 20000;
-    private int fCONJGIFCAO_ = 0;
-    /**
-     * <code>uint32 FCONJGIFCAO = 20000;</code>
-     * @return The fCONJGIFCAO.
-     */
-    @java.lang.Override
-    public int getFCONJGIFCAO() {
-      return fCONJGIFCAO_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (count_ != 0) {
-        output.writeUInt32(1, count_);
+      if (cardId_ != 0) {
+        output.writeUInt32(5, cardId_);
       }
-      if (fCONJGIFCAO_ != 0) {
-        output.writeUInt32(20000, fCONJGIFCAO_);
+      if (count_ != 0) {
+        output.writeUInt32(6, count_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (cardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, cardId_);
+      }
       if (count_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, count_);
-      }
-      if (fCONJGIFCAO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, fCONJGIFCAO_);
+          .computeUInt32Size(6, count_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult other = (emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult) obj;
 
+      if (getCardId()
+          != other.getCardId()) return false;
       if (getCount()
           != other.getCount()) return false;
-      if (getFCONJGIFCAO()
-          != other.getFCONJGIFCAO()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CARD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCardId();
       hash = (37 * hash) + COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getCount();
-      hash = (37 * hash) + FCONJGIFCAO_FIELD_NUMBER;
-      hash = (53 * hash) + getFCONJGIFCAO();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        cardId_ = 0;
         count_ = 0;
-        fCONJGIFCAO_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.count_ = count_;
+          result.cardId_ = cardId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.fCONJGIFCAO_ = fCONJGIFCAO_;
+          result.count_ = count_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult other) {
         if (other == emu.grasscutter.net.proto.GamblingChessCardResultOuterClass.GamblingChessCardResult.getDefaultInstance()) return this;
+        if (other.getCardId() != 0) {
+          setCardId(other.getCardId());
+        }
         if (other.getCount() != 0) {
           setCount(other.getCount());
-        }
-        if (other.getFCONJGIFCAO() != 0) {
-          setFCONJGIFCAO(other.getFCONJGIFCAO());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +397,16 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 8: {
-                count_ = input.readUInt32();
+              case 40: {
+                cardId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 160000: {
-                fCONJGIFCAO_ = input.readUInt32();
+              } // case 40
+              case 48: {
+                count_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,9 +424,41 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
+      private int cardId_ ;
+      /**
+       * <code>uint32 card_id = 5;</code>
+       * @return The cardId.
+       */
+      @java.lang.Override
+      public int getCardId() {
+        return cardId_;
+      }
+      /**
+       * <code>uint32 card_id = 5;</code>
+       * @param value The cardId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCardId(int value) {
+
+        cardId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 card_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCardId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        cardId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int count_ ;
       /**
-       * <code>uint32 count = 1;</code>
+       * <code>uint32 count = 6;</code>
        * @return The count.
        */
       @java.lang.Override
@@ -434,56 +466,24 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
         return count_;
       }
       /**
-       * <code>uint32 count = 1;</code>
+       * <code>uint32 count = 6;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
       public Builder setCount(int value) {
 
         count_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 count = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCount() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        count_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int fCONJGIFCAO_ ;
-      /**
-       * <code>uint32 FCONJGIFCAO = 20000;</code>
-       * @return The fCONJGIFCAO.
-       */
-      @java.lang.Override
-      public int getFCONJGIFCAO() {
-        return fCONJGIFCAO_;
-      }
-      /**
-       * <code>uint32 FCONJGIFCAO = 20000;</code>
-       * @param value The fCONJGIFCAO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFCONJGIFCAO(int value) {
-
-        fCONJGIFCAO_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FCONJGIFCAO = 20000;</code>
+       * <code>uint32 count = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFCONJGIFCAO() {
+      public Builder clearCount() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        fCONJGIFCAO_ = 0;
+        count_ = 0;
         onChanged();
         return this;
       }
@@ -553,10 +553,10 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035GamblingChessCardResult.proto\"?\n\027Gambl" +
-      "ingChessCardResult\022\r\n\005count\030\001 \001(\r\022\025\n\013FCO" +
-      "NJGIFCAO\030\240\234\001 \001(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\035GamblingChessCardResult.proto\"9\n\027Gambl" +
+      "ingChessCardResult\022\017\n\007card_id\030\005 \001(\r\022\r\n\005c" +
+      "ount\030\006 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -567,7 +567,7 @@ public final class GamblingChessCardResultOuterClass extends com.google.protobuf
     internal_static_GamblingChessCardResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GamblingChessCardResult_descriptor,
-        new java.lang.String[] { "Count", "FCONJGIFCAO", });
+        new java.lang.String[] { "CardId", "Count", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

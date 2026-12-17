@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message MsgParam {
+  oneof detail {
+    string str_param = 4;
+    float flt_param = 9;
+    uint32 int_param = 10;
+  }
+}

@@ -31,16 +31,16 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool NHLOILJDDIP = 13;</code>
-     * @return The nHLOILJDDIP.
+     * <code>uint32 DDGCCCMNDOH = 5;</code>
+     * @return The dDGCCCMNDOH.
      */
-    boolean getNHLOILJDDIP();
+    int getDDGCCCMNDOH();
 
     /**
-     * <code>uint32 MPPNKBJHBOK = 11;</code>
-     * @return The mPPNKBJHBOK.
+     * <code>bool GPODNNIJAMG = 8;</code>
+     * @return The gPODNNIJAMG.
      */
-    int getMPPNKBJHBOK();
+    boolean getGPODNNIJAMG();
   }
   /**
    * Protobuf type {@code _ExpandToReduceUpgradeCostBuffInfo}
@@ -84,26 +84,26 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
               emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.class, emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.Builder.class);
     }
 
-    public static final int NHLOILJDDIP_FIELD_NUMBER = 13;
-    private boolean nHLOILJDDIP_ = false;
+    public static final int DDGCCCMNDOH_FIELD_NUMBER = 5;
+    private int dDGCCCMNDOH_ = 0;
     /**
-     * <code>bool NHLOILJDDIP = 13;</code>
-     * @return The nHLOILJDDIP.
+     * <code>uint32 DDGCCCMNDOH = 5;</code>
+     * @return The dDGCCCMNDOH.
      */
     @java.lang.Override
-    public boolean getNHLOILJDDIP() {
-      return nHLOILJDDIP_;
+    public int getDDGCCCMNDOH() {
+      return dDGCCCMNDOH_;
     }
 
-    public static final int MPPNKBJHBOK_FIELD_NUMBER = 11;
-    private int mPPNKBJHBOK_ = 0;
+    public static final int GPODNNIJAMG_FIELD_NUMBER = 8;
+    private boolean gPODNNIJAMG_ = false;
     /**
-     * <code>uint32 MPPNKBJHBOK = 11;</code>
-     * @return The mPPNKBJHBOK.
+     * <code>bool GPODNNIJAMG = 8;</code>
+     * @return The gPODNNIJAMG.
      */
     @java.lang.Override
-    public int getMPPNKBJHBOK() {
-      return mPPNKBJHBOK_;
+    public boolean getGPODNNIJAMG() {
+      return gPODNNIJAMG_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (mPPNKBJHBOK_ != 0) {
-        output.writeUInt32(11, mPPNKBJHBOK_);
+      if (dDGCCCMNDOH_ != 0) {
+        output.writeUInt32(5, dDGCCCMNDOH_);
       }
-      if (nHLOILJDDIP_ != false) {
-        output.writeBool(13, nHLOILJDDIP_);
+      if (gPODNNIJAMG_ != false) {
+        output.writeBool(8, gPODNNIJAMG_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (mPPNKBJHBOK_ != 0) {
+      if (dDGCCCMNDOH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, mPPNKBJHBOK_);
+          .computeUInt32Size(5, dDGCCCMNDOH_);
       }
-      if (nHLOILJDDIP_ != false) {
+      if (gPODNNIJAMG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, nHLOILJDDIP_);
+          .computeBoolSize(8, gPODNNIJAMG_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
       }
       emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo other = (emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo) obj;
 
-      if (getNHLOILJDDIP()
-          != other.getNHLOILJDDIP()) return false;
-      if (getMPPNKBJHBOK()
-          != other.getMPPNKBJHBOK()) return false;
+      if (getDDGCCCMNDOH()
+          != other.getDDGCCCMNDOH()) return false;
+      if (getGPODNNIJAMG()
+          != other.getGPODNNIJAMG()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +177,11 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NHLOILJDDIP_FIELD_NUMBER;
+      hash = (37 * hash) + DDGCCCMNDOH_FIELD_NUMBER;
+      hash = (53 * hash) + getDDGCCCMNDOH();
+      hash = (37 * hash) + GPODNNIJAMG_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getNHLOILJDDIP());
-      hash = (37 * hash) + MPPNKBJHBOK_FIELD_NUMBER;
-      hash = (53 * hash) + getMPPNKBJHBOK();
+          getGPODNNIJAMG());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,8 +313,8 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nHLOILJDDIP_ = false;
-        mPPNKBJHBOK_ = 0;
+        dDGCCCMNDOH_ = 0;
+        gPODNNIJAMG_ = false;
         return this;
       }
 
@@ -349,10 +349,10 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nHLOILJDDIP_ = nHLOILJDDIP_;
+          result.dDGCCCMNDOH_ = dDGCCCMNDOH_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mPPNKBJHBOK_ = mPPNKBJHBOK_;
+          result.gPODNNIJAMG_ = gPODNNIJAMG_;
         }
       }
 
@@ -368,11 +368,11 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo other) {
         if (other == emu.grasscutter.net.proto.ExpandToReduceUpgradeCostBuffInfo._ExpandToReduceUpgradeCostBuffInfo.getDefaultInstance()) return this;
-        if (other.getNHLOILJDDIP() != false) {
-          setNHLOILJDDIP(other.getNHLOILJDDIP());
+        if (other.getDDGCCCMNDOH() != 0) {
+          setDDGCCCMNDOH(other.getDDGCCCMNDOH());
         }
-        if (other.getMPPNKBJHBOK() != 0) {
-          setMPPNKBJHBOK(other.getMPPNKBJHBOK());
+        if (other.getGPODNNIJAMG() != false) {
+          setGPODNNIJAMG(other.getGPODNNIJAMG());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -398,16 +398,16 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 88: {
-                mPPNKBJHBOK_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
-              case 104: {
-                nHLOILJDDIP_ = input.readBool();
+              case 40: {
+                dDGCCCMNDOH_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 40
+              case 64: {
+                gPODNNIJAMG_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -425,66 +425,66 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
       }
       private int bitField0_;
 
-      private boolean nHLOILJDDIP_ ;
+      private int dDGCCCMNDOH_ ;
       /**
-       * <code>bool NHLOILJDDIP = 13;</code>
-       * @return The nHLOILJDDIP.
+       * <code>uint32 DDGCCCMNDOH = 5;</code>
+       * @return The dDGCCCMNDOH.
        */
       @java.lang.Override
-      public boolean getNHLOILJDDIP() {
-        return nHLOILJDDIP_;
+      public int getDDGCCCMNDOH() {
+        return dDGCCCMNDOH_;
       }
       /**
-       * <code>bool NHLOILJDDIP = 13;</code>
-       * @param value The nHLOILJDDIP to set.
+       * <code>uint32 DDGCCCMNDOH = 5;</code>
+       * @param value The dDGCCCMNDOH to set.
        * @return This builder for chaining.
        */
-      public Builder setNHLOILJDDIP(boolean value) {
+      public Builder setDDGCCCMNDOH(int value) {
 
-        nHLOILJDDIP_ = value;
+        dDGCCCMNDOH_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool NHLOILJDDIP = 13;</code>
+       * <code>uint32 DDGCCCMNDOH = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNHLOILJDDIP() {
+      public Builder clearDDGCCCMNDOH() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        nHLOILJDDIP_ = false;
+        dDGCCCMNDOH_ = 0;
         onChanged();
         return this;
       }
 
-      private int mPPNKBJHBOK_ ;
+      private boolean gPODNNIJAMG_ ;
       /**
-       * <code>uint32 MPPNKBJHBOK = 11;</code>
-       * @return The mPPNKBJHBOK.
+       * <code>bool GPODNNIJAMG = 8;</code>
+       * @return The gPODNNIJAMG.
        */
       @java.lang.Override
-      public int getMPPNKBJHBOK() {
-        return mPPNKBJHBOK_;
+      public boolean getGPODNNIJAMG() {
+        return gPODNNIJAMG_;
       }
       /**
-       * <code>uint32 MPPNKBJHBOK = 11;</code>
-       * @param value The mPPNKBJHBOK to set.
+       * <code>bool GPODNNIJAMG = 8;</code>
+       * @param value The gPODNNIJAMG to set.
        * @return This builder for chaining.
        */
-      public Builder setMPPNKBJHBOK(int value) {
+      public Builder setGPODNNIJAMG(boolean value) {
 
-        mPPNKBJHBOK_ = value;
+        gPODNNIJAMG_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MPPNKBJHBOK = 11;</code>
+       * <code>bool GPODNNIJAMG = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMPPNKBJHBOK() {
+      public Builder clearGPODNNIJAMG() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        mPPNKBJHBOK_ = 0;
+        gPODNNIJAMG_ = false;
         onChanged();
         return this;
       }
@@ -556,8 +556,8 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n(_ExpandToReduceUpgradeCostBuffInfo.pro" +
       "to\"N\n\"_ExpandToReduceUpgradeCostBuffInfo" +
-      "\022\023\n\013NHLOILJDDIP\030\r \001(\010\022\023\n\013MPPNKBJHBOK\030\013 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\022\023\n\013DDGCCCMNDOH\030\005 \001(\r\022\023\n\013GPODNNIJAMG\030\010 \001" +
+      "(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -568,7 +568,7 @@ public final class ExpandToReduceUpgradeCostBuffInfo extends com.google.protobuf
     internal_static__ExpandToReduceUpgradeCostBuffInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ExpandToReduceUpgradeCostBuffInfo_descriptor,
-        new java.lang.String[] { "NHLOILJDDIP", "MPPNKBJHBOK", });
+        new java.lang.String[] { "DDGCCCMNDOH", "GPODNNIJAMG", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

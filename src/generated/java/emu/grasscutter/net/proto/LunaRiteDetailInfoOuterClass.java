@@ -31,30 +31,6 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> 
-        getHintPointList();
-    /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint getHintPoint(int index);
-    /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    int getHintPointCount();
-    /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> 
-        getHintPointOrBuilderList();
-    /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder getHintPointOrBuilder(
-        int index);
-
-    /**
      * <code>repeated .LunaRiteAreaInfo area_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo> 
@@ -76,6 +52,30 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
      * <code>repeated .LunaRiteAreaInfo area_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfoOrBuilder getAreaInfoListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> 
+        getHintPointList();
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint getHintPoint(int index);
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    int getHintPointCount();
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> 
+        getHintPointOrBuilderList();
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder getHintPointOrBuilder(
         int index);
   }
   /**
@@ -100,8 +100,8 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private LunaRiteDetailInfo() {
-      hintPoint_ = java.util.Collections.emptyList();
       areaInfoList_ = java.util.Collections.emptyList();
+      hintPoint_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,47 +120,6 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       return emu.grasscutter.net.proto.LunaRiteDetailInfoOuterClass.internal_static_LunaRiteDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.LunaRiteDetailInfoOuterClass.LunaRiteDetailInfo.class, emu.grasscutter.net.proto.LunaRiteDetailInfoOuterClass.LunaRiteDetailInfo.Builder.class);
-    }
-
-    public static final int HINT_POINT_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> hintPoint_;
-    /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> getHintPointList() {
-      return hintPoint_;
-    }
-    /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> 
-        getHintPointOrBuilderList() {
-      return hintPoint_;
-    }
-    /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    @java.lang.Override
-    public int getHintPointCount() {
-      return hintPoint_.size();
-    }
-    /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint getHintPoint(int index) {
-      return hintPoint_.get(index);
-    }
-    /**
-     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder getHintPointOrBuilder(
-        int index) {
-      return hintPoint_.get(index);
     }
 
     public static final int AREA_INFO_LIST_FIELD_NUMBER = 1;
@@ -202,6 +161,47 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
     public emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfoOrBuilder getAreaInfoListOrBuilder(
         int index) {
       return areaInfoList_.get(index);
+    }
+
+    public static final int HINT_POINT_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> hintPoint_;
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> getHintPointList() {
+      return hintPoint_;
+    }
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> 
+        getHintPointOrBuilderList() {
+      return hintPoint_;
+    }
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    @java.lang.Override
+    public int getHintPointCount() {
+      return hintPoint_.size();
+    }
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint getHintPoint(int index) {
+      return hintPoint_.get(index);
+    }
+    /**
+     * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder getHintPointOrBuilder(
+        int index) {
+      return hintPoint_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -270,10 +270,10 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.LunaRiteDetailInfoOuterClass.LunaRiteDetailInfo other = (emu.grasscutter.net.proto.LunaRiteDetailInfoOuterClass.LunaRiteDetailInfo) obj;
 
-      if (!getHintPointList()
-          .equals(other.getHintPointList())) return false;
       if (!getAreaInfoListList()
           .equals(other.getAreaInfoListList())) return false;
+      if (!getHintPointList()
+          .equals(other.getHintPointList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -285,13 +285,13 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getHintPointCount() > 0) {
-        hash = (37 * hash) + HINT_POINT_FIELD_NUMBER;
-        hash = (53 * hash) + getHintPointList().hashCode();
-      }
       if (getAreaInfoListCount() > 0) {
         hash = (37 * hash) + AREA_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAreaInfoListList().hashCode();
+      }
+      if (getHintPointCount() > 0) {
+        hash = (37 * hash) + HINT_POINT_FIELD_NUMBER;
+        hash = (53 * hash) + getHintPointList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -424,18 +424,18 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (hintPointBuilder_ == null) {
-          hintPoint_ = java.util.Collections.emptyList();
-        } else {
-          hintPoint_ = null;
-          hintPointBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
         if (areaInfoListBuilder_ == null) {
           areaInfoList_ = java.util.Collections.emptyList();
         } else {
           areaInfoList_ = null;
           areaInfoListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (hintPointBuilder_ == null) {
+          hintPoint_ = java.util.Collections.emptyList();
+        } else {
+          hintPoint_ = null;
+          hintPointBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         return this;
@@ -471,23 +471,23 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.LunaRiteDetailInfoOuterClass.LunaRiteDetailInfo result) {
-        if (hintPointBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            hintPoint_ = java.util.Collections.unmodifiableList(hintPoint_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.hintPoint_ = hintPoint_;
-        } else {
-          result.hintPoint_ = hintPointBuilder_.build();
-        }
         if (areaInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             areaInfoList_ = java.util.Collections.unmodifiableList(areaInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.areaInfoList_ = areaInfoList_;
         } else {
           result.areaInfoList_ = areaInfoListBuilder_.build();
+        }
+        if (hintPointBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            hintPoint_ = java.util.Collections.unmodifiableList(hintPoint_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.hintPoint_ = hintPoint_;
+        } else {
+          result.hintPoint_ = hintPointBuilder_.build();
         }
       }
 
@@ -507,37 +507,11 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LunaRiteDetailInfoOuterClass.LunaRiteDetailInfo other) {
         if (other == emu.grasscutter.net.proto.LunaRiteDetailInfoOuterClass.LunaRiteDetailInfo.getDefaultInstance()) return this;
-        if (hintPointBuilder_ == null) {
-          if (!other.hintPoint_.isEmpty()) {
-            if (hintPoint_.isEmpty()) {
-              hintPoint_ = other.hintPoint_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureHintPointIsMutable();
-              hintPoint_.addAll(other.hintPoint_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.hintPoint_.isEmpty()) {
-            if (hintPointBuilder_.isEmpty()) {
-              hintPointBuilder_.dispose();
-              hintPointBuilder_ = null;
-              hintPoint_ = other.hintPoint_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              hintPointBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetHintPointFieldBuilder() : null;
-            } else {
-              hintPointBuilder_.addAllMessages(other.hintPoint_);
-            }
-          }
-        }
         if (areaInfoListBuilder_ == null) {
           if (!other.areaInfoList_.isEmpty()) {
             if (areaInfoList_.isEmpty()) {
               areaInfoList_ = other.areaInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureAreaInfoListIsMutable();
               areaInfoList_.addAll(other.areaInfoList_);
@@ -550,12 +524,38 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
               areaInfoListBuilder_.dispose();
               areaInfoListBuilder_ = null;
               areaInfoList_ = other.areaInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               areaInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetAreaInfoListFieldBuilder() : null;
             } else {
               areaInfoListBuilder_.addAllMessages(other.areaInfoList_);
+            }
+          }
+        }
+        if (hintPointBuilder_ == null) {
+          if (!other.hintPoint_.isEmpty()) {
+            if (hintPoint_.isEmpty()) {
+              hintPoint_ = other.hintPoint_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureHintPointIsMutable();
+              hintPoint_.addAll(other.hintPoint_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.hintPoint_.isEmpty()) {
+            if (hintPointBuilder_.isEmpty()) {
+              hintPointBuilder_.dispose();
+              hintPointBuilder_ = null;
+              hintPoint_ = other.hintPoint_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              hintPointBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetHintPointFieldBuilder() : null;
+            } else {
+              hintPointBuilder_.addAllMessages(other.hintPoint_);
             }
           }
         }
@@ -626,246 +626,12 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> hintPoint_ =
-        java.util.Collections.emptyList();
-      private void ensureHintPointIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          hintPoint_ = new java.util.ArrayList<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint>(hintPoint_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> hintPointBuilder_;
-
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> getHintPointList() {
-        if (hintPointBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(hintPoint_);
-        } else {
-          return hintPointBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public int getHintPointCount() {
-        if (hintPointBuilder_ == null) {
-          return hintPoint_.size();
-        } else {
-          return hintPointBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint getHintPoint(int index) {
-        if (hintPointBuilder_ == null) {
-          return hintPoint_.get(index);
-        } else {
-          return hintPointBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public Builder setHintPoint(
-          int index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint value) {
-        if (hintPointBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureHintPointIsMutable();
-          hintPoint_.set(index, value);
-          onChanged();
-        } else {
-          hintPointBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public Builder setHintPoint(
-          int index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder builderForValue) {
-        if (hintPointBuilder_ == null) {
-          ensureHintPointIsMutable();
-          hintPoint_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          hintPointBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public Builder addHintPoint(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint value) {
-        if (hintPointBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureHintPointIsMutable();
-          hintPoint_.add(value);
-          onChanged();
-        } else {
-          hintPointBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public Builder addHintPoint(
-          int index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint value) {
-        if (hintPointBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureHintPointIsMutable();
-          hintPoint_.add(index, value);
-          onChanged();
-        } else {
-          hintPointBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public Builder addHintPoint(
-          emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder builderForValue) {
-        if (hintPointBuilder_ == null) {
-          ensureHintPointIsMutable();
-          hintPoint_.add(builderForValue.build());
-          onChanged();
-        } else {
-          hintPointBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public Builder addHintPoint(
-          int index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder builderForValue) {
-        if (hintPointBuilder_ == null) {
-          ensureHintPointIsMutable();
-          hintPoint_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          hintPointBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public Builder addAllHintPoint(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> values) {
-        if (hintPointBuilder_ == null) {
-          ensureHintPointIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, hintPoint_);
-          onChanged();
-        } else {
-          hintPointBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public Builder clearHintPoint() {
-        if (hintPointBuilder_ == null) {
-          hintPoint_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          hintPointBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public Builder removeHintPoint(int index) {
-        if (hintPointBuilder_ == null) {
-          ensureHintPointIsMutable();
-          hintPoint_.remove(index);
-          onChanged();
-        } else {
-          hintPointBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder getHintPointBuilder(
-          int index) {
-        return internalGetHintPointFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder getHintPointOrBuilder(
-          int index) {
-        if (hintPointBuilder_ == null) {
-          return hintPoint_.get(index);  } else {
-          return hintPointBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> 
-           getHintPointOrBuilderList() {
-        if (hintPointBuilder_ != null) {
-          return hintPointBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(hintPoint_);
-        }
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder addHintPointBuilder() {
-        return internalGetHintPointFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder addHintPointBuilder(
-          int index) {
-        return internalGetHintPointFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder> 
-           getHintPointBuilderList() {
-        return internalGetHintPointFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> 
-          internalGetHintPointFieldBuilder() {
-        if (hintPointBuilder_ == null) {
-          hintPointBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder>(
-                  hintPoint_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          hintPoint_ = null;
-        }
-        return hintPointBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo> areaInfoList_ =
         java.util.Collections.emptyList();
       private void ensureAreaInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           areaInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo>(areaInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -1009,7 +775,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
       public Builder clearAreaInfoList() {
         if (areaInfoListBuilder_ == null) {
           areaInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           areaInfoListBuilder_.clear();
@@ -1086,12 +852,246 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
           areaInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo, emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.Builder, emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfoOrBuilder>(
                   areaInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           areaInfoList_ = null;
         }
         return areaInfoListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> hintPoint_ =
+        java.util.Collections.emptyList();
+      private void ensureHintPointIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          hintPoint_ = new java.util.ArrayList<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint>(hintPoint_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> hintPointBuilder_;
+
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> getHintPointList() {
+        if (hintPointBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(hintPoint_);
+        } else {
+          return hintPointBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public int getHintPointCount() {
+        if (hintPointBuilder_ == null) {
+          return hintPoint_.size();
+        } else {
+          return hintPointBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint getHintPoint(int index) {
+        if (hintPointBuilder_ == null) {
+          return hintPoint_.get(index);
+        } else {
+          return hintPointBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public Builder setHintPoint(
+          int index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint value) {
+        if (hintPointBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureHintPointIsMutable();
+          hintPoint_.set(index, value);
+          onChanged();
+        } else {
+          hintPointBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public Builder setHintPoint(
+          int index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder builderForValue) {
+        if (hintPointBuilder_ == null) {
+          ensureHintPointIsMutable();
+          hintPoint_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          hintPointBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public Builder addHintPoint(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint value) {
+        if (hintPointBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureHintPointIsMutable();
+          hintPoint_.add(value);
+          onChanged();
+        } else {
+          hintPointBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public Builder addHintPoint(
+          int index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint value) {
+        if (hintPointBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureHintPointIsMutable();
+          hintPoint_.add(index, value);
+          onChanged();
+        } else {
+          hintPointBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public Builder addHintPoint(
+          emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder builderForValue) {
+        if (hintPointBuilder_ == null) {
+          ensureHintPointIsMutable();
+          hintPoint_.add(builderForValue.build());
+          onChanged();
+        } else {
+          hintPointBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public Builder addHintPoint(
+          int index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder builderForValue) {
+        if (hintPointBuilder_ == null) {
+          ensureHintPointIsMutable();
+          hintPoint_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          hintPointBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public Builder addAllHintPoint(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint> values) {
+        if (hintPointBuilder_ == null) {
+          ensureHintPointIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, hintPoint_);
+          onChanged();
+        } else {
+          hintPointBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public Builder clearHintPoint() {
+        if (hintPointBuilder_ == null) {
+          hintPoint_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          hintPointBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public Builder removeHintPoint(int index) {
+        if (hintPointBuilder_ == null) {
+          ensureHintPointIsMutable();
+          hintPoint_.remove(index);
+          onChanged();
+        } else {
+          hintPointBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder getHintPointBuilder(
+          int index) {
+        return internalGetHintPointFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder getHintPointOrBuilder(
+          int index) {
+        if (hintPointBuilder_ == null) {
+          return hintPoint_.get(index);  } else {
+          return hintPointBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> 
+           getHintPointOrBuilderList() {
+        if (hintPointBuilder_ != null) {
+          return hintPointBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(hintPoint_);
+        }
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder addHintPointBuilder() {
+        return internalGetHintPointFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder addHintPointBuilder(
+          int index) {
+        return internalGetHintPointFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .LunaRiteHintPoint hint_point = 2;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder> 
+           getHintPointBuilderList() {
+        return internalGetHintPointFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder> 
+          internalGetHintPointFieldBuilder() {
+        if (hintPointBuilder_ == null) {
+          hintPointBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.Builder, emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPointOrBuilder>(
+                  hintPoint_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          hintPoint_ = null;
+        }
+        return hintPointBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:LunaRiteDetailInfo)
@@ -1161,9 +1161,9 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030LunaRiteDetailInfo.proto\032\026LunaRiteArea" +
       "Info.proto\032\027LunaRiteHintPoint.proto\"g\n\022L" +
-      "unaRiteDetailInfo\022&\n\nhint_point\030\002 \003(\0132\022." +
-      "LunaRiteHintPoint\022)\n\016area_info_list\030\001 \003(" +
-      "\0132\021.LunaRiteAreaInfoB\033\n\031emu.grasscutter." +
+      "unaRiteDetailInfo\022)\n\016area_info_list\030\001 \003(" +
+      "\0132\021.LunaRiteAreaInfo\022&\n\nhint_point\030\002 \003(\013" +
+      "2\022.LunaRiteHintPointB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1177,7 +1177,7 @@ public final class LunaRiteDetailInfoOuterClass extends com.google.protobuf.Gene
     internal_static_LunaRiteDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LunaRiteDetailInfo_descriptor,
-        new java.lang.String[] { "HintPoint", "AreaInfoList", });
+        new java.lang.String[] { "AreaInfoList", "HintPoint", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.getDescriptor();

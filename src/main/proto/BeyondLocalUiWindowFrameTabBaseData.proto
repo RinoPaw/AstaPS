@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiVector2Data.proto";
+
+message BeyondLocalUiWindowFrameTabBaseData {
+  BeyondLocalUiVector2Data FCKFCLFHAOO = 501;
+  float padding = 502;
+  bool auto_pivot = 503;
+  bool center_content = 504;
+  BeyondLocalUiVector2Data JKILCBLHOEH = 505;
+  BeyondLocalUiVector2Data NGJEPKPJLPJ = 506;
+}

@@ -31,53 +31,57 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>uint64 target_guid = 1;</code>
+     * @return The targetGuid.
+     */
+    long getTargetGuid();
+
+    /**
+     * <code>repeated uint32 _option_idx_list = 6;</code>
      * @return A list containing the optionIdxList.
      */
     java.util.List<java.lang.Integer> getOptionIdxListList();
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 6;</code>
      * @return The count of optionIdxList.
      */
     int getOptionIdxListCount();
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 6;</code>
      * @param index The index of the element to return.
      * @return The optionIdxList at the given index.
      */
     int getOptionIdxList(int index);
 
     /**
-     * <code>uint64 target_guid = 3;</code>
-     * @return The targetGuid.
-     */
-    long getTargetGuid();
-
-    /**
-     * <code>int32 retcode = 4;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint64 guid = 2;</code>
-     * @return The guid.
-     */
-    long getGuid();
-
-    /**
-     * <code>uint32 option_idx = 5;</code>
+     * <code>uint32 option_idx = 7;</code>
      * @return The optionIdx.
      */
     int getOptionIdx();
 
     /**
-     * <code>uint32 item_id = 6;</code>
+     * <code>uint32 item_id = 8;</code>
      * @return The itemId.
      */
     int getItemId();
+
+    /**
+     * <code>int32 retcode = 11;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>uint64 guid = 13;</code>
+     * @return The guid.
+     */
+    long getGuid();
   }
   /**
+   * <pre>
+   * CmdId: 3243
+   * </pre>
+   *
    * Protobuf type {@code UseItemRsp}
    */
   public static final class UseItemRsp extends
@@ -120,12 +124,23 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.UseItemRspOuterClass.UseItemRsp.class, emu.grasscutter.net.proto.UseItemRspOuterClass.UseItemRsp.Builder.class);
     }
 
-    public static final int _OPTION_IDX_LIST_FIELD_NUMBER = 1;
+    public static final int TARGET_GUID_FIELD_NUMBER = 1;
+    private long targetGuid_ = 0L;
+    /**
+     * <code>uint64 target_guid = 1;</code>
+     * @return The targetGuid.
+     */
+    @java.lang.Override
+    public long getTargetGuid() {
+      return targetGuid_;
+    }
+
+    public static final int _OPTION_IDX_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList OptionIdxList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 6;</code>
      * @return A list containing the optionIdxList.
      */
     @java.lang.Override
@@ -134,14 +149,14 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       return OptionIdxList_;
     }
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 6;</code>
      * @return The count of optionIdxList.
      */
     public int getOptionIdxListCount() {
       return OptionIdxList_.size();
     }
     /**
-     * <code>repeated uint32 _option_idx_list = 1;</code>
+     * <code>repeated uint32 _option_idx_list = 6;</code>
      * @param index The index of the element to return.
      * @return The optionIdxList at the given index.
      */
@@ -150,43 +165,10 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
     }
     private int OptionIdxListMemoizedSerializedSize = -1;
 
-    public static final int TARGET_GUID_FIELD_NUMBER = 3;
-    private long targetGuid_ = 0L;
-    /**
-     * <code>uint64 target_guid = 3;</code>
-     * @return The targetGuid.
-     */
-    @java.lang.Override
-    public long getTargetGuid() {
-      return targetGuid_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 4;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 4;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int GUID_FIELD_NUMBER = 2;
-    private long guid_ = 0L;
-    /**
-     * <code>uint64 guid = 2;</code>
-     * @return The guid.
-     */
-    @java.lang.Override
-    public long getGuid() {
-      return guid_;
-    }
-
-    public static final int OPTION_IDX_FIELD_NUMBER = 5;
+    public static final int OPTION_IDX_FIELD_NUMBER = 7;
     private int optionIdx_ = 0;
     /**
-     * <code>uint32 option_idx = 5;</code>
+     * <code>uint32 option_idx = 7;</code>
      * @return The optionIdx.
      */
     @java.lang.Override
@@ -194,15 +176,37 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       return optionIdx_;
     }
 
-    public static final int ITEM_ID_FIELD_NUMBER = 6;
+    public static final int ITEM_ID_FIELD_NUMBER = 8;
     private int itemId_ = 0;
     /**
-     * <code>uint32 item_id = 6;</code>
+     * <code>uint32 item_id = 8;</code>
      * @return The itemId.
      */
     @java.lang.Override
     public int getItemId() {
       return itemId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 11;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 11;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int GUID_FIELD_NUMBER = 13;
+    private long guid_ = 0L;
+    /**
+     * <code>uint64 guid = 13;</code>
+     * @return The guid.
+     */
+    @java.lang.Override
+    public long getGuid() {
+      return guid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -220,32 +224,36 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (targetGuid_ != 0L) {
+        output.writeUInt64(1, targetGuid_);
+      }
       if (getOptionIdxListList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(OptionIdxListMemoizedSerializedSize);
       }
       for (int i = 0; i < OptionIdxList_.size(); i++) {
         output.writeUInt32NoTag(OptionIdxList_.getInt(i));
       }
-      if (guid_ != 0L) {
-        output.writeUInt64(2, guid_);
-      }
-      if (targetGuid_ != 0L) {
-        output.writeUInt64(3, targetGuid_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
-      }
       if (optionIdx_ != 0) {
-        output.writeUInt32(5, optionIdx_);
+        output.writeUInt32(7, optionIdx_);
       }
       if (itemId_ != 0) {
-        output.writeUInt32(6, itemId_);
+        output.writeUInt32(8, itemId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(11, retcode_);
+      }
+      if (guid_ != 0L) {
+        output.writeUInt64(13, guid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (targetGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(1, targetGuid_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < OptionIdxList_.size(); i++) {
@@ -260,25 +268,21 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
         }
         OptionIdxListMemoizedSerializedSize = dataSize;
       }
-      if (guid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, guid_);
-      }
-      if (targetGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(3, targetGuid_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
-      }
       if (optionIdx_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, optionIdx_);
+          .computeUInt32Size(7, optionIdx_);
       }
       if (itemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, itemId_);
+          .computeUInt32Size(8, itemId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(11, retcode_);
+      }
+      if (guid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(13, guid_);
       }
       return size;
     }
@@ -304,18 +308,18 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.UseItemRspOuterClass.UseItemRsp other = (emu.grasscutter.net.proto.UseItemRspOuterClass.UseItemRsp) obj;
 
-      if (!getOptionIdxListList()
-          .equals(other.getOptionIdxListList())) return false;
       if (getTargetGuid()
           != other.getTargetGuid()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
-      if (getGuid()
-          != other.getGuid()) return false;
+      if (!getOptionIdxListList()
+          .equals(other.getOptionIdxListList())) return false;
       if (getOptionIdx()
           != other.getOptionIdx()) return false;
       if (getItemId()
           != other.getItemId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (getGuid()
+          != other.getGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -327,22 +331,22 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TARGET_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTargetGuid());
       if (getOptionIdxListCount() > 0) {
         hash = (37 * hash) + _OPTION_IDX_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOptionIdxListList().hashCode();
       }
-      hash = (37 * hash) + TARGET_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTargetGuid());
+      hash = (37 * hash) + OPTION_IDX_FIELD_NUMBER;
+      hash = (53 * hash) + getOptionIdx();
+      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getItemId();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getGuid());
-      hash = (37 * hash) + OPTION_IDX_FIELD_NUMBER;
-      hash = (53 * hash) + getOptionIdx();
-      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getItemId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -441,6 +445,10 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3243
+     * </pre>
+     *
      * Protobuf type {@code UseItemRsp}
      */
     public static final class Builder extends
@@ -474,12 +482,12 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        OptionIdxList_ = emptyIntList();
         targetGuid_ = 0L;
-        retcode_ = 0;
-        guid_ = 0L;
+        OptionIdxList_ = emptyIntList();
         optionIdx_ = 0;
         itemId_ = 0;
+        retcode_ = 0;
+        guid_ = 0L;
         return this;
       }
 
@@ -514,23 +522,23 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.UseItemRspOuterClass.UseItemRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.targetGuid_ = targetGuid_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           OptionIdxList_.makeImmutable();
           result.OptionIdxList_ = OptionIdxList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.targetGuid_ = targetGuid_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.guid_ = guid_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.optionIdx_ = optionIdx_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.itemId_ = itemId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.retcode_ = retcode_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.guid_ = guid_;
         }
       }
 
@@ -546,31 +554,31 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.UseItemRspOuterClass.UseItemRsp other) {
         if (other == emu.grasscutter.net.proto.UseItemRspOuterClass.UseItemRsp.getDefaultInstance()) return this;
+        if (other.getTargetGuid() != 0L) {
+          setTargetGuid(other.getTargetGuid());
+        }
         if (!other.OptionIdxList_.isEmpty()) {
           if (OptionIdxList_.isEmpty()) {
             OptionIdxList_ = other.OptionIdxList_;
             OptionIdxList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureOptionIdxListIsMutable();
             OptionIdxList_.addAll(other.OptionIdxList_);
           }
           onChanged();
         }
-        if (other.getTargetGuid() != 0L) {
-          setTargetGuid(other.getTargetGuid());
+        if (other.getOptionIdx() != 0) {
+          setOptionIdx(other.getOptionIdx());
+        }
+        if (other.getItemId() != 0) {
+          setItemId(other.getItemId());
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
         if (other.getGuid() != 0L) {
           setGuid(other.getGuid());
-        }
-        if (other.getOptionIdx() != 0) {
-          setOptionIdx(other.getOptionIdx());
-        }
-        if (other.getItemId() != 0) {
-          setItemId(other.getItemId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -597,12 +605,17 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
                 done = true;
                 break;
               case 8: {
+                targetGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 48: {
                 int v = input.readUInt32();
                 ensureOptionIdxListIsMutable();
                 OptionIdxList_.addInt(v);
                 break;
-              } // case 8
-              case 10: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureOptionIdxListIsMutable();
@@ -611,32 +624,27 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
                 }
                 input.popLimit(limit);
                 break;
-              } // case 10
-              case 16: {
-                guid_ = input.readUInt64();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
-              case 24: {
-                targetGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 32: {
-                retcode_ = input.readInt32();
+              } // case 50
+              case 56: {
+                optionIdx_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 32
-              case 40: {
-                optionIdx_ = input.readUInt32();
+              } // case 56
+              case 64: {
+                itemId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 64
+              case 88: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 40
-              case 48: {
-                itemId_ = input.readUInt32();
+              } // case 88
+              case 104: {
+                guid_ = input.readUInt64();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 48
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -654,15 +662,47 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
+      private long targetGuid_ ;
+      /**
+       * <code>uint64 target_guid = 1;</code>
+       * @return The targetGuid.
+       */
+      @java.lang.Override
+      public long getTargetGuid() {
+        return targetGuid_;
+      }
+      /**
+       * <code>uint64 target_guid = 1;</code>
+       * @param value The targetGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetGuid(long value) {
+
+        targetGuid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 target_guid = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetGuid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        targetGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList OptionIdxList_ = emptyIntList();
       private void ensureOptionIdxListIsMutable() {
         if (!OptionIdxList_.isModifiable()) {
           OptionIdxList_ = makeMutableCopy(OptionIdxList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 6;</code>
        * @return A list containing the optionIdxList.
        */
       public java.util.List<java.lang.Integer>
@@ -671,14 +711,14 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
         return OptionIdxList_;
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 6;</code>
        * @return The count of optionIdxList.
        */
       public int getOptionIdxListCount() {
         return OptionIdxList_.size();
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 6;</code>
        * @param index The index of the element to return.
        * @return The optionIdxList at the given index.
        */
@@ -686,7 +726,7 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
         return OptionIdxList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 6;</code>
        * @param index The index to set the value at.
        * @param value The optionIdxList to set.
        * @return This builder for chaining.
@@ -696,12 +736,12 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
 
         ensureOptionIdxListIsMutable();
         OptionIdxList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 6;</code>
        * @param value The optionIdxList to add.
        * @return This builder for chaining.
        */
@@ -709,12 +749,12 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
 
         ensureOptionIdxListIsMutable();
         OptionIdxList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
+       * <code>repeated uint32 _option_idx_list = 6;</code>
        * @param values The optionIdxList to add.
        * @return This builder for chaining.
        */
@@ -723,120 +763,24 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
         ensureOptionIdxListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, OptionIdxList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _option_idx_list = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOptionIdxList() {
-        OptionIdxList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private long targetGuid_ ;
-      /**
-       * <code>uint64 target_guid = 3;</code>
-       * @return The targetGuid.
-       */
-      @java.lang.Override
-      public long getTargetGuid() {
-        return targetGuid_;
-      }
-      /**
-       * <code>uint64 target_guid = 3;</code>
-       * @param value The targetGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetGuid(long value) {
-
-        targetGuid_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 target_guid = 3;</code>
+       * <code>repeated uint32 _option_idx_list = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTargetGuid() {
+      public Builder clearOptionIdxList() {
+        OptionIdxList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        targetGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 4;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 4;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private long guid_ ;
-      /**
-       * <code>uint64 guid = 2;</code>
-       * @return The guid.
-       */
-      @java.lang.Override
-      public long getGuid() {
-        return guid_;
-      }
-      /**
-       * <code>uint64 guid = 2;</code>
-       * @param value The guid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGuid(long value) {
-
-        guid_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 guid = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        guid_ = 0L;
         onChanged();
         return this;
       }
 
       private int optionIdx_ ;
       /**
-       * <code>uint32 option_idx = 5;</code>
+       * <code>uint32 option_idx = 7;</code>
        * @return The optionIdx.
        */
       @java.lang.Override
@@ -844,23 +788,23 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
         return optionIdx_;
       }
       /**
-       * <code>uint32 option_idx = 5;</code>
+       * <code>uint32 option_idx = 7;</code>
        * @param value The optionIdx to set.
        * @return This builder for chaining.
        */
       public Builder setOptionIdx(int value) {
 
         optionIdx_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 option_idx = 5;</code>
+       * <code>uint32 option_idx = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearOptionIdx() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000004);
         optionIdx_ = 0;
         onChanged();
         return this;
@@ -868,7 +812,7 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
 
       private int itemId_ ;
       /**
-       * <code>uint32 item_id = 6;</code>
+       * <code>uint32 item_id = 8;</code>
        * @return The itemId.
        */
       @java.lang.Override
@@ -876,24 +820,88 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
         return itemId_;
       }
       /**
-       * <code>uint32 item_id = 6;</code>
+       * <code>uint32 item_id = 8;</code>
        * @param value The itemId to set.
        * @return This builder for chaining.
        */
       public Builder setItemId(int value) {
 
         itemId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 item_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        itemId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 11;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 11;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long guid_ ;
+      /**
+       * <code>uint64 guid = 13;</code>
+       * @return The guid.
+       */
+      @java.lang.Override
+      public long getGuid() {
+        return guid_;
+      }
+      /**
+       * <code>uint64 guid = 13;</code>
+       * @param value The guid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGuid(long value) {
+
+        guid_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 item_id = 6;</code>
+       * <code>uint64 guid = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearItemId() {
+      public Builder clearGuid() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        itemId_ = 0;
+        guid_ = 0L;
         onChanged();
         return this;
       }
@@ -963,10 +971,10 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020UseItemRsp.proto\"\177\n\nUseItemRsp\022\030\n\020_opt" +
-      "ion_idx_list\030\001 \003(\r\022\023\n\013target_guid\030\003 \001(\004\022" +
-      "\017\n\007retcode\030\004 \001(\005\022\014\n\004guid\030\002 \001(\004\022\022\n\noption" +
-      "_idx\030\005 \001(\r\022\017\n\007item_id\030\006 \001(\rB\033\n\031emu.grass" +
+      "\n\020UseItemRsp.proto\"\177\n\nUseItemRsp\022\023\n\013targ" +
+      "et_guid\030\001 \001(\004\022\030\n\020_option_idx_list\030\006 \003(\r\022" +
+      "\022\n\noption_idx\030\007 \001(\r\022\017\n\007item_id\030\010 \001(\r\022\017\n\007" +
+      "retcode\030\013 \001(\005\022\014\n\004guid\030\r \001(\004B\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -978,7 +986,7 @@ public final class UseItemRspOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_UseItemRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_UseItemRsp_descriptor,
-        new java.lang.String[] { "OptionIdxList", "TargetGuid", "Retcode", "Guid", "OptionIdx", "ItemId", });
+        new java.lang.String[] { "TargetGuid", "OptionIdxList", "OptionIdx", "ItemId", "Retcode", "Guid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

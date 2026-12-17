@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "WidgetSlotData.proto";
 
+// CmdId: 26696
 message GetWidgetSlotRsp {
-  repeated WidgetSlotData slot_list = 13;
-  int32 retcode = 4;
+  int32 retcode = 10;
+  repeated WidgetSlotData slot_list = 11;
 }

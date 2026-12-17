@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ANKHACKHFGG.proto";
+
+message EMOHLEOACDN {
+  repeated ANKHACKHFGG MDEAPMNBMCH = 1;
+  uint32 PGKALDFKHKH = 2;
+  uint32 JMOHIPKIICM = 3;
+  uint32 ACMEGKLMJPN = 4;
+}

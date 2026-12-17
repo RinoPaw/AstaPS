@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_DungeonCandidateAvatarType.proto";
+
+message _UgcDungeonAvatarInfo {
+  uint32 costume_id = 6;
+  uint32 _ugc_avatar_id = 12;
+  _DungeonCandidateAvatarType avatar_type = 15;
+}

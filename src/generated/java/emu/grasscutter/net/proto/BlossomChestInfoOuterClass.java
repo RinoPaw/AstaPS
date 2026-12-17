@@ -31,21 +31,10 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @return A list containing the remainUidList.
+     * <code>uint32 resin = 1;</code>
+     * @return The resin.
      */
-    java.util.List<java.lang.Integer> getRemainUidListList();
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @return The count of remainUidList.
-     */
-    int getRemainUidListCount();
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The remainUidList at the given index.
-     */
-    int getRemainUidList(int index);
+    int getResin();
 
     /**
      * <code>repeated uint32 qualify_uid_list = 2;</code>
@@ -65,10 +54,27 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
     int getQualifyUidList(int index);
 
     /**
-     * <code>uint32 resin = 1;</code>
-     * @return The resin.
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @return A list containing the remainUidList.
      */
-    int getResin();
+    java.util.List<java.lang.Integer> getRemainUidListList();
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @return The count of remainUidList.
+     */
+    int getRemainUidListCount();
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The remainUidList at the given index.
+     */
+    int getRemainUidList(int index);
+
+    /**
+     * <code>uint32 dead_time = 4;</code>
+     * @return The deadTime.
+     */
+    int getDeadTime();
 
     /**
      * <code>uint32 blossom_refresh_type = 5;</code>
@@ -81,12 +87,6 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
      * @return The refreshId.
      */
     int getRefreshId();
-
-    /**
-     * <code>uint32 dead_time = 4;</code>
-     * @return The deadTime.
-     */
-    int getDeadTime();
   }
   /**
    * Protobuf type {@code BlossomChestInfo}
@@ -110,8 +110,8 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private BlossomChestInfo() {
-      remainUidList_ = emptyIntList();
       qualifyUidList_ = emptyIntList();
+      remainUidList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,35 +132,16 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.BlossomChestInfoOuterClass.BlossomChestInfo.class, emu.grasscutter.net.proto.BlossomChestInfoOuterClass.BlossomChestInfo.Builder.class);
     }
 
-    public static final int REMAIN_UID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList remainUidList_ =
-        emptyIntList();
+    public static final int RESIN_FIELD_NUMBER = 1;
+    private int resin_ = 0;
     /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @return A list containing the remainUidList.
+     * <code>uint32 resin = 1;</code>
+     * @return The resin.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getRemainUidListList() {
-      return remainUidList_;
+    public int getResin() {
+      return resin_;
     }
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @return The count of remainUidList.
-     */
-    public int getRemainUidListCount() {
-      return remainUidList_.size();
-    }
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The remainUidList at the given index.
-     */
-    public int getRemainUidList(int index) {
-      return remainUidList_.getInt(index);
-    }
-    private int remainUidListMemoizedSerializedSize = -1;
 
     public static final int QUALIFY_UID_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
@@ -192,15 +173,45 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
     }
     private int qualifyUidListMemoizedSerializedSize = -1;
 
-    public static final int RESIN_FIELD_NUMBER = 1;
-    private int resin_ = 0;
+    public static final int REMAIN_UID_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList remainUidList_ =
+        emptyIntList();
     /**
-     * <code>uint32 resin = 1;</code>
-     * @return The resin.
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @return A list containing the remainUidList.
      */
     @java.lang.Override
-    public int getResin() {
-      return resin_;
+    public java.util.List<java.lang.Integer>
+        getRemainUidListList() {
+      return remainUidList_;
+    }
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @return The count of remainUidList.
+     */
+    public int getRemainUidListCount() {
+      return remainUidList_.size();
+    }
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The remainUidList at the given index.
+     */
+    public int getRemainUidList(int index) {
+      return remainUidList_.getInt(index);
+    }
+    private int remainUidListMemoizedSerializedSize = -1;
+
+    public static final int DEAD_TIME_FIELD_NUMBER = 4;
+    private int deadTime_ = 0;
+    /**
+     * <code>uint32 dead_time = 4;</code>
+     * @return The deadTime.
+     */
+    @java.lang.Override
+    public int getDeadTime() {
+      return deadTime_;
     }
 
     public static final int BLOSSOM_REFRESH_TYPE_FIELD_NUMBER = 5;
@@ -223,17 +234,6 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public int getRefreshId() {
       return refreshId_;
-    }
-
-    public static final int DEAD_TIME_FIELD_NUMBER = 4;
-    private int deadTime_ = 0;
-    /**
-     * <code>uint32 dead_time = 4;</code>
-     * @return The deadTime.
-     */
-    @java.lang.Override
-    public int getDeadTime() {
-      return deadTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -349,18 +349,18 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.BlossomChestInfoOuterClass.BlossomChestInfo other = (emu.grasscutter.net.proto.BlossomChestInfoOuterClass.BlossomChestInfo) obj;
 
-      if (!getRemainUidListList()
-          .equals(other.getRemainUidListList())) return false;
-      if (!getQualifyUidListList()
-          .equals(other.getQualifyUidListList())) return false;
       if (getResin()
           != other.getResin()) return false;
+      if (!getQualifyUidListList()
+          .equals(other.getQualifyUidListList())) return false;
+      if (!getRemainUidListList()
+          .equals(other.getRemainUidListList())) return false;
+      if (getDeadTime()
+          != other.getDeadTime()) return false;
       if (getBlossomRefreshType()
           != other.getBlossomRefreshType()) return false;
       if (getRefreshId()
           != other.getRefreshId()) return false;
-      if (getDeadTime()
-          != other.getDeadTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -372,22 +372,22 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getRemainUidListCount() > 0) {
-        hash = (37 * hash) + REMAIN_UID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getRemainUidListList().hashCode();
-      }
+      hash = (37 * hash) + RESIN_FIELD_NUMBER;
+      hash = (53 * hash) + getResin();
       if (getQualifyUidListCount() > 0) {
         hash = (37 * hash) + QUALIFY_UID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getQualifyUidListList().hashCode();
       }
-      hash = (37 * hash) + RESIN_FIELD_NUMBER;
-      hash = (53 * hash) + getResin();
+      if (getRemainUidListCount() > 0) {
+        hash = (37 * hash) + REMAIN_UID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRemainUidListList().hashCode();
+      }
+      hash = (37 * hash) + DEAD_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getDeadTime();
       hash = (37 * hash) + BLOSSOM_REFRESH_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getBlossomRefreshType();
       hash = (37 * hash) + REFRESH_ID_FIELD_NUMBER;
       hash = (53 * hash) + getRefreshId();
-      hash = (37 * hash) + DEAD_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getDeadTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -519,12 +519,12 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        remainUidList_ = emptyIntList();
-        qualifyUidList_ = emptyIntList();
         resin_ = 0;
+        qualifyUidList_ = emptyIntList();
+        remainUidList_ = emptyIntList();
+        deadTime_ = 0;
         blossomRefreshType_ = 0;
         refreshId_ = 0;
-        deadTime_ = 0;
         return this;
       }
 
@@ -559,24 +559,24 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.BlossomChestInfoOuterClass.BlossomChestInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          remainUidList_.makeImmutable();
-          result.remainUidList_ = remainUidList_;
+          result.resin_ = resin_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           qualifyUidList_.makeImmutable();
           result.qualifyUidList_ = qualifyUidList_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.resin_ = resin_;
+          remainUidList_.makeImmutable();
+          result.remainUidList_ = remainUidList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.blossomRefreshType_ = blossomRefreshType_;
+          result.deadTime_ = deadTime_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.refreshId_ = refreshId_;
+          result.blossomRefreshType_ = blossomRefreshType_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.deadTime_ = deadTime_;
+          result.refreshId_ = refreshId_;
         }
       }
 
@@ -592,16 +592,8 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BlossomChestInfoOuterClass.BlossomChestInfo other) {
         if (other == emu.grasscutter.net.proto.BlossomChestInfoOuterClass.BlossomChestInfo.getDefaultInstance()) return this;
-        if (!other.remainUidList_.isEmpty()) {
-          if (remainUidList_.isEmpty()) {
-            remainUidList_ = other.remainUidList_;
-            remainUidList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureRemainUidListIsMutable();
-            remainUidList_.addAll(other.remainUidList_);
-          }
-          onChanged();
+        if (other.getResin() != 0) {
+          setResin(other.getResin());
         }
         if (!other.qualifyUidList_.isEmpty()) {
           if (qualifyUidList_.isEmpty()) {
@@ -614,17 +606,25 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
           }
           onChanged();
         }
-        if (other.getResin() != 0) {
-          setResin(other.getResin());
+        if (!other.remainUidList_.isEmpty()) {
+          if (remainUidList_.isEmpty()) {
+            remainUidList_ = other.remainUidList_;
+            remainUidList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureRemainUidListIsMutable();
+            remainUidList_.addAll(other.remainUidList_);
+          }
+          onChanged();
+        }
+        if (other.getDeadTime() != 0) {
+          setDeadTime(other.getDeadTime());
         }
         if (other.getBlossomRefreshType() != 0) {
           setBlossomRefreshType(other.getBlossomRefreshType());
         }
         if (other.getRefreshId() != 0) {
           setRefreshId(other.getRefreshId());
-        }
-        if (other.getDeadTime() != 0) {
-          setDeadTime(other.getDeadTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -652,7 +652,7 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 resin_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -689,17 +689,17 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
               } // case 26
               case 32: {
                 deadTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 blossomRefreshType_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 refreshId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               default: {
@@ -719,86 +719,34 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList remainUidList_ = emptyIntList();
-      private void ensureRemainUidListIsMutable() {
-        if (!remainUidList_.isModifiable()) {
-          remainUidList_ = makeMutableCopy(remainUidList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int resin_ ;
       /**
-       * <code>repeated uint32 remain_uid_list = 3;</code>
-       * @return A list containing the remainUidList.
+       * <code>uint32 resin = 1;</code>
+       * @return The resin.
        */
-      public java.util.List<java.lang.Integer>
-          getRemainUidListList() {
-        remainUidList_.makeImmutable();
-        return remainUidList_;
+      @java.lang.Override
+      public int getResin() {
+        return resin_;
       }
       /**
-       * <code>repeated uint32 remain_uid_list = 3;</code>
-       * @return The count of remainUidList.
-       */
-      public int getRemainUidListCount() {
-        return remainUidList_.size();
-      }
-      /**
-       * <code>repeated uint32 remain_uid_list = 3;</code>
-       * @param index The index of the element to return.
-       * @return The remainUidList at the given index.
-       */
-      public int getRemainUidList(int index) {
-        return remainUidList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 remain_uid_list = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The remainUidList to set.
+       * <code>uint32 resin = 1;</code>
+       * @param value The resin to set.
        * @return This builder for chaining.
        */
-      public Builder setRemainUidList(
-          int index, int value) {
+      public Builder setResin(int value) {
 
-        ensureRemainUidListIsMutable();
-        remainUidList_.setInt(index, value);
+        resin_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 remain_uid_list = 3;</code>
-       * @param value The remainUidList to add.
+       * <code>uint32 resin = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addRemainUidList(int value) {
-
-        ensureRemainUidListIsMutable();
-        remainUidList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 remain_uid_list = 3;</code>
-       * @param values The remainUidList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllRemainUidList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureRemainUidListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, remainUidList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 remain_uid_list = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRemainUidList() {
-        remainUidList_ = emptyIntList();
+      public Builder clearResin() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        resin_ = 0;
         onChanged();
         return this;
       }
@@ -887,34 +835,118 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private int resin_ ;
-      /**
-       * <code>uint32 resin = 1;</code>
-       * @return The resin.
-       */
-      @java.lang.Override
-      public int getResin() {
-        return resin_;
+      private com.google.protobuf.Internal.IntList remainUidList_ = emptyIntList();
+      private void ensureRemainUidListIsMutable() {
+        if (!remainUidList_.isModifiable()) {
+          remainUidList_ = makeMutableCopy(remainUidList_);
+        }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>uint32 resin = 1;</code>
-       * @param value The resin to set.
+       * <code>repeated uint32 remain_uid_list = 3;</code>
+       * @return A list containing the remainUidList.
+       */
+      public java.util.List<java.lang.Integer>
+          getRemainUidListList() {
+        remainUidList_.makeImmutable();
+        return remainUidList_;
+      }
+      /**
+       * <code>repeated uint32 remain_uid_list = 3;</code>
+       * @return The count of remainUidList.
+       */
+      public int getRemainUidListCount() {
+        return remainUidList_.size();
+      }
+      /**
+       * <code>repeated uint32 remain_uid_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The remainUidList at the given index.
+       */
+      public int getRemainUidList(int index) {
+        return remainUidList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 remain_uid_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The remainUidList to set.
        * @return This builder for chaining.
        */
-      public Builder setResin(int value) {
+      public Builder setRemainUidList(
+          int index, int value) {
 
-        resin_ = value;
+        ensureRemainUidListIsMutable();
+        remainUidList_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 resin = 1;</code>
+       * <code>repeated uint32 remain_uid_list = 3;</code>
+       * @param value The remainUidList to add.
        * @return This builder for chaining.
        */
-      public Builder clearResin() {
+      public Builder addRemainUidList(int value) {
+
+        ensureRemainUidListIsMutable();
+        remainUidList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 remain_uid_list = 3;</code>
+       * @param values The remainUidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllRemainUidList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureRemainUidListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, remainUidList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 remain_uid_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemainUidList() {
+        remainUidList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        resin_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int deadTime_ ;
+      /**
+       * <code>uint32 dead_time = 4;</code>
+       * @return The deadTime.
+       */
+      @java.lang.Override
+      public int getDeadTime() {
+        return deadTime_;
+      }
+      /**
+       * <code>uint32 dead_time = 4;</code>
+       * @param value The deadTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDeadTime(int value) {
+
+        deadTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 dead_time = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeadTime() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        deadTime_ = 0;
         onChanged();
         return this;
       }
@@ -936,7 +968,7 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       public Builder setBlossomRefreshType(int value) {
 
         blossomRefreshType_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -945,7 +977,7 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearBlossomRefreshType() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000010);
         blossomRefreshType_ = 0;
         onChanged();
         return this;
@@ -968,7 +1000,7 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
       public Builder setRefreshId(int value) {
 
         refreshId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -977,40 +1009,8 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearRefreshId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        refreshId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int deadTime_ ;
-      /**
-       * <code>uint32 dead_time = 4;</code>
-       * @return The deadTime.
-       */
-      @java.lang.Override
-      public int getDeadTime() {
-        return deadTime_;
-      }
-      /**
-       * <code>uint32 dead_time = 4;</code>
-       * @param value The deadTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDeadTime(int value) {
-
-        deadTime_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 dead_time = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDeadTime() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        deadTime_ = 0;
+        refreshId_ = 0;
         onChanged();
         return this;
       }
@@ -1081,10 +1081,10 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026BlossomChestInfo.proto\"\231\001\n\020BlossomChes" +
-      "tInfo\022\027\n\017remain_uid_list\030\003 \003(\r\022\030\n\020qualif" +
-      "y_uid_list\030\002 \003(\r\022\r\n\005resin\030\001 \001(\r\022\034\n\024bloss" +
-      "om_refresh_type\030\005 \001(\r\022\022\n\nrefresh_id\030\006 \001(" +
-      "\r\022\021\n\tdead_time\030\004 \001(\rB\033\n\031emu.grasscutter." +
+      "tInfo\022\r\n\005resin\030\001 \001(\r\022\030\n\020qualify_uid_list" +
+      "\030\002 \003(\r\022\027\n\017remain_uid_list\030\003 \003(\r\022\021\n\tdead_" +
+      "time\030\004 \001(\r\022\034\n\024blossom_refresh_type\030\005 \001(\r" +
+      "\022\022\n\nrefresh_id\030\006 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1096,7 +1096,7 @@ public final class BlossomChestInfoOuterClass extends com.google.protobuf.Genera
     internal_static_BlossomChestInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BlossomChestInfo_descriptor,
-        new java.lang.String[] { "RemainUidList", "QualifyUidList", "Resin", "BlossomRefreshType", "RefreshId", "DeadTime", });
+        new java.lang.String[] { "Resin", "QualifyUidList", "RemainUidList", "DeadTime", "BlossomRefreshType", "RefreshId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

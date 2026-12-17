@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalCountdownData {
+  string key = 1;
+  float time_s = 2;
+  bool JKDJNNACJFD = 3;
+  uint32 OCIBEJEGBMF = 501;
+}

@@ -31,18 +31,22 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 forge_id = 5;</code>
+     * <code>uint32 forge_id = 1;</code>
      * @return The forgeId.
      */
     int getForgeId();
 
     /**
-     * <code>bool is_locked = 12;</code>
+     * <code>bool is_locked = 11;</code>
      * @return The isLocked.
      */
     boolean getIsLocked();
   }
   /**
+   * <pre>
+   * CmdId: 9725
+   * </pre>
+   *
    * Protobuf type {@code ForgeFormulaDataNotify}
    */
   public static final class ForgeFormulaDataNotify extends
@@ -84,10 +88,10 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.ForgeFormulaDataNotifyOuterClass.ForgeFormulaDataNotify.class, emu.grasscutter.net.proto.ForgeFormulaDataNotifyOuterClass.ForgeFormulaDataNotify.Builder.class);
     }
 
-    public static final int FORGE_ID_FIELD_NUMBER = 5;
+    public static final int FORGE_ID_FIELD_NUMBER = 1;
     private int forgeId_ = 0;
     /**
-     * <code>uint32 forge_id = 5;</code>
+     * <code>uint32 forge_id = 1;</code>
      * @return The forgeId.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
       return forgeId_;
     }
 
-    public static final int IS_LOCKED_FIELD_NUMBER = 12;
+    public static final int IS_LOCKED_FIELD_NUMBER = 11;
     private boolean isLocked_ = false;
     /**
-     * <code>bool is_locked = 12;</code>
+     * <code>bool is_locked = 11;</code>
      * @return The isLocked.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (forgeId_ != 0) {
-        output.writeUInt32(5, forgeId_);
+        output.writeUInt32(1, forgeId_);
       }
       if (isLocked_ != false) {
-        output.writeBool(12, isLocked_);
+        output.writeBool(11, isLocked_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
       int size = 0;
       if (forgeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, forgeId_);
+          .computeUInt32Size(1, forgeId_);
       }
       if (isLocked_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isLocked_);
+          .computeBoolSize(11, isLocked_);
       }
       return size;
     }
@@ -280,6 +284,10 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9725
+     * </pre>
+     *
      * Protobuf type {@code ForgeFormulaDataNotify}
      */
     public static final class Builder extends
@@ -398,16 +406,16 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 8: {
                 forgeId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 96: {
+              } // case 8
+              case 88: {
                 isLocked_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +435,7 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
 
       private int forgeId_ ;
       /**
-       * <code>uint32 forge_id = 5;</code>
+       * <code>uint32 forge_id = 1;</code>
        * @return The forgeId.
        */
       @java.lang.Override
@@ -435,7 +443,7 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
         return forgeId_;
       }
       /**
-       * <code>uint32 forge_id = 5;</code>
+       * <code>uint32 forge_id = 1;</code>
        * @param value The forgeId to set.
        * @return This builder for chaining.
        */
@@ -447,7 +455,7 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 forge_id = 5;</code>
+       * <code>uint32 forge_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearForgeId() {
@@ -459,7 +467,7 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
 
       private boolean isLocked_ ;
       /**
-       * <code>bool is_locked = 12;</code>
+       * <code>bool is_locked = 11;</code>
        * @return The isLocked.
        */
       @java.lang.Override
@@ -467,7 +475,7 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
         return isLocked_;
       }
       /**
-       * <code>bool is_locked = 12;</code>
+       * <code>bool is_locked = 11;</code>
        * @param value The isLocked to set.
        * @return This builder for chaining.
        */
@@ -479,7 +487,7 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>bool is_locked = 12;</code>
+       * <code>bool is_locked = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsLocked() {
@@ -555,8 +563,8 @@ public final class ForgeFormulaDataNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034ForgeFormulaDataNotify.proto\"=\n\026ForgeF" +
-      "ormulaDataNotify\022\020\n\010forge_id\030\005 \001(\r\022\021\n\tis" +
-      "_locked\030\014 \001(\010B\033\n\031emu.grasscutter.net.pro" +
+      "ormulaDataNotify\022\020\n\010forge_id\030\001 \001(\r\022\021\n\tis" +
+      "_locked\030\013 \001(\010B\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

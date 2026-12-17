@@ -31,15 +31,15 @@ public final class BeyondParamValueCompType extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AELIBNHFODD value = 1;</code>
+     * <code>.BeyondCompType value = 1;</code>
      * @return The enum numeric value on the wire for value.
      */
     int getValueValue();
     /**
-     * <code>.AELIBNHFODD value = 1;</code>
+     * <code>.BeyondCompType value = 1;</code>
      * @return The value.
      */
-    emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD getValue();
+    emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType getValue();
   }
   /**
    * Protobuf type {@code _BeyondParamValueCompType}
@@ -87,19 +87,19 @@ public final class BeyondParamValueCompType extends com.google.protobuf.Generate
     public static final int VALUE_FIELD_NUMBER = 1;
     private int value_ = 0;
     /**
-     * <code>.AELIBNHFODD value = 1;</code>
+     * <code>.BeyondCompType value = 1;</code>
      * @return The enum numeric value on the wire for value.
      */
     @java.lang.Override public int getValueValue() {
       return value_;
     }
     /**
-     * <code>.AELIBNHFODD value = 1;</code>
+     * <code>.BeyondCompType value = 1;</code>
      * @return The value.
      */
-    @java.lang.Override public emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD getValue() {
-      emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD result = emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.forNumber(value_);
-      return result == null ? emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.UNRECOGNIZED : result;
+    @java.lang.Override public emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType getValue() {
+      emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType result = emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType.forNumber(value_);
+      return result == null ? emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -116,14 +116,14 @@ public final class BeyondParamValueCompType extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (value_ != emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.AELIBNHFODD_BEYOND_COMP_TYPE_NONE.getNumber()) {
+      if (value_ != emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType.BeyondCompType_BEYOND_COMP_TYPE_NONE.getNumber()) {
         output.writeEnum(1, value_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (value_ != emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.AELIBNHFODD_BEYOND_COMP_TYPE_NONE.getNumber()) {
+      if (value_ != emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType.BeyondCompType_BEYOND_COMP_TYPE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(1, value_);
       }
@@ -398,14 +398,14 @@ public final class BeyondParamValueCompType extends com.google.protobuf.Generate
 
       private int value_ = 0;
       /**
-       * <code>.AELIBNHFODD value = 1;</code>
+       * <code>.BeyondCompType value = 1;</code>
        * @return The enum numeric value on the wire for value.
        */
       @java.lang.Override public int getValueValue() {
         return value_;
       }
       /**
-       * <code>.AELIBNHFODD value = 1;</code>
+       * <code>.BeyondCompType value = 1;</code>
        * @param value The enum numeric value on the wire for value to set.
        * @return This builder for chaining.
        */
@@ -416,21 +416,21 @@ public final class BeyondParamValueCompType extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.AELIBNHFODD value = 1;</code>
+       * <code>.BeyondCompType value = 1;</code>
        * @return The value.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD getValue() {
-        emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD result = emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.forNumber(value_);
-        return result == null ? emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD.UNRECOGNIZED : result;
+      public emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType getValue() {
+        emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType result = emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType.forNumber(value_);
+        return result == null ? emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.AELIBNHFODD value = 1;</code>
+       * <code>.BeyondCompType value = 1;</code>
        * @param value The value to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setValue(emu.grasscutter.net.proto.AELIBNHFODDOuterClass.AELIBNHFODD value) {
+      public Builder setValue(emu.grasscutter.net.proto.BeyondCompTypeOuterClass.BeyondCompType value) {
         java.util.Objects.requireNonNull(value);
         bitField0_ |= 0x00000001;
         value_ = value.getNumber();
@@ -438,7 +438,7 @@ public final class BeyondParamValueCompType extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.AELIBNHFODD value = 1;</code>
+       * <code>.BeyondCompType value = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -513,15 +513,15 @@ public final class BeyondParamValueCompType extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_BeyondParamValueCompType.proto\032\021AELIB" +
-      "NHFODD.proto\"8\n\031_BeyondParamValueCompTyp" +
-      "e\022\033\n\005value\030\001 \001(\0162\014.AELIBNHFODDB\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "\n\037_BeyondParamValueCompType.proto\032\024Beyon" +
+      "dCompType.proto\";\n\031_BeyondParamValueComp" +
+      "Type\022\036\n\005value\030\001 \001(\0162\017.BeyondCompTypeB\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.AELIBNHFODDOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondCompTypeOuterClass.getDescriptor(),
         });
     internal_static__BeyondParamValueCompType_descriptor =
       getDescriptor().getMessageType(0);
@@ -530,7 +530,7 @@ public final class BeyondParamValueCompType extends com.google.protobuf.Generate
         internal_static__BeyondParamValueCompType_descriptor,
         new java.lang.String[] { "Value", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.AELIBNHFODDOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondCompTypeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

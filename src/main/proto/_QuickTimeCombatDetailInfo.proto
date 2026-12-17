@@ -2,8 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "ANLGBIKALMF.proto";
-
 message _QuickTimeCombatDetailInfo {
-  repeated ANLGBIKALMF stage_info_list = 1;
+  message StageInfoEntry {
+    uint32 stage_id = 1;
+    bool is_open = 2;
+    uint32 best_score = 3;
+    bool HHHDFHHOABN = 4;
+  }
+  repeated _QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;
 }

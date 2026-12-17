@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_MultiSyncInfo.proto";
+import "_NormalSyncInfo.proto";
+
+message FDOKBLHIKDN {
+  _NormalSyncInfo LKADJKDPCBA = 1;
+  _MultiSyncInfo JBFMIDPDFGK = 2;
+}

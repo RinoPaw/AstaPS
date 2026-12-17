@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeData.proto";
+
+// CmdId: 3846
+message LeyLineChallengeDataUpdateNotify {
+  LeyLineChallengeData data = 7;
+}

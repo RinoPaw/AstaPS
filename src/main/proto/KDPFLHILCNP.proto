@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum KDPFLHILCNP {
+  KDPFLHILCNP_NONE = 0;
+  KDPFLHILCNP_NORMAL = 1;
+  KDPFLHILCNP_EQUIP = 2;
+}

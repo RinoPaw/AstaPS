@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum InstructionParamTypeTagKind {
+  InstructionParamTypeTagKind_NONE = 0;
+  InstructionParamTypeTagKind_SEARCH_TAG = 1;
+  InstructionParamTypeTagKind_SEARCH_INSTRUCTION_VARIABLE = 2;
+  InstructionParamTypeTagKind_REF = 3;
+  InstructionParamTypeTagKind_SEARCH_SIGNAL = 4;
+  InstructionParamTypeTagKind_REPAIR_ON_IMPORT = 5;
+  InstructionParamTypeTagKind_FUNCTION = 6;
+  InstructionParamTypeTagKind_GENERICS_DICTIONARY_OPTIONAL_TYPES = 7;
+  InstructionParamTypeTagKind_SEARCH_MUSIC = 8;
+  InstructionParamTypeTagKind_SEARCH_SOUND_EFFECT = 9;
+  InstructionParamTypeTagKind_ENABLE_LIST_EDIT = 10;
+  InstructionParamTypeTagKind_SEARCH_RESOURCE_COLLECTION = 11;
+  InstructionParamTypeTagKind_BEYOND_GUID_REFERENCE_ON_EXPORT = 12;
+  InstructionParamTypeTagKind_SEARCH_CONFIG_PREFAB = 13;
+  InstructionParamTypeTagKind_SEARCH_CUSTOM_UI_EFFECT = 14;
+  InstructionParamTypeTagKind_GENERAL_SEARCH = 15;
+  InstructionParamTypeTagKind_CUSTOMIZED_CONTROL_TYPE = 16;
+}

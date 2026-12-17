@@ -31,10 +31,10 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 FPLEGEIOHBI = 3;</code>
-     * @return The fPLEGEIOHBI.
+     * <code>uint32 hp = 1;</code>
+     * @return The hp.
      */
-    int getFPLEGEIOHBI();
+    int getHp();
 
     /**
      * <code>uint32 element_type = 2;</code>
@@ -43,10 +43,10 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
     int getElementType();
 
     /**
-     * <code>uint32 hp = 1;</code>
-     * @return The hp.
+     * <code>uint32 KJOFAFDKBDB = 3;</code>
+     * @return The kJOFAFDKBDB.
      */
-    int getHp();
+    int getKJOFAFDKBDB();
   }
   /**
    * Protobuf type {@code BreakoutBrickInfo}
@@ -90,15 +90,15 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.class, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder.class);
     }
 
-    public static final int FPLEGEIOHBI_FIELD_NUMBER = 3;
-    private int fPLEGEIOHBI_ = 0;
+    public static final int HP_FIELD_NUMBER = 1;
+    private int hp_ = 0;
     /**
-     * <code>uint32 FPLEGEIOHBI = 3;</code>
-     * @return The fPLEGEIOHBI.
+     * <code>uint32 hp = 1;</code>
+     * @return The hp.
      */
     @java.lang.Override
-    public int getFPLEGEIOHBI() {
-      return fPLEGEIOHBI_;
+    public int getHp() {
+      return hp_;
     }
 
     public static final int ELEMENT_TYPE_FIELD_NUMBER = 2;
@@ -112,15 +112,15 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
       return elementType_;
     }
 
-    public static final int HP_FIELD_NUMBER = 1;
-    private int hp_ = 0;
+    public static final int KJOFAFDKBDB_FIELD_NUMBER = 3;
+    private int kJOFAFDKBDB_ = 0;
     /**
-     * <code>uint32 hp = 1;</code>
-     * @return The hp.
+     * <code>uint32 KJOFAFDKBDB = 3;</code>
+     * @return The kJOFAFDKBDB.
      */
     @java.lang.Override
-    public int getHp() {
-      return hp_;
+    public int getKJOFAFDKBDB() {
+      return kJOFAFDKBDB_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -143,8 +143,8 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
       if (elementType_ != 0) {
         output.writeUInt32(2, elementType_);
       }
-      if (fPLEGEIOHBI_ != 0) {
-        output.writeUInt32(3, fPLEGEIOHBI_);
+      if (kJOFAFDKBDB_ != 0) {
+        output.writeUInt32(3, kJOFAFDKBDB_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -158,9 +158,9 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, elementType_);
       }
-      if (fPLEGEIOHBI_ != 0) {
+      if (kJOFAFDKBDB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, fPLEGEIOHBI_);
+          .computeUInt32Size(3, kJOFAFDKBDB_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo other = (emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo) obj;
 
-      if (getFPLEGEIOHBI()
-          != other.getFPLEGEIOHBI()) return false;
-      if (getElementType()
-          != other.getElementType()) return false;
       if (getHp()
           != other.getHp()) return false;
+      if (getElementType()
+          != other.getElementType()) return false;
+      if (getKJOFAFDKBDB()
+          != other.getKJOFAFDKBDB()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FPLEGEIOHBI_FIELD_NUMBER;
-      hash = (53 * hash) + getFPLEGEIOHBI();
-      hash = (37 * hash) + ELEMENT_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getElementType();
       hash = (37 * hash) + HP_FIELD_NUMBER;
       hash = (53 * hash) + getHp();
+      hash = (37 * hash) + ELEMENT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getElementType();
+      hash = (37 * hash) + KJOFAFDKBDB_FIELD_NUMBER;
+      hash = (53 * hash) + getKJOFAFDKBDB();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fPLEGEIOHBI_ = 0;
-        elementType_ = 0;
         hp_ = 0;
+        elementType_ = 0;
+        kJOFAFDKBDB_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.fPLEGEIOHBI_ = fPLEGEIOHBI_;
+          result.hp_ = hp_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.elementType_ = elementType_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.hp_ = hp_;
+          result.kJOFAFDKBDB_ = kJOFAFDKBDB_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo other) {
         if (other == emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.getDefaultInstance()) return this;
-        if (other.getFPLEGEIOHBI() != 0) {
-          setFPLEGEIOHBI(other.getFPLEGEIOHBI());
+        if (other.getHp() != 0) {
+          setHp(other.getHp());
         }
         if (other.getElementType() != 0) {
           setElementType(other.getElementType());
         }
-        if (other.getHp() != 0) {
-          setHp(other.getHp());
+        if (other.getKJOFAFDKBDB() != 0) {
+          setKJOFAFDKBDB(other.getKJOFAFDKBDB());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,7 +434,7 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
                 break;
               case 8: {
                 hp_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -443,8 +443,8 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
                 break;
               } // case 16
               case 24: {
-                fPLEGEIOHBI_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                kJOFAFDKBDB_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -464,34 +464,34 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int fPLEGEIOHBI_ ;
+      private int hp_ ;
       /**
-       * <code>uint32 FPLEGEIOHBI = 3;</code>
-       * @return The fPLEGEIOHBI.
+       * <code>uint32 hp = 1;</code>
+       * @return The hp.
        */
       @java.lang.Override
-      public int getFPLEGEIOHBI() {
-        return fPLEGEIOHBI_;
+      public int getHp() {
+        return hp_;
       }
       /**
-       * <code>uint32 FPLEGEIOHBI = 3;</code>
-       * @param value The fPLEGEIOHBI to set.
+       * <code>uint32 hp = 1;</code>
+       * @param value The hp to set.
        * @return This builder for chaining.
        */
-      public Builder setFPLEGEIOHBI(int value) {
+      public Builder setHp(int value) {
 
-        fPLEGEIOHBI_ = value;
+        hp_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FPLEGEIOHBI = 3;</code>
+       * <code>uint32 hp = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFPLEGEIOHBI() {
+      public Builder clearHp() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        fPLEGEIOHBI_ = 0;
+        hp_ = 0;
         onChanged();
         return this;
       }
@@ -528,34 +528,34 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private int hp_ ;
+      private int kJOFAFDKBDB_ ;
       /**
-       * <code>uint32 hp = 1;</code>
-       * @return The hp.
+       * <code>uint32 KJOFAFDKBDB = 3;</code>
+       * @return The kJOFAFDKBDB.
        */
       @java.lang.Override
-      public int getHp() {
-        return hp_;
+      public int getKJOFAFDKBDB() {
+        return kJOFAFDKBDB_;
       }
       /**
-       * <code>uint32 hp = 1;</code>
-       * @param value The hp to set.
+       * <code>uint32 KJOFAFDKBDB = 3;</code>
+       * @param value The kJOFAFDKBDB to set.
        * @return This builder for chaining.
        */
-      public Builder setHp(int value) {
+      public Builder setKJOFAFDKBDB(int value) {
 
-        hp_ = value;
+        kJOFAFDKBDB_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 hp = 1;</code>
+       * <code>uint32 KJOFAFDKBDB = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHp() {
+      public Builder clearKJOFAFDKBDB() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        hp_ = 0;
+        kJOFAFDKBDB_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027BreakoutBrickInfo.proto\"J\n\021BreakoutBri" +
-      "ckInfo\022\023\n\013FPLEGEIOHBI\030\003 \001(\r\022\024\n\014element_t" +
-      "ype\030\002 \001(\r\022\n\n\002hp\030\001 \001(\rB\033\n\031emu.grasscutter" +
+      "ckInfo\022\n\n\002hp\030\001 \001(\r\022\024\n\014element_type\030\002 \001(\r" +
+      "\022\023\n\013KJOFAFDKBDB\030\003 \001(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class BreakoutBrickInfoOuterClass extends com.google.protobuf.Gener
     internal_static_BreakoutBrickInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BreakoutBrickInfo_descriptor,
-        new java.lang.String[] { "FPLEGEIOHBI", "ElementType", "Hp", });
+        new java.lang.String[] { "Hp", "ElementType", "KJOFAFDKBDB", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

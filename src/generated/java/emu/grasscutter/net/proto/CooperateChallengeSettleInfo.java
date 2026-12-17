@@ -31,92 +31,92 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
+     * <code>.CooperateChallengeSettleReason MKMENHHJPFC = 1;</code>
+     * @return The enum numeric value on the wire for mKMENHHJPFC.
      */
-    java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB> 
-        getGMNBBBOLHDHList();
+    int getMKMENHHJPFCValue();
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
+     * <code>.CooperateChallengeSettleReason MKMENHHJPFC = 1;</code>
+     * @return The mKMENHHJPFC.
      */
-    emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB getGMNBBBOLHDH(int index);
-    /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-     */
-    int getGMNBBBOLHDHCount();
-    /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder> 
-        getGMNBBBOLHDHOrBuilderList();
-    /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-     */
-    emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder getGMNBBBOLHDHOrBuilder(
-        int index);
+    emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason getMKMENHHJPFC();
 
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>uint32 CKCOEJACHDI = 2;</code>
+     * @return The cKCOEJACHDI.
      */
-    java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ> 
+    int getCKCOEJACHDI();
+
+    /**
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry> 
         getSettleListList();
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
      */
-    emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ getSettleList(int index);
+    emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry getSettleList(int index);
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
      */
     int getSettleListCount();
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder> 
         getSettleListOrBuilderList();
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
      */
-    emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder getSettleListOrBuilder(
+    emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder getSettleListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-     * @return A list containing the mIFCBDAIKNH.
-     */
-    java.util.List<java.lang.Integer> getMIFCBDAIKNHList();
-    /**
-     * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-     * @return The count of mIFCBDAIKNH.
-     */
-    int getMIFCBDAIKNHCount();
-    /**
-     * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The mIFCBDAIKNH at the given index.
-     */
-    int getMIFCBDAIKNH(int index);
-
-    /**
-     * <code>._CooperateChallengeSettleInfo.EACPNCPOKGE EBGPHJCLGKC = 20002;</code>
-     * @return The enum numeric value on the wire for eBGPHJCLGKC.
-     */
-    int getEBGPHJCLGKCValue();
-    /**
-     * <code>._CooperateChallengeSettleInfo.EACPNCPOKGE EBGPHJCLGKC = 20002;</code>
-     * @return The eBGPHJCLGKC.
-     */
-    emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE getEBGPHJCLGKC();
-
-    /**
-     * <code>uint32 difficulty_id = 6;</code>
+     * <code>uint32 difficulty_id = 8;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>uint32 IKLNEBCKENF = 3;</code>
-     * @return The iKLNEBCKENF.
+     * <code>repeated uint32 LBICJELKNKD = 9;</code>
+     * @return A list containing the lBICJELKNKD.
      */
-    int getIKLNEBCKENF();
+    java.util.List<java.lang.Integer> getLBICJELKNKDList();
+    /**
+     * <code>repeated uint32 LBICJELKNKD = 9;</code>
+     * @return The count of lBICJELKNKD.
+     */
+    int getLBICJELKNKDCount();
+    /**
+     * <code>repeated uint32 LBICJELKNKD = 9;</code>
+     * @param index The index of the element to return.
+     * @return The lBICJELKNKD at the given index.
+     */
+    int getLBICJELKNKD(int index);
+
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL> 
+        getHHPHJMGKBFNList();
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL getHHPHJMGKBFN(int index);
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    int getHHPHJMGKBFNCount();
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPLOrBuilder> 
+        getHHPHJMGKBFNOrBuilderList();
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPLOrBuilder getHHPHJMGKBFNOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code _CooperateChallengeSettleInfo}
@@ -140,10 +140,10 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       super(builder);
     }
     private _CooperateChallengeSettleInfo() {
-      gMNBBBOLHDH_ = java.util.Collections.emptyList();
+      mKMENHHJPFC_ = 0;
       SettleList_ = java.util.Collections.emptyList();
-      mIFCBDAIKNH_ = emptyIntList();
-      eBGPHJCLGKC_ = 0;
+      lBICJELKNKD_ = emptyIntList();
+      hHPHJMGKBFN_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -164,958 +164,127 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.class, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.Builder.class);
     }
 
-    /**
-     * Protobuf enum {@code _CooperateChallengeSettleInfo.EACPNCPOKGE}
-     */
-    public enum EACPNCPOKGE
-        implements com.google.protobuf.ProtocolMessageEnum {
-      /**
-       * <code>EACPNCPOKGE_SETTLE_REASON_NONE = 0;</code>
-       */
-      EACPNCPOKGE_SETTLE_REASON_NONE(0),
-      /**
-       * <code>EACPNCPOKGE_SETTLE_REASON_SUCC = 1;</code>
-       */
-      EACPNCPOKGE_SETTLE_REASON_SUCC(1),
-      /**
-       * <code>EACPNCPOKGE_SETTLE_REASON_PLAYER_NOT_ENOUGH = 2;</code>
-       */
-      EACPNCPOKGE_SETTLE_REASON_PLAYER_NOT_ENOUGH(2),
-      UNRECOGNIZED(-1),
-      ;
-
-      static {
-        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-          /* major= */ 4,
-          /* minor= */ 36,
-          /* patch= */ 2,
-          /* suffix= */ "",
-          "EACPNCPOKGE");
-      }
-      /**
-       * <code>EACPNCPOKGE_SETTLE_REASON_NONE = 0;</code>
-       */
-      public static final int EACPNCPOKGE_SETTLE_REASON_NONE_VALUE = 0;
-      /**
-       * <code>EACPNCPOKGE_SETTLE_REASON_SUCC = 1;</code>
-       */
-      public static final int EACPNCPOKGE_SETTLE_REASON_SUCC_VALUE = 1;
-      /**
-       * <code>EACPNCPOKGE_SETTLE_REASON_PLAYER_NOT_ENOUGH = 2;</code>
-       */
-      public static final int EACPNCPOKGE_SETTLE_REASON_PLAYER_NOT_ENOUGH_VALUE = 2;
-
-
-      public final int getNumber() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalArgumentException(
-              "Can't get the number of an unknown enum value.");
-        }
-        return value;
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static EACPNCPOKGE valueOf(int value) {
-        return forNumber(value);
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       */
-      public static EACPNCPOKGE forNumber(int value) {
-        switch (value) {
-          case 0: return EACPNCPOKGE_SETTLE_REASON_NONE;
-          case 1: return EACPNCPOKGE_SETTLE_REASON_SUCC;
-          case 2: return EACPNCPOKGE_SETTLE_REASON_PLAYER_NOT_ENOUGH;
-          default: return null;
-        }
-      }
-
-      public static com.google.protobuf.Internal.EnumLiteMap<EACPNCPOKGE>
-          internalGetValueMap() {
-        return internalValueMap;
-      }
-      private static final com.google.protobuf.Internal.EnumLiteMap<
-          EACPNCPOKGE> internalValueMap =
-            new com.google.protobuf.Internal.EnumLiteMap<EACPNCPOKGE>() {
-              public EACPNCPOKGE findValueByNumber(int number) {
-                return EACPNCPOKGE.forNumber(number);
-              }
-            };
-
-      public final com.google.protobuf.Descriptors.EnumValueDescriptor
-          getValueDescriptor() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalStateException(
-              "Can't get the descriptor of an unrecognized enum value.");
-        }
-        return getDescriptor().getValue(ordinal());
-      }
-      public final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptorForType() {
-        return getDescriptor();
-      }
-      public static com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.getDescriptor().getEnumType(0);
-      }
-
-      private static final EACPNCPOKGE[] VALUES = values();
-
-      public static EACPNCPOKGE valueOf(
-          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-        if (desc.getType() != getDescriptor()) {
-          throw new java.lang.IllegalArgumentException(
-            "EnumValueDescriptor is not for this type.");
-        }
-        if (desc.getIndex() == -1) {
-          return UNRECOGNIZED;
-        }
-        return VALUES[desc.getIndex()];
-      }
-
-      private final int value;
-
-      private EACPNCPOKGE(int value) {
-        this.value = value;
-      }
-
-      // @@protoc_insertion_point(enum_scope:_CooperateChallengeSettleInfo.EACPNCPOKGE)
-    }
-
-    public interface FGCJMIDEKMBOrBuilder extends
-        // @@protoc_insertion_point(interface_extends:_CooperateChallengeSettleInfo.FGCJMIDEKMB)
+    public interface SettleEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_CooperateChallengeSettleInfo.SettleEntry)
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
-       * @return A list containing the uidList.
+       * <code>repeated uint32 AAAIONIAOCC = 3;</code>
+       * @return A list containing the aAAIONIAOCC.
        */
-      java.util.List<java.lang.Integer> getUidListList();
+      java.util.List<java.lang.Integer> getAAAIONIAOCCList();
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
-       * @return The count of uidList.
+       * <code>repeated uint32 AAAIONIAOCC = 3;</code>
+       * @return The count of aAAIONIAOCC.
        */
-      int getUidListCount();
+      int getAAAIONIAOCCCount();
       /**
-       * <code>repeated uint32 uid_list = 11;</code>
+       * <code>repeated uint32 AAAIONIAOCC = 3;</code>
        * @param index The index of the element to return.
-       * @return The uidList at the given index.
+       * @return The aAAIONIAOCC at the given index.
        */
-      int getUidList(int index);
+      int getAAAIONIAOCC(int index);
 
       /**
-       * <code>int32 EOAFEBOFEJB = 12;</code>
-       * @return The eOAFEBOFEJB.
-       */
-      int getEOAFEBOFEJB();
-
-      /**
-       * <code>uint32 FAFDNMIEMEL = 13;</code>
-       * @return The fAFDNMIEMEL.
-       */
-      int getFAFDNMIEMEL();
-    }
-    /**
-     * Protobuf type {@code _CooperateChallengeSettleInfo.FGCJMIDEKMB}
-     */
-    public static final class FGCJMIDEKMB extends
-        com.google.protobuf.GeneratedMessage implements
-        // @@protoc_insertion_point(message_implements:_CooperateChallengeSettleInfo.FGCJMIDEKMB)
-        FGCJMIDEKMBOrBuilder {
-    private static final long serialVersionUID = 0L;
-      static {
-        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-          /* major= */ 4,
-          /* minor= */ 36,
-          /* patch= */ 2,
-          /* suffix= */ "",
-          "FGCJMIDEKMB");
-      }
-      // Use FGCJMIDEKMB.newBuilder() to construct.
-      private FGCJMIDEKMB(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-        super(builder);
-      }
-      private FGCJMIDEKMB() {
-        uidList_ = emptyIntList();
-      }
-
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_descriptor;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.class, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder.class);
-      }
-
-      public static final int UID_LIST_FIELD_NUMBER = 11;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList uidList_ =
-          emptyIntList();
-      /**
-       * <code>repeated uint32 uid_list = 11;</code>
-       * @return A list containing the uidList.
-       */
-      @java.lang.Override
-      public java.util.List<java.lang.Integer>
-          getUidListList() {
-        return uidList_;
-      }
-      /**
-       * <code>repeated uint32 uid_list = 11;</code>
-       * @return The count of uidList.
-       */
-      public int getUidListCount() {
-        return uidList_.size();
-      }
-      /**
-       * <code>repeated uint32 uid_list = 11;</code>
-       * @param index The index of the element to return.
-       * @return The uidList at the given index.
-       */
-      public int getUidList(int index) {
-        return uidList_.getInt(index);
-      }
-      private int uidListMemoizedSerializedSize = -1;
-
-      public static final int EOAFEBOFEJB_FIELD_NUMBER = 12;
-      private int eOAFEBOFEJB_ = 0;
-      /**
-       * <code>int32 EOAFEBOFEJB = 12;</code>
-       * @return The eOAFEBOFEJB.
-       */
-      @java.lang.Override
-      public int getEOAFEBOFEJB() {
-        return eOAFEBOFEJB_;
-      }
-
-      public static final int FAFDNMIEMEL_FIELD_NUMBER = 13;
-      private int fAFDNMIEMEL_ = 0;
-      /**
-       * <code>uint32 FAFDNMIEMEL = 13;</code>
-       * @return The fAFDNMIEMEL.
-       */
-      @java.lang.Override
-      public int getFAFDNMIEMEL() {
-        return fAFDNMIEMEL_;
-      }
-
-      private byte memoizedIsInitialized = -1;
-      @java.lang.Override
-      public final boolean isInitialized() {
-        byte isInitialized = memoizedIsInitialized;
-        if (isInitialized == 1) return true;
-        if (isInitialized == 0) return false;
-
-        memoizedIsInitialized = 1;
-        return true;
-      }
-
-      @java.lang.Override
-      public void writeTo(com.google.protobuf.CodedOutputStream output)
-                          throws java.io.IOException {
-        getSerializedSize();
-        if (getUidListList().size() > 0) {
-          output.writeUInt32NoTag(90);
-          output.writeUInt32NoTag(uidListMemoizedSerializedSize);
-        }
-        for (int i = 0; i < uidList_.size(); i++) {
-          output.writeUInt32NoTag(uidList_.getInt(i));
-        }
-        if (eOAFEBOFEJB_ != 0) {
-          output.writeInt32(12, eOAFEBOFEJB_);
-        }
-        if (fAFDNMIEMEL_ != 0) {
-          output.writeUInt32(13, fAFDNMIEMEL_);
-        }
-        getUnknownFields().writeTo(output);
-      }
-      private int computeSerializedSize_0() {
-        int size = 0;
-        {
-          int dataSize = 0;
-          for (int i = 0; i < uidList_.size(); i++) {
-            dataSize += com.google.protobuf.CodedOutputStream
-              .computeUInt32SizeNoTag(uidList_.getInt(i));
-          }
-          size += dataSize;
-          if (!getUidListList().isEmpty()) {
-            size += 1;
-            size += com.google.protobuf.CodedOutputStream
-                .computeInt32SizeNoTag(dataSize);
-          }
-          uidListMemoizedSerializedSize = dataSize;
-        }
-        if (eOAFEBOFEJB_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeInt32Size(12, eOAFEBOFEJB_);
-        }
-        if (fAFDNMIEMEL_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(13, fAFDNMIEMEL_);
-        }
-        return size;
-      }
-      @java.lang.Override
-      public int getSerializedSize() {
-        int size = memoizedSize;
-        if (size != -1) return size;
-
-        size = 0;
-        size += computeSerializedSize_0();
-        size += getUnknownFields().getSerializedSize();
-        memoizedSize = size;
-        return size;
-      }
-
-      @java.lang.Override
-      public boolean equals(final java.lang.Object obj) {
-        if (obj == this) {
-         return true;
-        }
-        if (!(obj instanceof emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB)) {
-          return super.equals(obj);
-        }
-        emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB other = (emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB) obj;
-
-        if (!getUidListList()
-            .equals(other.getUidListList())) return false;
-        if (getEOAFEBOFEJB()
-            != other.getEOAFEBOFEJB()) return false;
-        if (getFAFDNMIEMEL()
-            != other.getFAFDNMIEMEL()) return false;
-        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-        return true;
-      }
-
-      @java.lang.Override
-      public int hashCode() {
-        if (memoizedHashCode != 0) {
-          return memoizedHashCode;
-        }
-        int hash = 41;
-        hash = (19 * hash) + getDescriptor().hashCode();
-        if (getUidListCount() > 0) {
-          hash = (37 * hash) + UID_LIST_FIELD_NUMBER;
-          hash = (53 * hash) + getUidListList().hashCode();
-        }
-        hash = (37 * hash) + EOAFEBOFEJB_FIELD_NUMBER;
-        hash = (53 * hash) + getEOAFEBOFEJB();
-        hash = (37 * hash) + FAFDNMIEMEL_FIELD_NUMBER;
-        hash = (53 * hash) + getFAFDNMIEMEL();
-        hash = (29 * hash) + getUnknownFields().hashCode();
-        memoizedHashCode = hash;
-        return hash;
-      }
-
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(
-          java.nio.ByteBuffer data)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data);
-      }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(
-          java.nio.ByteBuffer data,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data, extensionRegistry);
-      }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(
-          com.google.protobuf.ByteString data)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data);
-      }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(
-          com.google.protobuf.ByteString data,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data, extensionRegistry);
-      }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(byte[] data)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data);
-      }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(
-          byte[] data,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        return PARSER.parseFrom(data, extensionRegistry);
-      }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(java.io.InputStream input)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessage
-            .parseWithIOException(PARSER, input);
-      }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(
-          java.io.InputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessage
-            .parseWithIOException(PARSER, input, extensionRegistry);
-      }
-
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseDelimitedFrom(java.io.InputStream input)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessage
-            .parseDelimitedWithIOException(PARSER, input);
-      }
-
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseDelimitedFrom(
-          java.io.InputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessage
-            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-      }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(
-          com.google.protobuf.CodedInputStream input)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessage
-            .parseWithIOException(PARSER, input);
-      }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB parseFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        return com.google.protobuf.GeneratedMessage
-            .parseWithIOException(PARSER, input, extensionRegistry);
-      }
-
-      @java.lang.Override
-      public Builder newBuilderForType() { return newBuilder(); }
-      public static Builder newBuilder() {
-        return DEFAULT_INSTANCE.toBuilder();
-      }
-      public static Builder newBuilder(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB prototype) {
-        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-      }
-      @java.lang.Override
-      public Builder toBuilder() {
-        return this == DEFAULT_INSTANCE
-            ? new Builder() : new Builder().mergeFrom(this);
-      }
-
-      @java.lang.Override
-      protected Builder newBuilderForType(
-          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-        Builder builder = new Builder(parent);
-        return builder;
-      }
-      /**
-       * Protobuf type {@code _CooperateChallengeSettleInfo.FGCJMIDEKMB}
-       */
-      public static final class Builder extends
-          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-          // @@protoc_insertion_point(builder_implements:_CooperateChallengeSettleInfo.FGCJMIDEKMB)
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder {
-        public static final com.google.protobuf.Descriptors.Descriptor
-            getDescriptor() {
-          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_descriptor;
-        }
-
-        @java.lang.Override
-        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-            internalGetFieldAccessorTable() {
-          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_fieldAccessorTable
-              .ensureFieldAccessorsInitialized(
-                  emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.class, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder.class);
-        }
-
-        // Construct using emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.newBuilder()
-        private Builder() {
-
-        }
-
-        private Builder(
-            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-          super(parent);
-
-        }
-        @java.lang.Override
-        public Builder clear() {
-          super.clear();
-          bitField0_ = 0;
-          uidList_ = emptyIntList();
-          eOAFEBOFEJB_ = 0;
-          fAFDNMIEMEL_ = 0;
-          return this;
-        }
-
-        @java.lang.Override
-        public com.google.protobuf.Descriptors.Descriptor
-            getDescriptorForType() {
-          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_descriptor;
-        }
-
-        @java.lang.Override
-        public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB getDefaultInstanceForType() {
-          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.getDefaultInstance();
-        }
-
-        @java.lang.Override
-        public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB build() {
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB result = buildPartial();
-          if (!result.isInitialized()) {
-            throw newUninitializedMessageException(result);
-          }
-          return result;
-        }
-
-        @java.lang.Override
-        public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB buildPartial() {
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB result = new emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB(this);
-          if (bitField0_ != 0) { buildPartial0(result); }
-          onBuilt();
-          return result;
-        }
-
-        private void buildPartial0(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB result) {
-          int from_bitField0_ = bitField0_;
-          if (((from_bitField0_ & 0x00000001) != 0)) {
-            uidList_.makeImmutable();
-            result.uidList_ = uidList_;
-          }
-          if (((from_bitField0_ & 0x00000002) != 0)) {
-            result.eOAFEBOFEJB_ = eOAFEBOFEJB_;
-          }
-          if (((from_bitField0_ & 0x00000004) != 0)) {
-            result.fAFDNMIEMEL_ = fAFDNMIEMEL_;
-          }
-        }
-
-        @java.lang.Override
-        public Builder mergeFrom(com.google.protobuf.Message other) {
-          if (other instanceof emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB) {
-            return mergeFrom((emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB)other);
-          } else {
-            super.mergeFrom(other);
-            return this;
-          }
-        }
-
-        public Builder mergeFrom(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB other) {
-          if (other == emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.getDefaultInstance()) return this;
-          if (!other.uidList_.isEmpty()) {
-            if (uidList_.isEmpty()) {
-              uidList_ = other.uidList_;
-              uidList_.makeImmutable();
-              bitField0_ |= 0x00000001;
-            } else {
-              ensureUidListIsMutable();
-              uidList_.addAll(other.uidList_);
-            }
-            onChanged();
-          }
-          if (other.getEOAFEBOFEJB() != 0) {
-            setEOAFEBOFEJB(other.getEOAFEBOFEJB());
-          }
-          if (other.getFAFDNMIEMEL() != 0) {
-            setFAFDNMIEMEL(other.getFAFDNMIEMEL());
-          }
-          this.mergeUnknownFields(other.getUnknownFields());
-          onChanged();
-          return this;
-        }
-
-        @java.lang.Override
-        public final boolean isInitialized() {
-          return true;
-        }
-
-        @java.lang.Override
-        public Builder mergeFrom(
-            com.google.protobuf.CodedInputStream input,
-            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-            throws java.io.IOException {
-          java.util.Objects.requireNonNull(extensionRegistry);
-          try {
-            boolean done = false;
-            while (!done) {
-              int tag = input.readTag();
-              switch (tag) {
-                case 0:
-                  done = true;
-                  break;
-                case 88: {
-                  int v = input.readUInt32();
-                  ensureUidListIsMutable();
-                  uidList_.addInt(v);
-                  break;
-                } // case 88
-                case 90: {
-                  int length = input.readRawVarint32();
-                  int limit = input.pushLimit(length);
-                  ensureUidListIsMutable();
-                  while (input.getBytesUntilLimit() > 0) {
-                    uidList_.addInt(input.readUInt32());
-                  }
-                  input.popLimit(limit);
-                  break;
-                } // case 90
-                case 96: {
-                  eOAFEBOFEJB_ = input.readInt32();
-                  bitField0_ |= 0x00000002;
-                  break;
-                } // case 96
-                case 104: {
-                  fAFDNMIEMEL_ = input.readUInt32();
-                  bitField0_ |= 0x00000004;
-                  break;
-                } // case 104
-                default: {
-                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                    done = true; // was an endgroup tag
-                  }
-                  break;
-                } // default:
-              } // switch (tag)
-            } // while (!done)
-          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-            throw e.unwrapIOException();
-          } finally {
-            onChanged();
-          } // finally
-          return this;
-        }
-        private int bitField0_;
-
-        private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
-        private void ensureUidListIsMutable() {
-          if (!uidList_.isModifiable()) {
-            uidList_ = makeMutableCopy(uidList_);
-          }
-          bitField0_ |= 0x00000001;
-        }
-        /**
-         * <code>repeated uint32 uid_list = 11;</code>
-         * @return A list containing the uidList.
-         */
-        public java.util.List<java.lang.Integer>
-            getUidListList() {
-          uidList_.makeImmutable();
-          return uidList_;
-        }
-        /**
-         * <code>repeated uint32 uid_list = 11;</code>
-         * @return The count of uidList.
-         */
-        public int getUidListCount() {
-          return uidList_.size();
-        }
-        /**
-         * <code>repeated uint32 uid_list = 11;</code>
-         * @param index The index of the element to return.
-         * @return The uidList at the given index.
-         */
-        public int getUidList(int index) {
-          return uidList_.getInt(index);
-        }
-        /**
-         * <code>repeated uint32 uid_list = 11;</code>
-         * @param index The index to set the value at.
-         * @param value The uidList to set.
-         * @return This builder for chaining.
-         */
-        public Builder setUidList(
-            int index, int value) {
-
-          ensureUidListIsMutable();
-          uidList_.setInt(index, value);
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>repeated uint32 uid_list = 11;</code>
-         * @param value The uidList to add.
-         * @return This builder for chaining.
-         */
-        public Builder addUidList(int value) {
-
-          ensureUidListIsMutable();
-          uidList_.addInt(value);
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>repeated uint32 uid_list = 11;</code>
-         * @param values The uidList to add.
-         * @return This builder for chaining.
-         */
-        public Builder addAllUidList(
-            java.lang.Iterable<? extends java.lang.Integer> values) {
-          ensureUidListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, uidList_);
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>repeated uint32 uid_list = 11;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearUidList() {
-          uidList_ = emptyIntList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-          return this;
-        }
-
-        private int eOAFEBOFEJB_ ;
-        /**
-         * <code>int32 EOAFEBOFEJB = 12;</code>
-         * @return The eOAFEBOFEJB.
-         */
-        @java.lang.Override
-        public int getEOAFEBOFEJB() {
-          return eOAFEBOFEJB_;
-        }
-        /**
-         * <code>int32 EOAFEBOFEJB = 12;</code>
-         * @param value The eOAFEBOFEJB to set.
-         * @return This builder for chaining.
-         */
-        public Builder setEOAFEBOFEJB(int value) {
-
-          eOAFEBOFEJB_ = value;
-          bitField0_ |= 0x00000002;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>int32 EOAFEBOFEJB = 12;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearEOAFEBOFEJB() {
-          bitField0_ = (bitField0_ & ~0x00000002);
-          eOAFEBOFEJB_ = 0;
-          onChanged();
-          return this;
-        }
-
-        private int fAFDNMIEMEL_ ;
-        /**
-         * <code>uint32 FAFDNMIEMEL = 13;</code>
-         * @return The fAFDNMIEMEL.
-         */
-        @java.lang.Override
-        public int getFAFDNMIEMEL() {
-          return fAFDNMIEMEL_;
-        }
-        /**
-         * <code>uint32 FAFDNMIEMEL = 13;</code>
-         * @param value The fAFDNMIEMEL to set.
-         * @return This builder for chaining.
-         */
-        public Builder setFAFDNMIEMEL(int value) {
-
-          fAFDNMIEMEL_ = value;
-          bitField0_ |= 0x00000004;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>uint32 FAFDNMIEMEL = 13;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearFAFDNMIEMEL() {
-          bitField0_ = (bitField0_ & ~0x00000004);
-          fAFDNMIEMEL_ = 0;
-          onChanged();
-          return this;
-        }
-
-        // @@protoc_insertion_point(builder_scope:_CooperateChallengeSettleInfo.FGCJMIDEKMB)
-      }
-
-      // @@protoc_insertion_point(class_scope:_CooperateChallengeSettleInfo.FGCJMIDEKMB)
-      private static final emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB DEFAULT_INSTANCE;
-      static {
-        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB();
-      }
-
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB getDefaultInstance() {
-        return DEFAULT_INSTANCE;
-      }
-
-      private static final com.google.protobuf.Parser<FGCJMIDEKMB>
-          PARSER = new com.google.protobuf.AbstractParser<FGCJMIDEKMB>() {
-        @java.lang.Override
-        public FGCJMIDEKMB parsePartialFrom(
-            com.google.protobuf.CodedInputStream input,
-            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-            throws com.google.protobuf.InvalidProtocolBufferException {
-          Builder builder = newBuilder();
-          try {
-            builder.mergeFrom(input, extensionRegistry);
-          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-            throw e.setUnfinishedMessage(builder.buildPartial());
-          } catch (com.google.protobuf.UninitializedMessageException e) {
-            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-          } catch (java.io.IOException e) {
-            throw new com.google.protobuf.InvalidProtocolBufferException(e)
-                .setUnfinishedMessage(builder.buildPartial());
-          }
-          return builder.buildPartial();
-        }
-      };
-
-      public static com.google.protobuf.Parser<FGCJMIDEKMB> parser() {
-        return PARSER;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Parser<FGCJMIDEKMB> getParserForType() {
-        return PARSER;
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB getDefaultInstanceForType() {
-        return DEFAULT_INSTANCE;
-      }
-
-    }
-
-    public interface JOPDICINNLJOrBuilder extends
-        // @@protoc_insertion_point(interface_extends:_CooperateChallengeSettleInfo.JOPDICINNLJ)
-        com.google.protobuf.MessageOrBuilder {
-
-      /**
-       * <code>.ProfilePicture profile_picture = 2;</code>
-       * @return Whether the profilePicture field is set.
-       */
-      boolean hasProfilePicture();
-      /**
-       * <code>.ProfilePicture profile_picture = 2;</code>
-       * @return The profilePicture.
-       */
-      emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture();
-      /**
-       * <code>.ProfilePicture profile_picture = 2;</code>
-       */
-      emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder();
-
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> 
-          getCardListList();
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getCardList(int index);
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      int getCardListCount();
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
-          getCardListOrBuilderList();
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getCardListOrBuilder(
-          int index);
-
-      /**
-       * <code>string _xbox_gamertag = 9;</code>
-       * @return The xboxGamertag.
-       */
-      java.lang.String getXboxGamertag();
-      /**
-       * <code>string _xbox_gamertag = 9;</code>
-       * @return The bytes for xboxGamertag.
-       */
-      com.google.protobuf.ByteString
-          getXboxGamertagBytes();
-
-      /**
-       * <code>string nickname = 14;</code>
-       * @return The nickname.
-       */
-      java.lang.String getNickname();
-      /**
-       * <code>string nickname = 14;</code>
-       * @return The bytes for nickname.
-       */
-      com.google.protobuf.ByteString
-          getNicknameBytes();
-
-      /**
-       * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
-       * @return A list containing the oFEHCJOPEIG.
-       */
-      java.util.List<java.lang.Integer> getOFEHCJOPEIGList();
-      /**
-       * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
-       * @return The count of oFEHCJOPEIG.
-       */
-      int getOFEHCJOPEIGCount();
-      /**
-       * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
-       * @param index The index of the element to return.
-       * @return The oFEHCJOPEIG at the given index.
-       */
-      int getOFEHCJOPEIG(int index);
-
-      /**
-       * <code>string online_id = 7;</code>
+       * <code>string online_id = 4;</code>
        * @return The onlineId.
        */
       java.lang.String getOnlineId();
       /**
-       * <code>string online_id = 7;</code>
+       * <code>string online_id = 4;</code>
        * @return The bytes for onlineId.
        */
       com.google.protobuf.ByteString
           getOnlineIdBytes();
 
       /**
-       * <code>uint32 uid = 12;</code>
-       * @return The uid.
+       * <code>.ProfilePicture profile_picture = 5;</code>
+       * @return Whether the profilePicture field is set.
        */
-      int getUid();
+      boolean hasProfilePicture();
+      /**
+       * <code>.ProfilePicture profile_picture = 5;</code>
+       * @return The profilePicture.
+       */
+      emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture();
+      /**
+       * <code>.ProfilePicture profile_picture = 5;</code>
+       */
+      emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder();
 
       /**
-       * <code>uint32 score = 3;</code>
+       * <code>string nickname = 7;</code>
+       * @return The nickname.
+       */
+      java.lang.String getNickname();
+      /**
+       * <code>string nickname = 7;</code>
+       * @return The bytes for nickname.
+       */
+      com.google.protobuf.ByteString
+          getNicknameBytes();
+
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> 
+          getCardListList();
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getCardList(int index);
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      int getCardListCount();
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
+          getCardListOrBuilderList();
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getCardListOrBuilder(
+          int index);
+
+      /**
+       * <code>uint32 score = 10;</code>
        * @return The score.
        */
       int getScore();
 
       /**
-       * <code>uint32 add_score = 1;</code>
+       * <code>uint32 add_score = 13;</code>
        * @return The addScore.
        */
       int getAddScore();
+
+      /**
+       * <code>uint32 uid = 14;</code>
+       * @return The uid.
+       */
+      int getUid();
+
+      /**
+       * <code>string _xbox_gamertag = 15;</code>
+       * @return The xboxGamertag.
+       */
+      java.lang.String getXboxGamertag();
+      /**
+       * <code>string _xbox_gamertag = 15;</code>
+       * @return The bytes for xboxGamertag.
+       */
+      com.google.protobuf.ByteString
+          getXboxGamertagBytes();
     }
     /**
-     * Protobuf type {@code _CooperateChallengeSettleInfo.JOPDICINNLJ}
+     * Protobuf type {@code _CooperateChallengeSettleInfo.SettleEntry}
      */
-    public static final class JOPDICINNLJ extends
+    public static final class SettleEntry extends
         com.google.protobuf.GeneratedMessage implements
-        // @@protoc_insertion_point(message_implements:_CooperateChallengeSettleInfo.JOPDICINNLJ)
-        JOPDICINNLJOrBuilder {
+        // @@protoc_insertion_point(message_implements:_CooperateChallengeSettleInfo.SettleEntry)
+        SettleEntryOrBuilder {
     private static final long serialVersionUID = 0L;
       static {
         com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
@@ -1124,219 +293,74 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
           /* minor= */ 36,
           /* patch= */ 2,
           /* suffix= */ "",
-          "JOPDICINNLJ");
+          "SettleEntry");
       }
-      // Use JOPDICINNLJ.newBuilder() to construct.
-      private JOPDICINNLJ(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+      // Use SettleEntry.newBuilder() to construct.
+      private SettleEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
         super(builder);
       }
-      private JOPDICINNLJ() {
+      private SettleEntry() {
+        aAAIONIAOCC_ = emptyIntList();
+        onlineId_ = "";
+        nickname_ = "";
         cardList_ = java.util.Collections.emptyList();
         XboxGamertag_ = "";
-        nickname_ = "";
-        oFEHCJOPEIG_ = emptyIntList();
-        onlineId_ = "";
       }
 
       public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_descriptor;
+        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_SettleEntry_descriptor;
       }
 
       @java.lang.Override
       public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_descriptor;
+        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_SettleEntry_descriptor;
       }
 
       @java.lang.Override
       protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
           internalGetFieldAccessorTable() {
-        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_fieldAccessorTable
+        return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_SettleEntry_fieldAccessorTable
             .ensureFieldAccessorsInitialized(
-                emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.class, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder.class);
+                emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.class, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder.class);
       }
 
       private int bitField0_;
-      public static final int PROFILE_PICTURE_FIELD_NUMBER = 2;
-      private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
-      /**
-       * <code>.ProfilePicture profile_picture = 2;</code>
-       * @return Whether the profilePicture field is set.
-       */
-      @java.lang.Override
-      public boolean hasProfilePicture() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.ProfilePicture profile_picture = 2;</code>
-       * @return The profilePicture.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture() {
-        return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
-      }
-      /**
-       * <code>.ProfilePicture profile_picture = 2;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
-        return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
-      }
-
-      public static final int CARD_LIST_FIELD_NUMBER = 11;
+      public static final int AAAIONIAOCC_FIELD_NUMBER = 3;
       @SuppressWarnings("serial")
-      private java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> cardList_;
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      @java.lang.Override
-      public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getCardListList() {
-        return cardList_;
-      }
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      @java.lang.Override
-      public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
-          getCardListOrBuilderList() {
-        return cardList_;
-      }
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      @java.lang.Override
-      public int getCardListCount() {
-        return cardList_.size();
-      }
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getCardList(int index) {
-        return cardList_.get(index);
-      }
-      /**
-       * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getCardListOrBuilder(
-          int index) {
-        return cardList_.get(index);
-      }
-
-      public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 9;
-      @SuppressWarnings("serial")
-      private volatile java.lang.Object XboxGamertag_ = "";
-      /**
-       * <code>string _xbox_gamertag = 9;</code>
-       * @return The xboxGamertag.
-       */
-      @java.lang.Override
-      public java.lang.String getXboxGamertag() {
-        java.lang.Object ref = XboxGamertag_;
-        if (ref instanceof java.lang.String) {
-          return (java.lang.String) ref;
-        } else {
-          com.google.protobuf.ByteString bs = 
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          XboxGamertag_ = s;
-          return s;
-        }
-      }
-      /**
-       * <code>string _xbox_gamertag = 9;</code>
-       * @return The bytes for xboxGamertag.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString
-          getXboxGamertagBytes() {
-        java.lang.Object ref = XboxGamertag_;
-        if (ref instanceof java.lang.String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          XboxGamertag_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-
-      public static final int NICKNAME_FIELD_NUMBER = 14;
-      @SuppressWarnings("serial")
-      private volatile java.lang.Object nickname_ = "";
-      /**
-       * <code>string nickname = 14;</code>
-       * @return The nickname.
-       */
-      @java.lang.Override
-      public java.lang.String getNickname() {
-        java.lang.Object ref = nickname_;
-        if (ref instanceof java.lang.String) {
-          return (java.lang.String) ref;
-        } else {
-          com.google.protobuf.ByteString bs = 
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          nickname_ = s;
-          return s;
-        }
-      }
-      /**
-       * <code>string nickname = 14;</code>
-       * @return The bytes for nickname.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString
-          getNicknameBytes() {
-        java.lang.Object ref = nickname_;
-        if (ref instanceof java.lang.String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          nickname_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-
-      public static final int OFEHCJOPEIG_FIELD_NUMBER = 10;
-      @SuppressWarnings("serial")
-      private com.google.protobuf.Internal.IntList oFEHCJOPEIG_ =
+      private com.google.protobuf.Internal.IntList aAAIONIAOCC_ =
           emptyIntList();
       /**
-       * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
-       * @return A list containing the oFEHCJOPEIG.
+       * <code>repeated uint32 AAAIONIAOCC = 3;</code>
+       * @return A list containing the aAAIONIAOCC.
        */
       @java.lang.Override
       public java.util.List<java.lang.Integer>
-          getOFEHCJOPEIGList() {
-        return oFEHCJOPEIG_;
+          getAAAIONIAOCCList() {
+        return aAAIONIAOCC_;
       }
       /**
-       * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
-       * @return The count of oFEHCJOPEIG.
+       * <code>repeated uint32 AAAIONIAOCC = 3;</code>
+       * @return The count of aAAIONIAOCC.
        */
-      public int getOFEHCJOPEIGCount() {
-        return oFEHCJOPEIG_.size();
+      public int getAAAIONIAOCCCount() {
+        return aAAIONIAOCC_.size();
       }
       /**
-       * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
+       * <code>repeated uint32 AAAIONIAOCC = 3;</code>
        * @param index The index of the element to return.
-       * @return The oFEHCJOPEIG at the given index.
+       * @return The aAAIONIAOCC at the given index.
        */
-      public int getOFEHCJOPEIG(int index) {
-        return oFEHCJOPEIG_.getInt(index);
+      public int getAAAIONIAOCC(int index) {
+        return aAAIONIAOCC_.getInt(index);
       }
-      private int oFEHCJOPEIGMemoizedSerializedSize = -1;
+      private int aAAIONIAOCCMemoizedSerializedSize = -1;
 
-      public static final int ONLINE_ID_FIELD_NUMBER = 7;
+      public static final int ONLINE_ID_FIELD_NUMBER = 4;
       @SuppressWarnings("serial")
       private volatile java.lang.Object onlineId_ = "";
       /**
-       * <code>string online_id = 7;</code>
+       * <code>string online_id = 4;</code>
        * @return The onlineId.
        */
       @java.lang.Override
@@ -1353,7 +377,7 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>string online_id = 7;</code>
+       * <code>string online_id = 4;</code>
        * @return The bytes for onlineId.
        */
       @java.lang.Override
@@ -1371,21 +395,116 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
       }
 
-      public static final int UID_FIELD_NUMBER = 12;
-      private int uid_ = 0;
+      public static final int PROFILE_PICTURE_FIELD_NUMBER = 5;
+      private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
       /**
-       * <code>uint32 uid = 12;</code>
-       * @return The uid.
+       * <code>.ProfilePicture profile_picture = 5;</code>
+       * @return Whether the profilePicture field is set.
        */
       @java.lang.Override
-      public int getUid() {
-        return uid_;
+      public boolean hasProfilePicture() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.ProfilePicture profile_picture = 5;</code>
+       * @return The profilePicture.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture() {
+        return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
+      }
+      /**
+       * <code>.ProfilePicture profile_picture = 5;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
+        return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
       }
 
-      public static final int SCORE_FIELD_NUMBER = 3;
+      public static final int NICKNAME_FIELD_NUMBER = 7;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object nickname_ = "";
+      /**
+       * <code>string nickname = 7;</code>
+       * @return The nickname.
+       */
+      @java.lang.Override
+      public java.lang.String getNickname() {
+        java.lang.Object ref = nickname_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          nickname_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string nickname = 7;</code>
+       * @return The bytes for nickname.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getNicknameBytes() {
+        java.lang.Object ref = nickname_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          nickname_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int CARD_LIST_FIELD_NUMBER = 8;
+      @SuppressWarnings("serial")
+      private java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> cardList_;
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getCardListList() {
+        return cardList_;
+      }
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
+          getCardListOrBuilderList() {
+        return cardList_;
+      }
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      @java.lang.Override
+      public int getCardListCount() {
+        return cardList_.size();
+      }
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getCardList(int index) {
+        return cardList_.get(index);
+      }
+      /**
+       * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getCardListOrBuilder(
+          int index) {
+        return cardList_.get(index);
+      }
+
+      public static final int SCORE_FIELD_NUMBER = 10;
       private int score_ = 0;
       /**
-       * <code>uint32 score = 3;</code>
+       * <code>uint32 score = 10;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -1393,15 +512,65 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return score_;
       }
 
-      public static final int ADD_SCORE_FIELD_NUMBER = 1;
+      public static final int ADD_SCORE_FIELD_NUMBER = 13;
       private int addScore_ = 0;
       /**
-       * <code>uint32 add_score = 1;</code>
+       * <code>uint32 add_score = 13;</code>
        * @return The addScore.
        */
       @java.lang.Override
       public int getAddScore() {
         return addScore_;
+      }
+
+      public static final int UID_FIELD_NUMBER = 14;
+      private int uid_ = 0;
+      /**
+       * <code>uint32 uid = 14;</code>
+       * @return The uid.
+       */
+      @java.lang.Override
+      public int getUid() {
+        return uid_;
+      }
+
+      public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 15;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object XboxGamertag_ = "";
+      /**
+       * <code>string _xbox_gamertag = 15;</code>
+       * @return The xboxGamertag.
+       */
+      @java.lang.Override
+      public java.lang.String getXboxGamertag() {
+        java.lang.Object ref = XboxGamertag_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          XboxGamertag_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string _xbox_gamertag = 15;</code>
+       * @return The bytes for xboxGamertag.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getXboxGamertagBytes() {
+        java.lang.Object ref = XboxGamertag_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          XboxGamertag_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
       }
 
       private byte memoizedIsInitialized = -1;
@@ -1419,72 +588,64 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         getSerializedSize();
-        if (addScore_ != 0) {
-          output.writeUInt32(1, addScore_);
+        if (getAAAIONIAOCCList().size() > 0) {
+          output.writeUInt32NoTag(26);
+          output.writeUInt32NoTag(aAAIONIAOCCMemoizedSerializedSize);
         }
-        if (((bitField0_ & 0x00000001) != 0)) {
-          output.writeMessage(2, getProfilePicture());
-        }
-        if (score_ != 0) {
-          output.writeUInt32(3, score_);
+        for (int i = 0; i < aAAIONIAOCC_.size(); i++) {
+          output.writeUInt32NoTag(aAAIONIAOCC_.getInt(i));
         }
         if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
-          com.google.protobuf.GeneratedMessage.writeString(output, 7, onlineId_);
+          com.google.protobuf.GeneratedMessage.writeString(output, 4, onlineId_);
         }
-        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
-          com.google.protobuf.GeneratedMessage.writeString(output, 9, XboxGamertag_);
-        }
-        if (getOFEHCJOPEIGList().size() > 0) {
-          output.writeUInt32NoTag(82);
-          output.writeUInt32NoTag(oFEHCJOPEIGMemoizedSerializedSize);
-        }
-        for (int i = 0; i < oFEHCJOPEIG_.size(); i++) {
-          output.writeUInt32NoTag(oFEHCJOPEIG_.getInt(i));
-        }
-        for (int i = 0; i < cardList_.size(); i++) {
-          output.writeMessage(11, cardList_.get(i));
-        }
-        if (uid_ != 0) {
-          output.writeUInt32(12, uid_);
+        if (((bitField0_ & 0x00000001) != 0)) {
+          output.writeMessage(5, getProfilePicture());
         }
         if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-          com.google.protobuf.GeneratedMessage.writeString(output, 14, nickname_);
+          com.google.protobuf.GeneratedMessage.writeString(output, 7, nickname_);
+        }
+        for (int i = 0; i < cardList_.size(); i++) {
+          output.writeMessage(8, cardList_.get(i));
+        }
+        if (score_ != 0) {
+          output.writeUInt32(10, score_);
+        }
+        if (addScore_ != 0) {
+          output.writeUInt32(13, addScore_);
+        }
+        if (uid_ != 0) {
+          output.writeUInt32(14, uid_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
+          com.google.protobuf.GeneratedMessage.writeString(output, 15, XboxGamertag_);
         }
         getUnknownFields().writeTo(output);
       }
       private int computeSerializedSize_0() {
         int size = 0;
-        if (addScore_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(1, addScore_);
-        }
-        if (((bitField0_ & 0x00000001) != 0)) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(2, getProfilePicture());
-        }
-        if (score_ != 0) {
-          size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(3, score_);
-        }
-        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
-          size += com.google.protobuf.GeneratedMessage.computeStringSize(7, onlineId_);
-        }
-        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
-          size += com.google.protobuf.GeneratedMessage.computeStringSize(9, XboxGamertag_);
-        }
         {
           int dataSize = 0;
-          for (int i = 0; i < oFEHCJOPEIG_.size(); i++) {
+          for (int i = 0; i < aAAIONIAOCC_.size(); i++) {
             dataSize += com.google.protobuf.CodedOutputStream
-              .computeUInt32SizeNoTag(oFEHCJOPEIG_.getInt(i));
+              .computeUInt32SizeNoTag(aAAIONIAOCC_.getInt(i));
           }
           size += dataSize;
-          if (!getOFEHCJOPEIGList().isEmpty()) {
+          if (!getAAAIONIAOCCList().isEmpty()) {
             size += 1;
             size += com.google.protobuf.CodedOutputStream
                 .computeInt32SizeNoTag(dataSize);
           }
-          oFEHCJOPEIGMemoizedSerializedSize = dataSize;
+          aAAIONIAOCCMemoizedSerializedSize = dataSize;
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(4, onlineId_);
+        }
+        if (((bitField0_ & 0x00000001) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(5, getProfilePicture());
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(7, nickname_);
         }
 
             {
@@ -1495,12 +656,20 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
               }
               size += 1 * count;
             }
+        if (score_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(10, score_);
+        }
+        if (addScore_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(13, addScore_);
+        }
         if (uid_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(12, uid_);
+            .computeUInt32Size(14, uid_);
         }
-        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-          size += com.google.protobuf.GeneratedMessage.computeStringSize(14, nickname_);
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(XboxGamertag_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(15, XboxGamertag_);
         }
         return size;
       }
@@ -1521,32 +690,32 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         if (obj == this) {
          return true;
         }
-        if (!(obj instanceof emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ)) {
+        if (!(obj instanceof emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry)) {
           return super.equals(obj);
         }
-        emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ other = (emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ) obj;
+        emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry other = (emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry) obj;
 
+        if (!getAAAIONIAOCCList()
+            .equals(other.getAAAIONIAOCCList())) return false;
+        if (!getOnlineId()
+            .equals(other.getOnlineId())) return false;
         if (hasProfilePicture() != other.hasProfilePicture()) return false;
         if (hasProfilePicture()) {
           if (!getProfilePicture()
               .equals(other.getProfilePicture())) return false;
         }
-        if (!getCardListList()
-            .equals(other.getCardListList())) return false;
-        if (!getXboxGamertag()
-            .equals(other.getXboxGamertag())) return false;
         if (!getNickname()
             .equals(other.getNickname())) return false;
-        if (!getOFEHCJOPEIGList()
-            .equals(other.getOFEHCJOPEIGList())) return false;
-        if (!getOnlineId()
-            .equals(other.getOnlineId())) return false;
-        if (getUid()
-            != other.getUid()) return false;
+        if (!getCardListList()
+            .equals(other.getCardListList())) return false;
         if (getScore()
             != other.getScore()) return false;
         if (getAddScore()
             != other.getAddScore()) return false;
+        if (getUid()
+            != other.getUid()) return false;
+        if (!getXboxGamertag()
+            .equals(other.getXboxGamertag())) return false;
         if (!getUnknownFields().equals(other.getUnknownFields())) return false;
         return true;
       }
@@ -1558,73 +727,73 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
         int hash = 41;
         hash = (19 * hash) + getDescriptor().hashCode();
+        if (getAAAIONIAOCCCount() > 0) {
+          hash = (37 * hash) + AAAIONIAOCC_FIELD_NUMBER;
+          hash = (53 * hash) + getAAAIONIAOCCList().hashCode();
+        }
+        hash = (37 * hash) + ONLINE_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getOnlineId().hashCode();
         if (hasProfilePicture()) {
           hash = (37 * hash) + PROFILE_PICTURE_FIELD_NUMBER;
           hash = (53 * hash) + getProfilePicture().hashCode();
         }
+        hash = (37 * hash) + NICKNAME_FIELD_NUMBER;
+        hash = (53 * hash) + getNickname().hashCode();
         if (getCardListCount() > 0) {
           hash = (37 * hash) + CARD_LIST_FIELD_NUMBER;
           hash = (53 * hash) + getCardListList().hashCode();
         }
-        hash = (37 * hash) + _XBOX_GAMERTAG_FIELD_NUMBER;
-        hash = (53 * hash) + getXboxGamertag().hashCode();
-        hash = (37 * hash) + NICKNAME_FIELD_NUMBER;
-        hash = (53 * hash) + getNickname().hashCode();
-        if (getOFEHCJOPEIGCount() > 0) {
-          hash = (37 * hash) + OFEHCJOPEIG_FIELD_NUMBER;
-          hash = (53 * hash) + getOFEHCJOPEIGList().hashCode();
-        }
-        hash = (37 * hash) + ONLINE_ID_FIELD_NUMBER;
-        hash = (53 * hash) + getOnlineId().hashCode();
-        hash = (37 * hash) + UID_FIELD_NUMBER;
-        hash = (53 * hash) + getUid();
         hash = (37 * hash) + SCORE_FIELD_NUMBER;
         hash = (53 * hash) + getScore();
         hash = (37 * hash) + ADD_SCORE_FIELD_NUMBER;
         hash = (53 * hash) + getAddScore();
+        hash = (37 * hash) + UID_FIELD_NUMBER;
+        hash = (53 * hash) + getUid();
+        hash = (37 * hash) + _XBOX_GAMERTAG_FIELD_NUMBER;
+        hash = (53 * hash) + getXboxGamertag().hashCode();
         hash = (29 * hash) + getUnknownFields().hashCode();
         memoizedHashCode = hash;
         return hash;
       }
 
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(
           java.nio.ByteBuffer data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(
           java.nio.ByteBuffer data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(
           com.google.protobuf.ByteString data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(
           com.google.protobuf.ByteString data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(byte[] data)
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(byte[] data)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data);
       }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(
           byte[] data,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws com.google.protobuf.InvalidProtocolBufferException {
         return PARSER.parseFrom(data, extensionRegistry);
       }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(java.io.InputStream input)
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(java.io.InputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessage
             .parseWithIOException(PARSER, input);
       }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(
           java.io.InputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
@@ -1632,26 +801,26 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
             .parseWithIOException(PARSER, input, extensionRegistry);
       }
 
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseDelimitedFrom(java.io.InputStream input)
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseDelimitedFrom(java.io.InputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessage
             .parseDelimitedWithIOException(PARSER, input);
       }
 
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseDelimitedFrom(
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseDelimitedFrom(
           java.io.InputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessage
             .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
       }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(
           com.google.protobuf.CodedInputStream input)
           throws java.io.IOException {
         return com.google.protobuf.GeneratedMessage
             .parseWithIOException(PARSER, input);
       }
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ parseFrom(
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry parseFrom(
           com.google.protobuf.CodedInputStream input,
           com.google.protobuf.ExtensionRegistryLite extensionRegistry)
           throws java.io.IOException {
@@ -1664,7 +833,7 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       public static Builder newBuilder() {
         return DEFAULT_INSTANCE.toBuilder();
       }
-      public static Builder newBuilder(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ prototype) {
+      public static Builder newBuilder(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry prototype) {
         return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
       }
       @java.lang.Override
@@ -1680,26 +849,26 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return builder;
       }
       /**
-       * Protobuf type {@code _CooperateChallengeSettleInfo.JOPDICINNLJ}
+       * Protobuf type {@code _CooperateChallengeSettleInfo.SettleEntry}
        */
       public static final class Builder extends
           com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-          // @@protoc_insertion_point(builder_implements:_CooperateChallengeSettleInfo.JOPDICINNLJ)
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder {
+          // @@protoc_insertion_point(builder_implements:_CooperateChallengeSettleInfo.SettleEntry)
+          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder {
         public static final com.google.protobuf.Descriptors.Descriptor
             getDescriptor() {
-          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_descriptor;
+          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_SettleEntry_descriptor;
         }
 
         @java.lang.Override
         protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
             internalGetFieldAccessorTable() {
-          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_fieldAccessorTable
+          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_SettleEntry_fieldAccessorTable
               .ensureFieldAccessorsInitialized(
-                  emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.class, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder.class);
+                  emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.class, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder.class);
         }
 
-        // Construct using emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.newBuilder()
+        // Construct using emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.newBuilder()
         private Builder() {
           maybeForceBuilderInitialization();
         }
@@ -1720,42 +889,42 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         public Builder clear() {
           super.clear();
           bitField0_ = 0;
+          aAAIONIAOCC_ = emptyIntList();
+          onlineId_ = "";
           profilePicture_ = null;
           if (profilePictureBuilder_ != null) {
             profilePictureBuilder_.dispose();
             profilePictureBuilder_ = null;
           }
+          nickname_ = "";
           if (cardListBuilder_ == null) {
             cardList_ = java.util.Collections.emptyList();
           } else {
             cardList_ = null;
             cardListBuilder_.clear();
           }
-          bitField0_ = (bitField0_ & ~0x00000002);
-          XboxGamertag_ = "";
-          nickname_ = "";
-          oFEHCJOPEIG_ = emptyIntList();
-          onlineId_ = "";
-          uid_ = 0;
+          bitField0_ = (bitField0_ & ~0x00000010);
           score_ = 0;
           addScore_ = 0;
+          uid_ = 0;
+          XboxGamertag_ = "";
           return this;
         }
 
         @java.lang.Override
         public com.google.protobuf.Descriptors.Descriptor
             getDescriptorForType() {
-          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_descriptor;
+          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo.internal_static__CooperateChallengeSettleInfo_SettleEntry_descriptor;
         }
 
         @java.lang.Override
-        public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ getDefaultInstanceForType() {
-          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.getDefaultInstance();
+        public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.getDefaultInstance();
         }
 
         @java.lang.Override
-        public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ build() {
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ result = buildPartial();
+        public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry build() {
+          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry result = buildPartial();
           if (!result.isInitialized()) {
             throw newUninitializedMessageException(result);
           }
@@ -1763,19 +932,19 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
 
         @java.lang.Override
-        public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ buildPartial() {
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ result = new emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ(this);
+        public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry buildPartial() {
+          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry result = new emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry(this);
           buildPartialRepeatedFields(result);
           if (bitField0_ != 0) { buildPartial0(result); }
           onBuilt();
           return result;
         }
 
-        private void buildPartialRepeatedFields(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ result) {
+        private void buildPartialRepeatedFields(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry result) {
           if (cardListBuilder_ == null) {
-            if (((bitField0_ & 0x00000002) != 0)) {
+            if (((bitField0_ & 0x00000010) != 0)) {
               cardList_ = java.util.Collections.unmodifiableList(cardList_);
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000010);
             }
             result.cardList_ = cardList_;
           } else {
@@ -1783,60 +952,81 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
           }
         }
 
-        private void buildPartial0(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ result) {
+        private void buildPartial0(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry result) {
           int from_bitField0_ = bitField0_;
-          int to_bitField0_ = 0;
           if (((from_bitField0_ & 0x00000001) != 0)) {
+            aAAIONIAOCC_.makeImmutable();
+            result.aAAIONIAOCC_ = aAAIONIAOCC_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.onlineId_ = onlineId_;
+          }
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000004) != 0)) {
             result.profilePicture_ = profilePictureBuilder_ == null
                 ? profilePicture_
                 : profilePictureBuilder_.build();
             to_bitField0_ |= 0x00000001;
           }
-          if (((from_bitField0_ & 0x00000004) != 0)) {
-            result.XboxGamertag_ = XboxGamertag_;
-          }
           if (((from_bitField0_ & 0x00000008) != 0)) {
             result.nickname_ = nickname_;
           }
-          if (((from_bitField0_ & 0x00000010) != 0)) {
-            oFEHCJOPEIG_.makeImmutable();
-            result.oFEHCJOPEIG_ = oFEHCJOPEIG_;
-          }
           if (((from_bitField0_ & 0x00000020) != 0)) {
-            result.onlineId_ = onlineId_;
-          }
-          if (((from_bitField0_ & 0x00000040) != 0)) {
-            result.uid_ = uid_;
-          }
-          if (((from_bitField0_ & 0x00000080) != 0)) {
             result.score_ = score_;
           }
-          if (((from_bitField0_ & 0x00000100) != 0)) {
+          if (((from_bitField0_ & 0x00000040) != 0)) {
             result.addScore_ = addScore_;
+          }
+          if (((from_bitField0_ & 0x00000080) != 0)) {
+            result.uid_ = uid_;
+          }
+          if (((from_bitField0_ & 0x00000100) != 0)) {
+            result.XboxGamertag_ = XboxGamertag_;
           }
           result.bitField0_ |= to_bitField0_;
         }
 
         @java.lang.Override
         public Builder mergeFrom(com.google.protobuf.Message other) {
-          if (other instanceof emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ) {
-            return mergeFrom((emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ)other);
+          if (other instanceof emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry)other);
           } else {
             super.mergeFrom(other);
             return this;
           }
         }
 
-        public Builder mergeFrom(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ other) {
-          if (other == emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.getDefaultInstance()) return this;
+        public Builder mergeFrom(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry other) {
+          if (other == emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.getDefaultInstance()) return this;
+          if (!other.aAAIONIAOCC_.isEmpty()) {
+            if (aAAIONIAOCC_.isEmpty()) {
+              aAAIONIAOCC_ = other.aAAIONIAOCC_;
+              aAAIONIAOCC_.makeImmutable();
+              bitField0_ |= 0x00000001;
+            } else {
+              ensureAAAIONIAOCCIsMutable();
+              aAAIONIAOCC_.addAll(other.aAAIONIAOCC_);
+            }
+            onChanged();
+          }
+          if (!other.getOnlineId().isEmpty()) {
+            onlineId_ = other.onlineId_;
+            bitField0_ |= 0x00000002;
+            onChanged();
+          }
           if (other.hasProfilePicture()) {
             mergeProfilePicture(other.getProfilePicture());
+          }
+          if (!other.getNickname().isEmpty()) {
+            nickname_ = other.nickname_;
+            bitField0_ |= 0x00000008;
+            onChanged();
           }
           if (cardListBuilder_ == null) {
             if (!other.cardList_.isEmpty()) {
               if (cardList_.isEmpty()) {
                 cardList_ = other.cardList_;
-                bitField0_ = (bitField0_ & ~0x00000002);
+                bitField0_ = (bitField0_ & ~0x00000010);
               } else {
                 ensureCardListIsMutable();
                 cardList_.addAll(other.cardList_);
@@ -1849,7 +1039,7 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
                 cardListBuilder_.dispose();
                 cardListBuilder_ = null;
                 cardList_ = other.cardList_;
-                bitField0_ = (bitField0_ & ~0x00000002);
+                bitField0_ = (bitField0_ & ~0x00000010);
                 cardListBuilder_ = 
                   com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                      internalGetCardListFieldBuilder() : null;
@@ -1858,40 +1048,19 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
               }
             }
           }
-          if (!other.getXboxGamertag().isEmpty()) {
-            XboxGamertag_ = other.XboxGamertag_;
-            bitField0_ |= 0x00000004;
-            onChanged();
-          }
-          if (!other.getNickname().isEmpty()) {
-            nickname_ = other.nickname_;
-            bitField0_ |= 0x00000008;
-            onChanged();
-          }
-          if (!other.oFEHCJOPEIG_.isEmpty()) {
-            if (oFEHCJOPEIG_.isEmpty()) {
-              oFEHCJOPEIG_ = other.oFEHCJOPEIG_;
-              oFEHCJOPEIG_.makeImmutable();
-              bitField0_ |= 0x00000010;
-            } else {
-              ensureOFEHCJOPEIGIsMutable();
-              oFEHCJOPEIG_.addAll(other.oFEHCJOPEIG_);
-            }
-            onChanged();
-          }
-          if (!other.getOnlineId().isEmpty()) {
-            onlineId_ = other.onlineId_;
-            bitField0_ |= 0x00000020;
-            onChanged();
-          }
-          if (other.getUid() != 0) {
-            setUid(other.getUid());
-          }
           if (other.getScore() != 0) {
             setScore(other.getScore());
           }
           if (other.getAddScore() != 0) {
             setAddScore(other.getAddScore());
+          }
+          if (other.getUid() != 0) {
+            setUid(other.getUid());
+          }
+          if (!other.getXboxGamertag().isEmpty()) {
+            XboxGamertag_ = other.XboxGamertag_;
+            bitField0_ |= 0x00000100;
+            onChanged();
           }
           this.mergeUnknownFields(other.getUnknownFields());
           onChanged();
@@ -1917,50 +1086,40 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
                 case 0:
                   done = true;
                   break;
-                case 8: {
-                  addScore_ = input.readUInt32();
-                  bitField0_ |= 0x00000100;
-                  break;
-                } // case 8
-                case 18: {
-                  input.readMessage(
-                      internalGetProfilePictureFieldBuilder().getBuilder(),
-                      extensionRegistry);
-                  bitField0_ |= 0x00000001;
-                  break;
-                } // case 18
                 case 24: {
-                  score_ = input.readUInt32();
-                  bitField0_ |= 0x00000080;
+                  int v = input.readUInt32();
+                  ensureAAAIONIAOCCIsMutable();
+                  aAAIONIAOCC_.addInt(v);
                   break;
                 } // case 24
-                case 58: {
-                  onlineId_ = input.readStringRequireUtf8();
-                  bitField0_ |= 0x00000020;
-                  break;
-                } // case 58
-                case 74: {
-                  XboxGamertag_ = input.readStringRequireUtf8();
-                  bitField0_ |= 0x00000004;
-                  break;
-                } // case 74
-                case 80: {
-                  int v = input.readUInt32();
-                  ensureOFEHCJOPEIGIsMutable();
-                  oFEHCJOPEIG_.addInt(v);
-                  break;
-                } // case 80
-                case 82: {
+                case 26: {
                   int length = input.readRawVarint32();
                   int limit = input.pushLimit(length);
-                  ensureOFEHCJOPEIGIsMutable();
+                  ensureAAAIONIAOCCIsMutable();
                   while (input.getBytesUntilLimit() > 0) {
-                    oFEHCJOPEIG_.addInt(input.readUInt32());
+                    aAAIONIAOCC_.addInt(input.readUInt32());
                   }
                   input.popLimit(limit);
                   break;
-                } // case 82
-                case 90: {
+                } // case 26
+                case 34: {
+                  onlineId_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 34
+                case 42: {
+                  input.readMessage(
+                      internalGetProfilePictureFieldBuilder().getBuilder(),
+                      extensionRegistry);
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 42
+                case 58: {
+                  nickname_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 58
+                case 66: {
                   emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo m =
                       input.readMessage(
                           emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.parser(),
@@ -1972,17 +1131,27 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
                     cardListBuilder_.addMessage(m);
                   }
                   break;
-                } // case 90
-                case 96: {
-                  uid_ = input.readUInt32();
+                } // case 66
+                case 80: {
+                  score_ = input.readUInt32();
+                  bitField0_ |= 0x00000020;
+                  break;
+                } // case 80
+                case 104: {
+                  addScore_ = input.readUInt32();
                   bitField0_ |= 0x00000040;
                   break;
-                } // case 96
-                case 114: {
-                  nickname_ = input.readStringRequireUtf8();
-                  bitField0_ |= 0x00000008;
+                } // case 104
+                case 112: {
+                  uid_ = input.readUInt32();
+                  bitField0_ |= 0x00000080;
                   break;
-                } // case 114
+                } // case 112
+                case 122: {
+                  XboxGamertag_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00000100;
+                  break;
+                } // case 122
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -2000,590 +1169,93 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
         private int bitField0_;
 
-        private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
-        private com.google.protobuf.SingleFieldBuilder<
-            emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> profilePictureBuilder_;
-        /**
-         * <code>.ProfilePicture profile_picture = 2;</code>
-         * @return Whether the profilePicture field is set.
-         */
-        public boolean hasProfilePicture() {
-          return ((bitField0_ & 0x00000001) != 0);
-        }
-        /**
-         * <code>.ProfilePicture profile_picture = 2;</code>
-         * @return The profilePicture.
-         */
-        public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture() {
-          if (profilePictureBuilder_ == null) {
-            return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
-          } else {
-            return profilePictureBuilder_.getMessage();
-          }
-        }
-        /**
-         * <code>.ProfilePicture profile_picture = 2;</code>
-         */
-        public Builder setProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
-          if (profilePictureBuilder_ == null) {
-            java.util.Objects.requireNonNull(value);
-            profilePicture_ = value;
-          } else {
-            profilePictureBuilder_.setMessage(value);
+        private com.google.protobuf.Internal.IntList aAAIONIAOCC_ = emptyIntList();
+        private void ensureAAAIONIAOCCIsMutable() {
+          if (!aAAIONIAOCC_.isModifiable()) {
+            aAAIONIAOCC_ = makeMutableCopy(aAAIONIAOCC_);
           }
           bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
         }
         /**
-         * <code>.ProfilePicture profile_picture = 2;</code>
-         */
-        public Builder setProfilePicture(
-            emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder builderForValue) {
-          if (profilePictureBuilder_ == null) {
-            profilePicture_ = builderForValue.build();
-          } else {
-            profilePictureBuilder_.setMessage(builderForValue.build());
-          }
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>.ProfilePicture profile_picture = 2;</code>
-         */
-        public Builder mergeProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
-          if (profilePictureBuilder_ == null) {
-            if (((bitField0_ & 0x00000001) != 0) &&
-              profilePicture_ != null &&
-              profilePicture_ != emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance()) {
-              getProfilePictureBuilder().mergeFrom(value);
-            } else {
-              profilePicture_ = value;
-            }
-          } else {
-            profilePictureBuilder_.mergeFrom(value);
-          }
-          if (profilePicture_ != null) {
-            bitField0_ |= 0x00000001;
-            onChanged();
-          }
-          return this;
-        }
-        /**
-         * <code>.ProfilePicture profile_picture = 2;</code>
-         */
-        public Builder clearProfilePicture() {
-          bitField0_ = (bitField0_ & ~0x00000001);
-          profilePicture_ = null;
-          if (profilePictureBuilder_ != null) {
-            profilePictureBuilder_.dispose();
-            profilePictureBuilder_ = null;
-          }
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>.ProfilePicture profile_picture = 2;</code>
-         */
-        public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder getProfilePictureBuilder() {
-          bitField0_ |= 0x00000001;
-          onChanged();
-          return internalGetProfilePictureFieldBuilder().getBuilder();
-        }
-        /**
-         * <code>.ProfilePicture profile_picture = 2;</code>
-         */
-        public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
-          if (profilePictureBuilder_ != null) {
-            return profilePictureBuilder_.getMessageOrBuilder();
-          } else {
-            return profilePicture_ == null ?
-                emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
-          }
-        }
-        /**
-         * <code>.ProfilePicture profile_picture = 2;</code>
-         */
-        private com.google.protobuf.SingleFieldBuilder<
-            emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> 
-            internalGetProfilePictureFieldBuilder() {
-          if (profilePictureBuilder_ == null) {
-            profilePictureBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-                emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder>(
-                    getProfilePicture(),
-                    getParentForChildren(),
-                    isClean());
-            profilePicture_ = null;
-          }
-          return profilePictureBuilder_;
-        }
-
-        private java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> cardList_ =
-          java.util.Collections.emptyList();
-        private void ensureCardListIsMutable() {
-          if (!((bitField0_ & 0x00000002) != 0)) {
-            cardList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo>(cardList_);
-            bitField0_ |= 0x00000002;
-           }
-        }
-
-        private com.google.protobuf.RepeatedFieldBuilder<
-            emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> cardListBuilder_;
-
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getCardListList() {
-          if (cardListBuilder_ == null) {
-            return java.util.Collections.unmodifiableList(cardList_);
-          } else {
-            return cardListBuilder_.getMessageList();
-          }
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public int getCardListCount() {
-          if (cardListBuilder_ == null) {
-            return cardList_.size();
-          } else {
-            return cardListBuilder_.getCount();
-          }
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getCardList(int index) {
-          if (cardListBuilder_ == null) {
-            return cardList_.get(index);
-          } else {
-            return cardListBuilder_.getMessage(index);
-          }
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public Builder setCardList(
-            int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
-          if (cardListBuilder_ == null) {
-            java.util.Objects.requireNonNull(value);
-            ensureCardListIsMutable();
-            cardList_.set(index, value);
-            onChanged();
-          } else {
-            cardListBuilder_.setMessage(index, value);
-          }
-          return this;
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public Builder setCardList(
-            int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
-          if (cardListBuilder_ == null) {
-            ensureCardListIsMutable();
-            cardList_.set(index, builderForValue.build());
-            onChanged();
-          } else {
-            cardListBuilder_.setMessage(index, builderForValue.build());
-          }
-          return this;
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public Builder addCardList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
-          if (cardListBuilder_ == null) {
-            java.util.Objects.requireNonNull(value);
-            ensureCardListIsMutable();
-            cardList_.add(value);
-            onChanged();
-          } else {
-            cardListBuilder_.addMessage(value);
-          }
-          return this;
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public Builder addCardList(
-            int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
-          if (cardListBuilder_ == null) {
-            java.util.Objects.requireNonNull(value);
-            ensureCardListIsMutable();
-            cardList_.add(index, value);
-            onChanged();
-          } else {
-            cardListBuilder_.addMessage(index, value);
-          }
-          return this;
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public Builder addCardList(
-            emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
-          if (cardListBuilder_ == null) {
-            ensureCardListIsMutable();
-            cardList_.add(builderForValue.build());
-            onChanged();
-          } else {
-            cardListBuilder_.addMessage(builderForValue.build());
-          }
-          return this;
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public Builder addCardList(
-            int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
-          if (cardListBuilder_ == null) {
-            ensureCardListIsMutable();
-            cardList_.add(index, builderForValue.build());
-            onChanged();
-          } else {
-            cardListBuilder_.addMessage(index, builderForValue.build());
-          }
-          return this;
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public Builder addAllCardList(
-            java.lang.Iterable<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> values) {
-          if (cardListBuilder_ == null) {
-            ensureCardListIsMutable();
-            com.google.protobuf.AbstractMessageLite.Builder.addAll(
-                values, cardList_);
-            onChanged();
-          } else {
-            cardListBuilder_.addAllMessages(values);
-          }
-          return this;
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public Builder clearCardList() {
-          if (cardListBuilder_ == null) {
-            cardList_ = java.util.Collections.emptyList();
-            bitField0_ = (bitField0_ & ~0x00000002);
-            onChanged();
-          } else {
-            cardListBuilder_.clear();
-          }
-          return this;
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public Builder removeCardList(int index) {
-          if (cardListBuilder_ == null) {
-            ensureCardListIsMutable();
-            cardList_.remove(index);
-            onChanged();
-          } else {
-            cardListBuilder_.remove(index);
-          }
-          return this;
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder getCardListBuilder(
-            int index) {
-          return internalGetCardListFieldBuilder().getBuilder(index);
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getCardListOrBuilder(
-            int index) {
-          if (cardListBuilder_ == null) {
-            return cardList_.get(index);  } else {
-            return cardListBuilder_.getMessageOrBuilder(index);
-          }
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
-             getCardListOrBuilderList() {
-          if (cardListBuilder_ != null) {
-            return cardListBuilder_.getMessageOrBuilderList();
-          } else {
-            return java.util.Collections.unmodifiableList(cardList_);
-          }
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addCardListBuilder() {
-          return internalGetCardListFieldBuilder().addBuilder(
-              emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addCardListBuilder(
-            int index) {
-          return internalGetCardListFieldBuilder().addBuilder(
-              index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
-        }
-        /**
-         * <code>repeated .ExhibitionDisplayInfo card_list = 11;</code>
-         */
-        public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder> 
-             getCardListBuilderList() {
-          return internalGetCardListFieldBuilder().getBuilderList();
-        }
-        private com.google.protobuf.RepeatedFieldBuilder<
-            emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
-            internalGetCardListFieldBuilder() {
-          if (cardListBuilder_ == null) {
-            cardListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-                emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder>(
-                    cardList_,
-                    ((bitField0_ & 0x00000002) != 0),
-                    getParentForChildren(),
-                    isClean());
-            cardList_ = null;
-          }
-          return cardListBuilder_;
-        }
-
-        private java.lang.Object XboxGamertag_ = "";
-        /**
-         * <code>string _xbox_gamertag = 9;</code>
-         * @return The xboxGamertag.
-         */
-        public java.lang.String getXboxGamertag() {
-          java.lang.Object ref = XboxGamertag_;
-          if (!(ref instanceof java.lang.String)) {
-            com.google.protobuf.ByteString bs =
-                (com.google.protobuf.ByteString) ref;
-            java.lang.String s = bs.toStringUtf8();
-            XboxGamertag_ = s;
-            return s;
-          } else {
-            return (java.lang.String) ref;
-          }
-        }
-        /**
-         * <code>string _xbox_gamertag = 9;</code>
-         * @return The bytes for xboxGamertag.
-         */
-        public com.google.protobuf.ByteString
-            getXboxGamertagBytes() {
-          java.lang.Object ref = XboxGamertag_;
-          if (ref instanceof String) {
-            com.google.protobuf.ByteString b = 
-                com.google.protobuf.ByteString.copyFromUtf8(
-                    (java.lang.String) ref);
-            XboxGamertag_ = b;
-            return b;
-          } else {
-            return (com.google.protobuf.ByteString) ref;
-          }
-        }
-        /**
-         * <code>string _xbox_gamertag = 9;</code>
-         * @param value The xboxGamertag to set.
-         * @return This builder for chaining.
-         */
-        public Builder setXboxGamertag(
-            java.lang.String value) {
-          java.util.Objects.requireNonNull(value);
-          XboxGamertag_ = value;
-          bitField0_ |= 0x00000004;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>string _xbox_gamertag = 9;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearXboxGamertag() {
-          XboxGamertag_ = getDefaultInstance().getXboxGamertag();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>string _xbox_gamertag = 9;</code>
-         * @param value The bytes for xboxGamertag to set.
-         * @return This builder for chaining.
-         */
-        public Builder setXboxGamertagBytes(
-            com.google.protobuf.ByteString value) {
-          java.util.Objects.requireNonNull(value);
-          checkByteStringIsUtf8(value);
-          XboxGamertag_ = value;
-          bitField0_ |= 0x00000004;
-          onChanged();
-          return this;
-        }
-
-        private java.lang.Object nickname_ = "";
-        /**
-         * <code>string nickname = 14;</code>
-         * @return The nickname.
-         */
-        public java.lang.String getNickname() {
-          java.lang.Object ref = nickname_;
-          if (!(ref instanceof java.lang.String)) {
-            com.google.protobuf.ByteString bs =
-                (com.google.protobuf.ByteString) ref;
-            java.lang.String s = bs.toStringUtf8();
-            nickname_ = s;
-            return s;
-          } else {
-            return (java.lang.String) ref;
-          }
-        }
-        /**
-         * <code>string nickname = 14;</code>
-         * @return The bytes for nickname.
-         */
-        public com.google.protobuf.ByteString
-            getNicknameBytes() {
-          java.lang.Object ref = nickname_;
-          if (ref instanceof String) {
-            com.google.protobuf.ByteString b = 
-                com.google.protobuf.ByteString.copyFromUtf8(
-                    (java.lang.String) ref);
-            nickname_ = b;
-            return b;
-          } else {
-            return (com.google.protobuf.ByteString) ref;
-          }
-        }
-        /**
-         * <code>string nickname = 14;</code>
-         * @param value The nickname to set.
-         * @return This builder for chaining.
-         */
-        public Builder setNickname(
-            java.lang.String value) {
-          java.util.Objects.requireNonNull(value);
-          nickname_ = value;
-          bitField0_ |= 0x00000008;
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>string nickname = 14;</code>
-         * @return This builder for chaining.
-         */
-        public Builder clearNickname() {
-          nickname_ = getDefaultInstance().getNickname();
-          bitField0_ = (bitField0_ & ~0x00000008);
-          onChanged();
-          return this;
-        }
-        /**
-         * <code>string nickname = 14;</code>
-         * @param value The bytes for nickname to set.
-         * @return This builder for chaining.
-         */
-        public Builder setNicknameBytes(
-            com.google.protobuf.ByteString value) {
-          java.util.Objects.requireNonNull(value);
-          checkByteStringIsUtf8(value);
-          nickname_ = value;
-          bitField0_ |= 0x00000008;
-          onChanged();
-          return this;
-        }
-
-        private com.google.protobuf.Internal.IntList oFEHCJOPEIG_ = emptyIntList();
-        private void ensureOFEHCJOPEIGIsMutable() {
-          if (!oFEHCJOPEIG_.isModifiable()) {
-            oFEHCJOPEIG_ = makeMutableCopy(oFEHCJOPEIG_);
-          }
-          bitField0_ |= 0x00000010;
-        }
-        /**
-         * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
-         * @return A list containing the oFEHCJOPEIG.
+         * <code>repeated uint32 AAAIONIAOCC = 3;</code>
+         * @return A list containing the aAAIONIAOCC.
          */
         public java.util.List<java.lang.Integer>
-            getOFEHCJOPEIGList() {
-          oFEHCJOPEIG_.makeImmutable();
-          return oFEHCJOPEIG_;
+            getAAAIONIAOCCList() {
+          aAAIONIAOCC_.makeImmutable();
+          return aAAIONIAOCC_;
         }
         /**
-         * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
-         * @return The count of oFEHCJOPEIG.
+         * <code>repeated uint32 AAAIONIAOCC = 3;</code>
+         * @return The count of aAAIONIAOCC.
          */
-        public int getOFEHCJOPEIGCount() {
-          return oFEHCJOPEIG_.size();
+        public int getAAAIONIAOCCCount() {
+          return aAAIONIAOCC_.size();
         }
         /**
-         * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
+         * <code>repeated uint32 AAAIONIAOCC = 3;</code>
          * @param index The index of the element to return.
-         * @return The oFEHCJOPEIG at the given index.
+         * @return The aAAIONIAOCC at the given index.
          */
-        public int getOFEHCJOPEIG(int index) {
-          return oFEHCJOPEIG_.getInt(index);
+        public int getAAAIONIAOCC(int index) {
+          return aAAIONIAOCC_.getInt(index);
         }
         /**
-         * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
+         * <code>repeated uint32 AAAIONIAOCC = 3;</code>
          * @param index The index to set the value at.
-         * @param value The oFEHCJOPEIG to set.
+         * @param value The aAAIONIAOCC to set.
          * @return This builder for chaining.
          */
-        public Builder setOFEHCJOPEIG(
+        public Builder setAAAIONIAOCC(
             int index, int value) {
 
-          ensureOFEHCJOPEIGIsMutable();
-          oFEHCJOPEIG_.setInt(index, value);
-          bitField0_ |= 0x00000010;
+          ensureAAAIONIAOCCIsMutable();
+          aAAIONIAOCC_.setInt(index, value);
+          bitField0_ |= 0x00000001;
           onChanged();
           return this;
         }
         /**
-         * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
-         * @param value The oFEHCJOPEIG to add.
+         * <code>repeated uint32 AAAIONIAOCC = 3;</code>
+         * @param value The aAAIONIAOCC to add.
          * @return This builder for chaining.
          */
-        public Builder addOFEHCJOPEIG(int value) {
+        public Builder addAAAIONIAOCC(int value) {
 
-          ensureOFEHCJOPEIGIsMutable();
-          oFEHCJOPEIG_.addInt(value);
-          bitField0_ |= 0x00000010;
+          ensureAAAIONIAOCCIsMutable();
+          aAAIONIAOCC_.addInt(value);
+          bitField0_ |= 0x00000001;
           onChanged();
           return this;
         }
         /**
-         * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
-         * @param values The oFEHCJOPEIG to add.
+         * <code>repeated uint32 AAAIONIAOCC = 3;</code>
+         * @param values The aAAIONIAOCC to add.
          * @return This builder for chaining.
          */
-        public Builder addAllOFEHCJOPEIG(
+        public Builder addAllAAAIONIAOCC(
             java.lang.Iterable<? extends java.lang.Integer> values) {
-          ensureOFEHCJOPEIGIsMutable();
+          ensureAAAIONIAOCCIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, oFEHCJOPEIG_);
-          bitField0_ |= 0x00000010;
+              values, aAAIONIAOCC_);
+          bitField0_ |= 0x00000001;
           onChanged();
           return this;
         }
         /**
-         * <code>repeated uint32 OFEHCJOPEIG = 10;</code>
+         * <code>repeated uint32 AAAIONIAOCC = 3;</code>
          * @return This builder for chaining.
          */
-        public Builder clearOFEHCJOPEIG() {
-          oFEHCJOPEIG_ = emptyIntList();
-          bitField0_ = (bitField0_ & ~0x00000010);
+        public Builder clearAAAIONIAOCC() {
+          aAAIONIAOCC_ = emptyIntList();
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
           return this;
         }
 
         private java.lang.Object onlineId_ = "";
         /**
-         * <code>string online_id = 7;</code>
+         * <code>string online_id = 4;</code>
          * @return The onlineId.
          */
         public java.lang.String getOnlineId() {
@@ -2599,7 +1271,7 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
           }
         }
         /**
-         * <code>string online_id = 7;</code>
+         * <code>string online_id = 4;</code>
          * @return The bytes for onlineId.
          */
         public com.google.protobuf.ByteString
@@ -2616,7 +1288,7 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
           }
         }
         /**
-         * <code>string online_id = 7;</code>
+         * <code>string online_id = 4;</code>
          * @param value The onlineId to set.
          * @return This builder for chaining.
          */
@@ -2624,22 +1296,22 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
             java.lang.String value) {
           java.util.Objects.requireNonNull(value);
           onlineId_ = value;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000002;
           onChanged();
           return this;
         }
         /**
-         * <code>string online_id = 7;</code>
+         * <code>string online_id = 4;</code>
          * @return This builder for chaining.
          */
         public Builder clearOnlineId() {
           onlineId_ = getDefaultInstance().getOnlineId();
-          bitField0_ = (bitField0_ & ~0x00000020);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
           return this;
         }
         /**
-         * <code>string online_id = 7;</code>
+         * <code>string online_id = 4;</code>
          * @param value The bytes for onlineId to set.
          * @return This builder for chaining.
          */
@@ -2648,46 +1320,439 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
           java.util.Objects.requireNonNull(value);
           checkByteStringIsUtf8(value);
           onlineId_ = value;
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000002;
           onChanged();
           return this;
         }
 
-        private int uid_ ;
+        private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture profilePicture_;
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> profilePictureBuilder_;
         /**
-         * <code>uint32 uid = 12;</code>
-         * @return The uid.
+         * <code>.ProfilePicture profile_picture = 5;</code>
+         * @return Whether the profilePicture field is set.
          */
-        @java.lang.Override
-        public int getUid() {
-          return uid_;
+        public boolean hasProfilePicture() {
+          return ((bitField0_ & 0x00000004) != 0);
         }
         /**
-         * <code>uint32 uid = 12;</code>
-         * @param value The uid to set.
-         * @return This builder for chaining.
+         * <code>.ProfilePicture profile_picture = 5;</code>
+         * @return The profilePicture.
          */
-        public Builder setUid(int value) {
+        public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getProfilePicture() {
+          if (profilePictureBuilder_ == null) {
+            return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
+          } else {
+            return profilePictureBuilder_.getMessage();
+          }
+        }
+        /**
+         * <code>.ProfilePicture profile_picture = 5;</code>
+         */
+        public Builder setProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
+          if (profilePictureBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            profilePicture_ = value;
+          } else {
+            profilePictureBuilder_.setMessage(value);
+          }
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.ProfilePicture profile_picture = 5;</code>
+         */
+        public Builder setProfilePicture(
+            emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder builderForValue) {
+          if (profilePictureBuilder_ == null) {
+            profilePicture_ = builderForValue.build();
+          } else {
+            profilePictureBuilder_.setMessage(builderForValue.build());
+          }
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.ProfilePicture profile_picture = 5;</code>
+         */
+        public Builder mergeProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
+          if (profilePictureBuilder_ == null) {
+            if (((bitField0_ & 0x00000004) != 0) &&
+              profilePicture_ != null &&
+              profilePicture_ != emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance()) {
+              getProfilePictureBuilder().mergeFrom(value);
+            } else {
+              profilePicture_ = value;
+            }
+          } else {
+            profilePictureBuilder_.mergeFrom(value);
+          }
+          if (profilePicture_ != null) {
+            bitField0_ |= 0x00000004;
+            onChanged();
+          }
+          return this;
+        }
+        /**
+         * <code>.ProfilePicture profile_picture = 5;</code>
+         */
+        public Builder clearProfilePicture() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          profilePicture_ = null;
+          if (profilePictureBuilder_ != null) {
+            profilePictureBuilder_.dispose();
+            profilePictureBuilder_ = null;
+          }
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.ProfilePicture profile_picture = 5;</code>
+         */
+        public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder getProfilePictureBuilder() {
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return internalGetProfilePictureFieldBuilder().getBuilder();
+        }
+        /**
+         * <code>.ProfilePicture profile_picture = 5;</code>
+         */
+        public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
+          if (profilePictureBuilder_ != null) {
+            return profilePictureBuilder_.getMessageOrBuilder();
+          } else {
+            return profilePicture_ == null ?
+                emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
+          }
+        }
+        /**
+         * <code>.ProfilePicture profile_picture = 5;</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> 
+            internalGetProfilePictureFieldBuilder() {
+          if (profilePictureBuilder_ == null) {
+            profilePictureBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder>(
+                    getProfilePicture(),
+                    getParentForChildren(),
+                    isClean());
+            profilePicture_ = null;
+          }
+          return profilePictureBuilder_;
+        }
 
-          uid_ = value;
-          bitField0_ |= 0x00000040;
+        private java.lang.Object nickname_ = "";
+        /**
+         * <code>string nickname = 7;</code>
+         * @return The nickname.
+         */
+        public java.lang.String getNickname() {
+          java.lang.Object ref = nickname_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            nickname_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string nickname = 7;</code>
+         * @return The bytes for nickname.
+         */
+        public com.google.protobuf.ByteString
+            getNicknameBytes() {
+          java.lang.Object ref = nickname_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            nickname_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string nickname = 7;</code>
+         * @param value The nickname to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNickname(
+            java.lang.String value) {
+          java.util.Objects.requireNonNull(value);
+          nickname_ = value;
+          bitField0_ |= 0x00000008;
           onChanged();
           return this;
         }
         /**
-         * <code>uint32 uid = 12;</code>
+         * <code>string nickname = 7;</code>
          * @return This builder for chaining.
          */
-        public Builder clearUid() {
-          bitField0_ = (bitField0_ & ~0x00000040);
-          uid_ = 0;
+        public Builder clearNickname() {
+          nickname_ = getDefaultInstance().getNickname();
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
           return this;
+        }
+        /**
+         * <code>string nickname = 7;</code>
+         * @param value The bytes for nickname to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNicknameBytes(
+            com.google.protobuf.ByteString value) {
+          java.util.Objects.requireNonNull(value);
+          checkByteStringIsUtf8(value);
+          nickname_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+
+        private java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> cardList_ =
+          java.util.Collections.emptyList();
+        private void ensureCardListIsMutable() {
+          if (!((bitField0_ & 0x00000010) != 0)) {
+            cardList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo>(cardList_);
+            bitField0_ |= 0x00000010;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> cardListBuilder_;
+
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> getCardListList() {
+          if (cardListBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(cardList_);
+          } else {
+            return cardListBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public int getCardListCount() {
+          if (cardListBuilder_ == null) {
+            return cardList_.size();
+          } else {
+            return cardListBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo getCardList(int index) {
+          if (cardListBuilder_ == null) {
+            return cardList_.get(index);
+          } else {
+            return cardListBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public Builder setCardList(
+            int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
+          if (cardListBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureCardListIsMutable();
+            cardList_.set(index, value);
+            onChanged();
+          } else {
+            cardListBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public Builder setCardList(
+            int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
+          if (cardListBuilder_ == null) {
+            ensureCardListIsMutable();
+            cardList_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            cardListBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public Builder addCardList(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
+          if (cardListBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureCardListIsMutable();
+            cardList_.add(value);
+            onChanged();
+          } else {
+            cardListBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public Builder addCardList(
+            int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo value) {
+          if (cardListBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureCardListIsMutable();
+            cardList_.add(index, value);
+            onChanged();
+          } else {
+            cardListBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public Builder addCardList(
+            emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
+          if (cardListBuilder_ == null) {
+            ensureCardListIsMutable();
+            cardList_.add(builderForValue.build());
+            onChanged();
+          } else {
+            cardListBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public Builder addCardList(
+            int index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder builderForValue) {
+          if (cardListBuilder_ == null) {
+            ensureCardListIsMutable();
+            cardList_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            cardListBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public Builder addAllCardList(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo> values) {
+          if (cardListBuilder_ == null) {
+            ensureCardListIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, cardList_);
+            onChanged();
+          } else {
+            cardListBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public Builder clearCardList() {
+          if (cardListBuilder_ == null) {
+            cardList_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000010);
+            onChanged();
+          } else {
+            cardListBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public Builder removeCardList(int index) {
+          if (cardListBuilder_ == null) {
+            ensureCardListIsMutable();
+            cardList_.remove(index);
+            onChanged();
+          } else {
+            cardListBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder getCardListBuilder(
+            int index) {
+          return internalGetCardListFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder getCardListOrBuilder(
+            int index) {
+          if (cardListBuilder_ == null) {
+            return cardList_.get(index);  } else {
+            return cardListBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public java.util.List<? extends emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
+             getCardListOrBuilderList() {
+          if (cardListBuilder_ != null) {
+            return cardListBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(cardList_);
+          }
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addCardListBuilder() {
+          return internalGetCardListFieldBuilder().addBuilder(
+              emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder addCardListBuilder(
+            int index) {
+          return internalGetCardListFieldBuilder().addBuilder(
+              index, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .ExhibitionDisplayInfo card_list = 8;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder> 
+             getCardListBuilderList() {
+          return internalGetCardListFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder> 
+            internalGetCardListFieldBuilder() {
+          if (cardListBuilder_ == null) {
+            cardListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfoOrBuilder>(
+                    cardList_,
+                    ((bitField0_ & 0x00000010) != 0),
+                    getParentForChildren(),
+                    isClean());
+            cardList_ = null;
+          }
+          return cardListBuilder_;
         }
 
         private int score_ ;
         /**
-         * <code>uint32 score = 3;</code>
+         * <code>uint32 score = 10;</code>
          * @return The score.
          */
         @java.lang.Override
@@ -2695,23 +1760,23 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
           return score_;
         }
         /**
-         * <code>uint32 score = 3;</code>
+         * <code>uint32 score = 10;</code>
          * @param value The score to set.
          * @return This builder for chaining.
          */
         public Builder setScore(int value) {
 
           score_ = value;
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000020;
           onChanged();
           return this;
         }
         /**
-         * <code>uint32 score = 3;</code>
+         * <code>uint32 score = 10;</code>
          * @return This builder for chaining.
          */
         public Builder clearScore() {
-          bitField0_ = (bitField0_ & ~0x00000080);
+          bitField0_ = (bitField0_ & ~0x00000020);
           score_ = 0;
           onChanged();
           return this;
@@ -2719,7 +1784,7 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
 
         private int addScore_ ;
         /**
-         * <code>uint32 add_score = 1;</code>
+         * <code>uint32 add_score = 13;</code>
          * @return The addScore.
          */
         @java.lang.Override
@@ -2727,45 +1792,149 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
           return addScore_;
         }
         /**
-         * <code>uint32 add_score = 1;</code>
+         * <code>uint32 add_score = 13;</code>
          * @param value The addScore to set.
          * @return This builder for chaining.
          */
         public Builder setAddScore(int value) {
 
           addScore_ = value;
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000040;
           onChanged();
           return this;
         }
         /**
-         * <code>uint32 add_score = 1;</code>
+         * <code>uint32 add_score = 13;</code>
          * @return This builder for chaining.
          */
         public Builder clearAddScore() {
-          bitField0_ = (bitField0_ & ~0x00000100);
+          bitField0_ = (bitField0_ & ~0x00000040);
           addScore_ = 0;
           onChanged();
           return this;
         }
 
-        // @@protoc_insertion_point(builder_scope:_CooperateChallengeSettleInfo.JOPDICINNLJ)
+        private int uid_ ;
+        /**
+         * <code>uint32 uid = 14;</code>
+         * @return The uid.
+         */
+        @java.lang.Override
+        public int getUid() {
+          return uid_;
+        }
+        /**
+         * <code>uint32 uid = 14;</code>
+         * @param value The uid to set.
+         * @return This builder for chaining.
+         */
+        public Builder setUid(int value) {
+
+          uid_ = value;
+          bitField0_ |= 0x00000080;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 uid = 14;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearUid() {
+          bitField0_ = (bitField0_ & ~0x00000080);
+          uid_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object XboxGamertag_ = "";
+        /**
+         * <code>string _xbox_gamertag = 15;</code>
+         * @return The xboxGamertag.
+         */
+        public java.lang.String getXboxGamertag() {
+          java.lang.Object ref = XboxGamertag_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            XboxGamertag_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string _xbox_gamertag = 15;</code>
+         * @return The bytes for xboxGamertag.
+         */
+        public com.google.protobuf.ByteString
+            getXboxGamertagBytes() {
+          java.lang.Object ref = XboxGamertag_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            XboxGamertag_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string _xbox_gamertag = 15;</code>
+         * @param value The xboxGamertag to set.
+         * @return This builder for chaining.
+         */
+        public Builder setXboxGamertag(
+            java.lang.String value) {
+          java.util.Objects.requireNonNull(value);
+          XboxGamertag_ = value;
+          bitField0_ |= 0x00000100;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string _xbox_gamertag = 15;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearXboxGamertag() {
+          XboxGamertag_ = getDefaultInstance().getXboxGamertag();
+          bitField0_ = (bitField0_ & ~0x00000100);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string _xbox_gamertag = 15;</code>
+         * @param value The bytes for xboxGamertag to set.
+         * @return This builder for chaining.
+         */
+        public Builder setXboxGamertagBytes(
+            com.google.protobuf.ByteString value) {
+          java.util.Objects.requireNonNull(value);
+          checkByteStringIsUtf8(value);
+          XboxGamertag_ = value;
+          bitField0_ |= 0x00000100;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_CooperateChallengeSettleInfo.SettleEntry)
       }
 
-      // @@protoc_insertion_point(class_scope:_CooperateChallengeSettleInfo.JOPDICINNLJ)
-      private static final emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ DEFAULT_INSTANCE;
+      // @@protoc_insertion_point(class_scope:_CooperateChallengeSettleInfo.SettleEntry)
+      private static final emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry DEFAULT_INSTANCE;
       static {
-        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ();
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry();
       }
 
-      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ getDefaultInstance() {
+      public static emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry getDefaultInstance() {
         return DEFAULT_INSTANCE;
       }
 
-      private static final com.google.protobuf.Parser<JOPDICINNLJ>
-          PARSER = new com.google.protobuf.AbstractParser<JOPDICINNLJ>() {
+      private static final com.google.protobuf.Parser<SettleEntry>
+          PARSER = new com.google.protobuf.AbstractParser<SettleEntry>() {
         @java.lang.Override
-        public JOPDICINNLJ parsePartialFrom(
+        public SettleEntry parsePartialFrom(
             com.google.protobuf.CodedInputStream input,
             com.google.protobuf.ExtensionRegistryLite extensionRegistry)
             throws com.google.protobuf.InvalidProtocolBufferException {
@@ -2784,156 +1953,96 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
       };
 
-      public static com.google.protobuf.Parser<JOPDICINNLJ> parser() {
+      public static com.google.protobuf.Parser<SettleEntry> parser() {
         return PARSER;
       }
 
       @java.lang.Override
-      public com.google.protobuf.Parser<JOPDICINNLJ> getParserForType() {
+      public com.google.protobuf.Parser<SettleEntry> getParserForType() {
         return PARSER;
       }
 
       @java.lang.Override
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ getDefaultInstanceForType() {
+      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry getDefaultInstanceForType() {
         return DEFAULT_INSTANCE;
       }
 
     }
 
-    public static final int GMNBBBOLHDH_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB> gMNBBBOLHDH_;
+    public static final int MKMENHHJPFC_FIELD_NUMBER = 1;
+    private int mKMENHHJPFC_ = 0;
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
+     * <code>.CooperateChallengeSettleReason MKMENHHJPFC = 1;</code>
+     * @return The enum numeric value on the wire for mKMENHHJPFC.
      */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB> getGMNBBBOLHDHList() {
-      return gMNBBBOLHDH_;
+    @java.lang.Override public int getMKMENHHJPFCValue() {
+      return mKMENHHJPFC_;
     }
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
+     * <code>.CooperateChallengeSettleReason MKMENHHJPFC = 1;</code>
+     * @return The mKMENHHJPFC.
      */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder> 
-        getGMNBBBOLHDHOrBuilderList() {
-      return gMNBBBOLHDH_;
-    }
-    /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-     */
-    @java.lang.Override
-    public int getGMNBBBOLHDHCount() {
-      return gMNBBBOLHDH_.size();
-    }
-    /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB getGMNBBBOLHDH(int index) {
-      return gMNBBBOLHDH_.get(index);
-    }
-    /**
-     * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder getGMNBBBOLHDHOrBuilder(
-        int index) {
-      return gMNBBBOLHDH_.get(index);
+    @java.lang.Override public emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason getMKMENHHJPFC() {
+      emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason result = emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason.forNumber(mKMENHHJPFC_);
+      return result == null ? emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason.UNRECOGNIZED : result;
     }
 
-    public static final int _SETTLE_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ> SettleList_;
+    public static final int CKCOEJACHDI_FIELD_NUMBER = 2;
+    private int cKCOEJACHDI_ = 0;
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>uint32 CKCOEJACHDI = 2;</code>
+     * @return The cKCOEJACHDI.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ> getSettleListList() {
+    public int getCKCOEJACHDI() {
+      return cKCOEJACHDI_;
+    }
+
+    public static final int _SETTLE_LIST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry> SettleList_;
+    /**
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry> getSettleListList() {
       return SettleList_;
     }
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder> 
         getSettleListOrBuilderList() {
       return SettleList_;
     }
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
      */
     @java.lang.Override
     public int getSettleListCount() {
       return SettleList_.size();
     }
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ getSettleList(int index) {
+    public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry getSettleList(int index) {
       return SettleList_.get(index);
     }
     /**
-     * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+     * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder getSettleListOrBuilder(
+    public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder getSettleListOrBuilder(
         int index) {
       return SettleList_.get(index);
     }
 
-    public static final int MIFCBDAIKNH_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mIFCBDAIKNH_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-     * @return A list containing the mIFCBDAIKNH.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getMIFCBDAIKNHList() {
-      return mIFCBDAIKNH_;
-    }
-    /**
-     * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-     * @return The count of mIFCBDAIKNH.
-     */
-    public int getMIFCBDAIKNHCount() {
-      return mIFCBDAIKNH_.size();
-    }
-    /**
-     * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The mIFCBDAIKNH at the given index.
-     */
-    public int getMIFCBDAIKNH(int index) {
-      return mIFCBDAIKNH_.getInt(index);
-    }
-    private int mIFCBDAIKNHMemoizedSerializedSize = -1;
-
-    public static final int EBGPHJCLGKC_FIELD_NUMBER = 20002;
-    private int eBGPHJCLGKC_ = 0;
-    /**
-     * <code>._CooperateChallengeSettleInfo.EACPNCPOKGE EBGPHJCLGKC = 20002;</code>
-     * @return The enum numeric value on the wire for eBGPHJCLGKC.
-     */
-    @java.lang.Override public int getEBGPHJCLGKCValue() {
-      return eBGPHJCLGKC_;
-    }
-    /**
-     * <code>._CooperateChallengeSettleInfo.EACPNCPOKGE EBGPHJCLGKC = 20002;</code>
-     * @return The eBGPHJCLGKC.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE getEBGPHJCLGKC() {
-      emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE result = emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE.forNumber(eBGPHJCLGKC_);
-      return result == null ? emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE.UNRECOGNIZED : result;
-    }
-
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 6;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 8;
     private int difficultyId_ = 0;
     /**
-     * <code>uint32 difficulty_id = 6;</code>
+     * <code>uint32 difficulty_id = 8;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -2941,15 +2050,75 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       return difficultyId_;
     }
 
-    public static final int IKLNEBCKENF_FIELD_NUMBER = 3;
-    private int iKLNEBCKENF_ = 0;
+    public static final int LBICJELKNKD_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList lBICJELKNKD_ =
+        emptyIntList();
     /**
-     * <code>uint32 IKLNEBCKENF = 3;</code>
-     * @return The iKLNEBCKENF.
+     * <code>repeated uint32 LBICJELKNKD = 9;</code>
+     * @return A list containing the lBICJELKNKD.
      */
     @java.lang.Override
-    public int getIKLNEBCKENF() {
-      return iKLNEBCKENF_;
+    public java.util.List<java.lang.Integer>
+        getLBICJELKNKDList() {
+      return lBICJELKNKD_;
+    }
+    /**
+     * <code>repeated uint32 LBICJELKNKD = 9;</code>
+     * @return The count of lBICJELKNKD.
+     */
+    public int getLBICJELKNKDCount() {
+      return lBICJELKNKD_.size();
+    }
+    /**
+     * <code>repeated uint32 LBICJELKNKD = 9;</code>
+     * @param index The index of the element to return.
+     * @return The lBICJELKNKD at the given index.
+     */
+    public int getLBICJELKNKD(int index) {
+      return lBICJELKNKD_.getInt(index);
+    }
+    private int lBICJELKNKDMemoizedSerializedSize = -1;
+
+    public static final int HHPHJMGKBFN_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL> hHPHJMGKBFN_;
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL> getHHPHJMGKBFNList() {
+      return hHPHJMGKBFN_;
+    }
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPLOrBuilder> 
+        getHHPHJMGKBFNOrBuilderList() {
+      return hHPHJMGKBFN_;
+    }
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    @java.lang.Override
+    public int getHHPHJMGKBFNCount() {
+      return hHPHJMGKBFN_.size();
+    }
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL getHHPHJMGKBFN(int index) {
+      return hHPHJMGKBFN_.get(index);
+    }
+    /**
+     * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPLOrBuilder getHHPHJMGKBFNOrBuilder(
+        int index) {
+      return hHPHJMGKBFN_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -2967,35 +2136,39 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (iKLNEBCKENF_ != 0) {
-        output.writeUInt32(3, iKLNEBCKENF_);
+      if (mKMENHHJPFC_ != emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason.CooperateChallengeSettleReason_SETTLE_REASON_NONE.getNumber()) {
+        output.writeEnum(1, mKMENHHJPFC_);
+      }
+      if (cKCOEJACHDI_ != 0) {
+        output.writeUInt32(2, cKCOEJACHDI_);
       }
       for (int i = 0; i < SettleList_.size(); i++) {
-        output.writeMessage(5, SettleList_.get(i));
+        output.writeMessage(6, SettleList_.get(i));
       }
       if (difficultyId_ != 0) {
-        output.writeUInt32(6, difficultyId_);
+        output.writeUInt32(8, difficultyId_);
       }
-      for (int i = 0; i < gMNBBBOLHDH_.size(); i++) {
-        output.writeMessage(20000, gMNBBBOLHDH_.get(i));
+      if (getLBICJELKNKDList().size() > 0) {
+        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(lBICJELKNKDMemoizedSerializedSize);
       }
-      if (getMIFCBDAIKNHList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(mIFCBDAIKNHMemoizedSerializedSize);
+      for (int i = 0; i < lBICJELKNKD_.size(); i++) {
+        output.writeUInt32NoTag(lBICJELKNKD_.getInt(i));
       }
-      for (int i = 0; i < mIFCBDAIKNH_.size(); i++) {
-        output.writeUInt32NoTag(mIFCBDAIKNH_.getInt(i));
-      }
-      if (eBGPHJCLGKC_ != emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE.EACPNCPOKGE_SETTLE_REASON_NONE.getNumber()) {
-        output.writeEnum(20002, eBGPHJCLGKC_);
+      for (int i = 0; i < hHPHJMGKBFN_.size(); i++) {
+        output.writeMessage(11, hHPHJMGKBFN_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iKLNEBCKENF_ != 0) {
+      if (mKMENHHJPFC_ != emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason.CooperateChallengeSettleReason_SETTLE_REASON_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, iKLNEBCKENF_);
+          .computeEnumSize(1, mKMENHHJPFC_);
+      }
+      if (cKCOEJACHDI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, cKCOEJACHDI_);
       }
 
           {
@@ -3008,35 +2181,31 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
           }
       if (difficultyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, difficultyId_);
+          .computeUInt32Size(8, difficultyId_);
       }
-
-          {
-            final int count = gMNBBBOLHDH_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(gMNBBBOLHDH_.get(i));
-            }
-            size += 3 * count;
-          }
       {
         int dataSize = 0;
-        for (int i = 0; i < mIFCBDAIKNH_.size(); i++) {
+        for (int i = 0; i < lBICJELKNKD_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mIFCBDAIKNH_.getInt(i));
+            .computeUInt32SizeNoTag(lBICJELKNKD_.getInt(i));
         }
         size += dataSize;
-        if (!getMIFCBDAIKNHList().isEmpty()) {
-          size += 3;
+        if (!getLBICJELKNKDList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        mIFCBDAIKNHMemoizedSerializedSize = dataSize;
+        lBICJELKNKDMemoizedSerializedSize = dataSize;
       }
-      if (eBGPHJCLGKC_ != emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE.EACPNCPOKGE_SETTLE_REASON_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(20002, eBGPHJCLGKC_);
-      }
+
+          {
+            final int count = hHPHJMGKBFN_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(hHPHJMGKBFN_.get(i));
+            }
+            size += 1 * count;
+          }
       return size;
     }
     @java.lang.Override
@@ -3061,17 +2230,17 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo other = (emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo) obj;
 
-      if (!getGMNBBBOLHDHList()
-          .equals(other.getGMNBBBOLHDHList())) return false;
+      if (mKMENHHJPFC_ != other.mKMENHHJPFC_) return false;
+      if (getCKCOEJACHDI()
+          != other.getCKCOEJACHDI()) return false;
       if (!getSettleListList()
           .equals(other.getSettleListList())) return false;
-      if (!getMIFCBDAIKNHList()
-          .equals(other.getMIFCBDAIKNHList())) return false;
-      if (eBGPHJCLGKC_ != other.eBGPHJCLGKC_) return false;
       if (getDifficultyId()
           != other.getDifficultyId()) return false;
-      if (getIKLNEBCKENF()
-          != other.getIKLNEBCKENF()) return false;
+      if (!getLBICJELKNKDList()
+          .equals(other.getLBICJELKNKDList())) return false;
+      if (!getHHPHJMGKBFNList()
+          .equals(other.getHHPHJMGKBFNList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -3083,24 +2252,24 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getGMNBBBOLHDHCount() > 0) {
-        hash = (37 * hash) + GMNBBBOLHDH_FIELD_NUMBER;
-        hash = (53 * hash) + getGMNBBBOLHDHList().hashCode();
-      }
+      hash = (37 * hash) + MKMENHHJPFC_FIELD_NUMBER;
+      hash = (53 * hash) + mKMENHHJPFC_;
+      hash = (37 * hash) + CKCOEJACHDI_FIELD_NUMBER;
+      hash = (53 * hash) + getCKCOEJACHDI();
       if (getSettleListCount() > 0) {
         hash = (37 * hash) + _SETTLE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSettleListList().hashCode();
       }
-      if (getMIFCBDAIKNHCount() > 0) {
-        hash = (37 * hash) + MIFCBDAIKNH_FIELD_NUMBER;
-        hash = (53 * hash) + getMIFCBDAIKNHList().hashCode();
-      }
-      hash = (37 * hash) + EBGPHJCLGKC_FIELD_NUMBER;
-      hash = (53 * hash) + eBGPHJCLGKC_;
       hash = (37 * hash) + DIFFICULTY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDifficultyId();
-      hash = (37 * hash) + IKLNEBCKENF_FIELD_NUMBER;
-      hash = (53 * hash) + getIKLNEBCKENF();
+      if (getLBICJELKNKDCount() > 0) {
+        hash = (37 * hash) + LBICJELKNKD_FIELD_NUMBER;
+        hash = (53 * hash) + getLBICJELKNKDList().hashCode();
+      }
+      if (getHHPHJMGKBFNCount() > 0) {
+        hash = (37 * hash) + HHPHJMGKBFN_FIELD_NUMBER;
+        hash = (53 * hash) + getHHPHJMGKBFNList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -3232,24 +2401,24 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (gMNBBBOLHDHBuilder_ == null) {
-          gMNBBBOLHDH_ = java.util.Collections.emptyList();
-        } else {
-          gMNBBBOLHDH_ = null;
-          gMNBBBOLHDHBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        mKMENHHJPFC_ = 0;
+        cKCOEJACHDI_ = 0;
         if (SettleListBuilder_ == null) {
           SettleList_ = java.util.Collections.emptyList();
         } else {
           SettleList_ = null;
           SettleListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        mIFCBDAIKNH_ = emptyIntList();
-        eBGPHJCLGKC_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
         difficultyId_ = 0;
-        iKLNEBCKENF_ = 0;
+        lBICJELKNKD_ = emptyIntList();
+        if (hHPHJMGKBFNBuilder_ == null) {
+          hHPHJMGKBFN_ = java.util.Collections.emptyList();
+        } else {
+          hHPHJMGKBFN_ = null;
+          hHPHJMGKBFNBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000020);
         return this;
       }
 
@@ -3283,40 +2452,40 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo result) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            gMNBBBOLHDH_ = java.util.Collections.unmodifiableList(gMNBBBOLHDH_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.gMNBBBOLHDH_ = gMNBBBOLHDH_;
-        } else {
-          result.gMNBBBOLHDH_ = gMNBBBOLHDHBuilder_.build();
-        }
         if (SettleListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             SettleList_ = java.util.Collections.unmodifiableList(SettleList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.SettleList_ = SettleList_;
         } else {
           result.SettleList_ = SettleListBuilder_.build();
         }
+        if (hHPHJMGKBFNBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0)) {
+            hHPHJMGKBFN_ = java.util.Collections.unmodifiableList(hHPHJMGKBFN_);
+            bitField0_ = (bitField0_ & ~0x00000020);
+          }
+          result.hHPHJMGKBFN_ = hHPHJMGKBFN_;
+        } else {
+          result.hHPHJMGKBFN_ = hHPHJMGKBFNBuilder_.build();
+        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          mIFCBDAIKNH_.makeImmutable();
-          result.mIFCBDAIKNH_ = mIFCBDAIKNH_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mKMENHHJPFC_ = mKMENHHJPFC_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.cKCOEJACHDI_ = cKCOEJACHDI_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.eBGPHJCLGKC_ = eBGPHJCLGKC_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.difficultyId_ = difficultyId_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.iKLNEBCKENF_ = iKLNEBCKENF_;
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          lBICJELKNKD_.makeImmutable();
+          result.lBICJELKNKD_ = lBICJELKNKD_;
         }
       }
 
@@ -3332,37 +2501,17 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo other) {
         if (other == emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.getDefaultInstance()) return this;
-        if (gMNBBBOLHDHBuilder_ == null) {
-          if (!other.gMNBBBOLHDH_.isEmpty()) {
-            if (gMNBBBOLHDH_.isEmpty()) {
-              gMNBBBOLHDH_ = other.gMNBBBOLHDH_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureGMNBBBOLHDHIsMutable();
-              gMNBBBOLHDH_.addAll(other.gMNBBBOLHDH_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.gMNBBBOLHDH_.isEmpty()) {
-            if (gMNBBBOLHDHBuilder_.isEmpty()) {
-              gMNBBBOLHDHBuilder_.dispose();
-              gMNBBBOLHDHBuilder_ = null;
-              gMNBBBOLHDH_ = other.gMNBBBOLHDH_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              gMNBBBOLHDHBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetGMNBBBOLHDHFieldBuilder() : null;
-            } else {
-              gMNBBBOLHDHBuilder_.addAllMessages(other.gMNBBBOLHDH_);
-            }
-          }
+        if (other.mKMENHHJPFC_ != 0) {
+          setMKMENHHJPFCValue(other.getMKMENHHJPFCValue());
+        }
+        if (other.getCKCOEJACHDI() != 0) {
+          setCKCOEJACHDI(other.getCKCOEJACHDI());
         }
         if (SettleListBuilder_ == null) {
           if (!other.SettleList_.isEmpty()) {
             if (SettleList_.isEmpty()) {
               SettleList_ = other.SettleList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureSettleListIsMutable();
               SettleList_.addAll(other.SettleList_);
@@ -3375,7 +2524,7 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
               SettleListBuilder_.dispose();
               SettleListBuilder_ = null;
               SettleList_ = other.SettleList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               SettleListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetSettleListFieldBuilder() : null;
@@ -3384,25 +2533,45 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
             }
           }
         }
-        if (!other.mIFCBDAIKNH_.isEmpty()) {
-          if (mIFCBDAIKNH_.isEmpty()) {
-            mIFCBDAIKNH_ = other.mIFCBDAIKNH_;
-            mIFCBDAIKNH_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureMIFCBDAIKNHIsMutable();
-            mIFCBDAIKNH_.addAll(other.mIFCBDAIKNH_);
-          }
-          onChanged();
-        }
-        if (other.eBGPHJCLGKC_ != 0) {
-          setEBGPHJCLGKCValue(other.getEBGPHJCLGKCValue());
-        }
         if (other.getDifficultyId() != 0) {
           setDifficultyId(other.getDifficultyId());
         }
-        if (other.getIKLNEBCKENF() != 0) {
-          setIKLNEBCKENF(other.getIKLNEBCKENF());
+        if (!other.lBICJELKNKD_.isEmpty()) {
+          if (lBICJELKNKD_.isEmpty()) {
+            lBICJELKNKD_ = other.lBICJELKNKD_;
+            lBICJELKNKD_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureLBICJELKNKDIsMutable();
+            lBICJELKNKD_.addAll(other.lBICJELKNKD_);
+          }
+          onChanged();
+        }
+        if (hHPHJMGKBFNBuilder_ == null) {
+          if (!other.hHPHJMGKBFN_.isEmpty()) {
+            if (hHPHJMGKBFN_.isEmpty()) {
+              hHPHJMGKBFN_ = other.hHPHJMGKBFN_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+            } else {
+              ensureHHPHJMGKBFNIsMutable();
+              hHPHJMGKBFN_.addAll(other.hHPHJMGKBFN_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.hHPHJMGKBFN_.isEmpty()) {
+            if (hHPHJMGKBFNBuilder_.isEmpty()) {
+              hHPHJMGKBFNBuilder_.dispose();
+              hHPHJMGKBFNBuilder_ = null;
+              hHPHJMGKBFN_ = other.hHPHJMGKBFN_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+              hHPHJMGKBFNBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetHHPHJMGKBFNFieldBuilder() : null;
+            } else {
+              hHPHJMGKBFNBuilder_.addAllMessages(other.hHPHJMGKBFN_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -3428,15 +2597,20 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 24: {
-                iKLNEBCKENF_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+              case 8: {
+                mKMENHHJPFC_ = input.readEnum();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 42: {
-                emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ m =
+              } // case 8
+              case 16: {
+                cKCOEJACHDI_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 50: {
+                emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.parser(),
+                        emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.parser(),
                         extensionRegistry);
                 if (SettleListBuilder_ == null) {
                   ensureSettleListIsMutable();
@@ -3445,46 +2619,41 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
                   SettleListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 48: {
+              } // case 50
+              case 64: {
                 difficultyId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 48
-              case 160002: {
-                emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.parser(),
-                        extensionRegistry);
-                if (gMNBBBOLHDHBuilder_ == null) {
-                  ensureGMNBBBOLHDHIsMutable();
-                  gMNBBBOLHDH_.add(m);
-                } else {
-                  gMNBBBOLHDHBuilder_.addMessage(m);
-                }
-                break;
-              } // case 160002
-              case 160008: {
+              } // case 64
+              case 72: {
                 int v = input.readUInt32();
-                ensureMIFCBDAIKNHIsMutable();
-                mIFCBDAIKNH_.addInt(v);
+                ensureLBICJELKNKDIsMutable();
+                lBICJELKNKD_.addInt(v);
                 break;
-              } // case 160008
-              case 160010: {
+              } // case 72
+              case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureMIFCBDAIKNHIsMutable();
+                ensureLBICJELKNKDIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  mIFCBDAIKNH_.addInt(input.readUInt32());
+                  lBICJELKNKD_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160010
-              case 160016: {
-                eBGPHJCLGKC_ = input.readEnum();
-                bitField0_ |= 0x00000008;
+              } // case 74
+              case 90: {
+                emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.parser(),
+                        extensionRegistry);
+                if (hHPHJMGKBFNBuilder_ == null) {
+                  ensureHHPHJMGKBFNIsMutable();
+                  hHPHJMGKBFN_.add(m);
+                } else {
+                  hHPHJMGKBFNBuilder_.addMessage(m);
+                }
                 break;
-              } // case 160016
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -3502,256 +2671,106 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB> gMNBBBOLHDH_ =
-        java.util.Collections.emptyList();
-      private void ensureGMNBBBOLHDHIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          gMNBBBOLHDH_ = new java.util.ArrayList<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB>(gMNBBBOLHDH_);
-          bitField0_ |= 0x00000001;
-         }
+      private int mKMENHHJPFC_ = 0;
+      /**
+       * <code>.CooperateChallengeSettleReason MKMENHHJPFC = 1;</code>
+       * @return The enum numeric value on the wire for mKMENHHJPFC.
+       */
+      @java.lang.Override public int getMKMENHHJPFCValue() {
+        return mKMENHHJPFC_;
+      }
+      /**
+       * <code>.CooperateChallengeSettleReason MKMENHHJPFC = 1;</code>
+       * @param value The enum numeric value on the wire for mKMENHHJPFC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMKMENHHJPFCValue(int value) {
+        mKMENHHJPFC_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CooperateChallengeSettleReason MKMENHHJPFC = 1;</code>
+       * @return The mKMENHHJPFC.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason getMKMENHHJPFC() {
+        emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason result = emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason.forNumber(mKMENHHJPFC_);
+        return result == null ? emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.CooperateChallengeSettleReason MKMENHHJPFC = 1;</code>
+       * @param value The mKMENHHJPFC to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setMKMENHHJPFC(emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.CooperateChallengeSettleReason value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        mKMENHHJPFC_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CooperateChallengeSettleReason MKMENHHJPFC = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMKMENHHJPFC() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        mKMENHHJPFC_ = 0;
+        onChanged();
+        return this;
       }
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder> gMNBBBOLHDHBuilder_;
+      private int cKCOEJACHDI_ ;
+      /**
+       * <code>uint32 CKCOEJACHDI = 2;</code>
+       * @return The cKCOEJACHDI.
+       */
+      @java.lang.Override
+      public int getCKCOEJACHDI() {
+        return cKCOEJACHDI_;
+      }
+      /**
+       * <code>uint32 CKCOEJACHDI = 2;</code>
+       * @param value The cKCOEJACHDI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCKCOEJACHDI(int value) {
 
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB> getGMNBBBOLHDHList() {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(gMNBBBOLHDH_);
-        } else {
-          return gMNBBBOLHDHBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public int getGMNBBBOLHDHCount() {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          return gMNBBBOLHDH_.size();
-        } else {
-          return gMNBBBOLHDHBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB getGMNBBBOLHDH(int index) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          return gMNBBBOLHDH_.get(index);
-        } else {
-          return gMNBBBOLHDHBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public Builder setGMNBBBOLHDH(
-          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB value) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureGMNBBBOLHDHIsMutable();
-          gMNBBBOLHDH_.set(index, value);
-          onChanged();
-        } else {
-          gMNBBBOLHDHBuilder_.setMessage(index, value);
-        }
+        cKCOEJACHDI_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
+       * <code>uint32 CKCOEJACHDI = 2;</code>
+       * @return This builder for chaining.
        */
-      public Builder setGMNBBBOLHDH(
-          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder builderForValue) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          ensureGMNBBBOLHDHIsMutable();
-          gMNBBBOLHDH_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          gMNBBBOLHDHBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder clearCKCOEJACHDI() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        cKCOEJACHDI_ = 0;
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public Builder addGMNBBBOLHDH(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB value) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureGMNBBBOLHDHIsMutable();
-          gMNBBBOLHDH_.add(value);
-          onChanged();
-        } else {
-          gMNBBBOLHDHBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public Builder addGMNBBBOLHDH(
-          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB value) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureGMNBBBOLHDHIsMutable();
-          gMNBBBOLHDH_.add(index, value);
-          onChanged();
-        } else {
-          gMNBBBOLHDHBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public Builder addGMNBBBOLHDH(
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder builderForValue) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          ensureGMNBBBOLHDHIsMutable();
-          gMNBBBOLHDH_.add(builderForValue.build());
-          onChanged();
-        } else {
-          gMNBBBOLHDHBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public Builder addGMNBBBOLHDH(
-          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder builderForValue) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          ensureGMNBBBOLHDHIsMutable();
-          gMNBBBOLHDH_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          gMNBBBOLHDHBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public Builder addAllGMNBBBOLHDH(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB> values) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          ensureGMNBBBOLHDHIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, gMNBBBOLHDH_);
-          onChanged();
-        } else {
-          gMNBBBOLHDHBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public Builder clearGMNBBBOLHDH() {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          gMNBBBOLHDH_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          gMNBBBOLHDHBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public Builder removeGMNBBBOLHDH(int index) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          ensureGMNBBBOLHDHIsMutable();
-          gMNBBBOLHDH_.remove(index);
-          onChanged();
-        } else {
-          gMNBBBOLHDHBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder getGMNBBBOLHDHBuilder(
-          int index) {
-        return internalGetGMNBBBOLHDHFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder getGMNBBBOLHDHOrBuilder(
-          int index) {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          return gMNBBBOLHDH_.get(index);  } else {
-          return gMNBBBOLHDHBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder> 
-           getGMNBBBOLHDHOrBuilderList() {
-        if (gMNBBBOLHDHBuilder_ != null) {
-          return gMNBBBOLHDHBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(gMNBBBOLHDH_);
-        }
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder addGMNBBBOLHDHBuilder() {
-        return internalGetGMNBBBOLHDHFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder addGMNBBBOLHDHBuilder(
-          int index) {
-        return internalGetGMNBBBOLHDHFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._CooperateChallengeSettleInfo.FGCJMIDEKMB GMNBBBOLHDH = 20000;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder> 
-           getGMNBBBOLHDHBuilderList() {
-        return internalGetGMNBBBOLHDHFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder> 
-          internalGetGMNBBBOLHDHFieldBuilder() {
-        if (gMNBBBOLHDHBuilder_ == null) {
-          gMNBBBOLHDHBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMB.Builder, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.FGCJMIDEKMBOrBuilder>(
-                  gMNBBBOLHDH_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          gMNBBBOLHDH_ = null;
-        }
-        return gMNBBBOLHDHBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ> SettleList_ =
+      private java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry> SettleList_ =
         java.util.Collections.emptyList();
       private void ensureSettleListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          SettleList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ>(SettleList_);
-          bitField0_ |= 0x00000002;
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          SettleList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry>(SettleList_);
+          bitField0_ |= 0x00000004;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder> SettleListBuilder_;
+          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder> SettleListBuilder_;
 
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ> getSettleListList() {
+      public java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry> getSettleListList() {
         if (SettleListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(SettleList_);
         } else {
@@ -3759,7 +2778,7 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
       public int getSettleListCount() {
         if (SettleListBuilder_ == null) {
@@ -3769,9 +2788,9 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ getSettleList(int index) {
+      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry getSettleList(int index) {
         if (SettleListBuilder_ == null) {
           return SettleList_.get(index);
         } else {
@@ -3779,10 +2798,10 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
       public Builder setSettleList(
-          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ value) {
+          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry value) {
         if (SettleListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureSettleListIsMutable();
@@ -3794,10 +2813,10 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
       public Builder setSettleList(
-          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder builderForValue) {
         if (SettleListBuilder_ == null) {
           ensureSettleListIsMutable();
           SettleList_.set(index, builderForValue.build());
@@ -3808,9 +2827,9 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
-      public Builder addSettleList(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ value) {
+      public Builder addSettleList(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry value) {
         if (SettleListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureSettleListIsMutable();
@@ -3822,10 +2841,10 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
       public Builder addSettleList(
-          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ value) {
+          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry value) {
         if (SettleListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureSettleListIsMutable();
@@ -3837,10 +2856,10 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
       public Builder addSettleList(
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder builderForValue) {
+          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder builderForValue) {
         if (SettleListBuilder_ == null) {
           ensureSettleListIsMutable();
           SettleList_.add(builderForValue.build());
@@ -3851,10 +2870,10 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
       public Builder addSettleList(
-          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder builderForValue) {
         if (SettleListBuilder_ == null) {
           ensureSettleListIsMutable();
           SettleList_.add(index, builderForValue.build());
@@ -3865,10 +2884,10 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
       public Builder addAllSettleList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry> values) {
         if (SettleListBuilder_ == null) {
           ensureSettleListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -3880,12 +2899,12 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
       public Builder clearSettleList() {
         if (SettleListBuilder_ == null) {
           SettleList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           SettleListBuilder_.clear();
@@ -3893,7 +2912,7 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
       public Builder removeSettleList(int index) {
         if (SettleListBuilder_ == null) {
@@ -3906,16 +2925,16 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder getSettleListBuilder(
+      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder getSettleListBuilder(
           int index) {
         return internalGetSettleListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder getSettleListOrBuilder(
+      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder getSettleListOrBuilder(
           int index) {
         if (SettleListBuilder_ == null) {
           return SettleList_.get(index);  } else {
@@ -3923,9 +2942,9 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder> 
            getSettleListOrBuilderList() {
         if (SettleListBuilder_ != null) {
           return SettleListBuilder_.getMessageOrBuilderList();
@@ -3934,35 +2953,35 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder addSettleListBuilder() {
+      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder addSettleListBuilder() {
         return internalGetSettleListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.getDefaultInstance());
+            emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder addSettleListBuilder(
+      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder addSettleListBuilder(
           int index) {
         return internalGetSettleListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.getDefaultInstance());
+            index, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated ._CooperateChallengeSettleInfo.JOPDICINNLJ _settle_list = 5;</code>
+       * <code>repeated ._CooperateChallengeSettleInfo.SettleEntry _settle_list = 6;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder> 
            getSettleListBuilderList() {
         return internalGetSettleListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder> 
+          emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder> 
           internalGetSettleListFieldBuilder() {
         if (SettleListBuilder_ == null) {
           SettleListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJ.Builder, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.JOPDICINNLJOrBuilder>(
+              emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntry.Builder, emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.SettleEntryOrBuilder>(
                   SettleList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           SettleList_ = null;
@@ -3970,145 +2989,9 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return SettleListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList mIFCBDAIKNH_ = emptyIntList();
-      private void ensureMIFCBDAIKNHIsMutable() {
-        if (!mIFCBDAIKNH_.isModifiable()) {
-          mIFCBDAIKNH_ = makeMutableCopy(mIFCBDAIKNH_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-       * @return A list containing the mIFCBDAIKNH.
-       */
-      public java.util.List<java.lang.Integer>
-          getMIFCBDAIKNHList() {
-        mIFCBDAIKNH_.makeImmutable();
-        return mIFCBDAIKNH_;
-      }
-      /**
-       * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-       * @return The count of mIFCBDAIKNH.
-       */
-      public int getMIFCBDAIKNHCount() {
-        return mIFCBDAIKNH_.size();
-      }
-      /**
-       * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The mIFCBDAIKNH at the given index.
-       */
-      public int getMIFCBDAIKNH(int index) {
-        return mIFCBDAIKNH_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The mIFCBDAIKNH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMIFCBDAIKNH(
-          int index, int value) {
-
-        ensureMIFCBDAIKNHIsMutable();
-        mIFCBDAIKNH_.setInt(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-       * @param value The mIFCBDAIKNH to add.
-       * @return This builder for chaining.
-       */
-      public Builder addMIFCBDAIKNH(int value) {
-
-        ensureMIFCBDAIKNHIsMutable();
-        mIFCBDAIKNH_.addInt(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-       * @param values The mIFCBDAIKNH to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllMIFCBDAIKNH(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMIFCBDAIKNHIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mIFCBDAIKNH_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MIFCBDAIKNH = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMIFCBDAIKNH() {
-        mIFCBDAIKNH_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private int eBGPHJCLGKC_ = 0;
-      /**
-       * <code>._CooperateChallengeSettleInfo.EACPNCPOKGE EBGPHJCLGKC = 20002;</code>
-       * @return The enum numeric value on the wire for eBGPHJCLGKC.
-       */
-      @java.lang.Override public int getEBGPHJCLGKCValue() {
-        return eBGPHJCLGKC_;
-      }
-      /**
-       * <code>._CooperateChallengeSettleInfo.EACPNCPOKGE EBGPHJCLGKC = 20002;</code>
-       * @param value The enum numeric value on the wire for eBGPHJCLGKC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEBGPHJCLGKCValue(int value) {
-        eBGPHJCLGKC_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._CooperateChallengeSettleInfo.EACPNCPOKGE EBGPHJCLGKC = 20002;</code>
-       * @return The eBGPHJCLGKC.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE getEBGPHJCLGKC() {
-        emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE result = emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE.forNumber(eBGPHJCLGKC_);
-        return result == null ? emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>._CooperateChallengeSettleInfo.EACPNCPOKGE EBGPHJCLGKC = 20002;</code>
-       * @param value The eBGPHJCLGKC to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setEBGPHJCLGKC(emu.grasscutter.net.proto.CooperateChallengeSettleInfo._CooperateChallengeSettleInfo.EACPNCPOKGE value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000008;
-        eBGPHJCLGKC_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._CooperateChallengeSettleInfo.EACPNCPOKGE EBGPHJCLGKC = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEBGPHJCLGKC() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        eBGPHJCLGKC_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 8;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -4116,58 +2999,344 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 8;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
       public Builder setDifficultyId(int value) {
 
         difficultyId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 6;</code>
+       * <code>uint32 difficulty_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         difficultyId_ = 0;
         onChanged();
         return this;
       }
 
-      private int iKLNEBCKENF_ ;
-      /**
-       * <code>uint32 IKLNEBCKENF = 3;</code>
-       * @return The iKLNEBCKENF.
-       */
-      @java.lang.Override
-      public int getIKLNEBCKENF() {
-        return iKLNEBCKENF_;
+      private com.google.protobuf.Internal.IntList lBICJELKNKD_ = emptyIntList();
+      private void ensureLBICJELKNKDIsMutable() {
+        if (!lBICJELKNKD_.isModifiable()) {
+          lBICJELKNKD_ = makeMutableCopy(lBICJELKNKD_);
+        }
+        bitField0_ |= 0x00000010;
       }
       /**
-       * <code>uint32 IKLNEBCKENF = 3;</code>
-       * @param value The iKLNEBCKENF to set.
+       * <code>repeated uint32 LBICJELKNKD = 9;</code>
+       * @return A list containing the lBICJELKNKD.
+       */
+      public java.util.List<java.lang.Integer>
+          getLBICJELKNKDList() {
+        lBICJELKNKD_.makeImmutable();
+        return lBICJELKNKD_;
+      }
+      /**
+       * <code>repeated uint32 LBICJELKNKD = 9;</code>
+       * @return The count of lBICJELKNKD.
+       */
+      public int getLBICJELKNKDCount() {
+        return lBICJELKNKD_.size();
+      }
+      /**
+       * <code>repeated uint32 LBICJELKNKD = 9;</code>
+       * @param index The index of the element to return.
+       * @return The lBICJELKNKD at the given index.
+       */
+      public int getLBICJELKNKD(int index) {
+        return lBICJELKNKD_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 LBICJELKNKD = 9;</code>
+       * @param index The index to set the value at.
+       * @param value The lBICJELKNKD to set.
        * @return This builder for chaining.
        */
-      public Builder setIKLNEBCKENF(int value) {
+      public Builder setLBICJELKNKD(
+          int index, int value) {
 
-        iKLNEBCKENF_ = value;
-        bitField0_ |= 0x00000020;
+        ensureLBICJELKNKDIsMutable();
+        lBICJELKNKD_.setInt(index, value);
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 IKLNEBCKENF = 3;</code>
+       * <code>repeated uint32 LBICJELKNKD = 9;</code>
+       * @param value The lBICJELKNKD to add.
        * @return This builder for chaining.
        */
-      public Builder clearIKLNEBCKENF() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        iKLNEBCKENF_ = 0;
+      public Builder addLBICJELKNKD(int value) {
+
+        ensureLBICJELKNKDIsMutable();
+        lBICJELKNKD_.addInt(value);
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
+      }
+      /**
+       * <code>repeated uint32 LBICJELKNKD = 9;</code>
+       * @param values The lBICJELKNKD to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllLBICJELKNKD(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureLBICJELKNKDIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, lBICJELKNKD_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 LBICJELKNKD = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLBICJELKNKD() {
+        lBICJELKNKD_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL> hHPHJMGKBFN_ =
+        java.util.Collections.emptyList();
+      private void ensureHHPHJMGKBFNIsMutable() {
+        if (!((bitField0_ & 0x00000020) != 0)) {
+          hHPHJMGKBFN_ = new java.util.ArrayList<emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL>(hHPHJMGKBFN_);
+          bitField0_ |= 0x00000020;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPLOrBuilder> hHPHJMGKBFNBuilder_;
+
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL> getHHPHJMGKBFNList() {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(hHPHJMGKBFN_);
+        } else {
+          return hHPHJMGKBFNBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public int getHHPHJMGKBFNCount() {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          return hHPHJMGKBFN_.size();
+        } else {
+          return hHPHJMGKBFNBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL getHHPHJMGKBFN(int index) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          return hHPHJMGKBFN_.get(index);
+        } else {
+          return hHPHJMGKBFNBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public Builder setHHPHJMGKBFN(
+          int index, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL value) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureHHPHJMGKBFNIsMutable();
+          hHPHJMGKBFN_.set(index, value);
+          onChanged();
+        } else {
+          hHPHJMGKBFNBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public Builder setHHPHJMGKBFN(
+          int index, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder builderForValue) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          ensureHHPHJMGKBFNIsMutable();
+          hHPHJMGKBFN_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          hHPHJMGKBFNBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public Builder addHHPHJMGKBFN(emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL value) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureHHPHJMGKBFNIsMutable();
+          hHPHJMGKBFN_.add(value);
+          onChanged();
+        } else {
+          hHPHJMGKBFNBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public Builder addHHPHJMGKBFN(
+          int index, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL value) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureHHPHJMGKBFNIsMutable();
+          hHPHJMGKBFN_.add(index, value);
+          onChanged();
+        } else {
+          hHPHJMGKBFNBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public Builder addHHPHJMGKBFN(
+          emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder builderForValue) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          ensureHHPHJMGKBFNIsMutable();
+          hHPHJMGKBFN_.add(builderForValue.build());
+          onChanged();
+        } else {
+          hHPHJMGKBFNBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public Builder addHHPHJMGKBFN(
+          int index, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder builderForValue) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          ensureHHPHJMGKBFNIsMutable();
+          hHPHJMGKBFN_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          hHPHJMGKBFNBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public Builder addAllHHPHJMGKBFN(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL> values) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          ensureHHPHJMGKBFNIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, hHPHJMGKBFN_);
+          onChanged();
+        } else {
+          hHPHJMGKBFNBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public Builder clearHHPHJMGKBFN() {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          hHPHJMGKBFN_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000020);
+          onChanged();
+        } else {
+          hHPHJMGKBFNBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public Builder removeHHPHJMGKBFN(int index) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          ensureHHPHJMGKBFNIsMutable();
+          hHPHJMGKBFN_.remove(index);
+          onChanged();
+        } else {
+          hHPHJMGKBFNBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder getHHPHJMGKBFNBuilder(
+          int index) {
+        return internalGetHHPHJMGKBFNFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPLOrBuilder getHHPHJMGKBFNOrBuilder(
+          int index) {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          return hHPHJMGKBFN_.get(index);  } else {
+          return hHPHJMGKBFNBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPLOrBuilder> 
+           getHHPHJMGKBFNOrBuilderList() {
+        if (hHPHJMGKBFNBuilder_ != null) {
+          return hHPHJMGKBFNBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(hHPHJMGKBFN_);
+        }
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder addHHPHJMGKBFNBuilder() {
+        return internalGetHHPHJMGKBFNFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder addHHPHJMGKBFNBuilder(
+          int index) {
+        return internalGetHHPHJMGKBFNFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .DOEGIPLIEPL HHPHJMGKBFN = 11;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder> 
+           getHHPHJMGKBFNBuilderList() {
+        return internalGetHHPHJMGKBFNFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPLOrBuilder> 
+          internalGetHHPHJMGKBFNFieldBuilder() {
+        if (hHPHJMGKBFNBuilder_ == null) {
+          hHPHJMGKBFNBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPL.Builder, emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.DOEGIPLIEPLOrBuilder>(
+                  hHPHJMGKBFN_,
+                  ((bitField0_ & 0x00000020) != 0),
+                  getParentForChildren(),
+                  isClean());
+          hHPHJMGKBFN_ = null;
+        }
+        return hHPHJMGKBFNBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_CooperateChallengeSettleInfo)
@@ -4227,15 +3396,10 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__CooperateChallengeSettleInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_descriptor;
+    internal_static__CooperateChallengeSettleInfo_SettleEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_fieldAccessorTable;
+      internal_static__CooperateChallengeSettleInfo_SettleEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -4245,32 +3409,29 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n#_CooperateChallengeSettleInfo.proto\032\033E" +
-      "xhibitionDisplayInfo.proto\032\024ProfilePictu" +
-      "re.proto\"\344\005\n\035_CooperateChallengeSettleIn" +
-      "fo\022A\n\013GMNBBBOLHDH\030\240\234\001 \003(\0132*._CooperateCh" +
-      "allengeSettleInfo.FGCJMIDEKMB\022@\n\014_settle" +
-      "_list\030\005 \003(\0132*._CooperateChallengeSettleI" +
-      "nfo.JOPDICINNLJ\022\025\n\013MIFCBDAIKNH\030\241\234\001 \003(\r\022A" +
-      "\n\013EBGPHJCLGKC\030\242\234\001 \001(\0162*._CooperateChalle" +
-      "ngeSettleInfo.EACPNCPOKGE\022\025\n\rdifficulty_" +
-      "id\030\006 \001(\r\022\023\n\013IKLNEBCKENF\030\003 \001(\r\032I\n\013FGCJMID" +
-      "EKMB\022\020\n\010uid_list\030\013 \003(\r\022\023\n\013EOAFEBOFEJB\030\014 " +
-      "\001(\005\022\023\n\013FAFDNMIEMEL\030\r \001(\r\032\343\001\n\013JOPDICINNLJ" +
-      "\022(\n\017profile_picture\030\002 \001(\0132\017.ProfilePictu" +
-      "re\022)\n\tcard_list\030\013 \003(\0132\026.ExhibitionDispla" +
-      "yInfo\022\026\n\016_xbox_gamertag\030\t \001(\t\022\020\n\010nicknam" +
-      "e\030\016 \001(\t\022\023\n\013OFEHCJOPEIG\030\n \003(\r\022\021\n\tonline_i" +
-      "d\030\007 \001(\t\022\013\n\003uid\030\014 \001(\r\022\r\n\005score\030\003 \001(\r\022\021\n\ta" +
-      "dd_score\030\001 \001(\r\"\206\001\n\013EACPNCPOKGE\022\"\n\036EACPNC" +
-      "POKGE_SETTLE_REASON_NONE\020\000\022\"\n\036EACPNCPOKG" +
-      "E_SETTLE_REASON_SUCC\020\001\022/\n+EACPNCPOKGE_SE" +
-      "TTLE_REASON_PLAYER_NOT_ENOUGH\020\002B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n#_CooperateChallengeSettleInfo.proto\032$C" +
+      "ooperateChallengeSettleReason.proto\032\021DOE" +
+      "GIPLIEPL.proto\032\033ExhibitionDisplayInfo.pr" +
+      "oto\032\024ProfilePicture.proto\"\341\003\n\035_Cooperate" +
+      "ChallengeSettleInfo\0224\n\013MKMENHHJPFC\030\001 \001(\016" +
+      "2\037.CooperateChallengeSettleReason\022\023\n\013CKC" +
+      "OEJACHDI\030\002 \001(\r\022@\n\014_settle_list\030\006 \003(\0132*._" +
+      "CooperateChallengeSettleInfo.SettleEntry" +
+      "\022\025\n\rdifficulty_id\030\010 \001(\r\022\023\n\013LBICJELKNKD\030\t" +
+      " \003(\r\022!\n\013HHPHJMGKBFN\030\013 \003(\0132\014.DOEGIPLIEPL\032" +
+      "\343\001\n\013SettleEntry\022\023\n\013AAAIONIAOCC\030\003 \003(\r\022\021\n\t" +
+      "online_id\030\004 \001(\t\022(\n\017profile_picture\030\005 \001(\013" +
+      "2\017.ProfilePicture\022\020\n\010nickname\030\007 \001(\t\022)\n\tc" +
+      "ard_list\030\010 \003(\0132\026.ExhibitionDisplayInfo\022\r" +
+      "\n\005score\030\n \001(\r\022\021\n\tadd_score\030\r \001(\r\022\013\n\003uid\030" +
+      "\016 \001(\r\022\026\n\016_xbox_gamertag\030\017 \001(\tB\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ProfilePictureOuterClass.getDescriptor(),
         });
@@ -4279,20 +3440,16 @@ public final class CooperateChallengeSettleInfo extends com.google.protobuf.Gene
     internal_static__CooperateChallengeSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__CooperateChallengeSettleInfo_descriptor,
-        new java.lang.String[] { "GMNBBBOLHDH", "SettleList", "MIFCBDAIKNH", "EBGPHJCLGKC", "DifficultyId", "IKLNEBCKENF", });
-    internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_descriptor =
+        new java.lang.String[] { "MKMENHHJPFC", "CKCOEJACHDI", "SettleList", "DifficultyId", "LBICJELKNKD", "HHPHJMGKBFN", });
+    internal_static__CooperateChallengeSettleInfo_SettleEntry_descriptor =
       internal_static__CooperateChallengeSettleInfo_descriptor.getNestedType(0);
-    internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_fieldAccessorTable = new
+    internal_static__CooperateChallengeSettleInfo_SettleEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static__CooperateChallengeSettleInfo_FGCJMIDEKMB_descriptor,
-        new java.lang.String[] { "UidList", "EOAFEBOFEJB", "FAFDNMIEMEL", });
-    internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_descriptor =
-      internal_static__CooperateChallengeSettleInfo_descriptor.getNestedType(1);
-    internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static__CooperateChallengeSettleInfo_JOPDICINNLJ_descriptor,
-        new java.lang.String[] { "ProfilePicture", "CardList", "XboxGamertag", "Nickname", "OFEHCJOPEIG", "OnlineId", "Uid", "Score", "AddScore", });
+        internal_static__CooperateChallengeSettleInfo_SettleEntry_descriptor,
+        new java.lang.String[] { "AAAIONIAOCC", "OnlineId", "ProfilePicture", "Nickname", "CardList", "Score", "AddScore", "Uid", "XboxGamertag", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.CooperateChallengeSettleReasonOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.DOEGIPLIEPLOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ProfilePictureOuterClass.getDescriptor();
   }

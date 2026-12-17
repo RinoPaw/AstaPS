@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message _BeyondBlinkMpActionConfig {
+  BeyondVector3Config pos = 1;
+  BeyondVector3Config rot = 2;
+}

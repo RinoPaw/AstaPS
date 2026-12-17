@@ -5,10 +5,10 @@ import emu.grasscutter.game.activity.GameActivity;
 import emu.grasscutter.game.activity.PlayerActivityData;
 import emu.grasscutter.game.props.ActivityType;
 import emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo;
-import emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM;
-import emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE;
-import emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH;
-import emu.grasscutter.net.proto.PPOBOBDKPHIOuterClass.PPOBOBDKPHI;
+import emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord;
+import emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass;
+import emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo;
+import emu.grasscutter.net.proto.LeyLineChallengeAvatarSnapshotsOuterClass.LeyLineChallengeAvatarSnapshots;
 import emu.grasscutter.net.proto.LeyLineChallengeDetailInfo._LeyLineChallengeDetailInfo;
 
 @GameActivity(ActivityType.NEW_ACTIVITY_LEY_LINE_CHALLENGE)
@@ -21,16 +21,15 @@ public class LeyLineChallengeActivityHandler extends ActivityHandler {
         // Watcher progress is the activity's persistent state.
     }
 
-    public static JJKBEPPIFIE buildSummaryState(
+    public static LeyLineChallengeDataOuterClass.LeyLineChallengeData buildSummaryState(
             LeyLineChallengeData.Schedule schedule, boolean active) {
         int scheduleId = schedule == null ? 0 : schedule.id();
         var state =
-                JJKBEPPIFIE.newBuilder()
-                        .setEBMOODIKLDM(3)
-                        .setKOMPLLJLEOL(active)
-                        .setFIDIFABIGBH(scheduleId);
+                LeyLineChallengeDataOuterClass.LeyLineChallengeData.newBuilder()
+                        .setIsShowRecord(active)
+                        .setActivityScheduleId(scheduleId);
         if (schedule != null) {
-            state.setOFCFHPFDGLD(PPOBOBDKPHI.newBuilder().setScheduleId(scheduleId));
+            state.setAvatarSnapshots(LeyLineChallengeAvatarSnapshots.newBuilder().setScheduleId(scheduleId));
         }
         return state.build();
     }
@@ -49,19 +48,19 @@ public class LeyLineChallengeActivityHandler extends ActivityHandler {
         activityInfo.setIsFinished(false);
 
         var detail = _LeyLineChallengeDetailInfo.newBuilder();
-        detail.setALJFGLAPKKM(buildSummaryState(schedule, active));
-        detail.setLBCGNOOJDIC(active);
+        detail.setData(buildSummaryState(schedule, active));
+        detail.setIsActive(active);
 
         if (active) {
             for (int difficulty = 1; difficulty <= schedule.levelIds().size(); difficulty++) {
-                detail.addDifficultyInfoList(MKADIBABGKH.newBuilder().setDifficulty(difficulty));
+                detail.addDifficultyInfoList(LeyLineChallengeDifficultyInfo.newBuilder().setDifficulty(difficulty));
             }
-            detail.setIDIHOMKNMHE(
-                    HDHLLCCCLJM.newBuilder()
+            detail.setMPDLBANDCPD(
+                    LeyLineChallengeScheduleRecord.newBuilder()
                             .setScheduleId(scheduleId)
                             .setTimestamp(now)
                             .build());
-            detail.setLEEHFFLICIK(schedule.end());
+            detail.setEndTime(schedule.end());
         }
 
         if (playerActivityData != null) {
@@ -70,8 +69,8 @@ public class LeyLineChallengeActivityHandler extends ActivityHandler {
                 if (watcher.getWatcherId() < FIRST_WATCHER
                         || watcher.getWatcherId() > LAST_WATCHER
                         || watcher.getCurProgress() <= 0) continue;
-                detail.addHDAKHICDPPN(
-                        HDHLLCCCLJM.newBuilder()
+                detail.addLeyLineChallengeScheduleRecordList(
+                        LeyLineChallengeScheduleRecord.newBuilder()
                                 .setDifficulty(difficulty)
                                 .setScheduleId(scheduleId)
                                 .setTimestamp(now));

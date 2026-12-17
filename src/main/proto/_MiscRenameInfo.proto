@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _MiscRenameInfo {
+  uint32 rename_id = 7;
+  string name = 13;
+}

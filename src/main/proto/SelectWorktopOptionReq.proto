@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 29298
 message SelectWorktopOptionReq {
-  uint32 gadget_entity_id = 15;
-  uint32 CJIPKAIPCIB = 3;
-  uint32 option_id = 9;
+  uint32 CLDFPBMLEJC = 2;
+  uint32 gadget_entity_id = 7;
+  uint32 option_id = 11;
 }

@@ -2,9 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "Retcode.proto";
-
+// CmdId: 20343
 message WidgetDoBagRsp {
-  uint32 material_id = 12;
-  int32 retcode = 1;
+  uint32 material_id = 9;
+  int32 retcode = 15;
 }

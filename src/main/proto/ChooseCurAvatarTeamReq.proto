@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 22396
 message ChooseCurAvatarTeamReq {
-  uint32 team_id = 12;
+  uint32 team_id = 5;
 }

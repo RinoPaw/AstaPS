@@ -3,10 +3,10 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message PacketHead {
-  uint32 NAOICAHMEBA = 7;
-  uint64 sent_ms = 6;
-  uint32 KIBNBAGOICF = 9;
-  uint32 IJAEGLBPOBJ = 10;
   uint32 client_sequence_id = 3;
-  uint32 NHBKNKEIPAB = 8;
+  uint64 sent_ms = 6;
+  uint32 POPKNKNCGJE = 7;
+  uint32 _raw_length = 8;
+  uint32 _fragment_index = 9;
+  uint32 _fragment_count = 10;
 }

@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FollowType.proto";
+import "LGNNIKOAIKG.proto";
+import "Vector.proto";
+
+// CmdId: 26916
+message BeginCameraSceneLookWithTemplateNotify {
+  FollowType follow_type = 1;
+  uint32 template_id = 2;
+  Vector DNGFKLILKFG = 4;
+  bool KGEBOLDPBDG = 5;
+  Vector ADJIFOPNMJI = 6;
+  float duration = 7;
+  LGNNIKOAIKG CFLPOECGDMH = 8;
+  uint32 entity_id = 9;
+  float PAPMHLBENFG = 10;
+  float KHEDLOFBIME = 11;
+  LGNNIKOAIKG IPPMMJACCAE = 12;
+  bool is_buff_valid = 13;
+  repeated string other_params = 14;
+  bool BJOMJHKDNKB = 15;
+}

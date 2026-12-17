@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalMonsterAiTerritoryParameterData.proto";
+
+message _MonsterAiTerritory {
+  BeyondLocalMonsterAiTerritoryParameterData IPOOOFPOKOO = 1;
+}

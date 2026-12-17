@@ -31,10 +31,10 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 EOOPLKDIDJO = 20000;</code>
-     * @return The eOOPLKDIDJO.
+     * <code>uint32 FAKFCELCGJI = 12;</code>
+     * @return The fAKFCELCGJI.
      */
-    int getEOOPLKDIDJO();
+    int getFAKFCELCGJI();
   }
   /**
    * Protobuf type {@code _OneShotLevelInfo}
@@ -78,15 +78,15 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.class, emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.Builder.class);
     }
 
-    public static final int EOOPLKDIDJO_FIELD_NUMBER = 20000;
-    private int eOOPLKDIDJO_ = 0;
+    public static final int FAKFCELCGJI_FIELD_NUMBER = 12;
+    private int fAKFCELCGJI_ = 0;
     /**
-     * <code>uint32 EOOPLKDIDJO = 20000;</code>
-     * @return The eOOPLKDIDJO.
+     * <code>uint32 FAKFCELCGJI = 12;</code>
+     * @return The fAKFCELCGJI.
      */
     @java.lang.Override
-    public int getEOOPLKDIDJO() {
-      return eOOPLKDIDJO_;
+    public int getFAKFCELCGJI() {
+      return fAKFCELCGJI_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (eOOPLKDIDJO_ != 0) {
-        output.writeUInt32(20000, eOOPLKDIDJO_);
+      if (fAKFCELCGJI_ != 0) {
+        output.writeUInt32(12, fAKFCELCGJI_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eOOPLKDIDJO_ != 0) {
+      if (fAKFCELCGJI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, eOOPLKDIDJO_);
+          .computeUInt32Size(12, fAKFCELCGJI_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo other = (emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo) obj;
 
-      if (getEOOPLKDIDJO()
-          != other.getEOOPLKDIDJO()) return false;
+      if (getFAKFCELCGJI()
+          != other.getFAKFCELCGJI()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + EOOPLKDIDJO_FIELD_NUMBER;
-      hash = (53 * hash) + getEOOPLKDIDJO();
+      hash = (37 * hash) + FAKFCELCGJI_FIELD_NUMBER;
+      hash = (53 * hash) + getFAKFCELCGJI();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eOOPLKDIDJO_ = 0;
+        fAKFCELCGJI_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.eOOPLKDIDJO_ = eOOPLKDIDJO_;
+          result.fAKFCELCGJI_ = fAKFCELCGJI_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo other) {
         if (other == emu.grasscutter.net.proto.OneShotLevelInfo._OneShotLevelInfo.getDefaultInstance()) return this;
-        if (other.getEOOPLKDIDJO() != 0) {
-          setEOOPLKDIDJO(other.getEOOPLKDIDJO());
+        if (other.getFAKFCELCGJI() != 0) {
+          setFAKFCELCGJI(other.getFAKFCELCGJI());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                eOOPLKDIDJO_ = input.readUInt32();
+              case 96: {
+                fAKFCELCGJI_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int eOOPLKDIDJO_ ;
+      private int fAKFCELCGJI_ ;
       /**
-       * <code>uint32 EOOPLKDIDJO = 20000;</code>
-       * @return The eOOPLKDIDJO.
+       * <code>uint32 FAKFCELCGJI = 12;</code>
+       * @return The fAKFCELCGJI.
        */
       @java.lang.Override
-      public int getEOOPLKDIDJO() {
-        return eOOPLKDIDJO_;
+      public int getFAKFCELCGJI() {
+        return fAKFCELCGJI_;
       }
       /**
-       * <code>uint32 EOOPLKDIDJO = 20000;</code>
-       * @param value The eOOPLKDIDJO to set.
+       * <code>uint32 FAKFCELCGJI = 12;</code>
+       * @param value The fAKFCELCGJI to set.
        * @return This builder for chaining.
        */
-      public Builder setEOOPLKDIDJO(int value) {
+      public Builder setFAKFCELCGJI(int value) {
 
-        eOOPLKDIDJO_ = value;
+        fAKFCELCGJI_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 EOOPLKDIDJO = 20000;</code>
+       * <code>uint32 FAKFCELCGJI = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEOOPLKDIDJO() {
+      public Builder clearFAKFCELCGJI() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        eOOPLKDIDJO_ = 0;
+        fAKFCELCGJI_ = 0;
         onChanged();
         return this;
       }
@@ -481,9 +481,9 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027_OneShotLevelInfo.proto\"*\n\021_OneShotLev" +
-      "elInfo\022\025\n\013EOOPLKDIDJO\030\240\234\001 \001(\rB\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\027_OneShotLevelInfo.proto\"(\n\021_OneShotLev" +
+      "elInfo\022\023\n\013FAKFCELCGJI\030\014 \001(\rB\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -494,7 +494,7 @@ public final class OneShotLevelInfo extends com.google.protobuf.GeneratedFile {
     internal_static__OneShotLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__OneShotLevelInfo_descriptor,
-        new java.lang.String[] { "EOOPLKDIDJO", });
+        new java.lang.String[] { "FAKFCELCGJI", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

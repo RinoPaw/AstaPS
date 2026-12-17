@@ -31,23 +31,27 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 config_id_list = 8;</code>
+     * <code>repeated uint32 config_id_list = 15;</code>
      * @return A list containing the configIdList.
      */
     java.util.List<java.lang.Integer> getConfigIdListList();
     /**
-     * <code>repeated uint32 config_id_list = 8;</code>
+     * <code>repeated uint32 config_id_list = 15;</code>
      * @return The count of configIdList.
      */
     int getConfigIdListCount();
     /**
-     * <code>repeated uint32 config_id_list = 8;</code>
+     * <code>repeated uint32 config_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The configIdList at the given index.
      */
     int getConfigIdList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 28672
+   * </pre>
+   *
    * Protobuf type {@code ServerAnnounceRevokeNotify}
    */
   public static final class ServerAnnounceRevokeNotify extends
@@ -90,12 +94,12 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
               emu.grasscutter.net.proto.ServerAnnounceRevokeNotifyOuterClass.ServerAnnounceRevokeNotify.class, emu.grasscutter.net.proto.ServerAnnounceRevokeNotifyOuterClass.ServerAnnounceRevokeNotify.Builder.class);
     }
 
-    public static final int CONFIG_ID_LIST_FIELD_NUMBER = 8;
+    public static final int CONFIG_ID_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList configIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 config_id_list = 8;</code>
+     * <code>repeated uint32 config_id_list = 15;</code>
      * @return A list containing the configIdList.
      */
     @java.lang.Override
@@ -104,14 +108,14 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
       return configIdList_;
     }
     /**
-     * <code>repeated uint32 config_id_list = 8;</code>
+     * <code>repeated uint32 config_id_list = 15;</code>
      * @return The count of configIdList.
      */
     public int getConfigIdListCount() {
       return configIdList_.size();
     }
     /**
-     * <code>repeated uint32 config_id_list = 8;</code>
+     * <code>repeated uint32 config_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The configIdList at the given index.
      */
@@ -136,7 +140,7 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
                         throws java.io.IOException {
       getSerializedSize();
       if (getConfigIdListList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(configIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < configIdList_.size(); i++) {
@@ -299,6 +303,10 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28672
+     * </pre>
+     *
      * Protobuf type {@code ServerAnnounceRevokeNotify}
      */
     public static final class Builder extends
@@ -419,13 +427,13 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 120: {
                 int v = input.readUInt32();
                 ensureConfigIdListIsMutable();
                 configIdList_.addInt(v);
                 break;
-              } // case 64
-              case 66: {
+              } // case 120
+              case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureConfigIdListIsMutable();
@@ -434,7 +442,7 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
                 }
                 input.popLimit(limit);
                 break;
-              } // case 66
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +468,7 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 config_id_list = 8;</code>
+       * <code>repeated uint32 config_id_list = 15;</code>
        * @return A list containing the configIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +477,14 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
         return configIdList_;
       }
       /**
-       * <code>repeated uint32 config_id_list = 8;</code>
+       * <code>repeated uint32 config_id_list = 15;</code>
        * @return The count of configIdList.
        */
       public int getConfigIdListCount() {
         return configIdList_.size();
       }
       /**
-       * <code>repeated uint32 config_id_list = 8;</code>
+       * <code>repeated uint32 config_id_list = 15;</code>
        * @param index The index of the element to return.
        * @return The configIdList at the given index.
        */
@@ -484,7 +492,7 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
         return configIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 config_id_list = 8;</code>
+       * <code>repeated uint32 config_id_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The configIdList to set.
        * @return This builder for chaining.
@@ -499,7 +507,7 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated uint32 config_id_list = 8;</code>
+       * <code>repeated uint32 config_id_list = 15;</code>
        * @param value The configIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +520,7 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated uint32 config_id_list = 8;</code>
+       * <code>repeated uint32 config_id_list = 15;</code>
        * @param values The configIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated uint32 config_id_list = 8;</code>
+       * <code>repeated uint32 config_id_list = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigIdList() {
@@ -603,7 +611,7 @@ public final class ServerAnnounceRevokeNotifyOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n ServerAnnounceRevokeNotify.proto\"4\n\032Se" +
       "rverAnnounceRevokeNotify\022\026\n\016config_id_li" +
-      "st\030\010 \003(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "st\030\017 \003(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

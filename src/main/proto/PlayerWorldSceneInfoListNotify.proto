@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "PlayerWorldSceneInfo.proto";
 
+// CmdId: 2964
 message PlayerWorldSceneInfoListNotify {
-  repeated uint32 unlocked_area_id_list = 693;
-  repeated PlayerWorldSceneInfo info_list = 6;
+  repeated PlayerWorldSceneInfo info_list = 15;
+  repeated uint32 unlocked_area_id_list = 744;
 }

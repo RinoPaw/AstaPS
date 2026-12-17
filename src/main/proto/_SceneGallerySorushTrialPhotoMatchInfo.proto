@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _SceneGallerySorushTrialPhotoMatchInfo {
+  bool JEOCDFMIMHM = 1;
+  bool NPOMAOMGPIO = 2;
+}

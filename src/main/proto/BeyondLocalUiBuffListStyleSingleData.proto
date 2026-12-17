@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiStyleStateData.proto";
+
+message BeyondLocalUiBuffListStyleSingleData {
+  uint32 id = 501;
+  string name = 502;
+  BeyondLocalUiStyleStateData state = 503;
+}

@@ -31,24 +31,28 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cur_buy_count = 12;</code>
+     * <code>uint32 cur_buy_count = 3;</code>
      * @return The curBuyCount.
      */
     int getCurBuyCount();
 
     /**
-     * <code>uint32 cur_value = 11;</code>
+     * <code>uint32 cur_value = 5;</code>
      * @return The curValue.
      */
     int getCurValue();
 
     /**
-     * <code>uint32 next_add_timestamp = 9;</code>
+     * <code>uint32 next_add_timestamp = 6;</code>
      * @return The nextAddTimestamp.
      */
     int getNextAddTimestamp();
   }
   /**
+   * <pre>
+   * CmdId: 6662
+   * </pre>
+   *
    * Protobuf type {@code ResinChangeNotify}
    */
   public static final class ResinChangeNotify extends
@@ -90,10 +94,10 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.ResinChangeNotifyOuterClass.ResinChangeNotify.class, emu.grasscutter.net.proto.ResinChangeNotifyOuterClass.ResinChangeNotify.Builder.class);
     }
 
-    public static final int CUR_BUY_COUNT_FIELD_NUMBER = 12;
+    public static final int CUR_BUY_COUNT_FIELD_NUMBER = 3;
     private int curBuyCount_ = 0;
     /**
-     * <code>uint32 cur_buy_count = 12;</code>
+     * <code>uint32 cur_buy_count = 3;</code>
      * @return The curBuyCount.
      */
     @java.lang.Override
@@ -101,10 +105,10 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
       return curBuyCount_;
     }
 
-    public static final int CUR_VALUE_FIELD_NUMBER = 11;
+    public static final int CUR_VALUE_FIELD_NUMBER = 5;
     private int curValue_ = 0;
     /**
-     * <code>uint32 cur_value = 11;</code>
+     * <code>uint32 cur_value = 5;</code>
      * @return The curValue.
      */
     @java.lang.Override
@@ -112,10 +116,10 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
       return curValue_;
     }
 
-    public static final int NEXT_ADD_TIMESTAMP_FIELD_NUMBER = 9;
+    public static final int NEXT_ADD_TIMESTAMP_FIELD_NUMBER = 6;
     private int nextAddTimestamp_ = 0;
     /**
-     * <code>uint32 next_add_timestamp = 9;</code>
+     * <code>uint32 next_add_timestamp = 6;</code>
      * @return The nextAddTimestamp.
      */
     @java.lang.Override
@@ -137,30 +141,30 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (nextAddTimestamp_ != 0) {
-        output.writeUInt32(9, nextAddTimestamp_);
+      if (curBuyCount_ != 0) {
+        output.writeUInt32(3, curBuyCount_);
       }
       if (curValue_ != 0) {
-        output.writeUInt32(11, curValue_);
+        output.writeUInt32(5, curValue_);
       }
-      if (curBuyCount_ != 0) {
-        output.writeUInt32(12, curBuyCount_);
+      if (nextAddTimestamp_ != 0) {
+        output.writeUInt32(6, nextAddTimestamp_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (nextAddTimestamp_ != 0) {
+      if (curBuyCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, nextAddTimestamp_);
+          .computeUInt32Size(3, curBuyCount_);
       }
       if (curValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, curValue_);
+          .computeUInt32Size(5, curValue_);
       }
-      if (curBuyCount_ != 0) {
+      if (nextAddTimestamp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, curBuyCount_);
+          .computeUInt32Size(6, nextAddTimestamp_);
       }
       return size;
     }
@@ -307,6 +311,10 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6662
+     * </pre>
+     *
      * Protobuf type {@code ResinChangeNotify}
      */
     public static final class Builder extends
@@ -432,21 +440,21 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 72: {
-                nextAddTimestamp_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 88: {
-                curValue_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
-              case 96: {
+              case 24: {
                 curBuyCount_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 24
+              case 40: {
+                curValue_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 48: {
+                nextAddTimestamp_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +474,7 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
 
       private int curBuyCount_ ;
       /**
-       * <code>uint32 cur_buy_count = 12;</code>
+       * <code>uint32 cur_buy_count = 3;</code>
        * @return The curBuyCount.
        */
       @java.lang.Override
@@ -474,7 +482,7 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
         return curBuyCount_;
       }
       /**
-       * <code>uint32 cur_buy_count = 12;</code>
+       * <code>uint32 cur_buy_count = 3;</code>
        * @param value The curBuyCount to set.
        * @return This builder for chaining.
        */
@@ -486,7 +494,7 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 cur_buy_count = 12;</code>
+       * <code>uint32 cur_buy_count = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurBuyCount() {
@@ -498,7 +506,7 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
 
       private int curValue_ ;
       /**
-       * <code>uint32 cur_value = 11;</code>
+       * <code>uint32 cur_value = 5;</code>
        * @return The curValue.
        */
       @java.lang.Override
@@ -506,7 +514,7 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
         return curValue_;
       }
       /**
-       * <code>uint32 cur_value = 11;</code>
+       * <code>uint32 cur_value = 5;</code>
        * @param value The curValue to set.
        * @return This builder for chaining.
        */
@@ -518,7 +526,7 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 cur_value = 11;</code>
+       * <code>uint32 cur_value = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurValue() {
@@ -530,7 +538,7 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
 
       private int nextAddTimestamp_ ;
       /**
-       * <code>uint32 next_add_timestamp = 9;</code>
+       * <code>uint32 next_add_timestamp = 6;</code>
        * @return The nextAddTimestamp.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
         return nextAddTimestamp_;
       }
       /**
-       * <code>uint32 next_add_timestamp = 9;</code>
+       * <code>uint32 next_add_timestamp = 6;</code>
        * @param value The nextAddTimestamp to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 next_add_timestamp = 9;</code>
+       * <code>uint32 next_add_timestamp = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextAddTimestamp() {
@@ -626,8 +634,8 @@ public final class ResinChangeNotifyOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027ResinChangeNotify.proto\"Y\n\021ResinChange" +
-      "Notify\022\025\n\rcur_buy_count\030\014 \001(\r\022\021\n\tcur_val" +
-      "ue\030\013 \001(\r\022\032\n\022next_add_timestamp\030\t \001(\rB\033\n\031" +
+      "Notify\022\025\n\rcur_buy_count\030\003 \001(\r\022\021\n\tcur_val" +
+      "ue\030\005 \001(\r\022\032\n\022next_add_timestamp\030\006 \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

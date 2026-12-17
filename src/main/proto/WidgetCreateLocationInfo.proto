@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message WidgetCreateLocationInfo {
-  Vector pos = 13;
-  Vector rot = 15;
+  Vector pos = 7;
+  Vector rot = 9;
 }

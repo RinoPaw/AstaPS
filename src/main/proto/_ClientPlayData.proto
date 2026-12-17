@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "_ClientPlayInfo.proto";
 
 message _ClientPlayData {
-  repeated _ClientPlayInfo play_info_list = 2;
+  repeated _ClientPlayInfo play_info_list = 15;
 }

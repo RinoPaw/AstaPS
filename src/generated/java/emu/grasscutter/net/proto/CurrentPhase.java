@@ -31,21 +31,21 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 EMBJNKGJLFN = 2;</code>
-     * @return The eMBJNKGJLFN.
+     * <code>.BeyondReferenceCategory HFEOPMBNFCC = 1;</code>
+     * @return The enum numeric value on the wire for hFEOPMBNFCC.
      */
-    int getEMBJNKGJLFN();
+    int getHFEOPMBNFCCValue();
+    /**
+     * <code>.BeyondReferenceCategory HFEOPMBNFCC = 1;</code>
+     * @return The hFEOPMBNFCC.
+     */
+    emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory getHFEOPMBNFCC();
 
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
-     * @return The enum numeric value on the wire for kKFBGJGDAJI.
+     * <code>uint32 MGHIPCHMOHF = 2;</code>
+     * @return The mGHIPCHMOHF.
      */
-    int getKKFBGJGDAJIValue();
-    /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
-     * @return The kKFBGJGDAJI.
-     */
-    emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK getKKFBGJGDAJI();
+    int getMGHIPCHMOHF();
   }
   /**
    * Protobuf type {@code _CurrentPhase}
@@ -69,7 +69,7 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _CurrentPhase() {
-      kKFBGJGDAJI_ = 0;
+      hFEOPMBNFCC_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -90,33 +90,33 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.class, emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.Builder.class);
     }
 
-    public static final int EMBJNKGJLFN_FIELD_NUMBER = 2;
-    private int eMBJNKGJLFN_ = 0;
+    public static final int HFEOPMBNFCC_FIELD_NUMBER = 1;
+    private int hFEOPMBNFCC_ = 0;
     /**
-     * <code>uint32 EMBJNKGJLFN = 2;</code>
-     * @return The eMBJNKGJLFN.
+     * <code>.BeyondReferenceCategory HFEOPMBNFCC = 1;</code>
+     * @return The enum numeric value on the wire for hFEOPMBNFCC.
      */
-    @java.lang.Override
-    public int getEMBJNKGJLFN() {
-      return eMBJNKGJLFN_;
+    @java.lang.Override public int getHFEOPMBNFCCValue() {
+      return hFEOPMBNFCC_;
+    }
+    /**
+     * <code>.BeyondReferenceCategory HFEOPMBNFCC = 1;</code>
+     * @return The hFEOPMBNFCC.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory getHFEOPMBNFCC() {
+      emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory result = emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory.forNumber(hFEOPMBNFCC_);
+      return result == null ? emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory.UNRECOGNIZED : result;
     }
 
-    public static final int KKFBGJGDAJI_FIELD_NUMBER = 20001;
-    private int kKFBGJGDAJI_ = 0;
+    public static final int MGHIPCHMOHF_FIELD_NUMBER = 2;
+    private int mGHIPCHMOHF_ = 0;
     /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
-     * @return The enum numeric value on the wire for kKFBGJGDAJI.
+     * <code>uint32 MGHIPCHMOHF = 2;</code>
+     * @return The mGHIPCHMOHF.
      */
-    @java.lang.Override public int getKKFBGJGDAJIValue() {
-      return kKFBGJGDAJI_;
-    }
-    /**
-     * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
-     * @return The kKFBGJGDAJI.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK getKKFBGJGDAJI() {
-      emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK result = emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.forNumber(kKFBGJGDAJI_);
-      return result == null ? emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.UNRECOGNIZED : result;
+    @java.lang.Override
+    public int getMGHIPCHMOHF() {
+      return mGHIPCHMOHF_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -133,23 +133,23 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (eMBJNKGJLFN_ != 0) {
-        output.writeUInt32(2, eMBJNKGJLFN_);
+      if (hFEOPMBNFCC_ != emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory.BeyondReferenceCategory_OFFICIAL.getNumber()) {
+        output.writeEnum(1, hFEOPMBNFCC_);
       }
-      if (kKFBGJGDAJI_ != emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.DEGDFAOEICK_OFFICIAL.getNumber()) {
-        output.writeEnum(20001, kKFBGJGDAJI_);
+      if (mGHIPCHMOHF_ != 0) {
+        output.writeUInt32(2, mGHIPCHMOHF_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eMBJNKGJLFN_ != 0) {
+      if (hFEOPMBNFCC_ != emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory.BeyondReferenceCategory_OFFICIAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, eMBJNKGJLFN_);
+          .computeEnumSize(1, hFEOPMBNFCC_);
       }
-      if (kKFBGJGDAJI_ != emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.DEGDFAOEICK_OFFICIAL.getNumber()) {
+      if (mGHIPCHMOHF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(20001, kKFBGJGDAJI_);
+          .computeUInt32Size(2, mGHIPCHMOHF_);
       }
       return size;
     }
@@ -175,9 +175,9 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.CurrentPhase._CurrentPhase other = (emu.grasscutter.net.proto.CurrentPhase._CurrentPhase) obj;
 
-      if (getEMBJNKGJLFN()
-          != other.getEMBJNKGJLFN()) return false;
-      if (kKFBGJGDAJI_ != other.kKFBGJGDAJI_) return false;
+      if (hFEOPMBNFCC_ != other.hFEOPMBNFCC_) return false;
+      if (getMGHIPCHMOHF()
+          != other.getMGHIPCHMOHF()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -189,10 +189,10 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + EMBJNKGJLFN_FIELD_NUMBER;
-      hash = (53 * hash) + getEMBJNKGJLFN();
-      hash = (37 * hash) + KKFBGJGDAJI_FIELD_NUMBER;
-      hash = (53 * hash) + kKFBGJGDAJI_;
+      hash = (37 * hash) + HFEOPMBNFCC_FIELD_NUMBER;
+      hash = (53 * hash) + hFEOPMBNFCC_;
+      hash = (37 * hash) + MGHIPCHMOHF_FIELD_NUMBER;
+      hash = (53 * hash) + getMGHIPCHMOHF();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -324,8 +324,8 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eMBJNKGJLFN_ = 0;
-        kKFBGJGDAJI_ = 0;
+        hFEOPMBNFCC_ = 0;
+        mGHIPCHMOHF_ = 0;
         return this;
       }
 
@@ -360,10 +360,10 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.eMBJNKGJLFN_ = eMBJNKGJLFN_;
+          result.hFEOPMBNFCC_ = hFEOPMBNFCC_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.kKFBGJGDAJI_ = kKFBGJGDAJI_;
+          result.mGHIPCHMOHF_ = mGHIPCHMOHF_;
         }
       }
 
@@ -379,11 +379,11 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CurrentPhase._CurrentPhase other) {
         if (other == emu.grasscutter.net.proto.CurrentPhase._CurrentPhase.getDefaultInstance()) return this;
-        if (other.getEMBJNKGJLFN() != 0) {
-          setEMBJNKGJLFN(other.getEMBJNKGJLFN());
+        if (other.hFEOPMBNFCC_ != 0) {
+          setHFEOPMBNFCCValue(other.getHFEOPMBNFCCValue());
         }
-        if (other.kKFBGJGDAJI_ != 0) {
-          setKKFBGJGDAJIValue(other.getKKFBGJGDAJIValue());
+        if (other.getMGHIPCHMOHF() != 0) {
+          setMGHIPCHMOHF(other.getMGHIPCHMOHF());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -409,16 +409,16 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 16: {
-                eMBJNKGJLFN_ = input.readUInt32();
+              case 8: {
+                hFEOPMBNFCC_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 160008: {
-                kKFBGJGDAJI_ = input.readEnum();
+              } // case 8
+              case 16: {
+                mGHIPCHMOHF_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -436,86 +436,86 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int eMBJNKGJLFN_ ;
+      private int hFEOPMBNFCC_ = 0;
       /**
-       * <code>uint32 EMBJNKGJLFN = 2;</code>
-       * @return The eMBJNKGJLFN.
+       * <code>.BeyondReferenceCategory HFEOPMBNFCC = 1;</code>
+       * @return The enum numeric value on the wire for hFEOPMBNFCC.
        */
-      @java.lang.Override
-      public int getEMBJNKGJLFN() {
-        return eMBJNKGJLFN_;
+      @java.lang.Override public int getHFEOPMBNFCCValue() {
+        return hFEOPMBNFCC_;
       }
       /**
-       * <code>uint32 EMBJNKGJLFN = 2;</code>
-       * @param value The eMBJNKGJLFN to set.
+       * <code>.BeyondReferenceCategory HFEOPMBNFCC = 1;</code>
+       * @param value The enum numeric value on the wire for hFEOPMBNFCC to set.
        * @return This builder for chaining.
        */
-      public Builder setEMBJNKGJLFN(int value) {
-
-        eMBJNKGJLFN_ = value;
+      public Builder setHFEOPMBNFCCValue(int value) {
+        hFEOPMBNFCC_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 EMBJNKGJLFN = 2;</code>
+       * <code>.BeyondReferenceCategory HFEOPMBNFCC = 1;</code>
+       * @return The hFEOPMBNFCC.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory getHFEOPMBNFCC() {
+        emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory result = emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory.forNumber(hFEOPMBNFCC_);
+        return result == null ? emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.BeyondReferenceCategory HFEOPMBNFCC = 1;</code>
+       * @param value The hFEOPMBNFCC to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearEMBJNKGJLFN() {
+      public Builder setHFEOPMBNFCC(emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.BeyondReferenceCategory value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        hFEOPMBNFCC_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondReferenceCategory HFEOPMBNFCC = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHFEOPMBNFCC() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        eMBJNKGJLFN_ = 0;
+        hFEOPMBNFCC_ = 0;
         onChanged();
         return this;
       }
 
-      private int kKFBGJGDAJI_ = 0;
+      private int mGHIPCHMOHF_ ;
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
-       * @return The enum numeric value on the wire for kKFBGJGDAJI.
-       */
-      @java.lang.Override public int getKKFBGJGDAJIValue() {
-        return kKFBGJGDAJI_;
-      }
-      /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
-       * @param value The enum numeric value on the wire for kKFBGJGDAJI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKKFBGJGDAJIValue(int value) {
-        kKFBGJGDAJI_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
-       * @return The kKFBGJGDAJI.
+       * <code>uint32 MGHIPCHMOHF = 2;</code>
+       * @return The mGHIPCHMOHF.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK getKKFBGJGDAJI() {
-        emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK result = emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.forNumber(kKFBGJGDAJI_);
-        return result == null ? emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK.UNRECOGNIZED : result;
+      public int getMGHIPCHMOHF() {
+        return mGHIPCHMOHF_;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
-       * @param value The kKFBGJGDAJI to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>uint32 MGHIPCHMOHF = 2;</code>
+       * @param value The mGHIPCHMOHF to set.
        * @return This builder for chaining.
        */
-      public Builder setKKFBGJGDAJI(emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.DEGDFAOEICK value) {
-        java.util.Objects.requireNonNull(value);
+      public Builder setMGHIPCHMOHF(int value) {
+
+        mGHIPCHMOHF_ = value;
         bitField0_ |= 0x00000002;
-        kKFBGJGDAJI_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.DEGDFAOEICK KKFBGJGDAJI = 20001;</code>
+       * <code>uint32 MGHIPCHMOHF = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKKFBGJGDAJI() {
+      public Builder clearMGHIPCHMOHF() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        kKFBGJGDAJI_ = 0;
+        mGHIPCHMOHF_ = 0;
         onChanged();
         return this;
       }
@@ -585,24 +585,25 @@ public final class CurrentPhase extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023_CurrentPhase.proto\032\021DEGDFAOEICK.proto" +
-      "\"I\n\r_CurrentPhase\022\023\n\013EMBJNKGJLFN\030\002 \001(\r\022#" +
-      "\n\013KKFBGJGDAJI\030\241\234\001 \001(\0162\014.DEGDFAOEICKB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\023_CurrentPhase.proto\032\035BeyondReferenceCa" +
+      "tegory.proto\"S\n\r_CurrentPhase\022-\n\013HFEOPMB" +
+      "NFCC\030\001 \001(\0162\030.BeyondReferenceCategory\022\023\n\013" +
+      "MGHIPCHMOHF\030\002 \001(\rB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.getDescriptor(),
         });
     internal_static__CurrentPhase_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__CurrentPhase_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__CurrentPhase_descriptor,
-        new java.lang.String[] { "EMBJNKGJLFN", "KKFBGJGDAJI", });
+        new java.lang.String[] { "HFEOPMBNFCC", "MGHIPCHMOHF", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.DEGDFAOEICKOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondReferenceCategoryOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

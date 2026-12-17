@@ -31,16 +31,16 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 max_score = 2;</code>
-     * @return The maxScore.
-     */
-    int getMaxScore();
-
-    /**
      * <code>uint32 salvage_challenge_id = 1;</code>
      * @return The salvageChallengeId.
      */
     int getSalvageChallengeId();
+
+    /**
+     * <code>uint32 max_score = 2;</code>
+     * @return The maxScore.
+     */
+    int getMaxScore();
   }
   /**
    * Protobuf type {@code SalvageScoreChallengeInfo}
@@ -84,17 +84,6 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
               emu.grasscutter.net.proto.SalvageScoreChallengeInfoOuterClass.SalvageScoreChallengeInfo.class, emu.grasscutter.net.proto.SalvageScoreChallengeInfoOuterClass.SalvageScoreChallengeInfo.Builder.class);
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 2;
-    private int maxScore_ = 0;
-    /**
-     * <code>uint32 max_score = 2;</code>
-     * @return The maxScore.
-     */
-    @java.lang.Override
-    public int getMaxScore() {
-      return maxScore_;
-    }
-
     public static final int SALVAGE_CHALLENGE_ID_FIELD_NUMBER = 1;
     private int salvageChallengeId_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
     @java.lang.Override
     public int getSalvageChallengeId() {
       return salvageChallengeId_;
+    }
+
+    public static final int MAX_SCORE_FIELD_NUMBER = 2;
+    private int maxScore_ = 0;
+    /**
+     * <code>uint32 max_score = 2;</code>
+     * @return The maxScore.
+     */
+    @java.lang.Override
+    public int getMaxScore() {
+      return maxScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.SalvageScoreChallengeInfoOuterClass.SalvageScoreChallengeInfo other = (emu.grasscutter.net.proto.SalvageScoreChallengeInfoOuterClass.SalvageScoreChallengeInfo) obj;
 
-      if (getMaxScore()
-          != other.getMaxScore()) return false;
       if (getSalvageChallengeId()
           != other.getSalvageChallengeId()) return false;
+      if (getMaxScore()
+          != other.getMaxScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxScore();
       hash = (37 * hash) + SALVAGE_CHALLENGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSalvageChallengeId();
+      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        maxScore_ = 0;
         salvageChallengeId_ = 0;
+        maxScore_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
       private void buildPartial0(emu.grasscutter.net.proto.SalvageScoreChallengeInfoOuterClass.SalvageScoreChallengeInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.maxScore_ = maxScore_;
+          result.salvageChallengeId_ = salvageChallengeId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.salvageChallengeId_ = salvageChallengeId_;
+          result.maxScore_ = maxScore_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SalvageScoreChallengeInfoOuterClass.SalvageScoreChallengeInfo other) {
         if (other == emu.grasscutter.net.proto.SalvageScoreChallengeInfoOuterClass.SalvageScoreChallengeInfo.getDefaultInstance()) return this;
-        if (other.getMaxScore() != 0) {
-          setMaxScore(other.getMaxScore());
-        }
         if (other.getSalvageChallengeId() != 0) {
           setSalvageChallengeId(other.getSalvageChallengeId());
+        }
+        if (other.getMaxScore() != 0) {
+          setMaxScore(other.getMaxScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
                 break;
               case 8: {
                 salvageChallengeId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private int maxScore_ ;
-      /**
-       * <code>uint32 max_score = 2;</code>
-       * @return The maxScore.
-       */
-      @java.lang.Override
-      public int getMaxScore() {
-        return maxScore_;
-      }
-      /**
-       * <code>uint32 max_score = 2;</code>
-       * @param value The maxScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxScore(int value) {
-
-        maxScore_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 max_score = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaxScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        maxScore_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int salvageChallengeId_ ;
       /**
        * <code>uint32 salvage_challenge_id = 1;</code>
@@ -473,7 +441,7 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
       public Builder setSalvageChallengeId(int value) {
 
         salvageChallengeId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearSalvageChallengeId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         salvageChallengeId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int maxScore_ ;
+      /**
+       * <code>uint32 max_score = 2;</code>
+       * @return The maxScore.
+       */
+      @java.lang.Override
+      public int getMaxScore() {
+        return maxScore_;
+      }
+      /**
+       * <code>uint32 max_score = 2;</code>
+       * @param value The maxScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaxScore(int value) {
+
+        maxScore_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 max_score = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaxScore() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        maxScore_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037SalvageScoreChallengeInfo.proto\"L\n\031Sal" +
-      "vageScoreChallengeInfo\022\021\n\tmax_score\030\002 \001(" +
-      "\r\022\034\n\024salvage_challenge_id\030\001 \001(\rB\033\n\031emu.g" +
+      "vageScoreChallengeInfo\022\034\n\024salvage_challe" +
+      "nge_id\030\001 \001(\r\022\021\n\tmax_score\030\002 \001(\rB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class SalvageScoreChallengeInfoOuterClass extends com.google.protob
     internal_static_SalvageScoreChallengeInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SalvageScoreChallengeInfo_descriptor,
-        new java.lang.String[] { "MaxScore", "SalvageChallengeId", });
+        new java.lang.String[] { "SalvageChallengeId", "MaxScore", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

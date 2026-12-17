@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum IceCreatureAutoReplace {
+  ICE_CREATURE_AUTO_REPLACE_NONE = 0;
+  ICE_CREATURE_AUTO_REPLACE_AUTO_REPLACE = 1;
+  ICE_CREATURE_AUTO_REPLACE_NOT_AUTO_REPLACE = 2;
+}

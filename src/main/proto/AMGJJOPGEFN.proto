@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondSceneStuffData.proto";
+import "LNFAAKMEJEG.proto";
+
+message AMGJJOPGEFN {
+  repeated LNFAAKMEJEG KNDKIFADFLP = 1;
+  repeated BeyondSceneStuffData POBBIINBEIC = 2;
+  uint32 DFENHGPEOHM = 3;
+}

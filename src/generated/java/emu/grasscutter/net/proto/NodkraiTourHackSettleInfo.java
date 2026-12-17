@@ -31,28 +31,28 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_new_record = 2;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
+
+    /**
+     * <code>uint32 collect_num = 5;</code>
+     * @return The collectNum.
+     */
+    int getCollectNum();
+
+    /**
      * <code>uint32 hit_point = 6;</code>
      * @return The hitPoint.
      */
     int getHitPoint();
 
     /**
-     * <code>uint32 use_time = 8;</code>
+     * <code>uint32 use_time = 12;</code>
      * @return The useTime.
      */
     int getUseTime();
-
-    /**
-     * <code>uint32 collect_num = 9;</code>
-     * @return The collectNum.
-     */
-    int getCollectNum();
-
-    /**
-     * <code>bool is_new_record = 12;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
   }
   /**
    * Protobuf type {@code _NodkraiTourHackSettleInfo}
@@ -96,6 +96,28 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.NodkraiTourHackSettleInfo._NodkraiTourHackSettleInfo.class, emu.grasscutter.net.proto.NodkraiTourHackSettleInfo._NodkraiTourHackSettleInfo.Builder.class);
     }
 
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 2;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 2;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
+    }
+
+    public static final int COLLECT_NUM_FIELD_NUMBER = 5;
+    private int collectNum_ = 0;
+    /**
+     * <code>uint32 collect_num = 5;</code>
+     * @return The collectNum.
+     */
+    @java.lang.Override
+    public int getCollectNum() {
+      return collectNum_;
+    }
+
     public static final int HIT_POINT_FIELD_NUMBER = 6;
     private int hitPoint_ = 0;
     /**
@@ -107,37 +129,15 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
       return hitPoint_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 8;
+    public static final int USE_TIME_FIELD_NUMBER = 12;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 8;</code>
+     * <code>uint32 use_time = 12;</code>
      * @return The useTime.
      */
     @java.lang.Override
     public int getUseTime() {
       return useTime_;
-    }
-
-    public static final int COLLECT_NUM_FIELD_NUMBER = 9;
-    private int collectNum_ = 0;
-    /**
-     * <code>uint32 collect_num = 9;</code>
-     * @return The collectNum.
-     */
-    @java.lang.Override
-    public int getCollectNum() {
-      return collectNum_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 12;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 12;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +154,37 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (isNewRecord_ != false) {
+        output.writeBool(2, isNewRecord_);
+      }
+      if (collectNum_ != 0) {
+        output.writeUInt32(5, collectNum_);
+      }
       if (hitPoint_ != 0) {
         output.writeUInt32(6, hitPoint_);
       }
       if (useTime_ != 0) {
-        output.writeUInt32(8, useTime_);
-      }
-      if (collectNum_ != 0) {
-        output.writeUInt32(9, collectNum_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(12, isNewRecord_);
+        output.writeUInt32(12, useTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(2, isNewRecord_);
+      }
+      if (collectNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, collectNum_);
+      }
       if (hitPoint_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, hitPoint_);
       }
       if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, useTime_);
-      }
-      if (collectNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, collectNum_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isNewRecord_);
+          .computeUInt32Size(12, useTime_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.NodkraiTourHackSettleInfo._NodkraiTourHackSettleInfo other = (emu.grasscutter.net.proto.NodkraiTourHackSettleInfo._NodkraiTourHackSettleInfo) obj;
 
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (getCollectNum()
+          != other.getCollectNum()) return false;
       if (getHitPoint()
           != other.getHitPoint()) return false;
       if (getUseTime()
           != other.getUseTime()) return false;
-      if (getCollectNum()
-          != other.getCollectNum()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +229,15 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsNewRecord());
+      hash = (37 * hash) + COLLECT_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getCollectNum();
       hash = (37 * hash) + HIT_POINT_FIELD_NUMBER;
       hash = (53 * hash) + getHitPoint();
       hash = (37 * hash) + USE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUseTime();
-      hash = (37 * hash) + COLLECT_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getCollectNum();
-      hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsNewRecord());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,10 +369,10 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isNewRecord_ = false;
+        collectNum_ = 0;
         hitPoint_ = 0;
         useTime_ = 0;
-        collectNum_ = 0;
-        isNewRecord_ = false;
         return this;
       }
 
@@ -407,16 +407,16 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.NodkraiTourHackSettleInfo._NodkraiTourHackSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.hitPoint_ = hitPoint_;
+          result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.useTime_ = useTime_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.collectNum_ = collectNum_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.hitPoint_ = hitPoint_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+          result.useTime_ = useTime_;
         }
       }
 
@@ -432,17 +432,17 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.NodkraiTourHackSettleInfo._NodkraiTourHackSettleInfo other) {
         if (other == emu.grasscutter.net.proto.NodkraiTourHackSettleInfo._NodkraiTourHackSettleInfo.getDefaultInstance()) return this;
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
+        }
+        if (other.getCollectNum() != 0) {
+          setCollectNum(other.getCollectNum());
+        }
         if (other.getHitPoint() != 0) {
           setHitPoint(other.getHitPoint());
         }
         if (other.getUseTime() != 0) {
           setUseTime(other.getUseTime());
-        }
-        if (other.getCollectNum() != 0) {
-          setCollectNum(other.getCollectNum());
-        }
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,23 +468,23 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 48: {
-                hitPoint_ = input.readUInt32();
+              case 16: {
+                isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 64: {
-                useTime_ = input.readUInt32();
+              } // case 16
+              case 40: {
+                collectNum_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 72: {
-                collectNum_ = input.readUInt32();
+              } // case 40
+              case 48: {
+                hitPoint_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 72
+              } // case 48
               case 96: {
-                isNewRecord_ = input.readBool();
+                useTime_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 96
@@ -505,6 +505,70 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 2;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 2;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int collectNum_ ;
+      /**
+       * <code>uint32 collect_num = 5;</code>
+       * @return The collectNum.
+       */
+      @java.lang.Override
+      public int getCollectNum() {
+        return collectNum_;
+      }
+      /**
+       * <code>uint32 collect_num = 5;</code>
+       * @param value The collectNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCollectNum(int value) {
+
+        collectNum_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 collect_num = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCollectNum() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        collectNum_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int hitPoint_ ;
       /**
        * <code>uint32 hit_point = 6;</code>
@@ -522,7 +586,7 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
       public Builder setHitPoint(int value) {
 
         hitPoint_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -531,7 +595,7 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearHitPoint() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         hitPoint_ = 0;
         onChanged();
         return this;
@@ -539,7 +603,7 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 8;</code>
+       * <code>uint32 use_time = 12;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -547,88 +611,24 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 8;</code>
+       * <code>uint32 use_time = 12;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
       public Builder setUseTime(int value) {
 
         useTime_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 use_time = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUseTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        useTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int collectNum_ ;
-      /**
-       * <code>uint32 collect_num = 9;</code>
-       * @return The collectNum.
-       */
-      @java.lang.Override
-      public int getCollectNum() {
-        return collectNum_;
-      }
-      /**
-       * <code>uint32 collect_num = 9;</code>
-       * @param value The collectNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCollectNum(int value) {
-
-        collectNum_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 collect_num = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCollectNum() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        collectNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 12;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 12;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_new_record = 12;</code>
+       * <code>uint32 use_time = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsNewRecord() {
+      public Builder clearUseTime() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        isNewRecord_ = false;
+        useTime_ = 0;
         onChanged();
         return this;
       }
@@ -699,9 +699,9 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n _NodkraiTourHackSettleInfo.proto\"m\n\032_N" +
-      "odkraiTourHackSettleInfo\022\021\n\thit_point\030\006 " +
-      "\001(\r\022\020\n\010use_time\030\010 \001(\r\022\023\n\013collect_num\030\t \001" +
-      "(\r\022\025\n\ris_new_record\030\014 \001(\010B\033\n\031emu.grasscu" +
+      "odkraiTourHackSettleInfo\022\025\n\ris_new_recor" +
+      "d\030\002 \001(\010\022\023\n\013collect_num\030\005 \001(\r\022\021\n\thit_poin" +
+      "t\030\006 \001(\r\022\020\n\010use_time\030\014 \001(\rB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +713,7 @@ public final class NodkraiTourHackSettleInfo extends com.google.protobuf.Generat
     internal_static__NodkraiTourHackSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__NodkraiTourHackSettleInfo_descriptor,
-        new java.lang.String[] { "HitPoint", "UseTime", "CollectNum", "IsNewRecord", });
+        new java.lang.String[] { "IsNewRecord", "CollectNum", "HitPoint", "UseTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

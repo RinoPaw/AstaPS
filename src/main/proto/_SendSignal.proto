@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondParamValueDictConst.proto";
+
+message _SendSignal {
+  repeated BeyondServerParamValue NAEBCNEPHPM = 1;
+  string EBCBDGDABAJ = 11;
+}

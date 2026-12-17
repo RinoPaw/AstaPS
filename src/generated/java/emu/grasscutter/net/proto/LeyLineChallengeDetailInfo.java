@@ -31,151 +31,151 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-     * @return Whether the iDIHOMKNMHE field is set.
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
      */
-    boolean hasIDIHOMKNMHE();
+    java.util.List<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> 
+        getLeyLineChallengeScheduleRecordListList();
     /**
-     * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-     * @return The iDIHOMKNMHE.
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
      */
-    emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM getIDIHOMKNMHE();
+    emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord getLeyLineChallengeScheduleRecordList(int index);
     /**
-     * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
      */
-    emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder getIDIHOMKNMHEOrBuilder();
+    int getLeyLineChallengeScheduleRecordListCount();
+    /**
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder> 
+        getLeyLineChallengeScheduleRecordListOrBuilderList();
+    /**
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+     */
+    emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder getLeyLineChallengeScheduleRecordListOrBuilder(
+        int index);
 
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>bool JCNNDFFNLOG = 2;</code>
+     * @return The jCNNDFFNLOG.
      */
-    java.util.List<emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH> 
+    boolean getJCNNDFFNLOG();
+
+    /**
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo> 
         getDifficultyInfoListList();
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
      */
-    emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH getDifficultyInfoList(int index);
+    emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo getDifficultyInfoList(int index);
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
      */
     int getDifficultyInfoListCount();
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKHOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfoOrBuilder> 
         getDifficultyInfoListOrBuilderList();
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
      */
-    emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKHOrBuilder getDifficultyInfoListOrBuilder(
+    emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfoOrBuilder getDifficultyInfoListOrBuilder(
         int index);
 
     /**
-     * <code>bool OFBDHIJICPL = 4;</code>
-     * @return The oFBDHIJICPL.
+     * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+     * @return Whether the mPDLBANDCPD field is set.
      */
-    boolean getOFBDHIJICPL();
+    boolean hasMPDLBANDCPD();
+    /**
+     * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+     * @return The mPDLBANDCPD.
+     */
+    emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord getMPDLBANDCPD();
+    /**
+     * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+     */
+    emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder getMPDLBANDCPDOrBuilder();
 
     /**
-     * <code>uint32 PIJLAHENJEP = 5;</code>
-     * @return The pIJLAHENJEP.
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
      */
-    int getPIJLAHENJEP();
-
+    java.util.List<emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection> 
+        getAvatarSelectionListList();
     /**
-     * <code>uint32 GCONANDBHMP = 6;</code>
-     * @return The gCONANDBHMP.
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
      */
-    int getGCONANDBHMP();
-
+    emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection getAvatarSelectionList(int index);
     /**
-     * <code>uint64 LEEHFFLICIK = 7;</code>
-     * @return The lEEHFFLICIK.
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
      */
-    long getLEEHFFLICIK();
-
+    int getAvatarSelectionListCount();
     /**
-     * <code>bool LBCGNOOJDIC = 9;</code>
-     * @return The lBCGNOOJDIC.
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
      */
-    boolean getLBCGNOOJDIC();
-
+    java.util.List<? extends emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelectionOrBuilder> 
+        getAvatarSelectionListOrBuilderList();
     /**
-     * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-     * @return Whether the fKGDIAPACDB field is set.
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
      */
-    boolean hasFKGDIAPACDB();
-    /**
-     * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-     * @return The fKGDIAPACDB.
-     */
-    emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM getFKGDIAPACDB();
-    /**
-     * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-     */
-    emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder getFKGDIAPACDBOrBuilder();
-
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM> 
-        getHDAKHICDPPNList();
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM getHDAKHICDPPN(int index);
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    int getHDAKHICDPPNCount();
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder> 
-        getHDAKHICDPPNOrBuilderList();
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder getHDAKHICDPPNOrBuilder(
+    emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelectionOrBuilder getAvatarSelectionListOrBuilder(
         int index);
 
     /**
-     * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-     * @return Whether the aLJFGLAPKKM field is set.
+     * <code>.LeyLineChallengeData data = 7;</code>
+     * @return Whether the data field is set.
      */
-    boolean hasALJFGLAPKKM();
+    boolean hasData();
     /**
-     * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-     * @return The aLJFGLAPKKM.
+     * <code>.LeyLineChallengeData data = 7;</code>
+     * @return The data.
      */
-    emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE getALJFGLAPKKM();
+    emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData getData();
     /**
-     * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
+     * <code>.LeyLineChallengeData data = 7;</code>
      */
-    emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIEOrBuilder getALJFGLAPKKMOrBuilder();
+    emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeDataOrBuilder getDataOrBuilder();
 
     /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
+     * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+     * @return Whether the pMLCFHFDGKG field is set.
      */
-    java.util.List<emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI> 
-        getAKLPNJCALKOList();
+    boolean hasPMLCFHFDGKG();
     /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
+     * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+     * @return The pMLCFHFDGKG.
      */
-    emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI getAKLPNJCALKO(int index);
+    emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord getPMLCFHFDGKG();
     /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
+     * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
      */
-    int getAKLPNJCALKOCount();
+    emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder getPMLCFHFDGKGOrBuilder();
+
     /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
+     * <code>uint32 AHOFBMCIPPB = 9;</code>
+     * @return The aHOFBMCIPPB.
      */
-    java.util.List<? extends emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKIOrBuilder> 
-        getAKLPNJCALKOOrBuilderList();
+    int getAHOFBMCIPPB();
+
     /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
+     * <code>uint32 GGKAKABKFIF = 13;</code>
+     * @return The gGKAKABKFIF.
      */
-    emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKIOrBuilder getAKLPNJCALKOOrBuilder(
-        int index);
+    int getGGKAKABKFIF();
+
+    /**
+     * <code>uint64 end_time = 14;</code>
+     * @return The endTime.
+     */
+    long getEndTime();
+
+    /**
+     * <code>bool is_active = 15;</code>
+     * @return The isActive.
+     */
+    boolean getIsActive();
   }
   /**
    * Protobuf type {@code _LeyLineChallengeDetailInfo}
@@ -199,9 +199,9 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
       super(builder);
     }
     private _LeyLineChallengeDetailInfo() {
+      leyLineChallengeScheduleRecordList_ = java.util.Collections.emptyList();
       difficultyInfoList_ = java.util.Collections.emptyList();
-      hDAKHICDPPN_ = java.util.Collections.emptyList();
-      aKLPNJCALKO_ = java.util.Collections.emptyList();
+      avatarSelectionList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -223,260 +223,260 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int IDIHOMKNMHE_FIELD_NUMBER = 2;
-    private emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM iDIHOMKNMHE_;
+    public static final int LEY_LINE_CHALLENGE_SCHEDULE_RECORD_LIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> leyLineChallengeScheduleRecordList_;
     /**
-     * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-     * @return Whether the iDIHOMKNMHE field is set.
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
      */
     @java.lang.Override
-    public boolean hasIDIHOMKNMHE() {
-      return ((bitField0_ & 0x00000001) != 0);
+    public java.util.List<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> getLeyLineChallengeScheduleRecordListList() {
+      return leyLineChallengeScheduleRecordList_;
     }
     /**
-     * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-     * @return The iDIHOMKNMHE.
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM getIDIHOMKNMHE() {
-      return iDIHOMKNMHE_ == null ? emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance() : iDIHOMKNMHE_;
+    public java.util.List<? extends emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder> 
+        getLeyLineChallengeScheduleRecordListOrBuilderList() {
+      return leyLineChallengeScheduleRecordList_;
     }
     /**
-     * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder getIDIHOMKNMHEOrBuilder() {
-      return iDIHOMKNMHE_ == null ? emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance() : iDIHOMKNMHE_;
+    public int getLeyLineChallengeScheduleRecordListCount() {
+      return leyLineChallengeScheduleRecordList_.size();
+    }
+    /**
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord getLeyLineChallengeScheduleRecordList(int index) {
+      return leyLineChallengeScheduleRecordList_.get(index);
+    }
+    /**
+     * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder getLeyLineChallengeScheduleRecordListOrBuilder(
+        int index) {
+      return leyLineChallengeScheduleRecordList_.get(index);
+    }
+
+    public static final int JCNNDFFNLOG_FIELD_NUMBER = 2;
+    private boolean jCNNDFFNLOG_ = false;
+    /**
+     * <code>bool JCNNDFFNLOG = 2;</code>
+     * @return The jCNNDFFNLOG.
+     */
+    @java.lang.Override
+    public boolean getJCNNDFFNLOG() {
+      return jCNNDFFNLOG_;
     }
 
     public static final int DIFFICULTY_INFO_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH> difficultyInfoList_;
+    private java.util.List<emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo> difficultyInfoList_;
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH> getDifficultyInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo> getDifficultyInfoListList() {
       return difficultyInfoList_;
     }
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKHOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfoOrBuilder> 
         getDifficultyInfoListOrBuilderList() {
       return difficultyInfoList_;
     }
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
      */
     @java.lang.Override
     public int getDifficultyInfoListCount() {
       return difficultyInfoList_.size();
     }
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH getDifficultyInfoList(int index) {
+    public emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo getDifficultyInfoList(int index) {
       return difficultyInfoList_.get(index);
     }
     /**
-     * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+     * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKHOrBuilder getDifficultyInfoListOrBuilder(
+    public emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfoOrBuilder getDifficultyInfoListOrBuilder(
         int index) {
       return difficultyInfoList_.get(index);
     }
 
-    public static final int OFBDHIJICPL_FIELD_NUMBER = 4;
-    private boolean oFBDHIJICPL_ = false;
+    public static final int MPDLBANDCPD_FIELD_NUMBER = 5;
+    private emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord mPDLBANDCPD_;
     /**
-     * <code>bool OFBDHIJICPL = 4;</code>
-     * @return The oFBDHIJICPL.
+     * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+     * @return Whether the mPDLBANDCPD field is set.
      */
     @java.lang.Override
-    public boolean getOFBDHIJICPL() {
-      return oFBDHIJICPL_;
+    public boolean hasMPDLBANDCPD() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+     * @return The mPDLBANDCPD.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord getMPDLBANDCPD() {
+      return mPDLBANDCPD_ == null ? emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance() : mPDLBANDCPD_;
+    }
+    /**
+     * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder getMPDLBANDCPDOrBuilder() {
+      return mPDLBANDCPD_ == null ? emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance() : mPDLBANDCPD_;
     }
 
-    public static final int PIJLAHENJEP_FIELD_NUMBER = 5;
-    private int pIJLAHENJEP_ = 0;
+    public static final int AVATAR_SELECTION_LIST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection> avatarSelectionList_;
     /**
-     * <code>uint32 PIJLAHENJEP = 5;</code>
-     * @return The pIJLAHENJEP.
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
      */
     @java.lang.Override
-    public int getPIJLAHENJEP() {
-      return pIJLAHENJEP_;
+    public java.util.List<emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection> getAvatarSelectionListList() {
+      return avatarSelectionList_;
+    }
+    /**
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelectionOrBuilder> 
+        getAvatarSelectionListOrBuilderList() {
+      return avatarSelectionList_;
+    }
+    /**
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+     */
+    @java.lang.Override
+    public int getAvatarSelectionListCount() {
+      return avatarSelectionList_.size();
+    }
+    /**
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection getAvatarSelectionList(int index) {
+      return avatarSelectionList_.get(index);
+    }
+    /**
+     * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelectionOrBuilder getAvatarSelectionListOrBuilder(
+        int index) {
+      return avatarSelectionList_.get(index);
     }
 
-    public static final int GCONANDBHMP_FIELD_NUMBER = 6;
-    private int gCONANDBHMP_ = 0;
+    public static final int DATA_FIELD_NUMBER = 7;
+    private emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData data_;
     /**
-     * <code>uint32 GCONANDBHMP = 6;</code>
-     * @return The gCONANDBHMP.
+     * <code>.LeyLineChallengeData data = 7;</code>
+     * @return Whether the data field is set.
      */
     @java.lang.Override
-    public int getGCONANDBHMP() {
-      return gCONANDBHMP_;
-    }
-
-    public static final int LEEHFFLICIK_FIELD_NUMBER = 7;
-    private long lEEHFFLICIK_ = 0L;
-    /**
-     * <code>uint64 LEEHFFLICIK = 7;</code>
-     * @return The lEEHFFLICIK.
-     */
-    @java.lang.Override
-    public long getLEEHFFLICIK() {
-      return lEEHFFLICIK_;
-    }
-
-    public static final int LBCGNOOJDIC_FIELD_NUMBER = 9;
-    private boolean lBCGNOOJDIC_ = false;
-    /**
-     * <code>bool LBCGNOOJDIC = 9;</code>
-     * @return The lBCGNOOJDIC.
-     */
-    @java.lang.Override
-    public boolean getLBCGNOOJDIC() {
-      return lBCGNOOJDIC_;
-    }
-
-    public static final int FKGDIAPACDB_FIELD_NUMBER = 10;
-    private emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM fKGDIAPACDB_;
-    /**
-     * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-     * @return Whether the fKGDIAPACDB field is set.
-     */
-    @java.lang.Override
-    public boolean hasFKGDIAPACDB() {
+    public boolean hasData() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-     * @return The fKGDIAPACDB.
+     * <code>.LeyLineChallengeData data = 7;</code>
+     * @return The data.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM getFKGDIAPACDB() {
-      return fKGDIAPACDB_ == null ? emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance() : fKGDIAPACDB_;
+    public emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData getData() {
+      return data_ == null ? emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.getDefaultInstance() : data_;
     }
     /**
-     * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
+     * <code>.LeyLineChallengeData data = 7;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder getFKGDIAPACDBOrBuilder() {
-      return fKGDIAPACDB_ == null ? emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance() : fKGDIAPACDB_;
-    }
-
-    public static final int HDAKHICDPPN_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM> hDAKHICDPPN_;
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM> getHDAKHICDPPNList() {
-      return hDAKHICDPPN_;
-    }
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder> 
-        getHDAKHICDPPNOrBuilderList() {
-      return hDAKHICDPPN_;
-    }
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    @java.lang.Override
-    public int getHDAKHICDPPNCount() {
-      return hDAKHICDPPN_.size();
-    }
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM getHDAKHICDPPN(int index) {
-      return hDAKHICDPPN_.get(index);
-    }
-    /**
-     * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder getHDAKHICDPPNOrBuilder(
-        int index) {
-      return hDAKHICDPPN_.get(index);
+    public emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeDataOrBuilder getDataOrBuilder() {
+      return data_ == null ? emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.getDefaultInstance() : data_;
     }
 
-    public static final int ALJFGLAPKKM_FIELD_NUMBER = 13;
-    private emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE aLJFGLAPKKM_;
+    public static final int PMLCFHFDGKG_FIELD_NUMBER = 8;
+    private emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord pMLCFHFDGKG_;
     /**
-     * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-     * @return Whether the aLJFGLAPKKM field is set.
+     * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+     * @return Whether the pMLCFHFDGKG field is set.
      */
     @java.lang.Override
-    public boolean hasALJFGLAPKKM() {
+    public boolean hasPMLCFHFDGKG() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-     * @return The aLJFGLAPKKM.
+     * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+     * @return The pMLCFHFDGKG.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE getALJFGLAPKKM() {
-      return aLJFGLAPKKM_ == null ? emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.getDefaultInstance() : aLJFGLAPKKM_;
+    public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord getPMLCFHFDGKG() {
+      return pMLCFHFDGKG_ == null ? emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance() : pMLCFHFDGKG_;
     }
     /**
-     * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
+     * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIEOrBuilder getALJFGLAPKKMOrBuilder() {
-      return aLJFGLAPKKM_ == null ? emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.getDefaultInstance() : aLJFGLAPKKM_;
+    public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder getPMLCFHFDGKGOrBuilder() {
+      return pMLCFHFDGKG_ == null ? emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance() : pMLCFHFDGKG_;
     }
 
-    public static final int AKLPNJCALKO_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI> aKLPNJCALKO_;
+    public static final int AHOFBMCIPPB_FIELD_NUMBER = 9;
+    private int aHOFBMCIPPB_ = 0;
     /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
+     * <code>uint32 AHOFBMCIPPB = 9;</code>
+     * @return The aHOFBMCIPPB.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI> getAKLPNJCALKOList() {
-      return aKLPNJCALKO_;
+    public int getAHOFBMCIPPB() {
+      return aHOFBMCIPPB_;
     }
+
+    public static final int GGKAKABKFIF_FIELD_NUMBER = 13;
+    private int gGKAKABKFIF_ = 0;
     /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
+     * <code>uint32 GGKAKABKFIF = 13;</code>
+     * @return The gGKAKABKFIF.
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKIOrBuilder> 
-        getAKLPNJCALKOOrBuilderList() {
-      return aKLPNJCALKO_;
+    public int getGGKAKABKFIF() {
+      return gGKAKABKFIF_;
     }
+
+    public static final int END_TIME_FIELD_NUMBER = 14;
+    private long endTime_ = 0L;
     /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
+     * <code>uint64 end_time = 14;</code>
+     * @return The endTime.
      */
     @java.lang.Override
-    public int getAKLPNJCALKOCount() {
-      return aKLPNJCALKO_.size();
+    public long getEndTime() {
+      return endTime_;
     }
+
+    public static final int IS_ACTIVE_FIELD_NUMBER = 15;
+    private boolean isActive_ = false;
     /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
+     * <code>bool is_active = 15;</code>
+     * @return The isActive.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI getAKLPNJCALKO(int index) {
-      return aKLPNJCALKO_.get(index);
-    }
-    /**
-     * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKIOrBuilder getAKLPNJCALKOOrBuilder(
-        int index) {
-      return aKLPNJCALKO_.get(index);
+    public boolean getIsActive() {
+      return isActive_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -493,46 +493,55 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getIDIHOMKNMHE());
+      for (int i = 0; i < leyLineChallengeScheduleRecordList_.size(); i++) {
+        output.writeMessage(1, leyLineChallengeScheduleRecordList_.get(i));
+      }
+      if (jCNNDFFNLOG_ != false) {
+        output.writeBool(2, jCNNDFFNLOG_);
       }
       for (int i = 0; i < difficultyInfoList_.size(); i++) {
         output.writeMessage(3, difficultyInfoList_.get(i));
       }
-      if (oFBDHIJICPL_ != false) {
-        output.writeBool(4, oFBDHIJICPL_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(5, getMPDLBANDCPD());
       }
-      if (pIJLAHENJEP_ != 0) {
-        output.writeUInt32(5, pIJLAHENJEP_);
-      }
-      if (gCONANDBHMP_ != 0) {
-        output.writeUInt32(6, gCONANDBHMP_);
-      }
-      if (lEEHFFLICIK_ != 0L) {
-        output.writeUInt64(7, lEEHFFLICIK_);
-      }
-      if (lBCGNOOJDIC_ != false) {
-        output.writeBool(9, lBCGNOOJDIC_);
+      for (int i = 0; i < avatarSelectionList_.size(); i++) {
+        output.writeMessage(6, avatarSelectionList_.get(i));
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(10, getFKGDIAPACDB());
-      }
-      for (int i = 0; i < hDAKHICDPPN_.size(); i++) {
-        output.writeMessage(12, hDAKHICDPPN_.get(i));
+        output.writeMessage(7, getData());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(13, getALJFGLAPKKM());
+        output.writeMessage(8, getPMLCFHFDGKG());
       }
-      for (int i = 0; i < aKLPNJCALKO_.size(); i++) {
-        output.writeMessage(14, aKLPNJCALKO_.get(i));
+      if (aHOFBMCIPPB_ != 0) {
+        output.writeUInt32(9, aHOFBMCIPPB_);
+      }
+      if (gGKAKABKFIF_ != 0) {
+        output.writeUInt32(13, gGKAKABKFIF_);
+      }
+      if (endTime_ != 0L) {
+        output.writeUInt64(14, endTime_);
+      }
+      if (isActive_ != false) {
+        output.writeBool(15, isActive_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
+
+          {
+            final int count = leyLineChallengeScheduleRecordList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(leyLineChallengeScheduleRecordList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (jCNNDFFNLOG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getIDIHOMKNMHE());
+          .computeBoolSize(2, jCNNDFFNLOG_);
       }
 
           {
@@ -543,52 +552,43 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
             }
             size += 1 * count;
           }
-      if (oFBDHIJICPL_ != false) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, oFBDHIJICPL_);
+          .computeMessageSize(5, getMPDLBANDCPD());
       }
-      if (pIJLAHENJEP_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, pIJLAHENJEP_);
-      }
-      if (gCONANDBHMP_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, gCONANDBHMP_);
-      }
-      if (lEEHFFLICIK_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(7, lEEHFFLICIK_);
-      }
-      if (lBCGNOOJDIC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, lBCGNOOJDIC_);
-      }
+
+          {
+            final int count = avatarSelectionList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(avatarSelectionList_.get(i));
+            }
+            size += 1 * count;
+          }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getFKGDIAPACDB());
+          .computeMessageSize(7, getData());
       }
-
-          {
-            final int count = hDAKHICDPPN_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(hDAKHICDPPN_.get(i));
-            }
-            size += 1 * count;
-          }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getALJFGLAPKKM());
+          .computeMessageSize(8, getPMLCFHFDGKG());
       }
-
-          {
-            final int count = aKLPNJCALKO_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(aKLPNJCALKO_.get(i));
-            }
-            size += 1 * count;
-          }
+      if (aHOFBMCIPPB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, aHOFBMCIPPB_);
+      }
+      if (gGKAKABKFIF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, gGKAKABKFIF_);
+      }
+      if (endTime_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(14, endTime_);
+      }
+      if (isActive_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, isActive_);
+      }
       return size;
     }
     @java.lang.Override
@@ -613,37 +613,37 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.LeyLineChallengeDetailInfo._LeyLineChallengeDetailInfo other = (emu.grasscutter.net.proto.LeyLineChallengeDetailInfo._LeyLineChallengeDetailInfo) obj;
 
-      if (hasIDIHOMKNMHE() != other.hasIDIHOMKNMHE()) return false;
-      if (hasIDIHOMKNMHE()) {
-        if (!getIDIHOMKNMHE()
-            .equals(other.getIDIHOMKNMHE())) return false;
-      }
+      if (!getLeyLineChallengeScheduleRecordListList()
+          .equals(other.getLeyLineChallengeScheduleRecordListList())) return false;
+      if (getJCNNDFFNLOG()
+          != other.getJCNNDFFNLOG()) return false;
       if (!getDifficultyInfoListList()
           .equals(other.getDifficultyInfoListList())) return false;
-      if (getOFBDHIJICPL()
-          != other.getOFBDHIJICPL()) return false;
-      if (getPIJLAHENJEP()
-          != other.getPIJLAHENJEP()) return false;
-      if (getGCONANDBHMP()
-          != other.getGCONANDBHMP()) return false;
-      if (getLEEHFFLICIK()
-          != other.getLEEHFFLICIK()) return false;
-      if (getLBCGNOOJDIC()
-          != other.getLBCGNOOJDIC()) return false;
-      if (hasFKGDIAPACDB() != other.hasFKGDIAPACDB()) return false;
-      if (hasFKGDIAPACDB()) {
-        if (!getFKGDIAPACDB()
-            .equals(other.getFKGDIAPACDB())) return false;
+      if (hasMPDLBANDCPD() != other.hasMPDLBANDCPD()) return false;
+      if (hasMPDLBANDCPD()) {
+        if (!getMPDLBANDCPD()
+            .equals(other.getMPDLBANDCPD())) return false;
       }
-      if (!getHDAKHICDPPNList()
-          .equals(other.getHDAKHICDPPNList())) return false;
-      if (hasALJFGLAPKKM() != other.hasALJFGLAPKKM()) return false;
-      if (hasALJFGLAPKKM()) {
-        if (!getALJFGLAPKKM()
-            .equals(other.getALJFGLAPKKM())) return false;
+      if (!getAvatarSelectionListList()
+          .equals(other.getAvatarSelectionListList())) return false;
+      if (hasData() != other.hasData()) return false;
+      if (hasData()) {
+        if (!getData()
+            .equals(other.getData())) return false;
       }
-      if (!getAKLPNJCALKOList()
-          .equals(other.getAKLPNJCALKOList())) return false;
+      if (hasPMLCFHFDGKG() != other.hasPMLCFHFDGKG()) return false;
+      if (hasPMLCFHFDGKG()) {
+        if (!getPMLCFHFDGKG()
+            .equals(other.getPMLCFHFDGKG())) return false;
+      }
+      if (getAHOFBMCIPPB()
+          != other.getAHOFBMCIPPB()) return false;
+      if (getGGKAKABKFIF()
+          != other.getGGKAKABKFIF()) return false;
+      if (getEndTime()
+          != other.getEndTime()) return false;
+      if (getIsActive()
+          != other.getIsActive()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -655,43 +655,43 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasIDIHOMKNMHE()) {
-        hash = (37 * hash) + IDIHOMKNMHE_FIELD_NUMBER;
-        hash = (53 * hash) + getIDIHOMKNMHE().hashCode();
+      if (getLeyLineChallengeScheduleRecordListCount() > 0) {
+        hash = (37 * hash) + LEY_LINE_CHALLENGE_SCHEDULE_RECORD_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getLeyLineChallengeScheduleRecordListList().hashCode();
       }
+      hash = (37 * hash) + JCNNDFFNLOG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getJCNNDFFNLOG());
       if (getDifficultyInfoListCount() > 0) {
         hash = (37 * hash) + DIFFICULTY_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDifficultyInfoListList().hashCode();
       }
-      hash = (37 * hash) + OFBDHIJICPL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOFBDHIJICPL());
-      hash = (37 * hash) + PIJLAHENJEP_FIELD_NUMBER;
-      hash = (53 * hash) + getPIJLAHENJEP();
-      hash = (37 * hash) + GCONANDBHMP_FIELD_NUMBER;
-      hash = (53 * hash) + getGCONANDBHMP();
-      hash = (37 * hash) + LEEHFFLICIK_FIELD_NUMBER;
+      if (hasMPDLBANDCPD()) {
+        hash = (37 * hash) + MPDLBANDCPD_FIELD_NUMBER;
+        hash = (53 * hash) + getMPDLBANDCPD().hashCode();
+      }
+      if (getAvatarSelectionListCount() > 0) {
+        hash = (37 * hash) + AVATAR_SELECTION_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getAvatarSelectionListList().hashCode();
+      }
+      if (hasData()) {
+        hash = (37 * hash) + DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getData().hashCode();
+      }
+      if (hasPMLCFHFDGKG()) {
+        hash = (37 * hash) + PMLCFHFDGKG_FIELD_NUMBER;
+        hash = (53 * hash) + getPMLCFHFDGKG().hashCode();
+      }
+      hash = (37 * hash) + AHOFBMCIPPB_FIELD_NUMBER;
+      hash = (53 * hash) + getAHOFBMCIPPB();
+      hash = (37 * hash) + GGKAKABKFIF_FIELD_NUMBER;
+      hash = (53 * hash) + getGGKAKABKFIF();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getLEEHFFLICIK());
-      hash = (37 * hash) + LBCGNOOJDIC_FIELD_NUMBER;
+          getEndTime());
+      hash = (37 * hash) + IS_ACTIVE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLBCGNOOJDIC());
-      if (hasFKGDIAPACDB()) {
-        hash = (37 * hash) + FKGDIAPACDB_FIELD_NUMBER;
-        hash = (53 * hash) + getFKGDIAPACDB().hashCode();
-      }
-      if (getHDAKHICDPPNCount() > 0) {
-        hash = (37 * hash) + HDAKHICDPPN_FIELD_NUMBER;
-        hash = (53 * hash) + getHDAKHICDPPNList().hashCode();
-      }
-      if (hasALJFGLAPKKM()) {
-        hash = (37 * hash) + ALJFGLAPKKM_FIELD_NUMBER;
-        hash = (53 * hash) + getALJFGLAPKKM().hashCode();
-      }
-      if (getAKLPNJCALKOCount() > 0) {
-        hash = (37 * hash) + AKLPNJCALKO_FIELD_NUMBER;
-        hash = (53 * hash) + getAKLPNJCALKOList().hashCode();
-      }
+          getIsActive());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -822,59 +822,59 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetIDIHOMKNMHEFieldBuilder();
+          internalGetLeyLineChallengeScheduleRecordListFieldBuilder();
           internalGetDifficultyInfoListFieldBuilder();
-          internalGetFKGDIAPACDBFieldBuilder();
-          internalGetHDAKHICDPPNFieldBuilder();
-          internalGetALJFGLAPKKMFieldBuilder();
-          internalGetAKLPNJCALKOFieldBuilder();
+          internalGetMPDLBANDCPDFieldBuilder();
+          internalGetAvatarSelectionListFieldBuilder();
+          internalGetDataFieldBuilder();
+          internalGetPMLCFHFDGKGFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iDIHOMKNMHE_ = null;
-        if (iDIHOMKNMHEBuilder_ != null) {
-          iDIHOMKNMHEBuilder_.dispose();
-          iDIHOMKNMHEBuilder_ = null;
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          leyLineChallengeScheduleRecordList_ = java.util.Collections.emptyList();
+        } else {
+          leyLineChallengeScheduleRecordList_ = null;
+          leyLineChallengeScheduleRecordListBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        jCNNDFFNLOG_ = false;
         if (difficultyInfoListBuilder_ == null) {
           difficultyInfoList_ = java.util.Collections.emptyList();
         } else {
           difficultyInfoList_ = null;
           difficultyInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        oFBDHIJICPL_ = false;
-        pIJLAHENJEP_ = 0;
-        gCONANDBHMP_ = 0;
-        lEEHFFLICIK_ = 0L;
-        lBCGNOOJDIC_ = false;
-        fKGDIAPACDB_ = null;
-        if (fKGDIAPACDBBuilder_ != null) {
-          fKGDIAPACDBBuilder_.dispose();
-          fKGDIAPACDBBuilder_ = null;
+        bitField0_ = (bitField0_ & ~0x00000004);
+        mPDLBANDCPD_ = null;
+        if (mPDLBANDCPDBuilder_ != null) {
+          mPDLBANDCPDBuilder_.dispose();
+          mPDLBANDCPDBuilder_ = null;
         }
-        if (hDAKHICDPPNBuilder_ == null) {
-          hDAKHICDPPN_ = java.util.Collections.emptyList();
+        if (avatarSelectionListBuilder_ == null) {
+          avatarSelectionList_ = java.util.Collections.emptyList();
         } else {
-          hDAKHICDPPN_ = null;
-          hDAKHICDPPNBuilder_.clear();
+          avatarSelectionList_ = null;
+          avatarSelectionListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000100);
-        aLJFGLAPKKM_ = null;
-        if (aLJFGLAPKKMBuilder_ != null) {
-          aLJFGLAPKKMBuilder_.dispose();
-          aLJFGLAPKKMBuilder_ = null;
+        bitField0_ = (bitField0_ & ~0x00000010);
+        data_ = null;
+        if (dataBuilder_ != null) {
+          dataBuilder_.dispose();
+          dataBuilder_ = null;
         }
-        if (aKLPNJCALKOBuilder_ == null) {
-          aKLPNJCALKO_ = java.util.Collections.emptyList();
-        } else {
-          aKLPNJCALKO_ = null;
-          aKLPNJCALKOBuilder_.clear();
+        pMLCFHFDGKG_ = null;
+        if (pMLCFHFDGKGBuilder_ != null) {
+          pMLCFHFDGKGBuilder_.dispose();
+          pMLCFHFDGKGBuilder_ = null;
         }
-        bitField0_ = (bitField0_ & ~0x00000400);
+        aHOFBMCIPPB_ = 0;
+        gGKAKABKFIF_ = 0;
+        endTime_ = 0L;
+        isActive_ = false;
         return this;
       }
 
@@ -908,70 +908,70 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.LeyLineChallengeDetailInfo._LeyLineChallengeDetailInfo result) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            leyLineChallengeScheduleRecordList_ = java.util.Collections.unmodifiableList(leyLineChallengeScheduleRecordList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.leyLineChallengeScheduleRecordList_ = leyLineChallengeScheduleRecordList_;
+        } else {
+          result.leyLineChallengeScheduleRecordList_ = leyLineChallengeScheduleRecordListBuilder_.build();
+        }
         if (difficultyInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             difficultyInfoList_ = java.util.Collections.unmodifiableList(difficultyInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.difficultyInfoList_ = difficultyInfoList_;
         } else {
           result.difficultyInfoList_ = difficultyInfoListBuilder_.build();
         }
-        if (hDAKHICDPPNBuilder_ == null) {
-          if (((bitField0_ & 0x00000100) != 0)) {
-            hDAKHICDPPN_ = java.util.Collections.unmodifiableList(hDAKHICDPPN_);
-            bitField0_ = (bitField0_ & ~0x00000100);
+        if (avatarSelectionListBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0)) {
+            avatarSelectionList_ = java.util.Collections.unmodifiableList(avatarSelectionList_);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
-          result.hDAKHICDPPN_ = hDAKHICDPPN_;
+          result.avatarSelectionList_ = avatarSelectionList_;
         } else {
-          result.hDAKHICDPPN_ = hDAKHICDPPNBuilder_.build();
-        }
-        if (aKLPNJCALKOBuilder_ == null) {
-          if (((bitField0_ & 0x00000400) != 0)) {
-            aKLPNJCALKO_ = java.util.Collections.unmodifiableList(aKLPNJCALKO_);
-            bitField0_ = (bitField0_ & ~0x00000400);
-          }
-          result.aKLPNJCALKO_ = aKLPNJCALKO_;
-        } else {
-          result.aKLPNJCALKO_ = aKLPNJCALKOBuilder_.build();
+          result.avatarSelectionList_ = avatarSelectionListBuilder_.build();
         }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.LeyLineChallengeDetailInfo._LeyLineChallengeDetailInfo result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.jCNNDFFNLOG_ = jCNNDFFNLOG_;
+        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.iDIHOMKNMHE_ = iDIHOMKNMHEBuilder_ == null
-              ? iDIHOMKNMHE_
-              : iDIHOMKNMHEBuilder_.build();
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.mPDLBANDCPD_ = mPDLBANDCPDBuilder_ == null
+              ? mPDLBANDCPD_
+              : mPDLBANDCPDBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.oFBDHIJICPL_ = oFBDHIJICPL_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.pIJLAHENJEP_ = pIJLAHENJEP_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.gCONANDBHMP_ = gCONANDBHMP_;
-        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.lEEHFFLICIK_ = lEEHFFLICIK_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.lBCGNOOJDIC_ = lBCGNOOJDIC_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.fKGDIAPACDB_ = fKGDIAPACDBBuilder_ == null
-              ? fKGDIAPACDB_
-              : fKGDIAPACDBBuilder_.build();
+          result.data_ = dataBuilder_ == null
+              ? data_
+              : dataBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.aLJFGLAPKKM_ = aLJFGLAPKKMBuilder_ == null
-              ? aLJFGLAPKKM_
-              : aLJFGLAPKKMBuilder_.build();
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.pMLCFHFDGKG_ = pMLCFHFDGKGBuilder_ == null
+              ? pMLCFHFDGKG_
+              : pMLCFHFDGKGBuilder_.build();
           to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.aHOFBMCIPPB_ = aHOFBMCIPPB_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.gGKAKABKFIF_ = gGKAKABKFIF_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.endTime_ = endTime_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.isActive_ = isActive_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -988,14 +988,40 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LeyLineChallengeDetailInfo._LeyLineChallengeDetailInfo other) {
         if (other == emu.grasscutter.net.proto.LeyLineChallengeDetailInfo._LeyLineChallengeDetailInfo.getDefaultInstance()) return this;
-        if (other.hasIDIHOMKNMHE()) {
-          mergeIDIHOMKNMHE(other.getIDIHOMKNMHE());
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          if (!other.leyLineChallengeScheduleRecordList_.isEmpty()) {
+            if (leyLineChallengeScheduleRecordList_.isEmpty()) {
+              leyLineChallengeScheduleRecordList_ = other.leyLineChallengeScheduleRecordList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureLeyLineChallengeScheduleRecordListIsMutable();
+              leyLineChallengeScheduleRecordList_.addAll(other.leyLineChallengeScheduleRecordList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.leyLineChallengeScheduleRecordList_.isEmpty()) {
+            if (leyLineChallengeScheduleRecordListBuilder_.isEmpty()) {
+              leyLineChallengeScheduleRecordListBuilder_.dispose();
+              leyLineChallengeScheduleRecordListBuilder_ = null;
+              leyLineChallengeScheduleRecordList_ = other.leyLineChallengeScheduleRecordList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              leyLineChallengeScheduleRecordListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetLeyLineChallengeScheduleRecordListFieldBuilder() : null;
+            } else {
+              leyLineChallengeScheduleRecordListBuilder_.addAllMessages(other.leyLineChallengeScheduleRecordList_);
+            }
+          }
+        }
+        if (other.getJCNNDFFNLOG() != false) {
+          setJCNNDFFNLOG(other.getJCNNDFFNLOG());
         }
         if (difficultyInfoListBuilder_ == null) {
           if (!other.difficultyInfoList_.isEmpty()) {
             if (difficultyInfoList_.isEmpty()) {
               difficultyInfoList_ = other.difficultyInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureDifficultyInfoListIsMutable();
               difficultyInfoList_.addAll(other.difficultyInfoList_);
@@ -1008,7 +1034,7 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
               difficultyInfoListBuilder_.dispose();
               difficultyInfoListBuilder_ = null;
               difficultyInfoList_ = other.difficultyInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               difficultyInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetDifficultyInfoListFieldBuilder() : null;
@@ -1017,78 +1043,52 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
             }
           }
         }
-        if (other.getOFBDHIJICPL() != false) {
-          setOFBDHIJICPL(other.getOFBDHIJICPL());
+        if (other.hasMPDLBANDCPD()) {
+          mergeMPDLBANDCPD(other.getMPDLBANDCPD());
         }
-        if (other.getPIJLAHENJEP() != 0) {
-          setPIJLAHENJEP(other.getPIJLAHENJEP());
-        }
-        if (other.getGCONANDBHMP() != 0) {
-          setGCONANDBHMP(other.getGCONANDBHMP());
-        }
-        if (other.getLEEHFFLICIK() != 0L) {
-          setLEEHFFLICIK(other.getLEEHFFLICIK());
-        }
-        if (other.getLBCGNOOJDIC() != false) {
-          setLBCGNOOJDIC(other.getLBCGNOOJDIC());
-        }
-        if (other.hasFKGDIAPACDB()) {
-          mergeFKGDIAPACDB(other.getFKGDIAPACDB());
-        }
-        if (hDAKHICDPPNBuilder_ == null) {
-          if (!other.hDAKHICDPPN_.isEmpty()) {
-            if (hDAKHICDPPN_.isEmpty()) {
-              hDAKHICDPPN_ = other.hDAKHICDPPN_;
-              bitField0_ = (bitField0_ & ~0x00000100);
+        if (avatarSelectionListBuilder_ == null) {
+          if (!other.avatarSelectionList_.isEmpty()) {
+            if (avatarSelectionList_.isEmpty()) {
+              avatarSelectionList_ = other.avatarSelectionList_;
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
-              ensureHDAKHICDPPNIsMutable();
-              hDAKHICDPPN_.addAll(other.hDAKHICDPPN_);
+              ensureAvatarSelectionListIsMutable();
+              avatarSelectionList_.addAll(other.avatarSelectionList_);
             }
             onChanged();
           }
         } else {
-          if (!other.hDAKHICDPPN_.isEmpty()) {
-            if (hDAKHICDPPNBuilder_.isEmpty()) {
-              hDAKHICDPPNBuilder_.dispose();
-              hDAKHICDPPNBuilder_ = null;
-              hDAKHICDPPN_ = other.hDAKHICDPPN_;
-              bitField0_ = (bitField0_ & ~0x00000100);
-              hDAKHICDPPNBuilder_ = 
+          if (!other.avatarSelectionList_.isEmpty()) {
+            if (avatarSelectionListBuilder_.isEmpty()) {
+              avatarSelectionListBuilder_.dispose();
+              avatarSelectionListBuilder_ = null;
+              avatarSelectionList_ = other.avatarSelectionList_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+              avatarSelectionListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetHDAKHICDPPNFieldBuilder() : null;
+                   internalGetAvatarSelectionListFieldBuilder() : null;
             } else {
-              hDAKHICDPPNBuilder_.addAllMessages(other.hDAKHICDPPN_);
+              avatarSelectionListBuilder_.addAllMessages(other.avatarSelectionList_);
             }
           }
         }
-        if (other.hasALJFGLAPKKM()) {
-          mergeALJFGLAPKKM(other.getALJFGLAPKKM());
+        if (other.hasData()) {
+          mergeData(other.getData());
         }
-        if (aKLPNJCALKOBuilder_ == null) {
-          if (!other.aKLPNJCALKO_.isEmpty()) {
-            if (aKLPNJCALKO_.isEmpty()) {
-              aKLPNJCALKO_ = other.aKLPNJCALKO_;
-              bitField0_ = (bitField0_ & ~0x00000400);
-            } else {
-              ensureAKLPNJCALKOIsMutable();
-              aKLPNJCALKO_.addAll(other.aKLPNJCALKO_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.aKLPNJCALKO_.isEmpty()) {
-            if (aKLPNJCALKOBuilder_.isEmpty()) {
-              aKLPNJCALKOBuilder_.dispose();
-              aKLPNJCALKOBuilder_ = null;
-              aKLPNJCALKO_ = other.aKLPNJCALKO_;
-              bitField0_ = (bitField0_ & ~0x00000400);
-              aKLPNJCALKOBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetAKLPNJCALKOFieldBuilder() : null;
-            } else {
-              aKLPNJCALKOBuilder_.addAllMessages(other.aKLPNJCALKO_);
-            }
-          }
+        if (other.hasPMLCFHFDGKG()) {
+          mergePMLCFHFDGKG(other.getPMLCFHFDGKG());
+        }
+        if (other.getAHOFBMCIPPB() != 0) {
+          setAHOFBMCIPPB(other.getAHOFBMCIPPB());
+        }
+        if (other.getGGKAKABKFIF() != 0) {
+          setGGKAKABKFIF(other.getGGKAKABKFIF());
+        }
+        if (other.getEndTime() != 0L) {
+          setEndTime(other.getEndTime());
+        }
+        if (other.getIsActive() != false) {
+          setIsActive(other.getIsActive());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1114,17 +1114,28 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 18: {
-                input.readMessage(
-                    internalGetIDIHOMKNMHEFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              case 26: {
-                emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH m =
+              case 10: {
+                emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.parser(),
+                        emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.parser(),
+                        extensionRegistry);
+                if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+                  ensureLeyLineChallengeScheduleRecordListIsMutable();
+                  leyLineChallengeScheduleRecordList_.add(m);
+                } else {
+                  leyLineChallengeScheduleRecordListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 16: {
+                jCNNDFFNLOG_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
+                emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.parser(),
                         extensionRegistry);
                 if (difficultyInfoListBuilder_ == null) {
                   ensureDifficultyInfoListIsMutable();
@@ -1134,71 +1145,60 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
                 }
                 break;
               } // case 26
-              case 32: {
-                oFBDHIJICPL_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 40: {
-                pIJLAHENJEP_ = input.readUInt32();
+              case 42: {
+                input.readMessage(
+                    internalGetMPDLBANDCPDFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 40
-              case 48: {
-                gCONANDBHMP_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              } // case 42
+              case 50: {
+                emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.parser(),
+                        extensionRegistry);
+                if (avatarSelectionListBuilder_ == null) {
+                  ensureAvatarSelectionListIsMutable();
+                  avatarSelectionList_.add(m);
+                } else {
+                  avatarSelectionListBuilder_.addMessage(m);
+                }
                 break;
-              } // case 48
-              case 56: {
-                lEEHFFLICIK_ = input.readUInt64();
+              } // case 50
+              case 58: {
+                input.readMessage(
+                    internalGetDataFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 56
-              case 72: {
-                lBCGNOOJDIC_ = input.readBool();
+              } // case 58
+              case 66: {
+                input.readMessage(
+                    internalGetPMLCFHFDGKGFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 72
-              case 82: {
-                input.readMessage(
-                    internalGetFKGDIAPACDBFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 66
+              case 72: {
+                aHOFBMCIPPB_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 82
-              case 98: {
-                emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.parser(),
-                        extensionRegistry);
-                if (hDAKHICDPPNBuilder_ == null) {
-                  ensureHDAKHICDPPNIsMutable();
-                  hDAKHICDPPN_.add(m);
-                } else {
-                  hDAKHICDPPNBuilder_.addMessage(m);
-                }
+              } // case 72
+              case 104: {
+                gGKAKABKFIF_ = input.readUInt32();
+                bitField0_ |= 0x00000100;
                 break;
-              } // case 98
-              case 106: {
-                input.readMessage(
-                    internalGetALJFGLAPKKMFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 104
+              case 112: {
+                endTime_ = input.readUInt64();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 106
-              case 114: {
-                emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.parser(),
-                        extensionRegistry);
-                if (aKLPNJCALKOBuilder_ == null) {
-                  ensureAKLPNJCALKOIsMutable();
-                  aKLPNJCALKO_.add(m);
-                } else {
-                  aKLPNJCALKOBuilder_.addMessage(m);
-                }
+              } // case 112
+              case 120: {
+                isActive_ = input.readBool();
+                bitField0_ |= 0x00000400;
                 break;
-              } // case 114
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1216,141 +1216,288 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM iDIHOMKNMHE_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder> iDIHOMKNMHEBuilder_;
-      /**
-       * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-       * @return Whether the iDIHOMKNMHE field is set.
-       */
-      public boolean hasIDIHOMKNMHE() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-       * @return The iDIHOMKNMHE.
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM getIDIHOMKNMHE() {
-        if (iDIHOMKNMHEBuilder_ == null) {
-          return iDIHOMKNMHE_ == null ? emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance() : iDIHOMKNMHE_;
-        } else {
-          return iDIHOMKNMHEBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-       */
-      public Builder setIDIHOMKNMHE(emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM value) {
-        if (iDIHOMKNMHEBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          iDIHOMKNMHE_ = value;
-        } else {
-          iDIHOMKNMHEBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-       */
-      public Builder setIDIHOMKNMHE(
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder builderForValue) {
-        if (iDIHOMKNMHEBuilder_ == null) {
-          iDIHOMKNMHE_ = builderForValue.build();
-        } else {
-          iDIHOMKNMHEBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-       */
-      public Builder mergeIDIHOMKNMHE(emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM value) {
-        if (iDIHOMKNMHEBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            iDIHOMKNMHE_ != null &&
-            iDIHOMKNMHE_ != emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance()) {
-            getIDIHOMKNMHEBuilder().mergeFrom(value);
-          } else {
-            iDIHOMKNMHE_ = value;
-          }
-        } else {
-          iDIHOMKNMHEBuilder_.mergeFrom(value);
-        }
-        if (iDIHOMKNMHE_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-       */
-      public Builder clearIDIHOMKNMHE() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        iDIHOMKNMHE_ = null;
-        if (iDIHOMKNMHEBuilder_ != null) {
-          iDIHOMKNMHEBuilder_.dispose();
-          iDIHOMKNMHEBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder getIDIHOMKNMHEBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetIDIHOMKNMHEFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder getIDIHOMKNMHEOrBuilder() {
-        if (iDIHOMKNMHEBuilder_ != null) {
-          return iDIHOMKNMHEBuilder_.getMessageOrBuilder();
-        } else {
-          return iDIHOMKNMHE_ == null ?
-              emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance() : iDIHOMKNMHE_;
-        }
-      }
-      /**
-       * <code>.HDHLLCCCLJM IDIHOMKNMHE = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder> 
-          internalGetIDIHOMKNMHEFieldBuilder() {
-        if (iDIHOMKNMHEBuilder_ == null) {
-          iDIHOMKNMHEBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder>(
-                  getIDIHOMKNMHE(),
-                  getParentForChildren(),
-                  isClean());
-          iDIHOMKNMHE_ = null;
-        }
-        return iDIHOMKNMHEBuilder_;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH> difficultyInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> leyLineChallengeScheduleRecordList_ =
         java.util.Collections.emptyList();
-      private void ensureDifficultyInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          difficultyInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH>(difficultyInfoList_);
-          bitField0_ |= 0x00000002;
+      private void ensureLeyLineChallengeScheduleRecordListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          leyLineChallengeScheduleRecordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord>(leyLineChallengeScheduleRecordList_);
+          bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKHOrBuilder> difficultyInfoListBuilder_;
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder> leyLineChallengeScheduleRecordListBuilder_;
 
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH> getDifficultyInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> getLeyLineChallengeScheduleRecordListList() {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(leyLineChallengeScheduleRecordList_);
+        } else {
+          return leyLineChallengeScheduleRecordListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public int getLeyLineChallengeScheduleRecordListCount() {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          return leyLineChallengeScheduleRecordList_.size();
+        } else {
+          return leyLineChallengeScheduleRecordListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord getLeyLineChallengeScheduleRecordList(int index) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          return leyLineChallengeScheduleRecordList_.get(index);
+        } else {
+          return leyLineChallengeScheduleRecordListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public Builder setLeyLineChallengeScheduleRecordList(
+          int index, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord value) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureLeyLineChallengeScheduleRecordListIsMutable();
+          leyLineChallengeScheduleRecordList_.set(index, value);
+          onChanged();
+        } else {
+          leyLineChallengeScheduleRecordListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public Builder setLeyLineChallengeScheduleRecordList(
+          int index, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder builderForValue) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          ensureLeyLineChallengeScheduleRecordListIsMutable();
+          leyLineChallengeScheduleRecordList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          leyLineChallengeScheduleRecordListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public Builder addLeyLineChallengeScheduleRecordList(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord value) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureLeyLineChallengeScheduleRecordListIsMutable();
+          leyLineChallengeScheduleRecordList_.add(value);
+          onChanged();
+        } else {
+          leyLineChallengeScheduleRecordListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public Builder addLeyLineChallengeScheduleRecordList(
+          int index, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord value) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureLeyLineChallengeScheduleRecordListIsMutable();
+          leyLineChallengeScheduleRecordList_.add(index, value);
+          onChanged();
+        } else {
+          leyLineChallengeScheduleRecordListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public Builder addLeyLineChallengeScheduleRecordList(
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder builderForValue) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          ensureLeyLineChallengeScheduleRecordListIsMutable();
+          leyLineChallengeScheduleRecordList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          leyLineChallengeScheduleRecordListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public Builder addLeyLineChallengeScheduleRecordList(
+          int index, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder builderForValue) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          ensureLeyLineChallengeScheduleRecordListIsMutable();
+          leyLineChallengeScheduleRecordList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          leyLineChallengeScheduleRecordListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public Builder addAllLeyLineChallengeScheduleRecordList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord> values) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          ensureLeyLineChallengeScheduleRecordListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, leyLineChallengeScheduleRecordList_);
+          onChanged();
+        } else {
+          leyLineChallengeScheduleRecordListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public Builder clearLeyLineChallengeScheduleRecordList() {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          leyLineChallengeScheduleRecordList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          leyLineChallengeScheduleRecordListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public Builder removeLeyLineChallengeScheduleRecordList(int index) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          ensureLeyLineChallengeScheduleRecordListIsMutable();
+          leyLineChallengeScheduleRecordList_.remove(index);
+          onChanged();
+        } else {
+          leyLineChallengeScheduleRecordListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder getLeyLineChallengeScheduleRecordListBuilder(
+          int index) {
+        return internalGetLeyLineChallengeScheduleRecordListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder getLeyLineChallengeScheduleRecordListOrBuilder(
+          int index) {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          return leyLineChallengeScheduleRecordList_.get(index);  } else {
+          return leyLineChallengeScheduleRecordListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder> 
+           getLeyLineChallengeScheduleRecordListOrBuilderList() {
+        if (leyLineChallengeScheduleRecordListBuilder_ != null) {
+          return leyLineChallengeScheduleRecordListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(leyLineChallengeScheduleRecordList_);
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder addLeyLineChallengeScheduleRecordListBuilder() {
+        return internalGetLeyLineChallengeScheduleRecordListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder addLeyLineChallengeScheduleRecordListBuilder(
+          int index) {
+        return internalGetLeyLineChallengeScheduleRecordListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .LeyLineChallengeScheduleRecord ley_line_challenge_schedule_record_list = 1;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder> 
+           getLeyLineChallengeScheduleRecordListBuilderList() {
+        return internalGetLeyLineChallengeScheduleRecordListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder> 
+          internalGetLeyLineChallengeScheduleRecordListFieldBuilder() {
+        if (leyLineChallengeScheduleRecordListBuilder_ == null) {
+          leyLineChallengeScheduleRecordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder>(
+                  leyLineChallengeScheduleRecordList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          leyLineChallengeScheduleRecordList_ = null;
+        }
+        return leyLineChallengeScheduleRecordListBuilder_;
+      }
+
+      private boolean jCNNDFFNLOG_ ;
+      /**
+       * <code>bool JCNNDFFNLOG = 2;</code>
+       * @return The jCNNDFFNLOG.
+       */
+      @java.lang.Override
+      public boolean getJCNNDFFNLOG() {
+        return jCNNDFFNLOG_;
+      }
+      /**
+       * <code>bool JCNNDFFNLOG = 2;</code>
+       * @param value The jCNNDFFNLOG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJCNNDFFNLOG(boolean value) {
+
+        jCNNDFFNLOG_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool JCNNDFFNLOG = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJCNNDFFNLOG() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        jCNNDFFNLOG_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo> difficultyInfoList_ =
+        java.util.Collections.emptyList();
+      private void ensureDifficultyInfoListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          difficultyInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo>(difficultyInfoList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfoOrBuilder> difficultyInfoListBuilder_;
+
+      /**
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo> getDifficultyInfoListList() {
         if (difficultyInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(difficultyInfoList_);
         } else {
@@ -1358,7 +1505,7 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
       public int getDifficultyInfoListCount() {
         if (difficultyInfoListBuilder_ == null) {
@@ -1368,9 +1515,9 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
-      public emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH getDifficultyInfoList(int index) {
+      public emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo getDifficultyInfoList(int index) {
         if (difficultyInfoListBuilder_ == null) {
           return difficultyInfoList_.get(index);
         } else {
@@ -1378,10 +1525,10 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
       public Builder setDifficultyInfoList(
-          int index, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH value) {
+          int index, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo value) {
         if (difficultyInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureDifficultyInfoListIsMutable();
@@ -1393,10 +1540,10 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
       public Builder setDifficultyInfoList(
-          int index, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder builderForValue) {
         if (difficultyInfoListBuilder_ == null) {
           ensureDifficultyInfoListIsMutable();
           difficultyInfoList_.set(index, builderForValue.build());
@@ -1407,9 +1554,9 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
-      public Builder addDifficultyInfoList(emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH value) {
+      public Builder addDifficultyInfoList(emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo value) {
         if (difficultyInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureDifficultyInfoListIsMutable();
@@ -1421,10 +1568,10 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
       public Builder addDifficultyInfoList(
-          int index, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH value) {
+          int index, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo value) {
         if (difficultyInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureDifficultyInfoListIsMutable();
@@ -1436,10 +1583,10 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
       public Builder addDifficultyInfoList(
-          emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder builderForValue) {
+          emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder builderForValue) {
         if (difficultyInfoListBuilder_ == null) {
           ensureDifficultyInfoListIsMutable();
           difficultyInfoList_.add(builderForValue.build());
@@ -1450,10 +1597,10 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
       public Builder addDifficultyInfoList(
-          int index, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder builderForValue) {
         if (difficultyInfoListBuilder_ == null) {
           ensureDifficultyInfoListIsMutable();
           difficultyInfoList_.add(index, builderForValue.build());
@@ -1464,10 +1611,10 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
       public Builder addAllDifficultyInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo> values) {
         if (difficultyInfoListBuilder_ == null) {
           ensureDifficultyInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1479,12 +1626,12 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
       public Builder clearDifficultyInfoList() {
         if (difficultyInfoListBuilder_ == null) {
           difficultyInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           difficultyInfoListBuilder_.clear();
@@ -1492,7 +1639,7 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
       public Builder removeDifficultyInfoList(int index) {
         if (difficultyInfoListBuilder_ == null) {
@@ -1505,16 +1652,16 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
-      public emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder getDifficultyInfoListBuilder(
+      public emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder getDifficultyInfoListBuilder(
           int index) {
         return internalGetDifficultyInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
-      public emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKHOrBuilder getDifficultyInfoListOrBuilder(
+      public emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfoOrBuilder getDifficultyInfoListOrBuilder(
           int index) {
         if (difficultyInfoListBuilder_ == null) {
           return difficultyInfoList_.get(index);  } else {
@@ -1522,9 +1669,9 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKHOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfoOrBuilder> 
            getDifficultyInfoListOrBuilderList() {
         if (difficultyInfoListBuilder_ != null) {
           return difficultyInfoListBuilder_.getMessageOrBuilderList();
@@ -1533,35 +1680,35 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
-      public emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder addDifficultyInfoListBuilder() {
+      public emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder addDifficultyInfoListBuilder() {
         return internalGetDifficultyInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.getDefaultInstance());
+            emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
-      public emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder addDifficultyInfoListBuilder(
+      public emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder addDifficultyInfoListBuilder(
           int index) {
         return internalGetDifficultyInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.getDefaultInstance());
+            index, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .MKADIBABGKH difficulty_info_list = 3;</code>
+       * <code>repeated .LeyLineChallengeDifficultyInfo difficulty_info_list = 3;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder> 
            getDifficultyInfoListBuilderList() {
         return internalGetDifficultyInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKHOrBuilder> 
+          emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfoOrBuilder> 
           internalGetDifficultyInfoListFieldBuilder() {
         if (difficultyInfoListBuilder_ == null) {
           difficultyInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKH.Builder, emu.grasscutter.net.proto.MKADIBABGKHOuterClass.MKADIBABGKHOrBuilder>(
+              emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfo.Builder, emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.LeyLineChallengeDifficultyInfoOrBuilder>(
                   difficultyInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           difficultyInfoList_ = null;
@@ -1569,870 +1716,723 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
         return difficultyInfoListBuilder_;
       }
 
-      private boolean oFBDHIJICPL_ ;
+      private emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord mPDLBANDCPD_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder> mPDLBANDCPDBuilder_;
       /**
-       * <code>bool OFBDHIJICPL = 4;</code>
-       * @return The oFBDHIJICPL.
+       * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+       * @return Whether the mPDLBANDCPD field is set.
        */
-      @java.lang.Override
-      public boolean getOFBDHIJICPL() {
-        return oFBDHIJICPL_;
+      public boolean hasMPDLBANDCPD() {
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>bool OFBDHIJICPL = 4;</code>
-       * @param value The oFBDHIJICPL to set.
-       * @return This builder for chaining.
+       * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+       * @return The mPDLBANDCPD.
        */
-      public Builder setOFBDHIJICPL(boolean value) {
-
-        oFBDHIJICPL_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord getMPDLBANDCPD() {
+        if (mPDLBANDCPDBuilder_ == null) {
+          return mPDLBANDCPD_ == null ? emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance() : mPDLBANDCPD_;
+        } else {
+          return mPDLBANDCPDBuilder_.getMessage();
+        }
       }
       /**
-       * <code>bool OFBDHIJICPL = 4;</code>
-       * @return This builder for chaining.
+       * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
        */
-      public Builder clearOFBDHIJICPL() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        oFBDHIJICPL_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int pIJLAHENJEP_ ;
-      /**
-       * <code>uint32 PIJLAHENJEP = 5;</code>
-       * @return The pIJLAHENJEP.
-       */
-      @java.lang.Override
-      public int getPIJLAHENJEP() {
-        return pIJLAHENJEP_;
-      }
-      /**
-       * <code>uint32 PIJLAHENJEP = 5;</code>
-       * @param value The pIJLAHENJEP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPIJLAHENJEP(int value) {
-
-        pIJLAHENJEP_ = value;
+      public Builder setMPDLBANDCPD(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord value) {
+        if (mPDLBANDCPDBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          mPDLBANDCPD_ = value;
+        } else {
+          mPDLBANDCPDBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PIJLAHENJEP = 5;</code>
-       * @return This builder for chaining.
+       * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
        */
-      public Builder clearPIJLAHENJEP() {
+      public Builder setMPDLBANDCPD(
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder builderForValue) {
+        if (mPDLBANDCPDBuilder_ == null) {
+          mPDLBANDCPD_ = builderForValue.build();
+        } else {
+          mPDLBANDCPDBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+       */
+      public Builder mergeMPDLBANDCPD(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord value) {
+        if (mPDLBANDCPDBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            mPDLBANDCPD_ != null &&
+            mPDLBANDCPD_ != emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance()) {
+            getMPDLBANDCPDBuilder().mergeFrom(value);
+          } else {
+            mPDLBANDCPD_ = value;
+          }
+        } else {
+          mPDLBANDCPDBuilder_.mergeFrom(value);
+        }
+        if (mPDLBANDCPD_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+       */
+      public Builder clearMPDLBANDCPD() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        pIJLAHENJEP_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gCONANDBHMP_ ;
-      /**
-       * <code>uint32 GCONANDBHMP = 6;</code>
-       * @return The gCONANDBHMP.
-       */
-      @java.lang.Override
-      public int getGCONANDBHMP() {
-        return gCONANDBHMP_;
-      }
-      /**
-       * <code>uint32 GCONANDBHMP = 6;</code>
-       * @param value The gCONANDBHMP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGCONANDBHMP(int value) {
-
-        gCONANDBHMP_ = value;
-        bitField0_ |= 0x00000010;
+        mPDLBANDCPD_ = null;
+        if (mPDLBANDCPDBuilder_ != null) {
+          mPDLBANDCPDBuilder_.dispose();
+          mPDLBANDCPDBuilder_ = null;
+        }
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 GCONANDBHMP = 6;</code>
-       * @return This builder for chaining.
+       * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
        */
-      public Builder clearGCONANDBHMP() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        gCONANDBHMP_ = 0;
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder getMPDLBANDCPDBuilder() {
+        bitField0_ |= 0x00000008;
         onChanged();
+        return internalGetMPDLBANDCPDFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder getMPDLBANDCPDOrBuilder() {
+        if (mPDLBANDCPDBuilder_ != null) {
+          return mPDLBANDCPDBuilder_.getMessageOrBuilder();
+        } else {
+          return mPDLBANDCPD_ == null ?
+              emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance() : mPDLBANDCPD_;
+        }
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord MPDLBANDCPD = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder> 
+          internalGetMPDLBANDCPDFieldBuilder() {
+        if (mPDLBANDCPDBuilder_ == null) {
+          mPDLBANDCPDBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder>(
+                  getMPDLBANDCPD(),
+                  getParentForChildren(),
+                  isClean());
+          mPDLBANDCPD_ = null;
+        }
+        return mPDLBANDCPDBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection> avatarSelectionList_ =
+        java.util.Collections.emptyList();
+      private void ensureAvatarSelectionListIsMutable() {
+        if (!((bitField0_ & 0x00000010) != 0)) {
+          avatarSelectionList_ = new java.util.ArrayList<emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection>(avatarSelectionList_);
+          bitField0_ |= 0x00000010;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelectionOrBuilder> avatarSelectionListBuilder_;
+
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection> getAvatarSelectionListList() {
+        if (avatarSelectionListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(avatarSelectionList_);
+        } else {
+          return avatarSelectionListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public int getAvatarSelectionListCount() {
+        if (avatarSelectionListBuilder_ == null) {
+          return avatarSelectionList_.size();
+        } else {
+          return avatarSelectionListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection getAvatarSelectionList(int index) {
+        if (avatarSelectionListBuilder_ == null) {
+          return avatarSelectionList_.get(index);
+        } else {
+          return avatarSelectionListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public Builder setAvatarSelectionList(
+          int index, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection value) {
+        if (avatarSelectionListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAvatarSelectionListIsMutable();
+          avatarSelectionList_.set(index, value);
+          onChanged();
+        } else {
+          avatarSelectionListBuilder_.setMessage(index, value);
+        }
         return this;
       }
-
-      private long lEEHFFLICIK_ ;
       /**
-       * <code>uint64 LEEHFFLICIK = 7;</code>
-       * @return The lEEHFFLICIK.
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
        */
-      @java.lang.Override
-      public long getLEEHFFLICIK() {
-        return lEEHFFLICIK_;
+      public Builder setAvatarSelectionList(
+          int index, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder builderForValue) {
+        if (avatarSelectionListBuilder_ == null) {
+          ensureAvatarSelectionListIsMutable();
+          avatarSelectionList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          avatarSelectionListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
       }
       /**
-       * <code>uint64 LEEHFFLICIK = 7;</code>
-       * @param value The lEEHFFLICIK to set.
-       * @return This builder for chaining.
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
        */
-      public Builder setLEEHFFLICIK(long value) {
+      public Builder addAvatarSelectionList(emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection value) {
+        if (avatarSelectionListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAvatarSelectionListIsMutable();
+          avatarSelectionList_.add(value);
+          onChanged();
+        } else {
+          avatarSelectionListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public Builder addAvatarSelectionList(
+          int index, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection value) {
+        if (avatarSelectionListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAvatarSelectionListIsMutable();
+          avatarSelectionList_.add(index, value);
+          onChanged();
+        } else {
+          avatarSelectionListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public Builder addAvatarSelectionList(
+          emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder builderForValue) {
+        if (avatarSelectionListBuilder_ == null) {
+          ensureAvatarSelectionListIsMutable();
+          avatarSelectionList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          avatarSelectionListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public Builder addAvatarSelectionList(
+          int index, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder builderForValue) {
+        if (avatarSelectionListBuilder_ == null) {
+          ensureAvatarSelectionListIsMutable();
+          avatarSelectionList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          avatarSelectionListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public Builder addAllAvatarSelectionList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection> values) {
+        if (avatarSelectionListBuilder_ == null) {
+          ensureAvatarSelectionListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, avatarSelectionList_);
+          onChanged();
+        } else {
+          avatarSelectionListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public Builder clearAvatarSelectionList() {
+        if (avatarSelectionListBuilder_ == null) {
+          avatarSelectionList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000010);
+          onChanged();
+        } else {
+          avatarSelectionListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public Builder removeAvatarSelectionList(int index) {
+        if (avatarSelectionListBuilder_ == null) {
+          ensureAvatarSelectionListIsMutable();
+          avatarSelectionList_.remove(index);
+          onChanged();
+        } else {
+          avatarSelectionListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder getAvatarSelectionListBuilder(
+          int index) {
+        return internalGetAvatarSelectionListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelectionOrBuilder getAvatarSelectionListOrBuilder(
+          int index) {
+        if (avatarSelectionListBuilder_ == null) {
+          return avatarSelectionList_.get(index);  } else {
+          return avatarSelectionListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelectionOrBuilder> 
+           getAvatarSelectionListOrBuilderList() {
+        if (avatarSelectionListBuilder_ != null) {
+          return avatarSelectionListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(avatarSelectionList_);
+        }
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder addAvatarSelectionListBuilder() {
+        return internalGetAvatarSelectionListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder addAvatarSelectionListBuilder(
+          int index) {
+        return internalGetAvatarSelectionListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .LeyLineChallengeAvatarSelection avatar_selection_list = 6;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder> 
+           getAvatarSelectionListBuilderList() {
+        return internalGetAvatarSelectionListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelectionOrBuilder> 
+          internalGetAvatarSelectionListFieldBuilder() {
+        if (avatarSelectionListBuilder_ == null) {
+          avatarSelectionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelection.Builder, emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.LeyLineChallengeAvatarSelectionOrBuilder>(
+                  avatarSelectionList_,
+                  ((bitField0_ & 0x00000010) != 0),
+                  getParentForChildren(),
+                  isClean());
+          avatarSelectionList_ = null;
+        }
+        return avatarSelectionListBuilder_;
+      }
 
-        lEEHFFLICIK_ = value;
+      private emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData data_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData, emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.Builder, emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeDataOrBuilder> dataBuilder_;
+      /**
+       * <code>.LeyLineChallengeData data = 7;</code>
+       * @return Whether the data field is set.
+       */
+      public boolean hasData() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <code>.LeyLineChallengeData data = 7;</code>
+       * @return The data.
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData getData() {
+        if (dataBuilder_ == null) {
+          return data_ == null ? emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.getDefaultInstance() : data_;
+        } else {
+          return dataBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.LeyLineChallengeData data = 7;</code>
+       */
+      public Builder setData(emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData value) {
+        if (dataBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          data_ = value;
+        } else {
+          dataBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 LEEHFFLICIK = 7;</code>
-       * @return This builder for chaining.
+       * <code>.LeyLineChallengeData data = 7;</code>
        */
-      public Builder clearLEEHFFLICIK() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        lEEHFFLICIK_ = 0L;
+      public Builder setData(
+          emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.Builder builderForValue) {
+        if (dataBuilder_ == null) {
+          data_ = builderForValue.build();
+        } else {
+          dataBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
-
-      private boolean lBCGNOOJDIC_ ;
       /**
-       * <code>bool LBCGNOOJDIC = 9;</code>
-       * @return The lBCGNOOJDIC.
+       * <code>.LeyLineChallengeData data = 7;</code>
        */
-      @java.lang.Override
-      public boolean getLBCGNOOJDIC() {
-        return lBCGNOOJDIC_;
+      public Builder mergeData(emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData value) {
+        if (dataBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            data_ != null &&
+            data_ != emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.getDefaultInstance()) {
+            getDataBuilder().mergeFrom(value);
+          } else {
+            data_ = value;
+          }
+        } else {
+          dataBuilder_.mergeFrom(value);
+        }
+        if (data_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 9;</code>
-       * @param value The lBCGNOOJDIC to set.
-       * @return This builder for chaining.
+       * <code>.LeyLineChallengeData data = 7;</code>
        */
-      public Builder setLBCGNOOJDIC(boolean value) {
+      public Builder clearData() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        data_ = null;
+        if (dataBuilder_ != null) {
+          dataBuilder_.dispose();
+          dataBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LeyLineChallengeData data = 7;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.Builder getDataBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return internalGetDataFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.LeyLineChallengeData data = 7;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeDataOrBuilder getDataOrBuilder() {
+        if (dataBuilder_ != null) {
+          return dataBuilder_.getMessageOrBuilder();
+        } else {
+          return data_ == null ?
+              emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.getDefaultInstance() : data_;
+        }
+      }
+      /**
+       * <code>.LeyLineChallengeData data = 7;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData, emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.Builder, emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeDataOrBuilder> 
+          internalGetDataFieldBuilder() {
+        if (dataBuilder_ == null) {
+          dataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData, emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeData.Builder, emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.LeyLineChallengeDataOrBuilder>(
+                  getData(),
+                  getParentForChildren(),
+                  isClean());
+          data_ = null;
+        }
+        return dataBuilder_;
+      }
 
-        lBCGNOOJDIC_ = value;
+      private emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord pMLCFHFDGKG_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder> pMLCFHFDGKGBuilder_;
+      /**
+       * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+       * @return Whether the pMLCFHFDGKG field is set.
+       */
+      public boolean hasPMLCFHFDGKG() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+       * @return The pMLCFHFDGKG.
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord getPMLCFHFDGKG() {
+        if (pMLCFHFDGKGBuilder_ == null) {
+          return pMLCFHFDGKG_ == null ? emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance() : pMLCFHFDGKG_;
+        } else {
+          return pMLCFHFDGKGBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+       */
+      public Builder setPMLCFHFDGKG(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord value) {
+        if (pMLCFHFDGKGBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          pMLCFHFDGKG_ = value;
+        } else {
+          pMLCFHFDGKGBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 9;</code>
+       * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+       */
+      public Builder setPMLCFHFDGKG(
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder builderForValue) {
+        if (pMLCFHFDGKGBuilder_ == null) {
+          pMLCFHFDGKG_ = builderForValue.build();
+        } else {
+          pMLCFHFDGKGBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+       */
+      public Builder mergePMLCFHFDGKG(emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord value) {
+        if (pMLCFHFDGKGBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0) &&
+            pMLCFHFDGKG_ != null &&
+            pMLCFHFDGKG_ != emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance()) {
+            getPMLCFHFDGKGBuilder().mergeFrom(value);
+          } else {
+            pMLCFHFDGKG_ = value;
+          }
+        } else {
+          pMLCFHFDGKGBuilder_.mergeFrom(value);
+        }
+        if (pMLCFHFDGKG_ != null) {
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+       */
+      public Builder clearPMLCFHFDGKG() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        pMLCFHFDGKG_ = null;
+        if (pMLCFHFDGKGBuilder_ != null) {
+          pMLCFHFDGKGBuilder_.dispose();
+          pMLCFHFDGKGBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder getPMLCFHFDGKGBuilder() {
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return internalGetPMLCFHFDGKGFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+       */
+      public emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder getPMLCFHFDGKGOrBuilder() {
+        if (pMLCFHFDGKGBuilder_ != null) {
+          return pMLCFHFDGKGBuilder_.getMessageOrBuilder();
+        } else {
+          return pMLCFHFDGKG_ == null ?
+              emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.getDefaultInstance() : pMLCFHFDGKG_;
+        }
+      }
+      /**
+       * <code>.LeyLineChallengeScheduleRecord PMLCFHFDGKG = 8;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder> 
+          internalGetPMLCFHFDGKGFieldBuilder() {
+        if (pMLCFHFDGKGBuilder_ == null) {
+          pMLCFHFDGKGBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecord.Builder, emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.LeyLineChallengeScheduleRecordOrBuilder>(
+                  getPMLCFHFDGKG(),
+                  getParentForChildren(),
+                  isClean());
+          pMLCFHFDGKG_ = null;
+        }
+        return pMLCFHFDGKGBuilder_;
+      }
+
+      private int aHOFBMCIPPB_ ;
+      /**
+       * <code>uint32 AHOFBMCIPPB = 9;</code>
+       * @return The aHOFBMCIPPB.
+       */
+      @java.lang.Override
+      public int getAHOFBMCIPPB() {
+        return aHOFBMCIPPB_;
+      }
+      /**
+       * <code>uint32 AHOFBMCIPPB = 9;</code>
+       * @param value The aHOFBMCIPPB to set.
        * @return This builder for chaining.
        */
-      public Builder clearLBCGNOOJDIC() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        lBCGNOOJDIC_ = false;
-        onChanged();
-        return this;
-      }
+      public Builder setAHOFBMCIPPB(int value) {
 
-      private emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM fKGDIAPACDB_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder> fKGDIAPACDBBuilder_;
-      /**
-       * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-       * @return Whether the fKGDIAPACDB field is set.
-       */
-      public boolean hasFKGDIAPACDB() {
-        return ((bitField0_ & 0x00000080) != 0);
-      }
-      /**
-       * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-       * @return The fKGDIAPACDB.
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM getFKGDIAPACDB() {
-        if (fKGDIAPACDBBuilder_ == null) {
-          return fKGDIAPACDB_ == null ? emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance() : fKGDIAPACDB_;
-        } else {
-          return fKGDIAPACDBBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-       */
-      public Builder setFKGDIAPACDB(emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM value) {
-        if (fKGDIAPACDBBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          fKGDIAPACDB_ = value;
-        } else {
-          fKGDIAPACDBBuilder_.setMessage(value);
-        }
+        aHOFBMCIPPB_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
+       * <code>uint32 AHOFBMCIPPB = 9;</code>
+       * @return This builder for chaining.
        */
-      public Builder setFKGDIAPACDB(
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder builderForValue) {
-        if (fKGDIAPACDBBuilder_ == null) {
-          fKGDIAPACDB_ = builderForValue.build();
-        } else {
-          fKGDIAPACDBBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-       */
-      public Builder mergeFKGDIAPACDB(emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM value) {
-        if (fKGDIAPACDBBuilder_ == null) {
-          if (((bitField0_ & 0x00000080) != 0) &&
-            fKGDIAPACDB_ != null &&
-            fKGDIAPACDB_ != emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance()) {
-            getFKGDIAPACDBBuilder().mergeFrom(value);
-          } else {
-            fKGDIAPACDB_ = value;
-          }
-        } else {
-          fKGDIAPACDBBuilder_.mergeFrom(value);
-        }
-        if (fKGDIAPACDB_ != null) {
-          bitField0_ |= 0x00000080;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-       */
-      public Builder clearFKGDIAPACDB() {
+      public Builder clearAHOFBMCIPPB() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        fKGDIAPACDB_ = null;
-        if (fKGDIAPACDBBuilder_ != null) {
-          fKGDIAPACDBBuilder_.dispose();
-          fKGDIAPACDBBuilder_ = null;
-        }
+        aHOFBMCIPPB_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gGKAKABKFIF_ ;
+      /**
+       * <code>uint32 GGKAKABKFIF = 13;</code>
+       * @return The gGKAKABKFIF.
+       */
+      @java.lang.Override
+      public int getGGKAKABKFIF() {
+        return gGKAKABKFIF_;
+      }
+      /**
+       * <code>uint32 GGKAKABKFIF = 13;</code>
+       * @param value The gGKAKABKFIF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGGKAKABKFIF(int value) {
+
+        gGKAKABKFIF_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
+       * <code>uint32 GGKAKABKFIF = 13;</code>
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder getFKGDIAPACDBBuilder() {
-        bitField0_ |= 0x00000080;
+      public Builder clearGGKAKABKFIF() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        gGKAKABKFIF_ = 0;
         onChanged();
-        return internalGetFKGDIAPACDBFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder getFKGDIAPACDBOrBuilder() {
-        if (fKGDIAPACDBBuilder_ != null) {
-          return fKGDIAPACDBBuilder_.getMessageOrBuilder();
-        } else {
-          return fKGDIAPACDB_ == null ?
-              emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance() : fKGDIAPACDB_;
-        }
-      }
-      /**
-       * <code>.HDHLLCCCLJM FKGDIAPACDB = 10;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder> 
-          internalGetFKGDIAPACDBFieldBuilder() {
-        if (fKGDIAPACDBBuilder_ == null) {
-          fKGDIAPACDBBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder>(
-                  getFKGDIAPACDB(),
-                  getParentForChildren(),
-                  isClean());
-          fKGDIAPACDB_ = null;
-        }
-        return fKGDIAPACDBBuilder_;
+        return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM> hDAKHICDPPN_ =
-        java.util.Collections.emptyList();
-      private void ensureHDAKHICDPPNIsMutable() {
-        if (!((bitField0_ & 0x00000100) != 0)) {
-          hDAKHICDPPN_ = new java.util.ArrayList<emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM>(hDAKHICDPPN_);
-          bitField0_ |= 0x00000100;
-         }
+      private long endTime_ ;
+      /**
+       * <code>uint64 end_time = 14;</code>
+       * @return The endTime.
+       */
+      @java.lang.Override
+      public long getEndTime() {
+        return endTime_;
       }
+      /**
+       * <code>uint64 end_time = 14;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(long value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder> hDAKHICDPPNBuilder_;
-
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM> getHDAKHICDPPNList() {
-        if (hDAKHICDPPNBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(hDAKHICDPPN_);
-        } else {
-          return hDAKHICDPPNBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public int getHDAKHICDPPNCount() {
-        if (hDAKHICDPPNBuilder_ == null) {
-          return hDAKHICDPPN_.size();
-        } else {
-          return hDAKHICDPPNBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM getHDAKHICDPPN(int index) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          return hDAKHICDPPN_.get(index);
-        } else {
-          return hDAKHICDPPNBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public Builder setHDAKHICDPPN(
-          int index, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM value) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureHDAKHICDPPNIsMutable();
-          hDAKHICDPPN_.set(index, value);
-          onChanged();
-        } else {
-          hDAKHICDPPNBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public Builder setHDAKHICDPPN(
-          int index, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder builderForValue) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          ensureHDAKHICDPPNIsMutable();
-          hDAKHICDPPN_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          hDAKHICDPPNBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public Builder addHDAKHICDPPN(emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM value) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureHDAKHICDPPNIsMutable();
-          hDAKHICDPPN_.add(value);
-          onChanged();
-        } else {
-          hDAKHICDPPNBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public Builder addHDAKHICDPPN(
-          int index, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM value) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureHDAKHICDPPNIsMutable();
-          hDAKHICDPPN_.add(index, value);
-          onChanged();
-        } else {
-          hDAKHICDPPNBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public Builder addHDAKHICDPPN(
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder builderForValue) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          ensureHDAKHICDPPNIsMutable();
-          hDAKHICDPPN_.add(builderForValue.build());
-          onChanged();
-        } else {
-          hDAKHICDPPNBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public Builder addHDAKHICDPPN(
-          int index, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder builderForValue) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          ensureHDAKHICDPPNIsMutable();
-          hDAKHICDPPN_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          hDAKHICDPPNBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public Builder addAllHDAKHICDPPN(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM> values) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          ensureHDAKHICDPPNIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, hDAKHICDPPN_);
-          onChanged();
-        } else {
-          hDAKHICDPPNBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public Builder clearHDAKHICDPPN() {
-        if (hDAKHICDPPNBuilder_ == null) {
-          hDAKHICDPPN_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000100);
-          onChanged();
-        } else {
-          hDAKHICDPPNBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public Builder removeHDAKHICDPPN(int index) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          ensureHDAKHICDPPNIsMutable();
-          hDAKHICDPPN_.remove(index);
-          onChanged();
-        } else {
-          hDAKHICDPPNBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder getHDAKHICDPPNBuilder(
-          int index) {
-        return internalGetHDAKHICDPPNFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder getHDAKHICDPPNOrBuilder(
-          int index) {
-        if (hDAKHICDPPNBuilder_ == null) {
-          return hDAKHICDPPN_.get(index);  } else {
-          return hDAKHICDPPNBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder> 
-           getHDAKHICDPPNOrBuilderList() {
-        if (hDAKHICDPPNBuilder_ != null) {
-          return hDAKHICDPPNBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(hDAKHICDPPN_);
-        }
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder addHDAKHICDPPNBuilder() {
-        return internalGetHDAKHICDPPNFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder addHDAKHICDPPNBuilder(
-          int index) {
-        return internalGetHDAKHICDPPNFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .HDHLLCCCLJM HDAKHICDPPN = 12;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder> 
-           getHDAKHICDPPNBuilderList() {
-        return internalGetHDAKHICDPPNFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder> 
-          internalGetHDAKHICDPPNFieldBuilder() {
-        if (hDAKHICDPPNBuilder_ == null) {
-          hDAKHICDPPNBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJM.Builder, emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.HDHLLCCCLJMOrBuilder>(
-                  hDAKHICDPPN_,
-                  ((bitField0_ & 0x00000100) != 0),
-                  getParentForChildren(),
-                  isClean());
-          hDAKHICDPPN_ = null;
-        }
-        return hDAKHICDPPNBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE aLJFGLAPKKM_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE, emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.Builder, emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIEOrBuilder> aLJFGLAPKKMBuilder_;
-      /**
-       * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-       * @return Whether the aLJFGLAPKKM field is set.
-       */
-      public boolean hasALJFGLAPKKM() {
-        return ((bitField0_ & 0x00000200) != 0);
-      }
-      /**
-       * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-       * @return The aLJFGLAPKKM.
-       */
-      public emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE getALJFGLAPKKM() {
-        if (aLJFGLAPKKMBuilder_ == null) {
-          return aLJFGLAPKKM_ == null ? emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.getDefaultInstance() : aLJFGLAPKKM_;
-        } else {
-          return aLJFGLAPKKMBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-       */
-      public Builder setALJFGLAPKKM(emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE value) {
-        if (aLJFGLAPKKMBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          aLJFGLAPKKM_ = value;
-        } else {
-          aLJFGLAPKKMBuilder_.setMessage(value);
-        }
+        endTime_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
+       * <code>uint64 end_time = 14;</code>
+       * @return This builder for chaining.
        */
-      public Builder setALJFGLAPKKM(
-          emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.Builder builderForValue) {
-        if (aLJFGLAPKKMBuilder_ == null) {
-          aLJFGLAPKKM_ = builderForValue.build();
-        } else {
-          aLJFGLAPKKMBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-       */
-      public Builder mergeALJFGLAPKKM(emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE value) {
-        if (aLJFGLAPKKMBuilder_ == null) {
-          if (((bitField0_ & 0x00000200) != 0) &&
-            aLJFGLAPKKM_ != null &&
-            aLJFGLAPKKM_ != emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.getDefaultInstance()) {
-            getALJFGLAPKKMBuilder().mergeFrom(value);
-          } else {
-            aLJFGLAPKKM_ = value;
-          }
-        } else {
-          aLJFGLAPKKMBuilder_.mergeFrom(value);
-        }
-        if (aLJFGLAPKKM_ != null) {
-          bitField0_ |= 0x00000200;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-       */
-      public Builder clearALJFGLAPKKM() {
+      public Builder clearEndTime() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        aLJFGLAPKKM_ = null;
-        if (aLJFGLAPKKMBuilder_ != null) {
-          aLJFGLAPKKMBuilder_.dispose();
-          aLJFGLAPKKMBuilder_ = null;
-        }
+        endTime_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private boolean isActive_ ;
+      /**
+       * <code>bool is_active = 15;</code>
+       * @return The isActive.
+       */
+      @java.lang.Override
+      public boolean getIsActive() {
+        return isActive_;
+      }
+      /**
+       * <code>bool is_active = 15;</code>
+       * @param value The isActive to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsActive(boolean value) {
+
+        isActive_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
+       * <code>bool is_active = 15;</code>
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.Builder getALJFGLAPKKMBuilder() {
-        bitField0_ |= 0x00000200;
+      public Builder clearIsActive() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        isActive_ = false;
         onChanged();
-        return internalGetALJFGLAPKKMFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-       */
-      public emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIEOrBuilder getALJFGLAPKKMOrBuilder() {
-        if (aLJFGLAPKKMBuilder_ != null) {
-          return aLJFGLAPKKMBuilder_.getMessageOrBuilder();
-        } else {
-          return aLJFGLAPKKM_ == null ?
-              emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.getDefaultInstance() : aLJFGLAPKKM_;
-        }
-      }
-      /**
-       * <code>.JJKBEPPIFIE ALJFGLAPKKM = 13;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE, emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.Builder, emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIEOrBuilder> 
-          internalGetALJFGLAPKKMFieldBuilder() {
-        if (aLJFGLAPKKMBuilder_ == null) {
-          aLJFGLAPKKMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE, emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIE.Builder, emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.JJKBEPPIFIEOrBuilder>(
-                  getALJFGLAPKKM(),
-                  getParentForChildren(),
-                  isClean());
-          aLJFGLAPKKM_ = null;
-        }
-        return aLJFGLAPKKMBuilder_;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI> aKLPNJCALKO_ =
-        java.util.Collections.emptyList();
-      private void ensureAKLPNJCALKOIsMutable() {
-        if (!((bitField0_ & 0x00000400) != 0)) {
-          aKLPNJCALKO_ = new java.util.ArrayList<emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI>(aKLPNJCALKO_);
-          bitField0_ |= 0x00000400;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKIOrBuilder> aKLPNJCALKOBuilder_;
-
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI> getAKLPNJCALKOList() {
-        if (aKLPNJCALKOBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(aKLPNJCALKO_);
-        } else {
-          return aKLPNJCALKOBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public int getAKLPNJCALKOCount() {
-        if (aKLPNJCALKOBuilder_ == null) {
-          return aKLPNJCALKO_.size();
-        } else {
-          return aKLPNJCALKOBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI getAKLPNJCALKO(int index) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          return aKLPNJCALKO_.get(index);
-        } else {
-          return aKLPNJCALKOBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public Builder setAKLPNJCALKO(
-          int index, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI value) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAKLPNJCALKOIsMutable();
-          aKLPNJCALKO_.set(index, value);
-          onChanged();
-        } else {
-          aKLPNJCALKOBuilder_.setMessage(index, value);
-        }
         return this;
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public Builder setAKLPNJCALKO(
-          int index, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder builderForValue) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          ensureAKLPNJCALKOIsMutable();
-          aKLPNJCALKO_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          aKLPNJCALKOBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public Builder addAKLPNJCALKO(emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI value) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAKLPNJCALKOIsMutable();
-          aKLPNJCALKO_.add(value);
-          onChanged();
-        } else {
-          aKLPNJCALKOBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public Builder addAKLPNJCALKO(
-          int index, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI value) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAKLPNJCALKOIsMutable();
-          aKLPNJCALKO_.add(index, value);
-          onChanged();
-        } else {
-          aKLPNJCALKOBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public Builder addAKLPNJCALKO(
-          emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder builderForValue) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          ensureAKLPNJCALKOIsMutable();
-          aKLPNJCALKO_.add(builderForValue.build());
-          onChanged();
-        } else {
-          aKLPNJCALKOBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public Builder addAKLPNJCALKO(
-          int index, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder builderForValue) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          ensureAKLPNJCALKOIsMutable();
-          aKLPNJCALKO_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          aKLPNJCALKOBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public Builder addAllAKLPNJCALKO(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI> values) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          ensureAKLPNJCALKOIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, aKLPNJCALKO_);
-          onChanged();
-        } else {
-          aKLPNJCALKOBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public Builder clearAKLPNJCALKO() {
-        if (aKLPNJCALKOBuilder_ == null) {
-          aKLPNJCALKO_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000400);
-          onChanged();
-        } else {
-          aKLPNJCALKOBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public Builder removeAKLPNJCALKO(int index) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          ensureAKLPNJCALKOIsMutable();
-          aKLPNJCALKO_.remove(index);
-          onChanged();
-        } else {
-          aKLPNJCALKOBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder getAKLPNJCALKOBuilder(
-          int index) {
-        return internalGetAKLPNJCALKOFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKIOrBuilder getAKLPNJCALKOOrBuilder(
-          int index) {
-        if (aKLPNJCALKOBuilder_ == null) {
-          return aKLPNJCALKO_.get(index);  } else {
-          return aKLPNJCALKOBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKIOrBuilder> 
-           getAKLPNJCALKOOrBuilderList() {
-        if (aKLPNJCALKOBuilder_ != null) {
-          return aKLPNJCALKOBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(aKLPNJCALKO_);
-        }
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder addAKLPNJCALKOBuilder() {
-        return internalGetAKLPNJCALKOFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder addAKLPNJCALKOBuilder(
-          int index) {
-        return internalGetAKLPNJCALKOFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .FAAOMPMEBKI AKLPNJCALKO = 14;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder> 
-           getAKLPNJCALKOBuilderList() {
-        return internalGetAKLPNJCALKOFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKIOrBuilder> 
-          internalGetAKLPNJCALKOFieldBuilder() {
-        if (aKLPNJCALKOBuilder_ == null) {
-          aKLPNJCALKOBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKI.Builder, emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.FAAOMPMEBKIOrBuilder>(
-                  aKLPNJCALKO_,
-                  ((bitField0_ & 0x00000400) != 0),
-                  getParentForChildren(),
-                  isClean());
-          aKLPNJCALKO_ = null;
-        }
-        return aKLPNJCALKOBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_LeyLineChallengeDetailInfo)
@@ -2500,39 +2500,44 @@ public final class LeyLineChallengeDetailInfo extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_LeyLineChallengeDetailInfo.proto\032\021FAA" +
-      "OMPMEBKI.proto\032\021HDHLLCCCLJM.proto\032\021JJKBE" +
-      "PPIFIE.proto\032\021MKADIBABGKH.proto\"\341\002\n\033_Ley" +
-      "LineChallengeDetailInfo\022!\n\013IDIHOMKNMHE\030\002" +
-      " \001(\0132\014.HDHLLCCCLJM\022*\n\024difficulty_info_li" +
-      "st\030\003 \003(\0132\014.MKADIBABGKH\022\023\n\013OFBDHIJICPL\030\004 " +
-      "\001(\010\022\023\n\013PIJLAHENJEP\030\005 \001(\r\022\023\n\013GCONANDBHMP\030" +
-      "\006 \001(\r\022\023\n\013LEEHFFLICIK\030\007 \001(\004\022\023\n\013LBCGNOOJDI" +
-      "C\030\t \001(\010\022!\n\013FKGDIAPACDB\030\n \001(\0132\014.HDHLLCCCL" +
-      "JM\022!\n\013HDAKHICDPPN\030\014 \003(\0132\014.HDHLLCCCLJM\022!\n" +
-      "\013ALJFGLAPKKM\030\r \001(\0132\014.JJKBEPPIFIE\022!\n\013AKLP" +
-      "NJCALKO\030\016 \003(\0132\014.FAAOMPMEBKIB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "\n!_LeyLineChallengeDetailInfo.proto\032%Ley" +
+      "LineChallengeAvatarSelection.proto\032\032LeyL" +
+      "ineChallengeData.proto\032$LeyLineChallenge" +
+      "DifficultyInfo.proto\032$LeyLineChallengeSc" +
+      "heduleRecord.proto\"\344\003\n\033_LeyLineChallenge" +
+      "DetailInfo\022P\n\'ley_line_challenge_schedul" +
+      "e_record_list\030\001 \003(\0132\037.LeyLineChallengeSc" +
+      "heduleRecord\022\023\n\013JCNNDFFNLOG\030\002 \001(\010\022=\n\024dif" +
+      "ficulty_info_list\030\003 \003(\0132\037.LeyLineChallen" +
+      "geDifficultyInfo\0224\n\013MPDLBANDCPD\030\005 \001(\0132\037." +
+      "LeyLineChallengeScheduleRecord\022?\n\025avatar" +
+      "_selection_list\030\006 \003(\0132 .LeyLineChallenge" +
+      "AvatarSelection\022#\n\004data\030\007 \001(\0132\025.LeyLineC" +
+      "hallengeData\0224\n\013PMLCFHFDGKG\030\010 \001(\0132\037.LeyL" +
+      "ineChallengeScheduleRecord\022\023\n\013AHOFBMCIPP" +
+      "B\030\t \001(\r\022\023\n\013GGKAKABKFIF\030\r \001(\r\022\020\n\010end_time" +
+      "\030\016 \001(\004\022\021\n\tis_active\030\017 \001(\010B\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.MKADIBABGKHOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.getDescriptor(),
         });
     internal_static__LeyLineChallengeDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__LeyLineChallengeDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__LeyLineChallengeDetailInfo_descriptor,
-        new java.lang.String[] { "IDIHOMKNMHE", "DifficultyInfoList", "OFBDHIJICPL", "PIJLAHENJEP", "GCONANDBHMP", "LEEHFFLICIK", "LBCGNOOJDIC", "FKGDIAPACDB", "HDAKHICDPPN", "ALJFGLAPKKM", "AKLPNJCALKO", });
+        new java.lang.String[] { "LeyLineChallengeScheduleRecordList", "JCNNDFFNLOG", "DifficultyInfoList", "MPDLBANDCPD", "AvatarSelectionList", "Data", "PMLCFHFDGKG", "AHOFBMCIPPB", "GGKAKABKFIF", "EndTime", "IsActive", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.FAAOMPMEBKIOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.HDHLLCCCLJMOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.JJKBEPPIFIEOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.MKADIBABGKHOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.LeyLineChallengeAvatarSelectionOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.LeyLineChallengeDataOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.LeyLineChallengeDifficultyInfoOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.LeyLineChallengeScheduleRecordOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -31,39 +31,39 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @return A list containing the sceneTagIdList.
      */
     java.util.List<java.lang.Integer> getSceneTagIdListList();
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @return The count of sceneTagIdList.
      */
     int getSceneTagIdListCount();
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @param index The index of the element to return.
      * @return The sceneTagIdList at the given index.
      */
     int getSceneTagIdList(int index);
 
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * <code>._MapLayerInfo _map_layer_info = 4;</code>
      * @return Whether the mapLayerInfo field is set.
      */
     boolean hasMapLayerInfo();
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * <code>._MapLayerInfo _map_layer_info = 4;</code>
      * @return The mapLayerInfo.
      */
     emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo getMapLayerInfo();
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * <code>._MapLayerInfo _map_layer_info = 4;</code>
      */
     emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder();
 
     /**
-     * <code>uint32 _mirrored_scene_id = 11;</code>
+     * <code>uint32 _mirrored_scene_id = 10;</code>
      * @return The mirroredSceneId.
      */
     int getMirroredSceneId();
@@ -112,12 +112,12 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
     }
 
     private int bitField0_;
-    public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 13;
+    public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList sceneTagIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @return A list containing the sceneTagIdList.
      */
     @java.lang.Override
@@ -126,14 +126,14 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
       return sceneTagIdList_;
     }
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @return The count of sceneTagIdList.
      */
     public int getSceneTagIdListCount() {
       return sceneTagIdList_.size();
     }
     /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @param index The index of the element to return.
      * @return The sceneTagIdList at the given index.
      */
@@ -142,10 +142,10 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
     }
     private int sceneTagIdListMemoizedSerializedSize = -1;
 
-    public static final int _MAP_LAYER_INFO_FIELD_NUMBER = 1;
+    public static final int _MAP_LAYER_INFO_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo MapLayerInfo_;
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * <code>._MapLayerInfo _map_layer_info = 4;</code>
      * @return Whether the mapLayerInfo field is set.
      */
     @java.lang.Override
@@ -153,7 +153,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * <code>._MapLayerInfo _map_layer_info = 4;</code>
      * @return The mapLayerInfo.
      */
     @java.lang.Override
@@ -161,17 +161,17 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
       return MapLayerInfo_ == null ? emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance() : MapLayerInfo_;
     }
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * <code>._MapLayerInfo _map_layer_info = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder() {
       return MapLayerInfo_ == null ? emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance() : MapLayerInfo_;
     }
 
-    public static final int _MIRRORED_SCENE_ID_FIELD_NUMBER = 11;
+    public static final int _MIRRORED_SCENE_ID_FIELD_NUMBER = 10;
     private int MirroredSceneId_ = 0;
     /**
-     * <code>uint32 _mirrored_scene_id = 11;</code>
+     * <code>uint32 _mirrored_scene_id = 10;</code>
      * @return The mirroredSceneId.
      */
     @java.lang.Override
@@ -194,31 +194,23 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getMapLayerInfo());
-      }
-      if (MirroredSceneId_ != 0) {
-        output.writeUInt32(11, MirroredSceneId_);
-      }
       if (getSceneTagIdListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(sceneTagIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < sceneTagIdList_.size(); i++) {
         output.writeUInt32NoTag(sceneTagIdList_.getInt(i));
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(4, getMapLayerInfo());
+      }
+      if (MirroredSceneId_ != 0) {
+        output.writeUInt32(10, MirroredSceneId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getMapLayerInfo());
-      }
-      if (MirroredSceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, MirroredSceneId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < sceneTagIdList_.size(); i++) {
@@ -232,6 +224,14 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
               .computeInt32SizeNoTag(dataSize);
         }
         sceneTagIdListMemoizedSerializedSize = dataSize;
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getMapLayerInfo());
+      }
+      if (MirroredSceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, MirroredSceneId_);
       }
       return size;
     }
@@ -534,25 +534,13 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 10: {
-                input.readMessage(
-                    internalGetMapLayerInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 10
-              case 88: {
-                MirroredSceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
-              case 104: {
+              case 24: {
                 int v = input.readUInt32();
                 ensureSceneTagIdListIsMutable();
                 sceneTagIdList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureSceneTagIdListIsMutable();
@@ -561,7 +549,19 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 26
+              case 34: {
+                input.readMessage(
+                    internalGetMapLayerInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 34
+              case 80: {
+                MirroredSceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -587,7 +587,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
        * @return A list containing the sceneTagIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -596,14 +596,14 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return sceneTagIdList_;
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
        * @return The count of sceneTagIdList.
        */
       public int getSceneTagIdListCount() {
         return sceneTagIdList_.size();
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
        * @param index The index of the element to return.
        * @return The sceneTagIdList at the given index.
        */
@@ -611,7 +611,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return sceneTagIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The sceneTagIdList to set.
        * @return This builder for chaining.
@@ -626,7 +626,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
        * @param value The sceneTagIdList to add.
        * @return This builder for chaining.
        */
@@ -639,7 +639,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
        * @param values The sceneTagIdList to add.
        * @return This builder for chaining.
        */
@@ -653,7 +653,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneTagIdList() {
@@ -667,14 +667,14 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder> MapLayerInfoBuilder_;
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1;</code>
+       * <code>._MapLayerInfo _map_layer_info = 4;</code>
        * @return Whether the mapLayerInfo field is set.
        */
       public boolean hasMapLayerInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1;</code>
+       * <code>._MapLayerInfo _map_layer_info = 4;</code>
        * @return The mapLayerInfo.
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo getMapLayerInfo() {
@@ -685,7 +685,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1;</code>
+       * <code>._MapLayerInfo _map_layer_info = 4;</code>
        */
       public Builder setMapLayerInfo(emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo value) {
         if (MapLayerInfoBuilder_ == null) {
@@ -699,7 +699,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1;</code>
+       * <code>._MapLayerInfo _map_layer_info = 4;</code>
        */
       public Builder setMapLayerInfo(
           emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder builderForValue) {
@@ -713,7 +713,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1;</code>
+       * <code>._MapLayerInfo _map_layer_info = 4;</code>
        */
       public Builder mergeMapLayerInfo(emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo value) {
         if (MapLayerInfoBuilder_ == null) {
@@ -734,7 +734,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1;</code>
+       * <code>._MapLayerInfo _map_layer_info = 4;</code>
        */
       public Builder clearMapLayerInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -747,7 +747,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1;</code>
+       * <code>._MapLayerInfo _map_layer_info = 4;</code>
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder getMapLayerInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -755,7 +755,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return internalGetMapLayerInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1;</code>
+       * <code>._MapLayerInfo _map_layer_info = 4;</code>
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder() {
         if (MapLayerInfoBuilder_ != null) {
@@ -766,7 +766,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1;</code>
+       * <code>._MapLayerInfo _map_layer_info = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder> 
@@ -784,7 +784,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
 
       private int MirroredSceneId_ ;
       /**
-       * <code>uint32 _mirrored_scene_id = 11;</code>
+       * <code>uint32 _mirrored_scene_id = 10;</code>
        * @return The mirroredSceneId.
        */
       @java.lang.Override
@@ -792,7 +792,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return MirroredSceneId_;
       }
       /**
-       * <code>uint32 _mirrored_scene_id = 11;</code>
+       * <code>uint32 _mirrored_scene_id = 10;</code>
        * @param value The mirroredSceneId to set.
        * @return This builder for chaining.
        */
@@ -804,7 +804,7 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 _mirrored_scene_id = 11;</code>
+       * <code>uint32 _mirrored_scene_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearMirroredSceneId() {
@@ -881,9 +881,9 @@ public final class MirrorWorldSceneDetail extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\035_MirrorWorldSceneDetail.proto\032\023_MapLay" +
       "erInfo.proto\"y\n\027_MirrorWorldSceneDetail\022" +
-      "\031\n\021scene_tag_id_list\030\r \003(\r\022\'\n\017_map_layer" +
-      "_info\030\001 \001(\0132\016._MapLayerInfo\022\032\n\022_mirrored" +
-      "_scene_id\030\013 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "\031\n\021scene_tag_id_list\030\003 \003(\r\022\'\n\017_map_layer" +
+      "_info\030\004 \001(\0132\016._MapLayerInfo\022\032\n\022_mirrored" +
+      "_scene_id\030\n \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

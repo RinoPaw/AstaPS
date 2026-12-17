@@ -55,6 +55,12 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         int index);
 
     /**
+     * <code>uint32 IBBBAGHDDPJ = 2;</code>
+     * @return The iBBBAGHDDPJ.
+     */
+    int getIBBBAGHDDPJ();
+
+    /**
      * <code>repeated .ExpeditionChallengeInfo challenge_info_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo> 
@@ -79,16 +85,10 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         int index);
 
     /**
-     * <code>uint32 MFHNOLBKGOD = 20000;</code>
-     * @return The mFHNOLBKGOD.
+     * <code>bool is_content_closed = 4;</code>
+     * @return The isContentClosed.
      */
-    int getMFHNOLBKGOD();
-
-    /**
-     * <code>uint32 AGBJCLKGAPP = 20001;</code>
-     * @return The aGBJCLKGAPP.
-     */
-    int getAGBJCLKGAPP();
+    boolean getIsContentClosed();
 
     /**
      * <code>uint32 content_close_time = 5;</code>
@@ -97,10 +97,10 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
     int getContentCloseTime();
 
     /**
-     * <code>bool is_content_closed = 4;</code>
-     * @return The isContentClosed.
+     * <code>uint32 FDDDDILMOHM = 6;</code>
+     * @return The fDDDDILMOHM.
      */
-    boolean getIsContentClosed();
+    int getFDDDDILMOHM();
   }
   /**
    * Protobuf type {@code ExpeditionActivityDetailInfo}
@@ -187,6 +187,17 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       return pathInfoList_.get(index);
     }
 
+    public static final int IBBBAGHDDPJ_FIELD_NUMBER = 2;
+    private int iBBBAGHDDPJ_ = 0;
+    /**
+     * <code>uint32 IBBBAGHDDPJ = 2;</code>
+     * @return The iBBBAGHDDPJ.
+     */
+    @java.lang.Override
+    public int getIBBBAGHDDPJ() {
+      return iBBBAGHDDPJ_;
+    }
+
     public static final int CHALLENGE_INFO_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo> challengeInfoList_;
@@ -228,26 +239,15 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       return challengeInfoList_.get(index);
     }
 
-    public static final int MFHNOLBKGOD_FIELD_NUMBER = 20000;
-    private int mFHNOLBKGOD_ = 0;
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 4;
+    private boolean isContentClosed_ = false;
     /**
-     * <code>uint32 MFHNOLBKGOD = 20000;</code>
-     * @return The mFHNOLBKGOD.
+     * <code>bool is_content_closed = 4;</code>
+     * @return The isContentClosed.
      */
     @java.lang.Override
-    public int getMFHNOLBKGOD() {
-      return mFHNOLBKGOD_;
-    }
-
-    public static final int AGBJCLKGAPP_FIELD_NUMBER = 20001;
-    private int aGBJCLKGAPP_ = 0;
-    /**
-     * <code>uint32 AGBJCLKGAPP = 20001;</code>
-     * @return The aGBJCLKGAPP.
-     */
-    @java.lang.Override
-    public int getAGBJCLKGAPP() {
-      return aGBJCLKGAPP_;
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
     }
 
     public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 5;
@@ -261,15 +261,15 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       return contentCloseTime_;
     }
 
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 4;
-    private boolean isContentClosed_ = false;
+    public static final int FDDDDILMOHM_FIELD_NUMBER = 6;
+    private int fDDDDILMOHM_ = 0;
     /**
-     * <code>bool is_content_closed = 4;</code>
-     * @return The isContentClosed.
+     * <code>uint32 FDDDDILMOHM = 6;</code>
+     * @return The fDDDDILMOHM.
      */
     @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
+    public int getFDDDDILMOHM() {
+      return fDDDDILMOHM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -289,6 +289,9 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       for (int i = 0; i < pathInfoList_.size(); i++) {
         output.writeMessage(1, pathInfoList_.get(i));
       }
+      if (iBBBAGHDDPJ_ != 0) {
+        output.writeUInt32(2, iBBBAGHDDPJ_);
+      }
       for (int i = 0; i < challengeInfoList_.size(); i++) {
         output.writeMessage(3, challengeInfoList_.get(i));
       }
@@ -298,11 +301,8 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       if (contentCloseTime_ != 0) {
         output.writeUInt32(5, contentCloseTime_);
       }
-      if (mFHNOLBKGOD_ != 0) {
-        output.writeUInt32(20000, mFHNOLBKGOD_);
-      }
-      if (aGBJCLKGAPP_ != 0) {
-        output.writeUInt32(20001, aGBJCLKGAPP_);
+      if (fDDDDILMOHM_ != 0) {
+        output.writeUInt32(6, fDDDDILMOHM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -317,6 +317,10 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
             }
             size += 1 * count;
           }
+      if (iBBBAGHDDPJ_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, iBBBAGHDDPJ_);
+      }
 
           {
             final int count = challengeInfoList_.size();
@@ -334,13 +338,9 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, contentCloseTime_);
       }
-      if (mFHNOLBKGOD_ != 0) {
+      if (fDDDDILMOHM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, mFHNOLBKGOD_);
-      }
-      if (aGBJCLKGAPP_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, aGBJCLKGAPP_);
+          .computeUInt32Size(6, fDDDDILMOHM_);
       }
       return size;
     }
@@ -368,16 +368,16 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
 
       if (!getPathInfoListList()
           .equals(other.getPathInfoListList())) return false;
+      if (getIBBBAGHDDPJ()
+          != other.getIBBBAGHDDPJ()) return false;
       if (!getChallengeInfoListList()
           .equals(other.getChallengeInfoListList())) return false;
-      if (getMFHNOLBKGOD()
-          != other.getMFHNOLBKGOD()) return false;
-      if (getAGBJCLKGAPP()
-          != other.getAGBJCLKGAPP()) return false;
-      if (getContentCloseTime()
-          != other.getContentCloseTime()) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
+      if (getContentCloseTime()
+          != other.getContentCloseTime()) return false;
+      if (getFDDDDILMOHM()
+          != other.getFDDDDILMOHM()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -393,19 +393,19 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         hash = (37 * hash) + PATH_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getPathInfoListList().hashCode();
       }
+      hash = (37 * hash) + IBBBAGHDDPJ_FIELD_NUMBER;
+      hash = (53 * hash) + getIBBBAGHDDPJ();
       if (getChallengeInfoListCount() > 0) {
         hash = (37 * hash) + CHALLENGE_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getChallengeInfoListList().hashCode();
       }
-      hash = (37 * hash) + MFHNOLBKGOD_FIELD_NUMBER;
-      hash = (53 * hash) + getMFHNOLBKGOD();
-      hash = (37 * hash) + AGBJCLKGAPP_FIELD_NUMBER;
-      hash = (53 * hash) + getAGBJCLKGAPP();
-      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentCloseTime();
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
+      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getContentCloseTime();
+      hash = (37 * hash) + FDDDDILMOHM_FIELD_NUMBER;
+      hash = (53 * hash) + getFDDDDILMOHM();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -544,17 +544,17 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
           pathInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        iBBBAGHDDPJ_ = 0;
         if (challengeInfoListBuilder_ == null) {
           challengeInfoList_ = java.util.Collections.emptyList();
         } else {
           challengeInfoList_ = null;
           challengeInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        mFHNOLBKGOD_ = 0;
-        aGBJCLKGAPP_ = 0;
-        contentCloseTime_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
         isContentClosed_ = false;
+        contentCloseTime_ = 0;
+        fDDDDILMOHM_ = 0;
         return this;
       }
 
@@ -598,9 +598,9 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
           result.pathInfoList_ = pathInfoListBuilder_.build();
         }
         if (challengeInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             challengeInfoList_ = java.util.Collections.unmodifiableList(challengeInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.challengeInfoList_ = challengeInfoList_;
         } else {
@@ -610,17 +610,17 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
 
       private void buildPartial0(emu.grasscutter.net.proto.ExpeditionActivityDetailInfoOuterClass.ExpeditionActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mFHNOLBKGOD_ = mFHNOLBKGOD_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.iBBBAGHDDPJ_ = iBBBAGHDDPJ_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.aGBJCLKGAPP_ = aGBJCLKGAPP_;
+          result.isContentClosed_ = isContentClosed_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.contentCloseTime_ = contentCloseTime_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          result.fDDDDILMOHM_ = fDDDDILMOHM_;
         }
       }
 
@@ -662,11 +662,14 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
             }
           }
         }
+        if (other.getIBBBAGHDDPJ() != 0) {
+          setIBBBAGHDDPJ(other.getIBBBAGHDDPJ());
+        }
         if (challengeInfoListBuilder_ == null) {
           if (!other.challengeInfoList_.isEmpty()) {
             if (challengeInfoList_.isEmpty()) {
               challengeInfoList_ = other.challengeInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureChallengeInfoListIsMutable();
               challengeInfoList_.addAll(other.challengeInfoList_);
@@ -679,7 +682,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
               challengeInfoListBuilder_.dispose();
               challengeInfoListBuilder_ = null;
               challengeInfoList_ = other.challengeInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               challengeInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetChallengeInfoListFieldBuilder() : null;
@@ -688,17 +691,14 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
             }
           }
         }
-        if (other.getMFHNOLBKGOD() != 0) {
-          setMFHNOLBKGOD(other.getMFHNOLBKGOD());
-        }
-        if (other.getAGBJCLKGAPP() != 0) {
-          setAGBJCLKGAPP(other.getAGBJCLKGAPP());
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
         }
         if (other.getContentCloseTime() != 0) {
           setContentCloseTime(other.getContentCloseTime());
         }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
+        if (other.getFDDDDILMOHM() != 0) {
+          setFDDDDILMOHM(other.getFDDDDILMOHM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -737,6 +737,11 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
                 }
                 break;
               } // case 10
+              case 16: {
+                iBBBAGHDDPJ_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               case 26: {
                 emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo m =
                     input.readMessage(
@@ -752,7 +757,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
               } // case 26
               case 32: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
@@ -760,16 +765,11 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
-              case 160000: {
-                mFHNOLBKGOD_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              case 48: {
+                fDDDDILMOHM_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 160000
-              case 160008: {
-                aGBJCLKGAPP_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160008
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1021,12 +1021,44 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         return pathInfoListBuilder_;
       }
 
+      private int iBBBAGHDDPJ_ ;
+      /**
+       * <code>uint32 IBBBAGHDDPJ = 2;</code>
+       * @return The iBBBAGHDDPJ.
+       */
+      @java.lang.Override
+      public int getIBBBAGHDDPJ() {
+        return iBBBAGHDDPJ_;
+      }
+      /**
+       * <code>uint32 IBBBAGHDDPJ = 2;</code>
+       * @param value The iBBBAGHDDPJ to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIBBBAGHDDPJ(int value) {
+
+        iBBBAGHDDPJ_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 IBBBAGHDDPJ = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIBBBAGHDDPJ() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        iBBBAGHDDPJ_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo> challengeInfoList_ =
         java.util.Collections.emptyList();
       private void ensureChallengeInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           challengeInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo>(challengeInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -1170,7 +1202,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
       public Builder clearChallengeInfoList() {
         if (challengeInfoListBuilder_ == null) {
           challengeInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           challengeInfoListBuilder_.clear();
@@ -1247,7 +1279,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
           challengeInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo, emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.Builder, emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfoOrBuilder>(
                   challengeInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           challengeInfoList_ = null;
@@ -1255,66 +1287,34 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         return challengeInfoListBuilder_;
       }
 
-      private int mFHNOLBKGOD_ ;
+      private boolean isContentClosed_ ;
       /**
-       * <code>uint32 MFHNOLBKGOD = 20000;</code>
-       * @return The mFHNOLBKGOD.
+       * <code>bool is_content_closed = 4;</code>
+       * @return The isContentClosed.
        */
       @java.lang.Override
-      public int getMFHNOLBKGOD() {
-        return mFHNOLBKGOD_;
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
       }
       /**
-       * <code>uint32 MFHNOLBKGOD = 20000;</code>
-       * @param value The mFHNOLBKGOD to set.
+       * <code>bool is_content_closed = 4;</code>
+       * @param value The isContentClosed to set.
        * @return This builder for chaining.
        */
-      public Builder setMFHNOLBKGOD(int value) {
+      public Builder setIsContentClosed(boolean value) {
 
-        mFHNOLBKGOD_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 MFHNOLBKGOD = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMFHNOLBKGOD() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        mFHNOLBKGOD_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int aGBJCLKGAPP_ ;
-      /**
-       * <code>uint32 AGBJCLKGAPP = 20001;</code>
-       * @return The aGBJCLKGAPP.
-       */
-      @java.lang.Override
-      public int getAGBJCLKGAPP() {
-        return aGBJCLKGAPP_;
-      }
-      /**
-       * <code>uint32 AGBJCLKGAPP = 20001;</code>
-       * @param value The aGBJCLKGAPP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAGBJCLKGAPP(int value) {
-
-        aGBJCLKGAPP_ = value;
+        isContentClosed_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 AGBJCLKGAPP = 20001;</code>
+       * <code>bool is_content_closed = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAGBJCLKGAPP() {
+      public Builder clearIsContentClosed() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        aGBJCLKGAPP_ = 0;
+        isContentClosed_ = false;
         onChanged();
         return this;
       }
@@ -1351,34 +1351,34 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private boolean isContentClosed_ ;
+      private int fDDDDILMOHM_ ;
       /**
-       * <code>bool is_content_closed = 4;</code>
-       * @return The isContentClosed.
+       * <code>uint32 FDDDDILMOHM = 6;</code>
+       * @return The fDDDDILMOHM.
        */
       @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
+      public int getFDDDDILMOHM() {
+        return fDDDDILMOHM_;
       }
       /**
-       * <code>bool is_content_closed = 4;</code>
-       * @param value The isContentClosed to set.
+       * <code>uint32 FDDDDILMOHM = 6;</code>
+       * @param value The fDDDDILMOHM to set.
        * @return This builder for chaining.
        */
-      public Builder setIsContentClosed(boolean value) {
+      public Builder setFDDDDILMOHM(int value) {
 
-        isContentClosed_ = value;
+        fDDDDILMOHM_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_content_closed = 4;</code>
+       * <code>uint32 FDDDDILMOHM = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsContentClosed() {
+      public Builder clearFDDDDILMOHM() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        isContentClosed_ = false;
+        fDDDDILMOHM_ = 0;
         onChanged();
         return this;
       }
@@ -1450,14 +1450,13 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"ExpeditionActivityDetailInfo.proto\032\035Ex" +
       "peditionChallengeInfo.proto\032\030ExpeditionP" +
-      "athInfo.proto\"\347\001\n\034ExpeditionActivityDeta" +
+      "athInfo.proto\"\343\001\n\034ExpeditionActivityDeta" +
       "ilInfo\022+\n\016path_info_list\030\001 \003(\0132\023.Expedit" +
-      "ionPathInfo\0225\n\023challenge_info_list\030\003 \003(\013" +
-      "2\030.ExpeditionChallengeInfo\022\025\n\013MFHNOLBKGO" +
-      "D\030\240\234\001 \001(\r\022\025\n\013AGBJCLKGAPP\030\241\234\001 \001(\r\022\032\n\022cont" +
-      "ent_close_time\030\005 \001(\r\022\031\n\021is_content_close" +
-      "d\030\004 \001(\010B\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "ionPathInfo\022\023\n\013IBBBAGHDDPJ\030\002 \001(\r\0225\n\023chal" +
+      "lenge_info_list\030\003 \003(\0132\030.ExpeditionChalle" +
+      "ngeInfo\022\031\n\021is_content_closed\030\004 \001(\010\022\032\n\022co" +
+      "ntent_close_time\030\005 \001(\r\022\023\n\013FDDDDILMOHM\030\006 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1470,7 +1469,7 @@ public final class ExpeditionActivityDetailInfoOuterClass extends com.google.pro
     internal_static_ExpeditionActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ExpeditionActivityDetailInfo_descriptor,
-        new java.lang.String[] { "PathInfoList", "ChallengeInfoList", "MFHNOLBKGOD", "AGBJCLKGAPP", "ContentCloseTime", "IsContentClosed", });
+        new java.lang.String[] { "PathInfoList", "IBBBAGHDDPJ", "ChallengeInfoList", "IsContentClosed", "ContentCloseTime", "FDDDDILMOHM", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ExpeditionPathInfoOuterClass.getDescriptor();

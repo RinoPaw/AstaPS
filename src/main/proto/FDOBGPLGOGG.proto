@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum FDOBGPLGOGG {
+  FDOBGPLGOGG_UNKNOWN = 0;
+  FDOBGPLGOGG_INIT = 1;
+  FDOBGPLGOGG_WAITING = 2;
+  FDOBGPLGOGG_PASS = 3;
+  FDOBGPLGOGG_FAILED = 4;
+  FDOBGPLGOGG_RELEASE = 5;
+}

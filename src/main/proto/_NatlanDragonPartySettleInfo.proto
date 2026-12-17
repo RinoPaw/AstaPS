@@ -3,11 +3,15 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 import "ExhibitionDisplayInfo.proto";
-import "PBNLFGAMIGI.proto";
+import "OnlinePlayerInfo.proto";
 
 message _NatlanDragonPartySettleInfo {
+  message CardEntry {
+    OnlinePlayerInfo player_info = 2;
+    repeated ExhibitionDisplayInfo info_list = 13;
+  }
+  uint32 level_id = 1;
+  repeated _NatlanDragonPartySettleInfo.CardEntry card_list = 8;
   repeated uint32 winner_uid_list = 9;
-  repeated PBNLFGAMIGI PPENJHKDFHJ = 14;
-  repeated ExhibitionDisplayInfo JANGDIMHCAC = 2;
-  uint32 level_id = 8;
+  repeated ExhibitionDisplayInfo MBCIKHFHLNF = 11;
 }

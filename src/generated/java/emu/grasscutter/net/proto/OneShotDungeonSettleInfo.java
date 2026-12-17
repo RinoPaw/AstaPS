@@ -31,31 +31,7 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 MGGJPDGCECM = 20000;</code>
-     * @return The mGGJPDGCECM.
-     */
-    int getMGGJPDGCECM();
-
-    /**
-     * <code>uint32 score = 11;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>uint32 GAMLOHOKPAJ = 20001;</code>
-     * @return The gAMLOHOKPAJ.
-     */
-    int getGAMLOHOKPAJ();
-
-    /**
-     * <code>uint32 AHMFDCPCCGF = 20002;</code>
-     * @return The aHMFDCPCCGF.
-     */
-    int getAHMFDCPCCGF();
-
-    /**
-     * <code>uint32 level_id = 10;</code>
+     * <code>uint32 level_id = 3;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -65,6 +41,30 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
+
+    /**
+     * <code>uint32 FAHKMBGKJGO = 8;</code>
+     * @return The fAHKMBGKJGO.
+     */
+    int getFAHKMBGKJGO();
+
+    /**
+     * <code>uint32 score = 9;</code>
+     * @return The score.
+     */
+    int getScore();
+
+    /**
+     * <code>uint32 HEIMPCPGLJA = 11;</code>
+     * @return The hEIMPCPGLJA.
+     */
+    int getHEIMPCPGLJA();
+
+    /**
+     * <code>uint32 IIEEJEDOIAG = 12;</code>
+     * @return The iIEEJEDOIAG.
+     */
+    int getIIEEJEDOIAG();
   }
   /**
    * Protobuf type {@code _OneShotDungeonSettleInfo}
@@ -108,54 +108,10 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.OneShotDungeonSettleInfo._OneShotDungeonSettleInfo.class, emu.grasscutter.net.proto.OneShotDungeonSettleInfo._OneShotDungeonSettleInfo.Builder.class);
     }
 
-    public static final int MGGJPDGCECM_FIELD_NUMBER = 20000;
-    private int mGGJPDGCECM_ = 0;
-    /**
-     * <code>uint32 MGGJPDGCECM = 20000;</code>
-     * @return The mGGJPDGCECM.
-     */
-    @java.lang.Override
-    public int getMGGJPDGCECM() {
-      return mGGJPDGCECM_;
-    }
-
-    public static final int SCORE_FIELD_NUMBER = 11;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 11;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int GAMLOHOKPAJ_FIELD_NUMBER = 20001;
-    private int gAMLOHOKPAJ_ = 0;
-    /**
-     * <code>uint32 GAMLOHOKPAJ = 20001;</code>
-     * @return The gAMLOHOKPAJ.
-     */
-    @java.lang.Override
-    public int getGAMLOHOKPAJ() {
-      return gAMLOHOKPAJ_;
-    }
-
-    public static final int AHMFDCPCCGF_FIELD_NUMBER = 20002;
-    private int aHMFDCPCCGF_ = 0;
-    /**
-     * <code>uint32 AHMFDCPCCGF = 20002;</code>
-     * @return The aHMFDCPCCGF.
-     */
-    @java.lang.Override
-    public int getAHMFDCPCCGF() {
-      return aHMFDCPCCGF_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 10;
+    public static final int LEVEL_ID_FIELD_NUMBER = 3;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 10;</code>
+     * <code>uint32 level_id = 3;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -174,6 +130,50 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
       return isNewRecord_;
     }
 
+    public static final int FAHKMBGKJGO_FIELD_NUMBER = 8;
+    private int fAHKMBGKJGO_ = 0;
+    /**
+     * <code>uint32 FAHKMBGKJGO = 8;</code>
+     * @return The fAHKMBGKJGO.
+     */
+    @java.lang.Override
+    public int getFAHKMBGKJGO() {
+      return fAHKMBGKJGO_;
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 9;
+    private int score_ = 0;
+    /**
+     * <code>uint32 score = 9;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public int getScore() {
+      return score_;
+    }
+
+    public static final int HEIMPCPGLJA_FIELD_NUMBER = 11;
+    private int hEIMPCPGLJA_ = 0;
+    /**
+     * <code>uint32 HEIMPCPGLJA = 11;</code>
+     * @return The hEIMPCPGLJA.
+     */
+    @java.lang.Override
+    public int getHEIMPCPGLJA() {
+      return hEIMPCPGLJA_;
+    }
+
+    public static final int IIEEJEDOIAG_FIELD_NUMBER = 12;
+    private int iIEEJEDOIAG_ = 0;
+    /**
+     * <code>uint32 IIEEJEDOIAG = 12;</code>
+     * @return The iIEEJEDOIAG.
+     */
+    @java.lang.Override
+    public int getIIEEJEDOIAG() {
+      return iIEEJEDOIAG_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -188,51 +188,51 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (levelId_ != 0) {
+        output.writeUInt32(3, levelId_);
+      }
       if (isNewRecord_ != false) {
         output.writeBool(7, isNewRecord_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(10, levelId_);
+      if (fAHKMBGKJGO_ != 0) {
+        output.writeUInt32(8, fAHKMBGKJGO_);
       }
       if (score_ != 0) {
-        output.writeUInt32(11, score_);
+        output.writeUInt32(9, score_);
       }
-      if (mGGJPDGCECM_ != 0) {
-        output.writeUInt32(20000, mGGJPDGCECM_);
+      if (hEIMPCPGLJA_ != 0) {
+        output.writeUInt32(11, hEIMPCPGLJA_);
       }
-      if (gAMLOHOKPAJ_ != 0) {
-        output.writeUInt32(20001, gAMLOHOKPAJ_);
-      }
-      if (aHMFDCPCCGF_ != 0) {
-        output.writeUInt32(20002, aHMFDCPCCGF_);
+      if (iIEEJEDOIAG_ != 0) {
+        output.writeUInt32(12, iIEEJEDOIAG_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, levelId_);
+      }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(7, isNewRecord_);
       }
-      if (levelId_ != 0) {
+      if (fAHKMBGKJGO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, levelId_);
+          .computeUInt32Size(8, fAHKMBGKJGO_);
       }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, score_);
+          .computeUInt32Size(9, score_);
       }
-      if (mGGJPDGCECM_ != 0) {
+      if (hEIMPCPGLJA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, mGGJPDGCECM_);
+          .computeUInt32Size(11, hEIMPCPGLJA_);
       }
-      if (gAMLOHOKPAJ_ != 0) {
+      if (iIEEJEDOIAG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, gAMLOHOKPAJ_);
-      }
-      if (aHMFDCPCCGF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, aHMFDCPCCGF_);
+          .computeUInt32Size(12, iIEEJEDOIAG_);
       }
       return size;
     }
@@ -258,18 +258,18 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.OneShotDungeonSettleInfo._OneShotDungeonSettleInfo other = (emu.grasscutter.net.proto.OneShotDungeonSettleInfo._OneShotDungeonSettleInfo) obj;
 
-      if (getMGGJPDGCECM()
-          != other.getMGGJPDGCECM()) return false;
-      if (getScore()
-          != other.getScore()) return false;
-      if (getGAMLOHOKPAJ()
-          != other.getGAMLOHOKPAJ()) return false;
-      if (getAHMFDCPCCGF()
-          != other.getAHMFDCPCCGF()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
+      if (getFAHKMBGKJGO()
+          != other.getFAHKMBGKJGO()) return false;
+      if (getScore()
+          != other.getScore()) return false;
+      if (getHEIMPCPGLJA()
+          != other.getHEIMPCPGLJA()) return false;
+      if (getIIEEJEDOIAG()
+          != other.getIIEEJEDOIAG()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,19 +281,19 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MGGJPDGCECM_FIELD_NUMBER;
-      hash = (53 * hash) + getMGGJPDGCECM();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
-      hash = (37 * hash) + GAMLOHOKPAJ_FIELD_NUMBER;
-      hash = (53 * hash) + getGAMLOHOKPAJ();
-      hash = (37 * hash) + AHMFDCPCCGF_FIELD_NUMBER;
-      hash = (53 * hash) + getAHMFDCPCCGF();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
+      hash = (37 * hash) + FAHKMBGKJGO_FIELD_NUMBER;
+      hash = (53 * hash) + getFAHKMBGKJGO();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
+      hash = (37 * hash) + HEIMPCPGLJA_FIELD_NUMBER;
+      hash = (53 * hash) + getHEIMPCPGLJA();
+      hash = (37 * hash) + IIEEJEDOIAG_FIELD_NUMBER;
+      hash = (53 * hash) + getIIEEJEDOIAG();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -425,12 +425,12 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mGGJPDGCECM_ = 0;
-        score_ = 0;
-        gAMLOHOKPAJ_ = 0;
-        aHMFDCPCCGF_ = 0;
         levelId_ = 0;
         isNewRecord_ = false;
+        fAHKMBGKJGO_ = 0;
+        score_ = 0;
+        hEIMPCPGLJA_ = 0;
+        iIEEJEDOIAG_ = 0;
         return this;
       }
 
@@ -465,22 +465,22 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.OneShotDungeonSettleInfo._OneShotDungeonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.mGGJPDGCECM_ = mGGJPDGCECM_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.score_ = score_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.gAMLOHOKPAJ_ = gAMLOHOKPAJ_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.aHMFDCPCCGF_ = aHMFDCPCCGF_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isNewRecord_ = isNewRecord_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.fAHKMBGKJGO_ = fAHKMBGKJGO_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.score_ = score_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.hEIMPCPGLJA_ = hEIMPCPGLJA_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.iIEEJEDOIAG_ = iIEEJEDOIAG_;
         }
       }
 
@@ -496,23 +496,23 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.OneShotDungeonSettleInfo._OneShotDungeonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.OneShotDungeonSettleInfo._OneShotDungeonSettleInfo.getDefaultInstance()) return this;
-        if (other.getMGGJPDGCECM() != 0) {
-          setMGGJPDGCECM(other.getMGGJPDGCECM());
-        }
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
-        }
-        if (other.getGAMLOHOKPAJ() != 0) {
-          setGAMLOHOKPAJ(other.getGAMLOHOKPAJ());
-        }
-        if (other.getAHMFDCPCCGF() != 0) {
-          setAHMFDCPCCGF(other.getAHMFDCPCCGF());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
+        }
+        if (other.getFAHKMBGKJGO() != 0) {
+          setFAHKMBGKJGO(other.getFAHKMBGKJGO());
+        }
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
+        }
+        if (other.getHEIMPCPGLJA() != 0) {
+          setHEIMPCPGLJA(other.getHEIMPCPGLJA());
+        }
+        if (other.getIIEEJEDOIAG() != 0) {
+          setIIEEJEDOIAG(other.getIIEEJEDOIAG());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -538,36 +538,36 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 56: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 56
-              case 80: {
+              case 24: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 80
-              case 88: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
-              case 160000: {
-                mGGJPDGCECM_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                gAMLOHOKPAJ_ = input.readUInt32();
+              } // case 24
+              case 56: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 64: {
+                fAHKMBGKJGO_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
-              case 160016: {
-                aHMFDCPCCGF_ = input.readUInt32();
+              } // case 64
+              case 72: {
+                score_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160016
+              } // case 72
+              case 88: {
+                hEIMPCPGLJA_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 88
+              case 96: {
+                iIEEJEDOIAG_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -585,137 +585,9 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private int mGGJPDGCECM_ ;
-      /**
-       * <code>uint32 MGGJPDGCECM = 20000;</code>
-       * @return The mGGJPDGCECM.
-       */
-      @java.lang.Override
-      public int getMGGJPDGCECM() {
-        return mGGJPDGCECM_;
-      }
-      /**
-       * <code>uint32 MGGJPDGCECM = 20000;</code>
-       * @param value The mGGJPDGCECM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMGGJPDGCECM(int value) {
-
-        mGGJPDGCECM_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 MGGJPDGCECM = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMGGJPDGCECM() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        mGGJPDGCECM_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int score_ ;
-      /**
-       * <code>uint32 score = 11;</code>
-       * @return The score.
-       */
-      @java.lang.Override
-      public int getScore() {
-        return score_;
-      }
-      /**
-       * <code>uint32 score = 11;</code>
-       * @param value The score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScore(int value) {
-
-        score_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 score = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        score_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gAMLOHOKPAJ_ ;
-      /**
-       * <code>uint32 GAMLOHOKPAJ = 20001;</code>
-       * @return The gAMLOHOKPAJ.
-       */
-      @java.lang.Override
-      public int getGAMLOHOKPAJ() {
-        return gAMLOHOKPAJ_;
-      }
-      /**
-       * <code>uint32 GAMLOHOKPAJ = 20001;</code>
-       * @param value The gAMLOHOKPAJ to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGAMLOHOKPAJ(int value) {
-
-        gAMLOHOKPAJ_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 GAMLOHOKPAJ = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGAMLOHOKPAJ() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        gAMLOHOKPAJ_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int aHMFDCPCCGF_ ;
-      /**
-       * <code>uint32 AHMFDCPCCGF = 20002;</code>
-       * @return The aHMFDCPCCGF.
-       */
-      @java.lang.Override
-      public int getAHMFDCPCCGF() {
-        return aHMFDCPCCGF_;
-      }
-      /**
-       * <code>uint32 AHMFDCPCCGF = 20002;</code>
-       * @param value The aHMFDCPCCGF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAHMFDCPCCGF(int value) {
-
-        aHMFDCPCCGF_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 AHMFDCPCCGF = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAHMFDCPCCGF() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        aHMFDCPCCGF_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 10;</code>
+       * <code>uint32 level_id = 3;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -723,23 +595,23 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 10;</code>
+       * <code>uint32 level_id = 3;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 10;</code>
+       * <code>uint32 level_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000001);
         levelId_ = 0;
         onChanged();
         return this;
@@ -762,7 +634,7 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -771,8 +643,136 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int fAHKMBGKJGO_ ;
+      /**
+       * <code>uint32 FAHKMBGKJGO = 8;</code>
+       * @return The fAHKMBGKJGO.
+       */
+      @java.lang.Override
+      public int getFAHKMBGKJGO() {
+        return fAHKMBGKJGO_;
+      }
+      /**
+       * <code>uint32 FAHKMBGKJGO = 8;</code>
+       * @param value The fAHKMBGKJGO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFAHKMBGKJGO(int value) {
+
+        fAHKMBGKJGO_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 FAHKMBGKJGO = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFAHKMBGKJGO() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        fAHKMBGKJGO_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int score_ ;
+      /**
+       * <code>uint32 score = 9;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+      /**
+       * <code>uint32 score = 9;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(int value) {
+
+        score_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 score = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        score_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int hEIMPCPGLJA_ ;
+      /**
+       * <code>uint32 HEIMPCPGLJA = 11;</code>
+       * @return The hEIMPCPGLJA.
+       */
+      @java.lang.Override
+      public int getHEIMPCPGLJA() {
+        return hEIMPCPGLJA_;
+      }
+      /**
+       * <code>uint32 HEIMPCPGLJA = 11;</code>
+       * @param value The hEIMPCPGLJA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHEIMPCPGLJA(int value) {
+
+        hEIMPCPGLJA_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 HEIMPCPGLJA = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHEIMPCPGLJA() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        hEIMPCPGLJA_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int iIEEJEDOIAG_ ;
+      /**
+       * <code>uint32 IIEEJEDOIAG = 12;</code>
+       * @return The iIEEJEDOIAG.
+       */
+      @java.lang.Override
+      public int getIIEEJEDOIAG() {
+        return iIEEJEDOIAG_;
+      }
+      /**
+       * <code>uint32 IIEEJEDOIAG = 12;</code>
+       * @param value The iIEEJEDOIAG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIIEEJEDOIAG(int value) {
+
+        iIEEJEDOIAG_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 IIEEJEDOIAG = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIIEEJEDOIAG() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        iIEEJEDOIAG_ = 0;
         onChanged();
         return this;
       }
@@ -842,12 +842,12 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_OneShotDungeonSettleInfo.proto\"\230\001\n\031_O" +
-      "neShotDungeonSettleInfo\022\025\n\013MGGJPDGCECM\030\240" +
-      "\234\001 \001(\r\022\r\n\005score\030\013 \001(\r\022\025\n\013GAMLOHOKPAJ\030\241\234\001" +
-      " \001(\r\022\025\n\013AHMFDCPCCGF\030\242\234\001 \001(\r\022\020\n\010level_id\030" +
-      "\n \001(\r\022\025\n\ris_new_record\030\007 \001(\010B\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "\n\037_OneShotDungeonSettleInfo.proto\"\222\001\n\031_O" +
+      "neShotDungeonSettleInfo\022\020\n\010level_id\030\003 \001(" +
+      "\r\022\025\n\ris_new_record\030\007 \001(\010\022\023\n\013FAHKMBGKJGO\030" +
+      "\010 \001(\r\022\r\n\005score\030\t \001(\r\022\023\n\013HEIMPCPGLJA\030\013 \001(" +
+      "\r\022\023\n\013IIEEJEDOIAG\030\014 \001(\rB\033\n\031emu.grasscutte" +
+      "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -858,7 +858,7 @@ public final class OneShotDungeonSettleInfo extends com.google.protobuf.Generate
     internal_static__OneShotDungeonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__OneShotDungeonSettleInfo_descriptor,
-        new java.lang.String[] { "MGGJPDGCECM", "Score", "GAMLOHOKPAJ", "AHMFDCPCCGF", "LevelId", "IsNewRecord", });
+        new java.lang.String[] { "LevelId", "IsNewRecord", "FAHKMBGKJGO", "Score", "HEIMPCPGLJA", "IIEEJEDOIAG", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

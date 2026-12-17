@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 26260
 message PlayerApplyEnterMpResultNotify {
   enum Reason {
     Reason_PLAYER_JUDGE = 0;
@@ -24,8 +25,8 @@ message PlayerApplyEnterMpResultNotify {
     Reason_PLAYER_OFFLINE = 17;
     Reason_XBOX_ONLY = 18;
   }
-  string target_nickname = 14;
+  string target_nickname = 1;
   PlayerApplyEnterMpResultNotify.Reason reason = 8;
-  bool is_agreed = 3;
-  uint32 target_uid = 4;
+  bool is_agreed = 9;
+  uint32 target_uid = 15;
 }

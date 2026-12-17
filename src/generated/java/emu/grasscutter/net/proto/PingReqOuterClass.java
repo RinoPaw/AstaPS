@@ -31,54 +31,58 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bytes BLOPFLFBDAE = 20000;</code>
-     * @return The bLOPFLFBDAE.
+     * <code>bytes NMPNCMKKEEJ = 2;</code>
+     * @return The nMPNCMKKEEJ.
      */
-    com.google.protobuf.ByteString getBLOPFLFBDAE();
+    com.google.protobuf.ByteString getNMPNCMKKEEJ();
 
     /**
-     * <code>bytes MCCPJDKDNMJ = 20001;</code>
-     * @return The mCCPJDKDNMJ.
+     * <code>float ue_time = 5;</code>
+     * @return The ueTime.
      */
-    com.google.protobuf.ByteString getMCCPJDKDNMJ();
+    float getUeTime();
 
     /**
-     * <code>uint32 _cur_fps = 2;</code>
-     * @return The curFps.
+     * <code>bytes FHCPOILAKED = 8;</code>
+     * @return The fHCPOILAKED.
      */
-    int getCurFps();
+    com.google.protobuf.ByteString getFHCPOILAKED();
 
     /**
-     * <code>uint32 seq = 14;</code>
-     * @return The seq.
-     */
-    int getSeq();
-
-    /**
-     * <code>uint64 memory_usage = 1;</code>
+     * <code>uint64 memory_usage = 9;</code>
      * @return The memoryUsage.
      */
     long getMemoryUsage();
 
     /**
-     * <code>double total_tick_time = 5;</code>
+     * <code>double total_tick_time = 10;</code>
      * @return The totalTickTime.
      */
     double getTotalTickTime();
 
     /**
-     * <code>float ue_time = 10;</code>
-     * @return The ueTime.
+     * <code>uint32 seq = 12;</code>
+     * @return The seq.
      */
-    float getUeTime();
+    int getSeq();
 
     /**
      * <code>uint32 client_time = 13;</code>
      * @return The clientTime.
      */
     int getClientTime();
+
+    /**
+     * <code>uint32 _cur_fps = 15;</code>
+     * @return The curFps.
+     */
+    int getCurFps();
   }
   /**
+   * <pre>
+   * CmdId: 7921
+   * </pre>
+   *
    * Protobuf type {@code PingReq}
    */
   public static final class PingReq extends
@@ -100,8 +104,8 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private PingReq() {
-      bLOPFLFBDAE_ = com.google.protobuf.ByteString.EMPTY;
-      mCCPJDKDNMJ_ = com.google.protobuf.ByteString.EMPTY;
+      nMPNCMKKEEJ_ = com.google.protobuf.ByteString.EMPTY;
+      fHCPOILAKED_ = com.google.protobuf.ByteString.EMPTY;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -122,54 +126,43 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PingReqOuterClass.PingReq.class, emu.grasscutter.net.proto.PingReqOuterClass.PingReq.Builder.class);
     }
 
-    public static final int BLOPFLFBDAE_FIELD_NUMBER = 20000;
-    private com.google.protobuf.ByteString bLOPFLFBDAE_ = com.google.protobuf.ByteString.EMPTY;
+    public static final int NMPNCMKKEEJ_FIELD_NUMBER = 2;
+    private com.google.protobuf.ByteString nMPNCMKKEEJ_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes BLOPFLFBDAE = 20000;</code>
-     * @return The bLOPFLFBDAE.
+     * <code>bytes NMPNCMKKEEJ = 2;</code>
+     * @return The nMPNCMKKEEJ.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString getBLOPFLFBDAE() {
-      return bLOPFLFBDAE_;
+    public com.google.protobuf.ByteString getNMPNCMKKEEJ() {
+      return nMPNCMKKEEJ_;
     }
 
-    public static final int MCCPJDKDNMJ_FIELD_NUMBER = 20001;
-    private com.google.protobuf.ByteString mCCPJDKDNMJ_ = com.google.protobuf.ByteString.EMPTY;
+    public static final int UE_TIME_FIELD_NUMBER = 5;
+    private float ueTime_ = 0F;
     /**
-     * <code>bytes MCCPJDKDNMJ = 20001;</code>
-     * @return The mCCPJDKDNMJ.
+     * <code>float ue_time = 5;</code>
+     * @return The ueTime.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString getMCCPJDKDNMJ() {
-      return mCCPJDKDNMJ_;
+    public float getUeTime() {
+      return ueTime_;
     }
 
-    public static final int _CUR_FPS_FIELD_NUMBER = 2;
-    private int CurFps_ = 0;
+    public static final int FHCPOILAKED_FIELD_NUMBER = 8;
+    private com.google.protobuf.ByteString fHCPOILAKED_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>uint32 _cur_fps = 2;</code>
-     * @return The curFps.
+     * <code>bytes FHCPOILAKED = 8;</code>
+     * @return The fHCPOILAKED.
      */
     @java.lang.Override
-    public int getCurFps() {
-      return CurFps_;
+    public com.google.protobuf.ByteString getFHCPOILAKED() {
+      return fHCPOILAKED_;
     }
 
-    public static final int SEQ_FIELD_NUMBER = 14;
-    private int seq_ = 0;
-    /**
-     * <code>uint32 seq = 14;</code>
-     * @return The seq.
-     */
-    @java.lang.Override
-    public int getSeq() {
-      return seq_;
-    }
-
-    public static final int MEMORY_USAGE_FIELD_NUMBER = 1;
+    public static final int MEMORY_USAGE_FIELD_NUMBER = 9;
     private long memoryUsage_ = 0L;
     /**
-     * <code>uint64 memory_usage = 1;</code>
+     * <code>uint64 memory_usage = 9;</code>
      * @return The memoryUsage.
      */
     @java.lang.Override
@@ -177,10 +170,10 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       return memoryUsage_;
     }
 
-    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 5;
+    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 10;
     private double totalTickTime_ = 0D;
     /**
-     * <code>double total_tick_time = 5;</code>
+     * <code>double total_tick_time = 10;</code>
      * @return The totalTickTime.
      */
     @java.lang.Override
@@ -188,15 +181,15 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       return totalTickTime_;
     }
 
-    public static final int UE_TIME_FIELD_NUMBER = 10;
-    private float ueTime_ = 0F;
+    public static final int SEQ_FIELD_NUMBER = 12;
+    private int seq_ = 0;
     /**
-     * <code>float ue_time = 10;</code>
-     * @return The ueTime.
+     * <code>uint32 seq = 12;</code>
+     * @return The seq.
      */
     @java.lang.Override
-    public float getUeTime() {
-      return ueTime_;
+    public int getSeq() {
+      return seq_;
     }
 
     public static final int CLIENT_TIME_FIELD_NUMBER = 13;
@@ -208,6 +201,17 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public int getClientTime() {
       return clientTime_;
+    }
+
+    public static final int _CUR_FPS_FIELD_NUMBER = 15;
+    private int CurFps_ = 0;
+    /**
+     * <code>uint32 _cur_fps = 15;</code>
+     * @return The curFps.
+     */
+    @java.lang.Override
+    public int getCurFps() {
+      return CurFps_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -224,65 +228,65 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (memoryUsage_ != 0L) {
-        output.writeUInt64(1, memoryUsage_);
-      }
-      if (CurFps_ != 0) {
-        output.writeUInt32(2, CurFps_);
-      }
-      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
-        output.writeDouble(5, totalTickTime_);
+      if (!nMPNCMKKEEJ_.isEmpty()) {
+        output.writeBytes(2, nMPNCMKKEEJ_);
       }
       if (java.lang.Float.floatToRawIntBits(ueTime_) != 0) {
-        output.writeFloat(10, ueTime_);
+        output.writeFloat(5, ueTime_);
+      }
+      if (!fHCPOILAKED_.isEmpty()) {
+        output.writeBytes(8, fHCPOILAKED_);
+      }
+      if (memoryUsage_ != 0L) {
+        output.writeUInt64(9, memoryUsage_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
+        output.writeDouble(10, totalTickTime_);
+      }
+      if (seq_ != 0) {
+        output.writeUInt32(12, seq_);
       }
       if (clientTime_ != 0) {
         output.writeUInt32(13, clientTime_);
       }
-      if (seq_ != 0) {
-        output.writeUInt32(14, seq_);
-      }
-      if (!bLOPFLFBDAE_.isEmpty()) {
-        output.writeBytes(20000, bLOPFLFBDAE_);
-      }
-      if (!mCCPJDKDNMJ_.isEmpty()) {
-        output.writeBytes(20001, mCCPJDKDNMJ_);
+      if (CurFps_ != 0) {
+        output.writeUInt32(15, CurFps_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (memoryUsage_ != 0L) {
+      if (!nMPNCMKKEEJ_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, memoryUsage_);
-      }
-      if (CurFps_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, CurFps_);
-      }
-      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeDoubleSize(5, totalTickTime_);
+          .computeBytesSize(2, nMPNCMKKEEJ_);
       }
       if (java.lang.Float.floatToRawIntBits(ueTime_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(10, ueTime_);
+          .computeFloatSize(5, ueTime_);
+      }
+      if (!fHCPOILAKED_.isEmpty()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(8, fHCPOILAKED_);
+      }
+      if (memoryUsage_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(9, memoryUsage_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(10, totalTickTime_);
+      }
+      if (seq_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, seq_);
       }
       if (clientTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, clientTime_);
       }
-      if (seq_ != 0) {
+      if (CurFps_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, seq_);
-      }
-      if (!bLOPFLFBDAE_.isEmpty()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(20000, bLOPFLFBDAE_);
-      }
-      if (!mCCPJDKDNMJ_.isEmpty()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(20001, mCCPJDKDNMJ_);
+          .computeUInt32Size(15, CurFps_);
       }
       return size;
     }
@@ -308,24 +312,24 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.PingReqOuterClass.PingReq other = (emu.grasscutter.net.proto.PingReqOuterClass.PingReq) obj;
 
-      if (!getBLOPFLFBDAE()
-          .equals(other.getBLOPFLFBDAE())) return false;
-      if (!getMCCPJDKDNMJ()
-          .equals(other.getMCCPJDKDNMJ())) return false;
-      if (getCurFps()
-          != other.getCurFps()) return false;
-      if (getSeq()
-          != other.getSeq()) return false;
+      if (!getNMPNCMKKEEJ()
+          .equals(other.getNMPNCMKKEEJ())) return false;
+      if (java.lang.Float.floatToIntBits(getUeTime())
+          != java.lang.Float.floatToIntBits(
+              other.getUeTime())) return false;
+      if (!getFHCPOILAKED()
+          .equals(other.getFHCPOILAKED())) return false;
       if (getMemoryUsage()
           != other.getMemoryUsage()) return false;
       if (java.lang.Double.doubleToLongBits(getTotalTickTime())
           != java.lang.Double.doubleToLongBits(
               other.getTotalTickTime())) return false;
-      if (java.lang.Float.floatToIntBits(getUeTime())
-          != java.lang.Float.floatToIntBits(
-              other.getUeTime())) return false;
+      if (getSeq()
+          != other.getSeq()) return false;
       if (getClientTime()
           != other.getClientTime()) return false;
+      if (getCurFps()
+          != other.getCurFps()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -337,25 +341,25 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BLOPFLFBDAE_FIELD_NUMBER;
-      hash = (53 * hash) + getBLOPFLFBDAE().hashCode();
-      hash = (37 * hash) + MCCPJDKDNMJ_FIELD_NUMBER;
-      hash = (53 * hash) + getMCCPJDKDNMJ().hashCode();
-      hash = (37 * hash) + _CUR_FPS_FIELD_NUMBER;
-      hash = (53 * hash) + getCurFps();
-      hash = (37 * hash) + SEQ_FIELD_NUMBER;
-      hash = (53 * hash) + getSeq();
+      hash = (37 * hash) + NMPNCMKKEEJ_FIELD_NUMBER;
+      hash = (53 * hash) + getNMPNCMKKEEJ().hashCode();
+      hash = (37 * hash) + UE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getUeTime());
+      hash = (37 * hash) + FHCPOILAKED_FIELD_NUMBER;
+      hash = (53 * hash) + getFHCPOILAKED().hashCode();
       hash = (37 * hash) + MEMORY_USAGE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getMemoryUsage());
       hash = (37 * hash) + TOTAL_TICK_TIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getTotalTickTime()));
-      hash = (37 * hash) + UE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getUeTime());
+      hash = (37 * hash) + SEQ_FIELD_NUMBER;
+      hash = (53 * hash) + getSeq();
       hash = (37 * hash) + CLIENT_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getClientTime();
+      hash = (37 * hash) + _CUR_FPS_FIELD_NUMBER;
+      hash = (53 * hash) + getCurFps();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -454,6 +458,10 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7921
+     * </pre>
+     *
      * Protobuf type {@code PingReq}
      */
     public static final class Builder extends
@@ -487,14 +495,14 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bLOPFLFBDAE_ = com.google.protobuf.ByteString.EMPTY;
-        mCCPJDKDNMJ_ = com.google.protobuf.ByteString.EMPTY;
-        CurFps_ = 0;
-        seq_ = 0;
+        nMPNCMKKEEJ_ = com.google.protobuf.ByteString.EMPTY;
+        ueTime_ = 0F;
+        fHCPOILAKED_ = com.google.protobuf.ByteString.EMPTY;
         memoryUsage_ = 0L;
         totalTickTime_ = 0D;
-        ueTime_ = 0F;
+        seq_ = 0;
         clientTime_ = 0;
+        CurFps_ = 0;
         return this;
       }
 
@@ -529,28 +537,28 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.PingReqOuterClass.PingReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bLOPFLFBDAE_ = bLOPFLFBDAE_;
+          result.nMPNCMKKEEJ_ = nMPNCMKKEEJ_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mCCPJDKDNMJ_ = mCCPJDKDNMJ_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.CurFps_ = CurFps_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.seq_ = seq_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.memoryUsage_ = memoryUsage_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.totalTickTime_ = totalTickTime_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.ueTime_ = ueTime_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.fHCPOILAKED_ = fHCPOILAKED_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.memoryUsage_ = memoryUsage_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.totalTickTime_ = totalTickTime_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.seq_ = seq_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.clientTime_ = clientTime_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.CurFps_ = CurFps_;
         }
       }
 
@@ -566,17 +574,14 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PingReqOuterClass.PingReq other) {
         if (other == emu.grasscutter.net.proto.PingReqOuterClass.PingReq.getDefaultInstance()) return this;
-        if (!other.getBLOPFLFBDAE().isEmpty()) {
-          setBLOPFLFBDAE(other.getBLOPFLFBDAE());
+        if (!other.getNMPNCMKKEEJ().isEmpty()) {
+          setNMPNCMKKEEJ(other.getNMPNCMKKEEJ());
         }
-        if (!other.getMCCPJDKDNMJ().isEmpty()) {
-          setMCCPJDKDNMJ(other.getMCCPJDKDNMJ());
+        if (java.lang.Float.floatToRawIntBits(other.getUeTime()) != 0) {
+          setUeTime(other.getUeTime());
         }
-        if (other.getCurFps() != 0) {
-          setCurFps(other.getCurFps());
-        }
-        if (other.getSeq() != 0) {
-          setSeq(other.getSeq());
+        if (!other.getFHCPOILAKED().isEmpty()) {
+          setFHCPOILAKED(other.getFHCPOILAKED());
         }
         if (other.getMemoryUsage() != 0L) {
           setMemoryUsage(other.getMemoryUsage());
@@ -584,11 +589,14 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         if (java.lang.Double.doubleToRawLongBits(other.getTotalTickTime()) != 0) {
           setTotalTickTime(other.getTotalTickTime());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getUeTime()) != 0) {
-          setUeTime(other.getUeTime());
+        if (other.getSeq() != 0) {
+          setSeq(other.getSeq());
         }
         if (other.getClientTime() != 0) {
           setClientTime(other.getClientTime());
+        }
+        if (other.getCurFps() != 0) {
+          setCurFps(other.getCurFps());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -614,46 +622,46 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                memoryUsage_ = input.readUInt64();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 16: {
-                CurFps_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 41: {
-                totalTickTime_ = input.readDouble();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 41
-              case 85: {
-                ueTime_ = input.readFloat();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 85
-              case 104: {
-                clientTime_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 104
-              case 112: {
-                seq_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 112
-              case 160002: {
-                bLOPFLFBDAE_ = input.readBytes();
+              case 18: {
+                nMPNCMKKEEJ_ = input.readBytes();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
-              case 160010: {
-                mCCPJDKDNMJ_ = input.readBytes();
+              } // case 18
+              case 45: {
+                ueTime_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160010
+              } // case 45
+              case 66: {
+                fHCPOILAKED_ = input.readBytes();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 66
+              case 72: {
+                memoryUsage_ = input.readUInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 81: {
+                totalTickTime_ = input.readDouble();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 81
+              case 96: {
+                seq_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 96
+              case 104: {
+                clientTime_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 104
+              case 120: {
+                CurFps_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -671,201 +679,41 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.ByteString bLOPFLFBDAE_ = com.google.protobuf.ByteString.EMPTY;
+      private com.google.protobuf.ByteString nMPNCMKKEEJ_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes BLOPFLFBDAE = 20000;</code>
-       * @return The bLOPFLFBDAE.
+       * <code>bytes NMPNCMKKEEJ = 2;</code>
+       * @return The nMPNCMKKEEJ.
        */
       @java.lang.Override
-      public com.google.protobuf.ByteString getBLOPFLFBDAE() {
-        return bLOPFLFBDAE_;
+      public com.google.protobuf.ByteString getNMPNCMKKEEJ() {
+        return nMPNCMKKEEJ_;
       }
       /**
-       * <code>bytes BLOPFLFBDAE = 20000;</code>
-       * @param value The bLOPFLFBDAE to set.
+       * <code>bytes NMPNCMKKEEJ = 2;</code>
+       * @param value The nMPNCMKKEEJ to set.
        * @return This builder for chaining.
        */
-      public Builder setBLOPFLFBDAE(com.google.protobuf.ByteString value) {
+      public Builder setNMPNCMKKEEJ(com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
-        bLOPFLFBDAE_ = value;
+        nMPNCMKKEEJ_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bytes BLOPFLFBDAE = 20000;</code>
+       * <code>bytes NMPNCMKKEEJ = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBLOPFLFBDAE() {
+      public Builder clearNMPNCMKKEEJ() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        bLOPFLFBDAE_ = getDefaultInstance().getBLOPFLFBDAE();
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.ByteString mCCPJDKDNMJ_ = com.google.protobuf.ByteString.EMPTY;
-      /**
-       * <code>bytes MCCPJDKDNMJ = 20001;</code>
-       * @return The mCCPJDKDNMJ.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString getMCCPJDKDNMJ() {
-        return mCCPJDKDNMJ_;
-      }
-      /**
-       * <code>bytes MCCPJDKDNMJ = 20001;</code>
-       * @param value The mCCPJDKDNMJ to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMCCPJDKDNMJ(com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        mCCPJDKDNMJ_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bytes MCCPJDKDNMJ = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMCCPJDKDNMJ() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        mCCPJDKDNMJ_ = getDefaultInstance().getMCCPJDKDNMJ();
-        onChanged();
-        return this;
-      }
-
-      private int CurFps_ ;
-      /**
-       * <code>uint32 _cur_fps = 2;</code>
-       * @return The curFps.
-       */
-      @java.lang.Override
-      public int getCurFps() {
-        return CurFps_;
-      }
-      /**
-       * <code>uint32 _cur_fps = 2;</code>
-       * @param value The curFps to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurFps(int value) {
-
-        CurFps_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _cur_fps = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCurFps() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        CurFps_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int seq_ ;
-      /**
-       * <code>uint32 seq = 14;</code>
-       * @return The seq.
-       */
-      @java.lang.Override
-      public int getSeq() {
-        return seq_;
-      }
-      /**
-       * <code>uint32 seq = 14;</code>
-       * @param value The seq to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSeq(int value) {
-
-        seq_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 seq = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSeq() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        seq_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private long memoryUsage_ ;
-      /**
-       * <code>uint64 memory_usage = 1;</code>
-       * @return The memoryUsage.
-       */
-      @java.lang.Override
-      public long getMemoryUsage() {
-        return memoryUsage_;
-      }
-      /**
-       * <code>uint64 memory_usage = 1;</code>
-       * @param value The memoryUsage to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMemoryUsage(long value) {
-
-        memoryUsage_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 memory_usage = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMemoryUsage() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        memoryUsage_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private double totalTickTime_ ;
-      /**
-       * <code>double total_tick_time = 5;</code>
-       * @return The totalTickTime.
-       */
-      @java.lang.Override
-      public double getTotalTickTime() {
-        return totalTickTime_;
-      }
-      /**
-       * <code>double total_tick_time = 5;</code>
-       * @param value The totalTickTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalTickTime(double value) {
-
-        totalTickTime_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>double total_tick_time = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalTickTime() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        totalTickTime_ = 0D;
+        nMPNCMKKEEJ_ = getDefaultInstance().getNMPNCMKKEEJ();
         onChanged();
         return this;
       }
 
       private float ueTime_ ;
       /**
-       * <code>float ue_time = 10;</code>
+       * <code>float ue_time = 5;</code>
        * @return The ueTime.
        */
       @java.lang.Override
@@ -873,24 +721,152 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
         return ueTime_;
       }
       /**
-       * <code>float ue_time = 10;</code>
+       * <code>float ue_time = 5;</code>
        * @param value The ueTime to set.
        * @return This builder for chaining.
        */
       public Builder setUeTime(float value) {
 
         ueTime_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>float ue_time = 10;</code>
+       * <code>float ue_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearUeTime() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000002);
         ueTime_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.ByteString fHCPOILAKED_ = com.google.protobuf.ByteString.EMPTY;
+      /**
+       * <code>bytes FHCPOILAKED = 8;</code>
+       * @return The fHCPOILAKED.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString getFHCPOILAKED() {
+        return fHCPOILAKED_;
+      }
+      /**
+       * <code>bytes FHCPOILAKED = 8;</code>
+       * @param value The fHCPOILAKED to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFHCPOILAKED(com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        fHCPOILAKED_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bytes FHCPOILAKED = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFHCPOILAKED() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        fHCPOILAKED_ = getDefaultInstance().getFHCPOILAKED();
+        onChanged();
+        return this;
+      }
+
+      private long memoryUsage_ ;
+      /**
+       * <code>uint64 memory_usage = 9;</code>
+       * @return The memoryUsage.
+       */
+      @java.lang.Override
+      public long getMemoryUsage() {
+        return memoryUsage_;
+      }
+      /**
+       * <code>uint64 memory_usage = 9;</code>
+       * @param value The memoryUsage to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMemoryUsage(long value) {
+
+        memoryUsage_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 memory_usage = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMemoryUsage() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        memoryUsage_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private double totalTickTime_ ;
+      /**
+       * <code>double total_tick_time = 10;</code>
+       * @return The totalTickTime.
+       */
+      @java.lang.Override
+      public double getTotalTickTime() {
+        return totalTickTime_;
+      }
+      /**
+       * <code>double total_tick_time = 10;</code>
+       * @param value The totalTickTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalTickTime(double value) {
+
+        totalTickTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>double total_tick_time = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalTickTime() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        totalTickTime_ = 0D;
+        onChanged();
+        return this;
+      }
+
+      private int seq_ ;
+      /**
+       * <code>uint32 seq = 12;</code>
+       * @return The seq.
+       */
+      @java.lang.Override
+      public int getSeq() {
+        return seq_;
+      }
+      /**
+       * <code>uint32 seq = 12;</code>
+       * @param value The seq to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSeq(int value) {
+
+        seq_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 seq = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSeq() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        seq_ = 0;
         onChanged();
         return this;
       }
@@ -912,7 +888,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder setClientTime(int value) {
 
         clientTime_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -921,8 +897,40 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearClientTime() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000040);
         clientTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int CurFps_ ;
+      /**
+       * <code>uint32 _cur_fps = 15;</code>
+       * @return The curFps.
+       */
+      @java.lang.Override
+      public int getCurFps() {
+        return CurFps_;
+      }
+      /**
+       * <code>uint32 _cur_fps = 15;</code>
+       * @param value The curFps to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurFps(int value) {
+
+        CurFps_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _cur_fps = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurFps() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        CurFps_ = 0;
         onChanged();
         return this;
       }
@@ -992,12 +1000,12 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\rPingReq.proto\"\253\001\n\007PingReq\022\025\n\013BLOPFLFBD" +
-      "AE\030\240\234\001 \001(\014\022\025\n\013MCCPJDKDNMJ\030\241\234\001 \001(\014\022\020\n\010_cu" +
-      "r_fps\030\002 \001(\r\022\013\n\003seq\030\016 \001(\r\022\024\n\014memory_usage" +
-      "\030\001 \001(\004\022\027\n\017total_tick_time\030\005 \001(\001\022\017\n\007ue_ti" +
-      "me\030\n \001(\002\022\023\n\013client_time\030\r \001(\rB\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\rPingReq.proto\"\247\001\n\007PingReq\022\023\n\013NMPNCMKKE" +
+      "EJ\030\002 \001(\014\022\017\n\007ue_time\030\005 \001(\002\022\023\n\013FHCPOILAKED" +
+      "\030\010 \001(\014\022\024\n\014memory_usage\030\t \001(\004\022\027\n\017total_ti" +
+      "ck_time\030\n \001(\001\022\013\n\003seq\030\014 \001(\r\022\023\n\013client_tim" +
+      "e\030\r \001(\r\022\020\n\010_cur_fps\030\017 \001(\rB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1008,7 +1016,7 @@ public final class PingReqOuterClass extends com.google.protobuf.GeneratedFile {
     internal_static_PingReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PingReq_descriptor,
-        new java.lang.String[] { "BLOPFLFBDAE", "MCCPJDKDNMJ", "CurFps", "Seq", "MemoryUsage", "TotalTickTime", "UeTime", "ClientTime", });
+        new java.lang.String[] { "NMPNCMKKEEJ", "UeTime", "FHCPOILAKED", "MemoryUsage", "TotalTickTime", "Seq", "ClientTime", "CurFps", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,35 +31,39 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated int32 quest_var = 1;</code>
+     * <code>uint32 parent_quest_id = 1;</code>
+     * @return The parentQuestId.
+     */
+    int getParentQuestId();
+
+    /**
+     * <code>repeated int32 quest_var = 13;</code>
      * @return A list containing the questVar.
      */
     java.util.List<java.lang.Integer> getQuestVarList();
     /**
-     * <code>repeated int32 quest_var = 1;</code>
+     * <code>repeated int32 quest_var = 13;</code>
      * @return The count of questVar.
      */
     int getQuestVarCount();
     /**
-     * <code>repeated int32 quest_var = 1;</code>
+     * <code>repeated int32 quest_var = 13;</code>
      * @param index The index of the element to return.
      * @return The questVar at the given index.
      */
     int getQuestVar(int index);
 
     /**
-     * <code>uint32 parent_quest_id = 12;</code>
-     * @return The parentQuestId.
-     */
-    int getParentQuestId();
-
-    /**
-     * <code>uint32 parent_quest_var_seq = 8;</code>
+     * <code>uint32 parent_quest_var_seq = 15;</code>
      * @return The parentQuestVarSeq.
      */
     int getParentQuestVarSeq();
   }
   /**
+   * <pre>
+   * CmdId: 3506
+   * </pre>
+   *
    * Protobuf type {@code QuestUpdateQuestVarNotify}
    */
   public static final class QuestUpdateQuestVarNotify extends
@@ -102,12 +106,23 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
               emu.grasscutter.net.proto.QuestUpdateQuestVarNotifyOuterClass.QuestUpdateQuestVarNotify.class, emu.grasscutter.net.proto.QuestUpdateQuestVarNotifyOuterClass.QuestUpdateQuestVarNotify.Builder.class);
     }
 
-    public static final int QUEST_VAR_FIELD_NUMBER = 1;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 1;
+    private int parentQuestId_ = 0;
+    /**
+     * <code>uint32 parent_quest_id = 1;</code>
+     * @return The parentQuestId.
+     */
+    @java.lang.Override
+    public int getParentQuestId() {
+      return parentQuestId_;
+    }
+
+    public static final int QUEST_VAR_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList questVar_ =
         emptyIntList();
     /**
-     * <code>repeated int32 quest_var = 1;</code>
+     * <code>repeated int32 quest_var = 13;</code>
      * @return A list containing the questVar.
      */
     @java.lang.Override
@@ -116,14 +131,14 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       return questVar_;
     }
     /**
-     * <code>repeated int32 quest_var = 1;</code>
+     * <code>repeated int32 quest_var = 13;</code>
      * @return The count of questVar.
      */
     public int getQuestVarCount() {
       return questVar_.size();
     }
     /**
-     * <code>repeated int32 quest_var = 1;</code>
+     * <code>repeated int32 quest_var = 13;</code>
      * @param index The index of the element to return.
      * @return The questVar at the given index.
      */
@@ -132,21 +147,10 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
     }
     private int questVarMemoizedSerializedSize = -1;
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 12;
-    private int parentQuestId_ = 0;
-    /**
-     * <code>uint32 parent_quest_id = 12;</code>
-     * @return The parentQuestId.
-     */
-    @java.lang.Override
-    public int getParentQuestId() {
-      return parentQuestId_;
-    }
-
-    public static final int PARENT_QUEST_VAR_SEQ_FIELD_NUMBER = 8;
+    public static final int PARENT_QUEST_VAR_SEQ_FIELD_NUMBER = 15;
     private int parentQuestVarSeq_ = 0;
     /**
-     * <code>uint32 parent_quest_var_seq = 8;</code>
+     * <code>uint32 parent_quest_var_seq = 15;</code>
      * @return The parentQuestVarSeq.
      */
     @java.lang.Override
@@ -169,23 +173,27 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (parentQuestId_ != 0) {
+        output.writeUInt32(1, parentQuestId_);
+      }
       if (getQuestVarList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(questVarMemoizedSerializedSize);
       }
       for (int i = 0; i < questVar_.size(); i++) {
         output.writeInt32NoTag(questVar_.getInt(i));
       }
       if (parentQuestVarSeq_ != 0) {
-        output.writeUInt32(8, parentQuestVarSeq_);
-      }
-      if (parentQuestId_ != 0) {
-        output.writeUInt32(12, parentQuestId_);
+        output.writeUInt32(15, parentQuestVarSeq_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (parentQuestId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, parentQuestId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < questVar_.size(); i++) {
@@ -202,11 +210,7 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       }
       if (parentQuestVarSeq_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, parentQuestVarSeq_);
-      }
-      if (parentQuestId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, parentQuestId_);
+          .computeUInt32Size(15, parentQuestVarSeq_);
       }
       return size;
     }
@@ -232,10 +236,10 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.QuestUpdateQuestVarNotifyOuterClass.QuestUpdateQuestVarNotify other = (emu.grasscutter.net.proto.QuestUpdateQuestVarNotifyOuterClass.QuestUpdateQuestVarNotify) obj;
 
-      if (!getQuestVarList()
-          .equals(other.getQuestVarList())) return false;
       if (getParentQuestId()
           != other.getParentQuestId()) return false;
+      if (!getQuestVarList()
+          .equals(other.getQuestVarList())) return false;
       if (getParentQuestVarSeq()
           != other.getParentQuestVarSeq()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -249,12 +253,12 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PARENT_QUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getParentQuestId();
       if (getQuestVarCount() > 0) {
         hash = (37 * hash) + QUEST_VAR_FIELD_NUMBER;
         hash = (53 * hash) + getQuestVarList().hashCode();
       }
-      hash = (37 * hash) + PARENT_QUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getParentQuestId();
       hash = (37 * hash) + PARENT_QUEST_VAR_SEQ_FIELD_NUMBER;
       hash = (53 * hash) + getParentQuestVarSeq();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -355,6 +359,10 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3506
+     * </pre>
+     *
      * Protobuf type {@code QuestUpdateQuestVarNotify}
      */
     public static final class Builder extends
@@ -388,8 +396,8 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        questVar_ = emptyIntList();
         parentQuestId_ = 0;
+        questVar_ = emptyIntList();
         parentQuestVarSeq_ = 0;
         return this;
       }
@@ -425,11 +433,11 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       private void buildPartial0(emu.grasscutter.net.proto.QuestUpdateQuestVarNotifyOuterClass.QuestUpdateQuestVarNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          questVar_.makeImmutable();
-          result.questVar_ = questVar_;
+          result.parentQuestId_ = parentQuestId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.parentQuestId_ = parentQuestId_;
+          questVar_.makeImmutable();
+          result.questVar_ = questVar_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.parentQuestVarSeq_ = parentQuestVarSeq_;
@@ -448,19 +456,19 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QuestUpdateQuestVarNotifyOuterClass.QuestUpdateQuestVarNotify other) {
         if (other == emu.grasscutter.net.proto.QuestUpdateQuestVarNotifyOuterClass.QuestUpdateQuestVarNotify.getDefaultInstance()) return this;
+        if (other.getParentQuestId() != 0) {
+          setParentQuestId(other.getParentQuestId());
+        }
         if (!other.questVar_.isEmpty()) {
           if (questVar_.isEmpty()) {
             questVar_ = other.questVar_;
             questVar_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureQuestVarIsMutable();
             questVar_.addAll(other.questVar_);
           }
           onChanged();
-        }
-        if (other.getParentQuestId() != 0) {
-          setParentQuestId(other.getParentQuestId());
         }
         if (other.getParentQuestVarSeq() != 0) {
           setParentQuestVarSeq(other.getParentQuestVarSeq());
@@ -490,12 +498,17 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
                 done = true;
                 break;
               case 8: {
+                parentQuestId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 104: {
                 int v = input.readInt32();
                 ensureQuestVarIsMutable();
                 questVar_.addInt(v);
                 break;
-              } // case 8
-              case 10: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureQuestVarIsMutable();
@@ -504,17 +517,12 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
                 }
                 input.popLimit(limit);
                 break;
-              } // case 10
-              case 64: {
+              } // case 106
+              case 120: {
                 parentQuestVarSeq_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 64
-              case 96: {
-                parentQuestId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -532,15 +540,47 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
       }
       private int bitField0_;
 
+      private int parentQuestId_ ;
+      /**
+       * <code>uint32 parent_quest_id = 1;</code>
+       * @return The parentQuestId.
+       */
+      @java.lang.Override
+      public int getParentQuestId() {
+        return parentQuestId_;
+      }
+      /**
+       * <code>uint32 parent_quest_id = 1;</code>
+       * @param value The parentQuestId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParentQuestId(int value) {
+
+        parentQuestId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 parent_quest_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParentQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        parentQuestId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList questVar_ = emptyIntList();
       private void ensureQuestVarIsMutable() {
         if (!questVar_.isModifiable()) {
           questVar_ = makeMutableCopy(questVar_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated int32 quest_var = 1;</code>
+       * <code>repeated int32 quest_var = 13;</code>
        * @return A list containing the questVar.
        */
       public java.util.List<java.lang.Integer>
@@ -549,14 +589,14 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
         return questVar_;
       }
       /**
-       * <code>repeated int32 quest_var = 1;</code>
+       * <code>repeated int32 quest_var = 13;</code>
        * @return The count of questVar.
        */
       public int getQuestVarCount() {
         return questVar_.size();
       }
       /**
-       * <code>repeated int32 quest_var = 1;</code>
+       * <code>repeated int32 quest_var = 13;</code>
        * @param index The index of the element to return.
        * @return The questVar at the given index.
        */
@@ -564,7 +604,7 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
         return questVar_.getInt(index);
       }
       /**
-       * <code>repeated int32 quest_var = 1;</code>
+       * <code>repeated int32 quest_var = 13;</code>
        * @param index The index to set the value at.
        * @param value The questVar to set.
        * @return This builder for chaining.
@@ -574,12 +614,12 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
 
         ensureQuestVarIsMutable();
         questVar_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int32 quest_var = 1;</code>
+       * <code>repeated int32 quest_var = 13;</code>
        * @param value The questVar to add.
        * @return This builder for chaining.
        */
@@ -587,12 +627,12 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
 
         ensureQuestVarIsMutable();
         questVar_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int32 quest_var = 1;</code>
+       * <code>repeated int32 quest_var = 13;</code>
        * @param values The questVar to add.
        * @return This builder for chaining.
        */
@@ -601,56 +641,24 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
         ensureQuestVarIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, questVar_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 quest_var = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearQuestVar() {
-        questVar_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int parentQuestId_ ;
-      /**
-       * <code>uint32 parent_quest_id = 12;</code>
-       * @return The parentQuestId.
-       */
-      @java.lang.Override
-      public int getParentQuestId() {
-        return parentQuestId_;
-      }
-      /**
-       * <code>uint32 parent_quest_id = 12;</code>
-       * @param value The parentQuestId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParentQuestId(int value) {
-
-        parentQuestId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 12;</code>
+       * <code>repeated int32 quest_var = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearParentQuestId() {
+      public Builder clearQuestVar() {
+        questVar_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        parentQuestId_ = 0;
         onChanged();
         return this;
       }
 
       private int parentQuestVarSeq_ ;
       /**
-       * <code>uint32 parent_quest_var_seq = 8;</code>
+       * <code>uint32 parent_quest_var_seq = 15;</code>
        * @return The parentQuestVarSeq.
        */
       @java.lang.Override
@@ -658,7 +666,7 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
         return parentQuestVarSeq_;
       }
       /**
-       * <code>uint32 parent_quest_var_seq = 8;</code>
+       * <code>uint32 parent_quest_var_seq = 15;</code>
        * @param value The parentQuestVarSeq to set.
        * @return This builder for chaining.
        */
@@ -670,7 +678,7 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 parent_quest_var_seq = 8;</code>
+       * <code>uint32 parent_quest_var_seq = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestVarSeq() {
@@ -746,9 +754,9 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037QuestUpdateQuestVarNotify.proto\"e\n\031Que" +
-      "stUpdateQuestVarNotify\022\021\n\tquest_var\030\001 \003(" +
-      "\005\022\027\n\017parent_quest_id\030\014 \001(\r\022\034\n\024parent_que" +
-      "st_var_seq\030\010 \001(\rB\033\n\031emu.grasscutter.net." +
+      "stUpdateQuestVarNotify\022\027\n\017parent_quest_i" +
+      "d\030\001 \001(\r\022\021\n\tquest_var\030\r \003(\005\022\034\n\024parent_que" +
+      "st_var_seq\030\017 \001(\rB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -760,7 +768,7 @@ public final class QuestUpdateQuestVarNotifyOuterClass extends com.google.protob
     internal_static_QuestUpdateQuestVarNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_QuestUpdateQuestVarNotify_descriptor,
-        new java.lang.String[] { "QuestVar", "ParentQuestId", "ParentQuestVarSeq", });
+        new java.lang.String[] { "ParentQuestId", "QuestVar", "ParentQuestVarSeq", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

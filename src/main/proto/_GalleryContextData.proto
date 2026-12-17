@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_GalleryContextEntry.proto";
+
+message _GalleryContextData {
+  repeated _GalleryContextEntry _gallery_context_entry_list = 2;
+  string title = 3;
+}

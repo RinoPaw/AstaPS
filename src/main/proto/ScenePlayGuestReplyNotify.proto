@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 23294
+message ScenePlayGuestReplyNotify {
+  uint32 guest_uid = 3;
+  bool is_agree = 10;
+  uint32 play_id = 12;
+}

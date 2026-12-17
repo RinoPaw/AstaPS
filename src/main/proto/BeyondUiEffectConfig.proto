@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondUiEffectConfig {
+  int32 effect_id = 1;
+  bool play_sound = 2;
+  int32 JGFCGHIJGJI = 3;
+}

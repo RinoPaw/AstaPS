@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TemplatePotionInfo.proto";
+
+message POKFPFHNMFD {
+  _TemplatePotionInfo KGCJHKFEAFA = 1;
+  uint32 CJFONJPNDDM = 2;
+  uint32 IEIAGFFNNEN = 3;
+  uint32 cost = 4;
+  uint32 FNBPJMKBBEG = 5;
+}

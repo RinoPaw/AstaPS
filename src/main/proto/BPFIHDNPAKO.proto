@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BPFIHDNPAKO {
+  BPFIHDNPAKO_UNSPECIFIED = 0;
+  BPFIHDNPAKO_CLASSIC = 1;
+  BPFIHDNPAKO_OVERDRIVE = 2;
+}

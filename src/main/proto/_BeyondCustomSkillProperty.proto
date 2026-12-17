@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondSkillEditCard.proto";
+
+message _BeyondCustomSkillProperty {
+  BeyondSkillEditCard skill_card = 1;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatEffectResult.proto";
+
+// CmdId: 6496
+message RoleCombatEffectResultNotify {
+  repeated RoleCombatEffectResult effect_result_list = 9;
+}

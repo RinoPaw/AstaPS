@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum LeyLineChallengeStage {
+  LeyLineChallengeStage_NONE = 0;
+  LeyLineChallengeStage_PREPARE = 1;
+  LeyLineChallengeStage_BATTLE = 2;
+}

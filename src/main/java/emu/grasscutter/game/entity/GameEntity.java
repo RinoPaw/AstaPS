@@ -2,9 +2,6 @@ package emu.grasscutter.game.entity;
 
 import static emu.grasscutter.GameConstants.ENTITY_ID_BIT_SHIFT;
 
-import com.google.protobuf.ByteString;
-import com.google.protobuf.CodedOutputStream;
-import com.google.protobuf.UnknownFieldSet;
 import emu.grasscutter.*;
 import emu.grasscutter.data.GameData;
 import emu.grasscutter.data.binout.*;
@@ -12,6 +9,8 @@ import emu.grasscutter.game.ability.*;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.game.world.*;
+import emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo;
+import emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int;
 import emu.grasscutter.net.proto.ChangHpReasonOuterClass.ChangHpReason;
 import emu.grasscutter.net.proto.ChangeHpDebtsReason._ChangeHpDebtsReason;
 import emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo;
@@ -29,7 +28,6 @@ import emu.grasscutter.server.packet.send.PacketAvatarFightPropUpdateNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropChangeReasonNotify;
 import emu.grasscutter.server.packet.send.PacketEntityFightPropUpdateNotify;
 import it.unimi.dsi.fastutil.ints.*;
-import java.io.ByteArrayOutputStream;
 import java.util.*;
 import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.CopyOnWriteArrayList;
@@ -452,53 +450,24 @@ public abstract class GameEntity {
                 .build();
     }
 
+    private static Vector3Int toMilliscale(Position value) {
+        return Vector3Int.newBuilder()
+                .setX(Math.round(value.getX() * 1000f))
+                .setY(Math.round(value.getY() * 1000f))
+                .setZ(Math.round(value.getZ() * 1000f))
+                .build();
+    }
+
     protected void injectIntMotionInfo(SceneEntityInfo.Builder entityInfo) {
-        try {
-            Position pos = this.getPosition();
-            Position rot = this.getRotation();
-            if (pos == null || rot == null) return;
-
-            int px = Math.round(pos.getX() * 1000f);
-            int py = Math.round(pos.getY() * 1000f);
-            int pz = Math.round(pos.getZ() * 1000f);
-            int rx = Math.round(rot.getX() * 1000f);
-            int ry = Math.round(rot.getY() * 1000f);
-            int rz = Math.round(rot.getZ() * 1000f);
-
-            ByteArrayOutputStream posOut = new ByteArrayOutputStream();
-            CodedOutputStream posCos = CodedOutputStream.newInstance(posOut);
-            posCos.writeInt32(1, px);
-            posCos.writeInt32(2, py);
-            posCos.writeInt32(3, pz);
-            posCos.flush();
-
-            ByteArrayOutputStream rotOut = new ByteArrayOutputStream();
-            CodedOutputStream rotCos = CodedOutputStream.newInstance(rotOut);
-            rotCos.writeInt32(1, rx);
-            rotCos.writeInt32(2, ry);
-            rotCos.writeInt32(3, rz);
-            rotCos.flush();
-
-            ByteArrayOutputStream msgOut = new ByteArrayOutputStream();
-            CodedOutputStream msgCos = CodedOutputStream.newInstance(msgOut);
-            msgCos.writeUInt32(1, this.getId());
-            msgCos.writeBytes(2, ByteString.copyFrom(posOut.toByteArray()));
-            msgCos.writeBytes(3, ByteString.copyFrom(rotOut.toByteArray()));
-            msgCos.writeEnum(4, this.getMotionState().getNumber());
-            msgCos.flush();
-
-            entityInfo.mergeUnknownFields(
-                    UnknownFieldSet.newBuilder()
-                            .addField(
-                                    25,
-                                    UnknownFieldSet.Field.newBuilder()
-                                            .addLengthDelimited(
-                                                    ByteString.copyFrom(msgOut.toByteArray()))
-                                            .build())
-                            .build());
-        } catch (Exception e) {
-            Grasscutter.getLogger().error("Failed to inject EntityIntMotionInfo", e);
-        }
+        Position pos = getPosition();
+        Position rot = getRotation();
+        if (pos == null || rot == null) return;
+        entityInfo.setInterpolateMoveInfo(
+                _InterpolateMoveInfo.newBuilder()
+                        .setEntityId(getId())
+                        .setPos(toMilliscale(pos))
+                        .setRot(toMilliscale(rot))
+                        .setState(getMotionState()));
     }
 
     public float heal(float amount) {

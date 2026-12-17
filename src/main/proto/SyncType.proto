@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum SyncType {
+  SyncType_NONE = 0;
+  SyncType_CREATE_CONNECT = 1;
+  SyncType_START_GAME = 2;
+  SyncType_PING = 3;
+  SyncType_FINISH_GAME = 4;
+  SyncType_SNAP_SHOT = 5;
+  SyncType_ACTION = 6;
+}

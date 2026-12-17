@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message MonsterPatrolComp {
-  int32 JJAJJAMGHLA = 2;
-  int32 EFNELBEGNJO = 1;
-  int32 HEIOKEEONME = 3;
+  int32 FNHHPDCMLIN = 1;
+  int32 HDNDFCHDPED = 2;
+  int32 DMNLOPGICCA = 3;
 }

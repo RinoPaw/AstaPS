@@ -5,8 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "ItemParam.proto";
 import "PlayerOfferingData.proto";
 
+// CmdId: 21785
 message PlayerOfferingRsp {
-  repeated ItemParam item_list = 10;
-  PlayerOfferingData offering_data = 14;
+  PlayerOfferingData offering_data = 1;
   int32 retcode = 2;
+  repeated ItemParam item_list = 15;
 }

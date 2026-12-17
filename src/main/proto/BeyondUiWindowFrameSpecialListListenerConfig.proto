@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DPMICBGGAEK.proto";
+
+message BeyondUiWindowFrameSpecialListListenerConfig {
+  repeated DPMICBGGAEK OBFJDKEIKNO = 1;
+  bool CIPIHPILCJG = 2;
+}

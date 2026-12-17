@@ -31,105 +31,105 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-     * @return A list containing the fHINHGGMCEI.
-     */
-    java.util.List<java.lang.Integer> getFHINHGGMCEIList();
-    /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-     * @return The count of fHINHGGMCEI.
-     */
-    int getFHINHGGMCEICount();
-    /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-     * @param index The index of the element to return.
-     * @return The fHINHGGMCEI at the given index.
-     */
-    int getFHINHGGMCEI(int index);
-
-    /**
-     * <code>float LCGFBJHGFHF = 20001;</code>
-     * @return The lCGFBJHGFHF.
-     */
-    float getLCGFBJHGFHF();
-
-    /**
-     * <code>uint32 ICLCODDOBDM = 20002;</code>
-     * @return The iCLCODDOBDM.
-     */
-    int getICLCODDOBDM();
-
-    /**
-     * <code>float NBFANLFNCCO = 20003;</code>
-     * @return The nBFANLFNCCO.
-     */
-    float getNBFANLFNCCO();
-
-    /**
-     * <code>uint32 level_id = 5;</code>
+     * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 left_time = 3;</code>
-     * @return The leftTime.
+     * <code>float GMKCKKEFOLL = 2;</code>
+     * @return The gMKCKKEFOLL.
      */
-    int getLeftTime();
+    float getGMKCKKEFOLL();
 
     /**
-     * <code>uint32 difficulty = 10;</code>
+     * <code>uint32 difficulty = 3;</code>
      * @return The difficulty.
      */
     int getDifficulty();
 
     /**
-     * <code>bool ICBLEOKBPAJ = 20004;</code>
-     * @return The iCBLEOKBPAJ.
-     */
-    boolean getICBLEOKBPAJ();
-
-    /**
-     * <code>bool is_new_record = 11;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
-
-    /**
-     * <code>uint32 score = 6;</code>
+     * <code>uint32 score = 4;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 GADNKLEDPAK = 20005;</code>
-     * @return The gADNKLEDPAK.
+     * <code>uint32 HOLLLCKCOOC = 5;</code>
+     * @return The hOLLLCKCOOC.
      */
-    int getGADNKLEDPAK();
+    int getHOLLLCKCOOC();
 
     /**
-     * <code>uint32 KDLJHPGCKEK = 20006;</code>
-     * @return The kDLJHPGCKEK.
+     * <code>repeated uint32 _debuff_id_list = 6;</code>
+     * @return A list containing the debuffIdList.
      */
-    int getKDLJHPGCKEK();
+    java.util.List<java.lang.Integer> getDebuffIdListList();
+    /**
+     * <code>repeated uint32 _debuff_id_list = 6;</code>
+     * @return The count of debuffIdList.
+     */
+    int getDebuffIdListCount();
+    /**
+     * <code>repeated uint32 _debuff_id_list = 6;</code>
+     * @param index The index of the element to return.
+     * @return The debuffIdList at the given index.
+     */
+    int getDebuffIdList(int index);
 
     /**
-     * <code>uint32 DLCKFLBGLPL = 20007;</code>
-     * @return The dLCKFLBGLPL.
+     * <code>uint32 left_time = 7;</code>
+     * @return The leftTime.
      */
-    int getDLCKFLBGLPL();
+    int getLeftTime();
 
     /**
-     * <code>uint32 BKLAKFGNCIH = 1;</code>
-     * @return The bKLAKFGNCIH.
+     * <code>uint32 LMLNIPLIEDC = 8;</code>
+     * @return The lMLNIPLIEDC.
      */
-    int getBKLAKFGNCIH();
+    int getLMLNIPLIEDC();
 
     /**
-     * <code>uint32 use_time = 13;</code>
+     * <code>float CGBLLGJBFIJ = 9;</code>
+     * @return The cGBLLGJBFIJ.
+     */
+    float getCGBLLGJBFIJ();
+
+    /**
+     * <code>uint32 _time_score = 10;</code>
+     * @return The timeScore.
+     */
+    int getTimeScore();
+
+    /**
+     * <code>uint32 use_time = 11;</code>
      * @return The useTime.
      */
     int getUseTime();
+
+    /**
+     * <code>bool is_new_record = 12;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
+
+    /**
+     * <code>bool AAIIODMGOCM = 13;</code>
+     * @return The aAIIODMGOCM.
+     */
+    boolean getAAIIODMGOCM();
+
+    /**
+     * <code>uint32 IFGGFMBDEJK = 14;</code>
+     * @return The iFGGFMBDEJK.
+     */
+    int getIFGGFMBDEJK();
+
+    /**
+     * <code>uint32 HLNFGGLKGFD = 15;</code>
+     * @return The hLNFGGLKGFD.
+     */
+    int getHLNFGGLKGFD();
   }
   /**
    * Protobuf type {@code _TpsMercenariesSettleInfo}
@@ -153,7 +153,7 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       super(builder);
     }
     private _TpsMercenariesSettleInfo() {
-      fHINHGGMCEI_ = emptyIntList();
+      DebuffIdList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -174,73 +174,10 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.TpsMercenariesSettleInfo._TpsMercenariesSettleInfo.class, emu.grasscutter.net.proto.TpsMercenariesSettleInfo._TpsMercenariesSettleInfo.Builder.class);
     }
 
-    public static final int FHINHGGMCEI_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fHINHGGMCEI_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-     * @return A list containing the fHINHGGMCEI.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getFHINHGGMCEIList() {
-      return fHINHGGMCEI_;
-    }
-    /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-     * @return The count of fHINHGGMCEI.
-     */
-    public int getFHINHGGMCEICount() {
-      return fHINHGGMCEI_.size();
-    }
-    /**
-     * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-     * @param index The index of the element to return.
-     * @return The fHINHGGMCEI at the given index.
-     */
-    public int getFHINHGGMCEI(int index) {
-      return fHINHGGMCEI_.getInt(index);
-    }
-    private int fHINHGGMCEIMemoizedSerializedSize = -1;
-
-    public static final int LCGFBJHGFHF_FIELD_NUMBER = 20001;
-    private float lCGFBJHGFHF_ = 0F;
-    /**
-     * <code>float LCGFBJHGFHF = 20001;</code>
-     * @return The lCGFBJHGFHF.
-     */
-    @java.lang.Override
-    public float getLCGFBJHGFHF() {
-      return lCGFBJHGFHF_;
-    }
-
-    public static final int ICLCODDOBDM_FIELD_NUMBER = 20002;
-    private int iCLCODDOBDM_ = 0;
-    /**
-     * <code>uint32 ICLCODDOBDM = 20002;</code>
-     * @return The iCLCODDOBDM.
-     */
-    @java.lang.Override
-    public int getICLCODDOBDM() {
-      return iCLCODDOBDM_;
-    }
-
-    public static final int NBFANLFNCCO_FIELD_NUMBER = 20003;
-    private float nBFANLFNCCO_ = 0F;
-    /**
-     * <code>float NBFANLFNCCO = 20003;</code>
-     * @return The nBFANLFNCCO.
-     */
-    @java.lang.Override
-    public float getNBFANLFNCCO() {
-      return nBFANLFNCCO_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 5;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 5;</code>
+     * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -248,21 +185,21 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       return levelId_;
     }
 
-    public static final int LEFT_TIME_FIELD_NUMBER = 3;
-    private int leftTime_ = 0;
+    public static final int GMKCKKEFOLL_FIELD_NUMBER = 2;
+    private float gMKCKKEFOLL_ = 0F;
     /**
-     * <code>uint32 left_time = 3;</code>
-     * @return The leftTime.
+     * <code>float GMKCKKEFOLL = 2;</code>
+     * @return The gMKCKKEFOLL.
      */
     @java.lang.Override
-    public int getLeftTime() {
-      return leftTime_;
+    public float getGMKCKKEFOLL() {
+      return gMKCKKEFOLL_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 10;
+    public static final int DIFFICULTY_FIELD_NUMBER = 3;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 10;</code>
+     * <code>uint32 difficulty = 3;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -270,32 +207,10 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       return difficulty_;
     }
 
-    public static final int ICBLEOKBPAJ_FIELD_NUMBER = 20004;
-    private boolean iCBLEOKBPAJ_ = false;
-    /**
-     * <code>bool ICBLEOKBPAJ = 20004;</code>
-     * @return The iCBLEOKBPAJ.
-     */
-    @java.lang.Override
-    public boolean getICBLEOKBPAJ() {
-      return iCBLEOKBPAJ_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 11;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 11;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
-    }
-
-    public static final int SCORE_FIELD_NUMBER = 6;
+    public static final int SCORE_FIELD_NUMBER = 4;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 6;</code>
+     * <code>uint32 score = 4;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -303,59 +218,144 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       return score_;
     }
 
-    public static final int GADNKLEDPAK_FIELD_NUMBER = 20005;
-    private int gADNKLEDPAK_ = 0;
+    public static final int HOLLLCKCOOC_FIELD_NUMBER = 5;
+    private int hOLLLCKCOOC_ = 0;
     /**
-     * <code>uint32 GADNKLEDPAK = 20005;</code>
-     * @return The gADNKLEDPAK.
+     * <code>uint32 HOLLLCKCOOC = 5;</code>
+     * @return The hOLLLCKCOOC.
      */
     @java.lang.Override
-    public int getGADNKLEDPAK() {
-      return gADNKLEDPAK_;
+    public int getHOLLLCKCOOC() {
+      return hOLLLCKCOOC_;
     }
 
-    public static final int KDLJHPGCKEK_FIELD_NUMBER = 20006;
-    private int kDLJHPGCKEK_ = 0;
+    public static final int _DEBUFF_ID_LIST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList DebuffIdList_ =
+        emptyIntList();
     /**
-     * <code>uint32 KDLJHPGCKEK = 20006;</code>
-     * @return The kDLJHPGCKEK.
+     * <code>repeated uint32 _debuff_id_list = 6;</code>
+     * @return A list containing the debuffIdList.
      */
     @java.lang.Override
-    public int getKDLJHPGCKEK() {
-      return kDLJHPGCKEK_;
+    public java.util.List<java.lang.Integer>
+        getDebuffIdListList() {
+      return DebuffIdList_;
     }
-
-    public static final int DLCKFLBGLPL_FIELD_NUMBER = 20007;
-    private int dLCKFLBGLPL_ = 0;
     /**
-     * <code>uint32 DLCKFLBGLPL = 20007;</code>
-     * @return The dLCKFLBGLPL.
+     * <code>repeated uint32 _debuff_id_list = 6;</code>
+     * @return The count of debuffIdList.
+     */
+    public int getDebuffIdListCount() {
+      return DebuffIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 _debuff_id_list = 6;</code>
+     * @param index The index of the element to return.
+     * @return The debuffIdList at the given index.
+     */
+    public int getDebuffIdList(int index) {
+      return DebuffIdList_.getInt(index);
+    }
+    private int DebuffIdListMemoizedSerializedSize = -1;
+
+    public static final int LEFT_TIME_FIELD_NUMBER = 7;
+    private int leftTime_ = 0;
+    /**
+     * <code>uint32 left_time = 7;</code>
+     * @return The leftTime.
      */
     @java.lang.Override
-    public int getDLCKFLBGLPL() {
-      return dLCKFLBGLPL_;
+    public int getLeftTime() {
+      return leftTime_;
     }
 
-    public static final int BKLAKFGNCIH_FIELD_NUMBER = 1;
-    private int bKLAKFGNCIH_ = 0;
+    public static final int LMLNIPLIEDC_FIELD_NUMBER = 8;
+    private int lMLNIPLIEDC_ = 0;
     /**
-     * <code>uint32 BKLAKFGNCIH = 1;</code>
-     * @return The bKLAKFGNCIH.
+     * <code>uint32 LMLNIPLIEDC = 8;</code>
+     * @return The lMLNIPLIEDC.
      */
     @java.lang.Override
-    public int getBKLAKFGNCIH() {
-      return bKLAKFGNCIH_;
+    public int getLMLNIPLIEDC() {
+      return lMLNIPLIEDC_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 13;
+    public static final int CGBLLGJBFIJ_FIELD_NUMBER = 9;
+    private float cGBLLGJBFIJ_ = 0F;
+    /**
+     * <code>float CGBLLGJBFIJ = 9;</code>
+     * @return The cGBLLGJBFIJ.
+     */
+    @java.lang.Override
+    public float getCGBLLGJBFIJ() {
+      return cGBLLGJBFIJ_;
+    }
+
+    public static final int _TIME_SCORE_FIELD_NUMBER = 10;
+    private int TimeScore_ = 0;
+    /**
+     * <code>uint32 _time_score = 10;</code>
+     * @return The timeScore.
+     */
+    @java.lang.Override
+    public int getTimeScore() {
+      return TimeScore_;
+    }
+
+    public static final int USE_TIME_FIELD_NUMBER = 11;
     private int useTime_ = 0;
     /**
-     * <code>uint32 use_time = 13;</code>
+     * <code>uint32 use_time = 11;</code>
      * @return The useTime.
      */
     @java.lang.Override
     public int getUseTime() {
       return useTime_;
+    }
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 12;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 12;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
+    }
+
+    public static final int AAIIODMGOCM_FIELD_NUMBER = 13;
+    private boolean aAIIODMGOCM_ = false;
+    /**
+     * <code>bool AAIIODMGOCM = 13;</code>
+     * @return The aAIIODMGOCM.
+     */
+    @java.lang.Override
+    public boolean getAAIIODMGOCM() {
+      return aAIIODMGOCM_;
+    }
+
+    public static final int IFGGFMBDEJK_FIELD_NUMBER = 14;
+    private int iFGGFMBDEJK_ = 0;
+    /**
+     * <code>uint32 IFGGFMBDEJK = 14;</code>
+     * @return The iFGGFMBDEJK.
+     */
+    @java.lang.Override
+    public int getIFGGFMBDEJK() {
+      return iFGGFMBDEJK_;
+    }
+
+    public static final int HLNFGGLKGFD_FIELD_NUMBER = 15;
+    private int hLNFGGLKGFD_ = 0;
+    /**
+     * <code>uint32 HLNFGGLKGFD = 15;</code>
+     * @return The hLNFGGLKGFD.
+     */
+    @java.lang.Override
+    public int getHLNFGGLKGFD() {
+      return hLNFGGLKGFD_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -373,128 +373,128 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (bKLAKFGNCIH_ != 0) {
-        output.writeUInt32(1, bKLAKFGNCIH_);
-      }
-      if (getFHINHGGMCEIList().size() > 0) {
-        output.writeUInt32NoTag(18);
-        output.writeUInt32NoTag(fHINHGGMCEIMemoizedSerializedSize);
-      }
-      for (int i = 0; i < fHINHGGMCEI_.size(); i++) {
-        output.writeUInt32NoTag(fHINHGGMCEI_.getInt(i));
-      }
-      if (leftTime_ != 0) {
-        output.writeUInt32(3, leftTime_);
-      }
       if (levelId_ != 0) {
-        output.writeUInt32(5, levelId_);
+        output.writeUInt32(1, levelId_);
       }
-      if (score_ != 0) {
-        output.writeUInt32(6, score_);
+      if (java.lang.Float.floatToRawIntBits(gMKCKKEFOLL_) != 0) {
+        output.writeFloat(2, gMKCKKEFOLL_);
       }
       if (difficulty_ != 0) {
-        output.writeUInt32(10, difficulty_);
+        output.writeUInt32(3, difficulty_);
       }
-      if (isNewRecord_ != false) {
-        output.writeBool(11, isNewRecord_);
+      if (score_ != 0) {
+        output.writeUInt32(4, score_);
+      }
+      if (hOLLLCKCOOC_ != 0) {
+        output.writeUInt32(5, hOLLLCKCOOC_);
+      }
+      if (getDebuffIdListList().size() > 0) {
+        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(DebuffIdListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < DebuffIdList_.size(); i++) {
+        output.writeUInt32NoTag(DebuffIdList_.getInt(i));
+      }
+      if (leftTime_ != 0) {
+        output.writeUInt32(7, leftTime_);
+      }
+      if (lMLNIPLIEDC_ != 0) {
+        output.writeUInt32(8, lMLNIPLIEDC_);
+      }
+      if (java.lang.Float.floatToRawIntBits(cGBLLGJBFIJ_) != 0) {
+        output.writeFloat(9, cGBLLGJBFIJ_);
+      }
+      if (TimeScore_ != 0) {
+        output.writeUInt32(10, TimeScore_);
       }
       if (useTime_ != 0) {
-        output.writeUInt32(13, useTime_);
+        output.writeUInt32(11, useTime_);
       }
-      if (java.lang.Float.floatToRawIntBits(lCGFBJHGFHF_) != 0) {
-        output.writeFloat(20001, lCGFBJHGFHF_);
+      if (isNewRecord_ != false) {
+        output.writeBool(12, isNewRecord_);
       }
-      if (iCLCODDOBDM_ != 0) {
-        output.writeUInt32(20002, iCLCODDOBDM_);
+      if (aAIIODMGOCM_ != false) {
+        output.writeBool(13, aAIIODMGOCM_);
       }
-      if (java.lang.Float.floatToRawIntBits(nBFANLFNCCO_) != 0) {
-        output.writeFloat(20003, nBFANLFNCCO_);
+      if (iFGGFMBDEJK_ != 0) {
+        output.writeUInt32(14, iFGGFMBDEJK_);
       }
-      if (iCBLEOKBPAJ_ != false) {
-        output.writeBool(20004, iCBLEOKBPAJ_);
-      }
-      if (gADNKLEDPAK_ != 0) {
-        output.writeUInt32(20005, gADNKLEDPAK_);
-      }
-      if (kDLJHPGCKEK_ != 0) {
-        output.writeUInt32(20006, kDLJHPGCKEK_);
-      }
-      if (dLCKFLBGLPL_ != 0) {
-        output.writeUInt32(20007, dLCKFLBGLPL_);
+      if (hLNFGGLKGFD_ != 0) {
+        output.writeUInt32(15, hLNFGGLKGFD_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (bKLAKFGNCIH_ != 0) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, bKLAKFGNCIH_);
+          .computeUInt32Size(1, levelId_);
+      }
+      if (java.lang.Float.floatToRawIntBits(gMKCKKEFOLL_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(2, gMKCKKEFOLL_);
+      }
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, difficulty_);
+      }
+      if (score_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, score_);
+      }
+      if (hOLLLCKCOOC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, hOLLLCKCOOC_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < fHINHGGMCEI_.size(); i++) {
+        for (int i = 0; i < DebuffIdList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(fHINHGGMCEI_.getInt(i));
+            .computeUInt32SizeNoTag(DebuffIdList_.getInt(i));
         }
         size += dataSize;
-        if (!getFHINHGGMCEIList().isEmpty()) {
+        if (!getDebuffIdListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        fHINHGGMCEIMemoizedSerializedSize = dataSize;
+        DebuffIdListMemoizedSerializedSize = dataSize;
       }
       if (leftTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, leftTime_);
+          .computeUInt32Size(7, leftTime_);
       }
-      if (levelId_ != 0) {
+      if (lMLNIPLIEDC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, levelId_);
+          .computeUInt32Size(8, lMLNIPLIEDC_);
       }
-      if (score_ != 0) {
+      if (java.lang.Float.floatToRawIntBits(cGBLLGJBFIJ_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, score_);
+          .computeFloatSize(9, cGBLLGJBFIJ_);
       }
-      if (difficulty_ != 0) {
+      if (TimeScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, difficulty_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isNewRecord_);
+          .computeUInt32Size(10, TimeScore_);
       }
       if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, useTime_);
+          .computeUInt32Size(11, useTime_);
       }
-      if (java.lang.Float.floatToRawIntBits(lCGFBJHGFHF_) != 0) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20001, lCGFBJHGFHF_);
+          .computeBoolSize(12, isNewRecord_);
       }
-      if (iCLCODDOBDM_ != 0) {
+      if (aAIIODMGOCM_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, iCLCODDOBDM_);
+          .computeBoolSize(13, aAIIODMGOCM_);
       }
-      if (java.lang.Float.floatToRawIntBits(nBFANLFNCCO_) != 0) {
+      if (iFGGFMBDEJK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20003, nBFANLFNCCO_);
+          .computeUInt32Size(14, iFGGFMBDEJK_);
       }
-      if (iCBLEOKBPAJ_ != false) {
+      if (hLNFGGLKGFD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20004, iCBLEOKBPAJ_);
-      }
-      if (gADNKLEDPAK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, gADNKLEDPAK_);
-      }
-      if (kDLJHPGCKEK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20006, kDLJHPGCKEK_);
-      }
-      if (dLCKFLBGLPL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20007, dLCKFLBGLPL_);
+          .computeUInt32Size(15, hLNFGGLKGFD_);
       }
       return size;
     }
@@ -520,38 +520,38 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.TpsMercenariesSettleInfo._TpsMercenariesSettleInfo other = (emu.grasscutter.net.proto.TpsMercenariesSettleInfo._TpsMercenariesSettleInfo) obj;
 
-      if (!getFHINHGGMCEIList()
-          .equals(other.getFHINHGGMCEIList())) return false;
-      if (java.lang.Float.floatToIntBits(getLCGFBJHGFHF())
-          != java.lang.Float.floatToIntBits(
-              other.getLCGFBJHGFHF())) return false;
-      if (getICLCODDOBDM()
-          != other.getICLCODDOBDM()) return false;
-      if (java.lang.Float.floatToIntBits(getNBFANLFNCCO())
-          != java.lang.Float.floatToIntBits(
-              other.getNBFANLFNCCO())) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getLeftTime()
-          != other.getLeftTime()) return false;
+      if (java.lang.Float.floatToIntBits(getGMKCKKEFOLL())
+          != java.lang.Float.floatToIntBits(
+              other.getGMKCKKEFOLL())) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
-      if (getICBLEOKBPAJ()
-          != other.getICBLEOKBPAJ()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (getScore()
           != other.getScore()) return false;
-      if (getGADNKLEDPAK()
-          != other.getGADNKLEDPAK()) return false;
-      if (getKDLJHPGCKEK()
-          != other.getKDLJHPGCKEK()) return false;
-      if (getDLCKFLBGLPL()
-          != other.getDLCKFLBGLPL()) return false;
-      if (getBKLAKFGNCIH()
-          != other.getBKLAKFGNCIH()) return false;
+      if (getHOLLLCKCOOC()
+          != other.getHOLLLCKCOOC()) return false;
+      if (!getDebuffIdListList()
+          .equals(other.getDebuffIdListList())) return false;
+      if (getLeftTime()
+          != other.getLeftTime()) return false;
+      if (getLMLNIPLIEDC()
+          != other.getLMLNIPLIEDC()) return false;
+      if (java.lang.Float.floatToIntBits(getCGBLLGJBFIJ())
+          != java.lang.Float.floatToIntBits(
+              other.getCGBLLGJBFIJ())) return false;
+      if (getTimeScore()
+          != other.getTimeScore()) return false;
       if (getUseTime()
           != other.getUseTime()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (getAAIIODMGOCM()
+          != other.getAAIIODMGOCM()) return false;
+      if (getIFGGFMBDEJK()
+          != other.getIFGGFMBDEJK()) return false;
+      if (getHLNFGGLKGFD()
+          != other.getHLNFGGLKGFD()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -563,42 +563,42 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getFHINHGGMCEICount() > 0) {
-        hash = (37 * hash) + FHINHGGMCEI_FIELD_NUMBER;
-        hash = (53 * hash) + getFHINHGGMCEIList().hashCode();
-      }
-      hash = (37 * hash) + LCGFBJHGFHF_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getLCGFBJHGFHF());
-      hash = (37 * hash) + ICLCODDOBDM_FIELD_NUMBER;
-      hash = (53 * hash) + getICLCODDOBDM();
-      hash = (37 * hash) + NBFANLFNCCO_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getNBFANLFNCCO());
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + LEFT_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getLeftTime();
+      hash = (37 * hash) + GMKCKKEFOLL_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getGMKCKKEFOLL());
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
-      hash = (37 * hash) + ICBLEOKBPAJ_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getICBLEOKBPAJ());
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
+      hash = (37 * hash) + HOLLLCKCOOC_FIELD_NUMBER;
+      hash = (53 * hash) + getHOLLLCKCOOC();
+      if (getDebuffIdListCount() > 0) {
+        hash = (37 * hash) + _DEBUFF_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getDebuffIdListList().hashCode();
+      }
+      hash = (37 * hash) + LEFT_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getLeftTime();
+      hash = (37 * hash) + LMLNIPLIEDC_FIELD_NUMBER;
+      hash = (53 * hash) + getLMLNIPLIEDC();
+      hash = (37 * hash) + CGBLLGJBFIJ_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getCGBLLGJBFIJ());
+      hash = (37 * hash) + _TIME_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getTimeScore();
+      hash = (37 * hash) + USE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getUseTime();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
-      hash = (37 * hash) + GADNKLEDPAK_FIELD_NUMBER;
-      hash = (53 * hash) + getGADNKLEDPAK();
-      hash = (37 * hash) + KDLJHPGCKEK_FIELD_NUMBER;
-      hash = (53 * hash) + getKDLJHPGCKEK();
-      hash = (37 * hash) + DLCKFLBGLPL_FIELD_NUMBER;
-      hash = (53 * hash) + getDLCKFLBGLPL();
-      hash = (37 * hash) + BKLAKFGNCIH_FIELD_NUMBER;
-      hash = (53 * hash) + getBKLAKFGNCIH();
-      hash = (37 * hash) + USE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getUseTime();
+      hash = (37 * hash) + AAIIODMGOCM_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getAAIIODMGOCM());
+      hash = (37 * hash) + IFGGFMBDEJK_FIELD_NUMBER;
+      hash = (53 * hash) + getIFGGFMBDEJK();
+      hash = (37 * hash) + HLNFGGLKGFD_FIELD_NUMBER;
+      hash = (53 * hash) + getHLNFGGLKGFD();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -730,21 +730,21 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fHINHGGMCEI_ = emptyIntList();
-        lCGFBJHGFHF_ = 0F;
-        iCLCODDOBDM_ = 0;
-        nBFANLFNCCO_ = 0F;
         levelId_ = 0;
-        leftTime_ = 0;
+        gMKCKKEFOLL_ = 0F;
         difficulty_ = 0;
-        iCBLEOKBPAJ_ = false;
-        isNewRecord_ = false;
         score_ = 0;
-        gADNKLEDPAK_ = 0;
-        kDLJHPGCKEK_ = 0;
-        dLCKFLBGLPL_ = 0;
-        bKLAKFGNCIH_ = 0;
+        hOLLLCKCOOC_ = 0;
+        DebuffIdList_ = emptyIntList();
+        leftTime_ = 0;
+        lMLNIPLIEDC_ = 0;
+        cGBLLGJBFIJ_ = 0F;
+        TimeScore_ = 0;
         useTime_ = 0;
+        isNewRecord_ = false;
+        aAIIODMGOCM_ = false;
+        iFGGFMBDEJK_ = 0;
+        hLNFGGLKGFD_ = 0;
         return this;
       }
 
@@ -779,50 +779,50 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.TpsMercenariesSettleInfo._TpsMercenariesSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          fHINHGGMCEI_.makeImmutable();
-          result.fHINHGGMCEI_ = fHINHGGMCEI_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lCGFBJHGFHF_ = lCGFBJHGFHF_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.iCLCODDOBDM_ = iCLCODDOBDM_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.nBFANLFNCCO_ = nBFANLFNCCO_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.leftTime_ = leftTime_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.gMKCKKEFOLL_ = gMKCKKEFOLL_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.difficulty_ = difficulty_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.iCBLEOKBPAJ_ = iCBLEOKBPAJ_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.score_ = score_;
         }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.hOLLLCKCOOC_ = hOLLLCKCOOC_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          DebuffIdList_.makeImmutable();
+          result.DebuffIdList_ = DebuffIdList_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.leftTime_ = leftTime_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.lMLNIPLIEDC_ = lMLNIPLIEDC_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.cGBLLGJBFIJ_ = cGBLLGJBFIJ_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.TimeScore_ = TimeScore_;
+        }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.gADNKLEDPAK_ = gADNKLEDPAK_;
+          result.useTime_ = useTime_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.kDLJHPGCKEK_ = kDLJHPGCKEK_;
+          result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.dLCKFLBGLPL_ = dLCKFLBGLPL_;
+          result.aAIIODMGOCM_ = aAIIODMGOCM_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.bKLAKFGNCIH_ = bKLAKFGNCIH_;
+          result.iFGGFMBDEJK_ = iFGGFMBDEJK_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.useTime_ = useTime_;
+          result.hLNFGGLKGFD_ = hLNFGGLKGFD_;
         }
       }
 
@@ -838,58 +838,58 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TpsMercenariesSettleInfo._TpsMercenariesSettleInfo other) {
         if (other == emu.grasscutter.net.proto.TpsMercenariesSettleInfo._TpsMercenariesSettleInfo.getDefaultInstance()) return this;
-        if (!other.fHINHGGMCEI_.isEmpty()) {
-          if (fHINHGGMCEI_.isEmpty()) {
-            fHINHGGMCEI_ = other.fHINHGGMCEI_;
-            fHINHGGMCEI_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureFHINHGGMCEIIsMutable();
-            fHINHGGMCEI_.addAll(other.fHINHGGMCEI_);
-          }
-          onChanged();
-        }
-        if (java.lang.Float.floatToRawIntBits(other.getLCGFBJHGFHF()) != 0) {
-          setLCGFBJHGFHF(other.getLCGFBJHGFHF());
-        }
-        if (other.getICLCODDOBDM() != 0) {
-          setICLCODDOBDM(other.getICLCODDOBDM());
-        }
-        if (java.lang.Float.floatToRawIntBits(other.getNBFANLFNCCO()) != 0) {
-          setNBFANLFNCCO(other.getNBFANLFNCCO());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (other.getLeftTime() != 0) {
-          setLeftTime(other.getLeftTime());
+        if (java.lang.Float.floatToRawIntBits(other.getGMKCKKEFOLL()) != 0) {
+          setGMKCKKEFOLL(other.getGMKCKKEFOLL());
         }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
         }
-        if (other.getICBLEOKBPAJ() != false) {
-          setICBLEOKBPAJ(other.getICBLEOKBPAJ());
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
+        }
+        if (other.getHOLLLCKCOOC() != 0) {
+          setHOLLLCKCOOC(other.getHOLLLCKCOOC());
+        }
+        if (!other.DebuffIdList_.isEmpty()) {
+          if (DebuffIdList_.isEmpty()) {
+            DebuffIdList_ = other.DebuffIdList_;
+            DebuffIdList_.makeImmutable();
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureDebuffIdListIsMutable();
+            DebuffIdList_.addAll(other.DebuffIdList_);
+          }
+          onChanged();
+        }
+        if (other.getLeftTime() != 0) {
+          setLeftTime(other.getLeftTime());
+        }
+        if (other.getLMLNIPLIEDC() != 0) {
+          setLMLNIPLIEDC(other.getLMLNIPLIEDC());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getCGBLLGJBFIJ()) != 0) {
+          setCGBLLGJBFIJ(other.getCGBLLGJBFIJ());
+        }
+        if (other.getTimeScore() != 0) {
+          setTimeScore(other.getTimeScore());
+        }
+        if (other.getUseTime() != 0) {
+          setUseTime(other.getUseTime());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
+        if (other.getAAIIODMGOCM() != false) {
+          setAAIIODMGOCM(other.getAAIIODMGOCM());
         }
-        if (other.getGADNKLEDPAK() != 0) {
-          setGADNKLEDPAK(other.getGADNKLEDPAK());
+        if (other.getIFGGFMBDEJK() != 0) {
+          setIFGGFMBDEJK(other.getIFGGFMBDEJK());
         }
-        if (other.getKDLJHPGCKEK() != 0) {
-          setKDLJHPGCKEK(other.getKDLJHPGCKEK());
-        }
-        if (other.getDLCKFLBGLPL() != 0) {
-          setDLCKFLBGLPL(other.getDLCKFLBGLPL());
-        }
-        if (other.getBKLAKFGNCIH() != 0) {
-          setBKLAKFGNCIH(other.getBKLAKFGNCIH());
-        }
-        if (other.getUseTime() != 0) {
-          setUseTime(other.getUseTime());
+        if (other.getHLNFGGLKGFD() != 0) {
+          setHLNFGGLKGFD(other.getHLNFGGLKGFD());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -916,91 +916,91 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
                 done = true;
                 break;
               case 8: {
-                bKLAKFGNCIH_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 16: {
-                int v = input.readUInt32();
-                ensureFHINHGGMCEIIsMutable();
-                fHINHGGMCEI_.addInt(v);
+              case 21: {
+                gMKCKKEFOLL_ = input.readFloat();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 18: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureFHINHGGMCEIIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  fHINHGGMCEI_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 18
+              } // case 21
               case 24: {
-                leftTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
+              case 32: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               case 40: {
-                levelId_ = input.readUInt32();
+                hOLLLCKCOOC_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                int v = input.readUInt32();
+                ensureDebuffIdListIsMutable();
+                DebuffIdList_.addInt(v);
                 break;
               } // case 48
-              case 80: {
-                difficulty_ = input.readUInt32();
+              case 50: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureDebuffIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  DebuffIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 50
+              case 56: {
+                leftTime_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 64: {
+                lMLNIPLIEDC_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              case 77: {
+                cGBLLGJBFIJ_ = input.readFloat();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 77
+              case 80: {
+                TimeScore_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 88: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 88
-              case 104: {
                 useTime_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
-                break;
-              } // case 104
-              case 160013: {
-                lCGFBJHGFHF_ = input.readFloat();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160013
-              case 160016: {
-                iCLCODDOBDM_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160016
-              case 160029: {
-                nBFANLFNCCO_ = input.readFloat();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160029
-              case 160032: {
-                iCBLEOKBPAJ_ = input.readBool();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 160032
-              case 160040: {
-                gADNKLEDPAK_ = input.readUInt32();
                 bitField0_ |= 0x00000400;
                 break;
-              } // case 160040
-              case 160048: {
-                kDLJHPGCKEK_ = input.readUInt32();
+              } // case 88
+              case 96: {
+                isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000800;
                 break;
-              } // case 160048
-              case 160056: {
-                dLCKFLBGLPL_ = input.readUInt32();
+              } // case 96
+              case 104: {
+                aAIIODMGOCM_ = input.readBool();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 160056
+              } // case 104
+              case 112: {
+                iFGGFMBDEJK_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 112
+              case 120: {
+                hLNFGGLKGFD_ = input.readUInt32();
+                bitField0_ |= 0x00004000;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1018,189 +1018,9 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList fHINHGGMCEI_ = emptyIntList();
-      private void ensureFHINHGGMCEIIsMutable() {
-        if (!fHINHGGMCEI_.isModifiable()) {
-          fHINHGGMCEI_ = makeMutableCopy(fHINHGGMCEI_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-       * @return A list containing the fHINHGGMCEI.
-       */
-      public java.util.List<java.lang.Integer>
-          getFHINHGGMCEIList() {
-        fHINHGGMCEI_.makeImmutable();
-        return fHINHGGMCEI_;
-      }
-      /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-       * @return The count of fHINHGGMCEI.
-       */
-      public int getFHINHGGMCEICount() {
-        return fHINHGGMCEI_.size();
-      }
-      /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-       * @param index The index of the element to return.
-       * @return The fHINHGGMCEI at the given index.
-       */
-      public int getFHINHGGMCEI(int index) {
-        return fHINHGGMCEI_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The fHINHGGMCEI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFHINHGGMCEI(
-          int index, int value) {
-
-        ensureFHINHGGMCEIIsMutable();
-        fHINHGGMCEI_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-       * @param value The fHINHGGMCEI to add.
-       * @return This builder for chaining.
-       */
-      public Builder addFHINHGGMCEI(int value) {
-
-        ensureFHINHGGMCEIIsMutable();
-        fHINHGGMCEI_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-       * @param values The fHINHGGMCEI to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllFHINHGGMCEI(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureFHINHGGMCEIIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, fHINHGGMCEI_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 FHINHGGMCEI = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFHINHGGMCEI() {
-        fHINHGGMCEI_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private float lCGFBJHGFHF_ ;
-      /**
-       * <code>float LCGFBJHGFHF = 20001;</code>
-       * @return The lCGFBJHGFHF.
-       */
-      @java.lang.Override
-      public float getLCGFBJHGFHF() {
-        return lCGFBJHGFHF_;
-      }
-      /**
-       * <code>float LCGFBJHGFHF = 20001;</code>
-       * @param value The lCGFBJHGFHF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLCGFBJHGFHF(float value) {
-
-        lCGFBJHGFHF_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float LCGFBJHGFHF = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLCGFBJHGFHF() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        lCGFBJHGFHF_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private int iCLCODDOBDM_ ;
-      /**
-       * <code>uint32 ICLCODDOBDM = 20002;</code>
-       * @return The iCLCODDOBDM.
-       */
-      @java.lang.Override
-      public int getICLCODDOBDM() {
-        return iCLCODDOBDM_;
-      }
-      /**
-       * <code>uint32 ICLCODDOBDM = 20002;</code>
-       * @param value The iCLCODDOBDM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setICLCODDOBDM(int value) {
-
-        iCLCODDOBDM_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 ICLCODDOBDM = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearICLCODDOBDM() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        iCLCODDOBDM_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private float nBFANLFNCCO_ ;
-      /**
-       * <code>float NBFANLFNCCO = 20003;</code>
-       * @return The nBFANLFNCCO.
-       */
-      @java.lang.Override
-      public float getNBFANLFNCCO() {
-        return nBFANLFNCCO_;
-      }
-      /**
-       * <code>float NBFANLFNCCO = 20003;</code>
-       * @param value The nBFANLFNCCO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNBFANLFNCCO(float value) {
-
-        nBFANLFNCCO_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float NBFANLFNCCO = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNBFANLFNCCO() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        nBFANLFNCCO_ = 0F;
-        onChanged();
-        return this;
-      }
-
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -1208,63 +1028,63 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 1;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000001);
         levelId_ = 0;
         onChanged();
         return this;
       }
 
-      private int leftTime_ ;
+      private float gMKCKKEFOLL_ ;
       /**
-       * <code>uint32 left_time = 3;</code>
-       * @return The leftTime.
+       * <code>float GMKCKKEFOLL = 2;</code>
+       * @return The gMKCKKEFOLL.
        */
       @java.lang.Override
-      public int getLeftTime() {
-        return leftTime_;
+      public float getGMKCKKEFOLL() {
+        return gMKCKKEFOLL_;
       }
       /**
-       * <code>uint32 left_time = 3;</code>
-       * @param value The leftTime to set.
+       * <code>float GMKCKKEFOLL = 2;</code>
+       * @param value The gMKCKKEFOLL to set.
        * @return This builder for chaining.
        */
-      public Builder setLeftTime(int value) {
+      public Builder setGMKCKKEFOLL(float value) {
 
-        leftTime_ = value;
-        bitField0_ |= 0x00000020;
+        gMKCKKEFOLL_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 left_time = 3;</code>
+       * <code>float GMKCKKEFOLL = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLeftTime() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        leftTime_ = 0;
+      public Builder clearGMKCKKEFOLL() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        gMKCKKEFOLL_ = 0F;
         onChanged();
         return this;
       }
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 10;</code>
+       * <code>uint32 difficulty = 3;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -1272,95 +1092,31 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 10;</code>
+       * <code>uint32 difficulty = 3;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
       public Builder setDifficulty(int value) {
 
         difficulty_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 difficulty = 10;</code>
+       * <code>uint32 difficulty = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000004);
         difficulty_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean iCBLEOKBPAJ_ ;
-      /**
-       * <code>bool ICBLEOKBPAJ = 20004;</code>
-       * @return The iCBLEOKBPAJ.
-       */
-      @java.lang.Override
-      public boolean getICBLEOKBPAJ() {
-        return iCBLEOKBPAJ_;
-      }
-      /**
-       * <code>bool ICBLEOKBPAJ = 20004;</code>
-       * @param value The iCBLEOKBPAJ to set.
-       * @return This builder for chaining.
-       */
-      public Builder setICBLEOKBPAJ(boolean value) {
-
-        iCBLEOKBPAJ_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool ICBLEOKBPAJ = 20004;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearICBLEOKBPAJ() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        iCBLEOKBPAJ_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 11;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 11;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        isNewRecord_ = false;
         onChanged();
         return this;
       }
 
       private int score_ ;
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 4;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -1368,159 +1124,275 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
         return score_;
       }
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 4;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
       public Builder setScore(int value) {
 
         score_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000008);
         score_ = 0;
         onChanged();
         return this;
       }
 
-      private int gADNKLEDPAK_ ;
+      private int hOLLLCKCOOC_ ;
       /**
-       * <code>uint32 GADNKLEDPAK = 20005;</code>
-       * @return The gADNKLEDPAK.
+       * <code>uint32 HOLLLCKCOOC = 5;</code>
+       * @return The hOLLLCKCOOC.
        */
       @java.lang.Override
-      public int getGADNKLEDPAK() {
-        return gADNKLEDPAK_;
+      public int getHOLLLCKCOOC() {
+        return hOLLLCKCOOC_;
       }
       /**
-       * <code>uint32 GADNKLEDPAK = 20005;</code>
-       * @param value The gADNKLEDPAK to set.
+       * <code>uint32 HOLLLCKCOOC = 5;</code>
+       * @param value The hOLLLCKCOOC to set.
        * @return This builder for chaining.
        */
-      public Builder setGADNKLEDPAK(int value) {
+      public Builder setHOLLLCKCOOC(int value) {
 
-        gADNKLEDPAK_ = value;
-        bitField0_ |= 0x00000400;
+        hOLLLCKCOOC_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 GADNKLEDPAK = 20005;</code>
+       * <code>uint32 HOLLLCKCOOC = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGADNKLEDPAK() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        gADNKLEDPAK_ = 0;
+      public Builder clearHOLLLCKCOOC() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        hOLLLCKCOOC_ = 0;
         onChanged();
         return this;
       }
 
-      private int kDLJHPGCKEK_ ;
+      private com.google.protobuf.Internal.IntList DebuffIdList_ = emptyIntList();
+      private void ensureDebuffIdListIsMutable() {
+        if (!DebuffIdList_.isModifiable()) {
+          DebuffIdList_ = makeMutableCopy(DebuffIdList_);
+        }
+        bitField0_ |= 0x00000020;
+      }
       /**
-       * <code>uint32 KDLJHPGCKEK = 20006;</code>
-       * @return The kDLJHPGCKEK.
+       * <code>repeated uint32 _debuff_id_list = 6;</code>
+       * @return A list containing the debuffIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getDebuffIdListList() {
+        DebuffIdList_.makeImmutable();
+        return DebuffIdList_;
+      }
+      /**
+       * <code>repeated uint32 _debuff_id_list = 6;</code>
+       * @return The count of debuffIdList.
+       */
+      public int getDebuffIdListCount() {
+        return DebuffIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 _debuff_id_list = 6;</code>
+       * @param index The index of the element to return.
+       * @return The debuffIdList at the given index.
+       */
+      public int getDebuffIdList(int index) {
+        return DebuffIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 _debuff_id_list = 6;</code>
+       * @param index The index to set the value at.
+       * @param value The debuffIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDebuffIdList(
+          int index, int value) {
+
+        ensureDebuffIdListIsMutable();
+        DebuffIdList_.setInt(index, value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _debuff_id_list = 6;</code>
+       * @param value The debuffIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addDebuffIdList(int value) {
+
+        ensureDebuffIdListIsMutable();
+        DebuffIdList_.addInt(value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _debuff_id_list = 6;</code>
+       * @param values The debuffIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllDebuffIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureDebuffIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, DebuffIdList_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _debuff_id_list = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDebuffIdList() {
+        DebuffIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+
+      private int leftTime_ ;
+      /**
+       * <code>uint32 left_time = 7;</code>
+       * @return The leftTime.
        */
       @java.lang.Override
-      public int getKDLJHPGCKEK() {
-        return kDLJHPGCKEK_;
+      public int getLeftTime() {
+        return leftTime_;
       }
       /**
-       * <code>uint32 KDLJHPGCKEK = 20006;</code>
-       * @param value The kDLJHPGCKEK to set.
+       * <code>uint32 left_time = 7;</code>
+       * @param value The leftTime to set.
        * @return This builder for chaining.
        */
-      public Builder setKDLJHPGCKEK(int value) {
+      public Builder setLeftTime(int value) {
 
-        kDLJHPGCKEK_ = value;
-        bitField0_ |= 0x00000800;
+        leftTime_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KDLJHPGCKEK = 20006;</code>
+       * <code>uint32 left_time = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKDLJHPGCKEK() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        kDLJHPGCKEK_ = 0;
+      public Builder clearLeftTime() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        leftTime_ = 0;
         onChanged();
         return this;
       }
 
-      private int dLCKFLBGLPL_ ;
+      private int lMLNIPLIEDC_ ;
       /**
-       * <code>uint32 DLCKFLBGLPL = 20007;</code>
-       * @return The dLCKFLBGLPL.
+       * <code>uint32 LMLNIPLIEDC = 8;</code>
+       * @return The lMLNIPLIEDC.
        */
       @java.lang.Override
-      public int getDLCKFLBGLPL() {
-        return dLCKFLBGLPL_;
+      public int getLMLNIPLIEDC() {
+        return lMLNIPLIEDC_;
       }
       /**
-       * <code>uint32 DLCKFLBGLPL = 20007;</code>
-       * @param value The dLCKFLBGLPL to set.
+       * <code>uint32 LMLNIPLIEDC = 8;</code>
+       * @param value The lMLNIPLIEDC to set.
        * @return This builder for chaining.
        */
-      public Builder setDLCKFLBGLPL(int value) {
+      public Builder setLMLNIPLIEDC(int value) {
 
-        dLCKFLBGLPL_ = value;
-        bitField0_ |= 0x00001000;
+        lMLNIPLIEDC_ = value;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DLCKFLBGLPL = 20007;</code>
+       * <code>uint32 LMLNIPLIEDC = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDLCKFLBGLPL() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        dLCKFLBGLPL_ = 0;
+      public Builder clearLMLNIPLIEDC() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        lMLNIPLIEDC_ = 0;
         onChanged();
         return this;
       }
 
-      private int bKLAKFGNCIH_ ;
+      private float cGBLLGJBFIJ_ ;
       /**
-       * <code>uint32 BKLAKFGNCIH = 1;</code>
-       * @return The bKLAKFGNCIH.
+       * <code>float CGBLLGJBFIJ = 9;</code>
+       * @return The cGBLLGJBFIJ.
        */
       @java.lang.Override
-      public int getBKLAKFGNCIH() {
-        return bKLAKFGNCIH_;
+      public float getCGBLLGJBFIJ() {
+        return cGBLLGJBFIJ_;
       }
       /**
-       * <code>uint32 BKLAKFGNCIH = 1;</code>
-       * @param value The bKLAKFGNCIH to set.
+       * <code>float CGBLLGJBFIJ = 9;</code>
+       * @param value The cGBLLGJBFIJ to set.
        * @return This builder for chaining.
        */
-      public Builder setBKLAKFGNCIH(int value) {
+      public Builder setCGBLLGJBFIJ(float value) {
 
-        bKLAKFGNCIH_ = value;
-        bitField0_ |= 0x00002000;
+        cGBLLGJBFIJ_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 BKLAKFGNCIH = 1;</code>
+       * <code>float CGBLLGJBFIJ = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBKLAKFGNCIH() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        bKLAKFGNCIH_ = 0;
+      public Builder clearCGBLLGJBFIJ() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        cGBLLGJBFIJ_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private int TimeScore_ ;
+      /**
+       * <code>uint32 _time_score = 10;</code>
+       * @return The timeScore.
+       */
+      @java.lang.Override
+      public int getTimeScore() {
+        return TimeScore_;
+      }
+      /**
+       * <code>uint32 _time_score = 10;</code>
+       * @param value The timeScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTimeScore(int value) {
+
+        TimeScore_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _time_score = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTimeScore() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        TimeScore_ = 0;
         onChanged();
         return this;
       }
 
       private int useTime_ ;
       /**
-       * <code>uint32 use_time = 13;</code>
+       * <code>uint32 use_time = 11;</code>
        * @return The useTime.
        */
       @java.lang.Override
@@ -1528,24 +1400,152 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
         return useTime_;
       }
       /**
-       * <code>uint32 use_time = 13;</code>
+       * <code>uint32 use_time = 11;</code>
        * @param value The useTime to set.
        * @return This builder for chaining.
        */
       public Builder setUseTime(int value) {
 
         useTime_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 use_time = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUseTime() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        useTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 12;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 12;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean aAIIODMGOCM_ ;
+      /**
+       * <code>bool AAIIODMGOCM = 13;</code>
+       * @return The aAIIODMGOCM.
+       */
+      @java.lang.Override
+      public boolean getAAIIODMGOCM() {
+        return aAIIODMGOCM_;
+      }
+      /**
+       * <code>bool AAIIODMGOCM = 13;</code>
+       * @param value The aAIIODMGOCM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAAIIODMGOCM(boolean value) {
+
+        aAIIODMGOCM_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool AAIIODMGOCM = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAAIIODMGOCM() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        aAIIODMGOCM_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int iFGGFMBDEJK_ ;
+      /**
+       * <code>uint32 IFGGFMBDEJK = 14;</code>
+       * @return The iFGGFMBDEJK.
+       */
+      @java.lang.Override
+      public int getIFGGFMBDEJK() {
+        return iFGGFMBDEJK_;
+      }
+      /**
+       * <code>uint32 IFGGFMBDEJK = 14;</code>
+       * @param value The iFGGFMBDEJK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIFGGFMBDEJK(int value) {
+
+        iFGGFMBDEJK_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 IFGGFMBDEJK = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIFGGFMBDEJK() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        iFGGFMBDEJK_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int hLNFGGLKGFD_ ;
+      /**
+       * <code>uint32 HLNFGGLKGFD = 15;</code>
+       * @return The hLNFGGLKGFD.
+       */
+      @java.lang.Override
+      public int getHLNFGGLKGFD() {
+        return hLNFGGLKGFD_;
+      }
+      /**
+       * <code>uint32 HLNFGGLKGFD = 15;</code>
+       * @param value The hLNFGGLKGFD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHLNFGGLKGFD(int value) {
+
+        hLNFGGLKGFD_ = value;
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 use_time = 13;</code>
+       * <code>uint32 HLNFGGLKGFD = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUseTime() {
+      public Builder clearHLNFGGLKGFD() {
         bitField0_ = (bitField0_ & ~0x00004000);
-        useTime_ = 0;
+        hLNFGGLKGFD_ = 0;
         onChanged();
         return this;
       }
@@ -1615,17 +1615,17 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_TpsMercenariesSettleInfo.proto\"\327\002\n\031_T" +
-      "psMercenariesSettleInfo\022\023\n\013FHINHGGMCEI\030\002" +
-      " \003(\r\022\025\n\013LCGFBJHGFHF\030\241\234\001 \001(\002\022\025\n\013ICLCODDOB" +
-      "DM\030\242\234\001 \001(\r\022\025\n\013NBFANLFNCCO\030\243\234\001 \001(\002\022\020\n\010lev" +
-      "el_id\030\005 \001(\r\022\021\n\tleft_time\030\003 \001(\r\022\022\n\ndiffic" +
-      "ulty\030\n \001(\r\022\025\n\013ICBLEOKBPAJ\030\244\234\001 \001(\010\022\025\n\ris_" +
-      "new_record\030\013 \001(\010\022\r\n\005score\030\006 \001(\r\022\025\n\013GADNK" +
-      "LEDPAK\030\245\234\001 \001(\r\022\025\n\013KDLJHPGCKEK\030\246\234\001 \001(\r\022\025\n" +
-      "\013DLCKFLBGLPL\030\247\234\001 \001(\r\022\023\n\013BKLAKFGNCIH\030\001 \001(" +
-      "\r\022\020\n\010use_time\030\r \001(\rB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "\n\037_TpsMercenariesSettleInfo.proto\"\315\002\n\031_T" +
+      "psMercenariesSettleInfo\022\020\n\010level_id\030\001 \001(" +
+      "\r\022\023\n\013GMKCKKEFOLL\030\002 \001(\002\022\022\n\ndifficulty\030\003 \001" +
+      "(\r\022\r\n\005score\030\004 \001(\r\022\023\n\013HOLLLCKCOOC\030\005 \001(\r\022\027" +
+      "\n\017_debuff_id_list\030\006 \003(\r\022\021\n\tleft_time\030\007 \001" +
+      "(\r\022\023\n\013LMLNIPLIEDC\030\010 \001(\r\022\023\n\013CGBLLGJBFIJ\030\t" +
+      " \001(\002\022\023\n\013_time_score\030\n \001(\r\022\020\n\010use_time\030\013 " +
+      "\001(\r\022\025\n\ris_new_record\030\014 \001(\010\022\023\n\013AAIIODMGOC" +
+      "M\030\r \001(\010\022\023\n\013IFGGFMBDEJK\030\016 \001(\r\022\023\n\013HLNFGGLK" +
+      "GFD\030\017 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1636,7 +1636,7 @@ public final class TpsMercenariesSettleInfo extends com.google.protobuf.Generate
     internal_static__TpsMercenariesSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TpsMercenariesSettleInfo_descriptor,
-        new java.lang.String[] { "FHINHGGMCEI", "LCGFBJHGFHF", "ICLCODDOBDM", "NBFANLFNCCO", "LevelId", "LeftTime", "Difficulty", "ICBLEOKBPAJ", "IsNewRecord", "Score", "GADNKLEDPAK", "KDLJHPGCKEK", "DLCKFLBGLPL", "BKLAKFGNCIH", "UseTime", });
+        new java.lang.String[] { "LevelId", "GMKCKKEFOLL", "Difficulty", "Score", "HOLLLCKCOOC", "DebuffIdList", "LeftTime", "LMLNIPLIEDC", "CGBLLGJBFIJ", "TimeScore", "UseTime", "IsNewRecord", "AAIIODMGOCM", "IFGGFMBDEJK", "HLNFGGLKGFD", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

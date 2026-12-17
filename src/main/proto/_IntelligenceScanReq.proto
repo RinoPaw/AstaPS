@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29126
+message _IntelligenceScanReq {
+  uint32 id = 9;
+  uint32 avatar_id = 12;
+}

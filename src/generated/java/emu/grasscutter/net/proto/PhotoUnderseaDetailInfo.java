@@ -31,51 +31,51 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH> 
+    java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry> 
         getLevelInfoListList();
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH getLevelInfoList(int index);
+    emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry getLevelInfoList(int index);
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKHOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKHOrBuilder getLevelInfoListOrBuilder(
+    emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE> 
+    java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry> 
         getObjectInfoListList();
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
-    emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE getObjectInfoList(int index);
+    emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry getObjectInfoList(int index);
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
     int getObjectInfoListCount();
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHEOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder> 
         getObjectInfoListOrBuilderList();
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
-    emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHEOrBuilder getObjectInfoListOrBuilder(
+    emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder getObjectInfoListOrBuilder(
         int index);
   }
   /**
@@ -122,84 +122,1111 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.class, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.Builder.class);
     }
 
+    public interface LevelInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_PhotoUnderseaDetailInfo.LevelInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+    }
+    /**
+     * Protobuf type {@code _PhotoUnderseaDetailInfo.LevelInfoEntry}
+     */
+    public static final class LevelInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_PhotoUnderseaDetailInfo.LevelInfoEntry)
+        LevelInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelInfoEntry");
+      }
+      // Use LevelInfoEntry.newBuilder() to construct.
+      private LevelInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelInfoEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder.class);
+      }
+
+      public static final int LEVEL_ID_FIELD_NUMBER = 1;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 2;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (levelId_ != 0) {
+          output.writeUInt32(1, levelId_);
+        }
+        if (isOpen_ != false) {
+          output.writeBool(2, isOpen_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, levelId_);
+        }
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(2, isOpen_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry other = (emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry) obj;
+
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _PhotoUnderseaDetailInfo.LevelInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_PhotoUnderseaDetailInfo.LevelInfoEntry)
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          levelId_ = 0;
+          isOpen_ = false;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry build() {
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry result = new emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.levelId_ = levelId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.getDefaultInstance()) return this;
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_PhotoUnderseaDetailInfo.LevelInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_PhotoUnderseaDetailInfo.LevelInfoEntry)
+      private static final emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelInfoEntry>() {
+        @java.lang.Override
+        public LevelInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public interface ObjectInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_PhotoUnderseaDetailInfo.ObjectInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 object_id = 1;</code>
+       * @return The objectId.
+       */
+      int getObjectId();
+
+      /**
+       * <code>uint32 finish_time = 2;</code>
+       * @return The finishTime.
+       */
+      int getFinishTime();
+    }
+    /**
+     * Protobuf type {@code _PhotoUnderseaDetailInfo.ObjectInfoEntry}
+     */
+    public static final class ObjectInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_PhotoUnderseaDetailInfo.ObjectInfoEntry)
+        ObjectInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "ObjectInfoEntry");
+      }
+      // Use ObjectInfoEntry.newBuilder() to construct.
+      private ObjectInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private ObjectInfoEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.class, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder.class);
+      }
+
+      public static final int OBJECT_ID_FIELD_NUMBER = 1;
+      private int objectId_ = 0;
+      /**
+       * <code>uint32 object_id = 1;</code>
+       * @return The objectId.
+       */
+      @java.lang.Override
+      public int getObjectId() {
+        return objectId_;
+      }
+
+      public static final int FINISH_TIME_FIELD_NUMBER = 2;
+      private int finishTime_ = 0;
+      /**
+       * <code>uint32 finish_time = 2;</code>
+       * @return The finishTime.
+       */
+      @java.lang.Override
+      public int getFinishTime() {
+        return finishTime_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (objectId_ != 0) {
+          output.writeUInt32(1, objectId_);
+        }
+        if (finishTime_ != 0) {
+          output.writeUInt32(2, finishTime_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (objectId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, objectId_);
+        }
+        if (finishTime_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(2, finishTime_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry other = (emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry) obj;
+
+        if (getObjectId()
+            != other.getObjectId()) return false;
+        if (getFinishTime()
+            != other.getFinishTime()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + OBJECT_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getObjectId();
+        hash = (37 * hash) + FINISH_TIME_FIELD_NUMBER;
+        hash = (53 * hash) + getFinishTime();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _PhotoUnderseaDetailInfo.ObjectInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_PhotoUnderseaDetailInfo.ObjectInfoEntry)
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.class, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          objectId_ = 0;
+          finishTime_ = 0;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo.internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry build() {
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry result = new emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.objectId_ = objectId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.finishTime_ = finishTime_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.getDefaultInstance()) return this;
+          if (other.getObjectId() != 0) {
+            setObjectId(other.getObjectId());
+          }
+          if (other.getFinishTime() != 0) {
+            setFinishTime(other.getFinishTime());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  objectId_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  finishTime_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int objectId_ ;
+        /**
+         * <code>uint32 object_id = 1;</code>
+         * @return The objectId.
+         */
+        @java.lang.Override
+        public int getObjectId() {
+          return objectId_;
+        }
+        /**
+         * <code>uint32 object_id = 1;</code>
+         * @param value The objectId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setObjectId(int value) {
+
+          objectId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 object_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearObjectId() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          objectId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int finishTime_ ;
+        /**
+         * <code>uint32 finish_time = 2;</code>
+         * @return The finishTime.
+         */
+        @java.lang.Override
+        public int getFinishTime() {
+          return finishTime_;
+        }
+        /**
+         * <code>uint32 finish_time = 2;</code>
+         * @param value The finishTime to set.
+         * @return This builder for chaining.
+         */
+        public Builder setFinishTime(int value) {
+
+          finishTime_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 finish_time = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearFinishTime() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          finishTime_ = 0;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_PhotoUnderseaDetailInfo.ObjectInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_PhotoUnderseaDetailInfo.ObjectInfoEntry)
+      private static final emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<ObjectInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<ObjectInfoEntry>() {
+        @java.lang.Override
+        public ObjectInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<ObjectInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<ObjectInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH> levelInfoList_;
+    private java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry> levelInfoList_;
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH> getLevelInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKHOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH getLevelInfoList(int index) {
+    public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKHOrBuilder getLevelInfoListOrBuilder(
+    public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
     }
 
     public static final int OBJECT_INFO_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE> objectInfoList_;
+    private java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry> objectInfoList_;
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE> getObjectInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry> getObjectInfoListList() {
       return objectInfoList_;
     }
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHEOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder> 
         getObjectInfoListOrBuilderList() {
       return objectInfoList_;
     }
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
     @java.lang.Override
     public int getObjectInfoListCount() {
       return objectInfoList_.size();
     }
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE getObjectInfoList(int index) {
+    public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry getObjectInfoList(int index) {
       return objectInfoList_.get(index);
     }
     /**
-     * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+     * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHEOrBuilder getObjectInfoListOrBuilder(
+    public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder getObjectInfoListOrBuilder(
         int index) {
       return objectInfoList_.get(index);
     }
@@ -584,9 +1611,9 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH m =
+                emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.parser(),
+                        emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.parser(),
                         extensionRegistry);
                 if (levelInfoListBuilder_ == null) {
                   ensureLevelInfoListIsMutable();
@@ -597,9 +1624,9 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
                 break;
               } // case 10
               case 18: {
-                emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE m =
+                emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.parser(),
+                        emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.parser(),
                         extensionRegistry);
                 if (objectInfoListBuilder_ == null) {
                   ensureObjectInfoListIsMutable();
@@ -626,22 +1653,22 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH> levelInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH>(levelInfoList_);
+          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry>(levelInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKHOrBuilder> levelInfoListBuilder_;
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH> getLevelInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelInfoList_);
         } else {
@@ -649,7 +1676,7 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -659,9 +1686,9 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH getLevelInfoList(int index) {
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);
         } else {
@@ -669,10 +1696,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH value) {
+          int index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -684,10 +1711,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.set(index, builderForValue.build());
@@ -698,9 +1725,9 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public Builder addLevelInfoList(emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH value) {
+      public Builder addLevelInfoList(emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -712,10 +1739,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH value) {
+          int index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -727,10 +1754,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder builderForValue) {
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(builderForValue.build());
@@ -741,10 +1768,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(index, builderForValue.build());
@@ -755,10 +1782,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addAllLevelInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry> values) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -770,7 +1797,7 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -783,7 +1810,7 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -796,16 +1823,16 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder getLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKHOrBuilder getLevelInfoListOrBuilder(
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
           int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);  } else {
@@ -813,9 +1840,9 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKHOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder> 
            getLevelInfoListOrBuilderList() {
         if (levelInfoListBuilder_ != null) {
           return levelInfoListBuilder_.getMessageOrBuilderList();
@@ -824,33 +1851,33 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder addLevelInfoListBuilder() {
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.getDefaultInstance());
+            emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder addLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.getDefaultInstance());
+            index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .BKGHEPDLIKH level_info_list = 1;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder> 
            getLevelInfoListBuilderList() {
         return internalGetLevelInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKHOrBuilder> 
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder> 
           internalGetLevelInfoListFieldBuilder() {
         if (levelInfoListBuilder_ == null) {
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKH.Builder, emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.BKGHEPDLIKHOrBuilder>(
+              emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.LevelInfoEntryOrBuilder>(
                   levelInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -860,22 +1887,22 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return levelInfoListBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE> objectInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry> objectInfoList_ =
         java.util.Collections.emptyList();
       private void ensureObjectInfoListIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          objectInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE>(objectInfoList_);
+          objectInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry>(objectInfoList_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHEOrBuilder> objectInfoListBuilder_;
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder> objectInfoListBuilder_;
 
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE> getObjectInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry> getObjectInfoListList() {
         if (objectInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(objectInfoList_);
         } else {
@@ -883,7 +1910,7 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
       public int getObjectInfoListCount() {
         if (objectInfoListBuilder_ == null) {
@@ -893,9 +1920,9 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE getObjectInfoList(int index) {
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry getObjectInfoList(int index) {
         if (objectInfoListBuilder_ == null) {
           return objectInfoList_.get(index);
         } else {
@@ -903,10 +1930,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
       public Builder setObjectInfoList(
-          int index, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE value) {
+          int index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry value) {
         if (objectInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureObjectInfoListIsMutable();
@@ -918,10 +1945,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
       public Builder setObjectInfoList(
-          int index, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder builderForValue) {
         if (objectInfoListBuilder_ == null) {
           ensureObjectInfoListIsMutable();
           objectInfoList_.set(index, builderForValue.build());
@@ -932,9 +1959,9 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
-      public Builder addObjectInfoList(emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE value) {
+      public Builder addObjectInfoList(emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry value) {
         if (objectInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureObjectInfoListIsMutable();
@@ -946,10 +1973,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
       public Builder addObjectInfoList(
-          int index, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE value) {
+          int index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry value) {
         if (objectInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureObjectInfoListIsMutable();
@@ -961,10 +1988,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
       public Builder addObjectInfoList(
-          emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder builderForValue) {
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder builderForValue) {
         if (objectInfoListBuilder_ == null) {
           ensureObjectInfoListIsMutable();
           objectInfoList_.add(builderForValue.build());
@@ -975,10 +2002,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
       public Builder addObjectInfoList(
-          int index, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder builderForValue) {
         if (objectInfoListBuilder_ == null) {
           ensureObjectInfoListIsMutable();
           objectInfoList_.add(index, builderForValue.build());
@@ -989,10 +2016,10 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
       public Builder addAllObjectInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry> values) {
         if (objectInfoListBuilder_ == null) {
           ensureObjectInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1004,7 +2031,7 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
       public Builder clearObjectInfoList() {
         if (objectInfoListBuilder_ == null) {
@@ -1017,7 +2044,7 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
       public Builder removeObjectInfoList(int index) {
         if (objectInfoListBuilder_ == null) {
@@ -1030,16 +2057,16 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder getObjectInfoListBuilder(
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder getObjectInfoListBuilder(
           int index) {
         return internalGetObjectInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHEOrBuilder getObjectInfoListOrBuilder(
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder getObjectInfoListOrBuilder(
           int index) {
         if (objectInfoListBuilder_ == null) {
           return objectInfoList_.get(index);  } else {
@@ -1047,9 +2074,9 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHEOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder> 
            getObjectInfoListOrBuilderList() {
         if (objectInfoListBuilder_ != null) {
           return objectInfoListBuilder_.getMessageOrBuilderList();
@@ -1058,33 +2085,33 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder addObjectInfoListBuilder() {
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder addObjectInfoListBuilder() {
         return internalGetObjectInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.getDefaultInstance());
+            emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder addObjectInfoListBuilder(
+      public emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder addObjectInfoListBuilder(
           int index) {
         return internalGetObjectInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.getDefaultInstance());
+            index, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .FPKKPDDNKHE object_info_list = 2;</code>
+       * <code>repeated ._PhotoUnderseaDetailInfo.ObjectInfoEntry object_info_list = 2;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder> 
            getObjectInfoListBuilderList() {
         return internalGetObjectInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHEOrBuilder> 
+          emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder> 
           internalGetObjectInfoListFieldBuilder() {
         if (objectInfoListBuilder_ == null) {
           objectInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHE.Builder, emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.FPKKPDDNKHEOrBuilder>(
+              emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntry.Builder, emu.grasscutter.net.proto.PhotoUnderseaDetailInfo._PhotoUnderseaDetailInfo.ObjectInfoEntryOrBuilder>(
                   objectInfoList_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
@@ -1150,6 +2177,16 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__PhotoUnderseaDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1159,18 +2196,19 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036_PhotoUnderseaDetailInfo.proto\032\021BKGHEP" +
-      "DLIKH.proto\032\021FPKKPDDNKHE.proto\"i\n\030_Photo" +
-      "UnderseaDetailInfo\022%\n\017level_info_list\030\001 " +
-      "\003(\0132\014.BKGHEPDLIKH\022&\n\020object_info_list\030\002 " +
-      "\003(\0132\014.FPKKPDDNKHEB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\036_PhotoUnderseaDetailInfo.proto\"\222\002\n\030_Ph" +
+      "otoUnderseaDetailInfo\022A\n\017level_info_list" +
+      "\030\001 \003(\0132(._PhotoUnderseaDetailInfo.LevelI" +
+      "nfoEntry\022C\n\020object_info_list\030\002 \003(\0132)._Ph" +
+      "otoUnderseaDetailInfo.ObjectInfoEntry\0323\n" +
+      "\016LevelInfoEntry\022\020\n\010level_id\030\001 \001(\r\022\017\n\007is_" +
+      "open\030\002 \001(\010\0329\n\017ObjectInfoEntry\022\021\n\tobject_" +
+      "id\030\001 \001(\r\022\023\n\013finish_time\030\002 \001(\rB\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.getDescriptor(),
         });
     internal_static__PhotoUnderseaDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -1178,9 +2216,19 @@ public final class PhotoUnderseaDetailInfo extends com.google.protobuf.Generated
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PhotoUnderseaDetailInfo_descriptor,
         new java.lang.String[] { "LevelInfoList", "ObjectInfoList", });
+    internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_descriptor =
+      internal_static__PhotoUnderseaDetailInfo_descriptor.getNestedType(0);
+    internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__PhotoUnderseaDetailInfo_LevelInfoEntry_descriptor,
+        new java.lang.String[] { "LevelId", "IsOpen", });
+    internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_descriptor =
+      internal_static__PhotoUnderseaDetailInfo_descriptor.getNestedType(1);
+    internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__PhotoUnderseaDetailInfo_ObjectInfoEntry_descriptor,
+        new java.lang.String[] { "ObjectId", "FinishTime", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.BKGHEPDLIKHOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.FPKKPDDNKHEOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

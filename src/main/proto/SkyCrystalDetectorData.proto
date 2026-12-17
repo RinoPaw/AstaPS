@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message SkyCrystalDetectorData {
-  Vector hint_center_pos = 6;
-  uint32 group_id = 5;
-  bool is_hint_valid = 3;
-  uint32 config_id = 1;
+  uint32 group_id = 1;
+  Vector hint_center_pos = 11;
+  bool is_hint_valid = 12;
+  uint32 config_id = 15;
 }

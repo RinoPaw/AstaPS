@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28216
 message SceneTimeNotify {
-  uint64 scene_time = 10;
-  uint32 scene_id = 2;
-  bool is_paused = 13;
+  uint64 scene_time = 9;
+  bool is_paused = 10;
+  uint32 scene_id = 11;
 }

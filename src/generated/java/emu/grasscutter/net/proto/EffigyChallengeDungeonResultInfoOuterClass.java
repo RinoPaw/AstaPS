@@ -31,22 +31,10 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 challenge_score = 3;</code>
-     * @return The challengeScore.
-     */
-    int getChallengeScore();
-
-    /**
      * <code>uint32 challenge_id = 1;</code>
      * @return The challengeId.
      */
     int getChallengeId();
-
-    /**
-     * <code>bool is_in_time_limit = 5;</code>
-     * @return The isInTimeLimit.
-     */
-    boolean getIsInTimeLimit();
 
     /**
      * <code>bool is_success = 2;</code>
@@ -55,10 +43,22 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
     boolean getIsSuccess();
 
     /**
+     * <code>uint32 challenge_score = 3;</code>
+     * @return The challengeScore.
+     */
+    int getChallengeScore();
+
+    /**
      * <code>uint32 challenge_max_score = 4;</code>
      * @return The challengeMaxScore.
      */
     int getChallengeMaxScore();
+
+    /**
+     * <code>bool is_in_time_limit = 5;</code>
+     * @return The isInTimeLimit.
+     */
+    boolean getIsInTimeLimit();
   }
   /**
    * Protobuf type {@code EffigyChallengeDungeonResultInfo}
@@ -102,17 +102,6 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
               emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.class, emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.Builder.class);
     }
 
-    public static final int CHALLENGE_SCORE_FIELD_NUMBER = 3;
-    private int challengeScore_ = 0;
-    /**
-     * <code>uint32 challenge_score = 3;</code>
-     * @return The challengeScore.
-     */
-    @java.lang.Override
-    public int getChallengeScore() {
-      return challengeScore_;
-    }
-
     public static final int CHALLENGE_ID_FIELD_NUMBER = 1;
     private int challengeId_ = 0;
     /**
@@ -122,17 +111,6 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
     @java.lang.Override
     public int getChallengeId() {
       return challengeId_;
-    }
-
-    public static final int IS_IN_TIME_LIMIT_FIELD_NUMBER = 5;
-    private boolean isInTimeLimit_ = false;
-    /**
-     * <code>bool is_in_time_limit = 5;</code>
-     * @return The isInTimeLimit.
-     */
-    @java.lang.Override
-    public boolean getIsInTimeLimit() {
-      return isInTimeLimit_;
     }
 
     public static final int IS_SUCCESS_FIELD_NUMBER = 2;
@@ -146,6 +124,17 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       return isSuccess_;
     }
 
+    public static final int CHALLENGE_SCORE_FIELD_NUMBER = 3;
+    private int challengeScore_ = 0;
+    /**
+     * <code>uint32 challenge_score = 3;</code>
+     * @return The challengeScore.
+     */
+    @java.lang.Override
+    public int getChallengeScore() {
+      return challengeScore_;
+    }
+
     public static final int CHALLENGE_MAX_SCORE_FIELD_NUMBER = 4;
     private int challengeMaxScore_ = 0;
     /**
@@ -155,6 +144,17 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
     @java.lang.Override
     public int getChallengeMaxScore() {
       return challengeMaxScore_;
+    }
+
+    public static final int IS_IN_TIME_LIMIT_FIELD_NUMBER = 5;
+    private boolean isInTimeLimit_ = false;
+    /**
+     * <code>bool is_in_time_limit = 5;</code>
+     * @return The isInTimeLimit.
+     */
+    @java.lang.Override
+    public boolean getIsInTimeLimit() {
+      return isInTimeLimit_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -234,16 +234,16 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       }
       emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo other = (emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo) obj;
 
-      if (getChallengeScore()
-          != other.getChallengeScore()) return false;
       if (getChallengeId()
           != other.getChallengeId()) return false;
-      if (getIsInTimeLimit()
-          != other.getIsInTimeLimit()) return false;
       if (getIsSuccess()
           != other.getIsSuccess()) return false;
+      if (getChallengeScore()
+          != other.getChallengeScore()) return false;
       if (getChallengeMaxScore()
           != other.getChallengeMaxScore()) return false;
+      if (getIsInTimeLimit()
+          != other.getIsInTimeLimit()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,18 +255,18 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CHALLENGE_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getChallengeScore();
       hash = (37 * hash) + CHALLENGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getChallengeId();
-      hash = (37 * hash) + IS_IN_TIME_LIMIT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsInTimeLimit());
       hash = (37 * hash) + IS_SUCCESS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsSuccess());
+      hash = (37 * hash) + CHALLENGE_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getChallengeScore();
       hash = (37 * hash) + CHALLENGE_MAX_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getChallengeMaxScore();
+      hash = (37 * hash) + IS_IN_TIME_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsInTimeLimit());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -398,11 +398,11 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        challengeScore_ = 0;
         challengeId_ = 0;
-        isInTimeLimit_ = false;
         isSuccess_ = false;
+        challengeScore_ = 0;
         challengeMaxScore_ = 0;
+        isInTimeLimit_ = false;
         return this;
       }
 
@@ -437,19 +437,19 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       private void buildPartial0(emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.challengeScore_ = challengeScore_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.challengeId_ = challengeId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isInTimeLimit_ = isInTimeLimit_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isSuccess_ = isSuccess_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.challengeScore_ = challengeScore_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.challengeMaxScore_ = challengeMaxScore_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.isInTimeLimit_ = isInTimeLimit_;
         }
       }
 
@@ -465,20 +465,20 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo other) {
         if (other == emu.grasscutter.net.proto.EffigyChallengeDungeonResultInfoOuterClass.EffigyChallengeDungeonResultInfo.getDefaultInstance()) return this;
-        if (other.getChallengeScore() != 0) {
-          setChallengeScore(other.getChallengeScore());
-        }
         if (other.getChallengeId() != 0) {
           setChallengeId(other.getChallengeId());
-        }
-        if (other.getIsInTimeLimit() != false) {
-          setIsInTimeLimit(other.getIsInTimeLimit());
         }
         if (other.getIsSuccess() != false) {
           setIsSuccess(other.getIsSuccess());
         }
+        if (other.getChallengeScore() != 0) {
+          setChallengeScore(other.getChallengeScore());
+        }
         if (other.getChallengeMaxScore() != 0) {
           setChallengeMaxScore(other.getChallengeMaxScore());
+        }
+        if (other.getIsInTimeLimit() != false) {
+          setIsInTimeLimit(other.getIsInTimeLimit());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -506,27 +506,27 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
                 break;
               case 8: {
                 challengeId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isSuccess_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 challengeScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 challengeMaxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 isInTimeLimit_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -546,38 +546,6 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       }
       private int bitField0_;
 
-      private int challengeScore_ ;
-      /**
-       * <code>uint32 challenge_score = 3;</code>
-       * @return The challengeScore.
-       */
-      @java.lang.Override
-      public int getChallengeScore() {
-        return challengeScore_;
-      }
-      /**
-       * <code>uint32 challenge_score = 3;</code>
-       * @param value The challengeScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChallengeScore(int value) {
-
-        challengeScore_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 challenge_score = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChallengeScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        challengeScore_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int challengeId_ ;
       /**
        * <code>uint32 challenge_id = 1;</code>
@@ -595,7 +563,7 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       public Builder setChallengeId(int value) {
 
         challengeId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -604,40 +572,8 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearChallengeId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         challengeId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isInTimeLimit_ ;
-      /**
-       * <code>bool is_in_time_limit = 5;</code>
-       * @return The isInTimeLimit.
-       */
-      @java.lang.Override
-      public boolean getIsInTimeLimit() {
-        return isInTimeLimit_;
-      }
-      /**
-       * <code>bool is_in_time_limit = 5;</code>
-       * @param value The isInTimeLimit to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsInTimeLimit(boolean value) {
-
-        isInTimeLimit_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_in_time_limit = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsInTimeLimit() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isInTimeLimit_ = false;
         onChanged();
         return this;
       }
@@ -659,7 +595,7 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       public Builder setIsSuccess(boolean value) {
 
         isSuccess_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -668,8 +604,40 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearIsSuccess() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isSuccess_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int challengeScore_ ;
+      /**
+       * <code>uint32 challenge_score = 3;</code>
+       * @return The challengeScore.
+       */
+      @java.lang.Override
+      public int getChallengeScore() {
+        return challengeScore_;
+      }
+      /**
+       * <code>uint32 challenge_score = 3;</code>
+       * @param value The challengeScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChallengeScore(int value) {
+
+        challengeScore_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 challenge_score = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChallengeScore() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        challengeScore_ = 0;
         onChanged();
         return this;
       }
@@ -691,7 +659,7 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
       public Builder setChallengeMaxScore(int value) {
 
         challengeMaxScore_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -700,8 +668,40 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
        * @return This builder for chaining.
        */
       public Builder clearChallengeMaxScore() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         challengeMaxScore_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isInTimeLimit_ ;
+      /**
+       * <code>bool is_in_time_limit = 5;</code>
+       * @return The isInTimeLimit.
+       */
+      @java.lang.Override
+      public boolean getIsInTimeLimit() {
+        return isInTimeLimit_;
+      }
+      /**
+       * <code>bool is_in_time_limit = 5;</code>
+       * @param value The isInTimeLimit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsInTimeLimit(boolean value) {
+
+        isInTimeLimit_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_in_time_limit = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsInTimeLimit() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        isInTimeLimit_ = false;
         onChanged();
         return this;
       }
@@ -772,10 +772,10 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
   static {
     java.lang.String[] descriptorData = {
       "\n&EffigyChallengeDungeonResultInfo.proto" +
-      "\"\234\001\n EffigyChallengeDungeonResultInfo\022\027\n" +
-      "\017challenge_score\030\003 \001(\r\022\024\n\014challenge_id\030\001" +
-      " \001(\r\022\030\n\020is_in_time_limit\030\005 \001(\010\022\022\n\nis_suc" +
-      "cess\030\002 \001(\010\022\033\n\023challenge_max_score\030\004 \001(\rB" +
+      "\"\234\001\n EffigyChallengeDungeonResultInfo\022\024\n" +
+      "\014challenge_id\030\001 \001(\r\022\022\n\nis_success\030\002 \001(\010\022" +
+      "\027\n\017challenge_score\030\003 \001(\r\022\033\n\023challenge_ma" +
+      "x_score\030\004 \001(\r\022\030\n\020is_in_time_limit\030\005 \001(\010B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -787,7 +787,7 @@ public final class EffigyChallengeDungeonResultInfoOuterClass extends com.google
     internal_static_EffigyChallengeDungeonResultInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EffigyChallengeDungeonResultInfo_descriptor,
-        new java.lang.String[] { "ChallengeScore", "ChallengeId", "IsInTimeLimit", "IsSuccess", "ChallengeMaxScore", });
+        new java.lang.String[] { "ChallengeId", "IsSuccess", "ChallengeScore", "ChallengeMaxScore", "IsInTimeLimit", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

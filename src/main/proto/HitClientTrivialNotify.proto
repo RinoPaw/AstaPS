@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+// CmdId: 21431
+message HitClientTrivialNotify {
+  uint32 owner_entity_id = 6;
+  Vector position = 10;
+}

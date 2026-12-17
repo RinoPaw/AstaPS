@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FDMNBEOHOIM.proto";
+import "GCFPHAMMCCM.proto";
+
+message BeyondLocalUiTextContentSegmentData {
+  message CustomValueString {
+    FDMNBEOHOIM custom_value_pair = 501;
+  }
+  message EquipAffixString {
+    int32 affix_value_type = 501;
+    uint32 affix_id = 502;
+  }
+  message PropertyString {
+    int32 property_type = 501;
+    uint32 target_runtime_id = 502;
+  }
+  int32 JCIKFLLAGCK = 501;
+  string edit_string = 502;
+  int32 start_index = 503;
+  oneof detail {
+    BeyondLocalUiTextContentSegmentData.CustomValueString custom_value_string = 11;
+    GCFPHAMMCCM normal_string = 12;
+    BeyondLocalUiTextContentSegmentData.PropertyString property_string = 13;
+    BeyondLocalUiTextContentSegmentData.EquipAffixString equip_affix_string = 14;
+  }
+}

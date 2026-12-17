@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BAGPLBGBBAH.proto";
+import "PMMNOMBAHKM.proto";
+
+message EOGIEJNGBII {
+  string category_name = 1;
+  uint32 NBBGLPHPMBN = 2;
+  uint32 AAMJADIKJDE = 3;
+  repeated EOGIEJNGBII CJOMKDJDPAA = 4;
+  repeated PMMNOMBAHKM CDEMJIFDCBM = 5;
+  repeated BAGPLBGBBAH tag_list = 6;
+}

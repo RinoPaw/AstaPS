@@ -4,6 +4,7 @@ import emu.grasscutter.*;
 import emu.grasscutter.utils.JsonUtils;
 import it.unimi.dsi.fastutil.ints.*;
 import java.io.*;
+import java.lang.reflect.Modifier;
 import java.util.*;
 import java.util.stream.Collectors;
 
@@ -23,20 +24,24 @@ public class PacketOpcodesUtils {
                     PacketOpcodes.PlayerSetPauseReq,
                     PacketOpcodes.PlayerSetPauseRsp,
                     PacketOpcodes.UnionCmdNotify);
-    private static final Int2ObjectMap<String> opcodeMap;
+    private static final Int2ObjectMap<String> opcodeMap = new Int2ObjectOpenHashMap<>();
+    private static final Map<String, Integer> nameMap = new TreeMap<>(String.CASE_INSENSITIVE_ORDER);
 
     static {
-        opcodeMap = new Int2ObjectOpenHashMap<>();
-
-        var fields = PacketOpcodes.class.getFields();
-        for (var f : fields) {
-            if (f.getType().equals(int.class)) {
-                try {
-                    opcodeMap.put(f.getInt(null), f.getName());
-                } catch (Exception exception) {
-                    exception.printStackTrace();
+        try {
+            for (var field : PacketOpcodes.class.getFields()) {
+                if (field.getType() != int.class || !Modifier.isStatic(field.getModifiers())) continue;
+                int opcode = field.getInt(null);
+                if (opcode <= 0) continue;
+                String name = field.getName();
+                String previous = opcodeMap.put(opcode, name);
+                if (previous != null) {
+                    throw new IllegalStateException("Duplicate CmdId " + opcode + " for " + previous + " and " + name);
                 }
+                nameMap.put(name, opcode);
             }
+        } catch (IllegalAccessException exception) {
+            throw new ExceptionInInitializerError(exception);
         }
     }
 
@@ -46,11 +51,20 @@ public class PacketOpcodesUtils {
     }
 
     public static int getOpcode(String name) {
-        return opcodeMap.int2ObjectEntrySet().stream()
-                .filter(entry -> entry.getValue().equalsIgnoreCase(name))
-                .mapToInt(Int2ObjectMap.Entry::getIntKey)
-                .findFirst()
-                .orElse(-1);
+        if (name == null || name.isBlank()) return -1;
+        return nameMap.getOrDefault(name, -1);
+    }
+
+    /** protoc drops a leading underscore when deriving a Java file name. */
+    static Class<?> loadProtocolClass(String name, boolean message) throws ClassNotFoundException {
+        String suffix = message ? "$" + name : "";
+        String prefix = "emu.grasscutter.net.proto.";
+        try {
+            return Class.forName(prefix + name + "OuterClass" + suffix);
+        } catch (ClassNotFoundException missing) {
+            if (!name.startsWith("_")) throw missing;
+            return Class.forName(prefix + name.substring(1) + suffix);
+        }
     }
 
     public static void dumpPacketIds() {

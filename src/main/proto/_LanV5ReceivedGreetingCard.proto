@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanV5ReceivedGreetingCardOuterClass";
+
+import "ProfilePicture.proto";
+
+message _LanV5ReceivedGreetingCard {
+  uint32 timestamp = 1;
+  uint32 uid = 2;
+  string remark_name = 4;
+  string KOBHIDEIODK = 6;
+  string nickname = 7;
+  ProfilePicture profile_picture = 8;
+  uint32 pic_id = 11;
+  uint32 OECGEFBHBJO = 13;
+  uint32 GCALCBIEFIP = 14;
+}

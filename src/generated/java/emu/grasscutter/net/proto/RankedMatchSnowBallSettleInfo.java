@@ -31,36 +31,36 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 item_num = 10;</code>
-     * @return The itemNum.
-     */
-    int getItemNum();
-
-    /**
-     * <code>bool is_new_record = 8;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
-
-    /**
-     * <code>.GalleryStopReason reason = 5;</code>
-     * @return The enum numeric value on the wire for reason.
-     */
-    int getReasonValue();
-    /**
-     * <code>.GalleryStopReason reason = 5;</code>
-     * @return The reason.
-     */
-    emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
-
-    /**
      * <code>uint32 score = 3;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 item_num = 4;</code>
+     * @return The itemNum.
+     */
+    int getItemNum();
+
+    /**
+     * <code>bool is_new_record = 7;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
+
+    /**
+     * <code>.GalleryStopReason reason = 8;</code>
+     * @return The enum numeric value on the wire for reason.
+     */
+    int getReasonValue();
+    /**
+     * <code>.GalleryStopReason reason = 8;</code>
+     * @return The reason.
+     */
+    emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
+
+    /**
+     * <code>uint32 level_id = 13;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -108,46 +108,6 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.RankedMatchSnowBallSettleInfo._RankedMatchSnowBallSettleInfo.class, emu.grasscutter.net.proto.RankedMatchSnowBallSettleInfo._RankedMatchSnowBallSettleInfo.Builder.class);
     }
 
-    public static final int ITEM_NUM_FIELD_NUMBER = 10;
-    private int itemNum_ = 0;
-    /**
-     * <code>uint32 item_num = 10;</code>
-     * @return The itemNum.
-     */
-    @java.lang.Override
-    public int getItemNum() {
-      return itemNum_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 8;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
-    }
-
-    public static final int REASON_FIELD_NUMBER = 5;
-    private int reason_ = 0;
-    /**
-     * <code>.GalleryStopReason reason = 5;</code>
-     * @return The enum numeric value on the wire for reason.
-     */
-    @java.lang.Override public int getReasonValue() {
-      return reason_;
-    }
-    /**
-     * <code>.GalleryStopReason reason = 5;</code>
-     * @return The reason.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
-      emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason result = emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.forNumber(reason_);
-      return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
-    }
-
     public static final int SCORE_FIELD_NUMBER = 3;
     private int score_ = 0;
     /**
@@ -159,10 +119,50 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
       return score_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 2;
+    public static final int ITEM_NUM_FIELD_NUMBER = 4;
+    private int itemNum_ = 0;
+    /**
+     * <code>uint32 item_num = 4;</code>
+     * @return The itemNum.
+     */
+    @java.lang.Override
+    public int getItemNum() {
+      return itemNum_;
+    }
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 7;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
+    }
+
+    public static final int REASON_FIELD_NUMBER = 8;
+    private int reason_ = 0;
+    /**
+     * <code>.GalleryStopReason reason = 8;</code>
+     * @return The enum numeric value on the wire for reason.
+     */
+    @java.lang.Override public int getReasonValue() {
+      return reason_;
+    }
+    /**
+     * <code>.GalleryStopReason reason = 8;</code>
+     * @return The reason.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
+      emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason result = emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.forNumber(reason_);
+      return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 13;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 13;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -184,44 +184,44 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (levelId_ != 0) {
-        output.writeUInt32(2, levelId_);
-      }
       if (score_ != 0) {
         output.writeUInt32(3, score_);
       }
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
-        output.writeEnum(5, reason_);
+      if (itemNum_ != 0) {
+        output.writeUInt32(4, itemNum_);
       }
       if (isNewRecord_ != false) {
-        output.writeBool(8, isNewRecord_);
+        output.writeBool(7, isNewRecord_);
       }
-      if (itemNum_ != 0) {
-        output.writeUInt32(10, itemNum_);
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
+        output.writeEnum(8, reason_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(13, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, levelId_);
-      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, score_);
       }
-      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
+      if (itemNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, reason_);
+          .computeUInt32Size(4, itemNum_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isNewRecord_);
+          .computeBoolSize(7, isNewRecord_);
       }
-      if (itemNum_ != 0) {
+      if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, itemNum_);
+          .computeEnumSize(8, reason_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, levelId_);
       }
       return size;
     }
@@ -247,13 +247,13 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.RankedMatchSnowBallSettleInfo._RankedMatchSnowBallSettleInfo other = (emu.grasscutter.net.proto.RankedMatchSnowBallSettleInfo._RankedMatchSnowBallSettleInfo) obj;
 
+      if (getScore()
+          != other.getScore()) return false;
       if (getItemNum()
           != other.getItemNum()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
       if (reason_ != other.reason_) return false;
-      if (getScore()
-          != other.getScore()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -267,6 +267,8 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
       hash = (37 * hash) + ITEM_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getItemNum();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
@@ -274,8 +276,6 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
           getIsNewRecord());
       hash = (37 * hash) + REASON_FIELD_NUMBER;
       hash = (53 * hash) + reason_;
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -409,10 +409,10 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        score_ = 0;
         itemNum_ = 0;
         isNewRecord_ = false;
         reason_ = 0;
-        score_ = 0;
         levelId_ = 0;
         return this;
       }
@@ -448,16 +448,16 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.RankedMatchSnowBallSettleInfo._RankedMatchSnowBallSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.itemNum_ = itemNum_;
+          result.score_ = score_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+          result.itemNum_ = itemNum_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.reason_ = reason_;
+          result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.score_ = score_;
+          result.reason_ = reason_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.levelId_ = levelId_;
@@ -476,6 +476,9 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RankedMatchSnowBallSettleInfo._RankedMatchSnowBallSettleInfo other) {
         if (other == emu.grasscutter.net.proto.RankedMatchSnowBallSettleInfo._RankedMatchSnowBallSettleInfo.getDefaultInstance()) return this;
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
+        }
         if (other.getItemNum() != 0) {
           setItemNum(other.getItemNum());
         }
@@ -484,9 +487,6 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
         }
         if (other.reason_ != 0) {
           setReasonValue(other.getReasonValue());
-        }
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
         }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
@@ -515,31 +515,31 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 24: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 24
+              case 32: {
+                itemNum_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 56: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
+              case 64: {
+                reason_ = input.readEnum();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 64
+              case 104: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 16
-              case 24: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 40: {
-                reason_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 64: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 80: {
-                itemNum_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 80
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -556,122 +556,6 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
         return this;
       }
       private int bitField0_;
-
-      private int itemNum_ ;
-      /**
-       * <code>uint32 item_num = 10;</code>
-       * @return The itemNum.
-       */
-      @java.lang.Override
-      public int getItemNum() {
-        return itemNum_;
-      }
-      /**
-       * <code>uint32 item_num = 10;</code>
-       * @param value The itemNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setItemNum(int value) {
-
-        itemNum_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 item_num = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearItemNum() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        itemNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 8;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 8;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int reason_ = 0;
-      /**
-       * <code>.GalleryStopReason reason = 5;</code>
-       * @return The enum numeric value on the wire for reason.
-       */
-      @java.lang.Override public int getReasonValue() {
-        return reason_;
-      }
-      /**
-       * <code>.GalleryStopReason reason = 5;</code>
-       * @param value The enum numeric value on the wire for reason to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReasonValue(int value) {
-        reason_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GalleryStopReason reason = 5;</code>
-       * @return The reason.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
-        emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason result = emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.forNumber(reason_);
-        return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.GalleryStopReason reason = 5;</code>
-       * @param value The reason to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setReason(emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
-        reason_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GalleryStopReason reason = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReason() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        reason_ = 0;
-        onChanged();
-        return this;
-      }
 
       private int score_ ;
       /**
@@ -690,7 +574,7 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
       public Builder setScore(int value) {
 
         score_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -699,15 +583,131 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000001);
         score_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int itemNum_ ;
+      /**
+       * <code>uint32 item_num = 4;</code>
+       * @return The itemNum.
+       */
+      @java.lang.Override
+      public int getItemNum() {
+        return itemNum_;
+      }
+      /**
+       * <code>uint32 item_num = 4;</code>
+       * @param value The itemNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemNum(int value) {
+
+        itemNum_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 item_num = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemNum() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        itemNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 7;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 7;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int reason_ = 0;
+      /**
+       * <code>.GalleryStopReason reason = 8;</code>
+       * @return The enum numeric value on the wire for reason.
+       */
+      @java.lang.Override public int getReasonValue() {
+        return reason_;
+      }
+      /**
+       * <code>.GalleryStopReason reason = 8;</code>
+       * @param value The enum numeric value on the wire for reason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReasonValue(int value) {
+        reason_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GalleryStopReason reason = 8;</code>
+       * @return The reason.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
+        emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason result = emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.forNumber(reason_);
+        return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.GalleryStopReason reason = 8;</code>
+       * @param value The reason to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setReason(emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000008;
+        reason_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GalleryStopReason reason = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReason() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        reason_ = 0;
         onChanged();
         return this;
       }
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 13;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -715,7 +715,7 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 13;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -727,7 +727,7 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -804,10 +804,10 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n$_RankedMatchSnowBallSettleInfo.proto\032\027" +
       "GalleryStopReason.proto\"\216\001\n\036_RankedMatch" +
-      "SnowBallSettleInfo\022\020\n\010item_num\030\n \001(\r\022\025\n\r" +
-      "is_new_record\030\010 \001(\010\022\"\n\006reason\030\005 \001(\0162\022.Ga" +
-      "lleryStopReason\022\r\n\005score\030\003 \001(\r\022\020\n\010level_" +
-      "id\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "SnowBallSettleInfo\022\r\n\005score\030\003 \001(\r\022\020\n\010ite" +
+      "m_num\030\004 \001(\r\022\025\n\ris_new_record\030\007 \001(\010\022\"\n\006re" +
+      "ason\030\010 \001(\0162\022.GalleryStopReason\022\020\n\010level_" +
+      "id\030\r \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -820,7 +820,7 @@ public final class RankedMatchSnowBallSettleInfo extends com.google.protobuf.Gen
     internal_static__RankedMatchSnowBallSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__RankedMatchSnowBallSettleInfo_descriptor,
-        new java.lang.String[] { "ItemNum", "IsNewRecord", "Reason", "Score", "LevelId", });
+        new java.lang.String[] { "Score", "ItemNum", "IsNewRecord", "Reason", "LevelId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.getDescriptor();
   }

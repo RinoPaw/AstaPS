@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ObstacleInfo.proto";
+
+// CmdId: 2372
+message ObstacleModifyNotify {
+  repeated int32 NOOKEDFPNNF = 3;
+  repeated int32 remove_obstacle_ids = 4;
+  repeated int32 KHOKAAFAHPB = 6;
+  uint32 scene_id = 10;
+  repeated ObstacleInfo add_obstacles = 13;
+}

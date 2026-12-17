@@ -1,10 +1,11 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SeaLampV3CampStageInfoOuterClass";
 
 message SeaLampV3CampStageInfo {
-  bool is_open = 2;
-  bool is_finished = 4;
   uint32 stage_id = 1;
+  bool is_open = 2;
   uint32 level_id = 3;
+  bool is_finished = 4;
 }

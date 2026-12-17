@@ -31,35 +31,11 @@ public final class AvatarExpeditionGetRewardRspOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> 
-        getExpeditionRewardListList();
-    /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo getExpeditionRewardList(int index);
-    /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    int getExpeditionRewardListCount();
-    /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> 
-        getExpeditionRewardListOrBuilderList();
-    /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder getExpeditionRewardListOrBuilder(
-        int index);
-
-    /**
-     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
      */
     int getExpeditionInfoMapCount();
     /**
-     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
      */
     boolean containsExpeditionInfoMap(
         long key);
@@ -70,12 +46,12 @@ public final class AvatarExpeditionGetRewardRspOuterClass extends com.google.pro
     java.util.Map<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
     getExpeditionInfoMap();
     /**
-     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
      */
     java.util.Map<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
     getExpeditionInfoMapMap();
     /**
-     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo getExpeditionInfoMapOrDefault(
@@ -83,35 +59,63 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo ge
         /* nullable */
 emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo defaultValue);
     /**
-     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
      */
     emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo getExpeditionInfoMapOrThrow(
         long key);
 
     /**
-     * <code>repeated int32 ANAMNOCEICO = 5;</code>
-     * @return A list containing the aNAMNOCEICO.
-     */
-    java.util.List<java.lang.Integer> getANAMNOCEICOList();
-    /**
-     * <code>repeated int32 ANAMNOCEICO = 5;</code>
-     * @return The count of aNAMNOCEICO.
-     */
-    int getANAMNOCEICOCount();
-    /**
-     * <code>repeated int32 ANAMNOCEICO = 5;</code>
-     * @param index The index of the element to return.
-     * @return The aNAMNOCEICO at the given index.
-     */
-    int getANAMNOCEICO(int index);
-
-    /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     int getRetcode();
+
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> 
+        getExpeditionRewardListList();
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo getExpeditionRewardList(int index);
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    int getExpeditionRewardListCount();
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> 
+        getExpeditionRewardListOrBuilderList();
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder getExpeditionRewardListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated int32 unknown_list = 15;</code>
+     * @return A list containing the unknownList.
+     */
+    java.util.List<java.lang.Integer> getUnknownListList();
+    /**
+     * <code>repeated int32 unknown_list = 15;</code>
+     * @return The count of unknownList.
+     */
+    int getUnknownListCount();
+    /**
+     * <code>repeated int32 unknown_list = 15;</code>
+     * @param index The index of the element to return.
+     * @return The unknownList at the given index.
+     */
+    int getUnknownList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 9936
+   * </pre>
+   *
    * Protobuf type {@code AvatarExpeditionGetRewardRsp}
    */
   public static final class AvatarExpeditionGetRewardRsp extends
@@ -134,7 +138,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     }
     private AvatarExpeditionGetRewardRsp() {
       ExpeditionRewardList_ = java.util.Collections.emptyList();
-      aNAMNOCEICO_ = emptyIntList();
+      unknownList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -152,7 +156,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 9:
+        case 3:
           return internalGetExpeditionInfoMap();
         default:
           throw new RuntimeException(
@@ -167,48 +171,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
               emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp.class, emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp.Builder.class);
     }
 
-    public static final int _EXPEDITION_REWARD_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> ExpeditionRewardList_;
-    /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> getExpeditionRewardListList() {
-      return ExpeditionRewardList_;
-    }
-    /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> 
-        getExpeditionRewardListOrBuilderList() {
-      return ExpeditionRewardList_;
-    }
-    /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    @java.lang.Override
-    public int getExpeditionRewardListCount() {
-      return ExpeditionRewardList_.size();
-    }
-    /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo getExpeditionRewardList(int index) {
-      return ExpeditionRewardList_.get(index);
-    }
-    /**
-     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder getExpeditionRewardListOrBuilder(
-        int index) {
-      return ExpeditionRewardList_.get(index);
-    }
-
-    public static final int EXPEDITION_INFO_MAP_FIELD_NUMBER = 9;
+    public static final int EXPEDITION_INFO_MAP_FIELD_NUMBER = 3;
     private static final class ExpeditionInfoMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> defaultEntry =
@@ -235,7 +198,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       return internalGetExpeditionInfoMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
      */
     @java.lang.Override
     public boolean containsExpeditionInfoMap(
@@ -252,14 +215,14 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       return getExpeditionInfoMapMap();
     }
     /**
-     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> getExpeditionInfoMapMap() {
       return internalGetExpeditionInfoMap().getMap();
     }
     /**
-     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -273,7 +236,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+     * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo getExpeditionInfoMapOrThrow(
@@ -287,46 +250,87 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       return map.get(key);
     }
 
-    public static final int ANAMNOCEICO_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aNAMNOCEICO_ =
-        emptyIntList();
-    /**
-     * <code>repeated int32 ANAMNOCEICO = 5;</code>
-     * @return A list containing the aNAMNOCEICO.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getANAMNOCEICOList() {
-      return aNAMNOCEICO_;
-    }
-    /**
-     * <code>repeated int32 ANAMNOCEICO = 5;</code>
-     * @return The count of aNAMNOCEICO.
-     */
-    public int getANAMNOCEICOCount() {
-      return aNAMNOCEICO_.size();
-    }
-    /**
-     * <code>repeated int32 ANAMNOCEICO = 5;</code>
-     * @param index The index of the element to return.
-     * @return The aNAMNOCEICO at the given index.
-     */
-    public int getANAMNOCEICO(int index) {
-      return aNAMNOCEICO_.getInt(index);
-    }
-    private int aNAMNOCEICOMemoizedSerializedSize = -1;
-
-    public static final int RETCODE_FIELD_NUMBER = 11;
+    public static final int RETCODE_FIELD_NUMBER = 4;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 11;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
     }
+
+    public static final int _EXPEDITION_REWARD_LIST_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> ExpeditionRewardList_;
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> getExpeditionRewardListList() {
+      return ExpeditionRewardList_;
+    }
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> 
+        getExpeditionRewardListOrBuilderList() {
+      return ExpeditionRewardList_;
+    }
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    @java.lang.Override
+    public int getExpeditionRewardListCount() {
+      return ExpeditionRewardList_.size();
+    }
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo getExpeditionRewardList(int index) {
+      return ExpeditionRewardList_.get(index);
+    }
+    /**
+     * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder getExpeditionRewardListOrBuilder(
+        int index) {
+      return ExpeditionRewardList_.get(index);
+    }
+
+    public static final int UNKNOWN_LIST_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList unknownList_ =
+        emptyIntList();
+    /**
+     * <code>repeated int32 unknown_list = 15;</code>
+     * @return A list containing the unknownList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getUnknownListList() {
+      return unknownList_;
+    }
+    /**
+     * <code>repeated int32 unknown_list = 15;</code>
+     * @return The count of unknownList.
+     */
+    public int getUnknownListCount() {
+      return unknownList_.size();
+    }
+    /**
+     * <code>repeated int32 unknown_list = 15;</code>
+     * @param index The index of the element to return.
+     * @return The unknownList at the given index.
+     */
+    public int getUnknownList(int index) {
+      return unknownList_.getInt(index);
+    }
+    private int unknownListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -343,43 +347,29 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getANAMNOCEICOList().size() > 0) {
-        output.writeUInt32NoTag(42);
-        output.writeUInt32NoTag(aNAMNOCEICOMemoizedSerializedSize);
-      }
-      for (int i = 0; i < aNAMNOCEICO_.size(); i++) {
-        output.writeInt32NoTag(aNAMNOCEICO_.getInt(i));
-      }
       com.google.protobuf.GeneratedMessage
         .serializeLongMapTo(
           output,
           internalGetExpeditionInfoMap(),
           ExpeditionInfoMapDefaultEntryHolder.defaultEntry,
-          9);
+          3);
       if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
+        output.writeInt32(4, retcode_);
       }
       for (int i = 0; i < ExpeditionRewardList_.size(); i++) {
-        output.writeMessage(14, ExpeditionRewardList_.get(i));
+        output.writeMessage(11, ExpeditionRewardList_.get(i));
+      }
+      if (getUnknownListList().size() > 0) {
+        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(unknownListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < unknownList_.size(); i++) {
+        output.writeInt32NoTag(unknownList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < aNAMNOCEICO_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeInt32SizeNoTag(aNAMNOCEICO_.getInt(i));
-        }
-        size += dataSize;
-        if (!getANAMNOCEICOList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        aNAMNOCEICOMemoizedSerializedSize = dataSize;
-      }
       for (java.util.Map.Entry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> entry
            : internalGetExpeditionInfoMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
@@ -388,11 +378,11 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(9, expeditionInfoMap__);
+            .computeMessageSize(3, expeditionInfoMap__);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
+          .computeInt32Size(4, retcode_);
       }
 
           {
@@ -403,6 +393,20 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
             }
             size += 1 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < unknownList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeInt32SizeNoTag(unknownList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getUnknownListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        unknownListMemoizedSerializedSize = dataSize;
+      }
       return size;
     }
     @java.lang.Override
@@ -427,14 +431,14 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       }
       emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp other = (emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp) obj;
 
-      if (!getExpeditionRewardListList()
-          .equals(other.getExpeditionRewardListList())) return false;
       if (!internalGetExpeditionInfoMap().equals(
           other.internalGetExpeditionInfoMap())) return false;
-      if (!getANAMNOCEICOList()
-          .equals(other.getANAMNOCEICOList())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getExpeditionRewardListList()
+          .equals(other.getExpeditionRewardListList())) return false;
+      if (!getUnknownListList()
+          .equals(other.getUnknownListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -446,20 +450,20 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getExpeditionRewardListCount() > 0) {
-        hash = (37 * hash) + _EXPEDITION_REWARD_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getExpeditionRewardListList().hashCode();
-      }
       if (!internalGetExpeditionInfoMap().getMap().isEmpty()) {
         hash = (37 * hash) + EXPEDITION_INFO_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetExpeditionInfoMap().hashCode();
       }
-      if (getANAMNOCEICOCount() > 0) {
-        hash = (37 * hash) + ANAMNOCEICO_FIELD_NUMBER;
-        hash = (53 * hash) + getANAMNOCEICOList().hashCode();
-      }
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      if (getExpeditionRewardListCount() > 0) {
+        hash = (37 * hash) + _EXPEDITION_REWARD_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getExpeditionRewardListList().hashCode();
+      }
+      if (getUnknownListCount() > 0) {
+        hash = (37 * hash) + UNKNOWN_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnknownListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -558,6 +562,10 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9936
+     * </pre>
+     *
      * Protobuf type {@code AvatarExpeditionGetRewardRsp}
      */
     public static final class Builder extends
@@ -573,7 +581,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 9:
+          case 3:
             return internalGetExpeditionInfoMap();
           default:
             throw new RuntimeException(
@@ -584,7 +592,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 9:
+          case 3:
             return internalGetMutableExpeditionInfoMap();
           default:
             throw new RuntimeException(
@@ -613,16 +621,16 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        internalGetMutableExpeditionInfoMap().clear();
+        retcode_ = 0;
         if (ExpeditionRewardListBuilder_ == null) {
           ExpeditionRewardList_ = java.util.Collections.emptyList();
         } else {
           ExpeditionRewardList_ = null;
           ExpeditionRewardListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        internalGetMutableExpeditionInfoMap().clear();
-        aNAMNOCEICO_ = emptyIntList();
-        retcode_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
+        unknownList_ = emptyIntList();
         return this;
       }
 
@@ -657,9 +665,9 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp result) {
         if (ExpeditionRewardListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             ExpeditionRewardList_ = java.util.Collections.unmodifiableList(ExpeditionRewardList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.ExpeditionRewardList_ = ExpeditionRewardList_;
         } else {
@@ -669,15 +677,15 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
 
       private void buildPartial0(emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.expeditionInfoMap_ = internalGetExpeditionInfoMap().build(ExpeditionInfoMapDefaultEntryHolder.defaultEntry);
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          aNAMNOCEICO_.makeImmutable();
-          result.aNAMNOCEICO_ = aNAMNOCEICO_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.retcode_ = retcode_;
+          unknownList_.makeImmutable();
+          result.unknownList_ = unknownList_;
         }
       }
 
@@ -693,11 +701,17 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp other) {
         if (other == emu.grasscutter.net.proto.AvatarExpeditionGetRewardRspOuterClass.AvatarExpeditionGetRewardRsp.getDefaultInstance()) return this;
+        internalGetMutableExpeditionInfoMap().mergeFrom(
+            other.internalGetExpeditionInfoMap());
+        bitField0_ |= 0x00000001;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (ExpeditionRewardListBuilder_ == null) {
           if (!other.ExpeditionRewardList_.isEmpty()) {
             if (ExpeditionRewardList_.isEmpty()) {
               ExpeditionRewardList_ = other.ExpeditionRewardList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureExpeditionRewardListIsMutable();
               ExpeditionRewardList_.addAll(other.ExpeditionRewardList_);
@@ -710,7 +724,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
               ExpeditionRewardListBuilder_.dispose();
               ExpeditionRewardListBuilder_ = null;
               ExpeditionRewardList_ = other.ExpeditionRewardList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               ExpeditionRewardListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetExpeditionRewardListFieldBuilder() : null;
@@ -719,22 +733,16 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
             }
           }
         }
-        internalGetMutableExpeditionInfoMap().mergeFrom(
-            other.internalGetExpeditionInfoMap());
-        bitField0_ |= 0x00000002;
-        if (!other.aNAMNOCEICO_.isEmpty()) {
-          if (aNAMNOCEICO_.isEmpty()) {
-            aNAMNOCEICO_ = other.aNAMNOCEICO_;
-            aNAMNOCEICO_.makeImmutable();
-            bitField0_ |= 0x00000004;
+        if (!other.unknownList_.isEmpty()) {
+          if (unknownList_.isEmpty()) {
+            unknownList_ = other.unknownList_;
+            unknownList_.makeImmutable();
+            bitField0_ |= 0x00000008;
           } else {
-            ensureANAMNOCEICOIsMutable();
-            aNAMNOCEICO_.addAll(other.aNAMNOCEICO_);
+            ensureUnknownListIsMutable();
+            unknownList_.addAll(other.unknownList_);
           }
           onChanged();
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -760,37 +768,21 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
               case 0:
                 done = true;
                 break;
-              case 40: {
-                int v = input.readInt32();
-                ensureANAMNOCEICOIsMutable();
-                aNAMNOCEICO_.addInt(v);
-                break;
-              } // case 40
-              case 42: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureANAMNOCEICOIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  aNAMNOCEICO_.addInt(input.readInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 42
-              case 74: {
+              case 26: {
                 com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
                 expeditionInfoMap__ = input.readMessage(
                     ExpeditionInfoMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableExpeditionInfoMap().ensureBuilderMap().put(
                     expeditionInfoMap__.getKey(), expeditionInfoMap__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 26
+              case 32: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 74
-              case 88: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 114: {
+              } // case 32
+              case 90: {
                 emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.parser(),
@@ -802,7 +794,23 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
                   ExpeditionRewardListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 90
+              case 120: {
+                int v = input.readInt32();
+                ensureUnknownListIsMutable();
+                unknownList_.addInt(v);
+                break;
+              } // case 120
+              case 122: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureUnknownListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  unknownList_.addInt(input.readInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -819,240 +827,6 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return this;
       }
       private int bitField0_;
-
-      private java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> ExpeditionRewardList_ =
-        java.util.Collections.emptyList();
-      private void ensureExpeditionRewardListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          ExpeditionRewardList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo>(ExpeditionRewardList_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> ExpeditionRewardListBuilder_;
-
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> getExpeditionRewardListList() {
-        if (ExpeditionRewardListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(ExpeditionRewardList_);
-        } else {
-          return ExpeditionRewardListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public int getExpeditionRewardListCount() {
-        if (ExpeditionRewardListBuilder_ == null) {
-          return ExpeditionRewardList_.size();
-        } else {
-          return ExpeditionRewardListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo getExpeditionRewardList(int index) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          return ExpeditionRewardList_.get(index);
-        } else {
-          return ExpeditionRewardListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public Builder setExpeditionRewardList(
-          int index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo value) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureExpeditionRewardListIsMutable();
-          ExpeditionRewardList_.set(index, value);
-          onChanged();
-        } else {
-          ExpeditionRewardListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public Builder setExpeditionRewardList(
-          int index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder builderForValue) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          ensureExpeditionRewardListIsMutable();
-          ExpeditionRewardList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          ExpeditionRewardListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public Builder addExpeditionRewardList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo value) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureExpeditionRewardListIsMutable();
-          ExpeditionRewardList_.add(value);
-          onChanged();
-        } else {
-          ExpeditionRewardListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public Builder addExpeditionRewardList(
-          int index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo value) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureExpeditionRewardListIsMutable();
-          ExpeditionRewardList_.add(index, value);
-          onChanged();
-        } else {
-          ExpeditionRewardListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public Builder addExpeditionRewardList(
-          emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder builderForValue) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          ensureExpeditionRewardListIsMutable();
-          ExpeditionRewardList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          ExpeditionRewardListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public Builder addExpeditionRewardList(
-          int index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder builderForValue) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          ensureExpeditionRewardListIsMutable();
-          ExpeditionRewardList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          ExpeditionRewardListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public Builder addAllExpeditionRewardList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> values) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          ensureExpeditionRewardListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, ExpeditionRewardList_);
-          onChanged();
-        } else {
-          ExpeditionRewardListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public Builder clearExpeditionRewardList() {
-        if (ExpeditionRewardListBuilder_ == null) {
-          ExpeditionRewardList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          ExpeditionRewardListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public Builder removeExpeditionRewardList(int index) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          ensureExpeditionRewardListIsMutable();
-          ExpeditionRewardList_.remove(index);
-          onChanged();
-        } else {
-          ExpeditionRewardListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder getExpeditionRewardListBuilder(
-          int index) {
-        return internalGetExpeditionRewardListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder getExpeditionRewardListOrBuilder(
-          int index) {
-        if (ExpeditionRewardListBuilder_ == null) {
-          return ExpeditionRewardList_.get(index);  } else {
-          return ExpeditionRewardListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> 
-           getExpeditionRewardListOrBuilderList() {
-        if (ExpeditionRewardListBuilder_ != null) {
-          return ExpeditionRewardListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(ExpeditionRewardList_);
-        }
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder addExpeditionRewardListBuilder() {
-        return internalGetExpeditionRewardListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder addExpeditionRewardListBuilder(
-          int index) {
-        return internalGetExpeditionRewardListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 14;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder> 
-           getExpeditionRewardListBuilderList() {
-        return internalGetExpeditionRewardListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> 
-          internalGetExpeditionRewardListFieldBuilder() {
-        if (ExpeditionRewardListBuilder_ == null) {
-          ExpeditionRewardListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder>(
-                  ExpeditionRewardList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          ExpeditionRewardList_ = null;
-        }
-        return ExpeditionRewardListBuilder_;
-      }
 
       private static final class ExpeditionInfoMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfoOrBuilder, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> {
         @java.lang.Override
@@ -1082,7 +856,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         if (expeditionInfoMap_ == null) {
           expeditionInfoMap_ = new com.google.protobuf.MapFieldBuilder<>(expeditionInfoMapConverter);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return expeditionInfoMap_;
       }
@@ -1090,7 +864,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return internalGetExpeditionInfoMap().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
        */
       @java.lang.Override
       public boolean containsExpeditionInfoMap(
@@ -1107,14 +881,14 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return getExpeditionInfoMapMap();
       }
       /**
-       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> getExpeditionInfoMapMap() {
         return internalGetExpeditionInfoMap().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -1127,7 +901,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return map.containsKey(key) ? expeditionInfoMapConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo getExpeditionInfoMapOrThrow(
@@ -1140,12 +914,12 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return expeditionInfoMapConverter.build(map.get(key));
       }
       public Builder clearExpeditionInfoMap() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         internalGetMutableExpeditionInfoMap().clear();
         return this;
       }
       /**
-       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
        */
       public Builder removeExpeditionInfoMap(
           long key) {
@@ -1160,11 +934,11 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       @java.lang.Deprecated
       public java.util.Map<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
           getMutableExpeditionInfoMap() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         return internalGetMutableExpeditionInfoMap().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
        */
       public Builder putExpeditionInfoMap(
           long key,
@@ -1173,11 +947,11 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutableExpeditionInfoMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         return this;
       }
       /**
-       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
        */
       public Builder putAllExpeditionInfoMap(
           java.util.Map<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> values) {
@@ -1187,11 +961,11 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         }
         internalGetMutableExpeditionInfoMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         return this;
       }
       /**
-       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 9;</code>
+       * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 3;</code>
        */
       public emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo.Builder putExpeditionInfoMapBuilderIfAbsent(
           long key) {
@@ -1208,93 +982,9 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return (emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo.Builder) entry;
       }
 
-      private com.google.protobuf.Internal.IntList aNAMNOCEICO_ = emptyIntList();
-      private void ensureANAMNOCEICOIsMutable() {
-        if (!aNAMNOCEICO_.isModifiable()) {
-          aNAMNOCEICO_ = makeMutableCopy(aNAMNOCEICO_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 5;</code>
-       * @return A list containing the aNAMNOCEICO.
-       */
-      public java.util.List<java.lang.Integer>
-          getANAMNOCEICOList() {
-        aNAMNOCEICO_.makeImmutable();
-        return aNAMNOCEICO_;
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 5;</code>
-       * @return The count of aNAMNOCEICO.
-       */
-      public int getANAMNOCEICOCount() {
-        return aNAMNOCEICO_.size();
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 5;</code>
-       * @param index The index of the element to return.
-       * @return The aNAMNOCEICO at the given index.
-       */
-      public int getANAMNOCEICO(int index) {
-        return aNAMNOCEICO_.getInt(index);
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 5;</code>
-       * @param index The index to set the value at.
-       * @param value The aNAMNOCEICO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setANAMNOCEICO(
-          int index, int value) {
-
-        ensureANAMNOCEICOIsMutable();
-        aNAMNOCEICO_.setInt(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 5;</code>
-       * @param value The aNAMNOCEICO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addANAMNOCEICO(int value) {
-
-        ensureANAMNOCEICOIsMutable();
-        aNAMNOCEICO_.addInt(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 5;</code>
-       * @param values The aNAMNOCEICO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllANAMNOCEICO(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureANAMNOCEICOIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, aNAMNOCEICO_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 ANAMNOCEICO = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearANAMNOCEICO() {
-        aNAMNOCEICO_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 4;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -1302,24 +992,342 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 4;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
       public Builder setRetcode(int value) {
 
         retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> ExpeditionRewardList_ =
+        java.util.Collections.emptyList();
+      private void ensureExpeditionRewardListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          ExpeditionRewardList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo>(ExpeditionRewardList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> ExpeditionRewardListBuilder_;
+
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> getExpeditionRewardListList() {
+        if (ExpeditionRewardListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(ExpeditionRewardList_);
+        } else {
+          return ExpeditionRewardListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public int getExpeditionRewardListCount() {
+        if (ExpeditionRewardListBuilder_ == null) {
+          return ExpeditionRewardList_.size();
+        } else {
+          return ExpeditionRewardListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo getExpeditionRewardList(int index) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          return ExpeditionRewardList_.get(index);
+        } else {
+          return ExpeditionRewardListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public Builder setExpeditionRewardList(
+          int index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo value) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureExpeditionRewardListIsMutable();
+          ExpeditionRewardList_.set(index, value);
+          onChanged();
+        } else {
+          ExpeditionRewardListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public Builder setExpeditionRewardList(
+          int index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder builderForValue) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          ensureExpeditionRewardListIsMutable();
+          ExpeditionRewardList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          ExpeditionRewardListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public Builder addExpeditionRewardList(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo value) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureExpeditionRewardListIsMutable();
+          ExpeditionRewardList_.add(value);
+          onChanged();
+        } else {
+          ExpeditionRewardListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public Builder addExpeditionRewardList(
+          int index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo value) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureExpeditionRewardListIsMutable();
+          ExpeditionRewardList_.add(index, value);
+          onChanged();
+        } else {
+          ExpeditionRewardListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public Builder addExpeditionRewardList(
+          emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder builderForValue) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          ensureExpeditionRewardListIsMutable();
+          ExpeditionRewardList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          ExpeditionRewardListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public Builder addExpeditionRewardList(
+          int index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder builderForValue) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          ensureExpeditionRewardListIsMutable();
+          ExpeditionRewardList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          ExpeditionRewardListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public Builder addAllExpeditionRewardList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo> values) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          ensureExpeditionRewardListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, ExpeditionRewardList_);
+          onChanged();
+        } else {
+          ExpeditionRewardListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public Builder clearExpeditionRewardList() {
+        if (ExpeditionRewardListBuilder_ == null) {
+          ExpeditionRewardList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          ExpeditionRewardListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public Builder removeExpeditionRewardList(int index) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          ensureExpeditionRewardListIsMutable();
+          ExpeditionRewardList_.remove(index);
+          onChanged();
+        } else {
+          ExpeditionRewardListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder getExpeditionRewardListBuilder(
+          int index) {
+        return internalGetExpeditionRewardListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder getExpeditionRewardListOrBuilder(
+          int index) {
+        if (ExpeditionRewardListBuilder_ == null) {
+          return ExpeditionRewardList_.get(index);  } else {
+          return ExpeditionRewardListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> 
+           getExpeditionRewardListOrBuilderList() {
+        if (ExpeditionRewardListBuilder_ != null) {
+          return ExpeditionRewardListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(ExpeditionRewardList_);
+        }
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder addExpeditionRewardListBuilder() {
+        return internalGetExpeditionRewardListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder addExpeditionRewardListBuilder(
+          int index) {
+        return internalGetExpeditionRewardListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._AvatarExpeditionRewardInfo _expedition_reward_list = 11;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder> 
+           getExpeditionRewardListBuilderList() {
+        return internalGetExpeditionRewardListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder> 
+          internalGetExpeditionRewardListFieldBuilder() {
+        if (ExpeditionRewardListBuilder_ == null) {
+          ExpeditionRewardListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfoOrBuilder>(
+                  ExpeditionRewardList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          ExpeditionRewardList_ = null;
+        }
+        return ExpeditionRewardListBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList unknownList_ = emptyIntList();
+      private void ensureUnknownListIsMutable() {
+        if (!unknownList_.isModifiable()) {
+          unknownList_ = makeMutableCopy(unknownList_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated int32 unknown_list = 15;</code>
+       * @return A list containing the unknownList.
+       */
+      public java.util.List<java.lang.Integer>
+          getUnknownListList() {
+        unknownList_.makeImmutable();
+        return unknownList_;
+      }
+      /**
+       * <code>repeated int32 unknown_list = 15;</code>
+       * @return The count of unknownList.
+       */
+      public int getUnknownListCount() {
+        return unknownList_.size();
+      }
+      /**
+       * <code>repeated int32 unknown_list = 15;</code>
+       * @param index The index of the element to return.
+       * @return The unknownList at the given index.
+       */
+      public int getUnknownList(int index) {
+        return unknownList_.getInt(index);
+      }
+      /**
+       * <code>repeated int32 unknown_list = 15;</code>
+       * @param index The index to set the value at.
+       * @param value The unknownList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnknownList(
+          int index, int value) {
+
+        ensureUnknownListIsMutable();
+        unknownList_.setInt(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>repeated int32 unknown_list = 15;</code>
+       * @param value The unknownList to add.
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder addUnknownList(int value) {
+
+        ensureUnknownListIsMutable();
+        unknownList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 unknown_list = 15;</code>
+       * @param values The unknownList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUnknownList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureUnknownListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, unknownList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 unknown_list = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnknownList() {
+        unknownList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
-        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -1396,15 +1404,15 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     java.lang.String[] descriptorData = {
       "\n\"AvatarExpeditionGetRewardRsp.proto\032\032Av" +
       "atarExpeditionInfo.proto\032!_AvatarExpedit" +
-      "ionRewardInfo.proto\"\247\002\n\034AvatarExpedition" +
-      "GetRewardRsp\022=\n\027_expedition_reward_list\030" +
-      "\016 \003(\0132\034._AvatarExpeditionRewardInfo\022Q\n\023e" +
-      "xpedition_info_map\030\t \003(\01324.AvatarExpedit" +
-      "ionGetRewardRsp.ExpeditionInfoMapEntry\022\023" +
-      "\n\013ANAMNOCEICO\030\005 \003(\005\022\017\n\007retcode\030\013 \001(\005\032O\n\026" +
-      "ExpeditionInfoMapEntry\022\013\n\003key\030\001 \001(\004\022$\n\005v" +
-      "alue\030\002 \001(\0132\025.AvatarExpeditionInfo:\0028\001B\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "ionRewardInfo.proto\"\250\002\n\034AvatarExpedition" +
+      "GetRewardRsp\022Q\n\023expedition_info_map\030\003 \003(" +
+      "\01324.AvatarExpeditionGetRewardRsp.Expedit" +
+      "ionInfoMapEntry\022\017\n\007retcode\030\004 \001(\005\022=\n\027_exp" +
+      "edition_reward_list\030\013 \003(\0132\034._AvatarExped" +
+      "itionRewardInfo\022\024\n\014unknown_list\030\017 \003(\005\032O\n" +
+      "\026ExpeditionInfoMapEntry\022\013\n\003key\030\001 \001(\004\022$\n\005" +
+      "value\030\002 \001(\0132\025.AvatarExpeditionInfo:\0028\001B\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1417,7 +1425,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     internal_static_AvatarExpeditionGetRewardRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarExpeditionGetRewardRsp_descriptor,
-        new java.lang.String[] { "ExpeditionRewardList", "ExpeditionInfoMap", "ANAMNOCEICO", "Retcode", });
+        new java.lang.String[] { "ExpeditionInfoMap", "Retcode", "ExpeditionRewardList", "UnknownList", });
     internal_static_AvatarExpeditionGetRewardRsp_ExpeditionInfoMapEntry_descriptor =
       internal_static_AvatarExpeditionGetRewardRsp_descriptor.getNestedType(0);
     internal_static_AvatarExpeditionGetRewardRsp_ExpeditionInfoMapEntry_fieldAccessorTable = new

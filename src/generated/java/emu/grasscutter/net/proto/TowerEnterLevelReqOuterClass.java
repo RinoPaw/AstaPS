@@ -31,18 +31,22 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_restart_floor = 11;</code>
+     * <code>bool _is_restart_floor = 1;</code>
      * @return The isRestartFloor.
      */
     boolean getIsRestartFloor();
 
     /**
-     * <code>uint32 enter_point_id = 4;</code>
+     * <code>uint32 enter_point_id = 14;</code>
      * @return The enterPointId.
      */
     int getEnterPointId();
   }
   /**
+   * <pre>
+   * CmdId: 22940
+   * </pre>
+   *
    * Protobuf type {@code TowerEnterLevelReq}
    */
   public static final class TowerEnterLevelReq extends
@@ -84,10 +88,10 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.TowerEnterLevelReqOuterClass.TowerEnterLevelReq.class, emu.grasscutter.net.proto.TowerEnterLevelReqOuterClass.TowerEnterLevelReq.Builder.class);
     }
 
-    public static final int _IS_RESTART_FLOOR_FIELD_NUMBER = 11;
+    public static final int _IS_RESTART_FLOOR_FIELD_NUMBER = 1;
     private boolean IsRestartFloor_ = false;
     /**
-     * <code>bool _is_restart_floor = 11;</code>
+     * <code>bool _is_restart_floor = 1;</code>
      * @return The isRestartFloor.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
       return IsRestartFloor_;
     }
 
-    public static final int ENTER_POINT_ID_FIELD_NUMBER = 4;
+    public static final int ENTER_POINT_ID_FIELD_NUMBER = 14;
     private int enterPointId_ = 0;
     /**
-     * <code>uint32 enter_point_id = 4;</code>
+     * <code>uint32 enter_point_id = 14;</code>
      * @return The enterPointId.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (enterPointId_ != 0) {
-        output.writeUInt32(4, enterPointId_);
-      }
       if (IsRestartFloor_ != false) {
-        output.writeBool(11, IsRestartFloor_);
+        output.writeBool(1, IsRestartFloor_);
+      }
+      if (enterPointId_ != 0) {
+        output.writeUInt32(14, enterPointId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (enterPointId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, enterPointId_);
-      }
       if (IsRestartFloor_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, IsRestartFloor_);
+          .computeBoolSize(1, IsRestartFloor_);
+      }
+      if (enterPointId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, enterPointId_);
       }
       return size;
     }
@@ -280,6 +284,10 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22940
+     * </pre>
+     *
      * Protobuf type {@code TowerEnterLevelReq}
      */
     public static final class Builder extends
@@ -398,16 +406,16 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 32: {
-                enterPointId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 88: {
+              case 8: {
                 IsRestartFloor_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 8
+              case 112: {
+                enterPointId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +435,7 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
 
       private boolean IsRestartFloor_ ;
       /**
-       * <code>bool _is_restart_floor = 11;</code>
+       * <code>bool _is_restart_floor = 1;</code>
        * @return The isRestartFloor.
        */
       @java.lang.Override
@@ -435,7 +443,7 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
         return IsRestartFloor_;
       }
       /**
-       * <code>bool _is_restart_floor = 11;</code>
+       * <code>bool _is_restart_floor = 1;</code>
        * @param value The isRestartFloor to set.
        * @return This builder for chaining.
        */
@@ -447,7 +455,7 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>bool _is_restart_floor = 11;</code>
+       * <code>bool _is_restart_floor = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRestartFloor() {
@@ -459,7 +467,7 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
 
       private int enterPointId_ ;
       /**
-       * <code>uint32 enter_point_id = 4;</code>
+       * <code>uint32 enter_point_id = 14;</code>
        * @return The enterPointId.
        */
       @java.lang.Override
@@ -467,7 +475,7 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
         return enterPointId_;
       }
       /**
-       * <code>uint32 enter_point_id = 4;</code>
+       * <code>uint32 enter_point_id = 14;</code>
        * @param value The enterPointId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +487,7 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 enter_point_id = 4;</code>
+       * <code>uint32 enter_point_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnterPointId() {
@@ -555,8 +563,8 @@ public final class TowerEnterLevelReqOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030TowerEnterLevelReq.proto\"G\n\022TowerEnter" +
-      "LevelReq\022\031\n\021_is_restart_floor\030\013 \001(\010\022\026\n\016e" +
-      "nter_point_id\030\004 \001(\rB\033\n\031emu.grasscutter.n" +
+      "LevelReq\022\031\n\021_is_restart_floor\030\001 \001(\010\022\026\n\016e" +
+      "nter_point_id\030\016 \001(\rB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

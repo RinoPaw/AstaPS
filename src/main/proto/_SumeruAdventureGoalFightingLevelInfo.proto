@@ -2,9 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "NOJCFCNEIMJ.proto";
+import "NGEMJGAAILD.proto";
 
 message _SumeruAdventureGoalFightingLevelInfo {
-  NOJCFCNEIMJ MFJAFOAHPDA = 11;
-  uint32 LLGCHCADBJF = 20001;
+  NGEMJGAAILD FDPIMJEJILC = 4;
+  uint32 DNGHGFFIEAC = 11;
 }

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondTierRank {
+  BeyondTierRank_BRONZE = 0;
+  BeyondTierRank_SILVER = 1;
+  BeyondTierRank_GOLD = 2;
+  BeyondTierRank_PLATINUM = 3;
+  BeyondTierRank_STAR = 4;
+  BeyondTierRank_MOON = 5;
+  BeyondTierRank_SUN = 6;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PJKDEBNLALN.proto";
+
+message _SceneGalleryTargetShootingInfo {
+  uint32 IGMFNNCFEML = 1;
+  uint32 GIEMPGGFJMM = 2;
+  repeated PJKDEBNLALN PAIHGPKLFOB = 3;
+}

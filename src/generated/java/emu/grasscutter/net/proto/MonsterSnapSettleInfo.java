@@ -31,13 +31,13 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_new_record = 10;</code>
+     * <code>bool is_new_record = 3;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 score = 5;</code>
+     * <code>uint32 score = 11;</code>
      * @return The score.
      */
     int getScore();
@@ -90,10 +90,10 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MonsterSnapSettleInfo._MonsterSnapSettleInfo.class, emu.grasscutter.net.proto.MonsterSnapSettleInfo._MonsterSnapSettleInfo.Builder.class);
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 10;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 10;</code>
+     * <code>bool is_new_record = 3;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
       return isNewRecord_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 5;
+    public static final int SCORE_FIELD_NUMBER = 11;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 5;</code>
+     * <code>uint32 score = 11;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -137,11 +137,11 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (score_ != 0) {
-        output.writeUInt32(5, score_);
-      }
       if (isNewRecord_ != false) {
-        output.writeBool(10, isNewRecord_);
+        output.writeBool(3, isNewRecord_);
+      }
+      if (score_ != 0) {
+        output.writeUInt32(11, score_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(15, levelId_);
@@ -150,13 +150,13 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (score_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, score_);
-      }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isNewRecord_);
+          .computeBoolSize(3, isNewRecord_);
+      }
+      if (score_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, score_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -433,16 +433,16 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 40: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 40
-              case 80: {
+              case 24: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 24
+              case 88: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
               case 120: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -467,7 +467,7 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 10;</code>
+       * <code>bool is_new_record = 3;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 10;</code>
+       * <code>bool is_new_record = 3;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool is_new_record = 10;</code>
+       * <code>bool is_new_record = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -499,7 +499,7 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
 
       private int score_ ;
       /**
-       * <code>uint32 score = 5;</code>
+       * <code>uint32 score = 11;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
         return score_;
       }
       /**
-       * <code>uint32 score = 5;</code>
+       * <code>uint32 score = 11;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 score = 5;</code>
+       * <code>uint32 score = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
@@ -627,8 +627,8 @@ public final class MonsterSnapSettleInfo extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\034_MonsterSnapSettleInfo.proto\"P\n\026_Monst" +
-      "erSnapSettleInfo\022\025\n\ris_new_record\030\n \001(\010\022" +
-      "\r\n\005score\030\005 \001(\r\022\020\n\010level_id\030\017 \001(\rB\033\n\031emu." +
+      "erSnapSettleInfo\022\025\n\ris_new_record\030\003 \001(\010\022" +
+      "\r\n\005score\030\013 \001(\r\022\020\n\010level_id\030\017 \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

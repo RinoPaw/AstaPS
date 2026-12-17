@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 661
+message LuaEnvironmentEffectNotify {
+  string effect_alias = 1;
+  uint32 type = 7;
+  repeated int32 int_param_list = 8;
+  repeated float float_param_list = 13;
+}

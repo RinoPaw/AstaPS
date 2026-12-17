@@ -4,7 +4,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureDataNotify;
-import emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget;
+import emu.grasscutter.net.proto.IceCreatureTypeGadgetOuterClass.IceCreatureTypeGadget;
 import emu.grasscutter.net.proto.IceCreatureSetTypeGadgetReqOuterClass.IceCreatureSetTypeGadgetReq;
 import emu.grasscutter.net.proto.UnlockTransPointRspOuterClass.UnlockTransPointRsp;
 import emu.grasscutter.net.proto.WatcherEventNotifyOuterClass.WatcherEventNotify;
@@ -21,11 +21,11 @@ final class WatcherProtocolTest {
     }
 
     @Test
-    void allDataListsWatchersOnTwelve() {
+    void allDataListsWatchersOnFourteen() {
         var packet = new PacketWatcherAllDataNotify(List.of(80001));
-        assertEquals(329, packet.getOpcode());
-        // watcher_list (12, packed): 80001 = 81 f1 04.
-        assertEquals("620381f104", hex(packet.getData()));
+        assertEquals(27522, packet.getOpcode());
+        // watcher_list (14, packed): 80001 = 81 f1 04.
+        assertEquals("720381f104", hex(packet.getData()));
     }
 
     @Test
@@ -36,32 +36,32 @@ final class WatcherProtocolTest {
     }
 
     @Test
-    void clientEventsParseSevenTwoFields() throws Exception {
-        // watcher_id (11) = 81005, add_progress (7) = 1.
-        var event = WatcherEventNotify.parseFrom(HexFormat.of().parseHex("58edf8043801"));
+    void clientEventsParseSevenThreeFields() throws Exception {
+        // watcher_id (8) = 81005, add_progress (13) = 1.
+        var event = WatcherEventNotify.parseFrom(HexFormat.of().parseHex("40edf8046801"));
         assertEquals(81005, event.getWatcherId());
         assertEquals(1, event.getAddProgress());
-        assertEquals(29994, PacketOpcodes.WatcherEventNotify);
+        assertEquals(24983, PacketOpcodes.WatcherEventNotify);
 
-        // watcher_trigger_type (10) = 113, param_list (7) = [70510009], add_progress (3) = 1.
+        // watcher_trigger_type (5) = 113, param_list (2) = [70510009], add_progress (10) = 1.
         var type =
                 WatcherEventTypeNotify.parseFrom(
-                        HexFormat.of().parseHex("5071" + "3a04b9cbcf21" + "1801"));
+                        HexFormat.of().parseHex("2871" + "1204b9cbcf21" + "5001"));
         assertEquals(113, type.getWatcherTriggerType());
         assertEquals(List.of(70510009), type.getParamListList());
         assertEquals(1, type.getAddProgress());
     }
 
     @Test
-    void unlockTransPointRspRetcodeOnEight() {
-        assertEquals(6339, PacketOpcodes.UnlockTransPointRsp);
+    void unlockTransPointRspRetcodeOnFourteen() {
+        assertEquals(21108, PacketOpcodes.UnlockTransPointRsp);
         assertEquals(
-                "4001", hex(UnlockTransPointRsp.newBuilder().setRetcode(1).build().toByteArray()));
+                "7001", hex(UnlockTransPointRsp.newBuilder().setRetcode(1).build().toByteArray()));
     }
 
     @Test
-    void iceCreatureWheelUsesSevenTwoNativeFields() {
-        assertEquals(27355, PacketOpcodes.IceCreatureDataNotify);
+    void iceCreatureWheelUsesSevenThreeNativeFields() {
+        assertEquals(29452, PacketOpcodes.IceCreatureDataNotify);
         var data =
                 IceCreatureDataNotify.newBuilder()
                         .addUnlockedGadgetIdList(73094016)
@@ -69,17 +69,17 @@ final class WatcherProtocolTest {
                                 IceCreatureTypeGadget.newBuilder().setGadgetId(73094016).setType(1))
                         .build()
                         .toByteArray();
-        // PIOFANAELFP: unlocks 8; choices 9 -> HODBNMLKJKP {gadget 10, type 12}.
-        assertEquals("420480a7ed22" + "4a07" + "5080a7ed22" + "6001", hex(data));
+        // Choices at field 4 include gadget and type at fields 3 and 15. Unlocks use field 5.
+        assertEquals("2207" + "1880a7ed22" + "7801" + "2a0480a7ed22", hex(data));
     }
 
     @Test
-    void iceCreatureSelectionParsesSevenTwoNativeFields() throws Exception {
-        assertEquals(6439, PacketOpcodes.IceCreatureSetTypeGadgetReq);
-        // GBCHKPECGFB: gadget_id (3) = 73174021, auto_replace (5) = 2, type (9) = 21.
+    void iceCreatureSelectionParsesSevenThreeNativeFields() throws Exception {
+        assertEquals(29930, PacketOpcodes.IceCreatureSetTypeGadgetReq);
+        // gadget_id (5) = 73174021, auto_replace (6) = 2, type (10) = 21.
         var req =
                 IceCreatureSetTypeGadgetReq.parseFrom(
-                        HexFormat.of().parseHex("188598f22228024815"));
+                        HexFormat.of().parseHex("288598f22230025015"));
         assertEquals(21, req.getType());
         assertEquals(73174021, req.getGadgetId());
         assertEquals(2, req.getAutoReplaceValue());

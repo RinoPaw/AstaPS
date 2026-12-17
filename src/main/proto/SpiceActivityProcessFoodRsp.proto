@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+message SpiceActivityProcessFoodRsp {
+  int32 retcode = 1;
+  repeated ItemParam OGILKGACHKJ = 2;
+  repeated ItemParam IGACLCPJHOA = 3;
+}

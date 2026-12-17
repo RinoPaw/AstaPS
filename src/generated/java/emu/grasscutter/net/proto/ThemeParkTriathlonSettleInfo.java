@@ -31,16 +31,16 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool OABFNCIAGMK = 9;</code>
-     * @return The oABFNCIAGMK.
-     */
-    boolean getOABFNCIAGMK();
-
-    /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 2;</code>
      * @return The levelId.
      */
     int getLevelId();
+
+    /**
+     * <code>bool HIGOHMMHOLM = 13;</code>
+     * @return The hIGOHMMHOLM.
+     */
+    boolean getHIGOHMMHOLM();
   }
   /**
    * Protobuf type {@code _ThemeParkTriathlonSettleInfo}
@@ -84,26 +84,26 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.ThemeParkTriathlonSettleInfo._ThemeParkTriathlonSettleInfo.class, emu.grasscutter.net.proto.ThemeParkTriathlonSettleInfo._ThemeParkTriathlonSettleInfo.Builder.class);
     }
 
-    public static final int OABFNCIAGMK_FIELD_NUMBER = 9;
-    private boolean oABFNCIAGMK_ = false;
-    /**
-     * <code>bool OABFNCIAGMK = 9;</code>
-     * @return The oABFNCIAGMK.
-     */
-    @java.lang.Override
-    public boolean getOABFNCIAGMK() {
-      return oABFNCIAGMK_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 13;
+    public static final int LEVEL_ID_FIELD_NUMBER = 2;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 2;</code>
      * @return The levelId.
      */
     @java.lang.Override
     public int getLevelId() {
       return levelId_;
+    }
+
+    public static final int HIGOHMMHOLM_FIELD_NUMBER = 13;
+    private boolean hIGOHMMHOLM_ = false;
+    /**
+     * <code>bool HIGOHMMHOLM = 13;</code>
+     * @return The hIGOHMMHOLM.
+     */
+    @java.lang.Override
+    public boolean getHIGOHMMHOLM() {
+      return hIGOHMMHOLM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (oABFNCIAGMK_ != false) {
-        output.writeBool(9, oABFNCIAGMK_);
-      }
       if (levelId_ != 0) {
-        output.writeUInt32(13, levelId_);
+        output.writeUInt32(2, levelId_);
+      }
+      if (hIGOHMMHOLM_ != false) {
+        output.writeBool(13, hIGOHMMHOLM_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (oABFNCIAGMK_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, oABFNCIAGMK_);
-      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, levelId_);
+          .computeUInt32Size(2, levelId_);
+      }
+      if (hIGOHMMHOLM_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(13, hIGOHMMHOLM_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.ThemeParkTriathlonSettleInfo._ThemeParkTriathlonSettleInfo other = (emu.grasscutter.net.proto.ThemeParkTriathlonSettleInfo._ThemeParkTriathlonSettleInfo) obj;
 
-      if (getOABFNCIAGMK()
-          != other.getOABFNCIAGMK()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getHIGOHMMHOLM()
+          != other.getHIGOHMMHOLM()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +177,11 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OABFNCIAGMK_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOABFNCIAGMK());
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + HIGOHMMHOLM_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getHIGOHMMHOLM());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,8 +313,8 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        oABFNCIAGMK_ = false;
         levelId_ = 0;
+        hIGOHMMHOLM_ = false;
         return this;
       }
 
@@ -349,10 +349,10 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.ThemeParkTriathlonSettleInfo._ThemeParkTriathlonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.oABFNCIAGMK_ = oABFNCIAGMK_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.levelId_ = levelId_;
+          result.hIGOHMMHOLM_ = hIGOHMMHOLM_;
         }
       }
 
@@ -368,11 +368,11 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ThemeParkTriathlonSettleInfo._ThemeParkTriathlonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.ThemeParkTriathlonSettleInfo._ThemeParkTriathlonSettleInfo.getDefaultInstance()) return this;
-        if (other.getOABFNCIAGMK() != false) {
-          setOABFNCIAGMK(other.getOABFNCIAGMK());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
+        }
+        if (other.getHIGOHMMHOLM() != false) {
+          setHIGOHMMHOLM(other.getHIGOHMMHOLM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -398,13 +398,13 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 72: {
-                oABFNCIAGMK_ = input.readBool();
+              case 16: {
+                levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
+              } // case 16
               case 104: {
-                levelId_ = input.readUInt32();
+                hIGOHMMHOLM_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 104
@@ -425,41 +425,9 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private boolean oABFNCIAGMK_ ;
-      /**
-       * <code>bool OABFNCIAGMK = 9;</code>
-       * @return The oABFNCIAGMK.
-       */
-      @java.lang.Override
-      public boolean getOABFNCIAGMK() {
-        return oABFNCIAGMK_;
-      }
-      /**
-       * <code>bool OABFNCIAGMK = 9;</code>
-       * @param value The oABFNCIAGMK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOABFNCIAGMK(boolean value) {
-
-        oABFNCIAGMK_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool OABFNCIAGMK = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOABFNCIAGMK() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        oABFNCIAGMK_ = false;
-        onChanged();
-        return this;
-      }
-
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 2;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -467,24 +435,56 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 2;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
       public Builder setLevelId(int value) {
 
         levelId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean hIGOHMMHOLM_ ;
+      /**
+       * <code>bool HIGOHMMHOLM = 13;</code>
+       * @return The hIGOHMMHOLM.
+       */
+      @java.lang.Override
+      public boolean getHIGOHMMHOLM() {
+        return hIGOHMMHOLM_;
+      }
+      /**
+       * <code>bool HIGOHMMHOLM = 13;</code>
+       * @param value The hIGOHMMHOLM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHIGOHMMHOLM(boolean value) {
+
+        hIGOHMMHOLM_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>bool HIGOHMMHOLM = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearHIGOHMMHOLM() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        levelId_ = 0;
+        hIGOHMMHOLM_ = false;
         onChanged();
         return this;
       }
@@ -555,8 +555,8 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n#_ThemeParkTriathlonSettleInfo.proto\"F\n" +
-      "\035_ThemeParkTriathlonSettleInfo\022\023\n\013OABFNC" +
-      "IAGMK\030\t \001(\010\022\020\n\010level_id\030\r \001(\rB\033\n\031emu.gra" +
+      "\035_ThemeParkTriathlonSettleInfo\022\020\n\010level_" +
+      "id\030\002 \001(\r\022\023\n\013HIGOHMMHOLM\030\r \001(\010B\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -568,7 +568,7 @@ public final class ThemeParkTriathlonSettleInfo extends com.google.protobuf.Gene
     internal_static__ThemeParkTriathlonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ThemeParkTriathlonSettleInfo_descriptor,
-        new java.lang.String[] { "OABFNCIAGMK", "LevelId", });
+        new java.lang.String[] { "LevelId", "HIGOHMMHOLM", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

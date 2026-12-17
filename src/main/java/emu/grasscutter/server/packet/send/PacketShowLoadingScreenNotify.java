@@ -14,7 +14,7 @@ public class PacketShowLoadingScreenNotify extends BasePacket {
     }
 
     public PacketShowLoadingScreenNotify(int templateLoadingId, float durationSeconds) {
-        super(PacketOpcodes.ShowLoadingScreenNotify);
+        super(PacketOpcodes._ShowLoadingScreenNotify);
         this.setData(
                 _ShowLoadingScreenNotify.newBuilder()
                         .setTemplateLoadingId(Math.max(templateLoadingId, 0))

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 2560
+message TowerUpdateRedPointRsp {
+  int32 retcode = 5;
+  oneof detail {
+    uint32 red_point = 375;
+  }
+}

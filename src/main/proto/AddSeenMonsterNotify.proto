@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 26666
 message AddSeenMonsterNotify {
-  repeated uint32 monster_id_list = 11;
+  repeated uint32 monster_id_list = 8;
 }

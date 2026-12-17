@@ -31,25 +31,25 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData> 
         getWeaponListList();
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData getWeaponList(int index);
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     int getWeaponListCount();
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseDataOrBuilder> 
         getWeaponListOrBuilderList();
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseDataOrBuilder getWeaponListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
               emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.class, emu.grasscutter.net.proto.GameplayRecommendationWeaponResponse._GameplayRecommendationWeaponResponse.Builder.class);
     }
 
-    public static final int WEAPON_LIST_FIELD_NUMBER = 5;
+    public static final int WEAPON_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData> weaponList_;
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData> getWeaponListList() {
       return weaponList_;
     }
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseDataOrBuilder> 
@@ -116,21 +116,21 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
       return weaponList_;
     }
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     @java.lang.Override
     public int getWeaponListCount() {
       return weaponList_.size();
     }
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData getWeaponList(int index) {
       return weaponList_.get(index);
     }
     /**
-     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+     * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseDataOrBuilder getWeaponListOrBuilder(
@@ -153,7 +153,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < weaponList_.size(); i++) {
-        output.writeMessage(5, weaponList_.get(i));
+        output.writeMessage(15, weaponList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 122: {
                 emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.parser(),
@@ -469,7 +469,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
                   weaponListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
           emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseDataOrBuilder> weaponListBuilder_;
 
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData> getWeaponListList() {
         if (weaponListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         }
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public int getWeaponListCount() {
         if (weaponListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         }
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData getWeaponList(int index) {
         if (weaponListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         }
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public Builder setWeaponList(
           int index, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData value) {
@@ -545,7 +545,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public Builder setWeaponList(
           int index, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public Builder addWeaponList(emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData value) {
         if (weaponListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public Builder addWeaponList(
           int index, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData value) {
@@ -588,7 +588,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public Builder addWeaponList(
           emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public Builder addWeaponList(
           int index, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public Builder addAllWeaponList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData> values) {
@@ -631,7 +631,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public Builder clearWeaponList() {
         if (weaponListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public Builder removeWeaponList(int index) {
         if (weaponListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder getWeaponListBuilder(
           int index) {
         return internalGetWeaponListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseDataOrBuilder getWeaponListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         }
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseDataOrBuilder> 
            getWeaponListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
         }
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder addWeaponListBuilder() {
         return internalGetWeaponListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.getDefaultInstance());
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder addWeaponListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
             index, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.getDefaultInstance());
       }
       /**
-       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 5;</code>
+       * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder> 
            getWeaponListBuilderList() {
@@ -789,7 +789,7 @@ public final class GameplayRecommendationWeaponResponse extends com.google.proto
       "\n+_GameplayRecommendationWeaponResponse." +
       "proto\032*_GameplayRecommendationWeaponUseD" +
       "ata.proto\"c\n%_GameplayRecommendationWeap" +
-      "onResponse\022:\n\013weapon_list\030\005 \003(\0132%._Gamep" +
+      "onResponse\022:\n\013weapon_list\030\017 \003(\0132%._Gamep" +
       "layRecommendationWeaponUseDataB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };

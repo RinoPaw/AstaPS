@@ -90,7 +90,7 @@ final class HomeWorldRegressionTest {
 
     @Test
     void nativeHomeFieldsKeepTheRealmAndOwnerAndRewardListsSeparate() throws Exception {
-        // Independent native 7.2 wire slots: realm=3, owner=13; unlocks=2, rewards=15.
+        // 7.3 uses fields 3 and 13 for the realm and owner, 15 and 10 for unlocks and rewards.
         var bytes = new ByteArrayOutputStream();
         var wire = CodedOutputStream.newInstance(bytes);
         wire.writeUInt32(3, 8);
@@ -102,9 +102,9 @@ final class HomeWorldRegressionTest {
 
         bytes.reset();
         wire = CodedOutputStream.newInstance(bytes);
-        wire.writeUInt32(2, 1);
-        wire.writeUInt32(2, 8);
-        wire.writeUInt32(15, 9);
+        wire.writeUInt32(15, 1);
+        wire.writeUInt32(15, 8);
+        wire.writeUInt32(10, 9);
         wire.flush();
         var comp = PlayerHomeCompInfo.parseFrom(bytes.toByteArray());
         assertEquals(List.of(1, 8), comp.getUnlockedModuleIdListList());
@@ -146,7 +146,7 @@ final class HomeWorldRegressionTest {
         var reader = CodedInputStream.newInstance(packet.getData());
         boolean previousSceneAtNativeTag = false;
         for (int tag; (tag = reader.readTag()) != 0; ) {
-            if (tag == 40) {
+            if (tag == 8) {
                 previousSceneAtNativeTag = true;
                 assertEquals(2004, (reader.readUInt32() + 0x9FDA) ^ 0x9A58);
             } else reader.skipField(tag);
@@ -157,7 +157,7 @@ final class HomeWorldRegressionTest {
     @Test
     void homeInitializationRequestIsRegisteredAtItsNativeOpcode() {
         assertEquals(
-                28172, HandlerHomeSceneInitFinishReq.class.getAnnotation(Opcodes.class).value());
+                4701, HandlerHomeSceneInitFinishReq.class.getAnnotation(Opcodes.class).value());
     }
 
     @Test

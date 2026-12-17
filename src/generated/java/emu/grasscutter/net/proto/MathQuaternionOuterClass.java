@@ -31,12 +31,6 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float w = 4;</code>
-     * @return The w.
-     */
-    float getW();
-
-    /**
      * <code>float x = 1;</code>
      * @return The x.
      */
@@ -53,6 +47,12 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
      * @return The z.
      */
     float getZ();
+
+    /**
+     * <code>float w = 4;</code>
+     * @return The w.
+     */
+    float getW();
   }
   /**
    * Protobuf type {@code MathQuaternion}
@@ -96,17 +96,6 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.class, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder.class);
     }
 
-    public static final int W_FIELD_NUMBER = 4;
-    private float w_ = 0F;
-    /**
-     * <code>float w = 4;</code>
-     * @return The w.
-     */
-    @java.lang.Override
-    public float getW() {
-      return w_;
-    }
-
     public static final int X_FIELD_NUMBER = 1;
     private float x_ = 0F;
     /**
@@ -138,6 +127,17 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public float getZ() {
       return z_;
+    }
+
+    public static final int W_FIELD_NUMBER = 4;
+    private float w_ = 0F;
+    /**
+     * <code>float w = 4;</code>
+     * @return The w.
+     */
+    @java.lang.Override
+    public float getW() {
+      return w_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,9 +210,6 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion other = (emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion) obj;
 
-      if (java.lang.Float.floatToIntBits(getW())
-          != java.lang.Float.floatToIntBits(
-              other.getW())) return false;
       if (java.lang.Float.floatToIntBits(getX())
           != java.lang.Float.floatToIntBits(
               other.getX())) return false;
@@ -222,6 +219,9 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       if (java.lang.Float.floatToIntBits(getZ())
           != java.lang.Float.floatToIntBits(
               other.getZ())) return false;
+      if (java.lang.Float.floatToIntBits(getW())
+          != java.lang.Float.floatToIntBits(
+              other.getW())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -233,9 +233,6 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + W_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getW());
       hash = (37 * hash) + X_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getX());
@@ -245,6 +242,9 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       hash = (37 * hash) + Z_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getZ());
+      hash = (37 * hash) + W_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getW());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -376,10 +376,10 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        w_ = 0F;
         x_ = 0F;
         y_ = 0F;
         z_ = 0F;
+        w_ = 0F;
         return this;
       }
 
@@ -414,16 +414,16 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.w_ = w_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.x_ = x_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.y_ = y_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.z_ = z_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.w_ = w_;
         }
       }
 
@@ -439,9 +439,6 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion other) {
         if (other == emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance()) return this;
-        if (java.lang.Float.floatToRawIntBits(other.getW()) != 0) {
-          setW(other.getW());
-        }
         if (java.lang.Float.floatToRawIntBits(other.getX()) != 0) {
           setX(other.getX());
         }
@@ -450,6 +447,9 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
         }
         if (java.lang.Float.floatToRawIntBits(other.getZ()) != 0) {
           setZ(other.getZ());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getW()) != 0) {
+          setW(other.getW());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -477,22 +477,22 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
                 break;
               case 13: {
                 x_ = input.readFloat();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 13
               case 21: {
                 y_ = input.readFloat();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 21
               case 29: {
                 z_ = input.readFloat();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 29
               case 37: {
                 w_ = input.readFloat();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 37
               default: {
@@ -512,38 +512,6 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private float w_ ;
-      /**
-       * <code>float w = 4;</code>
-       * @return The w.
-       */
-      @java.lang.Override
-      public float getW() {
-        return w_;
-      }
-      /**
-       * <code>float w = 4;</code>
-       * @param value The w to set.
-       * @return This builder for chaining.
-       */
-      public Builder setW(float value) {
-
-        w_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float w = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearW() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        w_ = 0F;
-        onChanged();
-        return this;
-      }
-
       private float x_ ;
       /**
        * <code>float x = 1;</code>
@@ -561,7 +529,7 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       public Builder setX(float value) {
 
         x_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -570,7 +538,7 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearX() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         x_ = 0F;
         onChanged();
         return this;
@@ -593,7 +561,7 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       public Builder setY(float value) {
 
         y_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -602,7 +570,7 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearY() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         y_ = 0F;
         onChanged();
         return this;
@@ -625,7 +593,7 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
       public Builder setZ(float value) {
 
         z_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -634,8 +602,40 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearZ() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         z_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private float w_ ;
+      /**
+       * <code>float w = 4;</code>
+       * @return The w.
+       */
+      @java.lang.Override
+      public float getW() {
+        return w_;
+      }
+      /**
+       * <code>float w = 4;</code>
+       * @param value The w to set.
+       * @return This builder for chaining.
+       */
+      public Builder setW(float value) {
+
+        w_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float w = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearW() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        w_ = 0F;
         onChanged();
         return this;
       }
@@ -706,7 +706,7 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024MathQuaternion.proto\"<\n\016MathQuaternion" +
-      "\022\t\n\001w\030\004 \001(\002\022\t\n\001x\030\001 \001(\002\022\t\n\001y\030\002 \001(\002\022\t\n\001z\030\003" +
+      "\022\t\n\001x\030\001 \001(\002\022\t\n\001y\030\002 \001(\002\022\t\n\001z\030\003 \001(\002\022\t\n\001w\030\004" +
       " \001(\002B\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };
@@ -719,7 +719,7 @@ public final class MathQuaternionOuterClass extends com.google.protobuf.Generate
     internal_static_MathQuaternion_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MathQuaternion_descriptor,
-        new java.lang.String[] { "W", "X", "Y", "Z", });
+        new java.lang.String[] { "X", "Y", "Z", "W", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

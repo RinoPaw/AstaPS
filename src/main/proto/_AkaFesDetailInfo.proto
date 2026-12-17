@@ -2,18 +2,18 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "AkaFesArchaeologyInfo.proto";
-import "AkaFesAstrolabeInfo.proto";
-import "DOAKNFOOGMH.proto";
-import "EPNAGILGGHB.proto";
-import "GHEKEDLIEDP.proto";
-import "MENHFPBEHLL.proto";
+import "ACFDPNNAEKI.proto";
+import "CEIONOFEPCJ.proto";
+import "DLENMHOALJA.proto";
+import "EIEMBDNKJGG.proto";
+import "KBGOHBPOIBC.proto";
+import "PFKJMIKKBNA.proto";
 
 message _AkaFesDetailInfo {
-  AkaFesAstrolabeInfo astrolabe_info = 20000;
-  AkaFesArchaeologyInfo archaeology_info = 20001;
-  DOAKNFOOGMH NJACKJJLCHN = 20002;
-  MENHFPBEHLL GFIMJAILAFF = 20003;
-  GHEKEDLIEDP NNADFEPJILG = 20004;
-  EPNAGILGGHB FPCNHHHBHPF = 20005;
+  ACFDPNNAEKI DMMNOIPGLGG = 1;
+  DLENMHOALJA FIMIJDPMMGK = 2;
+  CEIONOFEPCJ IDBKOBDDENB = 3;
+  KBGOHBPOIBC OPHJOIHAGND = 4;
+  EIEMBDNKJGG BDKLPCBKMKM = 5;
+  PFKJMIKKBNA KGCJHKFEAFA = 6;
 }

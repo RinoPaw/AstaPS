@@ -65,16 +65,16 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue);
         int key);
 
     /**
-     * <code>uint32 last_stage_id = 3;</code>
-     * @return The lastStageId.
-     */
-    int getLastStageId();
-
-    /**
      * <code>uint32 difficulty_id = 2;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
+
+    /**
+     * <code>uint32 last_stage_id = 3;</code>
+     * @return The lastStageId.
+     */
+    int getLastStageId();
   }
   /**
    * Protobuf type {@code SumoActivityDetailInfo}
@@ -209,17 +209,6 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
       return map.get(key);
     }
 
-    public static final int LAST_STAGE_ID_FIELD_NUMBER = 3;
-    private int lastStageId_ = 0;
-    /**
-     * <code>uint32 last_stage_id = 3;</code>
-     * @return The lastStageId.
-     */
-    @java.lang.Override
-    public int getLastStageId() {
-      return lastStageId_;
-    }
-
     public static final int DIFFICULTY_ID_FIELD_NUMBER = 2;
     private int difficultyId_ = 0;
     /**
@@ -229,6 +218,17 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
     @java.lang.Override
     public int getDifficultyId() {
       return difficultyId_;
+    }
+
+    public static final int LAST_STAGE_ID_FIELD_NUMBER = 3;
+    private int lastStageId_ = 0;
+    /**
+     * <code>uint32 last_stage_id = 3;</code>
+     * @return The lastStageId.
+     */
+    @java.lang.Override
+    public int getLastStageId() {
+      return lastStageId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -305,10 +305,10 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
 
       if (!internalGetSumoStageMap().equals(
           other.internalGetSumoStageMap())) return false;
-      if (getLastStageId()
-          != other.getLastStageId()) return false;
       if (getDifficultyId()
           != other.getDifficultyId()) return false;
+      if (getLastStageId()
+          != other.getLastStageId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -324,10 +324,10 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
         hash = (37 * hash) + SUMO_STAGE_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetSumoStageMap().hashCode();
       }
-      hash = (37 * hash) + LAST_STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLastStageId();
       hash = (37 * hash) + DIFFICULTY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDifficultyId();
+      hash = (37 * hash) + LAST_STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLastStageId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -482,8 +482,8 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
         super.clear();
         bitField0_ = 0;
         internalGetMutableSumoStageMap().clear();
-        lastStageId_ = 0;
         difficultyId_ = 0;
+        lastStageId_ = 0;
         return this;
       }
 
@@ -521,10 +521,10 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
           result.sumoStageMap_ = internalGetSumoStageMap().build(SumoStageMapDefaultEntryHolder.defaultEntry);
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lastStageId_ = lastStageId_;
+          result.difficultyId_ = difficultyId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.difficultyId_ = difficultyId_;
+          result.lastStageId_ = lastStageId_;
         }
       }
 
@@ -543,11 +543,11 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
         internalGetMutableSumoStageMap().mergeFrom(
             other.internalGetSumoStageMap());
         bitField0_ |= 0x00000001;
-        if (other.getLastStageId() != 0) {
-          setLastStageId(other.getLastStageId());
-        }
         if (other.getDifficultyId() != 0) {
           setDifficultyId(other.getDifficultyId());
+        }
+        if (other.getLastStageId() != 0) {
+          setLastStageId(other.getLastStageId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -584,12 +584,12 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
               } // case 10
               case 16: {
                 difficultyId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 lastStageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -763,38 +763,6 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
         return (emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData.Builder) entry;
       }
 
-      private int lastStageId_ ;
-      /**
-       * <code>uint32 last_stage_id = 3;</code>
-       * @return The lastStageId.
-       */
-      @java.lang.Override
-      public int getLastStageId() {
-        return lastStageId_;
-      }
-      /**
-       * <code>uint32 last_stage_id = 3;</code>
-       * @param value The lastStageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLastStageId(int value) {
-
-        lastStageId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 last_stage_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLastStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        lastStageId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int difficultyId_ ;
       /**
        * <code>uint32 difficulty_id = 2;</code>
@@ -812,7 +780,7 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
       public Builder setDifficultyId(int value) {
 
         difficultyId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -821,8 +789,40 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         difficultyId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int lastStageId_ ;
+      /**
+       * <code>uint32 last_stage_id = 3;</code>
+       * @return The lastStageId.
+       */
+      @java.lang.Override
+      public int getLastStageId() {
+        return lastStageId_;
+      }
+      /**
+       * <code>uint32 last_stage_id = 3;</code>
+       * @param value The lastStageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLastStageId(int value) {
+
+        lastStageId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 last_stage_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLastStageId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        lastStageId_ = 0;
         onChanged();
         return this;
       }
@@ -900,8 +900,8 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
       "\n\034SumoActivityDetailInfo.proto\032\023SumoStag" +
       "eData.proto\"\316\001\n\026SumoActivityDetailInfo\022A" +
       "\n\016sumo_stage_map\030\001 \003(\0132).SumoActivityDet" +
-      "ailInfo.SumoStageMapEntry\022\025\n\rlast_stage_" +
-      "id\030\003 \001(\r\022\025\n\rdifficulty_id\030\002 \001(\r\032C\n\021SumoS" +
+      "ailInfo.SumoStageMapEntry\022\025\n\rdifficulty_" +
+      "id\030\002 \001(\r\022\025\n\rlast_stage_id\030\003 \001(\r\032C\n\021SumoS" +
       "tageMapEntry\022\013\n\003key\030\001 \001(\r\022\035\n\005value\030\002 \001(\013" +
       "2\016.SumoStageData:\0028\001B\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
@@ -916,7 +916,7 @@ emu.grasscutter.net.proto.SumoStageDataOuterClass.SumoStageData defaultValue) {
     internal_static_SumoActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SumoActivityDetailInfo_descriptor,
-        new java.lang.String[] { "SumoStageMap", "LastStageId", "DifficultyId", });
+        new java.lang.String[] { "SumoStageMap", "DifficultyId", "LastStageId", });
     internal_static_SumoActivityDetailInfo_SumoStageMapEntry_descriptor =
       internal_static_SumoActivityDetailInfo_descriptor.getNestedType(0);
     internal_static_SumoActivityDetailInfo_SumoStageMapEntry_fieldAccessorTable = new

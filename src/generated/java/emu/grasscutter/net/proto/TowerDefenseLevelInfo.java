@@ -31,13 +31,13 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_perfect_defense = 15;</code>
+     * <code>bool _is_perfect_defense = 6;</code>
      * @return The isPerfectDefense.
      */
     boolean getIsPerfectDefense();
 
     /**
-     * <code>uint64 _first_pass_time_ms = 14;</code>
+     * <code>uint64 _first_pass_time_ms = 11;</code>
      * @return The firstPassTimeMs.
      */
     long getFirstPassTimeMs();
@@ -84,10 +84,10 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.class, emu.grasscutter.net.proto.TowerDefenseLevelInfo._TowerDefenseLevelInfo.Builder.class);
     }
 
-    public static final int _IS_PERFECT_DEFENSE_FIELD_NUMBER = 15;
+    public static final int _IS_PERFECT_DEFENSE_FIELD_NUMBER = 6;
     private boolean IsPerfectDefense_ = false;
     /**
-     * <code>bool _is_perfect_defense = 15;</code>
+     * <code>bool _is_perfect_defense = 6;</code>
      * @return The isPerfectDefense.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
       return IsPerfectDefense_;
     }
 
-    public static final int _FIRST_PASS_TIME_MS_FIELD_NUMBER = 14;
+    public static final int _FIRST_PASS_TIME_MS_FIELD_NUMBER = 11;
     private long FirstPassTimeMs_ = 0L;
     /**
-     * <code>uint64 _first_pass_time_ms = 14;</code>
+     * <code>uint64 _first_pass_time_ms = 11;</code>
      * @return The firstPassTimeMs.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (FirstPassTimeMs_ != 0L) {
-        output.writeUInt64(14, FirstPassTimeMs_);
-      }
       if (IsPerfectDefense_ != false) {
-        output.writeBool(15, IsPerfectDefense_);
+        output.writeBool(6, IsPerfectDefense_);
+      }
+      if (FirstPassTimeMs_ != 0L) {
+        output.writeUInt64(11, FirstPassTimeMs_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (FirstPassTimeMs_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(14, FirstPassTimeMs_);
-      }
       if (IsPerfectDefense_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, IsPerfectDefense_);
+          .computeBoolSize(6, IsPerfectDefense_);
+      }
+      if (FirstPassTimeMs_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(11, FirstPassTimeMs_);
       }
       return size;
     }
@@ -399,16 +399,16 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 112: {
-                FirstPassTimeMs_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 112
-              case 120: {
+              case 48: {
                 IsPerfectDefense_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 48
+              case 88: {
+                FirstPassTimeMs_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +428,7 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
 
       private boolean IsPerfectDefense_ ;
       /**
-       * <code>bool _is_perfect_defense = 15;</code>
+       * <code>bool _is_perfect_defense = 6;</code>
        * @return The isPerfectDefense.
        */
       @java.lang.Override
@@ -436,7 +436,7 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
         return IsPerfectDefense_;
       }
       /**
-       * <code>bool _is_perfect_defense = 15;</code>
+       * <code>bool _is_perfect_defense = 6;</code>
        * @param value The isPerfectDefense to set.
        * @return This builder for chaining.
        */
@@ -448,7 +448,7 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>bool _is_perfect_defense = 15;</code>
+       * <code>bool _is_perfect_defense = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPerfectDefense() {
@@ -460,7 +460,7 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
 
       private long FirstPassTimeMs_ ;
       /**
-       * <code>uint64 _first_pass_time_ms = 14;</code>
+       * <code>uint64 _first_pass_time_ms = 11;</code>
        * @return The firstPassTimeMs.
        */
       @java.lang.Override
@@ -468,7 +468,7 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
         return FirstPassTimeMs_;
       }
       /**
-       * <code>uint64 _first_pass_time_ms = 14;</code>
+       * <code>uint64 _first_pass_time_ms = 11;</code>
        * @param value The firstPassTimeMs to set.
        * @return This builder for chaining.
        */
@@ -480,7 +480,7 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint64 _first_pass_time_ms = 14;</code>
+       * <code>uint64 _first_pass_time_ms = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearFirstPassTimeMs() {
@@ -557,7 +557,7 @@ public final class TowerDefenseLevelInfo extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\034_TowerDefenseLevelInfo.proto\"R\n\026_Tower" +
       "DefenseLevelInfo\022\033\n\023_is_perfect_defense\030" +
-      "\017 \001(\010\022\033\n\023_first_pass_time_ms\030\016 \001(\004B\033\n\031em" +
+      "\006 \001(\010\022\033\n\023_first_pass_time_ms\030\013 \001(\004B\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

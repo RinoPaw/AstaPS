@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "NOENOFOMIGO.proto";
+import "Uint32Pair.proto";
+import "_AutoChessFightReward.proto";
+
+// CmdId: 3438
+message _AutoChessInLevelFightSettleNotify {
+  Uint32Pair progress = 2;
+  repeated NOENOFOMIGO _auto_chess_settle_piece_list = 3;
+  uint32 MANLKEOFFFB = 4;
+  uint32 OGMEDBHOHKB = 5;
+  bool is_succ = 7;
+  _AutoChessFightReward reward = 8;
+  uint32 KLIFFBHDIJE = 9;
+  uint32 PMOIFNHPMPF = 10;
+  bool FBBJMPIKENP = 12;
+  uint32 ammunition_type = 13;
+}

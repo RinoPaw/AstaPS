@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _RankedMatchTrainSocialBrief {
+  uint32 score = 3;
+  uint32 EONMDLIOGBO = 7;
+  uint32 use_time = 12;
+}

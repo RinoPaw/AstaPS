@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6227
+message LeyLineChallengeGetAvatarListReq {
+  uint32 NKJODNJBHLC = 15;
+}

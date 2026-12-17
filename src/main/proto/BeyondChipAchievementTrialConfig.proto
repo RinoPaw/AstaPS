@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondChipNormalAchievementTrialConfig.proto";
+
+message BeyondChipAchievementTrialConfig {
+  bool FLIAFNNNDNN = 1;
+  repeated BeyondChipNormalAchievementTrialConfig OINEFFLCAAO = 2;
+}

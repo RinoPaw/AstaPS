@@ -31,6 +31,10 @@ public final class CloseCommonTipsNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
   }
   /**
+   * <pre>
+   * CmdId: 20381
+   * </pre>
+   *
    * Protobuf type {@code CloseCommonTipsNotify}
    */
   public static final class CloseCommonTipsNotify extends
@@ -218,6 +222,10 @@ public final class CloseCommonTipsNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20381
+     * </pre>
+     *
      * Protobuf type {@code CloseCommonTipsNotify}
      */
     public static final class Builder extends

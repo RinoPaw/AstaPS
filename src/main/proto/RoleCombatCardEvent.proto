@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatCard.proto";
+import "RoleCombatCardPreview.proto";
+
+message RoleCombatCardEvent {
+  repeated RoleCombatCard card_list = 2;
+  repeated uint32 tag_list = 3;
+  uint64 source_avatar_guid = 5;
+  uint32 card_type = 6;
+  RoleCombatCardPreview preview = 7;
+  uint32 left_refresh_count = 8;
+  bool is_bonus = 9;
+  bool MKKIKFMDGHD = 12;
+  bool DNGAMCOBGFB = 13;
+  uint32 LGFEKBJHAKE = 14;
+  uint32 LAOOMKKOIMM = 15;
+}

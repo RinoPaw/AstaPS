@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5674
+message RoleCombatTakeOneOffRewardRsp {
+  repeated uint32 reward_level_list = 7;
+  repeated uint32 JNPHAGKJFIB = 9;
+  repeated uint32 tarot_reward_level_list = 11;
+  repeated uint32 AJIFOGPNIHA = 12;
+  int32 retcode = 13;
+}

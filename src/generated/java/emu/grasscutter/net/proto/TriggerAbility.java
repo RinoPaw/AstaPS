@@ -43,34 +43,34 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
         getAbilityNameBytes();
 
     /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+     * <code>uint32 OFLOHJNHDGI = 2;</code>
+     * @return The oFLOHJNHDGI.
      */
-    java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> 
-        getAEAMIIECBOLList();
-    /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
-     */
-    emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry getAEAMIIECBOL(int index);
-    /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
-     */
-    int getAEAMIIECBOLCount();
-    /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> 
-        getAEAMIIECBOLOrBuilderList();
-    /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
-     */
-    emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getAEAMIIECBOLOrBuilder(
-        int index);
+    int getOFLOHJNHDGI();
 
     /**
-     * <code>uint32 BGPJFOMGFOH = 2;</code>
-     * @return The bGPJFOMGFOH.
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
      */
-    int getBGPJFOMGFOH();
+    java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> 
+        getDynamicValueMapList();
+    /**
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
+     */
+    emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry getDynamicValueMap(int index);
+    /**
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
+     */
+    int getDynamicValueMapCount();
+    /**
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> 
+        getDynamicValueMapOrBuilderList();
+    /**
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
+     */
+    emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getDynamicValueMapOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code _TriggerAbility}
@@ -95,7 +95,7 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
     }
     private _TriggerAbility() {
       abilityName_ = "";
-      aEAMIIECBOL_ = java.util.Collections.emptyList();
+      dynamicValueMap_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -155,56 +155,56 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
       }
     }
 
-    public static final int AEAMIIECBOL_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> aEAMIIECBOL_;
+    public static final int OFLOHJNHDGI_FIELD_NUMBER = 2;
+    private int oFLOHJNHDGI_ = 0;
     /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+     * <code>uint32 OFLOHJNHDGI = 2;</code>
+     * @return The oFLOHJNHDGI.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> getAEAMIIECBOLList() {
-      return aEAMIIECBOL_;
+    public int getOFLOHJNHDGI() {
+      return oFLOHJNHDGI_;
+    }
+
+    public static final int DYNAMIC_VALUE_MAP_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dynamicValueMap_;
+    /**
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> getDynamicValueMapList() {
+      return dynamicValueMap_;
     }
     /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> 
-        getAEAMIIECBOLOrBuilderList() {
-      return aEAMIIECBOL_;
+        getDynamicValueMapOrBuilderList() {
+      return dynamicValueMap_;
     }
     /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
      */
     @java.lang.Override
-    public int getAEAMIIECBOLCount() {
-      return aEAMIIECBOL_.size();
+    public int getDynamicValueMapCount() {
+      return dynamicValueMap_.size();
     }
     /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry getAEAMIIECBOL(int index) {
-      return aEAMIIECBOL_.get(index);
+    public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry getDynamicValueMap(int index) {
+      return dynamicValueMap_.get(index);
     }
     /**
-     * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+     * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getAEAMIIECBOLOrBuilder(
+    public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getDynamicValueMapOrBuilder(
         int index) {
-      return aEAMIIECBOL_.get(index);
-    }
-
-    public static final int BGPJFOMGFOH_FIELD_NUMBER = 2;
-    private int bGPJFOMGFOH_ = 0;
-    /**
-     * <code>uint32 BGPJFOMGFOH = 2;</code>
-     * @return The bGPJFOMGFOH.
-     */
-    @java.lang.Override
-    public int getBGPJFOMGFOH() {
-      return bGPJFOMGFOH_;
+      return dynamicValueMap_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -224,11 +224,11 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(abilityName_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 1, abilityName_);
       }
-      if (bGPJFOMGFOH_ != 0) {
-        output.writeUInt32(2, bGPJFOMGFOH_);
+      if (oFLOHJNHDGI_ != 0) {
+        output.writeUInt32(2, oFLOHJNHDGI_);
       }
-      for (int i = 0; i < aEAMIIECBOL_.size(); i++) {
-        output.writeMessage(3, aEAMIIECBOL_.get(i));
+      for (int i = 0; i < dynamicValueMap_.size(); i++) {
+        output.writeMessage(3, dynamicValueMap_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -237,16 +237,16 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(abilityName_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(1, abilityName_);
       }
-      if (bGPJFOMGFOH_ != 0) {
+      if (oFLOHJNHDGI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, bGPJFOMGFOH_);
+          .computeUInt32Size(2, oFLOHJNHDGI_);
       }
 
           {
-            final int count = aEAMIIECBOL_.size();
+            final int count = dynamicValueMap_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(aEAMIIECBOL_.get(i));
+                .computeMessageSizeNoTag(dynamicValueMap_.get(i));
             }
             size += 1 * count;
           }
@@ -276,10 +276,10 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
 
       if (!getAbilityName()
           .equals(other.getAbilityName())) return false;
-      if (!getAEAMIIECBOLList()
-          .equals(other.getAEAMIIECBOLList())) return false;
-      if (getBGPJFOMGFOH()
-          != other.getBGPJFOMGFOH()) return false;
+      if (getOFLOHJNHDGI()
+          != other.getOFLOHJNHDGI()) return false;
+      if (!getDynamicValueMapList()
+          .equals(other.getDynamicValueMapList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -293,12 +293,12 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ABILITY_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getAbilityName().hashCode();
-      if (getAEAMIIECBOLCount() > 0) {
-        hash = (37 * hash) + AEAMIIECBOL_FIELD_NUMBER;
-        hash = (53 * hash) + getAEAMIIECBOLList().hashCode();
+      hash = (37 * hash) + OFLOHJNHDGI_FIELD_NUMBER;
+      hash = (53 * hash) + getOFLOHJNHDGI();
+      if (getDynamicValueMapCount() > 0) {
+        hash = (37 * hash) + DYNAMIC_VALUE_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + getDynamicValueMapList().hashCode();
       }
-      hash = (37 * hash) + BGPJFOMGFOH_FIELD_NUMBER;
-      hash = (53 * hash) + getBGPJFOMGFOH();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -431,14 +431,14 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
         super.clear();
         bitField0_ = 0;
         abilityName_ = "";
-        if (aEAMIIECBOLBuilder_ == null) {
-          aEAMIIECBOL_ = java.util.Collections.emptyList();
+        oFLOHJNHDGI_ = 0;
+        if (dynamicValueMapBuilder_ == null) {
+          dynamicValueMap_ = java.util.Collections.emptyList();
         } else {
-          aEAMIIECBOL_ = null;
-          aEAMIIECBOLBuilder_.clear();
+          dynamicValueMap_ = null;
+          dynamicValueMapBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        bGPJFOMGFOH_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -472,14 +472,14 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.TriggerAbility._TriggerAbility result) {
-        if (aEAMIIECBOLBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
-            aEAMIIECBOL_ = java.util.Collections.unmodifiableList(aEAMIIECBOL_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+        if (dynamicValueMapBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            dynamicValueMap_ = java.util.Collections.unmodifiableList(dynamicValueMap_);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
-          result.aEAMIIECBOL_ = aEAMIIECBOL_;
+          result.dynamicValueMap_ = dynamicValueMap_;
         } else {
-          result.aEAMIIECBOL_ = aEAMIIECBOLBuilder_.build();
+          result.dynamicValueMap_ = dynamicValueMapBuilder_.build();
         }
       }
 
@@ -488,8 +488,8 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.abilityName_ = abilityName_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.bGPJFOMGFOH_ = bGPJFOMGFOH_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.oFLOHJNHDGI_ = oFLOHJNHDGI_;
         }
       }
 
@@ -510,34 +510,34 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (aEAMIIECBOLBuilder_ == null) {
-          if (!other.aEAMIIECBOL_.isEmpty()) {
-            if (aEAMIIECBOL_.isEmpty()) {
-              aEAMIIECBOL_ = other.aEAMIIECBOL_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+        if (other.getOFLOHJNHDGI() != 0) {
+          setOFLOHJNHDGI(other.getOFLOHJNHDGI());
+        }
+        if (dynamicValueMapBuilder_ == null) {
+          if (!other.dynamicValueMap_.isEmpty()) {
+            if (dynamicValueMap_.isEmpty()) {
+              dynamicValueMap_ = other.dynamicValueMap_;
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
-              ensureAEAMIIECBOLIsMutable();
-              aEAMIIECBOL_.addAll(other.aEAMIIECBOL_);
+              ensureDynamicValueMapIsMutable();
+              dynamicValueMap_.addAll(other.dynamicValueMap_);
             }
             onChanged();
           }
         } else {
-          if (!other.aEAMIIECBOL_.isEmpty()) {
-            if (aEAMIIECBOLBuilder_.isEmpty()) {
-              aEAMIIECBOLBuilder_.dispose();
-              aEAMIIECBOLBuilder_ = null;
-              aEAMIIECBOL_ = other.aEAMIIECBOL_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-              aEAMIIECBOLBuilder_ = 
+          if (!other.dynamicValueMap_.isEmpty()) {
+            if (dynamicValueMapBuilder_.isEmpty()) {
+              dynamicValueMapBuilder_.dispose();
+              dynamicValueMapBuilder_ = null;
+              dynamicValueMap_ = other.dynamicValueMap_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              dynamicValueMapBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetAEAMIIECBOLFieldBuilder() : null;
+                   internalGetDynamicValueMapFieldBuilder() : null;
             } else {
-              aEAMIIECBOLBuilder_.addAllMessages(other.aEAMIIECBOL_);
+              dynamicValueMapBuilder_.addAllMessages(other.dynamicValueMap_);
             }
           }
-        }
-        if (other.getBGPJFOMGFOH() != 0) {
-          setBGPJFOMGFOH(other.getBGPJFOMGFOH());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -569,8 +569,8 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
                 break;
               } // case 10
               case 16: {
-                bGPJFOMGFOH_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                oFLOHJNHDGI_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
@@ -578,11 +578,11 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
                     input.readMessage(
                         emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.parser(),
                         extensionRegistry);
-                if (aEAMIIECBOLBuilder_ == null) {
-                  ensureAEAMIIECBOLIsMutable();
-                  aEAMIIECBOL_.add(m);
+                if (dynamicValueMapBuilder_ == null) {
+                  ensureDynamicValueMapIsMutable();
+                  dynamicValueMap_.add(m);
                 } else {
-                  aEAMIIECBOLBuilder_.addMessage(m);
+                  dynamicValueMapBuilder_.addMessage(m);
                 }
                 break;
               } // case 26
@@ -675,270 +675,270 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> aEAMIIECBOL_ =
+      private int oFLOHJNHDGI_ ;
+      /**
+       * <code>uint32 OFLOHJNHDGI = 2;</code>
+       * @return The oFLOHJNHDGI.
+       */
+      @java.lang.Override
+      public int getOFLOHJNHDGI() {
+        return oFLOHJNHDGI_;
+      }
+      /**
+       * <code>uint32 OFLOHJNHDGI = 2;</code>
+       * @param value The oFLOHJNHDGI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOFLOHJNHDGI(int value) {
+
+        oFLOHJNHDGI_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 OFLOHJNHDGI = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOFLOHJNHDGI() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        oFLOHJNHDGI_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dynamicValueMap_ =
         java.util.Collections.emptyList();
-      private void ensureAEAMIIECBOLIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          aEAMIIECBOL_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry>(aEAMIIECBOL_);
-          bitField0_ |= 0x00000002;
+      private void ensureDynamicValueMapIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          dynamicValueMap_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry>(dynamicValueMap_);
+          bitField0_ |= 0x00000004;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> aEAMIIECBOLBuilder_;
+          emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> dynamicValueMapBuilder_;
 
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> getAEAMIIECBOLList() {
-        if (aEAMIIECBOLBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(aEAMIIECBOL_);
+      public java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> getDynamicValueMapList() {
+        if (dynamicValueMapBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(dynamicValueMap_);
         } else {
-          return aEAMIIECBOLBuilder_.getMessageList();
+          return dynamicValueMapBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public int getAEAMIIECBOLCount() {
-        if (aEAMIIECBOLBuilder_ == null) {
-          return aEAMIIECBOL_.size();
+      public int getDynamicValueMapCount() {
+        if (dynamicValueMapBuilder_ == null) {
+          return dynamicValueMap_.size();
         } else {
-          return aEAMIIECBOLBuilder_.getCount();
+          return dynamicValueMapBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry getAEAMIIECBOL(int index) {
-        if (aEAMIIECBOLBuilder_ == null) {
-          return aEAMIIECBOL_.get(index);
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry getDynamicValueMap(int index) {
+        if (dynamicValueMapBuilder_ == null) {
+          return dynamicValueMap_.get(index);
         } else {
-          return aEAMIIECBOLBuilder_.getMessage(index);
+          return dynamicValueMapBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public Builder setAEAMIIECBOL(
+      public Builder setDynamicValueMap(
           int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
-        if (aEAMIIECBOLBuilder_ == null) {
+        if (dynamicValueMapBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureAEAMIIECBOLIsMutable();
-          aEAMIIECBOL_.set(index, value);
+          ensureDynamicValueMapIsMutable();
+          dynamicValueMap_.set(index, value);
           onChanged();
         } else {
-          aEAMIIECBOLBuilder_.setMessage(index, value);
+          dynamicValueMapBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public Builder setAEAMIIECBOL(
+      public Builder setDynamicValueMap(
           int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder builderForValue) {
-        if (aEAMIIECBOLBuilder_ == null) {
-          ensureAEAMIIECBOLIsMutable();
-          aEAMIIECBOL_.set(index, builderForValue.build());
+        if (dynamicValueMapBuilder_ == null) {
+          ensureDynamicValueMapIsMutable();
+          dynamicValueMap_.set(index, builderForValue.build());
           onChanged();
         } else {
-          aEAMIIECBOLBuilder_.setMessage(index, builderForValue.build());
+          dynamicValueMapBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public Builder addAEAMIIECBOL(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
-        if (aEAMIIECBOLBuilder_ == null) {
+      public Builder addDynamicValueMap(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
+        if (dynamicValueMapBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureAEAMIIECBOLIsMutable();
-          aEAMIIECBOL_.add(value);
+          ensureDynamicValueMapIsMutable();
+          dynamicValueMap_.add(value);
           onChanged();
         } else {
-          aEAMIIECBOLBuilder_.addMessage(value);
+          dynamicValueMapBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public Builder addAEAMIIECBOL(
+      public Builder addDynamicValueMap(
           int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
-        if (aEAMIIECBOLBuilder_ == null) {
+        if (dynamicValueMapBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureAEAMIIECBOLIsMutable();
-          aEAMIIECBOL_.add(index, value);
+          ensureDynamicValueMapIsMutable();
+          dynamicValueMap_.add(index, value);
           onChanged();
         } else {
-          aEAMIIECBOLBuilder_.addMessage(index, value);
+          dynamicValueMapBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public Builder addAEAMIIECBOL(
+      public Builder addDynamicValueMap(
           emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder builderForValue) {
-        if (aEAMIIECBOLBuilder_ == null) {
-          ensureAEAMIIECBOLIsMutable();
-          aEAMIIECBOL_.add(builderForValue.build());
+        if (dynamicValueMapBuilder_ == null) {
+          ensureDynamicValueMapIsMutable();
+          dynamicValueMap_.add(builderForValue.build());
           onChanged();
         } else {
-          aEAMIIECBOLBuilder_.addMessage(builderForValue.build());
+          dynamicValueMapBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public Builder addAEAMIIECBOL(
+      public Builder addDynamicValueMap(
           int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder builderForValue) {
-        if (aEAMIIECBOLBuilder_ == null) {
-          ensureAEAMIIECBOLIsMutable();
-          aEAMIIECBOL_.add(index, builderForValue.build());
+        if (dynamicValueMapBuilder_ == null) {
+          ensureDynamicValueMapIsMutable();
+          dynamicValueMap_.add(index, builderForValue.build());
           onChanged();
         } else {
-          aEAMIIECBOLBuilder_.addMessage(index, builderForValue.build());
+          dynamicValueMapBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public Builder addAllAEAMIIECBOL(
+      public Builder addAllDynamicValueMap(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
-        if (aEAMIIECBOLBuilder_ == null) {
-          ensureAEAMIIECBOLIsMutable();
+        if (dynamicValueMapBuilder_ == null) {
+          ensureDynamicValueMapIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, aEAMIIECBOL_);
+              values, dynamicValueMap_);
           onChanged();
         } else {
-          aEAMIIECBOLBuilder_.addAllMessages(values);
+          dynamicValueMapBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public Builder clearAEAMIIECBOL() {
-        if (aEAMIIECBOLBuilder_ == null) {
-          aEAMIIECBOL_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+      public Builder clearDynamicValueMap() {
+        if (dynamicValueMapBuilder_ == null) {
+          dynamicValueMap_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
-          aEAMIIECBOLBuilder_.clear();
+          dynamicValueMapBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public Builder removeAEAMIIECBOL(int index) {
-        if (aEAMIIECBOLBuilder_ == null) {
-          ensureAEAMIIECBOLIsMutable();
-          aEAMIIECBOL_.remove(index);
+      public Builder removeDynamicValueMap(int index) {
+        if (dynamicValueMapBuilder_ == null) {
+          ensureDynamicValueMapIsMutable();
+          dynamicValueMap_.remove(index);
           onChanged();
         } else {
-          aEAMIIECBOLBuilder_.remove(index);
+          dynamicValueMapBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder getAEAMIIECBOLBuilder(
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder getDynamicValueMapBuilder(
           int index) {
-        return internalGetAEAMIIECBOLFieldBuilder().getBuilder(index);
+        return internalGetDynamicValueMapFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getAEAMIIECBOLOrBuilder(
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getDynamicValueMapOrBuilder(
           int index) {
-        if (aEAMIIECBOLBuilder_ == null) {
-          return aEAMIIECBOL_.get(index);  } else {
-          return aEAMIIECBOLBuilder_.getMessageOrBuilder(index);
+        if (dynamicValueMapBuilder_ == null) {
+          return dynamicValueMap_.get(index);  } else {
+          return dynamicValueMapBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> 
-           getAEAMIIECBOLOrBuilderList() {
-        if (aEAMIIECBOLBuilder_ != null) {
-          return aEAMIIECBOLBuilder_.getMessageOrBuilderList();
+           getDynamicValueMapOrBuilderList() {
+        if (dynamicValueMapBuilder_ != null) {
+          return dynamicValueMapBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(aEAMIIECBOL_);
+          return java.util.Collections.unmodifiableList(dynamicValueMap_);
         }
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder addAEAMIIECBOLBuilder() {
-        return internalGetAEAMIIECBOLFieldBuilder().addBuilder(
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder addDynamicValueMapBuilder() {
+        return internalGetDynamicValueMapFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder addAEAMIIECBOLBuilder(
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder addDynamicValueMapBuilder(
           int index) {
-        return internalGetAEAMIIECBOLFieldBuilder().addBuilder(
+        return internalGetDynamicValueMapFieldBuilder().addBuilder(
             index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .AbilityScalarValueEntry AEAMIIECBOL = 3;</code>
+       * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder> 
-           getAEAMIIECBOLBuilderList() {
-        return internalGetAEAMIIECBOLFieldBuilder().getBuilderList();
+           getDynamicValueMapBuilderList() {
+        return internalGetDynamicValueMapFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
           emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> 
-          internalGetAEAMIIECBOLFieldBuilder() {
-        if (aEAMIIECBOLBuilder_ == null) {
-          aEAMIIECBOLBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+          internalGetDynamicValueMapFieldBuilder() {
+        if (dynamicValueMapBuilder_ == null) {
+          dynamicValueMapBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder>(
-                  aEAMIIECBOL_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  dynamicValueMap_,
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
-          aEAMIIECBOL_ = null;
+          dynamicValueMap_ = null;
         }
-        return aEAMIIECBOLBuilder_;
-      }
-
-      private int bGPJFOMGFOH_ ;
-      /**
-       * <code>uint32 BGPJFOMGFOH = 2;</code>
-       * @return The bGPJFOMGFOH.
-       */
-      @java.lang.Override
-      public int getBGPJFOMGFOH() {
-        return bGPJFOMGFOH_;
-      }
-      /**
-       * <code>uint32 BGPJFOMGFOH = 2;</code>
-       * @param value The bGPJFOMGFOH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBGPJFOMGFOH(int value) {
-
-        bGPJFOMGFOH_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 BGPJFOMGFOH = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBGPJFOMGFOH() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        bGPJFOMGFOH_ = 0;
-        onChanged();
-        return this;
+        return dynamicValueMapBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_TriggerAbility)
@@ -1007,10 +1007,11 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\025_TriggerAbility.proto\032\035AbilityScalarVa" +
-      "lueEntry.proto\"k\n\017_TriggerAbility\022\024\n\014abi" +
-      "lity_name\030\001 \001(\t\022-\n\013AEAMIIECBOL\030\003 \003(\0132\030.A" +
-      "bilityScalarValueEntry\022\023\n\013BGPJFOMGFOH\030\002 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "lueEntry.proto\"q\n\017_TriggerAbility\022\024\n\014abi" +
+      "lity_name\030\001 \001(\t\022\023\n\013OFLOHJNHDGI\030\002 \001(\r\0223\n\021" +
+      "dynamic_value_map\030\003 \003(\0132\030.AbilityScalarV" +
+      "alueEntryB\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1022,7 +1023,7 @@ public final class TriggerAbility extends com.google.protobuf.GeneratedFile {
     internal_static__TriggerAbility_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TriggerAbility_descriptor,
-        new java.lang.String[] { "AbilityName", "AEAMIIECBOL", "BGPJFOMGFOH", });
+        new java.lang.String[] { "AbilityName", "OFLOHJNHDGI", "DynamicValueMap", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.getDescriptor();
   }

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29245
+message SetBeyondGachaWishItemReq {
+  uint32 schedule_id = 10;
+  bool PHCBGDCJCKL = 12;
+  uint32 _beyond_gacha_type = 14;
+  uint32 wish_item_id = 15;
+}

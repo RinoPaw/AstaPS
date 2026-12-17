@@ -14,30 +14,30 @@ import org.junit.jupiter.api.extension.ExtendWith;
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondGachaCatalogTest {
     @Test
-    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
+    @Tag("integration") // Requires the external resource pack.
     void everyBannerUsesARealPreviewAndBothCategoriesHaveTheirResourceTicket() throws Exception {
         var info = BeyondGachaCatalog.info();
         assertEquals(0, info.getRetcode());
-        assertEquals(19, info.getBeyondGachaInfoListCount());
+        assertEquals(21, info.getBeyondGachaInfoListCount());
         var schedules = new HashSet<Integer>();
         for (var banner : info.getBeyondGachaInfoListList()) {
             assertTrue(schedules.add(banner.getScheduleId()));
-            assertEquals(banner.getScheduleId(), banner.getNPGMIFEJBGC());
+            assertEquals(banner.getScheduleId(), banner.getPreviewId());
             assertTrue(banner.getBeginTime() < System.currentTimeMillis() / 1000);
             assertTrue(banner.getEndTime() > System.currentTimeMillis() / 1000);
             if (banner.getScheduleId() == 1) {
                 assertEquals(1000, banner.getBeyondGachaType());
                 assertEquals(233, banner.getCostItemId());
             } else {
-                assertTrue(banner.getScheduleId() >= 101 && banner.getScheduleId() <= 118);
+                assertTrue(banner.getScheduleId() >= 101 && banner.getScheduleId() <= 120);
                 assertEquals(2000, banner.getBeyondGachaType());
                 assertEquals(234, banner.getCostItemId());
             }
-            // NPGMIFEJBGC's native reader branch is tag 13528 (field 1691, varint).
+            // PreviewId's native reader branch is tag 16 (field 2, varint).
             var wire = CodedInputStream.newInstance(banner.toByteArray());
             boolean found = false;
             for (int tag; (tag = wire.readTag()) != 0; ) {
-                if (tag == 13528) {
+                if (tag == 16) {
                     assertEquals(banner.getScheduleId(), wire.readUInt32());
                     found = true;
                 } else wire.skipField(tag);
@@ -45,7 +45,7 @@ final class BeyondGachaCatalogTest {
             assertTrue(found);
         }
         var brief = new PacketBeyondGachaBriefInfoNotify();
-        assertEquals(8149, brief.getOpcode());
+        assertEquals(29864, brief.getOpcode());
         var previews = _BeyondGachaBriefInfoNotify.parseFrom(brief.getData());
         assertEquals(
                 schedules,

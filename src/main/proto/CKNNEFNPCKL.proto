@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EACCLJLEDMC.proto";
+
+message CKNNEFNPCKL {
+  repeated EACCLJLEDMC IDDHFNAJEKM = 1;
+  uint32 battle_pass_id = 2;
+}

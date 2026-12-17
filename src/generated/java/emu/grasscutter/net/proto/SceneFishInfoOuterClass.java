@@ -31,6 +31,18 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 fish_id = 1;</code>
+     * @return The fishId.
+     */
+    int getFishId();
+
+    /**
+     * <code>uint32 fish_pool_entity_id = 2;</code>
+     * @return The fishPoolEntityId.
+     */
+    int getFishPoolEntityId();
+
+    /**
      * <code>.Vector fish_pool_pos = 3;</code>
      * @return Whether the fishPoolPos field is set.
      */
@@ -46,28 +58,16 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFishPoolPosOrBuilder();
 
     /**
-     * <code>uint32 fish_id = 1;</code>
-     * @return The fishId.
-     */
-    int getFishId();
-
-    /**
-     * <code>uint32 last_shock_time = 5;</code>
-     * @return The lastShockTime.
-     */
-    int getLastShockTime();
-
-    /**
      * <code>uint32 fish_pool_gadget_id = 4;</code>
      * @return The fishPoolGadgetId.
      */
     int getFishPoolGadgetId();
 
     /**
-     * <code>uint32 fish_pool_entity_id = 2;</code>
-     * @return The fishPoolEntityId.
+     * <code>uint32 last_shock_time = 5;</code>
+     * @return The lastShockTime.
      */
-    int getFishPoolEntityId();
+    int getLastShockTime();
   }
   /**
    * Protobuf type {@code SceneFishInfo}
@@ -112,6 +112,28 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
     }
 
     private int bitField0_;
+    public static final int FISH_ID_FIELD_NUMBER = 1;
+    private int fishId_ = 0;
+    /**
+     * <code>uint32 fish_id = 1;</code>
+     * @return The fishId.
+     */
+    @java.lang.Override
+    public int getFishId() {
+      return fishId_;
+    }
+
+    public static final int FISH_POOL_ENTITY_ID_FIELD_NUMBER = 2;
+    private int fishPoolEntityId_ = 0;
+    /**
+     * <code>uint32 fish_pool_entity_id = 2;</code>
+     * @return The fishPoolEntityId.
+     */
+    @java.lang.Override
+    public int getFishPoolEntityId() {
+      return fishPoolEntityId_;
+    }
+
     public static final int FISH_POOL_POS_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector fishPoolPos_;
     /**
@@ -138,28 +160,6 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
       return fishPoolPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : fishPoolPos_;
     }
 
-    public static final int FISH_ID_FIELD_NUMBER = 1;
-    private int fishId_ = 0;
-    /**
-     * <code>uint32 fish_id = 1;</code>
-     * @return The fishId.
-     */
-    @java.lang.Override
-    public int getFishId() {
-      return fishId_;
-    }
-
-    public static final int LAST_SHOCK_TIME_FIELD_NUMBER = 5;
-    private int lastShockTime_ = 0;
-    /**
-     * <code>uint32 last_shock_time = 5;</code>
-     * @return The lastShockTime.
-     */
-    @java.lang.Override
-    public int getLastShockTime() {
-      return lastShockTime_;
-    }
-
     public static final int FISH_POOL_GADGET_ID_FIELD_NUMBER = 4;
     private int fishPoolGadgetId_ = 0;
     /**
@@ -171,15 +171,15 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
       return fishPoolGadgetId_;
     }
 
-    public static final int FISH_POOL_ENTITY_ID_FIELD_NUMBER = 2;
-    private int fishPoolEntityId_ = 0;
+    public static final int LAST_SHOCK_TIME_FIELD_NUMBER = 5;
+    private int lastShockTime_ = 0;
     /**
-     * <code>uint32 fish_pool_entity_id = 2;</code>
-     * @return The fishPoolEntityId.
+     * <code>uint32 last_shock_time = 5;</code>
+     * @return The lastShockTime.
      */
     @java.lang.Override
-    public int getFishPoolEntityId() {
-      return fishPoolEntityId_;
+    public int getLastShockTime() {
+      return lastShockTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -259,19 +259,19 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.SceneFishInfoOuterClass.SceneFishInfo other = (emu.grasscutter.net.proto.SceneFishInfoOuterClass.SceneFishInfo) obj;
 
+      if (getFishId()
+          != other.getFishId()) return false;
+      if (getFishPoolEntityId()
+          != other.getFishPoolEntityId()) return false;
       if (hasFishPoolPos() != other.hasFishPoolPos()) return false;
       if (hasFishPoolPos()) {
         if (!getFishPoolPos()
             .equals(other.getFishPoolPos())) return false;
       }
-      if (getFishId()
-          != other.getFishId()) return false;
-      if (getLastShockTime()
-          != other.getLastShockTime()) return false;
       if (getFishPoolGadgetId()
           != other.getFishPoolGadgetId()) return false;
-      if (getFishPoolEntityId()
-          != other.getFishPoolEntityId()) return false;
+      if (getLastShockTime()
+          != other.getLastShockTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -283,18 +283,18 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FISH_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getFishId();
+      hash = (37 * hash) + FISH_POOL_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getFishPoolEntityId();
       if (hasFishPoolPos()) {
         hash = (37 * hash) + FISH_POOL_POS_FIELD_NUMBER;
         hash = (53 * hash) + getFishPoolPos().hashCode();
       }
-      hash = (37 * hash) + FISH_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getFishId();
-      hash = (37 * hash) + LAST_SHOCK_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getLastShockTime();
       hash = (37 * hash) + FISH_POOL_GADGET_ID_FIELD_NUMBER;
       hash = (53 * hash) + getFishPoolGadgetId();
-      hash = (37 * hash) + FISH_POOL_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getFishPoolEntityId();
+      hash = (37 * hash) + LAST_SHOCK_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getLastShockTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -432,15 +432,15 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        fishId_ = 0;
+        fishPoolEntityId_ = 0;
         fishPoolPos_ = null;
         if (fishPoolPosBuilder_ != null) {
           fishPoolPosBuilder_.dispose();
           fishPoolPosBuilder_ = null;
         }
-        fishId_ = 0;
-        lastShockTime_ = 0;
         fishPoolGadgetId_ = 0;
-        fishPoolEntityId_ = 0;
+        lastShockTime_ = 0;
         return this;
       }
 
@@ -474,24 +474,24 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
 
       private void buildPartial0(emu.grasscutter.net.proto.SceneFishInfoOuterClass.SceneFishInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.fishId_ = fishId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.fishPoolEntityId_ = fishPoolEntityId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.fishPoolPos_ = fishPoolPosBuilder_ == null
               ? fishPoolPos_
               : fishPoolPosBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.fishId_ = fishId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.lastShockTime_ = lastShockTime_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.fishPoolGadgetId_ = fishPoolGadgetId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.fishPoolEntityId_ = fishPoolEntityId_;
+          result.lastShockTime_ = lastShockTime_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -508,20 +508,20 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SceneFishInfoOuterClass.SceneFishInfo other) {
         if (other == emu.grasscutter.net.proto.SceneFishInfoOuterClass.SceneFishInfo.getDefaultInstance()) return this;
-        if (other.hasFishPoolPos()) {
-          mergeFishPoolPos(other.getFishPoolPos());
-        }
         if (other.getFishId() != 0) {
           setFishId(other.getFishId());
         }
-        if (other.getLastShockTime() != 0) {
-          setLastShockTime(other.getLastShockTime());
+        if (other.getFishPoolEntityId() != 0) {
+          setFishPoolEntityId(other.getFishPoolEntityId());
+        }
+        if (other.hasFishPoolPos()) {
+          mergeFishPoolPos(other.getFishPoolPos());
         }
         if (other.getFishPoolGadgetId() != 0) {
           setFishPoolGadgetId(other.getFishPoolGadgetId());
         }
-        if (other.getFishPoolEntityId() != 0) {
-          setFishPoolEntityId(other.getFishPoolEntityId());
+        if (other.getLastShockTime() != 0) {
+          setLastShockTime(other.getLastShockTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -549,19 +549,19 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
                 break;
               case 8: {
                 fishId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 fishPoolEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 input.readMessage(
                     internalGetFishPoolPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 32: {
@@ -571,7 +571,7 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
               } // case 32
               case 40: {
                 lastShockTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -591,6 +591,70 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
+      private int fishId_ ;
+      /**
+       * <code>uint32 fish_id = 1;</code>
+       * @return The fishId.
+       */
+      @java.lang.Override
+      public int getFishId() {
+        return fishId_;
+      }
+      /**
+       * <code>uint32 fish_id = 1;</code>
+       * @param value The fishId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFishId(int value) {
+
+        fishId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 fish_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFishId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        fishId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int fishPoolEntityId_ ;
+      /**
+       * <code>uint32 fish_pool_entity_id = 2;</code>
+       * @return The fishPoolEntityId.
+       */
+      @java.lang.Override
+      public int getFishPoolEntityId() {
+        return fishPoolEntityId_;
+      }
+      /**
+       * <code>uint32 fish_pool_entity_id = 2;</code>
+       * @param value The fishPoolEntityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFishPoolEntityId(int value) {
+
+        fishPoolEntityId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 fish_pool_entity_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFishPoolEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        fishPoolEntityId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector fishPoolPos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> fishPoolPosBuilder_;
@@ -599,7 +663,7 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
        * @return Whether the fishPoolPos field is set.
        */
       public boolean hasFishPoolPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.Vector fish_pool_pos = 3;</code>
@@ -622,7 +686,7 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
         } else {
           fishPoolPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -636,7 +700,7 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
         } else {
           fishPoolPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -645,7 +709,7 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
        */
       public Builder mergeFishPoolPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (fishPoolPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             fishPoolPos_ != null &&
             fishPoolPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getFishPoolPosBuilder().mergeFrom(value);
@@ -656,7 +720,7 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
           fishPoolPosBuilder_.mergeFrom(value);
         }
         if (fishPoolPos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -665,7 +729,7 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
        * <code>.Vector fish_pool_pos = 3;</code>
        */
       public Builder clearFishPoolPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         fishPoolPos_ = null;
         if (fishPoolPosBuilder_ != null) {
           fishPoolPosBuilder_.dispose();
@@ -678,7 +742,7 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
        * <code>.Vector fish_pool_pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getFishPoolPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetFishPoolPosFieldBuilder().getBuilder();
       }
@@ -708,70 +772,6 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
           fishPoolPos_ = null;
         }
         return fishPoolPosBuilder_;
-      }
-
-      private int fishId_ ;
-      /**
-       * <code>uint32 fish_id = 1;</code>
-       * @return The fishId.
-       */
-      @java.lang.Override
-      public int getFishId() {
-        return fishId_;
-      }
-      /**
-       * <code>uint32 fish_id = 1;</code>
-       * @param value The fishId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFishId(int value) {
-
-        fishId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 fish_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFishId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        fishId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int lastShockTime_ ;
-      /**
-       * <code>uint32 last_shock_time = 5;</code>
-       * @return The lastShockTime.
-       */
-      @java.lang.Override
-      public int getLastShockTime() {
-        return lastShockTime_;
-      }
-      /**
-       * <code>uint32 last_shock_time = 5;</code>
-       * @param value The lastShockTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLastShockTime(int value) {
-
-        lastShockTime_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 last_shock_time = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLastShockTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        lastShockTime_ = 0;
-        onChanged();
-        return this;
       }
 
       private int fishPoolGadgetId_ ;
@@ -806,34 +806,34 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
-      private int fishPoolEntityId_ ;
+      private int lastShockTime_ ;
       /**
-       * <code>uint32 fish_pool_entity_id = 2;</code>
-       * @return The fishPoolEntityId.
+       * <code>uint32 last_shock_time = 5;</code>
+       * @return The lastShockTime.
        */
       @java.lang.Override
-      public int getFishPoolEntityId() {
-        return fishPoolEntityId_;
+      public int getLastShockTime() {
+        return lastShockTime_;
       }
       /**
-       * <code>uint32 fish_pool_entity_id = 2;</code>
-       * @param value The fishPoolEntityId to set.
+       * <code>uint32 last_shock_time = 5;</code>
+       * @param value The lastShockTime to set.
        * @return This builder for chaining.
        */
-      public Builder setFishPoolEntityId(int value) {
+      public Builder setLastShockTime(int value) {
 
-        fishPoolEntityId_ = value;
+        lastShockTime_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 fish_pool_entity_id = 2;</code>
+       * <code>uint32 last_shock_time = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFishPoolEntityId() {
+      public Builder clearLastShockTime() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        fishPoolEntityId_ = 0;
+        lastShockTime_ = 0;
         onChanged();
         return this;
       }
@@ -904,10 +904,10 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023SceneFishInfo.proto\032\014Vector.proto\"\223\001\n\r" +
-      "SceneFishInfo\022\036\n\rfish_pool_pos\030\003 \001(\0132\007.V" +
-      "ector\022\017\n\007fish_id\030\001 \001(\r\022\027\n\017last_shock_tim" +
-      "e\030\005 \001(\r\022\033\n\023fish_pool_gadget_id\030\004 \001(\r\022\033\n\023" +
-      "fish_pool_entity_id\030\002 \001(\rB\033\n\031emu.grasscu" +
+      "SceneFishInfo\022\017\n\007fish_id\030\001 \001(\r\022\033\n\023fish_p" +
+      "ool_entity_id\030\002 \001(\r\022\036\n\rfish_pool_pos\030\003 \001" +
+      "(\0132\007.Vector\022\033\n\023fish_pool_gadget_id\030\004 \001(\r" +
+      "\022\027\n\017last_shock_time\030\005 \001(\rB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -920,7 +920,7 @@ public final class SceneFishInfoOuterClass extends com.google.protobuf.Generated
     internal_static_SceneFishInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneFishInfo_descriptor,
-        new java.lang.String[] { "FishPoolPos", "FishId", "LastShockTime", "FishPoolGadgetId", "FishPoolEntityId", });
+        new java.lang.String[] { "FishId", "FishPoolEntityId", "FishPoolPos", "FishPoolGadgetId", "LastShockTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

@@ -31,12 +31,6 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_new_record = 3;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
-
-    /**
      * <code>.GalleryStopReason reason = 4;</code>
      * @return The enum numeric value on the wire for reason.
      */
@@ -48,28 +42,34 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
 
     /**
-     * <code>uint32 item_num = 2;</code>
-     * @return The itemNum.
-     */
-    int getItemNum();
-
-    /**
-     * <code>uint32 MOEKEMAHBNN = 10;</code>
-     * @return The mOEKEMAHBNN.
-     */
-    int getMOEKEMAHBNN();
-
-    /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 score = 6;</code>
+     * <code>bool is_new_record = 9;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
+
+    /**
+     * <code>uint32 item_num = 11;</code>
+     * @return The itemNum.
+     */
+    int getItemNum();
+
+    /**
+     * <code>uint32 score = 14;</code>
      * @return The score.
      */
     int getScore();
+
+    /**
+     * <code>uint32 KGJGFLGNEON = 15;</code>
+     * @return The kGJGFLGNEON.
+     */
+    int getKGJGFLGNEON();
   }
   /**
    * Protobuf type {@code _RankedMatchShootingSettleInfo}
@@ -114,17 +114,6 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.RankedMatchShootingSettleInfo._RankedMatchShootingSettleInfo.class, emu.grasscutter.net.proto.RankedMatchShootingSettleInfo._RankedMatchShootingSettleInfo.Builder.class);
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 3;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
-    }
-
     public static final int REASON_FIELD_NUMBER = 4;
     private int reason_ = 0;
     /**
@@ -143,32 +132,10 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
       return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
     }
 
-    public static final int ITEM_NUM_FIELD_NUMBER = 2;
-    private int itemNum_ = 0;
-    /**
-     * <code>uint32 item_num = 2;</code>
-     * @return The itemNum.
-     */
-    @java.lang.Override
-    public int getItemNum() {
-      return itemNum_;
-    }
-
-    public static final int MOEKEMAHBNN_FIELD_NUMBER = 10;
-    private int mOEKEMAHBNN_ = 0;
-    /**
-     * <code>uint32 MOEKEMAHBNN = 10;</code>
-     * @return The mOEKEMAHBNN.
-     */
-    @java.lang.Override
-    public int getMOEKEMAHBNN() {
-      return mOEKEMAHBNN_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 8;
+    public static final int LEVEL_ID_FIELD_NUMBER = 7;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -176,15 +143,48 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
       return levelId_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 6;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 9;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 9;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
+    }
+
+    public static final int ITEM_NUM_FIELD_NUMBER = 11;
+    private int itemNum_ = 0;
+    /**
+     * <code>uint32 item_num = 11;</code>
+     * @return The itemNum.
+     */
+    @java.lang.Override
+    public int getItemNum() {
+      return itemNum_;
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 14;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 6;</code>
+     * <code>uint32 score = 14;</code>
      * @return The score.
      */
     @java.lang.Override
     public int getScore() {
       return score_;
+    }
+
+    public static final int KGJGFLGNEON_FIELD_NUMBER = 15;
+    private int kGJGFLGNEON_ = 0;
+    /**
+     * <code>uint32 KGJGFLGNEON = 15;</code>
+     * @return The kGJGFLGNEON.
+     */
+    @java.lang.Override
+    public int getKGJGFLGNEON() {
+      return kGJGFLGNEON_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -201,51 +201,51 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (itemNum_ != 0) {
-        output.writeUInt32(2, itemNum_);
-      }
-      if (isNewRecord_ != false) {
-        output.writeBool(3, isNewRecord_);
-      }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         output.writeEnum(4, reason_);
       }
-      if (score_ != 0) {
-        output.writeUInt32(6, score_);
-      }
       if (levelId_ != 0) {
-        output.writeUInt32(8, levelId_);
+        output.writeUInt32(7, levelId_);
       }
-      if (mOEKEMAHBNN_ != 0) {
-        output.writeUInt32(10, mOEKEMAHBNN_);
+      if (isNewRecord_ != false) {
+        output.writeBool(9, isNewRecord_);
+      }
+      if (itemNum_ != 0) {
+        output.writeUInt32(11, itemNum_);
+      }
+      if (score_ != 0) {
+        output.writeUInt32(14, score_);
+      }
+      if (kGJGFLGNEON_ != 0) {
+        output.writeUInt32(15, kGJGFLGNEON_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (itemNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, itemNum_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isNewRecord_);
-      }
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(4, reason_);
       }
-      if (score_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, score_);
-      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, levelId_);
+          .computeUInt32Size(7, levelId_);
       }
-      if (mOEKEMAHBNN_ != 0) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, mOEKEMAHBNN_);
+          .computeBoolSize(9, isNewRecord_);
+      }
+      if (itemNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, itemNum_);
+      }
+      if (score_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, score_);
+      }
+      if (kGJGFLGNEON_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, kGJGFLGNEON_);
       }
       return size;
     }
@@ -271,17 +271,17 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.RankedMatchShootingSettleInfo._RankedMatchShootingSettleInfo other = (emu.grasscutter.net.proto.RankedMatchShootingSettleInfo._RankedMatchShootingSettleInfo) obj;
 
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (reason_ != other.reason_) return false;
-      if (getItemNum()
-          != other.getItemNum()) return false;
-      if (getMOEKEMAHBNN()
-          != other.getMOEKEMAHBNN()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (getItemNum()
+          != other.getItemNum()) return false;
       if (getScore()
           != other.getScore()) return false;
+      if (getKGJGFLGNEON()
+          != other.getKGJGFLGNEON()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -293,19 +293,19 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + REASON_FIELD_NUMBER;
+      hash = (53 * hash) + reason_;
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + REASON_FIELD_NUMBER;
-      hash = (53 * hash) + reason_;
       hash = (37 * hash) + ITEM_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getItemNum();
-      hash = (37 * hash) + MOEKEMAHBNN_FIELD_NUMBER;
-      hash = (53 * hash) + getMOEKEMAHBNN();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getScore();
+      hash = (37 * hash) + KGJGFLGNEON_FIELD_NUMBER;
+      hash = (53 * hash) + getKGJGFLGNEON();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -437,12 +437,12 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isNewRecord_ = false;
         reason_ = 0;
-        itemNum_ = 0;
-        mOEKEMAHBNN_ = 0;
         levelId_ = 0;
+        isNewRecord_ = false;
+        itemNum_ = 0;
         score_ = 0;
+        kGJGFLGNEON_ = 0;
         return this;
       }
 
@@ -477,22 +477,22 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.RankedMatchShootingSettleInfo._RankedMatchShootingSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.reason_ = reason_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.itemNum_ = itemNum_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.mOEKEMAHBNN_ = mOEKEMAHBNN_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isNewRecord_ = isNewRecord_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.itemNum_ = itemNum_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.score_ = score_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.kGJGFLGNEON_ = kGJGFLGNEON_;
         }
       }
 
@@ -508,23 +508,23 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RankedMatchShootingSettleInfo._RankedMatchShootingSettleInfo other) {
         if (other == emu.grasscutter.net.proto.RankedMatchShootingSettleInfo._RankedMatchShootingSettleInfo.getDefaultInstance()) return this;
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
-        }
         if (other.reason_ != 0) {
           setReasonValue(other.getReasonValue());
-        }
-        if (other.getItemNum() != 0) {
-          setItemNum(other.getItemNum());
-        }
-        if (other.getMOEKEMAHBNN() != 0) {
-          setMOEKEMAHBNN(other.getMOEKEMAHBNN());
         }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
+        }
+        if (other.getItemNum() != 0) {
+          setItemNum(other.getItemNum());
+        }
         if (other.getScore() != 0) {
           setScore(other.getScore());
+        }
+        if (other.getKGJGFLGNEON() != 0) {
+          setKGJGFLGNEON(other.getKGJGFLGNEON());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -550,36 +550,36 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 16: {
-                itemNum_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 24: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
               case 32: {
                 reason_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 32
-              case 48: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 48
-              case 64: {
+              case 56: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 80: {
-                mOEKEMAHBNN_ = input.readUInt32();
+              } // case 56
+              case 72: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 72
+              case 88: {
+                itemNum_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 80
+              } // case 88
+              case 112: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 112
+              case 120: {
+                kGJGFLGNEON_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -597,38 +597,6 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 3;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 3;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
       private int reason_ = 0;
       /**
        * <code>.GalleryStopReason reason = 4;</code>
@@ -644,7 +612,7 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
        */
       public Builder setReasonValue(int value) {
         reason_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -665,7 +633,7 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
        */
       public Builder setReason(emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         reason_ = value.getNumber();
         onChanged();
         return this;
@@ -675,79 +643,15 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearReason() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         reason_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int itemNum_ ;
-      /**
-       * <code>uint32 item_num = 2;</code>
-       * @return The itemNum.
-       */
-      @java.lang.Override
-      public int getItemNum() {
-        return itemNum_;
-      }
-      /**
-       * <code>uint32 item_num = 2;</code>
-       * @param value The itemNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setItemNum(int value) {
-
-        itemNum_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 item_num = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearItemNum() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        itemNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int mOEKEMAHBNN_ ;
-      /**
-       * <code>uint32 MOEKEMAHBNN = 10;</code>
-       * @return The mOEKEMAHBNN.
-       */
-      @java.lang.Override
-      public int getMOEKEMAHBNN() {
-        return mOEKEMAHBNN_;
-      }
-      /**
-       * <code>uint32 MOEKEMAHBNN = 10;</code>
-       * @param value The mOEKEMAHBNN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMOEKEMAHBNN(int value) {
-
-        mOEKEMAHBNN_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 MOEKEMAHBNN = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMOEKEMAHBNN() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        mOEKEMAHBNN_ = 0;
         onChanged();
         return this;
       }
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -755,31 +659,95 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 7;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000002);
         levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 9;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 9;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int itemNum_ ;
+      /**
+       * <code>uint32 item_num = 11;</code>
+       * @return The itemNum.
+       */
+      @java.lang.Override
+      public int getItemNum() {
+        return itemNum_;
+      }
+      /**
+       * <code>uint32 item_num = 11;</code>
+       * @param value The itemNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemNum(int value) {
+
+        itemNum_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 item_num = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemNum() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        itemNum_ = 0;
         onChanged();
         return this;
       }
 
       private int score_ ;
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 14;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -787,24 +755,56 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
         return score_;
       }
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 14;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
       public Builder setScore(int value) {
 
         score_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 score = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        score_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int kGJGFLGNEON_ ;
+      /**
+       * <code>uint32 KGJGFLGNEON = 15;</code>
+       * @return The kGJGFLGNEON.
+       */
+      @java.lang.Override
+      public int getKGJGFLGNEON() {
+        return kGJGFLGNEON_;
+      }
+      /**
+       * <code>uint32 KGJGFLGNEON = 15;</code>
+       * @param value The kGJGFLGNEON to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKGJGFLGNEON(int value) {
+
+        kGJGFLGNEON_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 KGJGFLGNEON = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearScore() {
+      public Builder clearKGJGFLGNEON() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        score_ = 0;
+        kGJGFLGNEON_ = 0;
         onChanged();
         return this;
       }
@@ -876,10 +876,10 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n$_RankedMatchShootingSettleInfo.proto\032\027" +
       "GalleryStopReason.proto\"\243\001\n\036_RankedMatch" +
-      "ShootingSettleInfo\022\025\n\ris_new_record\030\003 \001(" +
-      "\010\022\"\n\006reason\030\004 \001(\0162\022.GalleryStopReason\022\020\n" +
-      "\010item_num\030\002 \001(\r\022\023\n\013MOEKEMAHBNN\030\n \001(\r\022\020\n\010" +
-      "level_id\030\010 \001(\r\022\r\n\005score\030\006 \001(\rB\033\n\031emu.gra" +
+      "ShootingSettleInfo\022\"\n\006reason\030\004 \001(\0162\022.Gal" +
+      "leryStopReason\022\020\n\010level_id\030\007 \001(\r\022\025\n\ris_n" +
+      "ew_record\030\t \001(\010\022\020\n\010item_num\030\013 \001(\r\022\r\n\005sco" +
+      "re\030\016 \001(\r\022\023\n\013KGJGFLGNEON\030\017 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -892,7 +892,7 @@ public final class RankedMatchShootingSettleInfo extends com.google.protobuf.Gen
     internal_static__RankedMatchShootingSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__RankedMatchShootingSettleInfo_descriptor,
-        new java.lang.String[] { "IsNewRecord", "Reason", "ItemNum", "MOEKEMAHBNN", "LevelId", "Score", });
+        new java.lang.String[] { "Reason", "LevelId", "IsNewRecord", "ItemNum", "Score", "KGJGFLGNEON", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.getDescriptor();
   }

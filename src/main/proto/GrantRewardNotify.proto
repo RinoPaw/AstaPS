@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Reward.proto";
+
+// CmdId: 8605
+message GrantRewardNotify {
+  Reward reward = 15;
+}

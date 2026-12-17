@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 9396
+message ActivityReadPushTipsReq {
+  repeated uint32 activity_push_tips_id_list = 6;
+  uint32 activity_id = 9;
+}

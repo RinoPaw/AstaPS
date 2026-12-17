@@ -2,24 +2,34 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "BBCHHKCMIOJ.proto";
-import "CDOHBLNEKCJ.proto";
-import "CKFHELMIGOP.proto";
-import "FLJBHAGNLOF.proto";
-import "HMNAKLDLGGF.proto";
-import "KKILGCLBMCJ.proto";
-import "LGNCGIEICJJ.proto";
-import "MKJLLPCIMCM.proto";
-import "MPJDIGIFJMA.proto";
+import "AIHJCLPBEBC.proto";
+import "ALKFHFDHCLA.proto";
+import "AlchemySimOrderExamInfo.proto";
+import "DFIPBOBBKJI.proto";
+import "EFIGJBIKBNC.proto";
+import "FBLKOAMNDKB.proto";
+import "ICCNHGINJCK.proto";
+import "NBHLFIPBINI.proto";
+import "NOGGKMJJJME.proto";
 
 message _AlchemySimDetailInfo {
-  repeated CDOHBLNEKCJ CCKABEMPMAP = 20000;
-  KKILGCLBMCJ KINNLCJKLGL = 20001;
-  MKJLLPCIMCM BJLMKGHFMDA = 20002;
-  repeated LGNCGIEICJJ NLKBEFDOFKN = 20003;
-  FLJBHAGNLOF IJGCBAKELPE = 20004;
-  HMNAKLDLGGF KLIJBFPJEDF = 20005;
-  MPJDIGIFJMA AEGECEPLBKK = 20006;
-  BBCHHKCMIOJ basic_info = 2;
-  CKFHELMIGOP PMMPDHCPONP = 20007;
+  message BasicInfo {
+    uint32 JKANBDFLMMK = 3;
+    uint32 BFOFDHGJMGN = 4;
+    bool JFFPHMFLLHB = 6;
+    uint32 ICBMKHLMIBP = 8;
+    repeated uint32 KMFEGADMOFP = 9;
+    uint32 KALMOIHJBJP = 11;
+    AIHJCLPBEBC JPHMDAIMPJB = 12;
+    uint32 AKJGCMFPFJP = 13;
+  }
+  DFIPBOBBKJI KPIGNOIGMFH = 1;
+  AlchemySimOrderExamInfo OOGIHIKOMJP = 2;
+  repeated NBHLFIPBINI MAJFIHPNFIM = 4;
+  repeated EFIGJBIKBNC GDIGMJGPHIN = 5;
+  _AlchemySimDetailInfo.BasicInfo basic_info = 8;
+  ICCNHGINJCK LHCAKIOJPFH = 9;
+  NOGGKMJJJME JPPDEEEBJJE = 12;
+  ALKFHFDHCLA FLOGPCCDEGG = 14;
+  FBLKOAMNDKB EBOJJHOPACK = 15;
 }

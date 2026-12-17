@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+import "VineManRunPlatformInfo.proto";
+
+message EvtSyncTransform {
+  uint32 entity_id = 3;
+  Vector entity_pos = 8;
+  Vector entity_rot = 13;
+  VineManRunPlatformInfo vine_man_run_platform = 14;
+}

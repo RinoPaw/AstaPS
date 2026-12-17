@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "KFGKNLHHMPM.proto";
-
-message ClientTriggerComp {
-  repeated KFGKNLHHMPM JOKGNNLKIOP = 1;
-}

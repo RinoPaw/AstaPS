@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MusicGameBookSettings.proto";
+
+// CmdId: 4788
+message MusicGameMetronomeSettingRsp {
+  int32 retcode = 13;
+  MusicGameBookSettings setting = 14;
+}

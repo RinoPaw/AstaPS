@@ -31,11 +31,11 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+     * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
      */
     int getPropMapCount();
     /**
-     * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+     * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
      */
     boolean containsPropMap(
         int key);
@@ -46,29 +46,33 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
     java.util.Map<java.lang.Integer, java.lang.Long>
     getPropMap();
     /**
-     * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+     * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Long>
     getPropMapMap();
     /**
-     * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+     * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
      */
     long getPropMapOrDefault(
         int key,
         long defaultValue);
     /**
-     * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+     * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
      */
     long getPropMapOrThrow(
         int key);
 
     /**
-     * <code>uint64 avatar_guid = 5;</code>
+     * <code>uint64 avatar_guid = 6;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
   }
   /**
+   * <pre>
+   * CmdId: 7476
+   * </pre>
+   *
    * Protobuf type {@code AvatarPropNotify}
    */
   public static final class AvatarPropNotify extends
@@ -107,7 +111,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 3:
+        case 1:
           return internalGetPropMap();
         default:
           throw new RuntimeException(
@@ -122,7 +126,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.AvatarPropNotifyOuterClass.AvatarPropNotify.class, emu.grasscutter.net.proto.AvatarPropNotifyOuterClass.AvatarPropNotify.Builder.class);
     }
 
-    public static final int PROP_MAP_FIELD_NUMBER = 3;
+    public static final int PROP_MAP_FIELD_NUMBER = 1;
     private static final class PropMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Long> defaultEntry =
@@ -149,7 +153,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
       return internalGetPropMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+     * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
      */
     @java.lang.Override
     public boolean containsPropMap(
@@ -166,14 +170,14 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
       return getPropMapMap();
     }
     /**
-     * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+     * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Long> getPropMapMap() {
       return internalGetPropMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+     * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
      */
     @java.lang.Override
     public long getPropMapOrDefault(
@@ -185,7 +189,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+     * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
      */
     @java.lang.Override
     public long getPropMapOrThrow(
@@ -199,10 +203,10 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
       return map.get(key);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 5;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 6;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 5;</code>
+     * <code>uint64 avatar_guid = 6;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -229,9 +233,9 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
           output,
           internalGetPropMap(),
           PropMapDefaultEntryHolder.defaultEntry,
-          3);
+          1);
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(5, avatarGuid_);
+        output.writeUInt64(6, avatarGuid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -245,11 +249,11 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(3, propMap__);
+            .computeMessageSize(1, propMap__);
       }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, avatarGuid_);
+          .computeUInt64Size(6, avatarGuid_);
       }
       return size;
     }
@@ -395,6 +399,10 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7476
+     * </pre>
+     *
      * Protobuf type {@code AvatarPropNotify}
      */
     public static final class Builder extends
@@ -410,7 +418,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 1:
             return internalGetPropMap();
           default:
             throw new RuntimeException(
@@ -421,7 +429,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 3:
+          case 1:
             return internalGetMutablePropMap();
           default:
             throw new RuntimeException(
@@ -536,7 +544,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 10: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Long>
                 propMap__ = input.readMessage(
                     PropMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -544,12 +552,12 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
                     propMap__.getKey(), propMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
-              case 40: {
+              } // case 10
+              case 48: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -594,7 +602,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
         return internalGetPropMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+       * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
        */
       @java.lang.Override
       public boolean containsPropMap(
@@ -611,14 +619,14 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
         return getPropMapMap();
       }
       /**
-       * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+       * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Long> getPropMapMap() {
         return internalGetPropMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+       * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
        */
       @java.lang.Override
       public long getPropMapOrDefault(
@@ -630,7 +638,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+       * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
        */
       @java.lang.Override
       public long getPropMapOrThrow(
@@ -650,7 +658,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+       * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
        */
       public Builder removePropMap(
           int key) {
@@ -669,7 +677,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
         return internalGetMutablePropMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+       * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
        */
       public Builder putPropMap(
           int key,
@@ -682,7 +690,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>map&lt;uint32, int64&gt; prop_map = 3;</code>
+       * <code>map&lt;uint32, int64&gt; prop_map = 1;</code>
        */
       public Builder putAllPropMap(
           java.util.Map<java.lang.Integer, java.lang.Long> values) {
@@ -694,7 +702,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 6;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -702,7 +710,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 6;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -714,7 +722,7 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>uint64 avatar_guid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -795,8 +803,8 @@ public final class AvatarPropNotifyOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026AvatarPropNotify.proto\"\211\001\n\020AvatarPropN" +
-      "otify\0220\n\010prop_map\030\003 \003(\0132\036.AvatarPropNoti" +
-      "fy.PropMapEntry\022\023\n\013avatar_guid\030\005 \001(\004\032.\n\014" +
+      "otify\0220\n\010prop_map\030\001 \003(\0132\036.AvatarPropNoti" +
+      "fy.PropMapEntry\022\023\n\013avatar_guid\030\006 \001(\004\032.\n\014" +
       "PropMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\003" +
       ":\0028\001B\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"

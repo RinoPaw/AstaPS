@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MCJKOCNHCAD.proto";
+import "NFFIAGJKIPO.proto";
+
+message IMKEKOAKBLD {
+  NFFIAGJKIPO icon_edit_data = 1;
+  MCJKOCNHCAD text_edit_data = 2;
+  uint32 CEHEDKLGAJL = 3;
+}

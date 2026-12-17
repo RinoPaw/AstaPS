@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message GAKLNAKHPKF {
+  int32 PGEBEGKLBJI = 1;
+  Vector NNBKMIJIOLL = 6;
+  Vector LOLDDOINEOM = 10;
+  int32 OJLPKBMOHOD = 15;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message RoleCombatFinishedLevelInfo {
+  uint32 level_id = 1;
+  uint32 tarot_card_id = 4;
+  bool is_finish = 5;
+  bool is_star_obtained = 7;
+  uint32 count = 9;
+  repeated uint32 OGDFFKLHEEE = 13;
+  uint32 GAFICBBFJHL = 15;
+}

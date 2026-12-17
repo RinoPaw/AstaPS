@@ -1,0 +1,66 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IHHJIFFBHJL.proto";
+import "KFLLFCAOMLF.proto";
+import "_Vector2Int.proto";
+
+// CmdId: 27993
+message PlayerLoginReq {
+  string device_name = 1;
+  string account_uid = 2;
+  string system_version = 3;
+  string device_info = 4;
+  uint32 account_type = 5;
+  uint32 platform_type = 6;
+  string platform = 7;
+  string token = 8;
+  bool is_guest = 9;
+  uint32 target_uid = 10;
+  uint32 language_type = 11;
+  string device_uuid = 12;
+  bool is_editor = 13;
+  string client_version = 14;
+  uint64 login_rand = 15;
+  string birthday = 133;
+  bool LHCFOLKOFHH = 197;
+  KFLLFCAOMLF CIGAAJFEOMJ = 235;
+  string checksum_client_version = 433;
+  uint32 OMNLINCEJCN = 471;
+  uint32 NKKPJHDGFAO = 485;
+  string MLLAFJHBAOC = 600;
+  bool CIBFEODFMPA = 616;
+  bytes extra_bin_data = 656;
+  string _xuid = 699;
+  string _xbox_gamertag = 725;
+  uint32 HNGMOHHPDHO = 839;
+  uint32 tag = 956;
+  uint32 client_data_version = 983;
+  uint32 target_home_owner_uid = 1014;
+  uint32 CKFOJIJNNPJ = 1054;
+  uint32 cloud_client_ip = 1126;
+  string GEBHGIBPMFB = 1177;
+  string psn_id = 1183;
+  uint32 AMFLKCBNCMC = 1251;
+  string CCOBCFKEOEE = 1304;
+  uint32 FNBEPLAOKOD = 1338;
+  uint32 DGKMHDLHCBB = 1416;
+  bytes KINAHODFJPL = 1425;
+  string IADMMIKHNCI = 1488;
+  string country_code = 1661;
+  uint32 timestamp = 1702;
+  string LBAKOFBCAMF = 1709;
+  string ABACLLABPGF = 1733;
+  string JBGMGMMHEJM = 1804;
+  string checksum = 1829;
+  IHHJIFFBHJL GCJAHKEMPPF = 1844;
+  bytes IIBCCOHLJHB = 1872;
+  bool is_transfer = 1954;
+  bool GDKBAKHPBFB = 1955;
+  _Vector2Int EBADCEGGGPG = 1958;
+  string cps = 2004;
+  uint32 sub_channel_id = 2023;
+  uint32 channel_id = 2029;
+  string online_id = 2044;
+}

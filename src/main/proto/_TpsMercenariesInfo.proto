@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TpsMercenariesLevelInfo.proto";
+
+message _TpsMercenariesInfo {
+  repeated uint32 IPEILPNGNEL = 8;
+  repeated uint32 BGCAFMBPKMP = 11;
+  repeated _TpsMercenariesLevelInfo level_list = 15;
+}

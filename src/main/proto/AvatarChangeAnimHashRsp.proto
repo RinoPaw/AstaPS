@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5995
+message AvatarChangeAnimHashRsp {
+  uint32 anim_hash = 9;
+  int32 retcode = 14;
+  uint64 avatar_guid = 15;
+}

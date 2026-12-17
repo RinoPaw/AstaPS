@@ -31,6 +31,12 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_open = 1;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
      * <code>repeated .IrodoriChessLevelData level_data_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData> 
@@ -53,12 +59,6 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
      */
     emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelDataOrBuilder getLevelDataListOrBuilder(
         int index);
-
-    /**
-     * <code>bool is_open = 1;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
   }
   /**
    * Protobuf type {@code IrodoriChessData}
@@ -103,6 +103,17 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.IrodoriChessDataOuterClass.IrodoriChessData.class, emu.grasscutter.net.proto.IrodoriChessDataOuterClass.IrodoriChessData.Builder.class);
     }
 
+    public static final int IS_OPEN_FIELD_NUMBER = 1;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 1;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
     public static final int LEVEL_DATA_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData> levelDataList_;
@@ -142,17 +153,6 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
     public emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelDataOrBuilder getLevelDataListOrBuilder(
         int index) {
       return levelDataList_.get(index);
-    }
-
-    public static final int IS_OPEN_FIELD_NUMBER = 1;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 1;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -216,10 +216,10 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.IrodoriChessDataOuterClass.IrodoriChessData other = (emu.grasscutter.net.proto.IrodoriChessDataOuterClass.IrodoriChessData) obj;
 
-      if (!getLevelDataListList()
-          .equals(other.getLevelDataListList())) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (!getLevelDataListList()
+          .equals(other.getLevelDataListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,13 +231,13 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
       if (getLevelDataListCount() > 0) {
         hash = (37 * hash) + LEVEL_DATA_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getLevelDataListList().hashCode();
       }
-      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsOpen());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,14 +369,14 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isOpen_ = false;
         if (levelDataListBuilder_ == null) {
           levelDataList_ = java.util.Collections.emptyList();
         } else {
           levelDataList_ = null;
           levelDataListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isOpen_ = false;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -411,9 +411,9 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.IrodoriChessDataOuterClass.IrodoriChessData result) {
         if (levelDataListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             levelDataList_ = java.util.Collections.unmodifiableList(levelDataList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.levelDataList_ = levelDataList_;
         } else {
@@ -423,7 +423,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.IrodoriChessDataOuterClass.IrodoriChessData result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.isOpen_ = isOpen_;
         }
       }
@@ -440,11 +440,14 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.IrodoriChessDataOuterClass.IrodoriChessData other) {
         if (other == emu.grasscutter.net.proto.IrodoriChessDataOuterClass.IrodoriChessData.getDefaultInstance()) return this;
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
+        }
         if (levelDataListBuilder_ == null) {
           if (!other.levelDataList_.isEmpty()) {
             if (levelDataList_.isEmpty()) {
               levelDataList_ = other.levelDataList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureLevelDataListIsMutable();
               levelDataList_.addAll(other.levelDataList_);
@@ -457,7 +460,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
               levelDataListBuilder_.dispose();
               levelDataListBuilder_ = null;
               levelDataList_ = other.levelDataList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               levelDataListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetLevelDataListFieldBuilder() : null;
@@ -465,9 +468,6 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
               levelDataListBuilder_.addAllMessages(other.levelDataList_);
             }
           }
-        }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -495,7 +495,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -528,12 +528,44 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 1;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 1;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData> levelDataList_ =
         java.util.Collections.emptyList();
       private void ensureLevelDataListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           levelDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData>(levelDataList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -677,7 +709,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
       public Builder clearLevelDataList() {
         if (levelDataListBuilder_ == null) {
           levelDataList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           levelDataListBuilder_.clear();
@@ -754,44 +786,12 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
           levelDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData, emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.Builder, emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelDataOrBuilder>(
                   levelDataList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           levelDataList_ = null;
         }
         return levelDataListBuilder_;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 1;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 1;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isOpen_ = false;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:IrodoriChessData)
@@ -860,9 +860,9 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026IrodoriChessData.proto\032\033IrodoriChessLe" +
-      "velData.proto\"T\n\020IrodoriChessData\022/\n\017lev" +
-      "el_data_list\030\002 \003(\0132\026.IrodoriChessLevelDa" +
-      "ta\022\017\n\007is_open\030\001 \001(\010B\033\n\031emu.grasscutter.n" +
+      "velData.proto\"T\n\020IrodoriChessData\022\017\n\007is_" +
+      "open\030\001 \001(\010\022/\n\017level_data_list\030\002 \003(\0132\026.Ir" +
+      "odoriChessLevelDataB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -875,7 +875,7 @@ public final class IrodoriChessDataOuterClass extends com.google.protobuf.Genera
     internal_static_IrodoriChessData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IrodoriChessData_descriptor,
-        new java.lang.String[] { "LevelDataList", "IsOpen", });
+        new java.lang.String[] { "IsOpen", "LevelDataList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.getDescriptor();
   }

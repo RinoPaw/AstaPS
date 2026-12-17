@@ -31,40 +31,40 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 JKKNMKKLHMD = 20000;</code>
-     * @return The jKKNMKKLHMD.
+     * <code>float FMJHBFHDJKD = 1;</code>
+     * @return The fMJHBFHDJKD.
      */
-    int getJKKNMKKLHMD();
+    float getFMJHBFHDJKD();
 
     /**
-     * <code>float JCDFLDCEBFF = 20001;</code>
-     * @return The jCDFLDCEBFF.
+     * <code>float FMPKEDFDBGK = 2;</code>
+     * @return The fMPKEDFDBGK.
      */
-    float getJCDFLDCEBFF();
+    float getFMPKEDFDBGK();
 
     /**
-     * <code>float MBGEPHDJINB = 20002;</code>
-     * @return The mBGEPHDJINB.
+     * <code>uint32 KCCHAFNAKOH = 4;</code>
+     * @return The kCCHAFNAKOH.
      */
-    float getMBGEPHDJINB();
+    int getKCCHAFNAKOH();
 
     /**
-     * <code>float APDAHHOOLAA = 20003;</code>
-     * @return The aPDAHHOOLAA.
+     * <code>float BJAOLMAOJNE = 7;</code>
+     * @return The bJAOLMAOJNE.
      */
-    float getAPDAHHOOLAA();
+    float getBJAOLMAOJNE();
 
     /**
-     * <code>uint32 OAAHDEOJJMO = 20004;</code>
-     * @return The oAAHDEOJJMO.
+     * <code>float OAHEFODLNHL = 13;</code>
+     * @return The oAHEFODLNHL.
      */
-    int getOAAHDEOJJMO();
+    float getOAHEFODLNHL();
 
     /**
-     * <code>float OPGJOJGJHCJ = 20005;</code>
-     * @return The oPGJOJGJHCJ.
+     * <code>uint32 CAKOOFAPPNK = 14;</code>
+     * @return The cAKOOFAPPNK.
      */
-    float getOPGJOJGJHCJ();
+    int getCAKOOFAPPNK();
   }
   /**
    * Protobuf type {@code AttackHitEffectResult}
@@ -108,70 +108,70 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.class, emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.Builder.class);
     }
 
-    public static final int JKKNMKKLHMD_FIELD_NUMBER = 20000;
-    private int jKKNMKKLHMD_ = 0;
+    public static final int FMJHBFHDJKD_FIELD_NUMBER = 1;
+    private float fMJHBFHDJKD_ = 0F;
     /**
-     * <code>uint32 JKKNMKKLHMD = 20000;</code>
-     * @return The jKKNMKKLHMD.
+     * <code>float FMJHBFHDJKD = 1;</code>
+     * @return The fMJHBFHDJKD.
      */
     @java.lang.Override
-    public int getJKKNMKKLHMD() {
-      return jKKNMKKLHMD_;
+    public float getFMJHBFHDJKD() {
+      return fMJHBFHDJKD_;
     }
 
-    public static final int JCDFLDCEBFF_FIELD_NUMBER = 20001;
-    private float jCDFLDCEBFF_ = 0F;
+    public static final int FMPKEDFDBGK_FIELD_NUMBER = 2;
+    private float fMPKEDFDBGK_ = 0F;
     /**
-     * <code>float JCDFLDCEBFF = 20001;</code>
-     * @return The jCDFLDCEBFF.
+     * <code>float FMPKEDFDBGK = 2;</code>
+     * @return The fMPKEDFDBGK.
      */
     @java.lang.Override
-    public float getJCDFLDCEBFF() {
-      return jCDFLDCEBFF_;
+    public float getFMPKEDFDBGK() {
+      return fMPKEDFDBGK_;
     }
 
-    public static final int MBGEPHDJINB_FIELD_NUMBER = 20002;
-    private float mBGEPHDJINB_ = 0F;
+    public static final int KCCHAFNAKOH_FIELD_NUMBER = 4;
+    private int kCCHAFNAKOH_ = 0;
     /**
-     * <code>float MBGEPHDJINB = 20002;</code>
-     * @return The mBGEPHDJINB.
+     * <code>uint32 KCCHAFNAKOH = 4;</code>
+     * @return The kCCHAFNAKOH.
      */
     @java.lang.Override
-    public float getMBGEPHDJINB() {
-      return mBGEPHDJINB_;
+    public int getKCCHAFNAKOH() {
+      return kCCHAFNAKOH_;
     }
 
-    public static final int APDAHHOOLAA_FIELD_NUMBER = 20003;
-    private float aPDAHHOOLAA_ = 0F;
+    public static final int BJAOLMAOJNE_FIELD_NUMBER = 7;
+    private float bJAOLMAOJNE_ = 0F;
     /**
-     * <code>float APDAHHOOLAA = 20003;</code>
-     * @return The aPDAHHOOLAA.
+     * <code>float BJAOLMAOJNE = 7;</code>
+     * @return The bJAOLMAOJNE.
      */
     @java.lang.Override
-    public float getAPDAHHOOLAA() {
-      return aPDAHHOOLAA_;
+    public float getBJAOLMAOJNE() {
+      return bJAOLMAOJNE_;
     }
 
-    public static final int OAAHDEOJJMO_FIELD_NUMBER = 20004;
-    private int oAAHDEOJJMO_ = 0;
+    public static final int OAHEFODLNHL_FIELD_NUMBER = 13;
+    private float oAHEFODLNHL_ = 0F;
     /**
-     * <code>uint32 OAAHDEOJJMO = 20004;</code>
-     * @return The oAAHDEOJJMO.
+     * <code>float OAHEFODLNHL = 13;</code>
+     * @return The oAHEFODLNHL.
      */
     @java.lang.Override
-    public int getOAAHDEOJJMO() {
-      return oAAHDEOJJMO_;
+    public float getOAHEFODLNHL() {
+      return oAHEFODLNHL_;
     }
 
-    public static final int OPGJOJGJHCJ_FIELD_NUMBER = 20005;
-    private float oPGJOJGJHCJ_ = 0F;
+    public static final int CAKOOFAPPNK_FIELD_NUMBER = 14;
+    private int cAKOOFAPPNK_ = 0;
     /**
-     * <code>float OPGJOJGJHCJ = 20005;</code>
-     * @return The oPGJOJGJHCJ.
+     * <code>uint32 CAKOOFAPPNK = 14;</code>
+     * @return The cAKOOFAPPNK.
      */
     @java.lang.Override
-    public float getOPGJOJGJHCJ() {
-      return oPGJOJGJHCJ_;
+    public int getCAKOOFAPPNK() {
+      return cAKOOFAPPNK_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,51 +188,51 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (jKKNMKKLHMD_ != 0) {
-        output.writeUInt32(20000, jKKNMKKLHMD_);
+      if (java.lang.Float.floatToRawIntBits(fMJHBFHDJKD_) != 0) {
+        output.writeFloat(1, fMJHBFHDJKD_);
       }
-      if (java.lang.Float.floatToRawIntBits(jCDFLDCEBFF_) != 0) {
-        output.writeFloat(20001, jCDFLDCEBFF_);
+      if (java.lang.Float.floatToRawIntBits(fMPKEDFDBGK_) != 0) {
+        output.writeFloat(2, fMPKEDFDBGK_);
       }
-      if (java.lang.Float.floatToRawIntBits(mBGEPHDJINB_) != 0) {
-        output.writeFloat(20002, mBGEPHDJINB_);
+      if (kCCHAFNAKOH_ != 0) {
+        output.writeUInt32(4, kCCHAFNAKOH_);
       }
-      if (java.lang.Float.floatToRawIntBits(aPDAHHOOLAA_) != 0) {
-        output.writeFloat(20003, aPDAHHOOLAA_);
+      if (java.lang.Float.floatToRawIntBits(bJAOLMAOJNE_) != 0) {
+        output.writeFloat(7, bJAOLMAOJNE_);
       }
-      if (oAAHDEOJJMO_ != 0) {
-        output.writeUInt32(20004, oAAHDEOJJMO_);
+      if (java.lang.Float.floatToRawIntBits(oAHEFODLNHL_) != 0) {
+        output.writeFloat(13, oAHEFODLNHL_);
       }
-      if (java.lang.Float.floatToRawIntBits(oPGJOJGJHCJ_) != 0) {
-        output.writeFloat(20005, oPGJOJGJHCJ_);
+      if (cAKOOFAPPNK_ != 0) {
+        output.writeUInt32(14, cAKOOFAPPNK_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (jKKNMKKLHMD_ != 0) {
+      if (java.lang.Float.floatToRawIntBits(fMJHBFHDJKD_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, jKKNMKKLHMD_);
+          .computeFloatSize(1, fMJHBFHDJKD_);
       }
-      if (java.lang.Float.floatToRawIntBits(jCDFLDCEBFF_) != 0) {
+      if (java.lang.Float.floatToRawIntBits(fMPKEDFDBGK_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20001, jCDFLDCEBFF_);
+          .computeFloatSize(2, fMPKEDFDBGK_);
       }
-      if (java.lang.Float.floatToRawIntBits(mBGEPHDJINB_) != 0) {
+      if (kCCHAFNAKOH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20002, mBGEPHDJINB_);
+          .computeUInt32Size(4, kCCHAFNAKOH_);
       }
-      if (java.lang.Float.floatToRawIntBits(aPDAHHOOLAA_) != 0) {
+      if (java.lang.Float.floatToRawIntBits(bJAOLMAOJNE_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20003, aPDAHHOOLAA_);
+          .computeFloatSize(7, bJAOLMAOJNE_);
       }
-      if (oAAHDEOJJMO_ != 0) {
+      if (java.lang.Float.floatToRawIntBits(oAHEFODLNHL_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, oAAHDEOJJMO_);
+          .computeFloatSize(13, oAHEFODLNHL_);
       }
-      if (java.lang.Float.floatToRawIntBits(oPGJOJGJHCJ_) != 0) {
+      if (cAKOOFAPPNK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20005, oPGJOJGJHCJ_);
+          .computeUInt32Size(14, cAKOOFAPPNK_);
       }
       return size;
     }
@@ -258,22 +258,22 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult other = (emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult) obj;
 
-      if (getJKKNMKKLHMD()
-          != other.getJKKNMKKLHMD()) return false;
-      if (java.lang.Float.floatToIntBits(getJCDFLDCEBFF())
+      if (java.lang.Float.floatToIntBits(getFMJHBFHDJKD())
           != java.lang.Float.floatToIntBits(
-              other.getJCDFLDCEBFF())) return false;
-      if (java.lang.Float.floatToIntBits(getMBGEPHDJINB())
+              other.getFMJHBFHDJKD())) return false;
+      if (java.lang.Float.floatToIntBits(getFMPKEDFDBGK())
           != java.lang.Float.floatToIntBits(
-              other.getMBGEPHDJINB())) return false;
-      if (java.lang.Float.floatToIntBits(getAPDAHHOOLAA())
+              other.getFMPKEDFDBGK())) return false;
+      if (getKCCHAFNAKOH()
+          != other.getKCCHAFNAKOH()) return false;
+      if (java.lang.Float.floatToIntBits(getBJAOLMAOJNE())
           != java.lang.Float.floatToIntBits(
-              other.getAPDAHHOOLAA())) return false;
-      if (getOAAHDEOJJMO()
-          != other.getOAAHDEOJJMO()) return false;
-      if (java.lang.Float.floatToIntBits(getOPGJOJGJHCJ())
+              other.getBJAOLMAOJNE())) return false;
+      if (java.lang.Float.floatToIntBits(getOAHEFODLNHL())
           != java.lang.Float.floatToIntBits(
-              other.getOPGJOJGJHCJ())) return false;
+              other.getOAHEFODLNHL())) return false;
+      if (getCAKOOFAPPNK()
+          != other.getCAKOOFAPPNK()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -285,22 +285,22 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + JKKNMKKLHMD_FIELD_NUMBER;
-      hash = (53 * hash) + getJKKNMKKLHMD();
-      hash = (37 * hash) + JCDFLDCEBFF_FIELD_NUMBER;
+      hash = (37 * hash) + FMJHBFHDJKD_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getJCDFLDCEBFF());
-      hash = (37 * hash) + MBGEPHDJINB_FIELD_NUMBER;
+          getFMJHBFHDJKD());
+      hash = (37 * hash) + FMPKEDFDBGK_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getMBGEPHDJINB());
-      hash = (37 * hash) + APDAHHOOLAA_FIELD_NUMBER;
+          getFMPKEDFDBGK());
+      hash = (37 * hash) + KCCHAFNAKOH_FIELD_NUMBER;
+      hash = (53 * hash) + getKCCHAFNAKOH();
+      hash = (37 * hash) + BJAOLMAOJNE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getAPDAHHOOLAA());
-      hash = (37 * hash) + OAAHDEOJJMO_FIELD_NUMBER;
-      hash = (53 * hash) + getOAAHDEOJJMO();
-      hash = (37 * hash) + OPGJOJGJHCJ_FIELD_NUMBER;
+          getBJAOLMAOJNE());
+      hash = (37 * hash) + OAHEFODLNHL_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getOPGJOJGJHCJ());
+          getOAHEFODLNHL());
+      hash = (37 * hash) + CAKOOFAPPNK_FIELD_NUMBER;
+      hash = (53 * hash) + getCAKOOFAPPNK();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -432,12 +432,12 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        jKKNMKKLHMD_ = 0;
-        jCDFLDCEBFF_ = 0F;
-        mBGEPHDJINB_ = 0F;
-        aPDAHHOOLAA_ = 0F;
-        oAAHDEOJJMO_ = 0;
-        oPGJOJGJHCJ_ = 0F;
+        fMJHBFHDJKD_ = 0F;
+        fMPKEDFDBGK_ = 0F;
+        kCCHAFNAKOH_ = 0;
+        bJAOLMAOJNE_ = 0F;
+        oAHEFODLNHL_ = 0F;
+        cAKOOFAPPNK_ = 0;
         return this;
       }
 
@@ -472,22 +472,22 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.jKKNMKKLHMD_ = jKKNMKKLHMD_;
+          result.fMJHBFHDJKD_ = fMJHBFHDJKD_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.jCDFLDCEBFF_ = jCDFLDCEBFF_;
+          result.fMPKEDFDBGK_ = fMPKEDFDBGK_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mBGEPHDJINB_ = mBGEPHDJINB_;
+          result.kCCHAFNAKOH_ = kCCHAFNAKOH_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.aPDAHHOOLAA_ = aPDAHHOOLAA_;
+          result.bJAOLMAOJNE_ = bJAOLMAOJNE_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.oAAHDEOJJMO_ = oAAHDEOJJMO_;
+          result.oAHEFODLNHL_ = oAHEFODLNHL_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.oPGJOJGJHCJ_ = oPGJOJGJHCJ_;
+          result.cAKOOFAPPNK_ = cAKOOFAPPNK_;
         }
       }
 
@@ -503,23 +503,23 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult other) {
         if (other == emu.grasscutter.net.proto.AttackHitEffectResultOuterClass.AttackHitEffectResult.getDefaultInstance()) return this;
-        if (other.getJKKNMKKLHMD() != 0) {
-          setJKKNMKKLHMD(other.getJKKNMKKLHMD());
+        if (java.lang.Float.floatToRawIntBits(other.getFMJHBFHDJKD()) != 0) {
+          setFMJHBFHDJKD(other.getFMJHBFHDJKD());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getJCDFLDCEBFF()) != 0) {
-          setJCDFLDCEBFF(other.getJCDFLDCEBFF());
+        if (java.lang.Float.floatToRawIntBits(other.getFMPKEDFDBGK()) != 0) {
+          setFMPKEDFDBGK(other.getFMPKEDFDBGK());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getMBGEPHDJINB()) != 0) {
-          setMBGEPHDJINB(other.getMBGEPHDJINB());
+        if (other.getKCCHAFNAKOH() != 0) {
+          setKCCHAFNAKOH(other.getKCCHAFNAKOH());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getAPDAHHOOLAA()) != 0) {
-          setAPDAHHOOLAA(other.getAPDAHHOOLAA());
+        if (java.lang.Float.floatToRawIntBits(other.getBJAOLMAOJNE()) != 0) {
+          setBJAOLMAOJNE(other.getBJAOLMAOJNE());
         }
-        if (other.getOAAHDEOJJMO() != 0) {
-          setOAAHDEOJJMO(other.getOAAHDEOJJMO());
+        if (java.lang.Float.floatToRawIntBits(other.getOAHEFODLNHL()) != 0) {
+          setOAHEFODLNHL(other.getOAHEFODLNHL());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getOPGJOJGJHCJ()) != 0) {
-          setOPGJOJGJHCJ(other.getOPGJOJGJHCJ());
+        if (other.getCAKOOFAPPNK() != 0) {
+          setCAKOOFAPPNK(other.getCAKOOFAPPNK());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -545,36 +545,36 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                jKKNMKKLHMD_ = input.readUInt32();
+              case 13: {
+                fMJHBFHDJKD_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160013: {
-                jCDFLDCEBFF_ = input.readFloat();
+              } // case 13
+              case 21: {
+                fMPKEDFDBGK_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160013
-              case 160021: {
-                mBGEPHDJINB_ = input.readFloat();
+              } // case 21
+              case 32: {
+                kCCHAFNAKOH_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160021
-              case 160029: {
-                aPDAHHOOLAA_ = input.readFloat();
+              } // case 32
+              case 61: {
+                bJAOLMAOJNE_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160029
-              case 160032: {
-                oAAHDEOJJMO_ = input.readUInt32();
+              } // case 61
+              case 109: {
+                oAHEFODLNHL_ = input.readFloat();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160032
-              case 160045: {
-                oPGJOJGJHCJ_ = input.readFloat();
+              } // case 109
+              case 112: {
+                cAKOOFAPPNK_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160045
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -592,194 +592,194 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private int jKKNMKKLHMD_ ;
+      private float fMJHBFHDJKD_ ;
       /**
-       * <code>uint32 JKKNMKKLHMD = 20000;</code>
-       * @return The jKKNMKKLHMD.
+       * <code>float FMJHBFHDJKD = 1;</code>
+       * @return The fMJHBFHDJKD.
        */
       @java.lang.Override
-      public int getJKKNMKKLHMD() {
-        return jKKNMKKLHMD_;
+      public float getFMJHBFHDJKD() {
+        return fMJHBFHDJKD_;
       }
       /**
-       * <code>uint32 JKKNMKKLHMD = 20000;</code>
-       * @param value The jKKNMKKLHMD to set.
+       * <code>float FMJHBFHDJKD = 1;</code>
+       * @param value The fMJHBFHDJKD to set.
        * @return This builder for chaining.
        */
-      public Builder setJKKNMKKLHMD(int value) {
+      public Builder setFMJHBFHDJKD(float value) {
 
-        jKKNMKKLHMD_ = value;
+        fMJHBFHDJKD_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JKKNMKKLHMD = 20000;</code>
+       * <code>float FMJHBFHDJKD = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJKKNMKKLHMD() {
+      public Builder clearFMJHBFHDJKD() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        jKKNMKKLHMD_ = 0;
+        fMJHBFHDJKD_ = 0F;
         onChanged();
         return this;
       }
 
-      private float jCDFLDCEBFF_ ;
+      private float fMPKEDFDBGK_ ;
       /**
-       * <code>float JCDFLDCEBFF = 20001;</code>
-       * @return The jCDFLDCEBFF.
+       * <code>float FMPKEDFDBGK = 2;</code>
+       * @return The fMPKEDFDBGK.
        */
       @java.lang.Override
-      public float getJCDFLDCEBFF() {
-        return jCDFLDCEBFF_;
+      public float getFMPKEDFDBGK() {
+        return fMPKEDFDBGK_;
       }
       /**
-       * <code>float JCDFLDCEBFF = 20001;</code>
-       * @param value The jCDFLDCEBFF to set.
+       * <code>float FMPKEDFDBGK = 2;</code>
+       * @param value The fMPKEDFDBGK to set.
        * @return This builder for chaining.
        */
-      public Builder setJCDFLDCEBFF(float value) {
+      public Builder setFMPKEDFDBGK(float value) {
 
-        jCDFLDCEBFF_ = value;
+        fMPKEDFDBGK_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>float JCDFLDCEBFF = 20001;</code>
+       * <code>float FMPKEDFDBGK = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJCDFLDCEBFF() {
+      public Builder clearFMPKEDFDBGK() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        jCDFLDCEBFF_ = 0F;
+        fMPKEDFDBGK_ = 0F;
         onChanged();
         return this;
       }
 
-      private float mBGEPHDJINB_ ;
+      private int kCCHAFNAKOH_ ;
       /**
-       * <code>float MBGEPHDJINB = 20002;</code>
-       * @return The mBGEPHDJINB.
+       * <code>uint32 KCCHAFNAKOH = 4;</code>
+       * @return The kCCHAFNAKOH.
        */
       @java.lang.Override
-      public float getMBGEPHDJINB() {
-        return mBGEPHDJINB_;
+      public int getKCCHAFNAKOH() {
+        return kCCHAFNAKOH_;
       }
       /**
-       * <code>float MBGEPHDJINB = 20002;</code>
-       * @param value The mBGEPHDJINB to set.
+       * <code>uint32 KCCHAFNAKOH = 4;</code>
+       * @param value The kCCHAFNAKOH to set.
        * @return This builder for chaining.
        */
-      public Builder setMBGEPHDJINB(float value) {
+      public Builder setKCCHAFNAKOH(int value) {
 
-        mBGEPHDJINB_ = value;
+        kCCHAFNAKOH_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>float MBGEPHDJINB = 20002;</code>
+       * <code>uint32 KCCHAFNAKOH = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMBGEPHDJINB() {
+      public Builder clearKCCHAFNAKOH() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        mBGEPHDJINB_ = 0F;
+        kCCHAFNAKOH_ = 0;
         onChanged();
         return this;
       }
 
-      private float aPDAHHOOLAA_ ;
+      private float bJAOLMAOJNE_ ;
       /**
-       * <code>float APDAHHOOLAA = 20003;</code>
-       * @return The aPDAHHOOLAA.
+       * <code>float BJAOLMAOJNE = 7;</code>
+       * @return The bJAOLMAOJNE.
        */
       @java.lang.Override
-      public float getAPDAHHOOLAA() {
-        return aPDAHHOOLAA_;
+      public float getBJAOLMAOJNE() {
+        return bJAOLMAOJNE_;
       }
       /**
-       * <code>float APDAHHOOLAA = 20003;</code>
-       * @param value The aPDAHHOOLAA to set.
+       * <code>float BJAOLMAOJNE = 7;</code>
+       * @param value The bJAOLMAOJNE to set.
        * @return This builder for chaining.
        */
-      public Builder setAPDAHHOOLAA(float value) {
+      public Builder setBJAOLMAOJNE(float value) {
 
-        aPDAHHOOLAA_ = value;
+        bJAOLMAOJNE_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>float APDAHHOOLAA = 20003;</code>
+       * <code>float BJAOLMAOJNE = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAPDAHHOOLAA() {
+      public Builder clearBJAOLMAOJNE() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        aPDAHHOOLAA_ = 0F;
+        bJAOLMAOJNE_ = 0F;
         onChanged();
         return this;
       }
 
-      private int oAAHDEOJJMO_ ;
+      private float oAHEFODLNHL_ ;
       /**
-       * <code>uint32 OAAHDEOJJMO = 20004;</code>
-       * @return The oAAHDEOJJMO.
+       * <code>float OAHEFODLNHL = 13;</code>
+       * @return The oAHEFODLNHL.
        */
       @java.lang.Override
-      public int getOAAHDEOJJMO() {
-        return oAAHDEOJJMO_;
+      public float getOAHEFODLNHL() {
+        return oAHEFODLNHL_;
       }
       /**
-       * <code>uint32 OAAHDEOJJMO = 20004;</code>
-       * @param value The oAAHDEOJJMO to set.
+       * <code>float OAHEFODLNHL = 13;</code>
+       * @param value The oAHEFODLNHL to set.
        * @return This builder for chaining.
        */
-      public Builder setOAAHDEOJJMO(int value) {
+      public Builder setOAHEFODLNHL(float value) {
 
-        oAAHDEOJJMO_ = value;
+        oAHEFODLNHL_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OAAHDEOJJMO = 20004;</code>
+       * <code>float OAHEFODLNHL = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOAAHDEOJJMO() {
+      public Builder clearOAHEFODLNHL() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        oAAHDEOJJMO_ = 0;
+        oAHEFODLNHL_ = 0F;
         onChanged();
         return this;
       }
 
-      private float oPGJOJGJHCJ_ ;
+      private int cAKOOFAPPNK_ ;
       /**
-       * <code>float OPGJOJGJHCJ = 20005;</code>
-       * @return The oPGJOJGJHCJ.
+       * <code>uint32 CAKOOFAPPNK = 14;</code>
+       * @return The cAKOOFAPPNK.
        */
       @java.lang.Override
-      public float getOPGJOJGJHCJ() {
-        return oPGJOJGJHCJ_;
+      public int getCAKOOFAPPNK() {
+        return cAKOOFAPPNK_;
       }
       /**
-       * <code>float OPGJOJGJHCJ = 20005;</code>
-       * @param value The oPGJOJGJHCJ to set.
+       * <code>uint32 CAKOOFAPPNK = 14;</code>
+       * @param value The cAKOOFAPPNK to set.
        * @return This builder for chaining.
        */
-      public Builder setOPGJOJGJHCJ(float value) {
+      public Builder setCAKOOFAPPNK(int value) {
 
-        oPGJOJGJHCJ_ = value;
+        cAKOOFAPPNK_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>float OPGJOJGJHCJ = 20005;</code>
+       * <code>uint32 CAKOOFAPPNK = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOPGJOJGJHCJ() {
+      public Builder clearCAKOOFAPPNK() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        oPGJOJGJHCJ_ = 0F;
+        cAKOOFAPPNK_ = 0;
         onChanged();
         return this;
       }
@@ -849,12 +849,12 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033AttackHitEffectResult.proto\"\241\001\n\025Attack" +
-      "HitEffectResult\022\025\n\013JKKNMKKLHMD\030\240\234\001 \001(\r\022\025" +
-      "\n\013JCDFLDCEBFF\030\241\234\001 \001(\002\022\025\n\013MBGEPHDJINB\030\242\234\001" +
-      " \001(\002\022\025\n\013APDAHHOOLAA\030\243\234\001 \001(\002\022\025\n\013OAAHDEOJJ" +
-      "MO\030\244\234\001 \001(\r\022\025\n\013OPGJOJGJHCJ\030\245\234\001 \001(\002B\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "\n\033AttackHitEffectResult.proto\"\225\001\n\025Attack" +
+      "HitEffectResult\022\023\n\013FMJHBFHDJKD\030\001 \001(\002\022\023\n\013" +
+      "FMPKEDFDBGK\030\002 \001(\002\022\023\n\013KCCHAFNAKOH\030\004 \001(\r\022\023" +
+      "\n\013BJAOLMAOJNE\030\007 \001(\002\022\023\n\013OAHEFODLNHL\030\r \001(\002" +
+      "\022\023\n\013CAKOOFAPPNK\030\016 \001(\rB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -865,7 +865,7 @@ public final class AttackHitEffectResultOuterClass extends com.google.protobuf.G
     internal_static_AttackHitEffectResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AttackHitEffectResult_descriptor,
-        new java.lang.String[] { "JKKNMKKLHMD", "JCDFLDCEBFF", "MBGEPHDJINB", "APDAHHOOLAA", "OAAHDEOJJMO", "OPGJOJGJHCJ", });
+        new java.lang.String[] { "FMJHBFHDJKD", "FMPKEDFDBGK", "KCCHAFNAKOH", "BJAOLMAOJNE", "OAHEFODLNHL", "CAKOOFAPPNK", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

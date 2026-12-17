@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondCustomMapEditData__Local.proto";
+
+message BeyondLocalCustomMapData {
+  uint32 id = 1;
+  BeyondCustomMapEditData__Local AGOAJKPJONO = 2;
+}

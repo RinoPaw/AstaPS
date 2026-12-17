@@ -31,18 +31,22 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string guide_name = 3;</code>
+     * <code>string guide_name = 5;</code>
      * @return The guideName.
      */
     java.lang.String getGuideName();
     /**
-     * <code>string guide_name = 3;</code>
+     * <code>string guide_name = 5;</code>
      * @return The bytes for guideName.
      */
     com.google.protobuf.ByteString
         getGuideNameBytes();
   }
   /**
+   * <pre>
+   * CmdId: 27585
+   * </pre>
+   *
    * Protobuf type {@code ShowClientGuideNotify}
    */
   public static final class ShowClientGuideNotify extends
@@ -85,11 +89,11 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.ShowClientGuideNotifyOuterClass.ShowClientGuideNotify.class, emu.grasscutter.net.proto.ShowClientGuideNotifyOuterClass.ShowClientGuideNotify.Builder.class);
     }
 
-    public static final int GUIDE_NAME_FIELD_NUMBER = 3;
+    public static final int GUIDE_NAME_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object guideName_ = "";
     /**
-     * <code>string guide_name = 3;</code>
+     * <code>string guide_name = 5;</code>
      * @return The guideName.
      */
     @java.lang.Override
@@ -106,7 +110,7 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
       }
     }
     /**
-     * <code>string guide_name = 3;</code>
+     * <code>string guide_name = 5;</code>
      * @return The bytes for guideName.
      */
     @java.lang.Override
@@ -139,14 +143,14 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(guideName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 3, guideName_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 5, guideName_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(guideName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, guideName_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, guideName_);
       }
       return size;
     }
@@ -285,6 +289,10 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27585
+     * </pre>
+     *
      * Protobuf type {@code ShowClientGuideNotify}
      */
     public static final class Builder extends
@@ -398,11 +406,11 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 42: {
                 guideName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -422,7 +430,7 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
 
       private java.lang.Object guideName_ = "";
       /**
-       * <code>string guide_name = 3;</code>
+       * <code>string guide_name = 5;</code>
        * @return The guideName.
        */
       public java.lang.String getGuideName() {
@@ -438,7 +446,7 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>string guide_name = 3;</code>
+       * <code>string guide_name = 5;</code>
        * @return The bytes for guideName.
        */
       public com.google.protobuf.ByteString
@@ -455,7 +463,7 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>string guide_name = 3;</code>
+       * <code>string guide_name = 5;</code>
        * @param value The guideName to set.
        * @return This builder for chaining.
        */
@@ -468,7 +476,7 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>string guide_name = 3;</code>
+       * <code>string guide_name = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuideName() {
@@ -478,7 +486,7 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>string guide_name = 3;</code>
+       * <code>string guide_name = 5;</code>
        * @param value The bytes for guideName to set.
        * @return This builder for chaining.
        */
@@ -558,7 +566,7 @@ public final class ShowClientGuideNotifyOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033ShowClientGuideNotify.proto\"+\n\025ShowCli" +
-      "entGuideNotify\022\022\n\nguide_name\030\003 \001(\tB\033\n\031em" +
+      "entGuideNotify\022\022\n\nguide_name\030\005 \001(\tB\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

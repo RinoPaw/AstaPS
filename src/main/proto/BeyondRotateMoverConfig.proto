@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message BeyondRotateMoverConfig {
+  float time = 1;
+  float angular_velocity = 2;
+  BeyondVector3Config axis = 3;
+}

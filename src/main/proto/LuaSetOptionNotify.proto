@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LuaOptionType.proto";
+
+// CmdId: 5508
+message LuaSetOptionNotify {
+  string lua_set_param = 6;
+  LuaOptionType option_type = 12;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8227
+message BeyondCostumeTransferEffectRsp {
+  uint32 transfer_effect_id = 12;
+  int32 retcode = 13;
+}

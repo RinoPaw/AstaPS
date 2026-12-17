@@ -31,12 +31,16 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 schedule_id = 6;</code>
+     * <code>uint32 schedule_id = 13;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
   }
   /**
+   * <pre>
+   * CmdId: 20654
+   * </pre>
+   *
    * Protobuf type {@code SetBattlePassViewedReq}
    */
   public static final class SetBattlePassViewedReq extends
@@ -78,10 +82,10 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.SetBattlePassViewedReqOuterClass.SetBattlePassViewedReq.class, emu.grasscutter.net.proto.SetBattlePassViewedReqOuterClass.SetBattlePassViewedReq.Builder.class);
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 6;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 13;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 6;</code>
+     * <code>uint32 schedule_id = 13;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (scheduleId_ != 0) {
-        output.writeUInt32(6, scheduleId_);
+        output.writeUInt32(13, scheduleId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
       int size = 0;
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, scheduleId_);
+          .computeUInt32Size(13, scheduleId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20654
+     * </pre>
+     *
      * Protobuf type {@code SetBattlePassViewedReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 104: {
                 scheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 6;</code>
+       * <code>uint32 schedule_id = 13;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 6;</code>
+       * <code>uint32 schedule_id = 13;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 6;</code>
+       * <code>uint32 schedule_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -482,7 +490,7 @@ public final class SetBattlePassViewedReqOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034SetBattlePassViewedReq.proto\"-\n\026SetBat" +
-      "tlePassViewedReq\022\023\n\013schedule_id\030\006 \001(\rB\033\n" +
+      "tlePassViewedReq\022\023\n\013schedule_id\030\r \001(\rB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

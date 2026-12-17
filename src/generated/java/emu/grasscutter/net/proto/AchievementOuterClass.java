@@ -31,39 +31,39 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cur_progress = 6;</code>
-     * @return The curProgress.
-     */
-    int getCurProgress();
-
-    /**
-     * <code>.Achievement.Status status = 7;</code>
-     * @return The enum numeric value on the wire for status.
-     */
-    int getStatusValue();
-    /**
-     * <code>.Achievement.Status status = 7;</code>
-     * @return The status.
-     */
-    emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status getStatus();
-
-    /**
-     * <code>uint32 id = 9;</code>
-     * @return The id.
-     */
-    int getId();
-
-    /**
-     * <code>uint32 total_progress = 8;</code>
+     * <code>uint32 total_progress = 3;</code>
      * @return The totalProgress.
      */
     int getTotalProgress();
 
     /**
-     * <code>uint32 finish_timestamp = 4;</code>
+     * <code>.Achievement.Status status = 6;</code>
+     * @return The enum numeric value on the wire for status.
+     */
+    int getStatusValue();
+    /**
+     * <code>.Achievement.Status status = 6;</code>
+     * @return The status.
+     */
+    emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status getStatus();
+
+    /**
+     * <code>uint32 finish_timestamp = 8;</code>
      * @return The finishTimestamp.
      */
     int getFinishTimestamp();
+
+    /**
+     * <code>uint32 id = 11;</code>
+     * @return The id.
+     */
+    int getId();
+
+    /**
+     * <code>uint32 cur_progress = 12;</code>
+     * @return The curProgress.
+     */
+    int getCurProgress();
   }
   /**
    * Protobuf type {@code Achievement}
@@ -243,50 +243,10 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
       // @@protoc_insertion_point(enum_scope:Achievement.Status)
     }
 
-    public static final int CUR_PROGRESS_FIELD_NUMBER = 6;
-    private int curProgress_ = 0;
-    /**
-     * <code>uint32 cur_progress = 6;</code>
-     * @return The curProgress.
-     */
-    @java.lang.Override
-    public int getCurProgress() {
-      return curProgress_;
-    }
-
-    public static final int STATUS_FIELD_NUMBER = 7;
-    private int status_ = 0;
-    /**
-     * <code>.Achievement.Status status = 7;</code>
-     * @return The enum numeric value on the wire for status.
-     */
-    @java.lang.Override public int getStatusValue() {
-      return status_;
-    }
-    /**
-     * <code>.Achievement.Status status = 7;</code>
-     * @return The status.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status getStatus() {
-      emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status result = emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status.forNumber(status_);
-      return result == null ? emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status.UNRECOGNIZED : result;
-    }
-
-    public static final int ID_FIELD_NUMBER = 9;
-    private int id_ = 0;
-    /**
-     * <code>uint32 id = 9;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public int getId() {
-      return id_;
-    }
-
-    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 8;
+    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 3;
     private int totalProgress_ = 0;
     /**
-     * <code>uint32 total_progress = 8;</code>
+     * <code>uint32 total_progress = 3;</code>
      * @return The totalProgress.
      */
     @java.lang.Override
@@ -294,15 +254,55 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
       return totalProgress_;
     }
 
-    public static final int FINISH_TIMESTAMP_FIELD_NUMBER = 4;
+    public static final int STATUS_FIELD_NUMBER = 6;
+    private int status_ = 0;
+    /**
+     * <code>.Achievement.Status status = 6;</code>
+     * @return The enum numeric value on the wire for status.
+     */
+    @java.lang.Override public int getStatusValue() {
+      return status_;
+    }
+    /**
+     * <code>.Achievement.Status status = 6;</code>
+     * @return The status.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status getStatus() {
+      emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status result = emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status.forNumber(status_);
+      return result == null ? emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status.UNRECOGNIZED : result;
+    }
+
+    public static final int FINISH_TIMESTAMP_FIELD_NUMBER = 8;
     private int finishTimestamp_ = 0;
     /**
-     * <code>uint32 finish_timestamp = 4;</code>
+     * <code>uint32 finish_timestamp = 8;</code>
      * @return The finishTimestamp.
      */
     @java.lang.Override
     public int getFinishTimestamp() {
       return finishTimestamp_;
+    }
+
+    public static final int ID_FIELD_NUMBER = 11;
+    private int id_ = 0;
+    /**
+     * <code>uint32 id = 11;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public int getId() {
+      return id_;
+    }
+
+    public static final int CUR_PROGRESS_FIELD_NUMBER = 12;
+    private int curProgress_ = 0;
+    /**
+     * <code>uint32 cur_progress = 12;</code>
+     * @return The curProgress.
+     */
+    @java.lang.Override
+    public int getCurProgress() {
+      return curProgress_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -319,44 +319,44 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (finishTimestamp_ != 0) {
-        output.writeUInt32(4, finishTimestamp_);
-      }
-      if (curProgress_ != 0) {
-        output.writeUInt32(6, curProgress_);
+      if (totalProgress_ != 0) {
+        output.writeUInt32(3, totalProgress_);
       }
       if (status_ != emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status.Status_INVALID.getNumber()) {
-        output.writeEnum(7, status_);
+        output.writeEnum(6, status_);
       }
-      if (totalProgress_ != 0) {
-        output.writeUInt32(8, totalProgress_);
+      if (finishTimestamp_ != 0) {
+        output.writeUInt32(8, finishTimestamp_);
       }
       if (id_ != 0) {
-        output.writeUInt32(9, id_);
+        output.writeUInt32(11, id_);
+      }
+      if (curProgress_ != 0) {
+        output.writeUInt32(12, curProgress_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (finishTimestamp_ != 0) {
+      if (totalProgress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, finishTimestamp_);
-      }
-      if (curProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, curProgress_);
+          .computeUInt32Size(3, totalProgress_);
       }
       if (status_ != emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status.Status_INVALID.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(7, status_);
+          .computeEnumSize(6, status_);
       }
-      if (totalProgress_ != 0) {
+      if (finishTimestamp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, totalProgress_);
+          .computeUInt32Size(8, finishTimestamp_);
       }
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, id_);
+          .computeUInt32Size(11, id_);
+      }
+      if (curProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, curProgress_);
       }
       return size;
     }
@@ -382,15 +382,15 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.AchievementOuterClass.Achievement other = (emu.grasscutter.net.proto.AchievementOuterClass.Achievement) obj;
 
-      if (getCurProgress()
-          != other.getCurProgress()) return false;
-      if (status_ != other.status_) return false;
-      if (getId()
-          != other.getId()) return false;
       if (getTotalProgress()
           != other.getTotalProgress()) return false;
+      if (status_ != other.status_) return false;
       if (getFinishTimestamp()
           != other.getFinishTimestamp()) return false;
+      if (getId()
+          != other.getId()) return false;
+      if (getCurProgress()
+          != other.getCurProgress()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -402,16 +402,16 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CUR_PROGRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getCurProgress();
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + status_;
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
       hash = (37 * hash) + TOTAL_PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getTotalProgress();
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + status_;
       hash = (37 * hash) + FINISH_TIMESTAMP_FIELD_NUMBER;
       hash = (53 * hash) + getFinishTimestamp();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + CUR_PROGRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getCurProgress();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -543,11 +543,11 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        curProgress_ = 0;
-        status_ = 0;
-        id_ = 0;
         totalProgress_ = 0;
+        status_ = 0;
         finishTimestamp_ = 0;
+        id_ = 0;
+        curProgress_ = 0;
         return this;
       }
 
@@ -582,19 +582,19 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.AchievementOuterClass.Achievement result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.curProgress_ = curProgress_;
+          result.totalProgress_ = totalProgress_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.id_ = id_;
+          result.finishTimestamp_ = finishTimestamp_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.totalProgress_ = totalProgress_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.finishTimestamp_ = finishTimestamp_;
+          result.curProgress_ = curProgress_;
         }
       }
 
@@ -610,20 +610,20 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AchievementOuterClass.Achievement other) {
         if (other == emu.grasscutter.net.proto.AchievementOuterClass.Achievement.getDefaultInstance()) return this;
-        if (other.getCurProgress() != 0) {
-          setCurProgress(other.getCurProgress());
+        if (other.getTotalProgress() != 0) {
+          setTotalProgress(other.getTotalProgress());
         }
         if (other.status_ != 0) {
           setStatusValue(other.getStatusValue());
         }
+        if (other.getFinishTimestamp() != 0) {
+          setFinishTimestamp(other.getFinishTimestamp());
+        }
         if (other.getId() != 0) {
           setId(other.getId());
         }
-        if (other.getTotalProgress() != 0) {
-          setTotalProgress(other.getTotalProgress());
-        }
-        if (other.getFinishTimestamp() != 0) {
-          setFinishTimestamp(other.getFinishTimestamp());
+        if (other.getCurProgress() != 0) {
+          setCurProgress(other.getCurProgress());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -649,31 +649,31 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 32: {
-                finishTimestamp_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 32
-              case 48: {
-                curProgress_ = input.readUInt32();
+              case 24: {
+                totalProgress_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 56: {
+              } // case 24
+              case 48: {
                 status_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
+              } // case 48
               case 64: {
-                totalProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
-              case 72: {
-                id_ = input.readUInt32();
+                finishTimestamp_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 72
+              } // case 64
+              case 88: {
+                id_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 88
+              case 96: {
+                curProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -691,48 +691,48 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private int curProgress_ ;
+      private int totalProgress_ ;
       /**
-       * <code>uint32 cur_progress = 6;</code>
-       * @return The curProgress.
+       * <code>uint32 total_progress = 3;</code>
+       * @return The totalProgress.
        */
       @java.lang.Override
-      public int getCurProgress() {
-        return curProgress_;
+      public int getTotalProgress() {
+        return totalProgress_;
       }
       /**
-       * <code>uint32 cur_progress = 6;</code>
-       * @param value The curProgress to set.
+       * <code>uint32 total_progress = 3;</code>
+       * @param value The totalProgress to set.
        * @return This builder for chaining.
        */
-      public Builder setCurProgress(int value) {
+      public Builder setTotalProgress(int value) {
 
-        curProgress_ = value;
+        totalProgress_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cur_progress = 6;</code>
+       * <code>uint32 total_progress = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurProgress() {
+      public Builder clearTotalProgress() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        curProgress_ = 0;
+        totalProgress_ = 0;
         onChanged();
         return this;
       }
 
       private int status_ = 0;
       /**
-       * <code>.Achievement.Status status = 7;</code>
+       * <code>.Achievement.Status status = 6;</code>
        * @return The enum numeric value on the wire for status.
        */
       @java.lang.Override public int getStatusValue() {
         return status_;
       }
       /**
-       * <code>.Achievement.Status status = 7;</code>
+       * <code>.Achievement.Status status = 6;</code>
        * @param value The enum numeric value on the wire for status to set.
        * @return This builder for chaining.
        */
@@ -743,7 +743,7 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Achievement.Status status = 7;</code>
+       * <code>.Achievement.Status status = 6;</code>
        * @return The status.
        */
       @java.lang.Override
@@ -752,7 +752,7 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
         return result == null ? emu.grasscutter.net.proto.AchievementOuterClass.Achievement.Status.UNRECOGNIZED : result;
       }
       /**
-       * <code>.Achievement.Status status = 7;</code>
+       * <code>.Achievement.Status status = 6;</code>
        * @param value The status to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -765,7 +765,7 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.Achievement.Status status = 7;</code>
+       * <code>.Achievement.Status status = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearStatus() {
@@ -775,73 +775,9 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private int id_ ;
-      /**
-       * <code>uint32 id = 9;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <code>uint32 id = 9;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 id = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        id_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int totalProgress_ ;
-      /**
-       * <code>uint32 total_progress = 8;</code>
-       * @return The totalProgress.
-       */
-      @java.lang.Override
-      public int getTotalProgress() {
-        return totalProgress_;
-      }
-      /**
-       * <code>uint32 total_progress = 8;</code>
-       * @param value The totalProgress to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalProgress(int value) {
-
-        totalProgress_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 total_progress = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalProgress() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        totalProgress_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int finishTimestamp_ ;
       /**
-       * <code>uint32 finish_timestamp = 4;</code>
+       * <code>uint32 finish_timestamp = 8;</code>
        * @return The finishTimestamp.
        */
       @java.lang.Override
@@ -849,24 +785,88 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
         return finishTimestamp_;
       }
       /**
-       * <code>uint32 finish_timestamp = 4;</code>
+       * <code>uint32 finish_timestamp = 8;</code>
        * @param value The finishTimestamp to set.
        * @return This builder for chaining.
        */
       public Builder setFinishTimestamp(int value) {
 
         finishTimestamp_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 finish_timestamp = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFinishTimestamp() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        finishTimestamp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int id_ ;
+      /**
+       * <code>uint32 id = 11;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
+      }
+      /**
+       * <code>uint32 id = 11;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int curProgress_ ;
+      /**
+       * <code>uint32 cur_progress = 12;</code>
+       * @return The curProgress.
+       */
+      @java.lang.Override
+      public int getCurProgress() {
+        return curProgress_;
+      }
+      /**
+       * <code>uint32 cur_progress = 12;</code>
+       * @param value The curProgress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurProgress(int value) {
+
+        curProgress_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 finish_timestamp = 4;</code>
+       * <code>uint32 cur_progress = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFinishTimestamp() {
+      public Builder clearCurProgress() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        finishTimestamp_ = 0;
+        curProgress_ = 0;
         onChanged();
         return this;
       }
@@ -936,10 +936,10 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021Achievement.proto\"\351\001\n\013Achievement\022\024\n\014c" +
-      "ur_progress\030\006 \001(\r\022#\n\006status\030\007 \001(\0162\023.Achi" +
-      "evement.Status\022\n\n\002id\030\t \001(\r\022\026\n\016total_prog" +
-      "ress\030\010 \001(\r\022\030\n\020finish_timestamp\030\004 \001(\r\"a\n\006" +
+      "\n\021Achievement.proto\"\351\001\n\013Achievement\022\026\n\016t" +
+      "otal_progress\030\003 \001(\r\022#\n\006status\030\006 \001(\0162\023.Ac" +
+      "hievement.Status\022\030\n\020finish_timestamp\030\010 \001" +
+      "(\r\022\n\n\002id\030\013 \001(\r\022\024\n\014cur_progress\030\014 \001(\r\"a\n\006" +
       "Status\022\022\n\016Status_INVALID\020\000\022\025\n\021Status_UNF" +
       "INISHED\020\001\022\023\n\017Status_FINISHED\020\002\022\027\n\023Status" +
       "_REWARD_TAKEN\020\003B\033\n\031emu.grasscutter.net.p" +
@@ -954,7 +954,7 @@ public final class AchievementOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_Achievement_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Achievement_descriptor,
-        new java.lang.String[] { "CurProgress", "Status", "Id", "TotalProgress", "FinishTimestamp", });
+        new java.lang.String[] { "TotalProgress", "Status", "FinishTimestamp", "Id", "CurProgress", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

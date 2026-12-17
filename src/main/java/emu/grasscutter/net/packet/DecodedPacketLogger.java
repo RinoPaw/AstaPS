@@ -16,7 +16,6 @@ import java.util.Optional;
 import java.util.concurrent.ConcurrentHashMap;
 
 public final class DecodedPacketLogger {
-    private static final String PROTO_PACKAGE = "emu.grasscutter.net.proto.";
     private static final Map<String, Optional<Method>> PARSER_CACHE = new ConcurrentHashMap<>();
 
     private DecodedPacketLogger() {}
@@ -98,12 +97,11 @@ public final class DecodedPacketLogger {
             return Optional.empty();
         }
 
-        String className = PROTO_PACKAGE + messageName + "OuterClass$" + messageName;
         return PARSER_CACHE.computeIfAbsent(
-                className,
-                ignored -> {
+                messageName,
+                name -> {
                     try {
-                        Class<?> type = Class.forName(className);
+                        Class<?> type = PacketOpcodesUtils.loadProtocolClass(name, true);
                         if (!Message.class.isAssignableFrom(type)) {
                             return Optional.empty();
                         }

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3811
+message CheckGroupReplacedRsp {
+  int32 retcode = 14;
+  repeated uint32 replaced_group_id_list = 15;
+}

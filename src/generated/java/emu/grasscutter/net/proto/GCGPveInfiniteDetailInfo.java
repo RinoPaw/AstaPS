@@ -31,39 +31,39 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
      */
-    int getELGGPGHLKIHCount();
+    int getCBHJJDMHJLJCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
      */
-    boolean containsELGGPGHLKIH(
+    boolean containsCBHJJDMHJLJ(
         int key);
     /**
-     * Use {@link #getELGGPGHLKIHMap()} instead.
+     * Use {@link #getCBHJJDMHJLJMap()} instead.
      */
     @java.lang.Deprecated
     java.util.Map<java.lang.Integer, java.lang.Integer>
-    getELGGPGHLKIH();
+    getCBHJJDMHJLJ();
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
-    getELGGPGHLKIHMap();
+    getCBHJJDMHJLJMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
      */
-    int getELGGPGHLKIHOrDefault(
+    int getCBHJJDMHJLJOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
      */
-    int getELGGPGHLKIHOrThrow(
+    int getCBHJJDMHJLJOrThrow(
         int key);
 
     /**
-     * <code>bool is_gcg_pve_mode_open = 13;</code>
+     * <code>bool is_gcg_pve_mode_open = 15;</code>
      * @return The isGcgPveModeOpen.
      */
     boolean getIsGcgPveModeOpen();
@@ -107,8 +107,8 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 20000:
-          return internalGetELGGPGHLKIH();
+        case 9:
+          return internalGetCBHJJDMHJLJ();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -122,13 +122,13 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo._GCGPveInfiniteDetailInfo.class, emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo._GCGPveInfiniteDetailInfo.Builder.class);
     }
 
-    public static final int ELGGPGHLKIH_FIELD_NUMBER = 20000;
-    private static final class ELGGPGHLKIHDefaultEntryHolder {
+    public static final int CBHJJDMHJLJ_FIELD_NUMBER = 9;
+    private static final class CBHJJDMHJLJDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
               com.google.protobuf.MapEntry
               .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo.internal_static__GCGPveInfiniteDetailInfo_ELGGPGHLKIHEntry_descriptor, 
+                  emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo.internal_static__GCGPveInfiniteDetailInfo_CBHJJDMHJLJEntry_descriptor, 
                   com.google.protobuf.WireFormat.FieldType.UINT32,
                   0,
                   com.google.protobuf.WireFormat.FieldType.UINT32,
@@ -136,73 +136,73 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
     }
     @SuppressWarnings("serial")
     private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> eLGGPGHLKIH_;
+        java.lang.Integer, java.lang.Integer> cBHJJDMHJLJ_;
     private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetELGGPGHLKIH() {
-      if (eLGGPGHLKIH_ == null) {
+    internalGetCBHJJDMHJLJ() {
+      if (cBHJJDMHJLJ_ == null) {
         return com.google.protobuf.MapField.emptyMapField(
-            ELGGPGHLKIHDefaultEntryHolder.defaultEntry);
+            CBHJJDMHJLJDefaultEntryHolder.defaultEntry);
       }
-      return eLGGPGHLKIH_;
+      return cBHJJDMHJLJ_;
     }
-    public int getELGGPGHLKIHCount() {
-      return internalGetELGGPGHLKIH().getMap().size();
+    public int getCBHJJDMHJLJCount() {
+      return internalGetCBHJJDMHJLJ().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
      */
     @java.lang.Override
-    public boolean containsELGGPGHLKIH(
+    public boolean containsCBHJJDMHJLJ(
         int key) {
 
-      return internalGetELGGPGHLKIH().getMap().containsKey(key);
+      return internalGetCBHJJDMHJLJ().getMap().containsKey(key);
     }
     /**
-     * Use {@link #getELGGPGHLKIHMap()} instead.
+     * Use {@link #getCBHJJDMHJLJMap()} instead.
      */
     @java.lang.Override
     @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getELGGPGHLKIH() {
-      return getELGGPGHLKIHMap();
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getCBHJJDMHJLJ() {
+      return getCBHJJDMHJLJMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
      */
     @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getELGGPGHLKIHMap() {
-      return internalGetELGGPGHLKIH().getMap();
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getCBHJJDMHJLJMap() {
+      return internalGetCBHJJDMHJLJ().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
      */
     @java.lang.Override
-    public int getELGGPGHLKIHOrDefault(
+    public int getCBHJJDMHJLJOrDefault(
         int key,
         int defaultValue) {
 
       java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetELGGPGHLKIH().getMap();
+          internalGetCBHJJDMHJLJ().getMap();
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+     * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
      */
     @java.lang.Override
-    public int getELGGPGHLKIHOrThrow(
+    public int getCBHJJDMHJLJOrThrow(
         int key) {
 
       java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetELGGPGHLKIH().getMap();
+          internalGetCBHJJDMHJLJ().getMap();
       if (!map.containsKey(key)) {
         throw new java.lang.IllegalArgumentException();
       }
       return map.get(key);
     }
 
-    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 13;
+    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 15;
     private boolean isGcgPveModeOpen_ = false;
     /**
-     * <code>bool is_gcg_pve_mode_open = 13;</code>
+     * <code>bool is_gcg_pve_mode_open = 15;</code>
      * @return The isGcgPveModeOpen.
      */
     @java.lang.Override
@@ -224,32 +224,32 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isGcgPveModeOpen_ != false) {
-        output.writeBool(13, isGcgPveModeOpen_);
-      }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
-          internalGetELGGPGHLKIH(),
-          ELGGPGHLKIHDefaultEntryHolder.defaultEntry,
-          20000);
+          internalGetCBHJJDMHJLJ(),
+          CBHJJDMHJLJDefaultEntryHolder.defaultEntry,
+          9);
+      if (isGcgPveModeOpen_ != false) {
+        output.writeBool(15, isGcgPveModeOpen_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isGcgPveModeOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isGcgPveModeOpen_);
-      }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetELGGPGHLKIH().getMap().entrySet()) {
+           : internalGetCBHJJDMHJLJ().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        eLGGPGHLKIH__ = ELGGPGHLKIHDefaultEntryHolder.defaultEntry.newBuilderForType()
+        cBHJJDMHJLJ__ = CBHJJDMHJLJDefaultEntryHolder.defaultEntry.newBuilderForType()
             .setKey(entry.getKey())
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20000, eLGGPGHLKIH__);
+            .computeMessageSize(9, cBHJJDMHJLJ__);
+      }
+      if (isGcgPveModeOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, isGcgPveModeOpen_);
       }
       return size;
     }
@@ -275,8 +275,8 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo._GCGPveInfiniteDetailInfo other = (emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo._GCGPveInfiniteDetailInfo) obj;
 
-      if (!internalGetELGGPGHLKIH().equals(
-          other.internalGetELGGPGHLKIH())) return false;
+      if (!internalGetCBHJJDMHJLJ().equals(
+          other.internalGetCBHJJDMHJLJ())) return false;
       if (getIsGcgPveModeOpen()
           != other.getIsGcgPveModeOpen()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -290,9 +290,9 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetELGGPGHLKIH().getMap().isEmpty()) {
-        hash = (37 * hash) + ELGGPGHLKIH_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetELGGPGHLKIH().hashCode();
+      if (!internalGetCBHJJDMHJLJ().getMap().isEmpty()) {
+        hash = (37 * hash) + CBHJJDMHJLJ_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetCBHJJDMHJLJ().hashCode();
       }
       hash = (37 * hash) + IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
@@ -410,8 +410,8 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
-            return internalGetELGGPGHLKIH();
+          case 9:
+            return internalGetCBHJJDMHJLJ();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -421,8 +421,8 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
-            return internalGetMutableELGGPGHLKIH();
+          case 9:
+            return internalGetMutableCBHJJDMHJLJ();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -450,7 +450,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableELGGPGHLKIH().clear();
+        internalGetMutableCBHJJDMHJLJ().clear();
         isGcgPveModeOpen_ = false;
         return this;
       }
@@ -486,8 +486,8 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo._GCGPveInfiniteDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.eLGGPGHLKIH_ = internalGetELGGPGHLKIH();
-          result.eLGGPGHLKIH_.makeImmutable();
+          result.cBHJJDMHJLJ_ = internalGetCBHJJDMHJLJ();
+          result.cBHJJDMHJLJ_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isGcgPveModeOpen_ = isGcgPveModeOpen_;
@@ -506,8 +506,8 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo._GCGPveInfiniteDetailInfo other) {
         if (other == emu.grasscutter.net.proto.GCGPveInfiniteDetailInfo._GCGPveInfiniteDetailInfo.getDefaultInstance()) return this;
-        internalGetMutableELGGPGHLKIH().mergeFrom(
-            other.internalGetELGGPGHLKIH());
+        internalGetMutableCBHJJDMHJLJ().mergeFrom(
+            other.internalGetCBHJJDMHJLJ());
         bitField0_ |= 0x00000001;
         if (other.getIsGcgPveModeOpen() != false) {
           setIsGcgPveModeOpen(other.getIsGcgPveModeOpen());
@@ -536,20 +536,20 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 74: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                cBHJJDMHJLJ__ = input.readMessage(
+                    CBHJJDMHJLJDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableCBHJJDMHJLJ().getMutableMap().put(
+                    cBHJJDMHJLJ__.getKey(), cBHJJDMHJLJ__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 74
+              case 120: {
                 isGcgPveModeOpen_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
-              case 160002: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                eLGGPGHLKIH__ = input.readMessage(
-                    ELGGPGHLKIHDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableELGGPGHLKIH().getMutableMap().put(
-                    eLGGPGHLKIH__.getKey(), eLGGPGHLKIH__.getValue());
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160002
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -568,94 +568,94 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       private int bitField0_;
 
       private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> eLGGPGHLKIH_;
+          java.lang.Integer, java.lang.Integer> cBHJJDMHJLJ_;
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetELGGPGHLKIH() {
-        if (eLGGPGHLKIH_ == null) {
+          internalGetCBHJJDMHJLJ() {
+        if (cBHJJDMHJLJ_ == null) {
           return com.google.protobuf.MapField.emptyMapField(
-              ELGGPGHLKIHDefaultEntryHolder.defaultEntry);
+              CBHJJDMHJLJDefaultEntryHolder.defaultEntry);
         }
-        return eLGGPGHLKIH_;
+        return cBHJJDMHJLJ_;
       }
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableELGGPGHLKIH() {
-        if (eLGGPGHLKIH_ == null) {
-          eLGGPGHLKIH_ = com.google.protobuf.MapField.newMapField(
-              ELGGPGHLKIHDefaultEntryHolder.defaultEntry);
+          internalGetMutableCBHJJDMHJLJ() {
+        if (cBHJJDMHJLJ_ == null) {
+          cBHJJDMHJLJ_ = com.google.protobuf.MapField.newMapField(
+              CBHJJDMHJLJDefaultEntryHolder.defaultEntry);
         }
-        if (!eLGGPGHLKIH_.isMutable()) {
-          eLGGPGHLKIH_ = eLGGPGHLKIH_.copy();
+        if (!cBHJJDMHJLJ_.isMutable()) {
+          cBHJJDMHJLJ_ = cBHJJDMHJLJ_.copy();
         }
         bitField0_ |= 0x00000001;
         onChanged();
-        return eLGGPGHLKIH_;
+        return cBHJJDMHJLJ_;
       }
-      public int getELGGPGHLKIHCount() {
-        return internalGetELGGPGHLKIH().getMap().size();
+      public int getCBHJJDMHJLJCount() {
+        return internalGetCBHJJDMHJLJ().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
        */
       @java.lang.Override
-      public boolean containsELGGPGHLKIH(
+      public boolean containsCBHJJDMHJLJ(
           int key) {
 
-        return internalGetELGGPGHLKIH().getMap().containsKey(key);
+        return internalGetCBHJJDMHJLJ().getMap().containsKey(key);
       }
       /**
-       * Use {@link #getELGGPGHLKIHMap()} instead.
+       * Use {@link #getCBHJJDMHJLJMap()} instead.
        */
       @java.lang.Override
       @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getELGGPGHLKIH() {
-        return getELGGPGHLKIHMap();
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getCBHJJDMHJLJ() {
+        return getCBHJJDMHJLJMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
        */
       @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getELGGPGHLKIHMap() {
-        return internalGetELGGPGHLKIH().getMap();
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getCBHJJDMHJLJMap() {
+        return internalGetCBHJJDMHJLJ().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
        */
       @java.lang.Override
-      public int getELGGPGHLKIHOrDefault(
+      public int getCBHJJDMHJLJOrDefault(
           int key,
           int defaultValue) {
 
         java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetELGGPGHLKIH().getMap();
+            internalGetCBHJJDMHJLJ().getMap();
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
        */
       @java.lang.Override
-      public int getELGGPGHLKIHOrThrow(
+      public int getCBHJJDMHJLJOrThrow(
           int key) {
 
         java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetELGGPGHLKIH().getMap();
+            internalGetCBHJJDMHJLJ().getMap();
         if (!map.containsKey(key)) {
           throw new java.lang.IllegalArgumentException();
         }
         return map.get(key);
       }
-      public Builder clearELGGPGHLKIH() {
+      public Builder clearCBHJJDMHJLJ() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        internalGetMutableELGGPGHLKIH().getMutableMap()
+        internalGetMutableCBHJJDMHJLJ().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
        */
-      public Builder removeELGGPGHLKIH(
+      public Builder removeCBHJJDMHJLJ(
           int key) {
 
-        internalGetMutableELGGPGHLKIH().getMutableMap()
+        internalGetMutableCBHJJDMHJLJ().getMutableMap()
             .remove(key);
         return this;
       }
@@ -664,29 +664,29 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
        */
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableELGGPGHLKIH() {
+          getMutableCBHJJDMHJLJ() {
         bitField0_ |= 0x00000001;
-        return internalGetMutableELGGPGHLKIH().getMutableMap();
+        return internalGetMutableCBHJJDMHJLJ().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
        */
-      public Builder putELGGPGHLKIH(
+      public Builder putCBHJJDMHJLJ(
           int key,
           int value) {
 
 
-        internalGetMutableELGGPGHLKIH().getMutableMap()
+        internalGetMutableCBHJJDMHJLJ().getMutableMap()
             .put(key, value);
         bitField0_ |= 0x00000001;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; ELGGPGHLKIH = 20000;</code>
+       * <code>map&lt;uint32, uint32&gt; CBHJJDMHJLJ = 9;</code>
        */
-      public Builder putAllELGGPGHLKIH(
+      public Builder putAllCBHJJDMHJLJ(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableELGGPGHLKIH().getMutableMap()
+        internalGetMutableCBHJJDMHJLJ().getMutableMap()
             .putAll(values);
         bitField0_ |= 0x00000001;
         return this;
@@ -694,7 +694,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
 
       private boolean isGcgPveModeOpen_ ;
       /**
-       * <code>bool is_gcg_pve_mode_open = 13;</code>
+       * <code>bool is_gcg_pve_mode_open = 15;</code>
        * @return The isGcgPveModeOpen.
        */
       @java.lang.Override
@@ -702,7 +702,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return isGcgPveModeOpen_;
       }
       /**
-       * <code>bool is_gcg_pve_mode_open = 13;</code>
+       * <code>bool is_gcg_pve_mode_open = 15;</code>
        * @param value The isGcgPveModeOpen to set.
        * @return This builder for chaining.
        */
@@ -714,7 +714,7 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>bool is_gcg_pve_mode_open = 13;</code>
+       * <code>bool is_gcg_pve_mode_open = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsGcgPveModeOpen() {
@@ -781,10 +781,10 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__GCGPveInfiniteDetailInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static__GCGPveInfiniteDetailInfo_ELGGPGHLKIHEntry_descriptor;
+    internal_static__GCGPveInfiniteDetailInfo_CBHJJDMHJLJEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static__GCGPveInfiniteDetailInfo_ELGGPGHLKIHEntry_fieldAccessorTable;
+      internal_static__GCGPveInfiniteDetailInfo_CBHJJDMHJLJEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -794,13 +794,13 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_GCGPveInfiniteDetailInfo.proto\"\261\001\n\031_G" +
-      "CGPveInfiniteDetailInfo\022B\n\013ELGGPGHLKIH\030\240" +
-      "\234\001 \003(\0132+._GCGPveInfiniteDetailInfo.ELGGP" +
-      "GHLKIHEntry\022\034\n\024is_gcg_pve_mode_open\030\r \001(" +
-      "\010\0322\n\020ELGGPGHLKIHEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005va" +
-      "lue\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "\n\037_GCGPveInfiniteDetailInfo.proto\"\257\001\n\031_G" +
+      "CGPveInfiniteDetailInfo\022@\n\013CBHJJDMHJLJ\030\t" +
+      " \003(\0132+._GCGPveInfiniteDetailInfo.CBHJJDM" +
+      "HJLJEntry\022\034\n\024is_gcg_pve_mode_open\030\017 \001(\010\032" +
+      "2\n\020CBHJJDMHJLJEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005valu" +
+      "e\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -811,12 +811,12 @@ public final class GCGPveInfiniteDetailInfo extends com.google.protobuf.Generate
     internal_static__GCGPveInfiniteDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__GCGPveInfiniteDetailInfo_descriptor,
-        new java.lang.String[] { "ELGGPGHLKIH", "IsGcgPveModeOpen", });
-    internal_static__GCGPveInfiniteDetailInfo_ELGGPGHLKIHEntry_descriptor =
+        new java.lang.String[] { "CBHJJDMHJLJ", "IsGcgPveModeOpen", });
+    internal_static__GCGPveInfiniteDetailInfo_CBHJJDMHJLJEntry_descriptor =
       internal_static__GCGPveInfiniteDetailInfo_descriptor.getNestedType(0);
-    internal_static__GCGPveInfiniteDetailInfo_ELGGPGHLKIHEntry_fieldAccessorTable = new
+    internal_static__GCGPveInfiniteDetailInfo_CBHJJDMHJLJEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static__GCGPveInfiniteDetailInfo_ELGGPGHLKIHEntry_descriptor,
+        internal_static__GCGPveInfiniteDetailInfo_CBHJJDMHJLJEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
   }

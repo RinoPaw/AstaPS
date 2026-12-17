@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+// CmdId: 5093
+message ApplyOpenChestRewardFromSuccessfulRsp {
+  int32 retcode = 6;
+  repeated ItemParam item_list = 15;
+}

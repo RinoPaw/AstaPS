@@ -31,36 +31,40 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> 
         getRecipeDataListList();
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData getRecipeDataList(int index);
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     int getRecipeDataListCount();
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder> 
         getRecipeDataListOrBuilderList();
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder getRecipeDataListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 grade = 4;</code>
+     * <code>uint32 grade = 14;</code>
      * @return The grade.
      */
     int getGrade();
   }
   /**
+   * <pre>
+   * CmdId: 9967
+   * </pre>
+   *
    * Protobuf type {@code CookDataNotify}
    */
   public static final class CookDataNotify extends
@@ -103,18 +107,18 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.CookDataNotifyOuterClass.CookDataNotify.class, emu.grasscutter.net.proto.CookDataNotifyOuterClass.CookDataNotify.Builder.class);
     }
 
-    public static final int RECIPE_DATA_LIST_FIELD_NUMBER = 11;
+    public static final int RECIPE_DATA_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> recipeDataList_;
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> getRecipeDataListList() {
       return recipeDataList_;
     }
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder> 
@@ -122,21 +126,21 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
       return recipeDataList_;
     }
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     @java.lang.Override
     public int getRecipeDataListCount() {
       return recipeDataList_.size();
     }
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData getRecipeDataList(int index) {
       return recipeDataList_.get(index);
     }
     /**
-     * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+     * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder getRecipeDataListOrBuilder(
@@ -144,10 +148,10 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
       return recipeDataList_.get(index);
     }
 
-    public static final int GRADE_FIELD_NUMBER = 4;
+    public static final int GRADE_FIELD_NUMBER = 14;
     private int grade_ = 0;
     /**
-     * <code>uint32 grade = 4;</code>
+     * <code>uint32 grade = 14;</code>
      * @return The grade.
      */
     @java.lang.Override
@@ -169,20 +173,16 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (grade_ != 0) {
-        output.writeUInt32(4, grade_);
-      }
       for (int i = 0; i < recipeDataList_.size(); i++) {
-        output.writeMessage(11, recipeDataList_.get(i));
+        output.writeMessage(4, recipeDataList_.get(i));
+      }
+      if (grade_ != 0) {
+        output.writeUInt32(14, grade_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (grade_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, grade_);
-      }
 
           {
             final int count = recipeDataList_.size();
@@ -192,6 +192,10 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
             }
             size += 1 * count;
           }
+      if (grade_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, grade_);
+      }
       return size;
     }
     @java.lang.Override
@@ -335,6 +339,10 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9967
+     * </pre>
+     *
      * Protobuf type {@code CookDataNotify}
      */
     public static final class Builder extends
@@ -492,12 +500,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 32: {
-                grade_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 90: {
+              case 34: {
                 emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.parser(),
@@ -509,7 +512,12 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
                   recipeDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
+              } // case 34
+              case 112: {
+                grade_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +548,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
           emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder> recipeDataListBuilder_;
 
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> getRecipeDataListList() {
         if (recipeDataListBuilder_ == null) {
@@ -550,7 +558,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public int getRecipeDataListCount() {
         if (recipeDataListBuilder_ == null) {
@@ -560,7 +568,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData getRecipeDataList(int index) {
         if (recipeDataListBuilder_ == null) {
@@ -570,7 +578,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public Builder setRecipeDataList(
           int index, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData value) {
@@ -585,7 +593,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public Builder setRecipeDataList(
           int index, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder builderForValue) {
@@ -599,7 +607,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public Builder addRecipeDataList(emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData value) {
         if (recipeDataListBuilder_ == null) {
@@ -613,7 +621,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public Builder addRecipeDataList(
           int index, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData value) {
@@ -628,7 +636,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public Builder addRecipeDataList(
           emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder builderForValue) {
@@ -642,7 +650,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public Builder addRecipeDataList(
           int index, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder builderForValue) {
@@ -656,7 +664,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public Builder addAllRecipeDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData> values) {
@@ -671,7 +679,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public Builder clearRecipeDataList() {
         if (recipeDataListBuilder_ == null) {
@@ -684,7 +692,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public Builder removeRecipeDataList(int index) {
         if (recipeDataListBuilder_ == null) {
@@ -697,14 +705,14 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder getRecipeDataListBuilder(
           int index) {
         return internalGetRecipeDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder getRecipeDataListOrBuilder(
           int index) {
@@ -714,7 +722,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeDataOrBuilder> 
            getRecipeDataListOrBuilderList() {
@@ -725,14 +733,14 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder addRecipeDataListBuilder() {
         return internalGetRecipeDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.getDefaultInstance());
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder addRecipeDataListBuilder(
           int index) {
@@ -740,7 +748,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
             index, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.getDefaultInstance());
       }
       /**
-       * <code>repeated .CookRecipeData recipe_data_list = 11;</code>
+       * <code>repeated .CookRecipeData recipe_data_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder> 
            getRecipeDataListBuilderList() {
@@ -763,7 +771,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
 
       private int grade_ ;
       /**
-       * <code>uint32 grade = 4;</code>
+       * <code>uint32 grade = 14;</code>
        * @return The grade.
        */
       @java.lang.Override
@@ -771,7 +779,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return grade_;
       }
       /**
-       * <code>uint32 grade = 4;</code>
+       * <code>uint32 grade = 14;</code>
        * @param value The grade to set.
        * @return This builder for chaining.
        */
@@ -783,7 +791,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 grade = 4;</code>
+       * <code>uint32 grade = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearGrade() {
@@ -860,7 +868,7 @@ public final class CookDataNotifyOuterClass extends com.google.protobuf.Generate
     java.lang.String[] descriptorData = {
       "\n\024CookDataNotify.proto\032\024CookRecipeData.p" +
       "roto\"J\n\016CookDataNotify\022)\n\020recipe_data_li" +
-      "st\030\013 \003(\0132\017.CookRecipeData\022\r\n\005grade\030\004 \001(\r" +
+      "st\030\004 \003(\0132\017.CookRecipeData\022\r\n\005grade\030\016 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

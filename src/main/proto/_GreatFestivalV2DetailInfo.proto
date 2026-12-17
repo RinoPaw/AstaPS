@@ -1,15 +1,16 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_GreatFestivalV2DetailInfoOuterClass";
 
-import "IJNAPHNIHJH.proto";
-import "IPPDBOLOOIB.proto";
-import "OAKCNCLBBMI.proto";
-import "PIEANKFJENC.proto";
+import "ABBAJKOGHFE.proto";
+import "JJKPNPLCCAH.proto";
+import "LJANBNLHFKN.proto";
+import "MNGNBNJKFFD.proto";
 
 message _GreatFestivalV2DetailInfo {
-  IJNAPHNIHJH music_game_info = 1;
-  PIEANKFJENC FPNIAMHNDON = 20001;
-  IPPDBOLOOIB GOFMMGFEDBI = 20002;
-  OAKCNCLBBMI CLHOGMFANFJ = 20003;
+  JJKPNPLCCAH music_game_info = 1;
+  MNGNBNJKFFD LFOADCCAGKO = 2;
+  LJANBNLHFKN HCJLKKLMDNF = 3;
+  ABBAJKOGHFE MFOLGFFDLBA = 4;
 }

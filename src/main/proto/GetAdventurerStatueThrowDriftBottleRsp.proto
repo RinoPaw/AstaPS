@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3326
+message GetAdventurerStatueThrowDriftBottleRsp {
+  int32 retcode = 15;
+}

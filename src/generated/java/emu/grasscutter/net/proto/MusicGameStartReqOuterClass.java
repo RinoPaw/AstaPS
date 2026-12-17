@@ -31,24 +31,34 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 ugc_guid = 4;</code>
+     * <code>uint32 _beatmap_id = 1;</code>
+     * @return The beatmapId.
+     */
+    int getBeatmapId();
+
+    /**
+     * <code>bool is_save_score = 4;</code>
+     * @return The isSaveScore.
+     */
+    boolean getIsSaveScore();
+
+    /**
+     * <code>uint64 ugc_guid = 6;</code>
      * @return The ugcGuid.
      */
     long getUgcGuid();
 
     /**
-     * <code>uint32 music_basic_id = 1;</code>
+     * <code>uint32 music_basic_id = 14;</code>
      * @return The musicBasicId.
      */
     int getMusicBasicId();
-
-    /**
-     * <code>bool is_save_score = 10;</code>
-     * @return The isSaveScore.
-     */
-    boolean getIsSaveScore();
   }
   /**
+   * <pre>
+   * CmdId: 6275
+   * </pre>
+   *
    * Protobuf type {@code MusicGameStartReq}
    */
   public static final class MusicGameStartReq extends
@@ -90,10 +100,32 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.MusicGameStartReqOuterClass.MusicGameStartReq.class, emu.grasscutter.net.proto.MusicGameStartReqOuterClass.MusicGameStartReq.Builder.class);
     }
 
-    public static final int UGC_GUID_FIELD_NUMBER = 4;
+    public static final int _BEATMAP_ID_FIELD_NUMBER = 1;
+    private int BeatmapId_ = 0;
+    /**
+     * <code>uint32 _beatmap_id = 1;</code>
+     * @return The beatmapId.
+     */
+    @java.lang.Override
+    public int getBeatmapId() {
+      return BeatmapId_;
+    }
+
+    public static final int IS_SAVE_SCORE_FIELD_NUMBER = 4;
+    private boolean isSaveScore_ = false;
+    /**
+     * <code>bool is_save_score = 4;</code>
+     * @return The isSaveScore.
+     */
+    @java.lang.Override
+    public boolean getIsSaveScore() {
+      return isSaveScore_;
+    }
+
+    public static final int UGC_GUID_FIELD_NUMBER = 6;
     private long ugcGuid_ = 0L;
     /**
-     * <code>uint64 ugc_guid = 4;</code>
+     * <code>uint64 ugc_guid = 6;</code>
      * @return The ugcGuid.
      */
     @java.lang.Override
@@ -101,26 +133,15 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
       return ugcGuid_;
     }
 
-    public static final int MUSIC_BASIC_ID_FIELD_NUMBER = 1;
+    public static final int MUSIC_BASIC_ID_FIELD_NUMBER = 14;
     private int musicBasicId_ = 0;
     /**
-     * <code>uint32 music_basic_id = 1;</code>
+     * <code>uint32 music_basic_id = 14;</code>
      * @return The musicBasicId.
      */
     @java.lang.Override
     public int getMusicBasicId() {
       return musicBasicId_;
-    }
-
-    public static final int IS_SAVE_SCORE_FIELD_NUMBER = 10;
-    private boolean isSaveScore_ = false;
-    /**
-     * <code>bool is_save_score = 10;</code>
-     * @return The isSaveScore.
-     */
-    @java.lang.Override
-    public boolean getIsSaveScore() {
-      return isSaveScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +158,37 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (musicBasicId_ != 0) {
-        output.writeUInt32(1, musicBasicId_);
-      }
-      if (ugcGuid_ != 0L) {
-        output.writeUInt64(4, ugcGuid_);
+      if (BeatmapId_ != 0) {
+        output.writeUInt32(1, BeatmapId_);
       }
       if (isSaveScore_ != false) {
-        output.writeBool(10, isSaveScore_);
+        output.writeBool(4, isSaveScore_);
+      }
+      if (ugcGuid_ != 0L) {
+        output.writeUInt64(6, ugcGuid_);
+      }
+      if (musicBasicId_ != 0) {
+        output.writeUInt32(14, musicBasicId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (musicBasicId_ != 0) {
+      if (BeatmapId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, musicBasicId_);
-      }
-      if (ugcGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, ugcGuid_);
+          .computeUInt32Size(1, BeatmapId_);
       }
       if (isSaveScore_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isSaveScore_);
+          .computeBoolSize(4, isSaveScore_);
+      }
+      if (ugcGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(6, ugcGuid_);
+      }
+      if (musicBasicId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, musicBasicId_);
       }
       return size;
     }
@@ -186,12 +214,14 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.MusicGameStartReqOuterClass.MusicGameStartReq other = (emu.grasscutter.net.proto.MusicGameStartReqOuterClass.MusicGameStartReq) obj;
 
+      if (getBeatmapId()
+          != other.getBeatmapId()) return false;
+      if (getIsSaveScore()
+          != other.getIsSaveScore()) return false;
       if (getUgcGuid()
           != other.getUgcGuid()) return false;
       if (getMusicBasicId()
           != other.getMusicBasicId()) return false;
-      if (getIsSaveScore()
-          != other.getIsSaveScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,14 +233,16 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + _BEATMAP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getBeatmapId();
+      hash = (37 * hash) + IS_SAVE_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsSaveScore());
       hash = (37 * hash) + UGC_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getUgcGuid());
       hash = (37 * hash) + MUSIC_BASIC_ID_FIELD_NUMBER;
       hash = (53 * hash) + getMusicBasicId();
-      hash = (37 * hash) + IS_SAVE_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsSaveScore());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -309,6 +341,10 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6275
+     * </pre>
+     *
      * Protobuf type {@code MusicGameStartReq}
      */
     public static final class Builder extends
@@ -342,9 +378,10 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        BeatmapId_ = 0;
+        isSaveScore_ = false;
         ugcGuid_ = 0L;
         musicBasicId_ = 0;
-        isSaveScore_ = false;
         return this;
       }
 
@@ -379,13 +416,16 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.MusicGameStartReqOuterClass.MusicGameStartReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.ugcGuid_ = ugcGuid_;
+          result.BeatmapId_ = BeatmapId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.musicBasicId_ = musicBasicId_;
+          result.isSaveScore_ = isSaveScore_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isSaveScore_ = isSaveScore_;
+          result.ugcGuid_ = ugcGuid_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.musicBasicId_ = musicBasicId_;
         }
       }
 
@@ -401,14 +441,17 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MusicGameStartReqOuterClass.MusicGameStartReq other) {
         if (other == emu.grasscutter.net.proto.MusicGameStartReqOuterClass.MusicGameStartReq.getDefaultInstance()) return this;
+        if (other.getBeatmapId() != 0) {
+          setBeatmapId(other.getBeatmapId());
+        }
+        if (other.getIsSaveScore() != false) {
+          setIsSaveScore(other.getIsSaveScore());
+        }
         if (other.getUgcGuid() != 0L) {
           setUgcGuid(other.getUgcGuid());
         }
         if (other.getMusicBasicId() != 0) {
           setMusicBasicId(other.getMusicBasicId());
-        }
-        if (other.getIsSaveScore() != false) {
-          setIsSaveScore(other.getIsSaveScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,20 +478,25 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
                 done = true;
                 break;
               case 8: {
-                musicBasicId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                BeatmapId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 32: {
-                ugcGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
+                isSaveScore_ = input.readBool();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 32
-              case 80: {
-                isSaveScore_ = input.readBool();
+              case 48: {
+                ugcGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
+              } // case 48
+              case 112: {
+                musicBasicId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,73 +514,41 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private long ugcGuid_ ;
+      private int BeatmapId_ ;
       /**
-       * <code>uint64 ugc_guid = 4;</code>
-       * @return The ugcGuid.
+       * <code>uint32 _beatmap_id = 1;</code>
+       * @return The beatmapId.
        */
       @java.lang.Override
-      public long getUgcGuid() {
-        return ugcGuid_;
+      public int getBeatmapId() {
+        return BeatmapId_;
       }
       /**
-       * <code>uint64 ugc_guid = 4;</code>
-       * @param value The ugcGuid to set.
+       * <code>uint32 _beatmap_id = 1;</code>
+       * @param value The beatmapId to set.
        * @return This builder for chaining.
        */
-      public Builder setUgcGuid(long value) {
+      public Builder setBeatmapId(int value) {
 
-        ugcGuid_ = value;
+        BeatmapId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 ugc_guid = 4;</code>
+       * <code>uint32 _beatmap_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUgcGuid() {
+      public Builder clearBeatmapId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        ugcGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int musicBasicId_ ;
-      /**
-       * <code>uint32 music_basic_id = 1;</code>
-       * @return The musicBasicId.
-       */
-      @java.lang.Override
-      public int getMusicBasicId() {
-        return musicBasicId_;
-      }
-      /**
-       * <code>uint32 music_basic_id = 1;</code>
-       * @param value The musicBasicId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMusicBasicId(int value) {
-
-        musicBasicId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 music_basic_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMusicBasicId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        musicBasicId_ = 0;
+        BeatmapId_ = 0;
         onChanged();
         return this;
       }
 
       private boolean isSaveScore_ ;
       /**
-       * <code>bool is_save_score = 10;</code>
+       * <code>bool is_save_score = 4;</code>
        * @return The isSaveScore.
        */
       @java.lang.Override
@@ -540,24 +556,88 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
         return isSaveScore_;
       }
       /**
-       * <code>bool is_save_score = 10;</code>
+       * <code>bool is_save_score = 4;</code>
        * @param value The isSaveScore to set.
        * @return This builder for chaining.
        */
       public Builder setIsSaveScore(boolean value) {
 
         isSaveScore_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_save_score = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsSaveScore() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isSaveScore_ = false;
+        onChanged();
+        return this;
+      }
+
+      private long ugcGuid_ ;
+      /**
+       * <code>uint64 ugc_guid = 6;</code>
+       * @return The ugcGuid.
+       */
+      @java.lang.Override
+      public long getUgcGuid() {
+        return ugcGuid_;
+      }
+      /**
+       * <code>uint64 ugc_guid = 6;</code>
+       * @param value The ugcGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUgcGuid(long value) {
+
+        ugcGuid_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_save_score = 10;</code>
+       * <code>uint64 ugc_guid = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsSaveScore() {
+      public Builder clearUgcGuid() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        isSaveScore_ = false;
+        ugcGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private int musicBasicId_ ;
+      /**
+       * <code>uint32 music_basic_id = 14;</code>
+       * @return The musicBasicId.
+       */
+      @java.lang.Override
+      public int getMusicBasicId() {
+        return musicBasicId_;
+      }
+      /**
+       * <code>uint32 music_basic_id = 14;</code>
+       * @param value The musicBasicId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMusicBasicId(int value) {
+
+        musicBasicId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 music_basic_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMusicBasicId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        musicBasicId_ = 0;
         onChanged();
         return this;
       }
@@ -627,10 +707,11 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027MusicGameStartReq.proto\"T\n\021MusicGameSt" +
-      "artReq\022\020\n\010ugc_guid\030\004 \001(\004\022\026\n\016music_basic_" +
-      "id\030\001 \001(\r\022\025\n\ris_save_score\030\n \001(\010B\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\027MusicGameStartReq.proto\"i\n\021MusicGameSt" +
+      "artReq\022\023\n\013_beatmap_id\030\001 \001(\r\022\025\n\ris_save_s" +
+      "core\030\004 \001(\010\022\020\n\010ugc_guid\030\006 \001(\004\022\026\n\016music_ba" +
+      "sic_id\030\016 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +722,7 @@ public final class MusicGameStartReqOuterClass extends com.google.protobuf.Gener
     internal_static_MusicGameStartReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MusicGameStartReq_descriptor,
-        new java.lang.String[] { "UgcGuid", "MusicBasicId", "IsSaveScore", });
+        new java.lang.String[] { "BeatmapId", "IsSaveScore", "UgcGuid", "MusicBasicId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+
+message BeyondLocalAbosulteRoutePointExtraData {
+  int32 absolute_point_id = 1;
+  float time = 2;
+  BeyondEnumType point_type = 3;
+  bool HCJLJONMPBF = 4;
+  bool INKCJFGHMDK = 1001;
+}

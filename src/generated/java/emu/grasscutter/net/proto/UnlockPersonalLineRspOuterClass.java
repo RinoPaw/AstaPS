@@ -31,35 +31,35 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 personal_line_id = 8;</code>
+     * <code>uint32 personal_line_id = 7;</code>
      * @return The personalLineId.
      */
     int getPersonalLineId();
 
     /**
-     * <code>uint32 level = 9;</code>
+     * <code>uint32 level = 6;</code>
      * @return Whether the level field is set.
      */
     boolean hasLevel();
     /**
-     * <code>uint32 level = 9;</code>
+     * <code>uint32 level = 6;</code>
      * @return The level.
      */
     int getLevel();
 
     /**
-     * <code>uint32 chapter_id = 1;</code>
+     * <code>uint32 chapter_id = 11;</code>
      * @return Whether the chapterId field is set.
      */
     boolean hasChapterId();
     /**
-     * <code>uint32 chapter_id = 1;</code>
+     * <code>uint32 chapter_id = 11;</code>
      * @return The chapterId.
      */
     int getChapterId();
@@ -67,6 +67,10 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
     emu.grasscutter.net.proto.UnlockPersonalLineRspOuterClass.UnlockPersonalLineRsp.ParamCase getParamCase();
   }
   /**
+   * <pre>
+   * CmdId: 24889
+   * </pre>
+   *
    * Protobuf type {@code UnlockPersonalLineRsp}
    */
   public static final class UnlockPersonalLineRsp extends
@@ -114,8 +118,8 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
     public enum ParamCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      LEVEL(9),
-      CHAPTER_ID(1),
+      LEVEL(6),
+      CHAPTER_ID(11),
       PARAM_NOT_SET(0);
       private final int value;
       private ParamCase(int value) {
@@ -133,8 +137,8 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
 
       public static ParamCase forNumber(int value) {
         switch (value) {
-          case 9: return LEVEL;
-          case 1: return CHAPTER_ID;
+          case 6: return LEVEL;
+          case 11: return CHAPTER_ID;
           case 0: return PARAM_NOT_SET;
           default: return null;
         }
@@ -150,10 +154,10 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
           paramCase_);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 5;
+    public static final int RETCODE_FIELD_NUMBER = 4;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 4;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -161,10 +165,10 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
       return retcode_;
     }
 
-    public static final int PERSONAL_LINE_ID_FIELD_NUMBER = 8;
+    public static final int PERSONAL_LINE_ID_FIELD_NUMBER = 7;
     private int personalLineId_ = 0;
     /**
-     * <code>uint32 personal_line_id = 8;</code>
+     * <code>uint32 personal_line_id = 7;</code>
      * @return The personalLineId.
      */
     @java.lang.Override
@@ -172,43 +176,43 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
       return personalLineId_;
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 9;
+    public static final int LEVEL_FIELD_NUMBER = 6;
     /**
-     * <code>uint32 level = 9;</code>
+     * <code>uint32 level = 6;</code>
      * @return Whether the level field is set.
      */
     @java.lang.Override
     public boolean hasLevel() {
-      return paramCase_ == 9;
+      return paramCase_ == 6;
     }
     /**
-     * <code>uint32 level = 9;</code>
+     * <code>uint32 level = 6;</code>
      * @return The level.
      */
     @java.lang.Override
     public int getLevel() {
-      if (paramCase_ == 9) {
+      if (paramCase_ == 6) {
         return (java.lang.Integer) param_;
       }
       return 0;
     }
 
-    public static final int CHAPTER_ID_FIELD_NUMBER = 1;
+    public static final int CHAPTER_ID_FIELD_NUMBER = 11;
     /**
-     * <code>uint32 chapter_id = 1;</code>
+     * <code>uint32 chapter_id = 11;</code>
      * @return Whether the chapterId field is set.
      */
     @java.lang.Override
     public boolean hasChapterId() {
-      return paramCase_ == 1;
+      return paramCase_ == 11;
     }
     /**
-     * <code>uint32 chapter_id = 1;</code>
+     * <code>uint32 chapter_id = 11;</code>
      * @return The chapterId.
      */
     @java.lang.Override
     public int getChapterId() {
-      if (paramCase_ == 1) {
+      if (paramCase_ == 11) {
         return (java.lang.Integer) param_;
       }
       return 0;
@@ -228,41 +232,41 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (paramCase_ == 1) {
-        output.writeUInt32(
-            1, (int)((java.lang.Integer) param_));
-      }
       if (retcode_ != 0) {
-        output.writeInt32(5, retcode_);
+        output.writeInt32(4, retcode_);
+      }
+      if (paramCase_ == 6) {
+        output.writeUInt32(
+            6, (int)((java.lang.Integer) param_));
       }
       if (personalLineId_ != 0) {
-        output.writeUInt32(8, personalLineId_);
+        output.writeUInt32(7, personalLineId_);
       }
-      if (paramCase_ == 9) {
+      if (paramCase_ == 11) {
         output.writeUInt32(
-            9, (int)((java.lang.Integer) param_));
+            11, (int)((java.lang.Integer) param_));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (paramCase_ == 1) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(
-              1, (int)((java.lang.Integer) param_));
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, retcode_);
+          .computeInt32Size(4, retcode_);
+      }
+      if (paramCase_ == 6) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(
+              6, (int)((java.lang.Integer) param_));
       }
       if (personalLineId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, personalLineId_);
+          .computeUInt32Size(7, personalLineId_);
       }
-      if (paramCase_ == 9) {
+      if (paramCase_ == 11) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(
-              9, (int)((java.lang.Integer) param_));
+              11, (int)((java.lang.Integer) param_));
       }
       return size;
     }
@@ -294,11 +298,11 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
           != other.getPersonalLineId()) return false;
       if (!getParamCase().equals(other.getParamCase())) return false;
       switch (paramCase_) {
-        case 9:
+        case 6:
           if (getLevel()
               != other.getLevel()) return false;
           break;
-        case 1:
+        case 11:
           if (getChapterId()
               != other.getChapterId()) return false;
           break;
@@ -321,11 +325,11 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
       hash = (37 * hash) + PERSONAL_LINE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPersonalLineId();
       switch (paramCase_) {
-        case 9:
+        case 6:
           hash = (37 * hash) + LEVEL_FIELD_NUMBER;
           hash = (53 * hash) + getLevel();
           break;
-        case 1:
+        case 11:
           hash = (37 * hash) + CHAPTER_ID_FIELD_NUMBER;
           hash = (53 * hash) + getChapterId();
           break;
@@ -430,6 +434,10 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24889
+     * </pre>
+     *
      * Protobuf type {@code UnlockPersonalLineRsp}
      */
     public static final class Builder extends
@@ -569,26 +577,26 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 8: {
-                param_ = input.readUInt32();
-                paramCase_ = 1;
-                break;
-              } // case 8
-              case 40: {
+              case 32: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 64: {
+              } // case 32
+              case 48: {
+                param_ = input.readUInt32();
+                paramCase_ = 6;
+                break;
+              } // case 48
+              case 56: {
                 personalLineId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 72: {
+              } // case 56
+              case 88: {
                 param_ = input.readUInt32();
-                paramCase_ = 9;
+                paramCase_ = 11;
                 break;
-              } // case 72
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -623,7 +631,7 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 4;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -631,7 +639,7 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 4;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -643,7 +651,7 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -655,7 +663,7 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
 
       private int personalLineId_ ;
       /**
-       * <code>uint32 personal_line_id = 8;</code>
+       * <code>uint32 personal_line_id = 7;</code>
        * @return The personalLineId.
        */
       @java.lang.Override
@@ -663,7 +671,7 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
         return personalLineId_;
       }
       /**
-       * <code>uint32 personal_line_id = 8;</code>
+       * <code>uint32 personal_line_id = 7;</code>
        * @param value The personalLineId to set.
        * @return This builder for chaining.
        */
@@ -675,7 +683,7 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 personal_line_id = 8;</code>
+       * <code>uint32 personal_line_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPersonalLineId() {
@@ -686,40 +694,40 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
       }
 
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 6;</code>
        * @return Whether the level field is set.
        */
       public boolean hasLevel() {
-        return paramCase_ == 9;
+        return paramCase_ == 6;
       }
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 6;</code>
        * @return The level.
        */
       public int getLevel() {
-        if (paramCase_ == 9) {
+        if (paramCase_ == 6) {
           return (java.lang.Integer) param_;
         }
         return 0;
       }
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 6;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
       public Builder setLevel(int value) {
 
-        paramCase_ = 9;
+        paramCase_ = 6;
         param_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
-        if (paramCase_ == 9) {
+        if (paramCase_ == 6) {
           paramCase_ = 0;
           param_ = null;
           onChanged();
@@ -728,40 +736,40 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
       }
 
       /**
-       * <code>uint32 chapter_id = 1;</code>
+       * <code>uint32 chapter_id = 11;</code>
        * @return Whether the chapterId field is set.
        */
       public boolean hasChapterId() {
-        return paramCase_ == 1;
+        return paramCase_ == 11;
       }
       /**
-       * <code>uint32 chapter_id = 1;</code>
+       * <code>uint32 chapter_id = 11;</code>
        * @return The chapterId.
        */
       public int getChapterId() {
-        if (paramCase_ == 1) {
+        if (paramCase_ == 11) {
           return (java.lang.Integer) param_;
         }
         return 0;
       }
       /**
-       * <code>uint32 chapter_id = 1;</code>
+       * <code>uint32 chapter_id = 11;</code>
        * @param value The chapterId to set.
        * @return This builder for chaining.
        */
       public Builder setChapterId(int value) {
 
-        paramCase_ = 1;
+        paramCase_ = 11;
         param_ = value;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 chapter_id = 1;</code>
+       * <code>uint32 chapter_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearChapterId() {
-        if (paramCase_ == 1) {
+        if (paramCase_ == 11) {
           paramCase_ = 0;
           param_ = null;
           onChanged();
@@ -835,9 +843,9 @@ public final class UnlockPersonalLineRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033UnlockPersonalLineRsp.proto\"r\n\025UnlockP" +
-      "ersonalLineRsp\022\017\n\007retcode\030\005 \001(\005\022\030\n\020perso" +
-      "nal_line_id\030\010 \001(\r\022\017\n\005level\030\t \001(\rH\000\022\024\n\nch" +
-      "apter_id\030\001 \001(\rH\000B\007\n\005paramB\033\n\031emu.grasscu" +
+      "ersonalLineRsp\022\017\n\007retcode\030\004 \001(\005\022\030\n\020perso" +
+      "nal_line_id\030\007 \001(\r\022\017\n\005level\030\006 \001(\rH\000\022\024\n\nch" +
+      "apter_id\030\013 \001(\rH\000B\007\n\005paramB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

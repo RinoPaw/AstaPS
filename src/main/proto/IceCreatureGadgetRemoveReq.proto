@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 8221
 message IceCreatureGadgetRemoveReq {
-  repeated uint32 entity_id_list = 14;
+  repeated uint32 entity_id_list = 2;
+  bool PJLLKEJMNNB = 4;
   uint32 scene_id = 12;
-  bool unk_15 = 20000;
 }

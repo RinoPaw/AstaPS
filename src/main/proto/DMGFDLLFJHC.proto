@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiStyleStateConfig.proto";
+
+message DMGFDLLFJHC {
+  BeyondUiStyleStateConfig BACBPAEFLDG = 1;
+  BeyondUiStyleStateConfig LJJIMBJEDGK = 2;
+  BeyondUiStyleStateConfig GBBAJEBOCAB = 3;
+  BeyondUiStyleStateConfig FFDPPBFABAD = 4;
+  BeyondUiStyleStateConfig KBDJMELLKEP = 5;
+  BeyondUiStyleStateConfig NLCMPMMHCMG = 6;
+}

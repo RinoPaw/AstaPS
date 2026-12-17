@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActivityAvatarInfo.proto";
+
+message _TeyvatDispatchEnterInfo {
+  uint32 difficulty = 4;
+  repeated _ActivityAvatarInfo avatar_list = 9;
+  bool _is_restart = 12;
+  uint32 EOEHACDMIOH = 15;
+}

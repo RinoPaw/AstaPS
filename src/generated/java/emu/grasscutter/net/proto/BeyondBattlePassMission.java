@@ -31,60 +31,60 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.CBNPFLLFAJG extra_info = 14;</code>
-     * @return Whether the extraInfo field is set.
-     */
-    boolean hasExtraInfo();
-    /**
-     * <code>.CBNPFLLFAJG extra_info = 14;</code>
-     * @return The extraInfo.
-     */
-    emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG getExtraInfo();
-    /**
-     * <code>.CBNPFLLFAJG extra_info = 14;</code>
-     */
-    emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJGOrBuilder getExtraInfoOrBuilder();
-
-    /**
-     * <code>uint32 cur_progress = 12;</code>
-     * @return The curProgress.
-     */
-    int getCurProgress();
-
-    /**
-     * <code>uint32 mission_type = 7;</code>
-     * @return The missionType.
-     */
-    int getMissionType();
-
-    /**
-     * <code>uint32 total_progress = 5;</code>
-     * @return The totalProgress.
-     */
-    int getTotalProgress();
-
-    /**
-     * <code>uint32 reward_battle_pass_point = 2;</code>
-     * @return The rewardBattlePassPoint.
-     */
-    int getRewardBattlePassPoint();
-
-    /**
-     * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 9;</code>
+     * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 4;</code>
      * @return The enum numeric value on the wire for missionStatus.
      */
     int getMissionStatusValue();
     /**
-     * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 9;</code>
+     * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 4;</code>
      * @return The missionStatus.
      */
     emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus getMissionStatus();
 
     /**
-     * <code>uint32 mission_id = 1;</code>
+     * <code>uint32 reward_battle_pass_point = 6;</code>
+     * @return The rewardBattlePassPoint.
+     */
+    int getRewardBattlePassPoint();
+
+    /**
+     * <code>uint32 cur_progress = 8;</code>
+     * @return The curProgress.
+     */
+    int getCurProgress();
+
+    /**
+     * <code>uint32 mission_id = 9;</code>
      * @return The missionId.
      */
     int getMissionId();
+
+    /**
+     * <code>uint32 mission_type = 10;</code>
+     * @return The missionType.
+     */
+    int getMissionType();
+
+    /**
+     * <code>uint32 total_progress = 11;</code>
+     * @return The totalProgress.
+     */
+    int getTotalProgress();
+
+    /**
+     * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
+     * @return Whether the extraInfo field is set.
+     */
+    boolean hasExtraInfo();
+    /**
+     * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
+     * @return The extraInfo.
+     */
+    emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo getExtraInfo();
+    /**
+     * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
+     */
+    emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfoOrBuilder getExtraInfoOrBuilder();
   }
   /**
    * Protobuf type {@code _BeyondBattlePassMission}
@@ -265,87 +265,17 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
     }
 
     private int bitField0_;
-    public static final int EXTRA_INFO_FIELD_NUMBER = 14;
-    private emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG extraInfo_;
-    /**
-     * <code>.CBNPFLLFAJG extra_info = 14;</code>
-     * @return Whether the extraInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasExtraInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.CBNPFLLFAJG extra_info = 14;</code>
-     * @return The extraInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG getExtraInfo() {
-      return extraInfo_ == null ? emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.getDefaultInstance() : extraInfo_;
-    }
-    /**
-     * <code>.CBNPFLLFAJG extra_info = 14;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJGOrBuilder getExtraInfoOrBuilder() {
-      return extraInfo_ == null ? emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.getDefaultInstance() : extraInfo_;
-    }
-
-    public static final int CUR_PROGRESS_FIELD_NUMBER = 12;
-    private int curProgress_ = 0;
-    /**
-     * <code>uint32 cur_progress = 12;</code>
-     * @return The curProgress.
-     */
-    @java.lang.Override
-    public int getCurProgress() {
-      return curProgress_;
-    }
-
-    public static final int MISSION_TYPE_FIELD_NUMBER = 7;
-    private int missionType_ = 0;
-    /**
-     * <code>uint32 mission_type = 7;</code>
-     * @return The missionType.
-     */
-    @java.lang.Override
-    public int getMissionType() {
-      return missionType_;
-    }
-
-    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 5;
-    private int totalProgress_ = 0;
-    /**
-     * <code>uint32 total_progress = 5;</code>
-     * @return The totalProgress.
-     */
-    @java.lang.Override
-    public int getTotalProgress() {
-      return totalProgress_;
-    }
-
-    public static final int REWARD_BATTLE_PASS_POINT_FIELD_NUMBER = 2;
-    private int rewardBattlePassPoint_ = 0;
-    /**
-     * <code>uint32 reward_battle_pass_point = 2;</code>
-     * @return The rewardBattlePassPoint.
-     */
-    @java.lang.Override
-    public int getRewardBattlePassPoint() {
-      return rewardBattlePassPoint_;
-    }
-
-    public static final int MISSION_STATUS_FIELD_NUMBER = 9;
+    public static final int MISSION_STATUS_FIELD_NUMBER = 4;
     private int missionStatus_ = 0;
     /**
-     * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 9;</code>
+     * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 4;</code>
      * @return The enum numeric value on the wire for missionStatus.
      */
     @java.lang.Override public int getMissionStatusValue() {
       return missionStatus_;
     }
     /**
-     * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 9;</code>
+     * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 4;</code>
      * @return The missionStatus.
      */
     @java.lang.Override public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus getMissionStatus() {
@@ -353,15 +283,85 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
       return result == null ? emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus.UNRECOGNIZED : result;
     }
 
-    public static final int MISSION_ID_FIELD_NUMBER = 1;
+    public static final int REWARD_BATTLE_PASS_POINT_FIELD_NUMBER = 6;
+    private int rewardBattlePassPoint_ = 0;
+    /**
+     * <code>uint32 reward_battle_pass_point = 6;</code>
+     * @return The rewardBattlePassPoint.
+     */
+    @java.lang.Override
+    public int getRewardBattlePassPoint() {
+      return rewardBattlePassPoint_;
+    }
+
+    public static final int CUR_PROGRESS_FIELD_NUMBER = 8;
+    private int curProgress_ = 0;
+    /**
+     * <code>uint32 cur_progress = 8;</code>
+     * @return The curProgress.
+     */
+    @java.lang.Override
+    public int getCurProgress() {
+      return curProgress_;
+    }
+
+    public static final int MISSION_ID_FIELD_NUMBER = 9;
     private int missionId_ = 0;
     /**
-     * <code>uint32 mission_id = 1;</code>
+     * <code>uint32 mission_id = 9;</code>
      * @return The missionId.
      */
     @java.lang.Override
     public int getMissionId() {
       return missionId_;
+    }
+
+    public static final int MISSION_TYPE_FIELD_NUMBER = 10;
+    private int missionType_ = 0;
+    /**
+     * <code>uint32 mission_type = 10;</code>
+     * @return The missionType.
+     */
+    @java.lang.Override
+    public int getMissionType() {
+      return missionType_;
+    }
+
+    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 11;
+    private int totalProgress_ = 0;
+    /**
+     * <code>uint32 total_progress = 11;</code>
+     * @return The totalProgress.
+     */
+    @java.lang.Override
+    public int getTotalProgress() {
+      return totalProgress_;
+    }
+
+    public static final int EXTRA_INFO_FIELD_NUMBER = 13;
+    private emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo extraInfo_;
+    /**
+     * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
+     * @return Whether the extraInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasExtraInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
+     * @return The extraInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo getExtraInfo() {
+      return extraInfo_ == null ? emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.getDefaultInstance() : extraInfo_;
+    }
+    /**
+     * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfoOrBuilder getExtraInfoOrBuilder() {
+      return extraInfo_ == null ? emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.getDefaultInstance() : extraInfo_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -378,58 +378,58 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (missionId_ != 0) {
-        output.writeUInt32(1, missionId_);
+      if (missionStatus_ != emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus._BeyondMissionStatus_MISSION_INVALID.getNumber()) {
+        output.writeEnum(4, missionStatus_);
       }
       if (rewardBattlePassPoint_ != 0) {
-        output.writeUInt32(2, rewardBattlePassPoint_);
-      }
-      if (totalProgress_ != 0) {
-        output.writeUInt32(5, totalProgress_);
-      }
-      if (missionType_ != 0) {
-        output.writeUInt32(7, missionType_);
-      }
-      if (missionStatus_ != emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus._BeyondMissionStatus_MISSION_INVALID.getNumber()) {
-        output.writeEnum(9, missionStatus_);
+        output.writeUInt32(6, rewardBattlePassPoint_);
       }
       if (curProgress_ != 0) {
-        output.writeUInt32(12, curProgress_);
+        output.writeUInt32(8, curProgress_);
+      }
+      if (missionId_ != 0) {
+        output.writeUInt32(9, missionId_);
+      }
+      if (missionType_ != 0) {
+        output.writeUInt32(10, missionType_);
+      }
+      if (totalProgress_ != 0) {
+        output.writeUInt32(11, totalProgress_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getExtraInfo());
+        output.writeMessage(13, getExtraInfo());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (missionId_ != 0) {
+      if (missionStatus_ != emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus._BeyondMissionStatus_MISSION_INVALID.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, missionId_);
+          .computeEnumSize(4, missionStatus_);
       }
       if (rewardBattlePassPoint_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, rewardBattlePassPoint_);
-      }
-      if (totalProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, totalProgress_);
-      }
-      if (missionType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, missionType_);
-      }
-      if (missionStatus_ != emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus._BeyondMissionStatus_MISSION_INVALID.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, missionStatus_);
+          .computeUInt32Size(6, rewardBattlePassPoint_);
       }
       if (curProgress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, curProgress_);
+          .computeUInt32Size(8, curProgress_);
+      }
+      if (missionId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, missionId_);
+      }
+      if (missionType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, missionType_);
+      }
+      if (totalProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, totalProgress_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getExtraInfo());
+          .computeMessageSize(13, getExtraInfo());
       }
       return size;
     }
@@ -455,22 +455,22 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission other = (emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission) obj;
 
+      if (missionStatus_ != other.missionStatus_) return false;
+      if (getRewardBattlePassPoint()
+          != other.getRewardBattlePassPoint()) return false;
+      if (getCurProgress()
+          != other.getCurProgress()) return false;
+      if (getMissionId()
+          != other.getMissionId()) return false;
+      if (getMissionType()
+          != other.getMissionType()) return false;
+      if (getTotalProgress()
+          != other.getTotalProgress()) return false;
       if (hasExtraInfo() != other.hasExtraInfo()) return false;
       if (hasExtraInfo()) {
         if (!getExtraInfo()
             .equals(other.getExtraInfo())) return false;
       }
-      if (getCurProgress()
-          != other.getCurProgress()) return false;
-      if (getMissionType()
-          != other.getMissionType()) return false;
-      if (getTotalProgress()
-          != other.getTotalProgress()) return false;
-      if (getRewardBattlePassPoint()
-          != other.getRewardBattlePassPoint()) return false;
-      if (missionStatus_ != other.missionStatus_) return false;
-      if (getMissionId()
-          != other.getMissionId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -482,22 +482,22 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasExtraInfo()) {
-        hash = (37 * hash) + EXTRA_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getExtraInfo().hashCode();
-      }
+      hash = (37 * hash) + MISSION_STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + missionStatus_;
+      hash = (37 * hash) + REWARD_BATTLE_PASS_POINT_FIELD_NUMBER;
+      hash = (53 * hash) + getRewardBattlePassPoint();
       hash = (37 * hash) + CUR_PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getCurProgress();
+      hash = (37 * hash) + MISSION_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMissionId();
       hash = (37 * hash) + MISSION_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getMissionType();
       hash = (37 * hash) + TOTAL_PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getTotalProgress();
-      hash = (37 * hash) + REWARD_BATTLE_PASS_POINT_FIELD_NUMBER;
-      hash = (53 * hash) + getRewardBattlePassPoint();
-      hash = (37 * hash) + MISSION_STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + missionStatus_;
-      hash = (37 * hash) + MISSION_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMissionId();
+      if (hasExtraInfo()) {
+        hash = (37 * hash) + EXTRA_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getExtraInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -635,17 +635,17 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        missionStatus_ = 0;
+        rewardBattlePassPoint_ = 0;
+        curProgress_ = 0;
+        missionId_ = 0;
+        missionType_ = 0;
+        totalProgress_ = 0;
         extraInfo_ = null;
         if (extraInfoBuilder_ != null) {
           extraInfoBuilder_.dispose();
           extraInfoBuilder_ = null;
         }
-        curProgress_ = 0;
-        missionType_ = 0;
-        totalProgress_ = 0;
-        rewardBattlePassPoint_ = 0;
-        missionStatus_ = 0;
-        missionId_ = 0;
         return this;
       }
 
@@ -679,30 +679,30 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
 
       private void buildPartial0(emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.missionStatus_ = missionStatus_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.rewardBattlePassPoint_ = rewardBattlePassPoint_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.curProgress_ = curProgress_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.missionId_ = missionId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.missionType_ = missionType_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.totalProgress_ = totalProgress_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.extraInfo_ = extraInfoBuilder_ == null
               ? extraInfo_
               : extraInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.curProgress_ = curProgress_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.missionType_ = missionType_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.totalProgress_ = totalProgress_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.rewardBattlePassPoint_ = rewardBattlePassPoint_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.missionStatus_ = missionStatus_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.missionId_ = missionId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -719,11 +719,17 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission other) {
         if (other == emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.getDefaultInstance()) return this;
-        if (other.hasExtraInfo()) {
-          mergeExtraInfo(other.getExtraInfo());
+        if (other.missionStatus_ != 0) {
+          setMissionStatusValue(other.getMissionStatusValue());
+        }
+        if (other.getRewardBattlePassPoint() != 0) {
+          setRewardBattlePassPoint(other.getRewardBattlePassPoint());
         }
         if (other.getCurProgress() != 0) {
           setCurProgress(other.getCurProgress());
+        }
+        if (other.getMissionId() != 0) {
+          setMissionId(other.getMissionId());
         }
         if (other.getMissionType() != 0) {
           setMissionType(other.getMissionType());
@@ -731,14 +737,8 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
         if (other.getTotalProgress() != 0) {
           setTotalProgress(other.getTotalProgress());
         }
-        if (other.getRewardBattlePassPoint() != 0) {
-          setRewardBattlePassPoint(other.getRewardBattlePassPoint());
-        }
-        if (other.missionStatus_ != 0) {
-          setMissionStatusValue(other.getMissionStatusValue());
-        }
-        if (other.getMissionId() != 0) {
-          setMissionId(other.getMissionId());
+        if (other.hasExtraInfo()) {
+          mergeExtraInfo(other.getExtraInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -764,43 +764,43 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 8: {
-                missionId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 8
-              case 16: {
-                rewardBattlePassPoint_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 16
-              case 40: {
-                totalProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 40
-              case 56: {
-                missionType_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 72: {
+              case 32: {
                 missionStatus_ = input.readEnum();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 96: {
-                curProgress_ = input.readUInt32();
+              } // case 32
+              case 48: {
+                rewardBattlePassPoint_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
-              case 114: {
+              } // case 48
+              case 64: {
+                curProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
+              case 72: {
+                missionId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 80: {
+                missionType_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 80
+              case 88: {
+                totalProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 88
+              case 106: {
                 input.readMessage(
                     internalGetExtraInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 114
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -818,63 +818,275 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG extraInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG, emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.Builder, emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJGOrBuilder> extraInfoBuilder_;
+      private int missionStatus_ = 0;
       /**
-       * <code>.CBNPFLLFAJG extra_info = 14;</code>
+       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 4;</code>
+       * @return The enum numeric value on the wire for missionStatus.
+       */
+      @java.lang.Override public int getMissionStatusValue() {
+        return missionStatus_;
+      }
+      /**
+       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 4;</code>
+       * @param value The enum numeric value on the wire for missionStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMissionStatusValue(int value) {
+        missionStatus_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 4;</code>
+       * @return The missionStatus.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus getMissionStatus() {
+        emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus result = emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus.forNumber(missionStatus_);
+        return result == null ? emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 4;</code>
+       * @param value The missionStatus to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setMissionStatus(emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        missionStatus_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMissionStatus() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        missionStatus_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int rewardBattlePassPoint_ ;
+      /**
+       * <code>uint32 reward_battle_pass_point = 6;</code>
+       * @return The rewardBattlePassPoint.
+       */
+      @java.lang.Override
+      public int getRewardBattlePassPoint() {
+        return rewardBattlePassPoint_;
+      }
+      /**
+       * <code>uint32 reward_battle_pass_point = 6;</code>
+       * @param value The rewardBattlePassPoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRewardBattlePassPoint(int value) {
+
+        rewardBattlePassPoint_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reward_battle_pass_point = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRewardBattlePassPoint() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        rewardBattlePassPoint_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int curProgress_ ;
+      /**
+       * <code>uint32 cur_progress = 8;</code>
+       * @return The curProgress.
+       */
+      @java.lang.Override
+      public int getCurProgress() {
+        return curProgress_;
+      }
+      /**
+       * <code>uint32 cur_progress = 8;</code>
+       * @param value The curProgress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurProgress(int value) {
+
+        curProgress_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_progress = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurProgress() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        curProgress_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int missionId_ ;
+      /**
+       * <code>uint32 mission_id = 9;</code>
+       * @return The missionId.
+       */
+      @java.lang.Override
+      public int getMissionId() {
+        return missionId_;
+      }
+      /**
+       * <code>uint32 mission_id = 9;</code>
+       * @param value The missionId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMissionId(int value) {
+
+        missionId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 mission_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMissionId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        missionId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int missionType_ ;
+      /**
+       * <code>uint32 mission_type = 10;</code>
+       * @return The missionType.
+       */
+      @java.lang.Override
+      public int getMissionType() {
+        return missionType_;
+      }
+      /**
+       * <code>uint32 mission_type = 10;</code>
+       * @param value The missionType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMissionType(int value) {
+
+        missionType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 mission_type = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMissionType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        missionType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int totalProgress_ ;
+      /**
+       * <code>uint32 total_progress = 11;</code>
+       * @return The totalProgress.
+       */
+      @java.lang.Override
+      public int getTotalProgress() {
+        return totalProgress_;
+      }
+      /**
+       * <code>uint32 total_progress = 11;</code>
+       * @param value The totalProgress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalProgress(int value) {
+
+        totalProgress_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 total_progress = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalProgress() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        totalProgress_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo extraInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo, emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.Builder, emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfoOrBuilder> extraInfoBuilder_;
+      /**
+       * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
        * @return Whether the extraInfo field is set.
        */
       public boolean hasExtraInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000040) != 0);
       }
       /**
-       * <code>.CBNPFLLFAJG extra_info = 14;</code>
+       * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
        * @return The extraInfo.
        */
-      public emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG getExtraInfo() {
+      public emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo getExtraInfo() {
         if (extraInfoBuilder_ == null) {
-          return extraInfo_ == null ? emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.getDefaultInstance() : extraInfo_;
+          return extraInfo_ == null ? emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.getDefaultInstance() : extraInfo_;
         } else {
           return extraInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.CBNPFLLFAJG extra_info = 14;</code>
+       * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
        */
-      public Builder setExtraInfo(emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG value) {
+      public Builder setExtraInfo(emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo value) {
         if (extraInfoBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           extraInfo_ = value;
         } else {
           extraInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>.CBNPFLLFAJG extra_info = 14;</code>
+       * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
        */
       public Builder setExtraInfo(
-          emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.Builder builderForValue) {
         if (extraInfoBuilder_ == null) {
           extraInfo_ = builderForValue.build();
         } else {
           extraInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>.CBNPFLLFAJG extra_info = 14;</code>
+       * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
        */
-      public Builder mergeExtraInfo(emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG value) {
+      public Builder mergeExtraInfo(emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo value) {
         if (extraInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000040) != 0) &&
             extraInfo_ != null &&
-            extraInfo_ != emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.getDefaultInstance()) {
+            extraInfo_ != emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.getDefaultInstance()) {
             getExtraInfoBuilder().mergeFrom(value);
           } else {
             extraInfo_ = value;
@@ -883,16 +1095,16 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
           extraInfoBuilder_.mergeFrom(value);
         }
         if (extraInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.CBNPFLLFAJG extra_info = 14;</code>
+       * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
        */
       public Builder clearExtraInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000040);
         extraInfo_ = null;
         if (extraInfoBuilder_ != null) {
           extraInfoBuilder_.dispose();
@@ -902,251 +1114,39 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.CBNPFLLFAJG extra_info = 14;</code>
+       * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
        */
-      public emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.Builder getExtraInfoBuilder() {
-        bitField0_ |= 0x00000001;
+      public emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.Builder getExtraInfoBuilder() {
+        bitField0_ |= 0x00000040;
         onChanged();
         return internalGetExtraInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CBNPFLLFAJG extra_info = 14;</code>
+       * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
        */
-      public emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJGOrBuilder getExtraInfoOrBuilder() {
+      public emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfoOrBuilder getExtraInfoOrBuilder() {
         if (extraInfoBuilder_ != null) {
           return extraInfoBuilder_.getMessageOrBuilder();
         } else {
           return extraInfo_ == null ?
-              emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.getDefaultInstance() : extraInfo_;
+              emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.getDefaultInstance() : extraInfo_;
         }
       }
       /**
-       * <code>.CBNPFLLFAJG extra_info = 14;</code>
+       * <code>.BeyondBattlePassMissionExtraInfo extra_info = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG, emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.Builder, emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJGOrBuilder> 
+          emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo, emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.Builder, emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfoOrBuilder> 
           internalGetExtraInfoFieldBuilder() {
         if (extraInfoBuilder_ == null) {
           extraInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG, emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJG.Builder, emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.CBNPFLLFAJGOrBuilder>(
+              emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo, emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfo.Builder, emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.BeyondBattlePassMissionExtraInfoOrBuilder>(
                   getExtraInfo(),
                   getParentForChildren(),
                   isClean());
           extraInfo_ = null;
         }
         return extraInfoBuilder_;
-      }
-
-      private int curProgress_ ;
-      /**
-       * <code>uint32 cur_progress = 12;</code>
-       * @return The curProgress.
-       */
-      @java.lang.Override
-      public int getCurProgress() {
-        return curProgress_;
-      }
-      /**
-       * <code>uint32 cur_progress = 12;</code>
-       * @param value The curProgress to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurProgress(int value) {
-
-        curProgress_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cur_progress = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCurProgress() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        curProgress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int missionType_ ;
-      /**
-       * <code>uint32 mission_type = 7;</code>
-       * @return The missionType.
-       */
-      @java.lang.Override
-      public int getMissionType() {
-        return missionType_;
-      }
-      /**
-       * <code>uint32 mission_type = 7;</code>
-       * @param value The missionType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMissionType(int value) {
-
-        missionType_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 mission_type = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMissionType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        missionType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int totalProgress_ ;
-      /**
-       * <code>uint32 total_progress = 5;</code>
-       * @return The totalProgress.
-       */
-      @java.lang.Override
-      public int getTotalProgress() {
-        return totalProgress_;
-      }
-      /**
-       * <code>uint32 total_progress = 5;</code>
-       * @param value The totalProgress to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalProgress(int value) {
-
-        totalProgress_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 total_progress = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalProgress() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        totalProgress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int rewardBattlePassPoint_ ;
-      /**
-       * <code>uint32 reward_battle_pass_point = 2;</code>
-       * @return The rewardBattlePassPoint.
-       */
-      @java.lang.Override
-      public int getRewardBattlePassPoint() {
-        return rewardBattlePassPoint_;
-      }
-      /**
-       * <code>uint32 reward_battle_pass_point = 2;</code>
-       * @param value The rewardBattlePassPoint to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRewardBattlePassPoint(int value) {
-
-        rewardBattlePassPoint_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 reward_battle_pass_point = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRewardBattlePassPoint() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        rewardBattlePassPoint_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int missionStatus_ = 0;
-      /**
-       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 9;</code>
-       * @return The enum numeric value on the wire for missionStatus.
-       */
-      @java.lang.Override public int getMissionStatusValue() {
-        return missionStatus_;
-      }
-      /**
-       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 9;</code>
-       * @param value The enum numeric value on the wire for missionStatus to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMissionStatusValue(int value) {
-        missionStatus_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 9;</code>
-       * @return The missionStatus.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus getMissionStatus() {
-        emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus result = emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus.forNumber(missionStatus_);
-        return result == null ? emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 9;</code>
-       * @param value The missionStatus to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setMissionStatus(emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission._BeyondMissionStatus value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000020;
-        missionStatus_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondBattlePassMission._BeyondMissionStatus mission_status = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMissionStatus() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        missionStatus_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int missionId_ ;
-      /**
-       * <code>uint32 mission_id = 1;</code>
-       * @return The missionId.
-       */
-      @java.lang.Override
-      public int getMissionId() {
-        return missionId_;
-      }
-      /**
-       * <code>uint32 mission_id = 1;</code>
-       * @param value The missionId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMissionId(int value) {
-
-        missionId_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 mission_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMissionId() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        missionId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:_BeyondBattlePassMission)
@@ -1214,34 +1214,35 @@ public final class BeyondBattlePassMission extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036_BeyondBattlePassMission.proto\032\021CBNPFL" +
-      "LFAJG.proto\"\307\003\n\030_BeyondBattlePassMission" +
-      "\022 \n\nextra_info\030\016 \001(\0132\014.CBNPFLLFAJG\022\024\n\014cu" +
-      "r_progress\030\014 \001(\r\022\024\n\014mission_type\030\007 \001(\r\022\026" +
-      "\n\016total_progress\030\005 \001(\r\022 \n\030reward_battle_" +
-      "pass_point\030\002 \001(\r\022F\n\016mission_status\030\t \001(\016" +
-      "2.._BeyondBattlePassMission._BeyondMissi" +
-      "onStatus\022\022\n\nmission_id\030\001 \001(\r\"\306\001\n\024_Beyond" +
-      "MissionStatus\022(\n$_BeyondMissionStatus_MI" +
-      "SSION_INVALID\020\000\022+\n\'_BeyondMissionStatus_" +
-      "MISSION_UNFINISHED\020\001\022)\n%_BeyondMissionSt" +
-      "atus_MISSION_FINISHED\020\002\022,\n(_BeyondMissio" +
-      "nStatus_MISSION_POINT_TAKEN\020\003B\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\036_BeyondBattlePassMission.proto\032&Beyond" +
+      "BattlePassMissionExtraInfo.proto\"\334\003\n\030_Be" +
+      "yondBattlePassMission\022F\n\016mission_status\030" +
+      "\004 \001(\0162.._BeyondBattlePassMission._Beyond" +
+      "MissionStatus\022 \n\030reward_battle_pass_poin" +
+      "t\030\006 \001(\r\022\024\n\014cur_progress\030\010 \001(\r\022\022\n\nmission" +
+      "_id\030\t \001(\r\022\024\n\014mission_type\030\n \001(\r\022\026\n\016total" +
+      "_progress\030\013 \001(\r\0225\n\nextra_info\030\r \001(\0132!.Be" +
+      "yondBattlePassMissionExtraInfo\"\306\001\n\024_Beyo" +
+      "ndMissionStatus\022(\n$_BeyondMissionStatus_" +
+      "MISSION_INVALID\020\000\022+\n\'_BeyondMissionStatu" +
+      "s_MISSION_UNFINISHED\020\001\022)\n%_BeyondMission" +
+      "Status_MISSION_FINISHED\020\002\022,\n(_BeyondMiss" +
+      "ionStatus_MISSION_POINT_TAKEN\020\003B\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.getDescriptor(),
         });
     internal_static__BeyondBattlePassMission_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__BeyondBattlePassMission_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondBattlePassMission_descriptor,
-        new java.lang.String[] { "ExtraInfo", "CurProgress", "MissionType", "TotalProgress", "RewardBattlePassPoint", "MissionStatus", "MissionId", });
+        new java.lang.String[] { "MissionStatus", "RewardBattlePassPoint", "CurProgress", "MissionId", "MissionType", "TotalProgress", "ExtraInfo", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.CBNPFLLFAJGOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondBattlePassMissionExtraInfoOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

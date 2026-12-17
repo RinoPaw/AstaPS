@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ShopGoods.proto";
 
+// CmdId: 23220
 message BuyGoodsReq {
-  ShopGoods goods = 5;
-  uint32 shop_type = 12;
+  ShopGoods goods = 1;
   uint32 buy_count = 2;
+  uint32 shop_type = 4;
 }

@@ -31,28 +31,28 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 EENNPDEJDJC = 20000;</code>
-     * @return The eENNPDEJDJC.
-     */
-    int getEENNPDEJDJC();
-
-    /**
-     * <code>uint32 count = 7;</code>
+     * <code>uint32 count = 6;</code>
      * @return The count.
      */
     int getCount();
 
     /**
-     * <code>bool _is_first_capture = 10;</code>
-     * @return The isFirstCapture.
+     * <code>uint32 LALMAPCMMPE = 7;</code>
+     * @return The lALMAPCMMPE.
      */
-    boolean getIsFirstCapture();
+    int getLALMAPCMMPE();
 
     /**
-     * <code>uint32 item_id = 13;</code>
+     * <code>uint32 item_id = 8;</code>
      * @return The itemId.
      */
     int getItemId();
+
+    /**
+     * <code>bool _is_first_capture = 15;</code>
+     * @return The isFirstCapture.
+     */
+    boolean getIsFirstCapture();
   }
   /**
    * Protobuf type {@code _AquariumFishingItemInfo}
@@ -96,21 +96,10 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.class, emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.Builder.class);
     }
 
-    public static final int EENNPDEJDJC_FIELD_NUMBER = 20000;
-    private int eENNPDEJDJC_ = 0;
-    /**
-     * <code>uint32 EENNPDEJDJC = 20000;</code>
-     * @return The eENNPDEJDJC.
-     */
-    @java.lang.Override
-    public int getEENNPDEJDJC() {
-      return eENNPDEJDJC_;
-    }
-
-    public static final int COUNT_FIELD_NUMBER = 7;
+    public static final int COUNT_FIELD_NUMBER = 6;
     private int count_ = 0;
     /**
-     * <code>uint32 count = 7;</code>
+     * <code>uint32 count = 6;</code>
      * @return The count.
      */
     @java.lang.Override
@@ -118,26 +107,37 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       return count_;
     }
 
-    public static final int _IS_FIRST_CAPTURE_FIELD_NUMBER = 10;
-    private boolean IsFirstCapture_ = false;
+    public static final int LALMAPCMMPE_FIELD_NUMBER = 7;
+    private int lALMAPCMMPE_ = 0;
     /**
-     * <code>bool _is_first_capture = 10;</code>
-     * @return The isFirstCapture.
+     * <code>uint32 LALMAPCMMPE = 7;</code>
+     * @return The lALMAPCMMPE.
      */
     @java.lang.Override
-    public boolean getIsFirstCapture() {
-      return IsFirstCapture_;
+    public int getLALMAPCMMPE() {
+      return lALMAPCMMPE_;
     }
 
-    public static final int ITEM_ID_FIELD_NUMBER = 13;
+    public static final int ITEM_ID_FIELD_NUMBER = 8;
     private int itemId_ = 0;
     /**
-     * <code>uint32 item_id = 13;</code>
+     * <code>uint32 item_id = 8;</code>
      * @return The itemId.
      */
     @java.lang.Override
     public int getItemId() {
       return itemId_;
+    }
+
+    public static final int _IS_FIRST_CAPTURE_FIELD_NUMBER = 15;
+    private boolean IsFirstCapture_ = false;
+    /**
+     * <code>bool _is_first_capture = 15;</code>
+     * @return The isFirstCapture.
+     */
+    @java.lang.Override
+    public boolean getIsFirstCapture() {
+      return IsFirstCapture_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -155,16 +155,16 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (count_ != 0) {
-        output.writeUInt32(7, count_);
+        output.writeUInt32(6, count_);
       }
-      if (IsFirstCapture_ != false) {
-        output.writeBool(10, IsFirstCapture_);
+      if (lALMAPCMMPE_ != 0) {
+        output.writeUInt32(7, lALMAPCMMPE_);
       }
       if (itemId_ != 0) {
-        output.writeUInt32(13, itemId_);
+        output.writeUInt32(8, itemId_);
       }
-      if (eENNPDEJDJC_ != 0) {
-        output.writeUInt32(20000, eENNPDEJDJC_);
+      if (IsFirstCapture_ != false) {
+        output.writeBool(15, IsFirstCapture_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -172,19 +172,19 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       int size = 0;
       if (count_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, count_);
+          .computeUInt32Size(6, count_);
       }
-      if (IsFirstCapture_ != false) {
+      if (lALMAPCMMPE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, IsFirstCapture_);
+          .computeUInt32Size(7, lALMAPCMMPE_);
       }
       if (itemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, itemId_);
+          .computeUInt32Size(8, itemId_);
       }
-      if (eENNPDEJDJC_ != 0) {
+      if (IsFirstCapture_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, eENNPDEJDJC_);
+          .computeBoolSize(15, IsFirstCapture_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo other = (emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo) obj;
 
-      if (getEENNPDEJDJC()
-          != other.getEENNPDEJDJC()) return false;
       if (getCount()
           != other.getCount()) return false;
-      if (getIsFirstCapture()
-          != other.getIsFirstCapture()) return false;
+      if (getLALMAPCMMPE()
+          != other.getLALMAPCMMPE()) return false;
       if (getItemId()
           != other.getItemId()) return false;
+      if (getIsFirstCapture()
+          != other.getIsFirstCapture()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +229,15 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + EENNPDEJDJC_FIELD_NUMBER;
-      hash = (53 * hash) + getEENNPDEJDJC();
       hash = (37 * hash) + COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getCount();
+      hash = (37 * hash) + LALMAPCMMPE_FIELD_NUMBER;
+      hash = (53 * hash) + getLALMAPCMMPE();
+      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getItemId();
       hash = (37 * hash) + _IS_FIRST_CAPTURE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFirstCapture());
-      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getItemId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,10 +369,10 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eENNPDEJDJC_ = 0;
         count_ = 0;
-        IsFirstCapture_ = false;
+        lALMAPCMMPE_ = 0;
         itemId_ = 0;
+        IsFirstCapture_ = false;
         return this;
       }
 
@@ -407,16 +407,16 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.eENNPDEJDJC_ = eENNPDEJDJC_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.count_ = count_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.lALMAPCMMPE_ = lALMAPCMMPE_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.IsFirstCapture_ = IsFirstCapture_;
+          result.itemId_ = itemId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.itemId_ = itemId_;
+          result.IsFirstCapture_ = IsFirstCapture_;
         }
       }
 
@@ -432,17 +432,17 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo other) {
         if (other == emu.grasscutter.net.proto.AquariumFishingItemInfo._AquariumFishingItemInfo.getDefaultInstance()) return this;
-        if (other.getEENNPDEJDJC() != 0) {
-          setEENNPDEJDJC(other.getEENNPDEJDJC());
-        }
         if (other.getCount() != 0) {
           setCount(other.getCount());
         }
-        if (other.getIsFirstCapture() != false) {
-          setIsFirstCapture(other.getIsFirstCapture());
+        if (other.getLALMAPCMMPE() != 0) {
+          setLALMAPCMMPE(other.getLALMAPCMMPE());
         }
         if (other.getItemId() != 0) {
           setItemId(other.getItemId());
+        }
+        if (other.getIsFirstCapture() != false) {
+          setIsFirstCapture(other.getIsFirstCapture());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,26 +468,26 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 48: {
                 count_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 48
+              case 56: {
+                lALMAPCMMPE_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 56
-              case 80: {
-                IsFirstCapture_ = input.readBool();
+              case 64: {
+                itemId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
-              case 104: {
-                itemId_ = input.readUInt32();
+              } // case 64
+              case 120: {
+                IsFirstCapture_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 104
-              case 160000: {
-                eENNPDEJDJC_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160000
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,41 +505,9 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private int eENNPDEJDJC_ ;
-      /**
-       * <code>uint32 EENNPDEJDJC = 20000;</code>
-       * @return The eENNPDEJDJC.
-       */
-      @java.lang.Override
-      public int getEENNPDEJDJC() {
-        return eENNPDEJDJC_;
-      }
-      /**
-       * <code>uint32 EENNPDEJDJC = 20000;</code>
-       * @param value The eENNPDEJDJC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEENNPDEJDJC(int value) {
-
-        eENNPDEJDJC_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 EENNPDEJDJC = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEENNPDEJDJC() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        eENNPDEJDJC_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int count_ ;
       /**
-       * <code>uint32 count = 7;</code>
+       * <code>uint32 count = 6;</code>
        * @return The count.
        */
       @java.lang.Override
@@ -547,63 +515,63 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return count_;
       }
       /**
-       * <code>uint32 count = 7;</code>
+       * <code>uint32 count = 6;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
       public Builder setCount(int value) {
 
         count_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 count = 7;</code>
+       * <code>uint32 count = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearCount() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         count_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean IsFirstCapture_ ;
+      private int lALMAPCMMPE_ ;
       /**
-       * <code>bool _is_first_capture = 10;</code>
-       * @return The isFirstCapture.
+       * <code>uint32 LALMAPCMMPE = 7;</code>
+       * @return The lALMAPCMMPE.
        */
       @java.lang.Override
-      public boolean getIsFirstCapture() {
-        return IsFirstCapture_;
+      public int getLALMAPCMMPE() {
+        return lALMAPCMMPE_;
       }
       /**
-       * <code>bool _is_first_capture = 10;</code>
-       * @param value The isFirstCapture to set.
+       * <code>uint32 LALMAPCMMPE = 7;</code>
+       * @param value The lALMAPCMMPE to set.
        * @return This builder for chaining.
        */
-      public Builder setIsFirstCapture(boolean value) {
+      public Builder setLALMAPCMMPE(int value) {
 
-        IsFirstCapture_ = value;
-        bitField0_ |= 0x00000004;
+        lALMAPCMMPE_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool _is_first_capture = 10;</code>
+       * <code>uint32 LALMAPCMMPE = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsFirstCapture() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        IsFirstCapture_ = false;
+      public Builder clearLALMAPCMMPE() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        lALMAPCMMPE_ = 0;
         onChanged();
         return this;
       }
 
       private int itemId_ ;
       /**
-       * <code>uint32 item_id = 13;</code>
+       * <code>uint32 item_id = 8;</code>
        * @return The itemId.
        */
       @java.lang.Override
@@ -611,24 +579,56 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
         return itemId_;
       }
       /**
-       * <code>uint32 item_id = 13;</code>
+       * <code>uint32 item_id = 8;</code>
        * @param value The itemId to set.
        * @return This builder for chaining.
        */
       public Builder setItemId(int value) {
 
         itemId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 item_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        itemId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean IsFirstCapture_ ;
+      /**
+       * <code>bool _is_first_capture = 15;</code>
+       * @return The isFirstCapture.
+       */
+      @java.lang.Override
+      public boolean getIsFirstCapture() {
+        return IsFirstCapture_;
+      }
+      /**
+       * <code>bool _is_first_capture = 15;</code>
+       * @param value The isFirstCapture to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFirstCapture(boolean value) {
+
+        IsFirstCapture_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 item_id = 13;</code>
+       * <code>bool _is_first_capture = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearItemId() {
+      public Builder clearIsFirstCapture() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        itemId_ = 0;
+        IsFirstCapture_ = false;
         onChanged();
         return this;
       }
@@ -698,11 +698,11 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036_AquariumFishingItemInfo.proto\"l\n\030_Aqu" +
-      "ariumFishingItemInfo\022\025\n\013EENNPDEJDJC\030\240\234\001 " +
-      "\001(\r\022\r\n\005count\030\007 \001(\r\022\031\n\021_is_first_capture\030" +
-      "\n \001(\010\022\017\n\007item_id\030\r \001(\rB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "\n\036_AquariumFishingItemInfo.proto\"j\n\030_Aqu" +
+      "ariumFishingItemInfo\022\r\n\005count\030\006 \001(\r\022\023\n\013L" +
+      "ALMAPCMMPE\030\007 \001(\r\022\017\n\007item_id\030\010 \001(\r\022\031\n\021_is" +
+      "_first_capture\030\017 \001(\010B\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -713,7 +713,7 @@ public final class AquariumFishingItemInfo extends com.google.protobuf.Generated
     internal_static__AquariumFishingItemInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AquariumFishingItemInfo_descriptor,
-        new java.lang.String[] { "EENNPDEJDJC", "Count", "IsFirstCapture", "ItemId", });
+        new java.lang.String[] { "Count", "LALMAPCMMPE", "ItemId", "IsFirstCapture", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

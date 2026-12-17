@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FoundationInfo.proto";
+
+// CmdId: 6787
+message FoundationNotify {
+  uint32 gadget_entity_id = 6;
+  FoundationInfo info = 12;
+}

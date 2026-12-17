@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 23052
 message _DungeonQuickOpenReq {
-  uint32 dungeon_entry_config_id = 7;
+  uint32 dungeon_entry_config_id = 14;
 }

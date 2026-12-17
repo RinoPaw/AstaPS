@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message _UgcEntityBasicInfo {
+  Vector pos = 2;
+  uint32 guid = 8;
+  uint32 config_id = 10;
+  Vector rot = 12;
+}

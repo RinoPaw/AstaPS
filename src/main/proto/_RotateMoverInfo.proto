@@ -6,7 +6,7 @@ import "MathQuaternion.proto";
 import "Vector.proto";
 
 message _RotateMoverInfo {
-  Vector IMFDIHLBFEN = 1;
-  MathQuaternion GMDLGOECLKP = 20001;
-  float LAIKIBMMJKD = 2;
+  Vector BBEPGIAAONJ = 1;
+  float AIIHGBOHJBL = 2;
+  MathQuaternion BJHGKCBMBBH = 3;
 }

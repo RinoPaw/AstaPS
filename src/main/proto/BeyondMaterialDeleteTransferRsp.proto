@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IDNBDMGJFLE.proto";
+
+// CmdId: 27895
+message BeyondMaterialDeleteTransferRsp {
+  int32 retcode = 11;
+  repeated IDNBDMGJFLE JJDILCNCONI = 15;
+}

@@ -31,33 +31,33 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level = 1;</code>
-     * @return The level.
+     * <code>uint32 FICDDEGEIIL = 1;</code>
+     * @return The fICDDEGEIIL.
      */
-    int getLevel();
+    int getFICDDEGEIIL();
 
     /**
-     * <code>._BeyondBattlePassLevelRewardType _reward_type = 14;</code>
+     * <code>._BeyondBattlePassLevelRewardType _reward_type = 3;</code>
      * @return The enum numeric value on the wire for rewardType.
      */
     int getRewardTypeValue();
     /**
-     * <code>._BeyondBattlePassLevelRewardType _reward_type = 14;</code>
+     * <code>._BeyondBattlePassLevelRewardType _reward_type = 3;</code>
      * @return The rewardType.
      */
     emu.grasscutter.net.proto.BeyondBattlePassLevelRewardType._BeyondBattlePassLevelRewardType getRewardType();
 
     /**
-     * <code>uint32 reward_id = 12;</code>
+     * <code>uint32 reward_id = 4;</code>
      * @return The rewardId.
      */
     int getRewardId();
 
     /**
-     * <code>uint32 CNJOFMDBADE = 5;</code>
-     * @return The cNJOFMDBADE.
+     * <code>uint32 level = 6;</code>
+     * @return The level.
      */
-    int getCNJOFMDBADE();
+    int getLevel();
   }
   /**
    * Protobuf type {@code _LevelTag}
@@ -102,28 +102,28 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.LevelTag._LevelTag.class, emu.grasscutter.net.proto.LevelTag._LevelTag.Builder.class);
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 1;
-    private int level_ = 0;
+    public static final int FICDDEGEIIL_FIELD_NUMBER = 1;
+    private int fICDDEGEIIL_ = 0;
     /**
-     * <code>uint32 level = 1;</code>
-     * @return The level.
+     * <code>uint32 FICDDEGEIIL = 1;</code>
+     * @return The fICDDEGEIIL.
      */
     @java.lang.Override
-    public int getLevel() {
-      return level_;
+    public int getFICDDEGEIIL() {
+      return fICDDEGEIIL_;
     }
 
-    public static final int _REWARD_TYPE_FIELD_NUMBER = 14;
+    public static final int _REWARD_TYPE_FIELD_NUMBER = 3;
     private int RewardType_ = 0;
     /**
-     * <code>._BeyondBattlePassLevelRewardType _reward_type = 14;</code>
+     * <code>._BeyondBattlePassLevelRewardType _reward_type = 3;</code>
      * @return The enum numeric value on the wire for rewardType.
      */
     @java.lang.Override public int getRewardTypeValue() {
       return RewardType_;
     }
     /**
-     * <code>._BeyondBattlePassLevelRewardType _reward_type = 14;</code>
+     * <code>._BeyondBattlePassLevelRewardType _reward_type = 3;</code>
      * @return The rewardType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.BeyondBattlePassLevelRewardType._BeyondBattlePassLevelRewardType getRewardType() {
@@ -131,10 +131,10 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
       return result == null ? emu.grasscutter.net.proto.BeyondBattlePassLevelRewardType._BeyondBattlePassLevelRewardType.UNRECOGNIZED : result;
     }
 
-    public static final int REWARD_ID_FIELD_NUMBER = 12;
+    public static final int REWARD_ID_FIELD_NUMBER = 4;
     private int rewardId_ = 0;
     /**
-     * <code>uint32 reward_id = 12;</code>
+     * <code>uint32 reward_id = 4;</code>
      * @return The rewardId.
      */
     @java.lang.Override
@@ -142,15 +142,15 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
       return rewardId_;
     }
 
-    public static final int CNJOFMDBADE_FIELD_NUMBER = 5;
-    private int cNJOFMDBADE_ = 0;
+    public static final int LEVEL_FIELD_NUMBER = 6;
+    private int level_ = 0;
     /**
-     * <code>uint32 CNJOFMDBADE = 5;</code>
-     * @return The cNJOFMDBADE.
+     * <code>uint32 level = 6;</code>
+     * @return The level.
      */
     @java.lang.Override
-    public int getCNJOFMDBADE() {
-      return cNJOFMDBADE_;
+    public int getLevel() {
+      return level_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -167,37 +167,37 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (level_ != 0) {
-        output.writeUInt32(1, level_);
-      }
-      if (cNJOFMDBADE_ != 0) {
-        output.writeUInt32(5, cNJOFMDBADE_);
-      }
-      if (rewardId_ != 0) {
-        output.writeUInt32(12, rewardId_);
+      if (fICDDEGEIIL_ != 0) {
+        output.writeUInt32(1, fICDDEGEIIL_);
       }
       if (RewardType_ != emu.grasscutter.net.proto.BeyondBattlePassLevelRewardType._BeyondBattlePassLevelRewardType._BeyondBattlePassLevelRewardType_BEYOND_BATTLE_PASS_LEVEL_REWARD_INVALID.getNumber()) {
-        output.writeEnum(14, RewardType_);
+        output.writeEnum(3, RewardType_);
+      }
+      if (rewardId_ != 0) {
+        output.writeUInt32(4, rewardId_);
+      }
+      if (level_ != 0) {
+        output.writeUInt32(6, level_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (level_ != 0) {
+      if (fICDDEGEIIL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, level_);
-      }
-      if (cNJOFMDBADE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, cNJOFMDBADE_);
-      }
-      if (rewardId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, rewardId_);
+          .computeUInt32Size(1, fICDDEGEIIL_);
       }
       if (RewardType_ != emu.grasscutter.net.proto.BeyondBattlePassLevelRewardType._BeyondBattlePassLevelRewardType._BeyondBattlePassLevelRewardType_BEYOND_BATTLE_PASS_LEVEL_REWARD_INVALID.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, RewardType_);
+          .computeEnumSize(3, RewardType_);
+      }
+      if (rewardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, rewardId_);
+      }
+      if (level_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, level_);
       }
       return size;
     }
@@ -223,13 +223,13 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.LevelTag._LevelTag other = (emu.grasscutter.net.proto.LevelTag._LevelTag) obj;
 
-      if (getLevel()
-          != other.getLevel()) return false;
+      if (getFICDDEGEIIL()
+          != other.getFICDDEGEIIL()) return false;
       if (RewardType_ != other.RewardType_) return false;
       if (getRewardId()
           != other.getRewardId()) return false;
-      if (getCNJOFMDBADE()
-          != other.getCNJOFMDBADE()) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -241,14 +241,14 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
+      hash = (37 * hash) + FICDDEGEIIL_FIELD_NUMBER;
+      hash = (53 * hash) + getFICDDEGEIIL();
       hash = (37 * hash) + _REWARD_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + RewardType_;
       hash = (37 * hash) + REWARD_ID_FIELD_NUMBER;
       hash = (53 * hash) + getRewardId();
-      hash = (37 * hash) + CNJOFMDBADE_FIELD_NUMBER;
-      hash = (53 * hash) + getCNJOFMDBADE();
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -380,10 +380,10 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        level_ = 0;
+        fICDDEGEIIL_ = 0;
         RewardType_ = 0;
         rewardId_ = 0;
-        cNJOFMDBADE_ = 0;
+        level_ = 0;
         return this;
       }
 
@@ -418,7 +418,7 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.LevelTag._LevelTag result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.level_ = level_;
+          result.fICDDEGEIIL_ = fICDDEGEIIL_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.RewardType_ = RewardType_;
@@ -427,7 +427,7 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
           result.rewardId_ = rewardId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.cNJOFMDBADE_ = cNJOFMDBADE_;
+          result.level_ = level_;
         }
       }
 
@@ -443,8 +443,8 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LevelTag._LevelTag other) {
         if (other == emu.grasscutter.net.proto.LevelTag._LevelTag.getDefaultInstance()) return this;
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
+        if (other.getFICDDEGEIIL() != 0) {
+          setFICDDEGEIIL(other.getFICDDEGEIIL());
         }
         if (other.RewardType_ != 0) {
           setRewardTypeValue(other.getRewardTypeValue());
@@ -452,8 +452,8 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
         if (other.getRewardId() != 0) {
           setRewardId(other.getRewardId());
         }
-        if (other.getCNJOFMDBADE() != 0) {
-          setCNJOFMDBADE(other.getCNJOFMDBADE());
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -480,25 +480,25 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
                 done = true;
                 break;
               case 8: {
-                level_ = input.readUInt32();
+                fICDDEGEIIL_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 40: {
-                cNJOFMDBADE_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 40
-              case 96: {
-                rewardId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 96
-              case 112: {
+              case 24: {
                 RewardType_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 24
+              case 32: {
+                rewardId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
+              case 48: {
+                level_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -516,48 +516,48 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int level_ ;
+      private int fICDDEGEIIL_ ;
       /**
-       * <code>uint32 level = 1;</code>
-       * @return The level.
+       * <code>uint32 FICDDEGEIIL = 1;</code>
+       * @return The fICDDEGEIIL.
        */
       @java.lang.Override
-      public int getLevel() {
-        return level_;
+      public int getFICDDEGEIIL() {
+        return fICDDEGEIIL_;
       }
       /**
-       * <code>uint32 level = 1;</code>
-       * @param value The level to set.
+       * <code>uint32 FICDDEGEIIL = 1;</code>
+       * @param value The fICDDEGEIIL to set.
        * @return This builder for chaining.
        */
-      public Builder setLevel(int value) {
+      public Builder setFICDDEGEIIL(int value) {
 
-        level_ = value;
+        fICDDEGEIIL_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level = 1;</code>
+       * <code>uint32 FICDDEGEIIL = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevel() {
+      public Builder clearFICDDEGEIIL() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        level_ = 0;
+        fICDDEGEIIL_ = 0;
         onChanged();
         return this;
       }
 
       private int RewardType_ = 0;
       /**
-       * <code>._BeyondBattlePassLevelRewardType _reward_type = 14;</code>
+       * <code>._BeyondBattlePassLevelRewardType _reward_type = 3;</code>
        * @return The enum numeric value on the wire for rewardType.
        */
       @java.lang.Override public int getRewardTypeValue() {
         return RewardType_;
       }
       /**
-       * <code>._BeyondBattlePassLevelRewardType _reward_type = 14;</code>
+       * <code>._BeyondBattlePassLevelRewardType _reward_type = 3;</code>
        * @param value The enum numeric value on the wire for rewardType to set.
        * @return This builder for chaining.
        */
@@ -568,7 +568,7 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._BeyondBattlePassLevelRewardType _reward_type = 14;</code>
+       * <code>._BeyondBattlePassLevelRewardType _reward_type = 3;</code>
        * @return The rewardType.
        */
       @java.lang.Override
@@ -577,7 +577,7 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
         return result == null ? emu.grasscutter.net.proto.BeyondBattlePassLevelRewardType._BeyondBattlePassLevelRewardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>._BeyondBattlePassLevelRewardType _reward_type = 14;</code>
+       * <code>._BeyondBattlePassLevelRewardType _reward_type = 3;</code>
        * @param value The rewardType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -590,7 +590,7 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._BeyondBattlePassLevelRewardType _reward_type = 14;</code>
+       * <code>._BeyondBattlePassLevelRewardType _reward_type = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearRewardType() {
@@ -602,7 +602,7 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
 
       private int rewardId_ ;
       /**
-       * <code>uint32 reward_id = 12;</code>
+       * <code>uint32 reward_id = 4;</code>
        * @return The rewardId.
        */
       @java.lang.Override
@@ -610,7 +610,7 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
         return rewardId_;
       }
       /**
-       * <code>uint32 reward_id = 12;</code>
+       * <code>uint32 reward_id = 4;</code>
        * @param value The rewardId to set.
        * @return This builder for chaining.
        */
@@ -622,7 +622,7 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 reward_id = 12;</code>
+       * <code>uint32 reward_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearRewardId() {
@@ -632,34 +632,34 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private int cNJOFMDBADE_ ;
+      private int level_ ;
       /**
-       * <code>uint32 CNJOFMDBADE = 5;</code>
-       * @return The cNJOFMDBADE.
+       * <code>uint32 level = 6;</code>
+       * @return The level.
        */
       @java.lang.Override
-      public int getCNJOFMDBADE() {
-        return cNJOFMDBADE_;
+      public int getLevel() {
+        return level_;
       }
       /**
-       * <code>uint32 CNJOFMDBADE = 5;</code>
-       * @param value The cNJOFMDBADE to set.
+       * <code>uint32 level = 6;</code>
+       * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setCNJOFMDBADE(int value) {
+      public Builder setLevel(int value) {
 
-        cNJOFMDBADE_ = value;
+        level_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 CNJOFMDBADE = 5;</code>
+       * <code>uint32 level = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCNJOFMDBADE() {
+      public Builder clearLevel() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        cNJOFMDBADE_ = 0;
+        level_ = 0;
         onChanged();
         return this;
       }
@@ -730,10 +730,10 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\017_LevelTag.proto\032&_BeyondBattlePassLeve" +
-      "lRewardType.proto\"{\n\t_LevelTag\022\r\n\005level\030" +
-      "\001 \001(\r\0227\n\014_reward_type\030\016 \001(\0162!._BeyondBat" +
-      "tlePassLevelRewardType\022\021\n\treward_id\030\014 \001(" +
-      "\r\022\023\n\013CNJOFMDBADE\030\005 \001(\rB\033\n\031emu.grasscutte" +
+      "lRewardType.proto\"{\n\t_LevelTag\022\023\n\013FICDDE" +
+      "GEIIL\030\001 \001(\r\0227\n\014_reward_type\030\003 \001(\0162!._Bey" +
+      "ondBattlePassLevelRewardType\022\021\n\treward_i" +
+      "d\030\004 \001(\r\022\r\n\005level\030\006 \001(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -746,7 +746,7 @@ public final class LevelTag extends com.google.protobuf.GeneratedFile {
     internal_static__LevelTag_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__LevelTag_descriptor,
-        new java.lang.String[] { "Level", "RewardType", "RewardId", "CNJOFMDBADE", });
+        new java.lang.String[] { "FICDDEGEIIL", "RewardType", "RewardId", "Level", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BeyondBattlePassLevelRewardType.getDescriptor();
   }

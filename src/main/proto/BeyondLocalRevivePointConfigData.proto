@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalRevivePointConfigData {
+  int32 LEEFODGOJLD = 1;
+  int32 point_id = 2;
+  int32 MPFLGDEIHDH = 3;
+  string respawn_point_name = 501;
+}

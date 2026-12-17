@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message FleurFairGallerySettleInfo {
+  uint32 _check_value = 2;
+  bool is_success = 7;
+  uint32 _quest_check_id = 14;
+  uint32 DEJKCGCPPKI = 15;
+}

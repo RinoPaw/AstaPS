@@ -53,7 +53,7 @@ public class HomeBlockItem {
         this.blockId = homeBlockArrangementInfo.getBlockId();
 
         this.deployFurnitureList =
-                homeBlockArrangementInfo.getDeployFurniureListList().stream()
+                homeBlockArrangementInfo.getDeployFurnitureListList().stream()
                         .map(HomeFurnitureItem::parseFrom)
                         .toList();
 
@@ -94,7 +94,7 @@ public class HomeBlockItem {
                 proto.clear();
             }
         }
-        proto.clearDeployFurniureList()
+        proto.clearDeployFurnitureList()
                 .clearPersistentFurnitureList()
                 .clearDeployAnimalList()
                 .clearDeployNpcList()
@@ -105,7 +105,7 @@ public class HomeBlockItem {
 
         this.reassignIfNull();
 
-        this.deployFurnitureList.forEach(f -> proto.addDeployFurniureList(f.toProto()));
+        this.deployFurnitureList.forEach(f -> proto.addDeployFurnitureList(f.toProto()));
         this.persistentFurnitureList.forEach(f -> proto.addPersistentFurnitureList(f.toProto()));
         this.deployAnimalList.forEach(f -> proto.addDeployAnimalList(f.toProto()));
         this.deployNPCList.forEach(f -> proto.addDeployNpcList(f.toProto()));

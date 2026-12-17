@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ColorPaletteeHistoryData.proto";
+
+message MDFAGGLLHFM {
+  int32 JGOLCNJBEKD = 1;
+  oneof detail {
+    _ColorPaletteeHistoryData color_palettee_history_data = 11;
+  }
+}

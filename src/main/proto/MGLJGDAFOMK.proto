@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message MGLJGDAFOMK {
+  bool HDJHNOPLAEP = 6;
+  bool MFBOHOAIDOA = 10;
+  bool is_open = 12;
+  uint32 camp_id = 14;
+  uint32 level_id = 15;
+}

@@ -31,12 +31,6 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 best_score = 3;</code>
-     * @return The bestScore.
-     */
-    int getBestScore();
-
-    /**
      * <code>uint32 stage_id = 1;</code>
      * @return The stageId.
      */
@@ -47,6 +41,12 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
      * @return The isOpen.
      */
     boolean getIsOpen();
+
+    /**
+     * <code>uint32 best_score = 3;</code>
+     * @return The bestScore.
+     */
+    int getBestScore();
   }
   /**
    * Protobuf type {@code TeamChainStageData}
@@ -90,17 +90,6 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.TeamChainStageDataOuterClass.TeamChainStageData.class, emu.grasscutter.net.proto.TeamChainStageDataOuterClass.TeamChainStageData.Builder.class);
     }
 
-    public static final int BEST_SCORE_FIELD_NUMBER = 3;
-    private int bestScore_ = 0;
-    /**
-     * <code>uint32 best_score = 3;</code>
-     * @return The bestScore.
-     */
-    @java.lang.Override
-    public int getBestScore() {
-      return bestScore_;
-    }
-
     public static final int STAGE_ID_FIELD_NUMBER = 1;
     private int stageId_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public boolean getIsOpen() {
       return isOpen_;
+    }
+
+    public static final int BEST_SCORE_FIELD_NUMBER = 3;
+    private int bestScore_ = 0;
+    /**
+     * <code>uint32 best_score = 3;</code>
+     * @return The bestScore.
+     */
+    @java.lang.Override
+    public int getBestScore() {
+      return bestScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.TeamChainStageDataOuterClass.TeamChainStageData other = (emu.grasscutter.net.proto.TeamChainStageDataOuterClass.TeamChainStageData) obj;
 
-      if (getBestScore()
-          != other.getBestScore()) return false;
       if (getStageId()
           != other.getStageId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (getBestScore()
+          != other.getBestScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getBestScore();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getBestScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bestScore_ = 0;
         stageId_ = 0;
         isOpen_ = false;
+        bestScore_ = 0;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.TeamChainStageDataOuterClass.TeamChainStageData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bestScore_ = bestScore_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.stageId_ = stageId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.bestScore_ = bestScore_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TeamChainStageDataOuterClass.TeamChainStageData other) {
         if (other == emu.grasscutter.net.proto.TeamChainStageDataOuterClass.TeamChainStageData.getDefaultInstance()) return this;
-        if (other.getBestScore() != 0) {
-          setBestScore(other.getBestScore());
-        }
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
+        }
+        if (other.getBestScore() != 0) {
+          setBestScore(other.getBestScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,17 +435,17 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,38 +465,6 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private int bestScore_ ;
-      /**
-       * <code>uint32 best_score = 3;</code>
-       * @return The bestScore.
-       */
-      @java.lang.Override
-      public int getBestScore() {
-        return bestScore_;
-      }
-      /**
-       * <code>uint32 best_score = 3;</code>
-       * @param value The bestScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBestScore(int value) {
-
-        bestScore_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 best_score = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBestScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        bestScore_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int stageId_ ;
       /**
        * <code>uint32 stage_id = 1;</code>
@@ -514,7 +482,7 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
       public Builder setStageId(int value) {
 
         stageId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,7 +491,7 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         stageId_ = 0;
         onChanged();
         return this;
@@ -546,7 +514,7 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +523,40 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int bestScore_ ;
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @return The bestScore.
+       */
+      @java.lang.Override
+      public int getBestScore() {
+        return bestScore_;
+      }
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @param value The bestScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBestScore(int value) {
+
+        bestScore_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBestScore() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        bestScore_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030TeamChainStageData.proto\"K\n\022TeamChainS" +
-      "tageData\022\022\n\nbest_score\030\003 \001(\r\022\020\n\010stage_id" +
-      "\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010B\033\n\031emu.grasscutt" +
+      "tageData\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007is_open\030\002 " +
+      "\001(\010\022\022\n\nbest_score\030\003 \001(\rB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class TeamChainStageDataOuterClass extends com.google.protobuf.Gene
     internal_static_TeamChainStageData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TeamChainStageData_descriptor,
-        new java.lang.String[] { "BestScore", "StageId", "IsOpen", });
+        new java.lang.String[] { "StageId", "IsOpen", "BestScore", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

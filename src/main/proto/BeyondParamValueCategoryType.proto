@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "DEGDFAOEICK.proto";
+import "BeyondReferenceCategory.proto";
 
 message BeyondParamValueCategoryType {
-  DEGDFAOEICK value = 1;
+  BeyondReferenceCategory value = 1;
 }

@@ -1,9 +1,20 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_TreasureHuntV4DetailInfoOuterClass";
 
-import "LFKPMBBOGDP.proto";
+import "Vector.proto";
 
 message _TreasureHuntV4DetailInfo {
-  repeated LFKPMBBOGDP level_info_list = 1;
+  message LevelInfoEntry {
+    uint32 level_id = 1;
+    bool is_open = 2;
+    bool is_finish = 3;
+    repeated uint32 GNEGDFLHCPH = 4;
+    Vector region_center_pos = 5;
+    float region_radius = 6;
+    uint32 scene_id = 7;
+    uint32 open_time = 8;
+  }
+  repeated _TreasureHuntV4DetailInfo.LevelInfoEntry level_info_list = 1;
 }

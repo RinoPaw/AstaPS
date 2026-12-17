@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MapMarkPoint.proto";
+
+// CmdId: 156
+message _MarkMapDeleteReq {
+  repeated MapMarkPoint mark_list = 4;
+}

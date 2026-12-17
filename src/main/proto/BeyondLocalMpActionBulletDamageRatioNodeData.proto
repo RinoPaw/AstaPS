@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalMpActionBulletDamageRatioNodeData {
+  float distance = 1;
+  float value = 2;
+}

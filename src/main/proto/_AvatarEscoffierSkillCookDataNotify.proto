@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 24915
 message _AvatarEscoffierSkillCookDataNotify {
-  uint32 _last_refresh_time = 6;
+  uint32 _last_refresh_time = 10;
   uint32 _finished_weekly_cook_num = 13;
 }

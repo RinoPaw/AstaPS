@@ -1,0 +1,37 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ANOJEOAIOLB.proto";
+import "BILDNPFMNCM.proto";
+import "DPFDAOMNNAM.proto";
+import "EMPEBACBHKL.proto";
+import "HHIKGAPILLO.proto";
+import "HLAEMDEBMOG.proto";
+import "JKFENMEALHB.proto";
+import "KNDIIOHIJOP.proto";
+import "LGIGENBEAGG.proto";
+import "MJOLEGGFICE.proto";
+import "ThemeParkSimRedpoint.proto";
+
+message FKJADAECEOE {
+  repeated JKFENMEALHB LKBBFMIALCB = 1;
+  KNDIIOHIJOP NINEMJAPMKJ = 2;
+  EMPEBACBHKL LNKNADMFOBB = 3;
+  uint32 JEJBIHBFABP = 4;
+  DPFDAOMNNAM HCFJPFNDPEB = 5;
+  HLAEMDEBMOG AIPDEJIDKHG = 6;
+  uint32 INEPHHOCNNC = 7;
+  ANOJEOAIOLB BDKEOMGANLB = 8;
+  uint32 DHIDIGONEOB = 9;
+  BILDNPFMNCM JIGNOCFFBIF = 10;
+  LGIGENBEAGG LKKMFHDLCED = 11;
+  uint32 MIACKCGKANJ = 12;
+  MJOLEGGFICE NMOPHIONOGD = 13;
+  bool OIDMHKPHLIB = 14;
+  HHIKGAPILLO goal = 15;
+  repeated ThemeParkSimRedpoint AGHHKNJDELN = 808;
+  uint32 ONJMJBOKLGK = 1145;
+  uint32 OJKOACDLOHH = 1455;
+  repeated uint32 AAEIHPMGEOL = 2039;
+}

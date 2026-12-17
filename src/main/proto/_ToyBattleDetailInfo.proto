@@ -2,12 +2,20 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "EBPGBJPNECE.proto";
-import "MDCLJNPDHKG.proto";
-import "OGPKLKFOKMA.proto";
+import "BBBJFCOIBMM.proto";
+import "HOGFPNPEBGP.proto";
 
 message _ToyBattleDetailInfo {
-  OGPKLKFOKMA camp_info = 1;
-  MDCLJNPDHKG LPJNDCOPMLF = 20000;
-  EBPGBJPNECE ECIAOICLCLC = 20001;
+  message CampInfo {
+    message LevelInfoEntry {
+      uint32 level_id = 1;
+      bool is_open = 2;
+      uint32 camp_id = 3;
+      bool is_finish = 4;
+    }
+    repeated _ToyBattleDetailInfo.CampInfo.LevelInfoEntry level_info_list = 1;
+  }
+  _ToyBattleDetailInfo.CampInfo camp_info = 1;
+  BBBJFCOIBMM OKNMLHIDEDO = 2;
+  HOGFPNPEBGP LADFBBKPAIG = 3;
 }

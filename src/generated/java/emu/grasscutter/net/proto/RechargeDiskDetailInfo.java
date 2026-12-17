@@ -31,27 +31,27 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI> 
+    java.util.List<emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry> 
         getLevelInfoListList();
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI getLevelInfoList(int index);
+    emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry getLevelInfoList(int index);
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMIOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMIOrBuilder getLevelInfoListOrBuilder(
+    emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,908 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.class, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.Builder.class);
     }
 
+    public interface LevelInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_RechargeDiskDetailInfo.LevelInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+
+      /**
+       * <code>bool is_finish = 3;</code>
+       * @return The isFinish.
+       */
+      boolean getIsFinish();
+
+      /**
+       * <code>uint32 score = 4;</code>
+       * @return The score.
+       */
+      int getScore();
+
+      /**
+       * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+       * @return Whether the oPIDCOJKPJM field is set.
+       */
+      boolean hasOPIDCOJKPJM();
+      /**
+       * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+       * @return The oPIDCOJKPJM.
+       */
+      emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO getOPIDCOJKPJM();
+      /**
+       * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+       */
+      emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKOOrBuilder getOPIDCOJKPJMOrBuilder();
+    }
+    /**
+     * Protobuf type {@code _RechargeDiskDetailInfo.LevelInfoEntry}
+     */
+    public static final class LevelInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_RechargeDiskDetailInfo.LevelInfoEntry)
+        LevelInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelInfoEntry");
+      }
+      // Use LevelInfoEntry.newBuilder() to construct.
+      private LevelInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelInfoEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.RechargeDiskDetailInfo.internal_static__RechargeDiskDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.RechargeDiskDetailInfo.internal_static__RechargeDiskDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.RechargeDiskDetailInfo.internal_static__RechargeDiskDetailInfo_LevelInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder.class);
+      }
+
+      private int bitField0_;
+      public static final int LEVEL_ID_FIELD_NUMBER = 1;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 2;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      public static final int IS_FINISH_FIELD_NUMBER = 3;
+      private boolean isFinish_ = false;
+      /**
+       * <code>bool is_finish = 3;</code>
+       * @return The isFinish.
+       */
+      @java.lang.Override
+      public boolean getIsFinish() {
+        return isFinish_;
+      }
+
+      public static final int SCORE_FIELD_NUMBER = 4;
+      private int score_ = 0;
+      /**
+       * <code>uint32 score = 4;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+
+      public static final int OPIDCOJKPJM_FIELD_NUMBER = 5;
+      private emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO oPIDCOJKPJM_;
+      /**
+       * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+       * @return Whether the oPIDCOJKPJM field is set.
+       */
+      @java.lang.Override
+      public boolean hasOPIDCOJKPJM() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+       * @return The oPIDCOJKPJM.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO getOPIDCOJKPJM() {
+        return oPIDCOJKPJM_ == null ? emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.getDefaultInstance() : oPIDCOJKPJM_;
+      }
+      /**
+       * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKOOrBuilder getOPIDCOJKPJMOrBuilder() {
+        return oPIDCOJKPJM_ == null ? emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.getDefaultInstance() : oPIDCOJKPJM_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (levelId_ != 0) {
+          output.writeUInt32(1, levelId_);
+        }
+        if (isOpen_ != false) {
+          output.writeBool(2, isOpen_);
+        }
+        if (isFinish_ != false) {
+          output.writeBool(3, isFinish_);
+        }
+        if (score_ != 0) {
+          output.writeUInt32(4, score_);
+        }
+        if (((bitField0_ & 0x00000001) != 0)) {
+          output.writeMessage(5, getOPIDCOJKPJM());
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, levelId_);
+        }
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(2, isOpen_);
+        }
+        if (isFinish_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(3, isFinish_);
+        }
+        if (score_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(4, score_);
+        }
+        if (((bitField0_ & 0x00000001) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(5, getOPIDCOJKPJM());
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry other = (emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry) obj;
+
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (getIsFinish()
+            != other.getIsFinish()) return false;
+        if (getScore()
+            != other.getScore()) return false;
+        if (hasOPIDCOJKPJM() != other.hasOPIDCOJKPJM()) return false;
+        if (hasOPIDCOJKPJM()) {
+          if (!getOPIDCOJKPJM()
+              .equals(other.getOPIDCOJKPJM())) return false;
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsFinish());
+        hash = (37 * hash) + SCORE_FIELD_NUMBER;
+        hash = (53 * hash) + getScore();
+        if (hasOPIDCOJKPJM()) {
+          hash = (37 * hash) + OPIDCOJKPJM_FIELD_NUMBER;
+          hash = (53 * hash) + getOPIDCOJKPJM().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _RechargeDiskDetailInfo.LevelInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_RechargeDiskDetailInfo.LevelInfoEntry)
+          emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.RechargeDiskDetailInfo.internal_static__RechargeDiskDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.RechargeDiskDetailInfo.internal_static__RechargeDiskDetailInfo_LevelInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.newBuilder()
+        private Builder() {
+          maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+          maybeForceBuilderInitialization();
+        }
+        private void maybeForceBuilderInitialization() {
+          if (com.google.protobuf.GeneratedMessage
+                  .alwaysUseFieldBuilders) {
+            internalGetOPIDCOJKPJMFieldBuilder();
+          }
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          levelId_ = 0;
+          isOpen_ = false;
+          isFinish_ = false;
+          score_ = 0;
+          oPIDCOJKPJM_ = null;
+          if (oPIDCOJKPJMBuilder_ != null) {
+            oPIDCOJKPJMBuilder_.dispose();
+            oPIDCOJKPJMBuilder_ = null;
+          }
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.RechargeDiskDetailInfo.internal_static__RechargeDiskDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry build() {
+          emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry result = new emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.levelId_ = levelId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.isFinish_ = isFinish_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.score_ = score_;
+          }
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.oPIDCOJKPJM_ = oPIDCOJKPJMBuilder_ == null
+                ? oPIDCOJKPJM_
+                : oPIDCOJKPJMBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.getDefaultInstance()) return this;
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          if (other.getIsFinish() != false) {
+            setIsFinish(other.getIsFinish());
+          }
+          if (other.getScore() != 0) {
+            setScore(other.getScore());
+          }
+          if (other.hasOPIDCOJKPJM()) {
+            mergeOPIDCOJKPJM(other.getOPIDCOJKPJM());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  isFinish_ = input.readBool();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                case 32: {
+                  score_ = input.readUInt32();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 32
+                case 42: {
+                  input.readMessage(
+                      internalGetOPIDCOJKPJMFieldBuilder().getBuilder(),
+                      extensionRegistry);
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 42
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        private boolean isFinish_ ;
+        /**
+         * <code>bool is_finish = 3;</code>
+         * @return The isFinish.
+         */
+        @java.lang.Override
+        public boolean getIsFinish() {
+          return isFinish_;
+        }
+        /**
+         * <code>bool is_finish = 3;</code>
+         * @param value The isFinish to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsFinish(boolean value) {
+
+          isFinish_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_finish = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsFinish() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          isFinish_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int score_ ;
+        /**
+         * <code>uint32 score = 4;</code>
+         * @return The score.
+         */
+        @java.lang.Override
+        public int getScore() {
+          return score_;
+        }
+        /**
+         * <code>uint32 score = 4;</code>
+         * @param value The score to set.
+         * @return This builder for chaining.
+         */
+        public Builder setScore(int value) {
+
+          score_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 score = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearScore() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          score_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO oPIDCOJKPJM_;
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO, emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.Builder, emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKOOrBuilder> oPIDCOJKPJMBuilder_;
+        /**
+         * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+         * @return Whether the oPIDCOJKPJM field is set.
+         */
+        public boolean hasOPIDCOJKPJM() {
+          return ((bitField0_ & 0x00000010) != 0);
+        }
+        /**
+         * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+         * @return The oPIDCOJKPJM.
+         */
+        public emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO getOPIDCOJKPJM() {
+          if (oPIDCOJKPJMBuilder_ == null) {
+            return oPIDCOJKPJM_ == null ? emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.getDefaultInstance() : oPIDCOJKPJM_;
+          } else {
+            return oPIDCOJKPJMBuilder_.getMessage();
+          }
+        }
+        /**
+         * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+         */
+        public Builder setOPIDCOJKPJM(emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO value) {
+          if (oPIDCOJKPJMBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            oPIDCOJKPJM_ = value;
+          } else {
+            oPIDCOJKPJMBuilder_.setMessage(value);
+          }
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+         */
+        public Builder setOPIDCOJKPJM(
+            emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.Builder builderForValue) {
+          if (oPIDCOJKPJMBuilder_ == null) {
+            oPIDCOJKPJM_ = builderForValue.build();
+          } else {
+            oPIDCOJKPJMBuilder_.setMessage(builderForValue.build());
+          }
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+         */
+        public Builder mergeOPIDCOJKPJM(emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO value) {
+          if (oPIDCOJKPJMBuilder_ == null) {
+            if (((bitField0_ & 0x00000010) != 0) &&
+              oPIDCOJKPJM_ != null &&
+              oPIDCOJKPJM_ != emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.getDefaultInstance()) {
+              getOPIDCOJKPJMBuilder().mergeFrom(value);
+            } else {
+              oPIDCOJKPJM_ = value;
+            }
+          } else {
+            oPIDCOJKPJMBuilder_.mergeFrom(value);
+          }
+          if (oPIDCOJKPJM_ != null) {
+            bitField0_ |= 0x00000010;
+            onChanged();
+          }
+          return this;
+        }
+        /**
+         * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+         */
+        public Builder clearOPIDCOJKPJM() {
+          bitField0_ = (bitField0_ & ~0x00000010);
+          oPIDCOJKPJM_ = null;
+          if (oPIDCOJKPJMBuilder_ != null) {
+            oPIDCOJKPJMBuilder_.dispose();
+            oPIDCOJKPJMBuilder_ = null;
+          }
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+         */
+        public emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.Builder getOPIDCOJKPJMBuilder() {
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return internalGetOPIDCOJKPJMFieldBuilder().getBuilder();
+        }
+        /**
+         * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+         */
+        public emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKOOrBuilder getOPIDCOJKPJMOrBuilder() {
+          if (oPIDCOJKPJMBuilder_ != null) {
+            return oPIDCOJKPJMBuilder_.getMessageOrBuilder();
+          } else {
+            return oPIDCOJKPJM_ == null ?
+                emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.getDefaultInstance() : oPIDCOJKPJM_;
+          }
+        }
+        /**
+         * <code>.OIFGAEGOOKO OPIDCOJKPJM = 5;</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO, emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.Builder, emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKOOrBuilder> 
+            internalGetOPIDCOJKPJMFieldBuilder() {
+          if (oPIDCOJKPJMBuilder_ == null) {
+            oPIDCOJKPJMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO, emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKO.Builder, emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.OIFGAEGOOKOOrBuilder>(
+                    getOPIDCOJKPJM(),
+                    getParentForChildren(),
+                    isClean());
+            oPIDCOJKPJM_ = null;
+          }
+          return oPIDCOJKPJMBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_RechargeDiskDetailInfo.LevelInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_RechargeDiskDetailInfo.LevelInfoEntry)
+      private static final emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelInfoEntry>() {
+        @java.lang.Override
+        public LevelInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI> levelInfoList_;
+    private java.util.List<emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry> levelInfoList_;
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI> getLevelInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMIOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI getLevelInfoList(int index) {
+    public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+     * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMIOrBuilder getLevelInfoListOrBuilder(
+    public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
     }
@@ -458,9 +1323,9 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI m =
+                emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.parser(),
+                        emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.parser(),
                         extensionRegistry);
                 if (levelInfoListBuilder_ == null) {
                   ensureLevelInfoListIsMutable();
@@ -487,22 +1352,22 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI> levelInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI>(levelInfoList_);
+          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry>(levelInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMIOrBuilder> levelInfoListBuilder_;
+          emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI> getLevelInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelInfoList_);
         } else {
@@ -510,7 +1375,7 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,9 +1385,9 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI getLevelInfoList(int index) {
+      public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);
         } else {
@@ -530,10 +1395,10 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI value) {
+          int index, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -545,10 +1410,10 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.set(index, builderForValue.build());
@@ -559,9 +1424,9 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public Builder addLevelInfoList(emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI value) {
+      public Builder addLevelInfoList(emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -573,10 +1438,10 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI value) {
+          int index, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -588,10 +1453,10 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder builderForValue) {
+          emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(builderForValue.build());
@@ -602,10 +1467,10 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(index, builderForValue.build());
@@ -616,10 +1481,10 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addAllLevelInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry> values) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1496,7 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +1509,7 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,16 +1522,16 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder getLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMIOrBuilder getLevelInfoListOrBuilder(
+      public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
           int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);  } else {
@@ -674,9 +1539,9 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMIOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder> 
            getLevelInfoListOrBuilderList() {
         if (levelInfoListBuilder_ != null) {
           return levelInfoListBuilder_.getMessageOrBuilderList();
@@ -685,33 +1550,33 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder addLevelInfoListBuilder() {
+      public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.getDefaultInstance());
+            emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder addLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.getDefaultInstance());
+            index, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .NHCBLLBBFMI level_info_list = 1;</code>
+       * <code>repeated ._RechargeDiskDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder> 
            getLevelInfoListBuilderList() {
         return internalGetLevelInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMIOrBuilder> 
+          emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder> 
           internalGetLevelInfoListFieldBuilder() {
         if (levelInfoListBuilder_ == null) {
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMI.Builder, emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.NHCBLLBBFMIOrBuilder>(
+              emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.RechargeDiskDetailInfo._RechargeDiskDetailInfo.LevelInfoEntryOrBuilder>(
                   levelInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +1642,11 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__RechargeDiskDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__RechargeDiskDetailInfo_LevelInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__RechargeDiskDetailInfo_LevelInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,15 +1656,19 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_RechargeDiskDetailInfo.proto\032\021NHCBLLB" +
-      "BFMI.proto\"@\n\027_RechargeDiskDetailInfo\022%\n" +
-      "\017level_info_list\030\001 \003(\0132\014.NHCBLLBBFMIB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\035_RechargeDiskDetailInfo.proto\032\021OIFGAEG" +
+      "OOKO.proto\"\325\001\n\027_RechargeDiskDetailInfo\022@" +
+      "\n\017level_info_list\030\001 \003(\0132\'._RechargeDiskD" +
+      "etailInfo.LevelInfoEntry\032x\n\016LevelInfoEnt" +
+      "ry\022\020\n\010level_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\021\n" +
+      "\tis_finish\030\003 \001(\010\022\r\n\005score\030\004 \001(\r\022!\n\013OPIDC" +
+      "OJKPJM\030\005 \001(\0132\014.OIFGAEGOOKOB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.getDescriptor(),
         });
     internal_static__RechargeDiskDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -802,8 +1676,14 @@ public final class RechargeDiskDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__RechargeDiskDetailInfo_descriptor,
         new java.lang.String[] { "LevelInfoList", });
+    internal_static__RechargeDiskDetailInfo_LevelInfoEntry_descriptor =
+      internal_static__RechargeDiskDetailInfo_descriptor.getNestedType(0);
+    internal_static__RechargeDiskDetailInfo_LevelInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__RechargeDiskDetailInfo_LevelInfoEntry_descriptor,
+        new java.lang.String[] { "LevelId", "IsOpen", "IsFinish", "Score", "OPIDCOJKPJM", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.NHCBLLBBFMIOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.OIFGAEGOOKOOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

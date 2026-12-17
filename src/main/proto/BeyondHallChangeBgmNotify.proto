@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 7961
+message BeyondHallChangeBgmNotify {
+  uint64 _hall_guid = 1;
+  uint32 bgm_id = 6;
+}

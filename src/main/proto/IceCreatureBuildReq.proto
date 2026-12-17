@@ -3,18 +3,19 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 import "AbilityScalarValueEntry.proto";
-import "BPAEPJHBOFM.proto";
-import "IceCreatureGadgetInfo.proto";
+import "IceCreatureLimitType.proto";
+import "IceCreaturePlacementPayload.proto";
 import "Vector.proto";
 
+// CmdId: 26840
 message IceCreatureBuildReq {
-  IceCreatureLimitType limit_type = 10;
-  Vector pos = 1;
+  IceCreaturePlacementPayload build_detail = 1;
+  bool NCPHHGEHOCC = 2;
+  Vector rot = 3;
   repeated AbilityScalarValueEntry global_value_list = 4;
-  uint32 map_layer_id = 8;
-  bool unk_11 = 12;
-  BPAEPJHBOFM build_detail = 2;
-  Vector rot = 9;
-  repeated fixed64 replace_guid_list = 11;
-  uint32 gadget_id = 15;
+  uint32 gadget_id = 6;
+  repeated uint64 replace_guid_list = 7;
+  uint32 map_layer_id = 9;
+  Vector pos = 14;
+  IceCreatureLimitType limit_type = 15;
 }

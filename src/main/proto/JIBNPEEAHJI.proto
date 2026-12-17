@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondPlayerSocialInfo.proto";
+import "_CostumeInfo.proto";
+
+message JIBNPEEAHJI {
+  _BeyondPlayerSocialInfo JIEKNBANKAO = 1;
+  _CostumeInfo EKPIGDAIJAJ = 2;
+}

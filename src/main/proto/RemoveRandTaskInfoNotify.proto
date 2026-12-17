@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FinishReason.proto";
+
+// CmdId: 1835
+message RemoveRandTaskInfoNotify {
+  FinishReason reason = 10;
+  bool is_succ = 11;
+  uint32 rand_task_id = 12;
+}

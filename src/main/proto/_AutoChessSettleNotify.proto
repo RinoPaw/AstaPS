@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BJMLFMCMAFF.proto";
+import "ExhibitionDisplayInfo.proto";
+import "NOENOFOMIGO.proto";
+
+// CmdId: 7142
+message _AutoChessSettleNotify {
+  uint32 cur_score = 1;
+  bool is_succ = 2;
+  uint32 score = 3;
+  uint32 LGNEIOBIJLH = 4;
+  bool is_unlock_next_level = 5;
+  bool is_new_record = 6;
+  repeated ExhibitionDisplayInfo score_list = 7;
+  uint32 score_limit = 9;
+  repeated uint32 NMHPDMGFPPF = 10;
+  repeated NOENOFOMIGO EJFAEGJNJLF = 11;
+  bool LEOPNCGBMMI = 12;
+  uint32 PMOIFNHPMPF = 13;
+  BJMLFMCMAFF EDONODIJIJL = 15;
+}

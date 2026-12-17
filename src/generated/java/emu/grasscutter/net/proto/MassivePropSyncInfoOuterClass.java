@@ -31,6 +31,12 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    long getId();
+
+    /**
      * <code>repeated .MassivePropParam prop_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam> 
@@ -53,12 +59,6 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
      */
     emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParamOrBuilder getPropListOrBuilder(
         int index);
-
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    long getId();
   }
   /**
    * Protobuf type {@code MassivePropSyncInfo}
@@ -103,6 +103,17 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.class, emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.Builder.class);
     }
 
+    public static final int ID_FIELD_NUMBER = 1;
+    private long id_ = 0L;
+    /**
+     * <code>int64 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public long getId() {
+      return id_;
+    }
+
     public static final int PROP_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam> propList_;
@@ -142,17 +153,6 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
     public emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParamOrBuilder getPropListOrBuilder(
         int index) {
       return propList_.get(index);
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private long id_ = 0L;
-    /**
-     * <code>int64 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public long getId() {
-      return id_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -216,10 +216,10 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo other = (emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo) obj;
 
-      if (!getPropListList()
-          .equals(other.getPropListList())) return false;
       if (getId()
           != other.getId()) return false;
+      if (!getPropListList()
+          .equals(other.getPropListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,13 +231,13 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getId());
       if (getPropListCount() > 0) {
         hash = (37 * hash) + PROP_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getPropListList().hashCode();
       }
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getId());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,14 +369,14 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        id_ = 0L;
         if (propListBuilder_ == null) {
           propList_ = java.util.Collections.emptyList();
         } else {
           propList_ = null;
           propListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0L;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -411,9 +411,9 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo result) {
         if (propListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             propList_ = java.util.Collections.unmodifiableList(propList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.propList_ = propList_;
         } else {
@@ -423,7 +423,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
 
       private void buildPartial0(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.id_ = id_;
         }
       }
@@ -440,11 +440,14 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo other) {
         if (other == emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.getDefaultInstance()) return this;
+        if (other.getId() != 0L) {
+          setId(other.getId());
+        }
         if (propListBuilder_ == null) {
           if (!other.propList_.isEmpty()) {
             if (propList_.isEmpty()) {
               propList_ = other.propList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensurePropListIsMutable();
               propList_.addAll(other.propList_);
@@ -457,7 +460,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
               propListBuilder_.dispose();
               propListBuilder_ = null;
               propList_ = other.propList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               propListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetPropListFieldBuilder() : null;
@@ -465,9 +468,6 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
               propListBuilder_.addAllMessages(other.propList_);
             }
           }
-        }
-        if (other.getId() != 0L) {
-          setId(other.getId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -495,7 +495,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
                 break;
               case 8: {
                 id_ = input.readInt64();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -528,12 +528,44 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
+      private long id_ ;
+      /**
+       * <code>int64 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public long getId() {
+        return id_;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(long value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int64 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam> propList_ =
         java.util.Collections.emptyList();
       private void ensurePropListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           propList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam>(propList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -677,7 +709,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
       public Builder clearPropList() {
         if (propListBuilder_ == null) {
           propList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           propListBuilder_.clear();
@@ -754,44 +786,12 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
           propListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam, emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParam.Builder, emu.grasscutter.net.proto.MassivePropParamOuterClass.MassivePropParamOrBuilder>(
                   propList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           propList_ = null;
         }
         return propListBuilder_;
-      }
-
-      private long id_ ;
-      /**
-       * <code>int64 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public long getId() {
-        return id_;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(long value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int64 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        id_ = 0L;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:MassivePropSyncInfo)
@@ -860,9 +860,9 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031MassivePropSyncInfo.proto\032\026MassiveProp" +
-      "Param.proto\"G\n\023MassivePropSyncInfo\022$\n\tpr" +
-      "op_list\030\002 \003(\0132\021.MassivePropParam\022\n\n\002id\030\001" +
-      " \001(\003B\033\n\031emu.grasscutter.net.protob\006proto" +
+      "Param.proto\"G\n\023MassivePropSyncInfo\022\n\n\002id" +
+      "\030\001 \001(\003\022$\n\tprop_list\030\002 \003(\0132\021.MassivePropP" +
+      "aramB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -875,7 +875,7 @@ public final class MassivePropSyncInfoOuterClass extends com.google.protobuf.Gen
     internal_static_MassivePropSyncInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MassivePropSyncInfo_descriptor,
-        new java.lang.String[] { "PropList", "Id", });
+        new java.lang.String[] { "Id", "PropList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MassivePropParamOuterClass.getDescriptor();
   }

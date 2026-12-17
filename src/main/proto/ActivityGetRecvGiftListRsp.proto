@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ActivityRecvGiftData.proto";
+import "HHLFKCIMBBC.proto";
+
+// CmdId: 23127
+message ActivityGetRecvGiftListRsp {
+  int32 retcode = 1;
+  repeated HHLFKCIMBBC HOGNHHNFOFH = 3;
+  repeated ActivityRecvGiftData recv_gift_list = 4;
+  uint32 schedule_id = 5;
+}

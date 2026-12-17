@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5258
+message HideAndSeekPlayerSetAvatarNotify {
+  uint32 costume_id = 8;
+  uint32 avatar_id = 11;
+  uint32 uid = 13;
+}

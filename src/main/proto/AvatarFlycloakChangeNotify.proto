@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 451
 message AvatarFlycloakChangeNotify {
-  repeated uint64 avatar_guid_list = 13;
-  uint32 flycloak_id = 10;
+  repeated uint64 avatar_guid_list = 5;
+  uint32 flycloak_id = 11;
 }

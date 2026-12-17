@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PGOGFCMNADH.proto";
+
+message EGDEKIGEHNJ {
+  PGOGFCMNADH LEFMDAMOCEK = 10;
+}

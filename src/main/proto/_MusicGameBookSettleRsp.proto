@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcVote.proto";
+
+// CmdId: 5161
+message _MusicGameBookSettleRsp {
+  bool is_liked = 1;
+  bool is_stored = 2;
+  _UgcVote _ugc_vote = 3;
+  bool is_new_record = 6;
+  int32 retcode = 7;
+  uint32 _beatmap_id = 9;
+  uint64 ugc_guid = 11;
+  uint32 LMHKMJLHMCE = 13;
+  repeated uint32 EDHDJAMJEHJ = 14;
+}

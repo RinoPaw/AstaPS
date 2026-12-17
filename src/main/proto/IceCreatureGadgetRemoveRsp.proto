@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 6863
 message IceCreatureGadgetRemoveRsp {
-  uint32 entity_id = 1;
-  int32 retcode = 10;
+  int32 retcode = 12;
+  uint32 entity_id = 13;
 }

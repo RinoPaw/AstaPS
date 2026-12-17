@@ -31,14 +31,14 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 parent_quest_id = 2;</code>
+     * <code>uint32 parent_quest_id = 3;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
   }
   /**
    * <pre>
-   * 7.2 LHOHHGOFGOL, CmdID 2974. See docs/parent-quest-video-keys-7.2.md.
+   * CmdId: 24281
    * </pre>
    *
    * Protobuf type {@code GetParentQuestVideoKeyReq}
@@ -82,10 +82,10 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
               emu.grasscutter.net.proto.GetParentQuestVideoKeyReqOuterClass.GetParentQuestVideoKeyReq.class, emu.grasscutter.net.proto.GetParentQuestVideoKeyReqOuterClass.GetParentQuestVideoKeyReq.Builder.class);
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 2;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 3;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 2;</code>
+     * <code>uint32 parent_quest_id = 3;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
@@ -108,7 +108,7 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (parentQuestId_ != 0) {
-        output.writeUInt32(2, parentQuestId_);
+        output.writeUInt32(3, parentQuestId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -116,7 +116,7 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
       int size = 0;
       if (parentQuestId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, parentQuestId_);
+          .computeUInt32Size(3, parentQuestId_);
       }
       return size;
     }
@@ -256,7 +256,7 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
     }
     /**
      * <pre>
-     * 7.2 LHOHHGOFGOL, CmdID 2974. See docs/parent-quest-video-keys-7.2.md.
+     * CmdId: 24281
      * </pre>
      *
      * Protobuf type {@code GetParentQuestVideoKeyReq}
@@ -370,11 +370,11 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 24: {
                 parentQuestId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -394,7 +394,7 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
 
       private int parentQuestId_ ;
       /**
-       * <code>uint32 parent_quest_id = 2;</code>
+       * <code>uint32 parent_quest_id = 3;</code>
        * @return The parentQuestId.
        */
       @java.lang.Override
@@ -402,7 +402,7 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
         return parentQuestId_;
       }
       /**
-       * <code>uint32 parent_quest_id = 2;</code>
+       * <code>uint32 parent_quest_id = 3;</code>
        * @param value The parentQuestId to set.
        * @return This builder for chaining.
        */
@@ -414,7 +414,7 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 parent_quest_id = 2;</code>
+       * <code>uint32 parent_quest_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearParentQuestId() {
@@ -491,7 +491,7 @@ public final class GetParentQuestVideoKeyReqOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037GetParentQuestVideoKeyReq.proto\"4\n\031Get" +
       "ParentQuestVideoKeyReq\022\027\n\017parent_quest_i" +
-      "d\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "d\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

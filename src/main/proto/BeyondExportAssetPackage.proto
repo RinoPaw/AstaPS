@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondExportAsset.proto";
+
+message BeyondExportAssetPackage {
+  repeated BeyondExportAsset main_asset_list = 1;
+  repeated BeyondExportAsset dependency_asset_list = 2;
+  string export_identifier = 3;
+  int32 IKIHJPMEAHO = 4;
+  string script_version = 5;
+}

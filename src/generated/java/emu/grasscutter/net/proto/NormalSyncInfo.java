@@ -31,19 +31,19 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
-     * @return Whether the bFKACDGIBAI field is set.
+     * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
+     * @return Whether the kFDOOGEPMIA field is set.
      */
-    boolean hasBFKACDGIBAI();
+    boolean hasKFDOOGEPMIA();
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
-     * @return The bFKACDGIBAI.
+     * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
+     * @return The kFDOOGEPMIA.
      */
-    emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF getBFKACDGIBAI();
+    emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO getKFDOOGEPMIA();
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+     * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
      */
-    emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder getBFKACDGIBAIOrBuilder();
+    emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEOOrBuilder getKFDOOGEPMIAOrBuilder();
   }
   /**
    * Protobuf type {@code _NormalSyncInfo}
@@ -88,30 +88,30 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int BFKACDGIBAI_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF bFKACDGIBAI_;
+    public static final int KFDOOGEPMIA_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO kFDOOGEPMIA_;
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
-     * @return Whether the bFKACDGIBAI field is set.
+     * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
+     * @return Whether the kFDOOGEPMIA field is set.
      */
     @java.lang.Override
-    public boolean hasBFKACDGIBAI() {
+    public boolean hasKFDOOGEPMIA() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
-     * @return The bFKACDGIBAI.
+     * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
+     * @return The kFDOOGEPMIA.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF getBFKACDGIBAI() {
-      return bFKACDGIBAI_ == null ? emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.getDefaultInstance() : bFKACDGIBAI_;
+    public emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO getKFDOOGEPMIA() {
+      return kFDOOGEPMIA_ == null ? emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.getDefaultInstance() : kFDOOGEPMIA_;
     }
     /**
-     * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+     * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder getBFKACDGIBAIOrBuilder() {
-      return bFKACDGIBAI_ == null ? emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.getDefaultInstance() : bFKACDGIBAI_;
+    public emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEOOrBuilder getKFDOOGEPMIAOrBuilder() {
+      return kFDOOGEPMIA_ == null ? emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.getDefaultInstance() : kFDOOGEPMIA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -129,7 +129,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getBFKACDGIBAI());
+        output.writeMessage(1, getKFDOOGEPMIA());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getBFKACDGIBAI());
+          .computeMessageSize(1, getKFDOOGEPMIA());
       }
       return size;
     }
@@ -163,10 +163,10 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo other = (emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo) obj;
 
-      if (hasBFKACDGIBAI() != other.hasBFKACDGIBAI()) return false;
-      if (hasBFKACDGIBAI()) {
-        if (!getBFKACDGIBAI()
-            .equals(other.getBFKACDGIBAI())) return false;
+      if (hasKFDOOGEPMIA() != other.hasKFDOOGEPMIA()) return false;
+      if (hasKFDOOGEPMIA()) {
+        if (!getKFDOOGEPMIA()
+            .equals(other.getKFDOOGEPMIA())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -179,9 +179,9 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasBFKACDGIBAI()) {
-        hash = (37 * hash) + BFKACDGIBAI_FIELD_NUMBER;
-        hash = (53 * hash) + getBFKACDGIBAI().hashCode();
+      if (hasKFDOOGEPMIA()) {
+        hash = (37 * hash) + KFDOOGEPMIA_FIELD_NUMBER;
+        hash = (53 * hash) + getKFDOOGEPMIA().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -313,17 +313,17 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetBFKACDGIBAIFieldBuilder();
+          internalGetKFDOOGEPMIAFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bFKACDGIBAI_ = null;
-        if (bFKACDGIBAIBuilder_ != null) {
-          bFKACDGIBAIBuilder_.dispose();
-          bFKACDGIBAIBuilder_ = null;
+        kFDOOGEPMIA_ = null;
+        if (kFDOOGEPMIABuilder_ != null) {
+          kFDOOGEPMIABuilder_.dispose();
+          kFDOOGEPMIABuilder_ = null;
         }
         return this;
       }
@@ -360,9 +360,9 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bFKACDGIBAI_ = bFKACDGIBAIBuilder_ == null
-              ? bFKACDGIBAI_
-              : bFKACDGIBAIBuilder_.build();
+          result.kFDOOGEPMIA_ = kFDOOGEPMIABuilder_ == null
+              ? kFDOOGEPMIA_
+              : kFDOOGEPMIABuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
@@ -380,8 +380,8 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo other) {
         if (other == emu.grasscutter.net.proto.NormalSyncInfo._NormalSyncInfo.getDefaultInstance()) return this;
-        if (other.hasBFKACDGIBAI()) {
-          mergeBFKACDGIBAI(other.getBFKACDGIBAI());
+        if (other.hasKFDOOGEPMIA()) {
+          mergeKFDOOGEPMIA(other.getKFDOOGEPMIA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -407,13 +407,13 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 10: {
                 input.readMessage(
-                    internalGetBFKACDGIBAIFieldBuilder().getBuilder(),
+                    internalGetKFDOOGEPMIAFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -431,123 +431,123 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF bFKACDGIBAI_;
+      private emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO kFDOOGEPMIA_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder> bFKACDGIBAIBuilder_;
+          emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO, emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.Builder, emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEOOrBuilder> kFDOOGEPMIABuilder_;
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
-       * @return Whether the bFKACDGIBAI field is set.
+       * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
+       * @return Whether the kFDOOGEPMIA field is set.
        */
-      public boolean hasBFKACDGIBAI() {
+      public boolean hasKFDOOGEPMIA() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
-       * @return The bFKACDGIBAI.
+       * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
+       * @return The kFDOOGEPMIA.
        */
-      public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF getBFKACDGIBAI() {
-        if (bFKACDGIBAIBuilder_ == null) {
-          return bFKACDGIBAI_ == null ? emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.getDefaultInstance() : bFKACDGIBAI_;
+      public emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO getKFDOOGEPMIA() {
+        if (kFDOOGEPMIABuilder_ == null) {
+          return kFDOOGEPMIA_ == null ? emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.getDefaultInstance() : kFDOOGEPMIA_;
         } else {
-          return bFKACDGIBAIBuilder_.getMessage();
+          return kFDOOGEPMIABuilder_.getMessage();
         }
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
        */
-      public Builder setBFKACDGIBAI(emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF value) {
-        if (bFKACDGIBAIBuilder_ == null) {
+      public Builder setKFDOOGEPMIA(emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO value) {
+        if (kFDOOGEPMIABuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          bFKACDGIBAI_ = value;
+          kFDOOGEPMIA_ = value;
         } else {
-          bFKACDGIBAIBuilder_.setMessage(value);
+          kFDOOGEPMIABuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
        */
-      public Builder setBFKACDGIBAI(
-          emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder builderForValue) {
-        if (bFKACDGIBAIBuilder_ == null) {
-          bFKACDGIBAI_ = builderForValue.build();
+      public Builder setKFDOOGEPMIA(
+          emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.Builder builderForValue) {
+        if (kFDOOGEPMIABuilder_ == null) {
+          kFDOOGEPMIA_ = builderForValue.build();
         } else {
-          bFKACDGIBAIBuilder_.setMessage(builderForValue.build());
+          kFDOOGEPMIABuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
        */
-      public Builder mergeBFKACDGIBAI(emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF value) {
-        if (bFKACDGIBAIBuilder_ == null) {
+      public Builder mergeKFDOOGEPMIA(emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO value) {
+        if (kFDOOGEPMIABuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            bFKACDGIBAI_ != null &&
-            bFKACDGIBAI_ != emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.getDefaultInstance()) {
-            getBFKACDGIBAIBuilder().mergeFrom(value);
+            kFDOOGEPMIA_ != null &&
+            kFDOOGEPMIA_ != emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.getDefaultInstance()) {
+            getKFDOOGEPMIABuilder().mergeFrom(value);
           } else {
-            bFKACDGIBAI_ = value;
+            kFDOOGEPMIA_ = value;
           }
         } else {
-          bFKACDGIBAIBuilder_.mergeFrom(value);
+          kFDOOGEPMIABuilder_.mergeFrom(value);
         }
-        if (bFKACDGIBAI_ != null) {
+        if (kFDOOGEPMIA_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
        */
-      public Builder clearBFKACDGIBAI() {
+      public Builder clearKFDOOGEPMIA() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        bFKACDGIBAI_ = null;
-        if (bFKACDGIBAIBuilder_ != null) {
-          bFKACDGIBAIBuilder_.dispose();
-          bFKACDGIBAIBuilder_ = null;
+        kFDOOGEPMIA_ = null;
+        if (kFDOOGEPMIABuilder_ != null) {
+          kFDOOGEPMIABuilder_.dispose();
+          kFDOOGEPMIABuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
        */
-      public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder getBFKACDGIBAIBuilder() {
+      public emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.Builder getKFDOOGEPMIABuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetBFKACDGIBAIFieldBuilder().getBuilder();
+        return internalGetKFDOOGEPMIAFieldBuilder().getBuilder();
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
        */
-      public emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder getBFKACDGIBAIOrBuilder() {
-        if (bFKACDGIBAIBuilder_ != null) {
-          return bFKACDGIBAIBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEOOrBuilder getKFDOOGEPMIAOrBuilder() {
+        if (kFDOOGEPMIABuilder_ != null) {
+          return kFDOOGEPMIABuilder_.getMessageOrBuilder();
         } else {
-          return bFKACDGIBAI_ == null ?
-              emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.getDefaultInstance() : bFKACDGIBAI_;
+          return kFDOOGEPMIA_ == null ?
+              emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.getDefaultInstance() : kFDOOGEPMIA_;
         }
       }
       /**
-       * <code>.IHPAJHCDDIF BFKACDGIBAI = 20000;</code>
+       * <code>.HBBGBFKLJEO KFDOOGEPMIA = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder> 
-          internalGetBFKACDGIBAIFieldBuilder() {
-        if (bFKACDGIBAIBuilder_ == null) {
-          bFKACDGIBAIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIF.Builder, emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.IHPAJHCDDIFOrBuilder>(
-                  getBFKACDGIBAI(),
+          emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO, emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.Builder, emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEOOrBuilder> 
+          internalGetKFDOOGEPMIAFieldBuilder() {
+        if (kFDOOGEPMIABuilder_ == null) {
+          kFDOOGEPMIABuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO, emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEO.Builder, emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.HBBGBFKLJEOOrBuilder>(
+                  getKFDOOGEPMIA(),
                   getParentForChildren(),
                   isClean());
-          bFKACDGIBAI_ = null;
+          kFDOOGEPMIA_ = null;
         }
-        return bFKACDGIBAIBuilder_;
+        return kFDOOGEPMIABuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_NormalSyncInfo)
@@ -615,24 +615,24 @@ public final class NormalSyncInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\025_NormalSyncInfo.proto\032\021IHPAJHCDDIF.pro" +
-      "to\"6\n\017_NormalSyncInfo\022#\n\013BFKACDGIBAI\030\240\234\001" +
-      " \001(\0132\014.IHPAJHCDDIFB\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "\n\025_NormalSyncInfo.proto\032\021HBBGBFKLJEO.pro" +
+      "to\"4\n\017_NormalSyncInfo\022!\n\013KFDOOGEPMIA\030\001 \001" +
+      "(\0132\014.HBBGBFKLJEOB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.getDescriptor(),
         });
     internal_static__NormalSyncInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__NormalSyncInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__NormalSyncInfo_descriptor,
-        new java.lang.String[] { "BFKACDGIBAI", });
+        new java.lang.String[] { "KFDOOGEPMIA", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.IHPAJHCDDIFOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.HBBGBFKLJEOOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

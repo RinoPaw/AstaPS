@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "AbilityInvokeEntry.proto";
 
+// CmdId: 6247
 message AbilityInvocationsNotify {
-  repeated AbilityInvokeEntry invokes = 14;
+  repeated AbilityInvokeEntry invokes = 12;
 }

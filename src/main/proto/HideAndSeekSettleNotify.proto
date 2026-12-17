@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ExhibitionDisplayInfo.proto";
+import "HideAndSeekSettleInfo.proto";
+
+message HideAndSeekSettleNotify {
+  enum SettleReason {
+    SettleReason_TIME_OUT = 0;
+    SettleReason_SETTLE_PLAY_END = 1;
+    SettleReason_SETTLE_PLAYER_QUIT = 2;
+  }
+  uint32 play_index = 1;
+  uint32 stage_type = 2;
+  uint32 cost_time = 3;
+  repeated uint32 winner_list = 4;
+  HideAndSeekSettleNotify.SettleReason reason = 5;
+  repeated ExhibitionDisplayInfo score_list = 6;
+  repeated HideAndSeekSettleInfo settle_info_list = 7;
+  bool is_record_score = 8;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FriendBrief.proto";
+
+// CmdId: 21305
+message GetPlayerBlacklistRsp {
+  repeated FriendBrief friend_brief_list = 8;
+  int32 retcode = 10;
+}

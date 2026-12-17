@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _SettleReason {
+  _SettleReason_TIME_OUT = 0;
+  _SettleReason_SETTLE_PLAY_END = 1;
+  _SettleReason_SETTLE_PLAYER_QUIT = 2;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "VintageHuntingFirstStageInfo.proto";
+import "VintageHuntingSecondStageInfo.proto";
+import "VintageHuntingThirdStageInfo.proto";
+
+message SceneGalleryVintageHuntingInfo {
+  uint32 stage_id = 1;
+  oneof detail {
+    VintageHuntingFirstStageInfo first_stage_info = 10;
+    VintageHuntingSecondStageInfo second_stage_info = 11;
+    VintageHuntingThirdStageInfo third_stage_info = 12;
+  }
+}

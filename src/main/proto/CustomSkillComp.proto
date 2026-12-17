@@ -2,10 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "BACMNHCJNEM.proto";
+import "ABECDLMHKEK.proto";
 
 message CustomSkillComp {
-  repeated BACMNHCJNEM ADBGKEMOLNJ = 2;
-  repeated int32 JJMIKFGBIOM = 3;
-  repeated BACMNHCJNEM IPLOPAOAFLI = 1;
+  repeated ABECDLMHKEK DALCHAEGJOD = 1;
+  repeated ABECDLMHKEK INBLPMLCLLN = 2;
+  repeated int32 ANKDPKDIOPM = 3;
 }

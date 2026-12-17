@@ -31,14 +31,14 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 profile_picture_id = 3;</code>
+     * <code>uint32 profile_picture_id = 9;</code>
      * @return The profilePictureId.
      */
     int getProfilePictureId();
   }
   /**
    * <pre>
-   * 7.2 FKCONDDAJAE, sent from the portrait dialog's Use button.
+   * CmdId: 6541
    * </pre>
    *
    * Protobuf type {@code SetPlayerHeadImageReq}
@@ -82,10 +82,10 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.SetPlayerHeadImageReqOuterClass.SetPlayerHeadImageReq.class, emu.grasscutter.net.proto.SetPlayerHeadImageReqOuterClass.SetPlayerHeadImageReq.Builder.class);
     }
 
-    public static final int PROFILE_PICTURE_ID_FIELD_NUMBER = 3;
+    public static final int PROFILE_PICTURE_ID_FIELD_NUMBER = 9;
     private int profilePictureId_ = 0;
     /**
-     * <code>uint32 profile_picture_id = 3;</code>
+     * <code>uint32 profile_picture_id = 9;</code>
      * @return The profilePictureId.
      */
     @java.lang.Override
@@ -108,7 +108,7 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (profilePictureId_ != 0) {
-        output.writeUInt32(3, profilePictureId_);
+        output.writeUInt32(9, profilePictureId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -116,7 +116,7 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
       int size = 0;
       if (profilePictureId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, profilePictureId_);
+          .computeUInt32Size(9, profilePictureId_);
       }
       return size;
     }
@@ -256,7 +256,7 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
     }
     /**
      * <pre>
-     * 7.2 FKCONDDAJAE, sent from the portrait dialog's Use button.
+     * CmdId: 6541
      * </pre>
      *
      * Protobuf type {@code SetPlayerHeadImageReq}
@@ -370,11 +370,11 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 72: {
                 profilePictureId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -394,7 +394,7 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
 
       private int profilePictureId_ ;
       /**
-       * <code>uint32 profile_picture_id = 3;</code>
+       * <code>uint32 profile_picture_id = 9;</code>
        * @return The profilePictureId.
        */
       @java.lang.Override
@@ -402,7 +402,7 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
         return profilePictureId_;
       }
       /**
-       * <code>uint32 profile_picture_id = 3;</code>
+       * <code>uint32 profile_picture_id = 9;</code>
        * @param value The profilePictureId to set.
        * @return This builder for chaining.
        */
@@ -414,7 +414,7 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 profile_picture_id = 3;</code>
+       * <code>uint32 profile_picture_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearProfilePictureId() {
@@ -490,7 +490,7 @@ public final class SetPlayerHeadImageReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033SetPlayerHeadImageReq.proto\"3\n\025SetPlay" +
-      "erHeadImageReq\022\032\n\022profile_picture_id\030\003 \001" +
+      "erHeadImageReq\022\032\n\022profile_picture_id\030\t \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

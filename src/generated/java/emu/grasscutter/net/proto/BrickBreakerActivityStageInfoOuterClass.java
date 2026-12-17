@@ -37,16 +37,16 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
     int getStageId();
 
     /**
-     * <code>bool KEJPBFGPNLE = 20000;</code>
-     * @return The kEJPBFGPNLE.
+     * <code>bool BHLFEEANAME = 2;</code>
+     * @return The bHLFEEANAME.
      */
-    boolean getKEJPBFGPNLE();
+    boolean getBHLFEEANAME();
 
     /**
-     * <code>bool HLENJPJHOHL = 20001;</code>
-     * @return The hLENJPJHOHL.
+     * <code>bool JGEBHPFBLJN = 3;</code>
+     * @return The jGEBHPFBLJN.
      */
-    boolean getHLENJPJHOHL();
+    boolean getJGEBHPFBLJN();
   }
   /**
    * Protobuf type {@code BrickBreakerActivityStageInfo}
@@ -101,26 +101,26 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
       return stageId_;
     }
 
-    public static final int KEJPBFGPNLE_FIELD_NUMBER = 20000;
-    private boolean kEJPBFGPNLE_ = false;
+    public static final int BHLFEEANAME_FIELD_NUMBER = 2;
+    private boolean bHLFEEANAME_ = false;
     /**
-     * <code>bool KEJPBFGPNLE = 20000;</code>
-     * @return The kEJPBFGPNLE.
+     * <code>bool BHLFEEANAME = 2;</code>
+     * @return The bHLFEEANAME.
      */
     @java.lang.Override
-    public boolean getKEJPBFGPNLE() {
-      return kEJPBFGPNLE_;
+    public boolean getBHLFEEANAME() {
+      return bHLFEEANAME_;
     }
 
-    public static final int HLENJPJHOHL_FIELD_NUMBER = 20001;
-    private boolean hLENJPJHOHL_ = false;
+    public static final int JGEBHPFBLJN_FIELD_NUMBER = 3;
+    private boolean jGEBHPFBLJN_ = false;
     /**
-     * <code>bool HLENJPJHOHL = 20001;</code>
-     * @return The hLENJPJHOHL.
+     * <code>bool JGEBHPFBLJN = 3;</code>
+     * @return The jGEBHPFBLJN.
      */
     @java.lang.Override
-    public boolean getHLENJPJHOHL() {
-      return hLENJPJHOHL_;
+    public boolean getJGEBHPFBLJN() {
+      return jGEBHPFBLJN_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -140,11 +140,11 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
       if (stageId_ != 0) {
         output.writeUInt32(1, stageId_);
       }
-      if (kEJPBFGPNLE_ != false) {
-        output.writeBool(20000, kEJPBFGPNLE_);
+      if (bHLFEEANAME_ != false) {
+        output.writeBool(2, bHLFEEANAME_);
       }
-      if (hLENJPJHOHL_ != false) {
-        output.writeBool(20001, hLENJPJHOHL_);
+      if (jGEBHPFBLJN_ != false) {
+        output.writeBool(3, jGEBHPFBLJN_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -154,13 +154,13 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, stageId_);
       }
-      if (kEJPBFGPNLE_ != false) {
+      if (bHLFEEANAME_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, kEJPBFGPNLE_);
+          .computeBoolSize(2, bHLFEEANAME_);
       }
-      if (hLENJPJHOHL_ != false) {
+      if (jGEBHPFBLJN_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, hLENJPJHOHL_);
+          .computeBoolSize(3, jGEBHPFBLJN_);
       }
       return size;
     }
@@ -188,10 +188,10 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
 
       if (getStageId()
           != other.getStageId()) return false;
-      if (getKEJPBFGPNLE()
-          != other.getKEJPBFGPNLE()) return false;
-      if (getHLENJPJHOHL()
-          != other.getHLENJPJHOHL()) return false;
+      if (getBHLFEEANAME()
+          != other.getBHLFEEANAME()) return false;
+      if (getJGEBHPFBLJN()
+          != other.getJGEBHPFBLJN()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
-      hash = (37 * hash) + KEJPBFGPNLE_FIELD_NUMBER;
+      hash = (37 * hash) + BHLFEEANAME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getKEJPBFGPNLE());
-      hash = (37 * hash) + HLENJPJHOHL_FIELD_NUMBER;
+          getBHLFEEANAME());
+      hash = (37 * hash) + JGEBHPFBLJN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getHLENJPJHOHL());
+          getJGEBHPFBLJN());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -343,8 +343,8 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
         super.clear();
         bitField0_ = 0;
         stageId_ = 0;
-        kEJPBFGPNLE_ = false;
-        hLENJPJHOHL_ = false;
+        bHLFEEANAME_ = false;
+        jGEBHPFBLJN_ = false;
         return this;
       }
 
@@ -382,10 +382,10 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
           result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.kEJPBFGPNLE_ = kEJPBFGPNLE_;
+          result.bHLFEEANAME_ = bHLFEEANAME_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.hLENJPJHOHL_ = hLENJPJHOHL_;
+          result.jGEBHPFBLJN_ = jGEBHPFBLJN_;
         }
       }
 
@@ -404,11 +404,11 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
-        if (other.getKEJPBFGPNLE() != false) {
-          setKEJPBFGPNLE(other.getKEJPBFGPNLE());
+        if (other.getBHLFEEANAME() != false) {
+          setBHLFEEANAME(other.getBHLFEEANAME());
         }
-        if (other.getHLENJPJHOHL() != false) {
-          setHLENJPJHOHL(other.getHLENJPJHOHL());
+        if (other.getJGEBHPFBLJN() != false) {
+          setJGEBHPFBLJN(other.getJGEBHPFBLJN());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -439,16 +439,16 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 160000: {
-                kEJPBFGPNLE_ = input.readBool();
+              case 16: {
+                bHLFEEANAME_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
-              case 160008: {
-                hLENJPJHOHL_ = input.readBool();
+              } // case 16
+              case 24: {
+                jGEBHPFBLJN_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -498,66 +498,66 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
         return this;
       }
 
-      private boolean kEJPBFGPNLE_ ;
+      private boolean bHLFEEANAME_ ;
       /**
-       * <code>bool KEJPBFGPNLE = 20000;</code>
-       * @return The kEJPBFGPNLE.
+       * <code>bool BHLFEEANAME = 2;</code>
+       * @return The bHLFEEANAME.
        */
       @java.lang.Override
-      public boolean getKEJPBFGPNLE() {
-        return kEJPBFGPNLE_;
+      public boolean getBHLFEEANAME() {
+        return bHLFEEANAME_;
       }
       /**
-       * <code>bool KEJPBFGPNLE = 20000;</code>
-       * @param value The kEJPBFGPNLE to set.
+       * <code>bool BHLFEEANAME = 2;</code>
+       * @param value The bHLFEEANAME to set.
        * @return This builder for chaining.
        */
-      public Builder setKEJPBFGPNLE(boolean value) {
+      public Builder setBHLFEEANAME(boolean value) {
 
-        kEJPBFGPNLE_ = value;
+        bHLFEEANAME_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool KEJPBFGPNLE = 20000;</code>
+       * <code>bool BHLFEEANAME = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKEJPBFGPNLE() {
+      public Builder clearBHLFEEANAME() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        kEJPBFGPNLE_ = false;
+        bHLFEEANAME_ = false;
         onChanged();
         return this;
       }
 
-      private boolean hLENJPJHOHL_ ;
+      private boolean jGEBHPFBLJN_ ;
       /**
-       * <code>bool HLENJPJHOHL = 20001;</code>
-       * @return The hLENJPJHOHL.
+       * <code>bool JGEBHPFBLJN = 3;</code>
+       * @return The jGEBHPFBLJN.
        */
       @java.lang.Override
-      public boolean getHLENJPJHOHL() {
-        return hLENJPJHOHL_;
+      public boolean getJGEBHPFBLJN() {
+        return jGEBHPFBLJN_;
       }
       /**
-       * <code>bool HLENJPJHOHL = 20001;</code>
-       * @param value The hLENJPJHOHL to set.
+       * <code>bool JGEBHPFBLJN = 3;</code>
+       * @param value The jGEBHPFBLJN to set.
        * @return This builder for chaining.
        */
-      public Builder setHLENJPJHOHL(boolean value) {
+      public Builder setJGEBHPFBLJN(boolean value) {
 
-        hLENJPJHOHL_ = value;
+        jGEBHPFBLJN_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>bool HLENJPJHOHL = 20001;</code>
+       * <code>bool JGEBHPFBLJN = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHLENJPJHOHL() {
+      public Builder clearJGEBHPFBLJN() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        hLENJPJHOHL_ = false;
+        jGEBHPFBLJN_ = false;
         onChanged();
         return this;
       }
@@ -627,11 +627,11 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n#BrickBreakerActivityStageInfo.proto\"_\n" +
+      "\n#BrickBreakerActivityStageInfo.proto\"[\n" +
       "\035BrickBreakerActivityStageInfo\022\020\n\010stage_" +
-      "id\030\001 \001(\r\022\025\n\013KEJPBFGPNLE\030\240\234\001 \001(\010\022\025\n\013HLENJ" +
-      "PJHOHL\030\241\234\001 \001(\010B\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "id\030\001 \001(\r\022\023\n\013BHLFEEANAME\030\002 \001(\010\022\023\n\013JGEBHPF" +
+      "BLJN\030\003 \001(\010B\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -642,7 +642,7 @@ public final class BrickBreakerActivityStageInfoOuterClass extends com.google.pr
     internal_static_BrickBreakerActivityStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BrickBreakerActivityStageInfo_descriptor,
-        new java.lang.String[] { "StageId", "KEJPBFGPNLE", "HLENJPJHOHL", });
+        new java.lang.String[] { "StageId", "BHLFEEANAME", "JGEBHPFBLJN", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

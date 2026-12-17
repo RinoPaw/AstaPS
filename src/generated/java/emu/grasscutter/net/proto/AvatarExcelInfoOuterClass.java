@@ -31,10 +31,10 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 controller_path_hash = 3;</code>
-     * @return The controllerPathHash.
+     * <code>uint64 prefab_path_hash = 1;</code>
+     * @return The prefabPathHash.
      */
-    long getControllerPathHash();
+    long getPrefabPathHash();
 
     /**
      * <code>uint64 prefab_path_remote_hash = 2;</code>
@@ -43,10 +43,10 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
     long getPrefabPathRemoteHash();
 
     /**
-     * <code>uint64 combat_config_hash = 5;</code>
-     * @return The combatConfigHash.
+     * <code>uint64 controller_path_hash = 3;</code>
+     * @return The controllerPathHash.
      */
-    long getCombatConfigHash();
+    long getControllerPathHash();
 
     /**
      * <code>uint64 controller_path_remote_hash = 4;</code>
@@ -55,10 +55,10 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
     long getControllerPathRemoteHash();
 
     /**
-     * <code>uint64 prefab_path_hash = 1;</code>
-     * @return The prefabPathHash.
+     * <code>uint64 combat_config_hash = 5;</code>
+     * @return The combatConfigHash.
      */
-    long getPrefabPathHash();
+    long getCombatConfigHash();
   }
   /**
    * Protobuf type {@code AvatarExcelInfo}
@@ -102,15 +102,15 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo.class, emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo.Builder.class);
     }
 
-    public static final int CONTROLLER_PATH_HASH_FIELD_NUMBER = 3;
-    private long controllerPathHash_ = 0L;
+    public static final int PREFAB_PATH_HASH_FIELD_NUMBER = 1;
+    private long prefabPathHash_ = 0L;
     /**
-     * <code>uint64 controller_path_hash = 3;</code>
-     * @return The controllerPathHash.
+     * <code>uint64 prefab_path_hash = 1;</code>
+     * @return The prefabPathHash.
      */
     @java.lang.Override
-    public long getControllerPathHash() {
-      return controllerPathHash_;
+    public long getPrefabPathHash() {
+      return prefabPathHash_;
     }
 
     public static final int PREFAB_PATH_REMOTE_HASH_FIELD_NUMBER = 2;
@@ -124,15 +124,15 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
       return prefabPathRemoteHash_;
     }
 
-    public static final int COMBAT_CONFIG_HASH_FIELD_NUMBER = 5;
-    private long combatConfigHash_ = 0L;
+    public static final int CONTROLLER_PATH_HASH_FIELD_NUMBER = 3;
+    private long controllerPathHash_ = 0L;
     /**
-     * <code>uint64 combat_config_hash = 5;</code>
-     * @return The combatConfigHash.
+     * <code>uint64 controller_path_hash = 3;</code>
+     * @return The controllerPathHash.
      */
     @java.lang.Override
-    public long getCombatConfigHash() {
-      return combatConfigHash_;
+    public long getControllerPathHash() {
+      return controllerPathHash_;
     }
 
     public static final int CONTROLLER_PATH_REMOTE_HASH_FIELD_NUMBER = 4;
@@ -146,15 +146,15 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
       return controllerPathRemoteHash_;
     }
 
-    public static final int PREFAB_PATH_HASH_FIELD_NUMBER = 1;
-    private long prefabPathHash_ = 0L;
+    public static final int COMBAT_CONFIG_HASH_FIELD_NUMBER = 5;
+    private long combatConfigHash_ = 0L;
     /**
-     * <code>uint64 prefab_path_hash = 1;</code>
-     * @return The prefabPathHash.
+     * <code>uint64 combat_config_hash = 5;</code>
+     * @return The combatConfigHash.
      */
     @java.lang.Override
-    public long getPrefabPathHash() {
-      return prefabPathHash_;
+    public long getCombatConfigHash() {
+      return combatConfigHash_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -234,16 +234,16 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo other = (emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo) obj;
 
-      if (getControllerPathHash()
-          != other.getControllerPathHash()) return false;
-      if (getPrefabPathRemoteHash()
-          != other.getPrefabPathRemoteHash()) return false;
-      if (getCombatConfigHash()
-          != other.getCombatConfigHash()) return false;
-      if (getControllerPathRemoteHash()
-          != other.getControllerPathRemoteHash()) return false;
       if (getPrefabPathHash()
           != other.getPrefabPathHash()) return false;
+      if (getPrefabPathRemoteHash()
+          != other.getPrefabPathRemoteHash()) return false;
+      if (getControllerPathHash()
+          != other.getControllerPathHash()) return false;
+      if (getControllerPathRemoteHash()
+          != other.getControllerPathRemoteHash()) return false;
+      if (getCombatConfigHash()
+          != other.getCombatConfigHash()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,21 +255,21 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CONTROLLER_PATH_HASH_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getControllerPathHash());
-      hash = (37 * hash) + PREFAB_PATH_REMOTE_HASH_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getPrefabPathRemoteHash());
-      hash = (37 * hash) + COMBAT_CONFIG_HASH_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getCombatConfigHash());
-      hash = (37 * hash) + CONTROLLER_PATH_REMOTE_HASH_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getControllerPathRemoteHash());
       hash = (37 * hash) + PREFAB_PATH_HASH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getPrefabPathHash());
+      hash = (37 * hash) + PREFAB_PATH_REMOTE_HASH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getPrefabPathRemoteHash());
+      hash = (37 * hash) + CONTROLLER_PATH_HASH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getControllerPathHash());
+      hash = (37 * hash) + CONTROLLER_PATH_REMOTE_HASH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getControllerPathRemoteHash());
+      hash = (37 * hash) + COMBAT_CONFIG_HASH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getCombatConfigHash());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -401,11 +401,11 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        controllerPathHash_ = 0L;
-        prefabPathRemoteHash_ = 0L;
-        combatConfigHash_ = 0L;
-        controllerPathRemoteHash_ = 0L;
         prefabPathHash_ = 0L;
+        prefabPathRemoteHash_ = 0L;
+        controllerPathHash_ = 0L;
+        controllerPathRemoteHash_ = 0L;
+        combatConfigHash_ = 0L;
         return this;
       }
 
@@ -440,19 +440,19 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.controllerPathHash_ = controllerPathHash_;
+          result.prefabPathHash_ = prefabPathHash_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.prefabPathRemoteHash_ = prefabPathRemoteHash_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.combatConfigHash_ = combatConfigHash_;
+          result.controllerPathHash_ = controllerPathHash_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.controllerPathRemoteHash_ = controllerPathRemoteHash_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.prefabPathHash_ = prefabPathHash_;
+          result.combatConfigHash_ = combatConfigHash_;
         }
       }
 
@@ -468,20 +468,20 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo other) {
         if (other == emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo.getDefaultInstance()) return this;
-        if (other.getControllerPathHash() != 0L) {
-          setControllerPathHash(other.getControllerPathHash());
+        if (other.getPrefabPathHash() != 0L) {
+          setPrefabPathHash(other.getPrefabPathHash());
         }
         if (other.getPrefabPathRemoteHash() != 0L) {
           setPrefabPathRemoteHash(other.getPrefabPathRemoteHash());
         }
-        if (other.getCombatConfigHash() != 0L) {
-          setCombatConfigHash(other.getCombatConfigHash());
+        if (other.getControllerPathHash() != 0L) {
+          setControllerPathHash(other.getControllerPathHash());
         }
         if (other.getControllerPathRemoteHash() != 0L) {
           setControllerPathRemoteHash(other.getControllerPathRemoteHash());
         }
-        if (other.getPrefabPathHash() != 0L) {
-          setPrefabPathHash(other.getPrefabPathHash());
+        if (other.getCombatConfigHash() != 0L) {
+          setCombatConfigHash(other.getCombatConfigHash());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -509,7 +509,7 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
                 break;
               case 8: {
                 prefabPathHash_ = input.readUInt64();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -519,7 +519,7 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
               } // case 16
               case 24: {
                 controllerPathHash_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
@@ -529,7 +529,7 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
               } // case 32
               case 40: {
                 combatConfigHash_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -549,34 +549,34 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private long controllerPathHash_ ;
+      private long prefabPathHash_ ;
       /**
-       * <code>uint64 controller_path_hash = 3;</code>
-       * @return The controllerPathHash.
+       * <code>uint64 prefab_path_hash = 1;</code>
+       * @return The prefabPathHash.
        */
       @java.lang.Override
-      public long getControllerPathHash() {
-        return controllerPathHash_;
+      public long getPrefabPathHash() {
+        return prefabPathHash_;
       }
       /**
-       * <code>uint64 controller_path_hash = 3;</code>
-       * @param value The controllerPathHash to set.
+       * <code>uint64 prefab_path_hash = 1;</code>
+       * @param value The prefabPathHash to set.
        * @return This builder for chaining.
        */
-      public Builder setControllerPathHash(long value) {
+      public Builder setPrefabPathHash(long value) {
 
-        controllerPathHash_ = value;
+        prefabPathHash_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 controller_path_hash = 3;</code>
+       * <code>uint64 prefab_path_hash = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearControllerPathHash() {
+      public Builder clearPrefabPathHash() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        controllerPathHash_ = 0L;
+        prefabPathHash_ = 0L;
         onChanged();
         return this;
       }
@@ -613,34 +613,34 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private long combatConfigHash_ ;
+      private long controllerPathHash_ ;
       /**
-       * <code>uint64 combat_config_hash = 5;</code>
-       * @return The combatConfigHash.
+       * <code>uint64 controller_path_hash = 3;</code>
+       * @return The controllerPathHash.
        */
       @java.lang.Override
-      public long getCombatConfigHash() {
-        return combatConfigHash_;
+      public long getControllerPathHash() {
+        return controllerPathHash_;
       }
       /**
-       * <code>uint64 combat_config_hash = 5;</code>
-       * @param value The combatConfigHash to set.
+       * <code>uint64 controller_path_hash = 3;</code>
+       * @param value The controllerPathHash to set.
        * @return This builder for chaining.
        */
-      public Builder setCombatConfigHash(long value) {
+      public Builder setControllerPathHash(long value) {
 
-        combatConfigHash_ = value;
+        controllerPathHash_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 combat_config_hash = 5;</code>
+       * <code>uint64 controller_path_hash = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCombatConfigHash() {
+      public Builder clearControllerPathHash() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        combatConfigHash_ = 0L;
+        controllerPathHash_ = 0L;
         onChanged();
         return this;
       }
@@ -677,34 +677,34 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private long prefabPathHash_ ;
+      private long combatConfigHash_ ;
       /**
-       * <code>uint64 prefab_path_hash = 1;</code>
-       * @return The prefabPathHash.
+       * <code>uint64 combat_config_hash = 5;</code>
+       * @return The combatConfigHash.
        */
       @java.lang.Override
-      public long getPrefabPathHash() {
-        return prefabPathHash_;
+      public long getCombatConfigHash() {
+        return combatConfigHash_;
       }
       /**
-       * <code>uint64 prefab_path_hash = 1;</code>
-       * @param value The prefabPathHash to set.
+       * <code>uint64 combat_config_hash = 5;</code>
+       * @param value The combatConfigHash to set.
        * @return This builder for chaining.
        */
-      public Builder setPrefabPathHash(long value) {
+      public Builder setCombatConfigHash(long value) {
 
-        prefabPathHash_ = value;
+        combatConfigHash_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 prefab_path_hash = 1;</code>
+       * <code>uint64 combat_config_hash = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPrefabPathHash() {
+      public Builder clearCombatConfigHash() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        prefabPathHash_ = 0L;
+        combatConfigHash_ = 0L;
         onChanged();
         return this;
       }
@@ -775,10 +775,10 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025AvatarExcelInfo.proto\"\253\001\n\017AvatarExcelI" +
-      "nfo\022\034\n\024controller_path_hash\030\003 \001(\004\022\037\n\027pre" +
-      "fab_path_remote_hash\030\002 \001(\004\022\032\n\022combat_con" +
-      "fig_hash\030\005 \001(\004\022#\n\033controller_path_remote" +
-      "_hash\030\004 \001(\004\022\030\n\020prefab_path_hash\030\001 \001(\004B\033\n" +
+      "nfo\022\030\n\020prefab_path_hash\030\001 \001(\004\022\037\n\027prefab_" +
+      "path_remote_hash\030\002 \001(\004\022\034\n\024controller_pat" +
+      "h_hash\030\003 \001(\004\022#\n\033controller_path_remote_h" +
+      "ash\030\004 \001(\004\022\032\n\022combat_config_hash\030\005 \001(\004B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -790,7 +790,7 @@ public final class AvatarExcelInfoOuterClass extends com.google.protobuf.Generat
     internal_static_AvatarExcelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarExcelInfo_descriptor,
-        new java.lang.String[] { "ControllerPathHash", "PrefabPathRemoteHash", "CombatConfigHash", "ControllerPathRemoteHash", "PrefabPathHash", });
+        new java.lang.String[] { "PrefabPathHash", "PrefabPathRemoteHash", "ControllerPathHash", "ControllerPathRemoteHash", "CombatConfigHash", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

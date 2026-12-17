@@ -1,8 +1,10 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
 import "Uint32Pair.proto";
 
+// CmdId: 7031
 message ReliquaryFilterStateNotify {
-  repeated Uint32Pair reliquary_filter_state_map = 10;
+  repeated Uint32Pair reliquary_filter_state_map = 1;
 }

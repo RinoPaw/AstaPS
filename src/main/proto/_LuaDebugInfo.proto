@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LuaDebugLogLevel.proto";
+
+message _LuaDebugInfo {
+  LuaDebugLogLevel log_level = 1;
+  string ODADKOADNCB = 2;
+}

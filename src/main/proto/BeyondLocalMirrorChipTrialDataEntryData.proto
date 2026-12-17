@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalParamValue.proto";
+
+message BeyondLocalMirrorChipTrialDataEntryData {
+  uint32 entry_index = 1;
+  repeated BeyondLocalParamValue struct_list = 2;
+  uint32 struct_id = 501;
+}

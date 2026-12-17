@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "QuestGlobalVar.proto";
 
+// CmdId: 6365
 message QuestGlobalVarNotify {
-  repeated QuestGlobalVar var_list = 14;
+  repeated QuestGlobalVar var_list = 7;
 }

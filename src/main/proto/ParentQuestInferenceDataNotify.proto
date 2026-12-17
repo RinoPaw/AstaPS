@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InferencePageInfo.proto";
+
+// CmdId: 3008
+message ParentQuestInferenceDataNotify {
+  uint32 parent_quest_id = 1;
+  bool AFCOCPJKJMG = 2;
+  repeated InferencePageInfo inference_page_list = 10;
+}

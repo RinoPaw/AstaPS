@@ -31,18 +31,6 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 start_time = 4;</code>
-     * @return The startTime.
-     */
-    int getStartTime();
-
-    /**
-     * <code>float shorten_ratio = 5;</code>
-     * @return The shortenRatio.
-     */
-    float getShortenRatio();
-
-    /**
      * <code>.AvatarExpeditionState state = 1;</code>
      * @return The enum numeric value on the wire for state.
      */
@@ -54,16 +42,28 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
     emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState getState();
 
     /**
+     * <code>uint32 exp_id = 2;</code>
+     * @return The expId.
+     */
+    int getExpId();
+
+    /**
      * <code>uint32 hour_time = 3;</code>
      * @return The hourTime.
      */
     int getHourTime();
 
     /**
-     * <code>uint32 exp_id = 2;</code>
-     * @return The expId.
+     * <code>uint32 start_time = 4;</code>
+     * @return The startTime.
      */
-    int getExpId();
+    int getStartTime();
+
+    /**
+     * <code>float shorten_ratio = 5;</code>
+     * @return The shortenRatio.
+     */
+    float getShortenRatio();
   }
   /**
    * Protobuf type {@code AvatarExpeditionInfo}
@@ -108,6 +108,46 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo.class, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo.Builder.class);
     }
 
+    public static final int STATE_FIELD_NUMBER = 1;
+    private int state_ = 0;
+    /**
+     * <code>.AvatarExpeditionState state = 1;</code>
+     * @return The enum numeric value on the wire for state.
+     */
+    @java.lang.Override public int getStateValue() {
+      return state_;
+    }
+    /**
+     * <code>.AvatarExpeditionState state = 1;</code>
+     * @return The state.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState getState() {
+      emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState result = emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState.forNumber(state_);
+      return result == null ? emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState.UNRECOGNIZED : result;
+    }
+
+    public static final int EXP_ID_FIELD_NUMBER = 2;
+    private int expId_ = 0;
+    /**
+     * <code>uint32 exp_id = 2;</code>
+     * @return The expId.
+     */
+    @java.lang.Override
+    public int getExpId() {
+      return expId_;
+    }
+
+    public static final int HOUR_TIME_FIELD_NUMBER = 3;
+    private int hourTime_ = 0;
+    /**
+     * <code>uint32 hour_time = 3;</code>
+     * @return The hourTime.
+     */
+    @java.lang.Override
+    public int getHourTime() {
+      return hourTime_;
+    }
+
     public static final int START_TIME_FIELD_NUMBER = 4;
     private int startTime_ = 0;
     /**
@@ -128,46 +168,6 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public float getShortenRatio() {
       return shortenRatio_;
-    }
-
-    public static final int STATE_FIELD_NUMBER = 1;
-    private int state_ = 0;
-    /**
-     * <code>.AvatarExpeditionState state = 1;</code>
-     * @return The enum numeric value on the wire for state.
-     */
-    @java.lang.Override public int getStateValue() {
-      return state_;
-    }
-    /**
-     * <code>.AvatarExpeditionState state = 1;</code>
-     * @return The state.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState getState() {
-      emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState result = emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState.forNumber(state_);
-      return result == null ? emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState.UNRECOGNIZED : result;
-    }
-
-    public static final int HOUR_TIME_FIELD_NUMBER = 3;
-    private int hourTime_ = 0;
-    /**
-     * <code>uint32 hour_time = 3;</code>
-     * @return The hourTime.
-     */
-    @java.lang.Override
-    public int getHourTime() {
-      return hourTime_;
-    }
-
-    public static final int EXP_ID_FIELD_NUMBER = 2;
-    private int expId_ = 0;
-    /**
-     * <code>uint32 exp_id = 2;</code>
-     * @return The expId.
-     */
-    @java.lang.Override
-    public int getExpId() {
-      return expId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -247,16 +247,16 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo other = (emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo) obj;
 
+      if (state_ != other.state_) return false;
+      if (getExpId()
+          != other.getExpId()) return false;
+      if (getHourTime()
+          != other.getHourTime()) return false;
       if (getStartTime()
           != other.getStartTime()) return false;
       if (java.lang.Float.floatToIntBits(getShortenRatio())
           != java.lang.Float.floatToIntBits(
               other.getShortenRatio())) return false;
-      if (state_ != other.state_) return false;
-      if (getHourTime()
-          != other.getHourTime()) return false;
-      if (getExpId()
-          != other.getExpId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -268,17 +268,17 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STATE_FIELD_NUMBER;
+      hash = (53 * hash) + state_;
+      hash = (37 * hash) + EXP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getExpId();
+      hash = (37 * hash) + HOUR_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getHourTime();
       hash = (37 * hash) + START_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getStartTime();
       hash = (37 * hash) + SHORTEN_RATIO_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getShortenRatio());
-      hash = (37 * hash) + STATE_FIELD_NUMBER;
-      hash = (53 * hash) + state_;
-      hash = (37 * hash) + HOUR_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getHourTime();
-      hash = (37 * hash) + EXP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getExpId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -410,11 +410,11 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        state_ = 0;
+        expId_ = 0;
+        hourTime_ = 0;
         startTime_ = 0;
         shortenRatio_ = 0F;
-        state_ = 0;
-        hourTime_ = 0;
-        expId_ = 0;
         return this;
       }
 
@@ -449,19 +449,19 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.startTime_ = startTime_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.shortenRatio_ = shortenRatio_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.state_ = state_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.expId_ = expId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.hourTime_ = hourTime_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.startTime_ = startTime_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.expId_ = expId_;
+          result.shortenRatio_ = shortenRatio_;
         }
       }
 
@@ -477,20 +477,20 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo other) {
         if (other == emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo.getDefaultInstance()) return this;
+        if (other.state_ != 0) {
+          setStateValue(other.getStateValue());
+        }
+        if (other.getExpId() != 0) {
+          setExpId(other.getExpId());
+        }
+        if (other.getHourTime() != 0) {
+          setHourTime(other.getHourTime());
+        }
         if (other.getStartTime() != 0) {
           setStartTime(other.getStartTime());
         }
         if (java.lang.Float.floatToRawIntBits(other.getShortenRatio()) != 0) {
           setShortenRatio(other.getShortenRatio());
-        }
-        if (other.state_ != 0) {
-          setStateValue(other.getStateValue());
-        }
-        if (other.getHourTime() != 0) {
-          setHourTime(other.getHourTime());
-        }
-        if (other.getExpId() != 0) {
-          setExpId(other.getExpId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -518,27 +518,27 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 state_ = input.readEnum();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 expId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 hourTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 startTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 45: {
                 shortenRatio_ = input.readFloat();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 45
               default: {
@@ -558,6 +558,122 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private int state_ = 0;
+      /**
+       * <code>.AvatarExpeditionState state = 1;</code>
+       * @return The enum numeric value on the wire for state.
+       */
+      @java.lang.Override public int getStateValue() {
+        return state_;
+      }
+      /**
+       * <code>.AvatarExpeditionState state = 1;</code>
+       * @param value The enum numeric value on the wire for state to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStateValue(int value) {
+        state_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AvatarExpeditionState state = 1;</code>
+       * @return The state.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState getState() {
+        emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState result = emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState.forNumber(state_);
+        return result == null ? emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.AvatarExpeditionState state = 1;</code>
+       * @param value The state to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setState(emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        state_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AvatarExpeditionState state = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearState() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        state_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int expId_ ;
+      /**
+       * <code>uint32 exp_id = 2;</code>
+       * @return The expId.
+       */
+      @java.lang.Override
+      public int getExpId() {
+        return expId_;
+      }
+      /**
+       * <code>uint32 exp_id = 2;</code>
+       * @param value The expId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpId(int value) {
+
+        expId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 exp_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        expId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int hourTime_ ;
+      /**
+       * <code>uint32 hour_time = 3;</code>
+       * @return The hourTime.
+       */
+      @java.lang.Override
+      public int getHourTime() {
+        return hourTime_;
+      }
+      /**
+       * <code>uint32 hour_time = 3;</code>
+       * @param value The hourTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHourTime(int value) {
+
+        hourTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 hour_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHourTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        hourTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int startTime_ ;
       /**
        * <code>uint32 start_time = 4;</code>
@@ -575,7 +691,7 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
       public Builder setStartTime(int value) {
 
         startTime_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -584,7 +700,7 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearStartTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         startTime_ = 0;
         onChanged();
         return this;
@@ -607,7 +723,7 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
       public Builder setShortenRatio(float value) {
 
         shortenRatio_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -616,124 +732,8 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearShortenRatio() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        shortenRatio_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private int state_ = 0;
-      /**
-       * <code>.AvatarExpeditionState state = 1;</code>
-       * @return The enum numeric value on the wire for state.
-       */
-      @java.lang.Override public int getStateValue() {
-        return state_;
-      }
-      /**
-       * <code>.AvatarExpeditionState state = 1;</code>
-       * @param value The enum numeric value on the wire for state to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStateValue(int value) {
-        state_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AvatarExpeditionState state = 1;</code>
-       * @return The state.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState getState() {
-        emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState result = emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState.forNumber(state_);
-        return result == null ? emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.AvatarExpeditionState state = 1;</code>
-       * @param value The state to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setState(emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.AvatarExpeditionState value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
-        state_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AvatarExpeditionState state = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearState() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        state_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int hourTime_ ;
-      /**
-       * <code>uint32 hour_time = 3;</code>
-       * @return The hourTime.
-       */
-      @java.lang.Override
-      public int getHourTime() {
-        return hourTime_;
-      }
-      /**
-       * <code>uint32 hour_time = 3;</code>
-       * @param value The hourTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHourTime(int value) {
-
-        hourTime_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 hour_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHourTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        hourTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int expId_ ;
-      /**
-       * <code>uint32 exp_id = 2;</code>
-       * @return The expId.
-       */
-      @java.lang.Override
-      public int getExpId() {
-        return expId_;
-      }
-      /**
-       * <code>uint32 exp_id = 2;</code>
-       * @param value The expId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExpId(int value) {
-
-        expId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 exp_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearExpId() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        expId_ = 0;
+        shortenRatio_ = 0F;
         onChanged();
         return this;
       }
@@ -805,9 +805,9 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032AvatarExpeditionInfo.proto\032\033AvatarExpe" +
       "ditionState.proto\"\213\001\n\024AvatarExpeditionIn" +
-      "fo\022\022\n\nstart_time\030\004 \001(\r\022\025\n\rshorten_ratio\030" +
-      "\005 \001(\002\022%\n\005state\030\001 \001(\0162\026.AvatarExpeditionS" +
-      "tate\022\021\n\thour_time\030\003 \001(\r\022\016\n\006exp_id\030\002 \001(\rB" +
+      "fo\022%\n\005state\030\001 \001(\0162\026.AvatarExpeditionStat" +
+      "e\022\016\n\006exp_id\030\002 \001(\r\022\021\n\thour_time\030\003 \001(\r\022\022\n\n" +
+      "start_time\030\004 \001(\r\022\025\n\rshorten_ratio\030\005 \001(\002B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -820,7 +820,7 @@ public final class AvatarExpeditionInfoOuterClass extends com.google.protobuf.Ge
     internal_static_AvatarExpeditionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarExpeditionInfo_descriptor,
-        new java.lang.String[] { "StartTime", "ShortenRatio", "State", "HourTime", "ExpId", });
+        new java.lang.String[] { "State", "ExpId", "HourTime", "StartTime", "ShortenRatio", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AvatarExpeditionStateOuterClass.getDescriptor();
   }

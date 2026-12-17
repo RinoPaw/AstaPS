@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTypedGuid.proto";
+import "HFBDJDJHJHO.proto";
+
+message _ModifyNodeType {
+  BeyondTypedGuid EIBGHMMJCDK = 1;
+  repeated HFBDJDJHJHO MJFOCDDHJEL = 2;
+}

@@ -31,12 +31,16 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 13;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 3069
+   * </pre>
+   *
    * Protobuf type {@code HomeChangeBgmRsp}
    */
   public static final class HomeChangeBgmRsp extends
@@ -78,10 +82,10 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.HomeChangeBgmRspOuterClass.HomeChangeBgmRsp.class, emu.grasscutter.net.proto.HomeChangeBgmRspOuterClass.HomeChangeBgmRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 13;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 13;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(13, retcode_);
+        output.writeInt32(7, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(13, retcode_);
+          .computeInt32Size(7, retcode_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3069
+     * </pre>
+     *
      * Protobuf type {@code HomeChangeBgmRsp}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 56: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 13;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 13;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>int32 retcode = 13;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -482,7 +490,7 @@ public final class HomeChangeBgmRspOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026HomeChangeBgmRsp.proto\"#\n\020HomeChangeBg" +
-      "mRsp\022\017\n\007retcode\030\r \001(\005B\033\n\031emu.grasscutter" +
+      "mRsp\022\017\n\007retcode\030\007 \001(\005B\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

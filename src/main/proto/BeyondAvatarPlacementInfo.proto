@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+import "_CostumeInfo.proto";
+import "_PrimitiveAvatarInfo.proto";
+
+message BeyondAvatarPlacementInfo {
+  uint32 uid = 7;
+  uint32 FBDAGPJPFNL = 9;
+  Vector pos = 10;
+  Vector rot = 14;
+  oneof detail {
+    _PrimitiveAvatarInfo primitive_avatar_info = 6;
+    _CostumeInfo costume_info = 11;
+  }
+}

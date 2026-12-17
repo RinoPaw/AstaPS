@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "ODFACIIAFJM.proto";
+import "FENCINKGBPD.proto";
 
 message _TemplateText {
-  repeated ODFACIIAFJM AABINJFFLHE = 20000;
+  repeated FENCINKGBPD IHDGFICOGAB = 1;
 }

@@ -31,25 +31,25 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
-     * @return Whether the mFJAFOAHPDA field is set.
+     * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
+     * @return Whether the fDPIMJEJILC field is set.
      */
-    boolean hasMFJAFOAHPDA();
+    boolean hasFDPIMJEJILC();
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
-     * @return The mFJAFOAHPDA.
+     * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
+     * @return The fDPIMJEJILC.
      */
-    emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ getMFJAFOAHPDA();
+    emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD getFDPIMJEJILC();
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+     * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
      */
-    emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder getMFJAFOAHPDAOrBuilder();
+    emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILDOrBuilder getFDPIMJEJILCOrBuilder();
 
     /**
-     * <code>uint32 LLGCHCADBJF = 20001;</code>
-     * @return The lLGCHCADBJF.
+     * <code>uint32 DNGHGFFIEAC = 11;</code>
+     * @return The dNGHGFFIEAC.
      */
-    int getLLGCHCADBJF();
+    int getDNGHGFFIEAC();
   }
   /**
    * Protobuf type {@code _SumeruAdventureGoalFightingLevelInfo}
@@ -94,41 +94,41 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
     }
 
     private int bitField0_;
-    public static final int MFJAFOAHPDA_FIELD_NUMBER = 11;
-    private emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ mFJAFOAHPDA_;
+    public static final int FDPIMJEJILC_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD fDPIMJEJILC_;
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
-     * @return Whether the mFJAFOAHPDA field is set.
+     * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
+     * @return Whether the fDPIMJEJILC field is set.
      */
     @java.lang.Override
-    public boolean hasMFJAFOAHPDA() {
+    public boolean hasFDPIMJEJILC() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
-     * @return The mFJAFOAHPDA.
+     * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
+     * @return The fDPIMJEJILC.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ getMFJAFOAHPDA() {
-      return mFJAFOAHPDA_ == null ? emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.getDefaultInstance() : mFJAFOAHPDA_;
+    public emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD getFDPIMJEJILC() {
+      return fDPIMJEJILC_ == null ? emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.getDefaultInstance() : fDPIMJEJILC_;
     }
     /**
-     * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+     * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder getMFJAFOAHPDAOrBuilder() {
-      return mFJAFOAHPDA_ == null ? emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.getDefaultInstance() : mFJAFOAHPDA_;
+    public emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILDOrBuilder getFDPIMJEJILCOrBuilder() {
+      return fDPIMJEJILC_ == null ? emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.getDefaultInstance() : fDPIMJEJILC_;
     }
 
-    public static final int LLGCHCADBJF_FIELD_NUMBER = 20001;
-    private int lLGCHCADBJF_ = 0;
+    public static final int DNGHGFFIEAC_FIELD_NUMBER = 11;
+    private int dNGHGFFIEAC_ = 0;
     /**
-     * <code>uint32 LLGCHCADBJF = 20001;</code>
-     * @return The lLGCHCADBJF.
+     * <code>uint32 DNGHGFFIEAC = 11;</code>
+     * @return The dNGHGFFIEAC.
      */
     @java.lang.Override
-    public int getLLGCHCADBJF() {
-      return lLGCHCADBJF_;
+    public int getDNGHGFFIEAC() {
+      return dNGHGFFIEAC_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -146,10 +146,10 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getMFJAFOAHPDA());
+        output.writeMessage(4, getFDPIMJEJILC());
       }
-      if (lLGCHCADBJF_ != 0) {
-        output.writeUInt32(20001, lLGCHCADBJF_);
+      if (dNGHGFFIEAC_ != 0) {
+        output.writeUInt32(11, dNGHGFFIEAC_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +157,11 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getMFJAFOAHPDA());
+          .computeMessageSize(4, getFDPIMJEJILC());
       }
-      if (lLGCHCADBJF_ != 0) {
+      if (dNGHGFFIEAC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, lLGCHCADBJF_);
+          .computeUInt32Size(11, dNGHGFFIEAC_);
       }
       return size;
     }
@@ -187,13 +187,13 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       }
       emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo other = (emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo) obj;
 
-      if (hasMFJAFOAHPDA() != other.hasMFJAFOAHPDA()) return false;
-      if (hasMFJAFOAHPDA()) {
-        if (!getMFJAFOAHPDA()
-            .equals(other.getMFJAFOAHPDA())) return false;
+      if (hasFDPIMJEJILC() != other.hasFDPIMJEJILC()) return false;
+      if (hasFDPIMJEJILC()) {
+        if (!getFDPIMJEJILC()
+            .equals(other.getFDPIMJEJILC())) return false;
       }
-      if (getLLGCHCADBJF()
-          != other.getLLGCHCADBJF()) return false;
+      if (getDNGHGFFIEAC()
+          != other.getDNGHGFFIEAC()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasMFJAFOAHPDA()) {
-        hash = (37 * hash) + MFJAFOAHPDA_FIELD_NUMBER;
-        hash = (53 * hash) + getMFJAFOAHPDA().hashCode();
+      if (hasFDPIMJEJILC()) {
+        hash = (37 * hash) + FDPIMJEJILC_FIELD_NUMBER;
+        hash = (53 * hash) + getFDPIMJEJILC().hashCode();
       }
-      hash = (37 * hash) + LLGCHCADBJF_FIELD_NUMBER;
-      hash = (53 * hash) + getLLGCHCADBJF();
+      hash = (37 * hash) + DNGHGFFIEAC_FIELD_NUMBER;
+      hash = (53 * hash) + getDNGHGFFIEAC();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,19 +341,19 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetMFJAFOAHPDAFieldBuilder();
+          internalGetFDPIMJEJILCFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mFJAFOAHPDA_ = null;
-        if (mFJAFOAHPDABuilder_ != null) {
-          mFJAFOAHPDABuilder_.dispose();
-          mFJAFOAHPDABuilder_ = null;
+        fDPIMJEJILC_ = null;
+        if (fDPIMJEJILCBuilder_ != null) {
+          fDPIMJEJILCBuilder_.dispose();
+          fDPIMJEJILCBuilder_ = null;
         }
-        lLGCHCADBJF_ = 0;
+        dNGHGFFIEAC_ = 0;
         return this;
       }
 
@@ -389,13 +389,13 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.mFJAFOAHPDA_ = mFJAFOAHPDABuilder_ == null
-              ? mFJAFOAHPDA_
-              : mFJAFOAHPDABuilder_.build();
+          result.fDPIMJEJILC_ = fDPIMJEJILCBuilder_ == null
+              ? fDPIMJEJILC_
+              : fDPIMJEJILCBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lLGCHCADBJF_ = lLGCHCADBJF_;
+          result.dNGHGFFIEAC_ = dNGHGFFIEAC_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +412,11 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo other) {
         if (other == emu.grasscutter.net.proto.SumeruAdventureGoalFightingLevelInfo._SumeruAdventureGoalFightingLevelInfo.getDefaultInstance()) return this;
-        if (other.hasMFJAFOAHPDA()) {
-          mergeMFJAFOAHPDA(other.getMFJAFOAHPDA());
+        if (other.hasFDPIMJEJILC()) {
+          mergeFDPIMJEJILC(other.getFDPIMJEJILC());
         }
-        if (other.getLLGCHCADBJF() != 0) {
-          setLLGCHCADBJF(other.getLLGCHCADBJF());
+        if (other.getDNGHGFFIEAC() != 0) {
+          setDNGHGFFIEAC(other.getDNGHGFFIEAC());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -442,18 +442,18 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 90: {
+              case 34: {
                 input.readMessage(
-                    internalGetMFJAFOAHPDAFieldBuilder().getBuilder(),
+                    internalGetFDPIMJEJILCFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
-              case 160008: {
-                lLGCHCADBJF_ = input.readUInt32();
+              } // case 34
+              case 88: {
+                dNGHGFFIEAC_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -471,153 +471,153 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ mFJAFOAHPDA_;
+      private emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD fDPIMJEJILC_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.Builder, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder> mFJAFOAHPDABuilder_;
+          emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD, emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.Builder, emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILDOrBuilder> fDPIMJEJILCBuilder_;
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
-       * @return Whether the mFJAFOAHPDA field is set.
+       * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
+       * @return Whether the fDPIMJEJILC field is set.
        */
-      public boolean hasMFJAFOAHPDA() {
+      public boolean hasFDPIMJEJILC() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
-       * @return The mFJAFOAHPDA.
+       * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
+       * @return The fDPIMJEJILC.
        */
-      public emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ getMFJAFOAHPDA() {
-        if (mFJAFOAHPDABuilder_ == null) {
-          return mFJAFOAHPDA_ == null ? emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.getDefaultInstance() : mFJAFOAHPDA_;
+      public emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD getFDPIMJEJILC() {
+        if (fDPIMJEJILCBuilder_ == null) {
+          return fDPIMJEJILC_ == null ? emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.getDefaultInstance() : fDPIMJEJILC_;
         } else {
-          return mFJAFOAHPDABuilder_.getMessage();
+          return fDPIMJEJILCBuilder_.getMessage();
         }
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
        */
-      public Builder setMFJAFOAHPDA(emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ value) {
-        if (mFJAFOAHPDABuilder_ == null) {
+      public Builder setFDPIMJEJILC(emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD value) {
+        if (fDPIMJEJILCBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          mFJAFOAHPDA_ = value;
+          fDPIMJEJILC_ = value;
         } else {
-          mFJAFOAHPDABuilder_.setMessage(value);
+          fDPIMJEJILCBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
        */
-      public Builder setMFJAFOAHPDA(
-          emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.Builder builderForValue) {
-        if (mFJAFOAHPDABuilder_ == null) {
-          mFJAFOAHPDA_ = builderForValue.build();
+      public Builder setFDPIMJEJILC(
+          emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.Builder builderForValue) {
+        if (fDPIMJEJILCBuilder_ == null) {
+          fDPIMJEJILC_ = builderForValue.build();
         } else {
-          mFJAFOAHPDABuilder_.setMessage(builderForValue.build());
+          fDPIMJEJILCBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
        */
-      public Builder mergeMFJAFOAHPDA(emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ value) {
-        if (mFJAFOAHPDABuilder_ == null) {
+      public Builder mergeFDPIMJEJILC(emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD value) {
+        if (fDPIMJEJILCBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            mFJAFOAHPDA_ != null &&
-            mFJAFOAHPDA_ != emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.getDefaultInstance()) {
-            getMFJAFOAHPDABuilder().mergeFrom(value);
+            fDPIMJEJILC_ != null &&
+            fDPIMJEJILC_ != emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.getDefaultInstance()) {
+            getFDPIMJEJILCBuilder().mergeFrom(value);
           } else {
-            mFJAFOAHPDA_ = value;
+            fDPIMJEJILC_ = value;
           }
         } else {
-          mFJAFOAHPDABuilder_.mergeFrom(value);
+          fDPIMJEJILCBuilder_.mergeFrom(value);
         }
-        if (mFJAFOAHPDA_ != null) {
+        if (fDPIMJEJILC_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
        */
-      public Builder clearMFJAFOAHPDA() {
+      public Builder clearFDPIMJEJILC() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        mFJAFOAHPDA_ = null;
-        if (mFJAFOAHPDABuilder_ != null) {
-          mFJAFOAHPDABuilder_.dispose();
-          mFJAFOAHPDABuilder_ = null;
+        fDPIMJEJILC_ = null;
+        if (fDPIMJEJILCBuilder_ != null) {
+          fDPIMJEJILCBuilder_.dispose();
+          fDPIMJEJILCBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
        */
-      public emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.Builder getMFJAFOAHPDABuilder() {
+      public emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.Builder getFDPIMJEJILCBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetMFJAFOAHPDAFieldBuilder().getBuilder();
+        return internalGetFDPIMJEJILCFieldBuilder().getBuilder();
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
        */
-      public emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder getMFJAFOAHPDAOrBuilder() {
-        if (mFJAFOAHPDABuilder_ != null) {
-          return mFJAFOAHPDABuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILDOrBuilder getFDPIMJEJILCOrBuilder() {
+        if (fDPIMJEJILCBuilder_ != null) {
+          return fDPIMJEJILCBuilder_.getMessageOrBuilder();
         } else {
-          return mFJAFOAHPDA_ == null ?
-              emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.getDefaultInstance() : mFJAFOAHPDA_;
+          return fDPIMJEJILC_ == null ?
+              emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.getDefaultInstance() : fDPIMJEJILC_;
         }
       }
       /**
-       * <code>.NOJCFCNEIMJ MFJAFOAHPDA = 11;</code>
+       * <code>.NGEMJGAAILD FDPIMJEJILC = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.Builder, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder> 
-          internalGetMFJAFOAHPDAFieldBuilder() {
-        if (mFJAFOAHPDABuilder_ == null) {
-          mFJAFOAHPDABuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJ.Builder, emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.NOJCFCNEIMJOrBuilder>(
-                  getMFJAFOAHPDA(),
+          emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD, emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.Builder, emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILDOrBuilder> 
+          internalGetFDPIMJEJILCFieldBuilder() {
+        if (fDPIMJEJILCBuilder_ == null) {
+          fDPIMJEJILCBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD, emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILD.Builder, emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.NGEMJGAAILDOrBuilder>(
+                  getFDPIMJEJILC(),
                   getParentForChildren(),
                   isClean());
-          mFJAFOAHPDA_ = null;
+          fDPIMJEJILC_ = null;
         }
-        return mFJAFOAHPDABuilder_;
+        return fDPIMJEJILCBuilder_;
       }
 
-      private int lLGCHCADBJF_ ;
+      private int dNGHGFFIEAC_ ;
       /**
-       * <code>uint32 LLGCHCADBJF = 20001;</code>
-       * @return The lLGCHCADBJF.
+       * <code>uint32 DNGHGFFIEAC = 11;</code>
+       * @return The dNGHGFFIEAC.
        */
       @java.lang.Override
-      public int getLLGCHCADBJF() {
-        return lLGCHCADBJF_;
+      public int getDNGHGFFIEAC() {
+        return dNGHGFFIEAC_;
       }
       /**
-       * <code>uint32 LLGCHCADBJF = 20001;</code>
-       * @param value The lLGCHCADBJF to set.
+       * <code>uint32 DNGHGFFIEAC = 11;</code>
+       * @param value The dNGHGFFIEAC to set.
        * @return This builder for chaining.
        */
-      public Builder setLLGCHCADBJF(int value) {
+      public Builder setDNGHGFFIEAC(int value) {
 
-        lLGCHCADBJF_ = value;
+        dNGHGFFIEAC_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 LLGCHCADBJF = 20001;</code>
+       * <code>uint32 DNGHGFFIEAC = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLLGCHCADBJF() {
+      public Builder clearDNGHGFFIEAC() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        lLGCHCADBJF_ = 0;
+        dNGHGFFIEAC_ = 0;
         onChanged();
         return this;
       }
@@ -688,24 +688,24 @@ public final class SumeruAdventureGoalFightingLevelInfo extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n+_SumeruAdventureGoalFightingLevelInfo." +
-      "proto\032\021NOJCFCNEIMJ.proto\"a\n%_SumeruAdven" +
-      "tureGoalFightingLevelInfo\022!\n\013MFJAFOAHPDA" +
-      "\030\013 \001(\0132\014.NOJCFCNEIMJ\022\025\n\013LLGCHCADBJF\030\241\234\001 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "proto\032\021NGEMJGAAILD.proto\"_\n%_SumeruAdven" +
+      "tureGoalFightingLevelInfo\022!\n\013FDPIMJEJILC" +
+      "\030\004 \001(\0132\014.NGEMJGAAILD\022\023\n\013DNGHGFFIEAC\030\013 \001(" +
+      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.getDescriptor(),
         });
     internal_static__SumeruAdventureGoalFightingLevelInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__SumeruAdventureGoalFightingLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SumeruAdventureGoalFightingLevelInfo_descriptor,
-        new java.lang.String[] { "MFJAFOAHPDA", "LLGCHCADBJF", });
+        new java.lang.String[] { "FDPIMJEJILC", "DNGHGFFIEAC", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.NOJCFCNEIMJOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.NGEMJGAAILDOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

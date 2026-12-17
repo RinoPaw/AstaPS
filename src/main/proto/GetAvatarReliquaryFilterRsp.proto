@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReliquaryFilterSettings.proto";
+
+// CmdId: 8909
+message GetAvatarReliquaryFilterRsp {
+  int32 retcode = 8;
+  repeated ReliquaryFilterSettings param_list = 9;
+}

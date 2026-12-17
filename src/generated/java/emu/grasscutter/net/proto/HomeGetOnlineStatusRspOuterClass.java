@@ -31,36 +31,40 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>int32 retcode = 2;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> 
         getPlayerInfoListList();
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfoList(int index);
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     int getPlayerInfoListCount();
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> 
         getPlayerInfoListOrBuilderList();
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoListOrBuilder(
         int index);
-
-    /**
-     * <code>int32 retcode = 8;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 1013
+   * </pre>
+   *
    * Protobuf type {@code HomeGetOnlineStatusRsp}
    */
   public static final class HomeGetOnlineStatusRsp extends
@@ -103,18 +107,29 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.HomeGetOnlineStatusRspOuterClass.HomeGetOnlineStatusRsp.class, emu.grasscutter.net.proto.HomeGetOnlineStatusRspOuterClass.HomeGetOnlineStatusRsp.Builder.class);
     }
 
-    public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 2;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 2;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int PLAYER_INFO_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> playerInfoList_;
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> getPlayerInfoListList() {
       return playerInfoList_;
     }
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> 
@@ -122,37 +137,26 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
       return playerInfoList_;
     }
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     @java.lang.Override
     public int getPlayerInfoListCount() {
       return playerInfoList_.size();
     }
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfoList(int index) {
       return playerInfoList_.get(index);
     }
     /**
-     * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+     * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoListOrBuilder(
         int index) {
       return playerInfoList_.get(index);
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 8;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 8;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -169,16 +173,20 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < playerInfoList_.size(); i++) {
-        output.writeMessage(2, playerInfoList_.get(i));
-      }
       if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
+        output.writeInt32(2, retcode_);
+      }
+      for (int i = 0; i < playerInfoList_.size(); i++) {
+        output.writeMessage(13, playerInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, retcode_);
+      }
 
           {
             final int count = playerInfoList_.size();
@@ -188,10 +196,6 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
             }
             size += 1 * count;
           }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
-      }
       return size;
     }
     @java.lang.Override
@@ -216,10 +220,10 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.HomeGetOnlineStatusRspOuterClass.HomeGetOnlineStatusRsp other = (emu.grasscutter.net.proto.HomeGetOnlineStatusRspOuterClass.HomeGetOnlineStatusRsp) obj;
 
-      if (!getPlayerInfoListList()
-          .equals(other.getPlayerInfoListList())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getPlayerInfoListList()
+          .equals(other.getPlayerInfoListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +235,12 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getPlayerInfoListCount() > 0) {
         hash = (37 * hash) + PLAYER_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getPlayerInfoListList().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -335,6 +339,10 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1013
+     * </pre>
+     *
      * Protobuf type {@code HomeGetOnlineStatusRsp}
      */
     public static final class Builder extends
@@ -368,14 +376,14 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         if (playerInfoListBuilder_ == null) {
           playerInfoList_ = java.util.Collections.emptyList();
         } else {
           playerInfoList_ = null;
           playerInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -410,9 +418,9 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.HomeGetOnlineStatusRspOuterClass.HomeGetOnlineStatusRsp result) {
         if (playerInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             playerInfoList_ = java.util.Collections.unmodifiableList(playerInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.playerInfoList_ = playerInfoList_;
         } else {
@@ -422,7 +430,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
 
       private void buildPartial0(emu.grasscutter.net.proto.HomeGetOnlineStatusRspOuterClass.HomeGetOnlineStatusRsp result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.retcode_ = retcode_;
         }
       }
@@ -439,11 +447,14 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeGetOnlineStatusRspOuterClass.HomeGetOnlineStatusRsp other) {
         if (other == emu.grasscutter.net.proto.HomeGetOnlineStatusRspOuterClass.HomeGetOnlineStatusRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (playerInfoListBuilder_ == null) {
           if (!other.playerInfoList_.isEmpty()) {
             if (playerInfoList_.isEmpty()) {
               playerInfoList_ = other.playerInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensurePlayerInfoListIsMutable();
               playerInfoList_.addAll(other.playerInfoList_);
@@ -456,7 +467,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
               playerInfoListBuilder_.dispose();
               playerInfoListBuilder_ = null;
               playerInfoList_ = other.playerInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               playerInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetPlayerInfoListFieldBuilder() : null;
@@ -464,9 +475,6 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
               playerInfoListBuilder_.addAllMessages(other.playerInfoList_);
             }
           }
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -492,7 +500,12 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 16: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 106: {
                 emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.parser(),
@@ -504,12 +517,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
                   playerInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 64: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,12 +535,44 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> playerInfoList_ =
         java.util.Collections.emptyList();
       private void ensurePlayerInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           playerInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo>(playerInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -540,7 +580,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> playerInfoListBuilder_;
 
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> getPlayerInfoListList() {
         if (playerInfoListBuilder_ == null) {
@@ -550,7 +590,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public int getPlayerInfoListCount() {
         if (playerInfoListBuilder_ == null) {
@@ -560,7 +600,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo getPlayerInfoList(int index) {
         if (playerInfoListBuilder_ == null) {
@@ -570,7 +610,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public Builder setPlayerInfoList(
           int index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
@@ -585,7 +625,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public Builder setPlayerInfoList(
           int index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder builderForValue) {
@@ -599,7 +639,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public Builder addPlayerInfoList(emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
         if (playerInfoListBuilder_ == null) {
@@ -613,7 +653,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public Builder addPlayerInfoList(
           int index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo value) {
@@ -628,7 +668,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public Builder addPlayerInfoList(
           emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder builderForValue) {
@@ -642,7 +682,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public Builder addPlayerInfoList(
           int index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder builderForValue) {
@@ -656,7 +696,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public Builder addAllPlayerInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo> values) {
@@ -671,12 +711,12 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public Builder clearPlayerInfoList() {
         if (playerInfoListBuilder_ == null) {
           playerInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           playerInfoListBuilder_.clear();
@@ -684,7 +724,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public Builder removePlayerInfoList(int index) {
         if (playerInfoListBuilder_ == null) {
@@ -697,14 +737,14 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder getPlayerInfoListBuilder(
           int index) {
         return internalGetPlayerInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder getPlayerInfoListOrBuilder(
           int index) {
@@ -714,7 +754,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder> 
            getPlayerInfoListOrBuilderList() {
@@ -725,14 +765,14 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder addPlayerInfoListBuilder() {
         return internalGetPlayerInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder addPlayerInfoListBuilder(
           int index) {
@@ -740,7 +780,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
             index, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .OnlinePlayerInfo player_info_list = 2;</code>
+       * <code>repeated .OnlinePlayerInfo player_info_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder> 
            getPlayerInfoListBuilderList() {
@@ -753,44 +793,12 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
           playerInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfo.Builder, emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.OnlinePlayerInfoOrBuilder>(
                   playerInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           playerInfoList_ = null;
         }
         return playerInfoListBuilder_;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 8;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 8;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:HomeGetOnlineStatusRsp)
@@ -860,8 +868,8 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034HomeGetOnlineStatusRsp.proto\032\026OnlinePl" +
       "ayerInfo.proto\"V\n\026HomeGetOnlineStatusRsp" +
-      "\022+\n\020player_info_list\030\002 \003(\0132\021.OnlinePlaye" +
-      "rInfo\022\017\n\007retcode\030\010 \001(\005B\033\n\031emu.grasscutte" +
+      "\022\017\n\007retcode\030\002 \001(\005\022+\n\020player_info_list\030\r " +
+      "\003(\0132\021.OnlinePlayerInfoB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -874,7 +882,7 @@ public final class HomeGetOnlineStatusRspOuterClass extends com.google.protobuf.
     internal_static_HomeGetOnlineStatusRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeGetOnlineStatusRsp_descriptor,
-        new java.lang.String[] { "PlayerInfoList", "Retcode", });
+        new java.lang.String[] { "Retcode", "PlayerInfoList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.OnlinePlayerInfoOuterClass.getDescriptor();
   }

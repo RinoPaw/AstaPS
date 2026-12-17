@@ -31,79 +31,79 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
-     * @return A list containing the cKBLJCHDKPO.
+     * <code>uint32 FDGCEIHCLAE = 1;</code>
+     * @return The fDGCEIHCLAE.
      */
-    java.util.List<java.lang.Integer> getCKBLJCHDKPOList();
-    /**
-     * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
-     * @return The count of cKBLJCHDKPO.
-     */
-    int getCKBLJCHDKPOCount();
-    /**
-     * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The cKBLJCHDKPO at the given index.
-     */
-    int getCKBLJCHDKPO(int index);
+    int getFDGCEIHCLAE();
 
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
+     * @return A list containing the hNKNPOMDGLK.
+     */
+    java.util.List<java.lang.Integer> getHNKNPOMDGLKList();
+    /**
+     * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
+     * @return The count of hNKNPOMDGLK.
+     */
+    int getHNKNPOMDGLKCount();
+    /**
+     * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
+     * @param index The index of the element to return.
+     * @return The hNKNPOMDGLK at the given index.
+     */
+    int getHNKNPOMDGLK(int index);
+
+    /**
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @return A list containing the npcIdList.
      */
     java.util.List<java.lang.Integer> getNpcIdListList();
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @return The count of npcIdList.
      */
     int getNpcIdListCount();
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The npcIdList at the given index.
      */
     int getNpcIdList(int index);
 
     /**
-     * <code>uint32 FCOJGHNMIKK = 20001;</code>
-     * @return The fCOJGHNMIKK.
+     * <code>bool AJNKBGOCHAL = 5;</code>
+     * @return The aJNKBGOCHAL.
      */
-    int getFCOJGHNMIKK();
+    boolean getAJNKBGOCHAL();
 
     /**
-     * <code>.FGJFGPAPOHE BHHGGMIGHHL = 13;</code>
-     * @return The enum numeric value on the wire for bHHGGMIGHHL.
+     * <code>uint32 ENMJGOECBHJ = 6;</code>
+     * @return The eNMJGOECBHJ.
      */
-    int getBHHGGMIGHHLValue();
-    /**
-     * <code>.FGJFGPAPOHE BHHGGMIGHHL = 13;</code>
-     * @return The bHHGGMIGHHL.
-     */
-    emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE getBHHGGMIGHHL();
+    int getENMJGOECBHJ();
 
     /**
-     * <code>uint32 id = 8;</code>
+     * <code>uint32 id = 12;</code>
      * @return The id.
      */
     int getId();
 
     /**
-     * <code>uint32 GCKDBLEMLNM = 3;</code>
-     * @return The gCKDBLEMLNM.
+     * <code>.NIOAGEJFLBE AMNPJBHDNOL = 13;</code>
+     * @return The enum numeric value on the wire for aMNPJBHDNOL.
      */
-    int getGCKDBLEMLNM();
+    int getAMNPJBHDNOLValue();
+    /**
+     * <code>.NIOAGEJFLBE AMNPJBHDNOL = 13;</code>
+     * @return The aMNPJBHDNOL.
+     */
+    emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE getAMNPJBHDNOL();
 
     /**
-     * <code>bool LKIIDNBEBIM = 14;</code>
-     * @return The lKIIDNBEBIM.
+     * <code>bool ECBKNGGJMEP = 14;</code>
+     * @return The eCBKNGGJMEP.
      */
-    boolean getLKIIDNBEBIM();
-
-    /**
-     * <code>bool LBIEHJGLEFK = 20005;</code>
-     * @return The lBIEHJGLEFK.
-     */
-    boolean getLBIEHJGLEFK();
+    boolean getECBKNGGJMEP();
   }
   /**
    * Protobuf type {@code _ExamInfo}
@@ -127,9 +127,9 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _ExamInfo() {
-      cKBLJCHDKPO_ = emptyIntList();
+      hNKNPOMDGLK_ = emptyIntList();
       npcIdList_ = emptyIntList();
-      bHHGGMIGHHL_ = 0;
+      aMNPJBHDNOL_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -150,42 +150,53 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.ExamInfo._ExamInfo.class, emu.grasscutter.net.proto.ExamInfo._ExamInfo.Builder.class);
     }
 
-    public static final int CKBLJCHDKPO_FIELD_NUMBER = 20000;
+    public static final int FDGCEIHCLAE_FIELD_NUMBER = 1;
+    private int fDGCEIHCLAE_ = 0;
+    /**
+     * <code>uint32 FDGCEIHCLAE = 1;</code>
+     * @return The fDGCEIHCLAE.
+     */
+    @java.lang.Override
+    public int getFDGCEIHCLAE() {
+      return fDGCEIHCLAE_;
+    }
+
+    public static final int HNKNPOMDGLK_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cKBLJCHDKPO_ =
+    private com.google.protobuf.Internal.IntList hNKNPOMDGLK_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
-     * @return A list containing the cKBLJCHDKPO.
+     * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
+     * @return A list containing the hNKNPOMDGLK.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getCKBLJCHDKPOList() {
-      return cKBLJCHDKPO_;
+        getHNKNPOMDGLKList() {
+      return hNKNPOMDGLK_;
     }
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
-     * @return The count of cKBLJCHDKPO.
+     * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
+     * @return The count of hNKNPOMDGLK.
      */
-    public int getCKBLJCHDKPOCount() {
-      return cKBLJCHDKPO_.size();
+    public int getHNKNPOMDGLKCount() {
+      return hNKNPOMDGLK_.size();
     }
     /**
-     * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
+     * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
      * @param index The index of the element to return.
-     * @return The cKBLJCHDKPO at the given index.
+     * @return The hNKNPOMDGLK at the given index.
      */
-    public int getCKBLJCHDKPO(int index) {
-      return cKBLJCHDKPO_.getInt(index);
+    public int getHNKNPOMDGLK(int index) {
+      return hNKNPOMDGLK_.getInt(index);
     }
-    private int cKBLJCHDKPOMemoizedSerializedSize = -1;
+    private int hNKNPOMDGLKMemoizedSerializedSize = -1;
 
-    public static final int NPC_ID_LIST_FIELD_NUMBER = 9;
+    public static final int NPC_ID_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList npcIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @return A list containing the npcIdList.
      */
     @java.lang.Override
@@ -194,14 +205,14 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       return npcIdList_;
     }
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @return The count of npcIdList.
      */
     public int getNpcIdListCount() {
       return npcIdList_.size();
     }
     /**
-     * <code>repeated uint32 npc_id_list = 9;</code>
+     * <code>repeated uint32 npc_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The npcIdList at the given index.
      */
@@ -210,39 +221,32 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
     }
     private int npcIdListMemoizedSerializedSize = -1;
 
-    public static final int FCOJGHNMIKK_FIELD_NUMBER = 20001;
-    private int fCOJGHNMIKK_ = 0;
+    public static final int AJNKBGOCHAL_FIELD_NUMBER = 5;
+    private boolean aJNKBGOCHAL_ = false;
     /**
-     * <code>uint32 FCOJGHNMIKK = 20001;</code>
-     * @return The fCOJGHNMIKK.
+     * <code>bool AJNKBGOCHAL = 5;</code>
+     * @return The aJNKBGOCHAL.
      */
     @java.lang.Override
-    public int getFCOJGHNMIKK() {
-      return fCOJGHNMIKK_;
+    public boolean getAJNKBGOCHAL() {
+      return aJNKBGOCHAL_;
     }
 
-    public static final int BHHGGMIGHHL_FIELD_NUMBER = 13;
-    private int bHHGGMIGHHL_ = 0;
+    public static final int ENMJGOECBHJ_FIELD_NUMBER = 6;
+    private int eNMJGOECBHJ_ = 0;
     /**
-     * <code>.FGJFGPAPOHE BHHGGMIGHHL = 13;</code>
-     * @return The enum numeric value on the wire for bHHGGMIGHHL.
+     * <code>uint32 ENMJGOECBHJ = 6;</code>
+     * @return The eNMJGOECBHJ.
      */
-    @java.lang.Override public int getBHHGGMIGHHLValue() {
-      return bHHGGMIGHHL_;
-    }
-    /**
-     * <code>.FGJFGPAPOHE BHHGGMIGHHL = 13;</code>
-     * @return The bHHGGMIGHHL.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE getBHHGGMIGHHL() {
-      emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE result = emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.forNumber(bHHGGMIGHHL_);
-      return result == null ? emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.UNRECOGNIZED : result;
+    @java.lang.Override
+    public int getENMJGOECBHJ() {
+      return eNMJGOECBHJ_;
     }
 
-    public static final int ID_FIELD_NUMBER = 8;
+    public static final int ID_FIELD_NUMBER = 12;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 8;</code>
+     * <code>uint32 id = 12;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -250,37 +254,33 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       return id_;
     }
 
-    public static final int GCKDBLEMLNM_FIELD_NUMBER = 3;
-    private int gCKDBLEMLNM_ = 0;
+    public static final int AMNPJBHDNOL_FIELD_NUMBER = 13;
+    private int aMNPJBHDNOL_ = 0;
     /**
-     * <code>uint32 GCKDBLEMLNM = 3;</code>
-     * @return The gCKDBLEMLNM.
+     * <code>.NIOAGEJFLBE AMNPJBHDNOL = 13;</code>
+     * @return The enum numeric value on the wire for aMNPJBHDNOL.
      */
-    @java.lang.Override
-    public int getGCKDBLEMLNM() {
-      return gCKDBLEMLNM_;
+    @java.lang.Override public int getAMNPJBHDNOLValue() {
+      return aMNPJBHDNOL_;
+    }
+    /**
+     * <code>.NIOAGEJFLBE AMNPJBHDNOL = 13;</code>
+     * @return The aMNPJBHDNOL.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE getAMNPJBHDNOL() {
+      emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE result = emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE.forNumber(aMNPJBHDNOL_);
+      return result == null ? emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE.UNRECOGNIZED : result;
     }
 
-    public static final int LKIIDNBEBIM_FIELD_NUMBER = 14;
-    private boolean lKIIDNBEBIM_ = false;
+    public static final int ECBKNGGJMEP_FIELD_NUMBER = 14;
+    private boolean eCBKNGGJMEP_ = false;
     /**
-     * <code>bool LKIIDNBEBIM = 14;</code>
-     * @return The lKIIDNBEBIM.
+     * <code>bool ECBKNGGJMEP = 14;</code>
+     * @return The eCBKNGGJMEP.
      */
     @java.lang.Override
-    public boolean getLKIIDNBEBIM() {
-      return lKIIDNBEBIM_;
-    }
-
-    public static final int LBIEHJGLEFK_FIELD_NUMBER = 20005;
-    private boolean lBIEHJGLEFK_ = false;
-    /**
-     * <code>bool LBIEHJGLEFK = 20005;</code>
-     * @return The lBIEHJGLEFK.
-     */
-    @java.lang.Override
-    public boolean getLBIEHJGLEFK() {
-      return lBIEHJGLEFK_;
+    public boolean getECBKNGGJMEP() {
+      return eCBKNGGJMEP_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -298,49 +298,59 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (gCKDBLEMLNM_ != 0) {
-        output.writeUInt32(3, gCKDBLEMLNM_);
+      if (fDGCEIHCLAE_ != 0) {
+        output.writeUInt32(1, fDGCEIHCLAE_);
       }
-      if (id_ != 0) {
-        output.writeUInt32(8, id_);
+      if (getHNKNPOMDGLKList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(hNKNPOMDGLKMemoizedSerializedSize);
+      }
+      for (int i = 0; i < hNKNPOMDGLK_.size(); i++) {
+        output.writeUInt32NoTag(hNKNPOMDGLK_.getInt(i));
       }
       if (getNpcIdListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(npcIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < npcIdList_.size(); i++) {
         output.writeUInt32NoTag(npcIdList_.getInt(i));
       }
-      if (bHHGGMIGHHL_ != emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.FGJFGPAPOHE_NONE.getNumber()) {
-        output.writeEnum(13, bHHGGMIGHHL_);
+      if (aJNKBGOCHAL_ != false) {
+        output.writeBool(5, aJNKBGOCHAL_);
       }
-      if (lKIIDNBEBIM_ != false) {
-        output.writeBool(14, lKIIDNBEBIM_);
+      if (eNMJGOECBHJ_ != 0) {
+        output.writeUInt32(6, eNMJGOECBHJ_);
       }
-      if (getCKBLJCHDKPOList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(cKBLJCHDKPOMemoizedSerializedSize);
+      if (id_ != 0) {
+        output.writeUInt32(12, id_);
       }
-      for (int i = 0; i < cKBLJCHDKPO_.size(); i++) {
-        output.writeUInt32NoTag(cKBLJCHDKPO_.getInt(i));
+      if (aMNPJBHDNOL_ != emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE.NIOAGEJFLBE_NONE.getNumber()) {
+        output.writeEnum(13, aMNPJBHDNOL_);
       }
-      if (fCOJGHNMIKK_ != 0) {
-        output.writeUInt32(20001, fCOJGHNMIKK_);
-      }
-      if (lBIEHJGLEFK_ != false) {
-        output.writeBool(20005, lBIEHJGLEFK_);
+      if (eCBKNGGJMEP_ != false) {
+        output.writeBool(14, eCBKNGGJMEP_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (gCKDBLEMLNM_ != 0) {
+      if (fDGCEIHCLAE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, gCKDBLEMLNM_);
+          .computeUInt32Size(1, fDGCEIHCLAE_);
       }
-      if (id_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, id_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < hNKNPOMDGLK_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(hNKNPOMDGLK_.getInt(i));
+        }
+        size += dataSize;
+        if (!getHNKNPOMDGLKList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        hNKNPOMDGLKMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -356,35 +366,25 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
         }
         npcIdListMemoizedSerializedSize = dataSize;
       }
-      if (bHHGGMIGHHL_ != emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.FGJFGPAPOHE_NONE.getNumber()) {
+      if (aJNKBGOCHAL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, bHHGGMIGHHL_);
+          .computeBoolSize(5, aJNKBGOCHAL_);
       }
-      if (lKIIDNBEBIM_ != false) {
+      if (eNMJGOECBHJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, lKIIDNBEBIM_);
+          .computeUInt32Size(6, eNMJGOECBHJ_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < cKBLJCHDKPO_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(cKBLJCHDKPO_.getInt(i));
-        }
-        size += dataSize;
-        if (!getCKBLJCHDKPOList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        cKBLJCHDKPOMemoizedSerializedSize = dataSize;
-      }
-      if (fCOJGHNMIKK_ != 0) {
+      if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, fCOJGHNMIKK_);
+          .computeUInt32Size(12, id_);
       }
-      if (lBIEHJGLEFK_ != false) {
+      if (aMNPJBHDNOL_ != emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE.NIOAGEJFLBE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20005, lBIEHJGLEFK_);
+          .computeEnumSize(13, aMNPJBHDNOL_);
+      }
+      if (eCBKNGGJMEP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, eCBKNGGJMEP_);
       }
       return size;
     }
@@ -410,21 +410,21 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.ExamInfo._ExamInfo other = (emu.grasscutter.net.proto.ExamInfo._ExamInfo) obj;
 
-      if (!getCKBLJCHDKPOList()
-          .equals(other.getCKBLJCHDKPOList())) return false;
+      if (getFDGCEIHCLAE()
+          != other.getFDGCEIHCLAE()) return false;
+      if (!getHNKNPOMDGLKList()
+          .equals(other.getHNKNPOMDGLKList())) return false;
       if (!getNpcIdListList()
           .equals(other.getNpcIdListList())) return false;
-      if (getFCOJGHNMIKK()
-          != other.getFCOJGHNMIKK()) return false;
-      if (bHHGGMIGHHL_ != other.bHHGGMIGHHL_) return false;
+      if (getAJNKBGOCHAL()
+          != other.getAJNKBGOCHAL()) return false;
+      if (getENMJGOECBHJ()
+          != other.getENMJGOECBHJ()) return false;
       if (getId()
           != other.getId()) return false;
-      if (getGCKDBLEMLNM()
-          != other.getGCKDBLEMLNM()) return false;
-      if (getLKIIDNBEBIM()
-          != other.getLKIIDNBEBIM()) return false;
-      if (getLBIEHJGLEFK()
-          != other.getLBIEHJGLEFK()) return false;
+      if (aMNPJBHDNOL_ != other.aMNPJBHDNOL_) return false;
+      if (getECBKNGGJMEP()
+          != other.getECBKNGGJMEP()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -436,28 +436,28 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getCKBLJCHDKPOCount() > 0) {
-        hash = (37 * hash) + CKBLJCHDKPO_FIELD_NUMBER;
-        hash = (53 * hash) + getCKBLJCHDKPOList().hashCode();
+      hash = (37 * hash) + FDGCEIHCLAE_FIELD_NUMBER;
+      hash = (53 * hash) + getFDGCEIHCLAE();
+      if (getHNKNPOMDGLKCount() > 0) {
+        hash = (37 * hash) + HNKNPOMDGLK_FIELD_NUMBER;
+        hash = (53 * hash) + getHNKNPOMDGLKList().hashCode();
       }
       if (getNpcIdListCount() > 0) {
         hash = (37 * hash) + NPC_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getNpcIdListList().hashCode();
       }
-      hash = (37 * hash) + FCOJGHNMIKK_FIELD_NUMBER;
-      hash = (53 * hash) + getFCOJGHNMIKK();
-      hash = (37 * hash) + BHHGGMIGHHL_FIELD_NUMBER;
-      hash = (53 * hash) + bHHGGMIGHHL_;
+      hash = (37 * hash) + AJNKBGOCHAL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getAJNKBGOCHAL());
+      hash = (37 * hash) + ENMJGOECBHJ_FIELD_NUMBER;
+      hash = (53 * hash) + getENMJGOECBHJ();
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + getId();
-      hash = (37 * hash) + GCKDBLEMLNM_FIELD_NUMBER;
-      hash = (53 * hash) + getGCKDBLEMLNM();
-      hash = (37 * hash) + LKIIDNBEBIM_FIELD_NUMBER;
+      hash = (37 * hash) + AMNPJBHDNOL_FIELD_NUMBER;
+      hash = (53 * hash) + aMNPJBHDNOL_;
+      hash = (37 * hash) + ECBKNGGJMEP_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLKIIDNBEBIM());
-      hash = (37 * hash) + LBIEHJGLEFK_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLBIEHJGLEFK());
+          getECBKNGGJMEP());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -589,14 +589,14 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cKBLJCHDKPO_ = emptyIntList();
+        fDGCEIHCLAE_ = 0;
+        hNKNPOMDGLK_ = emptyIntList();
         npcIdList_ = emptyIntList();
-        fCOJGHNMIKK_ = 0;
-        bHHGGMIGHHL_ = 0;
+        aJNKBGOCHAL_ = false;
+        eNMJGOECBHJ_ = 0;
         id_ = 0;
-        gCKDBLEMLNM_ = 0;
-        lKIIDNBEBIM_ = false;
-        lBIEHJGLEFK_ = false;
+        aMNPJBHDNOL_ = 0;
+        eCBKNGGJMEP_ = false;
         return this;
       }
 
@@ -631,30 +631,30 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.ExamInfo._ExamInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          cKBLJCHDKPO_.makeImmutable();
-          result.cKBLJCHDKPO_ = cKBLJCHDKPO_;
+          result.fDGCEIHCLAE_ = fDGCEIHCLAE_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          hNKNPOMDGLK_.makeImmutable();
+          result.hNKNPOMDGLK_ = hNKNPOMDGLK_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           npcIdList_.makeImmutable();
           result.npcIdList_ = npcIdList_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.fCOJGHNMIKK_ = fCOJGHNMIKK_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.bHHGGMIGHHL_ = bHHGGMIGHHL_;
+          result.aJNKBGOCHAL_ = aJNKBGOCHAL_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.id_ = id_;
+          result.eNMJGOECBHJ_ = eNMJGOECBHJ_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.gCKDBLEMLNM_ = gCKDBLEMLNM_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.lKIIDNBEBIM_ = lKIIDNBEBIM_;
+          result.aMNPJBHDNOL_ = aMNPJBHDNOL_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.lBIEHJGLEFK_ = lBIEHJGLEFK_;
+          result.eCBKNGGJMEP_ = eCBKNGGJMEP_;
         }
       }
 
@@ -670,14 +670,17 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ExamInfo._ExamInfo other) {
         if (other == emu.grasscutter.net.proto.ExamInfo._ExamInfo.getDefaultInstance()) return this;
-        if (!other.cKBLJCHDKPO_.isEmpty()) {
-          if (cKBLJCHDKPO_.isEmpty()) {
-            cKBLJCHDKPO_ = other.cKBLJCHDKPO_;
-            cKBLJCHDKPO_.makeImmutable();
-            bitField0_ |= 0x00000001;
+        if (other.getFDGCEIHCLAE() != 0) {
+          setFDGCEIHCLAE(other.getFDGCEIHCLAE());
+        }
+        if (!other.hNKNPOMDGLK_.isEmpty()) {
+          if (hNKNPOMDGLK_.isEmpty()) {
+            hNKNPOMDGLK_ = other.hNKNPOMDGLK_;
+            hNKNPOMDGLK_.makeImmutable();
+            bitField0_ |= 0x00000002;
           } else {
-            ensureCKBLJCHDKPOIsMutable();
-            cKBLJCHDKPO_.addAll(other.cKBLJCHDKPO_);
+            ensureHNKNPOMDGLKIsMutable();
+            hNKNPOMDGLK_.addAll(other.hNKNPOMDGLK_);
           }
           onChanged();
         }
@@ -685,30 +688,27 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
           if (npcIdList_.isEmpty()) {
             npcIdList_ = other.npcIdList_;
             npcIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000004;
           } else {
             ensureNpcIdListIsMutable();
             npcIdList_.addAll(other.npcIdList_);
           }
           onChanged();
         }
-        if (other.getFCOJGHNMIKK() != 0) {
-          setFCOJGHNMIKK(other.getFCOJGHNMIKK());
+        if (other.getAJNKBGOCHAL() != false) {
+          setAJNKBGOCHAL(other.getAJNKBGOCHAL());
         }
-        if (other.bHHGGMIGHHL_ != 0) {
-          setBHHGGMIGHHLValue(other.getBHHGGMIGHHLValue());
+        if (other.getENMJGOECBHJ() != 0) {
+          setENMJGOECBHJ(other.getENMJGOECBHJ());
         }
         if (other.getId() != 0) {
           setId(other.getId());
         }
-        if (other.getGCKDBLEMLNM() != 0) {
-          setGCKDBLEMLNM(other.getGCKDBLEMLNM());
+        if (other.aMNPJBHDNOL_ != 0) {
+          setAMNPJBHDNOLValue(other.getAMNPJBHDNOLValue());
         }
-        if (other.getLKIIDNBEBIM() != false) {
-          setLKIIDNBEBIM(other.getLKIIDNBEBIM());
-        }
-        if (other.getLBIEHJGLEFK() != false) {
-          setLBIEHJGLEFK(other.getLBIEHJGLEFK());
+        if (other.getECBKNGGJMEP() != false) {
+          setECBKNGGJMEP(other.getECBKNGGJMEP());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -734,23 +734,34 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
+              case 8: {
+                fDGCEIHCLAE_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
               case 24: {
-                gCKDBLEMLNM_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                int v = input.readUInt32();
+                ensureHNKNPOMDGLKIsMutable();
+                hNKNPOMDGLK_.addInt(v);
                 break;
               } // case 24
-              case 64: {
-                id_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureHNKNPOMDGLKIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  hNKNPOMDGLK_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
                 break;
-              } // case 64
-              case 72: {
+              } // case 26
+              case 32: {
                 int v = input.readUInt32();
                 ensureNpcIdListIsMutable();
                 npcIdList_.addInt(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureNpcIdListIsMutable();
@@ -759,43 +770,32 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
-              case 104: {
-                bHHGGMIGHHL_ = input.readEnum();
+              } // case 34
+              case 40: {
+                aJNKBGOCHAL_ = input.readBool();
                 bitField0_ |= 0x00000008;
+                break;
+              } // case 40
+              case 48: {
+                eNMJGOECBHJ_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 48
+              case 96: {
+                id_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 96
+              case 104: {
+                aMNPJBHDNOL_ = input.readEnum();
+                bitField0_ |= 0x00000040;
                 break;
               } // case 104
               case 112: {
-                lKIIDNBEBIM_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 112
-              case 160000: {
-                int v = input.readUInt32();
-                ensureCKBLJCHDKPOIsMutable();
-                cKBLJCHDKPO_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureCKBLJCHDKPOIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  cKBLJCHDKPO_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                fCOJGHNMIKK_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160008
-              case 160040: {
-                lBIEHJGLEFK_ = input.readBool();
+                eCBKNGGJMEP_ = input.readBool();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 160040
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -813,86 +813,118 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList cKBLJCHDKPO_ = emptyIntList();
-      private void ensureCKBLJCHDKPOIsMutable() {
-        if (!cKBLJCHDKPO_.isModifiable()) {
-          cKBLJCHDKPO_ = makeMutableCopy(cKBLJCHDKPO_);
-        }
-        bitField0_ |= 0x00000001;
+      private int fDGCEIHCLAE_ ;
+      /**
+       * <code>uint32 FDGCEIHCLAE = 1;</code>
+       * @return The fDGCEIHCLAE.
+       */
+      @java.lang.Override
+      public int getFDGCEIHCLAE() {
+        return fDGCEIHCLAE_;
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
-       * @return A list containing the cKBLJCHDKPO.
+       * <code>uint32 FDGCEIHCLAE = 1;</code>
+       * @param value The fDGCEIHCLAE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFDGCEIHCLAE(int value) {
+
+        fDGCEIHCLAE_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 FDGCEIHCLAE = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFDGCEIHCLAE() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        fDGCEIHCLAE_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList hNKNPOMDGLK_ = emptyIntList();
+      private void ensureHNKNPOMDGLKIsMutable() {
+        if (!hNKNPOMDGLK_.isModifiable()) {
+          hNKNPOMDGLK_ = makeMutableCopy(hNKNPOMDGLK_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
+       * @return A list containing the hNKNPOMDGLK.
        */
       public java.util.List<java.lang.Integer>
-          getCKBLJCHDKPOList() {
-        cKBLJCHDKPO_.makeImmutable();
-        return cKBLJCHDKPO_;
+          getHNKNPOMDGLKList() {
+        hNKNPOMDGLK_.makeImmutable();
+        return hNKNPOMDGLK_;
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
-       * @return The count of cKBLJCHDKPO.
+       * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
+       * @return The count of hNKNPOMDGLK.
        */
-      public int getCKBLJCHDKPOCount() {
-        return cKBLJCHDKPO_.size();
+      public int getHNKNPOMDGLKCount() {
+        return hNKNPOMDGLK_.size();
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
+       * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
        * @param index The index of the element to return.
-       * @return The cKBLJCHDKPO at the given index.
+       * @return The hNKNPOMDGLK at the given index.
        */
-      public int getCKBLJCHDKPO(int index) {
-        return cKBLJCHDKPO_.getInt(index);
+      public int getHNKNPOMDGLK(int index) {
+        return hNKNPOMDGLK_.getInt(index);
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
+       * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
        * @param index The index to set the value at.
-       * @param value The cKBLJCHDKPO to set.
+       * @param value The hNKNPOMDGLK to set.
        * @return This builder for chaining.
        */
-      public Builder setCKBLJCHDKPO(
+      public Builder setHNKNPOMDGLK(
           int index, int value) {
 
-        ensureCKBLJCHDKPOIsMutable();
-        cKBLJCHDKPO_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        ensureHNKNPOMDGLKIsMutable();
+        hNKNPOMDGLK_.setInt(index, value);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
-       * @param value The cKBLJCHDKPO to add.
+       * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
+       * @param value The hNKNPOMDGLK to add.
        * @return This builder for chaining.
        */
-      public Builder addCKBLJCHDKPO(int value) {
+      public Builder addHNKNPOMDGLK(int value) {
 
-        ensureCKBLJCHDKPOIsMutable();
-        cKBLJCHDKPO_.addInt(value);
-        bitField0_ |= 0x00000001;
+        ensureHNKNPOMDGLKIsMutable();
+        hNKNPOMDGLK_.addInt(value);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
-       * @param values The cKBLJCHDKPO to add.
+       * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
+       * @param values The hNKNPOMDGLK to add.
        * @return This builder for chaining.
        */
-      public Builder addAllCKBLJCHDKPO(
+      public Builder addAllHNKNPOMDGLK(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureCKBLJCHDKPOIsMutable();
+        ensureHNKNPOMDGLKIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, cKBLJCHDKPO_);
-        bitField0_ |= 0x00000001;
+            values, hNKNPOMDGLK_);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CKBLJCHDKPO = 20000;</code>
+       * <code>repeated uint32 HNKNPOMDGLK = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCKBLJCHDKPO() {
-        cKBLJCHDKPO_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+      public Builder clearHNKNPOMDGLK() {
+        hNKNPOMDGLK_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -902,10 +934,10 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
         if (!npcIdList_.isModifiable()) {
           npcIdList_ = makeMutableCopy(npcIdList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @return A list containing the npcIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -914,14 +946,14 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
         return npcIdList_;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @return The count of npcIdList.
        */
       public int getNpcIdListCount() {
         return npcIdList_.size();
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @param index The index of the element to return.
        * @return The npcIdList at the given index.
        */
@@ -929,7 +961,7 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
         return npcIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @param index The index to set the value at.
        * @param value The npcIdList to set.
        * @return This builder for chaining.
@@ -939,12 +971,12 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
 
         ensureNpcIdListIsMutable();
         npcIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @param value The npcIdList to add.
        * @return This builder for chaining.
        */
@@ -952,12 +984,12 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
 
         ensureNpcIdListIsMutable();
         npcIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @param values The npcIdList to add.
        * @return This builder for chaining.
        */
@@ -966,108 +998,88 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
         ensureNpcIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, npcIdList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 npc_id_list = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNpcIdList() {
-        npcIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int fCOJGHNMIKK_ ;
-      /**
-       * <code>uint32 FCOJGHNMIKK = 20001;</code>
-       * @return The fCOJGHNMIKK.
-       */
-      @java.lang.Override
-      public int getFCOJGHNMIKK() {
-        return fCOJGHNMIKK_;
-      }
-      /**
-       * <code>uint32 FCOJGHNMIKK = 20001;</code>
-       * @param value The fCOJGHNMIKK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFCOJGHNMIKK(int value) {
-
-        fCOJGHNMIKK_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FCOJGHNMIKK = 20001;</code>
+       * <code>repeated uint32 npc_id_list = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFCOJGHNMIKK() {
+      public Builder clearNpcIdList() {
+        npcIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        fCOJGHNMIKK_ = 0;
         onChanged();
         return this;
       }
 
-      private int bHHGGMIGHHL_ = 0;
+      private boolean aJNKBGOCHAL_ ;
       /**
-       * <code>.FGJFGPAPOHE BHHGGMIGHHL = 13;</code>
-       * @return The enum numeric value on the wire for bHHGGMIGHHL.
-       */
-      @java.lang.Override public int getBHHGGMIGHHLValue() {
-        return bHHGGMIGHHL_;
-      }
-      /**
-       * <code>.FGJFGPAPOHE BHHGGMIGHHL = 13;</code>
-       * @param value The enum numeric value on the wire for bHHGGMIGHHL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBHHGGMIGHHLValue(int value) {
-        bHHGGMIGHHL_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.FGJFGPAPOHE BHHGGMIGHHL = 13;</code>
-       * @return The bHHGGMIGHHL.
+       * <code>bool AJNKBGOCHAL = 5;</code>
+       * @return The aJNKBGOCHAL.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE getBHHGGMIGHHL() {
-        emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE result = emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.forNumber(bHHGGMIGHHL_);
-        return result == null ? emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE.UNRECOGNIZED : result;
+      public boolean getAJNKBGOCHAL() {
+        return aJNKBGOCHAL_;
       }
       /**
-       * <code>.FGJFGPAPOHE BHHGGMIGHHL = 13;</code>
-       * @param value The bHHGGMIGHHL to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>bool AJNKBGOCHAL = 5;</code>
+       * @param value The aJNKBGOCHAL to set.
        * @return This builder for chaining.
        */
-      public Builder setBHHGGMIGHHL(emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.FGJFGPAPOHE value) {
-        java.util.Objects.requireNonNull(value);
+      public Builder setAJNKBGOCHAL(boolean value) {
+
+        aJNKBGOCHAL_ = value;
         bitField0_ |= 0x00000008;
-        bHHGGMIGHHL_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.FGJFGPAPOHE BHHGGMIGHHL = 13;</code>
+       * <code>bool AJNKBGOCHAL = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBHHGGMIGHHL() {
+      public Builder clearAJNKBGOCHAL() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        bHHGGMIGHHL_ = 0;
+        aJNKBGOCHAL_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int eNMJGOECBHJ_ ;
+      /**
+       * <code>uint32 ENMJGOECBHJ = 6;</code>
+       * @return The eNMJGOECBHJ.
+       */
+      @java.lang.Override
+      public int getENMJGOECBHJ() {
+        return eNMJGOECBHJ_;
+      }
+      /**
+       * <code>uint32 ENMJGOECBHJ = 6;</code>
+       * @param value The eNMJGOECBHJ to set.
+       * @return This builder for chaining.
+       */
+      public Builder setENMJGOECBHJ(int value) {
+
+        eNMJGOECBHJ_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 ENMJGOECBHJ = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearENMJGOECBHJ() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        eNMJGOECBHJ_ = 0;
         onChanged();
         return this;
       }
 
       private int id_ ;
       /**
-       * <code>uint32 id = 8;</code>
+       * <code>uint32 id = 12;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -1075,120 +1087,108 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
         return id_;
       }
       /**
-       * <code>uint32 id = 8;</code>
+       * <code>uint32 id = 12;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
       public Builder setId(int value) {
 
         id_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 id = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        id_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gCKDBLEMLNM_ ;
-      /**
-       * <code>uint32 GCKDBLEMLNM = 3;</code>
-       * @return The gCKDBLEMLNM.
-       */
-      @java.lang.Override
-      public int getGCKDBLEMLNM() {
-        return gCKDBLEMLNM_;
-      }
-      /**
-       * <code>uint32 GCKDBLEMLNM = 3;</code>
-       * @param value The gCKDBLEMLNM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGCKDBLEMLNM(int value) {
-
-        gCKDBLEMLNM_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 GCKDBLEMLNM = 3;</code>
+       * <code>uint32 id = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGCKDBLEMLNM() {
+      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        gCKDBLEMLNM_ = 0;
+        id_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean lKIIDNBEBIM_ ;
+      private int aMNPJBHDNOL_ = 0;
       /**
-       * <code>bool LKIIDNBEBIM = 14;</code>
-       * @return The lKIIDNBEBIM.
+       * <code>.NIOAGEJFLBE AMNPJBHDNOL = 13;</code>
+       * @return The enum numeric value on the wire for aMNPJBHDNOL.
        */
-      @java.lang.Override
-      public boolean getLKIIDNBEBIM() {
-        return lKIIDNBEBIM_;
+      @java.lang.Override public int getAMNPJBHDNOLValue() {
+        return aMNPJBHDNOL_;
       }
       /**
-       * <code>bool LKIIDNBEBIM = 14;</code>
-       * @param value The lKIIDNBEBIM to set.
+       * <code>.NIOAGEJFLBE AMNPJBHDNOL = 13;</code>
+       * @param value The enum numeric value on the wire for aMNPJBHDNOL to set.
        * @return This builder for chaining.
        */
-      public Builder setLKIIDNBEBIM(boolean value) {
-
-        lKIIDNBEBIM_ = value;
+      public Builder setAMNPJBHDNOLValue(int value) {
+        aMNPJBHDNOL_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>bool LKIIDNBEBIM = 14;</code>
+       * <code>.NIOAGEJFLBE AMNPJBHDNOL = 13;</code>
+       * @return The aMNPJBHDNOL.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE getAMNPJBHDNOL() {
+        emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE result = emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE.forNumber(aMNPJBHDNOL_);
+        return result == null ? emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.NIOAGEJFLBE AMNPJBHDNOL = 13;</code>
+       * @param value The aMNPJBHDNOL to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearLKIIDNBEBIM() {
+      public Builder setAMNPJBHDNOL(emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.NIOAGEJFLBE value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000040;
+        aMNPJBHDNOL_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.NIOAGEJFLBE AMNPJBHDNOL = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAMNPJBHDNOL() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        lKIIDNBEBIM_ = false;
+        aMNPJBHDNOL_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean lBIEHJGLEFK_ ;
+      private boolean eCBKNGGJMEP_ ;
       /**
-       * <code>bool LBIEHJGLEFK = 20005;</code>
-       * @return The lBIEHJGLEFK.
+       * <code>bool ECBKNGGJMEP = 14;</code>
+       * @return The eCBKNGGJMEP.
        */
       @java.lang.Override
-      public boolean getLBIEHJGLEFK() {
-        return lBIEHJGLEFK_;
+      public boolean getECBKNGGJMEP() {
+        return eCBKNGGJMEP_;
       }
       /**
-       * <code>bool LBIEHJGLEFK = 20005;</code>
-       * @param value The lBIEHJGLEFK to set.
+       * <code>bool ECBKNGGJMEP = 14;</code>
+       * @param value The eCBKNGGJMEP to set.
        * @return This builder for chaining.
        */
-      public Builder setLBIEHJGLEFK(boolean value) {
+      public Builder setECBKNGGJMEP(boolean value) {
 
-        lBIEHJGLEFK_ = value;
+        eCBKNGGJMEP_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>bool LBIEHJGLEFK = 20005;</code>
+       * <code>bool ECBKNGGJMEP = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLBIEHJGLEFK() {
+      public Builder clearECBKNGGJMEP() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        lBIEHJGLEFK_ = false;
+        eCBKNGGJMEP_ = false;
         onChanged();
         return this;
       }
@@ -1258,27 +1258,27 @@ public final class ExamInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017_ExamInfo.proto\032\021FGJFGPAPOHE.proto\"\276\001\n" +
-      "\t_ExamInfo\022\025\n\013CKBLJCHDKPO\030\240\234\001 \003(\r\022\023\n\013npc" +
-      "_id_list\030\t \003(\r\022\025\n\013FCOJGHNMIKK\030\241\234\001 \001(\r\022!\n" +
-      "\013BHHGGMIGHHL\030\r \001(\0162\014.FGJFGPAPOHE\022\n\n\002id\030\010" +
-      " \001(\r\022\023\n\013GCKDBLEMLNM\030\003 \001(\r\022\023\n\013LKIIDNBEBIM" +
-      "\030\016 \001(\010\022\025\n\013LBIEHJGLEFK\030\245\234\001 \001(\010B\033\n\031emu.gra" +
-      "sscutter.net.protob\006proto3"
+      "\n\017_ExamInfo.proto\032\021NIOAGEJFLBE.proto\"\270\001\n" +
+      "\t_ExamInfo\022\023\n\013FDGCEIHCLAE\030\001 \001(\r\022\023\n\013HNKNP" +
+      "OMDGLK\030\003 \003(\r\022\023\n\013npc_id_list\030\004 \003(\r\022\023\n\013AJN" +
+      "KBGOCHAL\030\005 \001(\010\022\023\n\013ENMJGOECBHJ\030\006 \001(\r\022\n\n\002i" +
+      "d\030\014 \001(\r\022!\n\013AMNPJBHDNOL\030\r \001(\0162\014.NIOAGEJFL" +
+      "BE\022\023\n\013ECBKNGGJMEP\030\016 \001(\010B\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.getDescriptor(),
         });
     internal_static__ExamInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__ExamInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ExamInfo_descriptor,
-        new java.lang.String[] { "CKBLJCHDKPO", "NpcIdList", "FCOJGHNMIKK", "BHHGGMIGHHL", "Id", "GCKDBLEMLNM", "LKIIDNBEBIM", "LBIEHJGLEFK", });
+        new java.lang.String[] { "FDGCEIHCLAE", "HNKNPOMDGLK", "NpcIdList", "AJNKBGOCHAL", "ENMJGOECBHJ", "Id", "AMNPJBHDNOL", "ECBKNGGJMEP", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.FGJFGPAPOHEOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.NIOAGEJFLBEOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -5,7 +5,7 @@ import emu.grasscutter.game.entity.EntityTeam;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.world.World;
 import emu.grasscutter.net.packet.BasePacket;
-import emu.grasscutter.net.proto.SystemHintOuterClass;
+import emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint;
 import emu.grasscutter.net.proto.SystemHintTypeOuterClass;
 import emu.grasscutter.server.born.BornIntroGate;
 import emu.grasscutter.server.game.GameServer;
@@ -130,7 +130,7 @@ public class HomeWorld extends World {
                         new PacketPlayerChatNotify(
                                 player,
                                 0,
-                                SystemHintOuterClass.SystemHint.newBuilder()
+                                SystemHint.newBuilder()
                                         .setType(
                                                 SystemHintTypeOuterClass.SystemHintType
                                                         .SYSTEM_HINT_TYPE_CHAT_ENTER_WORLD
@@ -176,7 +176,7 @@ public class HomeWorld extends World {
                 new PacketPlayerChatNotify(
                         player,
                         0,
-                        SystemHintOuterClass.SystemHint.newBuilder()
+                        SystemHint.newBuilder()
                                 .setType(
                                         SystemHintTypeOuterClass.SystemHintType
                                                 .SYSTEM_HINT_TYPE_CHAT_LEAVE_WORLD

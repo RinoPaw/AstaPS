@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24279
+message MoveTeamRsp {
+  uint32 source_team_id = 2;
+  int32 retcode = 7;
+  uint32 target_team_id = 9;
+}

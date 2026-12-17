@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondDungeonRoomListSource.proto";
+import "MPHAACLDKDB.proto";
+import "_UgcDungeonBrief.proto";
+
+// CmdId: 6684
+message GetUgcDungeonRoomListRsp {
+  int32 retcode = 4;
+  repeated MPHAACLDKDB OKNGHIHDDFN = 10;
+  BeyondDungeonRoomListSource list_source = 12;
+  repeated _UgcDungeonBrief dungeon_brief_list = 15;
+}

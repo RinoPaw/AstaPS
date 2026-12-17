@@ -31,30 +31,34 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 3;</code>
+     * <code>uint64 avatar_guid = 1;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 cur_level = 12;</code>
+     * <code>uint32 cur_level = 2;</code>
      * @return The curLevel.
      */
     int getCurLevel();
 
     /**
-     * <code>uint32 old_level = 5;</code>
-     * @return The oldLevel.
-     */
-    int getOldLevel();
-
-    /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
+
+    /**
+     * <code>uint32 old_level = 13;</code>
+     * @return The oldLevel.
+     */
+    int getOldLevel();
   }
   /**
+   * <pre>
+   * CmdId: 5385
+   * </pre>
+   *
    * Protobuf type {@code AvatarUpgradeRsp}
    */
   public static final class AvatarUpgradeRsp extends
@@ -96,10 +100,10 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.AvatarUpgradeRspOuterClass.AvatarUpgradeRsp.class, emu.grasscutter.net.proto.AvatarUpgradeRspOuterClass.AvatarUpgradeRsp.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 3;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 1;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 3;</code>
+     * <code>uint64 avatar_guid = 1;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -107,10 +111,10 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
       return avatarGuid_;
     }
 
-    public static final int CUR_LEVEL_FIELD_NUMBER = 12;
+    public static final int CUR_LEVEL_FIELD_NUMBER = 2;
     private int curLevel_ = 0;
     /**
-     * <code>uint32 cur_level = 12;</code>
+     * <code>uint32 cur_level = 2;</code>
      * @return The curLevel.
      */
     @java.lang.Override
@@ -118,26 +122,26 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
       return curLevel_;
     }
 
-    public static final int OLD_LEVEL_FIELD_NUMBER = 5;
-    private int oldLevel_ = 0;
-    /**
-     * <code>uint32 old_level = 5;</code>
-     * @return The oldLevel.
-     */
-    @java.lang.Override
-    public int getOldLevel() {
-      return oldLevel_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
+    }
+
+    public static final int OLD_LEVEL_FIELD_NUMBER = 13;
+    private int oldLevel_ = 0;
+    /**
+     * <code>uint32 old_level = 13;</code>
+     * @return The oldLevel.
+     */
+    @java.lang.Override
+    public int getOldLevel() {
+      return oldLevel_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -155,16 +159,16 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(3, avatarGuid_);
-      }
-      if (oldLevel_ != 0) {
-        output.writeUInt32(5, oldLevel_);
+        output.writeUInt64(1, avatarGuid_);
       }
       if (curLevel_ != 0) {
-        output.writeUInt32(12, curLevel_);
+        output.writeUInt32(2, curLevel_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(12, retcode_);
+      }
+      if (oldLevel_ != 0) {
+        output.writeUInt32(13, oldLevel_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -172,19 +176,19 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
       int size = 0;
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(3, avatarGuid_);
-      }
-      if (oldLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, oldLevel_);
+          .computeUInt64Size(1, avatarGuid_);
       }
       if (curLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, curLevel_);
+          .computeUInt32Size(2, curLevel_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(12, retcode_);
+      }
+      if (oldLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, oldLevel_);
       }
       return size;
     }
@@ -214,10 +218,10 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
           != other.getAvatarGuid()) return false;
       if (getCurLevel()
           != other.getCurLevel()) return false;
-      if (getOldLevel()
-          != other.getOldLevel()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getOldLevel()
+          != other.getOldLevel()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -234,10 +238,10 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
           getAvatarGuid());
       hash = (37 * hash) + CUR_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getCurLevel();
-      hash = (37 * hash) + OLD_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getOldLevel();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + OLD_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getOldLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -336,6 +340,10 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5385
+     * </pre>
+     *
      * Protobuf type {@code AvatarUpgradeRsp}
      */
     public static final class Builder extends
@@ -371,8 +379,8 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
         bitField0_ = 0;
         avatarGuid_ = 0L;
         curLevel_ = 0;
-        oldLevel_ = 0;
         retcode_ = 0;
+        oldLevel_ = 0;
         return this;
       }
 
@@ -413,10 +421,10 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
           result.curLevel_ = curLevel_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.oldLevel_ = oldLevel_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.retcode_ = retcode_;
+          result.oldLevel_ = oldLevel_;
         }
       }
 
@@ -438,11 +446,11 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
         if (other.getCurLevel() != 0) {
           setCurLevel(other.getCurLevel());
         }
-        if (other.getOldLevel() != 0) {
-          setOldLevel(other.getOldLevel());
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (other.getOldLevel() != 0) {
+          setOldLevel(other.getOldLevel());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,26 +476,26 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 40: {
-                oldLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 96: {
+              } // case 8
+              case 16: {
                 curLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
-              case 112: {
+              } // case 16
+              case 96: {
                 retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              case 104: {
+                oldLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 112
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -507,7 +515,7 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 3;</code>
+       * <code>uint64 avatar_guid = 1;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -515,7 +523,7 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 3;</code>
+       * <code>uint64 avatar_guid = 1;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -527,7 +535,7 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 3;</code>
+       * <code>uint64 avatar_guid = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -539,7 +547,7 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
 
       private int curLevel_ ;
       /**
-       * <code>uint32 cur_level = 12;</code>
+       * <code>uint32 cur_level = 2;</code>
        * @return The curLevel.
        */
       @java.lang.Override
@@ -547,7 +555,7 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
         return curLevel_;
       }
       /**
-       * <code>uint32 cur_level = 12;</code>
+       * <code>uint32 cur_level = 2;</code>
        * @param value The curLevel to set.
        * @return This builder for chaining.
        */
@@ -559,7 +567,7 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 cur_level = 12;</code>
+       * <code>uint32 cur_level = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurLevel() {
@@ -569,41 +577,9 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private int oldLevel_ ;
-      /**
-       * <code>uint32 old_level = 5;</code>
-       * @return The oldLevel.
-       */
-      @java.lang.Override
-      public int getOldLevel() {
-        return oldLevel_;
-      }
-      /**
-       * <code>uint32 old_level = 5;</code>
-       * @param value The oldLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOldLevel(int value) {
-
-        oldLevel_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 old_level = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOldLevel() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        oldLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -611,24 +587,56 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
       public Builder setRetcode(int value) {
 
         retcode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int oldLevel_ ;
+      /**
+       * <code>uint32 old_level = 13;</code>
+       * @return The oldLevel.
+       */
+      @java.lang.Override
+      public int getOldLevel() {
+        return oldLevel_;
+      }
+      /**
+       * <code>uint32 old_level = 13;</code>
+       * @param value The oldLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOldLevel(int value) {
+
+        oldLevel_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>uint32 old_level = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearOldLevel() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        retcode_ = 0;
+        oldLevel_ = 0;
         onChanged();
         return this;
       }
@@ -699,8 +707,8 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026AvatarUpgradeRsp.proto\"^\n\020AvatarUpgrad" +
-      "eRsp\022\023\n\013avatar_guid\030\003 \001(\004\022\021\n\tcur_level\030\014" +
-      " \001(\r\022\021\n\told_level\030\005 \001(\r\022\017\n\007retcode\030\016 \001(\005" +
+      "eRsp\022\023\n\013avatar_guid\030\001 \001(\004\022\021\n\tcur_level\030\002" +
+      " \001(\r\022\017\n\007retcode\030\014 \001(\005\022\021\n\told_level\030\r \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -712,7 +720,7 @@ public final class AvatarUpgradeRspOuterClass extends com.google.protobuf.Genera
     internal_static_AvatarUpgradeRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarUpgradeRsp_descriptor,
-        new java.lang.String[] { "AvatarGuid", "CurLevel", "OldLevel", "Retcode", });
+        new java.lang.String[] { "AvatarGuid", "CurLevel", "Retcode", "OldLevel", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

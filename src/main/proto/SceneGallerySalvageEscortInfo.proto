@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SceneGallerySalvageEscortInfo {
+  uint32 monster_count = 1;
+  uint32 AEMEPFHLNMB = 2;
+  uint32 max_monster_count = 3;
+  uint32 NGLLBIAJNJJ = 4;
+}

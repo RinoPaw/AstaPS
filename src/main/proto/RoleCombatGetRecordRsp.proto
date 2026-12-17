@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_RoleCombatMonthlyDetail.proto";
+
+// CmdId: 26428
+message RoleCombatGetRecordRsp {
+  repeated _RoleCombatMonthlyDetail monthly_detail_list = 14;
+  int32 retcode = 15;
+}

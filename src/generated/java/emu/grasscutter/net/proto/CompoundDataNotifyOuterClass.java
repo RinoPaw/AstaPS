@@ -31,47 +31,51 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 unlock_compound_list = 13;</code>
+     * <code>repeated uint32 unlock_compound_list = 3;</code>
      * @return A list containing the unlockCompoundList.
      */
     java.util.List<java.lang.Integer> getUnlockCompoundListList();
     /**
-     * <code>repeated uint32 unlock_compound_list = 13;</code>
+     * <code>repeated uint32 unlock_compound_list = 3;</code>
      * @return The count of unlockCompoundList.
      */
     int getUnlockCompoundListCount();
     /**
-     * <code>repeated uint32 unlock_compound_list = 13;</code>
+     * <code>repeated uint32 unlock_compound_list = 3;</code>
      * @param index The index of the element to return.
      * @return The unlockCompoundList at the given index.
      */
     int getUnlockCompoundList(int index);
 
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> 
         getCompoundQueDataListList();
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData getCompoundQueDataList(int index);
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     int getCompoundQueDataListCount();
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder> 
         getCompoundQueDataListOrBuilderList();
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder getCompoundQueDataListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 4083
+   * </pre>
+   *
    * Protobuf type {@code CompoundDataNotify}
    */
   public static final class CompoundDataNotify extends
@@ -115,12 +119,12 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.CompoundDataNotifyOuterClass.CompoundDataNotify.class, emu.grasscutter.net.proto.CompoundDataNotifyOuterClass.CompoundDataNotify.Builder.class);
     }
 
-    public static final int UNLOCK_COMPOUND_LIST_FIELD_NUMBER = 13;
+    public static final int UNLOCK_COMPOUND_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList unlockCompoundList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 unlock_compound_list = 13;</code>
+     * <code>repeated uint32 unlock_compound_list = 3;</code>
      * @return A list containing the unlockCompoundList.
      */
     @java.lang.Override
@@ -129,14 +133,14 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
       return unlockCompoundList_;
     }
     /**
-     * <code>repeated uint32 unlock_compound_list = 13;</code>
+     * <code>repeated uint32 unlock_compound_list = 3;</code>
      * @return The count of unlockCompoundList.
      */
     public int getUnlockCompoundListCount() {
       return unlockCompoundList_.size();
     }
     /**
-     * <code>repeated uint32 unlock_compound_list = 13;</code>
+     * <code>repeated uint32 unlock_compound_list = 3;</code>
      * @param index The index of the element to return.
      * @return The unlockCompoundList at the given index.
      */
@@ -145,18 +149,18 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
     }
     private int unlockCompoundListMemoizedSerializedSize = -1;
 
-    public static final int COMPOUND_QUE_DATA_LIST_FIELD_NUMBER = 11;
+    public static final int COMPOUND_QUE_DATA_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> compoundQueDataList_;
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> getCompoundQueDataListList() {
       return compoundQueDataList_;
     }
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder> 
@@ -164,21 +168,21 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
       return compoundQueDataList_;
     }
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     @java.lang.Override
     public int getCompoundQueDataListCount() {
       return compoundQueDataList_.size();
     }
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData getCompoundQueDataList(int index) {
       return compoundQueDataList_.get(index);
     }
     /**
-     * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+     * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder getCompoundQueDataListOrBuilder(
@@ -201,29 +205,20 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < compoundQueDataList_.size(); i++) {
-        output.writeMessage(11, compoundQueDataList_.get(i));
-      }
       if (getUnlockCompoundListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(unlockCompoundListMemoizedSerializedSize);
       }
       for (int i = 0; i < unlockCompoundList_.size(); i++) {
         output.writeUInt32NoTag(unlockCompoundList_.getInt(i));
       }
+      for (int i = 0; i < compoundQueDataList_.size(); i++) {
+        output.writeMessage(9, compoundQueDataList_.get(i));
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = compoundQueDataList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(compoundQueDataList_.get(i));
-            }
-            size += 1 * count;
-          }
       {
         int dataSize = 0;
         for (int i = 0; i < unlockCompoundList_.size(); i++) {
@@ -238,6 +233,15 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         }
         unlockCompoundListMemoizedSerializedSize = dataSize;
       }
+
+          {
+            final int count = compoundQueDataList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(compoundQueDataList_.get(i));
+            }
+            size += 1 * count;
+          }
       return size;
     }
     @java.lang.Override
@@ -383,6 +387,10 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4083
+     * </pre>
+     *
      * Protobuf type {@code CompoundDataNotify}
      */
     public static final class Builder extends
@@ -549,7 +557,23 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 90: {
+              case 24: {
+                int v = input.readUInt32();
+                ensureUnlockCompoundListIsMutable();
+                unlockCompoundList_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureUnlockCompoundListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  unlockCompoundList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 74: {
                 emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.parser(),
@@ -561,23 +585,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
                   compoundQueDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
-              case 104: {
-                int v = input.readUInt32();
-                ensureUnlockCompoundListIsMutable();
-                unlockCompoundList_.addInt(v);
-                break;
-              } // case 104
-              case 106: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureUnlockCompoundListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  unlockCompoundList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 106
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -603,7 +611,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 unlock_compound_list = 13;</code>
+       * <code>repeated uint32 unlock_compound_list = 3;</code>
        * @return A list containing the unlockCompoundList.
        */
       public java.util.List<java.lang.Integer>
@@ -612,14 +620,14 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return unlockCompoundList_;
       }
       /**
-       * <code>repeated uint32 unlock_compound_list = 13;</code>
+       * <code>repeated uint32 unlock_compound_list = 3;</code>
        * @return The count of unlockCompoundList.
        */
       public int getUnlockCompoundListCount() {
         return unlockCompoundList_.size();
       }
       /**
-       * <code>repeated uint32 unlock_compound_list = 13;</code>
+       * <code>repeated uint32 unlock_compound_list = 3;</code>
        * @param index The index of the element to return.
        * @return The unlockCompoundList at the given index.
        */
@@ -627,7 +635,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return unlockCompoundList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 unlock_compound_list = 13;</code>
+       * <code>repeated uint32 unlock_compound_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The unlockCompoundList to set.
        * @return This builder for chaining.
@@ -642,7 +650,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 unlock_compound_list = 13;</code>
+       * <code>repeated uint32 unlock_compound_list = 3;</code>
        * @param value The unlockCompoundList to add.
        * @return This builder for chaining.
        */
@@ -655,7 +663,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 unlock_compound_list = 13;</code>
+       * <code>repeated uint32 unlock_compound_list = 3;</code>
        * @param values The unlockCompoundList to add.
        * @return This builder for chaining.
        */
@@ -669,7 +677,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 unlock_compound_list = 13;</code>
+       * <code>repeated uint32 unlock_compound_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockCompoundList() {
@@ -692,7 +700,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder> compoundQueDataListBuilder_;
 
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> getCompoundQueDataListList() {
         if (compoundQueDataListBuilder_ == null) {
@@ -702,7 +710,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public int getCompoundQueDataListCount() {
         if (compoundQueDataListBuilder_ == null) {
@@ -712,7 +720,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData getCompoundQueDataList(int index) {
         if (compoundQueDataListBuilder_ == null) {
@@ -722,7 +730,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public Builder setCompoundQueDataList(
           int index, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData value) {
@@ -737,7 +745,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public Builder setCompoundQueDataList(
           int index, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder builderForValue) {
@@ -751,7 +759,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public Builder addCompoundQueDataList(emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData value) {
         if (compoundQueDataListBuilder_ == null) {
@@ -765,7 +773,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public Builder addCompoundQueDataList(
           int index, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData value) {
@@ -780,7 +788,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public Builder addCompoundQueDataList(
           emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder builderForValue) {
@@ -794,7 +802,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public Builder addCompoundQueDataList(
           int index, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder builderForValue) {
@@ -808,7 +816,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public Builder addAllCompoundQueDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData> values) {
@@ -823,7 +831,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public Builder clearCompoundQueDataList() {
         if (compoundQueDataListBuilder_ == null) {
@@ -836,7 +844,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public Builder removeCompoundQueDataList(int index) {
         if (compoundQueDataListBuilder_ == null) {
@@ -849,14 +857,14 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder getCompoundQueDataListBuilder(
           int index) {
         return internalGetCompoundQueDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder getCompoundQueDataListOrBuilder(
           int index) {
@@ -866,7 +874,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueDataOrBuilder> 
            getCompoundQueDataListOrBuilderList() {
@@ -877,14 +885,14 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder addCompoundQueDataListBuilder() {
         return internalGetCompoundQueDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.getDefaultInstance());
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder addCompoundQueDataListBuilder(
           int index) {
@@ -892,7 +900,7 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.getDefaultInstance());
       }
       /**
-       * <code>repeated .CompoundQueueData compound_que_data_list = 11;</code>
+       * <code>repeated .CompoundQueueData compound_que_data_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CompoundQueueDataOuterClass.CompoundQueueData.Builder> 
            getCompoundQueDataListBuilderList() {
@@ -980,8 +988,8 @@ public final class CompoundDataNotifyOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030CompoundDataNotify.proto\032\027CompoundQueu" +
       "eData.proto\"f\n\022CompoundDataNotify\022\034\n\024unl" +
-      "ock_compound_list\030\r \003(\r\0222\n\026compound_que_" +
-      "data_list\030\013 \003(\0132\022.CompoundQueueDataB\033\n\031e" +
+      "ock_compound_list\030\003 \003(\r\0222\n\026compound_que_" +
+      "data_list\030\t \003(\0132\022.CompoundQueueDataB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

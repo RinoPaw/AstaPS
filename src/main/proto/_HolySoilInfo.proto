@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActiveOrFinishedType.proto";
+import "_HolySoilStateInfo.proto";
+
+message _HolySoilInfo {
+  repeated _HolySoilStateInfo _state_info_list = 8;
+  repeated uint32 CFHJOAEAMCF = 10;
+  _ActiveOrFinishedType status = 15;
+}

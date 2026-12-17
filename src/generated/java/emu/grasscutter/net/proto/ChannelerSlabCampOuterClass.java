@@ -31,6 +31,18 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 group_id = 1;</code>
+     * @return The groupId.
+     */
+    int getGroupId();
+
+    /**
+     * <code>uint32 reward_id = 2;</code>
+     * @return The rewardId.
+     */
+    int getRewardId();
+
+    /**
      * <code>.Vector pos = 3;</code>
      * @return Whether the pos field is set.
      */
@@ -46,22 +58,10 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>uint32 group_id = 1;</code>
-     * @return The groupId.
-     */
-    int getGroupId();
-
-    /**
      * <code>uint32 buff_num = 4;</code>
      * @return The buffNum.
      */
     int getBuffNum();
-
-    /**
-     * <code>uint32 reward_id = 2;</code>
-     * @return The rewardId.
-     */
-    int getRewardId();
   }
   /**
    * Protobuf type {@code ChannelerSlabCamp}
@@ -106,6 +106,28 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
+    public static final int GROUP_ID_FIELD_NUMBER = 1;
+    private int groupId_ = 0;
+    /**
+     * <code>uint32 group_id = 1;</code>
+     * @return The groupId.
+     */
+    @java.lang.Override
+    public int getGroupId() {
+      return groupId_;
+    }
+
+    public static final int REWARD_ID_FIELD_NUMBER = 2;
+    private int rewardId_ = 0;
+    /**
+     * <code>uint32 reward_id = 2;</code>
+     * @return The rewardId.
+     */
+    @java.lang.Override
+    public int getRewardId() {
+      return rewardId_;
+    }
+
     public static final int POS_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
@@ -132,17 +154,6 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 1;
-    private int groupId_ = 0;
-    /**
-     * <code>uint32 group_id = 1;</code>
-     * @return The groupId.
-     */
-    @java.lang.Override
-    public int getGroupId() {
-      return groupId_;
-    }
-
     public static final int BUFF_NUM_FIELD_NUMBER = 4;
     private int buffNum_ = 0;
     /**
@@ -152,17 +163,6 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public int getBuffNum() {
       return buffNum_;
-    }
-
-    public static final int REWARD_ID_FIELD_NUMBER = 2;
-    private int rewardId_ = 0;
-    /**
-     * <code>uint32 reward_id = 2;</code>
-     * @return The rewardId.
-     */
-    @java.lang.Override
-    public int getRewardId() {
-      return rewardId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -235,17 +235,17 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp other = (emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp) obj;
 
+      if (getGroupId()
+          != other.getGroupId()) return false;
+      if (getRewardId()
+          != other.getRewardId()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (getGroupId()
-          != other.getGroupId()) return false;
       if (getBuffNum()
           != other.getBuffNum()) return false;
-      if (getRewardId()
-          != other.getRewardId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -257,16 +257,16 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGroupId();
+      hash = (37 * hash) + REWARD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRewardId();
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
-      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGroupId();
       hash = (37 * hash) + BUFF_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getBuffNum();
-      hash = (37 * hash) + REWARD_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRewardId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -404,14 +404,14 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        groupId_ = 0;
+        rewardId_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        groupId_ = 0;
         buffNum_ = 0;
-        rewardId_ = 0;
         return this;
       }
 
@@ -445,21 +445,21 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
 
       private void buildPartial0(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.groupId_ = groupId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.rewardId_ = rewardId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.groupId_ = groupId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.buffNum_ = buffNum_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.rewardId_ = rewardId_;
+          result.buffNum_ = buffNum_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -476,17 +476,17 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp other) {
         if (other == emu.grasscutter.net.proto.ChannelerSlabCampOuterClass.ChannelerSlabCamp.getDefaultInstance()) return this;
-        if (other.hasPos()) {
-          mergePos(other.getPos());
-        }
         if (other.getGroupId() != 0) {
           setGroupId(other.getGroupId());
         }
-        if (other.getBuffNum() != 0) {
-          setBuffNum(other.getBuffNum());
-        }
         if (other.getRewardId() != 0) {
           setRewardId(other.getRewardId());
+        }
+        if (other.hasPos()) {
+          mergePos(other.getPos());
+        }
+        if (other.getBuffNum() != 0) {
+          setBuffNum(other.getBuffNum());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -514,24 +514,24 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
                 break;
               case 8: {
                 groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 rewardId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 32: {
                 buffNum_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -551,6 +551,70 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
+      private int groupId_ ;
+      /**
+       * <code>uint32 group_id = 1;</code>
+       * @return The groupId.
+       */
+      @java.lang.Override
+      public int getGroupId() {
+        return groupId_;
+      }
+      /**
+       * <code>uint32 group_id = 1;</code>
+       * @param value The groupId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGroupId(int value) {
+
+        groupId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 group_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGroupId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        groupId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int rewardId_ ;
+      /**
+       * <code>uint32 reward_id = 2;</code>
+       * @return The rewardId.
+       */
+      @java.lang.Override
+      public int getRewardId() {
+        return rewardId_;
+      }
+      /**
+       * <code>uint32 reward_id = 2;</code>
+       * @param value The rewardId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRewardId(int value) {
+
+        rewardId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reward_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRewardId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        rewardId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
@@ -559,7 +623,7 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.Vector pos = 3;</code>
@@ -582,7 +646,7 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -596,7 +660,7 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -605,7 +669,7 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -616,7 +680,7 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -625,7 +689,7 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
        * <code>.Vector pos = 3;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -638,7 +702,7 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
        * <code>.Vector pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -670,38 +734,6 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
         return posBuilder_;
       }
 
-      private int groupId_ ;
-      /**
-       * <code>uint32 group_id = 1;</code>
-       * @return The groupId.
-       */
-      @java.lang.Override
-      public int getGroupId() {
-        return groupId_;
-      }
-      /**
-       * <code>uint32 group_id = 1;</code>
-       * @param value The groupId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGroupId(int value) {
-
-        groupId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 group_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGroupId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        groupId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int buffNum_ ;
       /**
        * <code>uint32 buff_num = 4;</code>
@@ -719,7 +751,7 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
       public Builder setBuffNum(int value) {
 
         buffNum_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -728,40 +760,8 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearBuffNum() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        buffNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int rewardId_ ;
-      /**
-       * <code>uint32 reward_id = 2;</code>
-       * @return The rewardId.
-       */
-      @java.lang.Override
-      public int getRewardId() {
-        return rewardId_;
-      }
-      /**
-       * <code>uint32 reward_id = 2;</code>
-       * @param value The rewardId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRewardId(int value) {
-
-        rewardId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 reward_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRewardId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        rewardId_ = 0;
+        buffNum_ = 0;
         onChanged();
         return this;
       }
@@ -832,9 +832,9 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027ChannelerSlabCamp.proto\032\014Vector.proto\"" +
-      "`\n\021ChannelerSlabCamp\022\024\n\003pos\030\003 \001(\0132\007.Vect" +
-      "or\022\020\n\010group_id\030\001 \001(\r\022\020\n\010buff_num\030\004 \001(\r\022\021" +
-      "\n\treward_id\030\002 \001(\rB\033\n\031emu.grasscutter.net" +
+      "`\n\021ChannelerSlabCamp\022\020\n\010group_id\030\001 \001(\r\022\021" +
+      "\n\treward_id\030\002 \001(\r\022\024\n\003pos\030\003 \001(\0132\007.Vector\022" +
+      "\020\n\010buff_num\030\004 \001(\rB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -847,7 +847,7 @@ public final class ChannelerSlabCampOuterClass extends com.google.protobuf.Gener
     internal_static_ChannelerSlabCamp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChannelerSlabCamp_descriptor,
-        new java.lang.String[] { "Pos", "GroupId", "BuffNum", "RewardId", });
+        new java.lang.String[] { "GroupId", "RewardId", "Pos", "BuffNum", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

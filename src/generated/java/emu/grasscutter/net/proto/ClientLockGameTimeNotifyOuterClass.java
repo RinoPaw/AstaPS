@@ -31,12 +31,16 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_lock = 12;</code>
+     * <code>bool is_lock = 5;</code>
      * @return The isLock.
      */
     boolean getIsLock();
   }
   /**
+   * <pre>
+   * CmdId: 26346
+   * </pre>
+   *
    * Protobuf type {@code ClientLockGameTimeNotify}
    */
   public static final class ClientLockGameTimeNotify extends
@@ -78,10 +82,10 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.ClientLockGameTimeNotifyOuterClass.ClientLockGameTimeNotify.class, emu.grasscutter.net.proto.ClientLockGameTimeNotifyOuterClass.ClientLockGameTimeNotify.Builder.class);
     }
 
-    public static final int IS_LOCK_FIELD_NUMBER = 12;
+    public static final int IS_LOCK_FIELD_NUMBER = 5;
     private boolean isLock_ = false;
     /**
-     * <code>bool is_lock = 12;</code>
+     * <code>bool is_lock = 5;</code>
      * @return The isLock.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isLock_ != false) {
-        output.writeBool(12, isLock_);
+        output.writeBool(5, isLock_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
       int size = 0;
       if (isLock_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isLock_);
+          .computeBoolSize(5, isLock_);
       }
       return size;
     }
@@ -252,6 +256,10 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26346
+     * </pre>
+     *
      * Protobuf type {@code ClientLockGameTimeNotify}
      */
     public static final class Builder extends
@@ -363,11 +371,11 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 40: {
                 isLock_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +395,7 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
 
       private boolean isLock_ ;
       /**
-       * <code>bool is_lock = 12;</code>
+       * <code>bool is_lock = 5;</code>
        * @return The isLock.
        */
       @java.lang.Override
@@ -395,7 +403,7 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
         return isLock_;
       }
       /**
-       * <code>bool is_lock = 12;</code>
+       * <code>bool is_lock = 5;</code>
        * @param value The isLock to set.
        * @return This builder for chaining.
        */
@@ -407,7 +415,7 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>bool is_lock = 12;</code>
+       * <code>bool is_lock = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsLock() {
@@ -483,7 +491,7 @@ public final class ClientLockGameTimeNotifyOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036ClientLockGameTimeNotify.proto\"+\n\030Clie" +
-      "ntLockGameTimeNotify\022\017\n\007is_lock\030\014 \001(\010B\033\n" +
+      "ntLockGameTimeNotify\022\017\n\007is_lock\030\005 \001(\010B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

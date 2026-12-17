@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+
+message BeyondEntityCombatInfoFilterConfig {
+  int32 template_id = 1;
+  bool is_initial_active = 2;
+  BeyondConfigReferenceConfig MDCMIGABHFH = 3;
+}

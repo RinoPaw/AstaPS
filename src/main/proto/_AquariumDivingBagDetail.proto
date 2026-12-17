@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "_AquariumDivingItem.proto";
 
 message _AquariumDivingBagDetail {
-  repeated _AquariumDivingItem item_list = 4;
+  repeated _AquariumDivingItem item_list = 7;
 }

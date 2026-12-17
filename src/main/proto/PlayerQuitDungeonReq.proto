@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 2798
+message PlayerQuitDungeonReq {
+  uint32 point_id = 1;
+  bool is_quit_immediately = 6;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondUiWindowFrameOuterConfig {
+  bool NCAHOEIOHBG = 1;
+  repeated uint32 widget_list = 2;
+  uint32 MFFBLGKKJJJ = 3;
+  uint32 HHDCKGDNLNE = 4;
+  uint32 close_audio = 5;
+}

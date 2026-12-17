@@ -31,6 +31,24 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 config_id = 1;</code>
+     * @return The configId.
+     */
+    int getConfigId();
+
+    /**
+     * <code>bool is_active = 2;</code>
+     * @return The isActive.
+     */
+    boolean getIsActive();
+
+    /**
+     * <code>bool is_done = 3;</code>
+     * @return The isDone.
+     */
+    boolean getIsDone();
+
+    /**
      * <code>map&lt;uint32, bool&gt; fragment_map = 4;</code>
      */
     int getFragmentMapCount();
@@ -63,28 +81,10 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
         int key);
 
     /**
-     * <code>uint32 config_id = 1;</code>
-     * @return The configId.
-     */
-    int getConfigId();
-
-    /**
      * <code>uint32 solution_id = 5;</code>
      * @return The solutionId.
      */
     int getSolutionId();
-
-    /**
-     * <code>bool is_active = 2;</code>
-     * @return The isActive.
-     */
-    boolean getIsActive();
-
-    /**
-     * <code>bool is_done = 3;</code>
-     * @return The isDone.
-     */
-    boolean getIsDone();
   }
   /**
    * Protobuf type {@code TreasureMapBonusChallengeInfo}
@@ -138,6 +138,39 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
       return emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.internal_static_TreasureMapBonusChallengeInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.class, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder.class);
+    }
+
+    public static final int CONFIG_ID_FIELD_NUMBER = 1;
+    private int configId_ = 0;
+    /**
+     * <code>uint32 config_id = 1;</code>
+     * @return The configId.
+     */
+    @java.lang.Override
+    public int getConfigId() {
+      return configId_;
+    }
+
+    public static final int IS_ACTIVE_FIELD_NUMBER = 2;
+    private boolean isActive_ = false;
+    /**
+     * <code>bool is_active = 2;</code>
+     * @return The isActive.
+     */
+    @java.lang.Override
+    public boolean getIsActive() {
+      return isActive_;
+    }
+
+    public static final int IS_DONE_FIELD_NUMBER = 3;
+    private boolean isDone_ = false;
+    /**
+     * <code>bool is_done = 3;</code>
+     * @return The isDone.
+     */
+    @java.lang.Override
+    public boolean getIsDone() {
+      return isDone_;
     }
 
     public static final int FRAGMENT_MAP_FIELD_NUMBER = 4;
@@ -217,17 +250,6 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
       return map.get(key);
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 1;
-    private int configId_ = 0;
-    /**
-     * <code>uint32 config_id = 1;</code>
-     * @return The configId.
-     */
-    @java.lang.Override
-    public int getConfigId() {
-      return configId_;
-    }
-
     public static final int SOLUTION_ID_FIELD_NUMBER = 5;
     private int solutionId_ = 0;
     /**
@@ -237,28 +259,6 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
     @java.lang.Override
     public int getSolutionId() {
       return solutionId_;
-    }
-
-    public static final int IS_ACTIVE_FIELD_NUMBER = 2;
-    private boolean isActive_ = false;
-    /**
-     * <code>bool is_active = 2;</code>
-     * @return The isActive.
-     */
-    @java.lang.Override
-    public boolean getIsActive() {
-      return isActive_;
-    }
-
-    public static final int IS_DONE_FIELD_NUMBER = 3;
-    private boolean isDone_ = false;
-    /**
-     * <code>bool is_done = 3;</code>
-     * @return The isDone.
-     */
-    @java.lang.Override
-    public boolean getIsDone() {
-      return isDone_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -347,16 +347,16 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo other = (emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo) obj;
 
-      if (!internalGetFragmentMap().equals(
-          other.internalGetFragmentMap())) return false;
       if (getConfigId()
           != other.getConfigId()) return false;
-      if (getSolutionId()
-          != other.getSolutionId()) return false;
       if (getIsActive()
           != other.getIsActive()) return false;
       if (getIsDone()
           != other.getIsDone()) return false;
+      if (!internalGetFragmentMap().equals(
+          other.internalGetFragmentMap())) return false;
+      if (getSolutionId()
+          != other.getSolutionId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -368,20 +368,20 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetFragmentMap().getMap().isEmpty()) {
-        hash = (37 * hash) + FRAGMENT_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetFragmentMap().hashCode();
-      }
       hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
       hash = (53 * hash) + getConfigId();
-      hash = (37 * hash) + SOLUTION_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSolutionId();
       hash = (37 * hash) + IS_ACTIVE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsActive());
       hash = (37 * hash) + IS_DONE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsDone());
+      if (!internalGetFragmentMap().getMap().isEmpty()) {
+        hash = (37 * hash) + FRAGMENT_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetFragmentMap().hashCode();
+      }
+      hash = (37 * hash) + SOLUTION_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSolutionId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -535,11 +535,11 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableFragmentMap().clear();
         configId_ = 0;
-        solutionId_ = 0;
         isActive_ = false;
         isDone_ = false;
+        internalGetMutableFragmentMap().clear();
+        solutionId_ = 0;
         return this;
       }
 
@@ -574,20 +574,20 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.configId_ = configId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isActive_ = isActive_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isDone_ = isDone_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.fragmentMap_ = internalGetFragmentMap();
           result.fragmentMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.configId_ = configId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.solutionId_ = solutionId_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isActive_ = isActive_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isDone_ = isDone_;
+          result.solutionId_ = solutionId_;
         }
       }
 
@@ -603,20 +603,20 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo other) {
         if (other == emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.getDefaultInstance()) return this;
-        internalGetMutableFragmentMap().mergeFrom(
-            other.internalGetFragmentMap());
-        bitField0_ |= 0x00000001;
         if (other.getConfigId() != 0) {
           setConfigId(other.getConfigId());
-        }
-        if (other.getSolutionId() != 0) {
-          setSolutionId(other.getSolutionId());
         }
         if (other.getIsActive() != false) {
           setIsActive(other.getIsActive());
         }
         if (other.getIsDone() != false) {
           setIsDone(other.getIsDone());
+        }
+        internalGetMutableFragmentMap().mergeFrom(
+            other.internalGetFragmentMap());
+        bitField0_ |= 0x00000008;
+        if (other.getSolutionId() != 0) {
+          setSolutionId(other.getSolutionId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -644,17 +644,17 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
                 break;
               case 8: {
                 configId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isActive_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isDone_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
@@ -663,12 +663,12 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
                     FragmentMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableFragmentMap().getMutableMap().put(
                     fragmentMap__.getKey(), fragmentMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 40: {
                 solutionId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -687,6 +687,102 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
         return this;
       }
       private int bitField0_;
+
+      private int configId_ ;
+      /**
+       * <code>uint32 config_id = 1;</code>
+       * @return The configId.
+       */
+      @java.lang.Override
+      public int getConfigId() {
+        return configId_;
+      }
+      /**
+       * <code>uint32 config_id = 1;</code>
+       * @param value The configId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigId(int value) {
+
+        configId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 config_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearConfigId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        configId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isActive_ ;
+      /**
+       * <code>bool is_active = 2;</code>
+       * @return The isActive.
+       */
+      @java.lang.Override
+      public boolean getIsActive() {
+        return isActive_;
+      }
+      /**
+       * <code>bool is_active = 2;</code>
+       * @param value The isActive to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsActive(boolean value) {
+
+        isActive_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_active = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsActive() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isActive_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isDone_ ;
+      /**
+       * <code>bool is_done = 3;</code>
+       * @return The isDone.
+       */
+      @java.lang.Override
+      public boolean getIsDone() {
+        return isDone_;
+      }
+      /**
+       * <code>bool is_done = 3;</code>
+       * @param value The isDone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsDone(boolean value) {
+
+        isDone_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_done = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsDone() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isDone_ = false;
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Boolean> fragmentMap_;
@@ -707,7 +803,7 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
         if (!fragmentMap_.isMutable()) {
           fragmentMap_ = fragmentMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return fragmentMap_;
       }
@@ -765,7 +861,7 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
         return map.get(key);
       }
       public Builder clearFragmentMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         internalGetMutableFragmentMap().getMutableMap()
             .clear();
         return this;
@@ -786,7 +882,7 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Boolean>
           getMutableFragmentMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         return internalGetMutableFragmentMap().getMutableMap();
       }
       /**
@@ -799,7 +895,7 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
 
         internalGetMutableFragmentMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
@@ -809,39 +905,7 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
           java.util.Map<java.lang.Integer, java.lang.Boolean> values) {
         internalGetMutableFragmentMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-
-      private int configId_ ;
-      /**
-       * <code>uint32 config_id = 1;</code>
-       * @return The configId.
-       */
-      @java.lang.Override
-      public int getConfigId() {
-        return configId_;
-      }
-      /**
-       * <code>uint32 config_id = 1;</code>
-       * @param value The configId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setConfigId(int value) {
-
-        configId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 config_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        configId_ = 0;
-        onChanged();
+        bitField0_ |= 0x00000008;
         return this;
       }
 
@@ -862,7 +926,7 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
       public Builder setSolutionId(int value) {
 
         solutionId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -871,72 +935,8 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearSolutionId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        solutionId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isActive_ ;
-      /**
-       * <code>bool is_active = 2;</code>
-       * @return The isActive.
-       */
-      @java.lang.Override
-      public boolean getIsActive() {
-        return isActive_;
-      }
-      /**
-       * <code>bool is_active = 2;</code>
-       * @param value The isActive to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsActive(boolean value) {
-
-        isActive_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_active = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsActive() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isActive_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isDone_ ;
-      /**
-       * <code>bool is_done = 3;</code>
-       * @return The isDone.
-       */
-      @java.lang.Override
-      public boolean getIsDone() {
-        return isDone_;
-      }
-      /**
-       * <code>bool is_done = 3;</code>
-       * @param value The isDone to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsDone(boolean value) {
-
-        isDone_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_done = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsDone() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        isDone_ = false;
+        solutionId_ = 0;
         onChanged();
         return this;
       }
@@ -1012,11 +1012,11 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n#TreasureMapBonusChallengeInfo.proto\"\346\001" +
-      "\n\035TreasureMapBonusChallengeInfo\022E\n\014fragm" +
-      "ent_map\030\004 \003(\0132/.TreasureMapBonusChalleng" +
-      "eInfo.FragmentMapEntry\022\021\n\tconfig_id\030\001 \001(" +
-      "\r\022\023\n\013solution_id\030\005 \001(\r\022\021\n\tis_active\030\002 \001(" +
-      "\010\022\017\n\007is_done\030\003 \001(\010\0322\n\020FragmentMapEntry\022\013" +
+      "\n\035TreasureMapBonusChallengeInfo\022\021\n\tconfi" +
+      "g_id\030\001 \001(\r\022\021\n\tis_active\030\002 \001(\010\022\017\n\007is_done" +
+      "\030\003 \001(\010\022E\n\014fragment_map\030\004 \003(\0132/.TreasureM" +
+      "apBonusChallengeInfo.FragmentMapEntry\022\023\n" +
+      "\013solution_id\030\005 \001(\r\0322\n\020FragmentMapEntry\022\013" +
       "\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\010:\0028\001B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
@@ -1029,7 +1029,7 @@ public final class TreasureMapBonusChallengeInfoOuterClass extends com.google.pr
     internal_static_TreasureMapBonusChallengeInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TreasureMapBonusChallengeInfo_descriptor,
-        new java.lang.String[] { "FragmentMap", "ConfigId", "SolutionId", "IsActive", "IsDone", });
+        new java.lang.String[] { "ConfigId", "IsActive", "IsDone", "FragmentMap", "SolutionId", });
     internal_static_TreasureMapBonusChallengeInfo_FragmentMapEntry_descriptor =
       internal_static_TreasureMapBonusChallengeInfo_descriptor.getNestedType(0);
     internal_static_TreasureMapBonusChallengeInfo_FragmentMapEntry_fieldAccessorTable = new

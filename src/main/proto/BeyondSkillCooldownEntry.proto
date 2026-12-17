@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondSkillCooldownEntry {
+  int32 id = 1;
+  float COHCPKEEMCK = 2;
+  float HAEMCAEMOGH = 3;
+}

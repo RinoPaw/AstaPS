@@ -31,18 +31,22 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 6;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 cur_value = 12;</code>
+     * <code>uint32 cur_value = 4;</code>
      * @return The curValue.
      */
     int getCurValue();
+
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 3860
+   * </pre>
+   *
    * Protobuf type {@code BuyResinRsp}
    */
   public static final class BuyResinRsp extends
@@ -84,26 +88,26 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BuyResinRspOuterClass.BuyResinRsp.class, emu.grasscutter.net.proto.BuyResinRspOuterClass.BuyResinRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 6;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int CUR_VALUE_FIELD_NUMBER = 12;
+    public static final int CUR_VALUE_FIELD_NUMBER = 4;
     private int curValue_ = 0;
     /**
-     * <code>uint32 cur_value = 12;</code>
+     * <code>uint32 cur_value = 4;</code>
      * @return The curValue.
      */
     @java.lang.Override
     public int getCurValue() {
       return curValue_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 14;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +124,23 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
-      }
       if (curValue_ != 0) {
-        output.writeUInt32(12, curValue_);
+        output.writeUInt32(4, curValue_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(14, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
-      }
       if (curValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, curValue_);
+          .computeUInt32Size(4, curValue_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(14, retcode_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.BuyResinRspOuterClass.BuyResinRsp other = (emu.grasscutter.net.proto.BuyResinRspOuterClass.BuyResinRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getCurValue()
           != other.getCurValue()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + CUR_VALUE_FIELD_NUMBER;
       hash = (53 * hash) + getCurValue();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3860
+     * </pre>
+     *
      * Protobuf type {@code BuyResinRsp}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         curValue_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.BuyResinRspOuterClass.BuyResinRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.curValue_ = curValue_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.curValue_ = curValue_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BuyResinRspOuterClass.BuyResinRsp other) {
         if (other == emu.grasscutter.net.proto.BuyResinRspOuterClass.BuyResinRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getCurValue() != 0) {
           setCurValue(other.getCurValue());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 48: {
-                retcode_ = input.readInt32();
+              case 32: {
+                curValue_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 96: {
-                curValue_ = input.readUInt32();
+              } // case 32
+              case 112: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +432,9 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 6;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 6;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int curValue_ ;
       /**
-       * <code>uint32 cur_value = 12;</code>
+       * <code>uint32 cur_value = 4;</code>
        * @return The curValue.
        */
       @java.lang.Override
@@ -466,24 +442,56 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
         return curValue_;
       }
       /**
-       * <code>uint32 cur_value = 12;</code>
+       * <code>uint32 cur_value = 4;</code>
        * @param value The curValue to set.
        * @return This builder for chaining.
        */
       public Builder setCurValue(int value) {
 
         curValue_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_value = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurValue() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        curValue_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cur_value = 12;</code>
+       * <code>int32 retcode = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurValue() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        curValue_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -553,8 +561,8 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021BuyResinRsp.proto\"1\n\013BuyResinRsp\022\017\n\007re" +
-      "tcode\030\006 \001(\005\022\021\n\tcur_value\030\014 \001(\rB\033\n\031emu.gr" +
+      "\n\021BuyResinRsp.proto\"1\n\013BuyResinRsp\022\021\n\tcu" +
+      "r_value\030\004 \001(\r\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -566,7 +574,7 @@ public final class BuyResinRspOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_BuyResinRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BuyResinRsp_descriptor,
-        new java.lang.String[] { "Retcode", "CurValue", });
+        new java.lang.String[] { "CurValue", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

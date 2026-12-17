@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8592
+message MonsterChessBriefInfoRsp {
+  message CombatDetail {
+    uint32 BACKICEBBKP = 3;
+    uint32 BDMHAIAGJDN = 5;
+    uint32 _cur_round_num = 10;
+    uint32 GJLBNJIGHPP = 13;
+  }
+  int32 retcode = 9;
+  MonsterChessBriefInfoRsp.CombatDetail _combat_detail = 14;
+}

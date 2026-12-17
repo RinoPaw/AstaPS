@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27862
+message AnchorPointOpReq {
+  uint32 anchor_point_op_type = 11;
+  uint32 anchor_point_id = 13;
+}

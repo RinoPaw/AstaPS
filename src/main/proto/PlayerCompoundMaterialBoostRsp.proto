@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CompoundBoostTakeStatusType.proto";
+import "CompoundQueueData.proto";
+import "ItemParam.proto";
+
+// CmdId: 4384
+message PlayerCompoundMaterialBoostRsp {
+  int32 retcode = 3;
+  CompoundBoostTakeStatusType take_status = 5;
+  repeated CompoundQueueData compound_que_data_list = 6;
+  repeated ItemParam take_item_list = 13;
+}

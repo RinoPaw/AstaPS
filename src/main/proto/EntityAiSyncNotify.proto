@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "AiSyncInfo.proto";
 
+// CmdId: 20522
 message EntityAiSyncNotify {
-  repeated AiSyncInfo info_list = 15;
-  repeated uint32 local_avatar_alerted_monster_list = 2;
+  repeated AiSyncInfo info_list = 2;
+  repeated uint32 local_avatar_alerted_monster_list = 11;
 }

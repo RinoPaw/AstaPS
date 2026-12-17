@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26411
+message _StrangerChatReq {
+  uint32 target_uid = 9;
+  oneof detail {
+    uint32 icon = 8;
+    string text = 14;
+  }
+}

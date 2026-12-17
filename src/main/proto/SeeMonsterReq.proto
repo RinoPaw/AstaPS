@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 239
 message SeeMonsterReq {
-  uint32 monster_id = 1;
+  uint32 monster_id = 14;
 }

@@ -31,36 +31,40 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo> 
         getSceneArrangementInfoListList();
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo getSceneArrangementInfoList(int index);
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     int getSceneArrangementInfoListCount();
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder> 
         getSceneArrangementInfoListOrBuilderList();
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder getSceneArrangementInfoListOrBuilder(
         int index);
-
-    /**
-     * <code>int32 retcode = 12;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 20427
+   * </pre>
+   *
    * Protobuf type {@code HomeGetArrangementInfoRsp}
    */
   public static final class HomeGetArrangementInfoRsp extends
@@ -103,18 +107,29 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
               emu.grasscutter.net.proto.HomeGetArrangementInfoRspOuterClass.HomeGetArrangementInfoRsp.class, emu.grasscutter.net.proto.HomeGetArrangementInfoRspOuterClass.HomeGetArrangementInfoRsp.Builder.class);
     }
 
-    public static final int SCENE_ARRANGEMENT_INFO_LIST_FIELD_NUMBER = 13;
+    public static final int RETCODE_FIELD_NUMBER = 1;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int SCENE_ARRANGEMENT_INFO_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo> sceneArrangementInfoList_;
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo> getSceneArrangementInfoListList() {
       return sceneArrangementInfoList_;
     }
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder> 
@@ -122,37 +137,26 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
       return sceneArrangementInfoList_;
     }
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     @java.lang.Override
     public int getSceneArrangementInfoListCount() {
       return sceneArrangementInfoList_.size();
     }
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo getSceneArrangementInfoList(int index) {
       return sceneArrangementInfoList_.get(index);
     }
     /**
-     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+     * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder getSceneArrangementInfoListOrBuilder(
         int index) {
       return sceneArrangementInfoList_.get(index);
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 12;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 12;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -170,10 +174,10 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
+        output.writeInt32(1, retcode_);
       }
       for (int i = 0; i < sceneArrangementInfoList_.size(); i++) {
-        output.writeMessage(13, sceneArrangementInfoList_.get(i));
+        output.writeMessage(15, sceneArrangementInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +185,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
+          .computeInt32Size(1, retcode_);
       }
 
           {
@@ -216,10 +220,10 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.HomeGetArrangementInfoRspOuterClass.HomeGetArrangementInfoRsp other = (emu.grasscutter.net.proto.HomeGetArrangementInfoRspOuterClass.HomeGetArrangementInfoRsp) obj;
 
-      if (!getSceneArrangementInfoListList()
-          .equals(other.getSceneArrangementInfoListList())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getSceneArrangementInfoListList()
+          .equals(other.getSceneArrangementInfoListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +235,12 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getSceneArrangementInfoListCount() > 0) {
         hash = (37 * hash) + SCENE_ARRANGEMENT_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSceneArrangementInfoListList().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -335,6 +339,10 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20427
+     * </pre>
+     *
      * Protobuf type {@code HomeGetArrangementInfoRsp}
      */
     public static final class Builder extends
@@ -368,14 +376,14 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         if (sceneArrangementInfoListBuilder_ == null) {
           sceneArrangementInfoList_ = java.util.Collections.emptyList();
         } else {
           sceneArrangementInfoList_ = null;
           sceneArrangementInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -410,9 +418,9 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.HomeGetArrangementInfoRspOuterClass.HomeGetArrangementInfoRsp result) {
         if (sceneArrangementInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             sceneArrangementInfoList_ = java.util.Collections.unmodifiableList(sceneArrangementInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.sceneArrangementInfoList_ = sceneArrangementInfoList_;
         } else {
@@ -422,7 +430,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
 
       private void buildPartial0(emu.grasscutter.net.proto.HomeGetArrangementInfoRspOuterClass.HomeGetArrangementInfoRsp result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.retcode_ = retcode_;
         }
       }
@@ -439,11 +447,14 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeGetArrangementInfoRspOuterClass.HomeGetArrangementInfoRsp other) {
         if (other == emu.grasscutter.net.proto.HomeGetArrangementInfoRspOuterClass.HomeGetArrangementInfoRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (sceneArrangementInfoListBuilder_ == null) {
           if (!other.sceneArrangementInfoList_.isEmpty()) {
             if (sceneArrangementInfoList_.isEmpty()) {
               sceneArrangementInfoList_ = other.sceneArrangementInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureSceneArrangementInfoListIsMutable();
               sceneArrangementInfoList_.addAll(other.sceneArrangementInfoList_);
@@ -456,7 +467,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
               sceneArrangementInfoListBuilder_.dispose();
               sceneArrangementInfoListBuilder_ = null;
               sceneArrangementInfoList_ = other.sceneArrangementInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               sceneArrangementInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetSceneArrangementInfoListFieldBuilder() : null;
@@ -464,9 +475,6 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
               sceneArrangementInfoListBuilder_.addAllMessages(other.sceneArrangementInfoList_);
             }
           }
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -492,12 +500,12 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 8: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 96
-              case 106: {
+              } // case 8
+              case 122: {
                 emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.parser(),
@@ -509,7 +517,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
                   sceneArrangementInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,12 +535,44 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo> sceneArrangementInfoList_ =
         java.util.Collections.emptyList();
       private void ensureSceneArrangementInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           sceneArrangementInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo>(sceneArrangementInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -540,7 +580,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
           emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder> sceneArrangementInfoListBuilder_;
 
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo> getSceneArrangementInfoListList() {
         if (sceneArrangementInfoListBuilder_ == null) {
@@ -550,7 +590,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public int getSceneArrangementInfoListCount() {
         if (sceneArrangementInfoListBuilder_ == null) {
@@ -560,7 +600,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo getSceneArrangementInfoList(int index) {
         if (sceneArrangementInfoListBuilder_ == null) {
@@ -570,7 +610,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public Builder setSceneArrangementInfoList(
           int index, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo value) {
@@ -585,7 +625,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public Builder setSceneArrangementInfoList(
           int index, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder builderForValue) {
@@ -599,7 +639,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public Builder addSceneArrangementInfoList(emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo value) {
         if (sceneArrangementInfoListBuilder_ == null) {
@@ -613,7 +653,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public Builder addSceneArrangementInfoList(
           int index, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo value) {
@@ -628,7 +668,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public Builder addSceneArrangementInfoList(
           emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder builderForValue) {
@@ -642,7 +682,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public Builder addSceneArrangementInfoList(
           int index, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder builderForValue) {
@@ -656,7 +696,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public Builder addAllSceneArrangementInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo> values) {
@@ -671,12 +711,12 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public Builder clearSceneArrangementInfoList() {
         if (sceneArrangementInfoListBuilder_ == null) {
           sceneArrangementInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           sceneArrangementInfoListBuilder_.clear();
@@ -684,7 +724,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public Builder removeSceneArrangementInfoList(int index) {
         if (sceneArrangementInfoListBuilder_ == null) {
@@ -697,14 +737,14 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder getSceneArrangementInfoListBuilder(
           int index) {
         return internalGetSceneArrangementInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder getSceneArrangementInfoListOrBuilder(
           int index) {
@@ -714,7 +754,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder> 
            getSceneArrangementInfoListOrBuilderList() {
@@ -725,14 +765,14 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder addSceneArrangementInfoListBuilder() {
         return internalGetSceneArrangementInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder addSceneArrangementInfoListBuilder(
           int index) {
@@ -740,7 +780,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 13;</code>
+       * <code>repeated .HomeSceneArrangementInfo scene_arrangement_info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder> 
            getSceneArrangementInfoListBuilderList() {
@@ -753,44 +793,12 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
           sceneArrangementInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder>(
                   sceneArrangementInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           sceneArrangementInfoList_ = null;
         }
         return sceneArrangementInfoListBuilder_;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 12;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 12;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:HomeGetArrangementInfoRsp)
@@ -860,9 +868,9 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037HomeGetArrangementInfoRsp.proto\032\036HomeS" +
       "ceneArrangementInfo.proto\"l\n\031HomeGetArra" +
-      "ngementInfoRsp\022>\n\033scene_arrangement_info" +
-      "_list\030\r \003(\0132\031.HomeSceneArrangementInfo\022\017" +
-      "\n\007retcode\030\014 \001(\005B\033\n\031emu.grasscutter.net.p" +
+      "ngementInfoRsp\022\017\n\007retcode\030\001 \001(\005\022>\n\033scene" +
+      "_arrangement_info_list\030\017 \003(\0132\031.HomeScene" +
+      "ArrangementInfoB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -875,7 +883,7 @@ public final class HomeGetArrangementInfoRspOuterClass extends com.google.protob
     internal_static_HomeGetArrangementInfoRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeGetArrangementInfoRsp_descriptor,
-        new java.lang.String[] { "SceneArrangementInfoList", "Retcode", });
+        new java.lang.String[] { "Retcode", "SceneArrangementInfoList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.getDescriptor();
   }

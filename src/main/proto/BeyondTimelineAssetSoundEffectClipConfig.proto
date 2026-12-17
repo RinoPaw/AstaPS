@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondTimelineAssetSoundEffectClipConfig {
+  float volume = 1;
+  float playback_speed = 2;
+  bool is_loop = 3;
+  float loop_interval = 4;
+  bool enable_attenuation = 5;
+  float attenuation_max_distance = 6;
+  BeyondEnumType attenuation_type = 7;
+  BeyondVector3Config pos_offset = 8;
+  BeyondVector3Config rot_offset = 9;
+  uint32 res_id = 10;
+  bool is_infinity = 11;
+  float duration_ms = 12;
+}

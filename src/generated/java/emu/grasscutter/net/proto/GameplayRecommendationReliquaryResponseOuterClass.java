@@ -31,55 +31,55 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 equip_type = 3;</code>
+     * <code>uint32 equip_type = 4;</code>
      * @return The equipType.
      */
     int getEquipType();
 
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH> 
-        getIKNMJACHBGNList();
+    java.util.List<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> 
+        getILGHFHIGLGOList();
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
-    emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH getIKNMJACHBGN(int index);
+    emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN getILGHFHIGLGO(int index);
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
-    int getIKNMJACHBGNCount();
+    int getILGHFHIGLGOCount();
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONHOrBuilder> 
-        getIKNMJACHBGNOrBuilderList();
+    java.util.List<? extends emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFNOrBuilder> 
+        getILGHFHIGLGOOrBuilderList();
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
-    emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONHOrBuilder getIKNMJACHBGNOrBuilder(
+    emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFNOrBuilder getILGHFHIGLGOOrBuilder(
         int index);
 
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> 
         getMainPropDataListList();
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData getMainPropDataList(int index);
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     int getMainPropDataListCount();
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropDataOrBuilder> 
         getMainPropDataListOrBuilderList();
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropDataOrBuilder getMainPropDataListOrBuilder(
         int index);
@@ -106,7 +106,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
       super(builder);
     }
     private GameplayRecommendationReliquaryResponse() {
-      iKNMJACHBGN_ = java.util.Collections.emptyList();
+      iLGHFHIGLGO_ = java.util.Collections.emptyList();
       mainPropDataList_ = java.util.Collections.emptyList();
     }
 
@@ -128,10 +128,10 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
               emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.class, emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse.Builder.class);
     }
 
-    public static final int EQUIP_TYPE_FIELD_NUMBER = 3;
+    public static final int EQUIP_TYPE_FIELD_NUMBER = 4;
     private int equipType_ = 0;
     /**
-     * <code>uint32 equip_type = 3;</code>
+     * <code>uint32 equip_type = 4;</code>
      * @return The equipType.
      */
     @java.lang.Override
@@ -139,59 +139,59 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
       return equipType_;
     }
 
-    public static final int IKNMJACHBGN_FIELD_NUMBER = 7;
+    public static final int ILGHFHIGLGO_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH> iKNMJACHBGN_;
+    private java.util.List<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> iLGHFHIGLGO_;
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH> getIKNMJACHBGNList() {
-      return iKNMJACHBGN_;
+    public java.util.List<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> getILGHFHIGLGOList() {
+      return iLGHFHIGLGO_;
     }
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONHOrBuilder> 
-        getIKNMJACHBGNOrBuilderList() {
-      return iKNMJACHBGN_;
+    public java.util.List<? extends emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFNOrBuilder> 
+        getILGHFHIGLGOOrBuilderList() {
+      return iLGHFHIGLGO_;
     }
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
     @java.lang.Override
-    public int getIKNMJACHBGNCount() {
-      return iKNMJACHBGN_.size();
+    public int getILGHFHIGLGOCount() {
+      return iLGHFHIGLGO_.size();
     }
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH getIKNMJACHBGN(int index) {
-      return iKNMJACHBGN_.get(index);
+    public emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN getILGHFHIGLGO(int index) {
+      return iLGHFHIGLGO_.get(index);
     }
     /**
-     * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+     * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONHOrBuilder getIKNMJACHBGNOrBuilder(
+    public emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFNOrBuilder getILGHFHIGLGOOrBuilder(
         int index) {
-      return iKNMJACHBGN_.get(index);
+      return iLGHFHIGLGO_.get(index);
     }
 
-    public static final int MAIN_PROP_DATA_LIST_FIELD_NUMBER = 12;
+    public static final int MAIN_PROP_DATA_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> mainPropDataList_;
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> getMainPropDataListList() {
       return mainPropDataList_;
     }
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropDataOrBuilder> 
@@ -199,21 +199,21 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
       return mainPropDataList_;
     }
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     @java.lang.Override
     public int getMainPropDataListCount() {
       return mainPropDataList_.size();
     }
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData getMainPropDataList(int index) {
       return mainPropDataList_.get(index);
     }
     /**
-     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+     * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropDataOrBuilder getMainPropDataListOrBuilder(
@@ -236,13 +236,13 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (equipType_ != 0) {
-        output.writeUInt32(3, equipType_);
+        output.writeUInt32(4, equipType_);
       }
-      for (int i = 0; i < iKNMJACHBGN_.size(); i++) {
-        output.writeMessage(7, iKNMJACHBGN_.get(i));
+      for (int i = 0; i < iLGHFHIGLGO_.size(); i++) {
+        output.writeMessage(6, iLGHFHIGLGO_.get(i));
       }
       for (int i = 0; i < mainPropDataList_.size(); i++) {
-        output.writeMessage(12, mainPropDataList_.get(i));
+        output.writeMessage(15, mainPropDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -250,14 +250,14 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
       int size = 0;
       if (equipType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, equipType_);
+          .computeUInt32Size(4, equipType_);
       }
 
           {
-            final int count = iKNMJACHBGN_.size();
+            final int count = iLGHFHIGLGO_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(iKNMJACHBGN_.get(i));
+                .computeMessageSizeNoTag(iLGHFHIGLGO_.get(i));
             }
             size += 1 * count;
           }
@@ -296,8 +296,8 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
 
       if (getEquipType()
           != other.getEquipType()) return false;
-      if (!getIKNMJACHBGNList()
-          .equals(other.getIKNMJACHBGNList())) return false;
+      if (!getILGHFHIGLGOList()
+          .equals(other.getILGHFHIGLGOList())) return false;
       if (!getMainPropDataListList()
           .equals(other.getMainPropDataListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -313,9 +313,9 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + EQUIP_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getEquipType();
-      if (getIKNMJACHBGNCount() > 0) {
-        hash = (37 * hash) + IKNMJACHBGN_FIELD_NUMBER;
-        hash = (53 * hash) + getIKNMJACHBGNList().hashCode();
+      if (getILGHFHIGLGOCount() > 0) {
+        hash = (37 * hash) + ILGHFHIGLGO_FIELD_NUMBER;
+        hash = (53 * hash) + getILGHFHIGLGOList().hashCode();
       }
       if (getMainPropDataListCount() > 0) {
         hash = (37 * hash) + MAIN_PROP_DATA_LIST_FIELD_NUMBER;
@@ -453,11 +453,11 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         super.clear();
         bitField0_ = 0;
         equipType_ = 0;
-        if (iKNMJACHBGNBuilder_ == null) {
-          iKNMJACHBGN_ = java.util.Collections.emptyList();
+        if (iLGHFHIGLGOBuilder_ == null) {
+          iLGHFHIGLGO_ = java.util.Collections.emptyList();
         } else {
-          iKNMJACHBGN_ = null;
-          iKNMJACHBGNBuilder_.clear();
+          iLGHFHIGLGO_ = null;
+          iLGHFHIGLGOBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         if (mainPropDataListBuilder_ == null) {
@@ -500,14 +500,14 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GameplayRecommendationReliquaryResponseOuterClass.GameplayRecommendationReliquaryResponse result) {
-        if (iKNMJACHBGNBuilder_ == null) {
+        if (iLGHFHIGLGOBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
-            iKNMJACHBGN_ = java.util.Collections.unmodifiableList(iKNMJACHBGN_);
+            iLGHFHIGLGO_ = java.util.Collections.unmodifiableList(iLGHFHIGLGO_);
             bitField0_ = (bitField0_ & ~0x00000002);
           }
-          result.iKNMJACHBGN_ = iKNMJACHBGN_;
+          result.iLGHFHIGLGO_ = iLGHFHIGLGO_;
         } else {
-          result.iKNMJACHBGN_ = iKNMJACHBGNBuilder_.build();
+          result.iLGHFHIGLGO_ = iLGHFHIGLGOBuilder_.build();
         }
         if (mainPropDataListBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0)) {
@@ -542,29 +542,29 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         if (other.getEquipType() != 0) {
           setEquipType(other.getEquipType());
         }
-        if (iKNMJACHBGNBuilder_ == null) {
-          if (!other.iKNMJACHBGN_.isEmpty()) {
-            if (iKNMJACHBGN_.isEmpty()) {
-              iKNMJACHBGN_ = other.iKNMJACHBGN_;
+        if (iLGHFHIGLGOBuilder_ == null) {
+          if (!other.iLGHFHIGLGO_.isEmpty()) {
+            if (iLGHFHIGLGO_.isEmpty()) {
+              iLGHFHIGLGO_ = other.iLGHFHIGLGO_;
               bitField0_ = (bitField0_ & ~0x00000002);
             } else {
-              ensureIKNMJACHBGNIsMutable();
-              iKNMJACHBGN_.addAll(other.iKNMJACHBGN_);
+              ensureILGHFHIGLGOIsMutable();
+              iLGHFHIGLGO_.addAll(other.iLGHFHIGLGO_);
             }
             onChanged();
           }
         } else {
-          if (!other.iKNMJACHBGN_.isEmpty()) {
-            if (iKNMJACHBGNBuilder_.isEmpty()) {
-              iKNMJACHBGNBuilder_.dispose();
-              iKNMJACHBGNBuilder_ = null;
-              iKNMJACHBGN_ = other.iKNMJACHBGN_;
+          if (!other.iLGHFHIGLGO_.isEmpty()) {
+            if (iLGHFHIGLGOBuilder_.isEmpty()) {
+              iLGHFHIGLGOBuilder_.dispose();
+              iLGHFHIGLGOBuilder_ = null;
+              iLGHFHIGLGO_ = other.iLGHFHIGLGO_;
               bitField0_ = (bitField0_ & ~0x00000002);
-              iKNMJACHBGNBuilder_ = 
+              iLGHFHIGLGOBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetIKNMJACHBGNFieldBuilder() : null;
+                   internalGetILGHFHIGLGOFieldBuilder() : null;
             } else {
-              iKNMJACHBGNBuilder_.addAllMessages(other.iKNMJACHBGN_);
+              iLGHFHIGLGOBuilder_.addAllMessages(other.iLGHFHIGLGO_);
             }
           }
         }
@@ -618,25 +618,25 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 32: {
                 equipType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 58: {
-                emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH m =
+              } // case 32
+              case 50: {
+                emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.parser(),
+                        emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.parser(),
                         extensionRegistry);
-                if (iKNMJACHBGNBuilder_ == null) {
-                  ensureIKNMJACHBGNIsMutable();
-                  iKNMJACHBGN_.add(m);
+                if (iLGHFHIGLGOBuilder_ == null) {
+                  ensureILGHFHIGLGOIsMutable();
+                  iLGHFHIGLGO_.add(m);
                 } else {
-                  iKNMJACHBGNBuilder_.addMessage(m);
+                  iLGHFHIGLGOBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
-              case 98: {
+              } // case 50
+              case 122: {
                 emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.parser(),
@@ -648,7 +648,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
                   mainPropDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -668,7 +668,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
 
       private int equipType_ ;
       /**
-       * <code>uint32 equip_type = 3;</code>
+       * <code>uint32 equip_type = 4;</code>
        * @return The equipType.
        */
       @java.lang.Override
@@ -676,7 +676,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return equipType_;
       }
       /**
-       * <code>uint32 equip_type = 3;</code>
+       * <code>uint32 equip_type = 4;</code>
        * @param value The equipType to set.
        * @return This builder for chaining.
        */
@@ -688,7 +688,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>uint32 equip_type = 3;</code>
+       * <code>uint32 equip_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipType() {
@@ -698,238 +698,238 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH> iKNMJACHBGN_ =
+      private java.util.List<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> iLGHFHIGLGO_ =
         java.util.Collections.emptyList();
-      private void ensureIKNMJACHBGNIsMutable() {
+      private void ensureILGHFHIGLGOIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          iKNMJACHBGN_ = new java.util.ArrayList<emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH>(iKNMJACHBGN_);
+          iLGHFHIGLGO_ = new java.util.ArrayList<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN>(iLGHFHIGLGO_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONHOrBuilder> iKNMJACHBGNBuilder_;
+          emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFNOrBuilder> iLGHFHIGLGOBuilder_;
 
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH> getIKNMJACHBGNList() {
-        if (iKNMJACHBGNBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(iKNMJACHBGN_);
+      public java.util.List<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> getILGHFHIGLGOList() {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(iLGHFHIGLGO_);
         } else {
-          return iKNMJACHBGNBuilder_.getMessageList();
+          return iLGHFHIGLGOBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public int getIKNMJACHBGNCount() {
-        if (iKNMJACHBGNBuilder_ == null) {
-          return iKNMJACHBGN_.size();
+      public int getILGHFHIGLGOCount() {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          return iLGHFHIGLGO_.size();
         } else {
-          return iKNMJACHBGNBuilder_.getCount();
+          return iLGHFHIGLGOBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH getIKNMJACHBGN(int index) {
-        if (iKNMJACHBGNBuilder_ == null) {
-          return iKNMJACHBGN_.get(index);
+      public emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN getILGHFHIGLGO(int index) {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          return iLGHFHIGLGO_.get(index);
         } else {
-          return iKNMJACHBGNBuilder_.getMessage(index);
+          return iLGHFHIGLGOBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public Builder setIKNMJACHBGN(
-          int index, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH value) {
-        if (iKNMJACHBGNBuilder_ == null) {
+      public Builder setILGHFHIGLGO(
+          int index, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN value) {
+        if (iLGHFHIGLGOBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureIKNMJACHBGNIsMutable();
-          iKNMJACHBGN_.set(index, value);
+          ensureILGHFHIGLGOIsMutable();
+          iLGHFHIGLGO_.set(index, value);
           onChanged();
         } else {
-          iKNMJACHBGNBuilder_.setMessage(index, value);
+          iLGHFHIGLGOBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public Builder setIKNMJACHBGN(
-          int index, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder builderForValue) {
-        if (iKNMJACHBGNBuilder_ == null) {
-          ensureIKNMJACHBGNIsMutable();
-          iKNMJACHBGN_.set(index, builderForValue.build());
+      public Builder setILGHFHIGLGO(
+          int index, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder builderForValue) {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          ensureILGHFHIGLGOIsMutable();
+          iLGHFHIGLGO_.set(index, builderForValue.build());
           onChanged();
         } else {
-          iKNMJACHBGNBuilder_.setMessage(index, builderForValue.build());
+          iLGHFHIGLGOBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public Builder addIKNMJACHBGN(emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH value) {
-        if (iKNMJACHBGNBuilder_ == null) {
+      public Builder addILGHFHIGLGO(emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN value) {
+        if (iLGHFHIGLGOBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureIKNMJACHBGNIsMutable();
-          iKNMJACHBGN_.add(value);
+          ensureILGHFHIGLGOIsMutable();
+          iLGHFHIGLGO_.add(value);
           onChanged();
         } else {
-          iKNMJACHBGNBuilder_.addMessage(value);
+          iLGHFHIGLGOBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public Builder addIKNMJACHBGN(
-          int index, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH value) {
-        if (iKNMJACHBGNBuilder_ == null) {
+      public Builder addILGHFHIGLGO(
+          int index, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN value) {
+        if (iLGHFHIGLGOBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureIKNMJACHBGNIsMutable();
-          iKNMJACHBGN_.add(index, value);
+          ensureILGHFHIGLGOIsMutable();
+          iLGHFHIGLGO_.add(index, value);
           onChanged();
         } else {
-          iKNMJACHBGNBuilder_.addMessage(index, value);
+          iLGHFHIGLGOBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public Builder addIKNMJACHBGN(
-          emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder builderForValue) {
-        if (iKNMJACHBGNBuilder_ == null) {
-          ensureIKNMJACHBGNIsMutable();
-          iKNMJACHBGN_.add(builderForValue.build());
+      public Builder addILGHFHIGLGO(
+          emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder builderForValue) {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          ensureILGHFHIGLGOIsMutable();
+          iLGHFHIGLGO_.add(builderForValue.build());
           onChanged();
         } else {
-          iKNMJACHBGNBuilder_.addMessage(builderForValue.build());
+          iLGHFHIGLGOBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public Builder addIKNMJACHBGN(
-          int index, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder builderForValue) {
-        if (iKNMJACHBGNBuilder_ == null) {
-          ensureIKNMJACHBGNIsMutable();
-          iKNMJACHBGN_.add(index, builderForValue.build());
+      public Builder addILGHFHIGLGO(
+          int index, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder builderForValue) {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          ensureILGHFHIGLGOIsMutable();
+          iLGHFHIGLGO_.add(index, builderForValue.build());
           onChanged();
         } else {
-          iKNMJACHBGNBuilder_.addMessage(index, builderForValue.build());
+          iLGHFHIGLGOBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public Builder addAllIKNMJACHBGN(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH> values) {
-        if (iKNMJACHBGNBuilder_ == null) {
-          ensureIKNMJACHBGNIsMutable();
+      public Builder addAllILGHFHIGLGO(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN> values) {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          ensureILGHFHIGLGOIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, iKNMJACHBGN_);
+              values, iLGHFHIGLGO_);
           onChanged();
         } else {
-          iKNMJACHBGNBuilder_.addAllMessages(values);
+          iLGHFHIGLGOBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public Builder clearIKNMJACHBGN() {
-        if (iKNMJACHBGNBuilder_ == null) {
-          iKNMJACHBGN_ = java.util.Collections.emptyList();
+      public Builder clearILGHFHIGLGO() {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          iLGHFHIGLGO_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
-          iKNMJACHBGNBuilder_.clear();
+          iLGHFHIGLGOBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public Builder removeIKNMJACHBGN(int index) {
-        if (iKNMJACHBGNBuilder_ == null) {
-          ensureIKNMJACHBGNIsMutable();
-          iKNMJACHBGN_.remove(index);
+      public Builder removeILGHFHIGLGO(int index) {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          ensureILGHFHIGLGOIsMutable();
+          iLGHFHIGLGO_.remove(index);
           onChanged();
         } else {
-          iKNMJACHBGNBuilder_.remove(index);
+          iLGHFHIGLGOBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder getIKNMJACHBGNBuilder(
+      public emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder getILGHFHIGLGOBuilder(
           int index) {
-        return internalGetIKNMJACHBGNFieldBuilder().getBuilder(index);
+        return internalGetILGHFHIGLGOFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONHOrBuilder getIKNMJACHBGNOrBuilder(
+      public emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFNOrBuilder getILGHFHIGLGOOrBuilder(
           int index) {
-        if (iKNMJACHBGNBuilder_ == null) {
-          return iKNMJACHBGN_.get(index);  } else {
-          return iKNMJACHBGNBuilder_.getMessageOrBuilder(index);
+        if (iLGHFHIGLGOBuilder_ == null) {
+          return iLGHFHIGLGO_.get(index);  } else {
+          return iLGHFHIGLGOBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONHOrBuilder> 
-           getIKNMJACHBGNOrBuilderList() {
-        if (iKNMJACHBGNBuilder_ != null) {
-          return iKNMJACHBGNBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFNOrBuilder> 
+           getILGHFHIGLGOOrBuilderList() {
+        if (iLGHFHIGLGOBuilder_ != null) {
+          return iLGHFHIGLGOBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(iKNMJACHBGN_);
+          return java.util.Collections.unmodifiableList(iLGHFHIGLGO_);
         }
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder addIKNMJACHBGNBuilder() {
-        return internalGetIKNMJACHBGNFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.getDefaultInstance());
+      public emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder addILGHFHIGLGOBuilder() {
+        return internalGetILGHFHIGLGOFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.getDefaultInstance());
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder addIKNMJACHBGNBuilder(
+      public emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder addILGHFHIGLGOBuilder(
           int index) {
-        return internalGetIKNMJACHBGNFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.getDefaultInstance());
+        return internalGetILGHFHIGLGOFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.getDefaultInstance());
       }
       /**
-       * <code>repeated .IEKIAKEBONH IKNMJACHBGN = 7;</code>
+       * <code>repeated .FNPNKNGFGFN ILGHFHIGLGO = 6;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder> 
-           getIKNMJACHBGNBuilderList() {
-        return internalGetIKNMJACHBGNFieldBuilder().getBuilderList();
+      public java.util.List<emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder> 
+           getILGHFHIGLGOBuilderList() {
+        return internalGetILGHFHIGLGOFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONHOrBuilder> 
-          internalGetIKNMJACHBGNFieldBuilder() {
-        if (iKNMJACHBGNBuilder_ == null) {
-          iKNMJACHBGNBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONH.Builder, emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.IEKIAKEBONHOrBuilder>(
-                  iKNMJACHBGN_,
+          emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFNOrBuilder> 
+          internalGetILGHFHIGLGOFieldBuilder() {
+        if (iLGHFHIGLGOBuilder_ == null) {
+          iLGHFHIGLGOBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFN.Builder, emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.FNPNKNGFGFNOrBuilder>(
+                  iLGHFHIGLGO_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
-          iKNMJACHBGN_ = null;
+          iLGHFHIGLGO_ = null;
         }
-        return iKNMJACHBGNBuilder_;
+        return iLGHFHIGLGOBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> mainPropDataList_ =
@@ -945,7 +945,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
           emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData, emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropDataOrBuilder> mainPropDataListBuilder_;
 
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> getMainPropDataListList() {
         if (mainPropDataListBuilder_ == null) {
@@ -955,7 +955,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public int getMainPropDataListCount() {
         if (mainPropDataListBuilder_ == null) {
@@ -965,7 +965,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData getMainPropDataList(int index) {
         if (mainPropDataListBuilder_ == null) {
@@ -975,7 +975,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public Builder setMainPropDataList(
           int index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData value) {
@@ -990,7 +990,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public Builder setMainPropDataList(
           int index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.Builder builderForValue) {
@@ -1004,7 +1004,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public Builder addMainPropDataList(emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData value) {
         if (mainPropDataListBuilder_ == null) {
@@ -1018,7 +1018,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public Builder addMainPropDataList(
           int index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData value) {
@@ -1033,7 +1033,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public Builder addMainPropDataList(
           emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.Builder builderForValue) {
@@ -1047,7 +1047,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public Builder addMainPropDataList(
           int index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.Builder builderForValue) {
@@ -1061,7 +1061,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public Builder addAllMainPropDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData> values) {
@@ -1076,7 +1076,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public Builder clearMainPropDataList() {
         if (mainPropDataListBuilder_ == null) {
@@ -1089,7 +1089,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public Builder removeMainPropDataList(int index) {
         if (mainPropDataListBuilder_ == null) {
@@ -1102,14 +1102,14 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         return this;
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.Builder getMainPropDataListBuilder(
           int index) {
         return internalGetMainPropDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropDataOrBuilder getMainPropDataListOrBuilder(
           int index) {
@@ -1119,7 +1119,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropDataOrBuilder> 
            getMainPropDataListOrBuilderList() {
@@ -1130,14 +1130,14 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
         }
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.Builder addMainPropDataListBuilder() {
         return internalGetMainPropDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.getDefaultInstance());
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.Builder addMainPropDataListBuilder(
           int index) {
@@ -1145,7 +1145,7 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
             index, emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.getDefaultInstance());
       }
       /**
-       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 12;</code>
+       * <code>repeated .GameplayRecommendationReliquaryMainPropData main_prop_data_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.Builder> 
            getMainPropDataListBuilderList() {
@@ -1232,30 +1232,30 @@ public final class GameplayRecommendationReliquaryResponseOuterClass extends com
   static {
     java.lang.String[] descriptorData = {
       "\n-GameplayRecommendationReliquaryRespons" +
-      "e.proto\0321GameplayRecommendationReliquary" +
-      "MainPropData.proto\032\021IEKIAKEBONH.proto\"\253\001" +
+      "e.proto\032\021FNPNKNGFGFN.proto\0321GameplayReco" +
+      "mmendationReliquaryMainPropData.proto\"\253\001" +
       "\n\'GameplayRecommendationReliquaryRespons" +
-      "e\022\022\n\nequip_type\030\003 \001(\r\022!\n\013IKNMJACHBGN\030\007 \003" +
-      "(\0132\014.IEKIAKEBONH\022I\n\023main_prop_data_list\030" +
-      "\014 \003(\0132,.GameplayRecommendationReliquaryM" +
+      "e\022\022\n\nequip_type\030\004 \001(\r\022!\n\013ILGHFHIGLGO\030\006 \003" +
+      "(\0132\014.FNPNKNGFGFN\022I\n\023main_prop_data_list\030" +
+      "\017 \003(\0132,.GameplayRecommendationReliquaryM" +
       "ainPropDataB\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.getDescriptor(),
         });
     internal_static_GameplayRecommendationReliquaryResponse_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_GameplayRecommendationReliquaryResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GameplayRecommendationReliquaryResponse_descriptor,
-        new java.lang.String[] { "EquipType", "IKNMJACHBGN", "MainPropDataList", });
+        new java.lang.String[] { "EquipType", "ILGHFHIGLGO", "MainPropDataList", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.FNPNKNGFGFNOuterClass.getDescriptor();
     emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.IEKIAKEBONHOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

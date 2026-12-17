@@ -31,27 +31,27 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-     * @return A list containing the aIFEJOGBAKK.
+     * <code>uint32 JNIDLFJNFJP = 1;</code>
+     * @return The jNIDLFJNFJP.
      */
-    java.util.List<java.lang.Long> getAIFEJOGBAKKList();
-    /**
-     * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-     * @return The count of aIFEJOGBAKK.
-     */
-    int getAIFEJOGBAKKCount();
-    /**
-     * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-     * @param index The index of the element to return.
-     * @return The aIFEJOGBAKK at the given index.
-     */
-    long getAIFEJOGBAKK(int index);
+    int getJNIDLFJNFJP();
 
     /**
-     * <code>uint32 OBONBLEEHBK = 20001;</code>
-     * @return The oBONBLEEHBK.
+     * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+     * @return A list containing the aNJFIEMIBLD.
      */
-    int getOBONBLEEHBK();
+    java.util.List<java.lang.Long> getANJFIEMIBLDList();
+    /**
+     * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+     * @return The count of aNJFIEMIBLD.
+     */
+    int getANJFIEMIBLDCount();
+    /**
+     * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+     * @param index The index of the element to return.
+     * @return The aNJFIEMIBLD at the given index.
+     */
+    long getANJFIEMIBLD(int index);
   }
   /**
    * Protobuf type {@code _BeyondWorldInfo}
@@ -75,7 +75,7 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _BeyondWorldInfo() {
-      aIFEJOGBAKK_ = emptyLongList();
+      aNJFIEMIBLD_ = emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,46 +96,46 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.BeyondWorldInfo._BeyondWorldInfo.class, emu.grasscutter.net.proto.BeyondWorldInfo._BeyondWorldInfo.Builder.class);
     }
 
-    public static final int AIFEJOGBAKK_FIELD_NUMBER = 2;
+    public static final int JNIDLFJNFJP_FIELD_NUMBER = 1;
+    private int jNIDLFJNFJP_ = 0;
+    /**
+     * <code>uint32 JNIDLFJNFJP = 1;</code>
+     * @return The jNIDLFJNFJP.
+     */
+    @java.lang.Override
+    public int getJNIDLFJNFJP() {
+      return jNIDLFJNFJP_;
+    }
+
+    public static final int ANJFIEMIBLD_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.LongList aIFEJOGBAKK_ =
+    private com.google.protobuf.Internal.LongList aNJFIEMIBLD_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-     * @return A list containing the aIFEJOGBAKK.
+     * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+     * @return A list containing the aNJFIEMIBLD.
      */
     @java.lang.Override
     public java.util.List<java.lang.Long>
-        getAIFEJOGBAKKList() {
-      return aIFEJOGBAKK_;
+        getANJFIEMIBLDList() {
+      return aNJFIEMIBLD_;
     }
     /**
-     * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-     * @return The count of aIFEJOGBAKK.
+     * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+     * @return The count of aNJFIEMIBLD.
      */
-    public int getAIFEJOGBAKKCount() {
-      return aIFEJOGBAKK_.size();
+    public int getANJFIEMIBLDCount() {
+      return aNJFIEMIBLD_.size();
     }
     /**
-     * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
+     * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
      * @param index The index of the element to return.
-     * @return The aIFEJOGBAKK at the given index.
+     * @return The aNJFIEMIBLD at the given index.
      */
-    public long getAIFEJOGBAKK(int index) {
-      return aIFEJOGBAKK_.getLong(index);
+    public long getANJFIEMIBLD(int index) {
+      return aNJFIEMIBLD_.getLong(index);
     }
-    private int aIFEJOGBAKKMemoizedSerializedSize = -1;
-
-    public static final int OBONBLEEHBK_FIELD_NUMBER = 20001;
-    private int oBONBLEEHBK_ = 0;
-    /**
-     * <code>uint32 OBONBLEEHBK = 20001;</code>
-     * @return The oBONBLEEHBK.
-     */
-    @java.lang.Override
-    public int getOBONBLEEHBK() {
-      return oBONBLEEHBK_;
-    }
+    private int aNJFIEMIBLDMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -152,37 +152,37 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getAIFEJOGBAKKList().size() > 0) {
+      if (jNIDLFJNFJP_ != 0) {
+        output.writeUInt32(1, jNIDLFJNFJP_);
+      }
+      if (getANJFIEMIBLDList().size() > 0) {
         output.writeUInt32NoTag(18);
-        output.writeUInt32NoTag(aIFEJOGBAKKMemoizedSerializedSize);
+        output.writeUInt32NoTag(aNJFIEMIBLDMemoizedSerializedSize);
       }
-      for (int i = 0; i < aIFEJOGBAKK_.size(); i++) {
-        output.writeUInt64NoTag(aIFEJOGBAKK_.getLong(i));
-      }
-      if (oBONBLEEHBK_ != 0) {
-        output.writeUInt32(20001, oBONBLEEHBK_);
+      for (int i = 0; i < aNJFIEMIBLD_.size(); i++) {
+        output.writeUInt64NoTag(aNJFIEMIBLD_.getLong(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (jNIDLFJNFJP_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, jNIDLFJNFJP_);
+      }
       {
         int dataSize = 0;
-        for (int i = 0; i < aIFEJOGBAKK_.size(); i++) {
+        for (int i = 0; i < aNJFIEMIBLD_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt64SizeNoTag(aIFEJOGBAKK_.getLong(i));
+            .computeUInt64SizeNoTag(aNJFIEMIBLD_.getLong(i));
         }
         size += dataSize;
-        if (!getAIFEJOGBAKKList().isEmpty()) {
+        if (!getANJFIEMIBLDList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        aIFEJOGBAKKMemoizedSerializedSize = dataSize;
-      }
-      if (oBONBLEEHBK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, oBONBLEEHBK_);
+        aNJFIEMIBLDMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -208,10 +208,10 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.BeyondWorldInfo._BeyondWorldInfo other = (emu.grasscutter.net.proto.BeyondWorldInfo._BeyondWorldInfo) obj;
 
-      if (!getAIFEJOGBAKKList()
-          .equals(other.getAIFEJOGBAKKList())) return false;
-      if (getOBONBLEEHBK()
-          != other.getOBONBLEEHBK()) return false;
+      if (getJNIDLFJNFJP()
+          != other.getJNIDLFJNFJP()) return false;
+      if (!getANJFIEMIBLDList()
+          .equals(other.getANJFIEMIBLDList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,12 +223,12 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getAIFEJOGBAKKCount() > 0) {
-        hash = (37 * hash) + AIFEJOGBAKK_FIELD_NUMBER;
-        hash = (53 * hash) + getAIFEJOGBAKKList().hashCode();
+      hash = (37 * hash) + JNIDLFJNFJP_FIELD_NUMBER;
+      hash = (53 * hash) + getJNIDLFJNFJP();
+      if (getANJFIEMIBLDCount() > 0) {
+        hash = (37 * hash) + ANJFIEMIBLD_FIELD_NUMBER;
+        hash = (53 * hash) + getANJFIEMIBLDList().hashCode();
       }
-      hash = (37 * hash) + OBONBLEEHBK_FIELD_NUMBER;
-      hash = (53 * hash) + getOBONBLEEHBK();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -360,8 +360,8 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        aIFEJOGBAKK_ = emptyLongList();
-        oBONBLEEHBK_ = 0;
+        jNIDLFJNFJP_ = 0;
+        aNJFIEMIBLD_ = emptyLongList();
         return this;
       }
 
@@ -396,11 +396,11 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.BeyondWorldInfo._BeyondWorldInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          aIFEJOGBAKK_.makeImmutable();
-          result.aIFEJOGBAKK_ = aIFEJOGBAKK_;
+          result.jNIDLFJNFJP_ = jNIDLFJNFJP_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.oBONBLEEHBK_ = oBONBLEEHBK_;
+          aNJFIEMIBLD_.makeImmutable();
+          result.aNJFIEMIBLD_ = aNJFIEMIBLD_;
         }
       }
 
@@ -416,19 +416,19 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondWorldInfo._BeyondWorldInfo other) {
         if (other == emu.grasscutter.net.proto.BeyondWorldInfo._BeyondWorldInfo.getDefaultInstance()) return this;
-        if (!other.aIFEJOGBAKK_.isEmpty()) {
-          if (aIFEJOGBAKK_.isEmpty()) {
-            aIFEJOGBAKK_ = other.aIFEJOGBAKK_;
-            aIFEJOGBAKK_.makeImmutable();
-            bitField0_ |= 0x00000001;
+        if (other.getJNIDLFJNFJP() != 0) {
+          setJNIDLFJNFJP(other.getJNIDLFJNFJP());
+        }
+        if (!other.aNJFIEMIBLD_.isEmpty()) {
+          if (aNJFIEMIBLD_.isEmpty()) {
+            aNJFIEMIBLD_ = other.aNJFIEMIBLD_;
+            aNJFIEMIBLD_.makeImmutable();
+            bitField0_ |= 0x00000002;
           } else {
-            ensureAIFEJOGBAKKIsMutable();
-            aIFEJOGBAKK_.addAll(other.aIFEJOGBAKK_);
+            ensureANJFIEMIBLDIsMutable();
+            aNJFIEMIBLD_.addAll(other.aNJFIEMIBLD_);
           }
           onChanged();
-        }
-        if (other.getOBONBLEEHBK() != 0) {
-          setOBONBLEEHBK(other.getOBONBLEEHBK());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -454,27 +454,27 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
+              case 8: {
+                jNIDLFJNFJP_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
               case 16: {
                 long v = input.readUInt64();
-                ensureAIFEJOGBAKKIsMutable();
-                aIFEJOGBAKK_.addLong(v);
+                ensureANJFIEMIBLDIsMutable();
+                aNJFIEMIBLD_.addLong(v);
                 break;
               } // case 16
               case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureAIFEJOGBAKKIsMutable();
+                ensureANJFIEMIBLDIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  aIFEJOGBAKK_.addLong(input.readUInt64());
+                  aNJFIEMIBLD_.addLong(input.readUInt64());
                 }
                 input.popLimit(limit);
                 break;
               } // case 18
-              case 160008: {
-                oBONBLEEHBK_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -492,118 +492,118 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList aIFEJOGBAKK_ = emptyLongList();
-      private void ensureAIFEJOGBAKKIsMutable() {
-        if (!aIFEJOGBAKK_.isModifiable()) {
-          aIFEJOGBAKK_ = makeMutableCopy(aIFEJOGBAKK_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int jNIDLFJNFJP_ ;
       /**
-       * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-       * @return A list containing the aIFEJOGBAKK.
-       */
-      public java.util.List<java.lang.Long>
-          getAIFEJOGBAKKList() {
-        aIFEJOGBAKK_.makeImmutable();
-        return aIFEJOGBAKK_;
-      }
-      /**
-       * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-       * @return The count of aIFEJOGBAKK.
-       */
-      public int getAIFEJOGBAKKCount() {
-        return aIFEJOGBAKK_.size();
-      }
-      /**
-       * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-       * @param index The index of the element to return.
-       * @return The aIFEJOGBAKK at the given index.
-       */
-      public long getAIFEJOGBAKK(int index) {
-        return aIFEJOGBAKK_.getLong(index);
-      }
-      /**
-       * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The aIFEJOGBAKK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAIFEJOGBAKK(
-          int index, long value) {
-
-        ensureAIFEJOGBAKKIsMutable();
-        aIFEJOGBAKK_.setLong(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-       * @param value The aIFEJOGBAKK to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAIFEJOGBAKK(long value) {
-
-        ensureAIFEJOGBAKKIsMutable();
-        aIFEJOGBAKK_.addLong(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-       * @param values The aIFEJOGBAKK to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllAIFEJOGBAKK(
-          java.lang.Iterable<? extends java.lang.Long> values) {
-        ensureAIFEJOGBAKKIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, aIFEJOGBAKK_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 AIFEJOGBAKK = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAIFEJOGBAKK() {
-        aIFEJOGBAKK_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int oBONBLEEHBK_ ;
-      /**
-       * <code>uint32 OBONBLEEHBK = 20001;</code>
-       * @return The oBONBLEEHBK.
+       * <code>uint32 JNIDLFJNFJP = 1;</code>
+       * @return The jNIDLFJNFJP.
        */
       @java.lang.Override
-      public int getOBONBLEEHBK() {
-        return oBONBLEEHBK_;
+      public int getJNIDLFJNFJP() {
+        return jNIDLFJNFJP_;
       }
       /**
-       * <code>uint32 OBONBLEEHBK = 20001;</code>
-       * @param value The oBONBLEEHBK to set.
+       * <code>uint32 JNIDLFJNFJP = 1;</code>
+       * @param value The jNIDLFJNFJP to set.
        * @return This builder for chaining.
        */
-      public Builder setOBONBLEEHBK(int value) {
+      public Builder setJNIDLFJNFJP(int value) {
 
-        oBONBLEEHBK_ = value;
+        jNIDLFJNFJP_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JNIDLFJNFJP = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJNIDLFJNFJP() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        jNIDLFJNFJP_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.LongList aNJFIEMIBLD_ = emptyLongList();
+      private void ensureANJFIEMIBLDIsMutable() {
+        if (!aNJFIEMIBLD_.isModifiable()) {
+          aNJFIEMIBLD_ = makeMutableCopy(aNJFIEMIBLD_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+       * @return A list containing the aNJFIEMIBLD.
+       */
+      public java.util.List<java.lang.Long>
+          getANJFIEMIBLDList() {
+        aNJFIEMIBLD_.makeImmutable();
+        return aNJFIEMIBLD_;
+      }
+      /**
+       * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+       * @return The count of aNJFIEMIBLD.
+       */
+      public int getANJFIEMIBLDCount() {
+        return aNJFIEMIBLD_.size();
+      }
+      /**
+       * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+       * @param index The index of the element to return.
+       * @return The aNJFIEMIBLD at the given index.
+       */
+      public long getANJFIEMIBLD(int index) {
+        return aNJFIEMIBLD_.getLong(index);
+      }
+      /**
+       * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The aNJFIEMIBLD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setANJFIEMIBLD(
+          int index, long value) {
+
+        ensureANJFIEMIBLDIsMutable();
+        aNJFIEMIBLD_.setLong(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OBONBLEEHBK = 20001;</code>
+       * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+       * @param value The aNJFIEMIBLD to add.
        * @return This builder for chaining.
        */
-      public Builder clearOBONBLEEHBK() {
+      public Builder addANJFIEMIBLD(long value) {
+
+        ensureANJFIEMIBLDIsMutable();
+        aNJFIEMIBLD_.addLong(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+       * @param values The aNJFIEMIBLD to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllANJFIEMIBLD(
+          java.lang.Iterable<? extends java.lang.Long> values) {
+        ensureANJFIEMIBLDIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, aNJFIEMIBLD_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 ANJFIEMIBLD = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearANJFIEMIBLD() {
+        aNJFIEMIBLD_ = emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        oBONBLEEHBK_ = 0;
         onChanged();
         return this;
       }
@@ -673,10 +673,10 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026_BeyondWorldInfo.proto\">\n\020_BeyondWorld" +
-      "Info\022\023\n\013AIFEJOGBAKK\030\002 \003(\004\022\025\n\013OBONBLEEHBK" +
-      "\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\026_BeyondWorldInfo.proto\"<\n\020_BeyondWorld" +
+      "Info\022\023\n\013JNIDLFJNFJP\030\001 \001(\r\022\023\n\013ANJFIEMIBLD" +
+      "\030\002 \003(\004B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -687,7 +687,7 @@ public final class BeyondWorldInfo extends com.google.protobuf.GeneratedFile {
     internal_static__BeyondWorldInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondWorldInfo_descriptor,
-        new java.lang.String[] { "AIFEJOGBAKK", "OBONBLEEHBK", });
+        new java.lang.String[] { "JNIDLFJNFJP", "ANJFIEMIBLD", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

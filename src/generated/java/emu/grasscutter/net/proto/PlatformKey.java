@@ -31,13 +31,13 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 FKNIADPEMCJ = 20000;</code>
-     * @return The fKNIADPEMCJ.
+     * <code>uint32 GBCALBDNIOD = 5;</code>
+     * @return The gBCALBDNIOD.
      */
-    int getFKNIADPEMCJ();
+    int getGBCALBDNIOD();
 
     /**
-     * <code>uint32 group_id = 12;</code>
+     * <code>uint32 group_id = 15;</code>
      * @return The groupId.
      */
     int getGroupId();
@@ -84,21 +84,21 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PlatformKey._PlatformKey.class, emu.grasscutter.net.proto.PlatformKey._PlatformKey.Builder.class);
     }
 
-    public static final int FKNIADPEMCJ_FIELD_NUMBER = 20000;
-    private int fKNIADPEMCJ_ = 0;
+    public static final int GBCALBDNIOD_FIELD_NUMBER = 5;
+    private int gBCALBDNIOD_ = 0;
     /**
-     * <code>uint32 FKNIADPEMCJ = 20000;</code>
-     * @return The fKNIADPEMCJ.
+     * <code>uint32 GBCALBDNIOD = 5;</code>
+     * @return The gBCALBDNIOD.
      */
     @java.lang.Override
-    public int getFKNIADPEMCJ() {
-      return fKNIADPEMCJ_;
+    public int getGBCALBDNIOD() {
+      return gBCALBDNIOD_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 12;
+    public static final int GROUP_ID_FIELD_NUMBER = 15;
     private int groupId_ = 0;
     /**
-     * <code>uint32 group_id = 12;</code>
+     * <code>uint32 group_id = 15;</code>
      * @return The groupId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (groupId_ != 0) {
-        output.writeUInt32(12, groupId_);
+      if (gBCALBDNIOD_ != 0) {
+        output.writeUInt32(5, gBCALBDNIOD_);
       }
-      if (fKNIADPEMCJ_ != 0) {
-        output.writeUInt32(20000, fKNIADPEMCJ_);
+      if (groupId_ != 0) {
+        output.writeUInt32(15, groupId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (gBCALBDNIOD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, gBCALBDNIOD_);
+      }
       if (groupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, groupId_);
-      }
-      if (fKNIADPEMCJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, fKNIADPEMCJ_);
+          .computeUInt32Size(15, groupId_);
       }
       return size;
     }
@@ -162,8 +162,8 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.PlatformKey._PlatformKey other = (emu.grasscutter.net.proto.PlatformKey._PlatformKey) obj;
 
-      if (getFKNIADPEMCJ()
-          != other.getFKNIADPEMCJ()) return false;
+      if (getGBCALBDNIOD()
+          != other.getGBCALBDNIOD()) return false;
       if (getGroupId()
           != other.getGroupId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -177,8 +177,8 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FKNIADPEMCJ_FIELD_NUMBER;
-      hash = (53 * hash) + getFKNIADPEMCJ();
+      hash = (37 * hash) + GBCALBDNIOD_FIELD_NUMBER;
+      hash = (53 * hash) + getGBCALBDNIOD();
       hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGroupId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -312,7 +312,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fKNIADPEMCJ_ = 0;
+        gBCALBDNIOD_ = 0;
         groupId_ = 0;
         return this;
       }
@@ -348,7 +348,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.PlatformKey._PlatformKey result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.fKNIADPEMCJ_ = fKNIADPEMCJ_;
+          result.gBCALBDNIOD_ = gBCALBDNIOD_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.groupId_ = groupId_;
@@ -367,8 +367,8 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlatformKey._PlatformKey other) {
         if (other == emu.grasscutter.net.proto.PlatformKey._PlatformKey.getDefaultInstance()) return this;
-        if (other.getFKNIADPEMCJ() != 0) {
-          setFKNIADPEMCJ(other.getFKNIADPEMCJ());
+        if (other.getGBCALBDNIOD() != 0) {
+          setGBCALBDNIOD(other.getGBCALBDNIOD());
         }
         if (other.getGroupId() != 0) {
           setGroupId(other.getGroupId());
@@ -397,16 +397,16 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 40: {
+                gBCALBDNIOD_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
+              case 120: {
                 groupId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
-              case 160000: {
-                fKNIADPEMCJ_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160000
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +424,41 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int fKNIADPEMCJ_ ;
+      private int gBCALBDNIOD_ ;
       /**
-       * <code>uint32 FKNIADPEMCJ = 20000;</code>
-       * @return The fKNIADPEMCJ.
+       * <code>uint32 GBCALBDNIOD = 5;</code>
+       * @return The gBCALBDNIOD.
        */
       @java.lang.Override
-      public int getFKNIADPEMCJ() {
-        return fKNIADPEMCJ_;
+      public int getGBCALBDNIOD() {
+        return gBCALBDNIOD_;
       }
       /**
-       * <code>uint32 FKNIADPEMCJ = 20000;</code>
-       * @param value The fKNIADPEMCJ to set.
+       * <code>uint32 GBCALBDNIOD = 5;</code>
+       * @param value The gBCALBDNIOD to set.
        * @return This builder for chaining.
        */
-      public Builder setFKNIADPEMCJ(int value) {
+      public Builder setGBCALBDNIOD(int value) {
 
-        fKNIADPEMCJ_ = value;
+        gBCALBDNIOD_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FKNIADPEMCJ = 20000;</code>
+       * <code>uint32 GBCALBDNIOD = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFKNIADPEMCJ() {
+      public Builder clearGBCALBDNIOD() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        fKNIADPEMCJ_ = 0;
+        gBCALBDNIOD_ = 0;
         onChanged();
         return this;
       }
 
       private int groupId_ ;
       /**
-       * <code>uint32 group_id = 12;</code>
+       * <code>uint32 group_id = 15;</code>
        * @return The groupId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
         return groupId_;
       }
       /**
-       * <code>uint32 group_id = 12;</code>
+       * <code>uint32 group_id = 15;</code>
        * @param value The groupId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 group_id = 12;</code>
+       * <code>uint32 group_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
@@ -553,9 +553,9 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022_PlatformKey.proto\"7\n\014_PlatformKey\022\025\n\013" +
-      "FKNIADPEMCJ\030\240\234\001 \001(\r\022\020\n\010group_id\030\014 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\022_PlatformKey.proto\"5\n\014_PlatformKey\022\023\n\013" +
+      "GBCALBDNIOD\030\005 \001(\r\022\020\n\010group_id\030\017 \001(\rB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -566,7 +566,7 @@ public final class PlatformKey extends com.google.protobuf.GeneratedFile {
     internal_static__PlatformKey_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PlatformKey_descriptor,
-        new java.lang.String[] { "FKNIADPEMCJ", "GroupId", });
+        new java.lang.String[] { "GBCALBDNIOD", "GroupId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

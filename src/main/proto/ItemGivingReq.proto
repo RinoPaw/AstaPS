@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ItemParam.proto";
 
+// CmdId: 28329
 message ItemGivingReq {
-  map<uint64, uint32> item_guid_count_map = 7;
-  repeated ItemParam item_param_list = 10;
-  uint32 giving_id = 2;
+  map<uint64, uint32> item_guid_count_map = 2;
+  uint32 giving_id = 9;
+  repeated ItemParam item_param_list = 14;
 }

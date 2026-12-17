@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "PlayerRTTInfo.proto";
 
+// CmdId: 9350
 message WorldPlayerRTTNotify {
-  repeated PlayerRTTInfo player_rtt_list = 5;
+  repeated PlayerRTTInfo player_rtt_list = 7;
 }

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum GCGHintType {
+  GCGHintType_GCG_HINT_NONE = 0;
+  GCGHintType_GCG_HINT_GAME_NOT_FOUND = 1;
+}

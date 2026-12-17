@@ -31,22 +31,22 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bytes data = 8;</code>
+     * <code>uint32 width = 10;</code>
+     * @return The width.
+     */
+    int getWidth();
+
+    /**
+     * <code>bytes data = 11;</code>
      * @return The data.
      */
     com.google.protobuf.ByteString getData();
 
     /**
-     * <code>uint32 height = 4;</code>
+     * <code>uint32 height = 12;</code>
      * @return The height.
      */
     int getHeight();
-
-    /**
-     * <code>uint32 width = 11;</code>
-     * @return The width.
-     */
-    int getWidth();
   }
   /**
    * Protobuf type {@code HomeBlockDotPattern}
@@ -91,10 +91,21 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.HomeBlockDotPatternOuterClass.HomeBlockDotPattern.class, emu.grasscutter.net.proto.HomeBlockDotPatternOuterClass.HomeBlockDotPattern.Builder.class);
     }
 
-    public static final int DATA_FIELD_NUMBER = 8;
+    public static final int WIDTH_FIELD_NUMBER = 10;
+    private int width_ = 0;
+    /**
+     * <code>uint32 width = 10;</code>
+     * @return The width.
+     */
+    @java.lang.Override
+    public int getWidth() {
+      return width_;
+    }
+
+    public static final int DATA_FIELD_NUMBER = 11;
     private com.google.protobuf.ByteString data_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes data = 8;</code>
+     * <code>bytes data = 11;</code>
      * @return The data.
      */
     @java.lang.Override
@@ -102,26 +113,15 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
       return data_;
     }
 
-    public static final int HEIGHT_FIELD_NUMBER = 4;
+    public static final int HEIGHT_FIELD_NUMBER = 12;
     private int height_ = 0;
     /**
-     * <code>uint32 height = 4;</code>
+     * <code>uint32 height = 12;</code>
      * @return The height.
      */
     @java.lang.Override
     public int getHeight() {
       return height_;
-    }
-
-    public static final int WIDTH_FIELD_NUMBER = 11;
-    private int width_ = 0;
-    /**
-     * <code>uint32 width = 11;</code>
-     * @return The width.
-     */
-    @java.lang.Override
-    public int getWidth() {
-      return width_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,30 +138,30 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (height_ != 0) {
-        output.writeUInt32(4, height_);
+      if (width_ != 0) {
+        output.writeUInt32(10, width_);
       }
       if (!data_.isEmpty()) {
-        output.writeBytes(8, data_);
+        output.writeBytes(11, data_);
       }
-      if (width_ != 0) {
-        output.writeUInt32(11, width_);
+      if (height_ != 0) {
+        output.writeUInt32(12, height_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (height_ != 0) {
+      if (width_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, height_);
+          .computeUInt32Size(10, width_);
       }
       if (!data_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(8, data_);
+          .computeBytesSize(11, data_);
       }
-      if (width_ != 0) {
+      if (height_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, width_);
+          .computeUInt32Size(12, height_);
       }
       return size;
     }
@@ -187,12 +187,12 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.HomeBlockDotPatternOuterClass.HomeBlockDotPattern other = (emu.grasscutter.net.proto.HomeBlockDotPatternOuterClass.HomeBlockDotPattern) obj;
 
+      if (getWidth()
+          != other.getWidth()) return false;
       if (!getData()
           .equals(other.getData())) return false;
       if (getHeight()
           != other.getHeight()) return false;
-      if (getWidth()
-          != other.getWidth()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -204,12 +204,12 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + WIDTH_FIELD_NUMBER;
+      hash = (53 * hash) + getWidth();
       hash = (37 * hash) + DATA_FIELD_NUMBER;
       hash = (53 * hash) + getData().hashCode();
       hash = (37 * hash) + HEIGHT_FIELD_NUMBER;
       hash = (53 * hash) + getHeight();
-      hash = (37 * hash) + WIDTH_FIELD_NUMBER;
-      hash = (53 * hash) + getWidth();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        width_ = 0;
         data_ = com.google.protobuf.ByteString.EMPTY;
         height_ = 0;
-        width_ = 0;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.HomeBlockDotPatternOuterClass.HomeBlockDotPattern result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.data_ = data_;
+          result.width_ = width_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.height_ = height_;
+          result.data_ = data_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.width_ = width_;
+          result.height_ = height_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeBlockDotPatternOuterClass.HomeBlockDotPattern other) {
         if (other == emu.grasscutter.net.proto.HomeBlockDotPatternOuterClass.HomeBlockDotPattern.getDefaultInstance()) return this;
+        if (other.getWidth() != 0) {
+          setWidth(other.getWidth());
+        }
         if (!other.getData().isEmpty()) {
           setData(other.getData());
         }
         if (other.getHeight() != 0) {
           setHeight(other.getHeight());
-        }
-        if (other.getWidth() != 0) {
-          setWidth(other.getWidth());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,21 +433,21 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 32: {
-                height_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 66: {
-                data_ = input.readBytes();
+              case 80: {
+                width_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
-              case 88: {
-                width_ = input.readUInt32();
+              } // case 80
+              case 90: {
+                data_ = input.readBytes();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 90
+              case 96: {
+                height_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -465,73 +465,9 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.ByteString data_ = com.google.protobuf.ByteString.EMPTY;
-      /**
-       * <code>bytes data = 8;</code>
-       * @return The data.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString getData() {
-        return data_;
-      }
-      /**
-       * <code>bytes data = 8;</code>
-       * @param value The data to set.
-       * @return This builder for chaining.
-       */
-      public Builder setData(com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        data_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bytes data = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearData() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        data_ = getDefaultInstance().getData();
-        onChanged();
-        return this;
-      }
-
-      private int height_ ;
-      /**
-       * <code>uint32 height = 4;</code>
-       * @return The height.
-       */
-      @java.lang.Override
-      public int getHeight() {
-        return height_;
-      }
-      /**
-       * <code>uint32 height = 4;</code>
-       * @param value The height to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHeight(int value) {
-
-        height_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 height = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHeight() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        height_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int width_ ;
       /**
-       * <code>uint32 width = 11;</code>
+       * <code>uint32 width = 10;</code>
        * @return The width.
        */
       @java.lang.Override
@@ -539,24 +475,88 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
         return width_;
       }
       /**
-       * <code>uint32 width = 11;</code>
+       * <code>uint32 width = 10;</code>
        * @param value The width to set.
        * @return This builder for chaining.
        */
       public Builder setWidth(int value) {
 
         width_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 width = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWidth() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        width_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.ByteString data_ = com.google.protobuf.ByteString.EMPTY;
+      /**
+       * <code>bytes data = 11;</code>
+       * @return The data.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString getData() {
+        return data_;
+      }
+      /**
+       * <code>bytes data = 11;</code>
+       * @param value The data to set.
+       * @return This builder for chaining.
+       */
+      public Builder setData(com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        data_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bytes data = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearData() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        data_ = getDefaultInstance().getData();
+        onChanged();
+        return this;
+      }
+
+      private int height_ ;
+      /**
+       * <code>uint32 height = 12;</code>
+       * @return The height.
+       */
+      @java.lang.Override
+      public int getHeight() {
+        return height_;
+      }
+      /**
+       * <code>uint32 height = 12;</code>
+       * @param value The height to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHeight(int value) {
+
+        height_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 width = 11;</code>
+       * <code>uint32 height = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearWidth() {
+      public Builder clearHeight() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        width_ = 0;
+        height_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031HomeBlockDotPattern.proto\"B\n\023HomeBlock" +
-      "DotPattern\022\014\n\004data\030\010 \001(\014\022\016\n\006height\030\004 \001(\r" +
-      "\022\r\n\005width\030\013 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "DotPattern\022\r\n\005width\030\n \001(\r\022\014\n\004data\030\013 \001(\014\022" +
+      "\016\n\006height\030\014 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class HomeBlockDotPatternOuterClass extends com.google.protobuf.Gen
     internal_static_HomeBlockDotPattern_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeBlockDotPattern_descriptor,
-        new java.lang.String[] { "Data", "Height", "Width", });
+        new java.lang.String[] { "Width", "Data", "Height", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,33 +31,33 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cd_over_time = 8;</code>
-     * @return The cdOverTime.
+     * <code>bool is_active = 7;</code>
+     * @return The isActive.
      */
-    int getCdOverTime();
+    boolean getIsActive();
 
     /**
-     * <code>uint32 material_id = 10;</code>
+     * <code>uint32 material_id = 9;</code>
      * @return The materialId.
      */
     int getMaterialId();
 
     /**
-     * <code>.WidgetSlotTag tag = 11;</code>
+     * <code>.WidgetSlotTag tag = 10;</code>
      * @return The enum numeric value on the wire for tag.
      */
     int getTagValue();
     /**
-     * <code>.WidgetSlotTag tag = 11;</code>
+     * <code>.WidgetSlotTag tag = 10;</code>
      * @return The tag.
      */
     emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag getTag();
 
     /**
-     * <code>bool is_active = 15;</code>
-     * @return The isActive.
+     * <code>uint32 cd_over_time = 11;</code>
+     * @return The cdOverTime.
      */
-    boolean getIsActive();
+    int getCdOverTime();
   }
   /**
    * Protobuf type {@code WidgetSlotData}
@@ -102,21 +102,21 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.class, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder.class);
     }
 
-    public static final int CD_OVER_TIME_FIELD_NUMBER = 8;
-    private int cdOverTime_ = 0;
+    public static final int IS_ACTIVE_FIELD_NUMBER = 7;
+    private boolean isActive_ = false;
     /**
-     * <code>uint32 cd_over_time = 8;</code>
-     * @return The cdOverTime.
+     * <code>bool is_active = 7;</code>
+     * @return The isActive.
      */
     @java.lang.Override
-    public int getCdOverTime() {
-      return cdOverTime_;
+    public boolean getIsActive() {
+      return isActive_;
     }
 
-    public static final int MATERIAL_ID_FIELD_NUMBER = 10;
+    public static final int MATERIAL_ID_FIELD_NUMBER = 9;
     private int materialId_ = 0;
     /**
-     * <code>uint32 material_id = 10;</code>
+     * <code>uint32 material_id = 9;</code>
      * @return The materialId.
      */
     @java.lang.Override
@@ -124,17 +124,17 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
       return materialId_;
     }
 
-    public static final int TAG_FIELD_NUMBER = 11;
+    public static final int TAG_FIELD_NUMBER = 10;
     private int tag_ = 0;
     /**
-     * <code>.WidgetSlotTag tag = 11;</code>
+     * <code>.WidgetSlotTag tag = 10;</code>
      * @return The enum numeric value on the wire for tag.
      */
     @java.lang.Override public int getTagValue() {
       return tag_;
     }
     /**
-     * <code>.WidgetSlotTag tag = 11;</code>
+     * <code>.WidgetSlotTag tag = 10;</code>
      * @return The tag.
      */
     @java.lang.Override public emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag getTag() {
@@ -142,15 +142,15 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
       return result == null ? emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag.UNRECOGNIZED : result;
     }
 
-    public static final int IS_ACTIVE_FIELD_NUMBER = 15;
-    private boolean isActive_ = false;
+    public static final int CD_OVER_TIME_FIELD_NUMBER = 11;
+    private int cdOverTime_ = 0;
     /**
-     * <code>bool is_active = 15;</code>
-     * @return The isActive.
+     * <code>uint32 cd_over_time = 11;</code>
+     * @return The cdOverTime.
      */
     @java.lang.Override
-    public boolean getIsActive() {
-      return isActive_;
+    public int getCdOverTime() {
+      return cdOverTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -167,37 +167,37 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (cdOverTime_ != 0) {
-        output.writeUInt32(8, cdOverTime_);
+      if (isActive_ != false) {
+        output.writeBool(7, isActive_);
       }
       if (materialId_ != 0) {
-        output.writeUInt32(10, materialId_);
+        output.writeUInt32(9, materialId_);
       }
       if (tag_ != emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag.WidgetSlotTag_WIDGET_SLOT_QUICK_USE.getNumber()) {
-        output.writeEnum(11, tag_);
+        output.writeEnum(10, tag_);
       }
-      if (isActive_ != false) {
-        output.writeBool(15, isActive_);
+      if (cdOverTime_ != 0) {
+        output.writeUInt32(11, cdOverTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (cdOverTime_ != 0) {
+      if (isActive_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, cdOverTime_);
+          .computeBoolSize(7, isActive_);
       }
       if (materialId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, materialId_);
+          .computeUInt32Size(9, materialId_);
       }
       if (tag_ != emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag.WidgetSlotTag_WIDGET_SLOT_QUICK_USE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, tag_);
+          .computeEnumSize(10, tag_);
       }
-      if (isActive_ != false) {
+      if (cdOverTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isActive_);
+          .computeUInt32Size(11, cdOverTime_);
       }
       return size;
     }
@@ -223,13 +223,13 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData other = (emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData) obj;
 
-      if (getCdOverTime()
-          != other.getCdOverTime()) return false;
+      if (getIsActive()
+          != other.getIsActive()) return false;
       if (getMaterialId()
           != other.getMaterialId()) return false;
       if (tag_ != other.tag_) return false;
-      if (getIsActive()
-          != other.getIsActive()) return false;
+      if (getCdOverTime()
+          != other.getCdOverTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -241,15 +241,15 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CD_OVER_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCdOverTime();
+      hash = (37 * hash) + IS_ACTIVE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsActive());
       hash = (37 * hash) + MATERIAL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getMaterialId();
       hash = (37 * hash) + TAG_FIELD_NUMBER;
       hash = (53 * hash) + tag_;
-      hash = (37 * hash) + IS_ACTIVE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsActive());
+      hash = (37 * hash) + CD_OVER_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCdOverTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -381,10 +381,10 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cdOverTime_ = 0;
+        isActive_ = false;
         materialId_ = 0;
         tag_ = 0;
-        isActive_ = false;
+        cdOverTime_ = 0;
         return this;
       }
 
@@ -419,7 +419,7 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.cdOverTime_ = cdOverTime_;
+          result.isActive_ = isActive_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.materialId_ = materialId_;
@@ -428,7 +428,7 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
           result.tag_ = tag_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isActive_ = isActive_;
+          result.cdOverTime_ = cdOverTime_;
         }
       }
 
@@ -444,8 +444,8 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData other) {
         if (other == emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.getDefaultInstance()) return this;
-        if (other.getCdOverTime() != 0) {
-          setCdOverTime(other.getCdOverTime());
+        if (other.getIsActive() != false) {
+          setIsActive(other.getIsActive());
         }
         if (other.getMaterialId() != 0) {
           setMaterialId(other.getMaterialId());
@@ -453,8 +453,8 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
         if (other.tag_ != 0) {
           setTagValue(other.getTagValue());
         }
-        if (other.getIsActive() != false) {
-          setIsActive(other.getIsActive());
+        if (other.getCdOverTime() != 0) {
+          setCdOverTime(other.getCdOverTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -480,26 +480,26 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 64: {
-                cdOverTime_ = input.readUInt32();
+              case 56: {
+                isActive_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
-              case 80: {
+              } // case 56
+              case 72: {
                 materialId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
-              case 88: {
+              } // case 72
+              case 80: {
                 tag_ = input.readEnum();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 120: {
-                isActive_ = input.readBool();
+              } // case 80
+              case 88: {
+                cdOverTime_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 120
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -517,41 +517,41 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private int cdOverTime_ ;
+      private boolean isActive_ ;
       /**
-       * <code>uint32 cd_over_time = 8;</code>
-       * @return The cdOverTime.
+       * <code>bool is_active = 7;</code>
+       * @return The isActive.
        */
       @java.lang.Override
-      public int getCdOverTime() {
-        return cdOverTime_;
+      public boolean getIsActive() {
+        return isActive_;
       }
       /**
-       * <code>uint32 cd_over_time = 8;</code>
-       * @param value The cdOverTime to set.
+       * <code>bool is_active = 7;</code>
+       * @param value The isActive to set.
        * @return This builder for chaining.
        */
-      public Builder setCdOverTime(int value) {
+      public Builder setIsActive(boolean value) {
 
-        cdOverTime_ = value;
+        isActive_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cd_over_time = 8;</code>
+       * <code>bool is_active = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCdOverTime() {
+      public Builder clearIsActive() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        cdOverTime_ = 0;
+        isActive_ = false;
         onChanged();
         return this;
       }
 
       private int materialId_ ;
       /**
-       * <code>uint32 material_id = 10;</code>
+       * <code>uint32 material_id = 9;</code>
        * @return The materialId.
        */
       @java.lang.Override
@@ -559,7 +559,7 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
         return materialId_;
       }
       /**
-       * <code>uint32 material_id = 10;</code>
+       * <code>uint32 material_id = 9;</code>
        * @param value The materialId to set.
        * @return This builder for chaining.
        */
@@ -571,7 +571,7 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 material_id = 10;</code>
+       * <code>uint32 material_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearMaterialId() {
@@ -583,14 +583,14 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
 
       private int tag_ = 0;
       /**
-       * <code>.WidgetSlotTag tag = 11;</code>
+       * <code>.WidgetSlotTag tag = 10;</code>
        * @return The enum numeric value on the wire for tag.
        */
       @java.lang.Override public int getTagValue() {
         return tag_;
       }
       /**
-       * <code>.WidgetSlotTag tag = 11;</code>
+       * <code>.WidgetSlotTag tag = 10;</code>
        * @param value The enum numeric value on the wire for tag to set.
        * @return This builder for chaining.
        */
@@ -601,7 +601,7 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.WidgetSlotTag tag = 11;</code>
+       * <code>.WidgetSlotTag tag = 10;</code>
        * @return The tag.
        */
       @java.lang.Override
@@ -610,7 +610,7 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
         return result == null ? emu.grasscutter.net.proto.WidgetSlotTagOuterClass.WidgetSlotTag.UNRECOGNIZED : result;
       }
       /**
-       * <code>.WidgetSlotTag tag = 11;</code>
+       * <code>.WidgetSlotTag tag = 10;</code>
        * @param value The tag to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -623,7 +623,7 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.WidgetSlotTag tag = 11;</code>
+       * <code>.WidgetSlotTag tag = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTag() {
@@ -633,34 +633,34 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private boolean isActive_ ;
+      private int cdOverTime_ ;
       /**
-       * <code>bool is_active = 15;</code>
-       * @return The isActive.
+       * <code>uint32 cd_over_time = 11;</code>
+       * @return The cdOverTime.
        */
       @java.lang.Override
-      public boolean getIsActive() {
-        return isActive_;
+      public int getCdOverTime() {
+        return cdOverTime_;
       }
       /**
-       * <code>bool is_active = 15;</code>
-       * @param value The isActive to set.
+       * <code>uint32 cd_over_time = 11;</code>
+       * @param value The cdOverTime to set.
        * @return This builder for chaining.
        */
-      public Builder setIsActive(boolean value) {
+      public Builder setCdOverTime(int value) {
 
-        isActive_ = value;
+        cdOverTime_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_active = 15;</code>
+       * <code>uint32 cd_over_time = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsActive() {
+      public Builder clearCdOverTime() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        isActive_ = false;
+        cdOverTime_ = 0;
         onChanged();
         return this;
       }
@@ -731,9 +731,9 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024WidgetSlotData.proto\032\023WidgetSlotTag.pr" +
-      "oto\"k\n\016WidgetSlotData\022\024\n\014cd_over_time\030\010 " +
-      "\001(\r\022\023\n\013material_id\030\n \001(\r\022\033\n\003tag\030\013 \001(\0162\016." +
-      "WidgetSlotTag\022\021\n\tis_active\030\017 \001(\010B\033\n\031emu." +
+      "oto\"k\n\016WidgetSlotData\022\021\n\tis_active\030\007 \001(\010" +
+      "\022\023\n\013material_id\030\t \001(\r\022\033\n\003tag\030\n \001(\0162\016.Wid" +
+      "getSlotTag\022\024\n\014cd_over_time\030\013 \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -746,7 +746,7 @@ public final class WidgetSlotDataOuterClass extends com.google.protobuf.Generate
     internal_static_WidgetSlotData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WidgetSlotData_descriptor,
-        new java.lang.String[] { "CdOverTime", "MaterialId", "Tag", "IsActive", });
+        new java.lang.String[] { "IsActive", "MaterialId", "Tag", "CdOverTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.WidgetSlotTagOuterClass.getDescriptor();
   }

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PAABGKKOLNF.proto";
+import "_FriendRankRecordBrief.proto";
+
+message _FriendRankGroup {
+  repeated _FriendRankRecordBrief _rank_record_brief_list = 3;
+  PAABGKKOLNF tps_mercenaries_battle_data_with_is_friend = 7;
+}

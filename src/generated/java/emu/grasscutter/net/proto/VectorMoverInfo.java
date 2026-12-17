@@ -31,19 +31,19 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector OHMBANGLFIJ = 1;</code>
-     * @return Whether the oHMBANGLFIJ field is set.
+     * <code>.Vector CDINHMFKANH = 1;</code>
+     * @return Whether the cDINHMFKANH field is set.
      */
-    boolean hasOHMBANGLFIJ();
+    boolean hasCDINHMFKANH();
     /**
-     * <code>.Vector OHMBANGLFIJ = 1;</code>
-     * @return The oHMBANGLFIJ.
+     * <code>.Vector CDINHMFKANH = 1;</code>
+     * @return The cDINHMFKANH.
      */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getOHMBANGLFIJ();
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getCDINHMFKANH();
     /**
-     * <code>.Vector OHMBANGLFIJ = 1;</code>
+     * <code>.Vector CDINHMFKANH = 1;</code>
      */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getOHMBANGLFIJOrBuilder();
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCDINHMFKANHOrBuilder();
   }
   /**
    * Protobuf type {@code _VectorMoverInfo}
@@ -88,30 +88,30 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int OHMBANGLFIJ_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector oHMBANGLFIJ_;
+    public static final int CDINHMFKANH_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector cDINHMFKANH_;
     /**
-     * <code>.Vector OHMBANGLFIJ = 1;</code>
-     * @return Whether the oHMBANGLFIJ field is set.
+     * <code>.Vector CDINHMFKANH = 1;</code>
+     * @return Whether the cDINHMFKANH field is set.
      */
     @java.lang.Override
-    public boolean hasOHMBANGLFIJ() {
+    public boolean hasCDINHMFKANH() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector OHMBANGLFIJ = 1;</code>
-     * @return The oHMBANGLFIJ.
+     * <code>.Vector CDINHMFKANH = 1;</code>
+     * @return The cDINHMFKANH.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getOHMBANGLFIJ() {
-      return oHMBANGLFIJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : oHMBANGLFIJ_;
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getCDINHMFKANH() {
+      return cDINHMFKANH_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : cDINHMFKANH_;
     }
     /**
-     * <code>.Vector OHMBANGLFIJ = 1;</code>
+     * <code>.Vector CDINHMFKANH = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getOHMBANGLFIJOrBuilder() {
-      return oHMBANGLFIJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : oHMBANGLFIJ_;
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCDINHMFKANHOrBuilder() {
+      return cDINHMFKANH_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : cDINHMFKANH_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -129,7 +129,7 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getOHMBANGLFIJ());
+        output.writeMessage(1, getCDINHMFKANH());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getOHMBANGLFIJ());
+          .computeMessageSize(1, getCDINHMFKANH());
       }
       return size;
     }
@@ -163,10 +163,10 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.VectorMoverInfo._VectorMoverInfo other = (emu.grasscutter.net.proto.VectorMoverInfo._VectorMoverInfo) obj;
 
-      if (hasOHMBANGLFIJ() != other.hasOHMBANGLFIJ()) return false;
-      if (hasOHMBANGLFIJ()) {
-        if (!getOHMBANGLFIJ()
-            .equals(other.getOHMBANGLFIJ())) return false;
+      if (hasCDINHMFKANH() != other.hasCDINHMFKANH()) return false;
+      if (hasCDINHMFKANH()) {
+        if (!getCDINHMFKANH()
+            .equals(other.getCDINHMFKANH())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -179,9 +179,9 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasOHMBANGLFIJ()) {
-        hash = (37 * hash) + OHMBANGLFIJ_FIELD_NUMBER;
-        hash = (53 * hash) + getOHMBANGLFIJ().hashCode();
+      if (hasCDINHMFKANH()) {
+        hash = (37 * hash) + CDINHMFKANH_FIELD_NUMBER;
+        hash = (53 * hash) + getCDINHMFKANH().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -313,17 +313,17 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetOHMBANGLFIJFieldBuilder();
+          internalGetCDINHMFKANHFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        oHMBANGLFIJ_ = null;
-        if (oHMBANGLFIJBuilder_ != null) {
-          oHMBANGLFIJBuilder_.dispose();
-          oHMBANGLFIJBuilder_ = null;
+        cDINHMFKANH_ = null;
+        if (cDINHMFKANHBuilder_ != null) {
+          cDINHMFKANHBuilder_.dispose();
+          cDINHMFKANHBuilder_ = null;
         }
         return this;
       }
@@ -360,9 +360,9 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.oHMBANGLFIJ_ = oHMBANGLFIJBuilder_ == null
-              ? oHMBANGLFIJ_
-              : oHMBANGLFIJBuilder_.build();
+          result.cDINHMFKANH_ = cDINHMFKANHBuilder_ == null
+              ? cDINHMFKANH_
+              : cDINHMFKANHBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
@@ -380,8 +380,8 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VectorMoverInfo._VectorMoverInfo other) {
         if (other == emu.grasscutter.net.proto.VectorMoverInfo._VectorMoverInfo.getDefaultInstance()) return this;
-        if (other.hasOHMBANGLFIJ()) {
-          mergeOHMBANGLFIJ(other.getOHMBANGLFIJ());
+        if (other.hasCDINHMFKANH()) {
+          mergeCDINHMFKANH(other.getCDINHMFKANH());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -409,7 +409,7 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
                 break;
               case 10: {
                 input.readMessage(
-                    internalGetOHMBANGLFIJFieldBuilder().getBuilder(),
+                    internalGetCDINHMFKANHFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
@@ -431,123 +431,123 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector oHMBANGLFIJ_;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector cDINHMFKANH_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> oHMBANGLFIJBuilder_;
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> cDINHMFKANHBuilder_;
       /**
-       * <code>.Vector OHMBANGLFIJ = 1;</code>
-       * @return Whether the oHMBANGLFIJ field is set.
+       * <code>.Vector CDINHMFKANH = 1;</code>
+       * @return Whether the cDINHMFKANH field is set.
        */
-      public boolean hasOHMBANGLFIJ() {
+      public boolean hasCDINHMFKANH() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector OHMBANGLFIJ = 1;</code>
-       * @return The oHMBANGLFIJ.
+       * <code>.Vector CDINHMFKANH = 1;</code>
+       * @return The cDINHMFKANH.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getOHMBANGLFIJ() {
-        if (oHMBANGLFIJBuilder_ == null) {
-          return oHMBANGLFIJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : oHMBANGLFIJ_;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getCDINHMFKANH() {
+        if (cDINHMFKANHBuilder_ == null) {
+          return cDINHMFKANH_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : cDINHMFKANH_;
         } else {
-          return oHMBANGLFIJBuilder_.getMessage();
+          return cDINHMFKANHBuilder_.getMessage();
         }
       }
       /**
-       * <code>.Vector OHMBANGLFIJ = 1;</code>
+       * <code>.Vector CDINHMFKANH = 1;</code>
        */
-      public Builder setOHMBANGLFIJ(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (oHMBANGLFIJBuilder_ == null) {
+      public Builder setCDINHMFKANH(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (cDINHMFKANHBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          oHMBANGLFIJ_ = value;
+          cDINHMFKANH_ = value;
         } else {
-          oHMBANGLFIJBuilder_.setMessage(value);
+          cDINHMFKANHBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector OHMBANGLFIJ = 1;</code>
+       * <code>.Vector CDINHMFKANH = 1;</code>
        */
-      public Builder setOHMBANGLFIJ(
+      public Builder setCDINHMFKANH(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (oHMBANGLFIJBuilder_ == null) {
-          oHMBANGLFIJ_ = builderForValue.build();
+        if (cDINHMFKANHBuilder_ == null) {
+          cDINHMFKANH_ = builderForValue.build();
         } else {
-          oHMBANGLFIJBuilder_.setMessage(builderForValue.build());
+          cDINHMFKANHBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector OHMBANGLFIJ = 1;</code>
+       * <code>.Vector CDINHMFKANH = 1;</code>
        */
-      public Builder mergeOHMBANGLFIJ(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (oHMBANGLFIJBuilder_ == null) {
+      public Builder mergeCDINHMFKANH(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (cDINHMFKANHBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            oHMBANGLFIJ_ != null &&
-            oHMBANGLFIJ_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getOHMBANGLFIJBuilder().mergeFrom(value);
+            cDINHMFKANH_ != null &&
+            cDINHMFKANH_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getCDINHMFKANHBuilder().mergeFrom(value);
           } else {
-            oHMBANGLFIJ_ = value;
+            cDINHMFKANH_ = value;
           }
         } else {
-          oHMBANGLFIJBuilder_.mergeFrom(value);
+          cDINHMFKANHBuilder_.mergeFrom(value);
         }
-        if (oHMBANGLFIJ_ != null) {
+        if (cDINHMFKANH_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector OHMBANGLFIJ = 1;</code>
+       * <code>.Vector CDINHMFKANH = 1;</code>
        */
-      public Builder clearOHMBANGLFIJ() {
+      public Builder clearCDINHMFKANH() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        oHMBANGLFIJ_ = null;
-        if (oHMBANGLFIJBuilder_ != null) {
-          oHMBANGLFIJBuilder_.dispose();
-          oHMBANGLFIJBuilder_ = null;
+        cDINHMFKANH_ = null;
+        if (cDINHMFKANHBuilder_ != null) {
+          cDINHMFKANHBuilder_.dispose();
+          cDINHMFKANHBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector OHMBANGLFIJ = 1;</code>
+       * <code>.Vector CDINHMFKANH = 1;</code>
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getOHMBANGLFIJBuilder() {
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getCDINHMFKANHBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetOHMBANGLFIJFieldBuilder().getBuilder();
+        return internalGetCDINHMFKANHFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector OHMBANGLFIJ = 1;</code>
+       * <code>.Vector CDINHMFKANH = 1;</code>
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getOHMBANGLFIJOrBuilder() {
-        if (oHMBANGLFIJBuilder_ != null) {
-          return oHMBANGLFIJBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCDINHMFKANHOrBuilder() {
+        if (cDINHMFKANHBuilder_ != null) {
+          return cDINHMFKANHBuilder_.getMessageOrBuilder();
         } else {
-          return oHMBANGLFIJ_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : oHMBANGLFIJ_;
+          return cDINHMFKANH_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : cDINHMFKANH_;
         }
       }
       /**
-       * <code>.Vector OHMBANGLFIJ = 1;</code>
+       * <code>.Vector CDINHMFKANH = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetOHMBANGLFIJFieldBuilder() {
-        if (oHMBANGLFIJBuilder_ == null) {
-          oHMBANGLFIJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+          internalGetCDINHMFKANHFieldBuilder() {
+        if (cDINHMFKANHBuilder_ == null) {
+          cDINHMFKANHBuilder_ = new com.google.protobuf.SingleFieldBuilder<
               emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getOHMBANGLFIJ(),
+                  getCDINHMFKANH(),
                   getParentForChildren(),
                   isClean());
-          oHMBANGLFIJ_ = null;
+          cDINHMFKANH_ = null;
         }
-        return oHMBANGLFIJBuilder_;
+        return cDINHMFKANHBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_VectorMoverInfo)
@@ -616,7 +616,7 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\026_VectorMoverInfo.proto\032\014Vector.proto\"0" +
-      "\n\020_VectorMoverInfo\022\034\n\013OHMBANGLFIJ\030\001 \001(\0132" +
+      "\n\020_VectorMoverInfo\022\034\n\013CDINHMFKANH\030\001 \001(\0132" +
       "\007.VectorB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
@@ -630,7 +630,7 @@ public final class VectorMoverInfo extends com.google.protobuf.GeneratedFile {
     internal_static__VectorMoverInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__VectorMoverInfo_descriptor,
-        new java.lang.String[] { "OHMBANGLFIJ", });
+        new java.lang.String[] { "CDINHMFKANH", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

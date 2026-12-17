@@ -7,7 +7,7 @@ import "SummerTimeStageInfo.proto";
 
 message SummerTimeDetailInfo {
   map<uint32, SummerTimeStageInfo> stage_map = 1;
-  SummerTimeSprintBoatInfo sprint_boat_info = 4;
   bool is_content_closed = 2;
   uint32 content_close_time = 3;
+  SummerTimeSprintBoatInfo sprint_boat_info = 4;
 }

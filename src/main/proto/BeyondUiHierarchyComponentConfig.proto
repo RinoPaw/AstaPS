@@ -1,0 +1,43 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ALLDGOCDKKA.proto";
+import "BeyondUiComponentConfig.proto";
+import "EMFCGHAAOII.proto";
+import "GroupComp.proto";
+import "HMEBLPDKJPO.proto";
+import "NHDAMOHHLFJ.proto";
+import "OMMJNBPDBMK.proto";
+import "PHDEMBJBMEM.proto";
+
+message BeyondUiHierarchyComponentConfig {
+  message InstanceComp {
+    int32 IOKDAMHIMII = 1;
+  }
+  message PersistComp {
+    int32 model_id = 1;
+  }
+  message PrototypeComp {
+    repeated int32 PPJDPBICGBG = 1;
+  }
+  message SyncTopoComp {
+    int32 KMAMNJHBFNM = 1;
+  }
+  int32 KAOMFKLFCCI = 1;
+  int32 EKIEKHDPBNH = 2;
+  repeated BeyondUiComponentConfig component_config_list = 3;
+  oneof detail {
+    BeyondUiHierarchyComponentConfig.PersistComp persist_comp = 11;
+    BeyondUiHierarchyComponentConfig.SyncTopoComp sync_topo_comp = 12;
+    BeyondUiHierarchyComponentConfig.InstanceComp instance_comp = 13;
+    BeyondUiHierarchyComponentConfig.PrototypeComp prototype_comp = 14;
+    NHDAMOHHLFJ layout_comp = 15;
+    GroupComp group_comp = 16;
+    OMMJNBPDBMK prototype_hierarchy_comp = 17;
+    EMFCGHAAOII ele_group_hierarchy_comp = 18;
+    HMEBLPDKJPO exclusive_ele_group_hierarchy_comp = 19;
+    PHDEMBJBMEM client_uiroot_hierarchy_comp = 20;
+    ALLDGOCDKKA client_uiprototype_hierarchy_comp = 21;
+  }
+}

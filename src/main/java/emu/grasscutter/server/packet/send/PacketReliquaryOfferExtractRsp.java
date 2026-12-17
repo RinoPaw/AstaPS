@@ -5,7 +5,7 @@ import emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryO
 
 public class PacketReliquaryOfferExtractRsp extends BasePacket {
     public PacketReliquaryOfferExtractRsp() {
-        super(PacketOpcodes.ReliquaryOfferExtractRsp);
+        super(PacketOpcodes.GetReliquaryOfferingRsp);
         setData(GetReliquaryOfferingRsp.getDefaultInstance());
     }
 }

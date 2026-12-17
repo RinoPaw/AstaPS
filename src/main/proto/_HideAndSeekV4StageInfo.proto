@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_HideAndSeekV4StageInfoOuterClass";
+
+import "_HideAndSeekV4PlayerBattleInfo.proto";
+
+message _HideAndSeekV4StageInfo {
+  map<uint32, _HideAndSeekV4PlayerBattleInfo> battle_info_map = 2;
+  uint32 map_id = 6;
+  uint32 hunter_uid = 8;
+  repeated uint32 hider_uid_list = 9;
+  bool is_record_score = 12;
+}

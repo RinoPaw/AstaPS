@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcGadget.proto";
+import "_UgcMonster.proto";
+import "_UgcMonsterGroup.proto";
+import "_UgcMonsterWave.proto";
+import "_UgcSuite.proto";
+import "_UgcTrigger.proto";
+
+message _UgcDungeonRoomDeployment {
+  repeated _UgcMonsterWave _monster_wave_list = 1;
+  repeated _UgcMonsterGroup _monster_group_list = 2;
+  repeated _UgcMonster monster_list = 3;
+  repeated _UgcGadget _gadget_list = 8;
+  repeated _UgcSuite _suite_list = 9;
+  repeated _UgcTrigger _trigger_list = 14;
+}

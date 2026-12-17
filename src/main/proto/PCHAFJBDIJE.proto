@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum PCHAFJBDIJE {
+  PCHAFJBDIJE_DEFAULT_VALUE = 0;
+  PCHAFJBDIJE__1 = 1;
+  PCHAFJBDIJE__2 = 2;
+  PCHAFJBDIJE__3 = 3;
+}

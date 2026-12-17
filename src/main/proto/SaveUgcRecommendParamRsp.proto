@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UgcType.proto";
+import "_UgcFilterParam.proto";
+
+// CmdId: 1439
+message SaveUgcRecommendParamRsp {
+  repeated _UgcFilterParam param_list = 4;
+  UgcType ugc_type = 5;
+  int32 retcode = 15;
+}

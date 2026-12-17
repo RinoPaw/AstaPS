@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "AvatarExpeditionInfo.proto";
 
+// CmdId: 25669
 message AvatarExpeditionCallBackRsp {
   map<uint64, AvatarExpeditionInfo> expedition_info_map = 8;
-  int32 retcode = 11;
+  int32 retcode = 10;
 }

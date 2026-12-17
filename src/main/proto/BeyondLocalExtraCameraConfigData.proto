@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalExtraCameraConfigData {
+  string config_name = 1;
+  string camera_template_id = 2;
+  string target_attach_point = 3;
+  int32 id = 501;
+  uint32 COCKNBFBBOO = 502;
+}

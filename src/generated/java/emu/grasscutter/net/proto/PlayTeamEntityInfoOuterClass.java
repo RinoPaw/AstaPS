@@ -31,6 +31,30 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 entity_id = 1;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
+
+    /**
+     * <code>uint32 player_uid = 2;</code>
+     * @return The playerUid.
+     */
+    int getPlayerUid();
+
+    /**
+     * <code>uint32 authority_peer_id = 3;</code>
+     * @return The authorityPeerId.
+     */
+    int getAuthorityPeerId();
+
+    /**
+     * <code>uint32 gadget_config_id = 5;</code>
+     * @return The gadgetConfigId.
+     */
+    int getGadgetConfigId();
+
+    /**
      * <code>.AbilitySyncStateInfo ability_info = 6;</code>
      * @return Whether the abilityInfo field is set.
      */
@@ -44,30 +68,6 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
      * <code>.AbilitySyncStateInfo ability_info = 6;</code>
      */
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder();
-
-    /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
-     */
-    int getEntityId();
-
-    /**
-     * <code>uint32 gadget_config_id = 5;</code>
-     * @return The gadgetConfigId.
-     */
-    int getGadgetConfigId();
-
-    /**
-     * <code>uint32 authority_peer_id = 3;</code>
-     * @return The authorityPeerId.
-     */
-    int getAuthorityPeerId();
-
-    /**
-     * <code>uint32 player_uid = 2;</code>
-     * @return The playerUid.
-     */
-    int getPlayerUid();
   }
   /**
    * Protobuf type {@code PlayTeamEntityInfo}
@@ -112,6 +112,50 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
+    private int entityId_ = 0;
+    /**
+     * <code>uint32 entity_id = 1;</code>
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
+    }
+
+    public static final int PLAYER_UID_FIELD_NUMBER = 2;
+    private int playerUid_ = 0;
+    /**
+     * <code>uint32 player_uid = 2;</code>
+     * @return The playerUid.
+     */
+    @java.lang.Override
+    public int getPlayerUid() {
+      return playerUid_;
+    }
+
+    public static final int AUTHORITY_PEER_ID_FIELD_NUMBER = 3;
+    private int authorityPeerId_ = 0;
+    /**
+     * <code>uint32 authority_peer_id = 3;</code>
+     * @return The authorityPeerId.
+     */
+    @java.lang.Override
+    public int getAuthorityPeerId() {
+      return authorityPeerId_;
+    }
+
+    public static final int GADGET_CONFIG_ID_FIELD_NUMBER = 5;
+    private int gadgetConfigId_ = 0;
+    /**
+     * <code>uint32 gadget_config_id = 5;</code>
+     * @return The gadgetConfigId.
+     */
+    @java.lang.Override
+    public int getGadgetConfigId() {
+      return gadgetConfigId_;
+    }
+
     public static final int ABILITY_INFO_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo abilityInfo_;
     /**
@@ -136,50 +180,6 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder() {
       return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
-    }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 1;
-    private int entityId_ = 0;
-    /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
-     */
-    @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
-    }
-
-    public static final int GADGET_CONFIG_ID_FIELD_NUMBER = 5;
-    private int gadgetConfigId_ = 0;
-    /**
-     * <code>uint32 gadget_config_id = 5;</code>
-     * @return The gadgetConfigId.
-     */
-    @java.lang.Override
-    public int getGadgetConfigId() {
-      return gadgetConfigId_;
-    }
-
-    public static final int AUTHORITY_PEER_ID_FIELD_NUMBER = 3;
-    private int authorityPeerId_ = 0;
-    /**
-     * <code>uint32 authority_peer_id = 3;</code>
-     * @return The authorityPeerId.
-     */
-    @java.lang.Override
-    public int getAuthorityPeerId() {
-      return authorityPeerId_;
-    }
-
-    public static final int PLAYER_UID_FIELD_NUMBER = 2;
-    private int playerUid_ = 0;
-    /**
-     * <code>uint32 player_uid = 2;</code>
-     * @return The playerUid.
-     */
-    @java.lang.Override
-    public int getPlayerUid() {
-      return playerUid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -259,19 +259,19 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo other = (emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo) obj;
 
+      if (getEntityId()
+          != other.getEntityId()) return false;
+      if (getPlayerUid()
+          != other.getPlayerUid()) return false;
+      if (getAuthorityPeerId()
+          != other.getAuthorityPeerId()) return false;
+      if (getGadgetConfigId()
+          != other.getGadgetConfigId()) return false;
       if (hasAbilityInfo() != other.hasAbilityInfo()) return false;
       if (hasAbilityInfo()) {
         if (!getAbilityInfo()
             .equals(other.getAbilityInfo())) return false;
       }
-      if (getEntityId()
-          != other.getEntityId()) return false;
-      if (getGadgetConfigId()
-          != other.getGadgetConfigId()) return false;
-      if (getAuthorityPeerId()
-          != other.getAuthorityPeerId()) return false;
-      if (getPlayerUid()
-          != other.getPlayerUid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -283,18 +283,18 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
+      hash = (37 * hash) + PLAYER_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getPlayerUid();
+      hash = (37 * hash) + AUTHORITY_PEER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAuthorityPeerId();
+      hash = (37 * hash) + GADGET_CONFIG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGadgetConfigId();
       if (hasAbilityInfo()) {
         hash = (37 * hash) + ABILITY_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getAbilityInfo().hashCode();
       }
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + GADGET_CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGadgetConfigId();
-      hash = (37 * hash) + AUTHORITY_PEER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAuthorityPeerId();
-      hash = (37 * hash) + PLAYER_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getPlayerUid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -432,15 +432,15 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        entityId_ = 0;
+        playerUid_ = 0;
+        authorityPeerId_ = 0;
+        gadgetConfigId_ = 0;
         abilityInfo_ = null;
         if (abilityInfoBuilder_ != null) {
           abilityInfoBuilder_.dispose();
           abilityInfoBuilder_ = null;
         }
-        entityId_ = 0;
-        gadgetConfigId_ = 0;
-        authorityPeerId_ = 0;
-        playerUid_ = 0;
         return this;
       }
 
@@ -474,24 +474,24 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
 
       private void buildPartial0(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.entityId_ = entityId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.playerUid_ = playerUid_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.authorityPeerId_ = authorityPeerId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.gadgetConfigId_ = gadgetConfigId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.abilityInfo_ = abilityInfoBuilder_ == null
               ? abilityInfo_
               : abilityInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.entityId_ = entityId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.gadgetConfigId_ = gadgetConfigId_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.authorityPeerId_ = authorityPeerId_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.playerUid_ = playerUid_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -508,20 +508,20 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo other) {
         if (other == emu.grasscutter.net.proto.PlayTeamEntityInfoOuterClass.PlayTeamEntityInfo.getDefaultInstance()) return this;
-        if (other.hasAbilityInfo()) {
-          mergeAbilityInfo(other.getAbilityInfo());
-        }
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
         }
-        if (other.getGadgetConfigId() != 0) {
-          setGadgetConfigId(other.getGadgetConfigId());
+        if (other.getPlayerUid() != 0) {
+          setPlayerUid(other.getPlayerUid());
         }
         if (other.getAuthorityPeerId() != 0) {
           setAuthorityPeerId(other.getAuthorityPeerId());
         }
-        if (other.getPlayerUid() != 0) {
-          setPlayerUid(other.getPlayerUid());
+        if (other.getGadgetConfigId() != 0) {
+          setGadgetConfigId(other.getGadgetConfigId());
+        }
+        if (other.hasAbilityInfo()) {
+          mergeAbilityInfo(other.getAbilityInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -549,29 +549,29 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 playerUid_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 authorityPeerId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 40: {
                 gadgetConfigId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 40
               case 50: {
                 input.readMessage(
                     internalGetAbilityInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 50
               default: {
@@ -591,6 +591,134 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 1;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 1;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int playerUid_ ;
+      /**
+       * <code>uint32 player_uid = 2;</code>
+       * @return The playerUid.
+       */
+      @java.lang.Override
+      public int getPlayerUid() {
+        return playerUid_;
+      }
+      /**
+       * <code>uint32 player_uid = 2;</code>
+       * @param value The playerUid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlayerUid(int value) {
+
+        playerUid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 player_uid = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlayerUid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        playerUid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int authorityPeerId_ ;
+      /**
+       * <code>uint32 authority_peer_id = 3;</code>
+       * @return The authorityPeerId.
+       */
+      @java.lang.Override
+      public int getAuthorityPeerId() {
+        return authorityPeerId_;
+      }
+      /**
+       * <code>uint32 authority_peer_id = 3;</code>
+       * @param value The authorityPeerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuthorityPeerId(int value) {
+
+        authorityPeerId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 authority_peer_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuthorityPeerId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        authorityPeerId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gadgetConfigId_ ;
+      /**
+       * <code>uint32 gadget_config_id = 5;</code>
+       * @return The gadgetConfigId.
+       */
+      @java.lang.Override
+      public int getGadgetConfigId() {
+        return gadgetConfigId_;
+      }
+      /**
+       * <code>uint32 gadget_config_id = 5;</code>
+       * @param value The gadgetConfigId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGadgetConfigId(int value) {
+
+        gadgetConfigId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 gadget_config_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGadgetConfigId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        gadgetConfigId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo abilityInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> abilityInfoBuilder_;
@@ -599,7 +727,7 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
        * @return Whether the abilityInfo field is set.
        */
       public boolean hasAbilityInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
        * <code>.AbilitySyncStateInfo ability_info = 6;</code>
@@ -622,7 +750,7 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
         } else {
           abilityInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -636,7 +764,7 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
         } else {
           abilityInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -645,7 +773,7 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder mergeAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (abilityInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000010) != 0) &&
             abilityInfo_ != null &&
             abilityInfo_ != emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance()) {
             getAbilityInfoBuilder().mergeFrom(value);
@@ -656,7 +784,7 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
           abilityInfoBuilder_.mergeFrom(value);
         }
         if (abilityInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         return this;
@@ -665,7 +793,7 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
        * <code>.AbilitySyncStateInfo ability_info = 6;</code>
        */
       public Builder clearAbilityInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000010);
         abilityInfo_ = null;
         if (abilityInfoBuilder_ != null) {
           abilityInfoBuilder_.dispose();
@@ -678,7 +806,7 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
        * <code>.AbilitySyncStateInfo ability_info = 6;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getAbilityInfoBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000010;
         onChanged();
         return internalGetAbilityInfoFieldBuilder().getBuilder();
       }
@@ -708,134 +836,6 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
           abilityInfo_ = null;
         }
         return abilityInfoBuilder_;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gadgetConfigId_ ;
-      /**
-       * <code>uint32 gadget_config_id = 5;</code>
-       * @return The gadgetConfigId.
-       */
-      @java.lang.Override
-      public int getGadgetConfigId() {
-        return gadgetConfigId_;
-      }
-      /**
-       * <code>uint32 gadget_config_id = 5;</code>
-       * @param value The gadgetConfigId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGadgetConfigId(int value) {
-
-        gadgetConfigId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 gadget_config_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGadgetConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        gadgetConfigId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int authorityPeerId_ ;
-      /**
-       * <code>uint32 authority_peer_id = 3;</code>
-       * @return The authorityPeerId.
-       */
-      @java.lang.Override
-      public int getAuthorityPeerId() {
-        return authorityPeerId_;
-      }
-      /**
-       * <code>uint32 authority_peer_id = 3;</code>
-       * @param value The authorityPeerId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAuthorityPeerId(int value) {
-
-        authorityPeerId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 authority_peer_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAuthorityPeerId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        authorityPeerId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int playerUid_ ;
-      /**
-       * <code>uint32 player_uid = 2;</code>
-       * @return The playerUid.
-       */
-      @java.lang.Override
-      public int getPlayerUid() {
-        return playerUid_;
-      }
-      /**
-       * <code>uint32 player_uid = 2;</code>
-       * @param value The playerUid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlayerUid(int value) {
-
-        playerUid_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 player_uid = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPlayerUid() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        playerUid_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:PlayTeamEntityInfo)
@@ -904,11 +904,11 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030PlayTeamEntityInfo.proto\032\032AbilitySyncS" +
-      "tateInfo.proto\"\235\001\n\022PlayTeamEntityInfo\022+\n" +
-      "\014ability_info\030\006 \001(\0132\025.AbilitySyncStateIn" +
-      "fo\022\021\n\tentity_id\030\001 \001(\r\022\030\n\020gadget_config_i" +
-      "d\030\005 \001(\r\022\031\n\021authority_peer_id\030\003 \001(\r\022\022\n\npl" +
-      "ayer_uid\030\002 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "tateInfo.proto\"\235\001\n\022PlayTeamEntityInfo\022\021\n" +
+      "\tentity_id\030\001 \001(\r\022\022\n\nplayer_uid\030\002 \001(\r\022\031\n\021" +
+      "authority_peer_id\030\003 \001(\r\022\030\n\020gadget_config" +
+      "_id\030\005 \001(\r\022+\n\014ability_info\030\006 \001(\0132\025.Abilit" +
+      "ySyncStateInfoB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -921,7 +921,7 @@ public final class PlayTeamEntityInfoOuterClass extends com.google.protobuf.Gene
     internal_static_PlayTeamEntityInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayTeamEntityInfo_descriptor,
-        new java.lang.String[] { "AbilityInfo", "EntityId", "GadgetConfigId", "AuthorityPeerId", "PlayerUid", });
+        new java.lang.String[] { "EntityId", "PlayerUid", "AuthorityPeerId", "GadgetConfigId", "AbilityInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.getDescriptor();
   }

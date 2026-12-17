@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PropChangeReason.proto";
+
+// CmdId: 25517
+message AvatarPropChangeReasonNotify {
+  uint32 prop_type = 4;
+  float old_value = 5;
+  uint64 avatar_guid = 7;
+  float cur_value = 12;
+  PropChangeReason reason = 14;
+}

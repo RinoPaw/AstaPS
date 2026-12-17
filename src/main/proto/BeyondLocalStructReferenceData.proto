@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondParamEnumType.proto";
+import "BeyondReferenceCategory.proto";
+
+message BeyondLocalStructReferenceData {
+  BeyondReferenceCategory category = 1;
+  uint32 struct_id = 2;
+  BeyondParamEnumType PMOFHAGCOLI = 502;
+  BeyondParamEnumType ECCLNCBPNBP = 503;
+  uint32 OBDMGBNNFOH = 504;
+}

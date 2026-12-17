@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 2569
+message _SetWidgetQuickSlotListRsp {
+  int32 retcode = 7;
+  uint32 _current_slot_num = 8;
+  repeated uint32 _material_id_list = 11;
+}

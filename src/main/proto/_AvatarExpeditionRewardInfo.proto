@@ -6,7 +6,7 @@ import "ItemParam.proto";
 import "_AvatarExpeditionBasicInfo.proto";
 
 message _AvatarExpeditionRewardInfo {
-  repeated ItemParam item_list = 14;
-  repeated ItemParam extra_item_list = 15;
-  _AvatarExpeditionBasicInfo basic_info = 2;
+  _AvatarExpeditionBasicInfo basic_info = 5;
+  repeated ItemParam item_list = 8;
+  repeated ItemParam extra_item_list = 14;
 }

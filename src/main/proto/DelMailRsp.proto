@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 23364
 message DelMailRsp {
-  repeated uint32 mail_id_list = 14;
-  int32 retcode = 2;
+  int32 retcode = 6;
+  repeated uint32 mail_id_list = 13;
 }

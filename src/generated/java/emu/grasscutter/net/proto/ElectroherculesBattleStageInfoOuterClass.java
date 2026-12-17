@@ -31,6 +31,18 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
+     * <code>bool is_stage_open = 2;</code>
+     * @return The isStageOpen.
+     */
+    boolean getIsStageOpen();
+
+    /**
      * <code>repeated .ElectroherculesBattleLevelInfo level_info_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.ElectroherculesBattleLevelInfo> 
@@ -53,18 +65,6 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
      */
     emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.ElectroherculesBattleLevelInfoOrBuilder getLevelInfoListOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
-
-    /**
-     * <code>bool is_stage_open = 2;</code>
-     * @return The isStageOpen.
-     */
-    boolean getIsStageOpen();
   }
   /**
    * Protobuf type {@code ElectroherculesBattleStageInfo}
@@ -109,6 +109,28 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
               emu.grasscutter.net.proto.ElectroherculesBattleStageInfoOuterClass.ElectroherculesBattleStageInfo.class, emu.grasscutter.net.proto.ElectroherculesBattleStageInfoOuterClass.ElectroherculesBattleStageInfo.Builder.class);
     }
 
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
+    public static final int IS_STAGE_OPEN_FIELD_NUMBER = 2;
+    private boolean isStageOpen_ = false;
+    /**
+     * <code>bool is_stage_open = 2;</code>
+     * @return The isStageOpen.
+     */
+    @java.lang.Override
+    public boolean getIsStageOpen() {
+      return isStageOpen_;
+    }
+
     public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.ElectroherculesBattleLevelInfo> levelInfoList_;
@@ -148,28 +170,6 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
     public emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.ElectroherculesBattleLevelInfoOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
-    }
-
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
-    public static final int IS_STAGE_OPEN_FIELD_NUMBER = 2;
-    private boolean isStageOpen_ = false;
-    /**
-     * <code>bool is_stage_open = 2;</code>
-     * @return The isStageOpen.
-     */
-    @java.lang.Override
-    public boolean getIsStageOpen() {
-      return isStageOpen_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -240,12 +240,12 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
       }
       emu.grasscutter.net.proto.ElectroherculesBattleStageInfoOuterClass.ElectroherculesBattleStageInfo other = (emu.grasscutter.net.proto.ElectroherculesBattleStageInfoOuterClass.ElectroherculesBattleStageInfo) obj;
 
-      if (!getLevelInfoListList()
-          .equals(other.getLevelInfoListList())) return false;
       if (getStageId()
           != other.getStageId()) return false;
       if (getIsStageOpen()
           != other.getIsStageOpen()) return false;
+      if (!getLevelInfoListList()
+          .equals(other.getLevelInfoListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -257,15 +257,15 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getLevelInfoListCount() > 0) {
-        hash = (37 * hash) + LEVEL_INFO_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getLevelInfoListList().hashCode();
-      }
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_STAGE_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsStageOpen());
+      if (getLevelInfoListCount() > 0) {
+        hash = (37 * hash) + LEVEL_INFO_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelInfoListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -397,15 +397,15 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        stageId_ = 0;
+        isStageOpen_ = false;
         if (levelInfoListBuilder_ == null) {
           levelInfoList_ = java.util.Collections.emptyList();
         } else {
           levelInfoList_ = null;
           levelInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        stageId_ = 0;
-        isStageOpen_ = false;
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -440,9 +440,9 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ElectroherculesBattleStageInfoOuterClass.ElectroherculesBattleStageInfo result) {
         if (levelInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             levelInfoList_ = java.util.Collections.unmodifiableList(levelInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.levelInfoList_ = levelInfoList_;
         } else {
@@ -452,10 +452,10 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
 
       private void buildPartial0(emu.grasscutter.net.proto.ElectroherculesBattleStageInfoOuterClass.ElectroherculesBattleStageInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.stageId_ = stageId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isStageOpen_ = isStageOpen_;
         }
       }
@@ -472,11 +472,17 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ElectroherculesBattleStageInfoOuterClass.ElectroherculesBattleStageInfo other) {
         if (other == emu.grasscutter.net.proto.ElectroherculesBattleStageInfoOuterClass.ElectroherculesBattleStageInfo.getDefaultInstance()) return this;
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
+        if (other.getIsStageOpen() != false) {
+          setIsStageOpen(other.getIsStageOpen());
+        }
         if (levelInfoListBuilder_ == null) {
           if (!other.levelInfoList_.isEmpty()) {
             if (levelInfoList_.isEmpty()) {
               levelInfoList_ = other.levelInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureLevelInfoListIsMutable();
               levelInfoList_.addAll(other.levelInfoList_);
@@ -489,7 +495,7 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
               levelInfoListBuilder_.dispose();
               levelInfoListBuilder_ = null;
               levelInfoList_ = other.levelInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               levelInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetLevelInfoListFieldBuilder() : null;
@@ -497,12 +503,6 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
               levelInfoListBuilder_.addAllMessages(other.levelInfoList_);
             }
           }
-        }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
-        }
-        if (other.getIsStageOpen() != false) {
-          setIsStageOpen(other.getIsStageOpen());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -530,12 +530,12 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isStageOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
@@ -568,12 +568,76 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
       }
       private int bitField0_;
 
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isStageOpen_ ;
+      /**
+       * <code>bool is_stage_open = 2;</code>
+       * @return The isStageOpen.
+       */
+      @java.lang.Override
+      public boolean getIsStageOpen() {
+        return isStageOpen_;
+      }
+      /**
+       * <code>bool is_stage_open = 2;</code>
+       * @param value The isStageOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsStageOpen(boolean value) {
+
+        isStageOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_stage_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsStageOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isStageOpen_ = false;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.ElectroherculesBattleLevelInfo> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.ElectroherculesBattleLevelInfo>(levelInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -717,7 +781,7 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
           levelInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           levelInfoListBuilder_.clear();
@@ -794,76 +858,12 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.ElectroherculesBattleLevelInfo, emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.ElectroherculesBattleLevelInfo.Builder, emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.ElectroherculesBattleLevelInfoOrBuilder>(
                   levelInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           levelInfoList_ = null;
         }
         return levelInfoListBuilder_;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        stageId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isStageOpen_ ;
-      /**
-       * <code>bool is_stage_open = 2;</code>
-       * @return The isStageOpen.
-       */
-      @java.lang.Override
-      public boolean getIsStageOpen() {
-        return isStageOpen_;
-      }
-      /**
-       * <code>bool is_stage_open = 2;</code>
-       * @param value The isStageOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsStageOpen(boolean value) {
-
-        isStageOpen_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_stage_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsStageOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isStageOpen_ = false;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:ElectroherculesBattleStageInfo)
@@ -933,10 +933,10 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
     java.lang.String[] descriptorData = {
       "\n$ElectroherculesBattleStageInfo.proto\032$" +
       "ElectroherculesBattleLevelInfo.proto\"\203\001\n" +
-      "\036ElectroherculesBattleStageInfo\0228\n\017level" +
-      "_info_list\030\003 \003(\0132\037.ElectroherculesBattle" +
-      "LevelInfo\022\020\n\010stage_id\030\001 \001(\r\022\025\n\ris_stage_" +
-      "open\030\002 \001(\010B\033\n\031emu.grasscutter.net.protob" +
+      "\036ElectroherculesBattleStageInfo\022\020\n\010stage" +
+      "_id\030\001 \001(\r\022\025\n\ris_stage_open\030\002 \001(\010\0228\n\017leve" +
+      "l_info_list\030\003 \003(\0132\037.ElectroherculesBattl" +
+      "eLevelInfoB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -949,7 +949,7 @@ public final class ElectroherculesBattleStageInfoOuterClass extends com.google.p
     internal_static_ElectroherculesBattleStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ElectroherculesBattleStageInfo_descriptor,
-        new java.lang.String[] { "LevelInfoList", "StageId", "IsStageOpen", });
+        new java.lang.String[] { "StageId", "IsStageOpen", "LevelInfoList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ElectroherculesBattleLevelInfoOuterClass.getDescriptor();
   }

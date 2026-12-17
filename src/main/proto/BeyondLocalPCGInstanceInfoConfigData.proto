@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondAssetGuid.proto";
+import "BeyondLocalPCGGenerateHistoryRecordConfigData.proto";
+import "BeyondLocalPCGGenerateRecordConfigData.proto";
+
+message BeyondLocalPCGInstanceInfoConfigData {
+  repeated BeyondLocalPCGGenerateRecordConfigData NLDNLHIFAKJ = 1;
+  BeyondAssetGuid LLFKHDOGDCF = 2;
+  BeyondLocalPCGGenerateHistoryRecordConfigData history_record = 3;
+}

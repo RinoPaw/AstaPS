@@ -31,13 +31,13 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 permillage = 2;</code>
+     * <code>uint32 permillage = 3;</code>
      * @return The permillage.
      */
     int getPermillage();
 
     /**
-     * <code>uint32 main_prop_id = 9;</code>
+     * <code>uint32 main_prop_id = 5;</code>
      * @return The mainPropId.
      */
     int getMainPropId();
@@ -84,10 +84,10 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
               emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.class, emu.grasscutter.net.proto.GameplayRecommendationReliquaryMainPropDataOuterClass.GameplayRecommendationReliquaryMainPropData.Builder.class);
     }
 
-    public static final int PERMILLAGE_FIELD_NUMBER = 2;
+    public static final int PERMILLAGE_FIELD_NUMBER = 3;
     private int permillage_ = 0;
     /**
-     * <code>uint32 permillage = 2;</code>
+     * <code>uint32 permillage = 3;</code>
      * @return The permillage.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
       return permillage_;
     }
 
-    public static final int MAIN_PROP_ID_FIELD_NUMBER = 9;
+    public static final int MAIN_PROP_ID_FIELD_NUMBER = 5;
     private int mainPropId_ = 0;
     /**
-     * <code>uint32 main_prop_id = 9;</code>
+     * <code>uint32 main_prop_id = 5;</code>
      * @return The mainPropId.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (permillage_ != 0) {
-        output.writeUInt32(2, permillage_);
+        output.writeUInt32(3, permillage_);
       }
       if (mainPropId_ != 0) {
-        output.writeUInt32(9, mainPropId_);
+        output.writeUInt32(5, mainPropId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
       int size = 0;
       if (permillage_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, permillage_);
+          .computeUInt32Size(3, permillage_);
       }
       if (mainPropId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, mainPropId_);
+          .computeUInt32Size(5, mainPropId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 24: {
                 permillage_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 72: {
+              } // case 24
+              case 40: {
                 mainPropId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
 
       private int permillage_ ;
       /**
-       * <code>uint32 permillage = 2;</code>
+       * <code>uint32 permillage = 3;</code>
        * @return The permillage.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
         return permillage_;
       }
       /**
-       * <code>uint32 permillage = 2;</code>
+       * <code>uint32 permillage = 3;</code>
        * @param value The permillage to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
         return this;
       }
       /**
-       * <code>uint32 permillage = 2;</code>
+       * <code>uint32 permillage = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearPermillage() {
@@ -458,7 +458,7 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
 
       private int mainPropId_ ;
       /**
-       * <code>uint32 main_prop_id = 9;</code>
+       * <code>uint32 main_prop_id = 5;</code>
        * @return The mainPropId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
         return mainPropId_;
       }
       /**
-       * <code>uint32 main_prop_id = 9;</code>
+       * <code>uint32 main_prop_id = 5;</code>
        * @param value The mainPropId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
         return this;
       }
       /**
-       * <code>uint32 main_prop_id = 9;</code>
+       * <code>uint32 main_prop_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMainPropId() {
@@ -555,8 +555,8 @@ public final class GameplayRecommendationReliquaryMainPropDataOuterClass extends
     java.lang.String[] descriptorData = {
       "\n1GameplayRecommendationReliquaryMainPro" +
       "pData.proto\"W\n+GameplayRecommendationRel" +
-      "iquaryMainPropData\022\022\n\npermillage\030\002 \001(\r\022\024" +
-      "\n\014main_prop_id\030\t \001(\rB\033\n\031emu.grasscutter." +
+      "iquaryMainPropData\022\022\n\npermillage\030\003 \001(\r\022\024" +
+      "\n\014main_prop_id\030\005 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

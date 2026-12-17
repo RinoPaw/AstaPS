@@ -31,55 +31,55 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
-     * @return A list containing the unlockMapLayerGroupList.
+     * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
+     * @return A list containing the unlockedMapLayerFloorIdList.
      */
-    java.util.List<java.lang.Integer> getUnlockMapLayerGroupListList();
+    java.util.List<java.lang.Integer> getUnlockedMapLayerFloorIdListList();
     /**
-     * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
-     * @return The count of unlockMapLayerGroupList.
+     * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
+     * @return The count of unlockedMapLayerFloorIdList.
      */
-    int getUnlockMapLayerGroupListCount();
+    int getUnlockedMapLayerFloorIdListCount();
     /**
-     * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
+     * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
      * @param index The index of the element to return.
-     * @return The unlockMapLayerGroupList at the given index.
+     * @return The unlockedMapLayerFloorIdList at the given index.
      */
-    int getUnlockMapLayerGroupList(int index);
+    int getUnlockedMapLayerFloorIdList(int index);
 
     /**
-     * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+     * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
      * @return A list containing the unlockMapLayerList.
      */
     java.util.List<java.lang.Integer> getUnlockMapLayerListList();
     /**
-     * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+     * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
      * @return The count of unlockMapLayerList.
      */
     int getUnlockMapLayerListCount();
     /**
-     * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+     * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
      * @param index The index of the element to return.
      * @return The unlockMapLayerList at the given index.
      */
     int getUnlockMapLayerList(int index);
 
     /**
-     * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
-     * @return A list containing the cGAHBCDBIGF.
+     * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
+     * @return A list containing the unlockMapLayerGroupList.
      */
-    java.util.List<java.lang.Integer> getCGAHBCDBIGFList();
+    java.util.List<java.lang.Integer> getUnlockMapLayerGroupListList();
     /**
-     * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
-     * @return The count of cGAHBCDBIGF.
+     * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
+     * @return The count of unlockMapLayerGroupList.
      */
-    int getCGAHBCDBIGFCount();
+    int getUnlockMapLayerGroupListCount();
     /**
-     * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
+     * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
      * @param index The index of the element to return.
-     * @return The cGAHBCDBIGF at the given index.
+     * @return The unlockMapLayerGroupList at the given index.
      */
-    int getCGAHBCDBIGF(int index);
+    int getUnlockMapLayerGroupList(int index);
   }
   /**
    * Protobuf type {@code _MapLayerInfo}
@@ -103,9 +103,9 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _MapLayerInfo() {
-      UnlockMapLayerGroupList_ = emptyIntList();
+      unlockedMapLayerFloorIdList_ = emptyIntList();
       UnlockMapLayerList_ = emptyIntList();
-      cGAHBCDBIGF_ = emptyIntList();
+      UnlockMapLayerGroupList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,42 +126,42 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.class, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder.class);
     }
 
-    public static final int _UNLOCK_MAP_LAYER_GROUP_LIST_FIELD_NUMBER = 1;
+    public static final int UNLOCKED_MAP_LAYER_FLOOR_ID_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList UnlockMapLayerGroupList_ =
+    private com.google.protobuf.Internal.IntList unlockedMapLayerFloorIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
-     * @return A list containing the unlockMapLayerGroupList.
+     * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
+     * @return A list containing the unlockedMapLayerFloorIdList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getUnlockMapLayerGroupListList() {
-      return UnlockMapLayerGroupList_;
+        getUnlockedMapLayerFloorIdListList() {
+      return unlockedMapLayerFloorIdList_;
     }
     /**
-     * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
-     * @return The count of unlockMapLayerGroupList.
+     * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
+     * @return The count of unlockedMapLayerFloorIdList.
      */
-    public int getUnlockMapLayerGroupListCount() {
-      return UnlockMapLayerGroupList_.size();
+    public int getUnlockedMapLayerFloorIdListCount() {
+      return unlockedMapLayerFloorIdList_.size();
     }
     /**
-     * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
+     * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
      * @param index The index of the element to return.
-     * @return The unlockMapLayerGroupList at the given index.
+     * @return The unlockedMapLayerFloorIdList at the given index.
      */
-    public int getUnlockMapLayerGroupList(int index) {
-      return UnlockMapLayerGroupList_.getInt(index);
+    public int getUnlockedMapLayerFloorIdList(int index) {
+      return unlockedMapLayerFloorIdList_.getInt(index);
     }
-    private int UnlockMapLayerGroupListMemoizedSerializedSize = -1;
+    private int unlockedMapLayerFloorIdListMemoizedSerializedSize = -1;
 
-    public static final int _UNLOCK_MAP_LAYER_LIST_FIELD_NUMBER = 7;
+    public static final int _UNLOCK_MAP_LAYER_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList UnlockMapLayerList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+     * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
      * @return A list containing the unlockMapLayerList.
      */
     @java.lang.Override
@@ -170,14 +170,14 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       return UnlockMapLayerList_;
     }
     /**
-     * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+     * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
      * @return The count of unlockMapLayerList.
      */
     public int getUnlockMapLayerListCount() {
       return UnlockMapLayerList_.size();
     }
     /**
-     * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+     * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
      * @param index The index of the element to return.
      * @return The unlockMapLayerList at the given index.
      */
@@ -186,35 +186,35 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
     }
     private int UnlockMapLayerListMemoizedSerializedSize = -1;
 
-    public static final int CGAHBCDBIGF_FIELD_NUMBER = 20000;
+    public static final int _UNLOCK_MAP_LAYER_GROUP_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cGAHBCDBIGF_ =
+    private com.google.protobuf.Internal.IntList UnlockMapLayerGroupList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
-     * @return A list containing the cGAHBCDBIGF.
+     * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
+     * @return A list containing the unlockMapLayerGroupList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getCGAHBCDBIGFList() {
-      return cGAHBCDBIGF_;
+        getUnlockMapLayerGroupListList() {
+      return UnlockMapLayerGroupList_;
     }
     /**
-     * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
-     * @return The count of cGAHBCDBIGF.
+     * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
+     * @return The count of unlockMapLayerGroupList.
      */
-    public int getCGAHBCDBIGFCount() {
-      return cGAHBCDBIGF_.size();
+    public int getUnlockMapLayerGroupListCount() {
+      return UnlockMapLayerGroupList_.size();
     }
     /**
-     * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
+     * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
      * @param index The index of the element to return.
-     * @return The cGAHBCDBIGF at the given index.
+     * @return The unlockMapLayerGroupList at the given index.
      */
-    public int getCGAHBCDBIGF(int index) {
-      return cGAHBCDBIGF_.getInt(index);
+    public int getUnlockMapLayerGroupList(int index) {
+      return UnlockMapLayerGroupList_.getInt(index);
     }
-    private int cGAHBCDBIGFMemoizedSerializedSize = -1;
+    private int UnlockMapLayerGroupListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -231,26 +231,26 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getUnlockMapLayerGroupListList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(UnlockMapLayerGroupListMemoizedSerializedSize);
+      if (getUnlockedMapLayerFloorIdListList().size() > 0) {
+        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(unlockedMapLayerFloorIdListMemoizedSerializedSize);
       }
-      for (int i = 0; i < UnlockMapLayerGroupList_.size(); i++) {
-        output.writeUInt32NoTag(UnlockMapLayerGroupList_.getInt(i));
+      for (int i = 0; i < unlockedMapLayerFloorIdList_.size(); i++) {
+        output.writeUInt32NoTag(unlockedMapLayerFloorIdList_.getInt(i));
       }
       if (getUnlockMapLayerListList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(UnlockMapLayerListMemoizedSerializedSize);
       }
       for (int i = 0; i < UnlockMapLayerList_.size(); i++) {
         output.writeUInt32NoTag(UnlockMapLayerList_.getInt(i));
       }
-      if (getCGAHBCDBIGFList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(cGAHBCDBIGFMemoizedSerializedSize);
+      if (getUnlockMapLayerGroupListList().size() > 0) {
+        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(UnlockMapLayerGroupListMemoizedSerializedSize);
       }
-      for (int i = 0; i < cGAHBCDBIGF_.size(); i++) {
-        output.writeUInt32NoTag(cGAHBCDBIGF_.getInt(i));
+      for (int i = 0; i < UnlockMapLayerGroupList_.size(); i++) {
+        output.writeUInt32NoTag(UnlockMapLayerGroupList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -258,17 +258,17 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < UnlockMapLayerGroupList_.size(); i++) {
+        for (int i = 0; i < unlockedMapLayerFloorIdList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(UnlockMapLayerGroupList_.getInt(i));
+            .computeUInt32SizeNoTag(unlockedMapLayerFloorIdList_.getInt(i));
         }
         size += dataSize;
-        if (!getUnlockMapLayerGroupListList().isEmpty()) {
+        if (!getUnlockedMapLayerFloorIdListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        UnlockMapLayerGroupListMemoizedSerializedSize = dataSize;
+        unlockedMapLayerFloorIdListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -286,17 +286,17 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < cGAHBCDBIGF_.size(); i++) {
+        for (int i = 0; i < UnlockMapLayerGroupList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(cGAHBCDBIGF_.getInt(i));
+            .computeUInt32SizeNoTag(UnlockMapLayerGroupList_.getInt(i));
         }
         size += dataSize;
-        if (!getCGAHBCDBIGFList().isEmpty()) {
-          size += 3;
+        if (!getUnlockMapLayerGroupListList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        cGAHBCDBIGFMemoizedSerializedSize = dataSize;
+        UnlockMapLayerGroupListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -322,12 +322,12 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo other = (emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo) obj;
 
-      if (!getUnlockMapLayerGroupListList()
-          .equals(other.getUnlockMapLayerGroupListList())) return false;
+      if (!getUnlockedMapLayerFloorIdListList()
+          .equals(other.getUnlockedMapLayerFloorIdListList())) return false;
       if (!getUnlockMapLayerListList()
           .equals(other.getUnlockMapLayerListList())) return false;
-      if (!getCGAHBCDBIGFList()
-          .equals(other.getCGAHBCDBIGFList())) return false;
+      if (!getUnlockMapLayerGroupListList()
+          .equals(other.getUnlockMapLayerGroupListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -339,17 +339,17 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getUnlockMapLayerGroupListCount() > 0) {
-        hash = (37 * hash) + _UNLOCK_MAP_LAYER_GROUP_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getUnlockMapLayerGroupListList().hashCode();
+      if (getUnlockedMapLayerFloorIdListCount() > 0) {
+        hash = (37 * hash) + UNLOCKED_MAP_LAYER_FLOOR_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnlockedMapLayerFloorIdListList().hashCode();
       }
       if (getUnlockMapLayerListCount() > 0) {
         hash = (37 * hash) + _UNLOCK_MAP_LAYER_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getUnlockMapLayerListList().hashCode();
       }
-      if (getCGAHBCDBIGFCount() > 0) {
-        hash = (37 * hash) + CGAHBCDBIGF_FIELD_NUMBER;
-        hash = (53 * hash) + getCGAHBCDBIGFList().hashCode();
+      if (getUnlockMapLayerGroupListCount() > 0) {
+        hash = (37 * hash) + _UNLOCK_MAP_LAYER_GROUP_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnlockMapLayerGroupListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -482,9 +482,9 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        UnlockMapLayerGroupList_ = emptyIntList();
+        unlockedMapLayerFloorIdList_ = emptyIntList();
         UnlockMapLayerList_ = emptyIntList();
-        cGAHBCDBIGF_ = emptyIntList();
+        UnlockMapLayerGroupList_ = emptyIntList();
         return this;
       }
 
@@ -519,16 +519,16 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          UnlockMapLayerGroupList_.makeImmutable();
-          result.UnlockMapLayerGroupList_ = UnlockMapLayerGroupList_;
+          unlockedMapLayerFloorIdList_.makeImmutable();
+          result.unlockedMapLayerFloorIdList_ = unlockedMapLayerFloorIdList_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           UnlockMapLayerList_.makeImmutable();
           result.UnlockMapLayerList_ = UnlockMapLayerList_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          cGAHBCDBIGF_.makeImmutable();
-          result.cGAHBCDBIGF_ = cGAHBCDBIGF_;
+          UnlockMapLayerGroupList_.makeImmutable();
+          result.UnlockMapLayerGroupList_ = UnlockMapLayerGroupList_;
         }
       }
 
@@ -544,14 +544,14 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo other) {
         if (other == emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance()) return this;
-        if (!other.UnlockMapLayerGroupList_.isEmpty()) {
-          if (UnlockMapLayerGroupList_.isEmpty()) {
-            UnlockMapLayerGroupList_ = other.UnlockMapLayerGroupList_;
-            UnlockMapLayerGroupList_.makeImmutable();
+        if (!other.unlockedMapLayerFloorIdList_.isEmpty()) {
+          if (unlockedMapLayerFloorIdList_.isEmpty()) {
+            unlockedMapLayerFloorIdList_ = other.unlockedMapLayerFloorIdList_;
+            unlockedMapLayerFloorIdList_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureUnlockMapLayerGroupListIsMutable();
-            UnlockMapLayerGroupList_.addAll(other.UnlockMapLayerGroupList_);
+            ensureUnlockedMapLayerFloorIdListIsMutable();
+            unlockedMapLayerFloorIdList_.addAll(other.unlockedMapLayerFloorIdList_);
           }
           onChanged();
         }
@@ -566,14 +566,14 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
           }
           onChanged();
         }
-        if (!other.cGAHBCDBIGF_.isEmpty()) {
-          if (cGAHBCDBIGF_.isEmpty()) {
-            cGAHBCDBIGF_ = other.cGAHBCDBIGF_;
-            cGAHBCDBIGF_.makeImmutable();
+        if (!other.UnlockMapLayerGroupList_.isEmpty()) {
+          if (UnlockMapLayerGroupList_.isEmpty()) {
+            UnlockMapLayerGroupList_ = other.UnlockMapLayerGroupList_;
+            UnlockMapLayerGroupList_.makeImmutable();
             bitField0_ |= 0x00000004;
           } else {
-            ensureCGAHBCDBIGFIsMutable();
-            cGAHBCDBIGF_.addAll(other.cGAHBCDBIGF_);
+            ensureUnlockMapLayerGroupListIsMutable();
+            UnlockMapLayerGroupList_.addAll(other.UnlockMapLayerGroupList_);
           }
           onChanged();
         }
@@ -601,29 +601,29 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 48: {
                 int v = input.readUInt32();
-                ensureUnlockMapLayerGroupListIsMutable();
-                UnlockMapLayerGroupList_.addInt(v);
+                ensureUnlockedMapLayerFloorIdListIsMutable();
+                unlockedMapLayerFloorIdList_.addInt(v);
                 break;
-              } // case 8
-              case 10: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureUnlockMapLayerGroupListIsMutable();
+                ensureUnlockedMapLayerFloorIdListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  UnlockMapLayerGroupList_.addInt(input.readUInt32());
+                  unlockedMapLayerFloorIdList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 10
-              case 56: {
+              } // case 50
+              case 64: {
                 int v = input.readUInt32();
                 ensureUnlockMapLayerListIsMutable();
                 UnlockMapLayerList_.addInt(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureUnlockMapLayerListIsMutable();
@@ -632,23 +632,23 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
-              case 160000: {
+              } // case 66
+              case 112: {
                 int v = input.readUInt32();
-                ensureCGAHBCDBIGFIsMutable();
-                cGAHBCDBIGF_.addInt(v);
+                ensureUnlockMapLayerGroupListIsMutable();
+                UnlockMapLayerGroupList_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureCGAHBCDBIGFIsMutable();
+                ensureUnlockMapLayerGroupListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  cGAHBCDBIGF_.addInt(input.readUInt32());
+                  UnlockMapLayerGroupList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -666,85 +666,85 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList UnlockMapLayerGroupList_ = emptyIntList();
-      private void ensureUnlockMapLayerGroupListIsMutable() {
-        if (!UnlockMapLayerGroupList_.isModifiable()) {
-          UnlockMapLayerGroupList_ = makeMutableCopy(UnlockMapLayerGroupList_);
+      private com.google.protobuf.Internal.IntList unlockedMapLayerFloorIdList_ = emptyIntList();
+      private void ensureUnlockedMapLayerFloorIdListIsMutable() {
+        if (!unlockedMapLayerFloorIdList_.isModifiable()) {
+          unlockedMapLayerFloorIdList_ = makeMutableCopy(unlockedMapLayerFloorIdList_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
-       * @return A list containing the unlockMapLayerGroupList.
+       * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
+       * @return A list containing the unlockedMapLayerFloorIdList.
        */
       public java.util.List<java.lang.Integer>
-          getUnlockMapLayerGroupListList() {
-        UnlockMapLayerGroupList_.makeImmutable();
-        return UnlockMapLayerGroupList_;
+          getUnlockedMapLayerFloorIdListList() {
+        unlockedMapLayerFloorIdList_.makeImmutable();
+        return unlockedMapLayerFloorIdList_;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
-       * @return The count of unlockMapLayerGroupList.
+       * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
+       * @return The count of unlockedMapLayerFloorIdList.
        */
-      public int getUnlockMapLayerGroupListCount() {
-        return UnlockMapLayerGroupList_.size();
+      public int getUnlockedMapLayerFloorIdListCount() {
+        return unlockedMapLayerFloorIdList_.size();
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
+       * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
        * @param index The index of the element to return.
-       * @return The unlockMapLayerGroupList at the given index.
+       * @return The unlockedMapLayerFloorIdList at the given index.
        */
-      public int getUnlockMapLayerGroupList(int index) {
-        return UnlockMapLayerGroupList_.getInt(index);
+      public int getUnlockedMapLayerFloorIdList(int index) {
+        return unlockedMapLayerFloorIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
+       * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
        * @param index The index to set the value at.
-       * @param value The unlockMapLayerGroupList to set.
+       * @param value The unlockedMapLayerFloorIdList to set.
        * @return This builder for chaining.
        */
-      public Builder setUnlockMapLayerGroupList(
+      public Builder setUnlockedMapLayerFloorIdList(
           int index, int value) {
 
-        ensureUnlockMapLayerGroupListIsMutable();
-        UnlockMapLayerGroupList_.setInt(index, value);
+        ensureUnlockedMapLayerFloorIdListIsMutable();
+        unlockedMapLayerFloorIdList_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
-       * @param value The unlockMapLayerGroupList to add.
+       * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
+       * @param value The unlockedMapLayerFloorIdList to add.
        * @return This builder for chaining.
        */
-      public Builder addUnlockMapLayerGroupList(int value) {
+      public Builder addUnlockedMapLayerFloorIdList(int value) {
 
-        ensureUnlockMapLayerGroupListIsMutable();
-        UnlockMapLayerGroupList_.addInt(value);
+        ensureUnlockedMapLayerFloorIdListIsMutable();
+        unlockedMapLayerFloorIdList_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
-       * @param values The unlockMapLayerGroupList to add.
+       * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
+       * @param values The unlockedMapLayerFloorIdList to add.
        * @return This builder for chaining.
        */
-      public Builder addAllUnlockMapLayerGroupList(
+      public Builder addAllUnlockedMapLayerFloorIdList(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureUnlockMapLayerGroupListIsMutable();
+        ensureUnlockedMapLayerFloorIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, UnlockMapLayerGroupList_);
+            values, unlockedMapLayerFloorIdList_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_group_list = 1;</code>
+       * <code>repeated uint32 unlocked_map_layer_floor_id_list = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUnlockMapLayerGroupList() {
-        UnlockMapLayerGroupList_ = emptyIntList();
+      public Builder clearUnlockedMapLayerFloorIdList() {
+        unlockedMapLayerFloorIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -758,7 +758,7 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+       * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
        * @return A list containing the unlockMapLayerList.
        */
       public java.util.List<java.lang.Integer>
@@ -767,14 +767,14 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
         return UnlockMapLayerList_;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+       * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
        * @return The count of unlockMapLayerList.
        */
       public int getUnlockMapLayerListCount() {
         return UnlockMapLayerList_.size();
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+       * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
        * @param index The index of the element to return.
        * @return The unlockMapLayerList at the given index.
        */
@@ -782,7 +782,7 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
         return UnlockMapLayerList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+       * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The unlockMapLayerList to set.
        * @return This builder for chaining.
@@ -797,7 +797,7 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+       * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
        * @param value The unlockMapLayerList to add.
        * @return This builder for chaining.
        */
@@ -810,7 +810,7 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+       * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
        * @param values The unlockMapLayerList to add.
        * @return This builder for chaining.
        */
@@ -824,7 +824,7 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated uint32 _unlock_map_layer_list = 7;</code>
+       * <code>repeated uint32 _unlock_map_layer_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockMapLayerList() {
@@ -834,85 +834,85 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList cGAHBCDBIGF_ = emptyIntList();
-      private void ensureCGAHBCDBIGFIsMutable() {
-        if (!cGAHBCDBIGF_.isModifiable()) {
-          cGAHBCDBIGF_ = makeMutableCopy(cGAHBCDBIGF_);
+      private com.google.protobuf.Internal.IntList UnlockMapLayerGroupList_ = emptyIntList();
+      private void ensureUnlockMapLayerGroupListIsMutable() {
+        if (!UnlockMapLayerGroupList_.isModifiable()) {
+          UnlockMapLayerGroupList_ = makeMutableCopy(UnlockMapLayerGroupList_);
         }
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
-       * @return A list containing the cGAHBCDBIGF.
+       * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
+       * @return A list containing the unlockMapLayerGroupList.
        */
       public java.util.List<java.lang.Integer>
-          getCGAHBCDBIGFList() {
-        cGAHBCDBIGF_.makeImmutable();
-        return cGAHBCDBIGF_;
+          getUnlockMapLayerGroupListList() {
+        UnlockMapLayerGroupList_.makeImmutable();
+        return UnlockMapLayerGroupList_;
       }
       /**
-       * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
-       * @return The count of cGAHBCDBIGF.
+       * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
+       * @return The count of unlockMapLayerGroupList.
        */
-      public int getCGAHBCDBIGFCount() {
-        return cGAHBCDBIGF_.size();
+      public int getUnlockMapLayerGroupListCount() {
+        return UnlockMapLayerGroupList_.size();
       }
       /**
-       * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
+       * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
        * @param index The index of the element to return.
-       * @return The cGAHBCDBIGF at the given index.
+       * @return The unlockMapLayerGroupList at the given index.
        */
-      public int getCGAHBCDBIGF(int index) {
-        return cGAHBCDBIGF_.getInt(index);
+      public int getUnlockMapLayerGroupList(int index) {
+        return UnlockMapLayerGroupList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
+       * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
        * @param index The index to set the value at.
-       * @param value The cGAHBCDBIGF to set.
+       * @param value The unlockMapLayerGroupList to set.
        * @return This builder for chaining.
        */
-      public Builder setCGAHBCDBIGF(
+      public Builder setUnlockMapLayerGroupList(
           int index, int value) {
 
-        ensureCGAHBCDBIGFIsMutable();
-        cGAHBCDBIGF_.setInt(index, value);
+        ensureUnlockMapLayerGroupListIsMutable();
+        UnlockMapLayerGroupList_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
-       * @param value The cGAHBCDBIGF to add.
+       * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
+       * @param value The unlockMapLayerGroupList to add.
        * @return This builder for chaining.
        */
-      public Builder addCGAHBCDBIGF(int value) {
+      public Builder addUnlockMapLayerGroupList(int value) {
 
-        ensureCGAHBCDBIGFIsMutable();
-        cGAHBCDBIGF_.addInt(value);
+        ensureUnlockMapLayerGroupListIsMutable();
+        UnlockMapLayerGroupList_.addInt(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
-       * @param values The cGAHBCDBIGF to add.
+       * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
+       * @param values The unlockMapLayerGroupList to add.
        * @return This builder for chaining.
        */
-      public Builder addAllCGAHBCDBIGF(
+      public Builder addAllUnlockMapLayerGroupList(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureCGAHBCDBIGFIsMutable();
+        ensureUnlockMapLayerGroupListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, cGAHBCDBIGF_);
+            values, UnlockMapLayerGroupList_);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CGAHBCDBIGF = 20000;</code>
+       * <code>repeated uint32 _unlock_map_layer_group_list = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCGAHBCDBIGF() {
-        cGAHBCDBIGF_ = emptyIntList();
+      public Builder clearUnlockMapLayerGroupList() {
+        UnlockMapLayerGroupList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -983,11 +983,11 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023_MapLayerInfo.proto\"l\n\r_MapLayerInfo\022$" +
-      "\n\034_unlock_map_layer_group_list\030\001 \003(\r\022\036\n\026" +
-      "_unlock_map_layer_list\030\007 \003(\r\022\025\n\013CGAHBCDB" +
-      "IGF\030\240\234\001 \003(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "\n\023_MapLayerInfo.proto\"\177\n\r_MapLayerInfo\022(" +
+      "\n unlocked_map_layer_floor_id_list\030\006 \003(\r" +
+      "\022\036\n\026_unlock_map_layer_list\030\010 \003(\r\022$\n\034_unl" +
+      "ock_map_layer_group_list\030\016 \003(\rB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -998,7 +998,7 @@ public final class MapLayerInfo extends com.google.protobuf.GeneratedFile {
     internal_static__MapLayerInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__MapLayerInfo_descriptor,
-        new java.lang.String[] { "UnlockMapLayerGroupList", "UnlockMapLayerList", "CGAHBCDBIGF", });
+        new java.lang.String[] { "UnlockedMapLayerFloorIdList", "UnlockMapLayerList", "UnlockMapLayerGroupList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

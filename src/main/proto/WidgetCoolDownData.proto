@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message WidgetCoolDownData {
-  bool is_success = 7;
-  uint32 id = 5;
-  uint64 cool_down_time = 14;
+  uint64 cool_down_time = 1;
+  uint32 id = 6;
+  bool is_success = 12;
 }

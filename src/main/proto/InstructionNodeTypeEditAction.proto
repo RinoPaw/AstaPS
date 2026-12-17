@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum InstructionNodeTypeEditAction {
+  InstructionNodeTypeEditAction_NONE = 0;
+  InstructionNodeTypeEditAction_MODIFY_NODE_TYPE = 1;
+}

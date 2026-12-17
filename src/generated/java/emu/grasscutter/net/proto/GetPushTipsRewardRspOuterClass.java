@@ -31,29 +31,33 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 push_tips_id_list = 7;</code>
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>repeated uint32 push_tips_id_list = 11;</code>
      * @return A list containing the pushTipsIdList.
      */
     java.util.List<java.lang.Integer> getPushTipsIdListList();
     /**
-     * <code>repeated uint32 push_tips_id_list = 7;</code>
+     * <code>repeated uint32 push_tips_id_list = 11;</code>
      * @return The count of pushTipsIdList.
      */
     int getPushTipsIdListCount();
     /**
-     * <code>repeated uint32 push_tips_id_list = 7;</code>
+     * <code>repeated uint32 push_tips_id_list = 11;</code>
      * @param index The index of the element to return.
      * @return The pushTipsIdList at the given index.
      */
     int getPushTipsIdList(int index);
-
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 8566
+   * </pre>
+   *
    * Protobuf type {@code GetPushTipsRewardRsp}
    */
   public static final class GetPushTipsRewardRsp extends
@@ -96,12 +100,23 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.GetPushTipsRewardRspOuterClass.GetPushTipsRewardRsp.class, emu.grasscutter.net.proto.GetPushTipsRewardRspOuterClass.GetPushTipsRewardRsp.Builder.class);
     }
 
-    public static final int PUSH_TIPS_ID_LIST_FIELD_NUMBER = 7;
+    public static final int RETCODE_FIELD_NUMBER = 6;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int PUSH_TIPS_ID_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList pushTipsIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 push_tips_id_list = 7;</code>
+     * <code>repeated uint32 push_tips_id_list = 11;</code>
      * @return A list containing the pushTipsIdList.
      */
     @java.lang.Override
@@ -110,14 +125,14 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       return pushTipsIdList_;
     }
     /**
-     * <code>repeated uint32 push_tips_id_list = 7;</code>
+     * <code>repeated uint32 push_tips_id_list = 11;</code>
      * @return The count of pushTipsIdList.
      */
     public int getPushTipsIdListCount() {
       return pushTipsIdList_.size();
     }
     /**
-     * <code>repeated uint32 push_tips_id_list = 7;</code>
+     * <code>repeated uint32 push_tips_id_list = 11;</code>
      * @param index The index of the element to return.
      * @return The pushTipsIdList at the given index.
      */
@@ -125,17 +140,6 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       return pushTipsIdList_.getInt(index);
     }
     private int pushTipsIdListMemoizedSerializedSize = -1;
-
-    public static final int RETCODE_FIELD_NUMBER = 11;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -152,20 +156,24 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (retcode_ != 0) {
+        output.writeInt32(6, retcode_);
+      }
       if (getPushTipsIdListList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(pushTipsIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < pushTipsIdList_.size(); i++) {
         output.writeUInt32NoTag(pushTipsIdList_.getInt(i));
       }
-      if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, retcode_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < pushTipsIdList_.size(); i++) {
@@ -179,10 +187,6 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
               .computeInt32SizeNoTag(dataSize);
         }
         pushTipsIdListMemoizedSerializedSize = dataSize;
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -208,10 +212,10 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.GetPushTipsRewardRspOuterClass.GetPushTipsRewardRsp other = (emu.grasscutter.net.proto.GetPushTipsRewardRspOuterClass.GetPushTipsRewardRsp) obj;
 
-      if (!getPushTipsIdListList()
-          .equals(other.getPushTipsIdListList())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getPushTipsIdListList()
+          .equals(other.getPushTipsIdListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,12 +227,12 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getPushTipsIdListCount() > 0) {
         hash = (37 * hash) + PUSH_TIPS_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getPushTipsIdListList().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -327,6 +331,10 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8566
+     * </pre>
+     *
      * Protobuf type {@code GetPushTipsRewardRsp}
      */
     public static final class Builder extends
@@ -360,8 +368,8 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pushTipsIdList_ = emptyIntList();
         retcode_ = 0;
+        pushTipsIdList_ = emptyIntList();
         return this;
       }
 
@@ -396,11 +404,11 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.GetPushTipsRewardRspOuterClass.GetPushTipsRewardRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          pushTipsIdList_.makeImmutable();
-          result.pushTipsIdList_ = pushTipsIdList_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
+          pushTipsIdList_.makeImmutable();
+          result.pushTipsIdList_ = pushTipsIdList_;
         }
       }
 
@@ -416,19 +424,19 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetPushTipsRewardRspOuterClass.GetPushTipsRewardRsp other) {
         if (other == emu.grasscutter.net.proto.GetPushTipsRewardRspOuterClass.GetPushTipsRewardRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (!other.pushTipsIdList_.isEmpty()) {
           if (pushTipsIdList_.isEmpty()) {
             pushTipsIdList_ = other.pushTipsIdList_;
             pushTipsIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensurePushTipsIdListIsMutable();
             pushTipsIdList_.addAll(other.pushTipsIdList_);
           }
           onChanged();
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -454,13 +462,18 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 48: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 48
+              case 88: {
                 int v = input.readUInt32();
                 ensurePushTipsIdListIsMutable();
                 pushTipsIdList_.addInt(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 88
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensurePushTipsIdListIsMutable();
@@ -469,12 +482,7 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
-              case 88: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -492,15 +500,47 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList pushTipsIdList_ = emptyIntList();
       private void ensurePushTipsIdListIsMutable() {
         if (!pushTipsIdList_.isModifiable()) {
           pushTipsIdList_ = makeMutableCopy(pushTipsIdList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 7;</code>
+       * <code>repeated uint32 push_tips_id_list = 11;</code>
        * @return A list containing the pushTipsIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +549,14 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
         return pushTipsIdList_;
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 7;</code>
+       * <code>repeated uint32 push_tips_id_list = 11;</code>
        * @return The count of pushTipsIdList.
        */
       public int getPushTipsIdListCount() {
         return pushTipsIdList_.size();
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 7;</code>
+       * <code>repeated uint32 push_tips_id_list = 11;</code>
        * @param index The index of the element to return.
        * @return The pushTipsIdList at the given index.
        */
@@ -524,7 +564,7 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
         return pushTipsIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 7;</code>
+       * <code>repeated uint32 push_tips_id_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The pushTipsIdList to set.
        * @return This builder for chaining.
@@ -534,12 +574,12 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
 
         ensurePushTipsIdListIsMutable();
         pushTipsIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 7;</code>
+       * <code>repeated uint32 push_tips_id_list = 11;</code>
        * @param value The pushTipsIdList to add.
        * @return This builder for chaining.
        */
@@ -547,12 +587,12 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
 
         ensurePushTipsIdListIsMutable();
         pushTipsIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 7;</code>
+       * <code>repeated uint32 push_tips_id_list = 11;</code>
        * @param values The pushTipsIdList to add.
        * @return This builder for chaining.
        */
@@ -561,49 +601,17 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
         ensurePushTipsIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, pushTipsIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 push_tips_id_list = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPushTipsIdList() {
-        pushTipsIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>repeated uint32 push_tips_id_list = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearPushTipsIdList() {
+        pushTipsIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -674,8 +682,8 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032GetPushTipsRewardRsp.proto\"B\n\024GetPushT" +
-      "ipsRewardRsp\022\031\n\021push_tips_id_list\030\007 \003(\r\022" +
-      "\017\n\007retcode\030\013 \001(\005B\033\n\031emu.grasscutter.net." +
+      "ipsRewardRsp\022\017\n\007retcode\030\006 \001(\005\022\031\n\021push_ti" +
+      "ps_id_list\030\013 \003(\rB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -687,7 +695,7 @@ public final class GetPushTipsRewardRspOuterClass extends com.google.protobuf.Ge
     internal_static_GetPushTipsRewardRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetPushTipsRewardRsp_descriptor,
-        new java.lang.String[] { "PushTipsIdList", "Retcode", });
+        new java.lang.String[] { "Retcode", "PushTipsIdList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

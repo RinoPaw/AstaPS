@@ -31,16 +31,16 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 avatar_id = 1;</code>
+     * @return The avatarId.
+     */
+    int getAvatarId();
+
+    /**
      * <code>uint32 costume_id = 2;</code>
      * @return The costumeId.
      */
     int getCostumeId();
-
-    /**
-     * <code>uint32 _profile_frame_id = 4;</code>
-     * @return The profileFrameId.
-     */
-    int getProfileFrameId();
 
     /**
      * <code>uint32 _profile_picture_id = 3;</code>
@@ -49,10 +49,10 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
     int getProfilePictureId();
 
     /**
-     * <code>uint32 avatar_id = 1;</code>
-     * @return The avatarId.
+     * <code>uint32 _profile_frame_id = 4;</code>
+     * @return The profileFrameId.
      */
-    int getAvatarId();
+    int getProfileFrameId();
   }
   /**
    * Protobuf type {@code ProfilePicture}
@@ -96,6 +96,17 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.class, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder.class);
     }
 
+    public static final int AVATAR_ID_FIELD_NUMBER = 1;
+    private int avatarId_ = 0;
+    /**
+     * <code>uint32 avatar_id = 1;</code>
+     * @return The avatarId.
+     */
+    @java.lang.Override
+    public int getAvatarId() {
+      return avatarId_;
+    }
+
     public static final int COSTUME_ID_FIELD_NUMBER = 2;
     private int costumeId_ = 0;
     /**
@@ -105,17 +116,6 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public int getCostumeId() {
       return costumeId_;
-    }
-
-    public static final int _PROFILE_FRAME_ID_FIELD_NUMBER = 4;
-    private int ProfileFrameId_ = 0;
-    /**
-     * <code>uint32 _profile_frame_id = 4;</code>
-     * @return The profileFrameId.
-     */
-    @java.lang.Override
-    public int getProfileFrameId() {
-      return ProfileFrameId_;
     }
 
     public static final int _PROFILE_PICTURE_ID_FIELD_NUMBER = 3;
@@ -129,15 +129,15 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
       return ProfilePictureId_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 1;
-    private int avatarId_ = 0;
+    public static final int _PROFILE_FRAME_ID_FIELD_NUMBER = 4;
+    private int ProfileFrameId_ = 0;
     /**
-     * <code>uint32 avatar_id = 1;</code>
-     * @return The avatarId.
+     * <code>uint32 _profile_frame_id = 4;</code>
+     * @return The profileFrameId.
      */
     @java.lang.Override
-    public int getAvatarId() {
-      return avatarId_;
+    public int getProfileFrameId() {
+      return ProfileFrameId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture other = (emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture) obj;
 
-      if (getCostumeId()
-          != other.getCostumeId()) return false;
-      if (getProfileFrameId()
-          != other.getProfileFrameId()) return false;
-      if (getProfilePictureId()
-          != other.getProfilePictureId()) return false;
       if (getAvatarId()
           != other.getAvatarId()) return false;
+      if (getCostumeId()
+          != other.getCostumeId()) return false;
+      if (getProfilePictureId()
+          != other.getProfilePictureId()) return false;
+      if (getProfileFrameId()
+          != other.getProfileFrameId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,14 +229,14 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCostumeId();
-      hash = (37 * hash) + _PROFILE_FRAME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getProfileFrameId();
-      hash = (37 * hash) + _PROFILE_PICTURE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getProfilePictureId();
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
+      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCostumeId();
+      hash = (37 * hash) + _PROFILE_PICTURE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getProfilePictureId();
+      hash = (37 * hash) + _PROFILE_FRAME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getProfileFrameId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,10 +368,10 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        costumeId_ = 0;
-        ProfileFrameId_ = 0;
-        ProfilePictureId_ = 0;
         avatarId_ = 0;
+        costumeId_ = 0;
+        ProfilePictureId_ = 0;
+        ProfileFrameId_ = 0;
         return this;
       }
 
@@ -406,16 +406,16 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.costumeId_ = costumeId_;
+          result.avatarId_ = avatarId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.ProfileFrameId_ = ProfileFrameId_;
+          result.costumeId_ = costumeId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.ProfilePictureId_ = ProfilePictureId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.avatarId_ = avatarId_;
+          result.ProfileFrameId_ = ProfileFrameId_;
         }
       }
 
@@ -431,17 +431,17 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture other) {
         if (other == emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance()) return this;
+        if (other.getAvatarId() != 0) {
+          setAvatarId(other.getAvatarId());
+        }
         if (other.getCostumeId() != 0) {
           setCostumeId(other.getCostumeId());
-        }
-        if (other.getProfileFrameId() != 0) {
-          setProfileFrameId(other.getProfileFrameId());
         }
         if (other.getProfilePictureId() != 0) {
           setProfilePictureId(other.getProfilePictureId());
         }
-        if (other.getAvatarId() != 0) {
-          setAvatarId(other.getAvatarId());
+        if (other.getProfileFrameId() != 0) {
+          setProfileFrameId(other.getProfileFrameId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -469,12 +469,12 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
                 break;
               case 8: {
                 avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 costumeId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -484,7 +484,7 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
               } // case 24
               case 32: {
                 ProfileFrameId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -504,6 +504,38 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
+      private int avatarId_ ;
+      /**
+       * <code>uint32 avatar_id = 1;</code>
+       * @return The avatarId.
+       */
+      @java.lang.Override
+      public int getAvatarId() {
+        return avatarId_;
+      }
+      /**
+       * <code>uint32 avatar_id = 1;</code>
+       * @param value The avatarId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarId(int value) {
+
+        avatarId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 avatar_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int costumeId_ ;
       /**
        * <code>uint32 costume_id = 2;</code>
@@ -521,7 +553,7 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
       public Builder setCostumeId(int value) {
 
         costumeId_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -530,40 +562,8 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearCostumeId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        costumeId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int ProfileFrameId_ ;
-      /**
-       * <code>uint32 _profile_frame_id = 4;</code>
-       * @return The profileFrameId.
-       */
-      @java.lang.Override
-      public int getProfileFrameId() {
-        return ProfileFrameId_;
-      }
-      /**
-       * <code>uint32 _profile_frame_id = 4;</code>
-       * @param value The profileFrameId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setProfileFrameId(int value) {
-
-        ProfileFrameId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _profile_frame_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearProfileFrameId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        ProfileFrameId_ = 0;
+        costumeId_ = 0;
         onChanged();
         return this;
       }
@@ -600,34 +600,34 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private int avatarId_ ;
+      private int ProfileFrameId_ ;
       /**
-       * <code>uint32 avatar_id = 1;</code>
-       * @return The avatarId.
+       * <code>uint32 _profile_frame_id = 4;</code>
+       * @return The profileFrameId.
        */
       @java.lang.Override
-      public int getAvatarId() {
-        return avatarId_;
+      public int getProfileFrameId() {
+        return ProfileFrameId_;
       }
       /**
-       * <code>uint32 avatar_id = 1;</code>
-       * @param value The avatarId to set.
+       * <code>uint32 _profile_frame_id = 4;</code>
+       * @param value The profileFrameId to set.
        * @return This builder for chaining.
        */
-      public Builder setAvatarId(int value) {
+      public Builder setProfileFrameId(int value) {
 
-        avatarId_ = value;
+        ProfileFrameId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 1;</code>
+       * <code>uint32 _profile_frame_id = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAvatarId() {
+      public Builder clearProfileFrameId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        avatarId_ = 0;
+        ProfileFrameId_ = 0;
         onChanged();
         return this;
       }
@@ -698,9 +698,9 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024ProfilePicture.proto\"o\n\016ProfilePicture" +
-      "\022\022\n\ncostume_id\030\002 \001(\r\022\031\n\021_profile_frame_i" +
-      "d\030\004 \001(\r\022\033\n\023_profile_picture_id\030\003 \001(\r\022\021\n\t" +
-      "avatar_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "\022\021\n\tavatar_id\030\001 \001(\r\022\022\n\ncostume_id\030\002 \001(\r\022" +
+      "\033\n\023_profile_picture_id\030\003 \001(\r\022\031\n\021_profile" +
+      "_frame_id\030\004 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -712,7 +712,7 @@ public final class ProfilePictureOuterClass extends com.google.protobuf.Generate
     internal_static_ProfilePicture_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ProfilePicture_descriptor,
-        new java.lang.String[] { "CostumeId", "ProfileFrameId", "ProfilePictureId", "AvatarId", });
+        new java.lang.String[] { "AvatarId", "CostumeId", "ProfilePictureId", "ProfileFrameId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

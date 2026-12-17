@@ -1,17 +1,37 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanternRiteV5DetailInfoOuterClass";
 
-import "BCFOEMEOBNF.proto";
-import "HJFEGHPLBDI.proto";
-import "IKFFPHHDHJJ.proto";
-import "MCBCGPMDIFI.proto";
-import "OPOHILFOCHP.proto";
+import "CFMJIAGKBBD.proto";
+import "FLHEBMPPDNK.proto";
+import "FPFDHAKHHML.proto";
+import "MEBDNPCHHHN.proto";
+import "MIIGEJNDEIC.proto";
 
 message _LanternRiteV5DetailInfo {
-  OPOHILFOCHP AMKDIHKLMNC = 20000;
-  MCBCGPMDIFI GLOHDCCHBIH = 20001;
-  HJFEGHPLBDI PENBJIKKHHJ = 20002;
-  IKFFPHHDHJJ IMJFLALPKCM = 20003;
-  BCFOEMEOBNF OJDCBKDNBHB = 20004;
+  message Card {
+    message LevelInfoEntry {
+      bool is_open = 4;
+      uint32 level_id = 9;
+      uint64 ugc_guid = 11;
+      bool is_finish = 12;
+    }
+    repeated uint32 ILIOHJBKEDB = 1;
+    repeated _LanternRiteV5DetailInfo.Card.LevelInfoEntry level_info_list = 3;
+    bool CLFCLNIDPNO = 4;
+    bool GLAGPOBENDC = 6;
+    repeated uint32 NKGBIEDMMLK = 7;
+    repeated MIIGEJNDEIC PIFBJDBMCFE = 9;
+    bool LIMGAKBIEHE = 10;
+    repeated uint32 HJKJCONLNLH = 11;
+    uint32 NLNGCPPOCBK = 12;
+    uint32 FBCPEBDGNFB = 13;
+    repeated uint32 NOADPFGONMC = 15;
+  }
+  MEBDNPCHHHN JJJGMKHHALC = 1;
+  FPFDHAKHHML FOJHCPMGNOG = 3;
+  _LanternRiteV5DetailInfo.Card card = 6;
+  CFMJIAGKBBD INEAKNFFMLP = 7;
+  FLHEBMPPDNK EIGGDMEPJKH = 11;
 }

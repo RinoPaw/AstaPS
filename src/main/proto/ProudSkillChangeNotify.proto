@@ -2,9 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 20578
 message ProudSkillChangeNotify {
-  repeated uint32 proud_skill_list = 9;
-  uint32 skill_depot_id = 14;
-  uint32 entity_id = 2;
+  repeated uint32 proud_skill_list = 3;
   uint64 avatar_guid = 5;
+  uint32 skill_depot_id = 14;
+  uint32 entity_id = 15;
 }

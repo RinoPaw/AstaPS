@@ -31,58 +31,58 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.LockedPersonallineData.LockReason lock_reason = 11;</code>
+     * <code>.LockedPersonallineData.LockReason lock_reason = 3;</code>
      * @return The enum numeric value on the wire for lockReason.
      */
     int getLockReasonValue();
     /**
-     * <code>.LockedPersonallineData.LockReason lock_reason = 11;</code>
+     * <code>.LockedPersonallineData.LockReason lock_reason = 3;</code>
      * @return The lockReason.
      */
     emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.LockReason getLockReason();
 
     /**
-     * <code>uint32 personal_line_id = 12;</code>
+     * <code>uint32 personal_line_id = 10;</code>
      * @return The personalLineId.
      */
     int getPersonalLineId();
 
     /**
-     * <code>uint32 chapter_id = 1;</code>
+     * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
+     * @return Whether the questParam field is set.
+     */
+    boolean hasQuestParam();
+    /**
+     * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
+     * @return The questParam.
+     */
+    emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam getQuestParam();
+    /**
+     * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
+     */
+    emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParamOrBuilder getQuestParamOrBuilder();
+
+    /**
+     * <code>uint32 chapter_id = 13;</code>
      * @return Whether the chapterId field is set.
      */
     boolean hasChapterId();
     /**
-     * <code>uint32 chapter_id = 1;</code>
+     * <code>uint32 chapter_id = 13;</code>
      * @return The chapterId.
      */
     int getChapterId();
 
     /**
-     * <code>uint32 level = 3;</code>
+     * <code>uint32 level = 15;</code>
      * @return Whether the level field is set.
      */
     boolean hasLevel();
     /**
-     * <code>uint32 level = 3;</code>
+     * <code>uint32 level = 15;</code>
      * @return The level.
      */
     int getLevel();
-
-    /**
-     * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
-     * @return Whether the questParam field is set.
-     */
-    boolean hasQuestParam();
-    /**
-     * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
-     * @return The questParam.
-     */
-    emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam getQuestParam();
-    /**
-     * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
-     */
-    emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParamOrBuilder getQuestParamOrBuilder();
 
     emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.ParamCase getParamCase();
   }
@@ -251,13 +251,13 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         com.google.protobuf.MessageOrBuilder {
 
       /**
-       * <code>uint32 chapter_id = 1;</code>
+       * <code>uint32 chapter_id = 2;</code>
        * @return The chapterId.
        */
       int getChapterId();
 
       /**
-       * <code>uint32 quest_id = 9;</code>
+       * <code>uint32 quest_id = 8;</code>
        * @return The questId.
        */
       int getQuestId();
@@ -304,10 +304,10 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
                 emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.class, emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.Builder.class);
       }
 
-      public static final int CHAPTER_ID_FIELD_NUMBER = 1;
+      public static final int CHAPTER_ID_FIELD_NUMBER = 2;
       private int chapterId_ = 0;
       /**
-       * <code>uint32 chapter_id = 1;</code>
+       * <code>uint32 chapter_id = 2;</code>
        * @return The chapterId.
        */
       @java.lang.Override
@@ -315,10 +315,10 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         return chapterId_;
       }
 
-      public static final int QUEST_ID_FIELD_NUMBER = 9;
+      public static final int QUEST_ID_FIELD_NUMBER = 8;
       private int questId_ = 0;
       /**
-       * <code>uint32 quest_id = 9;</code>
+       * <code>uint32 quest_id = 8;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -341,10 +341,10 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
       public void writeTo(com.google.protobuf.CodedOutputStream output)
                           throws java.io.IOException {
         if (chapterId_ != 0) {
-          output.writeUInt32(1, chapterId_);
+          output.writeUInt32(2, chapterId_);
         }
         if (questId_ != 0) {
-          output.writeUInt32(9, questId_);
+          output.writeUInt32(8, questId_);
         }
         getUnknownFields().writeTo(output);
       }
@@ -352,11 +352,11 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         int size = 0;
         if (chapterId_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(1, chapterId_);
+            .computeUInt32Size(2, chapterId_);
         }
         if (questId_ != 0) {
           size += com.google.protobuf.CodedOutputStream
-            .computeUInt32Size(9, questId_);
+            .computeUInt32Size(8, questId_);
         }
         return size;
       }
@@ -617,16 +617,16 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
                 case 0:
                   done = true;
                   break;
-                case 8: {
+                case 16: {
                   chapterId_ = input.readUInt32();
                   bitField0_ |= 0x00000001;
                   break;
-                } // case 8
-                case 72: {
+                } // case 16
+                case 64: {
                   questId_ = input.readUInt32();
                   bitField0_ |= 0x00000002;
                   break;
-                } // case 72
+                } // case 64
                 default: {
                   if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                     done = true; // was an endgroup tag
@@ -646,7 +646,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
 
         private int chapterId_ ;
         /**
-         * <code>uint32 chapter_id = 1;</code>
+         * <code>uint32 chapter_id = 2;</code>
          * @return The chapterId.
          */
         @java.lang.Override
@@ -654,7 +654,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           return chapterId_;
         }
         /**
-         * <code>uint32 chapter_id = 1;</code>
+         * <code>uint32 chapter_id = 2;</code>
          * @param value The chapterId to set.
          * @return This builder for chaining.
          */
@@ -666,7 +666,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           return this;
         }
         /**
-         * <code>uint32 chapter_id = 1;</code>
+         * <code>uint32 chapter_id = 2;</code>
          * @return This builder for chaining.
          */
         public Builder clearChapterId() {
@@ -678,7 +678,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
 
         private int questId_ ;
         /**
-         * <code>uint32 quest_id = 9;</code>
+         * <code>uint32 quest_id = 8;</code>
          * @return The questId.
          */
         @java.lang.Override
@@ -686,7 +686,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           return questId_;
         }
         /**
-         * <code>uint32 quest_id = 9;</code>
+         * <code>uint32 quest_id = 8;</code>
          * @param value The questId to set.
          * @return This builder for chaining.
          */
@@ -698,7 +698,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           return this;
         }
         /**
-         * <code>uint32 quest_id = 9;</code>
+         * <code>uint32 quest_id = 8;</code>
          * @return This builder for chaining.
          */
         public Builder clearQuestId() {
@@ -765,9 +765,9 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
     public enum ParamCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      CHAPTER_ID(1),
-      LEVEL(3),
-      QUEST_PARAM(10),
+      QUEST_PARAM(5),
+      CHAPTER_ID(13),
+      LEVEL(15),
       PARAM_NOT_SET(0);
       private final int value;
       private ParamCase(int value) {
@@ -785,9 +785,9 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
 
       public static ParamCase forNumber(int value) {
         switch (value) {
-          case 1: return CHAPTER_ID;
-          case 3: return LEVEL;
-          case 10: return QUEST_PARAM;
+          case 5: return QUEST_PARAM;
+          case 13: return CHAPTER_ID;
+          case 15: return LEVEL;
           case 0: return PARAM_NOT_SET;
           default: return null;
         }
@@ -803,17 +803,17 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           paramCase_);
     }
 
-    public static final int LOCK_REASON_FIELD_NUMBER = 11;
+    public static final int LOCK_REASON_FIELD_NUMBER = 3;
     private int lockReason_ = 0;
     /**
-     * <code>.LockedPersonallineData.LockReason lock_reason = 11;</code>
+     * <code>.LockedPersonallineData.LockReason lock_reason = 3;</code>
      * @return The enum numeric value on the wire for lockReason.
      */
     @java.lang.Override public int getLockReasonValue() {
       return lockReason_;
     }
     /**
-     * <code>.LockedPersonallineData.LockReason lock_reason = 11;</code>
+     * <code>.LockedPersonallineData.LockReason lock_reason = 3;</code>
      * @return The lockReason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.LockReason getLockReason() {
@@ -821,10 +821,10 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
       return result == null ? emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.LockReason.UNRECOGNIZED : result;
     }
 
-    public static final int PERSONAL_LINE_ID_FIELD_NUMBER = 12;
+    public static final int PERSONAL_LINE_ID_FIELD_NUMBER = 10;
     private int personalLineId_ = 0;
     /**
-     * <code>uint32 personal_line_id = 12;</code>
+     * <code>uint32 personal_line_id = 10;</code>
      * @return The personalLineId.
      */
     @java.lang.Override
@@ -832,77 +832,77 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
       return personalLineId_;
     }
 
-    public static final int CHAPTER_ID_FIELD_NUMBER = 1;
+    public static final int QUEST_PARAM_FIELD_NUMBER = 5;
     /**
-     * <code>uint32 chapter_id = 1;</code>
-     * @return Whether the chapterId field is set.
-     */
-    @java.lang.Override
-    public boolean hasChapterId() {
-      return paramCase_ == 1;
-    }
-    /**
-     * <code>uint32 chapter_id = 1;</code>
-     * @return The chapterId.
-     */
-    @java.lang.Override
-    public int getChapterId() {
-      if (paramCase_ == 1) {
-        return (java.lang.Integer) param_;
-      }
-      return 0;
-    }
-
-    public static final int LEVEL_FIELD_NUMBER = 3;
-    /**
-     * <code>uint32 level = 3;</code>
-     * @return Whether the level field is set.
-     */
-    @java.lang.Override
-    public boolean hasLevel() {
-      return paramCase_ == 3;
-    }
-    /**
-     * <code>uint32 level = 3;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      if (paramCase_ == 3) {
-        return (java.lang.Integer) param_;
-      }
-      return 0;
-    }
-
-    public static final int QUEST_PARAM_FIELD_NUMBER = 10;
-    /**
-     * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+     * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
      * @return Whether the questParam field is set.
      */
     @java.lang.Override
     public boolean hasQuestParam() {
-      return paramCase_ == 10;
+      return paramCase_ == 5;
     }
     /**
-     * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+     * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
      * @return The questParam.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam getQuestParam() {
-      if (paramCase_ == 10) {
+      if (paramCase_ == 5) {
          return (emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam) param_;
       }
       return emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.getDefaultInstance();
     }
     /**
-     * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+     * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParamOrBuilder getQuestParamOrBuilder() {
-      if (paramCase_ == 10) {
+      if (paramCase_ == 5) {
          return (emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam) param_;
       }
       return emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.getDefaultInstance();
+    }
+
+    public static final int CHAPTER_ID_FIELD_NUMBER = 13;
+    /**
+     * <code>uint32 chapter_id = 13;</code>
+     * @return Whether the chapterId field is set.
+     */
+    @java.lang.Override
+    public boolean hasChapterId() {
+      return paramCase_ == 13;
+    }
+    /**
+     * <code>uint32 chapter_id = 13;</code>
+     * @return The chapterId.
+     */
+    @java.lang.Override
+    public int getChapterId() {
+      if (paramCase_ == 13) {
+        return (java.lang.Integer) param_;
+      }
+      return 0;
+    }
+
+    public static final int LEVEL_FIELD_NUMBER = 15;
+    /**
+     * <code>uint32 level = 15;</code>
+     * @return Whether the level field is set.
+     */
+    @java.lang.Override
+    public boolean hasLevel() {
+      return paramCase_ == 15;
+    }
+    /**
+     * <code>uint32 level = 15;</code>
+     * @return The level.
+     */
+    @java.lang.Override
+    public int getLevel() {
+      if (paramCase_ == 15) {
+        return (java.lang.Integer) param_;
+      }
+      return 0;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -919,48 +919,48 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (paramCase_ == 1) {
-        output.writeUInt32(
-            1, (int)((java.lang.Integer) param_));
-      }
-      if (paramCase_ == 3) {
-        output.writeUInt32(
-            3, (int)((java.lang.Integer) param_));
-      }
-      if (paramCase_ == 10) {
-        output.writeMessage(10, (emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam) param_);
-      }
       if (lockReason_ != emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.LockReason.LockReason_LEVEL.getNumber()) {
-        output.writeEnum(11, lockReason_);
+        output.writeEnum(3, lockReason_);
+      }
+      if (paramCase_ == 5) {
+        output.writeMessage(5, (emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam) param_);
       }
       if (personalLineId_ != 0) {
-        output.writeUInt32(12, personalLineId_);
+        output.writeUInt32(10, personalLineId_);
+      }
+      if (paramCase_ == 13) {
+        output.writeUInt32(
+            13, (int)((java.lang.Integer) param_));
+      }
+      if (paramCase_ == 15) {
+        output.writeUInt32(
+            15, (int)((java.lang.Integer) param_));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (paramCase_ == 1) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(
-              1, (int)((java.lang.Integer) param_));
-      }
-      if (paramCase_ == 3) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(
-              3, (int)((java.lang.Integer) param_));
-      }
-      if (paramCase_ == 10) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, (emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam) param_);
-      }
       if (lockReason_ != emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.LockReason.LockReason_LEVEL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, lockReason_);
+          .computeEnumSize(3, lockReason_);
+      }
+      if (paramCase_ == 5) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, (emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam) param_);
       }
       if (personalLineId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, personalLineId_);
+          .computeUInt32Size(10, personalLineId_);
+      }
+      if (paramCase_ == 13) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(
+              13, (int)((java.lang.Integer) param_));
+      }
+      if (paramCase_ == 15) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(
+              15, (int)((java.lang.Integer) param_));
       }
       return size;
     }
@@ -991,17 +991,17 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           != other.getPersonalLineId()) return false;
       if (!getParamCase().equals(other.getParamCase())) return false;
       switch (paramCase_) {
-        case 1:
+        case 5:
+          if (!getQuestParam()
+              .equals(other.getQuestParam())) return false;
+          break;
+        case 13:
           if (getChapterId()
               != other.getChapterId()) return false;
           break;
-        case 3:
+        case 15:
           if (getLevel()
               != other.getLevel()) return false;
-          break;
-        case 10:
-          if (!getQuestParam()
-              .equals(other.getQuestParam())) return false;
           break;
         case 0:
         default:
@@ -1022,17 +1022,17 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
       hash = (37 * hash) + PERSONAL_LINE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPersonalLineId();
       switch (paramCase_) {
-        case 1:
+        case 5:
+          hash = (37 * hash) + QUEST_PARAM_FIELD_NUMBER;
+          hash = (53 * hash) + getQuestParam().hashCode();
+          break;
+        case 13:
           hash = (37 * hash) + CHAPTER_ID_FIELD_NUMBER;
           hash = (53 * hash) + getChapterId();
           break;
-        case 3:
+        case 15:
           hash = (37 * hash) + LEVEL_FIELD_NUMBER;
           hash = (53 * hash) + getLevel();
-          break;
-        case 10:
-          hash = (37 * hash) + QUEST_PARAM_FIELD_NUMBER;
-          hash = (53 * hash) + getQuestParam().hashCode();
           break;
         case 0:
         default:
@@ -1220,7 +1220,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
       private void buildPartialOneofs(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData result) {
         result.paramCase_ = paramCase_;
         result.param_ = this.param_;
-        if (paramCase_ == 10 &&
+        if (paramCase_ == 5 &&
             questParamBuilder_ != null) {
           result.param_ = questParamBuilder_.build();
         }
@@ -1245,16 +1245,16 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           setPersonalLineId(other.getPersonalLineId());
         }
         switch (other.getParamCase()) {
+          case QUEST_PARAM: {
+            mergeQuestParam(other.getQuestParam());
+            break;
+          }
           case CHAPTER_ID: {
             setChapterId(other.getChapterId());
             break;
           }
           case LEVEL: {
             setLevel(other.getLevel());
-            break;
-          }
-          case QUEST_PARAM: {
-            mergeQuestParam(other.getQuestParam());
             break;
           }
           case PARAM_NOT_SET: {
@@ -1285,33 +1285,33 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 8: {
-                param_ = input.readUInt32();
-                paramCase_ = 1;
-                break;
-              } // case 8
               case 24: {
-                param_ = input.readUInt32();
-                paramCase_ = 3;
-                break;
-              } // case 24
-              case 82: {
-                input.readMessage(
-                    internalGetQuestParamFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                paramCase_ = 10;
-                break;
-              } // case 82
-              case 88: {
                 lockReason_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
-              case 96: {
+              } // case 24
+              case 42: {
+                input.readMessage(
+                    internalGetQuestParamFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                paramCase_ = 5;
+                break;
+              } // case 42
+              case 80: {
                 personalLineId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 80
+              case 104: {
+                param_ = input.readUInt32();
+                paramCase_ = 13;
+                break;
+              } // case 104
+              case 120: {
+                param_ = input.readUInt32();
+                paramCase_ = 15;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1346,14 +1346,14 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
 
       private int lockReason_ = 0;
       /**
-       * <code>.LockedPersonallineData.LockReason lock_reason = 11;</code>
+       * <code>.LockedPersonallineData.LockReason lock_reason = 3;</code>
        * @return The enum numeric value on the wire for lockReason.
        */
       @java.lang.Override public int getLockReasonValue() {
         return lockReason_;
       }
       /**
-       * <code>.LockedPersonallineData.LockReason lock_reason = 11;</code>
+       * <code>.LockedPersonallineData.LockReason lock_reason = 3;</code>
        * @param value The enum numeric value on the wire for lockReason to set.
        * @return This builder for chaining.
        */
@@ -1364,7 +1364,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.LockedPersonallineData.LockReason lock_reason = 11;</code>
+       * <code>.LockedPersonallineData.LockReason lock_reason = 3;</code>
        * @return The lockReason.
        */
       @java.lang.Override
@@ -1373,7 +1373,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         return result == null ? emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData.LockReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.LockedPersonallineData.LockReason lock_reason = 11;</code>
+       * <code>.LockedPersonallineData.LockReason lock_reason = 3;</code>
        * @param value The lockReason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1386,7 +1386,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.LockedPersonallineData.LockReason lock_reason = 11;</code>
+       * <code>.LockedPersonallineData.LockReason lock_reason = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearLockReason() {
@@ -1398,7 +1398,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
 
       private int personalLineId_ ;
       /**
-       * <code>uint32 personal_line_id = 12;</code>
+       * <code>uint32 personal_line_id = 10;</code>
        * @return The personalLineId.
        */
       @java.lang.Override
@@ -1406,7 +1406,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         return personalLineId_;
       }
       /**
-       * <code>uint32 personal_line_id = 12;</code>
+       * <code>uint32 personal_line_id = 10;</code>
        * @param value The personalLineId to set.
        * @return This builder for chaining.
        */
@@ -1418,7 +1418,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 personal_line_id = 12;</code>
+       * <code>uint32 personal_line_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearPersonalLineId() {
@@ -1428,120 +1428,36 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         return this;
       }
 
-      /**
-       * <code>uint32 chapter_id = 1;</code>
-       * @return Whether the chapterId field is set.
-       */
-      public boolean hasChapterId() {
-        return paramCase_ == 1;
-      }
-      /**
-       * <code>uint32 chapter_id = 1;</code>
-       * @return The chapterId.
-       */
-      public int getChapterId() {
-        if (paramCase_ == 1) {
-          return (java.lang.Integer) param_;
-        }
-        return 0;
-      }
-      /**
-       * <code>uint32 chapter_id = 1;</code>
-       * @param value The chapterId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChapterId(int value) {
-
-        paramCase_ = 1;
-        param_ = value;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 chapter_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChapterId() {
-        if (paramCase_ == 1) {
-          paramCase_ = 0;
-          param_ = null;
-          onChanged();
-        }
-        return this;
-      }
-
-      /**
-       * <code>uint32 level = 3;</code>
-       * @return Whether the level field is set.
-       */
-      public boolean hasLevel() {
-        return paramCase_ == 3;
-      }
-      /**
-       * <code>uint32 level = 3;</code>
-       * @return The level.
-       */
-      public int getLevel() {
-        if (paramCase_ == 3) {
-          return (java.lang.Integer) param_;
-        }
-        return 0;
-      }
-      /**
-       * <code>uint32 level = 3;</code>
-       * @param value The level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevel(int value) {
-
-        paramCase_ = 3;
-        param_ = value;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevel() {
-        if (paramCase_ == 3) {
-          paramCase_ = 0;
-          param_ = null;
-          onChanged();
-        }
-        return this;
-      }
-
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam, emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.Builder, emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParamOrBuilder> questParamBuilder_;
       /**
-       * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+       * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
        * @return Whether the questParam field is set.
        */
       @java.lang.Override
       public boolean hasQuestParam() {
-        return paramCase_ == 10;
+        return paramCase_ == 5;
       }
       /**
-       * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+       * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
        * @return The questParam.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam getQuestParam() {
         if (questParamBuilder_ == null) {
-          if (paramCase_ == 10) {
+          if (paramCase_ == 5) {
             return (emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam) param_;
           }
           return emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.getDefaultInstance();
         } else {
-          if (paramCase_ == 10) {
+          if (paramCase_ == 5) {
             return questParamBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.getDefaultInstance();
         }
       }
       /**
-       * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+       * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
        */
       public Builder setQuestParam(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam value) {
         if (questParamBuilder_ == null) {
@@ -1551,11 +1467,11 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         } else {
           questParamBuilder_.setMessage(value);
         }
-        paramCase_ = 10;
+        paramCase_ = 5;
         return this;
       }
       /**
-       * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+       * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
        */
       public Builder setQuestParam(
           emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.Builder builderForValue) {
@@ -1565,15 +1481,15 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         } else {
           questParamBuilder_.setMessage(builderForValue.build());
         }
-        paramCase_ = 10;
+        paramCase_ = 5;
         return this;
       }
       /**
-       * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+       * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
        */
       public Builder mergeQuestParam(emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam value) {
         if (questParamBuilder_ == null) {
-          if (paramCase_ == 10 &&
+          if (paramCase_ == 5 &&
               param_ != emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.getDefaultInstance()) {
             param_ = emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.newBuilder((emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam) param_)
                 .mergeFrom(value).buildPartial();
@@ -1582,27 +1498,27 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
           }
           onChanged();
         } else {
-          if (paramCase_ == 10) {
+          if (paramCase_ == 5) {
             questParamBuilder_.mergeFrom(value);
           } else {
             questParamBuilder_.setMessage(value);
           }
         }
-        paramCase_ = 10;
+        paramCase_ = 5;
         return this;
       }
       /**
-       * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+       * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
        */
       public Builder clearQuestParam() {
         if (questParamBuilder_ == null) {
-          if (paramCase_ == 10) {
+          if (paramCase_ == 5) {
             paramCase_ = 0;
             param_ = null;
             onChanged();
           }
         } else {
-          if (paramCase_ == 10) {
+          if (paramCase_ == 5) {
             paramCase_ = 0;
             param_ = null;
           }
@@ -1611,33 +1527,33 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+       * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
        */
       public emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.Builder getQuestParamBuilder() {
         return internalGetQuestParamFieldBuilder().getBuilder();
       }
       /**
-       * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+       * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParamOrBuilder getQuestParamOrBuilder() {
-        if ((paramCase_ == 10) && (questParamBuilder_ != null)) {
+        if ((paramCase_ == 5) && (questParamBuilder_ != null)) {
           return questParamBuilder_.getMessageOrBuilder();
         } else {
-          if (paramCase_ == 10) {
+          if (paramCase_ == 5) {
             return (emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam) param_;
           }
           return emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.getDefaultInstance();
         }
       }
       /**
-       * <code>.LockedPersonallineData._QuestParam quest_param = 10;</code>
+       * <code>.LockedPersonallineData._QuestParam quest_param = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam, emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.Builder, emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParamOrBuilder> 
           internalGetQuestParamFieldBuilder() {
         if (questParamBuilder_ == null) {
-          if (!(paramCase_ == 10)) {
+          if (!(paramCase_ == 5)) {
             param_ = emu.grasscutter.net.proto.LockedPersonallineDataOuterClass.LockedPersonallineData._QuestParam.getDefaultInstance();
           }
           questParamBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1647,9 +1563,93 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
                   isClean());
           param_ = null;
         }
-        paramCase_ = 10;
+        paramCase_ = 5;
         onChanged();
         return questParamBuilder_;
+      }
+
+      /**
+       * <code>uint32 chapter_id = 13;</code>
+       * @return Whether the chapterId field is set.
+       */
+      public boolean hasChapterId() {
+        return paramCase_ == 13;
+      }
+      /**
+       * <code>uint32 chapter_id = 13;</code>
+       * @return The chapterId.
+       */
+      public int getChapterId() {
+        if (paramCase_ == 13) {
+          return (java.lang.Integer) param_;
+        }
+        return 0;
+      }
+      /**
+       * <code>uint32 chapter_id = 13;</code>
+       * @param value The chapterId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChapterId(int value) {
+
+        paramCase_ = 13;
+        param_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 chapter_id = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChapterId() {
+        if (paramCase_ == 13) {
+          paramCase_ = 0;
+          param_ = null;
+          onChanged();
+        }
+        return this;
+      }
+
+      /**
+       * <code>uint32 level = 15;</code>
+       * @return Whether the level field is set.
+       */
+      public boolean hasLevel() {
+        return paramCase_ == 15;
+      }
+      /**
+       * <code>uint32 level = 15;</code>
+       * @return The level.
+       */
+      public int getLevel() {
+        if (paramCase_ == 15) {
+          return (java.lang.Integer) param_;
+        }
+        return 0;
+      }
+      /**
+       * <code>uint32 level = 15;</code>
+       * @param value The level to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevel(int value) {
+
+        paramCase_ = 15;
+        param_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevel() {
+        if (paramCase_ == 15) {
+          paramCase_ = 0;
+          param_ = null;
+          onChanged();
+        }
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:LockedPersonallineData)
@@ -1723,13 +1723,13 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034LockedPersonallineData.proto\"\306\002\n\026Locke" +
-      "dPersonallineData\0227\n\013lock_reason\030\013 \001(\0162\"" +
+      "dPersonallineData\0227\n\013lock_reason\030\003 \001(\0162\"" +
       ".LockedPersonallineData.LockReason\022\030\n\020pe" +
-      "rsonal_line_id\030\014 \001(\r\022\024\n\nchapter_id\030\001 \001(\r" +
-      "H\000\022\017\n\005level\030\003 \001(\rH\000\022:\n\013quest_param\030\n \001(\013" +
-      "2#.LockedPersonallineData._QuestParamH\000\032" +
-      "3\n\013_QuestParam\022\022\n\nchapter_id\030\001 \001(\r\022\020\n\010qu" +
-      "est_id\030\t \001(\r\"8\n\nLockReason\022\024\n\020LockReason" +
+      "rsonal_line_id\030\n \001(\r\022:\n\013quest_param\030\005 \001(" +
+      "\0132#.LockedPersonallineData._QuestParamH\000" +
+      "\022\024\n\nchapter_id\030\r \001(\rH\000\022\017\n\005level\030\017 \001(\rH\000\032" +
+      "3\n\013_QuestParam\022\022\n\nchapter_id\030\002 \001(\r\022\020\n\010qu" +
+      "est_id\030\010 \001(\r\"8\n\nLockReason\022\024\n\020LockReason" +
       "_LEVEL\020\000\022\024\n\020LockReason_QUEST\020\001B\007\n\005paramB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
@@ -1742,7 +1742,7 @@ public final class LockedPersonallineDataOuterClass extends com.google.protobuf.
     internal_static_LockedPersonallineData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LockedPersonallineData_descriptor,
-        new java.lang.String[] { "LockReason", "PersonalLineId", "ChapterId", "Level", "QuestParam", "Param", });
+        new java.lang.String[] { "LockReason", "PersonalLineId", "QuestParam", "ChapterId", "Level", "Param", });
     internal_static_LockedPersonallineData__QuestParam_descriptor =
       internal_static_LockedPersonallineData_descriptor.getNestedType(0);
     internal_static_LockedPersonallineData__QuestParam_fieldAccessorTable = new

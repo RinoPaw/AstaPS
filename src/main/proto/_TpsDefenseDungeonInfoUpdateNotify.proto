@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TpsDefenseTrapInfo.proto";
+
+// CmdId: 6315
+message _TpsDefenseDungeonInfoUpdateNotify {
+  repeated _TpsDefenseTrapInfo _trap_list = 1;
+  repeated uint32 _trap_id_list = 3;
+}

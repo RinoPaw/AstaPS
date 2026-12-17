@@ -31,21 +31,6 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-     * @return Whether the carveInfo field is set.
-     */
-    boolean hasCarveInfo();
-    /**
-     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-     * @return The carveInfo.
-     */
-    emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo getCarveInfo();
-    /**
-     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-     */
-    emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder getCarveInfoOrBuilder();
-
-    /**
      * <code>.GravenInnocencePhotoInfo photo_info = 1;</code>
      * @return Whether the photoInfo field is set.
      */
@@ -89,6 +74,21 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
      * <code>.GravenInnocenceRaceInfo race_info = 3;</code>
      */
     emu.grasscutter.net.proto.GravenInnocenceRaceInfoOuterClass.GravenInnocenceRaceInfoOrBuilder getRaceInfoOrBuilder();
+
+    /**
+     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+     * @return Whether the carveInfo field is set.
+     */
+    boolean hasCarveInfo();
+    /**
+     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+     * @return The carveInfo.
+     */
+    emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo getCarveInfo();
+    /**
+     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+     */
+    emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder getCarveInfoOrBuilder();
 
     /**
      * <code>bool is_content_closed = 5;</code>
@@ -139,32 +139,6 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
     }
 
     private int bitField0_;
-    public static final int CARVE_INFO_FIELD_NUMBER = 4;
-    private emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo carveInfo_;
-    /**
-     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-     * @return Whether the carveInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasCarveInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-     * @return The carveInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo getCarveInfo() {
-      return carveInfo_ == null ? emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance() : carveInfo_;
-    }
-    /**
-     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder getCarveInfoOrBuilder() {
-      return carveInfo_ == null ? emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance() : carveInfo_;
-    }
-
     public static final int PHOTO_INFO_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.GravenInnocencePhotoInfoOuterClass.GravenInnocencePhotoInfo photoInfo_;
     /**
@@ -173,7 +147,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
      */
     @java.lang.Override
     public boolean hasPhotoInfo() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <code>.GravenInnocencePhotoInfo photo_info = 1;</code>
@@ -199,7 +173,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
      */
     @java.lang.Override
     public boolean hasCampInfo() {
-      return ((bitField0_ & 0x00000004) != 0);
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <code>.GravenInnocenceCampInfo camp_info = 2;</code>
@@ -225,7 +199,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
      */
     @java.lang.Override
     public boolean hasRaceInfo() {
-      return ((bitField0_ & 0x00000008) != 0);
+      return ((bitField0_ & 0x00000004) != 0);
     }
     /**
      * <code>.GravenInnocenceRaceInfo race_info = 3;</code>
@@ -241,6 +215,32 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
     @java.lang.Override
     public emu.grasscutter.net.proto.GravenInnocenceRaceInfoOuterClass.GravenInnocenceRaceInfoOrBuilder getRaceInfoOrBuilder() {
       return raceInfo_ == null ? emu.grasscutter.net.proto.GravenInnocenceRaceInfoOuterClass.GravenInnocenceRaceInfo.getDefaultInstance() : raceInfo_;
+    }
+
+    public static final int CARVE_INFO_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo carveInfo_;
+    /**
+     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+     * @return Whether the carveInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasCarveInfo() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+     * @return The carveInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo getCarveInfo() {
+      return carveInfo_ == null ? emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance() : carveInfo_;
+    }
+    /**
+     * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder getCarveInfoOrBuilder() {
+      return carveInfo_ == null ? emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance() : carveInfo_;
     }
 
     public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 5;
@@ -268,16 +268,16 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(1, getPhotoInfo());
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(2, getCampInfo());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(3, getRaceInfo());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         output.writeMessage(4, getCarveInfo());
       }
       if (isContentClosed_ != false) {
@@ -287,19 +287,19 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getPhotoInfo());
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getCampInfo());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getRaceInfo());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getCarveInfo());
       }
@@ -331,11 +331,6 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.GravenInnocenceDetailInfoOuterClass.GravenInnocenceDetailInfo other = (emu.grasscutter.net.proto.GravenInnocenceDetailInfoOuterClass.GravenInnocenceDetailInfo) obj;
 
-      if (hasCarveInfo() != other.hasCarveInfo()) return false;
-      if (hasCarveInfo()) {
-        if (!getCarveInfo()
-            .equals(other.getCarveInfo())) return false;
-      }
       if (hasPhotoInfo() != other.hasPhotoInfo()) return false;
       if (hasPhotoInfo()) {
         if (!getPhotoInfo()
@@ -351,6 +346,11 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         if (!getRaceInfo()
             .equals(other.getRaceInfo())) return false;
       }
+      if (hasCarveInfo() != other.hasCarveInfo()) return false;
+      if (hasCarveInfo()) {
+        if (!getCarveInfo()
+            .equals(other.getCarveInfo())) return false;
+      }
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -364,10 +364,6 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasCarveInfo()) {
-        hash = (37 * hash) + CARVE_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getCarveInfo().hashCode();
-      }
       if (hasPhotoInfo()) {
         hash = (37 * hash) + PHOTO_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getPhotoInfo().hashCode();
@@ -379,6 +375,10 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
       if (hasRaceInfo()) {
         hash = (37 * hash) + RACE_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getRaceInfo().hashCode();
+      }
+      if (hasCarveInfo()) {
+        hash = (37 * hash) + CARVE_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCarveInfo().hashCode();
       }
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
@@ -513,21 +513,16 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetCarveInfoFieldBuilder();
           internalGetPhotoInfoFieldBuilder();
           internalGetCampInfoFieldBuilder();
           internalGetRaceInfoFieldBuilder();
+          internalGetCarveInfoFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        carveInfo_ = null;
-        if (carveInfoBuilder_ != null) {
-          carveInfoBuilder_.dispose();
-          carveInfoBuilder_ = null;
-        }
         photoInfo_ = null;
         if (photoInfoBuilder_ != null) {
           photoInfoBuilder_.dispose();
@@ -542,6 +537,11 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         if (raceInfoBuilder_ != null) {
           raceInfoBuilder_.dispose();
           raceInfoBuilder_ = null;
+        }
+        carveInfo_ = null;
+        if (carveInfoBuilder_ != null) {
+          carveInfoBuilder_.dispose();
+          carveInfoBuilder_ = null;
         }
         isContentClosed_ = false;
         return this;
@@ -579,27 +579,27 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.carveInfo_ = carveInfoBuilder_ == null
-              ? carveInfo_
-              : carveInfoBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.photoInfo_ = photoInfoBuilder_ == null
               ? photoInfo_
               : photoInfoBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.campInfo_ = campInfoBuilder_ == null
               ? campInfo_
               : campInfoBuilder_.build();
-          to_bitField0_ |= 0x00000004;
+          to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.raceInfo_ = raceInfoBuilder_ == null
               ? raceInfo_
               : raceInfoBuilder_.build();
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.carveInfo_ = carveInfoBuilder_ == null
+              ? carveInfo_
+              : carveInfoBuilder_.build();
           to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
@@ -620,9 +620,6 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GravenInnocenceDetailInfoOuterClass.GravenInnocenceDetailInfo other) {
         if (other == emu.grasscutter.net.proto.GravenInnocenceDetailInfoOuterClass.GravenInnocenceDetailInfo.getDefaultInstance()) return this;
-        if (other.hasCarveInfo()) {
-          mergeCarveInfo(other.getCarveInfo());
-        }
         if (other.hasPhotoInfo()) {
           mergePhotoInfo(other.getPhotoInfo());
         }
@@ -631,6 +628,9 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         }
         if (other.hasRaceInfo()) {
           mergeRaceInfo(other.getRaceInfo());
+        }
+        if (other.hasCarveInfo()) {
+          mergeCarveInfo(other.getCarveInfo());
         }
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
@@ -663,28 +663,28 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
                 input.readMessage(
                     internalGetPhotoInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
                 input.readMessage(
                     internalGetCampInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
                 input.readMessage(
                     internalGetRaceInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
                 input.readMessage(
                     internalGetCarveInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 40: {
@@ -709,125 +709,6 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo carveInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder> carveInfoBuilder_;
-      /**
-       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-       * @return Whether the carveInfo field is set.
-       */
-      public boolean hasCarveInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-       * @return The carveInfo.
-       */
-      public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo getCarveInfo() {
-        if (carveInfoBuilder_ == null) {
-          return carveInfo_ == null ? emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance() : carveInfo_;
-        } else {
-          return carveInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-       */
-      public Builder setCarveInfo(emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo value) {
-        if (carveInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          carveInfo_ = value;
-        } else {
-          carveInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-       */
-      public Builder setCarveInfo(
-          emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder builderForValue) {
-        if (carveInfoBuilder_ == null) {
-          carveInfo_ = builderForValue.build();
-        } else {
-          carveInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-       */
-      public Builder mergeCarveInfo(emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo value) {
-        if (carveInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            carveInfo_ != null &&
-            carveInfo_ != emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance()) {
-            getCarveInfoBuilder().mergeFrom(value);
-          } else {
-            carveInfo_ = value;
-          }
-        } else {
-          carveInfoBuilder_.mergeFrom(value);
-        }
-        if (carveInfo_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-       */
-      public Builder clearCarveInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        carveInfo_ = null;
-        if (carveInfoBuilder_ != null) {
-          carveInfoBuilder_.dispose();
-          carveInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-       */
-      public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder getCarveInfoBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetCarveInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-       */
-      public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder getCarveInfoOrBuilder() {
-        if (carveInfoBuilder_ != null) {
-          return carveInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return carveInfo_ == null ?
-              emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance() : carveInfo_;
-        }
-      }
-      /**
-       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder> 
-          internalGetCarveInfoFieldBuilder() {
-        if (carveInfoBuilder_ == null) {
-          carveInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder>(
-                  getCarveInfo(),
-                  getParentForChildren(),
-                  isClean());
-          carveInfo_ = null;
-        }
-        return carveInfoBuilder_;
-      }
-
       private emu.grasscutter.net.proto.GravenInnocencePhotoInfoOuterClass.GravenInnocencePhotoInfo photoInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GravenInnocencePhotoInfoOuterClass.GravenInnocencePhotoInfo, emu.grasscutter.net.proto.GravenInnocencePhotoInfoOuterClass.GravenInnocencePhotoInfo.Builder, emu.grasscutter.net.proto.GravenInnocencePhotoInfoOuterClass.GravenInnocencePhotoInfoOrBuilder> photoInfoBuilder_;
@@ -836,7 +717,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        * @return Whether the photoInfo field is set.
        */
       public boolean hasPhotoInfo() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
        * <code>.GravenInnocencePhotoInfo photo_info = 1;</code>
@@ -859,7 +740,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         } else {
           photoInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -873,7 +754,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         } else {
           photoInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -882,7 +763,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        */
       public Builder mergePhotoInfo(emu.grasscutter.net.proto.GravenInnocencePhotoInfoOuterClass.GravenInnocencePhotoInfo value) {
         if (photoInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             photoInfo_ != null &&
             photoInfo_ != emu.grasscutter.net.proto.GravenInnocencePhotoInfoOuterClass.GravenInnocencePhotoInfo.getDefaultInstance()) {
             getPhotoInfoBuilder().mergeFrom(value);
@@ -893,7 +774,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
           photoInfoBuilder_.mergeFrom(value);
         }
         if (photoInfo_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
@@ -902,7 +783,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        * <code>.GravenInnocencePhotoInfo photo_info = 1;</code>
        */
       public Builder clearPhotoInfo() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         photoInfo_ = null;
         if (photoInfoBuilder_ != null) {
           photoInfoBuilder_.dispose();
@@ -915,7 +796,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        * <code>.GravenInnocencePhotoInfo photo_info = 1;</code>
        */
       public emu.grasscutter.net.proto.GravenInnocencePhotoInfoOuterClass.GravenInnocencePhotoInfo.Builder getPhotoInfoBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetPhotoInfoFieldBuilder().getBuilder();
       }
@@ -955,7 +836,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        * @return Whether the campInfo field is set.
        */
       public boolean hasCampInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.GravenInnocenceCampInfo camp_info = 2;</code>
@@ -978,7 +859,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         } else {
           campInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -992,7 +873,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         } else {
           campInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1001,7 +882,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        */
       public Builder mergeCampInfo(emu.grasscutter.net.proto.GravenInnocenceCampInfoOuterClass.GravenInnocenceCampInfo value) {
         if (campInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             campInfo_ != null &&
             campInfo_ != emu.grasscutter.net.proto.GravenInnocenceCampInfoOuterClass.GravenInnocenceCampInfo.getDefaultInstance()) {
             getCampInfoBuilder().mergeFrom(value);
@@ -1012,7 +893,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
           campInfoBuilder_.mergeFrom(value);
         }
         if (campInfo_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -1021,7 +902,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        * <code>.GravenInnocenceCampInfo camp_info = 2;</code>
        */
       public Builder clearCampInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         campInfo_ = null;
         if (campInfoBuilder_ != null) {
           campInfoBuilder_.dispose();
@@ -1034,7 +915,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        * <code>.GravenInnocenceCampInfo camp_info = 2;</code>
        */
       public emu.grasscutter.net.proto.GravenInnocenceCampInfoOuterClass.GravenInnocenceCampInfo.Builder getCampInfoBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetCampInfoFieldBuilder().getBuilder();
       }
@@ -1074,7 +955,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        * @return Whether the raceInfo field is set.
        */
       public boolean hasRaceInfo() {
-        return ((bitField0_ & 0x00000008) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.GravenInnocenceRaceInfo race_info = 3;</code>
@@ -1097,7 +978,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         } else {
           raceInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1111,7 +992,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
         } else {
           raceInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1120,7 +1001,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        */
       public Builder mergeRaceInfo(emu.grasscutter.net.proto.GravenInnocenceRaceInfoOuterClass.GravenInnocenceRaceInfo value) {
         if (raceInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             raceInfo_ != null &&
             raceInfo_ != emu.grasscutter.net.proto.GravenInnocenceRaceInfoOuterClass.GravenInnocenceRaceInfo.getDefaultInstance()) {
             getRaceInfoBuilder().mergeFrom(value);
@@ -1131,7 +1012,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
           raceInfoBuilder_.mergeFrom(value);
         }
         if (raceInfo_ != null) {
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -1140,7 +1021,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        * <code>.GravenInnocenceRaceInfo race_info = 3;</code>
        */
       public Builder clearRaceInfo() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         raceInfo_ = null;
         if (raceInfoBuilder_ != null) {
           raceInfoBuilder_.dispose();
@@ -1153,7 +1034,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
        * <code>.GravenInnocenceRaceInfo race_info = 3;</code>
        */
       public emu.grasscutter.net.proto.GravenInnocenceRaceInfoOuterClass.GravenInnocenceRaceInfo.Builder getRaceInfoBuilder() {
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetRaceInfoFieldBuilder().getBuilder();
       }
@@ -1183,6 +1064,125 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
           raceInfo_ = null;
         }
         return raceInfoBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo carveInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder> carveInfoBuilder_;
+      /**
+       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+       * @return Whether the carveInfo field is set.
+       */
+      public boolean hasCarveInfo() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+       * @return The carveInfo.
+       */
+      public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo getCarveInfo() {
+        if (carveInfoBuilder_ == null) {
+          return carveInfo_ == null ? emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance() : carveInfo_;
+        } else {
+          return carveInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+       */
+      public Builder setCarveInfo(emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo value) {
+        if (carveInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          carveInfo_ = value;
+        } else {
+          carveInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+       */
+      public Builder setCarveInfo(
+          emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder builderForValue) {
+        if (carveInfoBuilder_ == null) {
+          carveInfo_ = builderForValue.build();
+        } else {
+          carveInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+       */
+      public Builder mergeCarveInfo(emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo value) {
+        if (carveInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            carveInfo_ != null &&
+            carveInfo_ != emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance()) {
+            getCarveInfoBuilder().mergeFrom(value);
+          } else {
+            carveInfo_ = value;
+          }
+        } else {
+          carveInfoBuilder_.mergeFrom(value);
+        }
+        if (carveInfo_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+       */
+      public Builder clearCarveInfo() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        carveInfo_ = null;
+        if (carveInfoBuilder_ != null) {
+          carveInfoBuilder_.dispose();
+          carveInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+       */
+      public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder getCarveInfoBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetCarveInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+       */
+      public emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder getCarveInfoOrBuilder() {
+        if (carveInfoBuilder_ != null) {
+          return carveInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return carveInfo_ == null ?
+              emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance() : carveInfo_;
+        }
+      }
+      /**
+       * <code>.GravenInnocenceCarveInfo carve_info = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder> 
+          internalGetCarveInfoFieldBuilder() {
+        if (carveInfoBuilder_ == null) {
+          carveInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfoOrBuilder>(
+                  getCarveInfo(),
+                  getParentForChildren(),
+                  isClean());
+          carveInfo_ = null;
+        }
+        return carveInfoBuilder_;
       }
 
       private boolean isContentClosed_ ;
@@ -1286,12 +1286,12 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
       "nInnocenceCampInfo.proto\032\036GravenInnocenc" +
       "eCarveInfo.proto\032\036GravenInnocencePhotoIn" +
       "fo.proto\032\035GravenInnocenceRaceInfo.proto\"" +
-      "\356\001\n\031GravenInnocenceDetailInfo\022-\n\ncarve_i" +
-      "nfo\030\004 \001(\0132\031.GravenInnocenceCarveInfo\022-\n\n" +
-      "photo_info\030\001 \001(\0132\031.GravenInnocencePhotoI" +
-      "nfo\022+\n\tcamp_info\030\002 \001(\0132\030.GravenInnocence" +
-      "CampInfo\022+\n\trace_info\030\003 \001(\0132\030.GravenInno" +
-      "cenceRaceInfo\022\031\n\021is_content_closed\030\005 \001(\010" +
+      "\356\001\n\031GravenInnocenceDetailInfo\022-\n\nphoto_i" +
+      "nfo\030\001 \001(\0132\031.GravenInnocencePhotoInfo\022+\n\t" +
+      "camp_info\030\002 \001(\0132\030.GravenInnocenceCampInf" +
+      "o\022+\n\trace_info\030\003 \001(\0132\030.GravenInnocenceRa" +
+      "ceInfo\022-\n\ncarve_info\030\004 \001(\0132\031.GravenInnoc" +
+      "enceCarveInfo\022\031\n\021is_content_closed\030\005 \001(\010" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1307,7 +1307,7 @@ public final class GravenInnocenceDetailInfoOuterClass extends com.google.protob
     internal_static_GravenInnocenceDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GravenInnocenceDetailInfo_descriptor,
-        new java.lang.String[] { "CarveInfo", "PhotoInfo", "CampInfo", "RaceInfo", "IsContentClosed", });
+        new java.lang.String[] { "PhotoInfo", "CampInfo", "RaceInfo", "CarveInfo", "IsContentClosed", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GravenInnocenceCampInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.getDescriptor();

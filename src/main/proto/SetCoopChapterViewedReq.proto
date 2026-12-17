@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24733
+message SetCoopChapterViewedReq {
+  uint32 chapter_id = 4;
+}

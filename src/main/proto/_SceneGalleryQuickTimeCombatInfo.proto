@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _SceneGalleryQuickTimeCombatInfo {
+  uint32 total_score = 1;
+  uint32 cur_round = 2;
+  uint32 LMJLGBDPAPN = 3;
+  string MOCGPEBGFMN = 4;
+  repeated uint32 buff_id_list = 5;
+  uint32 EJJDPGBFHBP = 6;
+}

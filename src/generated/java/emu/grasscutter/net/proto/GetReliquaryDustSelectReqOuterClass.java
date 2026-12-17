@@ -31,18 +31,22 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_use_new = 4;</code>
+     * <code>bool is_use_new = 8;</code>
      * @return The isUseNew.
      */
     boolean getIsUseNew();
 
     /**
-     * <code>uint64 guid = 8;</code>
+     * <code>uint64 guid = 12;</code>
      * @return The guid.
      */
     long getGuid();
   }
   /**
+   * <pre>
+   * CmdId: 28859
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryDustSelectReq}
    */
   public static final class GetReliquaryDustSelectReq extends
@@ -84,10 +88,10 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
               emu.grasscutter.net.proto.GetReliquaryDustSelectReqOuterClass.GetReliquaryDustSelectReq.class, emu.grasscutter.net.proto.GetReliquaryDustSelectReqOuterClass.GetReliquaryDustSelectReq.Builder.class);
     }
 
-    public static final int IS_USE_NEW_FIELD_NUMBER = 4;
+    public static final int IS_USE_NEW_FIELD_NUMBER = 8;
     private boolean isUseNew_ = false;
     /**
-     * <code>bool is_use_new = 4;</code>
+     * <code>bool is_use_new = 8;</code>
      * @return The isUseNew.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
       return isUseNew_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 8;
+    public static final int GUID_FIELD_NUMBER = 12;
     private long guid_ = 0L;
     /**
-     * <code>uint64 guid = 8;</code>
+     * <code>uint64 guid = 12;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isUseNew_ != false) {
-        output.writeBool(4, isUseNew_);
+        output.writeBool(8, isUseNew_);
       }
       if (guid_ != 0L) {
-        output.writeUInt64(8, guid_);
+        output.writeUInt64(12, guid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
       int size = 0;
       if (isUseNew_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isUseNew_);
+          .computeBoolSize(8, isUseNew_);
       }
       if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(8, guid_);
+          .computeUInt64Size(12, guid_);
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28859
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryDustSelectReq}
      */
     public static final class Builder extends
@@ -399,16 +407,16 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 64: {
                 isUseNew_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 64: {
+              } // case 64
+              case 96: {
                 guid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +436,7 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
 
       private boolean isUseNew_ ;
       /**
-       * <code>bool is_use_new = 4;</code>
+       * <code>bool is_use_new = 8;</code>
        * @return The isUseNew.
        */
       @java.lang.Override
@@ -436,7 +444,7 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
         return isUseNew_;
       }
       /**
-       * <code>bool is_use_new = 4;</code>
+       * <code>bool is_use_new = 8;</code>
        * @param value The isUseNew to set.
        * @return This builder for chaining.
        */
@@ -448,7 +456,7 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>bool is_use_new = 4;</code>
+       * <code>bool is_use_new = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsUseNew() {
@@ -460,7 +468,7 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
 
       private long guid_ ;
       /**
-       * <code>uint64 guid = 8;</code>
+       * <code>uint64 guid = 12;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -468,7 +476,7 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
         return guid_;
       }
       /**
-       * <code>uint64 guid = 8;</code>
+       * <code>uint64 guid = 12;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -480,7 +488,7 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint64 guid = 8;</code>
+       * <code>uint64 guid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -556,8 +564,8 @@ public final class GetReliquaryDustSelectReqOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037GetReliquaryDustSelectReq.proto\"=\n\031Get" +
-      "ReliquaryDustSelectReq\022\022\n\nis_use_new\030\004 \001" +
-      "(\010\022\014\n\004guid\030\010 \001(\004B\033\n\031emu.grasscutter.net." +
+      "ReliquaryDustSelectReq\022\022\n\nis_use_new\030\010 \001" +
+      "(\010\022\014\n\004guid\030\014 \001(\004B\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

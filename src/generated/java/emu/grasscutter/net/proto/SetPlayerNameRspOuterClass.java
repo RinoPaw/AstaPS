@@ -31,24 +31,28 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string nick_name = 2;</code>
+     * <code>int32 retcode = 4;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>string nick_name = 11;</code>
      * @return The nickName.
      */
     java.lang.String getNickName();
     /**
-     * <code>string nick_name = 2;</code>
+     * <code>string nick_name = 11;</code>
      * @return The bytes for nickName.
      */
     com.google.protobuf.ByteString
         getNickNameBytes();
-
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 22888
+   * </pre>
+   *
    * Protobuf type {@code SetPlayerNameRsp}
    */
   public static final class SetPlayerNameRsp extends
@@ -91,11 +95,22 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.SetPlayerNameRspOuterClass.SetPlayerNameRsp.class, emu.grasscutter.net.proto.SetPlayerNameRspOuterClass.SetPlayerNameRsp.Builder.class);
     }
 
-    public static final int NICK_NAME_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 4;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 4;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int NICK_NAME_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nickName_ = "";
     /**
-     * <code>string nick_name = 2;</code>
+     * <code>string nick_name = 11;</code>
      * @return The nickName.
      */
     @java.lang.Override
@@ -112,7 +127,7 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
       }
     }
     /**
-     * <code>string nick_name = 2;</code>
+     * <code>string nick_name = 11;</code>
      * @return The bytes for nickName.
      */
     @java.lang.Override
@@ -130,17 +145,6 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
       }
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 11;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -155,22 +159,22 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, nickName_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
+        output.writeInt32(4, retcode_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 11, nickName_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, nickName_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
+          .computeInt32Size(4, retcode_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, nickName_);
       }
       return size;
     }
@@ -196,10 +200,10 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.SetPlayerNameRspOuterClass.SetPlayerNameRsp other = (emu.grasscutter.net.proto.SetPlayerNameRspOuterClass.SetPlayerNameRsp) obj;
 
-      if (!getNickName()
-          .equals(other.getNickName())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getNickName()
+          .equals(other.getNickName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -211,10 +215,10 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NICK_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getNickName().hashCode();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + NICK_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getNickName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,6 +317,10 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22888
+     * </pre>
+     *
      * Protobuf type {@code SetPlayerNameRsp}
      */
     public static final class Builder extends
@@ -346,8 +354,8 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nickName_ = "";
         retcode_ = 0;
+        nickName_ = "";
         return this;
       }
 
@@ -382,10 +390,10 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.SetPlayerNameRspOuterClass.SetPlayerNameRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nickName_ = nickName_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
+          result.nickName_ = nickName_;
         }
       }
 
@@ -401,13 +409,13 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SetPlayerNameRspOuterClass.SetPlayerNameRsp other) {
         if (other == emu.grasscutter.net.proto.SetPlayerNameRspOuterClass.SetPlayerNameRsp.getDefaultInstance()) return this;
-        if (!other.getNickName().isEmpty()) {
-          nickName_ = other.nickName_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (!other.getNickName().isEmpty()) {
+          nickName_ = other.nickName_;
+          bitField0_ |= 0x00000002;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,16 +441,16 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 18: {
-                nickName_ = input.readStringRequireUtf8();
+              case 32: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
-              case 88: {
-                retcode_ = input.readInt32();
+              } // case 32
+              case 90: {
+                nickName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,9 +468,41 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object nickName_ = "";
       /**
-       * <code>string nick_name = 2;</code>
+       * <code>string nick_name = 11;</code>
        * @return The nickName.
        */
       public java.lang.String getNickName() {
@@ -478,7 +518,7 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string nick_name = 2;</code>
+       * <code>string nick_name = 11;</code>
        * @return The bytes for nickName.
        */
       public com.google.protobuf.ByteString
@@ -495,7 +535,7 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string nick_name = 2;</code>
+       * <code>string nick_name = 11;</code>
        * @param value The nickName to set.
        * @return This builder for chaining.
        */
@@ -503,22 +543,22 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         nickName_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string nick_name = 2;</code>
+       * <code>string nick_name = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearNickName() {
         nickName_ = getDefaultInstance().getNickName();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string nick_name = 2;</code>
+       * <code>string nick_name = 11;</code>
        * @param value The bytes for nickName to set.
        * @return This builder for chaining.
        */
@@ -527,39 +567,7 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         nickName_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
         bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -630,7 +638,7 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026SetPlayerNameRsp.proto\"6\n\020SetPlayerNam" +
-      "eRsp\022\021\n\tnick_name\030\002 \001(\t\022\017\n\007retcode\030\013 \001(\005" +
+      "eRsp\022\017\n\007retcode\030\004 \001(\005\022\021\n\tnick_name\030\013 \001(\t" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -642,7 +650,7 @@ public final class SetPlayerNameRspOuterClass extends com.google.protobuf.Genera
     internal_static_SetPlayerNameRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SetPlayerNameRsp_descriptor,
-        new java.lang.String[] { "NickName", "Retcode", });
+        new java.lang.String[] { "Retcode", "NickName", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

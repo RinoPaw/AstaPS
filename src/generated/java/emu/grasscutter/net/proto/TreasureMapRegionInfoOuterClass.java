@@ -31,6 +31,18 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 region_id = 1;</code>
+     * @return The regionId.
+     */
+    int getRegionId();
+
+    /**
+     * <code>uint32 start_time = 3;</code>
+     * @return The startTime.
+     */
+    int getStartTime();
+
+    /**
      * <code>.Vector region_center_pos = 4;</code>
      * @return Whether the regionCenterPos field is set.
      */
@@ -46,22 +58,22 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRegionCenterPosOrBuilder();
 
     /**
-     * <code>uint32 IILFPOGNOCO = 20000;</code>
-     * @return The iILFPOGNOCO.
-     */
-    int getIILFPOGNOCO();
-
-    /**
      * <code>uint32 region_radius = 5;</code>
      * @return The regionRadius.
      */
     int getRegionRadius();
 
     /**
-     * <code>uint32 region_id = 1;</code>
-     * @return The regionId.
+     * <code>uint32 IMBAEEHIJNH = 6;</code>
+     * @return The iMBAEEHIJNH.
      */
-    int getRegionId();
+    int getIMBAEEHIJNH();
+
+    /**
+     * <code>uint32 NJBOFHGNDBI = 7;</code>
+     * @return The nJBOFHGNDBI.
+     */
+    int getNJBOFHGNDBI();
 
     /**
      * <code>uint32 scene_id = 8;</code>
@@ -70,28 +82,16 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
     int getSceneId();
 
     /**
-     * <code>uint32 start_time = 3;</code>
-     * @return The startTime.
+     * <code>bool BNGOEDEAJMJ = 9;</code>
+     * @return The bNGOEDEAJMJ.
      */
-    int getStartTime();
+    boolean getBNGOEDEAJMJ();
 
     /**
-     * <code>uint32 NKAINLNAAEA = 20001;</code>
-     * @return The nKAINLNAAEA.
+     * <code>bool GIDKAAOOBEG = 10;</code>
+     * @return The gIDKAAOOBEG.
      */
-    int getNKAINLNAAEA();
-
-    /**
-     * <code>bool PANBKFCPEBJ = 20002;</code>
-     * @return The pANBKFCPEBJ.
-     */
-    boolean getPANBKFCPEBJ();
-
-    /**
-     * <code>bool CNKNEJNEEOP = 20003;</code>
-     * @return The cNKNEJNEEOP.
-     */
-    boolean getCNKNEJNEEOP();
+    boolean getGIDKAAOOBEG();
   }
   /**
    * Protobuf type {@code TreasureMapRegionInfo}
@@ -136,6 +136,28 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
+    public static final int REGION_ID_FIELD_NUMBER = 1;
+    private int regionId_ = 0;
+    /**
+     * <code>uint32 region_id = 1;</code>
+     * @return The regionId.
+     */
+    @java.lang.Override
+    public int getRegionId() {
+      return regionId_;
+    }
+
+    public static final int START_TIME_FIELD_NUMBER = 3;
+    private int startTime_ = 0;
+    /**
+     * <code>uint32 start_time = 3;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public int getStartTime() {
+      return startTime_;
+    }
+
     public static final int REGION_CENTER_POS_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector regionCenterPos_;
     /**
@@ -162,17 +184,6 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       return regionCenterPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : regionCenterPos_;
     }
 
-    public static final int IILFPOGNOCO_FIELD_NUMBER = 20000;
-    private int iILFPOGNOCO_ = 0;
-    /**
-     * <code>uint32 IILFPOGNOCO = 20000;</code>
-     * @return The iILFPOGNOCO.
-     */
-    @java.lang.Override
-    public int getIILFPOGNOCO() {
-      return iILFPOGNOCO_;
-    }
-
     public static final int REGION_RADIUS_FIELD_NUMBER = 5;
     private int regionRadius_ = 0;
     /**
@@ -184,15 +195,26 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       return regionRadius_;
     }
 
-    public static final int REGION_ID_FIELD_NUMBER = 1;
-    private int regionId_ = 0;
+    public static final int IMBAEEHIJNH_FIELD_NUMBER = 6;
+    private int iMBAEEHIJNH_ = 0;
     /**
-     * <code>uint32 region_id = 1;</code>
-     * @return The regionId.
+     * <code>uint32 IMBAEEHIJNH = 6;</code>
+     * @return The iMBAEEHIJNH.
      */
     @java.lang.Override
-    public int getRegionId() {
-      return regionId_;
+    public int getIMBAEEHIJNH() {
+      return iMBAEEHIJNH_;
+    }
+
+    public static final int NJBOFHGNDBI_FIELD_NUMBER = 7;
+    private int nJBOFHGNDBI_ = 0;
+    /**
+     * <code>uint32 NJBOFHGNDBI = 7;</code>
+     * @return The nJBOFHGNDBI.
+     */
+    @java.lang.Override
+    public int getNJBOFHGNDBI() {
+      return nJBOFHGNDBI_;
     }
 
     public static final int SCENE_ID_FIELD_NUMBER = 8;
@@ -206,48 +228,26 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       return sceneId_;
     }
 
-    public static final int START_TIME_FIELD_NUMBER = 3;
-    private int startTime_ = 0;
+    public static final int BNGOEDEAJMJ_FIELD_NUMBER = 9;
+    private boolean bNGOEDEAJMJ_ = false;
     /**
-     * <code>uint32 start_time = 3;</code>
-     * @return The startTime.
+     * <code>bool BNGOEDEAJMJ = 9;</code>
+     * @return The bNGOEDEAJMJ.
      */
     @java.lang.Override
-    public int getStartTime() {
-      return startTime_;
+    public boolean getBNGOEDEAJMJ() {
+      return bNGOEDEAJMJ_;
     }
 
-    public static final int NKAINLNAAEA_FIELD_NUMBER = 20001;
-    private int nKAINLNAAEA_ = 0;
+    public static final int GIDKAAOOBEG_FIELD_NUMBER = 10;
+    private boolean gIDKAAOOBEG_ = false;
     /**
-     * <code>uint32 NKAINLNAAEA = 20001;</code>
-     * @return The nKAINLNAAEA.
+     * <code>bool GIDKAAOOBEG = 10;</code>
+     * @return The gIDKAAOOBEG.
      */
     @java.lang.Override
-    public int getNKAINLNAAEA() {
-      return nKAINLNAAEA_;
-    }
-
-    public static final int PANBKFCPEBJ_FIELD_NUMBER = 20002;
-    private boolean pANBKFCPEBJ_ = false;
-    /**
-     * <code>bool PANBKFCPEBJ = 20002;</code>
-     * @return The pANBKFCPEBJ.
-     */
-    @java.lang.Override
-    public boolean getPANBKFCPEBJ() {
-      return pANBKFCPEBJ_;
-    }
-
-    public static final int CNKNEJNEEOP_FIELD_NUMBER = 20003;
-    private boolean cNKNEJNEEOP_ = false;
-    /**
-     * <code>bool CNKNEJNEEOP = 20003;</code>
-     * @return The cNKNEJNEEOP.
-     */
-    @java.lang.Override
-    public boolean getCNKNEJNEEOP() {
-      return cNKNEJNEEOP_;
+    public boolean getGIDKAAOOBEG() {
+      return gIDKAAOOBEG_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -276,20 +276,20 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       if (regionRadius_ != 0) {
         output.writeUInt32(5, regionRadius_);
       }
+      if (iMBAEEHIJNH_ != 0) {
+        output.writeUInt32(6, iMBAEEHIJNH_);
+      }
+      if (nJBOFHGNDBI_ != 0) {
+        output.writeUInt32(7, nJBOFHGNDBI_);
+      }
       if (sceneId_ != 0) {
         output.writeUInt32(8, sceneId_);
       }
-      if (iILFPOGNOCO_ != 0) {
-        output.writeUInt32(20000, iILFPOGNOCO_);
+      if (bNGOEDEAJMJ_ != false) {
+        output.writeBool(9, bNGOEDEAJMJ_);
       }
-      if (nKAINLNAAEA_ != 0) {
-        output.writeUInt32(20001, nKAINLNAAEA_);
-      }
-      if (pANBKFCPEBJ_ != false) {
-        output.writeBool(20002, pANBKFCPEBJ_);
-      }
-      if (cNKNEJNEEOP_ != false) {
-        output.writeBool(20003, cNKNEJNEEOP_);
+      if (gIDKAAOOBEG_ != false) {
+        output.writeBool(10, gIDKAAOOBEG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -311,25 +311,25 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, regionRadius_);
       }
+      if (iMBAEEHIJNH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, iMBAEEHIJNH_);
+      }
+      if (nJBOFHGNDBI_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, nJBOFHGNDBI_);
+      }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, sceneId_);
       }
-      if (iILFPOGNOCO_ != 0) {
+      if (bNGOEDEAJMJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, iILFPOGNOCO_);
+          .computeBoolSize(9, bNGOEDEAJMJ_);
       }
-      if (nKAINLNAAEA_ != 0) {
+      if (gIDKAAOOBEG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, nKAINLNAAEA_);
-      }
-      if (pANBKFCPEBJ_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, pANBKFCPEBJ_);
-      }
-      if (cNKNEJNEEOP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20003, cNKNEJNEEOP_);
+          .computeBoolSize(10, gIDKAAOOBEG_);
       }
       return size;
     }
@@ -355,27 +355,27 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo other = (emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo) obj;
 
+      if (getRegionId()
+          != other.getRegionId()) return false;
+      if (getStartTime()
+          != other.getStartTime()) return false;
       if (hasRegionCenterPos() != other.hasRegionCenterPos()) return false;
       if (hasRegionCenterPos()) {
         if (!getRegionCenterPos()
             .equals(other.getRegionCenterPos())) return false;
       }
-      if (getIILFPOGNOCO()
-          != other.getIILFPOGNOCO()) return false;
       if (getRegionRadius()
           != other.getRegionRadius()) return false;
-      if (getRegionId()
-          != other.getRegionId()) return false;
+      if (getIMBAEEHIJNH()
+          != other.getIMBAEEHIJNH()) return false;
+      if (getNJBOFHGNDBI()
+          != other.getNJBOFHGNDBI()) return false;
       if (getSceneId()
           != other.getSceneId()) return false;
-      if (getStartTime()
-          != other.getStartTime()) return false;
-      if (getNKAINLNAAEA()
-          != other.getNKAINLNAAEA()) return false;
-      if (getPANBKFCPEBJ()
-          != other.getPANBKFCPEBJ()) return false;
-      if (getCNKNEJNEEOP()
-          != other.getCNKNEJNEEOP()) return false;
+      if (getBNGOEDEAJMJ()
+          != other.getBNGOEDEAJMJ()) return false;
+      if (getGIDKAAOOBEG()
+          != other.getGIDKAAOOBEG()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -387,28 +387,28 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + REGION_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRegionId();
+      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartTime();
       if (hasRegionCenterPos()) {
         hash = (37 * hash) + REGION_CENTER_POS_FIELD_NUMBER;
         hash = (53 * hash) + getRegionCenterPos().hashCode();
       }
-      hash = (37 * hash) + IILFPOGNOCO_FIELD_NUMBER;
-      hash = (53 * hash) + getIILFPOGNOCO();
       hash = (37 * hash) + REGION_RADIUS_FIELD_NUMBER;
       hash = (53 * hash) + getRegionRadius();
-      hash = (37 * hash) + REGION_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRegionId();
+      hash = (37 * hash) + IMBAEEHIJNH_FIELD_NUMBER;
+      hash = (53 * hash) + getIMBAEEHIJNH();
+      hash = (37 * hash) + NJBOFHGNDBI_FIELD_NUMBER;
+      hash = (53 * hash) + getNJBOFHGNDBI();
       hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSceneId();
-      hash = (37 * hash) + START_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStartTime();
-      hash = (37 * hash) + NKAINLNAAEA_FIELD_NUMBER;
-      hash = (53 * hash) + getNKAINLNAAEA();
-      hash = (37 * hash) + PANBKFCPEBJ_FIELD_NUMBER;
+      hash = (37 * hash) + BNGOEDEAJMJ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getPANBKFCPEBJ());
-      hash = (37 * hash) + CNKNEJNEEOP_FIELD_NUMBER;
+          getBNGOEDEAJMJ());
+      hash = (37 * hash) + GIDKAAOOBEG_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCNKNEJNEEOP());
+          getGIDKAAOOBEG());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -546,19 +546,19 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        regionId_ = 0;
+        startTime_ = 0;
         regionCenterPos_ = null;
         if (regionCenterPosBuilder_ != null) {
           regionCenterPosBuilder_.dispose();
           regionCenterPosBuilder_ = null;
         }
-        iILFPOGNOCO_ = 0;
         regionRadius_ = 0;
-        regionId_ = 0;
+        iMBAEEHIJNH_ = 0;
+        nJBOFHGNDBI_ = 0;
         sceneId_ = 0;
-        startTime_ = 0;
-        nKAINLNAAEA_ = 0;
-        pANBKFCPEBJ_ = false;
-        cNKNEJNEEOP_ = false;
+        bNGOEDEAJMJ_ = false;
+        gIDKAAOOBEG_ = false;
         return this;
       }
 
@@ -592,36 +592,36 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
 
       private void buildPartial0(emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.regionId_ = regionId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.startTime_ = startTime_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.regionCenterPos_ = regionCenterPosBuilder_ == null
               ? regionCenterPos_
               : regionCenterPosBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.iILFPOGNOCO_ = iILFPOGNOCO_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.regionRadius_ = regionRadius_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.regionId_ = regionId_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.sceneId_ = sceneId_;
+          result.iMBAEEHIJNH_ = iMBAEEHIJNH_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.startTime_ = startTime_;
+          result.nJBOFHGNDBI_ = nJBOFHGNDBI_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.nKAINLNAAEA_ = nKAINLNAAEA_;
+          result.sceneId_ = sceneId_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.pANBKFCPEBJ_ = pANBKFCPEBJ_;
+          result.bNGOEDEAJMJ_ = bNGOEDEAJMJ_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.cNKNEJNEEOP_ = cNKNEJNEEOP_;
+          result.gIDKAAOOBEG_ = gIDKAAOOBEG_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -638,32 +638,32 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo other) {
         if (other == emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo.getDefaultInstance()) return this;
-        if (other.hasRegionCenterPos()) {
-          mergeRegionCenterPos(other.getRegionCenterPos());
-        }
-        if (other.getIILFPOGNOCO() != 0) {
-          setIILFPOGNOCO(other.getIILFPOGNOCO());
-        }
-        if (other.getRegionRadius() != 0) {
-          setRegionRadius(other.getRegionRadius());
-        }
         if (other.getRegionId() != 0) {
           setRegionId(other.getRegionId());
-        }
-        if (other.getSceneId() != 0) {
-          setSceneId(other.getSceneId());
         }
         if (other.getStartTime() != 0) {
           setStartTime(other.getStartTime());
         }
-        if (other.getNKAINLNAAEA() != 0) {
-          setNKAINLNAAEA(other.getNKAINLNAAEA());
+        if (other.hasRegionCenterPos()) {
+          mergeRegionCenterPos(other.getRegionCenterPos());
         }
-        if (other.getPANBKFCPEBJ() != false) {
-          setPANBKFCPEBJ(other.getPANBKFCPEBJ());
+        if (other.getRegionRadius() != 0) {
+          setRegionRadius(other.getRegionRadius());
         }
-        if (other.getCNKNEJNEEOP() != false) {
-          setCNKNEJNEEOP(other.getCNKNEJNEEOP());
+        if (other.getIMBAEEHIJNH() != 0) {
+          setIMBAEEHIJNH(other.getIMBAEEHIJNH());
+        }
+        if (other.getNJBOFHGNDBI() != 0) {
+          setNJBOFHGNDBI(other.getNJBOFHGNDBI());
+        }
+        if (other.getSceneId() != 0) {
+          setSceneId(other.getSceneId());
+        }
+        if (other.getBNGOEDEAJMJ() != false) {
+          setBNGOEDEAJMJ(other.getBNGOEDEAJMJ());
+        }
+        if (other.getGIDKAAOOBEG() != false) {
+          setGIDKAAOOBEG(other.getGIDKAAOOBEG());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -691,51 +691,51 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 regionId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 24: {
                 startTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 24
               case 34: {
                 input.readMessage(
                     internalGetRegionCenterPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 34
               case 40: {
                 regionRadius_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 40
-              case 64: {
-                sceneId_ = input.readUInt32();
+              case 48: {
+                iMBAEEHIJNH_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 64
-              case 160000: {
-                iILFPOGNOCO_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+              } // case 48
+              case 56: {
+                nJBOFHGNDBI_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 160000
-              case 160008: {
-                nKAINLNAAEA_ = input.readUInt32();
+              } // case 56
+              case 64: {
+                sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160008
-              case 160016: {
-                pANBKFCPEBJ_ = input.readBool();
+              } // case 64
+              case 72: {
+                bNGOEDEAJMJ_ = input.readBool();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 160016
-              case 160024: {
-                cNKNEJNEEOP_ = input.readBool();
+              } // case 72
+              case 80: {
+                gIDKAAOOBEG_ = input.readBool();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160024
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -753,6 +753,70 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private int regionId_ ;
+      /**
+       * <code>uint32 region_id = 1;</code>
+       * @return The regionId.
+       */
+      @java.lang.Override
+      public int getRegionId() {
+        return regionId_;
+      }
+      /**
+       * <code>uint32 region_id = 1;</code>
+       * @param value The regionId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionId(int value) {
+
+        regionId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 region_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegionId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        regionId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int startTime_ ;
+      /**
+       * <code>uint32 start_time = 3;</code>
+       * @return The startTime.
+       */
+      @java.lang.Override
+      public int getStartTime() {
+        return startTime_;
+      }
+      /**
+       * <code>uint32 start_time = 3;</code>
+       * @param value The startTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStartTime(int value) {
+
+        startTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 start_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        startTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector regionCenterPos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> regionCenterPosBuilder_;
@@ -761,7 +825,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
        * @return Whether the regionCenterPos field is set.
        */
       public boolean hasRegionCenterPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.Vector region_center_pos = 4;</code>
@@ -784,7 +848,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
         } else {
           regionCenterPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -798,7 +862,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
         } else {
           regionCenterPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -807,7 +871,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
        */
       public Builder mergeRegionCenterPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (regionCenterPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             regionCenterPos_ != null &&
             regionCenterPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getRegionCenterPosBuilder().mergeFrom(value);
@@ -818,7 +882,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
           regionCenterPosBuilder_.mergeFrom(value);
         }
         if (regionCenterPos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -827,7 +891,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
        * <code>.Vector region_center_pos = 4;</code>
        */
       public Builder clearRegionCenterPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         regionCenterPos_ = null;
         if (regionCenterPosBuilder_ != null) {
           regionCenterPosBuilder_.dispose();
@@ -840,7 +904,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
        * <code>.Vector region_center_pos = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRegionCenterPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetRegionCenterPosFieldBuilder().getBuilder();
       }
@@ -872,38 +936,6 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
         return regionCenterPosBuilder_;
       }
 
-      private int iILFPOGNOCO_ ;
-      /**
-       * <code>uint32 IILFPOGNOCO = 20000;</code>
-       * @return The iILFPOGNOCO.
-       */
-      @java.lang.Override
-      public int getIILFPOGNOCO() {
-        return iILFPOGNOCO_;
-      }
-      /**
-       * <code>uint32 IILFPOGNOCO = 20000;</code>
-       * @param value The iILFPOGNOCO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIILFPOGNOCO(int value) {
-
-        iILFPOGNOCO_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 IILFPOGNOCO = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIILFPOGNOCO() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        iILFPOGNOCO_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int regionRadius_ ;
       /**
        * <code>uint32 region_radius = 5;</code>
@@ -921,7 +953,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       public Builder setRegionRadius(int value) {
 
         regionRadius_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -930,40 +962,72 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearRegionRadius() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         regionRadius_ = 0;
         onChanged();
         return this;
       }
 
-      private int regionId_ ;
+      private int iMBAEEHIJNH_ ;
       /**
-       * <code>uint32 region_id = 1;</code>
-       * @return The regionId.
+       * <code>uint32 IMBAEEHIJNH = 6;</code>
+       * @return The iMBAEEHIJNH.
        */
       @java.lang.Override
-      public int getRegionId() {
-        return regionId_;
+      public int getIMBAEEHIJNH() {
+        return iMBAEEHIJNH_;
       }
       /**
-       * <code>uint32 region_id = 1;</code>
-       * @param value The regionId to set.
+       * <code>uint32 IMBAEEHIJNH = 6;</code>
+       * @param value The iMBAEEHIJNH to set.
        * @return This builder for chaining.
        */
-      public Builder setRegionId(int value) {
+      public Builder setIMBAEEHIJNH(int value) {
 
-        regionId_ = value;
-        bitField0_ |= 0x00000008;
+        iMBAEEHIJNH_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 region_id = 1;</code>
+       * <code>uint32 IMBAEEHIJNH = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRegionId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        regionId_ = 0;
+      public Builder clearIMBAEEHIJNH() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        iMBAEEHIJNH_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int nJBOFHGNDBI_ ;
+      /**
+       * <code>uint32 NJBOFHGNDBI = 7;</code>
+       * @return The nJBOFHGNDBI.
+       */
+      @java.lang.Override
+      public int getNJBOFHGNDBI() {
+        return nJBOFHGNDBI_;
+      }
+      /**
+       * <code>uint32 NJBOFHGNDBI = 7;</code>
+       * @param value The nJBOFHGNDBI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNJBOFHGNDBI(int value) {
+
+        nJBOFHGNDBI_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 NJBOFHGNDBI = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNJBOFHGNDBI() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        nJBOFHGNDBI_ = 0;
         onChanged();
         return this;
       }
@@ -985,7 +1049,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
       public Builder setSceneId(int value) {
 
         sceneId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -994,136 +1058,72 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000040);
         sceneId_ = 0;
         onChanged();
         return this;
       }
 
-      private int startTime_ ;
+      private boolean bNGOEDEAJMJ_ ;
       /**
-       * <code>uint32 start_time = 3;</code>
-       * @return The startTime.
+       * <code>bool BNGOEDEAJMJ = 9;</code>
+       * @return The bNGOEDEAJMJ.
        */
       @java.lang.Override
-      public int getStartTime() {
-        return startTime_;
+      public boolean getBNGOEDEAJMJ() {
+        return bNGOEDEAJMJ_;
       }
       /**
-       * <code>uint32 start_time = 3;</code>
-       * @param value The startTime to set.
+       * <code>bool BNGOEDEAJMJ = 9;</code>
+       * @param value The bNGOEDEAJMJ to set.
        * @return This builder for chaining.
        */
-      public Builder setStartTime(int value) {
+      public Builder setBNGOEDEAJMJ(boolean value) {
 
-        startTime_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 start_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStartTime() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        startTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int nKAINLNAAEA_ ;
-      /**
-       * <code>uint32 NKAINLNAAEA = 20001;</code>
-       * @return The nKAINLNAAEA.
-       */
-      @java.lang.Override
-      public int getNKAINLNAAEA() {
-        return nKAINLNAAEA_;
-      }
-      /**
-       * <code>uint32 NKAINLNAAEA = 20001;</code>
-       * @param value The nKAINLNAAEA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNKAINLNAAEA(int value) {
-
-        nKAINLNAAEA_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NKAINLNAAEA = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNKAINLNAAEA() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        nKAINLNAAEA_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean pANBKFCPEBJ_ ;
-      /**
-       * <code>bool PANBKFCPEBJ = 20002;</code>
-       * @return The pANBKFCPEBJ.
-       */
-      @java.lang.Override
-      public boolean getPANBKFCPEBJ() {
-        return pANBKFCPEBJ_;
-      }
-      /**
-       * <code>bool PANBKFCPEBJ = 20002;</code>
-       * @param value The pANBKFCPEBJ to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPANBKFCPEBJ(boolean value) {
-
-        pANBKFCPEBJ_ = value;
+        bNGOEDEAJMJ_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>bool PANBKFCPEBJ = 20002;</code>
+       * <code>bool BNGOEDEAJMJ = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPANBKFCPEBJ() {
+      public Builder clearBNGOEDEAJMJ() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        pANBKFCPEBJ_ = false;
+        bNGOEDEAJMJ_ = false;
         onChanged();
         return this;
       }
 
-      private boolean cNKNEJNEEOP_ ;
+      private boolean gIDKAAOOBEG_ ;
       /**
-       * <code>bool CNKNEJNEEOP = 20003;</code>
-       * @return The cNKNEJNEEOP.
+       * <code>bool GIDKAAOOBEG = 10;</code>
+       * @return The gIDKAAOOBEG.
        */
       @java.lang.Override
-      public boolean getCNKNEJNEEOP() {
-        return cNKNEJNEEOP_;
+      public boolean getGIDKAAOOBEG() {
+        return gIDKAAOOBEG_;
       }
       /**
-       * <code>bool CNKNEJNEEOP = 20003;</code>
-       * @param value The cNKNEJNEEOP to set.
+       * <code>bool GIDKAAOOBEG = 10;</code>
+       * @param value The gIDKAAOOBEG to set.
        * @return This builder for chaining.
        */
-      public Builder setCNKNEJNEEOP(boolean value) {
+      public Builder setGIDKAAOOBEG(boolean value) {
 
-        cNKNEJNEEOP_ = value;
+        gIDKAAOOBEG_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>bool CNKNEJNEEOP = 20003;</code>
+       * <code>bool GIDKAAOOBEG = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCNKNEJNEEOP() {
+      public Builder clearGIDKAAOOBEG() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        cNKNEJNEEOP_ = false;
+        gIDKAAOOBEG_ = false;
         onChanged();
         return this;
       }
@@ -1194,13 +1194,13 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033TreasureMapRegionInfo.proto\032\014Vector.pr" +
-      "oto\"\347\001\n\025TreasureMapRegionInfo\022\"\n\021region_" +
-      "center_pos\030\004 \001(\0132\007.Vector\022\025\n\013IILFPOGNOCO" +
-      "\030\240\234\001 \001(\r\022\025\n\rregion_radius\030\005 \001(\r\022\021\n\tregio" +
-      "n_id\030\001 \001(\r\022\020\n\010scene_id\030\010 \001(\r\022\022\n\nstart_ti" +
-      "me\030\003 \001(\r\022\025\n\013NKAINLNAAEA\030\241\234\001 \001(\r\022\025\n\013PANBK" +
-      "FCPEBJ\030\242\234\001 \001(\010\022\025\n\013CNKNEJNEEOP\030\243\234\001 \001(\010B\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "oto\"\337\001\n\025TreasureMapRegionInfo\022\021\n\tregion_" +
+      "id\030\001 \001(\r\022\022\n\nstart_time\030\003 \001(\r\022\"\n\021region_c" +
+      "enter_pos\030\004 \001(\0132\007.Vector\022\025\n\rregion_radiu" +
+      "s\030\005 \001(\r\022\023\n\013IMBAEEHIJNH\030\006 \001(\r\022\023\n\013NJBOFHGN" +
+      "DBI\030\007 \001(\r\022\020\n\010scene_id\030\010 \001(\r\022\023\n\013BNGOEDEAJ" +
+      "MJ\030\t \001(\010\022\023\n\013GIDKAAOOBEG\030\n \001(\010B\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1212,7 +1212,7 @@ public final class TreasureMapRegionInfoOuterClass extends com.google.protobuf.G
     internal_static_TreasureMapRegionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TreasureMapRegionInfo_descriptor,
-        new java.lang.String[] { "RegionCenterPos", "IILFPOGNOCO", "RegionRadius", "RegionId", "SceneId", "StartTime", "NKAINLNAAEA", "PANBKFCPEBJ", "CNKNEJNEEOP", });
+        new java.lang.String[] { "RegionId", "StartTime", "RegionCenterPos", "RegionRadius", "IMBAEEHIJNH", "NJBOFHGNDBI", "SceneId", "BNGOEDEAJMJ", "GIDKAAOOBEG", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

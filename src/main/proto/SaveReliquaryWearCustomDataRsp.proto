@@ -1,7 +1,8 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-
+// CmdId: 21253
 message SaveReliquaryWearCustomDataRsp {
-  int32 retcode = 13;
+  int32 retcode = 7;
 }

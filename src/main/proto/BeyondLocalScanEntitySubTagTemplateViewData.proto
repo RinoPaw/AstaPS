@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalScanEntitySubTagTemplateViewData {
+  string attach_point_name = 501;
+  float x_ratio = 502;
+  float y_ratio = 503;
+}

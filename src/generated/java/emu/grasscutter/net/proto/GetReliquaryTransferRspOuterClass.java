@@ -31,54 +31,58 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 old_exp = 4;</code>
+     * <code>uint32 old_exp = 6;</code>
      * @return The oldExp.
      */
     int getOldExp();
 
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getTransferItemListList();
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getTransferItemList(int index);
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     int getTransferItemListCount();
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getTransferItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getTransferItemListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 add_exp = 9;</code>
+     * <code>uint32 add_exp = 10;</code>
      * @return The addExp.
      */
     int getAddExp();
 
     /**
-     * <code>uint32 remain_exp = 15;</code>
+     * <code>uint32 remain_exp = 12;</code>
      * @return The remainExp.
      */
     int getRemainExp();
   }
   /**
+   * <pre>
+   * CmdId: 6041
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryTransferRsp}
    */
   public static final class GetReliquaryTransferRsp extends
@@ -121,10 +125,10 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GetReliquaryTransferRspOuterClass.GetReliquaryTransferRsp.class, emu.grasscutter.net.proto.GetReliquaryTransferRspOuterClass.GetReliquaryTransferRsp.Builder.class);
     }
 
-    public static final int OLD_EXP_FIELD_NUMBER = 4;
+    public static final int OLD_EXP_FIELD_NUMBER = 6;
     private int oldExp_ = 0;
     /**
-     * <code>uint32 old_exp = 4;</code>
+     * <code>uint32 old_exp = 6;</code>
      * @return The oldExp.
      */
     @java.lang.Override
@@ -132,10 +136,10 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       return oldExp_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -143,18 +147,18 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       return retcode_;
     }
 
-    public static final int TRANSFER_ITEM_LIST_FIELD_NUMBER = 8;
+    public static final int TRANSFER_ITEM_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> transferItemList_;
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getTransferItemListList() {
       return transferItemList_;
     }
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -162,21 +166,21 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       return transferItemList_;
     }
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     @java.lang.Override
     public int getTransferItemListCount() {
       return transferItemList_.size();
     }
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getTransferItemList(int index) {
       return transferItemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam transfer_item_list = 8;</code>
+     * <code>repeated .ItemParam transfer_item_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getTransferItemListOrBuilder(
@@ -184,10 +188,10 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       return transferItemList_.get(index);
     }
 
-    public static final int ADD_EXP_FIELD_NUMBER = 9;
+    public static final int ADD_EXP_FIELD_NUMBER = 10;
     private int addExp_ = 0;
     /**
-     * <code>uint32 add_exp = 9;</code>
+     * <code>uint32 add_exp = 10;</code>
      * @return The addExp.
      */
     @java.lang.Override
@@ -195,10 +199,10 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       return addExp_;
     }
 
-    public static final int REMAIN_EXP_FIELD_NUMBER = 15;
+    public static final int REMAIN_EXP_FIELD_NUMBER = 12;
     private int remainExp_ = 0;
     /**
-     * <code>uint32 remain_exp = 15;</code>
+     * <code>uint32 remain_exp = 12;</code>
      * @return The remainExp.
      */
     @java.lang.Override
@@ -221,19 +225,19 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (oldExp_ != 0) {
-        output.writeUInt32(4, oldExp_);
+        output.writeUInt32(6, oldExp_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
+        output.writeInt32(8, retcode_);
       }
       for (int i = 0; i < transferItemList_.size(); i++) {
-        output.writeMessage(8, transferItemList_.get(i));
+        output.writeMessage(9, transferItemList_.get(i));
       }
       if (addExp_ != 0) {
-        output.writeUInt32(9, addExp_);
+        output.writeUInt32(10, addExp_);
       }
       if (remainExp_ != 0) {
-        output.writeUInt32(15, remainExp_);
+        output.writeUInt32(12, remainExp_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -241,11 +245,11 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       int size = 0;
       if (oldExp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, oldExp_);
+          .computeUInt32Size(6, oldExp_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
+          .computeInt32Size(8, retcode_);
       }
 
           {
@@ -258,11 +262,11 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
           }
       if (addExp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, addExp_);
+          .computeUInt32Size(10, addExp_);
       }
       if (remainExp_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, remainExp_);
+          .computeUInt32Size(12, remainExp_);
       }
       return size;
     }
@@ -419,6 +423,10 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6041
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryTransferRsp}
      */
     public static final class Builder extends
@@ -597,17 +605,17 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 48: {
                 oldExp_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 56: {
+              } // case 48
+              case 64: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 66: {
+              } // case 64
+              case 74: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -619,17 +627,17 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
                   transferItemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
-              case 72: {
+              } // case 74
+              case 80: {
                 addExp_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 72
-              case 120: {
+              } // case 80
+              case 96: {
                 remainExp_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 120
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -649,7 +657,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
 
       private int oldExp_ ;
       /**
-       * <code>uint32 old_exp = 4;</code>
+       * <code>uint32 old_exp = 6;</code>
        * @return The oldExp.
        */
       @java.lang.Override
@@ -657,7 +665,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return oldExp_;
       }
       /**
-       * <code>uint32 old_exp = 4;</code>
+       * <code>uint32 old_exp = 6;</code>
        * @param value The oldExp to set.
        * @return This builder for chaining.
        */
@@ -669,7 +677,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 old_exp = 4;</code>
+       * <code>uint32 old_exp = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearOldExp() {
@@ -681,7 +689,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -689,7 +697,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -701,7 +709,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -724,7 +732,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> transferItemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getTransferItemListList() {
         if (transferItemListBuilder_ == null) {
@@ -734,7 +742,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public int getTransferItemListCount() {
         if (transferItemListBuilder_ == null) {
@@ -744,7 +752,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getTransferItemList(int index) {
         if (transferItemListBuilder_ == null) {
@@ -754,7 +762,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public Builder setTransferItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -769,7 +777,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public Builder setTransferItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -783,7 +791,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public Builder addTransferItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (transferItemListBuilder_ == null) {
@@ -797,7 +805,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public Builder addTransferItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -812,7 +820,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public Builder addTransferItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -826,7 +834,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public Builder addTransferItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -840,7 +848,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public Builder addAllTransferItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -855,7 +863,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public Builder clearTransferItemList() {
         if (transferItemListBuilder_ == null) {
@@ -868,7 +876,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public Builder removeTransferItemList(int index) {
         if (transferItemListBuilder_ == null) {
@@ -881,14 +889,14 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getTransferItemListBuilder(
           int index) {
         return internalGetTransferItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getTransferItemListOrBuilder(
           int index) {
@@ -898,7 +906,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getTransferItemListOrBuilderList() {
@@ -909,14 +917,14 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addTransferItemListBuilder() {
         return internalGetTransferItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addTransferItemListBuilder(
           int index) {
@@ -924,7 +932,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam transfer_item_list = 8;</code>
+       * <code>repeated .ItemParam transfer_item_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getTransferItemListBuilderList() {
@@ -947,7 +955,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
 
       private int addExp_ ;
       /**
-       * <code>uint32 add_exp = 9;</code>
+       * <code>uint32 add_exp = 10;</code>
        * @return The addExp.
        */
       @java.lang.Override
@@ -955,7 +963,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return addExp_;
       }
       /**
-       * <code>uint32 add_exp = 9;</code>
+       * <code>uint32 add_exp = 10;</code>
        * @param value The addExp to set.
        * @return This builder for chaining.
        */
@@ -967,7 +975,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 add_exp = 9;</code>
+       * <code>uint32 add_exp = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAddExp() {
@@ -979,7 +987,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
 
       private int remainExp_ ;
       /**
-       * <code>uint32 remain_exp = 15;</code>
+       * <code>uint32 remain_exp = 12;</code>
        * @return The remainExp.
        */
       @java.lang.Override
@@ -987,7 +995,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return remainExp_;
       }
       /**
-       * <code>uint32 remain_exp = 15;</code>
+       * <code>uint32 remain_exp = 12;</code>
        * @param value The remainExp to set.
        * @return This builder for chaining.
        */
@@ -999,7 +1007,7 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 remain_exp = 15;</code>
+       * <code>uint32 remain_exp = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRemainExp() {
@@ -1076,9 +1084,9 @@ public final class GetReliquaryTransferRspOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035GetReliquaryTransferRsp.proto\032\017ItemPar" +
       "am.proto\"\210\001\n\027GetReliquaryTransferRsp\022\017\n\007" +
-      "old_exp\030\004 \001(\r\022\017\n\007retcode\030\007 \001(\005\022&\n\022transf" +
-      "er_item_list\030\010 \003(\0132\n.ItemParam\022\017\n\007add_ex" +
-      "p\030\t \001(\r\022\022\n\nremain_exp\030\017 \001(\rB\033\n\031emu.grass" +
+      "old_exp\030\006 \001(\r\022\017\n\007retcode\030\010 \001(\005\022&\n\022transf" +
+      "er_item_list\030\t \003(\0132\n.ItemParam\022\017\n\007add_ex" +
+      "p\030\n \001(\r\022\022\n\nremain_exp\030\014 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

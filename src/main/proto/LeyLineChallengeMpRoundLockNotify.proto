@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeTeamBuilderPlayer.proto";
+
+// CmdId: 6670
+message LeyLineChallengeMpRoundLockNotify {
+  uint32 round_id = 3;
+  repeated LeyLineChallengeTeamBuilderPlayer player_info_list = 11;
+  fixed64 KOJAALNIALM = 13;
+}

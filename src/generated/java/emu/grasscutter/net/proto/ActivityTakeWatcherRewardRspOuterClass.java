@@ -31,24 +31,28 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 3;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 watcher_id = 6;</code>
+     * <code>uint32 watcher_id = 10;</code>
      * @return The watcherId.
      */
     int getWatcherId();
 
     /**
-     * <code>uint32 activity_id = 13;</code>
+     * <code>uint32 activity_id = 11;</code>
      * @return The activityId.
      */
     int getActivityId();
+
+    /**
+     * <code>int32 retcode = 13;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 28991
+   * </pre>
+   *
    * Protobuf type {@code ActivityTakeWatcherRewardRsp}
    */
   public static final class ActivityTakeWatcherRewardRsp extends
@@ -90,21 +94,10 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
               emu.grasscutter.net.proto.ActivityTakeWatcherRewardRspOuterClass.ActivityTakeWatcherRewardRsp.class, emu.grasscutter.net.proto.ActivityTakeWatcherRewardRspOuterClass.ActivityTakeWatcherRewardRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 3;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int WATCHER_ID_FIELD_NUMBER = 6;
+    public static final int WATCHER_ID_FIELD_NUMBER = 10;
     private int watcherId_ = 0;
     /**
-     * <code>uint32 watcher_id = 6;</code>
+     * <code>uint32 watcher_id = 10;</code>
      * @return The watcherId.
      */
     @java.lang.Override
@@ -112,15 +105,26 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
       return watcherId_;
     }
 
-    public static final int ACTIVITY_ID_FIELD_NUMBER = 13;
+    public static final int ACTIVITY_ID_FIELD_NUMBER = 11;
     private int activityId_ = 0;
     /**
-     * <code>uint32 activity_id = 13;</code>
+     * <code>uint32 activity_id = 11;</code>
      * @return The activityId.
      */
     @java.lang.Override
     public int getActivityId() {
       return activityId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 13;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 13;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
-      }
       if (watcherId_ != 0) {
-        output.writeUInt32(6, watcherId_);
+        output.writeUInt32(10, watcherId_);
       }
       if (activityId_ != 0) {
-        output.writeUInt32(13, activityId_);
+        output.writeUInt32(11, activityId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(13, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
       if (watcherId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, watcherId_);
+          .computeUInt32Size(10, watcherId_);
       }
       if (activityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, activityId_);
+          .computeUInt32Size(11, activityId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(13, retcode_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.ActivityTakeWatcherRewardRspOuterClass.ActivityTakeWatcherRewardRsp other = (emu.grasscutter.net.proto.ActivityTakeWatcherRewardRspOuterClass.ActivityTakeWatcherRewardRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getWatcherId()
           != other.getWatcherId()) return false;
       if (getActivityId()
           != other.getActivityId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +207,12 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + WATCHER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getWatcherId();
       hash = (37 * hash) + ACTIVITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getActivityId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28991
+     * </pre>
+     *
      * Protobuf type {@code ActivityTakeWatcherRewardRsp}
      */
     public static final class Builder extends
@@ -340,9 +348,9 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         watcherId_ = 0;
         activityId_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -377,13 +385,13 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
       private void buildPartial0(emu.grasscutter.net.proto.ActivityTakeWatcherRewardRspOuterClass.ActivityTakeWatcherRewardRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.watcherId_ = watcherId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.activityId_ = activityId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.retcode_ = retcode_;
         }
       }
 
@@ -399,14 +407,14 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ActivityTakeWatcherRewardRspOuterClass.ActivityTakeWatcherRewardRsp other) {
         if (other == emu.grasscutter.net.proto.ActivityTakeWatcherRewardRspOuterClass.ActivityTakeWatcherRewardRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getWatcherId() != 0) {
           setWatcherId(other.getWatcherId());
         }
         if (other.getActivityId() != 0) {
           setActivityId(other.getActivityId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,18 +440,18 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 24: {
-                retcode_ = input.readInt32();
+              case 80: {
+                watcherId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 48: {
-                watcherId_ = input.readUInt32();
+              } // case 80
+              case 88: {
+                activityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 88
               case 104: {
-                activityId_ = input.readUInt32();
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 104
@@ -464,41 +472,9 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int watcherId_ ;
       /**
-       * <code>uint32 watcher_id = 6;</code>
+       * <code>uint32 watcher_id = 10;</code>
        * @return The watcherId.
        */
       @java.lang.Override
@@ -506,23 +482,23 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
         return watcherId_;
       }
       /**
-       * <code>uint32 watcher_id = 6;</code>
+       * <code>uint32 watcher_id = 10;</code>
        * @param value The watcherId to set.
        * @return This builder for chaining.
        */
       public Builder setWatcherId(int value) {
 
         watcherId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 watcher_id = 6;</code>
+       * <code>uint32 watcher_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearWatcherId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         watcherId_ = 0;
         onChanged();
         return this;
@@ -530,7 +506,7 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
 
       private int activityId_ ;
       /**
-       * <code>uint32 activity_id = 13;</code>
+       * <code>uint32 activity_id = 11;</code>
        * @return The activityId.
        */
       @java.lang.Override
@@ -538,24 +514,56 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
         return activityId_;
       }
       /**
-       * <code>uint32 activity_id = 13;</code>
+       * <code>uint32 activity_id = 11;</code>
        * @param value The activityId to set.
        * @return This builder for chaining.
        */
       public Builder setActivityId(int value) {
 
         activityId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 activity_id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearActivityId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        activityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 13;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 13;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 activity_id = 13;</code>
+       * <code>int32 retcode = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearActivityId() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        activityId_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -626,9 +634,9 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
   static {
     java.lang.String[] descriptorData = {
       "\n\"ActivityTakeWatcherRewardRsp.proto\"X\n\034" +
-      "ActivityTakeWatcherRewardRsp\022\017\n\007retcode\030" +
-      "\003 \001(\005\022\022\n\nwatcher_id\030\006 \001(\r\022\023\n\013activity_id" +
-      "\030\r \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "ActivityTakeWatcherRewardRsp\022\022\n\nwatcher_" +
+      "id\030\n \001(\r\022\023\n\013activity_id\030\013 \001(\r\022\017\n\007retcode" +
+      "\030\r \001(\005B\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class ActivityTakeWatcherRewardRspOuterClass extends com.google.pro
     internal_static_ActivityTakeWatcherRewardRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ActivityTakeWatcherRewardRsp_descriptor,
-        new java.lang.String[] { "Retcode", "WatcherId", "ActivityId", });
+        new java.lang.String[] { "WatcherId", "ActivityId", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

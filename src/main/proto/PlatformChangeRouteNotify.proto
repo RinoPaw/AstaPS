@@ -1,12 +1,12 @@
-// 7.2 CmdId 1089
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
 import "PlatformInfo.proto";
 
+// CmdId: 20112
 message PlatformChangeRouteNotify {
-  PlatformInfo platform = 14;
-  uint32 entity_id = 1;
-  uint32 scene_time = 6;
+  PlatformInfo platform = 5;
+  uint32 entity_id = 8;
+  uint32 scene_time = 10;
 }

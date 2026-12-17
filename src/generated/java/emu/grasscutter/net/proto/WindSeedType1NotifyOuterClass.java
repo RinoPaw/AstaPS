@@ -31,18 +31,22 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bytes payload = 15;</code>
+     * <code>bytes payload = 4;</code>
      * @return The payload.
      */
     com.google.protobuf.ByteString getPayload();
 
     /**
-     * <code>uint32 config_id = 10;</code>
+     * <code>uint32 config_id = 11;</code>
      * @return The configId.
      */
     int getConfigId();
   }
   /**
+   * <pre>
+   * CmdId: 20249
+   * </pre>
+   *
    * Protobuf type {@code WindSeedType1Notify}
    */
   public static final class WindSeedType1Notify extends
@@ -85,10 +89,10 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.WindSeedType1NotifyOuterClass.WindSeedType1Notify.class, emu.grasscutter.net.proto.WindSeedType1NotifyOuterClass.WindSeedType1Notify.Builder.class);
     }
 
-    public static final int PAYLOAD_FIELD_NUMBER = 15;
+    public static final int PAYLOAD_FIELD_NUMBER = 4;
     private com.google.protobuf.ByteString payload_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes payload = 15;</code>
+     * <code>bytes payload = 4;</code>
      * @return The payload.
      */
     @java.lang.Override
@@ -96,10 +100,10 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
       return payload_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 10;
+    public static final int CONFIG_ID_FIELD_NUMBER = 11;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 10;</code>
+     * <code>uint32 config_id = 11;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -121,23 +125,23 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (configId_ != 0) {
-        output.writeUInt32(10, configId_);
-      }
       if (!payload_.isEmpty()) {
-        output.writeBytes(15, payload_);
+        output.writeBytes(4, payload_);
+      }
+      if (configId_ != 0) {
+        output.writeUInt32(11, configId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, configId_);
-      }
       if (!payload_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(15, payload_);
+          .computeBytesSize(4, payload_);
+      }
+      if (configId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, configId_);
       }
       return size;
     }
@@ -280,6 +284,10 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20249
+     * </pre>
+     *
      * Protobuf type {@code WindSeedType1Notify}
      */
     public static final class Builder extends
@@ -398,16 +406,16 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 80: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 80
-              case 122: {
+              case 34: {
                 payload_ = input.readBytes();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 122
+              } // case 34
+              case 88: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +435,7 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
 
       private com.google.protobuf.ByteString payload_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes payload = 15;</code>
+       * <code>bytes payload = 4;</code>
        * @return The payload.
        */
       @java.lang.Override
@@ -435,7 +443,7 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
         return payload_;
       }
       /**
-       * <code>bytes payload = 15;</code>
+       * <code>bytes payload = 4;</code>
        * @param value The payload to set.
        * @return This builder for chaining.
        */
@@ -447,7 +455,7 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>bytes payload = 15;</code>
+       * <code>bytes payload = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearPayload() {
@@ -459,7 +467,7 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 10;</code>
+       * <code>uint32 config_id = 11;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -467,7 +475,7 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 10;</code>
+       * <code>uint32 config_id = 11;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +487,7 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 config_id = 10;</code>
+       * <code>uint32 config_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -555,9 +563,9 @@ public final class WindSeedType1NotifyOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031WindSeedType1Notify.proto\"9\n\023WindSeedT" +
-      "ype1Notify\022\017\n\007payload\030\017 \001(\014\022\021\n\tconfig_id" +
-      "\030\n \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "ype1Notify\022\017\n\007payload\030\004 \001(\014\022\021\n\tconfig_id" +
+      "\030\013 \001(\rB:\n\031emu.grasscutter.net.protoB\035Win" +
+      "dSeedType1NotifyOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

@@ -5,11 +5,12 @@ option java_package = "emu.grasscutter.net.proto";
 import "UgcMusicBriefInfo.proto";
 import "UgcType.proto";
 
+// CmdId: 1187
 message GetUgcBriefInfoRsp {
-  int32 retcode = 5;
-  UgcType ugc_type = 12;
-  uint64 ugc_guid = 13;
+  uint64 ugc_guid = 2;
+  UgcType ugc_type = 6;
+  int32 retcode = 14;
   oneof brief {
-    UgcMusicBriefInfo music_brief_info = 4;
+    UgcMusicBriefInfo music_brief_info = 15;
   }
 }

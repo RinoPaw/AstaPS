@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalStructConfigData.proto";
+
+message CDLDKCLFBFM {
+  BeyondLocalStructConfigData GDGMEJNFMEB = 1;
+  BeyondLocalStructConfigData OGLGCMJMJND = 2;
+  uint32 PKBJEGLKAFK = 3;
+  uint32 LGOELDIMNCO = 4;
+  bool ACDJGGAJBOP = 5;
+}

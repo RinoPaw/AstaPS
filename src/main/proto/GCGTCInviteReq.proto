@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25109
+message GCGTCInviteReq {
+  uint32 character_id = 8;
+  uint32 level_id = 11;
+}

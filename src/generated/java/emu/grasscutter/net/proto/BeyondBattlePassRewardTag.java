@@ -31,32 +31,32 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._LevelTag level_tag = 6;</code>
+     * <code>._LevelTag level_tag = 10;</code>
      * @return Whether the levelTag field is set.
      */
     boolean hasLevelTag();
     /**
-     * <code>._LevelTag level_tag = 6;</code>
+     * <code>._LevelTag level_tag = 10;</code>
      * @return The levelTag.
      */
     emu.grasscutter.net.proto.LevelTag._LevelTag getLevelTag();
     /**
-     * <code>._LevelTag level_tag = 6;</code>
+     * <code>._LevelTag level_tag = 10;</code>
      */
     emu.grasscutter.net.proto.LevelTag._LevelTagOrBuilder getLevelTagOrBuilder();
 
     /**
-     * <code>._PaidTag paid_tag = 14;</code>
+     * <code>._PaidTag paid_tag = 15;</code>
      * @return Whether the paidTag field is set.
      */
     boolean hasPaidTag();
     /**
-     * <code>._PaidTag paid_tag = 14;</code>
+     * <code>._PaidTag paid_tag = 15;</code>
      * @return The paidTag.
      */
     emu.grasscutter.net.proto.PaidTag._PaidTag getPaidTag();
     /**
-     * <code>._PaidTag paid_tag = 14;</code>
+     * <code>._PaidTag paid_tag = 15;</code>
      */
     emu.grasscutter.net.proto.PaidTag._PaidTagOrBuilder getPaidTagOrBuilder();
 
@@ -110,8 +110,8 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
     public enum RewardTagCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      LEVEL_TAG(6),
-      PAID_TAG(14),
+      LEVEL_TAG(10),
+      PAID_TAG(15),
       REWARDTAG_NOT_SET(0);
       private final int value;
       private RewardTagCase(int value) {
@@ -129,8 +129,8 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
 
       public static RewardTagCase forNumber(int value) {
         switch (value) {
-          case 6: return LEVEL_TAG;
-          case 14: return PAID_TAG;
+          case 10: return LEVEL_TAG;
+          case 15: return PAID_TAG;
           case 0: return REWARDTAG_NOT_SET;
           default: return null;
         }
@@ -146,63 +146,63 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
           rewardTagCase_);
     }
 
-    public static final int LEVEL_TAG_FIELD_NUMBER = 6;
+    public static final int LEVEL_TAG_FIELD_NUMBER = 10;
     /**
-     * <code>._LevelTag level_tag = 6;</code>
+     * <code>._LevelTag level_tag = 10;</code>
      * @return Whether the levelTag field is set.
      */
     @java.lang.Override
     public boolean hasLevelTag() {
-      return rewardTagCase_ == 6;
+      return rewardTagCase_ == 10;
     }
     /**
-     * <code>._LevelTag level_tag = 6;</code>
+     * <code>._LevelTag level_tag = 10;</code>
      * @return The levelTag.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LevelTag._LevelTag getLevelTag() {
-      if (rewardTagCase_ == 6) {
+      if (rewardTagCase_ == 10) {
          return (emu.grasscutter.net.proto.LevelTag._LevelTag) rewardTag_;
       }
       return emu.grasscutter.net.proto.LevelTag._LevelTag.getDefaultInstance();
     }
     /**
-     * <code>._LevelTag level_tag = 6;</code>
+     * <code>._LevelTag level_tag = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.LevelTag._LevelTagOrBuilder getLevelTagOrBuilder() {
-      if (rewardTagCase_ == 6) {
+      if (rewardTagCase_ == 10) {
          return (emu.grasscutter.net.proto.LevelTag._LevelTag) rewardTag_;
       }
       return emu.grasscutter.net.proto.LevelTag._LevelTag.getDefaultInstance();
     }
 
-    public static final int PAID_TAG_FIELD_NUMBER = 14;
+    public static final int PAID_TAG_FIELD_NUMBER = 15;
     /**
-     * <code>._PaidTag paid_tag = 14;</code>
+     * <code>._PaidTag paid_tag = 15;</code>
      * @return Whether the paidTag field is set.
      */
     @java.lang.Override
     public boolean hasPaidTag() {
-      return rewardTagCase_ == 14;
+      return rewardTagCase_ == 15;
     }
     /**
-     * <code>._PaidTag paid_tag = 14;</code>
+     * <code>._PaidTag paid_tag = 15;</code>
      * @return The paidTag.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PaidTag._PaidTag getPaidTag() {
-      if (rewardTagCase_ == 14) {
+      if (rewardTagCase_ == 15) {
          return (emu.grasscutter.net.proto.PaidTag._PaidTag) rewardTag_;
       }
       return emu.grasscutter.net.proto.PaidTag._PaidTag.getDefaultInstance();
     }
     /**
-     * <code>._PaidTag paid_tag = 14;</code>
+     * <code>._PaidTag paid_tag = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PaidTag._PaidTagOrBuilder getPaidTagOrBuilder() {
-      if (rewardTagCase_ == 14) {
+      if (rewardTagCase_ == 15) {
          return (emu.grasscutter.net.proto.PaidTag._PaidTag) rewardTag_;
       }
       return emu.grasscutter.net.proto.PaidTag._PaidTag.getDefaultInstance();
@@ -222,23 +222,23 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (rewardTagCase_ == 6) {
-        output.writeMessage(6, (emu.grasscutter.net.proto.LevelTag._LevelTag) rewardTag_);
+      if (rewardTagCase_ == 10) {
+        output.writeMessage(10, (emu.grasscutter.net.proto.LevelTag._LevelTag) rewardTag_);
       }
-      if (rewardTagCase_ == 14) {
-        output.writeMessage(14, (emu.grasscutter.net.proto.PaidTag._PaidTag) rewardTag_);
+      if (rewardTagCase_ == 15) {
+        output.writeMessage(15, (emu.grasscutter.net.proto.PaidTag._PaidTag) rewardTag_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (rewardTagCase_ == 6) {
+      if (rewardTagCase_ == 10) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, (emu.grasscutter.net.proto.LevelTag._LevelTag) rewardTag_);
+          .computeMessageSize(10, (emu.grasscutter.net.proto.LevelTag._LevelTag) rewardTag_);
       }
-      if (rewardTagCase_ == 14) {
+      if (rewardTagCase_ == 15) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, (emu.grasscutter.net.proto.PaidTag._PaidTag) rewardTag_);
+          .computeMessageSize(15, (emu.grasscutter.net.proto.PaidTag._PaidTag) rewardTag_);
       }
       return size;
     }
@@ -266,11 +266,11 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
 
       if (!getRewardTagCase().equals(other.getRewardTagCase())) return false;
       switch (rewardTagCase_) {
-        case 6:
+        case 10:
           if (!getLevelTag()
               .equals(other.getLevelTag())) return false;
           break;
-        case 14:
+        case 15:
           if (!getPaidTag()
               .equals(other.getPaidTag())) return false;
           break;
@@ -289,11 +289,11 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
       switch (rewardTagCase_) {
-        case 6:
+        case 10:
           hash = (37 * hash) + LEVEL_TAG_FIELD_NUMBER;
           hash = (53 * hash) + getLevelTag().hashCode();
           break;
-        case 14:
+        case 15:
           hash = (37 * hash) + PAID_TAG_FIELD_NUMBER;
           hash = (53 * hash) + getPaidTag().hashCode();
           break;
@@ -478,11 +478,11 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
       private void buildPartialOneofs(emu.grasscutter.net.proto.BeyondBattlePassRewardTag._BeyondBattlePassRewardTag result) {
         result.rewardTagCase_ = rewardTagCase_;
         result.rewardTag_ = this.rewardTag_;
-        if (rewardTagCase_ == 6 &&
+        if (rewardTagCase_ == 10 &&
             levelTagBuilder_ != null) {
           result.rewardTag_ = levelTagBuilder_.build();
         }
-        if (rewardTagCase_ == 14 &&
+        if (rewardTagCase_ == 15 &&
             paidTagBuilder_ != null) {
           result.rewardTag_ = paidTagBuilder_.build();
         }
@@ -537,20 +537,20 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 82: {
                 input.readMessage(
                     internalGetLevelTagFieldBuilder().getBuilder(),
                     extensionRegistry);
-                rewardTagCase_ = 6;
+                rewardTagCase_ = 10;
                 break;
-              } // case 50
-              case 114: {
+              } // case 82
+              case 122: {
                 input.readMessage(
                     internalGetPaidTagFieldBuilder().getBuilder(),
                     extensionRegistry);
-                rewardTagCase_ = 14;
+                rewardTagCase_ = 15;
                 break;
-              } // case 114
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -586,33 +586,33 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LevelTag._LevelTag, emu.grasscutter.net.proto.LevelTag._LevelTag.Builder, emu.grasscutter.net.proto.LevelTag._LevelTagOrBuilder> levelTagBuilder_;
       /**
-       * <code>._LevelTag level_tag = 6;</code>
+       * <code>._LevelTag level_tag = 10;</code>
        * @return Whether the levelTag field is set.
        */
       @java.lang.Override
       public boolean hasLevelTag() {
-        return rewardTagCase_ == 6;
+        return rewardTagCase_ == 10;
       }
       /**
-       * <code>._LevelTag level_tag = 6;</code>
+       * <code>._LevelTag level_tag = 10;</code>
        * @return The levelTag.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LevelTag._LevelTag getLevelTag() {
         if (levelTagBuilder_ == null) {
-          if (rewardTagCase_ == 6) {
+          if (rewardTagCase_ == 10) {
             return (emu.grasscutter.net.proto.LevelTag._LevelTag) rewardTag_;
           }
           return emu.grasscutter.net.proto.LevelTag._LevelTag.getDefaultInstance();
         } else {
-          if (rewardTagCase_ == 6) {
+          if (rewardTagCase_ == 10) {
             return levelTagBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.LevelTag._LevelTag.getDefaultInstance();
         }
       }
       /**
-       * <code>._LevelTag level_tag = 6;</code>
+       * <code>._LevelTag level_tag = 10;</code>
        */
       public Builder setLevelTag(emu.grasscutter.net.proto.LevelTag._LevelTag value) {
         if (levelTagBuilder_ == null) {
@@ -622,11 +622,11 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         } else {
           levelTagBuilder_.setMessage(value);
         }
-        rewardTagCase_ = 6;
+        rewardTagCase_ = 10;
         return this;
       }
       /**
-       * <code>._LevelTag level_tag = 6;</code>
+       * <code>._LevelTag level_tag = 10;</code>
        */
       public Builder setLevelTag(
           emu.grasscutter.net.proto.LevelTag._LevelTag.Builder builderForValue) {
@@ -636,15 +636,15 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         } else {
           levelTagBuilder_.setMessage(builderForValue.build());
         }
-        rewardTagCase_ = 6;
+        rewardTagCase_ = 10;
         return this;
       }
       /**
-       * <code>._LevelTag level_tag = 6;</code>
+       * <code>._LevelTag level_tag = 10;</code>
        */
       public Builder mergeLevelTag(emu.grasscutter.net.proto.LevelTag._LevelTag value) {
         if (levelTagBuilder_ == null) {
-          if (rewardTagCase_ == 6 &&
+          if (rewardTagCase_ == 10 &&
               rewardTag_ != emu.grasscutter.net.proto.LevelTag._LevelTag.getDefaultInstance()) {
             rewardTag_ = emu.grasscutter.net.proto.LevelTag._LevelTag.newBuilder((emu.grasscutter.net.proto.LevelTag._LevelTag) rewardTag_)
                 .mergeFrom(value).buildPartial();
@@ -653,27 +653,27 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
           }
           onChanged();
         } else {
-          if (rewardTagCase_ == 6) {
+          if (rewardTagCase_ == 10) {
             levelTagBuilder_.mergeFrom(value);
           } else {
             levelTagBuilder_.setMessage(value);
           }
         }
-        rewardTagCase_ = 6;
+        rewardTagCase_ = 10;
         return this;
       }
       /**
-       * <code>._LevelTag level_tag = 6;</code>
+       * <code>._LevelTag level_tag = 10;</code>
        */
       public Builder clearLevelTag() {
         if (levelTagBuilder_ == null) {
-          if (rewardTagCase_ == 6) {
+          if (rewardTagCase_ == 10) {
             rewardTagCase_ = 0;
             rewardTag_ = null;
             onChanged();
           }
         } else {
-          if (rewardTagCase_ == 6) {
+          if (rewardTagCase_ == 10) {
             rewardTagCase_ = 0;
             rewardTag_ = null;
           }
@@ -682,33 +682,33 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>._LevelTag level_tag = 6;</code>
+       * <code>._LevelTag level_tag = 10;</code>
        */
       public emu.grasscutter.net.proto.LevelTag._LevelTag.Builder getLevelTagBuilder() {
         return internalGetLevelTagFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LevelTag level_tag = 6;</code>
+       * <code>._LevelTag level_tag = 10;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.LevelTag._LevelTagOrBuilder getLevelTagOrBuilder() {
-        if ((rewardTagCase_ == 6) && (levelTagBuilder_ != null)) {
+        if ((rewardTagCase_ == 10) && (levelTagBuilder_ != null)) {
           return levelTagBuilder_.getMessageOrBuilder();
         } else {
-          if (rewardTagCase_ == 6) {
+          if (rewardTagCase_ == 10) {
             return (emu.grasscutter.net.proto.LevelTag._LevelTag) rewardTag_;
           }
           return emu.grasscutter.net.proto.LevelTag._LevelTag.getDefaultInstance();
         }
       }
       /**
-       * <code>._LevelTag level_tag = 6;</code>
+       * <code>._LevelTag level_tag = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.LevelTag._LevelTag, emu.grasscutter.net.proto.LevelTag._LevelTag.Builder, emu.grasscutter.net.proto.LevelTag._LevelTagOrBuilder> 
           internalGetLevelTagFieldBuilder() {
         if (levelTagBuilder_ == null) {
-          if (!(rewardTagCase_ == 6)) {
+          if (!(rewardTagCase_ == 10)) {
             rewardTag_ = emu.grasscutter.net.proto.LevelTag._LevelTag.getDefaultInstance();
           }
           levelTagBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -718,7 +718,7 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
                   isClean());
           rewardTag_ = null;
         }
-        rewardTagCase_ = 6;
+        rewardTagCase_ = 10;
         onChanged();
         return levelTagBuilder_;
       }
@@ -726,33 +726,33 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PaidTag._PaidTag, emu.grasscutter.net.proto.PaidTag._PaidTag.Builder, emu.grasscutter.net.proto.PaidTag._PaidTagOrBuilder> paidTagBuilder_;
       /**
-       * <code>._PaidTag paid_tag = 14;</code>
+       * <code>._PaidTag paid_tag = 15;</code>
        * @return Whether the paidTag field is set.
        */
       @java.lang.Override
       public boolean hasPaidTag() {
-        return rewardTagCase_ == 14;
+        return rewardTagCase_ == 15;
       }
       /**
-       * <code>._PaidTag paid_tag = 14;</code>
+       * <code>._PaidTag paid_tag = 15;</code>
        * @return The paidTag.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PaidTag._PaidTag getPaidTag() {
         if (paidTagBuilder_ == null) {
-          if (rewardTagCase_ == 14) {
+          if (rewardTagCase_ == 15) {
             return (emu.grasscutter.net.proto.PaidTag._PaidTag) rewardTag_;
           }
           return emu.grasscutter.net.proto.PaidTag._PaidTag.getDefaultInstance();
         } else {
-          if (rewardTagCase_ == 14) {
+          if (rewardTagCase_ == 15) {
             return paidTagBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.PaidTag._PaidTag.getDefaultInstance();
         }
       }
       /**
-       * <code>._PaidTag paid_tag = 14;</code>
+       * <code>._PaidTag paid_tag = 15;</code>
        */
       public Builder setPaidTag(emu.grasscutter.net.proto.PaidTag._PaidTag value) {
         if (paidTagBuilder_ == null) {
@@ -762,11 +762,11 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         } else {
           paidTagBuilder_.setMessage(value);
         }
-        rewardTagCase_ = 14;
+        rewardTagCase_ = 15;
         return this;
       }
       /**
-       * <code>._PaidTag paid_tag = 14;</code>
+       * <code>._PaidTag paid_tag = 15;</code>
        */
       public Builder setPaidTag(
           emu.grasscutter.net.proto.PaidTag._PaidTag.Builder builderForValue) {
@@ -776,15 +776,15 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         } else {
           paidTagBuilder_.setMessage(builderForValue.build());
         }
-        rewardTagCase_ = 14;
+        rewardTagCase_ = 15;
         return this;
       }
       /**
-       * <code>._PaidTag paid_tag = 14;</code>
+       * <code>._PaidTag paid_tag = 15;</code>
        */
       public Builder mergePaidTag(emu.grasscutter.net.proto.PaidTag._PaidTag value) {
         if (paidTagBuilder_ == null) {
-          if (rewardTagCase_ == 14 &&
+          if (rewardTagCase_ == 15 &&
               rewardTag_ != emu.grasscutter.net.proto.PaidTag._PaidTag.getDefaultInstance()) {
             rewardTag_ = emu.grasscutter.net.proto.PaidTag._PaidTag.newBuilder((emu.grasscutter.net.proto.PaidTag._PaidTag) rewardTag_)
                 .mergeFrom(value).buildPartial();
@@ -793,27 +793,27 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
           }
           onChanged();
         } else {
-          if (rewardTagCase_ == 14) {
+          if (rewardTagCase_ == 15) {
             paidTagBuilder_.mergeFrom(value);
           } else {
             paidTagBuilder_.setMessage(value);
           }
         }
-        rewardTagCase_ = 14;
+        rewardTagCase_ = 15;
         return this;
       }
       /**
-       * <code>._PaidTag paid_tag = 14;</code>
+       * <code>._PaidTag paid_tag = 15;</code>
        */
       public Builder clearPaidTag() {
         if (paidTagBuilder_ == null) {
-          if (rewardTagCase_ == 14) {
+          if (rewardTagCase_ == 15) {
             rewardTagCase_ = 0;
             rewardTag_ = null;
             onChanged();
           }
         } else {
-          if (rewardTagCase_ == 14) {
+          if (rewardTagCase_ == 15) {
             rewardTagCase_ = 0;
             rewardTag_ = null;
           }
@@ -822,33 +822,33 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>._PaidTag paid_tag = 14;</code>
+       * <code>._PaidTag paid_tag = 15;</code>
        */
       public emu.grasscutter.net.proto.PaidTag._PaidTag.Builder getPaidTagBuilder() {
         return internalGetPaidTagFieldBuilder().getBuilder();
       }
       /**
-       * <code>._PaidTag paid_tag = 14;</code>
+       * <code>._PaidTag paid_tag = 15;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PaidTag._PaidTagOrBuilder getPaidTagOrBuilder() {
-        if ((rewardTagCase_ == 14) && (paidTagBuilder_ != null)) {
+        if ((rewardTagCase_ == 15) && (paidTagBuilder_ != null)) {
           return paidTagBuilder_.getMessageOrBuilder();
         } else {
-          if (rewardTagCase_ == 14) {
+          if (rewardTagCase_ == 15) {
             return (emu.grasscutter.net.proto.PaidTag._PaidTag) rewardTag_;
           }
           return emu.grasscutter.net.proto.PaidTag._PaidTag.getDefaultInstance();
         }
       }
       /**
-       * <code>._PaidTag paid_tag = 14;</code>
+       * <code>._PaidTag paid_tag = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PaidTag._PaidTag, emu.grasscutter.net.proto.PaidTag._PaidTag.Builder, emu.grasscutter.net.proto.PaidTag._PaidTagOrBuilder> 
           internalGetPaidTagFieldBuilder() {
         if (paidTagBuilder_ == null) {
-          if (!(rewardTagCase_ == 14)) {
+          if (!(rewardTagCase_ == 15)) {
             rewardTag_ = emu.grasscutter.net.proto.PaidTag._PaidTag.getDefaultInstance();
           }
           paidTagBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -858,7 +858,7 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
                   isClean());
           rewardTag_ = null;
         }
-        rewardTagCase_ = 14;
+        rewardTagCase_ = 15;
         onChanged();
         return paidTagBuilder_;
       }
@@ -930,8 +930,8 @@ public final class BeyondBattlePassRewardTag extends com.google.protobuf.Generat
     java.lang.String[] descriptorData = {
       "\n _BeyondBattlePassRewardTag.proto\032\017_Lev" +
       "elTag.proto\032\016_PaidTag.proto\"j\n\032_BeyondBa" +
-      "ttlePassRewardTag\022\037\n\tlevel_tag\030\006 \001(\0132\n._" +
-      "LevelTagH\000\022\035\n\010paid_tag\030\016 \001(\0132\t._PaidTagH" +
+      "ttlePassRewardTag\022\037\n\tlevel_tag\030\n \001(\0132\n._" +
+      "LevelTagH\000\022\035\n\010paid_tag\030\017 \001(\0132\t._PaidTagH" +
       "\000B\014\n\nreward_tagB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };

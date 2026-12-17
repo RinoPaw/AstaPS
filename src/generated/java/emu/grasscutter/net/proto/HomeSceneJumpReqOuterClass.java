@@ -37,6 +37,10 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
     boolean getIsEnterRoomScene();
   }
   /**
+   * <pre>
+   * CmdId: 1686
+   * </pre>
+   *
    * Protobuf type {@code HomeSceneJumpReq}
    */
   public static final class HomeSceneJumpReq extends
@@ -252,6 +256,10 @@ public final class HomeSceneJumpReqOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1686
+     * </pre>
+     *
      * Protobuf type {@code HomeSceneJumpReq}
      */
     public static final class Builder extends

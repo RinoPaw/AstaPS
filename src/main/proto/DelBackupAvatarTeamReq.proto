@@ -1,8 +1,8 @@
-// 7.2 CmdId 2864
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 994
 message DelBackupAvatarTeamReq {
-  uint32 backup_avatar_team_id = 5;
+  uint32 backup_avatar_team_id = 7;
 }

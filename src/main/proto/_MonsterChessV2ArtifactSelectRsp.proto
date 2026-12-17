@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_MonsterChessV2ArtifactSelectRspOuterClass";
+
+// CmdId: 29137
+message _MonsterChessV2ArtifactSelectRsp {
+  int32 retcode = 1;
+  uint32 _artifact_id = 8;
+  uint32 card_id = 10;
+}

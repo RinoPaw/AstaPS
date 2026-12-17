@@ -31,6 +31,12 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 pool_id = 1;</code>
+     * @return The poolId.
+     */
+    int getPoolId();
+
+    /**
      * <code>repeated uint32 fish_area_list = 2;</code>
      * @return A list containing the fishAreaList.
      */
@@ -52,12 +58,6 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
      * @return The todayFishNum.
      */
     int getTodayFishNum();
-
-    /**
-     * <code>uint32 pool_id = 1;</code>
-     * @return The poolId.
-     */
-    int getPoolId();
   }
   /**
    * Protobuf type {@code FishPoolInfo}
@@ -102,6 +102,17 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.FishPoolInfoOuterClass.FishPoolInfo.class, emu.grasscutter.net.proto.FishPoolInfoOuterClass.FishPoolInfo.Builder.class);
     }
 
+    public static final int POOL_ID_FIELD_NUMBER = 1;
+    private int poolId_ = 0;
+    /**
+     * <code>uint32 pool_id = 1;</code>
+     * @return The poolId.
+     */
+    @java.lang.Override
+    public int getPoolId() {
+      return poolId_;
+    }
+
     public static final int FISH_AREA_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList fishAreaList_ =
@@ -141,17 +152,6 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public int getTodayFishNum() {
       return todayFishNum_;
-    }
-
-    public static final int POOL_ID_FIELD_NUMBER = 1;
-    private int poolId_ = 0;
-    /**
-     * <code>uint32 pool_id = 1;</code>
-     * @return The poolId.
-     */
-    @java.lang.Override
-    public int getPoolId() {
-      return poolId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -232,12 +232,12 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.FishPoolInfoOuterClass.FishPoolInfo other = (emu.grasscutter.net.proto.FishPoolInfoOuterClass.FishPoolInfo) obj;
 
+      if (getPoolId()
+          != other.getPoolId()) return false;
       if (!getFishAreaListList()
           .equals(other.getFishAreaListList())) return false;
       if (getTodayFishNum()
           != other.getTodayFishNum()) return false;
-      if (getPoolId()
-          != other.getPoolId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -249,14 +249,14 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + POOL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPoolId();
       if (getFishAreaListCount() > 0) {
         hash = (37 * hash) + FISH_AREA_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getFishAreaListList().hashCode();
       }
       hash = (37 * hash) + TODAY_FISH_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getTodayFishNum();
-      hash = (37 * hash) + POOL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPoolId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -388,9 +388,9 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        poolId_ = 0;
         fishAreaList_ = emptyIntList();
         todayFishNum_ = 0;
-        poolId_ = 0;
         return this;
       }
 
@@ -425,14 +425,14 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.FishPoolInfoOuterClass.FishPoolInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.poolId_ = poolId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           fishAreaList_.makeImmutable();
           result.fishAreaList_ = fishAreaList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.todayFishNum_ = todayFishNum_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.poolId_ = poolId_;
+          result.todayFishNum_ = todayFishNum_;
         }
       }
 
@@ -448,11 +448,14 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FishPoolInfoOuterClass.FishPoolInfo other) {
         if (other == emu.grasscutter.net.proto.FishPoolInfoOuterClass.FishPoolInfo.getDefaultInstance()) return this;
+        if (other.getPoolId() != 0) {
+          setPoolId(other.getPoolId());
+        }
         if (!other.fishAreaList_.isEmpty()) {
           if (fishAreaList_.isEmpty()) {
             fishAreaList_ = other.fishAreaList_;
             fishAreaList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureFishAreaListIsMutable();
             fishAreaList_.addAll(other.fishAreaList_);
@@ -461,9 +464,6 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
         }
         if (other.getTodayFishNum() != 0) {
           setTodayFishNum(other.getTodayFishNum());
-        }
-        if (other.getPoolId() != 0) {
-          setPoolId(other.getPoolId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -491,7 +491,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 poolId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -512,7 +512,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
               } // case 18
               case 24: {
                 todayFishNum_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -532,12 +532,44 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
+      private int poolId_ ;
+      /**
+       * <code>uint32 pool_id = 1;</code>
+       * @return The poolId.
+       */
+      @java.lang.Override
+      public int getPoolId() {
+        return poolId_;
+      }
+      /**
+       * <code>uint32 pool_id = 1;</code>
+       * @param value The poolId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPoolId(int value) {
+
+        poolId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 pool_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPoolId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        poolId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList fishAreaList_ = emptyIntList();
       private void ensureFishAreaListIsMutable() {
         if (!fishAreaList_.isModifiable()) {
           fishAreaList_ = makeMutableCopy(fishAreaList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <code>repeated uint32 fish_area_list = 2;</code>
@@ -574,7 +606,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
 
         ensureFishAreaListIsMutable();
         fishAreaList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -587,7 +619,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
 
         ensureFishAreaListIsMutable();
         fishAreaList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -601,7 +633,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
         ensureFishAreaListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, fishAreaList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -611,7 +643,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearFishAreaList() {
         fishAreaList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -633,7 +665,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
       public Builder setTodayFishNum(int value) {
 
         todayFishNum_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -642,40 +674,8 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearTodayFishNum() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        todayFishNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int poolId_ ;
-      /**
-       * <code>uint32 pool_id = 1;</code>
-       * @return The poolId.
-       */
-      @java.lang.Override
-      public int getPoolId() {
-        return poolId_;
-      }
-      /**
-       * <code>uint32 pool_id = 1;</code>
-       * @param value The poolId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPoolId(int value) {
-
-        poolId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 pool_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPoolId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        poolId_ = 0;
+        todayFishNum_ = 0;
         onChanged();
         return this;
       }
@@ -745,9 +745,9 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022FishPoolInfo.proto\"O\n\014FishPoolInfo\022\026\n\016" +
-      "fish_area_list\030\002 \003(\r\022\026\n\016today_fish_num\030\003" +
-      " \001(\r\022\017\n\007pool_id\030\001 \001(\rB\033\n\031emu.grasscutter" +
+      "\n\022FishPoolInfo.proto\"O\n\014FishPoolInfo\022\017\n\007" +
+      "pool_id\030\001 \001(\r\022\026\n\016fish_area_list\030\002 \003(\r\022\026\n" +
+      "\016today_fish_num\030\003 \001(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -759,7 +759,7 @@ public final class FishPoolInfoOuterClass extends com.google.protobuf.GeneratedF
     internal_static_FishPoolInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FishPoolInfo_descriptor,
-        new java.lang.String[] { "FishAreaList", "TodayFishNum", "PoolId", });
+        new java.lang.String[] { "PoolId", "FishAreaList", "TodayFishNum", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

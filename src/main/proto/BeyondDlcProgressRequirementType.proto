@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondDlcProgressRequirementType {
+  BeyondDlcProgressRequirementType_NONE = 0;
+  BeyondDlcProgressRequirementType_RANK_LIST = 1;
+  BeyondDlcProgressRequirementType_TIER = 2;
+  BeyondDlcProgressRequirementType_PLATINUM_ACHIEVEMENT = 3;
+}

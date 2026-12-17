@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActivityAvatarInfo.proto";
+
+message CIGPINLGHGG {
+  bool is_finish = 5;
+  uint32 level_id = 7;
+  repeated _ActivityAvatarInfo FEEIKBBFJAJ = 10;
+  bool is_open = 12;
+  uint32 best_score = 14;
+}

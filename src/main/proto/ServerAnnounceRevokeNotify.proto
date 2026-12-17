@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28672
 message ServerAnnounceRevokeNotify {
-  repeated uint32 config_id_list = 8;
+  repeated uint32 config_id_list = 15;
 }

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GameplayRecommendationElementReliquaryResponse.proto";
+import "GameplayRecommendationReliquaryResponse.proto";
+import "_GameplayRecommendationElementReliquarySetResponse.proto";
+import "_GameplayRecommendationReliquarySetResponse.proto";
+
+// CmdId: 9432
+message GetReliquaryRecommendationRsp {
+  repeated GameplayRecommendationReliquaryResponse reliquary_list = 1;
+  uint32 avatar_id = 7;
+  _GameplayRecommendationReliquarySetResponse reliquary_set = 8;
+  int32 retcode = 9;
+  repeated GameplayRecommendationElementReliquaryResponse element_reliquary_list = 12;
+  _GameplayRecommendationElementReliquarySetResponse element_reliquary_set = 13;
+  uint32 element_type = 14;
+}

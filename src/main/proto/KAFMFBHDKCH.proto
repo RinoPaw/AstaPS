@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message KAFMFBHDKCH {
+  uint32 KCAMAIFAHFM = 4;
+  fixed32 begin_time = 5;
+  fixed32 end_time = 7;
+  uint32 DAIPLOOCBOF = 9;
+}

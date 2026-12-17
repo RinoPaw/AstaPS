@@ -4,14 +4,14 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "StoreType.proto";
 
+// CmdId: 8714
 message StoreWeightLimitNotify {
-  // Verified native 7.2 fields. Per-category semantic names remain unresolved.
-  uint32 PHDOBIIMHLB = 1;
-  uint32 ADCHFHMCOJG = 4;
-  uint32 NAEDDJBKCFC = 5;
-  uint32 DECHDEGPBOE = 7;
-  uint32 CKHIAGMBNCC = 9;
-  uint32 GGGJAGOKMCI = 14;
-  StoreType store_type = 6;
+  uint32 weapon_count_limit = 1;
   uint32 weight_limit = 2;
+  uint32 _beyond_hall_facility_count_limit = 3;
+  uint32 material_count_limit = 8;
+  uint32 furniture_count_limit = 9;
+  uint32 reliquary_count_limit = 11;
+  StoreType store_type = 12;
+  uint32 item_count_limit = 14;
 }

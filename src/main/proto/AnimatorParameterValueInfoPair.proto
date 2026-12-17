@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "AnimatorParameterValueInfo.proto";
 
 message AnimatorParameterValueInfoPair {
-  AnimatorParameterValueInfo animator_para = 2;
   int32 name_id = 1;
+  AnimatorParameterValueInfo animator_para = 2;
 }

@@ -31,6 +31,18 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
+     * <code>bool is_have_try = 2;</code>
+     * @return The isHaveTry.
+     */
+    boolean getIsHaveTry();
+
+    /**
      * <code>.RogueDiaryDungeonRecord best_record = 3;</code>
      * @return Whether the bestRecord field is set.
      */
@@ -44,18 +56,6 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
      * <code>.RogueDiaryDungeonRecord best_record = 3;</code>
      */
     emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecordOrBuilder getBestRecordOrBuilder();
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
-
-    /**
-     * <code>bool is_have_try = 2;</code>
-     * @return The isHaveTry.
-     */
-    boolean getIsHaveTry();
   }
   /**
    * Protobuf type {@code RogueDiaryStageInfo}
@@ -100,6 +100,28 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
+    public static final int IS_HAVE_TRY_FIELD_NUMBER = 2;
+    private boolean isHaveTry_ = false;
+    /**
+     * <code>bool is_have_try = 2;</code>
+     * @return The isHaveTry.
+     */
+    @java.lang.Override
+    public boolean getIsHaveTry() {
+      return isHaveTry_;
+    }
+
     public static final int BEST_RECORD_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord bestRecord_;
     /**
@@ -124,28 +146,6 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecordOrBuilder getBestRecordOrBuilder() {
       return bestRecord_ == null ? emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord.getDefaultInstance() : bestRecord_;
-    }
-
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
-    public static final int IS_HAVE_TRY_FIELD_NUMBER = 2;
-    private boolean isHaveTry_ = false;
-    /**
-     * <code>bool is_have_try = 2;</code>
-     * @return The isHaveTry.
-     */
-    @java.lang.Override
-    public boolean getIsHaveTry() {
-      return isHaveTry_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -211,15 +211,15 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo other = (emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo) obj;
 
+      if (getStageId()
+          != other.getStageId()) return false;
+      if (getIsHaveTry()
+          != other.getIsHaveTry()) return false;
       if (hasBestRecord() != other.hasBestRecord()) return false;
       if (hasBestRecord()) {
         if (!getBestRecord()
             .equals(other.getBestRecord())) return false;
       }
-      if (getStageId()
-          != other.getStageId()) return false;
-      if (getIsHaveTry()
-          != other.getIsHaveTry()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,15 +231,15 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasBestRecord()) {
-        hash = (37 * hash) + BEST_RECORD_FIELD_NUMBER;
-        hash = (53 * hash) + getBestRecord().hashCode();
-      }
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_HAVE_TRY_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsHaveTry());
+      if (hasBestRecord()) {
+        hash = (37 * hash) + BEST_RECORD_FIELD_NUMBER;
+        hash = (53 * hash) + getBestRecord().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -377,13 +377,13 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        stageId_ = 0;
+        isHaveTry_ = false;
         bestRecord_ = null;
         if (bestRecordBuilder_ != null) {
           bestRecordBuilder_.dispose();
           bestRecordBuilder_ = null;
         }
-        stageId_ = 0;
-        isHaveTry_ = false;
         return this;
       }
 
@@ -417,18 +417,18 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
 
       private void buildPartial0(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.stageId_ = stageId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isHaveTry_ = isHaveTry_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.bestRecord_ = bestRecordBuilder_ == null
               ? bestRecord_
               : bestRecordBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.stageId_ = stageId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isHaveTry_ = isHaveTry_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -445,14 +445,14 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo other) {
         if (other == emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.getDefaultInstance()) return this;
-        if (other.hasBestRecord()) {
-          mergeBestRecord(other.getBestRecord());
-        }
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
         if (other.getIsHaveTry() != false) {
           setIsHaveTry(other.getIsHaveTry());
+        }
+        if (other.hasBestRecord()) {
+          mergeBestRecord(other.getBestRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -480,19 +480,19 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isHaveTry_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 input.readMessage(
                     internalGetBestRecordFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               default: {
@@ -512,6 +512,70 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isHaveTry_ ;
+      /**
+       * <code>bool is_have_try = 2;</code>
+       * @return The isHaveTry.
+       */
+      @java.lang.Override
+      public boolean getIsHaveTry() {
+        return isHaveTry_;
+      }
+      /**
+       * <code>bool is_have_try = 2;</code>
+       * @param value The isHaveTry to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsHaveTry(boolean value) {
+
+        isHaveTry_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_have_try = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsHaveTry() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isHaveTry_ = false;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord bestRecord_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord, emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord.Builder, emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecordOrBuilder> bestRecordBuilder_;
@@ -520,7 +584,7 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
        * @return Whether the bestRecord field is set.
        */
       public boolean hasBestRecord() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.RogueDiaryDungeonRecord best_record = 3;</code>
@@ -543,7 +607,7 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
         } else {
           bestRecordBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -557,7 +621,7 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
         } else {
           bestRecordBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -566,7 +630,7 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder mergeBestRecord(emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord value) {
         if (bestRecordBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             bestRecord_ != null &&
             bestRecord_ != emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord.getDefaultInstance()) {
             getBestRecordBuilder().mergeFrom(value);
@@ -577,7 +641,7 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
           bestRecordBuilder_.mergeFrom(value);
         }
         if (bestRecord_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -586,7 +650,7 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
        * <code>.RogueDiaryDungeonRecord best_record = 3;</code>
        */
       public Builder clearBestRecord() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         bestRecord_ = null;
         if (bestRecordBuilder_ != null) {
           bestRecordBuilder_.dispose();
@@ -599,7 +663,7 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
        * <code>.RogueDiaryDungeonRecord best_record = 3;</code>
        */
       public emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.RogueDiaryDungeonRecord.Builder getBestRecordBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetBestRecordFieldBuilder().getBuilder();
       }
@@ -629,70 +693,6 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
           bestRecord_ = null;
         }
         return bestRecordBuilder_;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        stageId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isHaveTry_ ;
-      /**
-       * <code>bool is_have_try = 2;</code>
-       * @return The isHaveTry.
-       */
-      @java.lang.Override
-      public boolean getIsHaveTry() {
-        return isHaveTry_;
-      }
-      /**
-       * <code>bool is_have_try = 2;</code>
-       * @param value The isHaveTry to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsHaveTry(boolean value) {
-
-        isHaveTry_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_have_try = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsHaveTry() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isHaveTry_ = false;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:RogueDiaryStageInfo)
@@ -762,9 +762,9 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031RogueDiaryStageInfo.proto\032\035RogueDiaryD" +
       "ungeonRecord.proto\"k\n\023RogueDiaryStageInf" +
-      "o\022-\n\013best_record\030\003 \001(\0132\030.RogueDiaryDunge" +
-      "onRecord\022\020\n\010stage_id\030\001 \001(\r\022\023\n\013is_have_tr" +
-      "y\030\002 \001(\010B\033\n\031emu.grasscutter.net.protob\006pr" +
+      "o\022\020\n\010stage_id\030\001 \001(\r\022\023\n\013is_have_try\030\002 \001(\010" +
+      "\022-\n\013best_record\030\003 \001(\0132\030.RogueDiaryDungeo" +
+      "nRecordB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -777,7 +777,7 @@ public final class RogueDiaryStageInfoOuterClass extends com.google.protobuf.Gen
     internal_static_RogueDiaryStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RogueDiaryStageInfo_descriptor,
-        new java.lang.String[] { "BestRecord", "StageId", "IsHaveTry", });
+        new java.lang.String[] { "StageId", "IsHaveTry", "BestRecord", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.RogueDiaryDungeonRecordOuterClass.getDescriptor();
   }

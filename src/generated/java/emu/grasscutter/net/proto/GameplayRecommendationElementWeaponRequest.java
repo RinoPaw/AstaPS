@@ -31,7 +31,7 @@ public final class GameplayRecommendationElementWeaponRequest extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 element_type = 6;</code>
+     * <code>uint32 element_type = 3;</code>
      * @return The elementType.
      */
     int getElementType();
@@ -78,10 +78,10 @@ public final class GameplayRecommendationElementWeaponRequest extends com.google
               emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.class, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.Builder.class);
     }
 
-    public static final int ELEMENT_TYPE_FIELD_NUMBER = 6;
+    public static final int ELEMENT_TYPE_FIELD_NUMBER = 3;
     private int elementType_ = 0;
     /**
-     * <code>uint32 element_type = 6;</code>
+     * <code>uint32 element_type = 3;</code>
      * @return The elementType.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class GameplayRecommendationElementWeaponRequest extends com.google
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (elementType_ != 0) {
-        output.writeUInt32(6, elementType_);
+        output.writeUInt32(3, elementType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class GameplayRecommendationElementWeaponRequest extends com.google
       int size = 0;
       if (elementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, elementType_);
+          .computeUInt32Size(3, elementType_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class GameplayRecommendationElementWeaponRequest extends com.google
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 24: {
                 elementType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class GameplayRecommendationElementWeaponRequest extends com.google
 
       private int elementType_ ;
       /**
-       * <code>uint32 element_type = 6;</code>
+       * <code>uint32 element_type = 3;</code>
        * @return The elementType.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class GameplayRecommendationElementWeaponRequest extends com.google
         return elementType_;
       }
       /**
-       * <code>uint32 element_type = 6;</code>
+       * <code>uint32 element_type = 3;</code>
        * @param value The elementType to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class GameplayRecommendationElementWeaponRequest extends com.google
         return this;
       }
       /**
-       * <code>uint32 element_type = 6;</code>
+       * <code>uint32 element_type = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearElementType() {
@@ -483,7 +483,7 @@ public final class GameplayRecommendationElementWeaponRequest extends com.google
     java.lang.String[] descriptorData = {
       "\n1_GameplayRecommendationElementWeaponRe" +
       "quest.proto\"C\n+_GameplayRecommendationEl" +
-      "ementWeaponRequest\022\024\n\014element_type\030\006 \001(\r" +
+      "ementWeaponRequest\022\024\n\014element_type\030\003 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -158,9 +158,7 @@ public class HandlerEnterSceneDoneReq extends PacketHandler {
             }
         } catch (Throwable t) {
         }
-        // Statue auto-heal needs to know the player is standing at a statue, and 7.1's
-        // EnterTransPointRegionNotify CmdId is unknown, so the client's own region notification
-        // cannot be relied on. Drive it from position instead.
+        // Also check the initial position if a character loads directly beside a statue.
         try {
             player.getSotsManager().startProximityProbe();
         } catch (Throwable t) {

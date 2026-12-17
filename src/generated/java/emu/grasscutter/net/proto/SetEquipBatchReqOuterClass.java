@@ -31,46 +31,50 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 5;</code>
-     * @return The avatarGuid.
-     */
-    long getAvatarGuid();
-
-    /**
-     * <code>uint32 MDENPALMBDC = 8;</code>
-     * @return The mDENPALMBDC.
-     */
-    int getMDENPALMBDC();
-
-    /**
-     * <code>.EquipBatchType.Value equip_type = 11;</code>
-     * @return The enum numeric value on the wire for equipType.
-     */
-    int getEquipTypeValue();
-    /**
-     * <code>.EquipBatchType.Value equip_type = 11;</code>
-     * @return The equipType.
-     */
-    emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value getEquipType();
-
-    /**
-     * <code>repeated uint64 equip_guid_list = 14;</code>
+     * <code>repeated uint64 equip_guid_list = 1;</code>
      * @return A list containing the equipGuidList.
      */
     java.util.List<java.lang.Long> getEquipGuidListList();
     /**
-     * <code>repeated uint64 equip_guid_list = 14;</code>
+     * <code>repeated uint64 equip_guid_list = 1;</code>
      * @return The count of equipGuidList.
      */
     int getEquipGuidListCount();
     /**
-     * <code>repeated uint64 equip_guid_list = 14;</code>
+     * <code>repeated uint64 equip_guid_list = 1;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
     long getEquipGuidList(int index);
+
+    /**
+     * <code>uint32 IEBFLBFMENP = 2;</code>
+     * @return The iEBFLBFMENP.
+     */
+    int getIEBFLBFMENP();
+
+    /**
+     * <code>.EquipBatchType equip_type = 9;</code>
+     * @return The enum numeric value on the wire for equipType.
+     */
+    int getEquipTypeValue();
+    /**
+     * <code>.EquipBatchType equip_type = 9;</code>
+     * @return The equipType.
+     */
+    emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType getEquipType();
+
+    /**
+     * <code>uint64 avatar_guid = 10;</code>
+     * @return The avatarGuid.
+     */
+    long getAvatarGuid();
   }
   /**
+   * <pre>
+   * CmdId: 737
+   * </pre>
+   *
    * Protobuf type {@code SetEquipBatchReq}
    */
   public static final class SetEquipBatchReq extends
@@ -92,8 +96,8 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private SetEquipBatchReq() {
-      equipType_ = 0;
       equipGuidList_ = emptyLongList();
+      equipType_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,52 +118,12 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.SetEquipBatchReqOuterClass.SetEquipBatchReq.class, emu.grasscutter.net.proto.SetEquipBatchReqOuterClass.SetEquipBatchReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 5;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 5;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
-
-    public static final int MDENPALMBDC_FIELD_NUMBER = 8;
-    private int mDENPALMBDC_ = 0;
-    /**
-     * <code>uint32 MDENPALMBDC = 8;</code>
-     * @return The mDENPALMBDC.
-     */
-    @java.lang.Override
-    public int getMDENPALMBDC() {
-      return mDENPALMBDC_;
-    }
-
-    public static final int EQUIP_TYPE_FIELD_NUMBER = 11;
-    private int equipType_ = 0;
-    /**
-     * <code>.EquipBatchType.Value equip_type = 11;</code>
-     * @return The enum numeric value on the wire for equipType.
-     */
-    @java.lang.Override public int getEquipTypeValue() {
-      return equipType_;
-    }
-    /**
-     * <code>.EquipBatchType.Value equip_type = 11;</code>
-     * @return The equipType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value getEquipType() {
-      emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value result = emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value.forNumber(equipType_);
-      return result == null ? emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value.UNRECOGNIZED : result;
-    }
-
-    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 14;
+    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList equipGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 equip_guid_list = 14;</code>
+     * <code>repeated uint64 equip_guid_list = 1;</code>
      * @return A list containing the equipGuidList.
      */
     @java.lang.Override
@@ -168,14 +132,14 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       return equipGuidList_;
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 14;</code>
+     * <code>repeated uint64 equip_guid_list = 1;</code>
      * @return The count of equipGuidList.
      */
     public int getEquipGuidListCount() {
       return equipGuidList_.size();
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 14;</code>
+     * <code>repeated uint64 equip_guid_list = 1;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
@@ -183,6 +147,46 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       return equipGuidList_.getLong(index);
     }
     private int equipGuidListMemoizedSerializedSize = -1;
+
+    public static final int IEBFLBFMENP_FIELD_NUMBER = 2;
+    private int iEBFLBFMENP_ = 0;
+    /**
+     * <code>uint32 IEBFLBFMENP = 2;</code>
+     * @return The iEBFLBFMENP.
+     */
+    @java.lang.Override
+    public int getIEBFLBFMENP() {
+      return iEBFLBFMENP_;
+    }
+
+    public static final int EQUIP_TYPE_FIELD_NUMBER = 9;
+    private int equipType_ = 0;
+    /**
+     * <code>.EquipBatchType equip_type = 9;</code>
+     * @return The enum numeric value on the wire for equipType.
+     */
+    @java.lang.Override public int getEquipTypeValue() {
+      return equipType_;
+    }
+    /**
+     * <code>.EquipBatchType equip_type = 9;</code>
+     * @return The equipType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType getEquipType() {
+      emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType result = emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.forNumber(equipType_);
+      return result == null ? emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.UNRECOGNIZED : result;
+    }
+
+    public static final int AVATAR_GUID_FIELD_NUMBER = 10;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 10;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
+    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -199,38 +203,26 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(5, avatarGuid_);
-      }
-      if (mDENPALMBDC_ != 0) {
-        output.writeUInt32(8, mDENPALMBDC_);
-      }
-      if (equipType_ != emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value.None.getNumber()) {
-        output.writeEnum(11, equipType_);
-      }
       if (getEquipGuidListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(equipGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < equipGuidList_.size(); i++) {
         output.writeUInt64NoTag(equipGuidList_.getLong(i));
       }
+      if (iEBFLBFMENP_ != 0) {
+        output.writeUInt32(2, iEBFLBFMENP_);
+      }
+      if (equipType_ != emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.EquipBatchType_NONE.getNumber()) {
+        output.writeEnum(9, equipType_);
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(10, avatarGuid_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, avatarGuid_);
-      }
-      if (mDENPALMBDC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, mDENPALMBDC_);
-      }
-      if (equipType_ != emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value.None.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, equipType_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < equipGuidList_.size(); i++) {
@@ -244,6 +236,18 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
               .computeInt32SizeNoTag(dataSize);
         }
         equipGuidListMemoizedSerializedSize = dataSize;
+      }
+      if (iEBFLBFMENP_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, iEBFLBFMENP_);
+      }
+      if (equipType_ != emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.EquipBatchType_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, equipType_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(10, avatarGuid_);
       }
       return size;
     }
@@ -269,13 +273,13 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.SetEquipBatchReqOuterClass.SetEquipBatchReq other = (emu.grasscutter.net.proto.SetEquipBatchReqOuterClass.SetEquipBatchReq) obj;
 
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
-      if (getMDENPALMBDC()
-          != other.getMDENPALMBDC()) return false;
-      if (equipType_ != other.equipType_) return false;
       if (!getEquipGuidListList()
           .equals(other.getEquipGuidListList())) return false;
+      if (getIEBFLBFMENP()
+          != other.getIEBFLBFMENP()) return false;
+      if (equipType_ != other.equipType_) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -287,17 +291,17 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAvatarGuid());
-      hash = (37 * hash) + MDENPALMBDC_FIELD_NUMBER;
-      hash = (53 * hash) + getMDENPALMBDC();
-      hash = (37 * hash) + EQUIP_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + equipType_;
       if (getEquipGuidListCount() > 0) {
         hash = (37 * hash) + EQUIP_GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getEquipGuidListList().hashCode();
       }
+      hash = (37 * hash) + IEBFLBFMENP_FIELD_NUMBER;
+      hash = (53 * hash) + getIEBFLBFMENP();
+      hash = (37 * hash) + EQUIP_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + equipType_;
+      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAvatarGuid());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -396,6 +400,10 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 737
+     * </pre>
+     *
      * Protobuf type {@code SetEquipBatchReq}
      */
     public static final class Builder extends
@@ -429,10 +437,10 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarGuid_ = 0L;
-        mDENPALMBDC_ = 0;
-        equipType_ = 0;
         equipGuidList_ = emptyLongList();
+        iEBFLBFMENP_ = 0;
+        equipType_ = 0;
+        avatarGuid_ = 0L;
         return this;
       }
 
@@ -467,17 +475,17 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.SetEquipBatchReqOuterClass.SetEquipBatchReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.avatarGuid_ = avatarGuid_;
+          equipGuidList_.makeImmutable();
+          result.equipGuidList_ = equipGuidList_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mDENPALMBDC_ = mDENPALMBDC_;
+          result.iEBFLBFMENP_ = iEBFLBFMENP_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.equipType_ = equipType_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          equipGuidList_.makeImmutable();
-          result.equipGuidList_ = equipGuidList_;
+          result.avatarGuid_ = avatarGuid_;
         }
       }
 
@@ -493,25 +501,25 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SetEquipBatchReqOuterClass.SetEquipBatchReq other) {
         if (other == emu.grasscutter.net.proto.SetEquipBatchReqOuterClass.SetEquipBatchReq.getDefaultInstance()) return this;
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
-        }
-        if (other.getMDENPALMBDC() != 0) {
-          setMDENPALMBDC(other.getMDENPALMBDC());
-        }
-        if (other.equipType_ != 0) {
-          setEquipTypeValue(other.getEquipTypeValue());
-        }
         if (!other.equipGuidList_.isEmpty()) {
           if (equipGuidList_.isEmpty()) {
             equipGuidList_ = other.equipGuidList_;
             equipGuidList_.makeImmutable();
-            bitField0_ |= 0x00000008;
+            bitField0_ |= 0x00000001;
           } else {
             ensureEquipGuidListIsMutable();
             equipGuidList_.addAll(other.equipGuidList_);
           }
           onChanged();
+        }
+        if (other.getIEBFLBFMENP() != 0) {
+          setIEBFLBFMENP(other.getIEBFLBFMENP());
+        }
+        if (other.equipType_ != 0) {
+          setEquipTypeValue(other.getEquipTypeValue());
+        }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -537,28 +545,13 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 40: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 40
-              case 64: {
-                mDENPALMBDC_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 88: {
-                equipType_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
-              case 112: {
+              case 8: {
                 long v = input.readUInt64();
                 ensureEquipGuidListIsMutable();
                 equipGuidList_.addLong(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEquipGuidListIsMutable();
@@ -567,7 +560,22 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 10
+              case 16: {
+                iEBFLBFMENP_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 72: {
+                equipType_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 72
+              case 80: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -585,80 +593,132 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private long avatarGuid_ ;
-      /**
-       * <code>uint64 avatar_guid = 5;</code>
-       * @return The avatarGuid.
-       */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
+      private com.google.protobuf.Internal.LongList equipGuidList_ = emptyLongList();
+      private void ensureEquipGuidListIsMutable() {
+        if (!equipGuidList_.isModifiable()) {
+          equipGuidList_ = makeMutableCopy(equipGuidList_);
+        }
+        bitField0_ |= 0x00000001;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
-       * @param value The avatarGuid to set.
+       * <code>repeated uint64 equip_guid_list = 1;</code>
+       * @return A list containing the equipGuidList.
+       */
+      public java.util.List<java.lang.Long>
+          getEquipGuidListList() {
+        equipGuidList_.makeImmutable();
+        return equipGuidList_;
+      }
+      /**
+       * <code>repeated uint64 equip_guid_list = 1;</code>
+       * @return The count of equipGuidList.
+       */
+      public int getEquipGuidListCount() {
+        return equipGuidList_.size();
+      }
+      /**
+       * <code>repeated uint64 equip_guid_list = 1;</code>
+       * @param index The index of the element to return.
+       * @return The equipGuidList at the given index.
+       */
+      public long getEquipGuidList(int index) {
+        return equipGuidList_.getLong(index);
+      }
+      /**
+       * <code>repeated uint64 equip_guid_list = 1;</code>
+       * @param index The index to set the value at.
+       * @param value The equipGuidList to set.
        * @return This builder for chaining.
        */
-      public Builder setAvatarGuid(long value) {
+      public Builder setEquipGuidList(
+          int index, long value) {
 
-        avatarGuid_ = value;
+        ensureEquipGuidListIsMutable();
+        equipGuidList_.setLong(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 5;</code>
+       * <code>repeated uint64 equip_guid_list = 1;</code>
+       * @param value The equipGuidList to add.
        * @return This builder for chaining.
        */
-      public Builder clearAvatarGuid() {
+      public Builder addEquipGuidList(long value) {
+
+        ensureEquipGuidListIsMutable();
+        equipGuidList_.addLong(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 equip_guid_list = 1;</code>
+       * @param values The equipGuidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllEquipGuidList(
+          java.lang.Iterable<? extends java.lang.Long> values) {
+        ensureEquipGuidListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, equipGuidList_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 equip_guid_list = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEquipGuidList() {
+        equipGuidList_ = emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000001);
-        avatarGuid_ = 0L;
         onChanged();
         return this;
       }
 
-      private int mDENPALMBDC_ ;
+      private int iEBFLBFMENP_ ;
       /**
-       * <code>uint32 MDENPALMBDC = 8;</code>
-       * @return The mDENPALMBDC.
+       * <code>uint32 IEBFLBFMENP = 2;</code>
+       * @return The iEBFLBFMENP.
        */
       @java.lang.Override
-      public int getMDENPALMBDC() {
-        return mDENPALMBDC_;
+      public int getIEBFLBFMENP() {
+        return iEBFLBFMENP_;
       }
       /**
-       * <code>uint32 MDENPALMBDC = 8;</code>
-       * @param value The mDENPALMBDC to set.
+       * <code>uint32 IEBFLBFMENP = 2;</code>
+       * @param value The iEBFLBFMENP to set.
        * @return This builder for chaining.
        */
-      public Builder setMDENPALMBDC(int value) {
+      public Builder setIEBFLBFMENP(int value) {
 
-        mDENPALMBDC_ = value;
+        iEBFLBFMENP_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MDENPALMBDC = 8;</code>
+       * <code>uint32 IEBFLBFMENP = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMDENPALMBDC() {
+      public Builder clearIEBFLBFMENP() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        mDENPALMBDC_ = 0;
+        iEBFLBFMENP_ = 0;
         onChanged();
         return this;
       }
 
       private int equipType_ = 0;
       /**
-       * <code>.EquipBatchType.Value equip_type = 11;</code>
+       * <code>.EquipBatchType equip_type = 9;</code>
        * @return The enum numeric value on the wire for equipType.
        */
       @java.lang.Override public int getEquipTypeValue() {
         return equipType_;
       }
       /**
-       * <code>.EquipBatchType.Value equip_type = 11;</code>
+       * <code>.EquipBatchType equip_type = 9;</code>
        * @param value The enum numeric value on the wire for equipType to set.
        * @return This builder for chaining.
        */
@@ -669,21 +729,21 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.EquipBatchType.Value equip_type = 11;</code>
+       * <code>.EquipBatchType equip_type = 9;</code>
        * @return The equipType.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value getEquipType() {
-        emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value result = emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value.forNumber(equipType_);
-        return result == null ? emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value.UNRECOGNIZED : result;
+      public emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType getEquipType() {
+        emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType result = emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.forNumber(equipType_);
+        return result == null ? emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.EquipBatchType.Value equip_type = 11;</code>
+       * <code>.EquipBatchType equip_type = 9;</code>
        * @param value The equipType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setEquipType(emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType.Value value) {
+      public Builder setEquipType(emu.grasscutter.net.proto.EquipBatchTypeOuterClass.EquipBatchType value) {
         java.util.Objects.requireNonNull(value);
         bitField0_ |= 0x00000004;
         equipType_ = value.getNumber();
@@ -691,7 +751,7 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.EquipBatchType.Value equip_type = 11;</code>
+       * <code>.EquipBatchType equip_type = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipType() {
@@ -701,86 +761,34 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private com.google.protobuf.Internal.LongList equipGuidList_ = emptyLongList();
-      private void ensureEquipGuidListIsMutable() {
-        if (!equipGuidList_.isModifiable()) {
-          equipGuidList_ = makeMutableCopy(equipGuidList_);
-        }
-        bitField0_ |= 0x00000008;
-      }
+      private long avatarGuid_ ;
       /**
-       * <code>repeated uint64 equip_guid_list = 14;</code>
-       * @return A list containing the equipGuidList.
+       * <code>uint64 avatar_guid = 10;</code>
+       * @return The avatarGuid.
        */
-      public java.util.List<java.lang.Long>
-          getEquipGuidListList() {
-        equipGuidList_.makeImmutable();
-        return equipGuidList_;
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 14;</code>
-       * @return The count of equipGuidList.
-       */
-      public int getEquipGuidListCount() {
-        return equipGuidList_.size();
-      }
-      /**
-       * <code>repeated uint64 equip_guid_list = 14;</code>
-       * @param index The index of the element to return.
-       * @return The equipGuidList at the given index.
-       */
-      public long getEquipGuidList(int index) {
-        return equipGuidList_.getLong(index);
-      }
-      /**
-       * <code>repeated uint64 equip_guid_list = 14;</code>
-       * @param index The index to set the value at.
-       * @param value The equipGuidList to set.
+       * <code>uint64 avatar_guid = 10;</code>
+       * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
-      public Builder setEquipGuidList(
-          int index, long value) {
+      public Builder setAvatarGuid(long value) {
 
-        ensureEquipGuidListIsMutable();
-        equipGuidList_.setLong(index, value);
+        avatarGuid_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 14;</code>
-       * @param value The equipGuidList to add.
+       * <code>uint64 avatar_guid = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder addEquipGuidList(long value) {
-
-        ensureEquipGuidListIsMutable();
-        equipGuidList_.addLong(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 equip_guid_list = 14;</code>
-       * @param values The equipGuidList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllEquipGuidList(
-          java.lang.Iterable<? extends java.lang.Long> values) {
-        ensureEquipGuidListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, equipGuidList_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 equip_guid_list = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEquipGuidList() {
-        equipGuidList_ = emptyLongList();
+      public Builder clearAvatarGuid() {
         bitField0_ = (bitField0_ & ~0x00000008);
+        avatarGuid_ = 0L;
         onChanged();
         return this;
       }
@@ -851,11 +859,11 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026SetEquipBatchReq.proto\032\024EquipBatchType" +
-      ".proto\"\200\001\n\020SetEquipBatchReq\022\023\n\013avatar_gu" +
-      "id\030\005 \001(\004\022\023\n\013MDENPALMBDC\030\010 \001(\r\022)\n\nequip_t" +
-      "ype\030\013 \001(\0162\025.EquipBatchType.Value\022\027\n\017equi" +
-      "p_guid_list\030\016 \003(\004B\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      ".proto\"z\n\020SetEquipBatchReq\022\027\n\017equip_guid" +
+      "_list\030\001 \003(\004\022\023\n\013IEBFLBFMENP\030\002 \001(\r\022#\n\nequi" +
+      "p_type\030\t \001(\0162\017.EquipBatchType\022\023\n\013avatar_" +
+      "guid\030\n \001(\004B\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -867,7 +875,7 @@ public final class SetEquipBatchReqOuterClass extends com.google.protobuf.Genera
     internal_static_SetEquipBatchReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SetEquipBatchReq_descriptor,
-        new java.lang.String[] { "AvatarGuid", "MDENPALMBDC", "EquipType", "EquipGuidList", });
+        new java.lang.String[] { "EquipGuidList", "IEBFLBFMENP", "EquipType", "AvatarGuid", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.EquipBatchTypeOuterClass.getDescriptor();
   }

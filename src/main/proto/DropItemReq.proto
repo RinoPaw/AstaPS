@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "StoreType.proto";
+import "Vector.proto";
+
+// CmdId: 5143
+message DropItemReq {
+  StoreType store_type = 3;
+  uint32 count = 9;
+  uint64 guid = 11;
+  Vector pos = 15;
+}

@@ -31,29 +31,33 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>uint32 flycloak_id = 1;</code>
+     * @return The flycloakId.
+     */
+    int getFlycloakId();
+
+    /**
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @return A list containing the avatarGuidList.
      */
     java.util.List<java.lang.Long> getAvatarGuidListList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @return The count of avatarGuidList.
      */
     int getAvatarGuidListCount();
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
     long getAvatarGuidList(int index);
-
-    /**
-     * <code>uint32 flycloak_id = 10;</code>
-     * @return The flycloakId.
-     */
-    int getFlycloakId();
   }
   /**
+   * <pre>
+   * CmdId: 7831
+   * </pre>
+   *
    * Protobuf type {@code AvatarWearFlycloakReq}
    */
   public static final class AvatarWearFlycloakReq extends
@@ -96,12 +100,23 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.AvatarWearFlycloakReqOuterClass.AvatarWearFlycloakReq.class, emu.grasscutter.net.proto.AvatarWearFlycloakReqOuterClass.AvatarWearFlycloakReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 14;
+    public static final int FLYCLOAK_ID_FIELD_NUMBER = 1;
+    private int flycloakId_ = 0;
+    /**
+     * <code>uint32 flycloak_id = 1;</code>
+     * @return The flycloakId.
+     */
+    @java.lang.Override
+    public int getFlycloakId() {
+      return flycloakId_;
+    }
+
+    public static final int AVATAR_GUID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList avatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @return A list containing the avatarGuidList.
      */
     @java.lang.Override
@@ -110,14 +125,14 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       return avatarGuidList_;
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @return The count of avatarGuidList.
      */
     public int getAvatarGuidListCount() {
       return avatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 avatar_guid_list = 14;</code>
+     * <code>repeated uint64 avatar_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The avatarGuidList at the given index.
      */
@@ -125,17 +140,6 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       return avatarGuidList_.getLong(index);
     }
     private int avatarGuidListMemoizedSerializedSize = -1;
-
-    public static final int FLYCLOAK_ID_FIELD_NUMBER = 10;
-    private int flycloakId_ = 0;
-    /**
-     * <code>uint32 flycloak_id = 10;</code>
-     * @return The flycloakId.
-     */
-    @java.lang.Override
-    public int getFlycloakId() {
-      return flycloakId_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -153,10 +157,10 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
                         throws java.io.IOException {
       getSerializedSize();
       if (flycloakId_ != 0) {
-        output.writeUInt32(10, flycloakId_);
+        output.writeUInt32(1, flycloakId_);
       }
       if (getAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(avatarGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarGuidList_.size(); i++) {
@@ -168,7 +172,7 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       int size = 0;
       if (flycloakId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, flycloakId_);
+          .computeUInt32Size(1, flycloakId_);
       }
       {
         int dataSize = 0;
@@ -208,10 +212,10 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.AvatarWearFlycloakReqOuterClass.AvatarWearFlycloakReq other = (emu.grasscutter.net.proto.AvatarWearFlycloakReqOuterClass.AvatarWearFlycloakReq) obj;
 
-      if (!getAvatarGuidListList()
-          .equals(other.getAvatarGuidListList())) return false;
       if (getFlycloakId()
           != other.getFlycloakId()) return false;
+      if (!getAvatarGuidListList()
+          .equals(other.getAvatarGuidListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,12 +227,12 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FLYCLOAK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getFlycloakId();
       if (getAvatarGuidListCount() > 0) {
         hash = (37 * hash) + AVATAR_GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarGuidListList().hashCode();
       }
-      hash = (37 * hash) + FLYCLOAK_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getFlycloakId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -327,6 +331,10 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7831
+     * </pre>
+     *
      * Protobuf type {@code AvatarWearFlycloakReq}
      */
     public static final class Builder extends
@@ -360,8 +368,8 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarGuidList_ = emptyLongList();
         flycloakId_ = 0;
+        avatarGuidList_ = emptyLongList();
         return this;
       }
 
@@ -396,11 +404,11 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.AvatarWearFlycloakReqOuterClass.AvatarWearFlycloakReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          avatarGuidList_.makeImmutable();
-          result.avatarGuidList_ = avatarGuidList_;
+          result.flycloakId_ = flycloakId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.flycloakId_ = flycloakId_;
+          avatarGuidList_.makeImmutable();
+          result.avatarGuidList_ = avatarGuidList_;
         }
       }
 
@@ -416,19 +424,19 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarWearFlycloakReqOuterClass.AvatarWearFlycloakReq other) {
         if (other == emu.grasscutter.net.proto.AvatarWearFlycloakReqOuterClass.AvatarWearFlycloakReq.getDefaultInstance()) return this;
+        if (other.getFlycloakId() != 0) {
+          setFlycloakId(other.getFlycloakId());
+        }
         if (!other.avatarGuidList_.isEmpty()) {
           if (avatarGuidList_.isEmpty()) {
             avatarGuidList_ = other.avatarGuidList_;
             avatarGuidList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureAvatarGuidListIsMutable();
             avatarGuidList_.addAll(other.avatarGuidList_);
           }
           onChanged();
-        }
-        if (other.getFlycloakId() != 0) {
-          setFlycloakId(other.getFlycloakId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -454,18 +462,18 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 8: {
                 flycloakId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 112: {
+              } // case 8
+              case 56: {
                 long v = input.readUInt64();
                 ensureAvatarGuidListIsMutable();
                 avatarGuidList_.addLong(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarGuidListIsMutable();
@@ -474,7 +482,7 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -492,15 +500,47 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private int flycloakId_ ;
+      /**
+       * <code>uint32 flycloak_id = 1;</code>
+       * @return The flycloakId.
+       */
+      @java.lang.Override
+      public int getFlycloakId() {
+        return flycloakId_;
+      }
+      /**
+       * <code>uint32 flycloak_id = 1;</code>
+       * @param value The flycloakId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFlycloakId(int value) {
+
+        flycloakId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 flycloak_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFlycloakId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        flycloakId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.LongList avatarGuidList_ = emptyLongList();
       private void ensureAvatarGuidListIsMutable() {
         if (!avatarGuidList_.isModifiable()) {
           avatarGuidList_ = makeMutableCopy(avatarGuidList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @return A list containing the avatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -509,14 +549,14 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
         return avatarGuidList_;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @return The count of avatarGuidList.
        */
       public int getAvatarGuidListCount() {
         return avatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @param index The index of the element to return.
        * @return The avatarGuidList at the given index.
        */
@@ -524,7 +564,7 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
         return avatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The avatarGuidList to set.
        * @return This builder for chaining.
@@ -534,12 +574,12 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
 
         ensureAvatarGuidListIsMutable();
         avatarGuidList_.setLong(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @param value The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -547,12 +587,12 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
 
         ensureAvatarGuidListIsMutable();
         avatarGuidList_.addLong(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @param values The avatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -561,49 +601,17 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
         ensureAvatarGuidListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, avatarGuidList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 avatar_guid_list = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarGuidList() {
-        avatarGuidList_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int flycloakId_ ;
-      /**
-       * <code>uint32 flycloak_id = 10;</code>
-       * @return The flycloakId.
-       */
-      @java.lang.Override
-      public int getFlycloakId() {
-        return flycloakId_;
-      }
-      /**
-       * <code>uint32 flycloak_id = 10;</code>
-       * @param value The flycloakId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFlycloakId(int value) {
-
-        flycloakId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 flycloak_id = 10;</code>
+       * <code>repeated uint64 avatar_guid_list = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFlycloakId() {
+      public Builder clearAvatarGuidList() {
+        avatarGuidList_ = emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        flycloakId_ = 0;
         onChanged();
         return this;
       }
@@ -674,8 +682,8 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033AvatarWearFlycloakReq.proto\"F\n\025AvatarW" +
-      "earFlycloakReq\022\030\n\020avatar_guid_list\030\016 \003(\004" +
-      "\022\023\n\013flycloak_id\030\n \001(\rB\033\n\031emu.grasscutter" +
+      "earFlycloakReq\022\023\n\013flycloak_id\030\001 \001(\r\022\030\n\020a" +
+      "vatar_guid_list\030\007 \003(\004B\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -687,7 +695,7 @@ public final class AvatarWearFlycloakReqOuterClass extends com.google.protobuf.G
     internal_static_AvatarWearFlycloakReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarWearFlycloakReq_descriptor,
-        new java.lang.String[] { "AvatarGuidList", "FlycloakId", });
+        new java.lang.String[] { "FlycloakId", "AvatarGuidList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

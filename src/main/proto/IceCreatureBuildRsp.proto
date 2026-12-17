@@ -3,9 +3,11 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 import "IceCreatureGadgetInfo.proto";
+import "IceCreatureLimitType.proto";
 
+// CmdId: 23357
 message IceCreatureBuildRsp {
-  IceCreatureLimitType limit_type = 12;
-  IceCreatureGadgetInfo ice_creature_gadget_info = 8;
-  int32 retcode = 11;
+  IceCreatureGadgetInfo ice_creature_gadget_info = 6;
+  int32 retcode = 8;
+  IceCreatureLimitType limit_type = 9;
 }

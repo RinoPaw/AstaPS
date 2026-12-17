@@ -31,25 +31,25 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem> 
         getItemListList();
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem getItemList(int index);
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItemOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItemOrBuilder getItemListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.class, emu.grasscutter.net.proto.AutoChessShop._AutoChessShop.Builder.class);
     }
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 7;
+    public static final int ITEM_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem> itemList_;
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItemOrBuilder> 
@@ -116,21 +116,21 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
       return itemList_;
     }
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+     * <code>repeated ._AutoChessShopItem item_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItemOrBuilder getItemListOrBuilder(
@@ -153,7 +153,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(7, itemList_.get(i));
+        output.writeMessage(13, itemList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 58: {
+              case 106: {
                 emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.parser(),
@@ -469,7 +469,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem, emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder, emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItemOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem value) {
@@ -545,7 +545,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem value) {
         if (itemListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem value) {
@@ -588,7 +588,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem> values) {
@@ -631,7 +631,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItemOrBuilder getItemListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItemOrBuilder> 
            getItemListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder addItemListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AutoChessShopItem item_list = 7;</code>
+       * <code>repeated ._AutoChessShopItem item_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder> 
            getItemListBuilderList() {
@@ -788,7 +788,7 @@ public final class AutoChessShop extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\024_AutoChessShop.proto\032\030_AutoChessShopIt" +
       "em.proto\"8\n\016_AutoChessShop\022&\n\titem_list\030" +
-      "\007 \003(\0132\023._AutoChessShopItemB\033\n\031emu.grassc" +
+      "\r \003(\0132\023._AutoChessShopItemB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 28812
+message FishChosenNotify {
+  uint32 fish_id = 5;
+}

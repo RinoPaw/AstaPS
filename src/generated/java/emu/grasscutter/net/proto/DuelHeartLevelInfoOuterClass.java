@@ -31,6 +31,12 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
+     */
+    int getLevelId();
+
+    /**
      * <code>repeated .DuelHeartLevelDifficultyInfo difficulty_info_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo> 
@@ -53,12 +59,6 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
      */
     emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfoOrBuilder getDifficultyInfoListOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
 
     /**
      * <code>bool is_open = 3;</code>
@@ -115,6 +115,17 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.DuelHeartLevelInfoOuterClass.DuelHeartLevelInfo.class, emu.grasscutter.net.proto.DuelHeartLevelInfoOuterClass.DuelHeartLevelInfo.Builder.class);
     }
 
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
+    }
+
     public static final int DIFFICULTY_INFO_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo> difficultyInfoList_;
@@ -154,17 +165,6 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
     public emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfoOrBuilder getDifficultyInfoListOrBuilder(
         int index) {
       return difficultyInfoList_.get(index);
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
     }
 
     public static final int IS_OPEN_FIELD_NUMBER = 3;
@@ -264,10 +264,10 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.DuelHeartLevelInfoOuterClass.DuelHeartLevelInfo other = (emu.grasscutter.net.proto.DuelHeartLevelInfoOuterClass.DuelHeartLevelInfo) obj;
 
-      if (!getDifficultyInfoListList()
-          .equals(other.getDifficultyInfoListList())) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (!getDifficultyInfoListList()
+          .equals(other.getDifficultyInfoListList())) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (getIsCgViewed()
@@ -283,12 +283,12 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       if (getDifficultyInfoListCount() > 0) {
         hash = (37 * hash) + DIFFICULTY_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDifficultyInfoListList().hashCode();
       }
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
@@ -426,14 +426,14 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        levelId_ = 0;
         if (difficultyInfoListBuilder_ == null) {
           difficultyInfoList_ = java.util.Collections.emptyList();
         } else {
           difficultyInfoList_ = null;
           difficultyInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        levelId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
         isCgViewed_ = false;
         return this;
@@ -470,9 +470,9 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.DuelHeartLevelInfoOuterClass.DuelHeartLevelInfo result) {
         if (difficultyInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             difficultyInfoList_ = java.util.Collections.unmodifiableList(difficultyInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.difficultyInfoList_ = difficultyInfoList_;
         } else {
@@ -482,7 +482,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
 
       private void buildPartial0(emu.grasscutter.net.proto.DuelHeartLevelInfoOuterClass.DuelHeartLevelInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -505,11 +505,14 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DuelHeartLevelInfoOuterClass.DuelHeartLevelInfo other) {
         if (other == emu.grasscutter.net.proto.DuelHeartLevelInfoOuterClass.DuelHeartLevelInfo.getDefaultInstance()) return this;
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
+        }
         if (difficultyInfoListBuilder_ == null) {
           if (!other.difficultyInfoList_.isEmpty()) {
             if (difficultyInfoList_.isEmpty()) {
               difficultyInfoList_ = other.difficultyInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureDifficultyInfoListIsMutable();
               difficultyInfoList_.addAll(other.difficultyInfoList_);
@@ -522,7 +525,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
               difficultyInfoListBuilder_.dispose();
               difficultyInfoListBuilder_ = null;
               difficultyInfoList_ = other.difficultyInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               difficultyInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetDifficultyInfoListFieldBuilder() : null;
@@ -530,9 +533,6 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
               difficultyInfoListBuilder_.addAllMessages(other.difficultyInfoList_);
             }
           }
-        }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
@@ -566,7 +566,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -609,12 +609,44 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo> difficultyInfoList_ =
         java.util.Collections.emptyList();
       private void ensureDifficultyInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           difficultyInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo>(difficultyInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -758,7 +790,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
       public Builder clearDifficultyInfoList() {
         if (difficultyInfoListBuilder_ == null) {
           difficultyInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           difficultyInfoListBuilder_.clear();
@@ -835,44 +867,12 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
           difficultyInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo, emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfo.Builder, emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.DuelHeartLevelDifficultyInfoOrBuilder>(
                   difficultyInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           difficultyInfoList_ = null;
         }
         return difficultyInfoListBuilder_;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        levelId_ = 0;
-        onChanged();
-        return this;
       }
 
       private boolean isOpen_ ;
@@ -1006,9 +1006,9 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030DuelHeartLevelInfo.proto\032\"DuelHeartLev" +
       "elDifficultyInfo.proto\"\212\001\n\022DuelHeartLeve" +
-      "lInfo\022;\n\024difficulty_info_list\030\002 \003(\0132\035.Du" +
-      "elHeartLevelDifficultyInfo\022\020\n\010level_id\030\001" +
-      " \001(\r\022\017\n\007is_open\030\003 \001(\010\022\024\n\014is_cg_viewed\030\004 " +
+      "lInfo\022\020\n\010level_id\030\001 \001(\r\022;\n\024difficulty_in" +
+      "fo_list\030\002 \003(\0132\035.DuelHeartLevelDifficulty" +
+      "Info\022\017\n\007is_open\030\003 \001(\010\022\024\n\014is_cg_viewed\030\004 " +
       "\001(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1021,7 +1021,7 @@ public final class DuelHeartLevelInfoOuterClass extends com.google.protobuf.Gene
     internal_static_DuelHeartLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DuelHeartLevelInfo_descriptor,
-        new java.lang.String[] { "DifficultyInfoList", "LevelId", "IsOpen", "IsCgViewed", });
+        new java.lang.String[] { "LevelId", "DifficultyInfoList", "IsOpen", "IsCgViewed", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.DuelHeartLevelDifficultyInfoOuterClass.getDescriptor();
   }

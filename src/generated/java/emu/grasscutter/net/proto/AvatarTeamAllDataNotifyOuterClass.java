@@ -31,28 +31,34 @@ public final class AvatarTeamAllDataNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+     * <code>uint32 cur_avatar_team_id = 1;</code>
+     * @return The curAvatarTeamId.
+     */
+    int getCurAvatarTeamId();
+
+    /**
+     * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
      * @return A list containing the backupAvatarTeamOrderList.
      */
     java.util.List<java.lang.Integer> getBackupAvatarTeamOrderListList();
     /**
-     * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+     * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
      * @return The count of backupAvatarTeamOrderList.
      */
     int getBackupAvatarTeamOrderListCount();
     /**
-     * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+     * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
      * @param index The index of the element to return.
      * @return The backupAvatarTeamOrderList at the given index.
      */
     int getBackupAvatarTeamOrderList(int index);
 
     /**
-     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
      */
     int getAvatarTeamMapCount();
     /**
-     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
      */
     boolean containsAvatarTeamMap(
         int key);
@@ -63,12 +69,12 @@ public final class AvatarTeamAllDataNotifyOuterClass extends com.google.protobuf
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam>
     getAvatarTeamMap();
     /**
-     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam>
     getAvatarTeamMapMap();
     /**
-     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam getAvatarTeamMapOrDefault(
@@ -76,35 +82,33 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam getAvatarTeamMapOrDefa
         /* nullable */
 emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
     /**
-     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
      */
     emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam getAvatarTeamMapOrThrow(
         int key);
 
     /**
-     * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+     * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
      * @return A list containing the tempAvatarGuidList.
      */
     java.util.List<java.lang.Long> getTempAvatarGuidListList();
     /**
-     * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+     * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
      * @return The count of tempAvatarGuidList.
      */
     int getTempAvatarGuidListCount();
     /**
-     * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+     * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
      * @param index The index of the element to return.
      * @return The tempAvatarGuidList at the given index.
      */
     long getTempAvatarGuidList(int index);
-
-    /**
-     * <code>uint32 cur_avatar_team_id = 5;</code>
-     * @return The curAvatarTeamId.
-     */
-    int getCurAvatarTeamId();
   }
   /**
+   * <pre>
+   * CmdId: 2930
+   * </pre>
+   *
    * Protobuf type {@code AvatarTeamAllDataNotify}
    */
   public static final class AvatarTeamAllDataNotify extends
@@ -145,7 +149,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 9:
+        case 8:
           return internalGetAvatarTeamMap();
         default:
           throw new RuntimeException(
@@ -160,12 +164,23 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
               emu.grasscutter.net.proto.AvatarTeamAllDataNotifyOuterClass.AvatarTeamAllDataNotify.class, emu.grasscutter.net.proto.AvatarTeamAllDataNotifyOuterClass.AvatarTeamAllDataNotify.Builder.class);
     }
 
-    public static final int BACKUP_AVATAR_TEAM_ORDER_LIST_FIELD_NUMBER = 4;
+    public static final int CUR_AVATAR_TEAM_ID_FIELD_NUMBER = 1;
+    private int curAvatarTeamId_ = 0;
+    /**
+     * <code>uint32 cur_avatar_team_id = 1;</code>
+     * @return The curAvatarTeamId.
+     */
+    @java.lang.Override
+    public int getCurAvatarTeamId() {
+      return curAvatarTeamId_;
+    }
+
+    public static final int BACKUP_AVATAR_TEAM_ORDER_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList backupAvatarTeamOrderList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+     * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
      * @return A list containing the backupAvatarTeamOrderList.
      */
     @java.lang.Override
@@ -174,14 +189,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
       return backupAvatarTeamOrderList_;
     }
     /**
-     * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+     * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
      * @return The count of backupAvatarTeamOrderList.
      */
     public int getBackupAvatarTeamOrderListCount() {
       return backupAvatarTeamOrderList_.size();
     }
     /**
-     * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+     * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
      * @param index The index of the element to return.
      * @return The backupAvatarTeamOrderList at the given index.
      */
@@ -190,7 +205,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
     }
     private int backupAvatarTeamOrderListMemoizedSerializedSize = -1;
 
-    public static final int AVATAR_TEAM_MAP_FIELD_NUMBER = 9;
+    public static final int AVATAR_TEAM_MAP_FIELD_NUMBER = 8;
     private static final class AvatarTeamMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam> defaultEntry =
@@ -217,7 +232,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
       return internalGetAvatarTeamMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
      */
     @java.lang.Override
     public boolean containsAvatarTeamMap(
@@ -234,14 +249,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue);
       return getAvatarTeamMapMap();
     }
     /**
-     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam> getAvatarTeamMapMap() {
       return internalGetAvatarTeamMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -255,7 +270,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+     * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam getAvatarTeamMapOrThrow(
@@ -269,12 +284,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       return map.get(key);
     }
 
-    public static final int TEMP_AVATAR_GUID_LIST_FIELD_NUMBER = 7;
+    public static final int TEMP_AVATAR_GUID_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList tempAvatarGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+     * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
      * @return A list containing the tempAvatarGuidList.
      */
     @java.lang.Override
@@ -283,14 +298,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       return tempAvatarGuidList_;
     }
     /**
-     * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+     * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
      * @return The count of tempAvatarGuidList.
      */
     public int getTempAvatarGuidListCount() {
       return tempAvatarGuidList_.size();
     }
     /**
-     * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+     * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
      * @param index The index of the element to return.
      * @return The tempAvatarGuidList at the given index.
      */
@@ -298,17 +313,6 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       return tempAvatarGuidList_.getLong(index);
     }
     private int tempAvatarGuidListMemoizedSerializedSize = -1;
-
-    public static final int CUR_AVATAR_TEAM_ID_FIELD_NUMBER = 5;
-    private int curAvatarTeamId_ = 0;
-    /**
-     * <code>uint32 cur_avatar_team_id = 5;</code>
-     * @return The curAvatarTeamId.
-     */
-    @java.lang.Override
-    public int getCurAvatarTeamId() {
-      return curAvatarTeamId_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -325,33 +329,37 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (curAvatarTeamId_ != 0) {
+        output.writeUInt32(1, curAvatarTeamId_);
+      }
       if (getBackupAvatarTeamOrderListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(backupAvatarTeamOrderListMemoizedSerializedSize);
       }
       for (int i = 0; i < backupAvatarTeamOrderList_.size(); i++) {
         output.writeUInt32NoTag(backupAvatarTeamOrderList_.getInt(i));
-      }
-      if (curAvatarTeamId_ != 0) {
-        output.writeUInt32(5, curAvatarTeamId_);
-      }
-      if (getTempAvatarGuidListList().size() > 0) {
-        output.writeUInt32NoTag(58);
-        output.writeUInt32NoTag(tempAvatarGuidListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < tempAvatarGuidList_.size(); i++) {
-        output.writeUInt64NoTag(tempAvatarGuidList_.getLong(i));
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetAvatarTeamMap(),
           AvatarTeamMapDefaultEntryHolder.defaultEntry,
-          9);
+          8);
+      if (getTempAvatarGuidListList().size() > 0) {
+        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(tempAvatarGuidListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < tempAvatarGuidList_.size(); i++) {
+        output.writeUInt64NoTag(tempAvatarGuidList_.getLong(i));
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (curAvatarTeamId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, curAvatarTeamId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < backupAvatarTeamOrderList_.size(); i++) {
@@ -366,9 +374,15 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         }
         backupAvatarTeamOrderListMemoizedSerializedSize = dataSize;
       }
-      if (curAvatarTeamId_ != 0) {
+      for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam> entry
+           : internalGetAvatarTeamMap().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam>
+        avatarTeamMap__ = AvatarTeamMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, curAvatarTeamId_);
+            .computeMessageSize(8, avatarTeamMap__);
       }
       {
         int dataSize = 0;
@@ -383,16 +397,6 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
               .computeInt32SizeNoTag(dataSize);
         }
         tempAvatarGuidListMemoizedSerializedSize = dataSize;
-      }
-      for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam> entry
-           : internalGetAvatarTeamMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam>
-        avatarTeamMap__ = AvatarTeamMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(9, avatarTeamMap__);
       }
       return size;
     }
@@ -418,14 +422,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       }
       emu.grasscutter.net.proto.AvatarTeamAllDataNotifyOuterClass.AvatarTeamAllDataNotify other = (emu.grasscutter.net.proto.AvatarTeamAllDataNotifyOuterClass.AvatarTeamAllDataNotify) obj;
 
+      if (getCurAvatarTeamId()
+          != other.getCurAvatarTeamId()) return false;
       if (!getBackupAvatarTeamOrderListList()
           .equals(other.getBackupAvatarTeamOrderListList())) return false;
       if (!internalGetAvatarTeamMap().equals(
           other.internalGetAvatarTeamMap())) return false;
       if (!getTempAvatarGuidListList()
           .equals(other.getTempAvatarGuidListList())) return false;
-      if (getCurAvatarTeamId()
-          != other.getCurAvatarTeamId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -437,6 +441,8 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CUR_AVATAR_TEAM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCurAvatarTeamId();
       if (getBackupAvatarTeamOrderListCount() > 0) {
         hash = (37 * hash) + BACKUP_AVATAR_TEAM_ORDER_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getBackupAvatarTeamOrderListList().hashCode();
@@ -449,8 +455,6 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         hash = (37 * hash) + TEMP_AVATAR_GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTempAvatarGuidListList().hashCode();
       }
-      hash = (37 * hash) + CUR_AVATAR_TEAM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCurAvatarTeamId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -549,6 +553,10 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2930
+     * </pre>
+     *
      * Protobuf type {@code AvatarTeamAllDataNotify}
      */
     public static final class Builder extends
@@ -564,7 +572,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 9:
+          case 8:
             return internalGetAvatarTeamMap();
           default:
             throw new RuntimeException(
@@ -575,7 +583,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 9:
+          case 8:
             return internalGetMutableAvatarTeamMap();
           default:
             throw new RuntimeException(
@@ -604,10 +612,10 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        curAvatarTeamId_ = 0;
         backupAvatarTeamOrderList_ = emptyIntList();
         internalGetMutableAvatarTeamMap().clear();
         tempAvatarGuidList_ = emptyLongList();
-        curAvatarTeamId_ = 0;
         return this;
       }
 
@@ -642,18 +650,18 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       private void buildPartial0(emu.grasscutter.net.proto.AvatarTeamAllDataNotifyOuterClass.AvatarTeamAllDataNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.curAvatarTeamId_ = curAvatarTeamId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           backupAvatarTeamOrderList_.makeImmutable();
           result.backupAvatarTeamOrderList_ = backupAvatarTeamOrderList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.avatarTeamMap_ = internalGetAvatarTeamMap().build(AvatarTeamMapDefaultEntryHolder.defaultEntry);
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           tempAvatarGuidList_.makeImmutable();
           result.tempAvatarGuidList_ = tempAvatarGuidList_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.curAvatarTeamId_ = curAvatarTeamId_;
         }
       }
 
@@ -669,11 +677,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarTeamAllDataNotifyOuterClass.AvatarTeamAllDataNotify other) {
         if (other == emu.grasscutter.net.proto.AvatarTeamAllDataNotifyOuterClass.AvatarTeamAllDataNotify.getDefaultInstance()) return this;
+        if (other.getCurAvatarTeamId() != 0) {
+          setCurAvatarTeamId(other.getCurAvatarTeamId());
+        }
         if (!other.backupAvatarTeamOrderList_.isEmpty()) {
           if (backupAvatarTeamOrderList_.isEmpty()) {
             backupAvatarTeamOrderList_ = other.backupAvatarTeamOrderList_;
             backupAvatarTeamOrderList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureBackupAvatarTeamOrderListIsMutable();
             backupAvatarTeamOrderList_.addAll(other.backupAvatarTeamOrderList_);
@@ -682,20 +693,17 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         }
         internalGetMutableAvatarTeamMap().mergeFrom(
             other.internalGetAvatarTeamMap());
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         if (!other.tempAvatarGuidList_.isEmpty()) {
           if (tempAvatarGuidList_.isEmpty()) {
             tempAvatarGuidList_ = other.tempAvatarGuidList_;
             tempAvatarGuidList_.makeImmutable();
-            bitField0_ |= 0x00000004;
+            bitField0_ |= 0x00000008;
           } else {
             ensureTempAvatarGuidListIsMutable();
             tempAvatarGuidList_.addAll(other.tempAvatarGuidList_);
           }
           onChanged();
-        }
-        if (other.getCurAvatarTeamId() != 0) {
-          setCurAvatarTeamId(other.getCurAvatarTeamId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -721,13 +729,18 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 8: {
+                curAvatarTeamId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 48: {
                 int v = input.readUInt32();
                 ensureBackupAvatarTeamOrderListIsMutable();
                 backupAvatarTeamOrderList_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureBackupAvatarTeamOrderListIsMutable();
@@ -736,19 +749,23 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
-              case 40: {
-                curAvatarTeamId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              } // case 50
+              case 66: {
+                com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam>
+                avatarTeamMap__ = input.readMessage(
+                    AvatarTeamMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableAvatarTeamMap().ensureBuilderMap().put(
+                    avatarTeamMap__.getKey(), avatarTeamMap__.getValue());
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 40
-              case 56: {
+              } // case 66
+              case 72: {
                 long v = input.readUInt64();
                 ensureTempAvatarGuidListIsMutable();
                 tempAvatarGuidList_.addLong(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 72
+              case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureTempAvatarGuidListIsMutable();
@@ -756,15 +773,6 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
                   tempAvatarGuidList_.addLong(input.readUInt64());
                 }
                 input.popLimit(limit);
-                break;
-              } // case 58
-              case 74: {
-                com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam>
-                avatarTeamMap__ = input.readMessage(
-                    AvatarTeamMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableAvatarTeamMap().ensureBuilderMap().put(
-                    avatarTeamMap__.getKey(), avatarTeamMap__.getValue());
-                bitField0_ |= 0x00000002;
                 break;
               } // case 74
               default: {
@@ -784,15 +792,47 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       }
       private int bitField0_;
 
+      private int curAvatarTeamId_ ;
+      /**
+       * <code>uint32 cur_avatar_team_id = 1;</code>
+       * @return The curAvatarTeamId.
+       */
+      @java.lang.Override
+      public int getCurAvatarTeamId() {
+        return curAvatarTeamId_;
+      }
+      /**
+       * <code>uint32 cur_avatar_team_id = 1;</code>
+       * @param value The curAvatarTeamId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurAvatarTeamId(int value) {
+
+        curAvatarTeamId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_avatar_team_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurAvatarTeamId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        curAvatarTeamId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList backupAvatarTeamOrderList_ = emptyIntList();
       private void ensureBackupAvatarTeamOrderListIsMutable() {
         if (!backupAvatarTeamOrderList_.isModifiable()) {
           backupAvatarTeamOrderList_ = makeMutableCopy(backupAvatarTeamOrderList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+       * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
        * @return A list containing the backupAvatarTeamOrderList.
        */
       public java.util.List<java.lang.Integer>
@@ -801,14 +841,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return backupAvatarTeamOrderList_;
       }
       /**
-       * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+       * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
        * @return The count of backupAvatarTeamOrderList.
        */
       public int getBackupAvatarTeamOrderListCount() {
         return backupAvatarTeamOrderList_.size();
       }
       /**
-       * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+       * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
        * @param index The index of the element to return.
        * @return The backupAvatarTeamOrderList at the given index.
        */
@@ -816,7 +856,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return backupAvatarTeamOrderList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+       * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
        * @param index The index to set the value at.
        * @param value The backupAvatarTeamOrderList to set.
        * @return This builder for chaining.
@@ -826,12 +866,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
 
         ensureBackupAvatarTeamOrderListIsMutable();
         backupAvatarTeamOrderList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+       * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
        * @param value The backupAvatarTeamOrderList to add.
        * @return This builder for chaining.
        */
@@ -839,12 +879,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
 
         ensureBackupAvatarTeamOrderListIsMutable();
         backupAvatarTeamOrderList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+       * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
        * @param values The backupAvatarTeamOrderList to add.
        * @return This builder for chaining.
        */
@@ -853,17 +893,17 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         ensureBackupAvatarTeamOrderListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, backupAvatarTeamOrderList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 backup_avatar_team_order_list = 4;</code>
+       * <code>repeated uint32 backup_avatar_team_order_list = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearBackupAvatarTeamOrderList() {
         backupAvatarTeamOrderList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -896,7 +936,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         if (avatarTeamMap_ == null) {
           avatarTeamMap_ = new com.google.protobuf.MapFieldBuilder<>(avatarTeamMapConverter);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return avatarTeamMap_;
       }
@@ -904,7 +944,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return internalGetAvatarTeamMap().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
        */
       @java.lang.Override
       public boolean containsAvatarTeamMap(
@@ -921,14 +961,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return getAvatarTeamMapMap();
       }
       /**
-       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam> getAvatarTeamMapMap() {
         return internalGetAvatarTeamMap().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -941,7 +981,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return map.containsKey(key) ? avatarTeamMapConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam getAvatarTeamMapOrThrow(
@@ -954,12 +994,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return avatarTeamMapConverter.build(map.get(key));
       }
       public Builder clearAvatarTeamMap() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         internalGetMutableAvatarTeamMap().clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
        */
       public Builder removeAvatarTeamMap(
           int key) {
@@ -974,11 +1014,11 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam>
           getMutableAvatarTeamMap() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         return internalGetMutableAvatarTeamMap().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
        */
       public Builder putAvatarTeamMap(
           int key,
@@ -987,11 +1027,11 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutableAvatarTeamMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         return this;
       }
       /**
-       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
        */
       public Builder putAllAvatarTeamMap(
           java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam> values) {
@@ -1001,11 +1041,11 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         }
         internalGetMutableAvatarTeamMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         return this;
       }
       /**
-       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 9;</code>
+       * <code>map&lt;uint32, .AvatarTeam&gt; avatar_team_map = 8;</code>
        */
       public emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam.Builder putAvatarTeamMapBuilderIfAbsent(
           int key) {
@@ -1027,10 +1067,10 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         if (!tempAvatarGuidList_.isModifiable()) {
           tempAvatarGuidList_ = makeMutableCopy(tempAvatarGuidList_);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+       * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
        * @return A list containing the tempAvatarGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -1039,14 +1079,14 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return tempAvatarGuidList_;
       }
       /**
-       * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+       * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
        * @return The count of tempAvatarGuidList.
        */
       public int getTempAvatarGuidListCount() {
         return tempAvatarGuidList_.size();
       }
       /**
-       * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+       * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
        * @param index The index of the element to return.
        * @return The tempAvatarGuidList at the given index.
        */
@@ -1054,7 +1094,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         return tempAvatarGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+       * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The tempAvatarGuidList to set.
        * @return This builder for chaining.
@@ -1064,12 +1104,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
 
         ensureTempAvatarGuidListIsMutable();
         tempAvatarGuidList_.setLong(index, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+       * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
        * @param value The tempAvatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -1077,12 +1117,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
 
         ensureTempAvatarGuidListIsMutable();
         tempAvatarGuidList_.addLong(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
+       * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
        * @param values The tempAvatarGuidList to add.
        * @return This builder for chaining.
        */
@@ -1091,49 +1131,17 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
         ensureTempAvatarGuidListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, tempAvatarGuidList_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 temp_avatar_guid_list = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTempAvatarGuidList() {
-        tempAvatarGuidList_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private int curAvatarTeamId_ ;
-      /**
-       * <code>uint32 cur_avatar_team_id = 5;</code>
-       * @return The curAvatarTeamId.
-       */
-      @java.lang.Override
-      public int getCurAvatarTeamId() {
-        return curAvatarTeamId_;
-      }
-      /**
-       * <code>uint32 cur_avatar_team_id = 5;</code>
-       * @param value The curAvatarTeamId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurAvatarTeamId(int value) {
-
-        curAvatarTeamId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cur_avatar_team_id = 5;</code>
+       * <code>repeated uint64 temp_avatar_guid_list = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurAvatarTeamId() {
+      public Builder clearTempAvatarGuidList() {
+        tempAvatarGuidList_ = emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000008);
-        curAvatarTeamId_ = 0;
         onChanged();
         return this;
       }
@@ -1209,12 +1217,12 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
   static {
     java.lang.String[] descriptorData = {
       "\n\035AvatarTeamAllDataNotify.proto\032\020AvatarT" +
-      "eam.proto\"\204\002\n\027AvatarTeamAllDataNotify\022%\n" +
-      "\035backup_avatar_team_order_list\030\004 \003(\r\022D\n\017" +
-      "avatar_team_map\030\t \003(\0132+.AvatarTeamAllDat" +
-      "aNotify.AvatarTeamMapEntry\022\035\n\025temp_avata" +
-      "r_guid_list\030\007 \003(\004\022\032\n\022cur_avatar_team_id\030" +
-      "\005 \001(\r\032A\n\022AvatarTeamMapEntry\022\013\n\003key\030\001 \001(\r" +
+      "eam.proto\"\204\002\n\027AvatarTeamAllDataNotify\022\032\n" +
+      "\022cur_avatar_team_id\030\001 \001(\r\022%\n\035backup_avat" +
+      "ar_team_order_list\030\006 \003(\r\022D\n\017avatar_team_" +
+      "map\030\010 \003(\0132+.AvatarTeamAllDataNotify.Avat" +
+      "arTeamMapEntry\022\035\n\025temp_avatar_guid_list\030" +
+      "\t \003(\004\032A\n\022AvatarTeamMapEntry\022\013\n\003key\030\001 \001(\r" +
       "\022\032\n\005value\030\002 \001(\0132\013.AvatarTeam:\0028\001B\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
@@ -1228,7 +1236,7 @@ emu.grasscutter.net.proto.AvatarTeamOuterClass.AvatarTeam defaultValue) {
     internal_static_AvatarTeamAllDataNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarTeamAllDataNotify_descriptor,
-        new java.lang.String[] { "BackupAvatarTeamOrderList", "AvatarTeamMap", "TempAvatarGuidList", "CurAvatarTeamId", });
+        new java.lang.String[] { "CurAvatarTeamId", "BackupAvatarTeamOrderList", "AvatarTeamMap", "TempAvatarGuidList", });
     internal_static_AvatarTeamAllDataNotify_AvatarTeamMapEntry_descriptor =
       internal_static_AvatarTeamAllDataNotify_descriptor.getNestedType(0);
     internal_static_AvatarTeamAllDataNotify_AvatarTeamMapEntry_fieldAccessorTable = new

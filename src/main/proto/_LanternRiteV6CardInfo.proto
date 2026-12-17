@@ -1,12 +1,13 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanternRiteV6CardInfoOuterClass";
 
 import "_LanV6CardDetail.proto";
 import "_LanV6LanternGiftDetail.proto";
 
 message _LanternRiteV6CardInfo {
-  repeated _LanV6LanternGiftDetail _card_gift_list = 9;
-  repeated _LanV6CardDetail _card_template_list = 7;
-  uint32 _claimed_gift_num = 4;
+  repeated _LanV6CardDetail _card_template_list = 4;
+  repeated _LanV6LanternGiftDetail _card_gift_list = 10;
+  uint32 _claimed_gift_num = 13;
 }

@@ -31,63 +31,59 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _beyond_gacha_type = 1;</code>
+     * <code>uint32 _beyond_gacha_type = 5;</code>
      * @return The beyondGachaType.
      */
     int getBeyondGachaType();
 
     /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-     * @return A list containing the fECHBOOOGJM.
-     */
-    java.util.List<java.lang.Integer> getFECHBOOOGJMList();
-    /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-     * @return The count of fECHBOOOGJM.
-     */
-    int getFECHBOOOGJMCount();
-    /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-     * @param index The index of the element to return.
-     * @return The fECHBOOOGJM at the given index.
-     */
-    int getFECHBOOOGJM(int index);
-
-    /**
-     * <code>uint32 MJCAEJEEANO = 9;</code>
-     * @return The mJCAEJEEANO.
-     */
-    int getMJCAEJEEANO();
-
-    /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
-        getIKBAHAHKOBGList();
+        getAMKPJNAIDHPList();
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getIKBAHAHKOBG(int index);
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getAMKPJNAIDHP(int index);
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
-    int getIKBAHAHKOBGCount();
+    int getAMKPJNAIDHPCount();
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getIKBAHAHKOBGOrBuilderList();
+        getAMKPJNAIDHPOrBuilderList();
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getIKBAHAHKOBGOrBuilder(
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getAMKPJNAIDHPOrBuilder(
         int index);
+
+    /**
+     * <code>uint32 KLBNKBHCGFG = 12;</code>
+     * @return The kLBNKBHCGFG.
+     */
+    int getKLBNKBHCGFG();
+
+    /**
+     * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+     * @return A list containing the fFOOLHHCBFC.
+     */
+    java.util.List<java.lang.Integer> getFFOOLHHCBFCList();
+    /**
+     * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+     * @return The count of fFOOLHHCBFC.
+     */
+    int getFFOOLHHCBFCCount();
+    /**
+     * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+     * @param index The index of the element to return.
+     * @return The fFOOLHHCBFC at the given index.
+     */
+    int getFFOOLHHCBFC(int index);
   }
   /**
-   * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
-   * </pre>
-   *
    * Protobuf type {@code BeyondGachaTypeState}
    */
   public static final class BeyondGachaTypeState extends
@@ -109,8 +105,8 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private BeyondGachaTypeState() {
-      fECHBOOOGJM_ = emptyIntList();
-      iKBAHAHKOBG_ = java.util.Collections.emptyList();
+      aMKPJNAIDHP_ = java.util.Collections.emptyList();
+      fFOOLHHCBFC_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -131,10 +127,10 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.class, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder.class);
     }
 
-    public static final int _BEYOND_GACHA_TYPE_FIELD_NUMBER = 1;
+    public static final int _BEYOND_GACHA_TYPE_FIELD_NUMBER = 5;
     private int BeyondGachaType_ = 0;
     /**
-     * <code>uint32 _beyond_gacha_type = 1;</code>
+     * <code>uint32 _beyond_gacha_type = 5;</code>
      * @return The beyondGachaType.
      */
     @java.lang.Override
@@ -142,87 +138,87 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       return BeyondGachaType_;
     }
 
-    public static final int FECHBOOOGJM_FIELD_NUMBER = 3;
+    public static final int AMKPJNAIDHP_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fECHBOOOGJM_ =
-        emptyIntList();
+    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> aMKPJNAIDHP_;
     /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-     * @return A list containing the fECHBOOOGJM.
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getFECHBOOOGJMList() {
-      return fECHBOOOGJM_;
+    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getAMKPJNAIDHPList() {
+      return aMKPJNAIDHP_;
     }
     /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-     * @return The count of fECHBOOOGJM.
-     */
-    public int getFECHBOOOGJMCount() {
-      return fECHBOOOGJM_.size();
-    }
-    /**
-     * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-     * @param index The index of the element to return.
-     * @return The fECHBOOOGJM at the given index.
-     */
-    public int getFECHBOOOGJM(int index) {
-      return fECHBOOOGJM_.getInt(index);
-    }
-    private int fECHBOOOGJMMemoizedSerializedSize = -1;
-
-    public static final int MJCAEJEEANO_FIELD_NUMBER = 9;
-    private int mJCAEJEEANO_ = 0;
-    /**
-     * <code>uint32 MJCAEJEEANO = 9;</code>
-     * @return The mJCAEJEEANO.
-     */
-    @java.lang.Override
-    public int getMJCAEJEEANO() {
-      return mJCAEJEEANO_;
-    }
-
-    public static final int IKBAHAHKOBG_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> iKBAHAHKOBG_;
-    /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getIKBAHAHKOBGList() {
-      return iKBAHAHKOBG_;
-    }
-    /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getIKBAHAHKOBGOrBuilderList() {
-      return iKBAHAHKOBG_;
+        getAMKPJNAIDHPOrBuilderList() {
+      return aMKPJNAIDHP_;
     }
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
     @java.lang.Override
-    public int getIKBAHAHKOBGCount() {
-      return iKBAHAHKOBG_.size();
+    public int getAMKPJNAIDHPCount() {
+      return aMKPJNAIDHP_.size();
     }
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getIKBAHAHKOBG(int index) {
-      return iKBAHAHKOBG_.get(index);
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getAMKPJNAIDHP(int index) {
+      return aMKPJNAIDHP_.get(index);
     }
     /**
-     * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+     * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getIKBAHAHKOBGOrBuilder(
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getAMKPJNAIDHPOrBuilder(
         int index) {
-      return iKBAHAHKOBG_.get(index);
+      return aMKPJNAIDHP_.get(index);
     }
+
+    public static final int KLBNKBHCGFG_FIELD_NUMBER = 12;
+    private int kLBNKBHCGFG_ = 0;
+    /**
+     * <code>uint32 KLBNKBHCGFG = 12;</code>
+     * @return The kLBNKBHCGFG.
+     */
+    @java.lang.Override
+    public int getKLBNKBHCGFG() {
+      return kLBNKBHCGFG_;
+    }
+
+    public static final int FFOOLHHCBFC_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList fFOOLHHCBFC_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+     * @return A list containing the fFOOLHHCBFC.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getFFOOLHHCBFCList() {
+      return fFOOLHHCBFC_;
+    }
+    /**
+     * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+     * @return The count of fFOOLHHCBFC.
+     */
+    public int getFFOOLHHCBFCCount() {
+      return fFOOLHHCBFC_.size();
+    }
+    /**
+     * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+     * @param index The index of the element to return.
+     * @return The fFOOLHHCBFC at the given index.
+     */
+    public int getFFOOLHHCBFC(int index) {
+      return fFOOLHHCBFC_.getInt(index);
+    }
+    private int fFOOLHHCBFCMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -240,20 +236,20 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
                         throws java.io.IOException {
       getSerializedSize();
       if (BeyondGachaType_ != 0) {
-        output.writeUInt32(1, BeyondGachaType_);
+        output.writeUInt32(5, BeyondGachaType_);
       }
-      if (getFECHBOOOGJMList().size() > 0) {
-        output.writeUInt32NoTag(26);
-        output.writeUInt32NoTag(fECHBOOOGJMMemoizedSerializedSize);
+      for (int i = 0; i < aMKPJNAIDHP_.size(); i++) {
+        output.writeMessage(10, aMKPJNAIDHP_.get(i));
       }
-      for (int i = 0; i < fECHBOOOGJM_.size(); i++) {
-        output.writeUInt32NoTag(fECHBOOOGJM_.getInt(i));
+      if (kLBNKBHCGFG_ != 0) {
+        output.writeUInt32(12, kLBNKBHCGFG_);
       }
-      if (mJCAEJEEANO_ != 0) {
-        output.writeUInt32(9, mJCAEJEEANO_);
+      if (getFFOOLHHCBFCList().size() > 0) {
+        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(fFOOLHHCBFCMemoizedSerializedSize);
       }
-      for (int i = 0; i < iKBAHAHKOBG_.size(); i++) {
-        output.writeMessage(15, iKBAHAHKOBG_.get(i));
+      for (int i = 0; i < fFOOLHHCBFC_.size(); i++) {
+        output.writeUInt32NoTag(fFOOLHHCBFC_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -261,35 +257,35 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (BeyondGachaType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, BeyondGachaType_);
+          .computeUInt32Size(5, BeyondGachaType_);
+      }
+
+          {
+            final int count = aMKPJNAIDHP_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(aMKPJNAIDHP_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (kLBNKBHCGFG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, kLBNKBHCGFG_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < fECHBOOOGJM_.size(); i++) {
+        for (int i = 0; i < fFOOLHHCBFC_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(fECHBOOOGJM_.getInt(i));
+            .computeUInt32SizeNoTag(fFOOLHHCBFC_.getInt(i));
         }
         size += dataSize;
-        if (!getFECHBOOOGJMList().isEmpty()) {
+        if (!getFFOOLHHCBFCList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        fECHBOOOGJMMemoizedSerializedSize = dataSize;
+        fFOOLHHCBFCMemoizedSerializedSize = dataSize;
       }
-      if (mJCAEJEEANO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, mJCAEJEEANO_);
-      }
-
-          {
-            final int count = iKBAHAHKOBG_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(iKBAHAHKOBG_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -316,12 +312,12 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
 
       if (getBeyondGachaType()
           != other.getBeyondGachaType()) return false;
-      if (!getFECHBOOOGJMList()
-          .equals(other.getFECHBOOOGJMList())) return false;
-      if (getMJCAEJEEANO()
-          != other.getMJCAEJEEANO()) return false;
-      if (!getIKBAHAHKOBGList()
-          .equals(other.getIKBAHAHKOBGList())) return false;
+      if (!getAMKPJNAIDHPList()
+          .equals(other.getAMKPJNAIDHPList())) return false;
+      if (getKLBNKBHCGFG()
+          != other.getKLBNKBHCGFG()) return false;
+      if (!getFFOOLHHCBFCList()
+          .equals(other.getFFOOLHHCBFCList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -335,15 +331,15 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + _BEYOND_GACHA_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getBeyondGachaType();
-      if (getFECHBOOOGJMCount() > 0) {
-        hash = (37 * hash) + FECHBOOOGJM_FIELD_NUMBER;
-        hash = (53 * hash) + getFECHBOOOGJMList().hashCode();
+      if (getAMKPJNAIDHPCount() > 0) {
+        hash = (37 * hash) + AMKPJNAIDHP_FIELD_NUMBER;
+        hash = (53 * hash) + getAMKPJNAIDHPList().hashCode();
       }
-      hash = (37 * hash) + MJCAEJEEANO_FIELD_NUMBER;
-      hash = (53 * hash) + getMJCAEJEEANO();
-      if (getIKBAHAHKOBGCount() > 0) {
-        hash = (37 * hash) + IKBAHAHKOBG_FIELD_NUMBER;
-        hash = (53 * hash) + getIKBAHAHKOBGList().hashCode();
+      hash = (37 * hash) + KLBNKBHCGFG_FIELD_NUMBER;
+      hash = (53 * hash) + getKLBNKBHCGFG();
+      if (getFFOOLHHCBFCCount() > 0) {
+        hash = (37 * hash) + FFOOLHHCBFC_FIELD_NUMBER;
+        hash = (53 * hash) + getFFOOLHHCBFCList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -443,10 +439,6 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
-     * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
-     * </pre>
-     *
      * Protobuf type {@code BeyondGachaTypeState}
      */
     public static final class Builder extends
@@ -481,15 +473,15 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         BeyondGachaType_ = 0;
-        fECHBOOOGJM_ = emptyIntList();
-        mJCAEJEEANO_ = 0;
-        if (iKBAHAHKOBGBuilder_ == null) {
-          iKBAHAHKOBG_ = java.util.Collections.emptyList();
+        if (aMKPJNAIDHPBuilder_ == null) {
+          aMKPJNAIDHP_ = java.util.Collections.emptyList();
         } else {
-          iKBAHAHKOBG_ = null;
-          iKBAHAHKOBGBuilder_.clear();
+          aMKPJNAIDHP_ = null;
+          aMKPJNAIDHPBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000002);
+        kLBNKBHCGFG_ = 0;
+        fFOOLHHCBFC_ = emptyIntList();
         return this;
       }
 
@@ -523,14 +515,14 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState result) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
-            iKBAHAHKOBG_ = java.util.Collections.unmodifiableList(iKBAHAHKOBG_);
-            bitField0_ = (bitField0_ & ~0x00000008);
+        if (aMKPJNAIDHPBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            aMKPJNAIDHP_ = java.util.Collections.unmodifiableList(aMKPJNAIDHP_);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
-          result.iKBAHAHKOBG_ = iKBAHAHKOBG_;
+          result.aMKPJNAIDHP_ = aMKPJNAIDHP_;
         } else {
-          result.iKBAHAHKOBG_ = iKBAHAHKOBGBuilder_.build();
+          result.aMKPJNAIDHP_ = aMKPJNAIDHPBuilder_.build();
         }
       }
 
@@ -539,12 +531,12 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.BeyondGachaType_ = BeyondGachaType_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          fECHBOOOGJM_.makeImmutable();
-          result.fECHBOOOGJM_ = fECHBOOOGJM_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mJCAEJEEANO_ = mJCAEJEEANO_;
+          result.kLBNKBHCGFG_ = kLBNKBHCGFG_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          fFOOLHHCBFC_.makeImmutable();
+          result.fFOOLHHCBFC_ = fFOOLHHCBFC_;
         }
       }
 
@@ -563,45 +555,45 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         if (other.getBeyondGachaType() != 0) {
           setBeyondGachaType(other.getBeyondGachaType());
         }
-        if (!other.fECHBOOOGJM_.isEmpty()) {
-          if (fECHBOOOGJM_.isEmpty()) {
-            fECHBOOOGJM_ = other.fECHBOOOGJM_;
-            fECHBOOOGJM_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureFECHBOOOGJMIsMutable();
-            fECHBOOOGJM_.addAll(other.fECHBOOOGJM_);
-          }
-          onChanged();
-        }
-        if (other.getMJCAEJEEANO() != 0) {
-          setMJCAEJEEANO(other.getMJCAEJEEANO());
-        }
-        if (iKBAHAHKOBGBuilder_ == null) {
-          if (!other.iKBAHAHKOBG_.isEmpty()) {
-            if (iKBAHAHKOBG_.isEmpty()) {
-              iKBAHAHKOBG_ = other.iKBAHAHKOBG_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+        if (aMKPJNAIDHPBuilder_ == null) {
+          if (!other.aMKPJNAIDHP_.isEmpty()) {
+            if (aMKPJNAIDHP_.isEmpty()) {
+              aMKPJNAIDHP_ = other.aMKPJNAIDHP_;
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
-              ensureIKBAHAHKOBGIsMutable();
-              iKBAHAHKOBG_.addAll(other.iKBAHAHKOBG_);
+              ensureAMKPJNAIDHPIsMutable();
+              aMKPJNAIDHP_.addAll(other.aMKPJNAIDHP_);
             }
             onChanged();
           }
         } else {
-          if (!other.iKBAHAHKOBG_.isEmpty()) {
-            if (iKBAHAHKOBGBuilder_.isEmpty()) {
-              iKBAHAHKOBGBuilder_.dispose();
-              iKBAHAHKOBGBuilder_ = null;
-              iKBAHAHKOBG_ = other.iKBAHAHKOBG_;
-              bitField0_ = (bitField0_ & ~0x00000008);
-              iKBAHAHKOBGBuilder_ = 
+          if (!other.aMKPJNAIDHP_.isEmpty()) {
+            if (aMKPJNAIDHPBuilder_.isEmpty()) {
+              aMKPJNAIDHPBuilder_.dispose();
+              aMKPJNAIDHPBuilder_ = null;
+              aMKPJNAIDHP_ = other.aMKPJNAIDHP_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              aMKPJNAIDHPBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetIKBAHAHKOBGFieldBuilder() : null;
+                   internalGetAMKPJNAIDHPFieldBuilder() : null;
             } else {
-              iKBAHAHKOBGBuilder_.addAllMessages(other.iKBAHAHKOBG_);
+              aMKPJNAIDHPBuilder_.addAllMessages(other.aMKPJNAIDHP_);
             }
           }
+        }
+        if (other.getKLBNKBHCGFG() != 0) {
+          setKLBNKBHCGFG(other.getKLBNKBHCGFG());
+        }
+        if (!other.fFOOLHHCBFC_.isEmpty()) {
+          if (fFOOLHHCBFC_.isEmpty()) {
+            fFOOLHHCBFC_ = other.fFOOLHHCBFC_;
+            fFOOLHHCBFC_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureFFOOLHHCBFCIsMutable();
+            fFOOLHHCBFC_.addAll(other.fFOOLHHCBFC_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -627,43 +619,43 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 40: {
                 BeyondGachaType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 24: {
-                int v = input.readUInt32();
-                ensureFECHBOOOGJMIsMutable();
-                fECHBOOOGJM_.addInt(v);
-                break;
-              } // case 24
-              case 26: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureFECHBOOOGJMIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  fECHBOOOGJM_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 26
-              case 72: {
-                mJCAEJEEANO_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 122: {
+              } // case 40
+              case 82: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
                         extensionRegistry);
-                if (iKBAHAHKOBGBuilder_ == null) {
-                  ensureIKBAHAHKOBGIsMutable();
-                  iKBAHAHKOBG_.add(m);
+                if (aMKPJNAIDHPBuilder_ == null) {
+                  ensureAMKPJNAIDHPIsMutable();
+                  aMKPJNAIDHP_.add(m);
                 } else {
-                  iKBAHAHKOBGBuilder_.addMessage(m);
+                  aMKPJNAIDHPBuilder_.addMessage(m);
                 }
+                break;
+              } // case 82
+              case 96: {
+                kLBNKBHCGFG_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              case 120: {
+                int v = input.readUInt32();
+                ensureFFOOLHHCBFCIsMutable();
+                fFOOLHHCBFC_.addInt(v);
+                break;
+              } // case 120
+              case 122: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureFFOOLHHCBFCIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  fFOOLHHCBFC_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
                 break;
               } // case 122
               default: {
@@ -685,7 +677,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
 
       private int BeyondGachaType_ ;
       /**
-       * <code>uint32 _beyond_gacha_type = 1;</code>
+       * <code>uint32 _beyond_gacha_type = 5;</code>
        * @return The beyondGachaType.
        */
       @java.lang.Override
@@ -693,7 +685,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return BeyondGachaType_;
       }
       /**
-       * <code>uint32 _beyond_gacha_type = 1;</code>
+       * <code>uint32 _beyond_gacha_type = 5;</code>
        * @param value The beyondGachaType to set.
        * @return This builder for chaining.
        */
@@ -705,7 +697,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 _beyond_gacha_type = 1;</code>
+       * <code>uint32 _beyond_gacha_type = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeyondGachaType() {
@@ -715,354 +707,354 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fECHBOOOGJM_ = emptyIntList();
-      private void ensureFECHBOOOGJMIsMutable() {
-        if (!fECHBOOOGJM_.isModifiable()) {
-          fECHBOOOGJM_ = makeMutableCopy(fECHBOOOGJM_);
+      private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> aMKPJNAIDHP_ =
+        java.util.Collections.emptyList();
+      private void ensureAMKPJNAIDHPIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          aMKPJNAIDHP_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(aMKPJNAIDHP_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> aMKPJNAIDHPBuilder_;
+
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getAMKPJNAIDHPList() {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(aMKPJNAIDHP_);
+        } else {
+          return aMKPJNAIDHPBuilder_.getMessageList();
         }
-        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-       * @return A list containing the fECHBOOOGJM.
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
        */
-      public java.util.List<java.lang.Integer>
-          getFECHBOOOGJMList() {
-        fECHBOOOGJM_.makeImmutable();
-        return fECHBOOOGJM_;
+      public int getAMKPJNAIDHPCount() {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          return aMKPJNAIDHP_.size();
+        } else {
+          return aMKPJNAIDHPBuilder_.getCount();
+        }
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-       * @return The count of fECHBOOOGJM.
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
        */
-      public int getFECHBOOOGJMCount() {
-        return fECHBOOOGJM_.size();
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getAMKPJNAIDHP(int index) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          return aMKPJNAIDHP_.get(index);
+        } else {
+          return aMKPJNAIDHPBuilder_.getMessage(index);
+        }
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-       * @param index The index of the element to return.
-       * @return The fECHBOOOGJM at the given index.
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
        */
-      public int getFECHBOOOGJM(int index) {
-        return fECHBOOOGJM_.getInt(index);
+      public Builder setAMKPJNAIDHP(
+          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAMKPJNAIDHPIsMutable();
+          aMKPJNAIDHP_.set(index, value);
+          onChanged();
+        } else {
+          aMKPJNAIDHPBuilder_.setMessage(index, value);
+        }
+        return this;
       }
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The fECHBOOOGJM to set.
-       * @return This builder for chaining.
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
        */
-      public Builder setFECHBOOOGJM(
-          int index, int value) {
+      public Builder setAMKPJNAIDHP(
+          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          ensureAMKPJNAIDHPIsMutable();
+          aMKPJNAIDHP_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          aMKPJNAIDHPBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public Builder addAMKPJNAIDHP(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAMKPJNAIDHPIsMutable();
+          aMKPJNAIDHP_.add(value);
+          onChanged();
+        } else {
+          aMKPJNAIDHPBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public Builder addAMKPJNAIDHP(
+          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAMKPJNAIDHPIsMutable();
+          aMKPJNAIDHP_.add(index, value);
+          onChanged();
+        } else {
+          aMKPJNAIDHPBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public Builder addAMKPJNAIDHP(
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          ensureAMKPJNAIDHPIsMutable();
+          aMKPJNAIDHP_.add(builderForValue.build());
+          onChanged();
+        } else {
+          aMKPJNAIDHPBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public Builder addAMKPJNAIDHP(
+          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          ensureAMKPJNAIDHPIsMutable();
+          aMKPJNAIDHP_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          aMKPJNAIDHPBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public Builder addAllAMKPJNAIDHP(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          ensureAMKPJNAIDHPIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, aMKPJNAIDHP_);
+          onChanged();
+        } else {
+          aMKPJNAIDHPBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public Builder clearAMKPJNAIDHP() {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          aMKPJNAIDHP_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          aMKPJNAIDHPBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public Builder removeAMKPJNAIDHP(int index) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          ensureAMKPJNAIDHPIsMutable();
+          aMKPJNAIDHP_.remove(index);
+          onChanged();
+        } else {
+          aMKPJNAIDHPBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getAMKPJNAIDHPBuilder(
+          int index) {
+        return internalGetAMKPJNAIDHPFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getAMKPJNAIDHPOrBuilder(
+          int index) {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          return aMKPJNAIDHP_.get(index);  } else {
+          return aMKPJNAIDHPBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+           getAMKPJNAIDHPOrBuilderList() {
+        if (aMKPJNAIDHPBuilder_ != null) {
+          return aMKPJNAIDHPBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(aMKPJNAIDHP_);
+        }
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addAMKPJNAIDHPBuilder() {
+        return internalGetAMKPJNAIDHPFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addAMKPJNAIDHPBuilder(
+          int index) {
+        return internalGetAMKPJNAIDHPFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .ItemParam AMKPJNAIDHP = 10;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
+           getAMKPJNAIDHPBuilderList() {
+        return internalGetAMKPJNAIDHPFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+          internalGetAMKPJNAIDHPFieldBuilder() {
+        if (aMKPJNAIDHPBuilder_ == null) {
+          aMKPJNAIDHPBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
+                  aMKPJNAIDHP_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          aMKPJNAIDHP_ = null;
+        }
+        return aMKPJNAIDHPBuilder_;
+      }
 
-        ensureFECHBOOOGJMIsMutable();
-        fECHBOOOGJM_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
+      private int kLBNKBHCGFG_ ;
       /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-       * @param value The fECHBOOOGJM to add.
-       * @return This builder for chaining.
-       */
-      public Builder addFECHBOOOGJM(int value) {
-
-        ensureFECHBOOOGJMIsMutable();
-        fECHBOOOGJM_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-       * @param values The fECHBOOOGJM to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllFECHBOOOGJM(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureFECHBOOOGJMIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, fECHBOOOGJM_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 FECHBOOOGJM = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFECHBOOOGJM() {
-        fECHBOOOGJM_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int mJCAEJEEANO_ ;
-      /**
-       * <code>uint32 MJCAEJEEANO = 9;</code>
-       * @return The mJCAEJEEANO.
+       * <code>uint32 KLBNKBHCGFG = 12;</code>
+       * @return The kLBNKBHCGFG.
        */
       @java.lang.Override
-      public int getMJCAEJEEANO() {
-        return mJCAEJEEANO_;
+      public int getKLBNKBHCGFG() {
+        return kLBNKBHCGFG_;
       }
       /**
-       * <code>uint32 MJCAEJEEANO = 9;</code>
-       * @param value The mJCAEJEEANO to set.
+       * <code>uint32 KLBNKBHCGFG = 12;</code>
+       * @param value The kLBNKBHCGFG to set.
        * @return This builder for chaining.
        */
-      public Builder setMJCAEJEEANO(int value) {
+      public Builder setKLBNKBHCGFG(int value) {
 
-        mJCAEJEEANO_ = value;
+        kLBNKBHCGFG_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MJCAEJEEANO = 9;</code>
+       * <code>uint32 KLBNKBHCGFG = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMJCAEJEEANO() {
+      public Builder clearKLBNKBHCGFG() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        mJCAEJEEANO_ = 0;
+        kLBNKBHCGFG_ = 0;
         onChanged();
         return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> iKBAHAHKOBG_ =
-        java.util.Collections.emptyList();
-      private void ensureIKBAHAHKOBGIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
-          iKBAHAHKOBG_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(iKBAHAHKOBG_);
-          bitField0_ |= 0x00000008;
-         }
+      private com.google.protobuf.Internal.IntList fFOOLHHCBFC_ = emptyIntList();
+      private void ensureFFOOLHHCBFCIsMutable() {
+        if (!fFOOLHHCBFC_.isModifiable()) {
+          fFOOLHHCBFC_ = makeMutableCopy(fFOOLHHCBFC_);
+        }
+        bitField0_ |= 0x00000008;
       }
+      /**
+       * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+       * @return A list containing the fFOOLHHCBFC.
+       */
+      public java.util.List<java.lang.Integer>
+          getFFOOLHHCBFCList() {
+        fFOOLHHCBFC_.makeImmutable();
+        return fFOOLHHCBFC_;
+      }
+      /**
+       * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+       * @return The count of fFOOLHHCBFC.
+       */
+      public int getFFOOLHHCBFCCount() {
+        return fFOOLHHCBFC_.size();
+      }
+      /**
+       * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+       * @param index The index of the element to return.
+       * @return The fFOOLHHCBFC at the given index.
+       */
+      public int getFFOOLHHCBFC(int index) {
+        return fFOOLHHCBFC_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+       * @param index The index to set the value at.
+       * @param value The fFOOLHHCBFC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFFOOLHHCBFC(
+          int index, int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> iKBAHAHKOBGBuilder_;
+        ensureFFOOLHHCBFCIsMutable();
+        fFOOLHHCBFC_.setInt(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+       * @param value The fFOOLHHCBFC to add.
+       * @return This builder for chaining.
+       */
+      public Builder addFFOOLHHCBFC(int value) {
 
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getIKBAHAHKOBGList() {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(iKBAHAHKOBG_);
-        } else {
-          return iKBAHAHKOBGBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public int getIKBAHAHKOBGCount() {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          return iKBAHAHKOBG_.size();
-        } else {
-          return iKBAHAHKOBGBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getIKBAHAHKOBG(int index) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          return iKBAHAHKOBG_.get(index);
-        } else {
-          return iKBAHAHKOBGBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public Builder setIKBAHAHKOBG(
-          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureIKBAHAHKOBGIsMutable();
-          iKBAHAHKOBG_.set(index, value);
-          onChanged();
-        } else {
-          iKBAHAHKOBGBuilder_.setMessage(index, value);
-        }
+        ensureFFOOLHHCBFCIsMutable();
+        fFOOLHHCBFC_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+       * @param values The fFOOLHHCBFC to add.
+       * @return This builder for chaining.
        */
-      public Builder setIKBAHAHKOBG(
-          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          ensureIKBAHAHKOBGIsMutable();
-          iKBAHAHKOBG_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          iKBAHAHKOBGBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder addAllFFOOLHHCBFC(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureFFOOLHHCBFCIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, fFOOLHHCBFC_);
+        bitField0_ |= 0x00000008;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
+       * <code>repeated uint32 FFOOLHHCBFC = 15;</code>
+       * @return This builder for chaining.
        */
-      public Builder addIKBAHAHKOBG(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureIKBAHAHKOBGIsMutable();
-          iKBAHAHKOBG_.add(value);
-          onChanged();
-        } else {
-          iKBAHAHKOBGBuilder_.addMessage(value);
-        }
+      public Builder clearFFOOLHHCBFC() {
+        fFOOLHHCBFC_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public Builder addIKBAHAHKOBG(
-          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureIKBAHAHKOBGIsMutable();
-          iKBAHAHKOBG_.add(index, value);
-          onChanged();
-        } else {
-          iKBAHAHKOBGBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public Builder addIKBAHAHKOBG(
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          ensureIKBAHAHKOBGIsMutable();
-          iKBAHAHKOBG_.add(builderForValue.build());
-          onChanged();
-        } else {
-          iKBAHAHKOBGBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public Builder addIKBAHAHKOBG(
-          int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          ensureIKBAHAHKOBGIsMutable();
-          iKBAHAHKOBG_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          iKBAHAHKOBGBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public Builder addAllIKBAHAHKOBG(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          ensureIKBAHAHKOBGIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, iKBAHAHKOBG_);
-          onChanged();
-        } else {
-          iKBAHAHKOBGBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public Builder clearIKBAHAHKOBG() {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          iKBAHAHKOBG_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
-          onChanged();
-        } else {
-          iKBAHAHKOBGBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public Builder removeIKBAHAHKOBG(int index) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          ensureIKBAHAHKOBGIsMutable();
-          iKBAHAHKOBG_.remove(index);
-          onChanged();
-        } else {
-          iKBAHAHKOBGBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getIKBAHAHKOBGBuilder(
-          int index) {
-        return internalGetIKBAHAHKOBGFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getIKBAHAHKOBGOrBuilder(
-          int index) {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          return iKBAHAHKOBG_.get(index);  } else {
-          return iKBAHAHKOBGBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-           getIKBAHAHKOBGOrBuilderList() {
-        if (iKBAHAHKOBGBuilder_ != null) {
-          return iKBAHAHKOBGBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(iKBAHAHKOBG_);
-        }
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addIKBAHAHKOBGBuilder() {
-        return internalGetIKBAHAHKOBGFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addIKBAHAHKOBGBuilder(
-          int index) {
-        return internalGetIKBAHAHKOBGFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ItemParam IKBAHAHKOBG = 15;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
-           getIKBAHAHKOBGBuilderList() {
-        return internalGetIKBAHAHKOBGFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-          internalGetIKBAHAHKOBGFieldBuilder() {
-        if (iKBAHAHKOBGBuilder_ == null) {
-          iKBAHAHKOBGBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
-                  iKBAHAHKOBG_,
-                  ((bitField0_ & 0x00000008) != 0),
-                  getParentForChildren(),
-                  isClean());
-          iKBAHAHKOBG_ = null;
-        }
-        return iKBAHAHKOBGBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:BeyondGachaTypeState)
@@ -1132,9 +1124,9 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032BeyondGachaTypeState.proto\032\017ItemParam." +
       "proto\"}\n\024BeyondGachaTypeState\022\032\n\022_beyond" +
-      "_gacha_type\030\001 \001(\r\022\023\n\013FECHBOOOGJM\030\003 \003(\r\022\023" +
-      "\n\013MJCAEJEEANO\030\t \001(\r\022\037\n\013IKBAHAHKOBG\030\017 \003(\013" +
-      "2\n.ItemParamB\033\n\031emu.grasscutter.net.prot" +
+      "_gacha_type\030\005 \001(\r\022\037\n\013AMKPJNAIDHP\030\n \003(\0132\n" +
+      ".ItemParam\022\023\n\013KLBNKBHCGFG\030\014 \001(\r\022\023\n\013FFOOL" +
+      "HHCBFC\030\017 \003(\rB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1147,7 +1139,7 @@ public final class BeyondGachaTypeStateOuterClass extends com.google.protobuf.Ge
     internal_static_BeyondGachaTypeState_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BeyondGachaTypeState_descriptor,
-        new java.lang.String[] { "BeyondGachaType", "FECHBOOOGJM", "MJCAEJEEANO", "IKBAHAHKOBG", });
+        new java.lang.String[] { "BeyondGachaType", "AMKPJNAIDHP", "KLBNKBHCGFG", "FFOOLHHCBFC", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

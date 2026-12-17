@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalCustomMapData.proto";
+
+message BeyondLocalArchiveCustomMapCollection {
+  repeated BeyondLocalCustomMapData custom_map_list = 1;
+}

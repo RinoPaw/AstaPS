@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _SnowRaceThrowSettleInfo {
-  uint32 use_time = 7;
-  bool is_new_record = 3;
-  uint32 score = 6;
-  uint32 level_id = 12;
+  uint32 score = 2;
+  uint32 use_time = 3;
+  uint32 level_id = 7;
+  bool is_new_record = 11;
 }

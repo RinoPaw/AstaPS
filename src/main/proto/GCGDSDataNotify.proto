@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGDSCardData.proto";
+import "GCGDSDeckData.proto";
+
+// CmdId: 29595
+message GCGDSDataNotify {
+  uint32 cur_deck_id = 2;
+  repeated uint32 BHFIIAMLKBA = 4;
+  repeated uint32 DJDDKJFNHGB = 5;
+  repeated uint32 PELHDNGMIIH = 10;
+  repeated GCGDSDeckData deck_list = 11;
+  repeated GCGDSCardData card_list = 13;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcDungeon.proto";
+
+// CmdId: 21830
+message UgcDungeonEditSettingNotify {
+  _UgcDungeon _ugc_dungeon = 6;
+  repeated uint32 HHHIKMGEELB = 14;
+}

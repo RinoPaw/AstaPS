@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "StoreType.proto";
+
+// CmdId: 28240
+message DropItemRsp {
+  int32 retcode = 4;
+  uint64 guid = 7;
+  StoreType store_type = 14;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FurnitureMakeBeHelpedData.proto";
+import "FurnitureMakeSlot.proto";
+
+// CmdId: 9096
+message FurnitureMakeBeHelpedNotify {
+  FurnitureMakeSlot furniture_make_slot = 6;
+  FurnitureMakeBeHelpedData furniture_make_helped_data = 10;
+}

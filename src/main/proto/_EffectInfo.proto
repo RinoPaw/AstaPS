@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _EffectInfo {
+  uint32 CLDGEDNJNJM = 1;
+  uint64 PEDBNINPPLA = 2;
+}

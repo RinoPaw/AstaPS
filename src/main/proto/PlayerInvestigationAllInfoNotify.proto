@@ -5,7 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "Investigation.proto";
 import "InvestigationTarget.proto";
 
+// CmdId: 23699
 message PlayerInvestigationAllInfoNotify {
-  repeated InvestigationTarget investigation_target_list = 4;
-  repeated Investigation investigation_list = 5;
+  repeated Investigation investigation_list = 3;
+  repeated InvestigationTarget investigation_target_list = 14;
 }

@@ -2,8 +2,11 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "FMCJAEEPDAE.proto";
-
 message _BomberDodocoDetailInfo {
-  repeated FMCJAEEPDAE level_info_list = 7;
+  message LevelInfoEntry {
+    bool is_open = 1;
+    uint32 level_id = 2;
+    bool is_finish = 12;
+  }
+  repeated _BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;
 }

@@ -31,150 +31,150 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
-     * @return A list containing the kOKGKGKFDEI.
-     */
-    java.util.List<java.lang.Integer> getKOKGKGKFDEIList();
-    /**
-     * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
-     * @return The count of kOKGKGKFDEI.
-     */
-    int getKOKGKGKFDEICount();
-    /**
-     * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The kOKGKGKFDEI at the given index.
-     */
-    int getKOKGKGKFDEI(int index);
-
-    /**
-     * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-     * @return A list containing the lKCCHMHJNEF.
-     */
-    java.util.List<java.lang.Integer> getLKCCHMHJNEFList();
-    /**
-     * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-     * @return The count of lKCCHMHJNEF.
-     */
-    int getLKCCHMHJNEFCount();
-    /**
-     * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The lKCCHMHJNEF at the given index.
-     */
-    int getLKCCHMHJNEF(int index);
-
-    /**
-     * <code>string _level_name = 14;</code>
-     * @return The levelName.
-     */
-    java.lang.String getLevelName();
-    /**
-     * <code>string _level_name = 14;</code>
-     * @return The bytes for levelName.
-     */
-    com.google.protobuf.ByteString
-        getLevelNameBytes();
-
-    /**
-     * <code>string IONHLOONKFG = 20002;</code>
-     * @return The iONHLOONKFG.
-     */
-    java.lang.String getIONHLOONKFG();
-    /**
-     * <code>string IONHLOONKFG = 20002;</code>
-     * @return The bytes for iONHLOONKFG.
-     */
-    com.google.protobuf.ByteString
-        getIONHLOONKFGBytes();
-
-    /**
-     * <code>repeated uint32 tag_list = 1;</code>
-     * @return A list containing the tagList.
-     */
-    java.util.List<java.lang.Integer> getTagListList();
-    /**
-     * <code>repeated uint32 tag_list = 1;</code>
-     * @return The count of tagList.
-     */
-    int getTagListCount();
-    /**
-     * <code>repeated uint32 tag_list = 1;</code>
-     * @param index The index of the element to return.
-     * @return The tagList at the given index.
-     */
-    int getTagList(int index);
-
-    /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @return A list containing the avatarIdList.
      */
     java.util.List<java.lang.Integer> getAvatarIdListList();
     /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @return The count of avatarIdList.
      */
     int getAvatarIdListCount();
     /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The avatarIdList at the given index.
      */
     int getAvatarIdList(int index);
 
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>string _level_name = 2;</code>
+     * @return The levelName.
      */
-    java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> 
-        getAvatarInfoListList();
+    java.lang.String getLevelName();
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>string _level_name = 2;</code>
+     * @return The bytes for levelName.
      */
-    emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo getAvatarInfoList(int index);
-    /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
-     */
-    int getAvatarInfoListCount();
-    /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder> 
-        getAvatarInfoListOrBuilderList();
-    /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
-     */
-    emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
-        int index);
+    com.google.protobuf.ByteString
+        getLevelNameBytes();
 
     /**
-     * <code>uint32 _vote_neutral_num = 20003;</code>
-     * @return The voteNeutralNum.
+     * <code>uint32 CGLMGCBEDAA = 3;</code>
+     * @return The cGLMGCBEDAA.
      */
-    int getVoteNeutralNum();
+    int getCGLMGCBEDAA();
 
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>string COJFPMOCBBG = 4;</code>
+     * @return The cOJFPMOCBBG.
+     */
+    java.lang.String getCOJFPMOCBBG();
+    /**
+     * <code>string COJFPMOCBBG = 4;</code>
+     * @return The bytes for cOJFPMOCBBG.
+     */
+    com.google.protobuf.ByteString
+        getCOJFPMOCBBGBytes();
+
+    /**
+     * <code>uint32 EFBFHHIAANN = 5;</code>
+     * @return The eFBFHHIAANN.
+     */
+    int getEFBFHHIAANN();
+
+    /**
+     * <code>bool JMNKHJPGDDC = 7;</code>
+     * @return The jMNKHJPGDDC.
+     */
+    boolean getJMNKHJPGDDC();
+
+    /**
+     * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+     * @return A list containing the nHHOAGHOMLO.
+     */
+    java.util.List<java.lang.Integer> getNHHOAGHOMLOList();
+    /**
+     * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+     * @return The count of nHHOAGHOMLO.
+     */
+    int getNHHOAGHOMLOCount();
+    /**
+     * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+     * @param index The index of the element to return.
+     * @return The nHHOAGHOMLO at the given index.
+     */
+    int getNHHOAGHOMLO(int index);
+
+    /**
+     * <code>uint32 level_id = 9;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool FAAOOIKCIJO = 20004;</code>
-     * @return The fAAOOIKCIJO.
+     * <code>repeated uint32 tag_list = 10;</code>
+     * @return A list containing the tagList.
      */
-    boolean getFAAOOIKCIJO();
+    java.util.List<java.lang.Integer> getTagListList();
+    /**
+     * <code>repeated uint32 tag_list = 10;</code>
+     * @return The count of tagList.
+     */
+    int getTagListCount();
+    /**
+     * <code>repeated uint32 tag_list = 10;</code>
+     * @param index The index of the element to return.
+     * @return The tagList at the given index.
+     */
+    int getTagList(int index);
 
     /**
-     * <code>uint32 _vote_positive_num = 20005;</code>
-     * @return The votePositiveNum.
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
-    int getVotePositiveNum();
+    java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> 
+        getAvatarInfoListList();
+    /**
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo getAvatarInfoList(int index);
+    /**
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
+     */
+    int getAvatarInfoListCount();
+    /**
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder> 
+        getAvatarInfoListOrBuilderList();
+    /**
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
+        int index);
 
     /**
-     * <code>uint32 _vote_negative_num = 20006;</code>
-     * @return The voteNegativeNum.
+     * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+     * @return A list containing the cLFLKBBGHHL.
      */
-    int getVoteNegativeNum();
+    java.util.List<java.lang.Integer> getCLFLKBBGHHLList();
+    /**
+     * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+     * @return The count of cLFLKBBGHHL.
+     */
+    int getCLFLKBBGHHLCount();
+    /**
+     * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+     * @param index The index of the element to return.
+     * @return The cLFLKBBGHHL at the given index.
+     */
+    int getCLFLKBBGHHL(int index);
+
+    /**
+     * <code>uint32 MCDEFEPAPCD = 15;</code>
+     * @return The mCDEFEPAPCD.
+     */
+    int getMCDEFEPAPCD();
   }
   /**
    * Protobuf type {@code _UgcShortVideoBriefInfo}
@@ -198,13 +198,13 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private _UgcShortVideoBriefInfo() {
-      kOKGKGKFDEI_ = emptyIntList();
-      lKCCHMHJNEF_ = emptyIntList();
-      LevelName_ = "";
-      iONHLOONKFG_ = "";
-      tagList_ = emptyIntList();
       avatarIdList_ = emptyIntList();
+      LevelName_ = "";
+      cOJFPMOCBBG_ = "";
+      nHHOAGHOMLO_ = emptyIntList();
+      tagList_ = emptyIntList();
       avatarInfoList_ = java.util.Collections.emptyList();
+      cLFLKBBGHHL_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -225,71 +225,41 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.UgcShortVideoBriefInfo._UgcShortVideoBriefInfo.class, emu.grasscutter.net.proto.UgcShortVideoBriefInfo._UgcShortVideoBriefInfo.Builder.class);
     }
 
-    public static final int KOKGKGKFDEI_FIELD_NUMBER = 20000;
+    public static final int AVATAR_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kOKGKGKFDEI_ =
+    private com.google.protobuf.Internal.IntList avatarIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
-     * @return A list containing the kOKGKGKFDEI.
+     * <code>repeated uint32 avatar_id_list = 1;</code>
+     * @return A list containing the avatarIdList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getKOKGKGKFDEIList() {
-      return kOKGKGKFDEI_;
+        getAvatarIdListList() {
+      return avatarIdList_;
     }
     /**
-     * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
-     * @return The count of kOKGKGKFDEI.
+     * <code>repeated uint32 avatar_id_list = 1;</code>
+     * @return The count of avatarIdList.
      */
-    public int getKOKGKGKFDEICount() {
-      return kOKGKGKFDEI_.size();
+    public int getAvatarIdListCount() {
+      return avatarIdList_.size();
     }
     /**
-     * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
+     * <code>repeated uint32 avatar_id_list = 1;</code>
      * @param index The index of the element to return.
-     * @return The kOKGKGKFDEI at the given index.
+     * @return The avatarIdList at the given index.
      */
-    public int getKOKGKGKFDEI(int index) {
-      return kOKGKGKFDEI_.getInt(index);
+    public int getAvatarIdList(int index) {
+      return avatarIdList_.getInt(index);
     }
-    private int kOKGKGKFDEIMemoizedSerializedSize = -1;
+    private int avatarIdListMemoizedSerializedSize = -1;
 
-    public static final int LKCCHMHJNEF_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lKCCHMHJNEF_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-     * @return A list containing the lKCCHMHJNEF.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getLKCCHMHJNEFList() {
-      return lKCCHMHJNEF_;
-    }
-    /**
-     * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-     * @return The count of lKCCHMHJNEF.
-     */
-    public int getLKCCHMHJNEFCount() {
-      return lKCCHMHJNEF_.size();
-    }
-    /**
-     * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The lKCCHMHJNEF at the given index.
-     */
-    public int getLKCCHMHJNEF(int index) {
-      return lKCCHMHJNEF_.getInt(index);
-    }
-    private int lKCCHMHJNEFMemoizedSerializedSize = -1;
-
-    public static final int _LEVEL_NAME_FIELD_NUMBER = 14;
+    public static final int _LEVEL_NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object LevelName_ = "";
     /**
-     * <code>string _level_name = 14;</code>
+     * <code>string _level_name = 2;</code>
      * @return The levelName.
      */
     @java.lang.Override
@@ -306,7 +276,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
     }
     /**
-     * <code>string _level_name = 14;</code>
+     * <code>string _level_name = 2;</code>
      * @return The bytes for levelName.
      */
     @java.lang.Override
@@ -324,51 +294,125 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int IONHLOONKFG_FIELD_NUMBER = 20002;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object iONHLOONKFG_ = "";
+    public static final int CGLMGCBEDAA_FIELD_NUMBER = 3;
+    private int cGLMGCBEDAA_ = 0;
     /**
-     * <code>string IONHLOONKFG = 20002;</code>
-     * @return The iONHLOONKFG.
+     * <code>uint32 CGLMGCBEDAA = 3;</code>
+     * @return The cGLMGCBEDAA.
      */
     @java.lang.Override
-    public java.lang.String getIONHLOONKFG() {
-      java.lang.Object ref = iONHLOONKFG_;
+    public int getCGLMGCBEDAA() {
+      return cGLMGCBEDAA_;
+    }
+
+    public static final int COJFPMOCBBG_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object cOJFPMOCBBG_ = "";
+    /**
+     * <code>string COJFPMOCBBG = 4;</code>
+     * @return The cOJFPMOCBBG.
+     */
+    @java.lang.Override
+    public java.lang.String getCOJFPMOCBBG() {
+      java.lang.Object ref = cOJFPMOCBBG_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        iONHLOONKFG_ = s;
+        cOJFPMOCBBG_ = s;
         return s;
       }
     }
     /**
-     * <code>string IONHLOONKFG = 20002;</code>
-     * @return The bytes for iONHLOONKFG.
+     * <code>string COJFPMOCBBG = 4;</code>
+     * @return The bytes for cOJFPMOCBBG.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getIONHLOONKFGBytes() {
-      java.lang.Object ref = iONHLOONKFG_;
+        getCOJFPMOCBBGBytes() {
+      java.lang.Object ref = cOJFPMOCBBG_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        iONHLOONKFG_ = b;
+        cOJFPMOCBBG_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int TAG_LIST_FIELD_NUMBER = 1;
+    public static final int EFBFHHIAANN_FIELD_NUMBER = 5;
+    private int eFBFHHIAANN_ = 0;
+    /**
+     * <code>uint32 EFBFHHIAANN = 5;</code>
+     * @return The eFBFHHIAANN.
+     */
+    @java.lang.Override
+    public int getEFBFHHIAANN() {
+      return eFBFHHIAANN_;
+    }
+
+    public static final int JMNKHJPGDDC_FIELD_NUMBER = 7;
+    private boolean jMNKHJPGDDC_ = false;
+    /**
+     * <code>bool JMNKHJPGDDC = 7;</code>
+     * @return The jMNKHJPGDDC.
+     */
+    @java.lang.Override
+    public boolean getJMNKHJPGDDC() {
+      return jMNKHJPGDDC_;
+    }
+
+    public static final int NHHOAGHOMLO_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList nHHOAGHOMLO_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+     * @return A list containing the nHHOAGHOMLO.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getNHHOAGHOMLOList() {
+      return nHHOAGHOMLO_;
+    }
+    /**
+     * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+     * @return The count of nHHOAGHOMLO.
+     */
+    public int getNHHOAGHOMLOCount() {
+      return nHHOAGHOMLO_.size();
+    }
+    /**
+     * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+     * @param index The index of the element to return.
+     * @return The nHHOAGHOMLO at the given index.
+     */
+    public int getNHHOAGHOMLO(int index) {
+      return nHHOAGHOMLO_.getInt(index);
+    }
+    private int nHHOAGHOMLOMemoizedSerializedSize = -1;
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 9;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 9;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
+    }
+
+    public static final int TAG_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList tagList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 tag_list = 1;</code>
+     * <code>repeated uint32 tag_list = 10;</code>
      * @return A list containing the tagList.
      */
     @java.lang.Override
@@ -377,14 +421,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       return tagList_;
     }
     /**
-     * <code>repeated uint32 tag_list = 1;</code>
+     * <code>repeated uint32 tag_list = 10;</code>
      * @return The count of tagList.
      */
     public int getTagListCount() {
       return tagList_.size();
     }
     /**
-     * <code>repeated uint32 tag_list = 1;</code>
+     * <code>repeated uint32 tag_list = 10;</code>
      * @param index The index of the element to return.
      * @return The tagList at the given index.
      */
@@ -393,48 +437,18 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     }
     private int tagListMemoizedSerializedSize = -1;
 
-    public static final int AVATAR_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList avatarIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
-     * @return A list containing the avatarIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getAvatarIdListList() {
-      return avatarIdList_;
-    }
-    /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
-     * @return The count of avatarIdList.
-     */
-    public int getAvatarIdListCount() {
-      return avatarIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 avatar_id_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The avatarIdList at the given index.
-     */
-    public int getAvatarIdList(int index) {
-      return avatarIdList_.getInt(index);
-    }
-    private int avatarIdListMemoizedSerializedSize = -1;
-
-    public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 6;
+    public static final int AVATAR_INFO_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> avatarInfoList_;
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> getAvatarInfoListList() {
       return avatarInfoList_;
     }
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder> 
@@ -442,21 +456,21 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       return avatarInfoList_;
     }
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public int getAvatarInfoListCount() {
       return avatarInfoList_.size();
     }
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo getAvatarInfoList(int index) {
       return avatarInfoList_.get(index);
     }
     /**
-     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+     * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
@@ -464,59 +478,45 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       return avatarInfoList_.get(index);
     }
 
-    public static final int _VOTE_NEUTRAL_NUM_FIELD_NUMBER = 20003;
-    private int VoteNeutralNum_ = 0;
+    public static final int CLFLKBBGHHL_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList cLFLKBBGHHL_ =
+        emptyIntList();
     /**
-     * <code>uint32 _vote_neutral_num = 20003;</code>
-     * @return The voteNeutralNum.
+     * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+     * @return A list containing the cLFLKBBGHHL.
      */
     @java.lang.Override
-    public int getVoteNeutralNum() {
-      return VoteNeutralNum_;
+    public java.util.List<java.lang.Integer>
+        getCLFLKBBGHHLList() {
+      return cLFLKBBGHHL_;
     }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 4;
-    private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 4;</code>
-     * @return The levelId.
+     * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+     * @return The count of cLFLKBBGHHL.
      */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
+    public int getCLFLKBBGHHLCount() {
+      return cLFLKBBGHHL_.size();
     }
-
-    public static final int FAAOOIKCIJO_FIELD_NUMBER = 20004;
-    private boolean fAAOOIKCIJO_ = false;
     /**
-     * <code>bool FAAOOIKCIJO = 20004;</code>
-     * @return The fAAOOIKCIJO.
+     * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+     * @param index The index of the element to return.
+     * @return The cLFLKBBGHHL at the given index.
      */
-    @java.lang.Override
-    public boolean getFAAOOIKCIJO() {
-      return fAAOOIKCIJO_;
+    public int getCLFLKBBGHHL(int index) {
+      return cLFLKBBGHHL_.getInt(index);
     }
+    private int cLFLKBBGHHLMemoizedSerializedSize = -1;
 
-    public static final int _VOTE_POSITIVE_NUM_FIELD_NUMBER = 20005;
-    private int VotePositiveNum_ = 0;
+    public static final int MCDEFEPAPCD_FIELD_NUMBER = 15;
+    private int mCDEFEPAPCD_ = 0;
     /**
-     * <code>uint32 _vote_positive_num = 20005;</code>
-     * @return The votePositiveNum.
+     * <code>uint32 MCDEFEPAPCD = 15;</code>
+     * @return The mCDEFEPAPCD.
      */
     @java.lang.Override
-    public int getVotePositiveNum() {
-      return VotePositiveNum_;
-    }
-
-    public static final int _VOTE_NEGATIVE_NUM_FIELD_NUMBER = 20006;
-    private int VoteNegativeNum_ = 0;
-    /**
-     * <code>uint32 _vote_negative_num = 20006;</code>
-     * @return The voteNegativeNum.
-     */
-    @java.lang.Override
-    public int getVoteNegativeNum() {
-      return VoteNegativeNum_;
+    public int getMCDEFEPAPCD() {
+      return mCDEFEPAPCD_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -534,76 +534,62 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getTagListList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(tagListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < tagList_.size(); i++) {
-        output.writeUInt32NoTag(tagList_.getInt(i));
-      }
       if (getAvatarIdListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(avatarIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < avatarIdList_.size(); i++) {
         output.writeUInt32NoTag(avatarIdList_.getInt(i));
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(LevelName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, LevelName_);
+      }
+      if (cGLMGCBEDAA_ != 0) {
+        output.writeUInt32(3, cGLMGCBEDAA_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(cOJFPMOCBBG_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 4, cOJFPMOCBBG_);
+      }
+      if (eFBFHHIAANN_ != 0) {
+        output.writeUInt32(5, eFBFHHIAANN_);
+      }
+      if (jMNKHJPGDDC_ != false) {
+        output.writeBool(7, jMNKHJPGDDC_);
+      }
+      if (getNHHOAGHOMLOList().size() > 0) {
+        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(nHHOAGHOMLOMemoizedSerializedSize);
+      }
+      for (int i = 0; i < nHHOAGHOMLO_.size(); i++) {
+        output.writeUInt32NoTag(nHHOAGHOMLO_.getInt(i));
+      }
       if (levelId_ != 0) {
-        output.writeUInt32(4, levelId_);
+        output.writeUInt32(9, levelId_);
+      }
+      if (getTagListList().size() > 0) {
+        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(tagListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < tagList_.size(); i++) {
+        output.writeUInt32NoTag(tagList_.getInt(i));
       }
       for (int i = 0; i < avatarInfoList_.size(); i++) {
-        output.writeMessage(6, avatarInfoList_.get(i));
+        output.writeMessage(11, avatarInfoList_.get(i));
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(LevelName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 14, LevelName_);
+      if (getCLFLKBBGHHLList().size() > 0) {
+        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(cLFLKBBGHHLMemoizedSerializedSize);
       }
-      if (getKOKGKGKFDEIList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(kOKGKGKFDEIMemoizedSerializedSize);
+      for (int i = 0; i < cLFLKBBGHHL_.size(); i++) {
+        output.writeUInt32NoTag(cLFLKBBGHHL_.getInt(i));
       }
-      for (int i = 0; i < kOKGKGKFDEI_.size(); i++) {
-        output.writeUInt32NoTag(kOKGKGKFDEI_.getInt(i));
-      }
-      if (getLKCCHMHJNEFList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(lKCCHMHJNEFMemoizedSerializedSize);
-      }
-      for (int i = 0; i < lKCCHMHJNEF_.size(); i++) {
-        output.writeUInt32NoTag(lKCCHMHJNEF_.getInt(i));
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 20002, iONHLOONKFG_);
-      }
-      if (VoteNeutralNum_ != 0) {
-        output.writeUInt32(20003, VoteNeutralNum_);
-      }
-      if (fAAOOIKCIJO_ != false) {
-        output.writeBool(20004, fAAOOIKCIJO_);
-      }
-      if (VotePositiveNum_ != 0) {
-        output.writeUInt32(20005, VotePositiveNum_);
-      }
-      if (VoteNegativeNum_ != 0) {
-        output.writeUInt32(20006, VoteNegativeNum_);
+      if (mCDEFEPAPCD_ != 0) {
+        output.writeUInt32(15, mCDEFEPAPCD_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      {
-        int dataSize = 0;
-        for (int i = 0; i < tagList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(tagList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getTagListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        tagListMemoizedSerializedSize = dataSize;
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < avatarIdList_.size(); i++) {
@@ -618,9 +604,55 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
         avatarIdListMemoizedSerializedSize = dataSize;
       }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(LevelName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, LevelName_);
+      }
+      if (cGLMGCBEDAA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, cGLMGCBEDAA_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(cOJFPMOCBBG_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, cOJFPMOCBBG_);
+      }
+      if (eFBFHHIAANN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, eFBFHHIAANN_);
+      }
+      if (jMNKHJPGDDC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, jMNKHJPGDDC_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < nHHOAGHOMLO_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(nHHOAGHOMLO_.getInt(i));
+        }
+        size += dataSize;
+        if (!getNHHOAGHOMLOList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        nHHOAGHOMLOMemoizedSerializedSize = dataSize;
+      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, levelId_);
+          .computeUInt32Size(9, levelId_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < tagList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(tagList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getTagListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        tagListMemoizedSerializedSize = dataSize;
       }
 
           {
@@ -631,55 +663,23 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
             }
             size += 1 * count;
           }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(LevelName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, LevelName_);
-      }
       {
         int dataSize = 0;
-        for (int i = 0; i < kOKGKGKFDEI_.size(); i++) {
+        for (int i = 0; i < cLFLKBBGHHL_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(kOKGKGKFDEI_.getInt(i));
+            .computeUInt32SizeNoTag(cLFLKBBGHHL_.getInt(i));
         }
         size += dataSize;
-        if (!getKOKGKGKFDEIList().isEmpty()) {
-          size += 3;
+        if (!getCLFLKBBGHHLList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        kOKGKGKFDEIMemoizedSerializedSize = dataSize;
+        cLFLKBBGHHLMemoizedSerializedSize = dataSize;
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < lKCCHMHJNEF_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lKCCHMHJNEF_.getInt(i));
-        }
-        size += dataSize;
-        if (!getLKCCHMHJNEFList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        lKCCHMHJNEFMemoizedSerializedSize = dataSize;
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(iONHLOONKFG_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(20002, iONHLOONKFG_);
-      }
-      if (VoteNeutralNum_ != 0) {
+      if (mCDEFEPAPCD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, VoteNeutralNum_);
-      }
-      if (fAAOOIKCIJO_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20004, fAAOOIKCIJO_);
-      }
-      if (VotePositiveNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, VotePositiveNum_);
-      }
-      if (VoteNegativeNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20006, VoteNegativeNum_);
+          .computeUInt32Size(15, mCDEFEPAPCD_);
       }
       return size;
     }
@@ -705,30 +705,30 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.UgcShortVideoBriefInfo._UgcShortVideoBriefInfo other = (emu.grasscutter.net.proto.UgcShortVideoBriefInfo._UgcShortVideoBriefInfo) obj;
 
-      if (!getKOKGKGKFDEIList()
-          .equals(other.getKOKGKGKFDEIList())) return false;
-      if (!getLKCCHMHJNEFList()
-          .equals(other.getLKCCHMHJNEFList())) return false;
-      if (!getLevelName()
-          .equals(other.getLevelName())) return false;
-      if (!getIONHLOONKFG()
-          .equals(other.getIONHLOONKFG())) return false;
-      if (!getTagListList()
-          .equals(other.getTagListList())) return false;
       if (!getAvatarIdListList()
           .equals(other.getAvatarIdListList())) return false;
-      if (!getAvatarInfoListList()
-          .equals(other.getAvatarInfoListList())) return false;
-      if (getVoteNeutralNum()
-          != other.getVoteNeutralNum()) return false;
+      if (!getLevelName()
+          .equals(other.getLevelName())) return false;
+      if (getCGLMGCBEDAA()
+          != other.getCGLMGCBEDAA()) return false;
+      if (!getCOJFPMOCBBG()
+          .equals(other.getCOJFPMOCBBG())) return false;
+      if (getEFBFHHIAANN()
+          != other.getEFBFHHIAANN()) return false;
+      if (getJMNKHJPGDDC()
+          != other.getJMNKHJPGDDC()) return false;
+      if (!getNHHOAGHOMLOList()
+          .equals(other.getNHHOAGHOMLOList())) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getFAAOOIKCIJO()
-          != other.getFAAOOIKCIJO()) return false;
-      if (getVotePositiveNum()
-          != other.getVotePositiveNum()) return false;
-      if (getVoteNegativeNum()
-          != other.getVoteNegativeNum()) return false;
+      if (!getTagListList()
+          .equals(other.getTagListList())) return false;
+      if (!getAvatarInfoListList()
+          .equals(other.getAvatarInfoListList())) return false;
+      if (!getCLFLKBBGHHLList()
+          .equals(other.getCLFLKBBGHHLList())) return false;
+      if (getMCDEFEPAPCD()
+          != other.getMCDEFEPAPCD()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -740,41 +740,41 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getKOKGKGKFDEICount() > 0) {
-        hash = (37 * hash) + KOKGKGKFDEI_FIELD_NUMBER;
-        hash = (53 * hash) + getKOKGKGKFDEIList().hashCode();
-      }
-      if (getLKCCHMHJNEFCount() > 0) {
-        hash = (37 * hash) + LKCCHMHJNEF_FIELD_NUMBER;
-        hash = (53 * hash) + getLKCCHMHJNEFList().hashCode();
-      }
-      hash = (37 * hash) + _LEVEL_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelName().hashCode();
-      hash = (37 * hash) + IONHLOONKFG_FIELD_NUMBER;
-      hash = (53 * hash) + getIONHLOONKFG().hashCode();
-      if (getTagListCount() > 0) {
-        hash = (37 * hash) + TAG_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTagListList().hashCode();
-      }
       if (getAvatarIdListCount() > 0) {
         hash = (37 * hash) + AVATAR_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarIdListList().hashCode();
+      }
+      hash = (37 * hash) + _LEVEL_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelName().hashCode();
+      hash = (37 * hash) + CGLMGCBEDAA_FIELD_NUMBER;
+      hash = (53 * hash) + getCGLMGCBEDAA();
+      hash = (37 * hash) + COJFPMOCBBG_FIELD_NUMBER;
+      hash = (53 * hash) + getCOJFPMOCBBG().hashCode();
+      hash = (37 * hash) + EFBFHHIAANN_FIELD_NUMBER;
+      hash = (53 * hash) + getEFBFHHIAANN();
+      hash = (37 * hash) + JMNKHJPGDDC_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getJMNKHJPGDDC());
+      if (getNHHOAGHOMLOCount() > 0) {
+        hash = (37 * hash) + NHHOAGHOMLO_FIELD_NUMBER;
+        hash = (53 * hash) + getNHHOAGHOMLOList().hashCode();
+      }
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      if (getTagListCount() > 0) {
+        hash = (37 * hash) + TAG_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTagListList().hashCode();
       }
       if (getAvatarInfoListCount() > 0) {
         hash = (37 * hash) + AVATAR_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarInfoListList().hashCode();
       }
-      hash = (37 * hash) + _VOTE_NEUTRAL_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getVoteNeutralNum();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + FAAOOIKCIJO_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getFAAOOIKCIJO());
-      hash = (37 * hash) + _VOTE_POSITIVE_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getVotePositiveNum();
-      hash = (37 * hash) + _VOTE_NEGATIVE_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getVoteNegativeNum();
+      if (getCLFLKBBGHHLCount() > 0) {
+        hash = (37 * hash) + CLFLKBBGHHL_FIELD_NUMBER;
+        hash = (53 * hash) + getCLFLKBBGHHLList().hashCode();
+      }
+      hash = (37 * hash) + MCDEFEPAPCD_FIELD_NUMBER;
+      hash = (53 * hash) + getMCDEFEPAPCD();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -906,24 +906,24 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kOKGKGKFDEI_ = emptyIntList();
-        lKCCHMHJNEF_ = emptyIntList();
-        LevelName_ = "";
-        iONHLOONKFG_ = "";
-        tagList_ = emptyIntList();
         avatarIdList_ = emptyIntList();
+        LevelName_ = "";
+        cGLMGCBEDAA_ = 0;
+        cOJFPMOCBBG_ = "";
+        eFBFHHIAANN_ = 0;
+        jMNKHJPGDDC_ = false;
+        nHHOAGHOMLO_ = emptyIntList();
+        levelId_ = 0;
+        tagList_ = emptyIntList();
         if (avatarInfoListBuilder_ == null) {
           avatarInfoList_ = java.util.Collections.emptyList();
         } else {
           avatarInfoList_ = null;
           avatarInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000040);
-        VoteNeutralNum_ = 0;
-        levelId_ = 0;
-        fAAOOIKCIJO_ = false;
-        VotePositiveNum_ = 0;
-        VoteNegativeNum_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000200);
+        cLFLKBBGHHL_ = emptyIntList();
+        mCDEFEPAPCD_ = 0;
         return this;
       }
 
@@ -958,9 +958,9 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.UgcShortVideoBriefInfo._UgcShortVideoBriefInfo result) {
         if (avatarInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0)) {
+          if (((bitField0_ & 0x00000200) != 0)) {
             avatarInfoList_ = java.util.Collections.unmodifiableList(avatarInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000040);
+            bitField0_ = (bitField0_ & ~0x00000200);
           }
           result.avatarInfoList_ = avatarInfoList_;
         } else {
@@ -971,41 +971,41 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.UgcShortVideoBriefInfo._UgcShortVideoBriefInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          kOKGKGKFDEI_.makeImmutable();
-          result.kOKGKGKFDEI_ = kOKGKGKFDEI_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          lKCCHMHJNEF_.makeImmutable();
-          result.lKCCHMHJNEF_ = lKCCHMHJNEF_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.LevelName_ = LevelName_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.iONHLOONKFG_ = iONHLOONKFG_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          tagList_.makeImmutable();
-          result.tagList_ = tagList_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
           avatarIdList_.makeImmutable();
           result.avatarIdList_ = avatarIdList_;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.VoteNeutralNum_ = VoteNeutralNum_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.LevelName_ = LevelName_;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.cGLMGCBEDAA_ = cGLMGCBEDAA_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.cOJFPMOCBBG_ = cOJFPMOCBBG_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.eFBFHHIAANN_ = eFBFHHIAANN_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.jMNKHJPGDDC_ = jMNKHJPGDDC_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          nHHOAGHOMLO_.makeImmutable();
+          result.nHHOAGHOMLO_ = nHHOAGHOMLO_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.fAAOOIKCIJO_ = fAAOOIKCIJO_;
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          tagList_.makeImmutable();
+          result.tagList_ = tagList_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.VotePositiveNum_ = VotePositiveNum_;
+          cLFLKBBGHHL_.makeImmutable();
+          result.cLFLKBBGHHL_ = cLFLKBBGHHL_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.VoteNegativeNum_ = VoteNegativeNum_;
+          result.mCDEFEPAPCD_ = mCDEFEPAPCD_;
         }
       }
 
@@ -1021,57 +1021,58 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.UgcShortVideoBriefInfo._UgcShortVideoBriefInfo other) {
         if (other == emu.grasscutter.net.proto.UgcShortVideoBriefInfo._UgcShortVideoBriefInfo.getDefaultInstance()) return this;
-        if (!other.kOKGKGKFDEI_.isEmpty()) {
-          if (kOKGKGKFDEI_.isEmpty()) {
-            kOKGKGKFDEI_ = other.kOKGKGKFDEI_;
-            kOKGKGKFDEI_.makeImmutable();
+        if (!other.avatarIdList_.isEmpty()) {
+          if (avatarIdList_.isEmpty()) {
+            avatarIdList_ = other.avatarIdList_;
+            avatarIdList_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureKOKGKGKFDEIIsMutable();
-            kOKGKGKFDEI_.addAll(other.kOKGKGKFDEI_);
-          }
-          onChanged();
-        }
-        if (!other.lKCCHMHJNEF_.isEmpty()) {
-          if (lKCCHMHJNEF_.isEmpty()) {
-            lKCCHMHJNEF_ = other.lKCCHMHJNEF_;
-            lKCCHMHJNEF_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureLKCCHMHJNEFIsMutable();
-            lKCCHMHJNEF_.addAll(other.lKCCHMHJNEF_);
+            ensureAvatarIdListIsMutable();
+            avatarIdList_.addAll(other.avatarIdList_);
           }
           onChanged();
         }
         if (!other.getLevelName().isEmpty()) {
           LevelName_ = other.LevelName_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (!other.getIONHLOONKFG().isEmpty()) {
-          iONHLOONKFG_ = other.iONHLOONKFG_;
+        if (other.getCGLMGCBEDAA() != 0) {
+          setCGLMGCBEDAA(other.getCGLMGCBEDAA());
+        }
+        if (!other.getCOJFPMOCBBG().isEmpty()) {
+          cOJFPMOCBBG_ = other.cOJFPMOCBBG_;
           bitField0_ |= 0x00000008;
           onChanged();
+        }
+        if (other.getEFBFHHIAANN() != 0) {
+          setEFBFHHIAANN(other.getEFBFHHIAANN());
+        }
+        if (other.getJMNKHJPGDDC() != false) {
+          setJMNKHJPGDDC(other.getJMNKHJPGDDC());
+        }
+        if (!other.nHHOAGHOMLO_.isEmpty()) {
+          if (nHHOAGHOMLO_.isEmpty()) {
+            nHHOAGHOMLO_ = other.nHHOAGHOMLO_;
+            nHHOAGHOMLO_.makeImmutable();
+            bitField0_ |= 0x00000040;
+          } else {
+            ensureNHHOAGHOMLOIsMutable();
+            nHHOAGHOMLO_.addAll(other.nHHOAGHOMLO_);
+          }
+          onChanged();
+        }
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (!other.tagList_.isEmpty()) {
           if (tagList_.isEmpty()) {
             tagList_ = other.tagList_;
             tagList_.makeImmutable();
-            bitField0_ |= 0x00000010;
+            bitField0_ |= 0x00000100;
           } else {
             ensureTagListIsMutable();
             tagList_.addAll(other.tagList_);
-          }
-          onChanged();
-        }
-        if (!other.avatarIdList_.isEmpty()) {
-          if (avatarIdList_.isEmpty()) {
-            avatarIdList_ = other.avatarIdList_;
-            avatarIdList_.makeImmutable();
-            bitField0_ |= 0x00000020;
-          } else {
-            ensureAvatarIdListIsMutable();
-            avatarIdList_.addAll(other.avatarIdList_);
           }
           onChanged();
         }
@@ -1079,7 +1080,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
           if (!other.avatarInfoList_.isEmpty()) {
             if (avatarInfoList_.isEmpty()) {
               avatarInfoList_ = other.avatarInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000200);
             } else {
               ensureAvatarInfoListIsMutable();
               avatarInfoList_.addAll(other.avatarInfoList_);
@@ -1092,7 +1093,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
               avatarInfoListBuilder_.dispose();
               avatarInfoListBuilder_ = null;
               avatarInfoList_ = other.avatarInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000200);
               avatarInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetAvatarInfoListFieldBuilder() : null;
@@ -1101,20 +1102,19 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
             }
           }
         }
-        if (other.getVoteNeutralNum() != 0) {
-          setVoteNeutralNum(other.getVoteNeutralNum());
+        if (!other.cLFLKBBGHHL_.isEmpty()) {
+          if (cLFLKBBGHHL_.isEmpty()) {
+            cLFLKBBGHHL_ = other.cLFLKBBGHHL_;
+            cLFLKBBGHHL_.makeImmutable();
+            bitField0_ |= 0x00000400;
+          } else {
+            ensureCLFLKBBGHHLIsMutable();
+            cLFLKBBGHHL_.addAll(other.cLFLKBBGHHL_);
+          }
+          onChanged();
         }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
-        }
-        if (other.getFAAOOIKCIJO() != false) {
-          setFAAOOIKCIJO(other.getFAAOOIKCIJO());
-        }
-        if (other.getVotePositiveNum() != 0) {
-          setVotePositiveNum(other.getVotePositiveNum());
-        }
-        if (other.getVoteNegativeNum() != 0) {
-          setVoteNegativeNum(other.getVoteNegativeNum());
+        if (other.getMCDEFEPAPCD() != 0) {
+          setMCDEFEPAPCD(other.getMCDEFEPAPCD());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1142,27 +1142,11 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 int v = input.readUInt32();
-                ensureTagListIsMutable();
-                tagList_.addInt(v);
-                break;
-              } // case 8
-              case 10: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureTagListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  tagList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 10
-              case 24: {
-                int v = input.readUInt32();
                 ensureAvatarIdListIsMutable();
                 avatarIdList_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAvatarIdListIsMutable();
@@ -1171,13 +1155,70 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
-              case 32: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+              } // case 10
+              case 18: {
+                LevelName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 50: {
+              } // case 18
+              case 24: {
+                cGLMGCBEDAA_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 34: {
+                cOJFPMOCBBG_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                eFBFHHIAANN_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 56: {
+                jMNKHJPGDDC_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 56
+              case 64: {
+                int v = input.readUInt32();
+                ensureNHHOAGHOMLOIsMutable();
+                nHHOAGHOMLO_.addInt(v);
+                break;
+              } // case 64
+              case 66: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureNHHOAGHOMLOIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  nHHOAGHOMLO_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 66
+              case 72: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 72
+              case 80: {
+                int v = input.readUInt32();
+                ensureTagListIsMutable();
+                tagList_.addInt(v);
+                break;
+              } // case 80
+              case 82: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureTagListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  tagList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 82
+              case 90: {
                 emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.parser(),
@@ -1189,69 +1230,28 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
                   avatarInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 114: {
-                LevelName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 114
-              case 160000: {
+              } // case 90
+              case 104: {
                 int v = input.readUInt32();
-                ensureKOKGKGKFDEIIsMutable();
-                kOKGKGKFDEI_.addInt(v);
+                ensureCLFLKBBGHHLIsMutable();
+                cLFLKBBGHHL_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureKOKGKGKFDEIIsMutable();
+                ensureCLFLKBBGHHLIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  kOKGKGKFDEI_.addInt(input.readUInt32());
+                  cLFLKBBGHHL_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureLKCCHMHJNEFIsMutable();
-                lKCCHMHJNEF_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureLKCCHMHJNEFIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  lKCCHMHJNEF_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
-              case 160018: {
-                iONHLOONKFG_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160018
-              case 160024: {
-                VoteNeutralNum_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 160024
-              case 160032: {
-                fAAOOIKCIJO_ = input.readBool();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 160032
-              case 160040: {
-                VotePositiveNum_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 160040
-              case 160048: {
-                VoteNegativeNum_ = input.readUInt32();
+              } // case 106
+              case 120: {
+                mCDEFEPAPCD_ = input.readUInt32();
                 bitField0_ |= 0x00000800;
                 break;
-              } // case 160048
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1269,177 +1269,93 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList kOKGKGKFDEI_ = emptyIntList();
-      private void ensureKOKGKGKFDEIIsMutable() {
-        if (!kOKGKGKFDEI_.isModifiable()) {
-          kOKGKGKFDEI_ = makeMutableCopy(kOKGKGKFDEI_);
+      private com.google.protobuf.Internal.IntList avatarIdList_ = emptyIntList();
+      private void ensureAvatarIdListIsMutable() {
+        if (!avatarIdList_.isModifiable()) {
+          avatarIdList_ = makeMutableCopy(avatarIdList_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
-       * @return A list containing the kOKGKGKFDEI.
+       * <code>repeated uint32 avatar_id_list = 1;</code>
+       * @return A list containing the avatarIdList.
        */
       public java.util.List<java.lang.Integer>
-          getKOKGKGKFDEIList() {
-        kOKGKGKFDEI_.makeImmutable();
-        return kOKGKGKFDEI_;
+          getAvatarIdListList() {
+        avatarIdList_.makeImmutable();
+        return avatarIdList_;
       }
       /**
-       * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
-       * @return The count of kOKGKGKFDEI.
+       * <code>repeated uint32 avatar_id_list = 1;</code>
+       * @return The count of avatarIdList.
        */
-      public int getKOKGKGKFDEICount() {
-        return kOKGKGKFDEI_.size();
+      public int getAvatarIdListCount() {
+        return avatarIdList_.size();
       }
       /**
-       * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @param index The index of the element to return.
-       * @return The kOKGKGKFDEI at the given index.
+       * @return The avatarIdList at the given index.
        */
-      public int getKOKGKGKFDEI(int index) {
-        return kOKGKGKFDEI_.getInt(index);
+      public int getAvatarIdList(int index) {
+        return avatarIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @param index The index to set the value at.
-       * @param value The kOKGKGKFDEI to set.
+       * @param value The avatarIdList to set.
        * @return This builder for chaining.
        */
-      public Builder setKOKGKGKFDEI(
+      public Builder setAvatarIdList(
           int index, int value) {
 
-        ensureKOKGKGKFDEIIsMutable();
-        kOKGKGKFDEI_.setInt(index, value);
+        ensureAvatarIdListIsMutable();
+        avatarIdList_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
-       * @param value The kOKGKGKFDEI to add.
+       * <code>repeated uint32 avatar_id_list = 1;</code>
+       * @param value The avatarIdList to add.
        * @return This builder for chaining.
        */
-      public Builder addKOKGKGKFDEI(int value) {
+      public Builder addAvatarIdList(int value) {
 
-        ensureKOKGKGKFDEIIsMutable();
-        kOKGKGKFDEI_.addInt(value);
+        ensureAvatarIdListIsMutable();
+        avatarIdList_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
-       * @param values The kOKGKGKFDEI to add.
+       * <code>repeated uint32 avatar_id_list = 1;</code>
+       * @param values The avatarIdList to add.
        * @return This builder for chaining.
        */
-      public Builder addAllKOKGKGKFDEI(
+      public Builder addAllAvatarIdList(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureKOKGKGKFDEIIsMutable();
+        ensureAvatarIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, kOKGKGKFDEI_);
+            values, avatarIdList_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 KOKGKGKFDEI = 20000;</code>
+       * <code>repeated uint32 avatar_id_list = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKOKGKGKFDEI() {
-        kOKGKGKFDEI_ = emptyIntList();
+      public Builder clearAvatarIdList() {
+        avatarIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList lKCCHMHJNEF_ = emptyIntList();
-      private void ensureLKCCHMHJNEFIsMutable() {
-        if (!lKCCHMHJNEF_.isModifiable()) {
-          lKCCHMHJNEF_ = makeMutableCopy(lKCCHMHJNEF_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-       * @return A list containing the lKCCHMHJNEF.
-       */
-      public java.util.List<java.lang.Integer>
-          getLKCCHMHJNEFList() {
-        lKCCHMHJNEF_.makeImmutable();
-        return lKCCHMHJNEF_;
-      }
-      /**
-       * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-       * @return The count of lKCCHMHJNEF.
-       */
-      public int getLKCCHMHJNEFCount() {
-        return lKCCHMHJNEF_.size();
-      }
-      /**
-       * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The lKCCHMHJNEF at the given index.
-       */
-      public int getLKCCHMHJNEF(int index) {
-        return lKCCHMHJNEF_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The lKCCHMHJNEF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLKCCHMHJNEF(
-          int index, int value) {
-
-        ensureLKCCHMHJNEFIsMutable();
-        lKCCHMHJNEF_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-       * @param value The lKCCHMHJNEF to add.
-       * @return This builder for chaining.
-       */
-      public Builder addLKCCHMHJNEF(int value) {
-
-        ensureLKCCHMHJNEFIsMutable();
-        lKCCHMHJNEF_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-       * @param values The lKCCHMHJNEF to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllLKCCHMHJNEF(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureLKCCHMHJNEFIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, lKCCHMHJNEF_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LKCCHMHJNEF = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLKCCHMHJNEF() {
-        lKCCHMHJNEF_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
       private java.lang.Object LevelName_ = "";
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @return The levelName.
        */
       public java.lang.String getLevelName() {
@@ -1455,7 +1371,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @return The bytes for levelName.
        */
       public com.google.protobuf.ByteString
@@ -1472,7 +1388,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @param value The levelName to set.
        * @return This builder for chaining.
        */
@@ -1480,22 +1396,22 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         LevelName_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelName() {
         LevelName_ = getDefaultInstance().getLevelName();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string _level_name = 14;</code>
+       * <code>string _level_name = 2;</code>
        * @param value The bytes for levelName to set.
        * @return This builder for chaining.
        */
@@ -1504,79 +1420,291 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         LevelName_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
 
-      private java.lang.Object iONHLOONKFG_ = "";
+      private int cGLMGCBEDAA_ ;
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
-       * @return The iONHLOONKFG.
+       * <code>uint32 CGLMGCBEDAA = 3;</code>
+       * @return The cGLMGCBEDAA.
        */
-      public java.lang.String getIONHLOONKFG() {
-        java.lang.Object ref = iONHLOONKFG_;
+      @java.lang.Override
+      public int getCGLMGCBEDAA() {
+        return cGLMGCBEDAA_;
+      }
+      /**
+       * <code>uint32 CGLMGCBEDAA = 3;</code>
+       * @param value The cGLMGCBEDAA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCGLMGCBEDAA(int value) {
+
+        cGLMGCBEDAA_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 CGLMGCBEDAA = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCGLMGCBEDAA() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        cGLMGCBEDAA_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object cOJFPMOCBBG_ = "";
+      /**
+       * <code>string COJFPMOCBBG = 4;</code>
+       * @return The cOJFPMOCBBG.
+       */
+      public java.lang.String getCOJFPMOCBBG() {
+        java.lang.Object ref = cOJFPMOCBBG_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          iONHLOONKFG_ = s;
+          cOJFPMOCBBG_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
-       * @return The bytes for iONHLOONKFG.
+       * <code>string COJFPMOCBBG = 4;</code>
+       * @return The bytes for cOJFPMOCBBG.
        */
       public com.google.protobuf.ByteString
-          getIONHLOONKFGBytes() {
-        java.lang.Object ref = iONHLOONKFG_;
+          getCOJFPMOCBBGBytes() {
+        java.lang.Object ref = cOJFPMOCBBG_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          iONHLOONKFG_ = b;
+          cOJFPMOCBBG_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
-       * @param value The iONHLOONKFG to set.
+       * <code>string COJFPMOCBBG = 4;</code>
+       * @param value The cOJFPMOCBBG to set.
        * @return This builder for chaining.
        */
-      public Builder setIONHLOONKFG(
+      public Builder setCOJFPMOCBBG(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        iONHLOONKFG_ = value;
+        cOJFPMOCBBG_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
+       * <code>string COJFPMOCBBG = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIONHLOONKFG() {
-        iONHLOONKFG_ = getDefaultInstance().getIONHLOONKFG();
+      public Builder clearCOJFPMOCBBG() {
+        cOJFPMOCBBG_ = getDefaultInstance().getCOJFPMOCBBG();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
       /**
-       * <code>string IONHLOONKFG = 20002;</code>
-       * @param value The bytes for iONHLOONKFG to set.
+       * <code>string COJFPMOCBBG = 4;</code>
+       * @param value The bytes for cOJFPMOCBBG to set.
        * @return This builder for chaining.
        */
-      public Builder setIONHLOONKFGBytes(
+      public Builder setCOJFPMOCBBGBytes(
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        iONHLOONKFG_ = value;
+        cOJFPMOCBBG_ = value;
         bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int eFBFHHIAANN_ ;
+      /**
+       * <code>uint32 EFBFHHIAANN = 5;</code>
+       * @return The eFBFHHIAANN.
+       */
+      @java.lang.Override
+      public int getEFBFHHIAANN() {
+        return eFBFHHIAANN_;
+      }
+      /**
+       * <code>uint32 EFBFHHIAANN = 5;</code>
+       * @param value The eFBFHHIAANN to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEFBFHHIAANN(int value) {
+
+        eFBFHHIAANN_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 EFBFHHIAANN = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEFBFHHIAANN() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        eFBFHHIAANN_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean jMNKHJPGDDC_ ;
+      /**
+       * <code>bool JMNKHJPGDDC = 7;</code>
+       * @return The jMNKHJPGDDC.
+       */
+      @java.lang.Override
+      public boolean getJMNKHJPGDDC() {
+        return jMNKHJPGDDC_;
+      }
+      /**
+       * <code>bool JMNKHJPGDDC = 7;</code>
+       * @param value The jMNKHJPGDDC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJMNKHJPGDDC(boolean value) {
+
+        jMNKHJPGDDC_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool JMNKHJPGDDC = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJMNKHJPGDDC() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        jMNKHJPGDDC_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList nHHOAGHOMLO_ = emptyIntList();
+      private void ensureNHHOAGHOMLOIsMutable() {
+        if (!nHHOAGHOMLO_.isModifiable()) {
+          nHHOAGHOMLO_ = makeMutableCopy(nHHOAGHOMLO_);
+        }
+        bitField0_ |= 0x00000040;
+      }
+      /**
+       * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+       * @return A list containing the nHHOAGHOMLO.
+       */
+      public java.util.List<java.lang.Integer>
+          getNHHOAGHOMLOList() {
+        nHHOAGHOMLO_.makeImmutable();
+        return nHHOAGHOMLO_;
+      }
+      /**
+       * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+       * @return The count of nHHOAGHOMLO.
+       */
+      public int getNHHOAGHOMLOCount() {
+        return nHHOAGHOMLO_.size();
+      }
+      /**
+       * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+       * @param index The index of the element to return.
+       * @return The nHHOAGHOMLO at the given index.
+       */
+      public int getNHHOAGHOMLO(int index) {
+        return nHHOAGHOMLO_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+       * @param index The index to set the value at.
+       * @param value The nHHOAGHOMLO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNHHOAGHOMLO(
+          int index, int value) {
+
+        ensureNHHOAGHOMLOIsMutable();
+        nHHOAGHOMLO_.setInt(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+       * @param value The nHHOAGHOMLO to add.
+       * @return This builder for chaining.
+       */
+      public Builder addNHHOAGHOMLO(int value) {
+
+        ensureNHHOAGHOMLOIsMutable();
+        nHHOAGHOMLO_.addInt(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+       * @param values The nHHOAGHOMLO to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllNHHOAGHOMLO(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureNHHOAGHOMLOIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, nHHOAGHOMLO_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 NHHOAGHOMLO = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNHHOAGHOMLO() {
+        nHHOAGHOMLO_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 9;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 9;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -1586,10 +1714,10 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         if (!tagList_.isModifiable()) {
           tagList_ = makeMutableCopy(tagList_);
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000100;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @return A list containing the tagList.
        */
       public java.util.List<java.lang.Integer>
@@ -1598,14 +1726,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return tagList_;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @return The count of tagList.
        */
       public int getTagListCount() {
         return tagList_.size();
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @param index The index of the element to return.
        * @return The tagList at the given index.
        */
@@ -1613,7 +1741,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return tagList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The tagList to set.
        * @return This builder for chaining.
@@ -1623,12 +1751,12 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
         ensureTagListIsMutable();
         tagList_.setInt(index, value);
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @param value The tagList to add.
        * @return This builder for chaining.
        */
@@ -1636,12 +1764,12 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
 
         ensureTagListIsMutable();
         tagList_.addInt(value);
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @param values The tagList to add.
        * @return This builder for chaining.
        */
@@ -1650,101 +1778,17 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         ensureTagListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, tagList_);
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 tag_list = 1;</code>
+       * <code>repeated uint32 tag_list = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTagList() {
         tagList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList avatarIdList_ = emptyIntList();
-      private void ensureAvatarIdListIsMutable() {
-        if (!avatarIdList_.isModifiable()) {
-          avatarIdList_ = makeMutableCopy(avatarIdList_);
-        }
-        bitField0_ |= 0x00000020;
-      }
-      /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
-       * @return A list containing the avatarIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getAvatarIdListList() {
-        avatarIdList_.makeImmutable();
-        return avatarIdList_;
-      }
-      /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
-       * @return The count of avatarIdList.
-       */
-      public int getAvatarIdListCount() {
-        return avatarIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
-       * @param index The index of the element to return.
-       * @return The avatarIdList at the given index.
-       */
-      public int getAvatarIdList(int index) {
-        return avatarIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The avatarIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarIdList(
-          int index, int value) {
-
-        ensureAvatarIdListIsMutable();
-        avatarIdList_.setInt(index, value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
-       * @param value The avatarIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAvatarIdList(int value) {
-
-        ensureAvatarIdListIsMutable();
-        avatarIdList_.addInt(value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
-       * @param values The avatarIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllAvatarIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureAvatarIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, avatarIdList_);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 avatar_id_list = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarIdList() {
-        avatarIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -1752,9 +1796,9 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
       private java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> avatarInfoList_ =
         java.util.Collections.emptyList();
       private void ensureAvatarInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000040) != 0)) {
+        if (!((bitField0_ & 0x00000200) != 0)) {
           avatarInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo>(avatarInfoList_);
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000200;
          }
       }
 
@@ -1762,7 +1806,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
           emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder> avatarInfoListBuilder_;
 
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> getAvatarInfoListList() {
         if (avatarInfoListBuilder_ == null) {
@@ -1772,7 +1816,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public int getAvatarInfoListCount() {
         if (avatarInfoListBuilder_ == null) {
@@ -1782,7 +1826,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo getAvatarInfoList(int index) {
         if (avatarInfoListBuilder_ == null) {
@@ -1792,7 +1836,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder setAvatarInfoList(
           int index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo value) {
@@ -1807,7 +1851,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder setAvatarInfoList(
           int index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder builderForValue) {
@@ -1821,7 +1865,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAvatarInfoList(emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo value) {
         if (avatarInfoListBuilder_ == null) {
@@ -1835,7 +1879,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAvatarInfoList(
           int index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo value) {
@@ -1850,7 +1894,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAvatarInfoList(
           emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder builderForValue) {
@@ -1864,7 +1908,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAvatarInfoList(
           int index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder builderForValue) {
@@ -1878,7 +1922,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder addAllAvatarInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo> values) {
@@ -1893,12 +1937,12 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder clearAvatarInfoList() {
         if (avatarInfoListBuilder_ == null) {
           avatarInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000040);
+          bitField0_ = (bitField0_ & ~0x00000200);
           onChanged();
         } else {
           avatarInfoListBuilder_.clear();
@@ -1906,7 +1950,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public Builder removeAvatarInfoList(int index) {
         if (avatarInfoListBuilder_ == null) {
@@ -1919,14 +1963,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder getAvatarInfoListBuilder(
           int index) {
         return internalGetAvatarInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder getAvatarInfoListOrBuilder(
           int index) {
@@ -1936,7 +1980,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder> 
            getAvatarInfoListOrBuilderList() {
@@ -1947,14 +1991,14 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder addAvatarInfoListBuilder() {
         return internalGetAvatarInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder addAvatarInfoListBuilder(
           int index) {
@@ -1962,7 +2006,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
             index, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 6;</code>
+       * <code>repeated ._UgcShortVideoAvatarInfo avatar_info_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder> 
            getAvatarInfoListBuilderList() {
@@ -1975,7 +2019,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
           avatarInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfo.Builder, emu.grasscutter.net.proto.UgcShortVideoAvatarInfo._UgcShortVideoAvatarInfoOrBuilder>(
                   avatarInfoList_,
-                  ((bitField0_ & 0x00000040) != 0),
+                  ((bitField0_ & 0x00000200) != 0),
                   getParentForChildren(),
                   isClean());
           avatarInfoList_ = null;
@@ -1983,162 +2027,118 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
         return avatarInfoListBuilder_;
       }
 
-      private int VoteNeutralNum_ ;
-      /**
-       * <code>uint32 _vote_neutral_num = 20003;</code>
-       * @return The voteNeutralNum.
-       */
-      @java.lang.Override
-      public int getVoteNeutralNum() {
-        return VoteNeutralNum_;
+      private com.google.protobuf.Internal.IntList cLFLKBBGHHL_ = emptyIntList();
+      private void ensureCLFLKBBGHHLIsMutable() {
+        if (!cLFLKBBGHHL_.isModifiable()) {
+          cLFLKBBGHHL_ = makeMutableCopy(cLFLKBBGHHL_);
+        }
+        bitField0_ |= 0x00000400;
       }
       /**
-       * <code>uint32 _vote_neutral_num = 20003;</code>
-       * @param value The voteNeutralNum to set.
+       * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+       * @return A list containing the cLFLKBBGHHL.
+       */
+      public java.util.List<java.lang.Integer>
+          getCLFLKBBGHHLList() {
+        cLFLKBBGHHL_.makeImmutable();
+        return cLFLKBBGHHL_;
+      }
+      /**
+       * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+       * @return The count of cLFLKBBGHHL.
+       */
+      public int getCLFLKBBGHHLCount() {
+        return cLFLKBBGHHL_.size();
+      }
+      /**
+       * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+       * @param index The index of the element to return.
+       * @return The cLFLKBBGHHL at the given index.
+       */
+      public int getCLFLKBBGHHL(int index) {
+        return cLFLKBBGHHL_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+       * @param index The index to set the value at.
+       * @param value The cLFLKBBGHHL to set.
        * @return This builder for chaining.
        */
-      public Builder setVoteNeutralNum(int value) {
+      public Builder setCLFLKBBGHHL(
+          int index, int value) {
 
-        VoteNeutralNum_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _vote_neutral_num = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearVoteNeutralNum() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        VoteNeutralNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 4;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 4;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean fAAOOIKCIJO_ ;
-      /**
-       * <code>bool FAAOOIKCIJO = 20004;</code>
-       * @return The fAAOOIKCIJO.
-       */
-      @java.lang.Override
-      public boolean getFAAOOIKCIJO() {
-        return fAAOOIKCIJO_;
-      }
-      /**
-       * <code>bool FAAOOIKCIJO = 20004;</code>
-       * @param value The fAAOOIKCIJO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFAAOOIKCIJO(boolean value) {
-
-        fAAOOIKCIJO_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool FAAOOIKCIJO = 20004;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFAAOOIKCIJO() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        fAAOOIKCIJO_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int VotePositiveNum_ ;
-      /**
-       * <code>uint32 _vote_positive_num = 20005;</code>
-       * @return The votePositiveNum.
-       */
-      @java.lang.Override
-      public int getVotePositiveNum() {
-        return VotePositiveNum_;
-      }
-      /**
-       * <code>uint32 _vote_positive_num = 20005;</code>
-       * @param value The votePositiveNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setVotePositiveNum(int value) {
-
-        VotePositiveNum_ = value;
+        ensureCLFLKBBGHHLIsMutable();
+        cLFLKBBGHHL_.setInt(index, value);
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _vote_positive_num = 20005;</code>
+       * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+       * @param value The cLFLKBBGHHL to add.
        * @return This builder for chaining.
        */
-      public Builder clearVotePositiveNum() {
+      public Builder addCLFLKBBGHHL(int value) {
+
+        ensureCLFLKBBGHHLIsMutable();
+        cLFLKBBGHHL_.addInt(value);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+       * @param values The cLFLKBBGHHL to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllCLFLKBBGHHL(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureCLFLKBBGHHLIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, cLFLKBBGHHL_);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 CLFLKBBGHHL = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCLFLKBBGHHL() {
+        cLFLKBBGHHL_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
-        VotePositiveNum_ = 0;
         onChanged();
         return this;
       }
 
-      private int VoteNegativeNum_ ;
+      private int mCDEFEPAPCD_ ;
       /**
-       * <code>uint32 _vote_negative_num = 20006;</code>
-       * @return The voteNegativeNum.
+       * <code>uint32 MCDEFEPAPCD = 15;</code>
+       * @return The mCDEFEPAPCD.
        */
       @java.lang.Override
-      public int getVoteNegativeNum() {
-        return VoteNegativeNum_;
+      public int getMCDEFEPAPCD() {
+        return mCDEFEPAPCD_;
       }
       /**
-       * <code>uint32 _vote_negative_num = 20006;</code>
-       * @param value The voteNegativeNum to set.
+       * <code>uint32 MCDEFEPAPCD = 15;</code>
+       * @param value The mCDEFEPAPCD to set.
        * @return This builder for chaining.
        */
-      public Builder setVoteNegativeNum(int value) {
+      public Builder setMCDEFEPAPCD(int value) {
 
-        VoteNegativeNum_ = value;
+        mCDEFEPAPCD_ = value;
         bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _vote_negative_num = 20006;</code>
+       * <code>uint32 MCDEFEPAPCD = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearVoteNegativeNum() {
+      public Builder clearMCDEFEPAPCD() {
         bitField0_ = (bitField0_ & ~0x00000800);
-        VoteNegativeNum_ = 0;
+        mCDEFEPAPCD_ = 0;
         onChanged();
         return this;
       }
@@ -2209,17 +2209,16 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_UgcShortVideoBriefInfo.proto\032\036_UgcSho" +
-      "rtVideoAvatarInfo.proto\"\324\002\n\027_UgcShortVid" +
-      "eoBriefInfo\022\025\n\013KOKGKGKFDEI\030\240\234\001 \003(\r\022\025\n\013LK" +
-      "CCHMHJNEF\030\241\234\001 \003(\r\022\023\n\013_level_name\030\016 \001(\t\022\025" +
-      "\n\013IONHLOONKFG\030\242\234\001 \001(\t\022\020\n\010tag_list\030\001 \003(\r\022" +
-      "\026\n\016avatar_id_list\030\003 \003(\r\0223\n\020avatar_info_l" +
-      "ist\030\006 \003(\0132\031._UgcShortVideoAvatarInfo\022\033\n\021" +
-      "_vote_neutral_num\030\243\234\001 \001(\r\022\020\n\010level_id\030\004 " +
-      "\001(\r\022\025\n\013FAAOOIKCIJO\030\244\234\001 \001(\010\022\034\n\022_vote_posi" +
-      "tive_num\030\245\234\001 \001(\r\022\034\n\022_vote_negative_num\030\246" +
-      "\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "rtVideoAvatarInfo.proto\"\262\002\n\027_UgcShortVid" +
+      "eoBriefInfo\022\026\n\016avatar_id_list\030\001 \003(\r\022\023\n\013_" +
+      "level_name\030\002 \001(\t\022\023\n\013CGLMGCBEDAA\030\003 \001(\r\022\023\n" +
+      "\013COJFPMOCBBG\030\004 \001(\t\022\023\n\013EFBFHHIAANN\030\005 \001(\r\022" +
+      "\023\n\013JMNKHJPGDDC\030\007 \001(\010\022\023\n\013NHHOAGHOMLO\030\010 \003(" +
+      "\r\022\020\n\010level_id\030\t \001(\r\022\020\n\010tag_list\030\n \003(\r\0223\n" +
+      "\020avatar_info_list\030\013 \003(\0132\031._UgcShortVideo" +
+      "AvatarInfo\022\023\n\013CLFLKBBGHHL\030\r \003(\r\022\023\n\013MCDEF" +
+      "EPAPCD\030\017 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2231,7 +2230,7 @@ public final class UgcShortVideoBriefInfo extends com.google.protobuf.GeneratedF
     internal_static__UgcShortVideoBriefInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__UgcShortVideoBriefInfo_descriptor,
-        new java.lang.String[] { "KOKGKGKFDEI", "LKCCHMHJNEF", "LevelName", "IONHLOONKFG", "TagList", "AvatarIdList", "AvatarInfoList", "VoteNeutralNum", "LevelId", "FAAOOIKCIJO", "VotePositiveNum", "VoteNegativeNum", });
+        new java.lang.String[] { "AvatarIdList", "LevelName", "CGLMGCBEDAA", "COJFPMOCBBG", "EFBFHHIAANN", "JMNKHJPGDDC", "NHHOAGHOMLO", "LevelId", "TagList", "AvatarInfoList", "CLFLKBBGHHL", "MCDEFEPAPCD", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.UgcShortVideoAvatarInfo.getDescriptor();
   }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_SorushWidgetData.proto";
+
+// CmdId: 6004
+message _SorushWidgetDataNotify {
+  _SorushWidgetData _sorush_widget_data = 13;
+}

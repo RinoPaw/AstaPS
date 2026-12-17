@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6991
+message BeyondCostumeShareCodeGenRsp {
+  int32 retcode = 2;
+  string share_code = 9;
+  bool PBKKHGHPOBD = 12;
+}

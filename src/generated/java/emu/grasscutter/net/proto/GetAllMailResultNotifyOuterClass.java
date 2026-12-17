@@ -31,66 +31,70 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string transaction = 2;</code>
+     * <code>uint32 page_index = 2;</code>
+     * @return The pageIndex.
+     */
+    int getPageIndex();
+
+    /**
+     * <code>bool is_collected = 3;</code>
+     * @return The isCollected.
+     */
+    boolean getIsCollected();
+
+    /**
+     * <code>uint32 total_page_count = 4;</code>
+     * @return The totalPageCount.
+     */
+    int getTotalPageCount();
+
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> 
+        getMailListList();
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    emu.grasscutter.net.proto.MailDataOuterClass.MailData getMailList(int index);
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    int getMailListCount();
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
+        getMailListOrBuilderList();
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getMailListOrBuilder(
+        int index);
+
+    /**
+     * <code>string transaction = 6;</code>
      * @return The transaction.
      */
     java.lang.String getTransaction();
     /**
-     * <code>string transaction = 2;</code>
+     * <code>string transaction = 6;</code>
      * @return The bytes for transaction.
      */
     com.google.protobuf.ByteString
         getTransactionBytes();
 
     /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> 
-        getMailListList();
-    /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    emu.grasscutter.net.proto.MailDataOuterClass.MailData getMailList(int index);
-    /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    int getMailListCount();
-    /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
-        getMailListOrBuilderList();
-    /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getMailListOrBuilder(
-        int index);
-
-    /**
-     * <code>uint32 total_page_count = 20000;</code>
-     * @return The totalPageCount.
-     */
-    int getTotalPageCount();
-
-    /**
-     * <code>bool is_collected = 12;</code>
-     * @return The isCollected.
-     */
-    boolean getIsCollected();
-
-    /**
-     * <code>uint32 page_index = 20001;</code>
-     * @return The pageIndex.
-     */
-    int getPageIndex();
-
-    /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 6091
+   * </pre>
+   *
    * Protobuf type {@code GetAllMailResultNotify}
    */
   public static final class GetAllMailResultNotify extends
@@ -112,8 +116,8 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private GetAllMailResultNotify() {
-      transaction_ = "";
       mailList_ = java.util.Collections.emptyList();
+      transaction_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -134,11 +138,85 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.GetAllMailResultNotifyOuterClass.GetAllMailResultNotify.class, emu.grasscutter.net.proto.GetAllMailResultNotifyOuterClass.GetAllMailResultNotify.Builder.class);
     }
 
-    public static final int TRANSACTION_FIELD_NUMBER = 2;
+    public static final int PAGE_INDEX_FIELD_NUMBER = 2;
+    private int pageIndex_ = 0;
+    /**
+     * <code>uint32 page_index = 2;</code>
+     * @return The pageIndex.
+     */
+    @java.lang.Override
+    public int getPageIndex() {
+      return pageIndex_;
+    }
+
+    public static final int IS_COLLECTED_FIELD_NUMBER = 3;
+    private boolean isCollected_ = false;
+    /**
+     * <code>bool is_collected = 3;</code>
+     * @return The isCollected.
+     */
+    @java.lang.Override
+    public boolean getIsCollected() {
+      return isCollected_;
+    }
+
+    public static final int TOTAL_PAGE_COUNT_FIELD_NUMBER = 4;
+    private int totalPageCount_ = 0;
+    /**
+     * <code>uint32 total_page_count = 4;</code>
+     * @return The totalPageCount.
+     */
+    @java.lang.Override
+    public int getTotalPageCount() {
+      return totalPageCount_;
+    }
+
+    public static final int MAIL_LIST_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_;
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> getMailListList() {
+      return mailList_;
+    }
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
+        getMailListOrBuilderList() {
+      return mailList_;
+    }
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    @java.lang.Override
+    public int getMailListCount() {
+      return mailList_.size();
+    }
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MailDataOuterClass.MailData getMailList(int index) {
+      return mailList_.get(index);
+    }
+    /**
+     * <code>repeated .MailData mail_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getMailListOrBuilder(
+        int index) {
+      return mailList_.get(index);
+    }
+
+    public static final int TRANSACTION_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object transaction_ = "";
     /**
-     * <code>string transaction = 2;</code>
+     * <code>string transaction = 6;</code>
      * @return The transaction.
      */
     @java.lang.Override
@@ -155,7 +233,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       }
     }
     /**
-     * <code>string transaction = 2;</code>
+     * <code>string transaction = 6;</code>
      * @return The bytes for transaction.
      */
     @java.lang.Override
@@ -173,84 +251,10 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       }
     }
 
-    public static final int MAIL_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_;
-    /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> getMailListList() {
-      return mailList_;
-    }
-    /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
-        getMailListOrBuilderList() {
-      return mailList_;
-    }
-    /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    @java.lang.Override
-    public int getMailListCount() {
-      return mailList_.size();
-    }
-    /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MailDataOuterClass.MailData getMailList(int index) {
-      return mailList_.get(index);
-    }
-    /**
-     * <code>repeated .MailData mail_list = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getMailListOrBuilder(
-        int index) {
-      return mailList_.get(index);
-    }
-
-    public static final int TOTAL_PAGE_COUNT_FIELD_NUMBER = 20000;
-    private int totalPageCount_ = 0;
-    /**
-     * <code>uint32 total_page_count = 20000;</code>
-     * @return The totalPageCount.
-     */
-    @java.lang.Override
-    public int getTotalPageCount() {
-      return totalPageCount_;
-    }
-
-    public static final int IS_COLLECTED_FIELD_NUMBER = 12;
-    private boolean isCollected_ = false;
-    /**
-     * <code>bool is_collected = 12;</code>
-     * @return The isCollected.
-     */
-    @java.lang.Override
-    public boolean getIsCollected() {
-      return isCollected_;
-    }
-
-    public static final int PAGE_INDEX_FIELD_NUMBER = 20001;
-    private int pageIndex_ = 0;
-    /**
-     * <code>uint32 page_index = 20001;</code>
-     * @return The pageIndex.
-     */
-    @java.lang.Override
-    public int getPageIndex() {
-      return pageIndex_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 5;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -272,34 +276,39 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(transaction_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, transaction_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(5, retcode_);
-      }
-      for (int i = 0; i < mailList_.size(); i++) {
-        output.writeMessage(6, mailList_.get(i));
+      if (pageIndex_ != 0) {
+        output.writeUInt32(2, pageIndex_);
       }
       if (isCollected_ != false) {
-        output.writeBool(12, isCollected_);
+        output.writeBool(3, isCollected_);
       }
       if (totalPageCount_ != 0) {
-        output.writeUInt32(20000, totalPageCount_);
+        output.writeUInt32(4, totalPageCount_);
       }
-      if (pageIndex_ != 0) {
-        output.writeUInt32(20001, pageIndex_);
+      for (int i = 0; i < mailList_.size(); i++) {
+        output.writeMessage(5, mailList_.get(i));
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(transaction_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 6, transaction_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(11, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(transaction_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, transaction_);
-      }
-      if (retcode_ != 0) {
+      if (pageIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, retcode_);
+          .computeUInt32Size(2, pageIndex_);
+      }
+      if (isCollected_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(3, isCollected_);
+      }
+      if (totalPageCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, totalPageCount_);
       }
 
           {
@@ -310,17 +319,12 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
             }
             size += 1 * count;
           }
-      if (isCollected_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isCollected_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(transaction_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(6, transaction_);
       }
-      if (totalPageCount_ != 0) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, totalPageCount_);
-      }
-      if (pageIndex_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, pageIndex_);
+          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -346,16 +350,16 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.GetAllMailResultNotifyOuterClass.GetAllMailResultNotify other = (emu.grasscutter.net.proto.GetAllMailResultNotifyOuterClass.GetAllMailResultNotify) obj;
 
-      if (!getTransaction()
-          .equals(other.getTransaction())) return false;
-      if (!getMailListList()
-          .equals(other.getMailListList())) return false;
-      if (getTotalPageCount()
-          != other.getTotalPageCount()) return false;
-      if (getIsCollected()
-          != other.getIsCollected()) return false;
       if (getPageIndex()
           != other.getPageIndex()) return false;
+      if (getIsCollected()
+          != other.getIsCollected()) return false;
+      if (getTotalPageCount()
+          != other.getTotalPageCount()) return false;
+      if (!getMailListList()
+          .equals(other.getMailListList())) return false;
+      if (!getTransaction()
+          .equals(other.getTransaction())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -369,19 +373,19 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TRANSACTION_FIELD_NUMBER;
-      hash = (53 * hash) + getTransaction().hashCode();
+      hash = (37 * hash) + PAGE_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getPageIndex();
+      hash = (37 * hash) + IS_COLLECTED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsCollected());
+      hash = (37 * hash) + TOTAL_PAGE_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalPageCount();
       if (getMailListCount() > 0) {
         hash = (37 * hash) + MAIL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getMailListList().hashCode();
       }
-      hash = (37 * hash) + TOTAL_PAGE_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalPageCount();
-      hash = (37 * hash) + IS_COLLECTED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsCollected());
-      hash = (37 * hash) + PAGE_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getPageIndex();
+      hash = (37 * hash) + TRANSACTION_FIELD_NUMBER;
+      hash = (53 * hash) + getTransaction().hashCode();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -482,6 +486,10 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6091
+     * </pre>
+     *
      * Protobuf type {@code GetAllMailResultNotify}
      */
     public static final class Builder extends
@@ -515,17 +523,17 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        transaction_ = "";
+        pageIndex_ = 0;
+        isCollected_ = false;
+        totalPageCount_ = 0;
         if (mailListBuilder_ == null) {
           mailList_ = java.util.Collections.emptyList();
         } else {
           mailList_ = null;
           mailListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        totalPageCount_ = 0;
-        isCollected_ = false;
-        pageIndex_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000008);
+        transaction_ = "";
         retcode_ = 0;
         return this;
       }
@@ -561,9 +569,9 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GetAllMailResultNotifyOuterClass.GetAllMailResultNotify result) {
         if (mailListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             mailList_ = java.util.Collections.unmodifiableList(mailList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.mailList_ = mailList_;
         } else {
@@ -574,16 +582,16 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.GetAllMailResultNotifyOuterClass.GetAllMailResultNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.transaction_ = transaction_;
+          result.pageIndex_ = pageIndex_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isCollected_ = isCollected_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.totalPageCount_ = totalPageCount_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isCollected_ = isCollected_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.pageIndex_ = pageIndex_;
+          result.transaction_ = transaction_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.retcode_ = retcode_;
@@ -602,16 +610,20 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetAllMailResultNotifyOuterClass.GetAllMailResultNotify other) {
         if (other == emu.grasscutter.net.proto.GetAllMailResultNotifyOuterClass.GetAllMailResultNotify.getDefaultInstance()) return this;
-        if (!other.getTransaction().isEmpty()) {
-          transaction_ = other.transaction_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getPageIndex() != 0) {
+          setPageIndex(other.getPageIndex());
+        }
+        if (other.getIsCollected() != false) {
+          setIsCollected(other.getIsCollected());
+        }
+        if (other.getTotalPageCount() != 0) {
+          setTotalPageCount(other.getTotalPageCount());
         }
         if (mailListBuilder_ == null) {
           if (!other.mailList_.isEmpty()) {
             if (mailList_.isEmpty()) {
               mailList_ = other.mailList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureMailListIsMutable();
               mailList_.addAll(other.mailList_);
@@ -624,7 +636,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
               mailListBuilder_.dispose();
               mailListBuilder_ = null;
               mailList_ = other.mailList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000008);
               mailListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetMailListFieldBuilder() : null;
@@ -633,14 +645,10 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
             }
           }
         }
-        if (other.getTotalPageCount() != 0) {
-          setTotalPageCount(other.getTotalPageCount());
-        }
-        if (other.getIsCollected() != false) {
-          setIsCollected(other.getIsCollected());
-        }
-        if (other.getPageIndex() != 0) {
-          setPageIndex(other.getPageIndex());
+        if (!other.getTransaction().isEmpty()) {
+          transaction_ = other.transaction_;
+          bitField0_ |= 0x00000010;
+          onChanged();
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
@@ -669,17 +677,22 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 18: {
-                transaction_ = input.readStringRequireUtf8();
+              case 16: {
+                pageIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
-              case 40: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000020;
+              } // case 16
+              case 24: {
+                isCollected_ = input.readBool();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 50: {
+              } // case 24
+              case 32: {
+                totalPageCount_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
+              case 42: {
                 emu.grasscutter.net.proto.MailDataOuterClass.MailData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MailDataOuterClass.MailData.parser(),
@@ -691,22 +704,17 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
                   mailListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 96: {
-                isCollected_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 96
-              case 160000: {
-                totalPageCount_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
-              case 160008: {
-                pageIndex_ = input.readUInt32();
+              } // case 42
+              case 50: {
+                transaction_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160008
+              } // case 50
+              case 88: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -724,9 +732,339 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int pageIndex_ ;
+      /**
+       * <code>uint32 page_index = 2;</code>
+       * @return The pageIndex.
+       */
+      @java.lang.Override
+      public int getPageIndex() {
+        return pageIndex_;
+      }
+      /**
+       * <code>uint32 page_index = 2;</code>
+       * @param value The pageIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPageIndex(int value) {
+
+        pageIndex_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 page_index = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPageIndex() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        pageIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isCollected_ ;
+      /**
+       * <code>bool is_collected = 3;</code>
+       * @return The isCollected.
+       */
+      @java.lang.Override
+      public boolean getIsCollected() {
+        return isCollected_;
+      }
+      /**
+       * <code>bool is_collected = 3;</code>
+       * @param value The isCollected to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsCollected(boolean value) {
+
+        isCollected_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_collected = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsCollected() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isCollected_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int totalPageCount_ ;
+      /**
+       * <code>uint32 total_page_count = 4;</code>
+       * @return The totalPageCount.
+       */
+      @java.lang.Override
+      public int getTotalPageCount() {
+        return totalPageCount_;
+      }
+      /**
+       * <code>uint32 total_page_count = 4;</code>
+       * @param value The totalPageCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalPageCount(int value) {
+
+        totalPageCount_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 total_page_count = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalPageCount() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        totalPageCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
+        java.util.Collections.emptyList();
+      private void ensureMailListIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          mailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MailDataOuterClass.MailData>(mailList_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.MailDataOuterClass.MailData, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder, emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> mailListBuilder_;
+
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> getMailListList() {
+        if (mailListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(mailList_);
+        } else {
+          return mailListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public int getMailListCount() {
+        if (mailListBuilder_ == null) {
+          return mailList_.size();
+        } else {
+          return mailListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.MailDataOuterClass.MailData getMailList(int index) {
+        if (mailListBuilder_ == null) {
+          return mailList_.get(index);
+        } else {
+          return mailListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public Builder setMailList(
+          int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
+        if (mailListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMailListIsMutable();
+          mailList_.set(index, value);
+          onChanged();
+        } else {
+          mailListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public Builder setMailList(
+          int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
+        if (mailListBuilder_ == null) {
+          ensureMailListIsMutable();
+          mailList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          mailListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public Builder addMailList(emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
+        if (mailListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMailListIsMutable();
+          mailList_.add(value);
+          onChanged();
+        } else {
+          mailListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public Builder addMailList(
+          int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
+        if (mailListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMailListIsMutable();
+          mailList_.add(index, value);
+          onChanged();
+        } else {
+          mailListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public Builder addMailList(
+          emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
+        if (mailListBuilder_ == null) {
+          ensureMailListIsMutable();
+          mailList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          mailListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public Builder addMailList(
+          int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
+        if (mailListBuilder_ == null) {
+          ensureMailListIsMutable();
+          mailList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          mailListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public Builder addAllMailList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailData> values) {
+        if (mailListBuilder_ == null) {
+          ensureMailListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, mailList_);
+          onChanged();
+        } else {
+          mailListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public Builder clearMailList() {
+        if (mailListBuilder_ == null) {
+          mailList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          mailListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public Builder removeMailList(int index) {
+        if (mailListBuilder_ == null) {
+          ensureMailListIsMutable();
+          mailList_.remove(index);
+          onChanged();
+        } else {
+          mailListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder getMailListBuilder(
+          int index) {
+        return internalGetMailListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getMailListOrBuilder(
+          int index) {
+        if (mailListBuilder_ == null) {
+          return mailList_.get(index);  } else {
+          return mailListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
+           getMailListOrBuilderList() {
+        if (mailListBuilder_ != null) {
+          return mailListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(mailList_);
+        }
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder addMailListBuilder() {
+        return internalGetMailListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.MailDataOuterClass.MailData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder addMailListBuilder(
+          int index) {
+        return internalGetMailListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .MailData mail_list = 5;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder> 
+           getMailListBuilderList() {
+        return internalGetMailListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.MailDataOuterClass.MailData, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder, emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
+          internalGetMailListFieldBuilder() {
+        if (mailListBuilder_ == null) {
+          mailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.MailDataOuterClass.MailData, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder, emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder>(
+                  mailList_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          mailList_ = null;
+        }
+        return mailListBuilder_;
+      }
+
       private java.lang.Object transaction_ = "";
       /**
-       * <code>string transaction = 2;</code>
+       * <code>string transaction = 6;</code>
        * @return The transaction.
        */
       public java.lang.String getTransaction() {
@@ -742,7 +1080,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string transaction = 2;</code>
+       * <code>string transaction = 6;</code>
        * @return The bytes for transaction.
        */
       public com.google.protobuf.ByteString
@@ -759,7 +1097,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string transaction = 2;</code>
+       * <code>string transaction = 6;</code>
        * @param value The transaction to set.
        * @return This builder for chaining.
        */
@@ -767,22 +1105,22 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         transaction_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>string transaction = 2;</code>
+       * <code>string transaction = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearTransaction() {
         transaction_ = getDefaultInstance().getTransaction();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
       /**
-       * <code>string transaction = 2;</code>
+       * <code>string transaction = 6;</code>
        * @param value The bytes for transaction to set.
        * @return This builder for chaining.
        */
@@ -791,344 +1129,14 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         transaction_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_ =
-        java.util.Collections.emptyList();
-      private void ensureMailListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          mailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MailDataOuterClass.MailData>(mailList_);
-          bitField0_ |= 0x00000002;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MailDataOuterClass.MailData, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder, emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> mailListBuilder_;
-
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> getMailListList() {
-        if (mailListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(mailList_);
-        } else {
-          return mailListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public int getMailListCount() {
-        if (mailListBuilder_ == null) {
-          return mailList_.size();
-        } else {
-          return mailListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.MailDataOuterClass.MailData getMailList(int index) {
-        if (mailListBuilder_ == null) {
-          return mailList_.get(index);
-        } else {
-          return mailListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public Builder setMailList(
-          int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
-        if (mailListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMailListIsMutable();
-          mailList_.set(index, value);
-          onChanged();
-        } else {
-          mailListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public Builder setMailList(
-          int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
-        if (mailListBuilder_ == null) {
-          ensureMailListIsMutable();
-          mailList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          mailListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public Builder addMailList(emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
-        if (mailListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMailListIsMutable();
-          mailList_.add(value);
-          onChanged();
-        } else {
-          mailListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public Builder addMailList(
-          int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
-        if (mailListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMailListIsMutable();
-          mailList_.add(index, value);
-          onChanged();
-        } else {
-          mailListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public Builder addMailList(
-          emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
-        if (mailListBuilder_ == null) {
-          ensureMailListIsMutable();
-          mailList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          mailListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public Builder addMailList(
-          int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
-        if (mailListBuilder_ == null) {
-          ensureMailListIsMutable();
-          mailList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          mailListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public Builder addAllMailList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailData> values) {
-        if (mailListBuilder_ == null) {
-          ensureMailListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, mailList_);
-          onChanged();
-        } else {
-          mailListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public Builder clearMailList() {
-        if (mailListBuilder_ == null) {
-          mailList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-        } else {
-          mailListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public Builder removeMailList(int index) {
-        if (mailListBuilder_ == null) {
-          ensureMailListIsMutable();
-          mailList_.remove(index);
-          onChanged();
-        } else {
-          mailListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder getMailListBuilder(
-          int index) {
-        return internalGetMailListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getMailListOrBuilder(
-          int index) {
-        if (mailListBuilder_ == null) {
-          return mailList_.get(index);  } else {
-          return mailListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
-           getMailListOrBuilderList() {
-        if (mailListBuilder_ != null) {
-          return mailListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(mailList_);
-        }
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder addMailListBuilder() {
-        return internalGetMailListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.MailDataOuterClass.MailData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder addMailListBuilder(
-          int index) {
-        return internalGetMailListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .MailData mail_list = 6;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder> 
-           getMailListBuilderList() {
-        return internalGetMailListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MailDataOuterClass.MailData, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder, emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
-          internalGetMailListFieldBuilder() {
-        if (mailListBuilder_ == null) {
-          mailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.MailDataOuterClass.MailData, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder, emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder>(
-                  mailList_,
-                  ((bitField0_ & 0x00000002) != 0),
-                  getParentForChildren(),
-                  isClean());
-          mailList_ = null;
-        }
-        return mailListBuilder_;
-      }
-
-      private int totalPageCount_ ;
-      /**
-       * <code>uint32 total_page_count = 20000;</code>
-       * @return The totalPageCount.
-       */
-      @java.lang.Override
-      public int getTotalPageCount() {
-        return totalPageCount_;
-      }
-      /**
-       * <code>uint32 total_page_count = 20000;</code>
-       * @param value The totalPageCount to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalPageCount(int value) {
-
-        totalPageCount_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 total_page_count = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalPageCount() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        totalPageCount_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isCollected_ ;
-      /**
-       * <code>bool is_collected = 12;</code>
-       * @return The isCollected.
-       */
-      @java.lang.Override
-      public boolean getIsCollected() {
-        return isCollected_;
-      }
-      /**
-       * <code>bool is_collected = 12;</code>
-       * @param value The isCollected to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsCollected(boolean value) {
-
-        isCollected_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_collected = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsCollected() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isCollected_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int pageIndex_ ;
-      /**
-       * <code>uint32 page_index = 20001;</code>
-       * @return The pageIndex.
-       */
-      @java.lang.Override
-      public int getPageIndex() {
-        return pageIndex_;
-      }
-      /**
-       * <code>uint32 page_index = 20001;</code>
-       * @param value The pageIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPageIndex(int value) {
-
-        pageIndex_ = value;
         bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 page_index = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPageIndex() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        pageIndex_ = 0;
         onChanged();
         return this;
       }
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -1136,7 +1144,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -1148,7 +1156,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -1224,12 +1232,12 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034GetAllMailResultNotify.proto\032\016MailData" +
-      ".proto\"\244\001\n\026GetAllMailResultNotify\022\023\n\013tra" +
-      "nsaction\030\002 \001(\t\022\034\n\tmail_list\030\006 \003(\0132\t.Mail" +
-      "Data\022\032\n\020total_page_count\030\240\234\001 \001(\r\022\024\n\014is_c" +
-      "ollected\030\014 \001(\010\022\024\n\npage_index\030\241\234\001 \001(\r\022\017\n\007" +
-      "retcode\030\005 \001(\005B\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      ".proto\"\240\001\n\026GetAllMailResultNotify\022\022\n\npag" +
+      "e_index\030\002 \001(\r\022\024\n\014is_collected\030\003 \001(\010\022\030\n\020t" +
+      "otal_page_count\030\004 \001(\r\022\034\n\tmail_list\030\005 \003(\013" +
+      "2\t.MailData\022\023\n\013transaction\030\006 \001(\t\022\017\n\007retc" +
+      "ode\030\013 \001(\005B\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1241,7 +1249,7 @@ public final class GetAllMailResultNotifyOuterClass extends com.google.protobuf.
     internal_static_GetAllMailResultNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetAllMailResultNotify_descriptor,
-        new java.lang.String[] { "Transaction", "MailList", "TotalPageCount", "IsCollected", "PageIndex", "Retcode", });
+        new java.lang.String[] { "PageIndex", "IsCollected", "TotalPageCount", "MailList", "Transaction", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MailDataOuterClass.getDescriptor();
   }

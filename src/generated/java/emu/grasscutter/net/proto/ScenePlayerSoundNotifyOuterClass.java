@@ -31,44 +31,48 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string sound_name = 6;</code>
+     * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 5;</code>
+     * @return The enum numeric value on the wire for playType.
+     */
+    int getPlayTypeValue();
+    /**
+     * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 5;</code>
+     * @return The playType.
+     */
+    emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType getPlayType();
+
+    /**
+     * <code>string sound_name = 8;</code>
      * @return The soundName.
      */
     java.lang.String getSoundName();
     /**
-     * <code>string sound_name = 6;</code>
+     * <code>string sound_name = 8;</code>
      * @return The bytes for soundName.
      */
     com.google.protobuf.ByteString
         getSoundNameBytes();
 
     /**
-     * <code>.Vector play_pos = 13;</code>
+     * <code>.Vector play_pos = 12;</code>
      * @return Whether the playPos field is set.
      */
     boolean hasPlayPos();
     /**
-     * <code>.Vector play_pos = 13;</code>
+     * <code>.Vector play_pos = 12;</code>
      * @return The playPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPlayPos();
     /**
-     * <code>.Vector play_pos = 13;</code>
+     * <code>.Vector play_pos = 12;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPlayPosOrBuilder();
-
-    /**
-     * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 15;</code>
-     * @return The enum numeric value on the wire for playType.
-     */
-    int getPlayTypeValue();
-    /**
-     * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 15;</code>
-     * @return The playType.
-     */
-    emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType getPlayType();
   }
   /**
+   * <pre>
+   * CmdId: 26062
+   * </pre>
+   *
    * Protobuf type {@code ScenePlayerSoundNotify}
    */
   public static final class ScenePlayerSoundNotify extends
@@ -90,8 +94,8 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ScenePlayerSoundNotify() {
-      soundName_ = "";
       playType_ = 0;
+      soundName_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -239,11 +243,29 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int SOUND_NAME_FIELD_NUMBER = 6;
+    public static final int PLAY_TYPE_FIELD_NUMBER = 5;
+    private int playType_ = 0;
+    /**
+     * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 5;</code>
+     * @return The enum numeric value on the wire for playType.
+     */
+    @java.lang.Override public int getPlayTypeValue() {
+      return playType_;
+    }
+    /**
+     * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 5;</code>
+     * @return The playType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType getPlayType() {
+      emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType result = emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.forNumber(playType_);
+      return result == null ? emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.UNRECOGNIZED : result;
+    }
+
+    public static final int SOUND_NAME_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private volatile java.lang.Object soundName_ = "";
     /**
-     * <code>string sound_name = 6;</code>
+     * <code>string sound_name = 8;</code>
      * @return The soundName.
      */
     @java.lang.Override
@@ -260,7 +282,7 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       }
     }
     /**
-     * <code>string sound_name = 6;</code>
+     * <code>string sound_name = 8;</code>
      * @return The bytes for soundName.
      */
     @java.lang.Override
@@ -278,10 +300,10 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       }
     }
 
-    public static final int PLAY_POS_FIELD_NUMBER = 13;
+    public static final int PLAY_POS_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector playPos_;
     /**
-     * <code>.Vector play_pos = 13;</code>
+     * <code>.Vector play_pos = 12;</code>
      * @return Whether the playPos field is set.
      */
     @java.lang.Override
@@ -289,7 +311,7 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector play_pos = 13;</code>
+     * <code>.Vector play_pos = 12;</code>
      * @return The playPos.
      */
     @java.lang.Override
@@ -297,29 +319,11 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       return playPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : playPos_;
     }
     /**
-     * <code>.Vector play_pos = 13;</code>
+     * <code>.Vector play_pos = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPlayPosOrBuilder() {
       return playPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : playPos_;
-    }
-
-    public static final int PLAY_TYPE_FIELD_NUMBER = 15;
-    private int playType_ = 0;
-    /**
-     * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 15;</code>
-     * @return The enum numeric value on the wire for playType.
-     */
-    @java.lang.Override public int getPlayTypeValue() {
-      return playType_;
-    }
-    /**
-     * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 15;</code>
-     * @return The playType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType getPlayType() {
-      emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType result = emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.forNumber(playType_);
-      return result == null ? emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -336,29 +340,29 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (playType_ != emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.PlaySoundType_PLAY_SOUND_NONE.getNumber()) {
+        output.writeEnum(5, playType_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(soundName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 6, soundName_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 8, soundName_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getPlayPos());
-      }
-      if (playType_ != emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.PlaySoundType_PLAY_SOUND_NONE.getNumber()) {
-        output.writeEnum(15, playType_);
+        output.writeMessage(12, getPlayPos());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (playType_ != emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.PlaySoundType_PLAY_SOUND_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(5, playType_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(soundName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(6, soundName_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, soundName_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getPlayPos());
-      }
-      if (playType_ != emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.PlaySoundType_PLAY_SOUND_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(15, playType_);
+          .computeMessageSize(12, getPlayPos());
       }
       return size;
     }
@@ -384,6 +388,7 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify other = (emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify) obj;
 
+      if (playType_ != other.playType_) return false;
       if (!getSoundName()
           .equals(other.getSoundName())) return false;
       if (hasPlayPos() != other.hasPlayPos()) return false;
@@ -391,7 +396,6 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
         if (!getPlayPos()
             .equals(other.getPlayPos())) return false;
       }
-      if (playType_ != other.playType_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -403,14 +407,14 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PLAY_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + playType_;
       hash = (37 * hash) + SOUND_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getSoundName().hashCode();
       if (hasPlayPos()) {
         hash = (37 * hash) + PLAY_POS_FIELD_NUMBER;
         hash = (53 * hash) + getPlayPos().hashCode();
       }
-      hash = (37 * hash) + PLAY_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + playType_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -509,6 +513,10 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26062
+     * </pre>
+     *
      * Protobuf type {@code ScenePlayerSoundNotify}
      */
     public static final class Builder extends
@@ -548,13 +556,13 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        playType_ = 0;
         soundName_ = "";
         playPos_ = null;
         if (playPosBuilder_ != null) {
           playPosBuilder_.dispose();
           playPosBuilder_ = null;
         }
-        playType_ = 0;
         return this;
       }
 
@@ -589,17 +597,17 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.playType_ = playType_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.soundName_ = soundName_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.playPos_ = playPosBuilder_ == null
               ? playPos_
               : playPosBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.playType_ = playType_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -616,16 +624,16 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify other) {
         if (other == emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.getDefaultInstance()) return this;
+        if (other.playType_ != 0) {
+          setPlayTypeValue(other.getPlayTypeValue());
+        }
         if (!other.getSoundName().isEmpty()) {
           soundName_ = other.soundName_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (other.hasPlayPos()) {
           mergePlayPos(other.getPlayPos());
-        }
-        if (other.playType_ != 0) {
-          setPlayTypeValue(other.getPlayTypeValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -651,23 +659,23 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 50: {
-                soundName_ = input.readStringRequireUtf8();
+              case 40: {
+                playType_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 50
-              case 106: {
+              } // case 40
+              case 66: {
+                soundName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 66
+              case 98: {
                 input.readMessage(
                     internalGetPlayPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 106
-              case 120: {
-                playType_ = input.readEnum();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -685,9 +693,61 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int playType_ = 0;
+      /**
+       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 5;</code>
+       * @return The enum numeric value on the wire for playType.
+       */
+      @java.lang.Override public int getPlayTypeValue() {
+        return playType_;
+      }
+      /**
+       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 5;</code>
+       * @param value The enum numeric value on the wire for playType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlayTypeValue(int value) {
+        playType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 5;</code>
+       * @return The playType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType getPlayType() {
+        emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType result = emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.forNumber(playType_);
+        return result == null ? emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 5;</code>
+       * @param value The playType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setPlayType(emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        playType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlayType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        playType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object soundName_ = "";
       /**
-       * <code>string sound_name = 6;</code>
+       * <code>string sound_name = 8;</code>
        * @return The soundName.
        */
       public java.lang.String getSoundName() {
@@ -703,7 +763,7 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string sound_name = 6;</code>
+       * <code>string sound_name = 8;</code>
        * @return The bytes for soundName.
        */
       public com.google.protobuf.ByteString
@@ -720,7 +780,7 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string sound_name = 6;</code>
+       * <code>string sound_name = 8;</code>
        * @param value The soundName to set.
        * @return This builder for chaining.
        */
@@ -728,22 +788,22 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         soundName_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string sound_name = 6;</code>
+       * <code>string sound_name = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearSoundName() {
         soundName_ = getDefaultInstance().getSoundName();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string sound_name = 6;</code>
+       * <code>string sound_name = 8;</code>
        * @param value The bytes for soundName to set.
        * @return This builder for chaining.
        */
@@ -752,7 +812,7 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         soundName_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -761,14 +821,14 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> playPosBuilder_;
       /**
-       * <code>.Vector play_pos = 13;</code>
+       * <code>.Vector play_pos = 12;</code>
        * @return Whether the playPos field is set.
        */
       public boolean hasPlayPos() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector play_pos = 13;</code>
+       * <code>.Vector play_pos = 12;</code>
        * @return The playPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPlayPos() {
@@ -779,7 +839,7 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.Vector play_pos = 13;</code>
+       * <code>.Vector play_pos = 12;</code>
        */
       public Builder setPlayPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (playPosBuilder_ == null) {
@@ -788,12 +848,12 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
         } else {
           playPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector play_pos = 13;</code>
+       * <code>.Vector play_pos = 12;</code>
        */
       public Builder setPlayPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -802,16 +862,16 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
         } else {
           playPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector play_pos = 13;</code>
+       * <code>.Vector play_pos = 12;</code>
        */
       public Builder mergePlayPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (playPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             playPos_ != null &&
             playPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPlayPosBuilder().mergeFrom(value);
@@ -822,16 +882,16 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
           playPosBuilder_.mergeFrom(value);
         }
         if (playPos_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector play_pos = 13;</code>
+       * <code>.Vector play_pos = 12;</code>
        */
       public Builder clearPlayPos() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         playPos_ = null;
         if (playPosBuilder_ != null) {
           playPosBuilder_.dispose();
@@ -841,15 +901,15 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.Vector play_pos = 13;</code>
+       * <code>.Vector play_pos = 12;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPlayPosBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetPlayPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector play_pos = 13;</code>
+       * <code>.Vector play_pos = 12;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPlayPosOrBuilder() {
         if (playPosBuilder_ != null) {
@@ -860,7 +920,7 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.Vector play_pos = 13;</code>
+       * <code>.Vector play_pos = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -874,58 +934,6 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
           playPos_ = null;
         }
         return playPosBuilder_;
-      }
-
-      private int playType_ = 0;
-      /**
-       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 15;</code>
-       * @return The enum numeric value on the wire for playType.
-       */
-      @java.lang.Override public int getPlayTypeValue() {
-        return playType_;
-      }
-      /**
-       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 15;</code>
-       * @param value The enum numeric value on the wire for playType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlayTypeValue(int value) {
-        playType_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 15;</code>
-       * @return The playType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType getPlayType() {
-        emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType result = emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.forNumber(playType_);
-        return result == null ? emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 15;</code>
-       * @param value The playType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setPlayType(emu.grasscutter.net.proto.ScenePlayerSoundNotifyOuterClass.ScenePlayerSoundNotify.PlaySoundType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
-        playType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ScenePlayerSoundNotify.PlaySoundType play_type = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPlayType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        playType_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:ScenePlayerSoundNotify)
@@ -994,10 +1002,10 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034ScenePlayerSoundNotify.proto\032\014Vector.p" +
-      "roto\"\374\001\n\026ScenePlayerSoundNotify\022\022\n\nsound" +
-      "_name\030\006 \001(\t\022\031\n\010play_pos\030\r \001(\0132\007.Vector\0228" +
-      "\n\tplay_type\030\017 \001(\0162%.ScenePlayerSoundNoti" +
-      "fy.PlaySoundType\"y\n\rPlaySoundType\022!\n\035Pla" +
+      "roto\"\374\001\n\026ScenePlayerSoundNotify\0228\n\tplay_" +
+      "type\030\005 \001(\0162%.ScenePlayerSoundNotify.Play" +
+      "SoundType\022\022\n\nsound_name\030\010 \001(\t\022\031\n\010play_po" +
+      "s\030\014 \001(\0132\007.Vector\"y\n\rPlaySoundType\022!\n\035Pla" +
       "ySoundType_PLAY_SOUND_NONE\020\000\022\"\n\036PlaySoun" +
       "dType_PLAY_SOUND_START\020\001\022!\n\035PlaySoundTyp" +
       "e_PLAY_SOUND_STOP\020\002B\033\n\031emu.grasscutter.n" +
@@ -1013,7 +1021,7 @@ public final class ScenePlayerSoundNotifyOuterClass extends com.google.protobuf.
     internal_static_ScenePlayerSoundNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ScenePlayerSoundNotify_descriptor,
-        new java.lang.String[] { "SoundName", "PlayPos", "PlayType", });
+        new java.lang.String[] { "PlayType", "SoundName", "PlayPos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

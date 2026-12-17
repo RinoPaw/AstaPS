@@ -1,8 +1,10 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "WindSeedType1NotifyOuterClass";
 
+// CmdId: 20249
 message WindSeedType1Notify {
-  bytes payload = 15;
-  uint32 config_id = 10;
+  bytes payload = 4;
+  uint32 config_id = 11;
 }

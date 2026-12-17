@@ -31,25 +31,25 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 guid = 1;</code>
-     * @return The guid.
-     */
-    int getGuid();
-
-    /**
-     * <code>uint32 event_id = 10;</code>
-     * @return The eventId.
-     */
-    int getEventId();
-
-    /**
-     * <code>uint32 suite_id = 7;</code>
+     * <code>uint32 suite_id = 1;</code>
      * @return The suiteId.
      */
     int getSuiteId();
 
     /**
-     * <code>uint32 random_position = 5;</code>
+     * <code>uint32 event_id = 8;</code>
+     * @return The eventId.
+     */
+    int getEventId();
+
+    /**
+     * <code>uint32 guid = 11;</code>
+     * @return The guid.
+     */
+    int getGuid();
+
+    /**
+     * <code>uint32 random_position = 13;</code>
      * @return The randomPosition.
      */
     int getRandomPosition();
@@ -102,32 +102,10 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
               emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.class, emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.Builder.class);
     }
 
-    public static final int GUID_FIELD_NUMBER = 1;
-    private int guid_ = 0;
-    /**
-     * <code>uint32 guid = 1;</code>
-     * @return The guid.
-     */
-    @java.lang.Override
-    public int getGuid() {
-      return guid_;
-    }
-
-    public static final int EVENT_ID_FIELD_NUMBER = 10;
-    private int eventId_ = 0;
-    /**
-     * <code>uint32 event_id = 10;</code>
-     * @return The eventId.
-     */
-    @java.lang.Override
-    public int getEventId() {
-      return eventId_;
-    }
-
-    public static final int SUITE_ID_FIELD_NUMBER = 7;
+    public static final int SUITE_ID_FIELD_NUMBER = 1;
     private int suiteId_ = 0;
     /**
-     * <code>uint32 suite_id = 7;</code>
+     * <code>uint32 suite_id = 1;</code>
      * @return The suiteId.
      */
     @java.lang.Override
@@ -135,10 +113,32 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
       return suiteId_;
     }
 
-    public static final int RANDOM_POSITION_FIELD_NUMBER = 5;
+    public static final int EVENT_ID_FIELD_NUMBER = 8;
+    private int eventId_ = 0;
+    /**
+     * <code>uint32 event_id = 8;</code>
+     * @return The eventId.
+     */
+    @java.lang.Override
+    public int getEventId() {
+      return eventId_;
+    }
+
+    public static final int GUID_FIELD_NUMBER = 11;
+    private int guid_ = 0;
+    /**
+     * <code>uint32 guid = 11;</code>
+     * @return The guid.
+     */
+    @java.lang.Override
+    public int getGuid() {
+      return guid_;
+    }
+
+    public static final int RANDOM_POSITION_FIELD_NUMBER = 13;
     private int randomPosition_ = 0;
     /**
-     * <code>uint32 random_position = 5;</code>
+     * <code>uint32 random_position = 13;</code>
      * @return The randomPosition.
      */
     @java.lang.Override
@@ -171,17 +171,17 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (guid_ != 0) {
-        output.writeUInt32(1, guid_);
-      }
-      if (randomPosition_ != 0) {
-        output.writeUInt32(5, randomPosition_);
-      }
       if (suiteId_ != 0) {
-        output.writeUInt32(7, suiteId_);
+        output.writeUInt32(1, suiteId_);
       }
       if (eventId_ != 0) {
-        output.writeUInt32(10, eventId_);
+        output.writeUInt32(8, eventId_);
+      }
+      if (guid_ != 0) {
+        output.writeUInt32(11, guid_);
+      }
+      if (randomPosition_ != 0) {
+        output.writeUInt32(13, randomPosition_);
       }
       if (avatarId_ != 0) {
         output.writeUInt32(15, avatarId_);
@@ -190,21 +190,21 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (guid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, guid_);
-      }
-      if (randomPosition_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, randomPosition_);
-      }
       if (suiteId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, suiteId_);
+          .computeUInt32Size(1, suiteId_);
       }
       if (eventId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, eventId_);
+          .computeUInt32Size(8, eventId_);
+      }
+      if (guid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, guid_);
+      }
+      if (randomPosition_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, randomPosition_);
       }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -234,12 +234,12 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo other = (emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo) obj;
 
-      if (getGuid()
-          != other.getGuid()) return false;
-      if (getEventId()
-          != other.getEventId()) return false;
       if (getSuiteId()
           != other.getSuiteId()) return false;
+      if (getEventId()
+          != other.getEventId()) return false;
+      if (getGuid()
+          != other.getGuid()) return false;
       if (getRandomPosition()
           != other.getRandomPosition()) return false;
       if (getAvatarId()
@@ -255,12 +255,12 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + GUID_FIELD_NUMBER;
-      hash = (53 * hash) + getGuid();
-      hash = (37 * hash) + EVENT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEventId();
       hash = (37 * hash) + SUITE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSuiteId();
+      hash = (37 * hash) + EVENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEventId();
+      hash = (37 * hash) + GUID_FIELD_NUMBER;
+      hash = (53 * hash) + getGuid();
       hash = (37 * hash) + RANDOM_POSITION_FIELD_NUMBER;
       hash = (53 * hash) + getRandomPosition();
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
@@ -396,9 +396,9 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        guid_ = 0;
-        eventId_ = 0;
         suiteId_ = 0;
+        eventId_ = 0;
+        guid_ = 0;
         randomPosition_ = 0;
         avatarId_ = 0;
         return this;
@@ -435,13 +435,13 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
       private void buildPartial0(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.guid_ = guid_;
+          result.suiteId_ = suiteId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.eventId_ = eventId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.suiteId_ = suiteId_;
+          result.guid_ = guid_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.randomPosition_ = randomPosition_;
@@ -463,14 +463,14 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo other) {
         if (other == emu.grasscutter.net.proto.HomeAvatarRewardEventInfoOuterClass.HomeAvatarRewardEventInfo.getDefaultInstance()) return this;
-        if (other.getGuid() != 0) {
-          setGuid(other.getGuid());
+        if (other.getSuiteId() != 0) {
+          setSuiteId(other.getSuiteId());
         }
         if (other.getEventId() != 0) {
           setEventId(other.getEventId());
         }
-        if (other.getSuiteId() != 0) {
-          setSuiteId(other.getSuiteId());
+        if (other.getGuid() != 0) {
+          setGuid(other.getGuid());
         }
         if (other.getRandomPosition() != 0) {
           setRandomPosition(other.getRandomPosition());
@@ -503,25 +503,25 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
                 done = true;
                 break;
               case 8: {
-                guid_ = input.readUInt32();
+                suiteId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 40: {
-                randomPosition_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 40
-              case 56: {
-                suiteId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 80: {
+              case 64: {
                 eventId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 64
+              case 88: {
+                guid_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
+              case 104: {
+                randomPosition_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 104
               case 120: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
@@ -544,41 +544,41 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private int guid_ ;
+      private int suiteId_ ;
       /**
-       * <code>uint32 guid = 1;</code>
-       * @return The guid.
+       * <code>uint32 suite_id = 1;</code>
+       * @return The suiteId.
        */
       @java.lang.Override
-      public int getGuid() {
-        return guid_;
+      public int getSuiteId() {
+        return suiteId_;
       }
       /**
-       * <code>uint32 guid = 1;</code>
-       * @param value The guid to set.
+       * <code>uint32 suite_id = 1;</code>
+       * @param value The suiteId to set.
        * @return This builder for chaining.
        */
-      public Builder setGuid(int value) {
+      public Builder setSuiteId(int value) {
 
-        guid_ = value;
+        suiteId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 guid = 1;</code>
+       * <code>uint32 suite_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGuid() {
+      public Builder clearSuiteId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        guid_ = 0;
+        suiteId_ = 0;
         onChanged();
         return this;
       }
 
       private int eventId_ ;
       /**
-       * <code>uint32 event_id = 10;</code>
+       * <code>uint32 event_id = 8;</code>
        * @return The eventId.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
         return eventId_;
       }
       /**
-       * <code>uint32 event_id = 10;</code>
+       * <code>uint32 event_id = 8;</code>
        * @param value The eventId to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 event_id = 10;</code>
+       * <code>uint32 event_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventId() {
@@ -608,41 +608,41 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
         return this;
       }
 
-      private int suiteId_ ;
+      private int guid_ ;
       /**
-       * <code>uint32 suite_id = 7;</code>
-       * @return The suiteId.
+       * <code>uint32 guid = 11;</code>
+       * @return The guid.
        */
       @java.lang.Override
-      public int getSuiteId() {
-        return suiteId_;
+      public int getGuid() {
+        return guid_;
       }
       /**
-       * <code>uint32 suite_id = 7;</code>
-       * @param value The suiteId to set.
+       * <code>uint32 guid = 11;</code>
+       * @param value The guid to set.
        * @return This builder for chaining.
        */
-      public Builder setSuiteId(int value) {
+      public Builder setGuid(int value) {
 
-        suiteId_ = value;
+        guid_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 suite_id = 7;</code>
+       * <code>uint32 guid = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSuiteId() {
+      public Builder clearGuid() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        suiteId_ = 0;
+        guid_ = 0;
         onChanged();
         return this;
       }
 
       private int randomPosition_ ;
       /**
-       * <code>uint32 random_position = 5;</code>
+       * <code>uint32 random_position = 13;</code>
        * @return The randomPosition.
        */
       @java.lang.Override
@@ -650,7 +650,7 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
         return randomPosition_;
       }
       /**
-       * <code>uint32 random_position = 5;</code>
+       * <code>uint32 random_position = 13;</code>
        * @param value The randomPosition to set.
        * @return This builder for chaining.
        */
@@ -662,7 +662,7 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 random_position = 5;</code>
+       * <code>uint32 random_position = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRandomPosition() {
@@ -770,9 +770,9 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037HomeAvatarRewardEventInfo.proto\"y\n\031Hom" +
-      "eAvatarRewardEventInfo\022\014\n\004guid\030\001 \001(\r\022\020\n\010" +
-      "event_id\030\n \001(\r\022\020\n\010suite_id\030\007 \001(\r\022\027\n\017rand" +
-      "om_position\030\005 \001(\r\022\021\n\tavatar_id\030\017 \001(\rB\033\n\031" +
+      "eAvatarRewardEventInfo\022\020\n\010suite_id\030\001 \001(\r" +
+      "\022\020\n\010event_id\030\010 \001(\r\022\014\n\004guid\030\013 \001(\r\022\027\n\017rand" +
+      "om_position\030\r \001(\r\022\021\n\tavatar_id\030\017 \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -784,7 +784,7 @@ public final class HomeAvatarRewardEventInfoOuterClass extends com.google.protob
     internal_static_HomeAvatarRewardEventInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeAvatarRewardEventInfo_descriptor,
-        new java.lang.String[] { "Guid", "EventId", "SuiteId", "RandomPosition", "AvatarId", });
+        new java.lang.String[] { "SuiteId", "EventId", "Guid", "RandomPosition", "AvatarId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

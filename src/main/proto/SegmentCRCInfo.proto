@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SegmentCRCInfo {
+  uint32 APFDMHFKOHO = 1;
+  string crc = 2;
+  int32 retcode = 6;
+  uint32 offset = 7;
+  uint32 OINHFMFIFCM = 12;
+}

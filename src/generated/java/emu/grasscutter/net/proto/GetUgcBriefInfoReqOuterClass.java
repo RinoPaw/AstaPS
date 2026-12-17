@@ -31,23 +31,27 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.UgcType ugc_type = 2;</code>
+     * <code>uint64 ugc_guid = 6;</code>
+     * @return The ugcGuid.
+     */
+    long getUgcGuid();
+
+    /**
+     * <code>.UgcType ugc_type = 15;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     int getUgcTypeValue();
     /**
-     * <code>.UgcType ugc_type = 2;</code>
+     * <code>.UgcType ugc_type = 15;</code>
      * @return The ugcType.
      */
     emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType();
-
-    /**
-     * <code>uint64 ugc_guid = 7;</code>
-     * @return The ugcGuid.
-     */
-    long getUgcGuid();
   }
   /**
+   * <pre>
+   * CmdId: 25620
+   * </pre>
+   *
    * Protobuf type {@code GetUgcBriefInfoReq}
    */
   public static final class GetUgcBriefInfoReq extends
@@ -90,33 +94,33 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.GetUgcBriefInfoReqOuterClass.GetUgcBriefInfoReq.class, emu.grasscutter.net.proto.GetUgcBriefInfoReqOuterClass.GetUgcBriefInfoReq.Builder.class);
     }
 
-    public static final int UGC_TYPE_FIELD_NUMBER = 2;
+    public static final int UGC_GUID_FIELD_NUMBER = 6;
+    private long ugcGuid_ = 0L;
+    /**
+     * <code>uint64 ugc_guid = 6;</code>
+     * @return The ugcGuid.
+     */
+    @java.lang.Override
+    public long getUgcGuid() {
+      return ugcGuid_;
+    }
+
+    public static final int UGC_TYPE_FIELD_NUMBER = 15;
     private int ugcType_ = 0;
     /**
-     * <code>.UgcType ugc_type = 2;</code>
+     * <code>.UgcType ugc_type = 15;</code>
      * @return The enum numeric value on the wire for ugcType.
      */
     @java.lang.Override public int getUgcTypeValue() {
       return ugcType_;
     }
     /**
-     * <code>.UgcType ugc_type = 2;</code>
+     * <code>.UgcType ugc_type = 15;</code>
      * @return The ugcType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType getUgcType() {
       emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType result = emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.forNumber(ugcType_);
       return result == null ? emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UNRECOGNIZED : result;
-    }
-
-    public static final int UGC_GUID_FIELD_NUMBER = 7;
-    private long ugcGuid_ = 0L;
-    /**
-     * <code>uint64 ugc_guid = 7;</code>
-     * @return The ugcGuid.
-     */
-    @java.lang.Override
-    public long getUgcGuid() {
-      return ugcGuid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -133,23 +137,23 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
-        output.writeEnum(2, ugcType_);
-      }
       if (ugcGuid_ != 0L) {
-        output.writeUInt64(7, ugcGuid_);
+        output.writeUInt64(6, ugcGuid_);
+      }
+      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
+        output.writeEnum(15, ugcType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, ugcType_);
-      }
       if (ugcGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(7, ugcGuid_);
+          .computeUInt64Size(6, ugcGuid_);
+      }
+      if (ugcType_ != emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UgcType_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(15, ugcType_);
       }
       return size;
     }
@@ -175,9 +179,9 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.GetUgcBriefInfoReqOuterClass.GetUgcBriefInfoReq other = (emu.grasscutter.net.proto.GetUgcBriefInfoReqOuterClass.GetUgcBriefInfoReq) obj;
 
-      if (ugcType_ != other.ugcType_) return false;
       if (getUgcGuid()
           != other.getUgcGuid()) return false;
+      if (ugcType_ != other.ugcType_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -189,11 +193,11 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + UGC_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + ugcType_;
       hash = (37 * hash) + UGC_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getUgcGuid());
+      hash = (37 * hash) + UGC_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + ugcType_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -292,6 +296,10 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25620
+     * </pre>
+     *
      * Protobuf type {@code GetUgcBriefInfoReq}
      */
     public static final class Builder extends
@@ -325,8 +333,8 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        ugcType_ = 0;
         ugcGuid_ = 0L;
+        ugcType_ = 0;
         return this;
       }
 
@@ -361,10 +369,10 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.GetUgcBriefInfoReqOuterClass.GetUgcBriefInfoReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.ugcType_ = ugcType_;
+          result.ugcGuid_ = ugcGuid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.ugcGuid_ = ugcGuid_;
+          result.ugcType_ = ugcType_;
         }
       }
 
@@ -380,11 +388,11 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetUgcBriefInfoReqOuterClass.GetUgcBriefInfoReq other) {
         if (other == emu.grasscutter.net.proto.GetUgcBriefInfoReqOuterClass.GetUgcBriefInfoReq.getDefaultInstance()) return this;
-        if (other.ugcType_ != 0) {
-          setUgcTypeValue(other.getUgcTypeValue());
-        }
         if (other.getUgcGuid() != 0L) {
           setUgcGuid(other.getUgcGuid());
+        }
+        if (other.ugcType_ != 0) {
+          setUgcTypeValue(other.getUgcTypeValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -410,16 +418,16 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
-                ugcType_ = input.readEnum();
+              case 48: {
+                ugcGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 56: {
-                ugcGuid_ = input.readUInt64();
+              } // case 48
+              case 120: {
+                ugcType_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -437,27 +445,59 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private long ugcGuid_ ;
+      /**
+       * <code>uint64 ugc_guid = 6;</code>
+       * @return The ugcGuid.
+       */
+      @java.lang.Override
+      public long getUgcGuid() {
+        return ugcGuid_;
+      }
+      /**
+       * <code>uint64 ugc_guid = 6;</code>
+       * @param value The ugcGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUgcGuid(long value) {
+
+        ugcGuid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 ugc_guid = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUgcGuid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        ugcGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private int ugcType_ = 0;
       /**
-       * <code>.UgcType ugc_type = 2;</code>
+       * <code>.UgcType ugc_type = 15;</code>
        * @return The enum numeric value on the wire for ugcType.
        */
       @java.lang.Override public int getUgcTypeValue() {
         return ugcType_;
       }
       /**
-       * <code>.UgcType ugc_type = 2;</code>
+       * <code>.UgcType ugc_type = 15;</code>
        * @param value The enum numeric value on the wire for ugcType to set.
        * @return This builder for chaining.
        */
       public Builder setUgcTypeValue(int value) {
         ugcType_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 2;</code>
+       * <code>.UgcType ugc_type = 15;</code>
        * @return The ugcType.
        */
       @java.lang.Override
@@ -466,57 +506,25 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
         return result == null ? emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.UgcType ugc_type = 2;</code>
+       * <code>.UgcType ugc_type = 15;</code>
        * @param value The ugcType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setUgcType(emu.grasscutter.net.proto.UgcTypeOuterClass.UgcType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         ugcType_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.UgcType ugc_type = 2;</code>
+       * <code>.UgcType ugc_type = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearUgcType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        ugcType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private long ugcGuid_ ;
-      /**
-       * <code>uint64 ugc_guid = 7;</code>
-       * @return The ugcGuid.
-       */
-      @java.lang.Override
-      public long getUgcGuid() {
-        return ugcGuid_;
-      }
-      /**
-       * <code>uint64 ugc_guid = 7;</code>
-       * @param value The ugcGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUgcGuid(long value) {
-
-        ugcGuid_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 ugc_guid = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUgcGuid() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        ugcGuid_ = 0L;
+        ugcType_ = 0;
         onChanged();
         return this;
       }
@@ -587,8 +595,8 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030GetUgcBriefInfoReq.proto\032\rUgcType.prot" +
-      "o\"B\n\022GetUgcBriefInfoReq\022\032\n\010ugc_type\030\002 \001(" +
-      "\0162\010.UgcType\022\020\n\010ugc_guid\030\007 \001(\004B\033\n\031emu.gra" +
+      "o\"B\n\022GetUgcBriefInfoReq\022\020\n\010ugc_guid\030\006 \001(" +
+      "\004\022\032\n\010ugc_type\030\017 \001(\0162\010.UgcTypeB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -601,7 +609,7 @@ public final class GetUgcBriefInfoReqOuterClass extends com.google.protobuf.Gene
     internal_static_GetUgcBriefInfoReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetUgcBriefInfoReq_descriptor,
-        new java.lang.String[] { "UgcType", "UgcGuid", });
+        new java.lang.String[] { "UgcGuid", "UgcType", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.UgcTypeOuterClass.getDescriptor();
   }

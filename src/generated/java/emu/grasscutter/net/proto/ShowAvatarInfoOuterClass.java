@@ -31,220 +31,10 @@ public final class ShowAvatarInfoOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 talent_id_list = 3;</code>
-     * @return A list containing the talentIdList.
+     * <code>uint32 avatar_id = 1;</code>
+     * @return The avatarId.
      */
-    java.util.List<java.lang.Integer> getTalentIdListList();
-    /**
-     * <code>repeated uint32 talent_id_list = 3;</code>
-     * @return The count of talentIdList.
-     */
-    int getTalentIdListCount();
-    /**
-     * <code>repeated uint32 talent_id_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The talentIdList at the given index.
-     */
-    int getTalentIdList(int index);
-
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-     * @return A list containing the specialProudSkillList.
-     */
-    java.util.List<java.lang.Integer> getSpecialProudSkillListList();
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-     * @return The count of specialProudSkillList.
-     */
-    int getSpecialProudSkillListCount();
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-     * @param index The index of the element to return.
-     * @return The specialProudSkillList at the given index.
-     */
-    int getSpecialProudSkillList(int index);
-
-    /**
-     * <code>.AvatarFetterInfo fetter_info = 11;</code>
-     * @return Whether the fetterInfo field is set.
-     */
-    boolean hasFetterInfo();
-    /**
-     * <code>.AvatarFetterInfo fetter_info = 11;</code>
-     * @return The fetterInfo.
-     */
-    emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo getFetterInfo();
-    /**
-     * <code>.AvatarFetterInfo fetter_info = 11;</code>
-     */
-    emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder getFetterInfoOrBuilder();
-
-    /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
-     */
-    int getFightPropMapCount();
-    /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
-     */
-    boolean containsFightPropMap(
-        int key);
-    /**
-     * Use {@link #getFightPropMapMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Float>
-    getFightPropMap();
-    /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Float>
-    getFightPropMapMap();
-    /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
-     */
-    float getFightPropMapOrDefault(
-        int key,
-        float defaultValue);
-    /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
-     */
-    float getFightPropMapOrThrow(
-        int key);
-
-    /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
-     */
-    int getProudSkillExtraLevelMapCount();
-    /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
-     */
-    boolean containsProudSkillExtraLevelMap(
-        int key);
-    /**
-     * Use {@link #getProudSkillExtraLevelMapMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getProudSkillExtraLevelMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getProudSkillExtraLevelMapMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
-     */
-    int getProudSkillExtraLevelMapOrDefault(
-        int key,
-        int defaultValue);
-    /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
-     */
-    int getProudSkillExtraLevelMapOrThrow(
-        int key);
-
-    /**
-     * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-     * @return Whether the kHHHBFCDANK field is set.
-     */
-    boolean hasKHHHBFCDANK();
-    /**
-     * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-     * @return The kHHHBFCDANK.
-     */
-    emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getKHHHBFCDANK();
-    /**
-     * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-     */
-    emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getKHHHBFCDANKOrBuilder();
-
-    /**
-     * <code>repeated .ShowEquip equip_list = 10;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquip> 
-        getEquipListList();
-    /**
-     * <code>repeated .ShowEquip equip_list = 10;</code>
-     */
-    emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquip getEquipList(int index);
-    /**
-     * <code>repeated .ShowEquip equip_list = 10;</code>
-     */
-    int getEquipListCount();
-    /**
-     * <code>repeated .ShowEquip equip_list = 10;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquipOrBuilder> 
-        getEquipListOrBuilderList();
-    /**
-     * <code>repeated .ShowEquip equip_list = 10;</code>
-     */
-    emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquipOrBuilder getEquipListOrBuilder(
-        int index);
-
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-     */
-    int getSkillLevelMapCount();
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-     */
-    boolean containsSkillLevelMap(
-        int key);
-    /**
-     * Use {@link #getSkillLevelMapMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getSkillLevelMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getSkillLevelMapMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-     */
-    int getSkillLevelMapOrDefault(
-        int key,
-        int defaultValue);
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-     */
-    int getSkillLevelMapOrThrow(
-        int key);
-
-    /**
-     * <code>.AvatarExcelInfo excel_info = 13;</code>
-     * @return Whether the excelInfo field is set.
-     */
-    boolean hasExcelInfo();
-    /**
-     * <code>.AvatarExcelInfo excel_info = 13;</code>
-     * @return The excelInfo.
-     */
-    emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo getExcelInfo();
-    /**
-     * <code>.AvatarExcelInfo excel_info = 13;</code>
-     */
-    emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfoOrBuilder getExcelInfoOrBuilder();
-
-    /**
-     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-     * @return A list containing the inherentProudSkillList.
-     */
-    java.util.List<java.lang.Integer> getInherentProudSkillListList();
-    /**
-     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-     * @return The count of inherentProudSkillList.
-     */
-    int getInherentProudSkillListCount();
-    /**
-     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-     * @param index The index of the element to return.
-     * @return The inherentProudSkillList at the given index.
-     */
-    int getInherentProudSkillList(int index);
+    int getAvatarId();
 
     /**
      * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
@@ -281,10 +71,53 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
         int key);
 
     /**
-     * <code>uint64 LEEHFFLICIK = 15;</code>
-     * @return The lEEHFFLICIK.
+     * <code>repeated uint32 talent_id_list = 3;</code>
+     * @return A list containing the talentIdList.
      */
-    long getLEEHFFLICIK();
+    java.util.List<java.lang.Integer> getTalentIdListList();
+    /**
+     * <code>repeated uint32 talent_id_list = 3;</code>
+     * @return The count of talentIdList.
+     */
+    int getTalentIdListCount();
+    /**
+     * <code>repeated uint32 talent_id_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The talentIdList at the given index.
+     */
+    int getTalentIdList(int index);
+
+    /**
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
+     */
+    int getFightPropMapCount();
+    /**
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
+     */
+    boolean containsFightPropMap(
+        int key);
+    /**
+     * Use {@link #getFightPropMapMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Float>
+    getFightPropMap();
+    /**
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
+     */
+    java.util.Map<java.lang.Integer, java.lang.Float>
+    getFightPropMapMap();
+    /**
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
+     */
+    float getFightPropMapOrDefault(
+        int key,
+        float defaultValue);
+    /**
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 4;</code>
+     */
+    float getFightPropMapOrThrow(
+        int key);
 
     /**
      * <code>uint32 skill_depot_id = 5;</code>
@@ -299,22 +132,206 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
     int getCoreProudSkillLevel();
 
     /**
-     * <code>uint32 _weapon_skin_id = 14;</code>
-     * @return The weaponSkinId.
+     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+     * @return A list containing the inherentProudSkillList.
      */
-    int getWeaponSkinId();
+    java.util.List<java.lang.Integer> getInherentProudSkillListList();
+    /**
+     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+     * @return The count of inherentProudSkillList.
+     */
+    int getInherentProudSkillListCount();
+    /**
+     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The inherentProudSkillList at the given index.
+     */
+    int getInherentProudSkillList(int index);
 
     /**
-     * <code>uint32 avatar_id = 1;</code>
-     * @return The avatarId.
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
      */
-    int getAvatarId();
+    int getSkillLevelMapCount();
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+     */
+    boolean containsSkillLevelMap(
+        int key);
+    /**
+     * Use {@link #getSkillLevelMapMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getSkillLevelMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+     */
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getSkillLevelMapMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+     */
+    int getSkillLevelMapOrDefault(
+        int key,
+        int defaultValue);
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+     */
+    int getSkillLevelMapOrThrow(
+        int key);
+
+    /**
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
+     */
+    int getProudSkillExtraLevelMapCount();
+    /**
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
+     */
+    boolean containsProudSkillExtraLevelMap(
+        int key);
+    /**
+     * Use {@link #getProudSkillExtraLevelMapMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getProudSkillExtraLevelMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
+     */
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getProudSkillExtraLevelMapMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
+     */
+    int getProudSkillExtraLevelMapOrDefault(
+        int key,
+        int defaultValue);
+    /**
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 9;</code>
+     */
+    int getProudSkillExtraLevelMapOrThrow(
+        int key);
+
+    /**
+     * <code>repeated .ShowEquip equip_list = 10;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquip> 
+        getEquipListList();
+    /**
+     * <code>repeated .ShowEquip equip_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquip getEquipList(int index);
+    /**
+     * <code>repeated .ShowEquip equip_list = 10;</code>
+     */
+    int getEquipListCount();
+    /**
+     * <code>repeated .ShowEquip equip_list = 10;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquipOrBuilder> 
+        getEquipListOrBuilderList();
+    /**
+     * <code>repeated .ShowEquip equip_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquipOrBuilder getEquipListOrBuilder(
+        int index);
+
+    /**
+     * <code>.AvatarFetterInfo fetter_info = 11;</code>
+     * @return Whether the fetterInfo field is set.
+     */
+    boolean hasFetterInfo();
+    /**
+     * <code>.AvatarFetterInfo fetter_info = 11;</code>
+     * @return The fetterInfo.
+     */
+    emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo getFetterInfo();
+    /**
+     * <code>.AvatarFetterInfo fetter_info = 11;</code>
+     */
+    emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder getFetterInfoOrBuilder();
 
     /**
      * <code>uint32 costume_id = 12;</code>
      * @return The costumeId.
      */
     int getCostumeId();
+
+    /**
+     * <code>.AvatarExcelInfo excel_info = 13;</code>
+     * @return Whether the excelInfo field is set.
+     */
+    boolean hasExcelInfo();
+    /**
+     * <code>.AvatarExcelInfo excel_info = 13;</code>
+     * @return The excelInfo.
+     */
+    emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo getExcelInfo();
+    /**
+     * <code>.AvatarExcelInfo excel_info = 13;</code>
+     */
+    emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfoOrBuilder getExcelInfoOrBuilder();
+
+    /**
+     * <code>uint32 _weapon_skin_id = 14;</code>
+     * @return The weaponSkinId.
+     */
+    int getWeaponSkinId();
+
+    /**
+     * <code>uint64 OOOENDFCHJA = 15;</code>
+     * @return The oOOENDFCHJA.
+     */
+    long getOOOENDFCHJA();
+
+    /**
+     * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+     * @return Whether the lGIAIHDDGIF field is set.
+     */
+    boolean hasLGIAIHDDGIF();
+    /**
+     * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+     * @return The lGIAIHDDGIF.
+     */
+    emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getLGIAIHDDGIF();
+    /**
+     * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+     */
+    emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getLGIAIHDDGIFOrBuilder();
+
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+     * @return A list containing the specialProudSkillList.
+     */
+    java.util.List<java.lang.Integer> getSpecialProudSkillListList();
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+     * @return The count of specialProudSkillList.
+     */
+    int getSpecialProudSkillListCount();
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+     * @param index The index of the element to return.
+     * @return The specialProudSkillList at the given index.
+     */
+    int getSpecialProudSkillList(int index);
+
+    /**
+     * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+     * @return A list containing the aBIGPHPOFOI.
+     */
+    java.util.List<java.lang.Integer> getABIGPHPOFOIList();
+    /**
+     * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+     * @return The count of aBIGPHPOFOI.
+     */
+    int getABIGPHPOFOICount();
+    /**
+     * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+     * @param index The index of the element to return.
+     * @return The aBIGPHPOFOI at the given index.
+     */
+    int getABIGPHPOFOI(int index);
   }
   /**
    * Protobuf type {@code ShowAvatarInfo}
@@ -339,9 +356,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
     }
     private ShowAvatarInfo() {
       talentIdList_ = emptyIntList();
-      SpecialProudSkillList_ = emptyIntList();
-      equipList_ = java.util.Collections.emptyList();
       inherentProudSkillList_ = emptyIntList();
+      equipList_ = java.util.Collections.emptyList();
+      SpecialProudSkillList_ = emptyIntList();
+      aBIGPHPOFOI_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -359,14 +377,14 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 4:
-          return internalGetFightPropMap();
-        case 9:
-          return internalGetProudSkillExtraLevelMap();
-        case 8:
-          return internalGetSkillLevelMap();
         case 2:
           return internalGetPropMap();
+        case 4:
+          return internalGetFightPropMap();
+        case 8:
+          return internalGetSkillLevelMap();
+        case 9:
+          return internalGetProudSkillExtraLevelMap();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -381,6 +399,96 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
     }
 
     private int bitField0_;
+    public static final int AVATAR_ID_FIELD_NUMBER = 1;
+    private int avatarId_ = 0;
+    /**
+     * <code>uint32 avatar_id = 1;</code>
+     * @return The avatarId.
+     */
+    @java.lang.Override
+    public int getAvatarId() {
+      return avatarId_;
+    }
+
+    public static final int PROP_MAP_FIELD_NUMBER = 2;
+    private static final class PropMapDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>newDefaultInstance(
+                  emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.internal_static_ShowAvatarInfo_PropMapEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.MESSAGE,
+                  emu.grasscutter.net.proto.PropValueOuterClass.PropValue.getDefaultInstance());
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> propMap_;
+    private com.google.protobuf.MapField<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>
+    internalGetPropMap() {
+      if (propMap_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            PropMapDefaultEntryHolder.defaultEntry);
+      }
+      return propMap_;
+    }
+    public int getPropMapCount() {
+      return internalGetPropMap().getMap().size();
+    }
+    /**
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+     */
+    @java.lang.Override
+    public boolean containsPropMap(
+        int key) {
+
+      return internalGetPropMap().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getPropMapMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMap() {
+      return getPropMapMap();
+    }
+    /**
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMapMap() {
+      return internalGetPropMap().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+     */
+    @java.lang.Override
+    public /* nullable */
+emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrDefault(
+        int key,
+        /* nullable */
+emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
+
+      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> map =
+          internalGetPropMap().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> map =
+          internalGetPropMap().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
     public static final int TALENT_ID_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList talentIdList_ =
@@ -410,62 +518,6 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
       return talentIdList_.getInt(index);
     }
     private int talentIdListMemoizedSerializedSize = -1;
-
-    public static final int _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER = 17;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList SpecialProudSkillList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-     * @return A list containing the specialProudSkillList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getSpecialProudSkillListList() {
-      return SpecialProudSkillList_;
-    }
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-     * @return The count of specialProudSkillList.
-     */
-    public int getSpecialProudSkillListCount() {
-      return SpecialProudSkillList_.size();
-    }
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-     * @param index The index of the element to return.
-     * @return The specialProudSkillList at the given index.
-     */
-    public int getSpecialProudSkillList(int index) {
-      return SpecialProudSkillList_.getInt(index);
-    }
-    private int SpecialProudSkillListMemoizedSerializedSize = -1;
-
-    public static final int FETTER_INFO_FIELD_NUMBER = 11;
-    private emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo fetterInfo_;
-    /**
-     * <code>.AvatarFetterInfo fetter_info = 11;</code>
-     * @return Whether the fetterInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasFetterInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.AvatarFetterInfo fetter_info = 11;</code>
-     * @return The fetterInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo getFetterInfo() {
-      return fetterInfo_ == null ? emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance() : fetterInfo_;
-    }
-    /**
-     * <code>.AvatarFetterInfo fetter_info = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder getFetterInfoOrBuilder() {
-      return fetterInfo_ == null ? emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance() : fetterInfo_;
-    }
 
     public static final int FIGHT_PROP_MAP_FIELD_NUMBER = 4;
     private static final class FightPropMapDefaultEntryHolder {
@@ -538,6 +590,135 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
 
       java.util.Map<java.lang.Integer, java.lang.Float> map =
           internalGetFightPropMap().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    public static final int SKILL_DEPOT_ID_FIELD_NUMBER = 5;
+    private int skillDepotId_ = 0;
+    /**
+     * <code>uint32 skill_depot_id = 5;</code>
+     * @return The skillDepotId.
+     */
+    @java.lang.Override
+    public int getSkillDepotId() {
+      return skillDepotId_;
+    }
+
+    public static final int CORE_PROUD_SKILL_LEVEL_FIELD_NUMBER = 6;
+    private int coreProudSkillLevel_ = 0;
+    /**
+     * <code>uint32 core_proud_skill_level = 6;</code>
+     * @return The coreProudSkillLevel.
+     */
+    @java.lang.Override
+    public int getCoreProudSkillLevel() {
+      return coreProudSkillLevel_;
+    }
+
+    public static final int INHERENT_PROUD_SKILL_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList inherentProudSkillList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+     * @return A list containing the inherentProudSkillList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getInherentProudSkillListList() {
+      return inherentProudSkillList_;
+    }
+    /**
+     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+     * @return The count of inherentProudSkillList.
+     */
+    public int getInherentProudSkillListCount() {
+      return inherentProudSkillList_.size();
+    }
+    /**
+     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The inherentProudSkillList at the given index.
+     */
+    public int getInherentProudSkillList(int index) {
+      return inherentProudSkillList_.getInt(index);
+    }
+    private int inherentProudSkillListMemoizedSerializedSize = -1;
+
+    public static final int SKILL_LEVEL_MAP_FIELD_NUMBER = 8;
+    private static final class SkillLevelMapDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, java.lang.Integer> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
+                  emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.internal_static_ShowAvatarInfo_SkillLevelMapEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, java.lang.Integer> skillLevelMap_;
+    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+    internalGetSkillLevelMap() {
+      if (skillLevelMap_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            SkillLevelMapDefaultEntryHolder.defaultEntry);
+      }
+      return skillLevelMap_;
+    }
+    public int getSkillLevelMapCount() {
+      return internalGetSkillLevelMap().getMap().size();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+     */
+    @java.lang.Override
+    public boolean containsSkillLevelMap(
+        int key) {
+
+      return internalGetSkillLevelMap().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getSkillLevelMapMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMap() {
+      return getSkillLevelMapMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMapMap() {
+      return internalGetSkillLevelMap().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+     */
+    @java.lang.Override
+    public int getSkillLevelMapOrDefault(
+        int key,
+        int defaultValue) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetSkillLevelMap().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+     */
+    @java.lang.Override
+    public int getSkillLevelMapOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetSkillLevelMap().getMap();
       if (!map.containsKey(key)) {
         throw new java.lang.IllegalArgumentException();
       }
@@ -621,32 +802,6 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
       return map.get(key);
     }
 
-    public static final int KHHHBFCDANK_FIELD_NUMBER = 16;
-    private emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo kHHHBFCDANK_;
-    /**
-     * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-     * @return Whether the kHHHBFCDANK field is set.
-     */
-    @java.lang.Override
-    public boolean hasKHHHBFCDANK() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-     * @return The kHHHBFCDANK.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getKHHHBFCDANK() {
-      return kHHHBFCDANK_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : kHHHBFCDANK_;
-    }
-    /**
-     * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getKHHHBFCDANKOrBuilder() {
-      return kHHHBFCDANK_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : kHHHBFCDANK_;
-    }
-
     public static final int EQUIP_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquip> equipList_;
@@ -688,81 +843,41 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
       return equipList_.get(index);
     }
 
-    public static final int SKILL_LEVEL_MAP_FIELD_NUMBER = 8;
-    private static final class SkillLevelMapDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, java.lang.Integer> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.internal_static_ShowAvatarInfo_SkillLevelMapEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0);
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> skillLevelMap_;
-    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetSkillLevelMap() {
-      if (skillLevelMap_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            SkillLevelMapDefaultEntryHolder.defaultEntry);
-      }
-      return skillLevelMap_;
-    }
-    public int getSkillLevelMapCount() {
-      return internalGetSkillLevelMap().getMap().size();
-    }
+    public static final int FETTER_INFO_FIELD_NUMBER = 11;
+    private emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo fetterInfo_;
     /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+     * <code>.AvatarFetterInfo fetter_info = 11;</code>
+     * @return Whether the fetterInfo field is set.
      */
     @java.lang.Override
-    public boolean containsSkillLevelMap(
-        int key) {
+    public boolean hasFetterInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.AvatarFetterInfo fetter_info = 11;</code>
+     * @return The fetterInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo getFetterInfo() {
+      return fetterInfo_ == null ? emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance() : fetterInfo_;
+    }
+    /**
+     * <code>.AvatarFetterInfo fetter_info = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder getFetterInfoOrBuilder() {
+      return fetterInfo_ == null ? emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance() : fetterInfo_;
+    }
 
-      return internalGetSkillLevelMap().getMap().containsKey(key);
-    }
+    public static final int COSTUME_ID_FIELD_NUMBER = 12;
+    private int costumeId_ = 0;
     /**
-     * Use {@link #getSkillLevelMapMap()} instead.
+     * <code>uint32 costume_id = 12;</code>
+     * @return The costumeId.
      */
     @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMap() {
-      return getSkillLevelMapMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMapMap() {
-      return internalGetSkillLevelMap().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-     */
-    @java.lang.Override
-    public int getSkillLevelMapOrDefault(
-        int key,
-        int defaultValue) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetSkillLevelMap().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-     */
-    @java.lang.Override
-    public int getSkillLevelMapOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetSkillLevelMap().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
+    public int getCostumeId() {
+      return costumeId_;
     }
 
     public static final int EXCEL_INFO_FIELD_NUMBER = 13;
@@ -773,7 +888,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
      */
     @java.lang.Override
     public boolean hasExcelInfo() {
-      return ((bitField0_ & 0x00000004) != 0);
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <code>.AvatarExcelInfo excel_info = 13;</code>
@@ -791,148 +906,6 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
       return excelInfo_ == null ? emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo.getDefaultInstance() : excelInfo_;
     }
 
-    public static final int INHERENT_PROUD_SKILL_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList inherentProudSkillList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-     * @return A list containing the inherentProudSkillList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getInherentProudSkillListList() {
-      return inherentProudSkillList_;
-    }
-    /**
-     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-     * @return The count of inherentProudSkillList.
-     */
-    public int getInherentProudSkillListCount() {
-      return inherentProudSkillList_.size();
-    }
-    /**
-     * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-     * @param index The index of the element to return.
-     * @return The inherentProudSkillList at the given index.
-     */
-    public int getInherentProudSkillList(int index) {
-      return inherentProudSkillList_.getInt(index);
-    }
-    private int inherentProudSkillListMemoizedSerializedSize = -1;
-
-    public static final int PROP_MAP_FIELD_NUMBER = 2;
-    private static final class PropMapDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>newDefaultInstance(
-                  emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.internal_static_ShowAvatarInfo_PropMapEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.MESSAGE,
-                  emu.grasscutter.net.proto.PropValueOuterClass.PropValue.getDefaultInstance());
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> propMap_;
-    private com.google.protobuf.MapField<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>
-    internalGetPropMap() {
-      if (propMap_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            PropMapDefaultEntryHolder.defaultEntry);
-      }
-      return propMap_;
-    }
-    public int getPropMapCount() {
-      return internalGetPropMap().getMap().size();
-    }
-    /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-     */
-    @java.lang.Override
-    public boolean containsPropMap(
-        int key) {
-
-      return internalGetPropMap().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getPropMapMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMap() {
-      return getPropMapMap();
-    }
-    /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMapMap() {
-      return internalGetPropMap().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-     */
-    @java.lang.Override
-    public /* nullable */
-emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrDefault(
-        int key,
-        /* nullable */
-emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
-
-      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> map =
-          internalGetPropMap().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> map =
-          internalGetPropMap().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
-    }
-
-    public static final int LEEHFFLICIK_FIELD_NUMBER = 15;
-    private long lEEHFFLICIK_ = 0L;
-    /**
-     * <code>uint64 LEEHFFLICIK = 15;</code>
-     * @return The lEEHFFLICIK.
-     */
-    @java.lang.Override
-    public long getLEEHFFLICIK() {
-      return lEEHFFLICIK_;
-    }
-
-    public static final int SKILL_DEPOT_ID_FIELD_NUMBER = 5;
-    private int skillDepotId_ = 0;
-    /**
-     * <code>uint32 skill_depot_id = 5;</code>
-     * @return The skillDepotId.
-     */
-    @java.lang.Override
-    public int getSkillDepotId() {
-      return skillDepotId_;
-    }
-
-    public static final int CORE_PROUD_SKILL_LEVEL_FIELD_NUMBER = 6;
-    private int coreProudSkillLevel_ = 0;
-    /**
-     * <code>uint32 core_proud_skill_level = 6;</code>
-     * @return The coreProudSkillLevel.
-     */
-    @java.lang.Override
-    public int getCoreProudSkillLevel() {
-      return coreProudSkillLevel_;
-    }
-
     public static final int _WEAPON_SKIN_ID_FIELD_NUMBER = 14;
     private int WeaponSkinId_ = 0;
     /**
@@ -944,27 +917,102 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return WeaponSkinId_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 1;
-    private int avatarId_ = 0;
+    public static final int OOOENDFCHJA_FIELD_NUMBER = 15;
+    private long oOOENDFCHJA_ = 0L;
     /**
-     * <code>uint32 avatar_id = 1;</code>
-     * @return The avatarId.
+     * <code>uint64 OOOENDFCHJA = 15;</code>
+     * @return The oOOENDFCHJA.
      */
     @java.lang.Override
-    public int getAvatarId() {
-      return avatarId_;
+    public long getOOOENDFCHJA() {
+      return oOOENDFCHJA_;
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 12;
-    private int costumeId_ = 0;
+    public static final int LGIAIHDDGIF_FIELD_NUMBER = 16;
+    private emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo lGIAIHDDGIF_;
     /**
-     * <code>uint32 costume_id = 12;</code>
-     * @return The costumeId.
+     * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+     * @return Whether the lGIAIHDDGIF field is set.
      */
     @java.lang.Override
-    public int getCostumeId() {
-      return costumeId_;
+    public boolean hasLGIAIHDDGIF() {
+      return ((bitField0_ & 0x00000004) != 0);
     }
+    /**
+     * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+     * @return The lGIAIHDDGIF.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getLGIAIHDDGIF() {
+      return lGIAIHDDGIF_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : lGIAIHDDGIF_;
+    }
+    /**
+     * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getLGIAIHDDGIFOrBuilder() {
+      return lGIAIHDDGIF_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : lGIAIHDDGIF_;
+    }
+
+    public static final int _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER = 17;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList SpecialProudSkillList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+     * @return A list containing the specialProudSkillList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getSpecialProudSkillListList() {
+      return SpecialProudSkillList_;
+    }
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+     * @return The count of specialProudSkillList.
+     */
+    public int getSpecialProudSkillListCount() {
+      return SpecialProudSkillList_.size();
+    }
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+     * @param index The index of the element to return.
+     * @return The specialProudSkillList at the given index.
+     */
+    public int getSpecialProudSkillList(int index) {
+      return SpecialProudSkillList_.getInt(index);
+    }
+    private int SpecialProudSkillListMemoizedSerializedSize = -1;
+
+    public static final int ABIGPHPOFOI_FIELD_NUMBER = 18;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList aBIGPHPOFOI_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+     * @return A list containing the aBIGPHPOFOI.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getABIGPHPOFOIList() {
+      return aBIGPHPOFOI_;
+    }
+    /**
+     * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+     * @return The count of aBIGPHPOFOI.
+     */
+    public int getABIGPHPOFOICount() {
+      return aBIGPHPOFOI_.size();
+    }
+    /**
+     * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+     * @param index The index of the element to return.
+     * @return The aBIGPHPOFOI at the given index.
+     */
+    public int getABIGPHPOFOI(int index) {
+      return aBIGPHPOFOI_.getInt(index);
+    }
+    private int aBIGPHPOFOIMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -1037,17 +1085,17 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       if (costumeId_ != 0) {
         output.writeUInt32(12, costumeId_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(13, getExcelInfo());
       }
       if (WeaponSkinId_ != 0) {
         output.writeUInt32(14, WeaponSkinId_);
       }
-      if (lEEHFFLICIK_ != 0L) {
-        output.writeUInt64(15, lEEHFFLICIK_);
+      if (oOOENDFCHJA_ != 0L) {
+        output.writeUInt64(15, oOOENDFCHJA_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(16, getKHHHBFCDANK());
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(16, getLGIAIHDDGIF());
       }
       if (getSpecialProudSkillListList().size() > 0) {
         output.writeUInt32NoTag(138);
@@ -1055,6 +1103,13 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       }
       for (int i = 0; i < SpecialProudSkillList_.size(); i++) {
         output.writeUInt32NoTag(SpecialProudSkillList_.getInt(i));
+      }
+      if (getABIGPHPOFOIList().size() > 0) {
+        output.writeUInt32NoTag(146);
+        output.writeUInt32NoTag(aBIGPHPOFOIMemoizedSerializedSize);
+      }
+      for (int i = 0; i < aBIGPHPOFOI_.size(); i++) {
+        output.writeUInt32NoTag(aBIGPHPOFOI_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -1157,7 +1212,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, costumeId_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(13, getExcelInfo());
       }
@@ -1165,13 +1220,13 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(14, WeaponSkinId_);
       }
-      if (lEEHFFLICIK_ != 0L) {
+      if (oOOENDFCHJA_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(15, lEEHFFLICIK_);
+          .computeUInt64Size(15, oOOENDFCHJA_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(16, getKHHHBFCDANK());
+          .computeMessageSize(16, getLGIAIHDDGIF());
       }
       {
         int dataSize = 0;
@@ -1186,6 +1241,20 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
               .computeInt32SizeNoTag(dataSize);
         }
         SpecialProudSkillListMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < aBIGPHPOFOI_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(aBIGPHPOFOI_.getInt(i));
+        }
+        size += dataSize;
+        if (!getABIGPHPOFOIList().isEmpty()) {
+          size += 2;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        aBIGPHPOFOIMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -1211,49 +1280,51 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       }
       emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo other = (emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo) obj;
 
+      if (getAvatarId()
+          != other.getAvatarId()) return false;
+      if (!internalGetPropMap().equals(
+          other.internalGetPropMap())) return false;
       if (!getTalentIdListList()
           .equals(other.getTalentIdListList())) return false;
-      if (!getSpecialProudSkillListList()
-          .equals(other.getSpecialProudSkillListList())) return false;
+      if (!internalGetFightPropMap().equals(
+          other.internalGetFightPropMap())) return false;
+      if (getSkillDepotId()
+          != other.getSkillDepotId()) return false;
+      if (getCoreProudSkillLevel()
+          != other.getCoreProudSkillLevel()) return false;
+      if (!getInherentProudSkillListList()
+          .equals(other.getInherentProudSkillListList())) return false;
+      if (!internalGetSkillLevelMap().equals(
+          other.internalGetSkillLevelMap())) return false;
+      if (!internalGetProudSkillExtraLevelMap().equals(
+          other.internalGetProudSkillExtraLevelMap())) return false;
+      if (!getEquipListList()
+          .equals(other.getEquipListList())) return false;
       if (hasFetterInfo() != other.hasFetterInfo()) return false;
       if (hasFetterInfo()) {
         if (!getFetterInfo()
             .equals(other.getFetterInfo())) return false;
       }
-      if (!internalGetFightPropMap().equals(
-          other.internalGetFightPropMap())) return false;
-      if (!internalGetProudSkillExtraLevelMap().equals(
-          other.internalGetProudSkillExtraLevelMap())) return false;
-      if (hasKHHHBFCDANK() != other.hasKHHHBFCDANK()) return false;
-      if (hasKHHHBFCDANK()) {
-        if (!getKHHHBFCDANK()
-            .equals(other.getKHHHBFCDANK())) return false;
-      }
-      if (!getEquipListList()
-          .equals(other.getEquipListList())) return false;
-      if (!internalGetSkillLevelMap().equals(
-          other.internalGetSkillLevelMap())) return false;
+      if (getCostumeId()
+          != other.getCostumeId()) return false;
       if (hasExcelInfo() != other.hasExcelInfo()) return false;
       if (hasExcelInfo()) {
         if (!getExcelInfo()
             .equals(other.getExcelInfo())) return false;
       }
-      if (!getInherentProudSkillListList()
-          .equals(other.getInherentProudSkillListList())) return false;
-      if (!internalGetPropMap().equals(
-          other.internalGetPropMap())) return false;
-      if (getLEEHFFLICIK()
-          != other.getLEEHFFLICIK()) return false;
-      if (getSkillDepotId()
-          != other.getSkillDepotId()) return false;
-      if (getCoreProudSkillLevel()
-          != other.getCoreProudSkillLevel()) return false;
       if (getWeaponSkinId()
           != other.getWeaponSkinId()) return false;
-      if (getAvatarId()
-          != other.getAvatarId()) return false;
-      if (getCostumeId()
-          != other.getCostumeId()) return false;
+      if (getOOOENDFCHJA()
+          != other.getOOOENDFCHJA()) return false;
+      if (hasLGIAIHDDGIF() != other.hasLGIAIHDDGIF()) return false;
+      if (hasLGIAIHDDGIF()) {
+        if (!getLGIAIHDDGIF()
+            .equals(other.getLGIAIHDDGIF())) return false;
+      }
+      if (!getSpecialProudSkillListList()
+          .equals(other.getSpecialProudSkillListList())) return false;
+      if (!getABIGPHPOFOIList()
+          .equals(other.getABIGPHPOFOIList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1265,63 +1336,67 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAvatarId();
+      if (!internalGetPropMap().getMap().isEmpty()) {
+        hash = (37 * hash) + PROP_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetPropMap().hashCode();
+      }
       if (getTalentIdListCount() > 0) {
         hash = (37 * hash) + TALENT_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTalentIdListList().hashCode();
-      }
-      if (getSpecialProudSkillListCount() > 0) {
-        hash = (37 * hash) + _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getSpecialProudSkillListList().hashCode();
-      }
-      if (hasFetterInfo()) {
-        hash = (37 * hash) + FETTER_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getFetterInfo().hashCode();
       }
       if (!internalGetFightPropMap().getMap().isEmpty()) {
         hash = (37 * hash) + FIGHT_PROP_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetFightPropMap().hashCode();
       }
-      if (!internalGetProudSkillExtraLevelMap().getMap().isEmpty()) {
-        hash = (37 * hash) + PROUD_SKILL_EXTRA_LEVEL_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetProudSkillExtraLevelMap().hashCode();
-      }
-      if (hasKHHHBFCDANK()) {
-        hash = (37 * hash) + KHHHBFCDANK_FIELD_NUMBER;
-        hash = (53 * hash) + getKHHHBFCDANK().hashCode();
-      }
-      if (getEquipListCount() > 0) {
-        hash = (37 * hash) + EQUIP_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getEquipListList().hashCode();
+      hash = (37 * hash) + SKILL_DEPOT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSkillDepotId();
+      hash = (37 * hash) + CORE_PROUD_SKILL_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getCoreProudSkillLevel();
+      if (getInherentProudSkillListCount() > 0) {
+        hash = (37 * hash) + INHERENT_PROUD_SKILL_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getInherentProudSkillListList().hashCode();
       }
       if (!internalGetSkillLevelMap().getMap().isEmpty()) {
         hash = (37 * hash) + SKILL_LEVEL_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetSkillLevelMap().hashCode();
       }
+      if (!internalGetProudSkillExtraLevelMap().getMap().isEmpty()) {
+        hash = (37 * hash) + PROUD_SKILL_EXTRA_LEVEL_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetProudSkillExtraLevelMap().hashCode();
+      }
+      if (getEquipListCount() > 0) {
+        hash = (37 * hash) + EQUIP_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getEquipListList().hashCode();
+      }
+      if (hasFetterInfo()) {
+        hash = (37 * hash) + FETTER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getFetterInfo().hashCode();
+      }
+      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCostumeId();
       if (hasExcelInfo()) {
         hash = (37 * hash) + EXCEL_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getExcelInfo().hashCode();
       }
-      if (getInherentProudSkillListCount() > 0) {
-        hash = (37 * hash) + INHERENT_PROUD_SKILL_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getInherentProudSkillListList().hashCode();
-      }
-      if (!internalGetPropMap().getMap().isEmpty()) {
-        hash = (37 * hash) + PROP_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetPropMap().hashCode();
-      }
-      hash = (37 * hash) + LEEHFFLICIK_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getLEEHFFLICIK());
-      hash = (37 * hash) + SKILL_DEPOT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSkillDepotId();
-      hash = (37 * hash) + CORE_PROUD_SKILL_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getCoreProudSkillLevel();
       hash = (37 * hash) + _WEAPON_SKIN_ID_FIELD_NUMBER;
       hash = (53 * hash) + getWeaponSkinId();
-      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAvatarId();
-      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCostumeId();
+      hash = (37 * hash) + OOOENDFCHJA_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getOOOENDFCHJA());
+      if (hasLGIAIHDDGIF()) {
+        hash = (37 * hash) + LGIAIHDDGIF_FIELD_NUMBER;
+        hash = (53 * hash) + getLGIAIHDDGIF().hashCode();
+      }
+      if (getSpecialProudSkillListCount() > 0) {
+        hash = (37 * hash) + _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getSpecialProudSkillListList().hashCode();
+      }
+      if (getABIGPHPOFOICount() > 0) {
+        hash = (37 * hash) + ABIGPHPOFOI_FIELD_NUMBER;
+        hash = (53 * hash) + getABIGPHPOFOIList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1435,14 +1510,14 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 4:
-            return internalGetFightPropMap();
-          case 9:
-            return internalGetProudSkillExtraLevelMap();
-          case 8:
-            return internalGetSkillLevelMap();
           case 2:
             return internalGetPropMap();
+          case 4:
+            return internalGetFightPropMap();
+          case 8:
+            return internalGetSkillLevelMap();
+          case 9:
+            return internalGetProudSkillExtraLevelMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -1452,14 +1527,14 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 4:
-            return internalGetMutableFightPropMap();
-          case 9:
-            return internalGetMutableProudSkillExtraLevelMap();
-          case 8:
-            return internalGetMutableSkillLevelMap();
           case 2:
             return internalGetMutablePropMap();
+          case 4:
+            return internalGetMutableFightPropMap();
+          case 8:
+            return internalGetMutableSkillLevelMap();
+          case 9:
+            return internalGetMutableProudSkillExtraLevelMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -1486,51 +1561,52 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetFetterInfoFieldBuilder();
-          internalGetKHHHBFCDANKFieldBuilder();
           internalGetEquipListFieldBuilder();
+          internalGetFetterInfoFieldBuilder();
           internalGetExcelInfoFieldBuilder();
+          internalGetLGIAIHDDGIFFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        avatarId_ = 0;
+        internalGetMutablePropMap().clear();
         talentIdList_ = emptyIntList();
-        SpecialProudSkillList_ = emptyIntList();
-        fetterInfo_ = null;
-        if (fetterInfoBuilder_ != null) {
-          fetterInfoBuilder_.dispose();
-          fetterInfoBuilder_ = null;
-        }
         internalGetMutableFightPropMap().clear();
+        skillDepotId_ = 0;
+        coreProudSkillLevel_ = 0;
+        inherentProudSkillList_ = emptyIntList();
+        internalGetMutableSkillLevelMap().clear();
         internalGetMutableProudSkillExtraLevelMap().clear();
-        kHHHBFCDANK_ = null;
-        if (kHHHBFCDANKBuilder_ != null) {
-          kHHHBFCDANKBuilder_.dispose();
-          kHHHBFCDANKBuilder_ = null;
-        }
         if (equipListBuilder_ == null) {
           equipList_ = java.util.Collections.emptyList();
         } else {
           equipList_ = null;
           equipListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000040);
-        internalGetMutableSkillLevelMap().clear();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        fetterInfo_ = null;
+        if (fetterInfoBuilder_ != null) {
+          fetterInfoBuilder_.dispose();
+          fetterInfoBuilder_ = null;
+        }
+        costumeId_ = 0;
         excelInfo_ = null;
         if (excelInfoBuilder_ != null) {
           excelInfoBuilder_.dispose();
           excelInfoBuilder_ = null;
         }
-        inherentProudSkillList_ = emptyIntList();
-        internalGetMutablePropMap().clear();
-        lEEHFFLICIK_ = 0L;
-        skillDepotId_ = 0;
-        coreProudSkillLevel_ = 0;
         WeaponSkinId_ = 0;
-        avatarId_ = 0;
-        costumeId_ = 0;
+        oOOENDFCHJA_ = 0L;
+        lGIAIHDDGIF_ = null;
+        if (lGIAIHDDGIFBuilder_ != null) {
+          lGIAIHDDGIFBuilder_.dispose();
+          lGIAIHDDGIFBuilder_ = null;
+        }
+        SpecialProudSkillList_ = emptyIntList();
+        aBIGPHPOFOI_ = emptyIntList();
         return this;
       }
 
@@ -1565,9 +1641,9 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo result) {
         if (equipListBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0)) {
+          if (((bitField0_ & 0x00000200) != 0)) {
             equipList_ = java.util.Collections.unmodifiableList(equipList_);
-            bitField0_ = (bitField0_ & ~0x00000040);
+            bitField0_ = (bitField0_ & ~0x00000200);
           }
           result.equipList_ = equipList_;
         } else {
@@ -1578,68 +1654,72 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       private void buildPartial0(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          talentIdList_.makeImmutable();
-          result.talentIdList_ = talentIdList_;
+          result.avatarId_ = avatarId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          SpecialProudSkillList_.makeImmutable();
-          result.SpecialProudSkillList_ = SpecialProudSkillList_;
+          result.propMap_ = internalGetPropMap().build(PropMapDefaultEntryHolder.defaultEntry);
         }
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.fetterInfo_ = fetterInfoBuilder_ == null
-              ? fetterInfo_
-              : fetterInfoBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          talentIdList_.makeImmutable();
+          result.talentIdList_ = talentIdList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.fightPropMap_ = internalGetFightPropMap();
           result.fightPropMap_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.proudSkillExtraLevelMap_ = internalGetProudSkillExtraLevelMap();
-          result.proudSkillExtraLevelMap_.makeImmutable();
+          result.skillDepotId_ = skillDepotId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.kHHHBFCDANK_ = kHHHBFCDANKBuilder_ == null
-              ? kHHHBFCDANK_
-              : kHHHBFCDANKBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          result.coreProudSkillLevel_ = coreProudSkillLevel_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          inherentProudSkillList_.makeImmutable();
+          result.inherentProudSkillList_ = inherentProudSkillList_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.skillLevelMap_ = internalGetSkillLevelMap();
           result.skillLevelMap_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.proudSkillExtraLevelMap_ = internalGetProudSkillExtraLevelMap();
+          result.proudSkillExtraLevelMap_.makeImmutable();
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.fetterInfo_ = fetterInfoBuilder_ == null
+              ? fetterInfo_
+              : fetterInfoBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.costumeId_ = costumeId_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
           result.excelInfo_ = excelInfoBuilder_ == null
               ? excelInfo_
               : excelInfoBuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          inherentProudSkillList_.makeImmutable();
-          result.inherentProudSkillList_ = inherentProudSkillList_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.propMap_ = internalGetPropMap().build(PropMapDefaultEntryHolder.defaultEntry);
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.lEEHFFLICIK_ = lEEHFFLICIK_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.skillDepotId_ = skillDepotId_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.coreProudSkillLevel_ = coreProudSkillLevel_;
-        }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
           result.WeaponSkinId_ = WeaponSkinId_;
         }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.oOOENDFCHJA_ = oOOENDFCHJA_;
+        }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.avatarId_ = avatarId_;
+          result.lGIAIHDDGIF_ = lGIAIHDDGIFBuilder_ == null
+              ? lGIAIHDDGIF_
+              : lGIAIHDDGIFBuilder_.build();
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.costumeId_ = costumeId_;
+          SpecialProudSkillList_.makeImmutable();
+          result.SpecialProudSkillList_ = SpecialProudSkillList_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          aBIGPHPOFOI_.makeImmutable();
+          result.aBIGPHPOFOI_ = aBIGPHPOFOI_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1656,45 +1736,54 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo other) {
         if (other == emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.getDefaultInstance()) return this;
+        if (other.getAvatarId() != 0) {
+          setAvatarId(other.getAvatarId());
+        }
+        internalGetMutablePropMap().mergeFrom(
+            other.internalGetPropMap());
+        bitField0_ |= 0x00000002;
         if (!other.talentIdList_.isEmpty()) {
           if (talentIdList_.isEmpty()) {
             talentIdList_ = other.talentIdList_;
             talentIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000004;
           } else {
             ensureTalentIdListIsMutable();
             talentIdList_.addAll(other.talentIdList_);
           }
           onChanged();
         }
-        if (!other.SpecialProudSkillList_.isEmpty()) {
-          if (SpecialProudSkillList_.isEmpty()) {
-            SpecialProudSkillList_ = other.SpecialProudSkillList_;
-            SpecialProudSkillList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureSpecialProudSkillListIsMutable();
-            SpecialProudSkillList_.addAll(other.SpecialProudSkillList_);
-          }
-          onChanged();
-        }
-        if (other.hasFetterInfo()) {
-          mergeFetterInfo(other.getFetterInfo());
-        }
         internalGetMutableFightPropMap().mergeFrom(
             other.internalGetFightPropMap());
         bitField0_ |= 0x00000008;
+        if (other.getSkillDepotId() != 0) {
+          setSkillDepotId(other.getSkillDepotId());
+        }
+        if (other.getCoreProudSkillLevel() != 0) {
+          setCoreProudSkillLevel(other.getCoreProudSkillLevel());
+        }
+        if (!other.inherentProudSkillList_.isEmpty()) {
+          if (inherentProudSkillList_.isEmpty()) {
+            inherentProudSkillList_ = other.inherentProudSkillList_;
+            inherentProudSkillList_.makeImmutable();
+            bitField0_ |= 0x00000040;
+          } else {
+            ensureInherentProudSkillListIsMutable();
+            inherentProudSkillList_.addAll(other.inherentProudSkillList_);
+          }
+          onChanged();
+        }
+        internalGetMutableSkillLevelMap().mergeFrom(
+            other.internalGetSkillLevelMap());
+        bitField0_ |= 0x00000080;
         internalGetMutableProudSkillExtraLevelMap().mergeFrom(
             other.internalGetProudSkillExtraLevelMap());
-        bitField0_ |= 0x00000010;
-        if (other.hasKHHHBFCDANK()) {
-          mergeKHHHBFCDANK(other.getKHHHBFCDANK());
-        }
+        bitField0_ |= 0x00000100;
         if (equipListBuilder_ == null) {
           if (!other.equipList_.isEmpty()) {
             if (equipList_.isEmpty()) {
               equipList_ = other.equipList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000200);
             } else {
               ensureEquipListIsMutable();
               equipList_.addAll(other.equipList_);
@@ -1707,7 +1796,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
               equipListBuilder_.dispose();
               equipListBuilder_ = null;
               equipList_ = other.equipList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000200);
               equipListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetEquipListFieldBuilder() : null;
@@ -1716,43 +1805,45 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
             }
           }
         }
-        internalGetMutableSkillLevelMap().mergeFrom(
-            other.internalGetSkillLevelMap());
-        bitField0_ |= 0x00000080;
+        if (other.hasFetterInfo()) {
+          mergeFetterInfo(other.getFetterInfo());
+        }
+        if (other.getCostumeId() != 0) {
+          setCostumeId(other.getCostumeId());
+        }
         if (other.hasExcelInfo()) {
           mergeExcelInfo(other.getExcelInfo());
-        }
-        if (!other.inherentProudSkillList_.isEmpty()) {
-          if (inherentProudSkillList_.isEmpty()) {
-            inherentProudSkillList_ = other.inherentProudSkillList_;
-            inherentProudSkillList_.makeImmutable();
-            bitField0_ |= 0x00000200;
-          } else {
-            ensureInherentProudSkillListIsMutable();
-            inherentProudSkillList_.addAll(other.inherentProudSkillList_);
-          }
-          onChanged();
-        }
-        internalGetMutablePropMap().mergeFrom(
-            other.internalGetPropMap());
-        bitField0_ |= 0x00000400;
-        if (other.getLEEHFFLICIK() != 0L) {
-          setLEEHFFLICIK(other.getLEEHFFLICIK());
-        }
-        if (other.getSkillDepotId() != 0) {
-          setSkillDepotId(other.getSkillDepotId());
-        }
-        if (other.getCoreProudSkillLevel() != 0) {
-          setCoreProudSkillLevel(other.getCoreProudSkillLevel());
         }
         if (other.getWeaponSkinId() != 0) {
           setWeaponSkinId(other.getWeaponSkinId());
         }
-        if (other.getAvatarId() != 0) {
-          setAvatarId(other.getAvatarId());
+        if (other.getOOOENDFCHJA() != 0L) {
+          setOOOENDFCHJA(other.getOOOENDFCHJA());
         }
-        if (other.getCostumeId() != 0) {
-          setCostumeId(other.getCostumeId());
+        if (other.hasLGIAIHDDGIF()) {
+          mergeLGIAIHDDGIF(other.getLGIAIHDDGIF());
+        }
+        if (!other.SpecialProudSkillList_.isEmpty()) {
+          if (SpecialProudSkillList_.isEmpty()) {
+            SpecialProudSkillList_ = other.SpecialProudSkillList_;
+            SpecialProudSkillList_.makeImmutable();
+            bitField0_ |= 0x00010000;
+          } else {
+            ensureSpecialProudSkillListIsMutable();
+            SpecialProudSkillList_.addAll(other.SpecialProudSkillList_);
+          }
+          onChanged();
+        }
+        if (!other.aBIGPHPOFOI_.isEmpty()) {
+          if (aBIGPHPOFOI_.isEmpty()) {
+            aBIGPHPOFOI_ = other.aBIGPHPOFOI_;
+            aBIGPHPOFOI_.makeImmutable();
+            bitField0_ |= 0x00020000;
+          } else {
+            ensureABIGPHPOFOIIsMutable();
+            aBIGPHPOFOI_.addAll(other.aBIGPHPOFOI_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1780,7 +1871,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                 break;
               case 8: {
                 avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -1789,7 +1880,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                     PropMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutablePropMap().ensureBuilderMap().put(
                     propMap__.getKey(), propMap__.getValue());
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
@@ -1819,12 +1910,12 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
               } // case 34
               case 40: {
                 skillDepotId_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 coreProudSkillLevel_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
@@ -1858,7 +1949,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                     ProudSkillExtraLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableProudSkillExtraLevelMap().getMutableMap().put(
                     proudSkillExtraLevelMap__.getKey(), proudSkillExtraLevelMap__.getValue());
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 74
               case 82: {
@@ -1878,36 +1969,36 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                 input.readMessage(
                     internalGetFetterInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 90
               case 96: {
                 costumeId_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 96
               case 106: {
                 input.readMessage(
                     internalGetExcelInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 106
               case 112: {
                 WeaponSkinId_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 112
               case 120: {
-                lEEHFFLICIK_ = input.readUInt64();
-                bitField0_ |= 0x00000800;
+                oOOENDFCHJA_ = input.readUInt64();
+                bitField0_ |= 0x00004000;
                 break;
               } // case 120
               case 130: {
                 input.readMessage(
-                    internalGetKHHHBFCDANKFieldBuilder().getBuilder(),
+                    internalGetLGIAIHDDGIFFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 130
               case 136: {
@@ -1926,6 +2017,22 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
                 input.popLimit(limit);
                 break;
               } // case 138
+              case 144: {
+                int v = input.readUInt32();
+                ensureABIGPHPOFOIIsMutable();
+                aBIGPHPOFOI_.addInt(v);
+                break;
+              } // case 144
+              case 146: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureABIGPHPOFOIIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  aBIGPHPOFOI_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 146
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1943,12 +2050,198 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       }
       private int bitField0_;
 
+      private int avatarId_ ;
+      /**
+       * <code>uint32 avatar_id = 1;</code>
+       * @return The avatarId.
+       */
+      @java.lang.Override
+      public int getAvatarId() {
+        return avatarId_;
+      }
+      /**
+       * <code>uint32 avatar_id = 1;</code>
+       * @param value The avatarId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarId(int value) {
+
+        avatarId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 avatar_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private static final class PropMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> {
+        @java.lang.Override
+        public emu.grasscutter.net.proto.PropValueOuterClass.PropValue build(emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder val) {
+          if (val instanceof emu.grasscutter.net.proto.PropValueOuterClass.PropValue) { return (emu.grasscutter.net.proto.PropValueOuterClass.PropValue) val; }
+          return ((emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder) val).build();
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> defaultEntry() {
+          return PropMapDefaultEntryHolder.defaultEntry;
+        }
+      };
+      private static final PropMapConverter propMapConverter = new PropMapConverter();
+
+      private com.google.protobuf.MapFieldBuilder<
+          java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder, emu.grasscutter.net.proto.PropValueOuterClass.PropValue, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder> propMap_;
+      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder, emu.grasscutter.net.proto.PropValueOuterClass.PropValue, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder>
+          internalGetPropMap() {
+        if (propMap_ == null) {
+          return new com.google.protobuf.MapFieldBuilder<>(propMapConverter);
+        }
+        return propMap_;
+      }
+      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder, emu.grasscutter.net.proto.PropValueOuterClass.PropValue, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder>
+          internalGetMutablePropMap() {
+        if (propMap_ == null) {
+          propMap_ = new com.google.protobuf.MapFieldBuilder<>(propMapConverter);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return propMap_;
+      }
+      public int getPropMapCount() {
+        return internalGetPropMap().ensureBuilderMap().size();
+      }
+      /**
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+       */
+      @java.lang.Override
+      public boolean containsPropMap(
+          int key) {
+
+        return internalGetPropMap().ensureBuilderMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getPropMapMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMap() {
+        return getPropMapMap();
+      }
+      /**
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMapMap() {
+        return internalGetPropMap().getImmutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+       */
+      @java.lang.Override
+      public /* nullable */
+emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrDefault(
+          int key,
+          /* nullable */
+emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
+
+        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> map = internalGetMutablePropMap().ensureBuilderMap();
+        return map.containsKey(key) ? propMapConverter.build(map.get(key)) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> map = internalGetMutablePropMap().ensureBuilderMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return propMapConverter.build(map.get(key));
+      }
+      public Builder clearPropMap() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        internalGetMutablePropMap().clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+       */
+      public Builder removePropMap(
+          int key) {
+
+        internalGetMutablePropMap().ensureBuilderMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>
+          getMutablePropMap() {
+        bitField0_ |= 0x00000002;
+        return internalGetMutablePropMap().ensureMessageMap();
+      }
+      /**
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+       */
+      public Builder putPropMap(
+          int key,
+          emu.grasscutter.net.proto.PropValueOuterClass.PropValue value) {
+
+        java.util.Objects.requireNonNull(value, "map value");
+        internalGetMutablePropMap().ensureBuilderMap()
+            .put(key, value);
+        bitField0_ |= 0x00000002;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+       */
+      public Builder putAllPropMap(
+          java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> values) {
+        for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> e : values.entrySet()) {
+          java.util.Objects.requireNonNull(e.getKey());
+          java.util.Objects.requireNonNull(e.getValue());
+        }
+        internalGetMutablePropMap().ensureBuilderMap()
+            .putAll(values);
+        bitField0_ |= 0x00000002;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
+       */
+      public emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder putPropMapBuilderIfAbsent(
+          int key) {
+        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> builderMap = internalGetMutablePropMap().ensureBuilderMap();
+        emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder entry = builderMap.get(key);
+        if (entry == null) {
+          entry = emu.grasscutter.net.proto.PropValueOuterClass.PropValue.newBuilder();
+          builderMap.put(key, entry);
+        }
+        if (entry instanceof emu.grasscutter.net.proto.PropValueOuterClass.PropValue) {
+          entry = ((emu.grasscutter.net.proto.PropValueOuterClass.PropValue) entry).toBuilder();
+          builderMap.put(key, entry);
+        }
+        return (emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder) entry;
+      }
+
       private com.google.protobuf.Internal.IntList talentIdList_ = emptyIntList();
       private void ensureTalentIdListIsMutable() {
         if (!talentIdList_.isModifiable()) {
           talentIdList_ = makeMutableCopy(talentIdList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
       }
       /**
        * <code>repeated uint32 talent_id_list = 3;</code>
@@ -1985,7 +2278,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
         ensureTalentIdListIsMutable();
         talentIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1998,7 +2291,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
         ensureTalentIdListIsMutable();
         talentIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -2012,7 +2305,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         ensureTalentIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, talentIdList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -2022,212 +2315,9 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
        */
       public Builder clearTalentIdList() {
         talentIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList SpecialProudSkillList_ = emptyIntList();
-      private void ensureSpecialProudSkillListIsMutable() {
-        if (!SpecialProudSkillList_.isModifiable()) {
-          SpecialProudSkillList_ = makeMutableCopy(SpecialProudSkillList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-       * @return A list containing the specialProudSkillList.
-       */
-      public java.util.List<java.lang.Integer>
-          getSpecialProudSkillListList() {
-        SpecialProudSkillList_.makeImmutable();
-        return SpecialProudSkillList_;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-       * @return The count of specialProudSkillList.
-       */
-      public int getSpecialProudSkillListCount() {
-        return SpecialProudSkillList_.size();
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-       * @param index The index of the element to return.
-       * @return The specialProudSkillList at the given index.
-       */
-      public int getSpecialProudSkillList(int index) {
-        return SpecialProudSkillList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-       * @param index The index to set the value at.
-       * @param value The specialProudSkillList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSpecialProudSkillList(
-          int index, int value) {
-
-        ensureSpecialProudSkillListIsMutable();
-        SpecialProudSkillList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-       * @param value The specialProudSkillList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addSpecialProudSkillList(int value) {
-
-        ensureSpecialProudSkillListIsMutable();
-        SpecialProudSkillList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-       * @param values The specialProudSkillList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllSpecialProudSkillList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureSpecialProudSkillListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, SpecialProudSkillList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSpecialProudSkillList() {
-        SpecialProudSkillList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo fetterInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder> fetterInfoBuilder_;
-      /**
-       * <code>.AvatarFetterInfo fetter_info = 11;</code>
-       * @return Whether the fetterInfo field is set.
-       */
-      public boolean hasFetterInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.AvatarFetterInfo fetter_info = 11;</code>
-       * @return The fetterInfo.
-       */
-      public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo getFetterInfo() {
-        if (fetterInfoBuilder_ == null) {
-          return fetterInfo_ == null ? emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance() : fetterInfo_;
-        } else {
-          return fetterInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.AvatarFetterInfo fetter_info = 11;</code>
-       */
-      public Builder setFetterInfo(emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo value) {
-        if (fetterInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          fetterInfo_ = value;
-        } else {
-          fetterInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AvatarFetterInfo fetter_info = 11;</code>
-       */
-      public Builder setFetterInfo(
-          emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder builderForValue) {
-        if (fetterInfoBuilder_ == null) {
-          fetterInfo_ = builderForValue.build();
-        } else {
-          fetterInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AvatarFetterInfo fetter_info = 11;</code>
-       */
-      public Builder mergeFetterInfo(emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo value) {
-        if (fetterInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            fetterInfo_ != null &&
-            fetterInfo_ != emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance()) {
-            getFetterInfoBuilder().mergeFrom(value);
-          } else {
-            fetterInfo_ = value;
-          }
-        } else {
-          fetterInfoBuilder_.mergeFrom(value);
-        }
-        if (fetterInfo_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.AvatarFetterInfo fetter_info = 11;</code>
-       */
-      public Builder clearFetterInfo() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        fetterInfo_ = null;
-        if (fetterInfoBuilder_ != null) {
-          fetterInfoBuilder_.dispose();
-          fetterInfoBuilder_ = null;
-        }
         onChanged();
         return this;
-      }
-      /**
-       * <code>.AvatarFetterInfo fetter_info = 11;</code>
-       */
-      public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder getFetterInfoBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetFetterInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.AvatarFetterInfo fetter_info = 11;</code>
-       */
-      public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder getFetterInfoOrBuilder() {
-        if (fetterInfoBuilder_ != null) {
-          return fetterInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return fetterInfo_ == null ?
-              emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance() : fetterInfo_;
-        }
-      }
-      /**
-       * <code>.AvatarFetterInfo fetter_info = 11;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder> 
-          internalGetFetterInfoFieldBuilder() {
-        if (fetterInfoBuilder_ == null) {
-          fetterInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder>(
-                  getFetterInfo(),
-                  getParentForChildren(),
-                  isClean());
-          fetterInfo_ = null;
-        }
-        return fetterInfoBuilder_;
       }
 
       private com.google.protobuf.MapField<
@@ -2355,6 +2445,279 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return this;
       }
 
+      private int skillDepotId_ ;
+      /**
+       * <code>uint32 skill_depot_id = 5;</code>
+       * @return The skillDepotId.
+       */
+      @java.lang.Override
+      public int getSkillDepotId() {
+        return skillDepotId_;
+      }
+      /**
+       * <code>uint32 skill_depot_id = 5;</code>
+       * @param value The skillDepotId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSkillDepotId(int value) {
+
+        skillDepotId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 skill_depot_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSkillDepotId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        skillDepotId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int coreProudSkillLevel_ ;
+      /**
+       * <code>uint32 core_proud_skill_level = 6;</code>
+       * @return The coreProudSkillLevel.
+       */
+      @java.lang.Override
+      public int getCoreProudSkillLevel() {
+        return coreProudSkillLevel_;
+      }
+      /**
+       * <code>uint32 core_proud_skill_level = 6;</code>
+       * @param value The coreProudSkillLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCoreProudSkillLevel(int value) {
+
+        coreProudSkillLevel_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 core_proud_skill_level = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCoreProudSkillLevel() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        coreProudSkillLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList inherentProudSkillList_ = emptyIntList();
+      private void ensureInherentProudSkillListIsMutable() {
+        if (!inherentProudSkillList_.isModifiable()) {
+          inherentProudSkillList_ = makeMutableCopy(inherentProudSkillList_);
+        }
+        bitField0_ |= 0x00000040;
+      }
+      /**
+       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+       * @return A list containing the inherentProudSkillList.
+       */
+      public java.util.List<java.lang.Integer>
+          getInherentProudSkillListList() {
+        inherentProudSkillList_.makeImmutable();
+        return inherentProudSkillList_;
+      }
+      /**
+       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+       * @return The count of inherentProudSkillList.
+       */
+      public int getInherentProudSkillListCount() {
+        return inherentProudSkillList_.size();
+      }
+      /**
+       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+       * @param index The index of the element to return.
+       * @return The inherentProudSkillList at the given index.
+       */
+      public int getInherentProudSkillList(int index) {
+        return inherentProudSkillList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The inherentProudSkillList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInherentProudSkillList(
+          int index, int value) {
+
+        ensureInherentProudSkillListIsMutable();
+        inherentProudSkillList_.setInt(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+       * @param value The inherentProudSkillList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addInherentProudSkillList(int value) {
+
+        ensureInherentProudSkillListIsMutable();
+        inherentProudSkillList_.addInt(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+       * @param values The inherentProudSkillList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllInherentProudSkillList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureInherentProudSkillListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, inherentProudSkillList_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInherentProudSkillList() {
+        inherentProudSkillList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> skillLevelMap_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetSkillLevelMap() {
+        if (skillLevelMap_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              SkillLevelMapDefaultEntryHolder.defaultEntry);
+        }
+        return skillLevelMap_;
+      }
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableSkillLevelMap() {
+        if (skillLevelMap_ == null) {
+          skillLevelMap_ = com.google.protobuf.MapField.newMapField(
+              SkillLevelMapDefaultEntryHolder.defaultEntry);
+        }
+        if (!skillLevelMap_.isMutable()) {
+          skillLevelMap_ = skillLevelMap_.copy();
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return skillLevelMap_;
+      }
+      public int getSkillLevelMapCount() {
+        return internalGetSkillLevelMap().getMap().size();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       */
+      @java.lang.Override
+      public boolean containsSkillLevelMap(
+          int key) {
+
+        return internalGetSkillLevelMap().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getSkillLevelMapMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMap() {
+        return getSkillLevelMapMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMapMap() {
+        return internalGetSkillLevelMap().getMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       */
+      @java.lang.Override
+      public int getSkillLevelMapOrDefault(
+          int key,
+          int defaultValue) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetSkillLevelMap().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       */
+      @java.lang.Override
+      public int getSkillLevelMapOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetSkillLevelMap().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearSkillLevelMap() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        internalGetMutableSkillLevelMap().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       */
+      public Builder removeSkillLevelMap(
+          int key) {
+
+        internalGetMutableSkillLevelMap().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer>
+          getMutableSkillLevelMap() {
+        bitField0_ |= 0x00000080;
+        return internalGetMutableSkillLevelMap().getMutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       */
+      public Builder putSkillLevelMap(
+          int key,
+          int value) {
+
+
+        internalGetMutableSkillLevelMap().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000080;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       */
+      public Builder putAllSkillLevelMap(
+          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
+        internalGetMutableSkillLevelMap().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000080;
+        return this;
+      }
+
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> proudSkillExtraLevelMap_;
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
@@ -2374,7 +2737,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         if (!proudSkillExtraLevelMap_.isMutable()) {
           proudSkillExtraLevelMap_ = proudSkillExtraLevelMap_.copy();
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000100;
         onChanged();
         return proudSkillExtraLevelMap_;
       }
@@ -2432,7 +2795,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return map.get(key);
       }
       public Builder clearProudSkillExtraLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000100);
         internalGetMutableProudSkillExtraLevelMap().getMutableMap()
             .clear();
         return this;
@@ -2453,7 +2816,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableProudSkillExtraLevelMap() {
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000100;
         return internalGetMutableProudSkillExtraLevelMap().getMutableMap();
       }
       /**
@@ -2466,7 +2829,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
 
         internalGetMutableProudSkillExtraLevelMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000100;
         return this;
       }
       /**
@@ -2476,135 +2839,16 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableProudSkillExtraLevelMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000100;
         return this;
-      }
-
-      private emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo kHHHBFCDANK_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> kHHHBFCDANKBuilder_;
-      /**
-       * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-       * @return Whether the kHHHBFCDANK field is set.
-       */
-      public boolean hasKHHHBFCDANK() {
-        return ((bitField0_ & 0x00000020) != 0);
-      }
-      /**
-       * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-       * @return The kHHHBFCDANK.
-       */
-      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getKHHHBFCDANK() {
-        if (kHHHBFCDANKBuilder_ == null) {
-          return kHHHBFCDANK_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : kHHHBFCDANK_;
-        } else {
-          return kHHHBFCDANKBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-       */
-      public Builder setKHHHBFCDANK(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
-        if (kHHHBFCDANKBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          kHHHBFCDANK_ = value;
-        } else {
-          kHHHBFCDANKBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-       */
-      public Builder setKHHHBFCDANK(
-          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder builderForValue) {
-        if (kHHHBFCDANKBuilder_ == null) {
-          kHHHBFCDANK_ = builderForValue.build();
-        } else {
-          kHHHBFCDANKBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-       */
-      public Builder mergeKHHHBFCDANK(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
-        if (kHHHBFCDANKBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
-            kHHHBFCDANK_ != null &&
-            kHHHBFCDANK_ != emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance()) {
-            getKHHHBFCDANKBuilder().mergeFrom(value);
-          } else {
-            kHHHBFCDANK_ = value;
-          }
-        } else {
-          kHHHBFCDANKBuilder_.mergeFrom(value);
-        }
-        if (kHHHBFCDANK_ != null) {
-          bitField0_ |= 0x00000020;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-       */
-      public Builder clearKHHHBFCDANK() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        kHHHBFCDANK_ = null;
-        if (kHHHBFCDANKBuilder_ != null) {
-          kHHHBFCDANKBuilder_.dispose();
-          kHHHBFCDANKBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder getKHHHBFCDANKBuilder() {
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return internalGetKHHHBFCDANKFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getKHHHBFCDANKOrBuilder() {
-        if (kHHHBFCDANKBuilder_ != null) {
-          return kHHHBFCDANKBuilder_.getMessageOrBuilder();
-        } else {
-          return kHHHBFCDANK_ == null ?
-              emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : kHHHBFCDANK_;
-        }
-      }
-      /**
-       * <code>._BeyondCostumeSetInfo KHHHBFCDANK = 16;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> 
-          internalGetKHHHBFCDANKFieldBuilder() {
-        if (kHHHBFCDANKBuilder_ == null) {
-          kHHHBFCDANKBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder>(
-                  getKHHHBFCDANK(),
-                  getParentForChildren(),
-                  isClean());
-          kHHHBFCDANK_ = null;
-        }
-        return kHHHBFCDANKBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquip> equipList_ =
         java.util.Collections.emptyList();
       private void ensureEquipListIsMutable() {
-        if (!((bitField0_ & 0x00000040) != 0)) {
+        if (!((bitField0_ & 0x00000200) != 0)) {
           equipList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquip>(equipList_);
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000200;
          }
       }
 
@@ -2748,7 +2992,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       public Builder clearEquipList() {
         if (equipListBuilder_ == null) {
           equipList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000040);
+          bitField0_ = (bitField0_ & ~0x00000200);
           onChanged();
         } else {
           equipListBuilder_.clear();
@@ -2825,7 +3069,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
           equipListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquip, emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquip.Builder, emu.grasscutter.net.proto.ShowEquipOuterClass.ShowEquipOrBuilder>(
                   equipList_,
-                  ((bitField0_ & 0x00000040) != 0),
+                  ((bitField0_ & 0x00000200) != 0),
                   getParentForChildren(),
                   isClean());
           equipList_ = null;
@@ -2833,128 +3077,154 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return equipListBuilder_;
       }
 
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> skillLevelMap_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetSkillLevelMap() {
-        if (skillLevelMap_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              SkillLevelMapDefaultEntryHolder.defaultEntry);
-        }
-        return skillLevelMap_;
+      private emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo fetterInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder> fetterInfoBuilder_;
+      /**
+       * <code>.AvatarFetterInfo fetter_info = 11;</code>
+       * @return Whether the fetterInfo field is set.
+       */
+      public boolean hasFetterInfo() {
+        return ((bitField0_ & 0x00000400) != 0);
       }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableSkillLevelMap() {
-        if (skillLevelMap_ == null) {
-          skillLevelMap_ = com.google.protobuf.MapField.newMapField(
-              SkillLevelMapDefaultEntryHolder.defaultEntry);
+      /**
+       * <code>.AvatarFetterInfo fetter_info = 11;</code>
+       * @return The fetterInfo.
+       */
+      public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo getFetterInfo() {
+        if (fetterInfoBuilder_ == null) {
+          return fetterInfo_ == null ? emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance() : fetterInfo_;
+        } else {
+          return fetterInfoBuilder_.getMessage();
         }
-        if (!skillLevelMap_.isMutable()) {
-          skillLevelMap_ = skillLevelMap_.copy();
+      }
+      /**
+       * <code>.AvatarFetterInfo fetter_info = 11;</code>
+       */
+      public Builder setFetterInfo(emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo value) {
+        if (fetterInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          fetterInfo_ = value;
+        } else {
+          fetterInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000400;
         onChanged();
-        return skillLevelMap_;
-      }
-      public int getSkillLevelMapCount() {
-        return internalGetSkillLevelMap().getMap().size();
+        return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       * <code>.AvatarFetterInfo fetter_info = 11;</code>
        */
-      @java.lang.Override
-      public boolean containsSkillLevelMap(
-          int key) {
-
-        return internalGetSkillLevelMap().getMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getSkillLevelMapMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMap() {
-        return getSkillLevelMapMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMapMap() {
-        return internalGetSkillLevelMap().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-       */
-      @java.lang.Override
-      public int getSkillLevelMapOrDefault(
-          int key,
-          int defaultValue) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetSkillLevelMap().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-       */
-      @java.lang.Override
-      public int getSkillLevelMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetSkillLevelMap().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
+      public Builder setFetterInfo(
+          emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder builderForValue) {
+        if (fetterInfoBuilder_ == null) {
+          fetterInfo_ = builderForValue.build();
+        } else {
+          fetterInfoBuilder_.setMessage(builderForValue.build());
         }
-        return map.get(key);
-      }
-      public Builder clearSkillLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        internalGetMutableSkillLevelMap().getMutableMap()
-            .clear();
+        bitField0_ |= 0x00000400;
+        onChanged();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       * <code>.AvatarFetterInfo fetter_info = 11;</code>
        */
-      public Builder removeSkillLevelMap(
-          int key) {
-
-        internalGetMutableSkillLevelMap().getMutableMap()
-            .remove(key);
+      public Builder mergeFetterInfo(emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo value) {
+        if (fetterInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000400) != 0) &&
+            fetterInfo_ != null &&
+            fetterInfo_ != emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance()) {
+            getFetterInfoBuilder().mergeFrom(value);
+          } else {
+            fetterInfo_ = value;
+          }
+        } else {
+          fetterInfoBuilder_.mergeFrom(value);
+        }
+        if (fetterInfo_ != null) {
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
         return this;
       }
       /**
-       * Use alternate mutation accessors instead.
+       * <code>.AvatarFetterInfo fetter_info = 11;</code>
        */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableSkillLevelMap() {
-        bitField0_ |= 0x00000080;
-        return internalGetMutableSkillLevelMap().getMutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
-       */
-      public Builder putSkillLevelMap(
-          int key,
-          int value) {
-
-
-        internalGetMutableSkillLevelMap().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000080;
+      public Builder clearFetterInfo() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        fetterInfo_ = null;
+        if (fetterInfoBuilder_ != null) {
+          fetterInfoBuilder_.dispose();
+          fetterInfoBuilder_ = null;
+        }
+        onChanged();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 8;</code>
+       * <code>.AvatarFetterInfo fetter_info = 11;</code>
        */
-      public Builder putAllSkillLevelMap(
-          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableSkillLevelMap().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000080;
+      public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder getFetterInfoBuilder() {
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return internalGetFetterInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.AvatarFetterInfo fetter_info = 11;</code>
+       */
+      public emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder getFetterInfoOrBuilder() {
+        if (fetterInfoBuilder_ != null) {
+          return fetterInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return fetterInfo_ == null ?
+              emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance() : fetterInfo_;
+        }
+      }
+      /**
+       * <code>.AvatarFetterInfo fetter_info = 11;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder> 
+          internalGetFetterInfoFieldBuilder() {
+        if (fetterInfoBuilder_ == null) {
+          fetterInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfoOrBuilder>(
+                  getFetterInfo(),
+                  getParentForChildren(),
+                  isClean());
+          fetterInfo_ = null;
+        }
+        return fetterInfoBuilder_;
+      }
+
+      private int costumeId_ ;
+      /**
+       * <code>uint32 costume_id = 12;</code>
+       * @return The costumeId.
+       */
+      @java.lang.Override
+      public int getCostumeId() {
+        return costumeId_;
+      }
+      /**
+       * <code>uint32 costume_id = 12;</code>
+       * @param value The costumeId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCostumeId(int value) {
+
+        costumeId_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 costume_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostumeId() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        costumeId_ = 0;
+        onChanged();
         return this;
       }
 
@@ -2966,7 +3236,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
        * @return Whether the excelInfo field is set.
        */
       public boolean hasExcelInfo() {
-        return ((bitField0_ & 0x00000100) != 0);
+        return ((bitField0_ & 0x00001000) != 0);
       }
       /**
        * <code>.AvatarExcelInfo excel_info = 13;</code>
@@ -2989,7 +3259,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         } else {
           excelInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -3003,7 +3273,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         } else {
           excelInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -3012,7 +3282,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
        */
       public Builder mergeExcelInfo(emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo value) {
         if (excelInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000100) != 0) &&
+          if (((bitField0_ & 0x00001000) != 0) &&
             excelInfo_ != null &&
             excelInfo_ != emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo.getDefaultInstance()) {
             getExcelInfoBuilder().mergeFrom(value);
@@ -3023,7 +3293,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
           excelInfoBuilder_.mergeFrom(value);
         }
         if (excelInfo_ != null) {
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00001000;
           onChanged();
         }
         return this;
@@ -3032,7 +3302,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
        * <code>.AvatarExcelInfo excel_info = 13;</code>
        */
       public Builder clearExcelInfo() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00001000);
         excelInfo_ = null;
         if (excelInfoBuilder_ != null) {
           excelInfoBuilder_.dispose();
@@ -3045,7 +3315,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
        * <code>.AvatarExcelInfo excel_info = 13;</code>
        */
       public emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.AvatarExcelInfo.Builder getExcelInfoBuilder() {
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00001000;
         onChanged();
         return internalGetExcelInfoFieldBuilder().getBuilder();
       }
@@ -3077,340 +3347,6 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
         return excelInfoBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList inherentProudSkillList_ = emptyIntList();
-      private void ensureInherentProudSkillListIsMutable() {
-        if (!inherentProudSkillList_.isModifiable()) {
-          inherentProudSkillList_ = makeMutableCopy(inherentProudSkillList_);
-        }
-        bitField0_ |= 0x00000200;
-      }
-      /**
-       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-       * @return A list containing the inherentProudSkillList.
-       */
-      public java.util.List<java.lang.Integer>
-          getInherentProudSkillListList() {
-        inherentProudSkillList_.makeImmutable();
-        return inherentProudSkillList_;
-      }
-      /**
-       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-       * @return The count of inherentProudSkillList.
-       */
-      public int getInherentProudSkillListCount() {
-        return inherentProudSkillList_.size();
-      }
-      /**
-       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-       * @param index The index of the element to return.
-       * @return The inherentProudSkillList at the given index.
-       */
-      public int getInherentProudSkillList(int index) {
-        return inherentProudSkillList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-       * @param index The index to set the value at.
-       * @param value The inherentProudSkillList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInherentProudSkillList(
-          int index, int value) {
-
-        ensureInherentProudSkillListIsMutable();
-        inherentProudSkillList_.setInt(index, value);
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-       * @param value The inherentProudSkillList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addInherentProudSkillList(int value) {
-
-        ensureInherentProudSkillListIsMutable();
-        inherentProudSkillList_.addInt(value);
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-       * @param values The inherentProudSkillList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllInherentProudSkillList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureInherentProudSkillListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, inherentProudSkillList_);
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 inherent_proud_skill_list = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInherentProudSkillList() {
-        inherentProudSkillList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000200);
-        onChanged();
-        return this;
-      }
-
-      private static final class PropMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> {
-        @java.lang.Override
-        public emu.grasscutter.net.proto.PropValueOuterClass.PropValue build(emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder val) {
-          if (val instanceof emu.grasscutter.net.proto.PropValueOuterClass.PropValue) { return (emu.grasscutter.net.proto.PropValueOuterClass.PropValue) val; }
-          return ((emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder) val).build();
-        }
-
-        @java.lang.Override
-        public com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> defaultEntry() {
-          return PropMapDefaultEntryHolder.defaultEntry;
-        }
-      };
-      private static final PropMapConverter propMapConverter = new PropMapConverter();
-
-      private com.google.protobuf.MapFieldBuilder<
-          java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder, emu.grasscutter.net.proto.PropValueOuterClass.PropValue, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder> propMap_;
-      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder, emu.grasscutter.net.proto.PropValueOuterClass.PropValue, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder>
-          internalGetPropMap() {
-        if (propMap_ == null) {
-          return new com.google.protobuf.MapFieldBuilder<>(propMapConverter);
-        }
-        return propMap_;
-      }
-      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder, emu.grasscutter.net.proto.PropValueOuterClass.PropValue, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder>
-          internalGetMutablePropMap() {
-        if (propMap_ == null) {
-          propMap_ = new com.google.protobuf.MapFieldBuilder<>(propMapConverter);
-        }
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return propMap_;
-      }
-      public int getPropMapCount() {
-        return internalGetPropMap().ensureBuilderMap().size();
-      }
-      /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-       */
-      @java.lang.Override
-      public boolean containsPropMap(
-          int key) {
-
-        return internalGetPropMap().ensureBuilderMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getPropMapMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMap() {
-        return getPropMapMap();
-      }
-      /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropMapMap() {
-        return internalGetPropMap().getImmutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-       */
-      @java.lang.Override
-      public /* nullable */
-emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrDefault(
-          int key,
-          /* nullable */
-emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
-
-        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> map = internalGetMutablePropMap().ensureBuilderMap();
-        return map.containsKey(key) ? propMapConverter.build(map.get(key)) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> map = internalGetMutablePropMap().ensureBuilderMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return propMapConverter.build(map.get(key));
-      }
-      public Builder clearPropMap() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        internalGetMutablePropMap().clear();
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-       */
-      public Builder removePropMap(
-          int key) {
-
-        internalGetMutablePropMap().ensureBuilderMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue>
-          getMutablePropMap() {
-        bitField0_ |= 0x00000400;
-        return internalGetMutablePropMap().ensureMessageMap();
-      }
-      /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-       */
-      public Builder putPropMap(
-          int key,
-          emu.grasscutter.net.proto.PropValueOuterClass.PropValue value) {
-
-        java.util.Objects.requireNonNull(value, "map value");
-        internalGetMutablePropMap().ensureBuilderMap()
-            .put(key, value);
-        bitField0_ |= 0x00000400;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-       */
-      public Builder putAllPropMap(
-          java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> values) {
-        for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValue> e : values.entrySet()) {
-          java.util.Objects.requireNonNull(e.getKey());
-          java.util.Objects.requireNonNull(e.getValue());
-        }
-        internalGetMutablePropMap().ensureBuilderMap()
-            .putAll(values);
-        bitField0_ |= 0x00000400;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, .PropValue&gt; prop_map = 2;</code>
-       */
-      public emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder putPropMapBuilderIfAbsent(
-          int key) {
-        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> builderMap = internalGetMutablePropMap().ensureBuilderMap();
-        emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder entry = builderMap.get(key);
-        if (entry == null) {
-          entry = emu.grasscutter.net.proto.PropValueOuterClass.PropValue.newBuilder();
-          builderMap.put(key, entry);
-        }
-        if (entry instanceof emu.grasscutter.net.proto.PropValueOuterClass.PropValue) {
-          entry = ((emu.grasscutter.net.proto.PropValueOuterClass.PropValue) entry).toBuilder();
-          builderMap.put(key, entry);
-        }
-        return (emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder) entry;
-      }
-
-      private long lEEHFFLICIK_ ;
-      /**
-       * <code>uint64 LEEHFFLICIK = 15;</code>
-       * @return The lEEHFFLICIK.
-       */
-      @java.lang.Override
-      public long getLEEHFFLICIK() {
-        return lEEHFFLICIK_;
-      }
-      /**
-       * <code>uint64 LEEHFFLICIK = 15;</code>
-       * @param value The lEEHFFLICIK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLEEHFFLICIK(long value) {
-
-        lEEHFFLICIK_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 LEEHFFLICIK = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLEEHFFLICIK() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        lEEHFFLICIK_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int skillDepotId_ ;
-      /**
-       * <code>uint32 skill_depot_id = 5;</code>
-       * @return The skillDepotId.
-       */
-      @java.lang.Override
-      public int getSkillDepotId() {
-        return skillDepotId_;
-      }
-      /**
-       * <code>uint32 skill_depot_id = 5;</code>
-       * @param value The skillDepotId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSkillDepotId(int value) {
-
-        skillDepotId_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 skill_depot_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSkillDepotId() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        skillDepotId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int coreProudSkillLevel_ ;
-      /**
-       * <code>uint32 core_proud_skill_level = 6;</code>
-       * @return The coreProudSkillLevel.
-       */
-      @java.lang.Override
-      public int getCoreProudSkillLevel() {
-        return coreProudSkillLevel_;
-      }
-      /**
-       * <code>uint32 core_proud_skill_level = 6;</code>
-       * @param value The coreProudSkillLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCoreProudSkillLevel(int value) {
-
-        coreProudSkillLevel_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 core_proud_skill_level = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCoreProudSkillLevel() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        coreProudSkillLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int WeaponSkinId_ ;
       /**
        * <code>uint32 _weapon_skin_id = 14;</code>
@@ -3428,7 +3364,7 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       public Builder setWeaponSkinId(int value) {
 
         WeaponSkinId_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -3437,72 +3373,327 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
        * @return This builder for chaining.
        */
       public Builder clearWeaponSkinId() {
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         WeaponSkinId_ = 0;
         onChanged();
         return this;
       }
 
-      private int avatarId_ ;
+      private long oOOENDFCHJA_ ;
       /**
-       * <code>uint32 avatar_id = 1;</code>
-       * @return The avatarId.
+       * <code>uint64 OOOENDFCHJA = 15;</code>
+       * @return The oOOENDFCHJA.
        */
       @java.lang.Override
-      public int getAvatarId() {
-        return avatarId_;
+      public long getOOOENDFCHJA() {
+        return oOOENDFCHJA_;
       }
       /**
-       * <code>uint32 avatar_id = 1;</code>
-       * @param value The avatarId to set.
+       * <code>uint64 OOOENDFCHJA = 15;</code>
+       * @param value The oOOENDFCHJA to set.
        * @return This builder for chaining.
        */
-      public Builder setAvatarId(int value) {
+      public Builder setOOOENDFCHJA(long value) {
 
-        avatarId_ = value;
+        oOOENDFCHJA_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 OOOENDFCHJA = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOOOENDFCHJA() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        oOOENDFCHJA_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo lGIAIHDDGIF_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> lGIAIHDDGIFBuilder_;
+      /**
+       * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+       * @return Whether the lGIAIHDDGIF field is set.
+       */
+      public boolean hasLGIAIHDDGIF() {
+        return ((bitField0_ & 0x00008000) != 0);
+      }
+      /**
+       * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+       * @return The lGIAIHDDGIF.
+       */
+      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getLGIAIHDDGIF() {
+        if (lGIAIHDDGIFBuilder_ == null) {
+          return lGIAIHDDGIF_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : lGIAIHDDGIF_;
+        } else {
+          return lGIAIHDDGIFBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+       */
+      public Builder setLGIAIHDDGIF(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
+        if (lGIAIHDDGIFBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          lGIAIHDDGIF_ = value;
+        } else {
+          lGIAIHDDGIFBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 1;</code>
-       * @return This builder for chaining.
+       * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
        */
-      public Builder clearAvatarId() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        avatarId_ = 0;
+      public Builder setLGIAIHDDGIF(
+          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder builderForValue) {
+        if (lGIAIHDDGIFBuilder_ == null) {
+          lGIAIHDDGIF_ = builderForValue.build();
+        } else {
+          lGIAIHDDGIFBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
-
-      private int costumeId_ ;
       /**
-       * <code>uint32 costume_id = 12;</code>
-       * @return The costumeId.
+       * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
        */
-      @java.lang.Override
-      public int getCostumeId() {
-        return costumeId_;
+      public Builder mergeLGIAIHDDGIF(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
+        if (lGIAIHDDGIFBuilder_ == null) {
+          if (((bitField0_ & 0x00008000) != 0) &&
+            lGIAIHDDGIF_ != null &&
+            lGIAIHDDGIF_ != emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance()) {
+            getLGIAIHDDGIFBuilder().mergeFrom(value);
+          } else {
+            lGIAIHDDGIF_ = value;
+          }
+        } else {
+          lGIAIHDDGIFBuilder_.mergeFrom(value);
+        }
+        if (lGIAIHDDGIF_ != null) {
+          bitField0_ |= 0x00008000;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>uint32 costume_id = 12;</code>
-       * @param value The costumeId to set.
+       * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+       */
+      public Builder clearLGIAIHDDGIF() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        lGIAIHDDGIF_ = null;
+        if (lGIAIHDDGIFBuilder_ != null) {
+          lGIAIHDDGIFBuilder_.dispose();
+          lGIAIHDDGIFBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder getLGIAIHDDGIFBuilder() {
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return internalGetLGIAIHDDGIFFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getLGIAIHDDGIFOrBuilder() {
+        if (lGIAIHDDGIFBuilder_ != null) {
+          return lGIAIHDDGIFBuilder_.getMessageOrBuilder();
+        } else {
+          return lGIAIHDDGIF_ == null ?
+              emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance() : lGIAIHDDGIF_;
+        }
+      }
+      /**
+       * <code>._BeyondCostumeSetInfo LGIAIHDDGIF = 16;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> 
+          internalGetLGIAIHDDGIFFieldBuilder() {
+        if (lGIAIHDDGIFBuilder_ == null) {
+          lGIAIHDDGIFBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder>(
+                  getLGIAIHDDGIF(),
+                  getParentForChildren(),
+                  isClean());
+          lGIAIHDDGIF_ = null;
+        }
+        return lGIAIHDDGIFBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList SpecialProudSkillList_ = emptyIntList();
+      private void ensureSpecialProudSkillListIsMutable() {
+        if (!SpecialProudSkillList_.isModifiable()) {
+          SpecialProudSkillList_ = makeMutableCopy(SpecialProudSkillList_);
+        }
+        bitField0_ |= 0x00010000;
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+       * @return A list containing the specialProudSkillList.
+       */
+      public java.util.List<java.lang.Integer>
+          getSpecialProudSkillListList() {
+        SpecialProudSkillList_.makeImmutable();
+        return SpecialProudSkillList_;
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+       * @return The count of specialProudSkillList.
+       */
+      public int getSpecialProudSkillListCount() {
+        return SpecialProudSkillList_.size();
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+       * @param index The index of the element to return.
+       * @return The specialProudSkillList at the given index.
+       */
+      public int getSpecialProudSkillList(int index) {
+        return SpecialProudSkillList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+       * @param index The index to set the value at.
+       * @param value The specialProudSkillList to set.
        * @return This builder for chaining.
        */
-      public Builder setCostumeId(int value) {
+      public Builder setSpecialProudSkillList(
+          int index, int value) {
 
-        costumeId_ = value;
+        ensureSpecialProudSkillListIsMutable();
+        SpecialProudSkillList_.setInt(index, value);
         bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 costume_id = 12;</code>
+       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+       * @param value The specialProudSkillList to add.
        * @return This builder for chaining.
        */
-      public Builder clearCostumeId() {
+      public Builder addSpecialProudSkillList(int value) {
+
+        ensureSpecialProudSkillListIsMutable();
+        SpecialProudSkillList_.addInt(value);
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+       * @param values The specialProudSkillList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllSpecialProudSkillList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureSpecialProudSkillListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, SpecialProudSkillList_);
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSpecialProudSkillList() {
+        SpecialProudSkillList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00010000);
-        costumeId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList aBIGPHPOFOI_ = emptyIntList();
+      private void ensureABIGPHPOFOIIsMutable() {
+        if (!aBIGPHPOFOI_.isModifiable()) {
+          aBIGPHPOFOI_ = makeMutableCopy(aBIGPHPOFOI_);
+        }
+        bitField0_ |= 0x00020000;
+      }
+      /**
+       * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+       * @return A list containing the aBIGPHPOFOI.
+       */
+      public java.util.List<java.lang.Integer>
+          getABIGPHPOFOIList() {
+        aBIGPHPOFOI_.makeImmutable();
+        return aBIGPHPOFOI_;
+      }
+      /**
+       * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+       * @return The count of aBIGPHPOFOI.
+       */
+      public int getABIGPHPOFOICount() {
+        return aBIGPHPOFOI_.size();
+      }
+      /**
+       * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+       * @param index The index of the element to return.
+       * @return The aBIGPHPOFOI at the given index.
+       */
+      public int getABIGPHPOFOI(int index) {
+        return aBIGPHPOFOI_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+       * @param index The index to set the value at.
+       * @param value The aBIGPHPOFOI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setABIGPHPOFOI(
+          int index, int value) {
+
+        ensureABIGPHPOFOIIsMutable();
+        aBIGPHPOFOI_.setInt(index, value);
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+       * @param value The aBIGPHPOFOI to add.
+       * @return This builder for chaining.
+       */
+      public Builder addABIGPHPOFOI(int value) {
+
+        ensureABIGPHPOFOIIsMutable();
+        aBIGPHPOFOI_.addInt(value);
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+       * @param values The aBIGPHPOFOI to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllABIGPHPOFOI(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureABIGPHPOFOIIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, aBIGPHPOFOI_);
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 ABIGPHPOFOI = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearABIGPHPOFOI() {
+        aBIGPHPOFOI_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;
       }
@@ -3564,25 +3755,25 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_ShowAvatarInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_ShowAvatarInfo_PropMapEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_ShowAvatarInfo_PropMapEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_ShowAvatarInfo_FightPropMapEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_ShowAvatarInfo_FightPropMapEntry_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_ShowAvatarInfo_SkillLevelMapEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_ShowAvatarInfo_SkillLevelMapEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_ShowAvatarInfo_PropMapEntry_descriptor;
+    internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_ShowAvatarInfo_PropMapEntry_fieldAccessorTable;
+      internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -3595,30 +3786,31 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       "\n\024ShowAvatarInfo.proto\032\025AvatarExcelInfo." +
       "proto\032\026AvatarFetterInfo.proto\032\017PropValue" +
       ".proto\032\017ShowEquip.proto\032\033_BeyondCostumeS" +
-      "etInfo.proto\"\370\006\n\016ShowAvatarInfo\022\026\n\016talen" +
-      "t_id_list\030\003 \003(\r\022!\n\031_special_proud_skill_" +
-      "list\030\021 \003(\r\022&\n\013fetter_info\030\013 \001(\0132\021.Avatar" +
-      "FetterInfo\0229\n\016fight_prop_map\030\004 \003(\0132!.Sho" +
-      "wAvatarInfo.FightPropMapEntry\022Q\n\033proud_s" +
-      "kill_extra_level_map\030\t \003(\0132,.ShowAvatarI" +
-      "nfo.ProudSkillExtraLevelMapEntry\022+\n\013KHHH" +
-      "BFCDANK\030\020 \001(\0132\026._BeyondCostumeSetInfo\022\036\n" +
-      "\nequip_list\030\n \003(\0132\n.ShowEquip\022;\n\017skill_l" +
-      "evel_map\030\010 \003(\0132\".ShowAvatarInfo.SkillLev" +
-      "elMapEntry\022$\n\nexcel_info\030\r \001(\0132\020.AvatarE" +
-      "xcelInfo\022!\n\031inherent_proud_skill_list\030\007 " +
-      "\003(\r\022.\n\010prop_map\030\002 \003(\0132\034.ShowAvatarInfo.P" +
-      "ropMapEntry\022\023\n\013LEEHFFLICIK\030\017 \001(\004\022\026\n\016skil" +
-      "l_depot_id\030\005 \001(\r\022\036\n\026core_proud_skill_lev" +
-      "el\030\006 \001(\r\022\027\n\017_weapon_skin_id\030\016 \001(\r\022\021\n\tava" +
-      "tar_id\030\001 \001(\r\022\022\n\ncostume_id\030\014 \001(\r\0323\n\021Figh" +
-      "tPropMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(" +
-      "\002:\0028\001\032>\n\034ProudSkillExtraLevelMapEntry\022\013\n" +
-      "\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0324\n\022SkillLe" +
-      "velMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:" +
-      "\0028\001\032:\n\014PropMapEntry\022\013\n\003key\030\001 \001(\r\022\031\n\005valu" +
-      "e\030\002 \001(\0132\n.PropValue:\0028\001B\033\n\031emu.grasscutt" +
-      "er.net.protob\006proto3"
+      "etInfo.proto\"\215\007\n\016ShowAvatarInfo\022\021\n\tavata" +
+      "r_id\030\001 \001(\r\022.\n\010prop_map\030\002 \003(\0132\034.ShowAvata" +
+      "rInfo.PropMapEntry\022\026\n\016talent_id_list\030\003 \003" +
+      "(\r\0229\n\016fight_prop_map\030\004 \003(\0132!.ShowAvatarI" +
+      "nfo.FightPropMapEntry\022\026\n\016skill_depot_id\030" +
+      "\005 \001(\r\022\036\n\026core_proud_skill_level\030\006 \001(\r\022!\n" +
+      "\031inherent_proud_skill_list\030\007 \003(\r\022;\n\017skil" +
+      "l_level_map\030\010 \003(\0132\".ShowAvatarInfo.Skill" +
+      "LevelMapEntry\022Q\n\033proud_skill_extra_level" +
+      "_map\030\t \003(\0132,.ShowAvatarInfo.ProudSkillEx" +
+      "traLevelMapEntry\022\036\n\nequip_list\030\n \003(\0132\n.S" +
+      "howEquip\022&\n\013fetter_info\030\013 \001(\0132\021.AvatarFe" +
+      "tterInfo\022\022\n\ncostume_id\030\014 \001(\r\022$\n\nexcel_in" +
+      "fo\030\r \001(\0132\020.AvatarExcelInfo\022\027\n\017_weapon_sk" +
+      "in_id\030\016 \001(\r\022\023\n\013OOOENDFCHJA\030\017 \001(\004\022+\n\013LGIA" +
+      "IHDDGIF\030\020 \001(\0132\026._BeyondCostumeSetInfo\022!\n" +
+      "\031_special_proud_skill_list\030\021 \003(\r\022\023\n\013ABIG" +
+      "PHPOFOI\030\022 \003(\r\032:\n\014PropMapEntry\022\013\n\003key\030\001 \001" +
+      "(\r\022\031\n\005value\030\002 \001(\0132\n.PropValue:\0028\001\0323\n\021Fig" +
+      "htPropMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001" +
+      "(\002:\0028\001\0324\n\022SkillLevelMapEntry\022\013\n\003key\030\001 \001(" +
+      "\r\022\r\n\005value\030\002 \001(\r:\0028\001\032>\n\034ProudSkillExtraL" +
+      "evelMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r" +
+      ":\0028\001B\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3634,18 +3826,18 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
     internal_static_ShowAvatarInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ShowAvatarInfo_descriptor,
-        new java.lang.String[] { "TalentIdList", "SpecialProudSkillList", "FetterInfo", "FightPropMap", "ProudSkillExtraLevelMap", "KHHHBFCDANK", "EquipList", "SkillLevelMap", "ExcelInfo", "InherentProudSkillList", "PropMap", "LEEHFFLICIK", "SkillDepotId", "CoreProudSkillLevel", "WeaponSkinId", "AvatarId", "CostumeId", });
-    internal_static_ShowAvatarInfo_FightPropMapEntry_descriptor =
+        new java.lang.String[] { "AvatarId", "PropMap", "TalentIdList", "FightPropMap", "SkillDepotId", "CoreProudSkillLevel", "InherentProudSkillList", "SkillLevelMap", "ProudSkillExtraLevelMap", "EquipList", "FetterInfo", "CostumeId", "ExcelInfo", "WeaponSkinId", "OOOENDFCHJA", "LGIAIHDDGIF", "SpecialProudSkillList", "ABIGPHPOFOI", });
+    internal_static_ShowAvatarInfo_PropMapEntry_descriptor =
       internal_static_ShowAvatarInfo_descriptor.getNestedType(0);
+    internal_static_ShowAvatarInfo_PropMapEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_ShowAvatarInfo_PropMapEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_ShowAvatarInfo_FightPropMapEntry_descriptor =
+      internal_static_ShowAvatarInfo_descriptor.getNestedType(1);
     internal_static_ShowAvatarInfo_FightPropMapEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ShowAvatarInfo_FightPropMapEntry_descriptor,
-        new java.lang.String[] { "Key", "Value", });
-    internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_descriptor =
-      internal_static_ShowAvatarInfo_descriptor.getNestedType(1);
-    internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     internal_static_ShowAvatarInfo_SkillLevelMapEntry_descriptor =
       internal_static_ShowAvatarInfo_descriptor.getNestedType(2);
@@ -3653,11 +3845,11 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ShowAvatarInfo_SkillLevelMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
-    internal_static_ShowAvatarInfo_PropMapEntry_descriptor =
+    internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_descriptor =
       internal_static_ShowAvatarInfo_descriptor.getNestedType(3);
-    internal_static_ShowAvatarInfo_PropMapEntry_fieldAccessorTable = new
+    internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_ShowAvatarInfo_PropMapEntry_descriptor,
+        internal_static_ShowAvatarInfo_ProudSkillExtraLevelMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AvatarExcelInfoOuterClass.getDescriptor();

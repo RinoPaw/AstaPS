@@ -31,32 +31,36 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.WidgetSlotData slot = 8;</code>
+     * <code>.WidgetSlotData slot = 4;</code>
      * @return Whether the slot field is set.
      */
     boolean hasSlot();
     /**
-     * <code>.WidgetSlotData slot = 8;</code>
+     * <code>.WidgetSlotData slot = 4;</code>
      * @return The slot.
      */
     emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData getSlot();
     /**
-     * <code>.WidgetSlotData slot = 8;</code>
+     * <code>.WidgetSlotData slot = 4;</code>
      */
     emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder getSlotOrBuilder();
 
     /**
-     * <code>.WidgetSlotOp op = 3;</code>
+     * <code>.WidgetSlotOp op = 9;</code>
      * @return The enum numeric value on the wire for op.
      */
     int getOpValue();
     /**
-     * <code>.WidgetSlotOp op = 3;</code>
+     * <code>.WidgetSlotOp op = 9;</code>
      * @return The op.
      */
     emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp getOp();
   }
   /**
+   * <pre>
+   * CmdId: 4959
+   * </pre>
+   *
    * Protobuf type {@code WidgetSlotChangeNotify}
    */
   public static final class WidgetSlotChangeNotify extends
@@ -100,10 +104,10 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int SLOT_FIELD_NUMBER = 8;
+    public static final int SLOT_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData slot_;
     /**
-     * <code>.WidgetSlotData slot = 8;</code>
+     * <code>.WidgetSlotData slot = 4;</code>
      * @return Whether the slot field is set.
      */
     @java.lang.Override
@@ -111,7 +115,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.WidgetSlotData slot = 8;</code>
+     * <code>.WidgetSlotData slot = 4;</code>
      * @return The slot.
      */
     @java.lang.Override
@@ -119,24 +123,24 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
       return slot_ == null ? emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.getDefaultInstance() : slot_;
     }
     /**
-     * <code>.WidgetSlotData slot = 8;</code>
+     * <code>.WidgetSlotData slot = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder getSlotOrBuilder() {
       return slot_ == null ? emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.getDefaultInstance() : slot_;
     }
 
-    public static final int OP_FIELD_NUMBER = 3;
+    public static final int OP_FIELD_NUMBER = 9;
     private int op_ = 0;
     /**
-     * <code>.WidgetSlotOp op = 3;</code>
+     * <code>.WidgetSlotOp op = 9;</code>
      * @return The enum numeric value on the wire for op.
      */
     @java.lang.Override public int getOpValue() {
       return op_;
     }
     /**
-     * <code>.WidgetSlotOp op = 3;</code>
+     * <code>.WidgetSlotOp op = 9;</code>
      * @return The op.
      */
     @java.lang.Override public emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp getOp() {
@@ -158,23 +162,23 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
-        output.writeEnum(3, op_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(8, getSlot());
+        output.writeMessage(4, getSlot());
+      }
+      if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
+        output.writeEnum(9, op_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, op_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getSlot());
+          .computeMessageSize(4, getSlot());
+      }
+      if (op_ != emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.WidgetSlotOp_ATTACH.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, op_);
       }
       return size;
     }
@@ -321,6 +325,10 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4959
+     * </pre>
+     *
      * Protobuf type {@code WidgetSlotChangeNotify}
      */
     public static final class Builder extends
@@ -454,18 +462,18 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 24: {
-                op_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 66: {
+              case 34: {
                 input.readMessage(
                     internalGetSlotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
+              } // case 34
+              case 72: {
+                op_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,14 +495,14 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder> slotBuilder_;
       /**
-       * <code>.WidgetSlotData slot = 8;</code>
+       * <code>.WidgetSlotData slot = 4;</code>
        * @return Whether the slot field is set.
        */
       public boolean hasSlot() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.WidgetSlotData slot = 8;</code>
+       * <code>.WidgetSlotData slot = 4;</code>
        * @return The slot.
        */
       public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData getSlot() {
@@ -505,7 +513,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.WidgetSlotData slot = 8;</code>
+       * <code>.WidgetSlotData slot = 4;</code>
        */
       public Builder setSlot(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData value) {
         if (slotBuilder_ == null) {
@@ -519,7 +527,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetSlotData slot = 8;</code>
+       * <code>.WidgetSlotData slot = 4;</code>
        */
       public Builder setSlot(
           emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder builderForValue) {
@@ -533,7 +541,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetSlotData slot = 8;</code>
+       * <code>.WidgetSlotData slot = 4;</code>
        */
       public Builder mergeSlot(emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData value) {
         if (slotBuilder_ == null) {
@@ -554,7 +562,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetSlotData slot = 8;</code>
+       * <code>.WidgetSlotData slot = 4;</code>
        */
       public Builder clearSlot() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -567,7 +575,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetSlotData slot = 8;</code>
+       * <code>.WidgetSlotData slot = 4;</code>
        */
       public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder getSlotBuilder() {
         bitField0_ |= 0x00000001;
@@ -575,7 +583,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         return internalGetSlotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.WidgetSlotData slot = 8;</code>
+       * <code>.WidgetSlotData slot = 4;</code>
        */
       public emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder getSlotOrBuilder() {
         if (slotBuilder_ != null) {
@@ -586,7 +594,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.WidgetSlotData slot = 8;</code>
+       * <code>.WidgetSlotData slot = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder> 
@@ -604,14 +612,14 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
 
       private int op_ = 0;
       /**
-       * <code>.WidgetSlotOp op = 3;</code>
+       * <code>.WidgetSlotOp op = 9;</code>
        * @return The enum numeric value on the wire for op.
        */
       @java.lang.Override public int getOpValue() {
         return op_;
       }
       /**
-       * <code>.WidgetSlotOp op = 3;</code>
+       * <code>.WidgetSlotOp op = 9;</code>
        * @param value The enum numeric value on the wire for op to set.
        * @return This builder for chaining.
        */
@@ -622,7 +630,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetSlotOp op = 3;</code>
+       * <code>.WidgetSlotOp op = 9;</code>
        * @return The op.
        */
       @java.lang.Override
@@ -631,7 +639,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         return result == null ? emu.grasscutter.net.proto.WidgetSlotOpOuterClass.WidgetSlotOp.UNRECOGNIZED : result;
       }
       /**
-       * <code>.WidgetSlotOp op = 3;</code>
+       * <code>.WidgetSlotOp op = 9;</code>
        * @param value The op to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -644,7 +652,7 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetSlotOp op = 3;</code>
+       * <code>.WidgetSlotOp op = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearOp() {
@@ -721,8 +729,8 @@ public final class WidgetSlotChangeNotifyOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034WidgetSlotChangeNotify.proto\032\024WidgetSl" +
       "otData.proto\032\022WidgetSlotOp.proto\"R\n\026Widg" +
-      "etSlotChangeNotify\022\035\n\004slot\030\010 \001(\0132\017.Widge" +
-      "tSlotData\022\031\n\002op\030\003 \001(\0162\r.WidgetSlotOpB\033\n\031" +
+      "etSlotChangeNotify\022\035\n\004slot\030\004 \001(\0132\017.Widge" +
+      "tSlotData\022\031\n\002op\030\t \001(\0162\r.WidgetSlotOpB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

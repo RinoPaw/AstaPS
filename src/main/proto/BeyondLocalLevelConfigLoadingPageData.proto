@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalLevelConfigLoadingPageData {
+  bool PDHJEGLGCJL = 1;
+  string loading_page_title = 2;
+  string loading_page_desc = 3;
+  string loading_image_bytes = 4;
+}

@@ -31,36 +31,40 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HomeResource fetter_exp = 2;</code>
+     * <code>.HomeResource fetter_exp = 1;</code>
      * @return Whether the fetterExp field is set.
      */
     boolean hasFetterExp();
     /**
-     * <code>.HomeResource fetter_exp = 2;</code>
+     * <code>.HomeResource fetter_exp = 1;</code>
      * @return The fetterExp.
      */
     emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource getFetterExp();
     /**
-     * <code>.HomeResource fetter_exp = 2;</code>
+     * <code>.HomeResource fetter_exp = 1;</code>
      */
     emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder getFetterExpOrBuilder();
 
     /**
-     * <code>.HomeResource home_coin = 6;</code>
+     * <code>.HomeResource home_coin = 11;</code>
      * @return Whether the homeCoin field is set.
      */
     boolean hasHomeCoin();
     /**
-     * <code>.HomeResource home_coin = 6;</code>
+     * <code>.HomeResource home_coin = 11;</code>
      * @return The homeCoin.
      */
     emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource getHomeCoin();
     /**
-     * <code>.HomeResource home_coin = 6;</code>
+     * <code>.HomeResource home_coin = 11;</code>
      */
     emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder getHomeCoinOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 21500
+   * </pre>
+   *
    * Protobuf type {@code HomeResourceNotify}
    */
   public static final class HomeResourceNotify extends
@@ -103,10 +107,10 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int FETTER_EXP_FIELD_NUMBER = 2;
+    public static final int FETTER_EXP_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource fetterExp_;
     /**
-     * <code>.HomeResource fetter_exp = 2;</code>
+     * <code>.HomeResource fetter_exp = 1;</code>
      * @return Whether the fetterExp field is set.
      */
     @java.lang.Override
@@ -114,7 +118,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HomeResource fetter_exp = 2;</code>
+     * <code>.HomeResource fetter_exp = 1;</code>
      * @return The fetterExp.
      */
     @java.lang.Override
@@ -122,17 +126,17 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
       return fetterExp_ == null ? emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.getDefaultInstance() : fetterExp_;
     }
     /**
-     * <code>.HomeResource fetter_exp = 2;</code>
+     * <code>.HomeResource fetter_exp = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder getFetterExpOrBuilder() {
       return fetterExp_ == null ? emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.getDefaultInstance() : fetterExp_;
     }
 
-    public static final int HOME_COIN_FIELD_NUMBER = 6;
+    public static final int HOME_COIN_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource homeCoin_;
     /**
-     * <code>.HomeResource home_coin = 6;</code>
+     * <code>.HomeResource home_coin = 11;</code>
      * @return Whether the homeCoin field is set.
      */
     @java.lang.Override
@@ -140,7 +144,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.HomeResource home_coin = 6;</code>
+     * <code>.HomeResource home_coin = 11;</code>
      * @return The homeCoin.
      */
     @java.lang.Override
@@ -148,7 +152,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
       return homeCoin_ == null ? emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.getDefaultInstance() : homeCoin_;
     }
     /**
-     * <code>.HomeResource home_coin = 6;</code>
+     * <code>.HomeResource home_coin = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder getHomeCoinOrBuilder() {
@@ -170,10 +174,10 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getFetterExp());
+        output.writeMessage(1, getFetterExp());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(6, getHomeCoin());
+        output.writeMessage(11, getHomeCoin());
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,11 +185,11 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getFetterExp());
+          .computeMessageSize(1, getFetterExp());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getHomeCoin());
+          .computeMessageSize(11, getHomeCoin());
       }
       return size;
     }
@@ -338,6 +342,10 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21500
+     * </pre>
+     *
      * Protobuf type {@code HomeResourceNotify}
      */
     public static final class Builder extends
@@ -479,20 +487,20 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 10: {
                 input.readMessage(
                     internalGetFetterExpFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
-              case 50: {
+              } // case 10
+              case 90: {
                 input.readMessage(
                     internalGetHomeCoinFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 50
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -514,14 +522,14 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder> fetterExpBuilder_;
       /**
-       * <code>.HomeResource fetter_exp = 2;</code>
+       * <code>.HomeResource fetter_exp = 1;</code>
        * @return Whether the fetterExp field is set.
        */
       public boolean hasFetterExp() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HomeResource fetter_exp = 2;</code>
+       * <code>.HomeResource fetter_exp = 1;</code>
        * @return The fetterExp.
        */
       public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource getFetterExp() {
@@ -532,7 +540,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.HomeResource fetter_exp = 2;</code>
+       * <code>.HomeResource fetter_exp = 1;</code>
        */
       public Builder setFetterExp(emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource value) {
         if (fetterExpBuilder_ == null) {
@@ -546,7 +554,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.HomeResource fetter_exp = 2;</code>
+       * <code>.HomeResource fetter_exp = 1;</code>
        */
       public Builder setFetterExp(
           emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder builderForValue) {
@@ -560,7 +568,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.HomeResource fetter_exp = 2;</code>
+       * <code>.HomeResource fetter_exp = 1;</code>
        */
       public Builder mergeFetterExp(emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource value) {
         if (fetterExpBuilder_ == null) {
@@ -581,7 +589,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.HomeResource fetter_exp = 2;</code>
+       * <code>.HomeResource fetter_exp = 1;</code>
        */
       public Builder clearFetterExp() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -594,7 +602,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.HomeResource fetter_exp = 2;</code>
+       * <code>.HomeResource fetter_exp = 1;</code>
        */
       public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder getFetterExpBuilder() {
         bitField0_ |= 0x00000001;
@@ -602,7 +610,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return internalGetFetterExpFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeResource fetter_exp = 2;</code>
+       * <code>.HomeResource fetter_exp = 1;</code>
        */
       public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder getFetterExpOrBuilder() {
         if (fetterExpBuilder_ != null) {
@@ -613,7 +621,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.HomeResource fetter_exp = 2;</code>
+       * <code>.HomeResource fetter_exp = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder> 
@@ -633,14 +641,14 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder> homeCoinBuilder_;
       /**
-       * <code>.HomeResource home_coin = 6;</code>
+       * <code>.HomeResource home_coin = 11;</code>
        * @return Whether the homeCoin field is set.
        */
       public boolean hasHomeCoin() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.HomeResource home_coin = 6;</code>
+       * <code>.HomeResource home_coin = 11;</code>
        * @return The homeCoin.
        */
       public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource getHomeCoin() {
@@ -651,7 +659,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.HomeResource home_coin = 6;</code>
+       * <code>.HomeResource home_coin = 11;</code>
        */
       public Builder setHomeCoin(emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource value) {
         if (homeCoinBuilder_ == null) {
@@ -665,7 +673,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.HomeResource home_coin = 6;</code>
+       * <code>.HomeResource home_coin = 11;</code>
        */
       public Builder setHomeCoin(
           emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder builderForValue) {
@@ -679,7 +687,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.HomeResource home_coin = 6;</code>
+       * <code>.HomeResource home_coin = 11;</code>
        */
       public Builder mergeHomeCoin(emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource value) {
         if (homeCoinBuilder_ == null) {
@@ -700,7 +708,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.HomeResource home_coin = 6;</code>
+       * <code>.HomeResource home_coin = 11;</code>
        */
       public Builder clearHomeCoin() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -713,7 +721,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.HomeResource home_coin = 6;</code>
+       * <code>.HomeResource home_coin = 11;</code>
        */
       public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder getHomeCoinBuilder() {
         bitField0_ |= 0x00000002;
@@ -721,7 +729,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         return internalGetHomeCoinFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeResource home_coin = 6;</code>
+       * <code>.HomeResource home_coin = 11;</code>
        */
       public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder getHomeCoinOrBuilder() {
         if (homeCoinBuilder_ != null) {
@@ -732,7 +740,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.HomeResource home_coin = 6;</code>
+       * <code>.HomeResource home_coin = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder> 
@@ -815,7 +823,7 @@ public final class HomeResourceNotifyOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030HomeResourceNotify.proto\032\022HomeResource" +
       ".proto\"Y\n\022HomeResourceNotify\022!\n\nfetter_e" +
-      "xp\030\002 \001(\0132\r.HomeResource\022 \n\thome_coin\030\006 \001" +
+      "xp\030\001 \001(\0132\r.HomeResource\022 \n\thome_coin\030\013 \001" +
       "(\0132\r.HomeResourceB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };

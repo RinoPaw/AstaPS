@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 4421
+message _ThemeParkSimBuffChangeNotify {
+  uint32 buff_id = 2;
+  repeated uint32 param_list = 7;
+}

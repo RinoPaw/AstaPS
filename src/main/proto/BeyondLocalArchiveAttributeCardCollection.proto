@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalArchiveAttributeCardCollection {
+  repeated string EFNINDELMLL = 1;
+  repeated bool PJLFDJKFGBF = 2;
+}

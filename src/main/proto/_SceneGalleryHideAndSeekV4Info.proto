@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_SceneGalleryHideAndSeekV4InfoOuterClass";
+
+import "GPCAEAEKLPB.proto";
+import "NKKKBPIDNOL.proto";
+
+message _SceneGalleryHideAndSeekV4Info {
+  repeated uint32 NCCGMMAKOJB = 2;
+  repeated GPCAEAEKLPB DGIEHJFJAPP = 5;
+  repeated uint32 PHPKAIHHGMK = 8;
+  repeated NKKKBPIDNOL GOBNDKNHIKF = 13;
+}

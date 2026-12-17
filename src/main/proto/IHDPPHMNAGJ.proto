@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActionPointsNoCostInfo.proto";
+import "_RevenueBonusInfo.proto";
+
+message IHDPPHMNAGJ {
+  uint32 buff_id = 11;
+  bool FNKJJPCDGBN = 12;
+  oneof detail {
+    _RevenueBonusInfo revenue_bonus_info = 919;
+    _ActionPointsNoCostInfo action_points_no_cost_info = 2027;
+  }
+}

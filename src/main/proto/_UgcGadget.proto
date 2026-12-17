@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcChestGadget.proto";
+import "_UgcEntityBasicInfo.proto";
+import "_UgcShopGadget.proto";
+
+message _UgcGadget {
+  bool _is_default_hide = 8;
+  _UgcEntityBasicInfo basic_info = 10;
+  uint32 _default_gadget_state_id = 13;
+  oneof detail {
+    _UgcShopGadget shop_info = 6;
+    _UgcChestGadget chest_info = 14;
+  }
+}

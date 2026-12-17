@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message FIEHCAPFKFI {
-  uint32 npc_id = 10;
-}

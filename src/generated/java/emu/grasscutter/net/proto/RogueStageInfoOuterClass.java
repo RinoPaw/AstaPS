@@ -31,6 +31,48 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
+     * <code>uint32 KGENGMAPJPA = 3;</code>
+     * @return The kGENGMAPJPA.
+     */
+    int getKGENGMAPJPA();
+
+    /**
+     * <code>uint32 FEKIHFDFGLH = 4;</code>
+     * @return The fEKIHFDFGLH.
+     */
+    int getFEKIHFDFGLH();
+
+    /**
+     * <code>bool MGOKKFFJLJA = 5;</code>
+     * @return The mGOKKFFJLJA.
+     */
+    boolean getMGOKKFFJLJA();
+
+    /**
+     * <code>bool is_passed = 6;</code>
+     * @return The isPassed.
+     */
+    boolean getIsPassed();
+
+    /**
+     * <code>bool is_taken_reward = 7;</code>
+     * @return The isTakenReward.
+     */
+    boolean getIsTakenReward();
+
+    /**
      * <code>.RogueShowAvatarTeamInfo avatar_team = 10;</code>
      * @return Whether the avatarTeam field is set.
      */
@@ -44,6 +86,18 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
      * <code>.RogueShowAvatarTeamInfo avatar_team = 10;</code>
      */
     emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfoOrBuilder getAvatarTeamOrBuilder();
+
+    /**
+     * <code>uint32 cur_level = 11;</code>
+     * @return The curLevel.
+     */
+    int getCurLevel();
+
+    /**
+     * <code>uint32 LDMJIHEIGIH = 12;</code>
+     * @return The lDMJIHEIGIH.
+     */
+    int getLDMJIHEIGIH();
 
     /**
      * <code>repeated .RoguelikeRuneRecord rune_record_list = 13;</code>
@@ -70,82 +124,28 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
         int index);
 
     /**
-     * <code>bool DHLBAPDOFMF = 20000;</code>
-     * @return The dHLBAPDOFMF.
+     * <code>bool DOLAAECKFML = 14;</code>
+     * @return The dOLAAECKFML.
      */
-    boolean getDHLBAPDOFMF();
+    boolean getDOLAAECKFML();
 
     /**
-     * <code>bool KAJLCAPNCFA = 5;</code>
-     * @return The kAJLCAPNCFA.
+     * <code>uint32 IDGENIMOLIA = 15;</code>
+     * @return The iDGENIMOLIA.
      */
-    boolean getKAJLCAPNCFA();
+    int getIDGENIMOLIA();
 
     /**
-     * <code>bool is_passed = 6;</code>
-     * @return The isPassed.
+     * <code>uint32 DKONFJMCCFO = 16;</code>
+     * @return The dKONFJMCCFO.
      */
-    boolean getIsPassed();
+    int getDKONFJMCCFO();
 
     /**
-     * <code>uint32 KKJFEBAPLHL = 20002;</code>
-     * @return The kKJFEBAPLHL.
+     * <code>uint32 GFAEFAHNKAD = 17;</code>
+     * @return The gFAEFAHNKAD.
      */
-    int getKKJFEBAPLHL();
-
-    /**
-     * <code>uint32 revise_monster_level = 20003;</code>
-     * @return The reviseMonsterLevel.
-     */
-    int getReviseMonsterLevel();
-
-    /**
-     * <code>uint32 JEEEJLIDCCN = 20004;</code>
-     * @return The jEEEJLIDCCN.
-     */
-    int getJEEEJLIDCCN();
-
-    /**
-     * <code>uint32 cur_level = 11;</code>
-     * @return The curLevel.
-     */
-    int getCurLevel();
-
-    /**
-     * <code>bool is_taken_reward = 7;</code>
-     * @return The isTakenReward.
-     */
-    boolean getIsTakenReward();
-
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
-
-    /**
-     * <code>uint32 LNLCFJGNECG = 20005;</code>
-     * @return The lNLCFJGNECG.
-     */
-    int getLNLCFJGNECG();
-
-    /**
-     * <code>uint32 CPDHCBHKOEC = 20006;</code>
-     * @return The cPDHCBHKOEC.
-     */
-    int getCPDHCBHKOEC();
-
-    /**
-     * <code>uint32 JKCCEMMPJIO = 20007;</code>
-     * @return The jKCCEMMPJIO.
-     */
-    int getJKCCEMMPJIO();
+    int getGFAEFAHNKAD();
   }
   /**
    * Protobuf type {@code RogueStageInfo}
@@ -191,6 +191,83 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
     }
 
     private int bitField0_;
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
+    public static final int KGENGMAPJPA_FIELD_NUMBER = 3;
+    private int kGENGMAPJPA_ = 0;
+    /**
+     * <code>uint32 KGENGMAPJPA = 3;</code>
+     * @return The kGENGMAPJPA.
+     */
+    @java.lang.Override
+    public int getKGENGMAPJPA() {
+      return kGENGMAPJPA_;
+    }
+
+    public static final int FEKIHFDFGLH_FIELD_NUMBER = 4;
+    private int fEKIHFDFGLH_ = 0;
+    /**
+     * <code>uint32 FEKIHFDFGLH = 4;</code>
+     * @return The fEKIHFDFGLH.
+     */
+    @java.lang.Override
+    public int getFEKIHFDFGLH() {
+      return fEKIHFDFGLH_;
+    }
+
+    public static final int MGOKKFFJLJA_FIELD_NUMBER = 5;
+    private boolean mGOKKFFJLJA_ = false;
+    /**
+     * <code>bool MGOKKFFJLJA = 5;</code>
+     * @return The mGOKKFFJLJA.
+     */
+    @java.lang.Override
+    public boolean getMGOKKFFJLJA() {
+      return mGOKKFFJLJA_;
+    }
+
+    public static final int IS_PASSED_FIELD_NUMBER = 6;
+    private boolean isPassed_ = false;
+    /**
+     * <code>bool is_passed = 6;</code>
+     * @return The isPassed.
+     */
+    @java.lang.Override
+    public boolean getIsPassed() {
+      return isPassed_;
+    }
+
+    public static final int IS_TAKEN_REWARD_FIELD_NUMBER = 7;
+    private boolean isTakenReward_ = false;
+    /**
+     * <code>bool is_taken_reward = 7;</code>
+     * @return The isTakenReward.
+     */
+    @java.lang.Override
+    public boolean getIsTakenReward() {
+      return isTakenReward_;
+    }
+
     public static final int AVATAR_TEAM_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfo avatarTeam_;
     /**
@@ -215,6 +292,28 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfoOrBuilder getAvatarTeamOrBuilder() {
       return avatarTeam_ == null ? emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfo.getDefaultInstance() : avatarTeam_;
+    }
+
+    public static final int CUR_LEVEL_FIELD_NUMBER = 11;
+    private int curLevel_ = 0;
+    /**
+     * <code>uint32 cur_level = 11;</code>
+     * @return The curLevel.
+     */
+    @java.lang.Override
+    public int getCurLevel() {
+      return curLevel_;
+    }
+
+    public static final int LDMJIHEIGIH_FIELD_NUMBER = 12;
+    private int lDMJIHEIGIH_ = 0;
+    /**
+     * <code>uint32 LDMJIHEIGIH = 12;</code>
+     * @return The lDMJIHEIGIH.
+     */
+    @java.lang.Override
+    public int getLDMJIHEIGIH() {
+      return lDMJIHEIGIH_;
     }
 
     public static final int RUNE_RECORD_LIST_FIELD_NUMBER = 13;
@@ -258,147 +357,48 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       return runeRecordList_.get(index);
     }
 
-    public static final int DHLBAPDOFMF_FIELD_NUMBER = 20000;
-    private boolean dHLBAPDOFMF_ = false;
+    public static final int DOLAAECKFML_FIELD_NUMBER = 14;
+    private boolean dOLAAECKFML_ = false;
     /**
-     * <code>bool DHLBAPDOFMF = 20000;</code>
-     * @return The dHLBAPDOFMF.
+     * <code>bool DOLAAECKFML = 14;</code>
+     * @return The dOLAAECKFML.
      */
     @java.lang.Override
-    public boolean getDHLBAPDOFMF() {
-      return dHLBAPDOFMF_;
+    public boolean getDOLAAECKFML() {
+      return dOLAAECKFML_;
     }
 
-    public static final int KAJLCAPNCFA_FIELD_NUMBER = 5;
-    private boolean kAJLCAPNCFA_ = false;
+    public static final int IDGENIMOLIA_FIELD_NUMBER = 15;
+    private int iDGENIMOLIA_ = 0;
     /**
-     * <code>bool KAJLCAPNCFA = 5;</code>
-     * @return The kAJLCAPNCFA.
+     * <code>uint32 IDGENIMOLIA = 15;</code>
+     * @return The iDGENIMOLIA.
      */
     @java.lang.Override
-    public boolean getKAJLCAPNCFA() {
-      return kAJLCAPNCFA_;
+    public int getIDGENIMOLIA() {
+      return iDGENIMOLIA_;
     }
 
-    public static final int IS_PASSED_FIELD_NUMBER = 6;
-    private boolean isPassed_ = false;
+    public static final int DKONFJMCCFO_FIELD_NUMBER = 16;
+    private int dKONFJMCCFO_ = 0;
     /**
-     * <code>bool is_passed = 6;</code>
-     * @return The isPassed.
+     * <code>uint32 DKONFJMCCFO = 16;</code>
+     * @return The dKONFJMCCFO.
      */
     @java.lang.Override
-    public boolean getIsPassed() {
-      return isPassed_;
+    public int getDKONFJMCCFO() {
+      return dKONFJMCCFO_;
     }
 
-    public static final int KKJFEBAPLHL_FIELD_NUMBER = 20002;
-    private int kKJFEBAPLHL_ = 0;
+    public static final int GFAEFAHNKAD_FIELD_NUMBER = 17;
+    private int gFAEFAHNKAD_ = 0;
     /**
-     * <code>uint32 KKJFEBAPLHL = 20002;</code>
-     * @return The kKJFEBAPLHL.
+     * <code>uint32 GFAEFAHNKAD = 17;</code>
+     * @return The gFAEFAHNKAD.
      */
     @java.lang.Override
-    public int getKKJFEBAPLHL() {
-      return kKJFEBAPLHL_;
-    }
-
-    public static final int REVISE_MONSTER_LEVEL_FIELD_NUMBER = 20003;
-    private int reviseMonsterLevel_ = 0;
-    /**
-     * <code>uint32 revise_monster_level = 20003;</code>
-     * @return The reviseMonsterLevel.
-     */
-    @java.lang.Override
-    public int getReviseMonsterLevel() {
-      return reviseMonsterLevel_;
-    }
-
-    public static final int JEEEJLIDCCN_FIELD_NUMBER = 20004;
-    private int jEEEJLIDCCN_ = 0;
-    /**
-     * <code>uint32 JEEEJLIDCCN = 20004;</code>
-     * @return The jEEEJLIDCCN.
-     */
-    @java.lang.Override
-    public int getJEEEJLIDCCN() {
-      return jEEEJLIDCCN_;
-    }
-
-    public static final int CUR_LEVEL_FIELD_NUMBER = 11;
-    private int curLevel_ = 0;
-    /**
-     * <code>uint32 cur_level = 11;</code>
-     * @return The curLevel.
-     */
-    @java.lang.Override
-    public int getCurLevel() {
-      return curLevel_;
-    }
-
-    public static final int IS_TAKEN_REWARD_FIELD_NUMBER = 7;
-    private boolean isTakenReward_ = false;
-    /**
-     * <code>bool is_taken_reward = 7;</code>
-     * @return The isTakenReward.
-     */
-    @java.lang.Override
-    public boolean getIsTakenReward() {
-      return isTakenReward_;
-    }
-
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
-    public static final int LNLCFJGNECG_FIELD_NUMBER = 20005;
-    private int lNLCFJGNECG_ = 0;
-    /**
-     * <code>uint32 LNLCFJGNECG = 20005;</code>
-     * @return The lNLCFJGNECG.
-     */
-    @java.lang.Override
-    public int getLNLCFJGNECG() {
-      return lNLCFJGNECG_;
-    }
-
-    public static final int CPDHCBHKOEC_FIELD_NUMBER = 20006;
-    private int cPDHCBHKOEC_ = 0;
-    /**
-     * <code>uint32 CPDHCBHKOEC = 20006;</code>
-     * @return The cPDHCBHKOEC.
-     */
-    @java.lang.Override
-    public int getCPDHCBHKOEC() {
-      return cPDHCBHKOEC_;
-    }
-
-    public static final int JKCCEMMPJIO_FIELD_NUMBER = 20007;
-    private int jKCCEMMPJIO_ = 0;
-    /**
-     * <code>uint32 JKCCEMMPJIO = 20007;</code>
-     * @return The jKCCEMMPJIO.
-     */
-    @java.lang.Override
-    public int getJKCCEMMPJIO() {
-      return jKCCEMMPJIO_;
+    public int getGFAEFAHNKAD() {
+      return gFAEFAHNKAD_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -421,8 +421,14 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       if (isOpen_ != false) {
         output.writeBool(2, isOpen_);
       }
-      if (kAJLCAPNCFA_ != false) {
-        output.writeBool(5, kAJLCAPNCFA_);
+      if (kGENGMAPJPA_ != 0) {
+        output.writeUInt32(3, kGENGMAPJPA_);
+      }
+      if (fEKIHFDFGLH_ != 0) {
+        output.writeUInt32(4, fEKIHFDFGLH_);
+      }
+      if (mGOKKFFJLJA_ != false) {
+        output.writeBool(5, mGOKKFFJLJA_);
       }
       if (isPassed_ != false) {
         output.writeBool(6, isPassed_);
@@ -436,29 +442,23 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       if (curLevel_ != 0) {
         output.writeUInt32(11, curLevel_);
       }
+      if (lDMJIHEIGIH_ != 0) {
+        output.writeUInt32(12, lDMJIHEIGIH_);
+      }
       for (int i = 0; i < runeRecordList_.size(); i++) {
         output.writeMessage(13, runeRecordList_.get(i));
       }
-      if (dHLBAPDOFMF_ != false) {
-        output.writeBool(20000, dHLBAPDOFMF_);
+      if (dOLAAECKFML_ != false) {
+        output.writeBool(14, dOLAAECKFML_);
       }
-      if (kKJFEBAPLHL_ != 0) {
-        output.writeUInt32(20002, kKJFEBAPLHL_);
+      if (iDGENIMOLIA_ != 0) {
+        output.writeUInt32(15, iDGENIMOLIA_);
       }
-      if (reviseMonsterLevel_ != 0) {
-        output.writeUInt32(20003, reviseMonsterLevel_);
+      if (dKONFJMCCFO_ != 0) {
+        output.writeUInt32(16, dKONFJMCCFO_);
       }
-      if (jEEEJLIDCCN_ != 0) {
-        output.writeUInt32(20004, jEEEJLIDCCN_);
-      }
-      if (lNLCFJGNECG_ != 0) {
-        output.writeUInt32(20005, lNLCFJGNECG_);
-      }
-      if (cPDHCBHKOEC_ != 0) {
-        output.writeUInt32(20006, cPDHCBHKOEC_);
-      }
-      if (jKCCEMMPJIO_ != 0) {
-        output.writeUInt32(20007, jKCCEMMPJIO_);
+      if (gFAEFAHNKAD_ != 0) {
+        output.writeUInt32(17, gFAEFAHNKAD_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -472,9 +472,17 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isOpen_);
       }
-      if (kAJLCAPNCFA_ != false) {
+      if (kGENGMAPJPA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, kAJLCAPNCFA_);
+          .computeUInt32Size(3, kGENGMAPJPA_);
+      }
+      if (fEKIHFDFGLH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, fEKIHFDFGLH_);
+      }
+      if (mGOKKFFJLJA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(5, mGOKKFFJLJA_);
       }
       if (isPassed_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -492,6 +500,10 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(11, curLevel_);
       }
+      if (lDMJIHEIGIH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, lDMJIHEIGIH_);
+      }
 
           {
             final int count = runeRecordList_.size();
@@ -501,33 +513,21 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
             }
             size += 1 * count;
           }
-      if (dHLBAPDOFMF_ != false) {
+      if (dOLAAECKFML_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, dHLBAPDOFMF_);
+          .computeBoolSize(14, dOLAAECKFML_);
       }
-      if (kKJFEBAPLHL_ != 0) {
+      if (iDGENIMOLIA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, kKJFEBAPLHL_);
+          .computeUInt32Size(15, iDGENIMOLIA_);
       }
-      if (reviseMonsterLevel_ != 0) {
+      if (dKONFJMCCFO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, reviseMonsterLevel_);
+          .computeUInt32Size(16, dKONFJMCCFO_);
       }
-      if (jEEEJLIDCCN_ != 0) {
+      if (gFAEFAHNKAD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, jEEEJLIDCCN_);
-      }
-      if (lNLCFJGNECG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, lNLCFJGNECG_);
-      }
-      if (cPDHCBHKOEC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20006, cPDHCBHKOEC_);
-      }
-      if (jKCCEMMPJIO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20007, jKCCEMMPJIO_);
+          .computeUInt32Size(17, gFAEFAHNKAD_);
       }
       return size;
     }
@@ -553,39 +553,39 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo other = (emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo) obj;
 
+      if (getStageId()
+          != other.getStageId()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
+      if (getKGENGMAPJPA()
+          != other.getKGENGMAPJPA()) return false;
+      if (getFEKIHFDFGLH()
+          != other.getFEKIHFDFGLH()) return false;
+      if (getMGOKKFFJLJA()
+          != other.getMGOKKFFJLJA()) return false;
+      if (getIsPassed()
+          != other.getIsPassed()) return false;
+      if (getIsTakenReward()
+          != other.getIsTakenReward()) return false;
       if (hasAvatarTeam() != other.hasAvatarTeam()) return false;
       if (hasAvatarTeam()) {
         if (!getAvatarTeam()
             .equals(other.getAvatarTeam())) return false;
       }
-      if (!getRuneRecordListList()
-          .equals(other.getRuneRecordListList())) return false;
-      if (getDHLBAPDOFMF()
-          != other.getDHLBAPDOFMF()) return false;
-      if (getKAJLCAPNCFA()
-          != other.getKAJLCAPNCFA()) return false;
-      if (getIsPassed()
-          != other.getIsPassed()) return false;
-      if (getKKJFEBAPLHL()
-          != other.getKKJFEBAPLHL()) return false;
-      if (getReviseMonsterLevel()
-          != other.getReviseMonsterLevel()) return false;
-      if (getJEEEJLIDCCN()
-          != other.getJEEEJLIDCCN()) return false;
       if (getCurLevel()
           != other.getCurLevel()) return false;
-      if (getIsTakenReward()
-          != other.getIsTakenReward()) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
-      if (getStageId()
-          != other.getStageId()) return false;
-      if (getLNLCFJGNECG()
-          != other.getLNLCFJGNECG()) return false;
-      if (getCPDHCBHKOEC()
-          != other.getCPDHCBHKOEC()) return false;
-      if (getJKCCEMMPJIO()
-          != other.getJKCCEMMPJIO()) return false;
+      if (getLDMJIHEIGIH()
+          != other.getLDMJIHEIGIH()) return false;
+      if (!getRuneRecordListList()
+          .equals(other.getRuneRecordListList())) return false;
+      if (getDOLAAECKFML()
+          != other.getDOLAAECKFML()) return false;
+      if (getIDGENIMOLIA()
+          != other.getIDGENIMOLIA()) return false;
+      if (getDKONFJMCCFO()
+          != other.getDKONFJMCCFO()) return false;
+      if (getGFAEFAHNKAD()
+          != other.getGFAEFAHNKAD()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -597,45 +597,45 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
+      hash = (37 * hash) + KGENGMAPJPA_FIELD_NUMBER;
+      hash = (53 * hash) + getKGENGMAPJPA();
+      hash = (37 * hash) + FEKIHFDFGLH_FIELD_NUMBER;
+      hash = (53 * hash) + getFEKIHFDFGLH();
+      hash = (37 * hash) + MGOKKFFJLJA_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getMGOKKFFJLJA());
+      hash = (37 * hash) + IS_PASSED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsPassed());
+      hash = (37 * hash) + IS_TAKEN_REWARD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsTakenReward());
       if (hasAvatarTeam()) {
         hash = (37 * hash) + AVATAR_TEAM_FIELD_NUMBER;
         hash = (53 * hash) + getAvatarTeam().hashCode();
       }
+      hash = (37 * hash) + CUR_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getCurLevel();
+      hash = (37 * hash) + LDMJIHEIGIH_FIELD_NUMBER;
+      hash = (53 * hash) + getLDMJIHEIGIH();
       if (getRuneRecordListCount() > 0) {
         hash = (37 * hash) + RUNE_RECORD_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getRuneRecordListList().hashCode();
       }
-      hash = (37 * hash) + DHLBAPDOFMF_FIELD_NUMBER;
+      hash = (37 * hash) + DOLAAECKFML_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getDHLBAPDOFMF());
-      hash = (37 * hash) + KAJLCAPNCFA_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getKAJLCAPNCFA());
-      hash = (37 * hash) + IS_PASSED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsPassed());
-      hash = (37 * hash) + KKJFEBAPLHL_FIELD_NUMBER;
-      hash = (53 * hash) + getKKJFEBAPLHL();
-      hash = (37 * hash) + REVISE_MONSTER_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getReviseMonsterLevel();
-      hash = (37 * hash) + JEEEJLIDCCN_FIELD_NUMBER;
-      hash = (53 * hash) + getJEEEJLIDCCN();
-      hash = (37 * hash) + CUR_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getCurLevel();
-      hash = (37 * hash) + IS_TAKEN_REWARD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsTakenReward());
-      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsOpen());
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
-      hash = (37 * hash) + LNLCFJGNECG_FIELD_NUMBER;
-      hash = (53 * hash) + getLNLCFJGNECG();
-      hash = (37 * hash) + CPDHCBHKOEC_FIELD_NUMBER;
-      hash = (53 * hash) + getCPDHCBHKOEC();
-      hash = (37 * hash) + JKCCEMMPJIO_FIELD_NUMBER;
-      hash = (53 * hash) + getJKCCEMMPJIO();
+          getDOLAAECKFML());
+      hash = (37 * hash) + IDGENIMOLIA_FIELD_NUMBER;
+      hash = (53 * hash) + getIDGENIMOLIA();
+      hash = (37 * hash) + DKONFJMCCFO_FIELD_NUMBER;
+      hash = (53 * hash) + getDKONFJMCCFO();
+      hash = (37 * hash) + GFAEFAHNKAD_FIELD_NUMBER;
+      hash = (53 * hash) + getGFAEFAHNKAD();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -774,31 +774,31 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        stageId_ = 0;
+        isOpen_ = false;
+        kGENGMAPJPA_ = 0;
+        fEKIHFDFGLH_ = 0;
+        mGOKKFFJLJA_ = false;
+        isPassed_ = false;
+        isTakenReward_ = false;
         avatarTeam_ = null;
         if (avatarTeamBuilder_ != null) {
           avatarTeamBuilder_.dispose();
           avatarTeamBuilder_ = null;
         }
+        curLevel_ = 0;
+        lDMJIHEIGIH_ = 0;
         if (runeRecordListBuilder_ == null) {
           runeRecordList_ = java.util.Collections.emptyList();
         } else {
           runeRecordList_ = null;
           runeRecordListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        dHLBAPDOFMF_ = false;
-        kAJLCAPNCFA_ = false;
-        isPassed_ = false;
-        kKJFEBAPLHL_ = 0;
-        reviseMonsterLevel_ = 0;
-        jEEEJLIDCCN_ = 0;
-        curLevel_ = 0;
-        isTakenReward_ = false;
-        isOpen_ = false;
-        stageId_ = 0;
-        lNLCFJGNECG_ = 0;
-        cPDHCBHKOEC_ = 0;
-        jKCCEMMPJIO_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000400);
+        dOLAAECKFML_ = false;
+        iDGENIMOLIA_ = 0;
+        dKONFJMCCFO_ = 0;
+        gFAEFAHNKAD_ = 0;
         return this;
       }
 
@@ -833,9 +833,9 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo result) {
         if (runeRecordListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000400) != 0)) {
             runeRecordList_ = java.util.Collections.unmodifiableList(runeRecordList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000400);
           }
           result.runeRecordList_ = runeRecordList_;
         } else {
@@ -845,51 +845,51 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
 
       private void buildPartial0(emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.stageId_ = stageId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.kGENGMAPJPA_ = kGENGMAPJPA_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.fEKIHFDFGLH_ = fEKIHFDFGLH_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.mGOKKFFJLJA_ = mGOKKFFJLJA_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.isPassed_ = isPassed_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.isTakenReward_ = isTakenReward_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.avatarTeam_ = avatarTeamBuilder_ == null
               ? avatarTeam_
               : avatarTeamBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.dHLBAPDOFMF_ = dHLBAPDOFMF_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.kAJLCAPNCFA_ = kAJLCAPNCFA_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isPassed_ = isPassed_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.kKJFEBAPLHL_ = kKJFEBAPLHL_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.reviseMonsterLevel_ = reviseMonsterLevel_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.jEEEJLIDCCN_ = jEEEJLIDCCN_;
-        }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.curLevel_ = curLevel_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.isTakenReward_ = isTakenReward_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.lDMJIHEIGIH_ = lDMJIHEIGIH_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.stageId_ = stageId_;
+          result.dOLAAECKFML_ = dOLAAECKFML_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.lNLCFJGNECG_ = lNLCFJGNECG_;
+          result.iDGENIMOLIA_ = iDGENIMOLIA_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.cPDHCBHKOEC_ = cPDHCBHKOEC_;
+          result.dKONFJMCCFO_ = dKONFJMCCFO_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.jKCCEMMPJIO_ = jKCCEMMPJIO_;
+          result.gFAEFAHNKAD_ = gFAEFAHNKAD_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -906,14 +906,41 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo other) {
         if (other == emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.getDefaultInstance()) return this;
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
+        }
+        if (other.getKGENGMAPJPA() != 0) {
+          setKGENGMAPJPA(other.getKGENGMAPJPA());
+        }
+        if (other.getFEKIHFDFGLH() != 0) {
+          setFEKIHFDFGLH(other.getFEKIHFDFGLH());
+        }
+        if (other.getMGOKKFFJLJA() != false) {
+          setMGOKKFFJLJA(other.getMGOKKFFJLJA());
+        }
+        if (other.getIsPassed() != false) {
+          setIsPassed(other.getIsPassed());
+        }
+        if (other.getIsTakenReward() != false) {
+          setIsTakenReward(other.getIsTakenReward());
+        }
         if (other.hasAvatarTeam()) {
           mergeAvatarTeam(other.getAvatarTeam());
+        }
+        if (other.getCurLevel() != 0) {
+          setCurLevel(other.getCurLevel());
+        }
+        if (other.getLDMJIHEIGIH() != 0) {
+          setLDMJIHEIGIH(other.getLDMJIHEIGIH());
         }
         if (runeRecordListBuilder_ == null) {
           if (!other.runeRecordList_.isEmpty()) {
             if (runeRecordList_.isEmpty()) {
               runeRecordList_ = other.runeRecordList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000400);
             } else {
               ensureRuneRecordListIsMutable();
               runeRecordList_.addAll(other.runeRecordList_);
@@ -926,7 +953,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
               runeRecordListBuilder_.dispose();
               runeRecordListBuilder_ = null;
               runeRecordList_ = other.runeRecordList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000400);
               runeRecordListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetRuneRecordListFieldBuilder() : null;
@@ -935,44 +962,17 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
             }
           }
         }
-        if (other.getDHLBAPDOFMF() != false) {
-          setDHLBAPDOFMF(other.getDHLBAPDOFMF());
+        if (other.getDOLAAECKFML() != false) {
+          setDOLAAECKFML(other.getDOLAAECKFML());
         }
-        if (other.getKAJLCAPNCFA() != false) {
-          setKAJLCAPNCFA(other.getKAJLCAPNCFA());
+        if (other.getIDGENIMOLIA() != 0) {
+          setIDGENIMOLIA(other.getIDGENIMOLIA());
         }
-        if (other.getIsPassed() != false) {
-          setIsPassed(other.getIsPassed());
+        if (other.getDKONFJMCCFO() != 0) {
+          setDKONFJMCCFO(other.getDKONFJMCCFO());
         }
-        if (other.getKKJFEBAPLHL() != 0) {
-          setKKJFEBAPLHL(other.getKKJFEBAPLHL());
-        }
-        if (other.getReviseMonsterLevel() != 0) {
-          setReviseMonsterLevel(other.getReviseMonsterLevel());
-        }
-        if (other.getJEEEJLIDCCN() != 0) {
-          setJEEEJLIDCCN(other.getJEEEJLIDCCN());
-        }
-        if (other.getCurLevel() != 0) {
-          setCurLevel(other.getCurLevel());
-        }
-        if (other.getIsTakenReward() != false) {
-          setIsTakenReward(other.getIsTakenReward());
-        }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
-        }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
-        }
-        if (other.getLNLCFJGNECG() != 0) {
-          setLNLCFJGNECG(other.getLNLCFJGNECG());
-        }
-        if (other.getCPDHCBHKOEC() != 0) {
-          setCPDHCBHKOEC(other.getCPDHCBHKOEC());
-        }
-        if (other.getJKCCEMMPJIO() != 0) {
-          setJKCCEMMPJIO(other.getJKCCEMMPJIO());
+        if (other.getGFAEFAHNKAD() != 0) {
+          setGFAEFAHNKAD(other.getGFAEFAHNKAD());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1000,34 +1000,44 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 40: {
-                kAJLCAPNCFA_ = input.readBool();
+              case 24: {
+                kGENGMAPJPA_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                fEKIHFDFGLH_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                mGOKKFFJLJA_ = input.readBool();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 isPassed_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
                 isTakenReward_ = input.readBool();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 82: {
                 input.readMessage(
                     internalGetAvatarTeamFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 82
               case 88: {
@@ -1035,6 +1045,11 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
                 bitField0_ |= 0x00000100;
                 break;
               } // case 88
+              case 96: {
+                lDMJIHEIGIH_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 96
               case 106: {
                 emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord m =
                     input.readMessage(
@@ -1048,41 +1063,26 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
                 }
                 break;
               } // case 106
-              case 160000: {
-                dHLBAPDOFMF_ = input.readBool();
-                bitField0_ |= 0x00000004;
+              case 112: {
+                dOLAAECKFML_ = input.readBool();
+                bitField0_ |= 0x00000800;
                 break;
-              } // case 160000
-              case 160016: {
-                kKJFEBAPLHL_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 160016
-              case 160024: {
-                reviseMonsterLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 160024
-              case 160032: {
-                jEEEJLIDCCN_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 160032
-              case 160040: {
-                lNLCFJGNECG_ = input.readUInt32();
+              } // case 112
+              case 120: {
+                iDGENIMOLIA_ = input.readUInt32();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 160040
-              case 160048: {
-                cPDHCBHKOEC_ = input.readUInt32();
+              } // case 120
+              case 128: {
+                dKONFJMCCFO_ = input.readUInt32();
                 bitField0_ |= 0x00002000;
                 break;
-              } // case 160048
-              case 160056: {
-                jKCCEMMPJIO_ = input.readUInt32();
+              } // case 128
+              case 136: {
+                gFAEFAHNKAD_ = input.readUInt32();
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 160056
+              } // case 136
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1100,6 +1100,230 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int kGENGMAPJPA_ ;
+      /**
+       * <code>uint32 KGENGMAPJPA = 3;</code>
+       * @return The kGENGMAPJPA.
+       */
+      @java.lang.Override
+      public int getKGENGMAPJPA() {
+        return kGENGMAPJPA_;
+      }
+      /**
+       * <code>uint32 KGENGMAPJPA = 3;</code>
+       * @param value The kGENGMAPJPA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKGENGMAPJPA(int value) {
+
+        kGENGMAPJPA_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 KGENGMAPJPA = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKGENGMAPJPA() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        kGENGMAPJPA_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int fEKIHFDFGLH_ ;
+      /**
+       * <code>uint32 FEKIHFDFGLH = 4;</code>
+       * @return The fEKIHFDFGLH.
+       */
+      @java.lang.Override
+      public int getFEKIHFDFGLH() {
+        return fEKIHFDFGLH_;
+      }
+      /**
+       * <code>uint32 FEKIHFDFGLH = 4;</code>
+       * @param value The fEKIHFDFGLH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFEKIHFDFGLH(int value) {
+
+        fEKIHFDFGLH_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 FEKIHFDFGLH = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFEKIHFDFGLH() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        fEKIHFDFGLH_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean mGOKKFFJLJA_ ;
+      /**
+       * <code>bool MGOKKFFJLJA = 5;</code>
+       * @return The mGOKKFFJLJA.
+       */
+      @java.lang.Override
+      public boolean getMGOKKFFJLJA() {
+        return mGOKKFFJLJA_;
+      }
+      /**
+       * <code>bool MGOKKFFJLJA = 5;</code>
+       * @param value The mGOKKFFJLJA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMGOKKFFJLJA(boolean value) {
+
+        mGOKKFFJLJA_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool MGOKKFFJLJA = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMGOKKFFJLJA() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        mGOKKFFJLJA_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isPassed_ ;
+      /**
+       * <code>bool is_passed = 6;</code>
+       * @return The isPassed.
+       */
+      @java.lang.Override
+      public boolean getIsPassed() {
+        return isPassed_;
+      }
+      /**
+       * <code>bool is_passed = 6;</code>
+       * @param value The isPassed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsPassed(boolean value) {
+
+        isPassed_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_passed = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsPassed() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        isPassed_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isTakenReward_ ;
+      /**
+       * <code>bool is_taken_reward = 7;</code>
+       * @return The isTakenReward.
+       */
+      @java.lang.Override
+      public boolean getIsTakenReward() {
+        return isTakenReward_;
+      }
+      /**
+       * <code>bool is_taken_reward = 7;</code>
+       * @param value The isTakenReward to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsTakenReward(boolean value) {
+
+        isTakenReward_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_taken_reward = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsTakenReward() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        isTakenReward_ = false;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfo avatarTeam_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfo, emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfo.Builder, emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfoOrBuilder> avatarTeamBuilder_;
@@ -1108,7 +1332,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
        * @return Whether the avatarTeam field is set.
        */
       public boolean hasAvatarTeam() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000080) != 0);
       }
       /**
        * <code>.RogueShowAvatarTeamInfo avatar_team = 10;</code>
@@ -1131,7 +1355,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
         } else {
           avatarTeamBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1145,7 +1369,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
         } else {
           avatarTeamBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1154,7 +1378,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
        */
       public Builder mergeAvatarTeam(emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfo value) {
         if (avatarTeamBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000080) != 0) &&
             avatarTeam_ != null &&
             avatarTeam_ != emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfo.getDefaultInstance()) {
             getAvatarTeamBuilder().mergeFrom(value);
@@ -1165,7 +1389,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
           avatarTeamBuilder_.mergeFrom(value);
         }
         if (avatarTeam_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         return this;
@@ -1174,7 +1398,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
        * <code>.RogueShowAvatarTeamInfo avatar_team = 10;</code>
        */
       public Builder clearAvatarTeam() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000080);
         avatarTeam_ = null;
         if (avatarTeamBuilder_ != null) {
           avatarTeamBuilder_.dispose();
@@ -1187,7 +1411,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
        * <code>.RogueShowAvatarTeamInfo avatar_team = 10;</code>
        */
       public emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.RogueShowAvatarTeamInfo.Builder getAvatarTeamBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000080;
         onChanged();
         return internalGetAvatarTeamFieldBuilder().getBuilder();
       }
@@ -1219,12 +1443,76 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
         return avatarTeamBuilder_;
       }
 
+      private int curLevel_ ;
+      /**
+       * <code>uint32 cur_level = 11;</code>
+       * @return The curLevel.
+       */
+      @java.lang.Override
+      public int getCurLevel() {
+        return curLevel_;
+      }
+      /**
+       * <code>uint32 cur_level = 11;</code>
+       * @param value The curLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurLevel(int value) {
+
+        curLevel_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_level = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurLevel() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        curLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int lDMJIHEIGIH_ ;
+      /**
+       * <code>uint32 LDMJIHEIGIH = 12;</code>
+       * @return The lDMJIHEIGIH.
+       */
+      @java.lang.Override
+      public int getLDMJIHEIGIH() {
+        return lDMJIHEIGIH_;
+      }
+      /**
+       * <code>uint32 LDMJIHEIGIH = 12;</code>
+       * @param value The lDMJIHEIGIH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLDMJIHEIGIH(int value) {
+
+        lDMJIHEIGIH_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 LDMJIHEIGIH = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLDMJIHEIGIH() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        lDMJIHEIGIH_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord> runeRecordList_ =
         java.util.Collections.emptyList();
       private void ensureRuneRecordListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000400) != 0)) {
           runeRecordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord>(runeRecordList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000400;
          }
       }
 
@@ -1368,7 +1656,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
       public Builder clearRuneRecordList() {
         if (runeRecordListBuilder_ == null) {
           runeRecordList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000400);
           onChanged();
         } else {
           runeRecordListBuilder_.clear();
@@ -1445,7 +1733,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
           runeRecordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord, emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.Builder, emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecordOrBuilder>(
                   runeRecordList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000400) != 0),
                   getParentForChildren(),
                   isClean());
           runeRecordList_ = null;
@@ -1453,418 +1741,130 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
         return runeRecordListBuilder_;
       }
 
-      private boolean dHLBAPDOFMF_ ;
+      private boolean dOLAAECKFML_ ;
       /**
-       * <code>bool DHLBAPDOFMF = 20000;</code>
-       * @return The dHLBAPDOFMF.
+       * <code>bool DOLAAECKFML = 14;</code>
+       * @return The dOLAAECKFML.
        */
       @java.lang.Override
-      public boolean getDHLBAPDOFMF() {
-        return dHLBAPDOFMF_;
+      public boolean getDOLAAECKFML() {
+        return dOLAAECKFML_;
       }
       /**
-       * <code>bool DHLBAPDOFMF = 20000;</code>
-       * @param value The dHLBAPDOFMF to set.
+       * <code>bool DOLAAECKFML = 14;</code>
+       * @param value The dOLAAECKFML to set.
        * @return This builder for chaining.
        */
-      public Builder setDHLBAPDOFMF(boolean value) {
+      public Builder setDOLAAECKFML(boolean value) {
 
-        dHLBAPDOFMF_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool DHLBAPDOFMF = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDHLBAPDOFMF() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        dHLBAPDOFMF_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean kAJLCAPNCFA_ ;
-      /**
-       * <code>bool KAJLCAPNCFA = 5;</code>
-       * @return The kAJLCAPNCFA.
-       */
-      @java.lang.Override
-      public boolean getKAJLCAPNCFA() {
-        return kAJLCAPNCFA_;
-      }
-      /**
-       * <code>bool KAJLCAPNCFA = 5;</code>
-       * @param value The kAJLCAPNCFA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKAJLCAPNCFA(boolean value) {
-
-        kAJLCAPNCFA_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool KAJLCAPNCFA = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKAJLCAPNCFA() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        kAJLCAPNCFA_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isPassed_ ;
-      /**
-       * <code>bool is_passed = 6;</code>
-       * @return The isPassed.
-       */
-      @java.lang.Override
-      public boolean getIsPassed() {
-        return isPassed_;
-      }
-      /**
-       * <code>bool is_passed = 6;</code>
-       * @param value The isPassed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsPassed(boolean value) {
-
-        isPassed_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_passed = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsPassed() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        isPassed_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int kKJFEBAPLHL_ ;
-      /**
-       * <code>uint32 KKJFEBAPLHL = 20002;</code>
-       * @return The kKJFEBAPLHL.
-       */
-      @java.lang.Override
-      public int getKKJFEBAPLHL() {
-        return kKJFEBAPLHL_;
-      }
-      /**
-       * <code>uint32 KKJFEBAPLHL = 20002;</code>
-       * @param value The kKJFEBAPLHL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKKJFEBAPLHL(int value) {
-
-        kKJFEBAPLHL_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 KKJFEBAPLHL = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKKJFEBAPLHL() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        kKJFEBAPLHL_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int reviseMonsterLevel_ ;
-      /**
-       * <code>uint32 revise_monster_level = 20003;</code>
-       * @return The reviseMonsterLevel.
-       */
-      @java.lang.Override
-      public int getReviseMonsterLevel() {
-        return reviseMonsterLevel_;
-      }
-      /**
-       * <code>uint32 revise_monster_level = 20003;</code>
-       * @param value The reviseMonsterLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReviseMonsterLevel(int value) {
-
-        reviseMonsterLevel_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 revise_monster_level = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReviseMonsterLevel() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        reviseMonsterLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int jEEEJLIDCCN_ ;
-      /**
-       * <code>uint32 JEEEJLIDCCN = 20004;</code>
-       * @return The jEEEJLIDCCN.
-       */
-      @java.lang.Override
-      public int getJEEEJLIDCCN() {
-        return jEEEJLIDCCN_;
-      }
-      /**
-       * <code>uint32 JEEEJLIDCCN = 20004;</code>
-       * @param value The jEEEJLIDCCN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJEEEJLIDCCN(int value) {
-
-        jEEEJLIDCCN_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 JEEEJLIDCCN = 20004;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJEEEJLIDCCN() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        jEEEJLIDCCN_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int curLevel_ ;
-      /**
-       * <code>uint32 cur_level = 11;</code>
-       * @return The curLevel.
-       */
-      @java.lang.Override
-      public int getCurLevel() {
-        return curLevel_;
-      }
-      /**
-       * <code>uint32 cur_level = 11;</code>
-       * @param value The curLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurLevel(int value) {
-
-        curLevel_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cur_level = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCurLevel() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        curLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isTakenReward_ ;
-      /**
-       * <code>bool is_taken_reward = 7;</code>
-       * @return The isTakenReward.
-       */
-      @java.lang.Override
-      public boolean getIsTakenReward() {
-        return isTakenReward_;
-      }
-      /**
-       * <code>bool is_taken_reward = 7;</code>
-       * @param value The isTakenReward to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsTakenReward(boolean value) {
-
-        isTakenReward_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_taken_reward = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsTakenReward() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        isTakenReward_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
+        dOLAAECKFML_ = value;
         bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>bool DOLAAECKFML = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStageId() {
+      public Builder clearDOLAAECKFML() {
         bitField0_ = (bitField0_ & ~0x00000800);
-        stageId_ = 0;
+        dOLAAECKFML_ = false;
         onChanged();
         return this;
       }
 
-      private int lNLCFJGNECG_ ;
+      private int iDGENIMOLIA_ ;
       /**
-       * <code>uint32 LNLCFJGNECG = 20005;</code>
-       * @return The lNLCFJGNECG.
+       * <code>uint32 IDGENIMOLIA = 15;</code>
+       * @return The iDGENIMOLIA.
        */
       @java.lang.Override
-      public int getLNLCFJGNECG() {
-        return lNLCFJGNECG_;
+      public int getIDGENIMOLIA() {
+        return iDGENIMOLIA_;
       }
       /**
-       * <code>uint32 LNLCFJGNECG = 20005;</code>
-       * @param value The lNLCFJGNECG to set.
+       * <code>uint32 IDGENIMOLIA = 15;</code>
+       * @param value The iDGENIMOLIA to set.
        * @return This builder for chaining.
        */
-      public Builder setLNLCFJGNECG(int value) {
+      public Builder setIDGENIMOLIA(int value) {
 
-        lNLCFJGNECG_ = value;
+        iDGENIMOLIA_ = value;
         bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 LNLCFJGNECG = 20005;</code>
+       * <code>uint32 IDGENIMOLIA = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLNLCFJGNECG() {
+      public Builder clearIDGENIMOLIA() {
         bitField0_ = (bitField0_ & ~0x00001000);
-        lNLCFJGNECG_ = 0;
+        iDGENIMOLIA_ = 0;
         onChanged();
         return this;
       }
 
-      private int cPDHCBHKOEC_ ;
+      private int dKONFJMCCFO_ ;
       /**
-       * <code>uint32 CPDHCBHKOEC = 20006;</code>
-       * @return The cPDHCBHKOEC.
+       * <code>uint32 DKONFJMCCFO = 16;</code>
+       * @return The dKONFJMCCFO.
        */
       @java.lang.Override
-      public int getCPDHCBHKOEC() {
-        return cPDHCBHKOEC_;
+      public int getDKONFJMCCFO() {
+        return dKONFJMCCFO_;
       }
       /**
-       * <code>uint32 CPDHCBHKOEC = 20006;</code>
-       * @param value The cPDHCBHKOEC to set.
+       * <code>uint32 DKONFJMCCFO = 16;</code>
+       * @param value The dKONFJMCCFO to set.
        * @return This builder for chaining.
        */
-      public Builder setCPDHCBHKOEC(int value) {
+      public Builder setDKONFJMCCFO(int value) {
 
-        cPDHCBHKOEC_ = value;
+        dKONFJMCCFO_ = value;
         bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 CPDHCBHKOEC = 20006;</code>
+       * <code>uint32 DKONFJMCCFO = 16;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCPDHCBHKOEC() {
+      public Builder clearDKONFJMCCFO() {
         bitField0_ = (bitField0_ & ~0x00002000);
-        cPDHCBHKOEC_ = 0;
+        dKONFJMCCFO_ = 0;
         onChanged();
         return this;
       }
 
-      private int jKCCEMMPJIO_ ;
+      private int gFAEFAHNKAD_ ;
       /**
-       * <code>uint32 JKCCEMMPJIO = 20007;</code>
-       * @return The jKCCEMMPJIO.
+       * <code>uint32 GFAEFAHNKAD = 17;</code>
+       * @return The gFAEFAHNKAD.
        */
       @java.lang.Override
-      public int getJKCCEMMPJIO() {
-        return jKCCEMMPJIO_;
+      public int getGFAEFAHNKAD() {
+        return gFAEFAHNKAD_;
       }
       /**
-       * <code>uint32 JKCCEMMPJIO = 20007;</code>
-       * @param value The jKCCEMMPJIO to set.
+       * <code>uint32 GFAEFAHNKAD = 17;</code>
+       * @param value The gFAEFAHNKAD to set.
        * @return This builder for chaining.
        */
-      public Builder setJKCCEMMPJIO(int value) {
+      public Builder setGFAEFAHNKAD(int value) {
 
-        jKCCEMMPJIO_ = value;
+        gFAEFAHNKAD_ = value;
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JKCCEMMPJIO = 20007;</code>
+       * <code>uint32 GFAEFAHNKAD = 17;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJKCCEMMPJIO() {
+      public Builder clearGFAEFAHNKAD() {
         bitField0_ = (bitField0_ & ~0x00004000);
-        jKCCEMMPJIO_ = 0;
+        gFAEFAHNKAD_ = 0;
         onChanged();
         return this;
       }
@@ -1936,17 +1936,17 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
     java.lang.String[] descriptorData = {
       "\n\024RogueStageInfo.proto\032\035RogueShowAvatarT" +
       "eamInfo.proto\032\031RoguelikeRuneRecord.proto" +
-      "\"\220\003\n\016RogueStageInfo\022-\n\013avatar_team\030\n \001(\013" +
-      "2\030.RogueShowAvatarTeamInfo\022.\n\020rune_recor" +
-      "d_list\030\r \003(\0132\024.RoguelikeRuneRecord\022\025\n\013DH" +
-      "LBAPDOFMF\030\240\234\001 \001(\010\022\023\n\013KAJLCAPNCFA\030\005 \001(\010\022\021" +
-      "\n\tis_passed\030\006 \001(\010\022\025\n\013KKJFEBAPLHL\030\242\234\001 \001(\r" +
-      "\022\036\n\024revise_monster_level\030\243\234\001 \001(\r\022\025\n\013JEEE" +
-      "JLIDCCN\030\244\234\001 \001(\r\022\021\n\tcur_level\030\013 \001(\r\022\027\n\017is" +
-      "_taken_reward\030\007 \001(\010\022\017\n\007is_open\030\002 \001(\010\022\020\n\010" +
-      "stage_id\030\001 \001(\r\022\025\n\013LNLCFJGNECG\030\245\234\001 \001(\r\022\025\n" +
-      "\013CPDHCBHKOEC\030\246\234\001 \001(\r\022\025\n\013JKCCEMMPJIO\030\247\234\001 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\"\371\002\n\016RogueStageInfo\022\020\n\010stage_id\030\001 \001(\r\022\017\n" +
+      "\007is_open\030\002 \001(\010\022\023\n\013KGENGMAPJPA\030\003 \001(\r\022\023\n\013F" +
+      "EKIHFDFGLH\030\004 \001(\r\022\023\n\013MGOKKFFJLJA\030\005 \001(\010\022\021\n" +
+      "\tis_passed\030\006 \001(\010\022\027\n\017is_taken_reward\030\007 \001(" +
+      "\010\022-\n\013avatar_team\030\n \001(\0132\030.RogueShowAvatar" +
+      "TeamInfo\022\021\n\tcur_level\030\013 \001(\r\022\023\n\013LDMJIHEIG" +
+      "IH\030\014 \001(\r\022.\n\020rune_record_list\030\r \003(\0132\024.Rog" +
+      "uelikeRuneRecord\022\023\n\013DOLAAECKFML\030\016 \001(\010\022\023\n" +
+      "\013IDGENIMOLIA\030\017 \001(\r\022\023\n\013DKONFJMCCFO\030\020 \001(\r\022" +
+      "\023\n\013GFAEFAHNKAD\030\021 \001(\rB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1959,7 +1959,7 @@ public final class RogueStageInfoOuterClass extends com.google.protobuf.Generate
     internal_static_RogueStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RogueStageInfo_descriptor,
-        new java.lang.String[] { "AvatarTeam", "RuneRecordList", "DHLBAPDOFMF", "KAJLCAPNCFA", "IsPassed", "KKJFEBAPLHL", "ReviseMonsterLevel", "JEEEJLIDCCN", "CurLevel", "IsTakenReward", "IsOpen", "StageId", "LNLCFJGNECG", "CPDHCBHKOEC", "JKCCEMMPJIO", });
+        new java.lang.String[] { "StageId", "IsOpen", "KGENGMAPJPA", "FEKIHFDFGLH", "MGOKKFFJLJA", "IsPassed", "IsTakenReward", "AvatarTeam", "CurLevel", "LDMJIHEIGIH", "RuneRecordList", "DOLAAECKFML", "IDGENIMOLIA", "DKONFJMCCFO", "GFAEFAHNKAD", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.RogueShowAvatarTeamInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.getDescriptor();

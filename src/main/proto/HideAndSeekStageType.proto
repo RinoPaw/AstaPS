@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum HideAndSeekStageType {
+  HideAndSeekStageType_HIDE_AND_SEEK_STAGE_PREPARE = 0;
+  HideAndSeekStageType_HIDE_AND_SEEK_STAGE_PICK = 1;
+  HideAndSeekStageType_HIDE_AND_SEEK_STAGE_GAME = 2;
+  HideAndSeekStageType_HIDE_AND_SEEK_STAGE_HIDE = 3;
+  HideAndSeekStageType_HIDE_AND_SEEK_STAGE_SEEK = 4;
+  HideAndSeekStageType_HIDE_AND_SEEK_STAGE_SETTLE = 5;
+}

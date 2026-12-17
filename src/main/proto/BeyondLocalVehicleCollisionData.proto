@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalSubCollisionData.proto";
+
+message BeyondLocalVehicleCollisionData {
+  BeyondLocalSubCollisionData sub_collision = 1;
+  string OGBGOFEBNKC = 502;
+}

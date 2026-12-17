@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22817
+message SalesmanDeliverItemRsp {
+  uint32 schedule_id = 9;
+  int32 retcode = 15;
+}

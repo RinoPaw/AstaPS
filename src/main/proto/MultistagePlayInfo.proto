@@ -1,0 +1,80 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BrickBreakerStageInfo.proto";
+import "CharAmusementInfo.proto";
+import "CoinCollectStageInfo.proto";
+import "FleurFairV2PacmanInfo.proto";
+import "HideAndSeekStageInfo.proto";
+import "InBattleChessInfo.proto";
+import "InBattleFleurFairInfo.proto";
+import "InBattleIrodoriChessInfo.proto";
+import "InBattleMechanicusInfo.proto";
+import "LanV3BoatStageInfo.proto";
+import "_BallGameInfo.proto";
+import "_BirdBallInfo.proto";
+import "_BomberV3Info.proto";
+import "_CeremonyGhostInfo.proto";
+import "_ColorBallInfo.proto";
+import "_CooperateChallengeInfo.proto";
+import "_ElectroherculesBattleV3Info.proto";
+import "_FishingJoyInfo.proto";
+import "_HideAndSeekV4StageInfo.proto";
+import "_LanV4PartyLionInfo.proto";
+import "_MonsterVsMonsterInfo.proto";
+import "_MusicPartyInfo.proto";
+import "_Mvm2PvpInfo.proto";
+import "_NatlanDragonPartyStageInfo.proto";
+import "_PartyInfo.proto";
+import "_PitchPotInfo.proto";
+import "_Saurus1V3Info.proto";
+import "_SnowBallInfo.proto";
+import "_SnowRaceHideStageInfo.proto";
+import "_TargetShootingInfo.proto";
+import "_VennessaEventUndercoverInfo.proto";
+import "_WatergunInfo.proto";
+
+message MultistagePlayInfo {
+  uint32 stage_index = 1;
+  uint32 stage_type = 2;
+  uint32 play_index = 8;
+  uint32 group_id = 9;
+  uint32 begin_time = 10;
+  uint32 play_type = 12;
+  uint32 duration = 15;
+  oneof detail {
+    InBattleChessInfo chess_info = 117;
+    _SnowBallInfo snow_ball_info = 130;
+    _LanV4PartyLionInfo lan_v4_party_lion_info = 213;
+    _MusicPartyInfo music_party_info = 312;
+    _ColorBallInfo color_ball_info = 426;
+    _VennessaEventUndercoverInfo vennessa_event_undercover_info = 448;
+    BrickBreakerStageInfo brick_breaker_info = 476;
+    _BallGameInfo ball_game_info = 493;
+    _Saurus1V3Info saurus1_v3_info = 501;
+    HideAndSeekStageInfo hide_and_seek_info = 552;
+    _BirdBallInfo bird_ball_info = 669;
+    _SnowRaceHideStageInfo snow_race_hide_info = 752;
+    _CooperateChallengeInfo cooperate_challenge_info = 806;
+    _ElectroherculesBattleV3Info electrohercules_battle_v3_info = 807;
+    InBattleMechanicusInfo mechanicus_info = 902;
+    _Mvm2PvpInfo mvm2_pvp_info = 912;
+    _WatergunInfo watergun_info = 948;
+    _HideAndSeekV4StageInfo hide_and_seek_v4_info = 964;
+    CoinCollectStageInfo coin_collect_info = 1010;
+    _MonsterVsMonsterInfo monster_vs_monster_info = 1099;
+    InBattleFleurFairInfo fleur_fair_info = 1152;
+    _NatlanDragonPartyStageInfo natlan_dragon_party_stage_info = 1159;
+    LanV3BoatStageInfo lan_v3_boat_info = 1222;
+    CharAmusementInfo char_amusement_info = 1275;
+    _FishingJoyInfo fishing_joy_info = 1299;
+    _PitchPotInfo pitch_pot_info = 1416;
+    _PartyInfo party_info = 1496;
+    InBattleIrodoriChessInfo irodori_chess_info = 1523;
+    _TargetShootingInfo target_shooting_info = 1779;
+    FleurFairV2PacmanInfo fleur_fair_v2_pacman_info = 1940;
+    _BomberV3Info bomber_v3_info = 2023;
+    _CeremonyGhostInfo ceremony_ghost_info = 2047;
+  }
+}

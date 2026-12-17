@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5848
+message MonsterAIConfigHashNotify {
+  uint32 job_id = 1;
+  int32 hash_value = 5;
+  uint32 entity_id = 8;
+}

@@ -31,64 +31,68 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 uid_list = 2;</code>
-     * @return A list containing the uidList.
+     * <code>uint32 challenge_id = 2;</code>
+     * @return The challengeId.
      */
-    java.util.List<java.lang.Integer> getUidListList();
-    /**
-     * <code>repeated uint32 uid_list = 2;</code>
-     * @return The count of uidList.
-     */
-    int getUidListCount();
-    /**
-     * <code>repeated uint32 uid_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The uidList at the given index.
-     */
-    int getUidList(int index);
+    int getChallengeId();
 
     /**
-     * <code>repeated uint32 param_list = 15;</code>
+     * <code>repeated uint32 param_list = 3;</code>
      * @return A list containing the paramList.
      */
     java.util.List<java.lang.Integer> getParamListList();
     /**
-     * <code>repeated uint32 param_list = 15;</code>
+     * <code>repeated uint32 param_list = 3;</code>
      * @return The count of paramList.
      */
     int getParamListCount();
     /**
-     * <code>repeated uint32 param_list = 15;</code>
+     * <code>repeated uint32 param_list = 3;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
     int getParamList(int index);
 
     /**
-     * <code>uint32 father_index = 14;</code>
-     * @return The fatherIndex.
+     * <code>repeated uint32 uid_list = 6;</code>
+     * @return A list containing the uidList.
      */
-    int getFatherIndex();
+    java.util.List<java.lang.Integer> getUidListList();
+    /**
+     * <code>repeated uint32 uid_list = 6;</code>
+     * @return The count of uidList.
+     */
+    int getUidListCount();
+    /**
+     * <code>repeated uint32 uid_list = 6;</code>
+     * @param index The index of the element to return.
+     * @return The uidList at the given index.
+     */
+    int getUidList(int index);
 
     /**
-     * <code>uint32 challenge_index = 3;</code>
+     * <code>uint32 challenge_index = 9;</code>
      * @return The challengeIndex.
      */
     int getChallengeIndex();
 
     /**
-     * <code>uint32 group_id = 6;</code>
+     * <code>uint32 group_id = 13;</code>
      * @return The groupId.
      */
     int getGroupId();
 
     /**
-     * <code>uint32 challenge_id = 12;</code>
-     * @return The challengeId.
+     * <code>uint32 father_index = 15;</code>
+     * @return The fatherIndex.
      */
-    int getChallengeId();
+    int getFatherIndex();
   }
   /**
+   * <pre>
+   * CmdId: 5228
+   * </pre>
+   *
    * Protobuf type {@code DungeonChallengeBeginNotify}
    */
   public static final class DungeonChallengeBeginNotify extends
@@ -110,8 +114,8 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       super(builder);
     }
     private DungeonChallengeBeginNotify() {
-      uidList_ = emptyIntList();
       paramList_ = emptyIntList();
+      uidList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,42 +136,23 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
               emu.grasscutter.net.proto.DungeonChallengeBeginNotifyOuterClass.DungeonChallengeBeginNotify.class, emu.grasscutter.net.proto.DungeonChallengeBeginNotifyOuterClass.DungeonChallengeBeginNotify.Builder.class);
     }
 
-    public static final int UID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList uidList_ =
-        emptyIntList();
+    public static final int CHALLENGE_ID_FIELD_NUMBER = 2;
+    private int challengeId_ = 0;
     /**
-     * <code>repeated uint32 uid_list = 2;</code>
-     * @return A list containing the uidList.
+     * <code>uint32 challenge_id = 2;</code>
+     * @return The challengeId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getUidListList() {
-      return uidList_;
+    public int getChallengeId() {
+      return challengeId_;
     }
-    /**
-     * <code>repeated uint32 uid_list = 2;</code>
-     * @return The count of uidList.
-     */
-    public int getUidListCount() {
-      return uidList_.size();
-    }
-    /**
-     * <code>repeated uint32 uid_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The uidList at the given index.
-     */
-    public int getUidList(int index) {
-      return uidList_.getInt(index);
-    }
-    private int uidListMemoizedSerializedSize = -1;
 
-    public static final int PARAM_LIST_FIELD_NUMBER = 15;
+    public static final int PARAM_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList paramList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 param_list = 15;</code>
+     * <code>repeated uint32 param_list = 3;</code>
      * @return A list containing the paramList.
      */
     @java.lang.Override
@@ -176,14 +161,14 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       return paramList_;
     }
     /**
-     * <code>repeated uint32 param_list = 15;</code>
+     * <code>repeated uint32 param_list = 3;</code>
      * @return The count of paramList.
      */
     public int getParamListCount() {
       return paramList_.size();
     }
     /**
-     * <code>repeated uint32 param_list = 15;</code>
+     * <code>repeated uint32 param_list = 3;</code>
      * @param index The index of the element to return.
      * @return The paramList at the given index.
      */
@@ -192,21 +177,40 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
     }
     private int paramListMemoizedSerializedSize = -1;
 
-    public static final int FATHER_INDEX_FIELD_NUMBER = 14;
-    private int fatherIndex_ = 0;
+    public static final int UID_LIST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList uidList_ =
+        emptyIntList();
     /**
-     * <code>uint32 father_index = 14;</code>
-     * @return The fatherIndex.
+     * <code>repeated uint32 uid_list = 6;</code>
+     * @return A list containing the uidList.
      */
     @java.lang.Override
-    public int getFatherIndex() {
-      return fatherIndex_;
+    public java.util.List<java.lang.Integer>
+        getUidListList() {
+      return uidList_;
     }
+    /**
+     * <code>repeated uint32 uid_list = 6;</code>
+     * @return The count of uidList.
+     */
+    public int getUidListCount() {
+      return uidList_.size();
+    }
+    /**
+     * <code>repeated uint32 uid_list = 6;</code>
+     * @param index The index of the element to return.
+     * @return The uidList at the given index.
+     */
+    public int getUidList(int index) {
+      return uidList_.getInt(index);
+    }
+    private int uidListMemoizedSerializedSize = -1;
 
-    public static final int CHALLENGE_INDEX_FIELD_NUMBER = 3;
+    public static final int CHALLENGE_INDEX_FIELD_NUMBER = 9;
     private int challengeIndex_ = 0;
     /**
-     * <code>uint32 challenge_index = 3;</code>
+     * <code>uint32 challenge_index = 9;</code>
      * @return The challengeIndex.
      */
     @java.lang.Override
@@ -214,10 +218,10 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       return challengeIndex_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 6;
+    public static final int GROUP_ID_FIELD_NUMBER = 13;
     private int groupId_ = 0;
     /**
-     * <code>uint32 group_id = 6;</code>
+     * <code>uint32 group_id = 13;</code>
      * @return The groupId.
      */
     @java.lang.Override
@@ -225,15 +229,15 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       return groupId_;
     }
 
-    public static final int CHALLENGE_ID_FIELD_NUMBER = 12;
-    private int challengeId_ = 0;
+    public static final int FATHER_INDEX_FIELD_NUMBER = 15;
+    private int fatherIndex_ = 0;
     /**
-     * <code>uint32 challenge_id = 12;</code>
-     * @return The challengeId.
+     * <code>uint32 father_index = 15;</code>
+     * @return The fatherIndex.
      */
     @java.lang.Override
-    public int getChallengeId() {
-      return challengeId_;
+    public int getFatherIndex() {
+      return fatherIndex_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -251,36 +255,54 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (challengeId_ != 0) {
+        output.writeUInt32(2, challengeId_);
+      }
+      if (getParamListList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(paramListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < paramList_.size(); i++) {
+        output.writeUInt32NoTag(paramList_.getInt(i));
+      }
       if (getUidListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(uidListMemoizedSerializedSize);
       }
       for (int i = 0; i < uidList_.size(); i++) {
         output.writeUInt32NoTag(uidList_.getInt(i));
       }
       if (challengeIndex_ != 0) {
-        output.writeUInt32(3, challengeIndex_);
+        output.writeUInt32(9, challengeIndex_);
       }
       if (groupId_ != 0) {
-        output.writeUInt32(6, groupId_);
-      }
-      if (challengeId_ != 0) {
-        output.writeUInt32(12, challengeId_);
+        output.writeUInt32(13, groupId_);
       }
       if (fatherIndex_ != 0) {
-        output.writeUInt32(14, fatherIndex_);
-      }
-      if (getParamListList().size() > 0) {
-        output.writeUInt32NoTag(122);
-        output.writeUInt32NoTag(paramListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < paramList_.size(); i++) {
-        output.writeUInt32NoTag(paramList_.getInt(i));
+        output.writeUInt32(15, fatherIndex_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (challengeId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, challengeId_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < paramList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(paramList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getParamListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        paramListMemoizedSerializedSize = dataSize;
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < uidList_.size(); i++) {
@@ -297,33 +319,15 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       }
       if (challengeIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, challengeIndex_);
+          .computeUInt32Size(9, challengeIndex_);
       }
       if (groupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, groupId_);
-      }
-      if (challengeId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, challengeId_);
+          .computeUInt32Size(13, groupId_);
       }
       if (fatherIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, fatherIndex_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < paramList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(paramList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getParamListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        paramListMemoizedSerializedSize = dataSize;
+          .computeUInt32Size(15, fatherIndex_);
       }
       return size;
     }
@@ -349,18 +353,18 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       }
       emu.grasscutter.net.proto.DungeonChallengeBeginNotifyOuterClass.DungeonChallengeBeginNotify other = (emu.grasscutter.net.proto.DungeonChallengeBeginNotifyOuterClass.DungeonChallengeBeginNotify) obj;
 
-      if (!getUidListList()
-          .equals(other.getUidListList())) return false;
+      if (getChallengeId()
+          != other.getChallengeId()) return false;
       if (!getParamListList()
           .equals(other.getParamListList())) return false;
-      if (getFatherIndex()
-          != other.getFatherIndex()) return false;
+      if (!getUidListList()
+          .equals(other.getUidListList())) return false;
       if (getChallengeIndex()
           != other.getChallengeIndex()) return false;
       if (getGroupId()
           != other.getGroupId()) return false;
-      if (getChallengeId()
-          != other.getChallengeId()) return false;
+      if (getFatherIndex()
+          != other.getFatherIndex()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -372,22 +376,22 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getUidListCount() > 0) {
-        hash = (37 * hash) + UID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getUidListList().hashCode();
-      }
+      hash = (37 * hash) + CHALLENGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getChallengeId();
       if (getParamListCount() > 0) {
         hash = (37 * hash) + PARAM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getParamListList().hashCode();
       }
-      hash = (37 * hash) + FATHER_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getFatherIndex();
+      if (getUidListCount() > 0) {
+        hash = (37 * hash) + UID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUidListList().hashCode();
+      }
       hash = (37 * hash) + CHALLENGE_INDEX_FIELD_NUMBER;
       hash = (53 * hash) + getChallengeIndex();
       hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGroupId();
-      hash = (37 * hash) + CHALLENGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getChallengeId();
+      hash = (37 * hash) + FATHER_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getFatherIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -486,6 +490,10 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5228
+     * </pre>
+     *
      * Protobuf type {@code DungeonChallengeBeginNotify}
      */
     public static final class Builder extends
@@ -519,12 +527,12 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        uidList_ = emptyIntList();
+        challengeId_ = 0;
         paramList_ = emptyIntList();
-        fatherIndex_ = 0;
+        uidList_ = emptyIntList();
         challengeIndex_ = 0;
         groupId_ = 0;
-        challengeId_ = 0;
+        fatherIndex_ = 0;
         return this;
       }
 
@@ -559,15 +567,15 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       private void buildPartial0(emu.grasscutter.net.proto.DungeonChallengeBeginNotifyOuterClass.DungeonChallengeBeginNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          uidList_.makeImmutable();
-          result.uidList_ = uidList_;
+          result.challengeId_ = challengeId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           paramList_.makeImmutable();
           result.paramList_ = paramList_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.fatherIndex_ = fatherIndex_;
+          uidList_.makeImmutable();
+          result.uidList_ = uidList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.challengeIndex_ = challengeIndex_;
@@ -576,7 +584,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
           result.groupId_ = groupId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.challengeId_ = challengeId_;
+          result.fatherIndex_ = fatherIndex_;
         }
       }
 
@@ -592,16 +600,8 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DungeonChallengeBeginNotifyOuterClass.DungeonChallengeBeginNotify other) {
         if (other == emu.grasscutter.net.proto.DungeonChallengeBeginNotifyOuterClass.DungeonChallengeBeginNotify.getDefaultInstance()) return this;
-        if (!other.uidList_.isEmpty()) {
-          if (uidList_.isEmpty()) {
-            uidList_ = other.uidList_;
-            uidList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureUidListIsMutable();
-            uidList_.addAll(other.uidList_);
-          }
-          onChanged();
+        if (other.getChallengeId() != 0) {
+          setChallengeId(other.getChallengeId());
         }
         if (!other.paramList_.isEmpty()) {
           if (paramList_.isEmpty()) {
@@ -614,8 +614,16 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
           }
           onChanged();
         }
-        if (other.getFatherIndex() != 0) {
-          setFatherIndex(other.getFatherIndex());
+        if (!other.uidList_.isEmpty()) {
+          if (uidList_.isEmpty()) {
+            uidList_ = other.uidList_;
+            uidList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureUidListIsMutable();
+            uidList_.addAll(other.uidList_);
+          }
+          onChanged();
         }
         if (other.getChallengeIndex() != 0) {
           setChallengeIndex(other.getChallengeIndex());
@@ -623,8 +631,8 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         if (other.getGroupId() != 0) {
           setGroupId(other.getGroupId());
         }
-        if (other.getChallengeId() != 0) {
-          setChallengeId(other.getChallengeId());
+        if (other.getFatherIndex() != 0) {
+          setFatherIndex(other.getFatherIndex());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -651,48 +659,17 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
                 done = true;
                 break;
               case 16: {
-                int v = input.readUInt32();
-                ensureUidListIsMutable();
-                uidList_.addInt(v);
+                challengeId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 16
-              case 18: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureUidListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  uidList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 18
               case 24: {
-                challengeIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 48: {
-                groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 48
-              case 96: {
-                challengeId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 96
-              case 112: {
-                fatherIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
-              case 120: {
                 int v = input.readUInt32();
                 ensureParamListIsMutable();
                 paramList_.addInt(v);
                 break;
-              } // case 120
-              case 122: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureParamListIsMutable();
@@ -701,7 +678,38 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
                 }
                 input.popLimit(limit);
                 break;
-              } // case 122
+              } // case 26
+              case 48: {
+                int v = input.readUInt32();
+                ensureUidListIsMutable();
+                uidList_.addInt(v);
+                break;
+              } // case 48
+              case 50: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureUidListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  uidList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 50
+              case 72: {
+                challengeIndex_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 104: {
+                groupId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 104
+              case 120: {
+                fatherIndex_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -719,86 +727,34 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
-      private void ensureUidListIsMutable() {
-        if (!uidList_.isModifiable()) {
-          uidList_ = makeMutableCopy(uidList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int challengeId_ ;
       /**
-       * <code>repeated uint32 uid_list = 2;</code>
-       * @return A list containing the uidList.
+       * <code>uint32 challenge_id = 2;</code>
+       * @return The challengeId.
        */
-      public java.util.List<java.lang.Integer>
-          getUidListList() {
-        uidList_.makeImmutable();
-        return uidList_;
+      @java.lang.Override
+      public int getChallengeId() {
+        return challengeId_;
       }
       /**
-       * <code>repeated uint32 uid_list = 2;</code>
-       * @return The count of uidList.
-       */
-      public int getUidListCount() {
-        return uidList_.size();
-      }
-      /**
-       * <code>repeated uint32 uid_list = 2;</code>
-       * @param index The index of the element to return.
-       * @return The uidList at the given index.
-       */
-      public int getUidList(int index) {
-        return uidList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 uid_list = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The uidList to set.
+       * <code>uint32 challenge_id = 2;</code>
+       * @param value The challengeId to set.
        * @return This builder for chaining.
        */
-      public Builder setUidList(
-          int index, int value) {
+      public Builder setChallengeId(int value) {
 
-        ensureUidListIsMutable();
-        uidList_.setInt(index, value);
+        challengeId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 uid_list = 2;</code>
-       * @param value The uidList to add.
+       * <code>uint32 challenge_id = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder addUidList(int value) {
-
-        ensureUidListIsMutable();
-        uidList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 uid_list = 2;</code>
-       * @param values The uidList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllUidList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureUidListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, uidList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 uid_list = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUidList() {
-        uidList_ = emptyIntList();
+      public Builder clearChallengeId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        challengeId_ = 0;
         onChanged();
         return this;
       }
@@ -811,7 +767,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 param_list = 15;</code>
+       * <code>repeated uint32 param_list = 3;</code>
        * @return A list containing the paramList.
        */
       public java.util.List<java.lang.Integer>
@@ -820,14 +776,14 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return paramList_;
       }
       /**
-       * <code>repeated uint32 param_list = 15;</code>
+       * <code>repeated uint32 param_list = 3;</code>
        * @return The count of paramList.
        */
       public int getParamListCount() {
         return paramList_.size();
       }
       /**
-       * <code>repeated uint32 param_list = 15;</code>
+       * <code>repeated uint32 param_list = 3;</code>
        * @param index The index of the element to return.
        * @return The paramList at the given index.
        */
@@ -835,7 +791,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return paramList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 param_list = 15;</code>
+       * <code>repeated uint32 param_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The paramList to set.
        * @return This builder for chaining.
@@ -850,7 +806,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 15;</code>
+       * <code>repeated uint32 param_list = 3;</code>
        * @param value The paramList to add.
        * @return This builder for chaining.
        */
@@ -863,7 +819,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 15;</code>
+       * <code>repeated uint32 param_list = 3;</code>
        * @param values The paramList to add.
        * @return This builder for chaining.
        */
@@ -877,7 +833,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated uint32 param_list = 15;</code>
+       * <code>repeated uint32 param_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearParamList() {
@@ -887,41 +843,93 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return this;
       }
 
-      private int fatherIndex_ ;
-      /**
-       * <code>uint32 father_index = 14;</code>
-       * @return The fatherIndex.
-       */
-      @java.lang.Override
-      public int getFatherIndex() {
-        return fatherIndex_;
+      private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
+      private void ensureUidListIsMutable() {
+        if (!uidList_.isModifiable()) {
+          uidList_ = makeMutableCopy(uidList_);
+        }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>uint32 father_index = 14;</code>
-       * @param value The fatherIndex to set.
+       * <code>repeated uint32 uid_list = 6;</code>
+       * @return A list containing the uidList.
+       */
+      public java.util.List<java.lang.Integer>
+          getUidListList() {
+        uidList_.makeImmutable();
+        return uidList_;
+      }
+      /**
+       * <code>repeated uint32 uid_list = 6;</code>
+       * @return The count of uidList.
+       */
+      public int getUidListCount() {
+        return uidList_.size();
+      }
+      /**
+       * <code>repeated uint32 uid_list = 6;</code>
+       * @param index The index of the element to return.
+       * @return The uidList at the given index.
+       */
+      public int getUidList(int index) {
+        return uidList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 uid_list = 6;</code>
+       * @param index The index to set the value at.
+       * @param value The uidList to set.
        * @return This builder for chaining.
        */
-      public Builder setFatherIndex(int value) {
+      public Builder setUidList(
+          int index, int value) {
 
-        fatherIndex_ = value;
+        ensureUidListIsMutable();
+        uidList_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 father_index = 14;</code>
+       * <code>repeated uint32 uid_list = 6;</code>
+       * @param value The uidList to add.
        * @return This builder for chaining.
        */
-      public Builder clearFatherIndex() {
+      public Builder addUidList(int value) {
+
+        ensureUidListIsMutable();
+        uidList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 uid_list = 6;</code>
+       * @param values The uidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUidList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureUidListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, uidList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 uid_list = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUidList() {
+        uidList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        fatherIndex_ = 0;
         onChanged();
         return this;
       }
 
       private int challengeIndex_ ;
       /**
-       * <code>uint32 challenge_index = 3;</code>
+       * <code>uint32 challenge_index = 9;</code>
        * @return The challengeIndex.
        */
       @java.lang.Override
@@ -929,7 +937,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return challengeIndex_;
       }
       /**
-       * <code>uint32 challenge_index = 3;</code>
+       * <code>uint32 challenge_index = 9;</code>
        * @param value The challengeIndex to set.
        * @return This builder for chaining.
        */
@@ -941,7 +949,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 challenge_index = 3;</code>
+       * <code>uint32 challenge_index = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearChallengeIndex() {
@@ -953,7 +961,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
 
       private int groupId_ ;
       /**
-       * <code>uint32 group_id = 6;</code>
+       * <code>uint32 group_id = 13;</code>
        * @return The groupId.
        */
       @java.lang.Override
@@ -961,7 +969,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return groupId_;
       }
       /**
-       * <code>uint32 group_id = 6;</code>
+       * <code>uint32 group_id = 13;</code>
        * @param value The groupId to set.
        * @return This builder for chaining.
        */
@@ -973,7 +981,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 group_id = 6;</code>
+       * <code>uint32 group_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
@@ -983,34 +991,34 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
         return this;
       }
 
-      private int challengeId_ ;
+      private int fatherIndex_ ;
       /**
-       * <code>uint32 challenge_id = 12;</code>
-       * @return The challengeId.
+       * <code>uint32 father_index = 15;</code>
+       * @return The fatherIndex.
        */
       @java.lang.Override
-      public int getChallengeId() {
-        return challengeId_;
+      public int getFatherIndex() {
+        return fatherIndex_;
       }
       /**
-       * <code>uint32 challenge_id = 12;</code>
-       * @param value The challengeId to set.
+       * <code>uint32 father_index = 15;</code>
+       * @param value The fatherIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setChallengeId(int value) {
+      public Builder setFatherIndex(int value) {
 
-        challengeId_ = value;
+        fatherIndex_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 challenge_id = 12;</code>
+       * <code>uint32 father_index = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearChallengeId() {
+      public Builder clearFatherIndex() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        challengeId_ = 0;
+        fatherIndex_ = 0;
         onChanged();
         return this;
       }
@@ -1081,10 +1089,10 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
   static {
     java.lang.String[] descriptorData = {
       "\n!DungeonChallengeBeginNotify.proto\"\232\001\n\033" +
-      "DungeonChallengeBeginNotify\022\020\n\010uid_list\030" +
-      "\002 \003(\r\022\022\n\nparam_list\030\017 \003(\r\022\024\n\014father_inde" +
-      "x\030\016 \001(\r\022\027\n\017challenge_index\030\003 \001(\r\022\020\n\010grou" +
-      "p_id\030\006 \001(\r\022\024\n\014challenge_id\030\014 \001(\rB\033\n\031emu." +
+      "DungeonChallengeBeginNotify\022\024\n\014challenge" +
+      "_id\030\002 \001(\r\022\022\n\nparam_list\030\003 \003(\r\022\020\n\010uid_lis" +
+      "t\030\006 \003(\r\022\027\n\017challenge_index\030\t \001(\r\022\020\n\010grou" +
+      "p_id\030\r \001(\r\022\024\n\014father_index\030\017 \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1096,7 +1104,7 @@ public final class DungeonChallengeBeginNotifyOuterClass extends com.google.prot
     internal_static_DungeonChallengeBeginNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DungeonChallengeBeginNotify_descriptor,
-        new java.lang.String[] { "UidList", "ParamList", "FatherIndex", "ChallengeIndex", "GroupId", "ChallengeId", });
+        new java.lang.String[] { "ChallengeId", "ParamList", "UidList", "ChallengeIndex", "GroupId", "FatherIndex", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

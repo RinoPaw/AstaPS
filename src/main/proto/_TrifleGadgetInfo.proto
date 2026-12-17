@@ -6,5 +6,5 @@ import "Item.proto";
 
 message _TrifleGadgetInfo {
   Item item = 1;
-  uint32 MICBGBIHOFE = 2;
+  uint32 FOHAOBHKGNH = 2;
 }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondStuffDropConfig.proto";
+
+message _BeyondStuffBagConfigTemplate {
+  uint32 max_stuff_slot_count = 1;
+  BeyondStuffDropConfig drop_config = 3;
+}

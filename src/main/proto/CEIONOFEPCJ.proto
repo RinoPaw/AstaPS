@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DGAMCANIJAK.proto";
+
+message CEIONOFEPCJ {
+  repeated DGAMCANIJAK level_info_list = 1;
+}

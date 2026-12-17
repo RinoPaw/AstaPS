@@ -31,21 +31,25 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+     * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
      * @return Whether the curLevelRecord field is set.
      */
     boolean hasCurLevelRecord();
     /**
-     * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+     * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
      * @return The curLevelRecord.
      */
     emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord getCurLevelRecord();
     /**
-     * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+     * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
      */
     emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecordOrBuilder getCurLevelRecordOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 28510
+   * </pre>
+   *
    * Protobuf type {@code TowerCurLevelRecordChangeNotify}
    */
   public static final class TowerCurLevelRecordChangeNotify extends
@@ -88,10 +92,10 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
     }
 
     private int bitField0_;
-    public static final int CUR_LEVEL_RECORD_FIELD_NUMBER = 14;
+    public static final int CUR_LEVEL_RECORD_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord curLevelRecord_;
     /**
-     * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+     * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
      * @return Whether the curLevelRecord field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+     * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
      * @return The curLevelRecord.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
       return curLevelRecord_ == null ? emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord.getDefaultInstance() : curLevelRecord_;
     }
     /**
-     * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+     * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecordOrBuilder getCurLevelRecordOrBuilder() {
@@ -129,7 +133,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getCurLevelRecord());
+        output.writeMessage(10, getCurLevelRecord());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getCurLevelRecord());
+          .computeMessageSize(10, getCurLevelRecord());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28510
+     * </pre>
+     *
      * Protobuf type {@code TowerCurLevelRecordChangeNotify}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
               case 0:
                 done = true;
                 break;
-              case 114: {
+              case 82: {
                 input.readMessage(
                     internalGetCurLevelRecordFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 114
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord, emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord.Builder, emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecordOrBuilder> curLevelRecordBuilder_;
       /**
-       * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+       * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
        * @return Whether the curLevelRecord field is set.
        */
       public boolean hasCurLevelRecord() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+       * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
        * @return The curLevelRecord.
        */
       public emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord getCurLevelRecord() {
@@ -453,7 +461,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
         }
       }
       /**
-       * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+       * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
        */
       public Builder setCurLevelRecord(emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord value) {
         if (curLevelRecordBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+       * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
        */
       public Builder setCurLevelRecord(
           emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+       * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
        */
       public Builder mergeCurLevelRecord(emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord value) {
         if (curLevelRecordBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+       * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
        */
       public Builder clearCurLevelRecord() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+       * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
        */
       public emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord.Builder getCurLevelRecordBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
         return internalGetCurLevelRecordFieldBuilder().getBuilder();
       }
       /**
-       * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+       * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
        */
       public emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecordOrBuilder getCurLevelRecordOrBuilder() {
         if (curLevelRecordBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
         }
       }
       /**
-       * <code>.TowerCurLevelRecord cur_level_record = 14;</code>
+       * <code>.TowerCurLevelRecord cur_level_record = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord, emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecord.Builder, emu.grasscutter.net.proto.TowerCurLevelRecordOuterClass.TowerCurLevelRecordOrBuilder> 
@@ -618,7 +626,7 @@ public final class TowerCurLevelRecordChangeNotifyOuterClass extends com.google.
       "\n%TowerCurLevelRecordChangeNotify.proto\032" +
       "\031TowerCurLevelRecord.proto\"Q\n\037TowerCurLe" +
       "velRecordChangeNotify\022.\n\020cur_level_recor" +
-      "d\030\016 \001(\0132\024.TowerCurLevelRecordB\033\n\031emu.gra" +
+      "d\030\n \001(\0132\024.TowerCurLevelRecordB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiVector2Data.proto";
+
+message BeyondLocalUiGraphicCastRegionData {
+  bool is_interactable = 501;
+  bool LLCJFFJDKKM = 502;
+  int32 region_size_type = 503;
+  BeyondLocalUiVector2Data IDLHPDADCDL = 504;
+  BeyondLocalUiVector2Data HIDKOJHMKDO = 505;
+}

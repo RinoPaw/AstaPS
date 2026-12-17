@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondMPActionBulletTriggerBulletPanel {
+  uint32 prefab_id = 1;
+  BeyondVector3Config offset = 2;
+  BeyondVector3Config angle_offset = 3;
+  BeyondEnumType born_type = 4;
+}

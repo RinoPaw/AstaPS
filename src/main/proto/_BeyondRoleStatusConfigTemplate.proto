@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AIFHODMHPFG.proto";
+import "BeyondBlueprintReferenceConfig.proto";
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondEnumType.proto";
+import "BeyondRoleStatusCellConfig.proto";
+
+message _BeyondRoleStatusConfigTemplate {
+  float BBCJKNLLKEG = 1;
+  bool is_infinite = 2;
+  bool IGMDHIKKPOI = 3;
+  float extend_duration = 4;
+  float max_duration = 5;
+  repeated BeyondConfigReferenceConfig PIKMLCGPPMC = 6;
+  repeated BeyondConfigReferenceConfig DKJNHOIONLK = 7;
+  bool ALMGAIFFHKC = 8;
+  uint32 NDNBCKBNNJK = 9;
+  AIFHODMHPFG JJEDJPFLMCA = 10;
+  uint32 CKCNIIDJGCO = 11;
+  bool BBCKHAJENEJ = 12;
+  bool NINHNCIAHLG = 13;
+  BeyondBlueprintReferenceConfig blueprint_reference = 14;
+  repeated BeyondRoleStatusCellConfig CDEABLFCEGI = 15;
+  bool JFEBGLAGNDP = 16;
+  repeated BeyondEnumType EIHIIELIJCD = 17;
+  bool PLDJNKKMFCG = 18;
+  uint32 KKMMKHDPKCB = 19;
+  repeated int32 FFLBFKCEKNC = 20;
+  uint32 icon_id = 21;
+}

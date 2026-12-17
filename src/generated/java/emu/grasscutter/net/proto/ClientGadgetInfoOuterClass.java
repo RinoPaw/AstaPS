@@ -31,19 +31,46 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
-     * @return Whether the bHJNCGINIJB field is set.
+     * <code>uint32 camp_id = 1;</code>
+     * @return The campId.
      */
-    boolean hasBHJNCGINIJB();
+    int getCampId();
+
     /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
-     * @return The bHJNCGINIJB.
+     * <code>uint32 camp_type = 2;</code>
+     * @return The campType.
      */
-    emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE getBHJNCGINIJB();
+    int getCampType();
+
     /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
+     * <code>uint64 guid = 3;</code>
+     * @return The guid.
      */
-    emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder getBHJNCGINIJBOrBuilder();
+    long getGuid();
+
+    /**
+     * <code>uint32 owner_entity_id = 4;</code>
+     * @return The ownerEntityId.
+     */
+    int getOwnerEntityId();
+
+    /**
+     * <code>uint32 target_entity_id = 5;</code>
+     * @return The targetEntityId.
+     */
+    int getTargetEntityId();
+
+    /**
+     * <code>bool async_load = 6;</code>
+     * @return The asyncLoad.
+     */
+    boolean getAsyncLoad();
+
+    /**
+     * <code>bool is_peer_id_from_player = 7;</code>
+     * @return The isPeerIdFromPlayer.
+     */
+    boolean getIsPeerIdFromPlayer();
 
     /**
      * <code>repeated uint32 target_entity_id_list = 8;</code>
@@ -80,52 +107,25 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
     int getTargetLockPointIndexList(int index);
 
     /**
-     * <code>uint32 KMDOFBPMGAI = 11;</code>
-     * @return The kMDOFBPMGAI.
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+     * @return Whether the kEOPOJGMBGI field is set.
      */
-    int getKMDOFBPMGAI();
+    boolean hasKEOPOJGMBGI();
+    /**
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+     * @return The kEOPOJGMBGI.
+     */
+    emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK getKEOPOJGMBGI();
+    /**
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+     */
+    emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder getKEOPOJGMBGIOrBuilder();
 
     /**
-     * <code>uint32 camp_type = 2;</code>
-     * @return The campType.
+     * <code>uint32 FMMIFHBNPCF = 11;</code>
+     * @return The fMMIFHBNPCF.
      */
-    int getCampType();
-
-    /**
-     * <code>uint64 guid = 3;</code>
-     * @return The guid.
-     */
-    long getGuid();
-
-    /**
-     * <code>uint32 owner_entity_id = 4;</code>
-     * @return The ownerEntityId.
-     */
-    int getOwnerEntityId();
-
-    /**
-     * <code>bool async_load = 6;</code>
-     * @return The asyncLoad.
-     */
-    boolean getAsyncLoad();
-
-    /**
-     * <code>bool is_peer_id_from_player = 7;</code>
-     * @return The isPeerIdFromPlayer.
-     */
-    boolean getIsPeerIdFromPlayer();
-
-    /**
-     * <code>uint32 target_entity_id = 5;</code>
-     * @return The targetEntityId.
-     */
-    int getTargetEntityId();
-
-    /**
-     * <code>uint32 camp_id = 1;</code>
-     * @return The campId.
-     */
-    int getCampId();
+    int getFMMIFHBNPCF();
   }
   /**
    * Protobuf type {@code ClientGadgetInfo}
@@ -172,30 +172,81 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int BHJNCGINIJB_FIELD_NUMBER = 10;
-    private emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE bHJNCGINIJB_;
+    public static final int CAMP_ID_FIELD_NUMBER = 1;
+    private int campId_ = 0;
     /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
-     * @return Whether the bHJNCGINIJB field is set.
+     * <code>uint32 camp_id = 1;</code>
+     * @return The campId.
      */
     @java.lang.Override
-    public boolean hasBHJNCGINIJB() {
-      return ((bitField0_ & 0x00000001) != 0);
+    public int getCampId() {
+      return campId_;
     }
+
+    public static final int CAMP_TYPE_FIELD_NUMBER = 2;
+    private int campType_ = 0;
     /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
-     * @return The bHJNCGINIJB.
+     * <code>uint32 camp_type = 2;</code>
+     * @return The campType.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE getBHJNCGINIJB() {
-      return bHJNCGINIJB_ == null ? emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance() : bHJNCGINIJB_;
+    public int getCampType() {
+      return campType_;
     }
+
+    public static final int GUID_FIELD_NUMBER = 3;
+    private long guid_ = 0L;
     /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
+     * <code>uint64 guid = 3;</code>
+     * @return The guid.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder getBHJNCGINIJBOrBuilder() {
-      return bHJNCGINIJB_ == null ? emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance() : bHJNCGINIJB_;
+    public long getGuid() {
+      return guid_;
+    }
+
+    public static final int OWNER_ENTITY_ID_FIELD_NUMBER = 4;
+    private int ownerEntityId_ = 0;
+    /**
+     * <code>uint32 owner_entity_id = 4;</code>
+     * @return The ownerEntityId.
+     */
+    @java.lang.Override
+    public int getOwnerEntityId() {
+      return ownerEntityId_;
+    }
+
+    public static final int TARGET_ENTITY_ID_FIELD_NUMBER = 5;
+    private int targetEntityId_ = 0;
+    /**
+     * <code>uint32 target_entity_id = 5;</code>
+     * @return The targetEntityId.
+     */
+    @java.lang.Override
+    public int getTargetEntityId() {
+      return targetEntityId_;
+    }
+
+    public static final int ASYNC_LOAD_FIELD_NUMBER = 6;
+    private boolean asyncLoad_ = false;
+    /**
+     * <code>bool async_load = 6;</code>
+     * @return The asyncLoad.
+     */
+    @java.lang.Override
+    public boolean getAsyncLoad() {
+      return asyncLoad_;
+    }
+
+    public static final int IS_PEER_ID_FROM_PLAYER_FIELD_NUMBER = 7;
+    private boolean isPeerIdFromPlayer_ = false;
+    /**
+     * <code>bool is_peer_id_from_player = 7;</code>
+     * @return The isPeerIdFromPlayer.
+     */
+    @java.lang.Override
+    public boolean getIsPeerIdFromPlayer() {
+      return isPeerIdFromPlayer_;
     }
 
     public static final int TARGET_ENTITY_ID_LIST_FIELD_NUMBER = 8;
@@ -258,92 +309,41 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
     }
     private int targetLockPointIndexListMemoizedSerializedSize = -1;
 
-    public static final int KMDOFBPMGAI_FIELD_NUMBER = 11;
-    private int kMDOFBPMGAI_ = 0;
+    public static final int KEOPOJGMBGI_FIELD_NUMBER = 10;
+    private emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK kEOPOJGMBGI_;
     /**
-     * <code>uint32 KMDOFBPMGAI = 11;</code>
-     * @return The kMDOFBPMGAI.
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+     * @return Whether the kEOPOJGMBGI field is set.
      */
     @java.lang.Override
-    public int getKMDOFBPMGAI() {
-      return kMDOFBPMGAI_;
+    public boolean hasKEOPOJGMBGI() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+     * @return The kEOPOJGMBGI.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK getKEOPOJGMBGI() {
+      return kEOPOJGMBGI_ == null ? emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance() : kEOPOJGMBGI_;
+    }
+    /**
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder getKEOPOJGMBGIOrBuilder() {
+      return kEOPOJGMBGI_ == null ? emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance() : kEOPOJGMBGI_;
     }
 
-    public static final int CAMP_TYPE_FIELD_NUMBER = 2;
-    private int campType_ = 0;
+    public static final int FMMIFHBNPCF_FIELD_NUMBER = 11;
+    private int fMMIFHBNPCF_ = 0;
     /**
-     * <code>uint32 camp_type = 2;</code>
-     * @return The campType.
+     * <code>uint32 FMMIFHBNPCF = 11;</code>
+     * @return The fMMIFHBNPCF.
      */
     @java.lang.Override
-    public int getCampType() {
-      return campType_;
-    }
-
-    public static final int GUID_FIELD_NUMBER = 3;
-    private long guid_ = 0L;
-    /**
-     * <code>uint64 guid = 3;</code>
-     * @return The guid.
-     */
-    @java.lang.Override
-    public long getGuid() {
-      return guid_;
-    }
-
-    public static final int OWNER_ENTITY_ID_FIELD_NUMBER = 4;
-    private int ownerEntityId_ = 0;
-    /**
-     * <code>uint32 owner_entity_id = 4;</code>
-     * @return The ownerEntityId.
-     */
-    @java.lang.Override
-    public int getOwnerEntityId() {
-      return ownerEntityId_;
-    }
-
-    public static final int ASYNC_LOAD_FIELD_NUMBER = 6;
-    private boolean asyncLoad_ = false;
-    /**
-     * <code>bool async_load = 6;</code>
-     * @return The asyncLoad.
-     */
-    @java.lang.Override
-    public boolean getAsyncLoad() {
-      return asyncLoad_;
-    }
-
-    public static final int IS_PEER_ID_FROM_PLAYER_FIELD_NUMBER = 7;
-    private boolean isPeerIdFromPlayer_ = false;
-    /**
-     * <code>bool is_peer_id_from_player = 7;</code>
-     * @return The isPeerIdFromPlayer.
-     */
-    @java.lang.Override
-    public boolean getIsPeerIdFromPlayer() {
-      return isPeerIdFromPlayer_;
-    }
-
-    public static final int TARGET_ENTITY_ID_FIELD_NUMBER = 5;
-    private int targetEntityId_ = 0;
-    /**
-     * <code>uint32 target_entity_id = 5;</code>
-     * @return The targetEntityId.
-     */
-    @java.lang.Override
-    public int getTargetEntityId() {
-      return targetEntityId_;
-    }
-
-    public static final int CAMP_ID_FIELD_NUMBER = 1;
-    private int campId_ = 0;
-    /**
-     * <code>uint32 camp_id = 1;</code>
-     * @return The campId.
-     */
-    @java.lang.Override
-    public int getCampId() {
-      return campId_;
+    public int getFMMIFHBNPCF() {
+      return fMMIFHBNPCF_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -397,10 +397,10 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
         output.writeUInt32NoTag(targetLockPointIndexList_.getInt(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getBHJNCGINIJB());
+        output.writeMessage(10, getKEOPOJGMBGI());
       }
-      if (kMDOFBPMGAI_ != 0) {
-        output.writeUInt32(11, kMDOFBPMGAI_);
+      if (fMMIFHBNPCF_ != 0) {
+        output.writeUInt32(11, fMMIFHBNPCF_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -464,11 +464,11 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getBHJNCGINIJB());
+          .computeMessageSize(10, getKEOPOJGMBGI());
       }
-      if (kMDOFBPMGAI_ != 0) {
+      if (fMMIFHBNPCF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, kMDOFBPMGAI_);
+          .computeUInt32Size(11, fMMIFHBNPCF_);
       }
       return size;
     }
@@ -494,31 +494,31 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.ClientGadgetInfoOuterClass.ClientGadgetInfo other = (emu.grasscutter.net.proto.ClientGadgetInfoOuterClass.ClientGadgetInfo) obj;
 
-      if (hasBHJNCGINIJB() != other.hasBHJNCGINIJB()) return false;
-      if (hasBHJNCGINIJB()) {
-        if (!getBHJNCGINIJB()
-            .equals(other.getBHJNCGINIJB())) return false;
-      }
-      if (!getTargetEntityIdListList()
-          .equals(other.getTargetEntityIdListList())) return false;
-      if (!getTargetLockPointIndexListList()
-          .equals(other.getTargetLockPointIndexListList())) return false;
-      if (getKMDOFBPMGAI()
-          != other.getKMDOFBPMGAI()) return false;
+      if (getCampId()
+          != other.getCampId()) return false;
       if (getCampType()
           != other.getCampType()) return false;
       if (getGuid()
           != other.getGuid()) return false;
       if (getOwnerEntityId()
           != other.getOwnerEntityId()) return false;
+      if (getTargetEntityId()
+          != other.getTargetEntityId()) return false;
       if (getAsyncLoad()
           != other.getAsyncLoad()) return false;
       if (getIsPeerIdFromPlayer()
           != other.getIsPeerIdFromPlayer()) return false;
-      if (getTargetEntityId()
-          != other.getTargetEntityId()) return false;
-      if (getCampId()
-          != other.getCampId()) return false;
+      if (!getTargetEntityIdListList()
+          .equals(other.getTargetEntityIdListList())) return false;
+      if (!getTargetLockPointIndexListList()
+          .equals(other.getTargetLockPointIndexListList())) return false;
+      if (hasKEOPOJGMBGI() != other.hasKEOPOJGMBGI()) return false;
+      if (hasKEOPOJGMBGI()) {
+        if (!getKEOPOJGMBGI()
+            .equals(other.getKEOPOJGMBGI())) return false;
+      }
+      if (getFMMIFHBNPCF()
+          != other.getFMMIFHBNPCF()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -530,10 +530,23 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasBHJNCGINIJB()) {
-        hash = (37 * hash) + BHJNCGINIJB_FIELD_NUMBER;
-        hash = (53 * hash) + getBHJNCGINIJB().hashCode();
-      }
+      hash = (37 * hash) + CAMP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCampId();
+      hash = (37 * hash) + CAMP_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getCampType();
+      hash = (37 * hash) + GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGuid());
+      hash = (37 * hash) + OWNER_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOwnerEntityId();
+      hash = (37 * hash) + TARGET_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetEntityId();
+      hash = (37 * hash) + ASYNC_LOAD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getAsyncLoad());
+      hash = (37 * hash) + IS_PEER_ID_FROM_PLAYER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsPeerIdFromPlayer());
       if (getTargetEntityIdListCount() > 0) {
         hash = (37 * hash) + TARGET_ENTITY_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTargetEntityIdListList().hashCode();
@@ -542,25 +555,12 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
         hash = (37 * hash) + TARGET_LOCK_POINT_INDEX_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTargetLockPointIndexListList().hashCode();
       }
-      hash = (37 * hash) + KMDOFBPMGAI_FIELD_NUMBER;
-      hash = (53 * hash) + getKMDOFBPMGAI();
-      hash = (37 * hash) + CAMP_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getCampType();
-      hash = (37 * hash) + GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getGuid());
-      hash = (37 * hash) + OWNER_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getOwnerEntityId();
-      hash = (37 * hash) + ASYNC_LOAD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getAsyncLoad());
-      hash = (37 * hash) + IS_PEER_ID_FROM_PLAYER_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsPeerIdFromPlayer());
-      hash = (37 * hash) + TARGET_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetEntityId();
-      hash = (37 * hash) + CAMP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCampId();
+      if (hasKEOPOJGMBGI()) {
+        hash = (37 * hash) + KEOPOJGMBGI_FIELD_NUMBER;
+        hash = (53 * hash) + getKEOPOJGMBGI().hashCode();
+      }
+      hash = (37 * hash) + FMMIFHBNPCF_FIELD_NUMBER;
+      hash = (53 * hash) + getFMMIFHBNPCF();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -691,28 +691,28 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetBHJNCGINIJBFieldBuilder();
+          internalGetKEOPOJGMBGIFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bHJNCGINIJB_ = null;
-        if (bHJNCGINIJBBuilder_ != null) {
-          bHJNCGINIJBBuilder_.dispose();
-          bHJNCGINIJBBuilder_ = null;
-        }
-        targetEntityIdList_ = emptyIntList();
-        targetLockPointIndexList_ = emptyIntList();
-        kMDOFBPMGAI_ = 0;
+        campId_ = 0;
         campType_ = 0;
         guid_ = 0L;
         ownerEntityId_ = 0;
+        targetEntityId_ = 0;
         asyncLoad_ = false;
         isPeerIdFromPlayer_ = false;
-        targetEntityId_ = 0;
-        campId_ = 0;
+        targetEntityIdList_ = emptyIntList();
+        targetLockPointIndexList_ = emptyIntList();
+        kEOPOJGMBGI_ = null;
+        if (kEOPOJGMBGIBuilder_ != null) {
+          kEOPOJGMBGIBuilder_.dispose();
+          kEOPOJGMBGIBuilder_ = null;
+        }
+        fMMIFHBNPCF_ = 0;
         return this;
       }
 
@@ -746,44 +746,44 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.ClientGadgetInfoOuterClass.ClientGadgetInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bHJNCGINIJB_ = bHJNCGINIJBBuilder_ == null
-              ? bHJNCGINIJB_
-              : bHJNCGINIJBBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.campId_ = campId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.campType_ = campType_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.guid_ = guid_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.ownerEntityId_ = ownerEntityId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.targetEntityId_ = targetEntityId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.asyncLoad_ = asyncLoad_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.isPeerIdFromPlayer_ = isPeerIdFromPlayer_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           targetEntityIdList_.makeImmutable();
           result.targetEntityIdList_ = targetEntityIdList_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           targetLockPointIndexList_.makeImmutable();
           result.targetLockPointIndexList_ = targetLockPointIndexList_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.kMDOFBPMGAI_ = kMDOFBPMGAI_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.campType_ = campType_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.guid_ = guid_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.ownerEntityId_ = ownerEntityId_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.asyncLoad_ = asyncLoad_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.isPeerIdFromPlayer_ = isPeerIdFromPlayer_;
-        }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.targetEntityId_ = targetEntityId_;
+          result.kEOPOJGMBGI_ = kEOPOJGMBGIBuilder_ == null
+              ? kEOPOJGMBGI_
+              : kEOPOJGMBGIBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.campId_ = campId_;
+          result.fMMIFHBNPCF_ = fMMIFHBNPCF_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -800,33 +800,8 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ClientGadgetInfoOuterClass.ClientGadgetInfo other) {
         if (other == emu.grasscutter.net.proto.ClientGadgetInfoOuterClass.ClientGadgetInfo.getDefaultInstance()) return this;
-        if (other.hasBHJNCGINIJB()) {
-          mergeBHJNCGINIJB(other.getBHJNCGINIJB());
-        }
-        if (!other.targetEntityIdList_.isEmpty()) {
-          if (targetEntityIdList_.isEmpty()) {
-            targetEntityIdList_ = other.targetEntityIdList_;
-            targetEntityIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureTargetEntityIdListIsMutable();
-            targetEntityIdList_.addAll(other.targetEntityIdList_);
-          }
-          onChanged();
-        }
-        if (!other.targetLockPointIndexList_.isEmpty()) {
-          if (targetLockPointIndexList_.isEmpty()) {
-            targetLockPointIndexList_ = other.targetLockPointIndexList_;
-            targetLockPointIndexList_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureTargetLockPointIndexListIsMutable();
-            targetLockPointIndexList_.addAll(other.targetLockPointIndexList_);
-          }
-          onChanged();
-        }
-        if (other.getKMDOFBPMGAI() != 0) {
-          setKMDOFBPMGAI(other.getKMDOFBPMGAI());
+        if (other.getCampId() != 0) {
+          setCampId(other.getCampId());
         }
         if (other.getCampType() != 0) {
           setCampType(other.getCampType());
@@ -837,17 +812,42 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
         if (other.getOwnerEntityId() != 0) {
           setOwnerEntityId(other.getOwnerEntityId());
         }
+        if (other.getTargetEntityId() != 0) {
+          setTargetEntityId(other.getTargetEntityId());
+        }
         if (other.getAsyncLoad() != false) {
           setAsyncLoad(other.getAsyncLoad());
         }
         if (other.getIsPeerIdFromPlayer() != false) {
           setIsPeerIdFromPlayer(other.getIsPeerIdFromPlayer());
         }
-        if (other.getTargetEntityId() != 0) {
-          setTargetEntityId(other.getTargetEntityId());
+        if (!other.targetEntityIdList_.isEmpty()) {
+          if (targetEntityIdList_.isEmpty()) {
+            targetEntityIdList_ = other.targetEntityIdList_;
+            targetEntityIdList_.makeImmutable();
+            bitField0_ |= 0x00000080;
+          } else {
+            ensureTargetEntityIdListIsMutable();
+            targetEntityIdList_.addAll(other.targetEntityIdList_);
+          }
+          onChanged();
         }
-        if (other.getCampId() != 0) {
-          setCampId(other.getCampId());
+        if (!other.targetLockPointIndexList_.isEmpty()) {
+          if (targetLockPointIndexList_.isEmpty()) {
+            targetLockPointIndexList_ = other.targetLockPointIndexList_;
+            targetLockPointIndexList_.makeImmutable();
+            bitField0_ |= 0x00000100;
+          } else {
+            ensureTargetLockPointIndexListIsMutable();
+            targetLockPointIndexList_.addAll(other.targetLockPointIndexList_);
+          }
+          onChanged();
+        }
+        if (other.hasKEOPOJGMBGI()) {
+          mergeKEOPOJGMBGI(other.getKEOPOJGMBGI());
+        }
+        if (other.getFMMIFHBNPCF() != 0) {
+          setFMMIFHBNPCF(other.getFMMIFHBNPCF());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -875,37 +875,37 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 campId_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 campType_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 guid_ = input.readUInt64();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 ownerEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 targetEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 asyncLoad_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
                 isPeerIdFromPlayer_ = input.readBool();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
@@ -942,14 +942,14 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
               } // case 74
               case 82: {
                 input.readMessage(
-                    internalGetBHJNCGINIJBFieldBuilder().getBuilder(),
+                    internalGetKEOPOJGMBGIFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 82
               case 88: {
-                kMDOFBPMGAI_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                fMMIFHBNPCF_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
                 break;
               } // case 88
               default: {
@@ -969,123 +969,228 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE bHJNCGINIJB_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder> bHJNCGINIJBBuilder_;
+      private int campId_ ;
       /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
-       * @return Whether the bHJNCGINIJB field is set.
+       * <code>uint32 camp_id = 1;</code>
+       * @return The campId.
        */
-      public boolean hasBHJNCGINIJB() {
-        return ((bitField0_ & 0x00000001) != 0);
+      @java.lang.Override
+      public int getCampId() {
+        return campId_;
       }
       /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
-       * @return The bHJNCGINIJB.
+       * <code>uint32 camp_id = 1;</code>
+       * @param value The campId to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE getBHJNCGINIJB() {
-        if (bHJNCGINIJBBuilder_ == null) {
-          return bHJNCGINIJB_ == null ? emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance() : bHJNCGINIJB_;
-        } else {
-          return bHJNCGINIJBBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
-       */
-      public Builder setBHJNCGINIJB(emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE value) {
-        if (bHJNCGINIJBBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          bHJNCGINIJB_ = value;
-        } else {
-          bHJNCGINIJBBuilder_.setMessage(value);
-        }
+      public Builder setCampId(int value) {
+
+        campId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
+       * <code>uint32 camp_id = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setBHJNCGINIJB(
-          emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder builderForValue) {
-        if (bHJNCGINIJBBuilder_ == null) {
-          bHJNCGINIJB_ = builderForValue.build();
-        } else {
-          bHJNCGINIJBBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
-       */
-      public Builder mergeBHJNCGINIJB(emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE value) {
-        if (bHJNCGINIJBBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            bHJNCGINIJB_ != null &&
-            bHJNCGINIJB_ != emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance()) {
-            getBHJNCGINIJBBuilder().mergeFrom(value);
-          } else {
-            bHJNCGINIJB_ = value;
-          }
-        } else {
-          bHJNCGINIJBBuilder_.mergeFrom(value);
-        }
-        if (bHJNCGINIJB_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
-       */
-      public Builder clearBHJNCGINIJB() {
+      public Builder clearCampId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        bHJNCGINIJB_ = null;
-        if (bHJNCGINIJBBuilder_ != null) {
-          bHJNCGINIJBBuilder_.dispose();
-          bHJNCGINIJBBuilder_ = null;
-        }
+        campId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int campType_ ;
+      /**
+       * <code>uint32 camp_type = 2;</code>
+       * @return The campType.
+       */
+      @java.lang.Override
+      public int getCampType() {
+        return campType_;
+      }
+      /**
+       * <code>uint32 camp_type = 2;</code>
+       * @param value The campType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCampType(int value) {
+
+        campType_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
+       * <code>uint32 camp_type = 2;</code>
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder getBHJNCGINIJBBuilder() {
-        bitField0_ |= 0x00000001;
+      public Builder clearCampType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        campType_ = 0;
         onChanged();
-        return internalGetBHJNCGINIJBFieldBuilder().getBuilder();
+        return this;
+      }
+
+      private long guid_ ;
+      /**
+       * <code>uint64 guid = 3;</code>
+       * @return The guid.
+       */
+      @java.lang.Override
+      public long getGuid() {
+        return guid_;
       }
       /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
+       * <code>uint64 guid = 3;</code>
+       * @param value The guid to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder getBHJNCGINIJBOrBuilder() {
-        if (bHJNCGINIJBBuilder_ != null) {
-          return bHJNCGINIJBBuilder_.getMessageOrBuilder();
-        } else {
-          return bHJNCGINIJB_ == null ?
-              emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance() : bHJNCGINIJB_;
-        }
+      public Builder setGuid(long value) {
+
+        guid_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
       }
       /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 10;</code>
+       * <code>uint64 guid = 3;</code>
+       * @return This builder for chaining.
        */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder> 
-          internalGetBHJNCGINIJBFieldBuilder() {
-        if (bHJNCGINIJBBuilder_ == null) {
-          bHJNCGINIJBBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder>(
-                  getBHJNCGINIJB(),
-                  getParentForChildren(),
-                  isClean());
-          bHJNCGINIJB_ = null;
-        }
-        return bHJNCGINIJBBuilder_;
+      public Builder clearGuid() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        guid_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private int ownerEntityId_ ;
+      /**
+       * <code>uint32 owner_entity_id = 4;</code>
+       * @return The ownerEntityId.
+       */
+      @java.lang.Override
+      public int getOwnerEntityId() {
+        return ownerEntityId_;
+      }
+      /**
+       * <code>uint32 owner_entity_id = 4;</code>
+       * @param value The ownerEntityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOwnerEntityId(int value) {
+
+        ownerEntityId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 owner_entity_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOwnerEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        ownerEntityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int targetEntityId_ ;
+      /**
+       * <code>uint32 target_entity_id = 5;</code>
+       * @return The targetEntityId.
+       */
+      @java.lang.Override
+      public int getTargetEntityId() {
+        return targetEntityId_;
+      }
+      /**
+       * <code>uint32 target_entity_id = 5;</code>
+       * @param value The targetEntityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetEntityId(int value) {
+
+        targetEntityId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 target_entity_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        targetEntityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean asyncLoad_ ;
+      /**
+       * <code>bool async_load = 6;</code>
+       * @return The asyncLoad.
+       */
+      @java.lang.Override
+      public boolean getAsyncLoad() {
+        return asyncLoad_;
+      }
+      /**
+       * <code>bool async_load = 6;</code>
+       * @param value The asyncLoad to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAsyncLoad(boolean value) {
+
+        asyncLoad_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool async_load = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAsyncLoad() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        asyncLoad_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isPeerIdFromPlayer_ ;
+      /**
+       * <code>bool is_peer_id_from_player = 7;</code>
+       * @return The isPeerIdFromPlayer.
+       */
+      @java.lang.Override
+      public boolean getIsPeerIdFromPlayer() {
+        return isPeerIdFromPlayer_;
+      }
+      /**
+       * <code>bool is_peer_id_from_player = 7;</code>
+       * @param value The isPeerIdFromPlayer to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsPeerIdFromPlayer(boolean value) {
+
+        isPeerIdFromPlayer_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_peer_id_from_player = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsPeerIdFromPlayer() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        isPeerIdFromPlayer_ = false;
+        onChanged();
+        return this;
       }
 
       private com.google.protobuf.Internal.IntList targetEntityIdList_ = emptyIntList();
@@ -1093,7 +1198,7 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
         if (!targetEntityIdList_.isModifiable()) {
           targetEntityIdList_ = makeMutableCopy(targetEntityIdList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000080;
       }
       /**
        * <code>repeated uint32 target_entity_id_list = 8;</code>
@@ -1130,7 +1235,7 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
 
         ensureTargetEntityIdListIsMutable();
         targetEntityIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1143,7 +1248,7 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
 
         ensureTargetEntityIdListIsMutable();
         targetEntityIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1157,7 +1262,7 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
         ensureTargetEntityIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, targetEntityIdList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1167,7 +1272,7 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearTargetEntityIdList() {
         targetEntityIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000080);
         onChanged();
         return this;
       }
@@ -1177,7 +1282,7 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
         if (!targetLockPointIndexList_.isModifiable()) {
           targetLockPointIndexList_ = makeMutableCopy(targetLockPointIndexList_);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000100;
       }
       /**
        * <code>repeated uint32 target_lock_point_index_list = 9;</code>
@@ -1214,7 +1319,7 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
 
         ensureTargetLockPointIndexListIsMutable();
         targetLockPointIndexList_.setInt(index, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1227,7 +1332,7 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
 
         ensureTargetLockPointIndexListIsMutable();
         targetLockPointIndexList_.addInt(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1241,7 +1346,7 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
         ensureTargetLockPointIndexListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, targetLockPointIndexList_);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1251,263 +1356,158 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearTargetLockPointIndexList() {
         targetLockPointIndexList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private int kMDOFBPMGAI_ ;
-      /**
-       * <code>uint32 KMDOFBPMGAI = 11;</code>
-       * @return The kMDOFBPMGAI.
-       */
-      @java.lang.Override
-      public int getKMDOFBPMGAI() {
-        return kMDOFBPMGAI_;
-      }
-      /**
-       * <code>uint32 KMDOFBPMGAI = 11;</code>
-       * @param value The kMDOFBPMGAI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKMDOFBPMGAI(int value) {
-
-        kMDOFBPMGAI_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 KMDOFBPMGAI = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKMDOFBPMGAI() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        kMDOFBPMGAI_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int campType_ ;
-      /**
-       * <code>uint32 camp_type = 2;</code>
-       * @return The campType.
-       */
-      @java.lang.Override
-      public int getCampType() {
-        return campType_;
-      }
-      /**
-       * <code>uint32 camp_type = 2;</code>
-       * @param value The campType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCampType(int value) {
-
-        campType_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 camp_type = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCampType() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        campType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private long guid_ ;
-      /**
-       * <code>uint64 guid = 3;</code>
-       * @return The guid.
-       */
-      @java.lang.Override
-      public long getGuid() {
-        return guid_;
-      }
-      /**
-       * <code>uint64 guid = 3;</code>
-       * @param value The guid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGuid(long value) {
-
-        guid_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 guid = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        guid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int ownerEntityId_ ;
-      /**
-       * <code>uint32 owner_entity_id = 4;</code>
-       * @return The ownerEntityId.
-       */
-      @java.lang.Override
-      public int getOwnerEntityId() {
-        return ownerEntityId_;
-      }
-      /**
-       * <code>uint32 owner_entity_id = 4;</code>
-       * @param value The ownerEntityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOwnerEntityId(int value) {
-
-        ownerEntityId_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 owner_entity_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOwnerEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        ownerEntityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean asyncLoad_ ;
-      /**
-       * <code>bool async_load = 6;</code>
-       * @return The asyncLoad.
-       */
-      @java.lang.Override
-      public boolean getAsyncLoad() {
-        return asyncLoad_;
-      }
-      /**
-       * <code>bool async_load = 6;</code>
-       * @param value The asyncLoad to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAsyncLoad(boolean value) {
-
-        asyncLoad_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool async_load = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAsyncLoad() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        asyncLoad_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isPeerIdFromPlayer_ ;
-      /**
-       * <code>bool is_peer_id_from_player = 7;</code>
-       * @return The isPeerIdFromPlayer.
-       */
-      @java.lang.Override
-      public boolean getIsPeerIdFromPlayer() {
-        return isPeerIdFromPlayer_;
-      }
-      /**
-       * <code>bool is_peer_id_from_player = 7;</code>
-       * @param value The isPeerIdFromPlayer to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsPeerIdFromPlayer(boolean value) {
-
-        isPeerIdFromPlayer_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_peer_id_from_player = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsPeerIdFromPlayer() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        isPeerIdFromPlayer_ = false;
         onChanged();
         return this;
       }
 
-      private int targetEntityId_ ;
+      private emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK kEOPOJGMBGI_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder> kEOPOJGMBGIBuilder_;
       /**
-       * <code>uint32 target_entity_id = 5;</code>
-       * @return The targetEntityId.
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+       * @return Whether the kEOPOJGMBGI field is set.
        */
-      @java.lang.Override
-      public int getTargetEntityId() {
-        return targetEntityId_;
+      public boolean hasKEOPOJGMBGI() {
+        return ((bitField0_ & 0x00000200) != 0);
       }
       /**
-       * <code>uint32 target_entity_id = 5;</code>
-       * @param value The targetEntityId to set.
-       * @return This builder for chaining.
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+       * @return The kEOPOJGMBGI.
        */
-      public Builder setTargetEntityId(int value) {
-
-        targetEntityId_ = value;
+      public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK getKEOPOJGMBGI() {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          return kEOPOJGMBGI_ == null ? emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance() : kEOPOJGMBGI_;
+        } else {
+          return kEOPOJGMBGIBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+       */
+      public Builder setKEOPOJGMBGI(emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK value) {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          kEOPOJGMBGI_ = value;
+        } else {
+          kEOPOJGMBGIBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 target_entity_id = 5;</code>
-       * @return This builder for chaining.
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
        */
-      public Builder clearTargetEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        targetEntityId_ = 0;
+      public Builder setKEOPOJGMBGI(
+          emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder builderForValue) {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          kEOPOJGMBGI_ = builderForValue.build();
+        } else {
+          kEOPOJGMBGIBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
-
-      private int campId_ ;
       /**
-       * <code>uint32 camp_id = 1;</code>
-       * @return The campId.
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
        */
-      @java.lang.Override
-      public int getCampId() {
-        return campId_;
+      public Builder mergeKEOPOJGMBGI(emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK value) {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          if (((bitField0_ & 0x00000200) != 0) &&
+            kEOPOJGMBGI_ != null &&
+            kEOPOJGMBGI_ != emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance()) {
+            getKEOPOJGMBGIBuilder().mergeFrom(value);
+          } else {
+            kEOPOJGMBGI_ = value;
+          }
+        } else {
+          kEOPOJGMBGIBuilder_.mergeFrom(value);
+        }
+        if (kEOPOJGMBGI_ != null) {
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>uint32 camp_id = 1;</code>
-       * @param value The campId to set.
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+       */
+      public Builder clearKEOPOJGMBGI() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        kEOPOJGMBGI_ = null;
+        if (kEOPOJGMBGIBuilder_ != null) {
+          kEOPOJGMBGIBuilder_.dispose();
+          kEOPOJGMBGIBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+       */
+      public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder getKEOPOJGMBGIBuilder() {
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return internalGetKEOPOJGMBGIFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+       */
+      public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder getKEOPOJGMBGIOrBuilder() {
+        if (kEOPOJGMBGIBuilder_ != null) {
+          return kEOPOJGMBGIBuilder_.getMessageOrBuilder();
+        } else {
+          return kEOPOJGMBGI_ == null ?
+              emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance() : kEOPOJGMBGI_;
+        }
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 10;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder> 
+          internalGetKEOPOJGMBGIFieldBuilder() {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          kEOPOJGMBGIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder>(
+                  getKEOPOJGMBGI(),
+                  getParentForChildren(),
+                  isClean());
+          kEOPOJGMBGI_ = null;
+        }
+        return kEOPOJGMBGIBuilder_;
+      }
+
+      private int fMMIFHBNPCF_ ;
+      /**
+       * <code>uint32 FMMIFHBNPCF = 11;</code>
+       * @return The fMMIFHBNPCF.
+       */
+      @java.lang.Override
+      public int getFMMIFHBNPCF() {
+        return fMMIFHBNPCF_;
+      }
+      /**
+       * <code>uint32 FMMIFHBNPCF = 11;</code>
+       * @param value The fMMIFHBNPCF to set.
        * @return This builder for chaining.
        */
-      public Builder setCampId(int value) {
+      public Builder setFMMIFHBNPCF(int value) {
 
-        campId_ = value;
+        fMMIFHBNPCF_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 camp_id = 1;</code>
+       * <code>uint32 FMMIFHBNPCF = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCampId() {
+      public Builder clearFMMIFHBNPCF() {
         bitField0_ = (bitField0_ & ~0x00000400);
-        campId_ = 0;
+        fMMIFHBNPCF_ = 0;
         onChanged();
         return this;
       }
@@ -1577,30 +1577,30 @@ public final class ClientGadgetInfoOuterClass extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026ClientGadgetInfo.proto\032\021CEAFBJOBFJE.pr" +
-      "oto\"\250\002\n\020ClientGadgetInfo\022!\n\013BHJNCGINIJB\030" +
-      "\n \001(\0132\014.CEAFBJOBFJE\022\035\n\025target_entity_id_" +
-      "list\030\010 \003(\r\022$\n\034target_lock_point_index_li" +
-      "st\030\t \003(\r\022\023\n\013KMDOFBPMGAI\030\013 \001(\r\022\021\n\tcamp_ty" +
-      "pe\030\002 \001(\r\022\014\n\004guid\030\003 \001(\004\022\027\n\017owner_entity_i" +
-      "d\030\004 \001(\r\022\022\n\nasync_load\030\006 \001(\010\022\036\n\026is_peer_i" +
-      "d_from_player\030\007 \001(\010\022\030\n\020target_entity_id\030" +
-      "\005 \001(\r\022\017\n\007camp_id\030\001 \001(\rB\033\n\031emu.grasscutte" +
+      "\n\026ClientGadgetInfo.proto\032\021BJPDGOMLPGK.pr" +
+      "oto\"\250\002\n\020ClientGadgetInfo\022\017\n\007camp_id\030\001 \001(" +
+      "\r\022\021\n\tcamp_type\030\002 \001(\r\022\014\n\004guid\030\003 \001(\004\022\027\n\017ow" +
+      "ner_entity_id\030\004 \001(\r\022\030\n\020target_entity_id\030" +
+      "\005 \001(\r\022\022\n\nasync_load\030\006 \001(\010\022\036\n\026is_peer_id_" +
+      "from_player\030\007 \001(\010\022\035\n\025target_entity_id_li" +
+      "st\030\010 \003(\r\022$\n\034target_lock_point_index_list" +
+      "\030\t \003(\r\022!\n\013KEOPOJGMBGI\030\n \001(\0132\014.BJPDGOMLPG" +
+      "K\022\023\n\013FMMIFHBNPCF\030\013 \001(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.getDescriptor(),
         });
     internal_static_ClientGadgetInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_ClientGadgetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ClientGadgetInfo_descriptor,
-        new java.lang.String[] { "BHJNCGINIJB", "TargetEntityIdList", "TargetLockPointIndexList", "KMDOFBPMGAI", "CampType", "Guid", "OwnerEntityId", "AsyncLoad", "IsPeerIdFromPlayer", "TargetEntityId", "CampId", });
+        new java.lang.String[] { "CampId", "CampType", "Guid", "OwnerEntityId", "TargetEntityId", "AsyncLoad", "IsPeerIdFromPlayer", "TargetEntityIdList", "TargetLockPointIndexList", "KEOPOJGMBGI", "FMMIFHBNPCF", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

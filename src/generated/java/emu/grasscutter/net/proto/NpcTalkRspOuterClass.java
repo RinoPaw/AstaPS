@@ -31,30 +31,34 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 npc_entity_id = 14;</code>
-     * @return The npcEntityId.
+     * <code>uint32 cur_talk_id = 5;</code>
+     * @return The curTalkId.
      */
-    int getNpcEntityId();
+    int getCurTalkId();
 
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 6;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 cur_talk_id = 9;</code>
-     * @return The curTalkId.
+     * <code>uint32 npc_entity_id = 11;</code>
+     * @return The npcEntityId.
      */
-    int getCurTalkId();
+    int getNpcEntityId();
   }
   /**
+   * <pre>
+   * CmdId: 179
+   * </pre>
+   *
    * Protobuf type {@code NpcTalkRsp}
    */
   public static final class NpcTalkRsp extends
@@ -96,10 +100,10 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.NpcTalkRspOuterClass.NpcTalkRsp.class, emu.grasscutter.net.proto.NpcTalkRspOuterClass.NpcTalkRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -107,21 +111,21 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
       return retcode_;
     }
 
-    public static final int NPC_ENTITY_ID_FIELD_NUMBER = 14;
-    private int npcEntityId_ = 0;
+    public static final int CUR_TALK_ID_FIELD_NUMBER = 5;
+    private int curTalkId_ = 0;
     /**
-     * <code>uint32 npc_entity_id = 14;</code>
-     * @return The npcEntityId.
+     * <code>uint32 cur_talk_id = 5;</code>
+     * @return The curTalkId.
      */
     @java.lang.Override
-    public int getNpcEntityId() {
-      return npcEntityId_;
+    public int getCurTalkId() {
+      return curTalkId_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 5;
+    public static final int ENTITY_ID_FIELD_NUMBER = 6;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 6;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -129,15 +133,15 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
       return entityId_;
     }
 
-    public static final int CUR_TALK_ID_FIELD_NUMBER = 9;
-    private int curTalkId_ = 0;
+    public static final int NPC_ENTITY_ID_FIELD_NUMBER = 11;
+    private int npcEntityId_ = 0;
     /**
-     * <code>uint32 cur_talk_id = 9;</code>
-     * @return The curTalkId.
+     * <code>uint32 npc_entity_id = 11;</code>
+     * @return The npcEntityId.
      */
     @java.lang.Override
-    public int getCurTalkId() {
-      return curTalkId_;
+    public int getNpcEntityId() {
+      return npcEntityId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +158,37 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (entityId_ != 0) {
-        output.writeUInt32(5, entityId_);
+      if (retcode_ != 0) {
+        output.writeInt32(1, retcode_);
       }
       if (curTalkId_ != 0) {
-        output.writeUInt32(9, curTalkId_);
+        output.writeUInt32(5, curTalkId_);
       }
-      if (retcode_ != 0) {
-        output.writeInt32(10, retcode_);
+      if (entityId_ != 0) {
+        output.writeUInt32(6, entityId_);
       }
       if (npcEntityId_ != 0) {
-        output.writeUInt32(14, npcEntityId_);
+        output.writeUInt32(11, npcEntityId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityId_ != 0) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, entityId_);
+          .computeInt32Size(1, retcode_);
       }
       if (curTalkId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, curTalkId_);
+          .computeUInt32Size(5, curTalkId_);
       }
-      if (retcode_ != 0) {
+      if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, retcode_);
+          .computeUInt32Size(6, entityId_);
       }
       if (npcEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, npcEntityId_);
+          .computeUInt32Size(11, npcEntityId_);
       }
       return size;
     }
@@ -212,12 +216,12 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
 
       if (getRetcode()
           != other.getRetcode()) return false;
-      if (getNpcEntityId()
-          != other.getNpcEntityId()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
       if (getCurTalkId()
           != other.getCurTalkId()) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
+      if (getNpcEntityId()
+          != other.getNpcEntityId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +235,12 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + NPC_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getNpcEntityId();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
       hash = (37 * hash) + CUR_TALK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCurTalkId();
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
+      hash = (37 * hash) + NPC_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getNpcEntityId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -335,6 +339,10 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 179
+     * </pre>
+     *
      * Protobuf type {@code NpcTalkRsp}
      */
     public static final class Builder extends
@@ -369,9 +377,9 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        npcEntityId_ = 0;
-        entityId_ = 0;
         curTalkId_ = 0;
+        entityId_ = 0;
+        npcEntityId_ = 0;
         return this;
       }
 
@@ -409,13 +417,13 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
           result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.npcEntityId_ = npcEntityId_;
+          result.curTalkId_ = curTalkId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.curTalkId_ = curTalkId_;
+          result.npcEntityId_ = npcEntityId_;
         }
       }
 
@@ -434,14 +442,14 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
-        if (other.getNpcEntityId() != 0) {
-          setNpcEntityId(other.getNpcEntityId());
+        if (other.getCurTalkId() != 0) {
+          setCurTalkId(other.getCurTalkId());
         }
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
         }
-        if (other.getCurTalkId() != 0) {
-          setCurTalkId(other.getCurTalkId());
+        if (other.getNpcEntityId() != 0) {
+          setNpcEntityId(other.getNpcEntityId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -467,26 +475,26 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 40: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 72: {
-                curTalkId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 72
-              case 80: {
+              case 8: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 112: {
-                npcEntityId_ = input.readUInt32();
+              } // case 8
+              case 40: {
+                curTalkId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 40
+              case 48: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 88: {
+                npcEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -506,7 +514,7 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -514,7 +522,7 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -536,41 +544,41 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private int npcEntityId_ ;
+      private int curTalkId_ ;
       /**
-       * <code>uint32 npc_entity_id = 14;</code>
-       * @return The npcEntityId.
+       * <code>uint32 cur_talk_id = 5;</code>
+       * @return The curTalkId.
        */
       @java.lang.Override
-      public int getNpcEntityId() {
-        return npcEntityId_;
+      public int getCurTalkId() {
+        return curTalkId_;
       }
       /**
-       * <code>uint32 npc_entity_id = 14;</code>
-       * @param value The npcEntityId to set.
+       * <code>uint32 cur_talk_id = 5;</code>
+       * @param value The curTalkId to set.
        * @return This builder for chaining.
        */
-      public Builder setNpcEntityId(int value) {
+      public Builder setCurTalkId(int value) {
 
-        npcEntityId_ = value;
+        curTalkId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 npc_entity_id = 14;</code>
+       * <code>uint32 cur_talk_id = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNpcEntityId() {
+      public Builder clearCurTalkId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        npcEntityId_ = 0;
+        curTalkId_ = 0;
         onChanged();
         return this;
       }
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -578,7 +586,7 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -590,7 +598,7 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -600,34 +608,34 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private int curTalkId_ ;
+      private int npcEntityId_ ;
       /**
-       * <code>uint32 cur_talk_id = 9;</code>
-       * @return The curTalkId.
+       * <code>uint32 npc_entity_id = 11;</code>
+       * @return The npcEntityId.
        */
       @java.lang.Override
-      public int getCurTalkId() {
-        return curTalkId_;
+      public int getNpcEntityId() {
+        return npcEntityId_;
       }
       /**
-       * <code>uint32 cur_talk_id = 9;</code>
-       * @param value The curTalkId to set.
+       * <code>uint32 npc_entity_id = 11;</code>
+       * @param value The npcEntityId to set.
        * @return This builder for chaining.
        */
-      public Builder setCurTalkId(int value) {
+      public Builder setNpcEntityId(int value) {
 
-        curTalkId_ = value;
+        npcEntityId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cur_talk_id = 9;</code>
+       * <code>uint32 npc_entity_id = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurTalkId() {
+      public Builder clearNpcEntityId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        curTalkId_ = 0;
+        npcEntityId_ = 0;
         onChanged();
         return this;
       }
@@ -698,8 +706,8 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\020NpcTalkRsp.proto\"\\\n\nNpcTalkRsp\022\017\n\007retc" +
-      "ode\030\n \001(\005\022\025\n\rnpc_entity_id\030\016 \001(\r\022\021\n\tenti" +
-      "ty_id\030\005 \001(\r\022\023\n\013cur_talk_id\030\t \001(\rB\033\n\031emu." +
+      "ode\030\001 \001(\005\022\023\n\013cur_talk_id\030\005 \001(\r\022\021\n\tentity" +
+      "_id\030\006 \001(\r\022\025\n\rnpc_entity_id\030\013 \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -711,7 +719,7 @@ public final class NpcTalkRspOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_NpcTalkRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_NpcTalkRsp_descriptor,
-        new java.lang.String[] { "Retcode", "NpcEntityId", "EntityId", "CurTalkId", });
+        new java.lang.String[] { "Retcode", "CurTalkId", "EntityId", "NpcEntityId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

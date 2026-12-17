@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message LJJBGKBJCOI {
+  uint32 NMCJEAOHDHE = 1;
+  string KJKEEFBPOIM = 2;
+  string DKAOBDEOABM = 3;
+  string _normal_profile_picture_url = 4;
+  string _small_profile_picture_url = 5;
+  bool is_custom_profile_picture = 6;
+}

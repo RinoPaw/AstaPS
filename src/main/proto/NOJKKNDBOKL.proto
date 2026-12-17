@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum NOJKKNDBOKL {
+  NOJKKNDBOKL_NONE = 0;
+  NOJKKNDBOKL_HINT = 1;
+  NOJKKNDBOKL_FINISH = 2;
+}

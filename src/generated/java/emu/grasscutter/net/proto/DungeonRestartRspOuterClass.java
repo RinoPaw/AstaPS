@@ -31,24 +31,28 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 3;</code>
-     * @return The retcode.
+     * <code>uint32 point_id = 5;</code>
+     * @return The pointId.
      */
-    int getRetcode();
+    int getPointId();
 
     /**
-     * <code>uint32 dungeon_id = 9;</code>
+     * <code>uint32 dungeon_id = 11;</code>
      * @return The dungeonId.
      */
     int getDungeonId();
 
     /**
-     * <code>uint32 point_id = 11;</code>
-     * @return The pointId.
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
      */
-    int getPointId();
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 23919
+   * </pre>
+   *
    * Protobuf type {@code DungeonRestartRsp}
    */
   public static final class DungeonRestartRsp extends
@@ -90,21 +94,21 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.DungeonRestartRspOuterClass.DungeonRestartRsp.class, emu.grasscutter.net.proto.DungeonRestartRspOuterClass.DungeonRestartRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
-    private int retcode_ = 0;
+    public static final int POINT_ID_FIELD_NUMBER = 5;
+    private int pointId_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
-     * @return The retcode.
+     * <code>uint32 point_id = 5;</code>
+     * @return The pointId.
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public int getPointId() {
+      return pointId_;
     }
 
-    public static final int DUNGEON_ID_FIELD_NUMBER = 9;
+    public static final int DUNGEON_ID_FIELD_NUMBER = 11;
     private int dungeonId_ = 0;
     /**
-     * <code>uint32 dungeon_id = 9;</code>
+     * <code>uint32 dungeon_id = 11;</code>
      * @return The dungeonId.
      */
     @java.lang.Override
@@ -112,15 +116,15 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
       return dungeonId_;
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 11;
-    private int pointId_ = 0;
+    public static final int RETCODE_FIELD_NUMBER = 14;
+    private int retcode_ = 0;
     /**
-     * <code>uint32 point_id = 11;</code>
-     * @return The pointId.
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
      */
     @java.lang.Override
-    public int getPointId() {
-      return pointId_;
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
+      if (pointId_ != 0) {
+        output.writeUInt32(5, pointId_);
       }
       if (dungeonId_ != 0) {
-        output.writeUInt32(9, dungeonId_);
+        output.writeUInt32(11, dungeonId_);
       }
-      if (pointId_ != 0) {
-        output.writeUInt32(11, pointId_);
+      if (retcode_ != 0) {
+        output.writeInt32(14, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
+      if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
+          .computeUInt32Size(5, pointId_);
       }
       if (dungeonId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, dungeonId_);
+          .computeUInt32Size(11, dungeonId_);
       }
-      if (pointId_ != 0) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, pointId_);
+          .computeInt32Size(14, retcode_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.DungeonRestartRspOuterClass.DungeonRestartRsp other = (emu.grasscutter.net.proto.DungeonRestartRspOuterClass.DungeonRestartRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
-      if (getDungeonId()
-          != other.getDungeonId()) return false;
       if (getPointId()
           != other.getPointId()) return false;
+      if (getDungeonId()
+          != other.getDungeonId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +207,12 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDungeonId();
       hash = (37 * hash) + POINT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPointId();
+      hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDungeonId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23919
+     * </pre>
+     *
      * Protobuf type {@code DungeonRestartRsp}
      */
     public static final class Builder extends
@@ -340,9 +348,9 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
-        dungeonId_ = 0;
         pointId_ = 0;
+        dungeonId_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -377,13 +385,13 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.DungeonRestartRspOuterClass.DungeonRestartRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.pointId_ = pointId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.dungeonId_ = dungeonId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.pointId_ = pointId_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -399,14 +407,14 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DungeonRestartRspOuterClass.DungeonRestartRsp other) {
         if (other == emu.grasscutter.net.proto.DungeonRestartRspOuterClass.DungeonRestartRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (other.getPointId() != 0) {
+          setPointId(other.getPointId());
         }
         if (other.getDungeonId() != 0) {
           setDungeonId(other.getDungeonId());
         }
-        if (other.getPointId() != 0) {
-          setPointId(other.getPointId());
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +440,21 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 24: {
-                retcode_ = input.readInt32();
+              case 40: {
+                pointId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 72: {
+              } // case 40
+              case 88: {
                 dungeonId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 88: {
-                pointId_ = input.readUInt32();
+              } // case 88
+              case 112: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,41 +472,41 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int retcode_ ;
+      private int pointId_ ;
       /**
-       * <code>int32 retcode = 3;</code>
-       * @return The retcode.
+       * <code>uint32 point_id = 5;</code>
+       * @return The pointId.
        */
       @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      public int getPointId() {
+        return pointId_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
-       * @param value The retcode to set.
+       * <code>uint32 point_id = 5;</code>
+       * @param value The pointId to set.
        * @return This builder for chaining.
        */
-      public Builder setRetcode(int value) {
+      public Builder setPointId(int value) {
 
-        retcode_ = value;
+        pointId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>uint32 point_id = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearPointId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
+        pointId_ = 0;
         onChanged();
         return this;
       }
 
       private int dungeonId_ ;
       /**
-       * <code>uint32 dungeon_id = 9;</code>
+       * <code>uint32 dungeon_id = 11;</code>
        * @return The dungeonId.
        */
       @java.lang.Override
@@ -506,7 +514,7 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
         return dungeonId_;
       }
       /**
-       * <code>uint32 dungeon_id = 9;</code>
+       * <code>uint32 dungeon_id = 11;</code>
        * @param value The dungeonId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +526,7 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 dungeon_id = 9;</code>
+       * <code>uint32 dungeon_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
@@ -528,34 +536,34 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private int pointId_ ;
+      private int retcode_ ;
       /**
-       * <code>uint32 point_id = 11;</code>
-       * @return The pointId.
+       * <code>int32 retcode = 14;</code>
+       * @return The retcode.
        */
       @java.lang.Override
-      public int getPointId() {
-        return pointId_;
+      public int getRetcode() {
+        return retcode_;
       }
       /**
-       * <code>uint32 point_id = 11;</code>
-       * @param value The pointId to set.
+       * <code>int32 retcode = 14;</code>
+       * @param value The retcode to set.
        * @return This builder for chaining.
        */
-      public Builder setPointId(int value) {
+      public Builder setRetcode(int value) {
 
-        pointId_ = value;
+        retcode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 point_id = 11;</code>
+       * <code>int32 retcode = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPointId() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        pointId_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +634,8 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027DungeonRestartRsp.proto\"J\n\021DungeonRest" +
-      "artRsp\022\017\n\007retcode\030\003 \001(\005\022\022\n\ndungeon_id\030\t " +
-      "\001(\r\022\020\n\010point_id\030\013 \001(\rB\033\n\031emu.grasscutter" +
+      "artRsp\022\020\n\010point_id\030\005 \001(\r\022\022\n\ndungeon_id\030\013" +
+      " \001(\r\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class DungeonRestartRspOuterClass extends com.google.protobuf.Gener
     internal_static_DungeonRestartRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DungeonRestartRsp_descriptor,
-        new java.lang.String[] { "Retcode", "DungeonId", "PointId", });
+        new java.lang.String[] { "PointId", "DungeonId", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

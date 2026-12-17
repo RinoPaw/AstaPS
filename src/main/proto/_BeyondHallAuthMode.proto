@@ -1,12 +1,10 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-// Pinned author 7.2 reference; unresolved field names retained.
-message _BeyondHallAuthMode {
-  enum Value {
-    HallAuthModeNone = 0;
-    HallAuthModeOnlyInvite = 1;
-    HallAuthModeNeedPasscode = 2;
-    HallAuthModeFreedom = 3;
-  }
+enum _BeyondHallAuthMode {
+  _BeyondHallAuthMode_HALL_AUTH_MODE_NONE = 0;
+  _BeyondHallAuthMode_HALL_AUTH_MODE_ONLY_INVITE = 1;
+  _BeyondHallAuthMode_HALL_AUTH_MODE_NEED_PASSCODE = 2;
+  _BeyondHallAuthMode_HALL_AUTH_MODE_FREEDOM = 3;
 }

@@ -31,18 +31,22 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>double total_tick_time = 1;</code>
-     * @return The totalTickTime.
-     */
-    double getTotalTickTime();
-
-    /**
-     * <code>uint32 enter_scene_token = 6;</code>
+     * <code>uint32 enter_scene_token = 1;</code>
      * @return The enterSceneToken.
      */
     int getEnterSceneToken();
+
+    /**
+     * <code>double total_tick_time = 6;</code>
+     * @return The totalTickTime.
+     */
+    double getTotalTickTime();
   }
   /**
+   * <pre>
+   * CmdId: 21559
+   * </pre>
+   *
    * Protobuf type {@code PostEnterSceneReq}
    */
   public static final class PostEnterSceneReq extends
@@ -84,26 +88,26 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.PostEnterSceneReqOuterClass.PostEnterSceneReq.class, emu.grasscutter.net.proto.PostEnterSceneReqOuterClass.PostEnterSceneReq.Builder.class);
     }
 
-    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 1;
-    private double totalTickTime_ = 0D;
-    /**
-     * <code>double total_tick_time = 1;</code>
-     * @return The totalTickTime.
-     */
-    @java.lang.Override
-    public double getTotalTickTime() {
-      return totalTickTime_;
-    }
-
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 6;
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 1;
     private int enterSceneToken_ = 0;
     /**
-     * <code>uint32 enter_scene_token = 6;</code>
+     * <code>uint32 enter_scene_token = 1;</code>
      * @return The enterSceneToken.
      */
     @java.lang.Override
     public int getEnterSceneToken() {
       return enterSceneToken_;
+    }
+
+    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 6;
+    private double totalTickTime_ = 0D;
+    /**
+     * <code>double total_tick_time = 6;</code>
+     * @return The totalTickTime.
+     */
+    @java.lang.Override
+    public double getTotalTickTime() {
+      return totalTickTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +124,23 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
-        output.writeDouble(1, totalTickTime_);
-      }
       if (enterSceneToken_ != 0) {
-        output.writeUInt32(6, enterSceneToken_);
+        output.writeUInt32(1, enterSceneToken_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
+        output.writeDouble(6, totalTickTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeDoubleSize(1, totalTickTime_);
-      }
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, enterSceneToken_);
+          .computeUInt32Size(1, enterSceneToken_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(6, totalTickTime_);
       }
       return size;
     }
@@ -162,11 +166,11 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.PostEnterSceneReqOuterClass.PostEnterSceneReq other = (emu.grasscutter.net.proto.PostEnterSceneReqOuterClass.PostEnterSceneReq) obj;
 
+      if (getEnterSceneToken()
+          != other.getEnterSceneToken()) return false;
       if (java.lang.Double.doubleToLongBits(getTotalTickTime())
           != java.lang.Double.doubleToLongBits(
               other.getTotalTickTime())) return false;
-      if (getEnterSceneToken()
-          != other.getEnterSceneToken()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -178,11 +182,11 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ENTER_SCENE_TOKEN_FIELD_NUMBER;
+      hash = (53 * hash) + getEnterSceneToken();
       hash = (37 * hash) + TOTAL_TICK_TIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           java.lang.Double.doubleToLongBits(getTotalTickTime()));
-      hash = (37 * hash) + ENTER_SCENE_TOKEN_FIELD_NUMBER;
-      hash = (53 * hash) + getEnterSceneToken();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -281,6 +285,10 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21559
+     * </pre>
+     *
      * Protobuf type {@code PostEnterSceneReq}
      */
     public static final class Builder extends
@@ -314,8 +322,8 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        totalTickTime_ = 0D;
         enterSceneToken_ = 0;
+        totalTickTime_ = 0D;
         return this;
       }
 
@@ -350,10 +358,10 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.PostEnterSceneReqOuterClass.PostEnterSceneReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.totalTickTime_ = totalTickTime_;
+          result.enterSceneToken_ = enterSceneToken_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.enterSceneToken_ = enterSceneToken_;
+          result.totalTickTime_ = totalTickTime_;
         }
       }
 
@@ -369,11 +377,11 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PostEnterSceneReqOuterClass.PostEnterSceneReq other) {
         if (other == emu.grasscutter.net.proto.PostEnterSceneReqOuterClass.PostEnterSceneReq.getDefaultInstance()) return this;
-        if (java.lang.Double.doubleToRawLongBits(other.getTotalTickTime()) != 0) {
-          setTotalTickTime(other.getTotalTickTime());
-        }
         if (other.getEnterSceneToken() != 0) {
           setEnterSceneToken(other.getEnterSceneToken());
+        }
+        if (java.lang.Double.doubleToRawLongBits(other.getTotalTickTime()) != 0) {
+          setTotalTickTime(other.getTotalTickTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,16 +407,16 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 9: {
-                totalTickTime_ = input.readDouble();
+              case 8: {
+                enterSceneToken_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 9
-              case 48: {
-                enterSceneToken_ = input.readUInt32();
+              } // case 8
+              case 49: {
+                totalTickTime_ = input.readDouble();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 49
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,41 +434,9 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private double totalTickTime_ ;
-      /**
-       * <code>double total_tick_time = 1;</code>
-       * @return The totalTickTime.
-       */
-      @java.lang.Override
-      public double getTotalTickTime() {
-        return totalTickTime_;
-      }
-      /**
-       * <code>double total_tick_time = 1;</code>
-       * @param value The totalTickTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalTickTime(double value) {
-
-        totalTickTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>double total_tick_time = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalTickTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        totalTickTime_ = 0D;
-        onChanged();
-        return this;
-      }
-
       private int enterSceneToken_ ;
       /**
-       * <code>uint32 enter_scene_token = 6;</code>
+       * <code>uint32 enter_scene_token = 1;</code>
        * @return The enterSceneToken.
        */
       @java.lang.Override
@@ -468,24 +444,56 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
         return enterSceneToken_;
       }
       /**
-       * <code>uint32 enter_scene_token = 6;</code>
+       * <code>uint32 enter_scene_token = 1;</code>
        * @param value The enterSceneToken to set.
        * @return This builder for chaining.
        */
       public Builder setEnterSceneToken(int value) {
 
         enterSceneToken_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 enter_scene_token = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEnterSceneToken() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        enterSceneToken_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private double totalTickTime_ ;
+      /**
+       * <code>double total_tick_time = 6;</code>
+       * @return The totalTickTime.
+       */
+      @java.lang.Override
+      public double getTotalTickTime() {
+        return totalTickTime_;
+      }
+      /**
+       * <code>double total_tick_time = 6;</code>
+       * @param value The totalTickTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalTickTime(double value) {
+
+        totalTickTime_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 enter_scene_token = 6;</code>
+       * <code>double total_tick_time = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEnterSceneToken() {
+      public Builder clearTotalTickTime() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        enterSceneToken_ = 0;
+        totalTickTime_ = 0D;
         onChanged();
         return this;
       }
@@ -556,8 +564,8 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027PostEnterSceneReq.proto\"G\n\021PostEnterSc" +
-      "eneReq\022\027\n\017total_tick_time\030\001 \001(\001\022\031\n\021enter" +
-      "_scene_token\030\006 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "eneReq\022\031\n\021enter_scene_token\030\001 \001(\r\022\027\n\017tot" +
+      "al_tick_time\030\006 \001(\001B\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -569,7 +577,7 @@ public final class PostEnterSceneReqOuterClass extends com.google.protobuf.Gener
     internal_static_PostEnterSceneReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PostEnterSceneReq_descriptor,
-        new java.lang.String[] { "TotalTickTime", "EnterSceneToken", });
+        new java.lang.String[] { "EnterSceneToken", "TotalTickTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondHandbookTaskStatus.proto";
+import "_BeyondHandbookWatcherInfo.proto";
+
+message BeyondHandbookTask {
+  uint32 task_id = 1;
+  BeyondHandbookTaskStatus status = 2;
+  repeated _BeyondHandbookWatcherInfo watcher_info_list = 3;
+  repeated uint32 _finished_watcher_id_list = 4;
+}

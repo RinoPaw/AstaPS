@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+// CmdId: 6528
+message OrderFinishNotify {
+  uint32 EHGFJEGBKAP = 3;
+  repeated ItemParam item_list = 6;
+  uint32 NKKEBNOBHPG = 7;
+  uint32 order_id = 8;
+  uint32 card_product_remain_days = 10;
+  uint32 CHNIFBNEOJL = 11;
+  string product_id = 13;
+}

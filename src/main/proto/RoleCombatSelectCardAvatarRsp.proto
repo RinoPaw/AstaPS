@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatCard.proto";
+
+// CmdId: 23346
+message RoleCombatSelectCardAvatarRsp {
+  RoleCombatCard card = 4;
+  int32 retcode = 9;
+}

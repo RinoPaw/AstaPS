@@ -10,7 +10,7 @@ import java.util.List;
 import java.util.stream.Stream;
 
 /**
- * Regenerates the checked-in protocol Java from the split 7.2 sources.
+ * Regenerates the checked-in protocol Java from the split sources.
  *
  * <p>Usage: {@code ProtocolJavaGenerator <protoc> <proto-dir> <java-out>}. Every {@code .proto} in
  * the proto directory is compiled with protoc, in batches so the command line stays short on

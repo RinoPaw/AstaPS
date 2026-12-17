@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_EnterUgcDungeonType.proto";
+
+// CmdId: 9492
+message _UgcDungeonCandidateTeamCreateReq {
+  uint32 dungeon_id = 1;
+  uint64 dungeon_guid = 6;
+  _EnterUgcDungeonType enter_type = 12;
+}

@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 20654
 message SetBattlePassViewedReq {
-  uint32 schedule_id = 6;
+  uint32 schedule_id = 13;
 }

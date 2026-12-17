@@ -139,7 +139,7 @@ public class AnnouncementSystem extends BaseGameSystem {
             // whichever one is the centre-screen one takes effect. AnnouncementTask still does the
             // re-broadcasting on the config's own `interval`.
             int times = Math.max(1, frequency);
-            proto.setCenterSystemFrequency(times).setCountDownFrequency(times);
+            proto.setCenterSystemFrequency(times).setCountDownFreq(times);
 
             return proto;
         }

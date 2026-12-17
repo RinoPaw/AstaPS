@@ -63,21 +63,10 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         int key);
 
     /**
-     * <code>repeated uint32 have_get_robot_list = 6;</code>
-     * @return A list containing the haveGetRobotList.
+     * <code>uint32 CDICBCENNFL = 2;</code>
+     * @return The cDICBCENNFL.
      */
-    java.util.List<java.lang.Integer> getHaveGetRobotListList();
-    /**
-     * <code>repeated uint32 have_get_robot_list = 6;</code>
-     * @return The count of haveGetRobotList.
-     */
-    int getHaveGetRobotListCount();
-    /**
-     * <code>repeated uint32 have_get_robot_list = 6;</code>
-     * @param index The index of the element to return.
-     * @return The haveGetRobotList at the given index.
-     */
-    int getHaveGetRobotList(int index);
+    int getCDICBCENNFL();
 
     /**
      * <code>repeated .GachaStageData gacha_stage_data_list = 3;</code>
@@ -136,16 +125,27 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         int key);
 
     /**
-     * <code>uint32 MFPKJNHGEIO = 20000;</code>
-     * @return The mFPKJNHGEIO.
+     * <code>uint32 FADHOMNNAPA = 5;</code>
+     * @return The fADHOMNNAPA.
      */
-    int getMFPKJNHGEIO();
+    int getFADHOMNNAPA();
 
     /**
-     * <code>uint32 LAJGHCOADJM = 20001;</code>
-     * @return The lAJGHCOADJM.
+     * <code>repeated uint32 have_get_robot_list = 6;</code>
+     * @return A list containing the haveGetRobotList.
      */
-    int getLAJGHCOADJM();
+    java.util.List<java.lang.Integer> getHaveGetRobotListList();
+    /**
+     * <code>repeated uint32 have_get_robot_list = 6;</code>
+     * @return The count of haveGetRobotList.
+     */
+    int getHaveGetRobotListCount();
+    /**
+     * <code>repeated uint32 have_get_robot_list = 6;</code>
+     * @param index The index of the element to return.
+     * @return The haveGetRobotList at the given index.
+     */
+    int getHaveGetRobotList(int index);
   }
   /**
    * Protobuf type {@code GachaActivityDetailInfo}
@@ -169,8 +169,8 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private GachaActivityDetailInfo() {
-      haveGetRobotList_ = emptyIntList();
       gachaStageDataList_ = java.util.Collections.emptyList();
+      haveGetRobotList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -282,35 +282,16 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
       return map.get(key);
     }
 
-    public static final int HAVE_GET_ROBOT_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList haveGetRobotList_ =
-        emptyIntList();
+    public static final int CDICBCENNFL_FIELD_NUMBER = 2;
+    private int cDICBCENNFL_ = 0;
     /**
-     * <code>repeated uint32 have_get_robot_list = 6;</code>
-     * @return A list containing the haveGetRobotList.
+     * <code>uint32 CDICBCENNFL = 2;</code>
+     * @return The cDICBCENNFL.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getHaveGetRobotListList() {
-      return haveGetRobotList_;
+    public int getCDICBCENNFL() {
+      return cDICBCENNFL_;
     }
-    /**
-     * <code>repeated uint32 have_get_robot_list = 6;</code>
-     * @return The count of haveGetRobotList.
-     */
-    public int getHaveGetRobotListCount() {
-      return haveGetRobotList_.size();
-    }
-    /**
-     * <code>repeated uint32 have_get_robot_list = 6;</code>
-     * @param index The index of the element to return.
-     * @return The haveGetRobotList at the given index.
-     */
-    public int getHaveGetRobotList(int index) {
-      return haveGetRobotList_.getInt(index);
-    }
-    private int haveGetRobotListMemoizedSerializedSize = -1;
 
     public static final int GACHA_STAGE_DATA_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
@@ -430,27 +411,46 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
       return map.get(key);
     }
 
-    public static final int MFPKJNHGEIO_FIELD_NUMBER = 20000;
-    private int mFPKJNHGEIO_ = 0;
+    public static final int FADHOMNNAPA_FIELD_NUMBER = 5;
+    private int fADHOMNNAPA_ = 0;
     /**
-     * <code>uint32 MFPKJNHGEIO = 20000;</code>
-     * @return The mFPKJNHGEIO.
+     * <code>uint32 FADHOMNNAPA = 5;</code>
+     * @return The fADHOMNNAPA.
      */
     @java.lang.Override
-    public int getMFPKJNHGEIO() {
-      return mFPKJNHGEIO_;
+    public int getFADHOMNNAPA() {
+      return fADHOMNNAPA_;
     }
 
-    public static final int LAJGHCOADJM_FIELD_NUMBER = 20001;
-    private int lAJGHCOADJM_ = 0;
+    public static final int HAVE_GET_ROBOT_LIST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList haveGetRobotList_ =
+        emptyIntList();
     /**
-     * <code>uint32 LAJGHCOADJM = 20001;</code>
-     * @return The lAJGHCOADJM.
+     * <code>repeated uint32 have_get_robot_list = 6;</code>
+     * @return A list containing the haveGetRobotList.
      */
     @java.lang.Override
-    public int getLAJGHCOADJM() {
-      return lAJGHCOADJM_;
+    public java.util.List<java.lang.Integer>
+        getHaveGetRobotListList() {
+      return haveGetRobotList_;
     }
+    /**
+     * <code>repeated uint32 have_get_robot_list = 6;</code>
+     * @return The count of haveGetRobotList.
+     */
+    public int getHaveGetRobotListCount() {
+      return haveGetRobotList_.size();
+    }
+    /**
+     * <code>repeated uint32 have_get_robot_list = 6;</code>
+     * @param index The index of the element to return.
+     * @return The haveGetRobotList at the given index.
+     */
+    public int getHaveGetRobotList(int index) {
+      return haveGetRobotList_.getInt(index);
+    }
+    private int haveGetRobotListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -473,6 +473,9 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
           internalGetRobotNumMap(),
           RobotNumMapDefaultEntryHolder.defaultEntry,
           1);
+      if (cDICBCENNFL_ != 0) {
+        output.writeUInt32(2, cDICBCENNFL_);
+      }
       for (int i = 0; i < gachaStageDataList_.size(); i++) {
         output.writeMessage(3, gachaStageDataList_.get(i));
       }
@@ -482,18 +485,15 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
           internalGetHaveRewardRobotNumMap(),
           HaveRewardRobotNumMapDefaultEntryHolder.defaultEntry,
           4);
+      if (fADHOMNNAPA_ != 0) {
+        output.writeUInt32(5, fADHOMNNAPA_);
+      }
       if (getHaveGetRobotListList().size() > 0) {
         output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(haveGetRobotListMemoizedSerializedSize);
       }
       for (int i = 0; i < haveGetRobotList_.size(); i++) {
         output.writeUInt32NoTag(haveGetRobotList_.getInt(i));
-      }
-      if (mFPKJNHGEIO_ != 0) {
-        output.writeUInt32(20000, mFPKJNHGEIO_);
-      }
-      if (lAJGHCOADJM_ != 0) {
-        output.writeUInt32(20001, lAJGHCOADJM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -508,6 +508,10 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(1, robotNumMap__);
+      }
+      if (cDICBCENNFL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, cDICBCENNFL_);
       }
 
           {
@@ -528,6 +532,10 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(4, haveRewardRobotNumMap__);
       }
+      if (fADHOMNNAPA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, fADHOMNNAPA_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < haveGetRobotList_.size(); i++) {
@@ -541,14 +549,6 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
               .computeInt32SizeNoTag(dataSize);
         }
         haveGetRobotListMemoizedSerializedSize = dataSize;
-      }
-      if (mFPKJNHGEIO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, mFPKJNHGEIO_);
-      }
-      if (lAJGHCOADJM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, lAJGHCOADJM_);
       }
       return size;
     }
@@ -576,16 +576,16 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
 
       if (!internalGetRobotNumMap().equals(
           other.internalGetRobotNumMap())) return false;
-      if (!getHaveGetRobotListList()
-          .equals(other.getHaveGetRobotListList())) return false;
+      if (getCDICBCENNFL()
+          != other.getCDICBCENNFL()) return false;
       if (!getGachaStageDataListList()
           .equals(other.getGachaStageDataListList())) return false;
       if (!internalGetHaveRewardRobotNumMap().equals(
           other.internalGetHaveRewardRobotNumMap())) return false;
-      if (getMFPKJNHGEIO()
-          != other.getMFPKJNHGEIO()) return false;
-      if (getLAJGHCOADJM()
-          != other.getLAJGHCOADJM()) return false;
+      if (getFADHOMNNAPA()
+          != other.getFADHOMNNAPA()) return false;
+      if (!getHaveGetRobotListList()
+          .equals(other.getHaveGetRobotListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -601,10 +601,8 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         hash = (37 * hash) + ROBOT_NUM_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetRobotNumMap().hashCode();
       }
-      if (getHaveGetRobotListCount() > 0) {
-        hash = (37 * hash) + HAVE_GET_ROBOT_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getHaveGetRobotListList().hashCode();
-      }
+      hash = (37 * hash) + CDICBCENNFL_FIELD_NUMBER;
+      hash = (53 * hash) + getCDICBCENNFL();
       if (getGachaStageDataListCount() > 0) {
         hash = (37 * hash) + GACHA_STAGE_DATA_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getGachaStageDataListList().hashCode();
@@ -613,10 +611,12 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         hash = (37 * hash) + HAVE_REWARD_ROBOT_NUM_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetHaveRewardRobotNumMap().hashCode();
       }
-      hash = (37 * hash) + MFPKJNHGEIO_FIELD_NUMBER;
-      hash = (53 * hash) + getMFPKJNHGEIO();
-      hash = (37 * hash) + LAJGHCOADJM_FIELD_NUMBER;
-      hash = (53 * hash) + getLAJGHCOADJM();
+      hash = (37 * hash) + FADHOMNNAPA_FIELD_NUMBER;
+      hash = (53 * hash) + getFADHOMNNAPA();
+      if (getHaveGetRobotListCount() > 0) {
+        hash = (37 * hash) + HAVE_GET_ROBOT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getHaveGetRobotListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -775,7 +775,7 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         internalGetMutableRobotNumMap().clear();
-        haveGetRobotList_ = emptyIntList();
+        cDICBCENNFL_ = 0;
         if (gachaStageDataListBuilder_ == null) {
           gachaStageDataList_ = java.util.Collections.emptyList();
         } else {
@@ -784,8 +784,8 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         }
         bitField0_ = (bitField0_ & ~0x00000004);
         internalGetMutableHaveRewardRobotNumMap().clear();
-        mFPKJNHGEIO_ = 0;
-        lAJGHCOADJM_ = 0;
+        fADHOMNNAPA_ = 0;
+        haveGetRobotList_ = emptyIntList();
         return this;
       }
 
@@ -837,18 +837,18 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
           result.robotNumMap_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          haveGetRobotList_.makeImmutable();
-          result.haveGetRobotList_ = haveGetRobotList_;
+          result.cDICBCENNFL_ = cDICBCENNFL_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.haveRewardRobotNumMap_ = internalGetHaveRewardRobotNumMap();
           result.haveRewardRobotNumMap_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.mFPKJNHGEIO_ = mFPKJNHGEIO_;
+          result.fADHOMNNAPA_ = fADHOMNNAPA_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.lAJGHCOADJM_ = lAJGHCOADJM_;
+          haveGetRobotList_.makeImmutable();
+          result.haveGetRobotList_ = haveGetRobotList_;
         }
       }
 
@@ -867,16 +867,8 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         internalGetMutableRobotNumMap().mergeFrom(
             other.internalGetRobotNumMap());
         bitField0_ |= 0x00000001;
-        if (!other.haveGetRobotList_.isEmpty()) {
-          if (haveGetRobotList_.isEmpty()) {
-            haveGetRobotList_ = other.haveGetRobotList_;
-            haveGetRobotList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureHaveGetRobotListIsMutable();
-            haveGetRobotList_.addAll(other.haveGetRobotList_);
-          }
-          onChanged();
+        if (other.getCDICBCENNFL() != 0) {
+          setCDICBCENNFL(other.getCDICBCENNFL());
         }
         if (gachaStageDataListBuilder_ == null) {
           if (!other.gachaStageDataList_.isEmpty()) {
@@ -907,11 +899,19 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         internalGetMutableHaveRewardRobotNumMap().mergeFrom(
             other.internalGetHaveRewardRobotNumMap());
         bitField0_ |= 0x00000008;
-        if (other.getMFPKJNHGEIO() != 0) {
-          setMFPKJNHGEIO(other.getMFPKJNHGEIO());
+        if (other.getFADHOMNNAPA() != 0) {
+          setFADHOMNNAPA(other.getFADHOMNNAPA());
         }
-        if (other.getLAJGHCOADJM() != 0) {
-          setLAJGHCOADJM(other.getLAJGHCOADJM());
+        if (!other.haveGetRobotList_.isEmpty()) {
+          if (haveGetRobotList_.isEmpty()) {
+            haveGetRobotList_ = other.haveGetRobotList_;
+            haveGetRobotList_.makeImmutable();
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureHaveGetRobotListIsMutable();
+            haveGetRobotList_.addAll(other.haveGetRobotList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -946,6 +946,11 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
                 bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 16: {
+                cDICBCENNFL_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               case 26: {
                 emu.grasscutter.net.proto.GachaStageDataOuterClass.GachaStageData m =
                     input.readMessage(
@@ -968,6 +973,11 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
                 bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 40: {
+                fADHOMNNAPA_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               case 48: {
                 int v = input.readUInt32();
                 ensureHaveGetRobotListIsMutable();
@@ -984,16 +994,6 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
                 input.popLimit(limit);
                 break;
               } // case 50
-              case 160000: {
-                mFPKJNHGEIO_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160000
-              case 160008: {
-                lAJGHCOADJM_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 160008
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1136,86 +1136,34 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList haveGetRobotList_ = emptyIntList();
-      private void ensureHaveGetRobotListIsMutable() {
-        if (!haveGetRobotList_.isModifiable()) {
-          haveGetRobotList_ = makeMutableCopy(haveGetRobotList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
+      private int cDICBCENNFL_ ;
       /**
-       * <code>repeated uint32 have_get_robot_list = 6;</code>
-       * @return A list containing the haveGetRobotList.
+       * <code>uint32 CDICBCENNFL = 2;</code>
+       * @return The cDICBCENNFL.
        */
-      public java.util.List<java.lang.Integer>
-          getHaveGetRobotListList() {
-        haveGetRobotList_.makeImmutable();
-        return haveGetRobotList_;
+      @java.lang.Override
+      public int getCDICBCENNFL() {
+        return cDICBCENNFL_;
       }
       /**
-       * <code>repeated uint32 have_get_robot_list = 6;</code>
-       * @return The count of haveGetRobotList.
-       */
-      public int getHaveGetRobotListCount() {
-        return haveGetRobotList_.size();
-      }
-      /**
-       * <code>repeated uint32 have_get_robot_list = 6;</code>
-       * @param index The index of the element to return.
-       * @return The haveGetRobotList at the given index.
-       */
-      public int getHaveGetRobotList(int index) {
-        return haveGetRobotList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 have_get_robot_list = 6;</code>
-       * @param index The index to set the value at.
-       * @param value The haveGetRobotList to set.
+       * <code>uint32 CDICBCENNFL = 2;</code>
+       * @param value The cDICBCENNFL to set.
        * @return This builder for chaining.
        */
-      public Builder setHaveGetRobotList(
-          int index, int value) {
+      public Builder setCDICBCENNFL(int value) {
 
-        ensureHaveGetRobotListIsMutable();
-        haveGetRobotList_.setInt(index, value);
+        cDICBCENNFL_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 have_get_robot_list = 6;</code>
-       * @param value The haveGetRobotList to add.
+       * <code>uint32 CDICBCENNFL = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder addHaveGetRobotList(int value) {
-
-        ensureHaveGetRobotListIsMutable();
-        haveGetRobotList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 have_get_robot_list = 6;</code>
-       * @param values The haveGetRobotList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllHaveGetRobotList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureHaveGetRobotListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, haveGetRobotList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 have_get_robot_list = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHaveGetRobotList() {
-        haveGetRobotList_ = emptyIntList();
+      public Builder clearCDICBCENNFL() {
         bitField0_ = (bitField0_ & ~0x00000002);
+        cDICBCENNFL_ = 0;
         onChanged();
         return this;
       }
@@ -1579,66 +1527,118 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private int mFPKJNHGEIO_ ;
+      private int fADHOMNNAPA_ ;
       /**
-       * <code>uint32 MFPKJNHGEIO = 20000;</code>
-       * @return The mFPKJNHGEIO.
+       * <code>uint32 FADHOMNNAPA = 5;</code>
+       * @return The fADHOMNNAPA.
        */
       @java.lang.Override
-      public int getMFPKJNHGEIO() {
-        return mFPKJNHGEIO_;
+      public int getFADHOMNNAPA() {
+        return fADHOMNNAPA_;
       }
       /**
-       * <code>uint32 MFPKJNHGEIO = 20000;</code>
-       * @param value The mFPKJNHGEIO to set.
+       * <code>uint32 FADHOMNNAPA = 5;</code>
+       * @param value The fADHOMNNAPA to set.
        * @return This builder for chaining.
        */
-      public Builder setMFPKJNHGEIO(int value) {
+      public Builder setFADHOMNNAPA(int value) {
 
-        mFPKJNHGEIO_ = value;
+        fADHOMNNAPA_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MFPKJNHGEIO = 20000;</code>
+       * <code>uint32 FADHOMNNAPA = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMFPKJNHGEIO() {
+      public Builder clearFADHOMNNAPA() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        mFPKJNHGEIO_ = 0;
+        fADHOMNNAPA_ = 0;
         onChanged();
         return this;
       }
 
-      private int lAJGHCOADJM_ ;
-      /**
-       * <code>uint32 LAJGHCOADJM = 20001;</code>
-       * @return The lAJGHCOADJM.
-       */
-      @java.lang.Override
-      public int getLAJGHCOADJM() {
-        return lAJGHCOADJM_;
+      private com.google.protobuf.Internal.IntList haveGetRobotList_ = emptyIntList();
+      private void ensureHaveGetRobotListIsMutable() {
+        if (!haveGetRobotList_.isModifiable()) {
+          haveGetRobotList_ = makeMutableCopy(haveGetRobotList_);
+        }
+        bitField0_ |= 0x00000020;
       }
       /**
-       * <code>uint32 LAJGHCOADJM = 20001;</code>
-       * @param value The lAJGHCOADJM to set.
+       * <code>repeated uint32 have_get_robot_list = 6;</code>
+       * @return A list containing the haveGetRobotList.
+       */
+      public java.util.List<java.lang.Integer>
+          getHaveGetRobotListList() {
+        haveGetRobotList_.makeImmutable();
+        return haveGetRobotList_;
+      }
+      /**
+       * <code>repeated uint32 have_get_robot_list = 6;</code>
+       * @return The count of haveGetRobotList.
+       */
+      public int getHaveGetRobotListCount() {
+        return haveGetRobotList_.size();
+      }
+      /**
+       * <code>repeated uint32 have_get_robot_list = 6;</code>
+       * @param index The index of the element to return.
+       * @return The haveGetRobotList at the given index.
+       */
+      public int getHaveGetRobotList(int index) {
+        return haveGetRobotList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 have_get_robot_list = 6;</code>
+       * @param index The index to set the value at.
+       * @param value The haveGetRobotList to set.
        * @return This builder for chaining.
        */
-      public Builder setLAJGHCOADJM(int value) {
+      public Builder setHaveGetRobotList(
+          int index, int value) {
 
-        lAJGHCOADJM_ = value;
+        ensureHaveGetRobotListIsMutable();
+        haveGetRobotList_.setInt(index, value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 LAJGHCOADJM = 20001;</code>
+       * <code>repeated uint32 have_get_robot_list = 6;</code>
+       * @param value The haveGetRobotList to add.
        * @return This builder for chaining.
        */
-      public Builder clearLAJGHCOADJM() {
+      public Builder addHaveGetRobotList(int value) {
+
+        ensureHaveGetRobotListIsMutable();
+        haveGetRobotList_.addInt(value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 have_get_robot_list = 6;</code>
+       * @param values The haveGetRobotList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllHaveGetRobotList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureHaveGetRobotListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, haveGetRobotList_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 have_get_robot_list = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHaveGetRobotList() {
+        haveGetRobotList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
-        lAJGHCOADJM_ = 0;
         onChanged();
         return this;
       }
@@ -1719,18 +1719,18 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035GachaActivityDetailInfo.proto\032\024GachaSt" +
-      "ageData.proto\"\240\003\n\027GachaActivityDetailInf" +
+      "ageData.proto\"\234\003\n\027GachaActivityDetailInf" +
       "o\022@\n\rrobot_num_map\030\001 \003(\0132).GachaActivity" +
-      "DetailInfo.RobotNumMapEntry\022\033\n\023have_get_" +
-      "robot_list\030\006 \003(\r\022.\n\025gacha_stage_data_lis" +
-      "t\030\003 \003(\0132\017.GachaStageData\022V\n\031have_reward_" +
-      "robot_num_map\030\004 \003(\01323.GachaActivityDetai" +
-      "lInfo.HaveRewardRobotNumMapEntry\022\025\n\013MFPK" +
-      "JNHGEIO\030\240\234\001 \001(\r\022\025\n\013LAJGHCOADJM\030\241\234\001 \001(\r\0322" +
-      "\n\020RobotNumMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value" +
-      "\030\002 \001(\r:\0028\001\032<\n\032HaveRewardRobotNumMapEntry" +
-      "\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "DetailInfo.RobotNumMapEntry\022\023\n\013CDICBCENN" +
+      "FL\030\002 \001(\r\022.\n\025gacha_stage_data_list\030\003 \003(\0132" +
+      "\017.GachaStageData\022V\n\031have_reward_robot_nu" +
+      "m_map\030\004 \003(\01323.GachaActivityDetailInfo.Ha" +
+      "veRewardRobotNumMapEntry\022\023\n\013FADHOMNNAPA\030" +
+      "\005 \001(\r\022\033\n\023have_get_robot_list\030\006 \003(\r\0322\n\020Ro" +
+      "botNumMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001" +
+      "(\r:\0028\001\032<\n\032HaveRewardRobotNumMapEntry\022\013\n\003" +
+      "key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.gras" +
+      "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1742,7 +1742,7 @@ public final class GachaActivityDetailInfoOuterClass extends com.google.protobuf
     internal_static_GachaActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GachaActivityDetailInfo_descriptor,
-        new java.lang.String[] { "RobotNumMap", "HaveGetRobotList", "GachaStageDataList", "HaveRewardRobotNumMap", "MFPKJNHGEIO", "LAJGHCOADJM", });
+        new java.lang.String[] { "RobotNumMap", "CDICBCENNFL", "GachaStageDataList", "HaveRewardRobotNumMap", "FADHOMNNAPA", "HaveGetRobotList", });
     internal_static_GachaActivityDetailInfo_RobotNumMapEntry_descriptor =
       internal_static_GachaActivityDetailInfo_descriptor.getNestedType(0);
     internal_static_GachaActivityDetailInfo_RobotNumMapEntry_fieldAccessorTable = new

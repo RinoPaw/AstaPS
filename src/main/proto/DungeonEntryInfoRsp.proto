@@ -5,12 +5,13 @@ option java_package = "emu.grasscutter.net.proto";
 import "DungeonEntryInfo.proto";
 import "DungeonEntryPointInfo.proto";
 
+// CmdId: 22635
 message DungeonEntryInfoRsp {
-  repeated DungeonEntryPointInfo dungeon_entry_point_list = 4;
-  repeated DungeonEntryInfo dungeon_entry_list = 13;
-  uint32 recommend_dungeon_id = 7;
-  bool HGBKKNDDABP = 9;
-  uint32 point_id = 12;
-  int32 retcode = 14;
-  uint32 _first_pass_reward_status = 10;
+  uint32 _first_pass_reward_status = 1;
+  uint32 point_id = 4;
+  repeated DungeonEntryInfo dungeon_entry_list = 5;
+  repeated DungeonEntryPointInfo dungeon_entry_point_list = 8;
+  uint32 recommend_dungeon_id = 10;
+  int32 retcode = 12;
+  bool is_from_map = 13;
 }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_StrangerChatDetail.proto";
+
+// CmdId: 22036
+message _RecentStrangerChatNotify {
+  repeated _StrangerChatDetail _stranger_chat_list = 6;
+}

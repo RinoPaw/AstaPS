@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _UgcDungeonSettleType {
+  _UgcDungeonSettleType_NONE = 0;
+  _UgcDungeonSettleType_REACH_SCORE = 1;
+  _UgcDungeonSettleType_TIME_UP = 2;
+}

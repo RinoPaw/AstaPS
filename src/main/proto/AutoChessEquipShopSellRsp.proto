@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6811
+message AutoChessEquipShopSellRsp {
+  uint32 equip_guid = 3;
+  int32 retcode = 7;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 20467
+message _MaglevStateChangeNotify {
+  bool LOLMAMCGGII = 2;
+  uint32 state = 13;
+  uint32 _curve_group_id = 14;
+}

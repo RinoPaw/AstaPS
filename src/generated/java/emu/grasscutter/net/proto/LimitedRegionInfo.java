@@ -31,17 +31,17 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _limited_region_list = 10;</code>
+     * <code>repeated uint32 _limited_region_list = 13;</code>
      * @return A list containing the limitedRegionList.
      */
     java.util.List<java.lang.Integer> getLimitedRegionListList();
     /**
-     * <code>repeated uint32 _limited_region_list = 10;</code>
+     * <code>repeated uint32 _limited_region_list = 13;</code>
      * @return The count of limitedRegionList.
      */
     int getLimitedRegionListCount();
     /**
-     * <code>repeated uint32 _limited_region_list = 10;</code>
+     * <code>repeated uint32 _limited_region_list = 13;</code>
      * @param index The index of the element to return.
      * @return The limitedRegionList at the given index.
      */
@@ -90,12 +90,12 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.class, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder.class);
     }
 
-    public static final int _LIMITED_REGION_LIST_FIELD_NUMBER = 10;
+    public static final int _LIMITED_REGION_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList LimitedRegionList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _limited_region_list = 10;</code>
+     * <code>repeated uint32 _limited_region_list = 13;</code>
      * @return A list containing the limitedRegionList.
      */
     @java.lang.Override
@@ -104,14 +104,14 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
       return LimitedRegionList_;
     }
     /**
-     * <code>repeated uint32 _limited_region_list = 10;</code>
+     * <code>repeated uint32 _limited_region_list = 13;</code>
      * @return The count of limitedRegionList.
      */
     public int getLimitedRegionListCount() {
       return LimitedRegionList_.size();
     }
     /**
-     * <code>repeated uint32 _limited_region_list = 10;</code>
+     * <code>repeated uint32 _limited_region_list = 13;</code>
      * @param index The index of the element to return.
      * @return The limitedRegionList at the given index.
      */
@@ -136,7 +136,7 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
                         throws java.io.IOException {
       getSerializedSize();
       if (getLimitedRegionListList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(LimitedRegionListMemoizedSerializedSize);
       }
       for (int i = 0; i < LimitedRegionList_.size(); i++) {
@@ -419,13 +419,13 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 104: {
                 int v = input.readUInt32();
                 ensureLimitedRegionListIsMutable();
                 LimitedRegionList_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureLimitedRegionListIsMutable();
@@ -434,7 +434,7 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +460,7 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 _limited_region_list = 10;</code>
+       * <code>repeated uint32 _limited_region_list = 13;</code>
        * @return A list containing the limitedRegionList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +469,14 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
         return LimitedRegionList_;
       }
       /**
-       * <code>repeated uint32 _limited_region_list = 10;</code>
+       * <code>repeated uint32 _limited_region_list = 13;</code>
        * @return The count of limitedRegionList.
        */
       public int getLimitedRegionListCount() {
         return LimitedRegionList_.size();
       }
       /**
-       * <code>repeated uint32 _limited_region_list = 10;</code>
+       * <code>repeated uint32 _limited_region_list = 13;</code>
        * @param index The index of the element to return.
        * @return The limitedRegionList at the given index.
        */
@@ -484,7 +484,7 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
         return LimitedRegionList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _limited_region_list = 10;</code>
+       * <code>repeated uint32 _limited_region_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The limitedRegionList to set.
        * @return This builder for chaining.
@@ -499,7 +499,7 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated uint32 _limited_region_list = 10;</code>
+       * <code>repeated uint32 _limited_region_list = 13;</code>
        * @param value The limitedRegionList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +512,7 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated uint32 _limited_region_list = 10;</code>
+       * <code>repeated uint32 _limited_region_list = 13;</code>
        * @param values The limitedRegionList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +526,7 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated uint32 _limited_region_list = 10;</code>
+       * <code>repeated uint32 _limited_region_list = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearLimitedRegionList() {
@@ -602,7 +602,7 @@ public final class LimitedRegionInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\030_LimitedRegionInfo.proto\"2\n\022_LimitedRe" +
-      "gionInfo\022\034\n\024_limited_region_list\030\n \003(\rB\033" +
+      "gionInfo\022\034\n\024_limited_region_list\030\r \003(\rB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

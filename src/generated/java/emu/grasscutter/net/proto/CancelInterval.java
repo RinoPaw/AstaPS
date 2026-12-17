@@ -31,34 +31,34 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool HPFAJGGIBFK = 20000;</code>
-     * @return The hPFAJGGIBFK.
+     * <code>bool EEDJDLJMFID = 1;</code>
+     * @return The eEDJDLJMFID.
      */
-    boolean getHPFAJGGIBFK();
+    boolean getEEDJDLJMFID();
 
     /**
-     * <code>bool PPODFNCMJEA = 20001;</code>
-     * @return The pPODFNCMJEA.
+     * <code>bool PFFFIHGILJL = 2;</code>
+     * @return The pFFFIHGILJL.
      */
-    boolean getPPODFNCMJEA();
+    boolean getPFFFIHGILJL();
 
     /**
-     * <code>bool NJJOCCIOBPD = 20002;</code>
-     * @return The nJJOCCIOBPD.
+     * <code>bool HLINDDHMFFL = 3;</code>
+     * @return The hLINDDHMFFL.
      */
-    boolean getNJJOCCIOBPD();
+    boolean getHLINDDHMFFL();
 
     /**
-     * <code>bool NEOPHHNEDFP = 20003;</code>
-     * @return The nEOPHHNEDFP.
+     * <code>bool AEBHIOIBCIL = 4;</code>
+     * @return The aEBHIOIBCIL.
      */
-    boolean getNEOPHHNEDFP();
+    boolean getAEBHIOIBCIL();
 
     /**
-     * <code>float LHCACEFJFGP = 20004;</code>
-     * @return The lHCACEFJFGP.
+     * <code>float MMJOIKBMLMO = 5;</code>
+     * @return The mMJOIKBMLMO.
      */
-    float getLHCACEFJFGP();
+    float getMMJOIKBMLMO();
   }
   /**
    * Protobuf type {@code _CancelInterval}
@@ -102,59 +102,59 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.CancelInterval._CancelInterval.class, emu.grasscutter.net.proto.CancelInterval._CancelInterval.Builder.class);
     }
 
-    public static final int HPFAJGGIBFK_FIELD_NUMBER = 20000;
-    private boolean hPFAJGGIBFK_ = false;
+    public static final int EEDJDLJMFID_FIELD_NUMBER = 1;
+    private boolean eEDJDLJMFID_ = false;
     /**
-     * <code>bool HPFAJGGIBFK = 20000;</code>
-     * @return The hPFAJGGIBFK.
+     * <code>bool EEDJDLJMFID = 1;</code>
+     * @return The eEDJDLJMFID.
      */
     @java.lang.Override
-    public boolean getHPFAJGGIBFK() {
-      return hPFAJGGIBFK_;
+    public boolean getEEDJDLJMFID() {
+      return eEDJDLJMFID_;
     }
 
-    public static final int PPODFNCMJEA_FIELD_NUMBER = 20001;
-    private boolean pPODFNCMJEA_ = false;
+    public static final int PFFFIHGILJL_FIELD_NUMBER = 2;
+    private boolean pFFFIHGILJL_ = false;
     /**
-     * <code>bool PPODFNCMJEA = 20001;</code>
-     * @return The pPODFNCMJEA.
+     * <code>bool PFFFIHGILJL = 2;</code>
+     * @return The pFFFIHGILJL.
      */
     @java.lang.Override
-    public boolean getPPODFNCMJEA() {
-      return pPODFNCMJEA_;
+    public boolean getPFFFIHGILJL() {
+      return pFFFIHGILJL_;
     }
 
-    public static final int NJJOCCIOBPD_FIELD_NUMBER = 20002;
-    private boolean nJJOCCIOBPD_ = false;
+    public static final int HLINDDHMFFL_FIELD_NUMBER = 3;
+    private boolean hLINDDHMFFL_ = false;
     /**
-     * <code>bool NJJOCCIOBPD = 20002;</code>
-     * @return The nJJOCCIOBPD.
+     * <code>bool HLINDDHMFFL = 3;</code>
+     * @return The hLINDDHMFFL.
      */
     @java.lang.Override
-    public boolean getNJJOCCIOBPD() {
-      return nJJOCCIOBPD_;
+    public boolean getHLINDDHMFFL() {
+      return hLINDDHMFFL_;
     }
 
-    public static final int NEOPHHNEDFP_FIELD_NUMBER = 20003;
-    private boolean nEOPHHNEDFP_ = false;
+    public static final int AEBHIOIBCIL_FIELD_NUMBER = 4;
+    private boolean aEBHIOIBCIL_ = false;
     /**
-     * <code>bool NEOPHHNEDFP = 20003;</code>
-     * @return The nEOPHHNEDFP.
+     * <code>bool AEBHIOIBCIL = 4;</code>
+     * @return The aEBHIOIBCIL.
      */
     @java.lang.Override
-    public boolean getNEOPHHNEDFP() {
-      return nEOPHHNEDFP_;
+    public boolean getAEBHIOIBCIL() {
+      return aEBHIOIBCIL_;
     }
 
-    public static final int LHCACEFJFGP_FIELD_NUMBER = 20004;
-    private float lHCACEFJFGP_ = 0F;
+    public static final int MMJOIKBMLMO_FIELD_NUMBER = 5;
+    private float mMJOIKBMLMO_ = 0F;
     /**
-     * <code>float LHCACEFJFGP = 20004;</code>
-     * @return The lHCACEFJFGP.
+     * <code>float MMJOIKBMLMO = 5;</code>
+     * @return The mMJOIKBMLMO.
      */
     @java.lang.Override
-    public float getLHCACEFJFGP() {
-      return lHCACEFJFGP_;
+    public float getMMJOIKBMLMO() {
+      return mMJOIKBMLMO_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -171,44 +171,44 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hPFAJGGIBFK_ != false) {
-        output.writeBool(20000, hPFAJGGIBFK_);
+      if (eEDJDLJMFID_ != false) {
+        output.writeBool(1, eEDJDLJMFID_);
       }
-      if (pPODFNCMJEA_ != false) {
-        output.writeBool(20001, pPODFNCMJEA_);
+      if (pFFFIHGILJL_ != false) {
+        output.writeBool(2, pFFFIHGILJL_);
       }
-      if (nJJOCCIOBPD_ != false) {
-        output.writeBool(20002, nJJOCCIOBPD_);
+      if (hLINDDHMFFL_ != false) {
+        output.writeBool(3, hLINDDHMFFL_);
       }
-      if (nEOPHHNEDFP_ != false) {
-        output.writeBool(20003, nEOPHHNEDFP_);
+      if (aEBHIOIBCIL_ != false) {
+        output.writeBool(4, aEBHIOIBCIL_);
       }
-      if (java.lang.Float.floatToRawIntBits(lHCACEFJFGP_) != 0) {
-        output.writeFloat(20004, lHCACEFJFGP_);
+      if (java.lang.Float.floatToRawIntBits(mMJOIKBMLMO_) != 0) {
+        output.writeFloat(5, mMJOIKBMLMO_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hPFAJGGIBFK_ != false) {
+      if (eEDJDLJMFID_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, hPFAJGGIBFK_);
+          .computeBoolSize(1, eEDJDLJMFID_);
       }
-      if (pPODFNCMJEA_ != false) {
+      if (pFFFIHGILJL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, pPODFNCMJEA_);
+          .computeBoolSize(2, pFFFIHGILJL_);
       }
-      if (nJJOCCIOBPD_ != false) {
+      if (hLINDDHMFFL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, nJJOCCIOBPD_);
+          .computeBoolSize(3, hLINDDHMFFL_);
       }
-      if (nEOPHHNEDFP_ != false) {
+      if (aEBHIOIBCIL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20003, nEOPHHNEDFP_);
+          .computeBoolSize(4, aEBHIOIBCIL_);
       }
-      if (java.lang.Float.floatToRawIntBits(lHCACEFJFGP_) != 0) {
+      if (java.lang.Float.floatToRawIntBits(mMJOIKBMLMO_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20004, lHCACEFJFGP_);
+          .computeFloatSize(5, mMJOIKBMLMO_);
       }
       return size;
     }
@@ -234,17 +234,17 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.CancelInterval._CancelInterval other = (emu.grasscutter.net.proto.CancelInterval._CancelInterval) obj;
 
-      if (getHPFAJGGIBFK()
-          != other.getHPFAJGGIBFK()) return false;
-      if (getPPODFNCMJEA()
-          != other.getPPODFNCMJEA()) return false;
-      if (getNJJOCCIOBPD()
-          != other.getNJJOCCIOBPD()) return false;
-      if (getNEOPHHNEDFP()
-          != other.getNEOPHHNEDFP()) return false;
-      if (java.lang.Float.floatToIntBits(getLHCACEFJFGP())
+      if (getEEDJDLJMFID()
+          != other.getEEDJDLJMFID()) return false;
+      if (getPFFFIHGILJL()
+          != other.getPFFFIHGILJL()) return false;
+      if (getHLINDDHMFFL()
+          != other.getHLINDDHMFFL()) return false;
+      if (getAEBHIOIBCIL()
+          != other.getAEBHIOIBCIL()) return false;
+      if (java.lang.Float.floatToIntBits(getMMJOIKBMLMO())
           != java.lang.Float.floatToIntBits(
-              other.getLHCACEFJFGP())) return false;
+              other.getMMJOIKBMLMO())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -256,21 +256,21 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + HPFAJGGIBFK_FIELD_NUMBER;
+      hash = (37 * hash) + EEDJDLJMFID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getHPFAJGGIBFK());
-      hash = (37 * hash) + PPODFNCMJEA_FIELD_NUMBER;
+          getEEDJDLJMFID());
+      hash = (37 * hash) + PFFFIHGILJL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getPPODFNCMJEA());
-      hash = (37 * hash) + NJJOCCIOBPD_FIELD_NUMBER;
+          getPFFFIHGILJL());
+      hash = (37 * hash) + HLINDDHMFFL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getNJJOCCIOBPD());
-      hash = (37 * hash) + NEOPHHNEDFP_FIELD_NUMBER;
+          getHLINDDHMFFL());
+      hash = (37 * hash) + AEBHIOIBCIL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getNEOPHHNEDFP());
-      hash = (37 * hash) + LHCACEFJFGP_FIELD_NUMBER;
+          getAEBHIOIBCIL());
+      hash = (37 * hash) + MMJOIKBMLMO_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getLHCACEFJFGP());
+          getMMJOIKBMLMO());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -402,11 +402,11 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hPFAJGGIBFK_ = false;
-        pPODFNCMJEA_ = false;
-        nJJOCCIOBPD_ = false;
-        nEOPHHNEDFP_ = false;
-        lHCACEFJFGP_ = 0F;
+        eEDJDLJMFID_ = false;
+        pFFFIHGILJL_ = false;
+        hLINDDHMFFL_ = false;
+        aEBHIOIBCIL_ = false;
+        mMJOIKBMLMO_ = 0F;
         return this;
       }
 
@@ -441,19 +441,19 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.CancelInterval._CancelInterval result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.hPFAJGGIBFK_ = hPFAJGGIBFK_;
+          result.eEDJDLJMFID_ = eEDJDLJMFID_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.pPODFNCMJEA_ = pPODFNCMJEA_;
+          result.pFFFIHGILJL_ = pFFFIHGILJL_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.nJJOCCIOBPD_ = nJJOCCIOBPD_;
+          result.hLINDDHMFFL_ = hLINDDHMFFL_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.nEOPHHNEDFP_ = nEOPHHNEDFP_;
+          result.aEBHIOIBCIL_ = aEBHIOIBCIL_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.lHCACEFJFGP_ = lHCACEFJFGP_;
+          result.mMJOIKBMLMO_ = mMJOIKBMLMO_;
         }
       }
 
@@ -469,20 +469,20 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CancelInterval._CancelInterval other) {
         if (other == emu.grasscutter.net.proto.CancelInterval._CancelInterval.getDefaultInstance()) return this;
-        if (other.getHPFAJGGIBFK() != false) {
-          setHPFAJGGIBFK(other.getHPFAJGGIBFK());
+        if (other.getEEDJDLJMFID() != false) {
+          setEEDJDLJMFID(other.getEEDJDLJMFID());
         }
-        if (other.getPPODFNCMJEA() != false) {
-          setPPODFNCMJEA(other.getPPODFNCMJEA());
+        if (other.getPFFFIHGILJL() != false) {
+          setPFFFIHGILJL(other.getPFFFIHGILJL());
         }
-        if (other.getNJJOCCIOBPD() != false) {
-          setNJJOCCIOBPD(other.getNJJOCCIOBPD());
+        if (other.getHLINDDHMFFL() != false) {
+          setHLINDDHMFFL(other.getHLINDDHMFFL());
         }
-        if (other.getNEOPHHNEDFP() != false) {
-          setNEOPHHNEDFP(other.getNEOPHHNEDFP());
+        if (other.getAEBHIOIBCIL() != false) {
+          setAEBHIOIBCIL(other.getAEBHIOIBCIL());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getLHCACEFJFGP()) != 0) {
-          setLHCACEFJFGP(other.getLHCACEFJFGP());
+        if (java.lang.Float.floatToRawIntBits(other.getMMJOIKBMLMO()) != 0) {
+          setMMJOIKBMLMO(other.getMMJOIKBMLMO());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -508,31 +508,31 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                hPFAJGGIBFK_ = input.readBool();
+              case 8: {
+                eEDJDLJMFID_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                pPODFNCMJEA_ = input.readBool();
+              } // case 8
+              case 16: {
+                pFFFIHGILJL_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
-              case 160016: {
-                nJJOCCIOBPD_ = input.readBool();
+              } // case 16
+              case 24: {
+                hLINDDHMFFL_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
-              case 160024: {
-                nEOPHHNEDFP_ = input.readBool();
+              } // case 24
+              case 32: {
+                aEBHIOIBCIL_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160024
-              case 160037: {
-                lHCACEFJFGP_ = input.readFloat();
+              } // case 32
+              case 45: {
+                mMJOIKBMLMO_ = input.readFloat();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160037
+              } // case 45
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -550,162 +550,162 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private boolean hPFAJGGIBFK_ ;
+      private boolean eEDJDLJMFID_ ;
       /**
-       * <code>bool HPFAJGGIBFK = 20000;</code>
-       * @return The hPFAJGGIBFK.
+       * <code>bool EEDJDLJMFID = 1;</code>
+       * @return The eEDJDLJMFID.
        */
       @java.lang.Override
-      public boolean getHPFAJGGIBFK() {
-        return hPFAJGGIBFK_;
+      public boolean getEEDJDLJMFID() {
+        return eEDJDLJMFID_;
       }
       /**
-       * <code>bool HPFAJGGIBFK = 20000;</code>
-       * @param value The hPFAJGGIBFK to set.
+       * <code>bool EEDJDLJMFID = 1;</code>
+       * @param value The eEDJDLJMFID to set.
        * @return This builder for chaining.
        */
-      public Builder setHPFAJGGIBFK(boolean value) {
+      public Builder setEEDJDLJMFID(boolean value) {
 
-        hPFAJGGIBFK_ = value;
+        eEDJDLJMFID_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool HPFAJGGIBFK = 20000;</code>
+       * <code>bool EEDJDLJMFID = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHPFAJGGIBFK() {
+      public Builder clearEEDJDLJMFID() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        hPFAJGGIBFK_ = false;
+        eEDJDLJMFID_ = false;
         onChanged();
         return this;
       }
 
-      private boolean pPODFNCMJEA_ ;
+      private boolean pFFFIHGILJL_ ;
       /**
-       * <code>bool PPODFNCMJEA = 20001;</code>
-       * @return The pPODFNCMJEA.
+       * <code>bool PFFFIHGILJL = 2;</code>
+       * @return The pFFFIHGILJL.
        */
       @java.lang.Override
-      public boolean getPPODFNCMJEA() {
-        return pPODFNCMJEA_;
+      public boolean getPFFFIHGILJL() {
+        return pFFFIHGILJL_;
       }
       /**
-       * <code>bool PPODFNCMJEA = 20001;</code>
-       * @param value The pPODFNCMJEA to set.
+       * <code>bool PFFFIHGILJL = 2;</code>
+       * @param value The pFFFIHGILJL to set.
        * @return This builder for chaining.
        */
-      public Builder setPPODFNCMJEA(boolean value) {
+      public Builder setPFFFIHGILJL(boolean value) {
 
-        pPODFNCMJEA_ = value;
+        pFFFIHGILJL_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool PPODFNCMJEA = 20001;</code>
+       * <code>bool PFFFIHGILJL = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPPODFNCMJEA() {
+      public Builder clearPFFFIHGILJL() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        pPODFNCMJEA_ = false;
+        pFFFIHGILJL_ = false;
         onChanged();
         return this;
       }
 
-      private boolean nJJOCCIOBPD_ ;
+      private boolean hLINDDHMFFL_ ;
       /**
-       * <code>bool NJJOCCIOBPD = 20002;</code>
-       * @return The nJJOCCIOBPD.
+       * <code>bool HLINDDHMFFL = 3;</code>
+       * @return The hLINDDHMFFL.
        */
       @java.lang.Override
-      public boolean getNJJOCCIOBPD() {
-        return nJJOCCIOBPD_;
+      public boolean getHLINDDHMFFL() {
+        return hLINDDHMFFL_;
       }
       /**
-       * <code>bool NJJOCCIOBPD = 20002;</code>
-       * @param value The nJJOCCIOBPD to set.
+       * <code>bool HLINDDHMFFL = 3;</code>
+       * @param value The hLINDDHMFFL to set.
        * @return This builder for chaining.
        */
-      public Builder setNJJOCCIOBPD(boolean value) {
+      public Builder setHLINDDHMFFL(boolean value) {
 
-        nJJOCCIOBPD_ = value;
+        hLINDDHMFFL_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>bool NJJOCCIOBPD = 20002;</code>
+       * <code>bool HLINDDHMFFL = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNJJOCCIOBPD() {
+      public Builder clearHLINDDHMFFL() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        nJJOCCIOBPD_ = false;
+        hLINDDHMFFL_ = false;
         onChanged();
         return this;
       }
 
-      private boolean nEOPHHNEDFP_ ;
+      private boolean aEBHIOIBCIL_ ;
       /**
-       * <code>bool NEOPHHNEDFP = 20003;</code>
-       * @return The nEOPHHNEDFP.
+       * <code>bool AEBHIOIBCIL = 4;</code>
+       * @return The aEBHIOIBCIL.
        */
       @java.lang.Override
-      public boolean getNEOPHHNEDFP() {
-        return nEOPHHNEDFP_;
+      public boolean getAEBHIOIBCIL() {
+        return aEBHIOIBCIL_;
       }
       /**
-       * <code>bool NEOPHHNEDFP = 20003;</code>
-       * @param value The nEOPHHNEDFP to set.
+       * <code>bool AEBHIOIBCIL = 4;</code>
+       * @param value The aEBHIOIBCIL to set.
        * @return This builder for chaining.
        */
-      public Builder setNEOPHHNEDFP(boolean value) {
+      public Builder setAEBHIOIBCIL(boolean value) {
 
-        nEOPHHNEDFP_ = value;
+        aEBHIOIBCIL_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool NEOPHHNEDFP = 20003;</code>
+       * <code>bool AEBHIOIBCIL = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNEOPHHNEDFP() {
+      public Builder clearAEBHIOIBCIL() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        nEOPHHNEDFP_ = false;
+        aEBHIOIBCIL_ = false;
         onChanged();
         return this;
       }
 
-      private float lHCACEFJFGP_ ;
+      private float mMJOIKBMLMO_ ;
       /**
-       * <code>float LHCACEFJFGP = 20004;</code>
-       * @return The lHCACEFJFGP.
+       * <code>float MMJOIKBMLMO = 5;</code>
+       * @return The mMJOIKBMLMO.
        */
       @java.lang.Override
-      public float getLHCACEFJFGP() {
-        return lHCACEFJFGP_;
+      public float getMMJOIKBMLMO() {
+        return mMJOIKBMLMO_;
       }
       /**
-       * <code>float LHCACEFJFGP = 20004;</code>
-       * @param value The lHCACEFJFGP to set.
+       * <code>float MMJOIKBMLMO = 5;</code>
+       * @param value The mMJOIKBMLMO to set.
        * @return This builder for chaining.
        */
-      public Builder setLHCACEFJFGP(float value) {
+      public Builder setMMJOIKBMLMO(float value) {
 
-        lHCACEFJFGP_ = value;
+        mMJOIKBMLMO_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>float LHCACEFJFGP = 20004;</code>
+       * <code>float MMJOIKBMLMO = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLHCACEFJFGP() {
+      public Builder clearMMJOIKBMLMO() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        lHCACEFJFGP_ = 0F;
+        mMJOIKBMLMO_ = 0F;
         onChanged();
         return this;
       }
@@ -775,11 +775,11 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\025_CancelInterval.proto\"\204\001\n\017_CancelInter" +
-      "val\022\025\n\013HPFAJGGIBFK\030\240\234\001 \001(\010\022\025\n\013PPODFNCMJE" +
-      "A\030\241\234\001 \001(\010\022\025\n\013NJJOCCIOBPD\030\242\234\001 \001(\010\022\025\n\013NEOP" +
-      "HHNEDFP\030\243\234\001 \001(\010\022\025\n\013LHCACEFJFGP\030\244\234\001 \001(\002B\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\025_CancelInterval.proto\"z\n\017_CancelInterv" +
+      "al\022\023\n\013EEDJDLJMFID\030\001 \001(\010\022\023\n\013PFFFIHGILJL\030\002" +
+      " \001(\010\022\023\n\013HLINDDHMFFL\030\003 \001(\010\022\023\n\013AEBHIOIBCIL" +
+      "\030\004 \001(\010\022\023\n\013MMJOIKBMLMO\030\005 \001(\002B\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -790,7 +790,7 @@ public final class CancelInterval extends com.google.protobuf.GeneratedFile {
     internal_static__CancelInterval_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__CancelInterval_descriptor,
-        new java.lang.String[] { "HPFAJGGIBFK", "PPODFNCMJEA", "NJJOCCIOBPD", "NEOPHHNEDFP", "LHCACEFJFGP", });
+        new java.lang.String[] { "EEDJDLJMFID", "PFFFIHGILJL", "HLINDDHMFFL", "AEBHIOIBCIL", "MMJOIKBMLMO", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message IDPKAOCICNE {
+  uint32 container_id = 1;
+  int32 visibility = 2;
+}

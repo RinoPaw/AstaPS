@@ -31,30 +31,40 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IceCreatureLimitType limit_type = 10;</code>
-     * @return The enum numeric value on the wire for limitType.
+     * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
+     * @return Whether the buildDetail field is set.
      */
-    int getLimitTypeValue();
+    boolean hasBuildDetail();
     /**
-     * <code>.IceCreatureLimitType limit_type = 10;</code>
-     * @return The limitType.
+     * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
+     * @return The buildDetail.
      */
-    emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType getLimitType();
+    emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload getBuildDetail();
+    /**
+     * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
+     */
+    emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayloadOrBuilder getBuildDetailOrBuilder();
 
     /**
-     * <code>.Vector pos = 1;</code>
-     * @return Whether the pos field is set.
+     * <code>bool NCPHHGEHOCC = 2;</code>
+     * @return The nCPHHGEHOCC.
      */
-    boolean hasPos();
+    boolean getNCPHHGEHOCC();
+
     /**
-     * <code>.Vector pos = 1;</code>
-     * @return The pos.
+     * <code>.Vector rot = 3;</code>
+     * @return Whether the rot field is set.
      */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
+    boolean hasRot();
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector rot = 3;</code>
+     * @return The rot.
      */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
+    /**
+     * <code>.Vector rot = 3;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
 
     /**
      * <code>repeated .AbilityScalarValueEntry global_value_list = 4;</code>
@@ -81,71 +91,65 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
         int index);
 
     /**
-     * <code>uint32 map_layer_id = 8;</code>
-     * @return The mapLayerId.
+     * <code>uint32 gadget_id = 6;</code>
+     * @return The gadgetId.
      */
-    int getMapLayerId();
+    int getGadgetId();
 
     /**
-     * <code>bool unk_11 = 12;</code>
-     * @return The unk11.
-     */
-    boolean getUnk11();
-
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 2;</code>
-     * @return Whether the buildDetail field is set.
-     */
-    boolean hasBuildDetail();
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 2;</code>
-     * @return The buildDetail.
-     */
-    emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM getBuildDetail();
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 2;</code>
-     */
-    emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder getBuildDetailOrBuilder();
-
-    /**
-     * <code>.Vector rot = 9;</code>
-     * @return Whether the rot field is set.
-     */
-    boolean hasRot();
-    /**
-     * <code>.Vector rot = 9;</code>
-     * @return The rot.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
-    /**
-     * <code>.Vector rot = 9;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
-
-    /**
-     * <code>repeated fixed64 replace_guid_list = 11;</code>
+     * <code>repeated uint64 replace_guid_list = 7;</code>
      * @return A list containing the replaceGuidList.
      */
     java.util.List<java.lang.Long> getReplaceGuidListList();
     /**
-     * <code>repeated fixed64 replace_guid_list = 11;</code>
+     * <code>repeated uint64 replace_guid_list = 7;</code>
      * @return The count of replaceGuidList.
      */
     int getReplaceGuidListCount();
     /**
-     * <code>repeated fixed64 replace_guid_list = 11;</code>
+     * <code>repeated uint64 replace_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The replaceGuidList at the given index.
      */
     long getReplaceGuidList(int index);
 
     /**
-     * <code>uint32 gadget_id = 15;</code>
-     * @return The gadgetId.
+     * <code>uint32 map_layer_id = 9;</code>
+     * @return The mapLayerId.
      */
-    int getGadgetId();
+    int getMapLayerId();
+
+    /**
+     * <code>.Vector pos = 14;</code>
+     * @return Whether the pos field is set.
+     */
+    boolean hasPos();
+    /**
+     * <code>.Vector pos = 14;</code>
+     * @return The pos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
+    /**
+     * <code>.Vector pos = 14;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
+
+    /**
+     * <code>.IceCreatureLimitType limit_type = 15;</code>
+     * @return The enum numeric value on the wire for limitType.
+     */
+    int getLimitTypeValue();
+    /**
+     * <code>.IceCreatureLimitType limit_type = 15;</code>
+     * @return The limitType.
+     */
+    emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType getLimitType();
   }
   /**
+   * <pre>
+   * CmdId: 26840
+   * </pre>
+   *
    * Protobuf type {@code IceCreatureBuildReq}
    */
   public static final class IceCreatureBuildReq extends
@@ -167,9 +171,9 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private IceCreatureBuildReq() {
-      limitType_ = 0;
       globalValueList_ = java.util.Collections.emptyList();
       replaceGuidList_ = emptyLongList();
+      limitType_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -191,48 +195,67 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int LIMIT_TYPE_FIELD_NUMBER = 10;
-    private int limitType_ = 0;
+    public static final int BUILD_DETAIL_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload buildDetail_;
     /**
-     * <code>.IceCreatureLimitType limit_type = 10;</code>
-     * @return The enum numeric value on the wire for limitType.
-     */
-    @java.lang.Override public int getLimitTypeValue() {
-      return limitType_;
-    }
-    /**
-     * <code>.IceCreatureLimitType limit_type = 10;</code>
-     * @return The limitType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType getLimitType() {
-      emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType result = emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.forNumber(limitType_);
-      return result == null ? emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.UNRECOGNIZED : result;
-    }
-
-    public static final int POS_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
-    /**
-     * <code>.Vector pos = 1;</code>
-     * @return Whether the pos field is set.
+     * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
+     * @return Whether the buildDetail field is set.
      */
     @java.lang.Override
-    public boolean hasPos() {
+    public boolean hasBuildDetail() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector pos = 1;</code>
-     * @return The pos.
+     * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
+     * @return The buildDetail.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+    public emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload getBuildDetail() {
+      return buildDetail_ == null ? emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.getDefaultInstance() : buildDetail_;
     }
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+    public emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayloadOrBuilder getBuildDetailOrBuilder() {
+      return buildDetail_ == null ? emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.getDefaultInstance() : buildDetail_;
+    }
+
+    public static final int NCPHHGEHOCC_FIELD_NUMBER = 2;
+    private boolean nCPHHGEHOCC_ = false;
+    /**
+     * <code>bool NCPHHGEHOCC = 2;</code>
+     * @return The nCPHHGEHOCC.
+     */
+    @java.lang.Override
+    public boolean getNCPHHGEHOCC() {
+      return nCPHHGEHOCC_;
+    }
+
+    public static final int ROT_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
+    /**
+     * <code>.Vector rot = 3;</code>
+     * @return Whether the rot field is set.
+     */
+    @java.lang.Override
+    public boolean hasRot() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.Vector rot = 3;</code>
+     * @return The rot.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
+      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+    }
+    /**
+     * <code>.Vector rot = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
+      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
 
     public static final int GLOBAL_VALUE_LIST_FIELD_NUMBER = 4;
@@ -276,86 +299,23 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       return globalValueList_.get(index);
     }
 
-    public static final int MAP_LAYER_ID_FIELD_NUMBER = 8;
-    private int mapLayerId_ = 0;
+    public static final int GADGET_ID_FIELD_NUMBER = 6;
+    private int gadgetId_ = 0;
     /**
-     * <code>uint32 map_layer_id = 8;</code>
-     * @return The mapLayerId.
+     * <code>uint32 gadget_id = 6;</code>
+     * @return The gadgetId.
      */
     @java.lang.Override
-    public int getMapLayerId() {
-      return mapLayerId_;
+    public int getGadgetId() {
+      return gadgetId_;
     }
 
-    public static final int UNK_11_FIELD_NUMBER = 12;
-    private boolean unk11_ = false;
-    /**
-     * <code>bool unk_11 = 12;</code>
-     * @return The unk11.
-     */
-    @java.lang.Override
-    public boolean getUnk11() {
-      return unk11_;
-    }
-
-    public static final int BUILD_DETAIL_FIELD_NUMBER = 2;
-    private emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM buildDetail_;
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 2;</code>
-     * @return Whether the buildDetail field is set.
-     */
-    @java.lang.Override
-    public boolean hasBuildDetail() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 2;</code>
-     * @return The buildDetail.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM getBuildDetail() {
-      return buildDetail_ == null ? emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance() : buildDetail_;
-    }
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder getBuildDetailOrBuilder() {
-      return buildDetail_ == null ? emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance() : buildDetail_;
-    }
-
-    public static final int ROT_FIELD_NUMBER = 9;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
-    /**
-     * <code>.Vector rot = 9;</code>
-     * @return Whether the rot field is set.
-     */
-    @java.lang.Override
-    public boolean hasRot() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <code>.Vector rot = 9;</code>
-     * @return The rot.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
-      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
-    }
-    /**
-     * <code>.Vector rot = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
-      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
-    }
-
-    public static final int REPLACE_GUID_LIST_FIELD_NUMBER = 11;
+    public static final int REPLACE_GUID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList replaceGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated fixed64 replace_guid_list = 11;</code>
+     * <code>repeated uint64 replace_guid_list = 7;</code>
      * @return A list containing the replaceGuidList.
      */
     @java.lang.Override
@@ -364,14 +324,14 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       return replaceGuidList_;
     }
     /**
-     * <code>repeated fixed64 replace_guid_list = 11;</code>
+     * <code>repeated uint64 replace_guid_list = 7;</code>
      * @return The count of replaceGuidList.
      */
     public int getReplaceGuidListCount() {
       return replaceGuidList_.size();
     }
     /**
-     * <code>repeated fixed64 replace_guid_list = 11;</code>
+     * <code>repeated uint64 replace_guid_list = 7;</code>
      * @param index The index of the element to return.
      * @return The replaceGuidList at the given index.
      */
@@ -380,15 +340,59 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
     }
     private int replaceGuidListMemoizedSerializedSize = -1;
 
-    public static final int GADGET_ID_FIELD_NUMBER = 15;
-    private int gadgetId_ = 0;
+    public static final int MAP_LAYER_ID_FIELD_NUMBER = 9;
+    private int mapLayerId_ = 0;
     /**
-     * <code>uint32 gadget_id = 15;</code>
-     * @return The gadgetId.
+     * <code>uint32 map_layer_id = 9;</code>
+     * @return The mapLayerId.
      */
     @java.lang.Override
-    public int getGadgetId() {
-      return gadgetId_;
+    public int getMapLayerId() {
+      return mapLayerId_;
+    }
+
+    public static final int POS_FIELD_NUMBER = 14;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
+    /**
+     * <code>.Vector pos = 14;</code>
+     * @return Whether the pos field is set.
+     */
+    @java.lang.Override
+    public boolean hasPos() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>.Vector pos = 14;</code>
+     * @return The pos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+    }
+    /**
+     * <code>.Vector pos = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+    }
+
+    public static final int LIMIT_TYPE_FIELD_NUMBER = 15;
+    private int limitType_ = 0;
+    /**
+     * <code>.IceCreatureLimitType limit_type = 15;</code>
+     * @return The enum numeric value on the wire for limitType.
+     */
+    @java.lang.Override public int getLimitTypeValue() {
+      return limitType_;
+    }
+    /**
+     * <code>.IceCreatureLimitType limit_type = 15;</code>
+     * @return The limitType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType getLimitType() {
+      emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType result = emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType.forNumber(limitType_);
+      return result == null ? emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -407,35 +411,35 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
                         throws java.io.IOException {
       getSerializedSize();
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1, getPos());
+        output.writeMessage(1, getBuildDetail());
+      }
+      if (nCPHHGEHOCC_ != false) {
+        output.writeBool(2, nCPHHGEHOCC_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(2, getBuildDetail());
+        output.writeMessage(3, getRot());
       }
       for (int i = 0; i < globalValueList_.size(); i++) {
         output.writeMessage(4, globalValueList_.get(i));
       }
-      if (mapLayerId_ != 0) {
-        output.writeUInt32(8, mapLayerId_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(9, getRot());
-      }
-      if (limitType_ != emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_NONE.getNumber()) {
-        output.writeEnum(10, limitType_);
+      if (gadgetId_ != 0) {
+        output.writeUInt32(6, gadgetId_);
       }
       if (getReplaceGuidListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(replaceGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < replaceGuidList_.size(); i++) {
-        output.writeFixed64NoTag(replaceGuidList_.getLong(i));
+        output.writeUInt64NoTag(replaceGuidList_.getLong(i));
       }
-      if (unk11_ != false) {
-        output.writeBool(12, unk11_);
+      if (mapLayerId_ != 0) {
+        output.writeUInt32(9, mapLayerId_);
       }
-      if (gadgetId_ != 0) {
-        output.writeUInt32(15, gadgetId_);
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(14, getPos());
+      }
+      if (limitType_ != emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_NONE.getNumber()) {
+        output.writeEnum(15, limitType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -443,11 +447,15 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getPos());
+          .computeMessageSize(1, getBuildDetail());
+      }
+      if (nCPHHGEHOCC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(2, nCPHHGEHOCC_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getBuildDetail());
+          .computeMessageSize(3, getRot());
       }
 
           {
@@ -458,21 +466,16 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
             }
             size += 1 * count;
           }
-      if (mapLayerId_ != 0) {
+      if (gadgetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, mapLayerId_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getRot());
-      }
-      if (limitType_ != emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(10, limitType_);
+          .computeUInt32Size(6, gadgetId_);
       }
       {
         int dataSize = 0;
-        dataSize = 8 * getReplaceGuidListList().size();
+        for (int i = 0; i < replaceGuidList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt64SizeNoTag(replaceGuidList_.getLong(i));
+        }
         size += dataSize;
         if (!getReplaceGuidListList().isEmpty()) {
           size += 1;
@@ -481,13 +484,17 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
         }
         replaceGuidListMemoizedSerializedSize = dataSize;
       }
-      if (unk11_ != false) {
+      if (mapLayerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, unk11_);
+          .computeUInt32Size(9, mapLayerId_);
       }
-      if (gadgetId_ != 0) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, gadgetId_);
+          .computeMessageSize(14, getPos());
+      }
+      if (limitType_ != emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType.ICE_CREATURE_LIMIT_TYPE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(15, limitType_);
       }
       return size;
     }
@@ -513,32 +520,32 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.IceCreatureBuildReqOuterClass.IceCreatureBuildReq other = (emu.grasscutter.net.proto.IceCreatureBuildReqOuterClass.IceCreatureBuildReq) obj;
 
-      if (limitType_ != other.limitType_) return false;
-      if (hasPos() != other.hasPos()) return false;
-      if (hasPos()) {
-        if (!getPos()
-            .equals(other.getPos())) return false;
-      }
-      if (!getGlobalValueListList()
-          .equals(other.getGlobalValueListList())) return false;
-      if (getMapLayerId()
-          != other.getMapLayerId()) return false;
-      if (getUnk11()
-          != other.getUnk11()) return false;
       if (hasBuildDetail() != other.hasBuildDetail()) return false;
       if (hasBuildDetail()) {
         if (!getBuildDetail()
             .equals(other.getBuildDetail())) return false;
       }
+      if (getNCPHHGEHOCC()
+          != other.getNCPHHGEHOCC()) return false;
       if (hasRot() != other.hasRot()) return false;
       if (hasRot()) {
         if (!getRot()
             .equals(other.getRot())) return false;
       }
-      if (!getReplaceGuidListList()
-          .equals(other.getReplaceGuidListList())) return false;
+      if (!getGlobalValueListList()
+          .equals(other.getGlobalValueListList())) return false;
       if (getGadgetId()
           != other.getGadgetId()) return false;
+      if (!getReplaceGuidListList()
+          .equals(other.getReplaceGuidListList())) return false;
+      if (getMapLayerId()
+          != other.getMapLayerId()) return false;
+      if (hasPos() != other.hasPos()) return false;
+      if (hasPos()) {
+        if (!getPos()
+            .equals(other.getPos())) return false;
+      }
+      if (limitType_ != other.limitType_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -550,35 +557,35 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LIMIT_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + limitType_;
-      if (hasPos()) {
-        hash = (37 * hash) + POS_FIELD_NUMBER;
-        hash = (53 * hash) + getPos().hashCode();
+      if (hasBuildDetail()) {
+        hash = (37 * hash) + BUILD_DETAIL_FIELD_NUMBER;
+        hash = (53 * hash) + getBuildDetail().hashCode();
+      }
+      hash = (37 * hash) + NCPHHGEHOCC_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getNCPHHGEHOCC());
+      if (hasRot()) {
+        hash = (37 * hash) + ROT_FIELD_NUMBER;
+        hash = (53 * hash) + getRot().hashCode();
       }
       if (getGlobalValueListCount() > 0) {
         hash = (37 * hash) + GLOBAL_VALUE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getGlobalValueListList().hashCode();
       }
-      hash = (37 * hash) + MAP_LAYER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMapLayerId();
-      hash = (37 * hash) + UNK_11_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getUnk11());
-      if (hasBuildDetail()) {
-        hash = (37 * hash) + BUILD_DETAIL_FIELD_NUMBER;
-        hash = (53 * hash) + getBuildDetail().hashCode();
-      }
-      if (hasRot()) {
-        hash = (37 * hash) + ROT_FIELD_NUMBER;
-        hash = (53 * hash) + getRot().hashCode();
-      }
+      hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGadgetId();
       if (getReplaceGuidListCount() > 0) {
         hash = (37 * hash) + REPLACE_GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getReplaceGuidListList().hashCode();
       }
-      hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGadgetId();
+      hash = (37 * hash) + MAP_LAYER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMapLayerId();
+      if (hasPos()) {
+        hash = (37 * hash) + POS_FIELD_NUMBER;
+        hash = (53 * hash) + getPos().hashCode();
+      }
+      hash = (37 * hash) + LIMIT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + limitType_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -677,6 +684,10 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26840
+     * </pre>
+     *
      * Protobuf type {@code IceCreatureBuildReq}
      */
     public static final class Builder extends
@@ -709,21 +720,26 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetPosFieldBuilder();
-          internalGetGlobalValueListFieldBuilder();
           internalGetBuildDetailFieldBuilder();
           internalGetRotFieldBuilder();
+          internalGetGlobalValueListFieldBuilder();
+          internalGetPosFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        limitType_ = 0;
-        pos_ = null;
-        if (posBuilder_ != null) {
-          posBuilder_.dispose();
-          posBuilder_ = null;
+        buildDetail_ = null;
+        if (buildDetailBuilder_ != null) {
+          buildDetailBuilder_.dispose();
+          buildDetailBuilder_ = null;
+        }
+        nCPHHGEHOCC_ = false;
+        rot_ = null;
+        if (rotBuilder_ != null) {
+          rotBuilder_.dispose();
+          rotBuilder_ = null;
         }
         if (globalValueListBuilder_ == null) {
           globalValueList_ = java.util.Collections.emptyList();
@@ -731,21 +747,16 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
           globalValueList_ = null;
           globalValueListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        mapLayerId_ = 0;
-        unk11_ = false;
-        buildDetail_ = null;
-        if (buildDetailBuilder_ != null) {
-          buildDetailBuilder_.dispose();
-          buildDetailBuilder_ = null;
-        }
-        rot_ = null;
-        if (rotBuilder_ != null) {
-          rotBuilder_.dispose();
-          rotBuilder_ = null;
-        }
-        replaceGuidList_ = emptyLongList();
+        bitField0_ = (bitField0_ & ~0x00000008);
         gadgetId_ = 0;
+        replaceGuidList_ = emptyLongList();
+        mapLayerId_ = 0;
+        pos_ = null;
+        if (posBuilder_ != null) {
+          posBuilder_.dispose();
+          posBuilder_ = null;
+        }
+        limitType_ = 0;
         return this;
       }
 
@@ -780,9 +791,9 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.IceCreatureBuildReqOuterClass.IceCreatureBuildReq result) {
         if (globalValueListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             globalValueList_ = java.util.Collections.unmodifiableList(globalValueList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.globalValueList_ = globalValueList_;
         } else {
@@ -792,40 +803,40 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
 
       private void buildPartial0(emu.grasscutter.net.proto.IceCreatureBuildReqOuterClass.IceCreatureBuildReq result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.limitType_ = limitType_;
-        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.pos_ = posBuilder_ == null
-              ? pos_
-              : posBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.mapLayerId_ = mapLayerId_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.unk11_ = unk11_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.buildDetail_ = buildDetailBuilder_ == null
               ? buildDetail_
               : buildDetailBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.nCPHHGEHOCC_ = nCPHHGEHOCC_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.rot_ = rotBuilder_ == null
               ? rot_
               : rotBuilder_.build();
-          to_bitField0_ |= 0x00000004;
+          to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.gadgetId_ = gadgetId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           replaceGuidList_.makeImmutable();
           result.replaceGuidList_ = replaceGuidList_;
         }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.mapLayerId_ = mapLayerId_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.pos_ = posBuilder_ == null
+              ? pos_
+              : posBuilder_.build();
+          to_bitField0_ |= 0x00000004;
+        }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.gadgetId_ = gadgetId_;
+          result.limitType_ = limitType_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -842,17 +853,20 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.IceCreatureBuildReqOuterClass.IceCreatureBuildReq other) {
         if (other == emu.grasscutter.net.proto.IceCreatureBuildReqOuterClass.IceCreatureBuildReq.getDefaultInstance()) return this;
-        if (other.limitType_ != 0) {
-          setLimitTypeValue(other.getLimitTypeValue());
+        if (other.hasBuildDetail()) {
+          mergeBuildDetail(other.getBuildDetail());
         }
-        if (other.hasPos()) {
-          mergePos(other.getPos());
+        if (other.getNCPHHGEHOCC() != false) {
+          setNCPHHGEHOCC(other.getNCPHHGEHOCC());
+        }
+        if (other.hasRot()) {
+          mergeRot(other.getRot());
         }
         if (globalValueListBuilder_ == null) {
           if (!other.globalValueList_.isEmpty()) {
             if (globalValueList_.isEmpty()) {
               globalValueList_ = other.globalValueList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureGlobalValueListIsMutable();
               globalValueList_.addAll(other.globalValueList_);
@@ -865,7 +879,7 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
               globalValueListBuilder_.dispose();
               globalValueListBuilder_ = null;
               globalValueList_ = other.globalValueList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000008);
               globalValueListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetGlobalValueListFieldBuilder() : null;
@@ -874,31 +888,28 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
             }
           }
         }
-        if (other.getMapLayerId() != 0) {
-          setMapLayerId(other.getMapLayerId());
-        }
-        if (other.getUnk11() != false) {
-          setUnk11(other.getUnk11());
-        }
-        if (other.hasBuildDetail()) {
-          mergeBuildDetail(other.getBuildDetail());
-        }
-        if (other.hasRot()) {
-          mergeRot(other.getRot());
+        if (other.getGadgetId() != 0) {
+          setGadgetId(other.getGadgetId());
         }
         if (!other.replaceGuidList_.isEmpty()) {
           if (replaceGuidList_.isEmpty()) {
             replaceGuidList_ = other.replaceGuidList_;
             replaceGuidList_.makeImmutable();
-            bitField0_ |= 0x00000080;
+            bitField0_ |= 0x00000020;
           } else {
             ensureReplaceGuidListIsMutable();
             replaceGuidList_.addAll(other.replaceGuidList_);
           }
           onChanged();
         }
-        if (other.getGadgetId() != 0) {
-          setGadgetId(other.getGadgetId());
+        if (other.getMapLayerId() != 0) {
+          setMapLayerId(other.getMapLayerId());
+        }
+        if (other.hasPos()) {
+          mergePos(other.getPos());
+        }
+        if (other.limitType_ != 0) {
+          setLimitTypeValue(other.getLimitTypeValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -926,18 +937,23 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
                 break;
               case 10: {
                 input.readMessage(
-                    internalGetPosFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 10
-              case 18: {
-                input.readMessage(
                     internalGetBuildDetailFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 10
+              case 16: {
+                nCPHHGEHOCC_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 26: {
+                input.readMessage(
+                    internalGetRotFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               case 34: {
                 emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry m =
                     input.readMessage(
@@ -951,47 +967,41 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
                 }
                 break;
               } // case 34
-              case 64: {
-                mapLayerId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              case 48: {
+                gadgetId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 64
-              case 74: {
-                input.readMessage(
-                    internalGetRotFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 74
-              case 80: {
-                limitType_ = input.readEnum();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 80
-              case 89: {
-                long v = input.readFixed64();
+              } // case 48
+              case 56: {
+                long v = input.readUInt64();
                 ensureReplaceGuidListIsMutable();
                 replaceGuidList_.addLong(v);
                 break;
-              } // case 89
-              case 90: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                int alloc = length > 4096 ? 4096 : length;
-                ensureReplaceGuidListIsMutable(alloc / 8);
+                ensureReplaceGuidListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  replaceGuidList_.addLong(input.readFixed64());
+                  replaceGuidList_.addLong(input.readUInt64());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
-              case 96: {
-                unk11_ = input.readBool();
-                bitField0_ |= 0x00000010;
+              } // case 58
+              case 72: {
+                mapLayerId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 96
+              } // case 72
+              case 114: {
+                input.readMessage(
+                    internalGetPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 114
               case 120: {
-                gadgetId_ = input.readUInt32();
+                limitType_ = input.readEnum();
                 bitField0_ |= 0x00000100;
                 break;
               } // case 120
@@ -1012,183 +1022,282 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private int limitType_ = 0;
-      /**
-       * <code>.IceCreatureLimitType limit_type = 10;</code>
-       * @return The enum numeric value on the wire for limitType.
-       */
-      @java.lang.Override public int getLimitTypeValue() {
-        return limitType_;
-      }
-      /**
-       * <code>.IceCreatureLimitType limit_type = 10;</code>
-       * @param value The enum numeric value on the wire for limitType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLimitTypeValue(int value) {
-        limitType_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IceCreatureLimitType limit_type = 10;</code>
-       * @return The limitType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType getLimitType() {
-        emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType result = emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.forNumber(limitType_);
-        return result == null ? emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.IceCreatureLimitType limit_type = 10;</code>
-       * @param value The limitType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setLimitType(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000001;
-        limitType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IceCreatureLimitType limit_type = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLimitType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        limitType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
+      private emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload buildDetail_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
+          emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload, emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.Builder, emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayloadOrBuilder> buildDetailBuilder_;
       /**
-       * <code>.Vector pos = 1;</code>
-       * @return Whether the pos field is set.
+       * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
+       * @return Whether the buildDetail field is set.
        */
-      public boolean hasPos() {
-        return ((bitField0_ & 0x00000002) != 0);
+      public boolean hasBuildDetail() {
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector pos = 1;</code>
-       * @return The pos.
+       * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
+       * @return The buildDetail.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
-        if (posBuilder_ == null) {
-          return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+      public emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload getBuildDetail() {
+        if (buildDetailBuilder_ == null) {
+          return buildDetail_ == null ? emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.getDefaultInstance() : buildDetail_;
         } else {
-          return posBuilder_.getMessage();
+          return buildDetailBuilder_.getMessage();
         }
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
        */
-      public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (posBuilder_ == null) {
+      public Builder setBuildDetail(emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload value) {
+        if (buildDetailBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          pos_ = value;
+          buildDetail_ = value;
         } else {
-          posBuilder_.setMessage(value);
+          buildDetailBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
        */
-      public Builder setPos(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (posBuilder_ == null) {
-          pos_ = builderForValue.build();
+      public Builder setBuildDetail(
+          emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.Builder builderForValue) {
+        if (buildDetailBuilder_ == null) {
+          buildDetail_ = builderForValue.build();
         } else {
-          posBuilder_.setMessage(builderForValue.build());
+          buildDetailBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
        */
-      public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            pos_ != null &&
-            pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getPosBuilder().mergeFrom(value);
+      public Builder mergeBuildDetail(emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload value) {
+        if (buildDetailBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            buildDetail_ != null &&
+            buildDetail_ != emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.getDefaultInstance()) {
+            getBuildDetailBuilder().mergeFrom(value);
           } else {
-            pos_ = value;
+            buildDetail_ = value;
           }
         } else {
-          posBuilder_.mergeFrom(value);
+          buildDetailBuilder_.mergeFrom(value);
         }
-        if (pos_ != null) {
-          bitField0_ |= 0x00000002;
+        if (buildDetail_ != null) {
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
        */
-      public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        pos_ = null;
-        if (posBuilder_ != null) {
-          posBuilder_.dispose();
-          posBuilder_ = null;
+      public Builder clearBuildDetail() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        buildDetail_ = null;
+        if (buildDetailBuilder_ != null) {
+          buildDetailBuilder_.dispose();
+          buildDetailBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000002;
+      public emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.Builder getBuildDetailBuilder() {
+        bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetPosFieldBuilder().getBuilder();
+        return internalGetBuildDetailFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
-        if (posBuilder_ != null) {
-          return posBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayloadOrBuilder getBuildDetailOrBuilder() {
+        if (buildDetailBuilder_ != null) {
+          return buildDetailBuilder_.getMessageOrBuilder();
         } else {
-          return pos_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+          return buildDetail_ == null ?
+              emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.getDefaultInstance() : buildDetail_;
         }
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.IceCreaturePlacementPayload build_detail = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload, emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.Builder, emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayloadOrBuilder> 
+          internalGetBuildDetailFieldBuilder() {
+        if (buildDetailBuilder_ == null) {
+          buildDetailBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload, emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload.Builder, emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayloadOrBuilder>(
+                  getBuildDetail(),
+                  getParentForChildren(),
+                  isClean());
+          buildDetail_ = null;
+        }
+        return buildDetailBuilder_;
+      }
+
+      private boolean nCPHHGEHOCC_ ;
+      /**
+       * <code>bool NCPHHGEHOCC = 2;</code>
+       * @return The nCPHHGEHOCC.
+       */
+      @java.lang.Override
+      public boolean getNCPHHGEHOCC() {
+        return nCPHHGEHOCC_;
+      }
+      /**
+       * <code>bool NCPHHGEHOCC = 2;</code>
+       * @param value The nCPHHGEHOCC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNCPHHGEHOCC(boolean value) {
+
+        nCPHHGEHOCC_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool NCPHHGEHOCC = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNCPHHGEHOCC() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        nCPHHGEHOCC_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
+      /**
+       * <code>.Vector rot = 3;</code>
+       * @return Whether the rot field is set.
+       */
+      public boolean hasRot() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>.Vector rot = 3;</code>
+       * @return The rot.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
+        if (rotBuilder_ == null) {
+          return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+        } else {
+          return rotBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector rot = 3;</code>
+       */
+      public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (rotBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          rot_ = value;
+        } else {
+          rotBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector rot = 3;</code>
+       */
+      public Builder setRot(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (rotBuilder_ == null) {
+          rot_ = builderForValue.build();
+        } else {
+          rotBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector rot = 3;</code>
+       */
+      public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (rotBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            rot_ != null &&
+            rot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getRotBuilder().mergeFrom(value);
+          } else {
+            rot_ = value;
+          }
+        } else {
+          rotBuilder_.mergeFrom(value);
+        }
+        if (rot_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector rot = 3;</code>
+       */
+      public Builder clearRot() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        rot_ = null;
+        if (rotBuilder_ != null) {
+          rotBuilder_.dispose();
+          rotBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector rot = 3;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetRotFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector rot = 3;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
+        if (rotBuilder_ != null) {
+          return rotBuilder_.getMessageOrBuilder();
+        } else {
+          return rot_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+        }
+      }
+      /**
+       * <code>.Vector rot = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetPosFieldBuilder() {
-        if (posBuilder_ == null) {
-          posBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+          internalGetRotFieldBuilder() {
+        if (rotBuilder_ == null) {
+          rotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
               emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getPos(),
+                  getRot(),
                   getParentForChildren(),
                   isClean());
-          pos_ = null;
+          rot_ = null;
         }
-        return posBuilder_;
+        return rotBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> globalValueList_ =
         java.util.Collections.emptyList();
       private void ensureGlobalValueListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           globalValueList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry>(globalValueList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -1332,7 +1441,7 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
       public Builder clearGlobalValueList() {
         if (globalValueListBuilder_ == null) {
           globalValueList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           globalValueListBuilder_.clear();
@@ -1409,7 +1518,7 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
           globalValueListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder>(
                   globalValueList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           globalValueList_ = null;
@@ -1417,306 +1526,36 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
         return globalValueListBuilder_;
       }
 
-      private int mapLayerId_ ;
+      private int gadgetId_ ;
       /**
-       * <code>uint32 map_layer_id = 8;</code>
-       * @return The mapLayerId.
+       * <code>uint32 gadget_id = 6;</code>
+       * @return The gadgetId.
        */
       @java.lang.Override
-      public int getMapLayerId() {
-        return mapLayerId_;
+      public int getGadgetId() {
+        return gadgetId_;
       }
       /**
-       * <code>uint32 map_layer_id = 8;</code>
-       * @param value The mapLayerId to set.
+       * <code>uint32 gadget_id = 6;</code>
+       * @param value The gadgetId to set.
        * @return This builder for chaining.
        */
-      public Builder setMapLayerId(int value) {
+      public Builder setGadgetId(int value) {
 
-        mapLayerId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 map_layer_id = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMapLayerId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        mapLayerId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean unk11_ ;
-      /**
-       * <code>bool unk_11 = 12;</code>
-       * @return The unk11.
-       */
-      @java.lang.Override
-      public boolean getUnk11() {
-        return unk11_;
-      }
-      /**
-       * <code>bool unk_11 = 12;</code>
-       * @param value The unk11 to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUnk11(boolean value) {
-
-        unk11_ = value;
+        gadgetId_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool unk_11 = 12;</code>
+       * <code>uint32 gadget_id = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUnk11() {
+      public Builder clearGadgetId() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        unk11_ = false;
+        gadgetId_ = 0;
         onChanged();
         return this;
-      }
-
-      private emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM buildDetail_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder> buildDetailBuilder_;
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 2;</code>
-       * @return Whether the buildDetail field is set.
-       */
-      public boolean hasBuildDetail() {
-        return ((bitField0_ & 0x00000020) != 0);
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 2;</code>
-       * @return The buildDetail.
-       */
-      public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM getBuildDetail() {
-        if (buildDetailBuilder_ == null) {
-          return buildDetail_ == null ? emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance() : buildDetail_;
-        } else {
-          return buildDetailBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 2;</code>
-       */
-      public Builder setBuildDetail(emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM value) {
-        if (buildDetailBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          buildDetail_ = value;
-        } else {
-          buildDetailBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 2;</code>
-       */
-      public Builder setBuildDetail(
-          emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder builderForValue) {
-        if (buildDetailBuilder_ == null) {
-          buildDetail_ = builderForValue.build();
-        } else {
-          buildDetailBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 2;</code>
-       */
-      public Builder mergeBuildDetail(emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM value) {
-        if (buildDetailBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
-            buildDetail_ != null &&
-            buildDetail_ != emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance()) {
-            getBuildDetailBuilder().mergeFrom(value);
-          } else {
-            buildDetail_ = value;
-          }
-        } else {
-          buildDetailBuilder_.mergeFrom(value);
-        }
-        if (buildDetail_ != null) {
-          bitField0_ |= 0x00000020;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 2;</code>
-       */
-      public Builder clearBuildDetail() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        buildDetail_ = null;
-        if (buildDetailBuilder_ != null) {
-          buildDetailBuilder_.dispose();
-          buildDetailBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder getBuildDetailBuilder() {
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return internalGetBuildDetailFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder getBuildDetailOrBuilder() {
-        if (buildDetailBuilder_ != null) {
-          return buildDetailBuilder_.getMessageOrBuilder();
-        } else {
-          return buildDetail_ == null ?
-              emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance() : buildDetail_;
-        }
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder> 
-          internalGetBuildDetailFieldBuilder() {
-        if (buildDetailBuilder_ == null) {
-          buildDetailBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder>(
-                  getBuildDetail(),
-                  getParentForChildren(),
-                  isClean());
-          buildDetail_ = null;
-        }
-        return buildDetailBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
-      /**
-       * <code>.Vector rot = 9;</code>
-       * @return Whether the rot field is set.
-       */
-      public boolean hasRot() {
-        return ((bitField0_ & 0x00000040) != 0);
-      }
-      /**
-       * <code>.Vector rot = 9;</code>
-       * @return The rot.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
-        if (rotBuilder_ == null) {
-          return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
-        } else {
-          return rotBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector rot = 9;</code>
-       */
-      public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (rotBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          rot_ = value;
-        } else {
-          rotBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector rot = 9;</code>
-       */
-      public Builder setRot(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (rotBuilder_ == null) {
-          rot_ = builderForValue.build();
-        } else {
-          rotBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector rot = 9;</code>
-       */
-      public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (rotBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0) &&
-            rot_ != null &&
-            rot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getRotBuilder().mergeFrom(value);
-          } else {
-            rot_ = value;
-          }
-        } else {
-          rotBuilder_.mergeFrom(value);
-        }
-        if (rot_ != null) {
-          bitField0_ |= 0x00000040;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector rot = 9;</code>
-       */
-      public Builder clearRot() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        rot_ = null;
-        if (rotBuilder_ != null) {
-          rotBuilder_.dispose();
-          rotBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector rot = 9;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return internalGetRotFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector rot = 9;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
-        if (rotBuilder_ != null) {
-          return rotBuilder_.getMessageOrBuilder();
-        } else {
-          return rot_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
-        }
-      }
-      /**
-       * <code>.Vector rot = 9;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetRotFieldBuilder() {
-        if (rotBuilder_ == null) {
-          rotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getRot(),
-                  getParentForChildren(),
-                  isClean());
-          rot_ = null;
-        }
-        return rotBuilder_;
       }
 
       private com.google.protobuf.Internal.LongList replaceGuidList_ = emptyLongList();
@@ -1724,16 +1563,10 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
         if (!replaceGuidList_.isModifiable()) {
           replaceGuidList_ = makeMutableCopy(replaceGuidList_);
         }
-        bitField0_ |= 0x00000080;
-      }
-      private void ensureReplaceGuidListIsMutable(int capacity) {
-        if (!replaceGuidList_.isModifiable()) {
-          replaceGuidList_ = makeMutableCopy(replaceGuidList_, capacity);
-        }
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000020;
       }
       /**
-       * <code>repeated fixed64 replace_guid_list = 11;</code>
+       * <code>repeated uint64 replace_guid_list = 7;</code>
        * @return A list containing the replaceGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -1742,14 +1575,14 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
         return replaceGuidList_;
       }
       /**
-       * <code>repeated fixed64 replace_guid_list = 11;</code>
+       * <code>repeated uint64 replace_guid_list = 7;</code>
        * @return The count of replaceGuidList.
        */
       public int getReplaceGuidListCount() {
         return replaceGuidList_.size();
       }
       /**
-       * <code>repeated fixed64 replace_guid_list = 11;</code>
+       * <code>repeated uint64 replace_guid_list = 7;</code>
        * @param index The index of the element to return.
        * @return The replaceGuidList at the given index.
        */
@@ -1757,7 +1590,7 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
         return replaceGuidList_.getLong(index);
       }
       /**
-       * <code>repeated fixed64 replace_guid_list = 11;</code>
+       * <code>repeated uint64 replace_guid_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The replaceGuidList to set.
        * @return This builder for chaining.
@@ -1767,12 +1600,12 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
 
         ensureReplaceGuidListIsMutable();
         replaceGuidList_.setLong(index, value);
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated fixed64 replace_guid_list = 11;</code>
+       * <code>repeated uint64 replace_guid_list = 7;</code>
        * @param value The replaceGuidList to add.
        * @return This builder for chaining.
        */
@@ -1780,12 +1613,12 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
 
         ensureReplaceGuidListIsMutable();
         replaceGuidList_.addLong(value);
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated fixed64 replace_guid_list = 11;</code>
+       * <code>repeated uint64 replace_guid_list = 7;</code>
        * @param values The replaceGuidList to add.
        * @return This builder for chaining.
        */
@@ -1794,49 +1627,220 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
         ensureReplaceGuidListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, replaceGuidList_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 replace_guid_list = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReplaceGuidList() {
+        replaceGuidList_ = emptyLongList();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+
+      private int mapLayerId_ ;
+      /**
+       * <code>uint32 map_layer_id = 9;</code>
+       * @return The mapLayerId.
+       */
+      @java.lang.Override
+      public int getMapLayerId() {
+        return mapLayerId_;
+      }
+      /**
+       * <code>uint32 map_layer_id = 9;</code>
+       * @param value The mapLayerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMapLayerId(int value) {
+
+        mapLayerId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 map_layer_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMapLayerId() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        mapLayerId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
+      /**
+       * <code>.Vector pos = 14;</code>
+       * @return Whether the pos field is set.
+       */
+      public boolean hasPos() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <code>.Vector pos = 14;</code>
+       * @return The pos.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
+        if (posBuilder_ == null) {
+          return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+        } else {
+          return posBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector pos = 14;</code>
+       */
+      public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (posBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          pos_ = value;
+        } else {
+          posBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated fixed64 replace_guid_list = 11;</code>
-       * @return This builder for chaining.
+       * <code>.Vector pos = 14;</code>
        */
-      public Builder clearReplaceGuidList() {
-        replaceGuidList_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00000080);
+      public Builder setPos(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (posBuilder_ == null) {
+          pos_ = builderForValue.build();
+        } else {
+          posBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
-
-      private int gadgetId_ ;
       /**
-       * <code>uint32 gadget_id = 15;</code>
-       * @return The gadgetId.
+       * <code>.Vector pos = 14;</code>
        */
-      @java.lang.Override
-      public int getGadgetId() {
-        return gadgetId_;
+      public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (posBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            pos_ != null &&
+            pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getPosBuilder().mergeFrom(value);
+          } else {
+            pos_ = value;
+          }
+        } else {
+          posBuilder_.mergeFrom(value);
+        }
+        if (pos_ != null) {
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>uint32 gadget_id = 15;</code>
-       * @param value The gadgetId to set.
+       * <code>.Vector pos = 14;</code>
+       */
+      public Builder clearPos() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        pos_ = null;
+        if (posBuilder_ != null) {
+          posBuilder_.dispose();
+          posBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector pos = 14;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return internalGetPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector pos = 14;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
+        if (posBuilder_ != null) {
+          return posBuilder_.getMessageOrBuilder();
+        } else {
+          return pos_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+        }
+      }
+      /**
+       * <code>.Vector pos = 14;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetPosFieldBuilder() {
+        if (posBuilder_ == null) {
+          posBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getPos(),
+                  getParentForChildren(),
+                  isClean());
+          pos_ = null;
+        }
+        return posBuilder_;
+      }
+
+      private int limitType_ = 0;
+      /**
+       * <code>.IceCreatureLimitType limit_type = 15;</code>
+       * @return The enum numeric value on the wire for limitType.
+       */
+      @java.lang.Override public int getLimitTypeValue() {
+        return limitType_;
+      }
+      /**
+       * <code>.IceCreatureLimitType limit_type = 15;</code>
+       * @param value The enum numeric value on the wire for limitType to set.
        * @return This builder for chaining.
        */
-      public Builder setGadgetId(int value) {
-
-        gadgetId_ = value;
+      public Builder setLimitTypeValue(int value) {
+        limitType_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 gadget_id = 15;</code>
+       * <code>.IceCreatureLimitType limit_type = 15;</code>
+       * @return The limitType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType getLimitType() {
+        emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType result = emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType.forNumber(limitType_);
+        return result == null ? emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.IceCreatureLimitType limit_type = 15;</code>
+       * @param value The limitType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearGadgetId() {
+      public Builder setLimitType(emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000100;
+        limitType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IceCreatureLimitType limit_type = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLimitType() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        gadgetId_ = 0;
+        limitType_ = 0;
         onChanged();
         return this;
       }
@@ -1907,24 +1911,24 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031IceCreatureBuildReq.proto\032\035AbilityScal" +
-      "arValueEntry.proto\032\021BPAEPJHBOFM.proto\032\033I" +
-      "ceCreatureGadgetInfo.proto\032\014Vector.proto" +
-      "\"\231\002\n\023IceCreatureBuildReq\022)\n\nlimit_type\030\n" +
-      " \001(\0162\025.IceCreatureLimitType\022\024\n\003pos\030\001 \001(\013" +
-      "2\007.Vector\0223\n\021global_value_list\030\004 \003(\0132\030.A" +
-      "bilityScalarValueEntry\022\024\n\014map_layer_id\030\010" +
-      " \001(\r\022\016\n\006unk_11\030\014 \001(\010\022\"\n\014build_detail\030\002 \001" +
-      "(\0132\014.BPAEPJHBOFM\022\024\n\003rot\030\t \001(\0132\007.Vector\022\031" +
-      "\n\021replace_guid_list\030\013 \003(\006\022\021\n\tgadget_id\030\017" +
-      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "arValueEntry.proto\032\032IceCreatureLimitType" +
+      ".proto\032!IceCreaturePlacementPayload.prot" +
+      "o\032\014Vector.proto\"\256\002\n\023IceCreatureBuildReq\022" +
+      "2\n\014build_detail\030\001 \001(\0132\034.IceCreaturePlace" +
+      "mentPayload\022\023\n\013NCPHHGEHOCC\030\002 \001(\010\022\024\n\003rot\030" +
+      "\003 \001(\0132\007.Vector\0223\n\021global_value_list\030\004 \003(" +
+      "\0132\030.AbilityScalarValueEntry\022\021\n\tgadget_id" +
+      "\030\006 \001(\r\022\031\n\021replace_guid_list\030\007 \003(\004\022\024\n\014map" +
+      "_layer_id\030\t \001(\r\022\024\n\003pos\030\016 \001(\0132\007.Vector\022)\n" +
+      "\nlimit_type\030\017 \001(\0162\025.IceCreatureLimitType" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.VectorOuterClass.getDescriptor(),
         });
     internal_static_IceCreatureBuildReq_descriptor =
@@ -1932,11 +1936,11 @@ public final class IceCreatureBuildReqOuterClass extends com.google.protobuf.Gen
     internal_static_IceCreatureBuildReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IceCreatureBuildReq_descriptor,
-        new java.lang.String[] { "LimitType", "Pos", "GlobalValueList", "MapLayerId", "Unk11", "BuildDetail", "Rot", "ReplaceGuidList", "GadgetId", });
+        new java.lang.String[] { "BuildDetail", "NCPHHGEHOCC", "Rot", "GlobalValueList", "GadgetId", "ReplaceGuidList", "MapLayerId", "Pos", "LimitType", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }
 

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondChipTierTrialConfig {
+  uint32 cur_tier_score = 1;
+  uint32 PLFOKIKBLII = 2;
+  uint32 LHJEJKJHGIC = 3;
+  uint32 consecutive_escape_num = 4;
+}

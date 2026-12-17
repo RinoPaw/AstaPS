@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum PEBCBFJNEIK {
+  PEBCBFJNEIK_NONE = 0;
+  PEBCBFJNEIK_INIT = 1;
+  PEBCBFJNEIK_START = 2;
+  PEBCBFJNEIK_PAUSED = 3;
+  PEBCBFJNEIK_STOP = 4;
+}

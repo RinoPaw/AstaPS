@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeGroupPlayerInfo.proto";
+
+message MGMPBPLHFPI {
+  uint32 count = 6;
+  HomeGroupPlayerInfo player_info = 10;
+}

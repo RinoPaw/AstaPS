@@ -31,6 +31,12 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
+     */
+    int getUid();
+
+    /**
      * <code>string nickname = 2;</code>
      * @return The nickname.
      */
@@ -41,6 +47,12 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
      */
     com.google.protobuf.ByteString
         getNicknameBytes();
+
+    /**
+     * <code>uint32 icon = 3;</code>
+     * @return The icon.
+     */
+    int getIcon();
 
     /**
      * <code>string online_id = 4;</code>
@@ -68,18 +80,6 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
      * <code>.ProfilePicture profile_picture = 5;</code>
      */
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder();
-
-    /**
-     * <code>uint32 uid = 1;</code>
-     * @return The uid.
-     */
-    int getUid();
-
-    /**
-     * <code>uint32 icon = 3;</code>
-     * @return The icon.
-     */
-    int getIcon();
   }
   /**
    * Protobuf type {@code CrucibleBattleUidInfo}
@@ -126,6 +126,17 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
+    public static final int UID_FIELD_NUMBER = 1;
+    private int uid_ = 0;
+    /**
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
+     */
+    @java.lang.Override
+    public int getUid() {
+      return uid_;
+    }
+
     public static final int NICKNAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nickname_ = "";
@@ -163,6 +174,17 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int ICON_FIELD_NUMBER = 3;
+    private int icon_ = 0;
+    /**
+     * <code>uint32 icon = 3;</code>
+     * @return The icon.
+     */
+    @java.lang.Override
+    public int getIcon() {
+      return icon_;
     }
 
     public static final int ONLINE_ID_FIELD_NUMBER = 4;
@@ -228,28 +250,6 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder() {
       return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
-    }
-
-    public static final int UID_FIELD_NUMBER = 1;
-    private int uid_ = 0;
-    /**
-     * <code>uint32 uid = 1;</code>
-     * @return The uid.
-     */
-    @java.lang.Override
-    public int getUid() {
-      return uid_;
-    }
-
-    public static final int ICON_FIELD_NUMBER = 3;
-    private int icon_ = 0;
-    /**
-     * <code>uint32 icon = 3;</code>
-     * @return The icon.
-     */
-    @java.lang.Override
-    public int getIcon() {
-      return icon_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -327,8 +327,12 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo other = (emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo) obj;
 
+      if (getUid()
+          != other.getUid()) return false;
       if (!getNickname()
           .equals(other.getNickname())) return false;
+      if (getIcon()
+          != other.getIcon()) return false;
       if (!getOnlineId()
           .equals(other.getOnlineId())) return false;
       if (hasProfilePicture() != other.hasProfilePicture()) return false;
@@ -336,10 +340,6 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
         if (!getProfilePicture()
             .equals(other.getProfilePicture())) return false;
       }
-      if (getUid()
-          != other.getUid()) return false;
-      if (getIcon()
-          != other.getIcon()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -351,18 +351,18 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
       hash = (37 * hash) + NICKNAME_FIELD_NUMBER;
       hash = (53 * hash) + getNickname().hashCode();
+      hash = (37 * hash) + ICON_FIELD_NUMBER;
+      hash = (53 * hash) + getIcon();
       hash = (37 * hash) + ONLINE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getOnlineId().hashCode();
       if (hasProfilePicture()) {
         hash = (37 * hash) + PROFILE_PICTURE_FIELD_NUMBER;
         hash = (53 * hash) + getProfilePicture().hashCode();
       }
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
-      hash = (37 * hash) + ICON_FIELD_NUMBER;
-      hash = (53 * hash) + getIcon();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -500,15 +500,15 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        uid_ = 0;
         nickname_ = "";
+        icon_ = 0;
         onlineId_ = "";
         profilePicture_ = null;
         if (profilePictureBuilder_ != null) {
           profilePictureBuilder_.dispose();
           profilePictureBuilder_ = null;
         }
-        uid_ = 0;
-        icon_ = 0;
         return this;
       }
 
@@ -543,23 +543,23 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nickname_ = nickname_;
+          result.uid_ = uid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.nickname_ = nickname_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.icon_ = icon_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.onlineId_ = onlineId_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.profilePicture_ = profilePictureBuilder_ == null
               ? profilePicture_
               : profilePictureBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.uid_ = uid_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.icon_ = icon_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -576,24 +576,24 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo other) {
         if (other == emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.getDefaultInstance()) return this;
+        if (other.getUid() != 0) {
+          setUid(other.getUid());
+        }
         if (!other.getNickname().isEmpty()) {
           nickname_ = other.nickname_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
+        }
+        if (other.getIcon() != 0) {
+          setIcon(other.getIcon());
         }
         if (!other.getOnlineId().isEmpty()) {
           onlineId_ = other.onlineId_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         if (other.hasProfilePicture()) {
           mergeProfilePicture(other.getProfilePicture());
-        }
-        if (other.getUid() != 0) {
-          setUid(other.getUid());
-        }
-        if (other.getIcon() != 0) {
-          setIcon(other.getIcon());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -621,29 +621,29 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 uid_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 nickname_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
                 icon_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
                 onlineId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
                 input.readMessage(
                     internalGetProfilePictureFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               default: {
@@ -662,6 +662,38 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       private int bitField0_;
+
+      private int uid_ ;
+      /**
+       * <code>uint32 uid = 1;</code>
+       * @return The uid.
+       */
+      @java.lang.Override
+      public int getUid() {
+        return uid_;
+      }
+      /**
+       * <code>uint32 uid = 1;</code>
+       * @param value The uid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUid(int value) {
+
+        uid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 uid = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        uid_ = 0;
+        onChanged();
+        return this;
+      }
 
       private java.lang.Object nickname_ = "";
       /**
@@ -706,7 +738,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         nickname_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -716,7 +748,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
        */
       public Builder clearNickname() {
         nickname_ = getDefaultInstance().getNickname();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -730,7 +762,39 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         nickname_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private int icon_ ;
+      /**
+       * <code>uint32 icon = 3;</code>
+       * @return The icon.
+       */
+      @java.lang.Override
+      public int getIcon() {
+        return icon_;
+      }
+      /**
+       * <code>uint32 icon = 3;</code>
+       * @param value The icon to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIcon(int value) {
+
+        icon_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 icon = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIcon() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        icon_ = 0;
         onChanged();
         return this;
       }
@@ -778,7 +842,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         onlineId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -788,7 +852,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
        */
       public Builder clearOnlineId() {
         onlineId_ = getDefaultInstance().getOnlineId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -802,7 +866,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         onlineId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -815,7 +879,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
        * @return Whether the profilePicture field is set.
        */
       public boolean hasProfilePicture() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
        * <code>.ProfilePicture profile_picture = 5;</code>
@@ -838,7 +902,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
         } else {
           profilePictureBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -852,7 +916,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
         } else {
           profilePictureBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -861,7 +925,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
        */
       public Builder mergeProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (profilePictureBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000010) != 0) &&
             profilePicture_ != null &&
             profilePicture_ != emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance()) {
             getProfilePictureBuilder().mergeFrom(value);
@@ -872,7 +936,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
           profilePictureBuilder_.mergeFrom(value);
         }
         if (profilePicture_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         return this;
@@ -881,7 +945,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
        * <code>.ProfilePicture profile_picture = 5;</code>
        */
       public Builder clearProfilePicture() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         profilePicture_ = null;
         if (profilePictureBuilder_ != null) {
           profilePictureBuilder_.dispose();
@@ -894,7 +958,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
        * <code>.ProfilePicture profile_picture = 5;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder getProfilePictureBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return internalGetProfilePictureFieldBuilder().getBuilder();
       }
@@ -924,70 +988,6 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
           profilePicture_ = null;
         }
         return profilePictureBuilder_;
-      }
-
-      private int uid_ ;
-      /**
-       * <code>uint32 uid = 1;</code>
-       * @return The uid.
-       */
-      @java.lang.Override
-      public int getUid() {
-        return uid_;
-      }
-      /**
-       * <code>uint32 uid = 1;</code>
-       * @param value The uid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUid(int value) {
-
-        uid_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 uid = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUid() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        uid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int icon_ ;
-      /**
-       * <code>uint32 icon = 3;</code>
-       * @return The icon.
-       */
-      @java.lang.Override
-      public int getIcon() {
-        return icon_;
-      }
-      /**
-       * <code>uint32 icon = 3;</code>
-       * @param value The icon to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIcon(int value) {
-
-        icon_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 icon = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIcon() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        icon_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:CrucibleBattleUidInfo)
@@ -1056,10 +1056,10 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033CrucibleBattleUidInfo.proto\032\024ProfilePi" +
-      "cture.proto\"\201\001\n\025CrucibleBattleUidInfo\022\020\n" +
-      "\010nickname\030\002 \001(\t\022\021\n\tonline_id\030\004 \001(\t\022(\n\017pr" +
-      "ofile_picture\030\005 \001(\0132\017.ProfilePicture\022\013\n\003" +
-      "uid\030\001 \001(\r\022\014\n\004icon\030\003 \001(\rB\033\n\031emu.grasscutt" +
+      "cture.proto\"\201\001\n\025CrucibleBattleUidInfo\022\013\n" +
+      "\003uid\030\001 \001(\r\022\020\n\010nickname\030\002 \001(\t\022\014\n\004icon\030\003 \001" +
+      "(\r\022\021\n\tonline_id\030\004 \001(\t\022(\n\017profile_picture" +
+      "\030\005 \001(\0132\017.ProfilePictureB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1072,7 +1072,7 @@ public final class CrucibleBattleUidInfoOuterClass extends com.google.protobuf.G
     internal_static_CrucibleBattleUidInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CrucibleBattleUidInfo_descriptor,
-        new java.lang.String[] { "Nickname", "OnlineId", "ProfilePicture", "Uid", "Icon", });
+        new java.lang.String[] { "Uid", "Nickname", "Icon", "OnlineId", "ProfilePicture", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ProfilePictureOuterClass.getDescriptor();
   }

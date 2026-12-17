@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MaterialDeleteReturnType.proto";
+
+// CmdId: 28970
+message TakeMaterialDeleteReturnReq {
+  MaterialDeleteReturnType type = 12;
+}

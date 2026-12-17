@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 2451
 message PlayerApplyEnterHomeResultReq {
-  bool is_agreed = 13;
-  uint32 apply_uid = 1;
+  bool is_agreed = 10;
+  uint32 apply_uid = 12;
 }

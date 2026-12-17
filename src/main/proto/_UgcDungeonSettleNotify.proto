@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcDungeonPlayerPersonalScore.proto";
+
+// CmdId: 20795
+message _UgcDungeonSettleNotify {
+  uint32 DDMANNBEKDM = 1;
+  bool is_can_publish = 2;
+  uint32 enter_type = 3;
+  bool EANELGKIIJL = 4;
+  uint32 total_score = 5;
+  bool is_starred = 7;
+  repeated _UgcDungeonPlayerPersonalScore _personal_score_list = 8;
+  bool BBCFADKLKBL = 9;
+  uint32 OGEOKACNKCC = 10;
+  bool is_liked = 11;
+  bool OMFAHKPIGEO = 12;
+  uint32 used_time = 14;
+  uint32 HDKKPIHAJMO = 15;
+}

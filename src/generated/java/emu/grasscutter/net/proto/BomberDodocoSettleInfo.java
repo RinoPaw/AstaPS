@@ -31,7 +31,7 @@ public final class BomberDodocoSettleInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 game_time = 5;</code>
+     * <code>uint32 game_time = 12;</code>
      * @return The gameTime.
      */
     int getGameTime();
@@ -78,10 +78,10 @@ public final class BomberDodocoSettleInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.BomberDodocoSettleInfo._BomberDodocoSettleInfo.class, emu.grasscutter.net.proto.BomberDodocoSettleInfo._BomberDodocoSettleInfo.Builder.class);
     }
 
-    public static final int GAME_TIME_FIELD_NUMBER = 5;
+    public static final int GAME_TIME_FIELD_NUMBER = 12;
     private int gameTime_ = 0;
     /**
-     * <code>uint32 game_time = 5;</code>
+     * <code>uint32 game_time = 12;</code>
      * @return The gameTime.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class BomberDodocoSettleInfo extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (gameTime_ != 0) {
-        output.writeUInt32(5, gameTime_);
+        output.writeUInt32(12, gameTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class BomberDodocoSettleInfo extends com.google.protobuf.GeneratedF
       int size = 0;
       if (gameTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, gameTime_);
+          .computeUInt32Size(12, gameTime_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class BomberDodocoSettleInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 96: {
                 gameTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class BomberDodocoSettleInfo extends com.google.protobuf.GeneratedF
 
       private int gameTime_ ;
       /**
-       * <code>uint32 game_time = 5;</code>
+       * <code>uint32 game_time = 12;</code>
        * @return The gameTime.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class BomberDodocoSettleInfo extends com.google.protobuf.GeneratedF
         return gameTime_;
       }
       /**
-       * <code>uint32 game_time = 5;</code>
+       * <code>uint32 game_time = 12;</code>
        * @param value The gameTime to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class BomberDodocoSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 game_time = 5;</code>
+       * <code>uint32 game_time = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearGameTime() {
@@ -482,7 +482,7 @@ public final class BomberDodocoSettleInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_BomberDodocoSettleInfo.proto\",\n\027_Bomb" +
-      "erDodocoSettleInfo\022\021\n\tgame_time\030\005 \001(\rB\033\n" +
+      "erDodocoSettleInfo\022\021\n\tgame_time\030\014 \001(\rB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

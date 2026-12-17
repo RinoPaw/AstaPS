@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTypedGuid.proto";
+
+message _ConfigToScriptFireSignal {
+  string EBCBDGDABAJ = 1;
+  BeyondTypedGuid OMGLMMIOCHF = 2;
+  BeyondTypedGuid BJHGPNJIPJG = 3;
+  BeyondTypedGuid HLJDBPLPJHK = 4;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _ChildModelProperty {
+  repeated uint32 CPEHHNNHNFD = 501;
+  uint32 ELHBAHMDOLJ = 502;
+  repeated uint32 CJOMKDJDPAA = 1001;
+  uint32 AGMLDCDPDPG = 1002;
+}

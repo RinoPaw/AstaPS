@@ -5,14 +5,15 @@ option java_package = "emu.grasscutter.net.proto";
 import "AbilityString.proto";
 import "PlayerDieType.proto";
 
+// CmdId: 20693
 message WorldPlayerDieNotify {
-  AbilityString MCPNIFKDECF = 11;
-  PlayerDieType die_type = 5;
-  uint32 OBOKABMLGHI = 20001;
-  uint32 murderer_entity_id = 20002;
-  uint32 AOMDIHGJMNK = 20003;
+  uint32 murderer_entity_id = 2;
+  PlayerDieType die_type = 3;
+  uint32 DECFMCEALOD = 9;
+  AbilityString _murderer_ability_name = 13;
+  uint32 GOMIKPHLOEA = 15;
   oneof entity {
-    uint32 gadget_id = 4;
-    uint32 monster_id = 8;
+    uint32 gadget_id = 10;
+    uint32 monster_id = 12;
   }
 }

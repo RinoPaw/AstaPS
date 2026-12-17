@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _SumeruAdventureGoalFightingDungeonInfo {
+  uint32 difficulty = 1;
+  uint32 level_id = 6;
+  bool EIOGHAPELLE = 7;
+  bool KILDJALBLIP = 14;
+  uint32 CGNBMPBNMJN = 15;
+}

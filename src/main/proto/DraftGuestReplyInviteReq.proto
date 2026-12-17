@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6549
+message DraftGuestReplyInviteReq {
+  uint32 draft_id = 12;
+  bool is_agree = 13;
+}

@@ -31,34 +31,34 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
-     * @return Whether the mFOMGKKGCKE field is set.
+     * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
+     * @return Whether the iJOAMGLOOEM field is set.
      */
-    boolean hasMFOMGKKGCKE();
+    boolean hasIJOAMGLOOEM();
     /**
-     * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
-     * @return The mFOMGKKGCKE.
+     * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
+     * @return The iJOAMGLOOEM.
      */
-    emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP getMFOMGKKGCKE();
+    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getIJOAMGLOOEM();
     /**
-     * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
+     * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
      */
-    emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNPOrBuilder getMFOMGKKGCKEOrBuilder();
+    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getIJOAMGLOOEMOrBuilder();
 
     /**
-     * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
-     * @return Whether the iINJFNJGEGP field is set.
+     * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
+     * @return Whether the eCMIJDGECEC field is set.
      */
-    boolean hasIINJFNJGEGP();
+    boolean hasECMIJDGECEC();
     /**
-     * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
-     * @return The iINJFNJGEGP.
+     * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
+     * @return The eCMIJDGECEC.
      */
-    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getIINJFNJGEGP();
+    emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI getECMIJDGECEC();
     /**
-     * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
+     * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
      */
-    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getIINJFNJGEGPOrBuilder();
+    emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECIOrBuilder getECMIJDGECECOrBuilder();
   }
   /**
    * Protobuf type {@code _RouteMoverInfo}
@@ -103,56 +103,56 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int MFOMGKKGCKE_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP mFOMGKKGCKE_;
+    public static final int IJOAMGLOOEM_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion iJOAMGLOOEM_;
     /**
-     * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
-     * @return Whether the mFOMGKKGCKE field is set.
+     * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
+     * @return Whether the iJOAMGLOOEM field is set.
      */
     @java.lang.Override
-    public boolean hasMFOMGKKGCKE() {
+    public boolean hasIJOAMGLOOEM() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
-     * @return The mFOMGKKGCKE.
+     * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
+     * @return The iJOAMGLOOEM.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP getMFOMGKKGCKE() {
-      return mFOMGKKGCKE_ == null ? emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.getDefaultInstance() : mFOMGKKGCKE_;
+    public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getIJOAMGLOOEM() {
+      return iJOAMGLOOEM_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : iJOAMGLOOEM_;
     }
     /**
-     * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
+     * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNPOrBuilder getMFOMGKKGCKEOrBuilder() {
-      return mFOMGKKGCKE_ == null ? emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.getDefaultInstance() : mFOMGKKGCKE_;
+    public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getIJOAMGLOOEMOrBuilder() {
+      return iJOAMGLOOEM_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : iJOAMGLOOEM_;
     }
 
-    public static final int IINJFNJGEGP_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion iINJFNJGEGP_;
+    public static final int ECMIJDGECEC_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI eCMIJDGECEC_;
     /**
-     * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
-     * @return Whether the iINJFNJGEGP field is set.
+     * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
+     * @return Whether the eCMIJDGECEC field is set.
      */
     @java.lang.Override
-    public boolean hasIINJFNJGEGP() {
+    public boolean hasECMIJDGECEC() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
-     * @return The iINJFNJGEGP.
+     * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
+     * @return The eCMIJDGECEC.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getIINJFNJGEGP() {
-      return iINJFNJGEGP_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : iINJFNJGEGP_;
+    public emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI getECMIJDGECEC() {
+      return eCMIJDGECEC_ == null ? emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.getDefaultInstance() : eCMIJDGECEC_;
     }
     /**
-     * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
+     * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getIINJFNJGEGPOrBuilder() {
-      return iINJFNJGEGP_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : iINJFNJGEGP_;
+    public emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECIOrBuilder getECMIJDGECECOrBuilder() {
+      return eCMIJDGECEC_ == null ? emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.getDefaultInstance() : eCMIJDGECEC_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -170,10 +170,10 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getMFOMGKKGCKE());
+        output.writeMessage(1, getIJOAMGLOOEM());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getIINJFNJGEGP());
+        output.writeMessage(2, getECMIJDGECEC());
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,11 +181,11 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getMFOMGKKGCKE());
+          .computeMessageSize(1, getIJOAMGLOOEM());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getIINJFNJGEGP());
+          .computeMessageSize(2, getECMIJDGECEC());
       }
       return size;
     }
@@ -211,15 +211,15 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.RouteMoverInfo._RouteMoverInfo other = (emu.grasscutter.net.proto.RouteMoverInfo._RouteMoverInfo) obj;
 
-      if (hasMFOMGKKGCKE() != other.hasMFOMGKKGCKE()) return false;
-      if (hasMFOMGKKGCKE()) {
-        if (!getMFOMGKKGCKE()
-            .equals(other.getMFOMGKKGCKE())) return false;
+      if (hasIJOAMGLOOEM() != other.hasIJOAMGLOOEM()) return false;
+      if (hasIJOAMGLOOEM()) {
+        if (!getIJOAMGLOOEM()
+            .equals(other.getIJOAMGLOOEM())) return false;
       }
-      if (hasIINJFNJGEGP() != other.hasIINJFNJGEGP()) return false;
-      if (hasIINJFNJGEGP()) {
-        if (!getIINJFNJGEGP()
-            .equals(other.getIINJFNJGEGP())) return false;
+      if (hasECMIJDGECEC() != other.hasECMIJDGECEC()) return false;
+      if (hasECMIJDGECEC()) {
+        if (!getECMIJDGECEC()
+            .equals(other.getECMIJDGECEC())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -232,13 +232,13 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasMFOMGKKGCKE()) {
-        hash = (37 * hash) + MFOMGKKGCKE_FIELD_NUMBER;
-        hash = (53 * hash) + getMFOMGKKGCKE().hashCode();
+      if (hasIJOAMGLOOEM()) {
+        hash = (37 * hash) + IJOAMGLOOEM_FIELD_NUMBER;
+        hash = (53 * hash) + getIJOAMGLOOEM().hashCode();
       }
-      if (hasIINJFNJGEGP()) {
-        hash = (37 * hash) + IINJFNJGEGP_FIELD_NUMBER;
-        hash = (53 * hash) + getIINJFNJGEGP().hashCode();
+      if (hasECMIJDGECEC()) {
+        hash = (37 * hash) + ECMIJDGECEC_FIELD_NUMBER;
+        hash = (53 * hash) + getECMIJDGECEC().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -370,23 +370,23 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetMFOMGKKGCKEFieldBuilder();
-          internalGetIINJFNJGEGPFieldBuilder();
+          internalGetIJOAMGLOOEMFieldBuilder();
+          internalGetECMIJDGECECFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mFOMGKKGCKE_ = null;
-        if (mFOMGKKGCKEBuilder_ != null) {
-          mFOMGKKGCKEBuilder_.dispose();
-          mFOMGKKGCKEBuilder_ = null;
+        iJOAMGLOOEM_ = null;
+        if (iJOAMGLOOEMBuilder_ != null) {
+          iJOAMGLOOEMBuilder_.dispose();
+          iJOAMGLOOEMBuilder_ = null;
         }
-        iINJFNJGEGP_ = null;
-        if (iINJFNJGEGPBuilder_ != null) {
-          iINJFNJGEGPBuilder_.dispose();
-          iINJFNJGEGPBuilder_ = null;
+        eCMIJDGECEC_ = null;
+        if (eCMIJDGECECBuilder_ != null) {
+          eCMIJDGECECBuilder_.dispose();
+          eCMIJDGECECBuilder_ = null;
         }
         return this;
       }
@@ -423,15 +423,15 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.mFOMGKKGCKE_ = mFOMGKKGCKEBuilder_ == null
-              ? mFOMGKKGCKE_
-              : mFOMGKKGCKEBuilder_.build();
+          result.iJOAMGLOOEM_ = iJOAMGLOOEMBuilder_ == null
+              ? iJOAMGLOOEM_
+              : iJOAMGLOOEMBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.iINJFNJGEGP_ = iINJFNJGEGPBuilder_ == null
-              ? iINJFNJGEGP_
-              : iINJFNJGEGPBuilder_.build();
+          result.eCMIJDGECEC_ = eCMIJDGECECBuilder_ == null
+              ? eCMIJDGECEC_
+              : eCMIJDGECECBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
@@ -449,11 +449,11 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RouteMoverInfo._RouteMoverInfo other) {
         if (other == emu.grasscutter.net.proto.RouteMoverInfo._RouteMoverInfo.getDefaultInstance()) return this;
-        if (other.hasMFOMGKKGCKE()) {
-          mergeMFOMGKKGCKE(other.getMFOMGKKGCKE());
+        if (other.hasIJOAMGLOOEM()) {
+          mergeIJOAMGLOOEM(other.getIJOAMGLOOEM());
         }
-        if (other.hasIINJFNJGEGP()) {
-          mergeIINJFNJGEGP(other.getIINJFNJGEGP());
+        if (other.hasECMIJDGECEC()) {
+          mergeECMIJDGECEC(other.getECMIJDGECEC());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -479,20 +479,20 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 10: {
                 input.readMessage(
-                    internalGetMFOMGKKGCKEFieldBuilder().getBuilder(),
+                    internalGetIJOAMGLOOEMFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
-              case 160010: {
+              } // case 10
+              case 18: {
                 input.readMessage(
-                    internalGetIINJFNJGEGPFieldBuilder().getBuilder(),
+                    internalGetECMIJDGECECFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160010
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -510,242 +510,242 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP mFOMGKKGCKE_;
+      private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion iJOAMGLOOEM_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP, emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.Builder, emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNPOrBuilder> mFOMGKKGCKEBuilder_;
+          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> iJOAMGLOOEMBuilder_;
       /**
-       * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
-       * @return Whether the mFOMGKKGCKE field is set.
+       * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
+       * @return Whether the iJOAMGLOOEM field is set.
        */
-      public boolean hasMFOMGKKGCKE() {
+      public boolean hasIJOAMGLOOEM() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
-       * @return The mFOMGKKGCKE.
+       * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
+       * @return The iJOAMGLOOEM.
        */
-      public emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP getMFOMGKKGCKE() {
-        if (mFOMGKKGCKEBuilder_ == null) {
-          return mFOMGKKGCKE_ == null ? emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.getDefaultInstance() : mFOMGKKGCKE_;
+      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getIJOAMGLOOEM() {
+        if (iJOAMGLOOEMBuilder_ == null) {
+          return iJOAMGLOOEM_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : iJOAMGLOOEM_;
         } else {
-          return mFOMGKKGCKEBuilder_.getMessage();
+          return iJOAMGLOOEMBuilder_.getMessage();
         }
       }
       /**
-       * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
+       * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
        */
-      public Builder setMFOMGKKGCKE(emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP value) {
-        if (mFOMGKKGCKEBuilder_ == null) {
+      public Builder setIJOAMGLOOEM(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
+        if (iJOAMGLOOEMBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          mFOMGKKGCKE_ = value;
+          iJOAMGLOOEM_ = value;
         } else {
-          mFOMGKKGCKEBuilder_.setMessage(value);
+          iJOAMGLOOEMBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
+       * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
        */
-      public Builder setMFOMGKKGCKE(
-          emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.Builder builderForValue) {
-        if (mFOMGKKGCKEBuilder_ == null) {
-          mFOMGKKGCKE_ = builderForValue.build();
+      public Builder setIJOAMGLOOEM(
+          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder builderForValue) {
+        if (iJOAMGLOOEMBuilder_ == null) {
+          iJOAMGLOOEM_ = builderForValue.build();
         } else {
-          mFOMGKKGCKEBuilder_.setMessage(builderForValue.build());
+          iJOAMGLOOEMBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
+       * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
        */
-      public Builder mergeMFOMGKKGCKE(emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP value) {
-        if (mFOMGKKGCKEBuilder_ == null) {
+      public Builder mergeIJOAMGLOOEM(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
+        if (iJOAMGLOOEMBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            mFOMGKKGCKE_ != null &&
-            mFOMGKKGCKE_ != emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.getDefaultInstance()) {
-            getMFOMGKKGCKEBuilder().mergeFrom(value);
+            iJOAMGLOOEM_ != null &&
+            iJOAMGLOOEM_ != emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance()) {
+            getIJOAMGLOOEMBuilder().mergeFrom(value);
           } else {
-            mFOMGKKGCKE_ = value;
+            iJOAMGLOOEM_ = value;
           }
         } else {
-          mFOMGKKGCKEBuilder_.mergeFrom(value);
+          iJOAMGLOOEMBuilder_.mergeFrom(value);
         }
-        if (mFOMGKKGCKE_ != null) {
+        if (iJOAMGLOOEM_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
+       * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
        */
-      public Builder clearMFOMGKKGCKE() {
+      public Builder clearIJOAMGLOOEM() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        mFOMGKKGCKE_ = null;
-        if (mFOMGKKGCKEBuilder_ != null) {
-          mFOMGKKGCKEBuilder_.dispose();
-          mFOMGKKGCKEBuilder_ = null;
+        iJOAMGLOOEM_ = null;
+        if (iJOAMGLOOEMBuilder_ != null) {
+          iJOAMGLOOEMBuilder_.dispose();
+          iJOAMGLOOEMBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
+       * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
        */
-      public emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.Builder getMFOMGKKGCKEBuilder() {
+      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder getIJOAMGLOOEMBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetMFOMGKKGCKEFieldBuilder().getBuilder();
+        return internalGetIJOAMGLOOEMFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
+       * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
        */
-      public emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNPOrBuilder getMFOMGKKGCKEOrBuilder() {
-        if (mFOMGKKGCKEBuilder_ != null) {
-          return mFOMGKKGCKEBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getIJOAMGLOOEMOrBuilder() {
+        if (iJOAMGLOOEMBuilder_ != null) {
+          return iJOAMGLOOEMBuilder_.getMessageOrBuilder();
         } else {
-          return mFOMGKKGCKE_ == null ?
-              emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.getDefaultInstance() : mFOMGKKGCKE_;
+          return iJOAMGLOOEM_ == null ?
+              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : iJOAMGLOOEM_;
         }
       }
       /**
-       * <code>.HPPHAPGKFNP MFOMGKKGCKE = 20000;</code>
+       * <code>.MathQuaternion IJOAMGLOOEM = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP, emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.Builder, emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNPOrBuilder> 
-          internalGetMFOMGKKGCKEFieldBuilder() {
-        if (mFOMGKKGCKEBuilder_ == null) {
-          mFOMGKKGCKEBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP, emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNP.Builder, emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.HPPHAPGKFNPOrBuilder>(
-                  getMFOMGKKGCKE(),
+          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> 
+          internalGetIJOAMGLOOEMFieldBuilder() {
+        if (iJOAMGLOOEMBuilder_ == null) {
+          iJOAMGLOOEMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder>(
+                  getIJOAMGLOOEM(),
                   getParentForChildren(),
                   isClean());
-          mFOMGKKGCKE_ = null;
+          iJOAMGLOOEM_ = null;
         }
-        return mFOMGKKGCKEBuilder_;
+        return iJOAMGLOOEMBuilder_;
       }
 
-      private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion iINJFNJGEGP_;
+      private emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI eCMIJDGECEC_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> iINJFNJGEGPBuilder_;
+          emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI, emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.Builder, emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECIOrBuilder> eCMIJDGECECBuilder_;
       /**
-       * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
-       * @return Whether the iINJFNJGEGP field is set.
+       * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
+       * @return Whether the eCMIJDGECEC field is set.
        */
-      public boolean hasIINJFNJGEGP() {
+      public boolean hasECMIJDGECEC() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
-       * @return The iINJFNJGEGP.
+       * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
+       * @return The eCMIJDGECEC.
        */
-      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getIINJFNJGEGP() {
-        if (iINJFNJGEGPBuilder_ == null) {
-          return iINJFNJGEGP_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : iINJFNJGEGP_;
+      public emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI getECMIJDGECEC() {
+        if (eCMIJDGECECBuilder_ == null) {
+          return eCMIJDGECEC_ == null ? emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.getDefaultInstance() : eCMIJDGECEC_;
         } else {
-          return iINJFNJGEGPBuilder_.getMessage();
+          return eCMIJDGECECBuilder_.getMessage();
         }
       }
       /**
-       * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
+       * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
        */
-      public Builder setIINJFNJGEGP(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
-        if (iINJFNJGEGPBuilder_ == null) {
+      public Builder setECMIJDGECEC(emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI value) {
+        if (eCMIJDGECECBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          iINJFNJGEGP_ = value;
+          eCMIJDGECEC_ = value;
         } else {
-          iINJFNJGEGPBuilder_.setMessage(value);
+          eCMIJDGECECBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
+       * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
        */
-      public Builder setIINJFNJGEGP(
-          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder builderForValue) {
-        if (iINJFNJGEGPBuilder_ == null) {
-          iINJFNJGEGP_ = builderForValue.build();
+      public Builder setECMIJDGECEC(
+          emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.Builder builderForValue) {
+        if (eCMIJDGECECBuilder_ == null) {
+          eCMIJDGECEC_ = builderForValue.build();
         } else {
-          iINJFNJGEGPBuilder_.setMessage(builderForValue.build());
+          eCMIJDGECECBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
+       * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
        */
-      public Builder mergeIINJFNJGEGP(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
-        if (iINJFNJGEGPBuilder_ == null) {
+      public Builder mergeECMIJDGECEC(emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI value) {
+        if (eCMIJDGECECBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
-            iINJFNJGEGP_ != null &&
-            iINJFNJGEGP_ != emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance()) {
-            getIINJFNJGEGPBuilder().mergeFrom(value);
+            eCMIJDGECEC_ != null &&
+            eCMIJDGECEC_ != emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.getDefaultInstance()) {
+            getECMIJDGECECBuilder().mergeFrom(value);
           } else {
-            iINJFNJGEGP_ = value;
+            eCMIJDGECEC_ = value;
           }
         } else {
-          iINJFNJGEGPBuilder_.mergeFrom(value);
+          eCMIJDGECECBuilder_.mergeFrom(value);
         }
-        if (iINJFNJGEGP_ != null) {
+        if (eCMIJDGECEC_ != null) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
+       * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
        */
-      public Builder clearIINJFNJGEGP() {
+      public Builder clearECMIJDGECEC() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        iINJFNJGEGP_ = null;
-        if (iINJFNJGEGPBuilder_ != null) {
-          iINJFNJGEGPBuilder_.dispose();
-          iINJFNJGEGPBuilder_ = null;
+        eCMIJDGECEC_ = null;
+        if (eCMIJDGECECBuilder_ != null) {
+          eCMIJDGECECBuilder_.dispose();
+          eCMIJDGECECBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
+       * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
        */
-      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder getIINJFNJGEGPBuilder() {
+      public emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.Builder getECMIJDGECECBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
-        return internalGetIINJFNJGEGPFieldBuilder().getBuilder();
+        return internalGetECMIJDGECECFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
+       * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
        */
-      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getIINJFNJGEGPOrBuilder() {
-        if (iINJFNJGEGPBuilder_ != null) {
-          return iINJFNJGEGPBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECIOrBuilder getECMIJDGECECOrBuilder() {
+        if (eCMIJDGECECBuilder_ != null) {
+          return eCMIJDGECECBuilder_.getMessageOrBuilder();
         } else {
-          return iINJFNJGEGP_ == null ?
-              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : iINJFNJGEGP_;
+          return eCMIJDGECEC_ == null ?
+              emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.getDefaultInstance() : eCMIJDGECEC_;
         }
       }
       /**
-       * <code>.MathQuaternion IINJFNJGEGP = 20001;</code>
+       * <code>.GMDJEFKGECI ECMIJDGECEC = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> 
-          internalGetIINJFNJGEGPFieldBuilder() {
-        if (iINJFNJGEGPBuilder_ == null) {
-          iINJFNJGEGPBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder>(
-                  getIINJFNJGEGP(),
+          emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI, emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.Builder, emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECIOrBuilder> 
+          internalGetECMIJDGECECFieldBuilder() {
+        if (eCMIJDGECECBuilder_ == null) {
+          eCMIJDGECECBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI, emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECI.Builder, emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.GMDJEFKGECIOrBuilder>(
+                  getECMIJDGECEC(),
                   getParentForChildren(),
                   isClean());
-          iINJFNJGEGP_ = null;
+          eCMIJDGECEC_ = null;
         }
-        return iINJFNJGEGPBuilder_;
+        return eCMIJDGECECBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_RouteMoverInfo)
@@ -813,16 +813,16 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\025_RouteMoverInfo.proto\032\021HPPHAPGKFNP.pro" +
-      "to\032\024MathQuaternion.proto\"^\n\017_RouteMoverI" +
-      "nfo\022#\n\013MFOMGKKGCKE\030\240\234\001 \001(\0132\014.HPPHAPGKFNP" +
-      "\022&\n\013IINJFNJGEGP\030\241\234\001 \001(\0132\017.MathQuaternion" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\025_RouteMoverInfo.proto\032\021GMDJEFKGECI.pro" +
+      "to\032\024MathQuaternion.proto\"Z\n\017_RouteMoverI" +
+      "nfo\022$\n\013IJOAMGLOOEM\030\001 \001(\0132\017.MathQuaternio" +
+      "n\022!\n\013ECMIJDGECEC\030\002 \001(\0132\014.GMDJEFKGECIB\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.MathQuaternionOuterClass.getDescriptor(),
         });
     internal_static__RouteMoverInfo_descriptor =
@@ -830,9 +830,9 @@ public final class RouteMoverInfo extends com.google.protobuf.GeneratedFile {
     internal_static__RouteMoverInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__RouteMoverInfo_descriptor,
-        new java.lang.String[] { "MFOMGKKGCKE", "IINJFNJGEGP", });
+        new java.lang.String[] { "IJOAMGLOOEM", "ECMIJDGECEC", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.HPPHAPGKFNPOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.GMDJEFKGECIOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MathQuaternionOuterClass.getDescriptor();
   }
 

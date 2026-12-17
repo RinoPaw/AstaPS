@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5885
+message AutoChessInLevelTakeOffEquipRsp {
+  uint32 equip_guid = 8;
+  uint32 chess_guid = 9;
+  int32 retcode = 13;
+}

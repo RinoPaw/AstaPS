@@ -31,67 +31,10 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 chosen_avatar_list = 3;</code>
-     * @return A list containing the chosenAvatarList.
-     */
-    java.util.List<java.lang.Integer> getChosenAvatarListList();
-    /**
-     * <code>repeated uint32 chosen_avatar_list = 3;</code>
-     * @return The count of chosenAvatarList.
-     */
-    int getChosenAvatarListCount();
-    /**
-     * <code>repeated uint32 chosen_avatar_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The chosenAvatarList at the given index.
-     */
-    int getChosenAvatarList(int index);
-
-    /**
-     * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-     * @return A list containing the cFMEKCCEEPD.
-     */
-    java.util.List<java.lang.Integer> getCFMEKCCEEPDList();
-    /**
-     * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-     * @return The count of cFMEKCCEEPD.
-     */
-    int getCFMEKCCEEPDCount();
-    /**
-     * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-     * @param index The index of the element to return.
-     * @return The cFMEKCCEEPD at the given index.
-     */
-    int getCFMEKCCEEPD(int index);
-
-    /**
-     * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-     * @return A list containing the nDLGNCEFMFD.
-     */
-    java.util.List<java.lang.Integer> getNDLGNCEFMFDList();
-    /**
-     * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-     * @return The count of nDLGNCEFMFD.
-     */
-    int getNDLGNCEFMFDCount();
-    /**
-     * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-     * @param index The index of the element to return.
-     * @return The nDLGNCEFMFD at the given index.
-     */
-    int getNDLGNCEFMFD(int index);
-
-    /**
      * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     int getLevelId();
-
-    /**
-     * <code>bool is_can_start = 6;</code>
-     * @return The isCanStart.
-     */
-    boolean getIsCanStart();
 
     /**
      * <code>bool is_finish = 2;</code>
@@ -100,10 +43,67 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
     boolean getIsFinish();
 
     /**
+     * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+     * @return A list containing the hLKOMBLCIDH.
+     */
+    java.util.List<java.lang.Integer> getHLKOMBLCIDHList();
+    /**
+     * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+     * @return The count of hLKOMBLCIDH.
+     */
+    int getHLKOMBLCIDHCount();
+    /**
+     * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+     * @param index The index of the element to return.
+     * @return The hLKOMBLCIDH at the given index.
+     */
+    int getHLKOMBLCIDH(int index);
+
+    /**
+     * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+     * @return A list containing the hNLHJKAIJMH.
+     */
+    java.util.List<java.lang.Integer> getHNLHJKAIJMHList();
+    /**
+     * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+     * @return The count of hNLHJKAIJMH.
+     */
+    int getHNLHJKAIJMHCount();
+    /**
+     * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+     * @param index The index of the element to return.
+     * @return The hNLHJKAIJMH at the given index.
+     */
+    int getHNLHJKAIJMH(int index);
+
+    /**
      * <code>uint32 max_score = 5;</code>
      * @return The maxScore.
      */
     int getMaxScore();
+
+    /**
+     * <code>bool is_can_start = 6;</code>
+     * @return The isCanStart.
+     */
+    boolean getIsCanStart();
+
+    /**
+     * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+     * @return A list containing the dAOEBJPMJCK.
+     */
+    java.util.List<java.lang.Integer> getDAOEBJPMJCKList();
+    /**
+     * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+     * @return The count of dAOEBJPMJCK.
+     */
+    int getDAOEBJPMJCKCount();
+    /**
+     * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+     * @param index The index of the element to return.
+     * @return The dAOEBJPMJCK at the given index.
+     */
+    int getDAOEBJPMJCK(int index);
   }
   /**
    * Protobuf type {@code BrickBreakerLevelInfo}
@@ -127,9 +127,9 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private BrickBreakerLevelInfo() {
-      chosenAvatarList_ = emptyIntList();
-      cFMEKCCEEPD_ = emptyIntList();
-      nDLGNCEFMFD_ = emptyIntList();
+      hLKOMBLCIDH_ = emptyIntList();
+      hNLHJKAIJMH_ = emptyIntList();
+      dAOEBJPMJCK_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -150,96 +150,6 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.class, emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.Builder.class);
     }
 
-    public static final int CHOSEN_AVATAR_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList chosenAvatarList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 chosen_avatar_list = 3;</code>
-     * @return A list containing the chosenAvatarList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getChosenAvatarListList() {
-      return chosenAvatarList_;
-    }
-    /**
-     * <code>repeated uint32 chosen_avatar_list = 3;</code>
-     * @return The count of chosenAvatarList.
-     */
-    public int getChosenAvatarListCount() {
-      return chosenAvatarList_.size();
-    }
-    /**
-     * <code>repeated uint32 chosen_avatar_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The chosenAvatarList at the given index.
-     */
-    public int getChosenAvatarList(int index) {
-      return chosenAvatarList_.getInt(index);
-    }
-    private int chosenAvatarListMemoizedSerializedSize = -1;
-
-    public static final int CFMEKCCEEPD_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cFMEKCCEEPD_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-     * @return A list containing the cFMEKCCEEPD.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getCFMEKCCEEPDList() {
-      return cFMEKCCEEPD_;
-    }
-    /**
-     * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-     * @return The count of cFMEKCCEEPD.
-     */
-    public int getCFMEKCCEEPDCount() {
-      return cFMEKCCEEPD_.size();
-    }
-    /**
-     * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-     * @param index The index of the element to return.
-     * @return The cFMEKCCEEPD at the given index.
-     */
-    public int getCFMEKCCEEPD(int index) {
-      return cFMEKCCEEPD_.getInt(index);
-    }
-    private int cFMEKCCEEPDMemoizedSerializedSize = -1;
-
-    public static final int NDLGNCEFMFD_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nDLGNCEFMFD_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-     * @return A list containing the nDLGNCEFMFD.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getNDLGNCEFMFDList() {
-      return nDLGNCEFMFD_;
-    }
-    /**
-     * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-     * @return The count of nDLGNCEFMFD.
-     */
-    public int getNDLGNCEFMFDCount() {
-      return nDLGNCEFMFD_.size();
-    }
-    /**
-     * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-     * @param index The index of the element to return.
-     * @return The nDLGNCEFMFD at the given index.
-     */
-    public int getNDLGNCEFMFD(int index) {
-      return nDLGNCEFMFD_.getInt(index);
-    }
-    private int nDLGNCEFMFDMemoizedSerializedSize = -1;
-
     public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_ = 0;
     /**
@@ -249,17 +159,6 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public int getLevelId() {
       return levelId_;
-    }
-
-    public static final int IS_CAN_START_FIELD_NUMBER = 6;
-    private boolean isCanStart_ = false;
-    /**
-     * <code>bool is_can_start = 6;</code>
-     * @return The isCanStart.
-     */
-    @java.lang.Override
-    public boolean getIsCanStart() {
-      return isCanStart_;
     }
 
     public static final int IS_FINISH_FIELD_NUMBER = 2;
@@ -273,6 +172,66 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       return isFinish_;
     }
 
+    public static final int HLKOMBLCIDH_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList hLKOMBLCIDH_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+     * @return A list containing the hLKOMBLCIDH.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getHLKOMBLCIDHList() {
+      return hLKOMBLCIDH_;
+    }
+    /**
+     * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+     * @return The count of hLKOMBLCIDH.
+     */
+    public int getHLKOMBLCIDHCount() {
+      return hLKOMBLCIDH_.size();
+    }
+    /**
+     * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+     * @param index The index of the element to return.
+     * @return The hLKOMBLCIDH at the given index.
+     */
+    public int getHLKOMBLCIDH(int index) {
+      return hLKOMBLCIDH_.getInt(index);
+    }
+    private int hLKOMBLCIDHMemoizedSerializedSize = -1;
+
+    public static final int HNLHJKAIJMH_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList hNLHJKAIJMH_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+     * @return A list containing the hNLHJKAIJMH.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getHNLHJKAIJMHList() {
+      return hNLHJKAIJMH_;
+    }
+    /**
+     * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+     * @return The count of hNLHJKAIJMH.
+     */
+    public int getHNLHJKAIJMHCount() {
+      return hNLHJKAIJMH_.size();
+    }
+    /**
+     * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+     * @param index The index of the element to return.
+     * @return The hNLHJKAIJMH at the given index.
+     */
+    public int getHNLHJKAIJMH(int index) {
+      return hNLHJKAIJMH_.getInt(index);
+    }
+    private int hNLHJKAIJMHMemoizedSerializedSize = -1;
+
     public static final int MAX_SCORE_FIELD_NUMBER = 5;
     private int maxScore_ = 0;
     /**
@@ -283,6 +242,47 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
     public int getMaxScore() {
       return maxScore_;
     }
+
+    public static final int IS_CAN_START_FIELD_NUMBER = 6;
+    private boolean isCanStart_ = false;
+    /**
+     * <code>bool is_can_start = 6;</code>
+     * @return The isCanStart.
+     */
+    @java.lang.Override
+    public boolean getIsCanStart() {
+      return isCanStart_;
+    }
+
+    public static final int DAOEBJPMJCK_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList dAOEBJPMJCK_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+     * @return A list containing the dAOEBJPMJCK.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getDAOEBJPMJCKList() {
+      return dAOEBJPMJCK_;
+    }
+    /**
+     * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+     * @return The count of dAOEBJPMJCK.
+     */
+    public int getDAOEBJPMJCKCount() {
+      return dAOEBJPMJCK_.size();
+    }
+    /**
+     * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+     * @param index The index of the element to return.
+     * @return The dAOEBJPMJCK at the given index.
+     */
+    public int getDAOEBJPMJCK(int index) {
+      return dAOEBJPMJCK_.getInt(index);
+    }
+    private int dAOEBJPMJCKMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -305,19 +305,19 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       if (isFinish_ != false) {
         output.writeBool(2, isFinish_);
       }
-      if (getChosenAvatarListList().size() > 0) {
+      if (getHLKOMBLCIDHList().size() > 0) {
         output.writeUInt32NoTag(26);
-        output.writeUInt32NoTag(chosenAvatarListMemoizedSerializedSize);
+        output.writeUInt32NoTag(hLKOMBLCIDHMemoizedSerializedSize);
       }
-      for (int i = 0; i < chosenAvatarList_.size(); i++) {
-        output.writeUInt32NoTag(chosenAvatarList_.getInt(i));
+      for (int i = 0; i < hLKOMBLCIDH_.size(); i++) {
+        output.writeUInt32NoTag(hLKOMBLCIDH_.getInt(i));
       }
-      if (getNDLGNCEFMFDList().size() > 0) {
+      if (getHNLHJKAIJMHList().size() > 0) {
         output.writeUInt32NoTag(34);
-        output.writeUInt32NoTag(nDLGNCEFMFDMemoizedSerializedSize);
+        output.writeUInt32NoTag(hNLHJKAIJMHMemoizedSerializedSize);
       }
-      for (int i = 0; i < nDLGNCEFMFD_.size(); i++) {
-        output.writeUInt32NoTag(nDLGNCEFMFD_.getInt(i));
+      for (int i = 0; i < hNLHJKAIJMH_.size(); i++) {
+        output.writeUInt32NoTag(hNLHJKAIJMH_.getInt(i));
       }
       if (maxScore_ != 0) {
         output.writeUInt32(5, maxScore_);
@@ -325,12 +325,12 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       if (isCanStart_ != false) {
         output.writeBool(6, isCanStart_);
       }
-      if (getCFMEKCCEEPDList().size() > 0) {
+      if (getDAOEBJPMJCKList().size() > 0) {
         output.writeUInt32NoTag(58);
-        output.writeUInt32NoTag(cFMEKCCEEPDMemoizedSerializedSize);
+        output.writeUInt32NoTag(dAOEBJPMJCKMemoizedSerializedSize);
       }
-      for (int i = 0; i < cFMEKCCEEPD_.size(); i++) {
-        output.writeUInt32NoTag(cFMEKCCEEPD_.getInt(i));
+      for (int i = 0; i < dAOEBJPMJCK_.size(); i++) {
+        output.writeUInt32NoTag(dAOEBJPMJCK_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -346,31 +346,31 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < chosenAvatarList_.size(); i++) {
+        for (int i = 0; i < hLKOMBLCIDH_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(chosenAvatarList_.getInt(i));
+            .computeUInt32SizeNoTag(hLKOMBLCIDH_.getInt(i));
         }
         size += dataSize;
-        if (!getChosenAvatarListList().isEmpty()) {
+        if (!getHLKOMBLCIDHList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        chosenAvatarListMemoizedSerializedSize = dataSize;
+        hLKOMBLCIDHMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < nDLGNCEFMFD_.size(); i++) {
+        for (int i = 0; i < hNLHJKAIJMH_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(nDLGNCEFMFD_.getInt(i));
+            .computeUInt32SizeNoTag(hNLHJKAIJMH_.getInt(i));
         }
         size += dataSize;
-        if (!getNDLGNCEFMFDList().isEmpty()) {
+        if (!getHNLHJKAIJMHList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        nDLGNCEFMFDMemoizedSerializedSize = dataSize;
+        hNLHJKAIJMHMemoizedSerializedSize = dataSize;
       }
       if (maxScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -382,17 +382,17 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < cFMEKCCEEPD_.size(); i++) {
+        for (int i = 0; i < dAOEBJPMJCK_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(cFMEKCCEEPD_.getInt(i));
+            .computeUInt32SizeNoTag(dAOEBJPMJCK_.getInt(i));
         }
         size += dataSize;
-        if (!getCFMEKCCEEPDList().isEmpty()) {
+        if (!getDAOEBJPMJCKList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        cFMEKCCEEPDMemoizedSerializedSize = dataSize;
+        dAOEBJPMJCKMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -418,20 +418,20 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo other = (emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo) obj;
 
-      if (!getChosenAvatarListList()
-          .equals(other.getChosenAvatarListList())) return false;
-      if (!getCFMEKCCEEPDList()
-          .equals(other.getCFMEKCCEEPDList())) return false;
-      if (!getNDLGNCEFMFDList()
-          .equals(other.getNDLGNCEFMFDList())) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getIsCanStart()
-          != other.getIsCanStart()) return false;
       if (getIsFinish()
           != other.getIsFinish()) return false;
+      if (!getHLKOMBLCIDHList()
+          .equals(other.getHLKOMBLCIDHList())) return false;
+      if (!getHNLHJKAIJMHList()
+          .equals(other.getHNLHJKAIJMHList())) return false;
       if (getMaxScore()
           != other.getMaxScore()) return false;
+      if (getIsCanStart()
+          != other.getIsCanStart()) return false;
+      if (!getDAOEBJPMJCKList()
+          .equals(other.getDAOEBJPMJCKList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -443,28 +443,28 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getChosenAvatarListCount() > 0) {
-        hash = (37 * hash) + CHOSEN_AVATAR_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getChosenAvatarListList().hashCode();
-      }
-      if (getCFMEKCCEEPDCount() > 0) {
-        hash = (37 * hash) + CFMEKCCEEPD_FIELD_NUMBER;
-        hash = (53 * hash) + getCFMEKCCEEPDList().hashCode();
-      }
-      if (getNDLGNCEFMFDCount() > 0) {
-        hash = (37 * hash) + NDLGNCEFMFD_FIELD_NUMBER;
-        hash = (53 * hash) + getNDLGNCEFMFDList().hashCode();
-      }
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + IS_CAN_START_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsCanStart());
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinish());
+      if (getHLKOMBLCIDHCount() > 0) {
+        hash = (37 * hash) + HLKOMBLCIDH_FIELD_NUMBER;
+        hash = (53 * hash) + getHLKOMBLCIDHList().hashCode();
+      }
+      if (getHNLHJKAIJMHCount() > 0) {
+        hash = (37 * hash) + HNLHJKAIJMH_FIELD_NUMBER;
+        hash = (53 * hash) + getHNLHJKAIJMHList().hashCode();
+      }
       hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getMaxScore();
+      hash = (37 * hash) + IS_CAN_START_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsCanStart());
+      if (getDAOEBJPMJCKCount() > 0) {
+        hash = (37 * hash) + DAOEBJPMJCK_FIELD_NUMBER;
+        hash = (53 * hash) + getDAOEBJPMJCKList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -596,13 +596,13 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        chosenAvatarList_ = emptyIntList();
-        cFMEKCCEEPD_ = emptyIntList();
-        nDLGNCEFMFD_ = emptyIntList();
         levelId_ = 0;
-        isCanStart_ = false;
         isFinish_ = false;
+        hLKOMBLCIDH_ = emptyIntList();
+        hNLHJKAIJMH_ = emptyIntList();
         maxScore_ = 0;
+        isCanStart_ = false;
+        dAOEBJPMJCK_ = emptyIntList();
         return this;
       }
 
@@ -637,28 +637,28 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          chosenAvatarList_.makeImmutable();
-          result.chosenAvatarList_ = chosenAvatarList_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          cFMEKCCEEPD_.makeImmutable();
-          result.cFMEKCCEEPD_ = cFMEKCCEEPD_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          nDLGNCEFMFD_.makeImmutable();
-          result.nDLGNCEFMFD_ = nDLGNCEFMFD_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isCanStart_ = isCanStart_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isFinish_ = isFinish_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          hLKOMBLCIDH_.makeImmutable();
+          result.hLKOMBLCIDH_ = hLKOMBLCIDH_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          hNLHJKAIJMH_.makeImmutable();
+          result.hNLHJKAIJMH_ = hNLHJKAIJMH_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.maxScore_ = maxScore_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.isCanStart_ = isCanStart_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          dAOEBJPMJCK_.makeImmutable();
+          result.dAOEBJPMJCK_ = dAOEBJPMJCK_;
         }
       }
 
@@ -674,50 +674,50 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo other) {
         if (other == emu.grasscutter.net.proto.BrickBreakerLevelInfoOuterClass.BrickBreakerLevelInfo.getDefaultInstance()) return this;
-        if (!other.chosenAvatarList_.isEmpty()) {
-          if (chosenAvatarList_.isEmpty()) {
-            chosenAvatarList_ = other.chosenAvatarList_;
-            chosenAvatarList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureChosenAvatarListIsMutable();
-            chosenAvatarList_.addAll(other.chosenAvatarList_);
-          }
-          onChanged();
-        }
-        if (!other.cFMEKCCEEPD_.isEmpty()) {
-          if (cFMEKCCEEPD_.isEmpty()) {
-            cFMEKCCEEPD_ = other.cFMEKCCEEPD_;
-            cFMEKCCEEPD_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureCFMEKCCEEPDIsMutable();
-            cFMEKCCEEPD_.addAll(other.cFMEKCCEEPD_);
-          }
-          onChanged();
-        }
-        if (!other.nDLGNCEFMFD_.isEmpty()) {
-          if (nDLGNCEFMFD_.isEmpty()) {
-            nDLGNCEFMFD_ = other.nDLGNCEFMFD_;
-            nDLGNCEFMFD_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureNDLGNCEFMFDIsMutable();
-            nDLGNCEFMFD_.addAll(other.nDLGNCEFMFD_);
-          }
-          onChanged();
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
-        }
-        if (other.getIsCanStart() != false) {
-          setIsCanStart(other.getIsCanStart());
         }
         if (other.getIsFinish() != false) {
           setIsFinish(other.getIsFinish());
         }
+        if (!other.hLKOMBLCIDH_.isEmpty()) {
+          if (hLKOMBLCIDH_.isEmpty()) {
+            hLKOMBLCIDH_ = other.hLKOMBLCIDH_;
+            hLKOMBLCIDH_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureHLKOMBLCIDHIsMutable();
+            hLKOMBLCIDH_.addAll(other.hLKOMBLCIDH_);
+          }
+          onChanged();
+        }
+        if (!other.hNLHJKAIJMH_.isEmpty()) {
+          if (hNLHJKAIJMH_.isEmpty()) {
+            hNLHJKAIJMH_ = other.hNLHJKAIJMH_;
+            hNLHJKAIJMH_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureHNLHJKAIJMHIsMutable();
+            hNLHJKAIJMH_.addAll(other.hNLHJKAIJMH_);
+          }
+          onChanged();
+        }
         if (other.getMaxScore() != 0) {
           setMaxScore(other.getMaxScore());
+        }
+        if (other.getIsCanStart() != false) {
+          setIsCanStart(other.getIsCanStart());
+        }
+        if (!other.dAOEBJPMJCK_.isEmpty()) {
+          if (dAOEBJPMJCK_.isEmpty()) {
+            dAOEBJPMJCK_ = other.dAOEBJPMJCK_;
+            dAOEBJPMJCK_.makeImmutable();
+            bitField0_ |= 0x00000040;
+          } else {
+            ensureDAOEBJPMJCKIsMutable();
+            dAOEBJPMJCK_.addAll(other.dAOEBJPMJCK_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -745,68 +745,68 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 int v = input.readUInt32();
-                ensureChosenAvatarListIsMutable();
-                chosenAvatarList_.addInt(v);
+                ensureHLKOMBLCIDHIsMutable();
+                hLKOMBLCIDH_.addInt(v);
                 break;
               } // case 24
               case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureChosenAvatarListIsMutable();
+                ensureHLKOMBLCIDHIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  chosenAvatarList_.addInt(input.readUInt32());
+                  hLKOMBLCIDH_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
               } // case 26
               case 32: {
                 int v = input.readUInt32();
-                ensureNDLGNCEFMFDIsMutable();
-                nDLGNCEFMFD_.addInt(v);
+                ensureHNLHJKAIJMHIsMutable();
+                hNLHJKAIJMH_.addInt(v);
                 break;
               } // case 32
               case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureNDLGNCEFMFDIsMutable();
+                ensureHNLHJKAIJMHIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  nDLGNCEFMFD_.addInt(input.readUInt32());
+                  hNLHJKAIJMH_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
               } // case 34
               case 40: {
                 maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 isCanStart_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
                 int v = input.readUInt32();
-                ensureCFMEKCCEEPDIsMutable();
-                cFMEKCCEEPD_.addInt(v);
+                ensureDAOEBJPMJCKIsMutable();
+                dAOEBJPMJCK_.addInt(v);
                 break;
               } // case 56
               case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureCFMEKCCEEPDIsMutable();
+                ensureDAOEBJPMJCKIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  cFMEKCCEEPD_.addInt(input.readUInt32());
+                  dAOEBJPMJCK_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -828,258 +828,6 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList chosenAvatarList_ = emptyIntList();
-      private void ensureChosenAvatarListIsMutable() {
-        if (!chosenAvatarList_.isModifiable()) {
-          chosenAvatarList_ = makeMutableCopy(chosenAvatarList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 chosen_avatar_list = 3;</code>
-       * @return A list containing the chosenAvatarList.
-       */
-      public java.util.List<java.lang.Integer>
-          getChosenAvatarListList() {
-        chosenAvatarList_.makeImmutable();
-        return chosenAvatarList_;
-      }
-      /**
-       * <code>repeated uint32 chosen_avatar_list = 3;</code>
-       * @return The count of chosenAvatarList.
-       */
-      public int getChosenAvatarListCount() {
-        return chosenAvatarList_.size();
-      }
-      /**
-       * <code>repeated uint32 chosen_avatar_list = 3;</code>
-       * @param index The index of the element to return.
-       * @return The chosenAvatarList at the given index.
-       */
-      public int getChosenAvatarList(int index) {
-        return chosenAvatarList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 chosen_avatar_list = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The chosenAvatarList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChosenAvatarList(
-          int index, int value) {
-
-        ensureChosenAvatarListIsMutable();
-        chosenAvatarList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 chosen_avatar_list = 3;</code>
-       * @param value The chosenAvatarList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addChosenAvatarList(int value) {
-
-        ensureChosenAvatarListIsMutable();
-        chosenAvatarList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 chosen_avatar_list = 3;</code>
-       * @param values The chosenAvatarList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllChosenAvatarList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureChosenAvatarListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, chosenAvatarList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 chosen_avatar_list = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChosenAvatarList() {
-        chosenAvatarList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList cFMEKCCEEPD_ = emptyIntList();
-      private void ensureCFMEKCCEEPDIsMutable() {
-        if (!cFMEKCCEEPD_.isModifiable()) {
-          cFMEKCCEEPD_ = makeMutableCopy(cFMEKCCEEPD_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-       * @return A list containing the cFMEKCCEEPD.
-       */
-      public java.util.List<java.lang.Integer>
-          getCFMEKCCEEPDList() {
-        cFMEKCCEEPD_.makeImmutable();
-        return cFMEKCCEEPD_;
-      }
-      /**
-       * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-       * @return The count of cFMEKCCEEPD.
-       */
-      public int getCFMEKCCEEPDCount() {
-        return cFMEKCCEEPD_.size();
-      }
-      /**
-       * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-       * @param index The index of the element to return.
-       * @return The cFMEKCCEEPD at the given index.
-       */
-      public int getCFMEKCCEEPD(int index) {
-        return cFMEKCCEEPD_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-       * @param index The index to set the value at.
-       * @param value The cFMEKCCEEPD to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCFMEKCCEEPD(
-          int index, int value) {
-
-        ensureCFMEKCCEEPDIsMutable();
-        cFMEKCCEEPD_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-       * @param value The cFMEKCCEEPD to add.
-       * @return This builder for chaining.
-       */
-      public Builder addCFMEKCCEEPD(int value) {
-
-        ensureCFMEKCCEEPDIsMutable();
-        cFMEKCCEEPD_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-       * @param values The cFMEKCCEEPD to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllCFMEKCCEEPD(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureCFMEKCCEEPDIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, cFMEKCCEEPD_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 CFMEKCCEEPD = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCFMEKCCEEPD() {
-        cFMEKCCEEPD_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList nDLGNCEFMFD_ = emptyIntList();
-      private void ensureNDLGNCEFMFDIsMutable() {
-        if (!nDLGNCEFMFD_.isModifiable()) {
-          nDLGNCEFMFD_ = makeMutableCopy(nDLGNCEFMFD_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-       * @return A list containing the nDLGNCEFMFD.
-       */
-      public java.util.List<java.lang.Integer>
-          getNDLGNCEFMFDList() {
-        nDLGNCEFMFD_.makeImmutable();
-        return nDLGNCEFMFD_;
-      }
-      /**
-       * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-       * @return The count of nDLGNCEFMFD.
-       */
-      public int getNDLGNCEFMFDCount() {
-        return nDLGNCEFMFD_.size();
-      }
-      /**
-       * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-       * @param index The index of the element to return.
-       * @return The nDLGNCEFMFD at the given index.
-       */
-      public int getNDLGNCEFMFD(int index) {
-        return nDLGNCEFMFD_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The nDLGNCEFMFD to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNDLGNCEFMFD(
-          int index, int value) {
-
-        ensureNDLGNCEFMFDIsMutable();
-        nDLGNCEFMFD_.setInt(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-       * @param value The nDLGNCEFMFD to add.
-       * @return This builder for chaining.
-       */
-      public Builder addNDLGNCEFMFD(int value) {
-
-        ensureNDLGNCEFMFDIsMutable();
-        nDLGNCEFMFD_.addInt(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-       * @param values The nDLGNCEFMFD to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllNDLGNCEFMFD(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureNDLGNCEFMFDIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, nDLGNCEFMFD_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 NDLGNCEFMFD = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNDLGNCEFMFD() {
-        nDLGNCEFMFD_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
       private int levelId_ ;
       /**
        * <code>uint32 level_id = 1;</code>
@@ -1097,7 +845,7 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -1106,40 +854,8 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000001);
         levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isCanStart_ ;
-      /**
-       * <code>bool is_can_start = 6;</code>
-       * @return The isCanStart.
-       */
-      @java.lang.Override
-      public boolean getIsCanStart() {
-        return isCanStart_;
-      }
-      /**
-       * <code>bool is_can_start = 6;</code>
-       * @param value The isCanStart to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsCanStart(boolean value) {
-
-        isCanStart_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_can_start = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsCanStart() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        isCanStart_ = false;
         onChanged();
         return this;
       }
@@ -1161,7 +877,7 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       public Builder setIsFinish(boolean value) {
 
         isFinish_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1170,8 +886,176 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isFinish_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList hLKOMBLCIDH_ = emptyIntList();
+      private void ensureHLKOMBLCIDHIsMutable() {
+        if (!hLKOMBLCIDH_.isModifiable()) {
+          hLKOMBLCIDH_ = makeMutableCopy(hLKOMBLCIDH_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+       * @return A list containing the hLKOMBLCIDH.
+       */
+      public java.util.List<java.lang.Integer>
+          getHLKOMBLCIDHList() {
+        hLKOMBLCIDH_.makeImmutable();
+        return hLKOMBLCIDH_;
+      }
+      /**
+       * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+       * @return The count of hLKOMBLCIDH.
+       */
+      public int getHLKOMBLCIDHCount() {
+        return hLKOMBLCIDH_.size();
+      }
+      /**
+       * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+       * @param index The index of the element to return.
+       * @return The hLKOMBLCIDH at the given index.
+       */
+      public int getHLKOMBLCIDH(int index) {
+        return hLKOMBLCIDH_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The hLKOMBLCIDH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHLKOMBLCIDH(
+          int index, int value) {
+
+        ensureHLKOMBLCIDHIsMutable();
+        hLKOMBLCIDH_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+       * @param value The hLKOMBLCIDH to add.
+       * @return This builder for chaining.
+       */
+      public Builder addHLKOMBLCIDH(int value) {
+
+        ensureHLKOMBLCIDHIsMutable();
+        hLKOMBLCIDH_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+       * @param values The hLKOMBLCIDH to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllHLKOMBLCIDH(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureHLKOMBLCIDHIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, hLKOMBLCIDH_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HLKOMBLCIDH = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHLKOMBLCIDH() {
+        hLKOMBLCIDH_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList hNLHJKAIJMH_ = emptyIntList();
+      private void ensureHNLHJKAIJMHIsMutable() {
+        if (!hNLHJKAIJMH_.isModifiable()) {
+          hNLHJKAIJMH_ = makeMutableCopy(hNLHJKAIJMH_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+       * @return A list containing the hNLHJKAIJMH.
+       */
+      public java.util.List<java.lang.Integer>
+          getHNLHJKAIJMHList() {
+        hNLHJKAIJMH_.makeImmutable();
+        return hNLHJKAIJMH_;
+      }
+      /**
+       * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+       * @return The count of hNLHJKAIJMH.
+       */
+      public int getHNLHJKAIJMHCount() {
+        return hNLHJKAIJMH_.size();
+      }
+      /**
+       * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+       * @param index The index of the element to return.
+       * @return The hNLHJKAIJMH at the given index.
+       */
+      public int getHNLHJKAIJMH(int index) {
+        return hNLHJKAIJMH_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The hNLHJKAIJMH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHNLHJKAIJMH(
+          int index, int value) {
+
+        ensureHNLHJKAIJMHIsMutable();
+        hNLHJKAIJMH_.setInt(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+       * @param value The hNLHJKAIJMH to add.
+       * @return This builder for chaining.
+       */
+      public Builder addHNLHJKAIJMH(int value) {
+
+        ensureHNLHJKAIJMHIsMutable();
+        hNLHJKAIJMH_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+       * @param values The hNLHJKAIJMH to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllHNLHJKAIJMH(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureHNLHJKAIJMHIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, hNLHJKAIJMH_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HNLHJKAIJMH = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHNLHJKAIJMH() {
+        hNLHJKAIJMH_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -1193,7 +1077,7 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       public Builder setMaxScore(int value) {
 
         maxScore_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1202,8 +1086,124 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000010);
         maxScore_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isCanStart_ ;
+      /**
+       * <code>bool is_can_start = 6;</code>
+       * @return The isCanStart.
+       */
+      @java.lang.Override
+      public boolean getIsCanStart() {
+        return isCanStart_;
+      }
+      /**
+       * <code>bool is_can_start = 6;</code>
+       * @param value The isCanStart to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsCanStart(boolean value) {
+
+        isCanStart_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_can_start = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsCanStart() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        isCanStart_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList dAOEBJPMJCK_ = emptyIntList();
+      private void ensureDAOEBJPMJCKIsMutable() {
+        if (!dAOEBJPMJCK_.isModifiable()) {
+          dAOEBJPMJCK_ = makeMutableCopy(dAOEBJPMJCK_);
+        }
+        bitField0_ |= 0x00000040;
+      }
+      /**
+       * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+       * @return A list containing the dAOEBJPMJCK.
+       */
+      public java.util.List<java.lang.Integer>
+          getDAOEBJPMJCKList() {
+        dAOEBJPMJCK_.makeImmutable();
+        return dAOEBJPMJCK_;
+      }
+      /**
+       * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+       * @return The count of dAOEBJPMJCK.
+       */
+      public int getDAOEBJPMJCKCount() {
+        return dAOEBJPMJCK_.size();
+      }
+      /**
+       * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+       * @param index The index of the element to return.
+       * @return The dAOEBJPMJCK at the given index.
+       */
+      public int getDAOEBJPMJCK(int index) {
+        return dAOEBJPMJCK_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The dAOEBJPMJCK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDAOEBJPMJCK(
+          int index, int value) {
+
+        ensureDAOEBJPMJCKIsMutable();
+        dAOEBJPMJCK_.setInt(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+       * @param value The dAOEBJPMJCK to add.
+       * @return This builder for chaining.
+       */
+      public Builder addDAOEBJPMJCK(int value) {
+
+        ensureDAOEBJPMJCKIsMutable();
+        dAOEBJPMJCK_.addInt(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+       * @param values The dAOEBJPMJCK to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllDAOEBJPMJCK(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureDAOEBJPMJCKIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, dAOEBJPMJCK_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 DAOEBJPMJCK = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDAOEBJPMJCK() {
+        dAOEBJPMJCK_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -1273,12 +1273,12 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033BrickBreakerLevelInfo.proto\"\253\001\n\025BrickB" +
-      "reakerLevelInfo\022\032\n\022chosen_avatar_list\030\003 " +
-      "\003(\r\022\023\n\013CFMEKCCEEPD\030\007 \003(\r\022\023\n\013NDLGNCEFMFD\030" +
-      "\004 \003(\r\022\020\n\010level_id\030\001 \001(\r\022\024\n\014is_can_start\030" +
-      "\006 \001(\010\022\021\n\tis_finish\030\002 \001(\010\022\021\n\tmax_score\030\005 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\033BrickBreakerLevelInfo.proto\"\244\001\n\025BrickB" +
+      "reakerLevelInfo\022\020\n\010level_id\030\001 \001(\r\022\021\n\tis_" +
+      "finish\030\002 \001(\010\022\023\n\013HLKOMBLCIDH\030\003 \003(\r\022\023\n\013HNL" +
+      "HJKAIJMH\030\004 \003(\r\022\021\n\tmax_score\030\005 \001(\r\022\024\n\014is_" +
+      "can_start\030\006 \001(\010\022\023\n\013DAOEBJPMJCK\030\007 \003(\rB\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1289,7 +1289,7 @@ public final class BrickBreakerLevelInfoOuterClass extends com.google.protobuf.G
     internal_static_BrickBreakerLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BrickBreakerLevelInfo_descriptor,
-        new java.lang.String[] { "ChosenAvatarList", "CFMEKCCEEPD", "NDLGNCEFMFD", "LevelId", "IsCanStart", "IsFinish", "MaxScore", });
+        new java.lang.String[] { "LevelId", "IsFinish", "HLKOMBLCIDH", "HNLHJKAIJMH", "MaxScore", "IsCanStart", "DAOEBJPMJCK", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

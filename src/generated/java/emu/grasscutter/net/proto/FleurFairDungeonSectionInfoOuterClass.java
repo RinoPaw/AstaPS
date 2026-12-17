@@ -37,16 +37,16 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
     int getSectionId();
 
     /**
-     * <code>bool is_open = 3;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
-
-    /**
      * <code>uint32 open_time = 2;</code>
      * @return The openTime.
      */
     int getOpenTime();
+
+    /**
+     * <code>bool is_open = 3;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
   }
   /**
    * Protobuf type {@code FleurFairDungeonSectionInfo}
@@ -101,17 +101,6 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
       return sectionId_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 3;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 3;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
     public static final int OPEN_TIME_FIELD_NUMBER = 2;
     private int openTime_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
     @java.lang.Override
     public int getOpenTime() {
       return openTime_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 3;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 3;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,10 +188,10 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
 
       if (getSectionId()
           != other.getSectionId()) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
       if (getOpenTime()
           != other.getOpenTime()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,11 +205,11 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + SECTION_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSectionId();
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -342,8 +342,8 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         sectionId_ = 0;
-        isOpen_ = false;
         openTime_ = 0;
+        isOpen_ = false;
         return this;
       }
 
@@ -381,10 +381,10 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
           result.sectionId_ = sectionId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.openTime_ = openTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.openTime_ = openTime_;
+          result.isOpen_ = isOpen_;
         }
       }
 
@@ -403,11 +403,11 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
         if (other.getSectionId() != 0) {
           setSectionId(other.getSectionId());
         }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
-        }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
+        }
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -440,12 +440,12 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
               } // case 8
               case 16: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -497,38 +497,6 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
         return this;
       }
 
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 3;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 3;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
       private int openTime_ ;
       /**
        * <code>uint32 open_time = 2;</code>
@@ -546,7 +514,7 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
       public Builder setOpenTime(int value) {
 
         openTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +523,40 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         openTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 3;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 3;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isOpen_ = false;
         onChanged();
         return this;
       }
@@ -628,8 +628,8 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!FleurFairDungeonSectionInfo.proto\"U\n\033F" +
       "leurFairDungeonSectionInfo\022\022\n\nsection_id" +
-      "\030\001 \001(\r\022\017\n\007is_open\030\003 \001(\010\022\021\n\topen_time\030\002 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\030\001 \001(\r\022\021\n\topen_time\030\002 \001(\r\022\017\n\007is_open\030\003 \001" +
+      "(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -640,7 +640,7 @@ public final class FleurFairDungeonSectionInfoOuterClass extends com.google.prot
     internal_static_FleurFairDungeonSectionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FleurFairDungeonSectionInfo_descriptor,
-        new java.lang.String[] { "SectionId", "IsOpen", "OpenTime", });
+        new java.lang.String[] { "SectionId", "OpenTime", "IsOpen", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

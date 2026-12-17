@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message HomeBlockSubFieldData {
-  Vector rot = 1;
-  Vector pos = 7;
+  Vector pos = 5;
+  Vector rot = 6;
 }

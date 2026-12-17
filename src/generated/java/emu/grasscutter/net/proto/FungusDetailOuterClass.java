@@ -37,28 +37,28 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
     int getFungusId();
 
     /**
+     * <code>uint32 name_id = 2;</code>
+     * @return The nameId.
+     */
+    int getNameId();
+
+    /**
      * <code>bool is_cultivate = 3;</code>
      * @return The isCultivate.
      */
     boolean getIsCultivate();
 
     /**
-     * <code>uint32 LOCPCOJHMLB = 20000;</code>
-     * @return The lOCPCOJHMLB.
+     * <code>uint32 IGEGIDKBPNG = 4;</code>
+     * @return The iGEGIDKBPNG.
      */
-    int getLOCPCOJHMLB();
+    int getIGEGIDKBPNG();
 
     /**
-     * <code>uint32 OOEGNGJFOHA = 20001;</code>
-     * @return The oOEGNGJFOHA.
+     * <code>uint32 PIJLEJHFBAG = 5;</code>
+     * @return The pIJLEJHFBAG.
      */
-    int getOOEGNGJFOHA();
-
-    /**
-     * <code>uint32 name_id = 2;</code>
-     * @return The nameId.
-     */
-    int getNameId();
+    int getPIJLEJHFBAG();
   }
   /**
    * Protobuf type {@code FungusDetail}
@@ -113,6 +113,17 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
       return fungusId_;
     }
 
+    public static final int NAME_ID_FIELD_NUMBER = 2;
+    private int nameId_ = 0;
+    /**
+     * <code>uint32 name_id = 2;</code>
+     * @return The nameId.
+     */
+    @java.lang.Override
+    public int getNameId() {
+      return nameId_;
+    }
+
     public static final int IS_CULTIVATE_FIELD_NUMBER = 3;
     private boolean isCultivate_ = false;
     /**
@@ -124,37 +135,26 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
       return isCultivate_;
     }
 
-    public static final int LOCPCOJHMLB_FIELD_NUMBER = 20000;
-    private int lOCPCOJHMLB_ = 0;
+    public static final int IGEGIDKBPNG_FIELD_NUMBER = 4;
+    private int iGEGIDKBPNG_ = 0;
     /**
-     * <code>uint32 LOCPCOJHMLB = 20000;</code>
-     * @return The lOCPCOJHMLB.
+     * <code>uint32 IGEGIDKBPNG = 4;</code>
+     * @return The iGEGIDKBPNG.
      */
     @java.lang.Override
-    public int getLOCPCOJHMLB() {
-      return lOCPCOJHMLB_;
+    public int getIGEGIDKBPNG() {
+      return iGEGIDKBPNG_;
     }
 
-    public static final int OOEGNGJFOHA_FIELD_NUMBER = 20001;
-    private int oOEGNGJFOHA_ = 0;
+    public static final int PIJLEJHFBAG_FIELD_NUMBER = 5;
+    private int pIJLEJHFBAG_ = 0;
     /**
-     * <code>uint32 OOEGNGJFOHA = 20001;</code>
-     * @return The oOEGNGJFOHA.
+     * <code>uint32 PIJLEJHFBAG = 5;</code>
+     * @return The pIJLEJHFBAG.
      */
     @java.lang.Override
-    public int getOOEGNGJFOHA() {
-      return oOEGNGJFOHA_;
-    }
-
-    public static final int NAME_ID_FIELD_NUMBER = 2;
-    private int nameId_ = 0;
-    /**
-     * <code>uint32 name_id = 2;</code>
-     * @return The nameId.
-     */
-    @java.lang.Override
-    public int getNameId() {
-      return nameId_;
+    public int getPIJLEJHFBAG() {
+      return pIJLEJHFBAG_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -180,11 +180,11 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
       if (isCultivate_ != false) {
         output.writeBool(3, isCultivate_);
       }
-      if (lOCPCOJHMLB_ != 0) {
-        output.writeUInt32(20000, lOCPCOJHMLB_);
+      if (iGEGIDKBPNG_ != 0) {
+        output.writeUInt32(4, iGEGIDKBPNG_);
       }
-      if (oOEGNGJFOHA_ != 0) {
-        output.writeUInt32(20001, oOEGNGJFOHA_);
+      if (pIJLEJHFBAG_ != 0) {
+        output.writeUInt32(5, pIJLEJHFBAG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -202,13 +202,13 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isCultivate_);
       }
-      if (lOCPCOJHMLB_ != 0) {
+      if (iGEGIDKBPNG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, lOCPCOJHMLB_);
+          .computeUInt32Size(4, iGEGIDKBPNG_);
       }
-      if (oOEGNGJFOHA_ != 0) {
+      if (pIJLEJHFBAG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, oOEGNGJFOHA_);
+          .computeUInt32Size(5, pIJLEJHFBAG_);
       }
       return size;
     }
@@ -236,14 +236,14 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
 
       if (getFungusId()
           != other.getFungusId()) return false;
-      if (getIsCultivate()
-          != other.getIsCultivate()) return false;
-      if (getLOCPCOJHMLB()
-          != other.getLOCPCOJHMLB()) return false;
-      if (getOOEGNGJFOHA()
-          != other.getOOEGNGJFOHA()) return false;
       if (getNameId()
           != other.getNameId()) return false;
+      if (getIsCultivate()
+          != other.getIsCultivate()) return false;
+      if (getIGEGIDKBPNG()
+          != other.getIGEGIDKBPNG()) return false;
+      if (getPIJLEJHFBAG()
+          != other.getPIJLEJHFBAG()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -257,15 +257,15 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + FUNGUS_ID_FIELD_NUMBER;
       hash = (53 * hash) + getFungusId();
+      hash = (37 * hash) + NAME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getNameId();
       hash = (37 * hash) + IS_CULTIVATE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsCultivate());
-      hash = (37 * hash) + LOCPCOJHMLB_FIELD_NUMBER;
-      hash = (53 * hash) + getLOCPCOJHMLB();
-      hash = (37 * hash) + OOEGNGJFOHA_FIELD_NUMBER;
-      hash = (53 * hash) + getOOEGNGJFOHA();
-      hash = (37 * hash) + NAME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getNameId();
+      hash = (37 * hash) + IGEGIDKBPNG_FIELD_NUMBER;
+      hash = (53 * hash) + getIGEGIDKBPNG();
+      hash = (37 * hash) + PIJLEJHFBAG_FIELD_NUMBER;
+      hash = (53 * hash) + getPIJLEJHFBAG();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -398,10 +398,10 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
         super.clear();
         bitField0_ = 0;
         fungusId_ = 0;
-        isCultivate_ = false;
-        lOCPCOJHMLB_ = 0;
-        oOEGNGJFOHA_ = 0;
         nameId_ = 0;
+        isCultivate_ = false;
+        iGEGIDKBPNG_ = 0;
+        pIJLEJHFBAG_ = 0;
         return this;
       }
 
@@ -439,16 +439,16 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
           result.fungusId_ = fungusId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isCultivate_ = isCultivate_;
+          result.nameId_ = nameId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.lOCPCOJHMLB_ = lOCPCOJHMLB_;
+          result.isCultivate_ = isCultivate_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.oOEGNGJFOHA_ = oOEGNGJFOHA_;
+          result.iGEGIDKBPNG_ = iGEGIDKBPNG_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.nameId_ = nameId_;
+          result.pIJLEJHFBAG_ = pIJLEJHFBAG_;
         }
       }
 
@@ -467,17 +467,17 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
         if (other.getFungusId() != 0) {
           setFungusId(other.getFungusId());
         }
+        if (other.getNameId() != 0) {
+          setNameId(other.getNameId());
+        }
         if (other.getIsCultivate() != false) {
           setIsCultivate(other.getIsCultivate());
         }
-        if (other.getLOCPCOJHMLB() != 0) {
-          setLOCPCOJHMLB(other.getLOCPCOJHMLB());
+        if (other.getIGEGIDKBPNG() != 0) {
+          setIGEGIDKBPNG(other.getIGEGIDKBPNG());
         }
-        if (other.getOOEGNGJFOHA() != 0) {
-          setOOEGNGJFOHA(other.getOOEGNGJFOHA());
-        }
-        if (other.getNameId() != 0) {
-          setNameId(other.getNameId());
+        if (other.getPIJLEJHFBAG() != 0) {
+          setPIJLEJHFBAG(other.getPIJLEJHFBAG());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -510,24 +510,24 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
               } // case 8
               case 16: {
                 nameId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isCultivate_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 160000: {
-                lOCPCOJHMLB_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
-              case 160008: {
-                oOEGNGJFOHA_ = input.readUInt32();
+              } // case 24
+              case 32: {
+                iGEGIDKBPNG_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160008
+              } // case 32
+              case 40: {
+                pIJLEJHFBAG_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -577,102 +577,6 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private boolean isCultivate_ ;
-      /**
-       * <code>bool is_cultivate = 3;</code>
-       * @return The isCultivate.
-       */
-      @java.lang.Override
-      public boolean getIsCultivate() {
-        return isCultivate_;
-      }
-      /**
-       * <code>bool is_cultivate = 3;</code>
-       * @param value The isCultivate to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsCultivate(boolean value) {
-
-        isCultivate_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_cultivate = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsCultivate() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isCultivate_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int lOCPCOJHMLB_ ;
-      /**
-       * <code>uint32 LOCPCOJHMLB = 20000;</code>
-       * @return The lOCPCOJHMLB.
-       */
-      @java.lang.Override
-      public int getLOCPCOJHMLB() {
-        return lOCPCOJHMLB_;
-      }
-      /**
-       * <code>uint32 LOCPCOJHMLB = 20000;</code>
-       * @param value The lOCPCOJHMLB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLOCPCOJHMLB(int value) {
-
-        lOCPCOJHMLB_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 LOCPCOJHMLB = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLOCPCOJHMLB() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        lOCPCOJHMLB_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int oOEGNGJFOHA_ ;
-      /**
-       * <code>uint32 OOEGNGJFOHA = 20001;</code>
-       * @return The oOEGNGJFOHA.
-       */
-      @java.lang.Override
-      public int getOOEGNGJFOHA() {
-        return oOEGNGJFOHA_;
-      }
-      /**
-       * <code>uint32 OOEGNGJFOHA = 20001;</code>
-       * @param value The oOEGNGJFOHA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOOEGNGJFOHA(int value) {
-
-        oOEGNGJFOHA_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 OOEGNGJFOHA = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOOEGNGJFOHA() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        oOEGNGJFOHA_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int nameId_ ;
       /**
        * <code>uint32 name_id = 2;</code>
@@ -690,7 +594,7 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
       public Builder setNameId(int value) {
 
         nameId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -699,8 +603,104 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearNameId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000002);
         nameId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isCultivate_ ;
+      /**
+       * <code>bool is_cultivate = 3;</code>
+       * @return The isCultivate.
+       */
+      @java.lang.Override
+      public boolean getIsCultivate() {
+        return isCultivate_;
+      }
+      /**
+       * <code>bool is_cultivate = 3;</code>
+       * @param value The isCultivate to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsCultivate(boolean value) {
+
+        isCultivate_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_cultivate = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsCultivate() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isCultivate_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int iGEGIDKBPNG_ ;
+      /**
+       * <code>uint32 IGEGIDKBPNG = 4;</code>
+       * @return The iGEGIDKBPNG.
+       */
+      @java.lang.Override
+      public int getIGEGIDKBPNG() {
+        return iGEGIDKBPNG_;
+      }
+      /**
+       * <code>uint32 IGEGIDKBPNG = 4;</code>
+       * @param value The iGEGIDKBPNG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIGEGIDKBPNG(int value) {
+
+        iGEGIDKBPNG_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 IGEGIDKBPNG = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIGEGIDKBPNG() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        iGEGIDKBPNG_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pIJLEJHFBAG_ ;
+      /**
+       * <code>uint32 PIJLEJHFBAG = 5;</code>
+       * @return The pIJLEJHFBAG.
+       */
+      @java.lang.Override
+      public int getPIJLEJHFBAG() {
+        return pIJLEJHFBAG_;
+      }
+      /**
+       * <code>uint32 PIJLEJHFBAG = 5;</code>
+       * @param value The pIJLEJHFBAG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPIJLEJHFBAG(int value) {
+
+        pIJLEJHFBAG_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 PIJLEJHFBAG = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPIJLEJHFBAG() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        pIJLEJHFBAG_ = 0;
         onChanged();
         return this;
       }
@@ -770,11 +770,11 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022FungusDetail.proto\"v\n\014FungusDetail\022\021\n\t" +
-      "fungus_id\030\001 \001(\r\022\024\n\014is_cultivate\030\003 \001(\010\022\025\n" +
-      "\013LOCPCOJHMLB\030\240\234\001 \001(\r\022\025\n\013OOEGNGJFOHA\030\241\234\001 " +
-      "\001(\r\022\017\n\007name_id\030\002 \001(\rB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "\n\022FungusDetail.proto\"r\n\014FungusDetail\022\021\n\t" +
+      "fungus_id\030\001 \001(\r\022\017\n\007name_id\030\002 \001(\r\022\024\n\014is_c" +
+      "ultivate\030\003 \001(\010\022\023\n\013IGEGIDKBPNG\030\004 \001(\r\022\023\n\013P" +
+      "IJLEJHFBAG\030\005 \001(\rB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -785,7 +785,7 @@ public final class FungusDetailOuterClass extends com.google.protobuf.GeneratedF
     internal_static_FungusDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FungusDetail_descriptor,
-        new java.lang.String[] { "FungusId", "IsCultivate", "LOCPCOJHMLB", "OOEGNGJFOHA", "NameId", });
+        new java.lang.String[] { "FungusId", "NameId", "IsCultivate", "IGEGIDKBPNG", "PIJLEJHFBAG", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

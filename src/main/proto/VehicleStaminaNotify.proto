@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 23567
 message VehicleStaminaNotify {
-  uint32 entity_id = 1;
-  float cur_stamina = 8;
+  float cur_stamina = 3;
+  uint32 entity_id = 13;
 }

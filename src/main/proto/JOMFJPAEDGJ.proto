@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LJJBGKBJCOI.proto";
+
+message JOMFJPAEDGJ {
+  uint64 _creator_uid = 1;
+  bool OGKMAPMLKPF = 2;
+  string OCBLEJEIJAP = 3;
+  LJJBGKBJCOI PFNGOJCOIJL = 4;
+  uint64 NGEKBGLJCDD = 6;
+}

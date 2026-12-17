@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_GCGSpectatorQuitReason.proto";
+
+// CmdId: 9963
+message _GCGSpectatorQuitNotify {
+  uint32 server_seq = 5;
+  _GCGSpectatorQuitReason reason = 11;
+  uint32 uid = 12;
+}

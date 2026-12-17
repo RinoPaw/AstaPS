@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message CCPLLMIJBNN {
+  bool KPLJCECCNPC = 1;
+  uint64 DADJICNBBIC = 2;
+  uint32 GOHPPDGKMOF = 4;
+  bool NADCBAILNGJ = 5;
+}

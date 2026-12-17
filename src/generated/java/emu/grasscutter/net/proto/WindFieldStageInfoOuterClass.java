@@ -31,10 +31,10 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
      */
-    int getOpenTime();
+    int getStageId();
 
     /**
      * <code>bool is_open = 2;</code>
@@ -43,10 +43,10 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
     boolean getIsOpen();
 
     /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
      */
-    int getStageId();
+    int getOpenTime();
   }
   /**
    * Protobuf type {@code WindFieldStageInfo}
@@ -90,15 +90,15 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.WindFieldStageInfoOuterClass.WindFieldStageInfo.class, emu.grasscutter.net.proto.WindFieldStageInfoOuterClass.WindFieldStageInfo.Builder.class);
     }
 
-    public static final int OPEN_TIME_FIELD_NUMBER = 3;
-    private int openTime_ = 0;
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
     /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
      */
     @java.lang.Override
-    public int getOpenTime() {
-      return openTime_;
+    public int getStageId() {
+      return stageId_;
     }
 
     public static final int IS_OPEN_FIELD_NUMBER = 2;
@@ -112,15 +112,15 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
       return isOpen_;
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
+    public static final int OPEN_TIME_FIELD_NUMBER = 3;
+    private int openTime_ = 0;
     /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
      */
     @java.lang.Override
-    public int getStageId() {
-      return stageId_;
+    public int getOpenTime() {
+      return openTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.WindFieldStageInfoOuterClass.WindFieldStageInfo other = (emu.grasscutter.net.proto.WindFieldStageInfoOuterClass.WindFieldStageInfo) obj;
 
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
       if (getStageId()
           != other.getStageId()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        openTime_ = 0;
-        isOpen_ = false;
         stageId_ = 0;
+        isOpen_ = false;
+        openTime_ = 0;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.WindFieldStageInfoOuterClass.WindFieldStageInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.openTime_ = openTime_;
+          result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.stageId_ = stageId_;
+          result.openTime_ = openTime_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WindFieldStageInfoOuterClass.WindFieldStageInfo other) {
         if (other == emu.grasscutter.net.proto.WindFieldStageInfoOuterClass.WindFieldStageInfo.getDefaultInstance()) return this;
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,7 +435,7 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -445,7 +445,7 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
               } // case 16
               case 24: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,34 +465,34 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private int openTime_ ;
+      private int stageId_ ;
       /**
-       * <code>uint32 open_time = 3;</code>
-       * @return The openTime.
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
        */
       @java.lang.Override
-      public int getOpenTime() {
-        return openTime_;
+      public int getStageId() {
+        return stageId_;
       }
       /**
-       * <code>uint32 open_time = 3;</code>
-       * @param value The openTime to set.
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
        * @return This builder for chaining.
        */
-      public Builder setOpenTime(int value) {
+      public Builder setStageId(int value) {
 
-        openTime_ = value;
+        stageId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 open_time = 3;</code>
+       * <code>uint32 stage_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOpenTime() {
+      public Builder clearStageId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        openTime_ = 0;
+        stageId_ = 0;
         onChanged();
         return this;
       }
@@ -529,34 +529,34 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private int stageId_ ;
+      private int openTime_ ;
       /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
+       * <code>uint32 open_time = 3;</code>
+       * @return The openTime.
        */
       @java.lang.Override
-      public int getStageId() {
-        return stageId_;
+      public int getOpenTime() {
+        return openTime_;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
+       * <code>uint32 open_time = 3;</code>
+       * @param value The openTime to set.
        * @return This builder for chaining.
        */
-      public Builder setStageId(int value) {
+      public Builder setOpenTime(int value) {
 
-        stageId_ = value;
+        openTime_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>uint32 open_time = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStageId() {
+      public Builder clearOpenTime() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        stageId_ = 0;
+        openTime_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030WindFieldStageInfo.proto\"J\n\022WindFieldS" +
-      "tageInfo\022\021\n\topen_time\030\003 \001(\r\022\017\n\007is_open\030\002" +
-      " \001(\010\022\020\n\010stage_id\030\001 \001(\rB\033\n\031emu.grasscutte" +
+      "tageInfo\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007is_open\030\002 " +
+      "\001(\010\022\021\n\topen_time\030\003 \001(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class WindFieldStageInfoOuterClass extends com.google.protobuf.Gene
     internal_static_WindFieldStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WindFieldStageInfo_descriptor,
-        new java.lang.String[] { "OpenTime", "IsOpen", "StageId", });
+        new java.lang.String[] { "StageId", "IsOpen", "OpenTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChatChannelInfo.proto";
+import "_ChatChannelPlayerInfo.proto";
+
+// CmdId: 7946
+message _DungeonChatChannelDataNotify {
+  uint32 dungeon_id = 3;
+  repeated ChatChannelInfo channel_info_list = 5;
+  repeated _ChatChannelPlayerInfo _channel_player_info_list = 15;
+}

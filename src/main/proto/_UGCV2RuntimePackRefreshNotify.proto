@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_UGCV2RuntimePackRefreshNotifyOuterClass";
+
+import "_UGCV2RuntimePack.proto";
+
+// CmdId: 1597
+message _UGCV2RuntimePackRefreshNotify {
+  _UGCV2RuntimePack _ugcv2_runtime_pack = 8;
+}

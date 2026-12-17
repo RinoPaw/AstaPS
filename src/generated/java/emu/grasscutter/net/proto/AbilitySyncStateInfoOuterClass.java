@@ -31,28 +31,10 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     * <code>bool is_inited = 1;</code>
+     * @return The isInited.
      */
-    java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> 
-        getAppliedModifiersList();
-    /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-     */
-    emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier getAppliedModifiers(int index);
-    /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-     */
-    int getAppliedModifiersCount();
-    /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> 
-        getAppliedModifiersOrBuilderList();
-    /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-     */
-    emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder getAppliedModifiersOrBuilder(
-        int index);
+    boolean getIsInited();
 
     /**
      * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 2;</code>
@@ -76,6 +58,54 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
      * <code>repeated .AbilityScalarValueEntry dynamic_value_map = 2;</code>
      */
     emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getDynamicValueMapOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> 
+        getAppliedAbilitiesList();
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility getAppliedAbilities(int index);
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    int getAppliedAbilitiesCount();
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbilityOrBuilder> 
+        getAppliedAbilitiesOrBuilderList();
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbilityOrBuilder getAppliedAbilitiesOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> 
+        getAppliedModifiersList();
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier getAppliedModifiers(int index);
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    int getAppliedModifiersCount();
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> 
+        getAppliedModifiersOrBuilderList();
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder getAppliedModifiersOrBuilder(
         int index);
 
     /**
@@ -125,36 +155,6 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
      */
     emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getSgvDynamicValueMapOrBuilder(
         int index);
-
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> 
-        getAppliedAbilitiesList();
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility getAppliedAbilities(int index);
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    int getAppliedAbilitiesCount();
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbilityOrBuilder> 
-        getAppliedAbilitiesOrBuilderList();
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbilityOrBuilder getAppliedAbilitiesOrBuilder(
-        int index);
-
-    /**
-     * <code>bool is_inited = 1;</code>
-     * @return The isInited.
-     */
-    boolean getIsInited();
   }
   /**
    * Protobuf type {@code AbilitySyncStateInfo}
@@ -178,11 +178,11 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private AbilitySyncStateInfo() {
-      appliedModifiers_ = java.util.Collections.emptyList();
       dynamicValueMap_ = java.util.Collections.emptyList();
+      appliedAbilities_ = java.util.Collections.emptyList();
+      appliedModifiers_ = java.util.Collections.emptyList();
       mixinRecoverInfos_ = java.util.Collections.emptyList();
       sgvDynamicValueMap_ = java.util.Collections.emptyList();
-      appliedAbilities_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -203,45 +203,15 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.class, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder.class);
     }
 
-    public static final int APPLIED_MODIFIERS_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> appliedModifiers_;
+    public static final int IS_INITED_FIELD_NUMBER = 1;
+    private boolean isInited_ = false;
     /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     * <code>bool is_inited = 1;</code>
+     * @return The isInited.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> getAppliedModifiersList() {
-      return appliedModifiers_;
-    }
-    /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> 
-        getAppliedModifiersOrBuilderList() {
-      return appliedModifiers_;
-    }
-    /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-     */
-    @java.lang.Override
-    public int getAppliedModifiersCount() {
-      return appliedModifiers_.size();
-    }
-    /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier getAppliedModifiers(int index) {
-      return appliedModifiers_.get(index);
-    }
-    /**
-     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder getAppliedModifiersOrBuilder(
-        int index) {
-      return appliedModifiers_.get(index);
+    public boolean getIsInited() {
+      return isInited_;
     }
 
     public static final int DYNAMIC_VALUE_MAP_FIELD_NUMBER = 2;
@@ -283,6 +253,88 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
     public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getDynamicValueMapOrBuilder(
         int index) {
       return dynamicValueMap_.get(index);
+    }
+
+    public static final int APPLIED_ABILITIES_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> appliedAbilities_;
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> getAppliedAbilitiesList() {
+      return appliedAbilities_;
+    }
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbilityOrBuilder> 
+        getAppliedAbilitiesOrBuilderList() {
+      return appliedAbilities_;
+    }
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    @java.lang.Override
+    public int getAppliedAbilitiesCount() {
+      return appliedAbilities_.size();
+    }
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility getAppliedAbilities(int index) {
+      return appliedAbilities_.get(index);
+    }
+    /**
+     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbilityOrBuilder getAppliedAbilitiesOrBuilder(
+        int index) {
+      return appliedAbilities_.get(index);
+    }
+
+    public static final int APPLIED_MODIFIERS_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> appliedModifiers_;
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> getAppliedModifiersList() {
+      return appliedModifiers_;
+    }
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> 
+        getAppliedModifiersOrBuilderList() {
+      return appliedModifiers_;
+    }
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    @java.lang.Override
+    public int getAppliedModifiersCount() {
+      return appliedModifiers_.size();
+    }
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier getAppliedModifiers(int index) {
+      return appliedModifiers_.get(index);
+    }
+    /**
+     * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder getAppliedModifiersOrBuilder(
+        int index) {
+      return appliedModifiers_.get(index);
     }
 
     public static final int MIXIN_RECOVER_INFOS_FIELD_NUMBER = 5;
@@ -365,58 +417,6 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
     public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getSgvDynamicValueMapOrBuilder(
         int index) {
       return sgvDynamicValueMap_.get(index);
-    }
-
-    public static final int APPLIED_ABILITIES_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> appliedAbilities_;
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> getAppliedAbilitiesList() {
-      return appliedAbilities_;
-    }
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbilityOrBuilder> 
-        getAppliedAbilitiesOrBuilderList() {
-      return appliedAbilities_;
-    }
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    @java.lang.Override
-    public int getAppliedAbilitiesCount() {
-      return appliedAbilities_.size();
-    }
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility getAppliedAbilities(int index) {
-      return appliedAbilities_.get(index);
-    }
-    /**
-     * <code>repeated .AbilityAppliedAbility applied_abilities = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbilityOrBuilder getAppliedAbilitiesOrBuilder(
-        int index) {
-      return appliedAbilities_.get(index);
-    }
-
-    public static final int IS_INITED_FIELD_NUMBER = 1;
-    private boolean isInited_ = false;
-    /**
-     * <code>bool is_inited = 1;</code>
-     * @return The isInited.
-     */
-    @java.lang.Override
-    public boolean getIsInited() {
-      return isInited_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -528,18 +528,18 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo other = (emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo) obj;
 
-      if (!getAppliedModifiersList()
-          .equals(other.getAppliedModifiersList())) return false;
+      if (getIsInited()
+          != other.getIsInited()) return false;
       if (!getDynamicValueMapList()
           .equals(other.getDynamicValueMapList())) return false;
+      if (!getAppliedAbilitiesList()
+          .equals(other.getAppliedAbilitiesList())) return false;
+      if (!getAppliedModifiersList()
+          .equals(other.getAppliedModifiersList())) return false;
       if (!getMixinRecoverInfosList()
           .equals(other.getMixinRecoverInfosList())) return false;
       if (!getSgvDynamicValueMapList()
           .equals(other.getSgvDynamicValueMapList())) return false;
-      if (!getAppliedAbilitiesList()
-          .equals(other.getAppliedAbilitiesList())) return false;
-      if (getIsInited()
-          != other.getIsInited()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -551,13 +551,20 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getAppliedModifiersCount() > 0) {
-        hash = (37 * hash) + APPLIED_MODIFIERS_FIELD_NUMBER;
-        hash = (53 * hash) + getAppliedModifiersList().hashCode();
-      }
+      hash = (37 * hash) + IS_INITED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsInited());
       if (getDynamicValueMapCount() > 0) {
         hash = (37 * hash) + DYNAMIC_VALUE_MAP_FIELD_NUMBER;
         hash = (53 * hash) + getDynamicValueMapList().hashCode();
+      }
+      if (getAppliedAbilitiesCount() > 0) {
+        hash = (37 * hash) + APPLIED_ABILITIES_FIELD_NUMBER;
+        hash = (53 * hash) + getAppliedAbilitiesList().hashCode();
+      }
+      if (getAppliedModifiersCount() > 0) {
+        hash = (37 * hash) + APPLIED_MODIFIERS_FIELD_NUMBER;
+        hash = (53 * hash) + getAppliedModifiersList().hashCode();
       }
       if (getMixinRecoverInfosCount() > 0) {
         hash = (37 * hash) + MIXIN_RECOVER_INFOS_FIELD_NUMBER;
@@ -567,13 +574,6 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         hash = (37 * hash) + SGV_DYNAMIC_VALUE_MAP_FIELD_NUMBER;
         hash = (53 * hash) + getSgvDynamicValueMapList().hashCode();
       }
-      if (getAppliedAbilitiesCount() > 0) {
-        hash = (37 * hash) + APPLIED_ABILITIES_FIELD_NUMBER;
-        hash = (53 * hash) + getAppliedAbilitiesList().hashCode();
-      }
-      hash = (37 * hash) + IS_INITED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsInited());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -705,13 +705,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (appliedModifiersBuilder_ == null) {
-          appliedModifiers_ = java.util.Collections.emptyList();
-        } else {
-          appliedModifiers_ = null;
-          appliedModifiersBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        isInited_ = false;
         if (dynamicValueMapBuilder_ == null) {
           dynamicValueMap_ = java.util.Collections.emptyList();
         } else {
@@ -719,28 +713,34 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           dynamicValueMapBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
-        if (mixinRecoverInfosBuilder_ == null) {
-          mixinRecoverInfos_ = java.util.Collections.emptyList();
-        } else {
-          mixinRecoverInfos_ = null;
-          mixinRecoverInfosBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        if (sgvDynamicValueMapBuilder_ == null) {
-          sgvDynamicValueMap_ = java.util.Collections.emptyList();
-        } else {
-          sgvDynamicValueMap_ = null;
-          sgvDynamicValueMapBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000008);
         if (appliedAbilitiesBuilder_ == null) {
           appliedAbilities_ = java.util.Collections.emptyList();
         } else {
           appliedAbilities_ = null;
           appliedAbilitiesBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000004);
+        if (appliedModifiersBuilder_ == null) {
+          appliedModifiers_ = java.util.Collections.emptyList();
+        } else {
+          appliedModifiers_ = null;
+          appliedModifiersBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        if (mixinRecoverInfosBuilder_ == null) {
+          mixinRecoverInfos_ = java.util.Collections.emptyList();
+        } else {
+          mixinRecoverInfos_ = null;
+          mixinRecoverInfosBuilder_.clear();
+        }
         bitField0_ = (bitField0_ & ~0x00000010);
-        isInited_ = false;
+        if (sgvDynamicValueMapBuilder_ == null) {
+          sgvDynamicValueMap_ = java.util.Collections.emptyList();
+        } else {
+          sgvDynamicValueMap_ = null;
+          sgvDynamicValueMapBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000020);
         return this;
       }
 
@@ -774,15 +774,6 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo result) {
-        if (appliedModifiersBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            appliedModifiers_ = java.util.Collections.unmodifiableList(appliedModifiers_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.appliedModifiers_ = appliedModifiers_;
-        } else {
-          result.appliedModifiers_ = appliedModifiersBuilder_.build();
-        }
         if (dynamicValueMapBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
             dynamicValueMap_ = java.util.Collections.unmodifiableList(dynamicValueMap_);
@@ -792,38 +783,47 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         } else {
           result.dynamicValueMap_ = dynamicValueMapBuilder_.build();
         }
-        if (mixinRecoverInfosBuilder_ == null) {
+        if (appliedAbilitiesBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0)) {
-            mixinRecoverInfos_ = java.util.Collections.unmodifiableList(mixinRecoverInfos_);
+            appliedAbilities_ = java.util.Collections.unmodifiableList(appliedAbilities_);
             bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.appliedAbilities_ = appliedAbilities_;
+        } else {
+          result.appliedAbilities_ = appliedAbilitiesBuilder_.build();
+        }
+        if (appliedModifiersBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            appliedModifiers_ = java.util.Collections.unmodifiableList(appliedModifiers_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.appliedModifiers_ = appliedModifiers_;
+        } else {
+          result.appliedModifiers_ = appliedModifiersBuilder_.build();
+        }
+        if (mixinRecoverInfosBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0)) {
+            mixinRecoverInfos_ = java.util.Collections.unmodifiableList(mixinRecoverInfos_);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.mixinRecoverInfos_ = mixinRecoverInfos_;
         } else {
           result.mixinRecoverInfos_ = mixinRecoverInfosBuilder_.build();
         }
         if (sgvDynamicValueMapBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
+          if (((bitField0_ & 0x00000020) != 0)) {
             sgvDynamicValueMap_ = java.util.Collections.unmodifiableList(sgvDynamicValueMap_);
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000020);
           }
           result.sgvDynamicValueMap_ = sgvDynamicValueMap_;
         } else {
           result.sgvDynamicValueMap_ = sgvDynamicValueMapBuilder_.build();
         }
-        if (appliedAbilitiesBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
-            appliedAbilities_ = java.util.Collections.unmodifiableList(appliedAbilities_);
-            bitField0_ = (bitField0_ & ~0x00000010);
-          }
-          result.appliedAbilities_ = appliedAbilities_;
-        } else {
-          result.appliedAbilities_ = appliedAbilitiesBuilder_.build();
-        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.isInited_ = isInited_;
         }
       }
@@ -840,31 +840,8 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo other) {
         if (other == emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance()) return this;
-        if (appliedModifiersBuilder_ == null) {
-          if (!other.appliedModifiers_.isEmpty()) {
-            if (appliedModifiers_.isEmpty()) {
-              appliedModifiers_ = other.appliedModifiers_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureAppliedModifiersIsMutable();
-              appliedModifiers_.addAll(other.appliedModifiers_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.appliedModifiers_.isEmpty()) {
-            if (appliedModifiersBuilder_.isEmpty()) {
-              appliedModifiersBuilder_.dispose();
-              appliedModifiersBuilder_ = null;
-              appliedModifiers_ = other.appliedModifiers_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              appliedModifiersBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetAppliedModifiersFieldBuilder() : null;
-            } else {
-              appliedModifiersBuilder_.addAllMessages(other.appliedModifiers_);
-            }
-          }
+        if (other.getIsInited() != false) {
+          setIsInited(other.getIsInited());
         }
         if (dynamicValueMapBuilder_ == null) {
           if (!other.dynamicValueMap_.isEmpty()) {
@@ -892,63 +869,11 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
             }
           }
         }
-        if (mixinRecoverInfosBuilder_ == null) {
-          if (!other.mixinRecoverInfos_.isEmpty()) {
-            if (mixinRecoverInfos_.isEmpty()) {
-              mixinRecoverInfos_ = other.mixinRecoverInfos_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-            } else {
-              ensureMixinRecoverInfosIsMutable();
-              mixinRecoverInfos_.addAll(other.mixinRecoverInfos_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.mixinRecoverInfos_.isEmpty()) {
-            if (mixinRecoverInfosBuilder_.isEmpty()) {
-              mixinRecoverInfosBuilder_.dispose();
-              mixinRecoverInfosBuilder_ = null;
-              mixinRecoverInfos_ = other.mixinRecoverInfos_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-              mixinRecoverInfosBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetMixinRecoverInfosFieldBuilder() : null;
-            } else {
-              mixinRecoverInfosBuilder_.addAllMessages(other.mixinRecoverInfos_);
-            }
-          }
-        }
-        if (sgvDynamicValueMapBuilder_ == null) {
-          if (!other.sgvDynamicValueMap_.isEmpty()) {
-            if (sgvDynamicValueMap_.isEmpty()) {
-              sgvDynamicValueMap_ = other.sgvDynamicValueMap_;
-              bitField0_ = (bitField0_ & ~0x00000008);
-            } else {
-              ensureSgvDynamicValueMapIsMutable();
-              sgvDynamicValueMap_.addAll(other.sgvDynamicValueMap_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.sgvDynamicValueMap_.isEmpty()) {
-            if (sgvDynamicValueMapBuilder_.isEmpty()) {
-              sgvDynamicValueMapBuilder_.dispose();
-              sgvDynamicValueMapBuilder_ = null;
-              sgvDynamicValueMap_ = other.sgvDynamicValueMap_;
-              bitField0_ = (bitField0_ & ~0x00000008);
-              sgvDynamicValueMapBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetSgvDynamicValueMapFieldBuilder() : null;
-            } else {
-              sgvDynamicValueMapBuilder_.addAllMessages(other.sgvDynamicValueMap_);
-            }
-          }
-        }
         if (appliedAbilitiesBuilder_ == null) {
           if (!other.appliedAbilities_.isEmpty()) {
             if (appliedAbilities_.isEmpty()) {
               appliedAbilities_ = other.appliedAbilities_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureAppliedAbilitiesIsMutable();
               appliedAbilities_.addAll(other.appliedAbilities_);
@@ -961,7 +886,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
               appliedAbilitiesBuilder_.dispose();
               appliedAbilitiesBuilder_ = null;
               appliedAbilities_ = other.appliedAbilities_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000004);
               appliedAbilitiesBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetAppliedAbilitiesFieldBuilder() : null;
@@ -970,8 +895,83 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
             }
           }
         }
-        if (other.getIsInited() != false) {
-          setIsInited(other.getIsInited());
+        if (appliedModifiersBuilder_ == null) {
+          if (!other.appliedModifiers_.isEmpty()) {
+            if (appliedModifiers_.isEmpty()) {
+              appliedModifiers_ = other.appliedModifiers_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureAppliedModifiersIsMutable();
+              appliedModifiers_.addAll(other.appliedModifiers_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.appliedModifiers_.isEmpty()) {
+            if (appliedModifiersBuilder_.isEmpty()) {
+              appliedModifiersBuilder_.dispose();
+              appliedModifiersBuilder_ = null;
+              appliedModifiers_ = other.appliedModifiers_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              appliedModifiersBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetAppliedModifiersFieldBuilder() : null;
+            } else {
+              appliedModifiersBuilder_.addAllMessages(other.appliedModifiers_);
+            }
+          }
+        }
+        if (mixinRecoverInfosBuilder_ == null) {
+          if (!other.mixinRecoverInfos_.isEmpty()) {
+            if (mixinRecoverInfos_.isEmpty()) {
+              mixinRecoverInfos_ = other.mixinRecoverInfos_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+            } else {
+              ensureMixinRecoverInfosIsMutable();
+              mixinRecoverInfos_.addAll(other.mixinRecoverInfos_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.mixinRecoverInfos_.isEmpty()) {
+            if (mixinRecoverInfosBuilder_.isEmpty()) {
+              mixinRecoverInfosBuilder_.dispose();
+              mixinRecoverInfosBuilder_ = null;
+              mixinRecoverInfos_ = other.mixinRecoverInfos_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+              mixinRecoverInfosBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetMixinRecoverInfosFieldBuilder() : null;
+            } else {
+              mixinRecoverInfosBuilder_.addAllMessages(other.mixinRecoverInfos_);
+            }
+          }
+        }
+        if (sgvDynamicValueMapBuilder_ == null) {
+          if (!other.sgvDynamicValueMap_.isEmpty()) {
+            if (sgvDynamicValueMap_.isEmpty()) {
+              sgvDynamicValueMap_ = other.sgvDynamicValueMap_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+            } else {
+              ensureSgvDynamicValueMapIsMutable();
+              sgvDynamicValueMap_.addAll(other.sgvDynamicValueMap_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.sgvDynamicValueMap_.isEmpty()) {
+            if (sgvDynamicValueMapBuilder_.isEmpty()) {
+              sgvDynamicValueMapBuilder_.dispose();
+              sgvDynamicValueMapBuilder_ = null;
+              sgvDynamicValueMap_ = other.sgvDynamicValueMap_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+              sgvDynamicValueMapBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetSgvDynamicValueMapFieldBuilder() : null;
+            } else {
+              sgvDynamicValueMapBuilder_.addAllMessages(other.sgvDynamicValueMap_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -999,7 +999,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 isInited_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -1084,238 +1084,36 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> appliedModifiers_ =
-        java.util.Collections.emptyList();
-      private void ensureAppliedModifiersIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          appliedModifiers_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier>(appliedModifiers_);
-          bitField0_ |= 0x00000001;
-         }
+      private boolean isInited_ ;
+      /**
+       * <code>bool is_inited = 1;</code>
+       * @return The isInited.
+       */
+      @java.lang.Override
+      public boolean getIsInited() {
+        return isInited_;
       }
+      /**
+       * <code>bool is_inited = 1;</code>
+       * @param value The isInited to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsInited(boolean value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> appliedModifiersBuilder_;
-
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> getAppliedModifiersList() {
-        if (appliedModifiersBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(appliedModifiers_);
-        } else {
-          return appliedModifiersBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public int getAppliedModifiersCount() {
-        if (appliedModifiersBuilder_ == null) {
-          return appliedModifiers_.size();
-        } else {
-          return appliedModifiersBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier getAppliedModifiers(int index) {
-        if (appliedModifiersBuilder_ == null) {
-          return appliedModifiers_.get(index);
-        } else {
-          return appliedModifiersBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public Builder setAppliedModifiers(
-          int index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier value) {
-        if (appliedModifiersBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAppliedModifiersIsMutable();
-          appliedModifiers_.set(index, value);
-          onChanged();
-        } else {
-          appliedModifiersBuilder_.setMessage(index, value);
-        }
+        isInited_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       * <code>bool is_inited = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setAppliedModifiers(
-          int index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder builderForValue) {
-        if (appliedModifiersBuilder_ == null) {
-          ensureAppliedModifiersIsMutable();
-          appliedModifiers_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          appliedModifiersBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder clearIsInited() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isInited_ = false;
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public Builder addAppliedModifiers(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier value) {
-        if (appliedModifiersBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAppliedModifiersIsMutable();
-          appliedModifiers_.add(value);
-          onChanged();
-        } else {
-          appliedModifiersBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public Builder addAppliedModifiers(
-          int index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier value) {
-        if (appliedModifiersBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAppliedModifiersIsMutable();
-          appliedModifiers_.add(index, value);
-          onChanged();
-        } else {
-          appliedModifiersBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public Builder addAppliedModifiers(
-          emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder builderForValue) {
-        if (appliedModifiersBuilder_ == null) {
-          ensureAppliedModifiersIsMutable();
-          appliedModifiers_.add(builderForValue.build());
-          onChanged();
-        } else {
-          appliedModifiersBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public Builder addAppliedModifiers(
-          int index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder builderForValue) {
-        if (appliedModifiersBuilder_ == null) {
-          ensureAppliedModifiersIsMutable();
-          appliedModifiers_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          appliedModifiersBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public Builder addAllAppliedModifiers(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> values) {
-        if (appliedModifiersBuilder_ == null) {
-          ensureAppliedModifiersIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, appliedModifiers_);
-          onChanged();
-        } else {
-          appliedModifiersBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public Builder clearAppliedModifiers() {
-        if (appliedModifiersBuilder_ == null) {
-          appliedModifiers_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          appliedModifiersBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public Builder removeAppliedModifiers(int index) {
-        if (appliedModifiersBuilder_ == null) {
-          ensureAppliedModifiersIsMutable();
-          appliedModifiers_.remove(index);
-          onChanged();
-        } else {
-          appliedModifiersBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder getAppliedModifiersBuilder(
-          int index) {
-        return internalGetAppliedModifiersFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder getAppliedModifiersOrBuilder(
-          int index) {
-        if (appliedModifiersBuilder_ == null) {
-          return appliedModifiers_.get(index);  } else {
-          return appliedModifiersBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> 
-           getAppliedModifiersOrBuilderList() {
-        if (appliedModifiersBuilder_ != null) {
-          return appliedModifiersBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(appliedModifiers_);
-        }
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder addAppliedModifiersBuilder() {
-        return internalGetAppliedModifiersFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder addAppliedModifiersBuilder(
-          int index) {
-        return internalGetAppliedModifiersFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder> 
-           getAppliedModifiersBuilderList() {
-        return internalGetAppliedModifiersFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> 
-          internalGetAppliedModifiersFieldBuilder() {
-        if (appliedModifiersBuilder_ == null) {
-          appliedModifiersBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder>(
-                  appliedModifiers_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          appliedModifiers_ = null;
-        }
-        return appliedModifiersBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> dynamicValueMap_ =
@@ -1552,480 +1350,12 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         return dynamicValueMapBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> mixinRecoverInfos_ =
-        java.util.Collections.emptyList();
-      private void ensureMixinRecoverInfosIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          mixinRecoverInfos_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo>(mixinRecoverInfos_);
-          bitField0_ |= 0x00000004;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder> mixinRecoverInfosBuilder_;
-
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> getMixinRecoverInfosList() {
-        if (mixinRecoverInfosBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(mixinRecoverInfos_);
-        } else {
-          return mixinRecoverInfosBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public int getMixinRecoverInfosCount() {
-        if (mixinRecoverInfosBuilder_ == null) {
-          return mixinRecoverInfos_.size();
-        } else {
-          return mixinRecoverInfosBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo getMixinRecoverInfos(int index) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          return mixinRecoverInfos_.get(index);
-        } else {
-          return mixinRecoverInfosBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public Builder setMixinRecoverInfos(
-          int index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo value) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMixinRecoverInfosIsMutable();
-          mixinRecoverInfos_.set(index, value);
-          onChanged();
-        } else {
-          mixinRecoverInfosBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public Builder setMixinRecoverInfos(
-          int index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder builderForValue) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          ensureMixinRecoverInfosIsMutable();
-          mixinRecoverInfos_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          mixinRecoverInfosBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public Builder addMixinRecoverInfos(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo value) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMixinRecoverInfosIsMutable();
-          mixinRecoverInfos_.add(value);
-          onChanged();
-        } else {
-          mixinRecoverInfosBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public Builder addMixinRecoverInfos(
-          int index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo value) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMixinRecoverInfosIsMutable();
-          mixinRecoverInfos_.add(index, value);
-          onChanged();
-        } else {
-          mixinRecoverInfosBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public Builder addMixinRecoverInfos(
-          emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder builderForValue) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          ensureMixinRecoverInfosIsMutable();
-          mixinRecoverInfos_.add(builderForValue.build());
-          onChanged();
-        } else {
-          mixinRecoverInfosBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public Builder addMixinRecoverInfos(
-          int index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder builderForValue) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          ensureMixinRecoverInfosIsMutable();
-          mixinRecoverInfos_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          mixinRecoverInfosBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public Builder addAllMixinRecoverInfos(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> values) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          ensureMixinRecoverInfosIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, mixinRecoverInfos_);
-          onChanged();
-        } else {
-          mixinRecoverInfosBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public Builder clearMixinRecoverInfos() {
-        if (mixinRecoverInfosBuilder_ == null) {
-          mixinRecoverInfos_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-        } else {
-          mixinRecoverInfosBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public Builder removeMixinRecoverInfos(int index) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          ensureMixinRecoverInfosIsMutable();
-          mixinRecoverInfos_.remove(index);
-          onChanged();
-        } else {
-          mixinRecoverInfosBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder getMixinRecoverInfosBuilder(
-          int index) {
-        return internalGetMixinRecoverInfosFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder getMixinRecoverInfosOrBuilder(
-          int index) {
-        if (mixinRecoverInfosBuilder_ == null) {
-          return mixinRecoverInfos_.get(index);  } else {
-          return mixinRecoverInfosBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder> 
-           getMixinRecoverInfosOrBuilderList() {
-        if (mixinRecoverInfosBuilder_ != null) {
-          return mixinRecoverInfosBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(mixinRecoverInfos_);
-        }
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder addMixinRecoverInfosBuilder() {
-        return internalGetMixinRecoverInfosFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder addMixinRecoverInfosBuilder(
-          int index) {
-        return internalGetMixinRecoverInfosFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder> 
-           getMixinRecoverInfosBuilderList() {
-        return internalGetMixinRecoverInfosFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder> 
-          internalGetMixinRecoverInfosFieldBuilder() {
-        if (mixinRecoverInfosBuilder_ == null) {
-          mixinRecoverInfosBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder>(
-                  mixinRecoverInfos_,
-                  ((bitField0_ & 0x00000004) != 0),
-                  getParentForChildren(),
-                  isClean());
-          mixinRecoverInfos_ = null;
-        }
-        return mixinRecoverInfosBuilder_;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> sgvDynamicValueMap_ =
-        java.util.Collections.emptyList();
-      private void ensureSgvDynamicValueMapIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
-          sgvDynamicValueMap_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry>(sgvDynamicValueMap_);
-          bitField0_ |= 0x00000008;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> sgvDynamicValueMapBuilder_;
-
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> getSgvDynamicValueMapList() {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(sgvDynamicValueMap_);
-        } else {
-          return sgvDynamicValueMapBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public int getSgvDynamicValueMapCount() {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          return sgvDynamicValueMap_.size();
-        } else {
-          return sgvDynamicValueMapBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry getSgvDynamicValueMap(int index) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          return sgvDynamicValueMap_.get(index);
-        } else {
-          return sgvDynamicValueMapBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public Builder setSgvDynamicValueMap(
-          int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureSgvDynamicValueMapIsMutable();
-          sgvDynamicValueMap_.set(index, value);
-          onChanged();
-        } else {
-          sgvDynamicValueMapBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public Builder setSgvDynamicValueMap(
-          int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder builderForValue) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          ensureSgvDynamicValueMapIsMutable();
-          sgvDynamicValueMap_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          sgvDynamicValueMapBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public Builder addSgvDynamicValueMap(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureSgvDynamicValueMapIsMutable();
-          sgvDynamicValueMap_.add(value);
-          onChanged();
-        } else {
-          sgvDynamicValueMapBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public Builder addSgvDynamicValueMap(
-          int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureSgvDynamicValueMapIsMutable();
-          sgvDynamicValueMap_.add(index, value);
-          onChanged();
-        } else {
-          sgvDynamicValueMapBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public Builder addSgvDynamicValueMap(
-          emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder builderForValue) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          ensureSgvDynamicValueMapIsMutable();
-          sgvDynamicValueMap_.add(builderForValue.build());
-          onChanged();
-        } else {
-          sgvDynamicValueMapBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public Builder addSgvDynamicValueMap(
-          int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder builderForValue) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          ensureSgvDynamicValueMapIsMutable();
-          sgvDynamicValueMap_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          sgvDynamicValueMapBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public Builder addAllSgvDynamicValueMap(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          ensureSgvDynamicValueMapIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, sgvDynamicValueMap_);
-          onChanged();
-        } else {
-          sgvDynamicValueMapBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public Builder clearSgvDynamicValueMap() {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          sgvDynamicValueMap_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
-          onChanged();
-        } else {
-          sgvDynamicValueMapBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public Builder removeSgvDynamicValueMap(int index) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          ensureSgvDynamicValueMapIsMutable();
-          sgvDynamicValueMap_.remove(index);
-          onChanged();
-        } else {
-          sgvDynamicValueMapBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder getSgvDynamicValueMapBuilder(
-          int index) {
-        return internalGetSgvDynamicValueMapFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getSgvDynamicValueMapOrBuilder(
-          int index) {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          return sgvDynamicValueMap_.get(index);  } else {
-          return sgvDynamicValueMapBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> 
-           getSgvDynamicValueMapOrBuilderList() {
-        if (sgvDynamicValueMapBuilder_ != null) {
-          return sgvDynamicValueMapBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(sgvDynamicValueMap_);
-        }
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder addSgvDynamicValueMapBuilder() {
-        return internalGetSgvDynamicValueMapFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder addSgvDynamicValueMapBuilder(
-          int index) {
-        return internalGetSgvDynamicValueMapFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder> 
-           getSgvDynamicValueMapBuilderList() {
-        return internalGetSgvDynamicValueMapFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> 
-          internalGetSgvDynamicValueMapFieldBuilder() {
-        if (sgvDynamicValueMapBuilder_ == null) {
-          sgvDynamicValueMapBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder>(
-                  sgvDynamicValueMap_,
-                  ((bitField0_ & 0x00000008) != 0),
-                  getParentForChildren(),
-                  isClean());
-          sgvDynamicValueMap_ = null;
-        }
-        return sgvDynamicValueMapBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility> appliedAbilities_ =
         java.util.Collections.emptyList();
       private void ensureAppliedAbilitiesIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           appliedAbilities_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility>(appliedAbilities_);
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -2169,7 +1499,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       public Builder clearAppliedAbilities() {
         if (appliedAbilitiesBuilder_ == null) {
           appliedAbilities_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           appliedAbilitiesBuilder_.clear();
@@ -2246,7 +1576,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
           appliedAbilitiesBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility, emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility.Builder, emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbilityOrBuilder>(
                   appliedAbilities_,
-                  ((bitField0_ & 0x00000010) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           appliedAbilities_ = null;
@@ -2254,36 +1584,706 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
         return appliedAbilitiesBuilder_;
       }
 
-      private boolean isInited_ ;
-      /**
-       * <code>bool is_inited = 1;</code>
-       * @return The isInited.
-       */
-      @java.lang.Override
-      public boolean getIsInited() {
-        return isInited_;
+      private java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> appliedModifiers_ =
+        java.util.Collections.emptyList();
+      private void ensureAppliedModifiersIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          appliedModifiers_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier>(appliedModifiers_);
+          bitField0_ |= 0x00000008;
+         }
       }
-      /**
-       * <code>bool is_inited = 1;</code>
-       * @param value The isInited to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsInited(boolean value) {
 
-        isInited_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> appliedModifiersBuilder_;
+
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> getAppliedModifiersList() {
+        if (appliedModifiersBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(appliedModifiers_);
+        } else {
+          return appliedModifiersBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public int getAppliedModifiersCount() {
+        if (appliedModifiersBuilder_ == null) {
+          return appliedModifiers_.size();
+        } else {
+          return appliedModifiersBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier getAppliedModifiers(int index) {
+        if (appliedModifiersBuilder_ == null) {
+          return appliedModifiers_.get(index);
+        } else {
+          return appliedModifiersBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public Builder setAppliedModifiers(
+          int index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier value) {
+        if (appliedModifiersBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAppliedModifiersIsMutable();
+          appliedModifiers_.set(index, value);
+          onChanged();
+        } else {
+          appliedModifiersBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>bool is_inited = 1;</code>
-       * @return This builder for chaining.
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
        */
-      public Builder clearIsInited() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        isInited_ = false;
-        onChanged();
+      public Builder setAppliedModifiers(
+          int index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder builderForValue) {
+        if (appliedModifiersBuilder_ == null) {
+          ensureAppliedModifiersIsMutable();
+          appliedModifiers_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          appliedModifiersBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public Builder addAppliedModifiers(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier value) {
+        if (appliedModifiersBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAppliedModifiersIsMutable();
+          appliedModifiers_.add(value);
+          onChanged();
+        } else {
+          appliedModifiersBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public Builder addAppliedModifiers(
+          int index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier value) {
+        if (appliedModifiersBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAppliedModifiersIsMutable();
+          appliedModifiers_.add(index, value);
+          onChanged();
+        } else {
+          appliedModifiersBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public Builder addAppliedModifiers(
+          emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder builderForValue) {
+        if (appliedModifiersBuilder_ == null) {
+          ensureAppliedModifiersIsMutable();
+          appliedModifiers_.add(builderForValue.build());
+          onChanged();
+        } else {
+          appliedModifiersBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public Builder addAppliedModifiers(
+          int index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder builderForValue) {
+        if (appliedModifiersBuilder_ == null) {
+          ensureAppliedModifiersIsMutable();
+          appliedModifiers_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          appliedModifiersBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public Builder addAllAppliedModifiers(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier> values) {
+        if (appliedModifiersBuilder_ == null) {
+          ensureAppliedModifiersIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, appliedModifiers_);
+          onChanged();
+        } else {
+          appliedModifiersBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public Builder clearAppliedModifiers() {
+        if (appliedModifiersBuilder_ == null) {
+          appliedModifiers_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          appliedModifiersBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public Builder removeAppliedModifiers(int index) {
+        if (appliedModifiersBuilder_ == null) {
+          ensureAppliedModifiersIsMutable();
+          appliedModifiers_.remove(index);
+          onChanged();
+        } else {
+          appliedModifiersBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder getAppliedModifiersBuilder(
+          int index) {
+        return internalGetAppliedModifiersFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder getAppliedModifiersOrBuilder(
+          int index) {
+        if (appliedModifiersBuilder_ == null) {
+          return appliedModifiers_.get(index);  } else {
+          return appliedModifiersBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> 
+           getAppliedModifiersOrBuilderList() {
+        if (appliedModifiersBuilder_ != null) {
+          return appliedModifiersBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(appliedModifiers_);
+        }
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder addAppliedModifiersBuilder() {
+        return internalGetAppliedModifiersFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder addAppliedModifiersBuilder(
+          int index) {
+        return internalGetAppliedModifiersFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .AbilityAppliedModifier applied_modifiers = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder> 
+           getAppliedModifiersBuilderList() {
+        return internalGetAppliedModifiersFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder> 
+          internalGetAppliedModifiersFieldBuilder() {
+        if (appliedModifiersBuilder_ == null) {
+          appliedModifiersBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.Builder, emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifierOrBuilder>(
+                  appliedModifiers_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          appliedModifiers_ = null;
+        }
+        return appliedModifiersBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> mixinRecoverInfos_ =
+        java.util.Collections.emptyList();
+      private void ensureMixinRecoverInfosIsMutable() {
+        if (!((bitField0_ & 0x00000010) != 0)) {
+          mixinRecoverInfos_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo>(mixinRecoverInfos_);
+          bitField0_ |= 0x00000010;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder> mixinRecoverInfosBuilder_;
+
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> getMixinRecoverInfosList() {
+        if (mixinRecoverInfosBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(mixinRecoverInfos_);
+        } else {
+          return mixinRecoverInfosBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public int getMixinRecoverInfosCount() {
+        if (mixinRecoverInfosBuilder_ == null) {
+          return mixinRecoverInfos_.size();
+        } else {
+          return mixinRecoverInfosBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo getMixinRecoverInfos(int index) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          return mixinRecoverInfos_.get(index);
+        } else {
+          return mixinRecoverInfosBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public Builder setMixinRecoverInfos(
+          int index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo value) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMixinRecoverInfosIsMutable();
+          mixinRecoverInfos_.set(index, value);
+          onChanged();
+        } else {
+          mixinRecoverInfosBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public Builder setMixinRecoverInfos(
+          int index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder builderForValue) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          ensureMixinRecoverInfosIsMutable();
+          mixinRecoverInfos_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          mixinRecoverInfosBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public Builder addMixinRecoverInfos(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo value) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMixinRecoverInfosIsMutable();
+          mixinRecoverInfos_.add(value);
+          onChanged();
+        } else {
+          mixinRecoverInfosBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public Builder addMixinRecoverInfos(
+          int index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo value) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMixinRecoverInfosIsMutable();
+          mixinRecoverInfos_.add(index, value);
+          onChanged();
+        } else {
+          mixinRecoverInfosBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public Builder addMixinRecoverInfos(
+          emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder builderForValue) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          ensureMixinRecoverInfosIsMutable();
+          mixinRecoverInfos_.add(builderForValue.build());
+          onChanged();
+        } else {
+          mixinRecoverInfosBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public Builder addMixinRecoverInfos(
+          int index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder builderForValue) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          ensureMixinRecoverInfosIsMutable();
+          mixinRecoverInfos_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          mixinRecoverInfosBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public Builder addAllMixinRecoverInfos(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo> values) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          ensureMixinRecoverInfosIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, mixinRecoverInfos_);
+          onChanged();
+        } else {
+          mixinRecoverInfosBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public Builder clearMixinRecoverInfos() {
+        if (mixinRecoverInfosBuilder_ == null) {
+          mixinRecoverInfos_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000010);
+          onChanged();
+        } else {
+          mixinRecoverInfosBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public Builder removeMixinRecoverInfos(int index) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          ensureMixinRecoverInfosIsMutable();
+          mixinRecoverInfos_.remove(index);
+          onChanged();
+        } else {
+          mixinRecoverInfosBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder getMixinRecoverInfosBuilder(
+          int index) {
+        return internalGetMixinRecoverInfosFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder getMixinRecoverInfosOrBuilder(
+          int index) {
+        if (mixinRecoverInfosBuilder_ == null) {
+          return mixinRecoverInfos_.get(index);  } else {
+          return mixinRecoverInfosBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder> 
+           getMixinRecoverInfosOrBuilderList() {
+        if (mixinRecoverInfosBuilder_ != null) {
+          return mixinRecoverInfosBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(mixinRecoverInfos_);
+        }
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder addMixinRecoverInfosBuilder() {
+        return internalGetMixinRecoverInfosFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder addMixinRecoverInfosBuilder(
+          int index) {
+        return internalGetMixinRecoverInfosFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .AbilityMixinRecoverInfo mixin_recover_infos = 5;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder> 
+           getMixinRecoverInfosBuilderList() {
+        return internalGetMixinRecoverInfosFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder> 
+          internalGetMixinRecoverInfosFieldBuilder() {
+        if (mixinRecoverInfosBuilder_ == null) {
+          mixinRecoverInfosBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.Builder, emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfoOrBuilder>(
+                  mixinRecoverInfos_,
+                  ((bitField0_ & 0x00000010) != 0),
+                  getParentForChildren(),
+                  isClean());
+          mixinRecoverInfos_ = null;
+        }
+        return mixinRecoverInfosBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> sgvDynamicValueMap_ =
+        java.util.Collections.emptyList();
+      private void ensureSgvDynamicValueMapIsMutable() {
+        if (!((bitField0_ & 0x00000020) != 0)) {
+          sgvDynamicValueMap_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry>(sgvDynamicValueMap_);
+          bitField0_ |= 0x00000020;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> sgvDynamicValueMapBuilder_;
+
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> getSgvDynamicValueMapList() {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(sgvDynamicValueMap_);
+        } else {
+          return sgvDynamicValueMapBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public int getSgvDynamicValueMapCount() {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          return sgvDynamicValueMap_.size();
+        } else {
+          return sgvDynamicValueMapBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry getSgvDynamicValueMap(int index) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          return sgvDynamicValueMap_.get(index);
+        } else {
+          return sgvDynamicValueMapBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public Builder setSgvDynamicValueMap(
+          int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureSgvDynamicValueMapIsMutable();
+          sgvDynamicValueMap_.set(index, value);
+          onChanged();
+        } else {
+          sgvDynamicValueMapBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public Builder setSgvDynamicValueMap(
+          int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder builderForValue) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          ensureSgvDynamicValueMapIsMutable();
+          sgvDynamicValueMap_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          sgvDynamicValueMapBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public Builder addSgvDynamicValueMap(emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureSgvDynamicValueMapIsMutable();
+          sgvDynamicValueMap_.add(value);
+          onChanged();
+        } else {
+          sgvDynamicValueMapBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public Builder addSgvDynamicValueMap(
+          int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry value) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureSgvDynamicValueMapIsMutable();
+          sgvDynamicValueMap_.add(index, value);
+          onChanged();
+        } else {
+          sgvDynamicValueMapBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public Builder addSgvDynamicValueMap(
+          emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder builderForValue) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          ensureSgvDynamicValueMapIsMutable();
+          sgvDynamicValueMap_.add(builderForValue.build());
+          onChanged();
+        } else {
+          sgvDynamicValueMapBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public Builder addSgvDynamicValueMap(
+          int index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder builderForValue) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          ensureSgvDynamicValueMapIsMutable();
+          sgvDynamicValueMap_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          sgvDynamicValueMapBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public Builder addAllSgvDynamicValueMap(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> values) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          ensureSgvDynamicValueMapIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, sgvDynamicValueMap_);
+          onChanged();
+        } else {
+          sgvDynamicValueMapBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public Builder clearSgvDynamicValueMap() {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          sgvDynamicValueMap_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000020);
+          onChanged();
+        } else {
+          sgvDynamicValueMapBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public Builder removeSgvDynamicValueMap(int index) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          ensureSgvDynamicValueMapIsMutable();
+          sgvDynamicValueMap_.remove(index);
+          onChanged();
+        } else {
+          sgvDynamicValueMapBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder getSgvDynamicValueMapBuilder(
+          int index) {
+        return internalGetSgvDynamicValueMapFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getSgvDynamicValueMapOrBuilder(
+          int index) {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          return sgvDynamicValueMap_.get(index);  } else {
+          return sgvDynamicValueMapBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> 
+           getSgvDynamicValueMapOrBuilderList() {
+        if (sgvDynamicValueMapBuilder_ != null) {
+          return sgvDynamicValueMapBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(sgvDynamicValueMap_);
+        }
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder addSgvDynamicValueMapBuilder() {
+        return internalGetSgvDynamicValueMapFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder addSgvDynamicValueMapBuilder(
+          int index) {
+        return internalGetSgvDynamicValueMapFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .AbilityScalarValueEntry sgv_dynamic_value_map = 6;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder> 
+           getSgvDynamicValueMapBuilderList() {
+        return internalGetSgvDynamicValueMapFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder> 
+          internalGetSgvDynamicValueMapFieldBuilder() {
+        if (sgvDynamicValueMapBuilder_ == null) {
+          sgvDynamicValueMapBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder>(
+                  sgvDynamicValueMap_,
+                  ((bitField0_ & 0x00000020) != 0),
+                  getParentForChildren(),
+                  isClean());
+          sgvDynamicValueMap_ = null;
+        }
+        return sgvDynamicValueMapBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:AbilitySyncStateInfo)
@@ -2355,14 +2355,14 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
       "liedAbility.proto\032\034AbilityAppliedModifie" +
       "r.proto\032\035AbilityMixinRecoverInfo.proto\032\035" +
       "AbilityScalarValueEntry.proto\"\265\002\n\024Abilit" +
-      "ySyncStateInfo\0222\n\021applied_modifiers\030\004 \003(" +
-      "\0132\027.AbilityAppliedModifier\0223\n\021dynamic_va" +
-      "lue_map\030\002 \003(\0132\030.AbilityScalarValueEntry\022" +
-      "5\n\023mixin_recover_infos\030\005 \003(\0132\030.AbilityMi" +
-      "xinRecoverInfo\0227\n\025sgv_dynamic_value_map\030" +
-      "\006 \003(\0132\030.AbilityScalarValueEntry\0221\n\021appli" +
-      "ed_abilities\030\003 \003(\0132\026.AbilityAppliedAbili" +
-      "ty\022\021\n\tis_inited\030\001 \001(\010B\033\n\031emu.grasscutter" +
+      "ySyncStateInfo\022\021\n\tis_inited\030\001 \001(\010\0223\n\021dyn" +
+      "amic_value_map\030\002 \003(\0132\030.AbilityScalarValu" +
+      "eEntry\0221\n\021applied_abilities\030\003 \003(\0132\026.Abil" +
+      "ityAppliedAbility\0222\n\021applied_modifiers\030\004" +
+      " \003(\0132\027.AbilityAppliedModifier\0225\n\023mixin_r" +
+      "ecover_infos\030\005 \003(\0132\030.AbilityMixinRecover" +
+      "Info\0227\n\025sgv_dynamic_value_map\030\006 \003(\0132\030.Ab" +
+      "ilityScalarValueEntryB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -2378,7 +2378,7 @@ public final class AbilitySyncStateInfoOuterClass extends com.google.protobuf.Ge
     internal_static_AbilitySyncStateInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AbilitySyncStateInfo_descriptor,
-        new java.lang.String[] { "AppliedModifiers", "DynamicValueMap", "MixinRecoverInfos", "SgvDynamicValueMap", "AppliedAbilities", "IsInited", });
+        new java.lang.String[] { "IsInited", "DynamicValueMap", "AppliedAbilities", "AppliedModifiers", "MixinRecoverInfos", "SgvDynamicValueMap", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.getDescriptor();

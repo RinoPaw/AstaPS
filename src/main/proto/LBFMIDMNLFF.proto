@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ProfilePicture.proto";
+
+message LBFMIDMNLFF {
+  string nickname = 2;
+  ProfilePicture profile_picture = 3;
+  uint32 like_num = 6;
+  uint32 uid = 8;
+  fixed64 guid = 11;
+}

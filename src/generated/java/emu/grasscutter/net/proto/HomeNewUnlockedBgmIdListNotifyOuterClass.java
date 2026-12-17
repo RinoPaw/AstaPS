@@ -31,23 +31,27 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @return A list containing the newUnlockedBgmIdList.
      */
     java.util.List<java.lang.Integer> getNewUnlockedBgmIdListList();
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @return The count of newUnlockedBgmIdList.
      */
     int getNewUnlockedBgmIdListCount();
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The newUnlockedBgmIdList at the given index.
      */
     int getNewUnlockedBgmIdList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 26825
+   * </pre>
+   *
    * Protobuf type {@code HomeNewUnlockedBgmIdListNotify}
    */
   public static final class HomeNewUnlockedBgmIdListNotify extends
@@ -90,12 +94,12 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
               emu.grasscutter.net.proto.HomeNewUnlockedBgmIdListNotifyOuterClass.HomeNewUnlockedBgmIdListNotify.class, emu.grasscutter.net.proto.HomeNewUnlockedBgmIdListNotifyOuterClass.HomeNewUnlockedBgmIdListNotify.Builder.class);
     }
 
-    public static final int NEW_UNLOCKED_BGM_ID_LIST_FIELD_NUMBER = 4;
+    public static final int NEW_UNLOCKED_BGM_ID_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList newUnlockedBgmIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @return A list containing the newUnlockedBgmIdList.
      */
     @java.lang.Override
@@ -104,14 +108,14 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
       return newUnlockedBgmIdList_;
     }
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @return The count of newUnlockedBgmIdList.
      */
     public int getNewUnlockedBgmIdListCount() {
       return newUnlockedBgmIdList_.size();
     }
     /**
-     * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+     * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The newUnlockedBgmIdList at the given index.
      */
@@ -136,7 +140,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
                         throws java.io.IOException {
       getSerializedSize();
       if (getNewUnlockedBgmIdListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(newUnlockedBgmIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < newUnlockedBgmIdList_.size(); i++) {
@@ -299,6 +303,10 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26825
+     * </pre>
+     *
      * Protobuf type {@code HomeNewUnlockedBgmIdListNotify}
      */
     public static final class Builder extends
@@ -419,13 +427,13 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 72: {
                 int v = input.readUInt32();
                 ensureNewUnlockedBgmIdListIsMutable();
                 newUnlockedBgmIdList_.addInt(v);
                 break;
-              } // case 32
-              case 34: {
+              } // case 72
+              case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureNewUnlockedBgmIdListIsMutable();
@@ -434,7 +442,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
                 }
                 input.popLimit(limit);
                 break;
-              } // case 34
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +468,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @return A list containing the newUnlockedBgmIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +477,14 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
         return newUnlockedBgmIdList_;
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @return The count of newUnlockedBgmIdList.
        */
       public int getNewUnlockedBgmIdListCount() {
         return newUnlockedBgmIdList_.size();
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @param index The index of the element to return.
        * @return The newUnlockedBgmIdList at the given index.
        */
@@ -484,7 +492,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
         return newUnlockedBgmIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The newUnlockedBgmIdList to set.
        * @return This builder for chaining.
@@ -499,7 +507,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @param value The newUnlockedBgmIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +520,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @param values The newUnlockedBgmIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated uint32 new_unlocked_bgm_id_list = 4;</code>
+       * <code>repeated uint32 new_unlocked_bgm_id_list = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearNewUnlockedBgmIdList() {
@@ -603,7 +611,7 @@ public final class HomeNewUnlockedBgmIdListNotifyOuterClass extends com.google.p
     java.lang.String[] descriptorData = {
       "\n$HomeNewUnlockedBgmIdListNotify.proto\"B" +
       "\n\036HomeNewUnlockedBgmIdListNotify\022 \n\030new_" +
-      "unlocked_bgm_id_list\030\004 \003(\rB\033\n\031emu.grassc" +
+      "unlocked_bgm_id_list\030\t \003(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

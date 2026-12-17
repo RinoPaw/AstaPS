@@ -31,40 +31,40 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 2;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>uint32 MMKMPGFBOIL = 20000;</code>
-     * @return The mMKMPGFBOIL.
-     */
-    int getMMKMPGFBOIL();
-
-    /**
-     * <code>bool is_new_record = 6;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
-
-    /**
-     * <code>uint32 GMCOKCLLBCL = 20001;</code>
-     * @return The gMCOKCLLBCL.
-     */
-    int getGMCOKCLLBCL();
-
-    /**
      * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 NGJGHEBLBHN = 20002;</code>
-     * @return The nGJGHEBLBHN.
+     * <code>uint32 score = 2;</code>
+     * @return The score.
      */
-    int getNGJGHEBLBHN();
+    int getScore();
+
+    /**
+     * <code>uint32 AJKHFMALIHA = 3;</code>
+     * @return The aJKHFMALIHA.
+     */
+    int getAJKHFMALIHA();
+
+    /**
+     * <code>uint32 JIGOAFACDDO = 4;</code>
+     * @return The jIGOAFACDDO.
+     */
+    int getJIGOAFACDDO();
+
+    /**
+     * <code>uint32 OAPDEIEIIKF = 5;</code>
+     * @return The oAPDEIEIIKF.
+     */
+    int getOAPDEIEIIKF();
+
+    /**
+     * <code>bool is_new_record = 6;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
   }
   /**
    * Protobuf type {@code _BulletHellSettleInfo}
@@ -108,50 +108,6 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.BulletHellSettleInfo._BulletHellSettleInfo.class, emu.grasscutter.net.proto.BulletHellSettleInfo._BulletHellSettleInfo.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 2;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 2;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int MMKMPGFBOIL_FIELD_NUMBER = 20000;
-    private int mMKMPGFBOIL_ = 0;
-    /**
-     * <code>uint32 MMKMPGFBOIL = 20000;</code>
-     * @return The mMKMPGFBOIL.
-     */
-    @java.lang.Override
-    public int getMMKMPGFBOIL() {
-      return mMKMPGFBOIL_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 6;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 6;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
-    }
-
-    public static final int GMCOKCLLBCL_FIELD_NUMBER = 20001;
-    private int gMCOKCLLBCL_ = 0;
-    /**
-     * <code>uint32 GMCOKCLLBCL = 20001;</code>
-     * @return The gMCOKCLLBCL.
-     */
-    @java.lang.Override
-    public int getGMCOKCLLBCL() {
-      return gMCOKCLLBCL_;
-    }
-
     public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_ = 0;
     /**
@@ -163,15 +119,59 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       return levelId_;
     }
 
-    public static final int NGJGHEBLBHN_FIELD_NUMBER = 20002;
-    private int nGJGHEBLBHN_ = 0;
+    public static final int SCORE_FIELD_NUMBER = 2;
+    private int score_ = 0;
     /**
-     * <code>uint32 NGJGHEBLBHN = 20002;</code>
-     * @return The nGJGHEBLBHN.
+     * <code>uint32 score = 2;</code>
+     * @return The score.
      */
     @java.lang.Override
-    public int getNGJGHEBLBHN() {
-      return nGJGHEBLBHN_;
+    public int getScore() {
+      return score_;
+    }
+
+    public static final int AJKHFMALIHA_FIELD_NUMBER = 3;
+    private int aJKHFMALIHA_ = 0;
+    /**
+     * <code>uint32 AJKHFMALIHA = 3;</code>
+     * @return The aJKHFMALIHA.
+     */
+    @java.lang.Override
+    public int getAJKHFMALIHA() {
+      return aJKHFMALIHA_;
+    }
+
+    public static final int JIGOAFACDDO_FIELD_NUMBER = 4;
+    private int jIGOAFACDDO_ = 0;
+    /**
+     * <code>uint32 JIGOAFACDDO = 4;</code>
+     * @return The jIGOAFACDDO.
+     */
+    @java.lang.Override
+    public int getJIGOAFACDDO() {
+      return jIGOAFACDDO_;
+    }
+
+    public static final int OAPDEIEIIKF_FIELD_NUMBER = 5;
+    private int oAPDEIEIIKF_ = 0;
+    /**
+     * <code>uint32 OAPDEIEIIKF = 5;</code>
+     * @return The oAPDEIEIIKF.
+     */
+    @java.lang.Override
+    public int getOAPDEIEIIKF() {
+      return oAPDEIEIIKF_;
+    }
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 6;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 6;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -194,17 +194,17 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       if (score_ != 0) {
         output.writeUInt32(2, score_);
       }
+      if (aJKHFMALIHA_ != 0) {
+        output.writeUInt32(3, aJKHFMALIHA_);
+      }
+      if (jIGOAFACDDO_ != 0) {
+        output.writeUInt32(4, jIGOAFACDDO_);
+      }
+      if (oAPDEIEIIKF_ != 0) {
+        output.writeUInt32(5, oAPDEIEIIKF_);
+      }
       if (isNewRecord_ != false) {
         output.writeBool(6, isNewRecord_);
-      }
-      if (mMKMPGFBOIL_ != 0) {
-        output.writeUInt32(20000, mMKMPGFBOIL_);
-      }
-      if (gMCOKCLLBCL_ != 0) {
-        output.writeUInt32(20001, gMCOKCLLBCL_);
-      }
-      if (nGJGHEBLBHN_ != 0) {
-        output.writeUInt32(20002, nGJGHEBLBHN_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -218,21 +218,21 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, score_);
       }
+      if (aJKHFMALIHA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, aJKHFMALIHA_);
+      }
+      if (jIGOAFACDDO_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, jIGOAFACDDO_);
+      }
+      if (oAPDEIEIIKF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, oAPDEIEIIKF_);
+      }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(6, isNewRecord_);
-      }
-      if (mMKMPGFBOIL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, mMKMPGFBOIL_);
-      }
-      if (gMCOKCLLBCL_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, gMCOKCLLBCL_);
-      }
-      if (nGJGHEBLBHN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, nGJGHEBLBHN_);
       }
       return size;
     }
@@ -258,18 +258,18 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.BulletHellSettleInfo._BulletHellSettleInfo other = (emu.grasscutter.net.proto.BulletHellSettleInfo._BulletHellSettleInfo) obj;
 
-      if (getScore()
-          != other.getScore()) return false;
-      if (getMMKMPGFBOIL()
-          != other.getMMKMPGFBOIL()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
-      if (getGMCOKCLLBCL()
-          != other.getGMCOKCLLBCL()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getNGJGHEBLBHN()
-          != other.getNGJGHEBLBHN()) return false;
+      if (getScore()
+          != other.getScore()) return false;
+      if (getAJKHFMALIHA()
+          != other.getAJKHFMALIHA()) return false;
+      if (getJIGOAFACDDO()
+          != other.getJIGOAFACDDO()) return false;
+      if (getOAPDEIEIIKF()
+          != other.getOAPDEIEIIKF()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,19 +281,19 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getScore();
-      hash = (37 * hash) + MMKMPGFBOIL_FIELD_NUMBER;
-      hash = (53 * hash) + getMMKMPGFBOIL();
+      hash = (37 * hash) + AJKHFMALIHA_FIELD_NUMBER;
+      hash = (53 * hash) + getAJKHFMALIHA();
+      hash = (37 * hash) + JIGOAFACDDO_FIELD_NUMBER;
+      hash = (53 * hash) + getJIGOAFACDDO();
+      hash = (37 * hash) + OAPDEIEIIKF_FIELD_NUMBER;
+      hash = (53 * hash) + getOAPDEIEIIKF();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + GMCOKCLLBCL_FIELD_NUMBER;
-      hash = (53 * hash) + getGMCOKCLLBCL();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + NGJGHEBLBHN_FIELD_NUMBER;
-      hash = (53 * hash) + getNGJGHEBLBHN();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -425,12 +425,12 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        score_ = 0;
-        mMKMPGFBOIL_ = 0;
-        isNewRecord_ = false;
-        gMCOKCLLBCL_ = 0;
         levelId_ = 0;
-        nGJGHEBLBHN_ = 0;
+        score_ = 0;
+        aJKHFMALIHA_ = 0;
+        jIGOAFACDDO_ = 0;
+        oAPDEIEIIKF_ = 0;
+        isNewRecord_ = false;
         return this;
       }
 
@@ -465,22 +465,22 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.BulletHellSettleInfo._BulletHellSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.score_ = score_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mMKMPGFBOIL_ = mMKMPGFBOIL_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.gMCOKCLLBCL_ = gMCOKCLLBCL_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.levelId_ = levelId_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.score_ = score_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.aJKHFMALIHA_ = aJKHFMALIHA_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.jIGOAFACDDO_ = jIGOAFACDDO_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.oAPDEIEIIKF_ = oAPDEIEIIKF_;
+        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.nGJGHEBLBHN_ = nGJGHEBLBHN_;
+          result.isNewRecord_ = isNewRecord_;
         }
       }
 
@@ -496,23 +496,23 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BulletHellSettleInfo._BulletHellSettleInfo other) {
         if (other == emu.grasscutter.net.proto.BulletHellSettleInfo._BulletHellSettleInfo.getDefaultInstance()) return this;
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
-        }
-        if (other.getMMKMPGFBOIL() != 0) {
-          setMMKMPGFBOIL(other.getMMKMPGFBOIL());
-        }
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
-        }
-        if (other.getGMCOKCLLBCL() != 0) {
-          setGMCOKCLLBCL(other.getGMCOKCLLBCL());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (other.getNGJGHEBLBHN() != 0) {
-          setNGJGHEBLBHN(other.getNGJGHEBLBHN());
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
+        }
+        if (other.getAJKHFMALIHA() != 0) {
+          setAJKHFMALIHA(other.getAJKHFMALIHA());
+        }
+        if (other.getJIGOAFACDDO() != 0) {
+          setJIGOAFACDDO(other.getJIGOAFACDDO());
+        }
+        if (other.getOAPDEIEIIKF() != 0) {
+          setOAPDEIEIIKF(other.getOAPDEIEIIKF());
+        }
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -540,34 +540,34 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 score_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 48: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 48
-              case 160000: {
-                mMKMPGFBOIL_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
-              case 160008: {
-                gMCOKCLLBCL_ = input.readUInt32();
+              } // case 16
+              case 24: {
+                aJKHFMALIHA_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                jIGOAFACDDO_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160008
-              case 160016: {
-                nGJGHEBLBHN_ = input.readUInt32();
+              } // case 32
+              case 40: {
+                oAPDEIEIIKF_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160016
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -584,6 +584,38 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       private int bitField0_;
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
 
       private int score_ ;
       /**
@@ -602,7 +634,7 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       public Builder setScore(int value) {
 
         score_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -611,40 +643,104 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         score_ = 0;
         onChanged();
         return this;
       }
 
-      private int mMKMPGFBOIL_ ;
+      private int aJKHFMALIHA_ ;
       /**
-       * <code>uint32 MMKMPGFBOIL = 20000;</code>
-       * @return The mMKMPGFBOIL.
+       * <code>uint32 AJKHFMALIHA = 3;</code>
+       * @return The aJKHFMALIHA.
        */
       @java.lang.Override
-      public int getMMKMPGFBOIL() {
-        return mMKMPGFBOIL_;
+      public int getAJKHFMALIHA() {
+        return aJKHFMALIHA_;
       }
       /**
-       * <code>uint32 MMKMPGFBOIL = 20000;</code>
-       * @param value The mMKMPGFBOIL to set.
+       * <code>uint32 AJKHFMALIHA = 3;</code>
+       * @param value The aJKHFMALIHA to set.
        * @return This builder for chaining.
        */
-      public Builder setMMKMPGFBOIL(int value) {
+      public Builder setAJKHFMALIHA(int value) {
 
-        mMKMPGFBOIL_ = value;
-        bitField0_ |= 0x00000002;
+        aJKHFMALIHA_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MMKMPGFBOIL = 20000;</code>
+       * <code>uint32 AJKHFMALIHA = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMMKMPGFBOIL() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        mMKMPGFBOIL_ = 0;
+      public Builder clearAJKHFMALIHA() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        aJKHFMALIHA_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int jIGOAFACDDO_ ;
+      /**
+       * <code>uint32 JIGOAFACDDO = 4;</code>
+       * @return The jIGOAFACDDO.
+       */
+      @java.lang.Override
+      public int getJIGOAFACDDO() {
+        return jIGOAFACDDO_;
+      }
+      /**
+       * <code>uint32 JIGOAFACDDO = 4;</code>
+       * @param value The jIGOAFACDDO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJIGOAFACDDO(int value) {
+
+        jIGOAFACDDO_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JIGOAFACDDO = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJIGOAFACDDO() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        jIGOAFACDDO_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int oAPDEIEIIKF_ ;
+      /**
+       * <code>uint32 OAPDEIEIIKF = 5;</code>
+       * @return The oAPDEIEIIKF.
+       */
+      @java.lang.Override
+      public int getOAPDEIEIIKF() {
+        return oAPDEIEIIKF_;
+      }
+      /**
+       * <code>uint32 OAPDEIEIIKF = 5;</code>
+       * @param value The oAPDEIEIIKF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOAPDEIEIIKF(int value) {
+
+        oAPDEIEIIKF_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 OAPDEIEIIKF = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOAPDEIEIIKF() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        oAPDEIEIIKF_ = 0;
         onChanged();
         return this;
       }
@@ -666,7 +762,7 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -675,104 +771,8 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int gMCOKCLLBCL_ ;
-      /**
-       * <code>uint32 GMCOKCLLBCL = 20001;</code>
-       * @return The gMCOKCLLBCL.
-       */
-      @java.lang.Override
-      public int getGMCOKCLLBCL() {
-        return gMCOKCLLBCL_;
-      }
-      /**
-       * <code>uint32 GMCOKCLLBCL = 20001;</code>
-       * @param value The gMCOKCLLBCL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGMCOKCLLBCL(int value) {
-
-        gMCOKCLLBCL_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 GMCOKCLLBCL = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGMCOKCLLBCL() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        gMCOKCLLBCL_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int nGJGHEBLBHN_ ;
-      /**
-       * <code>uint32 NGJGHEBLBHN = 20002;</code>
-       * @return The nGJGHEBLBHN.
-       */
-      @java.lang.Override
-      public int getNGJGHEBLBHN() {
-        return nGJGHEBLBHN_;
-      }
-      /**
-       * <code>uint32 NGJGHEBLBHN = 20002;</code>
-       * @param value The nGJGHEBLBHN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNGJGHEBLBHN(int value) {
-
-        nGJGHEBLBHN_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NGJGHEBLBHN = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNGJGHEBLBHN() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        nGJGHEBLBHN_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -842,12 +842,12 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_BulletHellSettleInfo.proto\"\224\001\n\025_Bulle" +
-      "tHellSettleInfo\022\r\n\005score\030\002 \001(\r\022\025\n\013MMKMPG" +
-      "FBOIL\030\240\234\001 \001(\r\022\025\n\ris_new_record\030\006 \001(\010\022\025\n\013" +
-      "GMCOKCLLBCL\030\241\234\001 \001(\r\022\020\n\010level_id\030\001 \001(\r\022\025\n" +
-      "\013NGJGHEBLBHN\030\242\234\001 \001(\rB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "\n\033_BulletHellSettleInfo.proto\"\216\001\n\025_Bulle" +
+      "tHellSettleInfo\022\020\n\010level_id\030\001 \001(\r\022\r\n\005sco" +
+      "re\030\002 \001(\r\022\023\n\013AJKHFMALIHA\030\003 \001(\r\022\023\n\013JIGOAFA" +
+      "CDDO\030\004 \001(\r\022\023\n\013OAPDEIEIIKF\030\005 \001(\r\022\025\n\ris_ne" +
+      "w_record\030\006 \001(\010B\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -858,7 +858,7 @@ public final class BulletHellSettleInfo extends com.google.protobuf.GeneratedFil
     internal_static__BulletHellSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BulletHellSettleInfo_descriptor,
-        new java.lang.String[] { "Score", "MMKMPGFBOIL", "IsNewRecord", "GMCOKCLLBCL", "LevelId", "NGJGHEBLBHN", });
+        new java.lang.String[] { "LevelId", "Score", "AJKHFMALIHA", "JIGOAFACDDO", "OAPDEIEIIKF", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

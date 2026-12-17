@@ -31,27 +31,51 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> 
+    java.util.List<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> 
+        getColliderListList();
+    /**
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+     */
+    emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig getColliderList(int index);
+    /**
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+     */
+    int getColliderListCount();
+    /**
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfigOrBuilder> 
+        getColliderListOrBuilderList();
+    /**
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+     */
+    emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfigOrBuilder getColliderListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> 
         getOptionListList();
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
      */
-    emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ getOptionList(int index);
+    emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig getOptionList(int index);
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
      */
     int getOptionListCount();
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfigOrBuilder> 
         getOptionListOrBuilderList();
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
      */
-    emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder getOptionListOrBuilder(
+    emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfigOrBuilder getOptionListOrBuilder(
         int index);
   }
   /**
@@ -76,6 +100,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private OptionComp() {
+      colliderList_ = java.util.Collections.emptyList();
       optionList_ = java.util.Collections.emptyList();
     }
 
@@ -97,43 +122,84 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.class, emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.Builder.class);
     }
 
-    public static final int OPTION_LIST_FIELD_NUMBER = 1;
+    public static final int COLLIDER_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> optionList_;
+    private java.util.List<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_;
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> getOptionListList() {
+    public java.util.List<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> getColliderListList() {
+      return colliderList_;
+    }
+    /**
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfigOrBuilder> 
+        getColliderListOrBuilderList() {
+      return colliderList_;
+    }
+    /**
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+     */
+    @java.lang.Override
+    public int getColliderListCount() {
+      return colliderList_.size();
+    }
+    /**
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig getColliderList(int index) {
+      return colliderList_.get(index);
+    }
+    /**
+     * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfigOrBuilder getColliderListOrBuilder(
+        int index) {
+      return colliderList_.get(index);
+    }
+
+    public static final int OPTION_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> optionList_;
+    /**
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> getOptionListList() {
       return optionList_;
     }
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfigOrBuilder> 
         getOptionListOrBuilderList() {
       return optionList_;
     }
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
      */
     @java.lang.Override
     public int getOptionListCount() {
       return optionList_.size();
     }
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ getOptionList(int index) {
+    public emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig getOptionList(int index) {
       return optionList_.get(index);
     }
     /**
-     * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+     * <code>repeated .BeyondOptionConfig option_list = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder getOptionListOrBuilder(
+    public emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfigOrBuilder getOptionListOrBuilder(
         int index) {
       return optionList_.get(index);
     }
@@ -152,13 +218,25 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      for (int i = 0; i < colliderList_.size(); i++) {
+        output.writeMessage(1, colliderList_.get(i));
+      }
       for (int i = 0; i < optionList_.size(); i++) {
-        output.writeMessage(1, optionList_.get(i));
+        output.writeMessage(2, optionList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = colliderList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(colliderList_.get(i));
+            }
+            size += 1 * count;
+          }
 
           {
             final int count = optionList_.size();
@@ -192,6 +270,8 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp other = (emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp) obj;
 
+      if (!getColliderListList()
+          .equals(other.getColliderListList())) return false;
       if (!getOptionListList()
           .equals(other.getOptionListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -205,6 +285,10 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (getColliderListCount() > 0) {
+        hash = (37 * hash) + COLLIDER_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getColliderListList().hashCode();
+      }
       if (getOptionListCount() > 0) {
         hash = (37 * hash) + OPTION_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOptionListList().hashCode();
@@ -340,13 +424,20 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        if (colliderListBuilder_ == null) {
+          colliderList_ = java.util.Collections.emptyList();
+        } else {
+          colliderList_ = null;
+          colliderListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
         if (optionListBuilder_ == null) {
           optionList_ = java.util.Collections.emptyList();
         } else {
           optionList_ = null;
           optionListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -380,10 +471,19 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp result) {
-        if (optionListBuilder_ == null) {
+        if (colliderListBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            optionList_ = java.util.Collections.unmodifiableList(optionList_);
+            colliderList_ = java.util.Collections.unmodifiableList(colliderList_);
             bitField0_ = (bitField0_ & ~0x00000001);
+          }
+          result.colliderList_ = colliderList_;
+        } else {
+          result.colliderList_ = colliderListBuilder_.build();
+        }
+        if (optionListBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            optionList_ = java.util.Collections.unmodifiableList(optionList_);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.optionList_ = optionList_;
         } else {
@@ -407,11 +507,37 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp other) {
         if (other == emu.grasscutter.net.proto.OptionCompOuterClass.OptionComp.getDefaultInstance()) return this;
+        if (colliderListBuilder_ == null) {
+          if (!other.colliderList_.isEmpty()) {
+            if (colliderList_.isEmpty()) {
+              colliderList_ = other.colliderList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+            } else {
+              ensureColliderListIsMutable();
+              colliderList_.addAll(other.colliderList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.colliderList_.isEmpty()) {
+            if (colliderListBuilder_.isEmpty()) {
+              colliderListBuilder_.dispose();
+              colliderListBuilder_ = null;
+              colliderList_ = other.colliderList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              colliderListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetColliderListFieldBuilder() : null;
+            } else {
+              colliderListBuilder_.addAllMessages(other.colliderList_);
+            }
+          }
+        }
         if (optionListBuilder_ == null) {
           if (!other.optionList_.isEmpty()) {
             if (optionList_.isEmpty()) {
               optionList_ = other.optionList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureOptionListIsMutable();
               optionList_.addAll(other.optionList_);
@@ -424,7 +550,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
               optionListBuilder_.dispose();
               optionListBuilder_ = null;
               optionList_ = other.optionList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               optionListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetOptionListFieldBuilder() : null;
@@ -458,9 +584,22 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ m =
+                emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.parser(),
+                        emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.parser(),
+                        extensionRegistry);
+                if (colliderListBuilder_ == null) {
+                  ensureColliderListIsMutable();
+                  colliderList_.add(m);
+                } else {
+                  colliderListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 10
+              case 18: {
+                emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.parser(),
                         extensionRegistry);
                 if (optionListBuilder_ == null) {
                   ensureOptionListIsMutable();
@@ -469,7 +608,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
                   optionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,22 +626,256 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> optionList_ =
+      private java.util.List<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> colliderList_ =
         java.util.Collections.emptyList();
-      private void ensureOptionListIsMutable() {
+      private void ensureColliderListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          optionList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ>(optionList_);
+          colliderList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig>(colliderList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder> optionListBuilder_;
+          emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfigOrBuilder> colliderListBuilder_;
 
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> getOptionListList() {
+      public java.util.List<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> getColliderListList() {
+        if (colliderListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(colliderList_);
+        } else {
+          return colliderListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public int getColliderListCount() {
+        if (colliderListBuilder_ == null) {
+          return colliderList_.size();
+        } else {
+          return colliderListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig getColliderList(int index) {
+        if (colliderListBuilder_ == null) {
+          return colliderList_.get(index);
+        } else {
+          return colliderListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public Builder setColliderList(
+          int index, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig value) {
+        if (colliderListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureColliderListIsMutable();
+          colliderList_.set(index, value);
+          onChanged();
+        } else {
+          colliderListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public Builder setColliderList(
+          int index, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder builderForValue) {
+        if (colliderListBuilder_ == null) {
+          ensureColliderListIsMutable();
+          colliderList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          colliderListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public Builder addColliderList(emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig value) {
+        if (colliderListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureColliderListIsMutable();
+          colliderList_.add(value);
+          onChanged();
+        } else {
+          colliderListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public Builder addColliderList(
+          int index, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig value) {
+        if (colliderListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureColliderListIsMutable();
+          colliderList_.add(index, value);
+          onChanged();
+        } else {
+          colliderListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public Builder addColliderList(
+          emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder builderForValue) {
+        if (colliderListBuilder_ == null) {
+          ensureColliderListIsMutable();
+          colliderList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          colliderListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public Builder addColliderList(
+          int index, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder builderForValue) {
+        if (colliderListBuilder_ == null) {
+          ensureColliderListIsMutable();
+          colliderList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          colliderListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public Builder addAllColliderList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig> values) {
+        if (colliderListBuilder_ == null) {
+          ensureColliderListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, colliderList_);
+          onChanged();
+        } else {
+          colliderListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public Builder clearColliderList() {
+        if (colliderListBuilder_ == null) {
+          colliderList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          colliderListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public Builder removeColliderList(int index) {
+        if (colliderListBuilder_ == null) {
+          ensureColliderListIsMutable();
+          colliderList_.remove(index);
+          onChanged();
+        } else {
+          colliderListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder getColliderListBuilder(
+          int index) {
+        return internalGetColliderListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfigOrBuilder getColliderListOrBuilder(
+          int index) {
+        if (colliderListBuilder_ == null) {
+          return colliderList_.get(index);  } else {
+          return colliderListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfigOrBuilder> 
+           getColliderListOrBuilderList() {
+        if (colliderListBuilder_ != null) {
+          return colliderListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(colliderList_);
+        }
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder addColliderListBuilder() {
+        return internalGetColliderListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder addColliderListBuilder(
+          int index) {
+        return internalGetColliderListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BeyondBaseColliderConfig collider_list = 1;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder> 
+           getColliderListBuilderList() {
+        return internalGetColliderListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfigOrBuilder> 
+          internalGetColliderListFieldBuilder() {
+        if (colliderListBuilder_ == null) {
+          colliderListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfig.Builder, emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.BeyondBaseColliderConfigOrBuilder>(
+                  colliderList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          colliderList_ = null;
+        }
+        return colliderListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> optionList_ =
+        java.util.Collections.emptyList();
+      private void ensureOptionListIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          optionList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig>(optionList_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfigOrBuilder> optionListBuilder_;
+
+      /**
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> getOptionListList() {
         if (optionListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(optionList_);
         } else {
@@ -510,7 +883,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
       public int getOptionListCount() {
         if (optionListBuilder_ == null) {
@@ -520,9 +893,9 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ getOptionList(int index) {
+      public emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig getOptionList(int index) {
         if (optionListBuilder_ == null) {
           return optionList_.get(index);
         } else {
@@ -530,10 +903,10 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
       public Builder setOptionList(
-          int index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ value) {
+          int index, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig value) {
         if (optionListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureOptionListIsMutable();
@@ -545,10 +918,10 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
       public Builder setOptionList(
-          int index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder builderForValue) {
         if (optionListBuilder_ == null) {
           ensureOptionListIsMutable();
           optionList_.set(index, builderForValue.build());
@@ -559,9 +932,9 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
-      public Builder addOptionList(emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ value) {
+      public Builder addOptionList(emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig value) {
         if (optionListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureOptionListIsMutable();
@@ -573,10 +946,10 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
       public Builder addOptionList(
-          int index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ value) {
+          int index, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig value) {
         if (optionListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureOptionListIsMutable();
@@ -588,10 +961,10 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
       public Builder addOptionList(
-          emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder builderForValue) {
+          emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder builderForValue) {
         if (optionListBuilder_ == null) {
           ensureOptionListIsMutable();
           optionList_.add(builderForValue.build());
@@ -602,10 +975,10 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
       public Builder addOptionList(
-          int index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder builderForValue) {
         if (optionListBuilder_ == null) {
           ensureOptionListIsMutable();
           optionList_.add(index, builderForValue.build());
@@ -616,10 +989,10 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
       public Builder addAllOptionList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig> values) {
         if (optionListBuilder_ == null) {
           ensureOptionListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,12 +1004,12 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
       public Builder clearOptionList() {
         if (optionListBuilder_ == null) {
           optionList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           optionListBuilder_.clear();
@@ -644,7 +1017,7 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
       public Builder removeOptionList(int index) {
         if (optionListBuilder_ == null) {
@@ -657,16 +1030,16 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder getOptionListBuilder(
+      public emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder getOptionListBuilder(
           int index) {
         return internalGetOptionListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder getOptionListOrBuilder(
+      public emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfigOrBuilder getOptionListOrBuilder(
           int index) {
         if (optionListBuilder_ == null) {
           return optionList_.get(index);  } else {
@@ -674,9 +1047,9 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfigOrBuilder> 
            getOptionListOrBuilderList() {
         if (optionListBuilder_ != null) {
           return optionListBuilder_.getMessageOrBuilderList();
@@ -685,35 +1058,35 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder addOptionListBuilder() {
+      public emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder addOptionListBuilder() {
         return internalGetOptionListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.getDefaultInstance());
+            emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.getDefaultInstance());
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder addOptionListBuilder(
+      public emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder addOptionListBuilder(
           int index) {
         return internalGetOptionListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.getDefaultInstance());
+            index, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.getDefaultInstance());
       }
       /**
-       * <code>repeated .ICCPPEPMDEJ option_list = 1;</code>
+       * <code>repeated .BeyondOptionConfig option_list = 2;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder> 
            getOptionListBuilderList() {
         return internalGetOptionListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder> 
+          emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfigOrBuilder> 
           internalGetOptionListFieldBuilder() {
         if (optionListBuilder_ == null) {
           optionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJ.Builder, emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.ICCPPEPMDEJOrBuilder>(
+              emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfig.Builder, emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.BeyondOptionConfigOrBuilder>(
                   optionList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           optionList_ = null;
@@ -786,24 +1159,28 @@ public final class OptionCompOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020OptionComp.proto\032\021ICCPPEPMDEJ.proto\"/\n" +
-      "\nOptionComp\022!\n\013option_list\030\001 \003(\0132\014.ICCPP" +
-      "EPMDEJB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "\n\020OptionComp.proto\032\036BeyondBaseColliderCo" +
+      "nfig.proto\032\030BeyondOptionConfig.proto\"h\n\n" +
+      "OptionComp\0220\n\rcollider_list\030\001 \003(\0132\031.Beyo" +
+      "ndBaseColliderConfig\022(\n\013option_list\030\002 \003(" +
+      "\0132\023.BeyondOptionConfigB\033\n\031emu.grasscutte" +
+      "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.getDescriptor(),
         });
     internal_static_OptionComp_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_OptionComp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_OptionComp_descriptor,
-        new java.lang.String[] { "OptionList", });
+        new java.lang.String[] { "ColliderList", "OptionList", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.ICCPPEPMDEJOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondBaseColliderConfigOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondOptionConfigOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGDiceSideType.proto";
+
+message GCGMsgDiceReroll {
+  repeated uint32 select_dice_index_list = 1;
+  repeated GCGDiceSideType dice_side_list = 8;
+  uint32 controller_id = 11;
+}

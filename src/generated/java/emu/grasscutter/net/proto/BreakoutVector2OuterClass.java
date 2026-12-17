@@ -31,16 +31,16 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 y = 2;</code>
-     * @return The y.
-     */
-    int getY();
-
-    /**
      * <code>int32 x = 1;</code>
      * @return The x.
      */
     int getX();
+
+    /**
+     * <code>int32 y = 2;</code>
+     * @return The y.
+     */
+    int getY();
   }
   /**
    * Protobuf type {@code BreakoutVector2}
@@ -84,17 +84,6 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.class, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder.class);
     }
 
-    public static final int Y_FIELD_NUMBER = 2;
-    private int y_ = 0;
-    /**
-     * <code>int32 y = 2;</code>
-     * @return The y.
-     */
-    @java.lang.Override
-    public int getY() {
-      return y_;
-    }
-
     public static final int X_FIELD_NUMBER = 1;
     private int x_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public int getX() {
       return x_;
+    }
+
+    public static final int Y_FIELD_NUMBER = 2;
+    private int y_ = 0;
+    /**
+     * <code>int32 y = 2;</code>
+     * @return The y.
+     */
+    @java.lang.Override
+    public int getY() {
+      return y_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 other = (emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2) obj;
 
-      if (getY()
-          != other.getY()) return false;
       if (getX()
           != other.getX()) return false;
+      if (getY()
+          != other.getY()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + Y_FIELD_NUMBER;
-      hash = (53 * hash) + getY();
       hash = (37 * hash) + X_FIELD_NUMBER;
       hash = (53 * hash) + getX();
+      hash = (37 * hash) + Y_FIELD_NUMBER;
+      hash = (53 * hash) + getY();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        y_ = 0;
         x_ = 0;
+        y_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.y_ = y_;
+          result.x_ = x_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.x_ = x_;
+          result.y_ = y_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 other) {
         if (other == emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance()) return this;
-        if (other.getY() != 0) {
-          setY(other.getY());
-        }
         if (other.getX() != 0) {
           setX(other.getX());
+        }
+        if (other.getY() != 0) {
+          setY(other.getY());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
                 break;
               case 8: {
                 x_ = input.readInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 y_ = input.readInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private int y_ ;
-      /**
-       * <code>int32 y = 2;</code>
-       * @return The y.
-       */
-      @java.lang.Override
-      public int getY() {
-        return y_;
-      }
-      /**
-       * <code>int32 y = 2;</code>
-       * @param value The y to set.
-       * @return This builder for chaining.
-       */
-      public Builder setY(int value) {
-
-        y_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 y = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearY() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        y_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int x_ ;
       /**
        * <code>int32 x = 1;</code>
@@ -473,7 +441,7 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
       public Builder setX(int value) {
 
         x_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearX() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         x_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int y_ ;
+      /**
+       * <code>int32 y = 2;</code>
+       * @return The y.
+       */
+      @java.lang.Override
+      public int getY() {
+        return y_;
+      }
+      /**
+       * <code>int32 y = 2;</code>
+       * @param value The y to set.
+       * @return This builder for chaining.
+       */
+      public Builder setY(int value) {
+
+        y_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 y = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearY() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        y_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,9 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025BreakoutVector2.proto\"\'\n\017BreakoutVecto" +
-      "r2\022\t\n\001y\030\002 \001(\005\022\t\n\001x\030\001 \001(\005B\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "r2\022\t\n\001x\030\001 \001(\005\022\t\n\001y\030\002 \001(\005B6\n\031emu.grasscut" +
+      "ter.net.protoB\031BreakoutVector2OuterClass" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -566,7 +567,7 @@ public final class BreakoutVector2OuterClass extends com.google.protobuf.Generat
     internal_static_BreakoutVector2_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BreakoutVector2_descriptor,
-        new java.lang.String[] { "Y", "X", });
+        new java.lang.String[] { "X", "Y", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

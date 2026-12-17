@@ -31,23 +31,27 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 id_list = 3;</code>
+     * <code>repeated uint32 id_list = 8;</code>
      * @return A list containing the idList.
      */
     java.util.List<java.lang.Integer> getIdListList();
     /**
-     * <code>repeated uint32 id_list = 3;</code>
+     * <code>repeated uint32 id_list = 8;</code>
      * @return The count of idList.
      */
     int getIdListCount();
     /**
-     * <code>repeated uint32 id_list = 3;</code>
+     * <code>repeated uint32 id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The idList at the given index.
      */
     int getIdList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 22499
+   * </pre>
+   *
    * Protobuf type {@code TakeAchievementGoalRewardReq}
    */
   public static final class TakeAchievementGoalRewardReq extends
@@ -90,12 +94,12 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
               emu.grasscutter.net.proto.TakeAchievementGoalRewardReqOuterClass.TakeAchievementGoalRewardReq.class, emu.grasscutter.net.proto.TakeAchievementGoalRewardReqOuterClass.TakeAchievementGoalRewardReq.Builder.class);
     }
 
-    public static final int ID_LIST_FIELD_NUMBER = 3;
+    public static final int ID_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList idList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 id_list = 3;</code>
+     * <code>repeated uint32 id_list = 8;</code>
      * @return A list containing the idList.
      */
     @java.lang.Override
@@ -104,14 +108,14 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
       return idList_;
     }
     /**
-     * <code>repeated uint32 id_list = 3;</code>
+     * <code>repeated uint32 id_list = 8;</code>
      * @return The count of idList.
      */
     public int getIdListCount() {
       return idList_.size();
     }
     /**
-     * <code>repeated uint32 id_list = 3;</code>
+     * <code>repeated uint32 id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The idList at the given index.
      */
@@ -136,7 +140,7 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
                         throws java.io.IOException {
       getSerializedSize();
       if (getIdListList().size() > 0) {
-        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(idListMemoizedSerializedSize);
       }
       for (int i = 0; i < idList_.size(); i++) {
@@ -299,6 +303,10 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22499
+     * </pre>
+     *
      * Protobuf type {@code TakeAchievementGoalRewardReq}
      */
     public static final class Builder extends
@@ -419,13 +427,13 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 64: {
                 int v = input.readUInt32();
                 ensureIdListIsMutable();
                 idList_.addInt(v);
                 break;
-              } // case 24
-              case 26: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureIdListIsMutable();
@@ -434,7 +442,7 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
                 }
                 input.popLimit(limit);
                 break;
-              } // case 26
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +468,7 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 id_list = 3;</code>
+       * <code>repeated uint32 id_list = 8;</code>
        * @return A list containing the idList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +477,14 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
         return idList_;
       }
       /**
-       * <code>repeated uint32 id_list = 3;</code>
+       * <code>repeated uint32 id_list = 8;</code>
        * @return The count of idList.
        */
       public int getIdListCount() {
         return idList_.size();
       }
       /**
-       * <code>repeated uint32 id_list = 3;</code>
+       * <code>repeated uint32 id_list = 8;</code>
        * @param index The index of the element to return.
        * @return The idList at the given index.
        */
@@ -484,7 +492,7 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
         return idList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 id_list = 3;</code>
+       * <code>repeated uint32 id_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The idList to set.
        * @return This builder for chaining.
@@ -499,7 +507,7 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated uint32 id_list = 3;</code>
+       * <code>repeated uint32 id_list = 8;</code>
        * @param value The idList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +520,7 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated uint32 id_list = 3;</code>
+       * <code>repeated uint32 id_list = 8;</code>
        * @param values The idList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated uint32 id_list = 3;</code>
+       * <code>repeated uint32 id_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIdList() {
@@ -603,7 +611,7 @@ public final class TakeAchievementGoalRewardReqOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"TakeAchievementGoalRewardReq.proto\"/\n\034" +
       "TakeAchievementGoalRewardReq\022\017\n\007id_list\030" +
-      "\003 \003(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "\010 \003(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

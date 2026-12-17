@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "EBADNHGKAAP.proto";
+import "BeyondLocalConfigReferenceData.proto";
 
 message BeyondParamValueConfigReference {
-  EBADNHGKAAP value = 1;
+  BeyondLocalConfigReferenceData value = 1;
 }

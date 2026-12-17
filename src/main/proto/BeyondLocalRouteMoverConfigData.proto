@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalRouteMoverConfigData {
+  int32 route_id = 1;
+}

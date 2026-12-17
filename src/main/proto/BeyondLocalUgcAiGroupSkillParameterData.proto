@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalUgcAiGroupSkillParameterData {
+  int32 group_id = 1;
+  bool is_enable = 2;
+  float cd = 3;
+  float cd_upper_range = 4;
+  float MPPCNAILCCB = 5;
+  float PMOBMMMFBCG = 6;
+  int32 skill_type = 7;
+}

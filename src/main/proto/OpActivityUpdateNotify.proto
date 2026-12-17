@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OpActivityInfo.proto";
+
+// CmdId: 26719
+message OpActivityUpdateNotify {
+  OpActivityInfo op_activity_info = 6;
+}

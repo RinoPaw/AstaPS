@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message EvtGrapplingHookMove {
+  bool HJDECELJHFP = 2;
+  int32 param_index = 4;
+  repeated uint32 animator_state_id_list = 5;
+  string override_collider = 6;
+  float acceleration = 8;
+  float max_speed = 9;
+  uint32 entity_id = 12;
+  Vector target_pos = 13;
+  bool OAMLBNILOHI = 14;
+  float speed = 15;
+}

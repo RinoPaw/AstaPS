@@ -1,8 +1,8 @@
-// 7.2 CmdId 3775
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 27442
 message IceCreatureLikeReq {
-  fixed64 guid = 14;
+  fixed64 guid = 15;
 }

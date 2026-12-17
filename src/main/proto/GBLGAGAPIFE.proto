@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "ILMONMILAFC.proto";
-
-message GBLGAGAPIFE {
-  repeated ILMONMILAFC avatar_list = 4;
-}

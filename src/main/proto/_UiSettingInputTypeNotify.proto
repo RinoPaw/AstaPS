@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "_UiSettingInputType.proto";
 
+// CmdId: 8487
 message _UiSettingInputTypeNotify {
   _UiSettingInputType _input_type = 1;
 }

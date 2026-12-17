@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondAvatarPlacementInfo.proto";
+import "BeyondHallAccessInfo.proto";
+import "BeyondHallSettings.proto";
+import "GCNLEIFCBPD.proto";
+
+message BeyondHallPlacement {
+  uint32 DHIBIFCMHKL = 1;
+  uint32 FFJPJJBEJEN = 4;
+  repeated GCNLEIFCBPD OBDKFDIGPME = 5;
+  repeated BeyondAvatarPlacementInfo avatar_list = 6;
+  uint32 template_id = 7;
+  repeated uint32 player_uid_list = 8;
+  repeated uint32 CNCHCJGFAHP = 9;
+  bool CNEBPCNFKMN = 12;
+  BeyondHallSettings settings = 205;
+  BeyondHallAccessInfo access = 1486;
+}

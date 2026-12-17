@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "SceneGalleryInfo.proto";
+
+// CmdId: 22122
+message GetAllSceneGalleryInfoRsp {
+  repeated SceneGalleryInfo gallery_info_list = 8;
+  int32 retcode = 14;
+}

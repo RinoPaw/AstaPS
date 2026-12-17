@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message CityReputationQuestInfo {
+  repeated uint32 EOIKEGGKCNB = 2;
+  bool is_open = 8;
+  repeated uint32 ALNNJOJMNCF = 12;
+}

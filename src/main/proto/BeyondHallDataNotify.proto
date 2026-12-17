@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondHallInfo.proto";
+
+// CmdId: 3238
+message BeyondHallDataNotify {
+  BeyondHallInfo hall_data = 1;
+}

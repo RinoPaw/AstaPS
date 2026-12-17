@@ -31,21 +31,10 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 stage_id_list = 3;</code>
-     * @return A list containing the stageIdList.
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
      */
-    java.util.List<java.lang.Integer> getStageIdListList();
-    /**
-     * <code>repeated uint32 stage_id_list = 3;</code>
-     * @return The count of stageIdList.
-     */
-    int getStageIdListCount();
-    /**
-     * <code>repeated uint32 stage_id_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The stageIdList at the given index.
-     */
-    int getStageIdList(int index);
+    int getStageId();
 
     /**
      * <code>repeated .DigMarkPoint dig_mark_point_list = 2;</code>
@@ -72,10 +61,21 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
         int index);
 
     /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
+     * <code>repeated uint32 stage_id_list = 3;</code>
+     * @return A list containing the stageIdList.
      */
-    int getStageId();
+    java.util.List<java.lang.Integer> getStageIdListList();
+    /**
+     * <code>repeated uint32 stage_id_list = 3;</code>
+     * @return The count of stageIdList.
+     */
+    int getStageIdListCount();
+    /**
+     * <code>repeated uint32 stage_id_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The stageIdList at the given index.
+     */
+    int getStageIdList(int index);
   }
   /**
    * Protobuf type {@code DigActivityDetailInfo}
@@ -99,8 +99,8 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private DigActivityDetailInfo() {
-      stageIdList_ = emptyIntList();
       digMarkPointList_ = java.util.Collections.emptyList();
+      stageIdList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,35 +121,16 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.DigActivityDetailInfoOuterClass.DigActivityDetailInfo.class, emu.grasscutter.net.proto.DigActivityDetailInfoOuterClass.DigActivityDetailInfo.Builder.class);
     }
 
-    public static final int STAGE_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList stageIdList_ =
-        emptyIntList();
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
     /**
-     * <code>repeated uint32 stage_id_list = 3;</code>
-     * @return A list containing the stageIdList.
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getStageIdListList() {
-      return stageIdList_;
+    public int getStageId() {
+      return stageId_;
     }
-    /**
-     * <code>repeated uint32 stage_id_list = 3;</code>
-     * @return The count of stageIdList.
-     */
-    public int getStageIdListCount() {
-      return stageIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 stage_id_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The stageIdList at the given index.
-     */
-    public int getStageIdList(int index) {
-      return stageIdList_.getInt(index);
-    }
-    private int stageIdListMemoizedSerializedSize = -1;
 
     public static final int DIG_MARK_POINT_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
@@ -192,16 +173,35 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       return digMarkPointList_.get(index);
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
+    public static final int STAGE_ID_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList stageIdList_ =
+        emptyIntList();
     /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
+     * <code>repeated uint32 stage_id_list = 3;</code>
+     * @return A list containing the stageIdList.
      */
     @java.lang.Override
-    public int getStageId() {
-      return stageId_;
+    public java.util.List<java.lang.Integer>
+        getStageIdListList() {
+      return stageIdList_;
     }
+    /**
+     * <code>repeated uint32 stage_id_list = 3;</code>
+     * @return The count of stageIdList.
+     */
+    public int getStageIdListCount() {
+      return stageIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 stage_id_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The stageIdList at the given index.
+     */
+    public int getStageIdList(int index) {
+      return stageIdList_.getInt(index);
+    }
+    private int stageIdListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -286,12 +286,12 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.DigActivityDetailInfoOuterClass.DigActivityDetailInfo other = (emu.grasscutter.net.proto.DigActivityDetailInfoOuterClass.DigActivityDetailInfo) obj;
 
-      if (!getStageIdListList()
-          .equals(other.getStageIdListList())) return false;
-      if (!getDigMarkPointListList()
-          .equals(other.getDigMarkPointListList())) return false;
       if (getStageId()
           != other.getStageId()) return false;
+      if (!getDigMarkPointListList()
+          .equals(other.getDigMarkPointListList())) return false;
+      if (!getStageIdListList()
+          .equals(other.getStageIdListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -303,16 +303,16 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getStageIdListCount() > 0) {
-        hash = (37 * hash) + STAGE_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getStageIdListList().hashCode();
-      }
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
       if (getDigMarkPointListCount() > 0) {
         hash = (37 * hash) + DIG_MARK_POINT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDigMarkPointListList().hashCode();
       }
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
+      if (getStageIdListCount() > 0) {
+        hash = (37 * hash) + STAGE_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getStageIdListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -444,7 +444,7 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        stageIdList_ = emptyIntList();
+        stageId_ = 0;
         if (digMarkPointListBuilder_ == null) {
           digMarkPointList_ = java.util.Collections.emptyList();
         } else {
@@ -452,7 +452,7 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
           digMarkPointListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
-        stageId_ = 0;
+        stageIdList_ = emptyIntList();
         return this;
       }
 
@@ -500,11 +500,11 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.DigActivityDetailInfoOuterClass.DigActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          stageIdList_.makeImmutable();
-          result.stageIdList_ = stageIdList_;
+          result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.stageId_ = stageId_;
+          stageIdList_.makeImmutable();
+          result.stageIdList_ = stageIdList_;
         }
       }
 
@@ -520,16 +520,8 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DigActivityDetailInfoOuterClass.DigActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.DigActivityDetailInfoOuterClass.DigActivityDetailInfo.getDefaultInstance()) return this;
-        if (!other.stageIdList_.isEmpty()) {
-          if (stageIdList_.isEmpty()) {
-            stageIdList_ = other.stageIdList_;
-            stageIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureStageIdListIsMutable();
-            stageIdList_.addAll(other.stageIdList_);
-          }
-          onChanged();
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
         }
         if (digMarkPointListBuilder_ == null) {
           if (!other.digMarkPointList_.isEmpty()) {
@@ -557,8 +549,16 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
             }
           }
         }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
+        if (!other.stageIdList_.isEmpty()) {
+          if (stageIdList_.isEmpty()) {
+            stageIdList_ = other.stageIdList_;
+            stageIdList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureStageIdListIsMutable();
+            stageIdList_.addAll(other.stageIdList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -586,7 +586,7 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -635,86 +635,34 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList stageIdList_ = emptyIntList();
-      private void ensureStageIdListIsMutable() {
-        if (!stageIdList_.isModifiable()) {
-          stageIdList_ = makeMutableCopy(stageIdList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int stageId_ ;
       /**
-       * <code>repeated uint32 stage_id_list = 3;</code>
-       * @return A list containing the stageIdList.
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
        */
-      public java.util.List<java.lang.Integer>
-          getStageIdListList() {
-        stageIdList_.makeImmutable();
-        return stageIdList_;
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
       }
       /**
-       * <code>repeated uint32 stage_id_list = 3;</code>
-       * @return The count of stageIdList.
-       */
-      public int getStageIdListCount() {
-        return stageIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 stage_id_list = 3;</code>
-       * @param index The index of the element to return.
-       * @return The stageIdList at the given index.
-       */
-      public int getStageIdList(int index) {
-        return stageIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 stage_id_list = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The stageIdList to set.
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
        * @return This builder for chaining.
        */
-      public Builder setStageIdList(
-          int index, int value) {
+      public Builder setStageId(int value) {
 
-        ensureStageIdListIsMutable();
-        stageIdList_.setInt(index, value);
+        stageId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 stage_id_list = 3;</code>
-       * @param value The stageIdList to add.
+       * <code>uint32 stage_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addStageIdList(int value) {
-
-        ensureStageIdListIsMutable();
-        stageIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 stage_id_list = 3;</code>
-       * @param values The stageIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllStageIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureStageIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, stageIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 stage_id_list = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageIdList() {
-        stageIdList_ = emptyIntList();
+      public Builder clearStageId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
         onChanged();
         return this;
       }
@@ -953,34 +901,86 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
         return digMarkPointListBuilder_;
       }
 
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
+      private com.google.protobuf.Internal.IntList stageIdList_ = emptyIntList();
+      private void ensureStageIdListIsMutable() {
+        if (!stageIdList_.isModifiable()) {
+          stageIdList_ = makeMutableCopy(stageIdList_);
+        }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
+       * <code>repeated uint32 stage_id_list = 3;</code>
+       * @return A list containing the stageIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getStageIdListList() {
+        stageIdList_.makeImmutable();
+        return stageIdList_;
+      }
+      /**
+       * <code>repeated uint32 stage_id_list = 3;</code>
+       * @return The count of stageIdList.
+       */
+      public int getStageIdListCount() {
+        return stageIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 stage_id_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The stageIdList at the given index.
+       */
+      public int getStageIdList(int index) {
+        return stageIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 stage_id_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The stageIdList to set.
        * @return This builder for chaining.
        */
-      public Builder setStageId(int value) {
+      public Builder setStageIdList(
+          int index, int value) {
 
-        stageId_ = value;
+        ensureStageIdListIsMutable();
+        stageIdList_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>repeated uint32 stage_id_list = 3;</code>
+       * @param value The stageIdList to add.
        * @return This builder for chaining.
        */
-      public Builder clearStageId() {
+      public Builder addStageIdList(int value) {
+
+        ensureStageIdListIsMutable();
+        stageIdList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 stage_id_list = 3;</code>
+       * @param values The stageIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllStageIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureStageIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, stageIdList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 stage_id_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageIdList() {
+        stageIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        stageId_ = 0;
         onChanged();
         return this;
       }
@@ -1051,9 +1051,9 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033DigActivityDetailInfo.proto\032\022DigMarkPo" +
-      "int.proto\"l\n\025DigActivityDetailInfo\022\025\n\rst" +
-      "age_id_list\030\003 \003(\r\022*\n\023dig_mark_point_list" +
-      "\030\002 \003(\0132\r.DigMarkPoint\022\020\n\010stage_id\030\001 \001(\rB" +
+      "int.proto\"l\n\025DigActivityDetailInfo\022\020\n\010st" +
+      "age_id\030\001 \001(\r\022*\n\023dig_mark_point_list\030\002 \003(" +
+      "\0132\r.DigMarkPoint\022\025\n\rstage_id_list\030\003 \003(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1066,7 +1066,7 @@ public final class DigActivityDetailInfoOuterClass extends com.google.protobuf.G
     internal_static_DigActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DigActivityDetailInfo_descriptor,
-        new java.lang.String[] { "StageIdList", "DigMarkPointList", "StageId", });
+        new java.lang.String[] { "StageId", "DigMarkPointList", "StageIdList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.DigMarkPointOuterClass.getDescriptor();
   }

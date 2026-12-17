@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "HomeFurnitureData.proto";
 
 message HomeFurnitureGroupData {
-  repeated HomeFurnitureData virtual_furniure_list = 11;
-  uint32 group_furniture_index = 4;
+  repeated HomeFurnitureData virtual_furniure_list = 4;
+  uint32 group_furniture_index = 5;
 }

@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "AbilityInvokeEntry.proto";
 
 message EntityAbilityInvokeEntry {
-  repeated AbilityInvokeEntry invokes = 1;
+  repeated AbilityInvokeEntry invokes = 11;
   uint32 entity_id = 14;
 }

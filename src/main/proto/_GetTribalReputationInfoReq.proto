@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3937
+message _GetTribalReputationInfoReq {
+  uint32 _tribal_reputation_id = 2;
+}

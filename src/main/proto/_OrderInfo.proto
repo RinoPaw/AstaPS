@@ -2,12 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "FGJFGPAPOHE.proto";
+import "NIOAGEJFLBE.proto";
 
 message _OrderInfo {
-  repeated uint32 npc_id_list = 3;
-  FGJFGPAPOHE BHHGGMIGHHL = 10;
-  uint32 id = 15;
-  uint32 GCKDBLEMLNM = 6;
-  bool LKIIDNBEBIM = 8;
+  repeated uint32 npc_id_list = 1;
+  uint32 FDGCEIHCLAE = 2;
+  uint32 id = 5;
+  bool ECBKNGGJMEP = 8;
+  NIOAGEJFLBE AMNPJBHDNOL = 12;
 }

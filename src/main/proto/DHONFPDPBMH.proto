@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum DHONFPDPBMH {
+  DHONFPDPBMH_UNKNOWN = 0;
+  DHONFPDPBMH_LOADING = 1;
+  DHONFPDPBMH_DLC = 2;
+  DHONFPDPBMH_ACHIEVEMENT = 3;
+  DHONFPDPBMH_PAY_DLC = 4;
+  DHONFPDPBMH_TASK_DLC = 5;
+}

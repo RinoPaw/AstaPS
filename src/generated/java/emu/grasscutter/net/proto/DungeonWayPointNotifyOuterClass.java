@@ -31,29 +31,33 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 active_way_point_list = 9;</code>
+     * <code>bool is_add = 7;</code>
+     * @return The isAdd.
+     */
+    boolean getIsAdd();
+
+    /**
+     * <code>repeated uint32 active_way_point_list = 15;</code>
      * @return A list containing the activeWayPointList.
      */
     java.util.List<java.lang.Integer> getActiveWayPointListList();
     /**
-     * <code>repeated uint32 active_way_point_list = 9;</code>
+     * <code>repeated uint32 active_way_point_list = 15;</code>
      * @return The count of activeWayPointList.
      */
     int getActiveWayPointListCount();
     /**
-     * <code>repeated uint32 active_way_point_list = 9;</code>
+     * <code>repeated uint32 active_way_point_list = 15;</code>
      * @param index The index of the element to return.
      * @return The activeWayPointList at the given index.
      */
     int getActiveWayPointList(int index);
-
-    /**
-     * <code>bool is_add = 6;</code>
-     * @return The isAdd.
-     */
-    boolean getIsAdd();
   }
   /**
+   * <pre>
+   * CmdId: 27498
+   * </pre>
+   *
    * Protobuf type {@code DungeonWayPointNotify}
    */
   public static final class DungeonWayPointNotify extends
@@ -96,12 +100,23 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.DungeonWayPointNotifyOuterClass.DungeonWayPointNotify.class, emu.grasscutter.net.proto.DungeonWayPointNotifyOuterClass.DungeonWayPointNotify.Builder.class);
     }
 
-    public static final int ACTIVE_WAY_POINT_LIST_FIELD_NUMBER = 9;
+    public static final int IS_ADD_FIELD_NUMBER = 7;
+    private boolean isAdd_ = false;
+    /**
+     * <code>bool is_add = 7;</code>
+     * @return The isAdd.
+     */
+    @java.lang.Override
+    public boolean getIsAdd() {
+      return isAdd_;
+    }
+
+    public static final int ACTIVE_WAY_POINT_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList activeWayPointList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 active_way_point_list = 9;</code>
+     * <code>repeated uint32 active_way_point_list = 15;</code>
      * @return A list containing the activeWayPointList.
      */
     @java.lang.Override
@@ -110,14 +125,14 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       return activeWayPointList_;
     }
     /**
-     * <code>repeated uint32 active_way_point_list = 9;</code>
+     * <code>repeated uint32 active_way_point_list = 15;</code>
      * @return The count of activeWayPointList.
      */
     public int getActiveWayPointListCount() {
       return activeWayPointList_.size();
     }
     /**
-     * <code>repeated uint32 active_way_point_list = 9;</code>
+     * <code>repeated uint32 active_way_point_list = 15;</code>
      * @param index The index of the element to return.
      * @return The activeWayPointList at the given index.
      */
@@ -125,17 +140,6 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       return activeWayPointList_.getInt(index);
     }
     private int activeWayPointListMemoizedSerializedSize = -1;
-
-    public static final int IS_ADD_FIELD_NUMBER = 6;
-    private boolean isAdd_ = false;
-    /**
-     * <code>bool is_add = 6;</code>
-     * @return The isAdd.
-     */
-    @java.lang.Override
-    public boolean getIsAdd() {
-      return isAdd_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -153,10 +157,10 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
                         throws java.io.IOException {
       getSerializedSize();
       if (isAdd_ != false) {
-        output.writeBool(6, isAdd_);
+        output.writeBool(7, isAdd_);
       }
       if (getActiveWayPointListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(activeWayPointListMemoizedSerializedSize);
       }
       for (int i = 0; i < activeWayPointList_.size(); i++) {
@@ -168,7 +172,7 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       int size = 0;
       if (isAdd_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isAdd_);
+          .computeBoolSize(7, isAdd_);
       }
       {
         int dataSize = 0;
@@ -208,10 +212,10 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.DungeonWayPointNotifyOuterClass.DungeonWayPointNotify other = (emu.grasscutter.net.proto.DungeonWayPointNotifyOuterClass.DungeonWayPointNotify) obj;
 
-      if (!getActiveWayPointListList()
-          .equals(other.getActiveWayPointListList())) return false;
       if (getIsAdd()
           != other.getIsAdd()) return false;
+      if (!getActiveWayPointListList()
+          .equals(other.getActiveWayPointListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,13 +227,13 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_ADD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAdd());
       if (getActiveWayPointListCount() > 0) {
         hash = (37 * hash) + ACTIVE_WAY_POINT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getActiveWayPointListList().hashCode();
       }
-      hash = (37 * hash) + IS_ADD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsAdd());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -328,6 +332,10 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27498
+     * </pre>
+     *
      * Protobuf type {@code DungeonWayPointNotify}
      */
     public static final class Builder extends
@@ -361,8 +369,8 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        activeWayPointList_ = emptyIntList();
         isAdd_ = false;
+        activeWayPointList_ = emptyIntList();
         return this;
       }
 
@@ -397,11 +405,11 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.DungeonWayPointNotifyOuterClass.DungeonWayPointNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          activeWayPointList_.makeImmutable();
-          result.activeWayPointList_ = activeWayPointList_;
+          result.isAdd_ = isAdd_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isAdd_ = isAdd_;
+          activeWayPointList_.makeImmutable();
+          result.activeWayPointList_ = activeWayPointList_;
         }
       }
 
@@ -417,19 +425,19 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DungeonWayPointNotifyOuterClass.DungeonWayPointNotify other) {
         if (other == emu.grasscutter.net.proto.DungeonWayPointNotifyOuterClass.DungeonWayPointNotify.getDefaultInstance()) return this;
+        if (other.getIsAdd() != false) {
+          setIsAdd(other.getIsAdd());
+        }
         if (!other.activeWayPointList_.isEmpty()) {
           if (activeWayPointList_.isEmpty()) {
             activeWayPointList_ = other.activeWayPointList_;
             activeWayPointList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureActiveWayPointListIsMutable();
             activeWayPointList_.addAll(other.activeWayPointList_);
           }
           onChanged();
-        }
-        if (other.getIsAdd() != false) {
-          setIsAdd(other.getIsAdd());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -455,18 +463,18 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 56: {
                 isAdd_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 72: {
+              } // case 56
+              case 120: {
                 int v = input.readUInt32();
                 ensureActiveWayPointListIsMutable();
                 activeWayPointList_.addInt(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 120
+              case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureActiveWayPointListIsMutable();
@@ -475,7 +483,7 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -493,15 +501,47 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private boolean isAdd_ ;
+      /**
+       * <code>bool is_add = 7;</code>
+       * @return The isAdd.
+       */
+      @java.lang.Override
+      public boolean getIsAdd() {
+        return isAdd_;
+      }
+      /**
+       * <code>bool is_add = 7;</code>
+       * @param value The isAdd to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAdd(boolean value) {
+
+        isAdd_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_add = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAdd() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isAdd_ = false;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList activeWayPointList_ = emptyIntList();
       private void ensureActiveWayPointListIsMutable() {
         if (!activeWayPointList_.isModifiable()) {
           activeWayPointList_ = makeMutableCopy(activeWayPointList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 active_way_point_list = 9;</code>
+       * <code>repeated uint32 active_way_point_list = 15;</code>
        * @return A list containing the activeWayPointList.
        */
       public java.util.List<java.lang.Integer>
@@ -510,14 +550,14 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
         return activeWayPointList_;
       }
       /**
-       * <code>repeated uint32 active_way_point_list = 9;</code>
+       * <code>repeated uint32 active_way_point_list = 15;</code>
        * @return The count of activeWayPointList.
        */
       public int getActiveWayPointListCount() {
         return activeWayPointList_.size();
       }
       /**
-       * <code>repeated uint32 active_way_point_list = 9;</code>
+       * <code>repeated uint32 active_way_point_list = 15;</code>
        * @param index The index of the element to return.
        * @return The activeWayPointList at the given index.
        */
@@ -525,7 +565,7 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
         return activeWayPointList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 active_way_point_list = 9;</code>
+       * <code>repeated uint32 active_way_point_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The activeWayPointList to set.
        * @return This builder for chaining.
@@ -535,12 +575,12 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
 
         ensureActiveWayPointListIsMutable();
         activeWayPointList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 active_way_point_list = 9;</code>
+       * <code>repeated uint32 active_way_point_list = 15;</code>
        * @param value The activeWayPointList to add.
        * @return This builder for chaining.
        */
@@ -548,12 +588,12 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
 
         ensureActiveWayPointListIsMutable();
         activeWayPointList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 active_way_point_list = 9;</code>
+       * <code>repeated uint32 active_way_point_list = 15;</code>
        * @param values The activeWayPointList to add.
        * @return This builder for chaining.
        */
@@ -562,49 +602,17 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
         ensureActiveWayPointListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, activeWayPointList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 active_way_point_list = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearActiveWayPointList() {
-        activeWayPointList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private boolean isAdd_ ;
-      /**
-       * <code>bool is_add = 6;</code>
-       * @return The isAdd.
-       */
-      @java.lang.Override
-      public boolean getIsAdd() {
-        return isAdd_;
-      }
-      /**
-       * <code>bool is_add = 6;</code>
-       * @param value The isAdd to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsAdd(boolean value) {
-
-        isAdd_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_add = 6;</code>
+       * <code>repeated uint32 active_way_point_list = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsAdd() {
+      public Builder clearActiveWayPointList() {
+        activeWayPointList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        isAdd_ = false;
         onChanged();
         return this;
       }
@@ -675,8 +683,8 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033DungeonWayPointNotify.proto\"F\n\025Dungeon" +
-      "WayPointNotify\022\035\n\025active_way_point_list\030" +
-      "\t \003(\r\022\016\n\006is_add\030\006 \001(\010B\033\n\031emu.grasscutter" +
+      "WayPointNotify\022\016\n\006is_add\030\007 \001(\010\022\035\n\025active" +
+      "_way_point_list\030\017 \003(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -688,7 +696,7 @@ public final class DungeonWayPointNotifyOuterClass extends com.google.protobuf.G
     internal_static_DungeonWayPointNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DungeonWayPointNotify_descriptor,
-        new java.lang.String[] { "ActiveWayPointList", "IsAdd", });
+        new java.lang.String[] { "IsAdd", "ActiveWayPointList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

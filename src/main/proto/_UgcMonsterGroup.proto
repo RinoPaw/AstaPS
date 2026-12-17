@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcEntityBasicInfo.proto";
+
+message _UgcMonsterGroup {
+  bool HPJOLEPGAFO = 1;
+  bool _is_default_hide = 5;
+  _UgcEntityBasicInfo basic_info = 8;
+  repeated uint32 _monster_guid_list = 11;
+  uint32 _monster_level_id = 12;
+  bool JCCHPHONFFF = 15;
+}

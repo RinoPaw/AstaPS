@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEffectorConfig.proto";
+import "BeyondEnumType.proto";
+
+message FBJBGKCHBAG {
+  BeyondEnumType FECAFANIKKN = 2;
+  BeyondEnumType retreat_type = 3;
+  bool mute_hit_text = 4;
+  BeyondEffectorConfig CPGDEEJBFIE = 5;
+  BeyondEnumType GBJKMBNFCAI = 6;
+  float impulse_x = 7;
+  float impulse_y = 8;
+}

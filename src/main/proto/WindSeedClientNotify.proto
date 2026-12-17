@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AddWindBulletNotify.proto";
+import "AreaNotify.proto";
+import "RefreshNotify.proto";
+
+// CmdId: 28780
+message WindSeedClientNotify {
+  oneof detail {
+    AddWindBulletNotify add_wind_bullet_notify = 4;
+    AreaNotify area_notify = 12;
+    RefreshNotify refresh_notify = 13;
+  }
+}

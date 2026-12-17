@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MatchType.proto";
+
+// CmdId: 6408
+message PlayerMatchAgreedResultNotify {
+  enum Reason {
+    Reason_SUCC = 0;
+    Reason_TARGET_SCENE_CANNOT_ENTER = 1;
+    Reason_SELF_MP_UNAVAILABLE = 2;
+    Reason_OTHER_DATA_VERSION_NOT_LATEST = 3;
+    Reason_DATA_VERSION_NOT_LATEST = 4;
+  }
+  uint32 target_uid = 10;
+  PlayerMatchAgreedResultNotify.Reason reason = 11;
+  MatchType match_type = 13;
+}

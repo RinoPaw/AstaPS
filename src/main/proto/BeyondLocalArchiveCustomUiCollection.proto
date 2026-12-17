@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalCustomUiNodeData.proto";
+
+message BeyondLocalArchiveCustomUiCollection {
+  repeated int32 AICJCNMFOIP = 501;
+  repeated BeyondLocalCustomUiNodeData node_list = 502;
+  int32 OMBLDEDCPOP = 503;
+}

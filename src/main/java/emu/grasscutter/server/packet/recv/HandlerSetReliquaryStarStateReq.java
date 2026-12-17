@@ -10,7 +10,7 @@ import emu.grasscutter.server.packet.send.PacketSetReliquaryStarStateRsp;
 import emu.grasscutter.server.packet.send.PacketStoreItemChangeNotify;
 
 /** SetReliquaryStarStateReq — toggle relic star; also ack so relic UI can close. */
-@Opcodes(PacketOpcodes.SetReliquaryStarStateReq)
+@Opcodes(PacketOpcodes._SetReliquaryStarStateReq)
 public class HandlerSetReliquaryStarStateReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {

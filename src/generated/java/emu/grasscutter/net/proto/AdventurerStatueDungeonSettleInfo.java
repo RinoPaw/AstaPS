@@ -31,25 +31,25 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_succ = 1;</code>
+     * @return The isSucc.
+     */
+    boolean getIsSucc();
+
+    /**
+     * <code>uint32 score = 3;</code>
+     * @return The score.
+     */
+    int getScore();
+
+    /**
      * <code>uint32 level_id = 6;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 score = 1;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>bool is_succ = 12;</code>
-     * @return The isSucc.
-     */
-    boolean getIsSucc();
-
-    /**
-     * <code>bool is_new_record = 10;</code>
+     * <code>bool is_new_record = 15;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
@@ -96,6 +96,28 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
               emu.grasscutter.net.proto.AdventurerStatueDungeonSettleInfo._AdventurerStatueDungeonSettleInfo.class, emu.grasscutter.net.proto.AdventurerStatueDungeonSettleInfo._AdventurerStatueDungeonSettleInfo.Builder.class);
     }
 
+    public static final int IS_SUCC_FIELD_NUMBER = 1;
+    private boolean isSucc_ = false;
+    /**
+     * <code>bool is_succ = 1;</code>
+     * @return The isSucc.
+     */
+    @java.lang.Override
+    public boolean getIsSucc() {
+      return isSucc_;
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 3;
+    private int score_ = 0;
+    /**
+     * <code>uint32 score = 3;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public int getScore() {
+      return score_;
+    }
+
     public static final int LEVEL_ID_FIELD_NUMBER = 6;
     private int levelId_ = 0;
     /**
@@ -107,32 +129,10 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
       return levelId_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 1;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 1;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int IS_SUCC_FIELD_NUMBER = 12;
-    private boolean isSucc_ = false;
-    /**
-     * <code>bool is_succ = 12;</code>
-     * @return The isSucc.
-     */
-    @java.lang.Override
-    public boolean getIsSucc() {
-      return isSucc_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 10;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 15;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 10;</code>
+     * <code>bool is_new_record = 15;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -154,25 +154,29 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (isSucc_ != false) {
+        output.writeBool(1, isSucc_);
+      }
       if (score_ != 0) {
-        output.writeUInt32(1, score_);
+        output.writeUInt32(3, score_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(6, levelId_);
       }
       if (isNewRecord_ != false) {
-        output.writeBool(10, isNewRecord_);
-      }
-      if (isSucc_ != false) {
-        output.writeBool(12, isSucc_);
+        output.writeBool(15, isNewRecord_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (isSucc_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, isSucc_);
+      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, score_);
+          .computeUInt32Size(3, score_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -180,11 +184,7 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isNewRecord_);
-      }
-      if (isSucc_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isSucc_);
+          .computeBoolSize(15, isNewRecord_);
       }
       return size;
     }
@@ -210,12 +210,12 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
       }
       emu.grasscutter.net.proto.AdventurerStatueDungeonSettleInfo._AdventurerStatueDungeonSettleInfo other = (emu.grasscutter.net.proto.AdventurerStatueDungeonSettleInfo._AdventurerStatueDungeonSettleInfo) obj;
 
-      if (getLevelId()
-          != other.getLevelId()) return false;
-      if (getScore()
-          != other.getScore()) return false;
       if (getIsSucc()
           != other.getIsSucc()) return false;
+      if (getScore()
+          != other.getScore()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -229,13 +229,13 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
       hash = (37 * hash) + IS_SUCC_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsSucc());
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
@@ -370,9 +370,9 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        levelId_ = 0;
-        score_ = 0;
         isSucc_ = false;
+        score_ = 0;
+        levelId_ = 0;
         isNewRecord_ = false;
         return this;
       }
@@ -408,13 +408,13 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.AdventurerStatueDungeonSettleInfo._AdventurerStatueDungeonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.levelId_ = levelId_;
+          result.isSucc_ = isSucc_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.score_ = score_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isSucc_ = isSucc_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isNewRecord_ = isNewRecord_;
@@ -433,14 +433,14 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AdventurerStatueDungeonSettleInfo._AdventurerStatueDungeonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.AdventurerStatueDungeonSettleInfo._AdventurerStatueDungeonSettleInfo.getDefaultInstance()) return this;
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
+        if (other.getIsSucc() != false) {
+          setIsSucc(other.getIsSucc());
         }
         if (other.getScore() != 0) {
           setScore(other.getScore());
         }
-        if (other.getIsSucc() != false) {
-          setIsSucc(other.getIsSucc());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
@@ -470,25 +470,25 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
                 done = true;
                 break;
               case 8: {
+                isSucc_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 24: {
                 score_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 8
+              } // case 24
               case 48: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 48
-              case 80: {
+              case 120: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 80
-              case 96: {
-                isSucc_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 96
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,6 +505,70 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
         return this;
       }
       private int bitField0_;
+
+      private boolean isSucc_ ;
+      /**
+       * <code>bool is_succ = 1;</code>
+       * @return The isSucc.
+       */
+      @java.lang.Override
+      public boolean getIsSucc() {
+        return isSucc_;
+      }
+      /**
+       * <code>bool is_succ = 1;</code>
+       * @param value The isSucc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsSucc(boolean value) {
+
+        isSucc_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_succ = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsSucc() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isSucc_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int score_ ;
+      /**
+       * <code>uint32 score = 3;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+      /**
+       * <code>uint32 score = 3;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(int value) {
+
+        score_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 score = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        score_ = 0;
+        onChanged();
+        return this;
+      }
 
       private int levelId_ ;
       /**
@@ -523,7 +587,7 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -532,79 +596,15 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int score_ ;
-      /**
-       * <code>uint32 score = 1;</code>
-       * @return The score.
-       */
-      @java.lang.Override
-      public int getScore() {
-        return score_;
-      }
-      /**
-       * <code>uint32 score = 1;</code>
-       * @param value The score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScore(int value) {
-
-        score_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 score = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        score_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isSucc_ ;
-      /**
-       * <code>bool is_succ = 12;</code>
-       * @return The isSucc.
-       */
-      @java.lang.Override
-      public boolean getIsSucc() {
-        return isSucc_;
-      }
-      /**
-       * <code>bool is_succ = 12;</code>
-       * @param value The isSucc to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsSucc(boolean value) {
-
-        isSucc_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_succ = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsSucc() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        isSucc_ = false;
+        levelId_ = 0;
         onChanged();
         return this;
       }
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 10;</code>
+       * <code>bool is_new_record = 15;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -612,7 +612,7 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 10;</code>
+       * <code>bool is_new_record = 15;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -624,7 +624,7 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
         return this;
       }
       /**
-       * <code>bool is_new_record = 10;</code>
+       * <code>bool is_new_record = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -701,8 +701,8 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n(_AdventurerStatueDungeonSettleInfo.pro" +
       "to\"m\n\"_AdventurerStatueDungeonSettleInfo" +
-      "\022\020\n\010level_id\030\006 \001(\r\022\r\n\005score\030\001 \001(\r\022\017\n\007is_" +
-      "succ\030\014 \001(\010\022\025\n\ris_new_record\030\n \001(\010B\033\n\031emu" +
+      "\022\017\n\007is_succ\030\001 \001(\010\022\r\n\005score\030\003 \001(\r\022\020\n\010leve" +
+      "l_id\030\006 \001(\r\022\025\n\ris_new_record\030\017 \001(\010B\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -714,7 +714,7 @@ public final class AdventurerStatueDungeonSettleInfo extends com.google.protobuf
     internal_static__AdventurerStatueDungeonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AdventurerStatueDungeonSettleInfo_descriptor,
-        new java.lang.String[] { "LevelId", "Score", "IsSucc", "IsNewRecord", });
+        new java.lang.String[] { "IsSucc", "Score", "LevelId", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

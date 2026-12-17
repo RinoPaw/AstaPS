@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 25485
 message _AvatarGainTraceEffectNotify {
-  uint32 _trace_effect_id = 9;
+  uint32 _trace_effect_id = 13;
 }

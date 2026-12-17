@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MatchReason.proto";
+
+// CmdId: 8741
+message PlayerGeneralMatchDismissNotify {
+  repeated uint32 uid_list = 6;
+  uint32 match_id = 7;
+  MatchReason reason = 15;
+}

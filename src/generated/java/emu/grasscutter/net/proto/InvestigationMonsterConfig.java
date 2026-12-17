@@ -31,22 +31,22 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 group_id = 15;</code>
-     * @return The groupId.
+     * <code>uint32 monster_id = 1;</code>
+     * @return The monsterId.
      */
-    int getGroupId();
+    int getMonsterId();
 
     /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 3;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 monster_id = 5;</code>
-     * @return The monsterId.
+     * <code>uint32 group_id = 4;</code>
+     * @return The groupId.
      */
-    int getMonsterId();
+    int getGroupId();
   }
   /**
    * Protobuf type {@code _InvestigationMonsterConfig}
@@ -90,21 +90,21 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.class, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder.class);
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 15;
-    private int groupId_ = 0;
+    public static final int MONSTER_ID_FIELD_NUMBER = 1;
+    private int monsterId_ = 0;
     /**
-     * <code>uint32 group_id = 15;</code>
-     * @return The groupId.
+     * <code>uint32 monster_id = 1;</code>
+     * @return The monsterId.
      */
     @java.lang.Override
-    public int getGroupId() {
-      return groupId_;
+    public int getMonsterId() {
+      return monsterId_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 13;
+    public static final int SCENE_ID_FIELD_NUMBER = 3;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 3;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -112,15 +112,15 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
       return sceneId_;
     }
 
-    public static final int MONSTER_ID_FIELD_NUMBER = 5;
-    private int monsterId_ = 0;
+    public static final int GROUP_ID_FIELD_NUMBER = 4;
+    private int groupId_ = 0;
     /**
-     * <code>uint32 monster_id = 5;</code>
-     * @return The monsterId.
+     * <code>uint32 group_id = 4;</code>
+     * @return The groupId.
      */
     @java.lang.Override
-    public int getMonsterId() {
-      return monsterId_;
+    public int getGroupId() {
+      return groupId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,13 +138,13 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (monsterId_ != 0) {
-        output.writeUInt32(5, monsterId_);
+        output.writeUInt32(1, monsterId_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(13, sceneId_);
+        output.writeUInt32(3, sceneId_);
       }
       if (groupId_ != 0) {
-        output.writeUInt32(15, groupId_);
+        output.writeUInt32(4, groupId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
       int size = 0;
       if (monsterId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, monsterId_);
+          .computeUInt32Size(1, monsterId_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, sceneId_);
+          .computeUInt32Size(3, sceneId_);
       }
       if (groupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, groupId_);
+          .computeUInt32Size(4, groupId_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig other = (emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig) obj;
 
-      if (getGroupId()
-          != other.getGroupId()) return false;
-      if (getSceneId()
-          != other.getSceneId()) return false;
       if (getMonsterId()
           != other.getMonsterId()) return false;
+      if (getSceneId()
+          != other.getSceneId()) return false;
+      if (getGroupId()
+          != other.getGroupId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGroupId();
-      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSceneId();
       hash = (37 * hash) + MONSTER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getMonsterId();
+      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSceneId();
+      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGroupId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        groupId_ = 0;
-        sceneId_ = 0;
         monsterId_ = 0;
+        sceneId_ = 0;
+        groupId_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.groupId_ = groupId_;
+          result.monsterId_ = monsterId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.sceneId_ = sceneId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.monsterId_ = monsterId_;
+          result.groupId_ = groupId_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig other) {
         if (other == emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance()) return this;
-        if (other.getGroupId() != 0) {
-          setGroupId(other.getGroupId());
+        if (other.getMonsterId() != 0) {
+          setMonsterId(other.getMonsterId());
         }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
         }
-        if (other.getMonsterId() != 0) {
-          setMonsterId(other.getMonsterId());
+        if (other.getGroupId() != 0) {
+          setGroupId(other.getGroupId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +432,21 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 8: {
                 monsterId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 104: {
+              } // case 8
+              case 24: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
-              case 120: {
+              } // case 24
+              case 32: {
                 groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,41 +464,41 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private int groupId_ ;
+      private int monsterId_ ;
       /**
-       * <code>uint32 group_id = 15;</code>
-       * @return The groupId.
+       * <code>uint32 monster_id = 1;</code>
+       * @return The monsterId.
        */
       @java.lang.Override
-      public int getGroupId() {
-        return groupId_;
+      public int getMonsterId() {
+        return monsterId_;
       }
       /**
-       * <code>uint32 group_id = 15;</code>
-       * @param value The groupId to set.
+       * <code>uint32 monster_id = 1;</code>
+       * @param value The monsterId to set.
        * @return This builder for chaining.
        */
-      public Builder setGroupId(int value) {
+      public Builder setMonsterId(int value) {
 
-        groupId_ = value;
+        monsterId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 group_id = 15;</code>
+       * <code>uint32 monster_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGroupId() {
+      public Builder clearMonsterId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        groupId_ = 0;
+        monsterId_ = 0;
         onChanged();
         return this;
       }
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 3;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -506,7 +506,7 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 3;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +518,7 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -528,34 +528,34 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
         return this;
       }
 
-      private int monsterId_ ;
+      private int groupId_ ;
       /**
-       * <code>uint32 monster_id = 5;</code>
-       * @return The monsterId.
+       * <code>uint32 group_id = 4;</code>
+       * @return The groupId.
        */
       @java.lang.Override
-      public int getMonsterId() {
-        return monsterId_;
+      public int getGroupId() {
+        return groupId_;
       }
       /**
-       * <code>uint32 monster_id = 5;</code>
-       * @param value The monsterId to set.
+       * <code>uint32 group_id = 4;</code>
+       * @param value The groupId to set.
        * @return This builder for chaining.
        */
-      public Builder setMonsterId(int value) {
+      public Builder setGroupId(int value) {
 
-        monsterId_ = value;
+        groupId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 monster_id = 5;</code>
+       * <code>uint32 group_id = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMonsterId() {
+      public Builder clearGroupId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        monsterId_ = 0;
+        groupId_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n!_InvestigationMonsterConfig.proto\"U\n\033_" +
-      "InvestigationMonsterConfig\022\020\n\010group_id\030\017" +
-      " \001(\r\022\020\n\010scene_id\030\r \001(\r\022\022\n\nmonster_id\030\005 \001" +
+      "InvestigationMonsterConfig\022\022\n\nmonster_id" +
+      "\030\001 \001(\r\022\020\n\010scene_id\030\003 \001(\r\022\020\n\010group_id\030\004 \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class InvestigationMonsterConfig extends com.google.protobuf.Genera
     internal_static__InvestigationMonsterConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__InvestigationMonsterConfig_descriptor,
-        new java.lang.String[] { "GroupId", "SceneId", "MonsterId", });
+        new java.lang.String[] { "MonsterId", "SceneId", "GroupId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

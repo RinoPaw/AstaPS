@@ -31,34 +31,34 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> 
-        getLevelDataListList();
-    /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
-     */
-    emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo getLevelDataList(int index);
-    /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
-     */
-    int getLevelDataListCount();
-    /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder> 
-        getLevelDataListOrBuilderList();
-    /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
-     */
-    emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder getLevelDataListOrBuilder(
-        int index);
-
-    /**
-     * <code>bool is_gcg_pve_mode_open = 3;</code>
+     * <code>bool is_gcg_pve_mode_open = 8;</code>
      * @return The isGcgPveModeOpen.
      */
     boolean getIsGcgPveModeOpen();
+
+    /**
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry> 
+        getLevelDataListList();
+    /**
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry getLevelDataList(int index);
+    /**
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
+     */
+    int getLevelDataListCount();
+    /**
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder> 
+        getLevelDataListOrBuilderList();
+    /**
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder getLevelDataListOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code _GCGPveDetailInfo}
@@ -103,56 +103,833 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.class, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_DATA_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> levelDataList_;
+    public interface LevelDataEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_GCGPveDetailInfo.LevelDataEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>repeated uint32 affix_list = 4;</code>
+       * @return A list containing the affixList.
+       */
+      java.util.List<java.lang.Integer> getAffixListList();
+      /**
+       * <code>repeated uint32 affix_list = 4;</code>
+       * @return The count of affixList.
+       */
+      int getAffixListCount();
+      /**
+       * <code>repeated uint32 affix_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The affixList at the given index.
+       */
+      int getAffixList(int index);
+
+      /**
+       * <code>uint32 level_id = 9;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+
+      /**
+       * <code>uint32 max_score = 10;</code>
+       * @return The maxScore.
+       */
+      int getMaxScore();
+
+      /**
+       * <code>uint32 game_id = 15;</code>
+       * @return The gameId.
+       */
+      int getGameId();
+    }
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * Protobuf type {@code _GCGPveDetailInfo.LevelDataEntry}
+     */
+    public static final class LevelDataEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_GCGPveDetailInfo.LevelDataEntry)
+        LevelDataEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelDataEntry");
+      }
+      // Use LevelDataEntry.newBuilder() to construct.
+      private LevelDataEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelDataEntry() {
+        affixList_ = emptyIntList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GCGPveDetailInfo.internal_static__GCGPveDetailInfo_LevelDataEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.GCGPveDetailInfo.internal_static__GCGPveDetailInfo_LevelDataEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GCGPveDetailInfo.internal_static__GCGPveDetailInfo_LevelDataEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.class, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder.class);
+      }
+
+      public static final int AFFIX_LIST_FIELD_NUMBER = 4;
+      @SuppressWarnings("serial")
+      private com.google.protobuf.Internal.IntList affixList_ =
+          emptyIntList();
+      /**
+       * <code>repeated uint32 affix_list = 4;</code>
+       * @return A list containing the affixList.
+       */
+      @java.lang.Override
+      public java.util.List<java.lang.Integer>
+          getAffixListList() {
+        return affixList_;
+      }
+      /**
+       * <code>repeated uint32 affix_list = 4;</code>
+       * @return The count of affixList.
+       */
+      public int getAffixListCount() {
+        return affixList_.size();
+      }
+      /**
+       * <code>repeated uint32 affix_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The affixList at the given index.
+       */
+      public int getAffixList(int index) {
+        return affixList_.getInt(index);
+      }
+      private int affixListMemoizedSerializedSize = -1;
+
+      public static final int LEVEL_ID_FIELD_NUMBER = 9;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 9;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      public static final int MAX_SCORE_FIELD_NUMBER = 10;
+      private int maxScore_ = 0;
+      /**
+       * <code>uint32 max_score = 10;</code>
+       * @return The maxScore.
+       */
+      @java.lang.Override
+      public int getMaxScore() {
+        return maxScore_;
+      }
+
+      public static final int GAME_ID_FIELD_NUMBER = 15;
+      private int gameId_ = 0;
+      /**
+       * <code>uint32 game_id = 15;</code>
+       * @return The gameId.
+       */
+      @java.lang.Override
+      public int getGameId() {
+        return gameId_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        getSerializedSize();
+        if (getAffixListList().size() > 0) {
+          output.writeUInt32NoTag(34);
+          output.writeUInt32NoTag(affixListMemoizedSerializedSize);
+        }
+        for (int i = 0; i < affixList_.size(); i++) {
+          output.writeUInt32NoTag(affixList_.getInt(i));
+        }
+        if (levelId_ != 0) {
+          output.writeUInt32(9, levelId_);
+        }
+        if (maxScore_ != 0) {
+          output.writeUInt32(10, maxScore_);
+        }
+        if (gameId_ != 0) {
+          output.writeUInt32(15, gameId_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        {
+          int dataSize = 0;
+          for (int i = 0; i < affixList_.size(); i++) {
+            dataSize += com.google.protobuf.CodedOutputStream
+              .computeUInt32SizeNoTag(affixList_.getInt(i));
+          }
+          size += dataSize;
+          if (!getAffixListList().isEmpty()) {
+            size += 1;
+            size += com.google.protobuf.CodedOutputStream
+                .computeInt32SizeNoTag(dataSize);
+          }
+          affixListMemoizedSerializedSize = dataSize;
+        }
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(9, levelId_);
+        }
+        if (maxScore_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(10, maxScore_);
+        }
+        if (gameId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(15, gameId_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry other = (emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry) obj;
+
+        if (!getAffixListList()
+            .equals(other.getAffixListList())) return false;
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (getMaxScore()
+            != other.getMaxScore()) return false;
+        if (getGameId()
+            != other.getGameId()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        if (getAffixListCount() > 0) {
+          hash = (37 * hash) + AFFIX_LIST_FIELD_NUMBER;
+          hash = (53 * hash) + getAffixListList().hashCode();
+        }
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
+        hash = (53 * hash) + getMaxScore();
+        hash = (37 * hash) + GAME_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getGameId();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _GCGPveDetailInfo.LevelDataEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_GCGPveDetailInfo.LevelDataEntry)
+          emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.GCGPveDetailInfo.internal_static__GCGPveDetailInfo_LevelDataEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.GCGPveDetailInfo.internal_static__GCGPveDetailInfo_LevelDataEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.class, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          affixList_ = emptyIntList();
+          levelId_ = 0;
+          maxScore_ = 0;
+          gameId_ = 0;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.GCGPveDetailInfo.internal_static__GCGPveDetailInfo_LevelDataEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry build() {
+          emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry buildPartial() {
+          emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry result = new emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            affixList_.makeImmutable();
+            result.affixList_ = affixList_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.levelId_ = levelId_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.maxScore_ = maxScore_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.gameId_ = gameId_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry other) {
+          if (other == emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.getDefaultInstance()) return this;
+          if (!other.affixList_.isEmpty()) {
+            if (affixList_.isEmpty()) {
+              affixList_ = other.affixList_;
+              affixList_.makeImmutable();
+              bitField0_ |= 0x00000001;
+            } else {
+              ensureAffixListIsMutable();
+              affixList_.addAll(other.affixList_);
+            }
+            onChanged();
+          }
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          if (other.getMaxScore() != 0) {
+            setMaxScore(other.getMaxScore());
+          }
+          if (other.getGameId() != 0) {
+            setGameId(other.getGameId());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 32: {
+                  int v = input.readUInt32();
+                  ensureAffixListIsMutable();
+                  affixList_.addInt(v);
+                  break;
+                } // case 32
+                case 34: {
+                  int length = input.readRawVarint32();
+                  int limit = input.pushLimit(length);
+                  ensureAffixListIsMutable();
+                  while (input.getBytesUntilLimit() > 0) {
+                    affixList_.addInt(input.readUInt32());
+                  }
+                  input.popLimit(limit);
+                  break;
+                } // case 34
+                case 72: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 72
+                case 80: {
+                  maxScore_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 80
+                case 120: {
+                  gameId_ = input.readUInt32();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 120
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
+        private void ensureAffixListIsMutable() {
+          if (!affixList_.isModifiable()) {
+            affixList_ = makeMutableCopy(affixList_);
+          }
+          bitField0_ |= 0x00000001;
+        }
+        /**
+         * <code>repeated uint32 affix_list = 4;</code>
+         * @return A list containing the affixList.
+         */
+        public java.util.List<java.lang.Integer>
+            getAffixListList() {
+          affixList_.makeImmutable();
+          return affixList_;
+        }
+        /**
+         * <code>repeated uint32 affix_list = 4;</code>
+         * @return The count of affixList.
+         */
+        public int getAffixListCount() {
+          return affixList_.size();
+        }
+        /**
+         * <code>repeated uint32 affix_list = 4;</code>
+         * @param index The index of the element to return.
+         * @return The affixList at the given index.
+         */
+        public int getAffixList(int index) {
+          return affixList_.getInt(index);
+        }
+        /**
+         * <code>repeated uint32 affix_list = 4;</code>
+         * @param index The index to set the value at.
+         * @param value The affixList to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAffixList(
+            int index, int value) {
+
+          ensureAffixListIsMutable();
+          affixList_.setInt(index, value);
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 affix_list = 4;</code>
+         * @param value The affixList to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAffixList(int value) {
+
+          ensureAffixListIsMutable();
+          affixList_.addInt(value);
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 affix_list = 4;</code>
+         * @param values The affixList to add.
+         * @return This builder for chaining.
+         */
+        public Builder addAllAffixList(
+            java.lang.Iterable<? extends java.lang.Integer> values) {
+          ensureAffixListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, affixList_);
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>repeated uint32 affix_list = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearAffixList() {
+          affixList_ = emptyIntList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+          return this;
+        }
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 9;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 9;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 9;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int maxScore_ ;
+        /**
+         * <code>uint32 max_score = 10;</code>
+         * @return The maxScore.
+         */
+        @java.lang.Override
+        public int getMaxScore() {
+          return maxScore_;
+        }
+        /**
+         * <code>uint32 max_score = 10;</code>
+         * @param value The maxScore to set.
+         * @return This builder for chaining.
+         */
+        public Builder setMaxScore(int value) {
+
+          maxScore_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 max_score = 10;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearMaxScore() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          maxScore_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int gameId_ ;
+        /**
+         * <code>uint32 game_id = 15;</code>
+         * @return The gameId.
+         */
+        @java.lang.Override
+        public int getGameId() {
+          return gameId_;
+        }
+        /**
+         * <code>uint32 game_id = 15;</code>
+         * @param value The gameId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setGameId(int value) {
+
+          gameId_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 game_id = 15;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearGameId() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          gameId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_GCGPveDetailInfo.LevelDataEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_GCGPveDetailInfo.LevelDataEntry)
+      private static final emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry();
+      }
+
+      public static emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelDataEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelDataEntry>() {
+        @java.lang.Override
+        public LevelDataEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelDataEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelDataEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 8;
+    private boolean isGcgPveModeOpen_ = false;
+    /**
+     * <code>bool is_gcg_pve_mode_open = 8;</code>
+     * @return The isGcgPveModeOpen.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> getLevelDataListList() {
+    public boolean getIsGcgPveModeOpen() {
+      return isGcgPveModeOpen_;
+    }
+
+    public static final int LEVEL_DATA_LIST_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry> levelDataList_;
+    /**
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry> getLevelDataListList() {
       return levelDataList_;
     }
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder> 
         getLevelDataListOrBuilderList() {
       return levelDataList_;
     }
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
      */
     @java.lang.Override
     public int getLevelDataListCount() {
       return levelDataList_.size();
     }
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo getLevelDataList(int index) {
+    public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry getLevelDataList(int index) {
       return levelDataList_.get(index);
     }
     /**
-     * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+     * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder getLevelDataListOrBuilder(
+    public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder getLevelDataListOrBuilder(
         int index) {
       return levelDataList_.get(index);
-    }
-
-    public static final int IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER = 3;
-    private boolean isGcgPveModeOpen_ = false;
-    /**
-     * <code>bool is_gcg_pve_mode_open = 3;</code>
-     * @return The isGcgPveModeOpen.
-     */
-    @java.lang.Override
-    public boolean getIsGcgPveModeOpen() {
-      return isGcgPveModeOpen_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -170,10 +947,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isGcgPveModeOpen_ != false) {
-        output.writeBool(3, isGcgPveModeOpen_);
+        output.writeBool(8, isGcgPveModeOpen_);
       }
       for (int i = 0; i < levelDataList_.size(); i++) {
-        output.writeMessage(5, levelDataList_.get(i));
+        output.writeMessage(10, levelDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +958,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (isGcgPveModeOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isGcgPveModeOpen_);
+          .computeBoolSize(8, isGcgPveModeOpen_);
       }
 
           {
@@ -216,10 +993,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo other = (emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo) obj;
 
-      if (!getLevelDataListList()
-          .equals(other.getLevelDataListList())) return false;
       if (getIsGcgPveModeOpen()
           != other.getIsGcgPveModeOpen()) return false;
+      if (!getLevelDataListList()
+          .equals(other.getLevelDataListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,13 +1008,13 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsGcgPveModeOpen());
       if (getLevelDataListCount() > 0) {
         hash = (37 * hash) + LEVEL_DATA_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getLevelDataListList().hashCode();
       }
-      hash = (37 * hash) + IS_GCG_PVE_MODE_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsGcgPveModeOpen());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,14 +1146,14 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isGcgPveModeOpen_ = false;
         if (levelDataListBuilder_ == null) {
           levelDataList_ = java.util.Collections.emptyList();
         } else {
           levelDataList_ = null;
           levelDataListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isGcgPveModeOpen_ = false;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -411,9 +1188,9 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo result) {
         if (levelDataListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             levelDataList_ = java.util.Collections.unmodifiableList(levelDataList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.levelDataList_ = levelDataList_;
         } else {
@@ -423,7 +1200,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
 
       private void buildPartial0(emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.isGcgPveModeOpen_ = isGcgPveModeOpen_;
         }
       }
@@ -440,11 +1217,14 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo other) {
         if (other == emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.getDefaultInstance()) return this;
+        if (other.getIsGcgPveModeOpen() != false) {
+          setIsGcgPveModeOpen(other.getIsGcgPveModeOpen());
+        }
         if (levelDataListBuilder_ == null) {
           if (!other.levelDataList_.isEmpty()) {
             if (levelDataList_.isEmpty()) {
               levelDataList_ = other.levelDataList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureLevelDataListIsMutable();
               levelDataList_.addAll(other.levelDataList_);
@@ -457,7 +1237,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
               levelDataListBuilder_.dispose();
               levelDataListBuilder_ = null;
               levelDataList_ = other.levelDataList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               levelDataListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetLevelDataListFieldBuilder() : null;
@@ -465,9 +1245,6 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
               levelDataListBuilder_.addAllMessages(other.levelDataList_);
             }
           }
-        }
-        if (other.getIsGcgPveModeOpen() != false) {
-          setIsGcgPveModeOpen(other.getIsGcgPveModeOpen());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -493,15 +1270,15 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 64: {
                 isGcgPveModeOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 42: {
-                emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo m =
+              } // case 64
+              case 82: {
+                emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.parser(),
+                        emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.parser(),
                         extensionRegistry);
                 if (levelDataListBuilder_ == null) {
                   ensureLevelDataListIsMutable();
@@ -510,7 +1287,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
                   levelDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -528,22 +1305,54 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> levelDataList_ =
+      private boolean isGcgPveModeOpen_ ;
+      /**
+       * <code>bool is_gcg_pve_mode_open = 8;</code>
+       * @return The isGcgPveModeOpen.
+       */
+      @java.lang.Override
+      public boolean getIsGcgPveModeOpen() {
+        return isGcgPveModeOpen_;
+      }
+      /**
+       * <code>bool is_gcg_pve_mode_open = 8;</code>
+       * @param value The isGcgPveModeOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsGcgPveModeOpen(boolean value) {
+
+        isGcgPveModeOpen_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_gcg_pve_mode_open = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsGcgPveModeOpen() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isGcgPveModeOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry> levelDataList_ =
         java.util.Collections.emptyList();
       private void ensureLevelDataListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          levelDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo>(levelDataList_);
-          bitField0_ |= 0x00000001;
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          levelDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry>(levelDataList_);
+          bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder> levelDataListBuilder_;
+          emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder> levelDataListBuilder_;
 
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> getLevelDataListList() {
+      public java.util.List<emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry> getLevelDataListList() {
         if (levelDataListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelDataList_);
         } else {
@@ -551,7 +1360,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
       public int getLevelDataListCount() {
         if (levelDataListBuilder_ == null) {
@@ -561,9 +1370,9 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
-      public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo getLevelDataList(int index) {
+      public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry getLevelDataList(int index) {
         if (levelDataListBuilder_ == null) {
           return levelDataList_.get(index);
         } else {
@@ -571,10 +1380,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
       public Builder setLevelDataList(
-          int index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo value) {
+          int index, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry value) {
         if (levelDataListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelDataListIsMutable();
@@ -586,10 +1395,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
       public Builder setLevelDataList(
-          int index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder builderForValue) {
         if (levelDataListBuilder_ == null) {
           ensureLevelDataListIsMutable();
           levelDataList_.set(index, builderForValue.build());
@@ -600,9 +1409,9 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
-      public Builder addLevelDataList(emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo value) {
+      public Builder addLevelDataList(emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry value) {
         if (levelDataListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelDataListIsMutable();
@@ -614,10 +1423,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
       public Builder addLevelDataList(
-          int index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo value) {
+          int index, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry value) {
         if (levelDataListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelDataListIsMutable();
@@ -629,10 +1438,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
       public Builder addLevelDataList(
-          emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder builderForValue) {
+          emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder builderForValue) {
         if (levelDataListBuilder_ == null) {
           ensureLevelDataListIsMutable();
           levelDataList_.add(builderForValue.build());
@@ -643,10 +1452,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
       public Builder addLevelDataList(
-          int index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder builderForValue) {
         if (levelDataListBuilder_ == null) {
           ensureLevelDataListIsMutable();
           levelDataList_.add(index, builderForValue.build());
@@ -657,10 +1466,10 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
       public Builder addAllLevelDataList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry> values) {
         if (levelDataListBuilder_ == null) {
           ensureLevelDataListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -672,12 +1481,12 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
       public Builder clearLevelDataList() {
         if (levelDataListBuilder_ == null) {
           levelDataList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           levelDataListBuilder_.clear();
@@ -685,7 +1494,7 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
       public Builder removeLevelDataList(int index) {
         if (levelDataListBuilder_ == null) {
@@ -698,16 +1507,16 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
-      public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder getLevelDataListBuilder(
+      public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder getLevelDataListBuilder(
           int index) {
         return internalGetLevelDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
-      public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder getLevelDataListOrBuilder(
+      public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder getLevelDataListOrBuilder(
           int index) {
         if (levelDataListBuilder_ == null) {
           return levelDataList_.get(index);  } else {
@@ -715,9 +1524,9 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder> 
            getLevelDataListOrBuilderList() {
         if (levelDataListBuilder_ != null) {
           return levelDataListBuilder_.getMessageOrBuilderList();
@@ -726,72 +1535,40 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
-      public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder addLevelDataListBuilder() {
+      public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder addLevelDataListBuilder() {
         return internalGetLevelDataListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.getDefaultInstance());
+            emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
-      public emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder addLevelDataListBuilder(
+      public emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder addLevelDataListBuilder(
           int index) {
         return internalGetLevelDataListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.getDefaultInstance());
+            index, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .GCGPVELevelDataInfo level_data_list = 5;</code>
+       * <code>repeated ._GCGPveDetailInfo.LevelDataEntry level_data_list = 10;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder> 
            getLevelDataListBuilderList() {
         return internalGetLevelDataListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder> 
+          emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder> 
           internalGetLevelDataListFieldBuilder() {
         if (levelDataListBuilder_ == null) {
           levelDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfo.Builder, emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.GCGPVELevelDataInfoOrBuilder>(
+              emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntry.Builder, emu.grasscutter.net.proto.GCGPveDetailInfo._GCGPveDetailInfo.LevelDataEntryOrBuilder>(
                   levelDataList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           levelDataList_ = null;
         }
         return levelDataListBuilder_;
-      }
-
-      private boolean isGcgPveModeOpen_ ;
-      /**
-       * <code>bool is_gcg_pve_mode_open = 3;</code>
-       * @return The isGcgPveModeOpen.
-       */
-      @java.lang.Override
-      public boolean getIsGcgPveModeOpen() {
-        return isGcgPveModeOpen_;
-      }
-      /**
-       * <code>bool is_gcg_pve_mode_open = 3;</code>
-       * @param value The isGcgPveModeOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsGcgPveModeOpen(boolean value) {
-
-        isGcgPveModeOpen_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_gcg_pve_mode_open = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsGcgPveModeOpen() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isGcgPveModeOpen_ = false;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:_GCGPveDetailInfo)
@@ -850,6 +1627,11 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__GCGPveDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__GCGPveDetailInfo_LevelDataEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__GCGPveDetailInfo_LevelDataEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -859,25 +1641,31 @@ public final class GCGPveDetailInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027_GCGPveDetailInfo.proto\032\031GCGPVELevelDa" +
-      "taInfo.proto\"`\n\021_GCGPveDetailInfo\022-\n\017lev" +
-      "el_data_list\030\005 \003(\0132\024.GCGPVELevelDataInfo" +
-      "\022\034\n\024is_gcg_pve_mode_open\030\003 \001(\010B\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "\n\027_GCGPveDetailInfo.proto\"\311\001\n\021_GCGPveDet" +
+      "ailInfo\022\034\n\024is_gcg_pve_mode_open\030\010 \001(\010\022:\n" +
+      "\017level_data_list\030\n \003(\0132!._GCGPveDetailIn" +
+      "fo.LevelDataEntry\032Z\n\016LevelDataEntry\022\022\n\na" +
+      "ffix_list\030\004 \003(\r\022\020\n\010level_id\030\t \001(\r\022\021\n\tmax" +
+      "_score\030\n \001(\r\022\017\n\007game_id\030\017 \001(\rB\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.getDescriptor(),
         });
     internal_static__GCGPveDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__GCGPveDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__GCGPveDetailInfo_descriptor,
-        new java.lang.String[] { "LevelDataList", "IsGcgPveModeOpen", });
+        new java.lang.String[] { "IsGcgPveModeOpen", "LevelDataList", });
+    internal_static__GCGPveDetailInfo_LevelDataEntry_descriptor =
+      internal_static__GCGPveDetailInfo_descriptor.getNestedType(0);
+    internal_static__GCGPveDetailInfo_LevelDataEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__GCGPveDetailInfo_LevelDataEntry_descriptor,
+        new java.lang.String[] { "AffixList", "LevelId", "MaxScore", "GameId", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.GCGPVELevelDataInfoOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

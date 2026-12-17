@@ -2,8 +2,16 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "OCECKEMKIGJ.proto";
-
 message _MonsterVsMonsterDetailInfo {
-  repeated OCECKEMKIGJ level_info_list = 1;
+  message LevelInfoEntry {
+    uint32 level_id = 1;
+    bool is_unlock = 2;
+    bool is_played = 3;
+    bool is_finished = 4;
+    uint32 KFLCAEJAJJG = 5;
+    uint32 OJCPCJIDPNJ = 6;
+    uint32 OELKJKNNNHK = 7;
+    repeated uint32 FAJFDEJLDJJ = 8;
+  }
+  repeated _MonsterVsMonsterDetailInfo.LevelInfoEntry level_info_list = 1;
 }

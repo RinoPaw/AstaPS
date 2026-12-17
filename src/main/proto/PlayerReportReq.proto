@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReportReasonType.proto";
+import "_ReportReasonSubtype.proto";
+
+// CmdId: 4687
+message PlayerReportReq {
+  uint32 target_uid = 1;
+  ReportReasonType reason = 3;
+  uint32 target_home_module_id = 6;
+  _ReportReasonSubtype _sub_reason = 9;
+  string content = 13;
+  string target_home_module_name = 15;
+}

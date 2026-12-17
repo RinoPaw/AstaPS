@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 25635
 message ForgeStartRsp {
-  int32 retcode = 14;
+  int32 retcode = 7;
 }

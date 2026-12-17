@@ -31,25 +31,25 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo> 
         getPlayInfoListList();
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo getPlayInfoList(int index);
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     int getPlayInfoListCount();
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfoOrBuilder> 
         getPlayInfoListOrBuilderList();
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfoOrBuilder getPlayInfoListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.ClientPlayData._ClientPlayData.class, emu.grasscutter.net.proto.ClientPlayData._ClientPlayData.Builder.class);
     }
 
-    public static final int PLAY_INFO_LIST_FIELD_NUMBER = 2;
+    public static final int PLAY_INFO_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo> playInfoList_;
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo> getPlayInfoListList() {
       return playInfoList_;
     }
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
       return playInfoList_;
     }
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     @java.lang.Override
     public int getPlayInfoListCount() {
       return playInfoList_.size();
     }
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo getPlayInfoList(int index) {
       return playInfoList_.get(index);
     }
     /**
-     * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+     * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfoOrBuilder getPlayInfoListOrBuilder(
@@ -153,7 +153,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < playInfoList_.size(); i++) {
-        output.writeMessage(2, playInfoList_.get(i));
+        output.writeMessage(15, playInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 122: {
                 emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.parser(),
@@ -469,7 +469,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
                   playInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo, emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.Builder, emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfoOrBuilder> playInfoListBuilder_;
 
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo> getPlayInfoListList() {
         if (playInfoListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public int getPlayInfoListCount() {
         if (playInfoListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo getPlayInfoList(int index) {
         if (playInfoListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public Builder setPlayInfoList(
           int index, emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo value) {
@@ -545,7 +545,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public Builder setPlayInfoList(
           int index, emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public Builder addPlayInfoList(emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo value) {
         if (playInfoListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public Builder addPlayInfoList(
           int index, emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo value) {
@@ -588,7 +588,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public Builder addPlayInfoList(
           emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public Builder addPlayInfoList(
           int index, emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public Builder addAllPlayInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo> values) {
@@ -631,7 +631,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public Builder clearPlayInfoList() {
         if (playInfoListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public Builder removePlayInfoList(int index) {
         if (playInfoListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.Builder getPlayInfoListBuilder(
           int index) {
         return internalGetPlayInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfoOrBuilder getPlayInfoListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfoOrBuilder> 
            getPlayInfoListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.Builder addPlayInfoListBuilder() {
         return internalGetPlayInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.Builder addPlayInfoListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ClientPlayInfo play_info_list = 2;</code>
+       * <code>repeated ._ClientPlayInfo play_info_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ClientPlayInfo._ClientPlayInfo.Builder> 
            getPlayInfoListBuilderList() {
@@ -788,7 +788,7 @@ public final class ClientPlayData extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\025_ClientPlayData.proto\032\025_ClientPlayInfo" +
       ".proto\";\n\017_ClientPlayData\022(\n\016play_info_l" +
-      "ist\030\002 \003(\0132\020._ClientPlayInfoB\033\n\031emu.grass" +
+      "ist\030\017 \003(\0132\020._ClientPlayInfoB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

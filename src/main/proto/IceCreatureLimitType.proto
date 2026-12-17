@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum IceCreatureLimitType {
+  ICE_CREATURE_LIMIT_TYPE_NONE = 0;
+  ICE_CREATURE_LIMIT_TYPE_AREA_LIMIT = 1;
+  ICE_CREATURE_LIMIT_TYPE_COST_LIMIT = 2;
+}

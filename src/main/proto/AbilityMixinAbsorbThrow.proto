@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AbsorbOp.proto";
+import "_ThrowOp.proto";
+
+message AbilityMixinAbsorbThrow {
+  oneof detail {
+    _AbsorbOp absorb_op = 3;
+    _ThrowOp throw_op = 10;
+  }
+}

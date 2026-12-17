@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BJIAMNCDDIJ.proto";
+import "EIOADNHKGIL.proto";
+
+message IIOINGAMMII {
+  string key = 1;
+  float CLCJKEKPHNH = 2;
+  uint64 HOPBOCBBDPM = 3;
+  uint64 GIDDGGBHMPM = 4;
+  bool JKDJNNACJFD = 5;
+  BJIAMNCDDIJ status = 6;
+  float LOPPEONLJPA = 7;
+  EIOADNHKGIL EDNDHOPLGPH = 8;
+}

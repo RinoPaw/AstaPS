@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalFloatLimitPairData.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondLocalSkillPreTargetingRangeBasicSettingsData {
+  bool enable_targeting_area = 501;
+  int32 targeting_area_shape = 502;
+  bool enable_range_change_over_time = 503;
+  float radius = 504;
+  float height = 505;
+  float length = 506;
+  float width = 507;
+  float angle = 508;
+  float change_time = 509;
+  BeyondLocalFloatLimitPairData radius_range = 510;
+  BeyondLocalFloatLimitPairData height_range = 511;
+  BeyondLocalFloatLimitPairData angle_range = 512;
+  BeyondLocalFloatLimitPairData width_range = 513;
+  BeyondLocalFloatLimitPairData length_range = 514;
+  int32 mount_object_type = 515;
+  int32 JBGCFNLJMLO = 516;
+  float y_axis_rotation_offset = 517;
+  BeyondVector3Config offset = 518;
+  bool enable_preview_area = 519;
+}

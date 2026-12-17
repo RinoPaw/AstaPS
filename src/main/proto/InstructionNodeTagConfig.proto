@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InstructionNodeFunctionConfig.proto";
+import "InstructionNodeTagKind.proto";
+import "_ConfigBreakStruct.proto";
+import "_ConfigFireSignal.proto";
+import "_ConfigMakeStruct.proto";
+import "_ConfigPinVisibilityController.proto";
+import "_ConfigPinVisibilityControllerV2.proto";
+import "_ConfigSetStructMember.proto";
+import "_ConfigSignalEvent.proto";
+import "_ConfigToScriptFireSignal.proto";
+
+message InstructionNodeTagConfig {
+  InstructionNodeTagKind tag_type = 1;
+  bool KKPIAFMGPBF = 2;
+  oneof detail {
+    _ConfigPinVisibilityController config_pin_visibility_controller = 100;
+    _ConfigFireSignal config_fire_signal = 101;
+    _ConfigSignalEvent config_signal_event = 102;
+    InstructionNodeFunctionConfig config_function = 103;
+    _ConfigMakeStruct config_make_struct = 104;
+    _ConfigBreakStruct config_break_struct = 105;
+    _ConfigSetStructMember config_set_struct_member = 106;
+    _ConfigPinVisibilityControllerV2 config_pin_visibility_controller_v2 = 107;
+    _ConfigToScriptFireSignal config_to_script_fire_signal = 108;
+  }
+}

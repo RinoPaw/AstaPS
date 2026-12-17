@@ -31,58 +31,58 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector djinn_pos = 14;</code>
-     * @return Whether the djinnPos field is set.
-     */
-    boolean hasDjinnPos();
-    /**
-     * <code>.Vector djinn_pos = 14;</code>
-     * @return The djinnPos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos();
-    /**
-     * <code>.Vector djinn_pos = 14;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder();
-
-    /**
-     * <code>.Vector djinn_rot = 7;</code>
+     * <code>.Vector djinn_rot = 2;</code>
      * @return Whether the djinnRot field is set.
      */
     boolean hasDjinnRot();
     /**
-     * <code>.Vector djinn_rot = 7;</code>
+     * <code>.Vector djinn_rot = 2;</code>
      * @return The djinnRot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnRot();
     /**
-     * <code>.Vector djinn_rot = 7;</code>
+     * <code>.Vector djinn_rot = 2;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnRotOrBuilder();
 
     /**
-     * <code>uint32 uid = 10;</code>
-     * @return The uid.
-     */
-    int getUid();
-
-    /**
-     * <code>fixed32 next_open_time = 5;</code>
+     * <code>fixed32 next_open_time = 4;</code>
      * @return The nextOpenTime.
      */
     int getNextOpenTime();
 
     /**
-     * <code>fixed32 next_guest_open_time = 1;</code>
+     * <code>uint32 uid = 6;</code>
+     * @return The uid.
+     */
+    int getUid();
+
+    /**
+     * <code>fixed32 next_guest_open_time = 7;</code>
      * @return The nextGuestOpenTime.
      */
     int getNextGuestOpenTime();
 
     /**
-     * <code>fixed32 next_close_time = 3;</code>
+     * <code>fixed32 next_close_time = 11;</code>
      * @return The nextCloseTime.
      */
     int getNextCloseTime();
+
+    /**
+     * <code>.Vector djinn_pos = 12;</code>
+     * @return Whether the djinnPos field is set.
+     */
+    boolean hasDjinnPos();
+    /**
+     * <code>.Vector djinn_pos = 12;</code>
+     * @return The djinnPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos();
+    /**
+     * <code>.Vector djinn_pos = 12;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder();
   }
   /**
    * Protobuf type {@code HomeLimitedShopInfo}
@@ -127,44 +127,18 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int DJINN_POS_FIELD_NUMBER = 14;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector djinnPos_;
-    /**
-     * <code>.Vector djinn_pos = 14;</code>
-     * @return Whether the djinnPos field is set.
-     */
-    @java.lang.Override
-    public boolean hasDjinnPos() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector djinn_pos = 14;</code>
-     * @return The djinnPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos() {
-      return djinnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
-    }
-    /**
-     * <code>.Vector djinn_pos = 14;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder() {
-      return djinnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
-    }
-
-    public static final int DJINN_ROT_FIELD_NUMBER = 7;
+    public static final int DJINN_ROT_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector djinnRot_;
     /**
-     * <code>.Vector djinn_rot = 7;</code>
+     * <code>.Vector djinn_rot = 2;</code>
      * @return Whether the djinnRot field is set.
      */
     @java.lang.Override
     public boolean hasDjinnRot() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector djinn_rot = 7;</code>
+     * <code>.Vector djinn_rot = 2;</code>
      * @return The djinnRot.
      */
     @java.lang.Override
@@ -172,28 +146,17 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
       return djinnRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnRot_;
     }
     /**
-     * <code>.Vector djinn_rot = 7;</code>
+     * <code>.Vector djinn_rot = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnRotOrBuilder() {
       return djinnRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnRot_;
     }
 
-    public static final int UID_FIELD_NUMBER = 10;
-    private int uid_ = 0;
-    /**
-     * <code>uint32 uid = 10;</code>
-     * @return The uid.
-     */
-    @java.lang.Override
-    public int getUid() {
-      return uid_;
-    }
-
-    public static final int NEXT_OPEN_TIME_FIELD_NUMBER = 5;
+    public static final int NEXT_OPEN_TIME_FIELD_NUMBER = 4;
     private int nextOpenTime_ = 0;
     /**
-     * <code>fixed32 next_open_time = 5;</code>
+     * <code>fixed32 next_open_time = 4;</code>
      * @return The nextOpenTime.
      */
     @java.lang.Override
@@ -201,10 +164,21 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
       return nextOpenTime_;
     }
 
-    public static final int NEXT_GUEST_OPEN_TIME_FIELD_NUMBER = 1;
+    public static final int UID_FIELD_NUMBER = 6;
+    private int uid_ = 0;
+    /**
+     * <code>uint32 uid = 6;</code>
+     * @return The uid.
+     */
+    @java.lang.Override
+    public int getUid() {
+      return uid_;
+    }
+
+    public static final int NEXT_GUEST_OPEN_TIME_FIELD_NUMBER = 7;
     private int nextGuestOpenTime_ = 0;
     /**
-     * <code>fixed32 next_guest_open_time = 1;</code>
+     * <code>fixed32 next_guest_open_time = 7;</code>
      * @return The nextGuestOpenTime.
      */
     @java.lang.Override
@@ -212,15 +186,41 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
       return nextGuestOpenTime_;
     }
 
-    public static final int NEXT_CLOSE_TIME_FIELD_NUMBER = 3;
+    public static final int NEXT_CLOSE_TIME_FIELD_NUMBER = 11;
     private int nextCloseTime_ = 0;
     /**
-     * <code>fixed32 next_close_time = 3;</code>
+     * <code>fixed32 next_close_time = 11;</code>
      * @return The nextCloseTime.
      */
     @java.lang.Override
     public int getNextCloseTime() {
       return nextCloseTime_;
+    }
+
+    public static final int DJINN_POS_FIELD_NUMBER = 12;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector djinnPos_;
+    /**
+     * <code>.Vector djinn_pos = 12;</code>
+     * @return Whether the djinnPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasDjinnPos() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.Vector djinn_pos = 12;</code>
+     * @return The djinnPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos() {
+      return djinnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
+    }
+    /**
+     * <code>.Vector djinn_pos = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder() {
+      return djinnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -237,51 +237,51 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (nextGuestOpenTime_ != 0) {
-        output.writeFixed32(1, nextGuestOpenTime_);
-      }
-      if (nextCloseTime_ != 0) {
-        output.writeFixed32(3, nextCloseTime_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(2, getDjinnRot());
       }
       if (nextOpenTime_ != 0) {
-        output.writeFixed32(5, nextOpenTime_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(7, getDjinnRot());
+        output.writeFixed32(4, nextOpenTime_);
       }
       if (uid_ != 0) {
-        output.writeUInt32(10, uid_);
+        output.writeUInt32(6, uid_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getDjinnPos());
+      if (nextGuestOpenTime_ != 0) {
+        output.writeFixed32(7, nextGuestOpenTime_);
+      }
+      if (nextCloseTime_ != 0) {
+        output.writeFixed32(11, nextCloseTime_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(12, getDjinnPos());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (nextGuestOpenTime_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(1, nextGuestOpenTime_);
-      }
-      if (nextCloseTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(3, nextCloseTime_);
+          .computeMessageSize(2, getDjinnRot());
       }
       if (nextOpenTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(5, nextOpenTime_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getDjinnRot());
+          .computeFixed32Size(4, nextOpenTime_);
       }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, uid_);
+          .computeUInt32Size(6, uid_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (nextGuestOpenTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getDjinnPos());
+          .computeFixed32Size(7, nextGuestOpenTime_);
+      }
+      if (nextCloseTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFixed32Size(11, nextCloseTime_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(12, getDjinnPos());
       }
       return size;
     }
@@ -307,24 +307,24 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo other = (emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo) obj;
 
-      if (hasDjinnPos() != other.hasDjinnPos()) return false;
-      if (hasDjinnPos()) {
-        if (!getDjinnPos()
-            .equals(other.getDjinnPos())) return false;
-      }
       if (hasDjinnRot() != other.hasDjinnRot()) return false;
       if (hasDjinnRot()) {
         if (!getDjinnRot()
             .equals(other.getDjinnRot())) return false;
       }
-      if (getUid()
-          != other.getUid()) return false;
       if (getNextOpenTime()
           != other.getNextOpenTime()) return false;
+      if (getUid()
+          != other.getUid()) return false;
       if (getNextGuestOpenTime()
           != other.getNextGuestOpenTime()) return false;
       if (getNextCloseTime()
           != other.getNextCloseTime()) return false;
+      if (hasDjinnPos() != other.hasDjinnPos()) return false;
+      if (hasDjinnPos()) {
+        if (!getDjinnPos()
+            .equals(other.getDjinnPos())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -336,22 +336,22 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasDjinnPos()) {
-        hash = (37 * hash) + DJINN_POS_FIELD_NUMBER;
-        hash = (53 * hash) + getDjinnPos().hashCode();
-      }
       if (hasDjinnRot()) {
         hash = (37 * hash) + DJINN_ROT_FIELD_NUMBER;
         hash = (53 * hash) + getDjinnRot().hashCode();
       }
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
       hash = (37 * hash) + NEXT_OPEN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getNextOpenTime();
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
       hash = (37 * hash) + NEXT_GUEST_OPEN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getNextGuestOpenTime();
       hash = (37 * hash) + NEXT_CLOSE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getNextCloseTime();
+      if (hasDjinnPos()) {
+        hash = (37 * hash) + DJINN_POS_FIELD_NUMBER;
+        hash = (53 * hash) + getDjinnPos().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -482,28 +482,28 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetDjinnPosFieldBuilder();
           internalGetDjinnRotFieldBuilder();
+          internalGetDjinnPosFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        djinnPos_ = null;
-        if (djinnPosBuilder_ != null) {
-          djinnPosBuilder_.dispose();
-          djinnPosBuilder_ = null;
-        }
         djinnRot_ = null;
         if (djinnRotBuilder_ != null) {
           djinnRotBuilder_.dispose();
           djinnRotBuilder_ = null;
         }
-        uid_ = 0;
         nextOpenTime_ = 0;
+        uid_ = 0;
         nextGuestOpenTime_ = 0;
         nextCloseTime_ = 0;
+        djinnPos_ = null;
+        if (djinnPosBuilder_ != null) {
+          djinnPosBuilder_.dispose();
+          djinnPosBuilder_ = null;
+        }
         return this;
       }
 
@@ -539,28 +539,28 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.djinnPos_ = djinnPosBuilder_ == null
-              ? djinnPos_
-              : djinnPosBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.djinnRot_ = djinnRotBuilder_ == null
               ? djinnRot_
               : djinnRotBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.nextOpenTime_ = nextOpenTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.uid_ = uid_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.nextOpenTime_ = nextOpenTime_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.nextGuestOpenTime_ = nextGuestOpenTime_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.nextCloseTime_ = nextCloseTime_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.djinnPos_ = djinnPosBuilder_ == null
+              ? djinnPos_
+              : djinnPosBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -577,23 +577,23 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo other) {
         if (other == emu.grasscutter.net.proto.HomeLimitedShopInfoOuterClass.HomeLimitedShopInfo.getDefaultInstance()) return this;
-        if (other.hasDjinnPos()) {
-          mergeDjinnPos(other.getDjinnPos());
-        }
         if (other.hasDjinnRot()) {
           mergeDjinnRot(other.getDjinnRot());
         }
-        if (other.getUid() != 0) {
-          setUid(other.getUid());
-        }
         if (other.getNextOpenTime() != 0) {
           setNextOpenTime(other.getNextOpenTime());
+        }
+        if (other.getUid() != 0) {
+          setUid(other.getUid());
         }
         if (other.getNextGuestOpenTime() != 0) {
           setNextGuestOpenTime(other.getNextGuestOpenTime());
         }
         if (other.getNextCloseTime() != 0) {
           setNextCloseTime(other.getNextCloseTime());
+        }
+        if (other.hasDjinnPos()) {
+          mergeDjinnPos(other.getDjinnPos());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -619,40 +619,40 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 13: {
-                nextGuestOpenTime_ = input.readFixed32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 13
-              case 29: {
-                nextCloseTime_ = input.readFixed32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 29
-              case 45: {
-                nextOpenTime_ = input.readFixed32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 45
-              case 58: {
+              case 18: {
                 input.readMessage(
                     internalGetDjinnRotFieldBuilder().getBuilder(),
                     extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
+              case 37: {
+                nextOpenTime_ = input.readFixed32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 58
-              case 80: {
+              } // case 37
+              case 48: {
                 uid_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
-              case 114: {
+              } // case 48
+              case 61: {
+                nextGuestOpenTime_ = input.readFixed32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 61
+              case 93: {
+                nextCloseTime_ = input.readFixed32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 93
+              case 98: {
                 input.readMessage(
                     internalGetDjinnPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 114
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -670,137 +670,18 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector djinnPos_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> djinnPosBuilder_;
-      /**
-       * <code>.Vector djinn_pos = 14;</code>
-       * @return Whether the djinnPos field is set.
-       */
-      public boolean hasDjinnPos() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.Vector djinn_pos = 14;</code>
-       * @return The djinnPos.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos() {
-        if (djinnPosBuilder_ == null) {
-          return djinnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
-        } else {
-          return djinnPosBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector djinn_pos = 14;</code>
-       */
-      public Builder setDjinnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (djinnPosBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          djinnPos_ = value;
-        } else {
-          djinnPosBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector djinn_pos = 14;</code>
-       */
-      public Builder setDjinnPos(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (djinnPosBuilder_ == null) {
-          djinnPos_ = builderForValue.build();
-        } else {
-          djinnPosBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector djinn_pos = 14;</code>
-       */
-      public Builder mergeDjinnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (djinnPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            djinnPos_ != null &&
-            djinnPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getDjinnPosBuilder().mergeFrom(value);
-          } else {
-            djinnPos_ = value;
-          }
-        } else {
-          djinnPosBuilder_.mergeFrom(value);
-        }
-        if (djinnPos_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector djinn_pos = 14;</code>
-       */
-      public Builder clearDjinnPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        djinnPos_ = null;
-        if (djinnPosBuilder_ != null) {
-          djinnPosBuilder_.dispose();
-          djinnPosBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector djinn_pos = 14;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDjinnPosBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetDjinnPosFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector djinn_pos = 14;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder() {
-        if (djinnPosBuilder_ != null) {
-          return djinnPosBuilder_.getMessageOrBuilder();
-        } else {
-          return djinnPos_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
-        }
-      }
-      /**
-       * <code>.Vector djinn_pos = 14;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetDjinnPosFieldBuilder() {
-        if (djinnPosBuilder_ == null) {
-          djinnPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getDjinnPos(),
-                  getParentForChildren(),
-                  isClean());
-          djinnPos_ = null;
-        }
-        return djinnPosBuilder_;
-      }
-
       private emu.grasscutter.net.proto.VectorOuterClass.Vector djinnRot_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> djinnRotBuilder_;
       /**
-       * <code>.Vector djinn_rot = 7;</code>
+       * <code>.Vector djinn_rot = 2;</code>
        * @return Whether the djinnRot field is set.
        */
       public boolean hasDjinnRot() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector djinn_rot = 7;</code>
+       * <code>.Vector djinn_rot = 2;</code>
        * @return The djinnRot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnRot() {
@@ -811,7 +692,7 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.Vector djinn_rot = 7;</code>
+       * <code>.Vector djinn_rot = 2;</code>
        */
       public Builder setDjinnRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (djinnRotBuilder_ == null) {
@@ -820,12 +701,12 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         } else {
           djinnRotBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector djinn_rot = 7;</code>
+       * <code>.Vector djinn_rot = 2;</code>
        */
       public Builder setDjinnRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -834,16 +715,16 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         } else {
           djinnRotBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector djinn_rot = 7;</code>
+       * <code>.Vector djinn_rot = 2;</code>
        */
       public Builder mergeDjinnRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (djinnRotBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             djinnRot_ != null &&
             djinnRot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getDjinnRotBuilder().mergeFrom(value);
@@ -854,16 +735,16 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
           djinnRotBuilder_.mergeFrom(value);
         }
         if (djinnRot_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector djinn_rot = 7;</code>
+       * <code>.Vector djinn_rot = 2;</code>
        */
       public Builder clearDjinnRot() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         djinnRot_ = null;
         if (djinnRotBuilder_ != null) {
           djinnRotBuilder_.dispose();
@@ -873,15 +754,15 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.Vector djinn_rot = 7;</code>
+       * <code>.Vector djinn_rot = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDjinnRotBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetDjinnRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector djinn_rot = 7;</code>
+       * <code>.Vector djinn_rot = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnRotOrBuilder() {
         if (djinnRotBuilder_ != null) {
@@ -892,7 +773,7 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.Vector djinn_rot = 7;</code>
+       * <code>.Vector djinn_rot = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -908,9 +789,41 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         return djinnRotBuilder_;
       }
 
+      private int nextOpenTime_ ;
+      /**
+       * <code>fixed32 next_open_time = 4;</code>
+       * @return The nextOpenTime.
+       */
+      @java.lang.Override
+      public int getNextOpenTime() {
+        return nextOpenTime_;
+      }
+      /**
+       * <code>fixed32 next_open_time = 4;</code>
+       * @param value The nextOpenTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNextOpenTime(int value) {
+
+        nextOpenTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>fixed32 next_open_time = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNextOpenTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        nextOpenTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int uid_ ;
       /**
-       * <code>uint32 uid = 10;</code>
+       * <code>uint32 uid = 6;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -918,7 +831,7 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         return uid_;
       }
       /**
-       * <code>uint32 uid = 10;</code>
+       * <code>uint32 uid = 6;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -930,7 +843,7 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 uid = 10;</code>
+       * <code>uint32 uid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -940,41 +853,9 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private int nextOpenTime_ ;
-      /**
-       * <code>fixed32 next_open_time = 5;</code>
-       * @return The nextOpenTime.
-       */
-      @java.lang.Override
-      public int getNextOpenTime() {
-        return nextOpenTime_;
-      }
-      /**
-       * <code>fixed32 next_open_time = 5;</code>
-       * @param value The nextOpenTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNextOpenTime(int value) {
-
-        nextOpenTime_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>fixed32 next_open_time = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNextOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        nextOpenTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int nextGuestOpenTime_ ;
       /**
-       * <code>fixed32 next_guest_open_time = 1;</code>
+       * <code>fixed32 next_guest_open_time = 7;</code>
        * @return The nextGuestOpenTime.
        */
       @java.lang.Override
@@ -982,23 +863,23 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         return nextGuestOpenTime_;
       }
       /**
-       * <code>fixed32 next_guest_open_time = 1;</code>
+       * <code>fixed32 next_guest_open_time = 7;</code>
        * @param value The nextGuestOpenTime to set.
        * @return This builder for chaining.
        */
       public Builder setNextGuestOpenTime(int value) {
 
         nextGuestOpenTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>fixed32 next_guest_open_time = 1;</code>
+       * <code>fixed32 next_guest_open_time = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearNextGuestOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         nextGuestOpenTime_ = 0;
         onChanged();
         return this;
@@ -1006,7 +887,7 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
 
       private int nextCloseTime_ ;
       /**
-       * <code>fixed32 next_close_time = 3;</code>
+       * <code>fixed32 next_close_time = 11;</code>
        * @return The nextCloseTime.
        */
       @java.lang.Override
@@ -1014,26 +895,145 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
         return nextCloseTime_;
       }
       /**
-       * <code>fixed32 next_close_time = 3;</code>
+       * <code>fixed32 next_close_time = 11;</code>
        * @param value The nextCloseTime to set.
        * @return This builder for chaining.
        */
       public Builder setNextCloseTime(int value) {
 
         nextCloseTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>fixed32 next_close_time = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNextCloseTime() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        nextCloseTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector djinnPos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> djinnPosBuilder_;
+      /**
+       * <code>.Vector djinn_pos = 12;</code>
+       * @return Whether the djinnPos field is set.
+       */
+      public boolean hasDjinnPos() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <code>.Vector djinn_pos = 12;</code>
+       * @return The djinnPos.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getDjinnPos() {
+        if (djinnPosBuilder_ == null) {
+          return djinnPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
+        } else {
+          return djinnPosBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector djinn_pos = 12;</code>
+       */
+      public Builder setDjinnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (djinnPosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          djinnPos_ = value;
+        } else {
+          djinnPosBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>fixed32 next_close_time = 3;</code>
-       * @return This builder for chaining.
+       * <code>.Vector djinn_pos = 12;</code>
        */
-      public Builder clearNextCloseTime() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        nextCloseTime_ = 0;
+      public Builder setDjinnPos(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (djinnPosBuilder_ == null) {
+          djinnPos_ = builderForValue.build();
+        } else {
+          djinnPosBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.Vector djinn_pos = 12;</code>
+       */
+      public Builder mergeDjinnPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (djinnPosBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            djinnPos_ != null &&
+            djinnPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getDjinnPosBuilder().mergeFrom(value);
+          } else {
+            djinnPos_ = value;
+          }
+        } else {
+          djinnPosBuilder_.mergeFrom(value);
+        }
+        if (djinnPos_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector djinn_pos = 12;</code>
+       */
+      public Builder clearDjinnPos() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        djinnPos_ = null;
+        if (djinnPosBuilder_ != null) {
+          djinnPosBuilder_.dispose();
+          djinnPosBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector djinn_pos = 12;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDjinnPosBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return internalGetDjinnPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector djinn_pos = 12;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDjinnPosOrBuilder() {
+        if (djinnPosBuilder_ != null) {
+          return djinnPosBuilder_.getMessageOrBuilder();
+        } else {
+          return djinnPos_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : djinnPos_;
+        }
+      }
+      /**
+       * <code>.Vector djinn_pos = 12;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetDjinnPosFieldBuilder() {
+        if (djinnPosBuilder_ == null) {
+          djinnPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getDjinnPos(),
+                  getParentForChildren(),
+                  isClean());
+          djinnPos_ = null;
+        }
+        return djinnPosBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:HomeLimitedShopInfo)
@@ -1102,11 +1102,11 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031HomeLimitedShopInfo.proto\032\014Vector.prot" +
-      "o\"\251\001\n\023HomeLimitedShopInfo\022\032\n\tdjinn_pos\030\016" +
-      " \001(\0132\007.Vector\022\032\n\tdjinn_rot\030\007 \001(\0132\007.Vecto" +
-      "r\022\013\n\003uid\030\n \001(\r\022\026\n\016next_open_time\030\005 \001(\007\022\034" +
-      "\n\024next_guest_open_time\030\001 \001(\007\022\027\n\017next_clo" +
-      "se_time\030\003 \001(\007B\033\n\031emu.grasscutter.net.pro" +
+      "o\"\251\001\n\023HomeLimitedShopInfo\022\032\n\tdjinn_rot\030\002" +
+      " \001(\0132\007.Vector\022\026\n\016next_open_time\030\004 \001(\007\022\013\n" +
+      "\003uid\030\006 \001(\r\022\034\n\024next_guest_open_time\030\007 \001(\007" +
+      "\022\027\n\017next_close_time\030\013 \001(\007\022\032\n\tdjinn_pos\030\014" +
+      " \001(\0132\007.VectorB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1119,7 +1119,7 @@ public final class HomeLimitedShopInfoOuterClass extends com.google.protobuf.Gen
     internal_static_HomeLimitedShopInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeLimitedShopInfo_descriptor,
-        new java.lang.String[] { "DjinnPos", "DjinnRot", "Uid", "NextOpenTime", "NextGuestOpenTime", "NextCloseTime", });
+        new java.lang.String[] { "DjinnRot", "NextOpenTime", "Uid", "NextGuestOpenTime", "NextCloseTime", "DjinnPos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

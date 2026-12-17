@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "JPGOGOACFCN.proto";
+
+message HBEKNBKHPAJ {
+  repeated JPGOGOACFCN KAMKKFCGPFC = 2;
+}

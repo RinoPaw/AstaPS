@@ -31,12 +31,16 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 bgm_id = 4;</code>
+     * <code>uint32 bgm_id = 12;</code>
      * @return The bgmId.
      */
     int getBgmId();
   }
   /**
+   * <pre>
+   * CmdId: 21916
+   * </pre>
+   *
    * Protobuf type {@code HomeChangeBgmReq}
    */
   public static final class HomeChangeBgmReq extends
@@ -78,10 +82,10 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.HomeChangeBgmReqOuterClass.HomeChangeBgmReq.class, emu.grasscutter.net.proto.HomeChangeBgmReqOuterClass.HomeChangeBgmReq.Builder.class);
     }
 
-    public static final int BGM_ID_FIELD_NUMBER = 4;
+    public static final int BGM_ID_FIELD_NUMBER = 12;
     private int bgmId_ = 0;
     /**
-     * <code>uint32 bgm_id = 4;</code>
+     * <code>uint32 bgm_id = 12;</code>
      * @return The bgmId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (bgmId_ != 0) {
-        output.writeUInt32(4, bgmId_);
+        output.writeUInt32(12, bgmId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
       int size = 0;
       if (bgmId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, bgmId_);
+          .computeUInt32Size(12, bgmId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21916
+     * </pre>
+     *
      * Protobuf type {@code HomeChangeBgmReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 96: {
                 bgmId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
 
       private int bgmId_ ;
       /**
-       * <code>uint32 bgm_id = 4;</code>
+       * <code>uint32 bgm_id = 12;</code>
        * @return The bgmId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
         return bgmId_;
       }
       /**
-       * <code>uint32 bgm_id = 4;</code>
+       * <code>uint32 bgm_id = 12;</code>
        * @param value The bgmId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 bgm_id = 4;</code>
+       * <code>uint32 bgm_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearBgmId() {
@@ -482,7 +490,7 @@ public final class HomeChangeBgmReqOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026HomeChangeBgmReq.proto\"\"\n\020HomeChangeBg" +
-      "mReq\022\016\n\006bgm_id\030\004 \001(\rB\033\n\031emu.grasscutter." +
+      "mReq\022\016\n\006bgm_id\030\014 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

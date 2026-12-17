@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AnecdoteConflictOther.proto";
+import "_AnecdoteConflictQuest.proto";
+
+message _AnecdoteConflictInfo {
+  repeated _AnecdoteConflictQuest _anecdote_conflict_quest_list = 11;
+  repeated _AnecdoteConflictOther _anecdote_conflict_other_list = 12;
+}

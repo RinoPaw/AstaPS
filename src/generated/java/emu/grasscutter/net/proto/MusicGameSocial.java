@@ -31,10 +31,22 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _vote_neutral_num = 20000;</code>
-     * @return The voteNeutralNum.
+     * <code>uint32 EFBFHHIAANN = 5;</code>
+     * @return The eFBFHHIAANN.
      */
-    int getVoteNeutralNum();
+    int getEFBFHHIAANN();
+
+    /**
+     * <code>uint32 MCDEFEPAPCD = 9;</code>
+     * @return The mCDEFEPAPCD.
+     */
+    int getMCDEFEPAPCD();
+
+    /**
+     * <code>uint32 play_num = 10;</code>
+     * @return The playNum.
+     */
+    int getPlayNum();
 
     /**
      * <code>uint32 like_num = 12;</code>
@@ -43,22 +55,10 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
     int getLikeNum();
 
     /**
-     * <code>uint32 _vote_positive_num = 20001;</code>
-     * @return The votePositiveNum.
+     * <code>uint32 CGLMGCBEDAA = 14;</code>
+     * @return The cGLMGCBEDAA.
      */
-    int getVotePositiveNum();
-
-    /**
-     * <code>uint32 _vote_negative_num = 20002;</code>
-     * @return The voteNegativeNum.
-     */
-    int getVoteNegativeNum();
-
-    /**
-     * <code>uint32 play_num = 13;</code>
-     * @return The playNum.
-     */
-    int getPlayNum();
+    int getCGLMGCBEDAA();
   }
   /**
    * Protobuf type {@code _MusicGameSocial}
@@ -102,15 +102,37 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.class, emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.Builder.class);
     }
 
-    public static final int _VOTE_NEUTRAL_NUM_FIELD_NUMBER = 20000;
-    private int VoteNeutralNum_ = 0;
+    public static final int EFBFHHIAANN_FIELD_NUMBER = 5;
+    private int eFBFHHIAANN_ = 0;
     /**
-     * <code>uint32 _vote_neutral_num = 20000;</code>
-     * @return The voteNeutralNum.
+     * <code>uint32 EFBFHHIAANN = 5;</code>
+     * @return The eFBFHHIAANN.
      */
     @java.lang.Override
-    public int getVoteNeutralNum() {
-      return VoteNeutralNum_;
+    public int getEFBFHHIAANN() {
+      return eFBFHHIAANN_;
+    }
+
+    public static final int MCDEFEPAPCD_FIELD_NUMBER = 9;
+    private int mCDEFEPAPCD_ = 0;
+    /**
+     * <code>uint32 MCDEFEPAPCD = 9;</code>
+     * @return The mCDEFEPAPCD.
+     */
+    @java.lang.Override
+    public int getMCDEFEPAPCD() {
+      return mCDEFEPAPCD_;
+    }
+
+    public static final int PLAY_NUM_FIELD_NUMBER = 10;
+    private int playNum_ = 0;
+    /**
+     * <code>uint32 play_num = 10;</code>
+     * @return The playNum.
+     */
+    @java.lang.Override
+    public int getPlayNum() {
+      return playNum_;
     }
 
     public static final int LIKE_NUM_FIELD_NUMBER = 12;
@@ -124,37 +146,15 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       return likeNum_;
     }
 
-    public static final int _VOTE_POSITIVE_NUM_FIELD_NUMBER = 20001;
-    private int VotePositiveNum_ = 0;
+    public static final int CGLMGCBEDAA_FIELD_NUMBER = 14;
+    private int cGLMGCBEDAA_ = 0;
     /**
-     * <code>uint32 _vote_positive_num = 20001;</code>
-     * @return The votePositiveNum.
+     * <code>uint32 CGLMGCBEDAA = 14;</code>
+     * @return The cGLMGCBEDAA.
      */
     @java.lang.Override
-    public int getVotePositiveNum() {
-      return VotePositiveNum_;
-    }
-
-    public static final int _VOTE_NEGATIVE_NUM_FIELD_NUMBER = 20002;
-    private int VoteNegativeNum_ = 0;
-    /**
-     * <code>uint32 _vote_negative_num = 20002;</code>
-     * @return The voteNegativeNum.
-     */
-    @java.lang.Override
-    public int getVoteNegativeNum() {
-      return VoteNegativeNum_;
-    }
-
-    public static final int PLAY_NUM_FIELD_NUMBER = 13;
-    private int playNum_ = 0;
-    /**
-     * <code>uint32 play_num = 13;</code>
-     * @return The playNum.
-     */
-    @java.lang.Override
-    public int getPlayNum() {
-      return playNum_;
+    public int getCGLMGCBEDAA() {
+      return cGLMGCBEDAA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -171,44 +171,44 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (eFBFHHIAANN_ != 0) {
+        output.writeUInt32(5, eFBFHHIAANN_);
+      }
+      if (mCDEFEPAPCD_ != 0) {
+        output.writeUInt32(9, mCDEFEPAPCD_);
+      }
+      if (playNum_ != 0) {
+        output.writeUInt32(10, playNum_);
+      }
       if (likeNum_ != 0) {
         output.writeUInt32(12, likeNum_);
       }
-      if (playNum_ != 0) {
-        output.writeUInt32(13, playNum_);
-      }
-      if (VoteNeutralNum_ != 0) {
-        output.writeUInt32(20000, VoteNeutralNum_);
-      }
-      if (VotePositiveNum_ != 0) {
-        output.writeUInt32(20001, VotePositiveNum_);
-      }
-      if (VoteNegativeNum_ != 0) {
-        output.writeUInt32(20002, VoteNegativeNum_);
+      if (cGLMGCBEDAA_ != 0) {
+        output.writeUInt32(14, cGLMGCBEDAA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (eFBFHHIAANN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, eFBFHHIAANN_);
+      }
+      if (mCDEFEPAPCD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, mCDEFEPAPCD_);
+      }
+      if (playNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, playNum_);
+      }
       if (likeNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, likeNum_);
       }
-      if (playNum_ != 0) {
+      if (cGLMGCBEDAA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, playNum_);
-      }
-      if (VoteNeutralNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, VoteNeutralNum_);
-      }
-      if (VotePositiveNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, VotePositiveNum_);
-      }
-      if (VoteNegativeNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, VoteNegativeNum_);
+          .computeUInt32Size(14, cGLMGCBEDAA_);
       }
       return size;
     }
@@ -234,16 +234,16 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial other = (emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial) obj;
 
-      if (getVoteNeutralNum()
-          != other.getVoteNeutralNum()) return false;
-      if (getLikeNum()
-          != other.getLikeNum()) return false;
-      if (getVotePositiveNum()
-          != other.getVotePositiveNum()) return false;
-      if (getVoteNegativeNum()
-          != other.getVoteNegativeNum()) return false;
+      if (getEFBFHHIAANN()
+          != other.getEFBFHHIAANN()) return false;
+      if (getMCDEFEPAPCD()
+          != other.getMCDEFEPAPCD()) return false;
       if (getPlayNum()
           != other.getPlayNum()) return false;
+      if (getLikeNum()
+          != other.getLikeNum()) return false;
+      if (getCGLMGCBEDAA()
+          != other.getCGLMGCBEDAA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,16 +255,16 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + _VOTE_NEUTRAL_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getVoteNeutralNum();
-      hash = (37 * hash) + LIKE_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getLikeNum();
-      hash = (37 * hash) + _VOTE_POSITIVE_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getVotePositiveNum();
-      hash = (37 * hash) + _VOTE_NEGATIVE_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getVoteNegativeNum();
+      hash = (37 * hash) + EFBFHHIAANN_FIELD_NUMBER;
+      hash = (53 * hash) + getEFBFHHIAANN();
+      hash = (37 * hash) + MCDEFEPAPCD_FIELD_NUMBER;
+      hash = (53 * hash) + getMCDEFEPAPCD();
       hash = (37 * hash) + PLAY_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getPlayNum();
+      hash = (37 * hash) + LIKE_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getLikeNum();
+      hash = (37 * hash) + CGLMGCBEDAA_FIELD_NUMBER;
+      hash = (53 * hash) + getCGLMGCBEDAA();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -396,11 +396,11 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        VoteNeutralNum_ = 0;
-        likeNum_ = 0;
-        VotePositiveNum_ = 0;
-        VoteNegativeNum_ = 0;
+        eFBFHHIAANN_ = 0;
+        mCDEFEPAPCD_ = 0;
         playNum_ = 0;
+        likeNum_ = 0;
+        cGLMGCBEDAA_ = 0;
         return this;
       }
 
@@ -435,19 +435,19 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.VoteNeutralNum_ = VoteNeutralNum_;
+          result.eFBFHHIAANN_ = eFBFHHIAANN_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.likeNum_ = likeNum_;
+          result.mCDEFEPAPCD_ = mCDEFEPAPCD_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.VotePositiveNum_ = VotePositiveNum_;
+          result.playNum_ = playNum_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.VoteNegativeNum_ = VoteNegativeNum_;
+          result.likeNum_ = likeNum_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.playNum_ = playNum_;
+          result.cGLMGCBEDAA_ = cGLMGCBEDAA_;
         }
       }
 
@@ -463,20 +463,20 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial other) {
         if (other == emu.grasscutter.net.proto.MusicGameSocial._MusicGameSocial.getDefaultInstance()) return this;
-        if (other.getVoteNeutralNum() != 0) {
-          setVoteNeutralNum(other.getVoteNeutralNum());
+        if (other.getEFBFHHIAANN() != 0) {
+          setEFBFHHIAANN(other.getEFBFHHIAANN());
+        }
+        if (other.getMCDEFEPAPCD() != 0) {
+          setMCDEFEPAPCD(other.getMCDEFEPAPCD());
+        }
+        if (other.getPlayNum() != 0) {
+          setPlayNum(other.getPlayNum());
         }
         if (other.getLikeNum() != 0) {
           setLikeNum(other.getLikeNum());
         }
-        if (other.getVotePositiveNum() != 0) {
-          setVotePositiveNum(other.getVotePositiveNum());
-        }
-        if (other.getVoteNegativeNum() != 0) {
-          setVoteNegativeNum(other.getVoteNegativeNum());
-        }
-        if (other.getPlayNum() != 0) {
-          setPlayNum(other.getPlayNum());
+        if (other.getCGLMGCBEDAA() != 0) {
+          setCGLMGCBEDAA(other.getCGLMGCBEDAA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -502,31 +502,31 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 96: {
-                likeNum_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 104: {
-                playNum_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 104
-              case 160000: {
-                VoteNeutralNum_ = input.readUInt32();
+              case 40: {
+                eFBFHHIAANN_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                VotePositiveNum_ = input.readUInt32();
+              } // case 40
+              case 72: {
+                mCDEFEPAPCD_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 80: {
+                playNum_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
-              case 160016: {
-                VoteNegativeNum_ = input.readUInt32();
+              } // case 80
+              case 96: {
+                likeNum_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160016
+              } // case 96
+              case 112: {
+                cGLMGCBEDAA_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -544,34 +544,98 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int VoteNeutralNum_ ;
+      private int eFBFHHIAANN_ ;
       /**
-       * <code>uint32 _vote_neutral_num = 20000;</code>
-       * @return The voteNeutralNum.
+       * <code>uint32 EFBFHHIAANN = 5;</code>
+       * @return The eFBFHHIAANN.
        */
       @java.lang.Override
-      public int getVoteNeutralNum() {
-        return VoteNeutralNum_;
+      public int getEFBFHHIAANN() {
+        return eFBFHHIAANN_;
       }
       /**
-       * <code>uint32 _vote_neutral_num = 20000;</code>
-       * @param value The voteNeutralNum to set.
+       * <code>uint32 EFBFHHIAANN = 5;</code>
+       * @param value The eFBFHHIAANN to set.
        * @return This builder for chaining.
        */
-      public Builder setVoteNeutralNum(int value) {
+      public Builder setEFBFHHIAANN(int value) {
 
-        VoteNeutralNum_ = value;
+        eFBFHHIAANN_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _vote_neutral_num = 20000;</code>
+       * <code>uint32 EFBFHHIAANN = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearVoteNeutralNum() {
+      public Builder clearEFBFHHIAANN() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        VoteNeutralNum_ = 0;
+        eFBFHHIAANN_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int mCDEFEPAPCD_ ;
+      /**
+       * <code>uint32 MCDEFEPAPCD = 9;</code>
+       * @return The mCDEFEPAPCD.
+       */
+      @java.lang.Override
+      public int getMCDEFEPAPCD() {
+        return mCDEFEPAPCD_;
+      }
+      /**
+       * <code>uint32 MCDEFEPAPCD = 9;</code>
+       * @param value The mCDEFEPAPCD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMCDEFEPAPCD(int value) {
+
+        mCDEFEPAPCD_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 MCDEFEPAPCD = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMCDEFEPAPCD() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        mCDEFEPAPCD_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int playNum_ ;
+      /**
+       * <code>uint32 play_num = 10;</code>
+       * @return The playNum.
+       */
+      @java.lang.Override
+      public int getPlayNum() {
+        return playNum_;
+      }
+      /**
+       * <code>uint32 play_num = 10;</code>
+       * @param value The playNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlayNum(int value) {
+
+        playNum_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 play_num = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlayNum() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        playNum_ = 0;
         onChanged();
         return this;
       }
@@ -593,7 +657,7 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       public Builder setLikeNum(int value) {
 
         likeNum_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -602,104 +666,40 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearLikeNum() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         likeNum_ = 0;
         onChanged();
         return this;
       }
 
-      private int VotePositiveNum_ ;
+      private int cGLMGCBEDAA_ ;
       /**
-       * <code>uint32 _vote_positive_num = 20001;</code>
-       * @return The votePositiveNum.
+       * <code>uint32 CGLMGCBEDAA = 14;</code>
+       * @return The cGLMGCBEDAA.
        */
       @java.lang.Override
-      public int getVotePositiveNum() {
-        return VotePositiveNum_;
+      public int getCGLMGCBEDAA() {
+        return cGLMGCBEDAA_;
       }
       /**
-       * <code>uint32 _vote_positive_num = 20001;</code>
-       * @param value The votePositiveNum to set.
+       * <code>uint32 CGLMGCBEDAA = 14;</code>
+       * @param value The cGLMGCBEDAA to set.
        * @return This builder for chaining.
        */
-      public Builder setVotePositiveNum(int value) {
+      public Builder setCGLMGCBEDAA(int value) {
 
-        VotePositiveNum_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _vote_positive_num = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearVotePositiveNum() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        VotePositiveNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int VoteNegativeNum_ ;
-      /**
-       * <code>uint32 _vote_negative_num = 20002;</code>
-       * @return The voteNegativeNum.
-       */
-      @java.lang.Override
-      public int getVoteNegativeNum() {
-        return VoteNegativeNum_;
-      }
-      /**
-       * <code>uint32 _vote_negative_num = 20002;</code>
-       * @param value The voteNegativeNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setVoteNegativeNum(int value) {
-
-        VoteNegativeNum_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _vote_negative_num = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearVoteNegativeNum() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        VoteNegativeNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int playNum_ ;
-      /**
-       * <code>uint32 play_num = 13;</code>
-       * @return The playNum.
-       */
-      @java.lang.Override
-      public int getPlayNum() {
-        return playNum_;
-      }
-      /**
-       * <code>uint32 play_num = 13;</code>
-       * @param value The playNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPlayNum(int value) {
-
-        playNum_ = value;
+        cGLMGCBEDAA_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 play_num = 13;</code>
+       * <code>uint32 CGLMGCBEDAA = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPlayNum() {
+      public Builder clearCGLMGCBEDAA() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        playNum_ = 0;
+        cGLMGCBEDAA_ = 0;
         onChanged();
         return this;
       }
@@ -769,12 +769,11 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026_MusicGameSocial.proto\"\217\001\n\020_MusicGameS" +
-      "ocial\022\033\n\021_vote_neutral_num\030\240\234\001 \001(\r\022\020\n\010li" +
-      "ke_num\030\014 \001(\r\022\034\n\022_vote_positive_num\030\241\234\001 \001" +
-      "(\r\022\034\n\022_vote_negative_num\030\242\234\001 \001(\r\022\020\n\010play" +
-      "_num\030\r \001(\rB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\n\026_MusicGameSocial.proto\"u\n\020_MusicGameSo" +
+      "cial\022\023\n\013EFBFHHIAANN\030\005 \001(\r\022\023\n\013MCDEFEPAPCD" +
+      "\030\t \001(\r\022\020\n\010play_num\030\n \001(\r\022\020\n\010like_num\030\014 \001" +
+      "(\r\022\023\n\013CGLMGCBEDAA\030\016 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -785,7 +784,7 @@ public final class MusicGameSocial extends com.google.protobuf.GeneratedFile {
     internal_static__MusicGameSocial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__MusicGameSocial_descriptor,
-        new java.lang.String[] { "VoteNeutralNum", "LikeNum", "VotePositiveNum", "VoteNegativeNum", "PlayNum", });
+        new java.lang.String[] { "EFBFHHIAANN", "MCDEFEPAPCD", "PlayNum", "LikeNum", "CGLMGCBEDAA", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,24 +31,28 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 die_guid = 3;</code>
-     * @return The dieGuid.
+     * <code>int32 retcode = 7;</code>
+     * @return The retcode.
      */
-    long getDieGuid();
+    int getRetcode();
 
     /**
-     * <code>uint32 skill_id = 2;</code>
+     * <code>uint32 skill_id = 8;</code>
      * @return The skillId.
      */
     int getSkillId();
 
     /**
-     * <code>int32 retcode = 14;</code>
-     * @return The retcode.
+     * <code>uint64 die_guid = 14;</code>
+     * @return The dieGuid.
      */
-    int getRetcode();
+    long getDieGuid();
   }
   /**
+   * <pre>
+   * CmdId: 27848
+   * </pre>
+   *
    * Protobuf type {@code AvatarDieAnimationEndRsp}
    */
   public static final class AvatarDieAnimationEndRsp extends
@@ -90,21 +94,21 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.AvatarDieAnimationEndRspOuterClass.AvatarDieAnimationEndRsp.class, emu.grasscutter.net.proto.AvatarDieAnimationEndRspOuterClass.AvatarDieAnimationEndRsp.Builder.class);
     }
 
-    public static final int DIE_GUID_FIELD_NUMBER = 3;
-    private long dieGuid_ = 0L;
+    public static final int RETCODE_FIELD_NUMBER = 7;
+    private int retcode_ = 0;
     /**
-     * <code>uint64 die_guid = 3;</code>
-     * @return The dieGuid.
+     * <code>int32 retcode = 7;</code>
+     * @return The retcode.
      */
     @java.lang.Override
-    public long getDieGuid() {
-      return dieGuid_;
+    public int getRetcode() {
+      return retcode_;
     }
 
-    public static final int SKILL_ID_FIELD_NUMBER = 2;
+    public static final int SKILL_ID_FIELD_NUMBER = 8;
     private int skillId_ = 0;
     /**
-     * <code>uint32 skill_id = 2;</code>
+     * <code>uint32 skill_id = 8;</code>
      * @return The skillId.
      */
     @java.lang.Override
@@ -112,15 +116,15 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
       return skillId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
-    private int retcode_ = 0;
+    public static final int DIE_GUID_FIELD_NUMBER = 14;
+    private long dieGuid_ = 0L;
     /**
-     * <code>int32 retcode = 14;</code>
-     * @return The retcode.
+     * <code>uint64 die_guid = 14;</code>
+     * @return The dieGuid.
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public long getDieGuid() {
+      return dieGuid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (retcode_ != 0) {
+        output.writeInt32(7, retcode_);
+      }
       if (skillId_ != 0) {
-        output.writeUInt32(2, skillId_);
+        output.writeUInt32(8, skillId_);
       }
       if (dieGuid_ != 0L) {
-        output.writeUInt64(3, dieGuid_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeUInt64(14, dieGuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(7, retcode_);
+      }
       if (skillId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, skillId_);
+          .computeUInt32Size(8, skillId_);
       }
       if (dieGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(3, dieGuid_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeUInt64Size(14, dieGuid_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.AvatarDieAnimationEndRspOuterClass.AvatarDieAnimationEndRsp other = (emu.grasscutter.net.proto.AvatarDieAnimationEndRspOuterClass.AvatarDieAnimationEndRsp) obj;
 
-      if (getDieGuid()
-          != other.getDieGuid()) return false;
-      if (getSkillId()
-          != other.getSkillId()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getSkillId()
+          != other.getSkillId()) return false;
+      if (getDieGuid()
+          != other.getDieGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +207,13 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + SKILL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSkillId();
       hash = (37 * hash) + DIE_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getDieGuid());
-      hash = (37 * hash) + SKILL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSkillId();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -308,6 +312,10 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27848
+     * </pre>
+     *
      * Protobuf type {@code AvatarDieAnimationEndRsp}
      */
     public static final class Builder extends
@@ -341,9 +349,9 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dieGuid_ = 0L;
-        skillId_ = 0;
         retcode_ = 0;
+        skillId_ = 0;
+        dieGuid_ = 0L;
         return this;
       }
 
@@ -378,13 +386,13 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
       private void buildPartial0(emu.grasscutter.net.proto.AvatarDieAnimationEndRspOuterClass.AvatarDieAnimationEndRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.dieGuid_ = dieGuid_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.skillId_ = skillId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
+          result.dieGuid_ = dieGuid_;
         }
       }
 
@@ -400,14 +408,14 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarDieAnimationEndRspOuterClass.AvatarDieAnimationEndRsp other) {
         if (other == emu.grasscutter.net.proto.AvatarDieAnimationEndRspOuterClass.AvatarDieAnimationEndRsp.getDefaultInstance()) return this;
-        if (other.getDieGuid() != 0L) {
-          setDieGuid(other.getDieGuid());
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         if (other.getSkillId() != 0) {
           setSkillId(other.getSkillId());
         }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (other.getDieGuid() != 0L) {
+          setDieGuid(other.getDieGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,18 +441,18 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 56: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 56
+              case 64: {
                 skillId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 24: {
-                dieGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
+              } // case 64
               case 112: {
-                retcode_ = input.readInt32();
+                dieGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 112
@@ -465,41 +473,41 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private long dieGuid_ ;
+      private int retcode_ ;
       /**
-       * <code>uint64 die_guid = 3;</code>
-       * @return The dieGuid.
+       * <code>int32 retcode = 7;</code>
+       * @return The retcode.
        */
       @java.lang.Override
-      public long getDieGuid() {
-        return dieGuid_;
+      public int getRetcode() {
+        return retcode_;
       }
       /**
-       * <code>uint64 die_guid = 3;</code>
-       * @param value The dieGuid to set.
+       * <code>int32 retcode = 7;</code>
+       * @param value The retcode to set.
        * @return This builder for chaining.
        */
-      public Builder setDieGuid(long value) {
+      public Builder setRetcode(int value) {
 
-        dieGuid_ = value;
+        retcode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 die_guid = 3;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDieGuid() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        dieGuid_ = 0L;
+        retcode_ = 0;
         onChanged();
         return this;
       }
 
       private int skillId_ ;
       /**
-       * <code>uint32 skill_id = 2;</code>
+       * <code>uint32 skill_id = 8;</code>
        * @return The skillId.
        */
       @java.lang.Override
@@ -507,7 +515,7 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
         return skillId_;
       }
       /**
-       * <code>uint32 skill_id = 2;</code>
+       * <code>uint32 skill_id = 8;</code>
        * @param value The skillId to set.
        * @return This builder for chaining.
        */
@@ -519,7 +527,7 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 skill_id = 2;</code>
+       * <code>uint32 skill_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearSkillId() {
@@ -529,34 +537,34 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
         return this;
       }
 
-      private int retcode_ ;
+      private long dieGuid_ ;
       /**
-       * <code>int32 retcode = 14;</code>
-       * @return The retcode.
+       * <code>uint64 die_guid = 14;</code>
+       * @return The dieGuid.
        */
       @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      public long getDieGuid() {
+        return dieGuid_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
-       * @param value The retcode to set.
+       * <code>uint64 die_guid = 14;</code>
+       * @param value The dieGuid to set.
        * @return This builder for chaining.
        */
-      public Builder setRetcode(int value) {
+      public Builder setDieGuid(long value) {
 
-        retcode_ = value;
+        dieGuid_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>uint64 die_guid = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearDieGuid() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
+        dieGuid_ = 0L;
         onChanged();
         return this;
       }
@@ -627,8 +635,8 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036AvatarDieAnimationEndRsp.proto\"O\n\030Avat" +
-      "arDieAnimationEndRsp\022\020\n\010die_guid\030\003 \001(\004\022\020" +
-      "\n\010skill_id\030\002 \001(\r\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu" +
+      "arDieAnimationEndRsp\022\017\n\007retcode\030\007 \001(\005\022\020\n" +
+      "\010skill_id\030\010 \001(\r\022\020\n\010die_guid\030\016 \001(\004B\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class AvatarDieAnimationEndRspOuterClass extends com.google.protobu
     internal_static_AvatarDieAnimationEndRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarDieAnimationEndRsp_descriptor,
-        new java.lang.String[] { "DieGuid", "SkillId", "Retcode", });
+        new java.lang.String[] { "Retcode", "SkillId", "DieGuid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

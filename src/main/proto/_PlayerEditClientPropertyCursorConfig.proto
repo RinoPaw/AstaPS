@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _PlayerEditClientPropertyCursorConfig {
+  bool IBDFKNNGNEH = 1;
+  int32 NEDAOEFCDAD = 2;
+  int32 GEKLLGNJHLB = 3;
+  bool EEOIKDDDMPN = 4;
+  bool HGGIFCBAIHF = 502;
+}

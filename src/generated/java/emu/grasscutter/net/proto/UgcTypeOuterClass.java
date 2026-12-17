@@ -47,6 +47,10 @@ public final class UgcTypeOuterClass extends com.google.protobuf.GeneratedFile {
      * <code>UgcType_SHORT_VIDEO = 3;</code>
      */
     UgcType_SHORT_VIDEO(3),
+    /**
+     * <code>UgcType_VENNESSA_EVENT_BATTLE = 4;</code>
+     */
+    UgcType_VENNESSA_EVENT_BATTLE(4),
     UNRECOGNIZED(-1),
     ;
 
@@ -75,6 +79,10 @@ public final class UgcTypeOuterClass extends com.google.protobuf.GeneratedFile {
      * <code>UgcType_SHORT_VIDEO = 3;</code>
      */
     public static final int UgcType_SHORT_VIDEO_VALUE = 3;
+    /**
+     * <code>UgcType_VENNESSA_EVENT_BATTLE = 4;</code>
+     */
+    public static final int UgcType_VENNESSA_EVENT_BATTLE_VALUE = 4;
 
 
     public final int getNumber() {
@@ -105,6 +113,7 @@ public final class UgcTypeOuterClass extends com.google.protobuf.GeneratedFile {
         case 1: return UgcType_MUSIC_GAME;
         case 2: return UgcType_LAN_V_5_CARD_GAME;
         case 3: return UgcType_SHORT_VIDEO;
+        case 4: return UgcType_VENNESSA_EVENT_BATTLE;
         default: return null;
       }
     }
@@ -170,11 +179,11 @@ public final class UgcTypeOuterClass extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\rUgcType.proto*k\n\007UgcType\022\020\n\014UgcType_NO" +
-      "NE\020\000\022\026\n\022UgcType_MUSIC_GAME\020\001\022\035\n\031UgcType_" +
-      "LAN_V_5_CARD_GAME\020\002\022\027\n\023UgcType_SHORT_VID" +
-      "EO\020\003B\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\n\rUgcType.proto*\216\001\n\007UgcType\022\020\n\014UgcType_N" +
+      "ONE\020\000\022\026\n\022UgcType_MUSIC_GAME\020\001\022\035\n\031UgcType" +
+      "_LAN_V_5_CARD_GAME\020\002\022\027\n\023UgcType_SHORT_VI" +
+      "DEO\020\003\022!\n\035UgcType_VENNESSA_EVENT_BATTLE\020\004" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

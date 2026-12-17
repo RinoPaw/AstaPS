@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _SceneGallerySandwormCannonSpecialEffectType {
+  _SceneGallerySandwormCannonSpecialEffectType_SANDWORM_CANNON_NONE_EFFECT = 0;
+  _SceneGallerySandwormCannonSpecialEffectType_SANDWORM_CANNON_WEAK_EFFECT = 1;
+  _SceneGallerySandwormCannonSpecialEffectType_SANDWORM_CANNON_STRONG_EFFECT = 2;
+}

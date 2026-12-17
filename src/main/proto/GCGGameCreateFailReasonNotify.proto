@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGGameCreateReason.proto";
+
+// CmdId: 24810
+message GCGGameCreateFailReasonNotify {
+  GCGGameCreateReason reason = 5;
+}

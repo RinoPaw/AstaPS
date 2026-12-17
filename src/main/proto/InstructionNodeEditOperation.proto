@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum InstructionNodeEditOperation {
+  InstructionNodeEditOperation_NONE = 0;
+  InstructionNodeEditOperation_CREATE_NODE = 1;
+  InstructionNodeEditOperation_MODIFY_VALUE = 2;
+  InstructionNodeEditOperation_CREATE_CONNECTION = 3;
+  InstructionNodeEditOperation_CREATE_COMPOUND_CONNECTION = 4;
+}

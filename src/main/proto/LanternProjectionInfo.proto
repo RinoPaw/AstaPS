@@ -7,7 +7,7 @@ import "LanternProjectionLevelInfo.proto";
 
 message LanternProjectionInfo {
   repeated uint32 open_stage_list = 1;
-  repeated ClientInputType PLJBMMAMJDL = 20000;
-  repeated ClientInputType GOBNJOGJEMP = 20001;
   repeated LanternProjectionLevelInfo level_list = 2;
+  repeated ClientInputType JEAHLKDBNNJ = 3;
+  repeated ClientInputType BDBEGBMLCMA = 4;
 }

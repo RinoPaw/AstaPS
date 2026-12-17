@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 33597
+message _GetFriendRankRecordReq {
+  uint32 uid = 4;
+  uint32 _rank_record_key = 7;
+}

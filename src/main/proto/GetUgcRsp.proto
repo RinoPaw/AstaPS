@@ -10,20 +10,23 @@ import "_UgcLanV5CardBriefInfo.proto";
 import "_UgcLanV5CardRecord.proto";
 import "_UgcShortVideoBriefInfo.proto";
 import "_UgcShortVideoRecord.proto";
+import "_UgcVennessaEventBattleBriefInfo.proto";
 
+// CmdId: 7771
 message GetUgcRsp {
-  int32 retcode = 3;
-  uint64 ugc_guid = 8;
+  UgcType ugc_type = 4;
   RecordUsage ugc_record_usage = 6;
-  UgcType ugc_type = 10;
+  uint64 ugc_guid = 12;
+  int32 retcode = 15;
   oneof record {
-    _UgcShortVideoRecord short_video_record = 15;
-    _UgcLanV5CardRecord lan_v_5_card_record = 9;
-    UgcMusicRecord music_record = 11;
+    _UgcShortVideoRecord short_video_record = 1;
+    _UgcLanV5CardRecord lan_v_5_card_record = 5;
+    UgcMusicRecord music_record = 8;
   }
   oneof brief {
-    _UgcLanV5CardBriefInfo lan_v_5_card_brief_info = 861;
-    _UgcShortVideoBriefInfo short_video_brief_info = 527;
-    UgcMusicBriefInfo music_brief_info = 798;
+    UgcMusicBriefInfo music_brief_info = 674;
+    _UgcLanV5CardBriefInfo lan_v_5_card_brief_info = 1504;
+    _UgcVennessaEventBattleBriefInfo vennessa_event_battle_brief_info = 1912;
+    _UgcShortVideoBriefInfo short_video_brief_info = 2033;
   }
 }

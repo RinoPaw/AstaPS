@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _LoliJumpSettleInfo {
+  uint32 DHAGDLLBBGC = 3;
+  uint32 score = 5;
+  bool is_new_record = 7;
+  uint32 IOCCDNEPPCB = 14;
+  uint32 use_time = 15;
+}

@@ -31,39 +31,39 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @return A list containing the actionList.
      */
-    java.util.List<emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL> getActionListList();
+    java.util.List<emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction> getActionListList();
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @return The count of actionList.
      */
     int getActionListCount();
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @param index The index of the element to return.
      * @return The actionList at the given index.
      */
-    emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL getActionList(int index);
+    emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction getActionList(int index);
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @return A list containing the enum numeric values on the wire for actionList.
      */
     java.util.List<java.lang.Integer>
     getActionListValueList();
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @param index The index of the value to return.
      * @return The enum numeric value on the wire of actionList at the given index.
      */
     int getActionListValue(int index);
 
     /**
-     * <code>bool NHLOILJDDIP = 15;</code>
-     * @return The nHLOILJDDIP.
+     * <code>bool GPODNNIJAMG = 13;</code>
+     * @return The gPODNNIJAMG.
      */
-    boolean getNHLOILJDDIP();
+    boolean getGPODNNIJAMG();
   }
   /**
    * Protobuf type {@code _AddTotalRevenueAfterActionsExecBuffInfo}
@@ -108,30 +108,30 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
               emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.class, emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo.Builder.class);
     }
 
-    public static final int ACTION_LIST_FIELD_NUMBER = 7;
+    public static final int ACTION_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList actionList_ =
         emptyIntList();
     private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
-        emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL> actionList_converter_ =
+        emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction> actionList_converter_ =
             new com.google.protobuf.Internal.IntListAdapter.IntConverter<
-                emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL>() {
-              public emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL convert(int from) {
-                emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL result = emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL.forNumber(from);
-                return result == null ? emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL.UNRECOGNIZED : result;
+                emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction>() {
+              public emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction convert(int from) {
+                emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction result = emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction.forNumber(from);
+                return result == null ? emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction.UNRECOGNIZED : result;
               }
             };
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @return A list containing the actionList.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL> getActionListList() {
+    public java.util.List<emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction> getActionListList() {
       return new com.google.protobuf.Internal.IntListAdapter<
-          emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL>(actionList_, actionList_converter_);
+          emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction>(actionList_, actionList_converter_);
     }
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @return The count of actionList.
      */
     @java.lang.Override
@@ -139,16 +139,16 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
       return actionList_.size();
     }
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @param index The index of the element to return.
      * @return The actionList at the given index.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL getActionList(int index) {
+    public emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction getActionList(int index) {
       return actionList_converter_.convert(actionList_.getInt(index));
     }
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @return A list containing the enum numeric values on the wire for actionList.
      */
     @java.lang.Override
@@ -157,7 +157,7 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
       return actionList_;
     }
     /**
-     * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+     * <code>repeated .ThemeParkSimAction action_list = 8;</code>
      * @param index The index of the value to return.
      * @return The enum numeric value on the wire of actionList at the given index.
      */
@@ -167,15 +167,15 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
     }
     private int actionListMemoizedSerializedSize;
 
-    public static final int NHLOILJDDIP_FIELD_NUMBER = 15;
-    private boolean nHLOILJDDIP_ = false;
+    public static final int GPODNNIJAMG_FIELD_NUMBER = 13;
+    private boolean gPODNNIJAMG_ = false;
     /**
-     * <code>bool NHLOILJDDIP = 15;</code>
-     * @return The nHLOILJDDIP.
+     * <code>bool GPODNNIJAMG = 13;</code>
+     * @return The gPODNNIJAMG.
      */
     @java.lang.Override
-    public boolean getNHLOILJDDIP() {
-      return nHLOILJDDIP_;
+    public boolean getGPODNNIJAMG() {
+      return gPODNNIJAMG_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -194,14 +194,14 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
                         throws java.io.IOException {
       getSerializedSize();
       if (getActionListList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(actionListMemoizedSerializedSize);
       }
       for (int i = 0; i < actionList_.size(); i++) {
         output.writeEnumNoTag(actionList_.getInt(i));
       }
-      if (nHLOILJDDIP_ != false) {
-        output.writeBool(15, nHLOILJDDIP_);
+      if (gPODNNIJAMG_ != false) {
+        output.writeBool(13, gPODNNIJAMG_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -219,9 +219,9 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
             .computeUInt32SizeNoTag(dataSize);
         }actionListMemoizedSerializedSize = dataSize;
       }
-      if (nHLOILJDDIP_ != false) {
+      if (gPODNNIJAMG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, nHLOILJDDIP_);
+          .computeBoolSize(13, gPODNNIJAMG_);
       }
       return size;
     }
@@ -248,8 +248,8 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
       emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo other = (emu.grasscutter.net.proto.AddTotalRevenueAfterActionsExecBuffInfo._AddTotalRevenueAfterActionsExecBuffInfo) obj;
 
       if (!actionList_.equals(other.actionList_)) return false;
-      if (getNHLOILJDDIP()
-          != other.getNHLOILJDDIP()) return false;
+      if (getGPODNNIJAMG()
+          != other.getGPODNNIJAMG()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -265,9 +265,9 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         hash = (37 * hash) + ACTION_LIST_FIELD_NUMBER;
         hash = (53 * hash) + actionList_.hashCode();
       }
-      hash = (37 * hash) + NHLOILJDDIP_FIELD_NUMBER;
+      hash = (37 * hash) + GPODNNIJAMG_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getNHLOILJDDIP());
+          getGPODNNIJAMG());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -400,7 +400,7 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         super.clear();
         bitField0_ = 0;
         actionList_ = emptyIntList();
-        nHLOILJDDIP_ = false;
+        gPODNNIJAMG_ = false;
         return this;
       }
 
@@ -439,7 +439,7 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
           result.actionList_ = actionList_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.nHLOILJDDIP_ = nHLOILJDDIP_;
+          result.gPODNNIJAMG_ = gPODNNIJAMG_;
         }
       }
 
@@ -466,8 +466,8 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
           }
           onChanged();
         }
-        if (other.getNHLOILJDDIP() != false) {
-          setNHLOILJDDIP(other.getNHLOILJDDIP());
+        if (other.getGPODNNIJAMG() != false) {
+          setGPODNNIJAMG(other.getGPODNNIJAMG());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -493,13 +493,13 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 64: {
                 int tmpRaw = input.readEnum();
                 ensureActionListIsMutable();
                 actionList_.addInt(tmpRaw);
                 break;
-              } // case 56
-              case 58: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureActionListIsMutable();
@@ -508,12 +508,12 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
-              case 120: {
-                nHLOILJDDIP_ = input.readBool();
+              } // case 66
+              case 104: {
+                gPODNNIJAMG_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -539,37 +539,37 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @return A list containing the actionList.
        */
-      public java.util.List<emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL> getActionListList() {
+      public java.util.List<emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction> getActionListList() {
         return new com.google.protobuf.Internal.IntListAdapter<
-            emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL>(actionList_, actionList_converter_);
+            emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction>(actionList_, actionList_converter_);
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @return The count of actionList.
        */
       public int getActionListCount() {
         return actionList_.size();
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @param index The index of the element to return.
        * @return The actionList at the given index.
        */
-      public emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL getActionList(int index) {
+      public emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction getActionList(int index) {
         return actionList_converter_.convert(actionList_.getInt(index));
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The actionList to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setActionList(
-          int index, emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL value) {
+          int index, emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction value) {
         java.util.Objects.requireNonNull(value);
         ensureActionListIsMutable();
         actionList_.setInt(index, value.getNumber());
@@ -577,11 +577,11 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @param value The actionList to add.
        * @return This builder for chaining.
        */
-      public Builder addActionList(emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL value) {
+      public Builder addActionList(emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction value) {
         java.util.Objects.requireNonNull(value);
         ensureActionListIsMutable();
         actionList_.addInt(value.getNumber());
@@ -589,22 +589,22 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @param values The actionList to add.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder addAllActionList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction> values) {
         ensureActionListIsMutable();
-        for (emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL value : values) {
+        for (emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction value : values) {
           actionList_.addInt(value.getNumber());
         }
         onChanged();
         return this;
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearActionList() {
@@ -614,7 +614,7 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @return A list containing the enum numeric values on the wire for actionList.
        */
       public java.util.List<java.lang.Integer>
@@ -623,7 +623,7 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         return actionList_;
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @param index The index of the value to return.
        * @return The enum numeric value on the wire of actionList at the given index.
        */
@@ -631,7 +631,7 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         return actionList_.getInt(index);
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The enum numeric value on the wire for actionList to set.
        * @return This builder for chaining.
@@ -644,7 +644,7 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @param value The enum numeric value on the wire for actionList to add.
        * @return This builder for chaining.
        */
@@ -655,7 +655,7 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .NGGGDAFGJDL action_list = 7;</code>
+       * <code>repeated .ThemeParkSimAction action_list = 8;</code>
        * @param values The enum numeric values on the wire for actionList to add.
        * @return This builder for chaining.
        */
@@ -669,34 +669,34 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
         return this;
       }
 
-      private boolean nHLOILJDDIP_ ;
+      private boolean gPODNNIJAMG_ ;
       /**
-       * <code>bool NHLOILJDDIP = 15;</code>
-       * @return The nHLOILJDDIP.
+       * <code>bool GPODNNIJAMG = 13;</code>
+       * @return The gPODNNIJAMG.
        */
       @java.lang.Override
-      public boolean getNHLOILJDDIP() {
-        return nHLOILJDDIP_;
+      public boolean getGPODNNIJAMG() {
+        return gPODNNIJAMG_;
       }
       /**
-       * <code>bool NHLOILJDDIP = 15;</code>
-       * @param value The nHLOILJDDIP to set.
+       * <code>bool GPODNNIJAMG = 13;</code>
+       * @param value The gPODNNIJAMG to set.
        * @return This builder for chaining.
        */
-      public Builder setNHLOILJDDIP(boolean value) {
+      public Builder setGPODNNIJAMG(boolean value) {
 
-        nHLOILJDDIP_ = value;
+        gPODNNIJAMG_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool NHLOILJDDIP = 15;</code>
+       * <code>bool GPODNNIJAMG = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNHLOILJDDIP() {
+      public Builder clearGPODNNIJAMG() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        nHLOILJDDIP_ = false;
+        gPODNNIJAMG_ = false;
         onChanged();
         return this;
       }
@@ -767,25 +767,25 @@ public final class AddTotalRevenueAfterActionsExecBuffInfo extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n._AddTotalRevenueAfterActionsExecBuffIn" +
-      "fo.proto\032\021NGGGDAFGJDL.proto\"b\n(_AddTotal" +
-      "RevenueAfterActionsExecBuffInfo\022!\n\013actio" +
-      "n_list\030\007 \003(\0162\014.NGGGDAFGJDL\022\023\n\013NHLOILJDDI" +
-      "P\030\017 \001(\010B\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "fo.proto\032\030ThemeParkSimAction.proto\"i\n(_A" +
+      "ddTotalRevenueAfterActionsExecBuffInfo\022(" +
+      "\n\013action_list\030\010 \003(\0162\023.ThemeParkSimAction" +
+      "\022\023\n\013GPODNNIJAMG\030\r \001(\010B\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.getDescriptor(),
         });
     internal_static__AddTotalRevenueAfterActionsExecBuffInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__AddTotalRevenueAfterActionsExecBuffInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AddTotalRevenueAfterActionsExecBuffInfo_descriptor,
-        new java.lang.String[] { "ActionList", "NHLOILJDDIP", });
+        new java.lang.String[] { "ActionList", "GPODNNIJAMG", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

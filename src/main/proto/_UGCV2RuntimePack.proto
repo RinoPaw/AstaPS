@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_UGCV2RuntimePackOuterClass";
+
+import "_UGCV2ItemCount.proto";
+
+message _UGCV2RuntimePack {
+  repeated _UGCV2ItemCount _item_count_list = 6;
+}

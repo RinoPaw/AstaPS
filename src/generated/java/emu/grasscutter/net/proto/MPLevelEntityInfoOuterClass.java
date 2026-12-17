@@ -31,31 +31,31 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AbilitySyncStateInfo ability_info = 2;</code>
-     * @return Whether the abilityInfo field is set.
-     */
-    boolean hasAbilityInfo();
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 2;</code>
-     * @return The abilityInfo.
-     */
-    emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo();
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 2;</code>
-     */
-    emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder();
-
-    /**
-     * <code>uint32 authority_peer_id = 1;</code>
+     * <code>uint32 authority_peer_id = 5;</code>
      * @return The authorityPeerId.
      */
     int getAuthorityPeerId();
 
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     int getEntityId();
+
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 15;</code>
+     * @return Whether the abilityInfo field is set.
+     */
+    boolean hasAbilityInfo();
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 15;</code>
+     * @return The abilityInfo.
+     */
+    emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo();
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 15;</code>
+     */
+    emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder();
   }
   /**
    * Protobuf type {@code MPLevelEntityInfo}
@@ -100,36 +100,10 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int ABILITY_INFO_FIELD_NUMBER = 2;
-    private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo abilityInfo_;
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 2;</code>
-     * @return Whether the abilityInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasAbilityInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 2;</code>
-     * @return The abilityInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo() {
-      return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
-    }
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder() {
-      return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
-    }
-
-    public static final int AUTHORITY_PEER_ID_FIELD_NUMBER = 1;
+    public static final int AUTHORITY_PEER_ID_FIELD_NUMBER = 5;
     private int authorityPeerId_ = 0;
     /**
-     * <code>uint32 authority_peer_id = 1;</code>
+     * <code>uint32 authority_peer_id = 5;</code>
      * @return The authorityPeerId.
      */
     @java.lang.Override
@@ -137,15 +111,41 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
       return authorityPeerId_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 5;
+    public static final int ENTITY_ID_FIELD_NUMBER = 10;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     @java.lang.Override
     public int getEntityId() {
       return entityId_;
+    }
+
+    public static final int ABILITY_INFO_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo abilityInfo_;
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 15;</code>
+     * @return Whether the abilityInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasAbilityInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 15;</code>
+     * @return The abilityInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo() {
+      return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
+    }
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 15;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder() {
+      return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -163,13 +163,13 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (authorityPeerId_ != 0) {
-        output.writeUInt32(1, authorityPeerId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getAbilityInfo());
+        output.writeUInt32(5, authorityPeerId_);
       }
       if (entityId_ != 0) {
-        output.writeUInt32(5, entityId_);
+        output.writeUInt32(10, entityId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(15, getAbilityInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -177,15 +177,15 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (authorityPeerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, authorityPeerId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getAbilityInfo());
+          .computeUInt32Size(5, authorityPeerId_);
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, entityId_);
+          .computeUInt32Size(10, entityId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getAbilityInfo());
       }
       return size;
     }
@@ -211,15 +211,15 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo other = (emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo) obj;
 
+      if (getAuthorityPeerId()
+          != other.getAuthorityPeerId()) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
       if (hasAbilityInfo() != other.hasAbilityInfo()) return false;
       if (hasAbilityInfo()) {
         if (!getAbilityInfo()
             .equals(other.getAbilityInfo())) return false;
       }
-      if (getAuthorityPeerId()
-          != other.getAuthorityPeerId()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,14 +231,14 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasAbilityInfo()) {
-        hash = (37 * hash) + ABILITY_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getAbilityInfo().hashCode();
-      }
       hash = (37 * hash) + AUTHORITY_PEER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAuthorityPeerId();
       hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getEntityId();
+      if (hasAbilityInfo()) {
+        hash = (37 * hash) + ABILITY_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getAbilityInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -376,13 +376,13 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        authorityPeerId_ = 0;
+        entityId_ = 0;
         abilityInfo_ = null;
         if (abilityInfoBuilder_ != null) {
           abilityInfoBuilder_.dispose();
           abilityInfoBuilder_ = null;
         }
-        authorityPeerId_ = 0;
-        entityId_ = 0;
         return this;
       }
 
@@ -416,18 +416,18 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
 
       private void buildPartial0(emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.authorityPeerId_ = authorityPeerId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.entityId_ = entityId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.abilityInfo_ = abilityInfoBuilder_ == null
               ? abilityInfo_
               : abilityInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.authorityPeerId_ = authorityPeerId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.entityId_ = entityId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -444,14 +444,14 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo other) {
         if (other == emu.grasscutter.net.proto.MPLevelEntityInfoOuterClass.MPLevelEntityInfo.getDefaultInstance()) return this;
-        if (other.hasAbilityInfo()) {
-          mergeAbilityInfo(other.getAbilityInfo());
-        }
         if (other.getAuthorityPeerId() != 0) {
           setAuthorityPeerId(other.getAuthorityPeerId());
         }
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
+        }
+        if (other.hasAbilityInfo()) {
+          mergeAbilityInfo(other.getAbilityInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -477,23 +477,23 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 40: {
                 authorityPeerId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
+              case 80: {
+                entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 8
-              case 18: {
+              } // case 80
+              case 122: {
                 input.readMessage(
                     internalGetAbilityInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              case 40: {
-                entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 40
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -511,18 +511,82 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
+      private int authorityPeerId_ ;
+      /**
+       * <code>uint32 authority_peer_id = 5;</code>
+       * @return The authorityPeerId.
+       */
+      @java.lang.Override
+      public int getAuthorityPeerId() {
+        return authorityPeerId_;
+      }
+      /**
+       * <code>uint32 authority_peer_id = 5;</code>
+       * @param value The authorityPeerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAuthorityPeerId(int value) {
+
+        authorityPeerId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 authority_peer_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAuthorityPeerId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        authorityPeerId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 10;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 10;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo abilityInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> abilityInfoBuilder_;
       /**
-       * <code>.AbilitySyncStateInfo ability_info = 2;</code>
+       * <code>.AbilitySyncStateInfo ability_info = 15;</code>
        * @return Whether the abilityInfo field is set.
        */
       public boolean hasAbilityInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.AbilitySyncStateInfo ability_info = 2;</code>
+       * <code>.AbilitySyncStateInfo ability_info = 15;</code>
        * @return The abilityInfo.
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo() {
@@ -533,7 +597,7 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo ability_info = 2;</code>
+       * <code>.AbilitySyncStateInfo ability_info = 15;</code>
        */
       public Builder setAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (abilityInfoBuilder_ == null) {
@@ -542,12 +606,12 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
         } else {
           abilityInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo ability_info = 2;</code>
+       * <code>.AbilitySyncStateInfo ability_info = 15;</code>
        */
       public Builder setAbilityInfo(
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder builderForValue) {
@@ -556,16 +620,16 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
         } else {
           abilityInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo ability_info = 2;</code>
+       * <code>.AbilitySyncStateInfo ability_info = 15;</code>
        */
       public Builder mergeAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
         if (abilityInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             abilityInfo_ != null &&
             abilityInfo_ != emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance()) {
             getAbilityInfoBuilder().mergeFrom(value);
@@ -576,16 +640,16 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
           abilityInfoBuilder_.mergeFrom(value);
         }
         if (abilityInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo ability_info = 2;</code>
+       * <code>.AbilitySyncStateInfo ability_info = 15;</code>
        */
       public Builder clearAbilityInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         abilityInfo_ = null;
         if (abilityInfoBuilder_ != null) {
           abilityInfoBuilder_.dispose();
@@ -595,15 +659,15 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.AbilitySyncStateInfo ability_info = 2;</code>
+       * <code>.AbilitySyncStateInfo ability_info = 15;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getAbilityInfoBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetAbilityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilitySyncStateInfo ability_info = 2;</code>
+       * <code>.AbilitySyncStateInfo ability_info = 15;</code>
        */
       public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder() {
         if (abilityInfoBuilder_ != null) {
@@ -614,7 +678,7 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.AbilitySyncStateInfo ability_info = 2;</code>
+       * <code>.AbilitySyncStateInfo ability_info = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> 
@@ -628,70 +692,6 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
           abilityInfo_ = null;
         }
         return abilityInfoBuilder_;
-      }
-
-      private int authorityPeerId_ ;
-      /**
-       * <code>uint32 authority_peer_id = 1;</code>
-       * @return The authorityPeerId.
-       */
-      @java.lang.Override
-      public int getAuthorityPeerId() {
-        return authorityPeerId_;
-      }
-      /**
-       * <code>uint32 authority_peer_id = 1;</code>
-       * @param value The authorityPeerId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAuthorityPeerId(int value) {
-
-        authorityPeerId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 authority_peer_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAuthorityPeerId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        authorityPeerId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 5;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 5;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        entityId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:MPLevelEntityInfo)
@@ -760,10 +760,10 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027MPLevelEntityInfo.proto\032\032AbilitySyncSt" +
-      "ateInfo.proto\"n\n\021MPLevelEntityInfo\022+\n\014ab" +
-      "ility_info\030\002 \001(\0132\025.AbilitySyncStateInfo\022" +
-      "\031\n\021authority_peer_id\030\001 \001(\r\022\021\n\tentity_id\030" +
-      "\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "ateInfo.proto\"n\n\021MPLevelEntityInfo\022\031\n\021au" +
+      "thority_peer_id\030\005 \001(\r\022\021\n\tentity_id\030\n \001(\r" +
+      "\022+\n\014ability_info\030\017 \001(\0132\025.AbilitySyncStat" +
+      "eInfoB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -776,7 +776,7 @@ public final class MPLevelEntityInfoOuterClass extends com.google.protobuf.Gener
     internal_static_MPLevelEntityInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MPLevelEntityInfo_descriptor,
-        new java.lang.String[] { "AbilityInfo", "AuthorityPeerId", "EntityId", });
+        new java.lang.String[] { "AuthorityPeerId", "EntityId", "AbilityInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.getDescriptor();
   }

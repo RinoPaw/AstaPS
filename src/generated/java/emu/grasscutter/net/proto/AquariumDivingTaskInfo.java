@@ -31,42 +31,42 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
-        getTaskProgressPairListList();
-    /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTaskProgressPairList(int index);
-    /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    int getTaskProgressPairListCount();
-    /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getTaskProgressPairListOrBuilderList();
-    /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTaskProgressPairListOrBuilder(
-        int index);
-
-    /**
-     * <code>._AquariumDivingTaskState _task_state = 15;</code>
+     * <code>._AquariumDivingTaskState _task_state = 5;</code>
      * @return The enum numeric value on the wire for taskState.
      */
     int getTaskStateValue();
     /**
-     * <code>._AquariumDivingTaskState _task_state = 15;</code>
+     * <code>._AquariumDivingTaskState _task_state = 5;</code>
      * @return The taskState.
      */
     emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState getTaskState();
 
     /**
-     * <code>uint32 _aquarium_diving_task_id = 2;</code>
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
+        getTaskProgressPairListList();
+    /**
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTaskProgressPairList(int index);
+    /**
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    int getTaskProgressPairListCount();
+    /**
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getTaskProgressPairListOrBuilderList();
+    /**
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTaskProgressPairListOrBuilder(
+        int index);
+
+    /**
+     * <code>uint32 _aquarium_diving_task_id = 13;</code>
      * @return The aquariumDivingTaskId.
      */
     int getAquariumDivingTaskId();
@@ -93,8 +93,8 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private _AquariumDivingTaskInfo() {
-      TaskProgressPairList_ = java.util.Collections.emptyList();
       TaskState_ = 0;
+      TaskProgressPairList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,58 +115,17 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.class, emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.Builder.class);
     }
 
-    public static final int _TASK_PROGRESS_PAIR_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> TaskProgressPairList_;
-    /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getTaskProgressPairListList() {
-      return TaskProgressPairList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getTaskProgressPairListOrBuilderList() {
-      return TaskProgressPairList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    @java.lang.Override
-    public int getTaskProgressPairListCount() {
-      return TaskProgressPairList_.size();
-    }
-    /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTaskProgressPairList(int index) {
-      return TaskProgressPairList_.get(index);
-    }
-    /**
-     * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTaskProgressPairListOrBuilder(
-        int index) {
-      return TaskProgressPairList_.get(index);
-    }
-
-    public static final int _TASK_STATE_FIELD_NUMBER = 15;
+    public static final int _TASK_STATE_FIELD_NUMBER = 5;
     private int TaskState_ = 0;
     /**
-     * <code>._AquariumDivingTaskState _task_state = 15;</code>
+     * <code>._AquariumDivingTaskState _task_state = 5;</code>
      * @return The enum numeric value on the wire for taskState.
      */
     @java.lang.Override public int getTaskStateValue() {
       return TaskState_;
     }
     /**
-     * <code>._AquariumDivingTaskState _task_state = 15;</code>
+     * <code>._AquariumDivingTaskState _task_state = 5;</code>
      * @return The taskState.
      */
     @java.lang.Override public emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState getTaskState() {
@@ -174,10 +133,51 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
       return result == null ? emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState.UNRECOGNIZED : result;
     }
 
-    public static final int _AQUARIUM_DIVING_TASK_ID_FIELD_NUMBER = 2;
+    public static final int _TASK_PROGRESS_PAIR_LIST_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> TaskProgressPairList_;
+    /**
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getTaskProgressPairListList() {
+      return TaskProgressPairList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getTaskProgressPairListOrBuilderList() {
+      return TaskProgressPairList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    @java.lang.Override
+    public int getTaskProgressPairListCount() {
+      return TaskProgressPairList_.size();
+    }
+    /**
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTaskProgressPairList(int index) {
+      return TaskProgressPairList_.get(index);
+    }
+    /**
+     * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTaskProgressPairListOrBuilder(
+        int index) {
+      return TaskProgressPairList_.get(index);
+    }
+
+    public static final int _AQUARIUM_DIVING_TASK_ID_FIELD_NUMBER = 13;
     private int AquariumDivingTaskId_ = 0;
     /**
-     * <code>uint32 _aquarium_diving_task_id = 2;</code>
+     * <code>uint32 _aquarium_diving_task_id = 13;</code>
      * @return The aquariumDivingTaskId.
      */
     @java.lang.Override
@@ -199,22 +199,22 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (AquariumDivingTaskId_ != 0) {
-        output.writeUInt32(2, AquariumDivingTaskId_);
+      if (TaskState_ != emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState._AquariumDivingTaskState_AQUARIUM_TASK_NOT_ACCEPTED.getNumber()) {
+        output.writeEnum(5, TaskState_);
       }
       for (int i = 0; i < TaskProgressPairList_.size(); i++) {
-        output.writeMessage(11, TaskProgressPairList_.get(i));
+        output.writeMessage(9, TaskProgressPairList_.get(i));
       }
-      if (TaskState_ != emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState._AquariumDivingTaskState_AQUARIUM_TASK_NOT_ACCEPTED.getNumber()) {
-        output.writeEnum(15, TaskState_);
+      if (AquariumDivingTaskId_ != 0) {
+        output.writeUInt32(13, AquariumDivingTaskId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (AquariumDivingTaskId_ != 0) {
+      if (TaskState_ != emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState._AquariumDivingTaskState_AQUARIUM_TASK_NOT_ACCEPTED.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, AquariumDivingTaskId_);
+          .computeEnumSize(5, TaskState_);
       }
 
           {
@@ -225,9 +225,9 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
             }
             size += 1 * count;
           }
-      if (TaskState_ != emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState._AquariumDivingTaskState_AQUARIUM_TASK_NOT_ACCEPTED.getNumber()) {
+      if (AquariumDivingTaskId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(15, TaskState_);
+          .computeUInt32Size(13, AquariumDivingTaskId_);
       }
       return size;
     }
@@ -253,9 +253,9 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo other = (emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo) obj;
 
+      if (TaskState_ != other.TaskState_) return false;
       if (!getTaskProgressPairListList()
           .equals(other.getTaskProgressPairListList())) return false;
-      if (TaskState_ != other.TaskState_) return false;
       if (getAquariumDivingTaskId()
           != other.getAquariumDivingTaskId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -269,12 +269,12 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + _TASK_STATE_FIELD_NUMBER;
+      hash = (53 * hash) + TaskState_;
       if (getTaskProgressPairListCount() > 0) {
         hash = (37 * hash) + _TASK_PROGRESS_PAIR_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTaskProgressPairListList().hashCode();
       }
-      hash = (37 * hash) + _TASK_STATE_FIELD_NUMBER;
-      hash = (53 * hash) + TaskState_;
       hash = (37 * hash) + _AQUARIUM_DIVING_TASK_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAquariumDivingTaskId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -408,14 +408,14 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        TaskState_ = 0;
         if (TaskProgressPairListBuilder_ == null) {
           TaskProgressPairList_ = java.util.Collections.emptyList();
         } else {
           TaskProgressPairList_ = null;
           TaskProgressPairListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        TaskState_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         AquariumDivingTaskId_ = 0;
         return this;
       }
@@ -451,9 +451,9 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo result) {
         if (TaskProgressPairListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             TaskProgressPairList_ = java.util.Collections.unmodifiableList(TaskProgressPairList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.TaskProgressPairList_ = TaskProgressPairList_;
         } else {
@@ -463,7 +463,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
 
       private void buildPartial0(emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.TaskState_ = TaskState_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -483,11 +483,14 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo other) {
         if (other == emu.grasscutter.net.proto.AquariumDivingTaskInfo._AquariumDivingTaskInfo.getDefaultInstance()) return this;
+        if (other.TaskState_ != 0) {
+          setTaskStateValue(other.getTaskStateValue());
+        }
         if (TaskProgressPairListBuilder_ == null) {
           if (!other.TaskProgressPairList_.isEmpty()) {
             if (TaskProgressPairList_.isEmpty()) {
               TaskProgressPairList_ = other.TaskProgressPairList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureTaskProgressPairListIsMutable();
               TaskProgressPairList_.addAll(other.TaskProgressPairList_);
@@ -500,7 +503,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
               TaskProgressPairListBuilder_.dispose();
               TaskProgressPairListBuilder_ = null;
               TaskProgressPairList_ = other.TaskProgressPairList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               TaskProgressPairListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetTaskProgressPairListFieldBuilder() : null;
@@ -508,9 +511,6 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
               TaskProgressPairListBuilder_.addAllMessages(other.TaskProgressPairList_);
             }
           }
-        }
-        if (other.TaskState_ != 0) {
-          setTaskStateValue(other.getTaskStateValue());
         }
         if (other.getAquariumDivingTaskId() != 0) {
           setAquariumDivingTaskId(other.getAquariumDivingTaskId());
@@ -539,12 +539,12 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 16: {
-                AquariumDivingTaskId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              case 40: {
+                TaskState_ = input.readEnum();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 90: {
+              } // case 40
+              case 74: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -556,12 +556,12 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
                   TaskProgressPairListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
-              case 120: {
-                TaskState_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+              } // case 74
+              case 104: {
+                AquariumDivingTaskId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -579,12 +579,64 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
+      private int TaskState_ = 0;
+      /**
+       * <code>._AquariumDivingTaskState _task_state = 5;</code>
+       * @return The enum numeric value on the wire for taskState.
+       */
+      @java.lang.Override public int getTaskStateValue() {
+        return TaskState_;
+      }
+      /**
+       * <code>._AquariumDivingTaskState _task_state = 5;</code>
+       * @param value The enum numeric value on the wire for taskState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTaskStateValue(int value) {
+        TaskState_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._AquariumDivingTaskState _task_state = 5;</code>
+       * @return The taskState.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState getTaskState() {
+        emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState result = emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState.forNumber(TaskState_);
+        return result == null ? emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>._AquariumDivingTaskState _task_state = 5;</code>
+       * @param value The taskState to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setTaskState(emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        TaskState_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._AquariumDivingTaskState _task_state = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTaskState() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        TaskState_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> TaskProgressPairList_ =
         java.util.Collections.emptyList();
       private void ensureTaskProgressPairListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           TaskProgressPairList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(TaskProgressPairList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -592,7 +644,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> TaskProgressPairListBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getTaskProgressPairListList() {
         if (TaskProgressPairListBuilder_ == null) {
@@ -602,7 +654,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public int getTaskProgressPairListCount() {
         if (TaskProgressPairListBuilder_ == null) {
@@ -612,7 +664,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getTaskProgressPairList(int index) {
         if (TaskProgressPairListBuilder_ == null) {
@@ -622,7 +674,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public Builder setTaskProgressPairList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -637,7 +689,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public Builder setTaskProgressPairList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -651,7 +703,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public Builder addTaskProgressPairList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (TaskProgressPairListBuilder_ == null) {
@@ -665,7 +717,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public Builder addTaskProgressPairList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -680,7 +732,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public Builder addTaskProgressPairList(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -694,7 +746,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public Builder addTaskProgressPairList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -708,7 +760,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public Builder addAllTaskProgressPairList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -723,12 +775,12 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public Builder clearTaskProgressPairList() {
         if (TaskProgressPairListBuilder_ == null) {
           TaskProgressPairList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           TaskProgressPairListBuilder_.clear();
@@ -736,7 +788,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public Builder removeTaskProgressPairList(int index) {
         if (TaskProgressPairListBuilder_ == null) {
@@ -749,14 +801,14 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getTaskProgressPairListBuilder(
           int index) {
         return internalGetTaskProgressPairListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getTaskProgressPairListOrBuilder(
           int index) {
@@ -766,7 +818,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getTaskProgressPairListOrBuilderList() {
@@ -777,14 +829,14 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addTaskProgressPairListBuilder() {
         return internalGetTaskProgressPairListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addTaskProgressPairListBuilder(
           int index) {
@@ -792,7 +844,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair _task_progress_pair_list = 11;</code>
+       * <code>repeated .Uint32Pair _task_progress_pair_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getTaskProgressPairListBuilderList() {
@@ -805,7 +857,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
           TaskProgressPairListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
                   TaskProgressPairList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           TaskProgressPairList_ = null;
@@ -813,61 +865,9 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return TaskProgressPairListBuilder_;
       }
 
-      private int TaskState_ = 0;
-      /**
-       * <code>._AquariumDivingTaskState _task_state = 15;</code>
-       * @return The enum numeric value on the wire for taskState.
-       */
-      @java.lang.Override public int getTaskStateValue() {
-        return TaskState_;
-      }
-      /**
-       * <code>._AquariumDivingTaskState _task_state = 15;</code>
-       * @param value The enum numeric value on the wire for taskState to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTaskStateValue(int value) {
-        TaskState_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._AquariumDivingTaskState _task_state = 15;</code>
-       * @return The taskState.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState getTaskState() {
-        emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState result = emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState.forNumber(TaskState_);
-        return result == null ? emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>._AquariumDivingTaskState _task_state = 15;</code>
-       * @param value The taskState to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setTaskState(emu.grasscutter.net.proto.AquariumDivingTaskState._AquariumDivingTaskState value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        TaskState_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._AquariumDivingTaskState _task_state = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTaskState() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        TaskState_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int AquariumDivingTaskId_ ;
       /**
-       * <code>uint32 _aquarium_diving_task_id = 2;</code>
+       * <code>uint32 _aquarium_diving_task_id = 13;</code>
        * @return The aquariumDivingTaskId.
        */
       @java.lang.Override
@@ -875,7 +875,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return AquariumDivingTaskId_;
       }
       /**
-       * <code>uint32 _aquarium_diving_task_id = 2;</code>
+       * <code>uint32 _aquarium_diving_task_id = 13;</code>
        * @param value The aquariumDivingTaskId to set.
        * @return This builder for chaining.
        */
@@ -887,7 +887,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 _aquarium_diving_task_id = 2;</code>
+       * <code>uint32 _aquarium_diving_task_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearAquariumDivingTaskId() {
@@ -964,10 +964,10 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\035_AquariumDivingTaskInfo.proto\032\020Uint32P" +
       "air.proto\032\036_AquariumDivingTaskState.prot" +
-      "o\"\232\001\n\027_AquariumDivingTaskInfo\022-\n\030_task_p" +
-      "rogress_pair_list\030\013 \003(\0132\013.Uint32Pair\022.\n\013" +
-      "_task_state\030\017 \001(\0162\031._AquariumDivingTaskS" +
-      "tate\022 \n\030_aquarium_diving_task_id\030\002 \001(\rB\033" +
+      "o\"\232\001\n\027_AquariumDivingTaskInfo\022.\n\013_task_s" +
+      "tate\030\005 \001(\0162\031._AquariumDivingTaskState\022-\n" +
+      "\030_task_progress_pair_list\030\t \003(\0132\013.Uint32" +
+      "Pair\022 \n\030_aquarium_diving_task_id\030\r \001(\rB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -981,7 +981,7 @@ public final class AquariumDivingTaskInfo extends com.google.protobuf.GeneratedF
     internal_static__AquariumDivingTaskInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AquariumDivingTaskInfo_descriptor,
-        new java.lang.String[] { "TaskProgressPairList", "TaskState", "AquariumDivingTaskId", });
+        new java.lang.String[] { "TaskState", "TaskProgressPairList", "AquariumDivingTaskId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.Uint32PairOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AquariumDivingTaskState.getDescriptor();

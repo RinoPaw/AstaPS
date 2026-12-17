@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _ShortVideoLevelData {
-  repeated uint64 _short_video_guid_list = 9;
-  uint32 level_id = 6;
+  uint32 level_id = 8;
+  repeated uint64 _short_video_guid_list = 13;
 }

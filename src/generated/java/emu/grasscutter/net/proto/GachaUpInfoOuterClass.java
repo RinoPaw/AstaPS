@@ -31,27 +31,27 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 item_id_list = 2;</code>
+     * <code>uint32 item_parent_type = 5;</code>
+     * @return The itemParentType.
+     */
+    int getItemParentType();
+
+    /**
+     * <code>repeated uint32 item_id_list = 13;</code>
      * @return A list containing the itemIdList.
      */
     java.util.List<java.lang.Integer> getItemIdListList();
     /**
-     * <code>repeated uint32 item_id_list = 2;</code>
+     * <code>repeated uint32 item_id_list = 13;</code>
      * @return The count of itemIdList.
      */
     int getItemIdListCount();
     /**
-     * <code>repeated uint32 item_id_list = 2;</code>
+     * <code>repeated uint32 item_id_list = 13;</code>
      * @param index The index of the element to return.
      * @return The itemIdList at the given index.
      */
     int getItemIdList(int index);
-
-    /**
-     * <code>uint32 item_parent_type = 14;</code>
-     * @return The itemParentType.
-     */
-    int getItemParentType();
   }
   /**
    * Protobuf type {@code GachaUpInfo}
@@ -96,12 +96,23 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.class, emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.Builder.class);
     }
 
-    public static final int ITEM_ID_LIST_FIELD_NUMBER = 2;
+    public static final int ITEM_PARENT_TYPE_FIELD_NUMBER = 5;
+    private int itemParentType_ = 0;
+    /**
+     * <code>uint32 item_parent_type = 5;</code>
+     * @return The itemParentType.
+     */
+    @java.lang.Override
+    public int getItemParentType() {
+      return itemParentType_;
+    }
+
+    public static final int ITEM_ID_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList itemIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 item_id_list = 2;</code>
+     * <code>repeated uint32 item_id_list = 13;</code>
      * @return A list containing the itemIdList.
      */
     @java.lang.Override
@@ -110,14 +121,14 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       return itemIdList_;
     }
     /**
-     * <code>repeated uint32 item_id_list = 2;</code>
+     * <code>repeated uint32 item_id_list = 13;</code>
      * @return The count of itemIdList.
      */
     public int getItemIdListCount() {
       return itemIdList_.size();
     }
     /**
-     * <code>repeated uint32 item_id_list = 2;</code>
+     * <code>repeated uint32 item_id_list = 13;</code>
      * @param index The index of the element to return.
      * @return The itemIdList at the given index.
      */
@@ -125,17 +136,6 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       return itemIdList_.getInt(index);
     }
     private int itemIdListMemoizedSerializedSize = -1;
-
-    public static final int ITEM_PARENT_TYPE_FIELD_NUMBER = 14;
-    private int itemParentType_ = 0;
-    /**
-     * <code>uint32 item_parent_type = 14;</code>
-     * @return The itemParentType.
-     */
-    @java.lang.Override
-    public int getItemParentType() {
-      return itemParentType_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -152,20 +152,24 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (itemParentType_ != 0) {
+        output.writeUInt32(5, itemParentType_);
+      }
       if (getItemIdListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(itemIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < itemIdList_.size(); i++) {
         output.writeUInt32NoTag(itemIdList_.getInt(i));
       }
-      if (itemParentType_ != 0) {
-        output.writeUInt32(14, itemParentType_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (itemParentType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, itemParentType_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < itemIdList_.size(); i++) {
@@ -179,10 +183,6 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
               .computeInt32SizeNoTag(dataSize);
         }
         itemIdListMemoizedSerializedSize = dataSize;
-      }
-      if (itemParentType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, itemParentType_);
       }
       return size;
     }
@@ -208,10 +208,10 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo other = (emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo) obj;
 
-      if (!getItemIdListList()
-          .equals(other.getItemIdListList())) return false;
       if (getItemParentType()
           != other.getItemParentType()) return false;
+      if (!getItemIdListList()
+          .equals(other.getItemIdListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,12 +223,12 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ITEM_PARENT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getItemParentType();
       if (getItemIdListCount() > 0) {
         hash = (37 * hash) + ITEM_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemIdListList().hashCode();
       }
-      hash = (37 * hash) + ITEM_PARENT_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getItemParentType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -360,8 +360,8 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        itemIdList_ = emptyIntList();
         itemParentType_ = 0;
+        itemIdList_ = emptyIntList();
         return this;
       }
 
@@ -396,11 +396,11 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          itemIdList_.makeImmutable();
-          result.itemIdList_ = itemIdList_;
+          result.itemParentType_ = itemParentType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.itemParentType_ = itemParentType_;
+          itemIdList_.makeImmutable();
+          result.itemIdList_ = itemIdList_;
         }
       }
 
@@ -416,19 +416,19 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo other) {
         if (other == emu.grasscutter.net.proto.GachaUpInfoOuterClass.GachaUpInfo.getDefaultInstance()) return this;
+        if (other.getItemParentType() != 0) {
+          setItemParentType(other.getItemParentType());
+        }
         if (!other.itemIdList_.isEmpty()) {
           if (itemIdList_.isEmpty()) {
             itemIdList_ = other.itemIdList_;
             itemIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureItemIdListIsMutable();
             itemIdList_.addAll(other.itemIdList_);
           }
           onChanged();
-        }
-        if (other.getItemParentType() != 0) {
-          setItemParentType(other.getItemParentType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -454,13 +454,18 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 40: {
+                itemParentType_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
+              case 104: {
                 int v = input.readUInt32();
                 ensureItemIdListIsMutable();
                 itemIdList_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureItemIdListIsMutable();
@@ -469,12 +474,7 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
-              case 112: {
-                itemParentType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 112
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -492,15 +492,47 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
+      private int itemParentType_ ;
+      /**
+       * <code>uint32 item_parent_type = 5;</code>
+       * @return The itemParentType.
+       */
+      @java.lang.Override
+      public int getItemParentType() {
+        return itemParentType_;
+      }
+      /**
+       * <code>uint32 item_parent_type = 5;</code>
+       * @param value The itemParentType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemParentType(int value) {
+
+        itemParentType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 item_parent_type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemParentType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        itemParentType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList itemIdList_ = emptyIntList();
       private void ensureItemIdListIsMutable() {
         if (!itemIdList_.isModifiable()) {
           itemIdList_ = makeMutableCopy(itemIdList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 item_id_list = 2;</code>
+       * <code>repeated uint32 item_id_list = 13;</code>
        * @return A list containing the itemIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +541,14 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
         return itemIdList_;
       }
       /**
-       * <code>repeated uint32 item_id_list = 2;</code>
+       * <code>repeated uint32 item_id_list = 13;</code>
        * @return The count of itemIdList.
        */
       public int getItemIdListCount() {
         return itemIdList_.size();
       }
       /**
-       * <code>repeated uint32 item_id_list = 2;</code>
+       * <code>repeated uint32 item_id_list = 13;</code>
        * @param index The index of the element to return.
        * @return The itemIdList at the given index.
        */
@@ -524,7 +556,7 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
         return itemIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 item_id_list = 2;</code>
+       * <code>repeated uint32 item_id_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The itemIdList to set.
        * @return This builder for chaining.
@@ -534,12 +566,12 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
 
         ensureItemIdListIsMutable();
         itemIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 item_id_list = 2;</code>
+       * <code>repeated uint32 item_id_list = 13;</code>
        * @param value The itemIdList to add.
        * @return This builder for chaining.
        */
@@ -547,12 +579,12 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
 
         ensureItemIdListIsMutable();
         itemIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 item_id_list = 2;</code>
+       * <code>repeated uint32 item_id_list = 13;</code>
        * @param values The itemIdList to add.
        * @return This builder for chaining.
        */
@@ -561,49 +593,17 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
         ensureItemIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, itemIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 item_id_list = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearItemIdList() {
-        itemIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int itemParentType_ ;
-      /**
-       * <code>uint32 item_parent_type = 14;</code>
-       * @return The itemParentType.
-       */
-      @java.lang.Override
-      public int getItemParentType() {
-        return itemParentType_;
-      }
-      /**
-       * <code>uint32 item_parent_type = 14;</code>
-       * @param value The itemParentType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setItemParentType(int value) {
-
-        itemParentType_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 item_parent_type = 14;</code>
+       * <code>repeated uint32 item_id_list = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearItemParentType() {
+      public Builder clearItemIdList() {
+        itemIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        itemParentType_ = 0;
         onChanged();
         return this;
       }
@@ -673,8 +673,8 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021GachaUpInfo.proto\"=\n\013GachaUpInfo\022\024\n\014it" +
-      "em_id_list\030\002 \003(\r\022\030\n\020item_parent_type\030\016 \001" +
+      "\n\021GachaUpInfo.proto\"=\n\013GachaUpInfo\022\030\n\020it" +
+      "em_parent_type\030\005 \001(\r\022\024\n\014item_id_list\030\r \003" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -686,7 +686,7 @@ public final class GachaUpInfoOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_GachaUpInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GachaUpInfo_descriptor,
-        new java.lang.String[] { "ItemIdList", "ItemParentType", });
+        new java.lang.String[] { "ItemParentType", "ItemIdList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

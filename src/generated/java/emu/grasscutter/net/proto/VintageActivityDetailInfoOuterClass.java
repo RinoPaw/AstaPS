@@ -65,6 +65,55 @@ emu.grasscutter.net.proto.VintageHuntingStageDataOuterClass.VintageHuntingStageD
         int key);
 
     /**
+     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
+     */
+    int getPresentStageMapCount();
+    /**
+     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
+     */
+    boolean containsPresentStageMap(
+        int key);
+    /**
+     * Use {@link #getPresentStageMapMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData>
+    getPresentStageMap();
+    /**
+     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
+     */
+    java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData>
+    getPresentStageMapMap();
+    /**
+     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
+     */
+    /* nullable */
+emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData getPresentStageMapOrDefault(
+        int key,
+        /* nullable */
+emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData defaultValue);
+    /**
+     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
+     */
+    emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData getPresentStageMapOrThrow(
+        int key);
+
+    /**
+     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+     * @return Whether the boothData field is set.
+     */
+    boolean hasBoothData();
+    /**
+     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+     * @return The boothData.
+     */
+    emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData getBoothData();
+    /**
+     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+     */
+    emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder getBoothDataOrBuilder();
+
+    /**
      * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
      */
     int getCampStageMapCount();
@@ -114,55 +163,6 @@ emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampCha
     emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder getMarketInfoOrBuilder();
 
     /**
-     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-     * @return Whether the boothData field is set.
-     */
-    boolean hasBoothData();
-    /**
-     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-     * @return The boothData.
-     */
-    emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData getBoothData();
-    /**
-     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-     */
-    emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder getBoothDataOrBuilder();
-
-    /**
-     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
-     */
-    int getPresentStageMapCount();
-    /**
-     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
-     */
-    boolean containsPresentStageMap(
-        int key);
-    /**
-     * Use {@link #getPresentStageMapMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData>
-    getPresentStageMap();
-    /**
-     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
-     */
-    java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData>
-    getPresentStageMapMap();
-    /**
-     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
-     */
-    /* nullable */
-emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData getPresentStageMapOrDefault(
-        int key,
-        /* nullable */
-emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData defaultValue);
-    /**
-     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
-     */
-    emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData getPresentStageMapOrThrow(
-        int key);
-
-    /**
      * <code>bool is_content_closed = 7;</code>
      * @return The isContentClosed.
      */
@@ -209,10 +209,10 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
       switch (number) {
         case 2:
           return internalGetHuntingStageMap();
-        case 5:
-          return internalGetCampStageMap();
         case 3:
           return internalGetPresentStageMap();
+        case 5:
+          return internalGetCampStageMap();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -306,6 +306,111 @@ emu.grasscutter.net.proto.VintageHuntingStageDataOuterClass.VintageHuntingStageD
       return map.get(key);
     }
 
+    public static final int PRESENT_STAGE_MAP_FIELD_NUMBER = 3;
+    private static final class PresentStageMapDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData>newDefaultInstance(
+                  emu.grasscutter.net.proto.VintageActivityDetailInfoOuterClass.internal_static_VintageActivityDetailInfo_PresentStageMapEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.MESSAGE,
+                  emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData.getDefaultInstance());
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> presentStageMap_;
+    private com.google.protobuf.MapField<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData>
+    internalGetPresentStageMap() {
+      if (presentStageMap_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            PresentStageMapDefaultEntryHolder.defaultEntry);
+      }
+      return presentStageMap_;
+    }
+    public int getPresentStageMapCount() {
+      return internalGetPresentStageMap().getMap().size();
+    }
+    /**
+     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
+     */
+    @java.lang.Override
+    public boolean containsPresentStageMap(
+        int key) {
+
+      return internalGetPresentStageMap().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getPresentStageMapMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> getPresentStageMap() {
+      return getPresentStageMapMap();
+    }
+    /**
+     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> getPresentStageMapMap() {
+      return internalGetPresentStageMap().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
+     */
+    @java.lang.Override
+    public /* nullable */
+emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData getPresentStageMapOrDefault(
+        int key,
+        /* nullable */
+emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData defaultValue) {
+
+      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> map =
+          internalGetPresentStageMap().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData getPresentStageMapOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> map =
+          internalGetPresentStageMap().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    public static final int BOOTH_DATA_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData boothData_;
+    /**
+     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+     * @return Whether the boothData field is set.
+     */
+    @java.lang.Override
+    public boolean hasBoothData() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+     * @return The boothData.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData getBoothData() {
+      return boothData_ == null ? emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance() : boothData_;
+    }
+    /**
+     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder getBoothDataOrBuilder() {
+      return boothData_ == null ? emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance() : boothData_;
+    }
+
     public static final int CAMP_STAGE_MAP_FIELD_NUMBER = 5;
     private static final class CampStageMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
@@ -393,7 +498,7 @@ emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampCha
      */
     @java.lang.Override
     public boolean hasMarketInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <code>.VintageMarketInfo market_info = 6;</code>
@@ -409,111 +514,6 @@ emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampCha
     @java.lang.Override
     public emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder getMarketInfoOrBuilder() {
       return marketInfo_ == null ? emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.getDefaultInstance() : marketInfo_;
-    }
-
-    public static final int BOOTH_DATA_FIELD_NUMBER = 4;
-    private emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData boothData_;
-    /**
-     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-     * @return Whether the boothData field is set.
-     */
-    @java.lang.Override
-    public boolean hasBoothData() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-     * @return The boothData.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData getBoothData() {
-      return boothData_ == null ? emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance() : boothData_;
-    }
-    /**
-     * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder getBoothDataOrBuilder() {
-      return boothData_ == null ? emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance() : boothData_;
-    }
-
-    public static final int PRESENT_STAGE_MAP_FIELD_NUMBER = 3;
-    private static final class PresentStageMapDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData>newDefaultInstance(
-                  emu.grasscutter.net.proto.VintageActivityDetailInfoOuterClass.internal_static_VintageActivityDetailInfo_PresentStageMapEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.MESSAGE,
-                  emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData.getDefaultInstance());
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> presentStageMap_;
-    private com.google.protobuf.MapField<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData>
-    internalGetPresentStageMap() {
-      if (presentStageMap_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            PresentStageMapDefaultEntryHolder.defaultEntry);
-      }
-      return presentStageMap_;
-    }
-    public int getPresentStageMapCount() {
-      return internalGetPresentStageMap().getMap().size();
-    }
-    /**
-     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
-     */
-    @java.lang.Override
-    public boolean containsPresentStageMap(
-        int key) {
-
-      return internalGetPresentStageMap().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getPresentStageMapMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> getPresentStageMap() {
-      return getPresentStageMapMap();
-    }
-    /**
-     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> getPresentStageMapMap() {
-      return internalGetPresentStageMap().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
-     */
-    @java.lang.Override
-    public /* nullable */
-emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData getPresentStageMapOrDefault(
-        int key,
-        /* nullable */
-emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData defaultValue) {
-
-      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> map =
-          internalGetPresentStageMap().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, .VintagePresentStageData&gt; present_stage_map = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData getPresentStageMapOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> map =
-          internalGetPresentStageMap().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
     }
 
     public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 7;
@@ -553,7 +553,7 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
           internalGetPresentStageMap(),
           PresentStageMapDefaultEntryHolder.defaultEntry,
           3);
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(4, getBoothData());
       }
       com.google.protobuf.GeneratedMessage
@@ -562,7 +562,7 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
           internalGetCampStageMap(),
           CampStageMapDefaultEntryHolder.defaultEntry,
           5);
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(6, getMarketInfo());
       }
       if (isContentClosed_ != false) {
@@ -592,7 +592,7 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(3, presentStageMap__);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getBoothData());
       }
@@ -606,7 +606,7 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(5, campStageMap__);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, getMarketInfo());
       }
@@ -640,6 +640,13 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
 
       if (!internalGetHuntingStageMap().equals(
           other.internalGetHuntingStageMap())) return false;
+      if (!internalGetPresentStageMap().equals(
+          other.internalGetPresentStageMap())) return false;
+      if (hasBoothData() != other.hasBoothData()) return false;
+      if (hasBoothData()) {
+        if (!getBoothData()
+            .equals(other.getBoothData())) return false;
+      }
       if (!internalGetCampStageMap().equals(
           other.internalGetCampStageMap())) return false;
       if (hasMarketInfo() != other.hasMarketInfo()) return false;
@@ -647,13 +654,6 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         if (!getMarketInfo()
             .equals(other.getMarketInfo())) return false;
       }
-      if (hasBoothData() != other.hasBoothData()) return false;
-      if (hasBoothData()) {
-        if (!getBoothData()
-            .equals(other.getBoothData())) return false;
-      }
-      if (!internalGetPresentStageMap().equals(
-          other.internalGetPresentStageMap())) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -671,6 +671,14 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         hash = (37 * hash) + HUNTING_STAGE_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetHuntingStageMap().hashCode();
       }
+      if (!internalGetPresentStageMap().getMap().isEmpty()) {
+        hash = (37 * hash) + PRESENT_STAGE_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetPresentStageMap().hashCode();
+      }
+      if (hasBoothData()) {
+        hash = (37 * hash) + BOOTH_DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getBoothData().hashCode();
+      }
       if (!internalGetCampStageMap().getMap().isEmpty()) {
         hash = (37 * hash) + CAMP_STAGE_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetCampStageMap().hashCode();
@@ -678,14 +686,6 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
       if (hasMarketInfo()) {
         hash = (37 * hash) + MARKET_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getMarketInfo().hashCode();
-      }
-      if (hasBoothData()) {
-        hash = (37 * hash) + BOOTH_DATA_FIELD_NUMBER;
-        hash = (53 * hash) + getBoothData().hashCode();
-      }
-      if (!internalGetPresentStageMap().getMap().isEmpty()) {
-        hash = (37 * hash) + PRESENT_STAGE_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetPresentStageMap().hashCode();
       }
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
@@ -805,10 +805,10 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         switch (number) {
           case 2:
             return internalGetHuntingStageMap();
-          case 5:
-            return internalGetCampStageMap();
           case 3:
             return internalGetPresentStageMap();
+          case 5:
+            return internalGetCampStageMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -820,10 +820,10 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         switch (number) {
           case 2:
             return internalGetMutableHuntingStageMap();
-          case 5:
-            return internalGetMutableCampStageMap();
           case 3:
             return internalGetMutablePresentStageMap();
+          case 5:
+            return internalGetMutableCampStageMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -850,8 +850,8 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetMarketInfoFieldBuilder();
           internalGetBoothDataFieldBuilder();
+          internalGetMarketInfoFieldBuilder();
         }
       }
       @java.lang.Override
@@ -859,18 +859,18 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         super.clear();
         bitField0_ = 0;
         internalGetMutableHuntingStageMap().clear();
+        internalGetMutablePresentStageMap().clear();
+        boothData_ = null;
+        if (boothDataBuilder_ != null) {
+          boothDataBuilder_.dispose();
+          boothDataBuilder_ = null;
+        }
         internalGetMutableCampStageMap().clear();
         marketInfo_ = null;
         if (marketInfoBuilder_ != null) {
           marketInfoBuilder_.dispose();
           marketInfoBuilder_ = null;
         }
-        boothData_ = null;
-        if (boothDataBuilder_ != null) {
-          boothDataBuilder_.dispose();
-          boothDataBuilder_ = null;
-        }
-        internalGetMutablePresentStageMap().clear();
         isContentClosed_ = false;
         return this;
       }
@@ -909,23 +909,23 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
           result.huntingStageMap_ = internalGetHuntingStageMap().build(HuntingStageMapDefaultEntryHolder.defaultEntry);
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.campStageMap_ = internalGetCampStageMap().build(CampStageMapDefaultEntryHolder.defaultEntry);
+          result.presentStageMap_ = internalGetPresentStageMap().build(PresentStageMapDefaultEntryHolder.defaultEntry);
         }
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.marketInfo_ = marketInfoBuilder_ == null
-              ? marketInfo_
-              : marketInfoBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.boothData_ = boothDataBuilder_ == null
               ? boothData_
               : boothDataBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.campStageMap_ = internalGetCampStageMap().build(CampStageMapDefaultEntryHolder.defaultEntry);
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.presentStageMap_ = internalGetPresentStageMap().build(PresentStageMapDefaultEntryHolder.defaultEntry);
+          result.marketInfo_ = marketInfoBuilder_ == null
+              ? marketInfo_
+              : marketInfoBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.isContentClosed_ = isContentClosed_;
@@ -948,18 +948,18 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         internalGetMutableHuntingStageMap().mergeFrom(
             other.internalGetHuntingStageMap());
         bitField0_ |= 0x00000001;
-        internalGetMutableCampStageMap().mergeFrom(
-            other.internalGetCampStageMap());
+        internalGetMutablePresentStageMap().mergeFrom(
+            other.internalGetPresentStageMap());
         bitField0_ |= 0x00000002;
-        if (other.hasMarketInfo()) {
-          mergeMarketInfo(other.getMarketInfo());
-        }
         if (other.hasBoothData()) {
           mergeBoothData(other.getBoothData());
         }
-        internalGetMutablePresentStageMap().mergeFrom(
-            other.internalGetPresentStageMap());
-        bitField0_ |= 0x00000010;
+        internalGetMutableCampStageMap().mergeFrom(
+            other.internalGetCampStageMap());
+        bitField0_ |= 0x00000008;
+        if (other.hasMarketInfo()) {
+          mergeMarketInfo(other.getMarketInfo());
+        }
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
         }
@@ -1002,14 +1002,14 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
                     PresentStageMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutablePresentStageMap().ensureBuilderMap().put(
                     presentStageMap__.getKey(), presentStageMap__.getValue());
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 26
               case 34: {
                 input.readMessage(
                     internalGetBoothDataFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 34
               case 42: {
@@ -1018,14 +1018,14 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
                     CampStageMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableCampStageMap().ensureBuilderMap().put(
                     campStageMap__.getKey(), campStageMap__.getValue());
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 42
               case 50: {
                 input.readMessage(
                     internalGetMarketInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 50
               case 56: {
@@ -1204,398 +1204,6 @@ emu.grasscutter.net.proto.VintageHuntingStageDataOuterClass.VintageHuntingStageD
         return (emu.grasscutter.net.proto.VintageHuntingStageDataOuterClass.VintageHuntingStageData.Builder) entry;
       }
 
-      private static final class CampStageMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> {
-        @java.lang.Override
-        public emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData build(emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder val) {
-          if (val instanceof emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData) { return (emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData) val; }
-          return ((emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder) val).build();
-        }
-
-        @java.lang.Override
-        public com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> defaultEntry() {
-          return CampStageMapDefaultEntryHolder.defaultEntry;
-        }
-      };
-      private static final CampStageMapConverter campStageMapConverter = new CampStageMapConverter();
-
-      private com.google.protobuf.MapFieldBuilder<
-          java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder> campStageMap_;
-      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder>
-          internalGetCampStageMap() {
-        if (campStageMap_ == null) {
-          return new com.google.protobuf.MapFieldBuilder<>(campStageMapConverter);
-        }
-        return campStageMap_;
-      }
-      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder>
-          internalGetMutableCampStageMap() {
-        if (campStageMap_ == null) {
-          campStageMap_ = new com.google.protobuf.MapFieldBuilder<>(campStageMapConverter);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return campStageMap_;
-      }
-      public int getCampStageMapCount() {
-        return internalGetCampStageMap().ensureBuilderMap().size();
-      }
-      /**
-       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
-       */
-      @java.lang.Override
-      public boolean containsCampStageMap(
-          int key) {
-
-        return internalGetCampStageMap().ensureBuilderMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getCampStageMapMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> getCampStageMap() {
-        return getCampStageMapMap();
-      }
-      /**
-       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> getCampStageMapMap() {
-        return internalGetCampStageMap().getImmutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
-       */
-      @java.lang.Override
-      public /* nullable */
-emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData getCampStageMapOrDefault(
-          int key,
-          /* nullable */
-emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData defaultValue) {
-
-        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder> map = internalGetMutableCampStageMap().ensureBuilderMap();
-        return map.containsKey(key) ? campStageMapConverter.build(map.get(key)) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData getCampStageMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder> map = internalGetMutableCampStageMap().ensureBuilderMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return campStageMapConverter.build(map.get(key));
-      }
-      public Builder clearCampStageMap() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        internalGetMutableCampStageMap().clear();
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
-       */
-      public Builder removeCampStageMap(
-          int key) {
-
-        internalGetMutableCampStageMap().ensureBuilderMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData>
-          getMutableCampStageMap() {
-        bitField0_ |= 0x00000002;
-        return internalGetMutableCampStageMap().ensureMessageMap();
-      }
-      /**
-       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
-       */
-      public Builder putCampStageMap(
-          int key,
-          emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData value) {
-
-        java.util.Objects.requireNonNull(value, "map value");
-        internalGetMutableCampStageMap().ensureBuilderMap()
-            .put(key, value);
-        bitField0_ |= 0x00000002;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
-       */
-      public Builder putAllCampStageMap(
-          java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> values) {
-        for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> e : values.entrySet()) {
-          java.util.Objects.requireNonNull(e.getKey());
-          java.util.Objects.requireNonNull(e.getValue());
-        }
-        internalGetMutableCampStageMap().ensureBuilderMap()
-            .putAll(values);
-        bitField0_ |= 0x00000002;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
-       */
-      public emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder putCampStageMapBuilderIfAbsent(
-          int key) {
-        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder> builderMap = internalGetMutableCampStageMap().ensureBuilderMap();
-        emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder entry = builderMap.get(key);
-        if (entry == null) {
-          entry = emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.newBuilder();
-          builderMap.put(key, entry);
-        }
-        if (entry instanceof emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData) {
-          entry = ((emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData) entry).toBuilder();
-          builderMap.put(key, entry);
-        }
-        return (emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder) entry;
-      }
-
-      private emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo marketInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder> marketInfoBuilder_;
-      /**
-       * <code>.VintageMarketInfo market_info = 6;</code>
-       * @return Whether the marketInfo field is set.
-       */
-      public boolean hasMarketInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.VintageMarketInfo market_info = 6;</code>
-       * @return The marketInfo.
-       */
-      public emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo getMarketInfo() {
-        if (marketInfoBuilder_ == null) {
-          return marketInfo_ == null ? emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.getDefaultInstance() : marketInfo_;
-        } else {
-          return marketInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.VintageMarketInfo market_info = 6;</code>
-       */
-      public Builder setMarketInfo(emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo value) {
-        if (marketInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          marketInfo_ = value;
-        } else {
-          marketInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.VintageMarketInfo market_info = 6;</code>
-       */
-      public Builder setMarketInfo(
-          emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder builderForValue) {
-        if (marketInfoBuilder_ == null) {
-          marketInfo_ = builderForValue.build();
-        } else {
-          marketInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.VintageMarketInfo market_info = 6;</code>
-       */
-      public Builder mergeMarketInfo(emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo value) {
-        if (marketInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            marketInfo_ != null &&
-            marketInfo_ != emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.getDefaultInstance()) {
-            getMarketInfoBuilder().mergeFrom(value);
-          } else {
-            marketInfo_ = value;
-          }
-        } else {
-          marketInfoBuilder_.mergeFrom(value);
-        }
-        if (marketInfo_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.VintageMarketInfo market_info = 6;</code>
-       */
-      public Builder clearMarketInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        marketInfo_ = null;
-        if (marketInfoBuilder_ != null) {
-          marketInfoBuilder_.dispose();
-          marketInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.VintageMarketInfo market_info = 6;</code>
-       */
-      public emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder getMarketInfoBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetMarketInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.VintageMarketInfo market_info = 6;</code>
-       */
-      public emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder getMarketInfoOrBuilder() {
-        if (marketInfoBuilder_ != null) {
-          return marketInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return marketInfo_ == null ?
-              emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.getDefaultInstance() : marketInfo_;
-        }
-      }
-      /**
-       * <code>.VintageMarketInfo market_info = 6;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder> 
-          internalGetMarketInfoFieldBuilder() {
-        if (marketInfoBuilder_ == null) {
-          marketInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder>(
-                  getMarketInfo(),
-                  getParentForChildren(),
-                  isClean());
-          marketInfo_ = null;
-        }
-        return marketInfoBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData boothData_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder> boothDataBuilder_;
-      /**
-       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-       * @return Whether the boothData field is set.
-       */
-      public boolean hasBoothData() {
-        return ((bitField0_ & 0x00000008) != 0);
-      }
-      /**
-       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-       * @return The boothData.
-       */
-      public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData getBoothData() {
-        if (boothDataBuilder_ == null) {
-          return boothData_ == null ? emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance() : boothData_;
-        } else {
-          return boothDataBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-       */
-      public Builder setBoothData(emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData value) {
-        if (boothDataBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          boothData_ = value;
-        } else {
-          boothDataBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-       */
-      public Builder setBoothData(
-          emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder builderForValue) {
-        if (boothDataBuilder_ == null) {
-          boothData_ = builderForValue.build();
-        } else {
-          boothDataBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-       */
-      public Builder mergeBoothData(emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData value) {
-        if (boothDataBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            boothData_ != null &&
-            boothData_ != emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance()) {
-            getBoothDataBuilder().mergeFrom(value);
-          } else {
-            boothData_ = value;
-          }
-        } else {
-          boothDataBuilder_.mergeFrom(value);
-        }
-        if (boothData_ != null) {
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-       */
-      public Builder clearBoothData() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        boothData_ = null;
-        if (boothDataBuilder_ != null) {
-          boothDataBuilder_.dispose();
-          boothDataBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-       */
-      public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder getBoothDataBuilder() {
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return internalGetBoothDataFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-       */
-      public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder getBoothDataOrBuilder() {
-        if (boothDataBuilder_ != null) {
-          return boothDataBuilder_.getMessageOrBuilder();
-        } else {
-          return boothData_ == null ?
-              emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance() : boothData_;
-        }
-      }
-      /**
-       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder> 
-          internalGetBoothDataFieldBuilder() {
-        if (boothDataBuilder_ == null) {
-          boothDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder>(
-                  getBoothData(),
-                  getParentForChildren(),
-                  isClean());
-          boothData_ = null;
-        }
-        return boothDataBuilder_;
-      }
-
       private static final class PresentStageMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageDataOrBuilder, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData> {
         @java.lang.Override
         public emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData build(emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageDataOrBuilder val) {
@@ -1624,7 +1232,7 @@ emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampCha
         if (presentStageMap_ == null) {
           presentStageMap_ = new com.google.protobuf.MapFieldBuilder<>(presentStageMapConverter);
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000002;
         onChanged();
         return presentStageMap_;
       }
@@ -1682,7 +1290,7 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         return presentStageMapConverter.build(map.get(key));
       }
       public Builder clearPresentStageMap() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000002);
         internalGetMutablePresentStageMap().clear();
         return this;
       }
@@ -1702,7 +1310,7 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData>
           getMutablePresentStageMap() {
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000002;
         return internalGetMutablePresentStageMap().ensureMessageMap();
       }
       /**
@@ -1715,7 +1323,7 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutablePresentStageMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
@@ -1729,7 +1337,7 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
         }
         internalGetMutablePresentStageMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
@@ -1748,6 +1356,398 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
           builderMap.put(key, entry);
         }
         return (emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData.Builder) entry;
+      }
+
+      private emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData boothData_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder> boothDataBuilder_;
+      /**
+       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+       * @return Whether the boothData field is set.
+       */
+      public boolean hasBoothData() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+       * @return The boothData.
+       */
+      public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData getBoothData() {
+        if (boothDataBuilder_ == null) {
+          return boothData_ == null ? emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance() : boothData_;
+        } else {
+          return boothDataBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+       */
+      public Builder setBoothData(emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData value) {
+        if (boothDataBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          boothData_ = value;
+        } else {
+          boothDataBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+       */
+      public Builder setBoothData(
+          emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder builderForValue) {
+        if (boothDataBuilder_ == null) {
+          boothData_ = builderForValue.build();
+        } else {
+          boothDataBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+       */
+      public Builder mergeBoothData(emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData value) {
+        if (boothDataBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            boothData_ != null &&
+            boothData_ != emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance()) {
+            getBoothDataBuilder().mergeFrom(value);
+          } else {
+            boothData_ = value;
+          }
+        } else {
+          boothDataBuilder_.mergeFrom(value);
+        }
+        if (boothData_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+       */
+      public Builder clearBoothData() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        boothData_ = null;
+        if (boothDataBuilder_ != null) {
+          boothDataBuilder_.dispose();
+          boothDataBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+       */
+      public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder getBoothDataBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetBoothDataFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+       */
+      public emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder getBoothDataOrBuilder() {
+        if (boothDataBuilder_ != null) {
+          return boothDataBuilder_.getMessageOrBuilder();
+        } else {
+          return boothData_ == null ?
+              emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.getDefaultInstance() : boothData_;
+        }
+      }
+      /**
+       * <code>.VintageBoothUsedItemData booth_data = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder> 
+          internalGetBoothDataFieldBuilder() {
+        if (boothDataBuilder_ == null) {
+          boothDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemData.Builder, emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.VintageBoothUsedItemDataOrBuilder>(
+                  getBoothData(),
+                  getParentForChildren(),
+                  isClean());
+          boothData_ = null;
+        }
+        return boothDataBuilder_;
+      }
+
+      private static final class CampStageMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> {
+        @java.lang.Override
+        public emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData build(emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder val) {
+          if (val instanceof emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData) { return (emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData) val; }
+          return ((emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder) val).build();
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> defaultEntry() {
+          return CampStageMapDefaultEntryHolder.defaultEntry;
+        }
+      };
+      private static final CampStageMapConverter campStageMapConverter = new CampStageMapConverter();
+
+      private com.google.protobuf.MapFieldBuilder<
+          java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder> campStageMap_;
+      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder>
+          internalGetCampStageMap() {
+        if (campStageMap_ == null) {
+          return new com.google.protobuf.MapFieldBuilder<>(campStageMapConverter);
+        }
+        return campStageMap_;
+      }
+      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder>
+          internalGetMutableCampStageMap() {
+        if (campStageMap_ == null) {
+          campStageMap_ = new com.google.protobuf.MapFieldBuilder<>(campStageMapConverter);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return campStageMap_;
+      }
+      public int getCampStageMapCount() {
+        return internalGetCampStageMap().ensureBuilderMap().size();
+      }
+      /**
+       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
+       */
+      @java.lang.Override
+      public boolean containsCampStageMap(
+          int key) {
+
+        return internalGetCampStageMap().ensureBuilderMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getCampStageMapMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> getCampStageMap() {
+        return getCampStageMapMap();
+      }
+      /**
+       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> getCampStageMapMap() {
+        return internalGetCampStageMap().getImmutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
+       */
+      @java.lang.Override
+      public /* nullable */
+emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData getCampStageMapOrDefault(
+          int key,
+          /* nullable */
+emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData defaultValue) {
+
+        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder> map = internalGetMutableCampStageMap().ensureBuilderMap();
+        return map.containsKey(key) ? campStageMapConverter.build(map.get(key)) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData getCampStageMapOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder> map = internalGetMutableCampStageMap().ensureBuilderMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return campStageMapConverter.build(map.get(key));
+      }
+      public Builder clearCampStageMap() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        internalGetMutableCampStageMap().clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
+       */
+      public Builder removeCampStageMap(
+          int key) {
+
+        internalGetMutableCampStageMap().ensureBuilderMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData>
+          getMutableCampStageMap() {
+        bitField0_ |= 0x00000008;
+        return internalGetMutableCampStageMap().ensureMessageMap();
+      }
+      /**
+       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
+       */
+      public Builder putCampStageMap(
+          int key,
+          emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData value) {
+
+        java.util.Objects.requireNonNull(value, "map value");
+        internalGetMutableCampStageMap().ensureBuilderMap()
+            .put(key, value);
+        bitField0_ |= 0x00000008;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
+       */
+      public Builder putAllCampStageMap(
+          java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> values) {
+        for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData> e : values.entrySet()) {
+          java.util.Objects.requireNonNull(e.getKey());
+          java.util.Objects.requireNonNull(e.getValue());
+        }
+        internalGetMutableCampStageMap().ensureBuilderMap()
+            .putAll(values);
+        bitField0_ |= 0x00000008;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, .VintageCampChallengeStageData&gt; camp_stage_map = 5;</code>
+       */
+      public emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder putCampStageMapBuilderIfAbsent(
+          int key) {
+        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder> builderMap = internalGetMutableCampStageMap().ensureBuilderMap();
+        emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageDataOrBuilder entry = builderMap.get(key);
+        if (entry == null) {
+          entry = emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.newBuilder();
+          builderMap.put(key, entry);
+        }
+        if (entry instanceof emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData) {
+          entry = ((emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData) entry).toBuilder();
+          builderMap.put(key, entry);
+        }
+        return (emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder) entry;
+      }
+
+      private emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo marketInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder> marketInfoBuilder_;
+      /**
+       * <code>.VintageMarketInfo market_info = 6;</code>
+       * @return Whether the marketInfo field is set.
+       */
+      public boolean hasMarketInfo() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <code>.VintageMarketInfo market_info = 6;</code>
+       * @return The marketInfo.
+       */
+      public emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo getMarketInfo() {
+        if (marketInfoBuilder_ == null) {
+          return marketInfo_ == null ? emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.getDefaultInstance() : marketInfo_;
+        } else {
+          return marketInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.VintageMarketInfo market_info = 6;</code>
+       */
+      public Builder setMarketInfo(emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo value) {
+        if (marketInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          marketInfo_ = value;
+        } else {
+          marketInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.VintageMarketInfo market_info = 6;</code>
+       */
+      public Builder setMarketInfo(
+          emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder builderForValue) {
+        if (marketInfoBuilder_ == null) {
+          marketInfo_ = builderForValue.build();
+        } else {
+          marketInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.VintageMarketInfo market_info = 6;</code>
+       */
+      public Builder mergeMarketInfo(emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo value) {
+        if (marketInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            marketInfo_ != null &&
+            marketInfo_ != emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.getDefaultInstance()) {
+            getMarketInfoBuilder().mergeFrom(value);
+          } else {
+            marketInfo_ = value;
+          }
+        } else {
+          marketInfoBuilder_.mergeFrom(value);
+        }
+        if (marketInfo_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.VintageMarketInfo market_info = 6;</code>
+       */
+      public Builder clearMarketInfo() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        marketInfo_ = null;
+        if (marketInfoBuilder_ != null) {
+          marketInfoBuilder_.dispose();
+          marketInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.VintageMarketInfo market_info = 6;</code>
+       */
+      public emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder getMarketInfoBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetMarketInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.VintageMarketInfo market_info = 6;</code>
+       */
+      public emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder getMarketInfoOrBuilder() {
+        if (marketInfoBuilder_ != null) {
+          return marketInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return marketInfo_ == null ?
+              emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.getDefaultInstance() : marketInfo_;
+        }
+      }
+      /**
+       * <code>.VintageMarketInfo market_info = 6;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder> 
+          internalGetMarketInfoFieldBuilder() {
+        if (marketInfoBuilder_ == null) {
+          marketInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.Builder, emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfoOrBuilder>(
+                  getMarketInfo(),
+                  getParentForChildren(),
+                  isClean());
+          marketInfo_ = null;
+        }
+        return marketInfoBuilder_;
       }
 
       private boolean isContentClosed_ ;
@@ -1844,15 +1844,15 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_VintageActivityDetailInfo_HuntingStageMapEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_VintageActivityDetailInfo_CampStageMapEntry_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_VintageActivityDetailInfo_CampStageMapEntry_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_VintageActivityDetailInfo_PresentStageMapEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_VintageActivityDetailInfo_PresentStageMapEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_VintageActivityDetailInfo_CampStageMapEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_VintageActivityDetailInfo_CampStageMapEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1869,19 +1869,19 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
       "VintagePresentStageData.proto\"\345\004\n\031Vintag" +
       "eActivityDetailInfo\022J\n\021hunting_stage_map" +
       "\030\002 \003(\0132/.VintageActivityDetailInfo.Hunti" +
-      "ngStageMapEntry\022D\n\016camp_stage_map\030\005 \003(\0132" +
-      ",.VintageActivityDetailInfo.CampStageMap" +
-      "Entry\022\'\n\013market_info\030\006 \001(\0132\022.VintageMark" +
-      "etInfo\022-\n\nbooth_data\030\004 \001(\0132\031.VintageBoot" +
-      "hUsedItemData\022J\n\021present_stage_map\030\003 \003(\013" +
-      "2/.VintageActivityDetailInfo.PresentStag" +
-      "eMapEntry\022\031\n\021is_content_closed\030\007 \001(\010\032P\n\024" +
+      "ngStageMapEntry\022J\n\021present_stage_map\030\003 \003" +
+      "(\0132/.VintageActivityDetailInfo.PresentSt" +
+      "ageMapEntry\022-\n\nbooth_data\030\004 \001(\0132\031.Vintag" +
+      "eBoothUsedItemData\022D\n\016camp_stage_map\030\005 \003" +
+      "(\0132,.VintageActivityDetailInfo.CampStage" +
+      "MapEntry\022\'\n\013market_info\030\006 \001(\0132\022.VintageM" +
+      "arketInfo\022\031\n\021is_content_closed\030\007 \001(\010\032P\n\024" +
       "HuntingStageMapEntry\022\013\n\003key\030\001 \001(\r\022\'\n\005val" +
-      "ue\030\002 \001(\0132\030.VintageHuntingStageData:\0028\001\032S" +
-      "\n\021CampStageMapEntry\022\013\n\003key\030\001 \001(\r\022-\n\005valu" +
-      "e\030\002 \001(\0132\036.VintageCampChallengeStageData:" +
-      "\0028\001\032P\n\024PresentStageMapEntry\022\013\n\003key\030\001 \001(\r" +
-      "\022\'\n\005value\030\002 \001(\0132\030.VintagePresentStageDat" +
+      "ue\030\002 \001(\0132\030.VintageHuntingStageData:\0028\001\032P" +
+      "\n\024PresentStageMapEntry\022\013\n\003key\030\001 \001(\r\022\'\n\005v" +
+      "alue\030\002 \001(\0132\030.VintagePresentStageData:\0028\001" +
+      "\032S\n\021CampStageMapEntry\022\013\n\003key\030\001 \001(\r\022-\n\005va" +
+      "lue\030\002 \001(\0132\036.VintageCampChallengeStageDat" +
       "a:\0028\001B\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
@@ -1899,24 +1899,24 @@ emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageD
     internal_static_VintageActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VintageActivityDetailInfo_descriptor,
-        new java.lang.String[] { "HuntingStageMap", "CampStageMap", "MarketInfo", "BoothData", "PresentStageMap", "IsContentClosed", });
+        new java.lang.String[] { "HuntingStageMap", "PresentStageMap", "BoothData", "CampStageMap", "MarketInfo", "IsContentClosed", });
     internal_static_VintageActivityDetailInfo_HuntingStageMapEntry_descriptor =
       internal_static_VintageActivityDetailInfo_descriptor.getNestedType(0);
     internal_static_VintageActivityDetailInfo_HuntingStageMapEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VintageActivityDetailInfo_HuntingStageMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
-    internal_static_VintageActivityDetailInfo_CampStageMapEntry_descriptor =
-      internal_static_VintageActivityDetailInfo_descriptor.getNestedType(1);
-    internal_static_VintageActivityDetailInfo_CampStageMapEntry_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_VintageActivityDetailInfo_CampStageMapEntry_descriptor,
-        new java.lang.String[] { "Key", "Value", });
     internal_static_VintageActivityDetailInfo_PresentStageMapEntry_descriptor =
-      internal_static_VintageActivityDetailInfo_descriptor.getNestedType(2);
+      internal_static_VintageActivityDetailInfo_descriptor.getNestedType(1);
     internal_static_VintageActivityDetailInfo_PresentStageMapEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VintageActivityDetailInfo_PresentStageMapEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_VintageActivityDetailInfo_CampStageMapEntry_descriptor =
+      internal_static_VintageActivityDetailInfo_descriptor.getNestedType(2);
+    internal_static_VintageActivityDetailInfo_CampStageMapEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_VintageActivityDetailInfo_CampStageMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VintageBoothUsedItemDataOuterClass.getDescriptor();

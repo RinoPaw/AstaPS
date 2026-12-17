@@ -31,22 +31,22 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 guid = 15;</code>
+     * <code>uint32 guid = 2;</code>
      * @return The guid.
      */
     int getGuid();
 
     /**
-     * <code>bool FIIALJOBLHL = 20000;</code>
-     * @return The fIIALJOBLHL.
-     */
-    boolean getFIIALJOBLHL();
-
-    /**
-     * <code>uint32 _auto_chess_chess_id = 14;</code>
+     * <code>uint32 _auto_chess_chess_id = 5;</code>
      * @return The autoChessChessId.
      */
     int getAutoChessChessId();
+
+    /**
+     * <code>bool DNMGNILDDCM = 14;</code>
+     * @return The dNMGNILDDCM.
+     */
+    boolean getDNMGNILDDCM();
   }
   /**
    * Protobuf type {@code _AutoChessShopItem}
@@ -90,10 +90,10 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.class, emu.grasscutter.net.proto.AutoChessShopItem._AutoChessShopItem.Builder.class);
     }
 
-    public static final int GUID_FIELD_NUMBER = 15;
+    public static final int GUID_FIELD_NUMBER = 2;
     private int guid_ = 0;
     /**
-     * <code>uint32 guid = 15;</code>
+     * <code>uint32 guid = 2;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -101,26 +101,26 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
       return guid_;
     }
 
-    public static final int FIIALJOBLHL_FIELD_NUMBER = 20000;
-    private boolean fIIALJOBLHL_ = false;
-    /**
-     * <code>bool FIIALJOBLHL = 20000;</code>
-     * @return The fIIALJOBLHL.
-     */
-    @java.lang.Override
-    public boolean getFIIALJOBLHL() {
-      return fIIALJOBLHL_;
-    }
-
-    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 14;
+    public static final int _AUTO_CHESS_CHESS_ID_FIELD_NUMBER = 5;
     private int AutoChessChessId_ = 0;
     /**
-     * <code>uint32 _auto_chess_chess_id = 14;</code>
+     * <code>uint32 _auto_chess_chess_id = 5;</code>
      * @return The autoChessChessId.
      */
     @java.lang.Override
     public int getAutoChessChessId() {
       return AutoChessChessId_;
+    }
+
+    public static final int DNMGNILDDCM_FIELD_NUMBER = 14;
+    private boolean dNMGNILDDCM_ = false;
+    /**
+     * <code>bool DNMGNILDDCM = 14;</code>
+     * @return The dNMGNILDDCM.
+     */
+    @java.lang.Override
+    public boolean getDNMGNILDDCM() {
+      return dNMGNILDDCM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (AutoChessChessId_ != 0) {
-        output.writeUInt32(14, AutoChessChessId_);
-      }
       if (guid_ != 0) {
-        output.writeUInt32(15, guid_);
+        output.writeUInt32(2, guid_);
       }
-      if (fIIALJOBLHL_ != false) {
-        output.writeBool(20000, fIIALJOBLHL_);
+      if (AutoChessChessId_ != 0) {
+        output.writeUInt32(5, AutoChessChessId_);
+      }
+      if (dNMGNILDDCM_ != false) {
+        output.writeBool(14, dNMGNILDDCM_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (AutoChessChessId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, AutoChessChessId_);
-      }
       if (guid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, guid_);
+          .computeUInt32Size(2, guid_);
       }
-      if (fIIALJOBLHL_ != false) {
+      if (AutoChessChessId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, fIIALJOBLHL_);
+          .computeUInt32Size(5, AutoChessChessId_);
+      }
+      if (dNMGNILDDCM_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, dNMGNILDDCM_);
       }
       return size;
     }
@@ -188,10 +188,10 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
 
       if (getGuid()
           != other.getGuid()) return false;
-      if (getFIIALJOBLHL()
-          != other.getFIIALJOBLHL()) return false;
       if (getAutoChessChessId()
           != other.getAutoChessChessId()) return false;
+      if (getDNMGNILDDCM()
+          != other.getDNMGNILDDCM()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,11 +205,11 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + getGuid();
-      hash = (37 * hash) + FIIALJOBLHL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getFIIALJOBLHL());
       hash = (37 * hash) + _AUTO_CHESS_CHESS_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAutoChessChessId();
+      hash = (37 * hash) + DNMGNILDDCM_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getDNMGNILDDCM());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -342,8 +342,8 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         super.clear();
         bitField0_ = 0;
         guid_ = 0;
-        fIIALJOBLHL_ = false;
         AutoChessChessId_ = 0;
+        dNMGNILDDCM_ = false;
         return this;
       }
 
@@ -381,10 +381,10 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
           result.guid_ = guid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.fIIALJOBLHL_ = fIIALJOBLHL_;
+          result.AutoChessChessId_ = AutoChessChessId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.AutoChessChessId_ = AutoChessChessId_;
+          result.dNMGNILDDCM_ = dNMGNILDDCM_;
         }
       }
 
@@ -403,11 +403,11 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         if (other.getGuid() != 0) {
           setGuid(other.getGuid());
         }
-        if (other.getFIIALJOBLHL() != false) {
-          setFIIALJOBLHL(other.getFIIALJOBLHL());
-        }
         if (other.getAutoChessChessId() != 0) {
           setAutoChessChessId(other.getAutoChessChessId());
+        }
+        if (other.getDNMGNILDDCM() != false) {
+          setDNMGNILDDCM(other.getDNMGNILDDCM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,21 +433,21 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 112: {
-                AutoChessChessId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
-              case 120: {
+              case 16: {
                 guid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
-              case 160000: {
-                fIIALJOBLHL_ = input.readBool();
+              } // case 16
+              case 40: {
+                AutoChessChessId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
+              } // case 40
+              case 112: {
+                dNMGNILDDCM_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
 
       private int guid_ ;
       /**
-       * <code>uint32 guid = 15;</code>
+       * <code>uint32 guid = 2;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         return guid_;
       }
       /**
-       * <code>uint32 guid = 15;</code>
+       * <code>uint32 guid = 2;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 guid = 15;</code>
+       * <code>uint32 guid = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -497,41 +497,9 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private boolean fIIALJOBLHL_ ;
-      /**
-       * <code>bool FIIALJOBLHL = 20000;</code>
-       * @return The fIIALJOBLHL.
-       */
-      @java.lang.Override
-      public boolean getFIIALJOBLHL() {
-        return fIIALJOBLHL_;
-      }
-      /**
-       * <code>bool FIIALJOBLHL = 20000;</code>
-       * @param value The fIIALJOBLHL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFIIALJOBLHL(boolean value) {
-
-        fIIALJOBLHL_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool FIIALJOBLHL = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFIIALJOBLHL() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        fIIALJOBLHL_ = false;
-        onChanged();
-        return this;
-      }
-
       private int AutoChessChessId_ ;
       /**
-       * <code>uint32 _auto_chess_chess_id = 14;</code>
+       * <code>uint32 _auto_chess_chess_id = 5;</code>
        * @return The autoChessChessId.
        */
       @java.lang.Override
@@ -539,24 +507,56 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
         return AutoChessChessId_;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 14;</code>
+       * <code>uint32 _auto_chess_chess_id = 5;</code>
        * @param value The autoChessChessId to set.
        * @return This builder for chaining.
        */
       public Builder setAutoChessChessId(int value) {
 
         AutoChessChessId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _auto_chess_chess_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAutoChessChessId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        AutoChessChessId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean dNMGNILDDCM_ ;
+      /**
+       * <code>bool DNMGNILDDCM = 14;</code>
+       * @return The dNMGNILDDCM.
+       */
+      @java.lang.Override
+      public boolean getDNMGNILDDCM() {
+        return dNMGNILDDCM_;
+      }
+      /**
+       * <code>bool DNMGNILDDCM = 14;</code>
+       * @param value The dNMGNILDDCM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDNMGNILDDCM(boolean value) {
+
+        dNMGNILDDCM_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _auto_chess_chess_id = 14;</code>
+       * <code>bool DNMGNILDDCM = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAutoChessChessId() {
+      public Builder clearDNMGNILDDCM() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        AutoChessChessId_ = 0;
+        dNMGNILDDCM_ = false;
         onChanged();
         return this;
       }
@@ -626,10 +626,10 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\030_AutoChessShopItem.proto\"W\n\022_AutoChess" +
-      "ShopItem\022\014\n\004guid\030\017 \001(\r\022\025\n\013FIIALJOBLHL\030\240\234" +
-      "\001 \001(\010\022\034\n\024_auto_chess_chess_id\030\016 \001(\rB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\030_AutoChessShopItem.proto\"U\n\022_AutoChess" +
+      "ShopItem\022\014\n\004guid\030\002 \001(\r\022\034\n\024_auto_chess_ch" +
+      "ess_id\030\005 \001(\r\022\023\n\013DNMGNILDDCM\030\016 \001(\010B\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -640,7 +640,7 @@ public final class AutoChessShopItem extends com.google.protobuf.GeneratedFile {
     internal_static__AutoChessShopItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AutoChessShopItem_descriptor,
-        new java.lang.String[] { "Guid", "FIIALJOBLHL", "AutoChessChessId", });
+        new java.lang.String[] { "Guid", "AutoChessChessId", "DNMGNILDDCM", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

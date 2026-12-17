@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26900
+message BeyondHandbookRewardRsp {
+  uint32 task_id = 2;
+  int32 retcode = 4;
+}

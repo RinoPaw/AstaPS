@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IceCreaturePlacementPayload.proto";
+
+message KINBLPINHFL {
+  IceCreaturePlacementPayload build_detail = 1;
+}

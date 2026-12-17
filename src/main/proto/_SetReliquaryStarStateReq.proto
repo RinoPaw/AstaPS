@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 4331
 message _SetReliquaryStarStateReq {
-  bool _is_relic_starred = 12;
-  uint64 target_reliquary_guid = 3;
+  bool _is_relic_starred = 6;
+  uint64 target_reliquary_guid = 9;
 }

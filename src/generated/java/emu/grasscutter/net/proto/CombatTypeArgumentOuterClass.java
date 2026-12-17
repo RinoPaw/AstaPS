@@ -139,6 +139,10 @@ public final class CombatTypeArgumentOuterClass extends com.google.protobuf.Gene
      * <code>CombatTypeArgument_COMBAT_MONSTER_DISTURBER_SYNC_INFO = 27;</code>
      */
     CombatTypeArgument_COMBAT_MONSTER_DISTURBER_SYNC_INFO(27),
+    /**
+     * <code>CombatTypeArgument_COMBAT_MONSTER_THREAT_TEMPLATE = 28;</code>
+     */
+    CombatTypeArgument_COMBAT_MONSTER_THREAT_TEMPLATE(28),
     UNRECOGNIZED(-1),
     ;
 
@@ -259,6 +263,10 @@ public final class CombatTypeArgumentOuterClass extends com.google.protobuf.Gene
      * <code>CombatTypeArgument_COMBAT_MONSTER_DISTURBER_SYNC_INFO = 27;</code>
      */
     public static final int CombatTypeArgument_COMBAT_MONSTER_DISTURBER_SYNC_INFO_VALUE = 27;
+    /**
+     * <code>CombatTypeArgument_COMBAT_MONSTER_THREAT_TEMPLATE = 28;</code>
+     */
+    public static final int CombatTypeArgument_COMBAT_MONSTER_THREAT_TEMPLATE_VALUE = 28;
 
 
     public final int getNumber() {
@@ -312,6 +320,7 @@ public final class CombatTypeArgumentOuterClass extends com.google.protobuf.Gene
         case 25: return CombatTypeArgument_COMBAT_DIE_ANIMATOR_CHANGE;
         case 26: return CombatTypeArgument_COMBAT_AVATAR_TRANSFER_BY_SERVER;
         case 27: return CombatTypeArgument_COMBAT_MONSTER_DISTURBER_SYNC_INFO;
+        case 28: return CombatTypeArgument_COMBAT_MONSTER_THREAT_TEMPLATE;
         default: return null;
       }
     }
@@ -377,7 +386,7 @@ public final class CombatTypeArgumentOuterClass extends com.google.protobuf.Gene
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\030CombatTypeArgument.proto*\276\n\n\022CombatTyp" +
+      "\n\030CombatTypeArgument.proto*\365\n\n\022CombatTyp" +
       "eArgument\022\"\n\036CombatTypeArgument_COMBAT_N" +
       "ONE\020\000\022+\n\'CombatTypeArgument_COMBAT_EVT_B" +
       "EING_HIT\020\001\0224\n0CombatTypeArgument_COMBAT_" +
@@ -411,8 +420,9 @@ public final class CombatTypeArgumentOuterClass extends com.google.protobuf.Gene
       "IMATOR_CHANGE\020\031\0227\n3CombatTypeArgument_CO" +
       "MBAT_AVATAR_TRANSFER_BY_SERVER\020\032\0229\n5Comb" +
       "atTypeArgument_COMBAT_MONSTER_DISTURBER_" +
-      "SYNC_INFO\020\033B\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "SYNC_INFO\020\033\0225\n1CombatTypeArgument_COMBAT" +
+      "_MONSTER_THREAT_TEMPLATE\020\034B\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

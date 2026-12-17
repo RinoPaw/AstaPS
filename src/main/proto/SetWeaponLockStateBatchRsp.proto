@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 21254
+message SetWeaponLockStateBatchRsp {
+  int32 retcode = 4;
+  bool is_locked = 7;
+}

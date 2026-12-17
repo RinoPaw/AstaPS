@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChatInfo.proto";
+
+// CmdId: 1170
+message _PullStrangerChatRsp {
+  int32 retcode = 1;
+  repeated ChatInfo _chat_info_list = 14;
+  uint32 target_uid = 15;
+}

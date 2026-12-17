@@ -14,12 +14,46 @@ import emu.grasscutter.game.quest.QuestManager;
 import emu.grasscutter.game.quest.content.ContentEnterMyWorldScene;
 import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.TestWorld;
+import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.net.packet.Opcodes;
+import emu.grasscutter.net.proto.AddQuestContentProgressBatchRsp._AddQuestContentProgressBatchRsp;
+import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
+import emu.grasscutter.server.game.GameSession;
+import java.util.ArrayList;
+import java.util.HexFormat;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.api.extension.ExtendWith;
 
 @ExtendWith(ServerResourceFixture.class)
 final class OwnWorldSceneQuestTest {
+    @Test
+    void batchReportsQueueInOrderAndReceiveOneReplyWithTheRequestSequence() throws Exception {
+        var player = new RecordingPlayer(701);
+        var sent = new ArrayList<BasePacket>();
+        var session =
+                new GameSession(null) {
+                    @Override
+                    public void send(BasePacket packet) {
+                        sent.add(packet);
+                    }
+                };
+        session.setPlayer(player);
+        var handler = new HandlerAddQuestContentProgressBatchReq();
+        assertEquals(27561, handler.getClass().getAnnotation(Opcodes.class).value());
+        var header = PacketHead.newBuilder().setClientSequenceId(73).build().toByteArray();
+        // Each field 10 contains a parameter on 8 and a content type on 14.
+        handler.handle(session, header, HexFormat.of().parseHex("5204402970025204402a7006"));
+        assertEquals(List.of(QUEST_CONTENT_COMPLETE_TALK, QUEST_CONTENT_TRIGGER_FIRE),
+                player.events.types());
+        assertEquals(List.of(41, 42), player.events.firstParams());
+        assertEquals(1, sent.size());
+        var reply = sent.getFirst();
+        assertEquals(21836, reply.getOpcode());
+        assertEquals(73, PacketHead.parseFrom(reply.getHeader()).getClientSequenceId());
+        assertEquals(0, _AddQuestContentProgressBatchRsp.parseFrom(reply.getData()).getRetcode());
+    }
+
     @Test
     void queuesWorldRoomAndDungeonEntriesForTheLoadedOwner() {
         var previousCombat = GameData.getConfigGlobalCombat();

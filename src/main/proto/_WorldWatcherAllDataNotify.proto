@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_WorldWatcherInfo.proto";
+
+// CmdId: 9104
+message _WorldWatcherAllDataNotify {
+  repeated _WorldWatcherInfo watcher_info_list = 10;
+}

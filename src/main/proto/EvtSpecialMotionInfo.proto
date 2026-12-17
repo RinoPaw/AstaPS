@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message EvtSpecialMotionInfo {
+  int32 NPCIPCKKNHN = 2;
+  Vector HLNKOEBEEIO = 3;
+  bool EAPOJDALNLC = 4;
+  float HMPIGIEDBEC = 5;
+  float MDAMJJIPPHK = 6;
+  uint32 entity_id = 9;
+  Vector ADIAFCMBIMJ = 11;
+  Vector AIPKFOLBNIE = 12;
+  int32 BIEJAPAPDIL = 13;
+  Vector JMCCFGNBFGN = 14;
+  bool BPOPIKJEPAO = 15;
+}

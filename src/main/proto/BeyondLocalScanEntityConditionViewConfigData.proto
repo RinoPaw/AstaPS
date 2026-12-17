@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalScanEntityConditionViewConfigData {
+  bool OLOBLPBBPNN = 1;
+  bool MJBGNDKNCPI = 2;
+  repeated string sight_point_list = 3;
+  string ONCOMPCGBEA = 4;
+  float PODFOHBNJGG = 5;
+  float HLDLHMKHFLH = 6;
+}

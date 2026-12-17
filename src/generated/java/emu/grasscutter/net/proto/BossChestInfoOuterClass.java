@@ -31,6 +31,18 @@ public final class BossChestInfoOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 monster_config_id = 1;</code>
+     * @return The monsterConfigId.
+     */
+    int getMonsterConfigId();
+
+    /**
+     * <code>uint32 resin = 2;</code>
+     * @return The resin.
+     */
+    int getResin();
+
+    /**
      * <code>repeated uint32 remain_uid_list = 3;</code>
      * @return A list containing the remainUidList.
      */
@@ -99,28 +111,16 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         int key);
 
     /**
-     * <code>uint32 resin = 2;</code>
-     * @return The resin.
-     */
-    int getResin();
-
-    /**
-     * <code>uint32 monster_config_id = 1;</code>
-     * @return The monsterConfigId.
-     */
-    int getMonsterConfigId();
-
-    /**
      * <code>fixed32 dead_time = 6;</code>
      * @return The deadTime.
      */
     int getDeadTime();
 
     /**
-     * <code>bool PLHABNAMOPM = 7;</code>
-     * @return The pLHABNAMOPM.
+     * <code>bool OMAIMPMICIJ = 7;</code>
+     * @return The oMAIMPMICIJ.
      */
-    boolean getPLHABNAMOPM();
+    boolean getOMAIMPMICIJ();
   }
   /**
    * Protobuf type {@code BossChestInfo}
@@ -176,6 +176,28 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       return emu.grasscutter.net.proto.BossChestInfoOuterClass.internal_static_BossChestInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.BossChestInfoOuterClass.BossChestInfo.class, emu.grasscutter.net.proto.BossChestInfoOuterClass.BossChestInfo.Builder.class);
+    }
+
+    public static final int MONSTER_CONFIG_ID_FIELD_NUMBER = 1;
+    private int monsterConfigId_ = 0;
+    /**
+     * <code>uint32 monster_config_id = 1;</code>
+     * @return The monsterConfigId.
+     */
+    @java.lang.Override
+    public int getMonsterConfigId() {
+      return monsterConfigId_;
+    }
+
+    public static final int RESIN_FIELD_NUMBER = 2;
+    private int resin_ = 0;
+    /**
+     * <code>uint32 resin = 2;</code>
+     * @return The resin.
+     */
+    @java.lang.Override
+    public int getResin() {
+      return resin_;
     }
 
     public static final int REMAIN_UID_LIST_FIELD_NUMBER = 3;
@@ -317,28 +339,6 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       return map.get(key);
     }
 
-    public static final int RESIN_FIELD_NUMBER = 2;
-    private int resin_ = 0;
-    /**
-     * <code>uint32 resin = 2;</code>
-     * @return The resin.
-     */
-    @java.lang.Override
-    public int getResin() {
-      return resin_;
-    }
-
-    public static final int MONSTER_CONFIG_ID_FIELD_NUMBER = 1;
-    private int monsterConfigId_ = 0;
-    /**
-     * <code>uint32 monster_config_id = 1;</code>
-     * @return The monsterConfigId.
-     */
-    @java.lang.Override
-    public int getMonsterConfigId() {
-      return monsterConfigId_;
-    }
-
     public static final int DEAD_TIME_FIELD_NUMBER = 6;
     private int deadTime_ = 0;
     /**
@@ -350,15 +350,15 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       return deadTime_;
     }
 
-    public static final int PLHABNAMOPM_FIELD_NUMBER = 7;
-    private boolean pLHABNAMOPM_ = false;
+    public static final int OMAIMPMICIJ_FIELD_NUMBER = 7;
+    private boolean oMAIMPMICIJ_ = false;
     /**
-     * <code>bool PLHABNAMOPM = 7;</code>
-     * @return The pLHABNAMOPM.
+     * <code>bool OMAIMPMICIJ = 7;</code>
+     * @return The oMAIMPMICIJ.
      */
     @java.lang.Override
-    public boolean getPLHABNAMOPM() {
-      return pLHABNAMOPM_;
+    public boolean getOMAIMPMICIJ() {
+      return oMAIMPMICIJ_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -405,8 +405,8 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       if (deadTime_ != 0) {
         output.writeFixed32(6, deadTime_);
       }
-      if (pLHABNAMOPM_ != false) {
-        output.writeBool(7, pLHABNAMOPM_);
+      if (oMAIMPMICIJ_ != false) {
+        output.writeBool(7, oMAIMPMICIJ_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -462,9 +462,9 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         size += com.google.protobuf.CodedOutputStream
           .computeFixed32Size(6, deadTime_);
       }
-      if (pLHABNAMOPM_ != false) {
+      if (oMAIMPMICIJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, pLHABNAMOPM_);
+          .computeBoolSize(7, oMAIMPMICIJ_);
       }
       return size;
     }
@@ -490,20 +490,20 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       }
       emu.grasscutter.net.proto.BossChestInfoOuterClass.BossChestInfo other = (emu.grasscutter.net.proto.BossChestInfoOuterClass.BossChestInfo) obj;
 
+      if (getMonsterConfigId()
+          != other.getMonsterConfigId()) return false;
+      if (getResin()
+          != other.getResin()) return false;
       if (!getRemainUidListList()
           .equals(other.getRemainUidListList())) return false;
       if (!getQualifyUidListList()
           .equals(other.getQualifyUidListList())) return false;
       if (!internalGetUidDiscountMap().equals(
           other.internalGetUidDiscountMap())) return false;
-      if (getResin()
-          != other.getResin()) return false;
-      if (getMonsterConfigId()
-          != other.getMonsterConfigId()) return false;
       if (getDeadTime()
           != other.getDeadTime()) return false;
-      if (getPLHABNAMOPM()
-          != other.getPLHABNAMOPM()) return false;
+      if (getOMAIMPMICIJ()
+          != other.getOMAIMPMICIJ()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -515,6 +515,10 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MONSTER_CONFIG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMonsterConfigId();
+      hash = (37 * hash) + RESIN_FIELD_NUMBER;
+      hash = (53 * hash) + getResin();
       if (getRemainUidListCount() > 0) {
         hash = (37 * hash) + REMAIN_UID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getRemainUidListList().hashCode();
@@ -527,15 +531,11 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         hash = (37 * hash) + UID_DISCOUNT_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetUidDiscountMap().hashCode();
       }
-      hash = (37 * hash) + RESIN_FIELD_NUMBER;
-      hash = (53 * hash) + getResin();
-      hash = (37 * hash) + MONSTER_CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMonsterConfigId();
       hash = (37 * hash) + DEAD_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getDeadTime();
-      hash = (37 * hash) + PLHABNAMOPM_FIELD_NUMBER;
+      hash = (37 * hash) + OMAIMPMICIJ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getPLHABNAMOPM());
+          getOMAIMPMICIJ());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -689,13 +689,13 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        monsterConfigId_ = 0;
+        resin_ = 0;
         remainUidList_ = emptyIntList();
         qualifyUidList_ = emptyIntList();
         internalGetMutableUidDiscountMap().clear();
-        resin_ = 0;
-        monsterConfigId_ = 0;
         deadTime_ = 0;
-        pLHABNAMOPM_ = false;
+        oMAIMPMICIJ_ = false;
         return this;
       }
 
@@ -730,27 +730,27 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       private void buildPartial0(emu.grasscutter.net.proto.BossChestInfoOuterClass.BossChestInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.monsterConfigId_ = monsterConfigId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.resin_ = resin_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           remainUidList_.makeImmutable();
           result.remainUidList_ = remainUidList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           qualifyUidList_.makeImmutable();
           result.qualifyUidList_ = qualifyUidList_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.uidDiscountMap_ = internalGetUidDiscountMap().build(UidDiscountMapDefaultEntryHolder.defaultEntry);
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.resin_ = resin_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.monsterConfigId_ = monsterConfigId_;
+          result.uidDiscountMap_ = internalGetUidDiscountMap().build(UidDiscountMapDefaultEntryHolder.defaultEntry);
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.deadTime_ = deadTime_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.pLHABNAMOPM_ = pLHABNAMOPM_;
+          result.oMAIMPMICIJ_ = oMAIMPMICIJ_;
         }
       }
 
@@ -766,11 +766,17 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BossChestInfoOuterClass.BossChestInfo other) {
         if (other == emu.grasscutter.net.proto.BossChestInfoOuterClass.BossChestInfo.getDefaultInstance()) return this;
+        if (other.getMonsterConfigId() != 0) {
+          setMonsterConfigId(other.getMonsterConfigId());
+        }
+        if (other.getResin() != 0) {
+          setResin(other.getResin());
+        }
         if (!other.remainUidList_.isEmpty()) {
           if (remainUidList_.isEmpty()) {
             remainUidList_ = other.remainUidList_;
             remainUidList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000004;
           } else {
             ensureRemainUidListIsMutable();
             remainUidList_.addAll(other.remainUidList_);
@@ -781,7 +787,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
           if (qualifyUidList_.isEmpty()) {
             qualifyUidList_ = other.qualifyUidList_;
             qualifyUidList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000008;
           } else {
             ensureQualifyUidListIsMutable();
             qualifyUidList_.addAll(other.qualifyUidList_);
@@ -790,18 +796,12 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         }
         internalGetMutableUidDiscountMap().mergeFrom(
             other.internalGetUidDiscountMap());
-        bitField0_ |= 0x00000004;
-        if (other.getResin() != 0) {
-          setResin(other.getResin());
-        }
-        if (other.getMonsterConfigId() != 0) {
-          setMonsterConfigId(other.getMonsterConfigId());
-        }
+        bitField0_ |= 0x00000010;
         if (other.getDeadTime() != 0) {
           setDeadTime(other.getDeadTime());
         }
-        if (other.getPLHABNAMOPM() != false) {
-          setPLHABNAMOPM(other.getPLHABNAMOPM());
+        if (other.getOMAIMPMICIJ() != false) {
+          setOMAIMPMICIJ(other.getOMAIMPMICIJ());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -829,12 +829,12 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
                 break;
               case 8: {
                 monsterConfigId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 resin_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -875,7 +875,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
                     UidDiscountMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableUidDiscountMap().ensureBuilderMap().put(
                     uidDiscountMap__.getKey(), uidDiscountMap__.getValue());
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 53: {
@@ -884,7 +884,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
                 break;
               } // case 53
               case 56: {
-                pLHABNAMOPM_ = input.readBool();
+                oMAIMPMICIJ_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 56
@@ -905,12 +905,76 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       }
       private int bitField0_;
 
+      private int monsterConfigId_ ;
+      /**
+       * <code>uint32 monster_config_id = 1;</code>
+       * @return The monsterConfigId.
+       */
+      @java.lang.Override
+      public int getMonsterConfigId() {
+        return monsterConfigId_;
+      }
+      /**
+       * <code>uint32 monster_config_id = 1;</code>
+       * @param value The monsterConfigId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMonsterConfigId(int value) {
+
+        monsterConfigId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 monster_config_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMonsterConfigId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        monsterConfigId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int resin_ ;
+      /**
+       * <code>uint32 resin = 2;</code>
+       * @return The resin.
+       */
+      @java.lang.Override
+      public int getResin() {
+        return resin_;
+      }
+      /**
+       * <code>uint32 resin = 2;</code>
+       * @param value The resin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setResin(int value) {
+
+        resin_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 resin = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearResin() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        resin_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList remainUidList_ = emptyIntList();
       private void ensureRemainUidListIsMutable() {
         if (!remainUidList_.isModifiable()) {
           remainUidList_ = makeMutableCopy(remainUidList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
       }
       /**
        * <code>repeated uint32 remain_uid_list = 3;</code>
@@ -947,7 +1011,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
 
         ensureRemainUidListIsMutable();
         remainUidList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -960,7 +1024,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
 
         ensureRemainUidListIsMutable();
         remainUidList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -974,7 +1038,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         ensureRemainUidListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, remainUidList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -984,7 +1048,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
        */
       public Builder clearRemainUidList() {
         remainUidList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -994,7 +1058,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         if (!qualifyUidList_.isModifiable()) {
           qualifyUidList_ = makeMutableCopy(qualifyUidList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
       }
       /**
        * <code>repeated uint32 qualify_uid_list = 4;</code>
@@ -1031,7 +1095,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
 
         ensureQualifyUidListIsMutable();
         qualifyUidList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1044,7 +1108,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
 
         ensureQualifyUidListIsMutable();
         qualifyUidList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1058,7 +1122,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         ensureQualifyUidListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, qualifyUidList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1068,7 +1132,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
        */
       public Builder clearQualifyUidList() {
         qualifyUidList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -1101,7 +1165,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         if (uidDiscountMap_ == null) {
           uidDiscountMap_ = new com.google.protobuf.MapFieldBuilder<>(uidDiscountMapConverter);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return uidDiscountMap_;
       }
@@ -1159,7 +1223,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         return uidDiscountMapConverter.build(map.get(key));
       }
       public Builder clearUidDiscountMap() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         internalGetMutableUidDiscountMap().clear();
         return this;
       }
@@ -1179,7 +1243,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo>
           getMutableUidDiscountMap() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         return internalGetMutableUidDiscountMap().ensureMessageMap();
       }
       /**
@@ -1192,7 +1256,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutableUidDiscountMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         return this;
       }
       /**
@@ -1206,7 +1270,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         }
         internalGetMutableUidDiscountMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         return this;
       }
       /**
@@ -1225,70 +1289,6 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
           builderMap.put(key, entry);
         }
         return (emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinDiscountInfo.Builder) entry;
-      }
-
-      private int resin_ ;
-      /**
-       * <code>uint32 resin = 2;</code>
-       * @return The resin.
-       */
-      @java.lang.Override
-      public int getResin() {
-        return resin_;
-      }
-      /**
-       * <code>uint32 resin = 2;</code>
-       * @param value The resin to set.
-       * @return This builder for chaining.
-       */
-      public Builder setResin(int value) {
-
-        resin_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 resin = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearResin() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        resin_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int monsterConfigId_ ;
-      /**
-       * <code>uint32 monster_config_id = 1;</code>
-       * @return The monsterConfigId.
-       */
-      @java.lang.Override
-      public int getMonsterConfigId() {
-        return monsterConfigId_;
-      }
-      /**
-       * <code>uint32 monster_config_id = 1;</code>
-       * @param value The monsterConfigId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMonsterConfigId(int value) {
-
-        monsterConfigId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 monster_config_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMonsterConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        monsterConfigId_ = 0;
-        onChanged();
-        return this;
       }
 
       private int deadTime_ ;
@@ -1323,34 +1323,34 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
         return this;
       }
 
-      private boolean pLHABNAMOPM_ ;
+      private boolean oMAIMPMICIJ_ ;
       /**
-       * <code>bool PLHABNAMOPM = 7;</code>
-       * @return The pLHABNAMOPM.
+       * <code>bool OMAIMPMICIJ = 7;</code>
+       * @return The oMAIMPMICIJ.
        */
       @java.lang.Override
-      public boolean getPLHABNAMOPM() {
-        return pLHABNAMOPM_;
+      public boolean getOMAIMPMICIJ() {
+        return oMAIMPMICIJ_;
       }
       /**
-       * <code>bool PLHABNAMOPM = 7;</code>
-       * @param value The pLHABNAMOPM to set.
+       * <code>bool OMAIMPMICIJ = 7;</code>
+       * @param value The oMAIMPMICIJ to set.
        * @return This builder for chaining.
        */
-      public Builder setPLHABNAMOPM(boolean value) {
+      public Builder setOMAIMPMICIJ(boolean value) {
 
-        pLHABNAMOPM_ = value;
+        oMAIMPMICIJ_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>bool PLHABNAMOPM = 7;</code>
+       * <code>bool OMAIMPMICIJ = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPLHABNAMOPM() {
+      public Builder clearOMAIMPMICIJ() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        pLHABNAMOPM_ = false;
+        oMAIMPMICIJ_ = false;
         onChanged();
         return this;
       }
@@ -1426,12 +1426,12 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
   static {
     java.lang.String[] descriptorData = {
       "\n\023BossChestInfo.proto\032!WeeklyBossResinDi" +
-      "scountInfo.proto\"\247\002\n\rBossChestInfo\022\027\n\017re" +
-      "main_uid_list\030\003 \003(\r\022\030\n\020qualify_uid_list\030" +
-      "\004 \003(\r\022<\n\020uid_discount_map\030\005 \003(\0132\".BossCh" +
-      "estInfo.UidDiscountMapEntry\022\r\n\005resin\030\002 \001" +
-      "(\r\022\031\n\021monster_config_id\030\001 \001(\r\022\021\n\tdead_ti" +
-      "me\030\006 \001(\007\022\023\n\013PLHABNAMOPM\030\007 \001(\010\032S\n\023UidDisc" +
+      "scountInfo.proto\"\247\002\n\rBossChestInfo\022\031\n\021mo" +
+      "nster_config_id\030\001 \001(\r\022\r\n\005resin\030\002 \001(\r\022\027\n\017" +
+      "remain_uid_list\030\003 \003(\r\022\030\n\020qualify_uid_lis" +
+      "t\030\004 \003(\r\022<\n\020uid_discount_map\030\005 \003(\0132\".Boss" +
+      "ChestInfo.UidDiscountMapEntry\022\021\n\tdead_ti" +
+      "me\030\006 \001(\007\022\023\n\013OMAIMPMICIJ\030\007 \001(\010\032S\n\023UidDisc" +
       "ountMapEntry\022\013\n\003key\030\001 \001(\r\022+\n\005value\030\002 \001(\013" +
       "2\034.WeeklyBossResinDiscountInfo:\0028\001B\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
@@ -1446,7 +1446,7 @@ emu.grasscutter.net.proto.WeeklyBossResinDiscountInfoOuterClass.WeeklyBossResinD
     internal_static_BossChestInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BossChestInfo_descriptor,
-        new java.lang.String[] { "RemainUidList", "QualifyUidList", "UidDiscountMap", "Resin", "MonsterConfigId", "DeadTime", "PLHABNAMOPM", });
+        new java.lang.String[] { "MonsterConfigId", "Resin", "RemainUidList", "QualifyUidList", "UidDiscountMap", "DeadTime", "OMAIMPMICIJ", });
     internal_static_BossChestInfo_UidDiscountMapEntry_descriptor =
       internal_static_BossChestInfo_descriptor.getNestedType(0);
     internal_static_BossChestInfo_UidDiscountMapEntry_fieldAccessorTable = new

@@ -31,12 +31,6 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 max_score = 3;</code>
-     * @return The maxScore.
-     */
-    int getMaxScore();
-
-    /**
      * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
@@ -47,6 +41,12 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
      * @return The isOpen.
      */
     boolean getIsOpen();
+
+    /**
+     * <code>uint32 max_score = 3;</code>
+     * @return The maxScore.
+     */
+    int getMaxScore();
   }
   /**
    * Protobuf type {@code MuqadasPotionLevelData}
@@ -90,17 +90,6 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.class, emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.Builder.class);
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 3;
-    private int maxScore_ = 0;
-    /**
-     * <code>uint32 max_score = 3;</code>
-     * @return The maxScore.
-     */
-    @java.lang.Override
-    public int getMaxScore() {
-      return maxScore_;
-    }
-
     public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
     @java.lang.Override
     public boolean getIsOpen() {
       return isOpen_;
+    }
+
+    public static final int MAX_SCORE_FIELD_NUMBER = 3;
+    private int maxScore_ = 0;
+    /**
+     * <code>uint32 max_score = 3;</code>
+     * @return The maxScore.
+     */
+    @java.lang.Override
+    public int getMaxScore() {
+      return maxScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData other = (emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData) obj;
 
-      if (getMaxScore()
-          != other.getMaxScore()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (getMaxScore()
+          != other.getMaxScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxScore();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        maxScore_ = 0;
         levelId_ = 0;
         isOpen_ = false;
+        maxScore_ = 0;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.maxScore_ = maxScore_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.maxScore_ = maxScore_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData other) {
         if (other == emu.grasscutter.net.proto.MuqadasPotionLevelDataOuterClass.MuqadasPotionLevelData.getDefaultInstance()) return this;
-        if (other.getMaxScore() != 0) {
-          setMaxScore(other.getMaxScore());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
+        }
+        if (other.getMaxScore() != 0) {
+          setMaxScore(other.getMaxScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,17 +435,17 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,38 +465,6 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private int maxScore_ ;
-      /**
-       * <code>uint32 max_score = 3;</code>
-       * @return The maxScore.
-       */
-      @java.lang.Override
-      public int getMaxScore() {
-        return maxScore_;
-      }
-      /**
-       * <code>uint32 max_score = 3;</code>
-       * @param value The maxScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxScore(int value) {
-
-        maxScore_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 max_score = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaxScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        maxScore_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int levelId_ ;
       /**
        * <code>uint32 level_id = 1;</code>
@@ -514,7 +482,7 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,7 +491,7 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         levelId_ = 0;
         onChanged();
         return this;
@@ -546,7 +514,7 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +523,40 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int maxScore_ ;
+      /**
+       * <code>uint32 max_score = 3;</code>
+       * @return The maxScore.
+       */
+      @java.lang.Override
+      public int getMaxScore() {
+        return maxScore_;
+      }
+      /**
+       * <code>uint32 max_score = 3;</code>
+       * @param value The maxScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaxScore(int value) {
+
+        maxScore_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 max_score = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaxScore() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        maxScore_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034MuqadasPotionLevelData.proto\"N\n\026Muqada" +
-      "sPotionLevelData\022\021\n\tmax_score\030\003 \001(\r\022\020\n\010l" +
-      "evel_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010B\033\n\031emu.gr" +
+      "sPotionLevelData\022\020\n\010level_id\030\001 \001(\r\022\017\n\007is" +
+      "_open\030\002 \001(\010\022\021\n\tmax_score\030\003 \001(\rB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class MuqadasPotionLevelDataOuterClass extends com.google.protobuf.
     internal_static_MuqadasPotionLevelData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MuqadasPotionLevelData_descriptor,
-        new java.lang.String[] { "MaxScore", "LevelId", "IsOpen", });
+        new java.lang.String[] { "LevelId", "IsOpen", "MaxScore", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

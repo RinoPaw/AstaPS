@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondSkillPreTargetingBasicSettingsConfig.proto";
+import "BeyondSkillPreTargetingResultSettingsConfig.proto";
+
+message BeyondSkillPreTargetingBasicInfoConfig {
+  BeyondSkillPreTargetingBasicSettingsConfig basic_settings = 1;
+  BeyondSkillPreTargetingResultSettingsConfig result_settings = 2;
+}

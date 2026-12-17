@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalChipCustomEntryConfigData.proto";
+
+message BeyondLocalChipTemplateConfigData {
+  bool is_active = 1;
+  repeated BeyondLocalChipCustomEntryConfigData GDGDBLJIBCP = 2;
+  string custom_chip_desc = 3;
+  uint32 GOHPPDGKMOF = 4;
+  string chip_name = 501;
+  bool DIDLHKKDPBA = 502;
+  string chip_desc = 503;
+}

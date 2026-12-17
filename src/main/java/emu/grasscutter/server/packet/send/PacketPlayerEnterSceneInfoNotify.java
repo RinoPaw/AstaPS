@@ -183,7 +183,7 @@ public class PacketPlayerEnterSceneInfoNotify extends BasePacket {
                             .setWeaponEntityId(avatarEntity.getWeaponEntityId())
                             .setAvatarAbilityInfo(avatarAbilityInfo)
                             .setWeaponAbilityInfo(AbilitySyncStateInfo.newBuilder())
-                            .addAllTpsWeaponList(
+                            .addAllWeaponList(
                                     TpsWeaponSystem.getSceneWeaponInfos(avatarEntity.getAvatar()))
                             .build();
 

@@ -8,6 +8,7 @@ import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.packet.Opcodes;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.net.proto.SetPlayerHeadImageRspOuterClass.SetPlayerHeadImageRsp;
+import emu.grasscutter.net.proto.SetPlayerProfileFrameRspOuterClass.SetPlayerProfileFrameRsp;
 import emu.grasscutter.server.game.GameSession;
 import emu.grasscutter.server.packet.recv.HandlerGetProfilePictureDataReq;
 import emu.grasscutter.server.packet.recv.HandlerSetPlayerHeadImageReq;
@@ -57,10 +58,10 @@ final class ProfileAppearanceTest {
     @Test
     void listUsesSeparateNativePackedFieldsAndDoesNotModifyPlayerProgress() throws Exception {
         assertEquals(
-                21907, HandlerGetProfilePictureDataReq.class.getAnnotation(Opcodes.class).value());
+                3943, HandlerGetProfilePictureDataReq.class.getAnnotation(Opcodes.class).value());
         new HandlerGetProfilePictureDataReq().handle(session, header, new byte[0]);
         var packet = session.packets.getFirst();
-        assertEquals(27386, packet.getOpcode());
+        assertEquals(136, packet.getOpcode());
         assertEquals(1357, PacketHead.parseFrom(packet.getHeader()).getClientSequenceId());
         var input = CodedInputStream.newInstance(packet.getData());
         Map<Integer, List<Integer>> fields = new TreeMap<>();
@@ -73,7 +74,7 @@ final class ProfileAppearanceTest {
             input.popLimit(limit);
             fields.put(tag >>> 3, ids);
         }
-        assertEquals(Map.of(5, List.of(100000, 100021), 14, List.of(201, 202)), fields);
+        assertEquals(Map.of(5, List.of(100000, 100021), 1, List.of(201, 202)), fields);
         assertEquals(1, session.packets.size());
         assertEquals(0, player.saves);
         assertTrue(player.getQuestManager().getMainQuests().isEmpty());
@@ -82,51 +83,58 @@ final class ProfileAppearanceTest {
     @Test
     void nativeSelectionRequestsSaveAndReturnTheFullAppearanceWithSequence() throws Exception {
         assertEquals(
-                22526, HandlerSetPlayerHeadImageReq.class.getAnnotation(Opcodes.class).value());
+                6541, HandlerSetPlayerHeadImageReq.class.getAnnotation(Opcodes.class).value());
         assertEquals(
-                29096, HandlerSetPlayerProfileFrameReq.class.getAnnotation(Opcodes.class).value());
-        // Native request vectors: picture field 3 = 202; frame field 2 = 100021.
+                9867, HandlerSetPlayerProfileFrameReq.class.getAnnotation(Opcodes.class).value());
+        // Picture 202 at field 9 and frame 100021 at field 7.
         new HandlerSetPlayerHeadImageReq()
-                .handle(session, header, HexFormat.of().parseHex("18ca01"));
+                .handle(session, header, HexFormat.of().parseHex("48ca01"));
         assertEquals(202, player.getHeadImage());
         assertEquals(1, player.saves);
-        assertAppearance(session.packets.getLast(), 202, 100000, 0);
+        assertAppearance(session.packets.getLast(), 26005, 202, 100000, 0);
         new HandlerSetPlayerProfileFrameReq()
-                .handle(session, header, HexFormat.of().parseHex("10b58d06"));
+                .handle(session, header, HexFormat.of().parseHex("38b58d06"));
         assertEquals(100021, player.getProfileFrameId());
         assertEquals(2, player.saves);
-        assertAppearance(session.packets.getLast(), 202, 100021, 0);
+        assertAppearance(session.packets.getLast(), 28568, 202, 100021, 0);
     }
 
     @Test
     void unknownSelectionsReturnFailureAndPreserveSavedAppearance() throws Exception {
-        new HandlerSetPlayerHeadImageReq().handle(session, header, HexFormat.of().parseHex("1801"));
+        new HandlerSetPlayerHeadImageReq().handle(session, header, HexFormat.of().parseHex("4801"));
         new HandlerSetPlayerProfileFrameReq()
-                .handle(session, header, HexFormat.of().parseHex("1001"));
+                .handle(session, header, HexFormat.of().parseHex("3801"));
         assertEquals(0, player.saves);
-        for (var packet : session.packets) {
-            assertAppearance(packet, 201, 100000, 1);
-        }
+        assertEquals(2, session.packets.size());
+        assertAppearance(session.packets.getFirst(), 26005, 201, 100000, 1);
+        assertAppearance(session.packets.getLast(), 28568, 201, 100000, 1);
     }
 
-    private void assertAppearance(BasePacket packet, int picture, int frame, int failure)
+    private void assertAppearance(BasePacket packet, int opcode, int picture, int frame, int failure)
             throws Exception {
-        assertEquals(675, packet.getOpcode());
+        assertEquals(opcode, packet.getOpcode());
         assertEquals(1357, PacketHead.parseFrom(packet.getHeader()).getClientSequenceId());
-        var rsp = SetPlayerHeadImageRsp.parseFrom(packet.getData());
-        assertEquals(failure, rsp.getRetcode() == 0 ? 0 : 1);
-        assertEquals(picture, rsp.getProfilePicture().getProfilePictureId());
-        assertEquals(frame, rsp.getProfilePicture().getProfileFrameId());
-        // Check the independently recovered response envelope, not only generated round trips.
+        if (opcode == 26005) {
+            var rsp = SetPlayerHeadImageRsp.parseFrom(packet.getData());
+            assertEquals(failure, rsp.getRetcode() == 0 ? 0 : 1);
+            assertEquals(picture, rsp.getProfilePicture().getProfilePictureId());
+            assertEquals(frame, rsp.getProfilePicture().getProfileFrameId());
+        } else {
+            var rsp = SetPlayerProfileFrameRsp.parseFrom(packet.getData());
+            assertEquals(failure, rsp.getRetcode() == 0 ? 0 : 1);
+            assertEquals(picture, rsp.getProfilePicture().getProfilePictureId());
+            assertEquals(frame, rsp.getProfilePicture().getProfileFrameId());
+        }
+        // Both use profile_picture at field 1. The error code tag differs.
         var input = CodedInputStream.newInstance(packet.getData());
         boolean snapshot = false;
         while (!input.isAtEnd()) {
             int tag = input.readTag();
-            if (tag == 50) {
+            if (tag == 10) {
                 snapshot = true;
                 input.readByteArray();
             } else {
-                assertEquals(120, tag);
+                assertEquals(opcode == 26005 ? 16 : 112, tag);
                 assertNotEquals(0, input.readInt32());
             }
         }

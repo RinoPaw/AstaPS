@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum JKIHPHHPHKI {
+  JKIHPHHPHKI_NONE = 0;
+  JKIHPHHPHKI_GENERICS_SERVER_PARAM_DICTIONARY = 1;
+}

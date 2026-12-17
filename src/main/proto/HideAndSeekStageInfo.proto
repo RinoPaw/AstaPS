@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HideAndSeekPlayerBattleInfo.proto";
+import "HideAndSeekStageType.proto";
+
+message HideAndSeekStageInfo {
+  uint32 hunter_uid = 4;
+  uint32 map_id = 5;
+  HideAndSeekStageType stage_type = 6;
+  bool is_record_score = 7;
+  map<uint32, HideAndSeekPlayerBattleInfo> battle_info_map = 13;
+  repeated uint32 hider_uid_list = 15;
+}

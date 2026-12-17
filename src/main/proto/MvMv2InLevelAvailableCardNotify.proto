@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "MvMv2InLevelAvailableCardNotifyOuterClass";
+
+import "ProfilePicture.proto";
+import "Uint32Pair.proto";
+
+// CmdId: 8700
+message MvMv2InLevelAvailableCardNotify {
+  uint32 level_id = 2;
+  uint32 uid = 3;
+  string online_id = 5;
+  string nick_name = 6;
+  string _xbox_gamertag = 9;
+  uint64 JGMNHBEFOHE = 10;
+  repeated Uint32Pair GKNINKDIMBD = 11;
+  bool BHEMGONBAIL = 12;
+  ProfilePicture profile_picture = 15;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DOOJBAKMEKD.proto";
+
+// CmdId: 25992
+message ReunionWPGetRewardRsp {
+  int32 retcode = 1;
+  DOOJBAKMEKD LAPCLIABGJG = 5;
+  repeated uint32 NBEBCBICCON = 6;
+  repeated uint32 BHKKIGJCFEI = 9;
+}

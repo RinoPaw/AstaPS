@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message LLKOLINEBMM {
+  uint32 OJNLBDNIEBH = 1;
+  uint32 NCICPOEIAHI = 2;
+}

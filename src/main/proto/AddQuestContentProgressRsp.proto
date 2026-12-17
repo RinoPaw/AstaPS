@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 3146
 message AddQuestContentProgressRsp {
-  int32 retcode = 9;
-  uint32 content_type = 3;
+  uint32 content_type = 2;
+  int32 retcode = 3;
 }

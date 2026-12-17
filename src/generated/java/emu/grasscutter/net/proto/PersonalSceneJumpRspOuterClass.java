@@ -31,33 +31,37 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector dest_pos = 9;</code>
+     * <code>uint32 dest_scene_id = 6;</code>
+     * @return The destSceneId.
+     */
+    int getDestSceneId();
+
+    /**
+     * <code>.Vector dest_pos = 7;</code>
      * @return Whether the destPos field is set.
      */
     boolean hasDestPos();
     /**
-     * <code>.Vector dest_pos = 9;</code>
+     * <code>.Vector dest_pos = 7;</code>
      * @return The destPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getDestPos();
     /**
-     * <code>.Vector dest_pos = 9;</code>
+     * <code>.Vector dest_pos = 7;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDestPosOrBuilder();
 
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
-
-    /**
-     * <code>uint32 dest_scene_id = 7;</code>
-     * @return The destSceneId.
-     */
-    int getDestSceneId();
   }
   /**
+   * <pre>
+   * CmdId: 4036
+   * </pre>
+   *
    * Protobuf type {@code PersonalSceneJumpRsp}
    */
   public static final class PersonalSceneJumpRsp extends
@@ -100,10 +104,21 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
     }
 
     private int bitField0_;
-    public static final int DEST_POS_FIELD_NUMBER = 9;
+    public static final int DEST_SCENE_ID_FIELD_NUMBER = 6;
+    private int destSceneId_ = 0;
+    /**
+     * <code>uint32 dest_scene_id = 6;</code>
+     * @return The destSceneId.
+     */
+    @java.lang.Override
+    public int getDestSceneId() {
+      return destSceneId_;
+    }
+
+    public static final int DEST_POS_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector destPos_;
     /**
-     * <code>.Vector dest_pos = 9;</code>
+     * <code>.Vector dest_pos = 7;</code>
      * @return Whether the destPos field is set.
      */
     @java.lang.Override
@@ -111,7 +126,7 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector dest_pos = 9;</code>
+     * <code>.Vector dest_pos = 7;</code>
      * @return The destPos.
      */
     @java.lang.Override
@@ -119,33 +134,22 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
       return destPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : destPos_;
     }
     /**
-     * <code>.Vector dest_pos = 9;</code>
+     * <code>.Vector dest_pos = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDestPosOrBuilder() {
       return destPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : destPos_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 2;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 2;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
-    }
-
-    public static final int DEST_SCENE_ID_FIELD_NUMBER = 7;
-    private int destSceneId_ = 0;
-    /**
-     * <code>uint32 dest_scene_id = 7;</code>
-     * @return The destSceneId.
-     */
-    @java.lang.Override
-    public int getDestSceneId() {
-      return destSceneId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,30 +166,30 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(2, retcode_);
-      }
       if (destSceneId_ != 0) {
-        output.writeUInt32(7, destSceneId_);
+        output.writeUInt32(6, destSceneId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getDestPos());
+        output.writeMessage(7, getDestPos());
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(8, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, retcode_);
-      }
       if (destSceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, destSceneId_);
+          .computeUInt32Size(6, destSceneId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getDestPos());
+          .computeMessageSize(7, getDestPos());
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, retcode_);
       }
       return size;
     }
@@ -211,6 +215,8 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.PersonalSceneJumpRspOuterClass.PersonalSceneJumpRsp other = (emu.grasscutter.net.proto.PersonalSceneJumpRspOuterClass.PersonalSceneJumpRsp) obj;
 
+      if (getDestSceneId()
+          != other.getDestSceneId()) return false;
       if (hasDestPos() != other.hasDestPos()) return false;
       if (hasDestPos()) {
         if (!getDestPos()
@@ -218,8 +224,6 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
       }
       if (getRetcode()
           != other.getRetcode()) return false;
-      if (getDestSceneId()
-          != other.getDestSceneId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,14 +235,14 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DEST_SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDestSceneId();
       if (hasDestPos()) {
         hash = (37 * hash) + DEST_POS_FIELD_NUMBER;
         hash = (53 * hash) + getDestPos().hashCode();
       }
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + DEST_SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDestSceneId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -337,6 +341,10 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4036
+     * </pre>
+     *
      * Protobuf type {@code PersonalSceneJumpRsp}
      */
     public static final class Builder extends
@@ -376,13 +384,13 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        destSceneId_ = 0;
         destPos_ = null;
         if (destPosBuilder_ != null) {
           destPosBuilder_.dispose();
           destPosBuilder_ = null;
         }
         retcode_ = 0;
-        destSceneId_ = 0;
         return this;
       }
 
@@ -416,18 +424,18 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
 
       private void buildPartial0(emu.grasscutter.net.proto.PersonalSceneJumpRspOuterClass.PersonalSceneJumpRsp result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.destSceneId_ = destSceneId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.destPos_ = destPosBuilder_ == null
               ? destPos_
               : destPosBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.destSceneId_ = destSceneId_;
+          result.retcode_ = retcode_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -444,14 +452,14 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PersonalSceneJumpRspOuterClass.PersonalSceneJumpRsp other) {
         if (other == emu.grasscutter.net.proto.PersonalSceneJumpRspOuterClass.PersonalSceneJumpRsp.getDefaultInstance()) return this;
+        if (other.getDestSceneId() != 0) {
+          setDestSceneId(other.getDestSceneId());
+        }
         if (other.hasDestPos()) {
           mergeDestPos(other.getDestPos());
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
-        }
-        if (other.getDestSceneId() != 0) {
-          setDestSceneId(other.getDestSceneId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -477,23 +485,23 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 16: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 56: {
+              case 48: {
                 destSceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 74: {
+              } // case 48
+              case 58: {
                 input.readMessage(
                     internalGetDestPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 74
+              } // case 58
+              case 64: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -511,18 +519,50 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private int destSceneId_ ;
+      /**
+       * <code>uint32 dest_scene_id = 6;</code>
+       * @return The destSceneId.
+       */
+      @java.lang.Override
+      public int getDestSceneId() {
+        return destSceneId_;
+      }
+      /**
+       * <code>uint32 dest_scene_id = 6;</code>
+       * @param value The destSceneId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDestSceneId(int value) {
+
+        destSceneId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 dest_scene_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDestSceneId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        destSceneId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector destPos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> destPosBuilder_;
       /**
-       * <code>.Vector dest_pos = 9;</code>
+       * <code>.Vector dest_pos = 7;</code>
        * @return Whether the destPos field is set.
        */
       public boolean hasDestPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector dest_pos = 9;</code>
+       * <code>.Vector dest_pos = 7;</code>
        * @return The destPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getDestPos() {
@@ -533,7 +573,7 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.Vector dest_pos = 9;</code>
+       * <code>.Vector dest_pos = 7;</code>
        */
       public Builder setDestPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (destPosBuilder_ == null) {
@@ -542,12 +582,12 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
         } else {
           destPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector dest_pos = 9;</code>
+       * <code>.Vector dest_pos = 7;</code>
        */
       public Builder setDestPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -556,16 +596,16 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
         } else {
           destPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector dest_pos = 9;</code>
+       * <code>.Vector dest_pos = 7;</code>
        */
       public Builder mergeDestPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (destPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             destPos_ != null &&
             destPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getDestPosBuilder().mergeFrom(value);
@@ -576,16 +616,16 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
           destPosBuilder_.mergeFrom(value);
         }
         if (destPos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector dest_pos = 9;</code>
+       * <code>.Vector dest_pos = 7;</code>
        */
       public Builder clearDestPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         destPos_ = null;
         if (destPosBuilder_ != null) {
           destPosBuilder_.dispose();
@@ -595,15 +635,15 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.Vector dest_pos = 9;</code>
+       * <code>.Vector dest_pos = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDestPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetDestPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector dest_pos = 9;</code>
+       * <code>.Vector dest_pos = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDestPosOrBuilder() {
         if (destPosBuilder_ != null) {
@@ -614,7 +654,7 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.Vector dest_pos = 9;</code>
+       * <code>.Vector dest_pos = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -632,7 +672,7 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -640,56 +680,24 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 2;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
       public Builder setRetcode(int value) {
 
         retcode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int destSceneId_ ;
-      /**
-       * <code>uint32 dest_scene_id = 7;</code>
-       * @return The destSceneId.
-       */
-      @java.lang.Override
-      public int getDestSceneId() {
-        return destSceneId_;
-      }
-      /**
-       * <code>uint32 dest_scene_id = 7;</code>
-       * @param value The destSceneId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDestSceneId(int value) {
-
-        destSceneId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 dest_scene_id = 7;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDestSceneId() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        destSceneId_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -760,9 +768,9 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032PersonalSceneJumpRsp.proto\032\014Vector.pro" +
-      "to\"Y\n\024PersonalSceneJumpRsp\022\031\n\010dest_pos\030\t" +
-      " \001(\0132\007.Vector\022\017\n\007retcode\030\002 \001(\005\022\025\n\rdest_s" +
-      "cene_id\030\007 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "to\"Y\n\024PersonalSceneJumpRsp\022\025\n\rdest_scene" +
+      "_id\030\006 \001(\r\022\031\n\010dest_pos\030\007 \001(\0132\007.Vector\022\017\n\007" +
+      "retcode\030\010 \001(\005B\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -775,7 +783,7 @@ public final class PersonalSceneJumpRspOuterClass extends com.google.protobuf.Ge
     internal_static_PersonalSceneJumpRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PersonalSceneJumpRsp_descriptor,
-        new java.lang.String[] { "DestPos", "Retcode", "DestSceneId", });
+        new java.lang.String[] { "DestSceneId", "DestPos", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

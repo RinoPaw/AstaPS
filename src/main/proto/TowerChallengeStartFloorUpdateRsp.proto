@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MIMPHHEAPLJ.proto";
+
+// CmdId: 4649
+message TowerChallengeStartFloorUpdateRsp {
+  repeated MIMPHHEAPLJ player_info_list = 3;
+  int32 retcode = 10;
+  uint32 level_id = 13;
+}

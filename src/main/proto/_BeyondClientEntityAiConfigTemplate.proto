@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+import "HHOHHHMNKCD.proto";
+import "LFCINJOCNJP.proto";
+
+message _BeyondClientEntityAiConfigTemplate {
+  repeated HHOHHHMNKCD AHAMDIDGKCK = 1;
+  BeyondConfigReferenceConfig KHNEFEPGFJB = 2;
+  LFCINJOCNJP BNCADNNBFCG = 3;
+}

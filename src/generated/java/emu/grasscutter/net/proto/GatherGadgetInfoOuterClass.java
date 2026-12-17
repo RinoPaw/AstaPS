@@ -31,16 +31,16 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_forbid_guest = 2;</code>
-     * @return The isForbidGuest.
-     */
-    boolean getIsForbidGuest();
-
-    /**
      * <code>uint32 item_id = 1;</code>
      * @return The itemId.
      */
     int getItemId();
+
+    /**
+     * <code>bool is_forbid_guest = 2;</code>
+     * @return The isForbidGuest.
+     */
+    boolean getIsForbidGuest();
   }
   /**
    * Protobuf type {@code GatherGadgetInfo}
@@ -84,17 +84,6 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.GatherGadgetInfoOuterClass.GatherGadgetInfo.class, emu.grasscutter.net.proto.GatherGadgetInfoOuterClass.GatherGadgetInfo.Builder.class);
     }
 
-    public static final int IS_FORBID_GUEST_FIELD_NUMBER = 2;
-    private boolean isForbidGuest_ = false;
-    /**
-     * <code>bool is_forbid_guest = 2;</code>
-     * @return The isForbidGuest.
-     */
-    @java.lang.Override
-    public boolean getIsForbidGuest() {
-      return isForbidGuest_;
-    }
-
     public static final int ITEM_ID_FIELD_NUMBER = 1;
     private int itemId_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public int getItemId() {
       return itemId_;
+    }
+
+    public static final int IS_FORBID_GUEST_FIELD_NUMBER = 2;
+    private boolean isForbidGuest_ = false;
+    /**
+     * <code>bool is_forbid_guest = 2;</code>
+     * @return The isForbidGuest.
+     */
+    @java.lang.Override
+    public boolean getIsForbidGuest() {
+      return isForbidGuest_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.GatherGadgetInfoOuterClass.GatherGadgetInfo other = (emu.grasscutter.net.proto.GatherGadgetInfoOuterClass.GatherGadgetInfo) obj;
 
-      if (getIsForbidGuest()
-          != other.getIsForbidGuest()) return false;
       if (getItemId()
           != other.getItemId()) return false;
+      if (getIsForbidGuest()
+          != other.getIsForbidGuest()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +177,11 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getItemId();
       hash = (37 * hash) + IS_FORBID_GUEST_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsForbidGuest());
-      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getItemId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,8 +313,8 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isForbidGuest_ = false;
         itemId_ = 0;
+        isForbidGuest_ = false;
         return this;
       }
 
@@ -349,10 +349,10 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.GatherGadgetInfoOuterClass.GatherGadgetInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isForbidGuest_ = isForbidGuest_;
+          result.itemId_ = itemId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.itemId_ = itemId_;
+          result.isForbidGuest_ = isForbidGuest_;
         }
       }
 
@@ -368,11 +368,11 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GatherGadgetInfoOuterClass.GatherGadgetInfo other) {
         if (other == emu.grasscutter.net.proto.GatherGadgetInfoOuterClass.GatherGadgetInfo.getDefaultInstance()) return this;
-        if (other.getIsForbidGuest() != false) {
-          setIsForbidGuest(other.getIsForbidGuest());
-        }
         if (other.getItemId() != 0) {
           setItemId(other.getItemId());
+        }
+        if (other.getIsForbidGuest() != false) {
+          setIsForbidGuest(other.getIsForbidGuest());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -400,12 +400,12 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 itemId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isForbidGuest_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -425,38 +425,6 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private boolean isForbidGuest_ ;
-      /**
-       * <code>bool is_forbid_guest = 2;</code>
-       * @return The isForbidGuest.
-       */
-      @java.lang.Override
-      public boolean getIsForbidGuest() {
-        return isForbidGuest_;
-      }
-      /**
-       * <code>bool is_forbid_guest = 2;</code>
-       * @param value The isForbidGuest to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsForbidGuest(boolean value) {
-
-        isForbidGuest_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_forbid_guest = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsForbidGuest() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isForbidGuest_ = false;
-        onChanged();
-        return this;
-      }
-
       private int itemId_ ;
       /**
        * <code>uint32 item_id = 1;</code>
@@ -474,7 +442,7 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
       public Builder setItemId(int value) {
 
         itemId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -483,8 +451,40 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearItemId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         itemId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isForbidGuest_ ;
+      /**
+       * <code>bool is_forbid_guest = 2;</code>
+       * @return The isForbidGuest.
+       */
+      @java.lang.Override
+      public boolean getIsForbidGuest() {
+        return isForbidGuest_;
+      }
+      /**
+       * <code>bool is_forbid_guest = 2;</code>
+       * @param value The isForbidGuest to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsForbidGuest(boolean value) {
+
+        isForbidGuest_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_forbid_guest = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsForbidGuest() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isForbidGuest_ = false;
         onChanged();
         return this;
       }
@@ -555,8 +555,8 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026GatherGadgetInfo.proto\"<\n\020GatherGadget" +
-      "Info\022\027\n\017is_forbid_guest\030\002 \001(\010\022\017\n\007item_id" +
-      "\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "Info\022\017\n\007item_id\030\001 \001(\r\022\027\n\017is_forbid_guest" +
+      "\030\002 \001(\010B\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -568,7 +568,7 @@ public final class GatherGadgetInfoOuterClass extends com.google.protobuf.Genera
     internal_static_GatherGadgetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GatherGadgetInfo_descriptor,
-        new java.lang.String[] { "IsForbidGuest", "ItemId", });
+        new java.lang.String[] { "ItemId", "IsForbidGuest", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

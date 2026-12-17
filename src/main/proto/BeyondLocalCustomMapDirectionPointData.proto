@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalVector2Data.proto";
+
+message BeyondLocalCustomMapDirectionPointData {
+  BeyondLocalVector2Data image_position = 1;
+  int32 NCEFCEDHPDI = 2;
+}

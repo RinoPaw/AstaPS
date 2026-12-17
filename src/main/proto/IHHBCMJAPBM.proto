@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message IHHBCMJAPBM {
+  float MEMADINADJB = 1;
+  float NHHBMDPPBIN = 2;
+  float IEEFHMJGGEM = 3;
+}

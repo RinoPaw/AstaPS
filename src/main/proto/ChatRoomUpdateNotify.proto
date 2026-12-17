@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LJAPOEHPMKK.proto";
+import "_BeyondChatIndex.proto";
+
+// CmdId: 5652
+message ChatRoomUpdateNotify {
+  LJAPOEHPMKK DBDILBPCKEP = 1;
+  bool is_shield = 3;
+  string JFDKLMCGDMI = 4;
+  bool OFKNEHGJKDK = 6;
+  bool EKJHHDPCHFC = 7;
+  repeated uint32 uid_list = 8;
+  _BeyondChatIndex index = 9;
+  bool AIMADDEDJFF = 13;
+}

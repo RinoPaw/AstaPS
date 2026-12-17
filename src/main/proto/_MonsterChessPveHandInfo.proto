@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+message _MonsterChessPveHandInfo {
+  uint32 can_refresh_hand = 1;
+  repeated uint32 unit_id_list = 3;
+  uint32 refresh_remain_count = 4;
+  repeated Uint32Pair special_unit_id_count_list = 8;
+}

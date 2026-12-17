@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 20325
+message _ArcLightStateChangeNotify {
+  bool GMMPDFJNNGL = 1;
+  bool LOLMAMCGGII = 4;
+  bool is_unlock = 6;
+  uint32 _curve_group_id = 13;
+}

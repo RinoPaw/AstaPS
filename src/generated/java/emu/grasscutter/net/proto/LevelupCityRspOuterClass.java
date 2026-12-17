@@ -31,25 +31,19 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.CityInfo city_info = 6;</code>
+     * <code>.CityInfo city_info = 4;</code>
      * @return Whether the cityInfo field is set.
      */
     boolean hasCityInfo();
     /**
-     * <code>.CityInfo city_info = 6;</code>
+     * <code>.CityInfo city_info = 4;</code>
      * @return The cityInfo.
      */
     emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo getCityInfo();
     /**
-     * <code>.CityInfo city_info = 6;</code>
+     * <code>.CityInfo city_info = 4;</code>
      */
     emu.grasscutter.net.proto.CityInfoOuterClass.CityInfoOrBuilder getCityInfoOrBuilder();
-
-    /**
-     * <code>uint32 area_id = 10;</code>
-     * @return The areaId.
-     */
-    int getAreaId();
 
     /**
      * <code>int32 retcode = 9;</code>
@@ -58,12 +52,22 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
     int getRetcode();
 
     /**
-     * <code>uint32 scene_id = 7;</code>
+     * <code>uint32 scene_id = 12;</code>
      * @return The sceneId.
      */
     int getSceneId();
+
+    /**
+     * <code>uint32 area_id = 13;</code>
+     * @return The areaId.
+     */
+    int getAreaId();
   }
   /**
+   * <pre>
+   * CmdId: 23460
+   * </pre>
+   *
    * Protobuf type {@code LevelupCityRsp}
    */
   public static final class LevelupCityRsp extends
@@ -106,10 +110,10 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
     }
 
     private int bitField0_;
-    public static final int CITY_INFO_FIELD_NUMBER = 6;
+    public static final int CITY_INFO_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo cityInfo_;
     /**
-     * <code>.CityInfo city_info = 6;</code>
+     * <code>.CityInfo city_info = 4;</code>
      * @return Whether the cityInfo field is set.
      */
     @java.lang.Override
@@ -117,7 +121,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.CityInfo city_info = 6;</code>
+     * <code>.CityInfo city_info = 4;</code>
      * @return The cityInfo.
      */
     @java.lang.Override
@@ -125,22 +129,11 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
       return cityInfo_ == null ? emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.getDefaultInstance() : cityInfo_;
     }
     /**
-     * <code>.CityInfo city_info = 6;</code>
+     * <code>.CityInfo city_info = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.CityInfoOuterClass.CityInfoOrBuilder getCityInfoOrBuilder() {
       return cityInfo_ == null ? emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.getDefaultInstance() : cityInfo_;
-    }
-
-    public static final int AREA_ID_FIELD_NUMBER = 10;
-    private int areaId_ = 0;
-    /**
-     * <code>uint32 area_id = 10;</code>
-     * @return The areaId.
-     */
-    @java.lang.Override
-    public int getAreaId() {
-      return areaId_;
     }
 
     public static final int RETCODE_FIELD_NUMBER = 9;
@@ -154,15 +147,26 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
       return retcode_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 7;
+    public static final int SCENE_ID_FIELD_NUMBER = 12;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 7;</code>
+     * <code>uint32 scene_id = 12;</code>
      * @return The sceneId.
      */
     @java.lang.Override
     public int getSceneId() {
       return sceneId_;
+    }
+
+    public static final int AREA_ID_FIELD_NUMBER = 13;
+    private int areaId_ = 0;
+    /**
+     * <code>uint32 area_id = 13;</code>
+     * @return The areaId.
+     */
+    @java.lang.Override
+    public int getAreaId() {
+      return areaId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -180,16 +184,16 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getCityInfo());
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(7, sceneId_);
+        output.writeMessage(4, getCityInfo());
       }
       if (retcode_ != 0) {
         output.writeInt32(9, retcode_);
       }
+      if (sceneId_ != 0) {
+        output.writeUInt32(12, sceneId_);
+      }
       if (areaId_ != 0) {
-        output.writeUInt32(10, areaId_);
+        output.writeUInt32(13, areaId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -197,19 +201,19 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getCityInfo());
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, sceneId_);
+          .computeMessageSize(4, getCityInfo());
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(9, retcode_);
       }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, sceneId_);
+      }
       if (areaId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, areaId_);
+          .computeUInt32Size(13, areaId_);
       }
       return size;
     }
@@ -240,12 +244,12 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         if (!getCityInfo()
             .equals(other.getCityInfo())) return false;
       }
-      if (getAreaId()
-          != other.getAreaId()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
       if (getSceneId()
           != other.getSceneId()) return false;
+      if (getAreaId()
+          != other.getAreaId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -261,12 +265,12 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         hash = (37 * hash) + CITY_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getCityInfo().hashCode();
       }
-      hash = (37 * hash) + AREA_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAreaId();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSceneId();
+      hash = (37 * hash) + AREA_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAreaId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -365,6 +369,10 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23460
+     * </pre>
+     *
      * Protobuf type {@code LevelupCityRsp}
      */
     public static final class Builder extends
@@ -409,9 +417,9 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
           cityInfoBuilder_.dispose();
           cityInfoBuilder_ = null;
         }
-        areaId_ = 0;
         retcode_ = 0;
         sceneId_ = 0;
+        areaId_ = 0;
         return this;
       }
 
@@ -453,13 +461,13 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.areaId_ = areaId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.retcode_ = retcode_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.sceneId_ = sceneId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.areaId_ = areaId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -479,14 +487,14 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         if (other.hasCityInfo()) {
           mergeCityInfo(other.getCityInfo());
         }
-        if (other.getAreaId() != 0) {
-          setAreaId(other.getAreaId());
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
+        }
+        if (other.getAreaId() != 0) {
+          setAreaId(other.getAreaId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -512,28 +520,28 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 50: {
+              case 34: {
                 input.readMessage(
                     internalGetCityInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 50
-              case 56: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
+              } // case 34
               case 72: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 80: {
-                areaId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 72
+              case 96: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              case 104: {
+                areaId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -555,14 +563,14 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo, emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.Builder, emu.grasscutter.net.proto.CityInfoOuterClass.CityInfoOrBuilder> cityInfoBuilder_;
       /**
-       * <code>.CityInfo city_info = 6;</code>
+       * <code>.CityInfo city_info = 4;</code>
        * @return Whether the cityInfo field is set.
        */
       public boolean hasCityInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.CityInfo city_info = 6;</code>
+       * <code>.CityInfo city_info = 4;</code>
        * @return The cityInfo.
        */
       public emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo getCityInfo() {
@@ -573,7 +581,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.CityInfo city_info = 6;</code>
+       * <code>.CityInfo city_info = 4;</code>
        */
       public Builder setCityInfo(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo value) {
         if (cityInfoBuilder_ == null) {
@@ -587,7 +595,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.CityInfo city_info = 6;</code>
+       * <code>.CityInfo city_info = 4;</code>
        */
       public Builder setCityInfo(
           emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.Builder builderForValue) {
@@ -601,7 +609,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.CityInfo city_info = 6;</code>
+       * <code>.CityInfo city_info = 4;</code>
        */
       public Builder mergeCityInfo(emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo value) {
         if (cityInfoBuilder_ == null) {
@@ -622,7 +630,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.CityInfo city_info = 6;</code>
+       * <code>.CityInfo city_info = 4;</code>
        */
       public Builder clearCityInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -635,7 +643,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>.CityInfo city_info = 6;</code>
+       * <code>.CityInfo city_info = 4;</code>
        */
       public emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.Builder getCityInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -643,7 +651,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         return internalGetCityInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CityInfo city_info = 6;</code>
+       * <code>.CityInfo city_info = 4;</code>
        */
       public emu.grasscutter.net.proto.CityInfoOuterClass.CityInfoOrBuilder getCityInfoOrBuilder() {
         if (cityInfoBuilder_ != null) {
@@ -654,7 +662,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>.CityInfo city_info = 6;</code>
+       * <code>.CityInfo city_info = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo, emu.grasscutter.net.proto.CityInfoOuterClass.CityInfo.Builder, emu.grasscutter.net.proto.CityInfoOuterClass.CityInfoOrBuilder> 
@@ -668,38 +676,6 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
           cityInfo_ = null;
         }
         return cityInfoBuilder_;
-      }
-
-      private int areaId_ ;
-      /**
-       * <code>uint32 area_id = 10;</code>
-       * @return The areaId.
-       */
-      @java.lang.Override
-      public int getAreaId() {
-        return areaId_;
-      }
-      /**
-       * <code>uint32 area_id = 10;</code>
-       * @param value The areaId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAreaId(int value) {
-
-        areaId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 area_id = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAreaId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        areaId_ = 0;
-        onChanged();
-        return this;
       }
 
       private int retcode_ ;
@@ -719,7 +695,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
       public Builder setRetcode(int value) {
 
         retcode_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -728,7 +704,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         retcode_ = 0;
         onChanged();
         return this;
@@ -736,7 +712,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 7;</code>
+       * <code>uint32 scene_id = 12;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -744,24 +720,56 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 7;</code>
+       * <code>uint32 scene_id = 12;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
       public Builder setSceneId(int value) {
 
         sceneId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 scene_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        sceneId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int areaId_ ;
+      /**
+       * <code>uint32 area_id = 13;</code>
+       * @return The areaId.
+       */
+      @java.lang.Override
+      public int getAreaId() {
+        return areaId_;
+      }
+      /**
+       * <code>uint32 area_id = 13;</code>
+       * @param value The areaId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAreaId(int value) {
+
+        areaId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 scene_id = 7;</code>
+       * <code>uint32 area_id = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSceneId() {
+      public Builder clearAreaId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        sceneId_ = 0;
+        areaId_ = 0;
         onChanged();
         return this;
       }
@@ -832,9 +840,9 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024LevelupCityRsp.proto\032\016CityInfo.proto\"b" +
-      "\n\016LevelupCityRsp\022\034\n\tcity_info\030\006 \001(\0132\t.Ci" +
-      "tyInfo\022\017\n\007area_id\030\n \001(\r\022\017\n\007retcode\030\t \001(\005" +
-      "\022\020\n\010scene_id\030\007 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "\n\016LevelupCityRsp\022\034\n\tcity_info\030\004 \001(\0132\t.Ci" +
+      "tyInfo\022\017\n\007retcode\030\t \001(\005\022\020\n\010scene_id\030\014 \001(" +
+      "\r\022\017\n\007area_id\030\r \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -847,7 +855,7 @@ public final class LevelupCityRspOuterClass extends com.google.protobuf.Generate
     internal_static_LevelupCityRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LevelupCityRsp_descriptor,
-        new java.lang.String[] { "CityInfo", "AreaId", "Retcode", "SceneId", });
+        new java.lang.String[] { "CityInfo", "Retcode", "SceneId", "AreaId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.CityInfoOuterClass.getDescriptor();
   }

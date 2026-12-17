@@ -31,30 +31,34 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string team_name = 13;</code>
-     * @return The teamName.
+     * <code>int32 retcode = 7;</code>
+     * @return The retcode.
      */
-    java.lang.String getTeamName();
-    /**
-     * <code>string team_name = 13;</code>
-     * @return The bytes for teamName.
-     */
-    com.google.protobuf.ByteString
-        getTeamNameBytes();
+    int getRetcode();
 
     /**
-     * <code>int32 team_id = 8;</code>
+     * <code>int32 team_id = 13;</code>
      * @return The teamId.
      */
     int getTeamId();
 
     /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
+     * <code>string team_name = 15;</code>
+     * @return The teamName.
      */
-    int getRetcode();
+    java.lang.String getTeamName();
+    /**
+     * <code>string team_name = 15;</code>
+     * @return The bytes for teamName.
+     */
+    com.google.protobuf.ByteString
+        getTeamNameBytes();
   }
   /**
+   * <pre>
+   * CmdId: 5430
+   * </pre>
+   *
    * Protobuf type {@code ChangeTeamNameRsp}
    */
   public static final class ChangeTeamNameRsp extends
@@ -97,11 +101,33 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.ChangeTeamNameRspOuterClass.ChangeTeamNameRsp.class, emu.grasscutter.net.proto.ChangeTeamNameRspOuterClass.ChangeTeamNameRsp.Builder.class);
     }
 
-    public static final int TEAM_NAME_FIELD_NUMBER = 13;
+    public static final int RETCODE_FIELD_NUMBER = 7;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 7;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int TEAM_ID_FIELD_NUMBER = 13;
+    private int teamId_ = 0;
+    /**
+     * <code>int32 team_id = 13;</code>
+     * @return The teamId.
+     */
+    @java.lang.Override
+    public int getTeamId() {
+      return teamId_;
+    }
+
+    public static final int TEAM_NAME_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private volatile java.lang.Object teamName_ = "";
     /**
-     * <code>string team_name = 13;</code>
+     * <code>string team_name = 15;</code>
      * @return The teamName.
      */
     @java.lang.Override
@@ -118,7 +144,7 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string team_name = 13;</code>
+     * <code>string team_name = 15;</code>
      * @return The bytes for teamName.
      */
     @java.lang.Override
@@ -136,28 +162,6 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int TEAM_ID_FIELD_NUMBER = 8;
-    private int teamId_ = 0;
-    /**
-     * <code>int32 team_id = 8;</code>
-     * @return The teamId.
-     */
-    @java.lang.Override
-    public int getTeamId() {
-      return teamId_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 11;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -172,29 +176,29 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (teamId_ != 0) {
-        output.writeInt32(8, teamId_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
+        output.writeInt32(7, retcode_);
+      }
+      if (teamId_ != 0) {
+        output.writeInt32(13, teamId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(teamName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 13, teamName_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 15, teamName_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (teamId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, teamId_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
+          .computeInt32Size(7, retcode_);
+      }
+      if (teamId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(13, teamId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(teamName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(13, teamName_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(15, teamName_);
       }
       return size;
     }
@@ -220,12 +224,12 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.ChangeTeamNameRspOuterClass.ChangeTeamNameRsp other = (emu.grasscutter.net.proto.ChangeTeamNameRspOuterClass.ChangeTeamNameRsp) obj;
 
-      if (!getTeamName()
-          .equals(other.getTeamName())) return false;
-      if (getTeamId()
-          != other.getTeamId()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getTeamId()
+          != other.getTeamId()) return false;
+      if (!getTeamName()
+          .equals(other.getTeamName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -237,12 +241,12 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TEAM_NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getTeamName().hashCode();
-      hash = (37 * hash) + TEAM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTeamId();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + TEAM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTeamId();
+      hash = (37 * hash) + TEAM_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getTeamName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,6 +345,10 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5430
+     * </pre>
+     *
      * Protobuf type {@code ChangeTeamNameRsp}
      */
     public static final class Builder extends
@@ -374,9 +382,9 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        teamName_ = "";
-        teamId_ = 0;
         retcode_ = 0;
+        teamId_ = 0;
+        teamName_ = "";
         return this;
       }
 
@@ -411,13 +419,13 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.ChangeTeamNameRspOuterClass.ChangeTeamNameRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.teamName_ = teamName_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.teamId_ = teamId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
+          result.teamName_ = teamName_;
         }
       }
 
@@ -433,16 +441,16 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChangeTeamNameRspOuterClass.ChangeTeamNameRsp other) {
         if (other == emu.grasscutter.net.proto.ChangeTeamNameRspOuterClass.ChangeTeamNameRsp.getDefaultInstance()) return this;
-        if (!other.getTeamName().isEmpty()) {
-          teamName_ = other.teamName_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         if (other.getTeamId() != 0) {
           setTeamId(other.getTeamId());
         }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (!other.getTeamName().isEmpty()) {
+          teamName_ = other.teamName_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,21 +476,21 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 56: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 56
+              case 104: {
                 teamId_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 88: {
-                retcode_ = input.readInt32();
+              } // case 104
+              case 122: {
+                teamName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 106: {
-                teamName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 106
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,9 +508,73 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 7;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 7;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int teamId_ ;
+      /**
+       * <code>int32 team_id = 13;</code>
+       * @return The teamId.
+       */
+      @java.lang.Override
+      public int getTeamId() {
+        return teamId_;
+      }
+      /**
+       * <code>int32 team_id = 13;</code>
+       * @param value The teamId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTeamId(int value) {
+
+        teamId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 team_id = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTeamId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        teamId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object teamName_ = "";
       /**
-       * <code>string team_name = 13;</code>
+       * <code>string team_name = 15;</code>
        * @return The teamName.
        */
       public java.lang.String getTeamName() {
@@ -518,7 +590,7 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string team_name = 13;</code>
+       * <code>string team_name = 15;</code>
        * @return The bytes for teamName.
        */
       public com.google.protobuf.ByteString
@@ -535,7 +607,7 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string team_name = 13;</code>
+       * <code>string team_name = 15;</code>
        * @param value The teamName to set.
        * @return This builder for chaining.
        */
@@ -543,22 +615,22 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         teamName_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string team_name = 13;</code>
+       * <code>string team_name = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearTeamName() {
         teamName_ = getDefaultInstance().getTeamName();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
       /**
-       * <code>string team_name = 13;</code>
+       * <code>string team_name = 15;</code>
        * @param value The bytes for teamName to set.
        * @return This builder for chaining.
        */
@@ -567,71 +639,7 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         teamName_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private int teamId_ ;
-      /**
-       * <code>int32 team_id = 8;</code>
-       * @return The teamId.
-       */
-      @java.lang.Override
-      public int getTeamId() {
-        return teamId_;
-      }
-      /**
-       * <code>int32 team_id = 8;</code>
-       * @param value The teamId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTeamId(int value) {
-
-        teamId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 team_id = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTeamId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        teamId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
         bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -702,8 +710,8 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027ChangeTeamNameRsp.proto\"H\n\021ChangeTeamN" +
-      "ameRsp\022\021\n\tteam_name\030\r \001(\t\022\017\n\007team_id\030\010 \001" +
-      "(\005\022\017\n\007retcode\030\013 \001(\005B\033\n\031emu.grasscutter.n" +
+      "ameRsp\022\017\n\007retcode\030\007 \001(\005\022\017\n\007team_id\030\r \001(\005" +
+      "\022\021\n\tteam_name\030\017 \001(\tB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -715,7 +723,7 @@ public final class ChangeTeamNameRspOuterClass extends com.google.protobuf.Gener
     internal_static_ChangeTeamNameRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChangeTeamNameRsp_descriptor,
-        new java.lang.String[] { "TeamName", "TeamId", "Retcode", });
+        new java.lang.String[] { "Retcode", "TeamId", "TeamName", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

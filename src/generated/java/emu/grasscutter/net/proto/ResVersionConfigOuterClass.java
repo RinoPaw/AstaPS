@@ -31,16 +31,40 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string next_script_version = 7;</code>
-     * @return The nextScriptVersion.
+     * <code>uint32 version = 1;</code>
+     * @return The version.
      */
-    java.lang.String getNextScriptVersion();
+    int getVersion();
+
     /**
-     * <code>string next_script_version = 7;</code>
-     * @return The bytes for nextScriptVersion.
+     * <code>bool relogin = 2;</code>
+     * @return The relogin.
+     */
+    boolean getRelogin();
+
+    /**
+     * <code>string md5 = 3;</code>
+     * @return The md5.
+     */
+    java.lang.String getMd5();
+    /**
+     * <code>string md5 = 3;</code>
+     * @return The bytes for md5.
      */
     com.google.protobuf.ByteString
-        getNextScriptVersionBytes();
+        getMd5Bytes();
+
+    /**
+     * <code>string release_total_size = 4;</code>
+     * @return The releaseTotalSize.
+     */
+    java.lang.String getReleaseTotalSize();
+    /**
+     * <code>string release_total_size = 4;</code>
+     * @return The bytes for releaseTotalSize.
+     */
+    com.google.protobuf.ByteString
+        getReleaseTotalSizeBytes();
 
     /**
      * <code>string version_suffix = 5;</code>
@@ -67,40 +91,16 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
         getBranchBytes();
 
     /**
-     * <code>string release_total_size = 4;</code>
-     * @return The releaseTotalSize.
+     * <code>string next_script_version = 7;</code>
+     * @return The nextScriptVersion.
      */
-    java.lang.String getReleaseTotalSize();
+    java.lang.String getNextScriptVersion();
     /**
-     * <code>string release_total_size = 4;</code>
-     * @return The bytes for releaseTotalSize.
+     * <code>string next_script_version = 7;</code>
+     * @return The bytes for nextScriptVersion.
      */
     com.google.protobuf.ByteString
-        getReleaseTotalSizeBytes();
-
-    /**
-     * <code>string md5 = 3;</code>
-     * @return The md5.
-     */
-    java.lang.String getMd5();
-    /**
-     * <code>string md5 = 3;</code>
-     * @return The bytes for md5.
-     */
-    com.google.protobuf.ByteString
-        getMd5Bytes();
-
-    /**
-     * <code>bool relogin = 2;</code>
-     * @return The relogin.
-     */
-    boolean getRelogin();
-
-    /**
-     * <code>uint32 version = 1;</code>
-     * @return The version.
-     */
-    int getVersion();
+        getNextScriptVersionBytes();
   }
   /**
    * Protobuf type {@code ResVersionConfig}
@@ -124,11 +124,11 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private ResVersionConfig() {
-      nextScriptVersion_ = "";
+      md5_ = "";
+      releaseTotalSize_ = "";
       versionSuffix_ = "";
       branch_ = "";
-      releaseTotalSize_ = "";
-      md5_ = "";
+      nextScriptVersion_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -149,39 +149,100 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.class, emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.Builder.class);
     }
 
-    public static final int NEXT_SCRIPT_VERSION_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object nextScriptVersion_ = "";
+    public static final int VERSION_FIELD_NUMBER = 1;
+    private int version_ = 0;
     /**
-     * <code>string next_script_version = 7;</code>
-     * @return The nextScriptVersion.
+     * <code>uint32 version = 1;</code>
+     * @return The version.
      */
     @java.lang.Override
-    public java.lang.String getNextScriptVersion() {
-      java.lang.Object ref = nextScriptVersion_;
+    public int getVersion() {
+      return version_;
+    }
+
+    public static final int RELOGIN_FIELD_NUMBER = 2;
+    private boolean relogin_ = false;
+    /**
+     * <code>bool relogin = 2;</code>
+     * @return The relogin.
+     */
+    @java.lang.Override
+    public boolean getRelogin() {
+      return relogin_;
+    }
+
+    public static final int MD5_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object md5_ = "";
+    /**
+     * <code>string md5 = 3;</code>
+     * @return The md5.
+     */
+    @java.lang.Override
+    public java.lang.String getMd5() {
+      java.lang.Object ref = md5_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        nextScriptVersion_ = s;
+        md5_ = s;
         return s;
       }
     }
     /**
-     * <code>string next_script_version = 7;</code>
-     * @return The bytes for nextScriptVersion.
+     * <code>string md5 = 3;</code>
+     * @return The bytes for md5.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getNextScriptVersionBytes() {
-      java.lang.Object ref = nextScriptVersion_;
+        getMd5Bytes() {
+      java.lang.Object ref = md5_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        nextScriptVersion_ = b;
+        md5_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int RELEASE_TOTAL_SIZE_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object releaseTotalSize_ = "";
+    /**
+     * <code>string release_total_size = 4;</code>
+     * @return The releaseTotalSize.
+     */
+    @java.lang.Override
+    public java.lang.String getReleaseTotalSize() {
+      java.lang.Object ref = releaseTotalSize_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        releaseTotalSize_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string release_total_size = 4;</code>
+     * @return The bytes for releaseTotalSize.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getReleaseTotalSizeBytes() {
+      java.lang.Object ref = releaseTotalSize_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        releaseTotalSize_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -266,104 +327,43 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
       }
     }
 
-    public static final int RELEASE_TOTAL_SIZE_FIELD_NUMBER = 4;
+    public static final int NEXT_SCRIPT_VERSION_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
-    private volatile java.lang.Object releaseTotalSize_ = "";
+    private volatile java.lang.Object nextScriptVersion_ = "";
     /**
-     * <code>string release_total_size = 4;</code>
-     * @return The releaseTotalSize.
+     * <code>string next_script_version = 7;</code>
+     * @return The nextScriptVersion.
      */
     @java.lang.Override
-    public java.lang.String getReleaseTotalSize() {
-      java.lang.Object ref = releaseTotalSize_;
+    public java.lang.String getNextScriptVersion() {
+      java.lang.Object ref = nextScriptVersion_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        releaseTotalSize_ = s;
+        nextScriptVersion_ = s;
         return s;
       }
     }
     /**
-     * <code>string release_total_size = 4;</code>
-     * @return The bytes for releaseTotalSize.
+     * <code>string next_script_version = 7;</code>
+     * @return The bytes for nextScriptVersion.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getReleaseTotalSizeBytes() {
-      java.lang.Object ref = releaseTotalSize_;
+        getNextScriptVersionBytes() {
+      java.lang.Object ref = nextScriptVersion_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        releaseTotalSize_ = b;
+        nextScriptVersion_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
-    }
-
-    public static final int MD5_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object md5_ = "";
-    /**
-     * <code>string md5 = 3;</code>
-     * @return The md5.
-     */
-    @java.lang.Override
-    public java.lang.String getMd5() {
-      java.lang.Object ref = md5_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        md5_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string md5 = 3;</code>
-     * @return The bytes for md5.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getMd5Bytes() {
-      java.lang.Object ref = md5_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        md5_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int RELOGIN_FIELD_NUMBER = 2;
-    private boolean relogin_ = false;
-    /**
-     * <code>bool relogin = 2;</code>
-     * @return The relogin.
-     */
-    @java.lang.Override
-    public boolean getRelogin() {
-      return relogin_;
-    }
-
-    public static final int VERSION_FIELD_NUMBER = 1;
-    private int version_ = 0;
-    /**
-     * <code>uint32 version = 1;</code>
-     * @return The version.
-     */
-    @java.lang.Override
-    public int getVersion() {
-      return version_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -452,20 +452,20 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig other = (emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig) obj;
 
-      if (!getNextScriptVersion()
-          .equals(other.getNextScriptVersion())) return false;
+      if (getVersion()
+          != other.getVersion()) return false;
+      if (getRelogin()
+          != other.getRelogin()) return false;
+      if (!getMd5()
+          .equals(other.getMd5())) return false;
+      if (!getReleaseTotalSize()
+          .equals(other.getReleaseTotalSize())) return false;
       if (!getVersionSuffix()
           .equals(other.getVersionSuffix())) return false;
       if (!getBranch()
           .equals(other.getBranch())) return false;
-      if (!getReleaseTotalSize()
-          .equals(other.getReleaseTotalSize())) return false;
-      if (!getMd5()
-          .equals(other.getMd5())) return false;
-      if (getRelogin()
-          != other.getRelogin()) return false;
-      if (getVersion()
-          != other.getVersion()) return false;
+      if (!getNextScriptVersion()
+          .equals(other.getNextScriptVersion())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -477,21 +477,21 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NEXT_SCRIPT_VERSION_FIELD_NUMBER;
-      hash = (53 * hash) + getNextScriptVersion().hashCode();
+      hash = (37 * hash) + VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getVersion();
+      hash = (37 * hash) + RELOGIN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getRelogin());
+      hash = (37 * hash) + MD5_FIELD_NUMBER;
+      hash = (53 * hash) + getMd5().hashCode();
+      hash = (37 * hash) + RELEASE_TOTAL_SIZE_FIELD_NUMBER;
+      hash = (53 * hash) + getReleaseTotalSize().hashCode();
       hash = (37 * hash) + VERSION_SUFFIX_FIELD_NUMBER;
       hash = (53 * hash) + getVersionSuffix().hashCode();
       hash = (37 * hash) + BRANCH_FIELD_NUMBER;
       hash = (53 * hash) + getBranch().hashCode();
-      hash = (37 * hash) + RELEASE_TOTAL_SIZE_FIELD_NUMBER;
-      hash = (53 * hash) + getReleaseTotalSize().hashCode();
-      hash = (37 * hash) + MD5_FIELD_NUMBER;
-      hash = (53 * hash) + getMd5().hashCode();
-      hash = (37 * hash) + RELOGIN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getRelogin());
-      hash = (37 * hash) + VERSION_FIELD_NUMBER;
-      hash = (53 * hash) + getVersion();
+      hash = (37 * hash) + NEXT_SCRIPT_VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getNextScriptVersion().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -623,13 +623,13 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nextScriptVersion_ = "";
+        version_ = 0;
+        relogin_ = false;
+        md5_ = "";
+        releaseTotalSize_ = "";
         versionSuffix_ = "";
         branch_ = "";
-        releaseTotalSize_ = "";
-        md5_ = "";
-        relogin_ = false;
-        version_ = 0;
+        nextScriptVersion_ = "";
         return this;
       }
 
@@ -664,25 +664,25 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nextScriptVersion_ = nextScriptVersion_;
+          result.version_ = version_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.versionSuffix_ = versionSuffix_;
+          result.relogin_ = relogin_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.branch_ = branch_;
+          result.md5_ = md5_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.releaseTotalSize_ = releaseTotalSize_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.md5_ = md5_;
+          result.versionSuffix_ = versionSuffix_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.relogin_ = relogin_;
+          result.branch_ = branch_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.version_ = version_;
+          result.nextScriptVersion_ = nextScriptVersion_;
         }
       }
 
@@ -698,18 +698,14 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig other) {
         if (other == emu.grasscutter.net.proto.ResVersionConfigOuterClass.ResVersionConfig.getDefaultInstance()) return this;
-        if (!other.getNextScriptVersion().isEmpty()) {
-          nextScriptVersion_ = other.nextScriptVersion_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getVersion() != 0) {
+          setVersion(other.getVersion());
         }
-        if (!other.getVersionSuffix().isEmpty()) {
-          versionSuffix_ = other.versionSuffix_;
-          bitField0_ |= 0x00000002;
-          onChanged();
+        if (other.getRelogin() != false) {
+          setRelogin(other.getRelogin());
         }
-        if (!other.getBranch().isEmpty()) {
-          branch_ = other.branch_;
+        if (!other.getMd5().isEmpty()) {
+          md5_ = other.md5_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
@@ -718,16 +714,20 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
           bitField0_ |= 0x00000008;
           onChanged();
         }
-        if (!other.getMd5().isEmpty()) {
-          md5_ = other.md5_;
+        if (!other.getVersionSuffix().isEmpty()) {
+          versionSuffix_ = other.versionSuffix_;
           bitField0_ |= 0x00000010;
           onChanged();
         }
-        if (other.getRelogin() != false) {
-          setRelogin(other.getRelogin());
+        if (!other.getBranch().isEmpty()) {
+          branch_ = other.branch_;
+          bitField0_ |= 0x00000020;
+          onChanged();
         }
-        if (other.getVersion() != 0) {
-          setVersion(other.getVersion());
+        if (!other.getNextScriptVersion().isEmpty()) {
+          nextScriptVersion_ = other.nextScriptVersion_;
+          bitField0_ |= 0x00000040;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -755,17 +755,17 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 version_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 relogin_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 md5_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
@@ -775,17 +775,17 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
               } // case 34
               case 42: {
                 versionSuffix_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 50: {
                 branch_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 50
               case 58: {
                 nextScriptVersion_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 58
               default: {
@@ -805,217 +805,137 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private java.lang.Object nextScriptVersion_ = "";
+      private int version_ ;
       /**
-       * <code>string next_script_version = 7;</code>
-       * @return The nextScriptVersion.
+       * <code>uint32 version = 1;</code>
+       * @return The version.
        */
-      public java.lang.String getNextScriptVersion() {
-        java.lang.Object ref = nextScriptVersion_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          nextScriptVersion_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getVersion() {
+        return version_;
       }
       /**
-       * <code>string next_script_version = 7;</code>
-       * @return The bytes for nextScriptVersion.
-       */
-      public com.google.protobuf.ByteString
-          getNextScriptVersionBytes() {
-        java.lang.Object ref = nextScriptVersion_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          nextScriptVersion_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string next_script_version = 7;</code>
-       * @param value The nextScriptVersion to set.
+       * <code>uint32 version = 1;</code>
+       * @param value The version to set.
        * @return This builder for chaining.
        */
-      public Builder setNextScriptVersion(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        nextScriptVersion_ = value;
+      public Builder setVersion(int value) {
+
+        version_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string next_script_version = 7;</code>
+       * <code>uint32 version = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNextScriptVersion() {
-        nextScriptVersion_ = getDefaultInstance().getNextScriptVersion();
+      public Builder clearVersion() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string next_script_version = 7;</code>
-       * @param value The bytes for nextScriptVersion to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNextScriptVersionBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        nextScriptVersion_ = value;
-        bitField0_ |= 0x00000001;
+        version_ = 0;
         onChanged();
         return this;
       }
 
-      private java.lang.Object versionSuffix_ = "";
+      private boolean relogin_ ;
       /**
-       * <code>string version_suffix = 5;</code>
-       * @return The versionSuffix.
+       * <code>bool relogin = 2;</code>
+       * @return The relogin.
        */
-      public java.lang.String getVersionSuffix() {
-        java.lang.Object ref = versionSuffix_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          versionSuffix_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public boolean getRelogin() {
+        return relogin_;
       }
       /**
-       * <code>string version_suffix = 5;</code>
-       * @return The bytes for versionSuffix.
-       */
-      public com.google.protobuf.ByteString
-          getVersionSuffixBytes() {
-        java.lang.Object ref = versionSuffix_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          versionSuffix_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string version_suffix = 5;</code>
-       * @param value The versionSuffix to set.
+       * <code>bool relogin = 2;</code>
+       * @param value The relogin to set.
        * @return This builder for chaining.
        */
-      public Builder setVersionSuffix(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        versionSuffix_ = value;
+      public Builder setRelogin(boolean value) {
+
+        relogin_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string version_suffix = 5;</code>
+       * <code>bool relogin = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearVersionSuffix() {
-        versionSuffix_ = getDefaultInstance().getVersionSuffix();
+      public Builder clearRelogin() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string version_suffix = 5;</code>
-       * @param value The bytes for versionSuffix to set.
-       * @return This builder for chaining.
-       */
-      public Builder setVersionSuffixBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        versionSuffix_ = value;
-        bitField0_ |= 0x00000002;
+        relogin_ = false;
         onChanged();
         return this;
       }
 
-      private java.lang.Object branch_ = "";
+      private java.lang.Object md5_ = "";
       /**
-       * <code>string branch = 6;</code>
-       * @return The branch.
+       * <code>string md5 = 3;</code>
+       * @return The md5.
        */
-      public java.lang.String getBranch() {
-        java.lang.Object ref = branch_;
+      public java.lang.String getMd5() {
+        java.lang.Object ref = md5_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          branch_ = s;
+          md5_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string branch = 6;</code>
-       * @return The bytes for branch.
+       * <code>string md5 = 3;</code>
+       * @return The bytes for md5.
        */
       public com.google.protobuf.ByteString
-          getBranchBytes() {
-        java.lang.Object ref = branch_;
+          getMd5Bytes() {
+        java.lang.Object ref = md5_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          branch_ = b;
+          md5_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string branch = 6;</code>
-       * @param value The branch to set.
+       * <code>string md5 = 3;</code>
+       * @param value The md5 to set.
        * @return This builder for chaining.
        */
-      public Builder setBranch(
+      public Builder setMd5(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        branch_ = value;
+        md5_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string branch = 6;</code>
+       * <code>string md5 = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBranch() {
-        branch_ = getDefaultInstance().getBranch();
+      public Builder clearMd5() {
+        md5_ = getDefaultInstance().getMd5();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
       /**
-       * <code>string branch = 6;</code>
-       * @param value The bytes for branch to set.
+       * <code>string md5 = 3;</code>
+       * @param value The bytes for md5 to set.
        * @return This builder for chaining.
        */
-      public Builder setBranchBytes(
+      public Builder setMd5Bytes(
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        branch_ = value;
+        md5_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -1093,138 +1013,218 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private java.lang.Object md5_ = "";
+      private java.lang.Object versionSuffix_ = "";
       /**
-       * <code>string md5 = 3;</code>
-       * @return The md5.
+       * <code>string version_suffix = 5;</code>
+       * @return The versionSuffix.
        */
-      public java.lang.String getMd5() {
-        java.lang.Object ref = md5_;
+      public java.lang.String getVersionSuffix() {
+        java.lang.Object ref = versionSuffix_;
         if (!(ref instanceof java.lang.String)) {
           com.google.protobuf.ByteString bs =
               (com.google.protobuf.ByteString) ref;
           java.lang.String s = bs.toStringUtf8();
-          md5_ = s;
+          versionSuffix_ = s;
           return s;
         } else {
           return (java.lang.String) ref;
         }
       }
       /**
-       * <code>string md5 = 3;</code>
-       * @return The bytes for md5.
+       * <code>string version_suffix = 5;</code>
+       * @return The bytes for versionSuffix.
        */
       public com.google.protobuf.ByteString
-          getMd5Bytes() {
-        java.lang.Object ref = md5_;
+          getVersionSuffixBytes() {
+        java.lang.Object ref = versionSuffix_;
         if (ref instanceof String) {
           com.google.protobuf.ByteString b = 
               com.google.protobuf.ByteString.copyFromUtf8(
                   (java.lang.String) ref);
-          md5_ = b;
+          versionSuffix_ = b;
           return b;
         } else {
           return (com.google.protobuf.ByteString) ref;
         }
       }
       /**
-       * <code>string md5 = 3;</code>
-       * @param value The md5 to set.
+       * <code>string version_suffix = 5;</code>
+       * @param value The versionSuffix to set.
        * @return This builder for chaining.
        */
-      public Builder setMd5(
+      public Builder setVersionSuffix(
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
-        md5_ = value;
+        versionSuffix_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>string md5 = 3;</code>
+       * <code>string version_suffix = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMd5() {
-        md5_ = getDefaultInstance().getMd5();
+      public Builder clearVersionSuffix() {
+        versionSuffix_ = getDefaultInstance().getVersionSuffix();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
       }
       /**
-       * <code>string md5 = 3;</code>
-       * @param value The bytes for md5 to set.
+       * <code>string version_suffix = 5;</code>
+       * @param value The bytes for versionSuffix to set.
        * @return This builder for chaining.
        */
-      public Builder setMd5Bytes(
+      public Builder setVersionSuffixBytes(
           com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
-        md5_ = value;
+        versionSuffix_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
 
-      private boolean relogin_ ;
+      private java.lang.Object branch_ = "";
       /**
-       * <code>bool relogin = 2;</code>
-       * @return The relogin.
+       * <code>string branch = 6;</code>
+       * @return The branch.
        */
-      @java.lang.Override
-      public boolean getRelogin() {
-        return relogin_;
+      public java.lang.String getBranch() {
+        java.lang.Object ref = branch_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          branch_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>bool relogin = 2;</code>
-       * @param value The relogin to set.
+       * <code>string branch = 6;</code>
+       * @return The bytes for branch.
+       */
+      public com.google.protobuf.ByteString
+          getBranchBytes() {
+        java.lang.Object ref = branch_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          branch_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string branch = 6;</code>
+       * @param value The branch to set.
        * @return This builder for chaining.
        */
-      public Builder setRelogin(boolean value) {
-
-        relogin_ = value;
+      public Builder setBranch(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        branch_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>bool relogin = 2;</code>
+       * <code>string branch = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRelogin() {
+      public Builder clearBranch() {
+        branch_ = getDefaultInstance().getBranch();
         bitField0_ = (bitField0_ & ~0x00000020);
-        relogin_ = false;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string branch = 6;</code>
+       * @param value The bytes for branch to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBranchBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        branch_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
 
-      private int version_ ;
+      private java.lang.Object nextScriptVersion_ = "";
       /**
-       * <code>uint32 version = 1;</code>
-       * @return The version.
+       * <code>string next_script_version = 7;</code>
+       * @return The nextScriptVersion.
        */
-      @java.lang.Override
-      public int getVersion() {
-        return version_;
+      public java.lang.String getNextScriptVersion() {
+        java.lang.Object ref = nextScriptVersion_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          nextScriptVersion_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>uint32 version = 1;</code>
-       * @param value The version to set.
+       * <code>string next_script_version = 7;</code>
+       * @return The bytes for nextScriptVersion.
+       */
+      public com.google.protobuf.ByteString
+          getNextScriptVersionBytes() {
+        java.lang.Object ref = nextScriptVersion_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          nextScriptVersion_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string next_script_version = 7;</code>
+       * @param value The nextScriptVersion to set.
        * @return This builder for chaining.
        */
-      public Builder setVersion(int value) {
-
-        version_ = value;
+      public Builder setNextScriptVersion(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        nextScriptVersion_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 version = 1;</code>
+       * <code>string next_script_version = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearVersion() {
+      public Builder clearNextScriptVersion() {
+        nextScriptVersion_ = getDefaultInstance().getNextScriptVersion();
         bitField0_ = (bitField0_ & ~0x00000040);
-        version_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string next_script_version = 7;</code>
+       * @param value The bytes for nextScriptVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNextScriptVersionBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        nextScriptVersion_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1295,10 +1295,10 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026ResVersionConfig.proto\"\242\001\n\020ResVersionC" +
-      "onfig\022\033\n\023next_script_version\030\007 \001(\t\022\026\n\016ve" +
-      "rsion_suffix\030\005 \001(\t\022\016\n\006branch\030\006 \001(\t\022\032\n\022re" +
-      "lease_total_size\030\004 \001(\t\022\013\n\003md5\030\003 \001(\t\022\017\n\007r" +
-      "elogin\030\002 \001(\010\022\017\n\007version\030\001 \001(\rB\033\n\031emu.gra" +
+      "onfig\022\017\n\007version\030\001 \001(\r\022\017\n\007relogin\030\002 \001(\010\022" +
+      "\013\n\003md5\030\003 \001(\t\022\032\n\022release_total_size\030\004 \001(\t" +
+      "\022\026\n\016version_suffix\030\005 \001(\t\022\016\n\006branch\030\006 \001(\t" +
+      "\022\033\n\023next_script_version\030\007 \001(\tB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1310,7 +1310,7 @@ public final class ResVersionConfigOuterClass extends com.google.protobuf.Genera
     internal_static_ResVersionConfig_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ResVersionConfig_descriptor,
-        new java.lang.String[] { "NextScriptVersion", "VersionSuffix", "Branch", "ReleaseTotalSize", "Md5", "Relogin", "Version", });
+        new java.lang.String[] { "Version", "Relogin", "Md5", "ReleaseTotalSize", "VersionSuffix", "Branch", "NextScriptVersion", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

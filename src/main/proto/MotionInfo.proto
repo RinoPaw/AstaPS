@@ -6,16 +6,16 @@ import "MotionState.proto";
 import "Vector.proto";
 
 message MotionInfo {
-  repeated Vector params = 5;
+  Vector pos = 1;
   Vector rot = 2;
   Vector speed = 3;
-  Vector pos = 1;
-  Vector ref_pos = 6;
-  repeated int32 IEKGKKEMLMI = 100;
-  uint32 HMHCGLCNBMK = 10;
-  uint32 scene_time = 8;
-  uint32 ref_id = 7;
   MotionState state = 4;
+  repeated Vector params = 5;
+  Vector ref_pos = 6;
+  uint32 ref_id = 7;
+  uint32 scene_time = 8;
   uint64 interval_velocity = 9;
-  uint32 CLALDLOODKP = 11;
+  uint32 curve_id = 10;
+  uint32 layer = 11;
+  repeated int32 DJGMCIGJIAP = 100;
 }

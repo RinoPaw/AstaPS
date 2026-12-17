@@ -2,23 +2,13 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 9255
 message MusicGameSettleReq {
-  uint32 correct_hit = 7;
-  repeated uint32 OEAHADEGEOA = 327;
-  uint64 ugc_guid = 1;
-  bool BPNLLFDJJOL = 1200;
-  uint32 score = 8;
-  uint32 MECALGKAKJK = 14;
-  uint32 max_combo = 2;
-  repeated uint32 KPPICEDHMPN = 5;
-  float speed = 1628;
-  uint32 KDAOEDCLEFG = 1749;
-  bool is_save_score = 6;
-  bool MAMHOPGFOKD = 1198;
-  uint32 NMPPJPOJFDC = 4;
-  uint32 music_basic_id = 11;
-  uint32 combo = 9;
-  uint32 NGALDEAEBHG = 15;
-  uint32 FCFNKIDLDHJ = 938;
-  uint32 GDOMKIHOKCC = 747;
+  uint32 key_audio_volume = 1;
+  repeated uint32 buried_point_note_list = 2;
+  repeated uint32 judgment_count_list = 4;
+  bool has_set_drop_speed = 6;
+  bool has_set_beatmap_delay = 11;
+  uint32 beatmap_delay = 12;
+  float speed = 15;
 }

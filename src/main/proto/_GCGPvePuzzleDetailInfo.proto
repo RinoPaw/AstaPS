@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _GCGPvePuzzleDetailInfo {
-  repeated uint32 LIPNPNHELML = 20000;
-  bool is_gcg_pve_mode_open = 9;
+  bool is_gcg_pve_mode_open = 5;
+  repeated uint32 NDKELOALFIF = 9;
 }

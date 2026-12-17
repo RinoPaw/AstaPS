@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24823
+message _BeyondBuyPaidDlcReq {
+  uint32 BJAKJDDMJLM = 1;
+  uint32 MNPJGHKNJNM = 10;
+  uint64 dungeon_guid = 15;
+}

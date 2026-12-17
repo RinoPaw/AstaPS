@@ -31,7 +31,7 @@ public final class ActionPointsNoCostInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 action_type = 1;</code>
+     * <code>uint32 action_type = 14;</code>
      * @return The actionType.
      */
     int getActionType();
@@ -78,10 +78,10 @@ public final class ActionPointsNoCostInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.class, emu.grasscutter.net.proto.ActionPointsNoCostInfo._ActionPointsNoCostInfo.Builder.class);
     }
 
-    public static final int ACTION_TYPE_FIELD_NUMBER = 1;
+    public static final int ACTION_TYPE_FIELD_NUMBER = 14;
     private int actionType_ = 0;
     /**
-     * <code>uint32 action_type = 1;</code>
+     * <code>uint32 action_type = 14;</code>
      * @return The actionType.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class ActionPointsNoCostInfo extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (actionType_ != 0) {
-        output.writeUInt32(1, actionType_);
+        output.writeUInt32(14, actionType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class ActionPointsNoCostInfo extends com.google.protobuf.GeneratedF
       int size = 0;
       if (actionType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, actionType_);
+          .computeUInt32Size(14, actionType_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class ActionPointsNoCostInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 112: {
                 actionType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class ActionPointsNoCostInfo extends com.google.protobuf.GeneratedF
 
       private int actionType_ ;
       /**
-       * <code>uint32 action_type = 1;</code>
+       * <code>uint32 action_type = 14;</code>
        * @return The actionType.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class ActionPointsNoCostInfo extends com.google.protobuf.GeneratedF
         return actionType_;
       }
       /**
-       * <code>uint32 action_type = 1;</code>
+       * <code>uint32 action_type = 14;</code>
        * @param value The actionType to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class ActionPointsNoCostInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 action_type = 1;</code>
+       * <code>uint32 action_type = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearActionType() {
@@ -482,7 +482,7 @@ public final class ActionPointsNoCostInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_ActionPointsNoCostInfo.proto\".\n\027_Acti" +
-      "onPointsNoCostInfo\022\023\n\013action_type\030\001 \001(\rB" +
+      "onPointsNoCostInfo\022\023\n\013action_type\030\016 \001(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

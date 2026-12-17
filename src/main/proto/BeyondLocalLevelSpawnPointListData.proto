@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalBornPointConfigData.proto";
+
+message BeyondLocalLevelSpawnPointListData {
+  bool JFBOAOOPJIK = 1;
+  repeated BeyondLocalBornPointConfigData spawn_points = 2;
+}

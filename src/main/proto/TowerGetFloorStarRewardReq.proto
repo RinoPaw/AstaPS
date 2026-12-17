@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28488
 message TowerGetFloorStarRewardReq {
-  uint32 floor_id = 5;
+  uint32 floor_id = 3;
 }

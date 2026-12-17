@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiTextContentConfig.proto";
+
+message _BeyondClientRichtextConfigTemplate {
+  BeyondUiTextContentConfig JMIHCMKFGPI = 1;
+}

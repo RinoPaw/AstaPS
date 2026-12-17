@@ -61,26 +61,26 @@ final class BeyondPlayerServicesTest {
     }
 
     @Test
-    void capturedBeyondPortraitUseRequestPersistsItsOwnSelectionAndSendsNativeReply()
+    void beyondPortraitUseRequestPersistsItsOwnSelectionAndSendsNativeReply()
             throws Exception {
         assertEquals(
-                23195,
+                1687,
                 HandlerSetBeyondProfilePictureReq.class.getAnnotation(Opcodes.class).value());
         // Captured editor Use action: field 3 = 900001.
         new HandlerSetBeyondProfilePictureReq()
-                .handle(session, header, HexFormat.of().parseHex("18a1f736"));
+                .handle(session, header, HexFormat.of().parseHex("10a1f736"));
         assertEquals(900001, player.getBeyondProfilePictureId());
         assertEquals(2, player.getHeadImage());
         assertEquals(1, player.saves);
         assertEquals(2, session.packets.size());
         var reply = session.packets.getFirst();
-        assertEquals(5467, reply.getOpcode());
+        assertEquals(28979, reply.getOpcode());
         assertEquals(321, PacketHead.parseFrom(reply.getHeader()).getClientSequenceId());
         var wire = CodedInputStream.newInstance(reply.getData());
-        assertEquals(88, wire.readTag()); // picture ID at field 11.
+        assertEquals(96, wire.readTag()); // Picture ID at field 12.
         assertEquals(900001, wire.readUInt32());
         assertTrue(wire.isAtEnd());
-        assertEquals(3237, session.packets.getLast().getOpcode());
+        assertEquals(7579, session.packets.getLast().getOpcode());
         var current =
                 _BeyondProfilePictureDataNotify.parseFrom(session.packets.getLast().getData());
         assertEquals(900001, current.getBeyondProfilePicture().getProfilePictureId());
@@ -95,12 +95,12 @@ final class BeyondPlayerServicesTest {
     @Test
     void unknownOrUnbackedPhotoSelectionsFailWithoutSaving() throws Exception {
         var handler = new HandlerSetBeyondProfilePictureReq();
-        handler.handle(session, header, HexFormat.of().parseHex("1801"));
+        handler.handle(session, header, HexFormat.of().parseHex("1001"));
         assertEquals(
                 Retcode.RET_PROFILE_PICTURE_NOT_UNLOCKED_VALUE,
                 SetBeyondProfilePictureRsp.parseFrom(session.packets.getLast().getData())
                         .getRetcode());
-        handler.handle(session, header, HexFormat.of().parseHex("18a1f7362001"));
+        handler.handle(session, header, HexFormat.of().parseHex("10a1f7365801"));
         assertEquals(
                 Retcode.RET_BEYOND_PROFILE_PICTURE_NO_CUSTOM_VALUE,
                 SetBeyondProfilePictureRsp.parseFrom(session.packets.getLast().getData())
@@ -110,12 +110,12 @@ final class BeyondPlayerServicesTest {
     }
 
     @Test
-    void capturedSocialQueryReturnsRealProfileAndOnlyMarksMissingUidsInvalid() throws Exception {
-        // Captured packed UIDs [1099,97,99], param UINT32_MAX-1.
+    void socialQueryReturnsRealProfileAndOnlyMarksMissingUidsInvalid() throws Exception {
+        // Packed UIDs [1099,97,99], param UINT32_MAX-1.
         new HandlerGetBeyondPlayerSocialInfoReq()
-                .handle(session, header, HexFormat.of().parseHex("3a04cb08616348feffffff0f"));
+                .handle(session, header, HexFormat.of().parseHex("5204cb08616358feffffff0f"));
         var packet = session.packets.getFirst();
-        assertEquals(24893, packet.getOpcode());
+        assertEquals(20415, packet.getOpcode());
         assertEquals(321, PacketHead.parseFrom(packet.getHeader()).getClientSequenceId());
         var response = _GetBeyondPlayerSocialInfoRsp.parseFrom(packet.getData());
         assertEquals(-2, response.getParam());
@@ -130,7 +130,7 @@ final class BeyondPlayerServicesTest {
     }
 
     @Test
-    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
+    @Tag("integration") // Requires the external resource pack.
     void validPreviewDrawFailsForMissingDrawConfigurationWithoutMutatingTheAccount()
             throws Exception {
         var request =
@@ -152,9 +152,9 @@ final class BeyondPlayerServicesTest {
     @Test
     void presenceQueryReadsCurrentUidAndReasonFields() throws Exception {
         new HandlerGetBeyondPlayerInfoReq()
-                .handle(session, header, HexFormat.of().parseHex("2a02cb085807"));
+                .handle(session, header, HexFormat.of().parseHex("7a02cb085007"));
         var packet = session.packets.getFirst();
-        assertEquals(22697, packet.getOpcode());
+        assertEquals(5626, packet.getOpcode());
         assertEquals(321, PacketHead.parseFrom(packet.getHeader()).getClientSequenceId());
         var response = _GetBeyondPlayerInfoRsp.parseFrom(packet.getData());
         assertEquals(7, response.getReason());
@@ -162,19 +162,19 @@ final class BeyondPlayerServicesTest {
     }
 
     @Test
-    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
+    @Tag("integration") // Requires the external resource pack.
     void gachaQueriesListLocalPreviewsWhileStaleDrawsFailWithoutCostsOrRewards() throws Exception {
         new HandlerGetBeyondGachaInfoReq().handle(session, header, new byte[0]);
         var infoPacket = session.packets.getFirst();
-        assertEquals(8892, infoPacket.getOpcode());
+        assertEquals(72, infoPacket.getOpcode());
         assertEquals(321, PacketHead.parseFrom(infoPacket.getHeader()).getClientSequenceId());
         var info = _GetBeyondGachaInfoRsp.parseFrom(infoPacket.getData());
         assertEquals(0, info.getRetcode());
-        assertEquals(19, info.getBeyondGachaInfoListCount());
+        assertEquals(21, info.getBeyondGachaInfoListCount());
         new HandlerBeyondDoGachaReq()
-                .handle(session, header, HexFormat.of().parseHex("080a58017001"));
+                .handle(session, header, HexFormat.of().parseHex("080a48015801"));
         var drawPacket = session.packets.getLast();
-        assertEquals(7137, drawPacket.getOpcode());
+        assertEquals(21012, drawPacket.getOpcode());
         var draw = _BeyondDoGachaRsp.parseFrom(drawPacket.getData());
         assertEquals(Retcode.RET_BEYOND_GACHA_SCHEDULE_INVALID_VALUE, draw.getRetcode());
         assertEquals(1, draw.getScheduleId());

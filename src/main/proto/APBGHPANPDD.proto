@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondSkillType.proto";
+
+message APBGHPANPDD {
+  string MLAFKPMOFDM = 1;
+  uint32 HBCHNAAIILL = 2;
+  BeyondSkillType skill_type = 3;
+  bool NDDLJJHJAON = 4;
+  bool PBPCEGACPDM = 5;
+  bool PCHBMMFOBAA = 6;
+  uint32 PLGOGJEPNAN = 7;
+}

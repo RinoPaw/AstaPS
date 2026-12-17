@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLevelObjectiveTrialStatus.proto";
+
+message BeyondOneLevelObjectiveTrialConfig {
+  uint32 JEDKLICKBCC = 1;
+  uint32 progress = 2;
+  BeyondLevelObjectiveTrialStatus status = 3;
+}

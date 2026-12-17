@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondFogColor {
+  BeyondFogColor_BEYOND_FOG_COLOR_DEFAULT = 0;
+  BeyondFogColor_BEYOND_FOG_COLOR_WHITE = 1;
+  BeyondFogColor_BEYOND_FOG_COLOR_GREEN = 2;
+  BeyondFogColor_BEYOND_FOG_COLOR_BLUE = 3;
+  BeyondFogColor_BEYOND_FOG_COLOR_ORANGE = 4;
+  BeyondFogColor_BEYOND_FOG_COLOR_RED = 5;
+}

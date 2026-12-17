@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondGalaxyColor {
+  BeyondGalaxyColor_BEYOND_GALAXY_COLOR_DEFAULT = 0;
+  BeyondGalaxyColor_BEYOND_GALAXY_COLOR_WHITE = 1;
+  BeyondGalaxyColor_BEYOND_GALAXY_COLOR_GREEN = 2;
+  BeyondGalaxyColor_BEYOND_GALAXY_COLOR_BLUE = 3;
+  BeyondGalaxyColor_BEYOND_GALAXY_COLOR_ORANGE = 4;
+  BeyondGalaxyColor_BEYOND_GALAXY_COLOR_RED = 5;
+}

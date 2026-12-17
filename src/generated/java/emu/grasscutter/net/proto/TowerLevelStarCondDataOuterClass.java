@@ -31,28 +31,28 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_fail = 2;</code>
-     * @return The isFail.
+     * <code>uint32 EKCBFEGPFEB = 2;</code>
+     * @return The eKCBFEGPFEB.
      */
-    boolean getIsFail();
+    int getEKCBFEGPFEB();
 
     /**
-     * <code>bool is_pause = 15;</code>
+     * <code>uint32 star_cond_index = 7;</code>
+     * @return The starCondIndex.
+     */
+    int getStarCondIndex();
+
+    /**
+     * <code>bool is_pause = 10;</code>
      * @return The isPause.
      */
     boolean getIsPause();
 
     /**
-     * <code>uint32 cond_value = 20000;</code>
-     * @return The condValue.
+     * <code>bool is_fail = 14;</code>
+     * @return The isFail.
      */
-    int getCondValue();
-
-    /**
-     * <code>uint32 star_cond_index = 20001;</code>
-     * @return The starCondIndex.
-     */
-    int getStarCondIndex();
+    boolean getIsFail();
   }
   /**
    * Protobuf type {@code TowerLevelStarCondData}
@@ -96,21 +96,32 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.class, emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.Builder.class);
     }
 
-    public static final int IS_FAIL_FIELD_NUMBER = 2;
-    private boolean isFail_ = false;
+    public static final int EKCBFEGPFEB_FIELD_NUMBER = 2;
+    private int eKCBFEGPFEB_ = 0;
     /**
-     * <code>bool is_fail = 2;</code>
-     * @return The isFail.
+     * <code>uint32 EKCBFEGPFEB = 2;</code>
+     * @return The eKCBFEGPFEB.
      */
     @java.lang.Override
-    public boolean getIsFail() {
-      return isFail_;
+    public int getEKCBFEGPFEB() {
+      return eKCBFEGPFEB_;
     }
 
-    public static final int IS_PAUSE_FIELD_NUMBER = 15;
+    public static final int STAR_COND_INDEX_FIELD_NUMBER = 7;
+    private int starCondIndex_ = 0;
+    /**
+     * <code>uint32 star_cond_index = 7;</code>
+     * @return The starCondIndex.
+     */
+    @java.lang.Override
+    public int getStarCondIndex() {
+      return starCondIndex_;
+    }
+
+    public static final int IS_PAUSE_FIELD_NUMBER = 10;
     private boolean isPause_ = false;
     /**
-     * <code>bool is_pause = 15;</code>
+     * <code>bool is_pause = 10;</code>
      * @return The isPause.
      */
     @java.lang.Override
@@ -118,26 +129,15 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
       return isPause_;
     }
 
-    public static final int COND_VALUE_FIELD_NUMBER = 20000;
-    private int condValue_ = 0;
+    public static final int IS_FAIL_FIELD_NUMBER = 14;
+    private boolean isFail_ = false;
     /**
-     * <code>uint32 cond_value = 20000;</code>
-     * @return The condValue.
+     * <code>bool is_fail = 14;</code>
+     * @return The isFail.
      */
     @java.lang.Override
-    public int getCondValue() {
-      return condValue_;
-    }
-
-    public static final int STAR_COND_INDEX_FIELD_NUMBER = 20001;
-    private int starCondIndex_ = 0;
-    /**
-     * <code>uint32 star_cond_index = 20001;</code>
-     * @return The starCondIndex.
-     */
-    @java.lang.Override
-    public int getStarCondIndex() {
-      return starCondIndex_;
+    public boolean getIsFail() {
+      return isFail_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +154,37 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isFail_ != false) {
-        output.writeBool(2, isFail_);
-      }
-      if (isPause_ != false) {
-        output.writeBool(15, isPause_);
-      }
-      if (condValue_ != 0) {
-        output.writeUInt32(20000, condValue_);
+      if (eKCBFEGPFEB_ != 0) {
+        output.writeUInt32(2, eKCBFEGPFEB_);
       }
       if (starCondIndex_ != 0) {
-        output.writeUInt32(20001, starCondIndex_);
+        output.writeUInt32(7, starCondIndex_);
+      }
+      if (isPause_ != false) {
+        output.writeBool(10, isPause_);
+      }
+      if (isFail_ != false) {
+        output.writeBool(14, isFail_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isFail_ != false) {
+      if (eKCBFEGPFEB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isFail_);
-      }
-      if (isPause_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isPause_);
-      }
-      if (condValue_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, condValue_);
+          .computeUInt32Size(2, eKCBFEGPFEB_);
       }
       if (starCondIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, starCondIndex_);
+          .computeUInt32Size(7, starCondIndex_);
+      }
+      if (isPause_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, isPause_);
+      }
+      if (isFail_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, isFail_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData other = (emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData) obj;
 
-      if (getIsFail()
-          != other.getIsFail()) return false;
-      if (getIsPause()
-          != other.getIsPause()) return false;
-      if (getCondValue()
-          != other.getCondValue()) return false;
+      if (getEKCBFEGPFEB()
+          != other.getEKCBFEGPFEB()) return false;
       if (getStarCondIndex()
           != other.getStarCondIndex()) return false;
+      if (getIsPause()
+          != other.getIsPause()) return false;
+      if (getIsFail()
+          != other.getIsFail()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,16 +229,16 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IS_FAIL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsFail());
+      hash = (37 * hash) + EKCBFEGPFEB_FIELD_NUMBER;
+      hash = (53 * hash) + getEKCBFEGPFEB();
+      hash = (37 * hash) + STAR_COND_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getStarCondIndex();
       hash = (37 * hash) + IS_PAUSE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsPause());
-      hash = (37 * hash) + COND_VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getCondValue();
-      hash = (37 * hash) + STAR_COND_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getStarCondIndex();
+      hash = (37 * hash) + IS_FAIL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsFail());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,10 +370,10 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isFail_ = false;
-        isPause_ = false;
-        condValue_ = 0;
+        eKCBFEGPFEB_ = 0;
         starCondIndex_ = 0;
+        isPause_ = false;
+        isFail_ = false;
         return this;
       }
 
@@ -408,16 +408,16 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isFail_ = isFail_;
+          result.eKCBFEGPFEB_ = eKCBFEGPFEB_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isPause_ = isPause_;
+          result.starCondIndex_ = starCondIndex_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.condValue_ = condValue_;
+          result.isPause_ = isPause_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.starCondIndex_ = starCondIndex_;
+          result.isFail_ = isFail_;
         }
       }
 
@@ -433,17 +433,17 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData other) {
         if (other == emu.grasscutter.net.proto.TowerLevelStarCondDataOuterClass.TowerLevelStarCondData.getDefaultInstance()) return this;
-        if (other.getIsFail() != false) {
-          setIsFail(other.getIsFail());
+        if (other.getEKCBFEGPFEB() != 0) {
+          setEKCBFEGPFEB(other.getEKCBFEGPFEB());
+        }
+        if (other.getStarCondIndex() != 0) {
+          setStarCondIndex(other.getStarCondIndex());
         }
         if (other.getIsPause() != false) {
           setIsPause(other.getIsPause());
         }
-        if (other.getCondValue() != 0) {
-          setCondValue(other.getCondValue());
-        }
-        if (other.getStarCondIndex() != 0) {
-          setStarCondIndex(other.getStarCondIndex());
+        if (other.getIsFail() != false) {
+          setIsFail(other.getIsFail());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -470,25 +470,25 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
                 done = true;
                 break;
               case 16: {
-                isFail_ = input.readBool();
+                eKCBFEGPFEB_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 16
-              case 120: {
-                isPause_ = input.readBool();
+              case 56: {
+                starCondIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
-              case 160000: {
-                condValue_ = input.readUInt32();
+              } // case 56
+              case 80: {
+                isPause_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
-              case 160008: {
-                starCondIndex_ = input.readUInt32();
+              } // case 80
+              case 112: {
+                isFail_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160008
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -506,105 +506,41 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private boolean isFail_ ;
+      private int eKCBFEGPFEB_ ;
       /**
-       * <code>bool is_fail = 2;</code>
-       * @return The isFail.
+       * <code>uint32 EKCBFEGPFEB = 2;</code>
+       * @return The eKCBFEGPFEB.
        */
       @java.lang.Override
-      public boolean getIsFail() {
-        return isFail_;
+      public int getEKCBFEGPFEB() {
+        return eKCBFEGPFEB_;
       }
       /**
-       * <code>bool is_fail = 2;</code>
-       * @param value The isFail to set.
+       * <code>uint32 EKCBFEGPFEB = 2;</code>
+       * @param value The eKCBFEGPFEB to set.
        * @return This builder for chaining.
        */
-      public Builder setIsFail(boolean value) {
+      public Builder setEKCBFEGPFEB(int value) {
 
-        isFail_ = value;
+        eKCBFEGPFEB_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_fail = 2;</code>
+       * <code>uint32 EKCBFEGPFEB = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsFail() {
+      public Builder clearEKCBFEGPFEB() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        isFail_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isPause_ ;
-      /**
-       * <code>bool is_pause = 15;</code>
-       * @return The isPause.
-       */
-      @java.lang.Override
-      public boolean getIsPause() {
-        return isPause_;
-      }
-      /**
-       * <code>bool is_pause = 15;</code>
-       * @param value The isPause to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsPause(boolean value) {
-
-        isPause_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_pause = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsPause() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isPause_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int condValue_ ;
-      /**
-       * <code>uint32 cond_value = 20000;</code>
-       * @return The condValue.
-       */
-      @java.lang.Override
-      public int getCondValue() {
-        return condValue_;
-      }
-      /**
-       * <code>uint32 cond_value = 20000;</code>
-       * @param value The condValue to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCondValue(int value) {
-
-        condValue_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cond_value = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCondValue() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        condValue_ = 0;
+        eKCBFEGPFEB_ = 0;
         onChanged();
         return this;
       }
 
       private int starCondIndex_ ;
       /**
-       * <code>uint32 star_cond_index = 20001;</code>
+       * <code>uint32 star_cond_index = 7;</code>
        * @return The starCondIndex.
        */
       @java.lang.Override
@@ -612,24 +548,88 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
         return starCondIndex_;
       }
       /**
-       * <code>uint32 star_cond_index = 20001;</code>
+       * <code>uint32 star_cond_index = 7;</code>
        * @param value The starCondIndex to set.
        * @return This builder for chaining.
        */
       public Builder setStarCondIndex(int value) {
 
         starCondIndex_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 star_cond_index = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStarCondIndex() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        starCondIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isPause_ ;
+      /**
+       * <code>bool is_pause = 10;</code>
+       * @return The isPause.
+       */
+      @java.lang.Override
+      public boolean getIsPause() {
+        return isPause_;
+      }
+      /**
+       * <code>bool is_pause = 10;</code>
+       * @param value The isPause to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsPause(boolean value) {
+
+        isPause_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_pause = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsPause() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isPause_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isFail_ ;
+      /**
+       * <code>bool is_fail = 14;</code>
+       * @return The isFail.
+       */
+      @java.lang.Override
+      public boolean getIsFail() {
+        return isFail_;
+      }
+      /**
+       * <code>bool is_fail = 14;</code>
+       * @param value The isFail to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFail(boolean value) {
+
+        isFail_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 star_cond_index = 20001;</code>
+       * <code>bool is_fail = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStarCondIndex() {
+      public Builder clearIsFail() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        starCondIndex_ = 0;
+        isFail_ = false;
         onChanged();
         return this;
       }
@@ -699,11 +699,11 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034TowerLevelStarCondData.proto\"l\n\026TowerL" +
-      "evelStarCondData\022\017\n\007is_fail\030\002 \001(\010\022\020\n\010is_" +
-      "pause\030\017 \001(\010\022\024\n\ncond_value\030\240\234\001 \001(\r\022\031\n\017sta" +
-      "r_cond_index\030\241\234\001 \001(\rB\033\n\031emu.grasscutter." +
-      "net.protob\006proto3"
+      "\n\034TowerLevelStarCondData.proto\"i\n\026TowerL" +
+      "evelStarCondData\022\023\n\013EKCBFEGPFEB\030\002 \001(\r\022\027\n" +
+      "\017star_cond_index\030\007 \001(\r\022\020\n\010is_pause\030\n \001(\010" +
+      "\022\017\n\007is_fail\030\016 \001(\010B\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -714,7 +714,7 @@ public final class TowerLevelStarCondDataOuterClass extends com.google.protobuf.
     internal_static_TowerLevelStarCondData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TowerLevelStarCondData_descriptor,
-        new java.lang.String[] { "IsFail", "IsPause", "CondValue", "StarCondIndex", });
+        new java.lang.String[] { "EKCBFEGPFEB", "StarCondIndex", "IsPause", "IsFail", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

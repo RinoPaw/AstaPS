@@ -31,30 +31,6 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> 
-        getPieceAdjustmentList();
-    /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment getPieceAdjustment(int index);
-    /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    int getPieceAdjustmentCount();
-    /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> 
-        getPieceAdjustmentOrBuilderList();
-    /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder getPieceAdjustmentOrBuilder(
-        int index);
-
-    /**
      * <code>repeated ._BeyondCostumePieceInfo _piece_info = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo> 
@@ -76,6 +52,30 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
      * <code>repeated ._BeyondCostumePieceInfo _piece_info = 1;</code>
      */
     emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfoOrBuilder getPieceInfoOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> 
+        getPieceAdjustmentList();
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment getPieceAdjustment(int index);
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    int getPieceAdjustmentCount();
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> 
+        getPieceAdjustmentOrBuilderList();
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder getPieceAdjustmentOrBuilder(
         int index);
   }
   /**
@@ -100,8 +100,8 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private _BeyondCostumeSetDetail() {
-      PieceAdjustment_ = java.util.Collections.emptyList();
       PieceInfo_ = java.util.Collections.emptyList();
+      PieceAdjustment_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,47 +120,6 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       return emu.grasscutter.net.proto.BeyondCostumeSetDetail.internal_static__BeyondCostumeSetDetail_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail.class, emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail.Builder.class);
-    }
-
-    public static final int _PIECE_ADJUSTMENT_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> PieceAdjustment_;
-    /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> getPieceAdjustmentList() {
-      return PieceAdjustment_;
-    }
-    /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> 
-        getPieceAdjustmentOrBuilderList() {
-      return PieceAdjustment_;
-    }
-    /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    @java.lang.Override
-    public int getPieceAdjustmentCount() {
-      return PieceAdjustment_.size();
-    }
-    /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment getPieceAdjustment(int index) {
-      return PieceAdjustment_.get(index);
-    }
-    /**
-     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder getPieceAdjustmentOrBuilder(
-        int index) {
-      return PieceAdjustment_.get(index);
     }
 
     public static final int _PIECE_INFO_FIELD_NUMBER = 1;
@@ -202,6 +161,47 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
     public emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfoOrBuilder getPieceInfoOrBuilder(
         int index) {
       return PieceInfo_.get(index);
+    }
+
+    public static final int _PIECE_ADJUSTMENT_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> PieceAdjustment_;
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> getPieceAdjustmentList() {
+      return PieceAdjustment_;
+    }
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> 
+        getPieceAdjustmentOrBuilderList() {
+      return PieceAdjustment_;
+    }
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    @java.lang.Override
+    public int getPieceAdjustmentCount() {
+      return PieceAdjustment_.size();
+    }
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment getPieceAdjustment(int index) {
+      return PieceAdjustment_.get(index);
+    }
+    /**
+     * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder getPieceAdjustmentOrBuilder(
+        int index) {
+      return PieceAdjustment_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -270,10 +270,10 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail other = (emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail) obj;
 
-      if (!getPieceAdjustmentList()
-          .equals(other.getPieceAdjustmentList())) return false;
       if (!getPieceInfoList()
           .equals(other.getPieceInfoList())) return false;
+      if (!getPieceAdjustmentList()
+          .equals(other.getPieceAdjustmentList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -285,13 +285,13 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPieceAdjustmentCount() > 0) {
-        hash = (37 * hash) + _PIECE_ADJUSTMENT_FIELD_NUMBER;
-        hash = (53 * hash) + getPieceAdjustmentList().hashCode();
-      }
       if (getPieceInfoCount() > 0) {
         hash = (37 * hash) + _PIECE_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getPieceInfoList().hashCode();
+      }
+      if (getPieceAdjustmentCount() > 0) {
+        hash = (37 * hash) + _PIECE_ADJUSTMENT_FIELD_NUMBER;
+        hash = (53 * hash) + getPieceAdjustmentList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -424,18 +424,18 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (PieceAdjustmentBuilder_ == null) {
-          PieceAdjustment_ = java.util.Collections.emptyList();
-        } else {
-          PieceAdjustment_ = null;
-          PieceAdjustmentBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
         if (PieceInfoBuilder_ == null) {
           PieceInfo_ = java.util.Collections.emptyList();
         } else {
           PieceInfo_ = null;
           PieceInfoBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (PieceAdjustmentBuilder_ == null) {
+          PieceAdjustment_ = java.util.Collections.emptyList();
+        } else {
+          PieceAdjustment_ = null;
+          PieceAdjustmentBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         return this;
@@ -471,23 +471,23 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail result) {
-        if (PieceAdjustmentBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            PieceAdjustment_ = java.util.Collections.unmodifiableList(PieceAdjustment_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.PieceAdjustment_ = PieceAdjustment_;
-        } else {
-          result.PieceAdjustment_ = PieceAdjustmentBuilder_.build();
-        }
         if (PieceInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             PieceInfo_ = java.util.Collections.unmodifiableList(PieceInfo_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.PieceInfo_ = PieceInfo_;
         } else {
           result.PieceInfo_ = PieceInfoBuilder_.build();
+        }
+        if (PieceAdjustmentBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            PieceAdjustment_ = java.util.Collections.unmodifiableList(PieceAdjustment_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.PieceAdjustment_ = PieceAdjustment_;
+        } else {
+          result.PieceAdjustment_ = PieceAdjustmentBuilder_.build();
         }
       }
 
@@ -507,37 +507,11 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail other) {
         if (other == emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail.getDefaultInstance()) return this;
-        if (PieceAdjustmentBuilder_ == null) {
-          if (!other.PieceAdjustment_.isEmpty()) {
-            if (PieceAdjustment_.isEmpty()) {
-              PieceAdjustment_ = other.PieceAdjustment_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensurePieceAdjustmentIsMutable();
-              PieceAdjustment_.addAll(other.PieceAdjustment_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.PieceAdjustment_.isEmpty()) {
-            if (PieceAdjustmentBuilder_.isEmpty()) {
-              PieceAdjustmentBuilder_.dispose();
-              PieceAdjustmentBuilder_ = null;
-              PieceAdjustment_ = other.PieceAdjustment_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              PieceAdjustmentBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetPieceAdjustmentFieldBuilder() : null;
-            } else {
-              PieceAdjustmentBuilder_.addAllMessages(other.PieceAdjustment_);
-            }
-          }
-        }
         if (PieceInfoBuilder_ == null) {
           if (!other.PieceInfo_.isEmpty()) {
             if (PieceInfo_.isEmpty()) {
               PieceInfo_ = other.PieceInfo_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensurePieceInfoIsMutable();
               PieceInfo_.addAll(other.PieceInfo_);
@@ -550,12 +524,38 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
               PieceInfoBuilder_.dispose();
               PieceInfoBuilder_ = null;
               PieceInfo_ = other.PieceInfo_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               PieceInfoBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetPieceInfoFieldBuilder() : null;
             } else {
               PieceInfoBuilder_.addAllMessages(other.PieceInfo_);
+            }
+          }
+        }
+        if (PieceAdjustmentBuilder_ == null) {
+          if (!other.PieceAdjustment_.isEmpty()) {
+            if (PieceAdjustment_.isEmpty()) {
+              PieceAdjustment_ = other.PieceAdjustment_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensurePieceAdjustmentIsMutable();
+              PieceAdjustment_.addAll(other.PieceAdjustment_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.PieceAdjustment_.isEmpty()) {
+            if (PieceAdjustmentBuilder_.isEmpty()) {
+              PieceAdjustmentBuilder_.dispose();
+              PieceAdjustmentBuilder_ = null;
+              PieceAdjustment_ = other.PieceAdjustment_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              PieceAdjustmentBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetPieceAdjustmentFieldBuilder() : null;
+            } else {
+              PieceAdjustmentBuilder_.addAllMessages(other.PieceAdjustment_);
             }
           }
         }
@@ -626,246 +626,12 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> PieceAdjustment_ =
-        java.util.Collections.emptyList();
-      private void ensurePieceAdjustmentIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          PieceAdjustment_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment>(PieceAdjustment_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> PieceAdjustmentBuilder_;
-
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> getPieceAdjustmentList() {
-        if (PieceAdjustmentBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(PieceAdjustment_);
-        } else {
-          return PieceAdjustmentBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public int getPieceAdjustmentCount() {
-        if (PieceAdjustmentBuilder_ == null) {
-          return PieceAdjustment_.size();
-        } else {
-          return PieceAdjustmentBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment getPieceAdjustment(int index) {
-        if (PieceAdjustmentBuilder_ == null) {
-          return PieceAdjustment_.get(index);
-        } else {
-          return PieceAdjustmentBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public Builder setPieceAdjustment(
-          int index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment value) {
-        if (PieceAdjustmentBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensurePieceAdjustmentIsMutable();
-          PieceAdjustment_.set(index, value);
-          onChanged();
-        } else {
-          PieceAdjustmentBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public Builder setPieceAdjustment(
-          int index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder builderForValue) {
-        if (PieceAdjustmentBuilder_ == null) {
-          ensurePieceAdjustmentIsMutable();
-          PieceAdjustment_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          PieceAdjustmentBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public Builder addPieceAdjustment(emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment value) {
-        if (PieceAdjustmentBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensurePieceAdjustmentIsMutable();
-          PieceAdjustment_.add(value);
-          onChanged();
-        } else {
-          PieceAdjustmentBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public Builder addPieceAdjustment(
-          int index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment value) {
-        if (PieceAdjustmentBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensurePieceAdjustmentIsMutable();
-          PieceAdjustment_.add(index, value);
-          onChanged();
-        } else {
-          PieceAdjustmentBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public Builder addPieceAdjustment(
-          emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder builderForValue) {
-        if (PieceAdjustmentBuilder_ == null) {
-          ensurePieceAdjustmentIsMutable();
-          PieceAdjustment_.add(builderForValue.build());
-          onChanged();
-        } else {
-          PieceAdjustmentBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public Builder addPieceAdjustment(
-          int index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder builderForValue) {
-        if (PieceAdjustmentBuilder_ == null) {
-          ensurePieceAdjustmentIsMutable();
-          PieceAdjustment_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          PieceAdjustmentBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public Builder addAllPieceAdjustment(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> values) {
-        if (PieceAdjustmentBuilder_ == null) {
-          ensurePieceAdjustmentIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, PieceAdjustment_);
-          onChanged();
-        } else {
-          PieceAdjustmentBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public Builder clearPieceAdjustment() {
-        if (PieceAdjustmentBuilder_ == null) {
-          PieceAdjustment_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          PieceAdjustmentBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public Builder removePieceAdjustment(int index) {
-        if (PieceAdjustmentBuilder_ == null) {
-          ensurePieceAdjustmentIsMutable();
-          PieceAdjustment_.remove(index);
-          onChanged();
-        } else {
-          PieceAdjustmentBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder getPieceAdjustmentBuilder(
-          int index) {
-        return internalGetPieceAdjustmentFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder getPieceAdjustmentOrBuilder(
-          int index) {
-        if (PieceAdjustmentBuilder_ == null) {
-          return PieceAdjustment_.get(index);  } else {
-          return PieceAdjustmentBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> 
-           getPieceAdjustmentOrBuilderList() {
-        if (PieceAdjustmentBuilder_ != null) {
-          return PieceAdjustmentBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(PieceAdjustment_);
-        }
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder addPieceAdjustmentBuilder() {
-        return internalGetPieceAdjustmentFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder addPieceAdjustmentBuilder(
-          int index) {
-        return internalGetPieceAdjustmentFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder> 
-           getPieceAdjustmentBuilderList() {
-        return internalGetPieceAdjustmentFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> 
-          internalGetPieceAdjustmentFieldBuilder() {
-        if (PieceAdjustmentBuilder_ == null) {
-          PieceAdjustmentBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder>(
-                  PieceAdjustment_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          PieceAdjustment_ = null;
-        }
-        return PieceAdjustmentBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo> PieceInfo_ =
         java.util.Collections.emptyList();
       private void ensurePieceInfoIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           PieceInfo_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo>(PieceInfo_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -1009,7 +775,7 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       public Builder clearPieceInfo() {
         if (PieceInfoBuilder_ == null) {
           PieceInfo_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           PieceInfoBuilder_.clear();
@@ -1086,12 +852,246 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
           PieceInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo, emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo.Builder, emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfoOrBuilder>(
                   PieceInfo_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           PieceInfo_ = null;
         }
         return PieceInfoBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> PieceAdjustment_ =
+        java.util.Collections.emptyList();
+      private void ensurePieceAdjustmentIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          PieceAdjustment_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment>(PieceAdjustment_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> PieceAdjustmentBuilder_;
+
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> getPieceAdjustmentList() {
+        if (PieceAdjustmentBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(PieceAdjustment_);
+        } else {
+          return PieceAdjustmentBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public int getPieceAdjustmentCount() {
+        if (PieceAdjustmentBuilder_ == null) {
+          return PieceAdjustment_.size();
+        } else {
+          return PieceAdjustmentBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment getPieceAdjustment(int index) {
+        if (PieceAdjustmentBuilder_ == null) {
+          return PieceAdjustment_.get(index);
+        } else {
+          return PieceAdjustmentBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public Builder setPieceAdjustment(
+          int index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment value) {
+        if (PieceAdjustmentBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensurePieceAdjustmentIsMutable();
+          PieceAdjustment_.set(index, value);
+          onChanged();
+        } else {
+          PieceAdjustmentBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public Builder setPieceAdjustment(
+          int index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder builderForValue) {
+        if (PieceAdjustmentBuilder_ == null) {
+          ensurePieceAdjustmentIsMutable();
+          PieceAdjustment_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          PieceAdjustmentBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public Builder addPieceAdjustment(emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment value) {
+        if (PieceAdjustmentBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensurePieceAdjustmentIsMutable();
+          PieceAdjustment_.add(value);
+          onChanged();
+        } else {
+          PieceAdjustmentBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public Builder addPieceAdjustment(
+          int index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment value) {
+        if (PieceAdjustmentBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensurePieceAdjustmentIsMutable();
+          PieceAdjustment_.add(index, value);
+          onChanged();
+        } else {
+          PieceAdjustmentBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public Builder addPieceAdjustment(
+          emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder builderForValue) {
+        if (PieceAdjustmentBuilder_ == null) {
+          ensurePieceAdjustmentIsMutable();
+          PieceAdjustment_.add(builderForValue.build());
+          onChanged();
+        } else {
+          PieceAdjustmentBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public Builder addPieceAdjustment(
+          int index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder builderForValue) {
+        if (PieceAdjustmentBuilder_ == null) {
+          ensurePieceAdjustmentIsMutable();
+          PieceAdjustment_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          PieceAdjustmentBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public Builder addAllPieceAdjustment(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment> values) {
+        if (PieceAdjustmentBuilder_ == null) {
+          ensurePieceAdjustmentIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, PieceAdjustment_);
+          onChanged();
+        } else {
+          PieceAdjustmentBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public Builder clearPieceAdjustment() {
+        if (PieceAdjustmentBuilder_ == null) {
+          PieceAdjustment_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          PieceAdjustmentBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public Builder removePieceAdjustment(int index) {
+        if (PieceAdjustmentBuilder_ == null) {
+          ensurePieceAdjustmentIsMutable();
+          PieceAdjustment_.remove(index);
+          onChanged();
+        } else {
+          PieceAdjustmentBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder getPieceAdjustmentBuilder(
+          int index) {
+        return internalGetPieceAdjustmentFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder getPieceAdjustmentOrBuilder(
+          int index) {
+        if (PieceAdjustmentBuilder_ == null) {
+          return PieceAdjustment_.get(index);  } else {
+          return PieceAdjustmentBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> 
+           getPieceAdjustmentOrBuilderList() {
+        if (PieceAdjustmentBuilder_ != null) {
+          return PieceAdjustmentBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(PieceAdjustment_);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder addPieceAdjustmentBuilder() {
+        return internalGetPieceAdjustmentFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder addPieceAdjustmentBuilder(
+          int index) {
+        return internalGetPieceAdjustmentFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._BeyondCostumePieceAdjustment _piece_adjustment = 2;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder> 
+           getPieceAdjustmentBuilderList() {
+        return internalGetPieceAdjustmentFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder> 
+          internalGetPieceAdjustmentFieldBuilder() {
+        if (PieceAdjustmentBuilder_ == null) {
+          PieceAdjustmentBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustment.Builder, emu.grasscutter.net.proto.BeyondCostumePieceAdjustment._BeyondCostumePieceAdjustmentOrBuilder>(
+                  PieceAdjustment_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          PieceAdjustment_ = null;
+        }
+        return PieceAdjustmentBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_BeyondCostumeSetDetail)
@@ -1162,9 +1162,9 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
       "\n\035_BeyondCostumeSetDetail.proto\032#_Beyond" +
       "CostumePieceAdjustment.proto\032\035_BeyondCos" +
       "tumePieceInfo.proto\"\203\001\n\027_BeyondCostumeSe" +
-      "tDetail\0229\n\021_piece_adjustment\030\002 \003(\0132\036._Be" +
-      "yondCostumePieceAdjustment\022-\n\013_piece_inf" +
-      "o\030\001 \003(\0132\030._BeyondCostumePieceInfoB\033\n\031emu" +
+      "tDetail\022-\n\013_piece_info\030\001 \003(\0132\030._BeyondCo" +
+      "stumePieceInfo\0229\n\021_piece_adjustment\030\002 \003(" +
+      "\0132\036._BeyondCostumePieceAdjustmentB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1178,7 +1178,7 @@ public final class BeyondCostumeSetDetail extends com.google.protobuf.GeneratedF
     internal_static__BeyondCostumeSetDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondCostumeSetDetail_descriptor,
-        new java.lang.String[] { "PieceAdjustment", "PieceInfo", });
+        new java.lang.String[] { "PieceInfo", "PieceAdjustment", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BeyondCostumePieceAdjustment.getDescriptor();
     emu.grasscutter.net.proto.BeyondCostumePieceInfo.getDescriptor();

@@ -2,14 +2,14 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "LJGEHMILKEM.proto";
+import "AbilityModifierType.proto";
 
 message AbilityInvokeEntryHead {
-  int32 modifier_config_local_id = 2;
-  uint32 instanced_ability_id = 14;
-  LJGEHMILKEM FPDAONBEBHK = 15;
-  uint32 target_id = 8;
-  uint32 instanced_modifier_id = 9;
-  int32 local_id = 12;
-  uint32 server_buff_uid = 1;
+  int32 modifier_config_local_id = 1;
+  uint32 server_buff_uid = 4;
+  uint32 instanced_modifier_id = 5;
+  uint32 instanced_ability_id = 7;
+  AbilityModifierType GFLEBPMKNPO = 13;
+  int32 local_id = 14;
+  uint32 target_id = 15;
 }

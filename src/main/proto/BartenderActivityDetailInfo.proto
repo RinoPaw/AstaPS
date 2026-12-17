@@ -6,10 +6,10 @@ import "BartenderLevelInfo.proto";
 import "BartenderTaskInfo.proto";
 
 message BartenderActivityDetailInfo {
-  repeated uint32 PCPKHLCPABB = 20000;
-  repeated BartenderLevelInfo unlock_level_list = 4;
+  repeated uint32 IEKIBJBLNKF = 1;
+  repeated uint32 GDBLIGLPIFN = 2;
   repeated BartenderTaskInfo unlock_task_list = 3;
-  repeated uint32 ENBFJNEEJNP = 20001;
+  repeated BartenderLevelInfo unlock_level_list = 4;
   bool is_develop_module_open = 5;
   bool is_content_closed = 6;
 }

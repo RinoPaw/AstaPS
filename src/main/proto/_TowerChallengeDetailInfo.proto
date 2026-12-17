@@ -2,8 +2,19 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "MLHLODGBHKM.proto";
+import "ShowAvatarInfo.proto";
 
 message _TowerChallengeDetailInfo {
-  repeated MLHLODGBHKM level_info_list = 10;
+  message LevelInfoEntry {
+    uint32 NCJIOABIKOD = 1;
+    repeated ShowAvatarInfo NMBBDMFCMMF = 6;
+    uint32 LIBENDFMALO = 7;
+    uint32 NNKKKALBPLK = 9;
+    uint32 DLLKAHAPMFK = 10;
+    bool is_finish = 11;
+    uint32 LFNAAKOKHBJ = 13;
+    uint32 level_id = 14;
+    bool is_open = 15;
+  }
+  repeated _TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;
 }

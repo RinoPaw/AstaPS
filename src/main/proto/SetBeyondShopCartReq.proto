@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondShopCartGoods.proto";
+
+// CmdId: 22005
+message SetBeyondShopCartReq {
+  repeated BeyondShopCartGoods cart_goods_list = 14;
+}

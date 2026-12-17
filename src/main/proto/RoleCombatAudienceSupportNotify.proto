@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3426
+message RoleCombatAudienceSupportNotify {
+  uint64 source_avatar_guid = 4;
+  uint32 coin_num = 11;
+}

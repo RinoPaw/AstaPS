@@ -31,10 +31,10 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 kill_elite_monster_num = 6;</code>
-     * @return The killEliteMonsterNum.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
-    int getKillEliteMonsterNum();
+    int getLevelId();
 
     /**
      * <code>uint32 difficulty_id = 2;</code>
@@ -49,28 +49,28 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
     int getFinalScore();
 
     /**
-     * <code>bool FCNCJGEEOPL = 20001;</code>
-     * @return The fCNCJGEEOPL.
-     */
-    boolean getFCNCJGEEOPL();
-
-    /**
      * <code>bool is_new_record = 4;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
-
-    /**
      * <code>uint32 kill_normal_mosnter_num = 5;</code>
      * @return The killNormalMosnterNum.
      */
     int getKillNormalMosnterNum();
+
+    /**
+     * <code>uint32 kill_elite_monster_num = 6;</code>
+     * @return The killEliteMonsterNum.
+     */
+    int getKillEliteMonsterNum();
+
+    /**
+     * <code>bool HCMNFIFBIKK = 7;</code>
+     * @return The hCMNFIFBIKK.
+     */
+    boolean getHCMNFIFBIKK();
   }
   /**
    * Protobuf type {@code CrystalLinkDungeonSettleInfo}
@@ -114,15 +114,15 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
               emu.grasscutter.net.proto.CrystalLinkDungeonSettleInfoOuterClass.CrystalLinkDungeonSettleInfo.class, emu.grasscutter.net.proto.CrystalLinkDungeonSettleInfoOuterClass.CrystalLinkDungeonSettleInfo.Builder.class);
     }
 
-    public static final int KILL_ELITE_MONSTER_NUM_FIELD_NUMBER = 6;
-    private int killEliteMonsterNum_ = 0;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
     /**
-     * <code>uint32 kill_elite_monster_num = 6;</code>
-     * @return The killEliteMonsterNum.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public int getKillEliteMonsterNum() {
-      return killEliteMonsterNum_;
+    public int getLevelId() {
+      return levelId_;
     }
 
     public static final int DIFFICULTY_ID_FIELD_NUMBER = 2;
@@ -147,17 +147,6 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       return finalScore_;
     }
 
-    public static final int FCNCJGEEOPL_FIELD_NUMBER = 20001;
-    private boolean fCNCJGEEOPL_ = false;
-    /**
-     * <code>bool FCNCJGEEOPL = 20001;</code>
-     * @return The fCNCJGEEOPL.
-     */
-    @java.lang.Override
-    public boolean getFCNCJGEEOPL() {
-      return fCNCJGEEOPL_;
-    }
-
     public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
     private boolean isNewRecord_ = false;
     /**
@@ -169,17 +158,6 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       return isNewRecord_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
-    }
-
     public static final int KILL_NORMAL_MOSNTER_NUM_FIELD_NUMBER = 5;
     private int killNormalMosnterNum_ = 0;
     /**
@@ -189,6 +167,28 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
     @java.lang.Override
     public int getKillNormalMosnterNum() {
       return killNormalMosnterNum_;
+    }
+
+    public static final int KILL_ELITE_MONSTER_NUM_FIELD_NUMBER = 6;
+    private int killEliteMonsterNum_ = 0;
+    /**
+     * <code>uint32 kill_elite_monster_num = 6;</code>
+     * @return The killEliteMonsterNum.
+     */
+    @java.lang.Override
+    public int getKillEliteMonsterNum() {
+      return killEliteMonsterNum_;
+    }
+
+    public static final int HCMNFIFBIKK_FIELD_NUMBER = 7;
+    private boolean hCMNFIFBIKK_ = false;
+    /**
+     * <code>bool HCMNFIFBIKK = 7;</code>
+     * @return The hCMNFIFBIKK.
+     */
+    @java.lang.Override
+    public boolean getHCMNFIFBIKK() {
+      return hCMNFIFBIKK_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -223,8 +223,8 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       if (killEliteMonsterNum_ != 0) {
         output.writeUInt32(6, killEliteMonsterNum_);
       }
-      if (fCNCJGEEOPL_ != false) {
-        output.writeBool(20001, fCNCJGEEOPL_);
+      if (hCMNFIFBIKK_ != false) {
+        output.writeBool(7, hCMNFIFBIKK_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -254,9 +254,9 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, killEliteMonsterNum_);
       }
-      if (fCNCJGEEOPL_ != false) {
+      if (hCMNFIFBIKK_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, fCNCJGEEOPL_);
+          .computeBoolSize(7, hCMNFIFBIKK_);
       }
       return size;
     }
@@ -282,20 +282,20 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.CrystalLinkDungeonSettleInfoOuterClass.CrystalLinkDungeonSettleInfo other = (emu.grasscutter.net.proto.CrystalLinkDungeonSettleInfoOuterClass.CrystalLinkDungeonSettleInfo) obj;
 
-      if (getKillEliteMonsterNum()
-          != other.getKillEliteMonsterNum()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
       if (getDifficultyId()
           != other.getDifficultyId()) return false;
       if (getFinalScore()
           != other.getFinalScore()) return false;
-      if (getFCNCJGEEOPL()
-          != other.getFCNCJGEEOPL()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
-      if (getLevelId()
-          != other.getLevelId()) return false;
       if (getKillNormalMosnterNum()
           != other.getKillNormalMosnterNum()) return false;
+      if (getKillEliteMonsterNum()
+          != other.getKillEliteMonsterNum()) return false;
+      if (getHCMNFIFBIKK()
+          != other.getHCMNFIFBIKK()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -307,22 +307,22 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + KILL_ELITE_MONSTER_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getKillEliteMonsterNum();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + DIFFICULTY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDifficultyId();
       hash = (37 * hash) + FINAL_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getFinalScore();
-      hash = (37 * hash) + FCNCJGEEOPL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getFCNCJGEEOPL());
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + KILL_NORMAL_MOSNTER_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getKillNormalMosnterNum();
+      hash = (37 * hash) + KILL_ELITE_MONSTER_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getKillEliteMonsterNum();
+      hash = (37 * hash) + HCMNFIFBIKK_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getHCMNFIFBIKK());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -454,13 +454,13 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        killEliteMonsterNum_ = 0;
+        levelId_ = 0;
         difficultyId_ = 0;
         finalScore_ = 0;
-        fCNCJGEEOPL_ = false;
         isNewRecord_ = false;
-        levelId_ = 0;
         killNormalMosnterNum_ = 0;
+        killEliteMonsterNum_ = 0;
+        hCMNFIFBIKK_ = false;
         return this;
       }
 
@@ -495,7 +495,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       private void buildPartial0(emu.grasscutter.net.proto.CrystalLinkDungeonSettleInfoOuterClass.CrystalLinkDungeonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.killEliteMonsterNum_ = killEliteMonsterNum_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.difficultyId_ = difficultyId_;
@@ -504,16 +504,16 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
           result.finalScore_ = finalScore_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.fCNCJGEEOPL_ = fCNCJGEEOPL_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.killNormalMosnterNum_ = killNormalMosnterNum_;
+        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.levelId_ = levelId_;
+          result.killEliteMonsterNum_ = killEliteMonsterNum_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.killNormalMosnterNum_ = killNormalMosnterNum_;
+          result.hCMNFIFBIKK_ = hCMNFIFBIKK_;
         }
       }
 
@@ -529,8 +529,8 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CrystalLinkDungeonSettleInfoOuterClass.CrystalLinkDungeonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.CrystalLinkDungeonSettleInfoOuterClass.CrystalLinkDungeonSettleInfo.getDefaultInstance()) return this;
-        if (other.getKillEliteMonsterNum() != 0) {
-          setKillEliteMonsterNum(other.getKillEliteMonsterNum());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (other.getDifficultyId() != 0) {
           setDifficultyId(other.getDifficultyId());
@@ -538,17 +538,17 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
         if (other.getFinalScore() != 0) {
           setFinalScore(other.getFinalScore());
         }
-        if (other.getFCNCJGEEOPL() != false) {
-          setFCNCJGEEOPL(other.getFCNCJGEEOPL());
-        }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
-        }
         if (other.getKillNormalMosnterNum() != 0) {
           setKillNormalMosnterNum(other.getKillNormalMosnterNum());
+        }
+        if (other.getKillEliteMonsterNum() != 0) {
+          setKillEliteMonsterNum(other.getKillEliteMonsterNum());
+        }
+        if (other.getHCMNFIFBIKK() != false) {
+          setHCMNFIFBIKK(other.getHCMNFIFBIKK());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -576,7 +576,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -591,24 +591,24 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
               } // case 24
               case 32: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 killNormalMosnterNum_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 killEliteMonsterNum_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 160008: {
-                fCNCJGEEOPL_ = input.readBool();
-                bitField0_ |= 0x00000008;
+              case 56: {
+                hCMNFIFBIKK_ = input.readBool();
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 160008
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -626,34 +626,34 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private int killEliteMonsterNum_ ;
+      private int levelId_ ;
       /**
-       * <code>uint32 kill_elite_monster_num = 6;</code>
-       * @return The killEliteMonsterNum.
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
        */
       @java.lang.Override
-      public int getKillEliteMonsterNum() {
-        return killEliteMonsterNum_;
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>uint32 kill_elite_monster_num = 6;</code>
-       * @param value The killEliteMonsterNum to set.
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setKillEliteMonsterNum(int value) {
+      public Builder setLevelId(int value) {
 
-        killEliteMonsterNum_ = value;
+        levelId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 kill_elite_monster_num = 6;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKillEliteMonsterNum() {
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        killEliteMonsterNum_ = 0;
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -722,38 +722,6 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private boolean fCNCJGEEOPL_ ;
-      /**
-       * <code>bool FCNCJGEEOPL = 20001;</code>
-       * @return The fCNCJGEEOPL.
-       */
-      @java.lang.Override
-      public boolean getFCNCJGEEOPL() {
-        return fCNCJGEEOPL_;
-      }
-      /**
-       * <code>bool FCNCJGEEOPL = 20001;</code>
-       * @param value The fCNCJGEEOPL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFCNCJGEEOPL(boolean value) {
-
-        fCNCJGEEOPL_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool FCNCJGEEOPL = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFCNCJGEEOPL() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        fCNCJGEEOPL_ = false;
-        onChanged();
-        return this;
-      }
-
       private boolean isNewRecord_ ;
       /**
        * <code>bool is_new_record = 4;</code>
@@ -771,7 +739,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -780,40 +748,8 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -835,7 +771,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       public Builder setKillNormalMosnterNum(int value) {
 
         killNormalMosnterNum_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -844,8 +780,72 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
        * @return This builder for chaining.
        */
       public Builder clearKillNormalMosnterNum() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000010);
         killNormalMosnterNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int killEliteMonsterNum_ ;
+      /**
+       * <code>uint32 kill_elite_monster_num = 6;</code>
+       * @return The killEliteMonsterNum.
+       */
+      @java.lang.Override
+      public int getKillEliteMonsterNum() {
+        return killEliteMonsterNum_;
+      }
+      /**
+       * <code>uint32 kill_elite_monster_num = 6;</code>
+       * @param value The killEliteMonsterNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKillEliteMonsterNum(int value) {
+
+        killEliteMonsterNum_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 kill_elite_monster_num = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKillEliteMonsterNum() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        killEliteMonsterNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean hCMNFIFBIKK_ ;
+      /**
+       * <code>bool HCMNFIFBIKK = 7;</code>
+       * @return The hCMNFIFBIKK.
+       */
+      @java.lang.Override
+      public boolean getHCMNFIFBIKK() {
+        return hCMNFIFBIKK_;
+      }
+      /**
+       * <code>bool HCMNFIFBIKK = 7;</code>
+       * @param value The hCMNFIFBIKK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHCMNFIFBIKK(boolean value) {
+
+        hCMNFIFBIKK_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool HCMNFIFBIKK = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHCMNFIFBIKK() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        hCMNFIFBIKK_ = false;
         onChanged();
         return this;
       }
@@ -915,13 +915,13 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\"CrystalLinkDungeonSettleInfo.proto\"\313\001\n" +
-      "\034CrystalLinkDungeonSettleInfo\022\036\n\026kill_el" +
-      "ite_monster_num\030\006 \001(\r\022\025\n\rdifficulty_id\030\002" +
-      " \001(\r\022\023\n\013final_score\030\003 \001(\r\022\025\n\013FCNCJGEEOPL" +
-      "\030\241\234\001 \001(\010\022\025\n\ris_new_record\030\004 \001(\010\022\020\n\010level" +
-      "_id\030\001 \001(\r\022\037\n\027kill_normal_mosnter_num\030\005 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\"CrystalLinkDungeonSettleInfo.proto\"\311\001\n" +
+      "\034CrystalLinkDungeonSettleInfo\022\020\n\010level_i" +
+      "d\030\001 \001(\r\022\025\n\rdifficulty_id\030\002 \001(\r\022\023\n\013final_" +
+      "score\030\003 \001(\r\022\025\n\ris_new_record\030\004 \001(\010\022\037\n\027ki" +
+      "ll_normal_mosnter_num\030\005 \001(\r\022\036\n\026kill_elit" +
+      "e_monster_num\030\006 \001(\r\022\023\n\013HCMNFIFBIKK\030\007 \001(\010" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -932,7 +932,7 @@ public final class CrystalLinkDungeonSettleInfoOuterClass extends com.google.pro
     internal_static_CrystalLinkDungeonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CrystalLinkDungeonSettleInfo_descriptor,
-        new java.lang.String[] { "KillEliteMonsterNum", "DifficultyId", "FinalScore", "FCNCJGEEOPL", "IsNewRecord", "LevelId", "KillNormalMosnterNum", });
+        new java.lang.String[] { "LevelId", "DifficultyId", "FinalScore", "IsNewRecord", "KillNormalMosnterNum", "KillEliteMonsterNum", "HCMNFIFBIKK", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

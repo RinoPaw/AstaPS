@@ -31,49 +31,49 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
-     * @return A list containing the nKEIGBLMELD.
+     * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
+     * @return A list containing the eHJFGNGHIKB.
      */
-    java.util.List<java.lang.Integer> getNKEIGBLMELDList();
+    java.util.List<java.lang.Integer> getEHJFGNGHIKBList();
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
-     * @return The count of nKEIGBLMELD.
+     * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
+     * @return The count of eHJFGNGHIKB.
      */
-    int getNKEIGBLMELDCount();
+    int getEHJFGNGHIKBCount();
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+     * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
      * @param index The index of the element to return.
-     * @return The nKEIGBLMELD at the given index.
+     * @return The eHJFGNGHIKB at the given index.
      */
-    int getNKEIGBLMELD(int index);
+    int getEHJFGNGHIKB(int index);
 
     /**
-     * <code>repeated uint32 reward_city_list = 20000;</code>
-     * @return A list containing the rewardCityList.
-     */
-    java.util.List<java.lang.Integer> getRewardCityListList();
-    /**
-     * <code>repeated uint32 reward_city_list = 20000;</code>
-     * @return The count of rewardCityList.
-     */
-    int getRewardCityListCount();
-    /**
-     * <code>repeated uint32 reward_city_list = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The rewardCityList at the given index.
-     */
-    int getRewardCityList(int index);
-
-    /**
-     * <code>._CityReputationRewardType type = 6;</code>
+     * <code>._CityReputationRewardType type = 10;</code>
      * @return The enum numeric value on the wire for type.
      */
     int getTypeValue();
     /**
-     * <code>._CityReputationRewardType type = 6;</code>
+     * <code>._CityReputationRewardType type = 10;</code>
      * @return The type.
      */
     emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType getType();
+
+    /**
+     * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+     * @return A list containing the fPOEMNAPIOK.
+     */
+    java.util.List<java.lang.Integer> getFPOEMNAPIOKList();
+    /**
+     * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+     * @return The count of fPOEMNAPIOK.
+     */
+    int getFPOEMNAPIOKCount();
+    /**
+     * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+     * @param index The index of the element to return.
+     * @return The fPOEMNAPIOK at the given index.
+     */
+    int getFPOEMNAPIOK(int index);
   }
   /**
    * Protobuf type {@code _CityReputationRewardInfo}
@@ -97,9 +97,9 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       super(builder);
     }
     private _CityReputationRewardInfo() {
-      nKEIGBLMELD_ = emptyIntList();
-      rewardCityList_ = emptyIntList();
+      eHJFGNGHIKB_ = emptyIntList();
       type_ = 0;
+      fPOEMNAPIOK_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,83 +120,83 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.class, emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.Builder.class);
     }
 
-    public static final int NKEIGBLMELD_FIELD_NUMBER = 5;
+    public static final int EHJFGNGHIKB_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nKEIGBLMELD_ =
+    private com.google.protobuf.Internal.IntList eHJFGNGHIKB_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
-     * @return A list containing the nKEIGBLMELD.
+     * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
+     * @return A list containing the eHJFGNGHIKB.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getNKEIGBLMELDList() {
-      return nKEIGBLMELD_;
+        getEHJFGNGHIKBList() {
+      return eHJFGNGHIKB_;
     }
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
-     * @return The count of nKEIGBLMELD.
+     * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
+     * @return The count of eHJFGNGHIKB.
      */
-    public int getNKEIGBLMELDCount() {
-      return nKEIGBLMELD_.size();
+    public int getEHJFGNGHIKBCount() {
+      return eHJFGNGHIKB_.size();
     }
     /**
-     * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+     * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
      * @param index The index of the element to return.
-     * @return The nKEIGBLMELD at the given index.
+     * @return The eHJFGNGHIKB at the given index.
      */
-    public int getNKEIGBLMELD(int index) {
-      return nKEIGBLMELD_.getInt(index);
+    public int getEHJFGNGHIKB(int index) {
+      return eHJFGNGHIKB_.getInt(index);
     }
-    private int nKEIGBLMELDMemoizedSerializedSize = -1;
+    private int eHJFGNGHIKBMemoizedSerializedSize = -1;
 
-    public static final int REWARD_CITY_LIST_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList rewardCityList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 reward_city_list = 20000;</code>
-     * @return A list containing the rewardCityList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getRewardCityListList() {
-      return rewardCityList_;
-    }
-    /**
-     * <code>repeated uint32 reward_city_list = 20000;</code>
-     * @return The count of rewardCityList.
-     */
-    public int getRewardCityListCount() {
-      return rewardCityList_.size();
-    }
-    /**
-     * <code>repeated uint32 reward_city_list = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The rewardCityList at the given index.
-     */
-    public int getRewardCityList(int index) {
-      return rewardCityList_.getInt(index);
-    }
-    private int rewardCityListMemoizedSerializedSize = -1;
-
-    public static final int TYPE_FIELD_NUMBER = 6;
+    public static final int TYPE_FIELD_NUMBER = 10;
     private int type_ = 0;
     /**
-     * <code>._CityReputationRewardType type = 6;</code>
+     * <code>._CityReputationRewardType type = 10;</code>
      * @return The enum numeric value on the wire for type.
      */
     @java.lang.Override public int getTypeValue() {
       return type_;
     }
     /**
-     * <code>._CityReputationRewardType type = 6;</code>
+     * <code>._CityReputationRewardType type = 10;</code>
      * @return The type.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType getType() {
       emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType result = emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType.forNumber(type_);
       return result == null ? emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType.UNRECOGNIZED : result;
     }
+
+    public static final int FPOEMNAPIOK_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList fPOEMNAPIOK_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+     * @return A list containing the fPOEMNAPIOK.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getFPOEMNAPIOKList() {
+      return fPOEMNAPIOK_;
+    }
+    /**
+     * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+     * @return The count of fPOEMNAPIOK.
+     */
+    public int getFPOEMNAPIOKCount() {
+      return fPOEMNAPIOK_.size();
+    }
+    /**
+     * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+     * @param index The index of the element to return.
+     * @return The fPOEMNAPIOK at the given index.
+     */
+    public int getFPOEMNAPIOK(int index) {
+      return fPOEMNAPIOK_.getInt(index);
+    }
+    private int fPOEMNAPIOKMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -213,22 +213,22 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getNKEIGBLMELDList().size() > 0) {
-        output.writeUInt32NoTag(42);
-        output.writeUInt32NoTag(nKEIGBLMELDMemoizedSerializedSize);
+      if (getEHJFGNGHIKBList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(eHJFGNGHIKBMemoizedSerializedSize);
       }
-      for (int i = 0; i < nKEIGBLMELD_.size(); i++) {
-        output.writeUInt32NoTag(nKEIGBLMELD_.getInt(i));
+      for (int i = 0; i < eHJFGNGHIKB_.size(); i++) {
+        output.writeUInt32NoTag(eHJFGNGHIKB_.getInt(i));
       }
       if (type_ != emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType._CityReputationRewardType_REPUTATION_REWARD_NONE.getNumber()) {
-        output.writeEnum(6, type_);
+        output.writeEnum(10, type_);
       }
-      if (getRewardCityListList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(rewardCityListMemoizedSerializedSize);
+      if (getFPOEMNAPIOKList().size() > 0) {
+        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(fPOEMNAPIOKMemoizedSerializedSize);
       }
-      for (int i = 0; i < rewardCityList_.size(); i++) {
-        output.writeUInt32NoTag(rewardCityList_.getInt(i));
+      for (int i = 0; i < fPOEMNAPIOK_.size(); i++) {
+        output.writeUInt32NoTag(fPOEMNAPIOK_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -236,35 +236,35 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < nKEIGBLMELD_.size(); i++) {
+        for (int i = 0; i < eHJFGNGHIKB_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(nKEIGBLMELD_.getInt(i));
+            .computeUInt32SizeNoTag(eHJFGNGHIKB_.getInt(i));
         }
         size += dataSize;
-        if (!getNKEIGBLMELDList().isEmpty()) {
+        if (!getEHJFGNGHIKBList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        nKEIGBLMELDMemoizedSerializedSize = dataSize;
+        eHJFGNGHIKBMemoizedSerializedSize = dataSize;
       }
       if (type_ != emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType._CityReputationRewardType_REPUTATION_REWARD_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(6, type_);
+          .computeEnumSize(10, type_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < rewardCityList_.size(); i++) {
+        for (int i = 0; i < fPOEMNAPIOK_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(rewardCityList_.getInt(i));
+            .computeUInt32SizeNoTag(fPOEMNAPIOK_.getInt(i));
         }
         size += dataSize;
-        if (!getRewardCityListList().isEmpty()) {
-          size += 3;
+        if (!getFPOEMNAPIOKList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        rewardCityListMemoizedSerializedSize = dataSize;
+        fPOEMNAPIOKMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -290,11 +290,11 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo other = (emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo) obj;
 
-      if (!getNKEIGBLMELDList()
-          .equals(other.getNKEIGBLMELDList())) return false;
-      if (!getRewardCityListList()
-          .equals(other.getRewardCityListList())) return false;
+      if (!getEHJFGNGHIKBList()
+          .equals(other.getEHJFGNGHIKBList())) return false;
       if (type_ != other.type_) return false;
+      if (!getFPOEMNAPIOKList()
+          .equals(other.getFPOEMNAPIOKList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -306,16 +306,16 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getNKEIGBLMELDCount() > 0) {
-        hash = (37 * hash) + NKEIGBLMELD_FIELD_NUMBER;
-        hash = (53 * hash) + getNKEIGBLMELDList().hashCode();
-      }
-      if (getRewardCityListCount() > 0) {
-        hash = (37 * hash) + REWARD_CITY_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getRewardCityListList().hashCode();
+      if (getEHJFGNGHIKBCount() > 0) {
+        hash = (37 * hash) + EHJFGNGHIKB_FIELD_NUMBER;
+        hash = (53 * hash) + getEHJFGNGHIKBList().hashCode();
       }
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + type_;
+      if (getFPOEMNAPIOKCount() > 0) {
+        hash = (37 * hash) + FPOEMNAPIOK_FIELD_NUMBER;
+        hash = (53 * hash) + getFPOEMNAPIOKList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -447,9 +447,9 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nKEIGBLMELD_ = emptyIntList();
-        rewardCityList_ = emptyIntList();
+        eHJFGNGHIKB_ = emptyIntList();
         type_ = 0;
+        fPOEMNAPIOK_ = emptyIntList();
         return this;
       }
 
@@ -484,15 +484,15 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          nKEIGBLMELD_.makeImmutable();
-          result.nKEIGBLMELD_ = nKEIGBLMELD_;
+          eHJFGNGHIKB_.makeImmutable();
+          result.eHJFGNGHIKB_ = eHJFGNGHIKB_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          rewardCityList_.makeImmutable();
-          result.rewardCityList_ = rewardCityList_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.type_ = type_;
+          fPOEMNAPIOK_.makeImmutable();
+          result.fPOEMNAPIOK_ = fPOEMNAPIOK_;
         }
       }
 
@@ -508,30 +508,30 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo other) {
         if (other == emu.grasscutter.net.proto.CityReputationRewardInfo._CityReputationRewardInfo.getDefaultInstance()) return this;
-        if (!other.nKEIGBLMELD_.isEmpty()) {
-          if (nKEIGBLMELD_.isEmpty()) {
-            nKEIGBLMELD_ = other.nKEIGBLMELD_;
-            nKEIGBLMELD_.makeImmutable();
+        if (!other.eHJFGNGHIKB_.isEmpty()) {
+          if (eHJFGNGHIKB_.isEmpty()) {
+            eHJFGNGHIKB_ = other.eHJFGNGHIKB_;
+            eHJFGNGHIKB_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureNKEIGBLMELDIsMutable();
-            nKEIGBLMELD_.addAll(other.nKEIGBLMELD_);
-          }
-          onChanged();
-        }
-        if (!other.rewardCityList_.isEmpty()) {
-          if (rewardCityList_.isEmpty()) {
-            rewardCityList_ = other.rewardCityList_;
-            rewardCityList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureRewardCityListIsMutable();
-            rewardCityList_.addAll(other.rewardCityList_);
+            ensureEHJFGNGHIKBIsMutable();
+            eHJFGNGHIKB_.addAll(other.eHJFGNGHIKB_);
           }
           onChanged();
         }
         if (other.type_ != 0) {
           setTypeValue(other.getTypeValue());
+        }
+        if (!other.fPOEMNAPIOK_.isEmpty()) {
+          if (fPOEMNAPIOK_.isEmpty()) {
+            fPOEMNAPIOK_ = other.fPOEMNAPIOK_;
+            fPOEMNAPIOK_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureFPOEMNAPIOKIsMutable();
+            fPOEMNAPIOK_.addAll(other.fPOEMNAPIOK_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -557,43 +557,43 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 32: {
                 int v = input.readUInt32();
-                ensureNKEIGBLMELDIsMutable();
-                nKEIGBLMELD_.addInt(v);
+                ensureEHJFGNGHIKBIsMutable();
+                eHJFGNGHIKB_.addInt(v);
                 break;
-              } // case 40
-              case 42: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureNKEIGBLMELDIsMutable();
+                ensureEHJFGNGHIKBIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  nKEIGBLMELD_.addInt(input.readUInt32());
+                  eHJFGNGHIKB_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
-              case 48: {
+              } // case 34
+              case 80: {
                 type_ = input.readEnum();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 160000: {
+              } // case 80
+              case 112: {
                 int v = input.readUInt32();
-                ensureRewardCityListIsMutable();
-                rewardCityList_.addInt(v);
+                ensureFPOEMNAPIOKIsMutable();
+                fPOEMNAPIOK_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureRewardCityListIsMutable();
+                ensureFPOEMNAPIOKIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  rewardCityList_.addInt(input.readUInt32());
+                  fPOEMNAPIOK_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -611,195 +611,111 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList nKEIGBLMELD_ = emptyIntList();
-      private void ensureNKEIGBLMELDIsMutable() {
-        if (!nKEIGBLMELD_.isModifiable()) {
-          nKEIGBLMELD_ = makeMutableCopy(nKEIGBLMELD_);
+      private com.google.protobuf.Internal.IntList eHJFGNGHIKB_ = emptyIntList();
+      private void ensureEHJFGNGHIKBIsMutable() {
+        if (!eHJFGNGHIKB_.isModifiable()) {
+          eHJFGNGHIKB_ = makeMutableCopy(eHJFGNGHIKB_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
-       * @return A list containing the nKEIGBLMELD.
+       * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
+       * @return A list containing the eHJFGNGHIKB.
        */
       public java.util.List<java.lang.Integer>
-          getNKEIGBLMELDList() {
-        nKEIGBLMELD_.makeImmutable();
-        return nKEIGBLMELD_;
+          getEHJFGNGHIKBList() {
+        eHJFGNGHIKB_.makeImmutable();
+        return eHJFGNGHIKB_;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
-       * @return The count of nKEIGBLMELD.
+       * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
+       * @return The count of eHJFGNGHIKB.
        */
-      public int getNKEIGBLMELDCount() {
-        return nKEIGBLMELD_.size();
+      public int getEHJFGNGHIKBCount() {
+        return eHJFGNGHIKB_.size();
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
        * @param index The index of the element to return.
-       * @return The nKEIGBLMELD at the given index.
+       * @return The eHJFGNGHIKB at the given index.
        */
-      public int getNKEIGBLMELD(int index) {
-        return nKEIGBLMELD_.getInt(index);
+      public int getEHJFGNGHIKB(int index) {
+        return eHJFGNGHIKB_.getInt(index);
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
        * @param index The index to set the value at.
-       * @param value The nKEIGBLMELD to set.
+       * @param value The eHJFGNGHIKB to set.
        * @return This builder for chaining.
        */
-      public Builder setNKEIGBLMELD(
+      public Builder setEHJFGNGHIKB(
           int index, int value) {
 
-        ensureNKEIGBLMELDIsMutable();
-        nKEIGBLMELD_.setInt(index, value);
+        ensureEHJFGNGHIKBIsMutable();
+        eHJFGNGHIKB_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
-       * @param value The nKEIGBLMELD to add.
+       * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
+       * @param value The eHJFGNGHIKB to add.
        * @return This builder for chaining.
        */
-      public Builder addNKEIGBLMELD(int value) {
+      public Builder addEHJFGNGHIKB(int value) {
 
-        ensureNKEIGBLMELDIsMutable();
-        nKEIGBLMELD_.addInt(value);
+        ensureEHJFGNGHIKBIsMutable();
+        eHJFGNGHIKB_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
-       * @param values The nKEIGBLMELD to add.
+       * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
+       * @param values The eHJFGNGHIKB to add.
        * @return This builder for chaining.
        */
-      public Builder addAllNKEIGBLMELD(
+      public Builder addAllEHJFGNGHIKB(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureNKEIGBLMELDIsMutable();
+        ensureEHJFGNGHIKBIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, nKEIGBLMELD_);
+            values, eHJFGNGHIKB_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 NKEIGBLMELD = 5;</code>
+       * <code>repeated uint32 EHJFGNGHIKB = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNKEIGBLMELD() {
-        nKEIGBLMELD_ = emptyIntList();
+      public Builder clearEHJFGNGHIKB() {
+        eHJFGNGHIKB_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList rewardCityList_ = emptyIntList();
-      private void ensureRewardCityListIsMutable() {
-        if (!rewardCityList_.isModifiable()) {
-          rewardCityList_ = makeMutableCopy(rewardCityList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 reward_city_list = 20000;</code>
-       * @return A list containing the rewardCityList.
-       */
-      public java.util.List<java.lang.Integer>
-          getRewardCityListList() {
-        rewardCityList_.makeImmutable();
-        return rewardCityList_;
-      }
-      /**
-       * <code>repeated uint32 reward_city_list = 20000;</code>
-       * @return The count of rewardCityList.
-       */
-      public int getRewardCityListCount() {
-        return rewardCityList_.size();
-      }
-      /**
-       * <code>repeated uint32 reward_city_list = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The rewardCityList at the given index.
-       */
-      public int getRewardCityList(int index) {
-        return rewardCityList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 reward_city_list = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The rewardCityList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRewardCityList(
-          int index, int value) {
-
-        ensureRewardCityListIsMutable();
-        rewardCityList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 reward_city_list = 20000;</code>
-       * @param value The rewardCityList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addRewardCityList(int value) {
-
-        ensureRewardCityListIsMutable();
-        rewardCityList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 reward_city_list = 20000;</code>
-       * @param values The rewardCityList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllRewardCityList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureRewardCityListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, rewardCityList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 reward_city_list = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRewardCityList() {
-        rewardCityList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
       private int type_ = 0;
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @return The enum numeric value on the wire for type.
        */
       @java.lang.Override public int getTypeValue() {
         return type_;
       }
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @param value The enum numeric value on the wire for type to set.
        * @return This builder for chaining.
        */
       public Builder setTypeValue(int value) {
         type_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -808,25 +724,109 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
         return result == null ? emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @param value The type to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setType(emu.grasscutter.net.proto.CityReputationRewardType._CityReputationRewardType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         type_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>._CityReputationRewardType type = 6;</code>
+       * <code>._CityReputationRewardType type = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         type_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList fPOEMNAPIOK_ = emptyIntList();
+      private void ensureFPOEMNAPIOKIsMutable() {
+        if (!fPOEMNAPIOK_.isModifiable()) {
+          fPOEMNAPIOK_ = makeMutableCopy(fPOEMNAPIOK_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+       * @return A list containing the fPOEMNAPIOK.
+       */
+      public java.util.List<java.lang.Integer>
+          getFPOEMNAPIOKList() {
+        fPOEMNAPIOK_.makeImmutable();
+        return fPOEMNAPIOK_;
+      }
+      /**
+       * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+       * @return The count of fPOEMNAPIOK.
+       */
+      public int getFPOEMNAPIOKCount() {
+        return fPOEMNAPIOK_.size();
+      }
+      /**
+       * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+       * @param index The index of the element to return.
+       * @return The fPOEMNAPIOK at the given index.
+       */
+      public int getFPOEMNAPIOK(int index) {
+        return fPOEMNAPIOK_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+       * @param index The index to set the value at.
+       * @param value The fPOEMNAPIOK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFPOEMNAPIOK(
+          int index, int value) {
+
+        ensureFPOEMNAPIOKIsMutable();
+        fPOEMNAPIOK_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+       * @param value The fPOEMNAPIOK to add.
+       * @return This builder for chaining.
+       */
+      public Builder addFPOEMNAPIOK(int value) {
+
+        ensureFPOEMNAPIOKIsMutable();
+        fPOEMNAPIOK_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+       * @param values The fPOEMNAPIOK to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllFPOEMNAPIOK(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureFPOEMNAPIOKIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, fPOEMNAPIOK_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FPOEMNAPIOK = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFPOEMNAPIOK() {
+        fPOEMNAPIOK_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -897,11 +897,11 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\037_CityReputationRewardInfo.proto\032\037_City" +
-      "ReputationRewardType.proto\"v\n\031_CityReput" +
-      "ationRewardInfo\022\023\n\013NKEIGBLMELD\030\005 \003(\r\022\032\n\020" +
-      "reward_city_list\030\240\234\001 \003(\r\022(\n\004type\030\006 \001(\0162\032" +
-      "._CityReputationRewardTypeB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "ReputationRewardType.proto\"o\n\031_CityReput" +
+      "ationRewardInfo\022\023\n\013EHJFGNGHIKB\030\004 \003(\r\022(\n\004" +
+      "type\030\n \001(\0162\032._CityReputationRewardType\022\023" +
+      "\n\013FPOEMNAPIOK\030\016 \003(\rB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -913,7 +913,7 @@ public final class CityReputationRewardInfo extends com.google.protobuf.Generate
     internal_static__CityReputationRewardInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__CityReputationRewardInfo_descriptor,
-        new java.lang.String[] { "NKEIGBLMELD", "RewardCityList", "Type", });
+        new java.lang.String[] { "EHJFGNGHIKB", "Type", "FPOEMNAPIOK", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.CityReputationRewardType.getDescriptor();
   }

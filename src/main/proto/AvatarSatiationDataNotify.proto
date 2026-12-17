@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "AvatarSatiationData.proto";
 
+// CmdId: 9276
 message AvatarSatiationDataNotify {
-  repeated AvatarSatiationData satiation_data_list = 5;
+  repeated AvatarSatiationData satiation_data_list = 2;
 }

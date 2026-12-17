@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 514
+message HomeDeleteBlueprintRsp {
+  int32 retcode = 11;
+  uint32 slot_id = 15;
+}

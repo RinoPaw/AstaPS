@@ -31,25 +31,25 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Item item = 12;</code>
+     * <code>uint32 reason = 3;</code>
+     * @return The reason.
+     */
+    int getReason();
+
+    /**
+     * <code>.Item item = 10;</code>
      * @return Whether the item field is set.
      */
     boolean hasItem();
     /**
-     * <code>.Item item = 12;</code>
+     * <code>.Item item = 10;</code>
      * @return The item.
      */
     emu.grasscutter.net.proto.ItemOuterClass.Item getItem();
     /**
-     * <code>.Item item = 12;</code>
+     * <code>.Item item = 10;</code>
      */
     emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemOrBuilder();
-
-    /**
-     * <code>uint32 reason = 15;</code>
-     * @return The reason.
-     */
-    int getReason();
   }
   /**
    * Protobuf type {@code _ChestExtraItem}
@@ -94,10 +94,21 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int ITEM_FIELD_NUMBER = 12;
+    public static final int REASON_FIELD_NUMBER = 3;
+    private int reason_ = 0;
+    /**
+     * <code>uint32 reason = 3;</code>
+     * @return The reason.
+     */
+    @java.lang.Override
+    public int getReason() {
+      return reason_;
+    }
+
+    public static final int ITEM_FIELD_NUMBER = 10;
     private emu.grasscutter.net.proto.ItemOuterClass.Item item_;
     /**
-     * <code>.Item item = 12;</code>
+     * <code>.Item item = 10;</code>
      * @return Whether the item field is set.
      */
     @java.lang.Override
@@ -105,7 +116,7 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Item item = 12;</code>
+     * <code>.Item item = 10;</code>
      * @return The item.
      */
     @java.lang.Override
@@ -113,22 +124,11 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
       return item_ == null ? emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance() : item_;
     }
     /**
-     * <code>.Item item = 12;</code>
+     * <code>.Item item = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemOrBuilder() {
       return item_ == null ? emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance() : item_;
-    }
-
-    public static final int REASON_FIELD_NUMBER = 15;
-    private int reason_ = 0;
-    /**
-     * <code>uint32 reason = 15;</code>
-     * @return The reason.
-     */
-    @java.lang.Override
-    public int getReason() {
-      return reason_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -145,23 +145,23 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getItem());
-      }
       if (reason_ != 0) {
-        output.writeUInt32(15, reason_);
+        output.writeUInt32(3, reason_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(10, getItem());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getItem());
-      }
       if (reason_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, reason_);
+          .computeUInt32Size(3, reason_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, getItem());
       }
       return size;
     }
@@ -187,13 +187,13 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem other = (emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem) obj;
 
+      if (getReason()
+          != other.getReason()) return false;
       if (hasItem() != other.hasItem()) return false;
       if (hasItem()) {
         if (!getItem()
             .equals(other.getItem())) return false;
       }
-      if (getReason()
-          != other.getReason()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + REASON_FIELD_NUMBER;
+      hash = (53 * hash) + getReason();
       if (hasItem()) {
         hash = (37 * hash) + ITEM_FIELD_NUMBER;
         hash = (53 * hash) + getItem().hashCode();
       }
-      hash = (37 * hash) + REASON_FIELD_NUMBER;
-      hash = (53 * hash) + getReason();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -348,12 +348,12 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        reason_ = 0;
         item_ = null;
         if (itemBuilder_ != null) {
           itemBuilder_.dispose();
           itemBuilder_ = null;
         }
-        reason_ = 0;
         return this;
       }
 
@@ -387,15 +387,15 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
 
       private void buildPartial0(emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.reason_ = reason_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.item_ = itemBuilder_ == null
               ? item_
               : itemBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.reason_ = reason_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +412,11 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem other) {
         if (other == emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.getDefaultInstance()) return this;
-        if (other.hasItem()) {
-          mergeItem(other.getItem());
-        }
         if (other.getReason() != 0) {
           setReason(other.getReason());
+        }
+        if (other.hasItem()) {
+          mergeItem(other.getItem());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -442,18 +442,18 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 98: {
+              case 24: {
+                reason_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 24
+              case 82: {
                 input.readMessage(
                     internalGetItemFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 98
-              case 120: {
-                reason_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -471,18 +471,50 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
+      private int reason_ ;
+      /**
+       * <code>uint32 reason = 3;</code>
+       * @return The reason.
+       */
+      @java.lang.Override
+      public int getReason() {
+        return reason_;
+      }
+      /**
+       * <code>uint32 reason = 3;</code>
+       * @param value The reason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReason(int value) {
+
+        reason_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reason = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReason() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        reason_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.ItemOuterClass.Item item_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> itemBuilder_;
       /**
-       * <code>.Item item = 12;</code>
+       * <code>.Item item = 10;</code>
        * @return Whether the item field is set.
        */
       public boolean hasItem() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Item item = 12;</code>
+       * <code>.Item item = 10;</code>
        * @return The item.
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item getItem() {
@@ -493,7 +525,7 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.Item item = 12;</code>
+       * <code>.Item item = 10;</code>
        */
       public Builder setItem(emu.grasscutter.net.proto.ItemOuterClass.Item value) {
         if (itemBuilder_ == null) {
@@ -502,12 +534,12 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
         } else {
           itemBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Item item = 12;</code>
+       * <code>.Item item = 10;</code>
        */
       public Builder setItem(
           emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
@@ -516,16 +548,16 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
         } else {
           itemBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Item item = 12;</code>
+       * <code>.Item item = 10;</code>
        */
       public Builder mergeItem(emu.grasscutter.net.proto.ItemOuterClass.Item value) {
         if (itemBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             item_ != null &&
             item_ != emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance()) {
             getItemBuilder().mergeFrom(value);
@@ -536,16 +568,16 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
           itemBuilder_.mergeFrom(value);
         }
         if (item_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Item item = 12;</code>
+       * <code>.Item item = 10;</code>
        */
       public Builder clearItem() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         item_ = null;
         if (itemBuilder_ != null) {
           itemBuilder_.dispose();
@@ -555,15 +587,15 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.Item item = 12;</code>
+       * <code>.Item item = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder getItemBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetItemFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Item item = 12;</code>
+       * <code>.Item item = 10;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemOrBuilder() {
         if (itemBuilder_ != null) {
@@ -574,7 +606,7 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.Item item = 12;</code>
+       * <code>.Item item = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
@@ -588,38 +620,6 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
           item_ = null;
         }
         return itemBuilder_;
-      }
-
-      private int reason_ ;
-      /**
-       * <code>uint32 reason = 15;</code>
-       * @return The reason.
-       */
-      @java.lang.Override
-      public int getReason() {
-        return reason_;
-      }
-      /**
-       * <code>uint32 reason = 15;</code>
-       * @param value The reason to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReason(int value) {
-
-        reason_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 reason = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReason() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        reason_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:_ChestExtraItem)
@@ -688,8 +688,8 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\025_ChestExtraItem.proto\032\nItem.proto\"6\n\017_" +
-      "ChestExtraItem\022\023\n\004item\030\014 \001(\0132\005.Item\022\016\n\006r" +
-      "eason\030\017 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "ChestExtraItem\022\016\n\006reason\030\003 \001(\r\022\023\n\004item\030\n" +
+      " \001(\0132\005.ItemB\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -702,7 +702,7 @@ public final class ChestExtraItem extends com.google.protobuf.GeneratedFile {
     internal_static__ChestExtraItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ChestExtraItem_descriptor,
-        new java.lang.String[] { "Item", "Reason", });
+        new java.lang.String[] { "Reason", "Item", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemOuterClass.getDescriptor();
   }

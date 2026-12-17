@@ -31,30 +31,6 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> 
-        getBoatStageInfoListList();
-    /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo getBoatStageInfoList(int index);
-    /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    int getBoatStageInfoListCount();
-    /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> 
-        getBoatStageInfoListOrBuilderList();
-    /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder getBoatStageInfoListOrBuilder(
-        int index);
-
-    /**
      * <code>repeated .SummerTimeV2DungeonStageInfo dungeon_stage_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo> 
@@ -79,22 +55,46 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
         int index);
 
     /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> 
+        getBoatStageInfoListList();
+    /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo getBoatStageInfoList(int index);
+    /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    int getBoatStageInfoListCount();
+    /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> 
+        getBoatStageInfoListOrBuilderList();
+    /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder getBoatStageInfoListOrBuilder(
+        int index);
+
+    /**
      * <code>bool is_content_closed = 3;</code>
      * @return The isContentClosed.
      */
     boolean getIsContentClosed();
 
     /**
-     * <code>uint32 cur_dungeon_reward_limit = 5;</code>
-     * @return The curDungeonRewardLimit.
-     */
-    int getCurDungeonRewardLimit();
-
-    /**
      * <code>uint32 taken_reward_count = 4;</code>
      * @return The takenRewardCount.
      */
     int getTakenRewardCount();
+
+    /**
+     * <code>uint32 cur_dungeon_reward_limit = 5;</code>
+     * @return The curDungeonRewardLimit.
+     */
+    int getCurDungeonRewardLimit();
   }
   /**
    * Protobuf type {@code SummerTimeV2DetailInfo}
@@ -118,8 +118,8 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       super(builder);
     }
     private SummerTimeV2DetailInfo() {
-      boatStageInfoList_ = java.util.Collections.emptyList();
       dungeonStageInfoList_ = java.util.Collections.emptyList();
+      boatStageInfoList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -138,47 +138,6 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       return emu.grasscutter.net.proto.SummerTimeV2DetailInfoOuterClass.internal_static_SummerTimeV2DetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.SummerTimeV2DetailInfoOuterClass.SummerTimeV2DetailInfo.class, emu.grasscutter.net.proto.SummerTimeV2DetailInfoOuterClass.SummerTimeV2DetailInfo.Builder.class);
-    }
-
-    public static final int BOAT_STAGE_INFO_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> boatStageInfoList_;
-    /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> getBoatStageInfoListList() {
-      return boatStageInfoList_;
-    }
-    /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> 
-        getBoatStageInfoListOrBuilderList() {
-      return boatStageInfoList_;
-    }
-    /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    @java.lang.Override
-    public int getBoatStageInfoListCount() {
-      return boatStageInfoList_.size();
-    }
-    /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo getBoatStageInfoList(int index) {
-      return boatStageInfoList_.get(index);
-    }
-    /**
-     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder getBoatStageInfoListOrBuilder(
-        int index) {
-      return boatStageInfoList_.get(index);
     }
 
     public static final int DUNGEON_STAGE_INFO_LIST_FIELD_NUMBER = 1;
@@ -222,6 +181,47 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       return dungeonStageInfoList_.get(index);
     }
 
+    public static final int BOAT_STAGE_INFO_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> boatStageInfoList_;
+    /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> getBoatStageInfoListList() {
+      return boatStageInfoList_;
+    }
+    /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> 
+        getBoatStageInfoListOrBuilderList() {
+      return boatStageInfoList_;
+    }
+    /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    @java.lang.Override
+    public int getBoatStageInfoListCount() {
+      return boatStageInfoList_.size();
+    }
+    /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo getBoatStageInfoList(int index) {
+      return boatStageInfoList_.get(index);
+    }
+    /**
+     * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder getBoatStageInfoListOrBuilder(
+        int index) {
+      return boatStageInfoList_.get(index);
+    }
+
     public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 3;
     private boolean isContentClosed_ = false;
     /**
@@ -233,17 +233,6 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       return isContentClosed_;
     }
 
-    public static final int CUR_DUNGEON_REWARD_LIMIT_FIELD_NUMBER = 5;
-    private int curDungeonRewardLimit_ = 0;
-    /**
-     * <code>uint32 cur_dungeon_reward_limit = 5;</code>
-     * @return The curDungeonRewardLimit.
-     */
-    @java.lang.Override
-    public int getCurDungeonRewardLimit() {
-      return curDungeonRewardLimit_;
-    }
-
     public static final int TAKEN_REWARD_COUNT_FIELD_NUMBER = 4;
     private int takenRewardCount_ = 0;
     /**
@@ -253,6 +242,17 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
     @java.lang.Override
     public int getTakenRewardCount() {
       return takenRewardCount_;
+    }
+
+    public static final int CUR_DUNGEON_REWARD_LIMIT_FIELD_NUMBER = 5;
+    private int curDungeonRewardLimit_ = 0;
+    /**
+     * <code>uint32 cur_dungeon_reward_limit = 5;</code>
+     * @return The curDungeonRewardLimit.
+     */
+    @java.lang.Override
+    public int getCurDungeonRewardLimit() {
+      return curDungeonRewardLimit_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -342,16 +342,16 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.SummerTimeV2DetailInfoOuterClass.SummerTimeV2DetailInfo other = (emu.grasscutter.net.proto.SummerTimeV2DetailInfoOuterClass.SummerTimeV2DetailInfo) obj;
 
-      if (!getBoatStageInfoListList()
-          .equals(other.getBoatStageInfoListList())) return false;
       if (!getDungeonStageInfoListList()
           .equals(other.getDungeonStageInfoListList())) return false;
+      if (!getBoatStageInfoListList()
+          .equals(other.getBoatStageInfoListList())) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
-      if (getCurDungeonRewardLimit()
-          != other.getCurDungeonRewardLimit()) return false;
       if (getTakenRewardCount()
           != other.getTakenRewardCount()) return false;
+      if (getCurDungeonRewardLimit()
+          != other.getCurDungeonRewardLimit()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -363,21 +363,21 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getBoatStageInfoListCount() > 0) {
-        hash = (37 * hash) + BOAT_STAGE_INFO_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getBoatStageInfoListList().hashCode();
-      }
       if (getDungeonStageInfoListCount() > 0) {
         hash = (37 * hash) + DUNGEON_STAGE_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDungeonStageInfoListList().hashCode();
       }
+      if (getBoatStageInfoListCount() > 0) {
+        hash = (37 * hash) + BOAT_STAGE_INFO_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getBoatStageInfoListList().hashCode();
+      }
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
-      hash = (37 * hash) + CUR_DUNGEON_REWARD_LIMIT_FIELD_NUMBER;
-      hash = (53 * hash) + getCurDungeonRewardLimit();
       hash = (37 * hash) + TAKEN_REWARD_COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getTakenRewardCount();
+      hash = (37 * hash) + CUR_DUNGEON_REWARD_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + getCurDungeonRewardLimit();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -509,23 +509,23 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (boatStageInfoListBuilder_ == null) {
-          boatStageInfoList_ = java.util.Collections.emptyList();
-        } else {
-          boatStageInfoList_ = null;
-          boatStageInfoListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
         if (dungeonStageInfoListBuilder_ == null) {
           dungeonStageInfoList_ = java.util.Collections.emptyList();
         } else {
           dungeonStageInfoList_ = null;
           dungeonStageInfoListBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (boatStageInfoListBuilder_ == null) {
+          boatStageInfoList_ = java.util.Collections.emptyList();
+        } else {
+          boatStageInfoList_ = null;
+          boatStageInfoListBuilder_.clear();
+        }
         bitField0_ = (bitField0_ & ~0x00000002);
         isContentClosed_ = false;
-        curDungeonRewardLimit_ = 0;
         takenRewardCount_ = 0;
+        curDungeonRewardLimit_ = 0;
         return this;
       }
 
@@ -559,23 +559,23 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.SummerTimeV2DetailInfoOuterClass.SummerTimeV2DetailInfo result) {
-        if (boatStageInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            boatStageInfoList_ = java.util.Collections.unmodifiableList(boatStageInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.boatStageInfoList_ = boatStageInfoList_;
-        } else {
-          result.boatStageInfoList_ = boatStageInfoListBuilder_.build();
-        }
         if (dungeonStageInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             dungeonStageInfoList_ = java.util.Collections.unmodifiableList(dungeonStageInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.dungeonStageInfoList_ = dungeonStageInfoList_;
         } else {
           result.dungeonStageInfoList_ = dungeonStageInfoListBuilder_.build();
+        }
+        if (boatStageInfoListBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            boatStageInfoList_ = java.util.Collections.unmodifiableList(boatStageInfoList_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.boatStageInfoList_ = boatStageInfoList_;
+        } else {
+          result.boatStageInfoList_ = boatStageInfoListBuilder_.build();
         }
       }
 
@@ -585,10 +585,10 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
           result.isContentClosed_ = isContentClosed_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.curDungeonRewardLimit_ = curDungeonRewardLimit_;
+          result.takenRewardCount_ = takenRewardCount_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.takenRewardCount_ = takenRewardCount_;
+          result.curDungeonRewardLimit_ = curDungeonRewardLimit_;
         }
       }
 
@@ -604,37 +604,11 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SummerTimeV2DetailInfoOuterClass.SummerTimeV2DetailInfo other) {
         if (other == emu.grasscutter.net.proto.SummerTimeV2DetailInfoOuterClass.SummerTimeV2DetailInfo.getDefaultInstance()) return this;
-        if (boatStageInfoListBuilder_ == null) {
-          if (!other.boatStageInfoList_.isEmpty()) {
-            if (boatStageInfoList_.isEmpty()) {
-              boatStageInfoList_ = other.boatStageInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureBoatStageInfoListIsMutable();
-              boatStageInfoList_.addAll(other.boatStageInfoList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.boatStageInfoList_.isEmpty()) {
-            if (boatStageInfoListBuilder_.isEmpty()) {
-              boatStageInfoListBuilder_.dispose();
-              boatStageInfoListBuilder_ = null;
-              boatStageInfoList_ = other.boatStageInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              boatStageInfoListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetBoatStageInfoListFieldBuilder() : null;
-            } else {
-              boatStageInfoListBuilder_.addAllMessages(other.boatStageInfoList_);
-            }
-          }
-        }
         if (dungeonStageInfoListBuilder_ == null) {
           if (!other.dungeonStageInfoList_.isEmpty()) {
             if (dungeonStageInfoList_.isEmpty()) {
               dungeonStageInfoList_ = other.dungeonStageInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureDungeonStageInfoListIsMutable();
               dungeonStageInfoList_.addAll(other.dungeonStageInfoList_);
@@ -647,7 +621,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
               dungeonStageInfoListBuilder_.dispose();
               dungeonStageInfoListBuilder_ = null;
               dungeonStageInfoList_ = other.dungeonStageInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               dungeonStageInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetDungeonStageInfoListFieldBuilder() : null;
@@ -656,14 +630,40 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
             }
           }
         }
+        if (boatStageInfoListBuilder_ == null) {
+          if (!other.boatStageInfoList_.isEmpty()) {
+            if (boatStageInfoList_.isEmpty()) {
+              boatStageInfoList_ = other.boatStageInfoList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureBoatStageInfoListIsMutable();
+              boatStageInfoList_.addAll(other.boatStageInfoList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.boatStageInfoList_.isEmpty()) {
+            if (boatStageInfoListBuilder_.isEmpty()) {
+              boatStageInfoListBuilder_.dispose();
+              boatStageInfoListBuilder_ = null;
+              boatStageInfoList_ = other.boatStageInfoList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              boatStageInfoListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetBoatStageInfoListFieldBuilder() : null;
+            } else {
+              boatStageInfoListBuilder_.addAllMessages(other.boatStageInfoList_);
+            }
+          }
+        }
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
         }
-        if (other.getCurDungeonRewardLimit() != 0) {
-          setCurDungeonRewardLimit(other.getCurDungeonRewardLimit());
-        }
         if (other.getTakenRewardCount() != 0) {
           setTakenRewardCount(other.getTakenRewardCount());
+        }
+        if (other.getCurDungeonRewardLimit() != 0) {
+          setCurDungeonRewardLimit(other.getCurDungeonRewardLimit());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -722,12 +722,12 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
               } // case 24
               case 32: {
                 takenRewardCount_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 curDungeonRewardLimit_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -747,246 +747,12 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> boatStageInfoList_ =
-        java.util.Collections.emptyList();
-      private void ensureBoatStageInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          boatStageInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo>(boatStageInfoList_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> boatStageInfoListBuilder_;
-
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> getBoatStageInfoListList() {
-        if (boatStageInfoListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(boatStageInfoList_);
-        } else {
-          return boatStageInfoListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public int getBoatStageInfoListCount() {
-        if (boatStageInfoListBuilder_ == null) {
-          return boatStageInfoList_.size();
-        } else {
-          return boatStageInfoListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo getBoatStageInfoList(int index) {
-        if (boatStageInfoListBuilder_ == null) {
-          return boatStageInfoList_.get(index);
-        } else {
-          return boatStageInfoListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public Builder setBoatStageInfoList(
-          int index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo value) {
-        if (boatStageInfoListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureBoatStageInfoListIsMutable();
-          boatStageInfoList_.set(index, value);
-          onChanged();
-        } else {
-          boatStageInfoListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public Builder setBoatStageInfoList(
-          int index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder builderForValue) {
-        if (boatStageInfoListBuilder_ == null) {
-          ensureBoatStageInfoListIsMutable();
-          boatStageInfoList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          boatStageInfoListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public Builder addBoatStageInfoList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo value) {
-        if (boatStageInfoListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureBoatStageInfoListIsMutable();
-          boatStageInfoList_.add(value);
-          onChanged();
-        } else {
-          boatStageInfoListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public Builder addBoatStageInfoList(
-          int index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo value) {
-        if (boatStageInfoListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureBoatStageInfoListIsMutable();
-          boatStageInfoList_.add(index, value);
-          onChanged();
-        } else {
-          boatStageInfoListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public Builder addBoatStageInfoList(
-          emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder builderForValue) {
-        if (boatStageInfoListBuilder_ == null) {
-          ensureBoatStageInfoListIsMutable();
-          boatStageInfoList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          boatStageInfoListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public Builder addBoatStageInfoList(
-          int index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder builderForValue) {
-        if (boatStageInfoListBuilder_ == null) {
-          ensureBoatStageInfoListIsMutable();
-          boatStageInfoList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          boatStageInfoListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public Builder addAllBoatStageInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> values) {
-        if (boatStageInfoListBuilder_ == null) {
-          ensureBoatStageInfoListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, boatStageInfoList_);
-          onChanged();
-        } else {
-          boatStageInfoListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public Builder clearBoatStageInfoList() {
-        if (boatStageInfoListBuilder_ == null) {
-          boatStageInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          boatStageInfoListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public Builder removeBoatStageInfoList(int index) {
-        if (boatStageInfoListBuilder_ == null) {
-          ensureBoatStageInfoListIsMutable();
-          boatStageInfoList_.remove(index);
-          onChanged();
-        } else {
-          boatStageInfoListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder getBoatStageInfoListBuilder(
-          int index) {
-        return internalGetBoatStageInfoListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder getBoatStageInfoListOrBuilder(
-          int index) {
-        if (boatStageInfoListBuilder_ == null) {
-          return boatStageInfoList_.get(index);  } else {
-          return boatStageInfoListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> 
-           getBoatStageInfoListOrBuilderList() {
-        if (boatStageInfoListBuilder_ != null) {
-          return boatStageInfoListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(boatStageInfoList_);
-        }
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder addBoatStageInfoListBuilder() {
-        return internalGetBoatStageInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder addBoatStageInfoListBuilder(
-          int index) {
-        return internalGetBoatStageInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder> 
-           getBoatStageInfoListBuilderList() {
-        return internalGetBoatStageInfoListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> 
-          internalGetBoatStageInfoListFieldBuilder() {
-        if (boatStageInfoListBuilder_ == null) {
-          boatStageInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder>(
-                  boatStageInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          boatStageInfoList_ = null;
-        }
-        return boatStageInfoListBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo> dungeonStageInfoList_ =
         java.util.Collections.emptyList();
       private void ensureDungeonStageInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           dungeonStageInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo>(dungeonStageInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -1130,7 +896,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       public Builder clearDungeonStageInfoList() {
         if (dungeonStageInfoListBuilder_ == null) {
           dungeonStageInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           dungeonStageInfoListBuilder_.clear();
@@ -1207,12 +973,246 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
           dungeonStageInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo, emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfo.Builder, emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.SummerTimeV2DungeonStageInfoOrBuilder>(
                   dungeonStageInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           dungeonStageInfoList_ = null;
         }
         return dungeonStageInfoListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> boatStageInfoList_ =
+        java.util.Collections.emptyList();
+      private void ensureBoatStageInfoListIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          boatStageInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo>(boatStageInfoList_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> boatStageInfoListBuilder_;
+
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> getBoatStageInfoListList() {
+        if (boatStageInfoListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(boatStageInfoList_);
+        } else {
+          return boatStageInfoListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public int getBoatStageInfoListCount() {
+        if (boatStageInfoListBuilder_ == null) {
+          return boatStageInfoList_.size();
+        } else {
+          return boatStageInfoListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo getBoatStageInfoList(int index) {
+        if (boatStageInfoListBuilder_ == null) {
+          return boatStageInfoList_.get(index);
+        } else {
+          return boatStageInfoListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public Builder setBoatStageInfoList(
+          int index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo value) {
+        if (boatStageInfoListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureBoatStageInfoListIsMutable();
+          boatStageInfoList_.set(index, value);
+          onChanged();
+        } else {
+          boatStageInfoListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public Builder setBoatStageInfoList(
+          int index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder builderForValue) {
+        if (boatStageInfoListBuilder_ == null) {
+          ensureBoatStageInfoListIsMutable();
+          boatStageInfoList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          boatStageInfoListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public Builder addBoatStageInfoList(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo value) {
+        if (boatStageInfoListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureBoatStageInfoListIsMutable();
+          boatStageInfoList_.add(value);
+          onChanged();
+        } else {
+          boatStageInfoListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public Builder addBoatStageInfoList(
+          int index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo value) {
+        if (boatStageInfoListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureBoatStageInfoListIsMutable();
+          boatStageInfoList_.add(index, value);
+          onChanged();
+        } else {
+          boatStageInfoListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public Builder addBoatStageInfoList(
+          emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder builderForValue) {
+        if (boatStageInfoListBuilder_ == null) {
+          ensureBoatStageInfoListIsMutable();
+          boatStageInfoList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          boatStageInfoListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public Builder addBoatStageInfoList(
+          int index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder builderForValue) {
+        if (boatStageInfoListBuilder_ == null) {
+          ensureBoatStageInfoListIsMutable();
+          boatStageInfoList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          boatStageInfoListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public Builder addAllBoatStageInfoList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo> values) {
+        if (boatStageInfoListBuilder_ == null) {
+          ensureBoatStageInfoListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, boatStageInfoList_);
+          onChanged();
+        } else {
+          boatStageInfoListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public Builder clearBoatStageInfoList() {
+        if (boatStageInfoListBuilder_ == null) {
+          boatStageInfoList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          boatStageInfoListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public Builder removeBoatStageInfoList(int index) {
+        if (boatStageInfoListBuilder_ == null) {
+          ensureBoatStageInfoListIsMutable();
+          boatStageInfoList_.remove(index);
+          onChanged();
+        } else {
+          boatStageInfoListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder getBoatStageInfoListBuilder(
+          int index) {
+        return internalGetBoatStageInfoListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder getBoatStageInfoListOrBuilder(
+          int index) {
+        if (boatStageInfoListBuilder_ == null) {
+          return boatStageInfoList_.get(index);  } else {
+          return boatStageInfoListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> 
+           getBoatStageInfoListOrBuilderList() {
+        if (boatStageInfoListBuilder_ != null) {
+          return boatStageInfoListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(boatStageInfoList_);
+        }
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder addBoatStageInfoListBuilder() {
+        return internalGetBoatStageInfoListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder addBoatStageInfoListBuilder(
+          int index) {
+        return internalGetBoatStageInfoListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .SummerTimeV2BoatStageInfo boat_stage_info_list = 2;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder> 
+           getBoatStageInfoListBuilderList() {
+        return internalGetBoatStageInfoListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder> 
+          internalGetBoatStageInfoListFieldBuilder() {
+        if (boatStageInfoListBuilder_ == null) {
+          boatStageInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfoOrBuilder>(
+                  boatStageInfoList_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          boatStageInfoList_ = null;
+        }
+        return boatStageInfoListBuilder_;
       }
 
       private boolean isContentClosed_ ;
@@ -1247,38 +1247,6 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private int curDungeonRewardLimit_ ;
-      /**
-       * <code>uint32 cur_dungeon_reward_limit = 5;</code>
-       * @return The curDungeonRewardLimit.
-       */
-      @java.lang.Override
-      public int getCurDungeonRewardLimit() {
-        return curDungeonRewardLimit_;
-      }
-      /**
-       * <code>uint32 cur_dungeon_reward_limit = 5;</code>
-       * @param value The curDungeonRewardLimit to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurDungeonRewardLimit(int value) {
-
-        curDungeonRewardLimit_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cur_dungeon_reward_limit = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCurDungeonRewardLimit() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        curDungeonRewardLimit_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int takenRewardCount_ ;
       /**
        * <code>uint32 taken_reward_count = 4;</code>
@@ -1296,7 +1264,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       public Builder setTakenRewardCount(int value) {
 
         takenRewardCount_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1305,8 +1273,40 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearTakenRewardCount() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         takenRewardCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int curDungeonRewardLimit_ ;
+      /**
+       * <code>uint32 cur_dungeon_reward_limit = 5;</code>
+       * @return The curDungeonRewardLimit.
+       */
+      @java.lang.Override
+      public int getCurDungeonRewardLimit() {
+        return curDungeonRewardLimit_;
+      }
+      /**
+       * <code>uint32 cur_dungeon_reward_limit = 5;</code>
+       * @param value The curDungeonRewardLimit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurDungeonRewardLimit(int value) {
+
+        curDungeonRewardLimit_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_dungeon_reward_limit = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurDungeonRewardLimit() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        curDungeonRewardLimit_ = 0;
         onChanged();
         return this;
       }
@@ -1379,13 +1379,14 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
       "\n\034SummerTimeV2DetailInfo.proto\032\037SummerTi" +
       "meV2BoatStageInfo.proto\032\"SummerTimeV2Dun" +
       "geonStageInfo.proto\"\353\001\n\026SummerTimeV2Deta" +
-      "ilInfo\0228\n\024boat_stage_info_list\030\002 \003(\0132\032.S" +
-      "ummerTimeV2BoatStageInfo\022>\n\027dungeon_stag" +
-      "e_info_list\030\001 \003(\0132\035.SummerTimeV2DungeonS" +
-      "tageInfo\022\031\n\021is_content_closed\030\003 \001(\010\022 \n\030c" +
-      "ur_dungeon_reward_limit\030\005 \001(\r\022\032\n\022taken_r" +
-      "eward_count\030\004 \001(\rB\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "ilInfo\022>\n\027dungeon_stage_info_list\030\001 \003(\0132" +
+      "\035.SummerTimeV2DungeonStageInfo\0228\n\024boat_s" +
+      "tage_info_list\030\002 \003(\0132\032.SummerTimeV2BoatS" +
+      "tageInfo\022\031\n\021is_content_closed\030\003 \001(\010\022\032\n\022t" +
+      "aken_reward_count\030\004 \001(\r\022 \n\030cur_dungeon_r" +
+      "eward_limit\030\005 \001(\rB=\n\031emu.grasscutter.net" +
+      ".protoB SummerTimeV2DetailInfoOuterClass" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1398,7 +1399,7 @@ public final class SummerTimeV2DetailInfoOuterClass extends com.google.protobuf.
     internal_static_SummerTimeV2DetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SummerTimeV2DetailInfo_descriptor,
-        new java.lang.String[] { "BoatStageInfoList", "DungeonStageInfoList", "IsContentClosed", "CurDungeonRewardLimit", "TakenRewardCount", });
+        new java.lang.String[] { "DungeonStageInfoList", "BoatStageInfoList", "IsContentClosed", "TakenRewardCount", "CurDungeonRewardLimit", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.SummerTimeV2DungeonStageInfoOuterClass.getDescriptor();

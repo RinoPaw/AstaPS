@@ -31,24 +31,28 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 4;</code>
-     * @return The avatarGuid.
-     */
-    long getAvatarGuid();
-
-    /**
-     * <code>uint32 combine_id = 7;</code>
+     * <code>uint32 combine_id = 4;</code>
      * @return The combineId.
      */
     int getCombineId();
 
     /**
-     * <code>uint32 combine_count = 6;</code>
+     * <code>uint64 avatar_guid = 10;</code>
+     * @return The avatarGuid.
+     */
+    long getAvatarGuid();
+
+    /**
+     * <code>uint32 combine_count = 13;</code>
      * @return The combineCount.
      */
     int getCombineCount();
   }
   /**
+   * <pre>
+   * CmdId: 20213
+   * </pre>
+   *
    * Protobuf type {@code CombineReq}
    */
   public static final class CombineReq extends
@@ -90,21 +94,10 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.CombineReqOuterClass.CombineReq.class, emu.grasscutter.net.proto.CombineReqOuterClass.CombineReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 4;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 4;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
-
-    public static final int COMBINE_ID_FIELD_NUMBER = 7;
+    public static final int COMBINE_ID_FIELD_NUMBER = 4;
     private int combineId_ = 0;
     /**
-     * <code>uint32 combine_id = 7;</code>
+     * <code>uint32 combine_id = 4;</code>
      * @return The combineId.
      */
     @java.lang.Override
@@ -112,10 +105,21 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
       return combineId_;
     }
 
-    public static final int COMBINE_COUNT_FIELD_NUMBER = 6;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 10;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 10;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
+    }
+
+    public static final int COMBINE_COUNT_FIELD_NUMBER = 13;
     private int combineCount_ = 0;
     /**
-     * <code>uint32 combine_count = 6;</code>
+     * <code>uint32 combine_count = 13;</code>
      * @return The combineCount.
      */
     @java.lang.Override
@@ -137,30 +141,30 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (combineId_ != 0) {
+        output.writeUInt32(4, combineId_);
+      }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(4, avatarGuid_);
+        output.writeUInt64(10, avatarGuid_);
       }
       if (combineCount_ != 0) {
-        output.writeUInt32(6, combineCount_);
-      }
-      if (combineId_ != 0) {
-        output.writeUInt32(7, combineId_);
+        output.writeUInt32(13, combineCount_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (combineId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, combineId_);
+      }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, avatarGuid_);
+          .computeUInt64Size(10, avatarGuid_);
       }
       if (combineCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, combineCount_);
-      }
-      if (combineId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, combineId_);
+          .computeUInt32Size(13, combineCount_);
       }
       return size;
     }
@@ -186,10 +190,10 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.CombineReqOuterClass.CombineReq other = (emu.grasscutter.net.proto.CombineReqOuterClass.CombineReq) obj;
 
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
       if (getCombineId()
           != other.getCombineId()) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
       if (getCombineCount()
           != other.getCombineCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,11 +207,11 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + COMBINE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCombineId();
       hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAvatarGuid());
-      hash = (37 * hash) + COMBINE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCombineId();
       hash = (37 * hash) + COMBINE_COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getCombineCount();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -308,6 +312,10 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20213
+     * </pre>
+     *
      * Protobuf type {@code CombineReq}
      */
     public static final class Builder extends
@@ -341,8 +349,8 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarGuid_ = 0L;
         combineId_ = 0;
+        avatarGuid_ = 0L;
         combineCount_ = 0;
         return this;
       }
@@ -378,10 +386,10 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.CombineReqOuterClass.CombineReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.avatarGuid_ = avatarGuid_;
+          result.combineId_ = combineId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.combineId_ = combineId_;
+          result.avatarGuid_ = avatarGuid_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.combineCount_ = combineCount_;
@@ -400,11 +408,11 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CombineReqOuterClass.CombineReq other) {
         if (other == emu.grasscutter.net.proto.CombineReqOuterClass.CombineReq.getDefaultInstance()) return this;
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
-        }
         if (other.getCombineId() != 0) {
           setCombineId(other.getCombineId());
+        }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
         }
         if (other.getCombineCount() != 0) {
           setCombineCount(other.getCombineCount());
@@ -434,20 +442,20 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
                 done = true;
                 break;
               case 32: {
-                avatarGuid_ = input.readUInt64();
+                combineId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 32
-              case 48: {
+              case 80: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
+              case 104: {
                 combineCount_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 48
-              case 56: {
-                combineId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -465,41 +473,9 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private long avatarGuid_ ;
-      /**
-       * <code>uint64 avatar_guid = 4;</code>
-       * @return The avatarGuid.
-       */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
-      }
-      /**
-       * <code>uint64 avatar_guid = 4;</code>
-       * @param value The avatarGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarGuid(long value) {
-
-        avatarGuid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 avatar_guid = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarGuid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        avatarGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private int combineId_ ;
       /**
-       * <code>uint32 combine_id = 7;</code>
+       * <code>uint32 combine_id = 4;</code>
        * @return The combineId.
        */
       @java.lang.Override
@@ -507,31 +483,63 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
         return combineId_;
       }
       /**
-       * <code>uint32 combine_id = 7;</code>
+       * <code>uint32 combine_id = 4;</code>
        * @param value The combineId to set.
        * @return This builder for chaining.
        */
       public Builder setCombineId(int value) {
 
         combineId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 combine_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCombineId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        combineId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long avatarGuid_ ;
+      /**
+       * <code>uint64 avatar_guid = 10;</code>
+       * @return The avatarGuid.
+       */
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
+      }
+      /**
+       * <code>uint64 avatar_guid = 10;</code>
+       * @param value The avatarGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarGuid(long value) {
+
+        avatarGuid_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 combine_id = 7;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCombineId() {
+      public Builder clearAvatarGuid() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        combineId_ = 0;
+        avatarGuid_ = 0L;
         onChanged();
         return this;
       }
 
       private int combineCount_ ;
       /**
-       * <code>uint32 combine_count = 6;</code>
+       * <code>uint32 combine_count = 13;</code>
        * @return The combineCount.
        */
       @java.lang.Override
@@ -539,7 +547,7 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
         return combineCount_;
       }
       /**
-       * <code>uint32 combine_count = 6;</code>
+       * <code>uint32 combine_count = 13;</code>
        * @param value The combineCount to set.
        * @return This builder for chaining.
        */
@@ -551,7 +559,7 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 combine_count = 6;</code>
+       * <code>uint32 combine_count = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearCombineCount() {
@@ -626,9 +634,9 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020CombineReq.proto\"L\n\nCombineReq\022\023\n\013avat" +
-      "ar_guid\030\004 \001(\004\022\022\n\ncombine_id\030\007 \001(\r\022\025\n\rcom" +
-      "bine_count\030\006 \001(\rB\033\n\031emu.grasscutter.net." +
+      "\n\020CombineReq.proto\"L\n\nCombineReq\022\022\n\ncomb" +
+      "ine_id\030\004 \001(\r\022\023\n\013avatar_guid\030\n \001(\004\022\025\n\rcom" +
+      "bine_count\030\r \001(\rB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class CombineReqOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_CombineReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CombineReq_descriptor,
-        new java.lang.String[] { "AvatarGuid", "CombineId", "CombineCount", });
+        new java.lang.String[] { "CombineId", "AvatarGuid", "CombineCount", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

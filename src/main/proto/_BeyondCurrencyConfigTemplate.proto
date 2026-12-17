@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondStuffDropConfig.proto";
+
+message _BeyondCurrencyConfigTemplate {
+  uint32 icon_id = 1;
+  uint32 JHKFIBBGMPE = 2;
+  BeyondStuffDropConfig drop_config = 4;
+  string currency_name = 5;
+}

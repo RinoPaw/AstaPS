@@ -31,27 +31,27 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> 
+    java.util.List<emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry> 
         getLevelInfoListList();
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
-    emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM getLevelInfoList(int index);
+    emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry getLevelInfoList(int index);
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
-    emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder getLevelInfoListOrBuilder(
+    emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,1367 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.class, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> levelInfoList_;
+    public interface LevelInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_TowerChallengeDetailInfo.LevelInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 NCJIOABIKOD = 1;</code>
+       * @return The nCJIOABIKOD.
+       */
+      int getNCJIOABIKOD();
+
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> 
+          getNMBBDMFCMMFList();
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getNMBBDMFCMMF(int index);
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      int getNMBBDMFCMMFCount();
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
+          getNMBBDMFCMMFOrBuilderList();
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getNMBBDMFCMMFOrBuilder(
+          int index);
+
+      /**
+       * <code>uint32 LIBENDFMALO = 7;</code>
+       * @return The lIBENDFMALO.
+       */
+      int getLIBENDFMALO();
+
+      /**
+       * <code>uint32 NNKKKALBPLK = 9;</code>
+       * @return The nNKKKALBPLK.
+       */
+      int getNNKKKALBPLK();
+
+      /**
+       * <code>uint32 DLLKAHAPMFK = 10;</code>
+       * @return The dLLKAHAPMFK.
+       */
+      int getDLLKAHAPMFK();
+
+      /**
+       * <code>bool is_finish = 11;</code>
+       * @return The isFinish.
+       */
+      boolean getIsFinish();
+
+      /**
+       * <code>uint32 LFNAAKOKHBJ = 13;</code>
+       * @return The lFNAAKOKHBJ.
+       */
+      int getLFNAAKOKHBJ();
+
+      /**
+       * <code>uint32 level_id = 14;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+
+      /**
+       * <code>bool is_open = 15;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+    }
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * Protobuf type {@code _TowerChallengeDetailInfo.LevelInfoEntry}
+     */
+    public static final class LevelInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_TowerChallengeDetailInfo.LevelInfoEntry)
+        LevelInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelInfoEntry");
+      }
+      // Use LevelInfoEntry.newBuilder() to construct.
+      private LevelInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelInfoEntry() {
+        nMBBDMFCMMF_ = java.util.Collections.emptyList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.TowerChallengeDetailInfo.internal_static__TowerChallengeDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.TowerChallengeDetailInfo.internal_static__TowerChallengeDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.TowerChallengeDetailInfo.internal_static__TowerChallengeDetailInfo_LevelInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder.class);
+      }
+
+      public static final int NCJIOABIKOD_FIELD_NUMBER = 1;
+      private int nCJIOABIKOD_ = 0;
+      /**
+       * <code>uint32 NCJIOABIKOD = 1;</code>
+       * @return The nCJIOABIKOD.
+       */
+      @java.lang.Override
+      public int getNCJIOABIKOD() {
+        return nCJIOABIKOD_;
+      }
+
+      public static final int NMBBDMFCMMF_FIELD_NUMBER = 6;
+      @SuppressWarnings("serial")
+      private java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> nMBBDMFCMMF_;
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> getNMBBDMFCMMFList() {
+        return nMBBDMFCMMF_;
+      }
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
+          getNMBBDMFCMMFOrBuilderList() {
+        return nMBBDMFCMMF_;
+      }
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      @java.lang.Override
+      public int getNMBBDMFCMMFCount() {
+        return nMBBDMFCMMF_.size();
+      }
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getNMBBDMFCMMF(int index) {
+        return nMBBDMFCMMF_.get(index);
+      }
+      /**
+       * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getNMBBDMFCMMFOrBuilder(
+          int index) {
+        return nMBBDMFCMMF_.get(index);
+      }
+
+      public static final int LIBENDFMALO_FIELD_NUMBER = 7;
+      private int lIBENDFMALO_ = 0;
+      /**
+       * <code>uint32 LIBENDFMALO = 7;</code>
+       * @return The lIBENDFMALO.
+       */
+      @java.lang.Override
+      public int getLIBENDFMALO() {
+        return lIBENDFMALO_;
+      }
+
+      public static final int NNKKKALBPLK_FIELD_NUMBER = 9;
+      private int nNKKKALBPLK_ = 0;
+      /**
+       * <code>uint32 NNKKKALBPLK = 9;</code>
+       * @return The nNKKKALBPLK.
+       */
+      @java.lang.Override
+      public int getNNKKKALBPLK() {
+        return nNKKKALBPLK_;
+      }
+
+      public static final int DLLKAHAPMFK_FIELD_NUMBER = 10;
+      private int dLLKAHAPMFK_ = 0;
+      /**
+       * <code>uint32 DLLKAHAPMFK = 10;</code>
+       * @return The dLLKAHAPMFK.
+       */
+      @java.lang.Override
+      public int getDLLKAHAPMFK() {
+        return dLLKAHAPMFK_;
+      }
+
+      public static final int IS_FINISH_FIELD_NUMBER = 11;
+      private boolean isFinish_ = false;
+      /**
+       * <code>bool is_finish = 11;</code>
+       * @return The isFinish.
+       */
+      @java.lang.Override
+      public boolean getIsFinish() {
+        return isFinish_;
+      }
+
+      public static final int LFNAAKOKHBJ_FIELD_NUMBER = 13;
+      private int lFNAAKOKHBJ_ = 0;
+      /**
+       * <code>uint32 LFNAAKOKHBJ = 13;</code>
+       * @return The lFNAAKOKHBJ.
+       */
+      @java.lang.Override
+      public int getLFNAAKOKHBJ() {
+        return lFNAAKOKHBJ_;
+      }
+
+      public static final int LEVEL_ID_FIELD_NUMBER = 14;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 14;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 15;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 15;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (nCJIOABIKOD_ != 0) {
+          output.writeUInt32(1, nCJIOABIKOD_);
+        }
+        for (int i = 0; i < nMBBDMFCMMF_.size(); i++) {
+          output.writeMessage(6, nMBBDMFCMMF_.get(i));
+        }
+        if (lIBENDFMALO_ != 0) {
+          output.writeUInt32(7, lIBENDFMALO_);
+        }
+        if (nNKKKALBPLK_ != 0) {
+          output.writeUInt32(9, nNKKKALBPLK_);
+        }
+        if (dLLKAHAPMFK_ != 0) {
+          output.writeUInt32(10, dLLKAHAPMFK_);
+        }
+        if (isFinish_ != false) {
+          output.writeBool(11, isFinish_);
+        }
+        if (lFNAAKOKHBJ_ != 0) {
+          output.writeUInt32(13, lFNAAKOKHBJ_);
+        }
+        if (levelId_ != 0) {
+          output.writeUInt32(14, levelId_);
+        }
+        if (isOpen_ != false) {
+          output.writeBool(15, isOpen_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (nCJIOABIKOD_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, nCJIOABIKOD_);
+        }
+
+            {
+              final int count = nMBBDMFCMMF_.size();
+              for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                  .computeMessageSizeNoTag(nMBBDMFCMMF_.get(i));
+              }
+              size += 1 * count;
+            }
+        if (lIBENDFMALO_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(7, lIBENDFMALO_);
+        }
+        if (nNKKKALBPLK_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(9, nNKKKALBPLK_);
+        }
+        if (dLLKAHAPMFK_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(10, dLLKAHAPMFK_);
+        }
+        if (isFinish_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(11, isFinish_);
+        }
+        if (lFNAAKOKHBJ_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(13, lFNAAKOKHBJ_);
+        }
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(14, levelId_);
+        }
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(15, isOpen_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry other = (emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry) obj;
+
+        if (getNCJIOABIKOD()
+            != other.getNCJIOABIKOD()) return false;
+        if (!getNMBBDMFCMMFList()
+            .equals(other.getNMBBDMFCMMFList())) return false;
+        if (getLIBENDFMALO()
+            != other.getLIBENDFMALO()) return false;
+        if (getNNKKKALBPLK()
+            != other.getNNKKKALBPLK()) return false;
+        if (getDLLKAHAPMFK()
+            != other.getDLLKAHAPMFK()) return false;
+        if (getIsFinish()
+            != other.getIsFinish()) return false;
+        if (getLFNAAKOKHBJ()
+            != other.getLFNAAKOKHBJ()) return false;
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + NCJIOABIKOD_FIELD_NUMBER;
+        hash = (53 * hash) + getNCJIOABIKOD();
+        if (getNMBBDMFCMMFCount() > 0) {
+          hash = (37 * hash) + NMBBDMFCMMF_FIELD_NUMBER;
+          hash = (53 * hash) + getNMBBDMFCMMFList().hashCode();
+        }
+        hash = (37 * hash) + LIBENDFMALO_FIELD_NUMBER;
+        hash = (53 * hash) + getLIBENDFMALO();
+        hash = (37 * hash) + NNKKKALBPLK_FIELD_NUMBER;
+        hash = (53 * hash) + getNNKKKALBPLK();
+        hash = (37 * hash) + DLLKAHAPMFK_FIELD_NUMBER;
+        hash = (53 * hash) + getDLLKAHAPMFK();
+        hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsFinish());
+        hash = (37 * hash) + LFNAAKOKHBJ_FIELD_NUMBER;
+        hash = (53 * hash) + getLFNAAKOKHBJ();
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _TowerChallengeDetailInfo.LevelInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_TowerChallengeDetailInfo.LevelInfoEntry)
+          emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.TowerChallengeDetailInfo.internal_static__TowerChallengeDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.TowerChallengeDetailInfo.internal_static__TowerChallengeDetailInfo_LevelInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          nCJIOABIKOD_ = 0;
+          if (nMBBDMFCMMFBuilder_ == null) {
+            nMBBDMFCMMF_ = java.util.Collections.emptyList();
+          } else {
+            nMBBDMFCMMF_ = null;
+            nMBBDMFCMMFBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000002);
+          lIBENDFMALO_ = 0;
+          nNKKKALBPLK_ = 0;
+          dLLKAHAPMFK_ = 0;
+          isFinish_ = false;
+          lFNAAKOKHBJ_ = 0;
+          levelId_ = 0;
+          isOpen_ = false;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.TowerChallengeDetailInfo.internal_static__TowerChallengeDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry build() {
+          emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry result = new emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry(this);
+          buildPartialRepeatedFields(result);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartialRepeatedFields(emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry result) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            if (((bitField0_ & 0x00000002) != 0)) {
+              nMBBDMFCMMF_ = java.util.Collections.unmodifiableList(nMBBDMFCMMF_);
+              bitField0_ = (bitField0_ & ~0x00000002);
+            }
+            result.nMBBDMFCMMF_ = nMBBDMFCMMF_;
+          } else {
+            result.nMBBDMFCMMF_ = nMBBDMFCMMFBuilder_.build();
+          }
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.nCJIOABIKOD_ = nCJIOABIKOD_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.lIBENDFMALO_ = lIBENDFMALO_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.nNKKKALBPLK_ = nNKKKALBPLK_;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.dLLKAHAPMFK_ = dLLKAHAPMFK_;
+          }
+          if (((from_bitField0_ & 0x00000020) != 0)) {
+            result.isFinish_ = isFinish_;
+          }
+          if (((from_bitField0_ & 0x00000040) != 0)) {
+            result.lFNAAKOKHBJ_ = lFNAAKOKHBJ_;
+          }
+          if (((from_bitField0_ & 0x00000080) != 0)) {
+            result.levelId_ = levelId_;
+          }
+          if (((from_bitField0_ & 0x00000100) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.getDefaultInstance()) return this;
+          if (other.getNCJIOABIKOD() != 0) {
+            setNCJIOABIKOD(other.getNCJIOABIKOD());
+          }
+          if (nMBBDMFCMMFBuilder_ == null) {
+            if (!other.nMBBDMFCMMF_.isEmpty()) {
+              if (nMBBDMFCMMF_.isEmpty()) {
+                nMBBDMFCMMF_ = other.nMBBDMFCMMF_;
+                bitField0_ = (bitField0_ & ~0x00000002);
+              } else {
+                ensureNMBBDMFCMMFIsMutable();
+                nMBBDMFCMMF_.addAll(other.nMBBDMFCMMF_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.nMBBDMFCMMF_.isEmpty()) {
+              if (nMBBDMFCMMFBuilder_.isEmpty()) {
+                nMBBDMFCMMFBuilder_.dispose();
+                nMBBDMFCMMFBuilder_ = null;
+                nMBBDMFCMMF_ = other.nMBBDMFCMMF_;
+                bitField0_ = (bitField0_ & ~0x00000002);
+                nMBBDMFCMMFBuilder_ = 
+                  com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                     internalGetNMBBDMFCMMFFieldBuilder() : null;
+              } else {
+                nMBBDMFCMMFBuilder_.addAllMessages(other.nMBBDMFCMMF_);
+              }
+            }
+          }
+          if (other.getLIBENDFMALO() != 0) {
+            setLIBENDFMALO(other.getLIBENDFMALO());
+          }
+          if (other.getNNKKKALBPLK() != 0) {
+            setNNKKKALBPLK(other.getNNKKKALBPLK());
+          }
+          if (other.getDLLKAHAPMFK() != 0) {
+            setDLLKAHAPMFK(other.getDLLKAHAPMFK());
+          }
+          if (other.getIsFinish() != false) {
+            setIsFinish(other.getIsFinish());
+          }
+          if (other.getLFNAAKOKHBJ() != 0) {
+            setLFNAAKOKHBJ(other.getLFNAAKOKHBJ());
+          }
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  nCJIOABIKOD_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 50: {
+                  emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo m =
+                      input.readMessage(
+                          emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.parser(),
+                          extensionRegistry);
+                  if (nMBBDMFCMMFBuilder_ == null) {
+                    ensureNMBBDMFCMMFIsMutable();
+                    nMBBDMFCMMF_.add(m);
+                  } else {
+                    nMBBDMFCMMFBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 50
+                case 56: {
+                  lIBENDFMALO_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 56
+                case 72: {
+                  nNKKKALBPLK_ = input.readUInt32();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 72
+                case 80: {
+                  dLLKAHAPMFK_ = input.readUInt32();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 80
+                case 88: {
+                  isFinish_ = input.readBool();
+                  bitField0_ |= 0x00000020;
+                  break;
+                } // case 88
+                case 104: {
+                  lFNAAKOKHBJ_ = input.readUInt32();
+                  bitField0_ |= 0x00000040;
+                  break;
+                } // case 104
+                case 112: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000080;
+                  break;
+                } // case 112
+                case 120: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000100;
+                  break;
+                } // case 120
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int nCJIOABIKOD_ ;
+        /**
+         * <code>uint32 NCJIOABIKOD = 1;</code>
+         * @return The nCJIOABIKOD.
+         */
+        @java.lang.Override
+        public int getNCJIOABIKOD() {
+          return nCJIOABIKOD_;
+        }
+        /**
+         * <code>uint32 NCJIOABIKOD = 1;</code>
+         * @param value The nCJIOABIKOD to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNCJIOABIKOD(int value) {
+
+          nCJIOABIKOD_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 NCJIOABIKOD = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearNCJIOABIKOD() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          nCJIOABIKOD_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> nMBBDMFCMMF_ =
+          java.util.Collections.emptyList();
+        private void ensureNMBBDMFCMMFIsMutable() {
+          if (!((bitField0_ & 0x00000002) != 0)) {
+            nMBBDMFCMMF_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo>(nMBBDMFCMMF_);
+            bitField0_ |= 0x00000002;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> nMBBDMFCMMFBuilder_;
+
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> getNMBBDMFCMMFList() {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(nMBBDMFCMMF_);
+          } else {
+            return nMBBDMFCMMFBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public int getNMBBDMFCMMFCount() {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            return nMBBDMFCMMF_.size();
+          } else {
+            return nMBBDMFCMMFBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo getNMBBDMFCMMF(int index) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            return nMBBDMFCMMF_.get(index);
+          } else {
+            return nMBBDMFCMMFBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public Builder setNMBBDMFCMMF(
+            int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo value) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureNMBBDMFCMMFIsMutable();
+            nMBBDMFCMMF_.set(index, value);
+            onChanged();
+          } else {
+            nMBBDMFCMMFBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public Builder setNMBBDMFCMMF(
+            int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder builderForValue) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            ensureNMBBDMFCMMFIsMutable();
+            nMBBDMFCMMF_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            nMBBDMFCMMFBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public Builder addNMBBDMFCMMF(emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo value) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureNMBBDMFCMMFIsMutable();
+            nMBBDMFCMMF_.add(value);
+            onChanged();
+          } else {
+            nMBBDMFCMMFBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public Builder addNMBBDMFCMMF(
+            int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo value) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureNMBBDMFCMMFIsMutable();
+            nMBBDMFCMMF_.add(index, value);
+            onChanged();
+          } else {
+            nMBBDMFCMMFBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public Builder addNMBBDMFCMMF(
+            emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder builderForValue) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            ensureNMBBDMFCMMFIsMutable();
+            nMBBDMFCMMF_.add(builderForValue.build());
+            onChanged();
+          } else {
+            nMBBDMFCMMFBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public Builder addNMBBDMFCMMF(
+            int index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder builderForValue) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            ensureNMBBDMFCMMFIsMutable();
+            nMBBDMFCMMF_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            nMBBDMFCMMFBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public Builder addAllNMBBDMFCMMF(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo> values) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            ensureNMBBDMFCMMFIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, nMBBDMFCMMF_);
+            onChanged();
+          } else {
+            nMBBDMFCMMFBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public Builder clearNMBBDMFCMMF() {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            nMBBDMFCMMF_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            onChanged();
+          } else {
+            nMBBDMFCMMFBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public Builder removeNMBBDMFCMMF(int index) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            ensureNMBBDMFCMMFIsMutable();
+            nMBBDMFCMMF_.remove(index);
+            onChanged();
+          } else {
+            nMBBDMFCMMFBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder getNMBBDMFCMMFBuilder(
+            int index) {
+          return internalGetNMBBDMFCMMFFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder getNMBBDMFCMMFOrBuilder(
+            int index) {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            return nMBBDMFCMMF_.get(index);  } else {
+            return nMBBDMFCMMFBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public java.util.List<? extends emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
+             getNMBBDMFCMMFOrBuilderList() {
+          if (nMBBDMFCMMFBuilder_ != null) {
+            return nMBBDMFCMMFBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(nMBBDMFCMMF_);
+          }
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder addNMBBDMFCMMFBuilder() {
+          return internalGetNMBBDMFCMMFFieldBuilder().addBuilder(
+              emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder addNMBBDMFCMMFBuilder(
+            int index) {
+          return internalGetNMBBDMFCMMFFieldBuilder().addBuilder(
+              index, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .ShowAvatarInfo NMBBDMFCMMF = 6;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder> 
+             getNMBBDMFCMMFBuilderList() {
+          return internalGetNMBBDMFCMMFFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder> 
+            internalGetNMBBDMFCMMFFieldBuilder() {
+          if (nMBBDMFCMMFBuilder_ == null) {
+            nMBBDMFCMMFBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfo.Builder, emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.ShowAvatarInfoOrBuilder>(
+                    nMBBDMFCMMF_,
+                    ((bitField0_ & 0x00000002) != 0),
+                    getParentForChildren(),
+                    isClean());
+            nMBBDMFCMMF_ = null;
+          }
+          return nMBBDMFCMMFBuilder_;
+        }
+
+        private int lIBENDFMALO_ ;
+        /**
+         * <code>uint32 LIBENDFMALO = 7;</code>
+         * @return The lIBENDFMALO.
+         */
+        @java.lang.Override
+        public int getLIBENDFMALO() {
+          return lIBENDFMALO_;
+        }
+        /**
+         * <code>uint32 LIBENDFMALO = 7;</code>
+         * @param value The lIBENDFMALO to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLIBENDFMALO(int value) {
+
+          lIBENDFMALO_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 LIBENDFMALO = 7;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLIBENDFMALO() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          lIBENDFMALO_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int nNKKKALBPLK_ ;
+        /**
+         * <code>uint32 NNKKKALBPLK = 9;</code>
+         * @return The nNKKKALBPLK.
+         */
+        @java.lang.Override
+        public int getNNKKKALBPLK() {
+          return nNKKKALBPLK_;
+        }
+        /**
+         * <code>uint32 NNKKKALBPLK = 9;</code>
+         * @param value The nNKKKALBPLK to set.
+         * @return This builder for chaining.
+         */
+        public Builder setNNKKKALBPLK(int value) {
+
+          nNKKKALBPLK_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 NNKKKALBPLK = 9;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearNNKKKALBPLK() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          nNKKKALBPLK_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int dLLKAHAPMFK_ ;
+        /**
+         * <code>uint32 DLLKAHAPMFK = 10;</code>
+         * @return The dLLKAHAPMFK.
+         */
+        @java.lang.Override
+        public int getDLLKAHAPMFK() {
+          return dLLKAHAPMFK_;
+        }
+        /**
+         * <code>uint32 DLLKAHAPMFK = 10;</code>
+         * @param value The dLLKAHAPMFK to set.
+         * @return This builder for chaining.
+         */
+        public Builder setDLLKAHAPMFK(int value) {
+
+          dLLKAHAPMFK_ = value;
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 DLLKAHAPMFK = 10;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearDLLKAHAPMFK() {
+          bitField0_ = (bitField0_ & ~0x00000010);
+          dLLKAHAPMFK_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isFinish_ ;
+        /**
+         * <code>bool is_finish = 11;</code>
+         * @return The isFinish.
+         */
+        @java.lang.Override
+        public boolean getIsFinish() {
+          return isFinish_;
+        }
+        /**
+         * <code>bool is_finish = 11;</code>
+         * @param value The isFinish to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsFinish(boolean value) {
+
+          isFinish_ = value;
+          bitField0_ |= 0x00000020;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_finish = 11;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsFinish() {
+          bitField0_ = (bitField0_ & ~0x00000020);
+          isFinish_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int lFNAAKOKHBJ_ ;
+        /**
+         * <code>uint32 LFNAAKOKHBJ = 13;</code>
+         * @return The lFNAAKOKHBJ.
+         */
+        @java.lang.Override
+        public int getLFNAAKOKHBJ() {
+          return lFNAAKOKHBJ_;
+        }
+        /**
+         * <code>uint32 LFNAAKOKHBJ = 13;</code>
+         * @param value The lFNAAKOKHBJ to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLFNAAKOKHBJ(int value) {
+
+          lFNAAKOKHBJ_ = value;
+          bitField0_ |= 0x00000040;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 LFNAAKOKHBJ = 13;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLFNAAKOKHBJ() {
+          bitField0_ = (bitField0_ & ~0x00000040);
+          lFNAAKOKHBJ_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 14;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 14;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000080;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 14;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000080);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 15;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 15;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000100;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 15;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000100);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_TowerChallengeDetailInfo.LevelInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_TowerChallengeDetailInfo.LevelInfoEntry)
+      private static final emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelInfoEntry>() {
+        @java.lang.Override
+        public LevelInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry> levelInfoList_;
+    /**
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> getLevelInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM getLevelInfoList(int index) {
+    public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+     * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder getLevelInfoListOrBuilder(
+    public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
     }
@@ -153,7 +1477,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(10, levelInfoList_.get(i));
+        output.writeMessage(13, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,10 +1781,10 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 82: {
-                emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM m =
+              case 106: {
+                emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.parser(),
+                        emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.parser(),
                         extensionRegistry);
                 if (levelInfoListBuilder_ == null) {
                   ensureLevelInfoListIsMutable();
@@ -469,7 +1793,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,22 +1811,22 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> levelInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM>(levelInfoList_);
+          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry>(levelInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder> levelInfoListBuilder_;
+          emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> getLevelInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelInfoList_);
         } else {
@@ -510,7 +1834,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,9 +1844,9 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
-      public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM getLevelInfoList(int index) {
+      public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);
         } else {
@@ -530,10 +1854,10 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM value) {
+          int index, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -545,10 +1869,10 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.set(index, builderForValue.build());
@@ -559,9 +1883,9 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
-      public Builder addLevelInfoList(emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM value) {
+      public Builder addLevelInfoList(emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -573,10 +1897,10 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM value) {
+          int index, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -588,10 +1912,10 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
       public Builder addLevelInfoList(
-          emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder builderForValue) {
+          emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(builderForValue.build());
@@ -602,10 +1926,10 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(index, builderForValue.build());
@@ -616,10 +1940,10 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
       public Builder addAllLevelInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry> values) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1955,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +1968,7 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,16 +1981,16 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
-      public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder getLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
-      public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder getLevelInfoListOrBuilder(
+      public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
           int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);  } else {
@@ -674,9 +1998,9 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder> 
            getLevelInfoListOrBuilderList() {
         if (levelInfoListBuilder_ != null) {
           return levelInfoListBuilder_.getMessageOrBuilderList();
@@ -685,33 +2009,33 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
-      public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder addLevelInfoListBuilder() {
+      public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.getDefaultInstance());
+            emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
-      public emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder addLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.getDefaultInstance());
+            index, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .MLHLODGBHKM level_info_list = 10;</code>
+       * <code>repeated ._TowerChallengeDetailInfo.LevelInfoEntry level_info_list = 13;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder> 
            getLevelInfoListBuilderList() {
         return internalGetLevelInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder> 
+          emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder> 
           internalGetLevelInfoListFieldBuilder() {
         if (levelInfoListBuilder_ == null) {
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKM.Builder, emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.MLHLODGBHKMOrBuilder>(
+              emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.TowerChallengeDetailInfo._TowerChallengeDetailInfo.LevelInfoEntryOrBuilder>(
                   levelInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +2101,11 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__TowerChallengeDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__TowerChallengeDetailInfo_LevelInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__TowerChallengeDetailInfo_LevelInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,15 +2115,22 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_TowerChallengeDetailInfo.proto\032\021MLHLO" +
-      "DGBHKM.proto\"B\n\031_TowerChallengeDetailInf" +
-      "o\022%\n\017level_info_list\030\n \003(\0132\014.MLHLODGBHKM" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\037_TowerChallengeDetailInfo.proto\032\024ShowA" +
+      "vatarInfo.proto\"\267\002\n\031_TowerChallengeDetai" +
+      "lInfo\022B\n\017level_info_list\030\r \003(\0132)._TowerC" +
+      "hallengeDetailInfo.LevelInfoEntry\032\325\001\n\016Le" +
+      "velInfoEntry\022\023\n\013NCJIOABIKOD\030\001 \001(\r\022$\n\013NMB" +
+      "BDMFCMMF\030\006 \003(\0132\017.ShowAvatarInfo\022\023\n\013LIBEN" +
+      "DFMALO\030\007 \001(\r\022\023\n\013NNKKKALBPLK\030\t \001(\r\022\023\n\013DLL" +
+      "KAHAPMFK\030\n \001(\r\022\021\n\tis_finish\030\013 \001(\010\022\023\n\013LFN" +
+      "AAKOKHBJ\030\r \001(\r\022\020\n\010level_id\030\016 \001(\r\022\017\n\007is_o" +
+      "pen\030\017 \001(\010B\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.getDescriptor(),
         });
     internal_static__TowerChallengeDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -802,8 +2138,14 @@ public final class TowerChallengeDetailInfo extends com.google.protobuf.Generate
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TowerChallengeDetailInfo_descriptor,
         new java.lang.String[] { "LevelInfoList", });
+    internal_static__TowerChallengeDetailInfo_LevelInfoEntry_descriptor =
+      internal_static__TowerChallengeDetailInfo_descriptor.getNestedType(0);
+    internal_static__TowerChallengeDetailInfo_LevelInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__TowerChallengeDetailInfo_LevelInfoEntry_descriptor,
+        new java.lang.String[] { "NCJIOABIKOD", "NMBBDMFCMMF", "LIBENDFMALO", "NNKKKALBPLK", "DLLKAHAPMFK", "IsFinish", "LFNAAKOKHBJ", "LevelId", "IsOpen", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.MLHLODGBHKMOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.ShowAvatarInfoOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

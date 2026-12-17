@@ -31,22 +31,22 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 PCBLBGGHLFH = 20000;</code>
-     * @return The pCBLBGGHLFH.
+     * <code>uint32 ADIPDLEDHMF = 2;</code>
+     * @return The aDIPDLEDHMF.
      */
-    int getPCBLBGGHLFH();
+    int getADIPDLEDHMF();
 
     /**
-     * <code>uint32 PBAEBPEGLFB = 20001;</code>
-     * @return The pBAEBPEGLFB.
+     * <code>uint32 HANBGAINOGB = 4;</code>
+     * @return The hANBGAINOGB.
      */
-    int getPBAEBPEGLFB();
+    int getHANBGAINOGB();
 
     /**
-     * <code>uint32 FLCOAFFDMEG = 20002;</code>
-     * @return The fLCOAFFDMEG.
+     * <code>uint32 INGAIILOHAA = 14;</code>
+     * @return The iNGAIILOHAA.
      */
-    int getFLCOAFFDMEG();
+    int getINGAIILOHAA();
   }
   /**
    * Protobuf type {@code _RevenueBonusBuffInfo}
@@ -90,37 +90,37 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.class, emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.Builder.class);
     }
 
-    public static final int PCBLBGGHLFH_FIELD_NUMBER = 20000;
-    private int pCBLBGGHLFH_ = 0;
+    public static final int ADIPDLEDHMF_FIELD_NUMBER = 2;
+    private int aDIPDLEDHMF_ = 0;
     /**
-     * <code>uint32 PCBLBGGHLFH = 20000;</code>
-     * @return The pCBLBGGHLFH.
+     * <code>uint32 ADIPDLEDHMF = 2;</code>
+     * @return The aDIPDLEDHMF.
      */
     @java.lang.Override
-    public int getPCBLBGGHLFH() {
-      return pCBLBGGHLFH_;
+    public int getADIPDLEDHMF() {
+      return aDIPDLEDHMF_;
     }
 
-    public static final int PBAEBPEGLFB_FIELD_NUMBER = 20001;
-    private int pBAEBPEGLFB_ = 0;
+    public static final int HANBGAINOGB_FIELD_NUMBER = 4;
+    private int hANBGAINOGB_ = 0;
     /**
-     * <code>uint32 PBAEBPEGLFB = 20001;</code>
-     * @return The pBAEBPEGLFB.
+     * <code>uint32 HANBGAINOGB = 4;</code>
+     * @return The hANBGAINOGB.
      */
     @java.lang.Override
-    public int getPBAEBPEGLFB() {
-      return pBAEBPEGLFB_;
+    public int getHANBGAINOGB() {
+      return hANBGAINOGB_;
     }
 
-    public static final int FLCOAFFDMEG_FIELD_NUMBER = 20002;
-    private int fLCOAFFDMEG_ = 0;
+    public static final int INGAIILOHAA_FIELD_NUMBER = 14;
+    private int iNGAIILOHAA_ = 0;
     /**
-     * <code>uint32 FLCOAFFDMEG = 20002;</code>
-     * @return The fLCOAFFDMEG.
+     * <code>uint32 INGAIILOHAA = 14;</code>
+     * @return The iNGAIILOHAA.
      */
     @java.lang.Override
-    public int getFLCOAFFDMEG() {
-      return fLCOAFFDMEG_;
+    public int getINGAIILOHAA() {
+      return iNGAIILOHAA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (pCBLBGGHLFH_ != 0) {
-        output.writeUInt32(20000, pCBLBGGHLFH_);
+      if (aDIPDLEDHMF_ != 0) {
+        output.writeUInt32(2, aDIPDLEDHMF_);
       }
-      if (pBAEBPEGLFB_ != 0) {
-        output.writeUInt32(20001, pBAEBPEGLFB_);
+      if (hANBGAINOGB_ != 0) {
+        output.writeUInt32(4, hANBGAINOGB_);
       }
-      if (fLCOAFFDMEG_ != 0) {
-        output.writeUInt32(20002, fLCOAFFDMEG_);
+      if (iNGAIILOHAA_ != 0) {
+        output.writeUInt32(14, iNGAIILOHAA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (pCBLBGGHLFH_ != 0) {
+      if (aDIPDLEDHMF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, pCBLBGGHLFH_);
+          .computeUInt32Size(2, aDIPDLEDHMF_);
       }
-      if (pBAEBPEGLFB_ != 0) {
+      if (hANBGAINOGB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, pBAEBPEGLFB_);
+          .computeUInt32Size(4, hANBGAINOGB_);
       }
-      if (fLCOAFFDMEG_ != 0) {
+      if (iNGAIILOHAA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, fLCOAFFDMEG_);
+          .computeUInt32Size(14, iNGAIILOHAA_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo other = (emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo) obj;
 
-      if (getPCBLBGGHLFH()
-          != other.getPCBLBGGHLFH()) return false;
-      if (getPBAEBPEGLFB()
-          != other.getPBAEBPEGLFB()) return false;
-      if (getFLCOAFFDMEG()
-          != other.getFLCOAFFDMEG()) return false;
+      if (getADIPDLEDHMF()
+          != other.getADIPDLEDHMF()) return false;
+      if (getHANBGAINOGB()
+          != other.getHANBGAINOGB()) return false;
+      if (getINGAIILOHAA()
+          != other.getINGAIILOHAA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PCBLBGGHLFH_FIELD_NUMBER;
-      hash = (53 * hash) + getPCBLBGGHLFH();
-      hash = (37 * hash) + PBAEBPEGLFB_FIELD_NUMBER;
-      hash = (53 * hash) + getPBAEBPEGLFB();
-      hash = (37 * hash) + FLCOAFFDMEG_FIELD_NUMBER;
-      hash = (53 * hash) + getFLCOAFFDMEG();
+      hash = (37 * hash) + ADIPDLEDHMF_FIELD_NUMBER;
+      hash = (53 * hash) + getADIPDLEDHMF();
+      hash = (37 * hash) + HANBGAINOGB_FIELD_NUMBER;
+      hash = (53 * hash) + getHANBGAINOGB();
+      hash = (37 * hash) + INGAIILOHAA_FIELD_NUMBER;
+      hash = (53 * hash) + getINGAIILOHAA();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pCBLBGGHLFH_ = 0;
-        pBAEBPEGLFB_ = 0;
-        fLCOAFFDMEG_ = 0;
+        aDIPDLEDHMF_ = 0;
+        hANBGAINOGB_ = 0;
+        iNGAIILOHAA_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.pCBLBGGHLFH_ = pCBLBGGHLFH_;
+          result.aDIPDLEDHMF_ = aDIPDLEDHMF_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.pBAEBPEGLFB_ = pBAEBPEGLFB_;
+          result.hANBGAINOGB_ = hANBGAINOGB_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.fLCOAFFDMEG_ = fLCOAFFDMEG_;
+          result.iNGAIILOHAA_ = iNGAIILOHAA_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo other) {
         if (other == emu.grasscutter.net.proto.RevenueBonusBuffInfo._RevenueBonusBuffInfo.getDefaultInstance()) return this;
-        if (other.getPCBLBGGHLFH() != 0) {
-          setPCBLBGGHLFH(other.getPCBLBGGHLFH());
+        if (other.getADIPDLEDHMF() != 0) {
+          setADIPDLEDHMF(other.getADIPDLEDHMF());
         }
-        if (other.getPBAEBPEGLFB() != 0) {
-          setPBAEBPEGLFB(other.getPBAEBPEGLFB());
+        if (other.getHANBGAINOGB() != 0) {
+          setHANBGAINOGB(other.getHANBGAINOGB());
         }
-        if (other.getFLCOAFFDMEG() != 0) {
-          setFLCOAFFDMEG(other.getFLCOAFFDMEG());
+        if (other.getINGAIILOHAA() != 0) {
+          setINGAIILOHAA(other.getINGAIILOHAA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +432,21 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                pCBLBGGHLFH_ = input.readUInt32();
+              case 16: {
+                aDIPDLEDHMF_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                pBAEBPEGLFB_ = input.readUInt32();
+              } // case 16
+              case 32: {
+                hANBGAINOGB_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
-              case 160016: {
-                fLCOAFFDMEG_ = input.readUInt32();
+              } // case 32
+              case 112: {
+                iNGAIILOHAA_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,98 +464,98 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private int pCBLBGGHLFH_ ;
+      private int aDIPDLEDHMF_ ;
       /**
-       * <code>uint32 PCBLBGGHLFH = 20000;</code>
-       * @return The pCBLBGGHLFH.
+       * <code>uint32 ADIPDLEDHMF = 2;</code>
+       * @return The aDIPDLEDHMF.
        */
       @java.lang.Override
-      public int getPCBLBGGHLFH() {
-        return pCBLBGGHLFH_;
+      public int getADIPDLEDHMF() {
+        return aDIPDLEDHMF_;
       }
       /**
-       * <code>uint32 PCBLBGGHLFH = 20000;</code>
-       * @param value The pCBLBGGHLFH to set.
+       * <code>uint32 ADIPDLEDHMF = 2;</code>
+       * @param value The aDIPDLEDHMF to set.
        * @return This builder for chaining.
        */
-      public Builder setPCBLBGGHLFH(int value) {
+      public Builder setADIPDLEDHMF(int value) {
 
-        pCBLBGGHLFH_ = value;
+        aDIPDLEDHMF_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PCBLBGGHLFH = 20000;</code>
+       * <code>uint32 ADIPDLEDHMF = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPCBLBGGHLFH() {
+      public Builder clearADIPDLEDHMF() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        pCBLBGGHLFH_ = 0;
+        aDIPDLEDHMF_ = 0;
         onChanged();
         return this;
       }
 
-      private int pBAEBPEGLFB_ ;
+      private int hANBGAINOGB_ ;
       /**
-       * <code>uint32 PBAEBPEGLFB = 20001;</code>
-       * @return The pBAEBPEGLFB.
+       * <code>uint32 HANBGAINOGB = 4;</code>
+       * @return The hANBGAINOGB.
        */
       @java.lang.Override
-      public int getPBAEBPEGLFB() {
-        return pBAEBPEGLFB_;
+      public int getHANBGAINOGB() {
+        return hANBGAINOGB_;
       }
       /**
-       * <code>uint32 PBAEBPEGLFB = 20001;</code>
-       * @param value The pBAEBPEGLFB to set.
+       * <code>uint32 HANBGAINOGB = 4;</code>
+       * @param value The hANBGAINOGB to set.
        * @return This builder for chaining.
        */
-      public Builder setPBAEBPEGLFB(int value) {
+      public Builder setHANBGAINOGB(int value) {
 
-        pBAEBPEGLFB_ = value;
+        hANBGAINOGB_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PBAEBPEGLFB = 20001;</code>
+       * <code>uint32 HANBGAINOGB = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPBAEBPEGLFB() {
+      public Builder clearHANBGAINOGB() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        pBAEBPEGLFB_ = 0;
+        hANBGAINOGB_ = 0;
         onChanged();
         return this;
       }
 
-      private int fLCOAFFDMEG_ ;
+      private int iNGAIILOHAA_ ;
       /**
-       * <code>uint32 FLCOAFFDMEG = 20002;</code>
-       * @return The fLCOAFFDMEG.
+       * <code>uint32 INGAIILOHAA = 14;</code>
+       * @return The iNGAIILOHAA.
        */
       @java.lang.Override
-      public int getFLCOAFFDMEG() {
-        return fLCOAFFDMEG_;
+      public int getINGAIILOHAA() {
+        return iNGAIILOHAA_;
       }
       /**
-       * <code>uint32 FLCOAFFDMEG = 20002;</code>
-       * @param value The fLCOAFFDMEG to set.
+       * <code>uint32 INGAIILOHAA = 14;</code>
+       * @param value The iNGAIILOHAA to set.
        * @return This builder for chaining.
        */
-      public Builder setFLCOAFFDMEG(int value) {
+      public Builder setINGAIILOHAA(int value) {
 
-        fLCOAFFDMEG_ = value;
+        iNGAIILOHAA_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FLCOAFFDMEG = 20002;</code>
+       * <code>uint32 INGAIILOHAA = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFLCOAFFDMEG() {
+      public Builder clearINGAIILOHAA() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        fLCOAFFDMEG_ = 0;
+        iNGAIILOHAA_ = 0;
         onChanged();
         return this;
       }
@@ -625,10 +625,10 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_RevenueBonusBuffInfo.proto\"\\\n\025_Revenu" +
-      "eBonusBuffInfo\022\025\n\013PCBLBGGHLFH\030\240\234\001 \001(\r\022\025\n" +
-      "\013PBAEBPEGLFB\030\241\234\001 \001(\r\022\025\n\013FLCOAFFDMEG\030\242\234\001 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\033_RevenueBonusBuffInfo.proto\"V\n\025_Revenu" +
+      "eBonusBuffInfo\022\023\n\013ADIPDLEDHMF\030\002 \001(\r\022\023\n\013H" +
+      "ANBGAINOGB\030\004 \001(\r\022\023\n\013INGAIILOHAA\030\016 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -639,7 +639,7 @@ public final class RevenueBonusBuffInfo extends com.google.protobuf.GeneratedFil
     internal_static__RevenueBonusBuffInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__RevenueBonusBuffInfo_descriptor,
-        new java.lang.String[] { "PCBLBGGHLFH", "PBAEBPEGLFB", "FLCOAFFDMEG", });
+        new java.lang.String[] { "ADIPDLEDHMF", "HANBGAINOGB", "INGAIILOHAA", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

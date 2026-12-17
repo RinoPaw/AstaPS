@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message AbilityMixinAvatarSpecialMove {
+  Vector JMCCFGNBFGN = 1;
+  Vector target_dir = 2;
+  uint32 ref_id = 3;
+  Vector AIPKFOLBNIE = 5;
+  Vector target_pos = 8;
+  Vector ref_pos = 12;
+  uint32 layer = 13;
+  Vector ADIAFCMBIMJ = 14;
+  Vector HLNKOEBEEIO = 15;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BMAAOINLOLE {
+  uint64 AHCGBBGPDMG = 1;
+  bytes DHEILPIJLJD = 2;
+  bytes KJLGIFBIFHE = 3;
+  uint32 LBICPGICHNI = 4;
+  uint32 data_version = 5;
+  bool OGAABBCNPDH = 6;
+  bool KJKBNOKKPOB = 21;
+  bool is_dirty = 22;
+}

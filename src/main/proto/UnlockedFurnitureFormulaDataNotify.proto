@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 6586
 message UnlockedFurnitureFormulaDataNotify {
-  repeated uint32 furniture_id_list = 1;
-  bool is_all = 13;
+  repeated uint32 furniture_id_list = 7;
+  bool is_all = 8;
 }

@@ -31,54 +31,54 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+     * @return A list containing the bLEFGMPMANK.
+     */
+    java.util.List<java.lang.Integer> getBLEFGMPMANKList();
+    /**
+     * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+     * @return The count of bLEFGMPMANK.
+     */
+    int getBLEFGMPMANKCount();
+    /**
+     * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+     * @param index The index of the element to return.
+     * @return The bLEFGMPMANK at the given index.
+     */
+    int getBLEFGMPMANK(int index);
+
+    /**
+     * <code>.Vector pos = 5;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-     * @return A list containing the hPOIENCPHFN.
-     */
-    java.util.List<java.lang.Integer> getHPOIENCPHFNList();
-    /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-     * @return The count of hPOIENCPHFN.
-     */
-    int getHPOIENCPHFNCount();
-    /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The hPOIENCPHFN at the given index.
-     */
-    int getHPOIENCPHFN(int index);
-
-    /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      * @return Whether the rot field is set.
      */
     boolean hasRot();
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      * @return The rot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
 
     /**
-     * <code>uint32 uid = 6;</code>
+     * <code>uint32 uid = 9;</code>
      * @return The uid.
      */
     int getUid();
@@ -105,7 +105,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private PlayerLocationInfo() {
-      hPOIENCPHFN_ = emptyIntList();
+      bLEFGMPMANK_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,10 +127,40 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int POS_FIELD_NUMBER = 14;
+    public static final int BLEFGMPMANK_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList bLEFGMPMANK_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+     * @return A list containing the bLEFGMPMANK.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getBLEFGMPMANKList() {
+      return bLEFGMPMANK_;
+    }
+    /**
+     * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+     * @return The count of bLEFGMPMANK.
+     */
+    public int getBLEFGMPMANKCount() {
+      return bLEFGMPMANK_.size();
+    }
+    /**
+     * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+     * @param index The index of the element to return.
+     * @return The bLEFGMPMANK at the given index.
+     */
+    public int getBLEFGMPMANK(int index) {
+      return bLEFGMPMANK_.getInt(index);
+    }
+    private int bLEFGMPMANKMemoizedSerializedSize = -1;
+
+    public static final int POS_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -138,7 +168,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -146,47 +176,17 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 14;</code>
+     * <code>.Vector pos = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int HPOIENCPHFN_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hPOIENCPHFN_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-     * @return A list containing the hPOIENCPHFN.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getHPOIENCPHFNList() {
-      return hPOIENCPHFN_;
-    }
-    /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-     * @return The count of hPOIENCPHFN.
-     */
-    public int getHPOIENCPHFNCount() {
-      return hPOIENCPHFN_.size();
-    }
-    /**
-     * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The hPOIENCPHFN at the given index.
-     */
-    public int getHPOIENCPHFN(int index) {
-      return hPOIENCPHFN_.getInt(index);
-    }
-    private int hPOIENCPHFNMemoizedSerializedSize = -1;
-
-    public static final int ROT_FIELD_NUMBER = 13;
+    public static final int ROT_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      * @return Whether the rot field is set.
      */
     @java.lang.Override
@@ -194,7 +194,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      * @return The rot.
      */
     @java.lang.Override
@@ -202,17 +202,17 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
 
-    public static final int UID_FIELD_NUMBER = 6;
+    public static final int UID_FIELD_NUMBER = 9;
     private int uid_ = 0;
     /**
-     * <code>uint32 uid = 6;</code>
+     * <code>uint32 uid = 9;</code>
      * @return The uid.
      */
     @java.lang.Override
@@ -235,51 +235,51 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (uid_ != 0) {
-        output.writeUInt32(6, uid_);
+      if (getBLEFGMPMANKList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(bLEFGMPMANKMemoizedSerializedSize);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(13, getRot());
+      for (int i = 0; i < bLEFGMPMANK_.size(); i++) {
+        output.writeUInt32NoTag(bLEFGMPMANK_.getInt(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getPos());
+        output.writeMessage(5, getPos());
       }
-      if (getHPOIENCPHFNList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(hPOIENCPHFNMemoizedSerializedSize);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(7, getRot());
       }
-      for (int i = 0; i < hPOIENCPHFN_.size(); i++) {
-        output.writeUInt32NoTag(hPOIENCPHFN_.getInt(i));
+      if (uid_ != 0) {
+        output.writeUInt32(9, uid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (uid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, uid_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getRot());
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getPos());
-      }
       {
         int dataSize = 0;
-        for (int i = 0; i < hPOIENCPHFN_.size(); i++) {
+        for (int i = 0; i < bLEFGMPMANK_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(hPOIENCPHFN_.getInt(i));
+            .computeUInt32SizeNoTag(bLEFGMPMANK_.getInt(i));
         }
         size += dataSize;
-        if (!getHPOIENCPHFNList().isEmpty()) {
-          size += 3;
+        if (!getBLEFGMPMANKList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        hPOIENCPHFNMemoizedSerializedSize = dataSize;
+        bLEFGMPMANKMemoizedSerializedSize = dataSize;
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, getPos());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(7, getRot());
+      }
+      if (uid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, uid_);
       }
       return size;
     }
@@ -305,13 +305,13 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo other = (emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo) obj;
 
+      if (!getBLEFGMPMANKList()
+          .equals(other.getBLEFGMPMANKList())) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (!getHPOIENCPHFNList()
-          .equals(other.getHPOIENCPHFNList())) return false;
       if (hasRot() != other.hasRot()) return false;
       if (hasRot()) {
         if (!getRot()
@@ -330,13 +330,13 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (getBLEFGMPMANKCount() > 0) {
+        hash = (37 * hash) + BLEFGMPMANK_FIELD_NUMBER;
+        hash = (53 * hash) + getBLEFGMPMANKList().hashCode();
+      }
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
-      }
-      if (getHPOIENCPHFNCount() > 0) {
-        hash = (37 * hash) + HPOIENCPHFN_FIELD_NUMBER;
-        hash = (53 * hash) + getHPOIENCPHFNList().hashCode();
       }
       if (hasRot()) {
         hash = (37 * hash) + ROT_FIELD_NUMBER;
@@ -482,12 +482,12 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bLEFGMPMANK_ = emptyIntList();
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        hPOIENCPHFN_ = emptyIntList();
         rot_ = null;
         if (rotBuilder_ != null) {
           rotBuilder_.dispose();
@@ -527,16 +527,16 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
 
       private void buildPartial0(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          bLEFGMPMANK_.makeImmutable();
+          result.bLEFGMPMANK_ = bLEFGMPMANK_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          hPOIENCPHFN_.makeImmutable();
-          result.hPOIENCPHFN_ = hPOIENCPHFN_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.rot_ = rotBuilder_ == null
@@ -562,19 +562,19 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo other) {
         if (other == emu.grasscutter.net.proto.PlayerLocationInfoOuterClass.PlayerLocationInfo.getDefaultInstance()) return this;
-        if (other.hasPos()) {
-          mergePos(other.getPos());
-        }
-        if (!other.hPOIENCPHFN_.isEmpty()) {
-          if (hPOIENCPHFN_.isEmpty()) {
-            hPOIENCPHFN_ = other.hPOIENCPHFN_;
-            hPOIENCPHFN_.makeImmutable();
-            bitField0_ |= 0x00000002;
+        if (!other.bLEFGMPMANK_.isEmpty()) {
+          if (bLEFGMPMANK_.isEmpty()) {
+            bLEFGMPMANK_ = other.bLEFGMPMANK_;
+            bLEFGMPMANK_.makeImmutable();
+            bitField0_ |= 0x00000001;
           } else {
-            ensureHPOIENCPHFNIsMutable();
-            hPOIENCPHFN_.addAll(other.hPOIENCPHFN_);
+            ensureBLEFGMPMANKIsMutable();
+            bLEFGMPMANK_.addAll(other.bLEFGMPMANK_);
           }
           onChanged();
+        }
+        if (other.hasPos()) {
+          mergePos(other.getPos());
         }
         if (other.hasRot()) {
           mergeRot(other.getRot());
@@ -606,41 +606,41 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 48: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              case 24: {
+                int v = input.readUInt32();
+                ensureBLEFGMPMANKIsMutable();
+                bLEFGMPMANK_.addInt(v);
                 break;
-              } // case 48
-              case 106: {
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureBLEFGMPMANKIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  bLEFGMPMANK_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 42: {
+                input.readMessage(
+                    internalGetPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 42
+              case 58: {
                 input.readMessage(
                     internalGetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 106
-              case 114: {
-                input.readMessage(
-                    internalGetPosFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
+              } // case 58
+              case 72: {
+                uid_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 114
-              case 160000: {
-                int v = input.readUInt32();
-                ensureHPOIENCPHFNIsMutable();
-                hPOIENCPHFN_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureHPOIENCPHFNIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  hPOIENCPHFN_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -658,18 +658,102 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private com.google.protobuf.Internal.IntList bLEFGMPMANK_ = emptyIntList();
+      private void ensureBLEFGMPMANKIsMutable() {
+        if (!bLEFGMPMANK_.isModifiable()) {
+          bLEFGMPMANK_ = makeMutableCopy(bLEFGMPMANK_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+       * @return A list containing the bLEFGMPMANK.
+       */
+      public java.util.List<java.lang.Integer>
+          getBLEFGMPMANKList() {
+        bLEFGMPMANK_.makeImmutable();
+        return bLEFGMPMANK_;
+      }
+      /**
+       * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+       * @return The count of bLEFGMPMANK.
+       */
+      public int getBLEFGMPMANKCount() {
+        return bLEFGMPMANK_.size();
+      }
+      /**
+       * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+       * @param index The index of the element to return.
+       * @return The bLEFGMPMANK at the given index.
+       */
+      public int getBLEFGMPMANK(int index) {
+        return bLEFGMPMANK_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The bLEFGMPMANK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBLEFGMPMANK(
+          int index, int value) {
+
+        ensureBLEFGMPMANKIsMutable();
+        bLEFGMPMANK_.setInt(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+       * @param value The bLEFGMPMANK to add.
+       * @return This builder for chaining.
+       */
+      public Builder addBLEFGMPMANK(int value) {
+
+        ensureBLEFGMPMANKIsMutable();
+        bLEFGMPMANK_.addInt(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+       * @param values The bLEFGMPMANK to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBLEFGMPMANK(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureBLEFGMPMANKIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, bLEFGMPMANK_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BLEFGMPMANK = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBLEFGMPMANK() {
+        bLEFGMPMANK_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -680,7 +764,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -689,12 +773,12 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -703,16 +787,16 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -723,16 +807,16 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -742,15 +826,15 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -761,7 +845,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector pos = 14;</code>
+       * <code>.Vector pos = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -777,102 +861,18 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return posBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList hPOIENCPHFN_ = emptyIntList();
-      private void ensureHPOIENCPHFNIsMutable() {
-        if (!hPOIENCPHFN_.isModifiable()) {
-          hPOIENCPHFN_ = makeMutableCopy(hPOIENCPHFN_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-       * @return A list containing the hPOIENCPHFN.
-       */
-      public java.util.List<java.lang.Integer>
-          getHPOIENCPHFNList() {
-        hPOIENCPHFN_.makeImmutable();
-        return hPOIENCPHFN_;
-      }
-      /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-       * @return The count of hPOIENCPHFN.
-       */
-      public int getHPOIENCPHFNCount() {
-        return hPOIENCPHFN_.size();
-      }
-      /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The hPOIENCPHFN at the given index.
-       */
-      public int getHPOIENCPHFN(int index) {
-        return hPOIENCPHFN_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The hPOIENCPHFN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHPOIENCPHFN(
-          int index, int value) {
-
-        ensureHPOIENCPHFNIsMutable();
-        hPOIENCPHFN_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-       * @param value The hPOIENCPHFN to add.
-       * @return This builder for chaining.
-       */
-      public Builder addHPOIENCPHFN(int value) {
-
-        ensureHPOIENCPHFNIsMutable();
-        hPOIENCPHFN_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-       * @param values The hPOIENCPHFN to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllHPOIENCPHFN(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureHPOIENCPHFNIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, hPOIENCPHFN_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HPOIENCPHFN = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHPOIENCPHFN() {
-        hPOIENCPHFN_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
       private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        * @return Whether the rot field is set.
        */
       public boolean hasRot() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        * @return The rot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
@@ -883,7 +883,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -897,7 +897,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder setRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -911,7 +911,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -932,7 +932,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder clearRot() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -945,7 +945,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
         bitField0_ |= 0x00000004;
@@ -953,7 +953,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return internalGetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
         if (rotBuilder_ != null) {
@@ -964,7 +964,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -982,7 +982,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
 
       private int uid_ ;
       /**
-       * <code>uint32 uid = 6;</code>
+       * <code>uint32 uid = 9;</code>
        * @return The uid.
        */
       @java.lang.Override
@@ -990,7 +990,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return uid_;
       }
       /**
-       * <code>uint32 uid = 6;</code>
+       * <code>uint32 uid = 9;</code>
        * @param value The uid to set.
        * @return This builder for chaining.
        */
@@ -1002,7 +1002,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 uid = 6;</code>
+       * <code>uint32 uid = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearUid() {
@@ -1078,10 +1078,10 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030PlayerLocationInfo.proto\032\014Vector.proto" +
-      "\"d\n\022PlayerLocationInfo\022\024\n\003pos\030\016 \001(\0132\007.Ve" +
-      "ctor\022\025\n\013HPOIENCPHFN\030\240\234\001 \003(\r\022\024\n\003rot\030\r \001(\013" +
-      "2\007.Vector\022\013\n\003uid\030\006 \001(\rB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "\"b\n\022PlayerLocationInfo\022\023\n\013BLEFGMPMANK\030\003 " +
+      "\003(\r\022\024\n\003pos\030\005 \001(\0132\007.Vector\022\024\n\003rot\030\007 \001(\0132\007" +
+      ".Vector\022\013\n\003uid\030\t \001(\rB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1093,7 +1093,7 @@ public final class PlayerLocationInfoOuterClass extends com.google.protobuf.Gene
     internal_static_PlayerLocationInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerLocationInfo_descriptor,
-        new java.lang.String[] { "Pos", "HPOIENCPHFN", "Rot", "Uid", });
+        new java.lang.String[] { "BLEFGMPMANK", "Pos", "Rot", "Uid", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

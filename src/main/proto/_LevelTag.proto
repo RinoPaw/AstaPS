@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "_BeyondBattlePassLevelRewardType.proto";
 
 message _LevelTag {
-  uint32 level = 1;
-  _BeyondBattlePassLevelRewardType _reward_type = 14;
-  uint32 reward_id = 12;
-  uint32 CNJOFMDBADE = 5;
+  uint32 FICDDEGEIIL = 1;
+  _BeyondBattlePassLevelRewardType _reward_type = 3;
+  uint32 reward_id = 4;
+  uint32 level = 6;
 }

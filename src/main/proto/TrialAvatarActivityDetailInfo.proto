@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "TrialAvatarActivityRewardDetailInfo.proto";
 
 message TrialAvatarActivityDetailInfo {
-  repeated TrialAvatarActivityRewardDetailInfo reward_info_list = 9;
-  uint32 CBPJGGEBMBI = 20000;
+  repeated TrialAvatarActivityRewardDetailInfo reward_info_list = 1;
+  uint32 MMIEEPCAAIO = 12;
 }

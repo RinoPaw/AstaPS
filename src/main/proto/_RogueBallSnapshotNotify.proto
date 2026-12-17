@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_RogueBallSnapshot.proto";
+
+// CmdId: 22250
+message _RogueBallSnapshotNotify {
+  _RogueBallSnapshot snapshot = 12;
+}

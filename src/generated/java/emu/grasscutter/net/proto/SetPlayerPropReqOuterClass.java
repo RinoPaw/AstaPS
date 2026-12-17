@@ -31,30 +31,34 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PropValueOuterClass.PropValue> 
         getPropListList();
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropList(int index);
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     int getPropListCount();
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> 
         getPropListOrBuilderList();
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder getPropListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 4527
+   * </pre>
+   *
    * Protobuf type {@code SetPlayerPropReq}
    */
   public static final class SetPlayerPropReq extends
@@ -97,18 +101,18 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.SetPlayerPropReqOuterClass.SetPlayerPropReq.class, emu.grasscutter.net.proto.SetPlayerPropReqOuterClass.SetPlayerPropReq.Builder.class);
     }
 
-    public static final int PROP_LIST_FIELD_NUMBER = 1;
+    public static final int PROP_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.PropValueOuterClass.PropValue> propList_;
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropListList() {
       return propList_;
     }
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> 
@@ -116,21 +120,21 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
       return propList_;
     }
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     @java.lang.Override
     public int getPropListCount() {
       return propList_.size();
     }
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropList(int index) {
       return propList_.get(index);
     }
     /**
-     * <code>repeated .PropValue prop_list = 1;</code>
+     * <code>repeated .PropValue prop_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder getPropListOrBuilder(
@@ -153,7 +157,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < propList_.size(); i++) {
-        output.writeMessage(1, propList_.get(i));
+        output.writeMessage(3, propList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4527
+     * </pre>
+     *
      * Protobuf type {@code SetPlayerPropReq}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 26: {
                 emu.grasscutter.net.proto.PropValueOuterClass.PropValue m =
                     input.readMessage(
                         emu.grasscutter.net.proto.PropValueOuterClass.PropValue.parser(),
@@ -469,7 +477,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
                   propListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.PropValueOuterClass.PropValue, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> propListBuilder_;
 
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PropValueOuterClass.PropValue> getPropListList() {
         if (propListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public int getPropListCount() {
         if (propListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PropValueOuterClass.PropValue getPropList(int index) {
         if (propListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public Builder setPropList(
           int index, emu.grasscutter.net.proto.PropValueOuterClass.PropValue value) {
@@ -545,7 +553,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public Builder setPropList(
           int index, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public Builder addPropList(emu.grasscutter.net.proto.PropValueOuterClass.PropValue value) {
         if (propListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public Builder addPropList(
           int index, emu.grasscutter.net.proto.PropValueOuterClass.PropValue value) {
@@ -588,7 +596,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public Builder addPropList(
           emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public Builder addPropList(
           int index, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public Builder addAllPropList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.PropValueOuterClass.PropValue> values) {
@@ -631,7 +639,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public Builder clearPropList() {
         if (propListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public Builder removePropList(int index) {
         if (propListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder getPropListBuilder(
           int index) {
         return internalGetPropListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder getPropListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> 
            getPropListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder addPropListBuilder() {
         return internalGetPropListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.PropValueOuterClass.PropValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder addPropListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.getDefaultInstance());
       }
       /**
-       * <code>repeated .PropValue prop_list = 1;</code>
+       * <code>repeated .PropValue prop_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder> 
            getPropListBuilderList() {
@@ -787,7 +795,7 @@ public final class SetPlayerPropReqOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026SetPlayerPropReq.proto\032\017PropValue.prot" +
-      "o\"1\n\020SetPlayerPropReq\022\035\n\tprop_list\030\001 \003(\013" +
+      "o\"1\n\020SetPlayerPropReq\022\035\n\tprop_list\030\003 \003(\013" +
       "2\n.PropValueB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };

@@ -31,22 +31,22 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 PBNGPNDHIJK = 20000;</code>
-     * @return The pBNGPNDHIJK.
+     * <code>uint32 IDBCOKOOOAK = 1;</code>
+     * @return The iDBCOKOOOAK.
      */
-    int getPBNGPNDHIJK();
+    int getIDBCOKOOOAK();
 
     /**
-     * <code>uint32 JNPOAHBKEHL = 20001;</code>
-     * @return The jNPOAHBKEHL.
+     * <code>uint32 LKHNGNJHFNO = 2;</code>
+     * @return The lKHNGNJHFNO.
      */
-    int getJNPOAHBKEHL();
+    int getLKHNGNJHFNO();
 
     /**
-     * <code>uint32 OKGEBIHDJOM = 20002;</code>
-     * @return The oKGEBIHDJOM.
+     * <code>uint32 IHNPLIHGJAD = 3;</code>
+     * @return The iHNPLIHGJAD.
      */
-    int getOKGEBIHDJOM();
+    int getIHNPLIHGJAD();
   }
   /**
    * Protobuf type {@code RoguelikeSettleCoinInfo}
@@ -90,37 +90,37 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo.class, emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo.Builder.class);
     }
 
-    public static final int PBNGPNDHIJK_FIELD_NUMBER = 20000;
-    private int pBNGPNDHIJK_ = 0;
+    public static final int IDBCOKOOOAK_FIELD_NUMBER = 1;
+    private int iDBCOKOOOAK_ = 0;
     /**
-     * <code>uint32 PBNGPNDHIJK = 20000;</code>
-     * @return The pBNGPNDHIJK.
+     * <code>uint32 IDBCOKOOOAK = 1;</code>
+     * @return The iDBCOKOOOAK.
      */
     @java.lang.Override
-    public int getPBNGPNDHIJK() {
-      return pBNGPNDHIJK_;
+    public int getIDBCOKOOOAK() {
+      return iDBCOKOOOAK_;
     }
 
-    public static final int JNPOAHBKEHL_FIELD_NUMBER = 20001;
-    private int jNPOAHBKEHL_ = 0;
+    public static final int LKHNGNJHFNO_FIELD_NUMBER = 2;
+    private int lKHNGNJHFNO_ = 0;
     /**
-     * <code>uint32 JNPOAHBKEHL = 20001;</code>
-     * @return The jNPOAHBKEHL.
+     * <code>uint32 LKHNGNJHFNO = 2;</code>
+     * @return The lKHNGNJHFNO.
      */
     @java.lang.Override
-    public int getJNPOAHBKEHL() {
-      return jNPOAHBKEHL_;
+    public int getLKHNGNJHFNO() {
+      return lKHNGNJHFNO_;
     }
 
-    public static final int OKGEBIHDJOM_FIELD_NUMBER = 20002;
-    private int oKGEBIHDJOM_ = 0;
+    public static final int IHNPLIHGJAD_FIELD_NUMBER = 3;
+    private int iHNPLIHGJAD_ = 0;
     /**
-     * <code>uint32 OKGEBIHDJOM = 20002;</code>
-     * @return The oKGEBIHDJOM.
+     * <code>uint32 IHNPLIHGJAD = 3;</code>
+     * @return The iHNPLIHGJAD.
      */
     @java.lang.Override
-    public int getOKGEBIHDJOM() {
-      return oKGEBIHDJOM_;
+    public int getIHNPLIHGJAD() {
+      return iHNPLIHGJAD_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (pBNGPNDHIJK_ != 0) {
-        output.writeUInt32(20000, pBNGPNDHIJK_);
+      if (iDBCOKOOOAK_ != 0) {
+        output.writeUInt32(1, iDBCOKOOOAK_);
       }
-      if (jNPOAHBKEHL_ != 0) {
-        output.writeUInt32(20001, jNPOAHBKEHL_);
+      if (lKHNGNJHFNO_ != 0) {
+        output.writeUInt32(2, lKHNGNJHFNO_);
       }
-      if (oKGEBIHDJOM_ != 0) {
-        output.writeUInt32(20002, oKGEBIHDJOM_);
+      if (iHNPLIHGJAD_ != 0) {
+        output.writeUInt32(3, iHNPLIHGJAD_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (pBNGPNDHIJK_ != 0) {
+      if (iDBCOKOOOAK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, pBNGPNDHIJK_);
+          .computeUInt32Size(1, iDBCOKOOOAK_);
       }
-      if (jNPOAHBKEHL_ != 0) {
+      if (lKHNGNJHFNO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, jNPOAHBKEHL_);
+          .computeUInt32Size(2, lKHNGNJHFNO_);
       }
-      if (oKGEBIHDJOM_ != 0) {
+      if (iHNPLIHGJAD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, oKGEBIHDJOM_);
+          .computeUInt32Size(3, iHNPLIHGJAD_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo other = (emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo) obj;
 
-      if (getPBNGPNDHIJK()
-          != other.getPBNGPNDHIJK()) return false;
-      if (getJNPOAHBKEHL()
-          != other.getJNPOAHBKEHL()) return false;
-      if (getOKGEBIHDJOM()
-          != other.getOKGEBIHDJOM()) return false;
+      if (getIDBCOKOOOAK()
+          != other.getIDBCOKOOOAK()) return false;
+      if (getLKHNGNJHFNO()
+          != other.getLKHNGNJHFNO()) return false;
+      if (getIHNPLIHGJAD()
+          != other.getIHNPLIHGJAD()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PBNGPNDHIJK_FIELD_NUMBER;
-      hash = (53 * hash) + getPBNGPNDHIJK();
-      hash = (37 * hash) + JNPOAHBKEHL_FIELD_NUMBER;
-      hash = (53 * hash) + getJNPOAHBKEHL();
-      hash = (37 * hash) + OKGEBIHDJOM_FIELD_NUMBER;
-      hash = (53 * hash) + getOKGEBIHDJOM();
+      hash = (37 * hash) + IDBCOKOOOAK_FIELD_NUMBER;
+      hash = (53 * hash) + getIDBCOKOOOAK();
+      hash = (37 * hash) + LKHNGNJHFNO_FIELD_NUMBER;
+      hash = (53 * hash) + getLKHNGNJHFNO();
+      hash = (37 * hash) + IHNPLIHGJAD_FIELD_NUMBER;
+      hash = (53 * hash) + getIHNPLIHGJAD();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pBNGPNDHIJK_ = 0;
-        jNPOAHBKEHL_ = 0;
-        oKGEBIHDJOM_ = 0;
+        iDBCOKOOOAK_ = 0;
+        lKHNGNJHFNO_ = 0;
+        iHNPLIHGJAD_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.pBNGPNDHIJK_ = pBNGPNDHIJK_;
+          result.iDBCOKOOOAK_ = iDBCOKOOOAK_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.jNPOAHBKEHL_ = jNPOAHBKEHL_;
+          result.lKHNGNJHFNO_ = lKHNGNJHFNO_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.oKGEBIHDJOM_ = oKGEBIHDJOM_;
+          result.iHNPLIHGJAD_ = iHNPLIHGJAD_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo other) {
         if (other == emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo.getDefaultInstance()) return this;
-        if (other.getPBNGPNDHIJK() != 0) {
-          setPBNGPNDHIJK(other.getPBNGPNDHIJK());
+        if (other.getIDBCOKOOOAK() != 0) {
+          setIDBCOKOOOAK(other.getIDBCOKOOOAK());
         }
-        if (other.getJNPOAHBKEHL() != 0) {
-          setJNPOAHBKEHL(other.getJNPOAHBKEHL());
+        if (other.getLKHNGNJHFNO() != 0) {
+          setLKHNGNJHFNO(other.getLKHNGNJHFNO());
         }
-        if (other.getOKGEBIHDJOM() != 0) {
-          setOKGEBIHDJOM(other.getOKGEBIHDJOM());
+        if (other.getIHNPLIHGJAD() != 0) {
+          setIHNPLIHGJAD(other.getIHNPLIHGJAD());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +432,21 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                pBNGPNDHIJK_ = input.readUInt32();
+              case 8: {
+                iDBCOKOOOAK_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                jNPOAHBKEHL_ = input.readUInt32();
+              } // case 8
+              case 16: {
+                lKHNGNJHFNO_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
-              case 160016: {
-                oKGEBIHDJOM_ = input.readUInt32();
+              } // case 16
+              case 24: {
+                iHNPLIHGJAD_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,98 +464,98 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private int pBNGPNDHIJK_ ;
+      private int iDBCOKOOOAK_ ;
       /**
-       * <code>uint32 PBNGPNDHIJK = 20000;</code>
-       * @return The pBNGPNDHIJK.
+       * <code>uint32 IDBCOKOOOAK = 1;</code>
+       * @return The iDBCOKOOOAK.
        */
       @java.lang.Override
-      public int getPBNGPNDHIJK() {
-        return pBNGPNDHIJK_;
+      public int getIDBCOKOOOAK() {
+        return iDBCOKOOOAK_;
       }
       /**
-       * <code>uint32 PBNGPNDHIJK = 20000;</code>
-       * @param value The pBNGPNDHIJK to set.
+       * <code>uint32 IDBCOKOOOAK = 1;</code>
+       * @param value The iDBCOKOOOAK to set.
        * @return This builder for chaining.
        */
-      public Builder setPBNGPNDHIJK(int value) {
+      public Builder setIDBCOKOOOAK(int value) {
 
-        pBNGPNDHIJK_ = value;
+        iDBCOKOOOAK_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PBNGPNDHIJK = 20000;</code>
+       * <code>uint32 IDBCOKOOOAK = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPBNGPNDHIJK() {
+      public Builder clearIDBCOKOOOAK() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        pBNGPNDHIJK_ = 0;
+        iDBCOKOOOAK_ = 0;
         onChanged();
         return this;
       }
 
-      private int jNPOAHBKEHL_ ;
+      private int lKHNGNJHFNO_ ;
       /**
-       * <code>uint32 JNPOAHBKEHL = 20001;</code>
-       * @return The jNPOAHBKEHL.
+       * <code>uint32 LKHNGNJHFNO = 2;</code>
+       * @return The lKHNGNJHFNO.
        */
       @java.lang.Override
-      public int getJNPOAHBKEHL() {
-        return jNPOAHBKEHL_;
+      public int getLKHNGNJHFNO() {
+        return lKHNGNJHFNO_;
       }
       /**
-       * <code>uint32 JNPOAHBKEHL = 20001;</code>
-       * @param value The jNPOAHBKEHL to set.
+       * <code>uint32 LKHNGNJHFNO = 2;</code>
+       * @param value The lKHNGNJHFNO to set.
        * @return This builder for chaining.
        */
-      public Builder setJNPOAHBKEHL(int value) {
+      public Builder setLKHNGNJHFNO(int value) {
 
-        jNPOAHBKEHL_ = value;
+        lKHNGNJHFNO_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JNPOAHBKEHL = 20001;</code>
+       * <code>uint32 LKHNGNJHFNO = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJNPOAHBKEHL() {
+      public Builder clearLKHNGNJHFNO() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        jNPOAHBKEHL_ = 0;
+        lKHNGNJHFNO_ = 0;
         onChanged();
         return this;
       }
 
-      private int oKGEBIHDJOM_ ;
+      private int iHNPLIHGJAD_ ;
       /**
-       * <code>uint32 OKGEBIHDJOM = 20002;</code>
-       * @return The oKGEBIHDJOM.
+       * <code>uint32 IHNPLIHGJAD = 3;</code>
+       * @return The iHNPLIHGJAD.
        */
       @java.lang.Override
-      public int getOKGEBIHDJOM() {
-        return oKGEBIHDJOM_;
+      public int getIHNPLIHGJAD() {
+        return iHNPLIHGJAD_;
       }
       /**
-       * <code>uint32 OKGEBIHDJOM = 20002;</code>
-       * @param value The oKGEBIHDJOM to set.
+       * <code>uint32 IHNPLIHGJAD = 3;</code>
+       * @param value The iHNPLIHGJAD to set.
        * @return This builder for chaining.
        */
-      public Builder setOKGEBIHDJOM(int value) {
+      public Builder setIHNPLIHGJAD(int value) {
 
-        oKGEBIHDJOM_ = value;
+        iHNPLIHGJAD_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OKGEBIHDJOM = 20002;</code>
+       * <code>uint32 IHNPLIHGJAD = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOKGEBIHDJOM() {
+      public Builder clearIHNPLIHGJAD() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        oKGEBIHDJOM_ = 0;
+        iHNPLIHGJAD_ = 0;
         onChanged();
         return this;
       }
@@ -625,11 +625,10 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035RoguelikeSettleCoinInfo.proto\"^\n\027Rogue" +
-      "likeSettleCoinInfo\022\025\n\013PBNGPNDHIJK\030\240\234\001 \001(" +
-      "\r\022\025\n\013JNPOAHBKEHL\030\241\234\001 \001(\r\022\025\n\013OKGEBIHDJOM\030" +
-      "\242\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "\n\035RoguelikeSettleCoinInfo.proto\"X\n\027Rogue" +
+      "likeSettleCoinInfo\022\023\n\013IDBCOKOOOAK\030\001 \001(\r\022" +
+      "\023\n\013LKHNGNJHFNO\030\002 \001(\r\022\023\n\013IHNPLIHGJAD\030\003 \001(" +
+      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -640,7 +639,7 @@ public final class RoguelikeSettleCoinInfoOuterClass extends com.google.protobuf
     internal_static_RoguelikeSettleCoinInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RoguelikeSettleCoinInfo_descriptor,
-        new java.lang.String[] { "PBNGPNDHIJK", "JNPOAHBKEHL", "OKGEBIHDJOM", });
+        new java.lang.String[] { "IDBCOKOOOAK", "LKHNGNJHFNO", "IHNPLIHGJAD", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

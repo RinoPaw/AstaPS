@@ -31,28 +31,28 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
-
-    /**
-     * <code>bool is_finished = 4;</code>
-     * @return The isFinished.
-     */
-    boolean getIsFinished();
-
-    /**
      * <code>uint32 stage_id = 1;</code>
      * @return The stageId.
      */
     int getStageId();
 
     /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
      * <code>uint32 level_id = 3;</code>
      * @return The levelId.
      */
     int getLevelId();
+
+    /**
+     * <code>bool is_finished = 4;</code>
+     * @return The isFinished.
+     */
+    boolean getIsFinished();
   }
   /**
    * Protobuf type {@code SeaLampV3CampStageInfo}
@@ -96,28 +96,6 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.class, emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.Builder.class);
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
-    public static final int IS_FINISHED_FIELD_NUMBER = 4;
-    private boolean isFinished_ = false;
-    /**
-     * <code>bool is_finished = 4;</code>
-     * @return The isFinished.
-     */
-    @java.lang.Override
-    public boolean getIsFinished() {
-      return isFinished_;
-    }
-
     public static final int STAGE_ID_FIELD_NUMBER = 1;
     private int stageId_ = 0;
     /**
@@ -129,6 +107,17 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
       return stageId_;
     }
 
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
     public static final int LEVEL_ID_FIELD_NUMBER = 3;
     private int levelId_ = 0;
     /**
@@ -138,6 +127,17 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
     @java.lang.Override
     public int getLevelId() {
       return levelId_;
+    }
+
+    public static final int IS_FINISHED_FIELD_NUMBER = 4;
+    private boolean isFinished_ = false;
+    /**
+     * <code>bool is_finished = 4;</code>
+     * @return The isFinished.
+     */
+    @java.lang.Override
+    public boolean getIsFinished() {
+      return isFinished_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo other = (emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo) obj;
 
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
-      if (getIsFinished()
-          != other.getIsFinished()) return false;
       if (getStageId()
           != other.getStageId()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getIsFinished()
+          != other.getIsFinished()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,16 +229,16 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinished());
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,10 +370,10 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isOpen_ = false;
-        isFinished_ = false;
         stageId_ = 0;
+        isOpen_ = false;
         levelId_ = 0;
+        isFinished_ = false;
         return this;
       }
 
@@ -408,16 +408,16 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isOpen_ = isOpen_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isFinished_ = isFinished_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.stageId_ = stageId_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.levelId_ = levelId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.isFinished_ = isFinished_;
         }
       }
 
@@ -433,17 +433,17 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo other) {
         if (other == emu.grasscutter.net.proto.SeaLampV3CampStageInfoOuterClass.SeaLampV3CampStageInfo.getDefaultInstance()) return this;
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
-        }
-        if (other.getIsFinished() != false) {
-          setIsFinished(other.getIsFinished());
-        }
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
+        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
+        }
+        if (other.getIsFinished() != false) {
+          setIsFinished(other.getIsFinished());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -471,22 +471,22 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 isFinished_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -506,70 +506,6 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isFinished_ ;
-      /**
-       * <code>bool is_finished = 4;</code>
-       * @return The isFinished.
-       */
-      @java.lang.Override
-      public boolean getIsFinished() {
-        return isFinished_;
-      }
-      /**
-       * <code>bool is_finished = 4;</code>
-       * @param value The isFinished to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsFinished(boolean value) {
-
-        isFinished_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_finished = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsFinished() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isFinished_ = false;
-        onChanged();
-        return this;
-      }
-
       private int stageId_ ;
       /**
        * <code>uint32 stage_id = 1;</code>
@@ -587,7 +523,7 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
       public Builder setStageId(int value) {
 
         stageId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -596,8 +532,40 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isOpen_ = false;
         onChanged();
         return this;
       }
@@ -619,7 +587,7 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -628,8 +596,40 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isFinished_ ;
+      /**
+       * <code>bool is_finished = 4;</code>
+       * @return The isFinished.
+       */
+      @java.lang.Override
+      public boolean getIsFinished() {
+        return isFinished_;
+      }
+      /**
+       * <code>bool is_finished = 4;</code>
+       * @param value The isFinished to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFinished(boolean value) {
+
+        isFinished_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_finished = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsFinished() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isFinished_ = false;
         onChanged();
         return this;
       }
@@ -700,10 +700,11 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034SeaLampV3CampStageInfo.proto\"b\n\026SeaLam" +
-      "pV3CampStageInfo\022\017\n\007is_open\030\002 \001(\010\022\023\n\013is_" +
-      "finished\030\004 \001(\010\022\020\n\010stage_id\030\001 \001(\r\022\020\n\010leve" +
-      "l_id\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "pV3CampStageInfo\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007is" +
+      "_open\030\002 \001(\010\022\020\n\010level_id\030\003 \001(\r\022\023\n\013is_fini" +
+      "shed\030\004 \001(\010B=\n\031emu.grasscutter.net.protoB" +
+      " SeaLampV3CampStageInfoOuterClassb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -714,7 +715,7 @@ public final class SeaLampV3CampStageInfoOuterClass extends com.google.protobuf.
     internal_static_SeaLampV3CampStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SeaLampV3CampStageInfo_descriptor,
-        new java.lang.String[] { "IsOpen", "IsFinished", "StageId", "LevelId", });
+        new java.lang.String[] { "StageId", "IsOpen", "LevelId", "IsFinished", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

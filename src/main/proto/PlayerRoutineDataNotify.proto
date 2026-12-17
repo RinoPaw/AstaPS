@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PlayerRoutineInfo.proto";
+
+// CmdId: 29690
+message PlayerRoutineDataNotify {
+  repeated PlayerRoutineInfo routine_info_list = 9;
+}

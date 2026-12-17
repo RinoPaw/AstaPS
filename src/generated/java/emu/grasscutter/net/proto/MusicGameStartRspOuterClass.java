@@ -31,16 +31,16 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 music_basic_id = 2;</code>
-     * @return The musicBasicId.
-     */
-    int getMusicBasicId();
-
-    /**
      * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
+
+    /**
+     * <code>uint32 music_basic_id = 2;</code>
+     * @return The musicBasicId.
+     */
+    int getMusicBasicId();
 
     /**
      * <code>uint64 ugc_guid = 3;</code>
@@ -90,17 +90,6 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.MusicGameStartRspOuterClass.MusicGameStartRsp.class, emu.grasscutter.net.proto.MusicGameStartRspOuterClass.MusicGameStartRsp.Builder.class);
     }
 
-    public static final int MUSIC_BASIC_ID_FIELD_NUMBER = 2;
-    private int musicBasicId_ = 0;
-    /**
-     * <code>uint32 music_basic_id = 2;</code>
-     * @return The musicBasicId.
-     */
-    @java.lang.Override
-    public int getMusicBasicId() {
-      return musicBasicId_;
-    }
-
     public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_ = 0;
     /**
@@ -110,6 +99,17 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
+    }
+
+    public static final int MUSIC_BASIC_ID_FIELD_NUMBER = 2;
+    private int musicBasicId_ = 0;
+    /**
+     * <code>uint32 music_basic_id = 2;</code>
+     * @return The musicBasicId.
+     */
+    @java.lang.Override
+    public int getMusicBasicId() {
+      return musicBasicId_;
     }
 
     public static final int UGC_GUID_FIELD_NUMBER = 3;
@@ -186,10 +186,10 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.MusicGameStartRspOuterClass.MusicGameStartRsp other = (emu.grasscutter.net.proto.MusicGameStartRspOuterClass.MusicGameStartRsp) obj;
 
-      if (getMusicBasicId()
-          != other.getMusicBasicId()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getMusicBasicId()
+          != other.getMusicBasicId()) return false;
       if (getUgcGuid()
           != other.getUgcGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +203,10 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MUSIC_BASIC_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMusicBasicId();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + MUSIC_BASIC_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMusicBasicId();
       hash = (37 * hash) + UGC_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getUgcGuid());
@@ -341,8 +341,8 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        musicBasicId_ = 0;
         retcode_ = 0;
+        musicBasicId_ = 0;
         ugcGuid_ = 0L;
         return this;
       }
@@ -378,10 +378,10 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.MusicGameStartRspOuterClass.MusicGameStartRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.musicBasicId_ = musicBasicId_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
+          result.musicBasicId_ = musicBasicId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.ugcGuid_ = ugcGuid_;
@@ -400,11 +400,11 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MusicGameStartRspOuterClass.MusicGameStartRsp other) {
         if (other == emu.grasscutter.net.proto.MusicGameStartRspOuterClass.MusicGameStartRsp.getDefaultInstance()) return this;
-        if (other.getMusicBasicId() != 0) {
-          setMusicBasicId(other.getMusicBasicId());
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (other.getMusicBasicId() != 0) {
+          setMusicBasicId(other.getMusicBasicId());
         }
         if (other.getUgcGuid() != 0L) {
           setUgcGuid(other.getUgcGuid());
@@ -435,12 +435,12 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
                 break;
               case 8: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 musicBasicId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -465,38 +465,6 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int musicBasicId_ ;
-      /**
-       * <code>uint32 music_basic_id = 2;</code>
-       * @return The musicBasicId.
-       */
-      @java.lang.Override
-      public int getMusicBasicId() {
-        return musicBasicId_;
-      }
-      /**
-       * <code>uint32 music_basic_id = 2;</code>
-       * @param value The musicBasicId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMusicBasicId(int value) {
-
-        musicBasicId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 music_basic_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMusicBasicId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        musicBasicId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int retcode_ ;
       /**
        * <code>int32 retcode = 1;</code>
@@ -514,7 +482,7 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
       public Builder setRetcode(int value) {
 
         retcode_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,8 +491,40 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int musicBasicId_ ;
+      /**
+       * <code>uint32 music_basic_id = 2;</code>
+       * @return The musicBasicId.
+       */
+      @java.lang.Override
+      public int getMusicBasicId() {
+        return musicBasicId_;
+      }
+      /**
+       * <code>uint32 music_basic_id = 2;</code>
+       * @param value The musicBasicId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMusicBasicId(int value) {
+
+        musicBasicId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 music_basic_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMusicBasicId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        musicBasicId_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027MusicGameStartRsp.proto\"N\n\021MusicGameSt" +
-      "artRsp\022\026\n\016music_basic_id\030\002 \001(\r\022\017\n\007retcod" +
-      "e\030\001 \001(\005\022\020\n\010ugc_guid\030\003 \001(\004B\033\n\031emu.grasscu" +
+      "artRsp\022\017\n\007retcode\030\001 \001(\005\022\026\n\016music_basic_i" +
+      "d\030\002 \001(\r\022\020\n\010ugc_guid\030\003 \001(\004B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class MusicGameStartRspOuterClass extends com.google.protobuf.Gener
     internal_static_MusicGameStartRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MusicGameStartRsp_descriptor,
-        new java.lang.String[] { "MusicBasicId", "Retcode", "UgcGuid", });
+        new java.lang.String[] { "Retcode", "MusicBasicId", "UgcGuid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Type.proto";
+import "Vector.proto";
+
+// CmdId: 26126
+message EntityJumpNotify {
+  Vector rot = 3;
+  Vector pos = 8;
+  uint32 entity_id = 10;
+  Type jump_type = 11;
+}

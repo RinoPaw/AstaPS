@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 9300
+message _PullStrangerChatReq {
+  uint32 pull_num = 6;
+  uint32 target_uid = 14;
+}

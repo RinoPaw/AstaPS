@@ -31,16 +31,16 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 watcher_id = 6;</code>
-     * @return The watcherId.
-     */
-    int getWatcherId();
-
-    /**
-     * <code>uint32 add_progress = 14;</code>
+     * <code>uint32 add_progress = 6;</code>
      * @return The addProgress.
      */
     int getAddProgress();
+
+    /**
+     * <code>uint32 watcher_id = 9;</code>
+     * @return The watcherId.
+     */
+    int getWatcherId();
 
     /**
      * <code>uint32 stage = 12;</code>
@@ -49,6 +49,10 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
     int getStage();
   }
   /**
+   * <pre>
+   * CmdId: 24559
+   * </pre>
+   *
    * Protobuf type {@code WatcherEventStageNotify}
    */
   public static final class WatcherEventStageNotify extends
@@ -90,26 +94,26 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.WatcherEventStageNotifyOuterClass.WatcherEventStageNotify.class, emu.grasscutter.net.proto.WatcherEventStageNotifyOuterClass.WatcherEventStageNotify.Builder.class);
     }
 
-    public static final int WATCHER_ID_FIELD_NUMBER = 6;
-    private int watcherId_ = 0;
-    /**
-     * <code>uint32 watcher_id = 6;</code>
-     * @return The watcherId.
-     */
-    @java.lang.Override
-    public int getWatcherId() {
-      return watcherId_;
-    }
-
-    public static final int ADD_PROGRESS_FIELD_NUMBER = 14;
+    public static final int ADD_PROGRESS_FIELD_NUMBER = 6;
     private int addProgress_ = 0;
     /**
-     * <code>uint32 add_progress = 14;</code>
+     * <code>uint32 add_progress = 6;</code>
      * @return The addProgress.
      */
     @java.lang.Override
     public int getAddProgress() {
       return addProgress_;
+    }
+
+    public static final int WATCHER_ID_FIELD_NUMBER = 9;
+    private int watcherId_ = 0;
+    /**
+     * <code>uint32 watcher_id = 9;</code>
+     * @return The watcherId.
+     */
+    @java.lang.Override
+    public int getWatcherId() {
+      return watcherId_;
     }
 
     public static final int STAGE_FIELD_NUMBER = 12;
@@ -137,30 +141,30 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (addProgress_ != 0) {
+        output.writeUInt32(6, addProgress_);
+      }
       if (watcherId_ != 0) {
-        output.writeUInt32(6, watcherId_);
+        output.writeUInt32(9, watcherId_);
       }
       if (stage_ != 0) {
         output.writeUInt32(12, stage_);
-      }
-      if (addProgress_ != 0) {
-        output.writeUInt32(14, addProgress_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (addProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, addProgress_);
+      }
       if (watcherId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, watcherId_);
+          .computeUInt32Size(9, watcherId_);
       }
       if (stage_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, stage_);
-      }
-      if (addProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, addProgress_);
       }
       return size;
     }
@@ -186,10 +190,10 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.WatcherEventStageNotifyOuterClass.WatcherEventStageNotify other = (emu.grasscutter.net.proto.WatcherEventStageNotifyOuterClass.WatcherEventStageNotify) obj;
 
-      if (getWatcherId()
-          != other.getWatcherId()) return false;
       if (getAddProgress()
           != other.getAddProgress()) return false;
+      if (getWatcherId()
+          != other.getWatcherId()) return false;
       if (getStage()
           != other.getStage()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +207,10 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + WATCHER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getWatcherId();
       hash = (37 * hash) + ADD_PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getAddProgress();
+      hash = (37 * hash) + WATCHER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getWatcherId();
       hash = (37 * hash) + STAGE_FIELD_NUMBER;
       hash = (53 * hash) + getStage();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -307,6 +311,10 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24559
+     * </pre>
+     *
      * Protobuf type {@code WatcherEventStageNotify}
      */
     public static final class Builder extends
@@ -340,8 +348,8 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        watcherId_ = 0;
         addProgress_ = 0;
+        watcherId_ = 0;
         stage_ = 0;
         return this;
       }
@@ -377,10 +385,10 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.WatcherEventStageNotifyOuterClass.WatcherEventStageNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.watcherId_ = watcherId_;
+          result.addProgress_ = addProgress_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.addProgress_ = addProgress_;
+          result.watcherId_ = watcherId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.stage_ = stage_;
@@ -399,11 +407,11 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WatcherEventStageNotifyOuterClass.WatcherEventStageNotify other) {
         if (other == emu.grasscutter.net.proto.WatcherEventStageNotifyOuterClass.WatcherEventStageNotify.getDefaultInstance()) return this;
-        if (other.getWatcherId() != 0) {
-          setWatcherId(other.getWatcherId());
-        }
         if (other.getAddProgress() != 0) {
           setAddProgress(other.getAddProgress());
+        }
+        if (other.getWatcherId() != 0) {
+          setWatcherId(other.getWatcherId());
         }
         if (other.getStage() != 0) {
           setStage(other.getStage());
@@ -433,20 +441,20 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
                 done = true;
                 break;
               case 48: {
-                watcherId_ = input.readUInt32();
+                addProgress_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 48
+              case 72: {
+                watcherId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
               case 96: {
                 stage_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 96
-              case 112: {
-                addProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,41 +472,9 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private int watcherId_ ;
-      /**
-       * <code>uint32 watcher_id = 6;</code>
-       * @return The watcherId.
-       */
-      @java.lang.Override
-      public int getWatcherId() {
-        return watcherId_;
-      }
-      /**
-       * <code>uint32 watcher_id = 6;</code>
-       * @param value The watcherId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setWatcherId(int value) {
-
-        watcherId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 watcher_id = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWatcherId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        watcherId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int addProgress_ ;
       /**
-       * <code>uint32 add_progress = 14;</code>
+       * <code>uint32 add_progress = 6;</code>
        * @return The addProgress.
        */
       @java.lang.Override
@@ -506,24 +482,56 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
         return addProgress_;
       }
       /**
-       * <code>uint32 add_progress = 14;</code>
+       * <code>uint32 add_progress = 6;</code>
        * @param value The addProgress to set.
        * @return This builder for chaining.
        */
       public Builder setAddProgress(int value) {
 
         addProgress_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 add_progress = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAddProgress() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        addProgress_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int watcherId_ ;
+      /**
+       * <code>uint32 watcher_id = 9;</code>
+       * @return The watcherId.
+       */
+      @java.lang.Override
+      public int getWatcherId() {
+        return watcherId_;
+      }
+      /**
+       * <code>uint32 watcher_id = 9;</code>
+       * @param value The watcherId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWatcherId(int value) {
+
+        watcherId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 add_progress = 14;</code>
+       * <code>uint32 watcher_id = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAddProgress() {
+      public Builder clearWatcherId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        addProgress_ = 0;
+        watcherId_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +634,8 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035WatcherEventStageNotify.proto\"R\n\027Watch" +
-      "erEventStageNotify\022\022\n\nwatcher_id\030\006 \001(\r\022\024" +
-      "\n\014add_progress\030\016 \001(\r\022\r\n\005stage\030\014 \001(\rB\033\n\031e" +
+      "erEventStageNotify\022\024\n\014add_progress\030\006 \001(\r" +
+      "\022\022\n\nwatcher_id\030\t \001(\r\022\r\n\005stage\030\014 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class WatcherEventStageNotifyOuterClass extends com.google.protobuf
     internal_static_WatcherEventStageNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WatcherEventStageNotify_descriptor,
-        new java.lang.String[] { "WatcherId", "AddProgress", "Stage", });
+        new java.lang.String[] { "AddProgress", "WatcherId", "Stage", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

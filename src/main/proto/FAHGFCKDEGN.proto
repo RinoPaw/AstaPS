@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message FAHGFCKDEGN {
+  bool is_open = 11;
+  uint32 max_score = 12;
+  uint32 level_id = 15;
+}

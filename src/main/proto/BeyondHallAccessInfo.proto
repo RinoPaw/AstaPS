@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondHallAuthMode.proto";
+
+message BeyondHallAccessInfo {
+  _BeyondHallAuthMode _auth_mode = 2;
+  repeated uint32 EKLGEEEBMLN = 11;
+  uint64 _hall_passcode = 13;
+}

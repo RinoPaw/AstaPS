@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22209
+message BeyondMcoinExchangeFreeMcoinRsp {
+  int32 retcode = 2;
+  uint32 free_mcoin = 15;
+}

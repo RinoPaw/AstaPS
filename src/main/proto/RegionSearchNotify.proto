@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RegionSearchInfo.proto";
+
+// CmdId: 7826
+message RegionSearchNotify {
+  uint32 uid = 3;
+  repeated RegionSearchInfo region_search_list = 15;
+}

@@ -4,11 +4,12 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "GachaInfo.proto";
 
+// CmdId: 5734
 message GetGachaInfoRsp {
-  repeated GachaInfo gacha_info_list = 2;
-  int32 retcode = 12;
-  uint32 gacha_random = 15;
-  uint32 daily_gacha_times = 9;
-  bool BKMCHIJHJJE = 14;
-  bool LHBELFNPPNK = 1;
+  bool CFBBFNGADFC = 5;
+  uint32 daily_gacha_times = 6;
+  bool EFKFJHLMKLG = 7;
+  repeated GachaInfo gacha_info_list = 8;
+  uint32 gacha_random = 12;
+  int32 retcode = 13;
 }

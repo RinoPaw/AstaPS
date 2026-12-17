@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InstructionValueType.proto";
+import "_GenericsServerParamDictionaryInfo.proto";
+import "_ServerParamDictionaryInfo.proto";
+import "_StructInfo.proto";
+import "_StructListInfo.proto";
+
+message InstructionSelectionValueTypeInfo {
+  InstructionValueType BCDOFKDLLKG = 1;
+  InstructionValueType HADJBCECHME = 2;
+  oneof detail {
+    _StructInfo struct_info = 100;
+    _StructListInfo struct_list_info = 101;
+    _ServerParamDictionaryInfo server_param_dictionary_info = 102;
+    _GenericsServerParamDictionaryInfo generics_server_param_dictionary_info = 103;
+  }
+}

@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GPLNBGGNAKL.proto";
+import "KOIDJLKDLKE.proto";
+
+message LGIGENBEAGG {
+  uint32 BDEIMGGEKNF = 4;
+  uint32 IAKJEOANIAE = 5;
+  uint32 HBHJCKKAEGJ = 7;
+  uint32 JKANBDFLMMK = 9;
+  repeated KOIDJLKDLKE MJBCKKDMAPG = 11;
+  repeated KOIDJLKDLKE OGPPOCAFCJN = 12;
+  uint32 GAPBJDNFIKO = 14;
+  GPLNBGGNAKL OJIDIAOBBLG = 15;
+}

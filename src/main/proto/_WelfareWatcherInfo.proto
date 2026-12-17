@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _WelfareWatcherInfo {
+  uint32 watcher_id = 4;
+  uint32 taken_reward_count = 12;
+}

@@ -31,18 +31,22 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_relic_starred = 12;</code>
+     * <code>bool _is_relic_starred = 6;</code>
      * @return The isRelicStarred.
      */
     boolean getIsRelicStarred();
 
     /**
-     * <code>uint64 target_reliquary_guid = 3;</code>
+     * <code>uint64 target_reliquary_guid = 9;</code>
      * @return The targetReliquaryGuid.
      */
     long getTargetReliquaryGuid();
   }
   /**
+   * <pre>
+   * CmdId: 4331
+   * </pre>
+   *
    * Protobuf type {@code _SetReliquaryStarStateReq}
    */
   public static final class _SetReliquaryStarStateReq extends
@@ -84,10 +88,10 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.SetReliquaryStarStateReq._SetReliquaryStarStateReq.class, emu.grasscutter.net.proto.SetReliquaryStarStateReq._SetReliquaryStarStateReq.Builder.class);
     }
 
-    public static final int _IS_RELIC_STARRED_FIELD_NUMBER = 12;
+    public static final int _IS_RELIC_STARRED_FIELD_NUMBER = 6;
     private boolean IsRelicStarred_ = false;
     /**
-     * <code>bool _is_relic_starred = 12;</code>
+     * <code>bool _is_relic_starred = 6;</code>
      * @return The isRelicStarred.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
       return IsRelicStarred_;
     }
 
-    public static final int TARGET_RELIQUARY_GUID_FIELD_NUMBER = 3;
+    public static final int TARGET_RELIQUARY_GUID_FIELD_NUMBER = 9;
     private long targetReliquaryGuid_ = 0L;
     /**
-     * <code>uint64 target_reliquary_guid = 3;</code>
+     * <code>uint64 target_reliquary_guid = 9;</code>
      * @return The targetReliquaryGuid.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (targetReliquaryGuid_ != 0L) {
-        output.writeUInt64(3, targetReliquaryGuid_);
-      }
       if (IsRelicStarred_ != false) {
-        output.writeBool(12, IsRelicStarred_);
+        output.writeBool(6, IsRelicStarred_);
+      }
+      if (targetReliquaryGuid_ != 0L) {
+        output.writeUInt64(9, targetReliquaryGuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (targetReliquaryGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(3, targetReliquaryGuid_);
-      }
       if (IsRelicStarred_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, IsRelicStarred_);
+          .computeBoolSize(6, IsRelicStarred_);
+      }
+      if (targetReliquaryGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(9, targetReliquaryGuid_);
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4331
+     * </pre>
+     *
      * Protobuf type {@code _SetReliquaryStarStateReq}
      */
     public static final class Builder extends
@@ -399,16 +407,16 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 24: {
-                targetReliquaryGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 96: {
+              case 48: {
                 IsRelicStarred_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 48
+              case 72: {
+                targetReliquaryGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -428,7 +436,7 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
 
       private boolean IsRelicStarred_ ;
       /**
-       * <code>bool _is_relic_starred = 12;</code>
+       * <code>bool _is_relic_starred = 6;</code>
        * @return The isRelicStarred.
        */
       @java.lang.Override
@@ -436,7 +444,7 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
         return IsRelicStarred_;
       }
       /**
-       * <code>bool _is_relic_starred = 12;</code>
+       * <code>bool _is_relic_starred = 6;</code>
        * @param value The isRelicStarred to set.
        * @return This builder for chaining.
        */
@@ -448,7 +456,7 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>bool _is_relic_starred = 12;</code>
+       * <code>bool _is_relic_starred = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsRelicStarred() {
@@ -460,7 +468,7 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
 
       private long targetReliquaryGuid_ ;
       /**
-       * <code>uint64 target_reliquary_guid = 3;</code>
+       * <code>uint64 target_reliquary_guid = 9;</code>
        * @return The targetReliquaryGuid.
        */
       @java.lang.Override
@@ -468,7 +476,7 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
         return targetReliquaryGuid_;
       }
       /**
-       * <code>uint64 target_reliquary_guid = 3;</code>
+       * <code>uint64 target_reliquary_guid = 9;</code>
        * @param value The targetReliquaryGuid to set.
        * @return This builder for chaining.
        */
@@ -480,7 +488,7 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint64 target_reliquary_guid = 3;</code>
+       * <code>uint64 target_reliquary_guid = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetReliquaryGuid() {
@@ -557,7 +565,7 @@ public final class SetReliquaryStarStateReq extends com.google.protobuf.Generate
     java.lang.String[] descriptorData = {
       "\n\037_SetReliquaryStarStateReq.proto\"U\n\031_Se" +
       "tReliquaryStarStateReq\022\031\n\021_is_relic_star" +
-      "red\030\014 \001(\010\022\035\n\025target_reliquary_guid\030\003 \001(\004" +
+      "red\030\006 \001(\010\022\035\n\025target_reliquary_guid\030\t \001(\004" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

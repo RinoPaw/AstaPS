@@ -31,38 +31,38 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
-     * @return A list containing the cBHPBBCOPPE.
+     * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
+     * @return A list containing the gJDHJDOKIKE.
      */
-    java.util.List<java.lang.Integer> getCBHPBBCOPPEList();
+    java.util.List<java.lang.Integer> getGJDHJDOKIKEList();
     /**
-     * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
-     * @return The count of cBHPBBCOPPE.
+     * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
+     * @return The count of gJDHJDOKIKE.
      */
-    int getCBHPBBCOPPECount();
+    int getGJDHJDOKIKECount();
     /**
-     * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
+     * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
      * @param index The index of the element to return.
-     * @return The cBHPBBCOPPE at the given index.
+     * @return The gJDHJDOKIKE at the given index.
      */
-    int getCBHPBBCOPPE(int index);
+    int getGJDHJDOKIKE(int index);
 
     /**
-     * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
-     * @return A list containing the fEIANMMFPJC.
+     * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
+     * @return A list containing the oDGOPJMGPOP.
      */
-    java.util.List<java.lang.Integer> getFEIANMMFPJCList();
+    java.util.List<java.lang.Integer> getODGOPJMGPOPList();
     /**
-     * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
-     * @return The count of fEIANMMFPJC.
+     * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
+     * @return The count of oDGOPJMGPOP.
      */
-    int getFEIANMMFPJCCount();
+    int getODGOPJMGPOPCount();
     /**
-     * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
+     * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
      * @param index The index of the element to return.
-     * @return The fEIANMMFPJC at the given index.
+     * @return The oDGOPJMGPOP at the given index.
      */
-    int getFEIANMMFPJC(int index);
+    int getODGOPJMGPOP(int index);
   }
   /**
    * Protobuf type {@code _DrawPlayInfo}
@@ -86,8 +86,8 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _DrawPlayInfo() {
-      cBHPBBCOPPE_ = emptyIntList();
-      fEIANMMFPJC_ = emptyIntList();
+      gJDHJDOKIKE_ = emptyIntList();
+      oDGOPJMGPOP_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -108,65 +108,65 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo.class, emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo.Builder.class);
     }
 
-    public static final int CBHPBBCOPPE_FIELD_NUMBER = 20000;
+    public static final int GJDHJDOKIKE_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cBHPBBCOPPE_ =
+    private com.google.protobuf.Internal.IntList gJDHJDOKIKE_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
-     * @return A list containing the cBHPBBCOPPE.
+     * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
+     * @return A list containing the gJDHJDOKIKE.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getCBHPBBCOPPEList() {
-      return cBHPBBCOPPE_;
+        getGJDHJDOKIKEList() {
+      return gJDHJDOKIKE_;
     }
     /**
-     * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
-     * @return The count of cBHPBBCOPPE.
+     * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
+     * @return The count of gJDHJDOKIKE.
      */
-    public int getCBHPBBCOPPECount() {
-      return cBHPBBCOPPE_.size();
+    public int getGJDHJDOKIKECount() {
+      return gJDHJDOKIKE_.size();
     }
     /**
-     * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
+     * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
      * @param index The index of the element to return.
-     * @return The cBHPBBCOPPE at the given index.
+     * @return The gJDHJDOKIKE at the given index.
      */
-    public int getCBHPBBCOPPE(int index) {
-      return cBHPBBCOPPE_.getInt(index);
+    public int getGJDHJDOKIKE(int index) {
+      return gJDHJDOKIKE_.getInt(index);
     }
-    private int cBHPBBCOPPEMemoizedSerializedSize = -1;
+    private int gJDHJDOKIKEMemoizedSerializedSize = -1;
 
-    public static final int FEIANMMFPJC_FIELD_NUMBER = 20001;
+    public static final int ODGOPJMGPOP_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fEIANMMFPJC_ =
+    private com.google.protobuf.Internal.IntList oDGOPJMGPOP_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
-     * @return A list containing the fEIANMMFPJC.
+     * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
+     * @return A list containing the oDGOPJMGPOP.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getFEIANMMFPJCList() {
-      return fEIANMMFPJC_;
+        getODGOPJMGPOPList() {
+      return oDGOPJMGPOP_;
     }
     /**
-     * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
-     * @return The count of fEIANMMFPJC.
+     * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
+     * @return The count of oDGOPJMGPOP.
      */
-    public int getFEIANMMFPJCCount() {
-      return fEIANMMFPJC_.size();
+    public int getODGOPJMGPOPCount() {
+      return oDGOPJMGPOP_.size();
     }
     /**
-     * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
+     * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
      * @param index The index of the element to return.
-     * @return The fEIANMMFPJC at the given index.
+     * @return The oDGOPJMGPOP at the given index.
      */
-    public int getFEIANMMFPJC(int index) {
-      return fEIANMMFPJC_.getInt(index);
+    public int getODGOPJMGPOP(int index) {
+      return oDGOPJMGPOP_.getInt(index);
     }
-    private int fEIANMMFPJCMemoizedSerializedSize = -1;
+    private int oDGOPJMGPOPMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -183,19 +183,19 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getCBHPBBCOPPEList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(cBHPBBCOPPEMemoizedSerializedSize);
+      if (getGJDHJDOKIKEList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(gJDHJDOKIKEMemoizedSerializedSize);
       }
-      for (int i = 0; i < cBHPBBCOPPE_.size(); i++) {
-        output.writeUInt32NoTag(cBHPBBCOPPE_.getInt(i));
+      for (int i = 0; i < gJDHJDOKIKE_.size(); i++) {
+        output.writeUInt32NoTag(gJDHJDOKIKE_.getInt(i));
       }
-      if (getFEIANMMFPJCList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(fEIANMMFPJCMemoizedSerializedSize);
+      if (getODGOPJMGPOPList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(oDGOPJMGPOPMemoizedSerializedSize);
       }
-      for (int i = 0; i < fEIANMMFPJC_.size(); i++) {
-        output.writeUInt32NoTag(fEIANMMFPJC_.getInt(i));
+      for (int i = 0; i < oDGOPJMGPOP_.size(); i++) {
+        output.writeUInt32NoTag(oDGOPJMGPOP_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -203,31 +203,31 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < cBHPBBCOPPE_.size(); i++) {
+        for (int i = 0; i < gJDHJDOKIKE_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(cBHPBBCOPPE_.getInt(i));
+            .computeUInt32SizeNoTag(gJDHJDOKIKE_.getInt(i));
         }
         size += dataSize;
-        if (!getCBHPBBCOPPEList().isEmpty()) {
-          size += 3;
+        if (!getGJDHJDOKIKEList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        cBHPBBCOPPEMemoizedSerializedSize = dataSize;
+        gJDHJDOKIKEMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < fEIANMMFPJC_.size(); i++) {
+        for (int i = 0; i < oDGOPJMGPOP_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(fEIANMMFPJC_.getInt(i));
+            .computeUInt32SizeNoTag(oDGOPJMGPOP_.getInt(i));
         }
         size += dataSize;
-        if (!getFEIANMMFPJCList().isEmpty()) {
-          size += 3;
+        if (!getODGOPJMGPOPList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        fEIANMMFPJCMemoizedSerializedSize = dataSize;
+        oDGOPJMGPOPMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -253,10 +253,10 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo other = (emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo) obj;
 
-      if (!getCBHPBBCOPPEList()
-          .equals(other.getCBHPBBCOPPEList())) return false;
-      if (!getFEIANMMFPJCList()
-          .equals(other.getFEIANMMFPJCList())) return false;
+      if (!getGJDHJDOKIKEList()
+          .equals(other.getGJDHJDOKIKEList())) return false;
+      if (!getODGOPJMGPOPList()
+          .equals(other.getODGOPJMGPOPList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -268,13 +268,13 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getCBHPBBCOPPECount() > 0) {
-        hash = (37 * hash) + CBHPBBCOPPE_FIELD_NUMBER;
-        hash = (53 * hash) + getCBHPBBCOPPEList().hashCode();
+      if (getGJDHJDOKIKECount() > 0) {
+        hash = (37 * hash) + GJDHJDOKIKE_FIELD_NUMBER;
+        hash = (53 * hash) + getGJDHJDOKIKEList().hashCode();
       }
-      if (getFEIANMMFPJCCount() > 0) {
-        hash = (37 * hash) + FEIANMMFPJC_FIELD_NUMBER;
-        hash = (53 * hash) + getFEIANMMFPJCList().hashCode();
+      if (getODGOPJMGPOPCount() > 0) {
+        hash = (37 * hash) + ODGOPJMGPOP_FIELD_NUMBER;
+        hash = (53 * hash) + getODGOPJMGPOPList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -407,8 +407,8 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cBHPBBCOPPE_ = emptyIntList();
-        fEIANMMFPJC_ = emptyIntList();
+        gJDHJDOKIKE_ = emptyIntList();
+        oDGOPJMGPOP_ = emptyIntList();
         return this;
       }
 
@@ -443,12 +443,12 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          cBHPBBCOPPE_.makeImmutable();
-          result.cBHPBBCOPPE_ = cBHPBBCOPPE_;
+          gJDHJDOKIKE_.makeImmutable();
+          result.gJDHJDOKIKE_ = gJDHJDOKIKE_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          fEIANMMFPJC_.makeImmutable();
-          result.fEIANMMFPJC_ = fEIANMMFPJC_;
+          oDGOPJMGPOP_.makeImmutable();
+          result.oDGOPJMGPOP_ = oDGOPJMGPOP_;
         }
       }
 
@@ -464,25 +464,25 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo other) {
         if (other == emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo.getDefaultInstance()) return this;
-        if (!other.cBHPBBCOPPE_.isEmpty()) {
-          if (cBHPBBCOPPE_.isEmpty()) {
-            cBHPBBCOPPE_ = other.cBHPBBCOPPE_;
-            cBHPBBCOPPE_.makeImmutable();
+        if (!other.gJDHJDOKIKE_.isEmpty()) {
+          if (gJDHJDOKIKE_.isEmpty()) {
+            gJDHJDOKIKE_ = other.gJDHJDOKIKE_;
+            gJDHJDOKIKE_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureCBHPBBCOPPEIsMutable();
-            cBHPBBCOPPE_.addAll(other.cBHPBBCOPPE_);
+            ensureGJDHJDOKIKEIsMutable();
+            gJDHJDOKIKE_.addAll(other.gJDHJDOKIKE_);
           }
           onChanged();
         }
-        if (!other.fEIANMMFPJC_.isEmpty()) {
-          if (fEIANMMFPJC_.isEmpty()) {
-            fEIANMMFPJC_ = other.fEIANMMFPJC_;
-            fEIANMMFPJC_.makeImmutable();
+        if (!other.oDGOPJMGPOP_.isEmpty()) {
+          if (oDGOPJMGPOP_.isEmpty()) {
+            oDGOPJMGPOP_ = other.oDGOPJMGPOP_;
+            oDGOPJMGPOP_.makeImmutable();
             bitField0_ |= 0x00000002;
           } else {
-            ensureFEIANMMFPJCIsMutable();
-            fEIANMMFPJC_.addAll(other.fEIANMMFPJC_);
+            ensureODGOPJMGPOPIsMutable();
+            oDGOPJMGPOP_.addAll(other.oDGOPJMGPOP_);
           }
           onChanged();
         }
@@ -510,38 +510,38 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160000: {
+              case 8: {
                 int v = input.readUInt32();
-                ensureCBHPBBCOPPEIsMutable();
-                cBHPBBCOPPE_.addInt(v);
+                ensureGJDHJDOKIKEIsMutable();
+                gJDHJDOKIKE_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureCBHPBBCOPPEIsMutable();
+                ensureGJDHJDOKIKEIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  cBHPBBCOPPE_.addInt(input.readUInt32());
+                  gJDHJDOKIKE_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
+              } // case 10
+              case 16: {
                 int v = input.readUInt32();
-                ensureFEIANMMFPJCIsMutable();
-                fEIANMMFPJC_.addInt(v);
+                ensureODGOPJMGPOPIsMutable();
+                oDGOPJMGPOP_.addInt(v);
                 break;
-              } // case 160008
-              case 160010: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureFEIANMMFPJCIsMutable();
+                ensureODGOPJMGPOPIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  fEIANMMFPJC_.addInt(input.readUInt32());
+                  oDGOPJMGPOP_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160010
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -559,169 +559,169 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList cBHPBBCOPPE_ = emptyIntList();
-      private void ensureCBHPBBCOPPEIsMutable() {
-        if (!cBHPBBCOPPE_.isModifiable()) {
-          cBHPBBCOPPE_ = makeMutableCopy(cBHPBBCOPPE_);
+      private com.google.protobuf.Internal.IntList gJDHJDOKIKE_ = emptyIntList();
+      private void ensureGJDHJDOKIKEIsMutable() {
+        if (!gJDHJDOKIKE_.isModifiable()) {
+          gJDHJDOKIKE_ = makeMutableCopy(gJDHJDOKIKE_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
-       * @return A list containing the cBHPBBCOPPE.
+       * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
+       * @return A list containing the gJDHJDOKIKE.
        */
       public java.util.List<java.lang.Integer>
-          getCBHPBBCOPPEList() {
-        cBHPBBCOPPE_.makeImmutable();
-        return cBHPBBCOPPE_;
+          getGJDHJDOKIKEList() {
+        gJDHJDOKIKE_.makeImmutable();
+        return gJDHJDOKIKE_;
       }
       /**
-       * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
-       * @return The count of cBHPBBCOPPE.
+       * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
+       * @return The count of gJDHJDOKIKE.
        */
-      public int getCBHPBBCOPPECount() {
-        return cBHPBBCOPPE_.size();
+      public int getGJDHJDOKIKECount() {
+        return gJDHJDOKIKE_.size();
       }
       /**
-       * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
+       * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
        * @param index The index of the element to return.
-       * @return The cBHPBBCOPPE at the given index.
+       * @return The gJDHJDOKIKE at the given index.
        */
-      public int getCBHPBBCOPPE(int index) {
-        return cBHPBBCOPPE_.getInt(index);
+      public int getGJDHJDOKIKE(int index) {
+        return gJDHJDOKIKE_.getInt(index);
       }
       /**
-       * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
+       * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
        * @param index The index to set the value at.
-       * @param value The cBHPBBCOPPE to set.
+       * @param value The gJDHJDOKIKE to set.
        * @return This builder for chaining.
        */
-      public Builder setCBHPBBCOPPE(
+      public Builder setGJDHJDOKIKE(
           int index, int value) {
 
-        ensureCBHPBBCOPPEIsMutable();
-        cBHPBBCOPPE_.setInt(index, value);
+        ensureGJDHJDOKIKEIsMutable();
+        gJDHJDOKIKE_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
-       * @param value The cBHPBBCOPPE to add.
+       * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
+       * @param value The gJDHJDOKIKE to add.
        * @return This builder for chaining.
        */
-      public Builder addCBHPBBCOPPE(int value) {
+      public Builder addGJDHJDOKIKE(int value) {
 
-        ensureCBHPBBCOPPEIsMutable();
-        cBHPBBCOPPE_.addInt(value);
+        ensureGJDHJDOKIKEIsMutable();
+        gJDHJDOKIKE_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
-       * @param values The cBHPBBCOPPE to add.
+       * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
+       * @param values The gJDHJDOKIKE to add.
        * @return This builder for chaining.
        */
-      public Builder addAllCBHPBBCOPPE(
+      public Builder addAllGJDHJDOKIKE(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureCBHPBBCOPPEIsMutable();
+        ensureGJDHJDOKIKEIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, cBHPBBCOPPE_);
+            values, gJDHJDOKIKE_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CBHPBBCOPPE = 20000;</code>
+       * <code>repeated uint32 GJDHJDOKIKE = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCBHPBBCOPPE() {
-        cBHPBBCOPPE_ = emptyIntList();
+      public Builder clearGJDHJDOKIKE() {
+        gJDHJDOKIKE_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList fEIANMMFPJC_ = emptyIntList();
-      private void ensureFEIANMMFPJCIsMutable() {
-        if (!fEIANMMFPJC_.isModifiable()) {
-          fEIANMMFPJC_ = makeMutableCopy(fEIANMMFPJC_);
+      private com.google.protobuf.Internal.IntList oDGOPJMGPOP_ = emptyIntList();
+      private void ensureODGOPJMGPOPIsMutable() {
+        if (!oDGOPJMGPOP_.isModifiable()) {
+          oDGOPJMGPOP_ = makeMutableCopy(oDGOPJMGPOP_);
         }
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
-       * @return A list containing the fEIANMMFPJC.
+       * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
+       * @return A list containing the oDGOPJMGPOP.
        */
       public java.util.List<java.lang.Integer>
-          getFEIANMMFPJCList() {
-        fEIANMMFPJC_.makeImmutable();
-        return fEIANMMFPJC_;
+          getODGOPJMGPOPList() {
+        oDGOPJMGPOP_.makeImmutable();
+        return oDGOPJMGPOP_;
       }
       /**
-       * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
-       * @return The count of fEIANMMFPJC.
+       * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
+       * @return The count of oDGOPJMGPOP.
        */
-      public int getFEIANMMFPJCCount() {
-        return fEIANMMFPJC_.size();
+      public int getODGOPJMGPOPCount() {
+        return oDGOPJMGPOP_.size();
       }
       /**
-       * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
+       * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
        * @param index The index of the element to return.
-       * @return The fEIANMMFPJC at the given index.
+       * @return The oDGOPJMGPOP at the given index.
        */
-      public int getFEIANMMFPJC(int index) {
-        return fEIANMMFPJC_.getInt(index);
+      public int getODGOPJMGPOP(int index) {
+        return oDGOPJMGPOP_.getInt(index);
       }
       /**
-       * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
+       * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
        * @param index The index to set the value at.
-       * @param value The fEIANMMFPJC to set.
+       * @param value The oDGOPJMGPOP to set.
        * @return This builder for chaining.
        */
-      public Builder setFEIANMMFPJC(
+      public Builder setODGOPJMGPOP(
           int index, int value) {
 
-        ensureFEIANMMFPJCIsMutable();
-        fEIANMMFPJC_.setInt(index, value);
+        ensureODGOPJMGPOPIsMutable();
+        oDGOPJMGPOP_.setInt(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
-       * @param value The fEIANMMFPJC to add.
+       * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
+       * @param value The oDGOPJMGPOP to add.
        * @return This builder for chaining.
        */
-      public Builder addFEIANMMFPJC(int value) {
+      public Builder addODGOPJMGPOP(int value) {
 
-        ensureFEIANMMFPJCIsMutable();
-        fEIANMMFPJC_.addInt(value);
+        ensureODGOPJMGPOPIsMutable();
+        oDGOPJMGPOP_.addInt(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
-       * @param values The fEIANMMFPJC to add.
+       * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
+       * @param values The oDGOPJMGPOP to add.
        * @return This builder for chaining.
        */
-      public Builder addAllFEIANMMFPJC(
+      public Builder addAllODGOPJMGPOP(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureFEIANMMFPJCIsMutable();
+        ensureODGOPJMGPOPIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, fEIANMMFPJC_);
+            values, oDGOPJMGPOP_);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 FEIANMMFPJC = 20001;</code>
+       * <code>repeated uint32 ODGOPJMGPOP = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFEIANMMFPJC() {
-        fEIANMMFPJC_ = emptyIntList();
+      public Builder clearODGOPJMGPOP() {
+        oDGOPJMGPOP_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -792,10 +792,9 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023_DrawPlayInfo.proto\"=\n\r_DrawPlayInfo\022\025" +
-      "\n\013CBHPBBCOPPE\030\240\234\001 \003(\r\022\025\n\013FEIANMMFPJC\030\241\234\001" +
-      " \003(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\n\023_DrawPlayInfo.proto\"9\n\r_DrawPlayInfo\022\023" +
+      "\n\013GJDHJDOKIKE\030\001 \003(\r\022\023\n\013ODGOPJMGPOP\030\002 \003(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -806,7 +805,7 @@ public final class DrawPlayInfo extends com.google.protobuf.GeneratedFile {
     internal_static__DrawPlayInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__DrawPlayInfo_descriptor,
-        new java.lang.String[] { "CBHPBBCOPPE", "FEIANMMFPJC", });
+        new java.lang.String[] { "GJDHJDOKIKE", "ODGOPJMGPOP", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

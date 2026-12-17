@@ -2,8 +2,11 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "_MapMarkRecord.proto";
-
 message _MapMarkLevelInfo {
-  repeated _MapMarkRecord _level_record_list = 10;
+  message RecordEntry {
+    float LNHLAPGIEAM = 8;
+    uint32 score = 11;
+    uint32 BGEDGBFGDPP = 15;
+  }
+  repeated _MapMarkLevelInfo.RecordEntry record_list = 11;
 }

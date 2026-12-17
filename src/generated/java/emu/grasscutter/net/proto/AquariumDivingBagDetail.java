@@ -31,25 +31,25 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem> 
         getItemListList();
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem getItemList(int index);
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItemOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItemOrBuilder getItemListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.AquariumDivingBagDetail._AquariumDivingBagDetail.class, emu.grasscutter.net.proto.AquariumDivingBagDetail._AquariumDivingBagDetail.Builder.class);
     }
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 4;
+    public static final int ITEM_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem> itemList_;
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItemOrBuilder> 
@@ -116,21 +116,21 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
       return itemList_;
     }
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+     * <code>repeated ._AquariumDivingItem item_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItemOrBuilder getItemListOrBuilder(
@@ -153,7 +153,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(4, itemList_.get(i));
+        output.writeMessage(7, itemList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 58: {
                 emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.parser(),
@@ -469,7 +469,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
           emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem, emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.Builder, emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItemOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem value) {
@@ -545,7 +545,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem value) {
         if (itemListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem value) {
@@ -588,7 +588,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem> values) {
@@ -631,7 +631,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItemOrBuilder getItemListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItemOrBuilder> 
            getItemListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.Builder addItemListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
             index, emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AquariumDivingItem item_list = 4;</code>
+       * <code>repeated ._AquariumDivingItem item_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AquariumDivingItem._AquariumDivingItem.Builder> 
            getItemListBuilderList() {
@@ -788,7 +788,7 @@ public final class AquariumDivingBagDetail extends com.google.protobuf.Generated
     java.lang.String[] descriptorData = {
       "\n\036_AquariumDivingBagDetail.proto\032\031_Aquar" +
       "iumDivingItem.proto\"C\n\030_AquariumDivingBa" +
-      "gDetail\022\'\n\titem_list\030\004 \003(\0132\024._AquariumDi" +
+      "gDetail\022\'\n\titem_list\030\007 \003(\0132\024._AquariumDi" +
       "vingItemB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };

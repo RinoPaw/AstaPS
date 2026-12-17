@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatCoinChangeReason.proto";
+
+// CmdId: 2018
+message RoleCombatCoinNotify {
+  uint32 coin_num = 1;
+  uint32 old_coin_num = 7;
+  RoleCombatCoinChangeReason reason = 14;
+}

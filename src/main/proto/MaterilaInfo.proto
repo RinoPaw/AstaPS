@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message MaterilaInfo {
-  uint32 count = 2;
-  uint64 guid = 12;
+  uint32 count = 1;
+  uint64 guid = 7;
 }

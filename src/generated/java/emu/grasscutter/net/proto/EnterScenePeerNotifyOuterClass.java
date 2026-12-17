@@ -31,30 +31,34 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 enter_scene_token = 11;</code>
+     * <code>uint32 peer_id = 2;</code>
+     * @return The peerId.
+     */
+    int getPeerId();
+
+    /**
+     * <code>uint32 enter_scene_token = 3;</code>
      * @return The enterSceneToken.
      */
     int getEnterSceneToken();
 
     /**
-     * <code>uint32 host_peer_id = 4;</code>
-     * @return The hostPeerId.
-     */
-    int getHostPeerId();
-
-    /**
-     * <code>uint32 dest_scene_id = 12;</code>
+     * <code>uint32 dest_scene_id = 8;</code>
      * @return The destSceneId.
      */
     int getDestSceneId();
 
     /**
-     * <code>uint32 peer_id = 10;</code>
-     * @return The peerId.
+     * <code>uint32 host_peer_id = 13;</code>
+     * @return The hostPeerId.
      */
-    int getPeerId();
+    int getHostPeerId();
   }
   /**
+   * <pre>
+   * CmdId: 9390
+   * </pre>
+   *
    * Protobuf type {@code EnterScenePeerNotify}
    */
   public static final class EnterScenePeerNotify extends
@@ -96,10 +100,21 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.EnterScenePeerNotifyOuterClass.EnterScenePeerNotify.class, emu.grasscutter.net.proto.EnterScenePeerNotifyOuterClass.EnterScenePeerNotify.Builder.class);
     }
 
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 11;
+    public static final int PEER_ID_FIELD_NUMBER = 2;
+    private int peerId_ = 0;
+    /**
+     * <code>uint32 peer_id = 2;</code>
+     * @return The peerId.
+     */
+    @java.lang.Override
+    public int getPeerId() {
+      return peerId_;
+    }
+
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 3;
     private int enterSceneToken_ = 0;
     /**
-     * <code>uint32 enter_scene_token = 11;</code>
+     * <code>uint32 enter_scene_token = 3;</code>
      * @return The enterSceneToken.
      */
     @java.lang.Override
@@ -107,21 +122,10 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
       return enterSceneToken_;
     }
 
-    public static final int HOST_PEER_ID_FIELD_NUMBER = 4;
-    private int hostPeerId_ = 0;
-    /**
-     * <code>uint32 host_peer_id = 4;</code>
-     * @return The hostPeerId.
-     */
-    @java.lang.Override
-    public int getHostPeerId() {
-      return hostPeerId_;
-    }
-
-    public static final int DEST_SCENE_ID_FIELD_NUMBER = 12;
+    public static final int DEST_SCENE_ID_FIELD_NUMBER = 8;
     private int destSceneId_ = 0;
     /**
-     * <code>uint32 dest_scene_id = 12;</code>
+     * <code>uint32 dest_scene_id = 8;</code>
      * @return The destSceneId.
      */
     @java.lang.Override
@@ -129,15 +133,15 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
       return destSceneId_;
     }
 
-    public static final int PEER_ID_FIELD_NUMBER = 10;
-    private int peerId_ = 0;
+    public static final int HOST_PEER_ID_FIELD_NUMBER = 13;
+    private int hostPeerId_ = 0;
     /**
-     * <code>uint32 peer_id = 10;</code>
-     * @return The peerId.
+     * <code>uint32 host_peer_id = 13;</code>
+     * @return The hostPeerId.
      */
     @java.lang.Override
-    public int getPeerId() {
-      return peerId_;
+    public int getHostPeerId() {
+      return hostPeerId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +158,37 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hostPeerId_ != 0) {
-        output.writeUInt32(4, hostPeerId_);
-      }
       if (peerId_ != 0) {
-        output.writeUInt32(10, peerId_);
+        output.writeUInt32(2, peerId_);
       }
       if (enterSceneToken_ != 0) {
-        output.writeUInt32(11, enterSceneToken_);
+        output.writeUInt32(3, enterSceneToken_);
       }
       if (destSceneId_ != 0) {
-        output.writeUInt32(12, destSceneId_);
+        output.writeUInt32(8, destSceneId_);
+      }
+      if (hostPeerId_ != 0) {
+        output.writeUInt32(13, hostPeerId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hostPeerId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, hostPeerId_);
-      }
       if (peerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, peerId_);
+          .computeUInt32Size(2, peerId_);
       }
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, enterSceneToken_);
+          .computeUInt32Size(3, enterSceneToken_);
       }
       if (destSceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, destSceneId_);
+          .computeUInt32Size(8, destSceneId_);
+      }
+      if (hostPeerId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, hostPeerId_);
       }
       return size;
     }
@@ -210,14 +214,14 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.EnterScenePeerNotifyOuterClass.EnterScenePeerNotify other = (emu.grasscutter.net.proto.EnterScenePeerNotifyOuterClass.EnterScenePeerNotify) obj;
 
-      if (getEnterSceneToken()
-          != other.getEnterSceneToken()) return false;
-      if (getHostPeerId()
-          != other.getHostPeerId()) return false;
-      if (getDestSceneId()
-          != other.getDestSceneId()) return false;
       if (getPeerId()
           != other.getPeerId()) return false;
+      if (getEnterSceneToken()
+          != other.getEnterSceneToken()) return false;
+      if (getDestSceneId()
+          != other.getDestSceneId()) return false;
+      if (getHostPeerId()
+          != other.getHostPeerId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,14 +233,14 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ENTER_SCENE_TOKEN_FIELD_NUMBER;
-      hash = (53 * hash) + getEnterSceneToken();
-      hash = (37 * hash) + HOST_PEER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getHostPeerId();
-      hash = (37 * hash) + DEST_SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDestSceneId();
       hash = (37 * hash) + PEER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPeerId();
+      hash = (37 * hash) + ENTER_SCENE_TOKEN_FIELD_NUMBER;
+      hash = (53 * hash) + getEnterSceneToken();
+      hash = (37 * hash) + DEST_SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDestSceneId();
+      hash = (37 * hash) + HOST_PEER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getHostPeerId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -335,6 +339,10 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9390
+     * </pre>
+     *
      * Protobuf type {@code EnterScenePeerNotify}
      */
     public static final class Builder extends
@@ -368,10 +376,10 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        enterSceneToken_ = 0;
-        hostPeerId_ = 0;
-        destSceneId_ = 0;
         peerId_ = 0;
+        enterSceneToken_ = 0;
+        destSceneId_ = 0;
+        hostPeerId_ = 0;
         return this;
       }
 
@@ -406,16 +414,16 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.EnterScenePeerNotifyOuterClass.EnterScenePeerNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.enterSceneToken_ = enterSceneToken_;
+          result.peerId_ = peerId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.hostPeerId_ = hostPeerId_;
+          result.enterSceneToken_ = enterSceneToken_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.destSceneId_ = destSceneId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.peerId_ = peerId_;
+          result.hostPeerId_ = hostPeerId_;
         }
       }
 
@@ -431,17 +439,17 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EnterScenePeerNotifyOuterClass.EnterScenePeerNotify other) {
         if (other == emu.grasscutter.net.proto.EnterScenePeerNotifyOuterClass.EnterScenePeerNotify.getDefaultInstance()) return this;
+        if (other.getPeerId() != 0) {
+          setPeerId(other.getPeerId());
+        }
         if (other.getEnterSceneToken() != 0) {
           setEnterSceneToken(other.getEnterSceneToken());
-        }
-        if (other.getHostPeerId() != 0) {
-          setHostPeerId(other.getHostPeerId());
         }
         if (other.getDestSceneId() != 0) {
           setDestSceneId(other.getDestSceneId());
         }
-        if (other.getPeerId() != 0) {
-          setPeerId(other.getPeerId());
+        if (other.getHostPeerId() != 0) {
+          setHostPeerId(other.getHostPeerId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -467,26 +475,26 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 32: {
-                hostPeerId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 32
-              case 80: {
+              case 16: {
                 peerId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 88: {
-                enterSceneToken_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
-              case 96: {
+              } // case 16
+              case 24: {
+                enterSceneToken_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
+              case 64: {
                 destSceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 96
+              } // case 64
+              case 104: {
+                hostPeerId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -504,9 +512,41 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private int peerId_ ;
+      /**
+       * <code>uint32 peer_id = 2;</code>
+       * @return The peerId.
+       */
+      @java.lang.Override
+      public int getPeerId() {
+        return peerId_;
+      }
+      /**
+       * <code>uint32 peer_id = 2;</code>
+       * @param value The peerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPeerId(int value) {
+
+        peerId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 peer_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPeerId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        peerId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int enterSceneToken_ ;
       /**
-       * <code>uint32 enter_scene_token = 11;</code>
+       * <code>uint32 enter_scene_token = 3;</code>
        * @return The enterSceneToken.
        */
       @java.lang.Override
@@ -514,63 +554,31 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
         return enterSceneToken_;
       }
       /**
-       * <code>uint32 enter_scene_token = 11;</code>
+       * <code>uint32 enter_scene_token = 3;</code>
        * @param value The enterSceneToken to set.
        * @return This builder for chaining.
        */
       public Builder setEnterSceneToken(int value) {
 
         enterSceneToken_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 enter_scene_token = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEnterSceneToken() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        enterSceneToken_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int hostPeerId_ ;
-      /**
-       * <code>uint32 host_peer_id = 4;</code>
-       * @return The hostPeerId.
-       */
-      @java.lang.Override
-      public int getHostPeerId() {
-        return hostPeerId_;
-      }
-      /**
-       * <code>uint32 host_peer_id = 4;</code>
-       * @param value The hostPeerId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHostPeerId(int value) {
-
-        hostPeerId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 host_peer_id = 4;</code>
+       * <code>uint32 enter_scene_token = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHostPeerId() {
+      public Builder clearEnterSceneToken() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        hostPeerId_ = 0;
+        enterSceneToken_ = 0;
         onChanged();
         return this;
       }
 
       private int destSceneId_ ;
       /**
-       * <code>uint32 dest_scene_id = 12;</code>
+       * <code>uint32 dest_scene_id = 8;</code>
        * @return The destSceneId.
        */
       @java.lang.Override
@@ -578,7 +586,7 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
         return destSceneId_;
       }
       /**
-       * <code>uint32 dest_scene_id = 12;</code>
+       * <code>uint32 dest_scene_id = 8;</code>
        * @param value The destSceneId to set.
        * @return This builder for chaining.
        */
@@ -590,7 +598,7 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 dest_scene_id = 12;</code>
+       * <code>uint32 dest_scene_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDestSceneId() {
@@ -600,34 +608,34 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private int peerId_ ;
+      private int hostPeerId_ ;
       /**
-       * <code>uint32 peer_id = 10;</code>
-       * @return The peerId.
+       * <code>uint32 host_peer_id = 13;</code>
+       * @return The hostPeerId.
        */
       @java.lang.Override
-      public int getPeerId() {
-        return peerId_;
+      public int getHostPeerId() {
+        return hostPeerId_;
       }
       /**
-       * <code>uint32 peer_id = 10;</code>
-       * @param value The peerId to set.
+       * <code>uint32 host_peer_id = 13;</code>
+       * @param value The hostPeerId to set.
        * @return This builder for chaining.
        */
-      public Builder setPeerId(int value) {
+      public Builder setHostPeerId(int value) {
 
-        peerId_ = value;
+        hostPeerId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 peer_id = 10;</code>
+       * <code>uint32 host_peer_id = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPeerId() {
+      public Builder clearHostPeerId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        peerId_ = 0;
+        hostPeerId_ = 0;
         onChanged();
         return this;
       }
@@ -698,9 +706,9 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032EnterScenePeerNotify.proto\"o\n\024EnterSce" +
-      "nePeerNotify\022\031\n\021enter_scene_token\030\013 \001(\r\022" +
-      "\024\n\014host_peer_id\030\004 \001(\r\022\025\n\rdest_scene_id\030\014" +
-      " \001(\r\022\017\n\007peer_id\030\n \001(\rB\033\n\031emu.grasscutter" +
+      "nePeerNotify\022\017\n\007peer_id\030\002 \001(\r\022\031\n\021enter_s" +
+      "cene_token\030\003 \001(\r\022\025\n\rdest_scene_id\030\010 \001(\r\022" +
+      "\024\n\014host_peer_id\030\r \001(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -712,7 +720,7 @@ public final class EnterScenePeerNotifyOuterClass extends com.google.protobuf.Ge
     internal_static_EnterScenePeerNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EnterScenePeerNotify_descriptor,
-        new java.lang.String[] { "EnterSceneToken", "HostPeerId", "DestSceneId", "PeerId", });
+        new java.lang.String[] { "PeerId", "EnterSceneToken", "DestSceneId", "HostPeerId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

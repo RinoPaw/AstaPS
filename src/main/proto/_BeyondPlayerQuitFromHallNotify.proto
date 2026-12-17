@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 7623
+message _BeyondPlayerQuitFromHallNotify {
+  enum QuitReason {
+    QuitReason_INVALID = 0;
+    QuitReason_KICK_BY_HOST = 1;
+    QuitReason_BACK_TO_MY_WORLD = 2;
+    QuitReason_HALL_BLOCKED = 3;
+    QuitReason_HALL_DESTROY = 4;
+    QuitReason_BY_MUIP = 5;
+    QuitReason_BLACKLIST = 6;
+    QuitReason_BY_GM = 7;
+    QuitReason_BY_FEATURE_SWITCH = 8;
+  }
+  _BeyondPlayerQuitFromHallNotify.QuitReason reason = 11;
+}

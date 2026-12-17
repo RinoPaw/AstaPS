@@ -2,9 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 3091
 message TowerEnterLevelRsp {
-  repeated uint32 tower_buff_id_list = 4;
-  int32 retcode = 3;
-  uint32 floor_id = 6;
-  uint32 level_index = 10;
+  uint32 level_index = 7;
+  uint32 floor_id = 9;
+  repeated uint32 tower_buff_id_list = 11;
+  int32 retcode = 12;
 }

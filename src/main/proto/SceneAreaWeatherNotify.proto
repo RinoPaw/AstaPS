@@ -2,10 +2,11 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 22995
 message SceneAreaWeatherNotify {
-  map<uint32, string> weather_value_map = 5;
-  uint32 climate_type = 9;
-  float trans_duration = 6;
-  uint32 weather_area_id = 3;
-  uint32 weather_gadget_id = 10;
+  uint32 climate_type = 1;
+  float trans_duration = 4;
+  map<uint32, string> weather_value_map = 6;
+  uint32 weather_area_id = 9;
+  uint32 weather_gadget_id = 14;
 }

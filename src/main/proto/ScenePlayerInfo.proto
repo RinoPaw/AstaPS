@@ -5,10 +5,10 @@ option java_package = "emu.grasscutter.net.proto";
 import "OnlinePlayerInfo.proto";
 
 message ScenePlayerInfo {
-  string name = 3;
-  OnlinePlayerInfo online_player_info = 4;
-  uint32 scene_id = 13;
-  bool is_connected = 7;
-  uint32 peer_id = 6;
-  uint32 uid = 9;
+  OnlinePlayerInfo online_player_info = 2;
+  bool is_connected = 5;
+  string name = 9;
+  uint32 scene_id = 11;
+  uint32 uid = 12;
+  uint32 peer_id = 14;
 }

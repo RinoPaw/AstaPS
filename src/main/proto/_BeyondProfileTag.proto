@@ -2,12 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+import "BeyondPlayerTag.proto";
+
 message _BeyondProfileTag {
-  enum IMPHJCFALOA {
-    IMPHJCFALOA_BEYOND_PLAYER_TAG_NORMAL = 0;
-    IMPHJCFALOA_BEYOND_PLAYER_TAG_LEVEL = 1;
-  }
-  uint32 HMOMLKPHKBC = 2;
-  _BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;
+  BeyondPlayerTag tag_type = 1;
+  uint32 tag_id = 2;
   uint64 _level_guid = 3;
 }

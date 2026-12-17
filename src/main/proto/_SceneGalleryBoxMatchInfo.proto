@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "JBKFDFBKBMJ.proto";
+
+message _SceneGalleryBoxMatchInfo {
+  repeated JBKFDFBKBMJ PHFDLPDEOIA = 2;
+  repeated JBKFDFBKBMJ NNLKNJIPLPE = 8;
+}

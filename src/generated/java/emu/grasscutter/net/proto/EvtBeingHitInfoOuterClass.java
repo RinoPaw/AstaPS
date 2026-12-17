@@ -31,31 +31,31 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AttackResult attack_result = 12;</code>
-     * @return Whether the attackResult field is set.
+     * <code>uint32 peer_id = 2;</code>
+     * @return The peerId.
      */
-    boolean hasAttackResult();
-    /**
-     * <code>.AttackResult attack_result = 12;</code>
-     * @return The attackResult.
-     */
-    emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult getAttackResult();
-    /**
-     * <code>.AttackResult attack_result = 12;</code>
-     */
-    emu.grasscutter.net.proto.AttackResultOuterClass.AttackResultOrBuilder getAttackResultOrBuilder();
+    int getPeerId();
 
     /**
-     * <code>uint32 frame_num = 9;</code>
+     * <code>uint32 frame_num = 4;</code>
      * @return The frameNum.
      */
     int getFrameNum();
 
     /**
-     * <code>uint32 peer_id = 1;</code>
-     * @return The peerId.
+     * <code>.AttackResult attack_result = 10;</code>
+     * @return Whether the attackResult field is set.
      */
-    int getPeerId();
+    boolean hasAttackResult();
+    /**
+     * <code>.AttackResult attack_result = 10;</code>
+     * @return The attackResult.
+     */
+    emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult getAttackResult();
+    /**
+     * <code>.AttackResult attack_result = 10;</code>
+     */
+    emu.grasscutter.net.proto.AttackResultOuterClass.AttackResultOrBuilder getAttackResultOrBuilder();
   }
   /**
    * Protobuf type {@code EvtBeingHitInfo}
@@ -100,36 +100,21 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
     }
 
     private int bitField0_;
-    public static final int ATTACK_RESULT_FIELD_NUMBER = 12;
-    private emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult attackResult_;
+    public static final int PEER_ID_FIELD_NUMBER = 2;
+    private int peerId_ = 0;
     /**
-     * <code>.AttackResult attack_result = 12;</code>
-     * @return Whether the attackResult field is set.
+     * <code>uint32 peer_id = 2;</code>
+     * @return The peerId.
      */
     @java.lang.Override
-    public boolean hasAttackResult() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.AttackResult attack_result = 12;</code>
-     * @return The attackResult.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult getAttackResult() {
-      return attackResult_ == null ? emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult.getDefaultInstance() : attackResult_;
-    }
-    /**
-     * <code>.AttackResult attack_result = 12;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AttackResultOuterClass.AttackResultOrBuilder getAttackResultOrBuilder() {
-      return attackResult_ == null ? emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult.getDefaultInstance() : attackResult_;
+    public int getPeerId() {
+      return peerId_;
     }
 
-    public static final int FRAME_NUM_FIELD_NUMBER = 9;
+    public static final int FRAME_NUM_FIELD_NUMBER = 4;
     private int frameNum_ = 0;
     /**
-     * <code>uint32 frame_num = 9;</code>
+     * <code>uint32 frame_num = 4;</code>
      * @return The frameNum.
      */
     @java.lang.Override
@@ -137,15 +122,30 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
       return frameNum_;
     }
 
-    public static final int PEER_ID_FIELD_NUMBER = 1;
-    private int peerId_ = 0;
+    public static final int ATTACK_RESULT_FIELD_NUMBER = 10;
+    private emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult attackResult_;
     /**
-     * <code>uint32 peer_id = 1;</code>
-     * @return The peerId.
+     * <code>.AttackResult attack_result = 10;</code>
+     * @return Whether the attackResult field is set.
      */
     @java.lang.Override
-    public int getPeerId() {
-      return peerId_;
+    public boolean hasAttackResult() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.AttackResult attack_result = 10;</code>
+     * @return The attackResult.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult getAttackResult() {
+      return attackResult_ == null ? emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult.getDefaultInstance() : attackResult_;
+    }
+    /**
+     * <code>.AttackResult attack_result = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AttackResultOuterClass.AttackResultOrBuilder getAttackResultOrBuilder() {
+      return attackResult_ == null ? emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult.getDefaultInstance() : attackResult_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -163,13 +163,13 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (peerId_ != 0) {
-        output.writeUInt32(1, peerId_);
+        output.writeUInt32(2, peerId_);
       }
       if (frameNum_ != 0) {
-        output.writeUInt32(9, frameNum_);
+        output.writeUInt32(4, frameNum_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getAttackResult());
+        output.writeMessage(10, getAttackResult());
       }
       getUnknownFields().writeTo(output);
     }
@@ -177,15 +177,15 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
       int size = 0;
       if (peerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, peerId_);
+          .computeUInt32Size(2, peerId_);
       }
       if (frameNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, frameNum_);
+          .computeUInt32Size(4, frameNum_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getAttackResult());
+          .computeMessageSize(10, getAttackResult());
       }
       return size;
     }
@@ -211,15 +211,15 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo other = (emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo) obj;
 
+      if (getPeerId()
+          != other.getPeerId()) return false;
+      if (getFrameNum()
+          != other.getFrameNum()) return false;
       if (hasAttackResult() != other.hasAttackResult()) return false;
       if (hasAttackResult()) {
         if (!getAttackResult()
             .equals(other.getAttackResult())) return false;
       }
-      if (getFrameNum()
-          != other.getFrameNum()) return false;
-      if (getPeerId()
-          != other.getPeerId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,14 +231,14 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PEER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPeerId();
+      hash = (37 * hash) + FRAME_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getFrameNum();
       if (hasAttackResult()) {
         hash = (37 * hash) + ATTACK_RESULT_FIELD_NUMBER;
         hash = (53 * hash) + getAttackResult().hashCode();
       }
-      hash = (37 * hash) + FRAME_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getFrameNum();
-      hash = (37 * hash) + PEER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPeerId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -376,13 +376,13 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        peerId_ = 0;
+        frameNum_ = 0;
         attackResult_ = null;
         if (attackResultBuilder_ != null) {
           attackResultBuilder_.dispose();
           attackResultBuilder_ = null;
         }
-        frameNum_ = 0;
-        peerId_ = 0;
         return this;
       }
 
@@ -416,18 +416,18 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
 
       private void buildPartial0(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.attackResult_ = attackResultBuilder_ == null
-              ? attackResult_
-              : attackResultBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.peerId_ = peerId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.frameNum_ = frameNum_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.peerId_ = peerId_;
+          result.attackResult_ = attackResultBuilder_ == null
+              ? attackResult_
+              : attackResultBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -444,14 +444,14 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo other) {
         if (other == emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.getDefaultInstance()) return this;
-        if (other.hasAttackResult()) {
-          mergeAttackResult(other.getAttackResult());
+        if (other.getPeerId() != 0) {
+          setPeerId(other.getPeerId());
         }
         if (other.getFrameNum() != 0) {
           setFrameNum(other.getFrameNum());
         }
-        if (other.getPeerId() != 0) {
-          setPeerId(other.getPeerId());
+        if (other.hasAttackResult()) {
+          mergeAttackResult(other.getAttackResult());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -477,23 +477,23 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 16: {
                 peerId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 72: {
+              } // case 16
+              case 32: {
                 frameNum_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 98: {
+              } // case 32
+              case 82: {
                 input.readMessage(
                     internalGetAttackResultFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 98
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -511,18 +511,82 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
+      private int peerId_ ;
+      /**
+       * <code>uint32 peer_id = 2;</code>
+       * @return The peerId.
+       */
+      @java.lang.Override
+      public int getPeerId() {
+        return peerId_;
+      }
+      /**
+       * <code>uint32 peer_id = 2;</code>
+       * @param value The peerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPeerId(int value) {
+
+        peerId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 peer_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPeerId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        peerId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int frameNum_ ;
+      /**
+       * <code>uint32 frame_num = 4;</code>
+       * @return The frameNum.
+       */
+      @java.lang.Override
+      public int getFrameNum() {
+        return frameNum_;
+      }
+      /**
+       * <code>uint32 frame_num = 4;</code>
+       * @param value The frameNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFrameNum(int value) {
+
+        frameNum_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 frame_num = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFrameNum() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        frameNum_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult attackResult_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult, emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult.Builder, emu.grasscutter.net.proto.AttackResultOuterClass.AttackResultOrBuilder> attackResultBuilder_;
       /**
-       * <code>.AttackResult attack_result = 12;</code>
+       * <code>.AttackResult attack_result = 10;</code>
        * @return Whether the attackResult field is set.
        */
       public boolean hasAttackResult() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.AttackResult attack_result = 12;</code>
+       * <code>.AttackResult attack_result = 10;</code>
        * @return The attackResult.
        */
       public emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult getAttackResult() {
@@ -533,7 +597,7 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AttackResult attack_result = 12;</code>
+       * <code>.AttackResult attack_result = 10;</code>
        */
       public Builder setAttackResult(emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult value) {
         if (attackResultBuilder_ == null) {
@@ -542,12 +606,12 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
         } else {
           attackResultBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.AttackResult attack_result = 12;</code>
+       * <code>.AttackResult attack_result = 10;</code>
        */
       public Builder setAttackResult(
           emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult.Builder builderForValue) {
@@ -556,16 +620,16 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
         } else {
           attackResultBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.AttackResult attack_result = 12;</code>
+       * <code>.AttackResult attack_result = 10;</code>
        */
       public Builder mergeAttackResult(emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult value) {
         if (attackResultBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             attackResult_ != null &&
             attackResult_ != emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult.getDefaultInstance()) {
             getAttackResultBuilder().mergeFrom(value);
@@ -576,16 +640,16 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
           attackResultBuilder_.mergeFrom(value);
         }
         if (attackResult_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AttackResult attack_result = 12;</code>
+       * <code>.AttackResult attack_result = 10;</code>
        */
       public Builder clearAttackResult() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         attackResult_ = null;
         if (attackResultBuilder_ != null) {
           attackResultBuilder_.dispose();
@@ -595,15 +659,15 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AttackResult attack_result = 12;</code>
+       * <code>.AttackResult attack_result = 10;</code>
        */
       public emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult.Builder getAttackResultBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetAttackResultFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AttackResult attack_result = 12;</code>
+       * <code>.AttackResult attack_result = 10;</code>
        */
       public emu.grasscutter.net.proto.AttackResultOuterClass.AttackResultOrBuilder getAttackResultOrBuilder() {
         if (attackResultBuilder_ != null) {
@@ -614,7 +678,7 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AttackResult attack_result = 12;</code>
+       * <code>.AttackResult attack_result = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult, emu.grasscutter.net.proto.AttackResultOuterClass.AttackResult.Builder, emu.grasscutter.net.proto.AttackResultOuterClass.AttackResultOrBuilder> 
@@ -628,70 +692,6 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
           attackResult_ = null;
         }
         return attackResultBuilder_;
-      }
-
-      private int frameNum_ ;
-      /**
-       * <code>uint32 frame_num = 9;</code>
-       * @return The frameNum.
-       */
-      @java.lang.Override
-      public int getFrameNum() {
-        return frameNum_;
-      }
-      /**
-       * <code>uint32 frame_num = 9;</code>
-       * @param value The frameNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFrameNum(int value) {
-
-        frameNum_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 frame_num = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFrameNum() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        frameNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int peerId_ ;
-      /**
-       * <code>uint32 peer_id = 1;</code>
-       * @return The peerId.
-       */
-      @java.lang.Override
-      public int getPeerId() {
-        return peerId_;
-      }
-      /**
-       * <code>uint32 peer_id = 1;</code>
-       * @param value The peerId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPeerId(int value) {
-
-        peerId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 peer_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPeerId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        peerId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:EvtBeingHitInfo)
@@ -760,9 +760,9 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025EvtBeingHitInfo.proto\032\022AttackResult.pr" +
-      "oto\"[\n\017EvtBeingHitInfo\022$\n\rattack_result\030" +
-      "\014 \001(\0132\r.AttackResult\022\021\n\tframe_num\030\t \001(\r\022" +
-      "\017\n\007peer_id\030\001 \001(\rB\033\n\031emu.grasscutter.net." +
+      "oto\"[\n\017EvtBeingHitInfo\022\017\n\007peer_id\030\002 \001(\r\022" +
+      "\021\n\tframe_num\030\004 \001(\r\022$\n\rattack_result\030\n \001(" +
+      "\0132\r.AttackResultB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -775,7 +775,7 @@ public final class EvtBeingHitInfoOuterClass extends com.google.protobuf.Generat
     internal_static_EvtBeingHitInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EvtBeingHitInfo_descriptor,
-        new java.lang.String[] { "AttackResult", "FrameNum", "PeerId", });
+        new java.lang.String[] { "PeerId", "FrameNum", "AttackResult", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AttackResultOuterClass.getDescriptor();
   }

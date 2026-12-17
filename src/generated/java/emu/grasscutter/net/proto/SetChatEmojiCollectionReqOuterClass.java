@@ -31,21 +31,25 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
      * @return Whether the chatEmojiCollectionData field is set.
      */
     boolean hasChatEmojiCollectionData();
     /**
-     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
      * @return The chatEmojiCollectionData.
      */
     emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData getChatEmojiCollectionData();
     /**
-     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
      */
     emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionDataOrBuilder getChatEmojiCollectionDataOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 22022
+   * </pre>
+   *
    * Protobuf type {@code SetChatEmojiCollectionReq}
    */
   public static final class SetChatEmojiCollectionReq extends
@@ -88,10 +92,10 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
     }
 
     private int bitField0_;
-    public static final int CHAT_EMOJI_COLLECTION_DATA_FIELD_NUMBER = 2;
+    public static final int CHAT_EMOJI_COLLECTION_DATA_FIELD_NUMBER = 15;
     private emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData chatEmojiCollectionData_;
     /**
-     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
      * @return Whether the chatEmojiCollectionData field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
      * @return The chatEmojiCollectionData.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
       return chatEmojiCollectionData_ == null ? emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData.getDefaultInstance() : chatEmojiCollectionData_;
     }
     /**
-     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+     * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionDataOrBuilder getChatEmojiCollectionDataOrBuilder() {
@@ -129,7 +133,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getChatEmojiCollectionData());
+        output.writeMessage(15, getChatEmojiCollectionData());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getChatEmojiCollectionData());
+          .computeMessageSize(15, getChatEmojiCollectionData());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22022
+     * </pre>
+     *
      * Protobuf type {@code SetChatEmojiCollectionReq}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 122: {
                 input.readMessage(
                     internalGetChatEmojiCollectionDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData, emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData.Builder, emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionDataOrBuilder> chatEmojiCollectionDataBuilder_;
       /**
-       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
        * @return Whether the chatEmojiCollectionData field is set.
        */
       public boolean hasChatEmojiCollectionData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
        * @return The chatEmojiCollectionData.
        */
       public emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData getChatEmojiCollectionData() {
@@ -453,7 +461,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
        */
       public Builder setChatEmojiCollectionData(emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData value) {
         if (chatEmojiCollectionDataBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
        */
       public Builder setChatEmojiCollectionData(
           emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
        */
       public Builder mergeChatEmojiCollectionData(emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData value) {
         if (chatEmojiCollectionDataBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
        */
       public Builder clearChatEmojiCollectionData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
        */
       public emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData.Builder getChatEmojiCollectionDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
         return internalGetChatEmojiCollectionDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
        */
       public emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionDataOrBuilder getChatEmojiCollectionDataOrBuilder() {
         if (chatEmojiCollectionDataBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 2;</code>
+       * <code>.ChatEmojiCollectionData chat_emoji_collection_data = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData, emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData.Builder, emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionDataOrBuilder> 
@@ -618,7 +626,7 @@ public final class SetChatEmojiCollectionReqOuterClass extends com.google.protob
       "\n\037SetChatEmojiCollectionReq.proto\032\035ChatE" +
       "mojiCollectionData.proto\"Y\n\031SetChatEmoji" +
       "CollectionReq\022<\n\032chat_emoji_collection_d" +
-      "ata\030\002 \001(\0132\030.ChatEmojiCollectionDataB\033\n\031e" +
+      "ata\030\017 \001(\0132\030.ChatEmojiCollectionDataB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

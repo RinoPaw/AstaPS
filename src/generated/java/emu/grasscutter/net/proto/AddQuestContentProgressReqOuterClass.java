@@ -31,24 +31,28 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 content_type = 11;</code>
+     * <code>uint32 content_type = 4;</code>
      * @return The contentType.
      */
     int getContentType();
 
     /**
-     * <code>uint32 add_progress = 1;</code>
+     * <code>uint32 add_progress = 7;</code>
      * @return The addProgress.
      */
     int getAddProgress();
 
     /**
-     * <code>uint32 param = 13;</code>
+     * <code>uint32 param = 8;</code>
      * @return The param.
      */
     int getParam();
   }
   /**
+   * <pre>
+   * CmdId: 20658
+   * </pre>
+   *
    * Protobuf type {@code AddQuestContentProgressReq}
    */
   public static final class AddQuestContentProgressReq extends
@@ -90,10 +94,10 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
               emu.grasscutter.net.proto.AddQuestContentProgressReqOuterClass.AddQuestContentProgressReq.class, emu.grasscutter.net.proto.AddQuestContentProgressReqOuterClass.AddQuestContentProgressReq.Builder.class);
     }
 
-    public static final int CONTENT_TYPE_FIELD_NUMBER = 11;
+    public static final int CONTENT_TYPE_FIELD_NUMBER = 4;
     private int contentType_ = 0;
     /**
-     * <code>uint32 content_type = 11;</code>
+     * <code>uint32 content_type = 4;</code>
      * @return The contentType.
      */
     @java.lang.Override
@@ -101,10 +105,10 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
       return contentType_;
     }
 
-    public static final int ADD_PROGRESS_FIELD_NUMBER = 1;
+    public static final int ADD_PROGRESS_FIELD_NUMBER = 7;
     private int addProgress_ = 0;
     /**
-     * <code>uint32 add_progress = 1;</code>
+     * <code>uint32 add_progress = 7;</code>
      * @return The addProgress.
      */
     @java.lang.Override
@@ -112,10 +116,10 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
       return addProgress_;
     }
 
-    public static final int PARAM_FIELD_NUMBER = 13;
+    public static final int PARAM_FIELD_NUMBER = 8;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 13;</code>
+     * <code>uint32 param = 8;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -137,30 +141,30 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (addProgress_ != 0) {
-        output.writeUInt32(1, addProgress_);
-      }
       if (contentType_ != 0) {
-        output.writeUInt32(11, contentType_);
+        output.writeUInt32(4, contentType_);
+      }
+      if (addProgress_ != 0) {
+        output.writeUInt32(7, addProgress_);
       }
       if (param_ != 0) {
-        output.writeUInt32(13, param_);
+        output.writeUInt32(8, param_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (addProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, addProgress_);
-      }
       if (contentType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, contentType_);
+          .computeUInt32Size(4, contentType_);
+      }
+      if (addProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, addProgress_);
       }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, param_);
+          .computeUInt32Size(8, param_);
       }
       return size;
     }
@@ -307,6 +311,10 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20658
+     * </pre>
+     *
      * Protobuf type {@code AddQuestContentProgressReq}
      */
     public static final class Builder extends
@@ -432,21 +440,21 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 8: {
-                addProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 88: {
+              case 32: {
                 contentType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
-              case 104: {
+              } // case 32
+              case 56: {
+                addProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 64: {
                 param_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +474,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
 
       private int contentType_ ;
       /**
-       * <code>uint32 content_type = 11;</code>
+       * <code>uint32 content_type = 4;</code>
        * @return The contentType.
        */
       @java.lang.Override
@@ -474,7 +482,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
         return contentType_;
       }
       /**
-       * <code>uint32 content_type = 11;</code>
+       * <code>uint32 content_type = 4;</code>
        * @param value The contentType to set.
        * @return This builder for chaining.
        */
@@ -486,7 +494,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 content_type = 11;</code>
+       * <code>uint32 content_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearContentType() {
@@ -498,7 +506,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
 
       private int addProgress_ ;
       /**
-       * <code>uint32 add_progress = 1;</code>
+       * <code>uint32 add_progress = 7;</code>
        * @return The addProgress.
        */
       @java.lang.Override
@@ -506,7 +514,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
         return addProgress_;
       }
       /**
-       * <code>uint32 add_progress = 1;</code>
+       * <code>uint32 add_progress = 7;</code>
        * @param value The addProgress to set.
        * @return This builder for chaining.
        */
@@ -518,7 +526,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 add_progress = 1;</code>
+       * <code>uint32 add_progress = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAddProgress() {
@@ -530,7 +538,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
 
       private int param_ ;
       /**
-       * <code>uint32 param = 13;</code>
+       * <code>uint32 param = 8;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
         return param_;
       }
       /**
-       * <code>uint32 param = 13;</code>
+       * <code>uint32 param = 8;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 param = 13;</code>
+       * <code>uint32 param = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -627,7 +635,7 @@ public final class AddQuestContentProgressReqOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n AddQuestContentProgressReq.proto\"W\n\032Ad" +
       "dQuestContentProgressReq\022\024\n\014content_type" +
-      "\030\013 \001(\r\022\024\n\014add_progress\030\001 \001(\r\022\r\n\005param\030\r " +
+      "\030\004 \001(\r\022\024\n\014add_progress\030\007 \001(\r\022\r\n\005param\030\010 " +
       "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

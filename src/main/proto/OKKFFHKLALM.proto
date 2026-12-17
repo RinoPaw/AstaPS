@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message OKKFFHKLALM {
+  uint32 MKOBGKFMMNE = 1;
+  bool is_open = 2;
+  uint32 JBLFBFHCPBC = 3;
+  map<uint32, uint32> EIELOKOJFMN = 4;
+}

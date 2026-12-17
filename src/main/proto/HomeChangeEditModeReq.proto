@@ -1,8 +1,8 @@
-// 7.2 CmdId 29979
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 26645
 message HomeChangeEditModeReq {
-  bool is_enter_edit_mode = 12;
+  bool is_enter_edit_mode = 11;
 }

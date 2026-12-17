@@ -31,6 +31,12 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
      * <code>bool is_open = 2;</code>
      * @return The isOpen.
      */
@@ -41,12 +47,6 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
      * @return The isFinished.
      */
     boolean getIsFinished();
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
   }
   /**
    * Protobuf type {@code GravenInnocencePhotoStageInfo}
@@ -90,6 +90,17 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
               emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.class, emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.Builder.class);
     }
 
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
     public static final int IS_OPEN_FIELD_NUMBER = 2;
     private boolean isOpen_ = false;
     /**
@@ -110,17 +121,6 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
     @java.lang.Override
     public boolean getIsFinished() {
       return isFinished_;
-    }
-
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo other = (emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo) obj;
 
+      if (getStageId()
+          != other.getStageId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (getIsFinished()
           != other.getIsFinished()) return false;
-      if (getStageId()
-          != other.getStageId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,14 +203,14 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
       hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinished());
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -342,9 +342,9 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        stageId_ = 0;
         isOpen_ = false;
         isFinished_ = false;
-        stageId_ = 0;
         return this;
       }
 
@@ -379,13 +379,13 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isFinished_ = isFinished_;
+          result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.stageId_ = stageId_;
+          result.isFinished_ = isFinished_;
         }
       }
 
@@ -401,14 +401,14 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo other) {
         if (other == emu.grasscutter.net.proto.GravenInnocencePhotoStageInfoOuterClass.GravenInnocencePhotoStageInfo.getDefaultInstance()) return this;
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
         if (other.getIsFinished() != false) {
           setIsFinished(other.getIsFinished());
-        }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -436,17 +436,17 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isFinished_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -466,6 +466,38 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private boolean isOpen_ ;
       /**
        * <code>bool is_open = 2;</code>
@@ -483,7 +515,7 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -492,7 +524,7 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
         onChanged();
         return this;
@@ -515,7 +547,7 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
       public Builder setIsFinished(boolean value) {
 
         isFinished_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -524,40 +556,8 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isFinished_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        stageId_ = 0;
+        isFinished_ = false;
         onChanged();
         return this;
       }
@@ -628,9 +628,9 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n#GravenInnocencePhotoStageInfo.proto\"W\n" +
-      "\035GravenInnocencePhotoStageInfo\022\017\n\007is_ope" +
-      "n\030\002 \001(\010\022\023\n\013is_finished\030\003 \001(\010\022\020\n\010stage_id" +
-      "\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "\035GravenInnocencePhotoStageInfo\022\020\n\010stage_" +
+      "id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\023\n\013is_finished" +
+      "\030\003 \001(\010B\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -642,7 +642,7 @@ public final class GravenInnocencePhotoStageInfoOuterClass extends com.google.pr
     internal_static_GravenInnocencePhotoStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GravenInnocencePhotoStageInfo_descriptor,
-        new java.lang.String[] { "IsOpen", "IsFinished", "StageId", });
+        new java.lang.String[] { "StageId", "IsOpen", "IsFinished", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

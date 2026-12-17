@@ -7,7 +7,7 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.server.game.GameSession;
 
 /** ReliquaryOffer define / purchase artifact. */
-@Opcodes(PacketOpcodes.ReliquaryOfferDefineReq)
+@Opcodes(PacketOpcodes.GetReliquaryPurchaseReq)
 public class HandlerReliquaryOfferDefineReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {

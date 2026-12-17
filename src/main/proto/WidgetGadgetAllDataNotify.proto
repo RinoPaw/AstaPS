@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "WidgetGadgetData.proto";
 
+// CmdId: 3020
 message WidgetGadgetAllDataNotify {
-  repeated WidgetGadgetData widget_gadget_data = 15;
+  repeated WidgetGadgetData widget_gadget_data = 8;
 }

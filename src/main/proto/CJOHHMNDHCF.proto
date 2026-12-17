@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CBBDDMBAAGE.proto";
+import "_SelectionInfoValueStructure.proto";
+
+message CJOHHMNDHCF {
+  CBBDDMBAAGE GMIGEFPFCDK = 4;
+  oneof detail {
+    _SelectionInfoValueStructure selection_info_value_structure = 100;
+  }
+}

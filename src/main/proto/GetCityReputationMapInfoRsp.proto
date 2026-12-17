@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_CityReputationRewardInfo.proto";
+
+// CmdId: 1766
+message GetCityReputationMapInfoRsp {
+  int32 retcode = 3;
+  repeated _CityReputationRewardInfo reward_info_list = 4;
+  bool EBHOCGLEALN = 7;
+  bool OFOPFKCAODL = 8;
+  bool ABEHICIECPJ = 11;
+}

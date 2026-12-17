@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondGameServerSelection.proto";
+import "BeyondWorldInfoPayload.proto";
+import "PlayerTransferReason.proto";
+
+message KFLLFCAOMLF {
+  bool KPLJCECCNPC = 1;
+  BeyondGameServerSelection FPCAKPFNAEI = 2;
+  BeyondWorldInfoPayload ACKIGNLKMBA = 3;
+  PlayerTransferReason EDIENCLENMO = 4;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _GamblingChessGameSettleInfo {
+  uint32 BJMGMOELGIJ = 3;
+  uint32 LJLHGCNDLEE = 5;
+  uint32 MOPJJFFCNDO = 6;
+  uint32 settle_score = 7;
+  uint32 score = 11;
+  uint32 game_id = 13;
+}

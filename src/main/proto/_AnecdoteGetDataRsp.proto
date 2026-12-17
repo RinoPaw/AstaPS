@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AnecdoteAreaInfo.proto";
+import "_AnecdoteInfo.proto";
+import "_AnecdoteRewardInfo.proto";
+import "_AnecdoteWishInfo.proto";
+
+// CmdId: 22245
+message _AnecdoteGetDataRsp {
+  _AnecdoteWishInfo _anecdote_wish_info = 1;
+  _AnecdoteAreaInfo _anecdote_area_info = 5;
+  repeated _AnecdoteInfo _anecdote_info_list = 7;
+  int32 retcode = 8;
+  _AnecdoteRewardInfo _anecdote_reward_info = 9;
+}

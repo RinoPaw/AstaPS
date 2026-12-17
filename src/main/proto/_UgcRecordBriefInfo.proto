@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcShortVideoBriefInfo.proto";
+import "_UgcVennessaEventBattleBriefInfo.proto";
+
+message _UgcRecordBriefInfo {
+  string creator_nickname = 1;
+  uint32 schedule_id = 3;
+  uint32 version = 4;
+  uint32 uid = 8;
+  uint32 first_publish_time = 9;
+  bool PBCFFOFAIOE = 11;
+  uint32 publish_time = 12;
+  bool is_psn_platform = 13;
+  uint64 ugc_guid = 14;
+  string psn_id = 1235;
+  string _xbox_gamertag = 1763;
+  string _creator_online_id = 1795;
+  string _xuid = 1998;
+  oneof detail {
+    _UgcShortVideoBriefInfo short_video_brief = 10;
+    _UgcVennessaEventBattleBriefInfo vennessa_event_battle_brief = 15;
+  }
+}

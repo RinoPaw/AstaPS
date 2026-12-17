@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HFPIFECJAFM.proto";
+
+message BHNCLBCKACN {
+  HFPIFECJAFM DNDPKMCLODJ = 1;
+  repeated float FBHPGPPBIDE = 2;
+  repeated HFPIFECJAFM IIPEJNKDKFA = 3;
+  HFPIFECJAFM GJLBENFNAFM = 4;
+}

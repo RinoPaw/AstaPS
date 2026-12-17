@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondHallTemplateName.proto";
+import "OKNNMDLMEJJ.proto";
+
+// CmdId: 28334
+message BeyondPrivateHallBriefUpdateNotify {
+  repeated OKNNMDLMEJJ CAOLGOCFLPE = 1;
+  repeated BeyondHallTemplateName slot_list = 5;
+}

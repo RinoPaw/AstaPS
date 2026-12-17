@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 1699
+message MpPlayGuestReplyInviteRsp {
+  uint32 mp_play_id = 3;
+  int32 retcode = 10;
+}

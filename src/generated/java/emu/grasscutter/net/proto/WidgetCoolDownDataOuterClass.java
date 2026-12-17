@@ -31,22 +31,22 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_success = 7;</code>
-     * @return The isSuccess.
+     * <code>uint64 cool_down_time = 1;</code>
+     * @return The coolDownTime.
      */
-    boolean getIsSuccess();
+    long getCoolDownTime();
 
     /**
-     * <code>uint32 id = 5;</code>
+     * <code>uint32 id = 6;</code>
      * @return The id.
      */
     int getId();
 
     /**
-     * <code>uint64 cool_down_time = 14;</code>
-     * @return The coolDownTime.
+     * <code>bool is_success = 12;</code>
+     * @return The isSuccess.
      */
-    long getCoolDownTime();
+    boolean getIsSuccess();
   }
   /**
    * Protobuf type {@code WidgetCoolDownData}
@@ -90,21 +90,21 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.class, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder.class);
     }
 
-    public static final int IS_SUCCESS_FIELD_NUMBER = 7;
-    private boolean isSuccess_ = false;
+    public static final int COOL_DOWN_TIME_FIELD_NUMBER = 1;
+    private long coolDownTime_ = 0L;
     /**
-     * <code>bool is_success = 7;</code>
-     * @return The isSuccess.
+     * <code>uint64 cool_down_time = 1;</code>
+     * @return The coolDownTime.
      */
     @java.lang.Override
-    public boolean getIsSuccess() {
-      return isSuccess_;
+    public long getCoolDownTime() {
+      return coolDownTime_;
     }
 
-    public static final int ID_FIELD_NUMBER = 5;
+    public static final int ID_FIELD_NUMBER = 6;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 5;</code>
+     * <code>uint32 id = 6;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -112,15 +112,15 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
       return id_;
     }
 
-    public static final int COOL_DOWN_TIME_FIELD_NUMBER = 14;
-    private long coolDownTime_ = 0L;
+    public static final int IS_SUCCESS_FIELD_NUMBER = 12;
+    private boolean isSuccess_ = false;
     /**
-     * <code>uint64 cool_down_time = 14;</code>
-     * @return The coolDownTime.
+     * <code>bool is_success = 12;</code>
+     * @return The isSuccess.
      */
     @java.lang.Override
-    public long getCoolDownTime() {
-      return coolDownTime_;
+    public boolean getIsSuccess() {
+      return isSuccess_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (coolDownTime_ != 0L) {
+        output.writeUInt64(1, coolDownTime_);
+      }
       if (id_ != 0) {
-        output.writeUInt32(5, id_);
+        output.writeUInt32(6, id_);
       }
       if (isSuccess_ != false) {
-        output.writeBool(7, isSuccess_);
-      }
-      if (coolDownTime_ != 0L) {
-        output.writeUInt64(14, coolDownTime_);
+        output.writeBool(12, isSuccess_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (coolDownTime_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(1, coolDownTime_);
+      }
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, id_);
+          .computeUInt32Size(6, id_);
       }
       if (isSuccess_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isSuccess_);
-      }
-      if (coolDownTime_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(14, coolDownTime_);
+          .computeBoolSize(12, isSuccess_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData other = (emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData) obj;
 
-      if (getIsSuccess()
-          != other.getIsSuccess()) return false;
-      if (getId()
-          != other.getId()) return false;
       if (getCoolDownTime()
           != other.getCoolDownTime()) return false;
+      if (getId()
+          != other.getId()) return false;
+      if (getIsSuccess()
+          != other.getIsSuccess()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,14 +203,14 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IS_SUCCESS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsSuccess());
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
       hash = (37 * hash) + COOL_DOWN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getCoolDownTime());
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + IS_SUCCESS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsSuccess());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -342,9 +342,9 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isSuccess_ = false;
-        id_ = 0;
         coolDownTime_ = 0L;
+        id_ = 0;
+        isSuccess_ = false;
         return this;
       }
 
@@ -379,13 +379,13 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isSuccess_ = isSuccess_;
+          result.coolDownTime_ = coolDownTime_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.coolDownTime_ = coolDownTime_;
+          result.isSuccess_ = isSuccess_;
         }
       }
 
@@ -401,14 +401,14 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData other) {
         if (other == emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance()) return this;
-        if (other.getIsSuccess() != false) {
-          setIsSuccess(other.getIsSuccess());
+        if (other.getCoolDownTime() != 0L) {
+          setCoolDownTime(other.getCoolDownTime());
         }
         if (other.getId() != 0) {
           setId(other.getId());
         }
-        if (other.getCoolDownTime() != 0L) {
-          setCoolDownTime(other.getCoolDownTime());
+        if (other.getIsSuccess() != false) {
+          setIsSuccess(other.getIsSuccess());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,21 +434,21 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 8: {
+                coolDownTime_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 48: {
                 id_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 56: {
+              } // case 48
+              case 96: {
                 isSuccess_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 56
-              case 112: {
-                coolDownTime_ = input.readUInt64();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,41 +466,41 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private boolean isSuccess_ ;
+      private long coolDownTime_ ;
       /**
-       * <code>bool is_success = 7;</code>
-       * @return The isSuccess.
+       * <code>uint64 cool_down_time = 1;</code>
+       * @return The coolDownTime.
        */
       @java.lang.Override
-      public boolean getIsSuccess() {
-        return isSuccess_;
+      public long getCoolDownTime() {
+        return coolDownTime_;
       }
       /**
-       * <code>bool is_success = 7;</code>
-       * @param value The isSuccess to set.
+       * <code>uint64 cool_down_time = 1;</code>
+       * @param value The coolDownTime to set.
        * @return This builder for chaining.
        */
-      public Builder setIsSuccess(boolean value) {
+      public Builder setCoolDownTime(long value) {
 
-        isSuccess_ = value;
+        coolDownTime_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_success = 7;</code>
+       * <code>uint64 cool_down_time = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsSuccess() {
+      public Builder clearCoolDownTime() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        isSuccess_ = false;
+        coolDownTime_ = 0L;
         onChanged();
         return this;
       }
 
       private int id_ ;
       /**
-       * <code>uint32 id = 5;</code>
+       * <code>uint32 id = 6;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -508,7 +508,7 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
         return id_;
       }
       /**
-       * <code>uint32 id = 5;</code>
+       * <code>uint32 id = 6;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -520,7 +520,7 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 id = 5;</code>
+       * <code>uint32 id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -530,34 +530,34 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private long coolDownTime_ ;
+      private boolean isSuccess_ ;
       /**
-       * <code>uint64 cool_down_time = 14;</code>
-       * @return The coolDownTime.
+       * <code>bool is_success = 12;</code>
+       * @return The isSuccess.
        */
       @java.lang.Override
-      public long getCoolDownTime() {
-        return coolDownTime_;
+      public boolean getIsSuccess() {
+        return isSuccess_;
       }
       /**
-       * <code>uint64 cool_down_time = 14;</code>
-       * @param value The coolDownTime to set.
+       * <code>bool is_success = 12;</code>
+       * @param value The isSuccess to set.
        * @return This builder for chaining.
        */
-      public Builder setCoolDownTime(long value) {
+      public Builder setIsSuccess(boolean value) {
 
-        coolDownTime_ = value;
+        isSuccess_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 cool_down_time = 14;</code>
+       * <code>bool is_success = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCoolDownTime() {
+      public Builder clearIsSuccess() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        coolDownTime_ = 0L;
+        isSuccess_ = false;
         onChanged();
         return this;
       }
@@ -628,8 +628,8 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030WidgetCoolDownData.proto\"L\n\022WidgetCool" +
-      "DownData\022\022\n\nis_success\030\007 \001(\010\022\n\n\002id\030\005 \001(\r" +
-      "\022\026\n\016cool_down_time\030\016 \001(\004B\033\n\031emu.grasscut" +
+      "DownData\022\026\n\016cool_down_time\030\001 \001(\004\022\n\n\002id\030\006" +
+      " \001(\r\022\022\n\nis_success\030\014 \001(\010B\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -641,7 +641,7 @@ public final class WidgetCoolDownDataOuterClass extends com.google.protobuf.Gene
     internal_static_WidgetCoolDownData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WidgetCoolDownData_descriptor,
-        new java.lang.String[] { "IsSuccess", "Id", "CoolDownTime", });
+        new java.lang.String[] { "CoolDownTime", "Id", "IsSuccess", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -5,12 +5,12 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message VehicleLocationInfo {
-  repeated uint32 uid_list = 11;
-  Vector rot = 15;
-  Vector pos = 8;
-  float cur_hp = 5;
-  uint32 gadget_id = 13;
-  uint32 entity_id = 6;
-  float max_hp = 9;
-  uint32 owner_uid = 1;
+  float cur_hp = 2;
+  uint32 gadget_id = 4;
+  Vector rot = 6;
+  float max_hp = 7;
+  repeated uint32 uid_list = 8;
+  Vector pos = 10;
+  uint32 entity_id = 11;
+  uint32 owner_uid = 15;
 }

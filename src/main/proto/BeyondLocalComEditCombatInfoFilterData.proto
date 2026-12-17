@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalComEditCombatInfoFilterConditionData.proto";
+
+message BeyondLocalComEditCombatInfoFilterData {
+  string name = 501;
+  int32 combat_info_type = 502;
+  int32 LMACFGFPKOI = 503;
+  float scale_ratio = 504;
+  BeyondLocalComEditCombatInfoFilterConditionData source_entity_condition = 505;
+  BeyondLocalComEditCombatInfoFilterConditionData target_entity_condition = 506;
+}

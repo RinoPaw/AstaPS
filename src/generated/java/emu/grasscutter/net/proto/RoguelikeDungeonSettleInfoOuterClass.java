@@ -31,6 +31,18 @@ public final class RoguelikeDungeonSettleInfoOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
+     * <code>uint32 cur_level = 2;</code>
+     * @return The curLevel.
+     */
+    int getCurLevel();
+
+    /**
      * <code>map&lt;uint32, .RoguelikeSettleCoinInfo&gt; finished_challenge_cell_num_map = 3;</code>
      */
     int getFinishedChallengeCellNumMapCount();
@@ -65,40 +77,28 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
         int key);
 
     /**
-     * <code>bool CJKFLABGBBD = 20000;</code>
-     * @return The cJKFLABGBBD.
+     * <code>bool EIJKJNPPLJP = 4;</code>
+     * @return The eIJKJNPPLJP.
      */
-    boolean getCJKFLABGBBD();
+    boolean getEIJKJNPPLJP();
 
     /**
-     * <code>bool GIHIGJHFKGL = 20001;</code>
-     * @return The gIHIGJHFKGL.
+     * <code>uint32 OBGOHLGDGGC = 5;</code>
+     * @return The oBGOHLGDGGC.
      */
-    boolean getGIHIGJHFKGL();
+    int getOBGOHLGDGGC();
 
     /**
-     * <code>uint32 cur_level = 2;</code>
-     * @return The curLevel.
+     * <code>uint32 ANJKMBPADJL = 6;</code>
+     * @return The aNJKMBPADJL.
      */
-    int getCurLevel();
+    int getANJKMBPADJL();
 
     /**
-     * <code>uint32 EFEJFDFNPLI = 20002;</code>
-     * @return The eFEJFDFNPLI.
+     * <code>bool CKLDDANOEJA = 7;</code>
+     * @return The cKLDDANOEJA.
      */
-    int getEFEJFDFNPLI();
-
-    /**
-     * <code>uint32 ADNNHPLILMF = 20003;</code>
-     * @return The aDNNHPLILMF.
-     */
-    int getADNNHPLILMF();
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
+    boolean getCKLDDANOEJA();
   }
   /**
    * Protobuf type {@code RoguelikeDungeonSettleInfo}
@@ -152,6 +152,28 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
       return emu.grasscutter.net.proto.RoguelikeDungeonSettleInfoOuterClass.internal_static_RoguelikeDungeonSettleInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.RoguelikeDungeonSettleInfoOuterClass.RoguelikeDungeonSettleInfo.class, emu.grasscutter.net.proto.RoguelikeDungeonSettleInfoOuterClass.RoguelikeDungeonSettleInfo.Builder.class);
+    }
+
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
+    public static final int CUR_LEVEL_FIELD_NUMBER = 2;
+    private int curLevel_ = 0;
+    /**
+     * <code>uint32 cur_level = 2;</code>
+     * @return The curLevel.
+     */
+    @java.lang.Override
+    public int getCurLevel() {
+      return curLevel_;
     }
 
     public static final int FINISHED_CHALLENGE_CELL_NUM_MAP_FIELD_NUMBER = 3;
@@ -233,70 +255,48 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
       return map.get(key);
     }
 
-    public static final int CJKFLABGBBD_FIELD_NUMBER = 20000;
-    private boolean cJKFLABGBBD_ = false;
+    public static final int EIJKJNPPLJP_FIELD_NUMBER = 4;
+    private boolean eIJKJNPPLJP_ = false;
     /**
-     * <code>bool CJKFLABGBBD = 20000;</code>
-     * @return The cJKFLABGBBD.
+     * <code>bool EIJKJNPPLJP = 4;</code>
+     * @return The eIJKJNPPLJP.
      */
     @java.lang.Override
-    public boolean getCJKFLABGBBD() {
-      return cJKFLABGBBD_;
+    public boolean getEIJKJNPPLJP() {
+      return eIJKJNPPLJP_;
     }
 
-    public static final int GIHIGJHFKGL_FIELD_NUMBER = 20001;
-    private boolean gIHIGJHFKGL_ = false;
+    public static final int OBGOHLGDGGC_FIELD_NUMBER = 5;
+    private int oBGOHLGDGGC_ = 0;
     /**
-     * <code>bool GIHIGJHFKGL = 20001;</code>
-     * @return The gIHIGJHFKGL.
+     * <code>uint32 OBGOHLGDGGC = 5;</code>
+     * @return The oBGOHLGDGGC.
      */
     @java.lang.Override
-    public boolean getGIHIGJHFKGL() {
-      return gIHIGJHFKGL_;
+    public int getOBGOHLGDGGC() {
+      return oBGOHLGDGGC_;
     }
 
-    public static final int CUR_LEVEL_FIELD_NUMBER = 2;
-    private int curLevel_ = 0;
+    public static final int ANJKMBPADJL_FIELD_NUMBER = 6;
+    private int aNJKMBPADJL_ = 0;
     /**
-     * <code>uint32 cur_level = 2;</code>
-     * @return The curLevel.
+     * <code>uint32 ANJKMBPADJL = 6;</code>
+     * @return The aNJKMBPADJL.
      */
     @java.lang.Override
-    public int getCurLevel() {
-      return curLevel_;
+    public int getANJKMBPADJL() {
+      return aNJKMBPADJL_;
     }
 
-    public static final int EFEJFDFNPLI_FIELD_NUMBER = 20002;
-    private int eFEJFDFNPLI_ = 0;
+    public static final int CKLDDANOEJA_FIELD_NUMBER = 7;
+    private boolean cKLDDANOEJA_ = false;
     /**
-     * <code>uint32 EFEJFDFNPLI = 20002;</code>
-     * @return The eFEJFDFNPLI.
+     * <code>bool CKLDDANOEJA = 7;</code>
+     * @return The cKLDDANOEJA.
      */
     @java.lang.Override
-    public int getEFEJFDFNPLI() {
-      return eFEJFDFNPLI_;
-    }
-
-    public static final int ADNNHPLILMF_FIELD_NUMBER = 20003;
-    private int aDNNHPLILMF_ = 0;
-    /**
-     * <code>uint32 ADNNHPLILMF = 20003;</code>
-     * @return The aDNNHPLILMF.
-     */
-    @java.lang.Override
-    public int getADNNHPLILMF() {
-      return aDNNHPLILMF_;
-    }
-
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
+    public boolean getCKLDDANOEJA() {
+      return cKLDDANOEJA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -325,17 +325,17 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
           internalGetFinishedChallengeCellNumMap(),
           FinishedChallengeCellNumMapDefaultEntryHolder.defaultEntry,
           3);
-      if (cJKFLABGBBD_ != false) {
-        output.writeBool(20000, cJKFLABGBBD_);
+      if (eIJKJNPPLJP_ != false) {
+        output.writeBool(4, eIJKJNPPLJP_);
       }
-      if (gIHIGJHFKGL_ != false) {
-        output.writeBool(20001, gIHIGJHFKGL_);
+      if (oBGOHLGDGGC_ != 0) {
+        output.writeUInt32(5, oBGOHLGDGGC_);
       }
-      if (eFEJFDFNPLI_ != 0) {
-        output.writeUInt32(20002, eFEJFDFNPLI_);
+      if (aNJKMBPADJL_ != 0) {
+        output.writeUInt32(6, aNJKMBPADJL_);
       }
-      if (aDNNHPLILMF_ != 0) {
-        output.writeUInt32(20003, aDNNHPLILMF_);
+      if (cKLDDANOEJA_ != false) {
+        output.writeBool(7, cKLDDANOEJA_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -359,21 +359,21 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(3, finishedChallengeCellNumMap__);
       }
-      if (cJKFLABGBBD_ != false) {
+      if (eIJKJNPPLJP_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, cJKFLABGBBD_);
+          .computeBoolSize(4, eIJKJNPPLJP_);
       }
-      if (gIHIGJHFKGL_ != false) {
+      if (oBGOHLGDGGC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, gIHIGJHFKGL_);
+          .computeUInt32Size(5, oBGOHLGDGGC_);
       }
-      if (eFEJFDFNPLI_ != 0) {
+      if (aNJKMBPADJL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, eFEJFDFNPLI_);
+          .computeUInt32Size(6, aNJKMBPADJL_);
       }
-      if (aDNNHPLILMF_ != 0) {
+      if (cKLDDANOEJA_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, aDNNHPLILMF_);
+          .computeBoolSize(7, cKLDDANOEJA_);
       }
       return size;
     }
@@ -399,20 +399,20 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
       }
       emu.grasscutter.net.proto.RoguelikeDungeonSettleInfoOuterClass.RoguelikeDungeonSettleInfo other = (emu.grasscutter.net.proto.RoguelikeDungeonSettleInfoOuterClass.RoguelikeDungeonSettleInfo) obj;
 
-      if (!internalGetFinishedChallengeCellNumMap().equals(
-          other.internalGetFinishedChallengeCellNumMap())) return false;
-      if (getCJKFLABGBBD()
-          != other.getCJKFLABGBBD()) return false;
-      if (getGIHIGJHFKGL()
-          != other.getGIHIGJHFKGL()) return false;
-      if (getCurLevel()
-          != other.getCurLevel()) return false;
-      if (getEFEJFDFNPLI()
-          != other.getEFEJFDFNPLI()) return false;
-      if (getADNNHPLILMF()
-          != other.getADNNHPLILMF()) return false;
       if (getStageId()
           != other.getStageId()) return false;
+      if (getCurLevel()
+          != other.getCurLevel()) return false;
+      if (!internalGetFinishedChallengeCellNumMap().equals(
+          other.internalGetFinishedChallengeCellNumMap())) return false;
+      if (getEIJKJNPPLJP()
+          != other.getEIJKJNPPLJP()) return false;
+      if (getOBGOHLGDGGC()
+          != other.getOBGOHLGDGGC()) return false;
+      if (getANJKMBPADJL()
+          != other.getANJKMBPADJL()) return false;
+      if (getCKLDDANOEJA()
+          != other.getCKLDDANOEJA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -424,24 +424,24 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
+      hash = (37 * hash) + CUR_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getCurLevel();
       if (!internalGetFinishedChallengeCellNumMap().getMap().isEmpty()) {
         hash = (37 * hash) + FINISHED_CHALLENGE_CELL_NUM_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetFinishedChallengeCellNumMap().hashCode();
       }
-      hash = (37 * hash) + CJKFLABGBBD_FIELD_NUMBER;
+      hash = (37 * hash) + EIJKJNPPLJP_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCJKFLABGBBD());
-      hash = (37 * hash) + GIHIGJHFKGL_FIELD_NUMBER;
+          getEIJKJNPPLJP());
+      hash = (37 * hash) + OBGOHLGDGGC_FIELD_NUMBER;
+      hash = (53 * hash) + getOBGOHLGDGGC();
+      hash = (37 * hash) + ANJKMBPADJL_FIELD_NUMBER;
+      hash = (53 * hash) + getANJKMBPADJL();
+      hash = (37 * hash) + CKLDDANOEJA_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getGIHIGJHFKGL());
-      hash = (37 * hash) + CUR_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getCurLevel();
-      hash = (37 * hash) + EFEJFDFNPLI_FIELD_NUMBER;
-      hash = (53 * hash) + getEFEJFDFNPLI();
-      hash = (37 * hash) + ADNNHPLILMF_FIELD_NUMBER;
-      hash = (53 * hash) + getADNNHPLILMF();
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
+          getCKLDDANOEJA());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -595,13 +595,13 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableFinishedChallengeCellNumMap().clear();
-        cJKFLABGBBD_ = false;
-        gIHIGJHFKGL_ = false;
-        curLevel_ = 0;
-        eFEJFDFNPLI_ = 0;
-        aDNNHPLILMF_ = 0;
         stageId_ = 0;
+        curLevel_ = 0;
+        internalGetMutableFinishedChallengeCellNumMap().clear();
+        eIJKJNPPLJP_ = false;
+        oBGOHLGDGGC_ = 0;
+        aNJKMBPADJL_ = 0;
+        cKLDDANOEJA_ = false;
         return this;
       }
 
@@ -636,25 +636,25 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
       private void buildPartial0(emu.grasscutter.net.proto.RoguelikeDungeonSettleInfoOuterClass.RoguelikeDungeonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.finishedChallengeCellNumMap_ = internalGetFinishedChallengeCellNumMap().build(FinishedChallengeCellNumMapDefaultEntryHolder.defaultEntry);
+          result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.cJKFLABGBBD_ = cJKFLABGBBD_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.gIHIGJHFKGL_ = gIHIGJHFKGL_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.curLevel_ = curLevel_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.finishedChallengeCellNumMap_ = internalGetFinishedChallengeCellNumMap().build(FinishedChallengeCellNumMapDefaultEntryHolder.defaultEntry);
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.eIJKJNPPLJP_ = eIJKJNPPLJP_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.eFEJFDFNPLI_ = eFEJFDFNPLI_;
+          result.oBGOHLGDGGC_ = oBGOHLGDGGC_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.aDNNHPLILMF_ = aDNNHPLILMF_;
+          result.aNJKMBPADJL_ = aNJKMBPADJL_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.stageId_ = stageId_;
+          result.cKLDDANOEJA_ = cKLDDANOEJA_;
         }
       }
 
@@ -670,26 +670,26 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RoguelikeDungeonSettleInfoOuterClass.RoguelikeDungeonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.RoguelikeDungeonSettleInfoOuterClass.RoguelikeDungeonSettleInfo.getDefaultInstance()) return this;
-        internalGetMutableFinishedChallengeCellNumMap().mergeFrom(
-            other.internalGetFinishedChallengeCellNumMap());
-        bitField0_ |= 0x00000001;
-        if (other.getCJKFLABGBBD() != false) {
-          setCJKFLABGBBD(other.getCJKFLABGBBD());
-        }
-        if (other.getGIHIGJHFKGL() != false) {
-          setGIHIGJHFKGL(other.getGIHIGJHFKGL());
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
         }
         if (other.getCurLevel() != 0) {
           setCurLevel(other.getCurLevel());
         }
-        if (other.getEFEJFDFNPLI() != 0) {
-          setEFEJFDFNPLI(other.getEFEJFDFNPLI());
+        internalGetMutableFinishedChallengeCellNumMap().mergeFrom(
+            other.internalGetFinishedChallengeCellNumMap());
+        bitField0_ |= 0x00000004;
+        if (other.getEIJKJNPPLJP() != false) {
+          setEIJKJNPPLJP(other.getEIJKJNPPLJP());
         }
-        if (other.getADNNHPLILMF() != 0) {
-          setADNNHPLILMF(other.getADNNHPLILMF());
+        if (other.getOBGOHLGDGGC() != 0) {
+          setOBGOHLGDGGC(other.getOBGOHLGDGGC());
         }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
+        if (other.getANJKMBPADJL() != 0) {
+          setANJKMBPADJL(other.getANJKMBPADJL());
+        }
+        if (other.getCKLDDANOEJA() != false) {
+          setCKLDDANOEJA(other.getCKLDDANOEJA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -717,12 +717,12 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 curLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
@@ -731,29 +731,29 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
                     FinishedChallengeCellNumMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableFinishedChallengeCellNumMap().ensureBuilderMap().put(
                     finishedChallengeCellNumMap__.getKey(), finishedChallengeCellNumMap__.getValue());
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 26
-              case 160000: {
-                cJKFLABGBBD_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
-              case 160008: {
-                gIHIGJHFKGL_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
-              case 160016: {
-                eFEJFDFNPLI_ = input.readUInt32();
+              } // case 26
+              case 32: {
+                eIJKJNPPLJP_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                oBGOHLGDGGC_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160016
-              case 160024: {
-                aDNNHPLILMF_ = input.readUInt32();
+              } // case 40
+              case 48: {
+                aNJKMBPADJL_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160024
+              } // case 48
+              case 56: {
+                cKLDDANOEJA_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -770,6 +770,70 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
         return this;
       }
       private int bitField0_;
+
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int curLevel_ ;
+      /**
+       * <code>uint32 cur_level = 2;</code>
+       * @return The curLevel.
+       */
+      @java.lang.Override
+      public int getCurLevel() {
+        return curLevel_;
+      }
+      /**
+       * <code>uint32 cur_level = 2;</code>
+       * @param value The curLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurLevel(int value) {
+
+        curLevel_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_level = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurLevel() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        curLevel_ = 0;
+        onChanged();
+        return this;
+      }
 
       private static final class FinishedChallengeCellNumMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfoOrBuilder, emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo> {
         @java.lang.Override
@@ -799,7 +863,7 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
         if (finishedChallengeCellNumMap_ == null) {
           finishedChallengeCellNumMap_ = new com.google.protobuf.MapFieldBuilder<>(finishedChallengeCellNumMapConverter);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return finishedChallengeCellNumMap_;
       }
@@ -857,7 +921,7 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
         return finishedChallengeCellNumMapConverter.build(map.get(key));
       }
       public Builder clearFinishedChallengeCellNumMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         internalGetMutableFinishedChallengeCellNumMap().clear();
         return this;
       }
@@ -877,7 +941,7 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo>
           getMutableFinishedChallengeCellNumMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         return internalGetMutableFinishedChallengeCellNumMap().ensureMessageMap();
       }
       /**
@@ -890,7 +954,7 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutableFinishedChallengeCellNumMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         return this;
       }
       /**
@@ -904,7 +968,7 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
         }
         internalGetMutableFinishedChallengeCellNumMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         return this;
       }
       /**
@@ -925,194 +989,130 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
         return (emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinInfo.Builder) entry;
       }
 
-      private boolean cJKFLABGBBD_ ;
+      private boolean eIJKJNPPLJP_ ;
       /**
-       * <code>bool CJKFLABGBBD = 20000;</code>
-       * @return The cJKFLABGBBD.
+       * <code>bool EIJKJNPPLJP = 4;</code>
+       * @return The eIJKJNPPLJP.
        */
       @java.lang.Override
-      public boolean getCJKFLABGBBD() {
-        return cJKFLABGBBD_;
+      public boolean getEIJKJNPPLJP() {
+        return eIJKJNPPLJP_;
       }
       /**
-       * <code>bool CJKFLABGBBD = 20000;</code>
-       * @param value The cJKFLABGBBD to set.
+       * <code>bool EIJKJNPPLJP = 4;</code>
+       * @param value The eIJKJNPPLJP to set.
        * @return This builder for chaining.
        */
-      public Builder setCJKFLABGBBD(boolean value) {
+      public Builder setEIJKJNPPLJP(boolean value) {
 
-        cJKFLABGBBD_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool CJKFLABGBBD = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCJKFLABGBBD() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        cJKFLABGBBD_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean gIHIGJHFKGL_ ;
-      /**
-       * <code>bool GIHIGJHFKGL = 20001;</code>
-       * @return The gIHIGJHFKGL.
-       */
-      @java.lang.Override
-      public boolean getGIHIGJHFKGL() {
-        return gIHIGJHFKGL_;
-      }
-      /**
-       * <code>bool GIHIGJHFKGL = 20001;</code>
-       * @param value The gIHIGJHFKGL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGIHIGJHFKGL(boolean value) {
-
-        gIHIGJHFKGL_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool GIHIGJHFKGL = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGIHIGJHFKGL() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        gIHIGJHFKGL_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int curLevel_ ;
-      /**
-       * <code>uint32 cur_level = 2;</code>
-       * @return The curLevel.
-       */
-      @java.lang.Override
-      public int getCurLevel() {
-        return curLevel_;
-      }
-      /**
-       * <code>uint32 cur_level = 2;</code>
-       * @param value The curLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurLevel(int value) {
-
-        curLevel_ = value;
+        eIJKJNPPLJP_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cur_level = 2;</code>
+       * <code>bool EIJKJNPPLJP = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurLevel() {
+      public Builder clearEIJKJNPPLJP() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        curLevel_ = 0;
+        eIJKJNPPLJP_ = false;
         onChanged();
         return this;
       }
 
-      private int eFEJFDFNPLI_ ;
+      private int oBGOHLGDGGC_ ;
       /**
-       * <code>uint32 EFEJFDFNPLI = 20002;</code>
-       * @return The eFEJFDFNPLI.
+       * <code>uint32 OBGOHLGDGGC = 5;</code>
+       * @return The oBGOHLGDGGC.
        */
       @java.lang.Override
-      public int getEFEJFDFNPLI() {
-        return eFEJFDFNPLI_;
+      public int getOBGOHLGDGGC() {
+        return oBGOHLGDGGC_;
       }
       /**
-       * <code>uint32 EFEJFDFNPLI = 20002;</code>
-       * @param value The eFEJFDFNPLI to set.
+       * <code>uint32 OBGOHLGDGGC = 5;</code>
+       * @param value The oBGOHLGDGGC to set.
        * @return This builder for chaining.
        */
-      public Builder setEFEJFDFNPLI(int value) {
+      public Builder setOBGOHLGDGGC(int value) {
 
-        eFEJFDFNPLI_ = value;
+        oBGOHLGDGGC_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 EFEJFDFNPLI = 20002;</code>
+       * <code>uint32 OBGOHLGDGGC = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEFEJFDFNPLI() {
+      public Builder clearOBGOHLGDGGC() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        eFEJFDFNPLI_ = 0;
+        oBGOHLGDGGC_ = 0;
         onChanged();
         return this;
       }
 
-      private int aDNNHPLILMF_ ;
+      private int aNJKMBPADJL_ ;
       /**
-       * <code>uint32 ADNNHPLILMF = 20003;</code>
-       * @return The aDNNHPLILMF.
+       * <code>uint32 ANJKMBPADJL = 6;</code>
+       * @return The aNJKMBPADJL.
        */
       @java.lang.Override
-      public int getADNNHPLILMF() {
-        return aDNNHPLILMF_;
+      public int getANJKMBPADJL() {
+        return aNJKMBPADJL_;
       }
       /**
-       * <code>uint32 ADNNHPLILMF = 20003;</code>
-       * @param value The aDNNHPLILMF to set.
+       * <code>uint32 ANJKMBPADJL = 6;</code>
+       * @param value The aNJKMBPADJL to set.
        * @return This builder for chaining.
        */
-      public Builder setADNNHPLILMF(int value) {
+      public Builder setANJKMBPADJL(int value) {
 
-        aDNNHPLILMF_ = value;
+        aNJKMBPADJL_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 ADNNHPLILMF = 20003;</code>
+       * <code>uint32 ANJKMBPADJL = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearADNNHPLILMF() {
+      public Builder clearANJKMBPADJL() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        aDNNHPLILMF_ = 0;
+        aNJKMBPADJL_ = 0;
         onChanged();
         return this;
       }
 
-      private int stageId_ ;
+      private boolean cKLDDANOEJA_ ;
       /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
+       * <code>bool CKLDDANOEJA = 7;</code>
+       * @return The cKLDDANOEJA.
        */
       @java.lang.Override
-      public int getStageId() {
-        return stageId_;
+      public boolean getCKLDDANOEJA() {
+        return cKLDDANOEJA_;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
+       * <code>bool CKLDDANOEJA = 7;</code>
+       * @param value The cKLDDANOEJA to set.
        * @return This builder for chaining.
        */
-      public Builder setStageId(int value) {
+      public Builder setCKLDDANOEJA(boolean value) {
 
-        stageId_ = value;
+        cKLDDANOEJA_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>bool CKLDDANOEJA = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStageId() {
+      public Builder clearCKLDDANOEJA() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        stageId_ = 0;
+        cKLDDANOEJA_ = false;
         onChanged();
         return this;
       }
@@ -1188,17 +1188,17 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
   static {
     java.lang.String[] descriptorData = {
       "\n RoguelikeDungeonSettleInfo.proto\032\035Rogu" +
-      "elikeSettleCoinInfo.proto\"\342\002\n\032RoguelikeD" +
-      "ungeonSettleInfo\022e\n\037finished_challenge_c" +
-      "ell_num_map\030\003 \003(\0132<.RoguelikeDungeonSett" +
-      "leInfo.FinishedChallengeCellNumMapEntry\022" +
-      "\025\n\013CJKFLABGBBD\030\240\234\001 \001(\010\022\025\n\013GIHIGJHFKGL\030\241\234" +
-      "\001 \001(\010\022\021\n\tcur_level\030\002 \001(\r\022\025\n\013EFEJFDFNPLI\030" +
-      "\242\234\001 \001(\r\022\025\n\013ADNNHPLILMF\030\243\234\001 \001(\r\022\020\n\010stage_" +
-      "id\030\001 \001(\r\032\\\n FinishedChallengeCellNumMapE" +
-      "ntry\022\013\n\003key\030\001 \001(\r\022\'\n\005value\030\002 \001(\0132\030.Rogue" +
-      "likeSettleCoinInfo:\0028\001B\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "elikeSettleCoinInfo.proto\"\332\002\n\032RoguelikeD" +
+      "ungeonSettleInfo\022\020\n\010stage_id\030\001 \001(\r\022\021\n\tcu" +
+      "r_level\030\002 \001(\r\022e\n\037finished_challenge_cell" +
+      "_num_map\030\003 \003(\0132<.RoguelikeDungeonSettleI" +
+      "nfo.FinishedChallengeCellNumMapEntry\022\023\n\013" +
+      "EIJKJNPPLJP\030\004 \001(\010\022\023\n\013OBGOHLGDGGC\030\005 \001(\r\022\023" +
+      "\n\013ANJKMBPADJL\030\006 \001(\r\022\023\n\013CKLDDANOEJA\030\007 \001(\010" +
+      "\032\\\n FinishedChallengeCellNumMapEntry\022\013\n\003" +
+      "key\030\001 \001(\r\022\'\n\005value\030\002 \001(\0132\030.RoguelikeSett" +
+      "leCoinInfo:\0028\001B\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1210,7 +1210,7 @@ emu.grasscutter.net.proto.RoguelikeSettleCoinInfoOuterClass.RoguelikeSettleCoinI
     internal_static_RoguelikeDungeonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RoguelikeDungeonSettleInfo_descriptor,
-        new java.lang.String[] { "FinishedChallengeCellNumMap", "CJKFLABGBBD", "GIHIGJHFKGL", "CurLevel", "EFEJFDFNPLI", "ADNNHPLILMF", "StageId", });
+        new java.lang.String[] { "StageId", "CurLevel", "FinishedChallengeCellNumMap", "EIJKJNPPLJP", "OBGOHLGDGGC", "ANJKMBPADJL", "CKLDDANOEJA", });
     internal_static_RoguelikeDungeonSettleInfo_FinishedChallengeCellNumMapEntry_descriptor =
       internal_static_RoguelikeDungeonSettleInfo_descriptor.getNestedType(0);
     internal_static_RoguelikeDungeonSettleInfo_FinishedChallengeCellNumMapEntry_fieldAccessorTable = new

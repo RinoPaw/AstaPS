@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalClientPropertyConfig.proto";
+import "BeyondLocalPropertyConfig.proto";
+
+message BeyondLocalAbsoluteRouteData {
+  uint32 guid = 1;
+  repeated BeyondLocalClientPropertyConfig FBICDANDIHH = 4;
+  repeated BeyondLocalPropertyConfig GBILBOGEJJD = 5;
+}

@@ -31,45 +31,38 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
-     * @return A list containing the pCPKHLCPABB.
+     * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
+     * @return A list containing the iEKIBJBLNKF.
      */
-    java.util.List<java.lang.Integer> getPCPKHLCPABBList();
+    java.util.List<java.lang.Integer> getIEKIBJBLNKFList();
     /**
-     * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
-     * @return The count of pCPKHLCPABB.
+     * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
+     * @return The count of iEKIBJBLNKF.
      */
-    int getPCPKHLCPABBCount();
+    int getIEKIBJBLNKFCount();
     /**
-     * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
+     * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
      * @param index The index of the element to return.
-     * @return The pCPKHLCPABB at the given index.
+     * @return The iEKIBJBLNKF at the given index.
      */
-    int getPCPKHLCPABB(int index);
+    int getIEKIBJBLNKF(int index);
 
     /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+     * @return A list containing the gDBLIGLPIFN.
      */
-    java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> 
-        getUnlockLevelListList();
+    java.util.List<java.lang.Integer> getGDBLIGLPIFNList();
     /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+     * @return The count of gDBLIGLPIFN.
      */
-    emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo getUnlockLevelList(int index);
+    int getGDBLIGLPIFNCount();
     /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+     * @param index The index of the element to return.
+     * @return The gDBLIGLPIFN at the given index.
      */
-    int getUnlockLevelListCount();
-    /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> 
-        getUnlockLevelListOrBuilderList();
-    /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder getUnlockLevelListOrBuilder(
-        int index);
+    int getGDBLIGLPIFN(int index);
 
     /**
      * <code>repeated .BartenderTaskInfo unlock_task_list = 3;</code>
@@ -96,21 +89,28 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
         int index);
 
     /**
-     * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-     * @return A list containing the eNBFJNEEJNP.
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
      */
-    java.util.List<java.lang.Integer> getENBFJNEEJNPList();
+    java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> 
+        getUnlockLevelListList();
     /**
-     * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-     * @return The count of eNBFJNEEJNP.
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
      */
-    int getENBFJNEEJNPCount();
+    emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo getUnlockLevelList(int index);
     /**
-     * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The eNBFJNEEJNP at the given index.
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
      */
-    int getENBFJNEEJNP(int index);
+    int getUnlockLevelListCount();
+    /**
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> 
+        getUnlockLevelListOrBuilderList();
+    /**
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder getUnlockLevelListOrBuilder(
+        int index);
 
     /**
      * <code>bool is_develop_module_open = 5;</code>
@@ -146,10 +146,10 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       super(builder);
     }
     private BartenderActivityDetailInfo() {
-      pCPKHLCPABB_ = emptyIntList();
-      unlockLevelList_ = java.util.Collections.emptyList();
+      iEKIBJBLNKF_ = emptyIntList();
+      gDBLIGLPIFN_ = emptyIntList();
       unlockTaskList_ = java.util.Collections.emptyList();
-      eNBFJNEEJNP_ = emptyIntList();
+      unlockLevelList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -170,76 +170,65 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
               emu.grasscutter.net.proto.BartenderActivityDetailInfoOuterClass.BartenderActivityDetailInfo.class, emu.grasscutter.net.proto.BartenderActivityDetailInfoOuterClass.BartenderActivityDetailInfo.Builder.class);
     }
 
-    public static final int PCPKHLCPABB_FIELD_NUMBER = 20000;
+    public static final int IEKIBJBLNKF_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pCPKHLCPABB_ =
+    private com.google.protobuf.Internal.IntList iEKIBJBLNKF_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
-     * @return A list containing the pCPKHLCPABB.
+     * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
+     * @return A list containing the iEKIBJBLNKF.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getPCPKHLCPABBList() {
-      return pCPKHLCPABB_;
+        getIEKIBJBLNKFList() {
+      return iEKIBJBLNKF_;
     }
     /**
-     * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
-     * @return The count of pCPKHLCPABB.
+     * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
+     * @return The count of iEKIBJBLNKF.
      */
-    public int getPCPKHLCPABBCount() {
-      return pCPKHLCPABB_.size();
+    public int getIEKIBJBLNKFCount() {
+      return iEKIBJBLNKF_.size();
     }
     /**
-     * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
+     * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
      * @param index The index of the element to return.
-     * @return The pCPKHLCPABB at the given index.
+     * @return The iEKIBJBLNKF at the given index.
      */
-    public int getPCPKHLCPABB(int index) {
-      return pCPKHLCPABB_.getInt(index);
+    public int getIEKIBJBLNKF(int index) {
+      return iEKIBJBLNKF_.getInt(index);
     }
-    private int pCPKHLCPABBMemoizedSerializedSize = -1;
+    private int iEKIBJBLNKFMemoizedSerializedSize = -1;
 
-    public static final int UNLOCK_LEVEL_LIST_FIELD_NUMBER = 4;
+    public static final int GDBLIGLPIFN_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> unlockLevelList_;
+    private com.google.protobuf.Internal.IntList gDBLIGLPIFN_ =
+        emptyIntList();
     /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+     * @return A list containing the gDBLIGLPIFN.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> getUnlockLevelListList() {
-      return unlockLevelList_;
+    public java.util.List<java.lang.Integer>
+        getGDBLIGLPIFNList() {
+      return gDBLIGLPIFN_;
     }
     /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+     * @return The count of gDBLIGLPIFN.
      */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> 
-        getUnlockLevelListOrBuilderList() {
-      return unlockLevelList_;
+    public int getGDBLIGLPIFNCount() {
+      return gDBLIGLPIFN_.size();
     }
     /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+     * @param index The index of the element to return.
+     * @return The gDBLIGLPIFN at the given index.
      */
-    @java.lang.Override
-    public int getUnlockLevelListCount() {
-      return unlockLevelList_.size();
+    public int getGDBLIGLPIFN(int index) {
+      return gDBLIGLPIFN_.getInt(index);
     }
-    /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo getUnlockLevelList(int index) {
-      return unlockLevelList_.get(index);
-    }
-    /**
-     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder getUnlockLevelListOrBuilder(
-        int index) {
-      return unlockLevelList_.get(index);
-    }
+    private int gDBLIGLPIFNMemoizedSerializedSize = -1;
 
     public static final int UNLOCK_TASK_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
@@ -282,35 +271,46 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       return unlockTaskList_.get(index);
     }
 
-    public static final int ENBFJNEEJNP_FIELD_NUMBER = 20001;
+    public static final int UNLOCK_LEVEL_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eNBFJNEEJNP_ =
-        emptyIntList();
+    private java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> unlockLevelList_;
     /**
-     * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-     * @return A list containing the eNBFJNEEJNP.
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getENBFJNEEJNPList() {
-      return eNBFJNEEJNP_;
+    public java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> getUnlockLevelListList() {
+      return unlockLevelList_;
     }
     /**
-     * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-     * @return The count of eNBFJNEEJNP.
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
      */
-    public int getENBFJNEEJNPCount() {
-      return eNBFJNEEJNP_.size();
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> 
+        getUnlockLevelListOrBuilderList() {
+      return unlockLevelList_;
     }
     /**
-     * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The eNBFJNEEJNP at the given index.
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
      */
-    public int getENBFJNEEJNP(int index) {
-      return eNBFJNEEJNP_.getInt(index);
+    @java.lang.Override
+    public int getUnlockLevelListCount() {
+      return unlockLevelList_.size();
     }
-    private int eNBFJNEEJNPMemoizedSerializedSize = -1;
+    /**
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo getUnlockLevelList(int index) {
+      return unlockLevelList_.get(index);
+    }
+    /**
+     * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder getUnlockLevelListOrBuilder(
+        int index) {
+      return unlockLevelList_.get(index);
+    }
 
     public static final int IS_DEVELOP_MODULE_OPEN_FIELD_NUMBER = 5;
     private boolean isDevelopModuleOpen_ = false;
@@ -349,6 +349,20 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getIEKIBJBLNKFList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(iEKIBJBLNKFMemoizedSerializedSize);
+      }
+      for (int i = 0; i < iEKIBJBLNKF_.size(); i++) {
+        output.writeUInt32NoTag(iEKIBJBLNKF_.getInt(i));
+      }
+      if (getGDBLIGLPIFNList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(gDBLIGLPIFNMemoizedSerializedSize);
+      }
+      for (int i = 0; i < gDBLIGLPIFN_.size(); i++) {
+        output.writeUInt32NoTag(gDBLIGLPIFN_.getInt(i));
+      }
       for (int i = 0; i < unlockTaskList_.size(); i++) {
         output.writeMessage(3, unlockTaskList_.get(i));
       }
@@ -361,24 +375,38 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       if (isContentClosed_ != false) {
         output.writeBool(6, isContentClosed_);
       }
-      if (getPCPKHLCPABBList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(pCPKHLCPABBMemoizedSerializedSize);
-      }
-      for (int i = 0; i < pCPKHLCPABB_.size(); i++) {
-        output.writeUInt32NoTag(pCPKHLCPABB_.getInt(i));
-      }
-      if (getENBFJNEEJNPList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(eNBFJNEEJNPMemoizedSerializedSize);
-      }
-      for (int i = 0; i < eNBFJNEEJNP_.size(); i++) {
-        output.writeUInt32NoTag(eNBFJNEEJNP_.getInt(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < iEKIBJBLNKF_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(iEKIBJBLNKF_.getInt(i));
+        }
+        size += dataSize;
+        if (!getIEKIBJBLNKFList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        iEKIBJBLNKFMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < gDBLIGLPIFN_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(gDBLIGLPIFN_.getInt(i));
+        }
+        size += dataSize;
+        if (!getGDBLIGLPIFNList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        gDBLIGLPIFNMemoizedSerializedSize = dataSize;
+      }
 
           {
             final int count = unlockTaskList_.size();
@@ -405,34 +433,6 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(6, isContentClosed_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < pCPKHLCPABB_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(pCPKHLCPABB_.getInt(i));
-        }
-        size += dataSize;
-        if (!getPCPKHLCPABBList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        pCPKHLCPABBMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < eNBFJNEEJNP_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(eNBFJNEEJNP_.getInt(i));
-        }
-        size += dataSize;
-        if (!getENBFJNEEJNPList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        eNBFJNEEJNPMemoizedSerializedSize = dataSize;
-      }
       return size;
     }
     @java.lang.Override
@@ -457,14 +457,14 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       }
       emu.grasscutter.net.proto.BartenderActivityDetailInfoOuterClass.BartenderActivityDetailInfo other = (emu.grasscutter.net.proto.BartenderActivityDetailInfoOuterClass.BartenderActivityDetailInfo) obj;
 
-      if (!getPCPKHLCPABBList()
-          .equals(other.getPCPKHLCPABBList())) return false;
-      if (!getUnlockLevelListList()
-          .equals(other.getUnlockLevelListList())) return false;
+      if (!getIEKIBJBLNKFList()
+          .equals(other.getIEKIBJBLNKFList())) return false;
+      if (!getGDBLIGLPIFNList()
+          .equals(other.getGDBLIGLPIFNList())) return false;
       if (!getUnlockTaskListList()
           .equals(other.getUnlockTaskListList())) return false;
-      if (!getENBFJNEEJNPList()
-          .equals(other.getENBFJNEEJNPList())) return false;
+      if (!getUnlockLevelListList()
+          .equals(other.getUnlockLevelListList())) return false;
       if (getIsDevelopModuleOpen()
           != other.getIsDevelopModuleOpen()) return false;
       if (getIsContentClosed()
@@ -480,21 +480,21 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPCPKHLCPABBCount() > 0) {
-        hash = (37 * hash) + PCPKHLCPABB_FIELD_NUMBER;
-        hash = (53 * hash) + getPCPKHLCPABBList().hashCode();
+      if (getIEKIBJBLNKFCount() > 0) {
+        hash = (37 * hash) + IEKIBJBLNKF_FIELD_NUMBER;
+        hash = (53 * hash) + getIEKIBJBLNKFList().hashCode();
       }
-      if (getUnlockLevelListCount() > 0) {
-        hash = (37 * hash) + UNLOCK_LEVEL_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getUnlockLevelListList().hashCode();
+      if (getGDBLIGLPIFNCount() > 0) {
+        hash = (37 * hash) + GDBLIGLPIFN_FIELD_NUMBER;
+        hash = (53 * hash) + getGDBLIGLPIFNList().hashCode();
       }
       if (getUnlockTaskListCount() > 0) {
         hash = (37 * hash) + UNLOCK_TASK_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getUnlockTaskListList().hashCode();
       }
-      if (getENBFJNEEJNPCount() > 0) {
-        hash = (37 * hash) + ENBFJNEEJNP_FIELD_NUMBER;
-        hash = (53 * hash) + getENBFJNEEJNPList().hashCode();
+      if (getUnlockLevelListCount() > 0) {
+        hash = (37 * hash) + UNLOCK_LEVEL_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnlockLevelListList().hashCode();
       }
       hash = (37 * hash) + IS_DEVELOP_MODULE_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
@@ -633,14 +633,8 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pCPKHLCPABB_ = emptyIntList();
-        if (unlockLevelListBuilder_ == null) {
-          unlockLevelList_ = java.util.Collections.emptyList();
-        } else {
-          unlockLevelList_ = null;
-          unlockLevelListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        iEKIBJBLNKF_ = emptyIntList();
+        gDBLIGLPIFN_ = emptyIntList();
         if (unlockTaskListBuilder_ == null) {
           unlockTaskList_ = java.util.Collections.emptyList();
         } else {
@@ -648,7 +642,13 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
           unlockTaskListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000004);
-        eNBFJNEEJNP_ = emptyIntList();
+        if (unlockLevelListBuilder_ == null) {
+          unlockLevelList_ = java.util.Collections.emptyList();
+        } else {
+          unlockLevelList_ = null;
+          unlockLevelListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
         isDevelopModuleOpen_ = false;
         isContentClosed_ = false;
         return this;
@@ -684,15 +684,6 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BartenderActivityDetailInfoOuterClass.BartenderActivityDetailInfo result) {
-        if (unlockLevelListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
-            unlockLevelList_ = java.util.Collections.unmodifiableList(unlockLevelList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
-          }
-          result.unlockLevelList_ = unlockLevelList_;
-        } else {
-          result.unlockLevelList_ = unlockLevelListBuilder_.build();
-        }
         if (unlockTaskListBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0)) {
             unlockTaskList_ = java.util.Collections.unmodifiableList(unlockTaskList_);
@@ -702,17 +693,26 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
         } else {
           result.unlockTaskList_ = unlockTaskListBuilder_.build();
         }
+        if (unlockLevelListBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            unlockLevelList_ = java.util.Collections.unmodifiableList(unlockLevelList_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.unlockLevelList_ = unlockLevelList_;
+        } else {
+          result.unlockLevelList_ = unlockLevelListBuilder_.build();
+        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.BartenderActivityDetailInfoOuterClass.BartenderActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          pCPKHLCPABB_.makeImmutable();
-          result.pCPKHLCPABB_ = pCPKHLCPABB_;
+          iEKIBJBLNKF_.makeImmutable();
+          result.iEKIBJBLNKF_ = iEKIBJBLNKF_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          eNBFJNEEJNP_.makeImmutable();
-          result.eNBFJNEEJNP_ = eNBFJNEEJNP_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          gDBLIGLPIFN_.makeImmutable();
+          result.gDBLIGLPIFN_ = gDBLIGLPIFN_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.isDevelopModuleOpen_ = isDevelopModuleOpen_;
@@ -734,42 +734,27 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BartenderActivityDetailInfoOuterClass.BartenderActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.BartenderActivityDetailInfoOuterClass.BartenderActivityDetailInfo.getDefaultInstance()) return this;
-        if (!other.pCPKHLCPABB_.isEmpty()) {
-          if (pCPKHLCPABB_.isEmpty()) {
-            pCPKHLCPABB_ = other.pCPKHLCPABB_;
-            pCPKHLCPABB_.makeImmutable();
+        if (!other.iEKIBJBLNKF_.isEmpty()) {
+          if (iEKIBJBLNKF_.isEmpty()) {
+            iEKIBJBLNKF_ = other.iEKIBJBLNKF_;
+            iEKIBJBLNKF_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensurePCPKHLCPABBIsMutable();
-            pCPKHLCPABB_.addAll(other.pCPKHLCPABB_);
+            ensureIEKIBJBLNKFIsMutable();
+            iEKIBJBLNKF_.addAll(other.iEKIBJBLNKF_);
           }
           onChanged();
         }
-        if (unlockLevelListBuilder_ == null) {
-          if (!other.unlockLevelList_.isEmpty()) {
-            if (unlockLevelList_.isEmpty()) {
-              unlockLevelList_ = other.unlockLevelList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-            } else {
-              ensureUnlockLevelListIsMutable();
-              unlockLevelList_.addAll(other.unlockLevelList_);
-            }
-            onChanged();
+        if (!other.gDBLIGLPIFN_.isEmpty()) {
+          if (gDBLIGLPIFN_.isEmpty()) {
+            gDBLIGLPIFN_ = other.gDBLIGLPIFN_;
+            gDBLIGLPIFN_.makeImmutable();
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureGDBLIGLPIFNIsMutable();
+            gDBLIGLPIFN_.addAll(other.gDBLIGLPIFN_);
           }
-        } else {
-          if (!other.unlockLevelList_.isEmpty()) {
-            if (unlockLevelListBuilder_.isEmpty()) {
-              unlockLevelListBuilder_.dispose();
-              unlockLevelListBuilder_ = null;
-              unlockLevelList_ = other.unlockLevelList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-              unlockLevelListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetUnlockLevelListFieldBuilder() : null;
-            } else {
-              unlockLevelListBuilder_.addAllMessages(other.unlockLevelList_);
-            }
-          }
+          onChanged();
         }
         if (unlockTaskListBuilder_ == null) {
           if (!other.unlockTaskList_.isEmpty()) {
@@ -797,16 +782,31 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
             }
           }
         }
-        if (!other.eNBFJNEEJNP_.isEmpty()) {
-          if (eNBFJNEEJNP_.isEmpty()) {
-            eNBFJNEEJNP_ = other.eNBFJNEEJNP_;
-            eNBFJNEEJNP_.makeImmutable();
-            bitField0_ |= 0x00000008;
-          } else {
-            ensureENBFJNEEJNPIsMutable();
-            eNBFJNEEJNP_.addAll(other.eNBFJNEEJNP_);
+        if (unlockLevelListBuilder_ == null) {
+          if (!other.unlockLevelList_.isEmpty()) {
+            if (unlockLevelList_.isEmpty()) {
+              unlockLevelList_ = other.unlockLevelList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureUnlockLevelListIsMutable();
+              unlockLevelList_.addAll(other.unlockLevelList_);
+            }
+            onChanged();
           }
-          onChanged();
+        } else {
+          if (!other.unlockLevelList_.isEmpty()) {
+            if (unlockLevelListBuilder_.isEmpty()) {
+              unlockLevelListBuilder_.dispose();
+              unlockLevelListBuilder_ = null;
+              unlockLevelList_ = other.unlockLevelList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              unlockLevelListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetUnlockLevelListFieldBuilder() : null;
+            } else {
+              unlockLevelListBuilder_.addAllMessages(other.unlockLevelList_);
+            }
+          }
         }
         if (other.getIsDevelopModuleOpen() != false) {
           setIsDevelopModuleOpen(other.getIsDevelopModuleOpen());
@@ -838,6 +838,38 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
+              case 8: {
+                int v = input.readUInt32();
+                ensureIEKIBJBLNKFIsMutable();
+                iEKIBJBLNKF_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureIEKIBJBLNKFIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  iEKIBJBLNKF_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              case 16: {
+                int v = input.readUInt32();
+                ensureGDBLIGLPIFNIsMutable();
+                gDBLIGLPIFN_.addInt(v);
+                break;
+              } // case 16
+              case 18: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureGDBLIGLPIFNIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  gDBLIGLPIFN_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 18
               case 26: {
                 emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo m =
                     input.readMessage(
@@ -874,38 +906,6 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 160000: {
-                int v = input.readUInt32();
-                ensurePCPKHLCPABBIsMutable();
-                pCPKHLCPABB_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensurePCPKHLCPABBIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  pCPKHLCPABB_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureENBFJNEEJNPIsMutable();
-                eNBFJNEEJNP_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureENBFJNEEJNPIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  eNBFJNEEJNP_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -923,322 +923,172 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList pCPKHLCPABB_ = emptyIntList();
-      private void ensurePCPKHLCPABBIsMutable() {
-        if (!pCPKHLCPABB_.isModifiable()) {
-          pCPKHLCPABB_ = makeMutableCopy(pCPKHLCPABB_);
+      private com.google.protobuf.Internal.IntList iEKIBJBLNKF_ = emptyIntList();
+      private void ensureIEKIBJBLNKFIsMutable() {
+        if (!iEKIBJBLNKF_.isModifiable()) {
+          iEKIBJBLNKF_ = makeMutableCopy(iEKIBJBLNKF_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
-       * @return A list containing the pCPKHLCPABB.
+       * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
+       * @return A list containing the iEKIBJBLNKF.
        */
       public java.util.List<java.lang.Integer>
-          getPCPKHLCPABBList() {
-        pCPKHLCPABB_.makeImmutable();
-        return pCPKHLCPABB_;
+          getIEKIBJBLNKFList() {
+        iEKIBJBLNKF_.makeImmutable();
+        return iEKIBJBLNKF_;
       }
       /**
-       * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
-       * @return The count of pCPKHLCPABB.
+       * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
+       * @return The count of iEKIBJBLNKF.
        */
-      public int getPCPKHLCPABBCount() {
-        return pCPKHLCPABB_.size();
+      public int getIEKIBJBLNKFCount() {
+        return iEKIBJBLNKF_.size();
       }
       /**
-       * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
+       * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
        * @param index The index of the element to return.
-       * @return The pCPKHLCPABB at the given index.
+       * @return The iEKIBJBLNKF at the given index.
        */
-      public int getPCPKHLCPABB(int index) {
-        return pCPKHLCPABB_.getInt(index);
+      public int getIEKIBJBLNKF(int index) {
+        return iEKIBJBLNKF_.getInt(index);
       }
       /**
-       * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
+       * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
        * @param index The index to set the value at.
-       * @param value The pCPKHLCPABB to set.
+       * @param value The iEKIBJBLNKF to set.
        * @return This builder for chaining.
        */
-      public Builder setPCPKHLCPABB(
+      public Builder setIEKIBJBLNKF(
           int index, int value) {
 
-        ensurePCPKHLCPABBIsMutable();
-        pCPKHLCPABB_.setInt(index, value);
+        ensureIEKIBJBLNKFIsMutable();
+        iEKIBJBLNKF_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
-       * @param value The pCPKHLCPABB to add.
+       * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
+       * @param value The iEKIBJBLNKF to add.
        * @return This builder for chaining.
        */
-      public Builder addPCPKHLCPABB(int value) {
+      public Builder addIEKIBJBLNKF(int value) {
 
-        ensurePCPKHLCPABBIsMutable();
-        pCPKHLCPABB_.addInt(value);
+        ensureIEKIBJBLNKFIsMutable();
+        iEKIBJBLNKF_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
-       * @param values The pCPKHLCPABB to add.
+       * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
+       * @param values The iEKIBJBLNKF to add.
        * @return This builder for chaining.
        */
-      public Builder addAllPCPKHLCPABB(
+      public Builder addAllIEKIBJBLNKF(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensurePCPKHLCPABBIsMutable();
+        ensureIEKIBJBLNKFIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, pCPKHLCPABB_);
+            values, iEKIBJBLNKF_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 PCPKHLCPABB = 20000;</code>
+       * <code>repeated uint32 IEKIBJBLNKF = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPCPKHLCPABB() {
-        pCPKHLCPABB_ = emptyIntList();
+      public Builder clearIEKIBJBLNKF() {
+        iEKIBJBLNKF_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> unlockLevelList_ =
-        java.util.Collections.emptyList();
-      private void ensureUnlockLevelListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          unlockLevelList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo>(unlockLevelList_);
-          bitField0_ |= 0x00000002;
-         }
+      private com.google.protobuf.Internal.IntList gDBLIGLPIFN_ = emptyIntList();
+      private void ensureGDBLIGLPIFNIsMutable() {
+        if (!gDBLIGLPIFN_.isModifiable()) {
+          gDBLIGLPIFN_ = makeMutableCopy(gDBLIGLPIFN_);
+        }
+        bitField0_ |= 0x00000002;
       }
+      /**
+       * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+       * @return A list containing the gDBLIGLPIFN.
+       */
+      public java.util.List<java.lang.Integer>
+          getGDBLIGLPIFNList() {
+        gDBLIGLPIFN_.makeImmutable();
+        return gDBLIGLPIFN_;
+      }
+      /**
+       * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+       * @return The count of gDBLIGLPIFN.
+       */
+      public int getGDBLIGLPIFNCount() {
+        return gDBLIGLPIFN_.size();
+      }
+      /**
+       * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+       * @param index The index of the element to return.
+       * @return The gDBLIGLPIFN at the given index.
+       */
+      public int getGDBLIGLPIFN(int index) {
+        return gDBLIGLPIFN_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The gDBLIGLPIFN to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGDBLIGLPIFN(
+          int index, int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> unlockLevelListBuilder_;
+        ensureGDBLIGLPIFNIsMutable();
+        gDBLIGLPIFN_.setInt(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+       * @param value The gDBLIGLPIFN to add.
+       * @return This builder for chaining.
+       */
+      public Builder addGDBLIGLPIFN(int value) {
 
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> getUnlockLevelListList() {
-        if (unlockLevelListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(unlockLevelList_);
-        } else {
-          return unlockLevelListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public int getUnlockLevelListCount() {
-        if (unlockLevelListBuilder_ == null) {
-          return unlockLevelList_.size();
-        } else {
-          return unlockLevelListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo getUnlockLevelList(int index) {
-        if (unlockLevelListBuilder_ == null) {
-          return unlockLevelList_.get(index);
-        } else {
-          return unlockLevelListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public Builder setUnlockLevelList(
-          int index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo value) {
-        if (unlockLevelListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureUnlockLevelListIsMutable();
-          unlockLevelList_.set(index, value);
-          onChanged();
-        } else {
-          unlockLevelListBuilder_.setMessage(index, value);
-        }
+        ensureGDBLIGLPIFNIsMutable();
+        gDBLIGLPIFN_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+       * @param values The gDBLIGLPIFN to add.
+       * @return This builder for chaining.
        */
-      public Builder setUnlockLevelList(
-          int index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder builderForValue) {
-        if (unlockLevelListBuilder_ == null) {
-          ensureUnlockLevelListIsMutable();
-          unlockLevelList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          unlockLevelListBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder addAllGDBLIGLPIFN(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureGDBLIGLPIFNIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, gDBLIGLPIFN_);
+        bitField0_ |= 0x00000002;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       * <code>repeated uint32 GDBLIGLPIFN = 2;</code>
+       * @return This builder for chaining.
        */
-      public Builder addUnlockLevelList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo value) {
-        if (unlockLevelListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureUnlockLevelListIsMutable();
-          unlockLevelList_.add(value);
-          onChanged();
-        } else {
-          unlockLevelListBuilder_.addMessage(value);
-        }
+      public Builder clearGDBLIGLPIFN() {
+        gDBLIGLPIFN_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public Builder addUnlockLevelList(
-          int index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo value) {
-        if (unlockLevelListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureUnlockLevelListIsMutable();
-          unlockLevelList_.add(index, value);
-          onChanged();
-        } else {
-          unlockLevelListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public Builder addUnlockLevelList(
-          emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder builderForValue) {
-        if (unlockLevelListBuilder_ == null) {
-          ensureUnlockLevelListIsMutable();
-          unlockLevelList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          unlockLevelListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public Builder addUnlockLevelList(
-          int index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder builderForValue) {
-        if (unlockLevelListBuilder_ == null) {
-          ensureUnlockLevelListIsMutable();
-          unlockLevelList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          unlockLevelListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public Builder addAllUnlockLevelList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> values) {
-        if (unlockLevelListBuilder_ == null) {
-          ensureUnlockLevelListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, unlockLevelList_);
-          onChanged();
-        } else {
-          unlockLevelListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public Builder clearUnlockLevelList() {
-        if (unlockLevelListBuilder_ == null) {
-          unlockLevelList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-        } else {
-          unlockLevelListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public Builder removeUnlockLevelList(int index) {
-        if (unlockLevelListBuilder_ == null) {
-          ensureUnlockLevelListIsMutable();
-          unlockLevelList_.remove(index);
-          onChanged();
-        } else {
-          unlockLevelListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder getUnlockLevelListBuilder(
-          int index) {
-        return internalGetUnlockLevelListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder getUnlockLevelListOrBuilder(
-          int index) {
-        if (unlockLevelListBuilder_ == null) {
-          return unlockLevelList_.get(index);  } else {
-          return unlockLevelListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> 
-           getUnlockLevelListOrBuilderList() {
-        if (unlockLevelListBuilder_ != null) {
-          return unlockLevelListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(unlockLevelList_);
-        }
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder addUnlockLevelListBuilder() {
-        return internalGetUnlockLevelListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder addUnlockLevelListBuilder(
-          int index) {
-        return internalGetUnlockLevelListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder> 
-           getUnlockLevelListBuilderList() {
-        return internalGetUnlockLevelListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> 
-          internalGetUnlockLevelListFieldBuilder() {
-        if (unlockLevelListBuilder_ == null) {
-          unlockLevelListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder>(
-                  unlockLevelList_,
-                  ((bitField0_ & 0x00000002) != 0),
-                  getParentForChildren(),
-                  isClean());
-          unlockLevelList_ = null;
-        }
-        return unlockLevelListBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo> unlockTaskList_ =
@@ -1475,88 +1325,238 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
         return unlockTaskListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList eNBFJNEEJNP_ = emptyIntList();
-      private void ensureENBFJNEEJNPIsMutable() {
-        if (!eNBFJNEEJNP_.isModifiable()) {
-          eNBFJNEEJNP_ = makeMutableCopy(eNBFJNEEJNP_);
+      private java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> unlockLevelList_ =
+        java.util.Collections.emptyList();
+      private void ensureUnlockLevelListIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          unlockLevelList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo>(unlockLevelList_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> unlockLevelListBuilder_;
+
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> getUnlockLevelListList() {
+        if (unlockLevelListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(unlockLevelList_);
+        } else {
+          return unlockLevelListBuilder_.getMessageList();
         }
-        bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-       * @return A list containing the eNBFJNEEJNP.
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
        */
-      public java.util.List<java.lang.Integer>
-          getENBFJNEEJNPList() {
-        eNBFJNEEJNP_.makeImmutable();
-        return eNBFJNEEJNP_;
+      public int getUnlockLevelListCount() {
+        if (unlockLevelListBuilder_ == null) {
+          return unlockLevelList_.size();
+        } else {
+          return unlockLevelListBuilder_.getCount();
+        }
       }
       /**
-       * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-       * @return The count of eNBFJNEEJNP.
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
        */
-      public int getENBFJNEEJNPCount() {
-        return eNBFJNEEJNP_.size();
+      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo getUnlockLevelList(int index) {
+        if (unlockLevelListBuilder_ == null) {
+          return unlockLevelList_.get(index);
+        } else {
+          return unlockLevelListBuilder_.getMessage(index);
+        }
       }
       /**
-       * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The eNBFJNEEJNP at the given index.
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
        */
-      public int getENBFJNEEJNP(int index) {
-        return eNBFJNEEJNP_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The eNBFJNEEJNP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setENBFJNEEJNP(
-          int index, int value) {
-
-        ensureENBFJNEEJNPIsMutable();
-        eNBFJNEEJNP_.setInt(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
+      public Builder setUnlockLevelList(
+          int index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo value) {
+        if (unlockLevelListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureUnlockLevelListIsMutable();
+          unlockLevelList_.set(index, value);
+          onChanged();
+        } else {
+          unlockLevelListBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-       * @param value The eNBFJNEEJNP to add.
-       * @return This builder for chaining.
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
        */
-      public Builder addENBFJNEEJNP(int value) {
-
-        ensureENBFJNEEJNPIsMutable();
-        eNBFJNEEJNP_.addInt(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
+      public Builder setUnlockLevelList(
+          int index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder builderForValue) {
+        if (unlockLevelListBuilder_ == null) {
+          ensureUnlockLevelListIsMutable();
+          unlockLevelList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          unlockLevelListBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
       }
       /**
-       * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-       * @param values The eNBFJNEEJNP to add.
-       * @return This builder for chaining.
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
        */
-      public Builder addAllENBFJNEEJNP(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureENBFJNEEJNPIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, eNBFJNEEJNP_);
-        bitField0_ |= 0x00000008;
-        onChanged();
+      public Builder addUnlockLevelList(emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo value) {
+        if (unlockLevelListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureUnlockLevelListIsMutable();
+          unlockLevelList_.add(value);
+          onChanged();
+        } else {
+          unlockLevelListBuilder_.addMessage(value);
+        }
         return this;
       }
       /**
-       * <code>repeated uint32 ENBFJNEEJNP = 20001;</code>
-       * @return This builder for chaining.
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
        */
-      public Builder clearENBFJNEEJNP() {
-        eNBFJNEEJNP_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
+      public Builder addUnlockLevelList(
+          int index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo value) {
+        if (unlockLevelListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureUnlockLevelListIsMutable();
+          unlockLevelList_.add(index, value);
+          onChanged();
+        } else {
+          unlockLevelListBuilder_.addMessage(index, value);
+        }
         return this;
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public Builder addUnlockLevelList(
+          emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder builderForValue) {
+        if (unlockLevelListBuilder_ == null) {
+          ensureUnlockLevelListIsMutable();
+          unlockLevelList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          unlockLevelListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public Builder addUnlockLevelList(
+          int index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder builderForValue) {
+        if (unlockLevelListBuilder_ == null) {
+          ensureUnlockLevelListIsMutable();
+          unlockLevelList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          unlockLevelListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public Builder addAllUnlockLevelList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo> values) {
+        if (unlockLevelListBuilder_ == null) {
+          ensureUnlockLevelListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, unlockLevelList_);
+          onChanged();
+        } else {
+          unlockLevelListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public Builder clearUnlockLevelList() {
+        if (unlockLevelListBuilder_ == null) {
+          unlockLevelList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          unlockLevelListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public Builder removeUnlockLevelList(int index) {
+        if (unlockLevelListBuilder_ == null) {
+          ensureUnlockLevelListIsMutable();
+          unlockLevelList_.remove(index);
+          onChanged();
+        } else {
+          unlockLevelListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder getUnlockLevelListBuilder(
+          int index) {
+        return internalGetUnlockLevelListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder getUnlockLevelListOrBuilder(
+          int index) {
+        if (unlockLevelListBuilder_ == null) {
+          return unlockLevelList_.get(index);  } else {
+          return unlockLevelListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> 
+           getUnlockLevelListOrBuilderList() {
+        if (unlockLevelListBuilder_ != null) {
+          return unlockLevelListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(unlockLevelList_);
+        }
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder addUnlockLevelListBuilder() {
+        return internalGetUnlockLevelListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder addUnlockLevelListBuilder(
+          int index) {
+        return internalGetUnlockLevelListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BartenderLevelInfo unlock_level_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder> 
+           getUnlockLevelListBuilderList() {
+        return internalGetUnlockLevelListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder> 
+          internalGetUnlockLevelListFieldBuilder() {
+        if (unlockLevelListBuilder_ == null) {
+          unlockLevelListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfo.Builder, emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.BartenderLevelInfoOrBuilder>(
+                  unlockLevelList_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          unlockLevelList_ = null;
+        }
+        return unlockLevelListBuilder_;
       }
 
       private boolean isDevelopModuleOpen_ ;
@@ -1690,13 +1690,13 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!BartenderActivityDetailInfo.proto\032\030Bar" +
       "tenderLevelInfo.proto\032\027BartenderTaskInfo" +
-      ".proto\"\344\001\n\033BartenderActivityDetailInfo\022\025" +
-      "\n\013PCPKHLCPABB\030\240\234\001 \003(\r\022.\n\021unlock_level_li" +
-      "st\030\004 \003(\0132\023.BartenderLevelInfo\022,\n\020unlock_" +
-      "task_list\030\003 \003(\0132\022.BartenderTaskInfo\022\025\n\013E" +
-      "NBFJNEEJNP\030\241\234\001 \003(\r\022\036\n\026is_develop_module_" +
-      "open\030\005 \001(\010\022\031\n\021is_content_closed\030\006 \001(\010B\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      ".proto\"\340\001\n\033BartenderActivityDetailInfo\022\023" +
+      "\n\013IEKIBJBLNKF\030\001 \003(\r\022\023\n\013GDBLIGLPIFN\030\002 \003(\r" +
+      "\022,\n\020unlock_task_list\030\003 \003(\0132\022.BartenderTa" +
+      "skInfo\022.\n\021unlock_level_list\030\004 \003(\0132\023.Bart" +
+      "enderLevelInfo\022\036\n\026is_develop_module_open" +
+      "\030\005 \001(\010\022\031\n\021is_content_closed\030\006 \001(\010B\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1709,7 +1709,7 @@ public final class BartenderActivityDetailInfoOuterClass extends com.google.prot
     internal_static_BartenderActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BartenderActivityDetailInfo_descriptor,
-        new java.lang.String[] { "PCPKHLCPABB", "UnlockLevelList", "UnlockTaskList", "ENBFJNEEJNP", "IsDevelopModuleOpen", "IsContentClosed", });
+        new java.lang.String[] { "IEKIBJBLNKF", "GDBLIGLPIFN", "UnlockTaskList", "UnlockLevelList", "IsDevelopModuleOpen", "IsContentClosed", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BartenderLevelInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.getDescriptor();

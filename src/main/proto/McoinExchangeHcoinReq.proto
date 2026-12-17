@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 25128
 message McoinExchangeHcoinReq {
-  uint32 mcoin_cost = 15;
-  uint32 hcoin = 11;
+  uint32 hcoin = 3;
+  uint32 mcoin_cost = 7;
 }

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27351
+message HomeExchangeWoodRsp {
+  uint32 MHGBBALLLOG = 8;
+  uint32 FJEFLFODENL = 9;
+  int32 retcode = 10;
+  uint32 wood_count = 11;
+}

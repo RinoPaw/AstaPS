@@ -31,6 +31,12 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 id = 1;</code>
+     * @return The id.
+     */
+    int getId();
+
+    /**
      * <code>repeated uint32 match_lock_reason_list = 2;</code>
      * @return A list containing the matchLockReasonList.
      */
@@ -46,12 +52,6 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
      * @return The matchLockReasonList at the given index.
      */
     int getMatchLockReasonList(int index);
-
-    /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
-     */
-    int getId();
   }
   /**
    * Protobuf type {@code HideAndSeekMapInfo}
@@ -96,6 +96,17 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.class, emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.Builder.class);
     }
 
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
+    /**
+     * <code>uint32 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public int getId() {
+      return id_;
+    }
+
     public static final int MATCH_LOCK_REASON_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList matchLockReasonList_ =
@@ -125,17 +136,6 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
       return matchLockReasonList_.getInt(index);
     }
     private int matchLockReasonListMemoizedSerializedSize = -1;
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
-    /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public int getId() {
-      return id_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -208,10 +208,10 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo other = (emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo) obj;
 
-      if (!getMatchLockReasonListList()
-          .equals(other.getMatchLockReasonListList())) return false;
       if (getId()
           != other.getId()) return false;
+      if (!getMatchLockReasonListList()
+          .equals(other.getMatchLockReasonListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,12 +223,12 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
       if (getMatchLockReasonListCount() > 0) {
         hash = (37 * hash) + MATCH_LOCK_REASON_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getMatchLockReasonListList().hashCode();
       }
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -360,8 +360,8 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        matchLockReasonList_ = emptyIntList();
         id_ = 0;
+        matchLockReasonList_ = emptyIntList();
         return this;
       }
 
@@ -396,11 +396,11 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          matchLockReasonList_.makeImmutable();
-          result.matchLockReasonList_ = matchLockReasonList_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.id_ = id_;
+          matchLockReasonList_.makeImmutable();
+          result.matchLockReasonList_ = matchLockReasonList_;
         }
       }
 
@@ -416,19 +416,19 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo other) {
         if (other == emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.getDefaultInstance()) return this;
+        if (other.getId() != 0) {
+          setId(other.getId());
+        }
         if (!other.matchLockReasonList_.isEmpty()) {
           if (matchLockReasonList_.isEmpty()) {
             matchLockReasonList_ = other.matchLockReasonList_;
             matchLockReasonList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureMatchLockReasonListIsMutable();
             matchLockReasonList_.addAll(other.matchLockReasonList_);
           }
           onChanged();
-        }
-        if (other.getId() != 0) {
-          setId(other.getId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -456,7 +456,7 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -492,12 +492,44 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private int id_ ;
+      /**
+       * <code>uint32 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
+      }
+      /**
+       * <code>uint32 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList matchLockReasonList_ = emptyIntList();
       private void ensureMatchLockReasonListIsMutable() {
         if (!matchLockReasonList_.isModifiable()) {
           matchLockReasonList_ = makeMutableCopy(matchLockReasonList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <code>repeated uint32 match_lock_reason_list = 2;</code>
@@ -534,7 +566,7 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
 
         ensureMatchLockReasonListIsMutable();
         matchLockReasonList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -547,7 +579,7 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
 
         ensureMatchLockReasonListIsMutable();
         matchLockReasonList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -561,7 +593,7 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
         ensureMatchLockReasonListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, matchLockReasonList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -571,39 +603,7 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearMatchLockReasonList() {
         matchLockReasonList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int id_ ;
-      /**
-       * <code>uint32 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <code>uint32 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        id_ = 0;
         onChanged();
         return this;
       }
@@ -674,8 +674,8 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030HideAndSeekMapInfo.proto\"@\n\022HideAndSee" +
-      "kMapInfo\022\036\n\026match_lock_reason_list\030\002 \003(\r" +
-      "\022\n\n\002id\030\001 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "kMapInfo\022\n\n\002id\030\001 \001(\r\022\036\n\026match_lock_reaso" +
+      "n_list\030\002 \003(\rB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -687,7 +687,7 @@ public final class HideAndSeekMapInfoOuterClass extends com.google.protobuf.Gene
     internal_static_HideAndSeekMapInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HideAndSeekMapInfo_descriptor,
-        new java.lang.String[] { "MatchLockReasonList", "Id", });
+        new java.lang.String[] { "Id", "MatchLockReasonList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

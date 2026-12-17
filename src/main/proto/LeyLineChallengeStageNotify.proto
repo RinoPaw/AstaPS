@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengePlayer.proto";
+import "LeyLineChallengeRecord.proto";
+import "LeyLineChallengeStage.proto";
+import "LeyLineChallengeTeamBuilderPlayer.proto";
+import "SceneGalleryInfo.proto";
+
+// CmdId: 3815
+message LeyLineChallengeStageNotify {
+  uint32 difficulty = 1;
+  repeated LeyLineChallengePlayer player_list = 2;
+  uint32 cur_round_num = 3;
+  fixed64 stage_begin_time = 4;
+  SceneGalleryInfo gallery_info = 5;
+  bool LDGBKOJKODD = 6;
+  uint32 owner_uid = 7;
+  repeated LeyLineChallengeRecord record_list = 9;
+  LeyLineChallengeStage stage = 10;
+  repeated LeyLineChallengeTeamBuilderPlayer team_builder_player_list = 12;
+  string transaction = 13;
+  repeated uint32 avatar_id_list = 14;
+  repeated uint32 reward_claimed_uid_list = 15;
+}

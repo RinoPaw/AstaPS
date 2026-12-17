@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6136
+message ToTheMoonEnterSceneReq {
+  uint32 scene_id = 9;
+  uint32 IPLEIIPMDJE = 13;
+  uint32 BPLDKMCIDCM = 14;
+  uint32 version = 15;
+}

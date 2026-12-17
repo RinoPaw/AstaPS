@@ -31,27 +31,27 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 id = 3;</code>
-     * @return The id.
-     */
-    int getId();
-
-    /**
-     * <code>._BeyondExpressionInfo.LPGEIAEOHPI JIIOBGLHIHH = 2;</code>
-     * @return The enum numeric value on the wire for jIIOBGLHIHH.
-     */
-    int getJIIOBGLHIHHValue();
-    /**
-     * <code>._BeyondExpressionInfo.LPGEIAEOHPI JIIOBGLHIHH = 2;</code>
-     * @return The jIIOBGLHIHH.
-     */
-    emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI getJIIOBGLHIHH();
-
-    /**
      * <code>uint32 index = 1;</code>
      * @return The index.
      */
     int getIndex();
+
+    /**
+     * <code>.BeyondExpressionType GHCFNNFHJCN = 2;</code>
+     * @return The enum numeric value on the wire for gHCFNNFHJCN.
+     */
+    int getGHCFNNFHJCNValue();
+    /**
+     * <code>.BeyondExpressionType GHCFNNFHJCN = 2;</code>
+     * @return The gHCFNNFHJCN.
+     */
+    emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType getGHCFNNFHJCN();
+
+    /**
+     * <code>uint32 id = 3;</code>
+     * @return The id.
+     */
+    int getId();
   }
   /**
    * Protobuf type {@code _BeyondExpressionInfo}
@@ -75,7 +75,7 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private _BeyondExpressionInfo() {
-      jIIOBGLHIHH_ = 0;
+      gHCFNNFHJCN_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,148 +96,33 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.class, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder.class);
     }
 
+    public static final int INDEX_FIELD_NUMBER = 1;
+    private int index_ = 0;
     /**
-     * Protobuf enum {@code _BeyondExpressionInfo.LPGEIAEOHPI}
+     * <code>uint32 index = 1;</code>
+     * @return The index.
      */
-    public enum LPGEIAEOHPI
-        implements com.google.protobuf.ProtocolMessageEnum {
-      /**
-       * <code>LPGEIAEOHPI_NONE = 0;</code>
-       */
-      LPGEIAEOHPI_NONE(0),
-      /**
-       * <code>LPGEIAEOHPI_EMOJI = 1;</code>
-       */
-      LPGEIAEOHPI_EMOJI(1),
-      /**
-       * <code>LPGEIAEOHPI_POSE = 2;</code>
-       */
-      LPGEIAEOHPI_POSE(2),
-      /**
-       * <code>LPGEIAEOHPI_SUIT_POSE = 3;</code>
-       */
-      LPGEIAEOHPI_SUIT_POSE(3),
-      /**
-       * <code>LPGEIAEOHPI_GOLDEN_POSE = 4;</code>
-       */
-      LPGEIAEOHPI_GOLDEN_POSE(4),
-      UNRECOGNIZED(-1),
-      ;
+    @java.lang.Override
+    public int getIndex() {
+      return index_;
+    }
 
-      static {
-        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-          /* major= */ 4,
-          /* minor= */ 36,
-          /* patch= */ 2,
-          /* suffix= */ "",
-          "LPGEIAEOHPI");
-      }
-      /**
-       * <code>LPGEIAEOHPI_NONE = 0;</code>
-       */
-      public static final int LPGEIAEOHPI_NONE_VALUE = 0;
-      /**
-       * <code>LPGEIAEOHPI_EMOJI = 1;</code>
-       */
-      public static final int LPGEIAEOHPI_EMOJI_VALUE = 1;
-      /**
-       * <code>LPGEIAEOHPI_POSE = 2;</code>
-       */
-      public static final int LPGEIAEOHPI_POSE_VALUE = 2;
-      /**
-       * <code>LPGEIAEOHPI_SUIT_POSE = 3;</code>
-       */
-      public static final int LPGEIAEOHPI_SUIT_POSE_VALUE = 3;
-      /**
-       * <code>LPGEIAEOHPI_GOLDEN_POSE = 4;</code>
-       */
-      public static final int LPGEIAEOHPI_GOLDEN_POSE_VALUE = 4;
-
-
-      public final int getNumber() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalArgumentException(
-              "Can't get the number of an unknown enum value.");
-        }
-        return value;
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static LPGEIAEOHPI valueOf(int value) {
-        return forNumber(value);
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       */
-      public static LPGEIAEOHPI forNumber(int value) {
-        switch (value) {
-          case 0: return LPGEIAEOHPI_NONE;
-          case 1: return LPGEIAEOHPI_EMOJI;
-          case 2: return LPGEIAEOHPI_POSE;
-          case 3: return LPGEIAEOHPI_SUIT_POSE;
-          case 4: return LPGEIAEOHPI_GOLDEN_POSE;
-          default: return null;
-        }
-      }
-
-      public static com.google.protobuf.Internal.EnumLiteMap<LPGEIAEOHPI>
-          internalGetValueMap() {
-        return internalValueMap;
-      }
-      private static final com.google.protobuf.Internal.EnumLiteMap<
-          LPGEIAEOHPI> internalValueMap =
-            new com.google.protobuf.Internal.EnumLiteMap<LPGEIAEOHPI>() {
-              public LPGEIAEOHPI findValueByNumber(int number) {
-                return LPGEIAEOHPI.forNumber(number);
-              }
-            };
-
-      public final com.google.protobuf.Descriptors.EnumValueDescriptor
-          getValueDescriptor() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalStateException(
-              "Can't get the descriptor of an unrecognized enum value.");
-        }
-        return getDescriptor().getValue(ordinal());
-      }
-      public final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptorForType() {
-        return getDescriptor();
-      }
-      public static com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.getDescriptor().getEnumType(0);
-      }
-
-      private static final LPGEIAEOHPI[] VALUES = values();
-
-      public static LPGEIAEOHPI valueOf(
-          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-        if (desc.getType() != getDescriptor()) {
-          throw new java.lang.IllegalArgumentException(
-            "EnumValueDescriptor is not for this type.");
-        }
-        if (desc.getIndex() == -1) {
-          return UNRECOGNIZED;
-        }
-        return VALUES[desc.getIndex()];
-      }
-
-      private final int value;
-
-      private LPGEIAEOHPI(int value) {
-        this.value = value;
-      }
-
-      // @@protoc_insertion_point(enum_scope:_BeyondExpressionInfo.LPGEIAEOHPI)
+    public static final int GHCFNNFHJCN_FIELD_NUMBER = 2;
+    private int gHCFNNFHJCN_ = 0;
+    /**
+     * <code>.BeyondExpressionType GHCFNNFHJCN = 2;</code>
+     * @return The enum numeric value on the wire for gHCFNNFHJCN.
+     */
+    @java.lang.Override public int getGHCFNNFHJCNValue() {
+      return gHCFNNFHJCN_;
+    }
+    /**
+     * <code>.BeyondExpressionType GHCFNNFHJCN = 2;</code>
+     * @return The gHCFNNFHJCN.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType getGHCFNNFHJCN() {
+      emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType result = emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType.forNumber(gHCFNNFHJCN_);
+      return result == null ? emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType.UNRECOGNIZED : result;
     }
 
     public static final int ID_FIELD_NUMBER = 3;
@@ -249,35 +134,6 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public int getId() {
       return id_;
-    }
-
-    public static final int JIIOBGLHIHH_FIELD_NUMBER = 2;
-    private int jIIOBGLHIHH_ = 0;
-    /**
-     * <code>._BeyondExpressionInfo.LPGEIAEOHPI JIIOBGLHIHH = 2;</code>
-     * @return The enum numeric value on the wire for jIIOBGLHIHH.
-     */
-    @java.lang.Override public int getJIIOBGLHIHHValue() {
-      return jIIOBGLHIHH_;
-    }
-    /**
-     * <code>._BeyondExpressionInfo.LPGEIAEOHPI JIIOBGLHIHH = 2;</code>
-     * @return The jIIOBGLHIHH.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI getJIIOBGLHIHH() {
-      emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI result = emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI.forNumber(jIIOBGLHIHH_);
-      return result == null ? emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI.UNRECOGNIZED : result;
-    }
-
-    public static final int INDEX_FIELD_NUMBER = 1;
-    private int index_ = 0;
-    /**
-     * <code>uint32 index = 1;</code>
-     * @return The index.
-     */
-    @java.lang.Override
-    public int getIndex() {
-      return index_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -297,8 +153,8 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       if (index_ != 0) {
         output.writeUInt32(1, index_);
       }
-      if (jIIOBGLHIHH_ != emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI.LPGEIAEOHPI_NONE.getNumber()) {
-        output.writeEnum(2, jIIOBGLHIHH_);
+      if (gHCFNNFHJCN_ != emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType.BeyondExpressionType_NONE.getNumber()) {
+        output.writeEnum(2, gHCFNNFHJCN_);
       }
       if (id_ != 0) {
         output.writeUInt32(3, id_);
@@ -311,9 +167,9 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, index_);
       }
-      if (jIIOBGLHIHH_ != emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI.LPGEIAEOHPI_NONE.getNumber()) {
+      if (gHCFNNFHJCN_ != emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType.BeyondExpressionType_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, jIIOBGLHIHH_);
+          .computeEnumSize(2, gHCFNNFHJCN_);
       }
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -343,11 +199,11 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo other = (emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo) obj;
 
-      if (getId()
-          != other.getId()) return false;
-      if (jIIOBGLHIHH_ != other.jIIOBGLHIHH_) return false;
       if (getIndex()
           != other.getIndex()) return false;
+      if (gHCFNNFHJCN_ != other.gHCFNNFHJCN_) return false;
+      if (getId()
+          != other.getId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -359,12 +215,12 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
-      hash = (37 * hash) + JIIOBGLHIHH_FIELD_NUMBER;
-      hash = (53 * hash) + jIIOBGLHIHH_;
       hash = (37 * hash) + INDEX_FIELD_NUMBER;
       hash = (53 * hash) + getIndex();
+      hash = (37 * hash) + GHCFNNFHJCN_FIELD_NUMBER;
+      hash = (53 * hash) + gHCFNNFHJCN_;
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -496,9 +352,9 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0;
-        jIIOBGLHIHH_ = 0;
         index_ = 0;
+        gHCFNNFHJCN_ = 0;
+        id_ = 0;
         return this;
       }
 
@@ -533,13 +389,13 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
+          result.index_ = index_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.jIIOBGLHIHH_ = jIIOBGLHIHH_;
+          result.gHCFNNFHJCN_ = gHCFNNFHJCN_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.index_ = index_;
+          result.id_ = id_;
         }
       }
 
@@ -555,14 +411,14 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo other) {
         if (other == emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.getDefaultInstance()) return this;
-        if (other.getId() != 0) {
-          setId(other.getId());
-        }
-        if (other.jIIOBGLHIHH_ != 0) {
-          setJIIOBGLHIHHValue(other.getJIIOBGLHIHHValue());
-        }
         if (other.getIndex() != 0) {
           setIndex(other.getIndex());
+        }
+        if (other.gHCFNNFHJCN_ != 0) {
+          setGHCFNNFHJCNValue(other.getGHCFNNFHJCNValue());
+        }
+        if (other.getId() != 0) {
+          setId(other.getId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -590,17 +446,17 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
                 break;
               case 8: {
                 index_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                jIIOBGLHIHH_ = input.readEnum();
+                gHCFNNFHJCN_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -620,90 +476,6 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private int id_ ;
-      /**
-       * <code>uint32 id = 3;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <code>uint32 id = 3;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int jIIOBGLHIHH_ = 0;
-      /**
-       * <code>._BeyondExpressionInfo.LPGEIAEOHPI JIIOBGLHIHH = 2;</code>
-       * @return The enum numeric value on the wire for jIIOBGLHIHH.
-       */
-      @java.lang.Override public int getJIIOBGLHIHHValue() {
-        return jIIOBGLHIHH_;
-      }
-      /**
-       * <code>._BeyondExpressionInfo.LPGEIAEOHPI JIIOBGLHIHH = 2;</code>
-       * @param value The enum numeric value on the wire for jIIOBGLHIHH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJIIOBGLHIHHValue(int value) {
-        jIIOBGLHIHH_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondExpressionInfo.LPGEIAEOHPI JIIOBGLHIHH = 2;</code>
-       * @return The jIIOBGLHIHH.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI getJIIOBGLHIHH() {
-        emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI result = emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI.forNumber(jIIOBGLHIHH_);
-        return result == null ? emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>._BeyondExpressionInfo.LPGEIAEOHPI JIIOBGLHIHH = 2;</code>
-       * @param value The jIIOBGLHIHH to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setJIIOBGLHIHH(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.LPGEIAEOHPI value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        jIIOBGLHIHH_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondExpressionInfo.LPGEIAEOHPI JIIOBGLHIHH = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJIIOBGLHIHH() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        jIIOBGLHIHH_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int index_ ;
       /**
        * <code>uint32 index = 1;</code>
@@ -721,7 +493,7 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       public Builder setIndex(int value) {
 
         index_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -730,8 +502,92 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearIndex() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         index_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gHCFNNFHJCN_ = 0;
+      /**
+       * <code>.BeyondExpressionType GHCFNNFHJCN = 2;</code>
+       * @return The enum numeric value on the wire for gHCFNNFHJCN.
+       */
+      @java.lang.Override public int getGHCFNNFHJCNValue() {
+        return gHCFNNFHJCN_;
+      }
+      /**
+       * <code>.BeyondExpressionType GHCFNNFHJCN = 2;</code>
+       * @param value The enum numeric value on the wire for gHCFNNFHJCN to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGHCFNNFHJCNValue(int value) {
+        gHCFNNFHJCN_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondExpressionType GHCFNNFHJCN = 2;</code>
+       * @return The gHCFNNFHJCN.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType getGHCFNNFHJCN() {
+        emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType result = emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType.forNumber(gHCFNNFHJCN_);
+        return result == null ? emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.BeyondExpressionType GHCFNNFHJCN = 2;</code>
+       * @param value The gHCFNNFHJCN to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setGHCFNNFHJCN(emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.BeyondExpressionType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        gHCFNNFHJCN_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondExpressionType GHCFNNFHJCN = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGHCFNNFHJCN() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        gHCFNNFHJCN_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int id_ ;
+      /**
+       * <code>uint32 id = 3;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
+      }
+      /**
+       * <code>uint32 id = 3;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        id_ = 0;
         onChanged();
         return this;
       }
@@ -801,26 +657,25 @@ public final class BeyondExpressionInfo extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_BeyondExpressionInfo.proto\"\366\001\n\025_Beyon" +
-      "dExpressionInfo\022\n\n\002id\030\003 \001(\r\0227\n\013JIIOBGLHI" +
-      "HH\030\002 \001(\0162\"._BeyondExpressionInfo.LPGEIAE" +
-      "OHPI\022\r\n\005index\030\001 \001(\r\"\210\001\n\013LPGEIAEOHPI\022\024\n\020L" +
-      "PGEIAEOHPI_NONE\020\000\022\025\n\021LPGEIAEOHPI_EMOJI\020\001" +
-      "\022\024\n\020LPGEIAEOHPI_POSE\020\002\022\031\n\025LPGEIAEOHPI_SU" +
-      "IT_POSE\020\003\022\033\n\027LPGEIAEOHPI_GOLDEN_POSE\020\004B\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\033_BeyondExpressionInfo.proto\032\032BeyondExp" +
+      "ressionType.proto\"^\n\025_BeyondExpressionIn" +
+      "fo\022\r\n\005index\030\001 \001(\r\022*\n\013GHCFNNFHJCN\030\002 \001(\0162\025" +
+      ".BeyondExpressionType\022\n\n\002id\030\003 \001(\rB\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.getDescriptor(),
         });
     internal_static__BeyondExpressionInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__BeyondExpressionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondExpressionInfo_descriptor,
-        new java.lang.String[] { "Id", "JIIOBGLHIHH", "Index", });
+        new java.lang.String[] { "Index", "GHCFNNFHJCN", "Id", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.BeyondExpressionTypeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

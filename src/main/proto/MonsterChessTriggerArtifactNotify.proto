@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8237
+message MonsterChessTriggerArtifactNotify {
+  repeated uint32 _artifact_id_list = 1;
+  uint32 _monster_chess_team_num = 11;
+}

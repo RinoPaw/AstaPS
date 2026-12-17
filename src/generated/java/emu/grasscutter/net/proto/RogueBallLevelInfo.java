@@ -31,34 +31,46 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._RogueBallSnapshot snapshot = 10;</code>
+     * <code>._RogueBallSnapshot snapshot = 1;</code>
      * @return Whether the snapshot field is set.
      */
     boolean hasSnapshot();
     /**
-     * <code>._RogueBallSnapshot snapshot = 10;</code>
+     * <code>._RogueBallSnapshot snapshot = 1;</code>
      * @return The snapshot.
      */
     emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot getSnapshot();
     /**
-     * <code>._RogueBallSnapshot snapshot = 10;</code>
+     * <code>._RogueBallSnapshot snapshot = 1;</code>
      */
     emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder getSnapshotOrBuilder();
 
     /**
-     * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+     * <code>uint32 _auto_chess_equip_id = 2;</code>
+     * @return The autoChessEquipId.
+     */
+    int getAutoChessEquipId();
+
+    /**
+     * <code>._RogueBallSnapshot best_snapshot = 4;</code>
      * @return Whether the bestSnapshot field is set.
      */
     boolean hasBestSnapshot();
     /**
-     * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+     * <code>._RogueBallSnapshot best_snapshot = 4;</code>
      * @return The bestSnapshot.
      */
     emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot getBestSnapshot();
     /**
-     * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+     * <code>._RogueBallSnapshot best_snapshot = 4;</code>
      */
     emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder getBestSnapshotOrBuilder();
+
+    /**
+     * <code>uint32 best_score = 5;</code>
+     * @return The bestScore.
+     */
+    int getBestScore();
 
     /**
      * <code>bool is_finish = 12;</code>
@@ -67,22 +79,10 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
     boolean getIsFinish();
 
     /**
-     * <code>uint32 best_cost_time = 7;</code>
+     * <code>uint32 best_cost_time = 14;</code>
      * @return The bestCostTime.
      */
     int getBestCostTime();
-
-    /**
-     * <code>uint32 best_score = 2;</code>
-     * @return The bestScore.
-     */
-    int getBestScore();
-
-    /**
-     * <code>uint32 _auto_chess_equip_id = 6;</code>
-     * @return The autoChessEquipId.
-     */
-    int getAutoChessEquipId();
   }
   /**
    * Protobuf type {@code _RogueBallLevelInfo}
@@ -127,10 +127,10 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
-    public static final int SNAPSHOT_FIELD_NUMBER = 10;
+    public static final int SNAPSHOT_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot snapshot_;
     /**
-     * <code>._RogueBallSnapshot snapshot = 10;</code>
+     * <code>._RogueBallSnapshot snapshot = 1;</code>
      * @return Whether the snapshot field is set.
      */
     @java.lang.Override
@@ -138,7 +138,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._RogueBallSnapshot snapshot = 10;</code>
+     * <code>._RogueBallSnapshot snapshot = 1;</code>
      * @return The snapshot.
      */
     @java.lang.Override
@@ -146,17 +146,28 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
       return snapshot_ == null ? emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.getDefaultInstance() : snapshot_;
     }
     /**
-     * <code>._RogueBallSnapshot snapshot = 10;</code>
+     * <code>._RogueBallSnapshot snapshot = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder getSnapshotOrBuilder() {
       return snapshot_ == null ? emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.getDefaultInstance() : snapshot_;
     }
 
-    public static final int BEST_SNAPSHOT_FIELD_NUMBER = 15;
+    public static final int _AUTO_CHESS_EQUIP_ID_FIELD_NUMBER = 2;
+    private int AutoChessEquipId_ = 0;
+    /**
+     * <code>uint32 _auto_chess_equip_id = 2;</code>
+     * @return The autoChessEquipId.
+     */
+    @java.lang.Override
+    public int getAutoChessEquipId() {
+      return AutoChessEquipId_;
+    }
+
+    public static final int BEST_SNAPSHOT_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot bestSnapshot_;
     /**
-     * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+     * <code>._RogueBallSnapshot best_snapshot = 4;</code>
      * @return Whether the bestSnapshot field is set.
      */
     @java.lang.Override
@@ -164,7 +175,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+     * <code>._RogueBallSnapshot best_snapshot = 4;</code>
      * @return The bestSnapshot.
      */
     @java.lang.Override
@@ -172,11 +183,22 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
       return bestSnapshot_ == null ? emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.getDefaultInstance() : bestSnapshot_;
     }
     /**
-     * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+     * <code>._RogueBallSnapshot best_snapshot = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder getBestSnapshotOrBuilder() {
       return bestSnapshot_ == null ? emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.getDefaultInstance() : bestSnapshot_;
+    }
+
+    public static final int BEST_SCORE_FIELD_NUMBER = 5;
+    private int bestScore_ = 0;
+    /**
+     * <code>uint32 best_score = 5;</code>
+     * @return The bestScore.
+     */
+    @java.lang.Override
+    public int getBestScore() {
+      return bestScore_;
     }
 
     public static final int IS_FINISH_FIELD_NUMBER = 12;
@@ -190,37 +212,15 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
       return isFinish_;
     }
 
-    public static final int BEST_COST_TIME_FIELD_NUMBER = 7;
+    public static final int BEST_COST_TIME_FIELD_NUMBER = 14;
     private int bestCostTime_ = 0;
     /**
-     * <code>uint32 best_cost_time = 7;</code>
+     * <code>uint32 best_cost_time = 14;</code>
      * @return The bestCostTime.
      */
     @java.lang.Override
     public int getBestCostTime() {
       return bestCostTime_;
-    }
-
-    public static final int BEST_SCORE_FIELD_NUMBER = 2;
-    private int bestScore_ = 0;
-    /**
-     * <code>uint32 best_score = 2;</code>
-     * @return The bestScore.
-     */
-    @java.lang.Override
-    public int getBestScore() {
-      return bestScore_;
-    }
-
-    public static final int _AUTO_CHESS_EQUIP_ID_FIELD_NUMBER = 6;
-    private int AutoChessEquipId_ = 0;
-    /**
-     * <code>uint32 _auto_chess_equip_id = 6;</code>
-     * @return The autoChessEquipId.
-     */
-    @java.lang.Override
-    public int getAutoChessEquipId() {
-      return AutoChessEquipId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -237,51 +237,51 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (bestScore_ != 0) {
-        output.writeUInt32(2, bestScore_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(1, getSnapshot());
       }
       if (AutoChessEquipId_ != 0) {
-        output.writeUInt32(6, AutoChessEquipId_);
+        output.writeUInt32(2, AutoChessEquipId_);
       }
-      if (bestCostTime_ != 0) {
-        output.writeUInt32(7, bestCostTime_);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(4, getBestSnapshot());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getSnapshot());
+      if (bestScore_ != 0) {
+        output.writeUInt32(5, bestScore_);
       }
       if (isFinish_ != false) {
         output.writeBool(12, isFinish_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(15, getBestSnapshot());
+      if (bestCostTime_ != 0) {
+        output.writeUInt32(14, bestCostTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (bestScore_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, bestScore_);
+          .computeMessageSize(1, getSnapshot());
       }
       if (AutoChessEquipId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, AutoChessEquipId_);
+          .computeUInt32Size(2, AutoChessEquipId_);
       }
-      if (bestCostTime_ != 0) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, bestCostTime_);
+          .computeMessageSize(4, getBestSnapshot());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (bestScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getSnapshot());
+          .computeUInt32Size(5, bestScore_);
       }
       if (isFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(12, isFinish_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (bestCostTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getBestSnapshot());
+          .computeUInt32Size(14, bestCostTime_);
       }
       return size;
     }
@@ -312,19 +312,19 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         if (!getSnapshot()
             .equals(other.getSnapshot())) return false;
       }
+      if (getAutoChessEquipId()
+          != other.getAutoChessEquipId()) return false;
       if (hasBestSnapshot() != other.hasBestSnapshot()) return false;
       if (hasBestSnapshot()) {
         if (!getBestSnapshot()
             .equals(other.getBestSnapshot())) return false;
       }
+      if (getBestScore()
+          != other.getBestScore()) return false;
       if (getIsFinish()
           != other.getIsFinish()) return false;
       if (getBestCostTime()
           != other.getBestCostTime()) return false;
-      if (getBestScore()
-          != other.getBestScore()) return false;
-      if (getAutoChessEquipId()
-          != other.getAutoChessEquipId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -340,19 +340,19 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         hash = (37 * hash) + SNAPSHOT_FIELD_NUMBER;
         hash = (53 * hash) + getSnapshot().hashCode();
       }
+      hash = (37 * hash) + _AUTO_CHESS_EQUIP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAutoChessEquipId();
       if (hasBestSnapshot()) {
         hash = (37 * hash) + BEST_SNAPSHOT_FIELD_NUMBER;
         hash = (53 * hash) + getBestSnapshot().hashCode();
       }
+      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getBestScore();
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinish());
       hash = (37 * hash) + BEST_COST_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getBestCostTime();
-      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getBestScore();
-      hash = (37 * hash) + _AUTO_CHESS_EQUIP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAutoChessEquipId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -496,15 +496,15 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
           snapshotBuilder_.dispose();
           snapshotBuilder_ = null;
         }
+        AutoChessEquipId_ = 0;
         bestSnapshot_ = null;
         if (bestSnapshotBuilder_ != null) {
           bestSnapshotBuilder_.dispose();
           bestSnapshotBuilder_ = null;
         }
+        bestScore_ = 0;
         isFinish_ = false;
         bestCostTime_ = 0;
-        bestScore_ = 0;
-        AutoChessEquipId_ = 0;
         return this;
       }
 
@@ -546,22 +546,22 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.AutoChessEquipId_ = AutoChessEquipId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.bestSnapshot_ = bestSnapshotBuilder_ == null
               ? bestSnapshot_
               : bestSnapshotBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isFinish_ = isFinish_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.bestCostTime_ = bestCostTime_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.bestScore_ = bestScore_;
         }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.isFinish_ = isFinish_;
+        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.AutoChessEquipId_ = AutoChessEquipId_;
+          result.bestCostTime_ = bestCostTime_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -581,20 +581,20 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         if (other.hasSnapshot()) {
           mergeSnapshot(other.getSnapshot());
         }
+        if (other.getAutoChessEquipId() != 0) {
+          setAutoChessEquipId(other.getAutoChessEquipId());
+        }
         if (other.hasBestSnapshot()) {
           mergeBestSnapshot(other.getBestSnapshot());
+        }
+        if (other.getBestScore() != 0) {
+          setBestScore(other.getBestScore());
         }
         if (other.getIsFinish() != false) {
           setIsFinish(other.getIsFinish());
         }
         if (other.getBestCostTime() != 0) {
           setBestCostTime(other.getBestCostTime());
-        }
-        if (other.getBestScore() != 0) {
-          setBestScore(other.getBestScore());
-        }
-        if (other.getAutoChessEquipId() != 0) {
-          setAutoChessEquipId(other.getAutoChessEquipId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -620,40 +620,40 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 16: {
-                bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 16
-              case 48: {
-                AutoChessEquipId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 48
-              case 56: {
-                bestCostTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
-              case 82: {
+              case 10: {
                 input.readMessage(
                     internalGetSnapshotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
-              case 96: {
-                isFinish_ = input.readBool();
-                bitField0_ |= 0x00000004;
+              } // case 10
+              case 16: {
+                AutoChessEquipId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 96
-              case 122: {
+              } // case 16
+              case 34: {
                 input.readMessage(
                     internalGetBestSnapshotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 122
+              } // case 34
+              case 40: {
+                bestScore_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
+              case 96: {
+                isFinish_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
+              case 112: {
+                bestCostTime_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -675,14 +675,14 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder> snapshotBuilder_;
       /**
-       * <code>._RogueBallSnapshot snapshot = 10;</code>
+       * <code>._RogueBallSnapshot snapshot = 1;</code>
        * @return Whether the snapshot field is set.
        */
       public boolean hasSnapshot() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 10;</code>
+       * <code>._RogueBallSnapshot snapshot = 1;</code>
        * @return The snapshot.
        */
       public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot getSnapshot() {
@@ -693,7 +693,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 10;</code>
+       * <code>._RogueBallSnapshot snapshot = 1;</code>
        */
       public Builder setSnapshot(emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot value) {
         if (snapshotBuilder_ == null) {
@@ -707,7 +707,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 10;</code>
+       * <code>._RogueBallSnapshot snapshot = 1;</code>
        */
       public Builder setSnapshot(
           emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder builderForValue) {
@@ -721,7 +721,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 10;</code>
+       * <code>._RogueBallSnapshot snapshot = 1;</code>
        */
       public Builder mergeSnapshot(emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot value) {
         if (snapshotBuilder_ == null) {
@@ -742,7 +742,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 10;</code>
+       * <code>._RogueBallSnapshot snapshot = 1;</code>
        */
       public Builder clearSnapshot() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -755,7 +755,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 10;</code>
+       * <code>._RogueBallSnapshot snapshot = 1;</code>
        */
       public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder getSnapshotBuilder() {
         bitField0_ |= 0x00000001;
@@ -763,7 +763,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         return internalGetSnapshotFieldBuilder().getBuilder();
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 10;</code>
+       * <code>._RogueBallSnapshot snapshot = 1;</code>
        */
       public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder getSnapshotOrBuilder() {
         if (snapshotBuilder_ != null) {
@@ -774,7 +774,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>._RogueBallSnapshot snapshot = 10;</code>
+       * <code>._RogueBallSnapshot snapshot = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder> 
@@ -790,18 +790,50 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         return snapshotBuilder_;
       }
 
+      private int AutoChessEquipId_ ;
+      /**
+       * <code>uint32 _auto_chess_equip_id = 2;</code>
+       * @return The autoChessEquipId.
+       */
+      @java.lang.Override
+      public int getAutoChessEquipId() {
+        return AutoChessEquipId_;
+      }
+      /**
+       * <code>uint32 _auto_chess_equip_id = 2;</code>
+       * @param value The autoChessEquipId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAutoChessEquipId(int value) {
+
+        AutoChessEquipId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _auto_chess_equip_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAutoChessEquipId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        AutoChessEquipId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot bestSnapshot_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder> bestSnapshotBuilder_;
       /**
-       * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+       * <code>._RogueBallSnapshot best_snapshot = 4;</code>
        * @return Whether the bestSnapshot field is set.
        */
       public boolean hasBestSnapshot() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+       * <code>._RogueBallSnapshot best_snapshot = 4;</code>
        * @return The bestSnapshot.
        */
       public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot getBestSnapshot() {
@@ -812,7 +844,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+       * <code>._RogueBallSnapshot best_snapshot = 4;</code>
        */
       public Builder setBestSnapshot(emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot value) {
         if (bestSnapshotBuilder_ == null) {
@@ -821,12 +853,12 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         } else {
           bestSnapshotBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+       * <code>._RogueBallSnapshot best_snapshot = 4;</code>
        */
       public Builder setBestSnapshot(
           emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder builderForValue) {
@@ -835,16 +867,16 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         } else {
           bestSnapshotBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+       * <code>._RogueBallSnapshot best_snapshot = 4;</code>
        */
       public Builder mergeBestSnapshot(emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot value) {
         if (bestSnapshotBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             bestSnapshot_ != null &&
             bestSnapshot_ != emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.getDefaultInstance()) {
             getBestSnapshotBuilder().mergeFrom(value);
@@ -855,16 +887,16 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
           bestSnapshotBuilder_.mergeFrom(value);
         }
         if (bestSnapshot_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+       * <code>._RogueBallSnapshot best_snapshot = 4;</code>
        */
       public Builder clearBestSnapshot() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         bestSnapshot_ = null;
         if (bestSnapshotBuilder_ != null) {
           bestSnapshotBuilder_.dispose();
@@ -874,15 +906,15 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+       * <code>._RogueBallSnapshot best_snapshot = 4;</code>
        */
       public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder getBestSnapshotBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetBestSnapshotFieldBuilder().getBuilder();
       }
       /**
-       * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+       * <code>._RogueBallSnapshot best_snapshot = 4;</code>
        */
       public emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder getBestSnapshotOrBuilder() {
         if (bestSnapshotBuilder_ != null) {
@@ -893,7 +925,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>._RogueBallSnapshot best_snapshot = 15;</code>
+       * <code>._RogueBallSnapshot best_snapshot = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshot.Builder, emu.grasscutter.net.proto.RogueBallSnapshot._RogueBallSnapshotOrBuilder> 
@@ -907,6 +939,38 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
           bestSnapshot_ = null;
         }
         return bestSnapshotBuilder_;
+      }
+
+      private int bestScore_ ;
+      /**
+       * <code>uint32 best_score = 5;</code>
+       * @return The bestScore.
+       */
+      @java.lang.Override
+      public int getBestScore() {
+        return bestScore_;
+      }
+      /**
+       * <code>uint32 best_score = 5;</code>
+       * @param value The bestScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBestScore(int value) {
+
+        bestScore_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 best_score = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBestScore() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        bestScore_ = 0;
+        onChanged();
+        return this;
       }
 
       private boolean isFinish_ ;
@@ -926,7 +990,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
       public Builder setIsFinish(boolean value) {
 
         isFinish_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -935,7 +999,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         isFinish_ = false;
         onChanged();
         return this;
@@ -943,7 +1007,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
 
       private int bestCostTime_ ;
       /**
-       * <code>uint32 best_cost_time = 7;</code>
+       * <code>uint32 best_cost_time = 14;</code>
        * @return The bestCostTime.
        */
       @java.lang.Override
@@ -951,88 +1015,24 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
         return bestCostTime_;
       }
       /**
-       * <code>uint32 best_cost_time = 7;</code>
+       * <code>uint32 best_cost_time = 14;</code>
        * @param value The bestCostTime to set.
        * @return This builder for chaining.
        */
       public Builder setBestCostTime(int value) {
 
         bestCostTime_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 best_cost_time = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBestCostTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        bestCostTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int bestScore_ ;
-      /**
-       * <code>uint32 best_score = 2;</code>
-       * @return The bestScore.
-       */
-      @java.lang.Override
-      public int getBestScore() {
-        return bestScore_;
-      }
-      /**
-       * <code>uint32 best_score = 2;</code>
-       * @param value The bestScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBestScore(int value) {
-
-        bestScore_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 best_score = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBestScore() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        bestScore_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int AutoChessEquipId_ ;
-      /**
-       * <code>uint32 _auto_chess_equip_id = 6;</code>
-       * @return The autoChessEquipId.
-       */
-      @java.lang.Override
-      public int getAutoChessEquipId() {
-        return AutoChessEquipId_;
-      }
-      /**
-       * <code>uint32 _auto_chess_equip_id = 6;</code>
-       * @param value The autoChessEquipId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAutoChessEquipId(int value) {
-
-        AutoChessEquipId_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _auto_chess_equip_id = 6;</code>
+       * <code>uint32 best_cost_time = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAutoChessEquipId() {
+      public Builder clearBestCostTime() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        AutoChessEquipId_ = 0;
+        bestCostTime_ = 0;
         onChanged();
         return this;
       }
@@ -1104,11 +1104,11 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
     java.lang.String[] descriptorData = {
       "\n\031_RogueBallLevelInfo.proto\032\030_RogueBallS" +
       "napshot.proto\"\305\001\n\023_RogueBallLevelInfo\022%\n" +
-      "\010snapshot\030\n \001(\0132\023._RogueBallSnapshot\022*\n\r" +
-      "best_snapshot\030\017 \001(\0132\023._RogueBallSnapshot" +
-      "\022\021\n\tis_finish\030\014 \001(\010\022\026\n\016best_cost_time\030\007 " +
-      "\001(\r\022\022\n\nbest_score\030\002 \001(\r\022\034\n\024_auto_chess_e" +
-      "quip_id\030\006 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "\010snapshot\030\001 \001(\0132\023._RogueBallSnapshot\022\034\n\024" +
+      "_auto_chess_equip_id\030\002 \001(\r\022*\n\rbest_snaps" +
+      "hot\030\004 \001(\0132\023._RogueBallSnapshot\022\022\n\nbest_s" +
+      "core\030\005 \001(\r\022\021\n\tis_finish\030\014 \001(\010\022\026\n\016best_co" +
+      "st_time\030\016 \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1121,7 +1121,7 @@ public final class RogueBallLevelInfo extends com.google.protobuf.GeneratedFile 
     internal_static__RogueBallLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__RogueBallLevelInfo_descriptor,
-        new java.lang.String[] { "Snapshot", "BestSnapshot", "IsFinish", "BestCostTime", "BestScore", "AutoChessEquipId", });
+        new java.lang.String[] { "Snapshot", "AutoChessEquipId", "BestSnapshot", "BestScore", "IsFinish", "BestCostTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.RogueBallSnapshot.getDescriptor();
   }

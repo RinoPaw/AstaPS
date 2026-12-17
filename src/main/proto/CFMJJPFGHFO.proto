@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message CFMJJPFGHFO {
+  uint32 FNNLFPJFHNF = 1;
+  uint32 count = 2;
+  uint32 exp = 3;
+  uint32 rank = 4;
+  uint32 DCMKANNOLDE = 5;
+  bool FBNJBJEPBIE = 6;
+  bool HLFMNNGFCGH = 7;
+  bool is_unlocked = 8;
+  uint32 IEFEGGGCBHE = 9;
+}

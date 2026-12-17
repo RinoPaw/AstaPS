@@ -31,24 +31,28 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 uid = 4;</code>
-     * @return The uid.
-     */
-    int getUid();
-
-    /**
-     * <code>bool is_home = 3;</code>
+     * <code>bool is_home = 2;</code>
      * @return The isHome.
      */
     boolean getIsHome();
 
     /**
-     * <code>uint32 game_time = 9;</code>
+     * <code>uint32 game_time = 3;</code>
      * @return The gameTime.
      */
     int getGameTime();
+
+    /**
+     * <code>uint32 uid = 4;</code>
+     * @return The uid.
+     */
+    int getUid();
   }
   /**
+   * <pre>
+   * CmdId: 7538
+   * </pre>
+   *
    * Protobuf type {@code PlayerGameTimeNotify}
    */
   public static final class PlayerGameTimeNotify extends
@@ -90,6 +94,28 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.PlayerGameTimeNotifyOuterClass.PlayerGameTimeNotify.class, emu.grasscutter.net.proto.PlayerGameTimeNotifyOuterClass.PlayerGameTimeNotify.Builder.class);
     }
 
+    public static final int IS_HOME_FIELD_NUMBER = 2;
+    private boolean isHome_ = false;
+    /**
+     * <code>bool is_home = 2;</code>
+     * @return The isHome.
+     */
+    @java.lang.Override
+    public boolean getIsHome() {
+      return isHome_;
+    }
+
+    public static final int GAME_TIME_FIELD_NUMBER = 3;
+    private int gameTime_ = 0;
+    /**
+     * <code>uint32 game_time = 3;</code>
+     * @return The gameTime.
+     */
+    @java.lang.Override
+    public int getGameTime() {
+      return gameTime_;
+    }
+
     public static final int UID_FIELD_NUMBER = 4;
     private int uid_ = 0;
     /**
@@ -99,28 +125,6 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public int getUid() {
       return uid_;
-    }
-
-    public static final int IS_HOME_FIELD_NUMBER = 3;
-    private boolean isHome_ = false;
-    /**
-     * <code>bool is_home = 3;</code>
-     * @return The isHome.
-     */
-    @java.lang.Override
-    public boolean getIsHome() {
-      return isHome_;
-    }
-
-    public static final int GAME_TIME_FIELD_NUMBER = 9;
-    private int gameTime_ = 0;
-    /**
-     * <code>uint32 game_time = 9;</code>
-     * @return The gameTime.
-     */
-    @java.lang.Override
-    public int getGameTime() {
-      return gameTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,13 +142,13 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isHome_ != false) {
-        output.writeBool(3, isHome_);
+        output.writeBool(2, isHome_);
+      }
+      if (gameTime_ != 0) {
+        output.writeUInt32(3, gameTime_);
       }
       if (uid_ != 0) {
         output.writeUInt32(4, uid_);
-      }
-      if (gameTime_ != 0) {
-        output.writeUInt32(9, gameTime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +156,15 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (isHome_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isHome_);
+          .computeBoolSize(2, isHome_);
+      }
+      if (gameTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, gameTime_);
       }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, uid_);
-      }
-      if (gameTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, gameTime_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.PlayerGameTimeNotifyOuterClass.PlayerGameTimeNotify other = (emu.grasscutter.net.proto.PlayerGameTimeNotifyOuterClass.PlayerGameTimeNotify) obj;
 
-      if (getUid()
-          != other.getUid()) return false;
       if (getIsHome()
           != other.getIsHome()) return false;
       if (getGameTime()
           != other.getGameTime()) return false;
+      if (getUid()
+          != other.getUid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +207,13 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
       hash = (37 * hash) + IS_HOME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsHome());
       hash = (37 * hash) + GAME_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getGameTime();
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -308,6 +312,10 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7538
+     * </pre>
+     *
      * Protobuf type {@code PlayerGameTimeNotify}
      */
     public static final class Builder extends
@@ -341,9 +349,9 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        uid_ = 0;
         isHome_ = false;
         gameTime_ = 0;
+        uid_ = 0;
         return this;
       }
 
@@ -378,13 +386,13 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.PlayerGameTimeNotifyOuterClass.PlayerGameTimeNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.uid_ = uid_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isHome_ = isHome_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.gameTime_ = gameTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.uid_ = uid_;
         }
       }
 
@@ -400,14 +408,14 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerGameTimeNotifyOuterClass.PlayerGameTimeNotify other) {
         if (other == emu.grasscutter.net.proto.PlayerGameTimeNotifyOuterClass.PlayerGameTimeNotify.getDefaultInstance()) return this;
-        if (other.getUid() != 0) {
-          setUid(other.getUid());
-        }
         if (other.getIsHome() != false) {
           setIsHome(other.getIsHome());
         }
         if (other.getGameTime() != 0) {
           setGameTime(other.getGameTime());
+        }
+        if (other.getUid() != 0) {
+          setUid(other.getUid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,21 +441,21 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 16: {
                 isHome_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 24: {
+                gameTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 24
               case 32: {
                 uid_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 32
-              case 72: {
-                gameTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 72
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,6 +472,70 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       private int bitField0_;
+
+      private boolean isHome_ ;
+      /**
+       * <code>bool is_home = 2;</code>
+       * @return The isHome.
+       */
+      @java.lang.Override
+      public boolean getIsHome() {
+        return isHome_;
+      }
+      /**
+       * <code>bool is_home = 2;</code>
+       * @param value The isHome to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsHome(boolean value) {
+
+        isHome_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_home = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsHome() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isHome_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int gameTime_ ;
+      /**
+       * <code>uint32 game_time = 3;</code>
+       * @return The gameTime.
+       */
+      @java.lang.Override
+      public int getGameTime() {
+        return gameTime_;
+      }
+      /**
+       * <code>uint32 game_time = 3;</code>
+       * @param value The gameTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGameTime(int value) {
+
+        gameTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 game_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGameTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        gameTime_ = 0;
+        onChanged();
+        return this;
+      }
 
       private int uid_ ;
       /**
@@ -482,7 +554,7 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
       public Builder setUid(int value) {
 
         uid_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -491,72 +563,8 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearUid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        uid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isHome_ ;
-      /**
-       * <code>bool is_home = 3;</code>
-       * @return The isHome.
-       */
-      @java.lang.Override
-      public boolean getIsHome() {
-        return isHome_;
-      }
-      /**
-       * <code>bool is_home = 3;</code>
-       * @param value The isHome to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsHome(boolean value) {
-
-        isHome_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_home = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsHome() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isHome_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int gameTime_ ;
-      /**
-       * <code>uint32 game_time = 9;</code>
-       * @return The gameTime.
-       */
-      @java.lang.Override
-      public int getGameTime() {
-        return gameTime_;
-      }
-      /**
-       * <code>uint32 game_time = 9;</code>
-       * @param value The gameTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGameTime(int value) {
-
-        gameTime_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 game_time = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGameTime() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        gameTime_ = 0;
+        uid_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +635,8 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032PlayerGameTimeNotify.proto\"G\n\024PlayerGa" +
-      "meTimeNotify\022\013\n\003uid\030\004 \001(\r\022\017\n\007is_home\030\003 \001" +
-      "(\010\022\021\n\tgame_time\030\t \001(\rB\033\n\031emu.grasscutter" +
+      "meTimeNotify\022\017\n\007is_home\030\002 \001(\010\022\021\n\tgame_ti" +
+      "me\030\003 \001(\r\022\013\n\003uid\030\004 \001(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class PlayerGameTimeNotifyOuterClass extends com.google.protobuf.Ge
     internal_static_PlayerGameTimeNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerGameTimeNotify_descriptor,
-        new java.lang.String[] { "Uid", "IsHome", "GameTime", });
+        new java.lang.String[] { "IsHome", "GameTime", "Uid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

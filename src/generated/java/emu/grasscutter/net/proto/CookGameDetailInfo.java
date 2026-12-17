@@ -31,27 +31,27 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB> 
+    java.util.List<emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry> 
         getLevelInfoListList();
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB getLevelInfoList(int index);
+    emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry getLevelInfoList(int index);
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCBOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCBOrBuilder getLevelInfoListOrBuilder(
+    emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,630 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
               emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.class, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.Builder.class);
     }
 
+    public interface LevelInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_CookGameDetailInfo.LevelInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+
+      /**
+       * <code>bool is_finish = 3;</code>
+       * @return The isFinish.
+       */
+      boolean getIsFinish();
+    }
+    /**
+     * Protobuf type {@code _CookGameDetailInfo.LevelInfoEntry}
+     */
+    public static final class LevelInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_CookGameDetailInfo.LevelInfoEntry)
+        LevelInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelInfoEntry");
+      }
+      // Use LevelInfoEntry.newBuilder() to construct.
+      private LevelInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelInfoEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.CookGameDetailInfo.internal_static__CookGameDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.CookGameDetailInfo.internal_static__CookGameDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.CookGameDetailInfo.internal_static__CookGameDetailInfo_LevelInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder.class);
+      }
+
+      public static final int LEVEL_ID_FIELD_NUMBER = 1;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 2;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      public static final int IS_FINISH_FIELD_NUMBER = 3;
+      private boolean isFinish_ = false;
+      /**
+       * <code>bool is_finish = 3;</code>
+       * @return The isFinish.
+       */
+      @java.lang.Override
+      public boolean getIsFinish() {
+        return isFinish_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (levelId_ != 0) {
+          output.writeUInt32(1, levelId_);
+        }
+        if (isOpen_ != false) {
+          output.writeBool(2, isOpen_);
+        }
+        if (isFinish_ != false) {
+          output.writeBool(3, isFinish_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, levelId_);
+        }
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(2, isOpen_);
+        }
+        if (isFinish_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(3, isFinish_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry other = (emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry) obj;
+
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (getIsFinish()
+            != other.getIsFinish()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsFinish());
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _CookGameDetailInfo.LevelInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_CookGameDetailInfo.LevelInfoEntry)
+          emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.CookGameDetailInfo.internal_static__CookGameDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.CookGameDetailInfo.internal_static__CookGameDetailInfo_LevelInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          levelId_ = 0;
+          isOpen_ = false;
+          isFinish_ = false;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.CookGameDetailInfo.internal_static__CookGameDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry build() {
+          emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry result = new emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.levelId_ = levelId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.isFinish_ = isFinish_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.getDefaultInstance()) return this;
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          if (other.getIsFinish() != false) {
+            setIsFinish(other.getIsFinish());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  isFinish_ = input.readBool();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        private boolean isFinish_ ;
+        /**
+         * <code>bool is_finish = 3;</code>
+         * @return The isFinish.
+         */
+        @java.lang.Override
+        public boolean getIsFinish() {
+          return isFinish_;
+        }
+        /**
+         * <code>bool is_finish = 3;</code>
+         * @param value The isFinish to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsFinish(boolean value) {
+
+          isFinish_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_finish = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsFinish() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          isFinish_ = false;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_CookGameDetailInfo.LevelInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_CookGameDetailInfo.LevelInfoEntry)
+      private static final emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelInfoEntry>() {
+        @java.lang.Override
+        public LevelInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB> levelInfoList_;
+    private java.util.List<emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry> levelInfoList_;
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB> getLevelInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCBOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB getLevelInfoList(int index) {
+    public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+     * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCBOrBuilder getLevelInfoListOrBuilder(
+    public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
     }
@@ -458,9 +1045,9 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB m =
+                emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.parser(),
+                        emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.parser(),
                         extensionRegistry);
                 if (levelInfoListBuilder_ == null) {
                   ensureLevelInfoListIsMutable();
@@ -487,22 +1074,22 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB> levelInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB>(levelInfoList_);
+          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry>(levelInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCBOrBuilder> levelInfoListBuilder_;
+          emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB> getLevelInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelInfoList_);
         } else {
@@ -510,7 +1097,7 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,9 +1107,9 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB getLevelInfoList(int index) {
+      public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);
         } else {
@@ -530,10 +1117,10 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB value) {
+          int index, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -545,10 +1132,10 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.set(index, builderForValue.build());
@@ -559,9 +1146,9 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public Builder addLevelInfoList(emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB value) {
+      public Builder addLevelInfoList(emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -573,10 +1160,10 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB value) {
+          int index, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -588,10 +1175,10 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder builderForValue) {
+          emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(builderForValue.build());
@@ -602,10 +1189,10 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(index, builderForValue.build());
@@ -616,10 +1203,10 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addAllLevelInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry> values) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1218,7 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +1231,7 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,16 +1244,16 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder getLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCBOrBuilder getLevelInfoListOrBuilder(
+      public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
           int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);  } else {
@@ -674,9 +1261,9 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCBOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder> 
            getLevelInfoListOrBuilderList() {
         if (levelInfoListBuilder_ != null) {
           return levelInfoListBuilder_.getMessageOrBuilderList();
@@ -685,33 +1272,33 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder addLevelInfoListBuilder() {
+      public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.getDefaultInstance());
+            emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder addLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.getDefaultInstance());
+            index, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .NIMJOPLLFCB level_info_list = 1;</code>
+       * <code>repeated ._CookGameDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder> 
            getLevelInfoListBuilderList() {
         return internalGetLevelInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCBOrBuilder> 
+          emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder> 
           internalGetLevelInfoListFieldBuilder() {
         if (levelInfoListBuilder_ == null) {
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCB.Builder, emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.NIMJOPLLFCBOrBuilder>(
+              emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.CookGameDetailInfo._CookGameDetailInfo.LevelInfoEntryOrBuilder>(
                   levelInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +1364,11 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__CookGameDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__CookGameDetailInfo_LevelInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__CookGameDetailInfo_LevelInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,15 +1378,16 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\031_CookGameDetailInfo.proto\032\021NIMJOPLLFCB" +
-      ".proto\"<\n\023_CookGameDetailInfo\022%\n\017level_i" +
-      "nfo_list\030\001 \003(\0132\014.NIMJOPLLFCBB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "\n\031_CookGameDetailInfo.proto\"\233\001\n\023_CookGam" +
+      "eDetailInfo\022<\n\017level_info_list\030\001 \003(\0132#._" +
+      "CookGameDetailInfo.LevelInfoEntry\032F\n\016Lev" +
+      "elInfoEntry\022\020\n\010level_id\030\001 \001(\r\022\017\n\007is_open" +
+      "\030\002 \001(\010\022\021\n\tis_finish\030\003 \001(\010B\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.getDescriptor(),
         });
     internal_static__CookGameDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -802,8 +1395,13 @@ public final class CookGameDetailInfo extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__CookGameDetailInfo_descriptor,
         new java.lang.String[] { "LevelInfoList", });
+    internal_static__CookGameDetailInfo_LevelInfoEntry_descriptor =
+      internal_static__CookGameDetailInfo_descriptor.getNestedType(0);
+    internal_static__CookGameDetailInfo_LevelInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__CookGameDetailInfo_LevelInfoEntry_descriptor,
+        new java.lang.String[] { "LevelId", "IsOpen", "IsFinish", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.NIMJOPLLFCBOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

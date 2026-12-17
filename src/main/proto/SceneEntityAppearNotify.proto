@@ -5,8 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "SceneEntityInfo.proto";
 import "VisionType.proto";
 
+// CmdId: 23648
 message SceneEntityAppearNotify {
-  repeated SceneEntityInfo entity_list = 2;
-  VisionType appear_type = 9;
-  uint32 param = 1;
+  repeated SceneEntityInfo entity_list = 7;
+  VisionType appear_type = 11;
+  uint32 param = 14;
 }

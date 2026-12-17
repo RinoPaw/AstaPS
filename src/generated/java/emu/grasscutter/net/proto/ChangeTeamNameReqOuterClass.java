@@ -31,24 +31,28 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string team_name = 8;</code>
+     * <code>string team_name = 3;</code>
      * @return The teamName.
      */
     java.lang.String getTeamName();
     /**
-     * <code>string team_name = 8;</code>
+     * <code>string team_name = 3;</code>
      * @return The bytes for teamName.
      */
     com.google.protobuf.ByteString
         getTeamNameBytes();
 
     /**
-     * <code>int32 team_id = 2;</code>
+     * <code>int32 team_id = 10;</code>
      * @return The teamId.
      */
     int getTeamId();
   }
   /**
+   * <pre>
+   * CmdId: 1300
+   * </pre>
+   *
    * Protobuf type {@code ChangeTeamNameReq}
    */
   public static final class ChangeTeamNameReq extends
@@ -91,11 +95,11 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.ChangeTeamNameReqOuterClass.ChangeTeamNameReq.class, emu.grasscutter.net.proto.ChangeTeamNameReqOuterClass.ChangeTeamNameReq.Builder.class);
     }
 
-    public static final int TEAM_NAME_FIELD_NUMBER = 8;
+    public static final int TEAM_NAME_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object teamName_ = "";
     /**
-     * <code>string team_name = 8;</code>
+     * <code>string team_name = 3;</code>
      * @return The teamName.
      */
     @java.lang.Override
@@ -112,7 +116,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
       }
     }
     /**
-     * <code>string team_name = 8;</code>
+     * <code>string team_name = 3;</code>
      * @return The bytes for teamName.
      */
     @java.lang.Override
@@ -130,10 +134,10 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
       }
     }
 
-    public static final int TEAM_ID_FIELD_NUMBER = 2;
+    public static final int TEAM_ID_FIELD_NUMBER = 10;
     private int teamId_ = 0;
     /**
-     * <code>int32 team_id = 2;</code>
+     * <code>int32 team_id = 10;</code>
      * @return The teamId.
      */
     @java.lang.Override
@@ -155,22 +159,22 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (teamId_ != 0) {
-        output.writeInt32(2, teamId_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(teamName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 8, teamName_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, teamName_);
+      }
+      if (teamId_ != 0) {
+        output.writeInt32(10, teamId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(teamName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, teamName_);
+      }
       if (teamId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(2, teamId_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(teamName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, teamName_);
+          .computeInt32Size(10, teamId_);
       }
       return size;
     }
@@ -313,6 +317,10 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1300
+     * </pre>
+     *
      * Protobuf type {@code ChangeTeamNameReq}
      */
     public static final class Builder extends
@@ -433,16 +441,16 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 16: {
-                teamId_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 66: {
+              case 26: {
                 teamName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
+              } // case 26
+              case 80: {
+                teamId_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -462,7 +470,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
 
       private java.lang.Object teamName_ = "";
       /**
-       * <code>string team_name = 8;</code>
+       * <code>string team_name = 3;</code>
        * @return The teamName.
        */
       public java.lang.String getTeamName() {
@@ -478,7 +486,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string team_name = 8;</code>
+       * <code>string team_name = 3;</code>
        * @return The bytes for teamName.
        */
       public com.google.protobuf.ByteString
@@ -495,7 +503,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>string team_name = 8;</code>
+       * <code>string team_name = 3;</code>
        * @param value The teamName to set.
        * @return This builder for chaining.
        */
@@ -508,7 +516,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string team_name = 8;</code>
+       * <code>string team_name = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearTeamName() {
@@ -518,7 +526,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>string team_name = 8;</code>
+       * <code>string team_name = 3;</code>
        * @param value The bytes for teamName to set.
        * @return This builder for chaining.
        */
@@ -534,7 +542,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
 
       private int teamId_ ;
       /**
-       * <code>int32 team_id = 2;</code>
+       * <code>int32 team_id = 10;</code>
        * @return The teamId.
        */
       @java.lang.Override
@@ -542,7 +550,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
         return teamId_;
       }
       /**
-       * <code>int32 team_id = 2;</code>
+       * <code>int32 team_id = 10;</code>
        * @param value The teamId to set.
        * @return This builder for chaining.
        */
@@ -554,7 +562,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>int32 team_id = 2;</code>
+       * <code>int32 team_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTeamId() {
@@ -630,7 +638,7 @@ public final class ChangeTeamNameReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027ChangeTeamNameReq.proto\"7\n\021ChangeTeamN" +
-      "ameReq\022\021\n\tteam_name\030\010 \001(\t\022\017\n\007team_id\030\002 \001" +
+      "ameReq\022\021\n\tteam_name\030\003 \001(\t\022\017\n\007team_id\030\n \001" +
       "(\005B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

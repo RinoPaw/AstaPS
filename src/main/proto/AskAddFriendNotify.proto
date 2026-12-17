@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "FriendBrief.proto";
 
+// CmdId: 6836
 message AskAddFriendNotify {
-  FriendBrief target_friend_brief = 11;
-  uint32 target_uid = 2;
+  FriendBrief target_friend_brief = 1;
+  uint32 target_uid = 11;
 }

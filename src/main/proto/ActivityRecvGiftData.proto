@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ProfilePicture.proto";
+
+message ActivityRecvGiftData {
+  fixed64 accept_time = 2;
+  string remark_name = 3;
+  bool _is_gift_received = 5;
+  ProfilePicture profile_picture = 6;
+  map<uint32, uint32> gift_num_map = 7;
+  string nickname = 9;
+  uint32 uid = 11;
+  fixed64 _recv_time = 15;
+}

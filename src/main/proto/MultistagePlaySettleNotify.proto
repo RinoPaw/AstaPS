@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InBattleChessSettleInfo.proto";
+import "InBattleIrodoriChessSettleInfo.proto";
+import "InBattleMechanicusSettleInfo.proto";
+
+// CmdId: 25657
+message MultistagePlaySettleNotify {
+  uint32 group_id = 2;
+  uint32 play_index = 12;
+  oneof detail {
+    InBattleIrodoriChessSettleInfo irodori_chess_settle_info = 1077;
+    InBattleChessSettleInfo chess_settle_info = 1124;
+    InBattleMechanicusSettleInfo mechanicus_settle_info = 1653;
+  }
+}

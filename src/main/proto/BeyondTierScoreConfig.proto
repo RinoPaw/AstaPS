@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondTierScoreConfig {
+  int32 ADKIGHIJGDF = 1;
+  int32 FMMDCIAMDOM = 2;
+  int32 PGEBPIOKNOG = 3;
+  int32 EPMFKLNMFFB = 4;
+  int32 IMEMOPNGDPC = 5;
+}

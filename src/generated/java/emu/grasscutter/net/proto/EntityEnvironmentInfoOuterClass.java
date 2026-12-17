@@ -31,16 +31,16 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 climate_area_id = 2;</code>
-     * @return The climateAreaId.
-     */
-    int getClimateAreaId();
-
-    /**
      * <code>uint32 json_climate_type = 1;</code>
      * @return The jsonClimateType.
      */
     int getJsonClimateType();
+
+    /**
+     * <code>uint32 climate_area_id = 2;</code>
+     * @return The climateAreaId.
+     */
+    int getClimateAreaId();
   }
   /**
    * Protobuf type {@code EntityEnvironmentInfo}
@@ -84,17 +84,6 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.class, emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.Builder.class);
     }
 
-    public static final int CLIMATE_AREA_ID_FIELD_NUMBER = 2;
-    private int climateAreaId_ = 0;
-    /**
-     * <code>uint32 climate_area_id = 2;</code>
-     * @return The climateAreaId.
-     */
-    @java.lang.Override
-    public int getClimateAreaId() {
-      return climateAreaId_;
-    }
-
     public static final int JSON_CLIMATE_TYPE_FIELD_NUMBER = 1;
     private int jsonClimateType_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public int getJsonClimateType() {
       return jsonClimateType_;
+    }
+
+    public static final int CLIMATE_AREA_ID_FIELD_NUMBER = 2;
+    private int climateAreaId_ = 0;
+    /**
+     * <code>uint32 climate_area_id = 2;</code>
+     * @return The climateAreaId.
+     */
+    @java.lang.Override
+    public int getClimateAreaId() {
+      return climateAreaId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo other = (emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo) obj;
 
-      if (getClimateAreaId()
-          != other.getClimateAreaId()) return false;
       if (getJsonClimateType()
           != other.getJsonClimateType()) return false;
+      if (getClimateAreaId()
+          != other.getClimateAreaId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CLIMATE_AREA_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getClimateAreaId();
       hash = (37 * hash) + JSON_CLIMATE_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getJsonClimateType();
+      hash = (37 * hash) + CLIMATE_AREA_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getClimateAreaId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        climateAreaId_ = 0;
         jsonClimateType_ = 0;
+        climateAreaId_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.climateAreaId_ = climateAreaId_;
+          result.jsonClimateType_ = jsonClimateType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.jsonClimateType_ = jsonClimateType_;
+          result.climateAreaId_ = climateAreaId_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo other) {
         if (other == emu.grasscutter.net.proto.EntityEnvironmentInfoOuterClass.EntityEnvironmentInfo.getDefaultInstance()) return this;
-        if (other.getClimateAreaId() != 0) {
-          setClimateAreaId(other.getClimateAreaId());
-        }
         if (other.getJsonClimateType() != 0) {
           setJsonClimateType(other.getJsonClimateType());
+        }
+        if (other.getClimateAreaId() != 0) {
+          setClimateAreaId(other.getClimateAreaId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 jsonClimateType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 climateAreaId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private int climateAreaId_ ;
-      /**
-       * <code>uint32 climate_area_id = 2;</code>
-       * @return The climateAreaId.
-       */
-      @java.lang.Override
-      public int getClimateAreaId() {
-        return climateAreaId_;
-      }
-      /**
-       * <code>uint32 climate_area_id = 2;</code>
-       * @param value The climateAreaId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClimateAreaId(int value) {
-
-        climateAreaId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 climate_area_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClimateAreaId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        climateAreaId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int jsonClimateType_ ;
       /**
        * <code>uint32 json_climate_type = 1;</code>
@@ -473,7 +441,7 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
       public Builder setJsonClimateType(int value) {
 
         jsonClimateType_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearJsonClimateType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         jsonClimateType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int climateAreaId_ ;
+      /**
+       * <code>uint32 climate_area_id = 2;</code>
+       * @return The climateAreaId.
+       */
+      @java.lang.Override
+      public int getClimateAreaId() {
+        return climateAreaId_;
+      }
+      /**
+       * <code>uint32 climate_area_id = 2;</code>
+       * @param value The climateAreaId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClimateAreaId(int value) {
+
+        climateAreaId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 climate_area_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClimateAreaId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        climateAreaId_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033EntityEnvironmentInfo.proto\"K\n\025EntityE" +
-      "nvironmentInfo\022\027\n\017climate_area_id\030\002 \001(\r\022" +
-      "\031\n\021json_climate_type\030\001 \001(\rB\033\n\031emu.grassc" +
+      "nvironmentInfo\022\031\n\021json_climate_type\030\001 \001(" +
+      "\r\022\027\n\017climate_area_id\030\002 \001(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class EntityEnvironmentInfoOuterClass extends com.google.protobuf.G
     internal_static_EntityEnvironmentInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EntityEnvironmentInfo_descriptor,
-        new java.lang.String[] { "ClimateAreaId", "JsonClimateType", });
+        new java.lang.String[] { "JsonClimateType", "ClimateAreaId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "BeyondLocalClientFrogprintParamValueVector3ListDataOuterClass";
+
+import "BeyondVector3Config.proto";
+
+message BeyondLocalClientFrogprintParamValueVector3ListData {
+  repeated BeyondVector3Config value_list = 1;
+}

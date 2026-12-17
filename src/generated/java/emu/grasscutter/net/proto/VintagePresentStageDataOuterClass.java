@@ -31,6 +31,24 @@ public final class VintagePresentStageDataOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
+     * <code>bool is_finish = 3;</code>
+     * @return The isFinish.
+     */
+    boolean getIsFinish();
+
+    /**
      * <code>map&lt;uint32, .VintagePresentLevelData&gt; present_level_map = 4;</code>
      */
     int getPresentLevelMapCount();
@@ -65,28 +83,10 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
         int key);
 
     /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
-
-    /**
      * <code>uint32 open_time = 5;</code>
      * @return The openTime.
      */
     int getOpenTime();
-
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
-
-    /**
-     * <code>bool is_finish = 3;</code>
-     * @return The isFinish.
-     */
-    boolean getIsFinish();
   }
   /**
    * Protobuf type {@code VintagePresentStageData}
@@ -140,6 +140,39 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
       return emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.internal_static_VintagePresentStageData_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData.class, emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData.Builder.class);
+    }
+
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
+    public static final int IS_FINISH_FIELD_NUMBER = 3;
+    private boolean isFinish_ = false;
+    /**
+     * <code>bool is_finish = 3;</code>
+     * @return The isFinish.
+     */
+    @java.lang.Override
+    public boolean getIsFinish() {
+      return isFinish_;
     }
 
     public static final int PRESENT_LEVEL_MAP_FIELD_NUMBER = 4;
@@ -221,17 +254,6 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
       return map.get(key);
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
     public static final int OPEN_TIME_FIELD_NUMBER = 5;
     private int openTime_ = 0;
     /**
@@ -241,28 +263,6 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
     @java.lang.Override
     public int getOpenTime() {
       return openTime_;
-    }
-
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
-    public static final int IS_FINISH_FIELD_NUMBER = 3;
-    private boolean isFinish_ = false;
-    /**
-     * <code>bool is_finish = 3;</code>
-     * @return The isFinish.
-     */
-    @java.lang.Override
-    public boolean getIsFinish() {
-      return isFinish_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -351,16 +351,16 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
       }
       emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData other = (emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData) obj;
 
-      if (!internalGetPresentLevelMap().equals(
-          other.internalGetPresentLevelMap())) return false;
       if (getStageId()
           != other.getStageId()) return false;
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (getIsFinish()
           != other.getIsFinish()) return false;
+      if (!internalGetPresentLevelMap().equals(
+          other.internalGetPresentLevelMap())) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -372,20 +372,20 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetPresentLevelMap().getMap().isEmpty()) {
-        hash = (37 * hash) + PRESENT_LEVEL_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetPresentLevelMap().hashCode();
-      }
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinish());
+      if (!internalGetPresentLevelMap().getMap().isEmpty()) {
+        hash = (37 * hash) + PRESENT_LEVEL_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetPresentLevelMap().hashCode();
+      }
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -539,11 +539,11 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutablePresentLevelMap().clear();
         stageId_ = 0;
-        openTime_ = 0;
         isOpen_ = false;
         isFinish_ = false;
+        internalGetMutablePresentLevelMap().clear();
+        openTime_ = 0;
         return this;
       }
 
@@ -578,19 +578,19 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
       private void buildPartial0(emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.presentLevelMap_ = internalGetPresentLevelMap().build(PresentLevelMapDefaultEntryHolder.defaultEntry);
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.stageId_ = stageId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.openTime_ = openTime_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isFinish_ = isFinish_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.presentLevelMap_ = internalGetPresentLevelMap().build(PresentLevelMapDefaultEntryHolder.defaultEntry);
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.openTime_ = openTime_;
         }
       }
 
@@ -606,20 +606,20 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData other) {
         if (other == emu.grasscutter.net.proto.VintagePresentStageDataOuterClass.VintagePresentStageData.getDefaultInstance()) return this;
-        internalGetMutablePresentLevelMap().mergeFrom(
-            other.internalGetPresentLevelMap());
-        bitField0_ |= 0x00000001;
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
-        }
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
         if (other.getIsFinish() != false) {
           setIsFinish(other.getIsFinish());
+        }
+        internalGetMutablePresentLevelMap().mergeFrom(
+            other.internalGetPresentLevelMap());
+        bitField0_ |= 0x00000008;
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -647,17 +647,17 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
@@ -666,12 +666,12 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
                     PresentLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutablePresentLevelMap().ensureBuilderMap().put(
                     presentLevelMap__.getKey(), presentLevelMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 40: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -690,6 +690,102 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
         return this;
       }
       private int bitField0_;
+
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isFinish_ ;
+      /**
+       * <code>bool is_finish = 3;</code>
+       * @return The isFinish.
+       */
+      @java.lang.Override
+      public boolean getIsFinish() {
+        return isFinish_;
+      }
+      /**
+       * <code>bool is_finish = 3;</code>
+       * @param value The isFinish to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFinish(boolean value) {
+
+        isFinish_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_finish = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsFinish() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isFinish_ = false;
+        onChanged();
+        return this;
+      }
 
       private static final class PresentLevelMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelDataOrBuilder, emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData> {
         @java.lang.Override
@@ -719,7 +815,7 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
         if (presentLevelMap_ == null) {
           presentLevelMap_ = new com.google.protobuf.MapFieldBuilder<>(presentLevelMapConverter);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return presentLevelMap_;
       }
@@ -777,7 +873,7 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
         return presentLevelMapConverter.build(map.get(key));
       }
       public Builder clearPresentLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         internalGetMutablePresentLevelMap().clear();
         return this;
       }
@@ -797,7 +893,7 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData>
           getMutablePresentLevelMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         return internalGetMutablePresentLevelMap().ensureMessageMap();
       }
       /**
@@ -810,7 +906,7 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutablePresentLevelMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
@@ -824,7 +920,7 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
         }
         internalGetMutablePresentLevelMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
@@ -845,38 +941,6 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
         return (emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelData.Builder) entry;
       }
 
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        stageId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int openTime_ ;
       /**
        * <code>uint32 open_time = 5;</code>
@@ -894,7 +958,7 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
       public Builder setOpenTime(int value) {
 
         openTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -903,72 +967,8 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
        * @return This builder for chaining.
        */
       public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        openTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isFinish_ ;
-      /**
-       * <code>bool is_finish = 3;</code>
-       * @return The isFinish.
-       */
-      @java.lang.Override
-      public boolean getIsFinish() {
-        return isFinish_;
-      }
-      /**
-       * <code>bool is_finish = 3;</code>
-       * @param value The isFinish to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsFinish(boolean value) {
-
-        isFinish_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_finish = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsFinish() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        isFinish_ = false;
+        openTime_ = 0;
         onChanged();
         return this;
       }
@@ -1045,10 +1045,10 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
     java.lang.String[] descriptorData = {
       "\n\035VintagePresentStageData.proto\032\035Vintage" +
       "PresentLevelData.proto\"\376\001\n\027VintagePresen" +
-      "tStageData\022H\n\021present_level_map\030\004 \003(\0132-." +
-      "VintagePresentStageData.PresentLevelMapE" +
-      "ntry\022\020\n\010stage_id\030\001 \001(\r\022\021\n\topen_time\030\005 \001(" +
-      "\r\022\017\n\007is_open\030\002 \001(\010\022\021\n\tis_finish\030\003 \001(\010\032P\n" +
+      "tStageData\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007is_open\030" +
+      "\002 \001(\010\022\021\n\tis_finish\030\003 \001(\010\022H\n\021present_leve" +
+      "l_map\030\004 \003(\0132-.VintagePresentStageData.Pr" +
+      "esentLevelMapEntry\022\021\n\topen_time\030\005 \001(\r\032P\n" +
       "\024PresentLevelMapEntry\022\013\n\003key\030\001 \001(\r\022\'\n\005va" +
       "lue\030\002 \001(\0132\030.VintagePresentLevelData:\0028\001B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
@@ -1063,7 +1063,7 @@ emu.grasscutter.net.proto.VintagePresentLevelDataOuterClass.VintagePresentLevelD
     internal_static_VintagePresentStageData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VintagePresentStageData_descriptor,
-        new java.lang.String[] { "PresentLevelMap", "StageId", "OpenTime", "IsOpen", "IsFinish", });
+        new java.lang.String[] { "StageId", "IsOpen", "IsFinish", "PresentLevelMap", "OpenTime", });
     internal_static_VintagePresentStageData_PresentLevelMapEntry_descriptor =
       internal_static_VintagePresentStageData_descriptor.getNestedType(0);
     internal_static_VintagePresentStageData_PresentLevelMapEntry_fieldAccessorTable = new

@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "AbilityAppliedAbility.proto";
 
 message AbilityMetaAddAbility {
-  AbilityAppliedAbility ability = 15;
+  AbilityAppliedAbility ability = 2;
 }

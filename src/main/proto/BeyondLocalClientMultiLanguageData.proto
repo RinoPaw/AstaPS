@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalClientMultiLanguageSubInfoData.proto";
+
+message BeyondLocalClientMultiLanguageData {
+  string original_string = 1;
+  uint32 hash_code = 2;
+  repeated BeyondLocalClientMultiLanguageSubInfoData info_list = 3;
+  bool PAFDDPOGJHN = 4;
+  repeated uint32 source_list = 501;
+}

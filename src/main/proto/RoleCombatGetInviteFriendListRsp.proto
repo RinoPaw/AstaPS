@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FriendBrief.proto";
+import "Uint32Pair.proto";
+
+// CmdId: 6031
+message RoleCombatGetInviteFriendListRsp {
+  message RoleCombatInviteFriendInfo {
+    repeated Uint32Pair ELKLBOFLIAH = 10;
+    FriendBrief _friend_brief = 12;
+  }
+  int32 retcode = 8;
+  repeated RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo friend_list = 13;
+}

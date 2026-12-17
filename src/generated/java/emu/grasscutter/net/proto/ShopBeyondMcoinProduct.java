@@ -31,18 +31,6 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string price_tier = 2;</code>
-     * @return The priceTier.
-     */
-    java.lang.String getPriceTier();
-    /**
-     * <code>string price_tier = 2;</code>
-     * @return The bytes for priceTier.
-     */
-    com.google.protobuf.ByteString
-        getPriceTierBytes();
-
-    /**
      * <code>string product_id = 1;</code>
      * @return The productId.
      */
@@ -55,34 +43,46 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
         getProductIdBytes();
 
     /**
-     * <code>uint32 DKDDEIFPLBD = 5;</code>
-     * @return The dKDDEIFPLBD.
+     * <code>string price_tier = 2;</code>
+     * @return The priceTier.
      */
-    int getDKDDEIFPLBD();
+    java.lang.String getPriceTier();
+    /**
+     * <code>string price_tier = 2;</code>
+     * @return The bytes for priceTier.
+     */
+    com.google.protobuf.ByteString
+        getPriceTierBytes();
+
+    /**
+     * <code>uint32 KEDNLKFGJAK = 3;</code>
+     * @return The kEDNLKFGJAK.
+     */
+    int getKEDNLKFGJAK();
+
+    /**
+     * <code>uint32 GFLMMMDHJOE = 4;</code>
+     * @return The gFLMMMDHJOE.
+     */
+    int getGFLMMMDHJOE();
+
+    /**
+     * <code>uint32 DFOIOBDPFHE = 5;</code>
+     * @return The dFOIOBDPFHE.
+     */
+    int getDFOIOBDPFHE();
+
+    /**
+     * <code>uint32 CLEBPNCCEJH = 6;</code>
+     * @return The cLEBPNCCEJH.
+     */
+    int getCLEBPNCCEJH();
 
     /**
      * <code>uint32 buy_times = 7;</code>
      * @return The buyTimes.
      */
     int getBuyTimes();
-
-    /**
-     * <code>uint32 NGHGJCHPGFL = 4;</code>
-     * @return The nGHGJCHPGFL.
-     */
-    int getNGHGJCHPGFL();
-
-    /**
-     * <code>uint32 OOBJLKGFDMJ = 6;</code>
-     * @return The oOBJLKGFDMJ.
-     */
-    int getOOBJLKGFDMJ();
-
-    /**
-     * <code>uint32 LPKNFJCJPMH = 3;</code>
-     * @return The lPKNFJCJPMH.
-     */
-    int getLPKNFJCJPMH();
   }
   /**
    * Protobuf type {@code _ShopBeyondMcoinProduct}
@@ -106,8 +106,8 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private _ShopBeyondMcoinProduct() {
-      priceTier_ = "";
       productId_ = "";
+      priceTier_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,45 +126,6 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       return emu.grasscutter.net.proto.ShopBeyondMcoinProduct.internal_static__ShopBeyondMcoinProduct_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.class, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder.class);
-    }
-
-    public static final int PRICE_TIER_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object priceTier_ = "";
-    /**
-     * <code>string price_tier = 2;</code>
-     * @return The priceTier.
-     */
-    @java.lang.Override
-    public java.lang.String getPriceTier() {
-      java.lang.Object ref = priceTier_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        priceTier_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string price_tier = 2;</code>
-     * @return The bytes for priceTier.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPriceTierBytes() {
-      java.lang.Object ref = priceTier_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        priceTier_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
     }
 
     public static final int PRODUCT_ID_FIELD_NUMBER = 1;
@@ -206,15 +167,87 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int DKDDEIFPLBD_FIELD_NUMBER = 5;
-    private int dKDDEIFPLBD_ = 0;
+    public static final int PRICE_TIER_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object priceTier_ = "";
     /**
-     * <code>uint32 DKDDEIFPLBD = 5;</code>
-     * @return The dKDDEIFPLBD.
+     * <code>string price_tier = 2;</code>
+     * @return The priceTier.
      */
     @java.lang.Override
-    public int getDKDDEIFPLBD() {
-      return dKDDEIFPLBD_;
+    public java.lang.String getPriceTier() {
+      java.lang.Object ref = priceTier_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        priceTier_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string price_tier = 2;</code>
+     * @return The bytes for priceTier.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPriceTierBytes() {
+      java.lang.Object ref = priceTier_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        priceTier_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int KEDNLKFGJAK_FIELD_NUMBER = 3;
+    private int kEDNLKFGJAK_ = 0;
+    /**
+     * <code>uint32 KEDNLKFGJAK = 3;</code>
+     * @return The kEDNLKFGJAK.
+     */
+    @java.lang.Override
+    public int getKEDNLKFGJAK() {
+      return kEDNLKFGJAK_;
+    }
+
+    public static final int GFLMMMDHJOE_FIELD_NUMBER = 4;
+    private int gFLMMMDHJOE_ = 0;
+    /**
+     * <code>uint32 GFLMMMDHJOE = 4;</code>
+     * @return The gFLMMMDHJOE.
+     */
+    @java.lang.Override
+    public int getGFLMMMDHJOE() {
+      return gFLMMMDHJOE_;
+    }
+
+    public static final int DFOIOBDPFHE_FIELD_NUMBER = 5;
+    private int dFOIOBDPFHE_ = 0;
+    /**
+     * <code>uint32 DFOIOBDPFHE = 5;</code>
+     * @return The dFOIOBDPFHE.
+     */
+    @java.lang.Override
+    public int getDFOIOBDPFHE() {
+      return dFOIOBDPFHE_;
+    }
+
+    public static final int CLEBPNCCEJH_FIELD_NUMBER = 6;
+    private int cLEBPNCCEJH_ = 0;
+    /**
+     * <code>uint32 CLEBPNCCEJH = 6;</code>
+     * @return The cLEBPNCCEJH.
+     */
+    @java.lang.Override
+    public int getCLEBPNCCEJH() {
+      return cLEBPNCCEJH_;
     }
 
     public static final int BUY_TIMES_FIELD_NUMBER = 7;
@@ -226,39 +259,6 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public int getBuyTimes() {
       return buyTimes_;
-    }
-
-    public static final int NGHGJCHPGFL_FIELD_NUMBER = 4;
-    private int nGHGJCHPGFL_ = 0;
-    /**
-     * <code>uint32 NGHGJCHPGFL = 4;</code>
-     * @return The nGHGJCHPGFL.
-     */
-    @java.lang.Override
-    public int getNGHGJCHPGFL() {
-      return nGHGJCHPGFL_;
-    }
-
-    public static final int OOBJLKGFDMJ_FIELD_NUMBER = 6;
-    private int oOBJLKGFDMJ_ = 0;
-    /**
-     * <code>uint32 OOBJLKGFDMJ = 6;</code>
-     * @return The oOBJLKGFDMJ.
-     */
-    @java.lang.Override
-    public int getOOBJLKGFDMJ() {
-      return oOBJLKGFDMJ_;
-    }
-
-    public static final int LPKNFJCJPMH_FIELD_NUMBER = 3;
-    private int lPKNFJCJPMH_ = 0;
-    /**
-     * <code>uint32 LPKNFJCJPMH = 3;</code>
-     * @return The lPKNFJCJPMH.
-     */
-    @java.lang.Override
-    public int getLPKNFJCJPMH() {
-      return lPKNFJCJPMH_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -281,17 +281,17 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(priceTier_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 2, priceTier_);
       }
-      if (lPKNFJCJPMH_ != 0) {
-        output.writeUInt32(3, lPKNFJCJPMH_);
+      if (kEDNLKFGJAK_ != 0) {
+        output.writeUInt32(3, kEDNLKFGJAK_);
       }
-      if (nGHGJCHPGFL_ != 0) {
-        output.writeUInt32(4, nGHGJCHPGFL_);
+      if (gFLMMMDHJOE_ != 0) {
+        output.writeUInt32(4, gFLMMMDHJOE_);
       }
-      if (dKDDEIFPLBD_ != 0) {
-        output.writeUInt32(5, dKDDEIFPLBD_);
+      if (dFOIOBDPFHE_ != 0) {
+        output.writeUInt32(5, dFOIOBDPFHE_);
       }
-      if (oOBJLKGFDMJ_ != 0) {
-        output.writeUInt32(6, oOBJLKGFDMJ_);
+      if (cLEBPNCCEJH_ != 0) {
+        output.writeUInt32(6, cLEBPNCCEJH_);
       }
       if (buyTimes_ != 0) {
         output.writeUInt32(7, buyTimes_);
@@ -306,21 +306,21 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(priceTier_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(2, priceTier_);
       }
-      if (lPKNFJCJPMH_ != 0) {
+      if (kEDNLKFGJAK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, lPKNFJCJPMH_);
+          .computeUInt32Size(3, kEDNLKFGJAK_);
       }
-      if (nGHGJCHPGFL_ != 0) {
+      if (gFLMMMDHJOE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, nGHGJCHPGFL_);
+          .computeUInt32Size(4, gFLMMMDHJOE_);
       }
-      if (dKDDEIFPLBD_ != 0) {
+      if (dFOIOBDPFHE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, dKDDEIFPLBD_);
+          .computeUInt32Size(5, dFOIOBDPFHE_);
       }
-      if (oOBJLKGFDMJ_ != 0) {
+      if (cLEBPNCCEJH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, oOBJLKGFDMJ_);
+          .computeUInt32Size(6, cLEBPNCCEJH_);
       }
       if (buyTimes_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -350,20 +350,20 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct other = (emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct) obj;
 
-      if (!getPriceTier()
-          .equals(other.getPriceTier())) return false;
       if (!getProductId()
           .equals(other.getProductId())) return false;
-      if (getDKDDEIFPLBD()
-          != other.getDKDDEIFPLBD()) return false;
+      if (!getPriceTier()
+          .equals(other.getPriceTier())) return false;
+      if (getKEDNLKFGJAK()
+          != other.getKEDNLKFGJAK()) return false;
+      if (getGFLMMMDHJOE()
+          != other.getGFLMMMDHJOE()) return false;
+      if (getDFOIOBDPFHE()
+          != other.getDFOIOBDPFHE()) return false;
+      if (getCLEBPNCCEJH()
+          != other.getCLEBPNCCEJH()) return false;
       if (getBuyTimes()
           != other.getBuyTimes()) return false;
-      if (getNGHGJCHPGFL()
-          != other.getNGHGJCHPGFL()) return false;
-      if (getOOBJLKGFDMJ()
-          != other.getOOBJLKGFDMJ()) return false;
-      if (getLPKNFJCJPMH()
-          != other.getLPKNFJCJPMH()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -375,20 +375,20 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PRICE_TIER_FIELD_NUMBER;
-      hash = (53 * hash) + getPriceTier().hashCode();
       hash = (37 * hash) + PRODUCT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getProductId().hashCode();
-      hash = (37 * hash) + DKDDEIFPLBD_FIELD_NUMBER;
-      hash = (53 * hash) + getDKDDEIFPLBD();
+      hash = (37 * hash) + PRICE_TIER_FIELD_NUMBER;
+      hash = (53 * hash) + getPriceTier().hashCode();
+      hash = (37 * hash) + KEDNLKFGJAK_FIELD_NUMBER;
+      hash = (53 * hash) + getKEDNLKFGJAK();
+      hash = (37 * hash) + GFLMMMDHJOE_FIELD_NUMBER;
+      hash = (53 * hash) + getGFLMMMDHJOE();
+      hash = (37 * hash) + DFOIOBDPFHE_FIELD_NUMBER;
+      hash = (53 * hash) + getDFOIOBDPFHE();
+      hash = (37 * hash) + CLEBPNCCEJH_FIELD_NUMBER;
+      hash = (53 * hash) + getCLEBPNCCEJH();
       hash = (37 * hash) + BUY_TIMES_FIELD_NUMBER;
       hash = (53 * hash) + getBuyTimes();
-      hash = (37 * hash) + NGHGJCHPGFL_FIELD_NUMBER;
-      hash = (53 * hash) + getNGHGJCHPGFL();
-      hash = (37 * hash) + OOBJLKGFDMJ_FIELD_NUMBER;
-      hash = (53 * hash) + getOOBJLKGFDMJ();
-      hash = (37 * hash) + LPKNFJCJPMH_FIELD_NUMBER;
-      hash = (53 * hash) + getLPKNFJCJPMH();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -520,13 +520,13 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        priceTier_ = "";
         productId_ = "";
-        dKDDEIFPLBD_ = 0;
+        priceTier_ = "";
+        kEDNLKFGJAK_ = 0;
+        gFLMMMDHJOE_ = 0;
+        dFOIOBDPFHE_ = 0;
+        cLEBPNCCEJH_ = 0;
         buyTimes_ = 0;
-        nGHGJCHPGFL_ = 0;
-        oOBJLKGFDMJ_ = 0;
-        lPKNFJCJPMH_ = 0;
         return this;
       }
 
@@ -561,25 +561,25 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.priceTier_ = priceTier_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.productId_ = productId_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.priceTier_ = priceTier_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.dKDDEIFPLBD_ = dKDDEIFPLBD_;
+          result.kEDNLKFGJAK_ = kEDNLKFGJAK_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.buyTimes_ = buyTimes_;
+          result.gFLMMMDHJOE_ = gFLMMMDHJOE_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.nGHGJCHPGFL_ = nGHGJCHPGFL_;
+          result.dFOIOBDPFHE_ = dFOIOBDPFHE_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.oOBJLKGFDMJ_ = oOBJLKGFDMJ_;
+          result.cLEBPNCCEJH_ = cLEBPNCCEJH_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.lPKNFJCJPMH_ = lPKNFJCJPMH_;
+          result.buyTimes_ = buyTimes_;
         }
       }
 
@@ -595,30 +595,30 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct other) {
         if (other == emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.getDefaultInstance()) return this;
-        if (!other.getPriceTier().isEmpty()) {
-          priceTier_ = other.priceTier_;
+        if (!other.getProductId().isEmpty()) {
+          productId_ = other.productId_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getProductId().isEmpty()) {
-          productId_ = other.productId_;
+        if (!other.getPriceTier().isEmpty()) {
+          priceTier_ = other.priceTier_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.getDKDDEIFPLBD() != 0) {
-          setDKDDEIFPLBD(other.getDKDDEIFPLBD());
+        if (other.getKEDNLKFGJAK() != 0) {
+          setKEDNLKFGJAK(other.getKEDNLKFGJAK());
+        }
+        if (other.getGFLMMMDHJOE() != 0) {
+          setGFLMMMDHJOE(other.getGFLMMMDHJOE());
+        }
+        if (other.getDFOIOBDPFHE() != 0) {
+          setDFOIOBDPFHE(other.getDFOIOBDPFHE());
+        }
+        if (other.getCLEBPNCCEJH() != 0) {
+          setCLEBPNCCEJH(other.getCLEBPNCCEJH());
         }
         if (other.getBuyTimes() != 0) {
           setBuyTimes(other.getBuyTimes());
-        }
-        if (other.getNGHGJCHPGFL() != 0) {
-          setNGHGJCHPGFL(other.getNGHGJCHPGFL());
-        }
-        if (other.getOOBJLKGFDMJ() != 0) {
-          setOOBJLKGFDMJ(other.getOOBJLKGFDMJ());
-        }
-        if (other.getLPKNFJCJPMH() != 0) {
-          setLPKNFJCJPMH(other.getLPKNFJCJPMH());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -646,37 +646,37 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
                 break;
               case 10: {
                 productId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
                 priceTier_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
-                lPKNFJCJPMH_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                kEDNLKFGJAK_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
-                nGHGJCHPGFL_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                gFLMMMDHJOE_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
-                dKDDEIFPLBD_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                dFOIOBDPFHE_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
-                oOBJLKGFDMJ_ = input.readUInt32();
+                cLEBPNCCEJH_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
                 buyTimes_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               default: {
@@ -695,78 +695,6 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
         return this;
       }
       private int bitField0_;
-
-      private java.lang.Object priceTier_ = "";
-      /**
-       * <code>string price_tier = 2;</code>
-       * @return The priceTier.
-       */
-      public java.lang.String getPriceTier() {
-        java.lang.Object ref = priceTier_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          priceTier_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @return The bytes for priceTier.
-       */
-      public com.google.protobuf.ByteString
-          getPriceTierBytes() {
-        java.lang.Object ref = priceTier_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          priceTier_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @param value The priceTier to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPriceTier(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        priceTier_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPriceTier() {
-        priceTier_ = getDefaultInstance().getPriceTier();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @param value The bytes for priceTier to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPriceTierBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        priceTier_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
 
       private java.lang.Object productId_ = "";
       /**
@@ -811,7 +739,7 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         productId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -821,7 +749,7 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
        */
       public Builder clearProductId() {
         productId_ = getDefaultInstance().getProductId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -835,39 +763,207 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         productId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object priceTier_ = "";
+      /**
+       * <code>string price_tier = 2;</code>
+       * @return The priceTier.
+       */
+      public java.lang.String getPriceTier() {
+        java.lang.Object ref = priceTier_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          priceTier_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @return The bytes for priceTier.
+       */
+      public com.google.protobuf.ByteString
+          getPriceTierBytes() {
+        java.lang.Object ref = priceTier_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          priceTier_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @param value The priceTier to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceTier(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        priceTier_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPriceTier() {
+        priceTier_ = getDefaultInstance().getPriceTier();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @param value The bytes for priceTier to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceTierBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        priceTier_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
 
-      private int dKDDEIFPLBD_ ;
+      private int kEDNLKFGJAK_ ;
       /**
-       * <code>uint32 DKDDEIFPLBD = 5;</code>
-       * @return The dKDDEIFPLBD.
+       * <code>uint32 KEDNLKFGJAK = 3;</code>
+       * @return The kEDNLKFGJAK.
        */
       @java.lang.Override
-      public int getDKDDEIFPLBD() {
-        return dKDDEIFPLBD_;
+      public int getKEDNLKFGJAK() {
+        return kEDNLKFGJAK_;
       }
       /**
-       * <code>uint32 DKDDEIFPLBD = 5;</code>
-       * @param value The dKDDEIFPLBD to set.
+       * <code>uint32 KEDNLKFGJAK = 3;</code>
+       * @param value The kEDNLKFGJAK to set.
        * @return This builder for chaining.
        */
-      public Builder setDKDDEIFPLBD(int value) {
+      public Builder setKEDNLKFGJAK(int value) {
 
-        dKDDEIFPLBD_ = value;
+        kEDNLKFGJAK_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DKDDEIFPLBD = 5;</code>
+       * <code>uint32 KEDNLKFGJAK = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDKDDEIFPLBD() {
+      public Builder clearKEDNLKFGJAK() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        dKDDEIFPLBD_ = 0;
+        kEDNLKFGJAK_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gFLMMMDHJOE_ ;
+      /**
+       * <code>uint32 GFLMMMDHJOE = 4;</code>
+       * @return The gFLMMMDHJOE.
+       */
+      @java.lang.Override
+      public int getGFLMMMDHJOE() {
+        return gFLMMMDHJOE_;
+      }
+      /**
+       * <code>uint32 GFLMMMDHJOE = 4;</code>
+       * @param value The gFLMMMDHJOE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGFLMMMDHJOE(int value) {
+
+        gFLMMMDHJOE_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 GFLMMMDHJOE = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGFLMMMDHJOE() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        gFLMMMDHJOE_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int dFOIOBDPFHE_ ;
+      /**
+       * <code>uint32 DFOIOBDPFHE = 5;</code>
+       * @return The dFOIOBDPFHE.
+       */
+      @java.lang.Override
+      public int getDFOIOBDPFHE() {
+        return dFOIOBDPFHE_;
+      }
+      /**
+       * <code>uint32 DFOIOBDPFHE = 5;</code>
+       * @param value The dFOIOBDPFHE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDFOIOBDPFHE(int value) {
+
+        dFOIOBDPFHE_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 DFOIOBDPFHE = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDFOIOBDPFHE() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        dFOIOBDPFHE_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int cLEBPNCCEJH_ ;
+      /**
+       * <code>uint32 CLEBPNCCEJH = 6;</code>
+       * @return The cLEBPNCCEJH.
+       */
+      @java.lang.Override
+      public int getCLEBPNCCEJH() {
+        return cLEBPNCCEJH_;
+      }
+      /**
+       * <code>uint32 CLEBPNCCEJH = 6;</code>
+       * @param value The cLEBPNCCEJH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCLEBPNCCEJH(int value) {
+
+        cLEBPNCCEJH_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 CLEBPNCCEJH = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCLEBPNCCEJH() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        cLEBPNCCEJH_ = 0;
         onChanged();
         return this;
       }
@@ -889,7 +985,7 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
       public Builder setBuyTimes(int value) {
 
         buyTimes_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -898,104 +994,8 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearBuyTimes() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        buyTimes_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int nGHGJCHPGFL_ ;
-      /**
-       * <code>uint32 NGHGJCHPGFL = 4;</code>
-       * @return The nGHGJCHPGFL.
-       */
-      @java.lang.Override
-      public int getNGHGJCHPGFL() {
-        return nGHGJCHPGFL_;
-      }
-      /**
-       * <code>uint32 NGHGJCHPGFL = 4;</code>
-       * @param value The nGHGJCHPGFL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNGHGJCHPGFL(int value) {
-
-        nGHGJCHPGFL_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NGHGJCHPGFL = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNGHGJCHPGFL() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        nGHGJCHPGFL_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int oOBJLKGFDMJ_ ;
-      /**
-       * <code>uint32 OOBJLKGFDMJ = 6;</code>
-       * @return The oOBJLKGFDMJ.
-       */
-      @java.lang.Override
-      public int getOOBJLKGFDMJ() {
-        return oOBJLKGFDMJ_;
-      }
-      /**
-       * <code>uint32 OOBJLKGFDMJ = 6;</code>
-       * @param value The oOBJLKGFDMJ to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOOBJLKGFDMJ(int value) {
-
-        oOBJLKGFDMJ_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 OOBJLKGFDMJ = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOOBJLKGFDMJ() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        oOBJLKGFDMJ_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int lPKNFJCJPMH_ ;
-      /**
-       * <code>uint32 LPKNFJCJPMH = 3;</code>
-       * @return The lPKNFJCJPMH.
-       */
-      @java.lang.Override
-      public int getLPKNFJCJPMH() {
-        return lPKNFJCJPMH_;
-      }
-      /**
-       * <code>uint32 LPKNFJCJPMH = 3;</code>
-       * @param value The lPKNFJCJPMH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLPKNFJCJPMH(int value) {
-
-        lPKNFJCJPMH_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 LPKNFJCJPMH = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLPKNFJCJPMH() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        lPKNFJCJPMH_ = 0;
+        buyTimes_ = 0;
         onChanged();
         return this;
       }
@@ -1066,10 +1066,10 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_ShopBeyondMcoinProduct.proto\"\250\001\n\027_Sho" +
-      "pBeyondMcoinProduct\022\022\n\nprice_tier\030\002 \001(\t\022" +
-      "\022\n\nproduct_id\030\001 \001(\t\022\023\n\013DKDDEIFPLBD\030\005 \001(\r" +
-      "\022\021\n\tbuy_times\030\007 \001(\r\022\023\n\013NGHGJCHPGFL\030\004 \001(\r" +
-      "\022\023\n\013OOBJLKGFDMJ\030\006 \001(\r\022\023\n\013LPKNFJCJPMH\030\003 \001" +
+      "pBeyondMcoinProduct\022\022\n\nproduct_id\030\001 \001(\t\022" +
+      "\022\n\nprice_tier\030\002 \001(\t\022\023\n\013KEDNLKFGJAK\030\003 \001(\r" +
+      "\022\023\n\013GFLMMMDHJOE\030\004 \001(\r\022\023\n\013DFOIOBDPFHE\030\005 \001" +
+      "(\r\022\023\n\013CLEBPNCCEJH\030\006 \001(\r\022\021\n\tbuy_times\030\007 \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1081,7 +1081,7 @@ public final class ShopBeyondMcoinProduct extends com.google.protobuf.GeneratedF
     internal_static__ShopBeyondMcoinProduct_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ShopBeyondMcoinProduct_descriptor,
-        new java.lang.String[] { "PriceTier", "ProductId", "DKDDEIFPLBD", "BuyTimes", "NGHGJCHPGFL", "OOBJLKGFDMJ", "LPKNFJCJPMH", });
+        new java.lang.String[] { "ProductId", "PriceTier", "KEDNLKFGJAK", "GFLMMMDHJOE", "DFOIOBDPFHE", "CLEBPNCCEJH", "BuyTimes", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

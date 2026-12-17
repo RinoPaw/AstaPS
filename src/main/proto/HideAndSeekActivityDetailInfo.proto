@@ -5,9 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "HideAndSeekMapInfo.proto";
 
 message HideAndSeekActivityDetailInfo {
-  repeated uint32 MAHOBLCJGOP = 20000;
+  repeated uint32 CEDIHDFNHJA = 1;
+  repeated uint32 CNPGFJPAOOF = 2;
+  repeated uint32 HDENGHFKHJG = 3;
   repeated HideAndSeekMapInfo open_map_info_list = 4;
-  repeated uint32 ENKNJAAEBIO = 20001;
-  repeated uint32 GGFIPEHLFMA = 20002;
-  repeated uint32 GAPPBPNNOAC = 20003;
+  repeated uint32 LFPHNIFCNIE = 5;
 }

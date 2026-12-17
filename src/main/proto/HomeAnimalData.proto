@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message HomeAnimalData {
-  Vector spawn_rot = 6;
-  Vector spawn_pos = 1;
-  uint32 furniture_id = 5;
+  Vector spawn_rot = 1;
+  uint32 furniture_id = 9;
+  Vector spawn_pos = 11;
 }

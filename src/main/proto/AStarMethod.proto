@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum AStarMethod {
+  AStarMethod_CLASSIC = 0;
+  AStarMethod_TENDENCY = 1;
+  AStarMethod_ADAPTIVE = 2;
+  AStarMethod_INFLECTION = 3;
+}

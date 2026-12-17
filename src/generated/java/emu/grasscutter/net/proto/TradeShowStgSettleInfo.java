@@ -31,19 +31,19 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 11;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 hit_point = 5;</code>
+     * <code>uint32 hit_point = 12;</code>
      * @return The hitPoint.
      */
     int getHitPoint();
 
     /**
-     * <code>bool is_new_record = 4;</code>
+     * <code>bool is_new_record = 13;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
@@ -90,10 +90,10 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.TradeShowStgSettleInfo._TradeShowStgSettleInfo.class, emu.grasscutter.net.proto.TradeShowStgSettleInfo._TradeShowStgSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 13;
+    public static final int LEVEL_ID_FIELD_NUMBER = 11;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 13;</code>
+     * <code>uint32 level_id = 11;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -101,10 +101,10 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
       return levelId_;
     }
 
-    public static final int HIT_POINT_FIELD_NUMBER = 5;
+    public static final int HIT_POINT_FIELD_NUMBER = 12;
     private int hitPoint_ = 0;
     /**
-     * <code>uint32 hit_point = 5;</code>
+     * <code>uint32 hit_point = 12;</code>
      * @return The hitPoint.
      */
     @java.lang.Override
@@ -112,10 +112,10 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
       return hitPoint_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 13;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 4;</code>
+     * <code>bool is_new_record = 13;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -137,30 +137,30 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isNewRecord_ != false) {
-        output.writeBool(4, isNewRecord_);
+      if (levelId_ != 0) {
+        output.writeUInt32(11, levelId_);
       }
       if (hitPoint_ != 0) {
-        output.writeUInt32(5, hitPoint_);
+        output.writeUInt32(12, hitPoint_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(13, levelId_);
+      if (isNewRecord_ != false) {
+        output.writeBool(13, isNewRecord_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isNewRecord_ != false) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isNewRecord_);
+          .computeUInt32Size(11, levelId_);
       }
       if (hitPoint_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, hitPoint_);
+          .computeUInt32Size(12, hitPoint_);
       }
-      if (levelId_ != 0) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, levelId_);
+          .computeBoolSize(13, isNewRecord_);
       }
       return size;
     }
@@ -433,19 +433,19 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 32: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000004;
+              case 88: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 40: {
+              } // case 88
+              case 96: {
                 hitPoint_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
+              } // case 96
               case 104: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 104
               default: {
@@ -467,7 +467,7 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 11;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 11;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 level_id = 13;</code>
+       * <code>uint32 level_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -499,7 +499,7 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
 
       private int hitPoint_ ;
       /**
-       * <code>uint32 hit_point = 5;</code>
+       * <code>uint32 hit_point = 12;</code>
        * @return The hitPoint.
        */
       @java.lang.Override
@@ -507,7 +507,7 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
         return hitPoint_;
       }
       /**
-       * <code>uint32 hit_point = 5;</code>
+       * <code>uint32 hit_point = 12;</code>
        * @param value The hitPoint to set.
        * @return This builder for chaining.
        */
@@ -519,7 +519,7 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 hit_point = 5;</code>
+       * <code>uint32 hit_point = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearHitPoint() {
@@ -531,7 +531,7 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>bool is_new_record = 13;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -539,7 +539,7 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>bool is_new_record = 13;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -551,7 +551,7 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>bool is_new_record = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -627,8 +627,8 @@ public final class TradeShowStgSettleInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_TradeShowStgSettleInfo.proto\"U\n\027_Trad" +
-      "eShowStgSettleInfo\022\020\n\010level_id\030\r \001(\r\022\021\n\t" +
-      "hit_point\030\005 \001(\r\022\025\n\ris_new_record\030\004 \001(\010B\033" +
+      "eShowStgSettleInfo\022\020\n\010level_id\030\013 \001(\r\022\021\n\t" +
+      "hit_point\030\014 \001(\r\022\025\n\ris_new_record\030\r \001(\010B\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

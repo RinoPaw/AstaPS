@@ -31,18 +31,22 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 1;</code>
+     * <code>uint64 avatar_guid = 4;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>uint32 costume_id = 2;</code>
+     * <code>uint32 costume_id = 9;</code>
      * @return The costumeId.
      */
     int getCostumeId();
   }
   /**
+   * <pre>
+   * CmdId: 20507
+   * </pre>
+   *
    * Protobuf type {@code AvatarChangeCostumeReq}
    */
   public static final class AvatarChangeCostumeReq extends
@@ -84,10 +88,10 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.AvatarChangeCostumeReqOuterClass.AvatarChangeCostumeReq.class, emu.grasscutter.net.proto.AvatarChangeCostumeReqOuterClass.AvatarChangeCostumeReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 1;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 4;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 1;</code>
+     * <code>uint64 avatar_guid = 4;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
       return avatarGuid_;
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 2;
+    public static final int COSTUME_ID_FIELD_NUMBER = 9;
     private int costumeId_ = 0;
     /**
-     * <code>uint32 costume_id = 2;</code>
+     * <code>uint32 costume_id = 9;</code>
      * @return The costumeId.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(1, avatarGuid_);
+        output.writeUInt64(4, avatarGuid_);
       }
       if (costumeId_ != 0) {
-        output.writeUInt32(2, costumeId_);
+        output.writeUInt32(9, costumeId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
       int size = 0;
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, avatarGuid_);
+          .computeUInt64Size(4, avatarGuid_);
       }
       if (costumeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, costumeId_);
+          .computeUInt32Size(9, costumeId_);
       }
       return size;
     }
@@ -280,6 +284,10 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20507
+     * </pre>
+     *
      * Protobuf type {@code AvatarChangeCostumeReq}
      */
     public static final class Builder extends
@@ -398,16 +406,16 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 32: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 16: {
+              } // case 32
+              case 72: {
                 costumeId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +435,7 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 1;</code>
+       * <code>uint64 avatar_guid = 4;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -435,7 +443,7 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 1;</code>
+       * <code>uint64 avatar_guid = 4;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -447,7 +455,7 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 1;</code>
+       * <code>uint64 avatar_guid = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -459,7 +467,7 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
 
       private int costumeId_ ;
       /**
-       * <code>uint32 costume_id = 2;</code>
+       * <code>uint32 costume_id = 9;</code>
        * @return The costumeId.
        */
       @java.lang.Override
@@ -467,7 +475,7 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
         return costumeId_;
       }
       /**
-       * <code>uint32 costume_id = 2;</code>
+       * <code>uint32 costume_id = 9;</code>
        * @param value The costumeId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +487,7 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 costume_id = 2;</code>
+       * <code>uint32 costume_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostumeId() {
@@ -555,8 +563,8 @@ public final class AvatarChangeCostumeReqOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034AvatarChangeCostumeReq.proto\"A\n\026Avatar" +
-      "ChangeCostumeReq\022\023\n\013avatar_guid\030\001 \001(\004\022\022\n" +
-      "\ncostume_id\030\002 \001(\rB\033\n\031emu.grasscutter.net" +
+      "ChangeCostumeReq\022\023\n\013avatar_guid\030\004 \001(\004\022\022\n" +
+      "\ncostume_id\030\t \001(\rB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

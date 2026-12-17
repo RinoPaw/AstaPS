@@ -46,6 +46,21 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder();
 
     /**
+     * <code>.AbilityString ability_override = 2;</code>
+     * @return Whether the abilityOverride field is set.
+     */
+    boolean hasAbilityOverride();
+    /**
+     * <code>.AbilityString ability_override = 2;</code>
+     * @return The abilityOverride.
+     */
+    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityOverride();
+    /**
+     * <code>.AbilityString ability_override = 2;</code>
+     */
+    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityOverrideOrBuilder();
+
+    /**
      * <code>repeated .AbilityScalarValueEntry override_map = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> 
@@ -68,21 +83,6 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
      */
     emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getOverrideMapOrBuilder(
         int index);
-
-    /**
-     * <code>.AbilityString ability_override = 2;</code>
-     * @return Whether the abilityOverride field is set.
-     */
-    boolean hasAbilityOverride();
-    /**
-     * <code>.AbilityString ability_override = 2;</code>
-     * @return The abilityOverride.
-     */
-    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityOverride();
-    /**
-     * <code>.AbilityString ability_override = 2;</code>
-     */
-    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityOverrideOrBuilder();
 
     /**
      * <code>uint32 instanced_ability_id = 4;</code>
@@ -160,6 +160,32 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
       return abilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
     }
 
+    public static final int ABILITY_OVERRIDE_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString abilityOverride_;
+    /**
+     * <code>.AbilityString ability_override = 2;</code>
+     * @return Whether the abilityOverride field is set.
+     */
+    @java.lang.Override
+    public boolean hasAbilityOverride() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.AbilityString ability_override = 2;</code>
+     * @return The abilityOverride.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityOverride() {
+      return abilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityOverride_;
+    }
+    /**
+     * <code>.AbilityString ability_override = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityOverrideOrBuilder() {
+      return abilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityOverride_;
+    }
+
     public static final int OVERRIDE_MAP_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> overrideMap_;
@@ -199,32 +225,6 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
     public emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder getOverrideMapOrBuilder(
         int index) {
       return overrideMap_.get(index);
-    }
-
-    public static final int ABILITY_OVERRIDE_FIELD_NUMBER = 2;
-    private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString abilityOverride_;
-    /**
-     * <code>.AbilityString ability_override = 2;</code>
-     * @return Whether the abilityOverride field is set.
-     */
-    @java.lang.Override
-    public boolean hasAbilityOverride() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.AbilityString ability_override = 2;</code>
-     * @return The abilityOverride.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityOverride() {
-      return abilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityOverride_;
-    }
-    /**
-     * <code>.AbilityString ability_override = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityOverrideOrBuilder() {
-      return abilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityOverride_;
     }
 
     public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 4;
@@ -318,13 +318,13 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
         if (!getAbilityName()
             .equals(other.getAbilityName())) return false;
       }
-      if (!getOverrideMapList()
-          .equals(other.getOverrideMapList())) return false;
       if (hasAbilityOverride() != other.hasAbilityOverride()) return false;
       if (hasAbilityOverride()) {
         if (!getAbilityOverride()
             .equals(other.getAbilityOverride())) return false;
       }
+      if (!getOverrideMapList()
+          .equals(other.getOverrideMapList())) return false;
       if (getInstancedAbilityId()
           != other.getInstancedAbilityId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -342,13 +342,13 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
         hash = (37 * hash) + ABILITY_NAME_FIELD_NUMBER;
         hash = (53 * hash) + getAbilityName().hashCode();
       }
-      if (getOverrideMapCount() > 0) {
-        hash = (37 * hash) + OVERRIDE_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + getOverrideMapList().hashCode();
-      }
       if (hasAbilityOverride()) {
         hash = (37 * hash) + ABILITY_OVERRIDE_FIELD_NUMBER;
         hash = (53 * hash) + getAbilityOverride().hashCode();
+      }
+      if (getOverrideMapCount() > 0) {
+        hash = (37 * hash) + OVERRIDE_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + getOverrideMapList().hashCode();
       }
       hash = (37 * hash) + INSTANCED_ABILITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getInstancedAbilityId();
@@ -483,8 +483,8 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
           internalGetAbilityNameFieldBuilder();
-          internalGetOverrideMapFieldBuilder();
           internalGetAbilityOverrideFieldBuilder();
+          internalGetOverrideMapFieldBuilder();
         }
       }
       @java.lang.Override
@@ -496,18 +496,18 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
           abilityNameBuilder_.dispose();
           abilityNameBuilder_ = null;
         }
+        abilityOverride_ = null;
+        if (abilityOverrideBuilder_ != null) {
+          abilityOverrideBuilder_.dispose();
+          abilityOverrideBuilder_ = null;
+        }
         if (overrideMapBuilder_ == null) {
           overrideMap_ = java.util.Collections.emptyList();
         } else {
           overrideMap_ = null;
           overrideMapBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        abilityOverride_ = null;
-        if (abilityOverrideBuilder_ != null) {
-          abilityOverrideBuilder_.dispose();
-          abilityOverrideBuilder_ = null;
-        }
+        bitField0_ = (bitField0_ & ~0x00000004);
         instancedAbilityId_ = 0;
         return this;
       }
@@ -543,9 +543,9 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AbilityAppliedAbilityOuterClass.AbilityAppliedAbility result) {
         if (overrideMapBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             overrideMap_ = java.util.Collections.unmodifiableList(overrideMap_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.overrideMap_ = overrideMap_;
         } else {
@@ -562,7 +562,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
               : abilityNameBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.abilityOverride_ = abilityOverrideBuilder_ == null
               ? abilityOverride_
               : abilityOverrideBuilder_.build();
@@ -589,11 +589,14 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
         if (other.hasAbilityName()) {
           mergeAbilityName(other.getAbilityName());
         }
+        if (other.hasAbilityOverride()) {
+          mergeAbilityOverride(other.getAbilityOverride());
+        }
         if (overrideMapBuilder_ == null) {
           if (!other.overrideMap_.isEmpty()) {
             if (overrideMap_.isEmpty()) {
               overrideMap_ = other.overrideMap_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureOverrideMapIsMutable();
               overrideMap_.addAll(other.overrideMap_);
@@ -606,7 +609,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
               overrideMapBuilder_.dispose();
               overrideMapBuilder_ = null;
               overrideMap_ = other.overrideMap_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               overrideMapBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetOverrideMapFieldBuilder() : null;
@@ -614,9 +617,6 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
               overrideMapBuilder_.addAllMessages(other.overrideMap_);
             }
           }
-        }
-        if (other.hasAbilityOverride()) {
-          mergeAbilityOverride(other.getAbilityOverride());
         }
         if (other.getInstancedAbilityId() != 0) {
           setInstancedAbilityId(other.getInstancedAbilityId());
@@ -656,7 +656,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
                 input.readMessage(
                     internalGetAbilityOverrideFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
@@ -813,12 +813,131 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
         return abilityNameBuilder_;
       }
 
+      private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString abilityOverride_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> abilityOverrideBuilder_;
+      /**
+       * <code>.AbilityString ability_override = 2;</code>
+       * @return Whether the abilityOverride field is set.
+       */
+      public boolean hasAbilityOverride() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <code>.AbilityString ability_override = 2;</code>
+       * @return The abilityOverride.
+       */
+      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityOverride() {
+        if (abilityOverrideBuilder_ == null) {
+          return abilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityOverride_;
+        } else {
+          return abilityOverrideBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.AbilityString ability_override = 2;</code>
+       */
+      public Builder setAbilityOverride(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
+        if (abilityOverrideBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          abilityOverride_ = value;
+        } else {
+          abilityOverrideBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityString ability_override = 2;</code>
+       */
+      public Builder setAbilityOverride(
+          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
+        if (abilityOverrideBuilder_ == null) {
+          abilityOverride_ = builderForValue.build();
+        } else {
+          abilityOverrideBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityString ability_override = 2;</code>
+       */
+      public Builder mergeAbilityOverride(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
+        if (abilityOverrideBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            abilityOverride_ != null &&
+            abilityOverride_ != emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance()) {
+            getAbilityOverrideBuilder().mergeFrom(value);
+          } else {
+            abilityOverride_ = value;
+          }
+        } else {
+          abilityOverrideBuilder_.mergeFrom(value);
+        }
+        if (abilityOverride_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.AbilityString ability_override = 2;</code>
+       */
+      public Builder clearAbilityOverride() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        abilityOverride_ = null;
+        if (abilityOverrideBuilder_ != null) {
+          abilityOverrideBuilder_.dispose();
+          abilityOverrideBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityString ability_override = 2;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getAbilityOverrideBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return internalGetAbilityOverrideFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.AbilityString ability_override = 2;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityOverrideOrBuilder() {
+        if (abilityOverrideBuilder_ != null) {
+          return abilityOverrideBuilder_.getMessageOrBuilder();
+        } else {
+          return abilityOverride_ == null ?
+              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityOverride_;
+        }
+      }
+      /**
+       * <code>.AbilityString ability_override = 2;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
+          internalGetAbilityOverrideFieldBuilder() {
+        if (abilityOverrideBuilder_ == null) {
+          abilityOverrideBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder>(
+                  getAbilityOverride(),
+                  getParentForChildren(),
+                  isClean());
+          abilityOverride_ = null;
+        }
+        return abilityOverrideBuilder_;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry> overrideMap_ =
         java.util.Collections.emptyList();
       private void ensureOverrideMapIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           overrideMap_ = new java.util.ArrayList<emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry>(overrideMap_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -962,7 +1081,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
       public Builder clearOverrideMap() {
         if (overrideMapBuilder_ == null) {
           overrideMap_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           overrideMapBuilder_.clear();
@@ -1039,131 +1158,12 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
           overrideMapBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry.Builder, emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntryOrBuilder>(
                   overrideMap_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           overrideMap_ = null;
         }
         return overrideMapBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString abilityOverride_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> abilityOverrideBuilder_;
-      /**
-       * <code>.AbilityString ability_override = 2;</code>
-       * @return Whether the abilityOverride field is set.
-       */
-      public boolean hasAbilityOverride() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.AbilityString ability_override = 2;</code>
-       * @return The abilityOverride.
-       */
-      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityOverride() {
-        if (abilityOverrideBuilder_ == null) {
-          return abilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityOverride_;
-        } else {
-          return abilityOverrideBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.AbilityString ability_override = 2;</code>
-       */
-      public Builder setAbilityOverride(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
-        if (abilityOverrideBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          abilityOverride_ = value;
-        } else {
-          abilityOverrideBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilityString ability_override = 2;</code>
-       */
-      public Builder setAbilityOverride(
-          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
-        if (abilityOverrideBuilder_ == null) {
-          abilityOverride_ = builderForValue.build();
-        } else {
-          abilityOverrideBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilityString ability_override = 2;</code>
-       */
-      public Builder mergeAbilityOverride(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
-        if (abilityOverrideBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            abilityOverride_ != null &&
-            abilityOverride_ != emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance()) {
-            getAbilityOverrideBuilder().mergeFrom(value);
-          } else {
-            abilityOverride_ = value;
-          }
-        } else {
-          abilityOverrideBuilder_.mergeFrom(value);
-        }
-        if (abilityOverride_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.AbilityString ability_override = 2;</code>
-       */
-      public Builder clearAbilityOverride() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        abilityOverride_ = null;
-        if (abilityOverrideBuilder_ != null) {
-          abilityOverrideBuilder_.dispose();
-          abilityOverrideBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilityString ability_override = 2;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getAbilityOverrideBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetAbilityOverrideFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.AbilityString ability_override = 2;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityOverrideOrBuilder() {
-        if (abilityOverrideBuilder_ != null) {
-          return abilityOverrideBuilder_.getMessageOrBuilder();
-        } else {
-          return abilityOverride_ == null ?
-              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityOverride_;
-        }
-      }
-      /**
-       * <code>.AbilityString ability_override = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
-          internalGetAbilityOverrideFieldBuilder() {
-        if (abilityOverrideBuilder_ == null) {
-          abilityOverrideBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder>(
-                  getAbilityOverride(),
-                  getParentForChildren(),
-                  isClean());
-          abilityOverride_ = null;
-        }
-        return abilityOverrideBuilder_;
       }
 
       private int instancedAbilityId_ ;
@@ -1266,9 +1266,9 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
       "\n\033AbilityAppliedAbility.proto\032\035AbilitySc" +
       "alarValueEntry.proto\032\023AbilityString.prot" +
       "o\"\265\001\n\025AbilityAppliedAbility\022$\n\014ability_n" +
-      "ame\030\001 \001(\0132\016.AbilityString\022.\n\014override_ma" +
-      "p\030\003 \003(\0132\030.AbilityScalarValueEntry\022(\n\020abi" +
-      "lity_override\030\002 \001(\0132\016.AbilityString\022\034\n\024i" +
+      "ame\030\001 \001(\0132\016.AbilityString\022(\n\020ability_ove" +
+      "rride\030\002 \001(\0132\016.AbilityString\022.\n\014override_" +
+      "map\030\003 \003(\0132\030.AbilityScalarValueEntry\022\034\n\024i" +
       "nstanced_ability_id\030\004 \001(\rB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
@@ -1283,7 +1283,7 @@ public final class AbilityAppliedAbilityOuterClass extends com.google.protobuf.G
     internal_static_AbilityAppliedAbility_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AbilityAppliedAbility_descriptor,
-        new java.lang.String[] { "AbilityName", "OverrideMap", "AbilityOverride", "InstancedAbilityId", });
+        new java.lang.String[] { "AbilityName", "AbilityOverride", "OverrideMap", "InstancedAbilityId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AbilityStringOuterClass.getDescriptor();

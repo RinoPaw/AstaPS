@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActivityClientPlayEnterDungeonInfo.proto";
+
+// CmdId: 9172
+message _ActivityClientPlayEnterDungeonRsp {
+  uint32 level_id = 1;
+  int32 retcode = 5;
+  _ActivityClientPlayEnterDungeonInfo _enter_info = 7;
+  uint32 play_type = 11;
+}

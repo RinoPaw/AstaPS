@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActivityAvatarInfo.proto";
+
+message _HolidayResortBattleEnterInfo {
+  repeated _ActivityAvatarInfo avatar_list = 11;
+  bool _is_restart = 12;
+  uint32 difficulty_id = 15;
+}

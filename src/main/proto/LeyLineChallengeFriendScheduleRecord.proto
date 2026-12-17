@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message LeyLineChallengeFriendScheduleRecord {
+  uint32 cost_time = 1;
+  uint32 schedule_id = 2;
+  bool JNBKNGHFBMJ = 3;
+  uint32 difficulty = 11;
+  bool JDEHGLKABGC = 14;
+}

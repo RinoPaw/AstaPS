@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum UgcSaveOperation {
+  UgcSaveOperation_NONE = 0;
+  UgcSaveOperation_RENAME_MY = 1;
+  UgcSaveOperation_COPY_MY = 2;
+}

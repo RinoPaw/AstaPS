@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message RegionalPlayVar {
+  float value = 8;
+  uint32 type = 9;
+  float base_value = 11;
+  float max_value = 15;
+}

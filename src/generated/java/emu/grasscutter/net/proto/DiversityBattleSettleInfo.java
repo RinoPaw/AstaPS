@@ -31,21 +31,10 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 score_list = 8;</code>
-     * @return A list containing the scoreList.
+     * <code>uint32 level_id = 2;</code>
+     * @return The levelId.
      */
-    java.util.List<java.lang.Integer> getScoreListList();
-    /**
-     * <code>repeated uint32 score_list = 8;</code>
-     * @return The count of scoreList.
-     */
-    int getScoreListCount();
-    /**
-     * <code>repeated uint32 score_list = 8;</code>
-     * @param index The index of the element to return.
-     * @return The scoreList at the given index.
-     */
-    int getScoreList(int index);
+    int getLevelId();
 
     /**
      * <code>uint32 difficulty_id = 4;</code>
@@ -54,16 +43,27 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
     int getDifficultyId();
 
     /**
-     * <code>bool is_new_record = 14;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 level_id = 5;</code>
-     * @return The levelId.
+     * <code>repeated uint32 score_list = 10;</code>
+     * @return A list containing the scoreList.
      */
-    int getLevelId();
+    java.util.List<java.lang.Integer> getScoreListList();
+    /**
+     * <code>repeated uint32 score_list = 10;</code>
+     * @return The count of scoreList.
+     */
+    int getScoreListCount();
+    /**
+     * <code>repeated uint32 score_list = 10;</code>
+     * @param index The index of the element to return.
+     * @return The scoreList at the given index.
+     */
+    int getScoreList(int index);
   }
   /**
    * Protobuf type {@code _DiversityBattleSettleInfo}
@@ -108,35 +108,16 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.DiversityBattleSettleInfo._DiversityBattleSettleInfo.class, emu.grasscutter.net.proto.DiversityBattleSettleInfo._DiversityBattleSettleInfo.Builder.class);
     }
 
-    public static final int SCORE_LIST_FIELD_NUMBER = 8;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList scoreList_ =
-        emptyIntList();
+    public static final int LEVEL_ID_FIELD_NUMBER = 2;
+    private int levelId_ = 0;
     /**
-     * <code>repeated uint32 score_list = 8;</code>
-     * @return A list containing the scoreList.
+     * <code>uint32 level_id = 2;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getScoreListList() {
-      return scoreList_;
+    public int getLevelId() {
+      return levelId_;
     }
-    /**
-     * <code>repeated uint32 score_list = 8;</code>
-     * @return The count of scoreList.
-     */
-    public int getScoreListCount() {
-      return scoreList_.size();
-    }
-    /**
-     * <code>repeated uint32 score_list = 8;</code>
-     * @param index The index of the element to return.
-     * @return The scoreList at the given index.
-     */
-    public int getScoreList(int index) {
-      return scoreList_.getInt(index);
-    }
-    private int scoreListMemoizedSerializedSize = -1;
 
     public static final int DIFFICULTY_ID_FIELD_NUMBER = 4;
     private int difficultyId_ = 0;
@@ -149,10 +130,10 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
       return difficultyId_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 14;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 14;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -160,16 +141,35 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
       return isNewRecord_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 5;
-    private int levelId_ = 0;
+    public static final int SCORE_LIST_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList scoreList_ =
+        emptyIntList();
     /**
-     * <code>uint32 level_id = 5;</code>
-     * @return The levelId.
+     * <code>repeated uint32 score_list = 10;</code>
+     * @return A list containing the scoreList.
      */
     @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
+    public java.util.List<java.lang.Integer>
+        getScoreListList() {
+      return scoreList_;
     }
+    /**
+     * <code>repeated uint32 score_list = 10;</code>
+     * @return The count of scoreList.
+     */
+    public int getScoreListCount() {
+      return scoreList_.size();
+    }
+    /**
+     * <code>repeated uint32 score_list = 10;</code>
+     * @param index The index of the element to return.
+     * @return The scoreList at the given index.
+     */
+    public int getScoreList(int index) {
+      return scoreList_.getInt(index);
+    }
+    private int scoreListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -186,33 +186,37 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (levelId_ != 0) {
+        output.writeUInt32(2, levelId_);
+      }
       if (difficultyId_ != 0) {
         output.writeUInt32(4, difficultyId_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(5, levelId_);
+      if (isNewRecord_ != false) {
+        output.writeBool(7, isNewRecord_);
       }
       if (getScoreListList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(82);
         output.writeUInt32NoTag(scoreListMemoizedSerializedSize);
       }
       for (int i = 0; i < scoreList_.size(); i++) {
         output.writeUInt32NoTag(scoreList_.getInt(i));
       }
-      if (isNewRecord_ != false) {
-        output.writeBool(14, isNewRecord_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, levelId_);
+      }
       if (difficultyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, difficultyId_);
       }
-      if (levelId_ != 0) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, levelId_);
+          .computeBoolSize(7, isNewRecord_);
       }
       {
         int dataSize = 0;
@@ -227,10 +231,6 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
               .computeInt32SizeNoTag(dataSize);
         }
         scoreListMemoizedSerializedSize = dataSize;
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isNewRecord_);
       }
       return size;
     }
@@ -256,14 +256,14 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.DiversityBattleSettleInfo._DiversityBattleSettleInfo other = (emu.grasscutter.net.proto.DiversityBattleSettleInfo._DiversityBattleSettleInfo) obj;
 
-      if (!getScoreListList()
-          .equals(other.getScoreListList())) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
       if (getDifficultyId()
           != other.getDifficultyId()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
-      if (getLevelId()
-          != other.getLevelId()) return false;
+      if (!getScoreListList()
+          .equals(other.getScoreListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -275,17 +275,17 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getScoreListCount() > 0) {
-        hash = (37 * hash) + SCORE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getScoreListList().hashCode();
-      }
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + DIFFICULTY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDifficultyId();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
+      if (getScoreListCount() > 0) {
+        hash = (37 * hash) + SCORE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getScoreListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -417,10 +417,10 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        scoreList_ = emptyIntList();
+        levelId_ = 0;
         difficultyId_ = 0;
         isNewRecord_ = false;
-        levelId_ = 0;
+        scoreList_ = emptyIntList();
         return this;
       }
 
@@ -455,8 +455,7 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.DiversityBattleSettleInfo._DiversityBattleSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          scoreList_.makeImmutable();
-          result.scoreList_ = scoreList_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.difficultyId_ = difficultyId_;
@@ -465,7 +464,8 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
           result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.levelId_ = levelId_;
+          scoreList_.makeImmutable();
+          result.scoreList_ = scoreList_;
         }
       }
 
@@ -481,16 +481,8 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DiversityBattleSettleInfo._DiversityBattleSettleInfo other) {
         if (other == emu.grasscutter.net.proto.DiversityBattleSettleInfo._DiversityBattleSettleInfo.getDefaultInstance()) return this;
-        if (!other.scoreList_.isEmpty()) {
-          if (scoreList_.isEmpty()) {
-            scoreList_ = other.scoreList_;
-            scoreList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureScoreListIsMutable();
-            scoreList_.addAll(other.scoreList_);
-          }
-          onChanged();
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (other.getDifficultyId() != 0) {
           setDifficultyId(other.getDifficultyId());
@@ -498,8 +490,16 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
+        if (!other.scoreList_.isEmpty()) {
+          if (scoreList_.isEmpty()) {
+            scoreList_ = other.scoreList_;
+            scoreList_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureScoreListIsMutable();
+            scoreList_.addAll(other.scoreList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -525,23 +525,28 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
+              case 16: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
               case 32: {
                 difficultyId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 32
-              case 40: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              case 56: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 40
-              case 64: {
+              } // case 56
+              case 80: {
                 int v = input.readUInt32();
                 ensureScoreListIsMutable();
                 scoreList_.addInt(v);
                 break;
-              } // case 64
-              case 66: {
+              } // case 80
+              case 82: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureScoreListIsMutable();
@@ -550,12 +555,7 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
                 }
                 input.popLimit(limit);
                 break;
-              } // case 66
-              case 112: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -573,86 +573,34 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList scoreList_ = emptyIntList();
-      private void ensureScoreListIsMutable() {
-        if (!scoreList_.isModifiable()) {
-          scoreList_ = makeMutableCopy(scoreList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int levelId_ ;
       /**
-       * <code>repeated uint32 score_list = 8;</code>
-       * @return A list containing the scoreList.
+       * <code>uint32 level_id = 2;</code>
+       * @return The levelId.
        */
-      public java.util.List<java.lang.Integer>
-          getScoreListList() {
-        scoreList_.makeImmutable();
-        return scoreList_;
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>repeated uint32 score_list = 8;</code>
-       * @return The count of scoreList.
-       */
-      public int getScoreListCount() {
-        return scoreList_.size();
-      }
-      /**
-       * <code>repeated uint32 score_list = 8;</code>
-       * @param index The index of the element to return.
-       * @return The scoreList at the given index.
-       */
-      public int getScoreList(int index) {
-        return scoreList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 score_list = 8;</code>
-       * @param index The index to set the value at.
-       * @param value The scoreList to set.
+       * <code>uint32 level_id = 2;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setScoreList(
-          int index, int value) {
+      public Builder setLevelId(int value) {
 
-        ensureScoreListIsMutable();
-        scoreList_.setInt(index, value);
+        levelId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 score_list = 8;</code>
-       * @param value The scoreList to add.
+       * <code>uint32 level_id = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder addScoreList(int value) {
-
-        ensureScoreListIsMutable();
-        scoreList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 score_list = 8;</code>
-       * @param values The scoreList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllScoreList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureScoreListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, scoreList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 score_list = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScoreList() {
-        scoreList_ = emptyIntList();
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -691,7 +639,7 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 14;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -699,7 +647,7 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 14;</code>
+       * <code>bool is_new_record = 7;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -711,7 +659,7 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>bool is_new_record = 14;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -721,34 +669,86 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
         return this;
       }
 
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 5;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
+      private com.google.protobuf.Internal.IntList scoreList_ = emptyIntList();
+      private void ensureScoreListIsMutable() {
+        if (!scoreList_.isModifiable()) {
+          scoreList_ = makeMutableCopy(scoreList_);
+        }
+        bitField0_ |= 0x00000008;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
-       * @param value The levelId to set.
+       * <code>repeated uint32 score_list = 10;</code>
+       * @return A list containing the scoreList.
+       */
+      public java.util.List<java.lang.Integer>
+          getScoreListList() {
+        scoreList_.makeImmutable();
+        return scoreList_;
+      }
+      /**
+       * <code>repeated uint32 score_list = 10;</code>
+       * @return The count of scoreList.
+       */
+      public int getScoreListCount() {
+        return scoreList_.size();
+      }
+      /**
+       * <code>repeated uint32 score_list = 10;</code>
+       * @param index The index of the element to return.
+       * @return The scoreList at the given index.
+       */
+      public int getScoreList(int index) {
+        return scoreList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 score_list = 10;</code>
+       * @param index The index to set the value at.
+       * @param value The scoreList to set.
        * @return This builder for chaining.
        */
-      public Builder setLevelId(int value) {
+      public Builder setScoreList(
+          int index, int value) {
 
-        levelId_ = value;
+        ensureScoreListIsMutable();
+        scoreList_.setInt(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 5;</code>
+       * <code>repeated uint32 score_list = 10;</code>
+       * @param value The scoreList to add.
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder addScoreList(int value) {
+
+        ensureScoreListIsMutable();
+        scoreList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 score_list = 10;</code>
+       * @param values The scoreList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllScoreList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureScoreListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, scoreList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 score_list = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScoreList() {
+        scoreList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
-        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -819,9 +819,9 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n _DiversityBattleSettleInfo.proto\"p\n\032_D" +
-      "iversityBattleSettleInfo\022\022\n\nscore_list\030\010" +
-      " \003(\r\022\025\n\rdifficulty_id\030\004 \001(\r\022\025\n\ris_new_re" +
-      "cord\030\016 \001(\010\022\020\n\010level_id\030\005 \001(\rB\033\n\031emu.gras" +
+      "iversityBattleSettleInfo\022\020\n\010level_id\030\002 \001" +
+      "(\r\022\025\n\rdifficulty_id\030\004 \001(\r\022\025\n\ris_new_reco" +
+      "rd\030\007 \001(\010\022\022\n\nscore_list\030\n \003(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -833,7 +833,7 @@ public final class DiversityBattleSettleInfo extends com.google.protobuf.Generat
     internal_static__DiversityBattleSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__DiversityBattleSettleInfo_descriptor,
-        new java.lang.String[] { "ScoreList", "DifficultyId", "IsNewRecord", "LevelId", });
+        new java.lang.String[] { "LevelId", "DifficultyId", "IsNewRecord", "ScoreList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

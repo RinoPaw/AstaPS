@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HPNBFNBFECM.proto";
+
+// CmdId: 320
+message MonsterChessFightControllerInfoNotify {
+  float COLMDCKHFJD = 9;
+  repeated HPNBFNBFECM KAOBCJNHINA = 13;
+}

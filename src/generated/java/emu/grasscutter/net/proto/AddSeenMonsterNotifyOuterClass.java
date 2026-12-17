@@ -31,23 +31,27 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 8;</code>
      * @return A list containing the monsterIdList.
      */
     java.util.List<java.lang.Integer> getMonsterIdListList();
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 8;</code>
      * @return The count of monsterIdList.
      */
     int getMonsterIdListCount();
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The monsterIdList at the given index.
      */
     int getMonsterIdList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 26666
+   * </pre>
+   *
    * Protobuf type {@code AddSeenMonsterNotify}
    */
   public static final class AddSeenMonsterNotify extends
@@ -90,12 +94,12 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.AddSeenMonsterNotifyOuterClass.AddSeenMonsterNotify.class, emu.grasscutter.net.proto.AddSeenMonsterNotifyOuterClass.AddSeenMonsterNotify.Builder.class);
     }
 
-    public static final int MONSTER_ID_LIST_FIELD_NUMBER = 11;
+    public static final int MONSTER_ID_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList monsterIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 8;</code>
      * @return A list containing the monsterIdList.
      */
     @java.lang.Override
@@ -104,14 +108,14 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
       return monsterIdList_;
     }
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 8;</code>
      * @return The count of monsterIdList.
      */
     public int getMonsterIdListCount() {
       return monsterIdList_.size();
     }
     /**
-     * <code>repeated uint32 monster_id_list = 11;</code>
+     * <code>repeated uint32 monster_id_list = 8;</code>
      * @param index The index of the element to return.
      * @return The monsterIdList at the given index.
      */
@@ -136,7 +140,7 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
                         throws java.io.IOException {
       getSerializedSize();
       if (getMonsterIdListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(monsterIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < monsterIdList_.size(); i++) {
@@ -299,6 +303,10 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26666
+     * </pre>
+     *
      * Protobuf type {@code AddSeenMonsterNotify}
      */
     public static final class Builder extends
@@ -419,13 +427,13 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 88: {
+              case 64: {
                 int v = input.readUInt32();
                 ensureMonsterIdListIsMutable();
                 monsterIdList_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMonsterIdListIsMutable();
@@ -434,7 +442,7 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +468,7 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 8;</code>
        * @return A list containing the monsterIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +477,14 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
         return monsterIdList_;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 8;</code>
        * @return The count of monsterIdList.
        */
       public int getMonsterIdListCount() {
         return monsterIdList_.size();
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 8;</code>
        * @param index The index of the element to return.
        * @return The monsterIdList at the given index.
        */
@@ -484,7 +492,7 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
         return monsterIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 8;</code>
        * @param index The index to set the value at.
        * @param value The monsterIdList to set.
        * @return This builder for chaining.
@@ -499,7 +507,7 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 8;</code>
        * @param value The monsterIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +520,7 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 8;</code>
        * @param values The monsterIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 monster_id_list = 11;</code>
+       * <code>repeated uint32 monster_id_list = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearMonsterIdList() {
@@ -602,7 +610,7 @@ public final class AddSeenMonsterNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032AddSeenMonsterNotify.proto\"/\n\024AddSeenM" +
-      "onsterNotify\022\027\n\017monster_id_list\030\013 \003(\rB\033\n" +
+      "onsterNotify\022\027\n\017monster_id_list\030\010 \003(\rB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

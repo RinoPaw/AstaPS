@@ -4,9 +4,10 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Uint32Pair.proto";
 
+// CmdId: 26810
 message DailyTaskDataNotify {
-  repeated Uint32Pair _finished_uid_daily_task_list = 12;
-  uint32 score_reward_id = 4;
-  uint32 finished_num = 6;
-  bool is_taken_score_reward = 2;
+  uint32 finished_num = 2;
+  bool is_taken_score_reward = 3;
+  uint32 score_reward_id = 8;
+  repeated Uint32Pair _finished_uid_daily_task_list = 15;
 }

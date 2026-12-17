@@ -31,6 +31,12 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 scene_id = 1;</code>
+     * @return The sceneId.
+     */
+    int getSceneId();
+
+    /**
      * <code>string name = 2;</code>
      * @return The name.
      */
@@ -58,10 +64,21 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
-     * <code>uint32 scene_id = 1;</code>
-     * @return The sceneId.
+     * <code>.MapMarkPointType point_type = 4;</code>
+     * @return The enum numeric value on the wire for pointType.
      */
-    int getSceneId();
+    int getPointTypeValue();
+    /**
+     * <code>.MapMarkPointType point_type = 4;</code>
+     * @return The pointType.
+     */
+    emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType getPointType();
+
+    /**
+     * <code>uint32 monster_id = 5;</code>
+     * @return The monsterId.
+     */
+    int getMonsterId();
 
     /**
      * <code>.MapMarkFromType from_type = 6;</code>
@@ -75,33 +92,16 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType getFromType();
 
     /**
-     * <code>uint32 _map_layer_id = 8;</code>
-     * @return The mapLayerId.
-     */
-    int getMapLayerId();
-
-    /**
      * <code>uint32 quest_id = 7;</code>
      * @return The questId.
      */
     int getQuestId();
 
     /**
-     * <code>uint32 monster_id = 5;</code>
-     * @return The monsterId.
+     * <code>uint32 _map_layer_id = 8;</code>
+     * @return The mapLayerId.
      */
-    int getMonsterId();
-
-    /**
-     * <code>.MapMarkPointType point_type = 4;</code>
-     * @return The enum numeric value on the wire for pointType.
-     */
-    int getPointTypeValue();
-    /**
-     * <code>.MapMarkPointType point_type = 4;</code>
-     * @return The pointType.
-     */
-    emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType getPointType();
+    int getMapLayerId();
   }
   /**
    * Protobuf type {@code MapMarkPoint}
@@ -126,8 +126,8 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
     }
     private MapMarkPoint() {
       name_ = "";
-      fromType_ = 0;
       pointType_ = 0;
+      fromType_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -149,6 +149,17 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
     }
 
     private int bitField0_;
+    public static final int SCENE_ID_FIELD_NUMBER = 1;
+    private int sceneId_ = 0;
+    /**
+     * <code>uint32 scene_id = 1;</code>
+     * @return The sceneId.
+     */
+    @java.lang.Override
+    public int getSceneId() {
+      return sceneId_;
+    }
+
     public static final int NAME_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
@@ -214,15 +225,33 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 1;
-    private int sceneId_ = 0;
+    public static final int POINT_TYPE_FIELD_NUMBER = 4;
+    private int pointType_ = 0;
     /**
-     * <code>uint32 scene_id = 1;</code>
-     * @return The sceneId.
+     * <code>.MapMarkPointType point_type = 4;</code>
+     * @return The enum numeric value on the wire for pointType.
+     */
+    @java.lang.Override public int getPointTypeValue() {
+      return pointType_;
+    }
+    /**
+     * <code>.MapMarkPointType point_type = 4;</code>
+     * @return The pointType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType getPointType() {
+      emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType result = emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType.forNumber(pointType_);
+      return result == null ? emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType.UNRECOGNIZED : result;
+    }
+
+    public static final int MONSTER_ID_FIELD_NUMBER = 5;
+    private int monsterId_ = 0;
+    /**
+     * <code>uint32 monster_id = 5;</code>
+     * @return The monsterId.
      */
     @java.lang.Override
-    public int getSceneId() {
-      return sceneId_;
+    public int getMonsterId() {
+      return monsterId_;
     }
 
     public static final int FROM_TYPE_FIELD_NUMBER = 6;
@@ -243,17 +272,6 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
       return result == null ? emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType.UNRECOGNIZED : result;
     }
 
-    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 8;
-    private int MapLayerId_ = 0;
-    /**
-     * <code>uint32 _map_layer_id = 8;</code>
-     * @return The mapLayerId.
-     */
-    @java.lang.Override
-    public int getMapLayerId() {
-      return MapLayerId_;
-    }
-
     public static final int QUEST_ID_FIELD_NUMBER = 7;
     private int questId_ = 0;
     /**
@@ -265,33 +283,15 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
       return questId_;
     }
 
-    public static final int MONSTER_ID_FIELD_NUMBER = 5;
-    private int monsterId_ = 0;
+    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 8;
+    private int MapLayerId_ = 0;
     /**
-     * <code>uint32 monster_id = 5;</code>
-     * @return The monsterId.
+     * <code>uint32 _map_layer_id = 8;</code>
+     * @return The mapLayerId.
      */
     @java.lang.Override
-    public int getMonsterId() {
-      return monsterId_;
-    }
-
-    public static final int POINT_TYPE_FIELD_NUMBER = 4;
-    private int pointType_ = 0;
-    /**
-     * <code>.MapMarkPointType point_type = 4;</code>
-     * @return The enum numeric value on the wire for pointType.
-     */
-    @java.lang.Override public int getPointTypeValue() {
-      return pointType_;
-    }
-    /**
-     * <code>.MapMarkPointType point_type = 4;</code>
-     * @return The pointType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType getPointType() {
-      emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType result = emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType.forNumber(pointType_);
-      return result == null ? emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType.UNRECOGNIZED : result;
+    public int getMapLayerId() {
+      return MapLayerId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -391,6 +391,8 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint other = (emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint) obj;
 
+      if (getSceneId()
+          != other.getSceneId()) return false;
       if (!getName()
           .equals(other.getName())) return false;
       if (hasPos() != other.hasPos()) return false;
@@ -398,16 +400,14 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (getSceneId()
-          != other.getSceneId()) return false;
-      if (fromType_ != other.fromType_) return false;
-      if (getMapLayerId()
-          != other.getMapLayerId()) return false;
-      if (getQuestId()
-          != other.getQuestId()) return false;
+      if (pointType_ != other.pointType_) return false;
       if (getMonsterId()
           != other.getMonsterId()) return false;
-      if (pointType_ != other.pointType_) return false;
+      if (fromType_ != other.fromType_) return false;
+      if (getQuestId()
+          != other.getQuestId()) return false;
+      if (getMapLayerId()
+          != other.getMapLayerId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -419,24 +419,24 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSceneId();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
-      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSceneId();
-      hash = (37 * hash) + FROM_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + fromType_;
-      hash = (37 * hash) + _MAP_LAYER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMapLayerId();
-      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getQuestId();
-      hash = (37 * hash) + MONSTER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMonsterId();
       hash = (37 * hash) + POINT_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + pointType_;
+      hash = (37 * hash) + MONSTER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMonsterId();
+      hash = (37 * hash) + FROM_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + fromType_;
+      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestId();
+      hash = (37 * hash) + _MAP_LAYER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMapLayerId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -574,18 +574,18 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        sceneId_ = 0;
         name_ = "";
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        sceneId_ = 0;
-        fromType_ = 0;
-        MapLayerId_ = 0;
-        questId_ = 0;
-        monsterId_ = 0;
         pointType_ = 0;
+        monsterId_ = 0;
+        fromType_ = 0;
+        questId_ = 0;
+        MapLayerId_ = 0;
         return this;
       }
 
@@ -620,32 +620,32 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.sceneId_ = sceneId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.name_ = name_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.sceneId_ = sceneId_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.fromType_ = fromType_;
+          result.pointType_ = pointType_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.MapLayerId_ = MapLayerId_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.questId_ = questId_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.monsterId_ = monsterId_;
         }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.fromType_ = fromType_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.questId_ = questId_;
+        }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.pointType_ = pointType_;
+          result.MapLayerId_ = MapLayerId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -662,31 +662,31 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint other) {
         if (other == emu.grasscutter.net.proto.MapMarkPointOuterClass.MapMarkPoint.getDefaultInstance()) return this;
+        if (other.getSceneId() != 0) {
+          setSceneId(other.getSceneId());
+        }
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (other.hasPos()) {
           mergePos(other.getPos());
         }
-        if (other.getSceneId() != 0) {
-          setSceneId(other.getSceneId());
-        }
-        if (other.fromType_ != 0) {
-          setFromTypeValue(other.getFromTypeValue());
-        }
-        if (other.getMapLayerId() != 0) {
-          setMapLayerId(other.getMapLayerId());
-        }
-        if (other.getQuestId() != 0) {
-          setQuestId(other.getQuestId());
+        if (other.pointType_ != 0) {
+          setPointTypeValue(other.getPointTypeValue());
         }
         if (other.getMonsterId() != 0) {
           setMonsterId(other.getMonsterId());
         }
-        if (other.pointType_ != 0) {
-          setPointTypeValue(other.getPointTypeValue());
+        if (other.fromType_ != 0) {
+          setFromTypeValue(other.getFromTypeValue());
+        }
+        if (other.getQuestId() != 0) {
+          setQuestId(other.getQuestId());
+        }
+        if (other.getMapLayerId() != 0) {
+          setMapLayerId(other.getMapLayerId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -714,44 +714,44 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 name_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 32: {
                 pointType_ = input.readEnum();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 monsterId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 fromType_ = input.readEnum();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
                 questId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
                 MapLayerId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 64
               default: {
@@ -770,6 +770,38 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       private int bitField0_;
+
+      private int sceneId_ ;
+      /**
+       * <code>uint32 scene_id = 1;</code>
+       * @return The sceneId.
+       */
+      @java.lang.Override
+      public int getSceneId() {
+        return sceneId_;
+      }
+      /**
+       * <code>uint32 scene_id = 1;</code>
+       * @param value The sceneId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSceneId(int value) {
+
+        sceneId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 scene_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        sceneId_ = 0;
+        onChanged();
+        return this;
+      }
 
       private java.lang.Object name_ = "";
       /**
@@ -814,7 +846,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         name_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -824,7 +856,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder clearName() {
         name_ = getDefaultInstance().getName();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -838,7 +870,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         name_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -851,7 +883,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.Vector pos = 3;</code>
@@ -874,7 +906,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -888,7 +920,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -897,7 +929,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -908,7 +940,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -917,7 +949,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
        * <code>.Vector pos = 3;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -930,7 +962,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
        * <code>.Vector pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -962,150 +994,54 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
         return posBuilder_;
       }
 
-      private int sceneId_ ;
+      private int pointType_ = 0;
       /**
-       * <code>uint32 scene_id = 1;</code>
-       * @return The sceneId.
+       * <code>.MapMarkPointType point_type = 4;</code>
+       * @return The enum numeric value on the wire for pointType.
        */
-      @java.lang.Override
-      public int getSceneId() {
-        return sceneId_;
+      @java.lang.Override public int getPointTypeValue() {
+        return pointType_;
       }
       /**
-       * <code>uint32 scene_id = 1;</code>
-       * @param value The sceneId to set.
+       * <code>.MapMarkPointType point_type = 4;</code>
+       * @param value The enum numeric value on the wire for pointType to set.
        * @return This builder for chaining.
        */
-      public Builder setSceneId(int value) {
-
-        sceneId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 scene_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        sceneId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int fromType_ = 0;
-      /**
-       * <code>.MapMarkFromType from_type = 6;</code>
-       * @return The enum numeric value on the wire for fromType.
-       */
-      @java.lang.Override public int getFromTypeValue() {
-        return fromType_;
-      }
-      /**
-       * <code>.MapMarkFromType from_type = 6;</code>
-       * @param value The enum numeric value on the wire for fromType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFromTypeValue(int value) {
-        fromType_ = value;
+      public Builder setPointTypeValue(int value) {
+        pointType_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.MapMarkFromType from_type = 6;</code>
-       * @return The fromType.
+       * <code>.MapMarkPointType point_type = 4;</code>
+       * @return The pointType.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType getFromType() {
-        emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType result = emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType.forNumber(fromType_);
-        return result == null ? emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType.UNRECOGNIZED : result;
+      public emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType getPointType() {
+        emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType result = emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType.forNumber(pointType_);
+        return result == null ? emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.MapMarkFromType from_type = 6;</code>
-       * @param value The fromType to set.
+       * <code>.MapMarkPointType point_type = 4;</code>
+       * @param value The pointType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setFromType(emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType value) {
+      public Builder setPointType(emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType value) {
         java.util.Objects.requireNonNull(value);
         bitField0_ |= 0x00000008;
-        fromType_ = value.getNumber();
+        pointType_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.MapMarkFromType from_type = 6;</code>
+       * <code>.MapMarkPointType point_type = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFromType() {
+      public Builder clearPointType() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        fromType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int MapLayerId_ ;
-      /**
-       * <code>uint32 _map_layer_id = 8;</code>
-       * @return The mapLayerId.
-       */
-      @java.lang.Override
-      public int getMapLayerId() {
-        return MapLayerId_;
-      }
-      /**
-       * <code>uint32 _map_layer_id = 8;</code>
-       * @param value The mapLayerId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMapLayerId(int value) {
-
-        MapLayerId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _map_layer_id = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMapLayerId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        MapLayerId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int questId_ ;
-      /**
-       * <code>uint32 quest_id = 7;</code>
-       * @return The questId.
-       */
-      @java.lang.Override
-      public int getQuestId() {
-        return questId_;
-      }
-      /**
-       * <code>uint32 quest_id = 7;</code>
-       * @param value The questId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setQuestId(int value) {
-
-        questId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 quest_id = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearQuestId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        questId_ = 0;
+        pointType_ = 0;
         onChanged();
         return this;
       }
@@ -1127,7 +1063,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
       public Builder setMonsterId(int value) {
 
         monsterId_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1136,60 +1072,124 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearMonsterId() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000010);
         monsterId_ = 0;
         onChanged();
         return this;
       }
 
-      private int pointType_ = 0;
+      private int fromType_ = 0;
       /**
-       * <code>.MapMarkPointType point_type = 4;</code>
-       * @return The enum numeric value on the wire for pointType.
+       * <code>.MapMarkFromType from_type = 6;</code>
+       * @return The enum numeric value on the wire for fromType.
        */
-      @java.lang.Override public int getPointTypeValue() {
-        return pointType_;
+      @java.lang.Override public int getFromTypeValue() {
+        return fromType_;
       }
       /**
-       * <code>.MapMarkPointType point_type = 4;</code>
-       * @param value The enum numeric value on the wire for pointType to set.
+       * <code>.MapMarkFromType from_type = 6;</code>
+       * @param value The enum numeric value on the wire for fromType to set.
        * @return This builder for chaining.
        */
-      public Builder setPointTypeValue(int value) {
-        pointType_ = value;
-        bitField0_ |= 0x00000080;
+      public Builder setFromTypeValue(int value) {
+        fromType_ = value;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>.MapMarkPointType point_type = 4;</code>
-       * @return The pointType.
+       * <code>.MapMarkFromType from_type = 6;</code>
+       * @return The fromType.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType getPointType() {
-        emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType result = emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType.forNumber(pointType_);
-        return result == null ? emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType.UNRECOGNIZED : result;
+      public emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType getFromType() {
+        emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType result = emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType.forNumber(fromType_);
+        return result == null ? emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.MapMarkPointType point_type = 4;</code>
-       * @param value The pointType to set.
+       * <code>.MapMarkFromType from_type = 6;</code>
+       * @param value The fromType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setPointType(emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.MapMarkPointType value) {
+      public Builder setFromType(emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.MapMarkFromType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000080;
-        pointType_ = value.getNumber();
+        bitField0_ |= 0x00000020;
+        fromType_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.MapMarkPointType point_type = 4;</code>
+       * <code>.MapMarkFromType from_type = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPointType() {
+      public Builder clearFromType() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        fromType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int questId_ ;
+      /**
+       * <code>uint32 quest_id = 7;</code>
+       * @return The questId.
+       */
+      @java.lang.Override
+      public int getQuestId() {
+        return questId_;
+      }
+      /**
+       * <code>uint32 quest_id = 7;</code>
+       * @param value The questId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuestId(int value) {
+
+        questId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 quest_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        questId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int MapLayerId_ ;
+      /**
+       * <code>uint32 _map_layer_id = 8;</code>
+       * @return The mapLayerId.
+       */
+      @java.lang.Override
+      public int getMapLayerId() {
+        return MapLayerId_;
+      }
+      /**
+       * <code>uint32 _map_layer_id = 8;</code>
+       * @param value The mapLayerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMapLayerId(int value) {
+
+        MapLayerId_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _map_layer_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMapLayerId() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        pointType_ = 0;
+        MapLayerId_ = 0;
         onChanged();
         return this;
       }
@@ -1261,12 +1261,12 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\022MapMarkPoint.proto\032\025MapMarkFromType.pr" +
       "oto\032\026MapMarkPointType.proto\032\014Vector.prot" +
-      "o\"\315\001\n\014MapMarkPoint\022\014\n\004name\030\002 \001(\t\022\024\n\003pos\030" +
-      "\003 \001(\0132\007.Vector\022\020\n\010scene_id\030\001 \001(\r\022#\n\tfrom" +
-      "_type\030\006 \001(\0162\020.MapMarkFromType\022\025\n\r_map_la" +
-      "yer_id\030\010 \001(\r\022\020\n\010quest_id\030\007 \001(\r\022\022\n\nmonste" +
-      "r_id\030\005 \001(\r\022%\n\npoint_type\030\004 \001(\0162\021.MapMark" +
-      "PointTypeB\033\n\031emu.grasscutter.net.protob\006" +
+      "o\"\315\001\n\014MapMarkPoint\022\020\n\010scene_id\030\001 \001(\r\022\014\n\004" +
+      "name\030\002 \001(\t\022\024\n\003pos\030\003 \001(\0132\007.Vector\022%\n\npoin" +
+      "t_type\030\004 \001(\0162\021.MapMarkPointType\022\022\n\nmonst" +
+      "er_id\030\005 \001(\r\022#\n\tfrom_type\030\006 \001(\0162\020.MapMark" +
+      "FromType\022\020\n\010quest_id\030\007 \001(\r\022\025\n\r_map_layer" +
+      "_id\030\010 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1281,7 +1281,7 @@ public final class MapMarkPointOuterClass extends com.google.protobuf.GeneratedF
     internal_static_MapMarkPoint_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MapMarkPoint_descriptor,
-        new java.lang.String[] { "Name", "Pos", "SceneId", "FromType", "MapLayerId", "QuestId", "MonsterId", "PointType", });
+        new java.lang.String[] { "SceneId", "Name", "Pos", "PointType", "MonsterId", "FromType", "QuestId", "MapLayerId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MapMarkFromTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MapMarkPointTypeOuterClass.getDescriptor();

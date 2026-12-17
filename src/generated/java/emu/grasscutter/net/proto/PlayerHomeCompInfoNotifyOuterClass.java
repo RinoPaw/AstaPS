@@ -31,21 +31,25 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+     * <code>.PlayerHomeCompInfo comp_info = 2;</code>
      * @return Whether the compInfo field is set.
      */
     boolean hasCompInfo();
     /**
-     * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+     * <code>.PlayerHomeCompInfo comp_info = 2;</code>
      * @return The compInfo.
      */
     emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo getCompInfo();
     /**
-     * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+     * <code>.PlayerHomeCompInfo comp_info = 2;</code>
      */
     emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfoOrBuilder getCompInfoOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 26820
+   * </pre>
+   *
    * Protobuf type {@code PlayerHomeCompInfoNotify}
    */
   public static final class PlayerHomeCompInfoNotify extends
@@ -88,10 +92,10 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
     }
 
     private int bitField0_;
-    public static final int COMP_INFO_FIELD_NUMBER = 11;
+    public static final int COMP_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo compInfo_;
     /**
-     * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+     * <code>.PlayerHomeCompInfo comp_info = 2;</code>
      * @return Whether the compInfo field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+     * <code>.PlayerHomeCompInfo comp_info = 2;</code>
      * @return The compInfo.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
       return compInfo_ == null ? emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo.getDefaultInstance() : compInfo_;
     }
     /**
-     * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+     * <code>.PlayerHomeCompInfo comp_info = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfoOrBuilder getCompInfoOrBuilder() {
@@ -129,7 +133,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getCompInfo());
+        output.writeMessage(2, getCompInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getCompInfo());
+          .computeMessageSize(2, getCompInfo());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26820
+     * </pre>
+     *
      * Protobuf type {@code PlayerHomeCompInfoNotify}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 90: {
+              case 18: {
                 input.readMessage(
                     internalGetCompInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo, emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo.Builder, emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfoOrBuilder> compInfoBuilder_;
       /**
-       * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+       * <code>.PlayerHomeCompInfo comp_info = 2;</code>
        * @return Whether the compInfo field is set.
        */
       public boolean hasCompInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+       * <code>.PlayerHomeCompInfo comp_info = 2;</code>
        * @return The compInfo.
        */
       public emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo getCompInfo() {
@@ -453,7 +461,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+       * <code>.PlayerHomeCompInfo comp_info = 2;</code>
        */
       public Builder setCompInfo(emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo value) {
         if (compInfoBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+       * <code>.PlayerHomeCompInfo comp_info = 2;</code>
        */
       public Builder setCompInfo(
           emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+       * <code>.PlayerHomeCompInfo comp_info = 2;</code>
        */
       public Builder mergeCompInfo(emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo value) {
         if (compInfoBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+       * <code>.PlayerHomeCompInfo comp_info = 2;</code>
        */
       public Builder clearCompInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+       * <code>.PlayerHomeCompInfo comp_info = 2;</code>
        */
       public emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo.Builder getCompInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
         return internalGetCompInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+       * <code>.PlayerHomeCompInfo comp_info = 2;</code>
        */
       public emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfoOrBuilder getCompInfoOrBuilder() {
         if (compInfoBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.PlayerHomeCompInfo comp_info = 11;</code>
+       * <code>.PlayerHomeCompInfo comp_info = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo, emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfo.Builder, emu.grasscutter.net.proto.PlayerHomeCompInfoOuterClass.PlayerHomeCompInfoOrBuilder> 
@@ -617,7 +625,7 @@ public final class PlayerHomeCompInfoNotifyOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036PlayerHomeCompInfoNotify.proto\032\030Player" +
       "HomeCompInfo.proto\"B\n\030PlayerHomeCompInfo" +
-      "Notify\022&\n\tcomp_info\030\013 \001(\0132\023.PlayerHomeCo" +
+      "Notify\022&\n\tcomp_info\030\002 \001(\0132\023.PlayerHomeCo" +
       "mpInfoB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };

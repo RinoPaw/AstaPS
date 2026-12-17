@@ -11,9 +11,9 @@ import emu.grasscutter.server.game.GameSession;
 
 /**
  * Handbook preparation "quick open" path. Read by hand so a malformed body still opens the
- * handbook; the field number comes from the generated _DungeonQuickOpenReq (1 in 7.0, 7 in 7.1).
+ * handbook. Use the generated field number for the request.
  */
-@Opcodes(PacketOpcodes.DungeonQuickOpenReq)
+@Opcodes(PacketOpcodes._DungeonQuickOpenReq)
 public class HandlerDungeonQuickOpenReq extends PacketHandler {
     @Override
     public void handle(GameSession session, byte[] header, byte[] payload) throws Exception {
@@ -36,6 +36,6 @@ public class HandlerDungeonQuickOpenReq extends PacketHandler {
             }
         }
         DomainDungeonHelper.handleQuickOpen(session.getPlayer(), entryConfigId);
-        session.send(new BasePacket(PacketOpcodes.DungeonQuickOpenRsp));
+        session.send(new BasePacket(PacketOpcodes._DungeonQuickOpenRsp));
     }
 }

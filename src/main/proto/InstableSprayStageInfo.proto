@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "InstableSprayTeamInfo.proto";
 
 message InstableSprayStageInfo {
-  repeated InstableSprayTeamInfo team_info_list = 4;
-  bool is_finished = 3;
-  uint32 max_score = 2;
   uint32 stage_id = 1;
+  uint32 max_score = 2;
+  bool is_finished = 3;
+  repeated InstableSprayTeamInfo team_info_list = 4;
 }

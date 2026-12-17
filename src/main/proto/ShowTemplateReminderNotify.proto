@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 596
+message ShowTemplateReminderNotify {
+  uint32 template_reminder_id = 3;
+  bool is_need_cache = 7;
+  repeated int32 param_list = 12;
+  bool is_revoke = 13;
+  repeated uint32 param_uid_list = 15;
+}

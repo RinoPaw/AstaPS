@@ -31,24 +31,28 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 gadget_entity_id = 15;</code>
+     * <code>uint32 CLDFPBMLEJC = 2;</code>
+     * @return The cLDFPBMLEJC.
+     */
+    int getCLDFPBMLEJC();
+
+    /**
+     * <code>uint32 gadget_entity_id = 7;</code>
      * @return The gadgetEntityId.
      */
     int getGadgetEntityId();
 
     /**
-     * <code>uint32 CJIPKAIPCIB = 3;</code>
-     * @return The cJIPKAIPCIB.
-     */
-    int getCJIPKAIPCIB();
-
-    /**
-     * <code>uint32 option_id = 9;</code>
+     * <code>uint32 option_id = 11;</code>
      * @return The optionId.
      */
     int getOptionId();
   }
   /**
+   * <pre>
+   * CmdId: 29298
+   * </pre>
+   *
    * Protobuf type {@code SelectWorktopOptionReq}
    */
   public static final class SelectWorktopOptionReq extends
@@ -90,10 +94,21 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.SelectWorktopOptionReqOuterClass.SelectWorktopOptionReq.class, emu.grasscutter.net.proto.SelectWorktopOptionReqOuterClass.SelectWorktopOptionReq.Builder.class);
     }
 
-    public static final int GADGET_ENTITY_ID_FIELD_NUMBER = 15;
+    public static final int CLDFPBMLEJC_FIELD_NUMBER = 2;
+    private int cLDFPBMLEJC_ = 0;
+    /**
+     * <code>uint32 CLDFPBMLEJC = 2;</code>
+     * @return The cLDFPBMLEJC.
+     */
+    @java.lang.Override
+    public int getCLDFPBMLEJC() {
+      return cLDFPBMLEJC_;
+    }
+
+    public static final int GADGET_ENTITY_ID_FIELD_NUMBER = 7;
     private int gadgetEntityId_ = 0;
     /**
-     * <code>uint32 gadget_entity_id = 15;</code>
+     * <code>uint32 gadget_entity_id = 7;</code>
      * @return The gadgetEntityId.
      */
     @java.lang.Override
@@ -101,21 +116,10 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
       return gadgetEntityId_;
     }
 
-    public static final int CJIPKAIPCIB_FIELD_NUMBER = 3;
-    private int cJIPKAIPCIB_ = 0;
-    /**
-     * <code>uint32 CJIPKAIPCIB = 3;</code>
-     * @return The cJIPKAIPCIB.
-     */
-    @java.lang.Override
-    public int getCJIPKAIPCIB() {
-      return cJIPKAIPCIB_;
-    }
-
-    public static final int OPTION_ID_FIELD_NUMBER = 9;
+    public static final int OPTION_ID_FIELD_NUMBER = 11;
     private int optionId_ = 0;
     /**
-     * <code>uint32 option_id = 9;</code>
+     * <code>uint32 option_id = 11;</code>
      * @return The optionId.
      */
     @java.lang.Override
@@ -137,30 +141,30 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (cJIPKAIPCIB_ != 0) {
-        output.writeUInt32(3, cJIPKAIPCIB_);
-      }
-      if (optionId_ != 0) {
-        output.writeUInt32(9, optionId_);
+      if (cLDFPBMLEJC_ != 0) {
+        output.writeUInt32(2, cLDFPBMLEJC_);
       }
       if (gadgetEntityId_ != 0) {
-        output.writeUInt32(15, gadgetEntityId_);
+        output.writeUInt32(7, gadgetEntityId_);
+      }
+      if (optionId_ != 0) {
+        output.writeUInt32(11, optionId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (cJIPKAIPCIB_ != 0) {
+      if (cLDFPBMLEJC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, cJIPKAIPCIB_);
-      }
-      if (optionId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, optionId_);
+          .computeUInt32Size(2, cLDFPBMLEJC_);
       }
       if (gadgetEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, gadgetEntityId_);
+          .computeUInt32Size(7, gadgetEntityId_);
+      }
+      if (optionId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, optionId_);
       }
       return size;
     }
@@ -186,10 +190,10 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.SelectWorktopOptionReqOuterClass.SelectWorktopOptionReq other = (emu.grasscutter.net.proto.SelectWorktopOptionReqOuterClass.SelectWorktopOptionReq) obj;
 
+      if (getCLDFPBMLEJC()
+          != other.getCLDFPBMLEJC()) return false;
       if (getGadgetEntityId()
           != other.getGadgetEntityId()) return false;
-      if (getCJIPKAIPCIB()
-          != other.getCJIPKAIPCIB()) return false;
       if (getOptionId()
           != other.getOptionId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +207,10 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CLDFPBMLEJC_FIELD_NUMBER;
+      hash = (53 * hash) + getCLDFPBMLEJC();
       hash = (37 * hash) + GADGET_ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGadgetEntityId();
-      hash = (37 * hash) + CJIPKAIPCIB_FIELD_NUMBER;
-      hash = (53 * hash) + getCJIPKAIPCIB();
       hash = (37 * hash) + OPTION_ID_FIELD_NUMBER;
       hash = (53 * hash) + getOptionId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -307,6 +311,10 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29298
+     * </pre>
+     *
      * Protobuf type {@code SelectWorktopOptionReq}
      */
     public static final class Builder extends
@@ -340,8 +348,8 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        cLDFPBMLEJC_ = 0;
         gadgetEntityId_ = 0;
-        cJIPKAIPCIB_ = 0;
         optionId_ = 0;
         return this;
       }
@@ -377,10 +385,10 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.SelectWorktopOptionReqOuterClass.SelectWorktopOptionReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.gadgetEntityId_ = gadgetEntityId_;
+          result.cLDFPBMLEJC_ = cLDFPBMLEJC_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.cJIPKAIPCIB_ = cJIPKAIPCIB_;
+          result.gadgetEntityId_ = gadgetEntityId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.optionId_ = optionId_;
@@ -399,11 +407,11 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SelectWorktopOptionReqOuterClass.SelectWorktopOptionReq other) {
         if (other == emu.grasscutter.net.proto.SelectWorktopOptionReqOuterClass.SelectWorktopOptionReq.getDefaultInstance()) return this;
+        if (other.getCLDFPBMLEJC() != 0) {
+          setCLDFPBMLEJC(other.getCLDFPBMLEJC());
+        }
         if (other.getGadgetEntityId() != 0) {
           setGadgetEntityId(other.getGadgetEntityId());
-        }
-        if (other.getCJIPKAIPCIB() != 0) {
-          setCJIPKAIPCIB(other.getCJIPKAIPCIB());
         }
         if (other.getOptionId() != 0) {
           setOptionId(other.getOptionId());
@@ -432,21 +440,21 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 24: {
-                cJIPKAIPCIB_ = input.readUInt32();
+              case 16: {
+                cLDFPBMLEJC_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 56: {
+                gadgetEntityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 72: {
+              } // case 56
+              case 88: {
                 optionId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 72
-              case 120: {
-                gadgetEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 120
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,9 +472,41 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int cLDFPBMLEJC_ ;
+      /**
+       * <code>uint32 CLDFPBMLEJC = 2;</code>
+       * @return The cLDFPBMLEJC.
+       */
+      @java.lang.Override
+      public int getCLDFPBMLEJC() {
+        return cLDFPBMLEJC_;
+      }
+      /**
+       * <code>uint32 CLDFPBMLEJC = 2;</code>
+       * @param value The cLDFPBMLEJC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCLDFPBMLEJC(int value) {
+
+        cLDFPBMLEJC_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 CLDFPBMLEJC = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCLDFPBMLEJC() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        cLDFPBMLEJC_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int gadgetEntityId_ ;
       /**
-       * <code>uint32 gadget_entity_id = 15;</code>
+       * <code>uint32 gadget_entity_id = 7;</code>
        * @return The gadgetEntityId.
        */
       @java.lang.Override
@@ -474,63 +514,31 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
         return gadgetEntityId_;
       }
       /**
-       * <code>uint32 gadget_entity_id = 15;</code>
+       * <code>uint32 gadget_entity_id = 7;</code>
        * @param value The gadgetEntityId to set.
        * @return This builder for chaining.
        */
       public Builder setGadgetEntityId(int value) {
 
         gadgetEntityId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 gadget_entity_id = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGadgetEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        gadgetEntityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int cJIPKAIPCIB_ ;
-      /**
-       * <code>uint32 CJIPKAIPCIB = 3;</code>
-       * @return The cJIPKAIPCIB.
-       */
-      @java.lang.Override
-      public int getCJIPKAIPCIB() {
-        return cJIPKAIPCIB_;
-      }
-      /**
-       * <code>uint32 CJIPKAIPCIB = 3;</code>
-       * @param value The cJIPKAIPCIB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCJIPKAIPCIB(int value) {
-
-        cJIPKAIPCIB_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 CJIPKAIPCIB = 3;</code>
+       * <code>uint32 gadget_entity_id = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCJIPKAIPCIB() {
+      public Builder clearGadgetEntityId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        cJIPKAIPCIB_ = 0;
+        gadgetEntityId_ = 0;
         onChanged();
         return this;
       }
 
       private int optionId_ ;
       /**
-       * <code>uint32 option_id = 9;</code>
+       * <code>uint32 option_id = 11;</code>
        * @return The optionId.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
         return optionId_;
       }
       /**
-       * <code>uint32 option_id = 9;</code>
+       * <code>uint32 option_id = 11;</code>
        * @param value The optionId to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 option_id = 9;</code>
+       * <code>uint32 option_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearOptionId() {
@@ -626,8 +634,8 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034SelectWorktopOptionReq.proto\"Z\n\026Select" +
-      "WorktopOptionReq\022\030\n\020gadget_entity_id\030\017 \001" +
-      "(\r\022\023\n\013CJIPKAIPCIB\030\003 \001(\r\022\021\n\toption_id\030\t \001" +
+      "WorktopOptionReq\022\023\n\013CLDFPBMLEJC\030\002 \001(\r\022\030\n" +
+      "\020gadget_entity_id\030\007 \001(\r\022\021\n\toption_id\030\013 \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class SelectWorktopOptionReqOuterClass extends com.google.protobuf.
     internal_static_SelectWorktopOptionReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SelectWorktopOptionReq_descriptor,
-        new java.lang.String[] { "GadgetEntityId", "CJIPKAIPCIB", "OptionId", });
+        new java.lang.String[] { "CLDFPBMLEJC", "GadgetEntityId", "OptionId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

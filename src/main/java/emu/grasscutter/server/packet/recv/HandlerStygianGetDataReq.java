@@ -8,7 +8,6 @@ import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.server.game.GameSession;
 
-/** 7.2.0 LeyLineChallengeGetDataReq (PHONHPLFIGG, 4986) -> 21538. */
 @Opcodes(PacketOpcodes.LeyLineChallengeGetDataReq)
 public final class HandlerStygianGetDataReq extends PacketHandler {
     @Override

@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEquipStuffAffixType.proto";
+import "BeyondLocalEquipStuffAffixBasePropTypeConfigData.proto";
+import "BeyondLocalEquipStuffAffixCustomTypeConfigData.proto";
+import "BeyondLocalEquipStuffAffixRoleStatusTypeConfigData.proto";
+
+message BeyondLocalEquipStuffAffixBaseConfigData {
+  BeyondEquipStuffAffixType affix_type = 1;
+  oneof detail {
+    BeyondLocalEquipStuffAffixBasePropTypeConfigData base_prop = 51;
+    BeyondLocalEquipStuffAffixCustomTypeConfigData custom = 52;
+    BeyondLocalEquipStuffAffixRoleStatusTypeConfigData role_status = 53;
+  }
+}

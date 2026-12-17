@@ -48,64 +48,6 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
     int getOpenStageList(int index);
 
     /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @return A list containing the pLJBMMAMJDL.
-     */
-    java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getPLJBMMAMJDLList();
-    /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @return The count of pLJBMMAMJDL.
-     */
-    int getPLJBMMAMJDLCount();
-    /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The pLJBMMAMJDL at the given index.
-     */
-    emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getPLJBMMAMJDL(int index);
-    /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @return A list containing the enum numeric values on the wire for pLJBMMAMJDL.
-     */
-    java.util.List<java.lang.Integer>
-    getPLJBMMAMJDLValueList();
-    /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @param index The index of the value to return.
-     * @return The enum numeric value on the wire of pLJBMMAMJDL at the given index.
-     */
-    int getPLJBMMAMJDLValue(int index);
-
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @return A list containing the gOBNJOGJEMP.
-     */
-    java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getGOBNJOGJEMPList();
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @return The count of gOBNJOGJEMP.
-     */
-    int getGOBNJOGJEMPCount();
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The gOBNJOGJEMP at the given index.
-     */
-    emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getGOBNJOGJEMP(int index);
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @return A list containing the enum numeric values on the wire for gOBNJOGJEMP.
-     */
-    java.util.List<java.lang.Integer>
-    getGOBNJOGJEMPValueList();
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @param index The index of the value to return.
-     * @return The enum numeric value on the wire of gOBNJOGJEMP at the given index.
-     */
-    int getGOBNJOGJEMPValue(int index);
-
-    /**
      * <code>repeated .LanternProjectionLevelInfo level_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo> 
@@ -128,6 +70,64 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
      */
     emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfoOrBuilder getLevelListOrBuilder(
         int index);
+
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @return A list containing the jEAHLKDBNNJ.
+     */
+    java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getJEAHLKDBNNJList();
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @return The count of jEAHLKDBNNJ.
+     */
+    int getJEAHLKDBNNJCount();
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @param index The index of the element to return.
+     * @return The jEAHLKDBNNJ at the given index.
+     */
+    emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getJEAHLKDBNNJ(int index);
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @return A list containing the enum numeric values on the wire for jEAHLKDBNNJ.
+     */
+    java.util.List<java.lang.Integer>
+    getJEAHLKDBNNJValueList();
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @param index The index of the value to return.
+     * @return The enum numeric value on the wire of jEAHLKDBNNJ at the given index.
+     */
+    int getJEAHLKDBNNJValue(int index);
+
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @return A list containing the bDBEGBMLCMA.
+     */
+    java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getBDBEGBMLCMAList();
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @return The count of bDBEGBMLCMA.
+     */
+    int getBDBEGBMLCMACount();
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @param index The index of the element to return.
+     * @return The bDBEGBMLCMA at the given index.
+     */
+    emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getBDBEGBMLCMA(int index);
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @return A list containing the enum numeric values on the wire for bDBEGBMLCMA.
+     */
+    java.util.List<java.lang.Integer>
+    getBDBEGBMLCMAValueList();
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @param index The index of the value to return.
+     * @return The enum numeric value on the wire of bDBEGBMLCMA at the given index.
+     */
+    int getBDBEGBMLCMAValue(int index);
   }
   /**
    * Protobuf type {@code LanternProjectionInfo}
@@ -152,9 +152,9 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
     }
     private LanternProjectionInfo() {
       openStageList_ = emptyIntList();
-      pLJBMMAMJDL_ = emptyIntList();
-      gOBNJOGJEMP_ = emptyIntList();
       levelList_ = java.util.Collections.emptyList();
+      jEAHLKDBNNJ_ = emptyIntList();
+      bDBEGBMLCMA_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -205,124 +205,6 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
     }
     private int openStageListMemoizedSerializedSize = -1;
 
-    public static final int PLJBMMAMJDL_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pLJBMMAMJDL_ =
-        emptyIntList();
-    private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
-        emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> pLJBMMAMJDL_converter_ =
-            new com.google.protobuf.Internal.IntListAdapter.IntConverter<
-                emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>() {
-              public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType convert(int from) {
-                emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType result = emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType.forNumber(from);
-                return result == null ? emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType.UNRECOGNIZED : result;
-              }
-            };
-    /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @return A list containing the pLJBMMAMJDL.
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getPLJBMMAMJDLList() {
-      return new com.google.protobuf.Internal.IntListAdapter<
-          emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>(pLJBMMAMJDL_, pLJBMMAMJDL_converter_);
-    }
-    /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @return The count of pLJBMMAMJDL.
-     */
-    @java.lang.Override
-    public int getPLJBMMAMJDLCount() {
-      return pLJBMMAMJDL_.size();
-    }
-    /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The pLJBMMAMJDL at the given index.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getPLJBMMAMJDL(int index) {
-      return pLJBMMAMJDL_converter_.convert(pLJBMMAMJDL_.getInt(index));
-    }
-    /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @return A list containing the enum numeric values on the wire for pLJBMMAMJDL.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-    getPLJBMMAMJDLValueList() {
-      return pLJBMMAMJDL_;
-    }
-    /**
-     * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-     * @param index The index of the value to return.
-     * @return The enum numeric value on the wire of pLJBMMAMJDL at the given index.
-     */
-    @java.lang.Override
-    public int getPLJBMMAMJDLValue(int index) {
-      return pLJBMMAMJDL_.getInt(index);
-    }
-    private int pLJBMMAMJDLMemoizedSerializedSize;
-
-    public static final int GOBNJOGJEMP_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gOBNJOGJEMP_ =
-        emptyIntList();
-    private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
-        emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> gOBNJOGJEMP_converter_ =
-            new com.google.protobuf.Internal.IntListAdapter.IntConverter<
-                emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>() {
-              public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType convert(int from) {
-                emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType result = emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType.forNumber(from);
-                return result == null ? emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType.UNRECOGNIZED : result;
-              }
-            };
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @return A list containing the gOBNJOGJEMP.
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getGOBNJOGJEMPList() {
-      return new com.google.protobuf.Internal.IntListAdapter<
-          emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>(gOBNJOGJEMP_, gOBNJOGJEMP_converter_);
-    }
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @return The count of gOBNJOGJEMP.
-     */
-    @java.lang.Override
-    public int getGOBNJOGJEMPCount() {
-      return gOBNJOGJEMP_.size();
-    }
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The gOBNJOGJEMP at the given index.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getGOBNJOGJEMP(int index) {
-      return gOBNJOGJEMP_converter_.convert(gOBNJOGJEMP_.getInt(index));
-    }
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @return A list containing the enum numeric values on the wire for gOBNJOGJEMP.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-    getGOBNJOGJEMPValueList() {
-      return gOBNJOGJEMP_;
-    }
-    /**
-     * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-     * @param index The index of the value to return.
-     * @return The enum numeric value on the wire of gOBNJOGJEMP at the given index.
-     */
-    @java.lang.Override
-    public int getGOBNJOGJEMPValue(int index) {
-      return gOBNJOGJEMP_.getInt(index);
-    }
-    private int gOBNJOGJEMPMemoizedSerializedSize;
-
     public static final int LEVEL_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo> levelList_;
@@ -364,6 +246,124 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
       return levelList_.get(index);
     }
 
+    public static final int JEAHLKDBNNJ_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList jEAHLKDBNNJ_ =
+        emptyIntList();
+    private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
+        emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> jEAHLKDBNNJ_converter_ =
+            new com.google.protobuf.Internal.IntListAdapter.IntConverter<
+                emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>() {
+              public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType convert(int from) {
+                emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType result = emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType.forNumber(from);
+                return result == null ? emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType.UNRECOGNIZED : result;
+              }
+            };
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @return A list containing the jEAHLKDBNNJ.
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getJEAHLKDBNNJList() {
+      return new com.google.protobuf.Internal.IntListAdapter<
+          emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>(jEAHLKDBNNJ_, jEAHLKDBNNJ_converter_);
+    }
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @return The count of jEAHLKDBNNJ.
+     */
+    @java.lang.Override
+    public int getJEAHLKDBNNJCount() {
+      return jEAHLKDBNNJ_.size();
+    }
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @param index The index of the element to return.
+     * @return The jEAHLKDBNNJ at the given index.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getJEAHLKDBNNJ(int index) {
+      return jEAHLKDBNNJ_converter_.convert(jEAHLKDBNNJ_.getInt(index));
+    }
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @return A list containing the enum numeric values on the wire for jEAHLKDBNNJ.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+    getJEAHLKDBNNJValueList() {
+      return jEAHLKDBNNJ_;
+    }
+    /**
+     * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+     * @param index The index of the value to return.
+     * @return The enum numeric value on the wire of jEAHLKDBNNJ at the given index.
+     */
+    @java.lang.Override
+    public int getJEAHLKDBNNJValue(int index) {
+      return jEAHLKDBNNJ_.getInt(index);
+    }
+    private int jEAHLKDBNNJMemoizedSerializedSize;
+
+    public static final int BDBEGBMLCMA_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList bDBEGBMLCMA_ =
+        emptyIntList();
+    private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
+        emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> bDBEGBMLCMA_converter_ =
+            new com.google.protobuf.Internal.IntListAdapter.IntConverter<
+                emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>() {
+              public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType convert(int from) {
+                emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType result = emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType.forNumber(from);
+                return result == null ? emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType.UNRECOGNIZED : result;
+              }
+            };
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @return A list containing the bDBEGBMLCMA.
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getBDBEGBMLCMAList() {
+      return new com.google.protobuf.Internal.IntListAdapter<
+          emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>(bDBEGBMLCMA_, bDBEGBMLCMA_converter_);
+    }
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @return The count of bDBEGBMLCMA.
+     */
+    @java.lang.Override
+    public int getBDBEGBMLCMACount() {
+      return bDBEGBMLCMA_.size();
+    }
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @param index The index of the element to return.
+     * @return The bDBEGBMLCMA at the given index.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getBDBEGBMLCMA(int index) {
+      return bDBEGBMLCMA_converter_.convert(bDBEGBMLCMA_.getInt(index));
+    }
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @return A list containing the enum numeric values on the wire for bDBEGBMLCMA.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+    getBDBEGBMLCMAValueList() {
+      return bDBEGBMLCMA_;
+    }
+    /**
+     * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+     * @param index The index of the value to return.
+     * @return The enum numeric value on the wire of bDBEGBMLCMA at the given index.
+     */
+    @java.lang.Override
+    public int getBDBEGBMLCMAValue(int index) {
+      return bDBEGBMLCMA_.getInt(index);
+    }
+    private int bDBEGBMLCMAMemoizedSerializedSize;
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -389,19 +389,19 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
       for (int i = 0; i < levelList_.size(); i++) {
         output.writeMessage(2, levelList_.get(i));
       }
-      if (getPLJBMMAMJDLList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(pLJBMMAMJDLMemoizedSerializedSize);
+      if (getJEAHLKDBNNJList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(jEAHLKDBNNJMemoizedSerializedSize);
       }
-      for (int i = 0; i < pLJBMMAMJDL_.size(); i++) {
-        output.writeEnumNoTag(pLJBMMAMJDL_.getInt(i));
+      for (int i = 0; i < jEAHLKDBNNJ_.size(); i++) {
+        output.writeEnumNoTag(jEAHLKDBNNJ_.getInt(i));
       }
-      if (getGOBNJOGJEMPList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(gOBNJOGJEMPMemoizedSerializedSize);
+      if (getBDBEGBMLCMAList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(bDBEGBMLCMAMemoizedSerializedSize);
       }
-      for (int i = 0; i < gOBNJOGJEMP_.size(); i++) {
-        output.writeEnumNoTag(gOBNJOGJEMP_.getInt(i));
+      for (int i = 0; i < bDBEGBMLCMA_.size(); i++) {
+        output.writeEnumNoTag(bDBEGBMLCMA_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -432,27 +432,27 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
           }
       {
         int dataSize = 0;
-        for (int i = 0; i < pLJBMMAMJDL_.size(); i++) {
+        for (int i = 0; i < jEAHLKDBNNJ_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeEnumSizeNoTag(pLJBMMAMJDL_.getInt(i));
+            .computeEnumSizeNoTag(jEAHLKDBNNJ_.getInt(i));
         }
         size += dataSize;
-        if (!getPLJBMMAMJDLList().isEmpty()) {  size += 3;
+        if (!getJEAHLKDBNNJList().isEmpty()) {  size += 1;
           size += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(dataSize);
-        }pLJBMMAMJDLMemoizedSerializedSize = dataSize;
+        }jEAHLKDBNNJMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < gOBNJOGJEMP_.size(); i++) {
+        for (int i = 0; i < bDBEGBMLCMA_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeEnumSizeNoTag(gOBNJOGJEMP_.getInt(i));
+            .computeEnumSizeNoTag(bDBEGBMLCMA_.getInt(i));
         }
         size += dataSize;
-        if (!getGOBNJOGJEMPList().isEmpty()) {  size += 3;
+        if (!getBDBEGBMLCMAList().isEmpty()) {  size += 1;
           size += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(dataSize);
-        }gOBNJOGJEMPMemoizedSerializedSize = dataSize;
+        }bDBEGBMLCMAMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -480,10 +480,10 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
 
       if (!getOpenStageListList()
           .equals(other.getOpenStageListList())) return false;
-      if (!pLJBMMAMJDL_.equals(other.pLJBMMAMJDL_)) return false;
-      if (!gOBNJOGJEMP_.equals(other.gOBNJOGJEMP_)) return false;
       if (!getLevelListList()
           .equals(other.getLevelListList())) return false;
+      if (!jEAHLKDBNNJ_.equals(other.jEAHLKDBNNJ_)) return false;
+      if (!bDBEGBMLCMA_.equals(other.bDBEGBMLCMA_)) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -499,17 +499,17 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
         hash = (37 * hash) + OPEN_STAGE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOpenStageListList().hashCode();
       }
-      if (getPLJBMMAMJDLCount() > 0) {
-        hash = (37 * hash) + PLJBMMAMJDL_FIELD_NUMBER;
-        hash = (53 * hash) + pLJBMMAMJDL_.hashCode();
-      }
-      if (getGOBNJOGJEMPCount() > 0) {
-        hash = (37 * hash) + GOBNJOGJEMP_FIELD_NUMBER;
-        hash = (53 * hash) + gOBNJOGJEMP_.hashCode();
-      }
       if (getLevelListCount() > 0) {
         hash = (37 * hash) + LEVEL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getLevelListList().hashCode();
+      }
+      if (getJEAHLKDBNNJCount() > 0) {
+        hash = (37 * hash) + JEAHLKDBNNJ_FIELD_NUMBER;
+        hash = (53 * hash) + jEAHLKDBNNJ_.hashCode();
+      }
+      if (getBDBEGBMLCMACount() > 0) {
+        hash = (37 * hash) + BDBEGBMLCMA_FIELD_NUMBER;
+        hash = (53 * hash) + bDBEGBMLCMA_.hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -643,15 +643,15 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         openStageList_ = emptyIntList();
-        pLJBMMAMJDL_ = emptyIntList();
-        gOBNJOGJEMP_ = emptyIntList();
         if (levelListBuilder_ == null) {
           levelList_ = java.util.Collections.emptyList();
         } else {
           levelList_ = null;
           levelListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000002);
+        jEAHLKDBNNJ_ = emptyIntList();
+        bDBEGBMLCMA_ = emptyIntList();
         return this;
       }
 
@@ -686,9 +686,9 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo result) {
         if (levelListBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             levelList_ = java.util.Collections.unmodifiableList(levelList_);
-            bitField0_ = (bitField0_ & ~0x00000008);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.levelList_ = levelList_;
         } else {
@@ -702,13 +702,13 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
           openStageList_.makeImmutable();
           result.openStageList_ = openStageList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          pLJBMMAMJDL_.makeImmutable();
-          result.pLJBMMAMJDL_ = pLJBMMAMJDL_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          gOBNJOGJEMP_.makeImmutable();
-          result.gOBNJOGJEMP_ = gOBNJOGJEMP_;
+          jEAHLKDBNNJ_.makeImmutable();
+          result.jEAHLKDBNNJ_ = jEAHLKDBNNJ_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          bDBEGBMLCMA_.makeImmutable();
+          result.bDBEGBMLCMA_ = bDBEGBMLCMA_;
         }
       }
 
@@ -735,33 +735,11 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
           }
           onChanged();
         }
-        if (!other.pLJBMMAMJDL_.isEmpty()) {
-          if (pLJBMMAMJDL_.isEmpty()) {
-            pLJBMMAMJDL_ = other.pLJBMMAMJDL_;
-            pLJBMMAMJDL_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensurePLJBMMAMJDLIsMutable();
-            pLJBMMAMJDL_.addAll(other.pLJBMMAMJDL_);
-          }
-          onChanged();
-        }
-        if (!other.gOBNJOGJEMP_.isEmpty()) {
-          if (gOBNJOGJEMP_.isEmpty()) {
-            gOBNJOGJEMP_ = other.gOBNJOGJEMP_;
-            gOBNJOGJEMP_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureGOBNJOGJEMPIsMutable();
-            gOBNJOGJEMP_.addAll(other.gOBNJOGJEMP_);
-          }
-          onChanged();
-        }
         if (levelListBuilder_ == null) {
           if (!other.levelList_.isEmpty()) {
             if (levelList_.isEmpty()) {
               levelList_ = other.levelList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureLevelListIsMutable();
               levelList_.addAll(other.levelList_);
@@ -774,7 +752,7 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
               levelListBuilder_.dispose();
               levelListBuilder_ = null;
               levelList_ = other.levelList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000002);
               levelListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetLevelListFieldBuilder() : null;
@@ -782,6 +760,28 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
               levelListBuilder_.addAllMessages(other.levelList_);
             }
           }
+        }
+        if (!other.jEAHLKDBNNJ_.isEmpty()) {
+          if (jEAHLKDBNNJ_.isEmpty()) {
+            jEAHLKDBNNJ_ = other.jEAHLKDBNNJ_;
+            jEAHLKDBNNJ_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureJEAHLKDBNNJIsMutable();
+            jEAHLKDBNNJ_.addAll(other.jEAHLKDBNNJ_);
+          }
+          onChanged();
+        }
+        if (!other.bDBEGBMLCMA_.isEmpty()) {
+          if (bDBEGBMLCMA_.isEmpty()) {
+            bDBEGBMLCMA_ = other.bDBEGBMLCMA_;
+            bDBEGBMLCMA_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureBDBEGBMLCMAIsMutable();
+            bDBEGBMLCMA_.addAll(other.bDBEGBMLCMA_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -836,38 +836,38 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
                 }
                 break;
               } // case 18
-              case 160000: {
+              case 24: {
                 int tmpRaw = input.readEnum();
-                ensurePLJBMMAMJDLIsMutable();
-                pLJBMMAMJDL_.addInt(tmpRaw);
+                ensureJEAHLKDBNNJIsMutable();
+                jEAHLKDBNNJ_.addInt(tmpRaw);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensurePLJBMMAMJDLIsMutable();
+                ensureJEAHLKDBNNJIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  pLJBMMAMJDL_.addInt(input.readEnum());
+                  jEAHLKDBNNJ_.addInt(input.readEnum());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
+              } // case 26
+              case 32: {
                 int tmpRaw = input.readEnum();
-                ensureGOBNJOGJEMPIsMutable();
-                gOBNJOGJEMP_.addInt(tmpRaw);
+                ensureBDBEGBMLCMAIsMutable();
+                bDBEGBMLCMA_.addInt(tmpRaw);
                 break;
-              } // case 160008
-              case 160010: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureGOBNJOGJEMPIsMutable();
+                ensureBDBEGBMLCMAIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  gOBNJOGJEMP_.addInt(input.readEnum());
+                  bDBEGBMLCMA_.addInt(input.readEnum());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160010
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -969,288 +969,12 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList pLJBMMAMJDL_ = emptyIntList();
-      private void ensurePLJBMMAMJDLIsMutable() {
-        if (!pLJBMMAMJDL_.isModifiable()) {
-          pLJBMMAMJDL_ = makeMutableCopy(pLJBMMAMJDL_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @return A list containing the pLJBMMAMJDL.
-       */
-      public java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getPLJBMMAMJDLList() {
-        return new com.google.protobuf.Internal.IntListAdapter<
-            emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>(pLJBMMAMJDL_, pLJBMMAMJDL_converter_);
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @return The count of pLJBMMAMJDL.
-       */
-      public int getPLJBMMAMJDLCount() {
-        return pLJBMMAMJDL_.size();
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The pLJBMMAMJDL at the given index.
-       */
-      public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getPLJBMMAMJDL(int index) {
-        return pLJBMMAMJDL_converter_.convert(pLJBMMAMJDL_.getInt(index));
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The pLJBMMAMJDL to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setPLJBMMAMJDL(
-          int index, emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value) {
-        java.util.Objects.requireNonNull(value);
-        ensurePLJBMMAMJDLIsMutable();
-        pLJBMMAMJDL_.setInt(index, value.getNumber());
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @param value The pLJBMMAMJDL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPLJBMMAMJDL(emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value) {
-        java.util.Objects.requireNonNull(value);
-        ensurePLJBMMAMJDLIsMutable();
-        pLJBMMAMJDL_.addInt(value.getNumber());
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @param values The pLJBMMAMJDL to add.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPLJBMMAMJDL(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> values) {
-        ensurePLJBMMAMJDLIsMutable();
-        for (emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value : values) {
-          pLJBMMAMJDL_.addInt(value.getNumber());
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPLJBMMAMJDL() {
-        pLJBMMAMJDL_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @return A list containing the enum numeric values on the wire for pLJBMMAMJDL.
-       */
-      public java.util.List<java.lang.Integer>
-      getPLJBMMAMJDLValueList() {
-        pLJBMMAMJDL_.makeImmutable();
-        return pLJBMMAMJDL_;
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @param index The index of the value to return.
-       * @return The enum numeric value on the wire of pLJBMMAMJDL at the given index.
-       */
-      public int getPLJBMMAMJDLValue(int index) {
-        return pLJBMMAMJDL_.getInt(index);
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The enum numeric value on the wire for pLJBMMAMJDL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPLJBMMAMJDLValue(
-          int index, int value) {
-        ensurePLJBMMAMJDLIsMutable();
-        pLJBMMAMJDL_.setInt(index, value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @param value The enum numeric value on the wire for pLJBMMAMJDL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPLJBMMAMJDLValue(int value) {
-        ensurePLJBMMAMJDLIsMutable();
-        pLJBMMAMJDL_.addInt(value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType PLJBMMAMJDL = 20000;</code>
-       * @param values The enum numeric values on the wire for pLJBMMAMJDL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPLJBMMAMJDLValue(
-          java.lang.Iterable<java.lang.Integer> values) {
-        ensurePLJBMMAMJDLIsMutable();
-        for (int value : values) {
-          pLJBMMAMJDL_.addInt(value);
-        }
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList gOBNJOGJEMP_ = emptyIntList();
-      private void ensureGOBNJOGJEMPIsMutable() {
-        if (!gOBNJOGJEMP_.isModifiable()) {
-          gOBNJOGJEMP_ = makeMutableCopy(gOBNJOGJEMP_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @return A list containing the gOBNJOGJEMP.
-       */
-      public java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getGOBNJOGJEMPList() {
-        return new com.google.protobuf.Internal.IntListAdapter<
-            emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>(gOBNJOGJEMP_, gOBNJOGJEMP_converter_);
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @return The count of gOBNJOGJEMP.
-       */
-      public int getGOBNJOGJEMPCount() {
-        return gOBNJOGJEMP_.size();
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The gOBNJOGJEMP at the given index.
-       */
-      public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getGOBNJOGJEMP(int index) {
-        return gOBNJOGJEMP_converter_.convert(gOBNJOGJEMP_.getInt(index));
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The gOBNJOGJEMP to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setGOBNJOGJEMP(
-          int index, emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value) {
-        java.util.Objects.requireNonNull(value);
-        ensureGOBNJOGJEMPIsMutable();
-        gOBNJOGJEMP_.setInt(index, value.getNumber());
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @param value The gOBNJOGJEMP to add.
-       * @return This builder for chaining.
-       */
-      public Builder addGOBNJOGJEMP(emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value) {
-        java.util.Objects.requireNonNull(value);
-        ensureGOBNJOGJEMPIsMutable();
-        gOBNJOGJEMP_.addInt(value.getNumber());
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @param values The gOBNJOGJEMP to add.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder addAllGOBNJOGJEMP(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> values) {
-        ensureGOBNJOGJEMPIsMutable();
-        for (emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value : values) {
-          gOBNJOGJEMP_.addInt(value.getNumber());
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGOBNJOGJEMP() {
-        gOBNJOGJEMP_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @return A list containing the enum numeric values on the wire for gOBNJOGJEMP.
-       */
-      public java.util.List<java.lang.Integer>
-      getGOBNJOGJEMPValueList() {
-        gOBNJOGJEMP_.makeImmutable();
-        return gOBNJOGJEMP_;
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @param index The index of the value to return.
-       * @return The enum numeric value on the wire of gOBNJOGJEMP at the given index.
-       */
-      public int getGOBNJOGJEMPValue(int index) {
-        return gOBNJOGJEMP_.getInt(index);
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The enum numeric value on the wire for gOBNJOGJEMP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGOBNJOGJEMPValue(
-          int index, int value) {
-        ensureGOBNJOGJEMPIsMutable();
-        gOBNJOGJEMP_.setInt(index, value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @param value The enum numeric value on the wire for gOBNJOGJEMP to add.
-       * @return This builder for chaining.
-       */
-      public Builder addGOBNJOGJEMPValue(int value) {
-        ensureGOBNJOGJEMPIsMutable();
-        gOBNJOGJEMP_.addInt(value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .ClientInputType GOBNJOGJEMP = 20001;</code>
-       * @param values The enum numeric values on the wire for gOBNJOGJEMP to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllGOBNJOGJEMPValue(
-          java.lang.Iterable<java.lang.Integer> values) {
-        ensureGOBNJOGJEMPIsMutable();
-        for (int value : values) {
-          gOBNJOGJEMP_.addInt(value);
-        }
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo> levelList_ =
         java.util.Collections.emptyList();
       private void ensureLevelListIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           levelList_ = new java.util.ArrayList<emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo>(levelList_);
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -1394,7 +1118,7 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
       public Builder clearLevelList() {
         if (levelListBuilder_ == null) {
           levelList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           levelListBuilder_.clear();
@@ -1471,12 +1195,288 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
           levelListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo, emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.Builder, emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfoOrBuilder>(
                   levelList_,
-                  ((bitField0_ & 0x00000008) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           levelList_ = null;
         }
         return levelListBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList jEAHLKDBNNJ_ = emptyIntList();
+      private void ensureJEAHLKDBNNJIsMutable() {
+        if (!jEAHLKDBNNJ_.isModifiable()) {
+          jEAHLKDBNNJ_ = makeMutableCopy(jEAHLKDBNNJ_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @return A list containing the jEAHLKDBNNJ.
+       */
+      public java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getJEAHLKDBNNJList() {
+        return new com.google.protobuf.Internal.IntListAdapter<
+            emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>(jEAHLKDBNNJ_, jEAHLKDBNNJ_converter_);
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @return The count of jEAHLKDBNNJ.
+       */
+      public int getJEAHLKDBNNJCount() {
+        return jEAHLKDBNNJ_.size();
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @param index The index of the element to return.
+       * @return The jEAHLKDBNNJ at the given index.
+       */
+      public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getJEAHLKDBNNJ(int index) {
+        return jEAHLKDBNNJ_converter_.convert(jEAHLKDBNNJ_.getInt(index));
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The jEAHLKDBNNJ to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setJEAHLKDBNNJ(
+          int index, emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value) {
+        java.util.Objects.requireNonNull(value);
+        ensureJEAHLKDBNNJIsMutable();
+        jEAHLKDBNNJ_.setInt(index, value.getNumber());
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @param value The jEAHLKDBNNJ to add.
+       * @return This builder for chaining.
+       */
+      public Builder addJEAHLKDBNNJ(emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value) {
+        java.util.Objects.requireNonNull(value);
+        ensureJEAHLKDBNNJIsMutable();
+        jEAHLKDBNNJ_.addInt(value.getNumber());
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @param values The jEAHLKDBNNJ to add.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder addAllJEAHLKDBNNJ(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> values) {
+        ensureJEAHLKDBNNJIsMutable();
+        for (emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value : values) {
+          jEAHLKDBNNJ_.addInt(value.getNumber());
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJEAHLKDBNNJ() {
+        jEAHLKDBNNJ_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @return A list containing the enum numeric values on the wire for jEAHLKDBNNJ.
+       */
+      public java.util.List<java.lang.Integer>
+      getJEAHLKDBNNJValueList() {
+        jEAHLKDBNNJ_.makeImmutable();
+        return jEAHLKDBNNJ_;
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @param index The index of the value to return.
+       * @return The enum numeric value on the wire of jEAHLKDBNNJ at the given index.
+       */
+      public int getJEAHLKDBNNJValue(int index) {
+        return jEAHLKDBNNJ_.getInt(index);
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The enum numeric value on the wire for jEAHLKDBNNJ to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJEAHLKDBNNJValue(
+          int index, int value) {
+        ensureJEAHLKDBNNJIsMutable();
+        jEAHLKDBNNJ_.setInt(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @param value The enum numeric value on the wire for jEAHLKDBNNJ to add.
+       * @return This builder for chaining.
+       */
+      public Builder addJEAHLKDBNNJValue(int value) {
+        ensureJEAHLKDBNNJIsMutable();
+        jEAHLKDBNNJ_.addInt(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType JEAHLKDBNNJ = 3;</code>
+       * @param values The enum numeric values on the wire for jEAHLKDBNNJ to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllJEAHLKDBNNJValue(
+          java.lang.Iterable<java.lang.Integer> values) {
+        ensureJEAHLKDBNNJIsMutable();
+        for (int value : values) {
+          jEAHLKDBNNJ_.addInt(value);
+        }
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList bDBEGBMLCMA_ = emptyIntList();
+      private void ensureBDBEGBMLCMAIsMutable() {
+        if (!bDBEGBMLCMA_.isModifiable()) {
+          bDBEGBMLCMA_ = makeMutableCopy(bDBEGBMLCMA_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @return A list containing the bDBEGBMLCMA.
+       */
+      public java.util.List<emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> getBDBEGBMLCMAList() {
+        return new com.google.protobuf.Internal.IntListAdapter<
+            emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType>(bDBEGBMLCMA_, bDBEGBMLCMA_converter_);
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @return The count of bDBEGBMLCMA.
+       */
+      public int getBDBEGBMLCMACount() {
+        return bDBEGBMLCMA_.size();
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @param index The index of the element to return.
+       * @return The bDBEGBMLCMA at the given index.
+       */
+      public emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType getBDBEGBMLCMA(int index) {
+        return bDBEGBMLCMA_converter_.convert(bDBEGBMLCMA_.getInt(index));
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The bDBEGBMLCMA to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setBDBEGBMLCMA(
+          int index, emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value) {
+        java.util.Objects.requireNonNull(value);
+        ensureBDBEGBMLCMAIsMutable();
+        bDBEGBMLCMA_.setInt(index, value.getNumber());
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @param value The bDBEGBMLCMA to add.
+       * @return This builder for chaining.
+       */
+      public Builder addBDBEGBMLCMA(emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value) {
+        java.util.Objects.requireNonNull(value);
+        ensureBDBEGBMLCMAIsMutable();
+        bDBEGBMLCMA_.addInt(value.getNumber());
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @param values The bDBEGBMLCMA to add.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBDBEGBMLCMA(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType> values) {
+        ensureBDBEGBMLCMAIsMutable();
+        for (emu.grasscutter.net.proto.ClientInputTypeOuterClass.ClientInputType value : values) {
+          bDBEGBMLCMA_.addInt(value.getNumber());
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBDBEGBMLCMA() {
+        bDBEGBMLCMA_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @return A list containing the enum numeric values on the wire for bDBEGBMLCMA.
+       */
+      public java.util.List<java.lang.Integer>
+      getBDBEGBMLCMAValueList() {
+        bDBEGBMLCMA_.makeImmutable();
+        return bDBEGBMLCMA_;
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @param index The index of the value to return.
+       * @return The enum numeric value on the wire of bDBEGBMLCMA at the given index.
+       */
+      public int getBDBEGBMLCMAValue(int index) {
+        return bDBEGBMLCMA_.getInt(index);
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The enum numeric value on the wire for bDBEGBMLCMA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBDBEGBMLCMAValue(
+          int index, int value) {
+        ensureBDBEGBMLCMAIsMutable();
+        bDBEGBMLCMA_.setInt(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @param value The enum numeric value on the wire for bDBEGBMLCMA to add.
+       * @return This builder for chaining.
+       */
+      public Builder addBDBEGBMLCMAValue(int value) {
+        ensureBDBEGBMLCMAIsMutable();
+        bDBEGBMLCMA_.addInt(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .ClientInputType BDBEGBMLCMA = 4;</code>
+       * @param values The enum numeric values on the wire for bDBEGBMLCMA to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBDBEGBMLCMAValue(
+          java.lang.Iterable<java.lang.Integer> values) {
+        ensureBDBEGBMLCMAIsMutable();
+        for (int value : values) {
+          bDBEGBMLCMA_.addInt(value);
+        }
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:LanternProjectionInfo)
@@ -1546,12 +1546,12 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033LanternProjectionInfo.proto\032\025ClientInp" +
       "utType.proto\032 LanternProjectionLevelInfo" +
-      ".proto\"\263\001\n\025LanternProjectionInfo\022\027\n\017open" +
-      "_stage_list\030\001 \003(\r\022\'\n\013PLJBMMAMJDL\030\240\234\001 \003(\016" +
-      "2\020.ClientInputType\022\'\n\013GOBNJOGJEMP\030\241\234\001 \003(" +
-      "\0162\020.ClientInputType\022/\n\nlevel_list\030\002 \003(\0132" +
-      "\033.LanternProjectionLevelInfoB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      ".proto\"\257\001\n\025LanternProjectionInfo\022\027\n\017open" +
+      "_stage_list\030\001 \003(\r\022/\n\nlevel_list\030\002 \003(\0132\033." +
+      "LanternProjectionLevelInfo\022%\n\013JEAHLKDBNN" +
+      "J\030\003 \003(\0162\020.ClientInputType\022%\n\013BDBEGBMLCMA" +
+      "\030\004 \003(\0162\020.ClientInputTypeB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1564,7 +1564,7 @@ public final class LanternProjectionInfoOuterClass extends com.google.protobuf.G
     internal_static_LanternProjectionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LanternProjectionInfo_descriptor,
-        new java.lang.String[] { "OpenStageList", "PLJBMMAMJDL", "GOBNJOGJEMP", "LevelList", });
+        new java.lang.String[] { "OpenStageList", "LevelList", "JEAHLKDBNNJ", "BDBEGBMLCMA", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ClientInputTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.getDescriptor();

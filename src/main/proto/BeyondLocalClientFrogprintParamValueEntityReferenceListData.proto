@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalEntityReferenceData.proto";
+
+message BeyondLocalClientFrogprintParamValueEntityReferenceListData {
+  repeated BeyondLocalEntityReferenceData value_list = 1;
+}

@@ -48,6 +48,10 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
     int getReliquarySetIdList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 22447
+   * </pre>
+   *
    * Protobuf type {@code GetReliquarySetSchemeReq}
    */
   public static final class GetReliquarySetSchemeReq extends
@@ -299,6 +303,10 @@ public final class GetReliquarySetSchemeReqOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22447
+     * </pre>
+     *
      * Protobuf type {@code GetReliquarySetSchemeReq}
      */
     public static final class Builder extends

@@ -55,55 +55,10 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         int index);
 
     /**
-     * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-     * @return Whether the bPKJKEENKKI field is set.
-     */
-    boolean hasBPKJKEENKKI();
-    /**
-     * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-     * @return The bPKJKEENKKI.
-     */
-    emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB getBPKJKEENKKI();
-    /**
-     * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-     */
-    emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOBOrBuilder getBPKJKEENKKIOrBuilder();
-
-    /**
      * <code>uint32 speed_level = 2;</code>
      * @return The speedLevel.
      */
     int getSpeedLevel();
-
-    /**
-     * <code>bool DKOAOHGJOLE = 6;</code>
-     * @return The dKOAOHGJOLE.
-     */
-    boolean getDKOAOHGJOLE();
-
-    /**
-     * <code>bool OEBCFCLIDMA = 10;</code>
-     * @return The oEBCFCLIDMA.
-     */
-    boolean getOEBCFCLIDMA();
-
-    /**
-     * <code>bool DHBMEFLJCMJ = 9;</code>
-     * @return The dHBMEFLJCMJ.
-     */
-    boolean getDHBMEFLJCMJ();
-
-    /**
-     * <code>bool OODNNGPEAGN = 7;</code>
-     * @return The oODNNGPEAGN.
-     */
-    boolean getOODNNGPEAGN();
-
-    /**
-     * <code>int32 route_id = 8;</code>
-     * @return The routeId.
-     */
-    int getRouteId();
 
     /**
      * <code>uint32 route_type = 3;</code>
@@ -118,10 +73,55 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
     float getArriveRange();
 
     /**
-     * <code>bool FCNJEIJEJCD = 5;</code>
-     * @return The fCNJEIJEJCD.
+     * <code>bool BJMKHOCLMIF = 5;</code>
+     * @return The bJMKHOCLMIF.
      */
-    boolean getFCNJEIJEJCD();
+    boolean getBJMKHOCLMIF();
+
+    /**
+     * <code>bool LJFPEJNCHJG = 6;</code>
+     * @return The lJFPEJNCHJG.
+     */
+    boolean getLJFPEJNCHJG();
+
+    /**
+     * <code>bool FJFFLEBMGNN = 7;</code>
+     * @return The fJFFLEBMGNN.
+     */
+    boolean getFJFFLEBMGNN();
+
+    /**
+     * <code>int32 route_id = 8;</code>
+     * @return The routeId.
+     */
+    int getRouteId();
+
+    /**
+     * <code>bool DJEIJBMOJHG = 9;</code>
+     * @return The dJEIJBMOJHG.
+     */
+    boolean getDJEIJBMOJHG();
+
+    /**
+     * <code>bool LNMPPHMEHKJ = 10;</code>
+     * @return The lNMPPHMEHKJ.
+     */
+    boolean getLNMPPHMEHKJ();
+
+    /**
+     * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+     * @return Whether the jPLHANDGCJA field is set.
+     */
+    boolean hasJPLHANDGCJA();
+    /**
+     * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+     * @return The jPLHANDGCJA.
+     */
+    emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify getJPLHANDGCJA();
+    /**
+     * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+     */
+    emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotifyOrBuilder getJPLHANDGCJAOrBuilder();
   }
   /**
    * Protobuf type {@code MonsterRoute}
@@ -208,32 +208,6 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       return routePoints_.get(index);
     }
 
-    public static final int BPKJKEENKKI_FIELD_NUMBER = 11;
-    private emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB bPKJKEENKKI_;
-    /**
-     * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-     * @return Whether the bPKJKEENKKI field is set.
-     */
-    @java.lang.Override
-    public boolean hasBPKJKEENKKI() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-     * @return The bPKJKEENKKI.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB getBPKJKEENKKI() {
-      return bPKJKEENKKI_ == null ? emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.getDefaultInstance() : bPKJKEENKKI_;
-    }
-    /**
-     * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOBOrBuilder getBPKJKEENKKIOrBuilder() {
-      return bPKJKEENKKI_ == null ? emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.getDefaultInstance() : bPKJKEENKKI_;
-    }
-
     public static final int SPEED_LEVEL_FIELD_NUMBER = 2;
     private int speedLevel_ = 0;
     /**
@@ -243,61 +217,6 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public int getSpeedLevel() {
       return speedLevel_;
-    }
-
-    public static final int DKOAOHGJOLE_FIELD_NUMBER = 6;
-    private boolean dKOAOHGJOLE_ = false;
-    /**
-     * <code>bool DKOAOHGJOLE = 6;</code>
-     * @return The dKOAOHGJOLE.
-     */
-    @java.lang.Override
-    public boolean getDKOAOHGJOLE() {
-      return dKOAOHGJOLE_;
-    }
-
-    public static final int OEBCFCLIDMA_FIELD_NUMBER = 10;
-    private boolean oEBCFCLIDMA_ = false;
-    /**
-     * <code>bool OEBCFCLIDMA = 10;</code>
-     * @return The oEBCFCLIDMA.
-     */
-    @java.lang.Override
-    public boolean getOEBCFCLIDMA() {
-      return oEBCFCLIDMA_;
-    }
-
-    public static final int DHBMEFLJCMJ_FIELD_NUMBER = 9;
-    private boolean dHBMEFLJCMJ_ = false;
-    /**
-     * <code>bool DHBMEFLJCMJ = 9;</code>
-     * @return The dHBMEFLJCMJ.
-     */
-    @java.lang.Override
-    public boolean getDHBMEFLJCMJ() {
-      return dHBMEFLJCMJ_;
-    }
-
-    public static final int OODNNGPEAGN_FIELD_NUMBER = 7;
-    private boolean oODNNGPEAGN_ = false;
-    /**
-     * <code>bool OODNNGPEAGN = 7;</code>
-     * @return The oODNNGPEAGN.
-     */
-    @java.lang.Override
-    public boolean getOODNNGPEAGN() {
-      return oODNNGPEAGN_;
-    }
-
-    public static final int ROUTE_ID_FIELD_NUMBER = 8;
-    private int routeId_ = 0;
-    /**
-     * <code>int32 route_id = 8;</code>
-     * @return The routeId.
-     */
-    @java.lang.Override
-    public int getRouteId() {
-      return routeId_;
     }
 
     public static final int ROUTE_TYPE_FIELD_NUMBER = 3;
@@ -322,15 +241,96 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       return arriveRange_;
     }
 
-    public static final int FCNJEIJEJCD_FIELD_NUMBER = 5;
-    private boolean fCNJEIJEJCD_ = false;
+    public static final int BJMKHOCLMIF_FIELD_NUMBER = 5;
+    private boolean bJMKHOCLMIF_ = false;
     /**
-     * <code>bool FCNJEIJEJCD = 5;</code>
-     * @return The fCNJEIJEJCD.
+     * <code>bool BJMKHOCLMIF = 5;</code>
+     * @return The bJMKHOCLMIF.
      */
     @java.lang.Override
-    public boolean getFCNJEIJEJCD() {
-      return fCNJEIJEJCD_;
+    public boolean getBJMKHOCLMIF() {
+      return bJMKHOCLMIF_;
+    }
+
+    public static final int LJFPEJNCHJG_FIELD_NUMBER = 6;
+    private boolean lJFPEJNCHJG_ = false;
+    /**
+     * <code>bool LJFPEJNCHJG = 6;</code>
+     * @return The lJFPEJNCHJG.
+     */
+    @java.lang.Override
+    public boolean getLJFPEJNCHJG() {
+      return lJFPEJNCHJG_;
+    }
+
+    public static final int FJFFLEBMGNN_FIELD_NUMBER = 7;
+    private boolean fJFFLEBMGNN_ = false;
+    /**
+     * <code>bool FJFFLEBMGNN = 7;</code>
+     * @return The fJFFLEBMGNN.
+     */
+    @java.lang.Override
+    public boolean getFJFFLEBMGNN() {
+      return fJFFLEBMGNN_;
+    }
+
+    public static final int ROUTE_ID_FIELD_NUMBER = 8;
+    private int routeId_ = 0;
+    /**
+     * <code>int32 route_id = 8;</code>
+     * @return The routeId.
+     */
+    @java.lang.Override
+    public int getRouteId() {
+      return routeId_;
+    }
+
+    public static final int DJEIJBMOJHG_FIELD_NUMBER = 9;
+    private boolean dJEIJBMOJHG_ = false;
+    /**
+     * <code>bool DJEIJBMOJHG = 9;</code>
+     * @return The dJEIJBMOJHG.
+     */
+    @java.lang.Override
+    public boolean getDJEIJBMOJHG() {
+      return dJEIJBMOJHG_;
+    }
+
+    public static final int LNMPPHMEHKJ_FIELD_NUMBER = 10;
+    private boolean lNMPPHMEHKJ_ = false;
+    /**
+     * <code>bool LNMPPHMEHKJ = 10;</code>
+     * @return The lNMPPHMEHKJ.
+     */
+    @java.lang.Override
+    public boolean getLNMPPHMEHKJ() {
+      return lNMPPHMEHKJ_;
+    }
+
+    public static final int JPLHANDGCJA_FIELD_NUMBER = 11;
+    private emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify jPLHANDGCJA_;
+    /**
+     * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+     * @return Whether the jPLHANDGCJA field is set.
+     */
+    @java.lang.Override
+    public boolean hasJPLHANDGCJA() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+     * @return The jPLHANDGCJA.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify getJPLHANDGCJA() {
+      return jPLHANDGCJA_ == null ? emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.getDefaultInstance() : jPLHANDGCJA_;
+    }
+    /**
+     * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotifyOrBuilder getJPLHANDGCJAOrBuilder() {
+      return jPLHANDGCJA_ == null ? emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.getDefaultInstance() : jPLHANDGCJA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -359,26 +359,26 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       if (java.lang.Float.floatToRawIntBits(arriveRange_) != 0) {
         output.writeFloat(4, arriveRange_);
       }
-      if (fCNJEIJEJCD_ != false) {
-        output.writeBool(5, fCNJEIJEJCD_);
+      if (bJMKHOCLMIF_ != false) {
+        output.writeBool(5, bJMKHOCLMIF_);
       }
-      if (dKOAOHGJOLE_ != false) {
-        output.writeBool(6, dKOAOHGJOLE_);
+      if (lJFPEJNCHJG_ != false) {
+        output.writeBool(6, lJFPEJNCHJG_);
       }
-      if (oODNNGPEAGN_ != false) {
-        output.writeBool(7, oODNNGPEAGN_);
+      if (fJFFLEBMGNN_ != false) {
+        output.writeBool(7, fJFFLEBMGNN_);
       }
       if (routeId_ != 0) {
         output.writeInt32(8, routeId_);
       }
-      if (dHBMEFLJCMJ_ != false) {
-        output.writeBool(9, dHBMEFLJCMJ_);
+      if (dJEIJBMOJHG_ != false) {
+        output.writeBool(9, dJEIJBMOJHG_);
       }
-      if (oEBCFCLIDMA_ != false) {
-        output.writeBool(10, oEBCFCLIDMA_);
+      if (lNMPPHMEHKJ_ != false) {
+        output.writeBool(10, lNMPPHMEHKJ_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getBPKJKEENKKI());
+        output.writeMessage(11, getJPLHANDGCJA());
       }
       getUnknownFields().writeTo(output);
     }
@@ -405,33 +405,33 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeFloatSize(4, arriveRange_);
       }
-      if (fCNJEIJEJCD_ != false) {
+      if (bJMKHOCLMIF_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, fCNJEIJEJCD_);
+          .computeBoolSize(5, bJMKHOCLMIF_);
       }
-      if (dKOAOHGJOLE_ != false) {
+      if (lJFPEJNCHJG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, dKOAOHGJOLE_);
+          .computeBoolSize(6, lJFPEJNCHJG_);
       }
-      if (oODNNGPEAGN_ != false) {
+      if (fJFFLEBMGNN_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, oODNNGPEAGN_);
+          .computeBoolSize(7, fJFFLEBMGNN_);
       }
       if (routeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(8, routeId_);
       }
-      if (dHBMEFLJCMJ_ != false) {
+      if (dJEIJBMOJHG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, dHBMEFLJCMJ_);
+          .computeBoolSize(9, dJEIJBMOJHG_);
       }
-      if (oEBCFCLIDMA_ != false) {
+      if (lNMPPHMEHKJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, oEBCFCLIDMA_);
+          .computeBoolSize(10, lNMPPHMEHKJ_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getBPKJKEENKKI());
+          .computeMessageSize(11, getJPLHANDGCJA());
       }
       return size;
     }
@@ -459,30 +459,30 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
 
       if (!getRoutePointsList()
           .equals(other.getRoutePointsList())) return false;
-      if (hasBPKJKEENKKI() != other.hasBPKJKEENKKI()) return false;
-      if (hasBPKJKEENKKI()) {
-        if (!getBPKJKEENKKI()
-            .equals(other.getBPKJKEENKKI())) return false;
-      }
       if (getSpeedLevel()
           != other.getSpeedLevel()) return false;
-      if (getDKOAOHGJOLE()
-          != other.getDKOAOHGJOLE()) return false;
-      if (getOEBCFCLIDMA()
-          != other.getOEBCFCLIDMA()) return false;
-      if (getDHBMEFLJCMJ()
-          != other.getDHBMEFLJCMJ()) return false;
-      if (getOODNNGPEAGN()
-          != other.getOODNNGPEAGN()) return false;
-      if (getRouteId()
-          != other.getRouteId()) return false;
       if (getRouteType()
           != other.getRouteType()) return false;
       if (java.lang.Float.floatToIntBits(getArriveRange())
           != java.lang.Float.floatToIntBits(
               other.getArriveRange())) return false;
-      if (getFCNJEIJEJCD()
-          != other.getFCNJEIJEJCD()) return false;
+      if (getBJMKHOCLMIF()
+          != other.getBJMKHOCLMIF()) return false;
+      if (getLJFPEJNCHJG()
+          != other.getLJFPEJNCHJG()) return false;
+      if (getFJFFLEBMGNN()
+          != other.getFJFFLEBMGNN()) return false;
+      if (getRouteId()
+          != other.getRouteId()) return false;
+      if (getDJEIJBMOJHG()
+          != other.getDJEIJBMOJHG()) return false;
+      if (getLNMPPHMEHKJ()
+          != other.getLNMPPHMEHKJ()) return false;
+      if (hasJPLHANDGCJA() != other.hasJPLHANDGCJA()) return false;
+      if (hasJPLHANDGCJA()) {
+        if (!getJPLHANDGCJA()
+            .equals(other.getJPLHANDGCJA())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -498,34 +498,34 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         hash = (37 * hash) + ROUTE_POINTS_FIELD_NUMBER;
         hash = (53 * hash) + getRoutePointsList().hashCode();
       }
-      if (hasBPKJKEENKKI()) {
-        hash = (37 * hash) + BPKJKEENKKI_FIELD_NUMBER;
-        hash = (53 * hash) + getBPKJKEENKKI().hashCode();
-      }
       hash = (37 * hash) + SPEED_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getSpeedLevel();
-      hash = (37 * hash) + DKOAOHGJOLE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getDKOAOHGJOLE());
-      hash = (37 * hash) + OEBCFCLIDMA_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOEBCFCLIDMA());
-      hash = (37 * hash) + DHBMEFLJCMJ_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getDHBMEFLJCMJ());
-      hash = (37 * hash) + OODNNGPEAGN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOODNNGPEAGN());
-      hash = (37 * hash) + ROUTE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRouteId();
       hash = (37 * hash) + ROUTE_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getRouteType();
       hash = (37 * hash) + ARRIVE_RANGE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getArriveRange());
-      hash = (37 * hash) + FCNJEIJEJCD_FIELD_NUMBER;
+      hash = (37 * hash) + BJMKHOCLMIF_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getFCNJEIJEJCD());
+          getBJMKHOCLMIF());
+      hash = (37 * hash) + LJFPEJNCHJG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getLJFPEJNCHJG());
+      hash = (37 * hash) + FJFFLEBMGNN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getFJFFLEBMGNN());
+      hash = (37 * hash) + ROUTE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRouteId();
+      hash = (37 * hash) + DJEIJBMOJHG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getDJEIJBMOJHG());
+      hash = (37 * hash) + LNMPPHMEHKJ_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getLNMPPHMEHKJ());
+      if (hasJPLHANDGCJA()) {
+        hash = (37 * hash) + JPLHANDGCJA_FIELD_NUMBER;
+        hash = (53 * hash) + getJPLHANDGCJA().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -657,7 +657,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
           internalGetRoutePointsFieldBuilder();
-          internalGetBPKJKEENKKIFieldBuilder();
+          internalGetJPLHANDGCJAFieldBuilder();
         }
       }
       @java.lang.Override
@@ -671,20 +671,20 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
           routePointsBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        bPKJKEENKKI_ = null;
-        if (bPKJKEENKKIBuilder_ != null) {
-          bPKJKEENKKIBuilder_.dispose();
-          bPKJKEENKKIBuilder_ = null;
-        }
         speedLevel_ = 0;
-        dKOAOHGJOLE_ = false;
-        oEBCFCLIDMA_ = false;
-        dHBMEFLJCMJ_ = false;
-        oODNNGPEAGN_ = false;
-        routeId_ = 0;
         routeType_ = 0;
         arriveRange_ = 0F;
-        fCNJEIJEJCD_ = false;
+        bJMKHOCLMIF_ = false;
+        lJFPEJNCHJG_ = false;
+        fJFFLEBMGNN_ = false;
+        routeId_ = 0;
+        dJEIJBMOJHG_ = false;
+        lNMPPHMEHKJ_ = false;
+        jPLHANDGCJA_ = null;
+        if (jPLHANDGCJABuilder_ != null) {
+          jPLHANDGCJABuilder_.dispose();
+          jPLHANDGCJABuilder_ = null;
+        }
         return this;
       }
 
@@ -731,39 +731,39 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
 
       private void buildPartial0(emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.bPKJKEENKKI_ = bPKJKEENKKIBuilder_ == null
-              ? bPKJKEENKKI_
-              : bPKJKEENKKIBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.speedLevel_ = speedLevel_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.routeType_ = routeType_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.dKOAOHGJOLE_ = dKOAOHGJOLE_;
+          result.arriveRange_ = arriveRange_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.oEBCFCLIDMA_ = oEBCFCLIDMA_;
+          result.bJMKHOCLMIF_ = bJMKHOCLMIF_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.dHBMEFLJCMJ_ = dHBMEFLJCMJ_;
+          result.lJFPEJNCHJG_ = lJFPEJNCHJG_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.oODNNGPEAGN_ = oODNNGPEAGN_;
+          result.fJFFLEBMGNN_ = fJFFLEBMGNN_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.routeId_ = routeId_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.routeType_ = routeType_;
+          result.dJEIJBMOJHG_ = dJEIJBMOJHG_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.arriveRange_ = arriveRange_;
+          result.lNMPPHMEHKJ_ = lNMPPHMEHKJ_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.fCNJEIJEJCD_ = fCNJEIJEJCD_;
+          result.jPLHANDGCJA_ = jPLHANDGCJABuilder_ == null
+              ? jPLHANDGCJA_
+              : jPLHANDGCJABuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -806,26 +806,8 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
             }
           }
         }
-        if (other.hasBPKJKEENKKI()) {
-          mergeBPKJKEENKKI(other.getBPKJKEENKKI());
-        }
         if (other.getSpeedLevel() != 0) {
           setSpeedLevel(other.getSpeedLevel());
-        }
-        if (other.getDKOAOHGJOLE() != false) {
-          setDKOAOHGJOLE(other.getDKOAOHGJOLE());
-        }
-        if (other.getOEBCFCLIDMA() != false) {
-          setOEBCFCLIDMA(other.getOEBCFCLIDMA());
-        }
-        if (other.getDHBMEFLJCMJ() != false) {
-          setDHBMEFLJCMJ(other.getDHBMEFLJCMJ());
-        }
-        if (other.getOODNNGPEAGN() != false) {
-          setOODNNGPEAGN(other.getOODNNGPEAGN());
-        }
-        if (other.getRouteId() != 0) {
-          setRouteId(other.getRouteId());
         }
         if (other.getRouteType() != 0) {
           setRouteType(other.getRouteType());
@@ -833,8 +815,26 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         if (java.lang.Float.floatToRawIntBits(other.getArriveRange()) != 0) {
           setArriveRange(other.getArriveRange());
         }
-        if (other.getFCNJEIJEJCD() != false) {
-          setFCNJEIJEJCD(other.getFCNJEIJEJCD());
+        if (other.getBJMKHOCLMIF() != false) {
+          setBJMKHOCLMIF(other.getBJMKHOCLMIF());
+        }
+        if (other.getLJFPEJNCHJG() != false) {
+          setLJFPEJNCHJG(other.getLJFPEJNCHJG());
+        }
+        if (other.getFJFFLEBMGNN() != false) {
+          setFJFFLEBMGNN(other.getFJFFLEBMGNN());
+        }
+        if (other.getRouteId() != 0) {
+          setRouteId(other.getRouteId());
+        }
+        if (other.getDJEIJBMOJHG() != false) {
+          setDJEIJBMOJHG(other.getDJEIJBMOJHG());
+        }
+        if (other.getLNMPPHMEHKJ() != false) {
+          setLNMPPHMEHKJ(other.getLNMPPHMEHKJ());
+        }
+        if (other.hasJPLHANDGCJA()) {
+          mergeJPLHANDGCJA(other.getJPLHANDGCJA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -875,31 +875,31 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
               } // case 10
               case 16: {
                 speedLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 routeType_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 37: {
                 arriveRange_ = input.readFloat();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 37
               case 40: {
-                fCNJEIJEJCD_ = input.readBool();
-                bitField0_ |= 0x00000400;
+                bJMKHOCLMIF_ = input.readBool();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
-                dKOAOHGJOLE_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                lJFPEJNCHJG_ = input.readBool();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
-                oODNNGPEAGN_ = input.readBool();
+                fJFFLEBMGNN_ = input.readBool();
                 bitField0_ |= 0x00000040;
                 break;
               } // case 56
@@ -909,20 +909,20 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
                 break;
               } // case 64
               case 72: {
-                dHBMEFLJCMJ_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                dJEIJBMOJHG_ = input.readBool();
+                bitField0_ |= 0x00000100;
                 break;
               } // case 72
               case 80: {
-                oEBCFCLIDMA_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                lNMPPHMEHKJ_ = input.readBool();
+                bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 90: {
                 input.readMessage(
-                    internalGetBPKJKEENKKIFieldBuilder().getBuilder(),
+                    internalGetJPLHANDGCJAFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 90
               default: {
@@ -1176,125 +1176,6 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return routePointsBuilder_;
       }
 
-      private emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB bPKJKEENKKI_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB, emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.Builder, emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOBOrBuilder> bPKJKEENKKIBuilder_;
-      /**
-       * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-       * @return Whether the bPKJKEENKKI field is set.
-       */
-      public boolean hasBPKJKEENKKI() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-       * @return The bPKJKEENKKI.
-       */
-      public emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB getBPKJKEENKKI() {
-        if (bPKJKEENKKIBuilder_ == null) {
-          return bPKJKEENKKI_ == null ? emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.getDefaultInstance() : bPKJKEENKKI_;
-        } else {
-          return bPKJKEENKKIBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-       */
-      public Builder setBPKJKEENKKI(emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB value) {
-        if (bPKJKEENKKIBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          bPKJKEENKKI_ = value;
-        } else {
-          bPKJKEENKKIBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-       */
-      public Builder setBPKJKEENKKI(
-          emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.Builder builderForValue) {
-        if (bPKJKEENKKIBuilder_ == null) {
-          bPKJKEENKKI_ = builderForValue.build();
-        } else {
-          bPKJKEENKKIBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-       */
-      public Builder mergeBPKJKEENKKI(emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB value) {
-        if (bPKJKEENKKIBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            bPKJKEENKKI_ != null &&
-            bPKJKEENKKI_ != emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.getDefaultInstance()) {
-            getBPKJKEENKKIBuilder().mergeFrom(value);
-          } else {
-            bPKJKEENKKI_ = value;
-          }
-        } else {
-          bPKJKEENKKIBuilder_.mergeFrom(value);
-        }
-        if (bPKJKEENKKI_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-       */
-      public Builder clearBPKJKEENKKI() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        bPKJKEENKKI_ = null;
-        if (bPKJKEENKKIBuilder_ != null) {
-          bPKJKEENKKIBuilder_.dispose();
-          bPKJKEENKKIBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-       */
-      public emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.Builder getBPKJKEENKKIBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetBPKJKEENKKIFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-       */
-      public emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOBOrBuilder getBPKJKEENKKIOrBuilder() {
-        if (bPKJKEENKKIBuilder_ != null) {
-          return bPKJKEENKKIBuilder_.getMessageOrBuilder();
-        } else {
-          return bPKJKEENKKI_ == null ?
-              emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.getDefaultInstance() : bPKJKEENKKI_;
-        }
-      }
-      /**
-       * <code>.COEBLNIFMOB BPKJKEENKKI = 11;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB, emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.Builder, emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOBOrBuilder> 
-          internalGetBPKJKEENKKIFieldBuilder() {
-        if (bPKJKEENKKIBuilder_ == null) {
-          bPKJKEENKKIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB, emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOB.Builder, emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.COEBLNIFMOBOrBuilder>(
-                  getBPKJKEENKKI(),
-                  getParentForChildren(),
-                  isClean());
-          bPKJKEENKKI_ = null;
-        }
-        return bPKJKEENKKIBuilder_;
-      }
-
       private int speedLevel_ ;
       /**
        * <code>uint32 speed_level = 2;</code>
@@ -1312,7 +1193,7 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       public Builder setSpeedLevel(int value) {
 
         speedLevel_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1321,136 +1202,168 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearSpeedLevel() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         speedLevel_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean dKOAOHGJOLE_ ;
+      private int routeType_ ;
       /**
-       * <code>bool DKOAOHGJOLE = 6;</code>
-       * @return The dKOAOHGJOLE.
+       * <code>uint32 route_type = 3;</code>
+       * @return The routeType.
        */
       @java.lang.Override
-      public boolean getDKOAOHGJOLE() {
-        return dKOAOHGJOLE_;
+      public int getRouteType() {
+        return routeType_;
       }
       /**
-       * <code>bool DKOAOHGJOLE = 6;</code>
-       * @param value The dKOAOHGJOLE to set.
+       * <code>uint32 route_type = 3;</code>
+       * @param value The routeType to set.
        * @return This builder for chaining.
        */
-      public Builder setDKOAOHGJOLE(boolean value) {
+      public Builder setRouteType(int value) {
 
-        dKOAOHGJOLE_ = value;
+        routeType_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 route_type = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRouteType() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        routeType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private float arriveRange_ ;
+      /**
+       * <code>float arrive_range = 4;</code>
+       * @return The arriveRange.
+       */
+      @java.lang.Override
+      public float getArriveRange() {
+        return arriveRange_;
+      }
+      /**
+       * <code>float arrive_range = 4;</code>
+       * @param value The arriveRange to set.
+       * @return This builder for chaining.
+       */
+      public Builder setArriveRange(float value) {
+
+        arriveRange_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool DKOAOHGJOLE = 6;</code>
+       * <code>float arrive_range = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDKOAOHGJOLE() {
+      public Builder clearArriveRange() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        dKOAOHGJOLE_ = false;
+        arriveRange_ = 0F;
         onChanged();
         return this;
       }
 
-      private boolean oEBCFCLIDMA_ ;
+      private boolean bJMKHOCLMIF_ ;
       /**
-       * <code>bool OEBCFCLIDMA = 10;</code>
-       * @return The oEBCFCLIDMA.
+       * <code>bool BJMKHOCLMIF = 5;</code>
+       * @return The bJMKHOCLMIF.
        */
       @java.lang.Override
-      public boolean getOEBCFCLIDMA() {
-        return oEBCFCLIDMA_;
+      public boolean getBJMKHOCLMIF() {
+        return bJMKHOCLMIF_;
       }
       /**
-       * <code>bool OEBCFCLIDMA = 10;</code>
-       * @param value The oEBCFCLIDMA to set.
+       * <code>bool BJMKHOCLMIF = 5;</code>
+       * @param value The bJMKHOCLMIF to set.
        * @return This builder for chaining.
        */
-      public Builder setOEBCFCLIDMA(boolean value) {
+      public Builder setBJMKHOCLMIF(boolean value) {
 
-        oEBCFCLIDMA_ = value;
+        bJMKHOCLMIF_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool OEBCFCLIDMA = 10;</code>
+       * <code>bool BJMKHOCLMIF = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOEBCFCLIDMA() {
+      public Builder clearBJMKHOCLMIF() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        oEBCFCLIDMA_ = false;
+        bJMKHOCLMIF_ = false;
         onChanged();
         return this;
       }
 
-      private boolean dHBMEFLJCMJ_ ;
+      private boolean lJFPEJNCHJG_ ;
       /**
-       * <code>bool DHBMEFLJCMJ = 9;</code>
-       * @return The dHBMEFLJCMJ.
+       * <code>bool LJFPEJNCHJG = 6;</code>
+       * @return The lJFPEJNCHJG.
        */
       @java.lang.Override
-      public boolean getDHBMEFLJCMJ() {
-        return dHBMEFLJCMJ_;
+      public boolean getLJFPEJNCHJG() {
+        return lJFPEJNCHJG_;
       }
       /**
-       * <code>bool DHBMEFLJCMJ = 9;</code>
-       * @param value The dHBMEFLJCMJ to set.
+       * <code>bool LJFPEJNCHJG = 6;</code>
+       * @param value The lJFPEJNCHJG to set.
        * @return This builder for chaining.
        */
-      public Builder setDHBMEFLJCMJ(boolean value) {
+      public Builder setLJFPEJNCHJG(boolean value) {
 
-        dHBMEFLJCMJ_ = value;
+        lJFPEJNCHJG_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>bool DHBMEFLJCMJ = 9;</code>
+       * <code>bool LJFPEJNCHJG = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDHBMEFLJCMJ() {
+      public Builder clearLJFPEJNCHJG() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        dHBMEFLJCMJ_ = false;
+        lJFPEJNCHJG_ = false;
         onChanged();
         return this;
       }
 
-      private boolean oODNNGPEAGN_ ;
+      private boolean fJFFLEBMGNN_ ;
       /**
-       * <code>bool OODNNGPEAGN = 7;</code>
-       * @return The oODNNGPEAGN.
+       * <code>bool FJFFLEBMGNN = 7;</code>
+       * @return The fJFFLEBMGNN.
        */
       @java.lang.Override
-      public boolean getOODNNGPEAGN() {
-        return oODNNGPEAGN_;
+      public boolean getFJFFLEBMGNN() {
+        return fJFFLEBMGNN_;
       }
       /**
-       * <code>bool OODNNGPEAGN = 7;</code>
-       * @param value The oODNNGPEAGN to set.
+       * <code>bool FJFFLEBMGNN = 7;</code>
+       * @param value The fJFFLEBMGNN to set.
        * @return This builder for chaining.
        */
-      public Builder setOODNNGPEAGN(boolean value) {
+      public Builder setFJFFLEBMGNN(boolean value) {
 
-        oODNNGPEAGN_ = value;
+        fJFFLEBMGNN_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>bool OODNNGPEAGN = 7;</code>
+       * <code>bool FJFFLEBMGNN = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOODNNGPEAGN() {
+      public Builder clearFJFFLEBMGNN() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        oODNNGPEAGN_ = false;
+        fJFFLEBMGNN_ = false;
         onChanged();
         return this;
       }
@@ -1487,100 +1400,187 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private int routeType_ ;
+      private boolean dJEIJBMOJHG_ ;
       /**
-       * <code>uint32 route_type = 3;</code>
-       * @return The routeType.
+       * <code>bool DJEIJBMOJHG = 9;</code>
+       * @return The dJEIJBMOJHG.
        */
       @java.lang.Override
-      public int getRouteType() {
-        return routeType_;
+      public boolean getDJEIJBMOJHG() {
+        return dJEIJBMOJHG_;
       }
       /**
-       * <code>uint32 route_type = 3;</code>
-       * @param value The routeType to set.
+       * <code>bool DJEIJBMOJHG = 9;</code>
+       * @param value The dJEIJBMOJHG to set.
        * @return This builder for chaining.
        */
-      public Builder setRouteType(int value) {
+      public Builder setDJEIJBMOJHG(boolean value) {
 
-        routeType_ = value;
+        dJEIJBMOJHG_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 route_type = 3;</code>
+       * <code>bool DJEIJBMOJHG = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRouteType() {
+      public Builder clearDJEIJBMOJHG() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        routeType_ = 0;
+        dJEIJBMOJHG_ = false;
         onChanged();
         return this;
       }
 
-      private float arriveRange_ ;
+      private boolean lNMPPHMEHKJ_ ;
       /**
-       * <code>float arrive_range = 4;</code>
-       * @return The arriveRange.
+       * <code>bool LNMPPHMEHKJ = 10;</code>
+       * @return The lNMPPHMEHKJ.
        */
       @java.lang.Override
-      public float getArriveRange() {
-        return arriveRange_;
+      public boolean getLNMPPHMEHKJ() {
+        return lNMPPHMEHKJ_;
       }
       /**
-       * <code>float arrive_range = 4;</code>
-       * @param value The arriveRange to set.
+       * <code>bool LNMPPHMEHKJ = 10;</code>
+       * @param value The lNMPPHMEHKJ to set.
        * @return This builder for chaining.
        */
-      public Builder setArriveRange(float value) {
+      public Builder setLNMPPHMEHKJ(boolean value) {
 
-        arriveRange_ = value;
+        lNMPPHMEHKJ_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>float arrive_range = 4;</code>
+       * <code>bool LNMPPHMEHKJ = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearArriveRange() {
+      public Builder clearLNMPPHMEHKJ() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        arriveRange_ = 0F;
+        lNMPPHMEHKJ_ = false;
         onChanged();
         return this;
       }
 
-      private boolean fCNJEIJEJCD_ ;
+      private emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify jPLHANDGCJA_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify, emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.Builder, emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotifyOrBuilder> jPLHANDGCJABuilder_;
       /**
-       * <code>bool FCNJEIJEJCD = 5;</code>
-       * @return The fCNJEIJEJCD.
+       * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+       * @return Whether the jPLHANDGCJA field is set.
        */
-      @java.lang.Override
-      public boolean getFCNJEIJEJCD() {
-        return fCNJEIJEJCD_;
+      public boolean hasJPLHANDGCJA() {
+        return ((bitField0_ & 0x00000400) != 0);
       }
       /**
-       * <code>bool FCNJEIJEJCD = 5;</code>
-       * @param value The fCNJEIJEJCD to set.
-       * @return This builder for chaining.
+       * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+       * @return The jPLHANDGCJA.
        */
-      public Builder setFCNJEIJEJCD(boolean value) {
-
-        fCNJEIJEJCD_ = value;
+      public emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify getJPLHANDGCJA() {
+        if (jPLHANDGCJABuilder_ == null) {
+          return jPLHANDGCJA_ == null ? emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.getDefaultInstance() : jPLHANDGCJA_;
+        } else {
+          return jPLHANDGCJABuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+       */
+      public Builder setJPLHANDGCJA(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify value) {
+        if (jPLHANDGCJABuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          jPLHANDGCJA_ = value;
+        } else {
+          jPLHANDGCJABuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>bool FCNJEIJEJCD = 5;</code>
-       * @return This builder for chaining.
+       * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
        */
-      public Builder clearFCNJEIJEJCD() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        fCNJEIJEJCD_ = false;
+      public Builder setJPLHANDGCJA(
+          emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.Builder builderForValue) {
+        if (jPLHANDGCJABuilder_ == null) {
+          jPLHANDGCJA_ = builderForValue.build();
+        } else {
+          jPLHANDGCJABuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+       */
+      public Builder mergeJPLHANDGCJA(emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify value) {
+        if (jPLHANDGCJABuilder_ == null) {
+          if (((bitField0_ & 0x00000400) != 0) &&
+            jPLHANDGCJA_ != null &&
+            jPLHANDGCJA_ != emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.getDefaultInstance()) {
+            getJPLHANDGCJABuilder().mergeFrom(value);
+          } else {
+            jPLHANDGCJA_ = value;
+          }
+        } else {
+          jPLHANDGCJABuilder_.mergeFrom(value);
+        }
+        if (jPLHANDGCJA_ != null) {
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+       */
+      public Builder clearJPLHANDGCJA() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        jPLHANDGCJA_ = null;
+        if (jPLHANDGCJABuilder_ != null) {
+          jPLHANDGCJABuilder_.dispose();
+          jPLHANDGCJABuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+       */
+      public emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.Builder getJPLHANDGCJABuilder() {
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return internalGetJPLHANDGCJAFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+       */
+      public emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotifyOrBuilder getJPLHANDGCJAOrBuilder() {
+        if (jPLHANDGCJABuilder_ != null) {
+          return jPLHANDGCJABuilder_.getMessageOrBuilder();
+        } else {
+          return jPLHANDGCJA_ == null ?
+              emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.getDefaultInstance() : jPLHANDGCJA_;
+        }
+      }
+      /**
+       * <code>.MichiaeMatsuriRemoveChestMarkNotify JPLHANDGCJA = 11;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify, emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.Builder, emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotifyOrBuilder> 
+          internalGetJPLHANDGCJAFieldBuilder() {
+        if (jPLHANDGCJABuilder_ == null) {
+          jPLHANDGCJABuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify, emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotify.Builder, emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.MichiaeMatsuriRemoveChestMarkNotifyOrBuilder>(
+                  getJPLHANDGCJA(),
+                  getParentForChildren(),
+                  isClean());
+          jPLHANDGCJA_ = null;
+        }
+        return jPLHANDGCJABuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:MonsterRoute)
@@ -1648,21 +1648,22 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022MonsterRoute.proto\032\021COEBLNIFMOB.proto\032" +
-      "\020RoutePoint.proto\"\216\002\n\014MonsterRoute\022!\n\014ro" +
-      "ute_points\030\001 \003(\0132\013.RoutePoint\022!\n\013BPKJKEE" +
-      "NKKI\030\013 \001(\0132\014.COEBLNIFMOB\022\023\n\013speed_level\030" +
-      "\002 \001(\r\022\023\n\013DKOAOHGJOLE\030\006 \001(\010\022\023\n\013OEBCFCLIDM" +
-      "A\030\n \001(\010\022\023\n\013DHBMEFLJCMJ\030\t \001(\010\022\023\n\013OODNNGPE" +
-      "AGN\030\007 \001(\010\022\020\n\010route_id\030\010 \001(\005\022\022\n\nroute_typ" +
-      "e\030\003 \001(\r\022\024\n\014arrive_range\030\004 \001(\002\022\023\n\013FCNJEIJ" +
-      "EJCD\030\005 \001(\010B\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "\n\022MonsterRoute.proto\032)MichiaeMatsuriRemo" +
+      "veChestMarkNotify.proto\032\020RoutePoint.prot" +
+      "o\"\246\002\n\014MonsterRoute\022!\n\014route_points\030\001 \003(\013" +
+      "2\013.RoutePoint\022\023\n\013speed_level\030\002 \001(\r\022\022\n\nro" +
+      "ute_type\030\003 \001(\r\022\024\n\014arrive_range\030\004 \001(\002\022\023\n\013" +
+      "BJMKHOCLMIF\030\005 \001(\010\022\023\n\013LJFPEJNCHJG\030\006 \001(\010\022\023" +
+      "\n\013FJFFLEBMGNN\030\007 \001(\010\022\020\n\010route_id\030\010 \001(\005\022\023\n" +
+      "\013DJEIJBMOJHG\030\t \001(\010\022\023\n\013LNMPPHMEHKJ\030\n \001(\010\022" +
+      "9\n\013JPLHANDGCJA\030\013 \001(\0132$.MichiaeMatsuriRem" +
+      "oveChestMarkNotifyB\033\n\031emu.grasscutter.ne" +
+      "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.RoutePointOuterClass.getDescriptor(),
         });
     internal_static_MonsterRoute_descriptor =
@@ -1670,9 +1671,9 @@ public final class MonsterRouteOuterClass extends com.google.protobuf.GeneratedF
     internal_static_MonsterRoute_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MonsterRoute_descriptor,
-        new java.lang.String[] { "RoutePoints", "BPKJKEENKKI", "SpeedLevel", "DKOAOHGJOLE", "OEBCFCLIDMA", "DHBMEFLJCMJ", "OODNNGPEAGN", "RouteId", "RouteType", "ArriveRange", "FCNJEIJEJCD", });
+        new java.lang.String[] { "RoutePoints", "SpeedLevel", "RouteType", "ArriveRange", "BJMKHOCLMIF", "LJFPEJNCHJG", "FJFFLEBMGNN", "RouteId", "DJEIJBMOJHG", "LNMPPHMEHKJ", "JPLHANDGCJA", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.COEBLNIFMOBOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.MichiaeMatsuriRemoveChestMarkNotifyOuterClass.getDescriptor();
     emu.grasscutter.net.proto.RoutePointOuterClass.getDescriptor();
   }
 

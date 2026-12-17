@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondPCGUnitGenerateRecordConfigData.proto";
+
+message BeyondLocalPCGGenerateRecordConfigData {
+  repeated BeyondPCGUnitGenerateRecordConfigData IIEMGECMAIC = 1;
+  uint64 BLHLPGIBPIC = 2;
+  uint32 IKEEAFEKPJG = 3;
+  string md5_fingerprint = 4;
+  uint32 HJNALBAAJHF = 5;
+}

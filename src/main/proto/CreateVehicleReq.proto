@@ -4,9 +4,10 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Vector.proto";
 
+// CmdId: 6405
 message CreateVehicleReq {
-  Vector pos = 2;
-  Vector rot = 11;
-  uint32 scene_point_id = 1;
-  uint32 vehicle_id = 15;
+  Vector pos = 7;
+  uint32 vehicle_id = 10;
+  uint32 scene_point_id = 11;
+  Vector rot = 15;
 }

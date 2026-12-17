@@ -31,43 +31,34 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector rot = 15;</code>
-     * @return Whether the rot field is set.
-     */
-    boolean hasRot();
-    /**
-     * <code>.Vector rot = 15;</code>
-     * @return The rot.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
-    /**
-     * <code>.Vector rot = 15;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
-
-    /**
-     * <code>.Vector pos = 1;</code>
-     * @return Whether the pos field is set.
-     */
-    boolean hasPos();
-    /**
-     * <code>.Vector pos = 1;</code>
-     * @return The pos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
-    /**
-     * <code>.Vector pos = 1;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
-
-    /**
-     * <code>uint32 anchor_point_id = 11;</code>
+     * <code>uint32 anchor_point_id = 2;</code>
      * @return The anchorPointId.
      */
     int getAnchorPointId();
 
     /**
-     * <code>uint32 scene_id = 12;</code>
+     * <code>.Vector rot = 3;</code>
+     * @return Whether the rot field is set.
+     */
+    boolean hasRot();
+    /**
+     * <code>.Vector rot = 3;</code>
+     * @return The rot.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
+    /**
+     * <code>.Vector rot = 3;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
+
+    /**
+     * <code>uint32 end_time = 4;</code>
+     * @return The endTime.
+     */
+    int getEndTime();
+
+    /**
+     * <code>uint32 scene_id = 6;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -79,10 +70,19 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
     int getMaterialId();
 
     /**
-     * <code>uint32 end_time = 6;</code>
-     * @return The endTime.
+     * <code>.Vector pos = 12;</code>
+     * @return Whether the pos field is set.
      */
-    int getEndTime();
+    boolean hasPos();
+    /**
+     * <code>.Vector pos = 12;</code>
+     * @return The pos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
+    /**
+     * <code>.Vector pos = 12;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
   }
   /**
    * Protobuf type {@code AnchorPointData}
@@ -127,62 +127,10 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
     }
 
     private int bitField0_;
-    public static final int ROT_FIELD_NUMBER = 15;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
-    /**
-     * <code>.Vector rot = 15;</code>
-     * @return Whether the rot field is set.
-     */
-    @java.lang.Override
-    public boolean hasRot() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector rot = 15;</code>
-     * @return The rot.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
-      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
-    }
-    /**
-     * <code>.Vector rot = 15;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
-      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
-    }
-
-    public static final int POS_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
-    /**
-     * <code>.Vector pos = 1;</code>
-     * @return Whether the pos field is set.
-     */
-    @java.lang.Override
-    public boolean hasPos() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.Vector pos = 1;</code>
-     * @return The pos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-    /**
-     * <code>.Vector pos = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-
-    public static final int ANCHOR_POINT_ID_FIELD_NUMBER = 11;
+    public static final int ANCHOR_POINT_ID_FIELD_NUMBER = 2;
     private int anchorPointId_ = 0;
     /**
-     * <code>uint32 anchor_point_id = 11;</code>
+     * <code>uint32 anchor_point_id = 2;</code>
      * @return The anchorPointId.
      */
     @java.lang.Override
@@ -190,10 +138,47 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
       return anchorPointId_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 12;
+    public static final int ROT_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
+    /**
+     * <code>.Vector rot = 3;</code>
+     * @return Whether the rot field is set.
+     */
+    @java.lang.Override
+    public boolean hasRot() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector rot = 3;</code>
+     * @return The rot.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
+      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+    }
+    /**
+     * <code>.Vector rot = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
+      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 4;
+    private int endTime_ = 0;
+    /**
+     * <code>uint32 end_time = 4;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public int getEndTime() {
+      return endTime_;
+    }
+
+    public static final int SCENE_ID_FIELD_NUMBER = 6;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 12;</code>
+     * <code>uint32 scene_id = 6;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -212,15 +197,30 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
       return materialId_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 6;
-    private int endTime_ = 0;
+    public static final int POS_FIELD_NUMBER = 12;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>uint32 end_time = 6;</code>
-     * @return The endTime.
+     * <code>.Vector pos = 12;</code>
+     * @return Whether the pos field is set.
      */
     @java.lang.Override
-    public int getEndTime() {
-      return endTime_;
+    public boolean hasPos() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.Vector pos = 12;</code>
+     * @return The pos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+    }
+    /**
+     * <code>.Vector pos = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -237,51 +237,51 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(1, getPos());
+      if (anchorPointId_ != 0) {
+        output.writeUInt32(2, anchorPointId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(3, getRot());
       }
       if (endTime_ != 0) {
-        output.writeUInt32(6, endTime_);
+        output.writeUInt32(4, endTime_);
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(6, sceneId_);
       }
       if (materialId_ != 0) {
         output.writeUInt32(10, materialId_);
       }
-      if (anchorPointId_ != 0) {
-        output.writeUInt32(11, anchorPointId_);
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(12, sceneId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getRot());
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(12, getPos());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (anchorPointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getPos());
+          .computeUInt32Size(2, anchorPointId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, getRot());
       }
       if (endTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, endTime_);
+          .computeUInt32Size(4, endTime_);
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, sceneId_);
       }
       if (materialId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, materialId_);
       }
-      if (anchorPointId_ != 0) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, anchorPointId_);
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, sceneId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getRot());
+          .computeMessageSize(12, getPos());
       }
       return size;
     }
@@ -307,24 +307,24 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData other = (emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData) obj;
 
+      if (getAnchorPointId()
+          != other.getAnchorPointId()) return false;
       if (hasRot() != other.hasRot()) return false;
       if (hasRot()) {
         if (!getRot()
             .equals(other.getRot())) return false;
       }
+      if (getEndTime()
+          != other.getEndTime()) return false;
+      if (getSceneId()
+          != other.getSceneId()) return false;
+      if (getMaterialId()
+          != other.getMaterialId()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (getAnchorPointId()
-          != other.getAnchorPointId()) return false;
-      if (getSceneId()
-          != other.getSceneId()) return false;
-      if (getMaterialId()
-          != other.getMaterialId()) return false;
-      if (getEndTime()
-          != other.getEndTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -336,22 +336,22 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ANCHOR_POINT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAnchorPointId();
       if (hasRot()) {
         hash = (37 * hash) + ROT_FIELD_NUMBER;
         hash = (53 * hash) + getRot().hashCode();
       }
-      if (hasPos()) {
-        hash = (37 * hash) + POS_FIELD_NUMBER;
-        hash = (53 * hash) + getPos().hashCode();
-      }
-      hash = (37 * hash) + ANCHOR_POINT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAnchorPointId();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime();
       hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSceneId();
       hash = (37 * hash) + MATERIAL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getMaterialId();
-      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getEndTime();
+      if (hasPos()) {
+        hash = (37 * hash) + POS_FIELD_NUMBER;
+        hash = (53 * hash) + getPos().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -490,20 +490,20 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        anchorPointId_ = 0;
         rot_ = null;
         if (rotBuilder_ != null) {
           rotBuilder_.dispose();
           rotBuilder_ = null;
         }
+        endTime_ = 0;
+        sceneId_ = 0;
+        materialId_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        anchorPointId_ = 0;
-        sceneId_ = 0;
-        materialId_ = 0;
-        endTime_ = 0;
         return this;
       }
 
@@ -537,21 +537,18 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
 
       private void buildPartial0(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.anchorPointId_ = anchorPointId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.rot_ = rotBuilder_ == null
               ? rot_
               : rotBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.pos_ = posBuilder_ == null
-              ? pos_
-              : posBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.anchorPointId_ = anchorPointId_;
+          result.endTime_ = endTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.sceneId_ = sceneId_;
@@ -560,7 +557,10 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
           result.materialId_ = materialId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.endTime_ = endTime_;
+          result.pos_ = posBuilder_ == null
+              ? pos_
+              : posBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -577,14 +577,14 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData other) {
         if (other == emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.getDefaultInstance()) return this;
+        if (other.getAnchorPointId() != 0) {
+          setAnchorPointId(other.getAnchorPointId());
+        }
         if (other.hasRot()) {
           mergeRot(other.getRot());
         }
-        if (other.hasPos()) {
-          mergePos(other.getPos());
-        }
-        if (other.getAnchorPointId() != 0) {
-          setAnchorPointId(other.getAnchorPointId());
+        if (other.getEndTime() != 0) {
+          setEndTime(other.getEndTime());
         }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
@@ -592,8 +592,8 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         if (other.getMaterialId() != 0) {
           setMaterialId(other.getMaterialId());
         }
-        if (other.getEndTime() != 0) {
-          setEndTime(other.getEndTime());
+        if (other.hasPos()) {
+          mergePos(other.getPos());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -619,16 +619,26 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 16: {
+                anchorPointId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 26: {
                 input.readMessage(
-                    internalGetPosFieldBuilder().getBuilder(),
+                    internalGetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 10
-              case 48: {
+              } // case 26
+              case 32: {
                 endTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
+              case 48: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 48
               case 80: {
@@ -636,23 +646,13 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
                 bitField0_ |= 0x00000010;
                 break;
               } // case 80
-              case 88: {
-                anchorPointId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
-              case 96: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 96
-              case 122: {
+              case 98: {
                 input.readMessage(
-                    internalGetRotFieldBuilder().getBuilder(),
+                    internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 122
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -670,18 +670,50 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
+      private int anchorPointId_ ;
+      /**
+       * <code>uint32 anchor_point_id = 2;</code>
+       * @return The anchorPointId.
+       */
+      @java.lang.Override
+      public int getAnchorPointId() {
+        return anchorPointId_;
+      }
+      /**
+       * <code>uint32 anchor_point_id = 2;</code>
+       * @param value The anchorPointId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAnchorPointId(int value) {
+
+        anchorPointId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 anchor_point_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAnchorPointId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        anchorPointId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 3;</code>
        * @return Whether the rot field is set.
        */
       public boolean hasRot() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 3;</code>
        * @return The rot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
@@ -692,7 +724,7 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 3;</code>
        */
       public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -701,12 +733,12 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         } else {
           rotBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 3;</code>
        */
       public Builder setRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -715,16 +747,16 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         } else {
           rotBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 3;</code>
        */
       public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             rot_ != null &&
             rot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getRotBuilder().mergeFrom(value);
@@ -735,16 +767,16 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
           rotBuilder_.mergeFrom(value);
         }
         if (rot_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 3;</code>
        */
       public Builder clearRot() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         rot_ = null;
         if (rotBuilder_ != null) {
           rotBuilder_.dispose();
@@ -754,15 +786,15 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
         if (rotBuilder_ != null) {
@@ -773,7 +805,7 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.Vector rot = 15;</code>
+       * <code>.Vector rot = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -789,160 +821,41 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         return rotBuilder_;
       }
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
+      private int endTime_ ;
       /**
-       * <code>.Vector pos = 1;</code>
-       * @return Whether the pos field is set.
-       */
-      public boolean hasPos() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.Vector pos = 1;</code>
-       * @return The pos.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
-        if (posBuilder_ == null) {
-          return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-        } else {
-          return posBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector pos = 1;</code>
-       */
-      public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (posBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          pos_ = value;
-        } else {
-          posBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector pos = 1;</code>
-       */
-      public Builder setPos(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (posBuilder_ == null) {
-          pos_ = builderForValue.build();
-        } else {
-          posBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector pos = 1;</code>
-       */
-      public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            pos_ != null &&
-            pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getPosBuilder().mergeFrom(value);
-          } else {
-            pos_ = value;
-          }
-        } else {
-          posBuilder_.mergeFrom(value);
-        }
-        if (pos_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector pos = 1;</code>
-       */
-      public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        pos_ = null;
-        if (posBuilder_ != null) {
-          posBuilder_.dispose();
-          posBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector pos = 1;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetPosFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector pos = 1;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
-        if (posBuilder_ != null) {
-          return posBuilder_.getMessageOrBuilder();
-        } else {
-          return pos_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-        }
-      }
-      /**
-       * <code>.Vector pos = 1;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetPosFieldBuilder() {
-        if (posBuilder_ == null) {
-          posBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getPos(),
-                  getParentForChildren(),
-                  isClean());
-          pos_ = null;
-        }
-        return posBuilder_;
-      }
-
-      private int anchorPointId_ ;
-      /**
-       * <code>uint32 anchor_point_id = 11;</code>
-       * @return The anchorPointId.
+       * <code>uint32 end_time = 4;</code>
+       * @return The endTime.
        */
       @java.lang.Override
-      public int getAnchorPointId() {
-        return anchorPointId_;
+      public int getEndTime() {
+        return endTime_;
       }
       /**
-       * <code>uint32 anchor_point_id = 11;</code>
-       * @param value The anchorPointId to set.
+       * <code>uint32 end_time = 4;</code>
+       * @param value The endTime to set.
        * @return This builder for chaining.
        */
-      public Builder setAnchorPointId(int value) {
+      public Builder setEndTime(int value) {
 
-        anchorPointId_ = value;
+        endTime_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 anchor_point_id = 11;</code>
+       * <code>uint32 end_time = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAnchorPointId() {
+      public Builder clearEndTime() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        anchorPointId_ = 0;
+        endTime_ = 0;
         onChanged();
         return this;
       }
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -950,7 +863,7 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -962,7 +875,7 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint32 scene_id = 12;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -1004,36 +917,123 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private int endTime_ ;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>uint32 end_time = 6;</code>
-       * @return The endTime.
+       * <code>.Vector pos = 12;</code>
+       * @return Whether the pos field is set.
        */
-      @java.lang.Override
-      public int getEndTime() {
-        return endTime_;
+      public boolean hasPos() {
+        return ((bitField0_ & 0x00000020) != 0);
       }
       /**
-       * <code>uint32 end_time = 6;</code>
-       * @param value The endTime to set.
-       * @return This builder for chaining.
+       * <code>.Vector pos = 12;</code>
+       * @return The pos.
        */
-      public Builder setEndTime(int value) {
-
-        endTime_ = value;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
+        if (posBuilder_ == null) {
+          return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+        } else {
+          return posBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector pos = 12;</code>
+       */
+      public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (posBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          pos_ = value;
+        } else {
+          posBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 end_time = 6;</code>
-       * @return This builder for chaining.
+       * <code>.Vector pos = 12;</code>
        */
-      public Builder clearEndTime() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        endTime_ = 0;
+      public Builder setPos(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (posBuilder_ == null) {
+          pos_ = builderForValue.build();
+        } else {
+          posBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.Vector pos = 12;</code>
+       */
+      public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (posBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            pos_ != null &&
+            pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getPosBuilder().mergeFrom(value);
+          } else {
+            pos_ = value;
+          }
+        } else {
+          posBuilder_.mergeFrom(value);
+        }
+        if (pos_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector pos = 12;</code>
+       */
+      public Builder clearPos() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        pos_ = null;
+        if (posBuilder_ != null) {
+          posBuilder_.dispose();
+          posBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector pos = 12;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return internalGetPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector pos = 12;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
+        if (posBuilder_ != null) {
+          return posBuilder_.getMessageOrBuilder();
+        } else {
+          return pos_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+        }
+      }
+      /**
+       * <code>.Vector pos = 12;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetPosFieldBuilder() {
+        if (posBuilder_ == null) {
+          posBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getPos(),
+                  getParentForChildren(),
+                  isClean());
+          pos_ = null;
+        }
+        return posBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:AnchorPointData)
@@ -1102,10 +1102,10 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025AnchorPointData.proto\032\014Vector.proto\"\217\001" +
-      "\n\017AnchorPointData\022\024\n\003rot\030\017 \001(\0132\007.Vector\022" +
-      "\024\n\003pos\030\001 \001(\0132\007.Vector\022\027\n\017anchor_point_id" +
-      "\030\013 \001(\r\022\020\n\010scene_id\030\014 \001(\r\022\023\n\013material_id\030" +
-      "\n \001(\r\022\020\n\010end_time\030\006 \001(\rB\033\n\031emu.grasscutt" +
+      "\n\017AnchorPointData\022\027\n\017anchor_point_id\030\002 \001" +
+      "(\r\022\024\n\003rot\030\003 \001(\0132\007.Vector\022\020\n\010end_time\030\004 \001" +
+      "(\r\022\020\n\010scene_id\030\006 \001(\r\022\023\n\013material_id\030\n \001(" +
+      "\r\022\024\n\003pos\030\014 \001(\0132\007.VectorB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1118,7 +1118,7 @@ public final class AnchorPointDataOuterClass extends com.google.protobuf.Generat
     internal_static_AnchorPointData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AnchorPointData_descriptor,
-        new java.lang.String[] { "Rot", "Pos", "AnchorPointId", "SceneId", "MaterialId", "EndTime", });
+        new java.lang.String[] { "AnchorPointId", "Rot", "EndTime", "SceneId", "MaterialId", "Pos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

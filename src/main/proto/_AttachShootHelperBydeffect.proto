@@ -2,18 +2,18 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "HHEDHCFPEKM.proto";
-import "JEOKDCIGCFP.proto";
-import "PGDMAIHKGFO.proto";
+import "BeyondEnumType.proto";
+import "BeyondLocalConfigReferenceData.proto";
+import "BeyondVector3Config.proto";
 
 message _AttachShootHelperBydeffect {
-  PGDMAIHKGFO EHOGLGOAMGJ = 8;
-  HHEDHCFPEKM NGLCFKKJGFJ = 20001;
-  HHEDHCFPEKM NNPNDCFIAMA = 20002;
-  uint32 MKFPOCEDFJH = 1;
-  bool MCGOLBFHCJI = 9;
-  float OLIPGCONBJC = 4;
-  JEOKDCIGCFP JILIGGDCLDH = 5;
-  float FCKFDIPLOOP = 20007;
-  float GNIHLHPHBAI = 20008;
+  uint32 CLEFHMLGNIM = 1;
+  BeyondVector3Config offset_pos = 2;
+  BeyondVector3Config offset_rot = 3;
+  float scale = 4;
+  BeyondEnumType target_type = 5;
+  float min_dist = 6;
+  float max_dist = 7;
+  BeyondLocalConfigReferenceData effect_ref = 8;
+  bool is_play_default_sound_effect = 9;
 }

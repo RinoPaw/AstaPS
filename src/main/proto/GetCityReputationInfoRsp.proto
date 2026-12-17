@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CityReputationInfo.proto";
+
+// CmdId: 23019
+message GetCityReputationInfoRsp {
+  CityReputationInfo city_reputation_info = 4;
+  uint32 city_id = 5;
+  int32 retcode = 11;
+}

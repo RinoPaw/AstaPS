@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message AvatarDisturberComp {
-  int32 EJCBIDMALLD = 1;
+  int32 JGEJGILLCAL = 1;
 }

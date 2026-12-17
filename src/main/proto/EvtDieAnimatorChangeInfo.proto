@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector3Int.proto";
+
+message EvtDieAnimatorChangeInfo {
+  int32 IMLFCGJANNN = 3;
+  Vector3Int rotation = 4;
+  uint32 entity_id = 8;
+  Vector3Int position = 10;
+  uint32 KMCAHONDDID = 14;
+  uint32 FOBBAFDMDDI = 15;
+}

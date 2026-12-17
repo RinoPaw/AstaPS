@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalUiEventHandlerData {
+  bool IFOEKBEBBHN = 501;
+  bool MDFKLIFNGGB = 502;
+}

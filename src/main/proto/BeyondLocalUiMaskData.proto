@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiVector2Data.proto";
+
+message BeyondLocalUiMaskData {
+  bool enable_mask = 501;
+  int32 EOPEJMKIDLM = 502;
+  int32 fill_origin_h = 503;
+  int32 fill_origin_v = 504;
+  bool fill_clockwise = 505;
+  int32 fill_origin_radial90 = 506;
+  int32 fill_origin_radial = 507;
+  int32 MDDPBKCPHGB = 508;
+  bool enable_soft_edge = 509;
+  int32 soft_mode = 510;
+  BeyondLocalUiVector2Data soft_edge_width = 511;
+  float horizontal_soft_range = 512;
+  float vertical_soft_range = 513;
+  bool JNFCKHAEDHK = 514;
+  int32 fill_type = 515;
+  bool reverse = 516;
+  bool hide_image_when_masked = 517;
+}

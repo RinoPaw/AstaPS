@@ -37,42 +37,46 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
     int getRetcode();
 
     /**
-     * <code>.AvatarInfo avatar_info = 3;</code>
+     * <code>.AvatarInfo avatar_info = 2;</code>
      * @return Whether the avatarInfo field is set.
      */
     boolean hasAvatarInfo();
     /**
-     * <code>.AvatarInfo avatar_info = 3;</code>
+     * <code>.AvatarInfo avatar_info = 2;</code>
      * @return The avatarInfo.
      */
     emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo getAvatarInfo();
     /**
-     * <code>.AvatarInfo avatar_info = 3;</code>
+     * <code>.AvatarInfo avatar_info = 2;</code>
      */
     emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getAvatarInfoOrBuilder();
 
     /**
-     * <code>uint32 index = 7;</code>
+     * <code>uint32 index = 6;</code>
      * @return The index.
      */
     int getIndex();
 
     /**
-     * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+     * <code>.AvatarInfo _preview_avatar_info = 11;</code>
      * @return Whether the previewAvatarInfo field is set.
      */
     boolean hasPreviewAvatarInfo();
     /**
-     * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+     * <code>.AvatarInfo _preview_avatar_info = 11;</code>
      * @return The previewAvatarInfo.
      */
     emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo getPreviewAvatarInfo();
     /**
-     * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+     * <code>.AvatarInfo _preview_avatar_info = 11;</code>
      */
     emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getPreviewAvatarInfoOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 27846
+   * </pre>
+   *
    * Protobuf type {@code SetEquipAvatarPreviewRsp}
    */
   public static final class SetEquipAvatarPreviewRsp extends
@@ -126,10 +130,10 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       return retcode_;
     }
 
-    public static final int AVATAR_INFO_FIELD_NUMBER = 3;
+    public static final int AVATAR_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo avatarInfo_;
     /**
-     * <code>.AvatarInfo avatar_info = 3;</code>
+     * <code>.AvatarInfo avatar_info = 2;</code>
      * @return Whether the avatarInfo field is set.
      */
     @java.lang.Override
@@ -137,7 +141,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AvatarInfo avatar_info = 3;</code>
+     * <code>.AvatarInfo avatar_info = 2;</code>
      * @return The avatarInfo.
      */
     @java.lang.Override
@@ -145,17 +149,17 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       return avatarInfo_ == null ? emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.getDefaultInstance() : avatarInfo_;
     }
     /**
-     * <code>.AvatarInfo avatar_info = 3;</code>
+     * <code>.AvatarInfo avatar_info = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getAvatarInfoOrBuilder() {
       return avatarInfo_ == null ? emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.getDefaultInstance() : avatarInfo_;
     }
 
-    public static final int INDEX_FIELD_NUMBER = 7;
+    public static final int INDEX_FIELD_NUMBER = 6;
     private int index_ = 0;
     /**
-     * <code>uint32 index = 7;</code>
+     * <code>uint32 index = 6;</code>
      * @return The index.
      */
     @java.lang.Override
@@ -163,10 +167,10 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       return index_;
     }
 
-    public static final int _PREVIEW_AVATAR_INFO_FIELD_NUMBER = 12;
+    public static final int _PREVIEW_AVATAR_INFO_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo PreviewAvatarInfo_;
     /**
-     * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+     * <code>.AvatarInfo _preview_avatar_info = 11;</code>
      * @return Whether the previewAvatarInfo field is set.
      */
     @java.lang.Override
@@ -174,7 +178,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+     * <code>.AvatarInfo _preview_avatar_info = 11;</code>
      * @return The previewAvatarInfo.
      */
     @java.lang.Override
@@ -182,7 +186,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       return PreviewAvatarInfo_ == null ? emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.getDefaultInstance() : PreviewAvatarInfo_;
     }
     /**
-     * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+     * <code>.AvatarInfo _preview_avatar_info = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getPreviewAvatarInfoOrBuilder() {
@@ -207,13 +211,13 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         output.writeInt32(1, retcode_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(3, getAvatarInfo());
+        output.writeMessage(2, getAvatarInfo());
       }
       if (index_ != 0) {
-        output.writeUInt32(7, index_);
+        output.writeUInt32(6, index_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(12, getPreviewAvatarInfo());
+        output.writeMessage(11, getPreviewAvatarInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -225,15 +229,15 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getAvatarInfo());
+          .computeMessageSize(2, getAvatarInfo());
       }
       if (index_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, index_);
+          .computeUInt32Size(6, index_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getPreviewAvatarInfo());
+          .computeMessageSize(11, getPreviewAvatarInfo());
       }
       return size;
     }
@@ -394,6 +398,10 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27846
+     * </pre>
+     *
      * Protobuf type {@code SetEquipAvatarPreviewRsp}
      */
     public static final class Builder extends
@@ -554,25 +562,25 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 26: {
+              case 18: {
                 input.readMessage(
                     internalGetAvatarInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 26
-              case 56: {
+              } // case 18
+              case 48: {
                 index_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 56
-              case 98: {
+              } // case 48
+              case 90: {
                 input.readMessage(
                     internalGetPreviewAvatarInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 98
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -626,14 +634,14 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder> avatarInfoBuilder_;
       /**
-       * <code>.AvatarInfo avatar_info = 3;</code>
+       * <code>.AvatarInfo avatar_info = 2;</code>
        * @return Whether the avatarInfo field is set.
        */
       public boolean hasAvatarInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AvatarInfo avatar_info = 3;</code>
+       * <code>.AvatarInfo avatar_info = 2;</code>
        * @return The avatarInfo.
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo getAvatarInfo() {
@@ -644,7 +652,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.AvatarInfo avatar_info = 3;</code>
+       * <code>.AvatarInfo avatar_info = 2;</code>
        */
       public Builder setAvatarInfo(emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo value) {
         if (avatarInfoBuilder_ == null) {
@@ -658,7 +666,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar_info = 3;</code>
+       * <code>.AvatarInfo avatar_info = 2;</code>
        */
       public Builder setAvatarInfo(
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder builderForValue) {
@@ -672,7 +680,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar_info = 3;</code>
+       * <code>.AvatarInfo avatar_info = 2;</code>
        */
       public Builder mergeAvatarInfo(emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo value) {
         if (avatarInfoBuilder_ == null) {
@@ -693,7 +701,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar_info = 3;</code>
+       * <code>.AvatarInfo avatar_info = 2;</code>
        */
       public Builder clearAvatarInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -706,7 +714,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar_info = 3;</code>
+       * <code>.AvatarInfo avatar_info = 2;</code>
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder getAvatarInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -714,7 +722,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return internalGetAvatarInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AvatarInfo avatar_info = 3;</code>
+       * <code>.AvatarInfo avatar_info = 2;</code>
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getAvatarInfoOrBuilder() {
         if (avatarInfoBuilder_ != null) {
@@ -725,7 +733,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.AvatarInfo avatar_info = 3;</code>
+       * <code>.AvatarInfo avatar_info = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder> 
@@ -743,7 +751,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
 
       private int index_ ;
       /**
-       * <code>uint32 index = 7;</code>
+       * <code>uint32 index = 6;</code>
        * @return The index.
        */
       @java.lang.Override
@@ -751,7 +759,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return index_;
       }
       /**
-       * <code>uint32 index = 7;</code>
+       * <code>uint32 index = 6;</code>
        * @param value The index to set.
        * @return This builder for chaining.
        */
@@ -763,7 +771,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 index = 7;</code>
+       * <code>uint32 index = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIndex() {
@@ -777,14 +785,14 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder> PreviewAvatarInfoBuilder_;
       /**
-       * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+       * <code>.AvatarInfo _preview_avatar_info = 11;</code>
        * @return Whether the previewAvatarInfo field is set.
        */
       public boolean hasPreviewAvatarInfo() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+       * <code>.AvatarInfo _preview_avatar_info = 11;</code>
        * @return The previewAvatarInfo.
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo getPreviewAvatarInfo() {
@@ -795,7 +803,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+       * <code>.AvatarInfo _preview_avatar_info = 11;</code>
        */
       public Builder setPreviewAvatarInfo(emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo value) {
         if (PreviewAvatarInfoBuilder_ == null) {
@@ -809,7 +817,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+       * <code>.AvatarInfo _preview_avatar_info = 11;</code>
        */
       public Builder setPreviewAvatarInfo(
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder builderForValue) {
@@ -823,7 +831,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+       * <code>.AvatarInfo _preview_avatar_info = 11;</code>
        */
       public Builder mergePreviewAvatarInfo(emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo value) {
         if (PreviewAvatarInfoBuilder_ == null) {
@@ -844,7 +852,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+       * <code>.AvatarInfo _preview_avatar_info = 11;</code>
        */
       public Builder clearPreviewAvatarInfo() {
         bitField0_ = (bitField0_ & ~0x00000008);
@@ -857,7 +865,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+       * <code>.AvatarInfo _preview_avatar_info = 11;</code>
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder getPreviewAvatarInfoBuilder() {
         bitField0_ |= 0x00000008;
@@ -865,7 +873,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         return internalGetPreviewAvatarInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+       * <code>.AvatarInfo _preview_avatar_info = 11;</code>
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getPreviewAvatarInfoOrBuilder() {
         if (PreviewAvatarInfoBuilder_ != null) {
@@ -876,7 +884,7 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.AvatarInfo _preview_avatar_info = 12;</code>
+       * <code>.AvatarInfo _preview_avatar_info = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder> 
@@ -959,9 +967,9 @@ public final class SetEquipAvatarPreviewRspOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036SetEquipAvatarPreviewRsp.proto\032\020Avatar" +
       "Info.proto\"\207\001\n\030SetEquipAvatarPreviewRsp\022" +
-      "\017\n\007retcode\030\001 \001(\005\022 \n\013avatar_info\030\003 \001(\0132\013." +
-      "AvatarInfo\022\r\n\005index\030\007 \001(\r\022)\n\024_preview_av" +
-      "atar_info\030\014 \001(\0132\013.AvatarInfoB\033\n\031emu.gras" +
+      "\017\n\007retcode\030\001 \001(\005\022 \n\013avatar_info\030\002 \001(\0132\013." +
+      "AvatarInfo\022\r\n\005index\030\006 \001(\r\022)\n\024_preview_av" +
+      "atar_info\030\013 \001(\0132\013.AvatarInfoB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

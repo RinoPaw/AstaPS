@@ -31,10 +31,10 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>float cur_hp_percentage = 3;</code>
-     * @return The curHpPercentage.
+     * <code>uint32 fungus_id = 1;</code>
+     * @return The fungusId.
      */
-    float getCurHpPercentage();
+    int getFungusId();
 
     /**
      * <code>bool is_alive = 2;</code>
@@ -43,10 +43,10 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
     boolean getIsAlive();
 
     /**
-     * <code>uint32 fungus_id = 1;</code>
-     * @return The fungusId.
+     * <code>float cur_hp_percentage = 3;</code>
+     * @return The curHpPercentage.
      */
-    int getFungusId();
+    float getCurHpPercentage();
   }
   /**
    * Protobuf type {@code FungusFighterMonsterDetail}
@@ -90,15 +90,15 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
               emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.class, emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.Builder.class);
     }
 
-    public static final int CUR_HP_PERCENTAGE_FIELD_NUMBER = 3;
-    private float curHpPercentage_ = 0F;
+    public static final int FUNGUS_ID_FIELD_NUMBER = 1;
+    private int fungusId_ = 0;
     /**
-     * <code>float cur_hp_percentage = 3;</code>
-     * @return The curHpPercentage.
+     * <code>uint32 fungus_id = 1;</code>
+     * @return The fungusId.
      */
     @java.lang.Override
-    public float getCurHpPercentage() {
-      return curHpPercentage_;
+    public int getFungusId() {
+      return fungusId_;
     }
 
     public static final int IS_ALIVE_FIELD_NUMBER = 2;
@@ -112,15 +112,15 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
       return isAlive_;
     }
 
-    public static final int FUNGUS_ID_FIELD_NUMBER = 1;
-    private int fungusId_ = 0;
+    public static final int CUR_HP_PERCENTAGE_FIELD_NUMBER = 3;
+    private float curHpPercentage_ = 0F;
     /**
-     * <code>uint32 fungus_id = 1;</code>
-     * @return The fungusId.
+     * <code>float cur_hp_percentage = 3;</code>
+     * @return The curHpPercentage.
      */
     @java.lang.Override
-    public int getFungusId() {
-      return fungusId_;
+    public float getCurHpPercentage() {
+      return curHpPercentage_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,13 +186,13 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail other = (emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail) obj;
 
+      if (getFungusId()
+          != other.getFungusId()) return false;
+      if (getIsAlive()
+          != other.getIsAlive()) return false;
       if (java.lang.Float.floatToIntBits(getCurHpPercentage())
           != java.lang.Float.floatToIntBits(
               other.getCurHpPercentage())) return false;
-      if (getIsAlive()
-          != other.getIsAlive()) return false;
-      if (getFungusId()
-          != other.getFungusId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -204,14 +204,14 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CUR_HP_PERCENTAGE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getCurHpPercentage());
+      hash = (37 * hash) + FUNGUS_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getFungusId();
       hash = (37 * hash) + IS_ALIVE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsAlive());
-      hash = (37 * hash) + FUNGUS_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getFungusId();
+      hash = (37 * hash) + CUR_HP_PERCENTAGE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getCurHpPercentage());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -343,9 +343,9 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        curHpPercentage_ = 0F;
-        isAlive_ = false;
         fungusId_ = 0;
+        isAlive_ = false;
+        curHpPercentage_ = 0F;
         return this;
       }
 
@@ -380,13 +380,13 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.curHpPercentage_ = curHpPercentage_;
+          result.fungusId_ = fungusId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isAlive_ = isAlive_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.fungusId_ = fungusId_;
+          result.curHpPercentage_ = curHpPercentage_;
         }
       }
 
@@ -402,14 +402,14 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail other) {
         if (other == emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.getDefaultInstance()) return this;
-        if (java.lang.Float.floatToRawIntBits(other.getCurHpPercentage()) != 0) {
-          setCurHpPercentage(other.getCurHpPercentage());
+        if (other.getFungusId() != 0) {
+          setFungusId(other.getFungusId());
         }
         if (other.getIsAlive() != false) {
           setIsAlive(other.getIsAlive());
         }
-        if (other.getFungusId() != 0) {
-          setFungusId(other.getFungusId());
+        if (java.lang.Float.floatToRawIntBits(other.getCurHpPercentage()) != 0) {
+          setCurHpPercentage(other.getCurHpPercentage());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -437,7 +437,7 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
                 break;
               case 8: {
                 fungusId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -447,7 +447,7 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
               } // case 16
               case 29: {
                 curHpPercentage_ = input.readFloat();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 29
               default: {
@@ -467,34 +467,34 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private float curHpPercentage_ ;
+      private int fungusId_ ;
       /**
-       * <code>float cur_hp_percentage = 3;</code>
-       * @return The curHpPercentage.
+       * <code>uint32 fungus_id = 1;</code>
+       * @return The fungusId.
        */
       @java.lang.Override
-      public float getCurHpPercentage() {
-        return curHpPercentage_;
+      public int getFungusId() {
+        return fungusId_;
       }
       /**
-       * <code>float cur_hp_percentage = 3;</code>
-       * @param value The curHpPercentage to set.
+       * <code>uint32 fungus_id = 1;</code>
+       * @param value The fungusId to set.
        * @return This builder for chaining.
        */
-      public Builder setCurHpPercentage(float value) {
+      public Builder setFungusId(int value) {
 
-        curHpPercentage_ = value;
+        fungusId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>float cur_hp_percentage = 3;</code>
+       * <code>uint32 fungus_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurHpPercentage() {
+      public Builder clearFungusId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        curHpPercentage_ = 0F;
+        fungusId_ = 0;
         onChanged();
         return this;
       }
@@ -531,34 +531,34 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
         return this;
       }
 
-      private int fungusId_ ;
+      private float curHpPercentage_ ;
       /**
-       * <code>uint32 fungus_id = 1;</code>
-       * @return The fungusId.
+       * <code>float cur_hp_percentage = 3;</code>
+       * @return The curHpPercentage.
        */
       @java.lang.Override
-      public int getFungusId() {
-        return fungusId_;
+      public float getCurHpPercentage() {
+        return curHpPercentage_;
       }
       /**
-       * <code>uint32 fungus_id = 1;</code>
-       * @param value The fungusId to set.
+       * <code>float cur_hp_percentage = 3;</code>
+       * @param value The curHpPercentage to set.
        * @return This builder for chaining.
        */
-      public Builder setFungusId(int value) {
+      public Builder setCurHpPercentage(float value) {
 
-        fungusId_ = value;
+        curHpPercentage_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 fungus_id = 1;</code>
+       * <code>float cur_hp_percentage = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFungusId() {
+      public Builder clearCurHpPercentage() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        fungusId_ = 0;
+        curHpPercentage_ = 0F;
         onChanged();
         return this;
       }
@@ -629,9 +629,9 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n FungusFighterMonsterDetail.proto\"\\\n\032Fu" +
-      "ngusFighterMonsterDetail\022\031\n\021cur_hp_perce" +
-      "ntage\030\003 \001(\002\022\020\n\010is_alive\030\002 \001(\010\022\021\n\tfungus_" +
-      "id\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "ngusFighterMonsterDetail\022\021\n\tfungus_id\030\001 " +
+      "\001(\r\022\020\n\010is_alive\030\002 \001(\010\022\031\n\021cur_hp_percenta" +
+      "ge\030\003 \001(\002B\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -643,7 +643,7 @@ public final class FungusFighterMonsterDetailOuterClass extends com.google.proto
     internal_static_FungusFighterMonsterDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FungusFighterMonsterDetail_descriptor,
-        new java.lang.String[] { "CurHpPercentage", "IsAlive", "FungusId", });
+        new java.lang.String[] { "FungusId", "IsAlive", "CurHpPercentage", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

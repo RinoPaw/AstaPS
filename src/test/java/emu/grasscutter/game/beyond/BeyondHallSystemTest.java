@@ -21,10 +21,9 @@ import emu.grasscutter.net.packet.Opcodes;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.BeyondEnterDefaultHallReqOuterClass.BeyondEnterDefaultHallReq;
 import emu.grasscutter.net.proto.BeyondEnterRandomPublicHallRspOuterClass.BeyondEnterRandomPublicHallRsp;
-import emu.grasscutter.net.proto.BeyondLeaveHallRspOuterClass.BeyondLeaveHallRsp;
 import emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType;
-import emu.grasscutter.net.proto.GJKNOMIPCDNOuterClass.GJKNOMIPCDN;
-import emu.grasscutter.net.proto.KMJMKPNLACPOuterClass.KMJMKPNLACP;
+import emu.grasscutter.net.proto.BeyondPrivateHallBriefUpdateNotifyOuterClass.BeyondPrivateHallBriefUpdateNotify;
+import emu.grasscutter.net.proto.BeyondHallSceneInfoNotifyOuterClass.BeyondHallSceneInfoNotify;
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.server.game.GameSession;
@@ -89,10 +88,10 @@ final class BeyondHallSystemTest {
     @Test
     void capturedEmptyRequestTransfersToPublicSpawnAndAcknowledgesItsSequence() throws Exception {
         assertEquals(
-                4639, HandlerBeyondEnterDefaultHallReq.class.getAnnotation(Opcodes.class).value());
+                21802, HandlerBeyondEnterDefaultHallReq.class.getAnnotation(Opcodes.class).value());
         assertEquals(0, BeyondEnterDefaultHallReq.getDescriptor().getFields().size());
-        assertEquals(20436, PacketOpcodes.BeyondEnterRandomPublicHallRsp);
-        assertEquals(2, BeyondEnterRandomPublicHallRsp.RETCODE_FIELD_NUMBER);
+        assertEquals(365, PacketOpcodes.BeyondEnterRandomPublicHallRsp);
+        assertEquals(5, BeyondEnterRandomPublicHallRsp.RETCODE_FIELD_NUMBER);
         assertEquals(0, handleClick());
         var transfer = world.transfers.getFirst();
         assertEquals(2811, transfer.getSceneId());
@@ -134,32 +133,22 @@ final class BeyondHallSystemTest {
     }
 
     @Test
-    void returningToTeyvatUsesACopyOfTheSavedEntryPointAndAcknowledgesTheCapturedRequest()
-            throws Exception {
+    void noLiveReturnRouteUntilTheResponseIsBound() {
+        var route = HandlerBeyondLeaveHallReq.class.getAnnotation(Opcodes.class);
+        assertEquals(6896, route.value());
+        assertTrue(route.disabled());
+        assertEquals(0, PacketOpcodes.BeyondLeaveHallRsp);
+    }
+
+    @Test
+    void returningToTeyvatUsesACopyOfTheSavedEntryPoint() {
         GameData.getSceneDataMap().put(3, TestWorld.sceneData(3, SceneType.SCENE_WORLD));
         player.getPosition().set(new emu.grasscutter.game.world.Position(10, 200, -30));
         player.getRotation().setY(23);
         assertEquals(Retcode.RET_SUCC, BeyondHallSystem.enterPublicHall(player));
         player.setSceneId(2811);
         player.getPosition().set(new emu.grasscutter.game.world.Position(456, 537, 652));
-        var packets = new ArrayList<BasePacket>();
-        var session =
-                new GameSession(null) {
-                    @Override
-                    public void send(BasePacket packet) {
-                        packets.add(packet);
-                    }
-                };
-        session.setPlayer(player);
-        new HandlerBeyondLeaveHallReq()
-                .handle(
-                        session,
-                        PacketHead.newBuilder().setClientSequenceId(26403).build().toByteArray(),
-                        new byte[0]);
-        assertEquals(26408, packets.getFirst().getOpcode());
-        assertEquals(
-                26403, PacketHead.parseFrom(packets.getFirst().getHeader()).getClientSequenceId());
-        assertEquals(0, BeyondLeaveHallRsp.parseFrom(packets.getFirst().getData()).getRetcode());
+        assertEquals(Retcode.RET_SUCC, BeyondHallSystem.leaveHall(player));
         var destination = world.transfers.getLast();
         assertEquals(3, destination.getSceneId());
         assertEquals(10, destination.getTeleportTo().getX());
@@ -186,17 +175,17 @@ final class BeyondHallSystemTest {
     void templateAndCurrentHallMessagesUseActualResourceIdsWithoutCreatingAPersonalArchive()
             throws Exception {
         var packet = new PacketBeyondHallTemplatesNotify();
-        assertEquals(23964, packet.getOpcode());
-        var templates = GJKNOMIPCDN.parseFrom(packet.getData());
-        assertEquals(1, templates.getPICPMGKEJDCCount());
-        assertEquals(1, templates.getPICPMGKEJDC(0).getCKOMAKMKPCH());
-        assertEquals(0, templates.getBHDHMMDGPDKCount());
+        assertEquals(28334, packet.getOpcode());
+        var templates = BeyondPrivateHallBriefUpdateNotify.parseFrom(packet.getData());
+        assertEquals(1, templates.getSlotListCount());
+        assertEquals(1, templates.getSlotList(0).getSlotId());
+        assertEquals(0, templates.getCAOLGOCFLPECount());
         var hallPacket =
                 new PacketBeyondHallSceneInfoNotify(GameData.getBeyondHallDataMap().get(1011));
-        assertEquals(28329, hallPacket.getOpcode());
-        var hall = KMJMKPNLACP.parseFrom(hallPacket.getData());
+        assertEquals(979, hallPacket.getOpcode());
+        var hall = BeyondHallSceneInfoNotify.parseFrom(hallPacket.getData());
         assertEquals(2811, hall.getSceneId());
-        assertEquals(1011, hall.getHDKPAGFBNGK().getBasicInfo().getCKOMAKMKPCH());
+        assertEquals(1011, hall.getSlot().getBasicInfo().getSlotId());
     }
 
     @Test
@@ -253,7 +242,7 @@ final class BeyondHallSystemTest {
                         new byte[0]);
         assertEquals(1, packets.size());
         var reply = packets.getFirst();
-        assertEquals(20436, reply.getOpcode());
+        assertEquals(365, reply.getOpcode());
         assertEquals(4639, PacketHead.parseFrom(reply.getHeader()).getClientSequenceId());
         return BeyondEnterRandomPublicHallRsp.parseFrom(reply.getData()).getRetcode();
     }

@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CustomSkillAnimatorSyncType.proto";
+import "_MultiSyncInfo.proto";
+import "_NormalSyncInfo.proto";
+
+message AbilityMixinCustomSkillAnimatorManager {
+  CustomSkillAnimatorSyncType sync_type = 6;
+  oneof detail {
+    _NormalSyncInfo normal_sync_info = 8;
+    _MultiSyncInfo multi_sync_info = 12;
+  }
+}

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "Tilemap3DOuterClass";
+
+import "BeyondVector3Config.proto";
+import "MNKPELOIGLI.proto";
+import "OAKHPGNPHON.proto";
+
+message Tilemap3D {
+  uint32 guid = 1;
+  BeyondVector3Config position = 2;
+  BeyondVector3Config rotation = 3;
+  uint32 HKJJCGNLMOP = 4;
+  uint32 NGNFALKIBNO = 5;
+  repeated MNKPELOIGLI ACFDEBGJMJC = 6;
+  repeated OAKHPGNPHON NPFAFCEOHJJ = 7;
+}

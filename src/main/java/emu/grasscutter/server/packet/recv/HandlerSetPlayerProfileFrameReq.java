@@ -6,7 +6,7 @@ import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.SetPlayerProfileFrameReqOuterClass.SetPlayerProfileFrameReq;
 import emu.grasscutter.server.game.GameSession;
-import emu.grasscutter.server.packet.send.PacketSetPlayerHeadImageRsp;
+import emu.grasscutter.server.packet.send.PacketSetPlayerProfileFrameRsp;
 
 @Opcodes(PacketOpcodes.SetPlayerProfileFrameReq)
 public final class HandlerSetPlayerProfileFrameReq extends PacketHandler {
@@ -20,7 +20,7 @@ public final class HandlerSetPlayerProfileFrameReq extends PacketHandler {
         boolean valid = BeyondProfilePictureTable.allFrameIds().contains(id);
         if (valid) session.getPlayer().setProfileFrameId(id);
         session.send(
-                new PacketSetPlayerHeadImageRsp(
+                new PacketSetPlayerProfileFrameRsp(
                         session.getPlayer(), valid ? 0 : Retcode.RET_FAIL_VALUE, sequence));
     }
 }

@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message QuestGlobalVar {
-  uint32 key = 13;
-  int32 value = 12;
+  uint32 key = 5;
+  int32 value = 10;
 }

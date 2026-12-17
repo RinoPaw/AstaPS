@@ -31,12 +31,16 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level = 9;</code>
+     * <code>uint32 level = 1;</code>
      * @return The level.
      */
     int getLevel();
   }
   /**
+   * <pre>
+   * CmdId: 1739
+   * </pre>
+   *
    * Protobuf type {@code TakePlayerLevelRewardReq}
    */
   public static final class TakePlayerLevelRewardReq extends
@@ -78,10 +82,10 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.TakePlayerLevelRewardReqOuterClass.TakePlayerLevelRewardReq.class, emu.grasscutter.net.proto.TakePlayerLevelRewardReqOuterClass.TakePlayerLevelRewardReq.Builder.class);
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 9;
+    public static final int LEVEL_FIELD_NUMBER = 1;
     private int level_ = 0;
     /**
-     * <code>uint32 level = 9;</code>
+     * <code>uint32 level = 1;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (level_ != 0) {
-        output.writeUInt32(9, level_);
+        output.writeUInt32(1, level_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
       int size = 0;
       if (level_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, level_);
+          .computeUInt32Size(1, level_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1739
+     * </pre>
+     *
      * Protobuf type {@code TakePlayerLevelRewardReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 8: {
                 level_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
 
       private int level_ ;
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 1;</code>
        * @return The level.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
         return level_;
       }
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 1;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 level = 9;</code>
+       * <code>uint32 level = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -482,7 +490,7 @@ public final class TakePlayerLevelRewardReqOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036TakePlayerLevelRewardReq.proto\")\n\030Take" +
-      "PlayerLevelRewardReq\022\r\n\005level\030\t \001(\rB\033\n\031e" +
+      "PlayerLevelRewardReq\022\r\n\005level\030\001 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

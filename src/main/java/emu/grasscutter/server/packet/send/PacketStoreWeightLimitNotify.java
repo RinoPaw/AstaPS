@@ -6,7 +6,6 @@ import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType;
 import emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify;
 
-/** Sends all six 7.2 category limits instead of obsolete fields parked above 20000. */
 public class PacketStoreWeightLimitNotify extends BasePacket {
 
     public PacketStoreWeightLimitNotify() {
@@ -18,16 +17,18 @@ public class PacketStoreWeightLimitNotify extends BasePacket {
                 StoreWeightLimitNotify.newBuilder()
                         .setStoreType(StoreType.StoreType_STORE_PACK)
                         .setWeightLimit(all)
-                        // Until the per-category native names are resolved, advertise the shared
-                        // overall cap; individual server tabs still enforce their configured caps.
-                        .setPHDOBIIMHLB(all)
-                        .setADCHFHMCOJG(all)
-                        .setNAEDDJBKCFC(all)
-                        .setDECHDEGPBOE(all)
-                        .setCKHIAGMBNCC(all)
-                        .setGGGJAGOKMCI(all)
+                        .setWeaponCountLimit(limit(INVENTORY_LIMITS.weapons, all))
+                        .setMaterialCountLimit(limit(INVENTORY_LIMITS.materials, all))
+                        .setFurnitureCountLimit(limit(INVENTORY_LIMITS.furniture, all))
+                        .setItemCountLimit(all)
+                        .setReliquaryCountLimit(limit(INVENTORY_LIMITS.relics, all))
+                        .setBeyondHallFacilityCountLimit(all)
                         .build();
 
         this.setData(p);
+    }
+
+    private static int limit(int tab, int total) {
+        return tab > 0 ? Math.min(tab, total) : total;
     }
 }

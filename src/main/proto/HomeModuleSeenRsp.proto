@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 9874
 message HomeModuleSeenRsp {
-  repeated uint32 seen_module_id_list = 10;
-  int32 retcode = 11;
+  int32 retcode = 6;
+  repeated uint32 seen_module_id_list = 8;
 }

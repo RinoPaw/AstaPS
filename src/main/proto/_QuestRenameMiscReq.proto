@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_MiscRenameInfo.proto";
+
+// CmdId: 1796
+message _QuestRenameMiscReq {
+  _MiscRenameInfo _misc_rename_info = 7;
+  bool CIJMBJBJAPO = 9;
+}

@@ -31,38 +31,38 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
-     * @return A list containing the lFGENDKAIFE.
+     * <code>repeated uint32 DENMHFCLECD = 1;</code>
+     * @return A list containing the dENMHFCLECD.
      */
-    java.util.List<java.lang.Integer> getLFGENDKAIFEList();
+    java.util.List<java.lang.Integer> getDENMHFCLECDList();
     /**
-     * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
-     * @return The count of lFGENDKAIFE.
+     * <code>repeated uint32 DENMHFCLECD = 1;</code>
+     * @return The count of dENMHFCLECD.
      */
-    int getLFGENDKAIFECount();
+    int getDENMHFCLECDCount();
     /**
-     * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
+     * <code>repeated uint32 DENMHFCLECD = 1;</code>
      * @param index The index of the element to return.
-     * @return The lFGENDKAIFE at the given index.
+     * @return The dENMHFCLECD at the given index.
      */
-    int getLFGENDKAIFE(int index);
+    int getDENMHFCLECD(int index);
 
     /**
-     * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
-     * @return A list containing the nBCOMIAPKMP.
+     * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
+     * @return A list containing the cJOCJGNEKGN.
      */
-    java.util.List<java.lang.Integer> getNBCOMIAPKMPList();
+    java.util.List<java.lang.Integer> getCJOCJGNEKGNList();
     /**
-     * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
-     * @return The count of nBCOMIAPKMP.
+     * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
+     * @return The count of cJOCJGNEKGN.
      */
-    int getNBCOMIAPKMPCount();
+    int getCJOCJGNEKGNCount();
     /**
-     * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
+     * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
      * @param index The index of the element to return.
-     * @return The nBCOMIAPKMP at the given index.
+     * @return The cJOCJGNEKGN at the given index.
      */
-    int getNBCOMIAPKMP(int index);
+    int getCJOCJGNEKGN(int index);
 
     /**
      * <code>.WindFieldDungeonFailReason fail_reason = 3;</code>
@@ -97,8 +97,8 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
       super(builder);
     }
     private WindFieldDungeonSettleInfo() {
-      lFGENDKAIFE_ = emptyIntList();
-      nBCOMIAPKMP_ = emptyIntList();
+      dENMHFCLECD_ = emptyIntList();
+      cJOCJGNEKGN_ = emptyIntList();
       failReason_ = 0;
     }
 
@@ -120,65 +120,65 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
               emu.grasscutter.net.proto.WindFieldDungeonSettleInfoOuterClass.WindFieldDungeonSettleInfo.class, emu.grasscutter.net.proto.WindFieldDungeonSettleInfoOuterClass.WindFieldDungeonSettleInfo.Builder.class);
     }
 
-    public static final int LFGENDKAIFE_FIELD_NUMBER = 20000;
+    public static final int DENMHFCLECD_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lFGENDKAIFE_ =
+    private com.google.protobuf.Internal.IntList dENMHFCLECD_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
-     * @return A list containing the lFGENDKAIFE.
+     * <code>repeated uint32 DENMHFCLECD = 1;</code>
+     * @return A list containing the dENMHFCLECD.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getLFGENDKAIFEList() {
-      return lFGENDKAIFE_;
+        getDENMHFCLECDList() {
+      return dENMHFCLECD_;
     }
     /**
-     * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
-     * @return The count of lFGENDKAIFE.
+     * <code>repeated uint32 DENMHFCLECD = 1;</code>
+     * @return The count of dENMHFCLECD.
      */
-    public int getLFGENDKAIFECount() {
-      return lFGENDKAIFE_.size();
+    public int getDENMHFCLECDCount() {
+      return dENMHFCLECD_.size();
     }
     /**
-     * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
+     * <code>repeated uint32 DENMHFCLECD = 1;</code>
      * @param index The index of the element to return.
-     * @return The lFGENDKAIFE at the given index.
+     * @return The dENMHFCLECD at the given index.
      */
-    public int getLFGENDKAIFE(int index) {
-      return lFGENDKAIFE_.getInt(index);
+    public int getDENMHFCLECD(int index) {
+      return dENMHFCLECD_.getInt(index);
     }
-    private int lFGENDKAIFEMemoizedSerializedSize = -1;
+    private int dENMHFCLECDMemoizedSerializedSize = -1;
 
-    public static final int NBCOMIAPKMP_FIELD_NUMBER = 20001;
+    public static final int CJOCJGNEKGN_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList nBCOMIAPKMP_ =
+    private com.google.protobuf.Internal.IntList cJOCJGNEKGN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
-     * @return A list containing the nBCOMIAPKMP.
+     * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
+     * @return A list containing the cJOCJGNEKGN.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getNBCOMIAPKMPList() {
-      return nBCOMIAPKMP_;
+        getCJOCJGNEKGNList() {
+      return cJOCJGNEKGN_;
     }
     /**
-     * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
-     * @return The count of nBCOMIAPKMP.
+     * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
+     * @return The count of cJOCJGNEKGN.
      */
-    public int getNBCOMIAPKMPCount() {
-      return nBCOMIAPKMP_.size();
+    public int getCJOCJGNEKGNCount() {
+      return cJOCJGNEKGN_.size();
     }
     /**
-     * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
+     * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
      * @param index The index of the element to return.
-     * @return The nBCOMIAPKMP at the given index.
+     * @return The cJOCJGNEKGN at the given index.
      */
-    public int getNBCOMIAPKMP(int index) {
-      return nBCOMIAPKMP_.getInt(index);
+    public int getCJOCJGNEKGN(int index) {
+      return cJOCJGNEKGN_.getInt(index);
     }
-    private int nBCOMIAPKMPMemoizedSerializedSize = -1;
+    private int cJOCJGNEKGNMemoizedSerializedSize = -1;
 
     public static final int FAIL_REASON_FIELD_NUMBER = 3;
     private int failReason_ = 0;
@@ -213,58 +213,58 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getDENMHFCLECDList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(dENMHFCLECDMemoizedSerializedSize);
+      }
+      for (int i = 0; i < dENMHFCLECD_.size(); i++) {
+        output.writeUInt32NoTag(dENMHFCLECD_.getInt(i));
+      }
+      if (getCJOCJGNEKGNList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(cJOCJGNEKGNMemoizedSerializedSize);
+      }
+      for (int i = 0; i < cJOCJGNEKGN_.size(); i++) {
+        output.writeUInt32NoTag(cJOCJGNEKGN_.getInt(i));
+      }
       if (failReason_ != emu.grasscutter.net.proto.WindFieldDungeonFailReasonOuterClass.WindFieldDungeonFailReason.WindFieldDungeonFailReason_WIND_FIELD_DUNGEON_FAIL_NONE.getNumber()) {
         output.writeEnum(3, failReason_);
-      }
-      if (getLFGENDKAIFEList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(lFGENDKAIFEMemoizedSerializedSize);
-      }
-      for (int i = 0; i < lFGENDKAIFE_.size(); i++) {
-        output.writeUInt32NoTag(lFGENDKAIFE_.getInt(i));
-      }
-      if (getNBCOMIAPKMPList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(nBCOMIAPKMPMemoizedSerializedSize);
-      }
-      for (int i = 0; i < nBCOMIAPKMP_.size(); i++) {
-        output.writeUInt32NoTag(nBCOMIAPKMP_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < dENMHFCLECD_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(dENMHFCLECD_.getInt(i));
+        }
+        size += dataSize;
+        if (!getDENMHFCLECDList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        dENMHFCLECDMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < cJOCJGNEKGN_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(cJOCJGNEKGN_.getInt(i));
+        }
+        size += dataSize;
+        if (!getCJOCJGNEKGNList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        cJOCJGNEKGNMemoizedSerializedSize = dataSize;
+      }
       if (failReason_ != emu.grasscutter.net.proto.WindFieldDungeonFailReasonOuterClass.WindFieldDungeonFailReason.WindFieldDungeonFailReason_WIND_FIELD_DUNGEON_FAIL_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(3, failReason_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < lFGENDKAIFE_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lFGENDKAIFE_.getInt(i));
-        }
-        size += dataSize;
-        if (!getLFGENDKAIFEList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        lFGENDKAIFEMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < nBCOMIAPKMP_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(nBCOMIAPKMP_.getInt(i));
-        }
-        size += dataSize;
-        if (!getNBCOMIAPKMPList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        nBCOMIAPKMPMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -290,10 +290,10 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.WindFieldDungeonSettleInfoOuterClass.WindFieldDungeonSettleInfo other = (emu.grasscutter.net.proto.WindFieldDungeonSettleInfoOuterClass.WindFieldDungeonSettleInfo) obj;
 
-      if (!getLFGENDKAIFEList()
-          .equals(other.getLFGENDKAIFEList())) return false;
-      if (!getNBCOMIAPKMPList()
-          .equals(other.getNBCOMIAPKMPList())) return false;
+      if (!getDENMHFCLECDList()
+          .equals(other.getDENMHFCLECDList())) return false;
+      if (!getCJOCJGNEKGNList()
+          .equals(other.getCJOCJGNEKGNList())) return false;
       if (failReason_ != other.failReason_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -306,13 +306,13 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getLFGENDKAIFECount() > 0) {
-        hash = (37 * hash) + LFGENDKAIFE_FIELD_NUMBER;
-        hash = (53 * hash) + getLFGENDKAIFEList().hashCode();
+      if (getDENMHFCLECDCount() > 0) {
+        hash = (37 * hash) + DENMHFCLECD_FIELD_NUMBER;
+        hash = (53 * hash) + getDENMHFCLECDList().hashCode();
       }
-      if (getNBCOMIAPKMPCount() > 0) {
-        hash = (37 * hash) + NBCOMIAPKMP_FIELD_NUMBER;
-        hash = (53 * hash) + getNBCOMIAPKMPList().hashCode();
+      if (getCJOCJGNEKGNCount() > 0) {
+        hash = (37 * hash) + CJOCJGNEKGN_FIELD_NUMBER;
+        hash = (53 * hash) + getCJOCJGNEKGNList().hashCode();
       }
       hash = (37 * hash) + FAIL_REASON_FIELD_NUMBER;
       hash = (53 * hash) + failReason_;
@@ -447,8 +447,8 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        lFGENDKAIFE_ = emptyIntList();
-        nBCOMIAPKMP_ = emptyIntList();
+        dENMHFCLECD_ = emptyIntList();
+        cJOCJGNEKGN_ = emptyIntList();
         failReason_ = 0;
         return this;
       }
@@ -484,12 +484,12 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.WindFieldDungeonSettleInfoOuterClass.WindFieldDungeonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          lFGENDKAIFE_.makeImmutable();
-          result.lFGENDKAIFE_ = lFGENDKAIFE_;
+          dENMHFCLECD_.makeImmutable();
+          result.dENMHFCLECD_ = dENMHFCLECD_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          nBCOMIAPKMP_.makeImmutable();
-          result.nBCOMIAPKMP_ = nBCOMIAPKMP_;
+          cJOCJGNEKGN_.makeImmutable();
+          result.cJOCJGNEKGN_ = cJOCJGNEKGN_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.failReason_ = failReason_;
@@ -508,25 +508,25 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WindFieldDungeonSettleInfoOuterClass.WindFieldDungeonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.WindFieldDungeonSettleInfoOuterClass.WindFieldDungeonSettleInfo.getDefaultInstance()) return this;
-        if (!other.lFGENDKAIFE_.isEmpty()) {
-          if (lFGENDKAIFE_.isEmpty()) {
-            lFGENDKAIFE_ = other.lFGENDKAIFE_;
-            lFGENDKAIFE_.makeImmutable();
+        if (!other.dENMHFCLECD_.isEmpty()) {
+          if (dENMHFCLECD_.isEmpty()) {
+            dENMHFCLECD_ = other.dENMHFCLECD_;
+            dENMHFCLECD_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureLFGENDKAIFEIsMutable();
-            lFGENDKAIFE_.addAll(other.lFGENDKAIFE_);
+            ensureDENMHFCLECDIsMutable();
+            dENMHFCLECD_.addAll(other.dENMHFCLECD_);
           }
           onChanged();
         }
-        if (!other.nBCOMIAPKMP_.isEmpty()) {
-          if (nBCOMIAPKMP_.isEmpty()) {
-            nBCOMIAPKMP_ = other.nBCOMIAPKMP_;
-            nBCOMIAPKMP_.makeImmutable();
+        if (!other.cJOCJGNEKGN_.isEmpty()) {
+          if (cJOCJGNEKGN_.isEmpty()) {
+            cJOCJGNEKGN_ = other.cJOCJGNEKGN_;
+            cJOCJGNEKGN_.makeImmutable();
             bitField0_ |= 0x00000002;
           } else {
-            ensureNBCOMIAPKMPIsMutable();
-            nBCOMIAPKMP_.addAll(other.nBCOMIAPKMP_);
+            ensureCJOCJGNEKGNIsMutable();
+            cJOCJGNEKGN_.addAll(other.cJOCJGNEKGN_);
           }
           onChanged();
         }
@@ -557,43 +557,43 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
+              case 8: {
+                int v = input.readUInt32();
+                ensureDENMHFCLECDIsMutable();
+                dENMHFCLECD_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureDENMHFCLECDIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  dENMHFCLECD_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              case 16: {
+                int v = input.readUInt32();
+                ensureCJOCJGNEKGNIsMutable();
+                cJOCJGNEKGN_.addInt(v);
+                break;
+              } // case 16
+              case 18: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureCJOCJGNEKGNIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  cJOCJGNEKGN_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 18
               case 24: {
                 failReason_ = input.readEnum();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
-              case 160000: {
-                int v = input.readUInt32();
-                ensureLFGENDKAIFEIsMutable();
-                lFGENDKAIFE_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureLFGENDKAIFEIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  lFGENDKAIFE_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureNBCOMIAPKMPIsMutable();
-                nBCOMIAPKMP_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureNBCOMIAPKMPIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  nBCOMIAPKMP_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -611,169 +611,169 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList lFGENDKAIFE_ = emptyIntList();
-      private void ensureLFGENDKAIFEIsMutable() {
-        if (!lFGENDKAIFE_.isModifiable()) {
-          lFGENDKAIFE_ = makeMutableCopy(lFGENDKAIFE_);
+      private com.google.protobuf.Internal.IntList dENMHFCLECD_ = emptyIntList();
+      private void ensureDENMHFCLECDIsMutable() {
+        if (!dENMHFCLECD_.isModifiable()) {
+          dENMHFCLECD_ = makeMutableCopy(dENMHFCLECD_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
-       * @return A list containing the lFGENDKAIFE.
+       * <code>repeated uint32 DENMHFCLECD = 1;</code>
+       * @return A list containing the dENMHFCLECD.
        */
       public java.util.List<java.lang.Integer>
-          getLFGENDKAIFEList() {
-        lFGENDKAIFE_.makeImmutable();
-        return lFGENDKAIFE_;
+          getDENMHFCLECDList() {
+        dENMHFCLECD_.makeImmutable();
+        return dENMHFCLECD_;
       }
       /**
-       * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
-       * @return The count of lFGENDKAIFE.
+       * <code>repeated uint32 DENMHFCLECD = 1;</code>
+       * @return The count of dENMHFCLECD.
        */
-      public int getLFGENDKAIFECount() {
-        return lFGENDKAIFE_.size();
+      public int getDENMHFCLECDCount() {
+        return dENMHFCLECD_.size();
       }
       /**
-       * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
+       * <code>repeated uint32 DENMHFCLECD = 1;</code>
        * @param index The index of the element to return.
-       * @return The lFGENDKAIFE at the given index.
+       * @return The dENMHFCLECD at the given index.
        */
-      public int getLFGENDKAIFE(int index) {
-        return lFGENDKAIFE_.getInt(index);
+      public int getDENMHFCLECD(int index) {
+        return dENMHFCLECD_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
+       * <code>repeated uint32 DENMHFCLECD = 1;</code>
        * @param index The index to set the value at.
-       * @param value The lFGENDKAIFE to set.
+       * @param value The dENMHFCLECD to set.
        * @return This builder for chaining.
        */
-      public Builder setLFGENDKAIFE(
+      public Builder setDENMHFCLECD(
           int index, int value) {
 
-        ensureLFGENDKAIFEIsMutable();
-        lFGENDKAIFE_.setInt(index, value);
+        ensureDENMHFCLECDIsMutable();
+        dENMHFCLECD_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
-       * @param value The lFGENDKAIFE to add.
+       * <code>repeated uint32 DENMHFCLECD = 1;</code>
+       * @param value The dENMHFCLECD to add.
        * @return This builder for chaining.
        */
-      public Builder addLFGENDKAIFE(int value) {
+      public Builder addDENMHFCLECD(int value) {
 
-        ensureLFGENDKAIFEIsMutable();
-        lFGENDKAIFE_.addInt(value);
+        ensureDENMHFCLECDIsMutable();
+        dENMHFCLECD_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
-       * @param values The lFGENDKAIFE to add.
+       * <code>repeated uint32 DENMHFCLECD = 1;</code>
+       * @param values The dENMHFCLECD to add.
        * @return This builder for chaining.
        */
-      public Builder addAllLFGENDKAIFE(
+      public Builder addAllDENMHFCLECD(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureLFGENDKAIFEIsMutable();
+        ensureDENMHFCLECDIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, lFGENDKAIFE_);
+            values, dENMHFCLECD_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 LFGENDKAIFE = 20000;</code>
+       * <code>repeated uint32 DENMHFCLECD = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLFGENDKAIFE() {
-        lFGENDKAIFE_ = emptyIntList();
+      public Builder clearDENMHFCLECD() {
+        dENMHFCLECD_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList nBCOMIAPKMP_ = emptyIntList();
-      private void ensureNBCOMIAPKMPIsMutable() {
-        if (!nBCOMIAPKMP_.isModifiable()) {
-          nBCOMIAPKMP_ = makeMutableCopy(nBCOMIAPKMP_);
+      private com.google.protobuf.Internal.IntList cJOCJGNEKGN_ = emptyIntList();
+      private void ensureCJOCJGNEKGNIsMutable() {
+        if (!cJOCJGNEKGN_.isModifiable()) {
+          cJOCJGNEKGN_ = makeMutableCopy(cJOCJGNEKGN_);
         }
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
-       * @return A list containing the nBCOMIAPKMP.
+       * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
+       * @return A list containing the cJOCJGNEKGN.
        */
       public java.util.List<java.lang.Integer>
-          getNBCOMIAPKMPList() {
-        nBCOMIAPKMP_.makeImmutable();
-        return nBCOMIAPKMP_;
+          getCJOCJGNEKGNList() {
+        cJOCJGNEKGN_.makeImmutable();
+        return cJOCJGNEKGN_;
       }
       /**
-       * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
-       * @return The count of nBCOMIAPKMP.
+       * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
+       * @return The count of cJOCJGNEKGN.
        */
-      public int getNBCOMIAPKMPCount() {
-        return nBCOMIAPKMP_.size();
+      public int getCJOCJGNEKGNCount() {
+        return cJOCJGNEKGN_.size();
       }
       /**
-       * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
+       * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
        * @param index The index of the element to return.
-       * @return The nBCOMIAPKMP at the given index.
+       * @return The cJOCJGNEKGN at the given index.
        */
-      public int getNBCOMIAPKMP(int index) {
-        return nBCOMIAPKMP_.getInt(index);
+      public int getCJOCJGNEKGN(int index) {
+        return cJOCJGNEKGN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
+       * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
        * @param index The index to set the value at.
-       * @param value The nBCOMIAPKMP to set.
+       * @param value The cJOCJGNEKGN to set.
        * @return This builder for chaining.
        */
-      public Builder setNBCOMIAPKMP(
+      public Builder setCJOCJGNEKGN(
           int index, int value) {
 
-        ensureNBCOMIAPKMPIsMutable();
-        nBCOMIAPKMP_.setInt(index, value);
+        ensureCJOCJGNEKGNIsMutable();
+        cJOCJGNEKGN_.setInt(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
-       * @param value The nBCOMIAPKMP to add.
+       * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
+       * @param value The cJOCJGNEKGN to add.
        * @return This builder for chaining.
        */
-      public Builder addNBCOMIAPKMP(int value) {
+      public Builder addCJOCJGNEKGN(int value) {
 
-        ensureNBCOMIAPKMPIsMutable();
-        nBCOMIAPKMP_.addInt(value);
+        ensureCJOCJGNEKGNIsMutable();
+        cJOCJGNEKGN_.addInt(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
-       * @param values The nBCOMIAPKMP to add.
+       * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
+       * @param values The cJOCJGNEKGN to add.
        * @return This builder for chaining.
        */
-      public Builder addAllNBCOMIAPKMP(
+      public Builder addAllCJOCJGNEKGN(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureNBCOMIAPKMPIsMutable();
+        ensureCJOCJGNEKGNIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, nBCOMIAPKMP_);
+            values, cJOCJGNEKGN_);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 NBCOMIAPKMP = 20001;</code>
+       * <code>repeated uint32 CJOCJGNEKGN = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNBCOMIAPKMP() {
-        nBCOMIAPKMP_ = emptyIntList();
+      public Builder clearCJOCJGNEKGN() {
+        cJOCJGNEKGN_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -897,11 +897,11 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n WindFieldDungeonSettleInfo.proto\032 Wind" +
-      "FieldDungeonFailReason.proto\"|\n\032WindFiel" +
-      "dDungeonSettleInfo\022\025\n\013LFGENDKAIFE\030\240\234\001 \003(" +
-      "\r\022\025\n\013NBCOMIAPKMP\030\241\234\001 \003(\r\0220\n\013fail_reason\030" +
-      "\003 \001(\0162\033.WindFieldDungeonFailReasonB\033\n\031em" +
-      "u.grasscutter.net.protob\006proto3"
+      "FieldDungeonFailReason.proto\"x\n\032WindFiel" +
+      "dDungeonSettleInfo\022\023\n\013DENMHFCLECD\030\001 \003(\r\022" +
+      "\023\n\013CJOCJGNEKGN\030\002 \003(\r\0220\n\013fail_reason\030\003 \001(" +
+      "\0162\033.WindFieldDungeonFailReasonB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -913,7 +913,7 @@ public final class WindFieldDungeonSettleInfoOuterClass extends com.google.proto
     internal_static_WindFieldDungeonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WindFieldDungeonSettleInfo_descriptor,
-        new java.lang.String[] { "LFGENDKAIFE", "NBCOMIAPKMP", "FailReason", });
+        new java.lang.String[] { "DENMHFCLECD", "CJOCJGNEKGN", "FailReason", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.WindFieldDungeonFailReasonOuterClass.getDescriptor();
   }

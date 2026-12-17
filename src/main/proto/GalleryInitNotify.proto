@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 21636
+message GalleryInitNotify {
+  uint32 gallery_id = 9;
+  uint64 gallery_transaction = 10;
+}

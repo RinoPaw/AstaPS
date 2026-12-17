@@ -31,90 +31,90 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-     * @return Whether the eHOGLGOAMGJ field is set.
+     * <code>uint32 CLEFHMLGNIM = 1;</code>
+     * @return The cLEFHMLGNIM.
      */
-    boolean hasEHOGLGOAMGJ();
-    /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-     * @return The eHOGLGOAMGJ.
-     */
-    emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO getEHOGLGOAMGJ();
-    /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-     */
-    emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder getEHOGLGOAMGJOrBuilder();
+    int getCLEFHMLGNIM();
 
     /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
-     * @return Whether the nGLCFKKJGFJ field is set.
+     * <code>.BeyondVector3Config offset_pos = 2;</code>
+     * @return Whether the offsetPos field is set.
      */
-    boolean hasNGLCFKKJGFJ();
+    boolean hasOffsetPos();
     /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
-     * @return The nGLCFKKJGFJ.
+     * <code>.BeyondVector3Config offset_pos = 2;</code>
+     * @return The offsetPos.
      */
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNGLCFKKJGFJ();
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetPos();
     /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
+     * <code>.BeyondVector3Config offset_pos = 2;</code>
      */
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNGLCFKKJGFJOrBuilder();
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetPosOrBuilder();
 
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
-     * @return Whether the nNPNDCFIAMA field is set.
+     * <code>.BeyondVector3Config offset_rot = 3;</code>
+     * @return Whether the offsetRot field is set.
      */
-    boolean hasNNPNDCFIAMA();
+    boolean hasOffsetRot();
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
-     * @return The nNPNDCFIAMA.
+     * <code>.BeyondVector3Config offset_rot = 3;</code>
+     * @return The offsetRot.
      */
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNNPNDCFIAMA();
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetRot();
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
+     * <code>.BeyondVector3Config offset_rot = 3;</code>
      */
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNNPNDCFIAMAOrBuilder();
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetRotOrBuilder();
 
     /**
-     * <code>uint32 MKFPOCEDFJH = 1;</code>
-     * @return The mKFPOCEDFJH.
+     * <code>float scale = 4;</code>
+     * @return The scale.
      */
-    int getMKFPOCEDFJH();
+    float getScale();
 
     /**
-     * <code>bool MCGOLBFHCJI = 9;</code>
-     * @return The mCGOLBFHCJI.
+     * <code>.BeyondEnumType target_type = 5;</code>
+     * @return The enum numeric value on the wire for targetType.
      */
-    boolean getMCGOLBFHCJI();
+    int getTargetTypeValue();
+    /**
+     * <code>.BeyondEnumType target_type = 5;</code>
+     * @return The targetType.
+     */
+    emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType getTargetType();
 
     /**
-     * <code>float OLIPGCONBJC = 4;</code>
-     * @return The oLIPGCONBJC.
+     * <code>float min_dist = 6;</code>
+     * @return The minDist.
      */
-    float getOLIPGCONBJC();
+    float getMinDist();
 
     /**
-     * <code>.JEOKDCIGCFP JILIGGDCLDH = 5;</code>
-     * @return The enum numeric value on the wire for jILIGGDCLDH.
+     * <code>float max_dist = 7;</code>
+     * @return The maxDist.
      */
-    int getJILIGGDCLDHValue();
-    /**
-     * <code>.JEOKDCIGCFP JILIGGDCLDH = 5;</code>
-     * @return The jILIGGDCLDH.
-     */
-    emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getJILIGGDCLDH();
+    float getMaxDist();
 
     /**
-     * <code>float FCKFDIPLOOP = 20007;</code>
-     * @return The fCKFDIPLOOP.
+     * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+     * @return Whether the effectRef field is set.
      */
-    float getFCKFDIPLOOP();
+    boolean hasEffectRef();
+    /**
+     * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+     * @return The effectRef.
+     */
+    emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData getEffectRef();
+    /**
+     * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+     */
+    emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder getEffectRefOrBuilder();
 
     /**
-     * <code>float GNIHLHPHBAI = 20008;</code>
-     * @return The gNIHLHPHBAI.
+     * <code>bool is_play_default_sound_effect = 9;</code>
+     * @return The isPlayDefaultSoundEffect.
      */
-    float getGNIHLHPHBAI();
+    boolean getIsPlayDefaultSoundEffect();
   }
   /**
    * Protobuf type {@code _AttachShootHelperBydeffect}
@@ -138,7 +138,7 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
       super(builder);
     }
     private _AttachShootHelperBydeffect() {
-      jILIGGDCLDH_ = 0;
+      targetType_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -160,155 +160,155 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int EHOGLGOAMGJ_FIELD_NUMBER = 8;
-    private emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO eHOGLGOAMGJ_;
+    public static final int CLEFHMLGNIM_FIELD_NUMBER = 1;
+    private int cLEFHMLGNIM_ = 0;
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-     * @return Whether the eHOGLGOAMGJ field is set.
+     * <code>uint32 CLEFHMLGNIM = 1;</code>
+     * @return The cLEFHMLGNIM.
      */
     @java.lang.Override
-    public boolean hasEHOGLGOAMGJ() {
+    public int getCLEFHMLGNIM() {
+      return cLEFHMLGNIM_;
+    }
+
+    public static final int OFFSET_POS_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config offsetPos_;
+    /**
+     * <code>.BeyondVector3Config offset_pos = 2;</code>
+     * @return Whether the offsetPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasOffsetPos() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-     * @return The eHOGLGOAMGJ.
+     * <code>.BeyondVector3Config offset_pos = 2;</code>
+     * @return The offsetPos.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO getEHOGLGOAMGJ() {
-      return eHOGLGOAMGJ_ == null ? emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.getDefaultInstance() : eHOGLGOAMGJ_;
+    public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetPos() {
+      return offsetPos_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetPos_;
     }
     /**
-     * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+     * <code>.BeyondVector3Config offset_pos = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder getEHOGLGOAMGJOrBuilder() {
-      return eHOGLGOAMGJ_ == null ? emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.getDefaultInstance() : eHOGLGOAMGJ_;
+    public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetPosOrBuilder() {
+      return offsetPos_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetPos_;
     }
 
-    public static final int NGLCFKKJGFJ_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM nGLCFKKJGFJ_;
+    public static final int OFFSET_ROT_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config offsetRot_;
     /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
-     * @return Whether the nGLCFKKJGFJ field is set.
+     * <code>.BeyondVector3Config offset_rot = 3;</code>
+     * @return Whether the offsetRot field is set.
      */
     @java.lang.Override
-    public boolean hasNGLCFKKJGFJ() {
+    public boolean hasOffsetRot() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
-     * @return The nGLCFKKJGFJ.
+     * <code>.BeyondVector3Config offset_rot = 3;</code>
+     * @return The offsetRot.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNGLCFKKJGFJ() {
-      return nGLCFKKJGFJ_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nGLCFKKJGFJ_;
+    public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetRot() {
+      return offsetRot_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetRot_;
     }
     /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
+     * <code>.BeyondVector3Config offset_rot = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNGLCFKKJGFJOrBuilder() {
-      return nGLCFKKJGFJ_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nGLCFKKJGFJ_;
+    public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetRotOrBuilder() {
+      return offsetRot_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetRot_;
     }
 
-    public static final int NNPNDCFIAMA_FIELD_NUMBER = 20002;
-    private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM nNPNDCFIAMA_;
+    public static final int SCALE_FIELD_NUMBER = 4;
+    private float scale_ = 0F;
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
-     * @return Whether the nNPNDCFIAMA field is set.
+     * <code>float scale = 4;</code>
+     * @return The scale.
      */
     @java.lang.Override
-    public boolean hasNNPNDCFIAMA() {
+    public float getScale() {
+      return scale_;
+    }
+
+    public static final int TARGET_TYPE_FIELD_NUMBER = 5;
+    private int targetType_ = 0;
+    /**
+     * <code>.BeyondEnumType target_type = 5;</code>
+     * @return The enum numeric value on the wire for targetType.
+     */
+    @java.lang.Override public int getTargetTypeValue() {
+      return targetType_;
+    }
+    /**
+     * <code>.BeyondEnumType target_type = 5;</code>
+     * @return The targetType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType getTargetType() {
+      emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType result = emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.forNumber(targetType_);
+      return result == null ? emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.UNRECOGNIZED : result;
+    }
+
+    public static final int MIN_DIST_FIELD_NUMBER = 6;
+    private float minDist_ = 0F;
+    /**
+     * <code>float min_dist = 6;</code>
+     * @return The minDist.
+     */
+    @java.lang.Override
+    public float getMinDist() {
+      return minDist_;
+    }
+
+    public static final int MAX_DIST_FIELD_NUMBER = 7;
+    private float maxDist_ = 0F;
+    /**
+     * <code>float max_dist = 7;</code>
+     * @return The maxDist.
+     */
+    @java.lang.Override
+    public float getMaxDist() {
+      return maxDist_;
+    }
+
+    public static final int EFFECT_REF_FIELD_NUMBER = 8;
+    private emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData effectRef_;
+    /**
+     * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+     * @return Whether the effectRef field is set.
+     */
+    @java.lang.Override
+    public boolean hasEffectRef() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
-     * @return The nNPNDCFIAMA.
+     * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+     * @return The effectRef.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNNPNDCFIAMA() {
-      return nNPNDCFIAMA_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nNPNDCFIAMA_;
+    public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData getEffectRef() {
+      return effectRef_ == null ? emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance() : effectRef_;
     }
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
+     * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNNPNDCFIAMAOrBuilder() {
-      return nNPNDCFIAMA_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nNPNDCFIAMA_;
+    public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder getEffectRefOrBuilder() {
+      return effectRef_ == null ? emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance() : effectRef_;
     }
 
-    public static final int MKFPOCEDFJH_FIELD_NUMBER = 1;
-    private int mKFPOCEDFJH_ = 0;
+    public static final int IS_PLAY_DEFAULT_SOUND_EFFECT_FIELD_NUMBER = 9;
+    private boolean isPlayDefaultSoundEffect_ = false;
     /**
-     * <code>uint32 MKFPOCEDFJH = 1;</code>
-     * @return The mKFPOCEDFJH.
+     * <code>bool is_play_default_sound_effect = 9;</code>
+     * @return The isPlayDefaultSoundEffect.
      */
     @java.lang.Override
-    public int getMKFPOCEDFJH() {
-      return mKFPOCEDFJH_;
-    }
-
-    public static final int MCGOLBFHCJI_FIELD_NUMBER = 9;
-    private boolean mCGOLBFHCJI_ = false;
-    /**
-     * <code>bool MCGOLBFHCJI = 9;</code>
-     * @return The mCGOLBFHCJI.
-     */
-    @java.lang.Override
-    public boolean getMCGOLBFHCJI() {
-      return mCGOLBFHCJI_;
-    }
-
-    public static final int OLIPGCONBJC_FIELD_NUMBER = 4;
-    private float oLIPGCONBJC_ = 0F;
-    /**
-     * <code>float OLIPGCONBJC = 4;</code>
-     * @return The oLIPGCONBJC.
-     */
-    @java.lang.Override
-    public float getOLIPGCONBJC() {
-      return oLIPGCONBJC_;
-    }
-
-    public static final int JILIGGDCLDH_FIELD_NUMBER = 5;
-    private int jILIGGDCLDH_ = 0;
-    /**
-     * <code>.JEOKDCIGCFP JILIGGDCLDH = 5;</code>
-     * @return The enum numeric value on the wire for jILIGGDCLDH.
-     */
-    @java.lang.Override public int getJILIGGDCLDHValue() {
-      return jILIGGDCLDH_;
-    }
-    /**
-     * <code>.JEOKDCIGCFP JILIGGDCLDH = 5;</code>
-     * @return The jILIGGDCLDH.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getJILIGGDCLDH() {
-      emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP result = emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.forNumber(jILIGGDCLDH_);
-      return result == null ? emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.UNRECOGNIZED : result;
-    }
-
-    public static final int FCKFDIPLOOP_FIELD_NUMBER = 20007;
-    private float fCKFDIPLOOP_ = 0F;
-    /**
-     * <code>float FCKFDIPLOOP = 20007;</code>
-     * @return The fCKFDIPLOOP.
-     */
-    @java.lang.Override
-    public float getFCKFDIPLOOP() {
-      return fCKFDIPLOOP_;
-    }
-
-    public static final int GNIHLHPHBAI_FIELD_NUMBER = 20008;
-    private float gNIHLHPHBAI_ = 0F;
-    /**
-     * <code>float GNIHLHPHBAI = 20008;</code>
-     * @return The gNIHLHPHBAI.
-     */
-    @java.lang.Override
-    public float getGNIHLHPHBAI() {
-      return gNIHLHPHBAI_;
+    public boolean getIsPlayDefaultSoundEffect() {
+      return isPlayDefaultSoundEffect_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -325,72 +325,72 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (mKFPOCEDFJH_ != 0) {
-        output.writeUInt32(1, mKFPOCEDFJH_);
-      }
-      if (java.lang.Float.floatToRawIntBits(oLIPGCONBJC_) != 0) {
-        output.writeFloat(4, oLIPGCONBJC_);
-      }
-      if (jILIGGDCLDH_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
-        output.writeEnum(5, jILIGGDCLDH_);
+      if (cLEFHMLGNIM_ != 0) {
+        output.writeUInt32(1, cLEFHMLGNIM_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(8, getEHOGLGOAMGJ());
-      }
-      if (mCGOLBFHCJI_ != false) {
-        output.writeBool(9, mCGOLBFHCJI_);
+        output.writeMessage(2, getOffsetPos());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getNGLCFKKJGFJ());
+        output.writeMessage(3, getOffsetRot());
+      }
+      if (java.lang.Float.floatToRawIntBits(scale_) != 0) {
+        output.writeFloat(4, scale_);
+      }
+      if (targetType_ != emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.BeyondEnumType_BEYOND_ENUM_NONE.getNumber()) {
+        output.writeEnum(5, targetType_);
+      }
+      if (java.lang.Float.floatToRawIntBits(minDist_) != 0) {
+        output.writeFloat(6, minDist_);
+      }
+      if (java.lang.Float.floatToRawIntBits(maxDist_) != 0) {
+        output.writeFloat(7, maxDist_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(20002, getNNPNDCFIAMA());
+        output.writeMessage(8, getEffectRef());
       }
-      if (java.lang.Float.floatToRawIntBits(fCKFDIPLOOP_) != 0) {
-        output.writeFloat(20007, fCKFDIPLOOP_);
-      }
-      if (java.lang.Float.floatToRawIntBits(gNIHLHPHBAI_) != 0) {
-        output.writeFloat(20008, gNIHLHPHBAI_);
+      if (isPlayDefaultSoundEffect_ != false) {
+        output.writeBool(9, isPlayDefaultSoundEffect_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (mKFPOCEDFJH_ != 0) {
+      if (cLEFHMLGNIM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, mKFPOCEDFJH_);
-      }
-      if (java.lang.Float.floatToRawIntBits(oLIPGCONBJC_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(4, oLIPGCONBJC_);
-      }
-      if (jILIGGDCLDH_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, jILIGGDCLDH_);
+          .computeUInt32Size(1, cLEFHMLGNIM_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getEHOGLGOAMGJ());
-      }
-      if (mCGOLBFHCJI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, mCGOLBFHCJI_);
+          .computeMessageSize(2, getOffsetPos());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getNGLCFKKJGFJ());
+          .computeMessageSize(3, getOffsetRot());
+      }
+      if (java.lang.Float.floatToRawIntBits(scale_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(4, scale_);
+      }
+      if (targetType_ != emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.BeyondEnumType_BEYOND_ENUM_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(5, targetType_);
+      }
+      if (java.lang.Float.floatToRawIntBits(minDist_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(6, minDist_);
+      }
+      if (java.lang.Float.floatToRawIntBits(maxDist_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(7, maxDist_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20002, getNNPNDCFIAMA());
+          .computeMessageSize(8, getEffectRef());
       }
-      if (java.lang.Float.floatToRawIntBits(fCKFDIPLOOP_) != 0) {
+      if (isPlayDefaultSoundEffect_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20007, fCKFDIPLOOP_);
-      }
-      if (java.lang.Float.floatToRawIntBits(gNIHLHPHBAI_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20008, gNIHLHPHBAI_);
+          .computeBoolSize(9, isPlayDefaultSoundEffect_);
       }
       return size;
     }
@@ -416,35 +416,35 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect other = (emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect) obj;
 
-      if (hasEHOGLGOAMGJ() != other.hasEHOGLGOAMGJ()) return false;
-      if (hasEHOGLGOAMGJ()) {
-        if (!getEHOGLGOAMGJ()
-            .equals(other.getEHOGLGOAMGJ())) return false;
+      if (getCLEFHMLGNIM()
+          != other.getCLEFHMLGNIM()) return false;
+      if (hasOffsetPos() != other.hasOffsetPos()) return false;
+      if (hasOffsetPos()) {
+        if (!getOffsetPos()
+            .equals(other.getOffsetPos())) return false;
       }
-      if (hasNGLCFKKJGFJ() != other.hasNGLCFKKJGFJ()) return false;
-      if (hasNGLCFKKJGFJ()) {
-        if (!getNGLCFKKJGFJ()
-            .equals(other.getNGLCFKKJGFJ())) return false;
+      if (hasOffsetRot() != other.hasOffsetRot()) return false;
+      if (hasOffsetRot()) {
+        if (!getOffsetRot()
+            .equals(other.getOffsetRot())) return false;
       }
-      if (hasNNPNDCFIAMA() != other.hasNNPNDCFIAMA()) return false;
-      if (hasNNPNDCFIAMA()) {
-        if (!getNNPNDCFIAMA()
-            .equals(other.getNNPNDCFIAMA())) return false;
+      if (java.lang.Float.floatToIntBits(getScale())
+          != java.lang.Float.floatToIntBits(
+              other.getScale())) return false;
+      if (targetType_ != other.targetType_) return false;
+      if (java.lang.Float.floatToIntBits(getMinDist())
+          != java.lang.Float.floatToIntBits(
+              other.getMinDist())) return false;
+      if (java.lang.Float.floatToIntBits(getMaxDist())
+          != java.lang.Float.floatToIntBits(
+              other.getMaxDist())) return false;
+      if (hasEffectRef() != other.hasEffectRef()) return false;
+      if (hasEffectRef()) {
+        if (!getEffectRef()
+            .equals(other.getEffectRef())) return false;
       }
-      if (getMKFPOCEDFJH()
-          != other.getMKFPOCEDFJH()) return false;
-      if (getMCGOLBFHCJI()
-          != other.getMCGOLBFHCJI()) return false;
-      if (java.lang.Float.floatToIntBits(getOLIPGCONBJC())
-          != java.lang.Float.floatToIntBits(
-              other.getOLIPGCONBJC())) return false;
-      if (jILIGGDCLDH_ != other.jILIGGDCLDH_) return false;
-      if (java.lang.Float.floatToIntBits(getFCKFDIPLOOP())
-          != java.lang.Float.floatToIntBits(
-              other.getFCKFDIPLOOP())) return false;
-      if (java.lang.Float.floatToIntBits(getGNIHLHPHBAI())
-          != java.lang.Float.floatToIntBits(
-              other.getGNIHLHPHBAI())) return false;
+      if (getIsPlayDefaultSoundEffect()
+          != other.getIsPlayDefaultSoundEffect()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -456,34 +456,34 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasEHOGLGOAMGJ()) {
-        hash = (37 * hash) + EHOGLGOAMGJ_FIELD_NUMBER;
-        hash = (53 * hash) + getEHOGLGOAMGJ().hashCode();
+      hash = (37 * hash) + CLEFHMLGNIM_FIELD_NUMBER;
+      hash = (53 * hash) + getCLEFHMLGNIM();
+      if (hasOffsetPos()) {
+        hash = (37 * hash) + OFFSET_POS_FIELD_NUMBER;
+        hash = (53 * hash) + getOffsetPos().hashCode();
       }
-      if (hasNGLCFKKJGFJ()) {
-        hash = (37 * hash) + NGLCFKKJGFJ_FIELD_NUMBER;
-        hash = (53 * hash) + getNGLCFKKJGFJ().hashCode();
+      if (hasOffsetRot()) {
+        hash = (37 * hash) + OFFSET_ROT_FIELD_NUMBER;
+        hash = (53 * hash) + getOffsetRot().hashCode();
       }
-      if (hasNNPNDCFIAMA()) {
-        hash = (37 * hash) + NNPNDCFIAMA_FIELD_NUMBER;
-        hash = (53 * hash) + getNNPNDCFIAMA().hashCode();
+      hash = (37 * hash) + SCALE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getScale());
+      hash = (37 * hash) + TARGET_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + targetType_;
+      hash = (37 * hash) + MIN_DIST_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getMinDist());
+      hash = (37 * hash) + MAX_DIST_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getMaxDist());
+      if (hasEffectRef()) {
+        hash = (37 * hash) + EFFECT_REF_FIELD_NUMBER;
+        hash = (53 * hash) + getEffectRef().hashCode();
       }
-      hash = (37 * hash) + MKFPOCEDFJH_FIELD_NUMBER;
-      hash = (53 * hash) + getMKFPOCEDFJH();
-      hash = (37 * hash) + MCGOLBFHCJI_FIELD_NUMBER;
+      hash = (37 * hash) + IS_PLAY_DEFAULT_SOUND_EFFECT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getMCGOLBFHCJI());
-      hash = (37 * hash) + OLIPGCONBJC_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getOLIPGCONBJC());
-      hash = (37 * hash) + JILIGGDCLDH_FIELD_NUMBER;
-      hash = (53 * hash) + jILIGGDCLDH_;
-      hash = (37 * hash) + FCKFDIPLOOP_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getFCKFDIPLOOP());
-      hash = (37 * hash) + GNIHLHPHBAI_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getGNIHLHPHBAI());
+          getIsPlayDefaultSoundEffect());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -614,36 +614,36 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetEHOGLGOAMGJFieldBuilder();
-          internalGetNGLCFKKJGFJFieldBuilder();
-          internalGetNNPNDCFIAMAFieldBuilder();
+          internalGetOffsetPosFieldBuilder();
+          internalGetOffsetRotFieldBuilder();
+          internalGetEffectRefFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eHOGLGOAMGJ_ = null;
-        if (eHOGLGOAMGJBuilder_ != null) {
-          eHOGLGOAMGJBuilder_.dispose();
-          eHOGLGOAMGJBuilder_ = null;
+        cLEFHMLGNIM_ = 0;
+        offsetPos_ = null;
+        if (offsetPosBuilder_ != null) {
+          offsetPosBuilder_.dispose();
+          offsetPosBuilder_ = null;
         }
-        nGLCFKKJGFJ_ = null;
-        if (nGLCFKKJGFJBuilder_ != null) {
-          nGLCFKKJGFJBuilder_.dispose();
-          nGLCFKKJGFJBuilder_ = null;
+        offsetRot_ = null;
+        if (offsetRotBuilder_ != null) {
+          offsetRotBuilder_.dispose();
+          offsetRotBuilder_ = null;
         }
-        nNPNDCFIAMA_ = null;
-        if (nNPNDCFIAMABuilder_ != null) {
-          nNPNDCFIAMABuilder_.dispose();
-          nNPNDCFIAMABuilder_ = null;
+        scale_ = 0F;
+        targetType_ = 0;
+        minDist_ = 0F;
+        maxDist_ = 0F;
+        effectRef_ = null;
+        if (effectRefBuilder_ != null) {
+          effectRefBuilder_.dispose();
+          effectRefBuilder_ = null;
         }
-        mKFPOCEDFJH_ = 0;
-        mCGOLBFHCJI_ = false;
-        oLIPGCONBJC_ = 0F;
-        jILIGGDCLDH_ = 0;
-        fCKFDIPLOOP_ = 0F;
-        gNIHLHPHBAI_ = 0F;
+        isPlayDefaultSoundEffect_ = false;
         return this;
       }
 
@@ -677,42 +677,42 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.eHOGLGOAMGJ_ = eHOGLGOAMGJBuilder_ == null
-              ? eHOGLGOAMGJ_
-              : eHOGLGOAMGJBuilder_.build();
+          result.cLEFHMLGNIM_ = cLEFHMLGNIM_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.offsetPos_ = offsetPosBuilder_ == null
+              ? offsetPos_
+              : offsetPosBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.nGLCFKKJGFJ_ = nGLCFKKJGFJBuilder_ == null
-              ? nGLCFKKJGFJ_
-              : nGLCFKKJGFJBuilder_.build();
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.offsetRot_ = offsetRotBuilder_ == null
+              ? offsetRot_
+              : offsetRotBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.nNPNDCFIAMA_ = nNPNDCFIAMABuilder_ == null
-              ? nNPNDCFIAMA_
-              : nNPNDCFIAMABuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.mKFPOCEDFJH_ = mKFPOCEDFJH_;
+          result.scale_ = scale_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.mCGOLBFHCJI_ = mCGOLBFHCJI_;
+          result.targetType_ = targetType_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.oLIPGCONBJC_ = oLIPGCONBJC_;
+          result.minDist_ = minDist_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.jILIGGDCLDH_ = jILIGGDCLDH_;
+          result.maxDist_ = maxDist_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.fCKFDIPLOOP_ = fCKFDIPLOOP_;
+          result.effectRef_ = effectRefBuilder_ == null
+              ? effectRef_
+              : effectRefBuilder_.build();
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.gNIHLHPHBAI_ = gNIHLHPHBAI_;
+          result.isPlayDefaultSoundEffect_ = isPlayDefaultSoundEffect_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -729,32 +729,32 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect other) {
         if (other == emu.grasscutter.net.proto.AttachShootHelperBydeffect._AttachShootHelperBydeffect.getDefaultInstance()) return this;
-        if (other.hasEHOGLGOAMGJ()) {
-          mergeEHOGLGOAMGJ(other.getEHOGLGOAMGJ());
+        if (other.getCLEFHMLGNIM() != 0) {
+          setCLEFHMLGNIM(other.getCLEFHMLGNIM());
         }
-        if (other.hasNGLCFKKJGFJ()) {
-          mergeNGLCFKKJGFJ(other.getNGLCFKKJGFJ());
+        if (other.hasOffsetPos()) {
+          mergeOffsetPos(other.getOffsetPos());
         }
-        if (other.hasNNPNDCFIAMA()) {
-          mergeNNPNDCFIAMA(other.getNNPNDCFIAMA());
+        if (other.hasOffsetRot()) {
+          mergeOffsetRot(other.getOffsetRot());
         }
-        if (other.getMKFPOCEDFJH() != 0) {
-          setMKFPOCEDFJH(other.getMKFPOCEDFJH());
+        if (java.lang.Float.floatToRawIntBits(other.getScale()) != 0) {
+          setScale(other.getScale());
         }
-        if (other.getMCGOLBFHCJI() != false) {
-          setMCGOLBFHCJI(other.getMCGOLBFHCJI());
+        if (other.targetType_ != 0) {
+          setTargetTypeValue(other.getTargetTypeValue());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getOLIPGCONBJC()) != 0) {
-          setOLIPGCONBJC(other.getOLIPGCONBJC());
+        if (java.lang.Float.floatToRawIntBits(other.getMinDist()) != 0) {
+          setMinDist(other.getMinDist());
         }
-        if (other.jILIGGDCLDH_ != 0) {
-          setJILIGGDCLDHValue(other.getJILIGGDCLDHValue());
+        if (java.lang.Float.floatToRawIntBits(other.getMaxDist()) != 0) {
+          setMaxDist(other.getMaxDist());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getFCKFDIPLOOP()) != 0) {
-          setFCKFDIPLOOP(other.getFCKFDIPLOOP());
+        if (other.hasEffectRef()) {
+          mergeEffectRef(other.getEffectRef());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getGNIHLHPHBAI()) != 0) {
-          setGNIHLHPHBAI(other.getGNIHLHPHBAI());
+        if (other.getIsPlayDefaultSoundEffect() != false) {
+          setIsPlayDefaultSoundEffect(other.getIsPlayDefaultSoundEffect());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -781,56 +781,56 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
                 done = true;
                 break;
               case 8: {
-                mKFPOCEDFJH_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 37: {
-                oLIPGCONBJC_ = input.readFloat();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 37
-              case 40: {
-                jILIGGDCLDH_ = input.readEnum();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 40
-              case 66: {
-                input.readMessage(
-                    internalGetEHOGLGOAMGJFieldBuilder().getBuilder(),
-                    extensionRegistry);
+                cLEFHMLGNIM_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
-              case 72: {
-                mCGOLBFHCJI_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 72
-              case 160010: {
+              } // case 8
+              case 18: {
                 input.readMessage(
-                    internalGetNGLCFKKJGFJFieldBuilder().getBuilder(),
+                    internalGetOffsetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160010
-              case 160018: {
+              } // case 18
+              case 26: {
                 input.readMessage(
-                    internalGetNNPNDCFIAMAFieldBuilder().getBuilder(),
+                    internalGetOffsetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160018
-              case 160061: {
-                fCKFDIPLOOP_ = input.readFloat();
+              } // case 26
+              case 37: {
+                scale_ = input.readFloat();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 37
+              case 40: {
+                targetType_ = input.readEnum();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 53: {
+                minDist_ = input.readFloat();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 53
+              case 61: {
+                maxDist_ = input.readFloat();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 61
+              case 66: {
+                input.readMessage(
+                    internalGetEffectRefFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 160061
-              case 160069: {
-                gNIHLHPHBAI_ = input.readFloat();
+              } // case 66
+              case 72: {
+                isPlayDefaultSoundEffect_ = input.readBool();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160069
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -848,571 +848,571 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO eHOGLGOAMGJ_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.Builder, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder> eHOGLGOAMGJBuilder_;
+      private int cLEFHMLGNIM_ ;
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-       * @return Whether the eHOGLGOAMGJ field is set.
+       * <code>uint32 CLEFHMLGNIM = 1;</code>
+       * @return The cLEFHMLGNIM.
        */
-      public boolean hasEHOGLGOAMGJ() {
-        return ((bitField0_ & 0x00000001) != 0);
+      @java.lang.Override
+      public int getCLEFHMLGNIM() {
+        return cLEFHMLGNIM_;
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-       * @return The eHOGLGOAMGJ.
+       * <code>uint32 CLEFHMLGNIM = 1;</code>
+       * @param value The cLEFHMLGNIM to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO getEHOGLGOAMGJ() {
-        if (eHOGLGOAMGJBuilder_ == null) {
-          return eHOGLGOAMGJ_ == null ? emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.getDefaultInstance() : eHOGLGOAMGJ_;
-        } else {
-          return eHOGLGOAMGJBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-       */
-      public Builder setEHOGLGOAMGJ(emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO value) {
-        if (eHOGLGOAMGJBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          eHOGLGOAMGJ_ = value;
-        } else {
-          eHOGLGOAMGJBuilder_.setMessage(value);
-        }
+      public Builder setCLEFHMLGNIM(int value) {
+
+        cLEFHMLGNIM_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
+       * <code>uint32 CLEFHMLGNIM = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setEHOGLGOAMGJ(
-          emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.Builder builderForValue) {
-        if (eHOGLGOAMGJBuilder_ == null) {
-          eHOGLGOAMGJ_ = builderForValue.build();
-        } else {
-          eHOGLGOAMGJBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-       */
-      public Builder mergeEHOGLGOAMGJ(emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO value) {
-        if (eHOGLGOAMGJBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            eHOGLGOAMGJ_ != null &&
-            eHOGLGOAMGJ_ != emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.getDefaultInstance()) {
-            getEHOGLGOAMGJBuilder().mergeFrom(value);
-          } else {
-            eHOGLGOAMGJ_ = value;
-          }
-        } else {
-          eHOGLGOAMGJBuilder_.mergeFrom(value);
-        }
-        if (eHOGLGOAMGJ_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-       */
-      public Builder clearEHOGLGOAMGJ() {
+      public Builder clearCLEFHMLGNIM() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        eHOGLGOAMGJ_ = null;
-        if (eHOGLGOAMGJBuilder_ != null) {
-          eHOGLGOAMGJBuilder_.dispose();
-          eHOGLGOAMGJBuilder_ = null;
-        }
+        cLEFHMLGNIM_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-       */
-      public emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.Builder getEHOGLGOAMGJBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetEHOGLGOAMGJFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-       */
-      public emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder getEHOGLGOAMGJOrBuilder() {
-        if (eHOGLGOAMGJBuilder_ != null) {
-          return eHOGLGOAMGJBuilder_.getMessageOrBuilder();
-        } else {
-          return eHOGLGOAMGJ_ == null ?
-              emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.getDefaultInstance() : eHOGLGOAMGJ_;
-        }
-      }
-      /**
-       * <code>.PGDMAIHKGFO EHOGLGOAMGJ = 8;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.Builder, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder> 
-          internalGetEHOGLGOAMGJFieldBuilder() {
-        if (eHOGLGOAMGJBuilder_ == null) {
-          eHOGLGOAMGJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFO.Builder, emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.PGDMAIHKGFOOrBuilder>(
-                  getEHOGLGOAMGJ(),
-                  getParentForChildren(),
-                  isClean());
-          eHOGLGOAMGJ_ = null;
-        }
-        return eHOGLGOAMGJBuilder_;
       }
 
-      private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM nGLCFKKJGFJ_;
+      private emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config offsetPos_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> nGLCFKKJGFJBuilder_;
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder> offsetPosBuilder_;
       /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
-       * @return Whether the nGLCFKKJGFJ field is set.
+       * <code>.BeyondVector3Config offset_pos = 2;</code>
+       * @return Whether the offsetPos field is set.
        */
-      public boolean hasNGLCFKKJGFJ() {
+      public boolean hasOffsetPos() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
-       * @return The nGLCFKKJGFJ.
+       * <code>.BeyondVector3Config offset_pos = 2;</code>
+       * @return The offsetPos.
        */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNGLCFKKJGFJ() {
-        if (nGLCFKKJGFJBuilder_ == null) {
-          return nGLCFKKJGFJ_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nGLCFKKJGFJ_;
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetPos() {
+        if (offsetPosBuilder_ == null) {
+          return offsetPos_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetPos_;
         } else {
-          return nGLCFKKJGFJBuilder_.getMessage();
+          return offsetPosBuilder_.getMessage();
         }
       }
       /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
+       * <code>.BeyondVector3Config offset_pos = 2;</code>
        */
-      public Builder setNGLCFKKJGFJ(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
-        if (nGLCFKKJGFJBuilder_ == null) {
+      public Builder setOffsetPos(emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config value) {
+        if (offsetPosBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          nGLCFKKJGFJ_ = value;
+          offsetPos_ = value;
         } else {
-          nGLCFKKJGFJBuilder_.setMessage(value);
+          offsetPosBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
+       * <code>.BeyondVector3Config offset_pos = 2;</code>
        */
-      public Builder setNGLCFKKJGFJ(
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder builderForValue) {
-        if (nGLCFKKJGFJBuilder_ == null) {
-          nGLCFKKJGFJ_ = builderForValue.build();
+      public Builder setOffsetPos(
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder builderForValue) {
+        if (offsetPosBuilder_ == null) {
+          offsetPos_ = builderForValue.build();
         } else {
-          nGLCFKKJGFJBuilder_.setMessage(builderForValue.build());
+          offsetPosBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
+       * <code>.BeyondVector3Config offset_pos = 2;</code>
        */
-      public Builder mergeNGLCFKKJGFJ(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
-        if (nGLCFKKJGFJBuilder_ == null) {
+      public Builder mergeOffsetPos(emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config value) {
+        if (offsetPosBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
-            nGLCFKKJGFJ_ != null &&
-            nGLCFKKJGFJ_ != emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance()) {
-            getNGLCFKKJGFJBuilder().mergeFrom(value);
+            offsetPos_ != null &&
+            offsetPos_ != emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance()) {
+            getOffsetPosBuilder().mergeFrom(value);
           } else {
-            nGLCFKKJGFJ_ = value;
+            offsetPos_ = value;
           }
         } else {
-          nGLCFKKJGFJBuilder_.mergeFrom(value);
+          offsetPosBuilder_.mergeFrom(value);
         }
-        if (nGLCFKKJGFJ_ != null) {
+        if (offsetPos_ != null) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
+       * <code>.BeyondVector3Config offset_pos = 2;</code>
        */
-      public Builder clearNGLCFKKJGFJ() {
+      public Builder clearOffsetPos() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        nGLCFKKJGFJ_ = null;
-        if (nGLCFKKJGFJBuilder_ != null) {
-          nGLCFKKJGFJBuilder_.dispose();
-          nGLCFKKJGFJBuilder_ = null;
+        offsetPos_ = null;
+        if (offsetPosBuilder_ != null) {
+          offsetPosBuilder_.dispose();
+          offsetPosBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
+       * <code>.BeyondVector3Config offset_pos = 2;</code>
        */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder getNGLCFKKJGFJBuilder() {
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder getOffsetPosBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
-        return internalGetNGLCFKKJGFJFieldBuilder().getBuilder();
+        return internalGetOffsetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
+       * <code>.BeyondVector3Config offset_pos = 2;</code>
        */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNGLCFKKJGFJOrBuilder() {
-        if (nGLCFKKJGFJBuilder_ != null) {
-          return nGLCFKKJGFJBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetPosOrBuilder() {
+        if (offsetPosBuilder_ != null) {
+          return offsetPosBuilder_.getMessageOrBuilder();
         } else {
-          return nGLCFKKJGFJ_ == null ?
-              emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nGLCFKKJGFJ_;
+          return offsetPos_ == null ?
+              emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetPos_;
         }
       }
       /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20001;</code>
+       * <code>.BeyondVector3Config offset_pos = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> 
-          internalGetNGLCFKKJGFJFieldBuilder() {
-        if (nGLCFKKJGFJBuilder_ == null) {
-          nGLCFKKJGFJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder>(
-                  getNGLCFKKJGFJ(),
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder> 
+          internalGetOffsetPosFieldBuilder() {
+        if (offsetPosBuilder_ == null) {
+          offsetPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder>(
+                  getOffsetPos(),
                   getParentForChildren(),
                   isClean());
-          nGLCFKKJGFJ_ = null;
+          offsetPos_ = null;
         }
-        return nGLCFKKJGFJBuilder_;
+        return offsetPosBuilder_;
       }
 
-      private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM nNPNDCFIAMA_;
+      private emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config offsetRot_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> nNPNDCFIAMABuilder_;
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder> offsetRotBuilder_;
       /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
-       * @return Whether the nNPNDCFIAMA field is set.
+       * <code>.BeyondVector3Config offset_rot = 3;</code>
+       * @return Whether the offsetRot field is set.
        */
-      public boolean hasNNPNDCFIAMA() {
+      public boolean hasOffsetRot() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
-       * @return The nNPNDCFIAMA.
+       * <code>.BeyondVector3Config offset_rot = 3;</code>
+       * @return The offsetRot.
        */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNNPNDCFIAMA() {
-        if (nNPNDCFIAMABuilder_ == null) {
-          return nNPNDCFIAMA_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nNPNDCFIAMA_;
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetRot() {
+        if (offsetRotBuilder_ == null) {
+          return offsetRot_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetRot_;
         } else {
-          return nNPNDCFIAMABuilder_.getMessage();
+          return offsetRotBuilder_.getMessage();
         }
       }
       /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
+       * <code>.BeyondVector3Config offset_rot = 3;</code>
        */
-      public Builder setNNPNDCFIAMA(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
-        if (nNPNDCFIAMABuilder_ == null) {
+      public Builder setOffsetRot(emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config value) {
+        if (offsetRotBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          nNPNDCFIAMA_ = value;
+          offsetRot_ = value;
         } else {
-          nNPNDCFIAMABuilder_.setMessage(value);
+          offsetRotBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
+       * <code>.BeyondVector3Config offset_rot = 3;</code>
        */
-      public Builder setNNPNDCFIAMA(
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder builderForValue) {
-        if (nNPNDCFIAMABuilder_ == null) {
-          nNPNDCFIAMA_ = builderForValue.build();
+      public Builder setOffsetRot(
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder builderForValue) {
+        if (offsetRotBuilder_ == null) {
+          offsetRot_ = builderForValue.build();
         } else {
-          nNPNDCFIAMABuilder_.setMessage(builderForValue.build());
+          offsetRotBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
+       * <code>.BeyondVector3Config offset_rot = 3;</code>
        */
-      public Builder mergeNNPNDCFIAMA(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
-        if (nNPNDCFIAMABuilder_ == null) {
+      public Builder mergeOffsetRot(emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config value) {
+        if (offsetRotBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
-            nNPNDCFIAMA_ != null &&
-            nNPNDCFIAMA_ != emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance()) {
-            getNNPNDCFIAMABuilder().mergeFrom(value);
+            offsetRot_ != null &&
+            offsetRot_ != emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance()) {
+            getOffsetRotBuilder().mergeFrom(value);
           } else {
-            nNPNDCFIAMA_ = value;
+            offsetRot_ = value;
           }
         } else {
-          nNPNDCFIAMABuilder_.mergeFrom(value);
+          offsetRotBuilder_.mergeFrom(value);
         }
-        if (nNPNDCFIAMA_ != null) {
+        if (offsetRot_ != null) {
           bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
+       * <code>.BeyondVector3Config offset_rot = 3;</code>
        */
-      public Builder clearNNPNDCFIAMA() {
+      public Builder clearOffsetRot() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        nNPNDCFIAMA_ = null;
-        if (nNPNDCFIAMABuilder_ != null) {
-          nNPNDCFIAMABuilder_.dispose();
-          nNPNDCFIAMABuilder_ = null;
+        offsetRot_ = null;
+        if (offsetRotBuilder_ != null) {
+          offsetRotBuilder_.dispose();
+          offsetRotBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
+       * <code>.BeyondVector3Config offset_rot = 3;</code>
        */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder getNNPNDCFIAMABuilder() {
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder getOffsetRotBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
-        return internalGetNNPNDCFIAMAFieldBuilder().getBuilder();
+        return internalGetOffsetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
+       * <code>.BeyondVector3Config offset_rot = 3;</code>
        */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNNPNDCFIAMAOrBuilder() {
-        if (nNPNDCFIAMABuilder_ != null) {
-          return nNPNDCFIAMABuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetRotOrBuilder() {
+        if (offsetRotBuilder_ != null) {
+          return offsetRotBuilder_.getMessageOrBuilder();
         } else {
-          return nNPNDCFIAMA_ == null ?
-              emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nNPNDCFIAMA_;
+          return offsetRot_ == null ?
+              emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetRot_;
         }
       }
       /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20002;</code>
+       * <code>.BeyondVector3Config offset_rot = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> 
-          internalGetNNPNDCFIAMAFieldBuilder() {
-        if (nNPNDCFIAMABuilder_ == null) {
-          nNPNDCFIAMABuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder>(
-                  getNNPNDCFIAMA(),
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder> 
+          internalGetOffsetRotFieldBuilder() {
+        if (offsetRotBuilder_ == null) {
+          offsetRotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder>(
+                  getOffsetRot(),
                   getParentForChildren(),
                   isClean());
-          nNPNDCFIAMA_ = null;
+          offsetRot_ = null;
         }
-        return nNPNDCFIAMABuilder_;
+        return offsetRotBuilder_;
       }
 
-      private int mKFPOCEDFJH_ ;
+      private float scale_ ;
       /**
-       * <code>uint32 MKFPOCEDFJH = 1;</code>
-       * @return The mKFPOCEDFJH.
+       * <code>float scale = 4;</code>
+       * @return The scale.
        */
       @java.lang.Override
-      public int getMKFPOCEDFJH() {
-        return mKFPOCEDFJH_;
+      public float getScale() {
+        return scale_;
       }
       /**
-       * <code>uint32 MKFPOCEDFJH = 1;</code>
-       * @param value The mKFPOCEDFJH to set.
+       * <code>float scale = 4;</code>
+       * @param value The scale to set.
        * @return This builder for chaining.
        */
-      public Builder setMKFPOCEDFJH(int value) {
+      public Builder setScale(float value) {
 
-        mKFPOCEDFJH_ = value;
+        scale_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MKFPOCEDFJH = 1;</code>
+       * <code>float scale = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMKFPOCEDFJH() {
+      public Builder clearScale() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        mKFPOCEDFJH_ = 0;
+        scale_ = 0F;
         onChanged();
         return this;
       }
 
-      private boolean mCGOLBFHCJI_ ;
+      private int targetType_ = 0;
       /**
-       * <code>bool MCGOLBFHCJI = 9;</code>
-       * @return The mCGOLBFHCJI.
+       * <code>.BeyondEnumType target_type = 5;</code>
+       * @return The enum numeric value on the wire for targetType.
        */
-      @java.lang.Override
-      public boolean getMCGOLBFHCJI() {
-        return mCGOLBFHCJI_;
+      @java.lang.Override public int getTargetTypeValue() {
+        return targetType_;
       }
       /**
-       * <code>bool MCGOLBFHCJI = 9;</code>
-       * @param value The mCGOLBFHCJI to set.
+       * <code>.BeyondEnumType target_type = 5;</code>
+       * @param value The enum numeric value on the wire for targetType to set.
        * @return This builder for chaining.
        */
-      public Builder setMCGOLBFHCJI(boolean value) {
-
-        mCGOLBFHCJI_ = value;
+      public Builder setTargetTypeValue(int value) {
+        targetType_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool MCGOLBFHCJI = 9;</code>
+       * <code>.BeyondEnumType target_type = 5;</code>
+       * @return The targetType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType getTargetType() {
+        emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType result = emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.forNumber(targetType_);
+        return result == null ? emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.BeyondEnumType target_type = 5;</code>
+       * @param value The targetType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearMCGOLBFHCJI() {
+      public Builder setTargetType(emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000010;
+        targetType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondEnumType target_type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetType() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        mCGOLBFHCJI_ = false;
+        targetType_ = 0;
         onChanged();
         return this;
       }
 
-      private float oLIPGCONBJC_ ;
+      private float minDist_ ;
       /**
-       * <code>float OLIPGCONBJC = 4;</code>
-       * @return The oLIPGCONBJC.
+       * <code>float min_dist = 6;</code>
+       * @return The minDist.
        */
       @java.lang.Override
-      public float getOLIPGCONBJC() {
-        return oLIPGCONBJC_;
+      public float getMinDist() {
+        return minDist_;
       }
       /**
-       * <code>float OLIPGCONBJC = 4;</code>
-       * @param value The oLIPGCONBJC to set.
+       * <code>float min_dist = 6;</code>
+       * @param value The minDist to set.
        * @return This builder for chaining.
        */
-      public Builder setOLIPGCONBJC(float value) {
+      public Builder setMinDist(float value) {
 
-        oLIPGCONBJC_ = value;
+        minDist_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>float OLIPGCONBJC = 4;</code>
+       * <code>float min_dist = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOLIPGCONBJC() {
+      public Builder clearMinDist() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        oLIPGCONBJC_ = 0F;
+        minDist_ = 0F;
         onChanged();
         return this;
       }
 
-      private int jILIGGDCLDH_ = 0;
+      private float maxDist_ ;
       /**
-       * <code>.JEOKDCIGCFP JILIGGDCLDH = 5;</code>
-       * @return The enum numeric value on the wire for jILIGGDCLDH.
-       */
-      @java.lang.Override public int getJILIGGDCLDHValue() {
-        return jILIGGDCLDH_;
-      }
-      /**
-       * <code>.JEOKDCIGCFP JILIGGDCLDH = 5;</code>
-       * @param value The enum numeric value on the wire for jILIGGDCLDH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJILIGGDCLDHValue(int value) {
-        jILIGGDCLDH_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.JEOKDCIGCFP JILIGGDCLDH = 5;</code>
-       * @return The jILIGGDCLDH.
+       * <code>float max_dist = 7;</code>
+       * @return The maxDist.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getJILIGGDCLDH() {
-        emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP result = emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.forNumber(jILIGGDCLDH_);
-        return result == null ? emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.UNRECOGNIZED : result;
+      public float getMaxDist() {
+        return maxDist_;
       }
       /**
-       * <code>.JEOKDCIGCFP JILIGGDCLDH = 5;</code>
-       * @param value The jILIGGDCLDH to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>float max_dist = 7;</code>
+       * @param value The maxDist to set.
        * @return This builder for chaining.
        */
-      public Builder setJILIGGDCLDH(emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP value) {
-        java.util.Objects.requireNonNull(value);
+      public Builder setMaxDist(float value) {
+
+        maxDist_ = value;
         bitField0_ |= 0x00000040;
-        jILIGGDCLDH_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.JEOKDCIGCFP JILIGGDCLDH = 5;</code>
+       * <code>float max_dist = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJILIGGDCLDH() {
+      public Builder clearMaxDist() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        jILIGGDCLDH_ = 0;
+        maxDist_ = 0F;
         onChanged();
         return this;
       }
 
-      private float fCKFDIPLOOP_ ;
+      private emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData effectRef_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder> effectRefBuilder_;
       /**
-       * <code>float FCKFDIPLOOP = 20007;</code>
-       * @return The fCKFDIPLOOP.
+       * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+       * @return Whether the effectRef field is set.
        */
-      @java.lang.Override
-      public float getFCKFDIPLOOP() {
-        return fCKFDIPLOOP_;
+      public boolean hasEffectRef() {
+        return ((bitField0_ & 0x00000080) != 0);
       }
       /**
-       * <code>float FCKFDIPLOOP = 20007;</code>
-       * @param value The fCKFDIPLOOP to set.
-       * @return This builder for chaining.
+       * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+       * @return The effectRef.
        */
-      public Builder setFCKFDIPLOOP(float value) {
-
-        fCKFDIPLOOP_ = value;
+      public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData getEffectRef() {
+        if (effectRefBuilder_ == null) {
+          return effectRef_ == null ? emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance() : effectRef_;
+        } else {
+          return effectRefBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+       */
+      public Builder setEffectRef(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData value) {
+        if (effectRefBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          effectRef_ = value;
+        } else {
+          effectRefBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>float FCKFDIPLOOP = 20007;</code>
-       * @return This builder for chaining.
+       * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
        */
-      public Builder clearFCKFDIPLOOP() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        fCKFDIPLOOP_ = 0F;
+      public Builder setEffectRef(
+          emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder builderForValue) {
+        if (effectRefBuilder_ == null) {
+          effectRef_ = builderForValue.build();
+        } else {
+          effectRefBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
-
-      private float gNIHLHPHBAI_ ;
       /**
-       * <code>float GNIHLHPHBAI = 20008;</code>
-       * @return The gNIHLHPHBAI.
+       * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
        */
-      @java.lang.Override
-      public float getGNIHLHPHBAI() {
-        return gNIHLHPHBAI_;
+      public Builder mergeEffectRef(emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData value) {
+        if (effectRefBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            effectRef_ != null &&
+            effectRef_ != emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance()) {
+            getEffectRefBuilder().mergeFrom(value);
+          } else {
+            effectRef_ = value;
+          }
+        } else {
+          effectRefBuilder_.mergeFrom(value);
+        }
+        if (effectRef_ != null) {
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>float GNIHLHPHBAI = 20008;</code>
-       * @param value The gNIHLHPHBAI to set.
+       * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+       */
+      public Builder clearEffectRef() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        effectRef_ = null;
+        if (effectRefBuilder_ != null) {
+          effectRefBuilder_.dispose();
+          effectRefBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder getEffectRefBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return internalGetEffectRefFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder getEffectRefOrBuilder() {
+        if (effectRefBuilder_ != null) {
+          return effectRefBuilder_.getMessageOrBuilder();
+        } else {
+          return effectRef_ == null ?
+              emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.getDefaultInstance() : effectRef_;
+        }
+      }
+      /**
+       * <code>.BeyondLocalConfigReferenceData effect_ref = 8;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder> 
+          internalGetEffectRefFieldBuilder() {
+        if (effectRefBuilder_ == null) {
+          effectRefBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceData.Builder, emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.BeyondLocalConfigReferenceDataOrBuilder>(
+                  getEffectRef(),
+                  getParentForChildren(),
+                  isClean());
+          effectRef_ = null;
+        }
+        return effectRefBuilder_;
+      }
+
+      private boolean isPlayDefaultSoundEffect_ ;
+      /**
+       * <code>bool is_play_default_sound_effect = 9;</code>
+       * @return The isPlayDefaultSoundEffect.
+       */
+      @java.lang.Override
+      public boolean getIsPlayDefaultSoundEffect() {
+        return isPlayDefaultSoundEffect_;
+      }
+      /**
+       * <code>bool is_play_default_sound_effect = 9;</code>
+       * @param value The isPlayDefaultSoundEffect to set.
        * @return This builder for chaining.
        */
-      public Builder setGNIHLHPHBAI(float value) {
+      public Builder setIsPlayDefaultSoundEffect(boolean value) {
 
-        gNIHLHPHBAI_ = value;
+        isPlayDefaultSoundEffect_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>float GNIHLHPHBAI = 20008;</code>
+       * <code>bool is_play_default_sound_effect = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGNIHLHPHBAI() {
+      public Builder clearIsPlayDefaultSoundEffect() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        gNIHLHPHBAI_ = 0F;
+        isPlayDefaultSoundEffect_ = false;
         onChanged();
         return this;
       }
@@ -1482,35 +1482,36 @@ public final class AttachShootHelperBydeffect extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_AttachShootHelperBydeffect.proto\032\021HHE" +
-      "DHCFPEKM.proto\032\021JEOKDCIGCFP.proto\032\021PGDMA" +
-      "IHKGFO.proto\"\232\002\n\033_AttachShootHelperBydef" +
-      "fect\022!\n\013EHOGLGOAMGJ\030\010 \001(\0132\014.PGDMAIHKGFO\022" +
-      "#\n\013NGLCFKKJGFJ\030\241\234\001 \001(\0132\014.HHEDHCFPEKM\022#\n\013" +
-      "NNPNDCFIAMA\030\242\234\001 \001(\0132\014.HHEDHCFPEKM\022\023\n\013MKF" +
-      "POCEDFJH\030\001 \001(\r\022\023\n\013MCGOLBFHCJI\030\t \001(\010\022\023\n\013O" +
-      "LIPGCONBJC\030\004 \001(\002\022!\n\013JILIGGDCLDH\030\005 \001(\0162\014." +
-      "JEOKDCIGCFP\022\025\n\013FCKFDIPLOOP\030\247\234\001 \001(\002\022\025\n\013GN" +
-      "IHLHPHBAI\030\250\234\001 \001(\002B\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n!_AttachShootHelperBydeffect.proto\032\024Bey" +
+      "ondEnumType.proto\032$BeyondLocalConfigRefe" +
+      "renceData.proto\032\031BeyondVector3Config.pro" +
+      "to\"\272\002\n\033_AttachShootHelperBydeffect\022\023\n\013CL" +
+      "EFHMLGNIM\030\001 \001(\r\022(\n\noffset_pos\030\002 \001(\0132\024.Be" +
+      "yondVector3Config\022(\n\noffset_rot\030\003 \001(\0132\024." +
+      "BeyondVector3Config\022\r\n\005scale\030\004 \001(\002\022$\n\013ta" +
+      "rget_type\030\005 \001(\0162\017.BeyondEnumType\022\020\n\010min_" +
+      "dist\030\006 \001(\002\022\020\n\010max_dist\030\007 \001(\002\0223\n\neffect_r" +
+      "ef\030\010 \001(\0132\037.BeyondLocalConfigReferenceDat" +
+      "a\022$\n\034is_play_default_sound_effect\030\t \001(\010B" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.getDescriptor(),
         });
     internal_static__AttachShootHelperBydeffect_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__AttachShootHelperBydeffect_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AttachShootHelperBydeffect_descriptor,
-        new java.lang.String[] { "EHOGLGOAMGJ", "NGLCFKKJGFJ", "NNPNDCFIAMA", "MKFPOCEDFJH", "MCGOLBFHCJI", "OLIPGCONBJC", "JILIGGDCLDH", "FCKFDIPLOOP", "GNIHLHPHBAI", });
+        new java.lang.String[] { "CLEFHMLGNIM", "OffsetPos", "OffsetRot", "Scale", "TargetType", "MinDist", "MaxDist", "EffectRef", "IsPlayDefaultSoundEffect", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.PGDMAIHKGFOOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondLocalConfigReferenceDataOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

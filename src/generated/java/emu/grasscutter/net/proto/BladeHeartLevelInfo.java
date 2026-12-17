@@ -31,16 +31,16 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_perfect = 12;</code>
-     * @return The isPerfect.
-     */
-    boolean getIsPerfect();
-
-    /**
-     * <code>bool _is_cutscene_viewed = 7;</code>
+     * <code>bool _is_cutscene_viewed = 3;</code>
      * @return The isCutsceneViewed.
      */
     boolean getIsCutsceneViewed();
+
+    /**
+     * <code>bool is_perfect = 13;</code>
+     * @return The isPerfect.
+     */
+    boolean getIsPerfect();
   }
   /**
    * Protobuf type {@code _BladeHeartLevelInfo}
@@ -84,26 +84,26 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.class, emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.Builder.class);
     }
 
-    public static final int IS_PERFECT_FIELD_NUMBER = 12;
-    private boolean isPerfect_ = false;
-    /**
-     * <code>bool is_perfect = 12;</code>
-     * @return The isPerfect.
-     */
-    @java.lang.Override
-    public boolean getIsPerfect() {
-      return isPerfect_;
-    }
-
-    public static final int _IS_CUTSCENE_VIEWED_FIELD_NUMBER = 7;
+    public static final int _IS_CUTSCENE_VIEWED_FIELD_NUMBER = 3;
     private boolean IsCutsceneViewed_ = false;
     /**
-     * <code>bool _is_cutscene_viewed = 7;</code>
+     * <code>bool _is_cutscene_viewed = 3;</code>
      * @return The isCutsceneViewed.
      */
     @java.lang.Override
     public boolean getIsCutsceneViewed() {
       return IsCutsceneViewed_;
+    }
+
+    public static final int IS_PERFECT_FIELD_NUMBER = 13;
+    private boolean isPerfect_ = false;
+    /**
+     * <code>bool is_perfect = 13;</code>
+     * @return The isPerfect.
+     */
+    @java.lang.Override
+    public boolean getIsPerfect() {
+      return isPerfect_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +121,10 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (IsCutsceneViewed_ != false) {
-        output.writeBool(7, IsCutsceneViewed_);
+        output.writeBool(3, IsCutsceneViewed_);
       }
       if (isPerfect_ != false) {
-        output.writeBool(12, isPerfect_);
+        output.writeBool(13, isPerfect_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       int size = 0;
       if (IsCutsceneViewed_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, IsCutsceneViewed_);
+          .computeBoolSize(3, IsCutsceneViewed_);
       }
       if (isPerfect_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isPerfect_);
+          .computeBoolSize(13, isPerfect_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo other = (emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo) obj;
 
-      if (getIsPerfect()
-          != other.getIsPerfect()) return false;
       if (getIsCutsceneViewed()
           != other.getIsCutsceneViewed()) return false;
+      if (getIsPerfect()
+          != other.getIsPerfect()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,12 +177,12 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IS_PERFECT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsPerfect());
       hash = (37 * hash) + _IS_CUTSCENE_VIEWED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsCutsceneViewed());
+      hash = (37 * hash) + IS_PERFECT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsPerfect());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -314,8 +314,8 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isPerfect_ = false;
         IsCutsceneViewed_ = false;
+        isPerfect_ = false;
         return this;
       }
 
@@ -350,10 +350,10 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isPerfect_ = isPerfect_;
+          result.IsCutsceneViewed_ = IsCutsceneViewed_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.IsCutsceneViewed_ = IsCutsceneViewed_;
+          result.isPerfect_ = isPerfect_;
         }
       }
 
@@ -369,11 +369,11 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo other) {
         if (other == emu.grasscutter.net.proto.BladeHeartLevelInfo._BladeHeartLevelInfo.getDefaultInstance()) return this;
-        if (other.getIsPerfect() != false) {
-          setIsPerfect(other.getIsPerfect());
-        }
         if (other.getIsCutsceneViewed() != false) {
           setIsCutsceneViewed(other.getIsCutsceneViewed());
+        }
+        if (other.getIsPerfect() != false) {
+          setIsPerfect(other.getIsPerfect());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,16 +399,16 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 24: {
                 IsCutsceneViewed_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 96: {
-                isPerfect_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 24
+              case 104: {
+                isPerfect_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,41 +426,9 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private boolean isPerfect_ ;
-      /**
-       * <code>bool is_perfect = 12;</code>
-       * @return The isPerfect.
-       */
-      @java.lang.Override
-      public boolean getIsPerfect() {
-        return isPerfect_;
-      }
-      /**
-       * <code>bool is_perfect = 12;</code>
-       * @param value The isPerfect to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsPerfect(boolean value) {
-
-        isPerfect_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_perfect = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsPerfect() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isPerfect_ = false;
-        onChanged();
-        return this;
-      }
-
       private boolean IsCutsceneViewed_ ;
       /**
-       * <code>bool _is_cutscene_viewed = 7;</code>
+       * <code>bool _is_cutscene_viewed = 3;</code>
        * @return The isCutsceneViewed.
        */
       @java.lang.Override
@@ -468,24 +436,56 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
         return IsCutsceneViewed_;
       }
       /**
-       * <code>bool _is_cutscene_viewed = 7;</code>
+       * <code>bool _is_cutscene_viewed = 3;</code>
        * @param value The isCutsceneViewed to set.
        * @return This builder for chaining.
        */
       public Builder setIsCutsceneViewed(boolean value) {
 
         IsCutsceneViewed_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool _is_cutscene_viewed = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsCutsceneViewed() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        IsCutsceneViewed_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isPerfect_ ;
+      /**
+       * <code>bool is_perfect = 13;</code>
+       * @return The isPerfect.
+       */
+      @java.lang.Override
+      public boolean getIsPerfect() {
+        return isPerfect_;
+      }
+      /**
+       * <code>bool is_perfect = 13;</code>
+       * @param value The isPerfect to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsPerfect(boolean value) {
+
+        isPerfect_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool _is_cutscene_viewed = 7;</code>
+       * <code>bool is_perfect = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsCutsceneViewed() {
+      public Builder clearIsPerfect() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        IsCutsceneViewed_ = false;
+        isPerfect_ = false;
         onChanged();
         return this;
       }
@@ -556,8 +556,8 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_BladeHeartLevelInfo.proto\"G\n\024_BladeHe" +
-      "artLevelInfo\022\022\n\nis_perfect\030\014 \001(\010\022\033\n\023_is_" +
-      "cutscene_viewed\030\007 \001(\010B\033\n\031emu.grasscutter" +
+      "artLevelInfo\022\033\n\023_is_cutscene_viewed\030\003 \001(" +
+      "\010\022\022\n\nis_perfect\030\r \001(\010B\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -569,7 +569,7 @@ public final class BladeHeartLevelInfo extends com.google.protobuf.GeneratedFile
     internal_static__BladeHeartLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BladeHeartLevelInfo_descriptor,
-        new java.lang.String[] { "IsPerfect", "IsCutsceneViewed", });
+        new java.lang.String[] { "IsCutsceneViewed", "IsPerfect", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

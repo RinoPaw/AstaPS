@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondInterruptDungeon {
+  BeyondInterruptDungeon_BEYOND_INTERRUPT_DUNGEON_NONE = 0;
+  BeyondInterruptDungeon_BEYOND_INTERRUPT_DUNGEON_SERVER_LIMIT = 1;
+  BeyondInterruptDungeon_BEYOND_INTERRUPT_DUNGEON_PENALTY_SCORE = 2;
+  BeyondInterruptDungeon_BEYOND_INTERRUPT_DUNGEON_SERVER_MEMORY_LIMIT = 3;
+}

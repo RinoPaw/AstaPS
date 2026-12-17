@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "TreasureMapRegionInfo.proto";
+
+message TreasureMapRegionInfoNotify {
+  TreasureMapRegionInfo region_info = 1;
+}

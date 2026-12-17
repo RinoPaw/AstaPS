@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_MirrorWorldSceneDetail.proto";
+
+// CmdId: 4452
+message _MirrorWorldSceneDetailUpdateNotify {
+  _MirrorWorldSceneDetail detail = 13;
+}

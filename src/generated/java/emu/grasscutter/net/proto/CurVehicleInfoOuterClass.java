@@ -31,19 +31,22 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector _vehicle_rot = 6;</code>
-     * @return Whether the vehicleRot field is set.
+     * <code>uint32 entity_id = 1;</code>
+     * @return The entityId.
      */
-    boolean hasVehicleRot();
+    int getEntityId();
+
     /**
-     * <code>.Vector _vehicle_rot = 6;</code>
-     * @return The vehicleRot.
+     * <code>uint32 pos = 2;</code>
+     * @return The pos.
      */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getVehicleRot();
+    int getPos();
+
     /**
-     * <code>.Vector _vehicle_rot = 6;</code>
+     * <code>uint32 gadget_id = 3;</code>
+     * @return The gadgetId.
      */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehicleRotOrBuilder();
+    int getGadgetId();
 
     /**
      * <code>.Vector _vehicle_pos = 4;</code>
@@ -67,22 +70,19 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
     int getVehicleType();
 
     /**
-     * <code>uint32 gadget_id = 3;</code>
-     * @return The gadgetId.
+     * <code>.Vector _vehicle_rot = 6;</code>
+     * @return Whether the vehicleRot field is set.
      */
-    int getGadgetId();
-
+    boolean hasVehicleRot();
     /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
+     * <code>.Vector _vehicle_rot = 6;</code>
+     * @return The vehicleRot.
      */
-    int getEntityId();
-
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getVehicleRot();
     /**
-     * <code>uint32 pos = 2;</code>
-     * @return The pos.
+     * <code>.Vector _vehicle_rot = 6;</code>
      */
-    int getPos();
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehicleRotOrBuilder();
   }
   /**
    * Protobuf type {@code CurVehicleInfo}
@@ -127,30 +127,37 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
     }
 
     private int bitField0_;
-    public static final int _VEHICLE_ROT_FIELD_NUMBER = 6;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector VehicleRot_;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
+    private int entityId_ = 0;
     /**
-     * <code>.Vector _vehicle_rot = 6;</code>
-     * @return Whether the vehicleRot field is set.
+     * <code>uint32 entity_id = 1;</code>
+     * @return The entityId.
      */
     @java.lang.Override
-    public boolean hasVehicleRot() {
-      return ((bitField0_ & 0x00000001) != 0);
+    public int getEntityId() {
+      return entityId_;
     }
+
+    public static final int POS_FIELD_NUMBER = 2;
+    private int pos_ = 0;
     /**
-     * <code>.Vector _vehicle_rot = 6;</code>
-     * @return The vehicleRot.
+     * <code>uint32 pos = 2;</code>
+     * @return The pos.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getVehicleRot() {
-      return VehicleRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
+    public int getPos() {
+      return pos_;
     }
+
+    public static final int GADGET_ID_FIELD_NUMBER = 3;
+    private int gadgetId_ = 0;
     /**
-     * <code>.Vector _vehicle_rot = 6;</code>
+     * <code>uint32 gadget_id = 3;</code>
+     * @return The gadgetId.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehicleRotOrBuilder() {
-      return VehicleRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
+    public int getGadgetId() {
+      return gadgetId_;
     }
 
     public static final int _VEHICLE_POS_FIELD_NUMBER = 4;
@@ -161,7 +168,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
      */
     @java.lang.Override
     public boolean hasVehiclePos() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <code>.Vector _vehicle_pos = 4;</code>
@@ -190,37 +197,30 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
       return VehicleType_;
     }
 
-    public static final int GADGET_ID_FIELD_NUMBER = 3;
-    private int gadgetId_ = 0;
+    public static final int _VEHICLE_ROT_FIELD_NUMBER = 6;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector VehicleRot_;
     /**
-     * <code>uint32 gadget_id = 3;</code>
-     * @return The gadgetId.
+     * <code>.Vector _vehicle_rot = 6;</code>
+     * @return Whether the vehicleRot field is set.
      */
     @java.lang.Override
-    public int getGadgetId() {
-      return gadgetId_;
+    public boolean hasVehicleRot() {
+      return ((bitField0_ & 0x00000002) != 0);
     }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 1;
-    private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
+     * <code>.Vector _vehicle_rot = 6;</code>
+     * @return The vehicleRot.
      */
     @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getVehicleRot() {
+      return VehicleRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
     }
-
-    public static final int POS_FIELD_NUMBER = 2;
-    private int pos_ = 0;
     /**
-     * <code>uint32 pos = 2;</code>
-     * @return The pos.
+     * <code>.Vector _vehicle_rot = 6;</code>
      */
     @java.lang.Override
-    public int getPos() {
-      return pos_;
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehicleRotOrBuilder() {
+      return VehicleRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -246,13 +246,13 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
       if (gadgetId_ != 0) {
         output.writeUInt32(3, gadgetId_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(4, getVehiclePos());
       }
       if (VehicleType_ != 0) {
         output.writeUInt32(5, VehicleType_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(6, getVehicleRot());
       }
       getUnknownFields().writeTo(output);
@@ -271,7 +271,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, gadgetId_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getVehiclePos());
       }
@@ -279,7 +279,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, VehicleType_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, getVehicleRot());
       }
@@ -307,11 +307,12 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.CurVehicleInfoOuterClass.CurVehicleInfo other = (emu.grasscutter.net.proto.CurVehicleInfoOuterClass.CurVehicleInfo) obj;
 
-      if (hasVehicleRot() != other.hasVehicleRot()) return false;
-      if (hasVehicleRot()) {
-        if (!getVehicleRot()
-            .equals(other.getVehicleRot())) return false;
-      }
+      if (getEntityId()
+          != other.getEntityId()) return false;
+      if (getPos()
+          != other.getPos()) return false;
+      if (getGadgetId()
+          != other.getGadgetId()) return false;
       if (hasVehiclePos() != other.hasVehiclePos()) return false;
       if (hasVehiclePos()) {
         if (!getVehiclePos()
@@ -319,12 +320,11 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
       }
       if (getVehicleType()
           != other.getVehicleType()) return false;
-      if (getGadgetId()
-          != other.getGadgetId()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
-      if (getPos()
-          != other.getPos()) return false;
+      if (hasVehicleRot() != other.hasVehicleRot()) return false;
+      if (hasVehicleRot()) {
+        if (!getVehicleRot()
+            .equals(other.getVehicleRot())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -336,22 +336,22 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasVehicleRot()) {
-        hash = (37 * hash) + _VEHICLE_ROT_FIELD_NUMBER;
-        hash = (53 * hash) + getVehicleRot().hashCode();
-      }
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
+      hash = (37 * hash) + POS_FIELD_NUMBER;
+      hash = (53 * hash) + getPos();
+      hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGadgetId();
       if (hasVehiclePos()) {
         hash = (37 * hash) + _VEHICLE_POS_FIELD_NUMBER;
         hash = (53 * hash) + getVehiclePos().hashCode();
       }
       hash = (37 * hash) + _VEHICLE_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getVehicleType();
-      hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGadgetId();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + POS_FIELD_NUMBER;
-      hash = (53 * hash) + getPos();
+      if (hasVehicleRot()) {
+        hash = (37 * hash) + _VEHICLE_ROT_FIELD_NUMBER;
+        hash = (53 * hash) + getVehicleRot().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -482,28 +482,28 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetVehicleRotFieldBuilder();
           internalGetVehiclePosFieldBuilder();
+          internalGetVehicleRotFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        VehicleRot_ = null;
-        if (VehicleRotBuilder_ != null) {
-          VehicleRotBuilder_.dispose();
-          VehicleRotBuilder_ = null;
-        }
+        entityId_ = 0;
+        pos_ = 0;
+        gadgetId_ = 0;
         VehiclePos_ = null;
         if (VehiclePosBuilder_ != null) {
           VehiclePosBuilder_.dispose();
           VehiclePosBuilder_ = null;
         }
         VehicleType_ = 0;
-        gadgetId_ = 0;
-        entityId_ = 0;
-        pos_ = 0;
+        VehicleRot_ = null;
+        if (VehicleRotBuilder_ != null) {
+          VehicleRotBuilder_.dispose();
+          VehicleRotBuilder_ = null;
+        }
         return this;
       }
 
@@ -537,30 +537,30 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
 
       private void buildPartial0(emu.grasscutter.net.proto.CurVehicleInfoOuterClass.CurVehicleInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.VehicleRot_ = VehicleRotBuilder_ == null
-              ? VehicleRot_
-              : VehicleRotBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.pos_ = pos_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.gadgetId_ = gadgetId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.VehiclePos_ = VehiclePosBuilder_ == null
               ? VehiclePos_
               : VehiclePosBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.VehicleType_ = VehicleType_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.gadgetId_ = gadgetId_;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.entityId_ = entityId_;
+          result.VehicleType_ = VehicleType_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.pos_ = pos_;
+          result.VehicleRot_ = VehicleRotBuilder_ == null
+              ? VehicleRot_
+              : VehicleRotBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -577,8 +577,14 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CurVehicleInfoOuterClass.CurVehicleInfo other) {
         if (other == emu.grasscutter.net.proto.CurVehicleInfoOuterClass.CurVehicleInfo.getDefaultInstance()) return this;
-        if (other.hasVehicleRot()) {
-          mergeVehicleRot(other.getVehicleRot());
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
+        if (other.getPos() != 0) {
+          setPos(other.getPos());
+        }
+        if (other.getGadgetId() != 0) {
+          setGadgetId(other.getGadgetId());
         }
         if (other.hasVehiclePos()) {
           mergeVehiclePos(other.getVehiclePos());
@@ -586,14 +592,8 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
         if (other.getVehicleType() != 0) {
           setVehicleType(other.getVehicleType());
         }
-        if (other.getGadgetId() != 0) {
-          setGadgetId(other.getGadgetId());
-        }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
-        }
-        if (other.getPos() != 0) {
-          setPos(other.getPos());
+        if (other.hasVehicleRot()) {
+          mergeVehicleRot(other.getVehicleRot());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -621,36 +621,36 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
                 break;
               case 8: {
                 entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 pos_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 gadgetId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
                 input.readMessage(
                     internalGetVehiclePosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 40: {
                 VehicleType_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 50: {
                 input.readMessage(
                     internalGetVehicleRotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 50
               default: {
@@ -670,123 +670,100 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector VehicleRot_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> VehicleRotBuilder_;
+      private int entityId_ ;
       /**
-       * <code>.Vector _vehicle_rot = 6;</code>
-       * @return Whether the vehicleRot field is set.
+       * <code>uint32 entity_id = 1;</code>
+       * @return The entityId.
        */
-      public boolean hasVehicleRot() {
-        return ((bitField0_ & 0x00000001) != 0);
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
       }
       /**
-       * <code>.Vector _vehicle_rot = 6;</code>
-       * @return The vehicleRot.
+       * <code>uint32 entity_id = 1;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getVehicleRot() {
-        if (VehicleRotBuilder_ == null) {
-          return VehicleRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
-        } else {
-          return VehicleRotBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector _vehicle_rot = 6;</code>
-       */
-      public Builder setVehicleRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (VehicleRotBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          VehicleRot_ = value;
-        } else {
-          VehicleRotBuilder_.setMessage(value);
-        }
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector _vehicle_rot = 6;</code>
+       * <code>uint32 entity_id = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setVehicleRot(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (VehicleRotBuilder_ == null) {
-          VehicleRot_ = builderForValue.build();
-        } else {
-          VehicleRotBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector _vehicle_rot = 6;</code>
-       */
-      public Builder mergeVehicleRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (VehicleRotBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            VehicleRot_ != null &&
-            VehicleRot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getVehicleRotBuilder().mergeFrom(value);
-          } else {
-            VehicleRot_ = value;
-          }
-        } else {
-          VehicleRotBuilder_.mergeFrom(value);
-        }
-        if (VehicleRot_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector _vehicle_rot = 6;</code>
-       */
-      public Builder clearVehicleRot() {
+      public Builder clearEntityId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        VehicleRot_ = null;
-        if (VehicleRotBuilder_ != null) {
-          VehicleRotBuilder_.dispose();
-          VehicleRotBuilder_ = null;
-        }
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pos_ ;
+      /**
+       * <code>uint32 pos = 2;</code>
+       * @return The pos.
+       */
+      @java.lang.Override
+      public int getPos() {
+        return pos_;
+      }
+      /**
+       * <code>uint32 pos = 2;</code>
+       * @param value The pos to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPos(int value) {
+
+        pos_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector _vehicle_rot = 6;</code>
+       * <code>uint32 pos = 2;</code>
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getVehicleRotBuilder() {
-        bitField0_ |= 0x00000001;
+      public Builder clearPos() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pos_ = 0;
         onChanged();
-        return internalGetVehicleRotFieldBuilder().getBuilder();
+        return this;
+      }
+
+      private int gadgetId_ ;
+      /**
+       * <code>uint32 gadget_id = 3;</code>
+       * @return The gadgetId.
+       */
+      @java.lang.Override
+      public int getGadgetId() {
+        return gadgetId_;
       }
       /**
-       * <code>.Vector _vehicle_rot = 6;</code>
+       * <code>uint32 gadget_id = 3;</code>
+       * @param value The gadgetId to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehicleRotOrBuilder() {
-        if (VehicleRotBuilder_ != null) {
-          return VehicleRotBuilder_.getMessageOrBuilder();
-        } else {
-          return VehicleRot_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
-        }
+      public Builder setGadgetId(int value) {
+
+        gadgetId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
       }
       /**
-       * <code>.Vector _vehicle_rot = 6;</code>
+       * <code>uint32 gadget_id = 3;</code>
+       * @return This builder for chaining.
        */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetVehicleRotFieldBuilder() {
-        if (VehicleRotBuilder_ == null) {
-          VehicleRotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getVehicleRot(),
-                  getParentForChildren(),
-                  isClean());
-          VehicleRot_ = null;
-        }
-        return VehicleRotBuilder_;
+      public Builder clearGadgetId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        gadgetId_ = 0;
+        onChanged();
+        return this;
       }
 
       private emu.grasscutter.net.proto.VectorOuterClass.Vector VehiclePos_;
@@ -797,7 +774,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
        * @return Whether the vehiclePos field is set.
        */
       public boolean hasVehiclePos() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <code>.Vector _vehicle_pos = 4;</code>
@@ -820,7 +797,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
         } else {
           VehiclePosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -834,7 +811,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
         } else {
           VehiclePosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -843,7 +820,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
        */
       public Builder mergeVehiclePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (VehiclePosBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             VehiclePos_ != null &&
             VehiclePos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getVehiclePosBuilder().mergeFrom(value);
@@ -854,7 +831,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
           VehiclePosBuilder_.mergeFrom(value);
         }
         if (VehiclePos_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
@@ -863,7 +840,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
        * <code>.Vector _vehicle_pos = 4;</code>
        */
       public Builder clearVehiclePos() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         VehiclePos_ = null;
         if (VehiclePosBuilder_ != null) {
           VehiclePosBuilder_.dispose();
@@ -876,7 +853,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
        * <code>.Vector _vehicle_pos = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getVehiclePosBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetVehiclePosFieldBuilder().getBuilder();
       }
@@ -925,7 +902,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
       public Builder setVehicleType(int value) {
 
         VehicleType_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -934,106 +911,129 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearVehicleType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         VehicleType_ = 0;
         onChanged();
         return this;
       }
 
-      private int gadgetId_ ;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector VehicleRot_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> VehicleRotBuilder_;
       /**
-       * <code>uint32 gadget_id = 3;</code>
-       * @return The gadgetId.
+       * <code>.Vector _vehicle_rot = 6;</code>
+       * @return Whether the vehicleRot field is set.
        */
-      @java.lang.Override
-      public int getGadgetId() {
-        return gadgetId_;
+      public boolean hasVehicleRot() {
+        return ((bitField0_ & 0x00000020) != 0);
       }
       /**
-       * <code>uint32 gadget_id = 3;</code>
-       * @param value The gadgetId to set.
-       * @return This builder for chaining.
+       * <code>.Vector _vehicle_rot = 6;</code>
+       * @return The vehicleRot.
        */
-      public Builder setGadgetId(int value) {
-
-        gadgetId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getVehicleRot() {
+        if (VehicleRotBuilder_ == null) {
+          return VehicleRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
+        } else {
+          return VehicleRotBuilder_.getMessage();
+        }
       }
       /**
-       * <code>uint32 gadget_id = 3;</code>
-       * @return This builder for chaining.
+       * <code>.Vector _vehicle_rot = 6;</code>
        */
-      public Builder clearGadgetId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        gadgetId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int pos_ ;
-      /**
-       * <code>uint32 pos = 2;</code>
-       * @return The pos.
-       */
-      @java.lang.Override
-      public int getPos() {
-        return pos_;
-      }
-      /**
-       * <code>uint32 pos = 2;</code>
-       * @param value The pos to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPos(int value) {
-
-        pos_ = value;
+      public Builder setVehicleRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (VehicleRotBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          VehicleRot_ = value;
+        } else {
+          VehicleRotBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 pos = 2;</code>
-       * @return This builder for chaining.
+       * <code>.Vector _vehicle_rot = 6;</code>
        */
-      public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        pos_ = 0;
+      public Builder setVehicleRot(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (VehicleRotBuilder_ == null) {
+          VehicleRot_ = builderForValue.build();
+        } else {
+          VehicleRotBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.Vector _vehicle_rot = 6;</code>
+       */
+      public Builder mergeVehicleRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (VehicleRotBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            VehicleRot_ != null &&
+            VehicleRot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getVehicleRotBuilder().mergeFrom(value);
+          } else {
+            VehicleRot_ = value;
+          }
+        } else {
+          VehicleRotBuilder_.mergeFrom(value);
+        }
+        if (VehicleRot_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector _vehicle_rot = 6;</code>
+       */
+      public Builder clearVehicleRot() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        VehicleRot_ = null;
+        if (VehicleRotBuilder_ != null) {
+          VehicleRotBuilder_.dispose();
+          VehicleRotBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector _vehicle_rot = 6;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getVehicleRotBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return internalGetVehicleRotFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector _vehicle_rot = 6;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getVehicleRotOrBuilder() {
+        if (VehicleRotBuilder_ != null) {
+          return VehicleRotBuilder_.getMessageOrBuilder();
+        } else {
+          return VehicleRot_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : VehicleRot_;
+        }
+      }
+      /**
+       * <code>.Vector _vehicle_rot = 6;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetVehicleRotFieldBuilder() {
+        if (VehicleRotBuilder_ == null) {
+          VehicleRotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getVehicleRot(),
+                  getParentForChildren(),
+                  isClean());
+          VehicleRot_ = null;
+        }
+        return VehicleRotBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:CurVehicleInfo)
@@ -1102,10 +1102,10 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024CurVehicleInfo.proto\032\014Vector.proto\"\230\001\n" +
-      "\016CurVehicleInfo\022\035\n\014_vehicle_rot\030\006 \001(\0132\007." +
-      "Vector\022\035\n\014_vehicle_pos\030\004 \001(\0132\007.Vector\022\025\n" +
-      "\r_vehicle_type\030\005 \001(\r\022\021\n\tgadget_id\030\003 \001(\r\022" +
-      "\021\n\tentity_id\030\001 \001(\r\022\013\n\003pos\030\002 \001(\rB\033\n\031emu.g" +
+      "\016CurVehicleInfo\022\021\n\tentity_id\030\001 \001(\r\022\013\n\003po" +
+      "s\030\002 \001(\r\022\021\n\tgadget_id\030\003 \001(\r\022\035\n\014_vehicle_p" +
+      "os\030\004 \001(\0132\007.Vector\022\025\n\r_vehicle_type\030\005 \001(\r" +
+      "\022\035\n\014_vehicle_rot\030\006 \001(\0132\007.VectorB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1118,7 +1118,7 @@ public final class CurVehicleInfoOuterClass extends com.google.protobuf.Generate
     internal_static_CurVehicleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CurVehicleInfo_descriptor,
-        new java.lang.String[] { "VehicleRot", "VehiclePos", "VehicleType", "GadgetId", "EntityId", "Pos", });
+        new java.lang.String[] { "EntityId", "Pos", "GadgetId", "VehiclePos", "VehicleType", "VehicleRot", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

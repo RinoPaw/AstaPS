@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AJNIOEOHFLJ.proto";
+import "Vector.proto";
+
+message _AddInfo {
+  int32 id = 2;
+  int32 area = 3;
+  int32 MHMIIBJMLMN = 5;
+  Vector MEHFJKDHGIB = 6;
+  int32 PFDIEHHKKGM = 10;
+  Vector start_pos = 12;
+  int32 width = 14;
+  AJNIOEOHFLJ NOIMEEMBFBK = 15;
+}

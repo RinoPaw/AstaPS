@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondGiftData.proto";
+import "FriendBrief.proto";
+
+// CmdId: 21498
+message BeyondGiftHistoryRsp {
+  uint32 param = 1;
+  BeyondGiftData gift_data = 7;
+  FriendBrief brief = 9;
+  int32 retcode = 12;
+}

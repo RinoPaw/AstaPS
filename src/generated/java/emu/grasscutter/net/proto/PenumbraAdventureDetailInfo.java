@@ -31,49 +31,64 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-     * @return Whether the cLJOHONMNEH field is set.
+     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+     * @return Whether the targetShootingInfo field is set.
      */
-    boolean hasCLJOHONMNEH();
+    boolean hasTargetShootingInfo();
     /**
-     * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-     * @return The cLJOHONMNEH.
+     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
+     * @return The targetShootingInfo.
      */
-    emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD getCLJOHONMNEH();
+    emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo getTargetShootingInfo();
     /**
-     * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
+     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
      */
-    emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPDOrBuilder getCLJOHONMNEHOrBuilder();
+    emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfoOrBuilder getTargetShootingInfoOrBuilder();
 
     /**
-     * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-     * @return Whether the lLHAEBMBODJ field is set.
+     * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+     * @return Whether the iCKPEEGMNMG field is set.
      */
-    boolean hasLLHAEBMBODJ();
+    boolean hasICKPEEGMNMG();
     /**
-     * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-     * @return The lLHAEBMBODJ.
+     * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+     * @return The iCKPEEGMNMG.
      */
-    emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM getLLHAEBMBODJ();
+    emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF getICKPEEGMNMG();
     /**
-     * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
+     * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
      */
-    emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGMOrBuilder getLLHAEBMBODJOrBuilder();
+    emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIFOrBuilder getICKPEEGMNMGOrBuilder();
 
     /**
-     * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-     * @return Whether the fBHDPNAJDJO field is set.
+     * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+     * @return Whether the aNEMPDFAFEL field is set.
      */
-    boolean hasFBHDPNAJDJO();
+    boolean hasANEMPDFAFEL();
     /**
-     * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-     * @return The fBHDPNAJDJO.
+     * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+     * @return The aNEMPDFAFEL.
      */
-    emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI getFBHDPNAJDJO();
+    emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO getANEMPDFAFEL();
     /**
-     * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
+     * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
      */
-    emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINIOrBuilder getFBHDPNAJDJOOrBuilder();
+    emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMOOrBuilder getANEMPDFAFELOrBuilder();
+
+    /**
+     * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+     * @return Whether the oDLONAFHMIH field is set.
+     */
+    boolean hasODLONAFHMIH();
+    /**
+     * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+     * @return The oDLONAFHMIH.
+     */
+    emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL getODLONAFHMIH();
+    /**
+     * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+     */
+    emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNLOrBuilder getODLONAFHMIHOrBuilder();
 
     /**
      * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
@@ -89,21 +104,6 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
      * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
      */
     emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder();
-
-    /**
-     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
-     * @return Whether the targetShootingInfo field is set.
-     */
-    boolean hasTargetShootingInfo();
-    /**
-     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
-     * @return The targetShootingInfo.
-     */
-    emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo getTargetShootingInfo();
-    /**
-     * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
-     */
-    emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfoOrBuilder getTargetShootingInfoOrBuilder();
   }
   /**
    * Protobuf type {@code _PenumbraAdventureDetailInfo}
@@ -148,110 +148,6 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int CLJOHONMNEH_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD cLJOHONMNEH_;
-    /**
-     * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-     * @return Whether the cLJOHONMNEH field is set.
-     */
-    @java.lang.Override
-    public boolean hasCLJOHONMNEH() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-     * @return The cLJOHONMNEH.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD getCLJOHONMNEH() {
-      return cLJOHONMNEH_ == null ? emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.getDefaultInstance() : cLJOHONMNEH_;
-    }
-    /**
-     * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPDOrBuilder getCLJOHONMNEHOrBuilder() {
-      return cLJOHONMNEH_ == null ? emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.getDefaultInstance() : cLJOHONMNEH_;
-    }
-
-    public static final int LLHAEBMBODJ_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM lLHAEBMBODJ_;
-    /**
-     * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-     * @return Whether the lLHAEBMBODJ field is set.
-     */
-    @java.lang.Override
-    public boolean hasLLHAEBMBODJ() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-     * @return The lLHAEBMBODJ.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM getLLHAEBMBODJ() {
-      return lLHAEBMBODJ_ == null ? emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.getDefaultInstance() : lLHAEBMBODJ_;
-    }
-    /**
-     * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGMOrBuilder getLLHAEBMBODJOrBuilder() {
-      return lLHAEBMBODJ_ == null ? emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.getDefaultInstance() : lLHAEBMBODJ_;
-    }
-
-    public static final int FBHDPNAJDJO_FIELD_NUMBER = 20002;
-    private emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI fBHDPNAJDJO_;
-    /**
-     * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-     * @return Whether the fBHDPNAJDJO field is set.
-     */
-    @java.lang.Override
-    public boolean hasFBHDPNAJDJO() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-     * @return The fBHDPNAJDJO.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI getFBHDPNAJDJO() {
-      return fBHDPNAJDJO_ == null ? emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.getDefaultInstance() : fBHDPNAJDJO_;
-    }
-    /**
-     * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINIOrBuilder getFBHDPNAJDJOOrBuilder() {
-      return fBHDPNAJDJO_ == null ? emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.getDefaultInstance() : fBHDPNAJDJO_;
-    }
-
-    public static final int _FLIGHT_GEAR_INFO_FIELD_NUMBER = 5;
-    private emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo FlightGearInfo_;
-    /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-     * @return Whether the flightGearInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasFlightGearInfo() {
-      return ((bitField0_ & 0x00000008) != 0);
-    }
-    /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-     * @return The flightGearInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo getFlightGearInfo() {
-      return FlightGearInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
-    }
-    /**
-     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder() {
-      return FlightGearInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
-    }
-
     public static final int _TARGET_SHOOTING_INFO_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo TargetShootingInfo_;
     /**
@@ -260,7 +156,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
      */
     @java.lang.Override
     public boolean hasTargetShootingInfo() {
-      return ((bitField0_ & 0x00000010) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
@@ -278,6 +174,110 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       return TargetShootingInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo.getDefaultInstance() : TargetShootingInfo_;
     }
 
+    public static final int ICKPEEGMNMG_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF iCKPEEGMNMG_;
+    /**
+     * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+     * @return Whether the iCKPEEGMNMG field is set.
+     */
+    @java.lang.Override
+    public boolean hasICKPEEGMNMG() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+     * @return The iCKPEEGMNMG.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF getICKPEEGMNMG() {
+      return iCKPEEGMNMG_ == null ? emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.getDefaultInstance() : iCKPEEGMNMG_;
+    }
+    /**
+     * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIFOrBuilder getICKPEEGMNMGOrBuilder() {
+      return iCKPEEGMNMG_ == null ? emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.getDefaultInstance() : iCKPEEGMNMG_;
+    }
+
+    public static final int ANEMPDFAFEL_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO aNEMPDFAFEL_;
+    /**
+     * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+     * @return Whether the aNEMPDFAFEL field is set.
+     */
+    @java.lang.Override
+    public boolean hasANEMPDFAFEL() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+     * @return The aNEMPDFAFEL.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO getANEMPDFAFEL() {
+      return aNEMPDFAFEL_ == null ? emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.getDefaultInstance() : aNEMPDFAFEL_;
+    }
+    /**
+     * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMOOrBuilder getANEMPDFAFELOrBuilder() {
+      return aNEMPDFAFEL_ == null ? emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.getDefaultInstance() : aNEMPDFAFEL_;
+    }
+
+    public static final int ODLONAFHMIH_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL oDLONAFHMIH_;
+    /**
+     * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+     * @return Whether the oDLONAFHMIH field is set.
+     */
+    @java.lang.Override
+    public boolean hasODLONAFHMIH() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+     * @return The oDLONAFHMIH.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL getODLONAFHMIH() {
+      return oDLONAFHMIH_ == null ? emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.getDefaultInstance() : oDLONAFHMIH_;
+    }
+    /**
+     * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNLOrBuilder getODLONAFHMIHOrBuilder() {
+      return oDLONAFHMIH_ == null ? emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.getDefaultInstance() : oDLONAFHMIH_;
+    }
+
+    public static final int _FLIGHT_GEAR_INFO_FIELD_NUMBER = 5;
+    private emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo FlightGearInfo_;
+    /**
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+     * @return Whether the flightGearInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasFlightGearInfo() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+     * @return The flightGearInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo getFlightGearInfo() {
+      return FlightGearInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
+    }
+    /**
+     * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder() {
+      return FlightGearInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -292,44 +292,44 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(1, getTargetShootingInfo());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(5, getFlightGearInfo());
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getCLJOHONMNEH());
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getLLHAEBMBODJ());
+        output.writeMessage(2, getICKPEEGMNMG());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(20002, getFBHDPNAJDJO());
+        output.writeMessage(3, getANEMPDFAFEL());
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(4, getODLONAFHMIH());
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeMessage(5, getFlightGearInfo());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getTargetShootingInfo());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getFlightGearInfo());
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getCLJOHONMNEH());
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getLLHAEBMBODJ());
+          .computeMessageSize(2, getICKPEEGMNMG());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20002, getFBHDPNAJDJO());
+          .computeMessageSize(3, getANEMPDFAFEL());
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getODLONAFHMIH());
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, getFlightGearInfo());
       }
       return size;
     }
@@ -355,30 +355,30 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.PenumbraAdventureDetailInfo._PenumbraAdventureDetailInfo other = (emu.grasscutter.net.proto.PenumbraAdventureDetailInfo._PenumbraAdventureDetailInfo) obj;
 
-      if (hasCLJOHONMNEH() != other.hasCLJOHONMNEH()) return false;
-      if (hasCLJOHONMNEH()) {
-        if (!getCLJOHONMNEH()
-            .equals(other.getCLJOHONMNEH())) return false;
+      if (hasTargetShootingInfo() != other.hasTargetShootingInfo()) return false;
+      if (hasTargetShootingInfo()) {
+        if (!getTargetShootingInfo()
+            .equals(other.getTargetShootingInfo())) return false;
       }
-      if (hasLLHAEBMBODJ() != other.hasLLHAEBMBODJ()) return false;
-      if (hasLLHAEBMBODJ()) {
-        if (!getLLHAEBMBODJ()
-            .equals(other.getLLHAEBMBODJ())) return false;
+      if (hasICKPEEGMNMG() != other.hasICKPEEGMNMG()) return false;
+      if (hasICKPEEGMNMG()) {
+        if (!getICKPEEGMNMG()
+            .equals(other.getICKPEEGMNMG())) return false;
       }
-      if (hasFBHDPNAJDJO() != other.hasFBHDPNAJDJO()) return false;
-      if (hasFBHDPNAJDJO()) {
-        if (!getFBHDPNAJDJO()
-            .equals(other.getFBHDPNAJDJO())) return false;
+      if (hasANEMPDFAFEL() != other.hasANEMPDFAFEL()) return false;
+      if (hasANEMPDFAFEL()) {
+        if (!getANEMPDFAFEL()
+            .equals(other.getANEMPDFAFEL())) return false;
+      }
+      if (hasODLONAFHMIH() != other.hasODLONAFHMIH()) return false;
+      if (hasODLONAFHMIH()) {
+        if (!getODLONAFHMIH()
+            .equals(other.getODLONAFHMIH())) return false;
       }
       if (hasFlightGearInfo() != other.hasFlightGearInfo()) return false;
       if (hasFlightGearInfo()) {
         if (!getFlightGearInfo()
             .equals(other.getFlightGearInfo())) return false;
-      }
-      if (hasTargetShootingInfo() != other.hasTargetShootingInfo()) return false;
-      if (hasTargetShootingInfo()) {
-        if (!getTargetShootingInfo()
-            .equals(other.getTargetShootingInfo())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -391,25 +391,25 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasCLJOHONMNEH()) {
-        hash = (37 * hash) + CLJOHONMNEH_FIELD_NUMBER;
-        hash = (53 * hash) + getCLJOHONMNEH().hashCode();
+      if (hasTargetShootingInfo()) {
+        hash = (37 * hash) + _TARGET_SHOOTING_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getTargetShootingInfo().hashCode();
       }
-      if (hasLLHAEBMBODJ()) {
-        hash = (37 * hash) + LLHAEBMBODJ_FIELD_NUMBER;
-        hash = (53 * hash) + getLLHAEBMBODJ().hashCode();
+      if (hasICKPEEGMNMG()) {
+        hash = (37 * hash) + ICKPEEGMNMG_FIELD_NUMBER;
+        hash = (53 * hash) + getICKPEEGMNMG().hashCode();
       }
-      if (hasFBHDPNAJDJO()) {
-        hash = (37 * hash) + FBHDPNAJDJO_FIELD_NUMBER;
-        hash = (53 * hash) + getFBHDPNAJDJO().hashCode();
+      if (hasANEMPDFAFEL()) {
+        hash = (37 * hash) + ANEMPDFAFEL_FIELD_NUMBER;
+        hash = (53 * hash) + getANEMPDFAFEL().hashCode();
+      }
+      if (hasODLONAFHMIH()) {
+        hash = (37 * hash) + ODLONAFHMIH_FIELD_NUMBER;
+        hash = (53 * hash) + getODLONAFHMIH().hashCode();
       }
       if (hasFlightGearInfo()) {
         hash = (37 * hash) + _FLIGHT_GEAR_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getFlightGearInfo().hashCode();
-      }
-      if (hasTargetShootingInfo()) {
-        hash = (37 * hash) + _TARGET_SHOOTING_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getTargetShootingInfo().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -541,41 +541,41 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetCLJOHONMNEHFieldBuilder();
-          internalGetLLHAEBMBODJFieldBuilder();
-          internalGetFBHDPNAJDJOFieldBuilder();
-          internalGetFlightGearInfoFieldBuilder();
           internalGetTargetShootingInfoFieldBuilder();
+          internalGetICKPEEGMNMGFieldBuilder();
+          internalGetANEMPDFAFELFieldBuilder();
+          internalGetODLONAFHMIHFieldBuilder();
+          internalGetFlightGearInfoFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cLJOHONMNEH_ = null;
-        if (cLJOHONMNEHBuilder_ != null) {
-          cLJOHONMNEHBuilder_.dispose();
-          cLJOHONMNEHBuilder_ = null;
+        TargetShootingInfo_ = null;
+        if (TargetShootingInfoBuilder_ != null) {
+          TargetShootingInfoBuilder_.dispose();
+          TargetShootingInfoBuilder_ = null;
         }
-        lLHAEBMBODJ_ = null;
-        if (lLHAEBMBODJBuilder_ != null) {
-          lLHAEBMBODJBuilder_.dispose();
-          lLHAEBMBODJBuilder_ = null;
+        iCKPEEGMNMG_ = null;
+        if (iCKPEEGMNMGBuilder_ != null) {
+          iCKPEEGMNMGBuilder_.dispose();
+          iCKPEEGMNMGBuilder_ = null;
         }
-        fBHDPNAJDJO_ = null;
-        if (fBHDPNAJDJOBuilder_ != null) {
-          fBHDPNAJDJOBuilder_.dispose();
-          fBHDPNAJDJOBuilder_ = null;
+        aNEMPDFAFEL_ = null;
+        if (aNEMPDFAFELBuilder_ != null) {
+          aNEMPDFAFELBuilder_.dispose();
+          aNEMPDFAFELBuilder_ = null;
+        }
+        oDLONAFHMIH_ = null;
+        if (oDLONAFHMIHBuilder_ != null) {
+          oDLONAFHMIHBuilder_.dispose();
+          oDLONAFHMIHBuilder_ = null;
         }
         FlightGearInfo_ = null;
         if (FlightGearInfoBuilder_ != null) {
           FlightGearInfoBuilder_.dispose();
           FlightGearInfoBuilder_ = null;
-        }
-        TargetShootingInfo_ = null;
-        if (TargetShootingInfoBuilder_ != null) {
-          TargetShootingInfoBuilder_.dispose();
-          TargetShootingInfoBuilder_ = null;
         }
         return this;
       }
@@ -612,33 +612,33 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.cLJOHONMNEH_ = cLJOHONMNEHBuilder_ == null
-              ? cLJOHONMNEH_
-              : cLJOHONMNEHBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lLHAEBMBODJ_ = lLHAEBMBODJBuilder_ == null
-              ? lLHAEBMBODJ_
-              : lLHAEBMBODJBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.fBHDPNAJDJO_ = fBHDPNAJDJOBuilder_ == null
-              ? fBHDPNAJDJO_
-              : fBHDPNAJDJOBuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.FlightGearInfo_ = FlightGearInfoBuilder_ == null
-              ? FlightGearInfo_
-              : FlightGearInfoBuilder_.build();
-          to_bitField0_ |= 0x00000008;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.TargetShootingInfo_ = TargetShootingInfoBuilder_ == null
               ? TargetShootingInfo_
               : TargetShootingInfoBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.iCKPEEGMNMG_ = iCKPEEGMNMGBuilder_ == null
+              ? iCKPEEGMNMG_
+              : iCKPEEGMNMGBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.aNEMPDFAFEL_ = aNEMPDFAFELBuilder_ == null
+              ? aNEMPDFAFEL_
+              : aNEMPDFAFELBuilder_.build();
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.oDLONAFHMIH_ = oDLONAFHMIHBuilder_ == null
+              ? oDLONAFHMIH_
+              : oDLONAFHMIHBuilder_.build();
+          to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.FlightGearInfo_ = FlightGearInfoBuilder_ == null
+              ? FlightGearInfo_
+              : FlightGearInfoBuilder_.build();
           to_bitField0_ |= 0x00000010;
         }
         result.bitField0_ |= to_bitField0_;
@@ -656,20 +656,20 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PenumbraAdventureDetailInfo._PenumbraAdventureDetailInfo other) {
         if (other == emu.grasscutter.net.proto.PenumbraAdventureDetailInfo._PenumbraAdventureDetailInfo.getDefaultInstance()) return this;
-        if (other.hasCLJOHONMNEH()) {
-          mergeCLJOHONMNEH(other.getCLJOHONMNEH());
+        if (other.hasTargetShootingInfo()) {
+          mergeTargetShootingInfo(other.getTargetShootingInfo());
         }
-        if (other.hasLLHAEBMBODJ()) {
-          mergeLLHAEBMBODJ(other.getLLHAEBMBODJ());
+        if (other.hasICKPEEGMNMG()) {
+          mergeICKPEEGMNMG(other.getICKPEEGMNMG());
         }
-        if (other.hasFBHDPNAJDJO()) {
-          mergeFBHDPNAJDJO(other.getFBHDPNAJDJO());
+        if (other.hasANEMPDFAFEL()) {
+          mergeANEMPDFAFEL(other.getANEMPDFAFEL());
+        }
+        if (other.hasODLONAFHMIH()) {
+          mergeODLONAFHMIH(other.getODLONAFHMIH());
         }
         if (other.hasFlightGearInfo()) {
           mergeFlightGearInfo(other.getFlightGearInfo());
-        }
-        if (other.hasTargetShootingInfo()) {
-          mergeTargetShootingInfo(other.getTargetShootingInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -699,37 +699,37 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
                 input.readMessage(
                     internalGetTargetShootingInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
+              case 18: {
+                input.readMessage(
+                    internalGetICKPEEGMNMGFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                input.readMessage(
+                    internalGetANEMPDFAFELFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                input.readMessage(
+                    internalGetODLONAFHMIHFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
               case 42: {
                 input.readMessage(
                     internalGetFlightGearInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
-              case 160002: {
-                input.readMessage(
-                    internalGetCLJOHONMNEHFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160002
-              case 160010: {
-                input.readMessage(
-                    internalGetLLHAEBMBODJFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160010
-              case 160018: {
-                input.readMessage(
-                    internalGetFBHDPNAJDJOFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -747,482 +747,6 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD cLJOHONMNEH_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD, emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.Builder, emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPDOrBuilder> cLJOHONMNEHBuilder_;
-      /**
-       * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-       * @return Whether the cLJOHONMNEH field is set.
-       */
-      public boolean hasCLJOHONMNEH() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-       * @return The cLJOHONMNEH.
-       */
-      public emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD getCLJOHONMNEH() {
-        if (cLJOHONMNEHBuilder_ == null) {
-          return cLJOHONMNEH_ == null ? emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.getDefaultInstance() : cLJOHONMNEH_;
-        } else {
-          return cLJOHONMNEHBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-       */
-      public Builder setCLJOHONMNEH(emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD value) {
-        if (cLJOHONMNEHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          cLJOHONMNEH_ = value;
-        } else {
-          cLJOHONMNEHBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-       */
-      public Builder setCLJOHONMNEH(
-          emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.Builder builderForValue) {
-        if (cLJOHONMNEHBuilder_ == null) {
-          cLJOHONMNEH_ = builderForValue.build();
-        } else {
-          cLJOHONMNEHBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-       */
-      public Builder mergeCLJOHONMNEH(emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD value) {
-        if (cLJOHONMNEHBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            cLJOHONMNEH_ != null &&
-            cLJOHONMNEH_ != emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.getDefaultInstance()) {
-            getCLJOHONMNEHBuilder().mergeFrom(value);
-          } else {
-            cLJOHONMNEH_ = value;
-          }
-        } else {
-          cLJOHONMNEHBuilder_.mergeFrom(value);
-        }
-        if (cLJOHONMNEH_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-       */
-      public Builder clearCLJOHONMNEH() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        cLJOHONMNEH_ = null;
-        if (cLJOHONMNEHBuilder_ != null) {
-          cLJOHONMNEHBuilder_.dispose();
-          cLJOHONMNEHBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.Builder getCLJOHONMNEHBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetCLJOHONMNEHFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPDOrBuilder getCLJOHONMNEHOrBuilder() {
-        if (cLJOHONMNEHBuilder_ != null) {
-          return cLJOHONMNEHBuilder_.getMessageOrBuilder();
-        } else {
-          return cLJOHONMNEH_ == null ?
-              emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.getDefaultInstance() : cLJOHONMNEH_;
-        }
-      }
-      /**
-       * <code>.APGNMMCFCPD CLJOHONMNEH = 20000;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD, emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.Builder, emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPDOrBuilder> 
-          internalGetCLJOHONMNEHFieldBuilder() {
-        if (cLJOHONMNEHBuilder_ == null) {
-          cLJOHONMNEHBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD, emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPD.Builder, emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.APGNMMCFCPDOrBuilder>(
-                  getCLJOHONMNEH(),
-                  getParentForChildren(),
-                  isClean());
-          cLJOHONMNEH_ = null;
-        }
-        return cLJOHONMNEHBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM lLHAEBMBODJ_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM, emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.Builder, emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGMOrBuilder> lLHAEBMBODJBuilder_;
-      /**
-       * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-       * @return Whether the lLHAEBMBODJ field is set.
-       */
-      public boolean hasLLHAEBMBODJ() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-       * @return The lLHAEBMBODJ.
-       */
-      public emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM getLLHAEBMBODJ() {
-        if (lLHAEBMBODJBuilder_ == null) {
-          return lLHAEBMBODJ_ == null ? emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.getDefaultInstance() : lLHAEBMBODJ_;
-        } else {
-          return lLHAEBMBODJBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-       */
-      public Builder setLLHAEBMBODJ(emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM value) {
-        if (lLHAEBMBODJBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          lLHAEBMBODJ_ = value;
-        } else {
-          lLHAEBMBODJBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-       */
-      public Builder setLLHAEBMBODJ(
-          emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.Builder builderForValue) {
-        if (lLHAEBMBODJBuilder_ == null) {
-          lLHAEBMBODJ_ = builderForValue.build();
-        } else {
-          lLHAEBMBODJBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-       */
-      public Builder mergeLLHAEBMBODJ(emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM value) {
-        if (lLHAEBMBODJBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            lLHAEBMBODJ_ != null &&
-            lLHAEBMBODJ_ != emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.getDefaultInstance()) {
-            getLLHAEBMBODJBuilder().mergeFrom(value);
-          } else {
-            lLHAEBMBODJ_ = value;
-          }
-        } else {
-          lLHAEBMBODJBuilder_.mergeFrom(value);
-        }
-        if (lLHAEBMBODJ_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-       */
-      public Builder clearLLHAEBMBODJ() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        lLHAEBMBODJ_ = null;
-        if (lLHAEBMBODJBuilder_ != null) {
-          lLHAEBMBODJBuilder_.dispose();
-          lLHAEBMBODJBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.Builder getLLHAEBMBODJBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetLLHAEBMBODJFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGMOrBuilder getLLHAEBMBODJOrBuilder() {
-        if (lLHAEBMBODJBuilder_ != null) {
-          return lLHAEBMBODJBuilder_.getMessageOrBuilder();
-        } else {
-          return lLHAEBMBODJ_ == null ?
-              emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.getDefaultInstance() : lLHAEBMBODJ_;
-        }
-      }
-      /**
-       * <code>.GBAOLFCECGM LLHAEBMBODJ = 20001;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM, emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.Builder, emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGMOrBuilder> 
-          internalGetLLHAEBMBODJFieldBuilder() {
-        if (lLHAEBMBODJBuilder_ == null) {
-          lLHAEBMBODJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM, emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGM.Builder, emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.GBAOLFCECGMOrBuilder>(
-                  getLLHAEBMBODJ(),
-                  getParentForChildren(),
-                  isClean());
-          lLHAEBMBODJ_ = null;
-        }
-        return lLHAEBMBODJBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI fBHDPNAJDJO_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI, emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.Builder, emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINIOrBuilder> fBHDPNAJDJOBuilder_;
-      /**
-       * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-       * @return Whether the fBHDPNAJDJO field is set.
-       */
-      public boolean hasFBHDPNAJDJO() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-       * @return The fBHDPNAJDJO.
-       */
-      public emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI getFBHDPNAJDJO() {
-        if (fBHDPNAJDJOBuilder_ == null) {
-          return fBHDPNAJDJO_ == null ? emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.getDefaultInstance() : fBHDPNAJDJO_;
-        } else {
-          return fBHDPNAJDJOBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-       */
-      public Builder setFBHDPNAJDJO(emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI value) {
-        if (fBHDPNAJDJOBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          fBHDPNAJDJO_ = value;
-        } else {
-          fBHDPNAJDJOBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-       */
-      public Builder setFBHDPNAJDJO(
-          emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.Builder builderForValue) {
-        if (fBHDPNAJDJOBuilder_ == null) {
-          fBHDPNAJDJO_ = builderForValue.build();
-        } else {
-          fBHDPNAJDJOBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-       */
-      public Builder mergeFBHDPNAJDJO(emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI value) {
-        if (fBHDPNAJDJOBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            fBHDPNAJDJO_ != null &&
-            fBHDPNAJDJO_ != emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.getDefaultInstance()) {
-            getFBHDPNAJDJOBuilder().mergeFrom(value);
-          } else {
-            fBHDPNAJDJO_ = value;
-          }
-        } else {
-          fBHDPNAJDJOBuilder_.mergeFrom(value);
-        }
-        if (fBHDPNAJDJO_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-       */
-      public Builder clearFBHDPNAJDJO() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        fBHDPNAJDJO_ = null;
-        if (fBHDPNAJDJOBuilder_ != null) {
-          fBHDPNAJDJOBuilder_.dispose();
-          fBHDPNAJDJOBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-       */
-      public emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.Builder getFBHDPNAJDJOBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetFBHDPNAJDJOFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-       */
-      public emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINIOrBuilder getFBHDPNAJDJOOrBuilder() {
-        if (fBHDPNAJDJOBuilder_ != null) {
-          return fBHDPNAJDJOBuilder_.getMessageOrBuilder();
-        } else {
-          return fBHDPNAJDJO_ == null ?
-              emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.getDefaultInstance() : fBHDPNAJDJO_;
-        }
-      }
-      /**
-       * <code>.PKLEFDLHINI FBHDPNAJDJO = 20002;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI, emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.Builder, emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINIOrBuilder> 
-          internalGetFBHDPNAJDJOFieldBuilder() {
-        if (fBHDPNAJDJOBuilder_ == null) {
-          fBHDPNAJDJOBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI, emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINI.Builder, emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.PKLEFDLHINIOrBuilder>(
-                  getFBHDPNAJDJO(),
-                  getParentForChildren(),
-                  isClean());
-          fBHDPNAJDJO_ = null;
-        }
-        return fBHDPNAJDJOBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo FlightGearInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder> FlightGearInfoBuilder_;
-      /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-       * @return Whether the flightGearInfo field is set.
-       */
-      public boolean hasFlightGearInfo() {
-        return ((bitField0_ & 0x00000008) != 0);
-      }
-      /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-       * @return The flightGearInfo.
-       */
-      public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo getFlightGearInfo() {
-        if (FlightGearInfoBuilder_ == null) {
-          return FlightGearInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
-        } else {
-          return FlightGearInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-       */
-      public Builder setFlightGearInfo(emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo value) {
-        if (FlightGearInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          FlightGearInfo_ = value;
-        } else {
-          FlightGearInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-       */
-      public Builder setFlightGearInfo(
-          emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder builderForValue) {
-        if (FlightGearInfoBuilder_ == null) {
-          FlightGearInfo_ = builderForValue.build();
-        } else {
-          FlightGearInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-       */
-      public Builder mergeFlightGearInfo(emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo value) {
-        if (FlightGearInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            FlightGearInfo_ != null &&
-            FlightGearInfo_ != emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance()) {
-            getFlightGearInfoBuilder().mergeFrom(value);
-          } else {
-            FlightGearInfo_ = value;
-          }
-        } else {
-          FlightGearInfoBuilder_.mergeFrom(value);
-        }
-        if (FlightGearInfo_ != null) {
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-       */
-      public Builder clearFlightGearInfo() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        FlightGearInfo_ = null;
-        if (FlightGearInfoBuilder_ != null) {
-          FlightGearInfoBuilder_.dispose();
-          FlightGearInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-       */
-      public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder getFlightGearInfoBuilder() {
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return internalGetFlightGearInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-       */
-      public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder() {
-        if (FlightGearInfoBuilder_ != null) {
-          return FlightGearInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return FlightGearInfo_ == null ?
-              emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
-        }
-      }
-      /**
-       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder> 
-          internalGetFlightGearInfoFieldBuilder() {
-        if (FlightGearInfoBuilder_ == null) {
-          FlightGearInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder>(
-                  getFlightGearInfo(),
-                  getParentForChildren(),
-                  isClean());
-          FlightGearInfo_ = null;
-        }
-        return FlightGearInfoBuilder_;
-      }
-
       private emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo TargetShootingInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo, emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfoOrBuilder> TargetShootingInfoBuilder_;
@@ -1231,7 +755,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
        * @return Whether the targetShootingInfo field is set.
        */
       public boolean hasTargetShootingInfo() {
-        return ((bitField0_ & 0x00000010) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
        * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
@@ -1254,7 +778,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         } else {
           TargetShootingInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -1268,7 +792,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
         } else {
           TargetShootingInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -1277,7 +801,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
        */
       public Builder mergeTargetShootingInfo(emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo value) {
         if (TargetShootingInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             TargetShootingInfo_ != null &&
             TargetShootingInfo_ != emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo.getDefaultInstance()) {
             getTargetShootingInfoBuilder().mergeFrom(value);
@@ -1288,7 +812,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
           TargetShootingInfoBuilder_.mergeFrom(value);
         }
         if (TargetShootingInfo_ != null) {
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
@@ -1297,7 +821,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
        * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
        */
       public Builder clearTargetShootingInfo() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000001);
         TargetShootingInfo_ = null;
         if (TargetShootingInfoBuilder_ != null) {
           TargetShootingInfoBuilder_.dispose();
@@ -1310,7 +834,7 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
        * <code>._PenumbraAdventureTargetShootingInfo _target_shooting_info = 1;</code>
        */
       public emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo._PenumbraAdventureTargetShootingInfo.Builder getTargetShootingInfoBuilder() {
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetTargetShootingInfoFieldBuilder().getBuilder();
       }
@@ -1340,6 +864,482 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
           TargetShootingInfo_ = null;
         }
         return TargetShootingInfoBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF iCKPEEGMNMG_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF, emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.Builder, emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIFOrBuilder> iCKPEEGMNMGBuilder_;
+      /**
+       * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+       * @return Whether the iCKPEEGMNMG field is set.
+       */
+      public boolean hasICKPEEGMNMG() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+       * @return The iCKPEEGMNMG.
+       */
+      public emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF getICKPEEGMNMG() {
+        if (iCKPEEGMNMGBuilder_ == null) {
+          return iCKPEEGMNMG_ == null ? emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.getDefaultInstance() : iCKPEEGMNMG_;
+        } else {
+          return iCKPEEGMNMGBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+       */
+      public Builder setICKPEEGMNMG(emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF value) {
+        if (iCKPEEGMNMGBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          iCKPEEGMNMG_ = value;
+        } else {
+          iCKPEEGMNMGBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+       */
+      public Builder setICKPEEGMNMG(
+          emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.Builder builderForValue) {
+        if (iCKPEEGMNMGBuilder_ == null) {
+          iCKPEEGMNMG_ = builderForValue.build();
+        } else {
+          iCKPEEGMNMGBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+       */
+      public Builder mergeICKPEEGMNMG(emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF value) {
+        if (iCKPEEGMNMGBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            iCKPEEGMNMG_ != null &&
+            iCKPEEGMNMG_ != emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.getDefaultInstance()) {
+            getICKPEEGMNMGBuilder().mergeFrom(value);
+          } else {
+            iCKPEEGMNMG_ = value;
+          }
+        } else {
+          iCKPEEGMNMGBuilder_.mergeFrom(value);
+        }
+        if (iCKPEEGMNMG_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+       */
+      public Builder clearICKPEEGMNMG() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        iCKPEEGMNMG_ = null;
+        if (iCKPEEGMNMGBuilder_ != null) {
+          iCKPEEGMNMGBuilder_.dispose();
+          iCKPEEGMNMGBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+       */
+      public emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.Builder getICKPEEGMNMGBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return internalGetICKPEEGMNMGFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+       */
+      public emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIFOrBuilder getICKPEEGMNMGOrBuilder() {
+        if (iCKPEEGMNMGBuilder_ != null) {
+          return iCKPEEGMNMGBuilder_.getMessageOrBuilder();
+        } else {
+          return iCKPEEGMNMG_ == null ?
+              emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.getDefaultInstance() : iCKPEEGMNMG_;
+        }
+      }
+      /**
+       * <code>.GMEKGOMPIIF ICKPEEGMNMG = 2;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF, emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.Builder, emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIFOrBuilder> 
+          internalGetICKPEEGMNMGFieldBuilder() {
+        if (iCKPEEGMNMGBuilder_ == null) {
+          iCKPEEGMNMGBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF, emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIF.Builder, emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.GMEKGOMPIIFOrBuilder>(
+                  getICKPEEGMNMG(),
+                  getParentForChildren(),
+                  isClean());
+          iCKPEEGMNMG_ = null;
+        }
+        return iCKPEEGMNMGBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO aNEMPDFAFEL_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO, emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.Builder, emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMOOrBuilder> aNEMPDFAFELBuilder_;
+      /**
+       * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+       * @return Whether the aNEMPDFAFEL field is set.
+       */
+      public boolean hasANEMPDFAFEL() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+       * @return The aNEMPDFAFEL.
+       */
+      public emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO getANEMPDFAFEL() {
+        if (aNEMPDFAFELBuilder_ == null) {
+          return aNEMPDFAFEL_ == null ? emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.getDefaultInstance() : aNEMPDFAFEL_;
+        } else {
+          return aNEMPDFAFELBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+       */
+      public Builder setANEMPDFAFEL(emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO value) {
+        if (aNEMPDFAFELBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          aNEMPDFAFEL_ = value;
+        } else {
+          aNEMPDFAFELBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+       */
+      public Builder setANEMPDFAFEL(
+          emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.Builder builderForValue) {
+        if (aNEMPDFAFELBuilder_ == null) {
+          aNEMPDFAFEL_ = builderForValue.build();
+        } else {
+          aNEMPDFAFELBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+       */
+      public Builder mergeANEMPDFAFEL(emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO value) {
+        if (aNEMPDFAFELBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            aNEMPDFAFEL_ != null &&
+            aNEMPDFAFEL_ != emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.getDefaultInstance()) {
+            getANEMPDFAFELBuilder().mergeFrom(value);
+          } else {
+            aNEMPDFAFEL_ = value;
+          }
+        } else {
+          aNEMPDFAFELBuilder_.mergeFrom(value);
+        }
+        if (aNEMPDFAFEL_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+       */
+      public Builder clearANEMPDFAFEL() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        aNEMPDFAFEL_ = null;
+        if (aNEMPDFAFELBuilder_ != null) {
+          aNEMPDFAFELBuilder_.dispose();
+          aNEMPDFAFELBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+       */
+      public emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.Builder getANEMPDFAFELBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetANEMPDFAFELFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+       */
+      public emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMOOrBuilder getANEMPDFAFELOrBuilder() {
+        if (aNEMPDFAFELBuilder_ != null) {
+          return aNEMPDFAFELBuilder_.getMessageOrBuilder();
+        } else {
+          return aNEMPDFAFEL_ == null ?
+              emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.getDefaultInstance() : aNEMPDFAFEL_;
+        }
+      }
+      /**
+       * <code>.IMOOCCJCFMO ANEMPDFAFEL = 3;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO, emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.Builder, emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMOOrBuilder> 
+          internalGetANEMPDFAFELFieldBuilder() {
+        if (aNEMPDFAFELBuilder_ == null) {
+          aNEMPDFAFELBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO, emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMO.Builder, emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.IMOOCCJCFMOOrBuilder>(
+                  getANEMPDFAFEL(),
+                  getParentForChildren(),
+                  isClean());
+          aNEMPDFAFEL_ = null;
+        }
+        return aNEMPDFAFELBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL oDLONAFHMIH_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL, emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.Builder, emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNLOrBuilder> oDLONAFHMIHBuilder_;
+      /**
+       * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+       * @return Whether the oDLONAFHMIH field is set.
+       */
+      public boolean hasODLONAFHMIH() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+       * @return The oDLONAFHMIH.
+       */
+      public emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL getODLONAFHMIH() {
+        if (oDLONAFHMIHBuilder_ == null) {
+          return oDLONAFHMIH_ == null ? emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.getDefaultInstance() : oDLONAFHMIH_;
+        } else {
+          return oDLONAFHMIHBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+       */
+      public Builder setODLONAFHMIH(emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL value) {
+        if (oDLONAFHMIHBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          oDLONAFHMIH_ = value;
+        } else {
+          oDLONAFHMIHBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+       */
+      public Builder setODLONAFHMIH(
+          emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.Builder builderForValue) {
+        if (oDLONAFHMIHBuilder_ == null) {
+          oDLONAFHMIH_ = builderForValue.build();
+        } else {
+          oDLONAFHMIHBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+       */
+      public Builder mergeODLONAFHMIH(emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL value) {
+        if (oDLONAFHMIHBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            oDLONAFHMIH_ != null &&
+            oDLONAFHMIH_ != emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.getDefaultInstance()) {
+            getODLONAFHMIHBuilder().mergeFrom(value);
+          } else {
+            oDLONAFHMIH_ = value;
+          }
+        } else {
+          oDLONAFHMIHBuilder_.mergeFrom(value);
+        }
+        if (oDLONAFHMIH_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+       */
+      public Builder clearODLONAFHMIH() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        oDLONAFHMIH_ = null;
+        if (oDLONAFHMIHBuilder_ != null) {
+          oDLONAFHMIHBuilder_.dispose();
+          oDLONAFHMIHBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+       */
+      public emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.Builder getODLONAFHMIHBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetODLONAFHMIHFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+       */
+      public emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNLOrBuilder getODLONAFHMIHOrBuilder() {
+        if (oDLONAFHMIHBuilder_ != null) {
+          return oDLONAFHMIHBuilder_.getMessageOrBuilder();
+        } else {
+          return oDLONAFHMIH_ == null ?
+              emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.getDefaultInstance() : oDLONAFHMIH_;
+        }
+      }
+      /**
+       * <code>.CHEHNEEDFNL ODLONAFHMIH = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL, emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.Builder, emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNLOrBuilder> 
+          internalGetODLONAFHMIHFieldBuilder() {
+        if (oDLONAFHMIHBuilder_ == null) {
+          oDLONAFHMIHBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL, emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNL.Builder, emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.CHEHNEEDFNLOrBuilder>(
+                  getODLONAFHMIH(),
+                  getParentForChildren(),
+                  isClean());
+          oDLONAFHMIH_ = null;
+        }
+        return oDLONAFHMIHBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo FlightGearInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder> FlightGearInfoBuilder_;
+      /**
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * @return Whether the flightGearInfo field is set.
+       */
+      public boolean hasFlightGearInfo() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       * @return The flightGearInfo.
+       */
+      public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo getFlightGearInfo() {
+        if (FlightGearInfoBuilder_ == null) {
+          return FlightGearInfo_ == null ? emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
+        } else {
+          return FlightGearInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       */
+      public Builder setFlightGearInfo(emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo value) {
+        if (FlightGearInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          FlightGearInfo_ = value;
+        } else {
+          FlightGearInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       */
+      public Builder setFlightGearInfo(
+          emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder builderForValue) {
+        if (FlightGearInfoBuilder_ == null) {
+          FlightGearInfo_ = builderForValue.build();
+        } else {
+          FlightGearInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       */
+      public Builder mergeFlightGearInfo(emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo value) {
+        if (FlightGearInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            FlightGearInfo_ != null &&
+            FlightGearInfo_ != emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance()) {
+            getFlightGearInfoBuilder().mergeFrom(value);
+          } else {
+            FlightGearInfo_ = value;
+          }
+        } else {
+          FlightGearInfoBuilder_.mergeFrom(value);
+        }
+        if (FlightGearInfo_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       */
+      public Builder clearFlightGearInfo() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        FlightGearInfo_ = null;
+        if (FlightGearInfoBuilder_ != null) {
+          FlightGearInfoBuilder_.dispose();
+          FlightGearInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       */
+      public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder getFlightGearInfoBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetFlightGearInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       */
+      public emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder getFlightGearInfoOrBuilder() {
+        if (FlightGearInfoBuilder_ != null) {
+          return FlightGearInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return FlightGearInfo_ == null ?
+              emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.getDefaultInstance() : FlightGearInfo_;
+        }
+      }
+      /**
+       * <code>._PenumbraAdventureFlightGearInfo _flight_gear_info = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder> 
+          internalGetFlightGearInfoFieldBuilder() {
+        if (FlightGearInfoBuilder_ == null) {
+          FlightGearInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfo.Builder, emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo._PenumbraAdventureFlightGearInfoOrBuilder>(
+                  getFlightGearInfo(),
+                  getParentForChildren(),
+                  isClean());
+          FlightGearInfo_ = null;
+        }
+        return FlightGearInfoBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_PenumbraAdventureDetailInfo)
@@ -1407,26 +1407,26 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\"_PenumbraAdventureDetailInfo.proto\032\021AP" +
-      "GNMMCFCPD.proto\032\021GBAOLFCECGM.proto\032\021PKLE" +
-      "FDLHINI.proto\032&_PenumbraAdventureFlightG" +
+      "\n\"_PenumbraAdventureDetailInfo.proto\032\021CH" +
+      "EHNEEDFNL.proto\032\021GMEKGOMPIIF.proto\032\021IMOO" +
+      "CCJCFMO.proto\032&_PenumbraAdventureFlightG" +
       "earInfo.proto\032*_PenumbraAdventureTargetS" +
-      "hootingInfo.proto\"\221\002\n\034_PenumbraAdventure" +
-      "DetailInfo\022#\n\013CLJOHONMNEH\030\240\234\001 \001(\0132\014.APGN" +
-      "MMCFCPD\022#\n\013LLHAEBMBODJ\030\241\234\001 \001(\0132\014.GBAOLFC" +
-      "ECGM\022#\n\013FBHDPNAJDJO\030\242\234\001 \001(\0132\014.PKLEFDLHIN" +
-      "I\022<\n\021_flight_gear_info\030\005 \001(\0132!._Penumbra" +
-      "AdventureFlightGearInfo\022D\n\025_target_shoot" +
-      "ing_info\030\001 \001(\0132%._PenumbraAdventureTarge" +
-      "tShootingInfoB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "hootingInfo.proto\"\213\002\n\034_PenumbraAdventure" +
+      "DetailInfo\022D\n\025_target_shooting_info\030\001 \001(" +
+      "\0132%._PenumbraAdventureTargetShootingInfo" +
+      "\022!\n\013ICKPEEGMNMG\030\002 \001(\0132\014.GMEKGOMPIIF\022!\n\013A" +
+      "NEMPDFAFEL\030\003 \001(\0132\014.IMOOCCJCFMO\022!\n\013ODLONA" +
+      "FHMIH\030\004 \001(\0132\014.CHEHNEEDFNL\022<\n\021_flight_gea" +
+      "r_info\030\005 \001(\0132!._PenumbraAdventureFlightG" +
+      "earInfoB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo.getDescriptor(),
           emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo.getDescriptor(),
         });
@@ -1435,11 +1435,11 @@ public final class PenumbraAdventureDetailInfo extends com.google.protobuf.Gener
     internal_static__PenumbraAdventureDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PenumbraAdventureDetailInfo_descriptor,
-        new java.lang.String[] { "CLJOHONMNEH", "LLHAEBMBODJ", "FBHDPNAJDJO", "FlightGearInfo", "TargetShootingInfo", });
+        new java.lang.String[] { "TargetShootingInfo", "ICKPEEGMNMG", "ANEMPDFAFEL", "ODLONAFHMIH", "FlightGearInfo", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.APGNMMCFCPDOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.GBAOLFCECGMOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.PKLEFDLHINIOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.CHEHNEEDFNLOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.GMEKGOMPIIFOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.IMOOCCJCFMOOuterClass.getDescriptor();
     emu.grasscutter.net.proto.PenumbraAdventureFlightGearInfo.getDescriptor();
     emu.grasscutter.net.proto.PenumbraAdventureTargetShootingInfo.getDescriptor();
   }

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CELPGPNDHMD.proto";
+
+message JJKJHDMBKLD {
+  repeated CELPGPNDHMD record_list = 1;
+}

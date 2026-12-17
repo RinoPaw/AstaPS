@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DMPAECILEGJ.proto";
+
+// CmdId: 20556
+message BeyondGetFriendChipBriefRsp {
+  repeated DMPAECILEGJ LIGGCLDBPDL = 8;
+  uint64 _level_guid = 11;
+  int32 retcode = 13;
+  uint32 param = 14;
+}

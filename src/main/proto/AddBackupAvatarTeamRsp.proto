@@ -2,8 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "Retcode.proto";
-
+// CmdId: 29527
 message AddBackupAvatarTeamRsp {
-  int32 retcode = 7;
+  int32 retcode = 11;
 }

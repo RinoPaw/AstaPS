@@ -31,13 +31,13 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 proficiency = 2;</code>
+     * <code>uint32 proficiency = 7;</code>
      * @return The proficiency.
      */
     int getProficiency();
 
     /**
-     * <code>uint32 recipe_id = 3;</code>
+     * <code>uint32 recipe_id = 13;</code>
      * @return The recipeId.
      */
     int getRecipeId();
@@ -84,10 +84,10 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.class, emu.grasscutter.net.proto.CookRecipeDataOuterClass.CookRecipeData.Builder.class);
     }
 
-    public static final int PROFICIENCY_FIELD_NUMBER = 2;
+    public static final int PROFICIENCY_FIELD_NUMBER = 7;
     private int proficiency_ = 0;
     /**
-     * <code>uint32 proficiency = 2;</code>
+     * <code>uint32 proficiency = 7;</code>
      * @return The proficiency.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
       return proficiency_;
     }
 
-    public static final int RECIPE_ID_FIELD_NUMBER = 3;
+    public static final int RECIPE_ID_FIELD_NUMBER = 13;
     private int recipeId_ = 0;
     /**
-     * <code>uint32 recipe_id = 3;</code>
+     * <code>uint32 recipe_id = 13;</code>
      * @return The recipeId.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (proficiency_ != 0) {
-        output.writeUInt32(2, proficiency_);
+        output.writeUInt32(7, proficiency_);
       }
       if (recipeId_ != 0) {
-        output.writeUInt32(3, recipeId_);
+        output.writeUInt32(13, recipeId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
       int size = 0;
       if (proficiency_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, proficiency_);
+          .computeUInt32Size(7, proficiency_);
       }
       if (recipeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, recipeId_);
+          .computeUInt32Size(13, recipeId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 56: {
                 proficiency_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 24: {
+              } // case 56
+              case 104: {
                 recipeId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
 
       private int proficiency_ ;
       /**
-       * <code>uint32 proficiency = 2;</code>
+       * <code>uint32 proficiency = 7;</code>
        * @return The proficiency.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
         return proficiency_;
       }
       /**
-       * <code>uint32 proficiency = 2;</code>
+       * <code>uint32 proficiency = 7;</code>
        * @param value The proficiency to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 proficiency = 2;</code>
+       * <code>uint32 proficiency = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearProficiency() {
@@ -458,7 +458,7 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
 
       private int recipeId_ ;
       /**
-       * <code>uint32 recipe_id = 3;</code>
+       * <code>uint32 recipe_id = 13;</code>
        * @return The recipeId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
         return recipeId_;
       }
       /**
-       * <code>uint32 recipe_id = 3;</code>
+       * <code>uint32 recipe_id = 13;</code>
        * @param value The recipeId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>uint32 recipe_id = 3;</code>
+       * <code>uint32 recipe_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRecipeId() {
@@ -554,7 +554,7 @@ public final class CookRecipeDataOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024CookRecipeData.proto\"8\n\016CookRecipeData" +
-      "\022\023\n\013proficiency\030\002 \001(\r\022\021\n\trecipe_id\030\003 \001(\r" +
+      "\022\023\n\013proficiency\030\007 \001(\r\022\021\n\trecipe_id\030\r \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

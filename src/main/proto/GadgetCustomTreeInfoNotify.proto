@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CustomGadgetTreeInfo.proto";
+
+// CmdId: 9323
+message GadgetCustomTreeInfoNotify {
+  uint32 gadget_entity_id = 4;
+  CustomGadgetTreeInfo custom_gadget_tree_info = 7;
+}

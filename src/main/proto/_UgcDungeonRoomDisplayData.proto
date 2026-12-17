@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+import "_UgcDungeonRoomEntryInfoData.proto";
+
+message _UgcDungeonRoomDisplayData {
+  bool HLNCLKPKGHK = 2;
+  repeated uint32 _elite_monster_id_list = 3;
+  repeated _UgcDungeonRoomEntryInfoData _entry_info_list = 7;
+  bool ACILKOAJILG = 11;
+  repeated Vector _end_pos_list = 12;
+  bool NBJBALKIHKL = 13;
+}

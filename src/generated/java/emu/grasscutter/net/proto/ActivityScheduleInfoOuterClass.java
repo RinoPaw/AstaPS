@@ -31,13 +31,13 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 activity_id = 5;</code>
-     * @return The activityId.
+     * <code>uint32 begin_time = 3;</code>
+     * @return The beginTime.
      */
-    int getActivityId();
+    int getBeginTime();
 
     /**
-     * <code>uint32 end_time = 11;</code>
+     * <code>uint32 end_time = 10;</code>
      * @return The endTime.
      */
     int getEndTime();
@@ -49,16 +49,16 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
     boolean getIsOpen();
 
     /**
-     * <code>uint32 schedule_id = 10;</code>
+     * <code>uint32 schedule_id = 14;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
 
     /**
-     * <code>uint32 begin_time = 4;</code>
-     * @return The beginTime.
+     * <code>uint32 activity_id = 15;</code>
+     * @return The activityId.
      */
-    int getBeginTime();
+    int getActivityId();
   }
   /**
    * Protobuf type {@code ActivityScheduleInfo}
@@ -102,21 +102,21 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.class, emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder.class);
     }
 
-    public static final int ACTIVITY_ID_FIELD_NUMBER = 5;
-    private int activityId_ = 0;
+    public static final int BEGIN_TIME_FIELD_NUMBER = 3;
+    private int beginTime_ = 0;
     /**
-     * <code>uint32 activity_id = 5;</code>
-     * @return The activityId.
+     * <code>uint32 begin_time = 3;</code>
+     * @return The beginTime.
      */
     @java.lang.Override
-    public int getActivityId() {
-      return activityId_;
+    public int getBeginTime() {
+      return beginTime_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 11;
+    public static final int END_TIME_FIELD_NUMBER = 10;
     private int endTime_ = 0;
     /**
-     * <code>uint32 end_time = 11;</code>
+     * <code>uint32 end_time = 10;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -135,10 +135,10 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
       return isOpen_;
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 10;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 14;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 10;</code>
+     * <code>uint32 schedule_id = 14;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -146,15 +146,15 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
       return scheduleId_;
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 4;
-    private int beginTime_ = 0;
+    public static final int ACTIVITY_ID_FIELD_NUMBER = 15;
+    private int activityId_ = 0;
     /**
-     * <code>uint32 begin_time = 4;</code>
-     * @return The beginTime.
+     * <code>uint32 activity_id = 15;</code>
+     * @return The activityId.
      */
     @java.lang.Override
-    public int getBeginTime() {
-      return beginTime_;
+    public int getActivityId() {
+      return activityId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -172,19 +172,19 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (beginTime_ != 0) {
-        output.writeUInt32(4, beginTime_);
-      }
-      if (activityId_ != 0) {
-        output.writeUInt32(5, activityId_);
-      }
-      if (scheduleId_ != 0) {
-        output.writeUInt32(10, scheduleId_);
+        output.writeUInt32(3, beginTime_);
       }
       if (endTime_ != 0) {
-        output.writeUInt32(11, endTime_);
+        output.writeUInt32(10, endTime_);
       }
       if (isOpen_ != false) {
         output.writeBool(12, isOpen_);
+      }
+      if (scheduleId_ != 0) {
+        output.writeUInt32(14, scheduleId_);
+      }
+      if (activityId_ != 0) {
+        output.writeUInt32(15, activityId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -192,23 +192,23 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, beginTime_);
-      }
-      if (activityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, activityId_);
-      }
-      if (scheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, scheduleId_);
+          .computeUInt32Size(3, beginTime_);
       }
       if (endTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, endTime_);
+          .computeUInt32Size(10, endTime_);
       }
       if (isOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(12, isOpen_);
+      }
+      if (scheduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, scheduleId_);
+      }
+      if (activityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, activityId_);
       }
       return size;
     }
@@ -234,16 +234,16 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo other = (emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo) obj;
 
-      if (getActivityId()
-          != other.getActivityId()) return false;
+      if (getBeginTime()
+          != other.getBeginTime()) return false;
       if (getEndTime()
           != other.getEndTime()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (getScheduleId()
           != other.getScheduleId()) return false;
-      if (getBeginTime()
-          != other.getBeginTime()) return false;
+      if (getActivityId()
+          != other.getActivityId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,8 +255,8 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ACTIVITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getActivityId();
+      hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getBeginTime();
       hash = (37 * hash) + END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getEndTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
@@ -264,8 +264,8 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
           getIsOpen());
       hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getScheduleId();
-      hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getBeginTime();
+      hash = (37 * hash) + ACTIVITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getActivityId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -397,11 +397,11 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        activityId_ = 0;
+        beginTime_ = 0;
         endTime_ = 0;
         isOpen_ = false;
         scheduleId_ = 0;
-        beginTime_ = 0;
+        activityId_ = 0;
         return this;
       }
 
@@ -436,7 +436,7 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.activityId_ = activityId_;
+          result.beginTime_ = beginTime_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.endTime_ = endTime_;
@@ -448,7 +448,7 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
           result.scheduleId_ = scheduleId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.beginTime_ = beginTime_;
+          result.activityId_ = activityId_;
         }
       }
 
@@ -464,8 +464,8 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo other) {
         if (other == emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.getDefaultInstance()) return this;
-        if (other.getActivityId() != 0) {
-          setActivityId(other.getActivityId());
+        if (other.getBeginTime() != 0) {
+          setBeginTime(other.getBeginTime());
         }
         if (other.getEndTime() != 0) {
           setEndTime(other.getEndTime());
@@ -476,8 +476,8 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
         if (other.getScheduleId() != 0) {
           setScheduleId(other.getScheduleId());
         }
-        if (other.getBeginTime() != 0) {
-          setBeginTime(other.getBeginTime());
+        if (other.getActivityId() != 0) {
+          setActivityId(other.getActivityId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -503,31 +503,31 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 24: {
                 beginTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 32
-              case 40: {
-                activityId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 24
               case 80: {
-                scheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 88: {
                 endTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 80
               case 96: {
                 isOpen_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
               } // case 96
+              case 112: {
+                scheduleId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 112
+              case 120: {
+                activityId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -545,41 +545,41 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private int activityId_ ;
+      private int beginTime_ ;
       /**
-       * <code>uint32 activity_id = 5;</code>
-       * @return The activityId.
+       * <code>uint32 begin_time = 3;</code>
+       * @return The beginTime.
        */
       @java.lang.Override
-      public int getActivityId() {
-        return activityId_;
+      public int getBeginTime() {
+        return beginTime_;
       }
       /**
-       * <code>uint32 activity_id = 5;</code>
-       * @param value The activityId to set.
+       * <code>uint32 begin_time = 3;</code>
+       * @param value The beginTime to set.
        * @return This builder for chaining.
        */
-      public Builder setActivityId(int value) {
+      public Builder setBeginTime(int value) {
 
-        activityId_ = value;
+        beginTime_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 activity_id = 5;</code>
+       * <code>uint32 begin_time = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearActivityId() {
+      public Builder clearBeginTime() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        activityId_ = 0;
+        beginTime_ = 0;
         onChanged();
         return this;
       }
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 11;</code>
+       * <code>uint32 end_time = 10;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -587,7 +587,7 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 11;</code>
+       * <code>uint32 end_time = 10;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -599,7 +599,7 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 end_time = 11;</code>
+       * <code>uint32 end_time = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -643,7 +643,7 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 10;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -651,7 +651,7 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 10;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
@@ -663,7 +663,7 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 10;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearScheduleId() {
@@ -673,34 +673,34 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private int beginTime_ ;
+      private int activityId_ ;
       /**
-       * <code>uint32 begin_time = 4;</code>
-       * @return The beginTime.
+       * <code>uint32 activity_id = 15;</code>
+       * @return The activityId.
        */
       @java.lang.Override
-      public int getBeginTime() {
-        return beginTime_;
+      public int getActivityId() {
+        return activityId_;
       }
       /**
-       * <code>uint32 begin_time = 4;</code>
-       * @param value The beginTime to set.
+       * <code>uint32 activity_id = 15;</code>
+       * @param value The activityId to set.
        * @return This builder for chaining.
        */
-      public Builder setBeginTime(int value) {
+      public Builder setActivityId(int value) {
 
-        beginTime_ = value;
+        activityId_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 begin_time = 4;</code>
+       * <code>uint32 activity_id = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBeginTime() {
+      public Builder clearActivityId() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        beginTime_ = 0;
+        activityId_ = 0;
         onChanged();
         return this;
       }
@@ -771,9 +771,9 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032ActivityScheduleInfo.proto\"w\n\024Activity" +
-      "ScheduleInfo\022\023\n\013activity_id\030\005 \001(\r\022\020\n\010end" +
-      "_time\030\013 \001(\r\022\017\n\007is_open\030\014 \001(\010\022\023\n\013schedule" +
-      "_id\030\n \001(\r\022\022\n\nbegin_time\030\004 \001(\rB\033\n\031emu.gra" +
+      "ScheduleInfo\022\022\n\nbegin_time\030\003 \001(\r\022\020\n\010end_" +
+      "time\030\n \001(\r\022\017\n\007is_open\030\014 \001(\010\022\023\n\013schedule_" +
+      "id\030\016 \001(\r\022\023\n\013activity_id\030\017 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -785,7 +785,7 @@ public final class ActivityScheduleInfoOuterClass extends com.google.protobuf.Ge
     internal_static_ActivityScheduleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ActivityScheduleInfo_descriptor,
-        new java.lang.String[] { "ActivityId", "EndTime", "IsOpen", "ScheduleId", "BeginTime", });
+        new java.lang.String[] { "BeginTime", "EndTime", "IsOpen", "ScheduleId", "ActivityId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

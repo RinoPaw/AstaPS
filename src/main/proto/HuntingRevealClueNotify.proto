@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HuntingPair.proto";
+import "Vector.proto";
+
+// CmdId: 25668
+message HuntingRevealClueNotify {
+  Vector clue_position = 3;
+  uint32 finish_clue_count = 6;
+  uint32 finished_group_id = 7;
+  HuntingPair hunting_pair = 11;
+}

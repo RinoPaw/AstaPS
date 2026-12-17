@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24980
+message _QuestCheckRollRsp {
+  uint32 parent_quest_id = 1;
+  repeated uint32 MBBFGNDJCBM = 4;
+  int32 retcode = 5;
+  bool is_success = 8;
+  uint32 _check_value = 12;
+  uint32 _quest_check_id = 13;
+}

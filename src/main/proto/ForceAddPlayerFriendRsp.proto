@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FriendBrief.proto";
+
+// CmdId: 22562
+message ForceAddPlayerFriendRsp {
+  int32 retcode = 4;
+  FriendBrief target_friend_brief = 13;
+  uint32 target_uid = 14;
+}

@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 29210
 message PullPrivateChatReq {
-  uint32 target_uid = 13;
-  uint32 pull_num = 15;
-  uint32 from_sequence = 2;
+  uint32 from_sequence = 4;
+  uint32 pull_num = 10;
+  uint32 target_uid = 15;
 }

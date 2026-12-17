@@ -31,21 +31,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EMEJENPCHLO action = 25;</code>
-     * @return Whether the action field is set.
-     */
-    boolean hasAction();
-    /**
-     * <code>.EMEJENPCHLO action = 25;</code>
-     * @return The action.
-     */
-    emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO getAction();
-    /**
-     * <code>.EMEJENPCHLO action = 25;</code>
-     */
-    emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLOOrBuilder getActionOrBuilder();
-
-    /**
      * <code>.Vector position = 1;</code>
      * @return Whether the position field is set.
      */
@@ -61,45 +46,10 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder();
 
     /**
-     * <code>.RoutePoint.IGDEDOLNAKF LNDBCAEOICD = 30;</code>
-     * @return The enum numeric value on the wire for lNDBCAEOICD.
-     */
-    int getLNDBCAEOICDValue();
-    /**
-     * <code>.RoutePoint.IGDEDOLNAKF LNDBCAEOICD = 30;</code>
-     * @return The lNDBCAEOICD.
-     */
-    emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF getLNDBCAEOICD();
-
-    /**
-     * <code>uint32 EIHOHLKAHMF = 27;</code>
-     * @return The eIHOHLKAHMF.
-     */
-    int getEIHOHLKAHMF();
-
-    /**
      * <code>float arrive_range = 2;</code>
      * @return The arriveRange.
      */
     float getArriveRange();
-
-    /**
-     * <code>bool MGNMPMKHHEI = 29;</code>
-     * @return The mGNMPMKHHEI.
-     */
-    boolean getMGNMPMKHHEI();
-
-    /**
-     * <code>bool PLKKAGBMEHC = 28;</code>
-     * @return The pLKKAGBMEHC.
-     */
-    boolean getPLKKAGBMEHC();
-
-    /**
-     * <code>bool OJHGMEPOMPO = 26;</code>
-     * @return The oJHGMEPOMPO.
-     */
-    boolean getOJHGMEPOMPO();
 
     /**
      * <code>bool has_reach_event = 3;</code>
@@ -114,15 +64,87 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
     int getSpeedLevel();
 
     /**
-     * <code>.PHCHPFLPIFL point_type = 24;</code>
+     * <code>.PCHAFJBDIJE point_type = 24;</code>
      * @return The enum numeric value on the wire for pointType.
      */
     int getPointTypeValue();
     /**
-     * <code>.PHCHPFLPIFL point_type = 24;</code>
+     * <code>.PCHAFJBDIJE point_type = 24;</code>
      * @return The pointType.
      */
-    emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL getPointType();
+    emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE getPointType();
+
+    /**
+     * <code>.RoutePoint.Action action = 25;</code>
+     * @return Whether the action field is set.
+     */
+    boolean hasAction();
+    /**
+     * <code>.RoutePoint.Action action = 25;</code>
+     * @return The action.
+     */
+    emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action getAction();
+    /**
+     * <code>.RoutePoint.Action action = 25;</code>
+     */
+    emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.ActionOrBuilder getActionOrBuilder();
+
+    /**
+     * <code>bool DBAGHNADECM = 26;</code>
+     * @return The dBAGHNADECM.
+     */
+    boolean getDBAGHNADECM();
+
+    /**
+     * <code>uint32 HMLDAHELHAB = 27;</code>
+     * @return The hMLDAHELHAB.
+     */
+    int getHMLDAHELHAB();
+
+    /**
+     * <code>bool HNALOENHFFO = 28;</code>
+     * @return The hNALOENHFFO.
+     */
+    boolean getHNALOENHFFO();
+
+    /**
+     * <code>bool OBCMFMFCGDE = 29;</code>
+     * @return The oBCMFMFCGDE.
+     */
+    boolean getOBCMFMFCGDE();
+
+    /**
+     * <code>.RoutePointObstacleBehavior EGLFPGJCHNK = 30;</code>
+     * @return The enum numeric value on the wire for eGLFPGJCHNK.
+     */
+    int getEGLFPGJCHNKValue();
+    /**
+     * <code>.RoutePointObstacleBehavior EGLFPGJCHNK = 30;</code>
+     * @return The eGLFPGJCHNK.
+     */
+    emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior getEGLFPGJCHNK();
+
+    /**
+     * <code>float velocity = 11;</code>
+     * @return Whether the velocity field is set.
+     */
+    boolean hasVelocity();
+    /**
+     * <code>float velocity = 11;</code>
+     * @return The velocity.
+     */
+    float getVelocity();
+
+    /**
+     * <code>float time = 12;</code>
+     * @return Whether the time field is set.
+     */
+    boolean hasTime();
+    /**
+     * <code>float time = 12;</code>
+     * @return The time.
+     */
+    float getTime();
 
     /**
      * <code>.Vector rotation = 21;</code>
@@ -169,31 +191,9 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
      */
     emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getAxisSpeedOrBuilder();
 
-    /**
-     * <code>float velocity = 11;</code>
-     * @return Whether the velocity field is set.
-     */
-    boolean hasVelocity();
-    /**
-     * <code>float velocity = 11;</code>
-     * @return The velocity.
-     */
-    float getVelocity();
-
-    /**
-     * <code>float time = 12;</code>
-     * @return Whether the time field is set.
-     */
-    boolean hasTime();
-    /**
-     * <code>float time = 12;</code>
-     * @return The time.
-     */
-    float getTime();
+    emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.MoveParamsCase getMoveParamsCase();
 
     emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.RotateParamsCase getRotateParamsCase();
-
-    emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.MoveParamsCase getMoveParamsCase();
   }
   /**
    * Protobuf type {@code RoutePoint}
@@ -217,8 +217,8 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private RoutePoint() {
-      lNDBCAEOICD_ = 0;
       pointType_ = 0;
+      eGLFPGJCHNK_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -239,26 +239,47 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.class, emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Builder.class);
     }
 
-    /**
-     * Protobuf enum {@code RoutePoint.IGDEDOLNAKF}
-     */
-    public enum IGDEDOLNAKF
-        implements com.google.protobuf.ProtocolMessageEnum {
-      /**
-       * <code>IGDEDOLNAKF_KEEP_MOVE = 0;</code>
-       */
-      IGDEDOLNAKF_KEEP_MOVE(0),
-      /**
-       * <code>IGDEDOLNAKF_TELEPORT_BY_OBSTACLE = 1;</code>
-       */
-      IGDEDOLNAKF_TELEPORT_BY_OBSTACLE(1),
-      /**
-       * <code>IGDEDOLNAKF_FADE_IN_OUT_TELEPORT_BY_OBSTACLE = 2;</code>
-       */
-      IGDEDOLNAKF_FADE_IN_OUT_TELEPORT_BY_OBSTACLE(2),
-      UNRECOGNIZED(-1),
-      ;
+    public interface ActionOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:RoutePoint.Action)
+        com.google.protobuf.MessageOrBuilder {
 
+      /**
+       * <code>bool IDLMBIENFEI = 1;</code>
+       * @return The iDLMBIENFEI.
+       */
+      boolean getIDLMBIENFEI();
+
+      /**
+       * <code>float APEEJHADENG = 2;</code>
+       * @return The aPEEJHADENG.
+       */
+      float getAPEEJHADENG();
+
+      /**
+       * <code>._TriggerAbility trigger_ability = 100;</code>
+       * @return Whether the triggerAbility field is set.
+       */
+      boolean hasTriggerAbility();
+      /**
+       * <code>._TriggerAbility trigger_ability = 100;</code>
+       * @return The triggerAbility.
+       */
+      emu.grasscutter.net.proto.TriggerAbility._TriggerAbility getTriggerAbility();
+      /**
+       * <code>._TriggerAbility trigger_ability = 100;</code>
+       */
+      emu.grasscutter.net.proto.TriggerAbility._TriggerAbilityOrBuilder getTriggerAbilityOrBuilder();
+
+      emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.DetailCase getDetailCase();
+    }
+    /**
+     * Protobuf type {@code RoutePoint.Action}
+     */
+    public static final class Action extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:RoutePoint.Action)
+        ActionOrBuilder {
+    private static final long serialVersionUID = 0L;
       static {
         com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
           com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
@@ -266,106 +287,815 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           /* minor= */ 36,
           /* patch= */ 2,
           /* suffix= */ "",
-          "IGDEDOLNAKF");
+          "Action");
       }
-      /**
-       * <code>IGDEDOLNAKF_KEEP_MOVE = 0;</code>
-       */
-      public static final int IGDEDOLNAKF_KEEP_MOVE_VALUE = 0;
-      /**
-       * <code>IGDEDOLNAKF_TELEPORT_BY_OBSTACLE = 1;</code>
-       */
-      public static final int IGDEDOLNAKF_TELEPORT_BY_OBSTACLE_VALUE = 1;
-      /**
-       * <code>IGDEDOLNAKF_FADE_IN_OUT_TELEPORT_BY_OBSTACLE = 2;</code>
-       */
-      public static final int IGDEDOLNAKF_FADE_IN_OUT_TELEPORT_BY_OBSTACLE_VALUE = 2;
-
-
-      public final int getNumber() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalArgumentException(
-              "Can't get the number of an unknown enum value.");
-        }
-        return value;
+      // Use Action.newBuilder() to construct.
+      private Action(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private Action() {
       }
 
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static IGDEDOLNAKF valueOf(int value) {
-        return forNumber(value);
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       */
-      public static IGDEDOLNAKF forNumber(int value) {
-        switch (value) {
-          case 0: return IGDEDOLNAKF_KEEP_MOVE;
-          case 1: return IGDEDOLNAKF_TELEPORT_BY_OBSTACLE;
-          case 2: return IGDEDOLNAKF_FADE_IN_OUT_TELEPORT_BY_OBSTACLE;
-          default: return null;
-        }
-      }
-
-      public static com.google.protobuf.Internal.EnumLiteMap<IGDEDOLNAKF>
-          internalGetValueMap() {
-        return internalValueMap;
-      }
-      private static final com.google.protobuf.Internal.EnumLiteMap<
-          IGDEDOLNAKF> internalValueMap =
-            new com.google.protobuf.Internal.EnumLiteMap<IGDEDOLNAKF>() {
-              public IGDEDOLNAKF findValueByNumber(int number) {
-                return IGDEDOLNAKF.forNumber(number);
-              }
-            };
-
-      public final com.google.protobuf.Descriptors.EnumValueDescriptor
-          getValueDescriptor() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalStateException(
-              "Can't get the descriptor of an unrecognized enum value.");
-        }
-        return getDescriptor().getValue(ordinal());
-      }
-      public final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptorForType() {
-        return getDescriptor();
-      }
-      public static com.google.protobuf.Descriptors.EnumDescriptor
+      public static final com.google.protobuf.Descriptors.Descriptor
           getDescriptor() {
-        return emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.getDescriptor().getEnumType(0);
+        return emu.grasscutter.net.proto.RoutePointOuterClass.internal_static_RoutePoint_Action_descriptor;
       }
 
-      private static final IGDEDOLNAKF[] VALUES = values();
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.RoutePointOuterClass.internal_static_RoutePoint_Action_descriptor;
+      }
 
-      public static IGDEDOLNAKF valueOf(
-          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-        if (desc.getType() != getDescriptor()) {
-          throw new java.lang.IllegalArgumentException(
-            "EnumValueDescriptor is not for this type.");
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.RoutePointOuterClass.internal_static_RoutePoint_Action_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.class, emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.Builder.class);
+      }
+
+      private int detailCase_ = 0;
+      @SuppressWarnings("serial")
+      private java.lang.Object detail_;
+      public enum DetailCase
+          implements com.google.protobuf.Internal.EnumLite,
+              com.google.protobuf.AbstractMessage.InternalOneOfEnum {
+        TRIGGER_ABILITY(100),
+        DETAIL_NOT_SET(0);
+        private final int value;
+        private DetailCase(int value) {
+          this.value = value;
         }
-        if (desc.getIndex() == -1) {
-          return UNRECOGNIZED;
+        /**
+         * @param value The number of the enum to look for.
+         * @return The enum associated with the given number.
+         * @deprecated Use {@link #forNumber(int)} instead.
+         */
+        @java.lang.Deprecated
+        public static DetailCase valueOf(int value) {
+          return forNumber(value);
         }
-        return VALUES[desc.getIndex()];
+
+        public static DetailCase forNumber(int value) {
+          switch (value) {
+            case 100: return TRIGGER_ABILITY;
+            case 0: return DETAIL_NOT_SET;
+            default: return null;
+          }
+        }
+        public int getNumber() {
+          return this.value;
+        }
+      };
+
+      public DetailCase
+      getDetailCase() {
+        return DetailCase.forNumber(
+            detailCase_);
       }
 
-      private final int value;
-
-      private IGDEDOLNAKF(int value) {
-        this.value = value;
+      public static final int IDLMBIENFEI_FIELD_NUMBER = 1;
+      private boolean iDLMBIENFEI_ = false;
+      /**
+       * <code>bool IDLMBIENFEI = 1;</code>
+       * @return The iDLMBIENFEI.
+       */
+      @java.lang.Override
+      public boolean getIDLMBIENFEI() {
+        return iDLMBIENFEI_;
       }
 
-      // @@protoc_insertion_point(enum_scope:RoutePoint.IGDEDOLNAKF)
+      public static final int APEEJHADENG_FIELD_NUMBER = 2;
+      private float aPEEJHADENG_ = 0F;
+      /**
+       * <code>float APEEJHADENG = 2;</code>
+       * @return The aPEEJHADENG.
+       */
+      @java.lang.Override
+      public float getAPEEJHADENG() {
+        return aPEEJHADENG_;
+      }
+
+      public static final int TRIGGER_ABILITY_FIELD_NUMBER = 100;
+      /**
+       * <code>._TriggerAbility trigger_ability = 100;</code>
+       * @return Whether the triggerAbility field is set.
+       */
+      @java.lang.Override
+      public boolean hasTriggerAbility() {
+        return detailCase_ == 100;
+      }
+      /**
+       * <code>._TriggerAbility trigger_ability = 100;</code>
+       * @return The triggerAbility.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.TriggerAbility._TriggerAbility getTriggerAbility() {
+        if (detailCase_ == 100) {
+           return (emu.grasscutter.net.proto.TriggerAbility._TriggerAbility) detail_;
+        }
+        return emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.getDefaultInstance();
+      }
+      /**
+       * <code>._TriggerAbility trigger_ability = 100;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.TriggerAbility._TriggerAbilityOrBuilder getTriggerAbilityOrBuilder() {
+        if (detailCase_ == 100) {
+           return (emu.grasscutter.net.proto.TriggerAbility._TriggerAbility) detail_;
+        }
+        return emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.getDefaultInstance();
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (iDLMBIENFEI_ != false) {
+          output.writeBool(1, iDLMBIENFEI_);
+        }
+        if (java.lang.Float.floatToRawIntBits(aPEEJHADENG_) != 0) {
+          output.writeFloat(2, aPEEJHADENG_);
+        }
+        if (detailCase_ == 100) {
+          output.writeMessage(100, (emu.grasscutter.net.proto.TriggerAbility._TriggerAbility) detail_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (iDLMBIENFEI_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(1, iDLMBIENFEI_);
+        }
+        if (java.lang.Float.floatToRawIntBits(aPEEJHADENG_) != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeFloatSize(2, aPEEJHADENG_);
+        }
+        if (detailCase_ == 100) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(100, (emu.grasscutter.net.proto.TriggerAbility._TriggerAbility) detail_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action other = (emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action) obj;
+
+        if (getIDLMBIENFEI()
+            != other.getIDLMBIENFEI()) return false;
+        if (java.lang.Float.floatToIntBits(getAPEEJHADENG())
+            != java.lang.Float.floatToIntBits(
+                other.getAPEEJHADENG())) return false;
+        if (!getDetailCase().equals(other.getDetailCase())) return false;
+        switch (detailCase_) {
+          case 100:
+            if (!getTriggerAbility()
+                .equals(other.getTriggerAbility())) return false;
+            break;
+          case 0:
+          default:
+        }
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + IDLMBIENFEI_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIDLMBIENFEI());
+        hash = (37 * hash) + APEEJHADENG_FIELD_NUMBER;
+        hash = (53 * hash) + java.lang.Float.floatToIntBits(
+            getAPEEJHADENG());
+        switch (detailCase_) {
+          case 100:
+            hash = (37 * hash) + TRIGGER_ABILITY_FIELD_NUMBER;
+            hash = (53 * hash) + getTriggerAbility().hashCode();
+            break;
+          case 0:
+          default:
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code RoutePoint.Action}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:RoutePoint.Action)
+          emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.ActionOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.RoutePointOuterClass.internal_static_RoutePoint_Action_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.RoutePointOuterClass.internal_static_RoutePoint_Action_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.class, emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          iDLMBIENFEI_ = false;
+          aPEEJHADENG_ = 0F;
+          if (triggerAbilityBuilder_ != null) {
+            triggerAbilityBuilder_.clear();
+          }
+          detailCase_ = 0;
+          detail_ = null;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.RoutePointOuterClass.internal_static_RoutePoint_Action_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action build() {
+          emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action buildPartial() {
+          emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action result = new emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          buildPartialOneofs(result);
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.iDLMBIENFEI_ = iDLMBIENFEI_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.aPEEJHADENG_ = aPEEJHADENG_;
+          }
+        }
+
+        private void buildPartialOneofs(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action result) {
+          result.detailCase_ = detailCase_;
+          result.detail_ = this.detail_;
+          if (detailCase_ == 100 &&
+              triggerAbilityBuilder_ != null) {
+            result.detail_ = triggerAbilityBuilder_.build();
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action) {
+            return mergeFrom((emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action other) {
+          if (other == emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.getDefaultInstance()) return this;
+          if (other.getIDLMBIENFEI() != false) {
+            setIDLMBIENFEI(other.getIDLMBIENFEI());
+          }
+          if (java.lang.Float.floatToRawIntBits(other.getAPEEJHADENG()) != 0) {
+            setAPEEJHADENG(other.getAPEEJHADENG());
+          }
+          switch (other.getDetailCase()) {
+            case TRIGGER_ABILITY: {
+              mergeTriggerAbility(other.getTriggerAbility());
+              break;
+            }
+            case DETAIL_NOT_SET: {
+              break;
+            }
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  iDLMBIENFEI_ = input.readBool();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 21: {
+                  aPEEJHADENG_ = input.readFloat();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 21
+                case 802: {
+                  input.readMessage(
+                      internalGetTriggerAbilityFieldBuilder().getBuilder(),
+                      extensionRegistry);
+                  detailCase_ = 100;
+                  break;
+                } // case 802
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int detailCase_ = 0;
+        private java.lang.Object detail_;
+        public DetailCase
+            getDetailCase() {
+          return DetailCase.forNumber(
+              detailCase_);
+        }
+
+        public Builder clearDetail() {
+          detailCase_ = 0;
+          detail_ = null;
+          onChanged();
+          return this;
+        }
+
+        private int bitField0_;
+
+        private boolean iDLMBIENFEI_ ;
+        /**
+         * <code>bool IDLMBIENFEI = 1;</code>
+         * @return The iDLMBIENFEI.
+         */
+        @java.lang.Override
+        public boolean getIDLMBIENFEI() {
+          return iDLMBIENFEI_;
+        }
+        /**
+         * <code>bool IDLMBIENFEI = 1;</code>
+         * @param value The iDLMBIENFEI to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIDLMBIENFEI(boolean value) {
+
+          iDLMBIENFEI_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool IDLMBIENFEI = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIDLMBIENFEI() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          iDLMBIENFEI_ = false;
+          onChanged();
+          return this;
+        }
+
+        private float aPEEJHADENG_ ;
+        /**
+         * <code>float APEEJHADENG = 2;</code>
+         * @return The aPEEJHADENG.
+         */
+        @java.lang.Override
+        public float getAPEEJHADENG() {
+          return aPEEJHADENG_;
+        }
+        /**
+         * <code>float APEEJHADENG = 2;</code>
+         * @param value The aPEEJHADENG to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAPEEJHADENG(float value) {
+
+          aPEEJHADENG_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>float APEEJHADENG = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearAPEEJHADENG() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          aPEEJHADENG_ = 0F;
+          onChanged();
+          return this;
+        }
+
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.TriggerAbility._TriggerAbility, emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.Builder, emu.grasscutter.net.proto.TriggerAbility._TriggerAbilityOrBuilder> triggerAbilityBuilder_;
+        /**
+         * <code>._TriggerAbility trigger_ability = 100;</code>
+         * @return Whether the triggerAbility field is set.
+         */
+        @java.lang.Override
+        public boolean hasTriggerAbility() {
+          return detailCase_ == 100;
+        }
+        /**
+         * <code>._TriggerAbility trigger_ability = 100;</code>
+         * @return The triggerAbility.
+         */
+        @java.lang.Override
+        public emu.grasscutter.net.proto.TriggerAbility._TriggerAbility getTriggerAbility() {
+          if (triggerAbilityBuilder_ == null) {
+            if (detailCase_ == 100) {
+              return (emu.grasscutter.net.proto.TriggerAbility._TriggerAbility) detail_;
+            }
+            return emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.getDefaultInstance();
+          } else {
+            if (detailCase_ == 100) {
+              return triggerAbilityBuilder_.getMessage();
+            }
+            return emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.getDefaultInstance();
+          }
+        }
+        /**
+         * <code>._TriggerAbility trigger_ability = 100;</code>
+         */
+        public Builder setTriggerAbility(emu.grasscutter.net.proto.TriggerAbility._TriggerAbility value) {
+          if (triggerAbilityBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            detail_ = value;
+            onChanged();
+          } else {
+            triggerAbilityBuilder_.setMessage(value);
+          }
+          detailCase_ = 100;
+          return this;
+        }
+        /**
+         * <code>._TriggerAbility trigger_ability = 100;</code>
+         */
+        public Builder setTriggerAbility(
+            emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.Builder builderForValue) {
+          if (triggerAbilityBuilder_ == null) {
+            detail_ = builderForValue.build();
+            onChanged();
+          } else {
+            triggerAbilityBuilder_.setMessage(builderForValue.build());
+          }
+          detailCase_ = 100;
+          return this;
+        }
+        /**
+         * <code>._TriggerAbility trigger_ability = 100;</code>
+         */
+        public Builder mergeTriggerAbility(emu.grasscutter.net.proto.TriggerAbility._TriggerAbility value) {
+          if (triggerAbilityBuilder_ == null) {
+            if (detailCase_ == 100 &&
+                detail_ != emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.getDefaultInstance()) {
+              detail_ = emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.newBuilder((emu.grasscutter.net.proto.TriggerAbility._TriggerAbility) detail_)
+                  .mergeFrom(value).buildPartial();
+            } else {
+              detail_ = value;
+            }
+            onChanged();
+          } else {
+            if (detailCase_ == 100) {
+              triggerAbilityBuilder_.mergeFrom(value);
+            } else {
+              triggerAbilityBuilder_.setMessage(value);
+            }
+          }
+          detailCase_ = 100;
+          return this;
+        }
+        /**
+         * <code>._TriggerAbility trigger_ability = 100;</code>
+         */
+        public Builder clearTriggerAbility() {
+          if (triggerAbilityBuilder_ == null) {
+            if (detailCase_ == 100) {
+              detailCase_ = 0;
+              detail_ = null;
+              onChanged();
+            }
+          } else {
+            if (detailCase_ == 100) {
+              detailCase_ = 0;
+              detail_ = null;
+            }
+            triggerAbilityBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>._TriggerAbility trigger_ability = 100;</code>
+         */
+        public emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.Builder getTriggerAbilityBuilder() {
+          return internalGetTriggerAbilityFieldBuilder().getBuilder();
+        }
+        /**
+         * <code>._TriggerAbility trigger_ability = 100;</code>
+         */
+        @java.lang.Override
+        public emu.grasscutter.net.proto.TriggerAbility._TriggerAbilityOrBuilder getTriggerAbilityOrBuilder() {
+          if ((detailCase_ == 100) && (triggerAbilityBuilder_ != null)) {
+            return triggerAbilityBuilder_.getMessageOrBuilder();
+          } else {
+            if (detailCase_ == 100) {
+              return (emu.grasscutter.net.proto.TriggerAbility._TriggerAbility) detail_;
+            }
+            return emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.getDefaultInstance();
+          }
+        }
+        /**
+         * <code>._TriggerAbility trigger_ability = 100;</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.TriggerAbility._TriggerAbility, emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.Builder, emu.grasscutter.net.proto.TriggerAbility._TriggerAbilityOrBuilder> 
+            internalGetTriggerAbilityFieldBuilder() {
+          if (triggerAbilityBuilder_ == null) {
+            if (!(detailCase_ == 100)) {
+              detail_ = emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.getDefaultInstance();
+            }
+            triggerAbilityBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                emu.grasscutter.net.proto.TriggerAbility._TriggerAbility, emu.grasscutter.net.proto.TriggerAbility._TriggerAbility.Builder, emu.grasscutter.net.proto.TriggerAbility._TriggerAbilityOrBuilder>(
+                    (emu.grasscutter.net.proto.TriggerAbility._TriggerAbility) detail_,
+                    getParentForChildren(),
+                    isClean());
+            detail_ = null;
+          }
+          detailCase_ = 100;
+          onChanged();
+          return triggerAbilityBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:RoutePoint.Action)
+      }
+
+      // @@protoc_insertion_point(class_scope:RoutePoint.Action)
+      private static final emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action();
+      }
+
+      public static emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<Action>
+          PARSER = new com.google.protobuf.AbstractParser<Action>() {
+        @java.lang.Override
+        public Action parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<Action> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<Action> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
     }
 
     private int bitField0_;
+    private int moveParamsCase_ = 0;
+    @SuppressWarnings("serial")
+    private java.lang.Object moveParams_;
+    public enum MoveParamsCase
+        implements com.google.protobuf.Internal.EnumLite,
+            com.google.protobuf.AbstractMessage.InternalOneOfEnum {
+      VELOCITY(11),
+      TIME(12),
+      MOVEPARAMS_NOT_SET(0);
+      private final int value;
+      private MoveParamsCase(int value) {
+        this.value = value;
+      }
+      /**
+       * @param value The number of the enum to look for.
+       * @return The enum associated with the given number.
+       * @deprecated Use {@link #forNumber(int)} instead.
+       */
+      @java.lang.Deprecated
+      public static MoveParamsCase valueOf(int value) {
+        return forNumber(value);
+      }
+
+      public static MoveParamsCase forNumber(int value) {
+        switch (value) {
+          case 11: return VELOCITY;
+          case 12: return TIME;
+          case 0: return MOVEPARAMS_NOT_SET;
+          default: return null;
+        }
+      }
+      public int getNumber() {
+        return this.value;
+      }
+    };
+
+    public MoveParamsCase
+    getMoveParamsCase() {
+      return MoveParamsCase.forNumber(
+          moveParamsCase_);
+    }
+
     private int rotateParamsCase_ = 0;
     @SuppressWarnings("serial")
     private java.lang.Object rotateParams_;
@@ -410,74 +1140,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           rotateParamsCase_);
     }
 
-    private int moveParamsCase_ = 0;
-    @SuppressWarnings("serial")
-    private java.lang.Object moveParams_;
-    public enum MoveParamsCase
-        implements com.google.protobuf.Internal.EnumLite,
-            com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      VELOCITY(11),
-      TIME(12),
-      MOVEPARAMS_NOT_SET(0);
-      private final int value;
-      private MoveParamsCase(int value) {
-        this.value = value;
-      }
-      /**
-       * @param value The number of the enum to look for.
-       * @return The enum associated with the given number.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static MoveParamsCase valueOf(int value) {
-        return forNumber(value);
-      }
-
-      public static MoveParamsCase forNumber(int value) {
-        switch (value) {
-          case 11: return VELOCITY;
-          case 12: return TIME;
-          case 0: return MOVEPARAMS_NOT_SET;
-          default: return null;
-        }
-      }
-      public int getNumber() {
-        return this.value;
-      }
-    };
-
-    public MoveParamsCase
-    getMoveParamsCase() {
-      return MoveParamsCase.forNumber(
-          moveParamsCase_);
-    }
-
-    public static final int ACTION_FIELD_NUMBER = 25;
-    private emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO action_;
-    /**
-     * <code>.EMEJENPCHLO action = 25;</code>
-     * @return Whether the action field is set.
-     */
-    @java.lang.Override
-    public boolean hasAction() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.EMEJENPCHLO action = 25;</code>
-     * @return The action.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO getAction() {
-      return action_ == null ? emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.getDefaultInstance() : action_;
-    }
-    /**
-     * <code>.EMEJENPCHLO action = 25;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLOOrBuilder getActionOrBuilder() {
-      return action_ == null ? emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.getDefaultInstance() : action_;
-    }
-
     public static final int POSITION_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector position_;
     /**
@@ -486,7 +1148,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
      */
     @java.lang.Override
     public boolean hasPosition() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <code>.Vector position = 1;</code>
@@ -504,35 +1166,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
     }
 
-    public static final int LNDBCAEOICD_FIELD_NUMBER = 30;
-    private int lNDBCAEOICD_ = 0;
-    /**
-     * <code>.RoutePoint.IGDEDOLNAKF LNDBCAEOICD = 30;</code>
-     * @return The enum numeric value on the wire for lNDBCAEOICD.
-     */
-    @java.lang.Override public int getLNDBCAEOICDValue() {
-      return lNDBCAEOICD_;
-    }
-    /**
-     * <code>.RoutePoint.IGDEDOLNAKF LNDBCAEOICD = 30;</code>
-     * @return The lNDBCAEOICD.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF getLNDBCAEOICD() {
-      emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF result = emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF.forNumber(lNDBCAEOICD_);
-      return result == null ? emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF.UNRECOGNIZED : result;
-    }
-
-    public static final int EIHOHLKAHMF_FIELD_NUMBER = 27;
-    private int eIHOHLKAHMF_ = 0;
-    /**
-     * <code>uint32 EIHOHLKAHMF = 27;</code>
-     * @return The eIHOHLKAHMF.
-     */
-    @java.lang.Override
-    public int getEIHOHLKAHMF() {
-      return eIHOHLKAHMF_;
-    }
-
     public static final int ARRIVE_RANGE_FIELD_NUMBER = 2;
     private float arriveRange_ = 0F;
     /**
@@ -542,39 +1175,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public float getArriveRange() {
       return arriveRange_;
-    }
-
-    public static final int MGNMPMKHHEI_FIELD_NUMBER = 29;
-    private boolean mGNMPMKHHEI_ = false;
-    /**
-     * <code>bool MGNMPMKHHEI = 29;</code>
-     * @return The mGNMPMKHHEI.
-     */
-    @java.lang.Override
-    public boolean getMGNMPMKHHEI() {
-      return mGNMPMKHHEI_;
-    }
-
-    public static final int PLKKAGBMEHC_FIELD_NUMBER = 28;
-    private boolean pLKKAGBMEHC_ = false;
-    /**
-     * <code>bool PLKKAGBMEHC = 28;</code>
-     * @return The pLKKAGBMEHC.
-     */
-    @java.lang.Override
-    public boolean getPLKKAGBMEHC() {
-      return pLKKAGBMEHC_;
-    }
-
-    public static final int OJHGMEPOMPO_FIELD_NUMBER = 26;
-    private boolean oJHGMEPOMPO_ = false;
-    /**
-     * <code>bool OJHGMEPOMPO = 26;</code>
-     * @return The oJHGMEPOMPO.
-     */
-    @java.lang.Override
-    public boolean getOJHGMEPOMPO() {
-      return oJHGMEPOMPO_;
     }
 
     public static final int HAS_REACH_EVENT_FIELD_NUMBER = 3;
@@ -602,19 +1202,149 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
     public static final int POINT_TYPE_FIELD_NUMBER = 24;
     private int pointType_ = 0;
     /**
-     * <code>.PHCHPFLPIFL point_type = 24;</code>
+     * <code>.PCHAFJBDIJE point_type = 24;</code>
      * @return The enum numeric value on the wire for pointType.
      */
     @java.lang.Override public int getPointTypeValue() {
       return pointType_;
     }
     /**
-     * <code>.PHCHPFLPIFL point_type = 24;</code>
+     * <code>.PCHAFJBDIJE point_type = 24;</code>
      * @return The pointType.
      */
-    @java.lang.Override public emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL getPointType() {
-      emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL result = emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL.forNumber(pointType_);
-      return result == null ? emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL.UNRECOGNIZED : result;
+    @java.lang.Override public emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE getPointType() {
+      emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE result = emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE.forNumber(pointType_);
+      return result == null ? emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE.UNRECOGNIZED : result;
+    }
+
+    public static final int ACTION_FIELD_NUMBER = 25;
+    private emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action action_;
+    /**
+     * <code>.RoutePoint.Action action = 25;</code>
+     * @return Whether the action field is set.
+     */
+    @java.lang.Override
+    public boolean hasAction() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.RoutePoint.Action action = 25;</code>
+     * @return The action.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action getAction() {
+      return action_ == null ? emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.getDefaultInstance() : action_;
+    }
+    /**
+     * <code>.RoutePoint.Action action = 25;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.ActionOrBuilder getActionOrBuilder() {
+      return action_ == null ? emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.getDefaultInstance() : action_;
+    }
+
+    public static final int DBAGHNADECM_FIELD_NUMBER = 26;
+    private boolean dBAGHNADECM_ = false;
+    /**
+     * <code>bool DBAGHNADECM = 26;</code>
+     * @return The dBAGHNADECM.
+     */
+    @java.lang.Override
+    public boolean getDBAGHNADECM() {
+      return dBAGHNADECM_;
+    }
+
+    public static final int HMLDAHELHAB_FIELD_NUMBER = 27;
+    private int hMLDAHELHAB_ = 0;
+    /**
+     * <code>uint32 HMLDAHELHAB = 27;</code>
+     * @return The hMLDAHELHAB.
+     */
+    @java.lang.Override
+    public int getHMLDAHELHAB() {
+      return hMLDAHELHAB_;
+    }
+
+    public static final int HNALOENHFFO_FIELD_NUMBER = 28;
+    private boolean hNALOENHFFO_ = false;
+    /**
+     * <code>bool HNALOENHFFO = 28;</code>
+     * @return The hNALOENHFFO.
+     */
+    @java.lang.Override
+    public boolean getHNALOENHFFO() {
+      return hNALOENHFFO_;
+    }
+
+    public static final int OBCMFMFCGDE_FIELD_NUMBER = 29;
+    private boolean oBCMFMFCGDE_ = false;
+    /**
+     * <code>bool OBCMFMFCGDE = 29;</code>
+     * @return The oBCMFMFCGDE.
+     */
+    @java.lang.Override
+    public boolean getOBCMFMFCGDE() {
+      return oBCMFMFCGDE_;
+    }
+
+    public static final int EGLFPGJCHNK_FIELD_NUMBER = 30;
+    private int eGLFPGJCHNK_ = 0;
+    /**
+     * <code>.RoutePointObstacleBehavior EGLFPGJCHNK = 30;</code>
+     * @return The enum numeric value on the wire for eGLFPGJCHNK.
+     */
+    @java.lang.Override public int getEGLFPGJCHNKValue() {
+      return eGLFPGJCHNK_;
+    }
+    /**
+     * <code>.RoutePointObstacleBehavior EGLFPGJCHNK = 30;</code>
+     * @return The eGLFPGJCHNK.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior getEGLFPGJCHNK() {
+      emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior result = emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior.forNumber(eGLFPGJCHNK_);
+      return result == null ? emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior.UNRECOGNIZED : result;
+    }
+
+    public static final int VELOCITY_FIELD_NUMBER = 11;
+    /**
+     * <code>float velocity = 11;</code>
+     * @return Whether the velocity field is set.
+     */
+    @java.lang.Override
+    public boolean hasVelocity() {
+      return moveParamsCase_ == 11;
+    }
+    /**
+     * <code>float velocity = 11;</code>
+     * @return The velocity.
+     */
+    @java.lang.Override
+    public float getVelocity() {
+      if (moveParamsCase_ == 11) {
+        return (java.lang.Float) moveParams_;
+      }
+      return 0F;
+    }
+
+    public static final int TIME_FIELD_NUMBER = 12;
+    /**
+     * <code>float time = 12;</code>
+     * @return Whether the time field is set.
+     */
+    @java.lang.Override
+    public boolean hasTime() {
+      return moveParamsCase_ == 12;
+    }
+    /**
+     * <code>float time = 12;</code>
+     * @return The time.
+     */
+    @java.lang.Override
+    public float getTime() {
+      if (moveParamsCase_ == 12) {
+        return (java.lang.Float) moveParams_;
+      }
+      return 0F;
     }
 
     public static final int ROTATION_FIELD_NUMBER = 21;
@@ -710,48 +1440,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       return emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance();
     }
 
-    public static final int VELOCITY_FIELD_NUMBER = 11;
-    /**
-     * <code>float velocity = 11;</code>
-     * @return Whether the velocity field is set.
-     */
-    @java.lang.Override
-    public boolean hasVelocity() {
-      return moveParamsCase_ == 11;
-    }
-    /**
-     * <code>float velocity = 11;</code>
-     * @return The velocity.
-     */
-    @java.lang.Override
-    public float getVelocity() {
-      if (moveParamsCase_ == 11) {
-        return (java.lang.Float) moveParams_;
-      }
-      return 0F;
-    }
-
-    public static final int TIME_FIELD_NUMBER = 12;
-    /**
-     * <code>float time = 12;</code>
-     * @return Whether the time field is set.
-     */
-    @java.lang.Override
-    public boolean hasTime() {
-      return moveParamsCase_ == 12;
-    }
-    /**
-     * <code>float time = 12;</code>
-     * @return The time.
-     */
-    @java.lang.Override
-    public float getTime() {
-      if (moveParamsCase_ == 12) {
-        return (java.lang.Float) moveParams_;
-      }
-      return 0F;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -766,7 +1454,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(1, getPosition());
       }
       if (java.lang.Float.floatToRawIntBits(arriveRange_) != 0) {
@@ -795,32 +1483,32 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       if (rotateParamsCase_ == 23) {
         output.writeMessage(23, (emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion) rotateParams_);
       }
-      if (pointType_ != emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL.PHCHPFLPIFL_DEFAULT_VALUE.getNumber()) {
+      if (pointType_ != emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE.PCHAFJBDIJE_DEFAULT_VALUE.getNumber()) {
         output.writeEnum(24, pointType_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(25, getAction());
       }
-      if (oJHGMEPOMPO_ != false) {
-        output.writeBool(26, oJHGMEPOMPO_);
+      if (dBAGHNADECM_ != false) {
+        output.writeBool(26, dBAGHNADECM_);
       }
-      if (eIHOHLKAHMF_ != 0) {
-        output.writeUInt32(27, eIHOHLKAHMF_);
+      if (hMLDAHELHAB_ != 0) {
+        output.writeUInt32(27, hMLDAHELHAB_);
       }
-      if (pLKKAGBMEHC_ != false) {
-        output.writeBool(28, pLKKAGBMEHC_);
+      if (hNALOENHFFO_ != false) {
+        output.writeBool(28, hNALOENHFFO_);
       }
-      if (mGNMPMKHHEI_ != false) {
-        output.writeBool(29, mGNMPMKHHEI_);
+      if (oBCMFMFCGDE_ != false) {
+        output.writeBool(29, oBCMFMFCGDE_);
       }
-      if (lNDBCAEOICD_ != emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF.IGDEDOLNAKF_KEEP_MOVE.getNumber()) {
-        output.writeEnum(30, lNDBCAEOICD_);
+      if (eGLFPGJCHNK_ != emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior.RoutePointObstacleBehavior_KEEP_MOVE.getNumber()) {
+        output.writeEnum(30, eGLFPGJCHNK_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getPosition());
       }
@@ -858,33 +1546,33 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(23, (emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion) rotateParams_);
       }
-      if (pointType_ != emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL.PHCHPFLPIFL_DEFAULT_VALUE.getNumber()) {
+      if (pointType_ != emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE.PCHAFJBDIJE_DEFAULT_VALUE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(24, pointType_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(25, getAction());
       }
-      if (oJHGMEPOMPO_ != false) {
+      if (dBAGHNADECM_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(26, oJHGMEPOMPO_);
+          .computeBoolSize(26, dBAGHNADECM_);
       }
-      if (eIHOHLKAHMF_ != 0) {
+      if (hMLDAHELHAB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(27, eIHOHLKAHMF_);
+          .computeUInt32Size(27, hMLDAHELHAB_);
       }
-      if (pLKKAGBMEHC_ != false) {
+      if (hNALOENHFFO_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(28, pLKKAGBMEHC_);
+          .computeBoolSize(28, hNALOENHFFO_);
       }
-      if (mGNMPMKHHEI_ != false) {
+      if (oBCMFMFCGDE_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(29, mGNMPMKHHEI_);
+          .computeBoolSize(29, oBCMFMFCGDE_);
       }
-      if (lNDBCAEOICD_ != emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF.IGDEDOLNAKF_KEEP_MOVE.getNumber()) {
+      if (eGLFPGJCHNK_ != emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior.RoutePointObstacleBehavior_KEEP_MOVE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(30, lNDBCAEOICD_);
+          .computeEnumSize(30, eGLFPGJCHNK_);
       }
       return size;
     }
@@ -910,33 +1598,48 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint other = (emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint) obj;
 
-      if (hasAction() != other.hasAction()) return false;
-      if (hasAction()) {
-        if (!getAction()
-            .equals(other.getAction())) return false;
-      }
       if (hasPosition() != other.hasPosition()) return false;
       if (hasPosition()) {
         if (!getPosition()
             .equals(other.getPosition())) return false;
       }
-      if (lNDBCAEOICD_ != other.lNDBCAEOICD_) return false;
-      if (getEIHOHLKAHMF()
-          != other.getEIHOHLKAHMF()) return false;
       if (java.lang.Float.floatToIntBits(getArriveRange())
           != java.lang.Float.floatToIntBits(
               other.getArriveRange())) return false;
-      if (getMGNMPMKHHEI()
-          != other.getMGNMPMKHHEI()) return false;
-      if (getPLKKAGBMEHC()
-          != other.getPLKKAGBMEHC()) return false;
-      if (getOJHGMEPOMPO()
-          != other.getOJHGMEPOMPO()) return false;
       if (getHasReachEvent()
           != other.getHasReachEvent()) return false;
       if (getSpeedLevel()
           != other.getSpeedLevel()) return false;
       if (pointType_ != other.pointType_) return false;
+      if (hasAction() != other.hasAction()) return false;
+      if (hasAction()) {
+        if (!getAction()
+            .equals(other.getAction())) return false;
+      }
+      if (getDBAGHNADECM()
+          != other.getDBAGHNADECM()) return false;
+      if (getHMLDAHELHAB()
+          != other.getHMLDAHELHAB()) return false;
+      if (getHNALOENHFFO()
+          != other.getHNALOENHFFO()) return false;
+      if (getOBCMFMFCGDE()
+          != other.getOBCMFMFCGDE()) return false;
+      if (eGLFPGJCHNK_ != other.eGLFPGJCHNK_) return false;
+      if (!getMoveParamsCase().equals(other.getMoveParamsCase())) return false;
+      switch (moveParamsCase_) {
+        case 11:
+          if (java.lang.Float.floatToIntBits(getVelocity())
+              != java.lang.Float.floatToIntBits(
+                  other.getVelocity())) return false;
+          break;
+        case 12:
+          if (java.lang.Float.floatToIntBits(getTime())
+              != java.lang.Float.floatToIntBits(
+                  other.getTime())) return false;
+          break;
+        case 0:
+        default:
+      }
       if (!getRotateParamsCase().equals(other.getRotateParamsCase())) return false;
       switch (rotateParamsCase_) {
         case 21:
@@ -954,21 +1657,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         case 0:
         default:
       }
-      if (!getMoveParamsCase().equals(other.getMoveParamsCase())) return false;
-      switch (moveParamsCase_) {
-        case 11:
-          if (java.lang.Float.floatToIntBits(getVelocity())
-              != java.lang.Float.floatToIntBits(
-                  other.getVelocity())) return false;
-          break;
-        case 12:
-          if (java.lang.Float.floatToIntBits(getTime())
-              != java.lang.Float.floatToIntBits(
-                  other.getTime())) return false;
-          break;
-        case 0:
-        default:
-      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -980,30 +1668,13 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasAction()) {
-        hash = (37 * hash) + ACTION_FIELD_NUMBER;
-        hash = (53 * hash) + getAction().hashCode();
-      }
       if (hasPosition()) {
         hash = (37 * hash) + POSITION_FIELD_NUMBER;
         hash = (53 * hash) + getPosition().hashCode();
       }
-      hash = (37 * hash) + LNDBCAEOICD_FIELD_NUMBER;
-      hash = (53 * hash) + lNDBCAEOICD_;
-      hash = (37 * hash) + EIHOHLKAHMF_FIELD_NUMBER;
-      hash = (53 * hash) + getEIHOHLKAHMF();
       hash = (37 * hash) + ARRIVE_RANGE_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getArriveRange());
-      hash = (37 * hash) + MGNMPMKHHEI_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getMGNMPMKHHEI());
-      hash = (37 * hash) + PLKKAGBMEHC_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getPLKKAGBMEHC());
-      hash = (37 * hash) + OJHGMEPOMPO_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOJHGMEPOMPO());
       hash = (37 * hash) + HAS_REACH_EVENT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getHasReachEvent());
@@ -1011,6 +1682,37 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       hash = (53 * hash) + getSpeedLevel();
       hash = (37 * hash) + POINT_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + pointType_;
+      if (hasAction()) {
+        hash = (37 * hash) + ACTION_FIELD_NUMBER;
+        hash = (53 * hash) + getAction().hashCode();
+      }
+      hash = (37 * hash) + DBAGHNADECM_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getDBAGHNADECM());
+      hash = (37 * hash) + HMLDAHELHAB_FIELD_NUMBER;
+      hash = (53 * hash) + getHMLDAHELHAB();
+      hash = (37 * hash) + HNALOENHFFO_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getHNALOENHFFO());
+      hash = (37 * hash) + OBCMFMFCGDE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getOBCMFMFCGDE());
+      hash = (37 * hash) + EGLFPGJCHNK_FIELD_NUMBER;
+      hash = (53 * hash) + eGLFPGJCHNK_;
+      switch (moveParamsCase_) {
+        case 11:
+          hash = (37 * hash) + VELOCITY_FIELD_NUMBER;
+          hash = (53 * hash) + java.lang.Float.floatToIntBits(
+              getVelocity());
+          break;
+        case 12:
+          hash = (37 * hash) + TIME_FIELD_NUMBER;
+          hash = (53 * hash) + java.lang.Float.floatToIntBits(
+              getTime());
+          break;
+        case 0:
+        default:
+      }
       switch (rotateParamsCase_) {
         case 21:
           hash = (37 * hash) + ROTATION_FIELD_NUMBER;
@@ -1023,20 +1725,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         case 23:
           hash = (37 * hash) + AXIS_SPEED_FIELD_NUMBER;
           hash = (53 * hash) + getAxisSpeed().hashCode();
-          break;
-        case 0:
-        default:
-      }
-      switch (moveParamsCase_) {
-        case 11:
-          hash = (37 * hash) + VELOCITY_FIELD_NUMBER;
-          hash = (53 * hash) + java.lang.Float.floatToIntBits(
-              getVelocity());
-          break;
-        case 12:
-          hash = (37 * hash) + TIME_FIELD_NUMBER;
-          hash = (53 * hash) + java.lang.Float.floatToIntBits(
-              getTime());
           break;
         case 0:
         default:
@@ -1171,33 +1859,33 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetActionFieldBuilder();
           internalGetPositionFieldBuilder();
+          internalGetActionFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        action_ = null;
-        if (actionBuilder_ != null) {
-          actionBuilder_.dispose();
-          actionBuilder_ = null;
-        }
         position_ = null;
         if (positionBuilder_ != null) {
           positionBuilder_.dispose();
           positionBuilder_ = null;
         }
-        lNDBCAEOICD_ = 0;
-        eIHOHLKAHMF_ = 0;
         arriveRange_ = 0F;
-        mGNMPMKHHEI_ = false;
-        pLKKAGBMEHC_ = false;
-        oJHGMEPOMPO_ = false;
         hasReachEvent_ = false;
         speedLevel_ = 0;
         pointType_ = 0;
+        action_ = null;
+        if (actionBuilder_ != null) {
+          actionBuilder_.dispose();
+          actionBuilder_ = null;
+        }
+        dBAGHNADECM_ = false;
+        hMLDAHELHAB_ = 0;
+        hNALOENHFFO_ = false;
+        oBCMFMFCGDE_ = false;
+        eGLFPGJCHNK_ = 0;
         if (rotationBuilder_ != null) {
           rotationBuilder_.clear();
         }
@@ -1207,10 +1895,10 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         if (axisSpeedBuilder_ != null) {
           axisSpeedBuilder_.clear();
         }
-        rotateParamsCase_ = 0;
-        rotateParams_ = null;
         moveParamsCase_ = 0;
         moveParams_ = null;
+        rotateParamsCase_ = 0;
+        rotateParams_ = null;
         return this;
       }
 
@@ -1247,48 +1935,50 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.action_ = actionBuilder_ == null
-              ? action_
-              : actionBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.position_ = positionBuilder_ == null
               ? position_
               : positionBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.lNDBCAEOICD_ = lNDBCAEOICD_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.eIHOHLKAHMF_ = eIHOHLKAHMF_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.arriveRange_ = arriveRange_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.mGNMPMKHHEI_ = mGNMPMKHHEI_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.pLKKAGBMEHC_ = pLKKAGBMEHC_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.oJHGMEPOMPO_ = oJHGMEPOMPO_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.hasReachEvent_ = hasReachEvent_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.speedLevel_ = speedLevel_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.pointType_ = pointType_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.action_ = actionBuilder_ == null
+              ? action_
+              : actionBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.dBAGHNADECM_ = dBAGHNADECM_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.hMLDAHELHAB_ = hMLDAHELHAB_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.hNALOENHFFO_ = hNALOENHFFO_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.oBCMFMFCGDE_ = oBCMFMFCGDE_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.eGLFPGJCHNK_ = eGLFPGJCHNK_;
         }
         result.bitField0_ |= to_bitField0_;
       }
 
       private void buildPartialOneofs(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint result) {
+        result.moveParamsCase_ = moveParamsCase_;
+        result.moveParams_ = this.moveParams_;
         result.rotateParamsCase_ = rotateParamsCase_;
         result.rotateParams_ = this.rotateParams_;
         if (rotateParamsCase_ == 21 &&
@@ -1303,8 +1993,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
             axisSpeedBuilder_ != null) {
           result.rotateParams_ = axisSpeedBuilder_.build();
         }
-        result.moveParamsCase_ = moveParamsCase_;
-        result.moveParams_ = this.moveParams_;
       }
 
       @java.lang.Override
@@ -1319,29 +2007,11 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint other) {
         if (other == emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.getDefaultInstance()) return this;
-        if (other.hasAction()) {
-          mergeAction(other.getAction());
-        }
         if (other.hasPosition()) {
           mergePosition(other.getPosition());
         }
-        if (other.lNDBCAEOICD_ != 0) {
-          setLNDBCAEOICDValue(other.getLNDBCAEOICDValue());
-        }
-        if (other.getEIHOHLKAHMF() != 0) {
-          setEIHOHLKAHMF(other.getEIHOHLKAHMF());
-        }
         if (java.lang.Float.floatToRawIntBits(other.getArriveRange()) != 0) {
           setArriveRange(other.getArriveRange());
-        }
-        if (other.getMGNMPMKHHEI() != false) {
-          setMGNMPMKHHEI(other.getMGNMPMKHHEI());
-        }
-        if (other.getPLKKAGBMEHC() != false) {
-          setPLKKAGBMEHC(other.getPLKKAGBMEHC());
-        }
-        if (other.getOJHGMEPOMPO() != false) {
-          setOJHGMEPOMPO(other.getOJHGMEPOMPO());
         }
         if (other.getHasReachEvent() != false) {
           setHasReachEvent(other.getHasReachEvent());
@@ -1351,6 +2021,37 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         }
         if (other.pointType_ != 0) {
           setPointTypeValue(other.getPointTypeValue());
+        }
+        if (other.hasAction()) {
+          mergeAction(other.getAction());
+        }
+        if (other.getDBAGHNADECM() != false) {
+          setDBAGHNADECM(other.getDBAGHNADECM());
+        }
+        if (other.getHMLDAHELHAB() != 0) {
+          setHMLDAHELHAB(other.getHMLDAHELHAB());
+        }
+        if (other.getHNALOENHFFO() != false) {
+          setHNALOENHFFO(other.getHNALOENHFFO());
+        }
+        if (other.getOBCMFMFCGDE() != false) {
+          setOBCMFMFCGDE(other.getOBCMFMFCGDE());
+        }
+        if (other.eGLFPGJCHNK_ != 0) {
+          setEGLFPGJCHNKValue(other.getEGLFPGJCHNKValue());
+        }
+        switch (other.getMoveParamsCase()) {
+          case VELOCITY: {
+            setVelocity(other.getVelocity());
+            break;
+          }
+          case TIME: {
+            setTime(other.getTime());
+            break;
+          }
+          case MOVEPARAMS_NOT_SET: {
+            break;
+          }
         }
         switch (other.getRotateParamsCase()) {
           case ROTATION: {
@@ -1366,19 +2067,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
             break;
           }
           case ROTATEPARAMS_NOT_SET: {
-            break;
-          }
-        }
-        switch (other.getMoveParamsCase()) {
-          case VELOCITY: {
-            setVelocity(other.getVelocity());
-            break;
-          }
-          case TIME: {
-            setTime(other.getTime());
-            break;
-          }
-          case MOVEPARAMS_NOT_SET: {
             break;
           }
         }
@@ -1410,22 +2098,22 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
                 input.readMessage(
                     internalGetPositionFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 21: {
                 arriveRange_ = input.readFloat();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 21
               case 24: {
                 hasReachEvent_ = input.readBool();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 speedLevel_ = input.readInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 93: {
@@ -1461,39 +2149,39 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
               } // case 186
               case 192: {
                 pointType_ = input.readEnum();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 192
               case 202: {
                 input.readMessage(
                     internalGetActionFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 202
               case 208: {
-                oJHGMEPOMPO_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                dBAGHNADECM_ = input.readBool();
+                bitField0_ |= 0x00000040;
                 break;
               } // case 208
               case 216: {
-                eIHOHLKAHMF_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                hMLDAHELHAB_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
                 break;
               } // case 216
               case 224: {
-                pLKKAGBMEHC_ = input.readBool();
-                bitField0_ |= 0x00000040;
+                hNALOENHFFO_ = input.readBool();
+                bitField0_ |= 0x00000100;
                 break;
               } // case 224
               case 232: {
-                mGNMPMKHHEI_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                oBCMFMFCGDE_ = input.readBool();
+                bitField0_ |= 0x00000200;
                 break;
               } // case 232
               case 240: {
-                lNDBCAEOICD_ = input.readEnum();
-                bitField0_ |= 0x00000004;
+                eGLFPGJCHNK_ = input.readEnum();
+                bitField0_ |= 0x00000400;
                 break;
               } // case 240
               default: {
@@ -1511,21 +2199,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         } // finally
         return this;
       }
-      private int rotateParamsCase_ = 0;
-      private java.lang.Object rotateParams_;
-      public RotateParamsCase
-          getRotateParamsCase() {
-        return RotateParamsCase.forNumber(
-            rotateParamsCase_);
-      }
-
-      public Builder clearRotateParams() {
-        rotateParamsCase_ = 0;
-        rotateParams_ = null;
-        onChanged();
-        return this;
-      }
-
       private int moveParamsCase_ = 0;
       private java.lang.Object moveParams_;
       public MoveParamsCase
@@ -1541,126 +2214,22 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private int bitField0_;
+      private int rotateParamsCase_ = 0;
+      private java.lang.Object rotateParams_;
+      public RotateParamsCase
+          getRotateParamsCase() {
+        return RotateParamsCase.forNumber(
+            rotateParamsCase_);
+      }
 
-      private emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO action_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO, emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.Builder, emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLOOrBuilder> actionBuilder_;
-      /**
-       * <code>.EMEJENPCHLO action = 25;</code>
-       * @return Whether the action field is set.
-       */
-      public boolean hasAction() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.EMEJENPCHLO action = 25;</code>
-       * @return The action.
-       */
-      public emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO getAction() {
-        if (actionBuilder_ == null) {
-          return action_ == null ? emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.getDefaultInstance() : action_;
-        } else {
-          return actionBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.EMEJENPCHLO action = 25;</code>
-       */
-      public Builder setAction(emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO value) {
-        if (actionBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          action_ = value;
-        } else {
-          actionBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
+      public Builder clearRotateParams() {
+        rotateParamsCase_ = 0;
+        rotateParams_ = null;
         onChanged();
         return this;
       }
-      /**
-       * <code>.EMEJENPCHLO action = 25;</code>
-       */
-      public Builder setAction(
-          emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.Builder builderForValue) {
-        if (actionBuilder_ == null) {
-          action_ = builderForValue.build();
-        } else {
-          actionBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.EMEJENPCHLO action = 25;</code>
-       */
-      public Builder mergeAction(emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO value) {
-        if (actionBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            action_ != null &&
-            action_ != emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.getDefaultInstance()) {
-            getActionBuilder().mergeFrom(value);
-          } else {
-            action_ = value;
-          }
-        } else {
-          actionBuilder_.mergeFrom(value);
-        }
-        if (action_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.EMEJENPCHLO action = 25;</code>
-       */
-      public Builder clearAction() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        action_ = null;
-        if (actionBuilder_ != null) {
-          actionBuilder_.dispose();
-          actionBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.EMEJENPCHLO action = 25;</code>
-       */
-      public emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.Builder getActionBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetActionFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.EMEJENPCHLO action = 25;</code>
-       */
-      public emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLOOrBuilder getActionOrBuilder() {
-        if (actionBuilder_ != null) {
-          return actionBuilder_.getMessageOrBuilder();
-        } else {
-          return action_ == null ?
-              emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.getDefaultInstance() : action_;
-        }
-      }
-      /**
-       * <code>.EMEJENPCHLO action = 25;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO, emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.Builder, emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLOOrBuilder> 
-          internalGetActionFieldBuilder() {
-        if (actionBuilder_ == null) {
-          actionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO, emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLO.Builder, emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.EMEJENPCHLOOrBuilder>(
-                  getAction(),
-                  getParentForChildren(),
-                  isClean());
-          action_ = null;
-        }
-        return actionBuilder_;
-      }
+
+      private int bitField0_;
 
       private emu.grasscutter.net.proto.VectorOuterClass.Vector position_;
       private com.google.protobuf.SingleFieldBuilder<
@@ -1670,7 +2239,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
        * @return Whether the position field is set.
        */
       public boolean hasPosition() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
        * <code>.Vector position = 1;</code>
@@ -1693,7 +2262,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           positionBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -1707,7 +2276,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           positionBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -1716,7 +2285,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder mergePosition(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (positionBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             position_ != null &&
             position_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPositionBuilder().mergeFrom(value);
@@ -1727,7 +2296,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
           positionBuilder_.mergeFrom(value);
         }
         if (position_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
@@ -1736,7 +2305,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
        * <code>.Vector position = 1;</code>
        */
       public Builder clearPosition() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         position_ = null;
         if (positionBuilder_ != null) {
           positionBuilder_.dispose();
@@ -1749,7 +2318,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
        * <code>.Vector position = 1;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPositionBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetPositionFieldBuilder().getBuilder();
       }
@@ -1781,90 +2350,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         return positionBuilder_;
       }
 
-      private int lNDBCAEOICD_ = 0;
-      /**
-       * <code>.RoutePoint.IGDEDOLNAKF LNDBCAEOICD = 30;</code>
-       * @return The enum numeric value on the wire for lNDBCAEOICD.
-       */
-      @java.lang.Override public int getLNDBCAEOICDValue() {
-        return lNDBCAEOICD_;
-      }
-      /**
-       * <code>.RoutePoint.IGDEDOLNAKF LNDBCAEOICD = 30;</code>
-       * @param value The enum numeric value on the wire for lNDBCAEOICD to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLNDBCAEOICDValue(int value) {
-        lNDBCAEOICD_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.RoutePoint.IGDEDOLNAKF LNDBCAEOICD = 30;</code>
-       * @return The lNDBCAEOICD.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF getLNDBCAEOICD() {
-        emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF result = emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF.forNumber(lNDBCAEOICD_);
-        return result == null ? emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.RoutePoint.IGDEDOLNAKF LNDBCAEOICD = 30;</code>
-       * @param value The lNDBCAEOICD to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setLNDBCAEOICD(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.IGDEDOLNAKF value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
-        lNDBCAEOICD_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.RoutePoint.IGDEDOLNAKF LNDBCAEOICD = 30;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLNDBCAEOICD() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        lNDBCAEOICD_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int eIHOHLKAHMF_ ;
-      /**
-       * <code>uint32 EIHOHLKAHMF = 27;</code>
-       * @return The eIHOHLKAHMF.
-       */
-      @java.lang.Override
-      public int getEIHOHLKAHMF() {
-        return eIHOHLKAHMF_;
-      }
-      /**
-       * <code>uint32 EIHOHLKAHMF = 27;</code>
-       * @param value The eIHOHLKAHMF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEIHOHLKAHMF(int value) {
-
-        eIHOHLKAHMF_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 EIHOHLKAHMF = 27;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEIHOHLKAHMF() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        eIHOHLKAHMF_ = 0;
-        onChanged();
-        return this;
-      }
-
       private float arriveRange_ ;
       /**
        * <code>float arrive_range = 2;</code>
@@ -1882,7 +2367,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       public Builder setArriveRange(float value) {
 
         arriveRange_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1891,104 +2376,8 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearArriveRange() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000002);
         arriveRange_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private boolean mGNMPMKHHEI_ ;
-      /**
-       * <code>bool MGNMPMKHHEI = 29;</code>
-       * @return The mGNMPMKHHEI.
-       */
-      @java.lang.Override
-      public boolean getMGNMPMKHHEI() {
-        return mGNMPMKHHEI_;
-      }
-      /**
-       * <code>bool MGNMPMKHHEI = 29;</code>
-       * @param value The mGNMPMKHHEI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMGNMPMKHHEI(boolean value) {
-
-        mGNMPMKHHEI_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool MGNMPMKHHEI = 29;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMGNMPMKHHEI() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        mGNMPMKHHEI_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean pLKKAGBMEHC_ ;
-      /**
-       * <code>bool PLKKAGBMEHC = 28;</code>
-       * @return The pLKKAGBMEHC.
-       */
-      @java.lang.Override
-      public boolean getPLKKAGBMEHC() {
-        return pLKKAGBMEHC_;
-      }
-      /**
-       * <code>bool PLKKAGBMEHC = 28;</code>
-       * @param value The pLKKAGBMEHC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPLKKAGBMEHC(boolean value) {
-
-        pLKKAGBMEHC_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool PLKKAGBMEHC = 28;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPLKKAGBMEHC() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        pLKKAGBMEHC_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean oJHGMEPOMPO_ ;
-      /**
-       * <code>bool OJHGMEPOMPO = 26;</code>
-       * @return The oJHGMEPOMPO.
-       */
-      @java.lang.Override
-      public boolean getOJHGMEPOMPO() {
-        return oJHGMEPOMPO_;
-      }
-      /**
-       * <code>bool OJHGMEPOMPO = 26;</code>
-       * @param value The oJHGMEPOMPO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOJHGMEPOMPO(boolean value) {
-
-        oJHGMEPOMPO_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool OJHGMEPOMPO = 26;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOJHGMEPOMPO() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        oJHGMEPOMPO_ = false;
         onChanged();
         return this;
       }
@@ -2010,7 +2399,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       public Builder setHasReachEvent(boolean value) {
 
         hasReachEvent_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -2019,7 +2408,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearHasReachEvent() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000004);
         hasReachEvent_ = false;
         onChanged();
         return this;
@@ -2042,7 +2431,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       public Builder setSpeedLevel(int value) {
 
         speedLevel_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2051,7 +2440,7 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearSpeedLevel() {
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000008);
         speedLevel_ = 0;
         onChanged();
         return this;
@@ -2059,53 +2448,436 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
 
       private int pointType_ = 0;
       /**
-       * <code>.PHCHPFLPIFL point_type = 24;</code>
+       * <code>.PCHAFJBDIJE point_type = 24;</code>
        * @return The enum numeric value on the wire for pointType.
        */
       @java.lang.Override public int getPointTypeValue() {
         return pointType_;
       }
       /**
-       * <code>.PHCHPFLPIFL point_type = 24;</code>
+       * <code>.PCHAFJBDIJE point_type = 24;</code>
        * @param value The enum numeric value on the wire for pointType to set.
        * @return This builder for chaining.
        */
       public Builder setPointTypeValue(int value) {
         pointType_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>.PHCHPFLPIFL point_type = 24;</code>
+       * <code>.PCHAFJBDIJE point_type = 24;</code>
        * @return The pointType.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL getPointType() {
-        emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL result = emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL.forNumber(pointType_);
-        return result == null ? emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL.UNRECOGNIZED : result;
+      public emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE getPointType() {
+        emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE result = emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE.forNumber(pointType_);
+        return result == null ? emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE.UNRECOGNIZED : result;
       }
       /**
-       * <code>.PHCHPFLPIFL point_type = 24;</code>
+       * <code>.PCHAFJBDIJE point_type = 24;</code>
        * @param value The pointType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setPointType(emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.PHCHPFLPIFL value) {
+      public Builder setPointType(emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.PCHAFJBDIJE value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000010;
         pointType_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.PHCHPFLPIFL point_type = 24;</code>
+       * <code>.PCHAFJBDIJE point_type = 24;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointType() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000010);
         pointType_ = 0;
         onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action action_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action, emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.Builder, emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.ActionOrBuilder> actionBuilder_;
+      /**
+       * <code>.RoutePoint.Action action = 25;</code>
+       * @return Whether the action field is set.
+       */
+      public boolean hasAction() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <code>.RoutePoint.Action action = 25;</code>
+       * @return The action.
+       */
+      public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action getAction() {
+        if (actionBuilder_ == null) {
+          return action_ == null ? emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.getDefaultInstance() : action_;
+        } else {
+          return actionBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.RoutePoint.Action action = 25;</code>
+       */
+      public Builder setAction(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action value) {
+        if (actionBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          action_ = value;
+        } else {
+          actionBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.RoutePoint.Action action = 25;</code>
+       */
+      public Builder setAction(
+          emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.Builder builderForValue) {
+        if (actionBuilder_ == null) {
+          action_ = builderForValue.build();
+        } else {
+          actionBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.RoutePoint.Action action = 25;</code>
+       */
+      public Builder mergeAction(emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action value) {
+        if (actionBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            action_ != null &&
+            action_ != emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.getDefaultInstance()) {
+            getActionBuilder().mergeFrom(value);
+          } else {
+            action_ = value;
+          }
+        } else {
+          actionBuilder_.mergeFrom(value);
+        }
+        if (action_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.RoutePoint.Action action = 25;</code>
+       */
+      public Builder clearAction() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        action_ = null;
+        if (actionBuilder_ != null) {
+          actionBuilder_.dispose();
+          actionBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.RoutePoint.Action action = 25;</code>
+       */
+      public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.Builder getActionBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return internalGetActionFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.RoutePoint.Action action = 25;</code>
+       */
+      public emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.ActionOrBuilder getActionOrBuilder() {
+        if (actionBuilder_ != null) {
+          return actionBuilder_.getMessageOrBuilder();
+        } else {
+          return action_ == null ?
+              emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.getDefaultInstance() : action_;
+        }
+      }
+      /**
+       * <code>.RoutePoint.Action action = 25;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action, emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.Builder, emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.ActionOrBuilder> 
+          internalGetActionFieldBuilder() {
+        if (actionBuilder_ == null) {
+          actionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action, emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.Action.Builder, emu.grasscutter.net.proto.RoutePointOuterClass.RoutePoint.ActionOrBuilder>(
+                  getAction(),
+                  getParentForChildren(),
+                  isClean());
+          action_ = null;
+        }
+        return actionBuilder_;
+      }
+
+      private boolean dBAGHNADECM_ ;
+      /**
+       * <code>bool DBAGHNADECM = 26;</code>
+       * @return The dBAGHNADECM.
+       */
+      @java.lang.Override
+      public boolean getDBAGHNADECM() {
+        return dBAGHNADECM_;
+      }
+      /**
+       * <code>bool DBAGHNADECM = 26;</code>
+       * @param value The dBAGHNADECM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDBAGHNADECM(boolean value) {
+
+        dBAGHNADECM_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool DBAGHNADECM = 26;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDBAGHNADECM() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        dBAGHNADECM_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int hMLDAHELHAB_ ;
+      /**
+       * <code>uint32 HMLDAHELHAB = 27;</code>
+       * @return The hMLDAHELHAB.
+       */
+      @java.lang.Override
+      public int getHMLDAHELHAB() {
+        return hMLDAHELHAB_;
+      }
+      /**
+       * <code>uint32 HMLDAHELHAB = 27;</code>
+       * @param value The hMLDAHELHAB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHMLDAHELHAB(int value) {
+
+        hMLDAHELHAB_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 HMLDAHELHAB = 27;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHMLDAHELHAB() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        hMLDAHELHAB_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean hNALOENHFFO_ ;
+      /**
+       * <code>bool HNALOENHFFO = 28;</code>
+       * @return The hNALOENHFFO.
+       */
+      @java.lang.Override
+      public boolean getHNALOENHFFO() {
+        return hNALOENHFFO_;
+      }
+      /**
+       * <code>bool HNALOENHFFO = 28;</code>
+       * @param value The hNALOENHFFO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHNALOENHFFO(boolean value) {
+
+        hNALOENHFFO_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool HNALOENHFFO = 28;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHNALOENHFFO() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        hNALOENHFFO_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean oBCMFMFCGDE_ ;
+      /**
+       * <code>bool OBCMFMFCGDE = 29;</code>
+       * @return The oBCMFMFCGDE.
+       */
+      @java.lang.Override
+      public boolean getOBCMFMFCGDE() {
+        return oBCMFMFCGDE_;
+      }
+      /**
+       * <code>bool OBCMFMFCGDE = 29;</code>
+       * @param value The oBCMFMFCGDE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOBCMFMFCGDE(boolean value) {
+
+        oBCMFMFCGDE_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool OBCMFMFCGDE = 29;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOBCMFMFCGDE() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        oBCMFMFCGDE_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int eGLFPGJCHNK_ = 0;
+      /**
+       * <code>.RoutePointObstacleBehavior EGLFPGJCHNK = 30;</code>
+       * @return The enum numeric value on the wire for eGLFPGJCHNK.
+       */
+      @java.lang.Override public int getEGLFPGJCHNKValue() {
+        return eGLFPGJCHNK_;
+      }
+      /**
+       * <code>.RoutePointObstacleBehavior EGLFPGJCHNK = 30;</code>
+       * @param value The enum numeric value on the wire for eGLFPGJCHNK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEGLFPGJCHNKValue(int value) {
+        eGLFPGJCHNK_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.RoutePointObstacleBehavior EGLFPGJCHNK = 30;</code>
+       * @return The eGLFPGJCHNK.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior getEGLFPGJCHNK() {
+        emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior result = emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior.forNumber(eGLFPGJCHNK_);
+        return result == null ? emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.RoutePointObstacleBehavior EGLFPGJCHNK = 30;</code>
+       * @param value The eGLFPGJCHNK to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setEGLFPGJCHNK(emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.RoutePointObstacleBehavior value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000400;
+        eGLFPGJCHNK_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.RoutePointObstacleBehavior EGLFPGJCHNK = 30;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEGLFPGJCHNK() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        eGLFPGJCHNK_ = 0;
+        onChanged();
+        return this;
+      }
+
+      /**
+       * <code>float velocity = 11;</code>
+       * @return Whether the velocity field is set.
+       */
+      public boolean hasVelocity() {
+        return moveParamsCase_ == 11;
+      }
+      /**
+       * <code>float velocity = 11;</code>
+       * @return The velocity.
+       */
+      public float getVelocity() {
+        if (moveParamsCase_ == 11) {
+          return (java.lang.Float) moveParams_;
+        }
+        return 0F;
+      }
+      /**
+       * <code>float velocity = 11;</code>
+       * @param value The velocity to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVelocity(float value) {
+
+        moveParamsCase_ = 11;
+        moveParams_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float velocity = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearVelocity() {
+        if (moveParamsCase_ == 11) {
+          moveParamsCase_ = 0;
+          moveParams_ = null;
+          onChanged();
+        }
+        return this;
+      }
+
+      /**
+       * <code>float time = 12;</code>
+       * @return Whether the time field is set.
+       */
+      public boolean hasTime() {
+        return moveParamsCase_ == 12;
+      }
+      /**
+       * <code>float time = 12;</code>
+       * @return The time.
+       */
+      public float getTime() {
+        if (moveParamsCase_ == 12) {
+          return (java.lang.Float) moveParams_;
+        }
+        return 0F;
+      }
+      /**
+       * <code>float time = 12;</code>
+       * @param value The time to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTime(float value) {
+
+        moveParamsCase_ = 12;
+        moveParams_ = value;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float time = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTime() {
+        if (moveParamsCase_ == 12) {
+          moveParamsCase_ = 0;
+          moveParams_ = null;
+          onChanged();
+        }
         return this;
       }
 
@@ -2529,90 +3301,6 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
         return axisSpeedBuilder_;
       }
 
-      /**
-       * <code>float velocity = 11;</code>
-       * @return Whether the velocity field is set.
-       */
-      public boolean hasVelocity() {
-        return moveParamsCase_ == 11;
-      }
-      /**
-       * <code>float velocity = 11;</code>
-       * @return The velocity.
-       */
-      public float getVelocity() {
-        if (moveParamsCase_ == 11) {
-          return (java.lang.Float) moveParams_;
-        }
-        return 0F;
-      }
-      /**
-       * <code>float velocity = 11;</code>
-       * @param value The velocity to set.
-       * @return This builder for chaining.
-       */
-      public Builder setVelocity(float value) {
-
-        moveParamsCase_ = 11;
-        moveParams_ = value;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float velocity = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearVelocity() {
-        if (moveParamsCase_ == 11) {
-          moveParamsCase_ = 0;
-          moveParams_ = null;
-          onChanged();
-        }
-        return this;
-      }
-
-      /**
-       * <code>float time = 12;</code>
-       * @return Whether the time field is set.
-       */
-      public boolean hasTime() {
-        return moveParamsCase_ == 12;
-      }
-      /**
-       * <code>float time = 12;</code>
-       * @return The time.
-       */
-      public float getTime() {
-        if (moveParamsCase_ == 12) {
-          return (java.lang.Float) moveParams_;
-        }
-        return 0F;
-      }
-      /**
-       * <code>float time = 12;</code>
-       * @param value The time to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTime(float value) {
-
-        moveParamsCase_ = 12;
-        moveParams_ = value;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float time = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTime() {
-        if (moveParamsCase_ == 12) {
-          moveParamsCase_ = 0;
-          moveParams_ = null;
-          onChanged();
-        }
-        return this;
-      }
-
       // @@protoc_insertion_point(builder_scope:RoutePoint)
     }
 
@@ -2669,6 +3357,11 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_RoutePoint_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_RoutePoint_Action_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_RoutePoint_Action_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -2678,45 +3371,54 @@ public final class RoutePointOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020RoutePoint.proto\032\021EMEJENPCHLO.proto\032\024M" +
-      "athQuaternion.proto\032\021PHCHPFLPIFL.proto\032\014" +
-      "Vector.proto\"\343\004\n\nRoutePoint\022\034\n\006action\030\031 " +
-      "\001(\0132\014.EMEJENPCHLO\022\031\n\010position\030\001 \001(\0132\007.Ve" +
-      "ctor\022,\n\013LNDBCAEOICD\030\036 \001(\0162\027.RoutePoint.I" +
-      "GDEDOLNAKF\022\023\n\013EIHOHLKAHMF\030\033 \001(\r\022\024\n\014arriv" +
-      "e_range\030\002 \001(\002\022\023\n\013MGNMPMKHHEI\030\035 \001(\010\022\023\n\013PL" +
-      "KKAGBMEHC\030\034 \001(\010\022\023\n\013OJHGMEPOMPO\030\032 \001(\010\022\027\n\017" +
-      "has_reach_event\030\003 \001(\010\022\023\n\013speed_level\030\004 \001" +
-      "(\005\022 \n\npoint_type\030\030 \001(\0162\014.PHCHPFLPIFL\022\033\n\010" +
-      "rotation\030\025 \001(\0132\007.VectorH\000\022)\n\016rotation_sp" +
-      "eed\030\026 \001(\0132\017.MathQuaternionH\000\022%\n\naxis_spe" +
-      "ed\030\027 \001(\0132\017.MathQuaternionH\000\022\022\n\010velocity\030" +
-      "\013 \001(\002H\001\022\016\n\004time\030\014 \001(\002H\001\"\200\001\n\013IGDEDOLNAKF\022" +
-      "\031\n\025IGDEDOLNAKF_KEEP_MOVE\020\000\022$\n IGDEDOLNAK" +
-      "F_TELEPORT_BY_OBSTACLE\020\001\0220\n,IGDEDOLNAKF_" +
-      "FADE_IN_OUT_TELEPORT_BY_OBSTACLE\020\002B\017\n\rro" +
-      "tate_paramsB\r\n\013move_paramsB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "\n\020RoutePoint.proto\032\024MathQuaternion.proto" +
+      "\032\021PCHAFJBDIJE.proto\032 RoutePointObstacleB" +
+      "ehavior.proto\032\014Vector.proto\032\025_TriggerAbi" +
+      "lity.proto\"\325\004\n\nRoutePoint\022\031\n\010position\030\001 " +
+      "\001(\0132\007.Vector\022\024\n\014arrive_range\030\002 \001(\002\022\027\n\017ha" +
+      "s_reach_event\030\003 \001(\010\022\023\n\013speed_level\030\004 \001(\005" +
+      "\022 \n\npoint_type\030\030 \001(\0162\014.PCHAFJBDIJE\022\"\n\006ac" +
+      "tion\030\031 \001(\0132\022.RoutePoint.Action\022\023\n\013DBAGHN" +
+      "ADECM\030\032 \001(\010\022\023\n\013HMLDAHELHAB\030\033 \001(\r\022\023\n\013HNAL" +
+      "OENHFFO\030\034 \001(\010\022\023\n\013OBCMFMFCGDE\030\035 \001(\010\0220\n\013EG" +
+      "LFPGJCHNK\030\036 \001(\0162\033.RoutePointObstacleBeha" +
+      "vior\022\022\n\010velocity\030\013 \001(\002H\000\022\016\n\004time\030\014 \001(\002H\000" +
+      "\022\033\n\010rotation\030\025 \001(\0132\007.VectorH\001\022)\n\016rotatio" +
+      "n_speed\030\026 \001(\0132\017.MathQuaternionH\001\022%\n\naxis" +
+      "_speed\030\027 \001(\0132\017.MathQuaternionH\001\032i\n\006Actio" +
+      "n\022\023\n\013IDLMBIENFEI\030\001 \001(\010\022\023\n\013APEEJHADENG\030\002 " +
+      "\001(\002\022+\n\017trigger_ability\030d \001(\0132\020._TriggerA" +
+      "bilityH\000B\010\n\006detailB\r\n\013move_paramsB\017\n\rrot" +
+      "ate_paramsB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.MathQuaternionOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.VectorOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.TriggerAbility.getDescriptor(),
         });
     internal_static_RoutePoint_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_RoutePoint_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RoutePoint_descriptor,
-        new java.lang.String[] { "Action", "Position", "LNDBCAEOICD", "EIHOHLKAHMF", "ArriveRange", "MGNMPMKHHEI", "PLKKAGBMEHC", "OJHGMEPOMPO", "HasReachEvent", "SpeedLevel", "PointType", "Rotation", "RotationSpeed", "AxisSpeed", "Velocity", "Time", "RotateParams", "MoveParams", });
+        new java.lang.String[] { "Position", "ArriveRange", "HasReachEvent", "SpeedLevel", "PointType", "Action", "DBAGHNADECM", "HMLDAHELHAB", "HNALOENHFFO", "OBCMFMFCGDE", "EGLFPGJCHNK", "Velocity", "Time", "Rotation", "RotationSpeed", "AxisSpeed", "MoveParams", "RotateParams", });
+    internal_static_RoutePoint_Action_descriptor =
+      internal_static_RoutePoint_descriptor.getNestedType(0);
+    internal_static_RoutePoint_Action_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_RoutePoint_Action_descriptor,
+        new java.lang.String[] { "IDLMBIENFEI", "APEEJHADENG", "TriggerAbility", "Detail", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.EMEJENPCHLOOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MathQuaternionOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.PHCHPFLPIFLOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.PCHAFJBDIJEOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.RoutePointObstacleBehaviorOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.TriggerAbility.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

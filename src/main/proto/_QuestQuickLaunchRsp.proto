@@ -2,9 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 6774
 message _QuestQuickLaunchRsp {
-  int32 retcode = 8;
-  uint32 quest_id = 3;
-  int32 DKMKHOCJAEC = 20000;
-  bool _is_enter_focus_mode = 7;
+  bool _is_enter_focus_mode = 8;
+  uint32 quest_id = 9;
+  int32 IHDMIEOAPGF = 12;
+  int32 retcode = 15;
 }

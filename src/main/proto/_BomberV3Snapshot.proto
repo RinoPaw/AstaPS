@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_BomberV3SnapshotOuterClass";
+
+import "JFCCOAGBPCA.proto";
+import "JHAAGLFPKJB.proto";
+import "OEPOCALHONF.proto";
+import "_BoxExtent.proto";
+
+message _BomberV3Snapshot {
+  int32 OOCCFPBDEBI = 3;
+  uint32 _current_score = 4;
+  map<uint32, uint32> GEPMJCOOMPO = 6;
+  int32 OMPIEJGPOJO = 7;
+  int32 HADGBPJKKPJ = 8;
+  map<uint32, JFCCOAGBPCA> JCODGMDKKEH = 9;
+  uint32 CCCOCHKOLBJ = 10;
+  map<uint32, JHAAGLFPKJB> CMPPDPFKKPB = 11;
+  map<uint32, _BoxExtent> GKENGMNOGFM = 12;
+  map<uint32, _BoxExtent> AJCKPOMOFHP = 13;
+  sfixed64 AJCPILNDCJK = 14;
+  map<uint32, OEPOCALHONF> OEMJFNABJKD = 15;
+}

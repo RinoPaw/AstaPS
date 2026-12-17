@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 22141
 message SetPlayerBornDataReq {
-  string nick_name = 4;
-  uint32 avatar_id = 11;
+  uint32 avatar_id = 1;
+  string nick_name = 12;
 }

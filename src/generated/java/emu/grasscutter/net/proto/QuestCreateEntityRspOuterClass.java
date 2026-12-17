@@ -31,51 +31,55 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.CreateEntityInfo entity = 6;</code>
-     * @return Whether the entity field is set.
-     */
-    boolean hasEntity();
-    /**
-     * <code>.CreateEntityInfo entity = 6;</code>
-     * @return The entity.
-     */
-    emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo getEntity();
-    /**
-     * <code>.CreateEntityInfo entity = 6;</code>
-     */
-    emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfoOrBuilder getEntityOrBuilder();
-
-    /**
-     * <code>uint32 entity_id = 13;</code>
-     * @return The entityId.
-     */
-    int getEntityId();
-
-    /**
-     * <code>bool is_rewind = 1;</code>
+     * <code>bool is_rewind = 2;</code>
      * @return The isRewind.
      */
     boolean getIsRewind();
 
     /**
-     * <code>uint32 quest_id = 12;</code>
-     * @return The questId.
-     */
-    int getQuestId();
-
-    /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 parent_quest_id = 9;</code>
+     * <code>uint32 parent_quest_id = 6;</code>
      * @return The parentQuestId.
      */
     int getParentQuestId();
+
+    /**
+     * <code>uint32 quest_id = 10;</code>
+     * @return The questId.
+     */
+    int getQuestId();
+
+    /**
+     * <code>uint32 entity_id = 11;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
+
+    /**
+     * <code>.CreateEntityInfo entity = 14;</code>
+     * @return Whether the entity field is set.
+     */
+    boolean hasEntity();
+    /**
+     * <code>.CreateEntityInfo entity = 14;</code>
+     * @return The entity.
+     */
+    emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo getEntity();
+    /**
+     * <code>.CreateEntityInfo entity = 14;</code>
+     */
+    emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfoOrBuilder getEntityOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 9256
+   * </pre>
+   *
    * Protobuf type {@code QuestCreateEntityRsp}
    */
   public static final class QuestCreateEntityRsp extends
@@ -118,47 +122,10 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
     }
 
     private int bitField0_;
-    public static final int ENTITY_FIELD_NUMBER = 6;
-    private emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo entity_;
-    /**
-     * <code>.CreateEntityInfo entity = 6;</code>
-     * @return Whether the entity field is set.
-     */
-    @java.lang.Override
-    public boolean hasEntity() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.CreateEntityInfo entity = 6;</code>
-     * @return The entity.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo getEntity() {
-      return entity_ == null ? emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.getDefaultInstance() : entity_;
-    }
-    /**
-     * <code>.CreateEntityInfo entity = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfoOrBuilder getEntityOrBuilder() {
-      return entity_ == null ? emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.getDefaultInstance() : entity_;
-    }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 13;
-    private int entityId_ = 0;
-    /**
-     * <code>uint32 entity_id = 13;</code>
-     * @return The entityId.
-     */
-    @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
-    }
-
-    public static final int IS_REWIND_FIELD_NUMBER = 1;
+    public static final int IS_REWIND_FIELD_NUMBER = 2;
     private boolean isRewind_ = false;
     /**
-     * <code>bool is_rewind = 1;</code>
+     * <code>bool is_rewind = 2;</code>
      * @return The isRewind.
      */
     @java.lang.Override
@@ -166,21 +133,10 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
       return isRewind_;
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 12;
-    private int questId_ = 0;
-    /**
-     * <code>uint32 quest_id = 12;</code>
-     * @return The questId.
-     */
-    @java.lang.Override
-    public int getQuestId() {
-      return questId_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 3;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 3;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -188,15 +144,63 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
       return retcode_;
     }
 
-    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 9;
+    public static final int PARENT_QUEST_ID_FIELD_NUMBER = 6;
     private int parentQuestId_ = 0;
     /**
-     * <code>uint32 parent_quest_id = 9;</code>
+     * <code>uint32 parent_quest_id = 6;</code>
      * @return The parentQuestId.
      */
     @java.lang.Override
     public int getParentQuestId() {
       return parentQuestId_;
+    }
+
+    public static final int QUEST_ID_FIELD_NUMBER = 10;
+    private int questId_ = 0;
+    /**
+     * <code>uint32 quest_id = 10;</code>
+     * @return The questId.
+     */
+    @java.lang.Override
+    public int getQuestId() {
+      return questId_;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 11;
+    private int entityId_ = 0;
+    /**
+     * <code>uint32 entity_id = 11;</code>
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
+    }
+
+    public static final int ENTITY_FIELD_NUMBER = 14;
+    private emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo entity_;
+    /**
+     * <code>.CreateEntityInfo entity = 14;</code>
+     * @return Whether the entity field is set.
+     */
+    @java.lang.Override
+    public boolean hasEntity() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.CreateEntityInfo entity = 14;</code>
+     * @return The entity.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo getEntity() {
+      return entity_ == null ? emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.getDefaultInstance() : entity_;
+    }
+    /**
+     * <code>.CreateEntityInfo entity = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfoOrBuilder getEntityOrBuilder() {
+      return entity_ == null ? emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.getDefaultInstance() : entity_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -214,22 +218,22 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isRewind_ != false) {
-        output.writeBool(1, isRewind_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getEntity());
-      }
-      if (parentQuestId_ != 0) {
-        output.writeUInt32(9, parentQuestId_);
-      }
-      if (questId_ != 0) {
-        output.writeUInt32(12, questId_);
-      }
-      if (entityId_ != 0) {
-        output.writeUInt32(13, entityId_);
+        output.writeBool(2, isRewind_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(3, retcode_);
+      }
+      if (parentQuestId_ != 0) {
+        output.writeUInt32(6, parentQuestId_);
+      }
+      if (questId_ != 0) {
+        output.writeUInt32(10, questId_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(11, entityId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(14, getEntity());
       }
       getUnknownFields().writeTo(output);
     }
@@ -237,27 +241,27 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (isRewind_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isRewind_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getEntity());
-      }
-      if (parentQuestId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, parentQuestId_);
-      }
-      if (questId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, questId_);
-      }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, entityId_);
+          .computeBoolSize(2, isRewind_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(3, retcode_);
+      }
+      if (parentQuestId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, parentQuestId_);
+      }
+      if (questId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, questId_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, entityId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, getEntity());
       }
       return size;
     }
@@ -283,21 +287,21 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.QuestCreateEntityRspOuterClass.QuestCreateEntityRsp other = (emu.grasscutter.net.proto.QuestCreateEntityRspOuterClass.QuestCreateEntityRsp) obj;
 
+      if (getIsRewind()
+          != other.getIsRewind()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (getParentQuestId()
+          != other.getParentQuestId()) return false;
+      if (getQuestId()
+          != other.getQuestId()) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
       if (hasEntity() != other.hasEntity()) return false;
       if (hasEntity()) {
         if (!getEntity()
             .equals(other.getEntity())) return false;
       }
-      if (getEntityId()
-          != other.getEntityId()) return false;
-      if (getIsRewind()
-          != other.getIsRewind()) return false;
-      if (getQuestId()
-          != other.getQuestId()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
-      if (getParentQuestId()
-          != other.getParentQuestId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -309,21 +313,21 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasEntity()) {
-        hash = (37 * hash) + ENTITY_FIELD_NUMBER;
-        hash = (53 * hash) + getEntity().hashCode();
-      }
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
       hash = (37 * hash) + IS_REWIND_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsRewind());
-      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getQuestId();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + PARENT_QUEST_ID_FIELD_NUMBER;
       hash = (53 * hash) + getParentQuestId();
+      hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getQuestId();
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
+      if (hasEntity()) {
+        hash = (37 * hash) + ENTITY_FIELD_NUMBER;
+        hash = (53 * hash) + getEntity().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -422,6 +426,10 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9256
+     * </pre>
+     *
      * Protobuf type {@code QuestCreateEntityRsp}
      */
     public static final class Builder extends
@@ -461,16 +469,16 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isRewind_ = false;
+        retcode_ = 0;
+        parentQuestId_ = 0;
+        questId_ = 0;
+        entityId_ = 0;
         entity_ = null;
         if (entityBuilder_ != null) {
           entityBuilder_.dispose();
           entityBuilder_ = null;
         }
-        entityId_ = 0;
-        isRewind_ = false;
-        questId_ = 0;
-        retcode_ = 0;
-        parentQuestId_ = 0;
         return this;
       }
 
@@ -504,27 +512,27 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
 
       private void buildPartial0(emu.grasscutter.net.proto.QuestCreateEntityRspOuterClass.QuestCreateEntityRsp result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.entity_ = entityBuilder_ == null
-              ? entity_
-              : entityBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.isRewind_ = isRewind_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.entityId_ = entityId_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isRewind_ = isRewind_;
+          result.parentQuestId_ = parentQuestId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.questId_ = questId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.retcode_ = retcode_;
+          result.entityId_ = entityId_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.parentQuestId_ = parentQuestId_;
+          result.entity_ = entityBuilder_ == null
+              ? entity_
+              : entityBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -541,23 +549,23 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QuestCreateEntityRspOuterClass.QuestCreateEntityRsp other) {
         if (other == emu.grasscutter.net.proto.QuestCreateEntityRspOuterClass.QuestCreateEntityRsp.getDefaultInstance()) return this;
-        if (other.hasEntity()) {
-          mergeEntity(other.getEntity());
-        }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
-        }
         if (other.getIsRewind() != false) {
           setIsRewind(other.getIsRewind());
-        }
-        if (other.getQuestId() != 0) {
-          setQuestId(other.getQuestId());
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
         if (other.getParentQuestId() != 0) {
           setParentQuestId(other.getParentQuestId());
+        }
+        if (other.getQuestId() != 0) {
+          setQuestId(other.getQuestId());
+        }
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
+        if (other.hasEntity()) {
+          mergeEntity(other.getEntity());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -583,38 +591,38 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 16: {
                 isRewind_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 50: {
-                input.readMessage(
-                    internalGetEntityFieldBuilder().getBuilder(),
-                    extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 50
-              case 72: {
-                parentQuestId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+              } // case 16
+              case 24: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 96: {
+              } // case 24
+              case 48: {
+                parentQuestId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 80: {
                 questId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 96
-              case 104: {
+              } // case 80
+              case 88: {
                 entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 104
-              case 112: {
-                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 112
+              } // case 88
+              case 114: {
+                input.readMessage(
+                    internalGetEntityFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -632,18 +640,178 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private boolean isRewind_ ;
+      /**
+       * <code>bool is_rewind = 2;</code>
+       * @return The isRewind.
+       */
+      @java.lang.Override
+      public boolean getIsRewind() {
+        return isRewind_;
+      }
+      /**
+       * <code>bool is_rewind = 2;</code>
+       * @param value The isRewind to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsRewind(boolean value) {
+
+        isRewind_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_rewind = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsRewind() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isRewind_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int parentQuestId_ ;
+      /**
+       * <code>uint32 parent_quest_id = 6;</code>
+       * @return The parentQuestId.
+       */
+      @java.lang.Override
+      public int getParentQuestId() {
+        return parentQuestId_;
+      }
+      /**
+       * <code>uint32 parent_quest_id = 6;</code>
+       * @param value The parentQuestId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParentQuestId(int value) {
+
+        parentQuestId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 parent_quest_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParentQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        parentQuestId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int questId_ ;
+      /**
+       * <code>uint32 quest_id = 10;</code>
+       * @return The questId.
+       */
+      @java.lang.Override
+      public int getQuestId() {
+        return questId_;
+      }
+      /**
+       * <code>uint32 quest_id = 10;</code>
+       * @param value The questId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setQuestId(int value) {
+
+        questId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 quest_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        questId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 11;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 11;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo entity_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo, emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.Builder, emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfoOrBuilder> entityBuilder_;
       /**
-       * <code>.CreateEntityInfo entity = 6;</code>
+       * <code>.CreateEntityInfo entity = 14;</code>
        * @return Whether the entity field is set.
        */
       public boolean hasEntity() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000020) != 0);
       }
       /**
-       * <code>.CreateEntityInfo entity = 6;</code>
+       * <code>.CreateEntityInfo entity = 14;</code>
        * @return The entity.
        */
       public emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo getEntity() {
@@ -654,7 +822,7 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.CreateEntityInfo entity = 6;</code>
+       * <code>.CreateEntityInfo entity = 14;</code>
        */
       public Builder setEntity(emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo value) {
         if (entityBuilder_ == null) {
@@ -663,12 +831,12 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
         } else {
           entityBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>.CreateEntityInfo entity = 6;</code>
+       * <code>.CreateEntityInfo entity = 14;</code>
        */
       public Builder setEntity(
           emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.Builder builderForValue) {
@@ -677,16 +845,16 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
         } else {
           entityBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>.CreateEntityInfo entity = 6;</code>
+       * <code>.CreateEntityInfo entity = 14;</code>
        */
       public Builder mergeEntity(emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo value) {
         if (entityBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000020) != 0) &&
             entity_ != null &&
             entity_ != emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.getDefaultInstance()) {
             getEntityBuilder().mergeFrom(value);
@@ -697,16 +865,16 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
           entityBuilder_.mergeFrom(value);
         }
         if (entity_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000020;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.CreateEntityInfo entity = 6;</code>
+       * <code>.CreateEntityInfo entity = 14;</code>
        */
       public Builder clearEntity() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000020);
         entity_ = null;
         if (entityBuilder_ != null) {
           entityBuilder_.dispose();
@@ -716,15 +884,15 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.CreateEntityInfo entity = 6;</code>
+       * <code>.CreateEntityInfo entity = 14;</code>
        */
       public emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.Builder getEntityBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000020;
         onChanged();
         return internalGetEntityFieldBuilder().getBuilder();
       }
       /**
-       * <code>.CreateEntityInfo entity = 6;</code>
+       * <code>.CreateEntityInfo entity = 14;</code>
        */
       public emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfoOrBuilder getEntityOrBuilder() {
         if (entityBuilder_ != null) {
@@ -735,7 +903,7 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>.CreateEntityInfo entity = 6;</code>
+       * <code>.CreateEntityInfo entity = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo, emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.Builder, emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfoOrBuilder> 
@@ -749,166 +917,6 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
           entity_ = null;
         }
         return entityBuilder_;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 13;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 13;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isRewind_ ;
-      /**
-       * <code>bool is_rewind = 1;</code>
-       * @return The isRewind.
-       */
-      @java.lang.Override
-      public boolean getIsRewind() {
-        return isRewind_;
-      }
-      /**
-       * <code>bool is_rewind = 1;</code>
-       * @param value The isRewind to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsRewind(boolean value) {
-
-        isRewind_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_rewind = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsRewind() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isRewind_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int questId_ ;
-      /**
-       * <code>uint32 quest_id = 12;</code>
-       * @return The questId.
-       */
-      @java.lang.Override
-      public int getQuestId() {
-        return questId_;
-      }
-      /**
-       * <code>uint32 quest_id = 12;</code>
-       * @param value The questId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setQuestId(int value) {
-
-        questId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 quest_id = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearQuestId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        questId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int parentQuestId_ ;
-      /**
-       * <code>uint32 parent_quest_id = 9;</code>
-       * @return The parentQuestId.
-       */
-      @java.lang.Override
-      public int getParentQuestId() {
-        return parentQuestId_;
-      }
-      /**
-       * <code>uint32 parent_quest_id = 9;</code>
-       * @param value The parentQuestId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParentQuestId(int value) {
-
-        parentQuestId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 parent_quest_id = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParentQuestId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        parentQuestId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:QuestCreateEntityRsp)
@@ -977,11 +985,11 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032QuestCreateEntityRsp.proto\032\026CreateEnti" +
-      "tyInfo.proto\"\233\001\n\024QuestCreateEntityRsp\022!\n" +
-      "\006entity\030\006 \001(\0132\021.CreateEntityInfo\022\021\n\tenti" +
-      "ty_id\030\r \001(\r\022\021\n\tis_rewind\030\001 \001(\010\022\020\n\010quest_" +
-      "id\030\014 \001(\r\022\017\n\007retcode\030\016 \001(\005\022\027\n\017parent_ques" +
-      "t_id\030\t \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "tyInfo.proto\"\233\001\n\024QuestCreateEntityRsp\022\021\n" +
+      "\tis_rewind\030\002 \001(\010\022\017\n\007retcode\030\003 \001(\005\022\027\n\017par" +
+      "ent_quest_id\030\006 \001(\r\022\020\n\010quest_id\030\n \001(\r\022\021\n\t" +
+      "entity_id\030\013 \001(\r\022!\n\006entity\030\016 \001(\0132\021.Create" +
+      "EntityInfoB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -994,7 +1002,7 @@ public final class QuestCreateEntityRspOuterClass extends com.google.protobuf.Ge
     internal_static_QuestCreateEntityRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_QuestCreateEntityRsp_descriptor,
-        new java.lang.String[] { "Entity", "EntityId", "IsRewind", "QuestId", "Retcode", "ParentQuestId", });
+        new java.lang.String[] { "IsRewind", "Retcode", "ParentQuestId", "QuestId", "EntityId", "Entity", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.CreateEntityInfoOuterClass.getDescriptor();
   }

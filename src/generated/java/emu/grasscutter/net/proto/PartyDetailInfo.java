@@ -31,16 +31,16 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool GEHDFDEEKEL = 20000;</code>
-     * @return The gEHDFDEEKEL.
+     * <code>bool FGCNHGCOGDK = 1;</code>
+     * @return The fGCNHGCOGDK.
      */
-    boolean getGEHDFDEEKEL();
+    boolean getFGCNHGCOGDK();
 
     /**
-     * <code>bool DHONHHFBAKP = 9;</code>
-     * @return The dHONHHFBAKP.
+     * <code>bool FFMDFMLNLJN = 7;</code>
+     * @return The fFMDFMLNLJN.
      */
-    boolean getDHONHHFBAKP();
+    boolean getFFMDFMLNLJN();
   }
   /**
    * Protobuf type {@code _PartyDetailInfo}
@@ -84,26 +84,26 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PartyDetailInfo._PartyDetailInfo.class, emu.grasscutter.net.proto.PartyDetailInfo._PartyDetailInfo.Builder.class);
     }
 
-    public static final int GEHDFDEEKEL_FIELD_NUMBER = 20000;
-    private boolean gEHDFDEEKEL_ = false;
+    public static final int FGCNHGCOGDK_FIELD_NUMBER = 1;
+    private boolean fGCNHGCOGDK_ = false;
     /**
-     * <code>bool GEHDFDEEKEL = 20000;</code>
-     * @return The gEHDFDEEKEL.
+     * <code>bool FGCNHGCOGDK = 1;</code>
+     * @return The fGCNHGCOGDK.
      */
     @java.lang.Override
-    public boolean getGEHDFDEEKEL() {
-      return gEHDFDEEKEL_;
+    public boolean getFGCNHGCOGDK() {
+      return fGCNHGCOGDK_;
     }
 
-    public static final int DHONHHFBAKP_FIELD_NUMBER = 9;
-    private boolean dHONHHFBAKP_ = false;
+    public static final int FFMDFMLNLJN_FIELD_NUMBER = 7;
+    private boolean fFMDFMLNLJN_ = false;
     /**
-     * <code>bool DHONHHFBAKP = 9;</code>
-     * @return The dHONHHFBAKP.
+     * <code>bool FFMDFMLNLJN = 7;</code>
+     * @return The fFMDFMLNLJN.
      */
     @java.lang.Override
-    public boolean getDHONHHFBAKP() {
-      return dHONHHFBAKP_;
+    public boolean getFFMDFMLNLJN() {
+      return fFMDFMLNLJN_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (dHONHHFBAKP_ != false) {
-        output.writeBool(9, dHONHHFBAKP_);
+      if (fGCNHGCOGDK_ != false) {
+        output.writeBool(1, fGCNHGCOGDK_);
       }
-      if (gEHDFDEEKEL_ != false) {
-        output.writeBool(20000, gEHDFDEEKEL_);
+      if (fFMDFMLNLJN_ != false) {
+        output.writeBool(7, fFMDFMLNLJN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (dHONHHFBAKP_ != false) {
+      if (fGCNHGCOGDK_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, dHONHHFBAKP_);
+          .computeBoolSize(1, fGCNHGCOGDK_);
       }
-      if (gEHDFDEEKEL_ != false) {
+      if (fFMDFMLNLJN_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, gEHDFDEEKEL_);
+          .computeBoolSize(7, fFMDFMLNLJN_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.PartyDetailInfo._PartyDetailInfo other = (emu.grasscutter.net.proto.PartyDetailInfo._PartyDetailInfo) obj;
 
-      if (getGEHDFDEEKEL()
-          != other.getGEHDFDEEKEL()) return false;
-      if (getDHONHHFBAKP()
-          != other.getDHONHHFBAKP()) return false;
+      if (getFGCNHGCOGDK()
+          != other.getFGCNHGCOGDK()) return false;
+      if (getFFMDFMLNLJN()
+          != other.getFFMDFMLNLJN()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,12 +177,12 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + GEHDFDEEKEL_FIELD_NUMBER;
+      hash = (37 * hash) + FGCNHGCOGDK_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getGEHDFDEEKEL());
-      hash = (37 * hash) + DHONHHFBAKP_FIELD_NUMBER;
+          getFGCNHGCOGDK());
+      hash = (37 * hash) + FFMDFMLNLJN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getDHONHHFBAKP());
+          getFFMDFMLNLJN());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -314,8 +314,8 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gEHDFDEEKEL_ = false;
-        dHONHHFBAKP_ = false;
+        fGCNHGCOGDK_ = false;
+        fFMDFMLNLJN_ = false;
         return this;
       }
 
@@ -350,10 +350,10 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.PartyDetailInfo._PartyDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.gEHDFDEEKEL_ = gEHDFDEEKEL_;
+          result.fGCNHGCOGDK_ = fGCNHGCOGDK_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dHONHHFBAKP_ = dHONHHFBAKP_;
+          result.fFMDFMLNLJN_ = fFMDFMLNLJN_;
         }
       }
 
@@ -369,11 +369,11 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PartyDetailInfo._PartyDetailInfo other) {
         if (other == emu.grasscutter.net.proto.PartyDetailInfo._PartyDetailInfo.getDefaultInstance()) return this;
-        if (other.getGEHDFDEEKEL() != false) {
-          setGEHDFDEEKEL(other.getGEHDFDEEKEL());
+        if (other.getFGCNHGCOGDK() != false) {
+          setFGCNHGCOGDK(other.getFGCNHGCOGDK());
         }
-        if (other.getDHONHHFBAKP() != false) {
-          setDHONHHFBAKP(other.getDHONHHFBAKP());
+        if (other.getFFMDFMLNLJN() != false) {
+          setFFMDFMLNLJN(other.getFFMDFMLNLJN());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,16 +399,16 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 72: {
-                dHONHHFBAKP_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 160000: {
-                gEHDFDEEKEL_ = input.readBool();
+              case 8: {
+                fGCNHGCOGDK_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 8
+              case 56: {
+                fFMDFMLNLJN_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,66 +426,66 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private boolean gEHDFDEEKEL_ ;
+      private boolean fGCNHGCOGDK_ ;
       /**
-       * <code>bool GEHDFDEEKEL = 20000;</code>
-       * @return The gEHDFDEEKEL.
+       * <code>bool FGCNHGCOGDK = 1;</code>
+       * @return The fGCNHGCOGDK.
        */
       @java.lang.Override
-      public boolean getGEHDFDEEKEL() {
-        return gEHDFDEEKEL_;
+      public boolean getFGCNHGCOGDK() {
+        return fGCNHGCOGDK_;
       }
       /**
-       * <code>bool GEHDFDEEKEL = 20000;</code>
-       * @param value The gEHDFDEEKEL to set.
+       * <code>bool FGCNHGCOGDK = 1;</code>
+       * @param value The fGCNHGCOGDK to set.
        * @return This builder for chaining.
        */
-      public Builder setGEHDFDEEKEL(boolean value) {
+      public Builder setFGCNHGCOGDK(boolean value) {
 
-        gEHDFDEEKEL_ = value;
+        fGCNHGCOGDK_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool GEHDFDEEKEL = 20000;</code>
+       * <code>bool FGCNHGCOGDK = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGEHDFDEEKEL() {
+      public Builder clearFGCNHGCOGDK() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        gEHDFDEEKEL_ = false;
+        fGCNHGCOGDK_ = false;
         onChanged();
         return this;
       }
 
-      private boolean dHONHHFBAKP_ ;
+      private boolean fFMDFMLNLJN_ ;
       /**
-       * <code>bool DHONHHFBAKP = 9;</code>
-       * @return The dHONHHFBAKP.
+       * <code>bool FFMDFMLNLJN = 7;</code>
+       * @return The fFMDFMLNLJN.
        */
       @java.lang.Override
-      public boolean getDHONHHFBAKP() {
-        return dHONHHFBAKP_;
+      public boolean getFFMDFMLNLJN() {
+        return fFMDFMLNLJN_;
       }
       /**
-       * <code>bool DHONHHFBAKP = 9;</code>
-       * @param value The dHONHHFBAKP to set.
+       * <code>bool FFMDFMLNLJN = 7;</code>
+       * @param value The fFMDFMLNLJN to set.
        * @return This builder for chaining.
        */
-      public Builder setDHONHHFBAKP(boolean value) {
+      public Builder setFFMDFMLNLJN(boolean value) {
 
-        dHONHHFBAKP_ = value;
+        fFMDFMLNLJN_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool DHONHHFBAKP = 9;</code>
+       * <code>bool FFMDFMLNLJN = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDHONHHFBAKP() {
+      public Builder clearFFMDFMLNLJN() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        dHONHHFBAKP_ = false;
+        fFMDFMLNLJN_ = false;
         onChanged();
         return this;
       }
@@ -555,10 +555,10 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026_PartyDetailInfo.proto\">\n\020_PartyDetail" +
-      "Info\022\025\n\013GEHDFDEEKEL\030\240\234\001 \001(\010\022\023\n\013DHONHHFBA" +
-      "KP\030\t \001(\010B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\026_PartyDetailInfo.proto\"<\n\020_PartyDetail" +
+      "Info\022\023\n\013FGCNHGCOGDK\030\001 \001(\010\022\023\n\013FFMDFMLNLJN" +
+      "\030\007 \001(\010B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -569,7 +569,7 @@ public final class PartyDetailInfo extends com.google.protobuf.GeneratedFile {
     internal_static__PartyDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PartyDetailInfo_descriptor,
-        new java.lang.String[] { "GEHDFDEEKEL", "DHONHHFBAKP", });
+        new java.lang.String[] { "FGCNHGCOGDK", "FFMDFMLNLJN", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

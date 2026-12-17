@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondEntityReferenceConfig.proto";
+import "BeyondEnumType.proto";
+import "NJPNMMJGJKP.proto";
+
+message _BeyondPlayerTemplate {
+  string MHFIIAGCOHD = 1;
+  repeated int32 HBBLEBNILJG = 2;
+  BeyondEnumType JNDLJIOLDEL = 3;
+  float MIGNOMJIECK = 4;
+  float KJAOGLLOMAK = 5;
+  bool OODJOOFIOBF = 6;
+  bool JALDEAMGMBB = 7;
+  int32 revive_count = 8;
+  int32 PHJOICBOIMD = 9;
+  bool FNEKNNONNCL = 10;
+  BeyondEntityReferenceConfig FCKFBEHFBNI = 11;
+  uint32 LGIFGFOKGHM = 13;
+  BeyondConfigReferenceConfig DKOFMLGDENH = 14;
+  bool NHICLCHAEIA = 15;
+  int32 HFCOGHLPMGG = 16;
+  float APPDJMAINKE = 18;
+  bool JGKMIIADIIB = 20;
+  BeyondConfigReferenceConfig MOIIBAEFJHC = 21;
+  NJPNMMJGJKP OLLMAFLONDI = 22;
+}

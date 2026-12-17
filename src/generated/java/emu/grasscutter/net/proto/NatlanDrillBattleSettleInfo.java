@@ -31,51 +31,51 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-     * @return A list containing the dLDAJAHOKNI.
+     * <code>uint32 cost_time = 2;</code>
+     * @return The costTime.
      */
-    java.util.List<java.lang.Integer> getDLDAJAHOKNIList();
+    int getCostTime();
+
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-     * @return The count of dLDAJAHOKNI.
+     * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+     * @return A list containing the mLCALFHKIAB.
      */
-    int getDLDAJAHOKNICount();
+    java.util.List<java.lang.Integer> getMLCALFHKIABList();
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
+     * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+     * @return The count of mLCALFHKIAB.
+     */
+    int getMLCALFHKIABCount();
+    /**
+     * <code>repeated uint32 MLCALFHKIAB = 3;</code>
      * @param index The index of the element to return.
-     * @return The dLDAJAHOKNI at the given index.
+     * @return The mLCALFHKIAB at the given index.
      */
-    int getDLDAJAHOKNI(int index);
+    int getMLCALFHKIAB(int index);
 
     /**
-     * <code>uint32 difficulty = 3;</code>
-     * @return The difficulty.
-     */
-    int getDifficulty();
-
-    /**
-     * <code>uint32 CJNILLPKODC = 20001;</code>
-     * @return The cJNILLPKODC.
-     */
-    int getCJNILLPKODC();
-
-    /**
-     * <code>uint32 level_id = 8;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
-
-    /**
-     * <code>bool is_new_record = 13;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 cost_time = 12;</code>
-     * @return The costTime.
+     * <code>uint32 HGPADKAKFEF = 9;</code>
+     * @return The hGPADKAKFEF.
      */
-    int getCostTime();
+    int getHGPADKAKFEF();
+
+    /**
+     * <code>uint32 level_id = 13;</code>
+     * @return The levelId.
+     */
+    int getLevelId();
+
+    /**
+     * <code>uint32 difficulty = 14;</code>
+     * @return The difficulty.
+     */
+    int getDifficulty();
   }
   /**
    * Protobuf type {@code _NatlanDrillBattleSettleInfo}
@@ -99,7 +99,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       super(builder);
     }
     private _NatlanDrillBattleSettleInfo() {
-      dLDAJAHOKNI_ = emptyIntList();
+      mLCALFHKIAB_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,73 +120,51 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.NatlanDrillBattleSettleInfo._NatlanDrillBattleSettleInfo.class, emu.grasscutter.net.proto.NatlanDrillBattleSettleInfo._NatlanDrillBattleSettleInfo.Builder.class);
     }
 
-    public static final int DLDAJAHOKNI_FIELD_NUMBER = 20000;
+    public static final int COST_TIME_FIELD_NUMBER = 2;
+    private int costTime_ = 0;
+    /**
+     * <code>uint32 cost_time = 2;</code>
+     * @return The costTime.
+     */
+    @java.lang.Override
+    public int getCostTime() {
+      return costTime_;
+    }
+
+    public static final int MLCALFHKIAB_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dLDAJAHOKNI_ =
+    private com.google.protobuf.Internal.IntList mLCALFHKIAB_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-     * @return A list containing the dLDAJAHOKNI.
+     * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+     * @return A list containing the mLCALFHKIAB.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getDLDAJAHOKNIList() {
-      return dLDAJAHOKNI_;
+        getMLCALFHKIABList() {
+      return mLCALFHKIAB_;
     }
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-     * @return The count of dLDAJAHOKNI.
+     * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+     * @return The count of mLCALFHKIAB.
      */
-    public int getDLDAJAHOKNICount() {
-      return dLDAJAHOKNI_.size();
+    public int getMLCALFHKIABCount() {
+      return mLCALFHKIAB_.size();
     }
     /**
-     * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
+     * <code>repeated uint32 MLCALFHKIAB = 3;</code>
      * @param index The index of the element to return.
-     * @return The dLDAJAHOKNI at the given index.
+     * @return The mLCALFHKIAB at the given index.
      */
-    public int getDLDAJAHOKNI(int index) {
-      return dLDAJAHOKNI_.getInt(index);
+    public int getMLCALFHKIAB(int index) {
+      return mLCALFHKIAB_.getInt(index);
     }
-    private int dLDAJAHOKNIMemoizedSerializedSize = -1;
+    private int mLCALFHKIABMemoizedSerializedSize = -1;
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 3;
-    private int difficulty_ = 0;
-    /**
-     * <code>uint32 difficulty = 3;</code>
-     * @return The difficulty.
-     */
-    @java.lang.Override
-    public int getDifficulty() {
-      return difficulty_;
-    }
-
-    public static final int CJNILLPKODC_FIELD_NUMBER = 20001;
-    private int cJNILLPKODC_ = 0;
-    /**
-     * <code>uint32 CJNILLPKODC = 20001;</code>
-     * @return The cJNILLPKODC.
-     */
-    @java.lang.Override
-    public int getCJNILLPKODC() {
-      return cJNILLPKODC_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 8;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 8;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 13;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 13;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -194,15 +172,37 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       return isNewRecord_;
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 12;
-    private int costTime_ = 0;
+    public static final int HGPADKAKFEF_FIELD_NUMBER = 9;
+    private int hGPADKAKFEF_ = 0;
     /**
-     * <code>uint32 cost_time = 12;</code>
-     * @return The costTime.
+     * <code>uint32 HGPADKAKFEF = 9;</code>
+     * @return The hGPADKAKFEF.
      */
     @java.lang.Override
-    public int getCostTime() {
-      return costTime_;
+    public int getHGPADKAKFEF() {
+      return hGPADKAKFEF_;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 13;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 13;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
+    }
+
+    public static final int DIFFICULTY_FIELD_NUMBER = 14;
+    private int difficulty_ = 0;
+    /**
+     * <code>uint32 difficulty = 14;</code>
+     * @return The difficulty.
+     */
+    @java.lang.Override
+    public int getDifficulty() {
+      return difficulty_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -220,65 +220,65 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (difficulty_ != 0) {
-        output.writeUInt32(3, difficulty_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(8, levelId_);
-      }
       if (costTime_ != 0) {
-        output.writeUInt32(12, costTime_);
+        output.writeUInt32(2, costTime_);
+      }
+      if (getMLCALFHKIABList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(mLCALFHKIABMemoizedSerializedSize);
+      }
+      for (int i = 0; i < mLCALFHKIAB_.size(); i++) {
+        output.writeUInt32NoTag(mLCALFHKIAB_.getInt(i));
       }
       if (isNewRecord_ != false) {
-        output.writeBool(13, isNewRecord_);
+        output.writeBool(7, isNewRecord_);
       }
-      if (getDLDAJAHOKNIList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(dLDAJAHOKNIMemoizedSerializedSize);
+      if (hGPADKAKFEF_ != 0) {
+        output.writeUInt32(9, hGPADKAKFEF_);
       }
-      for (int i = 0; i < dLDAJAHOKNI_.size(); i++) {
-        output.writeUInt32NoTag(dLDAJAHOKNI_.getInt(i));
+      if (levelId_ != 0) {
+        output.writeUInt32(13, levelId_);
       }
-      if (cJNILLPKODC_ != 0) {
-        output.writeUInt32(20001, cJNILLPKODC_);
+      if (difficulty_ != 0) {
+        output.writeUInt32(14, difficulty_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (difficulty_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, difficulty_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, levelId_);
-      }
       if (costTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, costTime_);
-      }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isNewRecord_);
+          .computeUInt32Size(2, costTime_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < dLDAJAHOKNI_.size(); i++) {
+        for (int i = 0; i < mLCALFHKIAB_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(dLDAJAHOKNI_.getInt(i));
+            .computeUInt32SizeNoTag(mLCALFHKIAB_.getInt(i));
         }
         size += dataSize;
-        if (!getDLDAJAHOKNIList().isEmpty()) {
-          size += 3;
+        if (!getMLCALFHKIABList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        dLDAJAHOKNIMemoizedSerializedSize = dataSize;
+        mLCALFHKIABMemoizedSerializedSize = dataSize;
       }
-      if (cJNILLPKODC_ != 0) {
+      if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, cJNILLPKODC_);
+          .computeBoolSize(7, isNewRecord_);
+      }
+      if (hGPADKAKFEF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, hGPADKAKFEF_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, levelId_);
+      }
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, difficulty_);
       }
       return size;
     }
@@ -304,18 +304,18 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.NatlanDrillBattleSettleInfo._NatlanDrillBattleSettleInfo other = (emu.grasscutter.net.proto.NatlanDrillBattleSettleInfo._NatlanDrillBattleSettleInfo) obj;
 
-      if (!getDLDAJAHOKNIList()
-          .equals(other.getDLDAJAHOKNIList())) return false;
-      if (getDifficulty()
-          != other.getDifficulty()) return false;
-      if (getCJNILLPKODC()
-          != other.getCJNILLPKODC()) return false;
-      if (getLevelId()
-          != other.getLevelId()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (getCostTime()
           != other.getCostTime()) return false;
+      if (!getMLCALFHKIABList()
+          .equals(other.getMLCALFHKIABList())) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (getHGPADKAKFEF()
+          != other.getHGPADKAKFEF()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
+      if (getDifficulty()
+          != other.getDifficulty()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -327,21 +327,21 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getDLDAJAHOKNICount() > 0) {
-        hash = (37 * hash) + DLDAJAHOKNI_FIELD_NUMBER;
-        hash = (53 * hash) + getDLDAJAHOKNIList().hashCode();
+      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCostTime();
+      if (getMLCALFHKIABCount() > 0) {
+        hash = (37 * hash) + MLCALFHKIAB_FIELD_NUMBER;
+        hash = (53 * hash) + getMLCALFHKIABList().hashCode();
       }
-      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficulty();
-      hash = (37 * hash) + CJNILLPKODC_FIELD_NUMBER;
-      hash = (53 * hash) + getCJNILLPKODC();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCostTime();
+      hash = (37 * hash) + HGPADKAKFEF_FIELD_NUMBER;
+      hash = (53 * hash) + getHGPADKAKFEF();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficulty();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -473,12 +473,12 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dLDAJAHOKNI_ = emptyIntList();
-        difficulty_ = 0;
-        cJNILLPKODC_ = 0;
-        levelId_ = 0;
-        isNewRecord_ = false;
         costTime_ = 0;
+        mLCALFHKIAB_ = emptyIntList();
+        isNewRecord_ = false;
+        hGPADKAKFEF_ = 0;
+        levelId_ = 0;
+        difficulty_ = 0;
         return this;
       }
 
@@ -513,23 +513,23 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.NatlanDrillBattleSettleInfo._NatlanDrillBattleSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          dLDAJAHOKNI_.makeImmutable();
-          result.dLDAJAHOKNI_ = dLDAJAHOKNI_;
+          result.costTime_ = costTime_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.difficulty_ = difficulty_;
+          mLCALFHKIAB_.makeImmutable();
+          result.mLCALFHKIAB_ = mLCALFHKIAB_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.cJNILLPKODC_ = cJNILLPKODC_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.levelId_ = levelId_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.hGPADKAKFEF_ = hGPADKAKFEF_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.levelId_ = levelId_;
+        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.costTime_ = costTime_;
+          result.difficulty_ = difficulty_;
         }
       }
 
@@ -545,31 +545,31 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.NatlanDrillBattleSettleInfo._NatlanDrillBattleSettleInfo other) {
         if (other == emu.grasscutter.net.proto.NatlanDrillBattleSettleInfo._NatlanDrillBattleSettleInfo.getDefaultInstance()) return this;
-        if (!other.dLDAJAHOKNI_.isEmpty()) {
-          if (dLDAJAHOKNI_.isEmpty()) {
-            dLDAJAHOKNI_ = other.dLDAJAHOKNI_;
-            dLDAJAHOKNI_.makeImmutable();
-            bitField0_ |= 0x00000001;
+        if (other.getCostTime() != 0) {
+          setCostTime(other.getCostTime());
+        }
+        if (!other.mLCALFHKIAB_.isEmpty()) {
+          if (mLCALFHKIAB_.isEmpty()) {
+            mLCALFHKIAB_ = other.mLCALFHKIAB_;
+            mLCALFHKIAB_.makeImmutable();
+            bitField0_ |= 0x00000002;
           } else {
-            ensureDLDAJAHOKNIIsMutable();
-            dLDAJAHOKNI_.addAll(other.dLDAJAHOKNI_);
+            ensureMLCALFHKIABIsMutable();
+            mLCALFHKIAB_.addAll(other.mLCALFHKIAB_);
           }
           onChanged();
-        }
-        if (other.getDifficulty() != 0) {
-          setDifficulty(other.getDifficulty());
-        }
-        if (other.getCJNILLPKODC() != 0) {
-          setCJNILLPKODC(other.getCJNILLPKODC());
-        }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getCostTime() != 0) {
-          setCostTime(other.getCostTime());
+        if (other.getHGPADKAKFEF() != 0) {
+          setHGPADKAKFEF(other.getHGPADKAKFEF());
+        }
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
+        }
+        if (other.getDifficulty() != 0) {
+          setDifficulty(other.getDifficulty());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -595,47 +595,47 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
+              case 16: {
+                costTime_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
               case 24: {
-                difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                int v = input.readUInt32();
+                ensureMLCALFHKIABIsMutable();
+                mLCALFHKIAB_.addInt(v);
                 break;
               } // case 24
-              case 64: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
-              case 96: {
-                costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 96
-              case 104: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 104
-              case 160000: {
-                int v = input.readUInt32();
-                ensureDLDAJAHOKNIIsMutable();
-                dLDAJAHOKNI_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureDLDAJAHOKNIIsMutable();
+                ensureMLCALFHKIABIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  dLDAJAHOKNI_.addInt(input.readUInt32());
+                  mLCALFHKIAB_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
-                cJNILLPKODC_ = input.readUInt32();
+              } // case 26
+              case 56: {
+                isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 56
+              case 72: {
+                hGPADKAKFEF_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 104: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 104
+              case 112: {
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -653,221 +653,9 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList dLDAJAHOKNI_ = emptyIntList();
-      private void ensureDLDAJAHOKNIIsMutable() {
-        if (!dLDAJAHOKNI_.isModifiable()) {
-          dLDAJAHOKNI_ = makeMutableCopy(dLDAJAHOKNI_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-       * @return A list containing the dLDAJAHOKNI.
-       */
-      public java.util.List<java.lang.Integer>
-          getDLDAJAHOKNIList() {
-        dLDAJAHOKNI_.makeImmutable();
-        return dLDAJAHOKNI_;
-      }
-      /**
-       * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-       * @return The count of dLDAJAHOKNI.
-       */
-      public int getDLDAJAHOKNICount() {
-        return dLDAJAHOKNI_.size();
-      }
-      /**
-       * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The dLDAJAHOKNI at the given index.
-       */
-      public int getDLDAJAHOKNI(int index) {
-        return dLDAJAHOKNI_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The dLDAJAHOKNI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDLDAJAHOKNI(
-          int index, int value) {
-
-        ensureDLDAJAHOKNIIsMutable();
-        dLDAJAHOKNI_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-       * @param value The dLDAJAHOKNI to add.
-       * @return This builder for chaining.
-       */
-      public Builder addDLDAJAHOKNI(int value) {
-
-        ensureDLDAJAHOKNIIsMutable();
-        dLDAJAHOKNI_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-       * @param values The dLDAJAHOKNI to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllDLDAJAHOKNI(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureDLDAJAHOKNIIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, dLDAJAHOKNI_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 DLDAJAHOKNI = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDLDAJAHOKNI() {
-        dLDAJAHOKNI_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int difficulty_ ;
-      /**
-       * <code>uint32 difficulty = 3;</code>
-       * @return The difficulty.
-       */
-      @java.lang.Override
-      public int getDifficulty() {
-        return difficulty_;
-      }
-      /**
-       * <code>uint32 difficulty = 3;</code>
-       * @param value The difficulty to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDifficulty(int value) {
-
-        difficulty_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 difficulty = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDifficulty() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        difficulty_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int cJNILLPKODC_ ;
-      /**
-       * <code>uint32 CJNILLPKODC = 20001;</code>
-       * @return The cJNILLPKODC.
-       */
-      @java.lang.Override
-      public int getCJNILLPKODC() {
-        return cJNILLPKODC_;
-      }
-      /**
-       * <code>uint32 CJNILLPKODC = 20001;</code>
-       * @param value The cJNILLPKODC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCJNILLPKODC(int value) {
-
-        cJNILLPKODC_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 CJNILLPKODC = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCJNILLPKODC() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        cJNILLPKODC_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 8;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 8;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 13;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 13;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
       private int costTime_ ;
       /**
-       * <code>uint32 cost_time = 12;</code>
+       * <code>uint32 cost_time = 2;</code>
        * @return The costTime.
        */
       @java.lang.Override
@@ -875,24 +663,236 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
         return costTime_;
       }
       /**
-       * <code>uint32 cost_time = 12;</code>
+       * <code>uint32 cost_time = 2;</code>
        * @param value The costTime to set.
        * @return This builder for chaining.
        */
       public Builder setCostTime(int value) {
 
         costTime_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cost_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostTime() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        costTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList mLCALFHKIAB_ = emptyIntList();
+      private void ensureMLCALFHKIABIsMutable() {
+        if (!mLCALFHKIAB_.isModifiable()) {
+          mLCALFHKIAB_ = makeMutableCopy(mLCALFHKIAB_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+       * @return A list containing the mLCALFHKIAB.
+       */
+      public java.util.List<java.lang.Integer>
+          getMLCALFHKIABList() {
+        mLCALFHKIAB_.makeImmutable();
+        return mLCALFHKIAB_;
+      }
+      /**
+       * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+       * @return The count of mLCALFHKIAB.
+       */
+      public int getMLCALFHKIABCount() {
+        return mLCALFHKIAB_.size();
+      }
+      /**
+       * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+       * @param index The index of the element to return.
+       * @return The mLCALFHKIAB at the given index.
+       */
+      public int getMLCALFHKIAB(int index) {
+        return mLCALFHKIAB_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The mLCALFHKIAB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMLCALFHKIAB(
+          int index, int value) {
+
+        ensureMLCALFHKIABIsMutable();
+        mLCALFHKIAB_.setInt(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+       * @param value The mLCALFHKIAB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMLCALFHKIAB(int value) {
+
+        ensureMLCALFHKIABIsMutable();
+        mLCALFHKIAB_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+       * @param values The mLCALFHKIAB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllMLCALFHKIAB(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureMLCALFHKIABIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, mLCALFHKIAB_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 MLCALFHKIAB = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMLCALFHKIAB() {
+        mLCALFHKIAB_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 7;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 7;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int hGPADKAKFEF_ ;
+      /**
+       * <code>uint32 HGPADKAKFEF = 9;</code>
+       * @return The hGPADKAKFEF.
+       */
+      @java.lang.Override
+      public int getHGPADKAKFEF() {
+        return hGPADKAKFEF_;
+      }
+      /**
+       * <code>uint32 HGPADKAKFEF = 9;</code>
+       * @param value The hGPADKAKFEF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHGPADKAKFEF(int value) {
+
+        hGPADKAKFEF_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 HGPADKAKFEF = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHGPADKAKFEF() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        hGPADKAKFEF_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 13;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 13;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int difficulty_ ;
+      /**
+       * <code>uint32 difficulty = 14;</code>
+       * @return The difficulty.
+       */
+      @java.lang.Override
+      public int getDifficulty() {
+        return difficulty_;
+      }
+      /**
+       * <code>uint32 difficulty = 14;</code>
+       * @param value The difficulty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDifficulty(int value) {
+
+        difficulty_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cost_time = 12;</code>
+       * <code>uint32 difficulty = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCostTime() {
+      public Builder clearDifficulty() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        costTime_ = 0;
+        difficulty_ = 0;
         onChanged();
         return this;
       }
@@ -962,12 +962,12 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\"_NatlanDrillBattleSettleInfo.proto\"\234\001\n" +
-      "\034_NatlanDrillBattleSettleInfo\022\025\n\013DLDAJAH" +
-      "OKNI\030\240\234\001 \003(\r\022\022\n\ndifficulty\030\003 \001(\r\022\025\n\013CJNI" +
-      "LLPKODC\030\241\234\001 \001(\r\022\020\n\010level_id\030\010 \001(\r\022\025\n\ris_" +
-      "new_record\030\r \001(\010\022\021\n\tcost_time\030\014 \001(\rB\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\"_NatlanDrillBattleSettleInfo.proto\"\230\001\n" +
+      "\034_NatlanDrillBattleSettleInfo\022\021\n\tcost_ti" +
+      "me\030\002 \001(\r\022\023\n\013MLCALFHKIAB\030\003 \003(\r\022\025\n\ris_new_" +
+      "record\030\007 \001(\010\022\023\n\013HGPADKAKFEF\030\t \001(\r\022\020\n\010lev" +
+      "el_id\030\r \001(\r\022\022\n\ndifficulty\030\016 \001(\rB\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -978,7 +978,7 @@ public final class NatlanDrillBattleSettleInfo extends com.google.protobuf.Gener
     internal_static__NatlanDrillBattleSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__NatlanDrillBattleSettleInfo_descriptor,
-        new java.lang.String[] { "DLDAJAHOKNI", "Difficulty", "CJNILLPKODC", "LevelId", "IsNewRecord", "CostTime", });
+        new java.lang.String[] { "CostTime", "MLCALFHKIAB", "IsNewRecord", "HGPADKAKFEF", "LevelId", "Difficulty", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25085
+message MistTrialDunegonFailNotify {
+  int32 dungeon_id = 10;
+}

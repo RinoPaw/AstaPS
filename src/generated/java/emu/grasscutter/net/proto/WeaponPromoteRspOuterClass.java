@@ -31,30 +31,34 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 target_weapon_guid = 8;</code>
-     * @return The targetWeaponGuid.
-     */
-    long getTargetWeaponGuid();
-
-    /**
-     * <code>int32 retcode = 3;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 old_promote_level = 20000;</code>
+     * <code>uint32 old_promote_level = 1;</code>
      * @return The oldPromoteLevel.
      */
     int getOldPromoteLevel();
 
     /**
-     * <code>uint32 cur_promote_level = 20001;</code>
+     * <code>uint64 target_weapon_guid = 5;</code>
+     * @return The targetWeaponGuid.
+     */
+    long getTargetWeaponGuid();
+
+    /**
+     * <code>uint32 cur_promote_level = 11;</code>
      * @return The curPromoteLevel.
      */
     int getCurPromoteLevel();
+
+    /**
+     * <code>int32 retcode = 12;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 373
+   * </pre>
+   *
    * Protobuf type {@code WeaponPromoteRsp}
    */
   public static final class WeaponPromoteRsp extends
@@ -96,32 +100,10 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.WeaponPromoteRspOuterClass.WeaponPromoteRsp.class, emu.grasscutter.net.proto.WeaponPromoteRspOuterClass.WeaponPromoteRsp.Builder.class);
     }
 
-    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 8;
-    private long targetWeaponGuid_ = 0L;
-    /**
-     * <code>uint64 target_weapon_guid = 8;</code>
-     * @return The targetWeaponGuid.
-     */
-    @java.lang.Override
-    public long getTargetWeaponGuid() {
-      return targetWeaponGuid_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 3;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 3;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int OLD_PROMOTE_LEVEL_FIELD_NUMBER = 20000;
+    public static final int OLD_PROMOTE_LEVEL_FIELD_NUMBER = 1;
     private int oldPromoteLevel_ = 0;
     /**
-     * <code>uint32 old_promote_level = 20000;</code>
+     * <code>uint32 old_promote_level = 1;</code>
      * @return The oldPromoteLevel.
      */
     @java.lang.Override
@@ -129,15 +111,37 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
       return oldPromoteLevel_;
     }
 
-    public static final int CUR_PROMOTE_LEVEL_FIELD_NUMBER = 20001;
+    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 5;
+    private long targetWeaponGuid_ = 0L;
+    /**
+     * <code>uint64 target_weapon_guid = 5;</code>
+     * @return The targetWeaponGuid.
+     */
+    @java.lang.Override
+    public long getTargetWeaponGuid() {
+      return targetWeaponGuid_;
+    }
+
+    public static final int CUR_PROMOTE_LEVEL_FIELD_NUMBER = 11;
     private int curPromoteLevel_ = 0;
     /**
-     * <code>uint32 cur_promote_level = 20001;</code>
+     * <code>uint32 cur_promote_level = 11;</code>
      * @return The curPromoteLevel.
      */
     @java.lang.Override
     public int getCurPromoteLevel() {
       return curPromoteLevel_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 12;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 12;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +158,37 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
+      if (oldPromoteLevel_ != 0) {
+        output.writeUInt32(1, oldPromoteLevel_);
       }
       if (targetWeaponGuid_ != 0L) {
-        output.writeUInt64(8, targetWeaponGuid_);
-      }
-      if (oldPromoteLevel_ != 0) {
-        output.writeUInt32(20000, oldPromoteLevel_);
+        output.writeUInt64(5, targetWeaponGuid_);
       }
       if (curPromoteLevel_ != 0) {
-        output.writeUInt32(20001, curPromoteLevel_);
+        output.writeUInt32(11, curPromoteLevel_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
+      if (oldPromoteLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
+          .computeUInt32Size(1, oldPromoteLevel_);
       }
       if (targetWeaponGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(8, targetWeaponGuid_);
-      }
-      if (oldPromoteLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, oldPromoteLevel_);
+          .computeUInt64Size(5, targetWeaponGuid_);
       }
       if (curPromoteLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, curPromoteLevel_);
+          .computeUInt32Size(11, curPromoteLevel_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
       }
       return size;
     }
@@ -210,14 +214,14 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.WeaponPromoteRspOuterClass.WeaponPromoteRsp other = (emu.grasscutter.net.proto.WeaponPromoteRspOuterClass.WeaponPromoteRsp) obj;
 
-      if (getTargetWeaponGuid()
-          != other.getTargetWeaponGuid()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getOldPromoteLevel()
           != other.getOldPromoteLevel()) return false;
+      if (getTargetWeaponGuid()
+          != other.getTargetWeaponGuid()) return false;
       if (getCurPromoteLevel()
           != other.getCurPromoteLevel()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +233,15 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + OLD_PROMOTE_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getOldPromoteLevel();
       hash = (37 * hash) + TARGET_WEAPON_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getTargetWeaponGuid());
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + OLD_PROMOTE_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getOldPromoteLevel();
       hash = (37 * hash) + CUR_PROMOTE_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getCurPromoteLevel();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -336,6 +340,10 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 373
+     * </pre>
+     *
      * Protobuf type {@code WeaponPromoteRsp}
      */
     public static final class Builder extends
@@ -369,10 +377,10 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        targetWeaponGuid_ = 0L;
-        retcode_ = 0;
         oldPromoteLevel_ = 0;
+        targetWeaponGuid_ = 0L;
         curPromoteLevel_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -407,16 +415,16 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.WeaponPromoteRspOuterClass.WeaponPromoteRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.targetWeaponGuid_ = targetWeaponGuid_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.oldPromoteLevel_ = oldPromoteLevel_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.targetWeaponGuid_ = targetWeaponGuid_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.curPromoteLevel_ = curPromoteLevel_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.retcode_ = retcode_;
         }
       }
 
@@ -432,17 +440,17 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WeaponPromoteRspOuterClass.WeaponPromoteRsp other) {
         if (other == emu.grasscutter.net.proto.WeaponPromoteRspOuterClass.WeaponPromoteRsp.getDefaultInstance()) return this;
-        if (other.getTargetWeaponGuid() != 0L) {
-          setTargetWeaponGuid(other.getTargetWeaponGuid());
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getOldPromoteLevel() != 0) {
           setOldPromoteLevel(other.getOldPromoteLevel());
         }
+        if (other.getTargetWeaponGuid() != 0L) {
+          setTargetWeaponGuid(other.getTargetWeaponGuid());
+        }
         if (other.getCurPromoteLevel() != 0) {
           setCurPromoteLevel(other.getCurPromoteLevel());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,26 +476,26 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 24: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 64: {
-                targetWeaponGuid_ = input.readUInt64();
+              case 8: {
+                oldPromoteLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
-              case 160000: {
-                oldPromoteLevel_ = input.readUInt32();
+              } // case 8
+              case 40: {
+                targetWeaponGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 88: {
+                curPromoteLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
-              case 160008: {
-                curPromoteLevel_ = input.readUInt32();
+              } // case 88
+              case 96: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160008
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,73 +513,9 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private long targetWeaponGuid_ ;
-      /**
-       * <code>uint64 target_weapon_guid = 8;</code>
-       * @return The targetWeaponGuid.
-       */
-      @java.lang.Override
-      public long getTargetWeaponGuid() {
-        return targetWeaponGuid_;
-      }
-      /**
-       * <code>uint64 target_weapon_guid = 8;</code>
-       * @param value The targetWeaponGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetWeaponGuid(long value) {
-
-        targetWeaponGuid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 target_weapon_guid = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetWeaponGuid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        targetWeaponGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int oldPromoteLevel_ ;
       /**
-       * <code>uint32 old_promote_level = 20000;</code>
+       * <code>uint32 old_promote_level = 1;</code>
        * @return The oldPromoteLevel.
        */
       @java.lang.Override
@@ -579,31 +523,63 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
         return oldPromoteLevel_;
       }
       /**
-       * <code>uint32 old_promote_level = 20000;</code>
+       * <code>uint32 old_promote_level = 1;</code>
        * @param value The oldPromoteLevel to set.
        * @return This builder for chaining.
        */
       public Builder setOldPromoteLevel(int value) {
 
         oldPromoteLevel_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 old_promote_level = 20000;</code>
+       * <code>uint32 old_promote_level = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearOldPromoteLevel() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         oldPromoteLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long targetWeaponGuid_ ;
+      /**
+       * <code>uint64 target_weapon_guid = 5;</code>
+       * @return The targetWeaponGuid.
+       */
+      @java.lang.Override
+      public long getTargetWeaponGuid() {
+        return targetWeaponGuid_;
+      }
+      /**
+       * <code>uint64 target_weapon_guid = 5;</code>
+       * @param value The targetWeaponGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetWeaponGuid(long value) {
+
+        targetWeaponGuid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 target_weapon_guid = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetWeaponGuid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        targetWeaponGuid_ = 0L;
         onChanged();
         return this;
       }
 
       private int curPromoteLevel_ ;
       /**
-       * <code>uint32 cur_promote_level = 20001;</code>
+       * <code>uint32 cur_promote_level = 11;</code>
        * @return The curPromoteLevel.
        */
       @java.lang.Override
@@ -611,24 +587,56 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
         return curPromoteLevel_;
       }
       /**
-       * <code>uint32 cur_promote_level = 20001;</code>
+       * <code>uint32 cur_promote_level = 11;</code>
        * @param value The curPromoteLevel to set.
        * @return This builder for chaining.
        */
       public Builder setCurPromoteLevel(int value) {
 
         curPromoteLevel_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_promote_level = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurPromoteLevel() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        curPromoteLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cur_promote_level = 20001;</code>
+       * <code>int32 retcode = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurPromoteLevel() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        curPromoteLevel_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -698,11 +706,11 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026WeaponPromoteRsp.proto\"y\n\020WeaponPromot" +
-      "eRsp\022\032\n\022target_weapon_guid\030\010 \001(\004\022\017\n\007retc" +
-      "ode\030\003 \001(\005\022\033\n\021old_promote_level\030\240\234\001 \001(\r\022\033" +
-      "\n\021cur_promote_level\030\241\234\001 \001(\rB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "\n\026WeaponPromoteRsp.proto\"u\n\020WeaponPromot" +
+      "eRsp\022\031\n\021old_promote_level\030\001 \001(\r\022\032\n\022targe" +
+      "t_weapon_guid\030\005 \001(\004\022\031\n\021cur_promote_level" +
+      "\030\013 \001(\r\022\017\n\007retcode\030\014 \001(\005B\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -713,7 +721,7 @@ public final class WeaponPromoteRspOuterClass extends com.google.protobuf.Genera
     internal_static_WeaponPromoteRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WeaponPromoteRsp_descriptor,
-        new java.lang.String[] { "TargetWeaponGuid", "Retcode", "OldPromoteLevel", "CurPromoteLevel", });
+        new java.lang.String[] { "OldPromoteLevel", "TargetWeaponGuid", "CurPromoteLevel", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

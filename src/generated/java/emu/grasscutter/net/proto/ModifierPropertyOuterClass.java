@@ -31,25 +31,25 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AbilityString key = 11;</code>
+     * <code>float value = 1;</code>
+     * @return The value.
+     */
+    float getValue();
+
+    /**
+     * <code>.AbilityString key = 9;</code>
      * @return Whether the key field is set.
      */
     boolean hasKey();
     /**
-     * <code>.AbilityString key = 11;</code>
+     * <code>.AbilityString key = 9;</code>
      * @return The key.
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getKey();
     /**
-     * <code>.AbilityString key = 11;</code>
+     * <code>.AbilityString key = 9;</code>
      */
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getKeyOrBuilder();
-
-    /**
-     * <code>float value = 13;</code>
-     * @return The value.
-     */
-    float getValue();
   }
   /**
    * Protobuf type {@code ModifierProperty}
@@ -94,10 +94,21 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int KEY_FIELD_NUMBER = 11;
+    public static final int VALUE_FIELD_NUMBER = 1;
+    private float value_ = 0F;
+    /**
+     * <code>float value = 1;</code>
+     * @return The value.
+     */
+    @java.lang.Override
+    public float getValue() {
+      return value_;
+    }
+
+    public static final int KEY_FIELD_NUMBER = 9;
     private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString key_;
     /**
-     * <code>.AbilityString key = 11;</code>
+     * <code>.AbilityString key = 9;</code>
      * @return Whether the key field is set.
      */
     @java.lang.Override
@@ -105,7 +116,7 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AbilityString key = 11;</code>
+     * <code>.AbilityString key = 9;</code>
      * @return The key.
      */
     @java.lang.Override
@@ -113,22 +124,11 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
       return key_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : key_;
     }
     /**
-     * <code>.AbilityString key = 11;</code>
+     * <code>.AbilityString key = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getKeyOrBuilder() {
       return key_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : key_;
-    }
-
-    public static final int VALUE_FIELD_NUMBER = 13;
-    private float value_ = 0F;
-    /**
-     * <code>float value = 13;</code>
-     * @return The value.
-     */
-    @java.lang.Override
-    public float getValue() {
-      return value_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -145,23 +145,23 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getKey());
-      }
       if (java.lang.Float.floatToRawIntBits(value_) != 0) {
-        output.writeFloat(13, value_);
+        output.writeFloat(1, value_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(9, getKey());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getKey());
-      }
       if (java.lang.Float.floatToRawIntBits(value_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(13, value_);
+          .computeFloatSize(1, value_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(9, getKey());
       }
       return size;
     }
@@ -187,14 +187,14 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty other = (emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty) obj;
 
+      if (java.lang.Float.floatToIntBits(getValue())
+          != java.lang.Float.floatToIntBits(
+              other.getValue())) return false;
       if (hasKey() != other.hasKey()) return false;
       if (hasKey()) {
         if (!getKey()
             .equals(other.getKey())) return false;
       }
-      if (java.lang.Float.floatToIntBits(getValue())
-          != java.lang.Float.floatToIntBits(
-              other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -206,13 +206,13 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getValue());
       if (hasKey()) {
         hash = (37 * hash) + KEY_FIELD_NUMBER;
         hash = (53 * hash) + getKey().hashCode();
       }
-      hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getValue());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -350,12 +350,12 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        value_ = 0F;
         key_ = null;
         if (keyBuilder_ != null) {
           keyBuilder_.dispose();
           keyBuilder_ = null;
         }
-        value_ = 0F;
         return this;
       }
 
@@ -389,15 +389,15 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.value_ = value_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.key_ = keyBuilder_ == null
               ? key_
               : keyBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.value_ = value_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -414,11 +414,11 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty other) {
         if (other == emu.grasscutter.net.proto.ModifierPropertyOuterClass.ModifierProperty.getDefaultInstance()) return this;
-        if (other.hasKey()) {
-          mergeKey(other.getKey());
-        }
         if (java.lang.Float.floatToRawIntBits(other.getValue()) != 0) {
           setValue(other.getValue());
+        }
+        if (other.hasKey()) {
+          mergeKey(other.getKey());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -444,18 +444,18 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 90: {
+              case 13: {
+                value_ = input.readFloat();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 13
+              case 74: {
                 input.readMessage(
                     internalGetKeyFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 90
-              case 109: {
-                value_ = input.readFloat();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 109
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -473,18 +473,50 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
+      private float value_ ;
+      /**
+       * <code>float value = 1;</code>
+       * @return The value.
+       */
+      @java.lang.Override
+      public float getValue() {
+        return value_;
+      }
+      /**
+       * <code>float value = 1;</code>
+       * @param value The value to set.
+       * @return This builder for chaining.
+       */
+      public Builder setValue(float value) {
+
+        value_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float value = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearValue() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        value_ = 0F;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString key_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> keyBuilder_;
       /**
-       * <code>.AbilityString key = 11;</code>
+       * <code>.AbilityString key = 9;</code>
        * @return Whether the key field is set.
        */
       public boolean hasKey() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AbilityString key = 11;</code>
+       * <code>.AbilityString key = 9;</code>
        * @return The key.
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getKey() {
@@ -495,7 +527,7 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.AbilityString key = 11;</code>
+       * <code>.AbilityString key = 9;</code>
        */
       public Builder setKey(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (keyBuilder_ == null) {
@@ -504,12 +536,12 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
         } else {
           keyBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AbilityString key = 11;</code>
+       * <code>.AbilityString key = 9;</code>
        */
       public Builder setKey(
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
@@ -518,16 +550,16 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
         } else {
           keyBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AbilityString key = 11;</code>
+       * <code>.AbilityString key = 9;</code>
        */
       public Builder mergeKey(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (keyBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             key_ != null &&
             key_ != emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance()) {
             getKeyBuilder().mergeFrom(value);
@@ -538,16 +570,16 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
           keyBuilder_.mergeFrom(value);
         }
         if (key_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AbilityString key = 11;</code>
+       * <code>.AbilityString key = 9;</code>
        */
       public Builder clearKey() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         key_ = null;
         if (keyBuilder_ != null) {
           keyBuilder_.dispose();
@@ -557,15 +589,15 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>.AbilityString key = 11;</code>
+       * <code>.AbilityString key = 9;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getKeyBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetKeyFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityString key = 11;</code>
+       * <code>.AbilityString key = 9;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getKeyOrBuilder() {
         if (keyBuilder_ != null) {
@@ -576,7 +608,7 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>.AbilityString key = 11;</code>
+       * <code>.AbilityString key = 9;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
@@ -590,38 +622,6 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
           key_ = null;
         }
         return keyBuilder_;
-      }
-
-      private float value_ ;
-      /**
-       * <code>float value = 13;</code>
-       * @return The value.
-       */
-      @java.lang.Override
-      public float getValue() {
-        return value_;
-      }
-      /**
-       * <code>float value = 13;</code>
-       * @param value The value to set.
-       * @return This builder for chaining.
-       */
-      public Builder setValue(float value) {
-
-        value_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float value = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearValue() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        value_ = 0F;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:ModifierProperty)
@@ -690,8 +690,8 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026ModifierProperty.proto\032\023AbilityString." +
-      "proto\">\n\020ModifierProperty\022\033\n\003key\030\013 \001(\0132\016" +
-      ".AbilityString\022\r\n\005value\030\r \001(\002B\033\n\031emu.gra" +
+      "proto\">\n\020ModifierProperty\022\r\n\005value\030\001 \001(\002" +
+      "\022\033\n\003key\030\t \001(\0132\016.AbilityStringB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -704,7 +704,7 @@ public final class ModifierPropertyOuterClass extends com.google.protobuf.Genera
     internal_static_ModifierProperty_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ModifierProperty_descriptor,
-        new java.lang.String[] { "Key", "Value", });
+        new java.lang.String[] { "Value", "Key", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityStringOuterClass.getDescriptor();
   }

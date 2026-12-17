@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "OMIHJKKBJGO.proto";
+import "IIOINGAMMII.proto";
 
 message CountDownComp {
-  repeated OMIHJKKBJGO FAMFKPMEOCC = 1;
+  repeated IIOINGAMMII AIGKCJBFBDG = 1;
 }

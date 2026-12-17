@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message BeyondLocalAbsoluteRoutePointData {
+  int32 absolute_point_id = 1;
+  BeyondVector3Config pos = 2;
+  BeyondVector3Config rot = 3;
+  int32 BIKCJMIAAHL = 501;
+}

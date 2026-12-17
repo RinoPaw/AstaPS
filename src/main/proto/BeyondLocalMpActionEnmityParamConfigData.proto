@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+
+message BeyondLocalMpActionEnmityParamConfigData {
+  float multiplier = 1;
+  BeyondEnumType enmity_trace_type = 3;
+  int32 delta = 4;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum DungeonCandidateTeamInviteState {
+  DungeonCandidateTeamInviteState_NONE = 0;
+  DungeonCandidateTeamInviteState_SEND = 1;
+  DungeonCandidateTeamInviteState_ACCEPT = 2;
+  DungeonCandidateTeamInviteState_REFUSE = 3;
+}

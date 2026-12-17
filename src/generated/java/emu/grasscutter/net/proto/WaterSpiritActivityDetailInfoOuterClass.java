@@ -31,6 +31,18 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 region_search_id = 1;</code>
+     * @return The regionSearchId.
+     */
+    int getRegionSearchId();
+
+    /**
+     * <code>uint32 mp_play_id = 2;</code>
+     * @return The mpPlayId.
+     */
+    int getMpPlayId();
+
+    /**
      * <code>map&lt;uint32, uint32&gt; search_time_map = 3;</code>
      */
     int getSearchTimeMapCount();
@@ -61,18 +73,6 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
      */
     int getSearchTimeMapOrThrow(
         int key);
-
-    /**
-     * <code>uint32 mp_play_id = 2;</code>
-     * @return The mpPlayId.
-     */
-    int getMpPlayId();
-
-    /**
-     * <code>uint32 region_search_id = 1;</code>
-     * @return The regionSearchId.
-     */
-    int getRegionSearchId();
   }
   /**
    * Protobuf type {@code WaterSpiritActivityDetailInfo}
@@ -126,6 +126,28 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
       return emu.grasscutter.net.proto.WaterSpiritActivityDetailInfoOuterClass.internal_static_WaterSpiritActivityDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.WaterSpiritActivityDetailInfoOuterClass.WaterSpiritActivityDetailInfo.class, emu.grasscutter.net.proto.WaterSpiritActivityDetailInfoOuterClass.WaterSpiritActivityDetailInfo.Builder.class);
+    }
+
+    public static final int REGION_SEARCH_ID_FIELD_NUMBER = 1;
+    private int regionSearchId_ = 0;
+    /**
+     * <code>uint32 region_search_id = 1;</code>
+     * @return The regionSearchId.
+     */
+    @java.lang.Override
+    public int getRegionSearchId() {
+      return regionSearchId_;
+    }
+
+    public static final int MP_PLAY_ID_FIELD_NUMBER = 2;
+    private int mpPlayId_ = 0;
+    /**
+     * <code>uint32 mp_play_id = 2;</code>
+     * @return The mpPlayId.
+     */
+    @java.lang.Override
+    public int getMpPlayId() {
+      return mpPlayId_;
     }
 
     public static final int SEARCH_TIME_MAP_FIELD_NUMBER = 3;
@@ -205,28 +227,6 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
       return map.get(key);
     }
 
-    public static final int MP_PLAY_ID_FIELD_NUMBER = 2;
-    private int mpPlayId_ = 0;
-    /**
-     * <code>uint32 mp_play_id = 2;</code>
-     * @return The mpPlayId.
-     */
-    @java.lang.Override
-    public int getMpPlayId() {
-      return mpPlayId_;
-    }
-
-    public static final int REGION_SEARCH_ID_FIELD_NUMBER = 1;
-    private int regionSearchId_ = 0;
-    /**
-     * <code>uint32 region_search_id = 1;</code>
-     * @return The regionSearchId.
-     */
-    @java.lang.Override
-    public int getRegionSearchId() {
-      return regionSearchId_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -299,12 +299,12 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.WaterSpiritActivityDetailInfoOuterClass.WaterSpiritActivityDetailInfo other = (emu.grasscutter.net.proto.WaterSpiritActivityDetailInfoOuterClass.WaterSpiritActivityDetailInfo) obj;
 
-      if (!internalGetSearchTimeMap().equals(
-          other.internalGetSearchTimeMap())) return false;
-      if (getMpPlayId()
-          != other.getMpPlayId()) return false;
       if (getRegionSearchId()
           != other.getRegionSearchId()) return false;
+      if (getMpPlayId()
+          != other.getMpPlayId()) return false;
+      if (!internalGetSearchTimeMap().equals(
+          other.internalGetSearchTimeMap())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -316,14 +316,14 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + REGION_SEARCH_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRegionSearchId();
+      hash = (37 * hash) + MP_PLAY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMpPlayId();
       if (!internalGetSearchTimeMap().getMap().isEmpty()) {
         hash = (37 * hash) + SEARCH_TIME_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetSearchTimeMap().hashCode();
       }
-      hash = (37 * hash) + MP_PLAY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMpPlayId();
-      hash = (37 * hash) + REGION_SEARCH_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRegionSearchId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -477,9 +477,9 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableSearchTimeMap().clear();
-        mpPlayId_ = 0;
         regionSearchId_ = 0;
+        mpPlayId_ = 0;
+        internalGetMutableSearchTimeMap().clear();
         return this;
       }
 
@@ -514,14 +514,14 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.WaterSpiritActivityDetailInfoOuterClass.WaterSpiritActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.searchTimeMap_ = internalGetSearchTimeMap();
-          result.searchTimeMap_.makeImmutable();
+          result.regionSearchId_ = regionSearchId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.mpPlayId_ = mpPlayId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.regionSearchId_ = regionSearchId_;
+          result.searchTimeMap_ = internalGetSearchTimeMap();
+          result.searchTimeMap_.makeImmutable();
         }
       }
 
@@ -537,15 +537,15 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WaterSpiritActivityDetailInfoOuterClass.WaterSpiritActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.WaterSpiritActivityDetailInfoOuterClass.WaterSpiritActivityDetailInfo.getDefaultInstance()) return this;
-        internalGetMutableSearchTimeMap().mergeFrom(
-            other.internalGetSearchTimeMap());
-        bitField0_ |= 0x00000001;
-        if (other.getMpPlayId() != 0) {
-          setMpPlayId(other.getMpPlayId());
-        }
         if (other.getRegionSearchId() != 0) {
           setRegionSearchId(other.getRegionSearchId());
         }
+        if (other.getMpPlayId() != 0) {
+          setMpPlayId(other.getMpPlayId());
+        }
+        internalGetMutableSearchTimeMap().mergeFrom(
+            other.internalGetSearchTimeMap());
+        bitField0_ |= 0x00000004;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -572,7 +572,7 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
                 break;
               case 8: {
                 regionSearchId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -586,7 +586,7 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
                     SearchTimeMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableSearchTimeMap().getMutableMap().put(
                     searchTimeMap__.getKey(), searchTimeMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               default: {
@@ -605,6 +605,70 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       private int bitField0_;
+
+      private int regionSearchId_ ;
+      /**
+       * <code>uint32 region_search_id = 1;</code>
+       * @return The regionSearchId.
+       */
+      @java.lang.Override
+      public int getRegionSearchId() {
+        return regionSearchId_;
+      }
+      /**
+       * <code>uint32 region_search_id = 1;</code>
+       * @param value The regionSearchId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRegionSearchId(int value) {
+
+        regionSearchId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 region_search_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRegionSearchId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        regionSearchId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int mpPlayId_ ;
+      /**
+       * <code>uint32 mp_play_id = 2;</code>
+       * @return The mpPlayId.
+       */
+      @java.lang.Override
+      public int getMpPlayId() {
+        return mpPlayId_;
+      }
+      /**
+       * <code>uint32 mp_play_id = 2;</code>
+       * @param value The mpPlayId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMpPlayId(int value) {
+
+        mpPlayId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 mp_play_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMpPlayId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        mpPlayId_ = 0;
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> searchTimeMap_;
@@ -625,7 +689,7 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
         if (!searchTimeMap_.isMutable()) {
           searchTimeMap_ = searchTimeMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return searchTimeMap_;
       }
@@ -683,7 +747,7 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
         return map.get(key);
       }
       public Builder clearSearchTimeMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         internalGetMutableSearchTimeMap().getMutableMap()
             .clear();
         return this;
@@ -704,7 +768,7 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableSearchTimeMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         return internalGetMutableSearchTimeMap().getMutableMap();
       }
       /**
@@ -717,7 +781,7 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
 
         internalGetMutableSearchTimeMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         return this;
       }
       /**
@@ -727,71 +791,7 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableSearchTimeMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-
-      private int mpPlayId_ ;
-      /**
-       * <code>uint32 mp_play_id = 2;</code>
-       * @return The mpPlayId.
-       */
-      @java.lang.Override
-      public int getMpPlayId() {
-        return mpPlayId_;
-      }
-      /**
-       * <code>uint32 mp_play_id = 2;</code>
-       * @param value The mpPlayId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMpPlayId(int value) {
-
-        mpPlayId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 mp_play_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMpPlayId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        mpPlayId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int regionSearchId_ ;
-      /**
-       * <code>uint32 region_search_id = 1;</code>
-       * @return The regionSearchId.
-       */
-      @java.lang.Override
-      public int getRegionSearchId() {
-        return regionSearchId_;
-      }
-      /**
-       * <code>uint32 region_search_id = 1;</code>
-       * @param value The regionSearchId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRegionSearchId(int value) {
-
-        regionSearchId_ = value;
         bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 region_search_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRegionSearchId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        regionSearchId_ = 0;
-        onChanged();
         return this;
       }
 
@@ -866,10 +866,10 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n#WaterSpiritActivityDetailInfo.proto\"\317\001" +
-      "\n\035WaterSpiritActivityDetailInfo\022J\n\017searc" +
-      "h_time_map\030\003 \003(\01321.WaterSpiritActivityDe" +
-      "tailInfo.SearchTimeMapEntry\022\022\n\nmp_play_i" +
-      "d\030\002 \001(\r\022\030\n\020region_search_id\030\001 \001(\r\0324\n\022Sea" +
+      "\n\035WaterSpiritActivityDetailInfo\022\030\n\020regio" +
+      "n_search_id\030\001 \001(\r\022\022\n\nmp_play_id\030\002 \001(\r\022J\n" +
+      "\017search_time_map\030\003 \003(\01321.WaterSpiritActi" +
+      "vityDetailInfo.SearchTimeMapEntry\0324\n\022Sea" +
       "rchTimeMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 " +
       "\001(\r:\0028\001B\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
@@ -883,7 +883,7 @@ public final class WaterSpiritActivityDetailInfoOuterClass extends com.google.pr
     internal_static_WaterSpiritActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WaterSpiritActivityDetailInfo_descriptor,
-        new java.lang.String[] { "SearchTimeMap", "MpPlayId", "RegionSearchId", });
+        new java.lang.String[] { "RegionSearchId", "MpPlayId", "SearchTimeMap", });
     internal_static_WaterSpiritActivityDetailInfo_SearchTimeMapEntry_descriptor =
       internal_static_WaterSpiritActivityDetailInfo_descriptor.getNestedType(0);
     internal_static_WaterSpiritActivityDetailInfo_SearchTimeMapEntry_fieldAccessorTable = new

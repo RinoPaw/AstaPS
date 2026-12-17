@@ -2,15 +2,15 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "LLAKPLJOMGE.proto";
-import "MFBOLEHLNDN.proto";
+import "BeyondLocalMpActionEnmityParamConfigData.proto";
+import "BeyondMpActionAttackTag.proto";
 
 message _Heal {
-  repeated LLAKPLJOMGE KMMMLDEIBGE = 6;
-  MFBOLEHLNDN KHLECDECHLM = 7;
-  int32 MNFGHFFJKFH = 20002;
-  bool KAEOAODMGNH = 20003;
-  bool OLKMOICPKBG = 20004;
-  float KLPDNIINGMM = 1;
-  float KEGCKDGDPGL = 20006;
+  float amount = 1;
+  float amount_ratio = 2;
+  int32 ratio_type = 3;
+  bool mute_effect = 4;
+  bool ignore_ability_property = 5;
+  repeated BeyondMpActionAttackTag FNJMKLLGHBL = 6;
+  BeyondLocalMpActionEnmityParamConfigData enmity = 7;
 }

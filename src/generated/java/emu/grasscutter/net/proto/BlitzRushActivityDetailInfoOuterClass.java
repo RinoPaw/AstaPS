@@ -55,6 +55,12 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
         int index);
 
     /**
+     * <code>uint32 content_close_time = 2;</code>
+     * @return The contentCloseTime.
+     */
+    int getContentCloseTime();
+
+    /**
      * <code>repeated .ParkourLevelInfo parkour_level_info_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo> 
@@ -77,12 +83,6 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
      */
     emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfoOrBuilder getParkourLevelInfoListOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 content_close_time = 2;</code>
-     * @return The contentCloseTime.
-     */
-    int getContentCloseTime();
 
     /**
      * <code>bool is_content_closed = 4;</code>
@@ -175,6 +175,17 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
       return stageList_.get(index);
     }
 
+    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 2;
+    private int contentCloseTime_ = 0;
+    /**
+     * <code>uint32 content_close_time = 2;</code>
+     * @return The contentCloseTime.
+     */
+    @java.lang.Override
+    public int getContentCloseTime() {
+      return contentCloseTime_;
+    }
+
     public static final int PARKOUR_LEVEL_INFO_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo> parkourLevelInfoList_;
@@ -214,17 +225,6 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
     public emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfoOrBuilder getParkourLevelInfoListOrBuilder(
         int index) {
       return parkourLevelInfoList_.get(index);
-    }
-
-    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 2;
-    private int contentCloseTime_ = 0;
-    /**
-     * <code>uint32 content_close_time = 2;</code>
-     * @return The contentCloseTime.
-     */
-    @java.lang.Override
-    public int getContentCloseTime() {
-      return contentCloseTime_;
     }
 
     public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 4;
@@ -320,10 +320,10 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
 
       if (!getStageListList()
           .equals(other.getStageListList())) return false;
-      if (!getParkourLevelInfoListList()
-          .equals(other.getParkourLevelInfoListList())) return false;
       if (getContentCloseTime()
           != other.getContentCloseTime()) return false;
+      if (!getParkourLevelInfoListList()
+          .equals(other.getParkourLevelInfoListList())) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -341,12 +341,12 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
         hash = (37 * hash) + STAGE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getStageListList().hashCode();
       }
+      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getContentCloseTime();
       if (getParkourLevelInfoListCount() > 0) {
         hash = (37 * hash) + PARKOUR_LEVEL_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getParkourLevelInfoListList().hashCode();
       }
-      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentCloseTime();
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
@@ -488,14 +488,14 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
           stageListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        contentCloseTime_ = 0;
         if (parkourLevelInfoListBuilder_ == null) {
           parkourLevelInfoList_ = java.util.Collections.emptyList();
         } else {
           parkourLevelInfoList_ = null;
           parkourLevelInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        contentCloseTime_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
         isContentClosed_ = false;
         return this;
       }
@@ -540,9 +540,9 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
           result.stageList_ = stageListBuilder_.build();
         }
         if (parkourLevelInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             parkourLevelInfoList_ = java.util.Collections.unmodifiableList(parkourLevelInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.parkourLevelInfoList_ = parkourLevelInfoList_;
         } else {
@@ -552,7 +552,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
 
       private void buildPartial0(emu.grasscutter.net.proto.BlitzRushActivityDetailInfoOuterClass.BlitzRushActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.contentCloseTime_ = contentCloseTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -598,11 +598,14 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
             }
           }
         }
+        if (other.getContentCloseTime() != 0) {
+          setContentCloseTime(other.getContentCloseTime());
+        }
         if (parkourLevelInfoListBuilder_ == null) {
           if (!other.parkourLevelInfoList_.isEmpty()) {
             if (parkourLevelInfoList_.isEmpty()) {
               parkourLevelInfoList_ = other.parkourLevelInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureParkourLevelInfoListIsMutable();
               parkourLevelInfoList_.addAll(other.parkourLevelInfoList_);
@@ -615,7 +618,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
               parkourLevelInfoListBuilder_.dispose();
               parkourLevelInfoListBuilder_ = null;
               parkourLevelInfoList_ = other.parkourLevelInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               parkourLevelInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetParkourLevelInfoListFieldBuilder() : null;
@@ -623,9 +626,6 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
               parkourLevelInfoListBuilder_.addAllMessages(other.parkourLevelInfoList_);
             }
           }
-        }
-        if (other.getContentCloseTime() != 0) {
-          setContentCloseTime(other.getContentCloseTime());
         }
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
@@ -669,7 +669,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
               } // case 10
               case 16: {
                 contentCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
@@ -941,12 +941,44 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
         return stageListBuilder_;
       }
 
+      private int contentCloseTime_ ;
+      /**
+       * <code>uint32 content_close_time = 2;</code>
+       * @return The contentCloseTime.
+       */
+      @java.lang.Override
+      public int getContentCloseTime() {
+        return contentCloseTime_;
+      }
+      /**
+       * <code>uint32 content_close_time = 2;</code>
+       * @param value The contentCloseTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentCloseTime(int value) {
+
+        contentCloseTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 content_close_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContentCloseTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        contentCloseTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo> parkourLevelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureParkourLevelInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           parkourLevelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo>(parkourLevelInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -1090,7 +1122,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
       public Builder clearParkourLevelInfoList() {
         if (parkourLevelInfoListBuilder_ == null) {
           parkourLevelInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           parkourLevelInfoListBuilder_.clear();
@@ -1167,44 +1199,12 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
           parkourLevelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo, emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.Builder, emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfoOrBuilder>(
                   parkourLevelInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           parkourLevelInfoList_ = null;
         }
         return parkourLevelInfoListBuilder_;
-      }
-
-      private int contentCloseTime_ ;
-      /**
-       * <code>uint32 content_close_time = 2;</code>
-       * @return The contentCloseTime.
-       */
-      @java.lang.Override
-      public int getContentCloseTime() {
-        return contentCloseTime_;
-      }
-      /**
-       * <code>uint32 content_close_time = 2;</code>
-       * @param value The contentCloseTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setContentCloseTime(int value) {
-
-        contentCloseTime_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 content_close_time = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearContentCloseTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        contentCloseTime_ = 0;
-        onChanged();
-        return this;
       }
 
       private boolean isContentClosed_ ;
@@ -1307,9 +1307,9 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
       "\n!BlitzRushActivityDetailInfo.proto\032\024Bli" +
       "tzRushStage.proto\032\026ParkourLevelInfo.prot" +
       "o\"\255\001\n\033BlitzRushActivityDetailInfo\022#\n\nsta" +
-      "ge_list\030\001 \003(\0132\017.BlitzRushStage\0222\n\027parkou" +
-      "r_level_info_list\030\003 \003(\0132\021.ParkourLevelIn" +
-      "fo\022\032\n\022content_close_time\030\002 \001(\r\022\031\n\021is_con" +
+      "ge_list\030\001 \003(\0132\017.BlitzRushStage\022\032\n\022conten" +
+      "t_close_time\030\002 \001(\r\0222\n\027parkour_level_info" +
+      "_list\030\003 \003(\0132\021.ParkourLevelInfo\022\031\n\021is_con" +
       "tent_closed\030\004 \001(\010B\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
@@ -1324,7 +1324,7 @@ public final class BlitzRushActivityDetailInfoOuterClass extends com.google.prot
     internal_static_BlitzRushActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BlitzRushActivityDetailInfo_descriptor,
-        new java.lang.String[] { "StageList", "ParkourLevelInfoList", "ContentCloseTime", "IsContentClosed", });
+        new java.lang.String[] { "StageList", "ContentCloseTime", "ParkourLevelInfoList", "IsContentClosed", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BlitzRushStageOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.getDescriptor();

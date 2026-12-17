@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_StrangerChatSetting.proto";
+
+// CmdId: 4689
+message _PlayerSetStrangerChatSettingReq {
+  _StrangerChatSetting _stranger_chat_setting = 11;
+}

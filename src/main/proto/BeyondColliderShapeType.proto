@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondColliderShapeType {
+  BeyondColliderShapeType_BOX = 0;
+  BeyondColliderShapeType_SPHERE = 1;
+  BeyondColliderShapeType_CAPSULE = 2;
+  BeyondColliderShapeType_CYLINDER = 3;
+}

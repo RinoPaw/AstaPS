@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SceneGalleryMuqadasPotionInfo {
+  uint32 score = 1;
+  uint32 capture_weakness_count = 2;
+  uint32 AKKEMMPCMMI = 3;
+  uint32 JBHLIJNFBBJ = 4;
+}

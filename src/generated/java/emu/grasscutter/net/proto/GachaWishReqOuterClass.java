@@ -31,24 +31,28 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 gacha_type = 3;</code>
+     * <code>uint32 gacha_schedule_id = 5;</code>
+     * @return The gachaScheduleId.
+     */
+    int getGachaScheduleId();
+
+    /**
+     * <code>uint32 gacha_type = 7;</code>
      * @return The gachaType.
      */
     int getGachaType();
 
     /**
-     * <code>uint32 item_id = 11;</code>
+     * <code>uint32 item_id = 15;</code>
      * @return The itemId.
      */
     int getItemId();
-
-    /**
-     * <code>uint32 gacha_schedule_id = 9;</code>
-     * @return The gachaScheduleId.
-     */
-    int getGachaScheduleId();
   }
   /**
+   * <pre>
+   * CmdId: 8450
+   * </pre>
+   *
    * Protobuf type {@code GachaWishReq}
    */
   public static final class GachaWishReq extends
@@ -90,10 +94,21 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.GachaWishReqOuterClass.GachaWishReq.class, emu.grasscutter.net.proto.GachaWishReqOuterClass.GachaWishReq.Builder.class);
     }
 
-    public static final int GACHA_TYPE_FIELD_NUMBER = 3;
+    public static final int GACHA_SCHEDULE_ID_FIELD_NUMBER = 5;
+    private int gachaScheduleId_ = 0;
+    /**
+     * <code>uint32 gacha_schedule_id = 5;</code>
+     * @return The gachaScheduleId.
+     */
+    @java.lang.Override
+    public int getGachaScheduleId() {
+      return gachaScheduleId_;
+    }
+
+    public static final int GACHA_TYPE_FIELD_NUMBER = 7;
     private int gachaType_ = 0;
     /**
-     * <code>uint32 gacha_type = 3;</code>
+     * <code>uint32 gacha_type = 7;</code>
      * @return The gachaType.
      */
     @java.lang.Override
@@ -101,26 +116,15 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
       return gachaType_;
     }
 
-    public static final int ITEM_ID_FIELD_NUMBER = 11;
+    public static final int ITEM_ID_FIELD_NUMBER = 15;
     private int itemId_ = 0;
     /**
-     * <code>uint32 item_id = 11;</code>
+     * <code>uint32 item_id = 15;</code>
      * @return The itemId.
      */
     @java.lang.Override
     public int getItemId() {
       return itemId_;
-    }
-
-    public static final int GACHA_SCHEDULE_ID_FIELD_NUMBER = 9;
-    private int gachaScheduleId_ = 0;
-    /**
-     * <code>uint32 gacha_schedule_id = 9;</code>
-     * @return The gachaScheduleId.
-     */
-    @java.lang.Override
-    public int getGachaScheduleId() {
-      return gachaScheduleId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (gachaType_ != 0) {
-        output.writeUInt32(3, gachaType_);
-      }
       if (gachaScheduleId_ != 0) {
-        output.writeUInt32(9, gachaScheduleId_);
+        output.writeUInt32(5, gachaScheduleId_);
+      }
+      if (gachaType_ != 0) {
+        output.writeUInt32(7, gachaType_);
       }
       if (itemId_ != 0) {
-        output.writeUInt32(11, itemId_);
+        output.writeUInt32(15, itemId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (gachaType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, gachaType_);
-      }
       if (gachaScheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, gachaScheduleId_);
+          .computeUInt32Size(5, gachaScheduleId_);
+      }
+      if (gachaType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, gachaType_);
       }
       if (itemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, itemId_);
+          .computeUInt32Size(15, itemId_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.GachaWishReqOuterClass.GachaWishReq other = (emu.grasscutter.net.proto.GachaWishReqOuterClass.GachaWishReq) obj;
 
+      if (getGachaScheduleId()
+          != other.getGachaScheduleId()) return false;
       if (getGachaType()
           != other.getGachaType()) return false;
       if (getItemId()
           != other.getItemId()) return false;
-      if (getGachaScheduleId()
-          != other.getGachaScheduleId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +207,12 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + GACHA_SCHEDULE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGachaScheduleId();
       hash = (37 * hash) + GACHA_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getGachaType();
       hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
       hash = (53 * hash) + getItemId();
-      hash = (37 * hash) + GACHA_SCHEDULE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGachaScheduleId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8450
+     * </pre>
+     *
      * Protobuf type {@code GachaWishReq}
      */
     public static final class Builder extends
@@ -340,9 +348,9 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        gachaScheduleId_ = 0;
         gachaType_ = 0;
         itemId_ = 0;
-        gachaScheduleId_ = 0;
         return this;
       }
 
@@ -377,13 +385,13 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.GachaWishReqOuterClass.GachaWishReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.gachaType_ = gachaType_;
+          result.gachaScheduleId_ = gachaScheduleId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.itemId_ = itemId_;
+          result.gachaType_ = gachaType_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.gachaScheduleId_ = gachaScheduleId_;
+          result.itemId_ = itemId_;
         }
       }
 
@@ -399,14 +407,14 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GachaWishReqOuterClass.GachaWishReq other) {
         if (other == emu.grasscutter.net.proto.GachaWishReqOuterClass.GachaWishReq.getDefaultInstance()) return this;
+        if (other.getGachaScheduleId() != 0) {
+          setGachaScheduleId(other.getGachaScheduleId());
+        }
         if (other.getGachaType() != 0) {
           setGachaType(other.getGachaType());
         }
         if (other.getItemId() != 0) {
           setItemId(other.getItemId());
-        }
-        if (other.getGachaScheduleId() != 0) {
-          setGachaScheduleId(other.getGachaScheduleId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +440,21 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 24: {
-                gachaType_ = input.readUInt32();
+              case 40: {
+                gachaScheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 72: {
-                gachaScheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 88: {
-                itemId_ = input.readUInt32();
+              } // case 40
+              case 56: {
+                gachaType_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 56
+              case 120: {
+                itemId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,73 +472,9 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private int gachaType_ ;
-      /**
-       * <code>uint32 gacha_type = 3;</code>
-       * @return The gachaType.
-       */
-      @java.lang.Override
-      public int getGachaType() {
-        return gachaType_;
-      }
-      /**
-       * <code>uint32 gacha_type = 3;</code>
-       * @param value The gachaType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGachaType(int value) {
-
-        gachaType_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 gacha_type = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGachaType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        gachaType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int itemId_ ;
-      /**
-       * <code>uint32 item_id = 11;</code>
-       * @return The itemId.
-       */
-      @java.lang.Override
-      public int getItemId() {
-        return itemId_;
-      }
-      /**
-       * <code>uint32 item_id = 11;</code>
-       * @param value The itemId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setItemId(int value) {
-
-        itemId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 item_id = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearItemId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        itemId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int gachaScheduleId_ ;
       /**
-       * <code>uint32 gacha_schedule_id = 9;</code>
+       * <code>uint32 gacha_schedule_id = 5;</code>
        * @return The gachaScheduleId.
        */
       @java.lang.Override
@@ -538,24 +482,88 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
         return gachaScheduleId_;
       }
       /**
-       * <code>uint32 gacha_schedule_id = 9;</code>
+       * <code>uint32 gacha_schedule_id = 5;</code>
        * @param value The gachaScheduleId to set.
        * @return This builder for chaining.
        */
       public Builder setGachaScheduleId(int value) {
 
         gachaScheduleId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 gacha_schedule_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGachaScheduleId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        gachaScheduleId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gachaType_ ;
+      /**
+       * <code>uint32 gacha_type = 7;</code>
+       * @return The gachaType.
+       */
+      @java.lang.Override
+      public int getGachaType() {
+        return gachaType_;
+      }
+      /**
+       * <code>uint32 gacha_type = 7;</code>
+       * @param value The gachaType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGachaType(int value) {
+
+        gachaType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 gacha_type = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGachaType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        gachaType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int itemId_ ;
+      /**
+       * <code>uint32 item_id = 15;</code>
+       * @return The itemId.
+       */
+      @java.lang.Override
+      public int getItemId() {
+        return itemId_;
+      }
+      /**
+       * <code>uint32 item_id = 15;</code>
+       * @param value The itemId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemId(int value) {
+
+        itemId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 gacha_schedule_id = 9;</code>
+       * <code>uint32 item_id = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGachaScheduleId() {
+      public Builder clearItemId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        gachaScheduleId_ = 0;
+        itemId_ = 0;
         onChanged();
         return this;
       }
@@ -625,9 +633,9 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022GachaWishReq.proto\"N\n\014GachaWishReq\022\022\n\n" +
-      "gacha_type\030\003 \001(\r\022\017\n\007item_id\030\013 \001(\r\022\031\n\021gac" +
-      "ha_schedule_id\030\t \001(\rB\033\n\031emu.grasscutter." +
+      "\n\022GachaWishReq.proto\"N\n\014GachaWishReq\022\031\n\021" +
+      "gacha_schedule_id\030\005 \001(\r\022\022\n\ngacha_type\030\007 " +
+      "\001(\r\022\017\n\007item_id\030\017 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class GachaWishReqOuterClass extends com.google.protobuf.GeneratedF
     internal_static_GachaWishReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GachaWishReq_descriptor,
-        new java.lang.String[] { "GachaType", "ItemId", "GachaScheduleId", });
+        new java.lang.String[] { "GachaScheduleId", "GachaType", "ItemId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondInitialActiveWatcherStatus.proto";
+import "BeyondInitialActiveWatcherType.proto";
+
+message _BeyondInitialActiveWatcherInfo {
+  uint32 watcher_id = 1;
+  BeyondInitialActiveWatcherType DJAGMHDNBOH = 2;
+  BeyondInitialActiveWatcherStatus NPFJAIKEKPH = 3;
+  uint32 MHGIAEJEEBF = 4;
+}

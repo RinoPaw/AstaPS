@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HDCCMKJFMCG.proto";
+
+message EBLHAAEIOAJ {
+  uint32 uid = 1;
+  repeated HDCCMKJFMCG avatar_info_list = 2;
+}

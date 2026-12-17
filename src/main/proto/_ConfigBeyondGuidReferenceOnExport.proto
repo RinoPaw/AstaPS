@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondGuidReferenceExportType.proto";
+
+message _ConfigBeyondGuidReferenceOnExport {
+  BeyondGuidReferenceExportType EDGGPLKBLLL = 1;
+}

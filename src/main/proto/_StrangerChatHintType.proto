@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _StrangerChatHintType {
+  _StrangerChatHintType_HINT_TYPE_NONE = 0;
+  _StrangerChatHintType_HINT_TYPE_ALL = 1;
+  _StrangerChatHintType_HINT_TYPE_ONLY_RECV = 2;
+}

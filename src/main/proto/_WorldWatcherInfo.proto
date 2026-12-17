@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _WorldWatcherInfo {
+  map<uint32, int32> _gallery_state_map = 2;
+  uint32 total_progress = 3;
+  uint32 watcher_id = 5;
+  bool is_taken_reward = 9;
+  uint32 cur_progress = 13;
+}

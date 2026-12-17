@@ -4,9 +4,10 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ShopGoods.proto";
 
+// CmdId: 28842
 message BuyGoodsRsp {
-  repeated ShopGoods goods_list = 7;
-  uint32 shop_type = 6;
-  int32 retcode = 12;
-  uint32 buy_count = 8;
+  repeated ShopGoods goods_list = 4;
+  uint32 buy_count = 7;
+  uint32 shop_type = 10;
+  int32 retcode = 11;
 }

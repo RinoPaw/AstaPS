@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GIBJMCNHEDF.proto";
+
+message ReunionPrivilegeInfo {
+  uint32 cur_day_count = 1;
+  repeated GIBJMCNHEDF AINKHJMBDDN = 3;
+  uint32 total_count = 5;
+  uint32 privilege_id = 10;
+}

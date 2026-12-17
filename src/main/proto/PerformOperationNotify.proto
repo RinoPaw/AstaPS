@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OperateType.proto";
+import "Vector.proto";
+
+// CmdId: 25875
+message PerformOperationNotify {
+  uint32 entity_id = 3;
+  Vector pos = 6;
+  uint32 index = 8;
+  OperateType operate_type = 11;
+  Vector rot = 12;
+}

@@ -31,65 +31,69 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
-        getRewardItemListList();
-    /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getRewardItemList(int index);
-    /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    int getRewardItemListCount();
-    /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getRewardItemListOrBuilderList();
-    /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getRewardItemListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated uint32 finished_star_cond_list = 4;</code>
+     * <code>repeated uint32 finished_star_cond_list = 3;</code>
      * @return A list containing the finishedStarCondList.
      */
     java.util.List<java.lang.Integer> getFinishedStarCondListList();
     /**
-     * <code>repeated uint32 finished_star_cond_list = 4;</code>
+     * <code>repeated uint32 finished_star_cond_list = 3;</code>
      * @return The count of finishedStarCondList.
      */
     int getFinishedStarCondListCount();
     /**
-     * <code>repeated uint32 finished_star_cond_list = 4;</code>
+     * <code>repeated uint32 finished_star_cond_list = 3;</code>
      * @param index The index of the element to return.
      * @return The finishedStarCondList at the given index.
      */
     int getFinishedStarCondList(int index);
 
     /**
-     * <code>uint32 continue_state = 20000;</code>
-     * @return The continueState.
-     */
-    int getContinueState();
-
-    /**
-     * <code>bool is_success = 11;</code>
+     * <code>bool is_success = 4;</code>
      * @return The isSuccess.
      */
     boolean getIsSuccess();
 
     /**
-     * <code>uint32 next_floor_id = 20001;</code>
+     * <code>uint32 continue_state = 8;</code>
+     * @return The continueState.
+     */
+    int getContinueState();
+
+    /**
+     * <code>uint32 next_floor_id = 9;</code>
      * @return The nextFloorId.
      */
     int getNextFloorId();
+
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
+        getRewardItemListList();
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getRewardItemList(int index);
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    int getRewardItemListCount();
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getRewardItemListOrBuilderList();
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getRewardItemListOrBuilder(
+        int index);
   }
   /**
+   * <pre>
+   * CmdId: 870
+   * </pre>
+   *
    * Protobuf type {@code TowerLevelEndNotify}
    */
   public static final class TowerLevelEndNotify extends
@@ -111,8 +115,8 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private TowerLevelEndNotify() {
-      rewardItemList_ = java.util.Collections.emptyList();
       finishedStarCondList_ = emptyIntList();
+      rewardItemList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -133,53 +137,12 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.TowerLevelEndNotifyOuterClass.TowerLevelEndNotify.class, emu.grasscutter.net.proto.TowerLevelEndNotifyOuterClass.TowerLevelEndNotify.Builder.class);
     }
 
-    public static final int REWARD_ITEM_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_;
-    /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getRewardItemListList() {
-      return rewardItemList_;
-    }
-    /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getRewardItemListOrBuilderList() {
-      return rewardItemList_;
-    }
-    /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    @java.lang.Override
-    public int getRewardItemListCount() {
-      return rewardItemList_.size();
-    }
-    /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getRewardItemList(int index) {
-      return rewardItemList_.get(index);
-    }
-    /**
-     * <code>repeated .ItemParam reward_item_list = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getRewardItemListOrBuilder(
-        int index) {
-      return rewardItemList_.get(index);
-    }
-
-    public static final int FINISHED_STAR_COND_LIST_FIELD_NUMBER = 4;
+    public static final int FINISHED_STAR_COND_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList finishedStarCondList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 finished_star_cond_list = 4;</code>
+     * <code>repeated uint32 finished_star_cond_list = 3;</code>
      * @return A list containing the finishedStarCondList.
      */
     @java.lang.Override
@@ -188,14 +151,14 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       return finishedStarCondList_;
     }
     /**
-     * <code>repeated uint32 finished_star_cond_list = 4;</code>
+     * <code>repeated uint32 finished_star_cond_list = 3;</code>
      * @return The count of finishedStarCondList.
      */
     public int getFinishedStarCondListCount() {
       return finishedStarCondList_.size();
     }
     /**
-     * <code>repeated uint32 finished_star_cond_list = 4;</code>
+     * <code>repeated uint32 finished_star_cond_list = 3;</code>
      * @param index The index of the element to return.
      * @return The finishedStarCondList at the given index.
      */
@@ -204,21 +167,10 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
     }
     private int finishedStarCondListMemoizedSerializedSize = -1;
 
-    public static final int CONTINUE_STATE_FIELD_NUMBER = 20000;
-    private int continueState_ = 0;
-    /**
-     * <code>uint32 continue_state = 20000;</code>
-     * @return The continueState.
-     */
-    @java.lang.Override
-    public int getContinueState() {
-      return continueState_;
-    }
-
-    public static final int IS_SUCCESS_FIELD_NUMBER = 11;
+    public static final int IS_SUCCESS_FIELD_NUMBER = 4;
     private boolean isSuccess_ = false;
     /**
-     * <code>bool is_success = 11;</code>
+     * <code>bool is_success = 4;</code>
      * @return The isSuccess.
      */
     @java.lang.Override
@@ -226,15 +178,67 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       return isSuccess_;
     }
 
-    public static final int NEXT_FLOOR_ID_FIELD_NUMBER = 20001;
+    public static final int CONTINUE_STATE_FIELD_NUMBER = 8;
+    private int continueState_ = 0;
+    /**
+     * <code>uint32 continue_state = 8;</code>
+     * @return The continueState.
+     */
+    @java.lang.Override
+    public int getContinueState() {
+      return continueState_;
+    }
+
+    public static final int NEXT_FLOOR_ID_FIELD_NUMBER = 9;
     private int nextFloorId_ = 0;
     /**
-     * <code>uint32 next_floor_id = 20001;</code>
+     * <code>uint32 next_floor_id = 9;</code>
      * @return The nextFloorId.
      */
     @java.lang.Override
     public int getNextFloorId() {
       return nextFloorId_;
+    }
+
+    public static final int REWARD_ITEM_LIST_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_;
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getRewardItemListList() {
+      return rewardItemList_;
+    }
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getRewardItemListOrBuilderList() {
+      return rewardItemList_;
+    }
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    @java.lang.Override
+    public int getRewardItemListCount() {
+      return rewardItemList_.size();
+    }
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getRewardItemList(int index) {
+      return rewardItemList_.get(index);
+    }
+    /**
+     * <code>repeated .ItemParam reward_item_list = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getRewardItemListOrBuilder(
+        int index) {
+      return rewardItemList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -252,38 +256,29 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < rewardItemList_.size(); i++) {
-        output.writeMessage(1, rewardItemList_.get(i));
-      }
       if (getFinishedStarCondListList().size() > 0) {
-        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(finishedStarCondListMemoizedSerializedSize);
       }
       for (int i = 0; i < finishedStarCondList_.size(); i++) {
         output.writeUInt32NoTag(finishedStarCondList_.getInt(i));
       }
       if (isSuccess_ != false) {
-        output.writeBool(11, isSuccess_);
+        output.writeBool(4, isSuccess_);
       }
       if (continueState_ != 0) {
-        output.writeUInt32(20000, continueState_);
+        output.writeUInt32(8, continueState_);
       }
       if (nextFloorId_ != 0) {
-        output.writeUInt32(20001, nextFloorId_);
+        output.writeUInt32(9, nextFloorId_);
+      }
+      for (int i = 0; i < rewardItemList_.size(); i++) {
+        output.writeMessage(13, rewardItemList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = rewardItemList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(rewardItemList_.get(i));
-            }
-            size += 1 * count;
-          }
       {
         int dataSize = 0;
         for (int i = 0; i < finishedStarCondList_.size(); i++) {
@@ -300,16 +295,25 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       }
       if (isSuccess_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isSuccess_);
+          .computeBoolSize(4, isSuccess_);
       }
       if (continueState_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, continueState_);
+          .computeUInt32Size(8, continueState_);
       }
       if (nextFloorId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, nextFloorId_);
+          .computeUInt32Size(9, nextFloorId_);
       }
+
+          {
+            final int count = rewardItemList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(rewardItemList_.get(i));
+            }
+            size += 1 * count;
+          }
       return size;
     }
     @java.lang.Override
@@ -334,16 +338,16 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.TowerLevelEndNotifyOuterClass.TowerLevelEndNotify other = (emu.grasscutter.net.proto.TowerLevelEndNotifyOuterClass.TowerLevelEndNotify) obj;
 
-      if (!getRewardItemListList()
-          .equals(other.getRewardItemListList())) return false;
       if (!getFinishedStarCondListList()
           .equals(other.getFinishedStarCondListList())) return false;
-      if (getContinueState()
-          != other.getContinueState()) return false;
       if (getIsSuccess()
           != other.getIsSuccess()) return false;
+      if (getContinueState()
+          != other.getContinueState()) return false;
       if (getNextFloorId()
           != other.getNextFloorId()) return false;
+      if (!getRewardItemListList()
+          .equals(other.getRewardItemListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -355,21 +359,21 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getRewardItemListCount() > 0) {
-        hash = (37 * hash) + REWARD_ITEM_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getRewardItemListList().hashCode();
-      }
       if (getFinishedStarCondListCount() > 0) {
         hash = (37 * hash) + FINISHED_STAR_COND_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getFinishedStarCondListList().hashCode();
       }
-      hash = (37 * hash) + CONTINUE_STATE_FIELD_NUMBER;
-      hash = (53 * hash) + getContinueState();
       hash = (37 * hash) + IS_SUCCESS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsSuccess());
+      hash = (37 * hash) + CONTINUE_STATE_FIELD_NUMBER;
+      hash = (53 * hash) + getContinueState();
       hash = (37 * hash) + NEXT_FLOOR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getNextFloorId();
+      if (getRewardItemListCount() > 0) {
+        hash = (37 * hash) + REWARD_ITEM_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRewardItemListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -468,6 +472,10 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 870
+     * </pre>
+     *
      * Protobuf type {@code TowerLevelEndNotify}
      */
     public static final class Builder extends
@@ -501,17 +509,17 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        finishedStarCondList_ = emptyIntList();
+        isSuccess_ = false;
+        continueState_ = 0;
+        nextFloorId_ = 0;
         if (rewardItemListBuilder_ == null) {
           rewardItemList_ = java.util.Collections.emptyList();
         } else {
           rewardItemList_ = null;
           rewardItemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        finishedStarCondList_ = emptyIntList();
-        continueState_ = 0;
-        isSuccess_ = false;
-        nextFloorId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000010);
         return this;
       }
 
@@ -546,9 +554,9 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.TowerLevelEndNotifyOuterClass.TowerLevelEndNotify result) {
         if (rewardItemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000010) != 0)) {
             rewardItemList_ = java.util.Collections.unmodifiableList(rewardItemList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.rewardItemList_ = rewardItemList_;
         } else {
@@ -558,17 +566,17 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
 
       private void buildPartial0(emu.grasscutter.net.proto.TowerLevelEndNotifyOuterClass.TowerLevelEndNotify result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           finishedStarCondList_.makeImmutable();
           result.finishedStarCondList_ = finishedStarCondList_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isSuccess_ = isSuccess_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.continueState_ = continueState_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isSuccess_ = isSuccess_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.nextFloorId_ = nextFloorId_;
         }
       }
@@ -585,11 +593,31 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TowerLevelEndNotifyOuterClass.TowerLevelEndNotify other) {
         if (other == emu.grasscutter.net.proto.TowerLevelEndNotifyOuterClass.TowerLevelEndNotify.getDefaultInstance()) return this;
+        if (!other.finishedStarCondList_.isEmpty()) {
+          if (finishedStarCondList_.isEmpty()) {
+            finishedStarCondList_ = other.finishedStarCondList_;
+            finishedStarCondList_.makeImmutable();
+            bitField0_ |= 0x00000001;
+          } else {
+            ensureFinishedStarCondListIsMutable();
+            finishedStarCondList_.addAll(other.finishedStarCondList_);
+          }
+          onChanged();
+        }
+        if (other.getIsSuccess() != false) {
+          setIsSuccess(other.getIsSuccess());
+        }
+        if (other.getContinueState() != 0) {
+          setContinueState(other.getContinueState());
+        }
+        if (other.getNextFloorId() != 0) {
+          setNextFloorId(other.getNextFloorId());
+        }
         if (rewardItemListBuilder_ == null) {
           if (!other.rewardItemList_.isEmpty()) {
             if (rewardItemList_.isEmpty()) {
               rewardItemList_ = other.rewardItemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
               ensureRewardItemListIsMutable();
               rewardItemList_.addAll(other.rewardItemList_);
@@ -602,7 +630,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
               rewardItemListBuilder_.dispose();
               rewardItemListBuilder_ = null;
               rewardItemList_ = other.rewardItemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000010);
               rewardItemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetRewardItemListFieldBuilder() : null;
@@ -610,26 +638,6 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
               rewardItemListBuilder_.addAllMessages(other.rewardItemList_);
             }
           }
-        }
-        if (!other.finishedStarCondList_.isEmpty()) {
-          if (finishedStarCondList_.isEmpty()) {
-            finishedStarCondList_ = other.finishedStarCondList_;
-            finishedStarCondList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureFinishedStarCondListIsMutable();
-            finishedStarCondList_.addAll(other.finishedStarCondList_);
-          }
-          onChanged();
-        }
-        if (other.getContinueState() != 0) {
-          setContinueState(other.getContinueState());
-        }
-        if (other.getIsSuccess() != false) {
-          setIsSuccess(other.getIsSuccess());
-        }
-        if (other.getNextFloorId() != 0) {
-          setNextFloorId(other.getNextFloorId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -655,7 +663,38 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 24: {
+                int v = input.readUInt32();
+                ensureFinishedStarCondListIsMutable();
+                finishedStarCondList_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureFinishedStarCondListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  finishedStarCondList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 32: {
+                isSuccess_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 64: {
+                continueState_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
+              case 72: {
+                nextFloorId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 106: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -667,38 +706,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
                   rewardItemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 32: {
-                int v = input.readUInt32();
-                ensureFinishedStarCondListIsMutable();
-                finishedStarCondList_.addInt(v);
-                break;
-              } // case 32
-              case 34: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureFinishedStarCondListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  finishedStarCondList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 34
-              case 88: {
-                isSuccess_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 160000: {
-                continueState_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
-              case 160008: {
-                nextFloorId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160008
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -716,12 +724,192 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
+      private com.google.protobuf.Internal.IntList finishedStarCondList_ = emptyIntList();
+      private void ensureFinishedStarCondListIsMutable() {
+        if (!finishedStarCondList_.isModifiable()) {
+          finishedStarCondList_ = makeMutableCopy(finishedStarCondList_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <code>repeated uint32 finished_star_cond_list = 3;</code>
+       * @return A list containing the finishedStarCondList.
+       */
+      public java.util.List<java.lang.Integer>
+          getFinishedStarCondListList() {
+        finishedStarCondList_.makeImmutable();
+        return finishedStarCondList_;
+      }
+      /**
+       * <code>repeated uint32 finished_star_cond_list = 3;</code>
+       * @return The count of finishedStarCondList.
+       */
+      public int getFinishedStarCondListCount() {
+        return finishedStarCondList_.size();
+      }
+      /**
+       * <code>repeated uint32 finished_star_cond_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The finishedStarCondList at the given index.
+       */
+      public int getFinishedStarCondList(int index) {
+        return finishedStarCondList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 finished_star_cond_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The finishedStarCondList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFinishedStarCondList(
+          int index, int value) {
+
+        ensureFinishedStarCondListIsMutable();
+        finishedStarCondList_.setInt(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 finished_star_cond_list = 3;</code>
+       * @param value The finishedStarCondList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addFinishedStarCondList(int value) {
+
+        ensureFinishedStarCondListIsMutable();
+        finishedStarCondList_.addInt(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 finished_star_cond_list = 3;</code>
+       * @param values The finishedStarCondList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllFinishedStarCondList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureFinishedStarCondListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, finishedStarCondList_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 finished_star_cond_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFinishedStarCondList() {
+        finishedStarCondList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+
+      private boolean isSuccess_ ;
+      /**
+       * <code>bool is_success = 4;</code>
+       * @return The isSuccess.
+       */
+      @java.lang.Override
+      public boolean getIsSuccess() {
+        return isSuccess_;
+      }
+      /**
+       * <code>bool is_success = 4;</code>
+       * @param value The isSuccess to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsSuccess(boolean value) {
+
+        isSuccess_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_success = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsSuccess() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isSuccess_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int continueState_ ;
+      /**
+       * <code>uint32 continue_state = 8;</code>
+       * @return The continueState.
+       */
+      @java.lang.Override
+      public int getContinueState() {
+        return continueState_;
+      }
+      /**
+       * <code>uint32 continue_state = 8;</code>
+       * @param value The continueState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContinueState(int value) {
+
+        continueState_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 continue_state = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContinueState() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        continueState_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int nextFloorId_ ;
+      /**
+       * <code>uint32 next_floor_id = 9;</code>
+       * @return The nextFloorId.
+       */
+      @java.lang.Override
+      public int getNextFloorId() {
+        return nextFloorId_;
+      }
+      /**
+       * <code>uint32 next_floor_id = 9;</code>
+       * @param value The nextFloorId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNextFloorId(int value) {
+
+        nextFloorId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 next_floor_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNextFloorId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        nextFloorId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> rewardItemList_ =
         java.util.Collections.emptyList();
       private void ensureRewardItemListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000010) != 0)) {
           rewardItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(rewardItemList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000010;
          }
       }
 
@@ -729,7 +917,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> rewardItemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getRewardItemListList() {
         if (rewardItemListBuilder_ == null) {
@@ -739,7 +927,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public int getRewardItemListCount() {
         if (rewardItemListBuilder_ == null) {
@@ -749,7 +937,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getRewardItemList(int index) {
         if (rewardItemListBuilder_ == null) {
@@ -759,7 +947,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public Builder setRewardItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -774,7 +962,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public Builder setRewardItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -788,7 +976,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public Builder addRewardItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (rewardItemListBuilder_ == null) {
@@ -802,7 +990,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public Builder addRewardItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -817,7 +1005,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public Builder addRewardItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -831,7 +1019,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public Builder addRewardItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -845,7 +1033,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public Builder addAllRewardItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -860,12 +1048,12 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public Builder clearRewardItemList() {
         if (rewardItemListBuilder_ == null) {
           rewardItemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
         } else {
           rewardItemListBuilder_.clear();
@@ -873,7 +1061,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public Builder removeRewardItemList(int index) {
         if (rewardItemListBuilder_ == null) {
@@ -886,14 +1074,14 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getRewardItemListBuilder(
           int index) {
         return internalGetRewardItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getRewardItemListOrBuilder(
           int index) {
@@ -903,7 +1091,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getRewardItemListOrBuilderList() {
@@ -914,14 +1102,14 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addRewardItemListBuilder() {
         return internalGetRewardItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addRewardItemListBuilder(
           int index) {
@@ -929,7 +1117,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam reward_item_list = 1;</code>
+       * <code>repeated .ItemParam reward_item_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getRewardItemListBuilderList() {
@@ -942,192 +1130,12 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
           rewardItemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   rewardItemList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           rewardItemList_ = null;
         }
         return rewardItemListBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList finishedStarCondList_ = emptyIntList();
-      private void ensureFinishedStarCondListIsMutable() {
-        if (!finishedStarCondList_.isModifiable()) {
-          finishedStarCondList_ = makeMutableCopy(finishedStarCondList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 finished_star_cond_list = 4;</code>
-       * @return A list containing the finishedStarCondList.
-       */
-      public java.util.List<java.lang.Integer>
-          getFinishedStarCondListList() {
-        finishedStarCondList_.makeImmutable();
-        return finishedStarCondList_;
-      }
-      /**
-       * <code>repeated uint32 finished_star_cond_list = 4;</code>
-       * @return The count of finishedStarCondList.
-       */
-      public int getFinishedStarCondListCount() {
-        return finishedStarCondList_.size();
-      }
-      /**
-       * <code>repeated uint32 finished_star_cond_list = 4;</code>
-       * @param index The index of the element to return.
-       * @return The finishedStarCondList at the given index.
-       */
-      public int getFinishedStarCondList(int index) {
-        return finishedStarCondList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 finished_star_cond_list = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The finishedStarCondList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFinishedStarCondList(
-          int index, int value) {
-
-        ensureFinishedStarCondListIsMutable();
-        finishedStarCondList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 finished_star_cond_list = 4;</code>
-       * @param value The finishedStarCondList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addFinishedStarCondList(int value) {
-
-        ensureFinishedStarCondListIsMutable();
-        finishedStarCondList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 finished_star_cond_list = 4;</code>
-       * @param values The finishedStarCondList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllFinishedStarCondList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureFinishedStarCondListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, finishedStarCondList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 finished_star_cond_list = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFinishedStarCondList() {
-        finishedStarCondList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int continueState_ ;
-      /**
-       * <code>uint32 continue_state = 20000;</code>
-       * @return The continueState.
-       */
-      @java.lang.Override
-      public int getContinueState() {
-        return continueState_;
-      }
-      /**
-       * <code>uint32 continue_state = 20000;</code>
-       * @param value The continueState to set.
-       * @return This builder for chaining.
-       */
-      public Builder setContinueState(int value) {
-
-        continueState_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 continue_state = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearContinueState() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        continueState_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isSuccess_ ;
-      /**
-       * <code>bool is_success = 11;</code>
-       * @return The isSuccess.
-       */
-      @java.lang.Override
-      public boolean getIsSuccess() {
-        return isSuccess_;
-      }
-      /**
-       * <code>bool is_success = 11;</code>
-       * @param value The isSuccess to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsSuccess(boolean value) {
-
-        isSuccess_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_success = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsSuccess() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isSuccess_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int nextFloorId_ ;
-      /**
-       * <code>uint32 next_floor_id = 20001;</code>
-       * @return The nextFloorId.
-       */
-      @java.lang.Override
-      public int getNextFloorId() {
-        return nextFloorId_;
-      }
-      /**
-       * <code>uint32 next_floor_id = 20001;</code>
-       * @param value The nextFloorId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNextFloorId(int value) {
-
-        nextFloorId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 next_floor_id = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNextFloorId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        nextFloorId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:TowerLevelEndNotify)
@@ -1196,12 +1204,12 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031TowerLevelEndNotify.proto\032\017ItemParam.p" +
-      "roto\"\243\001\n\023TowerLevelEndNotify\022$\n\020reward_i" +
-      "tem_list\030\001 \003(\0132\n.ItemParam\022\037\n\027finished_s" +
-      "tar_cond_list\030\004 \003(\r\022\030\n\016continue_state\030\240\234" +
-      "\001 \001(\r\022\022\n\nis_success\030\013 \001(\010\022\027\n\rnext_floor_" +
-      "id\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "roto\"\237\001\n\023TowerLevelEndNotify\022\037\n\027finished" +
+      "_star_cond_list\030\003 \003(\r\022\022\n\nis_success\030\004 \001(" +
+      "\010\022\026\n\016continue_state\030\010 \001(\r\022\025\n\rnext_floor_" +
+      "id\030\t \001(\r\022$\n\020reward_item_list\030\r \003(\0132\n.Ite" +
+      "mParamB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1213,7 +1221,7 @@ public final class TowerLevelEndNotifyOuterClass extends com.google.protobuf.Gen
     internal_static_TowerLevelEndNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TowerLevelEndNotify_descriptor,
-        new java.lang.String[] { "RewardItemList", "FinishedStarCondList", "ContinueState", "IsSuccess", "NextFloorId", });
+        new java.lang.String[] { "FinishedStarCondList", "IsSuccess", "ContinueState", "NextFloorId", "RewardItemList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

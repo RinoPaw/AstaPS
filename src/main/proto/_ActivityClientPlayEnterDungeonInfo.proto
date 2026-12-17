@@ -1,0 +1,45 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AquariumDivingEnterInfo.proto";
+import "_AquariumFishingEnterInfo.proto";
+import "_BubbleDramaBattleEnterInfo.proto";
+import "_DiversityBattleEnterInfo.proto";
+import "_HolidayResortBattleEnterInfo.proto";
+import "_LanternRiteV6BattleEnterInfo.proto";
+import "_LoliBattleEnterInfo.proto";
+import "_MonsterChessPveEnterInfo.proto";
+import "_RankedMatchSnowBallEnterInfo.proto";
+import "_RogueBallEnterInfo.proto";
+import "_ShortVideoEnterInfo.proto";
+import "_SnowRaceCombatEnterInfo.proto";
+import "_SumeruAdventureGoalFightingEnterInfo.proto";
+import "_SummonBattleEnterInfo.proto";
+import "_TeyvatDispatchEnterInfo.proto";
+import "_TradeShowBattleEnterInfo.proto";
+import "_VennessaEventBattleEnterInfo.proto";
+import "_VineManRunEnterInfo.proto";
+
+message _ActivityClientPlayEnterDungeonInfo {
+  oneof detail {
+    _SnowRaceCombatEnterInfo snow_race_combat_enter_info = 3093;
+    _TradeShowBattleEnterInfo trade_show_battle_enter_info = 3243;
+    _RogueBallEnterInfo rogue_ball_enter_info = 5428;
+    _BubbleDramaBattleEnterInfo bubble_drama_battle_enter_info = 5751;
+    _VineManRunEnterInfo vine_man_run_enter_info = 5839;
+    _VennessaEventBattleEnterInfo vennessa_event_battle_enter_info = 6356;
+    _ShortVideoEnterInfo short_video_enter_info = 6550;
+    _MonsterChessPveEnterInfo monster_chess_pve_enter_info = 6586;
+    _AquariumFishingEnterInfo aquarium_fishing_enter_info = 7096;
+    _RankedMatchSnowBallEnterInfo ranked_match_snow_ball_enter_info = 7142;
+    _AquariumDivingEnterInfo aquarium_diving_enter_info = 8377;
+    _LanternRiteV6BattleEnterInfo lantern_rite_v6_battle_enter_info = 9183;
+    _SumeruAdventureGoalFightingEnterInfo sumeru_adventure_goal_fighting_enter_info = 10440;
+    _LoliBattleEnterInfo loli_battle_enter_info = 12612;
+    _HolidayResortBattleEnterInfo holiday_resort_battle_enter_info = 13830;
+    _SummonBattleEnterInfo summon_battle_enter_info = 14285;
+    _TeyvatDispatchEnterInfo teyvat_dispatch_enter_info = 15146;
+    _DiversityBattleEnterInfo diversity_battle_enter_info = 16081;
+  }
+}

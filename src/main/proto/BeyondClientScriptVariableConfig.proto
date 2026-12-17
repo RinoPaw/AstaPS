@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondClientScriptParamTypeConfig.proto";
+import "BeyondClientScriptParamValueConfig.proto";
+
+message BeyondClientScriptVariableConfig {
+  uint32 config_id = 1;
+  string key = 2;
+  BeyondClientScriptParamValueConfig default_value = 3;
+  bool is_exposed = 4;
+  BeyondClientScriptParamTypeConfig param_type = 5;
+}

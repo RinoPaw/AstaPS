@@ -2,8 +2,8 @@ package emu.grasscutter.game.systems;
 
 import com.google.gson.annotations.SerializedName;
 import dev.morphia.annotations.Entity;
-import emu.grasscutter.net.proto.DKBOEFJCLBPOuterClass.DKBOEFJCLBP;
-import emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP;
+import emu.grasscutter.net.proto.ReliquaryEquipFilterOuterClass.ReliquaryEquipFilter;
+import emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings;
 import emu.grasscutter.net.proto.ReliquaryLockAppendPropFilterOuterClass.ReliquaryLockAppendPropFilter;
 import emu.grasscutter.net.proto.ReliquaryLockMainPropFilterOuterClass.ReliquaryLockMainPropFilter;
 import emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme;
@@ -170,8 +170,8 @@ public final class ReliquaryState {
             v.index = p.getIndex();
             v.all = p.getIsAll();
             v.sets = new ArrayList<>(p.getReliquarySetIdListList());
-            v.main = new ArrayList<>(p.getMainPropTypeListList());
-            v.append = new ArrayList<>(p.getAppendPropTypeListList());
+            v.main = new ArrayList<>(p.getPriorityAppendPropTypeListList());
+            v.append = new ArrayList<>(p.getSubPriorityAppendPropTypeListList());
             for (var pair : p.getMainPropTypeMapList())
                 v.mainBySlot.put(pair.getKey(), pair.getValue());
             return v;
@@ -185,8 +185,8 @@ public final class ReliquaryState {
                             .setIndex(index)
                             .setIsAll(all)
                             .addAllReliquarySetIdList(sets)
-                            .addAllMainPropTypeList(main)
-                            .addAllAppendPropTypeList(append);
+                            .addAllPriorityAppendPropTypeList(main)
+                            .addAllSubPriorityAppendPropTypeList(append);
             mainBySlot.forEach((key, value) ->
                     p.addMainPropTypeMap(Uint32Pair.newBuilder().setKey(key).setValue(value)));
             return p.build();
@@ -205,14 +205,14 @@ public final class ReliquaryState {
         public List<Integer> sets = new ArrayList<>();
         public List<FilterSlot> slots = new ArrayList<>();
 
-        GKEDIBFPBOP proto() {
-            var p = GKEDIBFPBOP.newBuilder().setAvatarId(avatarId).addAllBJNFCNLFMFD(sets);
+        ReliquaryFilterSettings proto() {
+            var p = ReliquaryFilterSettings.newBuilder().setAvatarId(avatarId).addAllReliquarySetIdList(sets);
             for (var slot : slots)
-                p.addKAGPLLAFPIE(
-                        DKBOEFJCLBP
+                p.addEquipFilterList(
+                        ReliquaryEquipFilter
                                 .newBuilder()
                                 .setEquipType(slot.equipType)
-                                .setINLHDNOJOMN(slot.INLHDNOJOMN)
+                                .setMainAffixId(slot.INLHDNOJOMN)
                                 .addAllAffixList(slot.affixes));
             return p.build();
         }

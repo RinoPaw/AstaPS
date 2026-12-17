@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondStuffValueConfig.proto";
+
+message BeyondCustomShopSellGoodConfig {
+  uint32 good_id = 1;
+  BeyondConfigReferenceConfig stuff_reference = 2;
+  uint32 sort_priority = 3;
+  bool is_can_sell = 4;
+  repeated BeyondStuffValueConfig IKBMOIFJFEM = 5;
+  uint32 tab_id = 6;
+  bool is_limit = 7;
+  uint32 limit_count = 8;
+}

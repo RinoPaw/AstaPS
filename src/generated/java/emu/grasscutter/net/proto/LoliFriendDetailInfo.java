@@ -31,10 +31,10 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CEDBOCOCINO = 11;</code>
-     * @return The cEDBOCOCINO.
+     * <code>uint32 HPLOAHKHANN = 5;</code>
+     * @return The hPLOAHKHANN.
      */
-    int getCEDBOCOCINO();
+    int getHPLOAHKHANN();
   }
   /**
    * Protobuf type {@code _LoliFriendDetailInfo}
@@ -78,15 +78,15 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.LoliFriendDetailInfo._LoliFriendDetailInfo.class, emu.grasscutter.net.proto.LoliFriendDetailInfo._LoliFriendDetailInfo.Builder.class);
     }
 
-    public static final int CEDBOCOCINO_FIELD_NUMBER = 11;
-    private int cEDBOCOCINO_ = 0;
+    public static final int HPLOAHKHANN_FIELD_NUMBER = 5;
+    private int hPLOAHKHANN_ = 0;
     /**
-     * <code>uint32 CEDBOCOCINO = 11;</code>
-     * @return The cEDBOCOCINO.
+     * <code>uint32 HPLOAHKHANN = 5;</code>
+     * @return The hPLOAHKHANN.
      */
     @java.lang.Override
-    public int getCEDBOCOCINO() {
-      return cEDBOCOCINO_;
+    public int getHPLOAHKHANN() {
+      return hPLOAHKHANN_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (cEDBOCOCINO_ != 0) {
-        output.writeUInt32(11, cEDBOCOCINO_);
+      if (hPLOAHKHANN_ != 0) {
+        output.writeUInt32(5, hPLOAHKHANN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (cEDBOCOCINO_ != 0) {
+      if (hPLOAHKHANN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, cEDBOCOCINO_);
+          .computeUInt32Size(5, hPLOAHKHANN_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.LoliFriendDetailInfo._LoliFriendDetailInfo other = (emu.grasscutter.net.proto.LoliFriendDetailInfo._LoliFriendDetailInfo) obj;
 
-      if (getCEDBOCOCINO()
-          != other.getCEDBOCOCINO()) return false;
+      if (getHPLOAHKHANN()
+          != other.getHPLOAHKHANN()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CEDBOCOCINO_FIELD_NUMBER;
-      hash = (53 * hash) + getCEDBOCOCINO();
+      hash = (37 * hash) + HPLOAHKHANN_FIELD_NUMBER;
+      hash = (53 * hash) + getHPLOAHKHANN();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cEDBOCOCINO_ = 0;
+        hPLOAHKHANN_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.LoliFriendDetailInfo._LoliFriendDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.cEDBOCOCINO_ = cEDBOCOCINO_;
+          result.hPLOAHKHANN_ = hPLOAHKHANN_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LoliFriendDetailInfo._LoliFriendDetailInfo other) {
         if (other == emu.grasscutter.net.proto.LoliFriendDetailInfo._LoliFriendDetailInfo.getDefaultInstance()) return this;
-        if (other.getCEDBOCOCINO() != 0) {
-          setCEDBOCOCINO(other.getCEDBOCOCINO());
+        if (other.getHPLOAHKHANN() != 0) {
+          setHPLOAHKHANN(other.getHPLOAHKHANN());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 88: {
-                cEDBOCOCINO_ = input.readUInt32();
+              case 40: {
+                hPLOAHKHANN_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private int cEDBOCOCINO_ ;
+      private int hPLOAHKHANN_ ;
       /**
-       * <code>uint32 CEDBOCOCINO = 11;</code>
-       * @return The cEDBOCOCINO.
+       * <code>uint32 HPLOAHKHANN = 5;</code>
+       * @return The hPLOAHKHANN.
        */
       @java.lang.Override
-      public int getCEDBOCOCINO() {
-        return cEDBOCOCINO_;
+      public int getHPLOAHKHANN() {
+        return hPLOAHKHANN_;
       }
       /**
-       * <code>uint32 CEDBOCOCINO = 11;</code>
-       * @param value The cEDBOCOCINO to set.
+       * <code>uint32 HPLOAHKHANN = 5;</code>
+       * @param value The hPLOAHKHANN to set.
        * @return This builder for chaining.
        */
-      public Builder setCEDBOCOCINO(int value) {
+      public Builder setHPLOAHKHANN(int value) {
 
-        cEDBOCOCINO_ = value;
+        hPLOAHKHANN_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 CEDBOCOCINO = 11;</code>
+       * <code>uint32 HPLOAHKHANN = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCEDBOCOCINO() {
+      public Builder clearHPLOAHKHANN() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        cEDBOCOCINO_ = 0;
+        hPLOAHKHANN_ = 0;
         onChanged();
         return this;
       }
@@ -482,7 +482,7 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\033_LoliFriendDetailInfo.proto\",\n\025_LoliFr" +
-      "iendDetailInfo\022\023\n\013CEDBOCOCINO\030\013 \001(\rB\033\n\031e" +
+      "iendDetailInfo\022\023\n\013HPLOAHKHANN\030\005 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -494,7 +494,7 @@ public final class LoliFriendDetailInfo extends com.google.protobuf.GeneratedFil
     internal_static__LoliFriendDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__LoliFriendDetailInfo_descriptor,
-        new java.lang.String[] { "CEDBOCOCINO", });
+        new java.lang.String[] { "HPLOAHKHANN", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

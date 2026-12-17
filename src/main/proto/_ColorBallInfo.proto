@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _ColorBallInfo {
+  uint32 level_id = 4;
+  uint32 match_id = 6;
+}

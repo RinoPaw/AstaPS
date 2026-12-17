@@ -31,12 +31,16 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 bargain_id = 11;</code>
+     * <code>uint32 bargain_id = 5;</code>
      * @return The bargainId.
      */
     int getBargainId();
   }
   /**
+   * <pre>
+   * CmdId: 28872
+   * </pre>
+   *
    * Protobuf type {@code BargainTerminateNotify}
    */
   public static final class BargainTerminateNotify extends
@@ -78,10 +82,10 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.BargainTerminateNotifyOuterClass.BargainTerminateNotify.class, emu.grasscutter.net.proto.BargainTerminateNotifyOuterClass.BargainTerminateNotify.Builder.class);
     }
 
-    public static final int BARGAIN_ID_FIELD_NUMBER = 11;
+    public static final int BARGAIN_ID_FIELD_NUMBER = 5;
     private int bargainId_ = 0;
     /**
-     * <code>uint32 bargain_id = 11;</code>
+     * <code>uint32 bargain_id = 5;</code>
      * @return The bargainId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (bargainId_ != 0) {
-        output.writeUInt32(11, bargainId_);
+        output.writeUInt32(5, bargainId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
       int size = 0;
       if (bargainId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, bargainId_);
+          .computeUInt32Size(5, bargainId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28872
+     * </pre>
+     *
      * Protobuf type {@code BargainTerminateNotify}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 88: {
+              case 40: {
                 bargainId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
 
       private int bargainId_ ;
       /**
-       * <code>uint32 bargain_id = 11;</code>
+       * <code>uint32 bargain_id = 5;</code>
        * @return The bargainId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
         return bargainId_;
       }
       /**
-       * <code>uint32 bargain_id = 11;</code>
+       * <code>uint32 bargain_id = 5;</code>
        * @param value The bargainId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 bargain_id = 11;</code>
+       * <code>uint32 bargain_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearBargainId() {
@@ -482,7 +490,7 @@ public final class BargainTerminateNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034BargainTerminateNotify.proto\",\n\026Bargai" +
-      "nTerminateNotify\022\022\n\nbargain_id\030\013 \001(\rB\033\n\031" +
+      "nTerminateNotify\022\022\n\nbargain_id\030\005 \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

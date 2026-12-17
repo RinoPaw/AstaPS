@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeAvatarRecordSource.proto";
+
+message LeyLineChallengeAvatarRecord {
+  LeyLineChallengeAvatarRecordSource source = 5;
+  uint32 JPBBKLBLLEA = 6;
+  uint32 avatar_id = 11;
+}

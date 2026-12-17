@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondHallAuthMode.proto";
+
+// CmdId: 28259
+message _BeyondCreateHallReq {
+  uint64 JDGKIBIFLDL = 1;
+  repeated uint32 _hall_tag_id_list = 5;
+  uint32 slot_id = 7;
+  string _create_hall_description = 10;
+  _BeyondHallAuthMode _auth_mode = 11;
+  uint32 template_id = 13;
+}

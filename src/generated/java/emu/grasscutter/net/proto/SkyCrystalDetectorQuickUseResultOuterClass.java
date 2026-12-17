@@ -31,22 +31,22 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
      * @return Whether the skyCrystalDetectorData field is set.
      */
     boolean hasSkyCrystalDetectorData();
     /**
-     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
      * @return The skyCrystalDetectorData.
      */
     emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData getSkyCrystalDetectorData();
     /**
-     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
      */
     emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorDataOrBuilder getSkyCrystalDetectorDataOrBuilder();
 
     /**
-     * <code>int32 retcode = 15;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     int getRetcode();
@@ -94,10 +94,10 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
     }
 
     private int bitField0_;
-    public static final int SKY_CRYSTAL_DETECTOR_DATA_FIELD_NUMBER = 10;
+    public static final int SKY_CRYSTAL_DETECTOR_DATA_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData skyCrystalDetectorData_;
     /**
-     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
      * @return Whether the skyCrystalDetectorData field is set.
      */
     @java.lang.Override
@@ -105,7 +105,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
      * @return The skyCrystalDetectorData.
      */
     @java.lang.Override
@@ -113,17 +113,17 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
       return skyCrystalDetectorData_ == null ? emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.getDefaultInstance() : skyCrystalDetectorData_;
     }
     /**
-     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+     * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorDataOrBuilder getSkyCrystalDetectorDataOrBuilder() {
       return skyCrystalDetectorData_ == null ? emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.getDefaultInstance() : skyCrystalDetectorData_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 15;
+    public static final int RETCODE_FIELD_NUMBER = 6;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 15;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -146,10 +146,10 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getSkyCrystalDetectorData());
+        output.writeMessage(5, getSkyCrystalDetectorData());
       }
       if (retcode_ != 0) {
-        output.writeInt32(15, retcode_);
+        output.writeInt32(6, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +157,11 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getSkyCrystalDetectorData());
+          .computeMessageSize(5, getSkyCrystalDetectorData());
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(15, retcode_);
+          .computeInt32Size(6, retcode_);
       }
       return size;
     }
@@ -442,18 +442,18 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 42: {
                 input.readMessage(
                     internalGetSkyCrystalDetectorDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
-              case 120: {
+              } // case 42
+              case 48: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +475,14 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData, emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.Builder, emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorDataOrBuilder> skyCrystalDetectorDataBuilder_;
       /**
-       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        * @return Whether the skyCrystalDetectorData field is set.
        */
       public boolean hasSkyCrystalDetectorData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        * @return The skyCrystalDetectorData.
        */
       public emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData getSkyCrystalDetectorData() {
@@ -493,7 +493,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
         }
       }
       /**
-       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        */
       public Builder setSkyCrystalDetectorData(emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData value) {
         if (skyCrystalDetectorDataBuilder_ == null) {
@@ -507,7 +507,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
         return this;
       }
       /**
-       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        */
       public Builder setSkyCrystalDetectorData(
           emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.Builder builderForValue) {
@@ -521,7 +521,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
         return this;
       }
       /**
-       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        */
       public Builder mergeSkyCrystalDetectorData(emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData value) {
         if (skyCrystalDetectorDataBuilder_ == null) {
@@ -542,7 +542,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
         return this;
       }
       /**
-       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        */
       public Builder clearSkyCrystalDetectorData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +555,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
         return this;
       }
       /**
-       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        */
       public emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.Builder getSkyCrystalDetectorDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +563,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
         return internalGetSkyCrystalDetectorDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        */
       public emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorDataOrBuilder getSkyCrystalDetectorDataOrBuilder() {
         if (skyCrystalDetectorDataBuilder_ != null) {
@@ -574,7 +574,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
         }
       }
       /**
-       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 10;</code>
+       * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData, emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.Builder, emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorDataOrBuilder> 
@@ -592,7 +592,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 6;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -600,7 +600,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 6;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -612,7 +612,7 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
         return this;
       }
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>int32 retcode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -690,8 +690,8 @@ public final class SkyCrystalDetectorQuickUseResultOuterClass extends com.google
       "\n&SkyCrystalDetectorQuickUseResult.proto" +
       "\032\034SkyCrystalDetectorData.proto\"o\n SkyCry" +
       "stalDetectorQuickUseResult\022:\n\031sky_crysta" +
-      "l_detector_data\030\n \001(\0132\027.SkyCrystalDetect" +
-      "orData\022\017\n\007retcode\030\017 \001(\005B\033\n\031emu.grasscutt" +
+      "l_detector_data\030\005 \001(\0132\027.SkyCrystalDetect" +
+      "orData\022\017\n\007retcode\030\006 \001(\005B\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GalleryStopReason.proto";
+
+// CmdId: 20875
+message GalleryStopNotify {
+  GalleryStopReason _stop_reason = 3;
+  uint32 gallery_id = 8;
+}

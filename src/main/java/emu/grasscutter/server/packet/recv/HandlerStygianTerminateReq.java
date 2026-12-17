@@ -7,7 +7,6 @@ import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.server.game.GameSession;
 
-/** 7.2.0 LeyLineChallengeTerminateReq (HFPCMAKICNO, 158) -> 26896. */
 @Opcodes(PacketOpcodes.LeyLineChallengeTerminateReq)
 public final class HandlerStygianTerminateReq extends PacketHandler {
     @Override

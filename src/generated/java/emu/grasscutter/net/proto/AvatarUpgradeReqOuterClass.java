@@ -31,36 +31,40 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemParamListList();
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index);
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     int getItemParamListCount();
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemParamListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
         int index);
 
     /**
-     * <code>uint64 avatar_guid = 2;</code>
+     * <code>uint64 avatar_guid = 6;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
   }
   /**
+   * <pre>
+   * CmdId: 22924
+   * </pre>
+   *
    * Protobuf type {@code AvatarUpgradeReq}
    */
   public static final class AvatarUpgradeReq extends
@@ -103,18 +107,18 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.AvatarUpgradeReqOuterClass.AvatarUpgradeReq.class, emu.grasscutter.net.proto.AvatarUpgradeReqOuterClass.AvatarUpgradeReq.Builder.class);
     }
 
-    public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 8;
+    public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_;
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemParamListList() {
       return itemParamList_;
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -122,21 +126,21 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
       return itemParamList_;
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     @java.lang.Override
     public int getItemParamListCount() {
       return itemParamList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index) {
       return itemParamList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 8;</code>
+     * <code>repeated .ItemParam item_param_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
@@ -144,10 +148,10 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
       return itemParamList_.get(index);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 2;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 6;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 2;</code>
+     * <code>uint64 avatar_guid = 6;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -169,20 +173,16 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(2, avatarGuid_);
-      }
       for (int i = 0; i < itemParamList_.size(); i++) {
-        output.writeMessage(8, itemParamList_.get(i));
+        output.writeMessage(1, itemParamList_.get(i));
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(6, avatarGuid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, avatarGuid_);
-      }
 
           {
             final int count = itemParamList_.size();
@@ -192,6 +192,10 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
             }
             size += 1 * count;
           }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(6, avatarGuid_);
+      }
       return size;
     }
     @java.lang.Override
@@ -336,6 +340,10 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22924
+     * </pre>
+     *
      * Protobuf type {@code AvatarUpgradeReq}
      */
     public static final class Builder extends
@@ -493,12 +501,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 16: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 66: {
+              case 10: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -510,7 +513,12 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
                   itemParamListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
+              } // case 10
+              case 48: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -541,7 +549,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemParamListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemParamListList() {
         if (itemParamListBuilder_ == null) {
@@ -551,7 +559,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public int getItemParamListCount() {
         if (itemParamListBuilder_ == null) {
@@ -561,7 +569,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index) {
         if (itemParamListBuilder_ == null) {
@@ -571,7 +579,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public Builder setItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -586,7 +594,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public Builder setItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -600,7 +608,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public Builder addItemParamList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemParamListBuilder_ == null) {
@@ -614,7 +622,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public Builder addItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -629,7 +637,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public Builder addItemParamList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -643,7 +651,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public Builder addItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -657,7 +665,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public Builder addAllItemParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -672,7 +680,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public Builder clearItemParamList() {
         if (itemParamListBuilder_ == null) {
@@ -685,7 +693,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public Builder removeItemParamList(int index) {
         if (itemParamListBuilder_ == null) {
@@ -698,14 +706,14 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemParamListBuilder(
           int index) {
         return internalGetItemParamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
           int index) {
@@ -715,7 +723,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemParamListOrBuilderList() {
@@ -726,14 +734,14 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemParamListBuilder() {
         return internalGetItemParamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemParamListBuilder(
           int index) {
@@ -741,7 +749,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 8;</code>
+       * <code>repeated .ItemParam item_param_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemParamListBuilderList() {
@@ -764,7 +772,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 6;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -772,7 +780,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 6;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -784,7 +792,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -861,7 +869,7 @@ public final class AvatarUpgradeReqOuterClass extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n\026AvatarUpgradeReq.proto\032\017ItemParam.prot" +
       "o\"L\n\020AvatarUpgradeReq\022#\n\017item_param_list" +
-      "\030\010 \003(\0132\n.ItemParam\022\023\n\013avatar_guid\030\002 \001(\004B" +
+      "\030\001 \003(\0132\n.ItemParam\022\023\n\013avatar_guid\030\006 \001(\004B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

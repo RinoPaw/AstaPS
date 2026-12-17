@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityInvokeEntry.proto";
+
+// CmdId: 6292
+message AbilityInvocationFixedNotify {
+  AbilityInvokeEntry IPBFBBAILID = 2;
+  AbilityInvokeEntry BEJBBKCPLGF = 5;
+  AbilityInvokeEntry GDKADDHNKCH = 6;
+  AbilityInvokeEntry KBGPGDMEGNI = 9;
+  AbilityInvokeEntry CGFPLJEAHEI = 11;
+  AbilityInvokeEntry OPMFKECIBKE = 14;
+}

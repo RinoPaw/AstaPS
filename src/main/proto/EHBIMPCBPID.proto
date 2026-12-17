@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message EHBIMPCBPID {
+  uint64 level_id = 1;
+  bool LKFIADOIMOG = 2;
+  bool FANABOMIJGO = 3;
+}

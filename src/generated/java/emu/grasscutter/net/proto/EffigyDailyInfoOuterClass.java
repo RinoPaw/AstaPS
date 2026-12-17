@@ -31,10 +31,10 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 challenge_max_score = 5;</code>
-     * @return The challengeMaxScore.
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
      */
-    int getChallengeMaxScore();
+    int getDayIndex();
 
     /**
      * <code>uint32 begin_time = 2;</code>
@@ -49,28 +49,28 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
     int getChallengeId();
 
     /**
+     * <code>uint32 BOFKFKELCFL = 4;</code>
+     * @return The bOFKFKELCFL.
+     */
+    int getBOFKFKELCFL();
+
+    /**
+     * <code>uint32 challenge_max_score = 5;</code>
+     * @return The challengeMaxScore.
+     */
+    int getChallengeMaxScore();
+
+    /**
      * <code>bool is_first_pass_reward_taken = 6;</code>
      * @return The isFirstPassRewardTaken.
      */
     boolean getIsFirstPassRewardTaken();
 
     /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
+     * <code>uint32 IAAGIPAMCCO = 7;</code>
+     * @return The iAAGIPAMCCO.
      */
-    int getDayIndex();
-
-    /**
-     * <code>uint32 OKLGPPDDLLA = 20000;</code>
-     * @return The oKLGPPDDLLA.
-     */
-    int getOKLGPPDDLLA();
-
-    /**
-     * <code>uint32 FDBMBFFBHOF = 20001;</code>
-     * @return The fDBMBFFBHOF.
-     */
-    int getFDBMBFFBHOF();
+    int getIAAGIPAMCCO();
   }
   /**
    * Protobuf type {@code EffigyDailyInfo}
@@ -114,15 +114,15 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.class, emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.Builder.class);
     }
 
-    public static final int CHALLENGE_MAX_SCORE_FIELD_NUMBER = 5;
-    private int challengeMaxScore_ = 0;
+    public static final int DAY_INDEX_FIELD_NUMBER = 1;
+    private int dayIndex_ = 0;
     /**
-     * <code>uint32 challenge_max_score = 5;</code>
-     * @return The challengeMaxScore.
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
      */
     @java.lang.Override
-    public int getChallengeMaxScore() {
-      return challengeMaxScore_;
+    public int getDayIndex() {
+      return dayIndex_;
     }
 
     public static final int BEGIN_TIME_FIELD_NUMBER = 2;
@@ -147,6 +147,28 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       return challengeId_;
     }
 
+    public static final int BOFKFKELCFL_FIELD_NUMBER = 4;
+    private int bOFKFKELCFL_ = 0;
+    /**
+     * <code>uint32 BOFKFKELCFL = 4;</code>
+     * @return The bOFKFKELCFL.
+     */
+    @java.lang.Override
+    public int getBOFKFKELCFL() {
+      return bOFKFKELCFL_;
+    }
+
+    public static final int CHALLENGE_MAX_SCORE_FIELD_NUMBER = 5;
+    private int challengeMaxScore_ = 0;
+    /**
+     * <code>uint32 challenge_max_score = 5;</code>
+     * @return The challengeMaxScore.
+     */
+    @java.lang.Override
+    public int getChallengeMaxScore() {
+      return challengeMaxScore_;
+    }
+
     public static final int IS_FIRST_PASS_REWARD_TAKEN_FIELD_NUMBER = 6;
     private boolean isFirstPassRewardTaken_ = false;
     /**
@@ -158,37 +180,15 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       return isFirstPassRewardTaken_;
     }
 
-    public static final int DAY_INDEX_FIELD_NUMBER = 1;
-    private int dayIndex_ = 0;
+    public static final int IAAGIPAMCCO_FIELD_NUMBER = 7;
+    private int iAAGIPAMCCO_ = 0;
     /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
+     * <code>uint32 IAAGIPAMCCO = 7;</code>
+     * @return The iAAGIPAMCCO.
      */
     @java.lang.Override
-    public int getDayIndex() {
-      return dayIndex_;
-    }
-
-    public static final int OKLGPPDDLLA_FIELD_NUMBER = 20000;
-    private int oKLGPPDDLLA_ = 0;
-    /**
-     * <code>uint32 OKLGPPDDLLA = 20000;</code>
-     * @return The oKLGPPDDLLA.
-     */
-    @java.lang.Override
-    public int getOKLGPPDDLLA() {
-      return oKLGPPDDLLA_;
-    }
-
-    public static final int FDBMBFFBHOF_FIELD_NUMBER = 20001;
-    private int fDBMBFFBHOF_ = 0;
-    /**
-     * <code>uint32 FDBMBFFBHOF = 20001;</code>
-     * @return The fDBMBFFBHOF.
-     */
-    @java.lang.Override
-    public int getFDBMBFFBHOF() {
-      return fDBMBFFBHOF_;
+    public int getIAAGIPAMCCO() {
+      return iAAGIPAMCCO_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -214,17 +214,17 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       if (challengeId_ != 0) {
         output.writeUInt32(3, challengeId_);
       }
+      if (bOFKFKELCFL_ != 0) {
+        output.writeUInt32(4, bOFKFKELCFL_);
+      }
       if (challengeMaxScore_ != 0) {
         output.writeUInt32(5, challengeMaxScore_);
       }
       if (isFirstPassRewardTaken_ != false) {
         output.writeBool(6, isFirstPassRewardTaken_);
       }
-      if (oKLGPPDDLLA_ != 0) {
-        output.writeUInt32(20000, oKLGPPDDLLA_);
-      }
-      if (fDBMBFFBHOF_ != 0) {
-        output.writeUInt32(20001, fDBMBFFBHOF_);
+      if (iAAGIPAMCCO_ != 0) {
+        output.writeUInt32(7, iAAGIPAMCCO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -242,6 +242,10 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, challengeId_);
       }
+      if (bOFKFKELCFL_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, bOFKFKELCFL_);
+      }
       if (challengeMaxScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, challengeMaxScore_);
@@ -250,13 +254,9 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(6, isFirstPassRewardTaken_);
       }
-      if (oKLGPPDDLLA_ != 0) {
+      if (iAAGIPAMCCO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, oKLGPPDDLLA_);
-      }
-      if (fDBMBFFBHOF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, fDBMBFFBHOF_);
+          .computeUInt32Size(7, iAAGIPAMCCO_);
       }
       return size;
     }
@@ -282,20 +282,20 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo other = (emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo) obj;
 
-      if (getChallengeMaxScore()
-          != other.getChallengeMaxScore()) return false;
+      if (getDayIndex()
+          != other.getDayIndex()) return false;
       if (getBeginTime()
           != other.getBeginTime()) return false;
       if (getChallengeId()
           != other.getChallengeId()) return false;
+      if (getBOFKFKELCFL()
+          != other.getBOFKFKELCFL()) return false;
+      if (getChallengeMaxScore()
+          != other.getChallengeMaxScore()) return false;
       if (getIsFirstPassRewardTaken()
           != other.getIsFirstPassRewardTaken()) return false;
-      if (getDayIndex()
-          != other.getDayIndex()) return false;
-      if (getOKLGPPDDLLA()
-          != other.getOKLGPPDDLLA()) return false;
-      if (getFDBMBFFBHOF()
-          != other.getFDBMBFFBHOF()) return false;
+      if (getIAAGIPAMCCO()
+          != other.getIAAGIPAMCCO()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -307,21 +307,21 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CHALLENGE_MAX_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getChallengeMaxScore();
+      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getDayIndex();
       hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getBeginTime();
       hash = (37 * hash) + CHALLENGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getChallengeId();
+      hash = (37 * hash) + BOFKFKELCFL_FIELD_NUMBER;
+      hash = (53 * hash) + getBOFKFKELCFL();
+      hash = (37 * hash) + CHALLENGE_MAX_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getChallengeMaxScore();
       hash = (37 * hash) + IS_FIRST_PASS_REWARD_TAKEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFirstPassRewardTaken());
-      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getDayIndex();
-      hash = (37 * hash) + OKLGPPDDLLA_FIELD_NUMBER;
-      hash = (53 * hash) + getOKLGPPDDLLA();
-      hash = (37 * hash) + FDBMBFFBHOF_FIELD_NUMBER;
-      hash = (53 * hash) + getFDBMBFFBHOF();
+      hash = (37 * hash) + IAAGIPAMCCO_FIELD_NUMBER;
+      hash = (53 * hash) + getIAAGIPAMCCO();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -453,13 +453,13 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        challengeMaxScore_ = 0;
+        dayIndex_ = 0;
         beginTime_ = 0;
         challengeId_ = 0;
+        bOFKFKELCFL_ = 0;
+        challengeMaxScore_ = 0;
         isFirstPassRewardTaken_ = false;
-        dayIndex_ = 0;
-        oKLGPPDDLLA_ = 0;
-        fDBMBFFBHOF_ = 0;
+        iAAGIPAMCCO_ = 0;
         return this;
       }
 
@@ -494,7 +494,7 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.challengeMaxScore_ = challengeMaxScore_;
+          result.dayIndex_ = dayIndex_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.beginTime_ = beginTime_;
@@ -503,16 +503,16 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
           result.challengeId_ = challengeId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isFirstPassRewardTaken_ = isFirstPassRewardTaken_;
+          result.bOFKFKELCFL_ = bOFKFKELCFL_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.dayIndex_ = dayIndex_;
+          result.challengeMaxScore_ = challengeMaxScore_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.oKLGPPDDLLA_ = oKLGPPDDLLA_;
+          result.isFirstPassRewardTaken_ = isFirstPassRewardTaken_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.fDBMBFFBHOF_ = fDBMBFFBHOF_;
+          result.iAAGIPAMCCO_ = iAAGIPAMCCO_;
         }
       }
 
@@ -528,8 +528,8 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo other) {
         if (other == emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.getDefaultInstance()) return this;
-        if (other.getChallengeMaxScore() != 0) {
-          setChallengeMaxScore(other.getChallengeMaxScore());
+        if (other.getDayIndex() != 0) {
+          setDayIndex(other.getDayIndex());
         }
         if (other.getBeginTime() != 0) {
           setBeginTime(other.getBeginTime());
@@ -537,17 +537,17 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
         if (other.getChallengeId() != 0) {
           setChallengeId(other.getChallengeId());
         }
+        if (other.getBOFKFKELCFL() != 0) {
+          setBOFKFKELCFL(other.getBOFKFKELCFL());
+        }
+        if (other.getChallengeMaxScore() != 0) {
+          setChallengeMaxScore(other.getChallengeMaxScore());
+        }
         if (other.getIsFirstPassRewardTaken() != false) {
           setIsFirstPassRewardTaken(other.getIsFirstPassRewardTaken());
         }
-        if (other.getDayIndex() != 0) {
-          setDayIndex(other.getDayIndex());
-        }
-        if (other.getOKLGPPDDLLA() != 0) {
-          setOKLGPPDDLLA(other.getOKLGPPDDLLA());
-        }
-        if (other.getFDBMBFFBHOF() != 0) {
-          setFDBMBFFBHOF(other.getFDBMBFFBHOF());
+        if (other.getIAAGIPAMCCO() != 0) {
+          setIAAGIPAMCCO(other.getIAAGIPAMCCO());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -575,7 +575,7 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
                 break;
               case 8: {
                 dayIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -588,26 +588,26 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
+              case 32: {
+                bOFKFKELCFL_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               case 40: {
                 challengeMaxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 isFirstPassRewardTaken_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 160000: {
-                oKLGPPDDLLA_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160000
-              case 160008: {
-                fDBMBFFBHOF_ = input.readUInt32();
+              } // case 48
+              case 56: {
+                iAAGIPAMCCO_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160008
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -625,34 +625,34 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private int challengeMaxScore_ ;
+      private int dayIndex_ ;
       /**
-       * <code>uint32 challenge_max_score = 5;</code>
-       * @return The challengeMaxScore.
+       * <code>uint32 day_index = 1;</code>
+       * @return The dayIndex.
        */
       @java.lang.Override
-      public int getChallengeMaxScore() {
-        return challengeMaxScore_;
+      public int getDayIndex() {
+        return dayIndex_;
       }
       /**
-       * <code>uint32 challenge_max_score = 5;</code>
-       * @param value The challengeMaxScore to set.
+       * <code>uint32 day_index = 1;</code>
+       * @param value The dayIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setChallengeMaxScore(int value) {
+      public Builder setDayIndex(int value) {
 
-        challengeMaxScore_ = value;
+        dayIndex_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 challenge_max_score = 5;</code>
+       * <code>uint32 day_index = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearChallengeMaxScore() {
+      public Builder clearDayIndex() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        challengeMaxScore_ = 0;
+        dayIndex_ = 0;
         onChanged();
         return this;
       }
@@ -721,6 +721,70 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
+      private int bOFKFKELCFL_ ;
+      /**
+       * <code>uint32 BOFKFKELCFL = 4;</code>
+       * @return The bOFKFKELCFL.
+       */
+      @java.lang.Override
+      public int getBOFKFKELCFL() {
+        return bOFKFKELCFL_;
+      }
+      /**
+       * <code>uint32 BOFKFKELCFL = 4;</code>
+       * @param value The bOFKFKELCFL to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBOFKFKELCFL(int value) {
+
+        bOFKFKELCFL_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 BOFKFKELCFL = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBOFKFKELCFL() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        bOFKFKELCFL_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int challengeMaxScore_ ;
+      /**
+       * <code>uint32 challenge_max_score = 5;</code>
+       * @return The challengeMaxScore.
+       */
+      @java.lang.Override
+      public int getChallengeMaxScore() {
+        return challengeMaxScore_;
+      }
+      /**
+       * <code>uint32 challenge_max_score = 5;</code>
+       * @param value The challengeMaxScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChallengeMaxScore(int value) {
+
+        challengeMaxScore_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 challenge_max_score = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChallengeMaxScore() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        challengeMaxScore_ = 0;
+        onChanged();
+        return this;
+      }
+
       private boolean isFirstPassRewardTaken_ ;
       /**
        * <code>bool is_first_pass_reward_taken = 6;</code>
@@ -738,7 +802,7 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       public Builder setIsFirstPassRewardTaken(boolean value) {
 
         isFirstPassRewardTaken_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -747,104 +811,40 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearIsFirstPassRewardTaken() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000020);
         isFirstPassRewardTaken_ = false;
         onChanged();
         return this;
       }
 
-      private int dayIndex_ ;
+      private int iAAGIPAMCCO_ ;
       /**
-       * <code>uint32 day_index = 1;</code>
-       * @return The dayIndex.
+       * <code>uint32 IAAGIPAMCCO = 7;</code>
+       * @return The iAAGIPAMCCO.
        */
       @java.lang.Override
-      public int getDayIndex() {
-        return dayIndex_;
+      public int getIAAGIPAMCCO() {
+        return iAAGIPAMCCO_;
       }
       /**
-       * <code>uint32 day_index = 1;</code>
-       * @param value The dayIndex to set.
+       * <code>uint32 IAAGIPAMCCO = 7;</code>
+       * @param value The iAAGIPAMCCO to set.
        * @return This builder for chaining.
        */
-      public Builder setDayIndex(int value) {
+      public Builder setIAAGIPAMCCO(int value) {
 
-        dayIndex_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 day_index = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDayIndex() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        dayIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int oKLGPPDDLLA_ ;
-      /**
-       * <code>uint32 OKLGPPDDLLA = 20000;</code>
-       * @return The oKLGPPDDLLA.
-       */
-      @java.lang.Override
-      public int getOKLGPPDDLLA() {
-        return oKLGPPDDLLA_;
-      }
-      /**
-       * <code>uint32 OKLGPPDDLLA = 20000;</code>
-       * @param value The oKLGPPDDLLA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOKLGPPDDLLA(int value) {
-
-        oKLGPPDDLLA_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 OKLGPPDDLLA = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOKLGPPDDLLA() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        oKLGPPDDLLA_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int fDBMBFFBHOF_ ;
-      /**
-       * <code>uint32 FDBMBFFBHOF = 20001;</code>
-       * @return The fDBMBFFBHOF.
-       */
-      @java.lang.Override
-      public int getFDBMBFFBHOF() {
-        return fDBMBFFBHOF_;
-      }
-      /**
-       * <code>uint32 FDBMBFFBHOF = 20001;</code>
-       * @param value The fDBMBFFBHOF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFDBMBFFBHOF(int value) {
-
-        fDBMBFFBHOF_ = value;
+        iAAGIPAMCCO_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FDBMBFFBHOF = 20001;</code>
+       * <code>uint32 IAAGIPAMCCO = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFDBMBFFBHOF() {
+      public Builder clearIAAGIPAMCCO() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        fDBMBFFBHOF_ = 0;
+        iAAGIPAMCCO_ = 0;
         onChanged();
         return this;
       }
@@ -914,13 +914,13 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\025EffigyDailyInfo.proto\"\275\001\n\017EffigyDailyI" +
-      "nfo\022\033\n\023challenge_max_score\030\005 \001(\r\022\022\n\nbegi" +
-      "n_time\030\002 \001(\r\022\024\n\014challenge_id\030\003 \001(\r\022\"\n\032is" +
-      "_first_pass_reward_taken\030\006 \001(\010\022\021\n\tday_in" +
-      "dex\030\001 \001(\r\022\025\n\013OKLGPPDDLLA\030\240\234\001 \001(\r\022\025\n\013FDBM" +
-      "BFFBHOF\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\025EffigyDailyInfo.proto\"\271\001\n\017EffigyDailyI" +
+      "nfo\022\021\n\tday_index\030\001 \001(\r\022\022\n\nbegin_time\030\002 \001" +
+      "(\r\022\024\n\014challenge_id\030\003 \001(\r\022\023\n\013BOFKFKELCFL\030" +
+      "\004 \001(\r\022\033\n\023challenge_max_score\030\005 \001(\r\022\"\n\032is" +
+      "_first_pass_reward_taken\030\006 \001(\010\022\023\n\013IAAGIP" +
+      "AMCCO\030\007 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -931,7 +931,7 @@ public final class EffigyDailyInfoOuterClass extends com.google.protobuf.Generat
     internal_static_EffigyDailyInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EffigyDailyInfo_descriptor,
-        new java.lang.String[] { "ChallengeMaxScore", "BeginTime", "ChallengeId", "IsFirstPassRewardTaken", "DayIndex", "OKLGPPDDLLA", "FDBMBFFBHOF", });
+        new java.lang.String[] { "DayIndex", "BeginTime", "ChallengeId", "BOFKFKELCFL", "ChallengeMaxScore", "IsFirstPassRewardTaken", "IAAGIPAMCCO", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

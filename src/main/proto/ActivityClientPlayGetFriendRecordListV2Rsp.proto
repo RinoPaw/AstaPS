@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "ActivityClientPlayGetFriendRecordListV2RspOuterClass";
+
+import "FriendRecordInfo.proto";
+import "IFKPGEDANAE.proto";
+
+// CmdId: 23945
+message ActivityClientPlayGetFriendRecordListV2Rsp {
+  repeated IFKPGEDANAE extra_brief_list = 1;
+  repeated FriendRecordInfo friend_record_list = 7;
+  int32 retcode = 8;
+  repeated uint32 level_id_list = 12;
+  uint32 schedule_id = 14;
+  uint32 play_type = 15;
+}

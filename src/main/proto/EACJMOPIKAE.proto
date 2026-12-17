@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HitCollision.proto";
+import "Vector.proto";
+import "_InterpolateMoveInfo.proto";
+
+message EACJMOPIKAE {
+  bool GIGIDNOOBAB = 1;
+  uint32 element_type = 2;
+  uint32 KGEBEDJBEIA = 3;
+  uint32 hit_pos_type = 4;
+  float FGCDAGHAJPE = 5;
+  uint32 target_id = 6;
+  uint32 GGLFPMPEGDK = 7;
+  Vector HKBCABFFNHG = 8;
+  uint32 PLJCHNPIMLJ = 9;
+  bool JKJLFOPKFMN = 10;
+  bool PJPDMAIOIAO = 11;
+  Vector target_pos = 12;
+  float FBLKFIDCHPH = 13;
+  bool NJKJMJIKOOP = 14;
+  HitCollision hit_collision = 15;
+  uint32 KDIBEOMOGHJ = 380;
+  _InterpolateMoveInfo _interpolate_move_info = 1276;
+}

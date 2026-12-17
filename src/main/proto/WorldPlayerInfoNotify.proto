@@ -6,9 +6,10 @@ import "OnlinePlayerInfo.proto";
 import "PlayerWidgetInfo.proto";
 import "_BeyondPlayerInfo.proto";
 
+// CmdId: 2548
 message WorldPlayerInfoNotify {
-  repeated uint32 player_uid_list = 5;
-  repeated PlayerWidgetInfo player_widget_info_list = 12;
-  repeated OnlinePlayerInfo player_info_list = 14;
-  repeated _BeyondPlayerInfo _beyond_player_info_list = 15;
+  repeated uint32 player_uid_list = 1;
+  repeated OnlinePlayerInfo player_info_list = 4;
+  repeated PlayerWidgetInfo player_widget_info_list = 6;
+  repeated _BeyondPlayerInfo _beyond_player_info_list = 12;
 }

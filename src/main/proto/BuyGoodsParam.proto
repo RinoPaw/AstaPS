@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ShopGoods.proto";
+
+message BuyGoodsParam {
+  ShopGoods goods = 4;
+  uint32 shop_type = 7;
+  uint32 buy_count = 9;
+}

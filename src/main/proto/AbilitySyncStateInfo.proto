@@ -8,10 +8,10 @@ import "AbilityMixinRecoverInfo.proto";
 import "AbilityScalarValueEntry.proto";
 
 message AbilitySyncStateInfo {
-  repeated AbilityAppliedModifier applied_modifiers = 4;
+  bool is_inited = 1;
   repeated AbilityScalarValueEntry dynamic_value_map = 2;
+  repeated AbilityAppliedAbility applied_abilities = 3;
+  repeated AbilityAppliedModifier applied_modifiers = 4;
   repeated AbilityMixinRecoverInfo mixin_recover_infos = 5;
   repeated AbilityScalarValueEntry sgv_dynamic_value_map = 6;
-  repeated AbilityAppliedAbility applied_abilities = 3;
-  bool is_inited = 1;
 }

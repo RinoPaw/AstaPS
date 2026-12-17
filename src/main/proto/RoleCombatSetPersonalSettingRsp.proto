@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 440
+message RoleCombatSetPersonalSettingRsp {
+  int32 retcode = 6;
+  oneof detail {
+    bool is_show_brief_card_event_case = 45;
+    bool is_show_detail_build = 278;
+    uint32 bgm_id = 1079;
+    uint32 red_point = 1469;
+    bool is_show_animation = 1825;
+  }
+}

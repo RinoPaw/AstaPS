@@ -31,25 +31,25 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> 
         getInvokesList();
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry getInvokes(int index);
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     int getInvokesCount();
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder> 
         getInvokesOrBuilderList();
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder getInvokesOrBuilder(
         int index);
@@ -103,18 +103,18 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.class, emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.Builder.class);
     }
 
-    public static final int INVOKES_FIELD_NUMBER = 1;
+    public static final int INVOKES_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> invokes_;
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> getInvokesList() {
       return invokes_;
     }
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder> 
@@ -122,21 +122,21 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
       return invokes_;
     }
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     @java.lang.Override
     public int getInvokesCount() {
       return invokes_.size();
     }
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry getInvokes(int index) {
       return invokes_.get(index);
     }
     /**
-     * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+     * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder getInvokesOrBuilder(
@@ -170,7 +170,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < invokes_.size(); i++) {
-        output.writeMessage(1, invokes_.get(i));
+        output.writeMessage(11, invokes_.get(i));
       }
       if (entityId_ != 0) {
         output.writeUInt32(14, entityId_);
@@ -492,7 +492,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 90: {
                 emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.parser(),
@@ -504,7 +504,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
                   invokesBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
+              } // case 90
               case 112: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
@@ -540,7 +540,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder> invokesBuilder_;
 
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> getInvokesList() {
         if (invokesBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public int getInvokesCount() {
         if (invokesBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry getInvokes(int index) {
         if (invokesBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public Builder setInvokes(
           int index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry value) {
@@ -585,7 +585,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public Builder setInvokes(
           int index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public Builder addInvokes(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry value) {
         if (invokesBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public Builder addInvokes(
           int index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry value) {
@@ -628,7 +628,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public Builder addInvokes(
           emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public Builder addInvokes(
           int index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public Builder addAllInvokes(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry> values) {
@@ -671,7 +671,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public Builder clearInvokes() {
         if (invokesBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public Builder removeInvokes(int index) {
         if (invokesBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder getInvokesBuilder(
           int index) {
         return internalGetInvokesFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder getInvokesOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntryOrBuilder> 
            getInvokesOrBuilderList() {
@@ -725,14 +725,14 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder addInvokesBuilder() {
         return internalGetInvokesFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder addInvokesBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .AbilityInvokeEntry invokes = 1;</code>
+       * <code>repeated .AbilityInvokeEntry invokes = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.Builder> 
            getInvokesBuilderList() {
@@ -860,7 +860,7 @@ public final class EntityAbilityInvokeEntryOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036EntityAbilityInvokeEntry.proto\032\030Abilit" +
       "yInvokeEntry.proto\"S\n\030EntityAbilityInvok" +
-      "eEntry\022$\n\007invokes\030\001 \003(\0132\023.AbilityInvokeE" +
+      "eEntry\022$\n\007invokes\030\013 \003(\0132\023.AbilityInvokeE" +
       "ntry\022\021\n\tentity_id\030\016 \001(\rB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };

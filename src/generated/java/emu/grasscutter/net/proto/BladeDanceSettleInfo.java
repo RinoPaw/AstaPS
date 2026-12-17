@@ -31,16 +31,16 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 kill_monster_num = 4;</code>
-     * @return The killMonsterNum.
-     */
-    int getKillMonsterNum();
-
-    /**
      * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     int getLevelId();
+
+    /**
+     * <code>uint32 cost_time = 2;</code>
+     * @return The costTime.
+     */
+    int getCostTime();
 
     /**
      * <code>bool is_new_record = 3;</code>
@@ -49,10 +49,10 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 cost_time = 2;</code>
-     * @return The costTime.
+     * <code>uint32 kill_monster_num = 4;</code>
+     * @return The killMonsterNum.
      */
-    int getCostTime();
+    int getKillMonsterNum();
   }
   /**
    * Protobuf type {@code _BladeDanceSettleInfo}
@@ -96,17 +96,6 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.BladeDanceSettleInfo._BladeDanceSettleInfo.class, emu.grasscutter.net.proto.BladeDanceSettleInfo._BladeDanceSettleInfo.Builder.class);
     }
 
-    public static final int KILL_MONSTER_NUM_FIELD_NUMBER = 4;
-    private int killMonsterNum_ = 0;
-    /**
-     * <code>uint32 kill_monster_num = 4;</code>
-     * @return The killMonsterNum.
-     */
-    @java.lang.Override
-    public int getKillMonsterNum() {
-      return killMonsterNum_;
-    }
-
     public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_ = 0;
     /**
@@ -116,6 +105,17 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public int getLevelId() {
       return levelId_;
+    }
+
+    public static final int COST_TIME_FIELD_NUMBER = 2;
+    private int costTime_ = 0;
+    /**
+     * <code>uint32 cost_time = 2;</code>
+     * @return The costTime.
+     */
+    @java.lang.Override
+    public int getCostTime() {
+      return costTime_;
     }
 
     public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
@@ -129,15 +129,15 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
       return isNewRecord_;
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 2;
-    private int costTime_ = 0;
+    public static final int KILL_MONSTER_NUM_FIELD_NUMBER = 4;
+    private int killMonsterNum_ = 0;
     /**
-     * <code>uint32 cost_time = 2;</code>
-     * @return The costTime.
+     * <code>uint32 kill_monster_num = 4;</code>
+     * @return The killMonsterNum.
      */
     @java.lang.Override
-    public int getCostTime() {
-      return costTime_;
+    public int getKillMonsterNum() {
+      return killMonsterNum_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.BladeDanceSettleInfo._BladeDanceSettleInfo other = (emu.grasscutter.net.proto.BladeDanceSettleInfo._BladeDanceSettleInfo) obj;
 
-      if (getKillMonsterNum()
-          != other.getKillMonsterNum()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (getCostTime()
           != other.getCostTime()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (getKillMonsterNum()
+          != other.getKillMonsterNum()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +229,15 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + KILL_MONSTER_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getKillMonsterNum();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCostTime();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCostTime();
+      hash = (37 * hash) + KILL_MONSTER_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getKillMonsterNum();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,10 +369,10 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        killMonsterNum_ = 0;
         levelId_ = 0;
-        isNewRecord_ = false;
         costTime_ = 0;
+        isNewRecord_ = false;
+        killMonsterNum_ = 0;
         return this;
       }
 
@@ -407,16 +407,16 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.BladeDanceSettleInfo._BladeDanceSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.killMonsterNum_ = killMonsterNum_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.levelId_ = levelId_;
+          result.costTime_ = costTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.costTime_ = costTime_;
+          result.killMonsterNum_ = killMonsterNum_;
         }
       }
 
@@ -432,17 +432,17 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BladeDanceSettleInfo._BladeDanceSettleInfo other) {
         if (other == emu.grasscutter.net.proto.BladeDanceSettleInfo._BladeDanceSettleInfo.getDefaultInstance()) return this;
-        if (other.getKillMonsterNum() != 0) {
-          setKillMonsterNum(other.getKillMonsterNum());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
+        }
+        if (other.getCostTime() != 0) {
+          setCostTime(other.getCostTime());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getCostTime() != 0) {
-          setCostTime(other.getCostTime());
+        if (other.getKillMonsterNum() != 0) {
+          setKillMonsterNum(other.getKillMonsterNum());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -470,12 +470,12 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -485,7 +485,7 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
               } // case 24
               case 32: {
                 killMonsterNum_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -505,38 +505,6 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private int killMonsterNum_ ;
-      /**
-       * <code>uint32 kill_monster_num = 4;</code>
-       * @return The killMonsterNum.
-       */
-      @java.lang.Override
-      public int getKillMonsterNum() {
-        return killMonsterNum_;
-      }
-      /**
-       * <code>uint32 kill_monster_num = 4;</code>
-       * @param value The killMonsterNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKillMonsterNum(int value) {
-
-        killMonsterNum_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 kill_monster_num = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKillMonsterNum() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        killMonsterNum_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int levelId_ ;
       /**
        * <code>uint32 level_id = 1;</code>
@@ -554,7 +522,7 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -563,8 +531,40 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int costTime_ ;
+      /**
+       * <code>uint32 cost_time = 2;</code>
+       * @return The costTime.
+       */
+      @java.lang.Override
+      public int getCostTime() {
+        return costTime_;
+      }
+      /**
+       * <code>uint32 cost_time = 2;</code>
+       * @param value The costTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCostTime(int value) {
+
+        costTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cost_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        costTime_ = 0;
         onChanged();
         return this;
       }
@@ -601,34 +601,34 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private int costTime_ ;
+      private int killMonsterNum_ ;
       /**
-       * <code>uint32 cost_time = 2;</code>
-       * @return The costTime.
+       * <code>uint32 kill_monster_num = 4;</code>
+       * @return The killMonsterNum.
        */
       @java.lang.Override
-      public int getCostTime() {
-        return costTime_;
+      public int getKillMonsterNum() {
+        return killMonsterNum_;
       }
       /**
-       * <code>uint32 cost_time = 2;</code>
-       * @param value The costTime to set.
+       * <code>uint32 kill_monster_num = 4;</code>
+       * @param value The killMonsterNum to set.
        * @return This builder for chaining.
        */
-      public Builder setCostTime(int value) {
+      public Builder setKillMonsterNum(int value) {
 
-        costTime_ = value;
+        killMonsterNum_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cost_time = 2;</code>
+       * <code>uint32 kill_monster_num = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCostTime() {
+      public Builder clearKillMonsterNum() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        costTime_ = 0;
+        killMonsterNum_ = 0;
         onChanged();
         return this;
       }
@@ -699,9 +699,9 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\033_BladeDanceSettleInfo.proto\"m\n\025_BladeD" +
-      "anceSettleInfo\022\030\n\020kill_monster_num\030\004 \001(\r" +
-      "\022\020\n\010level_id\030\001 \001(\r\022\025\n\ris_new_record\030\003 \001(" +
-      "\010\022\021\n\tcost_time\030\002 \001(\rB\033\n\031emu.grasscutter." +
+      "anceSettleInfo\022\020\n\010level_id\030\001 \001(\r\022\021\n\tcost" +
+      "_time\030\002 \001(\r\022\025\n\ris_new_record\030\003 \001(\010\022\030\n\020ki" +
+      "ll_monster_num\030\004 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +713,7 @@ public final class BladeDanceSettleInfo extends com.google.protobuf.GeneratedFil
     internal_static__BladeDanceSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BladeDanceSettleInfo_descriptor,
-        new java.lang.String[] { "KillMonsterNum", "LevelId", "IsNewRecord", "CostTime", });
+        new java.lang.String[] { "LevelId", "CostTime", "IsNewRecord", "KillMonsterNum", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

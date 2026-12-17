@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTypedPropertyValue.proto";
+
+// CmdId: 1018
+message WinterCampRaceScoreNotify {
+  uint32 id = 1;
+  string CINMHLDPNCK = 2;
+  string BDOHJKBDFBB = 3;
+  repeated BeyondTypedPropertyValue MHNDLMICAJH = 4;
+}

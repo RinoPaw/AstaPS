@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message NAOANJMLHLH {
+  uint32 stage_id = 1;
+  repeated uint32 level_id_list = 2;
+  bool is_open = 3;
+  repeated uint32 JPMPAPGCHOG = 4;
+}

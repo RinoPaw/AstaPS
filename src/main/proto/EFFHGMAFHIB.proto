@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message EFFHGMAFHIB {
+  bool is_finish = 1;
+  bool is_open = 10;
+  uint32 level_id = 13;
+}

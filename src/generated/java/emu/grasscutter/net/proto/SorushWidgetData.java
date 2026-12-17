@@ -31,7 +31,7 @@ public final class SorushWidgetData extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_need_destroy = 4;</code>
+     * <code>bool _is_need_destroy = 9;</code>
      * @return The isNeedDestroy.
      */
     boolean getIsNeedDestroy();
@@ -78,10 +78,10 @@ public final class SorushWidgetData extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.class, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder.class);
     }
 
-    public static final int _IS_NEED_DESTROY_FIELD_NUMBER = 4;
+    public static final int _IS_NEED_DESTROY_FIELD_NUMBER = 9;
     private boolean IsNeedDestroy_ = false;
     /**
-     * <code>bool _is_need_destroy = 4;</code>
+     * <code>bool _is_need_destroy = 9;</code>
      * @return The isNeedDestroy.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class SorushWidgetData extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (IsNeedDestroy_ != false) {
-        output.writeBool(4, IsNeedDestroy_);
+        output.writeBool(9, IsNeedDestroy_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class SorushWidgetData extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (IsNeedDestroy_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, IsNeedDestroy_);
+          .computeBoolSize(9, IsNeedDestroy_);
       }
       return size;
     }
@@ -363,11 +363,11 @@ public final class SorushWidgetData extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 72: {
                 IsNeedDestroy_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +387,7 @@ public final class SorushWidgetData extends com.google.protobuf.GeneratedFile {
 
       private boolean IsNeedDestroy_ ;
       /**
-       * <code>bool _is_need_destroy = 4;</code>
+       * <code>bool _is_need_destroy = 9;</code>
        * @return The isNeedDestroy.
        */
       @java.lang.Override
@@ -395,7 +395,7 @@ public final class SorushWidgetData extends com.google.protobuf.GeneratedFile {
         return IsNeedDestroy_;
       }
       /**
-       * <code>bool _is_need_destroy = 4;</code>
+       * <code>bool _is_need_destroy = 9;</code>
        * @param value The isNeedDestroy to set.
        * @return This builder for chaining.
        */
@@ -407,7 +407,7 @@ public final class SorushWidgetData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>bool _is_need_destroy = 4;</code>
+       * <code>bool _is_need_destroy = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNeedDestroy() {
@@ -483,7 +483,7 @@ public final class SorushWidgetData extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\027_SorushWidgetData.proto\"-\n\021_SorushWidg" +
-      "etData\022\030\n\020_is_need_destroy\030\004 \001(\010B\033\n\031emu." +
+      "etData\022\030\n\020_is_need_destroy\030\t \001(\010B\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

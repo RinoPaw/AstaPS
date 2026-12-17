@@ -31,16 +31,16 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_done = 2;</code>
-     * @return The isDone.
-     */
-    boolean getIsDone();
-
-    /**
      * <code>uint32 dungeon_id = 1;</code>
      * @return The dungeonId.
      */
     int getDungeonId();
+
+    /**
+     * <code>bool is_done = 2;</code>
+     * @return The isDone.
+     */
+    boolean getIsDone();
 
     /**
      * <code>uint32 reward_id = 3;</code>
@@ -90,17 +90,6 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
               emu.grasscutter.net.proto.ChannelerSlabOneoffDungeonOuterClass.ChannelerSlabOneoffDungeon.class, emu.grasscutter.net.proto.ChannelerSlabOneoffDungeonOuterClass.ChannelerSlabOneoffDungeon.Builder.class);
     }
 
-    public static final int IS_DONE_FIELD_NUMBER = 2;
-    private boolean isDone_ = false;
-    /**
-     * <code>bool is_done = 2;</code>
-     * @return The isDone.
-     */
-    @java.lang.Override
-    public boolean getIsDone() {
-      return isDone_;
-    }
-
     public static final int DUNGEON_ID_FIELD_NUMBER = 1;
     private int dungeonId_ = 0;
     /**
@@ -110,6 +99,17 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
     @java.lang.Override
     public int getDungeonId() {
       return dungeonId_;
+    }
+
+    public static final int IS_DONE_FIELD_NUMBER = 2;
+    private boolean isDone_ = false;
+    /**
+     * <code>bool is_done = 2;</code>
+     * @return The isDone.
+     */
+    @java.lang.Override
+    public boolean getIsDone() {
+      return isDone_;
     }
 
     public static final int REWARD_ID_FIELD_NUMBER = 3;
@@ -186,10 +186,10 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.ChannelerSlabOneoffDungeonOuterClass.ChannelerSlabOneoffDungeon other = (emu.grasscutter.net.proto.ChannelerSlabOneoffDungeonOuterClass.ChannelerSlabOneoffDungeon) obj;
 
-      if (getIsDone()
-          != other.getIsDone()) return false;
       if (getDungeonId()
           != other.getDungeonId()) return false;
+      if (getIsDone()
+          != other.getIsDone()) return false;
       if (getRewardId()
           != other.getRewardId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,11 +203,11 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDungeonId();
       hash = (37 * hash) + IS_DONE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsDone());
-      hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDungeonId();
       hash = (37 * hash) + REWARD_ID_FIELD_NUMBER;
       hash = (53 * hash) + getRewardId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -341,8 +341,8 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isDone_ = false;
         dungeonId_ = 0;
+        isDone_ = false;
         rewardId_ = 0;
         return this;
       }
@@ -378,10 +378,10 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.ChannelerSlabOneoffDungeonOuterClass.ChannelerSlabOneoffDungeon result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isDone_ = isDone_;
+          result.dungeonId_ = dungeonId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dungeonId_ = dungeonId_;
+          result.isDone_ = isDone_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.rewardId_ = rewardId_;
@@ -400,11 +400,11 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChannelerSlabOneoffDungeonOuterClass.ChannelerSlabOneoffDungeon other) {
         if (other == emu.grasscutter.net.proto.ChannelerSlabOneoffDungeonOuterClass.ChannelerSlabOneoffDungeon.getDefaultInstance()) return this;
-        if (other.getIsDone() != false) {
-          setIsDone(other.getIsDone());
-        }
         if (other.getDungeonId() != 0) {
           setDungeonId(other.getDungeonId());
+        }
+        if (other.getIsDone() != false) {
+          setIsDone(other.getIsDone());
         }
         if (other.getRewardId() != 0) {
           setRewardId(other.getRewardId());
@@ -435,12 +435,12 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
                 break;
               case 8: {
                 dungeonId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isDone_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -465,38 +465,6 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private boolean isDone_ ;
-      /**
-       * <code>bool is_done = 2;</code>
-       * @return The isDone.
-       */
-      @java.lang.Override
-      public boolean getIsDone() {
-        return isDone_;
-      }
-      /**
-       * <code>bool is_done = 2;</code>
-       * @param value The isDone to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsDone(boolean value) {
-
-        isDone_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_done = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsDone() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isDone_ = false;
-        onChanged();
-        return this;
-      }
-
       private int dungeonId_ ;
       /**
        * <code>uint32 dungeon_id = 1;</code>
@@ -514,7 +482,7 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
       public Builder setDungeonId(int value) {
 
         dungeonId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,8 +491,40 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         dungeonId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isDone_ ;
+      /**
+       * <code>bool is_done = 2;</code>
+       * @return The isDone.
+       */
+      @java.lang.Override
+      public boolean getIsDone() {
+        return isDone_;
+      }
+      /**
+       * <code>bool is_done = 2;</code>
+       * @param value The isDone to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsDone(boolean value) {
+
+        isDone_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_done = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsDone() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isDone_ = false;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n ChannelerSlabOneoffDungeon.proto\"T\n\032Ch" +
-      "annelerSlabOneoffDungeon\022\017\n\007is_done\030\002 \001(" +
-      "\010\022\022\n\ndungeon_id\030\001 \001(\r\022\021\n\treward_id\030\003 \001(\r" +
+      "annelerSlabOneoffDungeon\022\022\n\ndungeon_id\030\001" +
+      " \001(\r\022\017\n\007is_done\030\002 \001(\010\022\021\n\treward_id\030\003 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class ChannelerSlabOneoffDungeonOuterClass extends com.google.proto
     internal_static_ChannelerSlabOneoffDungeon_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChannelerSlabOneoffDungeon_descriptor,
-        new java.lang.String[] { "IsDone", "DungeonId", "RewardId", });
+        new java.lang.String[] { "DungeonId", "IsDone", "RewardId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

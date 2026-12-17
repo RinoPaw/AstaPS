@@ -1,0 +1,27 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondBagShopAllSellGoodsConfig.proto";
+import "BeyondCustomShopAllSellGoodsConfig.proto";
+import "BeyondShopAllBuyBackGoodsConfig.proto";
+import "BeyondShopAllSellGoodsConfig.proto";
+import "BeyondShopBuyBackRange.proto";
+import "BeyondShopGoodsSourceType.proto";
+import "BeyondShopSellRange.proto";
+import "BeyondShopTabConfig.proto";
+import "BeyondShopTabType.proto";
+
+message _BeyondShopConfigTemplate {
+  BeyondShopGoodsSourceType good_source_type = 1;
+  BeyondShopSellRange sell_range = 2;
+  BeyondShopAllSellGoodsConfig MENKKFICBBD = 3;
+  BeyondShopBuyBackRange buy_back_range = 4;
+  BeyondShopAllBuyBackGoodsConfig buy_back_goods_config = 5;
+  BeyondCustomShopAllSellGoodsConfig LJCIHNMHAKB = 6;
+  BeyondBagShopAllSellGoodsConfig CIPAKDJCKKP = 7;
+  repeated uint32 LCNIIJIBNEL = 8;
+  repeated BeyondShopTabConfig KIEHKFLACAM = 9;
+  bool KGGGFJFELCP = 10;
+  BeyondShopTabType tab_type = 11;
+}

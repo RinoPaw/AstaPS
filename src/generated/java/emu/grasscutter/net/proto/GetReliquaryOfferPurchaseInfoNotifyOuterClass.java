@@ -31,60 +31,64 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 offering_progress = 3;</code>
-     * @return The offeringProgress.
-     */
-    int getOfferingProgress();
-
-    /**
-     * <code>float offering_progress_extra = 4;</code>
-     * @return The offeringProgressExtra.
-     */
-    float getOfferingProgressExtra();
-
-    /**
-     * <code>uint32 offering_count = 5;</code>
+     * <code>uint32 offering_count = 7;</code>
      * @return The offeringCount.
      */
     int getOfferingCount();
 
     /**
-     * <code>uint32 end_time = 6;</code>
-     * @return The endTime.
+     * <code>uint32 schedule_id = 8;</code>
+     * @return The scheduleId.
      */
-    int getEndTime();
+    int getScheduleId();
 
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>uint32 offering_progress = 10;</code>
+     * @return The offeringProgress.
+     */
+    int getOfferingProgress();
+
+    /**
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> 
         getPurchaseRecordListList();
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord getPurchaseRecordList(int index);
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     int getPurchaseRecordListCount();
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecordOrBuilder> 
         getPurchaseRecordListOrBuilderList();
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecordOrBuilder getPurchaseRecordListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 schedule_id = 14;</code>
-     * @return The scheduleId.
+     * <code>uint32 end_time = 14;</code>
+     * @return The endTime.
      */
-    int getScheduleId();
+    int getEndTime();
+
+    /**
+     * <code>float offering_progress_extra = 15;</code>
+     * @return The offeringProgressExtra.
+     */
+    float getOfferingProgressExtra();
   }
   /**
+   * <pre>
+   * CmdId: 25365
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryOfferPurchaseInfoNotify}
    */
   public static final class GetReliquaryOfferPurchaseInfoNotify extends
@@ -127,32 +131,10 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
               emu.grasscutter.net.proto.GetReliquaryOfferPurchaseInfoNotifyOuterClass.GetReliquaryOfferPurchaseInfoNotify.class, emu.grasscutter.net.proto.GetReliquaryOfferPurchaseInfoNotifyOuterClass.GetReliquaryOfferPurchaseInfoNotify.Builder.class);
     }
 
-    public static final int OFFERING_PROGRESS_FIELD_NUMBER = 3;
-    private int offeringProgress_ = 0;
-    /**
-     * <code>uint32 offering_progress = 3;</code>
-     * @return The offeringProgress.
-     */
-    @java.lang.Override
-    public int getOfferingProgress() {
-      return offeringProgress_;
-    }
-
-    public static final int OFFERING_PROGRESS_EXTRA_FIELD_NUMBER = 4;
-    private float offeringProgressExtra_ = 0F;
-    /**
-     * <code>float offering_progress_extra = 4;</code>
-     * @return The offeringProgressExtra.
-     */
-    @java.lang.Override
-    public float getOfferingProgressExtra() {
-      return offeringProgressExtra_;
-    }
-
-    public static final int OFFERING_COUNT_FIELD_NUMBER = 5;
+    public static final int OFFERING_COUNT_FIELD_NUMBER = 7;
     private int offeringCount_ = 0;
     /**
-     * <code>uint32 offering_count = 5;</code>
+     * <code>uint32 offering_count = 7;</code>
      * @return The offeringCount.
      */
     @java.lang.Override
@@ -160,29 +142,40 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       return offeringCount_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 6;
-    private int endTime_ = 0;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 8;
+    private int scheduleId_ = 0;
     /**
-     * <code>uint32 end_time = 6;</code>
-     * @return The endTime.
+     * <code>uint32 schedule_id = 8;</code>
+     * @return The scheduleId.
      */
     @java.lang.Override
-    public int getEndTime() {
-      return endTime_;
+    public int getScheduleId() {
+      return scheduleId_;
     }
 
-    public static final int PURCHASE_RECORD_LIST_FIELD_NUMBER = 12;
+    public static final int OFFERING_PROGRESS_FIELD_NUMBER = 10;
+    private int offeringProgress_ = 0;
+    /**
+     * <code>uint32 offering_progress = 10;</code>
+     * @return The offeringProgress.
+     */
+    @java.lang.Override
+    public int getOfferingProgress() {
+      return offeringProgress_;
+    }
+
+    public static final int PURCHASE_RECORD_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> purchaseRecordList_;
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> getPurchaseRecordListList() {
       return purchaseRecordList_;
     }
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecordOrBuilder> 
@@ -190,21 +183,21 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       return purchaseRecordList_;
     }
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     @java.lang.Override
     public int getPurchaseRecordListCount() {
       return purchaseRecordList_.size();
     }
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord getPurchaseRecordList(int index) {
       return purchaseRecordList_.get(index);
     }
     /**
-     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+     * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecordOrBuilder getPurchaseRecordListOrBuilder(
@@ -212,15 +205,26 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       return purchaseRecordList_.get(index);
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 14;
-    private int scheduleId_ = 0;
+    public static final int END_TIME_FIELD_NUMBER = 14;
+    private int endTime_ = 0;
     /**
-     * <code>uint32 schedule_id = 14;</code>
-     * @return The scheduleId.
+     * <code>uint32 end_time = 14;</code>
+     * @return The endTime.
      */
     @java.lang.Override
-    public int getScheduleId() {
-      return scheduleId_;
+    public int getEndTime() {
+      return endTime_;
+    }
+
+    public static final int OFFERING_PROGRESS_EXTRA_FIELD_NUMBER = 15;
+    private float offeringProgressExtra_ = 0F;
+    /**
+     * <code>float offering_progress_extra = 15;</code>
+     * @return The offeringProgressExtra.
+     */
+    @java.lang.Override
+    public float getOfferingProgressExtra() {
+      return offeringProgressExtra_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -237,43 +241,39 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (offeringProgress_ != 0) {
-        output.writeUInt32(3, offeringProgress_);
-      }
-      if (java.lang.Float.floatToRawIntBits(offeringProgressExtra_) != 0) {
-        output.writeFloat(4, offeringProgressExtra_);
-      }
       if (offeringCount_ != 0) {
-        output.writeUInt32(5, offeringCount_);
-      }
-      if (endTime_ != 0) {
-        output.writeUInt32(6, endTime_);
-      }
-      for (int i = 0; i < purchaseRecordList_.size(); i++) {
-        output.writeMessage(12, purchaseRecordList_.get(i));
+        output.writeUInt32(7, offeringCount_);
       }
       if (scheduleId_ != 0) {
-        output.writeUInt32(14, scheduleId_);
+        output.writeUInt32(8, scheduleId_);
+      }
+      if (offeringProgress_ != 0) {
+        output.writeUInt32(10, offeringProgress_);
+      }
+      for (int i = 0; i < purchaseRecordList_.size(); i++) {
+        output.writeMessage(11, purchaseRecordList_.get(i));
+      }
+      if (endTime_ != 0) {
+        output.writeUInt32(14, endTime_);
+      }
+      if (java.lang.Float.floatToRawIntBits(offeringProgressExtra_) != 0) {
+        output.writeFloat(15, offeringProgressExtra_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (offeringProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, offeringProgress_);
-      }
-      if (java.lang.Float.floatToRawIntBits(offeringProgressExtra_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(4, offeringProgressExtra_);
-      }
       if (offeringCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, offeringCount_);
+          .computeUInt32Size(7, offeringCount_);
       }
-      if (endTime_ != 0) {
+      if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, endTime_);
+          .computeUInt32Size(8, scheduleId_);
+      }
+      if (offeringProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, offeringProgress_);
       }
 
           {
@@ -284,9 +284,13 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
             }
             size += 1 * count;
           }
-      if (scheduleId_ != 0) {
+      if (endTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, scheduleId_);
+          .computeUInt32Size(14, endTime_);
+      }
+      if (java.lang.Float.floatToRawIntBits(offeringProgressExtra_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(15, offeringProgressExtra_);
       }
       return size;
     }
@@ -312,19 +316,19 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       }
       emu.grasscutter.net.proto.GetReliquaryOfferPurchaseInfoNotifyOuterClass.GetReliquaryOfferPurchaseInfoNotify other = (emu.grasscutter.net.proto.GetReliquaryOfferPurchaseInfoNotifyOuterClass.GetReliquaryOfferPurchaseInfoNotify) obj;
 
+      if (getOfferingCount()
+          != other.getOfferingCount()) return false;
+      if (getScheduleId()
+          != other.getScheduleId()) return false;
       if (getOfferingProgress()
           != other.getOfferingProgress()) return false;
+      if (!getPurchaseRecordListList()
+          .equals(other.getPurchaseRecordListList())) return false;
+      if (getEndTime()
+          != other.getEndTime()) return false;
       if (java.lang.Float.floatToIntBits(getOfferingProgressExtra())
           != java.lang.Float.floatToIntBits(
               other.getOfferingProgressExtra())) return false;
-      if (getOfferingCount()
-          != other.getOfferingCount()) return false;
-      if (getEndTime()
-          != other.getEndTime()) return false;
-      if (!getPurchaseRecordListList()
-          .equals(other.getPurchaseRecordListList())) return false;
-      if (getScheduleId()
-          != other.getScheduleId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -336,21 +340,21 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OFFERING_PROGRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getOfferingProgress();
-      hash = (37 * hash) + OFFERING_PROGRESS_EXTRA_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getOfferingProgressExtra());
       hash = (37 * hash) + OFFERING_COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getOfferingCount();
-      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getEndTime();
+      hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getScheduleId();
+      hash = (37 * hash) + OFFERING_PROGRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getOfferingProgress();
       if (getPurchaseRecordListCount() > 0) {
         hash = (37 * hash) + PURCHASE_RECORD_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getPurchaseRecordListList().hashCode();
       }
-      hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getScheduleId();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime();
+      hash = (37 * hash) + OFFERING_PROGRESS_EXTRA_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getOfferingProgressExtra());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -449,6 +453,10 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25365
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryOfferPurchaseInfoNotify}
      */
     public static final class Builder extends
@@ -482,18 +490,18 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        offeringProgress_ = 0;
-        offeringProgressExtra_ = 0F;
         offeringCount_ = 0;
-        endTime_ = 0;
+        scheduleId_ = 0;
+        offeringProgress_ = 0;
         if (purchaseRecordListBuilder_ == null) {
           purchaseRecordList_ = java.util.Collections.emptyList();
         } else {
           purchaseRecordList_ = null;
           purchaseRecordListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000010);
-        scheduleId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000008);
+        endTime_ = 0;
+        offeringProgressExtra_ = 0F;
         return this;
       }
 
@@ -528,9 +536,9 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GetReliquaryOfferPurchaseInfoNotifyOuterClass.GetReliquaryOfferPurchaseInfoNotify result) {
         if (purchaseRecordListBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             purchaseRecordList_ = java.util.Collections.unmodifiableList(purchaseRecordList_);
-            bitField0_ = (bitField0_ & ~0x00000010);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.purchaseRecordList_ = purchaseRecordList_;
         } else {
@@ -541,19 +549,19 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       private void buildPartial0(emu.grasscutter.net.proto.GetReliquaryOfferPurchaseInfoNotifyOuterClass.GetReliquaryOfferPurchaseInfoNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.offeringProgress_ = offeringProgress_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.offeringProgressExtra_ = offeringProgressExtra_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.offeringCount_ = offeringCount_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.scheduleId_ = scheduleId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.offeringProgress_ = offeringProgress_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.endTime_ = endTime_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.scheduleId_ = scheduleId_;
+          result.offeringProgressExtra_ = offeringProgressExtra_;
         }
       }
 
@@ -569,23 +577,20 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetReliquaryOfferPurchaseInfoNotifyOuterClass.GetReliquaryOfferPurchaseInfoNotify other) {
         if (other == emu.grasscutter.net.proto.GetReliquaryOfferPurchaseInfoNotifyOuterClass.GetReliquaryOfferPurchaseInfoNotify.getDefaultInstance()) return this;
-        if (other.getOfferingProgress() != 0) {
-          setOfferingProgress(other.getOfferingProgress());
-        }
-        if (java.lang.Float.floatToRawIntBits(other.getOfferingProgressExtra()) != 0) {
-          setOfferingProgressExtra(other.getOfferingProgressExtra());
-        }
         if (other.getOfferingCount() != 0) {
           setOfferingCount(other.getOfferingCount());
         }
-        if (other.getEndTime() != 0) {
-          setEndTime(other.getEndTime());
+        if (other.getScheduleId() != 0) {
+          setScheduleId(other.getScheduleId());
+        }
+        if (other.getOfferingProgress() != 0) {
+          setOfferingProgress(other.getOfferingProgress());
         }
         if (purchaseRecordListBuilder_ == null) {
           if (!other.purchaseRecordList_.isEmpty()) {
             if (purchaseRecordList_.isEmpty()) {
               purchaseRecordList_ = other.purchaseRecordList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensurePurchaseRecordListIsMutable();
               purchaseRecordList_.addAll(other.purchaseRecordList_);
@@ -598,7 +603,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
               purchaseRecordListBuilder_.dispose();
               purchaseRecordListBuilder_ = null;
               purchaseRecordList_ = other.purchaseRecordList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000008);
               purchaseRecordListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetPurchaseRecordListFieldBuilder() : null;
@@ -607,8 +612,11 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
             }
           }
         }
-        if (other.getScheduleId() != 0) {
-          setScheduleId(other.getScheduleId());
+        if (other.getEndTime() != 0) {
+          setEndTime(other.getEndTime());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getOfferingProgressExtra()) != 0) {
+          setOfferingProgressExtra(other.getOfferingProgressExtra());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -634,27 +642,22 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
               case 0:
                 done = true;
                 break;
-              case 24: {
-                offeringProgress_ = input.readUInt32();
+              case 56: {
+                offeringCount_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 37: {
-                offeringProgressExtra_ = input.readFloat();
+              } // case 56
+              case 64: {
+                scheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 37
-              case 40: {
-                offeringCount_ = input.readUInt32();
+              } // case 64
+              case 80: {
+                offeringProgress_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 40
-              case 48: {
-                endTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 98: {
+              } // case 80
+              case 90: {
                 emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.parser(),
@@ -666,12 +669,17 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
                   purchaseRecordListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 90
               case 112: {
-                scheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                endTime_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 112
+              case 125: {
+                offeringProgressExtra_ = input.readFloat();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 125
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -689,73 +697,9 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private int offeringProgress_ ;
-      /**
-       * <code>uint32 offering_progress = 3;</code>
-       * @return The offeringProgress.
-       */
-      @java.lang.Override
-      public int getOfferingProgress() {
-        return offeringProgress_;
-      }
-      /**
-       * <code>uint32 offering_progress = 3;</code>
-       * @param value The offeringProgress to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOfferingProgress(int value) {
-
-        offeringProgress_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 offering_progress = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOfferingProgress() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        offeringProgress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private float offeringProgressExtra_ ;
-      /**
-       * <code>float offering_progress_extra = 4;</code>
-       * @return The offeringProgressExtra.
-       */
-      @java.lang.Override
-      public float getOfferingProgressExtra() {
-        return offeringProgressExtra_;
-      }
-      /**
-       * <code>float offering_progress_extra = 4;</code>
-       * @param value The offeringProgressExtra to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOfferingProgressExtra(float value) {
-
-        offeringProgressExtra_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float offering_progress_extra = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOfferingProgressExtra() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        offeringProgressExtra_ = 0F;
-        onChanged();
-        return this;
-      }
-
       private int offeringCount_ ;
       /**
-       * <code>uint32 offering_count = 5;</code>
+       * <code>uint32 offering_count = 7;</code>
        * @return The offeringCount.
        */
       @java.lang.Override
@@ -763,56 +707,88 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return offeringCount_;
       }
       /**
-       * <code>uint32 offering_count = 5;</code>
+       * <code>uint32 offering_count = 7;</code>
        * @param value The offeringCount to set.
        * @return This builder for chaining.
        */
       public Builder setOfferingCount(int value) {
 
         offeringCount_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 offering_count = 5;</code>
+       * <code>uint32 offering_count = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearOfferingCount() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         offeringCount_ = 0;
         onChanged();
         return this;
       }
 
-      private int endTime_ ;
+      private int scheduleId_ ;
       /**
-       * <code>uint32 end_time = 6;</code>
-       * @return The endTime.
+       * <code>uint32 schedule_id = 8;</code>
+       * @return The scheduleId.
        */
       @java.lang.Override
-      public int getEndTime() {
-        return endTime_;
+      public int getScheduleId() {
+        return scheduleId_;
       }
       /**
-       * <code>uint32 end_time = 6;</code>
-       * @param value The endTime to set.
+       * <code>uint32 schedule_id = 8;</code>
+       * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
-      public Builder setEndTime(int value) {
+      public Builder setScheduleId(int value) {
 
-        endTime_ = value;
-        bitField0_ |= 0x00000008;
+        scheduleId_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 end_time = 6;</code>
+       * <code>uint32 schedule_id = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEndTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        endTime_ = 0;
+      public Builder clearScheduleId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        scheduleId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int offeringProgress_ ;
+      /**
+       * <code>uint32 offering_progress = 10;</code>
+       * @return The offeringProgress.
+       */
+      @java.lang.Override
+      public int getOfferingProgress() {
+        return offeringProgress_;
+      }
+      /**
+       * <code>uint32 offering_progress = 10;</code>
+       * @param value The offeringProgress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOfferingProgress(int value) {
+
+        offeringProgress_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 offering_progress = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOfferingProgress() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        offeringProgress_ = 0;
         onChanged();
         return this;
       }
@@ -820,9 +796,9 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
       private java.util.List<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> purchaseRecordList_ =
         java.util.Collections.emptyList();
       private void ensurePurchaseRecordListIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           purchaseRecordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord>(purchaseRecordList_);
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -830,7 +806,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
           emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecordOrBuilder> purchaseRecordListBuilder_;
 
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> getPurchaseRecordListList() {
         if (purchaseRecordListBuilder_ == null) {
@@ -840,7 +816,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         }
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public int getPurchaseRecordListCount() {
         if (purchaseRecordListBuilder_ == null) {
@@ -850,7 +826,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         }
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord getPurchaseRecordList(int index) {
         if (purchaseRecordListBuilder_ == null) {
@@ -860,7 +836,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         }
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public Builder setPurchaseRecordList(
           int index, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord value) {
@@ -875,7 +851,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public Builder setPurchaseRecordList(
           int index, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder builderForValue) {
@@ -889,7 +865,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public Builder addPurchaseRecordList(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord value) {
         if (purchaseRecordListBuilder_ == null) {
@@ -903,7 +879,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public Builder addPurchaseRecordList(
           int index, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord value) {
@@ -918,7 +894,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public Builder addPurchaseRecordList(
           emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder builderForValue) {
@@ -932,7 +908,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public Builder addPurchaseRecordList(
           int index, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder builderForValue) {
@@ -946,7 +922,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public Builder addAllPurchaseRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord> values) {
@@ -961,12 +937,12 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public Builder clearPurchaseRecordList() {
         if (purchaseRecordListBuilder_ == null) {
           purchaseRecordList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           purchaseRecordListBuilder_.clear();
@@ -974,7 +950,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public Builder removePurchaseRecordList(int index) {
         if (purchaseRecordListBuilder_ == null) {
@@ -987,14 +963,14 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder getPurchaseRecordListBuilder(
           int index) {
         return internalGetPurchaseRecordListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecordOrBuilder getPurchaseRecordListOrBuilder(
           int index) {
@@ -1004,7 +980,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         }
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecordOrBuilder> 
            getPurchaseRecordListOrBuilderList() {
@@ -1015,14 +991,14 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         }
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder addPurchaseRecordListBuilder() {
         return internalGetPurchaseRecordListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder addPurchaseRecordListBuilder(
           int index) {
@@ -1030,7 +1006,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
             index, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 12;</code>
+       * <code>repeated .ReliquaryPurchaseRecord purchase_record_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder> 
            getPurchaseRecordListBuilderList() {
@@ -1043,7 +1019,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
           purchaseRecordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecordOrBuilder>(
                   purchaseRecordList_,
-                  ((bitField0_ & 0x00000010) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           purchaseRecordList_ = null;
@@ -1051,34 +1027,66 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
         return purchaseRecordListBuilder_;
       }
 
-      private int scheduleId_ ;
+      private int endTime_ ;
       /**
-       * <code>uint32 schedule_id = 14;</code>
-       * @return The scheduleId.
+       * <code>uint32 end_time = 14;</code>
+       * @return The endTime.
        */
       @java.lang.Override
-      public int getScheduleId() {
-        return scheduleId_;
+      public int getEndTime() {
+        return endTime_;
       }
       /**
-       * <code>uint32 schedule_id = 14;</code>
-       * @param value The scheduleId to set.
+       * <code>uint32 end_time = 14;</code>
+       * @param value The endTime to set.
        * @return This builder for chaining.
        */
-      public Builder setScheduleId(int value) {
+      public Builder setEndTime(int value) {
 
-        scheduleId_ = value;
+        endTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 end_time = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        endTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private float offeringProgressExtra_ ;
+      /**
+       * <code>float offering_progress_extra = 15;</code>
+       * @return The offeringProgressExtra.
+       */
+      @java.lang.Override
+      public float getOfferingProgressExtra() {
+        return offeringProgressExtra_;
+      }
+      /**
+       * <code>float offering_progress_extra = 15;</code>
+       * @param value The offeringProgressExtra to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOfferingProgressExtra(float value) {
+
+        offeringProgressExtra_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 14;</code>
+       * <code>float offering_progress_extra = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearScheduleId() {
+      public Builder clearOfferingProgressExtra() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        scheduleId_ = 0;
+        offeringProgressExtra_ = 0F;
         onChanged();
         return this;
       }
@@ -1150,12 +1158,12 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
     java.lang.String[] descriptorData = {
       "\n)GetReliquaryOfferPurchaseInfoNotify.pr" +
       "oto\032\035ReliquaryPurchaseRecord.proto\"\330\001\n#G" +
-      "etReliquaryOfferPurchaseInfoNotify\022\031\n\021of" +
-      "fering_progress\030\003 \001(\r\022\037\n\027offering_progre" +
-      "ss_extra\030\004 \001(\002\022\026\n\016offering_count\030\005 \001(\r\022\020" +
-      "\n\010end_time\030\006 \001(\r\0226\n\024purchase_record_list" +
-      "\030\014 \003(\0132\030.ReliquaryPurchaseRecord\022\023\n\013sche" +
-      "dule_id\030\016 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "etReliquaryOfferPurchaseInfoNotify\022\026\n\016of" +
+      "fering_count\030\007 \001(\r\022\023\n\013schedule_id\030\010 \001(\r\022" +
+      "\031\n\021offering_progress\030\n \001(\r\0226\n\024purchase_r" +
+      "ecord_list\030\013 \003(\0132\030.ReliquaryPurchaseReco" +
+      "rd\022\020\n\010end_time\030\016 \001(\r\022\037\n\027offering_progres" +
+      "s_extra\030\017 \001(\002B\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1168,7 +1176,7 @@ public final class GetReliquaryOfferPurchaseInfoNotifyOuterClass extends com.goo
     internal_static_GetReliquaryOfferPurchaseInfoNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetReliquaryOfferPurchaseInfoNotify_descriptor,
-        new java.lang.String[] { "OfferingProgress", "OfferingProgressExtra", "OfferingCount", "EndTime", "PurchaseRecordList", "ScheduleId", });
+        new java.lang.String[] { "OfferingCount", "ScheduleId", "OfferingProgress", "PurchaseRecordList", "EndTime", "OfferingProgressExtra", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.getDescriptor();
   }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_IntelligenceScanInfo.proto";
+
+// CmdId: 27942
+message _IntelligenceScanInfoNotify {
+  _IntelligenceScanInfo _intelligence_scan_info = 12;
+}

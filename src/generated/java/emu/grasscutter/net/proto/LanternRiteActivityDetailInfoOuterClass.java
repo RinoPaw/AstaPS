@@ -31,6 +31,21 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>.LanternProjectionInfo projection_info = 1;</code>
+     * @return Whether the projectionInfo field is set.
+     */
+    boolean hasProjectionInfo();
+    /**
+     * <code>.LanternProjectionInfo projection_info = 1;</code>
+     * @return The projectionInfo.
+     */
+    emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo getProjectionInfo();
+    /**
+     * <code>.LanternProjectionInfo projection_info = 1;</code>
+     */
+    emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder getProjectionInfoOrBuilder();
+
+    /**
      * <code>repeated .SalvageStageInfo stage_info_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo> 
@@ -55,19 +70,16 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
         int index);
 
     /**
-     * <code>.LanternProjectionInfo projection_info = 1;</code>
-     * @return Whether the projectionInfo field is set.
+     * <code>bool KDFDKLDIMNL = 3;</code>
+     * @return The kDFDKLDIMNL.
      */
-    boolean hasProjectionInfo();
+    boolean getKDFDKLDIMNL();
+
     /**
-     * <code>.LanternProjectionInfo projection_info = 1;</code>
-     * @return The projectionInfo.
+     * <code>bool NCCEJOIPHIP = 4;</code>
+     * @return The nCCEJOIPHIP.
      */
-    emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo getProjectionInfo();
-    /**
-     * <code>.LanternProjectionInfo projection_info = 1;</code>
-     */
-    emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder getProjectionInfoOrBuilder();
+    boolean getNCCEJOIPHIP();
 
     /**
      * <code>.LanternRiteFireworksInfo fireworks_info = 5;</code>
@@ -85,22 +97,10 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
     emu.grasscutter.net.proto.LanternRiteFireworksInfoOuterClass.LanternRiteFireworksInfoOrBuilder getFireworksInfoOrBuilder();
 
     /**
-     * <code>bool APDGHACJHNN = 20000;</code>
-     * @return The aPDGHACJHNN.
-     */
-    boolean getAPDGHACJHNN();
-
-    /**
      * <code>bool is_content_closed = 6;</code>
      * @return The isContentClosed.
      */
     boolean getIsContentClosed();
-
-    /**
-     * <code>bool BBACLKCHIMC = 20001;</code>
-     * @return The bBACLKCHIMC.
-     */
-    boolean getBBACLKCHIMC();
   }
   /**
    * Protobuf type {@code LanternRiteActivityDetailInfo}
@@ -146,6 +146,32 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
     }
 
     private int bitField0_;
+    public static final int PROJECTION_INFO_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo projectionInfo_;
+    /**
+     * <code>.LanternProjectionInfo projection_info = 1;</code>
+     * @return Whether the projectionInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasProjectionInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.LanternProjectionInfo projection_info = 1;</code>
+     * @return The projectionInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo getProjectionInfo() {
+      return projectionInfo_ == null ? emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance() : projectionInfo_;
+    }
+    /**
+     * <code>.LanternProjectionInfo projection_info = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder getProjectionInfoOrBuilder() {
+      return projectionInfo_ == null ? emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance() : projectionInfo_;
+    }
+
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo> stageInfoList_;
@@ -187,30 +213,26 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       return stageInfoList_.get(index);
     }
 
-    public static final int PROJECTION_INFO_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo projectionInfo_;
+    public static final int KDFDKLDIMNL_FIELD_NUMBER = 3;
+    private boolean kDFDKLDIMNL_ = false;
     /**
-     * <code>.LanternProjectionInfo projection_info = 1;</code>
-     * @return Whether the projectionInfo field is set.
+     * <code>bool KDFDKLDIMNL = 3;</code>
+     * @return The kDFDKLDIMNL.
      */
     @java.lang.Override
-    public boolean hasProjectionInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
+    public boolean getKDFDKLDIMNL() {
+      return kDFDKLDIMNL_;
     }
+
+    public static final int NCCEJOIPHIP_FIELD_NUMBER = 4;
+    private boolean nCCEJOIPHIP_ = false;
     /**
-     * <code>.LanternProjectionInfo projection_info = 1;</code>
-     * @return The projectionInfo.
+     * <code>bool NCCEJOIPHIP = 4;</code>
+     * @return The nCCEJOIPHIP.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo getProjectionInfo() {
-      return projectionInfo_ == null ? emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance() : projectionInfo_;
-    }
-    /**
-     * <code>.LanternProjectionInfo projection_info = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder getProjectionInfoOrBuilder() {
-      return projectionInfo_ == null ? emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance() : projectionInfo_;
+    public boolean getNCCEJOIPHIP() {
+      return nCCEJOIPHIP_;
     }
 
     public static final int FIREWORKS_INFO_FIELD_NUMBER = 5;
@@ -239,17 +261,6 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       return fireworksInfo_ == null ? emu.grasscutter.net.proto.LanternRiteFireworksInfoOuterClass.LanternRiteFireworksInfo.getDefaultInstance() : fireworksInfo_;
     }
 
-    public static final int APDGHACJHNN_FIELD_NUMBER = 20000;
-    private boolean aPDGHACJHNN_ = false;
-    /**
-     * <code>bool APDGHACJHNN = 20000;</code>
-     * @return The aPDGHACJHNN.
-     */
-    @java.lang.Override
-    public boolean getAPDGHACJHNN() {
-      return aPDGHACJHNN_;
-    }
-
     public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 6;
     private boolean isContentClosed_ = false;
     /**
@@ -259,17 +270,6 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
     @java.lang.Override
     public boolean getIsContentClosed() {
       return isContentClosed_;
-    }
-
-    public static final int BBACLKCHIMC_FIELD_NUMBER = 20001;
-    private boolean bBACLKCHIMC_ = false;
-    /**
-     * <code>bool BBACLKCHIMC = 20001;</code>
-     * @return The bBACLKCHIMC.
-     */
-    @java.lang.Override
-    public boolean getBBACLKCHIMC() {
-      return bBACLKCHIMC_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -292,17 +292,17 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       for (int i = 0; i < stageInfoList_.size(); i++) {
         output.writeMessage(2, stageInfoList_.get(i));
       }
+      if (kDFDKLDIMNL_ != false) {
+        output.writeBool(3, kDFDKLDIMNL_);
+      }
+      if (nCCEJOIPHIP_ != false) {
+        output.writeBool(4, nCCEJOIPHIP_);
+      }
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(5, getFireworksInfo());
       }
       if (isContentClosed_ != false) {
         output.writeBool(6, isContentClosed_);
-      }
-      if (aPDGHACJHNN_ != false) {
-        output.writeBool(20000, aPDGHACJHNN_);
-      }
-      if (bBACLKCHIMC_ != false) {
-        output.writeBool(20001, bBACLKCHIMC_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -321,6 +321,14 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
             }
             size += 1 * count;
           }
+      if (kDFDKLDIMNL_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(3, kDFDKLDIMNL_);
+      }
+      if (nCCEJOIPHIP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(4, nCCEJOIPHIP_);
+      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(5, getFireworksInfo());
@@ -328,14 +336,6 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       if (isContentClosed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(6, isContentClosed_);
-      }
-      if (aPDGHACJHNN_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, aPDGHACJHNN_);
-      }
-      if (bBACLKCHIMC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, bBACLKCHIMC_);
       }
       return size;
     }
@@ -361,24 +361,24 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.LanternRiteActivityDetailInfoOuterClass.LanternRiteActivityDetailInfo other = (emu.grasscutter.net.proto.LanternRiteActivityDetailInfoOuterClass.LanternRiteActivityDetailInfo) obj;
 
-      if (!getStageInfoListList()
-          .equals(other.getStageInfoListList())) return false;
       if (hasProjectionInfo() != other.hasProjectionInfo()) return false;
       if (hasProjectionInfo()) {
         if (!getProjectionInfo()
             .equals(other.getProjectionInfo())) return false;
       }
+      if (!getStageInfoListList()
+          .equals(other.getStageInfoListList())) return false;
+      if (getKDFDKLDIMNL()
+          != other.getKDFDKLDIMNL()) return false;
+      if (getNCCEJOIPHIP()
+          != other.getNCCEJOIPHIP()) return false;
       if (hasFireworksInfo() != other.hasFireworksInfo()) return false;
       if (hasFireworksInfo()) {
         if (!getFireworksInfo()
             .equals(other.getFireworksInfo())) return false;
       }
-      if (getAPDGHACJHNN()
-          != other.getAPDGHACJHNN()) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
-      if (getBBACLKCHIMC()
-          != other.getBBACLKCHIMC()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -390,27 +390,27 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getStageInfoListCount() > 0) {
-        hash = (37 * hash) + STAGE_INFO_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getStageInfoListList().hashCode();
-      }
       if (hasProjectionInfo()) {
         hash = (37 * hash) + PROJECTION_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getProjectionInfo().hashCode();
       }
+      if (getStageInfoListCount() > 0) {
+        hash = (37 * hash) + STAGE_INFO_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getStageInfoListList().hashCode();
+      }
+      hash = (37 * hash) + KDFDKLDIMNL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getKDFDKLDIMNL());
+      hash = (37 * hash) + NCCEJOIPHIP_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getNCCEJOIPHIP());
       if (hasFireworksInfo()) {
         hash = (37 * hash) + FIREWORKS_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getFireworksInfo().hashCode();
       }
-      hash = (37 * hash) + APDGHACJHNN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getAPDGHACJHNN());
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
-      hash = (37 * hash) + BBACLKCHIMC_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getBBACLKCHIMC());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -541,8 +541,8 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetStageInfoListFieldBuilder();
           internalGetProjectionInfoFieldBuilder();
+          internalGetStageInfoListFieldBuilder();
           internalGetFireworksInfoFieldBuilder();
         }
       }
@@ -550,26 +550,26 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        projectionInfo_ = null;
+        if (projectionInfoBuilder_ != null) {
+          projectionInfoBuilder_.dispose();
+          projectionInfoBuilder_ = null;
+        }
         if (stageInfoListBuilder_ == null) {
           stageInfoList_ = java.util.Collections.emptyList();
         } else {
           stageInfoList_ = null;
           stageInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        projectionInfo_ = null;
-        if (projectionInfoBuilder_ != null) {
-          projectionInfoBuilder_.dispose();
-          projectionInfoBuilder_ = null;
-        }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        kDFDKLDIMNL_ = false;
+        nCCEJOIPHIP_ = false;
         fireworksInfo_ = null;
         if (fireworksInfoBuilder_ != null) {
           fireworksInfoBuilder_.dispose();
           fireworksInfoBuilder_ = null;
         }
-        aPDGHACJHNN_ = false;
         isContentClosed_ = false;
-        bBACLKCHIMC_ = false;
         return this;
       }
 
@@ -604,9 +604,9 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.LanternRiteActivityDetailInfoOuterClass.LanternRiteActivityDetailInfo result) {
         if (stageInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             stageInfoList_ = java.util.Collections.unmodifiableList(stageInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.stageInfoList_ = stageInfoList_;
         } else {
@@ -617,26 +617,26 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.LanternRiteActivityDetailInfoOuterClass.LanternRiteActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.projectionInfo_ = projectionInfoBuilder_ == null
               ? projectionInfo_
               : projectionInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.kDFDKLDIMNL_ = kDFDKLDIMNL_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.nCCEJOIPHIP_ = nCCEJOIPHIP_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.fireworksInfo_ = fireworksInfoBuilder_ == null
               ? fireworksInfo_
               : fireworksInfoBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.aPDGHACJHNN_ = aPDGHACJHNN_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
-        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.bBACLKCHIMC_ = bBACLKCHIMC_;
+          result.isContentClosed_ = isContentClosed_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -653,11 +653,14 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LanternRiteActivityDetailInfoOuterClass.LanternRiteActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.LanternRiteActivityDetailInfoOuterClass.LanternRiteActivityDetailInfo.getDefaultInstance()) return this;
+        if (other.hasProjectionInfo()) {
+          mergeProjectionInfo(other.getProjectionInfo());
+        }
         if (stageInfoListBuilder_ == null) {
           if (!other.stageInfoList_.isEmpty()) {
             if (stageInfoList_.isEmpty()) {
               stageInfoList_ = other.stageInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureStageInfoListIsMutable();
               stageInfoList_.addAll(other.stageInfoList_);
@@ -670,7 +673,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
               stageInfoListBuilder_.dispose();
               stageInfoListBuilder_ = null;
               stageInfoList_ = other.stageInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               stageInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetStageInfoListFieldBuilder() : null;
@@ -679,20 +682,17 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
             }
           }
         }
-        if (other.hasProjectionInfo()) {
-          mergeProjectionInfo(other.getProjectionInfo());
+        if (other.getKDFDKLDIMNL() != false) {
+          setKDFDKLDIMNL(other.getKDFDKLDIMNL());
+        }
+        if (other.getNCCEJOIPHIP() != false) {
+          setNCCEJOIPHIP(other.getNCCEJOIPHIP());
         }
         if (other.hasFireworksInfo()) {
           mergeFireworksInfo(other.getFireworksInfo());
         }
-        if (other.getAPDGHACJHNN() != false) {
-          setAPDGHACJHNN(other.getAPDGHACJHNN());
-        }
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
-        }
-        if (other.getBBACLKCHIMC() != false) {
-          setBBACLKCHIMC(other.getBBACLKCHIMC());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -722,7 +722,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
                 input.readMessage(
                     internalGetProjectionInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
@@ -738,28 +738,28 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
                 }
                 break;
               } // case 18
+              case 24: {
+                kDFDKLDIMNL_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                nCCEJOIPHIP_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               case 42: {
                 input.readMessage(
                     internalGetFireworksInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 48: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 48
-              case 160000: {
-                aPDGHACJHNN_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160000
-              case 160008: {
-                bBACLKCHIMC_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160008
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -777,12 +777,131 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
+      private emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo projectionInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder> projectionInfoBuilder_;
+      /**
+       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       * @return Whether the projectionInfo field is set.
+       */
+      public boolean hasProjectionInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       * @return The projectionInfo.
+       */
+      public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo getProjectionInfo() {
+        if (projectionInfoBuilder_ == null) {
+          return projectionInfo_ == null ? emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance() : projectionInfo_;
+        } else {
+          return projectionInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       */
+      public Builder setProjectionInfo(emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo value) {
+        if (projectionInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          projectionInfo_ = value;
+        } else {
+          projectionInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       */
+      public Builder setProjectionInfo(
+          emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder builderForValue) {
+        if (projectionInfoBuilder_ == null) {
+          projectionInfo_ = builderForValue.build();
+        } else {
+          projectionInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       */
+      public Builder mergeProjectionInfo(emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo value) {
+        if (projectionInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            projectionInfo_ != null &&
+            projectionInfo_ != emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance()) {
+            getProjectionInfoBuilder().mergeFrom(value);
+          } else {
+            projectionInfo_ = value;
+          }
+        } else {
+          projectionInfoBuilder_.mergeFrom(value);
+        }
+        if (projectionInfo_ != null) {
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       */
+      public Builder clearProjectionInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        projectionInfo_ = null;
+        if (projectionInfoBuilder_ != null) {
+          projectionInfoBuilder_.dispose();
+          projectionInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       */
+      public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder getProjectionInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return internalGetProjectionInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       */
+      public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder getProjectionInfoOrBuilder() {
+        if (projectionInfoBuilder_ != null) {
+          return projectionInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return projectionInfo_ == null ?
+              emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance() : projectionInfo_;
+        }
+      }
+      /**
+       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder> 
+          internalGetProjectionInfoFieldBuilder() {
+        if (projectionInfoBuilder_ == null) {
+          projectionInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder>(
+                  getProjectionInfo(),
+                  getParentForChildren(),
+                  isClean());
+          projectionInfo_ = null;
+        }
+        return projectionInfoBuilder_;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo> stageInfoList_ =
         java.util.Collections.emptyList();
       private void ensureStageInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           stageInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo>(stageInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -926,7 +1045,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
           stageInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           stageInfoListBuilder_.clear();
@@ -1003,7 +1122,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
           stageInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo, emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfo.Builder, emu.grasscutter.net.proto.SalvageStageInfoOuterClass.SalvageStageInfoOrBuilder>(
                   stageInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           stageInfoList_ = null;
@@ -1011,123 +1130,68 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
         return stageInfoListBuilder_;
       }
 
-      private emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo projectionInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder> projectionInfoBuilder_;
+      private boolean kDFDKLDIMNL_ ;
       /**
-       * <code>.LanternProjectionInfo projection_info = 1;</code>
-       * @return Whether the projectionInfo field is set.
+       * <code>bool KDFDKLDIMNL = 3;</code>
+       * @return The kDFDKLDIMNL.
        */
-      public boolean hasProjectionInfo() {
-        return ((bitField0_ & 0x00000002) != 0);
+      @java.lang.Override
+      public boolean getKDFDKLDIMNL() {
+        return kDFDKLDIMNL_;
       }
       /**
-       * <code>.LanternProjectionInfo projection_info = 1;</code>
-       * @return The projectionInfo.
+       * <code>bool KDFDKLDIMNL = 3;</code>
+       * @param value The kDFDKLDIMNL to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo getProjectionInfo() {
-        if (projectionInfoBuilder_ == null) {
-          return projectionInfo_ == null ? emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance() : projectionInfo_;
-        } else {
-          return projectionInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.LanternProjectionInfo projection_info = 1;</code>
-       */
-      public Builder setProjectionInfo(emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo value) {
-        if (projectionInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          projectionInfo_ = value;
-        } else {
-          projectionInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
+      public Builder setKDFDKLDIMNL(boolean value) {
+
+        kDFDKLDIMNL_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       * <code>bool KDFDKLDIMNL = 3;</code>
+       * @return This builder for chaining.
        */
-      public Builder setProjectionInfo(
-          emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder builderForValue) {
-        if (projectionInfoBuilder_ == null) {
-          projectionInfo_ = builderForValue.build();
-        } else {
-          projectionInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
+      public Builder clearKDFDKLDIMNL() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        kDFDKLDIMNL_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean nCCEJOIPHIP_ ;
+      /**
+       * <code>bool NCCEJOIPHIP = 4;</code>
+       * @return The nCCEJOIPHIP.
+       */
+      @java.lang.Override
+      public boolean getNCCEJOIPHIP() {
+        return nCCEJOIPHIP_;
+      }
+      /**
+       * <code>bool NCCEJOIPHIP = 4;</code>
+       * @param value The nCCEJOIPHIP to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNCCEJOIPHIP(boolean value) {
+
+        nCCEJOIPHIP_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.LanternProjectionInfo projection_info = 1;</code>
+       * <code>bool NCCEJOIPHIP = 4;</code>
+       * @return This builder for chaining.
        */
-      public Builder mergeProjectionInfo(emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo value) {
-        if (projectionInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            projectionInfo_ != null &&
-            projectionInfo_ != emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance()) {
-            getProjectionInfoBuilder().mergeFrom(value);
-          } else {
-            projectionInfo_ = value;
-          }
-        } else {
-          projectionInfoBuilder_.mergeFrom(value);
-        }
-        if (projectionInfo_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.LanternProjectionInfo projection_info = 1;</code>
-       */
-      public Builder clearProjectionInfo() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        projectionInfo_ = null;
-        if (projectionInfoBuilder_ != null) {
-          projectionInfoBuilder_.dispose();
-          projectionInfoBuilder_ = null;
-        }
+      public Builder clearNCCEJOIPHIP() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        nCCEJOIPHIP_ = false;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.LanternProjectionInfo projection_info = 1;</code>
-       */
-      public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder getProjectionInfoBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetProjectionInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.LanternProjectionInfo projection_info = 1;</code>
-       */
-      public emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder getProjectionInfoOrBuilder() {
-        if (projectionInfoBuilder_ != null) {
-          return projectionInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return projectionInfo_ == null ?
-              emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.getDefaultInstance() : projectionInfo_;
-        }
-      }
-      /**
-       * <code>.LanternProjectionInfo projection_info = 1;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder> 
-          internalGetProjectionInfoFieldBuilder() {
-        if (projectionInfoBuilder_ == null) {
-          projectionInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfo.Builder, emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.LanternProjectionInfoOrBuilder>(
-                  getProjectionInfo(),
-                  getParentForChildren(),
-                  isClean());
-          projectionInfo_ = null;
-        }
-        return projectionInfoBuilder_;
       }
 
       private emu.grasscutter.net.proto.LanternRiteFireworksInfoOuterClass.LanternRiteFireworksInfo fireworksInfo_;
@@ -1138,7 +1202,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
        * @return Whether the fireworksInfo field is set.
        */
       public boolean hasFireworksInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
        * <code>.LanternRiteFireworksInfo fireworks_info = 5;</code>
@@ -1161,7 +1225,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
         } else {
           fireworksInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1175,7 +1239,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
         } else {
           fireworksInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1184,7 +1248,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
        */
       public Builder mergeFireworksInfo(emu.grasscutter.net.proto.LanternRiteFireworksInfoOuterClass.LanternRiteFireworksInfo value) {
         if (fireworksInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000010) != 0) &&
             fireworksInfo_ != null &&
             fireworksInfo_ != emu.grasscutter.net.proto.LanternRiteFireworksInfoOuterClass.LanternRiteFireworksInfo.getDefaultInstance()) {
             getFireworksInfoBuilder().mergeFrom(value);
@@ -1195,7 +1259,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
           fireworksInfoBuilder_.mergeFrom(value);
         }
         if (fireworksInfo_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         return this;
@@ -1204,7 +1268,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
        * <code>.LanternRiteFireworksInfo fireworks_info = 5;</code>
        */
       public Builder clearFireworksInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         fireworksInfo_ = null;
         if (fireworksInfoBuilder_ != null) {
           fireworksInfoBuilder_.dispose();
@@ -1217,7 +1281,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
        * <code>.LanternRiteFireworksInfo fireworks_info = 5;</code>
        */
       public emu.grasscutter.net.proto.LanternRiteFireworksInfoOuterClass.LanternRiteFireworksInfo.Builder getFireworksInfoBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return internalGetFireworksInfoFieldBuilder().getBuilder();
       }
@@ -1249,38 +1313,6 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
         return fireworksInfoBuilder_;
       }
 
-      private boolean aPDGHACJHNN_ ;
-      /**
-       * <code>bool APDGHACJHNN = 20000;</code>
-       * @return The aPDGHACJHNN.
-       */
-      @java.lang.Override
-      public boolean getAPDGHACJHNN() {
-        return aPDGHACJHNN_;
-      }
-      /**
-       * <code>bool APDGHACJHNN = 20000;</code>
-       * @param value The aPDGHACJHNN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAPDGHACJHNN(boolean value) {
-
-        aPDGHACJHNN_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool APDGHACJHNN = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAPDGHACJHNN() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        aPDGHACJHNN_ = false;
-        onChanged();
-        return this;
-      }
-
       private boolean isContentClosed_ ;
       /**
        * <code>bool is_content_closed = 6;</code>
@@ -1298,7 +1330,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       public Builder setIsContentClosed(boolean value) {
 
         isContentClosed_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1307,40 +1339,8 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        isContentClosed_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean bBACLKCHIMC_ ;
-      /**
-       * <code>bool BBACLKCHIMC = 20001;</code>
-       * @return The bBACLKCHIMC.
-       */
-      @java.lang.Override
-      public boolean getBBACLKCHIMC() {
-        return bBACLKCHIMC_;
-      }
-      /**
-       * <code>bool BBACLKCHIMC = 20001;</code>
-       * @param value The bBACLKCHIMC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBBACLKCHIMC(boolean value) {
-
-        bBACLKCHIMC_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool BBACLKCHIMC = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBBACLKCHIMC() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        bBACLKCHIMC_ = false;
+        isContentClosed_ = false;
         onChanged();
         return this;
       }
@@ -1413,14 +1413,14 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
       "\n#LanternRiteActivityDetailInfo.proto\032\033L" +
       "anternProjectionInfo.proto\032\036LanternRiteF" +
       "ireworksInfo.proto\032\026SalvageStageInfo.pro" +
-      "to\"\370\001\n\035LanternRiteActivityDetailInfo\022*\n\017" +
-      "stage_info_list\030\002 \003(\0132\021.SalvageStageInfo" +
-      "\022/\n\017projection_info\030\001 \001(\0132\026.LanternProje" +
-      "ctionInfo\0221\n\016fireworks_info\030\005 \001(\0132\031.Lant" +
-      "ernRiteFireworksInfo\022\025\n\013APDGHACJHNN\030\240\234\001 " +
-      "\001(\010\022\031\n\021is_content_closed\030\006 \001(\010\022\025\n\013BBACLK" +
-      "CHIMC\030\241\234\001 \001(\010B\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "to\"\364\001\n\035LanternRiteActivityDetailInfo\022/\n\017" +
+      "projection_info\030\001 \001(\0132\026.LanternProjectio" +
+      "nInfo\022*\n\017stage_info_list\030\002 \003(\0132\021.Salvage" +
+      "StageInfo\022\023\n\013KDFDKLDIMNL\030\003 \001(\010\022\023\n\013NCCEJO" +
+      "IPHIP\030\004 \001(\010\0221\n\016fireworks_info\030\005 \001(\0132\031.La" +
+      "nternRiteFireworksInfo\022\031\n\021is_content_clo" +
+      "sed\030\006 \001(\010B\033\n\031emu.grasscutter.net.protob\006" +
+      "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1434,7 +1434,7 @@ public final class LanternRiteActivityDetailInfoOuterClass extends com.google.pr
     internal_static_LanternRiteActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LanternRiteActivityDetailInfo_descriptor,
-        new java.lang.String[] { "StageInfoList", "ProjectionInfo", "FireworksInfo", "APDGHACJHNN", "IsContentClosed", "BBACLKCHIMC", });
+        new java.lang.String[] { "ProjectionInfo", "StageInfoList", "KDFDKLDIMNL", "NCCEJOIPHIP", "FireworksInfo", "IsContentClosed", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.LanternProjectionInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.LanternRiteFireworksInfoOuterClass.getDescriptor();

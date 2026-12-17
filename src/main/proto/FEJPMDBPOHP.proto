@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AKPKGDBCPNI.proto";
+
+message FEJPMDBPOHP {
+  AKPKGDBCPNI hint_type = 1;
+  string hint = 2;
+  uint32 PBGCIHJDMDF = 3;
+}

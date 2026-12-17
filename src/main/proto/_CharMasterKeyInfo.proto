@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _CharMasterKeyInfo {
+  uint32 key_id = 2;
+  bool is_finished = 3;
+  bool _is_claimed = 13;
+}

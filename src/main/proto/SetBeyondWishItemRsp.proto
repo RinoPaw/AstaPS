@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ShopGoods.proto";
+
+// CmdId: 24817
+message SetBeyondWishItemRsp {
+  int32 retcode = 1;
+  repeated ShopGoods MFNDFKCNNBH = 2;
+  uint32 change_type = 3;
+  repeated ShopGoods KFEMCIPLEBL = 12;
+}

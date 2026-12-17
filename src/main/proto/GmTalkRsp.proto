@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27013
+message GmTalkRsp {
+  string retmsg = 8;
+  int32 retcode = 9;
+  string msg = 12;
+}

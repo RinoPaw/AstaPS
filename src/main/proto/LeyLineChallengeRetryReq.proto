@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6596
+message LeyLineChallengeRetryReq {
+  repeated uint32 avatar_id_list = 2;
+  bool KKKPLECMDAA = 14;
+}

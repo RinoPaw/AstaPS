@@ -31,23 +31,6 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 taken_reward_index_list = 4;</code>
-     * @return A list containing the takenRewardIndexList.
-     */
-    java.util.List<java.lang.Integer> getTakenRewardIndexListList();
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 4;</code>
-     * @return The count of takenRewardIndexList.
-     */
-    int getTakenRewardIndexListCount();
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The takenRewardIndexList at the given index.
-     */
-    int getTakenRewardIndexList(int index);
-
-    /**
      * <code>repeated .EffigyDailyInfo daily_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo> 
@@ -82,6 +65,23 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
      * @return The curScore.
      */
     int getCurScore();
+
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 4;</code>
+     * @return A list containing the takenRewardIndexList.
+     */
+    java.util.List<java.lang.Integer> getTakenRewardIndexListList();
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 4;</code>
+     * @return The count of takenRewardIndexList.
+     */
+    int getTakenRewardIndexListCount();
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 4;</code>
+     * @param index The index of the element to return.
+     * @return The takenRewardIndexList at the given index.
+     */
+    int getTakenRewardIndexList(int index);
   }
   /**
    * Protobuf type {@code EffigyActivityDetailInfo}
@@ -105,8 +105,8 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private EffigyActivityDetailInfo() {
-      takenRewardIndexList_ = emptyIntList();
       dailyInfoList_ = java.util.Collections.emptyList();
+      takenRewardIndexList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,36 +126,6 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.EffigyActivityDetailInfoOuterClass.EffigyActivityDetailInfo.class, emu.grasscutter.net.proto.EffigyActivityDetailInfoOuterClass.EffigyActivityDetailInfo.Builder.class);
     }
-
-    public static final int TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenRewardIndexList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 4;</code>
-     * @return A list containing the takenRewardIndexList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getTakenRewardIndexListList() {
-      return takenRewardIndexList_;
-    }
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 4;</code>
-     * @return The count of takenRewardIndexList.
-     */
-    public int getTakenRewardIndexListCount() {
-      return takenRewardIndexList_.size();
-    }
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The takenRewardIndexList at the given index.
-     */
-    public int getTakenRewardIndexList(int index) {
-      return takenRewardIndexList_.getInt(index);
-    }
-    private int takenRewardIndexListMemoizedSerializedSize = -1;
 
     public static final int DAILY_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
@@ -219,6 +189,36 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
     public int getCurScore() {
       return curScore_;
     }
+
+    public static final int TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList takenRewardIndexList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 4;</code>
+     * @return A list containing the takenRewardIndexList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getTakenRewardIndexListList() {
+      return takenRewardIndexList_;
+    }
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 4;</code>
+     * @return The count of takenRewardIndexList.
+     */
+    public int getTakenRewardIndexListCount() {
+      return takenRewardIndexList_.size();
+    }
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 4;</code>
+     * @param index The index of the element to return.
+     * @return The takenRewardIndexList at the given index.
+     */
+    public int getTakenRewardIndexList(int index) {
+      return takenRewardIndexList_.getInt(index);
+    }
+    private int takenRewardIndexListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -310,14 +310,14 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.EffigyActivityDetailInfoOuterClass.EffigyActivityDetailInfo other = (emu.grasscutter.net.proto.EffigyActivityDetailInfoOuterClass.EffigyActivityDetailInfo) obj;
 
-      if (!getTakenRewardIndexListList()
-          .equals(other.getTakenRewardIndexListList())) return false;
       if (!getDailyInfoListList()
           .equals(other.getDailyInfoListList())) return false;
       if (getLastDifficultyId()
           != other.getLastDifficultyId()) return false;
       if (getCurScore()
           != other.getCurScore()) return false;
+      if (!getTakenRewardIndexListList()
+          .equals(other.getTakenRewardIndexListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -329,10 +329,6 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getTakenRewardIndexListCount() > 0) {
-        hash = (37 * hash) + TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTakenRewardIndexListList().hashCode();
-      }
       if (getDailyInfoListCount() > 0) {
         hash = (37 * hash) + DAILY_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDailyInfoListList().hashCode();
@@ -341,6 +337,10 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       hash = (53 * hash) + getLastDifficultyId();
       hash = (37 * hash) + CUR_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getCurScore();
+      if (getTakenRewardIndexListCount() > 0) {
+        hash = (37 * hash) + TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTakenRewardIndexListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -472,16 +472,16 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        takenRewardIndexList_ = emptyIntList();
         if (dailyInfoListBuilder_ == null) {
           dailyInfoList_ = java.util.Collections.emptyList();
         } else {
           dailyInfoList_ = null;
           dailyInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         lastDifficultyId_ = 0;
         curScore_ = 0;
+        takenRewardIndexList_ = emptyIntList();
         return this;
       }
 
@@ -516,9 +516,9 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.EffigyActivityDetailInfoOuterClass.EffigyActivityDetailInfo result) {
         if (dailyInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             dailyInfoList_ = java.util.Collections.unmodifiableList(dailyInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.dailyInfoList_ = dailyInfoList_;
         } else {
@@ -528,15 +528,15 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
 
       private void buildPartial0(emu.grasscutter.net.proto.EffigyActivityDetailInfoOuterClass.EffigyActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          takenRewardIndexList_.makeImmutable();
-          result.takenRewardIndexList_ = takenRewardIndexList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.lastDifficultyId_ = lastDifficultyId_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.curScore_ = curScore_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          takenRewardIndexList_.makeImmutable();
+          result.takenRewardIndexList_ = takenRewardIndexList_;
         }
       }
 
@@ -552,22 +552,11 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EffigyActivityDetailInfoOuterClass.EffigyActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.EffigyActivityDetailInfoOuterClass.EffigyActivityDetailInfo.getDefaultInstance()) return this;
-        if (!other.takenRewardIndexList_.isEmpty()) {
-          if (takenRewardIndexList_.isEmpty()) {
-            takenRewardIndexList_ = other.takenRewardIndexList_;
-            takenRewardIndexList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureTakenRewardIndexListIsMutable();
-            takenRewardIndexList_.addAll(other.takenRewardIndexList_);
-          }
-          onChanged();
-        }
         if (dailyInfoListBuilder_ == null) {
           if (!other.dailyInfoList_.isEmpty()) {
             if (dailyInfoList_.isEmpty()) {
               dailyInfoList_ = other.dailyInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureDailyInfoListIsMutable();
               dailyInfoList_.addAll(other.dailyInfoList_);
@@ -580,7 +569,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
               dailyInfoListBuilder_.dispose();
               dailyInfoListBuilder_ = null;
               dailyInfoList_ = other.dailyInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               dailyInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetDailyInfoListFieldBuilder() : null;
@@ -594,6 +583,17 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
         }
         if (other.getCurScore() != 0) {
           setCurScore(other.getCurScore());
+        }
+        if (!other.takenRewardIndexList_.isEmpty()) {
+          if (takenRewardIndexList_.isEmpty()) {
+            takenRewardIndexList_ = other.takenRewardIndexList_;
+            takenRewardIndexList_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureTakenRewardIndexListIsMutable();
+            takenRewardIndexList_.addAll(other.takenRewardIndexList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -634,12 +634,12 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
               } // case 10
               case 16: {
                 lastDifficultyId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 curScore_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
@@ -675,96 +675,12 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList takenRewardIndexList_ = emptyIntList();
-      private void ensureTakenRewardIndexListIsMutable() {
-        if (!takenRewardIndexList_.isModifiable()) {
-          takenRewardIndexList_ = makeMutableCopy(takenRewardIndexList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 4;</code>
-       * @return A list containing the takenRewardIndexList.
-       */
-      public java.util.List<java.lang.Integer>
-          getTakenRewardIndexListList() {
-        takenRewardIndexList_.makeImmutable();
-        return takenRewardIndexList_;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 4;</code>
-       * @return The count of takenRewardIndexList.
-       */
-      public int getTakenRewardIndexListCount() {
-        return takenRewardIndexList_.size();
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 4;</code>
-       * @param index The index of the element to return.
-       * @return The takenRewardIndexList at the given index.
-       */
-      public int getTakenRewardIndexList(int index) {
-        return takenRewardIndexList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The takenRewardIndexList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTakenRewardIndexList(
-          int index, int value) {
-
-        ensureTakenRewardIndexListIsMutable();
-        takenRewardIndexList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 4;</code>
-       * @param value The takenRewardIndexList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addTakenRewardIndexList(int value) {
-
-        ensureTakenRewardIndexListIsMutable();
-        takenRewardIndexList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 4;</code>
-       * @param values The takenRewardIndexList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllTakenRewardIndexList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureTakenRewardIndexListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, takenRewardIndexList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTakenRewardIndexList() {
-        takenRewardIndexList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo> dailyInfoList_ =
         java.util.Collections.emptyList();
       private void ensureDailyInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           dailyInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo>(dailyInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -908,7 +824,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       public Builder clearDailyInfoList() {
         if (dailyInfoListBuilder_ == null) {
           dailyInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           dailyInfoListBuilder_.clear();
@@ -985,7 +901,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
           dailyInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo, emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfo.Builder, emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.EffigyDailyInfoOrBuilder>(
                   dailyInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           dailyInfoList_ = null;
@@ -1010,7 +926,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       public Builder setLastDifficultyId(int value) {
 
         lastDifficultyId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1019,7 +935,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearLastDifficultyId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         lastDifficultyId_ = 0;
         onChanged();
         return this;
@@ -1042,7 +958,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
       public Builder setCurScore(int value) {
 
         curScore_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1051,8 +967,92 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearCurScore() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         curScore_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList takenRewardIndexList_ = emptyIntList();
+      private void ensureTakenRewardIndexListIsMutable() {
+        if (!takenRewardIndexList_.isModifiable()) {
+          takenRewardIndexList_ = makeMutableCopy(takenRewardIndexList_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 4;</code>
+       * @return A list containing the takenRewardIndexList.
+       */
+      public java.util.List<java.lang.Integer>
+          getTakenRewardIndexListList() {
+        takenRewardIndexList_.makeImmutable();
+        return takenRewardIndexList_;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 4;</code>
+       * @return The count of takenRewardIndexList.
+       */
+      public int getTakenRewardIndexListCount() {
+        return takenRewardIndexList_.size();
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The takenRewardIndexList at the given index.
+       */
+      public int getTakenRewardIndexList(int index) {
+        return takenRewardIndexList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The takenRewardIndexList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTakenRewardIndexList(
+          int index, int value) {
+
+        ensureTakenRewardIndexListIsMutable();
+        takenRewardIndexList_.setInt(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 4;</code>
+       * @param value The takenRewardIndexList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addTakenRewardIndexList(int value) {
+
+        ensureTakenRewardIndexListIsMutable();
+        takenRewardIndexList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 4;</code>
+       * @param values The takenRewardIndexList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllTakenRewardIndexList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureTakenRewardIndexListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, takenRewardIndexList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTakenRewardIndexList() {
+        takenRewardIndexList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -1124,10 +1124,10 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036EffigyActivityDetailInfo.proto\032\025Effigy" +
       "DailyInfo.proto\"\225\001\n\030EffigyActivityDetail" +
-      "Info\022\037\n\027taken_reward_index_list\030\004 \003(\r\022)\n" +
-      "\017daily_info_list\030\001 \003(\0132\020.EffigyDailyInfo" +
-      "\022\032\n\022last_difficulty_id\030\002 \001(\r\022\021\n\tcur_scor" +
-      "e\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "Info\022)\n\017daily_info_list\030\001 \003(\0132\020.EffigyDa" +
+      "ilyInfo\022\032\n\022last_difficulty_id\030\002 \001(\r\022\021\n\tc" +
+      "ur_score\030\003 \001(\r\022\037\n\027taken_reward_index_lis" +
+      "t\030\004 \003(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1140,7 +1140,7 @@ public final class EffigyActivityDetailInfoOuterClass extends com.google.protobu
     internal_static_EffigyActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EffigyActivityDetailInfo_descriptor,
-        new java.lang.String[] { "TakenRewardIndexList", "DailyInfoList", "LastDifficultyId", "CurScore", });
+        new java.lang.String[] { "DailyInfoList", "LastDifficultyId", "CurScore", "TakenRewardIndexList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.EffigyDailyInfoOuterClass.getDescriptor();
   }

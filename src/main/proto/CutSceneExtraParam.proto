@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message CutSceneExtraParam {
-  repeated double detail_param_list = 5;
+  repeated double detail_param_list = 11;
 }

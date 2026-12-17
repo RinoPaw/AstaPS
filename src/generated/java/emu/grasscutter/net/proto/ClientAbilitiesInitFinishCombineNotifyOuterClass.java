@@ -31,30 +31,34 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> 
         getEntityInvokeListList();
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry getEntityInvokeList(int index);
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     int getEntityInvokeListCount();
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntryOrBuilder> 
         getEntityInvokeListOrBuilderList();
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntryOrBuilder getEntityInvokeListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 8821
+   * </pre>
+   *
    * Protobuf type {@code ClientAbilitiesInitFinishCombineNotify}
    */
   public static final class ClientAbilitiesInitFinishCombineNotify extends
@@ -97,18 +101,18 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
               emu.grasscutter.net.proto.ClientAbilitiesInitFinishCombineNotifyOuterClass.ClientAbilitiesInitFinishCombineNotify.class, emu.grasscutter.net.proto.ClientAbilitiesInitFinishCombineNotifyOuterClass.ClientAbilitiesInitFinishCombineNotify.Builder.class);
     }
 
-    public static final int ENTITY_INVOKE_LIST_FIELD_NUMBER = 4;
+    public static final int ENTITY_INVOKE_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> entityInvokeList_;
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> getEntityInvokeListList() {
       return entityInvokeList_;
     }
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntryOrBuilder> 
@@ -116,21 +120,21 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
       return entityInvokeList_;
     }
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     @java.lang.Override
     public int getEntityInvokeListCount() {
       return entityInvokeList_.size();
     }
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry getEntityInvokeList(int index) {
       return entityInvokeList_.get(index);
     }
     /**
-     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+     * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntryOrBuilder getEntityInvokeListOrBuilder(
@@ -153,7 +157,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < entityInvokeList_.size(); i++) {
-        output.writeMessage(4, entityInvokeList_.get(i));
+        output.writeMessage(7, entityInvokeList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8821
+     * </pre>
+     *
      * Protobuf type {@code ClientAbilitiesInitFinishCombineNotify}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 58: {
                 emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry m =
                     input.readMessage(
                         emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.parser(),
@@ -469,7 +477,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
                   entityInvokeListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
           emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry, emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.Builder, emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntryOrBuilder> entityInvokeListBuilder_;
 
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> getEntityInvokeListList() {
         if (entityInvokeListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         }
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public int getEntityInvokeListCount() {
         if (entityInvokeListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         }
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry getEntityInvokeList(int index) {
         if (entityInvokeListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         }
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public Builder setEntityInvokeList(
           int index, emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry value) {
@@ -545,7 +553,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         return this;
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public Builder setEntityInvokeList(
           int index, emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         return this;
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public Builder addEntityInvokeList(emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry value) {
         if (entityInvokeListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         return this;
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public Builder addEntityInvokeList(
           int index, emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry value) {
@@ -588,7 +596,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         return this;
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public Builder addEntityInvokeList(
           emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         return this;
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public Builder addEntityInvokeList(
           int index, emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         return this;
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public Builder addAllEntityInvokeList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry> values) {
@@ -631,7 +639,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         return this;
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public Builder clearEntityInvokeList() {
         if (entityInvokeListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         return this;
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public Builder removeEntityInvokeList(int index) {
         if (entityInvokeListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         return this;
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.Builder getEntityInvokeListBuilder(
           int index) {
         return internalGetEntityInvokeListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntryOrBuilder getEntityInvokeListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         }
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntryOrBuilder> 
            getEntityInvokeListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
         }
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.Builder addEntityInvokeListBuilder() {
         return internalGetEntityInvokeListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.Builder addEntityInvokeListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
             index, emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 4;</code>
+       * <code>repeated .EntityAbilityInvokeEntry entity_invoke_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.EntityAbilityInvokeEntryOuterClass.EntityAbilityInvokeEntry.Builder> 
            getEntityInvokeListBuilderList() {
@@ -789,7 +797,7 @@ public final class ClientAbilitiesInitFinishCombineNotifyOuterClass extends com.
       "\n,ClientAbilitiesInitFinishCombineNotify" +
       ".proto\032\036EntityAbilityInvokeEntry.proto\"_" +
       "\n&ClientAbilitiesInitFinishCombineNotify" +
-      "\0225\n\022entity_invoke_list\030\004 \003(\0132\031.EntityAbi" +
+      "\0225\n\022entity_invoke_list\030\007 \003(\0132\031.EntityAbi" +
       "lityInvokeEntryB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };

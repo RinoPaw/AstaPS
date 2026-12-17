@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message CoopCg {
-  uint32 id = 7;
-  bool is_unlock = 8;
+  uint32 id = 14;
+  bool is_unlock = 15;
 }

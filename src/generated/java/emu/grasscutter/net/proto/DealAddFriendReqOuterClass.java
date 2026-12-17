@@ -31,23 +31,27 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_uid = 9;</code>
-     * @return The targetUid.
-     */
-    int getTargetUid();
-
-    /**
-     * <code>.DealAddFriendResultType deal_add_friend_result = 15;</code>
+     * <code>.DealAddFriendResultType deal_add_friend_result = 4;</code>
      * @return The enum numeric value on the wire for dealAddFriendResult.
      */
     int getDealAddFriendResultValue();
     /**
-     * <code>.DealAddFriendResultType deal_add_friend_result = 15;</code>
+     * <code>.DealAddFriendResultType deal_add_friend_result = 4;</code>
      * @return The dealAddFriendResult.
      */
     emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType getDealAddFriendResult();
+
+    /**
+     * <code>uint32 target_uid = 9;</code>
+     * @return The targetUid.
+     */
+    int getTargetUid();
   }
   /**
+   * <pre>
+   * CmdId: 22967
+   * </pre>
+   *
    * Protobuf type {@code DealAddFriendReq}
    */
   public static final class DealAddFriendReq extends
@@ -90,6 +94,24 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.DealAddFriendReqOuterClass.DealAddFriendReq.class, emu.grasscutter.net.proto.DealAddFriendReqOuterClass.DealAddFriendReq.Builder.class);
     }
 
+    public static final int DEAL_ADD_FRIEND_RESULT_FIELD_NUMBER = 4;
+    private int dealAddFriendResult_ = 0;
+    /**
+     * <code>.DealAddFriendResultType deal_add_friend_result = 4;</code>
+     * @return The enum numeric value on the wire for dealAddFriendResult.
+     */
+    @java.lang.Override public int getDealAddFriendResultValue() {
+      return dealAddFriendResult_;
+    }
+    /**
+     * <code>.DealAddFriendResultType deal_add_friend_result = 4;</code>
+     * @return The dealAddFriendResult.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType getDealAddFriendResult() {
+      emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType result = emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.forNumber(dealAddFriendResult_);
+      return result == null ? emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.UNRECOGNIZED : result;
+    }
+
     public static final int TARGET_UID_FIELD_NUMBER = 9;
     private int targetUid_ = 0;
     /**
@@ -99,24 +121,6 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public int getTargetUid() {
       return targetUid_;
-    }
-
-    public static final int DEAL_ADD_FRIEND_RESULT_FIELD_NUMBER = 15;
-    private int dealAddFriendResult_ = 0;
-    /**
-     * <code>.DealAddFriendResultType deal_add_friend_result = 15;</code>
-     * @return The enum numeric value on the wire for dealAddFriendResult.
-     */
-    @java.lang.Override public int getDealAddFriendResultValue() {
-      return dealAddFriendResult_;
-    }
-    /**
-     * <code>.DealAddFriendResultType deal_add_friend_result = 15;</code>
-     * @return The dealAddFriendResult.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType getDealAddFriendResult() {
-      emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType result = emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.forNumber(dealAddFriendResult_);
-      return result == null ? emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -133,23 +137,23 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (dealAddFriendResult_ != emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.DealAddFriendResultType_DEAL_ADD_FRIEND_REJECT.getNumber()) {
+        output.writeEnum(4, dealAddFriendResult_);
+      }
       if (targetUid_ != 0) {
         output.writeUInt32(9, targetUid_);
-      }
-      if (dealAddFriendResult_ != emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.DealAddFriendResultType_DEAL_ADD_FRIEND_REJECT.getNumber()) {
-        output.writeEnum(15, dealAddFriendResult_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (dealAddFriendResult_ != emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.DealAddFriendResultType_DEAL_ADD_FRIEND_REJECT.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(4, dealAddFriendResult_);
+      }
       if (targetUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(9, targetUid_);
-      }
-      if (dealAddFriendResult_ != emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.DealAddFriendResultType_DEAL_ADD_FRIEND_REJECT.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(15, dealAddFriendResult_);
       }
       return size;
     }
@@ -175,9 +179,9 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.DealAddFriendReqOuterClass.DealAddFriendReq other = (emu.grasscutter.net.proto.DealAddFriendReqOuterClass.DealAddFriendReq) obj;
 
+      if (dealAddFriendResult_ != other.dealAddFriendResult_) return false;
       if (getTargetUid()
           != other.getTargetUid()) return false;
-      if (dealAddFriendResult_ != other.dealAddFriendResult_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -189,10 +193,10 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetUid();
       hash = (37 * hash) + DEAL_ADD_FRIEND_RESULT_FIELD_NUMBER;
       hash = (53 * hash) + dealAddFriendResult_;
+      hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetUid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -291,6 +295,10 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22967
+     * </pre>
+     *
      * Protobuf type {@code DealAddFriendReq}
      */
     public static final class Builder extends
@@ -324,8 +332,8 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        targetUid_ = 0;
         dealAddFriendResult_ = 0;
+        targetUid_ = 0;
         return this;
       }
 
@@ -360,10 +368,10 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.DealAddFriendReqOuterClass.DealAddFriendReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.targetUid_ = targetUid_;
+          result.dealAddFriendResult_ = dealAddFriendResult_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dealAddFriendResult_ = dealAddFriendResult_;
+          result.targetUid_ = targetUid_;
         }
       }
 
@@ -379,11 +387,11 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DealAddFriendReqOuterClass.DealAddFriendReq other) {
         if (other == emu.grasscutter.net.proto.DealAddFriendReqOuterClass.DealAddFriendReq.getDefaultInstance()) return this;
-        if (other.getTargetUid() != 0) {
-          setTargetUid(other.getTargetUid());
-        }
         if (other.dealAddFriendResult_ != 0) {
           setDealAddFriendResultValue(other.getDealAddFriendResultValue());
+        }
+        if (other.getTargetUid() != 0) {
+          setTargetUid(other.getTargetUid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -409,16 +417,16 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 72: {
-                targetUid_ = input.readUInt32();
+              case 32: {
+                dealAddFriendResult_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 120: {
-                dealAddFriendResult_ = input.readEnum();
+              } // case 32
+              case 72: {
+                targetUid_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,6 +443,58 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       private int bitField0_;
+
+      private int dealAddFriendResult_ = 0;
+      /**
+       * <code>.DealAddFriendResultType deal_add_friend_result = 4;</code>
+       * @return The enum numeric value on the wire for dealAddFriendResult.
+       */
+      @java.lang.Override public int getDealAddFriendResultValue() {
+        return dealAddFriendResult_;
+      }
+      /**
+       * <code>.DealAddFriendResultType deal_add_friend_result = 4;</code>
+       * @param value The enum numeric value on the wire for dealAddFriendResult to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDealAddFriendResultValue(int value) {
+        dealAddFriendResult_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.DealAddFriendResultType deal_add_friend_result = 4;</code>
+       * @return The dealAddFriendResult.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType getDealAddFriendResult() {
+        emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType result = emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.forNumber(dealAddFriendResult_);
+        return result == null ? emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.DealAddFriendResultType deal_add_friend_result = 4;</code>
+       * @param value The dealAddFriendResult to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setDealAddFriendResult(emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        dealAddFriendResult_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.DealAddFriendResultType deal_add_friend_result = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDealAddFriendResult() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        dealAddFriendResult_ = 0;
+        onChanged();
+        return this;
+      }
 
       private int targetUid_ ;
       /**
@@ -453,7 +513,7 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
       public Builder setTargetUid(int value) {
 
         targetUid_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -462,60 +522,8 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        targetUid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int dealAddFriendResult_ = 0;
-      /**
-       * <code>.DealAddFriendResultType deal_add_friend_result = 15;</code>
-       * @return The enum numeric value on the wire for dealAddFriendResult.
-       */
-      @java.lang.Override public int getDealAddFriendResultValue() {
-        return dealAddFriendResult_;
-      }
-      /**
-       * <code>.DealAddFriendResultType deal_add_friend_result = 15;</code>
-       * @param value The enum numeric value on the wire for dealAddFriendResult to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDealAddFriendResultValue(int value) {
-        dealAddFriendResult_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.DealAddFriendResultType deal_add_friend_result = 15;</code>
-       * @return The dealAddFriendResult.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType getDealAddFriendResult() {
-        emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType result = emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.forNumber(dealAddFriendResult_);
-        return result == null ? emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.DealAddFriendResultType deal_add_friend_result = 15;</code>
-       * @param value The dealAddFriendResult to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setDealAddFriendResult(emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.DealAddFriendResultType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        dealAddFriendResult_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.DealAddFriendResultType deal_add_friend_result = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDealAddFriendResult() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        dealAddFriendResult_ = 0;
+        targetUid_ = 0;
         onChanged();
         return this;
       }
@@ -586,9 +594,9 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026DealAddFriendReq.proto\032\035DealAddFriendR" +
-      "esultType.proto\"`\n\020DealAddFriendReq\022\022\n\nt" +
-      "arget_uid\030\t \001(\r\0228\n\026deal_add_friend_resul" +
-      "t\030\017 \001(\0162\030.DealAddFriendResultTypeB\033\n\031emu" +
+      "esultType.proto\"`\n\020DealAddFriendReq\0228\n\026d" +
+      "eal_add_friend_result\030\004 \001(\0162\030.DealAddFri" +
+      "endResultType\022\022\n\ntarget_uid\030\t \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -601,7 +609,7 @@ public final class DealAddFriendReqOuterClass extends com.google.protobuf.Genera
     internal_static_DealAddFriendReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DealAddFriendReq_descriptor,
-        new java.lang.String[] { "TargetUid", "DealAddFriendResult", });
+        new java.lang.String[] { "DealAddFriendResult", "TargetUid", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.DealAddFriendResultTypeOuterClass.getDescriptor();
   }

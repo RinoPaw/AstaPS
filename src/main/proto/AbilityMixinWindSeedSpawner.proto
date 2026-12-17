@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AddSignal.proto";
+import "CatchSeed.proto";
+import "RefreshSeed.proto";
+
+message AbilityMixinWindSeedSpawner {
+  oneof detail {
+    CatchSeed catch_seed = 5;
+    RefreshSeed refresh_seed = 7;
+    AddSignal add_signal = 14;
+  }
+}

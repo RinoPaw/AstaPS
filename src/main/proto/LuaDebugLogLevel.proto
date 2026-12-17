@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum LuaDebugLogLevel {
+  LuaDebugLogLevel_LOG = 0;
+  LuaDebugLogLevel_WARNING = 1;
+  LuaDebugLogLevel_ERROR = 2;
+}

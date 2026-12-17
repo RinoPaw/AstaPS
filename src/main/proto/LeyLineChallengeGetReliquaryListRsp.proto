@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 20741
+message LeyLineChallengeGetReliquaryListRsp {
+  int32 retcode = 10;
+  repeated uint32 reliquary_id_list = 12;
+}

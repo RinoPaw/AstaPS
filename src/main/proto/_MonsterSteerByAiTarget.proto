@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message _MonsterSteerByAiTarget {
+  float HMIBFLLOMOK = 1;
+  float LEFNNMLADCD = 2;
+  string FEJBHJFMHHP = 3;
+  BeyondVector3Config offset = 4;
+}

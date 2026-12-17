@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalDummyAvatarData.proto";
+
+message _DummyAvatar {
+  BeyondLocalDummyAvatarData AGOAJKPJONO = 1;
+}

@@ -1,4 +1,5 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
 import "GameplayRecommendationElementReliquaryRequest.proto";
@@ -9,16 +10,17 @@ import "_GameplayRecommendationElementWeaponRequest.proto";
 import "_GameplayRecommendationReliquarySetRequest.proto";
 import "_GameplayRecommendationWeaponRequest.proto";
 
+// CmdId: 20404
 message GetGameplayRecommendationReq {
-  uint32 type = 6;
-  uint32 avatar_id = 11;
+  uint32 type = 4;
+  uint32 avatar_id = 7;
   oneof detail {
-    GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;
-    _GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;
-    _GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;
-    GameplayRecommendationSkillRequest SkillRequest = 1304;
-    GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;
-    _GameplayRecommendationWeaponRequest WeaponRequest = 1901;
-    _GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;
+    _GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;
+    _GameplayRecommendationWeaponRequest WeaponRequest = 404;
+    GameplayRecommendationSkillRequest SkillRequest = 481;
+    _GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;
+    _GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;
+    GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;
+    GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;
   }
 }

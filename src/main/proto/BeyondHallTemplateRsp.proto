@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8982
+message BeyondHallTemplateRsp {
+  uint32 slot_id = 1;
+  string DOFEAJMBADA = 5;
+  int32 retcode = 8;
+}

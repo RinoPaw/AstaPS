@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalBlueprintReferenceData.proto";
+import "BeyondLocalBlueprintVariableData.proto";
+
+message BeyondLocalBpRefDetailData {
+  BeyondLocalBlueprintReferenceData blueprint_reference = 1;
+  repeated BeyondLocalBlueprintVariableData NDFMJBBAGOG = 2;
+  string client_tag = 501;
+}

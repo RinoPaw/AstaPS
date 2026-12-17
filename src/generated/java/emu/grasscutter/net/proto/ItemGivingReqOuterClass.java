@@ -31,11 +31,11 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
      */
     int getItemGuidCountMapCount();
     /**
-     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
      */
     boolean containsItemGuidCountMap(
         long key);
@@ -46,53 +46,57 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
     java.util.Map<java.lang.Long, java.lang.Integer>
     getItemGuidCountMap();
     /**
-     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
      */
     java.util.Map<java.lang.Long, java.lang.Integer>
     getItemGuidCountMapMap();
     /**
-     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
      */
     int getItemGuidCountMapOrDefault(
         long key,
         int defaultValue);
     /**
-     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
      */
     int getItemGuidCountMapOrThrow(
         long key);
 
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>uint32 giving_id = 9;</code>
+     * @return The givingId.
+     */
+    int getGivingId();
+
+    /**
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemParamListList();
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index);
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     int getItemParamListCount();
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemParamListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 giving_id = 2;</code>
-     * @return The givingId.
-     */
-    int getGivingId();
   }
   /**
+   * <pre>
+   * CmdId: 28329
+   * </pre>
+   *
    * Protobuf type {@code ItemGivingReq}
    */
   public static final class ItemGivingReq extends
@@ -132,7 +136,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 7:
+        case 2:
           return internalGetItemGuidCountMap();
         default:
           throw new RuntimeException(
@@ -147,7 +151,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.ItemGivingReqOuterClass.ItemGivingReq.class, emu.grasscutter.net.proto.ItemGivingReqOuterClass.ItemGivingReq.Builder.class);
     }
 
-    public static final int ITEM_GUID_COUNT_MAP_FIELD_NUMBER = 7;
+    public static final int ITEM_GUID_COUNT_MAP_FIELD_NUMBER = 2;
     private static final class ItemGuidCountMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Long, java.lang.Integer> defaultEntry =
@@ -174,7 +178,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
       return internalGetItemGuidCountMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
      */
     @java.lang.Override
     public boolean containsItemGuidCountMap(
@@ -191,14 +195,14 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
       return getItemGuidCountMapMap();
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Long, java.lang.Integer> getItemGuidCountMapMap() {
       return internalGetItemGuidCountMap().getMap();
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
      */
     @java.lang.Override
     public int getItemGuidCountMapOrDefault(
@@ -210,7 +214,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+     * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
      */
     @java.lang.Override
     public int getItemGuidCountMapOrThrow(
@@ -224,18 +228,29 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
       return map.get(key);
     }
 
-    public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 10;
+    public static final int GIVING_ID_FIELD_NUMBER = 9;
+    private int givingId_ = 0;
+    /**
+     * <code>uint32 giving_id = 9;</code>
+     * @return The givingId.
+     */
+    @java.lang.Override
+    public int getGivingId() {
+      return givingId_;
+    }
+
+    public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_;
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemParamListList() {
       return itemParamList_;
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -243,37 +258,26 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
       return itemParamList_;
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     @java.lang.Override
     public int getItemParamListCount() {
       return itemParamList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index) {
       return itemParamList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_param_list = 10;</code>
+     * <code>repeated .ItemParam item_param_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
         int index) {
       return itemParamList_.get(index);
-    }
-
-    public static final int GIVING_ID_FIELD_NUMBER = 2;
-    private int givingId_ = 0;
-    /**
-     * <code>uint32 giving_id = 2;</code>
-     * @return The givingId.
-     */
-    @java.lang.Override
-    public int getGivingId() {
-      return givingId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -290,26 +294,22 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (givingId_ != 0) {
-        output.writeUInt32(2, givingId_);
-      }
       com.google.protobuf.GeneratedMessage
         .serializeLongMapTo(
           output,
           internalGetItemGuidCountMap(),
           ItemGuidCountMapDefaultEntryHolder.defaultEntry,
-          7);
+          2);
+      if (givingId_ != 0) {
+        output.writeUInt32(9, givingId_);
+      }
       for (int i = 0; i < itemParamList_.size(); i++) {
-        output.writeMessage(10, itemParamList_.get(i));
+        output.writeMessage(14, itemParamList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (givingId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, givingId_);
-      }
       for (java.util.Map.Entry<java.lang.Long, java.lang.Integer> entry
            : internalGetItemGuidCountMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Long, java.lang.Integer>
@@ -318,7 +318,11 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(7, itemGuidCountMap__);
+            .computeMessageSize(2, itemGuidCountMap__);
+      }
+      if (givingId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, givingId_);
       }
 
           {
@@ -355,10 +359,10 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
 
       if (!internalGetItemGuidCountMap().equals(
           other.internalGetItemGuidCountMap())) return false;
-      if (!getItemParamListList()
-          .equals(other.getItemParamListList())) return false;
       if (getGivingId()
           != other.getGivingId()) return false;
+      if (!getItemParamListList()
+          .equals(other.getItemParamListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -374,12 +378,12 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         hash = (37 * hash) + ITEM_GUID_COUNT_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetItemGuidCountMap().hashCode();
       }
+      hash = (37 * hash) + GIVING_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGivingId();
       if (getItemParamListCount() > 0) {
         hash = (37 * hash) + ITEM_PARAM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemParamListList().hashCode();
       }
-      hash = (37 * hash) + GIVING_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGivingId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -478,6 +482,10 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28329
+     * </pre>
+     *
      * Protobuf type {@code ItemGivingReq}
      */
     public static final class Builder extends
@@ -493,7 +501,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 7:
+          case 2:
             return internalGetItemGuidCountMap();
           default:
             throw new RuntimeException(
@@ -504,7 +512,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 7:
+          case 2:
             return internalGetMutableItemGuidCountMap();
           default:
             throw new RuntimeException(
@@ -534,14 +542,14 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         super.clear();
         bitField0_ = 0;
         internalGetMutableItemGuidCountMap().clear();
+        givingId_ = 0;
         if (itemParamListBuilder_ == null) {
           itemParamList_ = java.util.Collections.emptyList();
         } else {
           itemParamList_ = null;
           itemParamListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        givingId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -576,9 +584,9 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ItemGivingReqOuterClass.ItemGivingReq result) {
         if (itemParamListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             itemParamList_ = java.util.Collections.unmodifiableList(itemParamList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.itemParamList_ = itemParamList_;
         } else {
@@ -592,7 +600,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
           result.itemGuidCountMap_ = internalGetItemGuidCountMap();
           result.itemGuidCountMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.givingId_ = givingId_;
         }
       }
@@ -612,11 +620,14 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         internalGetMutableItemGuidCountMap().mergeFrom(
             other.internalGetItemGuidCountMap());
         bitField0_ |= 0x00000001;
+        if (other.getGivingId() != 0) {
+          setGivingId(other.getGivingId());
+        }
         if (itemParamListBuilder_ == null) {
           if (!other.itemParamList_.isEmpty()) {
             if (itemParamList_.isEmpty()) {
               itemParamList_ = other.itemParamList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureItemParamListIsMutable();
               itemParamList_.addAll(other.itemParamList_);
@@ -629,7 +640,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
               itemParamListBuilder_.dispose();
               itemParamListBuilder_ = null;
               itemParamList_ = other.itemParamList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               itemParamListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetItemParamListFieldBuilder() : null;
@@ -637,9 +648,6 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
               itemParamListBuilder_.addAllMessages(other.itemParamList_);
             }
           }
-        }
-        if (other.getGivingId() != 0) {
-          setGivingId(other.getGivingId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -665,12 +673,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 16: {
-                givingId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 58: {
+              case 18: {
                 com.google.protobuf.MapEntry<java.lang.Long, java.lang.Integer>
                 itemGuidCountMap__ = input.readMessage(
                     ItemGuidCountMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -678,8 +681,13 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
                     itemGuidCountMap__.getKey(), itemGuidCountMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 58
-              case 82: {
+              } // case 18
+              case 72: {
+                givingId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 114: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -691,7 +699,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
                   itemParamListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -736,7 +744,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return internalGetItemGuidCountMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
        */
       @java.lang.Override
       public boolean containsItemGuidCountMap(
@@ -753,14 +761,14 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return getItemGuidCountMapMap();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Long, java.lang.Integer> getItemGuidCountMapMap() {
         return internalGetItemGuidCountMap().getMap();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
        */
       @java.lang.Override
       public int getItemGuidCountMapOrDefault(
@@ -772,7 +780,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
        */
       @java.lang.Override
       public int getItemGuidCountMapOrThrow(
@@ -792,7 +800,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
        */
       public Builder removeItemGuidCountMap(
           long key) {
@@ -811,7 +819,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return internalGetMutableItemGuidCountMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
        */
       public Builder putItemGuidCountMap(
           long key,
@@ -824,7 +832,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 7;</code>
+       * <code>map&lt;uint64, uint32&gt; item_guid_count_map = 2;</code>
        */
       public Builder putAllItemGuidCountMap(
           java.util.Map<java.lang.Long, java.lang.Integer> values) {
@@ -834,12 +842,44 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
 
+      private int givingId_ ;
+      /**
+       * <code>uint32 giving_id = 9;</code>
+       * @return The givingId.
+       */
+      @java.lang.Override
+      public int getGivingId() {
+        return givingId_;
+      }
+      /**
+       * <code>uint32 giving_id = 9;</code>
+       * @param value The givingId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGivingId(int value) {
+
+        givingId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 giving_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGivingId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        givingId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
         java.util.Collections.emptyList();
       private void ensureItemParamListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           itemParamList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(itemParamList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -847,7 +887,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemParamListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemParamListList() {
         if (itemParamListBuilder_ == null) {
@@ -857,7 +897,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public int getItemParamListCount() {
         if (itemParamListBuilder_ == null) {
@@ -867,7 +907,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index) {
         if (itemParamListBuilder_ == null) {
@@ -877,7 +917,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public Builder setItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -892,7 +932,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public Builder setItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -906,7 +946,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public Builder addItemParamList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemParamListBuilder_ == null) {
@@ -920,7 +960,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public Builder addItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -935,7 +975,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public Builder addItemParamList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -949,7 +989,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public Builder addItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -963,7 +1003,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public Builder addAllItemParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -978,12 +1018,12 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public Builder clearItemParamList() {
         if (itemParamListBuilder_ == null) {
           itemParamList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           itemParamListBuilder_.clear();
@@ -991,7 +1031,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public Builder removeItemParamList(int index) {
         if (itemParamListBuilder_ == null) {
@@ -1004,14 +1044,14 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemParamListBuilder(
           int index) {
         return internalGetItemParamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
           int index) {
@@ -1021,7 +1061,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemParamListOrBuilderList() {
@@ -1032,14 +1072,14 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemParamListBuilder() {
         return internalGetItemParamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemParamListBuilder(
           int index) {
@@ -1047,7 +1087,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 10;</code>
+       * <code>repeated .ItemParam item_param_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemParamListBuilderList() {
@@ -1060,44 +1100,12 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
           itemParamListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   itemParamList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           itemParamList_ = null;
         }
         return itemParamListBuilder_;
-      }
-
-      private int givingId_ ;
-      /**
-       * <code>uint32 giving_id = 2;</code>
-       * @return The givingId.
-       */
-      @java.lang.Override
-      public int getGivingId() {
-        return givingId_;
-      }
-      /**
-       * <code>uint32 giving_id = 2;</code>
-       * @param value The givingId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGivingId(int value) {
-
-        givingId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 giving_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGivingId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        givingId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:ItemGivingReq)
@@ -1172,9 +1180,9 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
     java.lang.String[] descriptorData = {
       "\n\023ItemGivingReq.proto\032\017ItemParam.proto\"\303" +
       "\001\n\rItemGivingReq\022A\n\023item_guid_count_map\030" +
-      "\007 \003(\0132$.ItemGivingReq.ItemGuidCountMapEn" +
-      "try\022#\n\017item_param_list\030\n \003(\0132\n.ItemParam" +
-      "\022\021\n\tgiving_id\030\002 \001(\r\0327\n\025ItemGuidCountMapE" +
+      "\002 \003(\0132$.ItemGivingReq.ItemGuidCountMapEn" +
+      "try\022\021\n\tgiving_id\030\t \001(\r\022#\n\017item_param_lis" +
+      "t\030\016 \003(\0132\n.ItemParam\0327\n\025ItemGuidCountMapE" +
       "ntry\022\013\n\003key\030\001 \001(\004\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
@@ -1188,7 +1196,7 @@ public final class ItemGivingReqOuterClass extends com.google.protobuf.Generated
     internal_static_ItemGivingReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ItemGivingReq_descriptor,
-        new java.lang.String[] { "ItemGuidCountMap", "ItemParamList", "GivingId", });
+        new java.lang.String[] { "ItemGuidCountMap", "GivingId", "ItemParamList", });
     internal_static_ItemGivingReq_ItemGuidCountMapEntry_descriptor =
       internal_static_ItemGivingReq_descriptor.getNestedType(0);
     internal_static_ItemGivingReq_ItemGuidCountMapEntry_fieldAccessorTable = new

@@ -31,16 +31,16 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
-
-    /**
      * <code>uint32 map_area_id = 1;</code>
      * @return The mapAreaId.
      */
     int getMapAreaId();
+
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
   }
   /**
    * Protobuf type {@code MapAreaInfo}
@@ -84,17 +84,6 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.class, emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.Builder.class);
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
     public static final int MAP_AREA_ID_FIELD_NUMBER = 1;
     private int mapAreaId_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public int getMapAreaId() {
       return mapAreaId_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo other = (emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo) obj;
 
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
       if (getMapAreaId()
           != other.getMapAreaId()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +177,11 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MAP_AREA_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMapAreaId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
-      hash = (37 * hash) + MAP_AREA_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMapAreaId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,8 +313,8 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isOpen_ = false;
         mapAreaId_ = 0;
+        isOpen_ = false;
         return this;
       }
 
@@ -349,10 +349,10 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.mapAreaId_ = mapAreaId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mapAreaId_ = mapAreaId_;
+          result.isOpen_ = isOpen_;
         }
       }
 
@@ -368,11 +368,11 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo other) {
         if (other == emu.grasscutter.net.proto.MapAreaInfoOuterClass.MapAreaInfo.getDefaultInstance()) return this;
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
-        }
         if (other.getMapAreaId() != 0) {
           setMapAreaId(other.getMapAreaId());
+        }
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -400,12 +400,12 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
                 break;
               case 8: {
                 mapAreaId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -425,38 +425,6 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
       private int mapAreaId_ ;
       /**
        * <code>uint32 map_area_id = 1;</code>
@@ -474,7 +442,7 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
       public Builder setMapAreaId(int value) {
 
         mapAreaId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -483,8 +451,40 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearMapAreaId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         mapAreaId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isOpen_ = false;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\021MapAreaInfo.proto\"3\n\013MapAreaInfo\022\017\n\007is" +
-      "_open\030\002 \001(\010\022\023\n\013map_area_id\030\001 \001(\rB\033\n\031emu." +
+      "\n\021MapAreaInfo.proto\"3\n\013MapAreaInfo\022\023\n\013ma" +
+      "p_area_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010B\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class MapAreaInfoOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_MapAreaInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MapAreaInfo_descriptor,
-        new java.lang.String[] { "IsOpen", "MapAreaId", });
+        new java.lang.String[] { "MapAreaId", "IsOpen", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

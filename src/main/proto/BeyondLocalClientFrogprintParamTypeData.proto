@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondClientFrogprintParam.proto";
+import "BeyondLocalStructReferenceData.proto";
+
+message BeyondLocalClientFrogprintParamTypeData {
+  BeyondClientFrogprintParam param_enum_type = 1;
+  BeyondLocalStructReferenceData struct_reference = 2;
+}

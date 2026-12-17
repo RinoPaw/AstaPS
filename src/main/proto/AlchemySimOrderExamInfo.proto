@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ExamInfo.proto";
+import "_OrderInfo.proto";
+
+message AlchemySimOrderExamInfo {
+  repeated uint32 ALDLPKIDFGH = 8;
+  oneof detail {
+    _OrderInfo order_info = 4;
+    _ExamInfo exam_info = 12;
+  }
+}

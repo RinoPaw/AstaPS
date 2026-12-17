@@ -1,19 +1,27 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
+
 import "BeyondGachaTypeState.proto";
+import "BeyondGachaWishInfo.proto";
+import "COGLJHGDBBK.proto";
 import "_BeyondGachaItem.proto";
-// Pinned 7.2 reference; unresolved field names retained.
+
+// CmdId: 21012
 message _BeyondDoGachaRsp {
   uint32 _beyond_gacha_type = 1;
-  uint32 HJNKOJIMAKI = 2;
-  uint32 schedule_id = 3;
-  uint32 PLAOLOOAJJO = 4;
-  bool is_under_minors_restrict = 5;
-  uint32 gacha_times = 6;
+  BeyondGachaWishInfo wish_info = 2;
+  uint32 KLBNKBHCGFG = 3;
+  bool CFBBFNGADFC = 4;
+  uint32 ICNCPAACCFF = 5;
+  repeated _BeyondGachaItem _beyond_gacha_item_list = 6;
   int32 retcode = 7;
-  BeyondGachaTypeState gacha_type_state = 8;
-  uint32 daily_gacha_times = 9;
-  uint32 MJCAEJEEANO = 13;
-  repeated _BeyondGachaItem _beyond_gacha_item_list = 14;
-  bool is_under_general_restrict = 15;
+  uint32 IOMENDLNFLA = 8;
+  bool EFKFJHLMKLG = 9;
+  uint32 daily_gacha_times = 10;
+  uint32 gacha_times = 11;
+  map<uint32, COGLJHGDBBK> LBGLGCAPHGD = 12;
+  uint32 schedule_id = 13;
+  bool AOBMJPANNEA = 14;
+  BeyondGachaTypeState gacha_type_state = 15;
 }

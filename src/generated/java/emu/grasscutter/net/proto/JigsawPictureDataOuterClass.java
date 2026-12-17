@@ -31,28 +31,28 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_finished = 2;</code>
-     * @return The isFinished.
-     */
-    boolean getIsFinished();
-
-    /**
      * <code>bool is_open = 1;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>uint32 last_duration = 20000;</code>
-     * @return The lastDuration.
+     * <code>bool is_finished = 2;</code>
+     * @return The isFinished.
      */
-    int getLastDuration();
+    boolean getIsFinished();
 
     /**
-     * <code>uint32 shortest_time = 20001;</code>
-     * @return The shortestTime.
+     * <code>uint32 OPNNEHNPPNK = 3;</code>
+     * @return The oPNNEHNPPNK.
      */
-    int getShortestTime();
+    int getOPNNEHNPPNK();
+
+    /**
+     * <code>uint32 IBCHDMOIHLF = 4;</code>
+     * @return The iBCHDMOIHLF.
+     */
+    int getIBCHDMOIHLF();
   }
   /**
    * Protobuf type {@code JigsawPictureData}
@@ -96,17 +96,6 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.JigsawPictureDataOuterClass.JigsawPictureData.class, emu.grasscutter.net.proto.JigsawPictureDataOuterClass.JigsawPictureData.Builder.class);
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 2;
-    private boolean isFinished_ = false;
-    /**
-     * <code>bool is_finished = 2;</code>
-     * @return The isFinished.
-     */
-    @java.lang.Override
-    public boolean getIsFinished() {
-      return isFinished_;
-    }
-
     public static final int IS_OPEN_FIELD_NUMBER = 1;
     private boolean isOpen_ = false;
     /**
@@ -118,26 +107,37 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
       return isOpen_;
     }
 
-    public static final int LAST_DURATION_FIELD_NUMBER = 20000;
-    private int lastDuration_ = 0;
+    public static final int IS_FINISHED_FIELD_NUMBER = 2;
+    private boolean isFinished_ = false;
     /**
-     * <code>uint32 last_duration = 20000;</code>
-     * @return The lastDuration.
+     * <code>bool is_finished = 2;</code>
+     * @return The isFinished.
      */
     @java.lang.Override
-    public int getLastDuration() {
-      return lastDuration_;
+    public boolean getIsFinished() {
+      return isFinished_;
     }
 
-    public static final int SHORTEST_TIME_FIELD_NUMBER = 20001;
-    private int shortestTime_ = 0;
+    public static final int OPNNEHNPPNK_FIELD_NUMBER = 3;
+    private int oPNNEHNPPNK_ = 0;
     /**
-     * <code>uint32 shortest_time = 20001;</code>
-     * @return The shortestTime.
+     * <code>uint32 OPNNEHNPPNK = 3;</code>
+     * @return The oPNNEHNPPNK.
      */
     @java.lang.Override
-    public int getShortestTime() {
-      return shortestTime_;
+    public int getOPNNEHNPPNK() {
+      return oPNNEHNPPNK_;
+    }
+
+    public static final int IBCHDMOIHLF_FIELD_NUMBER = 4;
+    private int iBCHDMOIHLF_ = 0;
+    /**
+     * <code>uint32 IBCHDMOIHLF = 4;</code>
+     * @return The iBCHDMOIHLF.
+     */
+    @java.lang.Override
+    public int getIBCHDMOIHLF() {
+      return iBCHDMOIHLF_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -160,11 +160,11 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
       if (isFinished_ != false) {
         output.writeBool(2, isFinished_);
       }
-      if (lastDuration_ != 0) {
-        output.writeUInt32(20000, lastDuration_);
+      if (oPNNEHNPPNK_ != 0) {
+        output.writeUInt32(3, oPNNEHNPPNK_);
       }
-      if (shortestTime_ != 0) {
-        output.writeUInt32(20001, shortestTime_);
+      if (iBCHDMOIHLF_ != 0) {
+        output.writeUInt32(4, iBCHDMOIHLF_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -178,13 +178,13 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isFinished_);
       }
-      if (lastDuration_ != 0) {
+      if (oPNNEHNPPNK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, lastDuration_);
+          .computeUInt32Size(3, oPNNEHNPPNK_);
       }
-      if (shortestTime_ != 0) {
+      if (iBCHDMOIHLF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, shortestTime_);
+          .computeUInt32Size(4, iBCHDMOIHLF_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.JigsawPictureDataOuterClass.JigsawPictureData other = (emu.grasscutter.net.proto.JigsawPictureDataOuterClass.JigsawPictureData) obj;
 
-      if (getIsFinished()
-          != other.getIsFinished()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
-      if (getLastDuration()
-          != other.getLastDuration()) return false;
-      if (getShortestTime()
-          != other.getShortestTime()) return false;
+      if (getIsFinished()
+          != other.getIsFinished()) return false;
+      if (getOPNNEHNPPNK()
+          != other.getOPNNEHNPPNK()) return false;
+      if (getIBCHDMOIHLF()
+          != other.getIBCHDMOIHLF()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,16 +229,16 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsFinished());
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
-      hash = (37 * hash) + LAST_DURATION_FIELD_NUMBER;
-      hash = (53 * hash) + getLastDuration();
-      hash = (37 * hash) + SHORTEST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getShortestTime();
+      hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsFinished());
+      hash = (37 * hash) + OPNNEHNPPNK_FIELD_NUMBER;
+      hash = (53 * hash) + getOPNNEHNPPNK();
+      hash = (37 * hash) + IBCHDMOIHLF_FIELD_NUMBER;
+      hash = (53 * hash) + getIBCHDMOIHLF();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,10 +370,10 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isFinished_ = false;
         isOpen_ = false;
-        lastDuration_ = 0;
-        shortestTime_ = 0;
+        isFinished_ = false;
+        oPNNEHNPPNK_ = 0;
+        iBCHDMOIHLF_ = 0;
         return this;
       }
 
@@ -408,16 +408,16 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.JigsawPictureDataOuterClass.JigsawPictureData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isFinished_ = isFinished_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isFinished_ = isFinished_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.lastDuration_ = lastDuration_;
+          result.oPNNEHNPPNK_ = oPNNEHNPPNK_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.shortestTime_ = shortestTime_;
+          result.iBCHDMOIHLF_ = iBCHDMOIHLF_;
         }
       }
 
@@ -433,17 +433,17 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.JigsawPictureDataOuterClass.JigsawPictureData other) {
         if (other == emu.grasscutter.net.proto.JigsawPictureDataOuterClass.JigsawPictureData.getDefaultInstance()) return this;
-        if (other.getIsFinished() != false) {
-          setIsFinished(other.getIsFinished());
-        }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
-        if (other.getLastDuration() != 0) {
-          setLastDuration(other.getLastDuration());
+        if (other.getIsFinished() != false) {
+          setIsFinished(other.getIsFinished());
         }
-        if (other.getShortestTime() != 0) {
-          setShortestTime(other.getShortestTime());
+        if (other.getOPNNEHNPPNK() != 0) {
+          setOPNNEHNPPNK(other.getOPNNEHNPPNK());
+        }
+        if (other.getIBCHDMOIHLF() != 0) {
+          setIBCHDMOIHLF(other.getIBCHDMOIHLF());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -471,24 +471,24 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
                 break;
               case 8: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isFinished_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 160000: {
-                lastDuration_ = input.readUInt32();
+              case 24: {
+                oPNNEHNPPNK_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
-              case 160008: {
-                shortestTime_ = input.readUInt32();
+              } // case 24
+              case 32: {
+                iBCHDMOIHLF_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160008
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,38 +505,6 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
         return this;
       }
       private int bitField0_;
-
-      private boolean isFinished_ ;
-      /**
-       * <code>bool is_finished = 2;</code>
-       * @return The isFinished.
-       */
-      @java.lang.Override
-      public boolean getIsFinished() {
-        return isFinished_;
-      }
-      /**
-       * <code>bool is_finished = 2;</code>
-       * @param value The isFinished to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsFinished(boolean value) {
-
-        isFinished_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_finished = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsFinished() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isFinished_ = false;
-        onChanged();
-        return this;
-      }
 
       private boolean isOpen_ ;
       /**
@@ -555,7 +523,7 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -564,72 +532,104 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         isOpen_ = false;
         onChanged();
         return this;
       }
 
-      private int lastDuration_ ;
+      private boolean isFinished_ ;
       /**
-       * <code>uint32 last_duration = 20000;</code>
-       * @return The lastDuration.
+       * <code>bool is_finished = 2;</code>
+       * @return The isFinished.
        */
       @java.lang.Override
-      public int getLastDuration() {
-        return lastDuration_;
+      public boolean getIsFinished() {
+        return isFinished_;
       }
       /**
-       * <code>uint32 last_duration = 20000;</code>
-       * @param value The lastDuration to set.
+       * <code>bool is_finished = 2;</code>
+       * @param value The isFinished to set.
        * @return This builder for chaining.
        */
-      public Builder setLastDuration(int value) {
+      public Builder setIsFinished(boolean value) {
 
-        lastDuration_ = value;
+        isFinished_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_finished = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsFinished() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isFinished_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int oPNNEHNPPNK_ ;
+      /**
+       * <code>uint32 OPNNEHNPPNK = 3;</code>
+       * @return The oPNNEHNPPNK.
+       */
+      @java.lang.Override
+      public int getOPNNEHNPPNK() {
+        return oPNNEHNPPNK_;
+      }
+      /**
+       * <code>uint32 OPNNEHNPPNK = 3;</code>
+       * @param value The oPNNEHNPPNK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOPNNEHNPPNK(int value) {
+
+        oPNNEHNPPNK_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 last_duration = 20000;</code>
+       * <code>uint32 OPNNEHNPPNK = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLastDuration() {
+      public Builder clearOPNNEHNPPNK() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        lastDuration_ = 0;
+        oPNNEHNPPNK_ = 0;
         onChanged();
         return this;
       }
 
-      private int shortestTime_ ;
+      private int iBCHDMOIHLF_ ;
       /**
-       * <code>uint32 shortest_time = 20001;</code>
-       * @return The shortestTime.
+       * <code>uint32 IBCHDMOIHLF = 4;</code>
+       * @return The iBCHDMOIHLF.
        */
       @java.lang.Override
-      public int getShortestTime() {
-        return shortestTime_;
+      public int getIBCHDMOIHLF() {
+        return iBCHDMOIHLF_;
       }
       /**
-       * <code>uint32 shortest_time = 20001;</code>
-       * @param value The shortestTime to set.
+       * <code>uint32 IBCHDMOIHLF = 4;</code>
+       * @param value The iBCHDMOIHLF to set.
        * @return This builder for chaining.
        */
-      public Builder setShortestTime(int value) {
+      public Builder setIBCHDMOIHLF(int value) {
 
-        shortestTime_ = value;
+        iBCHDMOIHLF_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 shortest_time = 20001;</code>
+       * <code>uint32 IBCHDMOIHLF = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearShortestTime() {
+      public Builder clearIBCHDMOIHLF() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        shortestTime_ = 0;
+        iBCHDMOIHLF_ = 0;
         onChanged();
         return this;
       }
@@ -699,11 +699,11 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027JigsawPictureData.proto\"k\n\021JigsawPictu" +
-      "reData\022\023\n\013is_finished\030\002 \001(\010\022\017\n\007is_open\030\001" +
-      " \001(\010\022\027\n\rlast_duration\030\240\234\001 \001(\r\022\027\n\rshortes" +
-      "t_time\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\027JigsawPictureData.proto\"c\n\021JigsawPictu" +
+      "reData\022\017\n\007is_open\030\001 \001(\010\022\023\n\013is_finished\030\002" +
+      " \001(\010\022\023\n\013OPNNEHNPPNK\030\003 \001(\r\022\023\n\013IBCHDMOIHLF" +
+      "\030\004 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -714,7 +714,7 @@ public final class JigsawPictureDataOuterClass extends com.google.protobuf.Gener
     internal_static_JigsawPictureData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_JigsawPictureData_descriptor,
-        new java.lang.String[] { "IsFinished", "IsOpen", "LastDuration", "ShortestTime", });
+        new java.lang.String[] { "IsOpen", "IsFinished", "OPNNEHNPPNK", "IBCHDMOIHLF", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

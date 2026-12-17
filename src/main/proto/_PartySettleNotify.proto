@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ExhibitionDisplayInfo.proto";
+import "_PartySettleInfo.proto";
+
+// CmdId: 28889
+message _PartySettleNotify {
+  bool is_succ = 1;
+  repeated ExhibitionDisplayInfo score_list = 3;
+  bool is_new_record = 6;
+  uint32 _settle_close_time = 7;
+  bool AHJKAMNKLNP = 11;
+  repeated _PartySettleInfo settle_info_list = 12;
+  repeated uint32 winner_uid_list = 14;
+}

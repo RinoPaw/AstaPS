@@ -31,22 +31,22 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 15;</code>
+     * <code>uint32 level_id = 10;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_new_record = 13;</code>
+     * <code>uint32 KNGMJNNFOOE = 12;</code>
+     * @return The kNGMJNNFOOE.
+     */
+    int getKNGMJNNFOOE();
+
+    /**
+     * <code>bool is_new_record = 15;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
-
-    /**
-     * <code>uint32 OOEGJHCJDKI = 20000;</code>
-     * @return The oOEGJHCJDKI.
-     */
-    int getOOEGJHCJDKI();
   }
   /**
    * Protobuf type {@code _TradeShowTdSettleInfo}
@@ -90,10 +90,10 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.TradeShowTdSettleInfo._TradeShowTdSettleInfo.class, emu.grasscutter.net.proto.TradeShowTdSettleInfo._TradeShowTdSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 15;
+    public static final int LEVEL_ID_FIELD_NUMBER = 10;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 15;</code>
+     * <code>uint32 level_id = 10;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -101,26 +101,26 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
       return levelId_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 13;
+    public static final int KNGMJNNFOOE_FIELD_NUMBER = 12;
+    private int kNGMJNNFOOE_ = 0;
+    /**
+     * <code>uint32 KNGMJNNFOOE = 12;</code>
+     * @return The kNGMJNNFOOE.
+     */
+    @java.lang.Override
+    public int getKNGMJNNFOOE() {
+      return kNGMJNNFOOE_;
+    }
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 15;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 13;</code>
+     * <code>bool is_new_record = 15;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
     public boolean getIsNewRecord() {
       return isNewRecord_;
-    }
-
-    public static final int OOEGJHCJDKI_FIELD_NUMBER = 20000;
-    private int oOEGJHCJDKI_ = 0;
-    /**
-     * <code>uint32 OOEGJHCJDKI = 20000;</code>
-     * @return The oOEGJHCJDKI.
-     */
-    @java.lang.Override
-    public int getOOEGJHCJDKI() {
-      return oOEGJHCJDKI_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isNewRecord_ != false) {
-        output.writeBool(13, isNewRecord_);
-      }
       if (levelId_ != 0) {
-        output.writeUInt32(15, levelId_);
+        output.writeUInt32(10, levelId_);
       }
-      if (oOEGJHCJDKI_ != 0) {
-        output.writeUInt32(20000, oOEGJHCJDKI_);
+      if (kNGMJNNFOOE_ != 0) {
+        output.writeUInt32(12, kNGMJNNFOOE_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(15, isNewRecord_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isNewRecord_);
-      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, levelId_);
+          .computeUInt32Size(10, levelId_);
       }
-      if (oOEGJHCJDKI_ != 0) {
+      if (kNGMJNNFOOE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, oOEGJHCJDKI_);
+          .computeUInt32Size(12, kNGMJNNFOOE_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, isNewRecord_);
       }
       return size;
     }
@@ -188,10 +188,10 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
 
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getKNGMJNNFOOE()
+          != other.getKNGMJNNFOOE()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
-      if (getOOEGJHCJDKI()
-          != other.getOOEGJHCJDKI()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,11 +205,11 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + KNGMJNNFOOE_FIELD_NUMBER;
+      hash = (53 * hash) + getKNGMJNNFOOE();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + OOEGJHCJDKI_FIELD_NUMBER;
-      hash = (53 * hash) + getOOEGJHCJDKI();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -342,8 +342,8 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
         super.clear();
         bitField0_ = 0;
         levelId_ = 0;
+        kNGMJNNFOOE_ = 0;
         isNewRecord_ = false;
-        oOEGJHCJDKI_ = 0;
         return this;
       }
 
@@ -381,10 +381,10 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
           result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+          result.kNGMJNNFOOE_ = kNGMJNNFOOE_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.oOEGJHCJDKI_ = oOEGJHCJDKI_;
+          result.isNewRecord_ = isNewRecord_;
         }
       }
 
@@ -403,11 +403,11 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
+        if (other.getKNGMJNNFOOE() != 0) {
+          setKNGMJNNFOOE(other.getKNGMJNNFOOE());
+        }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
-        }
-        if (other.getOOEGJHCJDKI() != 0) {
-          setOOEGJHCJDKI(other.getOOEGJHCJDKI());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,21 +433,21 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 104: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 104
-              case 120: {
+              case 80: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
-              case 160000: {
-                oOEGJHCJDKI_ = input.readUInt32();
+              } // case 80
+              case 96: {
+                kNGMJNNFOOE_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
+              case 120: {
+                isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +467,7 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 15;</code>
+       * <code>uint32 level_id = 10;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -475,7 +475,7 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 15;</code>
+       * <code>uint32 level_id = 10;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -487,7 +487,7 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>uint32 level_id = 15;</code>
+       * <code>uint32 level_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -497,9 +497,41 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
 
+      private int kNGMJNNFOOE_ ;
+      /**
+       * <code>uint32 KNGMJNNFOOE = 12;</code>
+       * @return The kNGMJNNFOOE.
+       */
+      @java.lang.Override
+      public int getKNGMJNNFOOE() {
+        return kNGMJNNFOOE_;
+      }
+      /**
+       * <code>uint32 KNGMJNNFOOE = 12;</code>
+       * @param value The kNGMJNNFOOE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKNGMJNNFOOE(int value) {
+
+        kNGMJNNFOOE_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 KNGMJNNFOOE = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKNGMJNNFOOE() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        kNGMJNNFOOE_ = 0;
+        onChanged();
+        return this;
+      }
+
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 13;</code>
+       * <code>bool is_new_record = 15;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -507,56 +539,24 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 13;</code>
+       * <code>bool is_new_record = 15;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int oOEGJHCJDKI_ ;
-      /**
-       * <code>uint32 OOEGJHCJDKI = 20000;</code>
-       * @return The oOEGJHCJDKI.
-       */
-      @java.lang.Override
-      public int getOOEGJHCJDKI() {
-        return oOEGJHCJDKI_;
-      }
-      /**
-       * <code>uint32 OOEGJHCJDKI = 20000;</code>
-       * @param value The oOEGJHCJDKI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOOEGJHCJDKI(int value) {
-
-        oOEGJHCJDKI_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OOEGJHCJDKI = 20000;</code>
+       * <code>bool is_new_record = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOOEGJHCJDKI() {
+      public Builder clearIsNewRecord() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        oOEGJHCJDKI_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -626,10 +626,10 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_TradeShowTdSettleInfo.proto\"X\n\026_Trade" +
-      "ShowTdSettleInfo\022\020\n\010level_id\030\017 \001(\r\022\025\n\ris" +
-      "_new_record\030\r \001(\010\022\025\n\013OOEGJHCJDKI\030\240\234\001 \001(\r" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\034_TradeShowTdSettleInfo.proto\"V\n\026_Trade" +
+      "ShowTdSettleInfo\022\020\n\010level_id\030\n \001(\r\022\023\n\013KN" +
+      "GMJNNFOOE\030\014 \001(\r\022\025\n\ris_new_record\030\017 \001(\010B\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -640,7 +640,7 @@ public final class TradeShowTdSettleInfo extends com.google.protobuf.GeneratedFi
     internal_static__TradeShowTdSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TradeShowTdSettleInfo_descriptor,
-        new java.lang.String[] { "LevelId", "IsNewRecord", "OOEGJHCJDKI", });
+        new java.lang.String[] { "LevelId", "KNGMJNNFOOE", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

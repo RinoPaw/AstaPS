@@ -31,59 +31,63 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 viewed_chapter_list = 6;</code>
-     * @return A list containing the viewedChapterList.
+     * <code>uint32 cur_coop_point = 3;</code>
+     * @return The curCoopPoint.
      */
-    java.util.List<java.lang.Integer> getViewedChapterListList();
-    /**
-     * <code>repeated uint32 viewed_chapter_list = 6;</code>
-     * @return The count of viewedChapterList.
-     */
-    int getViewedChapterListCount();
-    /**
-     * <code>repeated uint32 viewed_chapter_list = 6;</code>
-     * @param index The index of the element to return.
-     * @return The viewedChapterList at the given index.
-     */
-    int getViewedChapterList(int index);
+    int getCurCoopPoint();
 
     /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> 
         getChapterListList();
     /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
      */
     emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter getChapterList(int index);
     /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
      */
     int getChapterListCount();
     /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapterOrBuilder> 
         getChapterListOrBuilderList();
     /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
      */
     emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapterOrBuilder getChapterListOrBuilder(
         int index);
 
     /**
-     * <code>bool is_have_progress = 4;</code>
+     * <code>bool is_have_progress = 6;</code>
      * @return The isHaveProgress.
      */
     boolean getIsHaveProgress();
 
     /**
-     * <code>uint32 cur_coop_point = 8;</code>
-     * @return The curCoopPoint.
+     * <code>repeated uint32 viewed_chapter_list = 15;</code>
+     * @return A list containing the viewedChapterList.
      */
-    int getCurCoopPoint();
+    java.util.List<java.lang.Integer> getViewedChapterListList();
+    /**
+     * <code>repeated uint32 viewed_chapter_list = 15;</code>
+     * @return The count of viewedChapterList.
+     */
+    int getViewedChapterListCount();
+    /**
+     * <code>repeated uint32 viewed_chapter_list = 15;</code>
+     * @param index The index of the element to return.
+     * @return The viewedChapterList at the given index.
+     */
+    int getViewedChapterList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 92
+   * </pre>
+   *
    * Protobuf type {@code CoopDataNotify}
    */
   public static final class CoopDataNotify extends
@@ -105,8 +109,8 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private CoopDataNotify() {
-      viewedChapterList_ = emptyIntList();
       chapterList_ = java.util.Collections.emptyList();
+      viewedChapterList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -127,12 +131,75 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.CoopDataNotifyOuterClass.CoopDataNotify.class, emu.grasscutter.net.proto.CoopDataNotifyOuterClass.CoopDataNotify.Builder.class);
     }
 
-    public static final int VIEWED_CHAPTER_LIST_FIELD_NUMBER = 6;
+    public static final int CUR_COOP_POINT_FIELD_NUMBER = 3;
+    private int curCoopPoint_ = 0;
+    /**
+     * <code>uint32 cur_coop_point = 3;</code>
+     * @return The curCoopPoint.
+     */
+    @java.lang.Override
+    public int getCurCoopPoint() {
+      return curCoopPoint_;
+    }
+
+    public static final int CHAPTER_LIST_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_;
+    /**
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> getChapterListList() {
+      return chapterList_;
+    }
+    /**
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapterOrBuilder> 
+        getChapterListOrBuilderList() {
+      return chapterList_;
+    }
+    /**
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
+     */
+    @java.lang.Override
+    public int getChapterListCount() {
+      return chapterList_.size();
+    }
+    /**
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter getChapterList(int index) {
+      return chapterList_.get(index);
+    }
+    /**
+     * <code>repeated .CoopChapter chapter_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapterOrBuilder getChapterListOrBuilder(
+        int index) {
+      return chapterList_.get(index);
+    }
+
+    public static final int IS_HAVE_PROGRESS_FIELD_NUMBER = 6;
+    private boolean isHaveProgress_ = false;
+    /**
+     * <code>bool is_have_progress = 6;</code>
+     * @return The isHaveProgress.
+     */
+    @java.lang.Override
+    public boolean getIsHaveProgress() {
+      return isHaveProgress_;
+    }
+
+    public static final int VIEWED_CHAPTER_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList viewedChapterList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 viewed_chapter_list = 6;</code>
+     * <code>repeated uint32 viewed_chapter_list = 15;</code>
      * @return A list containing the viewedChapterList.
      */
     @java.lang.Override
@@ -141,14 +208,14 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       return viewedChapterList_;
     }
     /**
-     * <code>repeated uint32 viewed_chapter_list = 6;</code>
+     * <code>repeated uint32 viewed_chapter_list = 15;</code>
      * @return The count of viewedChapterList.
      */
     public int getViewedChapterListCount() {
       return viewedChapterList_.size();
     }
     /**
-     * <code>repeated uint32 viewed_chapter_list = 6;</code>
+     * <code>repeated uint32 viewed_chapter_list = 15;</code>
      * @param index The index of the element to return.
      * @return The viewedChapterList at the given index.
      */
@@ -156,69 +223,6 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       return viewedChapterList_.getInt(index);
     }
     private int viewedChapterListMemoizedSerializedSize = -1;
-
-    public static final int CHAPTER_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> chapterList_;
-    /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> getChapterListList() {
-      return chapterList_;
-    }
-    /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapterOrBuilder> 
-        getChapterListOrBuilderList() {
-      return chapterList_;
-    }
-    /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
-     */
-    @java.lang.Override
-    public int getChapterListCount() {
-      return chapterList_.size();
-    }
-    /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter getChapterList(int index) {
-      return chapterList_.get(index);
-    }
-    /**
-     * <code>repeated .CoopChapter chapter_list = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapterOrBuilder getChapterListOrBuilder(
-        int index) {
-      return chapterList_.get(index);
-    }
-
-    public static final int IS_HAVE_PROGRESS_FIELD_NUMBER = 4;
-    private boolean isHaveProgress_ = false;
-    /**
-     * <code>bool is_have_progress = 4;</code>
-     * @return The isHaveProgress.
-     */
-    @java.lang.Override
-    public boolean getIsHaveProgress() {
-      return isHaveProgress_;
-    }
-
-    public static final int CUR_COOP_POINT_FIELD_NUMBER = 8;
-    private int curCoopPoint_ = 0;
-    /**
-     * <code>uint32 cur_coop_point = 8;</code>
-     * @return The curCoopPoint.
-     */
-    @java.lang.Override
-    public int getCurCoopPoint() {
-      return curCoopPoint_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -235,29 +239,42 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (curCoopPoint_ != 0) {
+        output.writeUInt32(3, curCoopPoint_);
+      }
+      for (int i = 0; i < chapterList_.size(); i++) {
+        output.writeMessage(5, chapterList_.get(i));
+      }
       if (isHaveProgress_ != false) {
-        output.writeBool(4, isHaveProgress_);
+        output.writeBool(6, isHaveProgress_);
       }
       if (getViewedChapterListList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(viewedChapterListMemoizedSerializedSize);
       }
       for (int i = 0; i < viewedChapterList_.size(); i++) {
         output.writeUInt32NoTag(viewedChapterList_.getInt(i));
       }
-      if (curCoopPoint_ != 0) {
-        output.writeUInt32(8, curCoopPoint_);
-      }
-      for (int i = 0; i < chapterList_.size(); i++) {
-        output.writeMessage(10, chapterList_.get(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (curCoopPoint_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, curCoopPoint_);
+      }
+
+          {
+            final int count = chapterList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(chapterList_.get(i));
+            }
+            size += 1 * count;
+          }
       if (isHaveProgress_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isHaveProgress_);
+          .computeBoolSize(6, isHaveProgress_);
       }
       {
         int dataSize = 0;
@@ -273,19 +290,6 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         }
         viewedChapterListMemoizedSerializedSize = dataSize;
       }
-      if (curCoopPoint_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, curCoopPoint_);
-      }
-
-          {
-            final int count = chapterList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(chapterList_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -310,14 +314,14 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.CoopDataNotifyOuterClass.CoopDataNotify other = (emu.grasscutter.net.proto.CoopDataNotifyOuterClass.CoopDataNotify) obj;
 
-      if (!getViewedChapterListList()
-          .equals(other.getViewedChapterListList())) return false;
+      if (getCurCoopPoint()
+          != other.getCurCoopPoint()) return false;
       if (!getChapterListList()
           .equals(other.getChapterListList())) return false;
       if (getIsHaveProgress()
           != other.getIsHaveProgress()) return false;
-      if (getCurCoopPoint()
-          != other.getCurCoopPoint()) return false;
+      if (!getViewedChapterListList()
+          .equals(other.getViewedChapterListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -329,10 +333,8 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getViewedChapterListCount() > 0) {
-        hash = (37 * hash) + VIEWED_CHAPTER_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getViewedChapterListList().hashCode();
-      }
+      hash = (37 * hash) + CUR_COOP_POINT_FIELD_NUMBER;
+      hash = (53 * hash) + getCurCoopPoint();
       if (getChapterListCount() > 0) {
         hash = (37 * hash) + CHAPTER_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getChapterListList().hashCode();
@@ -340,8 +342,10 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       hash = (37 * hash) + IS_HAVE_PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsHaveProgress());
-      hash = (37 * hash) + CUR_COOP_POINT_FIELD_NUMBER;
-      hash = (53 * hash) + getCurCoopPoint();
+      if (getViewedChapterListCount() > 0) {
+        hash = (37 * hash) + VIEWED_CHAPTER_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getViewedChapterListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -440,6 +444,10 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 92
+     * </pre>
+     *
      * Protobuf type {@code CoopDataNotify}
      */
     public static final class Builder extends
@@ -473,7 +481,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        viewedChapterList_ = emptyIntList();
+        curCoopPoint_ = 0;
         if (chapterListBuilder_ == null) {
           chapterList_ = java.util.Collections.emptyList();
         } else {
@@ -482,7 +490,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         isHaveProgress_ = false;
-        curCoopPoint_ = 0;
+        viewedChapterList_ = emptyIntList();
         return this;
       }
 
@@ -530,14 +538,14 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.CoopDataNotifyOuterClass.CoopDataNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          viewedChapterList_.makeImmutable();
-          result.viewedChapterList_ = viewedChapterList_;
+          result.curCoopPoint_ = curCoopPoint_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isHaveProgress_ = isHaveProgress_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.curCoopPoint_ = curCoopPoint_;
+          viewedChapterList_.makeImmutable();
+          result.viewedChapterList_ = viewedChapterList_;
         }
       }
 
@@ -553,16 +561,8 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CoopDataNotifyOuterClass.CoopDataNotify other) {
         if (other == emu.grasscutter.net.proto.CoopDataNotifyOuterClass.CoopDataNotify.getDefaultInstance()) return this;
-        if (!other.viewedChapterList_.isEmpty()) {
-          if (viewedChapterList_.isEmpty()) {
-            viewedChapterList_ = other.viewedChapterList_;
-            viewedChapterList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureViewedChapterListIsMutable();
-            viewedChapterList_.addAll(other.viewedChapterList_);
-          }
-          onChanged();
+        if (other.getCurCoopPoint() != 0) {
+          setCurCoopPoint(other.getCurCoopPoint());
         }
         if (chapterListBuilder_ == null) {
           if (!other.chapterList_.isEmpty()) {
@@ -593,8 +593,16 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         if (other.getIsHaveProgress() != false) {
           setIsHaveProgress(other.getIsHaveProgress());
         }
-        if (other.getCurCoopPoint() != 0) {
-          setCurCoopPoint(other.getCurCoopPoint());
+        if (!other.viewedChapterList_.isEmpty()) {
+          if (viewedChapterList_.isEmpty()) {
+            viewedChapterList_ = other.viewedChapterList_;
+            viewedChapterList_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureViewedChapterListIsMutable();
+            viewedChapterList_.addAll(other.viewedChapterList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -620,33 +628,12 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 32: {
-                isHaveProgress_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 48: {
-                int v = input.readUInt32();
-                ensureViewedChapterListIsMutable();
-                viewedChapterList_.addInt(v);
-                break;
-              } // case 48
-              case 50: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureViewedChapterListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  viewedChapterList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 50
-              case 64: {
+              case 24: {
                 curCoopPoint_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 64
-              case 82: {
+              } // case 24
+              case 42: {
                 emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter m =
                     input.readMessage(
                         emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.parser(),
@@ -658,7 +645,28 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
                   chapterListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 42
+              case 48: {
+                isHaveProgress_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 120: {
+                int v = input.readUInt32();
+                ensureViewedChapterListIsMutable();
+                viewedChapterList_.addInt(v);
+                break;
+              } // case 120
+              case 122: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureViewedChapterListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  viewedChapterList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -676,86 +684,34 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList viewedChapterList_ = emptyIntList();
-      private void ensureViewedChapterListIsMutable() {
-        if (!viewedChapterList_.isModifiable()) {
-          viewedChapterList_ = makeMutableCopy(viewedChapterList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int curCoopPoint_ ;
       /**
-       * <code>repeated uint32 viewed_chapter_list = 6;</code>
-       * @return A list containing the viewedChapterList.
+       * <code>uint32 cur_coop_point = 3;</code>
+       * @return The curCoopPoint.
        */
-      public java.util.List<java.lang.Integer>
-          getViewedChapterListList() {
-        viewedChapterList_.makeImmutable();
-        return viewedChapterList_;
+      @java.lang.Override
+      public int getCurCoopPoint() {
+        return curCoopPoint_;
       }
       /**
-       * <code>repeated uint32 viewed_chapter_list = 6;</code>
-       * @return The count of viewedChapterList.
-       */
-      public int getViewedChapterListCount() {
-        return viewedChapterList_.size();
-      }
-      /**
-       * <code>repeated uint32 viewed_chapter_list = 6;</code>
-       * @param index The index of the element to return.
-       * @return The viewedChapterList at the given index.
-       */
-      public int getViewedChapterList(int index) {
-        return viewedChapterList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 viewed_chapter_list = 6;</code>
-       * @param index The index to set the value at.
-       * @param value The viewedChapterList to set.
+       * <code>uint32 cur_coop_point = 3;</code>
+       * @param value The curCoopPoint to set.
        * @return This builder for chaining.
        */
-      public Builder setViewedChapterList(
-          int index, int value) {
+      public Builder setCurCoopPoint(int value) {
 
-        ensureViewedChapterListIsMutable();
-        viewedChapterList_.setInt(index, value);
+        curCoopPoint_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 viewed_chapter_list = 6;</code>
-       * @param value The viewedChapterList to add.
+       * <code>uint32 cur_coop_point = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder addViewedChapterList(int value) {
-
-        ensureViewedChapterListIsMutable();
-        viewedChapterList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 viewed_chapter_list = 6;</code>
-       * @param values The viewedChapterList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllViewedChapterList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureViewedChapterListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, viewedChapterList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 viewed_chapter_list = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearViewedChapterList() {
-        viewedChapterList_ = emptyIntList();
+      public Builder clearCurCoopPoint() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        curCoopPoint_ = 0;
         onChanged();
         return this;
       }
@@ -773,7 +729,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
           emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter, emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.Builder, emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapterOrBuilder> chapterListBuilder_;
 
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> getChapterListList() {
         if (chapterListBuilder_ == null) {
@@ -783,7 +739,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public int getChapterListCount() {
         if (chapterListBuilder_ == null) {
@@ -793,7 +749,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter getChapterList(int index) {
         if (chapterListBuilder_ == null) {
@@ -803,7 +759,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public Builder setChapterList(
           int index, emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter value) {
@@ -818,7 +774,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public Builder setChapterList(
           int index, emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.Builder builderForValue) {
@@ -832,7 +788,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public Builder addChapterList(emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter value) {
         if (chapterListBuilder_ == null) {
@@ -846,7 +802,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public Builder addChapterList(
           int index, emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter value) {
@@ -861,7 +817,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public Builder addChapterList(
           emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.Builder builderForValue) {
@@ -875,7 +831,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public Builder addChapterList(
           int index, emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.Builder builderForValue) {
@@ -889,7 +845,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public Builder addAllChapterList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter> values) {
@@ -904,7 +860,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public Builder clearChapterList() {
         if (chapterListBuilder_ == null) {
@@ -917,7 +873,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public Builder removeChapterList(int index) {
         if (chapterListBuilder_ == null) {
@@ -930,14 +886,14 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.Builder getChapterListBuilder(
           int index) {
         return internalGetChapterListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapterOrBuilder getChapterListOrBuilder(
           int index) {
@@ -947,7 +903,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapterOrBuilder> 
            getChapterListOrBuilderList() {
@@ -958,14 +914,14 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.Builder addChapterListBuilder() {
         return internalGetChapterListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.getDefaultInstance());
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.Builder addChapterListBuilder(
           int index) {
@@ -973,7 +929,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
             index, emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.getDefaultInstance());
       }
       /**
-       * <code>repeated .CoopChapter chapter_list = 10;</code>
+       * <code>repeated .CoopChapter chapter_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.CoopChapterOuterClass.CoopChapter.Builder> 
            getChapterListBuilderList() {
@@ -996,7 +952,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
 
       private boolean isHaveProgress_ ;
       /**
-       * <code>bool is_have_progress = 4;</code>
+       * <code>bool is_have_progress = 6;</code>
        * @return The isHaveProgress.
        */
       @java.lang.Override
@@ -1004,7 +960,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return isHaveProgress_;
       }
       /**
-       * <code>bool is_have_progress = 4;</code>
+       * <code>bool is_have_progress = 6;</code>
        * @param value The isHaveProgress to set.
        * @return This builder for chaining.
        */
@@ -1016,7 +972,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>bool is_have_progress = 4;</code>
+       * <code>bool is_have_progress = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsHaveProgress() {
@@ -1026,34 +982,86 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private int curCoopPoint_ ;
-      /**
-       * <code>uint32 cur_coop_point = 8;</code>
-       * @return The curCoopPoint.
-       */
-      @java.lang.Override
-      public int getCurCoopPoint() {
-        return curCoopPoint_;
+      private com.google.protobuf.Internal.IntList viewedChapterList_ = emptyIntList();
+      private void ensureViewedChapterListIsMutable() {
+        if (!viewedChapterList_.isModifiable()) {
+          viewedChapterList_ = makeMutableCopy(viewedChapterList_);
+        }
+        bitField0_ |= 0x00000008;
       }
       /**
-       * <code>uint32 cur_coop_point = 8;</code>
-       * @param value The curCoopPoint to set.
+       * <code>repeated uint32 viewed_chapter_list = 15;</code>
+       * @return A list containing the viewedChapterList.
+       */
+      public java.util.List<java.lang.Integer>
+          getViewedChapterListList() {
+        viewedChapterList_.makeImmutable();
+        return viewedChapterList_;
+      }
+      /**
+       * <code>repeated uint32 viewed_chapter_list = 15;</code>
+       * @return The count of viewedChapterList.
+       */
+      public int getViewedChapterListCount() {
+        return viewedChapterList_.size();
+      }
+      /**
+       * <code>repeated uint32 viewed_chapter_list = 15;</code>
+       * @param index The index of the element to return.
+       * @return The viewedChapterList at the given index.
+       */
+      public int getViewedChapterList(int index) {
+        return viewedChapterList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 viewed_chapter_list = 15;</code>
+       * @param index The index to set the value at.
+       * @param value The viewedChapterList to set.
        * @return This builder for chaining.
        */
-      public Builder setCurCoopPoint(int value) {
+      public Builder setViewedChapterList(
+          int index, int value) {
 
-        curCoopPoint_ = value;
+        ensureViewedChapterListIsMutable();
+        viewedChapterList_.setInt(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cur_coop_point = 8;</code>
+       * <code>repeated uint32 viewed_chapter_list = 15;</code>
+       * @param value The viewedChapterList to add.
        * @return This builder for chaining.
        */
-      public Builder clearCurCoopPoint() {
+      public Builder addViewedChapterList(int value) {
+
+        ensureViewedChapterListIsMutable();
+        viewedChapterList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 viewed_chapter_list = 15;</code>
+       * @param values The viewedChapterList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllViewedChapterList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureViewedChapterListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, viewedChapterList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 viewed_chapter_list = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearViewedChapterList() {
+        viewedChapterList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
-        curCoopPoint_ = 0;
         onChanged();
         return this;
       }
@@ -1124,10 +1132,10 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024CoopDataNotify.proto\032\021CoopChapter.prot" +
-      "o\"\203\001\n\016CoopDataNotify\022\033\n\023viewed_chapter_l" +
-      "ist\030\006 \003(\r\022\"\n\014chapter_list\030\n \003(\0132\014.CoopCh" +
-      "apter\022\030\n\020is_have_progress\030\004 \001(\010\022\026\n\016cur_c" +
-      "oop_point\030\010 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "o\"\203\001\n\016CoopDataNotify\022\026\n\016cur_coop_point\030\003" +
+      " \001(\r\022\"\n\014chapter_list\030\005 \003(\0132\014.CoopChapter" +
+      "\022\030\n\020is_have_progress\030\006 \001(\010\022\033\n\023viewed_cha" +
+      "pter_list\030\017 \003(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1140,7 +1148,7 @@ public final class CoopDataNotifyOuterClass extends com.google.protobuf.Generate
     internal_static_CoopDataNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CoopDataNotify_descriptor,
-        new java.lang.String[] { "ViewedChapterList", "ChapterList", "IsHaveProgress", "CurCoopPoint", });
+        new java.lang.String[] { "CurCoopPoint", "ChapterList", "IsHaveProgress", "ViewedChapterList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.CoopChapterOuterClass.getDescriptor();
   }

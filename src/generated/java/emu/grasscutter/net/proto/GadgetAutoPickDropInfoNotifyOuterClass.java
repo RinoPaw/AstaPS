@@ -31,54 +31,58 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> 
         getItemListList();
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     emu.grasscutter.net.proto.ItemOuterClass.Item getItemList(int index);
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemListOrBuilder(
         int index);
 
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem> 
         getChestExtraItemListList();
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem getChestExtraItemList(int index);
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     int getChestExtraItemListCount();
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItemOrBuilder> 
         getChestExtraItemListOrBuilderList();
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItemOrBuilder getChestExtraItemListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 24560
+   * </pre>
+   *
    * Protobuf type {@code GadgetAutoPickDropInfoNotify}
    */
   public static final class GadgetAutoPickDropInfoNotify extends
@@ -122,18 +126,18 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
               emu.grasscutter.net.proto.GadgetAutoPickDropInfoNotifyOuterClass.GadgetAutoPickDropInfoNotify.class, emu.grasscutter.net.proto.GadgetAutoPickDropInfoNotifyOuterClass.GadgetAutoPickDropInfoNotify.Builder.class);
     }
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 9;
+    public static final int ITEM_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> itemList_;
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
@@ -141,21 +145,21 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
       return itemList_;
     }
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemOuterClass.Item getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .Item item_list = 9;</code>
+     * <code>repeated .Item item_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemListOrBuilder(
@@ -163,18 +167,18 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
       return itemList_.get(index);
     }
 
-    public static final int _CHEST_EXTRA_ITEM_LIST_FIELD_NUMBER = 8;
+    public static final int _CHEST_EXTRA_ITEM_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem> ChestExtraItemList_;
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem> getChestExtraItemListList() {
       return ChestExtraItemList_;
     }
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItemOrBuilder> 
@@ -182,21 +186,21 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
       return ChestExtraItemList_;
     }
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     @java.lang.Override
     public int getChestExtraItemListCount() {
       return ChestExtraItemList_.size();
     }
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem getChestExtraItemList(int index) {
       return ChestExtraItemList_.get(index);
     }
     /**
-     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+     * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItemOrBuilder getChestExtraItemListOrBuilder(
@@ -218,11 +222,11 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < ChestExtraItemList_.size(); i++) {
-        output.writeMessage(8, ChestExtraItemList_.get(i));
-      }
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(9, itemList_.get(i));
+        output.writeMessage(2, itemList_.get(i));
+      }
+      for (int i = 0; i < ChestExtraItemList_.size(); i++) {
+        output.writeMessage(13, ChestExtraItemList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -230,19 +234,19 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
       int size = 0;
 
           {
-            final int count = ChestExtraItemList_.size();
+            final int count = itemList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(ChestExtraItemList_.get(i));
+                .computeMessageSizeNoTag(itemList_.get(i));
             }
             size += 1 * count;
           }
 
           {
-            final int count = itemList_.size();
+            final int count = ChestExtraItemList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(itemList_.get(i));
+                .computeMessageSizeNoTag(ChestExtraItemList_.get(i));
             }
             size += 1 * count;
           }
@@ -391,6 +395,10 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24560
+     * </pre>
+     *
      * Protobuf type {@code GadgetAutoPickDropInfoNotify}
      */
     public static final class Builder extends
@@ -583,20 +591,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 66: {
-                emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.parser(),
-                        extensionRegistry);
-                if (ChestExtraItemListBuilder_ == null) {
-                  ensureChestExtraItemListIsMutable();
-                  ChestExtraItemList_.add(m);
-                } else {
-                  ChestExtraItemListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 66
-              case 74: {
+              case 18: {
                 emu.grasscutter.net.proto.ItemOuterClass.Item m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemOuterClass.Item.parser(),
@@ -608,7 +603,20 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 18
+              case 106: {
+                emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.parser(),
+                        extensionRegistry);
+                if (ChestExtraItemListBuilder_ == null) {
+                  ensureChestExtraItemListIsMutable();
+                  ChestExtraItemList_.add(m);
+                } else {
+                  ChestExtraItemListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -639,7 +647,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
           emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -649,7 +657,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -659,7 +667,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -669,7 +677,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemOuterClass.Item value) {
@@ -684,7 +692,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
@@ -698,7 +706,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemOuterClass.Item value) {
         if (itemListBuilder_ == null) {
@@ -712,7 +720,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemOuterClass.Item value) {
@@ -727,7 +735,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
@@ -741,7 +749,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
@@ -755,7 +763,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemOuterClass.Item> values) {
@@ -770,7 +778,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -783,7 +791,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -796,14 +804,14 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemListOrBuilder(
           int index) {
@@ -813,7 +821,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
            getItemListOrBuilderList() {
@@ -824,14 +832,14 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance());
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder addItemListBuilder(
           int index) {
@@ -839,7 +847,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
             index, emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance());
       }
       /**
-       * <code>repeated .Item item_list = 9;</code>
+       * <code>repeated .Item item_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item.Builder> 
            getItemListBuilderList() {
@@ -873,7 +881,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
           emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem, emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.Builder, emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItemOrBuilder> ChestExtraItemListBuilder_;
 
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem> getChestExtraItemListList() {
         if (ChestExtraItemListBuilder_ == null) {
@@ -883,7 +891,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public int getChestExtraItemListCount() {
         if (ChestExtraItemListBuilder_ == null) {
@@ -893,7 +901,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem getChestExtraItemList(int index) {
         if (ChestExtraItemListBuilder_ == null) {
@@ -903,7 +911,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public Builder setChestExtraItemList(
           int index, emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem value) {
@@ -918,7 +926,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public Builder setChestExtraItemList(
           int index, emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.Builder builderForValue) {
@@ -932,7 +940,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public Builder addChestExtraItemList(emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem value) {
         if (ChestExtraItemListBuilder_ == null) {
@@ -946,7 +954,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public Builder addChestExtraItemList(
           int index, emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem value) {
@@ -961,7 +969,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public Builder addChestExtraItemList(
           emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.Builder builderForValue) {
@@ -975,7 +983,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public Builder addChestExtraItemList(
           int index, emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.Builder builderForValue) {
@@ -989,7 +997,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public Builder addAllChestExtraItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem> values) {
@@ -1004,7 +1012,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public Builder clearChestExtraItemList() {
         if (ChestExtraItemListBuilder_ == null) {
@@ -1017,7 +1025,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public Builder removeChestExtraItemList(int index) {
         if (ChestExtraItemListBuilder_ == null) {
@@ -1030,14 +1038,14 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.Builder getChestExtraItemListBuilder(
           int index) {
         return internalGetChestExtraItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItemOrBuilder getChestExtraItemListOrBuilder(
           int index) {
@@ -1047,7 +1055,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItemOrBuilder> 
            getChestExtraItemListOrBuilderList() {
@@ -1058,14 +1066,14 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.Builder addChestExtraItemListBuilder() {
         return internalGetChestExtraItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.Builder addChestExtraItemListBuilder(
           int index) {
@@ -1073,7 +1081,7 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
             index, emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 8;</code>
+       * <code>repeated ._ChestExtraItem _chest_extra_item_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ChestExtraItem._ChestExtraItem.Builder> 
            getChestExtraItemListBuilderList() {
@@ -1161,8 +1169,8 @@ public final class GadgetAutoPickDropInfoNotifyOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"GadgetAutoPickDropInfoNotify.proto\032\nIt" +
       "em.proto\032\025_ChestExtraItem.proto\"j\n\034Gadge" +
-      "tAutoPickDropInfoNotify\022\030\n\titem_list\030\t \003" +
-      "(\0132\005.Item\0220\n\026_chest_extra_item_list\030\010 \003(" +
+      "tAutoPickDropInfoNotify\022\030\n\titem_list\030\002 \003" +
+      "(\0132\005.Item\0220\n\026_chest_extra_item_list\030\r \003(" +
       "\0132\020._ChestExtraItemB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };

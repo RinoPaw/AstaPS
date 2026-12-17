@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HuntingPair.proto";
+
+// CmdId: 28390
+message HuntingGiveUpReq {
+  HuntingPair hunting_pair = 13;
+}

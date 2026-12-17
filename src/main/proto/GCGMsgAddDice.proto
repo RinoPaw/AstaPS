@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGDiceSideType.proto";
+import "GCGReason.proto";
+
+message GCGMsgAddDice {
+  map<uint32, GCGDiceSideType> BDKKMJKODIO = 1;
+  uint32 controller_id = 3;
+  map<uint32, GCGDiceSideType> IMMMHFJNBDB = 7;
+  int32 change_count = 11;
+  GCGReason reason = 13;
+}

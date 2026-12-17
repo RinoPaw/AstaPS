@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DDLEMNAJEAL.proto";
+import "IMKEKOAKBLD.proto";
+
+message BeyondUiCustomButtonStyleConfig {
+  int32 style_type = 1;
+  IMKEKOAKBLD DHBCMDMDNAA = 2;
+  DDLEMNAJEAL NCGGHPHDGNO = 3;
+  uint32 data_version = 4;
+}

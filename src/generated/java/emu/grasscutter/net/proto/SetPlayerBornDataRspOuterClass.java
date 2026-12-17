@@ -37,6 +37,10 @@ public final class SetPlayerBornDataRspOuterClass extends com.google.protobuf.Ge
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 1352
+   * </pre>
+   *
    * Protobuf type {@code SetPlayerBornDataRsp}
    */
   public static final class SetPlayerBornDataRsp extends
@@ -251,6 +255,10 @@ public final class SetPlayerBornDataRspOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1352
+     * </pre>
+     *
      * Protobuf type {@code SetPlayerBornDataRsp}
      */
     public static final class Builder extends

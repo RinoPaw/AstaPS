@@ -31,16 +31,16 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 GPCEEMPGCGO = 20000;</code>
-     * @return The gPCEEMPGCGO.
+     * <code>uint32 POIPJAAOACE = 6;</code>
+     * @return The pOIPJAAOACE.
      */
-    int getGPCEEMPGCGO();
+    int getPOIPJAAOACE();
 
     /**
-     * <code>uint32 LDNJNMPHLFD = 20001;</code>
-     * @return The lDNJNMPHLFD.
+     * <code>uint32 GANGHLOEFEP = 12;</code>
+     * @return The gANGHLOEFEP.
      */
-    int getLDNJNMPHLFD();
+    int getGANGHLOEFEP();
   }
   /**
    * Protobuf type {@code StrengthenPointData}
@@ -84,26 +84,26 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData.class, emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData.Builder.class);
     }
 
-    public static final int GPCEEMPGCGO_FIELD_NUMBER = 20000;
-    private int gPCEEMPGCGO_ = 0;
+    public static final int POIPJAAOACE_FIELD_NUMBER = 6;
+    private int pOIPJAAOACE_ = 0;
     /**
-     * <code>uint32 GPCEEMPGCGO = 20000;</code>
-     * @return The gPCEEMPGCGO.
+     * <code>uint32 POIPJAAOACE = 6;</code>
+     * @return The pOIPJAAOACE.
      */
     @java.lang.Override
-    public int getGPCEEMPGCGO() {
-      return gPCEEMPGCGO_;
+    public int getPOIPJAAOACE() {
+      return pOIPJAAOACE_;
     }
 
-    public static final int LDNJNMPHLFD_FIELD_NUMBER = 20001;
-    private int lDNJNMPHLFD_ = 0;
+    public static final int GANGHLOEFEP_FIELD_NUMBER = 12;
+    private int gANGHLOEFEP_ = 0;
     /**
-     * <code>uint32 LDNJNMPHLFD = 20001;</code>
-     * @return The lDNJNMPHLFD.
+     * <code>uint32 GANGHLOEFEP = 12;</code>
+     * @return The gANGHLOEFEP.
      */
     @java.lang.Override
-    public int getLDNJNMPHLFD() {
-      return lDNJNMPHLFD_;
+    public int getGANGHLOEFEP() {
+      return gANGHLOEFEP_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (gPCEEMPGCGO_ != 0) {
-        output.writeUInt32(20000, gPCEEMPGCGO_);
+      if (pOIPJAAOACE_ != 0) {
+        output.writeUInt32(6, pOIPJAAOACE_);
       }
-      if (lDNJNMPHLFD_ != 0) {
-        output.writeUInt32(20001, lDNJNMPHLFD_);
+      if (gANGHLOEFEP_ != 0) {
+        output.writeUInt32(12, gANGHLOEFEP_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (gPCEEMPGCGO_ != 0) {
+      if (pOIPJAAOACE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, gPCEEMPGCGO_);
+          .computeUInt32Size(6, pOIPJAAOACE_);
       }
-      if (lDNJNMPHLFD_ != 0) {
+      if (gANGHLOEFEP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, lDNJNMPHLFD_);
+          .computeUInt32Size(12, gANGHLOEFEP_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData other = (emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData) obj;
 
-      if (getGPCEEMPGCGO()
-          != other.getGPCEEMPGCGO()) return false;
-      if (getLDNJNMPHLFD()
-          != other.getLDNJNMPHLFD()) return false;
+      if (getPOIPJAAOACE()
+          != other.getPOIPJAAOACE()) return false;
+      if (getGANGHLOEFEP()
+          != other.getGANGHLOEFEP()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + GPCEEMPGCGO_FIELD_NUMBER;
-      hash = (53 * hash) + getGPCEEMPGCGO();
-      hash = (37 * hash) + LDNJNMPHLFD_FIELD_NUMBER;
-      hash = (53 * hash) + getLDNJNMPHLFD();
+      hash = (37 * hash) + POIPJAAOACE_FIELD_NUMBER;
+      hash = (53 * hash) + getPOIPJAAOACE();
+      hash = (37 * hash) + GANGHLOEFEP_FIELD_NUMBER;
+      hash = (53 * hash) + getGANGHLOEFEP();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gPCEEMPGCGO_ = 0;
-        lDNJNMPHLFD_ = 0;
+        pOIPJAAOACE_ = 0;
+        gANGHLOEFEP_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.gPCEEMPGCGO_ = gPCEEMPGCGO_;
+          result.pOIPJAAOACE_ = pOIPJAAOACE_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lDNJNMPHLFD_ = lDNJNMPHLFD_;
+          result.gANGHLOEFEP_ = gANGHLOEFEP_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData other) {
         if (other == emu.grasscutter.net.proto.StrengthenPointDataOuterClass.StrengthenPointData.getDefaultInstance()) return this;
-        if (other.getGPCEEMPGCGO() != 0) {
-          setGPCEEMPGCGO(other.getGPCEEMPGCGO());
+        if (other.getPOIPJAAOACE() != 0) {
+          setPOIPJAAOACE(other.getPOIPJAAOACE());
         }
-        if (other.getLDNJNMPHLFD() != 0) {
-          setLDNJNMPHLFD(other.getLDNJNMPHLFD());
+        if (other.getGANGHLOEFEP() != 0) {
+          setGANGHLOEFEP(other.getGANGHLOEFEP());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +397,16 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                gPCEEMPGCGO_ = input.readUInt32();
+              case 48: {
+                pOIPJAAOACE_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                lDNJNMPHLFD_ = input.readUInt32();
+              } // case 48
+              case 96: {
+                gANGHLOEFEP_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,66 +424,66 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private int gPCEEMPGCGO_ ;
+      private int pOIPJAAOACE_ ;
       /**
-       * <code>uint32 GPCEEMPGCGO = 20000;</code>
-       * @return The gPCEEMPGCGO.
+       * <code>uint32 POIPJAAOACE = 6;</code>
+       * @return The pOIPJAAOACE.
        */
       @java.lang.Override
-      public int getGPCEEMPGCGO() {
-        return gPCEEMPGCGO_;
+      public int getPOIPJAAOACE() {
+        return pOIPJAAOACE_;
       }
       /**
-       * <code>uint32 GPCEEMPGCGO = 20000;</code>
-       * @param value The gPCEEMPGCGO to set.
+       * <code>uint32 POIPJAAOACE = 6;</code>
+       * @param value The pOIPJAAOACE to set.
        * @return This builder for chaining.
        */
-      public Builder setGPCEEMPGCGO(int value) {
+      public Builder setPOIPJAAOACE(int value) {
 
-        gPCEEMPGCGO_ = value;
+        pOIPJAAOACE_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 GPCEEMPGCGO = 20000;</code>
+       * <code>uint32 POIPJAAOACE = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGPCEEMPGCGO() {
+      public Builder clearPOIPJAAOACE() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        gPCEEMPGCGO_ = 0;
+        pOIPJAAOACE_ = 0;
         onChanged();
         return this;
       }
 
-      private int lDNJNMPHLFD_ ;
+      private int gANGHLOEFEP_ ;
       /**
-       * <code>uint32 LDNJNMPHLFD = 20001;</code>
-       * @return The lDNJNMPHLFD.
+       * <code>uint32 GANGHLOEFEP = 12;</code>
+       * @return The gANGHLOEFEP.
        */
       @java.lang.Override
-      public int getLDNJNMPHLFD() {
-        return lDNJNMPHLFD_;
+      public int getGANGHLOEFEP() {
+        return gANGHLOEFEP_;
       }
       /**
-       * <code>uint32 LDNJNMPHLFD = 20001;</code>
-       * @param value The lDNJNMPHLFD to set.
+       * <code>uint32 GANGHLOEFEP = 12;</code>
+       * @param value The gANGHLOEFEP to set.
        * @return This builder for chaining.
        */
-      public Builder setLDNJNMPHLFD(int value) {
+      public Builder setGANGHLOEFEP(int value) {
 
-        lDNJNMPHLFD_ = value;
+        gANGHLOEFEP_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 LDNJNMPHLFD = 20001;</code>
+       * <code>uint32 GANGHLOEFEP = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLDNJNMPHLFD() {
+      public Builder clearGANGHLOEFEP() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        lDNJNMPHLFD_ = 0;
+        gANGHLOEFEP_ = 0;
         onChanged();
         return this;
       }
@@ -553,10 +553,10 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\031StrengthenPointData.proto\"C\n\023Strengthe" +
-      "nPointData\022\025\n\013GPCEEMPGCGO\030\240\234\001 \001(\r\022\025\n\013LDN" +
-      "JNMPHLFD\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\031StrengthenPointData.proto\"?\n\023Strengthe" +
+      "nPointData\022\023\n\013POIPJAAOACE\030\006 \001(\r\022\023\n\013GANGH" +
+      "LOEFEP\030\014 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -567,7 +567,7 @@ public final class StrengthenPointDataOuterClass extends com.google.protobuf.Gen
     internal_static_StrengthenPointData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_StrengthenPointData_descriptor,
-        new java.lang.String[] { "GPCEEMPGCGO", "LDNJNMPHLFD", });
+        new java.lang.String[] { "POIPJAAOACE", "GANGHLOEFEP", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

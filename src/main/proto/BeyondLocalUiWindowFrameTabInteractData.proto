@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiVector2Data.proto";
+
+message BeyondLocalUiWindowFrameTabInteractData {
+  bool IBDBOHAGOHJ = 501;
+  BeyondLocalUiVector2Data KOAJKPOBDID = 502;
+  BeyondLocalUiVector2Data PNHPKABBAFH = 503;
+  bool CNFEMNGIMAI = 504;
+  BeyondLocalUiVector2Data LCNDHPONIEJ = 505;
+  BeyondLocalUiVector2Data JBAGMNJMGAE = 506;
+  uint32 click_audio = 507;
+  int32 KJECCIADLKB = 508;
+  int32 CKCDPBCCCCD = 509;
+  bool BDPOEEFCJDO = 510;
+}

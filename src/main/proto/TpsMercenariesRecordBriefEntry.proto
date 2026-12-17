@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TpsMercenariesRecordBrief.proto";
+
+message TpsMercenariesRecordBriefEntry {
+  string ALOFKAHKKMJ = 1;
+  int64 AFOGJMAIJNC = 2;
+  repeated uint32 uid_list = 3;
+  oneof detail {
+    _TpsMercenariesRecordBrief tps_mercenaries_record_brief = 1001;
+  }
+}

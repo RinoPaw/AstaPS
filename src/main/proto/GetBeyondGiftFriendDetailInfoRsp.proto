@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondGachaGiftInfo.proto";
+import "_BeyondGiftType.proto";
+import "_BeyondShopGiftInfo.proto";
+
+// CmdId: 78
+message GetBeyondGiftFriendDetailInfoRsp {
+  _BeyondGiftType _beyond_gift_type = 1;
+  bool CCFFBGIAAOG = 2;
+  uint32 BCJKJCHGCHE = 5;
+  uint32 LHKCLNEGCOK = 6;
+  uint32 goods_id = 11;
+  int32 retcode = 14;
+  uint32 _beyond_gacha_type = 15;
+  oneof detail {
+    _BeyondShopGiftInfo beyond_shop_gift_info = 401;
+    _BeyondGachaGiftInfo beyond_gacha_gift_info = 1359;
+  }
+}

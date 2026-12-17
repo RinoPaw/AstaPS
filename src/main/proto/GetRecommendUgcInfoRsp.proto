@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UgcRecommendMusicInfo.proto";
+import "UgcType.proto";
+import "_LanV5Card.proto";
+import "_UgcRecordBriefInfo.proto";
+
+// CmdId: 26939
+message GetRecommendUgcInfoRsp {
+  UgcType ugc_type = 4;
+  int32 retcode = 7;
+  repeated _UgcRecordBriefInfo record_brief_info_list = 15;
+  oneof detail {
+    _LanV5Card lan_v5_card = 10;
+    UgcRecommendMusicInfo music_info = 12;
+  }
+}

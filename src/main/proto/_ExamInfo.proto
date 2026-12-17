@@ -2,15 +2,15 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "FGJFGPAPOHE.proto";
+import "NIOAGEJFLBE.proto";
 
 message _ExamInfo {
-  repeated uint32 CKBLJCHDKPO = 20000;
-  repeated uint32 npc_id_list = 9;
-  uint32 FCOJGHNMIKK = 20001;
-  FGJFGPAPOHE BHHGGMIGHHL = 13;
-  uint32 id = 8;
-  uint32 GCKDBLEMLNM = 3;
-  bool LKIIDNBEBIM = 14;
-  bool LBIEHJGLEFK = 20005;
+  uint32 FDGCEIHCLAE = 1;
+  repeated uint32 HNKNPOMDGLK = 3;
+  repeated uint32 npc_id_list = 4;
+  bool AJNKBGOCHAL = 5;
+  uint32 ENMJGOECBHJ = 6;
+  uint32 id = 12;
+  NIOAGEJFLBE AMNPJBHDNOL = 13;
+  bool ECBKNGGJMEP = 14;
 }

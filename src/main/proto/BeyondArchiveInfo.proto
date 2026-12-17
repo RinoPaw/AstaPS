@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondArchive.proto";
+import "CBKGNJLCLKM.proto";
+import "FDEKCOBHMBL.proto";
+import "KHLMAJNAGME.proto";
+
+message BeyondArchiveInfo {
+  CBKGNJLCLKM DNPBKEJLIOI = 2;
+  FDEKCOBHMBL NEKBNPJHJPA = 6;
+  uint64 guid = 7;
+  BeyondArchive archive_state = 8;
+  KHLMAJNAGME NMHCNPHLNFJ = 11;
+  uint32 IACALEJMMAJ = 12;
+}

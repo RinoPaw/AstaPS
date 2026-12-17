@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 7339
+message GCGInviteGuestBattleReq {
+  uint32 festival_mode_type = 3;
+  uint32 uid = 10;
+}

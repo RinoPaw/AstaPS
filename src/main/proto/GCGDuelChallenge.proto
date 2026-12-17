@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message GCGDuelChallenge {
+  uint32 total_progress = 1;
+  uint32 cur_progress = 3;
+  uint32 challenge_id = 12;
+}

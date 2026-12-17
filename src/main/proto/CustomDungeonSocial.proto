@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message CustomDungeonSocial {
+  uint32 play_num = 2;
+  uint32 KLDKGMBNALB = 5;
+  uint32 LOEJHKODDGK = 9;
+  uint32 like_num = 10;
+}

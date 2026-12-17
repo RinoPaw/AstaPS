@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 21377
 message UnlockAvatarTalentReq {
-  uint64 avatar_guid = 5;
-  uint32 talent_id = 7;
+  uint32 talent_id = 2;
+  uint64 avatar_guid = 12;
 }

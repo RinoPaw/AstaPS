@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+
+message MBPDKKIPLEF {
+  int32 JEMKFGFJJNG = 1;
+  BeyondEnumType status = 2;
+}

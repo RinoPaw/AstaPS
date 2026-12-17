@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28754
 message DungeonShowReminderNotify {
-  uint32 reminder_id = 15;
+  uint32 reminder_id = 8;
 }

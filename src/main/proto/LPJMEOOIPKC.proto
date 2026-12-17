@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EPHDJPNHNHG.proto";
+import "Uint32Pair.proto";
+
+message LPJMEOOIPKC {
+  repeated EPHDJPNHNHG GNGPEGENLCN = 4;
+  uint32 hp = 8;
+  Uint32Pair progress = 9;
+  uint32 FHBPEEFOPHB = 12;
+  uint32 max_hp = 13;
+}

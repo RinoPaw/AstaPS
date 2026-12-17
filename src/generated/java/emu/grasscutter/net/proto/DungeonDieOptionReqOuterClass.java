@@ -31,23 +31,27 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_quit_immediately = 3;</code>
+     * <code>bool is_quit_immediately = 10;</code>
      * @return The isQuitImmediately.
      */
     boolean getIsQuitImmediately();
 
     /**
-     * <code>.PlayerDieOption die_option = 12;</code>
+     * <code>.PlayerDieOption die_option = 13;</code>
      * @return The enum numeric value on the wire for dieOption.
      */
     int getDieOptionValue();
     /**
-     * <code>.PlayerDieOption die_option = 12;</code>
+     * <code>.PlayerDieOption die_option = 13;</code>
      * @return The dieOption.
      */
     emu.grasscutter.net.proto.PlayerDieOptionOuterClass.PlayerDieOption getDieOption();
   }
   /**
+   * <pre>
+   * CmdId: 4013
+   * </pre>
+   *
    * Protobuf type {@code DungeonDieOptionReq}
    */
   public static final class DungeonDieOptionReq extends
@@ -90,10 +94,10 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.DungeonDieOptionReqOuterClass.DungeonDieOptionReq.class, emu.grasscutter.net.proto.DungeonDieOptionReqOuterClass.DungeonDieOptionReq.Builder.class);
     }
 
-    public static final int IS_QUIT_IMMEDIATELY_FIELD_NUMBER = 3;
+    public static final int IS_QUIT_IMMEDIATELY_FIELD_NUMBER = 10;
     private boolean isQuitImmediately_ = false;
     /**
-     * <code>bool is_quit_immediately = 3;</code>
+     * <code>bool is_quit_immediately = 10;</code>
      * @return The isQuitImmediately.
      */
     @java.lang.Override
@@ -101,17 +105,17 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
       return isQuitImmediately_;
     }
 
-    public static final int DIE_OPTION_FIELD_NUMBER = 12;
+    public static final int DIE_OPTION_FIELD_NUMBER = 13;
     private int dieOption_ = 0;
     /**
-     * <code>.PlayerDieOption die_option = 12;</code>
+     * <code>.PlayerDieOption die_option = 13;</code>
      * @return The enum numeric value on the wire for dieOption.
      */
     @java.lang.Override public int getDieOptionValue() {
       return dieOption_;
     }
     /**
-     * <code>.PlayerDieOption die_option = 12;</code>
+     * <code>.PlayerDieOption die_option = 13;</code>
      * @return The dieOption.
      */
     @java.lang.Override public emu.grasscutter.net.proto.PlayerDieOptionOuterClass.PlayerDieOption getDieOption() {
@@ -134,10 +138,10 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isQuitImmediately_ != false) {
-        output.writeBool(3, isQuitImmediately_);
+        output.writeBool(10, isQuitImmediately_);
       }
       if (dieOption_ != emu.grasscutter.net.proto.PlayerDieOptionOuterClass.PlayerDieOption.PlayerDieOption_DIE_OPT_NONE.getNumber()) {
-        output.writeEnum(12, dieOption_);
+        output.writeEnum(13, dieOption_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -145,11 +149,11 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (isQuitImmediately_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isQuitImmediately_);
+          .computeBoolSize(10, isQuitImmediately_);
       }
       if (dieOption_ != emu.grasscutter.net.proto.PlayerDieOptionOuterClass.PlayerDieOption.PlayerDieOption_DIE_OPT_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(12, dieOption_);
+          .computeEnumSize(13, dieOption_);
       }
       return size;
     }
@@ -292,6 +296,10 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4013
+     * </pre>
+     *
      * Protobuf type {@code DungeonDieOptionReq}
      */
     public static final class Builder extends
@@ -410,16 +418,16 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 80: {
                 isQuitImmediately_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 96: {
+              } // case 80
+              case 104: {
                 dieOption_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -439,7 +447,7 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
 
       private boolean isQuitImmediately_ ;
       /**
-       * <code>bool is_quit_immediately = 3;</code>
+       * <code>bool is_quit_immediately = 10;</code>
        * @return The isQuitImmediately.
        */
       @java.lang.Override
@@ -447,7 +455,7 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
         return isQuitImmediately_;
       }
       /**
-       * <code>bool is_quit_immediately = 3;</code>
+       * <code>bool is_quit_immediately = 10;</code>
        * @param value The isQuitImmediately to set.
        * @return This builder for chaining.
        */
@@ -459,7 +467,7 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>bool is_quit_immediately = 3;</code>
+       * <code>bool is_quit_immediately = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsQuitImmediately() {
@@ -471,14 +479,14 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
 
       private int dieOption_ = 0;
       /**
-       * <code>.PlayerDieOption die_option = 12;</code>
+       * <code>.PlayerDieOption die_option = 13;</code>
        * @return The enum numeric value on the wire for dieOption.
        */
       @java.lang.Override public int getDieOptionValue() {
         return dieOption_;
       }
       /**
-       * <code>.PlayerDieOption die_option = 12;</code>
+       * <code>.PlayerDieOption die_option = 13;</code>
        * @param value The enum numeric value on the wire for dieOption to set.
        * @return This builder for chaining.
        */
@@ -489,7 +497,7 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.PlayerDieOption die_option = 12;</code>
+       * <code>.PlayerDieOption die_option = 13;</code>
        * @return The dieOption.
        */
       @java.lang.Override
@@ -498,7 +506,7 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
         return result == null ? emu.grasscutter.net.proto.PlayerDieOptionOuterClass.PlayerDieOption.UNRECOGNIZED : result;
       }
       /**
-       * <code>.PlayerDieOption die_option = 12;</code>
+       * <code>.PlayerDieOption die_option = 13;</code>
        * @param value The dieOption to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -511,7 +519,7 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.PlayerDieOption die_option = 12;</code>
+       * <code>.PlayerDieOption die_option = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearDieOption() {
@@ -588,7 +596,7 @@ public final class DungeonDieOptionReqOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031DungeonDieOptionReq.proto\032\025PlayerDieOp" +
       "tion.proto\"X\n\023DungeonDieOptionReq\022\033\n\023is_" +
-      "quit_immediately\030\003 \001(\010\022$\n\ndie_option\030\014 \001" +
+      "quit_immediately\030\n \001(\010\022$\n\ndie_option\030\r \001" +
       "(\0162\020.PlayerDieOptionB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };

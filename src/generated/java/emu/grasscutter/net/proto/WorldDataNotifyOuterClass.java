@@ -65,6 +65,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue);
         int key);
   }
   /**
+   * <pre>
+   * CmdId: 9685
+   * </pre>
+   *
    * Protobuf type {@code WorldDataNotify}
    */
   public static final class WorldDataNotify extends
@@ -370,6 +374,10 @@ emu.grasscutter.net.proto.PropValueOuterClass.PropValue defaultValue) {
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9685
+     * </pre>
+     *
      * Protobuf type {@code WorldDataNotify}
      */
     public static final class Builder extends

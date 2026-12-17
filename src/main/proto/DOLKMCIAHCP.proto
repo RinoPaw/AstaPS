@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UintArray.proto";
+
+message DOLKMCIAHCP {
+  uint32 type = 6;
+  uint32 controller_id = 8;
+  uint32 id = 11;
+  bool FODIEBAAPHC = 15;
+  oneof detail {
+    uint32 uint_value = 3;
+    _UintArray uint_array = 12;
+  }
+}

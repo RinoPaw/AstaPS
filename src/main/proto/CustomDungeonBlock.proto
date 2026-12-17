@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message CustomDungeonBlock {
+  uint32 block_id = 6;
+  Vector rot = 8;
+  uint32 guid = 12;
+  Vector pos = 13;
+}

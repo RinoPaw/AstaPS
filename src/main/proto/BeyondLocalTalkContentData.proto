@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiTextContentData.proto";
+
+message BeyondLocalTalkContentData {
+  string name = 501;
+  int32 font_size = 502;
+  BeyondLocalUiTextContentData content = 503;
+  float duration = 504;
+  int32 index = 601;
+}

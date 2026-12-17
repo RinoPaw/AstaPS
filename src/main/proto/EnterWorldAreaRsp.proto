@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 20808
 message EnterWorldAreaRsp {
-  uint32 area_type = 5;
-  uint32 area_id = 12;
-  int32 retcode = 3;
+  uint32 area_id = 3;
+  int32 retcode = 7;
+  uint32 area_type = 12;
 }

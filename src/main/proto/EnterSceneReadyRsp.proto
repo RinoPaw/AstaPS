@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 4095
 message EnterSceneReadyRsp {
-  int32 retcode = 12;
-  uint32 enter_scene_token = 2;
+  int32 retcode = 4;
+  uint32 enter_scene_token = 12;
 }

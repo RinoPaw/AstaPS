@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+
+message BeyondMPActionTriggerAttackEventPanelTargetSelect {
+  BeyondEnumType target_type = 1;
+  BeyondEnumType check_hit_layer_type = 2;
+  BeyondEnumType trigger_type = 3;
+  repeated BeyondEnumType FCFBEKKLJIL = 4;
+}

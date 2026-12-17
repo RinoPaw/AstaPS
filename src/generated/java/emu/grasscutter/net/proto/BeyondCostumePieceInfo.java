@@ -31,16 +31,16 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _costume_slot_index = 2;</code>
-     * @return The costumeSlotIndex.
-     */
-    int getCostumeSlotIndex();
-
-    /**
      * <code>uint32 costume_id = 1;</code>
      * @return The costumeId.
      */
     int getCostumeId();
+
+    /**
+     * <code>uint32 _costume_slot_index = 2;</code>
+     * @return The costumeSlotIndex.
+     */
+    int getCostumeSlotIndex();
   }
   /**
    * Protobuf type {@code _BeyondCostumePieceInfo}
@@ -84,17 +84,6 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo.class, emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo.Builder.class);
     }
 
-    public static final int _COSTUME_SLOT_INDEX_FIELD_NUMBER = 2;
-    private int CostumeSlotIndex_ = 0;
-    /**
-     * <code>uint32 _costume_slot_index = 2;</code>
-     * @return The costumeSlotIndex.
-     */
-    @java.lang.Override
-    public int getCostumeSlotIndex() {
-      return CostumeSlotIndex_;
-    }
-
     public static final int COSTUME_ID_FIELD_NUMBER = 1;
     private int costumeId_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public int getCostumeId() {
       return costumeId_;
+    }
+
+    public static final int _COSTUME_SLOT_INDEX_FIELD_NUMBER = 2;
+    private int CostumeSlotIndex_ = 0;
+    /**
+     * <code>uint32 _costume_slot_index = 2;</code>
+     * @return The costumeSlotIndex.
+     */
+    @java.lang.Override
+    public int getCostumeSlotIndex() {
+      return CostumeSlotIndex_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo other = (emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo) obj;
 
-      if (getCostumeSlotIndex()
-          != other.getCostumeSlotIndex()) return false;
       if (getCostumeId()
           != other.getCostumeId()) return false;
+      if (getCostumeSlotIndex()
+          != other.getCostumeSlotIndex()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + _COSTUME_SLOT_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getCostumeSlotIndex();
       hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCostumeId();
+      hash = (37 * hash) + _COSTUME_SLOT_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getCostumeSlotIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        CostumeSlotIndex_ = 0;
         costumeId_ = 0;
+        CostumeSlotIndex_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.CostumeSlotIndex_ = CostumeSlotIndex_;
+          result.costumeId_ = costumeId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.costumeId_ = costumeId_;
+          result.CostumeSlotIndex_ = CostumeSlotIndex_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo other) {
         if (other == emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo.getDefaultInstance()) return this;
-        if (other.getCostumeSlotIndex() != 0) {
-          setCostumeSlotIndex(other.getCostumeSlotIndex());
-        }
         if (other.getCostumeId() != 0) {
           setCostumeId(other.getCostumeId());
+        }
+        if (other.getCostumeSlotIndex() != 0) {
+          setCostumeSlotIndex(other.getCostumeSlotIndex());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 costumeId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 CostumeSlotIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private int CostumeSlotIndex_ ;
-      /**
-       * <code>uint32 _costume_slot_index = 2;</code>
-       * @return The costumeSlotIndex.
-       */
-      @java.lang.Override
-      public int getCostumeSlotIndex() {
-        return CostumeSlotIndex_;
-      }
-      /**
-       * <code>uint32 _costume_slot_index = 2;</code>
-       * @param value The costumeSlotIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCostumeSlotIndex(int value) {
-
-        CostumeSlotIndex_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _costume_slot_index = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCostumeSlotIndex() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        CostumeSlotIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int costumeId_ ;
       /**
        * <code>uint32 costume_id = 1;</code>
@@ -473,7 +441,7 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
       public Builder setCostumeId(int value) {
 
         costumeId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearCostumeId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         costumeId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int CostumeSlotIndex_ ;
+      /**
+       * <code>uint32 _costume_slot_index = 2;</code>
+       * @return The costumeSlotIndex.
+       */
+      @java.lang.Override
+      public int getCostumeSlotIndex() {
+        return CostumeSlotIndex_;
+      }
+      /**
+       * <code>uint32 _costume_slot_index = 2;</code>
+       * @param value The costumeSlotIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCostumeSlotIndex(int value) {
+
+        CostumeSlotIndex_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _costume_slot_index = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostumeSlotIndex() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        CostumeSlotIndex_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_BeyondCostumePieceInfo.proto\"J\n\027_Beyo" +
-      "ndCostumePieceInfo\022\033\n\023_costume_slot_inde" +
-      "x\030\002 \001(\r\022\022\n\ncostume_id\030\001 \001(\rB\033\n\031emu.grass" +
+      "ndCostumePieceInfo\022\022\n\ncostume_id\030\001 \001(\r\022\033" +
+      "\n\023_costume_slot_index\030\002 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class BeyondCostumePieceInfo extends com.google.protobuf.GeneratedF
     internal_static__BeyondCostumePieceInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondCostumePieceInfo_descriptor,
-        new java.lang.String[] { "CostumeSlotIndex", "CostumeId", });
+        new java.lang.String[] { "CostumeId", "CostumeSlotIndex", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

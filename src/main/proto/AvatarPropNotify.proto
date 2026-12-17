@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 7476
 message AvatarPropNotify {
-  map<uint32, int64> prop_map = 3;
-  uint64 avatar_guid = 5;
+  map<uint32, int64> prop_map = 1;
+  uint64 avatar_guid = 6;
 }

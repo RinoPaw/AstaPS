@@ -1,0 +1,61 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CJOHHMNDHCF.proto";
+import "InstructionParamTypeTagConfig.proto";
+import "InstructionStructInstanceTag.proto";
+import "InstructionValueReferenceTypeInfo.proto";
+import "InstructionValueType.proto";
+import "_ValueBool.proto";
+import "_ValueEnum.proto";
+import "_ValueFloat.proto";
+import "_ValueInt.proto";
+import "_ValueString.proto";
+import "_ValueUint.proto";
+import "_ValueVector.proto";
+
+message InstructionParamValue {
+  InstructionValueType value_type = 1;
+  bool is_dirty = 2;
+  repeated InstructionParamTypeTagConfig tag_list = 3;
+  InstructionValueReferenceTypeInfo IIOEJOEBKIM = 4;
+  repeated InstructionStructInstanceTag EMLEIEHEFPD = 5;
+  oneof detail {
+    _ValueUint value_uint = 101;
+    _ValueInt value_int = 102;
+    _ValueBool value_bool = 103;
+    _ValueFloat value_float = 104;
+    _ValueString value_string = 105;
+    _ValueEnum value_enum = 106;
+    _ValueVector value_vector = 107;
+    _ValueStruct value_struct = 108;
+    _ValueList value_list = 109;
+    _ValueGenerics value_generics = 110;
+    _ValueServerParamKVPair value_server_param_kv_pair = 111;
+    _ValueServerParamDictionary value_server_param_dictionary = 112;
+  }
+}
+
+message _ValueGenerics {
+  int32 PLDKPGMCBOD = 1;
+  InstructionParamValue value = 2;
+  CJOHHMNDHCF NHFDKLODPBB = 5;
+}
+
+message _ValueList {
+  repeated InstructionParamValue value = 1;
+}
+
+message _ValueServerParamDictionary {
+  repeated InstructionParamValue value = 1;
+}
+
+message _ValueServerParamKVPair {
+  InstructionParamValue key = 1;
+  InstructionParamValue value = 2;
+}
+
+message _ValueStruct {
+  repeated InstructionParamValue value = 1;
+}

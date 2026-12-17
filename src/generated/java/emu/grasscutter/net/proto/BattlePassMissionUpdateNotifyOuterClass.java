@@ -31,30 +31,34 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> 
         getMissionListList();
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission getMissionList(int index);
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     int getMissionListCount();
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder> 
         getMissionListOrBuilderList();
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder getMissionListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 3483
+   * </pre>
+   *
    * Protobuf type {@code BattlePassMissionUpdateNotify}
    */
   public static final class BattlePassMissionUpdateNotify extends
@@ -97,18 +101,18 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
               emu.grasscutter.net.proto.BattlePassMissionUpdateNotifyOuterClass.BattlePassMissionUpdateNotify.class, emu.grasscutter.net.proto.BattlePassMissionUpdateNotifyOuterClass.BattlePassMissionUpdateNotify.Builder.class);
     }
 
-    public static final int MISSION_LIST_FIELD_NUMBER = 4;
+    public static final int MISSION_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> missionList_;
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> getMissionListList() {
       return missionList_;
     }
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder> 
@@ -116,21 +120,21 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
       return missionList_;
     }
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     @java.lang.Override
     public int getMissionListCount() {
       return missionList_.size();
     }
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission getMissionList(int index) {
       return missionList_.get(index);
     }
     /**
-     * <code>repeated .BattlePassMission mission_list = 4;</code>
+     * <code>repeated .BattlePassMission mission_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder getMissionListOrBuilder(
@@ -153,7 +157,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < missionList_.size(); i++) {
-        output.writeMessage(4, missionList_.get(i));
+        output.writeMessage(10, missionList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3483
+     * </pre>
+     *
      * Protobuf type {@code BattlePassMissionUpdateNotify}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 82: {
                 emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.parser(),
@@ -469,7 +477,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
                   missionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
           emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder> missionListBuilder_;
 
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> getMissionListList() {
         if (missionListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public int getMissionListCount() {
         if (missionListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission getMissionList(int index) {
         if (missionListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public Builder setMissionList(
           int index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission value) {
@@ -545,7 +553,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public Builder setMissionList(
           int index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public Builder addMissionList(emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission value) {
         if (missionListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public Builder addMissionList(
           int index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission value) {
@@ -588,7 +596,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public Builder addMissionList(
           emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public Builder addMissionList(
           int index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public Builder addAllMissionList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission> values) {
@@ -631,7 +639,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public Builder clearMissionList() {
         if (missionListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public Builder removeMissionList(int index) {
         if (missionListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder getMissionListBuilder(
           int index) {
         return internalGetMissionListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder getMissionListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMissionOrBuilder> 
            getMissionListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder addMissionListBuilder() {
         return internalGetMissionListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.getDefaultInstance());
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder addMissionListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
             index, emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.getDefaultInstance());
       }
       /**
-       * <code>repeated .BattlePassMission mission_list = 4;</code>
+       * <code>repeated .BattlePassMission mission_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BattlePassMissionOuterClass.BattlePassMission.Builder> 
            getMissionListBuilderList() {
@@ -788,7 +796,7 @@ public final class BattlePassMissionUpdateNotifyOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#BattlePassMissionUpdateNotify.proto\032\027B" +
       "attlePassMission.proto\"I\n\035BattlePassMiss" +
-      "ionUpdateNotify\022(\n\014mission_list\030\004 \003(\0132\022." +
+      "ionUpdateNotify\022(\n\014mission_list\030\n \003(\0132\022." +
       "BattlePassMissionB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };

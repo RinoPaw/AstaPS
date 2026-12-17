@@ -31,19 +31,10 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector rot = 7;</code>
-     * @return Whether the rot field is set.
+     * <code>uint32 level = 5;</code>
+     * @return The level.
      */
-    boolean hasRot();
-    /**
-     * <code>.Vector rot = 7;</code>
-     * @return The rot.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
-    /**
-     * <code>.Vector rot = 7;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
+    int getLevel();
 
     /**
      * <code>.Vector pos = 6;</code>
@@ -61,16 +52,25 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
+     * <code>.Vector rot = 7;</code>
+     * @return Whether the rot field is set.
+     */
+    boolean hasRot();
+    /**
+     * <code>.Vector rot = 7;</code>
+     * @return The rot.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
+    /**
+     * <code>.Vector rot = 7;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
+
+    /**
      * <code>uint32 scene_id = 10;</code>
      * @return The sceneId.
      */
     int getSceneId();
-
-    /**
-     * <code>uint32 level = 5;</code>
-     * @return The level.
-     */
-    int getLevel();
 
     /**
      * <code>uint32 room_id = 11;</code>
@@ -276,30 +276,15 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
           entityCreateInfoCase_);
     }
 
-    public static final int ROT_FIELD_NUMBER = 7;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
+    public static final int LEVEL_FIELD_NUMBER = 5;
+    private int level_ = 0;
     /**
-     * <code>.Vector rot = 7;</code>
-     * @return Whether the rot field is set.
+     * <code>uint32 level = 5;</code>
+     * @return The level.
      */
     @java.lang.Override
-    public boolean hasRot() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector rot = 7;</code>
-     * @return The rot.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
-      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
-    }
-    /**
-     * <code>.Vector rot = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
-      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+    public int getLevel() {
+      return level_;
     }
 
     public static final int POS_FIELD_NUMBER = 6;
@@ -310,7 +295,7 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
      */
     @java.lang.Override
     public boolean hasPos() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <code>.Vector pos = 6;</code>
@@ -328,6 +313,32 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
+    public static final int ROT_FIELD_NUMBER = 7;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
+    /**
+     * <code>.Vector rot = 7;</code>
+     * @return Whether the rot field is set.
+     */
+    @java.lang.Override
+    public boolean hasRot() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.Vector rot = 7;</code>
+     * @return The rot.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
+      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+    }
+    /**
+     * <code>.Vector rot = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
+      return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+    }
+
     public static final int SCENE_ID_FIELD_NUMBER = 10;
     private int sceneId_ = 0;
     /**
@@ -337,17 +348,6 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public int getSceneId() {
       return sceneId_;
-    }
-
-    public static final int LEVEL_FIELD_NUMBER = 5;
-    private int level_ = 0;
-    /**
-     * <code>uint32 level = 5;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      return level_;
     }
 
     public static final int ROOM_ID_FIELD_NUMBER = 11;
@@ -520,10 +520,10 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
       if (level_ != 0) {
         output.writeUInt32(5, level_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(6, getPos());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(7, getRot());
       }
       if (sceneId_ != 0) {
@@ -566,11 +566,11 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, level_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(6, getPos());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, getRot());
       }
@@ -614,20 +614,20 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo other = (emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo) obj;
 
-      if (hasRot() != other.hasRot()) return false;
-      if (hasRot()) {
-        if (!getRot()
-            .equals(other.getRot())) return false;
-      }
+      if (getLevel()
+          != other.getLevel()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
+      if (hasRot() != other.hasRot()) return false;
+      if (hasRot()) {
+        if (!getRot()
+            .equals(other.getRot())) return false;
+      }
       if (getSceneId()
           != other.getSceneId()) return false;
-      if (getLevel()
-          != other.getLevel()) return false;
       if (getRoomId()
           != other.getRoomId()) return false;
       if (getClientUniqueId()
@@ -673,18 +673,18 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasRot()) {
-        hash = (37 * hash) + ROT_FIELD_NUMBER;
-        hash = (53 * hash) + getRot().hashCode();
-      }
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
+      if (hasRot()) {
+        hash = (37 * hash) + ROT_FIELD_NUMBER;
+        hash = (53 * hash) + getRot().hashCode();
+      }
       hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSceneId();
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
       hash = (37 * hash) + ROOM_ID_FIELD_NUMBER;
       hash = (53 * hash) + getRoomId();
       hash = (37 * hash) + CLIENT_UNIQUE_ID_FIELD_NUMBER;
@@ -847,26 +847,26 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetRotFieldBuilder();
           internalGetPosFieldBuilder();
+          internalGetRotFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        rot_ = null;
-        if (rotBuilder_ != null) {
-          rotBuilder_.dispose();
-          rotBuilder_ = null;
-        }
+        level_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
+        rot_ = null;
+        if (rotBuilder_ != null) {
+          rotBuilder_.dispose();
+          rotBuilder_ = null;
+        }
         sceneId_ = 0;
-        level_ = 0;
         roomId_ = 0;
         clientUniqueId_ = 0;
         if (gadgetBuilder_ != null) {
@@ -910,24 +910,24 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.rot_ = rotBuilder_ == null
-              ? rot_
-              : rotBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.level_ = level_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.sceneId_ = sceneId_;
+          result.rot_ = rotBuilder_ == null
+              ? rot_
+              : rotBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.level_ = level_;
+          result.sceneId_ = sceneId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.roomId_ = roomId_;
@@ -961,17 +961,17 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo other) {
         if (other == emu.grasscutter.net.proto.CreateEntityInfoOuterClass.CreateEntityInfo.getDefaultInstance()) return this;
-        if (other.hasRot()) {
-          mergeRot(other.getRot());
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
         }
         if (other.hasPos()) {
           mergePos(other.getPos());
         }
+        if (other.hasRot()) {
+          mergeRot(other.getRot());
+        }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
-        }
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
         }
         if (other.getRoomId() != 0) {
           setRoomId(other.getRoomId());
@@ -1055,7 +1055,7 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
               } // case 32
               case 40: {
                 level_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 40
               case 50: {
@@ -1069,12 +1069,12 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
                 input.readMessage(
                     internalGetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 58
               case 80: {
                 sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 80
               case 88: {
@@ -1141,123 +1141,36 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
 
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
+      private int level_ ;
       /**
-       * <code>.Vector rot = 7;</code>
-       * @return Whether the rot field is set.
+       * <code>uint32 level = 5;</code>
+       * @return The level.
        */
-      public boolean hasRot() {
-        return ((bitField0_ & 0x00000001) != 0);
+      @java.lang.Override
+      public int getLevel() {
+        return level_;
       }
       /**
-       * <code>.Vector rot = 7;</code>
-       * @return The rot.
+       * <code>uint32 level = 5;</code>
+       * @param value The level to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
-        if (rotBuilder_ == null) {
-          return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
-        } else {
-          return rotBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector rot = 7;</code>
-       */
-      public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (rotBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          rot_ = value;
-        } else {
-          rotBuilder_.setMessage(value);
-        }
+      public Builder setLevel(int value) {
+
+        level_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector rot = 7;</code>
+       * <code>uint32 level = 5;</code>
+       * @return This builder for chaining.
        */
-      public Builder setRot(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (rotBuilder_ == null) {
-          rot_ = builderForValue.build();
-        } else {
-          rotBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector rot = 7;</code>
-       */
-      public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (rotBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            rot_ != null &&
-            rot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getRotBuilder().mergeFrom(value);
-          } else {
-            rot_ = value;
-          }
-        } else {
-          rotBuilder_.mergeFrom(value);
-        }
-        if (rot_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector rot = 7;</code>
-       */
-      public Builder clearRot() {
+      public Builder clearLevel() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        rot_ = null;
-        if (rotBuilder_ != null) {
-          rotBuilder_.dispose();
-          rotBuilder_ = null;
-        }
+        level_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.Vector rot = 7;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetRotFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector rot = 7;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
-        if (rotBuilder_ != null) {
-          return rotBuilder_.getMessageOrBuilder();
-        } else {
-          return rot_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
-        }
-      }
-      /**
-       * <code>.Vector rot = 7;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetRotFieldBuilder() {
-        if (rotBuilder_ == null) {
-          rotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getRot(),
-                  getParentForChildren(),
-                  isClean());
-          rot_ = null;
-        }
-        return rotBuilder_;
       }
 
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
@@ -1379,6 +1292,125 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
         return posBuilder_;
       }
 
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
+      /**
+       * <code>.Vector rot = 7;</code>
+       * @return Whether the rot field is set.
+       */
+      public boolean hasRot() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>.Vector rot = 7;</code>
+       * @return The rot.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
+        if (rotBuilder_ == null) {
+          return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+        } else {
+          return rotBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector rot = 7;</code>
+       */
+      public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (rotBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          rot_ = value;
+        } else {
+          rotBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector rot = 7;</code>
+       */
+      public Builder setRot(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (rotBuilder_ == null) {
+          rot_ = builderForValue.build();
+        } else {
+          rotBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector rot = 7;</code>
+       */
+      public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (rotBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            rot_ != null &&
+            rot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getRotBuilder().mergeFrom(value);
+          } else {
+            rot_ = value;
+          }
+        } else {
+          rotBuilder_.mergeFrom(value);
+        }
+        if (rot_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector rot = 7;</code>
+       */
+      public Builder clearRot() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        rot_ = null;
+        if (rotBuilder_ != null) {
+          rotBuilder_.dispose();
+          rotBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector rot = 7;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetRotFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector rot = 7;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
+        if (rotBuilder_ != null) {
+          return rotBuilder_.getMessageOrBuilder();
+        } else {
+          return rot_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+        }
+      }
+      /**
+       * <code>.Vector rot = 7;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetRotFieldBuilder() {
+        if (rotBuilder_ == null) {
+          rotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getRot(),
+                  getParentForChildren(),
+                  isClean());
+          rot_ = null;
+        }
+        return rotBuilder_;
+      }
+
       private int sceneId_ ;
       /**
        * <code>uint32 scene_id = 10;</code>
@@ -1396,7 +1428,7 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
       public Builder setSceneId(int value) {
 
         sceneId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1405,40 +1437,8 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        sceneId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int level_ ;
-      /**
-       * <code>uint32 level = 5;</code>
-       * @return The level.
-       */
-      @java.lang.Override
-      public int getLevel() {
-        return level_;
-      }
-      /**
-       * <code>uint32 level = 5;</code>
-       * @param value The level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevel(int value) {
-
-        level_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevel() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        level_ = 0;
+        sceneId_ = 0;
         onChanged();
         return this;
       }
@@ -1882,8 +1882,8 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n\026CreateEntityInfo.proto\032\026CreateGadgetIn" +
       "fo.proto\032\014Vector.proto\"\237\002\n\020CreateEntityI" +
-      "nfo\022\024\n\003rot\030\007 \001(\0132\007.Vector\022\024\n\003pos\030\006 \001(\0132\007" +
-      ".Vector\022\020\n\010scene_id\030\n \001(\r\022\r\n\005level\030\005 \001(\r" +
+      "nfo\022\r\n\005level\030\005 \001(\r\022\024\n\003pos\030\006 \001(\0132\007.Vector" +
+      "\022\024\n\003rot\030\007 \001(\0132\007.Vector\022\020\n\010scene_id\030\n \001(\r" +
       "\022\017\n\007room_id\030\013 \001(\r\022\030\n\020client_unique_id\030\014 " +
       "\001(\r\022\024\n\nmonster_id\030\001 \001(\rH\000\022\020\n\006npc_id\030\002 \001(" +
       "\rH\000\022\023\n\tgadget_id\030\003 \001(\rH\000\022\021\n\007item_id\030\004 \001(" +
@@ -1902,7 +1902,7 @@ public final class CreateEntityInfoOuterClass extends com.google.protobuf.Genera
     internal_static_CreateEntityInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CreateEntityInfo_descriptor,
-        new java.lang.String[] { "Rot", "Pos", "SceneId", "Level", "RoomId", "ClientUniqueId", "MonsterId", "NpcId", "GadgetId", "ItemId", "Gadget", "Entity", "EntityCreateInfo", });
+        new java.lang.String[] { "Level", "Pos", "Rot", "SceneId", "RoomId", "ClientUniqueId", "MonsterId", "NpcId", "GadgetId", "ItemId", "Gadget", "Entity", "EntityCreateInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.CreateGadgetInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();

@@ -4,10 +4,11 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ItemParam.proto";
 
+// CmdId: 3837
 message _TakeDailyTaskScoreRewardRsp {
-  repeated uint32 exceeded_item_type_list = 20000;
-  repeated ItemParam item_list = 12;
-  repeated uint32 exceeded_item_list = 20001;
-  int32 retcode = 3;
-  bool _is_claim_daily_attendance = 6;
+  int32 retcode = 1;
+  repeated ItemParam item_list = 6;
+  repeated uint32 FBNGBNEGKDL = 9;
+  bool _is_claim_daily_attendance = 10;
+  repeated uint32 BMOJCJKAAFE = 12;
 }

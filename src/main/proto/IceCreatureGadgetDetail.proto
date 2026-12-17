@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DAFJOMMBAGG.proto";
+import "IceCreaturePlacementPayload.proto";
+
+message IceCreatureGadgetDetail {
+  DAFJOMMBAGG storage = 10;
+  IceCreaturePlacementPayload build_detail = 12;
+}

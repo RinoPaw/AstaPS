@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 23770
+message RoleCombatGetRentCountRsp {
+  int32 retcode = 5;
+  uint32 support_avatar_rent_count = 11;
+}

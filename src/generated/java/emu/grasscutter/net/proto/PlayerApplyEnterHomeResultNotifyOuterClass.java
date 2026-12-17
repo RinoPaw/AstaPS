@@ -31,41 +31,45 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string target_nickname = 13;</code>
+     * <code>string target_nickname = 5;</code>
      * @return The targetNickname.
      */
     java.lang.String getTargetNickname();
     /**
-     * <code>string target_nickname = 13;</code>
+     * <code>string target_nickname = 5;</code>
      * @return The bytes for targetNickname.
      */
     com.google.protobuf.ByteString
         getTargetNicknameBytes();
 
     /**
-     * <code>uint32 target_uid = 2;</code>
+     * <code>bool is_agreed = 6;</code>
+     * @return The isAgreed.
+     */
+    boolean getIsAgreed();
+
+    /**
+     * <code>uint32 target_uid = 10;</code>
      * @return The targetUid.
      */
     int getTargetUid();
 
     /**
-     * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 14;</code>
+     * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 13;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 14;</code>
+     * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 13;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.PlayerApplyEnterHomeResultNotifyOuterClass.PlayerApplyEnterHomeResultNotify.Reason getReason();
-
-    /**
-     * <code>bool is_agreed = 10;</code>
-     * @return The isAgreed.
-     */
-    boolean getIsAgreed();
   }
   /**
+   * <pre>
+   * CmdId: 369
+   * </pre>
+   *
    * Protobuf type {@code PlayerApplyEnterHomeResultNotify}
    */
   public static final class PlayerApplyEnterHomeResultNotify extends
@@ -325,11 +329,11 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
       // @@protoc_insertion_point(enum_scope:PlayerApplyEnterHomeResultNotify.Reason)
     }
 
-    public static final int TARGET_NICKNAME_FIELD_NUMBER = 13;
+    public static final int TARGET_NICKNAME_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private volatile java.lang.Object targetNickname_ = "";
     /**
-     * <code>string target_nickname = 13;</code>
+     * <code>string target_nickname = 5;</code>
      * @return The targetNickname.
      */
     @java.lang.Override
@@ -346,7 +350,7 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
       }
     }
     /**
-     * <code>string target_nickname = 13;</code>
+     * <code>string target_nickname = 5;</code>
      * @return The bytes for targetNickname.
      */
     @java.lang.Override
@@ -364,10 +368,21 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
       }
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 2;
+    public static final int IS_AGREED_FIELD_NUMBER = 6;
+    private boolean isAgreed_ = false;
+    /**
+     * <code>bool is_agreed = 6;</code>
+     * @return The isAgreed.
+     */
+    @java.lang.Override
+    public boolean getIsAgreed() {
+      return isAgreed_;
+    }
+
+    public static final int TARGET_UID_FIELD_NUMBER = 10;
     private int targetUid_ = 0;
     /**
-     * <code>uint32 target_uid = 2;</code>
+     * <code>uint32 target_uid = 10;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -375,33 +390,22 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
       return targetUid_;
     }
 
-    public static final int REASON_FIELD_NUMBER = 14;
+    public static final int REASON_FIELD_NUMBER = 13;
     private int reason_ = 0;
     /**
-     * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 14;</code>
+     * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 13;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 14;</code>
+     * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 13;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.PlayerApplyEnterHomeResultNotifyOuterClass.PlayerApplyEnterHomeResultNotify.Reason getReason() {
       emu.grasscutter.net.proto.PlayerApplyEnterHomeResultNotifyOuterClass.PlayerApplyEnterHomeResultNotify.Reason result = emu.grasscutter.net.proto.PlayerApplyEnterHomeResultNotifyOuterClass.PlayerApplyEnterHomeResultNotify.Reason.forNumber(reason_);
       return result == null ? emu.grasscutter.net.proto.PlayerApplyEnterHomeResultNotifyOuterClass.PlayerApplyEnterHomeResultNotify.Reason.UNRECOGNIZED : result;
-    }
-
-    public static final int IS_AGREED_FIELD_NUMBER = 10;
-    private boolean isAgreed_ = false;
-    /**
-     * <code>bool is_agreed = 10;</code>
-     * @return The isAgreed.
-     */
-    @java.lang.Override
-    public boolean getIsAgreed() {
-      return isAgreed_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -418,36 +422,36 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (targetUid_ != 0) {
-        output.writeUInt32(2, targetUid_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(targetNickname_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 5, targetNickname_);
       }
       if (isAgreed_ != false) {
-        output.writeBool(10, isAgreed_);
+        output.writeBool(6, isAgreed_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(targetNickname_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 13, targetNickname_);
+      if (targetUid_ != 0) {
+        output.writeUInt32(10, targetUid_);
       }
       if (reason_ != emu.grasscutter.net.proto.PlayerApplyEnterHomeResultNotifyOuterClass.PlayerApplyEnterHomeResultNotify.Reason.Reason_PLAYER_JUDGE.getNumber()) {
-        output.writeEnum(14, reason_);
+        output.writeEnum(13, reason_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (targetUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, targetUid_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(targetNickname_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, targetNickname_);
       }
       if (isAgreed_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isAgreed_);
+          .computeBoolSize(6, isAgreed_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(targetNickname_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(13, targetNickname_);
+      if (targetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, targetUid_);
       }
       if (reason_ != emu.grasscutter.net.proto.PlayerApplyEnterHomeResultNotifyOuterClass.PlayerApplyEnterHomeResultNotify.Reason.Reason_PLAYER_JUDGE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, reason_);
+          .computeEnumSize(13, reason_);
       }
       return size;
     }
@@ -475,11 +479,11 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
 
       if (!getTargetNickname()
           .equals(other.getTargetNickname())) return false;
+      if (getIsAgreed()
+          != other.getIsAgreed()) return false;
       if (getTargetUid()
           != other.getTargetUid()) return false;
       if (reason_ != other.reason_) return false;
-      if (getIsAgreed()
-          != other.getIsAgreed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -493,13 +497,13 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + TARGET_NICKNAME_FIELD_NUMBER;
       hash = (53 * hash) + getTargetNickname().hashCode();
+      hash = (37 * hash) + IS_AGREED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAgreed());
       hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
       hash = (53 * hash) + getTargetUid();
       hash = (37 * hash) + REASON_FIELD_NUMBER;
       hash = (53 * hash) + reason_;
-      hash = (37 * hash) + IS_AGREED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsAgreed());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -598,6 +602,10 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 369
+     * </pre>
+     *
      * Protobuf type {@code PlayerApplyEnterHomeResultNotify}
      */
     public static final class Builder extends
@@ -632,9 +640,9 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
         super.clear();
         bitField0_ = 0;
         targetNickname_ = "";
+        isAgreed_ = false;
         targetUid_ = 0;
         reason_ = 0;
-        isAgreed_ = false;
         return this;
       }
 
@@ -672,13 +680,13 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
           result.targetNickname_ = targetNickname_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.targetUid_ = targetUid_;
+          result.isAgreed_ = isAgreed_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.reason_ = reason_;
+          result.targetUid_ = targetUid_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isAgreed_ = isAgreed_;
+          result.reason_ = reason_;
         }
       }
 
@@ -699,14 +707,14 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
           bitField0_ |= 0x00000001;
           onChanged();
         }
+        if (other.getIsAgreed() != false) {
+          setIsAgreed(other.getIsAgreed());
+        }
         if (other.getTargetUid() != 0) {
           setTargetUid(other.getTargetUid());
         }
         if (other.reason_ != 0) {
           setReasonValue(other.getReasonValue());
-        }
-        if (other.getIsAgreed() != false) {
-          setIsAgreed(other.getIsAgreed());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -732,26 +740,26 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
               case 0:
                 done = true;
                 break;
-              case 16: {
-                targetUid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 80: {
-                isAgreed_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 106: {
+              case 42: {
                 targetNickname_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 106
-              case 112: {
-                reason_ = input.readEnum();
+              } // case 42
+              case 48: {
+                isAgreed_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
+              case 80: {
+                targetUid_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 80
+              case 104: {
+                reason_ = input.readEnum();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -771,7 +779,7 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
 
       private java.lang.Object targetNickname_ = "";
       /**
-       * <code>string target_nickname = 13;</code>
+       * <code>string target_nickname = 5;</code>
        * @return The targetNickname.
        */
       public java.lang.String getTargetNickname() {
@@ -787,7 +795,7 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
         }
       }
       /**
-       * <code>string target_nickname = 13;</code>
+       * <code>string target_nickname = 5;</code>
        * @return The bytes for targetNickname.
        */
       public com.google.protobuf.ByteString
@@ -804,7 +812,7 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
         }
       }
       /**
-       * <code>string target_nickname = 13;</code>
+       * <code>string target_nickname = 5;</code>
        * @param value The targetNickname to set.
        * @return This builder for chaining.
        */
@@ -817,7 +825,7 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>string target_nickname = 13;</code>
+       * <code>string target_nickname = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetNickname() {
@@ -827,7 +835,7 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
         return this;
       }
       /**
-       * <code>string target_nickname = 13;</code>
+       * <code>string target_nickname = 5;</code>
        * @param value The bytes for targetNickname to set.
        * @return This builder for chaining.
        */
@@ -841,9 +849,41 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
         return this;
       }
 
+      private boolean isAgreed_ ;
+      /**
+       * <code>bool is_agreed = 6;</code>
+       * @return The isAgreed.
+       */
+      @java.lang.Override
+      public boolean getIsAgreed() {
+        return isAgreed_;
+      }
+      /**
+       * <code>bool is_agreed = 6;</code>
+       * @param value The isAgreed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAgreed(boolean value) {
+
+        isAgreed_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_agreed = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAgreed() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isAgreed_ = false;
+        onChanged();
+        return this;
+      }
+
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 2;</code>
+       * <code>uint32 target_uid = 10;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -851,23 +891,23 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 2;</code>
+       * <code>uint32 target_uid = 10;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
       public Builder setTargetUid(int value) {
 
         targetUid_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 target_uid = 2;</code>
+       * <code>uint32 target_uid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         targetUid_ = 0;
         onChanged();
         return this;
@@ -875,25 +915,25 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
 
       private int reason_ = 0;
       /**
-       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 14;</code>
+       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 13;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 14;</code>
+       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 13;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
       public Builder setReasonValue(int value) {
         reason_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 14;</code>
+       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 13;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -902,57 +942,25 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
         return result == null ? emu.grasscutter.net.proto.PlayerApplyEnterHomeResultNotifyOuterClass.PlayerApplyEnterHomeResultNotify.Reason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 14;</code>
+       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 13;</code>
        * @param value The reason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setReason(emu.grasscutter.net.proto.PlayerApplyEnterHomeResultNotifyOuterClass.PlayerApplyEnterHomeResultNotify.Reason value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         reason_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 14;</code>
+       * <code>.PlayerApplyEnterHomeResultNotify.Reason reason = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        reason_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isAgreed_ ;
-      /**
-       * <code>bool is_agreed = 10;</code>
-       * @return The isAgreed.
-       */
-      @java.lang.Override
-      public boolean getIsAgreed() {
-        return isAgreed_;
-      }
-      /**
-       * <code>bool is_agreed = 10;</code>
-       * @param value The isAgreed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsAgreed(boolean value) {
-
-        isAgreed_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_agreed = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsAgreed() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        isAgreed_ = false;
+        reason_ = 0;
         onChanged();
         return this;
       }
@@ -1024,9 +1032,9 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
     java.lang.String[] descriptorData = {
       "\n&PlayerApplyEnterHomeResultNotify.proto" +
       "\"\313\004\n PlayerApplyEnterHomeResultNotify\022\027\n" +
-      "\017target_nickname\030\r \001(\t\022\022\n\ntarget_uid\030\002 \001" +
-      "(\r\0228\n\006reason\030\016 \001(\0162(.PlayerApplyEnterHom" +
-      "eResultNotify.Reason\022\021\n\tis_agreed\030\n \001(\010\"" +
+      "\017target_nickname\030\005 \001(\t\022\021\n\tis_agreed\030\006 \001(" +
+      "\010\022\022\n\ntarget_uid\030\n \001(\r\0228\n\006reason\030\r \001(\0162(." +
+      "PlayerApplyEnterHomeResultNotify.Reason\"" +
       "\254\003\n\006Reason\022\027\n\023Reason_PLAYER_JUDGE\020\000\022%\n!R" +
       "eason_PLAYER_ENTER_OPTION_REFUSE\020\001\022%\n!Re" +
       "ason_PLAYER_ENTER_OPTION_DIRECT\020\002\022\027\n\023Rea" +
@@ -1049,7 +1057,7 @@ public final class PlayerApplyEnterHomeResultNotifyOuterClass extends com.google
     internal_static_PlayerApplyEnterHomeResultNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerApplyEnterHomeResultNotify_descriptor,
-        new java.lang.String[] { "TargetNickname", "TargetUid", "Reason", "IsAgreed", });
+        new java.lang.String[] { "TargetNickname", "IsAgreed", "TargetUid", "Reason", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

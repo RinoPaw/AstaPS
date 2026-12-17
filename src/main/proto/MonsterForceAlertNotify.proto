@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28511
 message MonsterForceAlertNotify {
-  uint32 monster_entity_id = 13;
+  uint32 monster_entity_id = 5;
 }

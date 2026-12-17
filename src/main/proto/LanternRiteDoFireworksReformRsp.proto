@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LanternRiteFireworksReformFactorInfo.proto";
+
+message LanternRiteDoFireworksReformRsp {
+  int32 retcode = 1;
+  uint32 stage_id = 2;
+  uint32 challenge_id = 3;
+  uint32 MJOCFCPAPFP = 4;
+  uint32 MCNAPCGIPNK = 5;
+  uint32 HHHAFOBGHLO = 6;
+  uint32 KOJDACPEAHJ = 7;
+  repeated LanternRiteFireworksReformFactorInfo factor_info_list = 8;
+  bool is_lucky = 9;
+}

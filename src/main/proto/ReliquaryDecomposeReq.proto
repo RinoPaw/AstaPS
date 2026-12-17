@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 26606
 message ReliquaryDecomposeReq {
-  repeated uint64 guid_list = 2;
-  uint32 target_count = 11;
-  uint32 config_id = 14;
+  uint32 config_id = 4;
+  uint32 target_count = 5;
+  repeated uint64 guid_list = 13;
 }

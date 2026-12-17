@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _AnniversaryLevelVote {
+  uint64 guid = 5;
+  uint32 count = 9;
+}

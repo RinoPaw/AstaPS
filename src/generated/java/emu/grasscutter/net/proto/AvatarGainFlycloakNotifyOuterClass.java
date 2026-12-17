@@ -31,12 +31,16 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 flycloak_id = 1;</code>
+     * <code>uint32 flycloak_id = 6;</code>
      * @return The flycloakId.
      */
     int getFlycloakId();
   }
   /**
+   * <pre>
+   * CmdId: 24384
+   * </pre>
+   *
    * Protobuf type {@code AvatarGainFlycloakNotify}
    */
   public static final class AvatarGainFlycloakNotify extends
@@ -78,10 +82,10 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.AvatarGainFlycloakNotifyOuterClass.AvatarGainFlycloakNotify.class, emu.grasscutter.net.proto.AvatarGainFlycloakNotifyOuterClass.AvatarGainFlycloakNotify.Builder.class);
     }
 
-    public static final int FLYCLOAK_ID_FIELD_NUMBER = 1;
+    public static final int FLYCLOAK_ID_FIELD_NUMBER = 6;
     private int flycloakId_ = 0;
     /**
-     * <code>uint32 flycloak_id = 1;</code>
+     * <code>uint32 flycloak_id = 6;</code>
      * @return The flycloakId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (flycloakId_ != 0) {
-        output.writeUInt32(1, flycloakId_);
+        output.writeUInt32(6, flycloakId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
       int size = 0;
       if (flycloakId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, flycloakId_);
+          .computeUInt32Size(6, flycloakId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24384
+     * </pre>
+     *
      * Protobuf type {@code AvatarGainFlycloakNotify}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 48: {
                 flycloakId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
 
       private int flycloakId_ ;
       /**
-       * <code>uint32 flycloak_id = 1;</code>
+       * <code>uint32 flycloak_id = 6;</code>
        * @return The flycloakId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
         return flycloakId_;
       }
       /**
-       * <code>uint32 flycloak_id = 1;</code>
+       * <code>uint32 flycloak_id = 6;</code>
        * @param value The flycloakId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 flycloak_id = 1;</code>
+       * <code>uint32 flycloak_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearFlycloakId() {
@@ -482,7 +490,7 @@ public final class AvatarGainFlycloakNotifyOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036AvatarGainFlycloakNotify.proto\"/\n\030Avat" +
-      "arGainFlycloakNotify\022\023\n\013flycloak_id\030\001 \001(" +
+      "arGainFlycloakNotify\022\023\n\013flycloak_id\030\006 \001(" +
       "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

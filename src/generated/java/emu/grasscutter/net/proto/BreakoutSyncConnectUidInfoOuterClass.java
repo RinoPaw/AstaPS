@@ -31,6 +31,12 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
+     */
+    int getUid();
+
+    /**
      * <code>repeated uint32 skill_id_list = 2;</code>
      * @return A list containing the skillIdList.
      */
@@ -63,12 +69,6 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
      * @return The skillLevelList at the given index.
      */
     int getSkillLevelList(int index);
-
-    /**
-     * <code>uint32 uid = 1;</code>
-     * @return The uid.
-     */
-    int getUid();
   }
   /**
    * Protobuf type {@code BreakoutSyncConnectUidInfo}
@@ -112,6 +112,17 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
       return emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.internal_static_BreakoutSyncConnectUidInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.class, emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.Builder.class);
+    }
+
+    public static final int UID_FIELD_NUMBER = 1;
+    private int uid_ = 0;
+    /**
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
+     */
+    @java.lang.Override
+    public int getUid() {
+      return uid_;
     }
 
     public static final int SKILL_ID_LIST_FIELD_NUMBER = 2;
@@ -173,17 +184,6 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
       return skillLevelList_.getInt(index);
     }
     private int skillLevelListMemoizedSerializedSize = -1;
-
-    public static final int UID_FIELD_NUMBER = 1;
-    private int uid_ = 0;
-    /**
-     * <code>uint32 uid = 1;</code>
-     * @return The uid.
-     */
-    @java.lang.Override
-    public int getUid() {
-      return uid_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -277,12 +277,12 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo other = (emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo) obj;
 
+      if (getUid()
+          != other.getUid()) return false;
       if (!getSkillIdListList()
           .equals(other.getSkillIdListList())) return false;
       if (!getSkillLevelListList()
           .equals(other.getSkillLevelListList())) return false;
-      if (getUid()
-          != other.getUid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -294,6 +294,8 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
       if (getSkillIdListCount() > 0) {
         hash = (37 * hash) + SKILL_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSkillIdListList().hashCode();
@@ -302,8 +304,6 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
         hash = (37 * hash) + SKILL_LEVEL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSkillLevelListList().hashCode();
       }
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -435,9 +435,9 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        uid_ = 0;
         skillIdList_ = emptyIntList();
         skillLevelList_ = emptyIntList();
-        uid_ = 0;
         return this;
       }
 
@@ -472,15 +472,15 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.uid_ = uid_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           skillIdList_.makeImmutable();
           result.skillIdList_ = skillIdList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           skillLevelList_.makeImmutable();
           result.skillLevelList_ = skillLevelList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.uid_ = uid_;
         }
       }
 
@@ -496,11 +496,14 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo other) {
         if (other == emu.grasscutter.net.proto.BreakoutSyncConnectUidInfoOuterClass.BreakoutSyncConnectUidInfo.getDefaultInstance()) return this;
+        if (other.getUid() != 0) {
+          setUid(other.getUid());
+        }
         if (!other.skillIdList_.isEmpty()) {
           if (skillIdList_.isEmpty()) {
             skillIdList_ = other.skillIdList_;
             skillIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureSkillIdListIsMutable();
             skillIdList_.addAll(other.skillIdList_);
@@ -511,15 +514,12 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
           if (skillLevelList_.isEmpty()) {
             skillLevelList_ = other.skillLevelList_;
             skillLevelList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000004;
           } else {
             ensureSkillLevelListIsMutable();
             skillLevelList_.addAll(other.skillLevelList_);
           }
           onChanged();
-        }
-        if (other.getUid() != 0) {
-          setUid(other.getUid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -547,7 +547,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
                 break;
               case 8: {
                 uid_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -599,12 +599,44 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
       }
       private int bitField0_;
 
+      private int uid_ ;
+      /**
+       * <code>uint32 uid = 1;</code>
+       * @return The uid.
+       */
+      @java.lang.Override
+      public int getUid() {
+        return uid_;
+      }
+      /**
+       * <code>uint32 uid = 1;</code>
+       * @param value The uid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUid(int value) {
+
+        uid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 uid = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        uid_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList skillIdList_ = emptyIntList();
       private void ensureSkillIdListIsMutable() {
         if (!skillIdList_.isModifiable()) {
           skillIdList_ = makeMutableCopy(skillIdList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <code>repeated uint32 skill_id_list = 2;</code>
@@ -641,7 +673,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
 
         ensureSkillIdListIsMutable();
         skillIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -654,7 +686,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
 
         ensureSkillIdListIsMutable();
         skillIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -668,7 +700,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
         ensureSkillIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, skillIdList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -678,7 +710,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
        */
       public Builder clearSkillIdList() {
         skillIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -688,7 +720,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
         if (!skillLevelList_.isModifiable()) {
           skillLevelList_ = makeMutableCopy(skillLevelList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
       }
       /**
        * <code>repeated uint32 skill_level_list = 3;</code>
@@ -725,7 +757,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
 
         ensureSkillLevelListIsMutable();
         skillLevelList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -738,7 +770,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
 
         ensureSkillLevelListIsMutable();
         skillLevelList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -752,7 +784,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
         ensureSkillLevelListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, skillLevelList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -762,39 +794,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
        */
       public Builder clearSkillLevelList() {
         skillLevelList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int uid_ ;
-      /**
-       * <code>uint32 uid = 1;</code>
-       * @return The uid.
-       */
-      @java.lang.Override
-      public int getUid() {
-        return uid_;
-      }
-      /**
-       * <code>uint32 uid = 1;</code>
-       * @param value The uid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUid(int value) {
-
-        uid_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 uid = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUid() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        uid_ = 0;
         onChanged();
         return this;
       }
@@ -865,9 +865,9 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n BreakoutSyncConnectUidInfo.proto\"Z\n\032Br" +
-      "eakoutSyncConnectUidInfo\022\025\n\rskill_id_lis" +
-      "t\030\002 \003(\r\022\030\n\020skill_level_list\030\003 \003(\r\022\013\n\003uid" +
-      "\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "eakoutSyncConnectUidInfo\022\013\n\003uid\030\001 \001(\r\022\025\n" +
+      "\rskill_id_list\030\002 \003(\r\022\030\n\020skill_level_list" +
+      "\030\003 \003(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -879,7 +879,7 @@ public final class BreakoutSyncConnectUidInfoOuterClass extends com.google.proto
     internal_static_BreakoutSyncConnectUidInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BreakoutSyncConnectUidInfo_descriptor,
-        new java.lang.String[] { "SkillIdList", "SkillLevelList", "Uid", });
+        new java.lang.String[] { "Uid", "SkillIdList", "SkillLevelList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

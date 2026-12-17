@@ -31,42 +31,46 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> 
         getSheetInfoListList();
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo getSheetInfoList(int index);
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     int getSheetInfoListCount();
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfoOrBuilder> 
         getSheetInfoListOrBuilderList();
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfoOrBuilder getSheetInfoListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 shop_type = 13;</code>
+     * <code>uint32 shop_type = 9;</code>
      * @return The shopType.
      */
     int getShopType();
   }
   /**
+   * <pre>
+   * CmdId: 2890
+   * </pre>
+   *
    * Protobuf type {@code GetActivityShopSheetInfoRsp}
    */
   public static final class GetActivityShopSheetInfoRsp extends
@@ -109,18 +113,18 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
               emu.grasscutter.net.proto.GetActivityShopSheetInfoRspOuterClass.GetActivityShopSheetInfoRsp.class, emu.grasscutter.net.proto.GetActivityShopSheetInfoRspOuterClass.GetActivityShopSheetInfoRsp.Builder.class);
     }
 
-    public static final int SHEET_INFO_LIST_FIELD_NUMBER = 6;
+    public static final int SHEET_INFO_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> sheetInfoList_;
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> getSheetInfoListList() {
       return sheetInfoList_;
     }
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfoOrBuilder> 
@@ -128,21 +132,21 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
       return sheetInfoList_;
     }
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     @java.lang.Override
     public int getSheetInfoListCount() {
       return sheetInfoList_.size();
     }
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo getSheetInfoList(int index) {
       return sheetInfoList_.get(index);
     }
     /**
-     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+     * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfoOrBuilder getSheetInfoListOrBuilder(
@@ -150,10 +154,10 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
       return sheetInfoList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -161,10 +165,10 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
       return retcode_;
     }
 
-    public static final int SHOP_TYPE_FIELD_NUMBER = 13;
+    public static final int SHOP_TYPE_FIELD_NUMBER = 9;
     private int shopType_ = 0;
     /**
-     * <code>uint32 shop_type = 13;</code>
+     * <code>uint32 shop_type = 9;</code>
      * @return The shopType.
      */
     @java.lang.Override
@@ -186,23 +190,19 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
-      }
       for (int i = 0; i < sheetInfoList_.size(); i++) {
-        output.writeMessage(6, sheetInfoList_.get(i));
+        output.writeMessage(7, sheetInfoList_.get(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(8, retcode_);
       }
       if (shopType_ != 0) {
-        output.writeUInt32(13, shopType_);
+        output.writeUInt32(9, shopType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
-      }
 
           {
             final int count = sheetInfoList_.size();
@@ -212,9 +212,13 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
             }
             size += 1 * count;
           }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, retcode_);
+      }
       if (shopType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, shopType_);
+          .computeUInt32Size(9, shopType_);
       }
       return size;
     }
@@ -363,6 +367,10 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2890
+     * </pre>
+     *
      * Protobuf type {@code GetActivityShopSheetInfoRsp}
      */
     public static final class Builder extends
@@ -527,12 +535,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 8: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 50: {
+              case 58: {
                 emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.parser(),
@@ -544,12 +547,17 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
                   sheetInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 50
-              case 104: {
+              } // case 58
+              case 64: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
+              case 72: {
                 shopType_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,7 +588,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
           emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo, emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.Builder, emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfoOrBuilder> sheetInfoListBuilder_;
 
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> getSheetInfoListList() {
         if (sheetInfoListBuilder_ == null) {
@@ -590,7 +598,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public int getSheetInfoListCount() {
         if (sheetInfoListBuilder_ == null) {
@@ -600,7 +608,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo getSheetInfoList(int index) {
         if (sheetInfoListBuilder_ == null) {
@@ -610,7 +618,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public Builder setSheetInfoList(
           int index, emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo value) {
@@ -625,7 +633,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public Builder setSheetInfoList(
           int index, emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.Builder builderForValue) {
@@ -639,7 +647,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public Builder addSheetInfoList(emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo value) {
         if (sheetInfoListBuilder_ == null) {
@@ -653,7 +661,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public Builder addSheetInfoList(
           int index, emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo value) {
@@ -668,7 +676,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public Builder addSheetInfoList(
           emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.Builder builderForValue) {
@@ -682,7 +690,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public Builder addSheetInfoList(
           int index, emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.Builder builderForValue) {
@@ -696,7 +704,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public Builder addAllSheetInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo> values) {
@@ -711,7 +719,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public Builder clearSheetInfoList() {
         if (sheetInfoListBuilder_ == null) {
@@ -724,7 +732,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public Builder removeSheetInfoList(int index) {
         if (sheetInfoListBuilder_ == null) {
@@ -737,14 +745,14 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.Builder getSheetInfoListBuilder(
           int index) {
         return internalGetSheetInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfoOrBuilder getSheetInfoListOrBuilder(
           int index) {
@@ -754,7 +762,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfoOrBuilder> 
            getSheetInfoListOrBuilderList() {
@@ -765,14 +773,14 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.Builder addSheetInfoListBuilder() {
         return internalGetSheetInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.Builder addSheetInfoListBuilder(
           int index) {
@@ -780,7 +788,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
             index, emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 6;</code>
+       * <code>repeated .ActivityShopSheetInfo sheet_info_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.Builder> 
            getSheetInfoListBuilderList() {
@@ -803,7 +811,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -811,7 +819,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -823,7 +831,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -835,7 +843,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
 
       private int shopType_ ;
       /**
-       * <code>uint32 shop_type = 13;</code>
+       * <code>uint32 shop_type = 9;</code>
        * @return The shopType.
        */
       @java.lang.Override
@@ -843,7 +851,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return shopType_;
       }
       /**
-       * <code>uint32 shop_type = 13;</code>
+       * <code>uint32 shop_type = 9;</code>
        * @param value The shopType to set.
        * @return This builder for chaining.
        */
@@ -855,7 +863,7 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 shop_type = 13;</code>
+       * <code>uint32 shop_type = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearShopType() {
@@ -932,9 +940,9 @@ public final class GetActivityShopSheetInfoRspOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!GetActivityShopSheetInfoRsp.proto\032\033Act" +
       "ivityShopSheetInfo.proto\"r\n\033GetActivityS" +
-      "hopSheetInfoRsp\022/\n\017sheet_info_list\030\006 \003(\013" +
-      "2\026.ActivityShopSheetInfo\022\017\n\007retcode\030\001 \001(" +
-      "\005\022\021\n\tshop_type\030\r \001(\rB\033\n\031emu.grasscutter." +
+      "hopSheetInfoRsp\022/\n\017sheet_info_list\030\007 \003(\013" +
+      "2\026.ActivityShopSheetInfo\022\017\n\007retcode\030\010 \001(" +
+      "\005\022\021\n\tshop_type\030\t \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

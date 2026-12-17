@@ -31,24 +31,28 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 match_id = 7;</code>
-     * @return The matchId.
-     */
-    int getMatchId();
-
-    /**
-     * <code>uint32 expire_time = 11;</code>
+     * <code>uint32 expire_time = 6;</code>
      * @return The expireTime.
      */
     int getExpireTime();
 
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>uint32 match_id = 9;</code>
+     * @return The matchId.
+     */
+    int getMatchId();
+
+    /**
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 7501
+   * </pre>
+   *
    * Protobuf type {@code PlayerGetForceQuitBanInfoRsp}
    */
   public static final class PlayerGetForceQuitBanInfoRsp extends
@@ -90,21 +94,10 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
               emu.grasscutter.net.proto.PlayerGetForceQuitBanInfoRspOuterClass.PlayerGetForceQuitBanInfoRsp.class, emu.grasscutter.net.proto.PlayerGetForceQuitBanInfoRspOuterClass.PlayerGetForceQuitBanInfoRsp.Builder.class);
     }
 
-    public static final int MATCH_ID_FIELD_NUMBER = 7;
-    private int matchId_ = 0;
-    /**
-     * <code>uint32 match_id = 7;</code>
-     * @return The matchId.
-     */
-    @java.lang.Override
-    public int getMatchId() {
-      return matchId_;
-    }
-
-    public static final int EXPIRE_TIME_FIELD_NUMBER = 11;
+    public static final int EXPIRE_TIME_FIELD_NUMBER = 6;
     private int expireTime_ = 0;
     /**
-     * <code>uint32 expire_time = 11;</code>
+     * <code>uint32 expire_time = 6;</code>
      * @return The expireTime.
      */
     @java.lang.Override
@@ -112,10 +105,21 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
       return expireTime_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
+    public static final int MATCH_ID_FIELD_NUMBER = 9;
+    private int matchId_ = 0;
+    /**
+     * <code>uint32 match_id = 9;</code>
+     * @return The matchId.
+     */
+    @java.lang.Override
+    public int getMatchId() {
+      return matchId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -137,30 +141,30 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
+      if (expireTime_ != 0) {
+        output.writeUInt32(6, expireTime_);
       }
       if (matchId_ != 0) {
-        output.writeUInt32(7, matchId_);
+        output.writeUInt32(9, matchId_);
       }
-      if (expireTime_ != 0) {
-        output.writeUInt32(11, expireTime_);
+      if (retcode_ != 0) {
+        output.writeInt32(11, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
+      if (expireTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
+          .computeUInt32Size(6, expireTime_);
       }
       if (matchId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, matchId_);
+          .computeUInt32Size(9, matchId_);
       }
-      if (expireTime_ != 0) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, expireTime_);
+          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -186,10 +190,10 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.PlayerGetForceQuitBanInfoRspOuterClass.PlayerGetForceQuitBanInfoRsp other = (emu.grasscutter.net.proto.PlayerGetForceQuitBanInfoRspOuterClass.PlayerGetForceQuitBanInfoRsp) obj;
 
-      if (getMatchId()
-          != other.getMatchId()) return false;
       if (getExpireTime()
           != other.getExpireTime()) return false;
+      if (getMatchId()
+          != other.getMatchId()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +207,10 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MATCH_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMatchId();
       hash = (37 * hash) + EXPIRE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getExpireTime();
+      hash = (37 * hash) + MATCH_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMatchId();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -307,6 +311,10 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7501
+     * </pre>
+     *
      * Protobuf type {@code PlayerGetForceQuitBanInfoRsp}
      */
     public static final class Builder extends
@@ -340,8 +348,8 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        matchId_ = 0;
         expireTime_ = 0;
+        matchId_ = 0;
         retcode_ = 0;
         return this;
       }
@@ -377,10 +385,10 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
       private void buildPartial0(emu.grasscutter.net.proto.PlayerGetForceQuitBanInfoRspOuterClass.PlayerGetForceQuitBanInfoRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.matchId_ = matchId_;
+          result.expireTime_ = expireTime_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.expireTime_ = expireTime_;
+          result.matchId_ = matchId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.retcode_ = retcode_;
@@ -399,11 +407,11 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerGetForceQuitBanInfoRspOuterClass.PlayerGetForceQuitBanInfoRsp other) {
         if (other == emu.grasscutter.net.proto.PlayerGetForceQuitBanInfoRspOuterClass.PlayerGetForceQuitBanInfoRsp.getDefaultInstance()) return this;
-        if (other.getMatchId() != 0) {
-          setMatchId(other.getMatchId());
-        }
         if (other.getExpireTime() != 0) {
           setExpireTime(other.getExpireTime());
+        }
+        if (other.getMatchId() != 0) {
+          setMatchId(other.getMatchId());
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
@@ -433,18 +441,18 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
                 done = true;
                 break;
               case 48: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 48
-              case 56: {
-                matchId_ = input.readUInt32();
+                expireTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 88: {
-                expireTime_ = input.readUInt32();
+              } // case 48
+              case 72: {
+                matchId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 88: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 88
               default: {
@@ -464,41 +472,9 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private int matchId_ ;
-      /**
-       * <code>uint32 match_id = 7;</code>
-       * @return The matchId.
-       */
-      @java.lang.Override
-      public int getMatchId() {
-        return matchId_;
-      }
-      /**
-       * <code>uint32 match_id = 7;</code>
-       * @param value The matchId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMatchId(int value) {
-
-        matchId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 match_id = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMatchId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        matchId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int expireTime_ ;
       /**
-       * <code>uint32 expire_time = 11;</code>
+       * <code>uint32 expire_time = 6;</code>
        * @return The expireTime.
        */
       @java.lang.Override
@@ -506,31 +482,63 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
         return expireTime_;
       }
       /**
-       * <code>uint32 expire_time = 11;</code>
+       * <code>uint32 expire_time = 6;</code>
        * @param value The expireTime to set.
        * @return This builder for chaining.
        */
       public Builder setExpireTime(int value) {
 
         expireTime_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 expire_time = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpireTime() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        expireTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int matchId_ ;
+      /**
+       * <code>uint32 match_id = 9;</code>
+       * @return The matchId.
+       */
+      @java.lang.Override
+      public int getMatchId() {
+        return matchId_;
+      }
+      /**
+       * <code>uint32 match_id = 9;</code>
+       * @param value The matchId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMatchId(int value) {
+
+        matchId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 expire_time = 11;</code>
+       * <code>uint32 match_id = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearExpireTime() {
+      public Builder clearMatchId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        expireTime_ = 0;
+        matchId_ = 0;
         onChanged();
         return this;
       }
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -626,8 +634,8 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
   static {
     java.lang.String[] descriptorData = {
       "\n\"PlayerGetForceQuitBanInfoRsp.proto\"V\n\034" +
-      "PlayerGetForceQuitBanInfoRsp\022\020\n\010match_id" +
-      "\030\007 \001(\r\022\023\n\013expire_time\030\013 \001(\r\022\017\n\007retcode\030\006" +
+      "PlayerGetForceQuitBanInfoRsp\022\023\n\013expire_t" +
+      "ime\030\006 \001(\r\022\020\n\010match_id\030\t \001(\r\022\017\n\007retcode\030\013" +
       " \001(\005B\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };
@@ -640,7 +648,7 @@ public final class PlayerGetForceQuitBanInfoRspOuterClass extends com.google.pro
     internal_static_PlayerGetForceQuitBanInfoRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerGetForceQuitBanInfoRsp_descriptor,
-        new java.lang.String[] { "MatchId", "ExpireTime", "Retcode", });
+        new java.lang.String[] { "ExpireTime", "MatchId", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

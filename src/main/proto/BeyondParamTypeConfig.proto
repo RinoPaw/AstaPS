@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondParamEnumType.proto";
+import "BeyondStructReferenceConfig.proto";
+
+message BeyondParamTypeConfig {
+  BeyondParamEnumType param_enum_type = 1;
+  BeyondStructReferenceConfig struct_reference = 2;
+}

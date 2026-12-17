@@ -9,8 +9,8 @@ message InvestigationMonster {
     LockState_LOCK_NONE = 0;
     LockState_LOCK_QUEST = 1;
   }
-  repeated _InvestigationMonsterDetail _investigation_monster_detail_list = 1898;
-  uint32 id = 15;
-  uint32 city_id = 8;
-  InvestigationMonster.LockState lock_state = 9;
+  InvestigationMonster.LockState lock_state = 1;
+  uint32 id = 7;
+  uint32 city_id = 12;
+  repeated _InvestigationMonsterDetail _investigation_monster_detail_list = 437;
 }

@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EIOADNHKGIL.proto";
+import "Vector.proto";
+import "_CurrentPhase.proto";
+
+message DFMNLAPMOBK {
+  int32 KBOBPDEHBAF = 1;
+  int32 IGIIMFMFLBN = 2;
+  string FEJBHJFMHHP = 3;
+  bool DNGMEEJIIFA = 4;
+  bool JOBOFCKGLGI = 5;
+  Vector EDJDEBBMFHM = 6;
+  Vector rot = 7;
+  float NCMDLLPBLEJ = 8;
+  _CurrentPhase AEHFMJKOBOB = 9;
+  repeated int32 FFLBFKCEKNC = 10;
+  EIOADNHKGIL CNGENNDPCAC = 11;
+  _CurrentPhase JPPNLBNCKLK = 12;
+  bool NENHBMCHEBE = 13;
+}

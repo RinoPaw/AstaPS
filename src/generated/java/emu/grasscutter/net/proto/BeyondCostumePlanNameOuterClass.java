@@ -31,28 +31,24 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _data_index = 12;</code>
-     * @return The dataIndex.
-     */
-    int getDataIndex();
-
-    /**
-     * <code>string name = 13;</code>
+     * <code>string name = 1;</code>
      * @return The name.
      */
     java.lang.String getName();
     /**
-     * <code>string name = 13;</code>
+     * <code>string name = 1;</code>
      * @return The bytes for name.
      */
     com.google.protobuf.ByteString
         getNameBytes();
+
+    /**
+     * <code>uint32 _data_index = 11;</code>
+     * @return The dataIndex.
+     */
+    int getDataIndex();
   }
   /**
-   * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
-   * </pre>
-   *
    * Protobuf type {@code BeyondCostumePlanName}
    */
   public static final class BeyondCostumePlanName extends
@@ -95,22 +91,11 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.class, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder.class);
     }
 
-    public static final int _DATA_INDEX_FIELD_NUMBER = 12;
-    private int DataIndex_ = 0;
-    /**
-     * <code>uint32 _data_index = 12;</code>
-     * @return The dataIndex.
-     */
-    @java.lang.Override
-    public int getDataIndex() {
-      return DataIndex_;
-    }
-
-    public static final int NAME_FIELD_NUMBER = 13;
+    public static final int NAME_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object name_ = "";
     /**
-     * <code>string name = 13;</code>
+     * <code>string name = 1;</code>
      * @return The name.
      */
     @java.lang.Override
@@ -127,7 +112,7 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
       }
     }
     /**
-     * <code>string name = 13;</code>
+     * <code>string name = 1;</code>
      * @return The bytes for name.
      */
     @java.lang.Override
@@ -145,6 +130,17 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
       }
     }
 
+    public static final int _DATA_INDEX_FIELD_NUMBER = 11;
+    private int DataIndex_ = 0;
+    /**
+     * <code>uint32 _data_index = 11;</code>
+     * @return The dataIndex.
+     */
+    @java.lang.Override
+    public int getDataIndex() {
+      return DataIndex_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -159,22 +155,22 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (DataIndex_ != 0) {
-        output.writeUInt32(12, DataIndex_);
-      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(name_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 13, name_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 1, name_);
+      }
+      if (DataIndex_ != 0) {
+        output.writeUInt32(11, DataIndex_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(name_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(1, name_);
+      }
       if (DataIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, DataIndex_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(name_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(13, name_);
+          .computeUInt32Size(11, DataIndex_);
       }
       return size;
     }
@@ -200,10 +196,10 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName other = (emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName) obj;
 
-      if (getDataIndex()
-          != other.getDataIndex()) return false;
       if (!getName()
           .equals(other.getName())) return false;
+      if (getDataIndex()
+          != other.getDataIndex()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -215,10 +211,10 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + _DATA_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getDataIndex();
       hash = (37 * hash) + NAME_FIELD_NUMBER;
       hash = (53 * hash) + getName().hashCode();
+      hash = (37 * hash) + _DATA_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getDataIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -317,10 +313,6 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
-     * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
-     * </pre>
-     *
      * Protobuf type {@code BeyondCostumePlanName}
      */
     public static final class Builder extends
@@ -354,8 +346,8 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        DataIndex_ = 0;
         name_ = "";
+        DataIndex_ = 0;
         return this;
       }
 
@@ -390,10 +382,10 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.DataIndex_ = DataIndex_;
+          result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.name_ = name_;
+          result.DataIndex_ = DataIndex_;
         }
       }
 
@@ -409,13 +401,13 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName other) {
         if (other == emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.getDefaultInstance()) return this;
-        if (other.getDataIndex() != 0) {
-          setDataIndex(other.getDataIndex());
-        }
         if (!other.getName().isEmpty()) {
           name_ = other.name_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
+        }
+        if (other.getDataIndex() != 0) {
+          setDataIndex(other.getDataIndex());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -441,16 +433,16 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 96: {
-                DataIndex_ = input.readUInt32();
+              case 10: {
+                name_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
-              case 106: {
-                name_ = input.readStringRequireUtf8();
+              } // case 10
+              case 88: {
+                DataIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 106
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,41 +460,9 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private int DataIndex_ ;
-      /**
-       * <code>uint32 _data_index = 12;</code>
-       * @return The dataIndex.
-       */
-      @java.lang.Override
-      public int getDataIndex() {
-        return DataIndex_;
-      }
-      /**
-       * <code>uint32 _data_index = 12;</code>
-       * @param value The dataIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDataIndex(int value) {
-
-        DataIndex_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _data_index = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDataIndex() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        DataIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object name_ = "";
       /**
-       * <code>string name = 13;</code>
+       * <code>string name = 1;</code>
        * @return The name.
        */
       public java.lang.String getName() {
@@ -518,7 +478,7 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>string name = 13;</code>
+       * <code>string name = 1;</code>
        * @return The bytes for name.
        */
       public com.google.protobuf.ByteString
@@ -535,7 +495,7 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>string name = 13;</code>
+       * <code>string name = 1;</code>
        * @param value The name to set.
        * @return This builder for chaining.
        */
@@ -543,22 +503,22 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         name_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string name = 13;</code>
+       * <code>string name = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearName() {
         name_ = getDefaultInstance().getName();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
       /**
-       * <code>string name = 13;</code>
+       * <code>string name = 1;</code>
        * @param value The bytes for name to set.
        * @return This builder for chaining.
        */
@@ -567,7 +527,39 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private int DataIndex_ ;
+      /**
+       * <code>uint32 _data_index = 11;</code>
+       * @return The dataIndex.
+       */
+      @java.lang.Override
+      public int getDataIndex() {
+        return DataIndex_;
+      }
+      /**
+       * <code>uint32 _data_index = 11;</code>
+       * @param value The dataIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDataIndex(int value) {
+
+        DataIndex_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _data_index = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDataIndex() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        DataIndex_ = 0;
         onChanged();
         return this;
       }
@@ -638,8 +630,8 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033BeyondCostumePlanName.proto\":\n\025BeyondC" +
-      "ostumePlanName\022\023\n\013_data_index\030\014 \001(\r\022\014\n\004n" +
-      "ame\030\r \001(\tB\033\n\031emu.grasscutter.net.protob\006" +
+      "ostumePlanName\022\014\n\004name\030\001 \001(\t\022\023\n\013_data_in" +
+      "dex\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -651,7 +643,7 @@ public final class BeyondCostumePlanNameOuterClass extends com.google.protobuf.G
     internal_static_BeyondCostumePlanName_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BeyondCostumePlanName_descriptor,
-        new java.lang.String[] { "DataIndex", "Name", });
+        new java.lang.String[] { "Name", "DataIndex", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

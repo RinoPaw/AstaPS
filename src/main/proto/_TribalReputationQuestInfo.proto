@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _TribalReputationQuestInfo {
+  bool is_open = 1;
+  repeated uint32 EOIKEGGKCNB = 7;
+  repeated uint32 ALNNJOJMNCF = 15;
+}

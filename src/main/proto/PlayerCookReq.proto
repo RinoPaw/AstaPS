@@ -2,11 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 25501
 message PlayerCookReq {
-  uint32 cook_count = 12;
-  uint32 qte_quality = 4;
-  uint32 EBPHDCJFJEF = 2;
-  uint32 assist_avatar = 6;
-  uint32 MJAKDGHIIFB = 13;
-  uint32 recipe_id = 8;
+  uint32 qte_quality = 3;
+  uint32 recipe_id = 4;
+  uint32 GFLBGMPGCIE = 8;
+  uint32 DBKPLLAKLAB = 13;
+  uint32 cook_count = 14;
+  uint32 assist_avatar = 15;
 }

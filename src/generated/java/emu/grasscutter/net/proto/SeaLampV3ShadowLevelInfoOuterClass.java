@@ -31,12 +31,6 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 min_finish_time = 3;</code>
-     * @return The minFinishTime.
-     */
-    int getMinFinishTime();
-
-    /**
      * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
@@ -47,6 +41,12 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
      * @return The isOpen.
      */
     boolean getIsOpen();
+
+    /**
+     * <code>uint32 min_finish_time = 3;</code>
+     * @return The minFinishTime.
+     */
+    int getMinFinishTime();
   }
   /**
    * Protobuf type {@code SeaLampV3ShadowLevelInfo}
@@ -90,17 +90,6 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.SeaLampV3ShadowLevelInfoOuterClass.SeaLampV3ShadowLevelInfo.class, emu.grasscutter.net.proto.SeaLampV3ShadowLevelInfoOuterClass.SeaLampV3ShadowLevelInfo.Builder.class);
     }
 
-    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 3;
-    private int minFinishTime_ = 0;
-    /**
-     * <code>uint32 min_finish_time = 3;</code>
-     * @return The minFinishTime.
-     */
-    @java.lang.Override
-    public int getMinFinishTime() {
-      return minFinishTime_;
-    }
-
     public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
     @java.lang.Override
     public boolean getIsOpen() {
       return isOpen_;
+    }
+
+    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 3;
+    private int minFinishTime_ = 0;
+    /**
+     * <code>uint32 min_finish_time = 3;</code>
+     * @return The minFinishTime.
+     */
+    @java.lang.Override
+    public int getMinFinishTime() {
+      return minFinishTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.SeaLampV3ShadowLevelInfoOuterClass.SeaLampV3ShadowLevelInfo other = (emu.grasscutter.net.proto.SeaLampV3ShadowLevelInfoOuterClass.SeaLampV3ShadowLevelInfo) obj;
 
-      if (getMinFinishTime()
-          != other.getMinFinishTime()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (getMinFinishTime()
+          != other.getMinFinishTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MIN_FINISH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getMinFinishTime();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + MIN_FINISH_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getMinFinishTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        minFinishTime_ = 0;
         levelId_ = 0;
         isOpen_ = false;
+        minFinishTime_ = 0;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
       private void buildPartial0(emu.grasscutter.net.proto.SeaLampV3ShadowLevelInfoOuterClass.SeaLampV3ShadowLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.minFinishTime_ = minFinishTime_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.minFinishTime_ = minFinishTime_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SeaLampV3ShadowLevelInfoOuterClass.SeaLampV3ShadowLevelInfo other) {
         if (other == emu.grasscutter.net.proto.SeaLampV3ShadowLevelInfoOuterClass.SeaLampV3ShadowLevelInfo.getDefaultInstance()) return this;
-        if (other.getMinFinishTime() != 0) {
-          setMinFinishTime(other.getMinFinishTime());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
+        }
+        if (other.getMinFinishTime() != 0) {
+          setMinFinishTime(other.getMinFinishTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,17 +435,17 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 minFinishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,38 +465,6 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private int minFinishTime_ ;
-      /**
-       * <code>uint32 min_finish_time = 3;</code>
-       * @return The minFinishTime.
-       */
-      @java.lang.Override
-      public int getMinFinishTime() {
-        return minFinishTime_;
-      }
-      /**
-       * <code>uint32 min_finish_time = 3;</code>
-       * @param value The minFinishTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMinFinishTime(int value) {
-
-        minFinishTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 min_finish_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMinFinishTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        minFinishTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int levelId_ ;
       /**
        * <code>uint32 level_id = 1;</code>
@@ -514,7 +482,7 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,7 +491,7 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         levelId_ = 0;
         onChanged();
         return this;
@@ -546,7 +514,7 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +523,40 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int minFinishTime_ ;
+      /**
+       * <code>uint32 min_finish_time = 3;</code>
+       * @return The minFinishTime.
+       */
+      @java.lang.Override
+      public int getMinFinishTime() {
+        return minFinishTime_;
+      }
+      /**
+       * <code>uint32 min_finish_time = 3;</code>
+       * @param value The minFinishTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMinFinishTime(int value) {
+
+        minFinishTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 min_finish_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMinFinishTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        minFinishTime_ = 0;
         onChanged();
         return this;
       }
@@ -627,9 +627,10 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036SeaLampV3ShadowLevelInfo.proto\"V\n\030SeaL" +
-      "ampV3ShadowLevelInfo\022\027\n\017min_finish_time\030" +
-      "\003 \001(\r\022\020\n\010level_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "ampV3ShadowLevelInfo\022\020\n\010level_id\030\001 \001(\r\022\017" +
+      "\n\007is_open\030\002 \001(\010\022\027\n\017min_finish_time\030\003 \001(\r" +
+      "B?\n\031emu.grasscutter.net.protoB\"SeaLampV3" +
+      "ShadowLevelInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -640,7 +641,7 @@ public final class SeaLampV3ShadowLevelInfoOuterClass extends com.google.protobu
     internal_static_SeaLampV3ShadowLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SeaLampV3ShadowLevelInfo_descriptor,
-        new java.lang.String[] { "MinFinishTime", "LevelId", "IsOpen", });
+        new java.lang.String[] { "LevelId", "IsOpen", "MinFinishTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

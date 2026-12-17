@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AIFHODMHPFG.proto";
+
+message BeyondLocalRoleStatusSlotData {
+  bool ALMGAIFFHKC = 1;
+  AIFHODMHPFG PDJBGBLEEAG = 2;
+  bool NINHNCIAHLG = 3;
+  uint32 NDNBCKBNNJK = 4;
+}

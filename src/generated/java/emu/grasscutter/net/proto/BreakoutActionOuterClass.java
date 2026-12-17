@@ -31,6 +31,47 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
+     * @return The enum numeric value on the wire for actionType.
+     */
+    int getActionTypeValue();
+    /**
+     * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
+     * @return The actionType.
+     */
+    emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType getActionType();
+
+    /**
+     * <code>uint64 client_game_time = 2;</code>
+     * @return The clientGameTime.
+     */
+    long getClientGameTime();
+
+    /**
+     * <code>uint64 server_game_time = 3;</code>
+     * @return The serverGameTime.
+     */
+    long getServerGameTime();
+
+    /**
+     * <code>bool is_failed = 4;</code>
+     * @return The isFailed.
+     */
+    boolean getIsFailed();
+
+    /**
+     * <code>uint32 pre_index = 5;</code>
+     * @return The preIndex.
+     */
+    int getPreIndex();
+
+    /**
+     * <code>uint32 new_index = 6;</code>
+     * @return The newIndex.
+     */
+    int getNewIndex();
+
+    /**
      * <code>.BreakoutVector2 pos = 7;</code>
      * @return Whether the pos field is set.
      */
@@ -44,21 +85,6 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
      * <code>.BreakoutVector2 pos = 7;</code>
      */
     emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getPosOrBuilder();
-
-    /**
-     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-     * @return Whether the extraBallDir field is set.
-     */
-    boolean hasExtraBallDir();
-    /**
-     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-     * @return The extraBallDir.
-     */
-    emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getExtraBallDir();
-    /**
-     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-     */
-    emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getExtraBallDirOrBuilder();
 
     /**
      * <code>.BreakoutVector2 move_dir = 8;</code>
@@ -76,60 +102,6 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
     emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getMoveDirOrBuilder();
 
     /**
-     * <code>uint64 server_game_time = 3;</code>
-     * @return The serverGameTime.
-     */
-    long getServerGameTime();
-
-    /**
-     * <code>uint32 new_index = 6;</code>
-     * @return The newIndex.
-     */
-    int getNewIndex();
-
-    /**
-     * <code>uint32 element_reaction_buff = 12;</code>
-     * @return The elementReactionBuff.
-     */
-    int getElementReactionBuff();
-
-    /**
-     * <code>uint32 element_type = 11;</code>
-     * @return The elementType.
-     */
-    int getElementType();
-
-    /**
-     * <code>bool is_failed = 4;</code>
-     * @return The isFailed.
-     */
-    boolean getIsFailed();
-
-    /**
-     * <code>bool has_extra_ball = 14;</code>
-     * @return The hasExtraBall.
-     */
-    boolean getHasExtraBall();
-
-    /**
-     * <code>uint32 pre_index = 5;</code>
-     * @return The preIndex.
-     */
-    int getPreIndex();
-
-    /**
-     * <code>uint32 speed_increase_count = 13;</code>
-     * @return The speedIncreaseCount.
-     */
-    int getSpeedIncreaseCount();
-
-    /**
-     * <code>uint32 extra_ball_index = 16;</code>
-     * @return The extraBallIndex.
-     */
-    int getExtraBallIndex();
-
-    /**
      * <code>int32 speed = 9;</code>
      * @return The speed.
      */
@@ -142,27 +114,55 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
     int getPeerId();
 
     /**
-     * <code>uint64 client_game_time = 2;</code>
-     * @return The clientGameTime.
+     * <code>uint32 element_type = 11;</code>
+     * @return The elementType.
      */
-    long getClientGameTime();
+    int getElementType();
+
+    /**
+     * <code>uint32 element_reaction_buff = 12;</code>
+     * @return The elementReactionBuff.
+     */
+    int getElementReactionBuff();
+
+    /**
+     * <code>uint32 speed_increase_count = 13;</code>
+     * @return The speedIncreaseCount.
+     */
+    int getSpeedIncreaseCount();
+
+    /**
+     * <code>bool has_extra_ball = 14;</code>
+     * @return The hasExtraBall.
+     */
+    boolean getHasExtraBall();
+
+    /**
+     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+     * @return Whether the extraBallDir field is set.
+     */
+    boolean hasExtraBallDir();
+    /**
+     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+     * @return The extraBallDir.
+     */
+    emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getExtraBallDir();
+    /**
+     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+     */
+    emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getExtraBallDirOrBuilder();
+
+    /**
+     * <code>uint32 extra_ball_index = 16;</code>
+     * @return The extraBallIndex.
+     */
+    int getExtraBallIndex();
 
     /**
      * <code>int32 offset = 17;</code>
      * @return The offset.
      */
     int getOffset();
-
-    /**
-     * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
-     * @return The enum numeric value on the wire for actionType.
-     */
-    int getActionTypeValue();
-    /**
-     * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
-     * @return The actionType.
-     */
-    emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType getActionType();
 
     /**
      * <code>uint64 execution_game_time = 18;</code>
@@ -358,6 +358,79 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
     }
 
     private int bitField0_;
+    public static final int ACTION_TYPE_FIELD_NUMBER = 1;
+    private int actionType_ = 0;
+    /**
+     * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
+     * @return The enum numeric value on the wire for actionType.
+     */
+    @java.lang.Override public int getActionTypeValue() {
+      return actionType_;
+    }
+    /**
+     * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
+     * @return The actionType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType getActionType() {
+      emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType result = emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType.forNumber(actionType_);
+      return result == null ? emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType.UNRECOGNIZED : result;
+    }
+
+    public static final int CLIENT_GAME_TIME_FIELD_NUMBER = 2;
+    private long clientGameTime_ = 0L;
+    /**
+     * <code>uint64 client_game_time = 2;</code>
+     * @return The clientGameTime.
+     */
+    @java.lang.Override
+    public long getClientGameTime() {
+      return clientGameTime_;
+    }
+
+    public static final int SERVER_GAME_TIME_FIELD_NUMBER = 3;
+    private long serverGameTime_ = 0L;
+    /**
+     * <code>uint64 server_game_time = 3;</code>
+     * @return The serverGameTime.
+     */
+    @java.lang.Override
+    public long getServerGameTime() {
+      return serverGameTime_;
+    }
+
+    public static final int IS_FAILED_FIELD_NUMBER = 4;
+    private boolean isFailed_ = false;
+    /**
+     * <code>bool is_failed = 4;</code>
+     * @return The isFailed.
+     */
+    @java.lang.Override
+    public boolean getIsFailed() {
+      return isFailed_;
+    }
+
+    public static final int PRE_INDEX_FIELD_NUMBER = 5;
+    private int preIndex_ = 0;
+    /**
+     * <code>uint32 pre_index = 5;</code>
+     * @return The preIndex.
+     */
+    @java.lang.Override
+    public int getPreIndex() {
+      return preIndex_;
+    }
+
+    public static final int NEW_INDEX_FIELD_NUMBER = 6;
+    private int newIndex_ = 0;
+    /**
+     * <code>uint32 new_index = 6;</code>
+     * @return The newIndex.
+     */
+    @java.lang.Override
+    public int getNewIndex() {
+      return newIndex_;
+    }
+
     public static final int POS_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 pos_;
     /**
@@ -384,32 +457,6 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       return pos_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : pos_;
     }
 
-    public static final int EXTRA_BALL_DIR_FIELD_NUMBER = 15;
-    private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 extraBallDir_;
-    /**
-     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-     * @return Whether the extraBallDir field is set.
-     */
-    @java.lang.Override
-    public boolean hasExtraBallDir() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-     * @return The extraBallDir.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getExtraBallDir() {
-      return extraBallDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : extraBallDir_;
-    }
-    /**
-     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getExtraBallDirOrBuilder() {
-      return extraBallDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : extraBallDir_;
-    }
-
     public static final int MOVE_DIR_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 moveDir_;
     /**
@@ -418,7 +465,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
      */
     @java.lang.Override
     public boolean hasMoveDir() {
-      return ((bitField0_ & 0x00000004) != 0);
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <code>.BreakoutVector2 move_dir = 8;</code>
@@ -434,105 +481,6 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getMoveDirOrBuilder() {
       return moveDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : moveDir_;
-    }
-
-    public static final int SERVER_GAME_TIME_FIELD_NUMBER = 3;
-    private long serverGameTime_ = 0L;
-    /**
-     * <code>uint64 server_game_time = 3;</code>
-     * @return The serverGameTime.
-     */
-    @java.lang.Override
-    public long getServerGameTime() {
-      return serverGameTime_;
-    }
-
-    public static final int NEW_INDEX_FIELD_NUMBER = 6;
-    private int newIndex_ = 0;
-    /**
-     * <code>uint32 new_index = 6;</code>
-     * @return The newIndex.
-     */
-    @java.lang.Override
-    public int getNewIndex() {
-      return newIndex_;
-    }
-
-    public static final int ELEMENT_REACTION_BUFF_FIELD_NUMBER = 12;
-    private int elementReactionBuff_ = 0;
-    /**
-     * <code>uint32 element_reaction_buff = 12;</code>
-     * @return The elementReactionBuff.
-     */
-    @java.lang.Override
-    public int getElementReactionBuff() {
-      return elementReactionBuff_;
-    }
-
-    public static final int ELEMENT_TYPE_FIELD_NUMBER = 11;
-    private int elementType_ = 0;
-    /**
-     * <code>uint32 element_type = 11;</code>
-     * @return The elementType.
-     */
-    @java.lang.Override
-    public int getElementType() {
-      return elementType_;
-    }
-
-    public static final int IS_FAILED_FIELD_NUMBER = 4;
-    private boolean isFailed_ = false;
-    /**
-     * <code>bool is_failed = 4;</code>
-     * @return The isFailed.
-     */
-    @java.lang.Override
-    public boolean getIsFailed() {
-      return isFailed_;
-    }
-
-    public static final int HAS_EXTRA_BALL_FIELD_NUMBER = 14;
-    private boolean hasExtraBall_ = false;
-    /**
-     * <code>bool has_extra_ball = 14;</code>
-     * @return The hasExtraBall.
-     */
-    @java.lang.Override
-    public boolean getHasExtraBall() {
-      return hasExtraBall_;
-    }
-
-    public static final int PRE_INDEX_FIELD_NUMBER = 5;
-    private int preIndex_ = 0;
-    /**
-     * <code>uint32 pre_index = 5;</code>
-     * @return The preIndex.
-     */
-    @java.lang.Override
-    public int getPreIndex() {
-      return preIndex_;
-    }
-
-    public static final int SPEED_INCREASE_COUNT_FIELD_NUMBER = 13;
-    private int speedIncreaseCount_ = 0;
-    /**
-     * <code>uint32 speed_increase_count = 13;</code>
-     * @return The speedIncreaseCount.
-     */
-    @java.lang.Override
-    public int getSpeedIncreaseCount() {
-      return speedIncreaseCount_;
-    }
-
-    public static final int EXTRA_BALL_INDEX_FIELD_NUMBER = 16;
-    private int extraBallIndex_ = 0;
-    /**
-     * <code>uint32 extra_ball_index = 16;</code>
-     * @return The extraBallIndex.
-     */
-    @java.lang.Override
-    public int getExtraBallIndex() {
-      return extraBallIndex_;
     }
 
     public static final int SPEED_FIELD_NUMBER = 9;
@@ -557,15 +505,85 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       return peerId_;
     }
 
-    public static final int CLIENT_GAME_TIME_FIELD_NUMBER = 2;
-    private long clientGameTime_ = 0L;
+    public static final int ELEMENT_TYPE_FIELD_NUMBER = 11;
+    private int elementType_ = 0;
     /**
-     * <code>uint64 client_game_time = 2;</code>
-     * @return The clientGameTime.
+     * <code>uint32 element_type = 11;</code>
+     * @return The elementType.
      */
     @java.lang.Override
-    public long getClientGameTime() {
-      return clientGameTime_;
+    public int getElementType() {
+      return elementType_;
+    }
+
+    public static final int ELEMENT_REACTION_BUFF_FIELD_NUMBER = 12;
+    private int elementReactionBuff_ = 0;
+    /**
+     * <code>uint32 element_reaction_buff = 12;</code>
+     * @return The elementReactionBuff.
+     */
+    @java.lang.Override
+    public int getElementReactionBuff() {
+      return elementReactionBuff_;
+    }
+
+    public static final int SPEED_INCREASE_COUNT_FIELD_NUMBER = 13;
+    private int speedIncreaseCount_ = 0;
+    /**
+     * <code>uint32 speed_increase_count = 13;</code>
+     * @return The speedIncreaseCount.
+     */
+    @java.lang.Override
+    public int getSpeedIncreaseCount() {
+      return speedIncreaseCount_;
+    }
+
+    public static final int HAS_EXTRA_BALL_FIELD_NUMBER = 14;
+    private boolean hasExtraBall_ = false;
+    /**
+     * <code>bool has_extra_ball = 14;</code>
+     * @return The hasExtraBall.
+     */
+    @java.lang.Override
+    public boolean getHasExtraBall() {
+      return hasExtraBall_;
+    }
+
+    public static final int EXTRA_BALL_DIR_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 extraBallDir_;
+    /**
+     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+     * @return Whether the extraBallDir field is set.
+     */
+    @java.lang.Override
+    public boolean hasExtraBallDir() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+     * @return The extraBallDir.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getExtraBallDir() {
+      return extraBallDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : extraBallDir_;
+    }
+    /**
+     * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getExtraBallDirOrBuilder() {
+      return extraBallDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : extraBallDir_;
+    }
+
+    public static final int EXTRA_BALL_INDEX_FIELD_NUMBER = 16;
+    private int extraBallIndex_ = 0;
+    /**
+     * <code>uint32 extra_ball_index = 16;</code>
+     * @return The extraBallIndex.
+     */
+    @java.lang.Override
+    public int getExtraBallIndex() {
+      return extraBallIndex_;
     }
 
     public static final int OFFSET_FIELD_NUMBER = 17;
@@ -577,24 +595,6 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public int getOffset() {
       return offset_;
-    }
-
-    public static final int ACTION_TYPE_FIELD_NUMBER = 1;
-    private int actionType_ = 0;
-    /**
-     * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
-     * @return The enum numeric value on the wire for actionType.
-     */
-    @java.lang.Override public int getActionTypeValue() {
-      return actionType_;
-    }
-    /**
-     * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
-     * @return The actionType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType getActionType() {
-      emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType result = emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType.forNumber(actionType_);
-      return result == null ? emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType.UNRECOGNIZED : result;
     }
 
     public static final int EXECUTION_GAME_TIME_FIELD_NUMBER = 18;
@@ -643,7 +643,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(7, getPos());
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(8, getMoveDir());
       }
       if (speed_ != 0) {
@@ -664,7 +664,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       if (hasExtraBall_ != false) {
         output.writeBool(14, hasExtraBall_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(15, getExtraBallDir());
       }
       if (extraBallIndex_ != 0) {
@@ -708,7 +708,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, getPos());
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(8, getMoveDir());
       }
@@ -736,7 +736,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(14, hasExtraBall_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(15, getExtraBallDir());
       }
@@ -776,48 +776,48 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction other = (emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction) obj;
 
+      if (actionType_ != other.actionType_) return false;
+      if (getClientGameTime()
+          != other.getClientGameTime()) return false;
+      if (getServerGameTime()
+          != other.getServerGameTime()) return false;
+      if (getIsFailed()
+          != other.getIsFailed()) return false;
+      if (getPreIndex()
+          != other.getPreIndex()) return false;
+      if (getNewIndex()
+          != other.getNewIndex()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
-      }
-      if (hasExtraBallDir() != other.hasExtraBallDir()) return false;
-      if (hasExtraBallDir()) {
-        if (!getExtraBallDir()
-            .equals(other.getExtraBallDir())) return false;
       }
       if (hasMoveDir() != other.hasMoveDir()) return false;
       if (hasMoveDir()) {
         if (!getMoveDir()
             .equals(other.getMoveDir())) return false;
       }
-      if (getServerGameTime()
-          != other.getServerGameTime()) return false;
-      if (getNewIndex()
-          != other.getNewIndex()) return false;
-      if (getElementReactionBuff()
-          != other.getElementReactionBuff()) return false;
-      if (getElementType()
-          != other.getElementType()) return false;
-      if (getIsFailed()
-          != other.getIsFailed()) return false;
-      if (getHasExtraBall()
-          != other.getHasExtraBall()) return false;
-      if (getPreIndex()
-          != other.getPreIndex()) return false;
-      if (getSpeedIncreaseCount()
-          != other.getSpeedIncreaseCount()) return false;
-      if (getExtraBallIndex()
-          != other.getExtraBallIndex()) return false;
       if (getSpeed()
           != other.getSpeed()) return false;
       if (getPeerId()
           != other.getPeerId()) return false;
-      if (getClientGameTime()
-          != other.getClientGameTime()) return false;
+      if (getElementType()
+          != other.getElementType()) return false;
+      if (getElementReactionBuff()
+          != other.getElementReactionBuff()) return false;
+      if (getSpeedIncreaseCount()
+          != other.getSpeedIncreaseCount()) return false;
+      if (getHasExtraBall()
+          != other.getHasExtraBall()) return false;
+      if (hasExtraBallDir() != other.hasExtraBallDir()) return false;
+      if (hasExtraBallDir()) {
+        if (!getExtraBallDir()
+            .equals(other.getExtraBallDir())) return false;
+      }
+      if (getExtraBallIndex()
+          != other.getExtraBallIndex()) return false;
       if (getOffset()
           != other.getOffset()) return false;
-      if (actionType_ != other.actionType_) return false;
       if (getExecutionGameTime()
           != other.getExecutionGameTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -831,50 +831,50 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ACTION_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + actionType_;
+      hash = (37 * hash) + CLIENT_GAME_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getClientGameTime());
+      hash = (37 * hash) + SERVER_GAME_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getServerGameTime());
+      hash = (37 * hash) + IS_FAILED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsFailed());
+      hash = (37 * hash) + PRE_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getPreIndex();
+      hash = (37 * hash) + NEW_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getNewIndex();
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
-      }
-      if (hasExtraBallDir()) {
-        hash = (37 * hash) + EXTRA_BALL_DIR_FIELD_NUMBER;
-        hash = (53 * hash) + getExtraBallDir().hashCode();
       }
       if (hasMoveDir()) {
         hash = (37 * hash) + MOVE_DIR_FIELD_NUMBER;
         hash = (53 * hash) + getMoveDir().hashCode();
       }
-      hash = (37 * hash) + SERVER_GAME_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getServerGameTime());
-      hash = (37 * hash) + NEW_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getNewIndex();
-      hash = (37 * hash) + ELEMENT_REACTION_BUFF_FIELD_NUMBER;
-      hash = (53 * hash) + getElementReactionBuff();
-      hash = (37 * hash) + ELEMENT_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getElementType();
-      hash = (37 * hash) + IS_FAILED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsFailed());
-      hash = (37 * hash) + HAS_EXTRA_BALL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getHasExtraBall());
-      hash = (37 * hash) + PRE_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getPreIndex();
-      hash = (37 * hash) + SPEED_INCREASE_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getSpeedIncreaseCount();
-      hash = (37 * hash) + EXTRA_BALL_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getExtraBallIndex();
       hash = (37 * hash) + SPEED_FIELD_NUMBER;
       hash = (53 * hash) + getSpeed();
       hash = (37 * hash) + PEER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPeerId();
-      hash = (37 * hash) + CLIENT_GAME_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getClientGameTime());
+      hash = (37 * hash) + ELEMENT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getElementType();
+      hash = (37 * hash) + ELEMENT_REACTION_BUFF_FIELD_NUMBER;
+      hash = (53 * hash) + getElementReactionBuff();
+      hash = (37 * hash) + SPEED_INCREASE_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getSpeedIncreaseCount();
+      hash = (37 * hash) + HAS_EXTRA_BALL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getHasExtraBall());
+      if (hasExtraBallDir()) {
+        hash = (37 * hash) + EXTRA_BALL_DIR_FIELD_NUMBER;
+        hash = (53 * hash) + getExtraBallDir().hashCode();
+      }
+      hash = (37 * hash) + EXTRA_BALL_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getExtraBallIndex();
       hash = (37 * hash) + OFFSET_FIELD_NUMBER;
       hash = (53 * hash) + getOffset();
-      hash = (37 * hash) + ACTION_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + actionType_;
       hash = (37 * hash) + EXECUTION_GAME_TIME_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getExecutionGameTime());
@@ -1009,43 +1009,43 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
           internalGetPosFieldBuilder();
-          internalGetExtraBallDirFieldBuilder();
           internalGetMoveDirFieldBuilder();
+          internalGetExtraBallDirFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        actionType_ = 0;
+        clientGameTime_ = 0L;
+        serverGameTime_ = 0L;
+        isFailed_ = false;
+        preIndex_ = 0;
+        newIndex_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
-        }
-        extraBallDir_ = null;
-        if (extraBallDirBuilder_ != null) {
-          extraBallDirBuilder_.dispose();
-          extraBallDirBuilder_ = null;
         }
         moveDir_ = null;
         if (moveDirBuilder_ != null) {
           moveDirBuilder_.dispose();
           moveDirBuilder_ = null;
         }
-        serverGameTime_ = 0L;
-        newIndex_ = 0;
-        elementReactionBuff_ = 0;
-        elementType_ = 0;
-        isFailed_ = false;
-        hasExtraBall_ = false;
-        preIndex_ = 0;
-        speedIncreaseCount_ = 0;
-        extraBallIndex_ = 0;
         speed_ = 0;
         peerId_ = 0;
-        clientGameTime_ = 0L;
+        elementType_ = 0;
+        elementReactionBuff_ = 0;
+        speedIncreaseCount_ = 0;
+        hasExtraBall_ = false;
+        extraBallDir_ = null;
+        if (extraBallDirBuilder_ != null) {
+          extraBallDirBuilder_.dispose();
+          extraBallDirBuilder_ = null;
+        }
+        extraBallIndex_ = 0;
         offset_ = 0;
-        actionType_ = 0;
         executionGameTime_ = 0L;
         return this;
       }
@@ -1080,66 +1080,66 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
 
       private void buildPartial0(emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.actionType_ = actionType_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.clientGameTime_ = clientGameTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.serverGameTime_ = serverGameTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.isFailed_ = isFailed_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.preIndex_ = preIndex_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.newIndex_ = newIndex_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.extraBallDir_ = extraBallDirBuilder_ == null
-              ? extraBallDir_
-              : extraBallDirBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.moveDir_ = moveDirBuilder_ == null
               ? moveDir_
               : moveDirBuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.serverGameTime_ = serverGameTime_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.newIndex_ = newIndex_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.elementReactionBuff_ = elementReactionBuff_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.elementType_ = elementType_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isFailed_ = isFailed_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.hasExtraBall_ = hasExtraBall_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.preIndex_ = preIndex_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.speedIncreaseCount_ = speedIncreaseCount_;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.extraBallIndex_ = extraBallIndex_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
           result.speed_ = speed_;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.peerId_ = peerId_;
         }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.elementType_ = elementType_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.elementReactionBuff_ = elementReactionBuff_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.speedIncreaseCount_ = speedIncreaseCount_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.hasExtraBall_ = hasExtraBall_;
+        }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.clientGameTime_ = clientGameTime_;
+          result.extraBallDir_ = extraBallDirBuilder_ == null
+              ? extraBallDir_
+              : extraBallDirBuilder_.build();
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.offset_ = offset_;
+          result.extraBallIndex_ = extraBallIndex_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.actionType_ = actionType_;
+          result.offset_ = offset_;
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
           result.executionGameTime_ = executionGameTime_;
@@ -1159,41 +1159,29 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction other) {
         if (other == emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.getDefaultInstance()) return this;
-        if (other.hasPos()) {
-          mergePos(other.getPos());
+        if (other.actionType_ != 0) {
+          setActionTypeValue(other.getActionTypeValue());
         }
-        if (other.hasExtraBallDir()) {
-          mergeExtraBallDir(other.getExtraBallDir());
-        }
-        if (other.hasMoveDir()) {
-          mergeMoveDir(other.getMoveDir());
+        if (other.getClientGameTime() != 0L) {
+          setClientGameTime(other.getClientGameTime());
         }
         if (other.getServerGameTime() != 0L) {
           setServerGameTime(other.getServerGameTime());
         }
-        if (other.getNewIndex() != 0) {
-          setNewIndex(other.getNewIndex());
-        }
-        if (other.getElementReactionBuff() != 0) {
-          setElementReactionBuff(other.getElementReactionBuff());
-        }
-        if (other.getElementType() != 0) {
-          setElementType(other.getElementType());
-        }
         if (other.getIsFailed() != false) {
           setIsFailed(other.getIsFailed());
-        }
-        if (other.getHasExtraBall() != false) {
-          setHasExtraBall(other.getHasExtraBall());
         }
         if (other.getPreIndex() != 0) {
           setPreIndex(other.getPreIndex());
         }
-        if (other.getSpeedIncreaseCount() != 0) {
-          setSpeedIncreaseCount(other.getSpeedIncreaseCount());
+        if (other.getNewIndex() != 0) {
+          setNewIndex(other.getNewIndex());
         }
-        if (other.getExtraBallIndex() != 0) {
-          setExtraBallIndex(other.getExtraBallIndex());
+        if (other.hasPos()) {
+          mergePos(other.getPos());
+        }
+        if (other.hasMoveDir()) {
+          mergeMoveDir(other.getMoveDir());
         }
         if (other.getSpeed() != 0) {
           setSpeed(other.getSpeed());
@@ -1201,14 +1189,26 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         if (other.getPeerId() != 0) {
           setPeerId(other.getPeerId());
         }
-        if (other.getClientGameTime() != 0L) {
-          setClientGameTime(other.getClientGameTime());
+        if (other.getElementType() != 0) {
+          setElementType(other.getElementType());
+        }
+        if (other.getElementReactionBuff() != 0) {
+          setElementReactionBuff(other.getElementReactionBuff());
+        }
+        if (other.getSpeedIncreaseCount() != 0) {
+          setSpeedIncreaseCount(other.getSpeedIncreaseCount());
+        }
+        if (other.getHasExtraBall() != false) {
+          setHasExtraBall(other.getHasExtraBall());
+        }
+        if (other.hasExtraBallDir()) {
+          mergeExtraBallDir(other.getExtraBallDir());
+        }
+        if (other.getExtraBallIndex() != 0) {
+          setExtraBallIndex(other.getExtraBallIndex());
         }
         if (other.getOffset() != 0) {
           setOffset(other.getOffset());
-        }
-        if (other.actionType_ != 0) {
-          setActionTypeValue(other.getActionTypeValue());
         }
         if (other.getExecutionGameTime() != 0L) {
           setExecutionGameTime(other.getExecutionGameTime());
@@ -1239,93 +1239,93 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
                 break;
               case 8: {
                 actionType_ = input.readEnum();
-                bitField0_ |= 0x00010000;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 clientGameTime_ = input.readUInt64();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 serverGameTime_ = input.readUInt64();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 isFailed_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 preIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 newIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 58: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 58
               case 66: {
                 input.readMessage(
                     internalGetMoveDirFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 66
               case 72: {
                 speed_ = input.readInt32();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 72
               case 80: {
                 peerId_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 88: {
                 elementType_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 88
               case 96: {
                 elementReactionBuff_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 96
               case 104: {
                 speedIncreaseCount_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 104
               case 112: {
                 hasExtraBall_ = input.readBool();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 112
               case 122: {
                 input.readMessage(
                     internalGetExtraBallDirFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 122
               case 128: {
                 extraBallIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 128
               case 136: {
                 offset_ = input.readInt32();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 136
               case 144: {
@@ -1350,6 +1350,218 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
+      private int actionType_ = 0;
+      /**
+       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
+       * @return The enum numeric value on the wire for actionType.
+       */
+      @java.lang.Override public int getActionTypeValue() {
+        return actionType_;
+      }
+      /**
+       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
+       * @param value The enum numeric value on the wire for actionType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setActionTypeValue(int value) {
+        actionType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
+       * @return The actionType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType getActionType() {
+        emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType result = emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType.forNumber(actionType_);
+        return result == null ? emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
+       * @param value The actionType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setActionType(emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        actionType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearActionType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        actionType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long clientGameTime_ ;
+      /**
+       * <code>uint64 client_game_time = 2;</code>
+       * @return The clientGameTime.
+       */
+      @java.lang.Override
+      public long getClientGameTime() {
+        return clientGameTime_;
+      }
+      /**
+       * <code>uint64 client_game_time = 2;</code>
+       * @param value The clientGameTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientGameTime(long value) {
+
+        clientGameTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 client_game_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClientGameTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        clientGameTime_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long serverGameTime_ ;
+      /**
+       * <code>uint64 server_game_time = 3;</code>
+       * @return The serverGameTime.
+       */
+      @java.lang.Override
+      public long getServerGameTime() {
+        return serverGameTime_;
+      }
+      /**
+       * <code>uint64 server_game_time = 3;</code>
+       * @param value The serverGameTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setServerGameTime(long value) {
+
+        serverGameTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 server_game_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearServerGameTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        serverGameTime_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private boolean isFailed_ ;
+      /**
+       * <code>bool is_failed = 4;</code>
+       * @return The isFailed.
+       */
+      @java.lang.Override
+      public boolean getIsFailed() {
+        return isFailed_;
+      }
+      /**
+       * <code>bool is_failed = 4;</code>
+       * @param value The isFailed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFailed(boolean value) {
+
+        isFailed_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_failed = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsFailed() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isFailed_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int preIndex_ ;
+      /**
+       * <code>uint32 pre_index = 5;</code>
+       * @return The preIndex.
+       */
+      @java.lang.Override
+      public int getPreIndex() {
+        return preIndex_;
+      }
+      /**
+       * <code>uint32 pre_index = 5;</code>
+       * @param value The preIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPreIndex(int value) {
+
+        preIndex_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 pre_index = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPreIndex() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        preIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int newIndex_ ;
+      /**
+       * <code>uint32 new_index = 6;</code>
+       * @return The newIndex.
+       */
+      @java.lang.Override
+      public int getNewIndex() {
+        return newIndex_;
+      }
+      /**
+       * <code>uint32 new_index = 6;</code>
+       * @param value The newIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNewIndex(int value) {
+
+        newIndex_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 new_index = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNewIndex() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        newIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> posBuilder_;
@@ -1358,7 +1570,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000040) != 0);
       }
       /**
        * <code>.BreakoutVector2 pos = 7;</code>
@@ -1381,7 +1593,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1395,7 +1607,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1404,7 +1616,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        */
       public Builder mergePos(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000040) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -1415,7 +1627,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         return this;
@@ -1424,7 +1636,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        * <code>.BreakoutVector2 pos = 7;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000040);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -1437,7 +1649,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        * <code>.BreakoutVector2 pos = 7;</code>
        */
       public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000040;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -1469,125 +1681,6 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         return posBuilder_;
       }
 
-      private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 extraBallDir_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> extraBallDirBuilder_;
-      /**
-       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-       * @return Whether the extraBallDir field is set.
-       */
-      public boolean hasExtraBallDir() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-       * @return The extraBallDir.
-       */
-      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getExtraBallDir() {
-        if (extraBallDirBuilder_ == null) {
-          return extraBallDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : extraBallDir_;
-        } else {
-          return extraBallDirBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-       */
-      public Builder setExtraBallDir(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
-        if (extraBallDirBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          extraBallDir_ = value;
-        } else {
-          extraBallDirBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-       */
-      public Builder setExtraBallDir(
-          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder builderForValue) {
-        if (extraBallDirBuilder_ == null) {
-          extraBallDir_ = builderForValue.build();
-        } else {
-          extraBallDirBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-       */
-      public Builder mergeExtraBallDir(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
-        if (extraBallDirBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            extraBallDir_ != null &&
-            extraBallDir_ != emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance()) {
-            getExtraBallDirBuilder().mergeFrom(value);
-          } else {
-            extraBallDir_ = value;
-          }
-        } else {
-          extraBallDirBuilder_.mergeFrom(value);
-        }
-        if (extraBallDir_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-       */
-      public Builder clearExtraBallDir() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        extraBallDir_ = null;
-        if (extraBallDirBuilder_ != null) {
-          extraBallDirBuilder_.dispose();
-          extraBallDirBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder getExtraBallDirBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetExtraBallDirFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getExtraBallDirOrBuilder() {
-        if (extraBallDirBuilder_ != null) {
-          return extraBallDirBuilder_.getMessageOrBuilder();
-        } else {
-          return extraBallDir_ == null ?
-              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : extraBallDir_;
-        }
-      }
-      /**
-       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> 
-          internalGetExtraBallDirFieldBuilder() {
-        if (extraBallDirBuilder_ == null) {
-          extraBallDirBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder>(
-                  getExtraBallDir(),
-                  getParentForChildren(),
-                  isClean());
-          extraBallDir_ = null;
-        }
-        return extraBallDirBuilder_;
-      }
-
       private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 moveDir_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> moveDirBuilder_;
@@ -1596,7 +1689,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        * @return Whether the moveDir field is set.
        */
       public boolean hasMoveDir() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000080) != 0);
       }
       /**
        * <code>.BreakoutVector2 move_dir = 8;</code>
@@ -1619,7 +1712,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         } else {
           moveDirBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1633,7 +1726,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         } else {
           moveDirBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1642,7 +1735,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        */
       public Builder mergeMoveDir(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
         if (moveDirBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000080) != 0) &&
             moveDir_ != null &&
             moveDir_ != emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance()) {
             getMoveDirBuilder().mergeFrom(value);
@@ -1653,7 +1746,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
           moveDirBuilder_.mergeFrom(value);
         }
         if (moveDir_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000080;
           onChanged();
         }
         return this;
@@ -1662,7 +1755,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        * <code>.BreakoutVector2 move_dir = 8;</code>
        */
       public Builder clearMoveDir() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000080);
         moveDir_ = null;
         if (moveDirBuilder_ != null) {
           moveDirBuilder_.dispose();
@@ -1675,7 +1768,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        * <code>.BreakoutVector2 move_dir = 8;</code>
        */
       public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder getMoveDirBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
         onChanged();
         return internalGetMoveDirFieldBuilder().getBuilder();
       }
@@ -1707,294 +1800,6 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
         return moveDirBuilder_;
       }
 
-      private long serverGameTime_ ;
-      /**
-       * <code>uint64 server_game_time = 3;</code>
-       * @return The serverGameTime.
-       */
-      @java.lang.Override
-      public long getServerGameTime() {
-        return serverGameTime_;
-      }
-      /**
-       * <code>uint64 server_game_time = 3;</code>
-       * @param value The serverGameTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setServerGameTime(long value) {
-
-        serverGameTime_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 server_game_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearServerGameTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        serverGameTime_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int newIndex_ ;
-      /**
-       * <code>uint32 new_index = 6;</code>
-       * @return The newIndex.
-       */
-      @java.lang.Override
-      public int getNewIndex() {
-        return newIndex_;
-      }
-      /**
-       * <code>uint32 new_index = 6;</code>
-       * @param value The newIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNewIndex(int value) {
-
-        newIndex_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 new_index = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNewIndex() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        newIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int elementReactionBuff_ ;
-      /**
-       * <code>uint32 element_reaction_buff = 12;</code>
-       * @return The elementReactionBuff.
-       */
-      @java.lang.Override
-      public int getElementReactionBuff() {
-        return elementReactionBuff_;
-      }
-      /**
-       * <code>uint32 element_reaction_buff = 12;</code>
-       * @param value The elementReactionBuff to set.
-       * @return This builder for chaining.
-       */
-      public Builder setElementReactionBuff(int value) {
-
-        elementReactionBuff_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 element_reaction_buff = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearElementReactionBuff() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        elementReactionBuff_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int elementType_ ;
-      /**
-       * <code>uint32 element_type = 11;</code>
-       * @return The elementType.
-       */
-      @java.lang.Override
-      public int getElementType() {
-        return elementType_;
-      }
-      /**
-       * <code>uint32 element_type = 11;</code>
-       * @param value The elementType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setElementType(int value) {
-
-        elementType_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 element_type = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearElementType() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        elementType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isFailed_ ;
-      /**
-       * <code>bool is_failed = 4;</code>
-       * @return The isFailed.
-       */
-      @java.lang.Override
-      public boolean getIsFailed() {
-        return isFailed_;
-      }
-      /**
-       * <code>bool is_failed = 4;</code>
-       * @param value The isFailed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsFailed(boolean value) {
-
-        isFailed_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_failed = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsFailed() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        isFailed_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean hasExtraBall_ ;
-      /**
-       * <code>bool has_extra_ball = 14;</code>
-       * @return The hasExtraBall.
-       */
-      @java.lang.Override
-      public boolean getHasExtraBall() {
-        return hasExtraBall_;
-      }
-      /**
-       * <code>bool has_extra_ball = 14;</code>
-       * @param value The hasExtraBall to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHasExtraBall(boolean value) {
-
-        hasExtraBall_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool has_extra_ball = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHasExtraBall() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        hasExtraBall_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int preIndex_ ;
-      /**
-       * <code>uint32 pre_index = 5;</code>
-       * @return The preIndex.
-       */
-      @java.lang.Override
-      public int getPreIndex() {
-        return preIndex_;
-      }
-      /**
-       * <code>uint32 pre_index = 5;</code>
-       * @param value The preIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPreIndex(int value) {
-
-        preIndex_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 pre_index = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPreIndex() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        preIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int speedIncreaseCount_ ;
-      /**
-       * <code>uint32 speed_increase_count = 13;</code>
-       * @return The speedIncreaseCount.
-       */
-      @java.lang.Override
-      public int getSpeedIncreaseCount() {
-        return speedIncreaseCount_;
-      }
-      /**
-       * <code>uint32 speed_increase_count = 13;</code>
-       * @param value The speedIncreaseCount to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSpeedIncreaseCount(int value) {
-
-        speedIncreaseCount_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 speed_increase_count = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSpeedIncreaseCount() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        speedIncreaseCount_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int extraBallIndex_ ;
-      /**
-       * <code>uint32 extra_ball_index = 16;</code>
-       * @return The extraBallIndex.
-       */
-      @java.lang.Override
-      public int getExtraBallIndex() {
-        return extraBallIndex_;
-      }
-      /**
-       * <code>uint32 extra_ball_index = 16;</code>
-       * @param value The extraBallIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExtraBallIndex(int value) {
-
-        extraBallIndex_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 extra_ball_index = 16;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearExtraBallIndex() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        extraBallIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int speed_ ;
       /**
        * <code>int32 speed = 9;</code>
@@ -2012,7 +1817,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       public Builder setSpeed(int value) {
 
         speed_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -2021,7 +1826,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearSpeed() {
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00000100);
         speed_ = 0;
         onChanged();
         return this;
@@ -2044,7 +1849,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       public Builder setPeerId(int value) {
 
         peerId_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -2053,40 +1858,287 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearPeerId() {
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00000200);
         peerId_ = 0;
         onChanged();
         return this;
       }
 
-      private long clientGameTime_ ;
+      private int elementType_ ;
       /**
-       * <code>uint64 client_game_time = 2;</code>
-       * @return The clientGameTime.
+       * <code>uint32 element_type = 11;</code>
+       * @return The elementType.
        */
       @java.lang.Override
-      public long getClientGameTime() {
-        return clientGameTime_;
+      public int getElementType() {
+        return elementType_;
       }
       /**
-       * <code>uint64 client_game_time = 2;</code>
-       * @param value The clientGameTime to set.
+       * <code>uint32 element_type = 11;</code>
+       * @param value The elementType to set.
        * @return This builder for chaining.
        */
-      public Builder setClientGameTime(long value) {
+      public Builder setElementType(int value) {
 
-        clientGameTime_ = value;
+        elementType_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 element_type = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearElementType() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        elementType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int elementReactionBuff_ ;
+      /**
+       * <code>uint32 element_reaction_buff = 12;</code>
+       * @return The elementReactionBuff.
+       */
+      @java.lang.Override
+      public int getElementReactionBuff() {
+        return elementReactionBuff_;
+      }
+      /**
+       * <code>uint32 element_reaction_buff = 12;</code>
+       * @param value The elementReactionBuff to set.
+       * @return This builder for chaining.
+       */
+      public Builder setElementReactionBuff(int value) {
+
+        elementReactionBuff_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 element_reaction_buff = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearElementReactionBuff() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        elementReactionBuff_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int speedIncreaseCount_ ;
+      /**
+       * <code>uint32 speed_increase_count = 13;</code>
+       * @return The speedIncreaseCount.
+       */
+      @java.lang.Override
+      public int getSpeedIncreaseCount() {
+        return speedIncreaseCount_;
+      }
+      /**
+       * <code>uint32 speed_increase_count = 13;</code>
+       * @param value The speedIncreaseCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSpeedIncreaseCount(int value) {
+
+        speedIncreaseCount_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 speed_increase_count = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSpeedIncreaseCount() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        speedIncreaseCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean hasExtraBall_ ;
+      /**
+       * <code>bool has_extra_ball = 14;</code>
+       * @return The hasExtraBall.
+       */
+      @java.lang.Override
+      public boolean getHasExtraBall() {
+        return hasExtraBall_;
+      }
+      /**
+       * <code>bool has_extra_ball = 14;</code>
+       * @param value The hasExtraBall to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHasExtraBall(boolean value) {
+
+        hasExtraBall_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool has_extra_ball = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHasExtraBall() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        hasExtraBall_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 extraBallDir_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> extraBallDirBuilder_;
+      /**
+       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+       * @return Whether the extraBallDir field is set.
+       */
+      public boolean hasExtraBallDir() {
+        return ((bitField0_ & 0x00004000) != 0);
+      }
+      /**
+       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+       * @return The extraBallDir.
+       */
+      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getExtraBallDir() {
+        if (extraBallDirBuilder_ == null) {
+          return extraBallDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : extraBallDir_;
+        } else {
+          return extraBallDirBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+       */
+      public Builder setExtraBallDir(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
+        if (extraBallDirBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          extraBallDir_ = value;
+        } else {
+          extraBallDirBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 client_game_time = 2;</code>
+       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+       */
+      public Builder setExtraBallDir(
+          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder builderForValue) {
+        if (extraBallDirBuilder_ == null) {
+          extraBallDir_ = builderForValue.build();
+        } else {
+          extraBallDirBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+       */
+      public Builder mergeExtraBallDir(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
+        if (extraBallDirBuilder_ == null) {
+          if (((bitField0_ & 0x00004000) != 0) &&
+            extraBallDir_ != null &&
+            extraBallDir_ != emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance()) {
+            getExtraBallDirBuilder().mergeFrom(value);
+          } else {
+            extraBallDir_ = value;
+          }
+        } else {
+          extraBallDirBuilder_.mergeFrom(value);
+        }
+        if (extraBallDir_ != null) {
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+       */
+      public Builder clearExtraBallDir() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        extraBallDir_ = null;
+        if (extraBallDirBuilder_ != null) {
+          extraBallDirBuilder_.dispose();
+          extraBallDirBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+       */
+      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder getExtraBallDirBuilder() {
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return internalGetExtraBallDirFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+       */
+      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getExtraBallDirOrBuilder() {
+        if (extraBallDirBuilder_ != null) {
+          return extraBallDirBuilder_.getMessageOrBuilder();
+        } else {
+          return extraBallDir_ == null ?
+              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : extraBallDir_;
+        }
+      }
+      /**
+       * <code>.BreakoutVector2 extra_ball_dir = 15;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> 
+          internalGetExtraBallDirFieldBuilder() {
+        if (extraBallDirBuilder_ == null) {
+          extraBallDirBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder>(
+                  getExtraBallDir(),
+                  getParentForChildren(),
+                  isClean());
+          extraBallDir_ = null;
+        }
+        return extraBallDirBuilder_;
+      }
+
+      private int extraBallIndex_ ;
+      /**
+       * <code>uint32 extra_ball_index = 16;</code>
+       * @return The extraBallIndex.
+       */
+      @java.lang.Override
+      public int getExtraBallIndex() {
+        return extraBallIndex_;
+      }
+      /**
+       * <code>uint32 extra_ball_index = 16;</code>
+       * @param value The extraBallIndex to set.
        * @return This builder for chaining.
        */
-      public Builder clearClientGameTime() {
-        bitField0_ = (bitField0_ & ~0x00004000);
-        clientGameTime_ = 0L;
+      public Builder setExtraBallIndex(int value) {
+
+        extraBallIndex_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 extra_ball_index = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExtraBallIndex() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        extraBallIndex_ = 0;
         onChanged();
         return this;
       }
@@ -2108,7 +2160,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
       public Builder setOffset(int value) {
 
         offset_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
@@ -2117,60 +2169,8 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearOffset() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        offset_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int actionType_ = 0;
-      /**
-       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
-       * @return The enum numeric value on the wire for actionType.
-       */
-      @java.lang.Override public int getActionTypeValue() {
-        return actionType_;
-      }
-      /**
-       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
-       * @param value The enum numeric value on the wire for actionType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setActionTypeValue(int value) {
-        actionType_ = value;
-        bitField0_ |= 0x00010000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
-       * @return The actionType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType getActionType() {
-        emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType result = emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType.forNumber(actionType_);
-        return result == null ? emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
-       * @param value The actionType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setActionType(emu.grasscutter.net.proto.BreakoutActionOuterClass.BreakoutAction.BreakoutActionType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00010000;
-        actionType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutAction.BreakoutActionType action_type = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearActionType() {
         bitField0_ = (bitField0_ & ~0x00010000);
-        actionType_ = 0;
+        offset_ = 0;
         onChanged();
         return this;
       }
@@ -2273,18 +2273,18 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024BreakoutAction.proto\032\025BreakoutVector2." +
-      "proto\"\365\005\n\016BreakoutAction\022\035\n\003pos\030\007 \001(\0132\020." +
-      "BreakoutVector2\022(\n\016extra_ball_dir\030\017 \001(\0132" +
-      "\020.BreakoutVector2\022\"\n\010move_dir\030\010 \001(\0132\020.Br" +
-      "eakoutVector2\022\030\n\020server_game_time\030\003 \001(\004\022" +
-      "\021\n\tnew_index\030\006 \001(\r\022\035\n\025element_reaction_b" +
-      "uff\030\014 \001(\r\022\024\n\014element_type\030\013 \001(\r\022\021\n\tis_fa" +
-      "iled\030\004 \001(\010\022\026\n\016has_extra_ball\030\016 \001(\010\022\021\n\tpr" +
-      "e_index\030\005 \001(\r\022\034\n\024speed_increase_count\030\r " +
-      "\001(\r\022\030\n\020extra_ball_index\030\020 \001(\r\022\r\n\005speed\030\t" +
-      " \001(\005\022\017\n\007peer_id\030\n \001(\r\022\030\n\020client_game_tim" +
-      "e\030\002 \001(\004\022\016\n\006offset\030\021 \001(\005\0227\n\013action_type\030\001" +
-      " \001(\0162\".BreakoutAction.BreakoutActionType" +
+      "proto\"\365\005\n\016BreakoutAction\0227\n\013action_type\030" +
+      "\001 \001(\0162\".BreakoutAction.BreakoutActionTyp" +
+      "e\022\030\n\020client_game_time\030\002 \001(\004\022\030\n\020server_ga" +
+      "me_time\030\003 \001(\004\022\021\n\tis_failed\030\004 \001(\010\022\021\n\tpre_" +
+      "index\030\005 \001(\r\022\021\n\tnew_index\030\006 \001(\r\022\035\n\003pos\030\007 " +
+      "\001(\0132\020.BreakoutVector2\022\"\n\010move_dir\030\010 \001(\0132" +
+      "\020.BreakoutVector2\022\r\n\005speed\030\t \001(\005\022\017\n\007peer" +
+      "_id\030\n \001(\r\022\024\n\014element_type\030\013 \001(\r\022\035\n\025eleme" +
+      "nt_reaction_buff\030\014 \001(\r\022\034\n\024speed_increase" +
+      "_count\030\r \001(\r\022\026\n\016has_extra_ball\030\016 \001(\010\022(\n\016" +
+      "extra_ball_dir\030\017 \001(\0132\020.BreakoutVector2\022\030" +
+      "\n\020extra_ball_index\030\020 \001(\r\022\016\n\006offset\030\021 \001(\005" +
       "\022\033\n\023execution_game_time\030\022 \001(\004\"\375\001\n\022Breako" +
       "utActionType\022\'\n#BreakoutActionType_ACTIO" +
       "N_TYPE_NONE\020\000\022.\n*BreakoutActionType_ACTI" +
@@ -2305,7 +2305,7 @@ public final class BreakoutActionOuterClass extends com.google.protobuf.Generate
     internal_static_BreakoutAction_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BreakoutAction_descriptor,
-        new java.lang.String[] { "Pos", "ExtraBallDir", "MoveDir", "ServerGameTime", "NewIndex", "ElementReactionBuff", "ElementType", "IsFailed", "HasExtraBall", "PreIndex", "SpeedIncreaseCount", "ExtraBallIndex", "Speed", "PeerId", "ClientGameTime", "Offset", "ActionType", "ExecutionGameTime", });
+        new java.lang.String[] { "ActionType", "ClientGameTime", "ServerGameTime", "IsFailed", "PreIndex", "NewIndex", "Pos", "MoveDir", "Speed", "PeerId", "ElementType", "ElementReactionBuff", "SpeedIncreaseCount", "HasExtraBall", "ExtraBallDir", "ExtraBallIndex", "Offset", "ExecutionGameTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BreakoutVector2OuterClass.getDescriptor();
   }

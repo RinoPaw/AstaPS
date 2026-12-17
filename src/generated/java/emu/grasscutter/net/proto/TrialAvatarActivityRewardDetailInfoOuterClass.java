@@ -31,77 +31,77 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+     * <code>bool passed_dungeon = 2;</code>
+     * @return The passedDungeon.
+     */
+    boolean getPassedDungeon();
+
+    /**
+     * <code>bool is_can_take_reward = 3;</code>
+     * @return The isCanTakeReward.
+     */
+    boolean getIsCanTakeReward();
+
+    /**
+     * <code>repeated uint32 passed_training_step_list = 6;</code>
      * @return A list containing the passedTrainingStepList.
      */
     java.util.List<java.lang.Integer> getPassedTrainingStepListList();
     /**
-     * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+     * <code>repeated uint32 passed_training_step_list = 6;</code>
      * @return The count of passedTrainingStepList.
      */
     int getPassedTrainingStepListCount();
     /**
-     * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+     * <code>repeated uint32 passed_training_step_list = 6;</code>
      * @param index The index of the element to return.
      * @return The passedTrainingStepList at the given index.
      */
     int getPassedTrainingStepList(int index);
 
     /**
-     * <code>repeated uint32 _available_training_step_list = 20001;</code>
+     * <code>bool is_avatar_owned = 7;</code>
+     * @return The isAvatarOwned.
+     */
+    boolean getIsAvatarOwned();
+
+    /**
+     * <code>uint32 trial_avatar_index_id = 8;</code>
+     * @return The trialAvatarIndexId.
+     */
+    int getTrialAvatarIndexId();
+
+    /**
+     * <code>bool is_skip_training = 9;</code>
+     * @return The isSkipTraining.
+     */
+    boolean getIsSkipTraining();
+
+    /**
+     * <code>uint32 reward_id = 10;</code>
+     * @return The rewardId.
+     */
+    int getRewardId();
+
+    /**
+     * <code>repeated uint32 available_training_step_list = 11;</code>
      * @return A list containing the availableTrainingStepList.
      */
     java.util.List<java.lang.Integer> getAvailableTrainingStepListList();
     /**
-     * <code>repeated uint32 _available_training_step_list = 20001;</code>
+     * <code>repeated uint32 available_training_step_list = 11;</code>
      * @return The count of availableTrainingStepList.
      */
     int getAvailableTrainingStepListCount();
     /**
-     * <code>repeated uint32 _available_training_step_list = 20001;</code>
+     * <code>repeated uint32 available_training_step_list = 11;</code>
      * @param index The index of the element to return.
      * @return The availableTrainingStepList at the given index.
      */
     int getAvailableTrainingStepList(int index);
 
     /**
-     * <code>uint32 trial_avatar_index_id = 1;</code>
-     * @return The trialAvatarIndexId.
-     */
-    int getTrialAvatarIndexId();
-
-    /**
-     * <code>uint32 reward_id = 11;</code>
-     * @return The rewardId.
-     */
-    int getRewardId();
-
-    /**
-     * <code>bool is_can_take_reward = 8;</code>
-     * @return The isCanTakeReward.
-     */
-    boolean getIsCanTakeReward();
-
-    /**
-     * <code>bool _is_avatar_owned = 20003;</code>
-     * @return The isAvatarOwned.
-     */
-    boolean getIsAvatarOwned();
-
-    /**
-     * <code>bool passed_dungeon = 20004;</code>
-     * @return The passedDungeon.
-     */
-    boolean getPassedDungeon();
-
-    /**
-     * <code>bool _is_skip_training = 20005;</code>
-     * @return The isSkipTraining.
-     */
-    boolean getIsSkipTraining();
-
-    /**
-     * <code>bool received_reward = 6;</code>
+     * <code>bool received_reward = 15;</code>
      * @return The receivedReward.
      */
     boolean getReceivedReward();
@@ -128,8 +128,8 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
       super(builder);
     }
     private TrialAvatarActivityRewardDetailInfo() {
-      PassedTrainingStepList_ = emptyIntList();
-      AvailableTrainingStepList_ = emptyIntList();
+      passedTrainingStepList_ = emptyIntList();
+      availableTrainingStepList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -150,114 +150,10 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
               emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.class, emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.Builder.class);
     }
 
-    public static final int _PASSED_TRAINING_STEP_LIST_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList PassedTrainingStepList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 _passed_training_step_list = 20000;</code>
-     * @return A list containing the passedTrainingStepList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getPassedTrainingStepListList() {
-      return PassedTrainingStepList_;
-    }
-    /**
-     * <code>repeated uint32 _passed_training_step_list = 20000;</code>
-     * @return The count of passedTrainingStepList.
-     */
-    public int getPassedTrainingStepListCount() {
-      return PassedTrainingStepList_.size();
-    }
-    /**
-     * <code>repeated uint32 _passed_training_step_list = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The passedTrainingStepList at the given index.
-     */
-    public int getPassedTrainingStepList(int index) {
-      return PassedTrainingStepList_.getInt(index);
-    }
-    private int PassedTrainingStepListMemoizedSerializedSize = -1;
-
-    public static final int _AVAILABLE_TRAINING_STEP_LIST_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList AvailableTrainingStepList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 _available_training_step_list = 20001;</code>
-     * @return A list containing the availableTrainingStepList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getAvailableTrainingStepListList() {
-      return AvailableTrainingStepList_;
-    }
-    /**
-     * <code>repeated uint32 _available_training_step_list = 20001;</code>
-     * @return The count of availableTrainingStepList.
-     */
-    public int getAvailableTrainingStepListCount() {
-      return AvailableTrainingStepList_.size();
-    }
-    /**
-     * <code>repeated uint32 _available_training_step_list = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The availableTrainingStepList at the given index.
-     */
-    public int getAvailableTrainingStepList(int index) {
-      return AvailableTrainingStepList_.getInt(index);
-    }
-    private int AvailableTrainingStepListMemoizedSerializedSize = -1;
-
-    public static final int TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER = 1;
-    private int trialAvatarIndexId_ = 0;
-    /**
-     * <code>uint32 trial_avatar_index_id = 1;</code>
-     * @return The trialAvatarIndexId.
-     */
-    @java.lang.Override
-    public int getTrialAvatarIndexId() {
-      return trialAvatarIndexId_;
-    }
-
-    public static final int REWARD_ID_FIELD_NUMBER = 11;
-    private int rewardId_ = 0;
-    /**
-     * <code>uint32 reward_id = 11;</code>
-     * @return The rewardId.
-     */
-    @java.lang.Override
-    public int getRewardId() {
-      return rewardId_;
-    }
-
-    public static final int IS_CAN_TAKE_REWARD_FIELD_NUMBER = 8;
-    private boolean isCanTakeReward_ = false;
-    /**
-     * <code>bool is_can_take_reward = 8;</code>
-     * @return The isCanTakeReward.
-     */
-    @java.lang.Override
-    public boolean getIsCanTakeReward() {
-      return isCanTakeReward_;
-    }
-
-    public static final int _IS_AVATAR_OWNED_FIELD_NUMBER = 20003;
-    private boolean IsAvatarOwned_ = false;
-    /**
-     * <code>bool _is_avatar_owned = 20003;</code>
-     * @return The isAvatarOwned.
-     */
-    @java.lang.Override
-    public boolean getIsAvatarOwned() {
-      return IsAvatarOwned_;
-    }
-
-    public static final int PASSED_DUNGEON_FIELD_NUMBER = 20004;
+    public static final int PASSED_DUNGEON_FIELD_NUMBER = 2;
     private boolean passedDungeon_ = false;
     /**
-     * <code>bool passed_dungeon = 20004;</code>
+     * <code>bool passed_dungeon = 2;</code>
      * @return The passedDungeon.
      */
     @java.lang.Override
@@ -265,21 +161,125 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
       return passedDungeon_;
     }
 
-    public static final int _IS_SKIP_TRAINING_FIELD_NUMBER = 20005;
-    private boolean IsSkipTraining_ = false;
+    public static final int IS_CAN_TAKE_REWARD_FIELD_NUMBER = 3;
+    private boolean isCanTakeReward_ = false;
     /**
-     * <code>bool _is_skip_training = 20005;</code>
+     * <code>bool is_can_take_reward = 3;</code>
+     * @return The isCanTakeReward.
+     */
+    @java.lang.Override
+    public boolean getIsCanTakeReward() {
+      return isCanTakeReward_;
+    }
+
+    public static final int PASSED_TRAINING_STEP_LIST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList passedTrainingStepList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 passed_training_step_list = 6;</code>
+     * @return A list containing the passedTrainingStepList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getPassedTrainingStepListList() {
+      return passedTrainingStepList_;
+    }
+    /**
+     * <code>repeated uint32 passed_training_step_list = 6;</code>
+     * @return The count of passedTrainingStepList.
+     */
+    public int getPassedTrainingStepListCount() {
+      return passedTrainingStepList_.size();
+    }
+    /**
+     * <code>repeated uint32 passed_training_step_list = 6;</code>
+     * @param index The index of the element to return.
+     * @return The passedTrainingStepList at the given index.
+     */
+    public int getPassedTrainingStepList(int index) {
+      return passedTrainingStepList_.getInt(index);
+    }
+    private int passedTrainingStepListMemoizedSerializedSize = -1;
+
+    public static final int IS_AVATAR_OWNED_FIELD_NUMBER = 7;
+    private boolean isAvatarOwned_ = false;
+    /**
+     * <code>bool is_avatar_owned = 7;</code>
+     * @return The isAvatarOwned.
+     */
+    @java.lang.Override
+    public boolean getIsAvatarOwned() {
+      return isAvatarOwned_;
+    }
+
+    public static final int TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER = 8;
+    private int trialAvatarIndexId_ = 0;
+    /**
+     * <code>uint32 trial_avatar_index_id = 8;</code>
+     * @return The trialAvatarIndexId.
+     */
+    @java.lang.Override
+    public int getTrialAvatarIndexId() {
+      return trialAvatarIndexId_;
+    }
+
+    public static final int IS_SKIP_TRAINING_FIELD_NUMBER = 9;
+    private boolean isSkipTraining_ = false;
+    /**
+     * <code>bool is_skip_training = 9;</code>
      * @return The isSkipTraining.
      */
     @java.lang.Override
     public boolean getIsSkipTraining() {
-      return IsSkipTraining_;
+      return isSkipTraining_;
     }
 
-    public static final int RECEIVED_REWARD_FIELD_NUMBER = 6;
+    public static final int REWARD_ID_FIELD_NUMBER = 10;
+    private int rewardId_ = 0;
+    /**
+     * <code>uint32 reward_id = 10;</code>
+     * @return The rewardId.
+     */
+    @java.lang.Override
+    public int getRewardId() {
+      return rewardId_;
+    }
+
+    public static final int AVAILABLE_TRAINING_STEP_LIST_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList availableTrainingStepList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 available_training_step_list = 11;</code>
+     * @return A list containing the availableTrainingStepList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getAvailableTrainingStepListList() {
+      return availableTrainingStepList_;
+    }
+    /**
+     * <code>repeated uint32 available_training_step_list = 11;</code>
+     * @return The count of availableTrainingStepList.
+     */
+    public int getAvailableTrainingStepListCount() {
+      return availableTrainingStepList_.size();
+    }
+    /**
+     * <code>repeated uint32 available_training_step_list = 11;</code>
+     * @param index The index of the element to return.
+     * @return The availableTrainingStepList at the given index.
+     */
+    public int getAvailableTrainingStepList(int index) {
+      return availableTrainingStepList_.getInt(index);
+    }
+    private int availableTrainingStepListMemoizedSerializedSize = -1;
+
+    public static final int RECEIVED_REWARD_FIELD_NUMBER = 15;
     private boolean receivedReward_ = false;
     /**
-     * <code>bool received_reward = 6;</code>
+     * <code>bool received_reward = 15;</code>
      * @return The receivedReward.
      */
     @java.lang.Override
@@ -302,100 +302,100 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (trialAvatarIndexId_ != 0) {
-        output.writeUInt32(1, trialAvatarIndexId_);
-      }
-      if (receivedReward_ != false) {
-        output.writeBool(6, receivedReward_);
+      if (passedDungeon_ != false) {
+        output.writeBool(2, passedDungeon_);
       }
       if (isCanTakeReward_ != false) {
-        output.writeBool(8, isCanTakeReward_);
-      }
-      if (rewardId_ != 0) {
-        output.writeUInt32(11, rewardId_);
+        output.writeBool(3, isCanTakeReward_);
       }
       if (getPassedTrainingStepListList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(PassedTrainingStepListMemoizedSerializedSize);
+        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(passedTrainingStepListMemoizedSerializedSize);
       }
-      for (int i = 0; i < PassedTrainingStepList_.size(); i++) {
-        output.writeUInt32NoTag(PassedTrainingStepList_.getInt(i));
+      for (int i = 0; i < passedTrainingStepList_.size(); i++) {
+        output.writeUInt32NoTag(passedTrainingStepList_.getInt(i));
+      }
+      if (isAvatarOwned_ != false) {
+        output.writeBool(7, isAvatarOwned_);
+      }
+      if (trialAvatarIndexId_ != 0) {
+        output.writeUInt32(8, trialAvatarIndexId_);
+      }
+      if (isSkipTraining_ != false) {
+        output.writeBool(9, isSkipTraining_);
+      }
+      if (rewardId_ != 0) {
+        output.writeUInt32(10, rewardId_);
       }
       if (getAvailableTrainingStepListList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(AvailableTrainingStepListMemoizedSerializedSize);
+        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(availableTrainingStepListMemoizedSerializedSize);
       }
-      for (int i = 0; i < AvailableTrainingStepList_.size(); i++) {
-        output.writeUInt32NoTag(AvailableTrainingStepList_.getInt(i));
+      for (int i = 0; i < availableTrainingStepList_.size(); i++) {
+        output.writeUInt32NoTag(availableTrainingStepList_.getInt(i));
       }
-      if (IsAvatarOwned_ != false) {
-        output.writeBool(20003, IsAvatarOwned_);
-      }
-      if (passedDungeon_ != false) {
-        output.writeBool(20004, passedDungeon_);
-      }
-      if (IsSkipTraining_ != false) {
-        output.writeBool(20005, IsSkipTraining_);
+      if (receivedReward_ != false) {
+        output.writeBool(15, receivedReward_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (trialAvatarIndexId_ != 0) {
+      if (passedDungeon_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, trialAvatarIndexId_);
-      }
-      if (receivedReward_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, receivedReward_);
+          .computeBoolSize(2, passedDungeon_);
       }
       if (isCanTakeReward_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isCanTakeReward_);
-      }
-      if (rewardId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, rewardId_);
+          .computeBoolSize(3, isCanTakeReward_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < PassedTrainingStepList_.size(); i++) {
+        for (int i = 0; i < passedTrainingStepList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(PassedTrainingStepList_.getInt(i));
+            .computeUInt32SizeNoTag(passedTrainingStepList_.getInt(i));
         }
         size += dataSize;
         if (!getPassedTrainingStepListList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        PassedTrainingStepListMemoizedSerializedSize = dataSize;
+        passedTrainingStepListMemoizedSerializedSize = dataSize;
+      }
+      if (isAvatarOwned_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, isAvatarOwned_);
+      }
+      if (trialAvatarIndexId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, trialAvatarIndexId_);
+      }
+      if (isSkipTraining_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, isSkipTraining_);
+      }
+      if (rewardId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, rewardId_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < AvailableTrainingStepList_.size(); i++) {
+        for (int i = 0; i < availableTrainingStepList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(AvailableTrainingStepList_.getInt(i));
+            .computeUInt32SizeNoTag(availableTrainingStepList_.getInt(i));
         }
         size += dataSize;
         if (!getAvailableTrainingStepListList().isEmpty()) {
-          size += 3;
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        AvailableTrainingStepListMemoizedSerializedSize = dataSize;
+        availableTrainingStepListMemoizedSerializedSize = dataSize;
       }
-      if (IsAvatarOwned_ != false) {
+      if (receivedReward_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20003, IsAvatarOwned_);
-      }
-      if (passedDungeon_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20004, passedDungeon_);
-      }
-      if (IsSkipTraining_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20005, IsSkipTraining_);
+          .computeBoolSize(15, receivedReward_);
       }
       return size;
     }
@@ -421,22 +421,22 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
       }
       emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo other = (emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo) obj;
 
-      if (!getPassedTrainingStepListList()
-          .equals(other.getPassedTrainingStepListList())) return false;
-      if (!getAvailableTrainingStepListList()
-          .equals(other.getAvailableTrainingStepListList())) return false;
-      if (getTrialAvatarIndexId()
-          != other.getTrialAvatarIndexId()) return false;
-      if (getRewardId()
-          != other.getRewardId()) return false;
-      if (getIsCanTakeReward()
-          != other.getIsCanTakeReward()) return false;
-      if (getIsAvatarOwned()
-          != other.getIsAvatarOwned()) return false;
       if (getPassedDungeon()
           != other.getPassedDungeon()) return false;
+      if (getIsCanTakeReward()
+          != other.getIsCanTakeReward()) return false;
+      if (!getPassedTrainingStepListList()
+          .equals(other.getPassedTrainingStepListList())) return false;
+      if (getIsAvatarOwned()
+          != other.getIsAvatarOwned()) return false;
+      if (getTrialAvatarIndexId()
+          != other.getTrialAvatarIndexId()) return false;
       if (getIsSkipTraining()
           != other.getIsSkipTraining()) return false;
+      if (getRewardId()
+          != other.getRewardId()) return false;
+      if (!getAvailableTrainingStepListList()
+          .equals(other.getAvailableTrainingStepListList())) return false;
       if (getReceivedReward()
           != other.getReceivedReward()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -450,30 +450,30 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPassedTrainingStepListCount() > 0) {
-        hash = (37 * hash) + _PASSED_TRAINING_STEP_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getPassedTrainingStepListList().hashCode();
-      }
-      if (getAvailableTrainingStepListCount() > 0) {
-        hash = (37 * hash) + _AVAILABLE_TRAINING_STEP_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getAvailableTrainingStepListList().hashCode();
-      }
-      hash = (37 * hash) + TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTrialAvatarIndexId();
-      hash = (37 * hash) + REWARD_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRewardId();
-      hash = (37 * hash) + IS_CAN_TAKE_REWARD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsCanTakeReward());
-      hash = (37 * hash) + _IS_AVATAR_OWNED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsAvatarOwned());
       hash = (37 * hash) + PASSED_DUNGEON_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getPassedDungeon());
-      hash = (37 * hash) + _IS_SKIP_TRAINING_FIELD_NUMBER;
+      hash = (37 * hash) + IS_CAN_TAKE_REWARD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsCanTakeReward());
+      if (getPassedTrainingStepListCount() > 0) {
+        hash = (37 * hash) + PASSED_TRAINING_STEP_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getPassedTrainingStepListList().hashCode();
+      }
+      hash = (37 * hash) + IS_AVATAR_OWNED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAvatarOwned());
+      hash = (37 * hash) + TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTrialAvatarIndexId();
+      hash = (37 * hash) + IS_SKIP_TRAINING_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsSkipTraining());
+      hash = (37 * hash) + REWARD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRewardId();
+      if (getAvailableTrainingStepListCount() > 0) {
+        hash = (37 * hash) + AVAILABLE_TRAINING_STEP_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getAvailableTrainingStepListList().hashCode();
+      }
       hash = (37 * hash) + RECEIVED_REWARD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getReceivedReward());
@@ -608,14 +608,14 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        PassedTrainingStepList_ = emptyIntList();
-        AvailableTrainingStepList_ = emptyIntList();
-        trialAvatarIndexId_ = 0;
-        rewardId_ = 0;
-        isCanTakeReward_ = false;
-        IsAvatarOwned_ = false;
         passedDungeon_ = false;
-        IsSkipTraining_ = false;
+        isCanTakeReward_ = false;
+        passedTrainingStepList_ = emptyIntList();
+        isAvatarOwned_ = false;
+        trialAvatarIndexId_ = 0;
+        isSkipTraining_ = false;
+        rewardId_ = 0;
+        availableTrainingStepList_ = emptyIntList();
         receivedReward_ = false;
         return this;
       }
@@ -651,30 +651,30 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
       private void buildPartial0(emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          PassedTrainingStepList_.makeImmutable();
-          result.PassedTrainingStepList_ = PassedTrainingStepList_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          AvailableTrainingStepList_.makeImmutable();
-          result.AvailableTrainingStepList_ = AvailableTrainingStepList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.trialAvatarIndexId_ = trialAvatarIndexId_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.rewardId_ = rewardId_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isCanTakeReward_ = isCanTakeReward_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.IsAvatarOwned_ = IsAvatarOwned_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.passedDungeon_ = passedDungeon_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isCanTakeReward_ = isCanTakeReward_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          passedTrainingStepList_.makeImmutable();
+          result.passedTrainingStepList_ = passedTrainingStepList_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.isAvatarOwned_ = isAvatarOwned_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.trialAvatarIndexId_ = trialAvatarIndexId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.isSkipTraining_ = isSkipTraining_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.rewardId_ = rewardId_;
+        }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.IsSkipTraining_ = IsSkipTraining_;
+          availableTrainingStepList_.makeImmutable();
+          result.availableTrainingStepList_ = availableTrainingStepList_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
           result.receivedReward_ = receivedReward_;
@@ -693,45 +693,45 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo other) {
         if (other == emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.getDefaultInstance()) return this;
-        if (!other.PassedTrainingStepList_.isEmpty()) {
-          if (PassedTrainingStepList_.isEmpty()) {
-            PassedTrainingStepList_ = other.PassedTrainingStepList_;
-            PassedTrainingStepList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensurePassedTrainingStepListIsMutable();
-            PassedTrainingStepList_.addAll(other.PassedTrainingStepList_);
-          }
-          onChanged();
-        }
-        if (!other.AvailableTrainingStepList_.isEmpty()) {
-          if (AvailableTrainingStepList_.isEmpty()) {
-            AvailableTrainingStepList_ = other.AvailableTrainingStepList_;
-            AvailableTrainingStepList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureAvailableTrainingStepListIsMutable();
-            AvailableTrainingStepList_.addAll(other.AvailableTrainingStepList_);
-          }
-          onChanged();
-        }
-        if (other.getTrialAvatarIndexId() != 0) {
-          setTrialAvatarIndexId(other.getTrialAvatarIndexId());
-        }
-        if (other.getRewardId() != 0) {
-          setRewardId(other.getRewardId());
+        if (other.getPassedDungeon() != false) {
+          setPassedDungeon(other.getPassedDungeon());
         }
         if (other.getIsCanTakeReward() != false) {
           setIsCanTakeReward(other.getIsCanTakeReward());
         }
+        if (!other.passedTrainingStepList_.isEmpty()) {
+          if (passedTrainingStepList_.isEmpty()) {
+            passedTrainingStepList_ = other.passedTrainingStepList_;
+            passedTrainingStepList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensurePassedTrainingStepListIsMutable();
+            passedTrainingStepList_.addAll(other.passedTrainingStepList_);
+          }
+          onChanged();
+        }
         if (other.getIsAvatarOwned() != false) {
           setIsAvatarOwned(other.getIsAvatarOwned());
         }
-        if (other.getPassedDungeon() != false) {
-          setPassedDungeon(other.getPassedDungeon());
+        if (other.getTrialAvatarIndexId() != 0) {
+          setTrialAvatarIndexId(other.getTrialAvatarIndexId());
         }
         if (other.getIsSkipTraining() != false) {
           setIsSkipTraining(other.getIsSkipTraining());
+        }
+        if (other.getRewardId() != 0) {
+          setRewardId(other.getRewardId());
+        }
+        if (!other.availableTrainingStepList_.isEmpty()) {
+          if (availableTrainingStepList_.isEmpty()) {
+            availableTrainingStepList_ = other.availableTrainingStepList_;
+            availableTrainingStepList_.makeImmutable();
+            bitField0_ |= 0x00000080;
+          } else {
+            ensureAvailableTrainingStepListIsMutable();
+            availableTrainingStepList_.addAll(other.availableTrainingStepList_);
+          }
+          onChanged();
         }
         if (other.getReceivedReward() != false) {
           setReceivedReward(other.getReceivedReward());
@@ -760,73 +760,73 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
               case 0:
                 done = true;
                 break;
-              case 8: {
-                trialAvatarIndexId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              case 16: {
+                passedDungeon_ = input.readBool();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 16
+              case 24: {
+                isCanTakeReward_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
               case 48: {
-                receivedReward_ = input.readBool();
-                bitField0_ |= 0x00000100;
+                int v = input.readUInt32();
+                ensurePassedTrainingStepListIsMutable();
+                passedTrainingStepList_.addInt(v);
                 break;
               } // case 48
+              case 50: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensurePassedTrainingStepListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  passedTrainingStepList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 50
+              case 56: {
+                isAvatarOwned_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 56
               case 64: {
-                isCanTakeReward_ = input.readBool();
+                trialAvatarIndexId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 64
-              case 88: {
-                rewardId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 160000: {
-                int v = input.readUInt32();
-                ensurePassedTrainingStepListIsMutable();
-                PassedTrainingStepList_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensurePassedTrainingStepListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  PassedTrainingStepList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureAvailableTrainingStepListIsMutable();
-                AvailableTrainingStepList_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureAvailableTrainingStepListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  AvailableTrainingStepList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
-              case 160024: {
-                IsAvatarOwned_ = input.readBool();
+              case 72: {
+                isSkipTraining_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160024
-              case 160032: {
-                passedDungeon_ = input.readBool();
+              } // case 72
+              case 80: {
+                rewardId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160032
-              case 160040: {
-                IsSkipTraining_ = input.readBool();
-                bitField0_ |= 0x00000080;
+              } // case 80
+              case 88: {
+                int v = input.readUInt32();
+                ensureAvailableTrainingStepListIsMutable();
+                availableTrainingStepList_.addInt(v);
                 break;
-              } // case 160040
+              } // case 88
+              case 90: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureAvailableTrainingStepListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  availableTrainingStepList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 90
+              case 120: {
+                receivedReward_ = input.readBool();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -844,39 +844,103 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList PassedTrainingStepList_ = emptyIntList();
-      private void ensurePassedTrainingStepListIsMutable() {
-        if (!PassedTrainingStepList_.isModifiable()) {
-          PassedTrainingStepList_ = makeMutableCopy(PassedTrainingStepList_);
-        }
-        bitField0_ |= 0x00000001;
+      private boolean passedDungeon_ ;
+      /**
+       * <code>bool passed_dungeon = 2;</code>
+       * @return The passedDungeon.
+       */
+      @java.lang.Override
+      public boolean getPassedDungeon() {
+        return passedDungeon_;
       }
       /**
-       * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+       * <code>bool passed_dungeon = 2;</code>
+       * @param value The passedDungeon to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPassedDungeon(boolean value) {
+
+        passedDungeon_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool passed_dungeon = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPassedDungeon() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        passedDungeon_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isCanTakeReward_ ;
+      /**
+       * <code>bool is_can_take_reward = 3;</code>
+       * @return The isCanTakeReward.
+       */
+      @java.lang.Override
+      public boolean getIsCanTakeReward() {
+        return isCanTakeReward_;
+      }
+      /**
+       * <code>bool is_can_take_reward = 3;</code>
+       * @param value The isCanTakeReward to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsCanTakeReward(boolean value) {
+
+        isCanTakeReward_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_can_take_reward = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsCanTakeReward() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isCanTakeReward_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList passedTrainingStepList_ = emptyIntList();
+      private void ensurePassedTrainingStepListIsMutable() {
+        if (!passedTrainingStepList_.isModifiable()) {
+          passedTrainingStepList_ = makeMutableCopy(passedTrainingStepList_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 passed_training_step_list = 6;</code>
        * @return A list containing the passedTrainingStepList.
        */
       public java.util.List<java.lang.Integer>
           getPassedTrainingStepListList() {
-        PassedTrainingStepList_.makeImmutable();
-        return PassedTrainingStepList_;
+        passedTrainingStepList_.makeImmutable();
+        return passedTrainingStepList_;
       }
       /**
-       * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+       * <code>repeated uint32 passed_training_step_list = 6;</code>
        * @return The count of passedTrainingStepList.
        */
       public int getPassedTrainingStepListCount() {
-        return PassedTrainingStepList_.size();
+        return passedTrainingStepList_.size();
       }
       /**
-       * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+       * <code>repeated uint32 passed_training_step_list = 6;</code>
        * @param index The index of the element to return.
        * @return The passedTrainingStepList at the given index.
        */
       public int getPassedTrainingStepList(int index) {
-        return PassedTrainingStepList_.getInt(index);
+        return passedTrainingStepList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+       * <code>repeated uint32 passed_training_step_list = 6;</code>
        * @param index The index to set the value at.
        * @param value The passedTrainingStepList to set.
        * @return This builder for chaining.
@@ -885,26 +949,26 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
           int index, int value) {
 
         ensurePassedTrainingStepListIsMutable();
-        PassedTrainingStepList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        passedTrainingStepList_.setInt(index, value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+       * <code>repeated uint32 passed_training_step_list = 6;</code>
        * @param value The passedTrainingStepList to add.
        * @return This builder for chaining.
        */
       public Builder addPassedTrainingStepList(int value) {
 
         ensurePassedTrainingStepListIsMutable();
-        PassedTrainingStepList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        passedTrainingStepList_.addInt(value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+       * <code>repeated uint32 passed_training_step_list = 6;</code>
        * @param values The passedTrainingStepList to add.
        * @return This builder for chaining.
        */
@@ -912,55 +976,183 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
           java.lang.Iterable<? extends java.lang.Integer> values) {
         ensurePassedTrainingStepListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, PassedTrainingStepList_);
-        bitField0_ |= 0x00000001;
+            values, passedTrainingStepList_);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _passed_training_step_list = 20000;</code>
+       * <code>repeated uint32 passed_training_step_list = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearPassedTrainingStepList() {
-        PassedTrainingStepList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        passedTrainingStepList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList AvailableTrainingStepList_ = emptyIntList();
-      private void ensureAvailableTrainingStepListIsMutable() {
-        if (!AvailableTrainingStepList_.isModifiable()) {
-          AvailableTrainingStepList_ = makeMutableCopy(AvailableTrainingStepList_);
-        }
-        bitField0_ |= 0x00000002;
+      private boolean isAvatarOwned_ ;
+      /**
+       * <code>bool is_avatar_owned = 7;</code>
+       * @return The isAvatarOwned.
+       */
+      @java.lang.Override
+      public boolean getIsAvatarOwned() {
+        return isAvatarOwned_;
       }
       /**
-       * <code>repeated uint32 _available_training_step_list = 20001;</code>
+       * <code>bool is_avatar_owned = 7;</code>
+       * @param value The isAvatarOwned to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAvatarOwned(boolean value) {
+
+        isAvatarOwned_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_avatar_owned = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAvatarOwned() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isAvatarOwned_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int trialAvatarIndexId_ ;
+      /**
+       * <code>uint32 trial_avatar_index_id = 8;</code>
+       * @return The trialAvatarIndexId.
+       */
+      @java.lang.Override
+      public int getTrialAvatarIndexId() {
+        return trialAvatarIndexId_;
+      }
+      /**
+       * <code>uint32 trial_avatar_index_id = 8;</code>
+       * @param value The trialAvatarIndexId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTrialAvatarIndexId(int value) {
+
+        trialAvatarIndexId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 trial_avatar_index_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTrialAvatarIndexId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        trialAvatarIndexId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isSkipTraining_ ;
+      /**
+       * <code>bool is_skip_training = 9;</code>
+       * @return The isSkipTraining.
+       */
+      @java.lang.Override
+      public boolean getIsSkipTraining() {
+        return isSkipTraining_;
+      }
+      /**
+       * <code>bool is_skip_training = 9;</code>
+       * @param value The isSkipTraining to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsSkipTraining(boolean value) {
+
+        isSkipTraining_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_skip_training = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsSkipTraining() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        isSkipTraining_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int rewardId_ ;
+      /**
+       * <code>uint32 reward_id = 10;</code>
+       * @return The rewardId.
+       */
+      @java.lang.Override
+      public int getRewardId() {
+        return rewardId_;
+      }
+      /**
+       * <code>uint32 reward_id = 10;</code>
+       * @param value The rewardId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRewardId(int value) {
+
+        rewardId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reward_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRewardId() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        rewardId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList availableTrainingStepList_ = emptyIntList();
+      private void ensureAvailableTrainingStepListIsMutable() {
+        if (!availableTrainingStepList_.isModifiable()) {
+          availableTrainingStepList_ = makeMutableCopy(availableTrainingStepList_);
+        }
+        bitField0_ |= 0x00000080;
+      }
+      /**
+       * <code>repeated uint32 available_training_step_list = 11;</code>
        * @return A list containing the availableTrainingStepList.
        */
       public java.util.List<java.lang.Integer>
           getAvailableTrainingStepListList() {
-        AvailableTrainingStepList_.makeImmutable();
-        return AvailableTrainingStepList_;
+        availableTrainingStepList_.makeImmutable();
+        return availableTrainingStepList_;
       }
       /**
-       * <code>repeated uint32 _available_training_step_list = 20001;</code>
+       * <code>repeated uint32 available_training_step_list = 11;</code>
        * @return The count of availableTrainingStepList.
        */
       public int getAvailableTrainingStepListCount() {
-        return AvailableTrainingStepList_.size();
+        return availableTrainingStepList_.size();
       }
       /**
-       * <code>repeated uint32 _available_training_step_list = 20001;</code>
+       * <code>repeated uint32 available_training_step_list = 11;</code>
        * @param index The index of the element to return.
        * @return The availableTrainingStepList at the given index.
        */
       public int getAvailableTrainingStepList(int index) {
-        return AvailableTrainingStepList_.getInt(index);
+        return availableTrainingStepList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _available_training_step_list = 20001;</code>
+       * <code>repeated uint32 available_training_step_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The availableTrainingStepList to set.
        * @return This builder for chaining.
@@ -969,26 +1161,26 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
           int index, int value) {
 
         ensureAvailableTrainingStepListIsMutable();
-        AvailableTrainingStepList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        availableTrainingStepList_.setInt(index, value);
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _available_training_step_list = 20001;</code>
+       * <code>repeated uint32 available_training_step_list = 11;</code>
        * @param value The availableTrainingStepList to add.
        * @return This builder for chaining.
        */
       public Builder addAvailableTrainingStepList(int value) {
 
         ensureAvailableTrainingStepListIsMutable();
-        AvailableTrainingStepList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        availableTrainingStepList_.addInt(value);
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _available_training_step_list = 20001;</code>
+       * <code>repeated uint32 available_training_step_list = 11;</code>
        * @param values The availableTrainingStepList to add.
        * @return This builder for chaining.
        */
@@ -996,217 +1188,25 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
           java.lang.Iterable<? extends java.lang.Integer> values) {
         ensureAvailableTrainingStepListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, AvailableTrainingStepList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _available_training_step_list = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvailableTrainingStepList() {
-        AvailableTrainingStepList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int trialAvatarIndexId_ ;
-      /**
-       * <code>uint32 trial_avatar_index_id = 1;</code>
-       * @return The trialAvatarIndexId.
-       */
-      @java.lang.Override
-      public int getTrialAvatarIndexId() {
-        return trialAvatarIndexId_;
-      }
-      /**
-       * <code>uint32 trial_avatar_index_id = 1;</code>
-       * @param value The trialAvatarIndexId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTrialAvatarIndexId(int value) {
-
-        trialAvatarIndexId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 trial_avatar_index_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTrialAvatarIndexId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        trialAvatarIndexId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int rewardId_ ;
-      /**
-       * <code>uint32 reward_id = 11;</code>
-       * @return The rewardId.
-       */
-      @java.lang.Override
-      public int getRewardId() {
-        return rewardId_;
-      }
-      /**
-       * <code>uint32 reward_id = 11;</code>
-       * @param value The rewardId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRewardId(int value) {
-
-        rewardId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 reward_id = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRewardId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        rewardId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isCanTakeReward_ ;
-      /**
-       * <code>bool is_can_take_reward = 8;</code>
-       * @return The isCanTakeReward.
-       */
-      @java.lang.Override
-      public boolean getIsCanTakeReward() {
-        return isCanTakeReward_;
-      }
-      /**
-       * <code>bool is_can_take_reward = 8;</code>
-       * @param value The isCanTakeReward to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsCanTakeReward(boolean value) {
-
-        isCanTakeReward_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_can_take_reward = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsCanTakeReward() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        isCanTakeReward_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean IsAvatarOwned_ ;
-      /**
-       * <code>bool _is_avatar_owned = 20003;</code>
-       * @return The isAvatarOwned.
-       */
-      @java.lang.Override
-      public boolean getIsAvatarOwned() {
-        return IsAvatarOwned_;
-      }
-      /**
-       * <code>bool _is_avatar_owned = 20003;</code>
-       * @param value The isAvatarOwned to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsAvatarOwned(boolean value) {
-
-        IsAvatarOwned_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool _is_avatar_owned = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsAvatarOwned() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        IsAvatarOwned_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean passedDungeon_ ;
-      /**
-       * <code>bool passed_dungeon = 20004;</code>
-       * @return The passedDungeon.
-       */
-      @java.lang.Override
-      public boolean getPassedDungeon() {
-        return passedDungeon_;
-      }
-      /**
-       * <code>bool passed_dungeon = 20004;</code>
-       * @param value The passedDungeon to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPassedDungeon(boolean value) {
-
-        passedDungeon_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool passed_dungeon = 20004;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPassedDungeon() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        passedDungeon_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean IsSkipTraining_ ;
-      /**
-       * <code>bool _is_skip_training = 20005;</code>
-       * @return The isSkipTraining.
-       */
-      @java.lang.Override
-      public boolean getIsSkipTraining() {
-        return IsSkipTraining_;
-      }
-      /**
-       * <code>bool _is_skip_training = 20005;</code>
-       * @param value The isSkipTraining to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsSkipTraining(boolean value) {
-
-        IsSkipTraining_ = value;
+            values, availableTrainingStepList_);
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>bool _is_skip_training = 20005;</code>
+       * <code>repeated uint32 available_training_step_list = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsSkipTraining() {
+      public Builder clearAvailableTrainingStepList() {
+        availableTrainingStepList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
-        IsSkipTraining_ = false;
         onChanged();
         return this;
       }
 
       private boolean receivedReward_ ;
       /**
-       * <code>bool received_reward = 6;</code>
+       * <code>bool received_reward = 15;</code>
        * @return The receivedReward.
        */
       @java.lang.Override
@@ -1214,7 +1214,7 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
         return receivedReward_;
       }
       /**
-       * <code>bool received_reward = 6;</code>
+       * <code>bool received_reward = 15;</code>
        * @param value The receivedReward to set.
        * @return This builder for chaining.
        */
@@ -1226,7 +1226,7 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
         return this;
       }
       /**
-       * <code>bool received_reward = 6;</code>
+       * <code>bool received_reward = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearReceivedReward() {
@@ -1302,15 +1302,15 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
   static {
     java.lang.String[] descriptorData = {
       "\n)TrialAvatarActivityRewardDetailInfo.pr" +
-      "oto\"\256\002\n#TrialAvatarActivityRewardDetailI" +
-      "nfo\022$\n\032_passed_training_step_list\030\240\234\001 \003(" +
-      "\r\022\'\n\035_available_training_step_list\030\241\234\001 \003" +
-      "(\r\022\035\n\025trial_avatar_index_id\030\001 \001(\r\022\021\n\trew" +
-      "ard_id\030\013 \001(\r\022\032\n\022is_can_take_reward\030\010 \001(\010" +
-      "\022\032\n\020_is_avatar_owned\030\243\234\001 \001(\010\022\030\n\016passed_d" +
-      "ungeon\030\244\234\001 \001(\010\022\033\n\021_is_skip_training\030\245\234\001 " +
-      "\001(\010\022\027\n\017received_reward\030\006 \001(\010B\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "oto\"\240\002\n#TrialAvatarActivityRewardDetailI" +
+      "nfo\022\026\n\016passed_dungeon\030\002 \001(\010\022\032\n\022is_can_ta" +
+      "ke_reward\030\003 \001(\010\022!\n\031passed_training_step_" +
+      "list\030\006 \003(\r\022\027\n\017is_avatar_owned\030\007 \001(\010\022\035\n\025t" +
+      "rial_avatar_index_id\030\010 \001(\r\022\030\n\020is_skip_tr" +
+      "aining\030\t \001(\010\022\021\n\treward_id\030\n \001(\r\022$\n\034avail" +
+      "able_training_step_list\030\013 \003(\r\022\027\n\017receive" +
+      "d_reward\030\017 \001(\010B\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1321,7 +1321,7 @@ public final class TrialAvatarActivityRewardDetailInfoOuterClass extends com.goo
     internal_static_TrialAvatarActivityRewardDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TrialAvatarActivityRewardDetailInfo_descriptor,
-        new java.lang.String[] { "PassedTrainingStepList", "AvailableTrainingStepList", "TrialAvatarIndexId", "RewardId", "IsCanTakeReward", "IsAvatarOwned", "PassedDungeon", "IsSkipTraining", "ReceivedReward", });
+        new java.lang.String[] { "PassedDungeon", "IsCanTakeReward", "PassedTrainingStepList", "IsAvatarOwned", "TrialAvatarIndexId", "IsSkipTraining", "RewardId", "AvailableTrainingStepList", "ReceivedReward", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -65,6 +65,18 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
         int key);
 
     /**
+     * <code>bool is_content_closed = 2;</code>
+     * @return The isContentClosed.
+     */
+    boolean getIsContentClosed();
+
+    /**
+     * <code>uint32 content_close_time = 3;</code>
+     * @return The contentCloseTime.
+     */
+    int getContentCloseTime();
+
+    /**
      * <code>.SummerTimeSprintBoatInfo sprint_boat_info = 4;</code>
      * @return Whether the sprintBoatInfo field is set.
      */
@@ -78,18 +90,6 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
      * <code>.SummerTimeSprintBoatInfo sprint_boat_info = 4;</code>
      */
     emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfoOrBuilder getSprintBoatInfoOrBuilder();
-
-    /**
-     * <code>bool is_content_closed = 2;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
-
-    /**
-     * <code>uint32 content_close_time = 3;</code>
-     * @return The contentCloseTime.
-     */
-    int getContentCloseTime();
   }
   /**
    * Protobuf type {@code SummerTimeDetailInfo}
@@ -225,6 +225,28 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
       return map.get(key);
     }
 
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 2;
+    private boolean isContentClosed_ = false;
+    /**
+     * <code>bool is_content_closed = 2;</code>
+     * @return The isContentClosed.
+     */
+    @java.lang.Override
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
+    }
+
+    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 3;
+    private int contentCloseTime_ = 0;
+    /**
+     * <code>uint32 content_close_time = 3;</code>
+     * @return The contentCloseTime.
+     */
+    @java.lang.Override
+    public int getContentCloseTime() {
+      return contentCloseTime_;
+    }
+
     public static final int SPRINT_BOAT_INFO_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfo sprintBoatInfo_;
     /**
@@ -249,28 +271,6 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
     @java.lang.Override
     public emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfoOrBuilder getSprintBoatInfoOrBuilder() {
       return sprintBoatInfo_ == null ? emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfo.getDefaultInstance() : sprintBoatInfo_;
-    }
-
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 2;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 2;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
-    }
-
-    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 3;
-    private int contentCloseTime_ = 0;
-    /**
-     * <code>uint32 content_close_time = 3;</code>
-     * @return The contentCloseTime.
-     */
-    @java.lang.Override
-    public int getContentCloseTime() {
-      return contentCloseTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -354,15 +354,15 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
 
       if (!internalGetStageMap().equals(
           other.internalGetStageMap())) return false;
+      if (getIsContentClosed()
+          != other.getIsContentClosed()) return false;
+      if (getContentCloseTime()
+          != other.getContentCloseTime()) return false;
       if (hasSprintBoatInfo() != other.hasSprintBoatInfo()) return false;
       if (hasSprintBoatInfo()) {
         if (!getSprintBoatInfo()
             .equals(other.getSprintBoatInfo())) return false;
       }
-      if (getIsContentClosed()
-          != other.getIsContentClosed()) return false;
-      if (getContentCloseTime()
-          != other.getContentCloseTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -378,15 +378,15 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
         hash = (37 * hash) + STAGE_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetStageMap().hashCode();
       }
-      if (hasSprintBoatInfo()) {
-        hash = (37 * hash) + SPRINT_BOAT_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getSprintBoatInfo().hashCode();
-      }
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
       hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getContentCloseTime();
+      if (hasSprintBoatInfo()) {
+        hash = (37 * hash) + SPRINT_BOAT_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getSprintBoatInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -547,13 +547,13 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
         super.clear();
         bitField0_ = 0;
         internalGetMutableStageMap().clear();
+        isContentClosed_ = false;
+        contentCloseTime_ = 0;
         sprintBoatInfo_ = null;
         if (sprintBoatInfoBuilder_ != null) {
           sprintBoatInfoBuilder_.dispose();
           sprintBoatInfoBuilder_ = null;
         }
-        isContentClosed_ = false;
-        contentCloseTime_ = 0;
         return this;
       }
 
@@ -590,18 +590,18 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.stageMap_ = internalGetStageMap().build(StageMapDefaultEntryHolder.defaultEntry);
         }
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isContentClosed_ = isContentClosed_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.contentCloseTime_ = contentCloseTime_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.sprintBoatInfo_ = sprintBoatInfoBuilder_ == null
               ? sprintBoatInfo_
               : sprintBoatInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.contentCloseTime_ = contentCloseTime_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -621,14 +621,14 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
         internalGetMutableStageMap().mergeFrom(
             other.internalGetStageMap());
         bitField0_ |= 0x00000001;
-        if (other.hasSprintBoatInfo()) {
-          mergeSprintBoatInfo(other.getSprintBoatInfo());
-        }
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
         }
         if (other.getContentCloseTime() != 0) {
           setContentCloseTime(other.getContentCloseTime());
+        }
+        if (other.hasSprintBoatInfo()) {
+          mergeSprintBoatInfo(other.getSprintBoatInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -665,19 +665,19 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
               } // case 10
               case 16: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 contentCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
                 input.readMessage(
                     internalGetSprintBoatInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               default: {
@@ -851,6 +851,70 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
         return (emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo.Builder) entry;
       }
 
+      private boolean isContentClosed_ ;
+      /**
+       * <code>bool is_content_closed = 2;</code>
+       * @return The isContentClosed.
+       */
+      @java.lang.Override
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
+      }
+      /**
+       * <code>bool is_content_closed = 2;</code>
+       * @param value The isContentClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsContentClosed(boolean value) {
+
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_content_closed = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isContentClosed_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int contentCloseTime_ ;
+      /**
+       * <code>uint32 content_close_time = 3;</code>
+       * @return The contentCloseTime.
+       */
+      @java.lang.Override
+      public int getContentCloseTime() {
+        return contentCloseTime_;
+      }
+      /**
+       * <code>uint32 content_close_time = 3;</code>
+       * @param value The contentCloseTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentCloseTime(int value) {
+
+        contentCloseTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 content_close_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContentCloseTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        contentCloseTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfo sprintBoatInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfo, emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfo.Builder, emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfoOrBuilder> sprintBoatInfoBuilder_;
@@ -859,7 +923,7 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
        * @return Whether the sprintBoatInfo field is set.
        */
       public boolean hasSprintBoatInfo() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <code>.SummerTimeSprintBoatInfo sprint_boat_info = 4;</code>
@@ -882,7 +946,7 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
         } else {
           sprintBoatInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -896,7 +960,7 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
         } else {
           sprintBoatInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -905,7 +969,7 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
        */
       public Builder mergeSprintBoatInfo(emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfo value) {
         if (sprintBoatInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             sprintBoatInfo_ != null &&
             sprintBoatInfo_ != emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfo.getDefaultInstance()) {
             getSprintBoatInfoBuilder().mergeFrom(value);
@@ -916,7 +980,7 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
           sprintBoatInfoBuilder_.mergeFrom(value);
         }
         if (sprintBoatInfo_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
@@ -925,7 +989,7 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
        * <code>.SummerTimeSprintBoatInfo sprint_boat_info = 4;</code>
        */
       public Builder clearSprintBoatInfo() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         sprintBoatInfo_ = null;
         if (sprintBoatInfoBuilder_ != null) {
           sprintBoatInfoBuilder_.dispose();
@@ -938,7 +1002,7 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
        * <code>.SummerTimeSprintBoatInfo sprint_boat_info = 4;</code>
        */
       public emu.grasscutter.net.proto.SummerTimeSprintBoatInfoOuterClass.SummerTimeSprintBoatInfo.Builder getSprintBoatInfoBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetSprintBoatInfoFieldBuilder().getBuilder();
       }
@@ -968,70 +1032,6 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
           sprintBoatInfo_ = null;
         }
         return sprintBoatInfoBuilder_;
-      }
-
-      private boolean isContentClosed_ ;
-      /**
-       * <code>bool is_content_closed = 2;</code>
-       * @return The isContentClosed.
-       */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
-      }
-      /**
-       * <code>bool is_content_closed = 2;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_content_closed = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isContentClosed_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int contentCloseTime_ ;
-      /**
-       * <code>uint32 content_close_time = 3;</code>
-       * @return The contentCloseTime.
-       */
-      @java.lang.Override
-      public int getContentCloseTime() {
-        return contentCloseTime_;
-      }
-      /**
-       * <code>uint32 content_close_time = 3;</code>
-       * @param value The contentCloseTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setContentCloseTime(int value) {
-
-        contentCloseTime_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 content_close_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearContentCloseTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        contentCloseTime_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:SummerTimeDetailInfo)
@@ -1108,9 +1108,9 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
       "SprintBoatInfo.proto\032\031SummerTimeStageInf" +
       "o.proto\"\201\002\n\024SummerTimeDetailInfo\0226\n\tstag" +
       "e_map\030\001 \003(\0132#.SummerTimeDetailInfo.Stage" +
-      "MapEntry\0223\n\020sprint_boat_info\030\004 \001(\0132\031.Sum" +
-      "merTimeSprintBoatInfo\022\031\n\021is_content_clos" +
-      "ed\030\002 \001(\010\022\032\n\022content_close_time\030\003 \001(\r\032E\n\r" +
+      "MapEntry\022\031\n\021is_content_closed\030\002 \001(\010\022\032\n\022c" +
+      "ontent_close_time\030\003 \001(\r\0223\n\020sprint_boat_i" +
+      "nfo\030\004 \001(\0132\031.SummerTimeSprintBoatInfo\032E\n\r" +
       "StageMapEntry\022\013\n\003key\030\001 \001(\r\022#\n\005value\030\002 \001(" +
       "\0132\024.SummerTimeStageInfo:\0028\001B\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
@@ -1126,7 +1126,7 @@ emu.grasscutter.net.proto.SummerTimeStageInfoOuterClass.SummerTimeStageInfo defa
     internal_static_SummerTimeDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SummerTimeDetailInfo_descriptor,
-        new java.lang.String[] { "StageMap", "SprintBoatInfo", "IsContentClosed", "ContentCloseTime", });
+        new java.lang.String[] { "StageMap", "IsContentClosed", "ContentCloseTime", "SprintBoatInfo", });
     internal_static_SummerTimeDetailInfo_StageMapEntry_descriptor =
       internal_static_SummerTimeDetailInfo_descriptor.getNestedType(0);
     internal_static_SummerTimeDetailInfo_StageMapEntry_fieldAccessorTable = new

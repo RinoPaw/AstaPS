@@ -31,45 +31,49 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.BattlePassSchedule cur_schedule = 12;</code>
+     * <code>bool ABLMPALDOFI = 1;</code>
+     * @return The aBLMPALDOFI.
+     */
+    boolean getABLMPALDOFI();
+
+    /**
+     * <code>bool is_viewed = 2;</code>
+     * @return The isViewed.
+     */
+    boolean getIsViewed();
+
+    /**
+     * <code>.BattlePassSchedule cur_schedule = 4;</code>
      * @return Whether the curSchedule field is set.
      */
     boolean hasCurSchedule();
     /**
-     * <code>.BattlePassSchedule cur_schedule = 12;</code>
+     * <code>.BattlePassSchedule cur_schedule = 4;</code>
      * @return The curSchedule.
      */
     emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule getCurSchedule();
     /**
-     * <code>.BattlePassSchedule cur_schedule = 12;</code>
+     * <code>.BattlePassSchedule cur_schedule = 4;</code>
      */
     emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder getCurScheduleOrBuilder();
 
     /**
-     * <code>uint32 _battle_pass_plan = 3;</code>
+     * <code>uint32 _battle_pass_plan = 5;</code>
      * @return The battlePassPlan.
      */
     int getBattlePassPlan();
 
     /**
-     * <code>bool HBHFBAGFADF = 8;</code>
-     * @return The hBHFBAGFADF.
-     */
-    boolean getHBHFBAGFADF();
-
-    /**
-     * <code>bool have_cur_schedule = 2;</code>
+     * <code>bool have_cur_schedule = 15;</code>
      * @return The haveCurSchedule.
      */
     boolean getHaveCurSchedule();
-
-    /**
-     * <code>bool is_viewed = 15;</code>
-     * @return The isViewed.
-     */
-    boolean getIsViewed();
   }
   /**
+   * <pre>
+   * CmdId: 8565
+   * </pre>
+   *
    * Protobuf type {@code BattlePassCurScheduleUpdateNotify}
    */
   public static final class BattlePassCurScheduleUpdateNotify extends
@@ -112,10 +116,32 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
     }
 
     private int bitField0_;
-    public static final int CUR_SCHEDULE_FIELD_NUMBER = 12;
+    public static final int ABLMPALDOFI_FIELD_NUMBER = 1;
+    private boolean aBLMPALDOFI_ = false;
+    /**
+     * <code>bool ABLMPALDOFI = 1;</code>
+     * @return The aBLMPALDOFI.
+     */
+    @java.lang.Override
+    public boolean getABLMPALDOFI() {
+      return aBLMPALDOFI_;
+    }
+
+    public static final int IS_VIEWED_FIELD_NUMBER = 2;
+    private boolean isViewed_ = false;
+    /**
+     * <code>bool is_viewed = 2;</code>
+     * @return The isViewed.
+     */
+    @java.lang.Override
+    public boolean getIsViewed() {
+      return isViewed_;
+    }
+
+    public static final int CUR_SCHEDULE_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule curSchedule_;
     /**
-     * <code>.BattlePassSchedule cur_schedule = 12;</code>
+     * <code>.BattlePassSchedule cur_schedule = 4;</code>
      * @return Whether the curSchedule field is set.
      */
     @java.lang.Override
@@ -123,7 +149,7 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BattlePassSchedule cur_schedule = 12;</code>
+     * <code>.BattlePassSchedule cur_schedule = 4;</code>
      * @return The curSchedule.
      */
     @java.lang.Override
@@ -131,17 +157,17 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       return curSchedule_ == null ? emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.getDefaultInstance() : curSchedule_;
     }
     /**
-     * <code>.BattlePassSchedule cur_schedule = 12;</code>
+     * <code>.BattlePassSchedule cur_schedule = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder getCurScheduleOrBuilder() {
       return curSchedule_ == null ? emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.getDefaultInstance() : curSchedule_;
     }
 
-    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 3;
+    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 5;
     private int BattlePassPlan_ = 0;
     /**
-     * <code>uint32 _battle_pass_plan = 3;</code>
+     * <code>uint32 _battle_pass_plan = 5;</code>
      * @return The battlePassPlan.
      */
     @java.lang.Override
@@ -149,37 +175,15 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       return BattlePassPlan_;
     }
 
-    public static final int HBHFBAGFADF_FIELD_NUMBER = 8;
-    private boolean hBHFBAGFADF_ = false;
-    /**
-     * <code>bool HBHFBAGFADF = 8;</code>
-     * @return The hBHFBAGFADF.
-     */
-    @java.lang.Override
-    public boolean getHBHFBAGFADF() {
-      return hBHFBAGFADF_;
-    }
-
-    public static final int HAVE_CUR_SCHEDULE_FIELD_NUMBER = 2;
+    public static final int HAVE_CUR_SCHEDULE_FIELD_NUMBER = 15;
     private boolean haveCurSchedule_ = false;
     /**
-     * <code>bool have_cur_schedule = 2;</code>
+     * <code>bool have_cur_schedule = 15;</code>
      * @return The haveCurSchedule.
      */
     @java.lang.Override
     public boolean getHaveCurSchedule() {
       return haveCurSchedule_;
-    }
-
-    public static final int IS_VIEWED_FIELD_NUMBER = 15;
-    private boolean isViewed_ = false;
-    /**
-     * <code>bool is_viewed = 15;</code>
-     * @return The isViewed.
-     */
-    @java.lang.Override
-    public boolean getIsViewed() {
-      return isViewed_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -196,44 +200,44 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (haveCurSchedule_ != false) {
-        output.writeBool(2, haveCurSchedule_);
-      }
-      if (BattlePassPlan_ != 0) {
-        output.writeUInt32(3, BattlePassPlan_);
-      }
-      if (hBHFBAGFADF_ != false) {
-        output.writeBool(8, hBHFBAGFADF_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getCurSchedule());
+      if (aBLMPALDOFI_ != false) {
+        output.writeBool(1, aBLMPALDOFI_);
       }
       if (isViewed_ != false) {
-        output.writeBool(15, isViewed_);
+        output.writeBool(2, isViewed_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(4, getCurSchedule());
+      }
+      if (BattlePassPlan_ != 0) {
+        output.writeUInt32(5, BattlePassPlan_);
+      }
+      if (haveCurSchedule_ != false) {
+        output.writeBool(15, haveCurSchedule_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (haveCurSchedule_ != false) {
+      if (aBLMPALDOFI_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, haveCurSchedule_);
-      }
-      if (BattlePassPlan_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, BattlePassPlan_);
-      }
-      if (hBHFBAGFADF_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, hBHFBAGFADF_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getCurSchedule());
+          .computeBoolSize(1, aBLMPALDOFI_);
       }
       if (isViewed_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isViewed_);
+          .computeBoolSize(2, isViewed_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getCurSchedule());
+      }
+      if (BattlePassPlan_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, BattlePassPlan_);
+      }
+      if (haveCurSchedule_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, haveCurSchedule_);
       }
       return size;
     }
@@ -259,6 +263,10 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       }
       emu.grasscutter.net.proto.BattlePassCurScheduleUpdateNotifyOuterClass.BattlePassCurScheduleUpdateNotify other = (emu.grasscutter.net.proto.BattlePassCurScheduleUpdateNotifyOuterClass.BattlePassCurScheduleUpdateNotify) obj;
 
+      if (getABLMPALDOFI()
+          != other.getABLMPALDOFI()) return false;
+      if (getIsViewed()
+          != other.getIsViewed()) return false;
       if (hasCurSchedule() != other.hasCurSchedule()) return false;
       if (hasCurSchedule()) {
         if (!getCurSchedule()
@@ -266,12 +274,8 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       }
       if (getBattlePassPlan()
           != other.getBattlePassPlan()) return false;
-      if (getHBHFBAGFADF()
-          != other.getHBHFBAGFADF()) return false;
       if (getHaveCurSchedule()
           != other.getHaveCurSchedule()) return false;
-      if (getIsViewed()
-          != other.getIsViewed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -283,21 +287,21 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ABLMPALDOFI_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getABLMPALDOFI());
+      hash = (37 * hash) + IS_VIEWED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsViewed());
       if (hasCurSchedule()) {
         hash = (37 * hash) + CUR_SCHEDULE_FIELD_NUMBER;
         hash = (53 * hash) + getCurSchedule().hashCode();
       }
       hash = (37 * hash) + _BATTLE_PASS_PLAN_FIELD_NUMBER;
       hash = (53 * hash) + getBattlePassPlan();
-      hash = (37 * hash) + HBHFBAGFADF_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getHBHFBAGFADF());
       hash = (37 * hash) + HAVE_CUR_SCHEDULE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getHaveCurSchedule());
-      hash = (37 * hash) + IS_VIEWED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsViewed());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -396,6 +400,10 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8565
+     * </pre>
+     *
      * Protobuf type {@code BattlePassCurScheduleUpdateNotify}
      */
     public static final class Builder extends
@@ -435,15 +443,15 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        aBLMPALDOFI_ = false;
+        isViewed_ = false;
         curSchedule_ = null;
         if (curScheduleBuilder_ != null) {
           curScheduleBuilder_.dispose();
           curScheduleBuilder_ = null;
         }
         BattlePassPlan_ = 0;
-        hBHFBAGFADF_ = false;
         haveCurSchedule_ = false;
-        isViewed_ = false;
         return this;
       }
 
@@ -477,24 +485,24 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
 
       private void buildPartial0(emu.grasscutter.net.proto.BattlePassCurScheduleUpdateNotifyOuterClass.BattlePassCurScheduleUpdateNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.aBLMPALDOFI_ = aBLMPALDOFI_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isViewed_ = isViewed_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.curSchedule_ = curScheduleBuilder_ == null
               ? curSchedule_
               : curScheduleBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.BattlePassPlan_ = BattlePassPlan_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.hBHFBAGFADF_ = hBHFBAGFADF_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.haveCurSchedule_ = haveCurSchedule_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isViewed_ = isViewed_;
+          result.haveCurSchedule_ = haveCurSchedule_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -511,20 +519,20 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BattlePassCurScheduleUpdateNotifyOuterClass.BattlePassCurScheduleUpdateNotify other) {
         if (other == emu.grasscutter.net.proto.BattlePassCurScheduleUpdateNotifyOuterClass.BattlePassCurScheduleUpdateNotify.getDefaultInstance()) return this;
+        if (other.getABLMPALDOFI() != false) {
+          setABLMPALDOFI(other.getABLMPALDOFI());
+        }
+        if (other.getIsViewed() != false) {
+          setIsViewed(other.getIsViewed());
+        }
         if (other.hasCurSchedule()) {
           mergeCurSchedule(other.getCurSchedule());
         }
         if (other.getBattlePassPlan() != 0) {
           setBattlePassPlan(other.getBattlePassPlan());
         }
-        if (other.getHBHFBAGFADF() != false) {
-          setHBHFBAGFADF(other.getHBHFBAGFADF());
-        }
         if (other.getHaveCurSchedule() != false) {
           setHaveCurSchedule(other.getHaveCurSchedule());
-        }
-        if (other.getIsViewed() != false) {
-          setIsViewed(other.getIsViewed());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -550,30 +558,30 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
               case 0:
                 done = true;
                 break;
-              case 16: {
-                haveCurSchedule_ = input.readBool();
-                bitField0_ |= 0x00000008;
+              case 8: {
+                aBLMPALDOFI_ = input.readBool();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 24: {
-                BattlePassPlan_ = input.readUInt32();
+              } // case 8
+              case 16: {
+                isViewed_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 24
-              case 64: {
-                hBHFBAGFADF_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 98: {
+              } // case 16
+              case 34: {
                 input.readMessage(
                     internalGetCurScheduleFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 98
+              } // case 34
+              case 40: {
+                BattlePassPlan_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
               case 120: {
-                isViewed_ = input.readBool();
+                haveCurSchedule_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 120
@@ -594,18 +602,82 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
       }
       private int bitField0_;
 
+      private boolean aBLMPALDOFI_ ;
+      /**
+       * <code>bool ABLMPALDOFI = 1;</code>
+       * @return The aBLMPALDOFI.
+       */
+      @java.lang.Override
+      public boolean getABLMPALDOFI() {
+        return aBLMPALDOFI_;
+      }
+      /**
+       * <code>bool ABLMPALDOFI = 1;</code>
+       * @param value The aBLMPALDOFI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setABLMPALDOFI(boolean value) {
+
+        aBLMPALDOFI_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool ABLMPALDOFI = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearABLMPALDOFI() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        aBLMPALDOFI_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isViewed_ ;
+      /**
+       * <code>bool is_viewed = 2;</code>
+       * @return The isViewed.
+       */
+      @java.lang.Override
+      public boolean getIsViewed() {
+        return isViewed_;
+      }
+      /**
+       * <code>bool is_viewed = 2;</code>
+       * @param value The isViewed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsViewed(boolean value) {
+
+        isViewed_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_viewed = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsViewed() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isViewed_ = false;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule curSchedule_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule, emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.Builder, emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder> curScheduleBuilder_;
       /**
-       * <code>.BattlePassSchedule cur_schedule = 12;</code>
+       * <code>.BattlePassSchedule cur_schedule = 4;</code>
        * @return Whether the curSchedule field is set.
        */
       public boolean hasCurSchedule() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 12;</code>
+       * <code>.BattlePassSchedule cur_schedule = 4;</code>
        * @return The curSchedule.
        */
       public emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule getCurSchedule() {
@@ -616,7 +688,7 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
         }
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 12;</code>
+       * <code>.BattlePassSchedule cur_schedule = 4;</code>
        */
       public Builder setCurSchedule(emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule value) {
         if (curScheduleBuilder_ == null) {
@@ -625,12 +697,12 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
         } else {
           curScheduleBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 12;</code>
+       * <code>.BattlePassSchedule cur_schedule = 4;</code>
        */
       public Builder setCurSchedule(
           emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.Builder builderForValue) {
@@ -639,16 +711,16 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
         } else {
           curScheduleBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 12;</code>
+       * <code>.BattlePassSchedule cur_schedule = 4;</code>
        */
       public Builder mergeCurSchedule(emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule value) {
         if (curScheduleBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             curSchedule_ != null &&
             curSchedule_ != emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.getDefaultInstance()) {
             getCurScheduleBuilder().mergeFrom(value);
@@ -659,16 +731,16 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
           curScheduleBuilder_.mergeFrom(value);
         }
         if (curSchedule_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 12;</code>
+       * <code>.BattlePassSchedule cur_schedule = 4;</code>
        */
       public Builder clearCurSchedule() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         curSchedule_ = null;
         if (curScheduleBuilder_ != null) {
           curScheduleBuilder_.dispose();
@@ -678,15 +750,15 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
         return this;
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 12;</code>
+       * <code>.BattlePassSchedule cur_schedule = 4;</code>
        */
       public emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.Builder getCurScheduleBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetCurScheduleFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 12;</code>
+       * <code>.BattlePassSchedule cur_schedule = 4;</code>
        */
       public emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder getCurScheduleOrBuilder() {
         if (curScheduleBuilder_ != null) {
@@ -697,7 +769,7 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
         }
       }
       /**
-       * <code>.BattlePassSchedule cur_schedule = 12;</code>
+       * <code>.BattlePassSchedule cur_schedule = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule, emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule.Builder, emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassScheduleOrBuilder> 
@@ -715,7 +787,7 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
 
       private int BattlePassPlan_ ;
       /**
-       * <code>uint32 _battle_pass_plan = 3;</code>
+       * <code>uint32 _battle_pass_plan = 5;</code>
        * @return The battlePassPlan.
        */
       @java.lang.Override
@@ -723,63 +795,31 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
         return BattlePassPlan_;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 3;</code>
+       * <code>uint32 _battle_pass_plan = 5;</code>
        * @param value The battlePassPlan to set.
        * @return This builder for chaining.
        */
       public Builder setBattlePassPlan(int value) {
 
         BattlePassPlan_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 3;</code>
+       * <code>uint32 _battle_pass_plan = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearBattlePassPlan() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         BattlePassPlan_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean hBHFBAGFADF_ ;
-      /**
-       * <code>bool HBHFBAGFADF = 8;</code>
-       * @return The hBHFBAGFADF.
-       */
-      @java.lang.Override
-      public boolean getHBHFBAGFADF() {
-        return hBHFBAGFADF_;
-      }
-      /**
-       * <code>bool HBHFBAGFADF = 8;</code>
-       * @param value The hBHFBAGFADF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHBHFBAGFADF(boolean value) {
-
-        hBHFBAGFADF_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool HBHFBAGFADF = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHBHFBAGFADF() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        hBHFBAGFADF_ = false;
         onChanged();
         return this;
       }
 
       private boolean haveCurSchedule_ ;
       /**
-       * <code>bool have_cur_schedule = 2;</code>
+       * <code>bool have_cur_schedule = 15;</code>
        * @return The haveCurSchedule.
        */
       @java.lang.Override
@@ -787,56 +827,24 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
         return haveCurSchedule_;
       }
       /**
-       * <code>bool have_cur_schedule = 2;</code>
+       * <code>bool have_cur_schedule = 15;</code>
        * @param value The haveCurSchedule to set.
        * @return This builder for chaining.
        */
       public Builder setHaveCurSchedule(boolean value) {
 
         haveCurSchedule_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool have_cur_schedule = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHaveCurSchedule() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        haveCurSchedule_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isViewed_ ;
-      /**
-       * <code>bool is_viewed = 15;</code>
-       * @return The isViewed.
-       */
-      @java.lang.Override
-      public boolean getIsViewed() {
-        return isViewed_;
-      }
-      /**
-       * <code>bool is_viewed = 15;</code>
-       * @param value The isViewed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsViewed(boolean value) {
-
-        isViewed_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_viewed = 15;</code>
+       * <code>bool have_cur_schedule = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsViewed() {
+      public Builder clearHaveCurSchedule() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        isViewed_ = false;
+        haveCurSchedule_ = false;
         onChanged();
         return this;
       }
@@ -908,10 +916,10 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
     java.lang.String[] descriptorData = {
       "\n\'BattlePassCurScheduleUpdateNotify.prot" +
       "o\032\030BattlePassSchedule.proto\"\254\001\n!BattlePa" +
-      "ssCurScheduleUpdateNotify\022)\n\014cur_schedul" +
-      "e\030\014 \001(\0132\023.BattlePassSchedule\022\031\n\021_battle_" +
-      "pass_plan\030\003 \001(\r\022\023\n\013HBHFBAGFADF\030\010 \001(\010\022\031\n\021" +
-      "have_cur_schedule\030\002 \001(\010\022\021\n\tis_viewed\030\017 \001" +
+      "ssCurScheduleUpdateNotify\022\023\n\013ABLMPALDOFI" +
+      "\030\001 \001(\010\022\021\n\tis_viewed\030\002 \001(\010\022)\n\014cur_schedul" +
+      "e\030\004 \001(\0132\023.BattlePassSchedule\022\031\n\021_battle_" +
+      "pass_plan\030\005 \001(\r\022\031\n\021have_cur_schedule\030\017 \001" +
       "(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -924,7 +932,7 @@ public final class BattlePassCurScheduleUpdateNotifyOuterClass extends com.googl
     internal_static_BattlePassCurScheduleUpdateNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BattlePassCurScheduleUpdateNotify_descriptor,
-        new java.lang.String[] { "CurSchedule", "BattlePassPlan", "HBHFBAGFADF", "HaveCurSchedule", "IsViewed", });
+        new java.lang.String[] { "ABLMPALDOFI", "IsViewed", "CurSchedule", "BattlePassPlan", "HaveCurSchedule", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BattlePassScheduleOuterClass.getDescriptor();
   }

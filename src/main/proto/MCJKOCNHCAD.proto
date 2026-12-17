@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiTextContentConfig.proto";
+
+message MCJKOCNHCAD {
+  bool show_text = 1;
+  int32 text_size = 2;
+  int32 horizontal_alignment = 3;
+  int32 vertical_alignment = 4;
+  BeyondUiTextContentConfig text_content = 5;
+  bool JODBJPHPNJD = 6;
+}

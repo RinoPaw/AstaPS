@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message MDKMDEJEELE {
+  bool is_open = 9;
+  uint32 level_id = 10;
+  bool is_succ = 12;
+  uint32 best_score = 13;
+  bool is_finish = 14;
+}

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message NPNAKMMOADI {
+  int32 id = 1;
+  bool is_active = 2;
+}

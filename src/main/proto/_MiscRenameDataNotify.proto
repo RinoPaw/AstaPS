@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_MiscRenameData.proto";
+
+// CmdId: 6891
+message _MiscRenameDataNotify {
+  _MiscRenameData _misc_rename_data = 3;
+}

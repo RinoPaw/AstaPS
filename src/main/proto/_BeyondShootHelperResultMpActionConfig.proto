@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message _BeyondShootHelperResultMpActionConfig {
+  BeyondEnumType PPDODNLMGHI = 1;
+  BeyondVector3Config FOOGJEEFENB = 2;
+  float LGDIFPCIAJO = 3;
+  float BNNFACGLONM = 4;
+}

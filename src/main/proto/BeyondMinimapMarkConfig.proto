@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+
+message BeyondMinimapMarkConfig {
+  int32 mark_id = 1;
+  bool is_default_active = 2;
+  int32 factor_id = 3;
+  BeyondConfigReferenceConfig config_reference = 5;
+  bool KHCILGMJAIC = 7;
+}

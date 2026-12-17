@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondGiftData.proto";
+
+// CmdId: 2830
+message RecvBeyondGiftDataNotify {
+  BeyondGiftData LMJEKHEJJEB = 14;
+}

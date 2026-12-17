@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KeepRotType.proto";
+import "Vector.proto";
+
+// CmdId: 9738
+message BeginCameraSceneLookNotify {
+  KeepRotType keep_rot_type = 1;
+  Vector ADJIFOPNMJI = 2;
+  float NCMGEOICEIA = 3;
+  bool AEEEFNNPBGA = 4;
+  float KBFMBNDJBAL = 5;
+  bool KODNANIJODF = 6;
+  bool LNMDOFDJGAM = 7;
+  bool AJNNHCNPIBK = 8;
+  repeated string other_params = 9;
+  bool GIPMOMKFFJM = 10;
+  Vector DNGFKLILKFG = 11;
+  float EEKJLOCDENE = 12;
+  bool BHMADKDMAND = 13;
+  float duration = 14;
+  bool ICLHPHDJEGC = 15;
+  bool HDBAIBHODMI = 86;
+  float PAPMHLBENFG = 300;
+  uint32 entity_id = 651;
+  uint32 HDIADLODJFB = 1238;
+  uint32 AOEOBCEOHKI = 2029;
+}

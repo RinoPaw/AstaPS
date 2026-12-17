@@ -1,10 +1,11 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "SummerTimeV2DungeonStageInfoOuterClass";
 
 message SummerTimeV2DungeonStageInfo {
-  uint32 open_time = 3;
   uint32 stage_id = 1;
   bool is_open = 2;
+  uint32 open_time = 3;
   bool is_prev_dungeon_succeed = 4;
 }

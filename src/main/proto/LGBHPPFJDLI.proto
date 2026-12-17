@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message LGBHPPFJDLI {
+  uint32 level_id = 1;
+  bool is_open = 2;
+  bool is_finish = 3;
+  uint32 DCMMILPPDOF = 4;
+  float KIOENIMKFJM = 5;
+}

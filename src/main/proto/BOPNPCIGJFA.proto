@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondCompType.proto";
+import "BeyondServerComponentConfig.proto";
+
+message BOPNPCIGJFA {
+  bool JEEOLOBBNEP = 1;
+  BeyondCompType FHANOAEFEKB = 2;
+  BeyondServerComponentConfig LDKHGIECBNF = 3;
+}

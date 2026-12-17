@@ -2,8 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "DHEPOMDGNKL.proto";
-
 message _FishBlasterDetailInfo {
-  repeated DHEPOMDGNKL level_info_list = 1;
+  message LevelInfoEntry {
+    uint32 level_id = 1;
+    uint32 max_score = 2;
+    bool is_level_open = 3;
+    bool is_finished = 4;
+  }
+  repeated _FishBlasterDetailInfo.LevelInfoEntry level_info_list = 1;
 }

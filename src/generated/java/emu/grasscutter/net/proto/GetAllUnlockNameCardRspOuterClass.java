@@ -31,29 +31,33 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 name_card_list = 6;</code>
+     * <code>repeated uint32 name_card_list = 1;</code>
      * @return A list containing the nameCardList.
      */
     java.util.List<java.lang.Integer> getNameCardListList();
     /**
-     * <code>repeated uint32 name_card_list = 6;</code>
+     * <code>repeated uint32 name_card_list = 1;</code>
      * @return The count of nameCardList.
      */
     int getNameCardListCount();
     /**
-     * <code>repeated uint32 name_card_list = 6;</code>
+     * <code>repeated uint32 name_card_list = 1;</code>
      * @param index The index of the element to return.
      * @return The nameCardList at the given index.
      */
     int getNameCardList(int index);
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 9722
+   * </pre>
+   *
    * Protobuf type {@code GetAllUnlockNameCardRsp}
    */
   public static final class GetAllUnlockNameCardRsp extends
@@ -96,12 +100,12 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GetAllUnlockNameCardRspOuterClass.GetAllUnlockNameCardRsp.class, emu.grasscutter.net.proto.GetAllUnlockNameCardRspOuterClass.GetAllUnlockNameCardRsp.Builder.class);
     }
 
-    public static final int NAME_CARD_LIST_FIELD_NUMBER = 6;
+    public static final int NAME_CARD_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList nameCardList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 name_card_list = 6;</code>
+     * <code>repeated uint32 name_card_list = 1;</code>
      * @return A list containing the nameCardList.
      */
     @java.lang.Override
@@ -110,14 +114,14 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
       return nameCardList_;
     }
     /**
-     * <code>repeated uint32 name_card_list = 6;</code>
+     * <code>repeated uint32 name_card_list = 1;</code>
      * @return The count of nameCardList.
      */
     public int getNameCardListCount() {
       return nameCardList_.size();
     }
     /**
-     * <code>repeated uint32 name_card_list = 6;</code>
+     * <code>repeated uint32 name_card_list = 1;</code>
      * @param index The index of the element to return.
      * @return The nameCardList at the given index.
      */
@@ -126,10 +130,10 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
     }
     private int nameCardListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 15;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -152,24 +156,20 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
-      }
       if (getNameCardListList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(nameCardListMemoizedSerializedSize);
       }
       for (int i = 0; i < nameCardList_.size(); i++) {
         output.writeUInt32NoTag(nameCardList_.getInt(i));
       }
+      if (retcode_ != 0) {
+        output.writeInt32(15, retcode_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < nameCardList_.size(); i++) {
@@ -183,6 +183,10 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
               .computeInt32SizeNoTag(dataSize);
         }
         nameCardListMemoizedSerializedSize = dataSize;
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -327,6 +331,10 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9722
+     * </pre>
+     *
      * Protobuf type {@code GetAllUnlockNameCardRsp}
      */
     public static final class Builder extends
@@ -454,18 +462,13 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 24: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 48: {
+              case 8: {
                 int v = input.readUInt32();
                 ensureNameCardListIsMutable();
                 nameCardList_.addInt(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureNameCardListIsMutable();
@@ -474,7 +477,12 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
+              } // case 10
+              case 120: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 name_card_list = 6;</code>
+       * <code>repeated uint32 name_card_list = 1;</code>
        * @return A list containing the nameCardList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +517,14 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
         return nameCardList_;
       }
       /**
-       * <code>repeated uint32 name_card_list = 6;</code>
+       * <code>repeated uint32 name_card_list = 1;</code>
        * @return The count of nameCardList.
        */
       public int getNameCardListCount() {
         return nameCardList_.size();
       }
       /**
-       * <code>repeated uint32 name_card_list = 6;</code>
+       * <code>repeated uint32 name_card_list = 1;</code>
        * @param index The index of the element to return.
        * @return The nameCardList at the given index.
        */
@@ -524,7 +532,7 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
         return nameCardList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 name_card_list = 6;</code>
+       * <code>repeated uint32 name_card_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The nameCardList to set.
        * @return This builder for chaining.
@@ -539,7 +547,7 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 name_card_list = 6;</code>
+       * <code>repeated uint32 name_card_list = 1;</code>
        * @param value The nameCardList to add.
        * @return This builder for chaining.
        */
@@ -552,7 +560,7 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 name_card_list = 6;</code>
+       * <code>repeated uint32 name_card_list = 1;</code>
        * @param values The nameCardList to add.
        * @return This builder for chaining.
        */
@@ -566,7 +574,7 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint32 name_card_list = 6;</code>
+       * <code>repeated uint32 name_card_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearNameCardList() {
@@ -578,7 +586,7 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 15;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -586,7 +594,7 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 15;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -598,7 +606,7 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -674,8 +682,8 @@ public final class GetAllUnlockNameCardRspOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035GetAllUnlockNameCardRsp.proto\"B\n\027GetAl" +
-      "lUnlockNameCardRsp\022\026\n\016name_card_list\030\006 \003" +
-      "(\r\022\017\n\007retcode\030\003 \001(\005B\033\n\031emu.grasscutter.n" +
+      "lUnlockNameCardRsp\022\026\n\016name_card_list\030\001 \003" +
+      "(\r\022\017\n\007retcode\030\017 \001(\005B\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

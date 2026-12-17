@@ -1,11 +1,9 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-
-message _GameplayRecommendationWeaponSourceType {
-  enum Value {
-    None = 0;
-    InBag = 1;
-    CanForge = 2;
-  }
+enum _GameplayRecommendationWeaponSourceType {
+  _GameplayRecommendationWeaponSourceType_NONE = 0;
+  _GameplayRecommendationWeaponSourceType_IN_BAG = 1;
+  _GameplayRecommendationWeaponSourceType_CAN_FORGE = 2;
 }

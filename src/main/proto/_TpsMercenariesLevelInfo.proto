@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TpsMercenariesRecordInfo.proto";
+
+message _TpsMercenariesLevelInfo {
+  _TpsMercenariesRecordInfo best_record = 6;
+  uint32 level_id = 8;
+  repeated uint32 _last_debuff_id_list = 9;
+  repeated uint64 GBOBMDFKOJC = 10;
+  bool is_finished = 12;
+  bool is_open = 13;
+}

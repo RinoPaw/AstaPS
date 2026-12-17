@@ -10,10 +10,7 @@ import emu.grasscutter.utils.ProtoRead;
 @Opcodes(PacketOpcodes.PingReq)
 public class HandlerPingReq extends PacketHandler {
 
-    // Read with ProtoRead: fields protobuf does not recognise would read as 0, leaving the
-    // last-ping
-    // time at 0. The numbers come from the generated class so they follow the protocol (they used
-    // to be pinned to a 7.0 capture, 1 and 7; in 7.1 client_time is 7 and seq is 12).
+    // Read the original varints using the generated field numbers.
     private static final int F_CLIENT_TIME = PingReq.CLIENT_TIME_FIELD_NUMBER;
     private static final int F_SEQ = PingReq.SEQ_FIELD_NUMBER;
 

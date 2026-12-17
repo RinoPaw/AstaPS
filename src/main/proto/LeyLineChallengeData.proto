@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeAvatarSnapshots.proto";
+import "LeyLineChallengeScheduleAvatars.proto";
+import "LeyLineChallengeScheduleRecord.proto";
+
+message LeyLineChallengeData {
+  uint32 BJDPDLCHLDF = 2;
+  LeyLineChallengeAvatarSnapshots avatar_snapshots = 3;
+  repeated LeyLineChallengeScheduleRecord PLLEADCCBCC = 4;
+  uint32 NKJODNJBHLC = 7;
+  repeated LeyLineChallengeScheduleRecord schedule_record_list = 8;
+  uint32 reliquary_id = 9;
+  bool is_show_record = 10;
+  repeated uint32 favorite_reliquary_id_list = 11;
+  repeated LeyLineChallengeScheduleAvatars schedule_avatar_record_list = 12;
+  uint64 next_active_time = 13;
+  uint32 activity_schedule_id = 15;
+}

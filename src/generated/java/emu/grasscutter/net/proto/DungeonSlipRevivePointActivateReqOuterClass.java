@@ -31,12 +31,16 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 slip_revive_point_id = 13;</code>
+     * <code>uint32 slip_revive_point_id = 10;</code>
      * @return The slipRevivePointId.
      */
     int getSlipRevivePointId();
   }
   /**
+   * <pre>
+   * CmdId: 4306
+   * </pre>
+   *
    * Protobuf type {@code DungeonSlipRevivePointActivateReq}
    */
   public static final class DungeonSlipRevivePointActivateReq extends
@@ -78,10 +82,10 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
               emu.grasscutter.net.proto.DungeonSlipRevivePointActivateReqOuterClass.DungeonSlipRevivePointActivateReq.class, emu.grasscutter.net.proto.DungeonSlipRevivePointActivateReqOuterClass.DungeonSlipRevivePointActivateReq.Builder.class);
     }
 
-    public static final int SLIP_REVIVE_POINT_ID_FIELD_NUMBER = 13;
+    public static final int SLIP_REVIVE_POINT_ID_FIELD_NUMBER = 10;
     private int slipRevivePointId_ = 0;
     /**
-     * <code>uint32 slip_revive_point_id = 13;</code>
+     * <code>uint32 slip_revive_point_id = 10;</code>
      * @return The slipRevivePointId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (slipRevivePointId_ != 0) {
-        output.writeUInt32(13, slipRevivePointId_);
+        output.writeUInt32(10, slipRevivePointId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
       int size = 0;
       if (slipRevivePointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, slipRevivePointId_);
+          .computeUInt32Size(10, slipRevivePointId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4306
+     * </pre>
+     *
      * Protobuf type {@code DungeonSlipRevivePointActivateReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 80: {
                 slipRevivePointId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
 
       private int slipRevivePointId_ ;
       /**
-       * <code>uint32 slip_revive_point_id = 13;</code>
+       * <code>uint32 slip_revive_point_id = 10;</code>
        * @return The slipRevivePointId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
         return slipRevivePointId_;
       }
       /**
-       * <code>uint32 slip_revive_point_id = 13;</code>
+       * <code>uint32 slip_revive_point_id = 10;</code>
        * @param value The slipRevivePointId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
         return this;
       }
       /**
-       * <code>uint32 slip_revive_point_id = 13;</code>
+       * <code>uint32 slip_revive_point_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearSlipRevivePointId() {
@@ -483,7 +491,7 @@ public final class DungeonSlipRevivePointActivateReqOuterClass extends com.googl
     java.lang.String[] descriptorData = {
       "\n\'DungeonSlipRevivePointActivateReq.prot" +
       "o\"A\n!DungeonSlipRevivePointActivateReq\022\034" +
-      "\n\024slip_revive_point_id\030\r \001(\rB\033\n\031emu.gras" +
+      "\n\024slip_revive_point_id\030\n \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

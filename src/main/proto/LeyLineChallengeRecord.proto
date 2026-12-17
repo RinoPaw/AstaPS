@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeRecordExtra.proto";
+import "LeyLineChallengeRecordTeam.proto";
+
+message LeyLineChallengeRecord {
+  uint32 round_id = 4;
+  LeyLineChallengeRecordExtra record_extra = 6;
+  uint32 cost_time = 7;
+  bool is_finished = 9;
+  repeated uint64 equip_guid_list = 11;
+  repeated LeyLineChallengeRecordTeam team_info_list = 12;
+}

@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ArtifactOp.proto";
+import "_BuildOp.proto";
+import "_ConfirmChallengeFinishOp.proto";
+import "_DestroyOp.proto";
+import "_RedrawOp.proto";
+import "_SkillOp.proto";
+import "_UpgradeOp.proto";
+
+// CmdId: 3963
+message _TowerDefenseOperationReq {
+  oneof detail {
+    _BuildOp build_op = 34;
+    _DestroyOp destroy_op = 177;
+    _ConfirmChallengeFinishOp confirm_challenge_finish_op = 771;
+    _UpgradeOp upgrade_op = 1300;
+    _SkillOp skill_op = 1630;
+    _ArtifactOp artifact_op = 1684;
+    _RedrawOp redraw_op = 1788;
+  }
+}

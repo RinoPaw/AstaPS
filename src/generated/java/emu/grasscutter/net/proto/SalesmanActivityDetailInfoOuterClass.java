@@ -31,11 +31,34 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>.SalesmanStatusType status = 1;</code>
+     * @return The enum numeric value on the wire for status.
+     */
+    int getStatusValue();
+    /**
+     * <code>.SalesmanStatusType status = 1;</code>
+     * @return The status.
+     */
+    emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType getStatus();
+
+    /**
+     * <code>uint32 ADMHNOBLKAJ = 2;</code>
+     * @return The aDMHNOBLKAJ.
+     */
+    int getADMHNOBLKAJ();
+
+    /**
+     * <code>uint32 PKHPKICDLGC = 6;</code>
+     * @return The pKHPKICDLGC.
+     */
+    int getPKHPKICDLGC();
+
+    /**
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     int getSelectedRewardIdMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     boolean containsSelectedRewardIdMap(
         int key);
@@ -46,80 +69,57 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSelectedRewardIdMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSelectedRewardIdMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     int getSelectedRewardIdMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     int getSelectedRewardIdMapOrThrow(
         int key);
 
     /**
-     * <code>uint32 KMKFHBKGBOH = 20000;</code>
-     * @return The kMKFHBKGBOH.
-     */
-    int getKMKFHBKGBOH();
-
-    /**
-     * <code>bool LOCIIDPOHAH = 20001;</code>
-     * @return The lOCIIDPOHAH.
-     */
-    boolean getLOCIIDPOHAH();
-
-    /**
-     * <code>bool CCIDPKHDGLB = 20002;</code>
-     * @return The cCIDPKHDGLB.
-     */
-    boolean getCCIDPKHDGLB();
-
-    /**
-     * <code>uint32 DILMJEONOCC = 20003;</code>
-     * @return The dILMJEONOCC.
-     */
-    int getDILMJEONOCC();
-
-    /**
-     * <code>uint32 KFEIFMLHHGM = 20004;</code>
-     * @return The kFEIFMLHHGM.
-     */
-    int getKFEIFMLHHGM();
-
-    /**
-     * <code>uint32 FNPCMPBIIMP = 20005;</code>
-     * @return The fNPCMPBIIMP.
-     */
-    int getFNPCMPBIIMP();
-
-    /**
-     * <code>uint32 day_index = 11;</code>
+     * <code>uint32 day_index = 8;</code>
      * @return The dayIndex.
      */
     int getDayIndex();
 
     /**
-     * <code>uint32 IKCLPCPHAJF = 20006;</code>
-     * @return The iKCLPCPHAJF.
+     * <code>uint32 deliver_count = 10;</code>
+     * @return The deliverCount.
      */
-    int getIKCLPCPHAJF();
+    int getDeliverCount();
 
     /**
-     * <code>.SalesmanStatusType status = 2;</code>
-     * @return The enum numeric value on the wire for status.
+     * <code>uint32 cond_day_count = 12;</code>
+     * @return The condDayCount.
      */
-    int getStatusValue();
+    int getCondDayCount();
+
     /**
-     * <code>.SalesmanStatusType status = 2;</code>
-     * @return The status.
+     * <code>bool IAGMOHEGIMP = 13;</code>
+     * @return The iAGMOHEGIMP.
      */
-    emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType getStatus();
+    boolean getIAGMOHEGIMP();
+
+    /**
+     * <code>bool is_has_taken_special_reward = 14;</code>
+     * @return The isHasTakenSpecialReward.
+     */
+    boolean getIsHasTakenSpecialReward();
+
+    /**
+     * <code>uint32 day_reward_id = 15;</code>
+     * @return The dayRewardId.
+     */
+    int getDayRewardId();
   }
   /**
    * Protobuf type {@code SalesmanActivityDetailInfo}
@@ -161,7 +161,7 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 13:
+        case 7:
           return internalGetSelectedRewardIdMap();
         default:
           throw new RuntimeException(
@@ -176,7 +176,47 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
               emu.grasscutter.net.proto.SalesmanActivityDetailInfoOuterClass.SalesmanActivityDetailInfo.class, emu.grasscutter.net.proto.SalesmanActivityDetailInfoOuterClass.SalesmanActivityDetailInfo.Builder.class);
     }
 
-    public static final int SELECTED_REWARD_ID_MAP_FIELD_NUMBER = 13;
+    public static final int STATUS_FIELD_NUMBER = 1;
+    private int status_ = 0;
+    /**
+     * <code>.SalesmanStatusType status = 1;</code>
+     * @return The enum numeric value on the wire for status.
+     */
+    @java.lang.Override public int getStatusValue() {
+      return status_;
+    }
+    /**
+     * <code>.SalesmanStatusType status = 1;</code>
+     * @return The status.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType getStatus() {
+      emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType result = emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.forNumber(status_);
+      return result == null ? emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.UNRECOGNIZED : result;
+    }
+
+    public static final int ADMHNOBLKAJ_FIELD_NUMBER = 2;
+    private int aDMHNOBLKAJ_ = 0;
+    /**
+     * <code>uint32 ADMHNOBLKAJ = 2;</code>
+     * @return The aDMHNOBLKAJ.
+     */
+    @java.lang.Override
+    public int getADMHNOBLKAJ() {
+      return aDMHNOBLKAJ_;
+    }
+
+    public static final int PKHPKICDLGC_FIELD_NUMBER = 6;
+    private int pKHPKICDLGC_ = 0;
+    /**
+     * <code>uint32 PKHPKICDLGC = 6;</code>
+     * @return The pKHPKICDLGC.
+     */
+    @java.lang.Override
+    public int getPKHPKICDLGC() {
+      return pKHPKICDLGC_;
+    }
+
+    public static final int SELECTED_REWARD_ID_MAP_FIELD_NUMBER = 7;
     private static final class SelectedRewardIdMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -203,7 +243,7 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       return internalGetSelectedRewardIdMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     @java.lang.Override
     public boolean containsSelectedRewardIdMap(
@@ -220,14 +260,14 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       return getSelectedRewardIdMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getSelectedRewardIdMapMap() {
       return internalGetSelectedRewardIdMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     @java.lang.Override
     public int getSelectedRewardIdMapOrDefault(
@@ -239,7 +279,7 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
      */
     @java.lang.Override
     public int getSelectedRewardIdMapOrThrow(
@@ -253,76 +293,10 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       return map.get(key);
     }
 
-    public static final int KMKFHBKGBOH_FIELD_NUMBER = 20000;
-    private int kMKFHBKGBOH_ = 0;
-    /**
-     * <code>uint32 KMKFHBKGBOH = 20000;</code>
-     * @return The kMKFHBKGBOH.
-     */
-    @java.lang.Override
-    public int getKMKFHBKGBOH() {
-      return kMKFHBKGBOH_;
-    }
-
-    public static final int LOCIIDPOHAH_FIELD_NUMBER = 20001;
-    private boolean lOCIIDPOHAH_ = false;
-    /**
-     * <code>bool LOCIIDPOHAH = 20001;</code>
-     * @return The lOCIIDPOHAH.
-     */
-    @java.lang.Override
-    public boolean getLOCIIDPOHAH() {
-      return lOCIIDPOHAH_;
-    }
-
-    public static final int CCIDPKHDGLB_FIELD_NUMBER = 20002;
-    private boolean cCIDPKHDGLB_ = false;
-    /**
-     * <code>bool CCIDPKHDGLB = 20002;</code>
-     * @return The cCIDPKHDGLB.
-     */
-    @java.lang.Override
-    public boolean getCCIDPKHDGLB() {
-      return cCIDPKHDGLB_;
-    }
-
-    public static final int DILMJEONOCC_FIELD_NUMBER = 20003;
-    private int dILMJEONOCC_ = 0;
-    /**
-     * <code>uint32 DILMJEONOCC = 20003;</code>
-     * @return The dILMJEONOCC.
-     */
-    @java.lang.Override
-    public int getDILMJEONOCC() {
-      return dILMJEONOCC_;
-    }
-
-    public static final int KFEIFMLHHGM_FIELD_NUMBER = 20004;
-    private int kFEIFMLHHGM_ = 0;
-    /**
-     * <code>uint32 KFEIFMLHHGM = 20004;</code>
-     * @return The kFEIFMLHHGM.
-     */
-    @java.lang.Override
-    public int getKFEIFMLHHGM() {
-      return kFEIFMLHHGM_;
-    }
-
-    public static final int FNPCMPBIIMP_FIELD_NUMBER = 20005;
-    private int fNPCMPBIIMP_ = 0;
-    /**
-     * <code>uint32 FNPCMPBIIMP = 20005;</code>
-     * @return The fNPCMPBIIMP.
-     */
-    @java.lang.Override
-    public int getFNPCMPBIIMP() {
-      return fNPCMPBIIMP_;
-    }
-
-    public static final int DAY_INDEX_FIELD_NUMBER = 11;
+    public static final int DAY_INDEX_FIELD_NUMBER = 8;
     private int dayIndex_ = 0;
     /**
-     * <code>uint32 day_index = 11;</code>
+     * <code>uint32 day_index = 8;</code>
      * @return The dayIndex.
      */
     @java.lang.Override
@@ -330,33 +304,59 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       return dayIndex_;
     }
 
-    public static final int IKCLPCPHAJF_FIELD_NUMBER = 20006;
-    private int iKCLPCPHAJF_ = 0;
+    public static final int DELIVER_COUNT_FIELD_NUMBER = 10;
+    private int deliverCount_ = 0;
     /**
-     * <code>uint32 IKCLPCPHAJF = 20006;</code>
-     * @return The iKCLPCPHAJF.
+     * <code>uint32 deliver_count = 10;</code>
+     * @return The deliverCount.
      */
     @java.lang.Override
-    public int getIKCLPCPHAJF() {
-      return iKCLPCPHAJF_;
+    public int getDeliverCount() {
+      return deliverCount_;
     }
 
-    public static final int STATUS_FIELD_NUMBER = 2;
-    private int status_ = 0;
+    public static final int COND_DAY_COUNT_FIELD_NUMBER = 12;
+    private int condDayCount_ = 0;
     /**
-     * <code>.SalesmanStatusType status = 2;</code>
-     * @return The enum numeric value on the wire for status.
+     * <code>uint32 cond_day_count = 12;</code>
+     * @return The condDayCount.
      */
-    @java.lang.Override public int getStatusValue() {
-      return status_;
+    @java.lang.Override
+    public int getCondDayCount() {
+      return condDayCount_;
     }
+
+    public static final int IAGMOHEGIMP_FIELD_NUMBER = 13;
+    private boolean iAGMOHEGIMP_ = false;
     /**
-     * <code>.SalesmanStatusType status = 2;</code>
-     * @return The status.
+     * <code>bool IAGMOHEGIMP = 13;</code>
+     * @return The iAGMOHEGIMP.
      */
-    @java.lang.Override public emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType getStatus() {
-      emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType result = emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.forNumber(status_);
-      return result == null ? emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.UNRECOGNIZED : result;
+    @java.lang.Override
+    public boolean getIAGMOHEGIMP() {
+      return iAGMOHEGIMP_;
+    }
+
+    public static final int IS_HAS_TAKEN_SPECIAL_REWARD_FIELD_NUMBER = 14;
+    private boolean isHasTakenSpecialReward_ = false;
+    /**
+     * <code>bool is_has_taken_special_reward = 14;</code>
+     * @return The isHasTakenSpecialReward.
+     */
+    @java.lang.Override
+    public boolean getIsHasTakenSpecialReward() {
+      return isHasTakenSpecialReward_;
+    }
+
+    public static final int DAY_REWARD_ID_FIELD_NUMBER = 15;
+    private int dayRewardId_ = 0;
+    /**
+     * <code>uint32 day_reward_id = 15;</code>
+     * @return The dayRewardId.
+     */
+    @java.lang.Override
+    public int getDayRewardId() {
+      return dayRewardId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -374,37 +374,37 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (status_ != emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.SalesmanStatusType_SALESMAN_STATUS_NONE.getNumber()) {
-        output.writeEnum(2, status_);
+        output.writeEnum(1, status_);
       }
-      if (dayIndex_ != 0) {
-        output.writeUInt32(11, dayIndex_);
+      if (aDMHNOBLKAJ_ != 0) {
+        output.writeUInt32(2, aDMHNOBLKAJ_);
+      }
+      if (pKHPKICDLGC_ != 0) {
+        output.writeUInt32(6, pKHPKICDLGC_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetSelectedRewardIdMap(),
           SelectedRewardIdMapDefaultEntryHolder.defaultEntry,
-          13);
-      if (kMKFHBKGBOH_ != 0) {
-        output.writeUInt32(20000, kMKFHBKGBOH_);
+          7);
+      if (dayIndex_ != 0) {
+        output.writeUInt32(8, dayIndex_);
       }
-      if (lOCIIDPOHAH_ != false) {
-        output.writeBool(20001, lOCIIDPOHAH_);
+      if (deliverCount_ != 0) {
+        output.writeUInt32(10, deliverCount_);
       }
-      if (cCIDPKHDGLB_ != false) {
-        output.writeBool(20002, cCIDPKHDGLB_);
+      if (condDayCount_ != 0) {
+        output.writeUInt32(12, condDayCount_);
       }
-      if (dILMJEONOCC_ != 0) {
-        output.writeUInt32(20003, dILMJEONOCC_);
+      if (iAGMOHEGIMP_ != false) {
+        output.writeBool(13, iAGMOHEGIMP_);
       }
-      if (kFEIFMLHHGM_ != 0) {
-        output.writeUInt32(20004, kFEIFMLHHGM_);
+      if (isHasTakenSpecialReward_ != false) {
+        output.writeBool(14, isHasTakenSpecialReward_);
       }
-      if (fNPCMPBIIMP_ != 0) {
-        output.writeUInt32(20005, fNPCMPBIIMP_);
-      }
-      if (iKCLPCPHAJF_ != 0) {
-        output.writeUInt32(20006, iKCLPCPHAJF_);
+      if (dayRewardId_ != 0) {
+        output.writeUInt32(15, dayRewardId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -412,11 +412,15 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       int size = 0;
       if (status_ != emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.SalesmanStatusType_SALESMAN_STATUS_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, status_);
+          .computeEnumSize(1, status_);
       }
-      if (dayIndex_ != 0) {
+      if (aDMHNOBLKAJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, dayIndex_);
+          .computeUInt32Size(2, aDMHNOBLKAJ_);
+      }
+      if (pKHPKICDLGC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, pKHPKICDLGC_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetSelectedRewardIdMap().getMap().entrySet()) {
@@ -426,35 +430,31 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(13, selectedRewardIdMap__);
+            .computeMessageSize(7, selectedRewardIdMap__);
       }
-      if (kMKFHBKGBOH_ != 0) {
+      if (dayIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, kMKFHBKGBOH_);
+          .computeUInt32Size(8, dayIndex_);
       }
-      if (lOCIIDPOHAH_ != false) {
+      if (deliverCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, lOCIIDPOHAH_);
+          .computeUInt32Size(10, deliverCount_);
       }
-      if (cCIDPKHDGLB_ != false) {
+      if (condDayCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, cCIDPKHDGLB_);
+          .computeUInt32Size(12, condDayCount_);
       }
-      if (dILMJEONOCC_ != 0) {
+      if (iAGMOHEGIMP_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, dILMJEONOCC_);
+          .computeBoolSize(13, iAGMOHEGIMP_);
       }
-      if (kFEIFMLHHGM_ != 0) {
+      if (isHasTakenSpecialReward_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, kFEIFMLHHGM_);
+          .computeBoolSize(14, isHasTakenSpecialReward_);
       }
-      if (fNPCMPBIIMP_ != 0) {
+      if (dayRewardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, fNPCMPBIIMP_);
-      }
-      if (iKCLPCPHAJF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20006, iKCLPCPHAJF_);
+          .computeUInt32Size(15, dayRewardId_);
       }
       return size;
     }
@@ -480,25 +480,25 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.SalesmanActivityDetailInfoOuterClass.SalesmanActivityDetailInfo other = (emu.grasscutter.net.proto.SalesmanActivityDetailInfoOuterClass.SalesmanActivityDetailInfo) obj;
 
+      if (status_ != other.status_) return false;
+      if (getADMHNOBLKAJ()
+          != other.getADMHNOBLKAJ()) return false;
+      if (getPKHPKICDLGC()
+          != other.getPKHPKICDLGC()) return false;
       if (!internalGetSelectedRewardIdMap().equals(
           other.internalGetSelectedRewardIdMap())) return false;
-      if (getKMKFHBKGBOH()
-          != other.getKMKFHBKGBOH()) return false;
-      if (getLOCIIDPOHAH()
-          != other.getLOCIIDPOHAH()) return false;
-      if (getCCIDPKHDGLB()
-          != other.getCCIDPKHDGLB()) return false;
-      if (getDILMJEONOCC()
-          != other.getDILMJEONOCC()) return false;
-      if (getKFEIFMLHHGM()
-          != other.getKFEIFMLHHGM()) return false;
-      if (getFNPCMPBIIMP()
-          != other.getFNPCMPBIIMP()) return false;
       if (getDayIndex()
           != other.getDayIndex()) return false;
-      if (getIKCLPCPHAJF()
-          != other.getIKCLPCPHAJF()) return false;
-      if (status_ != other.status_) return false;
+      if (getDeliverCount()
+          != other.getDeliverCount()) return false;
+      if (getCondDayCount()
+          != other.getCondDayCount()) return false;
+      if (getIAGMOHEGIMP()
+          != other.getIAGMOHEGIMP()) return false;
+      if (getIsHasTakenSpecialReward()
+          != other.getIsHasTakenSpecialReward()) return false;
+      if (getDayRewardId()
+          != other.getDayRewardId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -510,30 +510,30 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + status_;
+      hash = (37 * hash) + ADMHNOBLKAJ_FIELD_NUMBER;
+      hash = (53 * hash) + getADMHNOBLKAJ();
+      hash = (37 * hash) + PKHPKICDLGC_FIELD_NUMBER;
+      hash = (53 * hash) + getPKHPKICDLGC();
       if (!internalGetSelectedRewardIdMap().getMap().isEmpty()) {
         hash = (37 * hash) + SELECTED_REWARD_ID_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetSelectedRewardIdMap().hashCode();
       }
-      hash = (37 * hash) + KMKFHBKGBOH_FIELD_NUMBER;
-      hash = (53 * hash) + getKMKFHBKGBOH();
-      hash = (37 * hash) + LOCIIDPOHAH_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLOCIIDPOHAH());
-      hash = (37 * hash) + CCIDPKHDGLB_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCCIDPKHDGLB());
-      hash = (37 * hash) + DILMJEONOCC_FIELD_NUMBER;
-      hash = (53 * hash) + getDILMJEONOCC();
-      hash = (37 * hash) + KFEIFMLHHGM_FIELD_NUMBER;
-      hash = (53 * hash) + getKFEIFMLHHGM();
-      hash = (37 * hash) + FNPCMPBIIMP_FIELD_NUMBER;
-      hash = (53 * hash) + getFNPCMPBIIMP();
       hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
       hash = (53 * hash) + getDayIndex();
-      hash = (37 * hash) + IKCLPCPHAJF_FIELD_NUMBER;
-      hash = (53 * hash) + getIKCLPCPHAJF();
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + status_;
+      hash = (37 * hash) + DELIVER_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getDeliverCount();
+      hash = (37 * hash) + COND_DAY_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getCondDayCount();
+      hash = (37 * hash) + IAGMOHEGIMP_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIAGMOHEGIMP());
+      hash = (37 * hash) + IS_HAS_TAKEN_SPECIAL_REWARD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsHasTakenSpecialReward());
+      hash = (37 * hash) + DAY_REWARD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDayRewardId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -647,7 +647,7 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 13:
+          case 7:
             return internalGetSelectedRewardIdMap();
           default:
             throw new RuntimeException(
@@ -658,7 +658,7 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 13:
+          case 7:
             return internalGetMutableSelectedRewardIdMap();
           default:
             throw new RuntimeException(
@@ -687,16 +687,16 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableSelectedRewardIdMap().clear();
-        kMKFHBKGBOH_ = 0;
-        lOCIIDPOHAH_ = false;
-        cCIDPKHDGLB_ = false;
-        dILMJEONOCC_ = 0;
-        kFEIFMLHHGM_ = 0;
-        fNPCMPBIIMP_ = 0;
-        dayIndex_ = 0;
-        iKCLPCPHAJF_ = 0;
         status_ = 0;
+        aDMHNOBLKAJ_ = 0;
+        pKHPKICDLGC_ = 0;
+        internalGetMutableSelectedRewardIdMap().clear();
+        dayIndex_ = 0;
+        deliverCount_ = 0;
+        condDayCount_ = 0;
+        iAGMOHEGIMP_ = false;
+        isHasTakenSpecialReward_ = false;
+        dayRewardId_ = 0;
         return this;
       }
 
@@ -731,35 +731,35 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.SalesmanActivityDetailInfoOuterClass.SalesmanActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.status_ = status_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.aDMHNOBLKAJ_ = aDMHNOBLKAJ_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.pKHPKICDLGC_ = pKHPKICDLGC_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.selectedRewardIdMap_ = internalGetSelectedRewardIdMap();
           result.selectedRewardIdMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.kMKFHBKGBOH_ = kMKFHBKGBOH_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.lOCIIDPOHAH_ = lOCIIDPOHAH_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.cCIDPKHDGLB_ = cCIDPKHDGLB_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.dILMJEONOCC_ = dILMJEONOCC_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.kFEIFMLHHGM_ = kFEIFMLHHGM_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.fNPCMPBIIMP_ = fNPCMPBIIMP_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.dayIndex_ = dayIndex_;
         }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.deliverCount_ = deliverCount_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.condDayCount_ = condDayCount_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.iAGMOHEGIMP_ = iAGMOHEGIMP_;
+        }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.iKCLPCPHAJF_ = iKCLPCPHAJF_;
+          result.isHasTakenSpecialReward_ = isHasTakenSpecialReward_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.status_ = status_;
+          result.dayRewardId_ = dayRewardId_;
         }
       }
 
@@ -775,35 +775,35 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SalesmanActivityDetailInfoOuterClass.SalesmanActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.SalesmanActivityDetailInfoOuterClass.SalesmanActivityDetailInfo.getDefaultInstance()) return this;
+        if (other.status_ != 0) {
+          setStatusValue(other.getStatusValue());
+        }
+        if (other.getADMHNOBLKAJ() != 0) {
+          setADMHNOBLKAJ(other.getADMHNOBLKAJ());
+        }
+        if (other.getPKHPKICDLGC() != 0) {
+          setPKHPKICDLGC(other.getPKHPKICDLGC());
+        }
         internalGetMutableSelectedRewardIdMap().mergeFrom(
             other.internalGetSelectedRewardIdMap());
-        bitField0_ |= 0x00000001;
-        if (other.getKMKFHBKGBOH() != 0) {
-          setKMKFHBKGBOH(other.getKMKFHBKGBOH());
-        }
-        if (other.getLOCIIDPOHAH() != false) {
-          setLOCIIDPOHAH(other.getLOCIIDPOHAH());
-        }
-        if (other.getCCIDPKHDGLB() != false) {
-          setCCIDPKHDGLB(other.getCCIDPKHDGLB());
-        }
-        if (other.getDILMJEONOCC() != 0) {
-          setDILMJEONOCC(other.getDILMJEONOCC());
-        }
-        if (other.getKFEIFMLHHGM() != 0) {
-          setKFEIFMLHHGM(other.getKFEIFMLHHGM());
-        }
-        if (other.getFNPCMPBIIMP() != 0) {
-          setFNPCMPBIIMP(other.getFNPCMPBIIMP());
-        }
+        bitField0_ |= 0x00000008;
         if (other.getDayIndex() != 0) {
           setDayIndex(other.getDayIndex());
         }
-        if (other.getIKCLPCPHAJF() != 0) {
-          setIKCLPCPHAJF(other.getIKCLPCPHAJF());
+        if (other.getDeliverCount() != 0) {
+          setDeliverCount(other.getDeliverCount());
         }
-        if (other.status_ != 0) {
-          setStatusValue(other.getStatusValue());
+        if (other.getCondDayCount() != 0) {
+          setCondDayCount(other.getCondDayCount());
+        }
+        if (other.getIAGMOHEGIMP() != false) {
+          setIAGMOHEGIMP(other.getIAGMOHEGIMP());
+        }
+        if (other.getIsHasTakenSpecialReward() != false) {
+          setIsHasTakenSpecialReward(other.getIsHasTakenSpecialReward());
+        }
+        if (other.getDayRewardId() != 0) {
+          setDayRewardId(other.getDayRewardId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -829,60 +829,60 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
                 status_ = input.readEnum();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                aDMHNOBLKAJ_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
-              case 88: {
-                dayIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+              case 48: {
+                pKHPKICDLGC_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 106: {
+              } // case 48
+              case 58: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 selectedRewardIdMap__ = input.readMessage(
                     SelectedRewardIdMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableSelectedRewardIdMap().getMutableMap().put(
                     selectedRewardIdMap__.getKey(), selectedRewardIdMap__.getValue());
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 106
-              case 160000: {
-                kMKFHBKGBOH_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
-              case 160008: {
-                lOCIIDPOHAH_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160008
-              case 160016: {
-                cCIDPKHDGLB_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160016
-              case 160024: {
-                dILMJEONOCC_ = input.readUInt32();
+              } // case 58
+              case 64: {
+                dayIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160024
-              case 160032: {
-                kFEIFMLHHGM_ = input.readUInt32();
+              } // case 64
+              case 80: {
+                deliverCount_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160032
-              case 160040: {
-                fNPCMPBIIMP_ = input.readUInt32();
+              } // case 80
+              case 96: {
+                condDayCount_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160040
-              case 160048: {
-                iKCLPCPHAJF_ = input.readUInt32();
+              } // case 96
+              case 104: {
+                iAGMOHEGIMP_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 104
+              case 112: {
+                isHasTakenSpecialReward_ = input.readBool();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160048
+              } // case 112
+              case 120: {
+                dayRewardId_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -899,6 +899,122 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
         return this;
       }
       private int bitField0_;
+
+      private int status_ = 0;
+      /**
+       * <code>.SalesmanStatusType status = 1;</code>
+       * @return The enum numeric value on the wire for status.
+       */
+      @java.lang.Override public int getStatusValue() {
+        return status_;
+      }
+      /**
+       * <code>.SalesmanStatusType status = 1;</code>
+       * @param value The enum numeric value on the wire for status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatusValue(int value) {
+        status_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.SalesmanStatusType status = 1;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType getStatus() {
+        emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType result = emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.forNumber(status_);
+        return result == null ? emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.SalesmanStatusType status = 1;</code>
+       * @param value The status to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        status_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.SalesmanStatusType status = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        status_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int aDMHNOBLKAJ_ ;
+      /**
+       * <code>uint32 ADMHNOBLKAJ = 2;</code>
+       * @return The aDMHNOBLKAJ.
+       */
+      @java.lang.Override
+      public int getADMHNOBLKAJ() {
+        return aDMHNOBLKAJ_;
+      }
+      /**
+       * <code>uint32 ADMHNOBLKAJ = 2;</code>
+       * @param value The aDMHNOBLKAJ to set.
+       * @return This builder for chaining.
+       */
+      public Builder setADMHNOBLKAJ(int value) {
+
+        aDMHNOBLKAJ_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 ADMHNOBLKAJ = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearADMHNOBLKAJ() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        aDMHNOBLKAJ_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pKHPKICDLGC_ ;
+      /**
+       * <code>uint32 PKHPKICDLGC = 6;</code>
+       * @return The pKHPKICDLGC.
+       */
+      @java.lang.Override
+      public int getPKHPKICDLGC() {
+        return pKHPKICDLGC_;
+      }
+      /**
+       * <code>uint32 PKHPKICDLGC = 6;</code>
+       * @param value The pKHPKICDLGC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPKHPKICDLGC(int value) {
+
+        pKHPKICDLGC_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 PKHPKICDLGC = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPKHPKICDLGC() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        pKHPKICDLGC_ = 0;
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> selectedRewardIdMap_;
@@ -919,7 +1035,7 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
         if (!selectedRewardIdMap_.isMutable()) {
           selectedRewardIdMap_ = selectedRewardIdMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return selectedRewardIdMap_;
       }
@@ -927,7 +1043,7 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
         return internalGetSelectedRewardIdMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       @java.lang.Override
       public boolean containsSelectedRewardIdMap(
@@ -944,14 +1060,14 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
         return getSelectedRewardIdMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getSelectedRewardIdMapMap() {
         return internalGetSelectedRewardIdMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       @java.lang.Override
       public int getSelectedRewardIdMapOrDefault(
@@ -963,7 +1079,7 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       @java.lang.Override
       public int getSelectedRewardIdMapOrThrow(
@@ -977,13 +1093,13 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
         return map.get(key);
       }
       public Builder clearSelectedRewardIdMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         internalGetMutableSelectedRewardIdMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       public Builder removeSelectedRewardIdMap(
           int key) {
@@ -998,11 +1114,11 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableSelectedRewardIdMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         return internalGetMutableSelectedRewardIdMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       public Builder putSelectedRewardIdMap(
           int key,
@@ -1011,215 +1127,23 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
 
         internalGetMutableSelectedRewardIdMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; selected_reward_id_map = 7;</code>
        */
       public Builder putAllSelectedRewardIdMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableSelectedRewardIdMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-
-      private int kMKFHBKGBOH_ ;
-      /**
-       * <code>uint32 KMKFHBKGBOH = 20000;</code>
-       * @return The kMKFHBKGBOH.
-       */
-      @java.lang.Override
-      public int getKMKFHBKGBOH() {
-        return kMKFHBKGBOH_;
-      }
-      /**
-       * <code>uint32 KMKFHBKGBOH = 20000;</code>
-       * @param value The kMKFHBKGBOH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKMKFHBKGBOH(int value) {
-
-        kMKFHBKGBOH_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 KMKFHBKGBOH = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKMKFHBKGBOH() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        kMKFHBKGBOH_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean lOCIIDPOHAH_ ;
-      /**
-       * <code>bool LOCIIDPOHAH = 20001;</code>
-       * @return The lOCIIDPOHAH.
-       */
-      @java.lang.Override
-      public boolean getLOCIIDPOHAH() {
-        return lOCIIDPOHAH_;
-      }
-      /**
-       * <code>bool LOCIIDPOHAH = 20001;</code>
-       * @param value The lOCIIDPOHAH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLOCIIDPOHAH(boolean value) {
-
-        lOCIIDPOHAH_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool LOCIIDPOHAH = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLOCIIDPOHAH() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        lOCIIDPOHAH_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean cCIDPKHDGLB_ ;
-      /**
-       * <code>bool CCIDPKHDGLB = 20002;</code>
-       * @return The cCIDPKHDGLB.
-       */
-      @java.lang.Override
-      public boolean getCCIDPKHDGLB() {
-        return cCIDPKHDGLB_;
-      }
-      /**
-       * <code>bool CCIDPKHDGLB = 20002;</code>
-       * @param value The cCIDPKHDGLB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCCIDPKHDGLB(boolean value) {
-
-        cCIDPKHDGLB_ = value;
         bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool CCIDPKHDGLB = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCCIDPKHDGLB() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        cCIDPKHDGLB_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int dILMJEONOCC_ ;
-      /**
-       * <code>uint32 DILMJEONOCC = 20003;</code>
-       * @return The dILMJEONOCC.
-       */
-      @java.lang.Override
-      public int getDILMJEONOCC() {
-        return dILMJEONOCC_;
-      }
-      /**
-       * <code>uint32 DILMJEONOCC = 20003;</code>
-       * @param value The dILMJEONOCC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDILMJEONOCC(int value) {
-
-        dILMJEONOCC_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 DILMJEONOCC = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDILMJEONOCC() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        dILMJEONOCC_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int kFEIFMLHHGM_ ;
-      /**
-       * <code>uint32 KFEIFMLHHGM = 20004;</code>
-       * @return The kFEIFMLHHGM.
-       */
-      @java.lang.Override
-      public int getKFEIFMLHHGM() {
-        return kFEIFMLHHGM_;
-      }
-      /**
-       * <code>uint32 KFEIFMLHHGM = 20004;</code>
-       * @param value The kFEIFMLHHGM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKFEIFMLHHGM(int value) {
-
-        kFEIFMLHHGM_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 KFEIFMLHHGM = 20004;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKFEIFMLHHGM() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        kFEIFMLHHGM_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int fNPCMPBIIMP_ ;
-      /**
-       * <code>uint32 FNPCMPBIIMP = 20005;</code>
-       * @return The fNPCMPBIIMP.
-       */
-      @java.lang.Override
-      public int getFNPCMPBIIMP() {
-        return fNPCMPBIIMP_;
-      }
-      /**
-       * <code>uint32 FNPCMPBIIMP = 20005;</code>
-       * @param value The fNPCMPBIIMP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFNPCMPBIIMP(int value) {
-
-        fNPCMPBIIMP_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 FNPCMPBIIMP = 20005;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFNPCMPBIIMP() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        fNPCMPBIIMP_ = 0;
-        onChanged();
         return this;
       }
 
       private int dayIndex_ ;
       /**
-       * <code>uint32 day_index = 11;</code>
+       * <code>uint32 day_index = 8;</code>
        * @return The dayIndex.
        */
       @java.lang.Override
@@ -1227,108 +1151,184 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
         return dayIndex_;
       }
       /**
-       * <code>uint32 day_index = 11;</code>
+       * <code>uint32 day_index = 8;</code>
        * @param value The dayIndex to set.
        * @return This builder for chaining.
        */
       public Builder setDayIndex(int value) {
 
         dayIndex_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 day_index = 11;</code>
+       * <code>uint32 day_index = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDayIndex() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000010);
         dayIndex_ = 0;
         onChanged();
         return this;
       }
 
-      private int iKCLPCPHAJF_ ;
+      private int deliverCount_ ;
       /**
-       * <code>uint32 IKCLPCPHAJF = 20006;</code>
-       * @return The iKCLPCPHAJF.
+       * <code>uint32 deliver_count = 10;</code>
+       * @return The deliverCount.
        */
       @java.lang.Override
-      public int getIKCLPCPHAJF() {
-        return iKCLPCPHAJF_;
+      public int getDeliverCount() {
+        return deliverCount_;
       }
       /**
-       * <code>uint32 IKCLPCPHAJF = 20006;</code>
-       * @param value The iKCLPCPHAJF to set.
+       * <code>uint32 deliver_count = 10;</code>
+       * @param value The deliverCount to set.
        * @return This builder for chaining.
        */
-      public Builder setIKCLPCPHAJF(int value) {
+      public Builder setDeliverCount(int value) {
 
-        iKCLPCPHAJF_ = value;
+        deliverCount_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 deliver_count = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDeliverCount() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        deliverCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int condDayCount_ ;
+      /**
+       * <code>uint32 cond_day_count = 12;</code>
+       * @return The condDayCount.
+       */
+      @java.lang.Override
+      public int getCondDayCount() {
+        return condDayCount_;
+      }
+      /**
+       * <code>uint32 cond_day_count = 12;</code>
+       * @param value The condDayCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCondDayCount(int value) {
+
+        condDayCount_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cond_day_count = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCondDayCount() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        condDayCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean iAGMOHEGIMP_ ;
+      /**
+       * <code>bool IAGMOHEGIMP = 13;</code>
+       * @return The iAGMOHEGIMP.
+       */
+      @java.lang.Override
+      public boolean getIAGMOHEGIMP() {
+        return iAGMOHEGIMP_;
+      }
+      /**
+       * <code>bool IAGMOHEGIMP = 13;</code>
+       * @param value The iAGMOHEGIMP to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIAGMOHEGIMP(boolean value) {
+
+        iAGMOHEGIMP_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool IAGMOHEGIMP = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIAGMOHEGIMP() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        iAGMOHEGIMP_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isHasTakenSpecialReward_ ;
+      /**
+       * <code>bool is_has_taken_special_reward = 14;</code>
+       * @return The isHasTakenSpecialReward.
+       */
+      @java.lang.Override
+      public boolean getIsHasTakenSpecialReward() {
+        return isHasTakenSpecialReward_;
+      }
+      /**
+       * <code>bool is_has_taken_special_reward = 14;</code>
+       * @param value The isHasTakenSpecialReward to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsHasTakenSpecialReward(boolean value) {
+
+        isHasTakenSpecialReward_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 IKCLPCPHAJF = 20006;</code>
+       * <code>bool is_has_taken_special_reward = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIKCLPCPHAJF() {
+      public Builder clearIsHasTakenSpecialReward() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        iKCLPCPHAJF_ = 0;
+        isHasTakenSpecialReward_ = false;
         onChanged();
         return this;
       }
 
-      private int status_ = 0;
+      private int dayRewardId_ ;
       /**
-       * <code>.SalesmanStatusType status = 2;</code>
-       * @return The enum numeric value on the wire for status.
-       */
-      @java.lang.Override public int getStatusValue() {
-        return status_;
-      }
-      /**
-       * <code>.SalesmanStatusType status = 2;</code>
-       * @param value The enum numeric value on the wire for status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatusValue(int value) {
-        status_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.SalesmanStatusType status = 2;</code>
-       * @return The status.
+       * <code>uint32 day_reward_id = 15;</code>
+       * @return The dayRewardId.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType getStatus() {
-        emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType result = emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.forNumber(status_);
-        return result == null ? emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType.UNRECOGNIZED : result;
+      public int getDayRewardId() {
+        return dayRewardId_;
       }
       /**
-       * <code>.SalesmanStatusType status = 2;</code>
-       * @param value The status to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>uint32 day_reward_id = 15;</code>
+       * @param value The dayRewardId to set.
        * @return This builder for chaining.
        */
-      public Builder setStatus(emu.grasscutter.net.proto.SalesmanStatusTypeOuterClass.SalesmanStatusType value) {
-        java.util.Objects.requireNonNull(value);
+      public Builder setDayRewardId(int value) {
+
+        dayRewardId_ = value;
         bitField0_ |= 0x00000200;
-        status_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.SalesmanStatusType status = 2;</code>
+       * <code>uint32 day_reward_id = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStatus() {
+      public Builder clearDayRewardId() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        status_ = 0;
+        dayRewardId_ = 0;
         onChanged();
         return this;
       }
@@ -1404,18 +1404,18 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n SalesmanActivityDetailInfo.proto\032\030Sale" +
-      "smanStatusType.proto\"\207\003\n\032SalesmanActivit" +
-      "yDetailInfo\022T\n\026selected_reward_id_map\030\r " +
-      "\003(\01324.SalesmanActivityDetailInfo.Selecte" +
-      "dRewardIdMapEntry\022\025\n\013KMKFHBKGBOH\030\240\234\001 \001(\r" +
-      "\022\025\n\013LOCIIDPOHAH\030\241\234\001 \001(\010\022\025\n\013CCIDPKHDGLB\030\242" +
-      "\234\001 \001(\010\022\025\n\013DILMJEONOCC\030\243\234\001 \001(\r\022\025\n\013KFEIFML" +
-      "HHGM\030\244\234\001 \001(\r\022\025\n\013FNPCMPBIIMP\030\245\234\001 \001(\r\022\021\n\td" +
-      "ay_index\030\013 \001(\r\022\025\n\013IKCLPCPHAJF\030\246\234\001 \001(\r\022#\n" +
-      "\006status\030\002 \001(\0162\023.SalesmanStatusType\032:\n\030Se" +
-      "lectedRewardIdMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005v" +
-      "alue\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "smanStatusType.proto\"\220\003\n\032SalesmanActivit" +
+      "yDetailInfo\022#\n\006status\030\001 \001(\0162\023.SalesmanSt" +
+      "atusType\022\023\n\013ADMHNOBLKAJ\030\002 \001(\r\022\023\n\013PKHPKIC" +
+      "DLGC\030\006 \001(\r\022T\n\026selected_reward_id_map\030\007 \003" +
+      "(\01324.SalesmanActivityDetailInfo.Selected" +
+      "RewardIdMapEntry\022\021\n\tday_index\030\010 \001(\r\022\025\n\rd" +
+      "eliver_count\030\n \001(\r\022\026\n\016cond_day_count\030\014 \001" +
+      "(\r\022\023\n\013IAGMOHEGIMP\030\r \001(\010\022#\n\033is_has_taken_" +
+      "special_reward\030\016 \001(\010\022\025\n\rday_reward_id\030\017 " +
+      "\001(\r\032:\n\030SelectedRewardIdMapEntry\022\013\n\003key\030\001" +
+      " \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1427,7 +1427,7 @@ public final class SalesmanActivityDetailInfoOuterClass extends com.google.proto
     internal_static_SalesmanActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SalesmanActivityDetailInfo_descriptor,
-        new java.lang.String[] { "SelectedRewardIdMap", "KMKFHBKGBOH", "LOCIIDPOHAH", "CCIDPKHDGLB", "DILMJEONOCC", "KFEIFMLHHGM", "FNPCMPBIIMP", "DayIndex", "IKCLPCPHAJF", "Status", });
+        new java.lang.String[] { "Status", "ADMHNOBLKAJ", "PKHPKICDLGC", "SelectedRewardIdMap", "DayIndex", "DeliverCount", "CondDayCount", "IAGMOHEGIMP", "IsHasTakenSpecialReward", "DayRewardId", });
     internal_static_SalesmanActivityDetailInfo_SelectedRewardIdMapEntry_descriptor =
       internal_static_SalesmanActivityDetailInfo_descriptor.getNestedType(0);
     internal_static_SalesmanActivityDetailInfo_SelectedRewardIdMapEntry_fieldAccessorTable = new

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6438
+message _GamblingChessFightBattleInfoNotify {
+  bool IOFJOIKAOIJ = 7;
+  float BKIAKCHEPDN = 8;
+  float KJFOAGHMJKC = 13;
+}

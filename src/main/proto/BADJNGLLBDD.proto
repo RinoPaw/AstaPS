@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BADJNGLLBDD {
+  uint32 level_id = 1;
+  bool is_finished = 2;
+  uint32 LPDKEPALOBE = 3;
+}

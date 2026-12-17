@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HPNBFNBFECM {
+  repeated uint32 KKOKCEOEFIA = 2;
+  repeated uint32 GFGPOLNKBKA = 6;
+  repeated uint32 NEKOFKMMGMN = 8;
+  uint32 _monster_chess_team_num = 10;
+  uint32 GJNPHFANGNB = 15;
+}

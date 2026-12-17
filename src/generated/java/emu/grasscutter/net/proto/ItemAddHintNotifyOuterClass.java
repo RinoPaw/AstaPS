@@ -31,105 +31,109 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector position = 11;</code>
-     * @return Whether the position field is set.
-     */
-    boolean hasPosition();
-    /**
-     * <code>.Vector position = 11;</code>
-     * @return The position.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition();
-    /**
-     * <code>.Vector position = 11;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder();
-
-    /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> 
         getItemListList();
     /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getItemList(int index);
     /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getItemListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+     * <code>bool LMLHIADHHBH = 3;</code>
+     * @return The lMLHIADHHBH.
      */
-    java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> 
-        getOverflowTransformedItemListList();
-    /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
-     */
-    emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOverflowTransformedItemList(int index);
-    /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
-     */
-    int getOverflowTransformedItemListCount();
-    /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
-        getOverflowTransformedItemListOrBuilderList();
-    /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
-     */
-    emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOverflowTransformedItemListOrBuilder(
-        int index);
+    boolean getLMLHIADHHBH();
 
     /**
-     * <code>uint32 reason = 5;</code>
+     * <code>bool GIEHFMLFODA = 6;</code>
+     * @return The gIEHFMLFODA.
+     */
+    boolean getGIEHFMLFODA();
+
+    /**
+     * <code>uint32 reason = 7;</code>
      * @return The reason.
      */
     int getReason();
 
     /**
-     * <code>bool CLKIDLBMBAM = 20000;</code>
-     * @return The cLKIDLBMBAM.
+     * <code>bool DLMMNPBBHMI = 9;</code>
+     * @return The dLMMNPBBHMI.
      */
-    boolean getCLKIDLBMBAM();
+    boolean getDLMMNPBBHMI();
 
     /**
-     * <code>bool BAIIJPFGOKI = 20001;</code>
-     * @return The bAIIJPFGOKI.
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
      */
-    boolean getBAIIJPFGOKI();
+    java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> 
+        getOverflowTransformedItemListList();
+    /**
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOverflowTransformedItemList(int index);
+    /**
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
+     */
+    int getOverflowTransformedItemListCount();
+    /**
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
+        getOverflowTransformedItemListOrBuilderList();
+    /**
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOverflowTransformedItemListOrBuilder(
+        int index);
 
     /**
-     * <code>bool JAKPAGGBINC = 20002;</code>
-     * @return The jAKPAGGBINC.
+     * <code>bool HOLMAMNNLKH = 12;</code>
+     * @return The hOLMAMNNLKH.
      */
-    boolean getJAKPAGGBINC();
+    boolean getHOLMAMNNLKH();
 
     /**
-     * <code>bool OLBMJDOKNAC = 20003;</code>
-     * @return The oLBMJDOKNAC.
-     */
-    boolean getOLBMJDOKNAC();
-
-    /**
-     * <code>uint32 quest_id = 4;</code>
+     * <code>uint32 quest_id = 14;</code>
      * @return The questId.
      */
     int getQuestId();
+
+    /**
+     * <code>.Vector position = 15;</code>
+     * @return Whether the position field is set.
+     */
+    boolean hasPosition();
+    /**
+     * <code>.Vector position = 15;</code>
+     * @return The position.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition();
+    /**
+     * <code>.Vector position = 15;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 23165
+   * </pre>
+   *
    * Protobuf type {@code ItemAddHintNotify}
    */
   public static final class ItemAddHintNotify extends
@@ -174,44 +178,18 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int POSITION_FIELD_NUMBER = 11;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector position_;
-    /**
-     * <code>.Vector position = 11;</code>
-     * @return Whether the position field is set.
-     */
-    @java.lang.Override
-    public boolean hasPosition() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector position = 11;</code>
-     * @return The position.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition() {
-      return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
-    }
-    /**
-     * <code>.Vector position = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder() {
-      return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
-    }
-
-    public static final int ITEM_LIST_FIELD_NUMBER = 9;
+    public static final int ITEM_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> itemList_;
     /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
@@ -219,21 +197,21 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       return itemList_;
     }
     /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .ItemHint item_list = 9;</code>
+     * <code>repeated .ItemHint item_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getItemListOrBuilder(
@@ -241,51 +219,32 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       return itemList_.get(index);
     }
 
-    public static final int OVERFLOW_TRANSFORMED_ITEM_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> overflowTransformedItemList_;
+    public static final int LMLHIADHHBH_FIELD_NUMBER = 3;
+    private boolean lMLHIADHHBH_ = false;
     /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+     * <code>bool LMLHIADHHBH = 3;</code>
+     * @return The lMLHIADHHBH.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getOverflowTransformedItemListList() {
-      return overflowTransformedItemList_;
-    }
-    /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
-        getOverflowTransformedItemListOrBuilderList() {
-      return overflowTransformedItemList_;
-    }
-    /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
-     */
-    @java.lang.Override
-    public int getOverflowTransformedItemListCount() {
-      return overflowTransformedItemList_.size();
-    }
-    /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOverflowTransformedItemList(int index) {
-      return overflowTransformedItemList_.get(index);
-    }
-    /**
-     * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOverflowTransformedItemListOrBuilder(
-        int index) {
-      return overflowTransformedItemList_.get(index);
+    public boolean getLMLHIADHHBH() {
+      return lMLHIADHHBH_;
     }
 
-    public static final int REASON_FIELD_NUMBER = 5;
+    public static final int GIEHFMLFODA_FIELD_NUMBER = 6;
+    private boolean gIEHFMLFODA_ = false;
+    /**
+     * <code>bool GIEHFMLFODA = 6;</code>
+     * @return The gIEHFMLFODA.
+     */
+    @java.lang.Override
+    public boolean getGIEHFMLFODA() {
+      return gIEHFMLFODA_;
+    }
+
+    public static final int REASON_FIELD_NUMBER = 7;
     private int reason_ = 0;
     /**
-     * <code>uint32 reason = 5;</code>
+     * <code>uint32 reason = 7;</code>
      * @return The reason.
      */
     @java.lang.Override
@@ -293,59 +252,104 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       return reason_;
     }
 
-    public static final int CLKIDLBMBAM_FIELD_NUMBER = 20000;
-    private boolean cLKIDLBMBAM_ = false;
+    public static final int DLMMNPBBHMI_FIELD_NUMBER = 9;
+    private boolean dLMMNPBBHMI_ = false;
     /**
-     * <code>bool CLKIDLBMBAM = 20000;</code>
-     * @return The cLKIDLBMBAM.
+     * <code>bool DLMMNPBBHMI = 9;</code>
+     * @return The dLMMNPBBHMI.
      */
     @java.lang.Override
-    public boolean getCLKIDLBMBAM() {
-      return cLKIDLBMBAM_;
+    public boolean getDLMMNPBBHMI() {
+      return dLMMNPBBHMI_;
     }
 
-    public static final int BAIIJPFGOKI_FIELD_NUMBER = 20001;
-    private boolean bAIIJPFGOKI_ = false;
+    public static final int OVERFLOW_TRANSFORMED_ITEM_LIST_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> overflowTransformedItemList_;
     /**
-     * <code>bool BAIIJPFGOKI = 20001;</code>
-     * @return The bAIIJPFGOKI.
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
      */
     @java.lang.Override
-    public boolean getBAIIJPFGOKI() {
-      return bAIIJPFGOKI_;
+    public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getOverflowTransformedItemListList() {
+      return overflowTransformedItemList_;
     }
-
-    public static final int JAKPAGGBINC_FIELD_NUMBER = 20002;
-    private boolean jAKPAGGBINC_ = false;
     /**
-     * <code>bool JAKPAGGBINC = 20002;</code>
-     * @return The jAKPAGGBINC.
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
      */
     @java.lang.Override
-    public boolean getJAKPAGGBINC() {
-      return jAKPAGGBINC_;
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
+        getOverflowTransformedItemListOrBuilderList() {
+      return overflowTransformedItemList_;
     }
-
-    public static final int OLBMJDOKNAC_FIELD_NUMBER = 20003;
-    private boolean oLBMJDOKNAC_ = false;
     /**
-     * <code>bool OLBMJDOKNAC = 20003;</code>
-     * @return The oLBMJDOKNAC.
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
      */
     @java.lang.Override
-    public boolean getOLBMJDOKNAC() {
-      return oLBMJDOKNAC_;
+    public int getOverflowTransformedItemListCount() {
+      return overflowTransformedItemList_.size();
+    }
+    /**
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOverflowTransformedItemList(int index) {
+      return overflowTransformedItemList_.get(index);
+    }
+    /**
+     * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOverflowTransformedItemListOrBuilder(
+        int index) {
+      return overflowTransformedItemList_.get(index);
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 4;
+    public static final int HOLMAMNNLKH_FIELD_NUMBER = 12;
+    private boolean hOLMAMNNLKH_ = false;
+    /**
+     * <code>bool HOLMAMNNLKH = 12;</code>
+     * @return The hOLMAMNNLKH.
+     */
+    @java.lang.Override
+    public boolean getHOLMAMNNLKH() {
+      return hOLMAMNNLKH_;
+    }
+
+    public static final int QUEST_ID_FIELD_NUMBER = 14;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 4;</code>
+     * <code>uint32 quest_id = 14;</code>
      * @return The questId.
      */
     @java.lang.Override
     public int getQuestId() {
       return questId_;
+    }
+
+    public static final int POSITION_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector position_;
+    /**
+     * <code>.Vector position = 15;</code>
+     * @return Whether the position field is set.
+     */
+    @java.lang.Override
+    public boolean hasPosition() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector position = 15;</code>
+     * @return The position.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition() {
+      return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
+    }
+    /**
+     * <code>.Vector position = 15;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder() {
+      return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -362,44 +366,61 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (questId_ != 0) {
-        output.writeUInt32(4, questId_);
+      for (int i = 0; i < itemList_.size(); i++) {
+        output.writeMessage(2, itemList_.get(i));
+      }
+      if (lMLHIADHHBH_ != false) {
+        output.writeBool(3, lMLHIADHHBH_);
+      }
+      if (gIEHFMLFODA_ != false) {
+        output.writeBool(6, gIEHFMLFODA_);
       }
       if (reason_ != 0) {
-        output.writeUInt32(5, reason_);
+        output.writeUInt32(7, reason_);
+      }
+      if (dLMMNPBBHMI_ != false) {
+        output.writeBool(9, dLMMNPBBHMI_);
       }
       for (int i = 0; i < overflowTransformedItemList_.size(); i++) {
-        output.writeMessage(6, overflowTransformedItemList_.get(i));
+        output.writeMessage(11, overflowTransformedItemList_.get(i));
       }
-      for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(9, itemList_.get(i));
+      if (hOLMAMNNLKH_ != false) {
+        output.writeBool(12, hOLMAMNNLKH_);
+      }
+      if (questId_ != 0) {
+        output.writeUInt32(14, questId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getPosition());
-      }
-      if (cLKIDLBMBAM_ != false) {
-        output.writeBool(20000, cLKIDLBMBAM_);
-      }
-      if (bAIIJPFGOKI_ != false) {
-        output.writeBool(20001, bAIIJPFGOKI_);
-      }
-      if (jAKPAGGBINC_ != false) {
-        output.writeBool(20002, jAKPAGGBINC_);
-      }
-      if (oLBMJDOKNAC_ != false) {
-        output.writeBool(20003, oLBMJDOKNAC_);
+        output.writeMessage(15, getPosition());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (questId_ != 0) {
+
+          {
+            final int count = itemList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(itemList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (lMLHIADHHBH_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, questId_);
+          .computeBoolSize(3, lMLHIADHHBH_);
+      }
+      if (gIEHFMLFODA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(6, gIEHFMLFODA_);
       }
       if (reason_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, reason_);
+          .computeUInt32Size(7, reason_);
+      }
+      if (dLMMNPBBHMI_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, dLMMNPBBHMI_);
       }
 
           {
@@ -410,34 +431,17 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
             }
             size += 1 * count;
           }
-
-          {
-            final int count = itemList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(itemList_.get(i));
-            }
-            size += 1 * count;
-          }
+      if (hOLMAMNNLKH_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, hOLMAMNNLKH_);
+      }
+      if (questId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, questId_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getPosition());
-      }
-      if (cLKIDLBMBAM_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, cLKIDLBMBAM_);
-      }
-      if (bAIIJPFGOKI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, bAIIJPFGOKI_);
-      }
-      if (jAKPAGGBINC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, jAKPAGGBINC_);
-      }
-      if (oLBMJDOKNAC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20003, oLBMJDOKNAC_);
+          .computeMessageSize(15, getPosition());
       }
       return size;
     }
@@ -463,27 +467,27 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.ItemAddHintNotifyOuterClass.ItemAddHintNotify other = (emu.grasscutter.net.proto.ItemAddHintNotifyOuterClass.ItemAddHintNotify) obj;
 
+      if (!getItemListList()
+          .equals(other.getItemListList())) return false;
+      if (getLMLHIADHHBH()
+          != other.getLMLHIADHHBH()) return false;
+      if (getGIEHFMLFODA()
+          != other.getGIEHFMLFODA()) return false;
+      if (getReason()
+          != other.getReason()) return false;
+      if (getDLMMNPBBHMI()
+          != other.getDLMMNPBBHMI()) return false;
+      if (!getOverflowTransformedItemListList()
+          .equals(other.getOverflowTransformedItemListList())) return false;
+      if (getHOLMAMNNLKH()
+          != other.getHOLMAMNNLKH()) return false;
+      if (getQuestId()
+          != other.getQuestId()) return false;
       if (hasPosition() != other.hasPosition()) return false;
       if (hasPosition()) {
         if (!getPosition()
             .equals(other.getPosition())) return false;
       }
-      if (!getItemListList()
-          .equals(other.getItemListList())) return false;
-      if (!getOverflowTransformedItemListList()
-          .equals(other.getOverflowTransformedItemListList())) return false;
-      if (getReason()
-          != other.getReason()) return false;
-      if (getCLKIDLBMBAM()
-          != other.getCLKIDLBMBAM()) return false;
-      if (getBAIIJPFGOKI()
-          != other.getBAIIJPFGOKI()) return false;
-      if (getJAKPAGGBINC()
-          != other.getJAKPAGGBINC()) return false;
-      if (getOLBMJDOKNAC()
-          != other.getOLBMJDOKNAC()) return false;
-      if (getQuestId()
-          != other.getQuestId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -495,34 +499,34 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasPosition()) {
-        hash = (37 * hash) + POSITION_FIELD_NUMBER;
-        hash = (53 * hash) + getPosition().hashCode();
-      }
       if (getItemListCount() > 0) {
         hash = (37 * hash) + ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemListList().hashCode();
       }
+      hash = (37 * hash) + LMLHIADHHBH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getLMLHIADHHBH());
+      hash = (37 * hash) + GIEHFMLFODA_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getGIEHFMLFODA());
+      hash = (37 * hash) + REASON_FIELD_NUMBER;
+      hash = (53 * hash) + getReason();
+      hash = (37 * hash) + DLMMNPBBHMI_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getDLMMNPBBHMI());
       if (getOverflowTransformedItemListCount() > 0) {
         hash = (37 * hash) + OVERFLOW_TRANSFORMED_ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOverflowTransformedItemListList().hashCode();
       }
-      hash = (37 * hash) + REASON_FIELD_NUMBER;
-      hash = (53 * hash) + getReason();
-      hash = (37 * hash) + CLKIDLBMBAM_FIELD_NUMBER;
+      hash = (37 * hash) + HOLMAMNNLKH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCLKIDLBMBAM());
-      hash = (37 * hash) + BAIIJPFGOKI_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getBAIIJPFGOKI());
-      hash = (37 * hash) + JAKPAGGBINC_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJAKPAGGBINC());
-      hash = (37 * hash) + OLBMJDOKNAC_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOLBMJDOKNAC());
+          getHOLMAMNNLKH());
       hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
       hash = (53 * hash) + getQuestId();
+      if (hasPosition()) {
+        hash = (37 * hash) + POSITION_FIELD_NUMBER;
+        hash = (53 * hash) + getPosition().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -621,6 +625,10 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23165
+     * </pre>
+     *
      * Protobuf type {@code ItemAddHintNotify}
      */
     public static final class Builder extends
@@ -653,40 +661,40 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetPositionFieldBuilder();
           internalGetItemListFieldBuilder();
           internalGetOverflowTransformedItemListFieldBuilder();
+          internalGetPositionFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        position_ = null;
-        if (positionBuilder_ != null) {
-          positionBuilder_.dispose();
-          positionBuilder_ = null;
-        }
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
+        lMLHIADHHBH_ = false;
+        gIEHFMLFODA_ = false;
+        reason_ = 0;
+        dLMMNPBBHMI_ = false;
         if (overflowTransformedItemListBuilder_ == null) {
           overflowTransformedItemList_ = java.util.Collections.emptyList();
         } else {
           overflowTransformedItemList_ = null;
           overflowTransformedItemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        reason_ = 0;
-        cLKIDLBMBAM_ = false;
-        bAIIJPFGOKI_ = false;
-        jAKPAGGBINC_ = false;
-        oLBMJDOKNAC_ = false;
+        bitField0_ = (bitField0_ & ~0x00000020);
+        hOLMAMNNLKH_ = false;
         questId_ = 0;
+        position_ = null;
+        if (positionBuilder_ != null) {
+          positionBuilder_.dispose();
+          positionBuilder_ = null;
+        }
         return this;
       }
 
@@ -721,18 +729,18 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ItemAddHintNotifyOuterClass.ItemAddHintNotify result) {
         if (itemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             itemList_ = java.util.Collections.unmodifiableList(itemList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.itemList_ = itemList_;
         } else {
           result.itemList_ = itemListBuilder_.build();
         }
         if (overflowTransformedItemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000020) != 0)) {
             overflowTransformedItemList_ = java.util.Collections.unmodifiableList(overflowTransformedItemList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000020);
           }
           result.overflowTransformedItemList_ = overflowTransformedItemList_;
         } else {
@@ -742,30 +750,30 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
 
       private void buildPartial0(emu.grasscutter.net.proto.ItemAddHintNotifyOuterClass.ItemAddHintNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.position_ = positionBuilder_ == null
-              ? position_
-              : positionBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.lMLHIADHHBH_ = lMLHIADHHBH_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.gIEHFMLFODA_ = gIEHFMLFODA_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.reason_ = reason_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.cLKIDLBMBAM_ = cLKIDLBMBAM_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.bAIIJPFGOKI_ = bAIIJPFGOKI_;
+          result.dLMMNPBBHMI_ = dLMMNPBBHMI_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.jAKPAGGBINC_ = jAKPAGGBINC_;
+          result.hOLMAMNNLKH_ = hOLMAMNNLKH_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.oLBMJDOKNAC_ = oLBMJDOKNAC_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.questId_ = questId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.position_ = positionBuilder_ == null
+              ? position_
+              : positionBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -782,14 +790,11 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ItemAddHintNotifyOuterClass.ItemAddHintNotify other) {
         if (other == emu.grasscutter.net.proto.ItemAddHintNotifyOuterClass.ItemAddHintNotify.getDefaultInstance()) return this;
-        if (other.hasPosition()) {
-          mergePosition(other.getPosition());
-        }
         if (itemListBuilder_ == null) {
           if (!other.itemList_.isEmpty()) {
             if (itemList_.isEmpty()) {
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureItemListIsMutable();
               itemList_.addAll(other.itemList_);
@@ -802,7 +807,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
               itemListBuilder_.dispose();
               itemListBuilder_ = null;
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               itemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetItemListFieldBuilder() : null;
@@ -811,11 +816,23 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
             }
           }
         }
+        if (other.getLMLHIADHHBH() != false) {
+          setLMLHIADHHBH(other.getLMLHIADHHBH());
+        }
+        if (other.getGIEHFMLFODA() != false) {
+          setGIEHFMLFODA(other.getGIEHFMLFODA());
+        }
+        if (other.getReason() != 0) {
+          setReason(other.getReason());
+        }
+        if (other.getDLMMNPBBHMI() != false) {
+          setDLMMNPBBHMI(other.getDLMMNPBBHMI());
+        }
         if (overflowTransformedItemListBuilder_ == null) {
           if (!other.overflowTransformedItemList_.isEmpty()) {
             if (overflowTransformedItemList_.isEmpty()) {
               overflowTransformedItemList_ = other.overflowTransformedItemList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000020);
             } else {
               ensureOverflowTransformedItemListIsMutable();
               overflowTransformedItemList_.addAll(other.overflowTransformedItemList_);
@@ -828,7 +845,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
               overflowTransformedItemListBuilder_.dispose();
               overflowTransformedItemListBuilder_ = null;
               overflowTransformedItemList_ = other.overflowTransformedItemList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000020);
               overflowTransformedItemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetOverflowTransformedItemListFieldBuilder() : null;
@@ -837,23 +854,14 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
             }
           }
         }
-        if (other.getReason() != 0) {
-          setReason(other.getReason());
-        }
-        if (other.getCLKIDLBMBAM() != false) {
-          setCLKIDLBMBAM(other.getCLKIDLBMBAM());
-        }
-        if (other.getBAIIJPFGOKI() != false) {
-          setBAIIJPFGOKI(other.getBAIIJPFGOKI());
-        }
-        if (other.getJAKPAGGBINC() != false) {
-          setJAKPAGGBINC(other.getJAKPAGGBINC());
-        }
-        if (other.getOLBMJDOKNAC() != false) {
-          setOLBMJDOKNAC(other.getOLBMJDOKNAC());
+        if (other.getHOLMAMNNLKH() != false) {
+          setHOLMAMNNLKH(other.getHOLMAMNNLKH());
         }
         if (other.getQuestId() != 0) {
           setQuestId(other.getQuestId());
+        }
+        if (other.hasPosition()) {
+          mergePosition(other.getPosition());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -879,30 +887,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 32: {
-                questId_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 32
-              case 40: {
-                reason_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 40
-              case 50: {
-                emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
-                        extensionRegistry);
-                if (overflowTransformedItemListBuilder_ == null) {
-                  ensureOverflowTransformedItemListIsMutable();
-                  overflowTransformedItemList_.add(m);
-                } else {
-                  overflowTransformedItemListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 50
-              case 74: {
+              case 18: {
                 emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
@@ -914,34 +899,57 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 18
+              case 24: {
+                lMLHIADHHBH_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
+              case 48: {
+                gIEHFMLFODA_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 56: {
+                reason_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 56
+              case 72: {
+                dLMMNPBBHMI_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 72
               case 90: {
+                emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.parser(),
+                        extensionRegistry);
+                if (overflowTransformedItemListBuilder_ == null) {
+                  ensureOverflowTransformedItemListIsMutable();
+                  overflowTransformedItemList_.add(m);
+                } else {
+                  overflowTransformedItemListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 90
+              case 96: {
+                hOLMAMNNLKH_ = input.readBool();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 96
+              case 112: {
+                questId_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 112
+              case 122: {
                 input.readMessage(
                     internalGetPositionFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000100;
                 break;
-              } // case 90
-              case 160000: {
-                cLKIDLBMBAM_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160000
-              case 160008: {
-                bAIIJPFGOKI_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 160008
-              case 160016: {
-                jAKPAGGBINC_ = input.readBool();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 160016
-              case 160024: {
-                oLBMJDOKNAC_ = input.readBool();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 160024
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -959,131 +967,12 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector position_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> positionBuilder_;
-      /**
-       * <code>.Vector position = 11;</code>
-       * @return Whether the position field is set.
-       */
-      public boolean hasPosition() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.Vector position = 11;</code>
-       * @return The position.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition() {
-        if (positionBuilder_ == null) {
-          return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
-        } else {
-          return positionBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector position = 11;</code>
-       */
-      public Builder setPosition(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (positionBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          position_ = value;
-        } else {
-          positionBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector position = 11;</code>
-       */
-      public Builder setPosition(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (positionBuilder_ == null) {
-          position_ = builderForValue.build();
-        } else {
-          positionBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector position = 11;</code>
-       */
-      public Builder mergePosition(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (positionBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            position_ != null &&
-            position_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getPositionBuilder().mergeFrom(value);
-          } else {
-            position_ = value;
-          }
-        } else {
-          positionBuilder_.mergeFrom(value);
-        }
-        if (position_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector position = 11;</code>
-       */
-      public Builder clearPosition() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        position_ = null;
-        if (positionBuilder_ != null) {
-          positionBuilder_.dispose();
-          positionBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector position = 11;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPositionBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetPositionFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector position = 11;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder() {
-        if (positionBuilder_ != null) {
-          return positionBuilder_.getMessageOrBuilder();
-        } else {
-          return position_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
-        }
-      }
-      /**
-       * <code>.Vector position = 11;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetPositionFieldBuilder() {
-        if (positionBuilder_ == null) {
-          positionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getPosition(),
-                  getParentForChildren(),
-                  isClean());
-          position_ = null;
-        }
-        return positionBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> itemList_ =
         java.util.Collections.emptyList();
       private void ensureItemListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           itemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint>(itemList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -1091,7 +980,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -1101,7 +990,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -1111,7 +1000,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -1121,7 +1010,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -1136,7 +1025,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1150,7 +1039,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
         if (itemListBuilder_ == null) {
@@ -1164,7 +1053,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -1179,7 +1068,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1193,7 +1082,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1207,7 +1096,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
@@ -1222,12 +1111,12 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           itemListBuilder_.clear();
@@ -1235,7 +1124,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -1248,14 +1137,14 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getItemListOrBuilder(
           int index) {
@@ -1265,7 +1154,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
            getItemListOrBuilderList() {
@@ -1276,14 +1165,14 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addItemListBuilder(
           int index) {
@@ -1291,7 +1180,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
             index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint item_list = 9;</code>
+       * <code>repeated .ItemHint item_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder> 
            getItemListBuilderList() {
@@ -1304,7 +1193,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
           itemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder>(
                   itemList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           itemList_ = null;
@@ -1312,12 +1201,140 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return itemListBuilder_;
       }
 
+      private boolean lMLHIADHHBH_ ;
+      /**
+       * <code>bool LMLHIADHHBH = 3;</code>
+       * @return The lMLHIADHHBH.
+       */
+      @java.lang.Override
+      public boolean getLMLHIADHHBH() {
+        return lMLHIADHHBH_;
+      }
+      /**
+       * <code>bool LMLHIADHHBH = 3;</code>
+       * @param value The lMLHIADHHBH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLMLHIADHHBH(boolean value) {
+
+        lMLHIADHHBH_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool LMLHIADHHBH = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLMLHIADHHBH() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        lMLHIADHHBH_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean gIEHFMLFODA_ ;
+      /**
+       * <code>bool GIEHFMLFODA = 6;</code>
+       * @return The gIEHFMLFODA.
+       */
+      @java.lang.Override
+      public boolean getGIEHFMLFODA() {
+        return gIEHFMLFODA_;
+      }
+      /**
+       * <code>bool GIEHFMLFODA = 6;</code>
+       * @param value The gIEHFMLFODA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGIEHFMLFODA(boolean value) {
+
+        gIEHFMLFODA_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool GIEHFMLFODA = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGIEHFMLFODA() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        gIEHFMLFODA_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int reason_ ;
+      /**
+       * <code>uint32 reason = 7;</code>
+       * @return The reason.
+       */
+      @java.lang.Override
+      public int getReason() {
+        return reason_;
+      }
+      /**
+       * <code>uint32 reason = 7;</code>
+       * @param value The reason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReason(int value) {
+
+        reason_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reason = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReason() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        reason_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean dLMMNPBBHMI_ ;
+      /**
+       * <code>bool DLMMNPBBHMI = 9;</code>
+       * @return The dLMMNPBBHMI.
+       */
+      @java.lang.Override
+      public boolean getDLMMNPBBHMI() {
+        return dLMMNPBBHMI_;
+      }
+      /**
+       * <code>bool DLMMNPBBHMI = 9;</code>
+       * @param value The dLMMNPBBHMI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDLMMNPBBHMI(boolean value) {
+
+        dLMMNPBBHMI_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool DLMMNPBBHMI = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDLMMNPBBHMI() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        dLMMNPBBHMI_ = false;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> overflowTransformedItemList_ =
         java.util.Collections.emptyList();
       private void ensureOverflowTransformedItemListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000020) != 0)) {
           overflowTransformedItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint>(overflowTransformedItemList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000020;
          }
       }
 
@@ -1325,7 +1342,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> overflowTransformedItemListBuilder_;
 
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> getOverflowTransformedItemListList() {
         if (overflowTransformedItemListBuilder_ == null) {
@@ -1335,7 +1352,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public int getOverflowTransformedItemListCount() {
         if (overflowTransformedItemListBuilder_ == null) {
@@ -1345,7 +1362,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint getOverflowTransformedItemList(int index) {
         if (overflowTransformedItemListBuilder_ == null) {
@@ -1355,7 +1372,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public Builder setOverflowTransformedItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -1370,7 +1387,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public Builder setOverflowTransformedItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1384,7 +1401,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public Builder addOverflowTransformedItemList(emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
         if (overflowTransformedItemListBuilder_ == null) {
@@ -1398,7 +1415,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public Builder addOverflowTransformedItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint value) {
@@ -1413,7 +1430,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public Builder addOverflowTransformedItemList(
           emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1427,7 +1444,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public Builder addOverflowTransformedItemList(
           int index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder builderForValue) {
@@ -1441,7 +1458,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public Builder addAllOverflowTransformedItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint> values) {
@@ -1456,12 +1473,12 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public Builder clearOverflowTransformedItemList() {
         if (overflowTransformedItemListBuilder_ == null) {
           overflowTransformedItemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000020);
           onChanged();
         } else {
           overflowTransformedItemListBuilder_.clear();
@@ -1469,7 +1486,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public Builder removeOverflowTransformedItemList(int index) {
         if (overflowTransformedItemListBuilder_ == null) {
@@ -1482,14 +1499,14 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder getOverflowTransformedItemListBuilder(
           int index) {
         return internalGetOverflowTransformedItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder getOverflowTransformedItemListOrBuilder(
           int index) {
@@ -1499,7 +1516,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder> 
            getOverflowTransformedItemListOrBuilderList() {
@@ -1510,14 +1527,14 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addOverflowTransformedItemListBuilder() {
         return internalGetOverflowTransformedItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder addOverflowTransformedItemListBuilder(
           int index) {
@@ -1525,7 +1542,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
             index, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemHint overflow_transformed_item_list = 6;</code>
+       * <code>repeated .ItemHint overflow_transformed_item_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder> 
            getOverflowTransformedItemListBuilderList() {
@@ -1538,7 +1555,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
           overflowTransformedItemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHint.Builder, emu.grasscutter.net.proto.ItemHintOuterClass.ItemHintOrBuilder>(
                   overflowTransformedItemList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000020) != 0),
                   getParentForChildren(),
                   isClean());
           overflowTransformedItemList_ = null;
@@ -1546,169 +1563,41 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return overflowTransformedItemListBuilder_;
       }
 
-      private int reason_ ;
+      private boolean hOLMAMNNLKH_ ;
       /**
-       * <code>uint32 reason = 5;</code>
-       * @return The reason.
+       * <code>bool HOLMAMNNLKH = 12;</code>
+       * @return The hOLMAMNNLKH.
        */
       @java.lang.Override
-      public int getReason() {
-        return reason_;
+      public boolean getHOLMAMNNLKH() {
+        return hOLMAMNNLKH_;
       }
       /**
-       * <code>uint32 reason = 5;</code>
-       * @param value The reason to set.
+       * <code>bool HOLMAMNNLKH = 12;</code>
+       * @param value The hOLMAMNNLKH to set.
        * @return This builder for chaining.
        */
-      public Builder setReason(int value) {
+      public Builder setHOLMAMNNLKH(boolean value) {
 
-        reason_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 reason = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReason() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        reason_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean cLKIDLBMBAM_ ;
-      /**
-       * <code>bool CLKIDLBMBAM = 20000;</code>
-       * @return The cLKIDLBMBAM.
-       */
-      @java.lang.Override
-      public boolean getCLKIDLBMBAM() {
-        return cLKIDLBMBAM_;
-      }
-      /**
-       * <code>bool CLKIDLBMBAM = 20000;</code>
-       * @param value The cLKIDLBMBAM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCLKIDLBMBAM(boolean value) {
-
-        cLKIDLBMBAM_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool CLKIDLBMBAM = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCLKIDLBMBAM() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        cLKIDLBMBAM_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean bAIIJPFGOKI_ ;
-      /**
-       * <code>bool BAIIJPFGOKI = 20001;</code>
-       * @return The bAIIJPFGOKI.
-       */
-      @java.lang.Override
-      public boolean getBAIIJPFGOKI() {
-        return bAIIJPFGOKI_;
-      }
-      /**
-       * <code>bool BAIIJPFGOKI = 20001;</code>
-       * @param value The bAIIJPFGOKI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBAIIJPFGOKI(boolean value) {
-
-        bAIIJPFGOKI_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool BAIIJPFGOKI = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBAIIJPFGOKI() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        bAIIJPFGOKI_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean jAKPAGGBINC_ ;
-      /**
-       * <code>bool JAKPAGGBINC = 20002;</code>
-       * @return The jAKPAGGBINC.
-       */
-      @java.lang.Override
-      public boolean getJAKPAGGBINC() {
-        return jAKPAGGBINC_;
-      }
-      /**
-       * <code>bool JAKPAGGBINC = 20002;</code>
-       * @param value The jAKPAGGBINC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJAKPAGGBINC(boolean value) {
-
-        jAKPAGGBINC_ = value;
+        hOLMAMNNLKH_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>bool JAKPAGGBINC = 20002;</code>
+       * <code>bool HOLMAMNNLKH = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJAKPAGGBINC() {
+      public Builder clearHOLMAMNNLKH() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        jAKPAGGBINC_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean oLBMJDOKNAC_ ;
-      /**
-       * <code>bool OLBMJDOKNAC = 20003;</code>
-       * @return The oLBMJDOKNAC.
-       */
-      @java.lang.Override
-      public boolean getOLBMJDOKNAC() {
-        return oLBMJDOKNAC_;
-      }
-      /**
-       * <code>bool OLBMJDOKNAC = 20003;</code>
-       * @param value The oLBMJDOKNAC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOLBMJDOKNAC(boolean value) {
-
-        oLBMJDOKNAC_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool OLBMJDOKNAC = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOLBMJDOKNAC() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        oLBMJDOKNAC_ = false;
+        hOLMAMNNLKH_ = false;
         onChanged();
         return this;
       }
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 4;</code>
+       * <code>uint32 quest_id = 14;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -1716,26 +1605,145 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 4;</code>
+       * <code>uint32 quest_id = 14;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
       public Builder setQuestId(int value) {
 
         questId_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 quest_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        questId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector position_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> positionBuilder_;
+      /**
+       * <code>.Vector position = 15;</code>
+       * @return Whether the position field is set.
+       */
+      public boolean hasPosition() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <code>.Vector position = 15;</code>
+       * @return The position.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosition() {
+        if (positionBuilder_ == null) {
+          return position_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
+        } else {
+          return positionBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector position = 15;</code>
+       */
+      public Builder setPosition(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (positionBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          position_ = value;
+        } else {
+          positionBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 quest_id = 4;</code>
-       * @return This builder for chaining.
+       * <code>.Vector position = 15;</code>
        */
-      public Builder clearQuestId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        questId_ = 0;
+      public Builder setPosition(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (positionBuilder_ == null) {
+          position_ = builderForValue.build();
+        } else {
+          positionBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.Vector position = 15;</code>
+       */
+      public Builder mergePosition(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (positionBuilder_ == null) {
+          if (((bitField0_ & 0x00000100) != 0) &&
+            position_ != null &&
+            position_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getPositionBuilder().mergeFrom(value);
+          } else {
+            position_ = value;
+          }
+        } else {
+          positionBuilder_.mergeFrom(value);
+        }
+        if (position_ != null) {
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector position = 15;</code>
+       */
+      public Builder clearPosition() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        position_ = null;
+        if (positionBuilder_ != null) {
+          positionBuilder_.dispose();
+          positionBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector position = 15;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPositionBuilder() {
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return internalGetPositionFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector position = 15;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPositionOrBuilder() {
+        if (positionBuilder_ != null) {
+          return positionBuilder_.getMessageOrBuilder();
+        } else {
+          return position_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : position_;
+        }
+      }
+      /**
+       * <code>.Vector position = 15;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetPositionFieldBuilder() {
+        if (positionBuilder_ == null) {
+          positionBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getPosition(),
+                  getParentForChildren(),
+                  isClean());
+          position_ = null;
+        }
+        return positionBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:ItemAddHintNotify)
@@ -1804,14 +1812,14 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027ItemAddHintNotify.proto\032\016ItemHint.prot" +
-      "o\032\014Vector.proto\"\375\001\n\021ItemAddHintNotify\022\031\n" +
-      "\010position\030\013 \001(\0132\007.Vector\022\034\n\titem_list\030\t " +
-      "\003(\0132\t.ItemHint\0221\n\036overflow_transformed_i" +
-      "tem_list\030\006 \003(\0132\t.ItemHint\022\016\n\006reason\030\005 \001(" +
-      "\r\022\025\n\013CLKIDLBMBAM\030\240\234\001 \001(\010\022\025\n\013BAIIJPFGOKI\030" +
-      "\241\234\001 \001(\010\022\025\n\013JAKPAGGBINC\030\242\234\001 \001(\010\022\025\n\013OLBMJD" +
-      "OKNAC\030\243\234\001 \001(\010\022\020\n\010quest_id\030\004 \001(\rB\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "o\032\014Vector.proto\"\365\001\n\021ItemAddHintNotify\022\034\n" +
+      "\titem_list\030\002 \003(\0132\t.ItemHint\022\023\n\013LMLHIADHH" +
+      "BH\030\003 \001(\010\022\023\n\013GIEHFMLFODA\030\006 \001(\010\022\016\n\006reason\030" +
+      "\007 \001(\r\022\023\n\013DLMMNPBBHMI\030\t \001(\010\0221\n\036overflow_t" +
+      "ransformed_item_list\030\013 \003(\0132\t.ItemHint\022\023\n" +
+      "\013HOLMAMNNLKH\030\014 \001(\010\022\020\n\010quest_id\030\016 \001(\r\022\031\n\010" +
+      "position\030\017 \001(\0132\007.VectorB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1824,7 +1832,7 @@ public final class ItemAddHintNotifyOuterClass extends com.google.protobuf.Gener
     internal_static_ItemAddHintNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ItemAddHintNotify_descriptor,
-        new java.lang.String[] { "Position", "ItemList", "OverflowTransformedItemList", "Reason", "CLKIDLBMBAM", "BAIIJPFGOKI", "JAKPAGGBINC", "OLBMJDOKNAC", "QuestId", });
+        new java.lang.String[] { "ItemList", "LMLHIADHHBH", "GIEHFMLFODA", "Reason", "DLMMNPBBHMI", "OverflowTransformedItemList", "HOLMAMNNLKH", "QuestId", "Position", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemHintOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();

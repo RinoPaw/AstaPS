@@ -31,18 +31,22 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string nick_name = 10;</code>
+     * <code>string nick_name = 15;</code>
      * @return The nickName.
      */
     java.lang.String getNickName();
     /**
-     * <code>string nick_name = 10;</code>
+     * <code>string nick_name = 15;</code>
      * @return The bytes for nickName.
      */
     com.google.protobuf.ByteString
         getNickNameBytes();
   }
   /**
+   * <pre>
+   * CmdId: 27790
+   * </pre>
+   *
    * Protobuf type {@code SetPlayerNameReq}
    */
   public static final class SetPlayerNameReq extends
@@ -85,11 +89,11 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.SetPlayerNameReqOuterClass.SetPlayerNameReq.class, emu.grasscutter.net.proto.SetPlayerNameReqOuterClass.SetPlayerNameReq.Builder.class);
     }
 
-    public static final int NICK_NAME_FIELD_NUMBER = 10;
+    public static final int NICK_NAME_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nickName_ = "";
     /**
-     * <code>string nick_name = 10;</code>
+     * <code>string nick_name = 15;</code>
      * @return The nickName.
      */
     @java.lang.Override
@@ -106,7 +110,7 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
       }
     }
     /**
-     * <code>string nick_name = 10;</code>
+     * <code>string nick_name = 15;</code>
      * @return The bytes for nickName.
      */
     @java.lang.Override
@@ -139,14 +143,14 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 10, nickName_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 15, nickName_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, nickName_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(15, nickName_);
       }
       return size;
     }
@@ -285,6 +289,10 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27790
+     * </pre>
+     *
      * Protobuf type {@code SetPlayerNameReq}
      */
     public static final class Builder extends
@@ -398,11 +406,11 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 122: {
                 nickName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -422,7 +430,7 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
 
       private java.lang.Object nickName_ = "";
       /**
-       * <code>string nick_name = 10;</code>
+       * <code>string nick_name = 15;</code>
        * @return The nickName.
        */
       public java.lang.String getNickName() {
@@ -438,7 +446,7 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string nick_name = 10;</code>
+       * <code>string nick_name = 15;</code>
        * @return The bytes for nickName.
        */
       public com.google.protobuf.ByteString
@@ -455,7 +463,7 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string nick_name = 10;</code>
+       * <code>string nick_name = 15;</code>
        * @param value The nickName to set.
        * @return This builder for chaining.
        */
@@ -468,7 +476,7 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>string nick_name = 10;</code>
+       * <code>string nick_name = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearNickName() {
@@ -478,7 +486,7 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>string nick_name = 10;</code>
+       * <code>string nick_name = 15;</code>
        * @param value The bytes for nickName to set.
        * @return This builder for chaining.
        */
@@ -558,7 +566,7 @@ public final class SetPlayerNameReqOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026SetPlayerNameReq.proto\"%\n\020SetPlayerNam" +
-      "eReq\022\021\n\tnick_name\030\n \001(\tB\033\n\031emu.grasscutt" +
+      "eReq\022\021\n\tnick_name\030\017 \001(\tB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

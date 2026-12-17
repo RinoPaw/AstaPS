@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinAbilityPluginMoveAbsorberGadget {
+  message UnpairOp {
+    uint32 KBPJHGKOIGH = 5;
+  }
+  oneof detail {
+    AbilityMixinAbilityPluginMoveAbsorberGadget.UnpairOp unpair_op = 14;
+  }
+}

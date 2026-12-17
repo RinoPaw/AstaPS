@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _SceneGalleryTowerDefenseInfo {
+  uint32 _left_redraws = 6;
+  repeated uint32 _artifact_id_list = 8;
+  repeated uint32 _selected_artifact_id_list = 13;
+}

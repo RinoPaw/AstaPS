@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum OKKKGDHLDAH {
+  OKKKGDHLDAH_NONE = 0;
+  OKKKGDHLDAH_UINT = 1;
+  OKKKGDHLDAH_INT = 2;
+  OKKKGDHLDAH_BOOL = 3;
+  OKKKGDHLDAH_FLOAT = 4;
+  OKKKGDHLDAH_STRING = 5;
+  OKKKGDHLDAH_ENUM = 6;
+  OKKKGDHLDAH_OBJECT = 7;
+}

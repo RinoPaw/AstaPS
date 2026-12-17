@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "FungusTrainingMonsterPreviewDetail.proto";
 
 message FungusTrainingPoolPreviewDetail {
-  repeated FungusTrainingMonsterPreviewDetail monster_preview_detail_list = 2;
   uint32 pool_id = 1;
+  repeated FungusTrainingMonsterPreviewDetail monster_preview_detail_list = 2;
 }

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HMFEDAIGBDO {
+  uint32 JAILBAJEEIF = 1;
+  bool GIIGCAJMIPC = 2;
+}

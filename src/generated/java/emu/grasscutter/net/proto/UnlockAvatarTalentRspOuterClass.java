@@ -31,24 +31,28 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 2;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 talent_id = 9;</code>
+     * <code>uint32 talent_id = 11;</code>
      * @return The talentId.
      */
     int getTalentId();
+
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 4898
+   * </pre>
+   *
    * Protobuf type {@code UnlockAvatarTalentRsp}
    */
   public static final class UnlockAvatarTalentRsp extends
@@ -90,10 +94,10 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.UnlockAvatarTalentRspOuterClass.UnlockAvatarTalentRsp.class, emu.grasscutter.net.proto.UnlockAvatarTalentRspOuterClass.UnlockAvatarTalentRsp.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 2;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 10;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 2;</code>
+     * <code>uint64 avatar_guid = 10;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -101,26 +105,26 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
       return avatarGuid_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 11;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int TALENT_ID_FIELD_NUMBER = 9;
+    public static final int TALENT_ID_FIELD_NUMBER = 11;
     private int talentId_ = 0;
     /**
-     * <code>uint32 talent_id = 9;</code>
+     * <code>uint32 talent_id = 11;</code>
      * @return The talentId.
      */
     @java.lang.Override
     public int getTalentId() {
       return talentId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 14;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,13 +142,13 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(2, avatarGuid_);
+        output.writeUInt64(10, avatarGuid_);
       }
       if (talentId_ != 0) {
-        output.writeUInt32(9, talentId_);
+        output.writeUInt32(11, talentId_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
+        output.writeInt32(14, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +156,15 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
       int size = 0;
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, avatarGuid_);
+          .computeUInt64Size(10, avatarGuid_);
       }
       if (talentId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, talentId_);
+          .computeUInt32Size(11, talentId_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
+          .computeInt32Size(14, retcode_);
       }
       return size;
     }
@@ -188,10 +192,10 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
 
       if (getAvatarGuid()
           != other.getAvatarGuid()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getTalentId()
           != other.getTalentId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -206,10 +210,10 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
       hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAvatarGuid());
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + TALENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getTalentId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -308,6 +312,10 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4898
+     * </pre>
+     *
      * Protobuf type {@code UnlockAvatarTalentRsp}
      */
     public static final class Builder extends
@@ -342,8 +350,8 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         avatarGuid_ = 0L;
-        retcode_ = 0;
         talentId_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -381,10 +389,10 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
           result.avatarGuid_ = avatarGuid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
+          result.talentId_ = talentId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.talentId_ = talentId_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -403,11 +411,11 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
         if (other.getAvatarGuid() != 0L) {
           setAvatarGuid(other.getAvatarGuid());
         }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getTalentId() != 0) {
           setTalentId(other.getTalentId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,21 +441,21 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 80: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 72: {
-                talentId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
+              } // case 80
               case 88: {
-                retcode_ = input.readInt32();
+                talentId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 88
+              case 112: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +475,7 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -475,7 +483,7 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -487,7 +495,7 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint64 avatar_guid = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -497,41 +505,9 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int talentId_ ;
       /**
-       * <code>uint32 talent_id = 9;</code>
+       * <code>uint32 talent_id = 11;</code>
        * @return The talentId.
        */
       @java.lang.Override
@@ -539,24 +515,56 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
         return talentId_;
       }
       /**
-       * <code>uint32 talent_id = 9;</code>
+       * <code>uint32 talent_id = 11;</code>
        * @param value The talentId to set.
        * @return This builder for chaining.
        */
       public Builder setTalentId(int value) {
 
         talentId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 talent_id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTalentId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        talentId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 talent_id = 9;</code>
+       * <code>int32 retcode = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTalentId() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        talentId_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +635,8 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033UnlockAvatarTalentRsp.proto\"P\n\025UnlockA" +
-      "vatarTalentRsp\022\023\n\013avatar_guid\030\002 \001(\004\022\017\n\007r" +
-      "etcode\030\013 \001(\005\022\021\n\ttalent_id\030\t \001(\rB\033\n\031emu.g" +
+      "vatarTalentRsp\022\023\n\013avatar_guid\030\n \001(\004\022\021\n\tt" +
+      "alent_id\030\013 \001(\r\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class UnlockAvatarTalentRspOuterClass extends com.google.protobuf.G
     internal_static_UnlockAvatarTalentRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_UnlockAvatarTalentRsp_descriptor,
-        new java.lang.String[] { "AvatarGuid", "Retcode", "TalentId", });
+        new java.lang.String[] { "AvatarGuid", "TalentId", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

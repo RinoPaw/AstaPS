@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondHandbookTask.proto";
+
+// CmdId: 24285
+message BeyondHandbookDataNotify {
+  uint32 DJHAKIOBGMN = 6;
+  bool OMBGIAGJANB = 11;
+  repeated BeyondHandbookTask task_list = 14;
+  bool DAFFOEIKLIN = 15;
+}

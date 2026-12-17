@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29548
+message AutoChessOptionSelectRsp {
+  int32 retcode = 3;
+  uint32 option_id = 8;
+}

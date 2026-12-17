@@ -31,27 +31,37 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 2;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>.Shop shop = 15;</code>
+     * <code>uint32 shop_type = 10;</code>
+     * @return The shopType.
+     */
+    int getShopType();
+
+    /**
+     * <code>.Shop shop = 13;</code>
      * @return Whether the shop field is set.
      */
     boolean hasShop();
     /**
-     * <code>.Shop shop = 15;</code>
+     * <code>.Shop shop = 13;</code>
      * @return The shop.
      */
     emu.grasscutter.net.proto.ShopOuterClass.Shop getShop();
     /**
-     * <code>.Shop shop = 15;</code>
+     * <code>.Shop shop = 13;</code>
      */
     emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder getShopOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 1570
+   * </pre>
+   *
    * Protobuf type {@code GetShopRsp}
    */
   public static final class GetShopRsp extends
@@ -94,10 +104,10 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
     }
 
     private int bitField0_;
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 2;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 2;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -105,10 +115,21 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
       return retcode_;
     }
 
-    public static final int SHOP_FIELD_NUMBER = 15;
+    public static final int SHOP_TYPE_FIELD_NUMBER = 10;
+    private int shopType_ = 0;
+    /**
+     * <code>uint32 shop_type = 10;</code>
+     * @return The shopType.
+     */
+    @java.lang.Override
+    public int getShopType() {
+      return shopType_;
+    }
+
+    public static final int SHOP_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.ShopOuterClass.Shop shop_;
     /**
-     * <code>.Shop shop = 15;</code>
+     * <code>.Shop shop = 13;</code>
      * @return Whether the shop field is set.
      */
     @java.lang.Override
@@ -116,7 +137,7 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Shop shop = 15;</code>
+     * <code>.Shop shop = 13;</code>
      * @return The shop.
      */
     @java.lang.Override
@@ -124,7 +145,7 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
       return shop_ == null ? emu.grasscutter.net.proto.ShopOuterClass.Shop.getDefaultInstance() : shop_;
     }
     /**
-     * <code>.Shop shop = 15;</code>
+     * <code>.Shop shop = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder getShopOrBuilder() {
@@ -146,10 +167,13 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
+        output.writeInt32(2, retcode_);
+      }
+      if (shopType_ != 0) {
+        output.writeUInt32(10, shopType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getShop());
+        output.writeMessage(13, getShop());
       }
       getUnknownFields().writeTo(output);
     }
@@ -157,11 +181,15 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
+          .computeInt32Size(2, retcode_);
+      }
+      if (shopType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, shopType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getShop());
+          .computeMessageSize(13, getShop());
       }
       return size;
     }
@@ -189,6 +217,8 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
 
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getShopType()
+          != other.getShopType()) return false;
       if (hasShop() != other.hasShop()) return false;
       if (hasShop()) {
         if (!getShop()
@@ -207,6 +237,8 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + SHOP_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getShopType();
       if (hasShop()) {
         hash = (37 * hash) + SHOP_FIELD_NUMBER;
         hash = (53 * hash) + getShop().hashCode();
@@ -309,6 +341,10 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1570
+     * </pre>
+     *
      * Protobuf type {@code GetShopRsp}
      */
     public static final class Builder extends
@@ -349,6 +385,7 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
+        shopType_ = 0;
         shop_ = null;
         if (shopBuilder_ != null) {
           shopBuilder_.dispose();
@@ -390,8 +427,11 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         if (((from_bitField0_ & 0x00000001) != 0)) {
           result.retcode_ = retcode_;
         }
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.shopType_ = shopType_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.shop_ = shopBuilder_ == null
               ? shop_
               : shopBuilder_.build();
@@ -414,6 +454,9 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         if (other == emu.grasscutter.net.proto.GetShopRspOuterClass.GetShopRsp.getDefaultInstance()) return this;
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (other.getShopType() != 0) {
+          setShopType(other.getShopType());
         }
         if (other.hasShop()) {
           mergeShop(other.getShop());
@@ -442,18 +485,23 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 16: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 122: {
+              } // case 16
+              case 80: {
+                shopType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
+              case 106: {
                 input.readMessage(
                     internalGetShopFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 122
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -473,7 +521,7 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 2;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -481,7 +529,7 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 2;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -493,7 +541,7 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -503,18 +551,50 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
+      private int shopType_ ;
+      /**
+       * <code>uint32 shop_type = 10;</code>
+       * @return The shopType.
+       */
+      @java.lang.Override
+      public int getShopType() {
+        return shopType_;
+      }
+      /**
+       * <code>uint32 shop_type = 10;</code>
+       * @param value The shopType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setShopType(int value) {
+
+        shopType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 shop_type = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearShopType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        shopType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.ShopOuterClass.Shop shop_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ShopOuterClass.Shop, emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder, emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder> shopBuilder_;
       /**
-       * <code>.Shop shop = 15;</code>
+       * <code>.Shop shop = 13;</code>
        * @return Whether the shop field is set.
        */
       public boolean hasShop() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Shop shop = 15;</code>
+       * <code>.Shop shop = 13;</code>
        * @return The shop.
        */
       public emu.grasscutter.net.proto.ShopOuterClass.Shop getShop() {
@@ -525,7 +605,7 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.Shop shop = 15;</code>
+       * <code>.Shop shop = 13;</code>
        */
       public Builder setShop(emu.grasscutter.net.proto.ShopOuterClass.Shop value) {
         if (shopBuilder_ == null) {
@@ -534,12 +614,12 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           shopBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Shop shop = 15;</code>
+       * <code>.Shop shop = 13;</code>
        */
       public Builder setShop(
           emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder builderForValue) {
@@ -548,16 +628,16 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         } else {
           shopBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Shop shop = 15;</code>
+       * <code>.Shop shop = 13;</code>
        */
       public Builder mergeShop(emu.grasscutter.net.proto.ShopOuterClass.Shop value) {
         if (shopBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             shop_ != null &&
             shop_ != emu.grasscutter.net.proto.ShopOuterClass.Shop.getDefaultInstance()) {
             getShopBuilder().mergeFrom(value);
@@ -568,16 +648,16 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
           shopBuilder_.mergeFrom(value);
         }
         if (shop_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Shop shop = 15;</code>
+       * <code>.Shop shop = 13;</code>
        */
       public Builder clearShop() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         shop_ = null;
         if (shopBuilder_ != null) {
           shopBuilder_.dispose();
@@ -587,15 +667,15 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.Shop shop = 15;</code>
+       * <code>.Shop shop = 13;</code>
        */
       public emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder getShopBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetShopFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Shop shop = 15;</code>
+       * <code>.Shop shop = 13;</code>
        */
       public emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder getShopOrBuilder() {
         if (shopBuilder_ != null) {
@@ -606,7 +686,7 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>.Shop shop = 15;</code>
+       * <code>.Shop shop = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ShopOuterClass.Shop, emu.grasscutter.net.proto.ShopOuterClass.Shop.Builder, emu.grasscutter.net.proto.ShopOuterClass.ShopOrBuilder> 
@@ -687,10 +767,10 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020GetShopRsp.proto\032\nShop.proto\"2\n\nGetSho" +
-      "pRsp\022\017\n\007retcode\030\003 \001(\005\022\023\n\004shop\030\017 \001(\0132\005.Sh" +
-      "opB1\n\031emu.grasscutter.net.protoB\024GetShop" +
-      "RspOuterClassb\006proto3"
+      "\n\020GetShopRsp.proto\032\nShop.proto\"E\n\nGetSho" +
+      "pRsp\022\017\n\007retcode\030\002 \001(\005\022\021\n\tshop_type\030\n \001(\r" +
+      "\022\023\n\004shop\030\r \001(\0132\005.ShopB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -702,7 +782,7 @@ public final class GetShopRspOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_GetShopRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetShopRsp_descriptor,
-        new java.lang.String[] { "Retcode", "Shop", });
+        new java.lang.String[] { "Retcode", "ShopType", "Shop", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ShopOuterClass.getDescriptor();
   }

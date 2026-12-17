@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "_TreasureKeyMarkPoint.proto";
 
 message _TreasureKeyData {
-  _TreasureKeyMarkPoint _mark_point = 8;
+  _TreasureKeyMarkPoint _mark_point = 12;
 }

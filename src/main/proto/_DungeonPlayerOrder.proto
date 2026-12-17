@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _DungeonPlayerOrder {
+  uint32 NADHEHDOFDL = 7;
+  uint32 uid = 10;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EvtSetAttackTargetInfo.proto";
+import "ForwardType.proto";
+
+// CmdId: 5439
+message EvtSetAttackTargetNotify {
+  EvtSetAttackTargetInfo evt_set_attack_target_info = 11;
+  ForwardType forward_type = 14;
+}

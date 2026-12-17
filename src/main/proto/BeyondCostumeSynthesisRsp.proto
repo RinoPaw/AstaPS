@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 21743
+message BeyondCostumeSynthesisRsp {
+  int32 retcode = 7;
+  uint32 EHLEHDCNALJ = 11;
+  uint32 LPIBKOCLGPJ = 14;
+}

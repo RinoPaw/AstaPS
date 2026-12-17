@@ -31,23 +31,6 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-     * @return A list containing the hasEditConfigIdList.
-     */
-    java.util.List<java.lang.Integer> getHasEditConfigIdListList();
-    /**
-     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-     * @return The count of hasEditConfigIdList.
-     */
-    int getHasEditConfigIdListCount();
-    /**
-     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The hasEditConfigIdList at the given index.
-     */
-    int getHasEditConfigIdList(int index);
-
-    /**
      * <code>repeated .GravenInnocenceCarveStageInfo stage_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo> 
@@ -76,6 +59,23 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
      * @return The canEditCount.
      */
     int getCanEditCount();
+
+    /**
+     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+     * @return A list containing the hasEditConfigIdList.
+     */
+    java.util.List<java.lang.Integer> getHasEditConfigIdListList();
+    /**
+     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+     * @return The count of hasEditConfigIdList.
+     */
+    int getHasEditConfigIdListCount();
+    /**
+     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The hasEditConfigIdList at the given index.
+     */
+    int getHasEditConfigIdList(int index);
   }
   /**
    * Protobuf type {@code GravenInnocenceCarveInfo}
@@ -99,8 +99,8 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       super(builder);
     }
     private GravenInnocenceCarveInfo() {
-      hasEditConfigIdList_ = emptyIntList();
       stageInfoList_ = java.util.Collections.emptyList();
+      hasEditConfigIdList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -120,36 +120,6 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.class, emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.Builder.class);
     }
-
-    public static final int HAS_EDIT_CONFIG_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hasEditConfigIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-     * @return A list containing the hasEditConfigIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getHasEditConfigIdListList() {
-      return hasEditConfigIdList_;
-    }
-    /**
-     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-     * @return The count of hasEditConfigIdList.
-     */
-    public int getHasEditConfigIdListCount() {
-      return hasEditConfigIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The hasEditConfigIdList at the given index.
-     */
-    public int getHasEditConfigIdList(int index) {
-      return hasEditConfigIdList_.getInt(index);
-    }
-    private int hasEditConfigIdListMemoizedSerializedSize = -1;
 
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
@@ -202,6 +172,36 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
     public int getCanEditCount() {
       return canEditCount_;
     }
+
+    public static final int HAS_EDIT_CONFIG_ID_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList hasEditConfigIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+     * @return A list containing the hasEditConfigIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getHasEditConfigIdListList() {
+      return hasEditConfigIdList_;
+    }
+    /**
+     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+     * @return The count of hasEditConfigIdList.
+     */
+    public int getHasEditConfigIdListCount() {
+      return hasEditConfigIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The hasEditConfigIdList at the given index.
+     */
+    public int getHasEditConfigIdList(int index) {
+      return hasEditConfigIdList_.getInt(index);
+    }
+    private int hasEditConfigIdListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -286,12 +286,12 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo other = (emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo) obj;
 
-      if (!getHasEditConfigIdListList()
-          .equals(other.getHasEditConfigIdListList())) return false;
       if (!getStageInfoListList()
           .equals(other.getStageInfoListList())) return false;
       if (getCanEditCount()
           != other.getCanEditCount()) return false;
+      if (!getHasEditConfigIdListList()
+          .equals(other.getHasEditConfigIdListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -303,16 +303,16 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getHasEditConfigIdListCount() > 0) {
-        hash = (37 * hash) + HAS_EDIT_CONFIG_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getHasEditConfigIdListList().hashCode();
-      }
       if (getStageInfoListCount() > 0) {
         hash = (37 * hash) + STAGE_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getStageInfoListList().hashCode();
       }
       hash = (37 * hash) + CAN_EDIT_COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getCanEditCount();
+      if (getHasEditConfigIdListCount() > 0) {
+        hash = (37 * hash) + HAS_EDIT_CONFIG_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getHasEditConfigIdListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -444,15 +444,15 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hasEditConfigIdList_ = emptyIntList();
         if (stageInfoListBuilder_ == null) {
           stageInfoList_ = java.util.Collections.emptyList();
         } else {
           stageInfoList_ = null;
           stageInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         canEditCount_ = 0;
+        hasEditConfigIdList_ = emptyIntList();
         return this;
       }
 
@@ -487,9 +487,9 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo result) {
         if (stageInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             stageInfoList_ = java.util.Collections.unmodifiableList(stageInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.stageInfoList_ = stageInfoList_;
         } else {
@@ -499,12 +499,12 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
 
       private void buildPartial0(emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          hasEditConfigIdList_.makeImmutable();
-          result.hasEditConfigIdList_ = hasEditConfigIdList_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.canEditCount_ = canEditCount_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.canEditCount_ = canEditCount_;
+          hasEditConfigIdList_.makeImmutable();
+          result.hasEditConfigIdList_ = hasEditConfigIdList_;
         }
       }
 
@@ -520,22 +520,11 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo other) {
         if (other == emu.grasscutter.net.proto.GravenInnocenceCarveInfoOuterClass.GravenInnocenceCarveInfo.getDefaultInstance()) return this;
-        if (!other.hasEditConfigIdList_.isEmpty()) {
-          if (hasEditConfigIdList_.isEmpty()) {
-            hasEditConfigIdList_ = other.hasEditConfigIdList_;
-            hasEditConfigIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureHasEditConfigIdListIsMutable();
-            hasEditConfigIdList_.addAll(other.hasEditConfigIdList_);
-          }
-          onChanged();
-        }
         if (stageInfoListBuilder_ == null) {
           if (!other.stageInfoList_.isEmpty()) {
             if (stageInfoList_.isEmpty()) {
               stageInfoList_ = other.stageInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureStageInfoListIsMutable();
               stageInfoList_.addAll(other.stageInfoList_);
@@ -548,7 +537,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
               stageInfoListBuilder_.dispose();
               stageInfoListBuilder_ = null;
               stageInfoList_ = other.stageInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               stageInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetStageInfoListFieldBuilder() : null;
@@ -559,6 +548,17 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
         }
         if (other.getCanEditCount() != 0) {
           setCanEditCount(other.getCanEditCount());
+        }
+        if (!other.hasEditConfigIdList_.isEmpty()) {
+          if (hasEditConfigIdList_.isEmpty()) {
+            hasEditConfigIdList_ = other.hasEditConfigIdList_;
+            hasEditConfigIdList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureHasEditConfigIdListIsMutable();
+            hasEditConfigIdList_.addAll(other.hasEditConfigIdList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -599,7 +599,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
               } // case 10
               case 16: {
                 canEditCount_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -635,96 +635,12 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList hasEditConfigIdList_ = emptyIntList();
-      private void ensureHasEditConfigIdListIsMutable() {
-        if (!hasEditConfigIdList_.isModifiable()) {
-          hasEditConfigIdList_ = makeMutableCopy(hasEditConfigIdList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-       * @return A list containing the hasEditConfigIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getHasEditConfigIdListList() {
-        hasEditConfigIdList_.makeImmutable();
-        return hasEditConfigIdList_;
-      }
-      /**
-       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-       * @return The count of hasEditConfigIdList.
-       */
-      public int getHasEditConfigIdListCount() {
-        return hasEditConfigIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-       * @param index The index of the element to return.
-       * @return The hasEditConfigIdList at the given index.
-       */
-      public int getHasEditConfigIdList(int index) {
-        return hasEditConfigIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The hasEditConfigIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHasEditConfigIdList(
-          int index, int value) {
-
-        ensureHasEditConfigIdListIsMutable();
-        hasEditConfigIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-       * @param value The hasEditConfigIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addHasEditConfigIdList(int value) {
-
-        ensureHasEditConfigIdListIsMutable();
-        hasEditConfigIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-       * @param values The hasEditConfigIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllHasEditConfigIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureHasEditConfigIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, hasEditConfigIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHasEditConfigIdList() {
-        hasEditConfigIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo> stageInfoList_ =
         java.util.Collections.emptyList();
       private void ensureStageInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           stageInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo>(stageInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -868,7 +784,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
           stageInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           stageInfoListBuilder_.clear();
@@ -945,7 +861,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
           stageInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo, emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfo.Builder, emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.GravenInnocenceCarveStageInfoOrBuilder>(
                   stageInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           stageInfoList_ = null;
@@ -970,7 +886,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
       public Builder setCanEditCount(int value) {
 
         canEditCount_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -979,8 +895,92 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearCanEditCount() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         canEditCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList hasEditConfigIdList_ = emptyIntList();
+      private void ensureHasEditConfigIdListIsMutable() {
+        if (!hasEditConfigIdList_.isModifiable()) {
+          hasEditConfigIdList_ = makeMutableCopy(hasEditConfigIdList_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+       * @return A list containing the hasEditConfigIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getHasEditConfigIdListList() {
+        hasEditConfigIdList_.makeImmutable();
+        return hasEditConfigIdList_;
+      }
+      /**
+       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+       * @return The count of hasEditConfigIdList.
+       */
+      public int getHasEditConfigIdListCount() {
+        return hasEditConfigIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The hasEditConfigIdList at the given index.
+       */
+      public int getHasEditConfigIdList(int index) {
+        return hasEditConfigIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The hasEditConfigIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHasEditConfigIdList(
+          int index, int value) {
+
+        ensureHasEditConfigIdListIsMutable();
+        hasEditConfigIdList_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+       * @param value The hasEditConfigIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addHasEditConfigIdList(int value) {
+
+        ensureHasEditConfigIdListIsMutable();
+        hasEditConfigIdList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+       * @param values The hasEditConfigIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllHasEditConfigIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureHasEditConfigIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, hasEditConfigIdList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 has_edit_config_id_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHasEditConfigIdList() {
+        hasEditConfigIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -1052,10 +1052,10 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036GravenInnocenceCarveInfo.proto\032#Graven" +
       "InnocenceCarveStageInfo.proto\"\214\001\n\030Graven" +
-      "InnocenceCarveInfo\022\037\n\027has_edit_config_id" +
-      "_list\030\003 \003(\r\0227\n\017stage_info_list\030\001 \003(\0132\036.G" +
-      "ravenInnocenceCarveStageInfo\022\026\n\016can_edit" +
-      "_count\030\002 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "InnocenceCarveInfo\0227\n\017stage_info_list\030\001 " +
+      "\003(\0132\036.GravenInnocenceCarveStageInfo\022\026\n\016c" +
+      "an_edit_count\030\002 \001(\r\022\037\n\027has_edit_config_i" +
+      "d_list\030\003 \003(\rB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1068,7 +1068,7 @@ public final class GravenInnocenceCarveInfoOuterClass extends com.google.protobu
     internal_static_GravenInnocenceCarveInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GravenInnocenceCarveInfo_descriptor,
-        new java.lang.String[] { "HasEditConfigIdList", "StageInfoList", "CanEditCount", });
+        new java.lang.String[] { "StageInfoList", "CanEditCount", "HasEditConfigIdList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GravenInnocenceCarveStageInfoOuterClass.getDescriptor();
   }

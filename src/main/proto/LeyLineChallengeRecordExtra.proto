@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message LeyLineChallengeRecordExtra {
+  uint64 PIAJCEKBCBF = 1;
+  uint32 ENKKHCLNHFP = 5;
+  uint32 AHLDPLLHOAP = 8;
+  uint32 NBHNLGHFLBL = 9;
+}

@@ -31,34 +31,34 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector hint_center_pos = 6;</code>
-     * @return Whether the hintCenterPos field is set.
-     */
-    boolean hasHintCenterPos();
-    /**
-     * <code>.Vector hint_center_pos = 6;</code>
-     * @return The hintCenterPos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getHintCenterPos();
-    /**
-     * <code>.Vector hint_center_pos = 6;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHintCenterPosOrBuilder();
-
-    /**
-     * <code>uint32 group_id = 5;</code>
+     * <code>uint32 group_id = 1;</code>
      * @return The groupId.
      */
     int getGroupId();
 
     /**
-     * <code>bool is_hint_valid = 3;</code>
+     * <code>.Vector hint_center_pos = 11;</code>
+     * @return Whether the hintCenterPos field is set.
+     */
+    boolean hasHintCenterPos();
+    /**
+     * <code>.Vector hint_center_pos = 11;</code>
+     * @return The hintCenterPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getHintCenterPos();
+    /**
+     * <code>.Vector hint_center_pos = 11;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHintCenterPosOrBuilder();
+
+    /**
+     * <code>bool is_hint_valid = 12;</code>
      * @return The isHintValid.
      */
     boolean getIsHintValid();
 
     /**
-     * <code>uint32 config_id = 1;</code>
+     * <code>uint32 config_id = 15;</code>
      * @return The configId.
      */
     int getConfigId();
@@ -106,36 +106,10 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int HINT_CENTER_POS_FIELD_NUMBER = 6;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector hintCenterPos_;
-    /**
-     * <code>.Vector hint_center_pos = 6;</code>
-     * @return Whether the hintCenterPos field is set.
-     */
-    @java.lang.Override
-    public boolean hasHintCenterPos() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector hint_center_pos = 6;</code>
-     * @return The hintCenterPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHintCenterPos() {
-      return hintCenterPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hintCenterPos_;
-    }
-    /**
-     * <code>.Vector hint_center_pos = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHintCenterPosOrBuilder() {
-      return hintCenterPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hintCenterPos_;
-    }
-
-    public static final int GROUP_ID_FIELD_NUMBER = 5;
+    public static final int GROUP_ID_FIELD_NUMBER = 1;
     private int groupId_ = 0;
     /**
-     * <code>uint32 group_id = 5;</code>
+     * <code>uint32 group_id = 1;</code>
      * @return The groupId.
      */
     @java.lang.Override
@@ -143,10 +117,36 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
       return groupId_;
     }
 
-    public static final int IS_HINT_VALID_FIELD_NUMBER = 3;
+    public static final int HINT_CENTER_POS_FIELD_NUMBER = 11;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector hintCenterPos_;
+    /**
+     * <code>.Vector hint_center_pos = 11;</code>
+     * @return Whether the hintCenterPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasHintCenterPos() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector hint_center_pos = 11;</code>
+     * @return The hintCenterPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getHintCenterPos() {
+      return hintCenterPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hintCenterPos_;
+    }
+    /**
+     * <code>.Vector hint_center_pos = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHintCenterPosOrBuilder() {
+      return hintCenterPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : hintCenterPos_;
+    }
+
+    public static final int IS_HINT_VALID_FIELD_NUMBER = 12;
     private boolean isHintValid_ = false;
     /**
-     * <code>bool is_hint_valid = 3;</code>
+     * <code>bool is_hint_valid = 12;</code>
      * @return The isHintValid.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
       return isHintValid_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 1;
+    public static final int CONFIG_ID_FIELD_NUMBER = 15;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 1;</code>
+     * <code>uint32 config_id = 15;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -179,37 +179,37 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (configId_ != 0) {
-        output.writeUInt32(1, configId_);
-      }
-      if (isHintValid_ != false) {
-        output.writeBool(3, isHintValid_);
-      }
       if (groupId_ != 0) {
-        output.writeUInt32(5, groupId_);
+        output.writeUInt32(1, groupId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getHintCenterPos());
+        output.writeMessage(11, getHintCenterPos());
+      }
+      if (isHintValid_ != false) {
+        output.writeBool(12, isHintValid_);
+      }
+      if (configId_ != 0) {
+        output.writeUInt32(15, configId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, configId_);
-      }
-      if (isHintValid_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isHintValid_);
-      }
       if (groupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, groupId_);
+          .computeUInt32Size(1, groupId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getHintCenterPos());
+          .computeMessageSize(11, getHintCenterPos());
+      }
+      if (isHintValid_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, isHintValid_);
+      }
+      if (configId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, configId_);
       }
       return size;
     }
@@ -235,13 +235,13 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData other = (emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData) obj;
 
+      if (getGroupId()
+          != other.getGroupId()) return false;
       if (hasHintCenterPos() != other.hasHintCenterPos()) return false;
       if (hasHintCenterPos()) {
         if (!getHintCenterPos()
             .equals(other.getHintCenterPos())) return false;
       }
-      if (getGroupId()
-          != other.getGroupId()) return false;
       if (getIsHintValid()
           != other.getIsHintValid()) return false;
       if (getConfigId()
@@ -257,12 +257,12 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGroupId();
       if (hasHintCenterPos()) {
         hash = (37 * hash) + HINT_CENTER_POS_FIELD_NUMBER;
         hash = (53 * hash) + getHintCenterPos().hashCode();
       }
-      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGroupId();
       hash = (37 * hash) + IS_HINT_VALID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsHintValid());
@@ -405,12 +405,12 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        groupId_ = 0;
         hintCenterPos_ = null;
         if (hintCenterPosBuilder_ != null) {
           hintCenterPosBuilder_.dispose();
           hintCenterPosBuilder_ = null;
         }
-        groupId_ = 0;
         isHintValid_ = false;
         configId_ = 0;
         return this;
@@ -446,15 +446,15 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
 
       private void buildPartial0(emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.groupId_ = groupId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.hintCenterPos_ = hintCenterPosBuilder_ == null
               ? hintCenterPos_
               : hintCenterPosBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.groupId_ = groupId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isHintValid_ = isHintValid_;
@@ -477,11 +477,11 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData other) {
         if (other == emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.getDefaultInstance()) return this;
-        if (other.hasHintCenterPos()) {
-          mergeHintCenterPos(other.getHintCenterPos());
-        }
         if (other.getGroupId() != 0) {
           setGroupId(other.getGroupId());
+        }
+        if (other.hasHintCenterPos()) {
+          mergeHintCenterPos(other.getHintCenterPos());
         }
         if (other.getIsHintValid() != false) {
           setIsHintValid(other.getIsHintValid());
@@ -514,27 +514,27 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
                 done = true;
                 break;
               case 8: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                groupId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 24: {
-                isHintValid_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 40: {
-                groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 40
-              case 50: {
+              case 90: {
                 input.readMessage(
                     internalGetHintCenterPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 50
+              } // case 90
+              case 96: {
+                isHintValid_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              case 120: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -552,18 +552,50 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int groupId_ ;
+      /**
+       * <code>uint32 group_id = 1;</code>
+       * @return The groupId.
+       */
+      @java.lang.Override
+      public int getGroupId() {
+        return groupId_;
+      }
+      /**
+       * <code>uint32 group_id = 1;</code>
+       * @param value The groupId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGroupId(int value) {
+
+        groupId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 group_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGroupId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        groupId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector hintCenterPos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> hintCenterPosBuilder_;
       /**
-       * <code>.Vector hint_center_pos = 6;</code>
+       * <code>.Vector hint_center_pos = 11;</code>
        * @return Whether the hintCenterPos field is set.
        */
       public boolean hasHintCenterPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector hint_center_pos = 6;</code>
+       * <code>.Vector hint_center_pos = 11;</code>
        * @return The hintCenterPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getHintCenterPos() {
@@ -574,7 +606,7 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.Vector hint_center_pos = 6;</code>
+       * <code>.Vector hint_center_pos = 11;</code>
        */
       public Builder setHintCenterPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hintCenterPosBuilder_ == null) {
@@ -583,12 +615,12 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         } else {
           hintCenterPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hint_center_pos = 6;</code>
+       * <code>.Vector hint_center_pos = 11;</code>
        */
       public Builder setHintCenterPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -597,16 +629,16 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         } else {
           hintCenterPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector hint_center_pos = 6;</code>
+       * <code>.Vector hint_center_pos = 11;</code>
        */
       public Builder mergeHintCenterPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (hintCenterPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             hintCenterPos_ != null &&
             hintCenterPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getHintCenterPosBuilder().mergeFrom(value);
@@ -617,16 +649,16 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
           hintCenterPosBuilder_.mergeFrom(value);
         }
         if (hintCenterPos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector hint_center_pos = 6;</code>
+       * <code>.Vector hint_center_pos = 11;</code>
        */
       public Builder clearHintCenterPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         hintCenterPos_ = null;
         if (hintCenterPosBuilder_ != null) {
           hintCenterPosBuilder_.dispose();
@@ -636,15 +668,15 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.Vector hint_center_pos = 6;</code>
+       * <code>.Vector hint_center_pos = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getHintCenterPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetHintCenterPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector hint_center_pos = 6;</code>
+       * <code>.Vector hint_center_pos = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getHintCenterPosOrBuilder() {
         if (hintCenterPosBuilder_ != null) {
@@ -655,7 +687,7 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.Vector hint_center_pos = 6;</code>
+       * <code>.Vector hint_center_pos = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -671,41 +703,9 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         return hintCenterPosBuilder_;
       }
 
-      private int groupId_ ;
-      /**
-       * <code>uint32 group_id = 5;</code>
-       * @return The groupId.
-       */
-      @java.lang.Override
-      public int getGroupId() {
-        return groupId_;
-      }
-      /**
-       * <code>uint32 group_id = 5;</code>
-       * @param value The groupId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGroupId(int value) {
-
-        groupId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 group_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGroupId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        groupId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean isHintValid_ ;
       /**
-       * <code>bool is_hint_valid = 3;</code>
+       * <code>bool is_hint_valid = 12;</code>
        * @return The isHintValid.
        */
       @java.lang.Override
@@ -713,7 +713,7 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         return isHintValid_;
       }
       /**
-       * <code>bool is_hint_valid = 3;</code>
+       * <code>bool is_hint_valid = 12;</code>
        * @param value The isHintValid to set.
        * @return This builder for chaining.
        */
@@ -725,7 +725,7 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>bool is_hint_valid = 3;</code>
+       * <code>bool is_hint_valid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsHintValid() {
@@ -737,7 +737,7 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 1;</code>
+       * <code>uint32 config_id = 15;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -745,7 +745,7 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 1;</code>
+       * <code>uint32 config_id = 15;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -757,7 +757,7 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 config_id = 1;</code>
+       * <code>uint32 config_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -833,9 +833,9 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034SkyCrystalDetectorData.proto\032\014Vector.p" +
-      "roto\"v\n\026SkyCrystalDetectorData\022 \n\017hint_c" +
-      "enter_pos\030\006 \001(\0132\007.Vector\022\020\n\010group_id\030\005 \001" +
-      "(\r\022\025\n\ris_hint_valid\030\003 \001(\010\022\021\n\tconfig_id\030\001" +
+      "roto\"v\n\026SkyCrystalDetectorData\022\020\n\010group_" +
+      "id\030\001 \001(\r\022 \n\017hint_center_pos\030\013 \001(\0132\007.Vect" +
+      "or\022\025\n\ris_hint_valid\030\014 \001(\010\022\021\n\tconfig_id\030\017" +
       " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };
@@ -849,7 +849,7 @@ public final class SkyCrystalDetectorDataOuterClass extends com.google.protobuf.
     internal_static_SkyCrystalDetectorData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SkyCrystalDetectorData_descriptor,
-        new java.lang.String[] { "HintCenterPos", "GroupId", "IsHintValid", "ConfigId", });
+        new java.lang.String[] { "GroupId", "HintCenterPos", "IsHintValid", "ConfigId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

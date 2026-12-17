@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReunionWatcherInfo.proto";
+
+// CmdId: 29290
+message UpdateReunionWatcherNotify {
+  ReunionWatcherInfo watcher_info = 1;
+  uint32 mission_id = 11;
+}

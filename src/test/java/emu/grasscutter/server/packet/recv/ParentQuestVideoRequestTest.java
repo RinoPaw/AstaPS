@@ -72,23 +72,23 @@ final class ParentQuestVideoRequestTest {
     @Test
     void handlesTheNativeRequestAndAnswersArchivedQuestsWithoutAnActiveQuest() throws Exception {
         assertEquals(
-                2974, HandlerGetParentQuestVideoKeyReq.class.getAnnotation(Opcodes.class).value());
+                24281, HandlerGetParentQuestVideoKeyReq.class.getAnnotation(Opcodes.class).value());
         // Native request tag 0x10 (field 2), value 5006. Do not derive this from our descriptor.
         assertEquals(
                 5006,
-                GetParentQuestVideoKeyReq.parseFrom(new byte[] {0x10, (byte) 0x8e, 0x27})
+                GetParentQuestVideoKeyReq.parseFrom(new byte[] {0x18, (byte) 0x8e, 0x27})
                         .getParentQuestId());
         var session = new RecordingSession(); // Deliberately no player/active quest manager.
         var request = GetParentQuestVideoKeyReq.newBuilder().setParentQuestId(PARENT).build();
         new HandlerGetParentQuestVideoKeyReq().handle(session, new byte[0], request.toByteArray());
 
         assertEquals(1, session.sent.size());
-        assertEquals(9768, session.sent.getFirst().getOpcode());
+        assertEquals(1029, session.sent.getFirst().getOpcode());
         var response = GetParentQuestVideoKeyRsp.parseFrom(session.sent.getFirst().getData());
         assertEquals(0, response.getRetcode());
         assertEquals(PARENT, response.getParentQuestId());
-        // Independent wire numbers: string field 3 is the SECOND cache component.
-        assertEquals(Map.of(3, KEY2, 4, KEY1), wireStrings(session.sent.getFirst().getData()));
+        // The response uses two separate string fields.
+        assertEquals(Map.of(15, KEY2, 12, KEY1), wireStrings(session.sent.getFirst().getData()));
     }
 
     @Test
@@ -102,7 +102,7 @@ final class ParentQuestVideoRequestTest {
         var input = CodedInputStream.newInstance(packet.getData());
         boolean foundRetcode = false;
         for (int tag; (tag = input.readTag()) != 0; ) {
-            if (tag == 112) { // field 14, varint. The old uint64 video_key here was incorrect.
+            if (tag == 48) { // retcode at field 6.
                 assertNotEquals(0, input.readInt32());
                 foundRetcode = true;
             } else input.skipField(tag);
@@ -115,7 +115,7 @@ final class ParentQuestVideoRequestTest {
         GameData.getParentQuestVideoKeys().put(PARENT, new ParentQuestVideoKey("", KEY2));
         var packet = new PacketGetParentQuestVideoKeyRsp(PARENT);
         assertEquals(0, GetParentQuestVideoKeyRsp.parseFrom(packet.getData()).getRetcode());
-        assertEquals(Map.of(3, KEY2), wireStrings(packet.getData()));
+        assertEquals(Map.of(15, KEY2), wireStrings(packet.getData()));
     }
 
     @Test
@@ -149,7 +149,7 @@ final class ParentQuestVideoRequestTest {
     }
 
     private static void assertParentKeys(ParentQuest parent) throws Exception {
-        assertEquals(Map.of(395, KEY1, 773, KEY2), wireStrings(parent.toByteArray()));
+        assertEquals(Map.of(804, KEY1, 1140, KEY2), wireStrings(parent.toByteArray()));
     }
 
     private static Map<Integer, String> wireStrings(byte[] bytes) throws Exception {
@@ -157,7 +157,7 @@ final class ParentQuestVideoRequestTest {
         var input = CodedInputStream.newInstance(bytes);
         for (int tag; (tag = input.readTag()) != 0; ) {
             int field = tag >>> 3;
-            if (field == 3 || field == 4 || field == 395 || field == 773) {
+            if (field == 12 || field == 15 || field == 804 || field == 1140) {
                 assertEquals(2, tag & 7);
                 result.put(field, input.readStringRequireUtf8());
             } else input.skipField(tag);

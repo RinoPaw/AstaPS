@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 4644
+message AssociateInferenceWordRsp {
+  uint32 associate_word_id = 3;
+  int32 retcode = 9;
+  uint32 page_id = 10;
+  uint32 base_word_id = 13;
+}

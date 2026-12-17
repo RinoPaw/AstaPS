@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGMatchInfo.proto";
+import "GeneralMatchInfo.proto";
+import "MatchType.proto";
+
+// CmdId: 2439
+message PlayerMatchSuccNotify {
+  GCGMatchInfo gcg_match_info = 1;
+  GeneralMatchInfo general_match_info = 2;
+  uint32 dungeon_id = 6;
+  uint32 host_uid = 7;
+  uint32 mp_play_id = 11;
+  MatchType match_type = 13;
+  uint32 confirm_end_time = 15;
+}

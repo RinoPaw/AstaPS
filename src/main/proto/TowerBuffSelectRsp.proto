@@ -1,9 +1,9 @@
-// 7.2 CmdId 8282
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28256
 message TowerBuffSelectRsp {
-  uint32 tower_buff_id = 12;
-  int32 retcode = 15;
+  uint32 tower_buff_id = 3;
+  int32 retcode = 9;
 }

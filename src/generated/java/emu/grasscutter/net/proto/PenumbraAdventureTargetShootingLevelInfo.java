@@ -37,16 +37,10 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
     int getLevelId();
 
     /**
-     * <code>bool is_open = 5;</code>
-     * @return The isOpen.
+     * <code>uint32 max_score = 2;</code>
+     * @return The maxScore.
      */
-    boolean getIsOpen();
-
-    /**
-     * <code>bool is_finish = 4;</code>
-     * @return The isFinish.
-     */
-    boolean getIsFinish();
+    int getMaxScore();
 
     /**
      * <code>uint32 _max_combo_num = 3;</code>
@@ -55,10 +49,16 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
     int getMaxComboNum();
 
     /**
-     * <code>uint32 max_score = 2;</code>
-     * @return The maxScore.
+     * <code>bool is_finish = 4;</code>
+     * @return The isFinish.
      */
-    int getMaxScore();
+    boolean getIsFinish();
+
+    /**
+     * <code>bool is_open = 5;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
   }
   /**
    * Protobuf type {@code _PenumbraAdventureTargetShootingLevelInfo}
@@ -113,26 +113,15 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
       return levelId_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 5;
-    private boolean isOpen_ = false;
+    public static final int MAX_SCORE_FIELD_NUMBER = 2;
+    private int maxScore_ = 0;
     /**
-     * <code>bool is_open = 5;</code>
-     * @return The isOpen.
+     * <code>uint32 max_score = 2;</code>
+     * @return The maxScore.
      */
     @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
-    public static final int IS_FINISH_FIELD_NUMBER = 4;
-    private boolean isFinish_ = false;
-    /**
-     * <code>bool is_finish = 4;</code>
-     * @return The isFinish.
-     */
-    @java.lang.Override
-    public boolean getIsFinish() {
-      return isFinish_;
+    public int getMaxScore() {
+      return maxScore_;
     }
 
     public static final int _MAX_COMBO_NUM_FIELD_NUMBER = 3;
@@ -146,15 +135,26 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
       return MaxComboNum_;
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 2;
-    private int maxScore_ = 0;
+    public static final int IS_FINISH_FIELD_NUMBER = 4;
+    private boolean isFinish_ = false;
     /**
-     * <code>uint32 max_score = 2;</code>
-     * @return The maxScore.
+     * <code>bool is_finish = 4;</code>
+     * @return The isFinish.
      */
     @java.lang.Override
-    public int getMaxScore() {
-      return maxScore_;
+    public boolean getIsFinish() {
+      return isFinish_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 5;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 5;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -236,14 +236,14 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
 
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
-      if (getIsFinish()
-          != other.getIsFinish()) return false;
-      if (getMaxComboNum()
-          != other.getMaxComboNum()) return false;
       if (getMaxScore()
           != other.getMaxScore()) return false;
+      if (getMaxComboNum()
+          != other.getMaxComboNum()) return false;
+      if (getIsFinish()
+          != other.getIsFinish()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -257,16 +257,16 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsOpen());
+      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxScore();
+      hash = (37 * hash) + _MAX_COMBO_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxComboNum();
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinish());
-      hash = (37 * hash) + _MAX_COMBO_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxComboNum();
-      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxScore();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -399,10 +399,10 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
         super.clear();
         bitField0_ = 0;
         levelId_ = 0;
-        isOpen_ = false;
-        isFinish_ = false;
-        MaxComboNum_ = 0;
         maxScore_ = 0;
+        MaxComboNum_ = 0;
+        isFinish_ = false;
+        isOpen_ = false;
         return this;
       }
 
@@ -440,16 +440,16 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
           result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.maxScore_ = maxScore_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isFinish_ = isFinish_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.MaxComboNum_ = MaxComboNum_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.isFinish_ = isFinish_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.maxScore_ = maxScore_;
+          result.isOpen_ = isOpen_;
         }
       }
 
@@ -468,17 +468,17 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
-        }
-        if (other.getIsFinish() != false) {
-          setIsFinish(other.getIsFinish());
+        if (other.getMaxScore() != 0) {
+          setMaxScore(other.getMaxScore());
         }
         if (other.getMaxComboNum() != 0) {
           setMaxComboNum(other.getMaxComboNum());
         }
-        if (other.getMaxScore() != 0) {
-          setMaxScore(other.getMaxScore());
+        if (other.getIsFinish() != false) {
+          setIsFinish(other.getIsFinish());
+        }
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -511,22 +511,22 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
               } // case 8
               case 16: {
                 maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 MaxComboNum_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -578,66 +578,34 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
         return this;
       }
 
-      private boolean isOpen_ ;
+      private int maxScore_ ;
       /**
-       * <code>bool is_open = 5;</code>
-       * @return The isOpen.
+       * <code>uint32 max_score = 2;</code>
+       * @return The maxScore.
        */
       @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
+      public int getMaxScore() {
+        return maxScore_;
       }
       /**
-       * <code>bool is_open = 5;</code>
-       * @param value The isOpen to set.
+       * <code>uint32 max_score = 2;</code>
+       * @param value The maxScore to set.
        * @return This builder for chaining.
        */
-      public Builder setIsOpen(boolean value) {
+      public Builder setMaxScore(int value) {
 
-        isOpen_ = value;
+        maxScore_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_open = 5;</code>
+       * <code>uint32 max_score = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsOpen() {
+      public Builder clearMaxScore() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isFinish_ ;
-      /**
-       * <code>bool is_finish = 4;</code>
-       * @return The isFinish.
-       */
-      @java.lang.Override
-      public boolean getIsFinish() {
-        return isFinish_;
-      }
-      /**
-       * <code>bool is_finish = 4;</code>
-       * @param value The isFinish to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsFinish(boolean value) {
-
-        isFinish_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_finish = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsFinish() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isFinish_ = false;
+        maxScore_ = 0;
         onChanged();
         return this;
       }
@@ -659,7 +627,7 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
       public Builder setMaxComboNum(int value) {
 
         MaxComboNum_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -668,40 +636,72 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearMaxComboNum() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         MaxComboNum_ = 0;
         onChanged();
         return this;
       }
 
-      private int maxScore_ ;
+      private boolean isFinish_ ;
       /**
-       * <code>uint32 max_score = 2;</code>
-       * @return The maxScore.
+       * <code>bool is_finish = 4;</code>
+       * @return The isFinish.
        */
       @java.lang.Override
-      public int getMaxScore() {
-        return maxScore_;
+      public boolean getIsFinish() {
+        return isFinish_;
       }
       /**
-       * <code>uint32 max_score = 2;</code>
-       * @param value The maxScore to set.
+       * <code>bool is_finish = 4;</code>
+       * @param value The isFinish to set.
        * @return This builder for chaining.
        */
-      public Builder setMaxScore(int value) {
+      public Builder setIsFinish(boolean value) {
 
-        maxScore_ = value;
+        isFinish_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_finish = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsFinish() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isFinish_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 5;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 5;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 max_score = 2;</code>
+       * <code>bool is_open = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMaxScore() {
+      public Builder clearIsOpen() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        maxScore_ = 0;
+        isOpen_ = false;
         onChanged();
         return this;
       }
@@ -773,9 +773,9 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
     java.lang.String[] descriptorData = {
       "\n/_PenumbraAdventureTargetShootingLevelI" +
       "nfo.proto\"\214\001\n)_PenumbraAdventureTargetSh" +
-      "ootingLevelInfo\022\020\n\010level_id\030\001 \001(\r\022\017\n\007is_" +
-      "open\030\005 \001(\010\022\021\n\tis_finish\030\004 \001(\010\022\026\n\016_max_co" +
-      "mbo_num\030\003 \001(\r\022\021\n\tmax_score\030\002 \001(\rB\033\n\031emu." +
+      "ootingLevelInfo\022\020\n\010level_id\030\001 \001(\r\022\021\n\tmax" +
+      "_score\030\002 \001(\r\022\026\n\016_max_combo_num\030\003 \001(\r\022\021\n\t" +
+      "is_finish\030\004 \001(\010\022\017\n\007is_open\030\005 \001(\010B\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -787,7 +787,7 @@ public final class PenumbraAdventureTargetShootingLevelInfo extends com.google.p
     internal_static__PenumbraAdventureTargetShootingLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PenumbraAdventureTargetShootingLevelInfo_descriptor,
-        new java.lang.String[] { "LevelId", "IsOpen", "IsFinish", "MaxComboNum", "MaxScore", });
+        new java.lang.String[] { "LevelId", "MaxScore", "MaxComboNum", "IsFinish", "IsOpen", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

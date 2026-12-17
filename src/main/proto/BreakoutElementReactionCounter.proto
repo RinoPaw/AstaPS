@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message BreakoutElementReactionCounter {
-  uint32 count = 2;
   uint32 element_reaction = 1;
+  uint32 count = 2;
 }

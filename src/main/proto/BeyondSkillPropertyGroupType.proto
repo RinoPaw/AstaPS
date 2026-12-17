@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondSkillPropertyGroupType {
+  BeyondSkillPropertyGroupType_SKILL_CAST_SPEED = 0;
+  BeyondSkillPropertyGroupType_SKILL_CD_RATIO = 1;
+}

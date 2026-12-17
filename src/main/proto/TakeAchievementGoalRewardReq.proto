@@ -1,8 +1,8 @@
-// 7.2 CmdId 29257
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 22499
 message TakeAchievementGoalRewardReq {
-  repeated uint32 id_list = 3;
+  repeated uint32 id_list = 8;
 }

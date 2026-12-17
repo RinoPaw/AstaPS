@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalLocalBulletCombatData.proto";
+import "BeyondLocalLocalBulletDestroyActionData.proto";
+import "BeyondLocalLocalBulletLifeCycleData.proto";
+
+message _BeyondLocalBulletProperty {
+  BeyondLocalLocalBulletCombatData KDPOEAALNPC = 1;
+  BeyondLocalLocalBulletLifeCycleData LCJIPGHNEFH = 2;
+  BeyondLocalLocalBulletDestroyActionData OGEOPMEMILM = 3;
+}

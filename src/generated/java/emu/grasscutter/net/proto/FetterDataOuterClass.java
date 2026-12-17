@@ -31,6 +31,18 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 fetter_id = 1;</code>
+     * @return The fetterId.
+     */
+    int getFetterId();
+
+    /**
+     * <code>uint32 fetter_state = 2;</code>
+     * @return The fetterState.
+     */
+    int getFetterState();
+
+    /**
      * <code>repeated uint32 cond_index_list = 3;</code>
      * @return A list containing the condIndexList.
      */
@@ -46,18 +58,6 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
      * @return The condIndexList at the given index.
      */
     int getCondIndexList(int index);
-
-    /**
-     * <code>uint32 fetter_id = 1;</code>
-     * @return The fetterId.
-     */
-    int getFetterId();
-
-    /**
-     * <code>uint32 fetter_state = 2;</code>
-     * @return The fetterState.
-     */
-    int getFetterState();
   }
   /**
    * Protobuf type {@code FetterData}
@@ -102,6 +102,28 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.class, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder.class);
     }
 
+    public static final int FETTER_ID_FIELD_NUMBER = 1;
+    private int fetterId_ = 0;
+    /**
+     * <code>uint32 fetter_id = 1;</code>
+     * @return The fetterId.
+     */
+    @java.lang.Override
+    public int getFetterId() {
+      return fetterId_;
+    }
+
+    public static final int FETTER_STATE_FIELD_NUMBER = 2;
+    private int fetterState_ = 0;
+    /**
+     * <code>uint32 fetter_state = 2;</code>
+     * @return The fetterState.
+     */
+    @java.lang.Override
+    public int getFetterState() {
+      return fetterState_;
+    }
+
     public static final int COND_INDEX_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList condIndexList_ =
@@ -131,28 +153,6 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
       return condIndexList_.getInt(index);
     }
     private int condIndexListMemoizedSerializedSize = -1;
-
-    public static final int FETTER_ID_FIELD_NUMBER = 1;
-    private int fetterId_ = 0;
-    /**
-     * <code>uint32 fetter_id = 1;</code>
-     * @return The fetterId.
-     */
-    @java.lang.Override
-    public int getFetterId() {
-      return fetterId_;
-    }
-
-    public static final int FETTER_STATE_FIELD_NUMBER = 2;
-    private int fetterState_ = 0;
-    /**
-     * <code>uint32 fetter_state = 2;</code>
-     * @return The fetterState.
-     */
-    @java.lang.Override
-    public int getFetterState() {
-      return fetterState_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -232,12 +232,12 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.FetterDataOuterClass.FetterData other = (emu.grasscutter.net.proto.FetterDataOuterClass.FetterData) obj;
 
-      if (!getCondIndexListList()
-          .equals(other.getCondIndexListList())) return false;
       if (getFetterId()
           != other.getFetterId()) return false;
       if (getFetterState()
           != other.getFetterState()) return false;
+      if (!getCondIndexListList()
+          .equals(other.getCondIndexListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -249,14 +249,14 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getCondIndexListCount() > 0) {
-        hash = (37 * hash) + COND_INDEX_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getCondIndexListList().hashCode();
-      }
       hash = (37 * hash) + FETTER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getFetterId();
       hash = (37 * hash) + FETTER_STATE_FIELD_NUMBER;
       hash = (53 * hash) + getFetterState();
+      if (getCondIndexListCount() > 0) {
+        hash = (37 * hash) + COND_INDEX_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getCondIndexListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -388,9 +388,9 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        condIndexList_ = emptyIntList();
         fetterId_ = 0;
         fetterState_ = 0;
+        condIndexList_ = emptyIntList();
         return this;
       }
 
@@ -425,14 +425,14 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          condIndexList_.makeImmutable();
-          result.condIndexList_ = condIndexList_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.fetterId_ = fetterId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.fetterState_ = fetterState_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          condIndexList_.makeImmutable();
+          result.condIndexList_ = condIndexList_;
         }
       }
 
@@ -448,22 +448,22 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData other) {
         if (other == emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.getDefaultInstance()) return this;
-        if (!other.condIndexList_.isEmpty()) {
-          if (condIndexList_.isEmpty()) {
-            condIndexList_ = other.condIndexList_;
-            condIndexList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureCondIndexListIsMutable();
-            condIndexList_.addAll(other.condIndexList_);
-          }
-          onChanged();
-        }
         if (other.getFetterId() != 0) {
           setFetterId(other.getFetterId());
         }
         if (other.getFetterState() != 0) {
           setFetterState(other.getFetterState());
+        }
+        if (!other.condIndexList_.isEmpty()) {
+          if (condIndexList_.isEmpty()) {
+            condIndexList_ = other.condIndexList_;
+            condIndexList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureCondIndexListIsMutable();
+            condIndexList_.addAll(other.condIndexList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -491,12 +491,12 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
                 break;
               case 8: {
                 fetterId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 fetterState_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -532,12 +532,76 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
+      private int fetterId_ ;
+      /**
+       * <code>uint32 fetter_id = 1;</code>
+       * @return The fetterId.
+       */
+      @java.lang.Override
+      public int getFetterId() {
+        return fetterId_;
+      }
+      /**
+       * <code>uint32 fetter_id = 1;</code>
+       * @param value The fetterId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFetterId(int value) {
+
+        fetterId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 fetter_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFetterId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        fetterId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int fetterState_ ;
+      /**
+       * <code>uint32 fetter_state = 2;</code>
+       * @return The fetterState.
+       */
+      @java.lang.Override
+      public int getFetterState() {
+        return fetterState_;
+      }
+      /**
+       * <code>uint32 fetter_state = 2;</code>
+       * @param value The fetterState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFetterState(int value) {
+
+        fetterState_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 fetter_state = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFetterState() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        fetterState_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList condIndexList_ = emptyIntList();
       private void ensureCondIndexListIsMutable() {
         if (!condIndexList_.isModifiable()) {
           condIndexList_ = makeMutableCopy(condIndexList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
       }
       /**
        * <code>repeated uint32 cond_index_list = 3;</code>
@@ -574,7 +638,7 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
 
         ensureCondIndexListIsMutable();
         condIndexList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -587,7 +651,7 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
 
         ensureCondIndexListIsMutable();
         condIndexList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -601,7 +665,7 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
         ensureCondIndexListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, condIndexList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -611,71 +675,7 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
        */
       public Builder clearCondIndexList() {
         condIndexList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int fetterId_ ;
-      /**
-       * <code>uint32 fetter_id = 1;</code>
-       * @return The fetterId.
-       */
-      @java.lang.Override
-      public int getFetterId() {
-        return fetterId_;
-      }
-      /**
-       * <code>uint32 fetter_id = 1;</code>
-       * @param value The fetterId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFetterId(int value) {
-
-        fetterId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 fetter_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFetterId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        fetterId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int fetterState_ ;
-      /**
-       * <code>uint32 fetter_state = 2;</code>
-       * @return The fetterState.
-       */
-      @java.lang.Override
-      public int getFetterState() {
-        return fetterState_;
-      }
-      /**
-       * <code>uint32 fetter_state = 2;</code>
-       * @param value The fetterState to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFetterState(int value) {
-
-        fetterState_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 fetter_state = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFetterState() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        fetterState_ = 0;
         onChanged();
         return this;
       }
@@ -745,9 +745,9 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020FetterData.proto\"N\n\nFetterData\022\027\n\017cond" +
-      "_index_list\030\003 \003(\r\022\021\n\tfetter_id\030\001 \001(\r\022\024\n\014" +
-      "fetter_state\030\002 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "\n\020FetterData.proto\"N\n\nFetterData\022\021\n\tfett" +
+      "er_id\030\001 \001(\r\022\024\n\014fetter_state\030\002 \001(\r\022\027\n\017con" +
+      "d_index_list\030\003 \003(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -759,7 +759,7 @@ public final class FetterDataOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_FetterData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FetterData_descriptor,
-        new java.lang.String[] { "CondIndexList", "FetterId", "FetterState", });
+        new java.lang.String[] { "FetterId", "FetterState", "CondIndexList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,16 +31,31 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string _xuid = 15;</code>
-     * @return The xuid.
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
      */
-    java.lang.String getXuid();
+    int getUid();
+
     /**
-     * <code>string _xuid = 15;</code>
-     * @return The bytes for xuid.
+     * <code>uint32 _beyond_player_level = 2;</code>
+     * @return The beyondPlayerLevel.
      */
-    com.google.protobuf.ByteString
-        getXuidBytes();
+    int getBeyondPlayerLevel();
+
+    /**
+     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+     * @return Whether the beyondProfilePicture field is set.
+     */
+    boolean hasBeyondProfilePicture();
+    /**
+     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+     * @return The beyondProfilePicture.
+     */
+    emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture getBeyondProfilePicture();
+    /**
+     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+     */
+    emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder getBeyondProfilePictureOrBuilder();
 
     /**
      * <code>string nickname = 4;</code>
@@ -53,6 +68,139 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
      */
     com.google.protobuf.ByteString
         getNicknameBytes();
+
+    /**
+     * <code>string signature = 5;</code>
+     * @return The signature.
+     */
+    java.lang.String getSignature();
+    /**
+     * <code>string signature = 5;</code>
+     * @return The bytes for signature.
+     */
+    com.google.protobuf.ByteString
+        getSignatureBytes();
+
+    /**
+     * <code>uint32 IBGEKGHHPKG = 8;</code>
+     * @return The iBGEKGHHPKG.
+     */
+    int getIBGEKGHHPKG();
+
+    /**
+     * <code>uint32 PNGMJMEMIBB = 9;</code>
+     * @return The pNGMJMEMIBB.
+     */
+    int getPNGMJMEMIBB();
+
+    /**
+     * <code>uint32 platform_type = 10;</code>
+     * @return The platformType.
+     */
+    int getPlatformType();
+
+    /**
+     * <code>bool CKPNCLCACMI = 11;</code>
+     * @return The cKPNCLCACMI.
+     */
+    boolean getCKPNCLCACMI();
+
+    /**
+     * <code>string online_id = 12;</code>
+     * @return The onlineId.
+     */
+    java.lang.String getOnlineId();
+    /**
+     * <code>string online_id = 12;</code>
+     * @return The bytes for onlineId.
+     */
+    com.google.protobuf.ByteString
+        getOnlineIdBytes();
+
+    /**
+     * <code>string _xbox_gamertag = 13;</code>
+     * @return The xboxGamertag.
+     */
+    java.lang.String getXboxGamertag();
+    /**
+     * <code>string _xbox_gamertag = 13;</code>
+     * @return The bytes for xboxGamertag.
+     */
+    com.google.protobuf.ByteString
+        getXboxGamertagBytes();
+
+    /**
+     * <code>repeated uint32 blacklist_uid_list = 14;</code>
+     * @return A list containing the blacklistUidList.
+     */
+    java.util.List<java.lang.Integer> getBlacklistUidListList();
+    /**
+     * <code>repeated uint32 blacklist_uid_list = 14;</code>
+     * @return The count of blacklistUidList.
+     */
+    int getBlacklistUidListCount();
+    /**
+     * <code>repeated uint32 blacklist_uid_list = 14;</code>
+     * @param index The index of the element to return.
+     * @return The blacklistUidList at the given index.
+     */
+    int getBlacklistUidList(int index);
+
+    /**
+     * <code>string _xuid = 15;</code>
+     * @return The xuid.
+     */
+    java.lang.String getXuid();
+    /**
+     * <code>string _xuid = 15;</code>
+     * @return The bytes for xuid.
+     */
+    com.google.protobuf.ByteString
+        getXuidBytes();
+
+    /**
+     * <code>uint32 _total_fashion_value = 16;</code>
+     * @return The totalFashionValue.
+     */
+    int getTotalFashionValue();
+
+    /**
+     * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+     */
+    int getFCHMOCPNCBFCount();
+    /**
+     * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+     */
+    boolean containsFCHMOCPNCBF(
+        int key);
+    /**
+     * Use {@link #getFCHMOCPNCBFMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getFCHMOCPNCBF();
+    /**
+     * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+     */
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getFCHMOCPNCBFMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+     */
+    int getFCHMOCPNCBFOrDefault(
+        int key,
+        int defaultValue);
+    /**
+     * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+     */
+    int getFCHMOCPNCBFOrThrow(
+        int key);
+
+    /**
+     * <code>uint32 name_card_id = 18;</code>
+     * @return The nameCardId.
+     */
+    int getNameCardId();
 
     /**
      * <code>repeated ._BeyondProfileTag _beyond_profile_tag_list = 19;</code>
@@ -79,33 +227,22 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         int index);
 
     /**
-     * <code>repeated uint32 blacklist_uid_list = 14;</code>
-     * @return A list containing the blacklistUidList.
+     * <code>uint32 KCCBPJJMKBJ = 20;</code>
+     * @return The kCCBPJJMKBJ.
      */
-    java.util.List<java.lang.Integer> getBlacklistUidListList();
-    /**
-     * <code>repeated uint32 blacklist_uid_list = 14;</code>
-     * @return The count of blacklistUidList.
-     */
-    int getBlacklistUidListCount();
-    /**
-     * <code>repeated uint32 blacklist_uid_list = 14;</code>
-     * @param index The index of the element to return.
-     * @return The blacklistUidList at the given index.
-     */
-    int getBlacklistUidList(int index);
+    int getKCCBPJJMKBJ();
 
     /**
-     * <code>string online_id = 12;</code>
-     * @return The onlineId.
+     * <code>bool DJMGOCONNMC = 21;</code>
+     * @return The dJMGOCONNMC.
      */
-    java.lang.String getOnlineId();
+    boolean getDJMGOCONNMC();
+
     /**
-     * <code>string online_id = 12;</code>
-     * @return The bytes for onlineId.
+     * <code>uint32 _creator_level = 22;</code>
+     * @return The creatorLevel.
      */
-    com.google.protobuf.ByteString
-        getOnlineIdBytes();
+    int getCreatorLevel();
 
     /**
      * <code>.ProfilePicture profile_picture = 23;</code>
@@ -123,158 +260,16 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getProfilePictureOrBuilder();
 
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>uint32 DIICIOAGNOK = 24;</code>
+     * @return The dIICIOAGNOK.
      */
-    int getGICOCGACHPFCount();
-    /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-     */
-    boolean containsGICOCGACHPF(
-        int key);
-    /**
-     * Use {@link #getGICOCGACHPFMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getGICOCGACHPF();
-    /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getGICOCGACHPFMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-     */
-    int getGICOCGACHPFOrDefault(
-        int key,
-        int defaultValue);
-    /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-     */
-    int getGICOCGACHPFOrThrow(
-        int key);
+    int getDIICIOAGNOK();
 
     /**
-     * <code>string _xbox_gamertag = 13;</code>
-     * @return The xboxGamertag.
+     * <code>bool LCLNMBCHNPI = 26;</code>
+     * @return The lCLNMBCHNPI.
      */
-    java.lang.String getXboxGamertag();
-    /**
-     * <code>string _xbox_gamertag = 13;</code>
-     * @return The bytes for xboxGamertag.
-     */
-    com.google.protobuf.ByteString
-        getXboxGamertagBytes();
-
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @return A list containing the bJDNNEJJPOL.
-     */
-    java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getBJDNNEJJPOLList();
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @return The count of bJDNNEJJPOL.
-     */
-    int getBJDNNEJJPOLCount();
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @param index The index of the element to return.
-     * @return The bJDNNEJJPOL at the given index.
-     */
-    emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getBJDNNEJJPOL(int index);
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @return A list containing the enum numeric values on the wire for bJDNNEJJPOL.
-     */
-    java.util.List<java.lang.Integer>
-    getBJDNNEJJPOLValueList();
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @param index The index of the value to return.
-     * @return The enum numeric value on the wire of bJDNNEJJPOL at the given index.
-     */
-    int getBJDNNEJJPOLValue(int index);
-
-    /**
-     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-     * @return Whether the beyondProfilePicture field is set.
-     */
-    boolean hasBeyondProfilePicture();
-    /**
-     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-     * @return The beyondProfilePicture.
-     */
-    emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture getBeyondProfilePicture();
-    /**
-     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-     */
-    emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder getBeyondProfilePictureOrBuilder();
-
-    /**
-     * <code>string signature = 5;</code>
-     * @return The signature.
-     */
-    java.lang.String getSignature();
-    /**
-     * <code>string signature = 5;</code>
-     * @return The bytes for signature.
-     */
-    com.google.protobuf.ByteString
-        getSignatureBytes();
-
-    /**
-     * <code>uint32 _total_social_value = 9;</code>
-     * @return The totalSocialValue.
-     */
-    int getTotalSocialValue();
-
-    /**
-     * <code>bool JDPDNEDNAIH = 31;</code>
-     * @return The jDPDNEDNAIH.
-     */
-    boolean getJDPDNEDNAIH();
-
-    /**
-     * <code>bool BOGAIKOCHGM = 11;</code>
-     * @return The bOGAIKOCHGM.
-     */
-    boolean getBOGAIKOCHGM();
-
-    /**
-     * <code>bool HEJPKFEHEAP = 28;</code>
-     * @return The hEJPKFEHEAP.
-     */
-    boolean getHEJPKFEHEAP();
-
-    /**
-     * <code>bool LDKHOKLNEBP = 29;</code>
-     * @return The lDKHOKLNEBP.
-     */
-    boolean getLDKHOKLNEBP();
-
-    /**
-     * <code>uint32 _total_achievement_value = 8;</code>
-     * @return The totalAchievementValue.
-     */
-    int getTotalAchievementValue();
-
-    /**
-     * <code>uint32 _creator_level = 22;</code>
-     * @return The creatorLevel.
-     */
-    int getCreatorLevel();
-
-    /**
-     * <code>uint32 _beyond_player_level = 2;</code>
-     * @return The beyondPlayerLevel.
-     */
-    int getBeyondPlayerLevel();
-
-    /**
-     * <code>uint32 NPLALIHOLIA = 20;</code>
-     * @return The nPLALIHOLIA.
-     */
-    int getNPLALIHOLIA();
+    boolean getLCLNMBCHNPI();
 
     /**
      * <code>bool _is_allow_stranger_chat = 27;</code>
@@ -283,46 +278,51 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     boolean getIsAllowStrangerChat();
 
     /**
-     * <code>bool AHMAALKFPOM = 26;</code>
-     * @return The aHMAALKFPOM.
+     * <code>bool ELPOMDIJMEO = 28;</code>
+     * @return The eLPOMDIJMEO.
      */
-    boolean getAHMAALKFPOM();
+    boolean getELPOMDIJMEO();
 
     /**
-     * <code>bool GPNGHCJDONG = 21;</code>
-     * @return The gPNGHCJDONG.
+     * <code>bool ADNLOELOIHA = 29;</code>
+     * @return The aDNLOELOIHA.
      */
-    boolean getGPNGHCJDONG();
+    boolean getADNLOELOIHA();
 
     /**
-     * <code>uint32 name_card_id = 18;</code>
-     * @return The nameCardId.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @return A list containing the mHNAJPOGEPB.
      */
-    int getNameCardId();
+    java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getMHNAJPOGEPBList();
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @return The count of mHNAJPOGEPB.
+     */
+    int getMHNAJPOGEPBCount();
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @param index The index of the element to return.
+     * @return The mHNAJPOGEPB at the given index.
+     */
+    emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getMHNAJPOGEPB(int index);
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @return A list containing the enum numeric values on the wire for mHNAJPOGEPB.
+     */
+    java.util.List<java.lang.Integer>
+    getMHNAJPOGEPBValueList();
+    /**
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @param index The index of the value to return.
+     * @return The enum numeric value on the wire of mHNAJPOGEPB at the given index.
+     */
+    int getMHNAJPOGEPBValue(int index);
 
     /**
-     * <code>uint32 _total_fashion_value = 16;</code>
-     * @return The totalFashionValue.
+     * <code>bool MDKDDAEICBK = 31;</code>
+     * @return The mDKDDAEICBK.
      */
-    int getTotalFashionValue();
-
-    /**
-     * <code>uint32 uid = 1;</code>
-     * @return The uid.
-     */
-    int getUid();
-
-    /**
-     * <code>uint32 CDPHMHEIJAH = 24;</code>
-     * @return The cDPHMHEIJAH.
-     */
-    int getCDPHMHEIJAH();
-
-    /**
-     * <code>uint32 platform_type = 10;</code>
-     * @return The platformType.
-     */
-    int getPlatformType();
+    boolean getMDKDDAEICBK();
   }
   /**
    * Protobuf type {@code _BeyondPlayerSocialInfo}
@@ -346,14 +346,14 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private _BeyondPlayerSocialInfo() {
-      Xuid_ = "";
       nickname_ = "";
-      BeyondProfileTagList_ = java.util.Collections.emptyList();
-      blacklistUidList_ = emptyIntList();
+      signature_ = "";
       onlineId_ = "";
       XboxGamertag_ = "";
-      bJDNNEJJPOL_ = emptyIntList();
-      signature_ = "";
+      blacklistUidList_ = emptyIntList();
+      Xuid_ = "";
+      BeyondProfileTagList_ = java.util.Collections.emptyList();
+      mHNAJPOGEPB_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -372,7 +372,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         int number) {
       switch (number) {
         case 17:
-          return internalGetGICOCGACHPF();
+          return internalGetFCHMOCPNCBF();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -387,43 +387,52 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     }
 
     private int bitField0_;
-    public static final int _XUID_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object Xuid_ = "";
+    public static final int UID_FIELD_NUMBER = 1;
+    private int uid_ = 0;
     /**
-     * <code>string _xuid = 15;</code>
-     * @return The xuid.
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
      */
     @java.lang.Override
-    public java.lang.String getXuid() {
-      java.lang.Object ref = Xuid_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        Xuid_ = s;
-        return s;
-      }
+    public int getUid() {
+      return uid_;
+    }
+
+    public static final int _BEYOND_PLAYER_LEVEL_FIELD_NUMBER = 2;
+    private int BeyondPlayerLevel_ = 0;
+    /**
+     * <code>uint32 _beyond_player_level = 2;</code>
+     * @return The beyondPlayerLevel.
+     */
+    @java.lang.Override
+    public int getBeyondPlayerLevel() {
+      return BeyondPlayerLevel_;
+    }
+
+    public static final int _BEYOND_PROFILE_PICTURE_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture BeyondProfilePicture_;
+    /**
+     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+     * @return Whether the beyondProfilePicture field is set.
+     */
+    @java.lang.Override
+    public boolean hasBeyondProfilePicture() {
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>string _xuid = 15;</code>
-     * @return The bytes for xuid.
+     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+     * @return The beyondProfilePicture.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getXuidBytes() {
-      java.lang.Object ref = Xuid_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        Xuid_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture getBeyondProfilePicture() {
+      return BeyondProfilePicture_ == null ? emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance() : BeyondProfilePicture_;
+    }
+    /**
+     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder getBeyondProfilePictureOrBuilder() {
+      return BeyondProfilePicture_ == null ? emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance() : BeyondProfilePicture_;
     }
 
     public static final int NICKNAME_FIELD_NUMBER = 4;
@@ -463,6 +472,335 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
+    }
+
+    public static final int SIGNATURE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object signature_ = "";
+    /**
+     * <code>string signature = 5;</code>
+     * @return The signature.
+     */
+    @java.lang.Override
+    public java.lang.String getSignature() {
+      java.lang.Object ref = signature_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        signature_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string signature = 5;</code>
+     * @return The bytes for signature.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSignatureBytes() {
+      java.lang.Object ref = signature_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        signature_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int IBGEKGHHPKG_FIELD_NUMBER = 8;
+    private int iBGEKGHHPKG_ = 0;
+    /**
+     * <code>uint32 IBGEKGHHPKG = 8;</code>
+     * @return The iBGEKGHHPKG.
+     */
+    @java.lang.Override
+    public int getIBGEKGHHPKG() {
+      return iBGEKGHHPKG_;
+    }
+
+    public static final int PNGMJMEMIBB_FIELD_NUMBER = 9;
+    private int pNGMJMEMIBB_ = 0;
+    /**
+     * <code>uint32 PNGMJMEMIBB = 9;</code>
+     * @return The pNGMJMEMIBB.
+     */
+    @java.lang.Override
+    public int getPNGMJMEMIBB() {
+      return pNGMJMEMIBB_;
+    }
+
+    public static final int PLATFORM_TYPE_FIELD_NUMBER = 10;
+    private int platformType_ = 0;
+    /**
+     * <code>uint32 platform_type = 10;</code>
+     * @return The platformType.
+     */
+    @java.lang.Override
+    public int getPlatformType() {
+      return platformType_;
+    }
+
+    public static final int CKPNCLCACMI_FIELD_NUMBER = 11;
+    private boolean cKPNCLCACMI_ = false;
+    /**
+     * <code>bool CKPNCLCACMI = 11;</code>
+     * @return The cKPNCLCACMI.
+     */
+    @java.lang.Override
+    public boolean getCKPNCLCACMI() {
+      return cKPNCLCACMI_;
+    }
+
+    public static final int ONLINE_ID_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object onlineId_ = "";
+    /**
+     * <code>string online_id = 12;</code>
+     * @return The onlineId.
+     */
+    @java.lang.Override
+    public java.lang.String getOnlineId() {
+      java.lang.Object ref = onlineId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        onlineId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string online_id = 12;</code>
+     * @return The bytes for onlineId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOnlineIdBytes() {
+      java.lang.Object ref = onlineId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        onlineId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object XboxGamertag_ = "";
+    /**
+     * <code>string _xbox_gamertag = 13;</code>
+     * @return The xboxGamertag.
+     */
+    @java.lang.Override
+    public java.lang.String getXboxGamertag() {
+      java.lang.Object ref = XboxGamertag_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        XboxGamertag_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string _xbox_gamertag = 13;</code>
+     * @return The bytes for xboxGamertag.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getXboxGamertagBytes() {
+      java.lang.Object ref = XboxGamertag_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        XboxGamertag_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int BLACKLIST_UID_LIST_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList blacklistUidList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 blacklist_uid_list = 14;</code>
+     * @return A list containing the blacklistUidList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getBlacklistUidListList() {
+      return blacklistUidList_;
+    }
+    /**
+     * <code>repeated uint32 blacklist_uid_list = 14;</code>
+     * @return The count of blacklistUidList.
+     */
+    public int getBlacklistUidListCount() {
+      return blacklistUidList_.size();
+    }
+    /**
+     * <code>repeated uint32 blacklist_uid_list = 14;</code>
+     * @param index The index of the element to return.
+     * @return The blacklistUidList at the given index.
+     */
+    public int getBlacklistUidList(int index) {
+      return blacklistUidList_.getInt(index);
+    }
+    private int blacklistUidListMemoizedSerializedSize = -1;
+
+    public static final int _XUID_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object Xuid_ = "";
+    /**
+     * <code>string _xuid = 15;</code>
+     * @return The xuid.
+     */
+    @java.lang.Override
+    public java.lang.String getXuid() {
+      java.lang.Object ref = Xuid_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        Xuid_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string _xuid = 15;</code>
+     * @return The bytes for xuid.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getXuidBytes() {
+      java.lang.Object ref = Xuid_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        Xuid_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int _TOTAL_FASHION_VALUE_FIELD_NUMBER = 16;
+    private int TotalFashionValue_ = 0;
+    /**
+     * <code>uint32 _total_fashion_value = 16;</code>
+     * @return The totalFashionValue.
+     */
+    @java.lang.Override
+    public int getTotalFashionValue() {
+      return TotalFashionValue_;
+    }
+
+    public static final int FCHMOCPNCBF_FIELD_NUMBER = 17;
+    private static final class FCHMOCPNCBFDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, java.lang.Integer> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
+                  emu.grasscutter.net.proto.BeyondPlayerSocialInfo.internal_static__BeyondPlayerSocialInfo_FCHMOCPNCBFEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, java.lang.Integer> fCHMOCPNCBF_;
+    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+    internalGetFCHMOCPNCBF() {
+      if (fCHMOCPNCBF_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            FCHMOCPNCBFDefaultEntryHolder.defaultEntry);
+      }
+      return fCHMOCPNCBF_;
+    }
+    public int getFCHMOCPNCBFCount() {
+      return internalGetFCHMOCPNCBF().getMap().size();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+     */
+    @java.lang.Override
+    public boolean containsFCHMOCPNCBF(
+        int key) {
+
+      return internalGetFCHMOCPNCBF().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getFCHMOCPNCBFMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getFCHMOCPNCBF() {
+      return getFCHMOCPNCBFMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getFCHMOCPNCBFMap() {
+      return internalGetFCHMOCPNCBF().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+     */
+    @java.lang.Override
+    public int getFCHMOCPNCBFOrDefault(
+        int key,
+        int defaultValue) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetFCHMOCPNCBF().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+     */
+    @java.lang.Override
+    public int getFCHMOCPNCBFOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetFCHMOCPNCBF().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    public static final int NAME_CARD_ID_FIELD_NUMBER = 18;
+    private int nameCardId_ = 0;
+    /**
+     * <code>uint32 name_card_id = 18;</code>
+     * @return The nameCardId.
+     */
+    @java.lang.Override
+    public int getNameCardId() {
+      return nameCardId_;
     }
 
     public static final int _BEYOND_PROFILE_TAG_LIST_FIELD_NUMBER = 19;
@@ -506,73 +844,37 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return BeyondProfileTagList_.get(index);
     }
 
-    public static final int BLACKLIST_UID_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList blacklistUidList_ =
-        emptyIntList();
+    public static final int KCCBPJJMKBJ_FIELD_NUMBER = 20;
+    private int kCCBPJJMKBJ_ = 0;
     /**
-     * <code>repeated uint32 blacklist_uid_list = 14;</code>
-     * @return A list containing the blacklistUidList.
+     * <code>uint32 KCCBPJJMKBJ = 20;</code>
+     * @return The kCCBPJJMKBJ.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getBlacklistUidListList() {
-      return blacklistUidList_;
+    public int getKCCBPJJMKBJ() {
+      return kCCBPJJMKBJ_;
     }
-    /**
-     * <code>repeated uint32 blacklist_uid_list = 14;</code>
-     * @return The count of blacklistUidList.
-     */
-    public int getBlacklistUidListCount() {
-      return blacklistUidList_.size();
-    }
-    /**
-     * <code>repeated uint32 blacklist_uid_list = 14;</code>
-     * @param index The index of the element to return.
-     * @return The blacklistUidList at the given index.
-     */
-    public int getBlacklistUidList(int index) {
-      return blacklistUidList_.getInt(index);
-    }
-    private int blacklistUidListMemoizedSerializedSize = -1;
 
-    public static final int ONLINE_ID_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object onlineId_ = "";
+    public static final int DJMGOCONNMC_FIELD_NUMBER = 21;
+    private boolean dJMGOCONNMC_ = false;
     /**
-     * <code>string online_id = 12;</code>
-     * @return The onlineId.
+     * <code>bool DJMGOCONNMC = 21;</code>
+     * @return The dJMGOCONNMC.
      */
     @java.lang.Override
-    public java.lang.String getOnlineId() {
-      java.lang.Object ref = onlineId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        onlineId_ = s;
-        return s;
-      }
+    public boolean getDJMGOCONNMC() {
+      return dJMGOCONNMC_;
     }
+
+    public static final int _CREATOR_LEVEL_FIELD_NUMBER = 22;
+    private int CreatorLevel_ = 0;
     /**
-     * <code>string online_id = 12;</code>
-     * @return The bytes for onlineId.
+     * <code>uint32 _creator_level = 22;</code>
+     * @return The creatorLevel.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOnlineIdBytes() {
-      java.lang.Object ref = onlineId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        onlineId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public int getCreatorLevel() {
+      return CreatorLevel_;
     }
 
     public static final int PROFILE_PICTURE_FIELD_NUMBER = 23;
@@ -583,7 +885,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
      */
     @java.lang.Override
     public boolean hasProfilePicture() {
-      return ((bitField0_ & 0x00000001) != 0);
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <code>.ProfilePicture profile_picture = 23;</code>
@@ -601,343 +903,26 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return profilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : profilePicture_;
     }
 
-    public static final int GICOCGACHPF_FIELD_NUMBER = 17;
-    private static final class GICOCGACHPFDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, java.lang.Integer> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.BeyondPlayerSocialInfo.internal_static__BeyondPlayerSocialInfo_GICOCGACHPFEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0);
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> gICOCGACHPF_;
-    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetGICOCGACHPF() {
-      if (gICOCGACHPF_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            GICOCGACHPFDefaultEntryHolder.defaultEntry);
-      }
-      return gICOCGACHPF_;
-    }
-    public int getGICOCGACHPFCount() {
-      return internalGetGICOCGACHPF().getMap().size();
-    }
+    public static final int DIICIOAGNOK_FIELD_NUMBER = 24;
+    private int dIICIOAGNOK_ = 0;
     /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+     * <code>uint32 DIICIOAGNOK = 24;</code>
+     * @return The dIICIOAGNOK.
      */
     @java.lang.Override
-    public boolean containsGICOCGACHPF(
-        int key) {
-
-      return internalGetGICOCGACHPF().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getGICOCGACHPFMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getGICOCGACHPF() {
-      return getGICOCGACHPFMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getGICOCGACHPFMap() {
-      return internalGetGICOCGACHPF().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-     */
-    @java.lang.Override
-    public int getGICOCGACHPFOrDefault(
-        int key,
-        int defaultValue) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetGICOCGACHPF().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-     */
-    @java.lang.Override
-    public int getGICOCGACHPFOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetGICOCGACHPF().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
+    public int getDIICIOAGNOK() {
+      return dIICIOAGNOK_;
     }
 
-    public static final int _XBOX_GAMERTAG_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object XboxGamertag_ = "";
+    public static final int LCLNMBCHNPI_FIELD_NUMBER = 26;
+    private boolean lCLNMBCHNPI_ = false;
     /**
-     * <code>string _xbox_gamertag = 13;</code>
-     * @return The xboxGamertag.
+     * <code>bool LCLNMBCHNPI = 26;</code>
+     * @return The lCLNMBCHNPI.
      */
     @java.lang.Override
-    public java.lang.String getXboxGamertag() {
-      java.lang.Object ref = XboxGamertag_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        XboxGamertag_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string _xbox_gamertag = 13;</code>
-     * @return The bytes for xboxGamertag.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getXboxGamertagBytes() {
-      java.lang.Object ref = XboxGamertag_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        XboxGamertag_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int BJDNNEJJPOL_FIELD_NUMBER = 30;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bJDNNEJJPOL_ =
-        emptyIntList();
-    private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
-        emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> bJDNNEJJPOL_converter_ =
-            new com.google.protobuf.Internal.IntListAdapter.IntConverter<
-                emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>() {
-              public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType convert(int from) {
-                emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType result = emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType.forNumber(from);
-                return result == null ? emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType.UNRECOGNIZED : result;
-              }
-            };
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @return A list containing the bJDNNEJJPOL.
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getBJDNNEJJPOLList() {
-      return new com.google.protobuf.Internal.IntListAdapter<
-          emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(bJDNNEJJPOL_, bJDNNEJJPOL_converter_);
-    }
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @return The count of bJDNNEJJPOL.
-     */
-    @java.lang.Override
-    public int getBJDNNEJJPOLCount() {
-      return bJDNNEJJPOL_.size();
-    }
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @param index The index of the element to return.
-     * @return The bJDNNEJJPOL at the given index.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getBJDNNEJJPOL(int index) {
-      return bJDNNEJJPOL_converter_.convert(bJDNNEJJPOL_.getInt(index));
-    }
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @return A list containing the enum numeric values on the wire for bJDNNEJJPOL.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-    getBJDNNEJJPOLValueList() {
-      return bJDNNEJJPOL_;
-    }
-    /**
-     * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-     * @param index The index of the value to return.
-     * @return The enum numeric value on the wire of bJDNNEJJPOL at the given index.
-     */
-    @java.lang.Override
-    public int getBJDNNEJJPOLValue(int index) {
-      return bJDNNEJJPOL_.getInt(index);
-    }
-    private int bJDNNEJJPOLMemoizedSerializedSize;
-
-    public static final int _BEYOND_PROFILE_PICTURE_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture BeyondProfilePicture_;
-    /**
-     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-     * @return Whether the beyondProfilePicture field is set.
-     */
-    @java.lang.Override
-    public boolean hasBeyondProfilePicture() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-     * @return The beyondProfilePicture.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture getBeyondProfilePicture() {
-      return BeyondProfilePicture_ == null ? emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance() : BeyondProfilePicture_;
-    }
-    /**
-     * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder getBeyondProfilePictureOrBuilder() {
-      return BeyondProfilePicture_ == null ? emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance() : BeyondProfilePicture_;
-    }
-
-    public static final int SIGNATURE_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object signature_ = "";
-    /**
-     * <code>string signature = 5;</code>
-     * @return The signature.
-     */
-    @java.lang.Override
-    public java.lang.String getSignature() {
-      java.lang.Object ref = signature_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        signature_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string signature = 5;</code>
-     * @return The bytes for signature.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSignatureBytes() {
-      java.lang.Object ref = signature_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        signature_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int _TOTAL_SOCIAL_VALUE_FIELD_NUMBER = 9;
-    private int TotalSocialValue_ = 0;
-    /**
-     * <code>uint32 _total_social_value = 9;</code>
-     * @return The totalSocialValue.
-     */
-    @java.lang.Override
-    public int getTotalSocialValue() {
-      return TotalSocialValue_;
-    }
-
-    public static final int JDPDNEDNAIH_FIELD_NUMBER = 31;
-    private boolean jDPDNEDNAIH_ = false;
-    /**
-     * <code>bool JDPDNEDNAIH = 31;</code>
-     * @return The jDPDNEDNAIH.
-     */
-    @java.lang.Override
-    public boolean getJDPDNEDNAIH() {
-      return jDPDNEDNAIH_;
-    }
-
-    public static final int BOGAIKOCHGM_FIELD_NUMBER = 11;
-    private boolean bOGAIKOCHGM_ = false;
-    /**
-     * <code>bool BOGAIKOCHGM = 11;</code>
-     * @return The bOGAIKOCHGM.
-     */
-    @java.lang.Override
-    public boolean getBOGAIKOCHGM() {
-      return bOGAIKOCHGM_;
-    }
-
-    public static final int HEJPKFEHEAP_FIELD_NUMBER = 28;
-    private boolean hEJPKFEHEAP_ = false;
-    /**
-     * <code>bool HEJPKFEHEAP = 28;</code>
-     * @return The hEJPKFEHEAP.
-     */
-    @java.lang.Override
-    public boolean getHEJPKFEHEAP() {
-      return hEJPKFEHEAP_;
-    }
-
-    public static final int LDKHOKLNEBP_FIELD_NUMBER = 29;
-    private boolean lDKHOKLNEBP_ = false;
-    /**
-     * <code>bool LDKHOKLNEBP = 29;</code>
-     * @return The lDKHOKLNEBP.
-     */
-    @java.lang.Override
-    public boolean getLDKHOKLNEBP() {
-      return lDKHOKLNEBP_;
-    }
-
-    public static final int _TOTAL_ACHIEVEMENT_VALUE_FIELD_NUMBER = 8;
-    private int TotalAchievementValue_ = 0;
-    /**
-     * <code>uint32 _total_achievement_value = 8;</code>
-     * @return The totalAchievementValue.
-     */
-    @java.lang.Override
-    public int getTotalAchievementValue() {
-      return TotalAchievementValue_;
-    }
-
-    public static final int _CREATOR_LEVEL_FIELD_NUMBER = 22;
-    private int CreatorLevel_ = 0;
-    /**
-     * <code>uint32 _creator_level = 22;</code>
-     * @return The creatorLevel.
-     */
-    @java.lang.Override
-    public int getCreatorLevel() {
-      return CreatorLevel_;
-    }
-
-    public static final int _BEYOND_PLAYER_LEVEL_FIELD_NUMBER = 2;
-    private int BeyondPlayerLevel_ = 0;
-    /**
-     * <code>uint32 _beyond_player_level = 2;</code>
-     * @return The beyondPlayerLevel.
-     */
-    @java.lang.Override
-    public int getBeyondPlayerLevel() {
-      return BeyondPlayerLevel_;
-    }
-
-    public static final int NPLALIHOLIA_FIELD_NUMBER = 20;
-    private int nPLALIHOLIA_ = 0;
-    /**
-     * <code>uint32 NPLALIHOLIA = 20;</code>
-     * @return The nPLALIHOLIA.
-     */
-    @java.lang.Override
-    public int getNPLALIHOLIA() {
-      return nPLALIHOLIA_;
+    public boolean getLCLNMBCHNPI() {
+      return lCLNMBCHNPI_;
     }
 
     public static final int _IS_ALLOW_STRANGER_CHAT_FIELD_NUMBER = 27;
@@ -951,81 +936,96 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       return IsAllowStrangerChat_;
     }
 
-    public static final int AHMAALKFPOM_FIELD_NUMBER = 26;
-    private boolean aHMAALKFPOM_ = false;
+    public static final int ELPOMDIJMEO_FIELD_NUMBER = 28;
+    private boolean eLPOMDIJMEO_ = false;
     /**
-     * <code>bool AHMAALKFPOM = 26;</code>
-     * @return The aHMAALKFPOM.
+     * <code>bool ELPOMDIJMEO = 28;</code>
+     * @return The eLPOMDIJMEO.
      */
     @java.lang.Override
-    public boolean getAHMAALKFPOM() {
-      return aHMAALKFPOM_;
+    public boolean getELPOMDIJMEO() {
+      return eLPOMDIJMEO_;
     }
 
-    public static final int GPNGHCJDONG_FIELD_NUMBER = 21;
-    private boolean gPNGHCJDONG_ = false;
+    public static final int ADNLOELOIHA_FIELD_NUMBER = 29;
+    private boolean aDNLOELOIHA_ = false;
     /**
-     * <code>bool GPNGHCJDONG = 21;</code>
-     * @return The gPNGHCJDONG.
+     * <code>bool ADNLOELOIHA = 29;</code>
+     * @return The aDNLOELOIHA.
      */
     @java.lang.Override
-    public boolean getGPNGHCJDONG() {
-      return gPNGHCJDONG_;
+    public boolean getADNLOELOIHA() {
+      return aDNLOELOIHA_;
     }
 
-    public static final int NAME_CARD_ID_FIELD_NUMBER = 18;
-    private int nameCardId_ = 0;
+    public static final int MHNAJPOGEPB_FIELD_NUMBER = 30;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList mHNAJPOGEPB_ =
+        emptyIntList();
+    private static final     com.google.protobuf.Internal.IntListAdapter.IntConverter<
+        emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> mHNAJPOGEPB_converter_ =
+            new com.google.protobuf.Internal.IntListAdapter.IntConverter<
+                emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>() {
+              public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType convert(int from) {
+                emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType result = emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType.forNumber(from);
+                return result == null ? emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType.UNRECOGNIZED : result;
+              }
+            };
     /**
-     * <code>uint32 name_card_id = 18;</code>
-     * @return The nameCardId.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @return A list containing the mHNAJPOGEPB.
      */
     @java.lang.Override
-    public int getNameCardId() {
-      return nameCardId_;
+    public java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getMHNAJPOGEPBList() {
+      return new com.google.protobuf.Internal.IntListAdapter<
+          emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(mHNAJPOGEPB_, mHNAJPOGEPB_converter_);
     }
-
-    public static final int _TOTAL_FASHION_VALUE_FIELD_NUMBER = 16;
-    private int TotalFashionValue_ = 0;
     /**
-     * <code>uint32 _total_fashion_value = 16;</code>
-     * @return The totalFashionValue.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @return The count of mHNAJPOGEPB.
      */
     @java.lang.Override
-    public int getTotalFashionValue() {
-      return TotalFashionValue_;
+    public int getMHNAJPOGEPBCount() {
+      return mHNAJPOGEPB_.size();
     }
-
-    public static final int UID_FIELD_NUMBER = 1;
-    private int uid_ = 0;
     /**
-     * <code>uint32 uid = 1;</code>
-     * @return The uid.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @param index The index of the element to return.
+     * @return The mHNAJPOGEPB at the given index.
      */
     @java.lang.Override
-    public int getUid() {
-      return uid_;
+    public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getMHNAJPOGEPB(int index) {
+      return mHNAJPOGEPB_converter_.convert(mHNAJPOGEPB_.getInt(index));
     }
-
-    public static final int CDPHMHEIJAH_FIELD_NUMBER = 24;
-    private int cDPHMHEIJAH_ = 0;
     /**
-     * <code>uint32 CDPHMHEIJAH = 24;</code>
-     * @return The cDPHMHEIJAH.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @return A list containing the enum numeric values on the wire for mHNAJPOGEPB.
      */
     @java.lang.Override
-    public int getCDPHMHEIJAH() {
-      return cDPHMHEIJAH_;
+    public java.util.List<java.lang.Integer>
+    getMHNAJPOGEPBValueList() {
+      return mHNAJPOGEPB_;
     }
-
-    public static final int PLATFORM_TYPE_FIELD_NUMBER = 10;
-    private int platformType_ = 0;
     /**
-     * <code>uint32 platform_type = 10;</code>
-     * @return The platformType.
+     * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+     * @param index The index of the value to return.
+     * @return The enum numeric value on the wire of mHNAJPOGEPB at the given index.
      */
     @java.lang.Override
-    public int getPlatformType() {
-      return platformType_;
+    public int getMHNAJPOGEPBValue(int index) {
+      return mHNAJPOGEPB_.getInt(index);
+    }
+    private int mHNAJPOGEPBMemoizedSerializedSize;
+
+    public static final int MDKDDAEICBK_FIELD_NUMBER = 31;
+    private boolean mDKDDAEICBK_ = false;
+    /**
+     * <code>bool MDKDDAEICBK = 31;</code>
+     * @return The mDKDDAEICBK.
+     */
+    @java.lang.Override
+    public boolean getMDKDDAEICBK() {
+      return mDKDDAEICBK_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -1049,7 +1049,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       if (BeyondPlayerLevel_ != 0) {
         output.writeUInt32(2, BeyondPlayerLevel_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(3, getBeyondProfilePicture());
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
@@ -1058,17 +1058,17 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(signature_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 5, signature_);
       }
-      if (TotalAchievementValue_ != 0) {
-        output.writeUInt32(8, TotalAchievementValue_);
+      if (iBGEKGHHPKG_ != 0) {
+        output.writeUInt32(8, iBGEKGHHPKG_);
       }
-      if (TotalSocialValue_ != 0) {
-        output.writeUInt32(9, TotalSocialValue_);
+      if (pNGMJMEMIBB_ != 0) {
+        output.writeUInt32(9, pNGMJMEMIBB_);
       }
       if (platformType_ != 0) {
         output.writeUInt32(10, platformType_);
       }
-      if (bOGAIKOCHGM_ != false) {
-        output.writeBool(11, bOGAIKOCHGM_);
+      if (cKPNCLCACMI_ != false) {
+        output.writeBool(11, cKPNCLCACMI_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 12, onlineId_);
@@ -1092,8 +1092,8 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
-          internalGetGICOCGACHPF(),
-          GICOCGACHPFDefaultEntryHolder.defaultEntry,
+          internalGetFCHMOCPNCBF(),
+          FCHMOCPNCBFDefaultEntryHolder.defaultEntry,
           17);
       if (nameCardId_ != 0) {
         output.writeUInt32(18, nameCardId_);
@@ -1101,42 +1101,42 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       for (int i = 0; i < BeyondProfileTagList_.size(); i++) {
         output.writeMessage(19, BeyondProfileTagList_.get(i));
       }
-      if (nPLALIHOLIA_ != 0) {
-        output.writeUInt32(20, nPLALIHOLIA_);
+      if (kCCBPJJMKBJ_ != 0) {
+        output.writeUInt32(20, kCCBPJJMKBJ_);
       }
-      if (gPNGHCJDONG_ != false) {
-        output.writeBool(21, gPNGHCJDONG_);
+      if (dJMGOCONNMC_ != false) {
+        output.writeBool(21, dJMGOCONNMC_);
       }
       if (CreatorLevel_ != 0) {
         output.writeUInt32(22, CreatorLevel_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(23, getProfilePicture());
       }
-      if (cDPHMHEIJAH_ != 0) {
-        output.writeUInt32(24, cDPHMHEIJAH_);
+      if (dIICIOAGNOK_ != 0) {
+        output.writeUInt32(24, dIICIOAGNOK_);
       }
-      if (aHMAALKFPOM_ != false) {
-        output.writeBool(26, aHMAALKFPOM_);
+      if (lCLNMBCHNPI_ != false) {
+        output.writeBool(26, lCLNMBCHNPI_);
       }
       if (IsAllowStrangerChat_ != false) {
         output.writeBool(27, IsAllowStrangerChat_);
       }
-      if (hEJPKFEHEAP_ != false) {
-        output.writeBool(28, hEJPKFEHEAP_);
+      if (eLPOMDIJMEO_ != false) {
+        output.writeBool(28, eLPOMDIJMEO_);
       }
-      if (lDKHOKLNEBP_ != false) {
-        output.writeBool(29, lDKHOKLNEBP_);
+      if (aDNLOELOIHA_ != false) {
+        output.writeBool(29, aDNLOELOIHA_);
       }
-      if (getBJDNNEJJPOLList().size() > 0) {
+      if (getMHNAJPOGEPBList().size() > 0) {
         output.writeUInt32NoTag(242);
-        output.writeUInt32NoTag(bJDNNEJJPOLMemoizedSerializedSize);
+        output.writeUInt32NoTag(mHNAJPOGEPBMemoizedSerializedSize);
       }
-      for (int i = 0; i < bJDNNEJJPOL_.size(); i++) {
-        output.writeEnumNoTag(bJDNNEJJPOL_.getInt(i));
+      for (int i = 0; i < mHNAJPOGEPB_.size(); i++) {
+        output.writeEnumNoTag(mHNAJPOGEPB_.getInt(i));
       }
-      if (jDPDNEDNAIH_ != false) {
-        output.writeBool(31, jDPDNEDNAIH_);
+      if (mDKDDAEICBK_ != false) {
+        output.writeBool(31, mDKDDAEICBK_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -1150,7 +1150,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, BeyondPlayerLevel_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getBeyondProfilePicture());
       }
@@ -1160,21 +1160,21 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(signature_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(5, signature_);
       }
-      if (TotalAchievementValue_ != 0) {
+      if (iBGEKGHHPKG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, TotalAchievementValue_);
+          .computeUInt32Size(8, iBGEKGHHPKG_);
       }
-      if (TotalSocialValue_ != 0) {
+      if (pNGMJMEMIBB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, TotalSocialValue_);
+          .computeUInt32Size(9, pNGMJMEMIBB_);
       }
       if (platformType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, platformType_);
       }
-      if (bOGAIKOCHGM_ != false) {
+      if (cKPNCLCACMI_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, bOGAIKOCHGM_);
+          .computeBoolSize(11, cKPNCLCACMI_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(12, onlineId_);
@@ -1204,14 +1204,14 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
           .computeUInt32Size(16, TotalFashionValue_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetGICOCGACHPF().getMap().entrySet()) {
+           : internalGetFCHMOCPNCBF().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        gICOCGACHPF__ = GICOCGACHPFDefaultEntryHolder.defaultEntry.newBuilderForType()
+        fCHMOCPNCBF__ = FCHMOCPNCBFDefaultEntryHolder.defaultEntry.newBuilderForType()
             .setKey(entry.getKey())
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(17, gICOCGACHPF__);
+            .computeMessageSize(17, fCHMOCPNCBF__);
       }
       if (nameCardId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -1226,57 +1226,57 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
             }
             size += 2 * count;
           }
-      if (nPLALIHOLIA_ != 0) {
+      if (kCCBPJJMKBJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20, nPLALIHOLIA_);
+          .computeUInt32Size(20, kCCBPJJMKBJ_);
       }
-      if (gPNGHCJDONG_ != false) {
+      if (dJMGOCONNMC_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(21, gPNGHCJDONG_);
+          .computeBoolSize(21, dJMGOCONNMC_);
       }
       if (CreatorLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(22, CreatorLevel_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(23, getProfilePicture());
       }
-      if (cDPHMHEIJAH_ != 0) {
+      if (dIICIOAGNOK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(24, cDPHMHEIJAH_);
+          .computeUInt32Size(24, dIICIOAGNOK_);
       }
-      if (aHMAALKFPOM_ != false) {
+      if (lCLNMBCHNPI_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(26, aHMAALKFPOM_);
+          .computeBoolSize(26, lCLNMBCHNPI_);
       }
       if (IsAllowStrangerChat_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(27, IsAllowStrangerChat_);
       }
-      if (hEJPKFEHEAP_ != false) {
+      if (eLPOMDIJMEO_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(28, hEJPKFEHEAP_);
+          .computeBoolSize(28, eLPOMDIJMEO_);
       }
-      if (lDKHOKLNEBP_ != false) {
+      if (aDNLOELOIHA_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(29, lDKHOKLNEBP_);
+          .computeBoolSize(29, aDNLOELOIHA_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < bJDNNEJJPOL_.size(); i++) {
+        for (int i = 0; i < mHNAJPOGEPB_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeEnumSizeNoTag(bJDNNEJJPOL_.getInt(i));
+            .computeEnumSizeNoTag(mHNAJPOGEPB_.getInt(i));
         }
         size += dataSize;
-        if (!getBJDNNEJJPOLList().isEmpty()) {  size += 2;
+        if (!getMHNAJPOGEPBList().isEmpty()) {  size += 2;
           size += com.google.protobuf.CodedOutputStream
             .computeUInt32SizeNoTag(dataSize);
-        }bJDNNEJJPOLMemoizedSerializedSize = dataSize;
+        }mHNAJPOGEPBMemoizedSerializedSize = dataSize;
       }
-      if (jDPDNEDNAIH_ != false) {
+      if (mDKDDAEICBK_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(31, jDPDNEDNAIH_);
+          .computeBoolSize(31, mDKDDAEICBK_);
       }
       return size;
     }
@@ -1302,67 +1302,67 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.BeyondPlayerSocialInfo._BeyondPlayerSocialInfo other = (emu.grasscutter.net.proto.BeyondPlayerSocialInfo._BeyondPlayerSocialInfo) obj;
 
-      if (!getXuid()
-          .equals(other.getXuid())) return false;
-      if (!getNickname()
-          .equals(other.getNickname())) return false;
-      if (!getBeyondProfileTagListList()
-          .equals(other.getBeyondProfileTagListList())) return false;
-      if (!getBlacklistUidListList()
-          .equals(other.getBlacklistUidListList())) return false;
-      if (!getOnlineId()
-          .equals(other.getOnlineId())) return false;
-      if (hasProfilePicture() != other.hasProfilePicture()) return false;
-      if (hasProfilePicture()) {
-        if (!getProfilePicture()
-            .equals(other.getProfilePicture())) return false;
-      }
-      if (!internalGetGICOCGACHPF().equals(
-          other.internalGetGICOCGACHPF())) return false;
-      if (!getXboxGamertag()
-          .equals(other.getXboxGamertag())) return false;
-      if (!bJDNNEJJPOL_.equals(other.bJDNNEJJPOL_)) return false;
+      if (getUid()
+          != other.getUid()) return false;
+      if (getBeyondPlayerLevel()
+          != other.getBeyondPlayerLevel()) return false;
       if (hasBeyondProfilePicture() != other.hasBeyondProfilePicture()) return false;
       if (hasBeyondProfilePicture()) {
         if (!getBeyondProfilePicture()
             .equals(other.getBeyondProfilePicture())) return false;
       }
+      if (!getNickname()
+          .equals(other.getNickname())) return false;
       if (!getSignature()
           .equals(other.getSignature())) return false;
-      if (getTotalSocialValue()
-          != other.getTotalSocialValue()) return false;
-      if (getJDPDNEDNAIH()
-          != other.getJDPDNEDNAIH()) return false;
-      if (getBOGAIKOCHGM()
-          != other.getBOGAIKOCHGM()) return false;
-      if (getHEJPKFEHEAP()
-          != other.getHEJPKFEHEAP()) return false;
-      if (getLDKHOKLNEBP()
-          != other.getLDKHOKLNEBP()) return false;
-      if (getTotalAchievementValue()
-          != other.getTotalAchievementValue()) return false;
-      if (getCreatorLevel()
-          != other.getCreatorLevel()) return false;
-      if (getBeyondPlayerLevel()
-          != other.getBeyondPlayerLevel()) return false;
-      if (getNPLALIHOLIA()
-          != other.getNPLALIHOLIA()) return false;
-      if (getIsAllowStrangerChat()
-          != other.getIsAllowStrangerChat()) return false;
-      if (getAHMAALKFPOM()
-          != other.getAHMAALKFPOM()) return false;
-      if (getGPNGHCJDONG()
-          != other.getGPNGHCJDONG()) return false;
-      if (getNameCardId()
-          != other.getNameCardId()) return false;
-      if (getTotalFashionValue()
-          != other.getTotalFashionValue()) return false;
-      if (getUid()
-          != other.getUid()) return false;
-      if (getCDPHMHEIJAH()
-          != other.getCDPHMHEIJAH()) return false;
+      if (getIBGEKGHHPKG()
+          != other.getIBGEKGHHPKG()) return false;
+      if (getPNGMJMEMIBB()
+          != other.getPNGMJMEMIBB()) return false;
       if (getPlatformType()
           != other.getPlatformType()) return false;
+      if (getCKPNCLCACMI()
+          != other.getCKPNCLCACMI()) return false;
+      if (!getOnlineId()
+          .equals(other.getOnlineId())) return false;
+      if (!getXboxGamertag()
+          .equals(other.getXboxGamertag())) return false;
+      if (!getBlacklistUidListList()
+          .equals(other.getBlacklistUidListList())) return false;
+      if (!getXuid()
+          .equals(other.getXuid())) return false;
+      if (getTotalFashionValue()
+          != other.getTotalFashionValue()) return false;
+      if (!internalGetFCHMOCPNCBF().equals(
+          other.internalGetFCHMOCPNCBF())) return false;
+      if (getNameCardId()
+          != other.getNameCardId()) return false;
+      if (!getBeyondProfileTagListList()
+          .equals(other.getBeyondProfileTagListList())) return false;
+      if (getKCCBPJJMKBJ()
+          != other.getKCCBPJJMKBJ()) return false;
+      if (getDJMGOCONNMC()
+          != other.getDJMGOCONNMC()) return false;
+      if (getCreatorLevel()
+          != other.getCreatorLevel()) return false;
+      if (hasProfilePicture() != other.hasProfilePicture()) return false;
+      if (hasProfilePicture()) {
+        if (!getProfilePicture()
+            .equals(other.getProfilePicture())) return false;
+      }
+      if (getDIICIOAGNOK()
+          != other.getDIICIOAGNOK()) return false;
+      if (getLCLNMBCHNPI()
+          != other.getLCLNMBCHNPI()) return false;
+      if (getIsAllowStrangerChat()
+          != other.getIsAllowStrangerChat()) return false;
+      if (getELPOMDIJMEO()
+          != other.getELPOMDIJMEO()) return false;
+      if (getADNLOELOIHA()
+          != other.getADNLOELOIHA()) return false;
+      if (!mHNAJPOGEPB_.equals(other.mHNAJPOGEPB_)) return false;
+      if (getMDKDDAEICBK()
+          != other.getMDKDDAEICBK()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1374,81 +1374,81 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + _XUID_FIELD_NUMBER;
-      hash = (53 * hash) + getXuid().hashCode();
-      hash = (37 * hash) + NICKNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getNickname().hashCode();
-      if (getBeyondProfileTagListCount() > 0) {
-        hash = (37 * hash) + _BEYOND_PROFILE_TAG_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getBeyondProfileTagListList().hashCode();
-      }
-      if (getBlacklistUidListCount() > 0) {
-        hash = (37 * hash) + BLACKLIST_UID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getBlacklistUidListList().hashCode();
-      }
-      hash = (37 * hash) + ONLINE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getOnlineId().hashCode();
-      if (hasProfilePicture()) {
-        hash = (37 * hash) + PROFILE_PICTURE_FIELD_NUMBER;
-        hash = (53 * hash) + getProfilePicture().hashCode();
-      }
-      if (!internalGetGICOCGACHPF().getMap().isEmpty()) {
-        hash = (37 * hash) + GICOCGACHPF_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetGICOCGACHPF().hashCode();
-      }
-      hash = (37 * hash) + _XBOX_GAMERTAG_FIELD_NUMBER;
-      hash = (53 * hash) + getXboxGamertag().hashCode();
-      if (getBJDNNEJJPOLCount() > 0) {
-        hash = (37 * hash) + BJDNNEJJPOL_FIELD_NUMBER;
-        hash = (53 * hash) + bJDNNEJJPOL_.hashCode();
-      }
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
+      hash = (37 * hash) + _BEYOND_PLAYER_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondPlayerLevel();
       if (hasBeyondProfilePicture()) {
         hash = (37 * hash) + _BEYOND_PROFILE_PICTURE_FIELD_NUMBER;
         hash = (53 * hash) + getBeyondProfilePicture().hashCode();
       }
+      hash = (37 * hash) + NICKNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getNickname().hashCode();
       hash = (37 * hash) + SIGNATURE_FIELD_NUMBER;
       hash = (53 * hash) + getSignature().hashCode();
-      hash = (37 * hash) + _TOTAL_SOCIAL_VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalSocialValue();
-      hash = (37 * hash) + JDPDNEDNAIH_FIELD_NUMBER;
+      hash = (37 * hash) + IBGEKGHHPKG_FIELD_NUMBER;
+      hash = (53 * hash) + getIBGEKGHHPKG();
+      hash = (37 * hash) + PNGMJMEMIBB_FIELD_NUMBER;
+      hash = (53 * hash) + getPNGMJMEMIBB();
+      hash = (37 * hash) + PLATFORM_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getPlatformType();
+      hash = (37 * hash) + CKPNCLCACMI_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJDPDNEDNAIH());
-      hash = (37 * hash) + BOGAIKOCHGM_FIELD_NUMBER;
+          getCKPNCLCACMI());
+      hash = (37 * hash) + ONLINE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOnlineId().hashCode();
+      hash = (37 * hash) + _XBOX_GAMERTAG_FIELD_NUMBER;
+      hash = (53 * hash) + getXboxGamertag().hashCode();
+      if (getBlacklistUidListCount() > 0) {
+        hash = (37 * hash) + BLACKLIST_UID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getBlacklistUidListList().hashCode();
+      }
+      hash = (37 * hash) + _XUID_FIELD_NUMBER;
+      hash = (53 * hash) + getXuid().hashCode();
+      hash = (37 * hash) + _TOTAL_FASHION_VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalFashionValue();
+      if (!internalGetFCHMOCPNCBF().getMap().isEmpty()) {
+        hash = (37 * hash) + FCHMOCPNCBF_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetFCHMOCPNCBF().hashCode();
+      }
+      hash = (37 * hash) + NAME_CARD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getNameCardId();
+      if (getBeyondProfileTagListCount() > 0) {
+        hash = (37 * hash) + _BEYOND_PROFILE_TAG_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getBeyondProfileTagListList().hashCode();
+      }
+      hash = (37 * hash) + KCCBPJJMKBJ_FIELD_NUMBER;
+      hash = (53 * hash) + getKCCBPJJMKBJ();
+      hash = (37 * hash) + DJMGOCONNMC_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getBOGAIKOCHGM());
-      hash = (37 * hash) + HEJPKFEHEAP_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getHEJPKFEHEAP());
-      hash = (37 * hash) + LDKHOKLNEBP_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLDKHOKLNEBP());
-      hash = (37 * hash) + _TOTAL_ACHIEVEMENT_VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalAchievementValue();
+          getDJMGOCONNMC());
       hash = (37 * hash) + _CREATOR_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getCreatorLevel();
-      hash = (37 * hash) + _BEYOND_PLAYER_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getBeyondPlayerLevel();
-      hash = (37 * hash) + NPLALIHOLIA_FIELD_NUMBER;
-      hash = (53 * hash) + getNPLALIHOLIA();
+      if (hasProfilePicture()) {
+        hash = (37 * hash) + PROFILE_PICTURE_FIELD_NUMBER;
+        hash = (53 * hash) + getProfilePicture().hashCode();
+      }
+      hash = (37 * hash) + DIICIOAGNOK_FIELD_NUMBER;
+      hash = (53 * hash) + getDIICIOAGNOK();
+      hash = (37 * hash) + LCLNMBCHNPI_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getLCLNMBCHNPI());
       hash = (37 * hash) + _IS_ALLOW_STRANGER_CHAT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsAllowStrangerChat());
-      hash = (37 * hash) + AHMAALKFPOM_FIELD_NUMBER;
+      hash = (37 * hash) + ELPOMDIJMEO_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getAHMAALKFPOM());
-      hash = (37 * hash) + GPNGHCJDONG_FIELD_NUMBER;
+          getELPOMDIJMEO());
+      hash = (37 * hash) + ADNLOELOIHA_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getGPNGHCJDONG());
-      hash = (37 * hash) + NAME_CARD_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getNameCardId();
-      hash = (37 * hash) + _TOTAL_FASHION_VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalFashionValue();
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
-      hash = (37 * hash) + CDPHMHEIJAH_FIELD_NUMBER;
-      hash = (53 * hash) + getCDPHMHEIJAH();
-      hash = (37 * hash) + PLATFORM_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getPlatformType();
+          getADNLOELOIHA());
+      if (getMHNAJPOGEPBCount() > 0) {
+        hash = (37 * hash) + MHNAJPOGEPB_FIELD_NUMBER;
+        hash = (53 * hash) + mHNAJPOGEPB_.hashCode();
+      }
+      hash = (37 * hash) + MDKDDAEICBK_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getMDKDDAEICBK());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1563,7 +1563,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
           int number) {
         switch (number) {
           case 17:
-            return internalGetGICOCGACHPF();
+            return internalGetFCHMOCPNCBF();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -1574,7 +1574,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
           int number) {
         switch (number) {
           case 17:
-            return internalGetMutableGICOCGACHPF();
+            return internalGetMutableFCHMOCPNCBF();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -1601,57 +1601,57 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
+          internalGetBeyondProfilePictureFieldBuilder();
           internalGetBeyondProfileTagListFieldBuilder();
           internalGetProfilePictureFieldBuilder();
-          internalGetBeyondProfilePictureFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        Xuid_ = "";
+        uid_ = 0;
+        BeyondPlayerLevel_ = 0;
+        BeyondProfilePicture_ = null;
+        if (BeyondProfilePictureBuilder_ != null) {
+          BeyondProfilePictureBuilder_.dispose();
+          BeyondProfilePictureBuilder_ = null;
+        }
         nickname_ = "";
+        signature_ = "";
+        iBGEKGHHPKG_ = 0;
+        pNGMJMEMIBB_ = 0;
+        platformType_ = 0;
+        cKPNCLCACMI_ = false;
+        onlineId_ = "";
+        XboxGamertag_ = "";
+        blacklistUidList_ = emptyIntList();
+        Xuid_ = "";
+        TotalFashionValue_ = 0;
+        internalGetMutableFCHMOCPNCBF().clear();
+        nameCardId_ = 0;
         if (BeyondProfileTagListBuilder_ == null) {
           BeyondProfileTagList_ = java.util.Collections.emptyList();
         } else {
           BeyondProfileTagList_ = null;
           BeyondProfileTagListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        blacklistUidList_ = emptyIntList();
-        onlineId_ = "";
+        bitField0_ = (bitField0_ & ~0x00010000);
+        kCCBPJJMKBJ_ = 0;
+        dJMGOCONNMC_ = false;
+        CreatorLevel_ = 0;
         profilePicture_ = null;
         if (profilePictureBuilder_ != null) {
           profilePictureBuilder_.dispose();
           profilePictureBuilder_ = null;
         }
-        internalGetMutableGICOCGACHPF().clear();
-        XboxGamertag_ = "";
-        bJDNNEJJPOL_ = emptyIntList();
-        BeyondProfilePicture_ = null;
-        if (BeyondProfilePictureBuilder_ != null) {
-          BeyondProfilePictureBuilder_.dispose();
-          BeyondProfilePictureBuilder_ = null;
-        }
-        signature_ = "";
-        TotalSocialValue_ = 0;
-        jDPDNEDNAIH_ = false;
-        bOGAIKOCHGM_ = false;
-        hEJPKFEHEAP_ = false;
-        lDKHOKLNEBP_ = false;
-        TotalAchievementValue_ = 0;
-        CreatorLevel_ = 0;
-        BeyondPlayerLevel_ = 0;
-        nPLALIHOLIA_ = 0;
+        dIICIOAGNOK_ = 0;
+        lCLNMBCHNPI_ = false;
         IsAllowStrangerChat_ = false;
-        aHMAALKFPOM_ = false;
-        gPNGHCJDONG_ = false;
-        nameCardId_ = 0;
-        TotalFashionValue_ = 0;
-        uid_ = 0;
-        cDPHMHEIJAH_ = 0;
-        platformType_ = 0;
+        eLPOMDIJMEO_ = false;
+        aDNLOELOIHA_ = false;
+        mHNAJPOGEPB_ = emptyIntList();
+        mDKDDAEICBK_ = false;
         return this;
       }
 
@@ -1686,9 +1686,9 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondPlayerSocialInfo._BeyondPlayerSocialInfo result) {
         if (BeyondProfileTagListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00010000) != 0)) {
             BeyondProfileTagList_ = java.util.Collections.unmodifiableList(BeyondProfileTagList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00010000);
           }
           result.BeyondProfileTagList_ = BeyondProfileTagList_;
         } else {
@@ -1699,95 +1699,95 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.BeyondPlayerSocialInfo._BeyondPlayerSocialInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.Xuid_ = Xuid_;
+          result.uid_ = uid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.nickname_ = nickname_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          blacklistUidList_.makeImmutable();
-          result.blacklistUidList_ = blacklistUidList_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.onlineId_ = onlineId_;
+          result.BeyondPlayerLevel_ = BeyondPlayerLevel_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.profilePicture_ = profilePictureBuilder_ == null
-              ? profilePicture_
-              : profilePictureBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.gICOCGACHPF_ = internalGetGICOCGACHPF();
-          result.gICOCGACHPF_.makeImmutable();
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.XboxGamertag_ = XboxGamertag_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          bJDNNEJJPOL_.makeImmutable();
-          result.bJDNNEJJPOL_ = bJDNNEJJPOL_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.BeyondProfilePicture_ = BeyondProfilePictureBuilder_ == null
               ? BeyondProfilePicture_
               : BeyondProfilePictureBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.nickname_ = nickname_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.signature_ = signature_;
         }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.iBGEKGHHPKG_ = iBGEKGHHPKG_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.pNGMJMEMIBB_ = pNGMJMEMIBB_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.platformType_ = platformType_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.cKPNCLCACMI_ = cKPNCLCACMI_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.onlineId_ = onlineId_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.XboxGamertag_ = XboxGamertag_;
+        }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.TotalSocialValue_ = TotalSocialValue_;
+          blacklistUidList_.makeImmutable();
+          result.blacklistUidList_ = blacklistUidList_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.jDPDNEDNAIH_ = jDPDNEDNAIH_;
+          result.Xuid_ = Xuid_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.bOGAIKOCHGM_ = bOGAIKOCHGM_;
-        }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.hEJPKFEHEAP_ = hEJPKFEHEAP_;
-        }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.lDKHOKLNEBP_ = lDKHOKLNEBP_;
-        }
-        if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.TotalAchievementValue_ = TotalAchievementValue_;
-        }
-        if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.CreatorLevel_ = CreatorLevel_;
-        }
-        if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.BeyondPlayerLevel_ = BeyondPlayerLevel_;
-        }
-        if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.nPLALIHOLIA_ = nPLALIHOLIA_;
-        }
-        if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.IsAllowStrangerChat_ = IsAllowStrangerChat_;
-        }
-        if (((from_bitField0_ & 0x00200000) != 0)) {
-          result.aHMAALKFPOM_ = aHMAALKFPOM_;
-        }
-        if (((from_bitField0_ & 0x00400000) != 0)) {
-          result.gPNGHCJDONG_ = gPNGHCJDONG_;
-        }
-        if (((from_bitField0_ & 0x00800000) != 0)) {
-          result.nameCardId_ = nameCardId_;
-        }
-        if (((from_bitField0_ & 0x01000000) != 0)) {
           result.TotalFashionValue_ = TotalFashionValue_;
         }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.fCHMOCPNCBF_ = internalGetFCHMOCPNCBF();
+          result.fCHMOCPNCBF_.makeImmutable();
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.nameCardId_ = nameCardId_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.kCCBPJJMKBJ_ = kCCBPJJMKBJ_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          result.dJMGOCONNMC_ = dJMGOCONNMC_;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.CreatorLevel_ = CreatorLevel_;
+        }
+        if (((from_bitField0_ & 0x00100000) != 0)) {
+          result.profilePicture_ = profilePictureBuilder_ == null
+              ? profilePicture_
+              : profilePictureBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00200000) != 0)) {
+          result.dIICIOAGNOK_ = dIICIOAGNOK_;
+        }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
+          result.lCLNMBCHNPI_ = lCLNMBCHNPI_;
+        }
+        if (((from_bitField0_ & 0x00800000) != 0)) {
+          result.IsAllowStrangerChat_ = IsAllowStrangerChat_;
+        }
+        if (((from_bitField0_ & 0x01000000) != 0)) {
+          result.eLPOMDIJMEO_ = eLPOMDIJMEO_;
+        }
         if (((from_bitField0_ & 0x02000000) != 0)) {
-          result.uid_ = uid_;
+          result.aDNLOELOIHA_ = aDNLOELOIHA_;
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {
-          result.cDPHMHEIJAH_ = cDPHMHEIJAH_;
+          mHNAJPOGEPB_.makeImmutable();
+          result.mHNAJPOGEPB_ = mHNAJPOGEPB_;
         }
         if (((from_bitField0_ & 0x08000000) != 0)) {
-          result.platformType_ = platformType_;
+          result.mDKDDAEICBK_ = mDKDDAEICBK_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1804,21 +1804,77 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondPlayerSocialInfo._BeyondPlayerSocialInfo other) {
         if (other == emu.grasscutter.net.proto.BeyondPlayerSocialInfo._BeyondPlayerSocialInfo.getDefaultInstance()) return this;
-        if (!other.getXuid().isEmpty()) {
-          Xuid_ = other.Xuid_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getUid() != 0) {
+          setUid(other.getUid());
+        }
+        if (other.getBeyondPlayerLevel() != 0) {
+          setBeyondPlayerLevel(other.getBeyondPlayerLevel());
+        }
+        if (other.hasBeyondProfilePicture()) {
+          mergeBeyondProfilePicture(other.getBeyondProfilePicture());
         }
         if (!other.getNickname().isEmpty()) {
           nickname_ = other.nickname_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000008;
           onChanged();
+        }
+        if (!other.getSignature().isEmpty()) {
+          signature_ = other.signature_;
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        if (other.getIBGEKGHHPKG() != 0) {
+          setIBGEKGHHPKG(other.getIBGEKGHHPKG());
+        }
+        if (other.getPNGMJMEMIBB() != 0) {
+          setPNGMJMEMIBB(other.getPNGMJMEMIBB());
+        }
+        if (other.getPlatformType() != 0) {
+          setPlatformType(other.getPlatformType());
+        }
+        if (other.getCKPNCLCACMI() != false) {
+          setCKPNCLCACMI(other.getCKPNCLCACMI());
+        }
+        if (!other.getOnlineId().isEmpty()) {
+          onlineId_ = other.onlineId_;
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        if (!other.getXboxGamertag().isEmpty()) {
+          XboxGamertag_ = other.XboxGamertag_;
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        if (!other.blacklistUidList_.isEmpty()) {
+          if (blacklistUidList_.isEmpty()) {
+            blacklistUidList_ = other.blacklistUidList_;
+            blacklistUidList_.makeImmutable();
+            bitField0_ |= 0x00000800;
+          } else {
+            ensureBlacklistUidListIsMutable();
+            blacklistUidList_.addAll(other.blacklistUidList_);
+          }
+          onChanged();
+        }
+        if (!other.getXuid().isEmpty()) {
+          Xuid_ = other.Xuid_;
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        if (other.getTotalFashionValue() != 0) {
+          setTotalFashionValue(other.getTotalFashionValue());
+        }
+        internalGetMutableFCHMOCPNCBF().mergeFrom(
+            other.internalGetFCHMOCPNCBF());
+        bitField0_ |= 0x00004000;
+        if (other.getNameCardId() != 0) {
+          setNameCardId(other.getNameCardId());
         }
         if (BeyondProfileTagListBuilder_ == null) {
           if (!other.BeyondProfileTagList_.isEmpty()) {
             if (BeyondProfileTagList_.isEmpty()) {
               BeyondProfileTagList_ = other.BeyondProfileTagList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00010000);
             } else {
               ensureBeyondProfileTagListIsMutable();
               BeyondProfileTagList_.addAll(other.BeyondProfileTagList_);
@@ -1831,7 +1887,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
               BeyondProfileTagListBuilder_.dispose();
               BeyondProfileTagListBuilder_ = null;
               BeyondProfileTagList_ = other.BeyondProfileTagList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00010000);
               BeyondProfileTagListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetBeyondProfileTagListFieldBuilder() : null;
@@ -1840,102 +1896,46 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
             }
           }
         }
-        if (!other.blacklistUidList_.isEmpty()) {
-          if (blacklistUidList_.isEmpty()) {
-            blacklistUidList_ = other.blacklistUidList_;
-            blacklistUidList_.makeImmutable();
-            bitField0_ |= 0x00000008;
-          } else {
-            ensureBlacklistUidListIsMutable();
-            blacklistUidList_.addAll(other.blacklistUidList_);
-          }
-          onChanged();
+        if (other.getKCCBPJJMKBJ() != 0) {
+          setKCCBPJJMKBJ(other.getKCCBPJJMKBJ());
         }
-        if (!other.getOnlineId().isEmpty()) {
-          onlineId_ = other.onlineId_;
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
-        if (other.hasProfilePicture()) {
-          mergeProfilePicture(other.getProfilePicture());
-        }
-        internalGetMutableGICOCGACHPF().mergeFrom(
-            other.internalGetGICOCGACHPF());
-        bitField0_ |= 0x00000040;
-        if (!other.getXboxGamertag().isEmpty()) {
-          XboxGamertag_ = other.XboxGamertag_;
-          bitField0_ |= 0x00000080;
-          onChanged();
-        }
-        if (!other.bJDNNEJJPOL_.isEmpty()) {
-          if (bJDNNEJJPOL_.isEmpty()) {
-            bJDNNEJJPOL_ = other.bJDNNEJJPOL_;
-            bJDNNEJJPOL_.makeImmutable();
-            bitField0_ |= 0x00000100;
-          } else {
-            ensureBJDNNEJJPOLIsMutable();
-            bJDNNEJJPOL_.addAll(other.bJDNNEJJPOL_);
-          }
-          onChanged();
-        }
-        if (other.hasBeyondProfilePicture()) {
-          mergeBeyondProfilePicture(other.getBeyondProfilePicture());
-        }
-        if (!other.getSignature().isEmpty()) {
-          signature_ = other.signature_;
-          bitField0_ |= 0x00000400;
-          onChanged();
-        }
-        if (other.getTotalSocialValue() != 0) {
-          setTotalSocialValue(other.getTotalSocialValue());
-        }
-        if (other.getJDPDNEDNAIH() != false) {
-          setJDPDNEDNAIH(other.getJDPDNEDNAIH());
-        }
-        if (other.getBOGAIKOCHGM() != false) {
-          setBOGAIKOCHGM(other.getBOGAIKOCHGM());
-        }
-        if (other.getHEJPKFEHEAP() != false) {
-          setHEJPKFEHEAP(other.getHEJPKFEHEAP());
-        }
-        if (other.getLDKHOKLNEBP() != false) {
-          setLDKHOKLNEBP(other.getLDKHOKLNEBP());
-        }
-        if (other.getTotalAchievementValue() != 0) {
-          setTotalAchievementValue(other.getTotalAchievementValue());
+        if (other.getDJMGOCONNMC() != false) {
+          setDJMGOCONNMC(other.getDJMGOCONNMC());
         }
         if (other.getCreatorLevel() != 0) {
           setCreatorLevel(other.getCreatorLevel());
         }
-        if (other.getBeyondPlayerLevel() != 0) {
-          setBeyondPlayerLevel(other.getBeyondPlayerLevel());
+        if (other.hasProfilePicture()) {
+          mergeProfilePicture(other.getProfilePicture());
         }
-        if (other.getNPLALIHOLIA() != 0) {
-          setNPLALIHOLIA(other.getNPLALIHOLIA());
+        if (other.getDIICIOAGNOK() != 0) {
+          setDIICIOAGNOK(other.getDIICIOAGNOK());
+        }
+        if (other.getLCLNMBCHNPI() != false) {
+          setLCLNMBCHNPI(other.getLCLNMBCHNPI());
         }
         if (other.getIsAllowStrangerChat() != false) {
           setIsAllowStrangerChat(other.getIsAllowStrangerChat());
         }
-        if (other.getAHMAALKFPOM() != false) {
-          setAHMAALKFPOM(other.getAHMAALKFPOM());
+        if (other.getELPOMDIJMEO() != false) {
+          setELPOMDIJMEO(other.getELPOMDIJMEO());
         }
-        if (other.getGPNGHCJDONG() != false) {
-          setGPNGHCJDONG(other.getGPNGHCJDONG());
+        if (other.getADNLOELOIHA() != false) {
+          setADNLOELOIHA(other.getADNLOELOIHA());
         }
-        if (other.getNameCardId() != 0) {
-          setNameCardId(other.getNameCardId());
+        if (!other.mHNAJPOGEPB_.isEmpty()) {
+          if (mHNAJPOGEPB_.isEmpty()) {
+            mHNAJPOGEPB_ = other.mHNAJPOGEPB_;
+            mHNAJPOGEPB_.makeImmutable();
+            bitField0_ |= 0x04000000;
+          } else {
+            ensureMHNAJPOGEPBIsMutable();
+            mHNAJPOGEPB_.addAll(other.mHNAJPOGEPB_);
+          }
+          onChanged();
         }
-        if (other.getTotalFashionValue() != 0) {
-          setTotalFashionValue(other.getTotalFashionValue());
-        }
-        if (other.getUid() != 0) {
-          setUid(other.getUid());
-        }
-        if (other.getCDPHMHEIJAH() != 0) {
-          setCDPHMHEIJAH(other.getCDPHMHEIJAH());
-        }
-        if (other.getPlatformType() != 0) {
-          setPlatformType(other.getPlatformType());
+        if (other.getMDKDDAEICBK() != false) {
+          setMDKDDAEICBK(other.getMDKDDAEICBK());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1963,59 +1963,59 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 uid_ = input.readUInt32();
-                bitField0_ |= 0x02000000;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 BeyondPlayerLevel_ = input.readUInt32();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 input.readMessage(
                     internalGetBeyondProfilePictureFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
                 nickname_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
                 signature_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 64: {
-                TotalAchievementValue_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
+                iBGEKGHHPKG_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 64
               case 72: {
-                TotalSocialValue_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
+                pNGMJMEMIBB_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
                 break;
               } // case 72
               case 80: {
                 platformType_ = input.readUInt32();
-                bitField0_ |= 0x08000000;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 80
               case 88: {
-                bOGAIKOCHGM_ = input.readBool();
-                bitField0_ |= 0x00002000;
+                cKPNCLCACMI_ = input.readBool();
+                bitField0_ |= 0x00000100;
                 break;
               } // case 88
               case 98: {
                 onlineId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 98
               case 106: {
                 XboxGamertag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 106
               case 112: {
@@ -2036,26 +2036,26 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
               } // case 114
               case 122: {
                 Xuid_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 122
               case 128: {
                 TotalFashionValue_ = input.readUInt32();
-                bitField0_ |= 0x01000000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 128
               case 138: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                gICOCGACHPF__ = input.readMessage(
-                    GICOCGACHPFDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableGICOCGACHPF().getMutableMap().put(
-                    gICOCGACHPF__.getKey(), gICOCGACHPF__.getValue());
-                bitField0_ |= 0x00000040;
+                fCHMOCPNCBF__ = input.readMessage(
+                    FCHMOCPNCBFDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableFCHMOCPNCBF().getMutableMap().put(
+                    fCHMOCPNCBF__.getKey(), fCHMOCPNCBF__.getValue());
+                bitField0_ |= 0x00004000;
                 break;
               } // case 138
               case 144: {
                 nameCardId_ = input.readUInt32();
-                bitField0_ |= 0x00800000;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 144
               case 154: {
@@ -2072,71 +2072,71 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
                 break;
               } // case 154
               case 160: {
-                nPLALIHOLIA_ = input.readUInt32();
-                bitField0_ |= 0x00080000;
+                kCCBPJJMKBJ_ = input.readUInt32();
+                bitField0_ |= 0x00020000;
                 break;
               } // case 160
               case 168: {
-                gPNGHCJDONG_ = input.readBool();
-                bitField0_ |= 0x00400000;
+                dJMGOCONNMC_ = input.readBool();
+                bitField0_ |= 0x00040000;
                 break;
               } // case 168
               case 176: {
                 CreatorLevel_ = input.readUInt32();
-                bitField0_ |= 0x00020000;
+                bitField0_ |= 0x00080000;
                 break;
               } // case 176
               case 186: {
                 input.readMessage(
                     internalGetProfilePictureFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 186
               case 192: {
-                cDPHMHEIJAH_ = input.readUInt32();
-                bitField0_ |= 0x04000000;
+                dIICIOAGNOK_ = input.readUInt32();
+                bitField0_ |= 0x00200000;
                 break;
               } // case 192
               case 208: {
-                aHMAALKFPOM_ = input.readBool();
-                bitField0_ |= 0x00200000;
+                lCLNMBCHNPI_ = input.readBool();
+                bitField0_ |= 0x00400000;
                 break;
               } // case 208
               case 216: {
                 IsAllowStrangerChat_ = input.readBool();
-                bitField0_ |= 0x00100000;
+                bitField0_ |= 0x00800000;
                 break;
               } // case 216
               case 224: {
-                hEJPKFEHEAP_ = input.readBool();
-                bitField0_ |= 0x00004000;
+                eLPOMDIJMEO_ = input.readBool();
+                bitField0_ |= 0x01000000;
                 break;
               } // case 224
               case 232: {
-                lDKHOKLNEBP_ = input.readBool();
-                bitField0_ |= 0x00008000;
+                aDNLOELOIHA_ = input.readBool();
+                bitField0_ |= 0x02000000;
                 break;
               } // case 232
               case 240: {
                 int tmpRaw = input.readEnum();
-                ensureBJDNNEJJPOLIsMutable();
-                bJDNNEJJPOL_.addInt(tmpRaw);
+                ensureMHNAJPOGEPBIsMutable();
+                mHNAJPOGEPB_.addInt(tmpRaw);
                 break;
               } // case 240
               case 242: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureBJDNNEJJPOLIsMutable();
+                ensureMHNAJPOGEPBIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  bJDNNEJJPOL_.addInt(input.readEnum());
+                  mHNAJPOGEPB_.addInt(input.readEnum());
                 }
                 input.popLimit(limit);
                 break;
               } // case 242
               case 248: {
-                jDPDNEDNAIH_ = input.readBool();
-                bitField0_ |= 0x00001000;
+                mDKDDAEICBK_ = input.readBool();
+                bitField0_ |= 0x08000000;
                 break;
               } // case 248
               default: {
@@ -2156,76 +2156,187 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private java.lang.Object Xuid_ = "";
+      private int uid_ ;
       /**
-       * <code>string _xuid = 15;</code>
-       * @return The xuid.
+       * <code>uint32 uid = 1;</code>
+       * @return The uid.
        */
-      public java.lang.String getXuid() {
-        java.lang.Object ref = Xuid_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          Xuid_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public int getUid() {
+        return uid_;
       }
       /**
-       * <code>string _xuid = 15;</code>
-       * @return The bytes for xuid.
-       */
-      public com.google.protobuf.ByteString
-          getXuidBytes() {
-        java.lang.Object ref = Xuid_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          Xuid_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string _xuid = 15;</code>
-       * @param value The xuid to set.
+       * <code>uint32 uid = 1;</code>
+       * @param value The uid to set.
        * @return This builder for chaining.
        */
-      public Builder setXuid(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        Xuid_ = value;
+      public Builder setUid(int value) {
+
+        uid_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>string _xuid = 15;</code>
+       * <code>uint32 uid = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearXuid() {
-        Xuid_ = getDefaultInstance().getXuid();
+      public Builder clearUid() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        uid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int BeyondPlayerLevel_ ;
+      /**
+       * <code>uint32 _beyond_player_level = 2;</code>
+       * @return The beyondPlayerLevel.
+       */
+      @java.lang.Override
+      public int getBeyondPlayerLevel() {
+        return BeyondPlayerLevel_;
+      }
+      /**
+       * <code>uint32 _beyond_player_level = 2;</code>
+       * @param value The beyondPlayerLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondPlayerLevel(int value) {
+
+        BeyondPlayerLevel_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string _xuid = 15;</code>
-       * @param value The bytes for xuid to set.
+       * <code>uint32 _beyond_player_level = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder setXuidBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        Xuid_ = value;
-        bitField0_ |= 0x00000001;
+      public Builder clearBeyondPlayerLevel() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        BeyondPlayerLevel_ = 0;
         onChanged();
         return this;
+      }
+
+      private emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture BeyondProfilePicture_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder> BeyondProfilePictureBuilder_;
+      /**
+       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+       * @return Whether the beyondProfilePicture field is set.
+       */
+      public boolean hasBeyondProfilePicture() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+       * @return The beyondProfilePicture.
+       */
+      public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture getBeyondProfilePicture() {
+        if (BeyondProfilePictureBuilder_ == null) {
+          return BeyondProfilePicture_ == null ? emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance() : BeyondProfilePicture_;
+        } else {
+          return BeyondProfilePictureBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+       */
+      public Builder setBeyondProfilePicture(emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture value) {
+        if (BeyondProfilePictureBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          BeyondProfilePicture_ = value;
+        } else {
+          BeyondProfilePictureBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+       */
+      public Builder setBeyondProfilePicture(
+          emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder builderForValue) {
+        if (BeyondProfilePictureBuilder_ == null) {
+          BeyondProfilePicture_ = builderForValue.build();
+        } else {
+          BeyondProfilePictureBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+       */
+      public Builder mergeBeyondProfilePicture(emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture value) {
+        if (BeyondProfilePictureBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            BeyondProfilePicture_ != null &&
+            BeyondProfilePicture_ != emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance()) {
+            getBeyondProfilePictureBuilder().mergeFrom(value);
+          } else {
+            BeyondProfilePicture_ = value;
+          }
+        } else {
+          BeyondProfilePictureBuilder_.mergeFrom(value);
+        }
+        if (BeyondProfilePicture_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+       */
+      public Builder clearBeyondProfilePicture() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        BeyondProfilePicture_ = null;
+        if (BeyondProfilePictureBuilder_ != null) {
+          BeyondProfilePictureBuilder_.dispose();
+          BeyondProfilePictureBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder getBeyondProfilePictureBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetBeyondProfilePictureFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder getBeyondProfilePictureOrBuilder() {
+        if (BeyondProfilePictureBuilder_ != null) {
+          return BeyondProfilePictureBuilder_.getMessageOrBuilder();
+        } else {
+          return BeyondProfilePicture_ == null ?
+              emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance() : BeyondProfilePicture_;
+        }
+      }
+      /**
+       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder> 
+          internalGetBeyondProfilePictureFieldBuilder() {
+        if (BeyondProfilePictureBuilder_ == null) {
+          BeyondProfilePictureBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder>(
+                  getBeyondProfilePicture(),
+                  getParentForChildren(),
+                  isClean());
+          BeyondProfilePicture_ = null;
+        }
+        return BeyondProfilePictureBuilder_;
       }
 
       private java.lang.Object nickname_ = "";
@@ -2271,7 +2382,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         nickname_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2281,7 +2392,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
        */
       public Builder clearNickname() {
         nickname_ = getDefaultInstance().getNickname();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -2295,7 +2406,696 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         nickname_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object signature_ = "";
+      /**
+       * <code>string signature = 5;</code>
+       * @return The signature.
+       */
+      public java.lang.String getSignature() {
+        java.lang.Object ref = signature_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          signature_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string signature = 5;</code>
+       * @return The bytes for signature.
+       */
+      public com.google.protobuf.ByteString
+          getSignatureBytes() {
+        java.lang.Object ref = signature_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          signature_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string signature = 5;</code>
+       * @param value The signature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSignature(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        signature_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string signature = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSignature() {
+        signature_ = getDefaultInstance().getSignature();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string signature = 5;</code>
+       * @param value The bytes for signature to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSignatureBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        signature_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+
+      private int iBGEKGHHPKG_ ;
+      /**
+       * <code>uint32 IBGEKGHHPKG = 8;</code>
+       * @return The iBGEKGHHPKG.
+       */
+      @java.lang.Override
+      public int getIBGEKGHHPKG() {
+        return iBGEKGHHPKG_;
+      }
+      /**
+       * <code>uint32 IBGEKGHHPKG = 8;</code>
+       * @param value The iBGEKGHHPKG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIBGEKGHHPKG(int value) {
+
+        iBGEKGHHPKG_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 IBGEKGHHPKG = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIBGEKGHHPKG() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        iBGEKGHHPKG_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pNGMJMEMIBB_ ;
+      /**
+       * <code>uint32 PNGMJMEMIBB = 9;</code>
+       * @return The pNGMJMEMIBB.
+       */
+      @java.lang.Override
+      public int getPNGMJMEMIBB() {
+        return pNGMJMEMIBB_;
+      }
+      /**
+       * <code>uint32 PNGMJMEMIBB = 9;</code>
+       * @param value The pNGMJMEMIBB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPNGMJMEMIBB(int value) {
+
+        pNGMJMEMIBB_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 PNGMJMEMIBB = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPNGMJMEMIBB() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        pNGMJMEMIBB_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int platformType_ ;
+      /**
+       * <code>uint32 platform_type = 10;</code>
+       * @return The platformType.
+       */
+      @java.lang.Override
+      public int getPlatformType() {
+        return platformType_;
+      }
+      /**
+       * <code>uint32 platform_type = 10;</code>
+       * @param value The platformType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPlatformType(int value) {
+
+        platformType_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 platform_type = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPlatformType() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        platformType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean cKPNCLCACMI_ ;
+      /**
+       * <code>bool CKPNCLCACMI = 11;</code>
+       * @return The cKPNCLCACMI.
+       */
+      @java.lang.Override
+      public boolean getCKPNCLCACMI() {
+        return cKPNCLCACMI_;
+      }
+      /**
+       * <code>bool CKPNCLCACMI = 11;</code>
+       * @param value The cKPNCLCACMI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCKPNCLCACMI(boolean value) {
+
+        cKPNCLCACMI_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool CKPNCLCACMI = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCKPNCLCACMI() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        cKPNCLCACMI_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object onlineId_ = "";
+      /**
+       * <code>string online_id = 12;</code>
+       * @return The onlineId.
+       */
+      public java.lang.String getOnlineId() {
+        java.lang.Object ref = onlineId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          onlineId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string online_id = 12;</code>
+       * @return The bytes for onlineId.
+       */
+      public com.google.protobuf.ByteString
+          getOnlineIdBytes() {
+        java.lang.Object ref = onlineId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          onlineId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string online_id = 12;</code>
+       * @param value The onlineId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineId(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        onlineId_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string online_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOnlineId() {
+        onlineId_ = getDefaultInstance().getOnlineId();
+        bitField0_ = (bitField0_ & ~0x00000200);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string online_id = 12;</code>
+       * @param value The bytes for onlineId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineIdBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        onlineId_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object XboxGamertag_ = "";
+      /**
+       * <code>string _xbox_gamertag = 13;</code>
+       * @return The xboxGamertag.
+       */
+      public java.lang.String getXboxGamertag() {
+        java.lang.Object ref = XboxGamertag_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          XboxGamertag_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string _xbox_gamertag = 13;</code>
+       * @return The bytes for xboxGamertag.
+       */
+      public com.google.protobuf.ByteString
+          getXboxGamertagBytes() {
+        java.lang.Object ref = XboxGamertag_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          XboxGamertag_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string _xbox_gamertag = 13;</code>
+       * @param value The xboxGamertag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setXboxGamertag(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        XboxGamertag_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _xbox_gamertag = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearXboxGamertag() {
+        XboxGamertag_ = getDefaultInstance().getXboxGamertag();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _xbox_gamertag = 13;</code>
+       * @param value The bytes for xboxGamertag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setXboxGamertagBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        XboxGamertag_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList blacklistUidList_ = emptyIntList();
+      private void ensureBlacklistUidListIsMutable() {
+        if (!blacklistUidList_.isModifiable()) {
+          blacklistUidList_ = makeMutableCopy(blacklistUidList_);
+        }
+        bitField0_ |= 0x00000800;
+      }
+      /**
+       * <code>repeated uint32 blacklist_uid_list = 14;</code>
+       * @return A list containing the blacklistUidList.
+       */
+      public java.util.List<java.lang.Integer>
+          getBlacklistUidListList() {
+        blacklistUidList_.makeImmutable();
+        return blacklistUidList_;
+      }
+      /**
+       * <code>repeated uint32 blacklist_uid_list = 14;</code>
+       * @return The count of blacklistUidList.
+       */
+      public int getBlacklistUidListCount() {
+        return blacklistUidList_.size();
+      }
+      /**
+       * <code>repeated uint32 blacklist_uid_list = 14;</code>
+       * @param index The index of the element to return.
+       * @return The blacklistUidList at the given index.
+       */
+      public int getBlacklistUidList(int index) {
+        return blacklistUidList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 blacklist_uid_list = 14;</code>
+       * @param index The index to set the value at.
+       * @param value The blacklistUidList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBlacklistUidList(
+          int index, int value) {
+
+        ensureBlacklistUidListIsMutable();
+        blacklistUidList_.setInt(index, value);
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 blacklist_uid_list = 14;</code>
+       * @param value The blacklistUidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addBlacklistUidList(int value) {
+
+        ensureBlacklistUidListIsMutable();
+        blacklistUidList_.addInt(value);
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 blacklist_uid_list = 14;</code>
+       * @param values The blacklistUidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBlacklistUidList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureBlacklistUidListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, blacklistUidList_);
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 blacklist_uid_list = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBlacklistUidList() {
+        blacklistUidList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000800);
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object Xuid_ = "";
+      /**
+       * <code>string _xuid = 15;</code>
+       * @return The xuid.
+       */
+      public java.lang.String getXuid() {
+        java.lang.Object ref = Xuid_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          Xuid_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string _xuid = 15;</code>
+       * @return The bytes for xuid.
+       */
+      public com.google.protobuf.ByteString
+          getXuidBytes() {
+        java.lang.Object ref = Xuid_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          Xuid_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string _xuid = 15;</code>
+       * @param value The xuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setXuid(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        Xuid_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _xuid = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearXuid() {
+        Xuid_ = getDefaultInstance().getXuid();
+        bitField0_ = (bitField0_ & ~0x00001000);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _xuid = 15;</code>
+       * @param value The bytes for xuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setXuidBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        Xuid_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+
+      private int TotalFashionValue_ ;
+      /**
+       * <code>uint32 _total_fashion_value = 16;</code>
+       * @return The totalFashionValue.
+       */
+      @java.lang.Override
+      public int getTotalFashionValue() {
+        return TotalFashionValue_;
+      }
+      /**
+       * <code>uint32 _total_fashion_value = 16;</code>
+       * @param value The totalFashionValue to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalFashionValue(int value) {
+
+        TotalFashionValue_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _total_fashion_value = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalFashionValue() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        TotalFashionValue_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> fCHMOCPNCBF_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetFCHMOCPNCBF() {
+        if (fCHMOCPNCBF_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              FCHMOCPNCBFDefaultEntryHolder.defaultEntry);
+        }
+        return fCHMOCPNCBF_;
+      }
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableFCHMOCPNCBF() {
+        if (fCHMOCPNCBF_ == null) {
+          fCHMOCPNCBF_ = com.google.protobuf.MapField.newMapField(
+              FCHMOCPNCBFDefaultEntryHolder.defaultEntry);
+        }
+        if (!fCHMOCPNCBF_.isMutable()) {
+          fCHMOCPNCBF_ = fCHMOCPNCBF_.copy();
+        }
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return fCHMOCPNCBF_;
+      }
+      public int getFCHMOCPNCBFCount() {
+        return internalGetFCHMOCPNCBF().getMap().size();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+       */
+      @java.lang.Override
+      public boolean containsFCHMOCPNCBF(
+          int key) {
+
+        return internalGetFCHMOCPNCBF().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getFCHMOCPNCBFMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getFCHMOCPNCBF() {
+        return getFCHMOCPNCBFMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getFCHMOCPNCBFMap() {
+        return internalGetFCHMOCPNCBF().getMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+       */
+      @java.lang.Override
+      public int getFCHMOCPNCBFOrDefault(
+          int key,
+          int defaultValue) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetFCHMOCPNCBF().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+       */
+      @java.lang.Override
+      public int getFCHMOCPNCBFOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetFCHMOCPNCBF().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearFCHMOCPNCBF() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        internalGetMutableFCHMOCPNCBF().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+       */
+      public Builder removeFCHMOCPNCBF(
+          int key) {
+
+        internalGetMutableFCHMOCPNCBF().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer>
+          getMutableFCHMOCPNCBF() {
+        bitField0_ |= 0x00004000;
+        return internalGetMutableFCHMOCPNCBF().getMutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+       */
+      public Builder putFCHMOCPNCBF(
+          int key,
+          int value) {
+
+
+        internalGetMutableFCHMOCPNCBF().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00004000;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; FCHMOCPNCBF = 17;</code>
+       */
+      public Builder putAllFCHMOCPNCBF(
+          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
+        internalGetMutableFCHMOCPNCBF().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00004000;
+        return this;
+      }
+
+      private int nameCardId_ ;
+      /**
+       * <code>uint32 name_card_id = 18;</code>
+       * @return The nameCardId.
+       */
+      @java.lang.Override
+      public int getNameCardId() {
+        return nameCardId_;
+      }
+      /**
+       * <code>uint32 name_card_id = 18;</code>
+       * @param value The nameCardId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameCardId(int value) {
+
+        nameCardId_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 name_card_id = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNameCardId() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        nameCardId_ = 0;
         onChanged();
         return this;
       }
@@ -2303,9 +3103,9 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       private java.util.List<emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag> BeyondProfileTagList_ =
         java.util.Collections.emptyList();
       private void ensureBeyondProfileTagListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00010000) != 0)) {
           BeyondProfileTagList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag>(BeyondProfileTagList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00010000;
          }
       }
 
@@ -2449,7 +3249,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       public Builder clearBeyondProfileTagList() {
         if (BeyondProfileTagListBuilder_ == null) {
           BeyondProfileTagList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00010000);
           onChanged();
         } else {
           BeyondProfileTagListBuilder_.clear();
@@ -2526,7 +3326,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
           BeyondProfileTagListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag, emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.Builder, emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTagOrBuilder>(
                   BeyondProfileTagList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00010000) != 0),
                   getParentForChildren(),
                   isClean());
           BeyondProfileTagList_ = null;
@@ -2534,158 +3334,98 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return BeyondProfileTagListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList blacklistUidList_ = emptyIntList();
-      private void ensureBlacklistUidListIsMutable() {
-        if (!blacklistUidList_.isModifiable()) {
-          blacklistUidList_ = makeMutableCopy(blacklistUidList_);
-        }
-        bitField0_ |= 0x00000008;
-      }
+      private int kCCBPJJMKBJ_ ;
       /**
-       * <code>repeated uint32 blacklist_uid_list = 14;</code>
-       * @return A list containing the blacklistUidList.
+       * <code>uint32 KCCBPJJMKBJ = 20;</code>
+       * @return The kCCBPJJMKBJ.
        */
-      public java.util.List<java.lang.Integer>
-          getBlacklistUidListList() {
-        blacklistUidList_.makeImmutable();
-        return blacklistUidList_;
+      @java.lang.Override
+      public int getKCCBPJJMKBJ() {
+        return kCCBPJJMKBJ_;
       }
       /**
-       * <code>repeated uint32 blacklist_uid_list = 14;</code>
-       * @return The count of blacklistUidList.
-       */
-      public int getBlacklistUidListCount() {
-        return blacklistUidList_.size();
-      }
-      /**
-       * <code>repeated uint32 blacklist_uid_list = 14;</code>
-       * @param index The index of the element to return.
-       * @return The blacklistUidList at the given index.
-       */
-      public int getBlacklistUidList(int index) {
-        return blacklistUidList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 blacklist_uid_list = 14;</code>
-       * @param index The index to set the value at.
-       * @param value The blacklistUidList to set.
+       * <code>uint32 KCCBPJJMKBJ = 20;</code>
+       * @param value The kCCBPJJMKBJ to set.
        * @return This builder for chaining.
        */
-      public Builder setBlacklistUidList(
-          int index, int value) {
+      public Builder setKCCBPJJMKBJ(int value) {
 
-        ensureBlacklistUidListIsMutable();
-        blacklistUidList_.setInt(index, value);
-        bitField0_ |= 0x00000008;
+        kCCBPJJMKBJ_ = value;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 blacklist_uid_list = 14;</code>
-       * @param value The blacklistUidList to add.
+       * <code>uint32 KCCBPJJMKBJ = 20;</code>
        * @return This builder for chaining.
        */
-      public Builder addBlacklistUidList(int value) {
-
-        ensureBlacklistUidListIsMutable();
-        blacklistUidList_.addInt(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 blacklist_uid_list = 14;</code>
-       * @param values The blacklistUidList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllBlacklistUidList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureBlacklistUidListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, blacklistUidList_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 blacklist_uid_list = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBlacklistUidList() {
-        blacklistUidList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
+      public Builder clearKCCBPJJMKBJ() {
+        bitField0_ = (bitField0_ & ~0x00020000);
+        kCCBPJJMKBJ_ = 0;
         onChanged();
         return this;
       }
 
-      private java.lang.Object onlineId_ = "";
+      private boolean dJMGOCONNMC_ ;
       /**
-       * <code>string online_id = 12;</code>
-       * @return The onlineId.
+       * <code>bool DJMGOCONNMC = 21;</code>
+       * @return The dJMGOCONNMC.
        */
-      public java.lang.String getOnlineId() {
-        java.lang.Object ref = onlineId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          onlineId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
+      @java.lang.Override
+      public boolean getDJMGOCONNMC() {
+        return dJMGOCONNMC_;
       }
       /**
-       * <code>string online_id = 12;</code>
-       * @return The bytes for onlineId.
-       */
-      public com.google.protobuf.ByteString
-          getOnlineIdBytes() {
-        java.lang.Object ref = onlineId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          onlineId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string online_id = 12;</code>
-       * @param value The onlineId to set.
+       * <code>bool DJMGOCONNMC = 21;</code>
+       * @param value The dJMGOCONNMC to set.
        * @return This builder for chaining.
        */
-      public Builder setOnlineId(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        onlineId_ = value;
-        bitField0_ |= 0x00000010;
+      public Builder setDJMGOCONNMC(boolean value) {
+
+        dJMGOCONNMC_ = value;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
       /**
-       * <code>string online_id = 12;</code>
+       * <code>bool DJMGOCONNMC = 21;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOnlineId() {
-        onlineId_ = getDefaultInstance().getOnlineId();
-        bitField0_ = (bitField0_ & ~0x00000010);
+      public Builder clearDJMGOCONNMC() {
+        bitField0_ = (bitField0_ & ~0x00040000);
+        dJMGOCONNMC_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int CreatorLevel_ ;
+      /**
+       * <code>uint32 _creator_level = 22;</code>
+       * @return The creatorLevel.
+       */
+      @java.lang.Override
+      public int getCreatorLevel() {
+        return CreatorLevel_;
+      }
+      /**
+       * <code>uint32 _creator_level = 22;</code>
+       * @param value The creatorLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatorLevel(int value) {
+
+        CreatorLevel_ = value;
+        bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
       /**
-       * <code>string online_id = 12;</code>
-       * @param value The bytes for onlineId to set.
+       * <code>uint32 _creator_level = 22;</code>
        * @return This builder for chaining.
        */
-      public Builder setOnlineIdBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        onlineId_ = value;
-        bitField0_ |= 0x00000010;
+      public Builder clearCreatorLevel() {
+        bitField0_ = (bitField0_ & ~0x00080000);
+        CreatorLevel_ = 0;
         onChanged();
         return this;
       }
@@ -2698,7 +3438,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
        * @return Whether the profilePicture field is set.
        */
       public boolean hasProfilePicture() {
-        return ((bitField0_ & 0x00000020) != 0);
+        return ((bitField0_ & 0x00100000) != 0);
       }
       /**
        * <code>.ProfilePicture profile_picture = 23;</code>
@@ -2721,7 +3461,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         } else {
           profilePictureBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -2735,7 +3475,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         } else {
           profilePictureBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
@@ -2744,7 +3484,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
        */
       public Builder mergeProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (profilePictureBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
+          if (((bitField0_ & 0x00100000) != 0) &&
             profilePicture_ != null &&
             profilePicture_ != emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance()) {
             getProfilePictureBuilder().mergeFrom(value);
@@ -2755,7 +3495,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
           profilePictureBuilder_.mergeFrom(value);
         }
         if (profilePicture_ != null) {
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00100000;
           onChanged();
         }
         return this;
@@ -2764,7 +3504,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
        * <code>.ProfilePicture profile_picture = 23;</code>
        */
       public Builder clearProfilePicture() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00100000);
         profilePicture_ = null;
         if (profilePictureBuilder_ != null) {
           profilePictureBuilder_.dispose();
@@ -2777,7 +3517,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
        * <code>.ProfilePicture profile_picture = 23;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder getProfilePictureBuilder() {
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00100000;
         onChanged();
         return internalGetProfilePictureFieldBuilder().getBuilder();
       }
@@ -2809,816 +3549,66 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
         return profilePictureBuilder_;
       }
 
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> gICOCGACHPF_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetGICOCGACHPF() {
-        if (gICOCGACHPF_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              GICOCGACHPFDefaultEntryHolder.defaultEntry);
-        }
-        return gICOCGACHPF_;
-      }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableGICOCGACHPF() {
-        if (gICOCGACHPF_ == null) {
-          gICOCGACHPF_ = com.google.protobuf.MapField.newMapField(
-              GICOCGACHPFDefaultEntryHolder.defaultEntry);
-        }
-        if (!gICOCGACHPF_.isMutable()) {
-          gICOCGACHPF_ = gICOCGACHPF_.copy();
-        }
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return gICOCGACHPF_;
-      }
-      public int getGICOCGACHPFCount() {
-        return internalGetGICOCGACHPF().getMap().size();
-      }
+      private int dIICIOAGNOK_ ;
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+       * <code>uint32 DIICIOAGNOK = 24;</code>
+       * @return The dIICIOAGNOK.
        */
       @java.lang.Override
-      public boolean containsGICOCGACHPF(
-          int key) {
-
-        return internalGetGICOCGACHPF().getMap().containsKey(key);
+      public int getDIICIOAGNOK() {
+        return dIICIOAGNOK_;
       }
       /**
-       * Use {@link #getGICOCGACHPFMap()} instead.
+       * <code>uint32 DIICIOAGNOK = 24;</code>
+       * @param value The dIICIOAGNOK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDIICIOAGNOK(int value) {
+
+        dIICIOAGNOK_ = value;
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 DIICIOAGNOK = 24;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDIICIOAGNOK() {
+        bitField0_ = (bitField0_ & ~0x00200000);
+        dIICIOAGNOK_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean lCLNMBCHNPI_ ;
+      /**
+       * <code>bool LCLNMBCHNPI = 26;</code>
+       * @return The lCLNMBCHNPI.
        */
       @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getGICOCGACHPF() {
-        return getGICOCGACHPFMap();
+      public boolean getLCLNMBCHNPI() {
+        return lCLNMBCHNPI_;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
+       * <code>bool LCLNMBCHNPI = 26;</code>
+       * @param value The lCLNMBCHNPI to set.
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getGICOCGACHPFMap() {
-        return internalGetGICOCGACHPF().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-       */
-      @java.lang.Override
-      public int getGICOCGACHPFOrDefault(
-          int key,
-          int defaultValue) {
+      public Builder setLCLNMBCHNPI(boolean value) {
 
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetGICOCGACHPF().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-       */
-      @java.lang.Override
-      public int getGICOCGACHPFOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetGICOCGACHPF().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearGICOCGACHPF() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        internalGetMutableGICOCGACHPF().getMutableMap()
-            .clear();
+        lCLNMBCHNPI_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-       */
-      public Builder removeGICOCGACHPF(
-          int key) {
-
-        internalGetMutableGICOCGACHPF().getMutableMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableGICOCGACHPF() {
-        bitField0_ |= 0x00000040;
-        return internalGetMutableGICOCGACHPF().getMutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-       */
-      public Builder putGICOCGACHPF(
-          int key,
-          int value) {
-
-
-        internalGetMutableGICOCGACHPF().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000040;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; GICOCGACHPF = 17;</code>
-       */
-      public Builder putAllGICOCGACHPF(
-          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableGICOCGACHPF().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000040;
-        return this;
-      }
-
-      private java.lang.Object XboxGamertag_ = "";
-      /**
-       * <code>string _xbox_gamertag = 13;</code>
-       * @return The xboxGamertag.
-       */
-      public java.lang.String getXboxGamertag() {
-        java.lang.Object ref = XboxGamertag_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          XboxGamertag_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string _xbox_gamertag = 13;</code>
-       * @return The bytes for xboxGamertag.
-       */
-      public com.google.protobuf.ByteString
-          getXboxGamertagBytes() {
-        java.lang.Object ref = XboxGamertag_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          XboxGamertag_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string _xbox_gamertag = 13;</code>
-       * @param value The xboxGamertag to set.
+       * <code>bool LCLNMBCHNPI = 26;</code>
        * @return This builder for chaining.
        */
-      public Builder setXboxGamertag(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        XboxGamertag_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _xbox_gamertag = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearXboxGamertag() {
-        XboxGamertag_ = getDefaultInstance().getXboxGamertag();
-        bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _xbox_gamertag = 13;</code>
-       * @param value The bytes for xboxGamertag to set.
-       * @return This builder for chaining.
-       */
-      public Builder setXboxGamertagBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        XboxGamertag_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList bJDNNEJJPOL_ = emptyIntList();
-      private void ensureBJDNNEJJPOLIsMutable() {
-        if (!bJDNNEJJPOL_.isModifiable()) {
-          bJDNNEJJPOL_ = makeMutableCopy(bJDNNEJJPOL_);
-        }
-        bitField0_ |= 0x00000100;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @return A list containing the bJDNNEJJPOL.
-       */
-      public java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getBJDNNEJJPOLList() {
-        return new com.google.protobuf.Internal.IntListAdapter<
-            emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(bJDNNEJJPOL_, bJDNNEJJPOL_converter_);
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @return The count of bJDNNEJJPOL.
-       */
-      public int getBJDNNEJJPOLCount() {
-        return bJDNNEJJPOL_.size();
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @param index The index of the element to return.
-       * @return The bJDNNEJJPOL at the given index.
-       */
-      public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getBJDNNEJJPOL(int index) {
-        return bJDNNEJJPOL_converter_.convert(bJDNNEJJPOL_.getInt(index));
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @param index The index to set the value at.
-       * @param value The bJDNNEJJPOL to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setBJDNNEJJPOL(
-          int index, emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value) {
-        java.util.Objects.requireNonNull(value);
-        ensureBJDNNEJJPOLIsMutable();
-        bJDNNEJJPOL_.setInt(index, value.getNumber());
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @param value The bJDNNEJJPOL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addBJDNNEJJPOL(emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value) {
-        java.util.Objects.requireNonNull(value);
-        ensureBJDNNEJJPOLIsMutable();
-        bJDNNEJJPOL_.addInt(value.getNumber());
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @param values The bJDNNEJJPOL to add.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder addAllBJDNNEJJPOL(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> values) {
-        ensureBJDNNEJJPOLIsMutable();
-        for (emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value : values) {
-          bJDNNEJJPOL_.addInt(value.getNumber());
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBJDNNEJJPOL() {
-        bJDNNEJJPOL_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000100);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @return A list containing the enum numeric values on the wire for bJDNNEJJPOL.
-       */
-      public java.util.List<java.lang.Integer>
-      getBJDNNEJJPOLValueList() {
-        bJDNNEJJPOL_.makeImmutable();
-        return bJDNNEJJPOL_;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @param index The index of the value to return.
-       * @return The enum numeric value on the wire of bJDNNEJJPOL at the given index.
-       */
-      public int getBJDNNEJJPOLValue(int index) {
-        return bJDNNEJJPOL_.getInt(index);
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @param index The index to set the value at.
-       * @param value The enum numeric value on the wire for bJDNNEJJPOL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBJDNNEJJPOLValue(
-          int index, int value) {
-        ensureBJDNNEJJPOLIsMutable();
-        bJDNNEJJPOL_.setInt(index, value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @param value The enum numeric value on the wire for bJDNNEJJPOL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addBJDNNEJJPOLValue(int value) {
-        ensureBJDNNEJJPOLIsMutable();
-        bJDNNEJJPOL_.addInt(value);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated .FeatureBlockType BJDNNEJJPOL = 30;</code>
-       * @param values The enum numeric values on the wire for bJDNNEJJPOL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllBJDNNEJJPOLValue(
-          java.lang.Iterable<java.lang.Integer> values) {
-        ensureBJDNNEJJPOLIsMutable();
-        for (int value : values) {
-          bJDNNEJJPOL_.addInt(value);
-        }
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture BeyondProfilePicture_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder> BeyondProfilePictureBuilder_;
-      /**
-       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-       * @return Whether the beyondProfilePicture field is set.
-       */
-      public boolean hasBeyondProfilePicture() {
-        return ((bitField0_ & 0x00000200) != 0);
-      }
-      /**
-       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-       * @return The beyondProfilePicture.
-       */
-      public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture getBeyondProfilePicture() {
-        if (BeyondProfilePictureBuilder_ == null) {
-          return BeyondProfilePicture_ == null ? emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance() : BeyondProfilePicture_;
-        } else {
-          return BeyondProfilePictureBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-       */
-      public Builder setBeyondProfilePicture(emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture value) {
-        if (BeyondProfilePictureBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          BeyondProfilePicture_ = value;
-        } else {
-          BeyondProfilePictureBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-       */
-      public Builder setBeyondProfilePicture(
-          emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder builderForValue) {
-        if (BeyondProfilePictureBuilder_ == null) {
-          BeyondProfilePicture_ = builderForValue.build();
-        } else {
-          BeyondProfilePictureBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-       */
-      public Builder mergeBeyondProfilePicture(emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture value) {
-        if (BeyondProfilePictureBuilder_ == null) {
-          if (((bitField0_ & 0x00000200) != 0) &&
-            BeyondProfilePicture_ != null &&
-            BeyondProfilePicture_ != emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance()) {
-            getBeyondProfilePictureBuilder().mergeFrom(value);
-          } else {
-            BeyondProfilePicture_ = value;
-          }
-        } else {
-          BeyondProfilePictureBuilder_.mergeFrom(value);
-        }
-        if (BeyondProfilePicture_ != null) {
-          bitField0_ |= 0x00000200;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-       */
-      public Builder clearBeyondProfilePicture() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        BeyondProfilePicture_ = null;
-        if (BeyondProfilePictureBuilder_ != null) {
-          BeyondProfilePictureBuilder_.dispose();
-          BeyondProfilePictureBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder getBeyondProfilePictureBuilder() {
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return internalGetBeyondProfilePictureFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder getBeyondProfilePictureOrBuilder() {
-        if (BeyondProfilePictureBuilder_ != null) {
-          return BeyondProfilePictureBuilder_.getMessageOrBuilder();
-        } else {
-          return BeyondProfilePicture_ == null ?
-              emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance() : BeyondProfilePicture_;
-        }
-      }
-      /**
-       * <code>._BeyondProfilePicture _beyond_profile_picture = 3;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder> 
-          internalGetBeyondProfilePictureFieldBuilder() {
-        if (BeyondProfilePictureBuilder_ == null) {
-          BeyondProfilePictureBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePictureOrBuilder>(
-                  getBeyondProfilePicture(),
-                  getParentForChildren(),
-                  isClean());
-          BeyondProfilePicture_ = null;
-        }
-        return BeyondProfilePictureBuilder_;
-      }
-
-      private java.lang.Object signature_ = "";
-      /**
-       * <code>string signature = 5;</code>
-       * @return The signature.
-       */
-      public java.lang.String getSignature() {
-        java.lang.Object ref = signature_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          signature_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string signature = 5;</code>
-       * @return The bytes for signature.
-       */
-      public com.google.protobuf.ByteString
-          getSignatureBytes() {
-        java.lang.Object ref = signature_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          signature_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string signature = 5;</code>
-       * @param value The signature to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSignature(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        signature_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string signature = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSignature() {
-        signature_ = getDefaultInstance().getSignature();
-        bitField0_ = (bitField0_ & ~0x00000400);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string signature = 5;</code>
-       * @param value The bytes for signature to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSignatureBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        signature_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-
-      private int TotalSocialValue_ ;
-      /**
-       * <code>uint32 _total_social_value = 9;</code>
-       * @return The totalSocialValue.
-       */
-      @java.lang.Override
-      public int getTotalSocialValue() {
-        return TotalSocialValue_;
-      }
-      /**
-       * <code>uint32 _total_social_value = 9;</code>
-       * @param value The totalSocialValue to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalSocialValue(int value) {
-
-        TotalSocialValue_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _total_social_value = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalSocialValue() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        TotalSocialValue_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean jDPDNEDNAIH_ ;
-      /**
-       * <code>bool JDPDNEDNAIH = 31;</code>
-       * @return The jDPDNEDNAIH.
-       */
-      @java.lang.Override
-      public boolean getJDPDNEDNAIH() {
-        return jDPDNEDNAIH_;
-      }
-      /**
-       * <code>bool JDPDNEDNAIH = 31;</code>
-       * @param value The jDPDNEDNAIH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJDPDNEDNAIH(boolean value) {
-
-        jDPDNEDNAIH_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool JDPDNEDNAIH = 31;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJDPDNEDNAIH() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        jDPDNEDNAIH_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean bOGAIKOCHGM_ ;
-      /**
-       * <code>bool BOGAIKOCHGM = 11;</code>
-       * @return The bOGAIKOCHGM.
-       */
-      @java.lang.Override
-      public boolean getBOGAIKOCHGM() {
-        return bOGAIKOCHGM_;
-      }
-      /**
-       * <code>bool BOGAIKOCHGM = 11;</code>
-       * @param value The bOGAIKOCHGM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBOGAIKOCHGM(boolean value) {
-
-        bOGAIKOCHGM_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool BOGAIKOCHGM = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBOGAIKOCHGM() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        bOGAIKOCHGM_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean hEJPKFEHEAP_ ;
-      /**
-       * <code>bool HEJPKFEHEAP = 28;</code>
-       * @return The hEJPKFEHEAP.
-       */
-      @java.lang.Override
-      public boolean getHEJPKFEHEAP() {
-        return hEJPKFEHEAP_;
-      }
-      /**
-       * <code>bool HEJPKFEHEAP = 28;</code>
-       * @param value The hEJPKFEHEAP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHEJPKFEHEAP(boolean value) {
-
-        hEJPKFEHEAP_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool HEJPKFEHEAP = 28;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHEJPKFEHEAP() {
-        bitField0_ = (bitField0_ & ~0x00004000);
-        hEJPKFEHEAP_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean lDKHOKLNEBP_ ;
-      /**
-       * <code>bool LDKHOKLNEBP = 29;</code>
-       * @return The lDKHOKLNEBP.
-       */
-      @java.lang.Override
-      public boolean getLDKHOKLNEBP() {
-        return lDKHOKLNEBP_;
-      }
-      /**
-       * <code>bool LDKHOKLNEBP = 29;</code>
-       * @param value The lDKHOKLNEBP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLDKHOKLNEBP(boolean value) {
-
-        lDKHOKLNEBP_ = value;
-        bitField0_ |= 0x00008000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool LDKHOKLNEBP = 29;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLDKHOKLNEBP() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        lDKHOKLNEBP_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int TotalAchievementValue_ ;
-      /**
-       * <code>uint32 _total_achievement_value = 8;</code>
-       * @return The totalAchievementValue.
-       */
-      @java.lang.Override
-      public int getTotalAchievementValue() {
-        return TotalAchievementValue_;
-      }
-      /**
-       * <code>uint32 _total_achievement_value = 8;</code>
-       * @param value The totalAchievementValue to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalAchievementValue(int value) {
-
-        TotalAchievementValue_ = value;
-        bitField0_ |= 0x00010000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _total_achievement_value = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalAchievementValue() {
-        bitField0_ = (bitField0_ & ~0x00010000);
-        TotalAchievementValue_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int CreatorLevel_ ;
-      /**
-       * <code>uint32 _creator_level = 22;</code>
-       * @return The creatorLevel.
-       */
-      @java.lang.Override
-      public int getCreatorLevel() {
-        return CreatorLevel_;
-      }
-      /**
-       * <code>uint32 _creator_level = 22;</code>
-       * @param value The creatorLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreatorLevel(int value) {
-
-        CreatorLevel_ = value;
-        bitField0_ |= 0x00020000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _creator_level = 22;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCreatorLevel() {
-        bitField0_ = (bitField0_ & ~0x00020000);
-        CreatorLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int BeyondPlayerLevel_ ;
-      /**
-       * <code>uint32 _beyond_player_level = 2;</code>
-       * @return The beyondPlayerLevel.
-       */
-      @java.lang.Override
-      public int getBeyondPlayerLevel() {
-        return BeyondPlayerLevel_;
-      }
-      /**
-       * <code>uint32 _beyond_player_level = 2;</code>
-       * @param value The beyondPlayerLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBeyondPlayerLevel(int value) {
-
-        BeyondPlayerLevel_ = value;
-        bitField0_ |= 0x00040000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _beyond_player_level = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBeyondPlayerLevel() {
-        bitField0_ = (bitField0_ & ~0x00040000);
-        BeyondPlayerLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int nPLALIHOLIA_ ;
-      /**
-       * <code>uint32 NPLALIHOLIA = 20;</code>
-       * @return The nPLALIHOLIA.
-       */
-      @java.lang.Override
-      public int getNPLALIHOLIA() {
-        return nPLALIHOLIA_;
-      }
-      /**
-       * <code>uint32 NPLALIHOLIA = 20;</code>
-       * @param value The nPLALIHOLIA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNPLALIHOLIA(int value) {
-
-        nPLALIHOLIA_ = value;
-        bitField0_ |= 0x00080000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NPLALIHOLIA = 20;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNPLALIHOLIA() {
-        bitField0_ = (bitField0_ & ~0x00080000);
-        nPLALIHOLIA_ = 0;
+      public Builder clearLCLNMBCHNPI() {
+        bitField0_ = (bitField0_ & ~0x00400000);
+        lCLNMBCHNPI_ = false;
         onChanged();
         return this;
       }
@@ -3640,7 +3630,7 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       public Builder setIsAllowStrangerChat(boolean value) {
 
         IsAllowStrangerChat_ = value;
-        bitField0_ |= 0x00100000;
+        bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
@@ -3649,232 +3639,242 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearIsAllowStrangerChat() {
-        bitField0_ = (bitField0_ & ~0x00100000);
+        bitField0_ = (bitField0_ & ~0x00800000);
         IsAllowStrangerChat_ = false;
         onChanged();
         return this;
       }
 
-      private boolean aHMAALKFPOM_ ;
+      private boolean eLPOMDIJMEO_ ;
       /**
-       * <code>bool AHMAALKFPOM = 26;</code>
-       * @return The aHMAALKFPOM.
+       * <code>bool ELPOMDIJMEO = 28;</code>
+       * @return The eLPOMDIJMEO.
        */
       @java.lang.Override
-      public boolean getAHMAALKFPOM() {
-        return aHMAALKFPOM_;
+      public boolean getELPOMDIJMEO() {
+        return eLPOMDIJMEO_;
       }
       /**
-       * <code>bool AHMAALKFPOM = 26;</code>
-       * @param value The aHMAALKFPOM to set.
+       * <code>bool ELPOMDIJMEO = 28;</code>
+       * @param value The eLPOMDIJMEO to set.
        * @return This builder for chaining.
        */
-      public Builder setAHMAALKFPOM(boolean value) {
+      public Builder setELPOMDIJMEO(boolean value) {
 
-        aHMAALKFPOM_ = value;
-        bitField0_ |= 0x00200000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool AHMAALKFPOM = 26;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAHMAALKFPOM() {
-        bitField0_ = (bitField0_ & ~0x00200000);
-        aHMAALKFPOM_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean gPNGHCJDONG_ ;
-      /**
-       * <code>bool GPNGHCJDONG = 21;</code>
-       * @return The gPNGHCJDONG.
-       */
-      @java.lang.Override
-      public boolean getGPNGHCJDONG() {
-        return gPNGHCJDONG_;
-      }
-      /**
-       * <code>bool GPNGHCJDONG = 21;</code>
-       * @param value The gPNGHCJDONG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGPNGHCJDONG(boolean value) {
-
-        gPNGHCJDONG_ = value;
-        bitField0_ |= 0x00400000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool GPNGHCJDONG = 21;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGPNGHCJDONG() {
-        bitField0_ = (bitField0_ & ~0x00400000);
-        gPNGHCJDONG_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int nameCardId_ ;
-      /**
-       * <code>uint32 name_card_id = 18;</code>
-       * @return The nameCardId.
-       */
-      @java.lang.Override
-      public int getNameCardId() {
-        return nameCardId_;
-      }
-      /**
-       * <code>uint32 name_card_id = 18;</code>
-       * @param value The nameCardId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNameCardId(int value) {
-
-        nameCardId_ = value;
-        bitField0_ |= 0x00800000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 name_card_id = 18;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNameCardId() {
-        bitField0_ = (bitField0_ & ~0x00800000);
-        nameCardId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int TotalFashionValue_ ;
-      /**
-       * <code>uint32 _total_fashion_value = 16;</code>
-       * @return The totalFashionValue.
-       */
-      @java.lang.Override
-      public int getTotalFashionValue() {
-        return TotalFashionValue_;
-      }
-      /**
-       * <code>uint32 _total_fashion_value = 16;</code>
-       * @param value The totalFashionValue to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalFashionValue(int value) {
-
-        TotalFashionValue_ = value;
+        eLPOMDIJMEO_ = value;
         bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _total_fashion_value = 16;</code>
+       * <code>bool ELPOMDIJMEO = 28;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTotalFashionValue() {
+      public Builder clearELPOMDIJMEO() {
         bitField0_ = (bitField0_ & ~0x01000000);
-        TotalFashionValue_ = 0;
+        eLPOMDIJMEO_ = false;
         onChanged();
         return this;
       }
 
-      private int uid_ ;
+      private boolean aDNLOELOIHA_ ;
       /**
-       * <code>uint32 uid = 1;</code>
-       * @return The uid.
+       * <code>bool ADNLOELOIHA = 29;</code>
+       * @return The aDNLOELOIHA.
        */
       @java.lang.Override
-      public int getUid() {
-        return uid_;
+      public boolean getADNLOELOIHA() {
+        return aDNLOELOIHA_;
       }
       /**
-       * <code>uint32 uid = 1;</code>
-       * @param value The uid to set.
+       * <code>bool ADNLOELOIHA = 29;</code>
+       * @param value The aDNLOELOIHA to set.
        * @return This builder for chaining.
        */
-      public Builder setUid(int value) {
+      public Builder setADNLOELOIHA(boolean value) {
 
-        uid_ = value;
+        aDNLOELOIHA_ = value;
         bitField0_ |= 0x02000000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 uid = 1;</code>
+       * <code>bool ADNLOELOIHA = 29;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUid() {
+      public Builder clearADNLOELOIHA() {
         bitField0_ = (bitField0_ & ~0x02000000);
-        uid_ = 0;
+        aDNLOELOIHA_ = false;
         onChanged();
         return this;
       }
 
-      private int cDPHMHEIJAH_ ;
-      /**
-       * <code>uint32 CDPHMHEIJAH = 24;</code>
-       * @return The cDPHMHEIJAH.
-       */
-      @java.lang.Override
-      public int getCDPHMHEIJAH() {
-        return cDPHMHEIJAH_;
-      }
-      /**
-       * <code>uint32 CDPHMHEIJAH = 24;</code>
-       * @param value The cDPHMHEIJAH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCDPHMHEIJAH(int value) {
-
-        cDPHMHEIJAH_ = value;
+      private com.google.protobuf.Internal.IntList mHNAJPOGEPB_ = emptyIntList();
+      private void ensureMHNAJPOGEPBIsMutable() {
+        if (!mHNAJPOGEPB_.isModifiable()) {
+          mHNAJPOGEPB_ = makeMutableCopy(mHNAJPOGEPB_);
+        }
         bitField0_ |= 0x04000000;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @return A list containing the mHNAJPOGEPB.
+       */
+      public java.util.List<emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> getMHNAJPOGEPBList() {
+        return new com.google.protobuf.Internal.IntListAdapter<
+            emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType>(mHNAJPOGEPB_, mHNAJPOGEPB_converter_);
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @return The count of mHNAJPOGEPB.
+       */
+      public int getMHNAJPOGEPBCount() {
+        return mHNAJPOGEPB_.size();
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @param index The index of the element to return.
+       * @return The mHNAJPOGEPB at the given index.
+       */
+      public emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType getMHNAJPOGEPB(int index) {
+        return mHNAJPOGEPB_converter_.convert(mHNAJPOGEPB_.getInt(index));
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @param index The index to set the value at.
+       * @param value The mHNAJPOGEPB to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setMHNAJPOGEPB(
+          int index, emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value) {
+        java.util.Objects.requireNonNull(value);
+        ensureMHNAJPOGEPBIsMutable();
+        mHNAJPOGEPB_.setInt(index, value.getNumber());
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 CDPHMHEIJAH = 24;</code>
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @param value The mHNAJPOGEPB to add.
        * @return This builder for chaining.
        */
-      public Builder clearCDPHMHEIJAH() {
+      public Builder addMHNAJPOGEPB(emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value) {
+        java.util.Objects.requireNonNull(value);
+        ensureMHNAJPOGEPBIsMutable();
+        mHNAJPOGEPB_.addInt(value.getNumber());
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @param values The mHNAJPOGEPB to add.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder addAllMHNAJPOGEPB(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType> values) {
+        ensureMHNAJPOGEPBIsMutable();
+        for (emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.FeatureBlockType value : values) {
+          mHNAJPOGEPB_.addInt(value.getNumber());
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMHNAJPOGEPB() {
+        mHNAJPOGEPB_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x04000000);
-        cDPHMHEIJAH_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @return A list containing the enum numeric values on the wire for mHNAJPOGEPB.
+       */
+      public java.util.List<java.lang.Integer>
+      getMHNAJPOGEPBValueList() {
+        mHNAJPOGEPB_.makeImmutable();
+        return mHNAJPOGEPB_;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @param index The index of the value to return.
+       * @return The enum numeric value on the wire of mHNAJPOGEPB at the given index.
+       */
+      public int getMHNAJPOGEPBValue(int index) {
+        return mHNAJPOGEPB_.getInt(index);
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @param index The index to set the value at.
+       * @param value The enum numeric value on the wire for mHNAJPOGEPB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMHNAJPOGEPBValue(
+          int index, int value) {
+        ensureMHNAJPOGEPBIsMutable();
+        mHNAJPOGEPB_.setInt(index, value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @param value The enum numeric value on the wire for mHNAJPOGEPB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMHNAJPOGEPBValue(int value) {
+        ensureMHNAJPOGEPBIsMutable();
+        mHNAJPOGEPB_.addInt(value);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated .FeatureBlockType MHNAJPOGEPB = 30;</code>
+       * @param values The enum numeric values on the wire for mHNAJPOGEPB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllMHNAJPOGEPBValue(
+          java.lang.Iterable<java.lang.Integer> values) {
+        ensureMHNAJPOGEPBIsMutable();
+        for (int value : values) {
+          mHNAJPOGEPB_.addInt(value);
+        }
         onChanged();
         return this;
       }
 
-      private int platformType_ ;
+      private boolean mDKDDAEICBK_ ;
       /**
-       * <code>uint32 platform_type = 10;</code>
-       * @return The platformType.
+       * <code>bool MDKDDAEICBK = 31;</code>
+       * @return The mDKDDAEICBK.
        */
       @java.lang.Override
-      public int getPlatformType() {
-        return platformType_;
+      public boolean getMDKDDAEICBK() {
+        return mDKDDAEICBK_;
       }
       /**
-       * <code>uint32 platform_type = 10;</code>
-       * @param value The platformType to set.
+       * <code>bool MDKDDAEICBK = 31;</code>
+       * @param value The mDKDDAEICBK to set.
        * @return This builder for chaining.
        */
-      public Builder setPlatformType(int value) {
+      public Builder setMDKDDAEICBK(boolean value) {
 
-        platformType_ = value;
+        mDKDDAEICBK_ = value;
         bitField0_ |= 0x08000000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 platform_type = 10;</code>
+       * <code>bool MDKDDAEICBK = 31;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPlatformType() {
+      public Builder clearMDKDDAEICBK() {
         bitField0_ = (bitField0_ & ~0x08000000);
-        platformType_ = 0;
+        mDKDDAEICBK_ = false;
         onChanged();
         return this;
       }
@@ -3936,10 +3936,10 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__BeyondPlayerSocialInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static__BeyondPlayerSocialInfo_GICOCGACHPFEntry_descriptor;
+    internal_static__BeyondPlayerSocialInfo_FCHMOCPNCBFEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static__BeyondPlayerSocialInfo_GICOCGACHPFEntry_fieldAccessorTable;
+      internal_static__BeyondPlayerSocialInfo_FCHMOCPNCBFEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -3952,29 +3952,29 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
       "\n\035_BeyondPlayerSocialInfo.proto\032\026Feature" +
       "BlockType.proto\032\024ProfilePicture.proto\032\033_" +
       "BeyondProfilePicture.proto\032\027_BeyondProfi" +
-      "leTag.proto\"\337\006\n\027_BeyondPlayerSocialInfo\022" +
-      "\r\n\005_xuid\030\017 \001(\t\022\020\n\010nickname\030\004 \001(\t\0224\n\030_bey" +
-      "ond_profile_tag_list\030\023 \003(\0132\022._BeyondProf" +
-      "ileTag\022\032\n\022blacklist_uid_list\030\016 \003(\r\022\021\n\ton" +
-      "line_id\030\014 \001(\t\022(\n\017profile_picture\030\027 \001(\0132\017" +
-      ".ProfilePicture\022>\n\013GICOCGACHPF\030\021 \003(\0132)._" +
-      "BeyondPlayerSocialInfo.GICOCGACHPFEntry\022" +
-      "\026\n\016_xbox_gamertag\030\r \001(\t\022&\n\013BJDNNEJJPOL\030\036" +
-      " \003(\0162\021.FeatureBlockType\0227\n\027_beyond_profi" +
-      "le_picture\030\003 \001(\0132\026._BeyondProfilePicture" +
-      "\022\021\n\tsignature\030\005 \001(\t\022\033\n\023_total_social_val" +
-      "ue\030\t \001(\r\022\023\n\013JDPDNEDNAIH\030\037 \001(\010\022\023\n\013BOGAIKO" +
-      "CHGM\030\013 \001(\010\022\023\n\013HEJPKFEHEAP\030\034 \001(\010\022\023\n\013LDKHO" +
-      "KLNEBP\030\035 \001(\010\022 \n\030_total_achievement_value" +
-      "\030\010 \001(\r\022\026\n\016_creator_level\030\026 \001(\r\022\034\n\024_beyon" +
-      "d_player_level\030\002 \001(\r\022\023\n\013NPLALIHOLIA\030\024 \001(" +
-      "\r\022\037\n\027_is_allow_stranger_chat\030\033 \001(\010\022\023\n\013AH" +
-      "MAALKFPOM\030\032 \001(\010\022\023\n\013GPNGHCJDONG\030\025 \001(\010\022\024\n\014" +
-      "name_card_id\030\022 \001(\r\022\034\n\024_total_fashion_val" +
-      "ue\030\020 \001(\r\022\013\n\003uid\030\001 \001(\r\022\023\n\013CDPHMHEIJAH\030\030 \001" +
-      "(\r\022\025\n\rplatform_type\030\n \001(\r\0322\n\020GICOCGACHPF" +
-      "Entry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "leTag.proto\"\312\006\n\027_BeyondPlayerSocialInfo\022" +
+      "\013\n\003uid\030\001 \001(\r\022\034\n\024_beyond_player_level\030\002 \001" +
+      "(\r\0227\n\027_beyond_profile_picture\030\003 \001(\0132\026._B" +
+      "eyondProfilePicture\022\020\n\010nickname\030\004 \001(\t\022\021\n" +
+      "\tsignature\030\005 \001(\t\022\023\n\013IBGEKGHHPKG\030\010 \001(\r\022\023\n" +
+      "\013PNGMJMEMIBB\030\t \001(\r\022\025\n\rplatform_type\030\n \001(" +
+      "\r\022\023\n\013CKPNCLCACMI\030\013 \001(\010\022\021\n\tonline_id\030\014 \001(" +
+      "\t\022\026\n\016_xbox_gamertag\030\r \001(\t\022\032\n\022blacklist_u" +
+      "id_list\030\016 \003(\r\022\r\n\005_xuid\030\017 \001(\t\022\034\n\024_total_f" +
+      "ashion_value\030\020 \001(\r\022>\n\013FCHMOCPNCBF\030\021 \003(\0132" +
+      ")._BeyondPlayerSocialInfo.FCHMOCPNCBFEnt" +
+      "ry\022\024\n\014name_card_id\030\022 \001(\r\0224\n\030_beyond_prof" +
+      "ile_tag_list\030\023 \003(\0132\022._BeyondProfileTag\022\023" +
+      "\n\013KCCBPJJMKBJ\030\024 \001(\r\022\023\n\013DJMGOCONNMC\030\025 \001(\010" +
+      "\022\026\n\016_creator_level\030\026 \001(\r\022(\n\017profile_pict" +
+      "ure\030\027 \001(\0132\017.ProfilePicture\022\023\n\013DIICIOAGNO" +
+      "K\030\030 \001(\r\022\023\n\013LCLNMBCHNPI\030\032 \001(\010\022\037\n\027_is_allo" +
+      "w_stranger_chat\030\033 \001(\010\022\023\n\013ELPOMDIJMEO\030\034 \001" +
+      "(\010\022\023\n\013ADNLOELOIHA\030\035 \001(\010\022&\n\013MHNAJPOGEPB\030\036" +
+      " \003(\0162\021.FeatureBlockType\022\023\n\013MDKDDAEICBK\030\037" +
+      " \001(\010\0322\n\020FCHMOCPNCBFEntry\022\013\n\003key\030\001 \001(\r\022\r\n" +
+      "\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -3989,12 +3989,12 @@ public final class BeyondPlayerSocialInfo extends com.google.protobuf.GeneratedF
     internal_static__BeyondPlayerSocialInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondPlayerSocialInfo_descriptor,
-        new java.lang.String[] { "Xuid", "Nickname", "BeyondProfileTagList", "BlacklistUidList", "OnlineId", "ProfilePicture", "GICOCGACHPF", "XboxGamertag", "BJDNNEJJPOL", "BeyondProfilePicture", "Signature", "TotalSocialValue", "JDPDNEDNAIH", "BOGAIKOCHGM", "HEJPKFEHEAP", "LDKHOKLNEBP", "TotalAchievementValue", "CreatorLevel", "BeyondPlayerLevel", "NPLALIHOLIA", "IsAllowStrangerChat", "AHMAALKFPOM", "GPNGHCJDONG", "NameCardId", "TotalFashionValue", "Uid", "CDPHMHEIJAH", "PlatformType", });
-    internal_static__BeyondPlayerSocialInfo_GICOCGACHPFEntry_descriptor =
+        new java.lang.String[] { "Uid", "BeyondPlayerLevel", "BeyondProfilePicture", "Nickname", "Signature", "IBGEKGHHPKG", "PNGMJMEMIBB", "PlatformType", "CKPNCLCACMI", "OnlineId", "XboxGamertag", "BlacklistUidList", "Xuid", "TotalFashionValue", "FCHMOCPNCBF", "NameCardId", "BeyondProfileTagList", "KCCBPJJMKBJ", "DJMGOCONNMC", "CreatorLevel", "ProfilePicture", "DIICIOAGNOK", "LCLNMBCHNPI", "IsAllowStrangerChat", "ELPOMDIJMEO", "ADNLOELOIHA", "MHNAJPOGEPB", "MDKDDAEICBK", });
+    internal_static__BeyondPlayerSocialInfo_FCHMOCPNCBFEntry_descriptor =
       internal_static__BeyondPlayerSocialInfo_descriptor.getNestedType(0);
-    internal_static__BeyondPlayerSocialInfo_GICOCGACHPFEntry_fieldAccessorTable = new
+    internal_static__BeyondPlayerSocialInfo_FCHMOCPNCBFEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static__BeyondPlayerSocialInfo_GICOCGACHPFEntry_descriptor,
+        internal_static__BeyondPlayerSocialInfo_FCHMOCPNCBFEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.FeatureBlockTypeOuterClass.getDescriptor();

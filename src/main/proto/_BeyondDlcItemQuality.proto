@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _BeyondDlcItemQuality {
+  _BeyondDlcItemQuality_GRAY = 0;
+  _BeyondDlcItemQuality_GREEN = 1;
+  _BeyondDlcItemQuality_BLUE = 2;
+  _BeyondDlcItemQuality_PURPLE = 3;
+  _BeyondDlcItemQuality_ORANGE = 4;
+}

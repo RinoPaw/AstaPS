@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondRankingListValueFormat {
+  BeyondRankingListValueFormat_PURE_NUMBER = 0;
+  BeyondRankingListValueFormat_TIME = 1;
+  BeyondRankingListValueFormat_PERCENTAGE = 2;
+}

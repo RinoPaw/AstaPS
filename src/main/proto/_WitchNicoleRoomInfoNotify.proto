@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_WitchNicoleRoomInfo.proto";
+
+// CmdId: 28527
+message _WitchNicoleRoomInfoNotify {
+  _WitchNicoleRoomInfo info = 15;
+}

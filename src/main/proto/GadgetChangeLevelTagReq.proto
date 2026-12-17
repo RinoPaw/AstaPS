@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CustomGadgetTreeInfo.proto";
+
+// CmdId: 21626
+message GadgetChangeLevelTagReq {
+  uint32 level_tag_id = 4;
+  CustomGadgetTreeInfo combination_info = 9;
+  uint32 gadget_entity_id = 13;
+}

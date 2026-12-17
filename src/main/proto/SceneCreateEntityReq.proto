@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CreateEntityInfo.proto";
+import "CreateReason.proto";
+
+// CmdId: 8658
+message SceneCreateEntityReq {
+  CreateReason reason = 1;
+  CreateEntityInfo entity = 6;
+  bool is_destroy_when_disconnect = 10;
+}

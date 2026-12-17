@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message GCGSkillPreviewReactionInfo {
+  uint32 FMLKGKHKFCA = 7;
+  uint32 ICKPBLIDOKB = 15;
+}

@@ -1,0 +1,49 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondAiTargetAcquisitionReason {
+  BeyondAiTargetAcquisitionReason_INVALID = 0;
+  BeyondAiTargetAcquisitionReason_NO_REASON = 1;
+  BeyondAiTargetAcquisitionReason_VISION = 2;
+  BeyondAiTargetAcquisitionReason_SENSING_AREA = 3;
+  BeyondAiTargetAcquisitionReason_FEEL = 4;
+  BeyondAiTargetAcquisitionReason_FOOTSTEP = 5;
+  BeyondAiTargetAcquisitionReason_HIT = 6;
+  BeyondAiTargetAcquisitionReason_TAUNT = 7;
+  BeyondAiTargetAcquisitionReason_BROADCAST = 8;
+  BeyondAiTargetAcquisitionReason_AI_SOUND_EVENT = 9;
+  BeyondAiTargetAcquisitionReason_LEVEL_EVENT = 10;
+  BeyondAiTargetAcquisitionReason_NERVE_TARGET = 11;
+  BeyondAiTargetAcquisitionReason_SPECIAL_ALERT = 12;
+  BeyondAiTargetAcquisitionReason_BY_CHILDREN = 13;
+  BeyondAiTargetAcquisitionReason_BY_SUMMON = 14;
+  BeyondAiTargetAcquisitionReason_MANUAL_COMMAND = 15;
+  BeyondAiTargetAcquisitionReason_HEAL = 16;
+  BeyondAiTargetAcquisitionReason_BEYOND_BLUEPRINT_ADD = 17;
+  BeyondAiTargetAcquisitionReason_BEYOND_TAUNT = 18;
+  BeyondAiTargetAcquisitionReason_MP_ACTION_ADD = 19;
+  BeyondAiTargetAcquisitionReason_SQUAD = 20;
+  BeyondAiTargetAcquisitionReason_MAX_ENTER_COMBAT = 100;
+  BeyondAiTargetAcquisitionReason_SELF = 101;
+  BeyondAiTargetAcquisitionReason_ENTITY_INVALID = 102;
+  BeyondAiTargetAcquisitionReason_ENTITY_DISAPPEAR = 103;
+  BeyondAiTargetAcquisitionReason_ENTITY_FAR = 104;
+  BeyondAiTargetAcquisitionReason_ENTITY_FAR_OUT_DEFEND_AREA = 105;
+  BeyondAiTargetAcquisitionReason_LOST_PATH = 106;
+  BeyondAiTargetAcquisitionReason_OUT_OF_ZONE = 107;
+  BeyondAiTargetAcquisitionReason_PATH_FINDING = 108;
+  BeyondAiTargetAcquisitionReason_FORCE = 109;
+  BeyondAiTargetAcquisitionReason_VEHICLE_NO_AVATAR = 110;
+  BeyondAiTargetAcquisitionReason_CLEAR_HATRED_SGV = 111;
+  BeyondAiTargetAcquisitionReason_CHANGE_AVATAR = 112;
+  BeyondAiTargetAcquisitionReason_CHANGE_AVATAR_CANDIDATE = 113;
+  BeyondAiTargetAcquisitionReason_FORCE_LEAVE_COMBAT = 114;
+  BeyondAiTargetAcquisitionReason_THROUGH_WATER_SURFACE = 115;
+  BeyondAiTargetAcquisitionReason_ENTITY_NOT_ALIVE = 116;
+  BeyondAiTargetAcquisitionReason_TARGET_GLOBAL_VALUE = 117;
+  BeyondAiTargetAcquisitionReason_CHANGE_CAMP_ID = 118;
+  BeyondAiTargetAcquisitionReason_BEYOND_BLUEPRINT_REMOVE = 119;
+  BeyondAiTargetAcquisitionReason_MP_ACTION_REMOVE = 120;
+  BeyondAiTargetAcquisitionReason_DENY_LOCK_ON = 121;
+}

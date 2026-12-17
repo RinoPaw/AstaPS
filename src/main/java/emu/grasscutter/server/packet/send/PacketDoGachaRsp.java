@@ -42,27 +42,12 @@ public class PacketDoGachaRsp extends BasePacket {
 
         if (banner.hasEpitomized()) {
             int wishItemId = banner.sanitizeWishItemId(gachaInfo.getWishItemId());
-            rsp.setIsEpitomized(true)
-                    .setWishItemId(wishItemId)
+            rsp.setWishItemId(wishItemId)
                     .setWishProgress(wishItemId > 0 ? gachaInfo.getFailedChosenItemPulls() : 0)
                     .setWishMaxProgress(banner.getWishMaxProgress());
         }
 
-        this.setData(withRadiance(rsp.build(), radiance));
-    }
-
-    /**
-     * Capturing Radiance: 7.1 DoGachaRsp carries a bool at field 286 (not present in the generated
-     * class, so it is written straight to the wire). Set when the response contains a 5-star, and
-     * the client plays the radiance animation.
-     */
-    private static byte[] withRadiance(DoGachaRsp rsp, boolean radiance) {
-        byte[] base = rsp.toByteArray();
-        if (!radiance) return base;
-        java.io.ByteArrayOutputStream out = new java.io.ByteArrayOutputStream(base.length + 16);
-        out.writeBytes(base);
-        emu.grasscutter.game.player.BeyondProfilePictureWire.varintField(out, 286, 1);
-        return out.toByteArray();
+        this.setData(rsp.setIsCapturingRadiance(radiance));
     }
 
     public PacketDoGachaRsp() {

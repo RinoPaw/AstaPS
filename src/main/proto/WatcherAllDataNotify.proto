@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 27522
 message WatcherAllDataNotify {
-  repeated uint32 watcher_list = 12;
+  repeated uint32 watcher_list = 14;
 }

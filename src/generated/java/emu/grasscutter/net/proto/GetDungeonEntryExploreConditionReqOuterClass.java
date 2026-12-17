@@ -31,24 +31,28 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 dungeon_entry_scene_point_id = 5;</code>
-     * @return The dungeonEntryScenePointId.
-     */
-    int getDungeonEntryScenePointId();
-
-    /**
      * <code>uint32 scene_id = 1;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 dungeon_entry_config_id = 4;</code>
+     * <code>uint32 point_id = 2;</code>
+     * @return The pointId.
+     */
+    int getPointId();
+
+    /**
+     * <code>uint32 dungeon_entry_config_id = 6;</code>
      * @return The dungeonEntryConfigId.
      */
     int getDungeonEntryConfigId();
   }
   /**
+   * <pre>
+   * CmdId: 23138
+   * </pre>
+   *
    * Protobuf type {@code GetDungeonEntryExploreConditionReq}
    */
   public static final class GetDungeonEntryExploreConditionReq extends
@@ -90,17 +94,6 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
               emu.grasscutter.net.proto.GetDungeonEntryExploreConditionReqOuterClass.GetDungeonEntryExploreConditionReq.class, emu.grasscutter.net.proto.GetDungeonEntryExploreConditionReqOuterClass.GetDungeonEntryExploreConditionReq.Builder.class);
     }
 
-    public static final int DUNGEON_ENTRY_SCENE_POINT_ID_FIELD_NUMBER = 5;
-    private int dungeonEntryScenePointId_ = 0;
-    /**
-     * <code>uint32 dungeon_entry_scene_point_id = 5;</code>
-     * @return The dungeonEntryScenePointId.
-     */
-    @java.lang.Override
-    public int getDungeonEntryScenePointId() {
-      return dungeonEntryScenePointId_;
-    }
-
     public static final int SCENE_ID_FIELD_NUMBER = 1;
     private int sceneId_ = 0;
     /**
@@ -112,10 +105,21 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
       return sceneId_;
     }
 
-    public static final int DUNGEON_ENTRY_CONFIG_ID_FIELD_NUMBER = 4;
+    public static final int POINT_ID_FIELD_NUMBER = 2;
+    private int pointId_ = 0;
+    /**
+     * <code>uint32 point_id = 2;</code>
+     * @return The pointId.
+     */
+    @java.lang.Override
+    public int getPointId() {
+      return pointId_;
+    }
+
+    public static final int DUNGEON_ENTRY_CONFIG_ID_FIELD_NUMBER = 6;
     private int dungeonEntryConfigId_ = 0;
     /**
-     * <code>uint32 dungeon_entry_config_id = 4;</code>
+     * <code>uint32 dungeon_entry_config_id = 6;</code>
      * @return The dungeonEntryConfigId.
      */
     @java.lang.Override
@@ -140,11 +144,11 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
       if (sceneId_ != 0) {
         output.writeUInt32(1, sceneId_);
       }
-      if (dungeonEntryConfigId_ != 0) {
-        output.writeUInt32(4, dungeonEntryConfigId_);
+      if (pointId_ != 0) {
+        output.writeUInt32(2, pointId_);
       }
-      if (dungeonEntryScenePointId_ != 0) {
-        output.writeUInt32(5, dungeonEntryScenePointId_);
+      if (dungeonEntryConfigId_ != 0) {
+        output.writeUInt32(6, dungeonEntryConfigId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -154,13 +158,13 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, sceneId_);
       }
+      if (pointId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, pointId_);
+      }
       if (dungeonEntryConfigId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, dungeonEntryConfigId_);
-      }
-      if (dungeonEntryScenePointId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, dungeonEntryScenePointId_);
+          .computeUInt32Size(6, dungeonEntryConfigId_);
       }
       return size;
     }
@@ -186,10 +190,10 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
       }
       emu.grasscutter.net.proto.GetDungeonEntryExploreConditionReqOuterClass.GetDungeonEntryExploreConditionReq other = (emu.grasscutter.net.proto.GetDungeonEntryExploreConditionReqOuterClass.GetDungeonEntryExploreConditionReq) obj;
 
-      if (getDungeonEntryScenePointId()
-          != other.getDungeonEntryScenePointId()) return false;
       if (getSceneId()
           != other.getSceneId()) return false;
+      if (getPointId()
+          != other.getPointId()) return false;
       if (getDungeonEntryConfigId()
           != other.getDungeonEntryConfigId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +207,10 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + DUNGEON_ENTRY_SCENE_POINT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDungeonEntryScenePointId();
       hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSceneId();
+      hash = (37 * hash) + POINT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPointId();
       hash = (37 * hash) + DUNGEON_ENTRY_CONFIG_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDungeonEntryConfigId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -307,6 +311,10 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23138
+     * </pre>
+     *
      * Protobuf type {@code GetDungeonEntryExploreConditionReq}
      */
     public static final class Builder extends
@@ -340,8 +348,8 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dungeonEntryScenePointId_ = 0;
         sceneId_ = 0;
+        pointId_ = 0;
         dungeonEntryConfigId_ = 0;
         return this;
       }
@@ -377,10 +385,10 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
       private void buildPartial0(emu.grasscutter.net.proto.GetDungeonEntryExploreConditionReqOuterClass.GetDungeonEntryExploreConditionReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.dungeonEntryScenePointId_ = dungeonEntryScenePointId_;
+          result.sceneId_ = sceneId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.sceneId_ = sceneId_;
+          result.pointId_ = pointId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.dungeonEntryConfigId_ = dungeonEntryConfigId_;
@@ -399,11 +407,11 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetDungeonEntryExploreConditionReqOuterClass.GetDungeonEntryExploreConditionReq other) {
         if (other == emu.grasscutter.net.proto.GetDungeonEntryExploreConditionReqOuterClass.GetDungeonEntryExploreConditionReq.getDefaultInstance()) return this;
-        if (other.getDungeonEntryScenePointId() != 0) {
-          setDungeonEntryScenePointId(other.getDungeonEntryScenePointId());
-        }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
+        }
+        if (other.getPointId() != 0) {
+          setPointId(other.getPointId());
         }
         if (other.getDungeonEntryConfigId() != 0) {
           setDungeonEntryConfigId(other.getDungeonEntryConfigId());
@@ -434,19 +442,19 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
                 break;
               case 8: {
                 sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 32: {
+              case 16: {
+                pointId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 48: {
                 dungeonEntryConfigId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 32
-              case 40: {
-                dungeonEntryScenePointId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 40
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -463,38 +471,6 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
         return this;
       }
       private int bitField0_;
-
-      private int dungeonEntryScenePointId_ ;
-      /**
-       * <code>uint32 dungeon_entry_scene_point_id = 5;</code>
-       * @return The dungeonEntryScenePointId.
-       */
-      @java.lang.Override
-      public int getDungeonEntryScenePointId() {
-        return dungeonEntryScenePointId_;
-      }
-      /**
-       * <code>uint32 dungeon_entry_scene_point_id = 5;</code>
-       * @param value The dungeonEntryScenePointId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDungeonEntryScenePointId(int value) {
-
-        dungeonEntryScenePointId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 dungeon_entry_scene_point_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDungeonEntryScenePointId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        dungeonEntryScenePointId_ = 0;
-        onChanged();
-        return this;
-      }
 
       private int sceneId_ ;
       /**
@@ -513,7 +489,7 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
       public Builder setSceneId(int value) {
 
         sceneId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -522,15 +498,47 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         sceneId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pointId_ ;
+      /**
+       * <code>uint32 point_id = 2;</code>
+       * @return The pointId.
+       */
+      @java.lang.Override
+      public int getPointId() {
+        return pointId_;
+      }
+      /**
+       * <code>uint32 point_id = 2;</code>
+       * @param value The pointId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPointId(int value) {
+
+        pointId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 point_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPointId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pointId_ = 0;
         onChanged();
         return this;
       }
 
       private int dungeonEntryConfigId_ ;
       /**
-       * <code>uint32 dungeon_entry_config_id = 4;</code>
+       * <code>uint32 dungeon_entry_config_id = 6;</code>
        * @return The dungeonEntryConfigId.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
         return dungeonEntryConfigId_;
       }
       /**
-       * <code>uint32 dungeon_entry_config_id = 4;</code>
+       * <code>uint32 dungeon_entry_config_id = 6;</code>
        * @param value The dungeonEntryConfigId to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
         return this;
       }
       /**
-       * <code>uint32 dungeon_entry_config_id = 4;</code>
+       * <code>uint32 dungeon_entry_config_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonEntryConfigId() {
@@ -626,11 +634,10 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
   static {
     java.lang.String[] descriptorData = {
       "\n(GetDungeonEntryExploreConditionReq.pro" +
-      "to\"}\n\"GetDungeonEntryExploreConditionReq" +
-      "\022$\n\034dungeon_entry_scene_point_id\030\005 \001(\r\022\020" +
-      "\n\010scene_id\030\001 \001(\r\022\037\n\027dungeon_entry_config" +
-      "_id\030\004 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "to\"i\n\"GetDungeonEntryExploreConditionReq" +
+      "\022\020\n\010scene_id\030\001 \001(\r\022\020\n\010point_id\030\002 \001(\r\022\037\n\027" +
+      "dungeon_entry_config_id\030\006 \001(\rB\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +648,7 @@ public final class GetDungeonEntryExploreConditionReqOuterClass extends com.goog
     internal_static_GetDungeonEntryExploreConditionReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetDungeonEntryExploreConditionReq_descriptor,
-        new java.lang.String[] { "DungeonEntryScenePointId", "SceneId", "DungeonEntryConfigId", });
+        new java.lang.String[] { "SceneId", "PointId", "DungeonEntryConfigId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

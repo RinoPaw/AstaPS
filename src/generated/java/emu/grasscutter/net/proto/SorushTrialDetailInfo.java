@@ -31,87 +31,87 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
-     * @return A list containing the iIDDBDAEPKC.
+     * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
+     * @return A list containing the hNBCKPCFKMN.
      */
-    java.util.List<java.lang.Integer> getIIDDBDAEPKCList();
+    java.util.List<java.lang.Integer> getHNBCKPCFKMNList();
     /**
-     * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
-     * @return The count of iIDDBDAEPKC.
+     * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
+     * @return The count of hNBCKPCFKMN.
      */
-    int getIIDDBDAEPKCCount();
+    int getHNBCKPCFKMNCount();
     /**
-     * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
+     * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
      * @param index The index of the element to return.
-     * @return The iIDDBDAEPKC at the given index.
+     * @return The hNBCKPCFKMN at the given index.
      */
-    int getIIDDBDAEPKC(int index);
+    int getHNBCKPCFKMN(int index);
 
     /**
-     * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
-     * @return A list containing the bBFEAFFLOBA.
+     * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
+     * @return A list containing the mJCCBFOPDDN.
      */
-    java.util.List<java.lang.Integer> getBBFEAFFLOBAList();
+    java.util.List<java.lang.Integer> getMJCCBFOPDDNList();
     /**
-     * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
-     * @return The count of bBFEAFFLOBA.
+     * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
+     * @return The count of mJCCBFOPDDN.
      */
-    int getBBFEAFFLOBACount();
+    int getMJCCBFOPDDNCount();
     /**
-     * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
+     * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
      * @param index The index of the element to return.
-     * @return The bBFEAFFLOBA at the given index.
+     * @return The mJCCBFOPDDN at the given index.
      */
-    int getBBFEAFFLOBA(int index);
+    int getMJCCBFOPDDN(int index);
 
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+     * @return A list containing the hPKKLBDHKDE.
      */
-    int getKCGIACHFPOCCount();
+    java.util.List<java.lang.Integer> getHPKKLBDHKDEList();
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+     * @return The count of hPKKLBDHKDE.
      */
-    boolean containsKCGIACHFPOC(
+    int getHPKKLBDHKDECount();
+    /**
+     * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+     * @param index The index of the element to return.
+     * @return The hPKKLBDHKDE at the given index.
+     */
+    int getHPKKLBDHKDE(int index);
+
+    /**
+     * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
+     */
+    int getBJLHCMKMKDJCount();
+    /**
+     * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
+     */
+    boolean containsBJLHCMKMKDJ(
         int key);
     /**
-     * Use {@link #getKCGIACHFPOCMap()} instead.
+     * Use {@link #getBJLHCMKMKDJMap()} instead.
      */
     @java.lang.Deprecated
     java.util.Map<java.lang.Integer, java.lang.Integer>
-    getKCGIACHFPOC();
+    getBJLHCMKMKDJ();
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
-    getKCGIACHFPOCMap();
+    getBJLHCMKMKDJMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
      */
-    int getKCGIACHFPOCOrDefault(
+    int getBJLHCMKMKDJOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
      */
-    int getKCGIACHFPOCOrThrow(
+    int getBJLHCMKMKDJOrThrow(
         int key);
-
-    /**
-     * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-     * @return A list containing the hOPCJHIJDDK.
-     */
-    java.util.List<java.lang.Integer> getHOPCJHIJDDKList();
-    /**
-     * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-     * @return The count of hOPCJHIJDDK.
-     */
-    int getHOPCJHIJDDKCount();
-    /**
-     * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-     * @param index The index of the element to return.
-     * @return The hOPCJHIJDDK at the given index.
-     */
-    int getHOPCJHIJDDK(int index);
   }
   /**
    * Protobuf type {@code _SorushTrialDetailInfo}
@@ -135,9 +135,9 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       super(builder);
     }
     private _SorushTrialDetailInfo() {
-      iIDDBDAEPKC_ = emptyIntList();
-      bBFEAFFLOBA_ = emptyIntList();
-      hOPCJHIJDDK_ = emptyIntList();
+      hNBCKPCFKMN_ = emptyIntList();
+      mJCCBFOPDDN_ = emptyIntList();
+      hPKKLBDHKDE_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -155,8 +155,8 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 20002:
-          return internalGetKCGIACHFPOC();
+        case 4:
+          return internalGetBJLHCMKMKDJ();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -170,73 +170,103 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.SorushTrialDetailInfo._SorushTrialDetailInfo.class, emu.grasscutter.net.proto.SorushTrialDetailInfo._SorushTrialDetailInfo.Builder.class);
     }
 
-    public static final int IIDDBDAEPKC_FIELD_NUMBER = 20000;
+    public static final int HNBCKPCFKMN_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iIDDBDAEPKC_ =
+    private com.google.protobuf.Internal.IntList hNBCKPCFKMN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
-     * @return A list containing the iIDDBDAEPKC.
+     * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
+     * @return A list containing the hNBCKPCFKMN.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getIIDDBDAEPKCList() {
-      return iIDDBDAEPKC_;
+        getHNBCKPCFKMNList() {
+      return hNBCKPCFKMN_;
     }
     /**
-     * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
-     * @return The count of iIDDBDAEPKC.
+     * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
+     * @return The count of hNBCKPCFKMN.
      */
-    public int getIIDDBDAEPKCCount() {
-      return iIDDBDAEPKC_.size();
+    public int getHNBCKPCFKMNCount() {
+      return hNBCKPCFKMN_.size();
     }
     /**
-     * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
+     * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
      * @param index The index of the element to return.
-     * @return The iIDDBDAEPKC at the given index.
+     * @return The hNBCKPCFKMN at the given index.
      */
-    public int getIIDDBDAEPKC(int index) {
-      return iIDDBDAEPKC_.getInt(index);
+    public int getHNBCKPCFKMN(int index) {
+      return hNBCKPCFKMN_.getInt(index);
     }
-    private int iIDDBDAEPKCMemoizedSerializedSize = -1;
+    private int hNBCKPCFKMNMemoizedSerializedSize = -1;
 
-    public static final int BBFEAFFLOBA_FIELD_NUMBER = 20001;
+    public static final int MJCCBFOPDDN_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bBFEAFFLOBA_ =
+    private com.google.protobuf.Internal.IntList mJCCBFOPDDN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
-     * @return A list containing the bBFEAFFLOBA.
+     * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
+     * @return A list containing the mJCCBFOPDDN.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getBBFEAFFLOBAList() {
-      return bBFEAFFLOBA_;
+        getMJCCBFOPDDNList() {
+      return mJCCBFOPDDN_;
     }
     /**
-     * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
-     * @return The count of bBFEAFFLOBA.
+     * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
+     * @return The count of mJCCBFOPDDN.
      */
-    public int getBBFEAFFLOBACount() {
-      return bBFEAFFLOBA_.size();
+    public int getMJCCBFOPDDNCount() {
+      return mJCCBFOPDDN_.size();
     }
     /**
-     * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
+     * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
      * @param index The index of the element to return.
-     * @return The bBFEAFFLOBA at the given index.
+     * @return The mJCCBFOPDDN at the given index.
      */
-    public int getBBFEAFFLOBA(int index) {
-      return bBFEAFFLOBA_.getInt(index);
+    public int getMJCCBFOPDDN(int index) {
+      return mJCCBFOPDDN_.getInt(index);
     }
-    private int bBFEAFFLOBAMemoizedSerializedSize = -1;
+    private int mJCCBFOPDDNMemoizedSerializedSize = -1;
 
-    public static final int KCGIACHFPOC_FIELD_NUMBER = 20002;
-    private static final class KCGIACHFPOCDefaultEntryHolder {
+    public static final int HPKKLBDHKDE_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList hPKKLBDHKDE_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+     * @return A list containing the hPKKLBDHKDE.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getHPKKLBDHKDEList() {
+      return hPKKLBDHKDE_;
+    }
+    /**
+     * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+     * @return The count of hPKKLBDHKDE.
+     */
+    public int getHPKKLBDHKDECount() {
+      return hPKKLBDHKDE_.size();
+    }
+    /**
+     * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+     * @param index The index of the element to return.
+     * @return The hPKKLBDHKDE at the given index.
+     */
+    public int getHPKKLBDHKDE(int index) {
+      return hPKKLBDHKDE_.getInt(index);
+    }
+    private int hPKKLBDHKDEMemoizedSerializedSize = -1;
+
+    public static final int BJLHCMKMKDJ_FIELD_NUMBER = 4;
+    private static final class BJLHCMKMKDJDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
               com.google.protobuf.MapEntry
               .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.SorushTrialDetailInfo.internal_static__SorushTrialDetailInfo_KCGIACHFPOCEntry_descriptor, 
+                  emu.grasscutter.net.proto.SorushTrialDetailInfo.internal_static__SorushTrialDetailInfo_BJLHCMKMKDJEntry_descriptor, 
                   com.google.protobuf.WireFormat.FieldType.UINT32,
                   0,
                   com.google.protobuf.WireFormat.FieldType.UINT32,
@@ -244,98 +274,68 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     }
     @SuppressWarnings("serial")
     private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> kCGIACHFPOC_;
+        java.lang.Integer, java.lang.Integer> bJLHCMKMKDJ_;
     private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetKCGIACHFPOC() {
-      if (kCGIACHFPOC_ == null) {
+    internalGetBJLHCMKMKDJ() {
+      if (bJLHCMKMKDJ_ == null) {
         return com.google.protobuf.MapField.emptyMapField(
-            KCGIACHFPOCDefaultEntryHolder.defaultEntry);
+            BJLHCMKMKDJDefaultEntryHolder.defaultEntry);
       }
-      return kCGIACHFPOC_;
+      return bJLHCMKMKDJ_;
     }
-    public int getKCGIACHFPOCCount() {
-      return internalGetKCGIACHFPOC().getMap().size();
+    public int getBJLHCMKMKDJCount() {
+      return internalGetBJLHCMKMKDJ().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
      */
     @java.lang.Override
-    public boolean containsKCGIACHFPOC(
+    public boolean containsBJLHCMKMKDJ(
         int key) {
 
-      return internalGetKCGIACHFPOC().getMap().containsKey(key);
+      return internalGetBJLHCMKMKDJ().getMap().containsKey(key);
     }
     /**
-     * Use {@link #getKCGIACHFPOCMap()} instead.
+     * Use {@link #getBJLHCMKMKDJMap()} instead.
      */
     @java.lang.Override
     @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getKCGIACHFPOC() {
-      return getKCGIACHFPOCMap();
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getBJLHCMKMKDJ() {
+      return getBJLHCMKMKDJMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
      */
     @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getKCGIACHFPOCMap() {
-      return internalGetKCGIACHFPOC().getMap();
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getBJLHCMKMKDJMap() {
+      return internalGetBJLHCMKMKDJ().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
      */
     @java.lang.Override
-    public int getKCGIACHFPOCOrDefault(
+    public int getBJLHCMKMKDJOrDefault(
         int key,
         int defaultValue) {
 
       java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetKCGIACHFPOC().getMap();
+          internalGetBJLHCMKMKDJ().getMap();
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+     * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
      */
     @java.lang.Override
-    public int getKCGIACHFPOCOrThrow(
+    public int getBJLHCMKMKDJOrThrow(
         int key) {
 
       java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetKCGIACHFPOC().getMap();
+          internalGetBJLHCMKMKDJ().getMap();
       if (!map.containsKey(key)) {
         throw new java.lang.IllegalArgumentException();
       }
       return map.get(key);
     }
-
-    public static final int HOPCJHIJDDK_FIELD_NUMBER = 20003;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hOPCJHIJDDK_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-     * @return A list containing the hOPCJHIJDDK.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getHOPCJHIJDDKList() {
-      return hOPCJHIJDDK_;
-    }
-    /**
-     * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-     * @return The count of hOPCJHIJDDK.
-     */
-    public int getHOPCJHIJDDKCount() {
-      return hOPCJHIJDDK_.size();
-    }
-    /**
-     * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-     * @param index The index of the element to return.
-     * @return The hOPCJHIJDDK at the given index.
-     */
-    public int getHOPCJHIJDDK(int index) {
-      return hOPCJHIJDDK_.getInt(index);
-    }
-    private int hOPCJHIJDDKMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -352,88 +352,88 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getIIDDBDAEPKCList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(iIDDBDAEPKCMemoizedSerializedSize);
+      if (getHNBCKPCFKMNList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(hNBCKPCFKMNMemoizedSerializedSize);
       }
-      for (int i = 0; i < iIDDBDAEPKC_.size(); i++) {
-        output.writeUInt32NoTag(iIDDBDAEPKC_.getInt(i));
+      for (int i = 0; i < hNBCKPCFKMN_.size(); i++) {
+        output.writeUInt32NoTag(hNBCKPCFKMN_.getInt(i));
       }
-      if (getBBFEAFFLOBAList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(bBFEAFFLOBAMemoizedSerializedSize);
+      if (getMJCCBFOPDDNList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(mJCCBFOPDDNMemoizedSerializedSize);
       }
-      for (int i = 0; i < bBFEAFFLOBA_.size(); i++) {
-        output.writeUInt32NoTag(bBFEAFFLOBA_.getInt(i));
+      for (int i = 0; i < mJCCBFOPDDN_.size(); i++) {
+        output.writeUInt32NoTag(mJCCBFOPDDN_.getInt(i));
+      }
+      if (getHPKKLBDHKDEList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(hPKKLBDHKDEMemoizedSerializedSize);
+      }
+      for (int i = 0; i < hPKKLBDHKDE_.size(); i++) {
+        output.writeUInt32NoTag(hPKKLBDHKDE_.getInt(i));
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
-          internalGetKCGIACHFPOC(),
-          KCGIACHFPOCDefaultEntryHolder.defaultEntry,
-          20002);
-      if (getHOPCJHIJDDKList().size() > 0) {
-        output.writeUInt32NoTag(160026);
-        output.writeUInt32NoTag(hOPCJHIJDDKMemoizedSerializedSize);
-      }
-      for (int i = 0; i < hOPCJHIJDDK_.size(); i++) {
-        output.writeUInt32NoTag(hOPCJHIJDDK_.getInt(i));
-      }
+          internalGetBJLHCMKMKDJ(),
+          BJLHCMKMKDJDefaultEntryHolder.defaultEntry,
+          4);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < iIDDBDAEPKC_.size(); i++) {
+        for (int i = 0; i < hNBCKPCFKMN_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(iIDDBDAEPKC_.getInt(i));
+            .computeUInt32SizeNoTag(hNBCKPCFKMN_.getInt(i));
         }
         size += dataSize;
-        if (!getIIDDBDAEPKCList().isEmpty()) {
-          size += 3;
+        if (!getHNBCKPCFKMNList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        iIDDBDAEPKCMemoizedSerializedSize = dataSize;
+        hNBCKPCFKMNMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < bBFEAFFLOBA_.size(); i++) {
+        for (int i = 0; i < mJCCBFOPDDN_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(bBFEAFFLOBA_.getInt(i));
+            .computeUInt32SizeNoTag(mJCCBFOPDDN_.getInt(i));
         }
         size += dataSize;
-        if (!getBBFEAFFLOBAList().isEmpty()) {
-          size += 3;
+        if (!getMJCCBFOPDDNList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        bBFEAFFLOBAMemoizedSerializedSize = dataSize;
+        mJCCBFOPDDNMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < hPKKLBDHKDE_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(hPKKLBDHKDE_.getInt(i));
+        }
+        size += dataSize;
+        if (!getHPKKLBDHKDEList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        hPKKLBDHKDEMemoizedSerializedSize = dataSize;
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetKCGIACHFPOC().getMap().entrySet()) {
+           : internalGetBJLHCMKMKDJ().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        kCGIACHFPOC__ = KCGIACHFPOCDefaultEntryHolder.defaultEntry.newBuilderForType()
+        bJLHCMKMKDJ__ = BJLHCMKMKDJDefaultEntryHolder.defaultEntry.newBuilderForType()
             .setKey(entry.getKey())
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20002, kCGIACHFPOC__);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < hOPCJHIJDDK_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(hOPCJHIJDDK_.getInt(i));
-        }
-        size += dataSize;
-        if (!getHOPCJHIJDDKList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        hOPCJHIJDDKMemoizedSerializedSize = dataSize;
+            .computeMessageSize(4, bJLHCMKMKDJ__);
       }
       return size;
     }
@@ -459,14 +459,14 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.SorushTrialDetailInfo._SorushTrialDetailInfo other = (emu.grasscutter.net.proto.SorushTrialDetailInfo._SorushTrialDetailInfo) obj;
 
-      if (!getIIDDBDAEPKCList()
-          .equals(other.getIIDDBDAEPKCList())) return false;
-      if (!getBBFEAFFLOBAList()
-          .equals(other.getBBFEAFFLOBAList())) return false;
-      if (!internalGetKCGIACHFPOC().equals(
-          other.internalGetKCGIACHFPOC())) return false;
-      if (!getHOPCJHIJDDKList()
-          .equals(other.getHOPCJHIJDDKList())) return false;
+      if (!getHNBCKPCFKMNList()
+          .equals(other.getHNBCKPCFKMNList())) return false;
+      if (!getMJCCBFOPDDNList()
+          .equals(other.getMJCCBFOPDDNList())) return false;
+      if (!getHPKKLBDHKDEList()
+          .equals(other.getHPKKLBDHKDEList())) return false;
+      if (!internalGetBJLHCMKMKDJ().equals(
+          other.internalGetBJLHCMKMKDJ())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -478,21 +478,21 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getIIDDBDAEPKCCount() > 0) {
-        hash = (37 * hash) + IIDDBDAEPKC_FIELD_NUMBER;
-        hash = (53 * hash) + getIIDDBDAEPKCList().hashCode();
+      if (getHNBCKPCFKMNCount() > 0) {
+        hash = (37 * hash) + HNBCKPCFKMN_FIELD_NUMBER;
+        hash = (53 * hash) + getHNBCKPCFKMNList().hashCode();
       }
-      if (getBBFEAFFLOBACount() > 0) {
-        hash = (37 * hash) + BBFEAFFLOBA_FIELD_NUMBER;
-        hash = (53 * hash) + getBBFEAFFLOBAList().hashCode();
+      if (getMJCCBFOPDDNCount() > 0) {
+        hash = (37 * hash) + MJCCBFOPDDN_FIELD_NUMBER;
+        hash = (53 * hash) + getMJCCBFOPDDNList().hashCode();
       }
-      if (!internalGetKCGIACHFPOC().getMap().isEmpty()) {
-        hash = (37 * hash) + KCGIACHFPOC_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetKCGIACHFPOC().hashCode();
+      if (getHPKKLBDHKDECount() > 0) {
+        hash = (37 * hash) + HPKKLBDHKDE_FIELD_NUMBER;
+        hash = (53 * hash) + getHPKKLBDHKDEList().hashCode();
       }
-      if (getHOPCJHIJDDKCount() > 0) {
-        hash = (37 * hash) + HOPCJHIJDDK_FIELD_NUMBER;
-        hash = (53 * hash) + getHOPCJHIJDDKList().hashCode();
+      if (!internalGetBJLHCMKMKDJ().getMap().isEmpty()) {
+        hash = (37 * hash) + BJLHCMKMKDJ_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetBJLHCMKMKDJ().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -607,8 +607,8 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 20002:
-            return internalGetKCGIACHFPOC();
+          case 4:
+            return internalGetBJLHCMKMKDJ();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -618,8 +618,8 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 20002:
-            return internalGetMutableKCGIACHFPOC();
+          case 4:
+            return internalGetMutableBJLHCMKMKDJ();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -647,10 +647,10 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iIDDBDAEPKC_ = emptyIntList();
-        bBFEAFFLOBA_ = emptyIntList();
-        internalGetMutableKCGIACHFPOC().clear();
-        hOPCJHIJDDK_ = emptyIntList();
+        hNBCKPCFKMN_ = emptyIntList();
+        mJCCBFOPDDN_ = emptyIntList();
+        hPKKLBDHKDE_ = emptyIntList();
+        internalGetMutableBJLHCMKMKDJ().clear();
         return this;
       }
 
@@ -685,20 +685,20 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.SorushTrialDetailInfo._SorushTrialDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          iIDDBDAEPKC_.makeImmutable();
-          result.iIDDBDAEPKC_ = iIDDBDAEPKC_;
+          hNBCKPCFKMN_.makeImmutable();
+          result.hNBCKPCFKMN_ = hNBCKPCFKMN_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          bBFEAFFLOBA_.makeImmutable();
-          result.bBFEAFFLOBA_ = bBFEAFFLOBA_;
+          mJCCBFOPDDN_.makeImmutable();
+          result.mJCCBFOPDDN_ = mJCCBFOPDDN_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.kCGIACHFPOC_ = internalGetKCGIACHFPOC();
-          result.kCGIACHFPOC_.makeImmutable();
+          hPKKLBDHKDE_.makeImmutable();
+          result.hPKKLBDHKDE_ = hPKKLBDHKDE_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          hOPCJHIJDDK_.makeImmutable();
-          result.hOPCJHIJDDK_ = hOPCJHIJDDK_;
+          result.bJLHCMKMKDJ_ = internalGetBJLHCMKMKDJ();
+          result.bJLHCMKMKDJ_.makeImmutable();
         }
       }
 
@@ -714,42 +714,42 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SorushTrialDetailInfo._SorushTrialDetailInfo other) {
         if (other == emu.grasscutter.net.proto.SorushTrialDetailInfo._SorushTrialDetailInfo.getDefaultInstance()) return this;
-        if (!other.iIDDBDAEPKC_.isEmpty()) {
-          if (iIDDBDAEPKC_.isEmpty()) {
-            iIDDBDAEPKC_ = other.iIDDBDAEPKC_;
-            iIDDBDAEPKC_.makeImmutable();
+        if (!other.hNBCKPCFKMN_.isEmpty()) {
+          if (hNBCKPCFKMN_.isEmpty()) {
+            hNBCKPCFKMN_ = other.hNBCKPCFKMN_;
+            hNBCKPCFKMN_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureIIDDBDAEPKCIsMutable();
-            iIDDBDAEPKC_.addAll(other.iIDDBDAEPKC_);
+            ensureHNBCKPCFKMNIsMutable();
+            hNBCKPCFKMN_.addAll(other.hNBCKPCFKMN_);
           }
           onChanged();
         }
-        if (!other.bBFEAFFLOBA_.isEmpty()) {
-          if (bBFEAFFLOBA_.isEmpty()) {
-            bBFEAFFLOBA_ = other.bBFEAFFLOBA_;
-            bBFEAFFLOBA_.makeImmutable();
+        if (!other.mJCCBFOPDDN_.isEmpty()) {
+          if (mJCCBFOPDDN_.isEmpty()) {
+            mJCCBFOPDDN_ = other.mJCCBFOPDDN_;
+            mJCCBFOPDDN_.makeImmutable();
             bitField0_ |= 0x00000002;
           } else {
-            ensureBBFEAFFLOBAIsMutable();
-            bBFEAFFLOBA_.addAll(other.bBFEAFFLOBA_);
+            ensureMJCCBFOPDDNIsMutable();
+            mJCCBFOPDDN_.addAll(other.mJCCBFOPDDN_);
           }
           onChanged();
         }
-        internalGetMutableKCGIACHFPOC().mergeFrom(
-            other.internalGetKCGIACHFPOC());
-        bitField0_ |= 0x00000004;
-        if (!other.hOPCJHIJDDK_.isEmpty()) {
-          if (hOPCJHIJDDK_.isEmpty()) {
-            hOPCJHIJDDK_ = other.hOPCJHIJDDK_;
-            hOPCJHIJDDK_.makeImmutable();
-            bitField0_ |= 0x00000008;
+        if (!other.hPKKLBDHKDE_.isEmpty()) {
+          if (hPKKLBDHKDE_.isEmpty()) {
+            hPKKLBDHKDE_ = other.hPKKLBDHKDE_;
+            hPKKLBDHKDE_.makeImmutable();
+            bitField0_ |= 0x00000004;
           } else {
-            ensureHOPCJHIJDDKIsMutable();
-            hOPCJHIJDDK_.addAll(other.hOPCJHIJDDK_);
+            ensureHPKKLBDHKDEIsMutable();
+            hPKKLBDHKDE_.addAll(other.hPKKLBDHKDE_);
           }
           onChanged();
         }
+        internalGetMutableBJLHCMKMKDJ().mergeFrom(
+            other.internalGetBJLHCMKMKDJ());
+        bitField0_ |= 0x00000008;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -774,63 +774,63 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 160000: {
+              case 8: {
                 int v = input.readUInt32();
-                ensureIIDDBDAEPKCIsMutable();
-                iIDDBDAEPKC_.addInt(v);
+                ensureHNBCKPCFKMNIsMutable();
+                hNBCKPCFKMN_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureIIDDBDAEPKCIsMutable();
+                ensureHNBCKPCFKMNIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  iIDDBDAEPKC_.addInt(input.readUInt32());
+                  hNBCKPCFKMN_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
+              } // case 10
+              case 16: {
                 int v = input.readUInt32();
-                ensureBBFEAFFLOBAIsMutable();
-                bBFEAFFLOBA_.addInt(v);
+                ensureMJCCBFOPDDNIsMutable();
+                mJCCBFOPDDN_.addInt(v);
                 break;
-              } // case 160008
-              case 160010: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureBBFEAFFLOBAIsMutable();
+                ensureMJCCBFOPDDNIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  bBFEAFFLOBA_.addInt(input.readUInt32());
+                  mJCCBFOPDDN_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160010
-              case 160018: {
+              } // case 18
+              case 24: {
+                int v = input.readUInt32();
+                ensureHPKKLBDHKDEIsMutable();
+                hPKKLBDHKDE_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureHPKKLBDHKDEIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  hPKKLBDHKDE_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 34: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                kCGIACHFPOC__ = input.readMessage(
-                    KCGIACHFPOCDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableKCGIACHFPOC().getMutableMap().put(
-                    kCGIACHFPOC__.getKey(), kCGIACHFPOC__.getValue());
-                bitField0_ |= 0x00000004;
+                bJLHCMKMKDJ__ = input.readMessage(
+                    BJLHCMKMKDJDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableBJLHCMKMKDJ().getMutableMap().put(
+                    bJLHCMKMKDJ__.getKey(), bJLHCMKMKDJ__.getValue());
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 160018
-              case 160024: {
-                int v = input.readUInt32();
-                ensureHOPCJHIJDDKIsMutable();
-                hOPCJHIJDDK_.addInt(v);
-                break;
-              } // case 160024
-              case 160026: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureHOPCJHIJDDKIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  hOPCJHIJDDK_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160026
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -848,263 +848,347 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList iIDDBDAEPKC_ = emptyIntList();
-      private void ensureIIDDBDAEPKCIsMutable() {
-        if (!iIDDBDAEPKC_.isModifiable()) {
-          iIDDBDAEPKC_ = makeMutableCopy(iIDDBDAEPKC_);
+      private com.google.protobuf.Internal.IntList hNBCKPCFKMN_ = emptyIntList();
+      private void ensureHNBCKPCFKMNIsMutable() {
+        if (!hNBCKPCFKMN_.isModifiable()) {
+          hNBCKPCFKMN_ = makeMutableCopy(hNBCKPCFKMN_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
-       * @return A list containing the iIDDBDAEPKC.
+       * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
+       * @return A list containing the hNBCKPCFKMN.
        */
       public java.util.List<java.lang.Integer>
-          getIIDDBDAEPKCList() {
-        iIDDBDAEPKC_.makeImmutable();
-        return iIDDBDAEPKC_;
+          getHNBCKPCFKMNList() {
+        hNBCKPCFKMN_.makeImmutable();
+        return hNBCKPCFKMN_;
       }
       /**
-       * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
-       * @return The count of iIDDBDAEPKC.
+       * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
+       * @return The count of hNBCKPCFKMN.
        */
-      public int getIIDDBDAEPKCCount() {
-        return iIDDBDAEPKC_.size();
+      public int getHNBCKPCFKMNCount() {
+        return hNBCKPCFKMN_.size();
       }
       /**
-       * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
+       * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
        * @param index The index of the element to return.
-       * @return The iIDDBDAEPKC at the given index.
+       * @return The hNBCKPCFKMN at the given index.
        */
-      public int getIIDDBDAEPKC(int index) {
-        return iIDDBDAEPKC_.getInt(index);
+      public int getHNBCKPCFKMN(int index) {
+        return hNBCKPCFKMN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
+       * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
        * @param index The index to set the value at.
-       * @param value The iIDDBDAEPKC to set.
+       * @param value The hNBCKPCFKMN to set.
        * @return This builder for chaining.
        */
-      public Builder setIIDDBDAEPKC(
+      public Builder setHNBCKPCFKMN(
           int index, int value) {
 
-        ensureIIDDBDAEPKCIsMutable();
-        iIDDBDAEPKC_.setInt(index, value);
+        ensureHNBCKPCFKMNIsMutable();
+        hNBCKPCFKMN_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
-       * @param value The iIDDBDAEPKC to add.
+       * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
+       * @param value The hNBCKPCFKMN to add.
        * @return This builder for chaining.
        */
-      public Builder addIIDDBDAEPKC(int value) {
+      public Builder addHNBCKPCFKMN(int value) {
 
-        ensureIIDDBDAEPKCIsMutable();
-        iIDDBDAEPKC_.addInt(value);
+        ensureHNBCKPCFKMNIsMutable();
+        hNBCKPCFKMN_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
-       * @param values The iIDDBDAEPKC to add.
+       * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
+       * @param values The hNBCKPCFKMN to add.
        * @return This builder for chaining.
        */
-      public Builder addAllIIDDBDAEPKC(
+      public Builder addAllHNBCKPCFKMN(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureIIDDBDAEPKCIsMutable();
+        ensureHNBCKPCFKMNIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, iIDDBDAEPKC_);
+            values, hNBCKPCFKMN_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 IIDDBDAEPKC = 20000;</code>
+       * <code>repeated uint32 HNBCKPCFKMN = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIIDDBDAEPKC() {
-        iIDDBDAEPKC_ = emptyIntList();
+      public Builder clearHNBCKPCFKMN() {
+        hNBCKPCFKMN_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList bBFEAFFLOBA_ = emptyIntList();
-      private void ensureBBFEAFFLOBAIsMutable() {
-        if (!bBFEAFFLOBA_.isModifiable()) {
-          bBFEAFFLOBA_ = makeMutableCopy(bBFEAFFLOBA_);
+      private com.google.protobuf.Internal.IntList mJCCBFOPDDN_ = emptyIntList();
+      private void ensureMJCCBFOPDDNIsMutable() {
+        if (!mJCCBFOPDDN_.isModifiable()) {
+          mJCCBFOPDDN_ = makeMutableCopy(mJCCBFOPDDN_);
         }
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
-       * @return A list containing the bBFEAFFLOBA.
+       * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
+       * @return A list containing the mJCCBFOPDDN.
        */
       public java.util.List<java.lang.Integer>
-          getBBFEAFFLOBAList() {
-        bBFEAFFLOBA_.makeImmutable();
-        return bBFEAFFLOBA_;
+          getMJCCBFOPDDNList() {
+        mJCCBFOPDDN_.makeImmutable();
+        return mJCCBFOPDDN_;
       }
       /**
-       * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
-       * @return The count of bBFEAFFLOBA.
+       * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
+       * @return The count of mJCCBFOPDDN.
        */
-      public int getBBFEAFFLOBACount() {
-        return bBFEAFFLOBA_.size();
+      public int getMJCCBFOPDDNCount() {
+        return mJCCBFOPDDN_.size();
       }
       /**
-       * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
+       * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
        * @param index The index of the element to return.
-       * @return The bBFEAFFLOBA at the given index.
+       * @return The mJCCBFOPDDN at the given index.
        */
-      public int getBBFEAFFLOBA(int index) {
-        return bBFEAFFLOBA_.getInt(index);
+      public int getMJCCBFOPDDN(int index) {
+        return mJCCBFOPDDN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
+       * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
        * @param index The index to set the value at.
-       * @param value The bBFEAFFLOBA to set.
+       * @param value The mJCCBFOPDDN to set.
        * @return This builder for chaining.
        */
-      public Builder setBBFEAFFLOBA(
+      public Builder setMJCCBFOPDDN(
           int index, int value) {
 
-        ensureBBFEAFFLOBAIsMutable();
-        bBFEAFFLOBA_.setInt(index, value);
+        ensureMJCCBFOPDDNIsMutable();
+        mJCCBFOPDDN_.setInt(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
-       * @param value The bBFEAFFLOBA to add.
+       * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
+       * @param value The mJCCBFOPDDN to add.
        * @return This builder for chaining.
        */
-      public Builder addBBFEAFFLOBA(int value) {
+      public Builder addMJCCBFOPDDN(int value) {
 
-        ensureBBFEAFFLOBAIsMutable();
-        bBFEAFFLOBA_.addInt(value);
+        ensureMJCCBFOPDDNIsMutable();
+        mJCCBFOPDDN_.addInt(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
-       * @param values The bBFEAFFLOBA to add.
+       * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
+       * @param values The mJCCBFOPDDN to add.
        * @return This builder for chaining.
        */
-      public Builder addAllBBFEAFFLOBA(
+      public Builder addAllMJCCBFOPDDN(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureBBFEAFFLOBAIsMutable();
+        ensureMJCCBFOPDDNIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, bBFEAFFLOBA_);
+            values, mJCCBFOPDDN_);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 BBFEAFFLOBA = 20001;</code>
+       * <code>repeated uint32 MJCCBFOPDDN = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBBFEAFFLOBA() {
-        bBFEAFFLOBA_ = emptyIntList();
+      public Builder clearMJCCBFOPDDN() {
+        mJCCBFOPDDN_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> kCGIACHFPOC_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetKCGIACHFPOC() {
-        if (kCGIACHFPOC_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              KCGIACHFPOCDefaultEntryHolder.defaultEntry);
-        }
-        return kCGIACHFPOC_;
-      }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableKCGIACHFPOC() {
-        if (kCGIACHFPOC_ == null) {
-          kCGIACHFPOC_ = com.google.protobuf.MapField.newMapField(
-              KCGIACHFPOCDefaultEntryHolder.defaultEntry);
-        }
-        if (!kCGIACHFPOC_.isMutable()) {
-          kCGIACHFPOC_ = kCGIACHFPOC_.copy();
+      private com.google.protobuf.Internal.IntList hPKKLBDHKDE_ = emptyIntList();
+      private void ensureHPKKLBDHKDEIsMutable() {
+        if (!hPKKLBDHKDE_.isModifiable()) {
+          hPKKLBDHKDE_ = makeMutableCopy(hPKKLBDHKDE_);
         }
         bitField0_ |= 0x00000004;
-        onChanged();
-        return kCGIACHFPOC_;
-      }
-      public int getKCGIACHFPOCCount() {
-        return internalGetKCGIACHFPOC().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+       * @return A list containing the hPKKLBDHKDE.
+       */
+      public java.util.List<java.lang.Integer>
+          getHPKKLBDHKDEList() {
+        hPKKLBDHKDE_.makeImmutable();
+        return hPKKLBDHKDE_;
+      }
+      /**
+       * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+       * @return The count of hPKKLBDHKDE.
+       */
+      public int getHPKKLBDHKDECount() {
+        return hPKKLBDHKDE_.size();
+      }
+      /**
+       * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+       * @param index The index of the element to return.
+       * @return The hPKKLBDHKDE at the given index.
+       */
+      public int getHPKKLBDHKDE(int index) {
+        return hPKKLBDHKDE_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The hPKKLBDHKDE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHPKKLBDHKDE(
+          int index, int value) {
+
+        ensureHPKKLBDHKDEIsMutable();
+        hPKKLBDHKDE_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+       * @param value The hPKKLBDHKDE to add.
+       * @return This builder for chaining.
+       */
+      public Builder addHPKKLBDHKDE(int value) {
+
+        ensureHPKKLBDHKDEIsMutable();
+        hPKKLBDHKDE_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+       * @param values The hPKKLBDHKDE to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllHPKKLBDHKDE(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureHPKKLBDHKDEIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, hPKKLBDHKDE_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HPKKLBDHKDE = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHPKKLBDHKDE() {
+        hPKKLBDHKDE_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> bJLHCMKMKDJ_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetBJLHCMKMKDJ() {
+        if (bJLHCMKMKDJ_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              BJLHCMKMKDJDefaultEntryHolder.defaultEntry);
+        }
+        return bJLHCMKMKDJ_;
+      }
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableBJLHCMKMKDJ() {
+        if (bJLHCMKMKDJ_ == null) {
+          bJLHCMKMKDJ_ = com.google.protobuf.MapField.newMapField(
+              BJLHCMKMKDJDefaultEntryHolder.defaultEntry);
+        }
+        if (!bJLHCMKMKDJ_.isMutable()) {
+          bJLHCMKMKDJ_ = bJLHCMKMKDJ_.copy();
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return bJLHCMKMKDJ_;
+      }
+      public int getBJLHCMKMKDJCount() {
+        return internalGetBJLHCMKMKDJ().getMap().size();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
        */
       @java.lang.Override
-      public boolean containsKCGIACHFPOC(
+      public boolean containsBJLHCMKMKDJ(
           int key) {
 
-        return internalGetKCGIACHFPOC().getMap().containsKey(key);
+        return internalGetBJLHCMKMKDJ().getMap().containsKey(key);
       }
       /**
-       * Use {@link #getKCGIACHFPOCMap()} instead.
+       * Use {@link #getBJLHCMKMKDJMap()} instead.
        */
       @java.lang.Override
       @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getKCGIACHFPOC() {
-        return getKCGIACHFPOCMap();
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getBJLHCMKMKDJ() {
+        return getBJLHCMKMKDJMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
        */
       @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getKCGIACHFPOCMap() {
-        return internalGetKCGIACHFPOC().getMap();
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getBJLHCMKMKDJMap() {
+        return internalGetBJLHCMKMKDJ().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
        */
       @java.lang.Override
-      public int getKCGIACHFPOCOrDefault(
+      public int getBJLHCMKMKDJOrDefault(
           int key,
           int defaultValue) {
 
         java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetKCGIACHFPOC().getMap();
+            internalGetBJLHCMKMKDJ().getMap();
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
        */
       @java.lang.Override
-      public int getKCGIACHFPOCOrThrow(
+      public int getBJLHCMKMKDJOrThrow(
           int key) {
 
         java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetKCGIACHFPOC().getMap();
+            internalGetBJLHCMKMKDJ().getMap();
         if (!map.containsKey(key)) {
           throw new java.lang.IllegalArgumentException();
         }
         return map.get(key);
       }
-      public Builder clearKCGIACHFPOC() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        internalGetMutableKCGIACHFPOC().getMutableMap()
+      public Builder clearBJLHCMKMKDJ() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        internalGetMutableBJLHCMKMKDJ().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
        */
-      public Builder removeKCGIACHFPOC(
+      public Builder removeBJLHCMKMKDJ(
           int key) {
 
-        internalGetMutableKCGIACHFPOC().getMutableMap()
+        internalGetMutableBJLHCMKMKDJ().getMutableMap()
             .remove(key);
         return this;
       }
@@ -1113,115 +1197,31 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
        */
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableKCGIACHFPOC() {
-        bitField0_ |= 0x00000004;
-        return internalGetMutableKCGIACHFPOC().getMutableMap();
+          getMutableBJLHCMKMKDJ() {
+        bitField0_ |= 0x00000008;
+        return internalGetMutableBJLHCMKMKDJ().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
        */
-      public Builder putKCGIACHFPOC(
+      public Builder putBJLHCMKMKDJ(
           int key,
           int value) {
 
 
-        internalGetMutableKCGIACHFPOC().getMutableMap()
+        internalGetMutableBJLHCMKMKDJ().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; KCGIACHFPOC = 20002;</code>
+       * <code>map&lt;uint32, uint32&gt; BJLHCMKMKDJ = 4;</code>
        */
-      public Builder putAllKCGIACHFPOC(
+      public Builder putAllBJLHCMKMKDJ(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableKCGIACHFPOC().getMutableMap()
+        internalGetMutableBJLHCMKMKDJ().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000004;
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList hOPCJHIJDDK_ = emptyIntList();
-      private void ensureHOPCJHIJDDKIsMutable() {
-        if (!hOPCJHIJDDK_.isModifiable()) {
-          hOPCJHIJDDK_ = makeMutableCopy(hOPCJHIJDDK_);
-        }
         bitField0_ |= 0x00000008;
-      }
-      /**
-       * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-       * @return A list containing the hOPCJHIJDDK.
-       */
-      public java.util.List<java.lang.Integer>
-          getHOPCJHIJDDKList() {
-        hOPCJHIJDDK_.makeImmutable();
-        return hOPCJHIJDDK_;
-      }
-      /**
-       * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-       * @return The count of hOPCJHIJDDK.
-       */
-      public int getHOPCJHIJDDKCount() {
-        return hOPCJHIJDDK_.size();
-      }
-      /**
-       * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-       * @param index The index of the element to return.
-       * @return The hOPCJHIJDDK at the given index.
-       */
-      public int getHOPCJHIJDDK(int index) {
-        return hOPCJHIJDDK_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-       * @param index The index to set the value at.
-       * @param value The hOPCJHIJDDK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHOPCJHIJDDK(
-          int index, int value) {
-
-        ensureHOPCJHIJDDKIsMutable();
-        hOPCJHIJDDK_.setInt(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-       * @param value The hOPCJHIJDDK to add.
-       * @return This builder for chaining.
-       */
-      public Builder addHOPCJHIJDDK(int value) {
-
-        ensureHOPCJHIJDDKIsMutable();
-        hOPCJHIJDDK_.addInt(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-       * @param values The hOPCJHIJDDK to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllHOPCJHIJDDK(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureHOPCJHIJDDKIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, hOPCJHIJDDK_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HOPCJHIJDDK = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHOPCJHIJDDK() {
-        hOPCJHIJDDK_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
         return this;
       }
 
@@ -1282,10 +1282,10 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__SorushTrialDetailInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static__SorushTrialDetailInfo_KCGIACHFPOCEntry_descriptor;
+    internal_static__SorushTrialDetailInfo_BJLHCMKMKDJEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static__SorushTrialDetailInfo_KCGIACHFPOCEntry_fieldAccessorTable;
+      internal_static__SorushTrialDetailInfo_BJLHCMKMKDJEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1295,13 +1295,13 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_SorushTrialDetailInfo.proto\"\322\001\n\026_Soru" +
-      "shTrialDetailInfo\022\025\n\013IIDDBDAEPKC\030\240\234\001 \003(\r" +
-      "\022\025\n\013BBFEAFFLOBA\030\241\234\001 \003(\r\022?\n\013KCGIACHFPOC\030\242" +
-      "\234\001 \003(\0132(._SorushTrialDetailInfo.KCGIACHF" +
-      "POCEntry\022\025\n\013HOPCJHIJDDK\030\243\234\001 \003(\r\0322\n\020KCGIA" +
-      "CHFPOCEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:" +
-      "\0028\001B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\034_SorushTrialDetailInfo.proto\"\312\001\n\026_Soru" +
+      "shTrialDetailInfo\022\023\n\013HNBCKPCFKMN\030\001 \003(\r\022\023" +
+      "\n\013MJCCBFOPDDN\030\002 \003(\r\022\023\n\013HPKKLBDHKDE\030\003 \003(\r" +
+      "\022=\n\013BJLHCMKMKDJ\030\004 \003(\0132(._SorushTrialDeta" +
+      "ilInfo.BJLHCMKMKDJEntry\0322\n\020BJLHCMKMKDJEn" +
+      "try\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1312,12 +1312,12 @@ public final class SorushTrialDetailInfo extends com.google.protobuf.GeneratedFi
     internal_static__SorushTrialDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SorushTrialDetailInfo_descriptor,
-        new java.lang.String[] { "IIDDBDAEPKC", "BBFEAFFLOBA", "KCGIACHFPOC", "HOPCJHIJDDK", });
-    internal_static__SorushTrialDetailInfo_KCGIACHFPOCEntry_descriptor =
+        new java.lang.String[] { "HNBCKPCFKMN", "MJCCBFOPDDN", "HPKKLBDHKDE", "BJLHCMKMKDJ", });
+    internal_static__SorushTrialDetailInfo_BJLHCMKMKDJEntry_descriptor =
       internal_static__SorushTrialDetailInfo_descriptor.getNestedType(0);
-    internal_static__SorushTrialDetailInfo_KCGIACHFPOCEntry_fieldAccessorTable = new
+    internal_static__SorushTrialDetailInfo_BJLHCMKMKDJEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static__SorushTrialDetailInfo_KCGIACHFPOCEntry_descriptor,
+        internal_static__SorushTrialDetailInfo_BJLHCMKMKDJEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
   }

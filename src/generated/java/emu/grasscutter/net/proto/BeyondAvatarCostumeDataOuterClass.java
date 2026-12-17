@@ -31,145 +31,141 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 OBNGHILBAGG = 1;</code>
-     * @return The oBNGHILBAGG.
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
-    int getOBNGHILBAGG();
-
+    java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> 
+        getCostumeSetListList();
     /**
-     * <code>uint64 avatar_guid = 2;</code>
-     * @return The avatarGuid.
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
-    long getAvatarGuid();
-
+    emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getCostumeSetList(int index);
     /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> 
-        getPlanNameListList();
+    int getCostumeSetListCount();
     /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
-    emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName getPlanNameList(int index);
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> 
+        getCostumeSetListOrBuilderList();
     /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
-    int getPlanNameListCount();
-    /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> 
-        getPlanNameListOrBuilderList();
-    /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-     */
-    emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder getPlanNameListOrBuilder(
+    emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getCostumeSetListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 BCBABNKEGGF = 4;</code>
-     * @return The bCBABNKEGGF.
+     * <code>uint32 MDNEAOKALNF = 7;</code>
+     * @return The mDNEAOKALNF.
      */
-    int getBCBABNKEGGF();
+    int getMDNEAOKALNF();
 
     /**
-     * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+     * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
      * @return Whether the displayInfo field is set.
      */
     boolean hasDisplayInfo();
     /**
-     * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+     * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
      * @return The displayInfo.
      */
     emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo getDisplayInfo();
     /**
-     * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+     * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
      */
     emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfoOrBuilder getDisplayInfoOrBuilder();
 
     /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> 
-        getEOCDEFCJCMEList();
-    /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo getEOCDEFCJCME(int index);
-    /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    int getEOCDEFCJCMECount();
-    /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> 
-        getEOCDEFCJCMEOrBuilderList();
-    /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder getEOCDEFCJCMEOrBuilder(
-        int index);
-
-    /**
-     * <code>uint32 JLHJEOJBCCM = 10;</code>
-     * @return The jLHJEOJBCCM.
-     */
-    int getJLHJEOJBCCM();
-
-    /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getStyleOrderListList();
     /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getStyleOrderList(int index);
     /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
      */
     int getStyleOrderListCount();
     /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getStyleOrderListOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getStyleOrderListOrBuilder(
         int index);
 
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>uint32 OMNALEIEJCD = 10;</code>
+     * @return The oMNALEIEJCD.
      */
-    java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> 
-        getCostumeSetListList();
+    int getOMNALEIEJCD();
+
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>uint64 avatar_guid = 11;</code>
+     * @return The avatarGuid.
      */
-    emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getCostumeSetList(int index);
+    long getAvatarGuid();
+
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
      */
-    int getCostumeSetListCount();
+    java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> 
+        getNKCHKDJKEKGList();
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> 
-        getCostumeSetListOrBuilderList();
+    emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo getNKCHKDJKEKG(int index);
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
      */
-    emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getCostumeSetListOrBuilder(
+    int getNKCHKDJKEKGCount();
+    /**
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> 
+        getNKCHKDJKEKGOrBuilderList();
+    /**
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+     */
+    emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder getNKCHKDJKEKGOrBuilder(
+        int index);
+
+    /**
+     * <code>uint32 OICAGJBJBDA = 13;</code>
+     * @return The oICAGJBJBDA.
+     */
+    int getOICAGJBJBDA();
+
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> 
+        getPlanNameListList();
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName getPlanNameList(int index);
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    int getPlanNameListCount();
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> 
+        getPlanNameListOrBuilderList();
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder getPlanNameListOrBuilder(
         int index);
   }
   /**
-   * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
-   * </pre>
-   *
    * Protobuf type {@code BeyondAvatarCostumeData}
    */
   public static final class BeyondAvatarCostumeData extends
@@ -191,10 +187,10 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       super(builder);
     }
     private BeyondAvatarCostumeData() {
-      planNameList_ = java.util.Collections.emptyList();
-      eOCDEFCJCME_ = java.util.Collections.emptyList();
-      styleOrderList_ = java.util.Collections.emptyList();
       costumeSetList_ = java.util.Collections.emptyList();
+      styleOrderList_ = java.util.Collections.emptyList();
+      nKCHKDJKEKG_ = java.util.Collections.emptyList();
+      planNameList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -216,211 +212,18 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
     }
 
     private int bitField0_;
-    public static final int OBNGHILBAGG_FIELD_NUMBER = 1;
-    private int oBNGHILBAGG_ = 0;
-    /**
-     * <code>uint32 OBNGHILBAGG = 1;</code>
-     * @return The oBNGHILBAGG.
-     */
-    @java.lang.Override
-    public int getOBNGHILBAGG() {
-      return oBNGHILBAGG_;
-    }
-
-    public static final int AVATAR_GUID_FIELD_NUMBER = 2;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 2;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
-
-    public static final int PLAN_NAME_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> planNameList_;
-    /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> getPlanNameListList() {
-      return planNameList_;
-    }
-    /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> 
-        getPlanNameListOrBuilderList() {
-      return planNameList_;
-    }
-    /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-     */
-    @java.lang.Override
-    public int getPlanNameListCount() {
-      return planNameList_.size();
-    }
-    /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName getPlanNameList(int index) {
-      return planNameList_.get(index);
-    }
-    /**
-     * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder getPlanNameListOrBuilder(
-        int index) {
-      return planNameList_.get(index);
-    }
-
-    public static final int BCBABNKEGGF_FIELD_NUMBER = 4;
-    private int bCBABNKEGGF_ = 0;
-    /**
-     * <code>uint32 BCBABNKEGGF = 4;</code>
-     * @return The bCBABNKEGGF.
-     */
-    @java.lang.Override
-    public int getBCBABNKEGGF() {
-      return bCBABNKEGGF_;
-    }
-
-    public static final int DISPLAY_INFO_FIELD_NUMBER = 6;
-    private emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo displayInfo_;
-    /**
-     * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
-     * @return Whether the displayInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasDisplayInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
-     * @return The displayInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo getDisplayInfo() {
-      return displayInfo_ == null ? emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.getDefaultInstance() : displayInfo_;
-    }
-    /**
-     * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfoOrBuilder getDisplayInfoOrBuilder() {
-      return displayInfo_ == null ? emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.getDefaultInstance() : displayInfo_;
-    }
-
-    public static final int EOCDEFCJCME_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> eOCDEFCJCME_;
-    /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> getEOCDEFCJCMEList() {
-      return eOCDEFCJCME_;
-    }
-    /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> 
-        getEOCDEFCJCMEOrBuilderList() {
-      return eOCDEFCJCME_;
-    }
-    /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    @java.lang.Override
-    public int getEOCDEFCJCMECount() {
-      return eOCDEFCJCME_.size();
-    }
-    /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo getEOCDEFCJCME(int index) {
-      return eOCDEFCJCME_.get(index);
-    }
-    /**
-     * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder getEOCDEFCJCMEOrBuilder(
-        int index) {
-      return eOCDEFCJCME_.get(index);
-    }
-
-    public static final int JLHJEOJBCCM_FIELD_NUMBER = 10;
-    private int jLHJEOJBCCM_ = 0;
-    /**
-     * <code>uint32 JLHJEOJBCCM = 10;</code>
-     * @return The jLHJEOJBCCM.
-     */
-    @java.lang.Override
-    public int getJLHJEOJBCCM() {
-      return jLHJEOJBCCM_;
-    }
-
-    public static final int STYLE_ORDER_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> styleOrderList_;
-    /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getStyleOrderListList() {
-      return styleOrderList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getStyleOrderListOrBuilderList() {
-      return styleOrderList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
-     */
-    @java.lang.Override
-    public int getStyleOrderListCount() {
-      return styleOrderList_.size();
-    }
-    /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getStyleOrderList(int index) {
-      return styleOrderList_.get(index);
-    }
-    /**
-     * <code>repeated .Uint32Pair style_order_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getStyleOrderListOrBuilder(
-        int index) {
-      return styleOrderList_.get(index);
-    }
-
-    public static final int COSTUME_SET_LIST_FIELD_NUMBER = 12;
+    public static final int COSTUME_SET_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> costumeSetList_;
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> getCostumeSetListList() {
       return costumeSetList_;
     }
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> 
@@ -428,26 +231,219 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       return costumeSetList_;
     }
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
     @java.lang.Override
     public int getCostumeSetListCount() {
       return costumeSetList_.size();
     }
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getCostumeSetList(int index) {
       return costumeSetList_.get(index);
     }
     /**
-     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+     * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getCostumeSetListOrBuilder(
         int index) {
       return costumeSetList_.get(index);
+    }
+
+    public static final int MDNEAOKALNF_FIELD_NUMBER = 7;
+    private int mDNEAOKALNF_ = 0;
+    /**
+     * <code>uint32 MDNEAOKALNF = 7;</code>
+     * @return The mDNEAOKALNF.
+     */
+    @java.lang.Override
+    public int getMDNEAOKALNF() {
+      return mDNEAOKALNF_;
+    }
+
+    public static final int DISPLAY_INFO_FIELD_NUMBER = 8;
+    private emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo displayInfo_;
+    /**
+     * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
+     * @return Whether the displayInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasDisplayInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
+     * @return The displayInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo getDisplayInfo() {
+      return displayInfo_ == null ? emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.getDefaultInstance() : displayInfo_;
+    }
+    /**
+     * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfoOrBuilder getDisplayInfoOrBuilder() {
+      return displayInfo_ == null ? emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.getDefaultInstance() : displayInfo_;
+    }
+
+    public static final int STYLE_ORDER_LIST_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> styleOrderList_;
+    /**
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getStyleOrderListList() {
+      return styleOrderList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getStyleOrderListOrBuilderList() {
+      return styleOrderList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
+     */
+    @java.lang.Override
+    public int getStyleOrderListCount() {
+      return styleOrderList_.size();
+    }
+    /**
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getStyleOrderList(int index) {
+      return styleOrderList_.get(index);
+    }
+    /**
+     * <code>repeated .Uint32Pair style_order_list = 9;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getStyleOrderListOrBuilder(
+        int index) {
+      return styleOrderList_.get(index);
+    }
+
+    public static final int OMNALEIEJCD_FIELD_NUMBER = 10;
+    private int oMNALEIEJCD_ = 0;
+    /**
+     * <code>uint32 OMNALEIEJCD = 10;</code>
+     * @return The oMNALEIEJCD.
+     */
+    @java.lang.Override
+    public int getOMNALEIEJCD() {
+      return oMNALEIEJCD_;
+    }
+
+    public static final int AVATAR_GUID_FIELD_NUMBER = 11;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 11;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
+    }
+
+    public static final int NKCHKDJKEKG_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> nKCHKDJKEKG_;
+    /**
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> getNKCHKDJKEKGList() {
+      return nKCHKDJKEKG_;
+    }
+    /**
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> 
+        getNKCHKDJKEKGOrBuilderList() {
+      return nKCHKDJKEKG_;
+    }
+    /**
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+     */
+    @java.lang.Override
+    public int getNKCHKDJKEKGCount() {
+      return nKCHKDJKEKG_.size();
+    }
+    /**
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo getNKCHKDJKEKG(int index) {
+      return nKCHKDJKEKG_.get(index);
+    }
+    /**
+     * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder getNKCHKDJKEKGOrBuilder(
+        int index) {
+      return nKCHKDJKEKG_.get(index);
+    }
+
+    public static final int OICAGJBJBDA_FIELD_NUMBER = 13;
+    private int oICAGJBJBDA_ = 0;
+    /**
+     * <code>uint32 OICAGJBJBDA = 13;</code>
+     * @return The oICAGJBJBDA.
+     */
+    @java.lang.Override
+    public int getOICAGJBJBDA() {
+      return oICAGJBJBDA_;
+    }
+
+    public static final int PLAN_NAME_LIST_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> planNameList_;
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> getPlanNameListList() {
+      return planNameList_;
+    }
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> 
+        getPlanNameListOrBuilderList() {
+      return planNameList_;
+    }
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    @java.lang.Override
+    public int getPlanNameListCount() {
+      return planNameList_.size();
+    }
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName getPlanNameList(int index) {
+      return planNameList_.get(index);
+    }
+    /**
+     * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder getPlanNameListOrBuilder(
+        int index) {
+      return planNameList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -464,74 +460,53 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (oBNGHILBAGG_ != 0) {
-        output.writeUInt32(1, oBNGHILBAGG_);
+      for (int i = 0; i < costumeSetList_.size(); i++) {
+        output.writeMessage(1, costumeSetList_.get(i));
       }
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(2, avatarGuid_);
-      }
-      for (int i = 0; i < planNameList_.size(); i++) {
-        output.writeMessage(3, planNameList_.get(i));
-      }
-      if (bCBABNKEGGF_ != 0) {
-        output.writeUInt32(4, bCBABNKEGGF_);
+      if (mDNEAOKALNF_ != 0) {
+        output.writeUInt32(7, mDNEAOKALNF_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getDisplayInfo());
-      }
-      for (int i = 0; i < eOCDEFCJCME_.size(); i++) {
-        output.writeMessage(7, eOCDEFCJCME_.get(i));
-      }
-      if (jLHJEOJBCCM_ != 0) {
-        output.writeUInt32(10, jLHJEOJBCCM_);
+        output.writeMessage(8, getDisplayInfo());
       }
       for (int i = 0; i < styleOrderList_.size(); i++) {
-        output.writeMessage(11, styleOrderList_.get(i));
+        output.writeMessage(9, styleOrderList_.get(i));
       }
-      for (int i = 0; i < costumeSetList_.size(); i++) {
-        output.writeMessage(12, costumeSetList_.get(i));
+      if (oMNALEIEJCD_ != 0) {
+        output.writeUInt32(10, oMNALEIEJCD_);
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(11, avatarGuid_);
+      }
+      for (int i = 0; i < nKCHKDJKEKG_.size(); i++) {
+        output.writeMessage(12, nKCHKDJKEKG_.get(i));
+      }
+      if (oICAGJBJBDA_ != 0) {
+        output.writeUInt32(13, oICAGJBJBDA_);
+      }
+      for (int i = 0; i < planNameList_.size(); i++) {
+        output.writeMessage(14, planNameList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (oBNGHILBAGG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, oBNGHILBAGG_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, avatarGuid_);
-      }
 
           {
-            final int count = planNameList_.size();
+            final int count = costumeSetList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(planNameList_.get(i));
+                .computeMessageSizeNoTag(costumeSetList_.get(i));
             }
             size += 1 * count;
           }
-      if (bCBABNKEGGF_ != 0) {
+      if (mDNEAOKALNF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, bCBABNKEGGF_);
+          .computeUInt32Size(7, mDNEAOKALNF_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getDisplayInfo());
-      }
-
-          {
-            final int count = eOCDEFCJCME_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(eOCDEFCJCME_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (jLHJEOJBCCM_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, jLHJEOJBCCM_);
+          .computeMessageSize(8, getDisplayInfo());
       }
 
           {
@@ -542,12 +517,33 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
+      if (oMNALEIEJCD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, oMNALEIEJCD_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(11, avatarGuid_);
+      }
 
           {
-            final int count = costumeSetList_.size();
+            final int count = nKCHKDJKEKG_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(costumeSetList_.get(i));
+                .computeMessageSizeNoTag(nKCHKDJKEKG_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (oICAGJBJBDA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, oICAGJBJBDA_);
+      }
+
+          {
+            final int count = planNameList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(planNameList_.get(i));
             }
             size += 1 * count;
           }
@@ -575,27 +571,27 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData other = (emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData) obj;
 
-      if (getOBNGHILBAGG()
-          != other.getOBNGHILBAGG()) return false;
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
-      if (!getPlanNameListList()
-          .equals(other.getPlanNameListList())) return false;
-      if (getBCBABNKEGGF()
-          != other.getBCBABNKEGGF()) return false;
+      if (!getCostumeSetListList()
+          .equals(other.getCostumeSetListList())) return false;
+      if (getMDNEAOKALNF()
+          != other.getMDNEAOKALNF()) return false;
       if (hasDisplayInfo() != other.hasDisplayInfo()) return false;
       if (hasDisplayInfo()) {
         if (!getDisplayInfo()
             .equals(other.getDisplayInfo())) return false;
       }
-      if (!getEOCDEFCJCMEList()
-          .equals(other.getEOCDEFCJCMEList())) return false;
-      if (getJLHJEOJBCCM()
-          != other.getJLHJEOJBCCM()) return false;
       if (!getStyleOrderListList()
           .equals(other.getStyleOrderListList())) return false;
-      if (!getCostumeSetListList()
-          .equals(other.getCostumeSetListList())) return false;
+      if (getOMNALEIEJCD()
+          != other.getOMNALEIEJCD()) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
+      if (!getNKCHKDJKEKGList()
+          .equals(other.getNKCHKDJKEKGList())) return false;
+      if (getOICAGJBJBDA()
+          != other.getOICAGJBJBDA()) return false;
+      if (!getPlanNameListList()
+          .equals(other.getPlanNameListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -607,34 +603,34 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OBNGHILBAGG_FIELD_NUMBER;
-      hash = (53 * hash) + getOBNGHILBAGG();
-      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAvatarGuid());
-      if (getPlanNameListCount() > 0) {
-        hash = (37 * hash) + PLAN_NAME_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getPlanNameListList().hashCode();
+      if (getCostumeSetListCount() > 0) {
+        hash = (37 * hash) + COSTUME_SET_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getCostumeSetListList().hashCode();
       }
-      hash = (37 * hash) + BCBABNKEGGF_FIELD_NUMBER;
-      hash = (53 * hash) + getBCBABNKEGGF();
+      hash = (37 * hash) + MDNEAOKALNF_FIELD_NUMBER;
+      hash = (53 * hash) + getMDNEAOKALNF();
       if (hasDisplayInfo()) {
         hash = (37 * hash) + DISPLAY_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getDisplayInfo().hashCode();
       }
-      if (getEOCDEFCJCMECount() > 0) {
-        hash = (37 * hash) + EOCDEFCJCME_FIELD_NUMBER;
-        hash = (53 * hash) + getEOCDEFCJCMEList().hashCode();
-      }
-      hash = (37 * hash) + JLHJEOJBCCM_FIELD_NUMBER;
-      hash = (53 * hash) + getJLHJEOJBCCM();
       if (getStyleOrderListCount() > 0) {
         hash = (37 * hash) + STYLE_ORDER_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getStyleOrderListList().hashCode();
       }
-      if (getCostumeSetListCount() > 0) {
-        hash = (37 * hash) + COSTUME_SET_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getCostumeSetListList().hashCode();
+      hash = (37 * hash) + OMNALEIEJCD_FIELD_NUMBER;
+      hash = (53 * hash) + getOMNALEIEJCD();
+      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAvatarGuid());
+      if (getNKCHKDJKEKGCount() > 0) {
+        hash = (37 * hash) + NKCHKDJKEKG_FIELD_NUMBER;
+        hash = (53 * hash) + getNKCHKDJKEKGList().hashCode();
+      }
+      hash = (37 * hash) + OICAGJBJBDA_FIELD_NUMBER;
+      hash = (53 * hash) + getOICAGJBJBDA();
+      if (getPlanNameListCount() > 0) {
+        hash = (37 * hash) + PLAN_NAME_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getPlanNameListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -734,10 +730,6 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       return builder;
     }
     /**
-     * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
-     * </pre>
-     *
      * Protobuf type {@code BeyondAvatarCostumeData}
      */
     public static final class Builder extends
@@ -770,52 +762,52 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetPlanNameListFieldBuilder();
-          internalGetDisplayInfoFieldBuilder();
-          internalGetEOCDEFCJCMEFieldBuilder();
-          internalGetStyleOrderListFieldBuilder();
           internalGetCostumeSetListFieldBuilder();
+          internalGetDisplayInfoFieldBuilder();
+          internalGetStyleOrderListFieldBuilder();
+          internalGetNKCHKDJKEKGFieldBuilder();
+          internalGetPlanNameListFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        oBNGHILBAGG_ = 0;
-        avatarGuid_ = 0L;
-        if (planNameListBuilder_ == null) {
-          planNameList_ = java.util.Collections.emptyList();
+        if (costumeSetListBuilder_ == null) {
+          costumeSetList_ = java.util.Collections.emptyList();
         } else {
-          planNameList_ = null;
-          planNameListBuilder_.clear();
+          costumeSetList_ = null;
+          costumeSetListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        bCBABNKEGGF_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000001);
+        mDNEAOKALNF_ = 0;
         displayInfo_ = null;
         if (displayInfoBuilder_ != null) {
           displayInfoBuilder_.dispose();
           displayInfoBuilder_ = null;
         }
-        if (eOCDEFCJCMEBuilder_ == null) {
-          eOCDEFCJCME_ = java.util.Collections.emptyList();
-        } else {
-          eOCDEFCJCME_ = null;
-          eOCDEFCJCMEBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000020);
-        jLHJEOJBCCM_ = 0;
         if (styleOrderListBuilder_ == null) {
           styleOrderList_ = java.util.Collections.emptyList();
         } else {
           styleOrderList_ = null;
           styleOrderListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000080);
-        if (costumeSetListBuilder_ == null) {
-          costumeSetList_ = java.util.Collections.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        oMNALEIEJCD_ = 0;
+        avatarGuid_ = 0L;
+        if (nKCHKDJKEKGBuilder_ == null) {
+          nKCHKDJKEKG_ = java.util.Collections.emptyList();
         } else {
-          costumeSetList_ = null;
-          costumeSetListBuilder_.clear();
+          nKCHKDJKEKG_ = null;
+          nKCHKDJKEKGBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000040);
+        oICAGJBJBDA_ = 0;
+        if (planNameListBuilder_ == null) {
+          planNameList_ = java.util.Collections.emptyList();
+        } else {
+          planNameList_ = null;
+          planNameListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000100);
         return this;
@@ -851,64 +843,64 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData result) {
-        if (planNameListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
-            planNameList_ = java.util.Collections.unmodifiableList(planNameList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
-          }
-          result.planNameList_ = planNameList_;
-        } else {
-          result.planNameList_ = planNameListBuilder_.build();
-        }
-        if (eOCDEFCJCMEBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0)) {
-            eOCDEFCJCME_ = java.util.Collections.unmodifiableList(eOCDEFCJCME_);
-            bitField0_ = (bitField0_ & ~0x00000020);
-          }
-          result.eOCDEFCJCME_ = eOCDEFCJCME_;
-        } else {
-          result.eOCDEFCJCME_ = eOCDEFCJCMEBuilder_.build();
-        }
-        if (styleOrderListBuilder_ == null) {
-          if (((bitField0_ & 0x00000080) != 0)) {
-            styleOrderList_ = java.util.Collections.unmodifiableList(styleOrderList_);
-            bitField0_ = (bitField0_ & ~0x00000080);
-          }
-          result.styleOrderList_ = styleOrderList_;
-        } else {
-          result.styleOrderList_ = styleOrderListBuilder_.build();
-        }
         if (costumeSetListBuilder_ == null) {
-          if (((bitField0_ & 0x00000100) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             costumeSetList_ = java.util.Collections.unmodifiableList(costumeSetList_);
-            bitField0_ = (bitField0_ & ~0x00000100);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.costumeSetList_ = costumeSetList_;
         } else {
           result.costumeSetList_ = costumeSetListBuilder_.build();
         }
+        if (styleOrderListBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0)) {
+            styleOrderList_ = java.util.Collections.unmodifiableList(styleOrderList_);
+            bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.styleOrderList_ = styleOrderList_;
+        } else {
+          result.styleOrderList_ = styleOrderListBuilder_.build();
+        }
+        if (nKCHKDJKEKGBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            nKCHKDJKEKG_ = java.util.Collections.unmodifiableList(nKCHKDJKEKG_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.nKCHKDJKEKG_ = nKCHKDJKEKG_;
+        } else {
+          result.nKCHKDJKEKG_ = nKCHKDJKEKGBuilder_.build();
+        }
+        if (planNameListBuilder_ == null) {
+          if (((bitField0_ & 0x00000100) != 0)) {
+            planNameList_ = java.util.Collections.unmodifiableList(planNameList_);
+            bitField0_ = (bitField0_ & ~0x00000100);
+          }
+          result.planNameList_ = planNameList_;
+        } else {
+          result.planNameList_ = planNameListBuilder_.build();
+        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.oBNGHILBAGG_ = oBNGHILBAGG_;
-        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.avatarGuid_ = avatarGuid_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.bCBABNKEGGF_ = bCBABNKEGGF_;
+          result.mDNEAOKALNF_ = mDNEAOKALNF_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.displayInfo_ = displayInfoBuilder_ == null
               ? displayInfo_
               : displayInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.jLHJEOJBCCM_ = jLHJEOJBCCM_;
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.oMNALEIEJCD_ = oMNALEIEJCD_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.avatarGuid_ = avatarGuid_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.oICAGJBJBDA_ = oICAGJBJBDA_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -925,104 +917,11 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData other) {
         if (other == emu.grasscutter.net.proto.BeyondAvatarCostumeDataOuterClass.BeyondAvatarCostumeData.getDefaultInstance()) return this;
-        if (other.getOBNGHILBAGG() != 0) {
-          setOBNGHILBAGG(other.getOBNGHILBAGG());
-        }
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
-        }
-        if (planNameListBuilder_ == null) {
-          if (!other.planNameList_.isEmpty()) {
-            if (planNameList_.isEmpty()) {
-              planNameList_ = other.planNameList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-            } else {
-              ensurePlanNameListIsMutable();
-              planNameList_.addAll(other.planNameList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.planNameList_.isEmpty()) {
-            if (planNameListBuilder_.isEmpty()) {
-              planNameListBuilder_.dispose();
-              planNameListBuilder_ = null;
-              planNameList_ = other.planNameList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-              planNameListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetPlanNameListFieldBuilder() : null;
-            } else {
-              planNameListBuilder_.addAllMessages(other.planNameList_);
-            }
-          }
-        }
-        if (other.getBCBABNKEGGF() != 0) {
-          setBCBABNKEGGF(other.getBCBABNKEGGF());
-        }
-        if (other.hasDisplayInfo()) {
-          mergeDisplayInfo(other.getDisplayInfo());
-        }
-        if (eOCDEFCJCMEBuilder_ == null) {
-          if (!other.eOCDEFCJCME_.isEmpty()) {
-            if (eOCDEFCJCME_.isEmpty()) {
-              eOCDEFCJCME_ = other.eOCDEFCJCME_;
-              bitField0_ = (bitField0_ & ~0x00000020);
-            } else {
-              ensureEOCDEFCJCMEIsMutable();
-              eOCDEFCJCME_.addAll(other.eOCDEFCJCME_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.eOCDEFCJCME_.isEmpty()) {
-            if (eOCDEFCJCMEBuilder_.isEmpty()) {
-              eOCDEFCJCMEBuilder_.dispose();
-              eOCDEFCJCMEBuilder_ = null;
-              eOCDEFCJCME_ = other.eOCDEFCJCME_;
-              bitField0_ = (bitField0_ & ~0x00000020);
-              eOCDEFCJCMEBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetEOCDEFCJCMEFieldBuilder() : null;
-            } else {
-              eOCDEFCJCMEBuilder_.addAllMessages(other.eOCDEFCJCME_);
-            }
-          }
-        }
-        if (other.getJLHJEOJBCCM() != 0) {
-          setJLHJEOJBCCM(other.getJLHJEOJBCCM());
-        }
-        if (styleOrderListBuilder_ == null) {
-          if (!other.styleOrderList_.isEmpty()) {
-            if (styleOrderList_.isEmpty()) {
-              styleOrderList_ = other.styleOrderList_;
-              bitField0_ = (bitField0_ & ~0x00000080);
-            } else {
-              ensureStyleOrderListIsMutable();
-              styleOrderList_.addAll(other.styleOrderList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.styleOrderList_.isEmpty()) {
-            if (styleOrderListBuilder_.isEmpty()) {
-              styleOrderListBuilder_.dispose();
-              styleOrderListBuilder_ = null;
-              styleOrderList_ = other.styleOrderList_;
-              bitField0_ = (bitField0_ & ~0x00000080);
-              styleOrderListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetStyleOrderListFieldBuilder() : null;
-            } else {
-              styleOrderListBuilder_.addAllMessages(other.styleOrderList_);
-            }
-          }
-        }
         if (costumeSetListBuilder_ == null) {
           if (!other.costumeSetList_.isEmpty()) {
             if (costumeSetList_.isEmpty()) {
               costumeSetList_ = other.costumeSetList_;
-              bitField0_ = (bitField0_ & ~0x00000100);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureCostumeSetListIsMutable();
               costumeSetList_.addAll(other.costumeSetList_);
@@ -1035,12 +934,105 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
               costumeSetListBuilder_.dispose();
               costumeSetListBuilder_ = null;
               costumeSetList_ = other.costumeSetList_;
-              bitField0_ = (bitField0_ & ~0x00000100);
+              bitField0_ = (bitField0_ & ~0x00000001);
               costumeSetListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetCostumeSetListFieldBuilder() : null;
             } else {
               costumeSetListBuilder_.addAllMessages(other.costumeSetList_);
+            }
+          }
+        }
+        if (other.getMDNEAOKALNF() != 0) {
+          setMDNEAOKALNF(other.getMDNEAOKALNF());
+        }
+        if (other.hasDisplayInfo()) {
+          mergeDisplayInfo(other.getDisplayInfo());
+        }
+        if (styleOrderListBuilder_ == null) {
+          if (!other.styleOrderList_.isEmpty()) {
+            if (styleOrderList_.isEmpty()) {
+              styleOrderList_ = other.styleOrderList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+            } else {
+              ensureStyleOrderListIsMutable();
+              styleOrderList_.addAll(other.styleOrderList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.styleOrderList_.isEmpty()) {
+            if (styleOrderListBuilder_.isEmpty()) {
+              styleOrderListBuilder_.dispose();
+              styleOrderListBuilder_ = null;
+              styleOrderList_ = other.styleOrderList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              styleOrderListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetStyleOrderListFieldBuilder() : null;
+            } else {
+              styleOrderListBuilder_.addAllMessages(other.styleOrderList_);
+            }
+          }
+        }
+        if (other.getOMNALEIEJCD() != 0) {
+          setOMNALEIEJCD(other.getOMNALEIEJCD());
+        }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
+        }
+        if (nKCHKDJKEKGBuilder_ == null) {
+          if (!other.nKCHKDJKEKG_.isEmpty()) {
+            if (nKCHKDJKEKG_.isEmpty()) {
+              nKCHKDJKEKG_ = other.nKCHKDJKEKG_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensureNKCHKDJKEKGIsMutable();
+              nKCHKDJKEKG_.addAll(other.nKCHKDJKEKG_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.nKCHKDJKEKG_.isEmpty()) {
+            if (nKCHKDJKEKGBuilder_.isEmpty()) {
+              nKCHKDJKEKGBuilder_.dispose();
+              nKCHKDJKEKGBuilder_ = null;
+              nKCHKDJKEKG_ = other.nKCHKDJKEKG_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              nKCHKDJKEKGBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetNKCHKDJKEKGFieldBuilder() : null;
+            } else {
+              nKCHKDJKEKGBuilder_.addAllMessages(other.nKCHKDJKEKG_);
+            }
+          }
+        }
+        if (other.getOICAGJBJBDA() != 0) {
+          setOICAGJBJBDA(other.getOICAGJBJBDA());
+        }
+        if (planNameListBuilder_ == null) {
+          if (!other.planNameList_.isEmpty()) {
+            if (planNameList_.isEmpty()) {
+              planNameList_ = other.planNameList_;
+              bitField0_ = (bitField0_ & ~0x00000100);
+            } else {
+              ensurePlanNameListIsMutable();
+              planNameList_.addAll(other.planNameList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.planNameList_.isEmpty()) {
+            if (planNameListBuilder_.isEmpty()) {
+              planNameListBuilder_.dispose();
+              planNameListBuilder_ = null;
+              planNameList_ = other.planNameList_;
+              bitField0_ = (bitField0_ & ~0x00000100);
+              planNameListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetPlanNameListFieldBuilder() : null;
+            } else {
+              planNameListBuilder_.addAllMessages(other.planNameList_);
             }
           }
         }
@@ -1068,73 +1060,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 8: {
-                oBNGHILBAGG_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 16: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 26: {
-                emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.parser(),
-                        extensionRegistry);
-                if (planNameListBuilder_ == null) {
-                  ensurePlanNameListIsMutable();
-                  planNameList_.add(m);
-                } else {
-                  planNameListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 26
-              case 32: {
-                bCBABNKEGGF_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 50: {
-                input.readMessage(
-                    internalGetDisplayInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 50
-              case 58: {
-                emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.parser(),
-                        extensionRegistry);
-                if (eOCDEFCJCMEBuilder_ == null) {
-                  ensureEOCDEFCJCMEIsMutable();
-                  eOCDEFCJCME_.add(m);
-                } else {
-                  eOCDEFCJCMEBuilder_.addMessage(m);
-                }
-                break;
-              } // case 58
-              case 80: {
-                jLHJEOJBCCM_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 80
-              case 90: {
-                emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
-                        extensionRegistry);
-                if (styleOrderListBuilder_ == null) {
-                  ensureStyleOrderListIsMutable();
-                  styleOrderList_.add(m);
-                } else {
-                  styleOrderListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 90
-              case 98: {
+              case 10: {
                 emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.parser(),
@@ -1146,7 +1072,73 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
                   costumeSetListBuilder_.addMessage(m);
                 }
                 break;
+              } // case 10
+              case 56: {
+                mDNEAOKALNF_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 66: {
+                input.readMessage(
+                    internalGetDisplayInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 66
+              case 74: {
+                emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
+                        extensionRegistry);
+                if (styleOrderListBuilder_ == null) {
+                  ensureStyleOrderListIsMutable();
+                  styleOrderList_.add(m);
+                } else {
+                  styleOrderListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 74
+              case 80: {
+                oMNALEIEJCD_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 80
+              case 88: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 88
+              case 98: {
+                emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.parser(),
+                        extensionRegistry);
+                if (nKCHKDJKEKGBuilder_ == null) {
+                  ensureNKCHKDJKEKGIsMutable();
+                  nKCHKDJKEKG_.add(m);
+                } else {
+                  nKCHKDJKEKGBuilder_.addMessage(m);
+                }
+                break;
               } // case 98
+              case 104: {
+                oICAGJBJBDA_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 104
+              case 114: {
+                emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.parser(),
+                        extensionRegistry);
+                if (planNameListBuilder_ == null) {
+                  ensurePlanNameListIsMutable();
+                  planNameList_.add(m);
+                } else {
+                  planNameListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1164,332 +1156,268 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private int oBNGHILBAGG_ ;
+      private java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> costumeSetList_ =
+        java.util.Collections.emptyList();
+      private void ensureCostumeSetListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          costumeSetList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo>(costumeSetList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> costumeSetListBuilder_;
+
       /**
-       * <code>uint32 OBNGHILBAGG = 1;</code>
-       * @return The oBNGHILBAGG.
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
        */
-      @java.lang.Override
-      public int getOBNGHILBAGG() {
-        return oBNGHILBAGG_;
+      public java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> getCostumeSetListList() {
+        if (costumeSetListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(costumeSetList_);
+        } else {
+          return costumeSetListBuilder_.getMessageList();
+        }
       }
       /**
-       * <code>uint32 OBNGHILBAGG = 1;</code>
-       * @param value The oBNGHILBAGG to set.
-       * @return This builder for chaining.
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
        */
-      public Builder setOBNGHILBAGG(int value) {
-
-        oBNGHILBAGG_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
+      public int getCostumeSetListCount() {
+        if (costumeSetListBuilder_ == null) {
+          return costumeSetList_.size();
+        } else {
+          return costumeSetListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getCostumeSetList(int index) {
+        if (costumeSetListBuilder_ == null) {
+          return costumeSetList_.get(index);
+        } else {
+          return costumeSetListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public Builder setCostumeSetList(
+          int index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
+        if (costumeSetListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureCostumeSetListIsMutable();
+          costumeSetList_.set(index, value);
+          onChanged();
+        } else {
+          costumeSetListBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>uint32 OBNGHILBAGG = 1;</code>
-       * @return This builder for chaining.
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
        */
-      public Builder clearOBNGHILBAGG() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        oBNGHILBAGG_ = 0;
-        onChanged();
+      public Builder setCostumeSetList(
+          int index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder builderForValue) {
+        if (costumeSetListBuilder_ == null) {
+          ensureCostumeSetListIsMutable();
+          costumeSetList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          costumeSetListBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
       }
-
-      private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 2;</code>
-       * @return The avatarGuid.
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
        */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
+      public Builder addCostumeSetList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
+        if (costumeSetListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureCostumeSetListIsMutable();
+          costumeSetList_.add(value);
+          onChanged();
+        } else {
+          costumeSetListBuilder_.addMessage(value);
+        }
+        return this;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
-       * @param value The avatarGuid to set.
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public Builder addCostumeSetList(
+          int index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
+        if (costumeSetListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureCostumeSetListIsMutable();
+          costumeSetList_.add(index, value);
+          onChanged();
+        } else {
+          costumeSetListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public Builder addCostumeSetList(
+          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder builderForValue) {
+        if (costumeSetListBuilder_ == null) {
+          ensureCostumeSetListIsMutable();
+          costumeSetList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          costumeSetListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public Builder addCostumeSetList(
+          int index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder builderForValue) {
+        if (costumeSetListBuilder_ == null) {
+          ensureCostumeSetListIsMutable();
+          costumeSetList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          costumeSetListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public Builder addAllCostumeSetList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> values) {
+        if (costumeSetListBuilder_ == null) {
+          ensureCostumeSetListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, costumeSetList_);
+          onChanged();
+        } else {
+          costumeSetListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public Builder clearCostumeSetList() {
+        if (costumeSetListBuilder_ == null) {
+          costumeSetList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          costumeSetListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public Builder removeCostumeSetList(int index) {
+        if (costumeSetListBuilder_ == null) {
+          ensureCostumeSetListIsMutable();
+          costumeSetList_.remove(index);
+          onChanged();
+        } else {
+          costumeSetListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder getCostumeSetListBuilder(
+          int index) {
+        return internalGetCostumeSetListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getCostumeSetListOrBuilder(
+          int index) {
+        if (costumeSetListBuilder_ == null) {
+          return costumeSetList_.get(index);  } else {
+          return costumeSetListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> 
+           getCostumeSetListOrBuilderList() {
+        if (costumeSetListBuilder_ != null) {
+          return costumeSetListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(costumeSetList_);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder addCostumeSetListBuilder() {
+        return internalGetCostumeSetListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder addCostumeSetListBuilder(
+          int index) {
+        return internalGetCostumeSetListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 1;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder> 
+           getCostumeSetListBuilderList() {
+        return internalGetCostumeSetListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> 
+          internalGetCostumeSetListFieldBuilder() {
+        if (costumeSetListBuilder_ == null) {
+          costumeSetListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder>(
+                  costumeSetList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          costumeSetList_ = null;
+        }
+        return costumeSetListBuilder_;
+      }
+
+      private int mDNEAOKALNF_ ;
+      /**
+       * <code>uint32 MDNEAOKALNF = 7;</code>
+       * @return The mDNEAOKALNF.
+       */
+      @java.lang.Override
+      public int getMDNEAOKALNF() {
+        return mDNEAOKALNF_;
+      }
+      /**
+       * <code>uint32 MDNEAOKALNF = 7;</code>
+       * @param value The mDNEAOKALNF to set.
        * @return This builder for chaining.
        */
-      public Builder setAvatarGuid(long value) {
+      public Builder setMDNEAOKALNF(int value) {
 
-        avatarGuid_ = value;
+        mDNEAOKALNF_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 2;</code>
+       * <code>uint32 MDNEAOKALNF = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAvatarGuid() {
+      public Builder clearMDNEAOKALNF() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        avatarGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> planNameList_ =
-        java.util.Collections.emptyList();
-      private void ensurePlanNameListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          planNameList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName>(planNameList_);
-          bitField0_ |= 0x00000004;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> planNameListBuilder_;
-
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> getPlanNameListList() {
-        if (planNameListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(planNameList_);
-        } else {
-          return planNameListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public int getPlanNameListCount() {
-        if (planNameListBuilder_ == null) {
-          return planNameList_.size();
-        } else {
-          return planNameListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName getPlanNameList(int index) {
-        if (planNameListBuilder_ == null) {
-          return planNameList_.get(index);
-        } else {
-          return planNameListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public Builder setPlanNameList(
-          int index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName value) {
-        if (planNameListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensurePlanNameListIsMutable();
-          planNameList_.set(index, value);
-          onChanged();
-        } else {
-          planNameListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public Builder setPlanNameList(
-          int index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder builderForValue) {
-        if (planNameListBuilder_ == null) {
-          ensurePlanNameListIsMutable();
-          planNameList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          planNameListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public Builder addPlanNameList(emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName value) {
-        if (planNameListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensurePlanNameListIsMutable();
-          planNameList_.add(value);
-          onChanged();
-        } else {
-          planNameListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public Builder addPlanNameList(
-          int index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName value) {
-        if (planNameListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensurePlanNameListIsMutable();
-          planNameList_.add(index, value);
-          onChanged();
-        } else {
-          planNameListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public Builder addPlanNameList(
-          emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder builderForValue) {
-        if (planNameListBuilder_ == null) {
-          ensurePlanNameListIsMutable();
-          planNameList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          planNameListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public Builder addPlanNameList(
-          int index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder builderForValue) {
-        if (planNameListBuilder_ == null) {
-          ensurePlanNameListIsMutable();
-          planNameList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          planNameListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public Builder addAllPlanNameList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> values) {
-        if (planNameListBuilder_ == null) {
-          ensurePlanNameListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, planNameList_);
-          onChanged();
-        } else {
-          planNameListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public Builder clearPlanNameList() {
-        if (planNameListBuilder_ == null) {
-          planNameList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-        } else {
-          planNameListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public Builder removePlanNameList(int index) {
-        if (planNameListBuilder_ == null) {
-          ensurePlanNameListIsMutable();
-          planNameList_.remove(index);
-          onChanged();
-        } else {
-          planNameListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder getPlanNameListBuilder(
-          int index) {
-        return internalGetPlanNameListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder getPlanNameListOrBuilder(
-          int index) {
-        if (planNameListBuilder_ == null) {
-          return planNameList_.get(index);  } else {
-          return planNameListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> 
-           getPlanNameListOrBuilderList() {
-        if (planNameListBuilder_ != null) {
-          return planNameListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(planNameList_);
-        }
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder addPlanNameListBuilder() {
-        return internalGetPlanNameListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder addPlanNameListBuilder(
-          int index) {
-        return internalGetPlanNameListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .BeyondCostumePlanName plan_name_list = 3;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder> 
-           getPlanNameListBuilderList() {
-        return internalGetPlanNameListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> 
-          internalGetPlanNameListFieldBuilder() {
-        if (planNameListBuilder_ == null) {
-          planNameListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder>(
-                  planNameList_,
-                  ((bitField0_ & 0x00000004) != 0),
-                  getParentForChildren(),
-                  isClean());
-          planNameList_ = null;
-        }
-        return planNameListBuilder_;
-      }
-
-      private int bCBABNKEGGF_ ;
-      /**
-       * <code>uint32 BCBABNKEGGF = 4;</code>
-       * @return The bCBABNKEGGF.
-       */
-      @java.lang.Override
-      public int getBCBABNKEGGF() {
-        return bCBABNKEGGF_;
-      }
-      /**
-       * <code>uint32 BCBABNKEGGF = 4;</code>
-       * @param value The bCBABNKEGGF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBCBABNKEGGF(int value) {
-
-        bCBABNKEGGF_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 BCBABNKEGGF = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBCBABNKEGGF() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        bCBABNKEGGF_ = 0;
+        mDNEAOKALNF_ = 0;
         onChanged();
         return this;
       }
@@ -1498,14 +1426,14 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo, emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfoOrBuilder> displayInfoBuilder_;
       /**
-       * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+       * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
        * @return Whether the displayInfo field is set.
        */
       public boolean hasDisplayInfo() {
-        return ((bitField0_ & 0x00000010) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+       * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
        * @return The displayInfo.
        */
       public emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo getDisplayInfo() {
@@ -1516,7 +1444,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+       * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
        */
       public Builder setDisplayInfo(emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo value) {
         if (displayInfoBuilder_ == null) {
@@ -1525,12 +1453,12 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         } else {
           displayInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+       * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
        */
       public Builder setDisplayInfo(
           emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.Builder builderForValue) {
@@ -1539,16 +1467,16 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         } else {
           displayInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+       * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
        */
       public Builder mergeDisplayInfo(emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo value) {
         if (displayInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             displayInfo_ != null &&
             displayInfo_ != emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.getDefaultInstance()) {
             getDisplayInfoBuilder().mergeFrom(value);
@@ -1559,16 +1487,16 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
           displayInfoBuilder_.mergeFrom(value);
         }
         if (displayInfo_ != null) {
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+       * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
        */
       public Builder clearDisplayInfo() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000004);
         displayInfo_ = null;
         if (displayInfoBuilder_ != null) {
           displayInfoBuilder_.dispose();
@@ -1578,15 +1506,15 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+       * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
        */
       public emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.Builder getDisplayInfoBuilder() {
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetDisplayInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+       * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
        */
       public emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfoOrBuilder getDisplayInfoOrBuilder() {
         if (displayInfoBuilder_ != null) {
@@ -1597,7 +1525,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>.BeyondCostumeDisplayInfo display_info = 6;</code>
+       * <code>.BeyondCostumeDisplayInfo display_info = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo, emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.BeyondCostumeDisplayInfoOrBuilder> 
@@ -1613,278 +1541,12 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return displayInfoBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> eOCDEFCJCME_ =
-        java.util.Collections.emptyList();
-      private void ensureEOCDEFCJCMEIsMutable() {
-        if (!((bitField0_ & 0x00000020) != 0)) {
-          eOCDEFCJCME_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo>(eOCDEFCJCME_);
-          bitField0_ |= 0x00000020;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> eOCDEFCJCMEBuilder_;
-
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> getEOCDEFCJCMEList() {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(eOCDEFCJCME_);
-        } else {
-          return eOCDEFCJCMEBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public int getEOCDEFCJCMECount() {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          return eOCDEFCJCME_.size();
-        } else {
-          return eOCDEFCJCMEBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo getEOCDEFCJCME(int index) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          return eOCDEFCJCME_.get(index);
-        } else {
-          return eOCDEFCJCMEBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public Builder setEOCDEFCJCME(
-          int index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo value) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureEOCDEFCJCMEIsMutable();
-          eOCDEFCJCME_.set(index, value);
-          onChanged();
-        } else {
-          eOCDEFCJCMEBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public Builder setEOCDEFCJCME(
-          int index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder builderForValue) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          ensureEOCDEFCJCMEIsMutable();
-          eOCDEFCJCME_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          eOCDEFCJCMEBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public Builder addEOCDEFCJCME(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo value) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureEOCDEFCJCMEIsMutable();
-          eOCDEFCJCME_.add(value);
-          onChanged();
-        } else {
-          eOCDEFCJCMEBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public Builder addEOCDEFCJCME(
-          int index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo value) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureEOCDEFCJCMEIsMutable();
-          eOCDEFCJCME_.add(index, value);
-          onChanged();
-        } else {
-          eOCDEFCJCMEBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public Builder addEOCDEFCJCME(
-          emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder builderForValue) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          ensureEOCDEFCJCMEIsMutable();
-          eOCDEFCJCME_.add(builderForValue.build());
-          onChanged();
-        } else {
-          eOCDEFCJCMEBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public Builder addEOCDEFCJCME(
-          int index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder builderForValue) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          ensureEOCDEFCJCMEIsMutable();
-          eOCDEFCJCME_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          eOCDEFCJCMEBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public Builder addAllEOCDEFCJCME(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> values) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          ensureEOCDEFCJCMEIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, eOCDEFCJCME_);
-          onChanged();
-        } else {
-          eOCDEFCJCMEBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public Builder clearEOCDEFCJCME() {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          eOCDEFCJCME_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000020);
-          onChanged();
-        } else {
-          eOCDEFCJCMEBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public Builder removeEOCDEFCJCME(int index) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          ensureEOCDEFCJCMEIsMutable();
-          eOCDEFCJCME_.remove(index);
-          onChanged();
-        } else {
-          eOCDEFCJCMEBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder getEOCDEFCJCMEBuilder(
-          int index) {
-        return internalGetEOCDEFCJCMEFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder getEOCDEFCJCMEOrBuilder(
-          int index) {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          return eOCDEFCJCME_.get(index);  } else {
-          return eOCDEFCJCMEBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> 
-           getEOCDEFCJCMEOrBuilderList() {
-        if (eOCDEFCJCMEBuilder_ != null) {
-          return eOCDEFCJCMEBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(eOCDEFCJCME_);
-        }
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder addEOCDEFCJCMEBuilder() {
-        return internalGetEOCDEFCJCMEFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder addEOCDEFCJCMEBuilder(
-          int index) {
-        return internalGetEOCDEFCJCMEFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._BeyondExpressionInfo EOCDEFCJCME = 7;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder> 
-           getEOCDEFCJCMEBuilderList() {
-        return internalGetEOCDEFCJCMEFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> 
-          internalGetEOCDEFCJCMEFieldBuilder() {
-        if (eOCDEFCJCMEBuilder_ == null) {
-          eOCDEFCJCMEBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder>(
-                  eOCDEFCJCME_,
-                  ((bitField0_ & 0x00000020) != 0),
-                  getParentForChildren(),
-                  isClean());
-          eOCDEFCJCME_ = null;
-        }
-        return eOCDEFCJCMEBuilder_;
-      }
-
-      private int jLHJEOJBCCM_ ;
-      /**
-       * <code>uint32 JLHJEOJBCCM = 10;</code>
-       * @return The jLHJEOJBCCM.
-       */
-      @java.lang.Override
-      public int getJLHJEOJBCCM() {
-        return jLHJEOJBCCM_;
-      }
-      /**
-       * <code>uint32 JLHJEOJBCCM = 10;</code>
-       * @param value The jLHJEOJBCCM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJLHJEOJBCCM(int value) {
-
-        jLHJEOJBCCM_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 JLHJEOJBCCM = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJLHJEOJBCCM() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        jLHJEOJBCCM_ = 0;
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> styleOrderList_ =
         java.util.Collections.emptyList();
       private void ensureStyleOrderListIsMutable() {
-        if (!((bitField0_ & 0x00000080) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           styleOrderList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(styleOrderList_);
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -1892,7 +1554,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> styleOrderListBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getStyleOrderListList() {
         if (styleOrderListBuilder_ == null) {
@@ -1902,7 +1564,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public int getStyleOrderListCount() {
         if (styleOrderListBuilder_ == null) {
@@ -1912,7 +1574,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getStyleOrderList(int index) {
         if (styleOrderListBuilder_ == null) {
@@ -1922,7 +1584,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public Builder setStyleOrderList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -1937,7 +1599,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public Builder setStyleOrderList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -1951,7 +1613,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public Builder addStyleOrderList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (styleOrderListBuilder_ == null) {
@@ -1965,7 +1627,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public Builder addStyleOrderList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -1980,7 +1642,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public Builder addStyleOrderList(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -1994,7 +1656,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public Builder addStyleOrderList(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -2008,7 +1670,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public Builder addAllStyleOrderList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -2023,12 +1685,12 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public Builder clearStyleOrderList() {
         if (styleOrderListBuilder_ == null) {
           styleOrderList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000080);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           styleOrderListBuilder_.clear();
@@ -2036,7 +1698,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public Builder removeStyleOrderList(int index) {
         if (styleOrderListBuilder_ == null) {
@@ -2049,14 +1711,14 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getStyleOrderListBuilder(
           int index) {
         return internalGetStyleOrderListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getStyleOrderListOrBuilder(
           int index) {
@@ -2066,7 +1728,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getStyleOrderListOrBuilderList() {
@@ -2077,14 +1739,14 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addStyleOrderListBuilder() {
         return internalGetStyleOrderListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addStyleOrderListBuilder(
           int index) {
@@ -2092,7 +1754,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair style_order_list = 11;</code>
+       * <code>repeated .Uint32Pair style_order_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getStyleOrderListBuilderList() {
@@ -2105,7 +1767,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
           styleOrderListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
                   styleOrderList_,
-                  ((bitField0_ & 0x00000080) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           styleOrderList_ = null;
@@ -2113,238 +1775,568 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
         return styleOrderListBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> costumeSetList_ =
+      private int oMNALEIEJCD_ ;
+      /**
+       * <code>uint32 OMNALEIEJCD = 10;</code>
+       * @return The oMNALEIEJCD.
+       */
+      @java.lang.Override
+      public int getOMNALEIEJCD() {
+        return oMNALEIEJCD_;
+      }
+      /**
+       * <code>uint32 OMNALEIEJCD = 10;</code>
+       * @param value The oMNALEIEJCD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOMNALEIEJCD(int value) {
+
+        oMNALEIEJCD_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 OMNALEIEJCD = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOMNALEIEJCD() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        oMNALEIEJCD_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long avatarGuid_ ;
+      /**
+       * <code>uint64 avatar_guid = 11;</code>
+       * @return The avatarGuid.
+       */
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
+      }
+      /**
+       * <code>uint64 avatar_guid = 11;</code>
+       * @param value The avatarGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarGuid(long value) {
+
+        avatarGuid_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 avatar_guid = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarGuid() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        avatarGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> nKCHKDJKEKG_ =
         java.util.Collections.emptyList();
-      private void ensureCostumeSetListIsMutable() {
+      private void ensureNKCHKDJKEKGIsMutable() {
+        if (!((bitField0_ & 0x00000040) != 0)) {
+          nKCHKDJKEKG_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo>(nKCHKDJKEKG_);
+          bitField0_ |= 0x00000040;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> nKCHKDJKEKGBuilder_;
+
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> getNKCHKDJKEKGList() {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(nKCHKDJKEKG_);
+        } else {
+          return nKCHKDJKEKGBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public int getNKCHKDJKEKGCount() {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          return nKCHKDJKEKG_.size();
+        } else {
+          return nKCHKDJKEKGBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo getNKCHKDJKEKG(int index) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          return nKCHKDJKEKG_.get(index);
+        } else {
+          return nKCHKDJKEKGBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public Builder setNKCHKDJKEKG(
+          int index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo value) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureNKCHKDJKEKGIsMutable();
+          nKCHKDJKEKG_.set(index, value);
+          onChanged();
+        } else {
+          nKCHKDJKEKGBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public Builder setNKCHKDJKEKG(
+          int index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder builderForValue) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          ensureNKCHKDJKEKGIsMutable();
+          nKCHKDJKEKG_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          nKCHKDJKEKGBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public Builder addNKCHKDJKEKG(emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo value) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureNKCHKDJKEKGIsMutable();
+          nKCHKDJKEKG_.add(value);
+          onChanged();
+        } else {
+          nKCHKDJKEKGBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public Builder addNKCHKDJKEKG(
+          int index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo value) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureNKCHKDJKEKGIsMutable();
+          nKCHKDJKEKG_.add(index, value);
+          onChanged();
+        } else {
+          nKCHKDJKEKGBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public Builder addNKCHKDJKEKG(
+          emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder builderForValue) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          ensureNKCHKDJKEKGIsMutable();
+          nKCHKDJKEKG_.add(builderForValue.build());
+          onChanged();
+        } else {
+          nKCHKDJKEKGBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public Builder addNKCHKDJKEKG(
+          int index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder builderForValue) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          ensureNKCHKDJKEKGIsMutable();
+          nKCHKDJKEKG_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          nKCHKDJKEKGBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public Builder addAllNKCHKDJKEKG(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo> values) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          ensureNKCHKDJKEKGIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, nKCHKDJKEKG_);
+          onChanged();
+        } else {
+          nKCHKDJKEKGBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public Builder clearNKCHKDJKEKG() {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          nKCHKDJKEKG_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          nKCHKDJKEKGBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public Builder removeNKCHKDJKEKG(int index) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          ensureNKCHKDJKEKGIsMutable();
+          nKCHKDJKEKG_.remove(index);
+          onChanged();
+        } else {
+          nKCHKDJKEKGBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder getNKCHKDJKEKGBuilder(
+          int index) {
+        return internalGetNKCHKDJKEKGFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder getNKCHKDJKEKGOrBuilder(
+          int index) {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          return nKCHKDJKEKG_.get(index);  } else {
+          return nKCHKDJKEKGBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> 
+           getNKCHKDJKEKGOrBuilderList() {
+        if (nKCHKDJKEKGBuilder_ != null) {
+          return nKCHKDJKEKGBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(nKCHKDJKEKG_);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder addNKCHKDJKEKGBuilder() {
+        return internalGetNKCHKDJKEKGFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder addNKCHKDJKEKGBuilder(
+          int index) {
+        return internalGetNKCHKDJKEKGFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._BeyondExpressionInfo NKCHKDJKEKG = 12;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder> 
+           getNKCHKDJKEKGBuilderList() {
+        return internalGetNKCHKDJKEKGFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder> 
+          internalGetNKCHKDJKEKGFieldBuilder() {
+        if (nKCHKDJKEKGBuilder_ == null) {
+          nKCHKDJKEKGBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfo.Builder, emu.grasscutter.net.proto.BeyondExpressionInfo._BeyondExpressionInfoOrBuilder>(
+                  nKCHKDJKEKG_,
+                  ((bitField0_ & 0x00000040) != 0),
+                  getParentForChildren(),
+                  isClean());
+          nKCHKDJKEKG_ = null;
+        }
+        return nKCHKDJKEKGBuilder_;
+      }
+
+      private int oICAGJBJBDA_ ;
+      /**
+       * <code>uint32 OICAGJBJBDA = 13;</code>
+       * @return The oICAGJBJBDA.
+       */
+      @java.lang.Override
+      public int getOICAGJBJBDA() {
+        return oICAGJBJBDA_;
+      }
+      /**
+       * <code>uint32 OICAGJBJBDA = 13;</code>
+       * @param value The oICAGJBJBDA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOICAGJBJBDA(int value) {
+
+        oICAGJBJBDA_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 OICAGJBJBDA = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOICAGJBJBDA() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        oICAGJBJBDA_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> planNameList_ =
+        java.util.Collections.emptyList();
+      private void ensurePlanNameListIsMutable() {
         if (!((bitField0_ & 0x00000100) != 0)) {
-          costumeSetList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo>(costumeSetList_);
+          planNameList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName>(planNameList_);
           bitField0_ |= 0x00000100;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> costumeSetListBuilder_;
+          emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> planNameListBuilder_;
 
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> getCostumeSetListList() {
-        if (costumeSetListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(costumeSetList_);
+      public java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> getPlanNameListList() {
+        if (planNameListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(planNameList_);
         } else {
-          return costumeSetListBuilder_.getMessageList();
+          return planNameListBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public int getCostumeSetListCount() {
-        if (costumeSetListBuilder_ == null) {
-          return costumeSetList_.size();
+      public int getPlanNameListCount() {
+        if (planNameListBuilder_ == null) {
+          return planNameList_.size();
         } else {
-          return costumeSetListBuilder_.getCount();
+          return planNameListBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo getCostumeSetList(int index) {
-        if (costumeSetListBuilder_ == null) {
-          return costumeSetList_.get(index);
+      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName getPlanNameList(int index) {
+        if (planNameListBuilder_ == null) {
+          return planNameList_.get(index);
         } else {
-          return costumeSetListBuilder_.getMessage(index);
+          return planNameListBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public Builder setCostumeSetList(
-          int index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
-        if (costumeSetListBuilder_ == null) {
+      public Builder setPlanNameList(
+          int index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName value) {
+        if (planNameListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureCostumeSetListIsMutable();
-          costumeSetList_.set(index, value);
+          ensurePlanNameListIsMutable();
+          planNameList_.set(index, value);
           onChanged();
         } else {
-          costumeSetListBuilder_.setMessage(index, value);
+          planNameListBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public Builder setCostumeSetList(
-          int index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder builderForValue) {
-        if (costumeSetListBuilder_ == null) {
-          ensureCostumeSetListIsMutable();
-          costumeSetList_.set(index, builderForValue.build());
+      public Builder setPlanNameList(
+          int index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder builderForValue) {
+        if (planNameListBuilder_ == null) {
+          ensurePlanNameListIsMutable();
+          planNameList_.set(index, builderForValue.build());
           onChanged();
         } else {
-          costumeSetListBuilder_.setMessage(index, builderForValue.build());
+          planNameListBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public Builder addCostumeSetList(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
-        if (costumeSetListBuilder_ == null) {
+      public Builder addPlanNameList(emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName value) {
+        if (planNameListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureCostumeSetListIsMutable();
-          costumeSetList_.add(value);
+          ensurePlanNameListIsMutable();
+          planNameList_.add(value);
           onChanged();
         } else {
-          costumeSetListBuilder_.addMessage(value);
+          planNameListBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public Builder addCostumeSetList(
-          int index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo value) {
-        if (costumeSetListBuilder_ == null) {
+      public Builder addPlanNameList(
+          int index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName value) {
+        if (planNameListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureCostumeSetListIsMutable();
-          costumeSetList_.add(index, value);
+          ensurePlanNameListIsMutable();
+          planNameList_.add(index, value);
           onChanged();
         } else {
-          costumeSetListBuilder_.addMessage(index, value);
+          planNameListBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public Builder addCostumeSetList(
-          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder builderForValue) {
-        if (costumeSetListBuilder_ == null) {
-          ensureCostumeSetListIsMutable();
-          costumeSetList_.add(builderForValue.build());
+      public Builder addPlanNameList(
+          emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder builderForValue) {
+        if (planNameListBuilder_ == null) {
+          ensurePlanNameListIsMutable();
+          planNameList_.add(builderForValue.build());
           onChanged();
         } else {
-          costumeSetListBuilder_.addMessage(builderForValue.build());
+          planNameListBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public Builder addCostumeSetList(
-          int index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder builderForValue) {
-        if (costumeSetListBuilder_ == null) {
-          ensureCostumeSetListIsMutable();
-          costumeSetList_.add(index, builderForValue.build());
+      public Builder addPlanNameList(
+          int index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder builderForValue) {
+        if (planNameListBuilder_ == null) {
+          ensurePlanNameListIsMutable();
+          planNameList_.add(index, builderForValue.build());
           onChanged();
         } else {
-          costumeSetListBuilder_.addMessage(index, builderForValue.build());
+          planNameListBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public Builder addAllCostumeSetList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo> values) {
-        if (costumeSetListBuilder_ == null) {
-          ensureCostumeSetListIsMutable();
+      public Builder addAllPlanNameList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName> values) {
+        if (planNameListBuilder_ == null) {
+          ensurePlanNameListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, costumeSetList_);
+              values, planNameList_);
           onChanged();
         } else {
-          costumeSetListBuilder_.addAllMessages(values);
+          planNameListBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public Builder clearCostumeSetList() {
-        if (costumeSetListBuilder_ == null) {
-          costumeSetList_ = java.util.Collections.emptyList();
+      public Builder clearPlanNameList() {
+        if (planNameListBuilder_ == null) {
+          planNameList_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000100);
           onChanged();
         } else {
-          costumeSetListBuilder_.clear();
+          planNameListBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public Builder removeCostumeSetList(int index) {
-        if (costumeSetListBuilder_ == null) {
-          ensureCostumeSetListIsMutable();
-          costumeSetList_.remove(index);
+      public Builder removePlanNameList(int index) {
+        if (planNameListBuilder_ == null) {
+          ensurePlanNameListIsMutable();
+          planNameList_.remove(index);
           onChanged();
         } else {
-          costumeSetListBuilder_.remove(index);
+          planNameListBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder getCostumeSetListBuilder(
+      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder getPlanNameListBuilder(
           int index) {
-        return internalGetCostumeSetListFieldBuilder().getBuilder(index);
+        return internalGetPlanNameListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getCostumeSetListOrBuilder(
+      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder getPlanNameListOrBuilder(
           int index) {
-        if (costumeSetListBuilder_ == null) {
-          return costumeSetList_.get(index);  } else {
-          return costumeSetListBuilder_.getMessageOrBuilder(index);
+        if (planNameListBuilder_ == null) {
+          return planNameList_.get(index);  } else {
+          return planNameListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> 
-           getCostumeSetListOrBuilderList() {
-        if (costumeSetListBuilder_ != null) {
-          return costumeSetListBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> 
+           getPlanNameListOrBuilderList() {
+        if (planNameListBuilder_ != null) {
+          return planNameListBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(costumeSetList_);
+          return java.util.Collections.unmodifiableList(planNameList_);
         }
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder addCostumeSetListBuilder() {
-        return internalGetCostumeSetListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance());
+      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder addPlanNameListBuilder() {
+        return internalGetPlanNameListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder addCostumeSetListBuilder(
+      public emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder addPlanNameListBuilder(
           int index) {
-        return internalGetCostumeSetListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance());
+        return internalGetPlanNameListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondCostumeSetInfo costume_set_list = 12;</code>
+       * <code>repeated .BeyondCostumePlanName plan_name_list = 14;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder> 
-           getCostumeSetListBuilderList() {
-        return internalGetCostumeSetListFieldBuilder().getBuilderList();
+      public java.util.List<emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder> 
+           getPlanNameListBuilderList() {
+        return internalGetPlanNameListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder> 
-          internalGetCostumeSetListFieldBuilder() {
-        if (costumeSetListBuilder_ == null) {
-          costumeSetListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.Builder, emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder>(
-                  costumeSetList_,
+          emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder> 
+          internalGetPlanNameListFieldBuilder() {
+        if (planNameListBuilder_ == null) {
+          planNameListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanName.Builder, emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.BeyondCostumePlanNameOrBuilder>(
+                  planNameList_,
                   ((bitField0_ & 0x00000100) != 0),
                   getParentForChildren(),
                   isClean());
-          costumeSetList_ = null;
+          planNameList_ = null;
         }
-        return costumeSetListBuilder_;
+        return planNameListBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:BeyondAvatarCostumeData)
@@ -2416,15 +2408,15 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
       "ostumeDisplayInfo.proto\032\033BeyondCostumePl" +
       "anName.proto\032\020Uint32Pair.proto\032\033_BeyondC" +
       "ostumeSetInfo.proto\032\033_BeyondExpressionIn" +
-      "fo.proto\"\324\002\n\027BeyondAvatarCostumeData\022\023\n\013" +
-      "OBNGHILBAGG\030\001 \001(\r\022\023\n\013avatar_guid\030\002 \001(\004\022." +
-      "\n\016plan_name_list\030\003 \003(\0132\026.BeyondCostumePl" +
-      "anName\022\023\n\013BCBABNKEGGF\030\004 \001(\r\022/\n\014display_i" +
-      "nfo\030\006 \001(\0132\031.BeyondCostumeDisplayInfo\022+\n\013" +
-      "EOCDEFCJCME\030\007 \003(\0132\026._BeyondExpressionInf" +
-      "o\022\023\n\013JLHJEOJBCCM\030\n \001(\r\022%\n\020style_order_li" +
-      "st\030\013 \003(\0132\013.Uint32Pair\0220\n\020costume_set_lis" +
-      "t\030\014 \003(\0132\026._BeyondCostumeSetInfoB\033\n\031emu.g" +
+      "fo.proto\"\324\002\n\027BeyondAvatarCostumeData\0220\n\020" +
+      "costume_set_list\030\001 \003(\0132\026._BeyondCostumeS" +
+      "etInfo\022\023\n\013MDNEAOKALNF\030\007 \001(\r\022/\n\014display_i" +
+      "nfo\030\010 \001(\0132\031.BeyondCostumeDisplayInfo\022%\n\020" +
+      "style_order_list\030\t \003(\0132\013.Uint32Pair\022\023\n\013O" +
+      "MNALEIEJCD\030\n \001(\r\022\023\n\013avatar_guid\030\013 \001(\004\022+\n" +
+      "\013NKCHKDJKEKG\030\014 \003(\0132\026._BeyondExpressionIn" +
+      "fo\022\023\n\013OICAGJBJBDA\030\r \001(\r\022.\n\016plan_name_lis" +
+      "t\030\016 \003(\0132\026.BeyondCostumePlanNameB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -2441,7 +2433,7 @@ public final class BeyondAvatarCostumeDataOuterClass extends com.google.protobuf
     internal_static_BeyondAvatarCostumeData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BeyondAvatarCostumeData_descriptor,
-        new java.lang.String[] { "OBNGHILBAGG", "AvatarGuid", "PlanNameList", "BCBABNKEGGF", "DisplayInfo", "EOCDEFCJCME", "JLHJEOJBCCM", "StyleOrderList", "CostumeSetList", });
+        new java.lang.String[] { "CostumeSetList", "MDNEAOKALNF", "DisplayInfo", "StyleOrderList", "OMNALEIEJCD", "AvatarGuid", "NKCHKDJKEKG", "OICAGJBJBDA", "PlanNameList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BeyondCostumeDisplayInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.BeyondCostumePlanNameOuterClass.getDescriptor();

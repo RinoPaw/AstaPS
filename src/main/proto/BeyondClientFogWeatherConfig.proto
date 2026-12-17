@@ -1,0 +1,35 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondClientEnvironmentColorConfig.proto";
+import "BeyondClientEnvironmentFloatConfig.proto";
+import "BeyondFogColor.proto";
+
+message BeyondClientFogWeatherConfig {
+  bool FNCLCHOBEFE = 1;
+  bool HONPOINJDHI = 2;
+  BeyondFogColor OLINJPGDENH = 3;
+  float KCMHDKBOLOH = 4;
+  float DGBGDIAKILI = 5;
+  float CBGOPIHJCIE = 6;
+  float CBJOIJIMNOP = 7;
+  bool ELDFHBFEKCA = 8;
+  BeyondFogColor height_fog_color = 9;
+  float fog_height = 10;
+  float CGLBFDBJACA = 11;
+  float GPKAIHMODKI = 12;
+  float JKFMHOACHJL = 13;
+  float OOMMFNLGPAB = 14;
+  BeyondClientEnvironmentColorConfig EDNJKLEGOFO = 15;
+  BeyondClientEnvironmentColorConfig LNJCICJHDKI = 16;
+  BeyondClientEnvironmentFloatConfig BIJBNNJNGCE = 17;
+  BeyondClientEnvironmentFloatConfig MACENMHJJDD = 18;
+  BeyondClientEnvironmentFloatConfig CFHKGLGOKKO = 19;
+  BeyondClientEnvironmentColorConfig FDCDCFIGHBC = 20;
+  BeyondClientEnvironmentFloatConfig KOHHLOLBCAH = 21;
+  BeyondClientEnvironmentFloatConfig HJMEDFGJMBK = 22;
+  BeyondClientEnvironmentFloatConfig EIJBEANELLJ = 23;
+  BeyondClientEnvironmentFloatConfig MJOANHKBHBB = 24;
+  bool is_switch_by_time_editor = 25;
+}

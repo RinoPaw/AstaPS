@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27274
+message UseMiracleRingRsp {
+  int32 retcode = 9;
+  uint32 miracle_ring_op_type = 11;
+}

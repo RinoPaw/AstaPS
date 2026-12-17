@@ -31,18 +31,18 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 activity_push_tips_id = 14;</code>
+     * <code>uint32 activity_push_tips_id = 6;</code>
      * @return The activityPushTipsId.
      */
     int getActivityPushTipsId();
 
     /**
-     * <code>.ActivityPushTipsState state = 11;</code>
+     * <code>.ActivityPushTipsState state = 13;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>.ActivityPushTipsState state = 11;</code>
+     * <code>.ActivityPushTipsState state = 13;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.ActivityPushTipsStateOuterClass.ActivityPushTipsState getState();
@@ -90,10 +90,10 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.class, emu.grasscutter.net.proto.ActivityPushTipsDataOuterClass.ActivityPushTipsData.Builder.class);
     }
 
-    public static final int ACTIVITY_PUSH_TIPS_ID_FIELD_NUMBER = 14;
+    public static final int ACTIVITY_PUSH_TIPS_ID_FIELD_NUMBER = 6;
     private int activityPushTipsId_ = 0;
     /**
-     * <code>uint32 activity_push_tips_id = 14;</code>
+     * <code>uint32 activity_push_tips_id = 6;</code>
      * @return The activityPushTipsId.
      */
     @java.lang.Override
@@ -101,17 +101,17 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
       return activityPushTipsId_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 11;
+    public static final int STATE_FIELD_NUMBER = 13;
     private int state_ = 0;
     /**
-     * <code>.ActivityPushTipsState state = 11;</code>
+     * <code>.ActivityPushTipsState state = 13;</code>
      * @return The enum numeric value on the wire for state.
      */
     @java.lang.Override public int getStateValue() {
       return state_;
     }
     /**
-     * <code>.ActivityPushTipsState state = 11;</code>
+     * <code>.ActivityPushTipsState state = 13;</code>
      * @return The state.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ActivityPushTipsStateOuterClass.ActivityPushTipsState getState() {
@@ -133,23 +133,23 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (state_ != emu.grasscutter.net.proto.ActivityPushTipsStateOuterClass.ActivityPushTipsState.ActivityPushTipsState_NONE.getNumber()) {
-        output.writeEnum(11, state_);
-      }
       if (activityPushTipsId_ != 0) {
-        output.writeUInt32(14, activityPushTipsId_);
+        output.writeUInt32(6, activityPushTipsId_);
+      }
+      if (state_ != emu.grasscutter.net.proto.ActivityPushTipsStateOuterClass.ActivityPushTipsState.ActivityPushTipsState_NONE.getNumber()) {
+        output.writeEnum(13, state_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (state_ != emu.grasscutter.net.proto.ActivityPushTipsStateOuterClass.ActivityPushTipsState.ActivityPushTipsState_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, state_);
-      }
       if (activityPushTipsId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, activityPushTipsId_);
+          .computeUInt32Size(6, activityPushTipsId_);
+      }
+      if (state_ != emu.grasscutter.net.proto.ActivityPushTipsStateOuterClass.ActivityPushTipsState.ActivityPushTipsState_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(13, state_);
       }
       return size;
     }
@@ -409,16 +409,16 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 88: {
-                state_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
-              case 112: {
+              case 48: {
                 activityPushTipsId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 48
+              case 104: {
+                state_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -438,7 +438,7 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
 
       private int activityPushTipsId_ ;
       /**
-       * <code>uint32 activity_push_tips_id = 14;</code>
+       * <code>uint32 activity_push_tips_id = 6;</code>
        * @return The activityPushTipsId.
        */
       @java.lang.Override
@@ -446,7 +446,7 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
         return activityPushTipsId_;
       }
       /**
-       * <code>uint32 activity_push_tips_id = 14;</code>
+       * <code>uint32 activity_push_tips_id = 6;</code>
        * @param value The activityPushTipsId to set.
        * @return This builder for chaining.
        */
@@ -458,7 +458,7 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 activity_push_tips_id = 14;</code>
+       * <code>uint32 activity_push_tips_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearActivityPushTipsId() {
@@ -470,14 +470,14 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
 
       private int state_ = 0;
       /**
-       * <code>.ActivityPushTipsState state = 11;</code>
+       * <code>.ActivityPushTipsState state = 13;</code>
        * @return The enum numeric value on the wire for state.
        */
       @java.lang.Override public int getStateValue() {
         return state_;
       }
       /**
-       * <code>.ActivityPushTipsState state = 11;</code>
+       * <code>.ActivityPushTipsState state = 13;</code>
        * @param value The enum numeric value on the wire for state to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.ActivityPushTipsState state = 11;</code>
+       * <code>.ActivityPushTipsState state = 13;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -497,7 +497,7 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
         return result == null ? emu.grasscutter.net.proto.ActivityPushTipsStateOuterClass.ActivityPushTipsState.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ActivityPushTipsState state = 11;</code>
+       * <code>.ActivityPushTipsState state = 13;</code>
        * @param value The state to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -510,7 +510,7 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.ActivityPushTipsState state = 11;</code>
+       * <code>.ActivityPushTipsState state = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -587,8 +587,8 @@ public final class ActivityPushTipsDataOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032ActivityPushTipsData.proto\032\033ActivityPu" +
       "shTipsState.proto\"\\\n\024ActivityPushTipsDat" +
-      "a\022\035\n\025activity_push_tips_id\030\016 \001(\r\022%\n\005stat" +
-      "e\030\013 \001(\0162\026.ActivityPushTipsStateB\033\n\031emu.g" +
+      "a\022\035\n\025activity_push_tips_id\030\006 \001(\r\022%\n\005stat" +
+      "e\030\r \001(\0162\026.ActivityPushTipsStateB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

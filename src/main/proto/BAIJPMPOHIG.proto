@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OCMKNHEAHCA.proto";
+
+message BAIJPMPOHIG {
+  uint32 _chess_level_up_id = 4;
+  repeated uint32 affix_list = 6;
+  uint32 index = 8;
+  uint32 _auto_chess_chess_id = 9;
+  repeated OCMKNHEAHCA DGAJEHGFDMM = 12;
+  uint32 BKAEAPKIMNI = 14;
+}

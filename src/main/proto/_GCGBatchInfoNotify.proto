@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_GCGBatchInfo.proto";
+
+// CmdId: 9005
+message _GCGBatchInfoNotify {
+  _GCGBatchInfo _gcg_batch_info = 6;
+}

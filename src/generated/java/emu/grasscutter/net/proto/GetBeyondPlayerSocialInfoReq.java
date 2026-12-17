@@ -31,31 +31,31 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 player_uid_list = 7;</code>
+     * <code>repeated uint32 player_uid_list = 10;</code>
      * @return A list containing the playerUidList.
      */
     java.util.List<java.lang.Integer> getPlayerUidListList();
     /**
-     * <code>repeated uint32 player_uid_list = 7;</code>
+     * <code>repeated uint32 player_uid_list = 10;</code>
      * @return The count of playerUidList.
      */
     int getPlayerUidListCount();
     /**
-     * <code>repeated uint32 player_uid_list = 7;</code>
+     * <code>repeated uint32 player_uid_list = 10;</code>
      * @param index The index of the element to return.
      * @return The playerUidList at the given index.
      */
     int getPlayerUidList(int index);
 
     /**
-     * <code>uint32 param = 9;</code>
+     * <code>uint32 param = 11;</code>
      * @return The param.
      */
     int getParam();
   }
   /**
    * <pre>
-   * 7.2 AAGOGPOJFCM, 6368.
+   * CmdId: 25554
    * </pre>
    *
    * Protobuf type {@code _GetBeyondPlayerSocialInfoReq}
@@ -100,12 +100,12 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.GetBeyondPlayerSocialInfoReq._GetBeyondPlayerSocialInfoReq.class, emu.grasscutter.net.proto.GetBeyondPlayerSocialInfoReq._GetBeyondPlayerSocialInfoReq.Builder.class);
     }
 
-    public static final int PLAYER_UID_LIST_FIELD_NUMBER = 7;
+    public static final int PLAYER_UID_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList playerUidList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 player_uid_list = 7;</code>
+     * <code>repeated uint32 player_uid_list = 10;</code>
      * @return A list containing the playerUidList.
      */
     @java.lang.Override
@@ -114,14 +114,14 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
       return playerUidList_;
     }
     /**
-     * <code>repeated uint32 player_uid_list = 7;</code>
+     * <code>repeated uint32 player_uid_list = 10;</code>
      * @return The count of playerUidList.
      */
     public int getPlayerUidListCount() {
       return playerUidList_.size();
     }
     /**
-     * <code>repeated uint32 player_uid_list = 7;</code>
+     * <code>repeated uint32 player_uid_list = 10;</code>
      * @param index The index of the element to return.
      * @return The playerUidList at the given index.
      */
@@ -130,10 +130,10 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
     }
     private int playerUidListMemoizedSerializedSize = -1;
 
-    public static final int PARAM_FIELD_NUMBER = 9;
+    public static final int PARAM_FIELD_NUMBER = 11;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 9;</code>
+     * <code>uint32 param = 11;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -157,14 +157,14 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
                         throws java.io.IOException {
       getSerializedSize();
       if (getPlayerUidListList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(82);
         output.writeUInt32NoTag(playerUidListMemoizedSerializedSize);
       }
       for (int i = 0; i < playerUidList_.size(); i++) {
         output.writeUInt32NoTag(playerUidList_.getInt(i));
       }
       if (param_ != 0) {
-        output.writeUInt32(9, param_);
+        output.writeUInt32(11, param_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -186,7 +186,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
       }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, param_);
+          .computeUInt32Size(11, param_);
       }
       return size;
     }
@@ -332,7 +332,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
     }
     /**
      * <pre>
-     * 7.2 AAGOGPOJFCM, 6368.
+     * CmdId: 25554
      * </pre>
      *
      * Protobuf type {@code _GetBeyondPlayerSocialInfoReq}
@@ -462,13 +462,13 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 80: {
                 int v = input.readUInt32();
                 ensurePlayerUidListIsMutable();
                 playerUidList_.addInt(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 80
+              case 82: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensurePlayerUidListIsMutable();
@@ -477,12 +477,12 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
-              case 72: {
+              } // case 82
+              case 88: {
                 param_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -508,7 +508,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 7;</code>
+       * <code>repeated uint32 player_uid_list = 10;</code>
        * @return A list containing the playerUidList.
        */
       public java.util.List<java.lang.Integer>
@@ -517,14 +517,14 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
         return playerUidList_;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 7;</code>
+       * <code>repeated uint32 player_uid_list = 10;</code>
        * @return The count of playerUidList.
        */
       public int getPlayerUidListCount() {
         return playerUidList_.size();
       }
       /**
-       * <code>repeated uint32 player_uid_list = 7;</code>
+       * <code>repeated uint32 player_uid_list = 10;</code>
        * @param index The index of the element to return.
        * @return The playerUidList at the given index.
        */
@@ -532,7 +532,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
         return playerUidList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 player_uid_list = 7;</code>
+       * <code>repeated uint32 player_uid_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The playerUidList to set.
        * @return This builder for chaining.
@@ -547,7 +547,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 7;</code>
+       * <code>repeated uint32 player_uid_list = 10;</code>
        * @param value The playerUidList to add.
        * @return This builder for chaining.
        */
@@ -560,7 +560,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 7;</code>
+       * <code>repeated uint32 player_uid_list = 10;</code>
        * @param values The playerUidList to add.
        * @return This builder for chaining.
        */
@@ -574,7 +574,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint32 player_uid_list = 7;</code>
+       * <code>repeated uint32 player_uid_list = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearPlayerUidList() {
@@ -586,7 +586,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
 
       private int param_ ;
       /**
-       * <code>uint32 param = 9;</code>
+       * <code>uint32 param = 11;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -594,7 +594,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
         return param_;
       }
       /**
-       * <code>uint32 param = 9;</code>
+       * <code>uint32 param = 11;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -606,7 +606,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 param = 9;</code>
+       * <code>uint32 param = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -683,7 +683,7 @@ public final class GetBeyondPlayerSocialInfoReq extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n#_GetBeyondPlayerSocialInfoReq.proto\"G\n" +
       "\035_GetBeyondPlayerSocialInfoReq\022\027\n\017player" +
-      "_uid_list\030\007 \003(\r\022\r\n\005param\030\t \001(\rB\033\n\031emu.gr" +
+      "_uid_list\030\n \003(\r\022\r\n\005param\030\013 \001(\rB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

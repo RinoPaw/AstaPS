@@ -1,11 +1,12 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "GetShopRspOuterClass";
 
 import "Shop.proto";
 
+// CmdId: 1570
 message GetShopRsp {
-  int32 retcode = 3;
-  Shop shop = 15;
+  int32 retcode = 2;
+  uint32 shop_type = 10;
+  Shop shop = 13;
 }

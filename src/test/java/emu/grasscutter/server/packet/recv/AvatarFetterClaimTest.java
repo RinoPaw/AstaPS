@@ -13,7 +13,7 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.ActionReason;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.net.proto.AvatarFetterLevelRewardReqOuterClass.AvatarFetterLevelRewardReq;
-import emu.grasscutter.net.proto.AvatarFetterLevelRewardRspOuterClass.AvatarFetterLevelRewardRsp;
+import emu.grasscutter.net.proto.AvatarFetterRewardGetNotifyOuterClass.AvatarFetterRewardGetNotify;
 import emu.grasscutter.server.game.GameSession;
 import it.unimi.dsi.fastutil.ints.Int2IntOpenHashMap;
 import java.util.*;
@@ -119,13 +119,13 @@ final class AvatarFetterClaimTest {
         new HandlerAvatarFetterLevelRewardReq().handle(session, new byte[0], request.toByteArray());
     }
 
-    private AvatarFetterLevelRewardRsp reply() throws Exception {
+    private AvatarFetterRewardGetNotify reply() throws Exception {
         var packet =
                 session.sent.stream()
-                        .filter(p -> p.getOpcode() == PacketOpcodes.AvatarFetterLevelRewardRsp)
+                        .filter(p -> p.getOpcode() == PacketOpcodes.AvatarFetterRewardGetNotify)
                         .findFirst()
                         .orElseThrow();
-        return AvatarFetterLevelRewardRsp.parseFrom(packet.getData());
+        return AvatarFetterRewardGetNotify.parseFrom(packet.getData());
     }
 
     private static <T> T allocate(Class<T> type) throws Exception {

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeSceneArrangementInfo.proto";
+
+// CmdId: 29509
+message HomeCreateBlueprintReq {
+  uint32 slot_id = 2;
+  uint32 gen_share_code_count = 6;
+  HomeSceneArrangementInfo scene_arrangement_info = 7;
+  string server_share_code = 12;
+}

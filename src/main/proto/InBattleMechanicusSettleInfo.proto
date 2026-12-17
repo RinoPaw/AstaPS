@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MultistageSettleWatcherInfo.proto";
+
+message InBattleMechanicusSettleInfo {
+  repeated MultistageSettleWatcherInfo watcher_list = 1;
+  uint32 IECHGMIDBFL = 4;
+  uint32 CKAFGADEJHM = 6;
+  bool is_success = 9;
+  uint64 scene_time_ms = 11;
+  uint32 group_id = 12;
+  uint32 BGMNLOBNJDF = 13;
+  uint32 play_index = 15;
+}

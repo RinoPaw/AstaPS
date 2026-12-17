@@ -52,10 +52,6 @@ public final class CostumeInfo extends com.google.protobuf.GeneratedFile {
     emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfoOrBuilder getCostumeSetDetailOrBuilder();
   }
   /**
-   * <pre>
-   * Pinned author 7.2 reference; unresolved field names retained.
-   * </pre>
-   *
    * Protobuf type {@code _CostumeInfo}
    */
   public static final class _CostumeInfo extends
@@ -313,10 +309,6 @@ public final class CostumeInfo extends com.google.protobuf.GeneratedFile {
       return builder;
     }
     /**
-     * <pre>
-     * Pinned author 7.2 reference; unresolved field names retained.
-     * </pre>
-     *
      * Protobuf type {@code _CostumeInfo}
      */
     public static final class Builder extends

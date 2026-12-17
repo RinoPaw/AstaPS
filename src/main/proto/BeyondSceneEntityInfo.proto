@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BJPDGOMLPGK.proto";
+import "BeyondEnumType.proto";
+import "BeyondSceneComponentSnapshot.proto";
+import "_AvatarBase.proto";
+import "_GadgetBase.proto";
+import "_MonsterBase.proto";
+import "_PlayerBase.proto";
+
+message BeyondSceneEntityInfo {
+  uint32 FMMIFHBNPCF = 1;
+  BeyondEnumType PALMAIAJABE = 2;
+  repeated BeyondSceneComponentSnapshot PPJEOBPNBPN = 3;
+  bool HFFHCOHIMEM = 5;
+  bool MCIHCECDKIK = 6;
+  uint32 KEFPEIFDNME = 7;
+  uint32 FNKGBPBPOAJ = 8;
+  bool MNFEHBAMIIA = 9;
+  BJPDGOMLPGK CKAMIJPEPGH = 10;
+  repeated int32 tag_list = 51;
+  uint32 LKPCMMPJIGN = 52;
+  oneof detail {
+    _GadgetBase gadget_base = 11;
+    _PlayerBase player_base = 12;
+    _AvatarBase avatar_base = 13;
+    _MonsterBase monster_base = 14;
+  }
+}

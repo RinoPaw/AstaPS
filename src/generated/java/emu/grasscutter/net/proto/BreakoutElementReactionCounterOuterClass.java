@@ -31,16 +31,16 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 count = 2;</code>
-     * @return The count.
-     */
-    int getCount();
-
-    /**
      * <code>uint32 element_reaction = 1;</code>
      * @return The elementReaction.
      */
     int getElementReaction();
+
+    /**
+     * <code>uint32 count = 2;</code>
+     * @return The count.
+     */
+    int getCount();
   }
   /**
    * Protobuf type {@code BreakoutElementReactionCounter}
@@ -84,17 +84,6 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
               emu.grasscutter.net.proto.BreakoutElementReactionCounterOuterClass.BreakoutElementReactionCounter.class, emu.grasscutter.net.proto.BreakoutElementReactionCounterOuterClass.BreakoutElementReactionCounter.Builder.class);
     }
 
-    public static final int COUNT_FIELD_NUMBER = 2;
-    private int count_ = 0;
-    /**
-     * <code>uint32 count = 2;</code>
-     * @return The count.
-     */
-    @java.lang.Override
-    public int getCount() {
-      return count_;
-    }
-
     public static final int ELEMENT_REACTION_FIELD_NUMBER = 1;
     private int elementReaction_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
     @java.lang.Override
     public int getElementReaction() {
       return elementReaction_;
+    }
+
+    public static final int COUNT_FIELD_NUMBER = 2;
+    private int count_ = 0;
+    /**
+     * <code>uint32 count = 2;</code>
+     * @return The count.
+     */
+    @java.lang.Override
+    public int getCount() {
+      return count_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
       }
       emu.grasscutter.net.proto.BreakoutElementReactionCounterOuterClass.BreakoutElementReactionCounter other = (emu.grasscutter.net.proto.BreakoutElementReactionCounterOuterClass.BreakoutElementReactionCounter) obj;
 
-      if (getCount()
-          != other.getCount()) return false;
       if (getElementReaction()
           != other.getElementReaction()) return false;
+      if (getCount()
+          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getCount();
       hash = (37 * hash) + ELEMENT_REACTION_FIELD_NUMBER;
       hash = (53 * hash) + getElementReaction();
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getCount();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        count_ = 0;
         elementReaction_ = 0;
+        count_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
       private void buildPartial0(emu.grasscutter.net.proto.BreakoutElementReactionCounterOuterClass.BreakoutElementReactionCounter result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.count_ = count_;
+          result.elementReaction_ = elementReaction_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.elementReaction_ = elementReaction_;
+          result.count_ = count_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BreakoutElementReactionCounterOuterClass.BreakoutElementReactionCounter other) {
         if (other == emu.grasscutter.net.proto.BreakoutElementReactionCounterOuterClass.BreakoutElementReactionCounter.getDefaultInstance()) return this;
-        if (other.getCount() != 0) {
-          setCount(other.getCount());
-        }
         if (other.getElementReaction() != 0) {
           setElementReaction(other.getElementReaction());
+        }
+        if (other.getCount() != 0) {
+          setCount(other.getCount());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
                 break;
               case 8: {
                 elementReaction_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 count_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private int count_ ;
-      /**
-       * <code>uint32 count = 2;</code>
-       * @return The count.
-       */
-      @java.lang.Override
-      public int getCount() {
-        return count_;
-      }
-      /**
-       * <code>uint32 count = 2;</code>
-       * @param value The count to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCount(int value) {
-
-        count_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 count = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCount() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        count_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int elementReaction_ ;
       /**
        * <code>uint32 element_reaction = 1;</code>
@@ -473,7 +441,7 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
       public Builder setElementReaction(int value) {
 
         elementReaction_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearElementReaction() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         elementReaction_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int count_ ;
+      /**
+       * <code>uint32 count = 2;</code>
+       * @return The count.
+       */
+      @java.lang.Override
+      public int getCount() {
+        return count_;
+      }
+      /**
+       * <code>uint32 count = 2;</code>
+       * @param value The count to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCount(int value) {
+
+        count_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 count = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCount() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        count_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
   static {
     java.lang.String[] descriptorData = {
       "\n$BreakoutElementReactionCounter.proto\"I" +
-      "\n\036BreakoutElementReactionCounter\022\r\n\005coun" +
-      "t\030\002 \001(\r\022\030\n\020element_reaction\030\001 \001(\rB\033\n\031emu" +
+      "\n\036BreakoutElementReactionCounter\022\030\n\020elem" +
+      "ent_reaction\030\001 \001(\r\022\r\n\005count\030\002 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class BreakoutElementReactionCounterOuterClass extends com.google.p
     internal_static_BreakoutElementReactionCounter_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BreakoutElementReactionCounter_descriptor,
-        new java.lang.String[] { "Count", "ElementReaction", });
+        new java.lang.String[] { "ElementReaction", "Count", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,28 +31,28 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 MKNNHNDFLGA = 3;</code>
+     * @return The mKNNHNDFLGA.
+     */
+    int getMKNNHNDFLGA();
+
+    /**
+     * <code>uint32 level_id = 8;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 LJNKIOBAHKB = 20000;</code>
-     * @return The lJNKIOBAHKB.
-     */
-    int getLJNKIOBAHKB();
-
-    /**
-     * <code>uint32 IJFBANKCHKM = 20001;</code>
-     * @return The iJFBANKCHKM.
-     */
-    int getIJFBANKCHKM();
-
-    /**
-     * <code>uint32 finish_time = 4;</code>
+     * <code>uint32 finish_time = 10;</code>
      * @return The finishTime.
      */
     int getFinishTime();
+
+    /**
+     * <code>uint32 CCNFLMAKEHC = 11;</code>
+     * @return The cCNFLMAKEHC.
+     */
+    int getCCNFLMAKEHC();
   }
   /**
    * Protobuf type {@code _TowerChallengeSettleInfo}
@@ -96,10 +96,21 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.TowerChallengeSettleInfo._TowerChallengeSettleInfo.class, emu.grasscutter.net.proto.TowerChallengeSettleInfo._TowerChallengeSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 14;
+    public static final int MKNNHNDFLGA_FIELD_NUMBER = 3;
+    private int mKNNHNDFLGA_ = 0;
+    /**
+     * <code>uint32 MKNNHNDFLGA = 3;</code>
+     * @return The mKNNHNDFLGA.
+     */
+    @java.lang.Override
+    public int getMKNNHNDFLGA() {
+      return mKNNHNDFLGA_;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 8;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 14;</code>
+     * <code>uint32 level_id = 8;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -107,37 +118,26 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
       return levelId_;
     }
 
-    public static final int LJNKIOBAHKB_FIELD_NUMBER = 20000;
-    private int lJNKIOBAHKB_ = 0;
-    /**
-     * <code>uint32 LJNKIOBAHKB = 20000;</code>
-     * @return The lJNKIOBAHKB.
-     */
-    @java.lang.Override
-    public int getLJNKIOBAHKB() {
-      return lJNKIOBAHKB_;
-    }
-
-    public static final int IJFBANKCHKM_FIELD_NUMBER = 20001;
-    private int iJFBANKCHKM_ = 0;
-    /**
-     * <code>uint32 IJFBANKCHKM = 20001;</code>
-     * @return The iJFBANKCHKM.
-     */
-    @java.lang.Override
-    public int getIJFBANKCHKM() {
-      return iJFBANKCHKM_;
-    }
-
-    public static final int FINISH_TIME_FIELD_NUMBER = 4;
+    public static final int FINISH_TIME_FIELD_NUMBER = 10;
     private int finishTime_ = 0;
     /**
-     * <code>uint32 finish_time = 4;</code>
+     * <code>uint32 finish_time = 10;</code>
      * @return The finishTime.
      */
     @java.lang.Override
     public int getFinishTime() {
       return finishTime_;
+    }
+
+    public static final int CCNFLMAKEHC_FIELD_NUMBER = 11;
+    private int cCNFLMAKEHC_ = 0;
+    /**
+     * <code>uint32 CCNFLMAKEHC = 11;</code>
+     * @return The cCNFLMAKEHC.
+     */
+    @java.lang.Override
+    public int getCCNFLMAKEHC() {
+      return cCNFLMAKEHC_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +154,37 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (finishTime_ != 0) {
-        output.writeUInt32(4, finishTime_);
+      if (mKNNHNDFLGA_ != 0) {
+        output.writeUInt32(3, mKNNHNDFLGA_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(14, levelId_);
+        output.writeUInt32(8, levelId_);
       }
-      if (lJNKIOBAHKB_ != 0) {
-        output.writeUInt32(20000, lJNKIOBAHKB_);
+      if (finishTime_ != 0) {
+        output.writeUInt32(10, finishTime_);
       }
-      if (iJFBANKCHKM_ != 0) {
-        output.writeUInt32(20001, iJFBANKCHKM_);
+      if (cCNFLMAKEHC_ != 0) {
+        output.writeUInt32(11, cCNFLMAKEHC_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (finishTime_ != 0) {
+      if (mKNNHNDFLGA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, finishTime_);
+          .computeUInt32Size(3, mKNNHNDFLGA_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, levelId_);
+          .computeUInt32Size(8, levelId_);
       }
-      if (lJNKIOBAHKB_ != 0) {
+      if (finishTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, lJNKIOBAHKB_);
+          .computeUInt32Size(10, finishTime_);
       }
-      if (iJFBANKCHKM_ != 0) {
+      if (cCNFLMAKEHC_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, iJFBANKCHKM_);
+          .computeUInt32Size(11, cCNFLMAKEHC_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.TowerChallengeSettleInfo._TowerChallengeSettleInfo other = (emu.grasscutter.net.proto.TowerChallengeSettleInfo._TowerChallengeSettleInfo) obj;
 
+      if (getMKNNHNDFLGA()
+          != other.getMKNNHNDFLGA()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getLJNKIOBAHKB()
-          != other.getLJNKIOBAHKB()) return false;
-      if (getIJFBANKCHKM()
-          != other.getIJFBANKCHKM()) return false;
       if (getFinishTime()
           != other.getFinishTime()) return false;
+      if (getCCNFLMAKEHC()
+          != other.getCCNFLMAKEHC()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,14 +229,14 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MKNNHNDFLGA_FIELD_NUMBER;
+      hash = (53 * hash) + getMKNNHNDFLGA();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + LJNKIOBAHKB_FIELD_NUMBER;
-      hash = (53 * hash) + getLJNKIOBAHKB();
-      hash = (37 * hash) + IJFBANKCHKM_FIELD_NUMBER;
-      hash = (53 * hash) + getIJFBANKCHKM();
       hash = (37 * hash) + FINISH_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getFinishTime();
+      hash = (37 * hash) + CCNFLMAKEHC_FIELD_NUMBER;
+      hash = (53 * hash) + getCCNFLMAKEHC();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,10 +368,10 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        mKNNHNDFLGA_ = 0;
         levelId_ = 0;
-        lJNKIOBAHKB_ = 0;
-        iJFBANKCHKM_ = 0;
         finishTime_ = 0;
+        cCNFLMAKEHC_ = 0;
         return this;
       }
 
@@ -406,16 +406,16 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.TowerChallengeSettleInfo._TowerChallengeSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.levelId_ = levelId_;
+          result.mKNNHNDFLGA_ = mKNNHNDFLGA_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lJNKIOBAHKB_ = lJNKIOBAHKB_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.iJFBANKCHKM_ = iJFBANKCHKM_;
+          result.finishTime_ = finishTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.finishTime_ = finishTime_;
+          result.cCNFLMAKEHC_ = cCNFLMAKEHC_;
         }
       }
 
@@ -431,17 +431,17 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TowerChallengeSettleInfo._TowerChallengeSettleInfo other) {
         if (other == emu.grasscutter.net.proto.TowerChallengeSettleInfo._TowerChallengeSettleInfo.getDefaultInstance()) return this;
+        if (other.getMKNNHNDFLGA() != 0) {
+          setMKNNHNDFLGA(other.getMKNNHNDFLGA());
+        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (other.getLJNKIOBAHKB() != 0) {
-          setLJNKIOBAHKB(other.getLJNKIOBAHKB());
-        }
-        if (other.getIJFBANKCHKM() != 0) {
-          setIJFBANKCHKM(other.getIJFBANKCHKM());
-        }
         if (other.getFinishTime() != 0) {
           setFinishTime(other.getFinishTime());
+        }
+        if (other.getCCNFLMAKEHC() != 0) {
+          setCCNFLMAKEHC(other.getCCNFLMAKEHC());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -467,26 +467,26 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 32: {
-                finishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 32
-              case 112: {
-                levelId_ = input.readUInt32();
+              case 24: {
+                mKNNHNDFLGA_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
-              case 160000: {
-                lJNKIOBAHKB_ = input.readUInt32();
+              } // case 24
+              case 64: {
+                levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
-              case 160008: {
-                iJFBANKCHKM_ = input.readUInt32();
+              } // case 64
+              case 80: {
+                finishTime_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 80
+              case 88: {
+                cCNFLMAKEHC_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -504,9 +504,41 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
+      private int mKNNHNDFLGA_ ;
+      /**
+       * <code>uint32 MKNNHNDFLGA = 3;</code>
+       * @return The mKNNHNDFLGA.
+       */
+      @java.lang.Override
+      public int getMKNNHNDFLGA() {
+        return mKNNHNDFLGA_;
+      }
+      /**
+       * <code>uint32 MKNNHNDFLGA = 3;</code>
+       * @param value The mKNNHNDFLGA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMKNNHNDFLGA(int value) {
+
+        mKNNHNDFLGA_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 MKNNHNDFLGA = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMKNNHNDFLGA() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        mKNNHNDFLGA_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 8;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -514,95 +546,31 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 level_id = 8;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int lJNKIOBAHKB_ ;
-      /**
-       * <code>uint32 LJNKIOBAHKB = 20000;</code>
-       * @return The lJNKIOBAHKB.
-       */
-      @java.lang.Override
-      public int getLJNKIOBAHKB() {
-        return lJNKIOBAHKB_;
-      }
-      /**
-       * <code>uint32 LJNKIOBAHKB = 20000;</code>
-       * @param value The lJNKIOBAHKB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLJNKIOBAHKB(int value) {
-
-        lJNKIOBAHKB_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 LJNKIOBAHKB = 20000;</code>
+       * <code>uint32 level_id = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLJNKIOBAHKB() {
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        lJNKIOBAHKB_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int iJFBANKCHKM_ ;
-      /**
-       * <code>uint32 IJFBANKCHKM = 20001;</code>
-       * @return The iJFBANKCHKM.
-       */
-      @java.lang.Override
-      public int getIJFBANKCHKM() {
-        return iJFBANKCHKM_;
-      }
-      /**
-       * <code>uint32 IJFBANKCHKM = 20001;</code>
-       * @param value The iJFBANKCHKM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIJFBANKCHKM(int value) {
-
-        iJFBANKCHKM_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 IJFBANKCHKM = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIJFBANKCHKM() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        iJFBANKCHKM_ = 0;
+        levelId_ = 0;
         onChanged();
         return this;
       }
 
       private int finishTime_ ;
       /**
-       * <code>uint32 finish_time = 4;</code>
+       * <code>uint32 finish_time = 10;</code>
        * @return The finishTime.
        */
       @java.lang.Override
@@ -610,24 +578,56 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
         return finishTime_;
       }
       /**
-       * <code>uint32 finish_time = 4;</code>
+       * <code>uint32 finish_time = 10;</code>
        * @param value The finishTime to set.
        * @return This builder for chaining.
        */
       public Builder setFinishTime(int value) {
 
         finishTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 finish_time = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFinishTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        finishTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int cCNFLMAKEHC_ ;
+      /**
+       * <code>uint32 CCNFLMAKEHC = 11;</code>
+       * @return The cCNFLMAKEHC.
+       */
+      @java.lang.Override
+      public int getCCNFLMAKEHC() {
+        return cCNFLMAKEHC_;
+      }
+      /**
+       * <code>uint32 CCNFLMAKEHC = 11;</code>
+       * @param value The cCNFLMAKEHC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCCNFLMAKEHC(int value) {
+
+        cCNFLMAKEHC_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 finish_time = 4;</code>
+       * <code>uint32 CCNFLMAKEHC = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFinishTime() {
+      public Builder clearCCNFLMAKEHC() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        finishTime_ = 0;
+        cCNFLMAKEHC_ = 0;
         onChanged();
         return this;
       }
@@ -697,11 +697,11 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_TowerChallengeSettleInfo.proto\"p\n\031_To" +
-      "werChallengeSettleInfo\022\020\n\010level_id\030\016 \001(\r" +
-      "\022\025\n\013LJNKIOBAHKB\030\240\234\001 \001(\r\022\025\n\013IJFBANKCHKM\030\241" +
-      "\234\001 \001(\r\022\023\n\013finish_time\030\004 \001(\rB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "\n\037_TowerChallengeSettleInfo.proto\"l\n\031_To" +
+      "werChallengeSettleInfo\022\023\n\013MKNNHNDFLGA\030\003 " +
+      "\001(\r\022\020\n\010level_id\030\010 \001(\r\022\023\n\013finish_time\030\n \001" +
+      "(\r\022\023\n\013CCNFLMAKEHC\030\013 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -712,7 +712,7 @@ public final class TowerChallengeSettleInfo extends com.google.protobuf.Generate
     internal_static__TowerChallengeSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TowerChallengeSettleInfo_descriptor,
-        new java.lang.String[] { "LevelId", "LJNKIOBAHKB", "IJFBANKCHKM", "FinishTime", });
+        new java.lang.String[] { "MKNNHNDFLGA", "LevelId", "FinishTime", "CCNFLMAKEHC", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

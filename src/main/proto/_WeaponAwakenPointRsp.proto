@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22327
+message _WeaponAwakenPointRsp {
+  repeated uint32 _awaken_point_id_list = 7;
+  map<uint32, uint32> cur_affix_level_map = 10;
+  uint64 target_weapon_guid = 12;
+  int32 retcode = 15;
+}

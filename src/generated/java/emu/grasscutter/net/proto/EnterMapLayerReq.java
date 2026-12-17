@@ -31,12 +31,16 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _map_layer_id = 3;</code>
+     * <code>uint32 _map_layer_id = 5;</code>
      * @return The mapLayerId.
      */
     int getMapLayerId();
   }
   /**
+   * <pre>
+   * CmdId: 23148
+   * </pre>
+   *
    * Protobuf type {@code _EnterMapLayerReq}
    */
   public static final class _EnterMapLayerReq extends
@@ -78,10 +82,10 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.EnterMapLayerReq._EnterMapLayerReq.class, emu.grasscutter.net.proto.EnterMapLayerReq._EnterMapLayerReq.Builder.class);
     }
 
-    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 3;
+    public static final int _MAP_LAYER_ID_FIELD_NUMBER = 5;
     private int MapLayerId_ = 0;
     /**
-     * <code>uint32 _map_layer_id = 3;</code>
+     * <code>uint32 _map_layer_id = 5;</code>
      * @return The mapLayerId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (MapLayerId_ != 0) {
-        output.writeUInt32(3, MapLayerId_);
+        output.writeUInt32(5, MapLayerId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (MapLayerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, MapLayerId_);
+          .computeUInt32Size(5, MapLayerId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23148
+     * </pre>
+     *
      * Protobuf type {@code _EnterMapLayerReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 40: {
                 MapLayerId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
 
       private int MapLayerId_ ;
       /**
-       * <code>uint32 _map_layer_id = 3;</code>
+       * <code>uint32 _map_layer_id = 5;</code>
        * @return The mapLayerId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
         return MapLayerId_;
       }
       /**
-       * <code>uint32 _map_layer_id = 3;</code>
+       * <code>uint32 _map_layer_id = 5;</code>
        * @param value The mapLayerId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _map_layer_id = 3;</code>
+       * <code>uint32 _map_layer_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearMapLayerId() {
@@ -482,7 +490,7 @@ public final class EnterMapLayerReq extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\027_EnterMapLayerReq.proto\"*\n\021_EnterMapLa" +
-      "yerReq\022\025\n\r_map_layer_id\030\003 \001(\rB\033\n\031emu.gra" +
+      "yerReq\022\025\n\r_map_layer_id\030\005 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

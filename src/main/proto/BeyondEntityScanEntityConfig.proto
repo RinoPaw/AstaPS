@@ -1,0 +1,34 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondEffectorConfig.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondEntityScanEntityConfig {
+  uint32 id = 1;
+  BeyondConfigReferenceConfig default_sub_tag_reference = 2;
+  BeyondConfigReferenceConfig filter_reference = 3;
+  repeated int32 FFLBFKCEKNC = 4;
+  bool DDHPILBFBAE = 20;
+  uint32 HCLNGCAPCKF = 21;
+  bool JELPCCJBAOG = 22;
+  string icon_attach_point = 23;
+  bool DHIBBHJNPAH = 24;
+  BeyondVector3Config icon_offset = 25;
+  bool NKKJAGCIJPF = 60;
+  string effect_follow_path = 61;
+  bool GINMIGGHFPC = 62;
+  BeyondEffectorConfig OBNDDHFDIBH = 63;
+  bool NAMEKNCBEDG = 64;
+  BeyondEffectorConfig selected_effect = 65;
+  bool BLLDIIKHNNC = 66;
+  BeyondEffectorConfig JKJFMGNLBLM = 67;
+  bool CBKKHHJAKAD = 100;
+  string view_point = 101;
+  bool HKEEEBNIHDJ = 102;
+  repeated string OHBNKKNKPNF = 103;
+  bool AFKKKFLODEK = 140;
+  repeated string BCNHAIMLDGF = 141;
+}

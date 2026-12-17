@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SceneGalleryHomeSeekFurnitureInfo {
+  uint32 GKIJBGNPNKE = 1;
+  uint32 FLPNCIGPKPJ = 5;
+  uint32 GNPHMMKLOIG = 11;
+  map<uint32, uint32> player_score_map = 12;
+}

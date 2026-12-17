@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondSkillLockShapeConfig.proto";
+import "BeyondSkillType.proto";
+import "LPLPCHFDJJI.proto";
+
+message CEOJEBCPPBE {
+  string MLAFKPMOFDM = 1;
+  uint32 HBCHNAAIILL = 2;
+  BeyondSkillType skill_type = 3;
+  float PJCILHMDMBP = 4;
+  bool LFFBJJEPDBA = 5;
+  bool JHIGNGMJFKP = 7;
+  uint32 cd_time = 8;
+  bool PBFOEBMMFJJ = 9;
+  BeyondConfigReferenceConfig GIDIGPEHKGK = 10;
+  float cost = 11;
+  bool BPHBAOPLIAC = 12;
+  uint32 use_time = 13;
+  BeyondSkillLockShapeConfig OFJJDDLIOFF = 14;
+  bool KFHDGKPBLIE = 15;
+  bool GKHHNGPJDFG = 16;
+  uint32 APMLCADGJAH = 17;
+  bool FCBCLGOAMHM = 18;
+  repeated LPLPCHFDJJI KIOJJJHHOAG = 19;
+  BeyondConfigReferenceConfig KCLBGAKCAOD = 20;
+  BeyondConfigReferenceConfig DONCBIAKFOL = 21;
+  bool NAIAHBMAILM = 22;
+  bool JFPGCAODDCC = 23;
+}

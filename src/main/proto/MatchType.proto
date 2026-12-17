@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum MatchType {
+  MatchType_NONE = 0;
+  MatchType_DUNGEON = 1;
+  MatchType_MP_PLAY = 2;
+  MatchType_MECHANICUS = 3;
+  MatchType_GENERAL = 4;
+  MatchType_GCG = 5;
+  MatchType_BEYOND = 6;
+}

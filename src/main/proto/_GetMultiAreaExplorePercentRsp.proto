@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22146
+message _GetMultiAreaExplorePercentRsp {
+  int32 retcode = 7;
+  repeated uint32 area_id_list = 10;
+  uint32 _area_explore_percent = 15;
+}

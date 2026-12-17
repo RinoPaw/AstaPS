@@ -31,27 +31,27 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF> 
+    java.util.List<emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry> 
         getStageInfoListList();
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF getStageInfoList(int index);
+    emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry getStageInfoList(int index);
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     int getStageInfoListCount();
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMFOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder> 
         getStageInfoListOrBuilderList();
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMFOrBuilder getStageInfoListOrBuilder(
+    emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder getStageInfoListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,702 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.class, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.Builder.class);
     }
 
+    public interface StageInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_QuickTimeCombatDetailInfo.StageInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      int getStageId();
+
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @return The bestScore.
+       */
+      int getBestScore();
+
+      /**
+       * <code>bool HHHDFHHOABN = 4;</code>
+       * @return The hHHDFHHOABN.
+       */
+      boolean getHHHDFHHOABN();
+    }
+    /**
+     * Protobuf type {@code _QuickTimeCombatDetailInfo.StageInfoEntry}
+     */
+    public static final class StageInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_QuickTimeCombatDetailInfo.StageInfoEntry)
+        StageInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "StageInfoEntry");
+      }
+      // Use StageInfoEntry.newBuilder() to construct.
+      private StageInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private StageInfoEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.QuickTimeCombatDetailInfo.internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.QuickTimeCombatDetailInfo.internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.QuickTimeCombatDetailInfo.internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.class, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder.class);
+      }
+
+      public static final int STAGE_ID_FIELD_NUMBER = 1;
+      private int stageId_ = 0;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 2;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      public static final int BEST_SCORE_FIELD_NUMBER = 3;
+      private int bestScore_ = 0;
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @return The bestScore.
+       */
+      @java.lang.Override
+      public int getBestScore() {
+        return bestScore_;
+      }
+
+      public static final int HHHDFHHOABN_FIELD_NUMBER = 4;
+      private boolean hHHDFHHOABN_ = false;
+      /**
+       * <code>bool HHHDFHHOABN = 4;</code>
+       * @return The hHHDFHHOABN.
+       */
+      @java.lang.Override
+      public boolean getHHHDFHHOABN() {
+        return hHHDFHHOABN_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (stageId_ != 0) {
+          output.writeUInt32(1, stageId_);
+        }
+        if (isOpen_ != false) {
+          output.writeBool(2, isOpen_);
+        }
+        if (bestScore_ != 0) {
+          output.writeUInt32(3, bestScore_);
+        }
+        if (hHHDFHHOABN_ != false) {
+          output.writeBool(4, hHHDFHHOABN_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (stageId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, stageId_);
+        }
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(2, isOpen_);
+        }
+        if (bestScore_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(3, bestScore_);
+        }
+        if (hHHDFHHOABN_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(4, hHHDFHHOABN_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry other = (emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry) obj;
+
+        if (getStageId()
+            != other.getStageId()) return false;
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (getBestScore()
+            != other.getBestScore()) return false;
+        if (getHHHDFHHOABN()
+            != other.getHHHDFHHOABN()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getStageId();
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
+        hash = (53 * hash) + getBestScore();
+        hash = (37 * hash) + HHHDFHHOABN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getHHHDFHHOABN());
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _QuickTimeCombatDetailInfo.StageInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_QuickTimeCombatDetailInfo.StageInfoEntry)
+          emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.QuickTimeCombatDetailInfo.internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.QuickTimeCombatDetailInfo.internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.class, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          stageId_ = 0;
+          isOpen_ = false;
+          bestScore_ = 0;
+          hHHDFHHOABN_ = false;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.QuickTimeCombatDetailInfo.internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry build() {
+          emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry result = new emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.stageId_ = stageId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.bestScore_ = bestScore_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.hHHDFHHOABN_ = hHHDFHHOABN_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.getDefaultInstance()) return this;
+          if (other.getStageId() != 0) {
+            setStageId(other.getStageId());
+          }
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          if (other.getBestScore() != 0) {
+            setBestScore(other.getBestScore());
+          }
+          if (other.getHHHDFHHOABN() != false) {
+            setHHHDFHHOABN(other.getHHHDFHHOABN());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  stageId_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  bestScore_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                case 32: {
+                  hHHDFHHOABN_ = input.readBool();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 32
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int stageId_ ;
+        /**
+         * <code>uint32 stage_id = 1;</code>
+         * @return The stageId.
+         */
+        @java.lang.Override
+        public int getStageId() {
+          return stageId_;
+        }
+        /**
+         * <code>uint32 stage_id = 1;</code>
+         * @param value The stageId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setStageId(int value) {
+
+          stageId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 stage_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearStageId() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          stageId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int bestScore_ ;
+        /**
+         * <code>uint32 best_score = 3;</code>
+         * @return The bestScore.
+         */
+        @java.lang.Override
+        public int getBestScore() {
+          return bestScore_;
+        }
+        /**
+         * <code>uint32 best_score = 3;</code>
+         * @param value The bestScore to set.
+         * @return This builder for chaining.
+         */
+        public Builder setBestScore(int value) {
+
+          bestScore_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 best_score = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearBestScore() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          bestScore_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean hHHDFHHOABN_ ;
+        /**
+         * <code>bool HHHDFHHOABN = 4;</code>
+         * @return The hHHDFHHOABN.
+         */
+        @java.lang.Override
+        public boolean getHHHDFHHOABN() {
+          return hHHDFHHOABN_;
+        }
+        /**
+         * <code>bool HHHDFHHOABN = 4;</code>
+         * @param value The hHHDFHHOABN to set.
+         * @return This builder for chaining.
+         */
+        public Builder setHHHDFHHOABN(boolean value) {
+
+          hHHDFHHOABN_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool HHHDFHHOABN = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearHHHDFHHOABN() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          hHHDFHHOABN_ = false;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_QuickTimeCombatDetailInfo.StageInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_QuickTimeCombatDetailInfo.StageInfoEntry)
+      private static final emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<StageInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<StageInfoEntry>() {
+        @java.lang.Override
+        public StageInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<StageInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<StageInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF> stageInfoList_;
+    private java.util.List<emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry> stageInfoList_;
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF> getStageInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry> getStageInfoListList() {
       return stageInfoList_;
     }
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMFOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder> 
         getStageInfoListOrBuilderList() {
       return stageInfoList_;
     }
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
     public int getStageInfoListCount() {
       return stageInfoList_.size();
     }
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF getStageInfoList(int index) {
+    public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry getStageInfoList(int index) {
       return stageInfoList_.get(index);
     }
     /**
-     * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+     * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMFOrBuilder getStageInfoListOrBuilder(
+    public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder getStageInfoListOrBuilder(
         int index) {
       return stageInfoList_.get(index);
     }
@@ -458,9 +1117,9 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF m =
+                emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.parser(),
+                        emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.parser(),
                         extensionRegistry);
                 if (stageInfoListBuilder_ == null) {
                   ensureStageInfoListIsMutable();
@@ -487,22 +1146,22 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF> stageInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry> stageInfoList_ =
         java.util.Collections.emptyList();
       private void ensureStageInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          stageInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF>(stageInfoList_);
+          stageInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry>(stageInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMFOrBuilder> stageInfoListBuilder_;
+          emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder> stageInfoListBuilder_;
 
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF> getStageInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry> getStageInfoListList() {
         if (stageInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(stageInfoList_);
         } else {
@@ -510,7 +1169,7 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public int getStageInfoListCount() {
         if (stageInfoListBuilder_ == null) {
@@ -520,9 +1179,9 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF getStageInfoList(int index) {
+      public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry getStageInfoList(int index) {
         if (stageInfoListBuilder_ == null) {
           return stageInfoList_.get(index);
         } else {
@@ -530,10 +1189,10 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder setStageInfoList(
-          int index, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF value) {
+          int index, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry value) {
         if (stageInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureStageInfoListIsMutable();
@@ -545,10 +1204,10 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder setStageInfoList(
-          int index, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder builderForValue) {
         if (stageInfoListBuilder_ == null) {
           ensureStageInfoListIsMutable();
           stageInfoList_.set(index, builderForValue.build());
@@ -559,9 +1218,9 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public Builder addStageInfoList(emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF value) {
+      public Builder addStageInfoList(emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry value) {
         if (stageInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureStageInfoListIsMutable();
@@ -573,10 +1232,10 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder addStageInfoList(
-          int index, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF value) {
+          int index, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry value) {
         if (stageInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureStageInfoListIsMutable();
@@ -588,10 +1247,10 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder addStageInfoList(
-          emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder builderForValue) {
+          emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder builderForValue) {
         if (stageInfoListBuilder_ == null) {
           ensureStageInfoListIsMutable();
           stageInfoList_.add(builderForValue.build());
@@ -602,10 +1261,10 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder addStageInfoList(
-          int index, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder builderForValue) {
         if (stageInfoListBuilder_ == null) {
           ensureStageInfoListIsMutable();
           stageInfoList_.add(index, builderForValue.build());
@@ -616,10 +1275,10 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder addAllStageInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry> values) {
         if (stageInfoListBuilder_ == null) {
           ensureStageInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1290,7 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
@@ -644,7 +1303,7 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder removeStageInfoList(int index) {
         if (stageInfoListBuilder_ == null) {
@@ -657,16 +1316,16 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder getStageInfoListBuilder(
+      public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder getStageInfoListBuilder(
           int index) {
         return internalGetStageInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMFOrBuilder getStageInfoListOrBuilder(
+      public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder getStageInfoListOrBuilder(
           int index) {
         if (stageInfoListBuilder_ == null) {
           return stageInfoList_.get(index);  } else {
@@ -674,9 +1333,9 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMFOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder> 
            getStageInfoListOrBuilderList() {
         if (stageInfoListBuilder_ != null) {
           return stageInfoListBuilder_.getMessageOrBuilderList();
@@ -685,33 +1344,33 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder addStageInfoListBuilder() {
+      public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder addStageInfoListBuilder() {
         return internalGetStageInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.getDefaultInstance());
+            emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder addStageInfoListBuilder(
+      public emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder addStageInfoListBuilder(
           int index) {
         return internalGetStageInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.getDefaultInstance());
+            index, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .ANLGBIKALMF stage_info_list = 1;</code>
+       * <code>repeated ._QuickTimeCombatDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder> 
            getStageInfoListBuilderList() {
         return internalGetStageInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMFOrBuilder> 
+          emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder> 
           internalGetStageInfoListFieldBuilder() {
         if (stageInfoListBuilder_ == null) {
           stageInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMF.Builder, emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.ANLGBIKALMFOrBuilder>(
+              emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntry.Builder, emu.grasscutter.net.proto.QuickTimeCombatDetailInfo._QuickTimeCombatDetailInfo.StageInfoEntryOrBuilder>(
                   stageInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +1436,11 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__QuickTimeCombatDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,15 +1450,17 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n _QuickTimeCombatDetailInfo.proto\032\021ANLG" +
-      "BIKALMF.proto\"C\n\032_QuickTimeCombatDetailI" +
-      "nfo\022%\n\017stage_info_list\030\001 \003(\0132\014.ANLGBIKAL" +
-      "MFB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n _QuickTimeCombatDetailInfo.proto\"\277\001\n\032_" +
+      "QuickTimeCombatDetailInfo\022C\n\017stage_info_" +
+      "list\030\001 \003(\0132*._QuickTimeCombatDetailInfo." +
+      "StageInfoEntry\032\\\n\016StageInfoEntry\022\020\n\010stag" +
+      "e_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\022\n\nbest_scor" +
+      "e\030\003 \001(\r\022\023\n\013HHHDFHHOABN\030\004 \001(\010B\033\n\031emu.gras" +
+      "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.getDescriptor(),
         });
     internal_static__QuickTimeCombatDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -802,8 +1468,13 @@ public final class QuickTimeCombatDetailInfo extends com.google.protobuf.Generat
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__QuickTimeCombatDetailInfo_descriptor,
         new java.lang.String[] { "StageInfoList", });
+    internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_descriptor =
+      internal_static__QuickTimeCombatDetailInfo_descriptor.getNestedType(0);
+    internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__QuickTimeCombatDetailInfo_StageInfoEntry_descriptor,
+        new java.lang.String[] { "StageId", "IsOpen", "BestScore", "HHHDFHHOABN", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.ANLGBIKALMFOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

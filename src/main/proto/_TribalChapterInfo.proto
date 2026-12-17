@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TribalChapterState.proto";
+
+message _TribalChapterInfo {
+  uint32 start_time = 3;
+  uint32 _tribal_quest_chapter_id = 9;
+  _TribalChapterState state = 13;
+}

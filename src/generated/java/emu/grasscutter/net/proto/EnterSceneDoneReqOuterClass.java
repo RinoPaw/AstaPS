@@ -31,12 +31,16 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 enter_scene_token = 12;</code>
+     * <code>uint32 enter_scene_token = 2;</code>
      * @return The enterSceneToken.
      */
     int getEnterSceneToken();
   }
   /**
+   * <pre>
+   * CmdId: 4107
+   * </pre>
+   *
    * Protobuf type {@code EnterSceneDoneReq}
    */
   public static final class EnterSceneDoneReq extends
@@ -78,10 +82,10 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.EnterSceneDoneReqOuterClass.EnterSceneDoneReq.class, emu.grasscutter.net.proto.EnterSceneDoneReqOuterClass.EnterSceneDoneReq.Builder.class);
     }
 
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 12;
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 2;
     private int enterSceneToken_ = 0;
     /**
-     * <code>uint32 enter_scene_token = 12;</code>
+     * <code>uint32 enter_scene_token = 2;</code>
      * @return The enterSceneToken.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (enterSceneToken_ != 0) {
-        output.writeUInt32(12, enterSceneToken_);
+        output.writeUInt32(2, enterSceneToken_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, enterSceneToken_);
+          .computeUInt32Size(2, enterSceneToken_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4107
+     * </pre>
+     *
      * Protobuf type {@code EnterSceneDoneReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 16: {
                 enterSceneToken_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
 
       private int enterSceneToken_ ;
       /**
-       * <code>uint32 enter_scene_token = 12;</code>
+       * <code>uint32 enter_scene_token = 2;</code>
        * @return The enterSceneToken.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
         return enterSceneToken_;
       }
       /**
-       * <code>uint32 enter_scene_token = 12;</code>
+       * <code>uint32 enter_scene_token = 2;</code>
        * @param value The enterSceneToken to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 enter_scene_token = 12;</code>
+       * <code>uint32 enter_scene_token = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearEnterSceneToken() {
@@ -482,7 +490,7 @@ public final class EnterSceneDoneReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027EnterSceneDoneReq.proto\".\n\021EnterSceneD" +
-      "oneReq\022\031\n\021enter_scene_token\030\014 \001(\rB\033\n\031emu" +
+      "oneReq\022\031\n\021enter_scene_token\030\002 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

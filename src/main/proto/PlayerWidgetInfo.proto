@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "WidgetSlotData.proto";
 
 message PlayerWidgetInfo {
-  repeated WidgetSlotData slot_list = 2;
   uint32 uid = 7;
+  repeated WidgetSlotData slot_list = 9;
 }

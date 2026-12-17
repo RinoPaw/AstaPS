@@ -31,29 +31,33 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 show_name_card_id_list = 8;</code>
+     * <code>repeated uint32 show_name_card_id_list = 3;</code>
      * @return A list containing the showNameCardIdList.
      */
     java.util.List<java.lang.Integer> getShowNameCardIdListList();
     /**
-     * <code>repeated uint32 show_name_card_id_list = 8;</code>
+     * <code>repeated uint32 show_name_card_id_list = 3;</code>
      * @return The count of showNameCardIdList.
      */
     int getShowNameCardIdListCount();
     /**
-     * <code>repeated uint32 show_name_card_id_list = 8;</code>
+     * <code>repeated uint32 show_name_card_id_list = 3;</code>
      * @param index The index of the element to return.
      * @return The showNameCardIdList at the given index.
      */
     int getShowNameCardIdList(int index);
 
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 29738
+   * </pre>
+   *
    * Protobuf type {@code UpdatePlayerShowNameCardListRsp}
    */
   public static final class UpdatePlayerShowNameCardListRsp extends
@@ -96,12 +100,12 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
               emu.grasscutter.net.proto.UpdatePlayerShowNameCardListRspOuterClass.UpdatePlayerShowNameCardListRsp.class, emu.grasscutter.net.proto.UpdatePlayerShowNameCardListRspOuterClass.UpdatePlayerShowNameCardListRsp.Builder.class);
     }
 
-    public static final int SHOW_NAME_CARD_ID_LIST_FIELD_NUMBER = 8;
+    public static final int SHOW_NAME_CARD_ID_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList showNameCardIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 show_name_card_id_list = 8;</code>
+     * <code>repeated uint32 show_name_card_id_list = 3;</code>
      * @return A list containing the showNameCardIdList.
      */
     @java.lang.Override
@@ -110,14 +114,14 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
       return showNameCardIdList_;
     }
     /**
-     * <code>repeated uint32 show_name_card_id_list = 8;</code>
+     * <code>repeated uint32 show_name_card_id_list = 3;</code>
      * @return The count of showNameCardIdList.
      */
     public int getShowNameCardIdListCount() {
       return showNameCardIdList_.size();
     }
     /**
-     * <code>repeated uint32 show_name_card_id_list = 8;</code>
+     * <code>repeated uint32 show_name_card_id_list = 3;</code>
      * @param index The index of the element to return.
      * @return The showNameCardIdList at the given index.
      */
@@ -126,10 +130,10 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
     }
     private int showNameCardIdListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
+    public static final int RETCODE_FIELD_NUMBER = 5;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -152,24 +156,20 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
-      }
       if (getShowNameCardIdListList().size() > 0) {
-        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(showNameCardIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < showNameCardIdList_.size(); i++) {
         output.writeUInt32NoTag(showNameCardIdList_.getInt(i));
       }
+      if (retcode_ != 0) {
+        output.writeInt32(5, retcode_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < showNameCardIdList_.size(); i++) {
@@ -183,6 +183,10 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
               .computeInt32SizeNoTag(dataSize);
         }
         showNameCardIdListMemoizedSerializedSize = dataSize;
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(5, retcode_);
       }
       return size;
     }
@@ -327,6 +331,10 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29738
+     * </pre>
+     *
      * Protobuf type {@code UpdatePlayerShowNameCardListRsp}
      */
     public static final class Builder extends
@@ -454,18 +462,13 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
               case 0:
                 done = true;
                 break;
-              case 56: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 64: {
+              case 24: {
                 int v = input.readUInt32();
                 ensureShowNameCardIdListIsMutable();
                 showNameCardIdList_.addInt(v);
                 break;
-              } // case 64
-              case 66: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureShowNameCardIdListIsMutable();
@@ -474,7 +477,12 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 66
+              } // case 26
+              case 40: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 show_name_card_id_list = 8;</code>
+       * <code>repeated uint32 show_name_card_id_list = 3;</code>
        * @return A list containing the showNameCardIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +517,14 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
         return showNameCardIdList_;
       }
       /**
-       * <code>repeated uint32 show_name_card_id_list = 8;</code>
+       * <code>repeated uint32 show_name_card_id_list = 3;</code>
        * @return The count of showNameCardIdList.
        */
       public int getShowNameCardIdListCount() {
         return showNameCardIdList_.size();
       }
       /**
-       * <code>repeated uint32 show_name_card_id_list = 8;</code>
+       * <code>repeated uint32 show_name_card_id_list = 3;</code>
        * @param index The index of the element to return.
        * @return The showNameCardIdList at the given index.
        */
@@ -524,7 +532,7 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
         return showNameCardIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 show_name_card_id_list = 8;</code>
+       * <code>repeated uint32 show_name_card_id_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The showNameCardIdList to set.
        * @return This builder for chaining.
@@ -539,7 +547,7 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated uint32 show_name_card_id_list = 8;</code>
+       * <code>repeated uint32 show_name_card_id_list = 3;</code>
        * @param value The showNameCardIdList to add.
        * @return This builder for chaining.
        */
@@ -552,7 +560,7 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated uint32 show_name_card_id_list = 8;</code>
+       * <code>repeated uint32 show_name_card_id_list = 3;</code>
        * @param values The showNameCardIdList to add.
        * @return This builder for chaining.
        */
@@ -566,7 +574,7 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated uint32 show_name_card_id_list = 8;</code>
+       * <code>repeated uint32 show_name_card_id_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearShowNameCardIdList() {
@@ -578,7 +586,7 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 5;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -586,7 +594,7 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 5;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -598,7 +606,7 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -675,7 +683,7 @@ public final class UpdatePlayerShowNameCardListRspOuterClass extends com.google.
     java.lang.String[] descriptorData = {
       "\n%UpdatePlayerShowNameCardListRsp.proto\"" +
       "R\n\037UpdatePlayerShowNameCardListRsp\022\036\n\026sh" +
-      "ow_name_card_id_list\030\010 \003(\r\022\017\n\007retcode\030\007 " +
+      "ow_name_card_id_list\030\003 \003(\r\022\017\n\007retcode\030\005 " +
       "\001(\005B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

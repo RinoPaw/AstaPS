@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 5176
 message PushTipsReadFinishReq {
-  uint32 push_tips_id = 3;
+  uint32 push_tips_id = 5;
 }

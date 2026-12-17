@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message BulletMoveComp {
-  uint32 KCIGIFPLDEE = 2;
-  uint64 OEHHALNPIMM = 1;
+  uint64 IKBGOEFIHLN = 1;
+  uint32 OOIBKIFCNLA = 2;
 }

@@ -31,18 +31,18 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 value = 1;</code>
+     * <code>int32 value = 6;</code>
      * @return The value.
      */
     int getValue();
 
     /**
-     * <code>.FireworksReformParamType type = 13;</code>
+     * <code>.FireworksReformParamType type = 7;</code>
      * @return The enum numeric value on the wire for type.
      */
     int getTypeValue();
     /**
-     * <code>.FireworksReformParamType type = 13;</code>
+     * <code>.FireworksReformParamType type = 7;</code>
      * @return The type.
      */
     emu.grasscutter.net.proto.FireworksReformParamTypeOuterClass.FireworksReformParamType getType();
@@ -90,10 +90,10 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.FireworksReformParamOuterClass.FireworksReformParam.class, emu.grasscutter.net.proto.FireworksReformParamOuterClass.FireworksReformParam.Builder.class);
     }
 
-    public static final int VALUE_FIELD_NUMBER = 1;
+    public static final int VALUE_FIELD_NUMBER = 6;
     private int value_ = 0;
     /**
-     * <code>int32 value = 1;</code>
+     * <code>int32 value = 6;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -101,17 +101,17 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
       return value_;
     }
 
-    public static final int TYPE_FIELD_NUMBER = 13;
+    public static final int TYPE_FIELD_NUMBER = 7;
     private int type_ = 0;
     /**
-     * <code>.FireworksReformParamType type = 13;</code>
+     * <code>.FireworksReformParamType type = 7;</code>
      * @return The enum numeric value on the wire for type.
      */
     @java.lang.Override public int getTypeValue() {
       return type_;
     }
     /**
-     * <code>.FireworksReformParamType type = 13;</code>
+     * <code>.FireworksReformParamType type = 7;</code>
      * @return The type.
      */
     @java.lang.Override public emu.grasscutter.net.proto.FireworksReformParamTypeOuterClass.FireworksReformParamType getType() {
@@ -134,10 +134,10 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (value_ != 0) {
-        output.writeInt32(1, value_);
+        output.writeInt32(6, value_);
       }
       if (type_ != emu.grasscutter.net.proto.FireworksReformParamTypeOuterClass.FireworksReformParamType.FireworksReformParamType_FIREWORKS_REFORM_PARAM_NONE.getNumber()) {
-        output.writeEnum(13, type_);
+        output.writeEnum(7, type_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -145,11 +145,11 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (value_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, value_);
+          .computeInt32Size(6, value_);
       }
       if (type_ != emu.grasscutter.net.proto.FireworksReformParamTypeOuterClass.FireworksReformParamType.FireworksReformParamType_FIREWORKS_REFORM_PARAM_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, type_);
+          .computeEnumSize(7, type_);
       }
       return size;
     }
@@ -409,16 +409,16 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 48: {
                 value_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 104: {
+              } // case 48
+              case 56: {
                 type_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -438,7 +438,7 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
 
       private int value_ ;
       /**
-       * <code>int32 value = 1;</code>
+       * <code>int32 value = 6;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -446,7 +446,7 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
         return value_;
       }
       /**
-       * <code>int32 value = 1;</code>
+       * <code>int32 value = 6;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -458,7 +458,7 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>int32 value = 1;</code>
+       * <code>int32 value = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -470,14 +470,14 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
 
       private int type_ = 0;
       /**
-       * <code>.FireworksReformParamType type = 13;</code>
+       * <code>.FireworksReformParamType type = 7;</code>
        * @return The enum numeric value on the wire for type.
        */
       @java.lang.Override public int getTypeValue() {
         return type_;
       }
       /**
-       * <code>.FireworksReformParamType type = 13;</code>
+       * <code>.FireworksReformParamType type = 7;</code>
        * @param value The enum numeric value on the wire for type to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.FireworksReformParamType type = 13;</code>
+       * <code>.FireworksReformParamType type = 7;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -497,7 +497,7 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
         return result == null ? emu.grasscutter.net.proto.FireworksReformParamTypeOuterClass.FireworksReformParamType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.FireworksReformParamType type = 13;</code>
+       * <code>.FireworksReformParamType type = 7;</code>
        * @param value The type to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -510,7 +510,7 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>.FireworksReformParamType type = 13;</code>
+       * <code>.FireworksReformParamType type = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -587,7 +587,7 @@ public final class FireworksReformParamOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032FireworksReformParam.proto\032\036FireworksR" +
       "eformParamType.proto\"N\n\024FireworksReformP" +
-      "aram\022\r\n\005value\030\001 \001(\005\022\'\n\004type\030\r \001(\0162\031.Fire" +
+      "aram\022\r\n\005value\030\006 \001(\005\022\'\n\004type\030\007 \001(\0162\031.Fire" +
       "worksReformParamTypeB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };

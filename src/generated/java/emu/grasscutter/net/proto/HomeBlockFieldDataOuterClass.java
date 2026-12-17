@@ -31,70 +31,70 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector pos = 9;</code>
-     * @return Whether the pos field is set.
-     */
-    boolean hasPos();
-    /**
-     * <code>.Vector pos = 9;</code>
-     * @return The pos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
-    /**
-     * <code>.Vector pos = 9;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
-
-    /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData> 
         getSubFieldListList();
     /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData getSubFieldList(int index);
     /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     int getSubFieldListCount();
     /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder> 
         getSubFieldListOrBuilderList();
     /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder getSubFieldListOrBuilder(
         int index);
 
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector pos = 5;</code>
+     * @return Whether the pos field is set.
+     */
+    boolean hasPos();
+    /**
+     * <code>.Vector pos = 5;</code>
+     * @return The pos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
+    /**
+     * <code>.Vector pos = 5;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
+
+    /**
+     * <code>.Vector rot = 7;</code>
      * @return Whether the rot field is set.
      */
     boolean hasRot();
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      * @return The rot.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getRot();
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder();
+
+    /**
+     * <code>uint32 furniture_id = 12;</code>
+     * @return The furnitureId.
+     */
+    int getFurnitureId();
 
     /**
      * <code>uint32 guid = 14;</code>
      * @return The guid.
      */
     int getGuid();
-
-    /**
-     * <code>uint32 furniture_id = 1;</code>
-     * @return The furnitureId.
-     */
-    int getFurnitureId();
   }
   /**
    * Protobuf type {@code HomeBlockFieldData}
@@ -140,44 +140,18 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int POS_FIELD_NUMBER = 9;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
-    /**
-     * <code>.Vector pos = 9;</code>
-     * @return Whether the pos field is set.
-     */
-    @java.lang.Override
-    public boolean hasPos() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector pos = 9;</code>
-     * @return The pos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-    /**
-     * <code>.Vector pos = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-
-    public static final int SUB_FIELD_LIST_FIELD_NUMBER = 11;
+    public static final int SUB_FIELD_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData> subFieldList_;
     /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData> getSubFieldListList() {
       return subFieldList_;
     }
     /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder> 
@@ -185,21 +159,21 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       return subFieldList_;
     }
     /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     @java.lang.Override
     public int getSubFieldListCount() {
       return subFieldList_.size();
     }
     /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData getSubFieldList(int index) {
       return subFieldList_.get(index);
     }
     /**
-     * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
+     * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder getSubFieldListOrBuilder(
@@ -207,10 +181,36 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       return subFieldList_.get(index);
     }
 
-    public static final int ROT_FIELD_NUMBER = 13;
+    public static final int POS_FIELD_NUMBER = 5;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
+    /**
+     * <code>.Vector pos = 5;</code>
+     * @return Whether the pos field is set.
+     */
+    @java.lang.Override
+    public boolean hasPos() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector pos = 5;</code>
+     * @return The pos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+    }
+    /**
+     * <code>.Vector pos = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
+    }
+
+    public static final int ROT_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      * @return Whether the rot field is set.
      */
     @java.lang.Override
@@ -218,7 +218,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      * @return The rot.
      */
     @java.lang.Override
@@ -226,11 +226,22 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
     }
     /**
-     * <code>.Vector rot = 13;</code>
+     * <code>.Vector rot = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
       return rot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : rot_;
+    }
+
+    public static final int FURNITURE_ID_FIELD_NUMBER = 12;
+    private int furnitureId_ = 0;
+    /**
+     * <code>uint32 furniture_id = 12;</code>
+     * @return The furnitureId.
+     */
+    @java.lang.Override
+    public int getFurnitureId() {
+      return furnitureId_;
     }
 
     public static final int GUID_FIELD_NUMBER = 14;
@@ -242,17 +253,6 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public int getGuid() {
       return guid_;
-    }
-
-    public static final int FURNITURE_ID_FIELD_NUMBER = 1;
-    private int furnitureId_ = 0;
-    /**
-     * <code>uint32 furniture_id = 1;</code>
-     * @return The furnitureId.
-     */
-    @java.lang.Override
-    public int getFurnitureId() {
-      return furnitureId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -269,17 +269,17 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (furnitureId_ != 0) {
-        output.writeUInt32(1, furnitureId_);
+      for (int i = 0; i < subFieldList_.size(); i++) {
+        output.writeMessage(3, subFieldList_.get(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getPos());
-      }
-      for (int i = 0; i < subFieldList_.size(); i++) {
-        output.writeMessage(11, subFieldList_.get(i));
+        output.writeMessage(5, getPos());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(13, getRot());
+        output.writeMessage(7, getRot());
+      }
+      if (furnitureId_ != 0) {
+        output.writeUInt32(12, furnitureId_);
       }
       if (guid_ != 0) {
         output.writeUInt32(14, guid_);
@@ -288,14 +288,6 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (furnitureId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, furnitureId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getPos());
-      }
 
           {
             final int count = subFieldList_.size();
@@ -305,9 +297,17 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
             }
             size += 1 * count;
           }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(5, getPos());
+      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getRot());
+          .computeMessageSize(7, getRot());
+      }
+      if (furnitureId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, furnitureId_);
       }
       if (guid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -337,22 +337,22 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.HomeBlockFieldDataOuterClass.HomeBlockFieldData other = (emu.grasscutter.net.proto.HomeBlockFieldDataOuterClass.HomeBlockFieldData) obj;
 
+      if (!getSubFieldListList()
+          .equals(other.getSubFieldListList())) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (!getSubFieldListList()
-          .equals(other.getSubFieldListList())) return false;
       if (hasRot() != other.hasRot()) return false;
       if (hasRot()) {
         if (!getRot()
             .equals(other.getRot())) return false;
       }
-      if (getGuid()
-          != other.getGuid()) return false;
       if (getFurnitureId()
           != other.getFurnitureId()) return false;
+      if (getGuid()
+          != other.getGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -364,22 +364,22 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasPos()) {
-        hash = (37 * hash) + POS_FIELD_NUMBER;
-        hash = (53 * hash) + getPos().hashCode();
-      }
       if (getSubFieldListCount() > 0) {
         hash = (37 * hash) + SUB_FIELD_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSubFieldListList().hashCode();
+      }
+      if (hasPos()) {
+        hash = (37 * hash) + POS_FIELD_NUMBER;
+        hash = (53 * hash) + getPos().hashCode();
       }
       if (hasRot()) {
         hash = (37 * hash) + ROT_FIELD_NUMBER;
         hash = (53 * hash) + getRot().hashCode();
       }
-      hash = (37 * hash) + GUID_FIELD_NUMBER;
-      hash = (53 * hash) + getGuid();
       hash = (37 * hash) + FURNITURE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getFurnitureId();
+      hash = (37 * hash) + GUID_FIELD_NUMBER;
+      hash = (53 * hash) + getGuid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -510,8 +510,8 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetPosFieldBuilder();
           internalGetSubFieldListFieldBuilder();
+          internalGetPosFieldBuilder();
           internalGetRotFieldBuilder();
         }
       }
@@ -519,25 +519,25 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pos_ = null;
-        if (posBuilder_ != null) {
-          posBuilder_.dispose();
-          posBuilder_ = null;
-        }
         if (subFieldListBuilder_ == null) {
           subFieldList_ = java.util.Collections.emptyList();
         } else {
           subFieldList_ = null;
           subFieldListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
+        pos_ = null;
+        if (posBuilder_ != null) {
+          posBuilder_.dispose();
+          posBuilder_ = null;
+        }
         rot_ = null;
         if (rotBuilder_ != null) {
           rotBuilder_.dispose();
           rotBuilder_ = null;
         }
-        guid_ = 0;
         furnitureId_ = 0;
+        guid_ = 0;
         return this;
       }
 
@@ -572,9 +572,9 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.HomeBlockFieldDataOuterClass.HomeBlockFieldData result) {
         if (subFieldListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             subFieldList_ = java.util.Collections.unmodifiableList(subFieldList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.subFieldList_ = subFieldList_;
         } else {
@@ -585,7 +585,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.HomeBlockFieldDataOuterClass.HomeBlockFieldData result) {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
@@ -598,10 +598,10 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
           to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.guid_ = guid_;
+          result.furnitureId_ = furnitureId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.furnitureId_ = furnitureId_;
+          result.guid_ = guid_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -618,14 +618,11 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeBlockFieldDataOuterClass.HomeBlockFieldData other) {
         if (other == emu.grasscutter.net.proto.HomeBlockFieldDataOuterClass.HomeBlockFieldData.getDefaultInstance()) return this;
-        if (other.hasPos()) {
-          mergePos(other.getPos());
-        }
         if (subFieldListBuilder_ == null) {
           if (!other.subFieldList_.isEmpty()) {
             if (subFieldList_.isEmpty()) {
               subFieldList_ = other.subFieldList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureSubFieldListIsMutable();
               subFieldList_.addAll(other.subFieldList_);
@@ -638,7 +635,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
               subFieldListBuilder_.dispose();
               subFieldListBuilder_ = null;
               subFieldList_ = other.subFieldList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               subFieldListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetSubFieldListFieldBuilder() : null;
@@ -647,14 +644,17 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
             }
           }
         }
+        if (other.hasPos()) {
+          mergePos(other.getPos());
+        }
         if (other.hasRot()) {
           mergeRot(other.getRot());
         }
-        if (other.getGuid() != 0) {
-          setGuid(other.getGuid());
-        }
         if (other.getFurnitureId() != 0) {
           setFurnitureId(other.getFurnitureId());
+        }
+        if (other.getGuid() != 0) {
+          setGuid(other.getGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -680,19 +680,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 8: {
-                furnitureId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 8
-              case 74: {
-                input.readMessage(
-                    internalGetPosFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 74
-              case 90: {
+              case 26: {
                 emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.parser(),
@@ -704,17 +692,29 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
                   subFieldListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
-              case 106: {
+              } // case 26
+              case 42: {
+                input.readMessage(
+                    internalGetPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 42
+              case 58: {
                 input.readMessage(
                     internalGetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 106
+              } // case 58
+              case 96: {
+                furnitureId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 96
               case 112: {
                 guid_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 112
               default: {
@@ -734,18 +734,252 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private java.util.List<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData> subFieldList_ =
+        java.util.Collections.emptyList();
+      private void ensureSubFieldListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          subFieldList_ = new java.util.ArrayList<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData>(subFieldList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder> subFieldListBuilder_;
+
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData> getSubFieldListList() {
+        if (subFieldListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(subFieldList_);
+        } else {
+          return subFieldListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public int getSubFieldListCount() {
+        if (subFieldListBuilder_ == null) {
+          return subFieldList_.size();
+        } else {
+          return subFieldListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData getSubFieldList(int index) {
+        if (subFieldListBuilder_ == null) {
+          return subFieldList_.get(index);
+        } else {
+          return subFieldListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public Builder setSubFieldList(
+          int index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData value) {
+        if (subFieldListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureSubFieldListIsMutable();
+          subFieldList_.set(index, value);
+          onChanged();
+        } else {
+          subFieldListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public Builder setSubFieldList(
+          int index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder builderForValue) {
+        if (subFieldListBuilder_ == null) {
+          ensureSubFieldListIsMutable();
+          subFieldList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          subFieldListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public Builder addSubFieldList(emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData value) {
+        if (subFieldListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureSubFieldListIsMutable();
+          subFieldList_.add(value);
+          onChanged();
+        } else {
+          subFieldListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public Builder addSubFieldList(
+          int index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData value) {
+        if (subFieldListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureSubFieldListIsMutable();
+          subFieldList_.add(index, value);
+          onChanged();
+        } else {
+          subFieldListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public Builder addSubFieldList(
+          emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder builderForValue) {
+        if (subFieldListBuilder_ == null) {
+          ensureSubFieldListIsMutable();
+          subFieldList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          subFieldListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public Builder addSubFieldList(
+          int index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder builderForValue) {
+        if (subFieldListBuilder_ == null) {
+          ensureSubFieldListIsMutable();
+          subFieldList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          subFieldListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public Builder addAllSubFieldList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData> values) {
+        if (subFieldListBuilder_ == null) {
+          ensureSubFieldListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, subFieldList_);
+          onChanged();
+        } else {
+          subFieldListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public Builder clearSubFieldList() {
+        if (subFieldListBuilder_ == null) {
+          subFieldList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          subFieldListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public Builder removeSubFieldList(int index) {
+        if (subFieldListBuilder_ == null) {
+          ensureSubFieldListIsMutable();
+          subFieldList_.remove(index);
+          onChanged();
+        } else {
+          subFieldListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder getSubFieldListBuilder(
+          int index) {
+        return internalGetSubFieldListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder getSubFieldListOrBuilder(
+          int index) {
+        if (subFieldListBuilder_ == null) {
+          return subFieldList_.get(index);  } else {
+          return subFieldListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder> 
+           getSubFieldListOrBuilderList() {
+        if (subFieldListBuilder_ != null) {
+          return subFieldListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(subFieldList_);
+        }
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder addSubFieldListBuilder() {
+        return internalGetSubFieldListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder addSubFieldListBuilder(
+          int index) {
+        return internalGetSubFieldListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .HomeBlockSubFieldData sub_field_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder> 
+           getSubFieldListBuilderList() {
+        return internalGetSubFieldListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder> 
+          internalGetSubFieldListFieldBuilder() {
+        if (subFieldListBuilder_ == null) {
+          subFieldListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder>(
+                  subFieldList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          subFieldList_ = null;
+        }
+        return subFieldListBuilder_;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 9;</code>
+       * <code>.Vector pos = 5;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector pos = 9;</code>
+       * <code>.Vector pos = 5;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -756,7 +990,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector pos = 9;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -765,12 +999,12 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos = 9;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -779,16 +1013,16 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos = 9;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -799,16 +1033,16 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector pos = 9;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -818,15 +1052,15 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector pos = 9;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 9;</code>
+       * <code>.Vector pos = 5;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -837,7 +1071,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector pos = 9;</code>
+       * <code>.Vector pos = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -853,252 +1087,18 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         return posBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData> subFieldList_ =
-        java.util.Collections.emptyList();
-      private void ensureSubFieldListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          subFieldList_ = new java.util.ArrayList<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData>(subFieldList_);
-          bitField0_ |= 0x00000002;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder> subFieldListBuilder_;
-
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData> getSubFieldListList() {
-        if (subFieldListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(subFieldList_);
-        } else {
-          return subFieldListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public int getSubFieldListCount() {
-        if (subFieldListBuilder_ == null) {
-          return subFieldList_.size();
-        } else {
-          return subFieldListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData getSubFieldList(int index) {
-        if (subFieldListBuilder_ == null) {
-          return subFieldList_.get(index);
-        } else {
-          return subFieldListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public Builder setSubFieldList(
-          int index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData value) {
-        if (subFieldListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureSubFieldListIsMutable();
-          subFieldList_.set(index, value);
-          onChanged();
-        } else {
-          subFieldListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public Builder setSubFieldList(
-          int index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder builderForValue) {
-        if (subFieldListBuilder_ == null) {
-          ensureSubFieldListIsMutable();
-          subFieldList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          subFieldListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public Builder addSubFieldList(emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData value) {
-        if (subFieldListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureSubFieldListIsMutable();
-          subFieldList_.add(value);
-          onChanged();
-        } else {
-          subFieldListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public Builder addSubFieldList(
-          int index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData value) {
-        if (subFieldListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureSubFieldListIsMutable();
-          subFieldList_.add(index, value);
-          onChanged();
-        } else {
-          subFieldListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public Builder addSubFieldList(
-          emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder builderForValue) {
-        if (subFieldListBuilder_ == null) {
-          ensureSubFieldListIsMutable();
-          subFieldList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          subFieldListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public Builder addSubFieldList(
-          int index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder builderForValue) {
-        if (subFieldListBuilder_ == null) {
-          ensureSubFieldListIsMutable();
-          subFieldList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          subFieldListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public Builder addAllSubFieldList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData> values) {
-        if (subFieldListBuilder_ == null) {
-          ensureSubFieldListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, subFieldList_);
-          onChanged();
-        } else {
-          subFieldListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public Builder clearSubFieldList() {
-        if (subFieldListBuilder_ == null) {
-          subFieldList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-        } else {
-          subFieldListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public Builder removeSubFieldList(int index) {
-        if (subFieldListBuilder_ == null) {
-          ensureSubFieldListIsMutable();
-          subFieldList_.remove(index);
-          onChanged();
-        } else {
-          subFieldListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder getSubFieldListBuilder(
-          int index) {
-        return internalGetSubFieldListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder getSubFieldListOrBuilder(
-          int index) {
-        if (subFieldListBuilder_ == null) {
-          return subFieldList_.get(index);  } else {
-          return subFieldListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder> 
-           getSubFieldListOrBuilderList() {
-        if (subFieldListBuilder_ != null) {
-          return subFieldListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(subFieldList_);
-        }
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder addSubFieldListBuilder() {
-        return internalGetSubFieldListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder addSubFieldListBuilder(
-          int index) {
-        return internalGetSubFieldListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .HomeBlockSubFieldData sub_field_list = 11;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder> 
-           getSubFieldListBuilderList() {
-        return internalGetSubFieldListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder> 
-          internalGetSubFieldListFieldBuilder() {
-        if (subFieldListBuilder_ == null) {
-          subFieldListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldData.Builder, emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.HomeBlockSubFieldDataOrBuilder>(
-                  subFieldList_,
-                  ((bitField0_ & 0x00000002) != 0),
-                  getParentForChildren(),
-                  isClean());
-          subFieldList_ = null;
-        }
-        return subFieldListBuilder_;
-      }
-
       private emu.grasscutter.net.proto.VectorOuterClass.Vector rot_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> rotBuilder_;
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        * @return Whether the rot field is set.
        */
       public boolean hasRot() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        * @return The rot.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getRot() {
@@ -1109,7 +1109,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder setRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -1123,7 +1123,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder setRot(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1137,7 +1137,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder mergeRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (rotBuilder_ == null) {
@@ -1158,7 +1158,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public Builder clearRot() {
         bitField0_ = (bitField0_ & ~0x00000004);
@@ -1171,7 +1171,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getRotBuilder() {
         bitField0_ |= 0x00000004;
@@ -1179,7 +1179,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         return internalGetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getRotOrBuilder() {
         if (rotBuilder_ != null) {
@@ -1190,7 +1190,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.Vector rot = 13;</code>
+       * <code>.Vector rot = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1204,6 +1204,38 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
           rot_ = null;
         }
         return rotBuilder_;
+      }
+
+      private int furnitureId_ ;
+      /**
+       * <code>uint32 furniture_id = 12;</code>
+       * @return The furnitureId.
+       */
+      @java.lang.Override
+      public int getFurnitureId() {
+        return furnitureId_;
+      }
+      /**
+       * <code>uint32 furniture_id = 12;</code>
+       * @param value The furnitureId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFurnitureId(int value) {
+
+        furnitureId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 furniture_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFurnitureId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        furnitureId_ = 0;
+        onChanged();
+        return this;
       }
 
       private int guid_ ;
@@ -1223,7 +1255,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
       public Builder setGuid(int value) {
 
         guid_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1232,40 +1264,8 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        guid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int furnitureId_ ;
-      /**
-       * <code>uint32 furniture_id = 1;</code>
-       * @return The furnitureId.
-       */
-      @java.lang.Override
-      public int getFurnitureId() {
-        return furnitureId_;
-      }
-      /**
-       * <code>uint32 furniture_id = 1;</code>
-       * @param value The furnitureId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFurnitureId(int value) {
-
-        furnitureId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 furniture_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFurnitureId() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        furnitureId_ = 0;
+        guid_ = 0;
         onChanged();
         return this;
       }
@@ -1337,10 +1337,10 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030HomeBlockFieldData.proto\032\033HomeBlockSub" +
       "FieldData.proto\032\014Vector.proto\"\224\001\n\022HomeBl" +
-      "ockFieldData\022\024\n\003pos\030\t \001(\0132\007.Vector\022.\n\016su" +
-      "b_field_list\030\013 \003(\0132\026.HomeBlockSubFieldDa" +
-      "ta\022\024\n\003rot\030\r \001(\0132\007.Vector\022\014\n\004guid\030\016 \001(\r\022\024" +
-      "\n\014furniture_id\030\001 \001(\rB\033\n\031emu.grasscutter." +
+      "ockFieldData\022.\n\016sub_field_list\030\003 \003(\0132\026.H" +
+      "omeBlockSubFieldData\022\024\n\003pos\030\005 \001(\0132\007.Vect" +
+      "or\022\024\n\003rot\030\007 \001(\0132\007.Vector\022\024\n\014furniture_id" +
+      "\030\014 \001(\r\022\014\n\004guid\030\016 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1354,7 +1354,7 @@ public final class HomeBlockFieldDataOuterClass extends com.google.protobuf.Gene
     internal_static_HomeBlockFieldData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeBlockFieldData_descriptor,
-        new java.lang.String[] { "Pos", "SubFieldList", "Rot", "Guid", "FurnitureId", });
+        new java.lang.String[] { "SubFieldList", "Pos", "Rot", "FurnitureId", "Guid", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.HomeBlockSubFieldDataOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "QuestAbyssWarLimitRegionStatus.proto";
+
+message _AbyssWarState {
+  uint32 FGIEHCHKBMG = 12;
+  QuestAbyssWarLimitRegionStatus state = 13;
+}

@@ -18,8 +18,7 @@ public class HandlerGadgetInteractReq extends PacketHandler {
         if (entity instanceof emu.grasscutter.game.entity.EntityGadget flower
                 && flower.getScene().getBlossomManager() != null
                 && flower.getScene().getBlossomManager().hasRewardChest(flower)) {
-            // Capture the client's actual C2S bytes before drawing conclusions about the
-            // obfuscated Global 7.1 20/40-resin selector. Proto reserialization is not raw wire.
+            // Log the original bytes so explicitly encoded default values remain visible.
             String fields =
                     req.getAllFields().entrySet().stream()
                             .sorted(Comparator.comparingInt(entry -> entry.getKey().getNumber()))

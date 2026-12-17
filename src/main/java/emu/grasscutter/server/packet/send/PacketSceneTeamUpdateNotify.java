@@ -42,7 +42,7 @@ public class PacketSceneTeamUpdateNotify extends BasePacket {
                                     .setAvatarAbilityInfo(AbilitySyncStateInfo.newBuilder())
                                     .setWeaponAbilityInfo(AbilitySyncStateInfo.newBuilder())
                                     .setAbilityControlBlock(entityAvatar.getAbilityControlBlock())
-                                    .addAllTpsWeaponList(
+                                    .addAllWeaponList(
                                             TpsWeaponSystem.getSceneWeaponInfos(
                                                     entityAvatar.getAvatar()));
 

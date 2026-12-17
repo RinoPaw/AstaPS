@@ -1,0 +1,31 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGEndReason.proto";
+import "GCGGameBusinessType.proto";
+import "ItemParam.proto";
+import "PGLIOBMPGNM.proto";
+import "_GCGArenaSettle.proto";
+import "_GCGAutoBattleCardActivitySettle.proto";
+import "_GCGPveActivitySettle.proto";
+import "_GCGPveInfiniteActivitySettle.proto";
+
+// CmdId: 6732
+message GCGSettleNotify {
+  PGLIOBMPGNM FMNOKOANLHP = 1;
+  GCGGameBusinessType business_type = 4;
+  uint32 game_id = 5;
+  repeated uint32 forbid_finish_challenge_list = 6;
+  repeated ItemParam reward_item_list = 7;
+  uint32 win_controller_id = 9;
+  GCGEndReason reason = 11;
+  repeated uint32 finished_challenge_id_list = 12;
+  bool is_win = 15;
+  oneof detail {
+    _GCGPveActivitySettle pve_activity_settle = 580;
+    _GCGPveInfiniteActivitySettle pve_infinite_activity_settle = 1013;
+    _GCGAutoBattleCardActivitySettle auto_battle_card_activity_settle = 1746;
+    _GCGArenaSettle arena_settle = 1807;
+  }
+}

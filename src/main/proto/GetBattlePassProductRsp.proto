@@ -2,10 +2,11 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 9954
 message GetBattlePassProductRsp {
-  string product_id = 4;
-  string price_tier = 9;
-  int32 retcode = 7;
-  uint32 battle_pass_product_play_type = 1;
-  uint32 cur_schedule_id = 15;
+  uint32 cur_schedule_id = 1;
+  uint32 battle_pass_product_play_type = 6;
+  string product_id = 10;
+  int32 retcode = 11;
+  string price_tier = 14;
 }

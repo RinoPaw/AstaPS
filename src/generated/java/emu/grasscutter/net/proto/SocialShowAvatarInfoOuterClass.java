@@ -31,18 +31,6 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 costume_id = 3;</code>
-     * @return The costumeId.
-     */
-    int getCostumeId();
-
-    /**
-     * <code>uint32 _avatar_element_type = 5;</code>
-     * @return The avatarElementType.
-     */
-    int getAvatarElementType();
-
-    /**
      * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
@@ -55,10 +43,22 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
     int getLevel();
 
     /**
+     * <code>uint32 costume_id = 3;</code>
+     * @return The costumeId.
+     */
+    int getCostumeId();
+
+    /**
      * <code>uint32 _talent_level = 4;</code>
      * @return The talentLevel.
      */
     int getTalentLevel();
+
+    /**
+     * <code>uint32 _avatar_element_type = 5;</code>
+     * @return The avatarElementType.
+     */
+    int getAvatarElementType();
   }
   /**
    * Protobuf type {@code SocialShowAvatarInfo}
@@ -102,28 +102,6 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.class, emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.Builder.class);
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 3;
-    private int costumeId_ = 0;
-    /**
-     * <code>uint32 costume_id = 3;</code>
-     * @return The costumeId.
-     */
-    @java.lang.Override
-    public int getCostumeId() {
-      return costumeId_;
-    }
-
-    public static final int _AVATAR_ELEMENT_TYPE_FIELD_NUMBER = 5;
-    private int AvatarElementType_ = 0;
-    /**
-     * <code>uint32 _avatar_element_type = 5;</code>
-     * @return The avatarElementType.
-     */
-    @java.lang.Override
-    public int getAvatarElementType() {
-      return AvatarElementType_;
-    }
-
     public static final int AVATAR_ID_FIELD_NUMBER = 1;
     private int avatarId_ = 0;
     /**
@@ -146,6 +124,17 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       return level_;
     }
 
+    public static final int COSTUME_ID_FIELD_NUMBER = 3;
+    private int costumeId_ = 0;
+    /**
+     * <code>uint32 costume_id = 3;</code>
+     * @return The costumeId.
+     */
+    @java.lang.Override
+    public int getCostumeId() {
+      return costumeId_;
+    }
+
     public static final int _TALENT_LEVEL_FIELD_NUMBER = 4;
     private int TalentLevel_ = 0;
     /**
@@ -155,6 +144,17 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public int getTalentLevel() {
       return TalentLevel_;
+    }
+
+    public static final int _AVATAR_ELEMENT_TYPE_FIELD_NUMBER = 5;
+    private int AvatarElementType_ = 0;
+    /**
+     * <code>uint32 _avatar_element_type = 5;</code>
+     * @return The avatarElementType.
+     */
+    @java.lang.Override
+    public int getAvatarElementType() {
+      return AvatarElementType_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -234,16 +234,16 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo other = (emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo) obj;
 
-      if (getCostumeId()
-          != other.getCostumeId()) return false;
-      if (getAvatarElementType()
-          != other.getAvatarElementType()) return false;
       if (getAvatarId()
           != other.getAvatarId()) return false;
       if (getLevel()
           != other.getLevel()) return false;
+      if (getCostumeId()
+          != other.getCostumeId()) return false;
       if (getTalentLevel()
           != other.getTalentLevel()) return false;
+      if (getAvatarElementType()
+          != other.getAvatarElementType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,16 +255,16 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCostumeId();
-      hash = (37 * hash) + _AVATAR_ELEMENT_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getAvatarElementType();
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getLevel();
+      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCostumeId();
       hash = (37 * hash) + _TALENT_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getTalentLevel();
+      hash = (37 * hash) + _AVATAR_ELEMENT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getAvatarElementType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -396,11 +396,11 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        costumeId_ = 0;
-        AvatarElementType_ = 0;
         avatarId_ = 0;
         level_ = 0;
+        costumeId_ = 0;
         TalentLevel_ = 0;
+        AvatarElementType_ = 0;
         return this;
       }
 
@@ -435,19 +435,19 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.costumeId_ = costumeId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.AvatarElementType_ = AvatarElementType_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.avatarId_ = avatarId_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.level_ = level_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.costumeId_ = costumeId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.TalentLevel_ = TalentLevel_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.AvatarElementType_ = AvatarElementType_;
         }
       }
 
@@ -463,20 +463,20 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo other) {
         if (other == emu.grasscutter.net.proto.SocialShowAvatarInfoOuterClass.SocialShowAvatarInfo.getDefaultInstance()) return this;
-        if (other.getCostumeId() != 0) {
-          setCostumeId(other.getCostumeId());
-        }
-        if (other.getAvatarElementType() != 0) {
-          setAvatarElementType(other.getAvatarElementType());
-        }
         if (other.getAvatarId() != 0) {
           setAvatarId(other.getAvatarId());
         }
         if (other.getLevel() != 0) {
           setLevel(other.getLevel());
         }
+        if (other.getCostumeId() != 0) {
+          setCostumeId(other.getCostumeId());
+        }
         if (other.getTalentLevel() != 0) {
           setTalentLevel(other.getTalentLevel());
+        }
+        if (other.getAvatarElementType() != 0) {
+          setAvatarElementType(other.getAvatarElementType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -504,27 +504,27 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 level_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 costumeId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 TalentLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 AvatarElementType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -544,70 +544,6 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private int costumeId_ ;
-      /**
-       * <code>uint32 costume_id = 3;</code>
-       * @return The costumeId.
-       */
-      @java.lang.Override
-      public int getCostumeId() {
-        return costumeId_;
-      }
-      /**
-       * <code>uint32 costume_id = 3;</code>
-       * @param value The costumeId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCostumeId(int value) {
-
-        costumeId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 costume_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCostumeId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        costumeId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int AvatarElementType_ ;
-      /**
-       * <code>uint32 _avatar_element_type = 5;</code>
-       * @return The avatarElementType.
-       */
-      @java.lang.Override
-      public int getAvatarElementType() {
-        return AvatarElementType_;
-      }
-      /**
-       * <code>uint32 _avatar_element_type = 5;</code>
-       * @param value The avatarElementType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarElementType(int value) {
-
-        AvatarElementType_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _avatar_element_type = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarElementType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        AvatarElementType_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int avatarId_ ;
       /**
        * <code>uint32 avatar_id = 1;</code>
@@ -625,7 +561,7 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       public Builder setAvatarId(int value) {
 
         avatarId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -634,7 +570,7 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         avatarId_ = 0;
         onChanged();
         return this;
@@ -657,7 +593,7 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       public Builder setLevel(int value) {
 
         level_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -666,8 +602,40 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000002);
         level_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int costumeId_ ;
+      /**
+       * <code>uint32 costume_id = 3;</code>
+       * @return The costumeId.
+       */
+      @java.lang.Override
+      public int getCostumeId() {
+        return costumeId_;
+      }
+      /**
+       * <code>uint32 costume_id = 3;</code>
+       * @param value The costumeId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCostumeId(int value) {
+
+        costumeId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 costume_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostumeId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        costumeId_ = 0;
         onChanged();
         return this;
       }
@@ -689,7 +657,7 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
       public Builder setTalentLevel(int value) {
 
         TalentLevel_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -698,8 +666,40 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearTalentLevel() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         TalentLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int AvatarElementType_ ;
+      /**
+       * <code>uint32 _avatar_element_type = 5;</code>
+       * @return The avatarElementType.
+       */
+      @java.lang.Override
+      public int getAvatarElementType() {
+        return AvatarElementType_;
+      }
+      /**
+       * <code>uint32 _avatar_element_type = 5;</code>
+       * @param value The avatarElementType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarElementType(int value) {
+
+        AvatarElementType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _avatar_element_type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarElementType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        AvatarElementType_ = 0;
         onChanged();
         return this;
       }
@@ -770,9 +770,9 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032SocialShowAvatarInfo.proto\"\201\001\n\024SocialS" +
-      "howAvatarInfo\022\022\n\ncostume_id\030\003 \001(\r\022\034\n\024_av" +
-      "atar_element_type\030\005 \001(\r\022\021\n\tavatar_id\030\001 \001" +
-      "(\r\022\r\n\005level\030\002 \001(\r\022\025\n\r_talent_level\030\004 \001(\r" +
+      "howAvatarInfo\022\021\n\tavatar_id\030\001 \001(\r\022\r\n\005leve" +
+      "l\030\002 \001(\r\022\022\n\ncostume_id\030\003 \001(\r\022\025\n\r_talent_l" +
+      "evel\030\004 \001(\r\022\034\n\024_avatar_element_type\030\005 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -784,7 +784,7 @@ public final class SocialShowAvatarInfoOuterClass extends com.google.protobuf.Ge
     internal_static_SocialShowAvatarInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SocialShowAvatarInfo_descriptor,
-        new java.lang.String[] { "CostumeId", "AvatarElementType", "AvatarId", "Level", "TalentLevel", });
+        new java.lang.String[] { "AvatarId", "Level", "CostumeId", "TalentLevel", "AvatarElementType", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

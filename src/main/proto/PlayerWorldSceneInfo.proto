@@ -6,9 +6,9 @@ import "_LimitedRegionInfo.proto";
 import "_MapLayerInfo.proto";
 
 message PlayerWorldSceneInfo {
-  repeated uint32 scene_tag_id_list = 11;
-  _LimitedRegionInfo _limited_region_info = 3;
-  _MapLayerInfo _map_layer_info = 9;
-  uint32 scene_id = 8;
-  bool is_locked = 7;
+  _MapLayerInfo _map_layer_info = 1;
+  bool is_locked = 2;
+  repeated uint32 scene_tag_id_list = 3;
+  uint32 scene_id = 9;
+  _LimitedRegionInfo _limited_region_info = 10;
 }

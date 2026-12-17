@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum ReportReasonType {
+  ReportReasonType_REPORT_REASON_NONE = 0;
+  ReportReasonType_REPORT_REASON_DECEPTIVE_ADS = 1;
+  ReportReasonType_REPORT_REASON_ABUSING = 2;
+  ReportReasonType_REPORT_REASON_CHEAT = 3;
+  ReportReasonType_REPORT_REASON_POLITICAL = 4;
+  ReportReasonType_REPORT_REASON_OTHER = 5;
+  ReportReasonType_REPORT_REASON_HOME = 6;
+  ReportReasonType_REPORT_REASON_FLOOD = 7;
+  ReportReasonType_REPORT_REASON_DLC_BUG = 8;
+  ReportReasonType_REPORT_REASON_DLC_NOT_MATCH = 9;
+  ReportReasonType_REPORT_REASON_TRICK_CONSUME = 10;
+  ReportReasonType_REPORT_REASON_TRICK_THIRD_PARTY_TRANSACTION = 11;
+}

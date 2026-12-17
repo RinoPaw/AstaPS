@@ -31,71 +31,71 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 verify_code = 3;</code>
-     * @return The verifyCode.
-     */
-    int getVerifyCode();
-
-    /**
-     * <code>bool is_under_minors_restrict = 6;</code>
-     * @return The isUnderMinorsRestrict.
-     */
-    boolean getIsUnderMinorsRestrict();
-
-    /**
-     * <code>bool is_under_general_restrict = 11;</code>
-     * @return The isUnderGeneralRestrict.
-     */
-    boolean getIsUnderGeneralRestrict();
-
-    /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      * @return Whether the gachaTypeState field is set.
      */
     boolean hasGachaTypeState();
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      * @return The gachaTypeState.
      */
     emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState getGachaTypeState();
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder getGachaTypeStateOrBuilder();
 
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry> 
+        getBeyondGachaInfoListList();
+    /**
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry getBeyondGachaInfoList(int index);
+    /**
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    int getBeyondGachaInfoListCount();
+    /**
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder> 
+        getBeyondGachaInfoListOrBuilderList();
+    /**
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder getBeyondGachaInfoListOrBuilder(
+        int index);
+
+    /**
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>uint32 verify_code = 10;</code>
+     * @return The verifyCode.
      */
-    java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> 
-        getBeyondGachaInfoListList();
+    int getVerifyCode();
+
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>bool EFKFJHLMKLG = 11;</code>
+     * @return The eFKFJHLMKLG.
      */
-    emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo getBeyondGachaInfoList(int index);
+    boolean getEFKFJHLMKLG();
+
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>bool CFBBFNGADFC = 14;</code>
+     * @return The cFBBFNGADFC.
      */
-    int getBeyondGachaInfoListCount();
-    /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder> 
-        getBeyondGachaInfoListOrBuilderList();
-    /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
-     */
-    emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder getBeyondGachaInfoListOrBuilder(
-        int index);
+    boolean getCFBBFNGADFC();
   }
   /**
    * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
+   * CmdId: 72
    * </pre>
    *
    * Protobuf type {@code _GetBeyondGachaInfoRsp}
@@ -140,44 +140,3608 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.class, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.Builder.class);
     }
 
+    public interface BeyondGachaInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_GetBeyondGachaInfoRsp.BeyondGachaInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 IBBFIPONDLB = 1;</code>
+       * @return The iBBFIPONDLB.
+       */
+      int getIBBFIPONDLB();
+
+      /**
+       * <code>uint32 preview_id = 2;</code>
+       * @return The previewId.
+       */
+      int getPreviewId();
+
+      /**
+       * <code>uint32 daily_gacha_times = 3;</code>
+       * @return The dailyGachaTimes.
+       */
+      int getDailyGachaTimes();
+
+      /**
+       * <code>uint32 CAMKOBLMHNI = 4;</code>
+       * @return The cAMKOBLMHNI.
+       */
+      int getCAMKOBLMHNI();
+
+      /**
+       * <code>uint32 KPHBODGJFBH = 5;</code>
+       * @return The kPHBODGJFBH.
+       */
+      int getKPHBODGJFBH();
+
+      /**
+       * <code>uint32 cost_item_num = 6;</code>
+       * @return The costItemNum.
+       */
+      int getCostItemNum();
+
+      /**
+       * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+       * @return Whether the iGHBDNFEPHP field is set.
+       */
+      boolean hasIGHBDNFEPHP();
+      /**
+       * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+       * @return The iGHBDNFEPHP.
+       */
+      emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo getIGHBDNFEPHP();
+      /**
+       * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+       */
+      emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfoOrBuilder getIGHBDNFEPHPOrBuilder();
+
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      java.util.List<emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD> 
+          getBJJCPMOMJKDList();
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD getBJJCPMOMJKD(int index);
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      int getBJJCPMOMJKDCount();
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      java.util.List<? extends emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDDOrBuilder> 
+          getBJJCPMOMJKDOrBuilderList();
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDDOrBuilder getBJJCPMOMJKDOrBuilder(
+          int index);
+
+      /**
+       * <code>uint32 schedule_id = 9;</code>
+       * @return The scheduleId.
+       */
+      int getScheduleId();
+
+      /**
+       * <code>uint32 cost_item_id = 10;</code>
+       * @return The costItemId.
+       */
+      int getCostItemId();
+
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> 
+          getLFABGJJKJLOList();
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo getLFABGJJKJLO(int index);
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      int getLFABGJJKJLOCount();
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
+          getLFABGJJKJLOOrBuilderList();
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder getLFABGJJKJLOOrBuilder(
+          int index);
+
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> 
+          getBFNODDNDGCHList();
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo getBFNODDNDGCH(int index);
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      int getBFNODDNDGCHCount();
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
+          getBFNODDNDGCHOrBuilderList();
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder getBFNODDNDGCHOrBuilder(
+          int index);
+
+      /**
+       * <code>uint32 _beyond_gacha_type = 13;</code>
+       * @return The beyondGachaType.
+       */
+      int getBeyondGachaType();
+
+      /**
+       * <code>uint32 end_time = 14;</code>
+       * @return The endTime.
+       */
+      int getEndTime();
+
+      /**
+       * <code>uint32 begin_time = 15;</code>
+       * @return The beginTime.
+       */
+      int getBeginTime();
+
+      /**
+       * <code>string KKNOHJJDFJM = 234;</code>
+       * @return The kKNOHJJDFJM.
+       */
+      java.lang.String getKKNOHJJDFJM();
+      /**
+       * <code>string KKNOHJJDFJM = 234;</code>
+       * @return The bytes for kKNOHJJDFJM.
+       */
+      com.google.protobuf.ByteString
+          getKKNOHJJDFJMBytes();
+
+      /**
+       * <code>string LFCBAFGPIGP = 294;</code>
+       * @return The lFCBAFGPIGP.
+       */
+      java.lang.String getLFCBAFGPIGP();
+      /**
+       * <code>string LFCBAFGPIGP = 294;</code>
+       * @return The bytes for lFCBAFGPIGP.
+       */
+      com.google.protobuf.ByteString
+          getLFCBAFGPIGPBytes();
+
+      /**
+       * <code>string FMAPLLGNPEG = 526;</code>
+       * @return The fMAPLLGNPEG.
+       */
+      java.lang.String getFMAPLLGNPEG();
+      /**
+       * <code>string FMAPLLGNPEG = 526;</code>
+       * @return The bytes for fMAPLLGNPEG.
+       */
+      com.google.protobuf.ByteString
+          getFMAPLLGNPEGBytes();
+
+      /**
+       * <code>uint32 AGNHIPDHCFK = 621;</code>
+       * @return The aGNHIPDHCFK.
+       */
+      int getAGNHIPDHCFK();
+
+      /**
+       * <code>string EBIOLKDKFPA = 807;</code>
+       * @return The eBIOLKDKFPA.
+       */
+      java.lang.String getEBIOLKDKFPA();
+      /**
+       * <code>string EBIOLKDKFPA = 807;</code>
+       * @return The bytes for eBIOLKDKFPA.
+       */
+      com.google.protobuf.ByteString
+          getEBIOLKDKFPABytes();
+
+      /**
+       * <code>uint32 BEAEFOOMDPP = 901;</code>
+       * @return The bEAEFOOMDPP.
+       */
+      int getBEAEFOOMDPP();
+
+      /**
+       * <code>string LACPEKGIBDE = 1105;</code>
+       * @return The lACPEKGIBDE.
+       */
+      java.lang.String getLACPEKGIBDE();
+      /**
+       * <code>string LACPEKGIBDE = 1105;</code>
+       * @return The bytes for lACPEKGIBDE.
+       */
+      com.google.protobuf.ByteString
+          getLACPEKGIBDEBytes();
+
+      /**
+       * <code>uint32 GCBMCALPKIM = 1728;</code>
+       * @return The gCBMCALPKIM.
+       */
+      int getGCBMCALPKIM();
+
+      /**
+       * <code>string MFDIIPCDOBI = 1842;</code>
+       * @return The mFDIIPCDOBI.
+       */
+      java.lang.String getMFDIIPCDOBI();
+      /**
+       * <code>string MFDIIPCDOBI = 1842;</code>
+       * @return The bytes for mFDIIPCDOBI.
+       */
+      com.google.protobuf.ByteString
+          getMFDIIPCDOBIBytes();
+    }
+    /**
+     * Protobuf type {@code _GetBeyondGachaInfoRsp.BeyondGachaInfoEntry}
+     */
+    public static final class BeyondGachaInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_GetBeyondGachaInfoRsp.BeyondGachaInfoEntry)
+        BeyondGachaInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "BeyondGachaInfoEntry");
+      }
+      // Use BeyondGachaInfoEntry.newBuilder() to construct.
+      private BeyondGachaInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private BeyondGachaInfoEntry() {
+        bJJCPMOMJKD_ = java.util.Collections.emptyList();
+        lFABGJJKJLO_ = java.util.Collections.emptyList();
+        bFNODDNDGCH_ = java.util.Collections.emptyList();
+        kKNOHJJDFJM_ = "";
+        lFCBAFGPIGP_ = "";
+        fMAPLLGNPEG_ = "";
+        eBIOLKDKFPA_ = "";
+        lACPEKGIBDE_ = "";
+        mFDIIPCDOBI_ = "";
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GetBeyondGachaInfoRsp.internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.GetBeyondGachaInfoRsp.internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GetBeyondGachaInfoRsp.internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.class, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder.class);
+      }
+
+      private int bitField0_;
+      public static final int IBBFIPONDLB_FIELD_NUMBER = 1;
+      private int iBBFIPONDLB_ = 0;
+      /**
+       * <code>uint32 IBBFIPONDLB = 1;</code>
+       * @return The iBBFIPONDLB.
+       */
+      @java.lang.Override
+      public int getIBBFIPONDLB() {
+        return iBBFIPONDLB_;
+      }
+
+      public static final int PREVIEW_ID_FIELD_NUMBER = 2;
+      private int previewId_ = 0;
+      /**
+       * <code>uint32 preview_id = 2;</code>
+       * @return The previewId.
+       */
+      @java.lang.Override
+      public int getPreviewId() {
+        return previewId_;
+      }
+
+      public static final int DAILY_GACHA_TIMES_FIELD_NUMBER = 3;
+      private int dailyGachaTimes_ = 0;
+      /**
+       * <code>uint32 daily_gacha_times = 3;</code>
+       * @return The dailyGachaTimes.
+       */
+      @java.lang.Override
+      public int getDailyGachaTimes() {
+        return dailyGachaTimes_;
+      }
+
+      public static final int CAMKOBLMHNI_FIELD_NUMBER = 4;
+      private int cAMKOBLMHNI_ = 0;
+      /**
+       * <code>uint32 CAMKOBLMHNI = 4;</code>
+       * @return The cAMKOBLMHNI.
+       */
+      @java.lang.Override
+      public int getCAMKOBLMHNI() {
+        return cAMKOBLMHNI_;
+      }
+
+      public static final int KPHBODGJFBH_FIELD_NUMBER = 5;
+      private int kPHBODGJFBH_ = 0;
+      /**
+       * <code>uint32 KPHBODGJFBH = 5;</code>
+       * @return The kPHBODGJFBH.
+       */
+      @java.lang.Override
+      public int getKPHBODGJFBH() {
+        return kPHBODGJFBH_;
+      }
+
+      public static final int COST_ITEM_NUM_FIELD_NUMBER = 6;
+      private int costItemNum_ = 0;
+      /**
+       * <code>uint32 cost_item_num = 6;</code>
+       * @return The costItemNum.
+       */
+      @java.lang.Override
+      public int getCostItemNum() {
+        return costItemNum_;
+      }
+
+      public static final int IGHBDNFEPHP_FIELD_NUMBER = 7;
+      private emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo iGHBDNFEPHP_;
+      /**
+       * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+       * @return Whether the iGHBDNFEPHP field is set.
+       */
+      @java.lang.Override
+      public boolean hasIGHBDNFEPHP() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+       * @return The iGHBDNFEPHP.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo getIGHBDNFEPHP() {
+        return iGHBDNFEPHP_ == null ? emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.getDefaultInstance() : iGHBDNFEPHP_;
+      }
+      /**
+       * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfoOrBuilder getIGHBDNFEPHPOrBuilder() {
+        return iGHBDNFEPHP_ == null ? emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.getDefaultInstance() : iGHBDNFEPHP_;
+      }
+
+      public static final int BJJCPMOMJKD_FIELD_NUMBER = 8;
+      @SuppressWarnings("serial")
+      private java.util.List<emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD> bJJCPMOMJKD_;
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD> getBJJCPMOMJKDList() {
+        return bJJCPMOMJKD_;
+      }
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDDOrBuilder> 
+          getBJJCPMOMJKDOrBuilderList() {
+        return bJJCPMOMJKD_;
+      }
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      @java.lang.Override
+      public int getBJJCPMOMJKDCount() {
+        return bJJCPMOMJKD_.size();
+      }
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD getBJJCPMOMJKD(int index) {
+        return bJJCPMOMJKD_.get(index);
+      }
+      /**
+       * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDDOrBuilder getBJJCPMOMJKDOrBuilder(
+          int index) {
+        return bJJCPMOMJKD_.get(index);
+      }
+
+      public static final int SCHEDULE_ID_FIELD_NUMBER = 9;
+      private int scheduleId_ = 0;
+      /**
+       * <code>uint32 schedule_id = 9;</code>
+       * @return The scheduleId.
+       */
+      @java.lang.Override
+      public int getScheduleId() {
+        return scheduleId_;
+      }
+
+      public static final int COST_ITEM_ID_FIELD_NUMBER = 10;
+      private int costItemId_ = 0;
+      /**
+       * <code>uint32 cost_item_id = 10;</code>
+       * @return The costItemId.
+       */
+      @java.lang.Override
+      public int getCostItemId() {
+        return costItemId_;
+      }
+
+      public static final int LFABGJJKJLO_FIELD_NUMBER = 11;
+      @SuppressWarnings("serial")
+      private java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> lFABGJJKJLO_;
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> getLFABGJJKJLOList() {
+        return lFABGJJKJLO_;
+      }
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
+          getLFABGJJKJLOOrBuilderList() {
+        return lFABGJJKJLO_;
+      }
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      @java.lang.Override
+      public int getLFABGJJKJLOCount() {
+        return lFABGJJKJLO_.size();
+      }
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo getLFABGJJKJLO(int index) {
+        return lFABGJJKJLO_.get(index);
+      }
+      /**
+       * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder getLFABGJJKJLOOrBuilder(
+          int index) {
+        return lFABGJJKJLO_.get(index);
+      }
+
+      public static final int BFNODDNDGCH_FIELD_NUMBER = 12;
+      @SuppressWarnings("serial")
+      private java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> bFNODDNDGCH_;
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> getBFNODDNDGCHList() {
+        return bFNODDNDGCH_;
+      }
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
+          getBFNODDNDGCHOrBuilderList() {
+        return bFNODDNDGCH_;
+      }
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      @java.lang.Override
+      public int getBFNODDNDGCHCount() {
+        return bFNODDNDGCH_.size();
+      }
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo getBFNODDNDGCH(int index) {
+        return bFNODDNDGCH_.get(index);
+      }
+      /**
+       * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder getBFNODDNDGCHOrBuilder(
+          int index) {
+        return bFNODDNDGCH_.get(index);
+      }
+
+      public static final int _BEYOND_GACHA_TYPE_FIELD_NUMBER = 13;
+      private int BeyondGachaType_ = 0;
+      /**
+       * <code>uint32 _beyond_gacha_type = 13;</code>
+       * @return The beyondGachaType.
+       */
+      @java.lang.Override
+      public int getBeyondGachaType() {
+        return BeyondGachaType_;
+      }
+
+      public static final int END_TIME_FIELD_NUMBER = 14;
+      private int endTime_ = 0;
+      /**
+       * <code>uint32 end_time = 14;</code>
+       * @return The endTime.
+       */
+      @java.lang.Override
+      public int getEndTime() {
+        return endTime_;
+      }
+
+      public static final int BEGIN_TIME_FIELD_NUMBER = 15;
+      private int beginTime_ = 0;
+      /**
+       * <code>uint32 begin_time = 15;</code>
+       * @return The beginTime.
+       */
+      @java.lang.Override
+      public int getBeginTime() {
+        return beginTime_;
+      }
+
+      public static final int KKNOHJJDFJM_FIELD_NUMBER = 234;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object kKNOHJJDFJM_ = "";
+      /**
+       * <code>string KKNOHJJDFJM = 234;</code>
+       * @return The kKNOHJJDFJM.
+       */
+      @java.lang.Override
+      public java.lang.String getKKNOHJJDFJM() {
+        java.lang.Object ref = kKNOHJJDFJM_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          kKNOHJJDFJM_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string KKNOHJJDFJM = 234;</code>
+       * @return The bytes for kKNOHJJDFJM.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getKKNOHJJDFJMBytes() {
+        java.lang.Object ref = kKNOHJJDFJM_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          kKNOHJJDFJM_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int LFCBAFGPIGP_FIELD_NUMBER = 294;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object lFCBAFGPIGP_ = "";
+      /**
+       * <code>string LFCBAFGPIGP = 294;</code>
+       * @return The lFCBAFGPIGP.
+       */
+      @java.lang.Override
+      public java.lang.String getLFCBAFGPIGP() {
+        java.lang.Object ref = lFCBAFGPIGP_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          lFCBAFGPIGP_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string LFCBAFGPIGP = 294;</code>
+       * @return The bytes for lFCBAFGPIGP.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getLFCBAFGPIGPBytes() {
+        java.lang.Object ref = lFCBAFGPIGP_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          lFCBAFGPIGP_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int FMAPLLGNPEG_FIELD_NUMBER = 526;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object fMAPLLGNPEG_ = "";
+      /**
+       * <code>string FMAPLLGNPEG = 526;</code>
+       * @return The fMAPLLGNPEG.
+       */
+      @java.lang.Override
+      public java.lang.String getFMAPLLGNPEG() {
+        java.lang.Object ref = fMAPLLGNPEG_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          fMAPLLGNPEG_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string FMAPLLGNPEG = 526;</code>
+       * @return The bytes for fMAPLLGNPEG.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getFMAPLLGNPEGBytes() {
+        java.lang.Object ref = fMAPLLGNPEG_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          fMAPLLGNPEG_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int AGNHIPDHCFK_FIELD_NUMBER = 621;
+      private int aGNHIPDHCFK_ = 0;
+      /**
+       * <code>uint32 AGNHIPDHCFK = 621;</code>
+       * @return The aGNHIPDHCFK.
+       */
+      @java.lang.Override
+      public int getAGNHIPDHCFK() {
+        return aGNHIPDHCFK_;
+      }
+
+      public static final int EBIOLKDKFPA_FIELD_NUMBER = 807;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object eBIOLKDKFPA_ = "";
+      /**
+       * <code>string EBIOLKDKFPA = 807;</code>
+       * @return The eBIOLKDKFPA.
+       */
+      @java.lang.Override
+      public java.lang.String getEBIOLKDKFPA() {
+        java.lang.Object ref = eBIOLKDKFPA_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          eBIOLKDKFPA_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string EBIOLKDKFPA = 807;</code>
+       * @return The bytes for eBIOLKDKFPA.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getEBIOLKDKFPABytes() {
+        java.lang.Object ref = eBIOLKDKFPA_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          eBIOLKDKFPA_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int BEAEFOOMDPP_FIELD_NUMBER = 901;
+      private int bEAEFOOMDPP_ = 0;
+      /**
+       * <code>uint32 BEAEFOOMDPP = 901;</code>
+       * @return The bEAEFOOMDPP.
+       */
+      @java.lang.Override
+      public int getBEAEFOOMDPP() {
+        return bEAEFOOMDPP_;
+      }
+
+      public static final int LACPEKGIBDE_FIELD_NUMBER = 1105;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object lACPEKGIBDE_ = "";
+      /**
+       * <code>string LACPEKGIBDE = 1105;</code>
+       * @return The lACPEKGIBDE.
+       */
+      @java.lang.Override
+      public java.lang.String getLACPEKGIBDE() {
+        java.lang.Object ref = lACPEKGIBDE_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          lACPEKGIBDE_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string LACPEKGIBDE = 1105;</code>
+       * @return The bytes for lACPEKGIBDE.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getLACPEKGIBDEBytes() {
+        java.lang.Object ref = lACPEKGIBDE_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          lACPEKGIBDE_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      public static final int GCBMCALPKIM_FIELD_NUMBER = 1728;
+      private int gCBMCALPKIM_ = 0;
+      /**
+       * <code>uint32 GCBMCALPKIM = 1728;</code>
+       * @return The gCBMCALPKIM.
+       */
+      @java.lang.Override
+      public int getGCBMCALPKIM() {
+        return gCBMCALPKIM_;
+      }
+
+      public static final int MFDIIPCDOBI_FIELD_NUMBER = 1842;
+      @SuppressWarnings("serial")
+      private volatile java.lang.Object mFDIIPCDOBI_ = "";
+      /**
+       * <code>string MFDIIPCDOBI = 1842;</code>
+       * @return The mFDIIPCDOBI.
+       */
+      @java.lang.Override
+      public java.lang.String getMFDIIPCDOBI() {
+        java.lang.Object ref = mFDIIPCDOBI_;
+        if (ref instanceof java.lang.String) {
+          return (java.lang.String) ref;
+        } else {
+          com.google.protobuf.ByteString bs = 
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mFDIIPCDOBI_ = s;
+          return s;
+        }
+      }
+      /**
+       * <code>string MFDIIPCDOBI = 1842;</code>
+       * @return The bytes for mFDIIPCDOBI.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString
+          getMFDIIPCDOBIBytes() {
+        java.lang.Object ref = mFDIIPCDOBI_;
+        if (ref instanceof java.lang.String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mFDIIPCDOBI_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (iBBFIPONDLB_ != 0) {
+          output.writeUInt32(1, iBBFIPONDLB_);
+        }
+        if (previewId_ != 0) {
+          output.writeUInt32(2, previewId_);
+        }
+        if (dailyGachaTimes_ != 0) {
+          output.writeUInt32(3, dailyGachaTimes_);
+        }
+        if (cAMKOBLMHNI_ != 0) {
+          output.writeUInt32(4, cAMKOBLMHNI_);
+        }
+        if (kPHBODGJFBH_ != 0) {
+          output.writeUInt32(5, kPHBODGJFBH_);
+        }
+        if (costItemNum_ != 0) {
+          output.writeUInt32(6, costItemNum_);
+        }
+        if (((bitField0_ & 0x00000001) != 0)) {
+          output.writeMessage(7, getIGHBDNFEPHP());
+        }
+        for (int i = 0; i < bJJCPMOMJKD_.size(); i++) {
+          output.writeMessage(8, bJJCPMOMJKD_.get(i));
+        }
+        if (scheduleId_ != 0) {
+          output.writeUInt32(9, scheduleId_);
+        }
+        if (costItemId_ != 0) {
+          output.writeUInt32(10, costItemId_);
+        }
+        for (int i = 0; i < lFABGJJKJLO_.size(); i++) {
+          output.writeMessage(11, lFABGJJKJLO_.get(i));
+        }
+        for (int i = 0; i < bFNODDNDGCH_.size(); i++) {
+          output.writeMessage(12, bFNODDNDGCH_.get(i));
+        }
+        if (BeyondGachaType_ != 0) {
+          output.writeUInt32(13, BeyondGachaType_);
+        }
+        if (endTime_ != 0) {
+          output.writeUInt32(14, endTime_);
+        }
+        if (beginTime_ != 0) {
+          output.writeUInt32(15, beginTime_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kKNOHJJDFJM_)) {
+          com.google.protobuf.GeneratedMessage.writeString(output, 234, kKNOHJJDFJM_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lFCBAFGPIGP_)) {
+          com.google.protobuf.GeneratedMessage.writeString(output, 294, lFCBAFGPIGP_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fMAPLLGNPEG_)) {
+          com.google.protobuf.GeneratedMessage.writeString(output, 526, fMAPLLGNPEG_);
+        }
+        if (aGNHIPDHCFK_ != 0) {
+          output.writeUInt32(621, aGNHIPDHCFK_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eBIOLKDKFPA_)) {
+          com.google.protobuf.GeneratedMessage.writeString(output, 807, eBIOLKDKFPA_);
+        }
+        if (bEAEFOOMDPP_ != 0) {
+          output.writeUInt32(901, bEAEFOOMDPP_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lACPEKGIBDE_)) {
+          com.google.protobuf.GeneratedMessage.writeString(output, 1105, lACPEKGIBDE_);
+        }
+        if (gCBMCALPKIM_ != 0) {
+          output.writeUInt32(1728, gCBMCALPKIM_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(mFDIIPCDOBI_)) {
+          com.google.protobuf.GeneratedMessage.writeString(output, 1842, mFDIIPCDOBI_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (iBBFIPONDLB_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, iBBFIPONDLB_);
+        }
+        if (previewId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(2, previewId_);
+        }
+        if (dailyGachaTimes_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(3, dailyGachaTimes_);
+        }
+        if (cAMKOBLMHNI_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(4, cAMKOBLMHNI_);
+        }
+        if (kPHBODGJFBH_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(5, kPHBODGJFBH_);
+        }
+        if (costItemNum_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(6, costItemNum_);
+        }
+        if (((bitField0_ & 0x00000001) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(7, getIGHBDNFEPHP());
+        }
+
+            {
+              final int count = bJJCPMOMJKD_.size();
+              for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                  .computeMessageSizeNoTag(bJJCPMOMJKD_.get(i));
+              }
+              size += 1 * count;
+            }
+        if (scheduleId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(9, scheduleId_);
+        }
+        if (costItemId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(10, costItemId_);
+        }
+
+            {
+              final int count = lFABGJJKJLO_.size();
+              for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                  .computeMessageSizeNoTag(lFABGJJKJLO_.get(i));
+              }
+              size += 1 * count;
+            }
+
+            {
+              final int count = bFNODDNDGCH_.size();
+              for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                  .computeMessageSizeNoTag(bFNODDNDGCH_.get(i));
+              }
+              size += 1 * count;
+            }
+        if (BeyondGachaType_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(13, BeyondGachaType_);
+        }
+        if (endTime_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(14, endTime_);
+        }
+        if (beginTime_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(15, beginTime_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(kKNOHJJDFJM_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(234, kKNOHJJDFJM_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lFCBAFGPIGP_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(294, lFCBAFGPIGP_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(fMAPLLGNPEG_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(526, fMAPLLGNPEG_);
+        }
+        if (aGNHIPDHCFK_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(621, aGNHIPDHCFK_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(eBIOLKDKFPA_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(807, eBIOLKDKFPA_);
+        }
+        if (bEAEFOOMDPP_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(901, bEAEFOOMDPP_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lACPEKGIBDE_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(1105, lACPEKGIBDE_);
+        }
+        if (gCBMCALPKIM_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1728, gCBMCALPKIM_);
+        }
+        if (!com.google.protobuf.GeneratedMessage.isStringEmpty(mFDIIPCDOBI_)) {
+          size += com.google.protobuf.GeneratedMessage.computeStringSize(1842, mFDIIPCDOBI_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry other = (emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry) obj;
+
+        if (getIBBFIPONDLB()
+            != other.getIBBFIPONDLB()) return false;
+        if (getPreviewId()
+            != other.getPreviewId()) return false;
+        if (getDailyGachaTimes()
+            != other.getDailyGachaTimes()) return false;
+        if (getCAMKOBLMHNI()
+            != other.getCAMKOBLMHNI()) return false;
+        if (getKPHBODGJFBH()
+            != other.getKPHBODGJFBH()) return false;
+        if (getCostItemNum()
+            != other.getCostItemNum()) return false;
+        if (hasIGHBDNFEPHP() != other.hasIGHBDNFEPHP()) return false;
+        if (hasIGHBDNFEPHP()) {
+          if (!getIGHBDNFEPHP()
+              .equals(other.getIGHBDNFEPHP())) return false;
+        }
+        if (!getBJJCPMOMJKDList()
+            .equals(other.getBJJCPMOMJKDList())) return false;
+        if (getScheduleId()
+            != other.getScheduleId()) return false;
+        if (getCostItemId()
+            != other.getCostItemId()) return false;
+        if (!getLFABGJJKJLOList()
+            .equals(other.getLFABGJJKJLOList())) return false;
+        if (!getBFNODDNDGCHList()
+            .equals(other.getBFNODDNDGCHList())) return false;
+        if (getBeyondGachaType()
+            != other.getBeyondGachaType()) return false;
+        if (getEndTime()
+            != other.getEndTime()) return false;
+        if (getBeginTime()
+            != other.getBeginTime()) return false;
+        if (!getKKNOHJJDFJM()
+            .equals(other.getKKNOHJJDFJM())) return false;
+        if (!getLFCBAFGPIGP()
+            .equals(other.getLFCBAFGPIGP())) return false;
+        if (!getFMAPLLGNPEG()
+            .equals(other.getFMAPLLGNPEG())) return false;
+        if (getAGNHIPDHCFK()
+            != other.getAGNHIPDHCFK()) return false;
+        if (!getEBIOLKDKFPA()
+            .equals(other.getEBIOLKDKFPA())) return false;
+        if (getBEAEFOOMDPP()
+            != other.getBEAEFOOMDPP()) return false;
+        if (!getLACPEKGIBDE()
+            .equals(other.getLACPEKGIBDE())) return false;
+        if (getGCBMCALPKIM()
+            != other.getGCBMCALPKIM()) return false;
+        if (!getMFDIIPCDOBI()
+            .equals(other.getMFDIIPCDOBI())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + IBBFIPONDLB_FIELD_NUMBER;
+        hash = (53 * hash) + getIBBFIPONDLB();
+        hash = (37 * hash) + PREVIEW_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getPreviewId();
+        hash = (37 * hash) + DAILY_GACHA_TIMES_FIELD_NUMBER;
+        hash = (53 * hash) + getDailyGachaTimes();
+        hash = (37 * hash) + CAMKOBLMHNI_FIELD_NUMBER;
+        hash = (53 * hash) + getCAMKOBLMHNI();
+        hash = (37 * hash) + KPHBODGJFBH_FIELD_NUMBER;
+        hash = (53 * hash) + getKPHBODGJFBH();
+        hash = (37 * hash) + COST_ITEM_NUM_FIELD_NUMBER;
+        hash = (53 * hash) + getCostItemNum();
+        if (hasIGHBDNFEPHP()) {
+          hash = (37 * hash) + IGHBDNFEPHP_FIELD_NUMBER;
+          hash = (53 * hash) + getIGHBDNFEPHP().hashCode();
+        }
+        if (getBJJCPMOMJKDCount() > 0) {
+          hash = (37 * hash) + BJJCPMOMJKD_FIELD_NUMBER;
+          hash = (53 * hash) + getBJJCPMOMJKDList().hashCode();
+        }
+        hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getScheduleId();
+        hash = (37 * hash) + COST_ITEM_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getCostItemId();
+        if (getLFABGJJKJLOCount() > 0) {
+          hash = (37 * hash) + LFABGJJKJLO_FIELD_NUMBER;
+          hash = (53 * hash) + getLFABGJJKJLOList().hashCode();
+        }
+        if (getBFNODDNDGCHCount() > 0) {
+          hash = (37 * hash) + BFNODDNDGCH_FIELD_NUMBER;
+          hash = (53 * hash) + getBFNODDNDGCHList().hashCode();
+        }
+        hash = (37 * hash) + _BEYOND_GACHA_TYPE_FIELD_NUMBER;
+        hash = (53 * hash) + getBeyondGachaType();
+        hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+        hash = (53 * hash) + getEndTime();
+        hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
+        hash = (53 * hash) + getBeginTime();
+        hash = (37 * hash) + KKNOHJJDFJM_FIELD_NUMBER;
+        hash = (53 * hash) + getKKNOHJJDFJM().hashCode();
+        hash = (37 * hash) + LFCBAFGPIGP_FIELD_NUMBER;
+        hash = (53 * hash) + getLFCBAFGPIGP().hashCode();
+        hash = (37 * hash) + FMAPLLGNPEG_FIELD_NUMBER;
+        hash = (53 * hash) + getFMAPLLGNPEG().hashCode();
+        hash = (37 * hash) + AGNHIPDHCFK_FIELD_NUMBER;
+        hash = (53 * hash) + getAGNHIPDHCFK();
+        hash = (37 * hash) + EBIOLKDKFPA_FIELD_NUMBER;
+        hash = (53 * hash) + getEBIOLKDKFPA().hashCode();
+        hash = (37 * hash) + BEAEFOOMDPP_FIELD_NUMBER;
+        hash = (53 * hash) + getBEAEFOOMDPP();
+        hash = (37 * hash) + LACPEKGIBDE_FIELD_NUMBER;
+        hash = (53 * hash) + getLACPEKGIBDE().hashCode();
+        hash = (37 * hash) + GCBMCALPKIM_FIELD_NUMBER;
+        hash = (53 * hash) + getGCBMCALPKIM();
+        hash = (37 * hash) + MFDIIPCDOBI_FIELD_NUMBER;
+        hash = (53 * hash) + getMFDIIPCDOBI().hashCode();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _GetBeyondGachaInfoRsp.BeyondGachaInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_GetBeyondGachaInfoRsp.BeyondGachaInfoEntry)
+          emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.GetBeyondGachaInfoRsp.internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.GetBeyondGachaInfoRsp.internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.class, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.newBuilder()
+        private Builder() {
+          maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+          maybeForceBuilderInitialization();
+        }
+        private void maybeForceBuilderInitialization() {
+          if (com.google.protobuf.GeneratedMessage
+                  .alwaysUseFieldBuilders) {
+            internalGetIGHBDNFEPHPFieldBuilder();
+            internalGetBJJCPMOMJKDFieldBuilder();
+            internalGetLFABGJJKJLOFieldBuilder();
+            internalGetBFNODDNDGCHFieldBuilder();
+          }
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          iBBFIPONDLB_ = 0;
+          previewId_ = 0;
+          dailyGachaTimes_ = 0;
+          cAMKOBLMHNI_ = 0;
+          kPHBODGJFBH_ = 0;
+          costItemNum_ = 0;
+          iGHBDNFEPHP_ = null;
+          if (iGHBDNFEPHPBuilder_ != null) {
+            iGHBDNFEPHPBuilder_.dispose();
+            iGHBDNFEPHPBuilder_ = null;
+          }
+          if (bJJCPMOMJKDBuilder_ == null) {
+            bJJCPMOMJKD_ = java.util.Collections.emptyList();
+          } else {
+            bJJCPMOMJKD_ = null;
+            bJJCPMOMJKDBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000080);
+          scheduleId_ = 0;
+          costItemId_ = 0;
+          if (lFABGJJKJLOBuilder_ == null) {
+            lFABGJJKJLO_ = java.util.Collections.emptyList();
+          } else {
+            lFABGJJKJLO_ = null;
+            lFABGJJKJLOBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000400);
+          if (bFNODDNDGCHBuilder_ == null) {
+            bFNODDNDGCH_ = java.util.Collections.emptyList();
+          } else {
+            bFNODDNDGCH_ = null;
+            bFNODDNDGCHBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000800);
+          BeyondGachaType_ = 0;
+          endTime_ = 0;
+          beginTime_ = 0;
+          kKNOHJJDFJM_ = "";
+          lFCBAFGPIGP_ = "";
+          fMAPLLGNPEG_ = "";
+          aGNHIPDHCFK_ = 0;
+          eBIOLKDKFPA_ = "";
+          bEAEFOOMDPP_ = 0;
+          lACPEKGIBDE_ = "";
+          gCBMCALPKIM_ = 0;
+          mFDIIPCDOBI_ = "";
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.GetBeyondGachaInfoRsp.internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry build() {
+          emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry result = new emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry(this);
+          buildPartialRepeatedFields(result);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry result) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            if (((bitField0_ & 0x00000080) != 0)) {
+              bJJCPMOMJKD_ = java.util.Collections.unmodifiableList(bJJCPMOMJKD_);
+              bitField0_ = (bitField0_ & ~0x00000080);
+            }
+            result.bJJCPMOMJKD_ = bJJCPMOMJKD_;
+          } else {
+            result.bJJCPMOMJKD_ = bJJCPMOMJKDBuilder_.build();
+          }
+          if (lFABGJJKJLOBuilder_ == null) {
+            if (((bitField0_ & 0x00000400) != 0)) {
+              lFABGJJKJLO_ = java.util.Collections.unmodifiableList(lFABGJJKJLO_);
+              bitField0_ = (bitField0_ & ~0x00000400);
+            }
+            result.lFABGJJKJLO_ = lFABGJJKJLO_;
+          } else {
+            result.lFABGJJKJLO_ = lFABGJJKJLOBuilder_.build();
+          }
+          if (bFNODDNDGCHBuilder_ == null) {
+            if (((bitField0_ & 0x00000800) != 0)) {
+              bFNODDNDGCH_ = java.util.Collections.unmodifiableList(bFNODDNDGCH_);
+              bitField0_ = (bitField0_ & ~0x00000800);
+            }
+            result.bFNODDNDGCH_ = bFNODDNDGCH_;
+          } else {
+            result.bFNODDNDGCH_ = bFNODDNDGCHBuilder_.build();
+          }
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.iBBFIPONDLB_ = iBBFIPONDLB_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.previewId_ = previewId_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.dailyGachaTimes_ = dailyGachaTimes_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.cAMKOBLMHNI_ = cAMKOBLMHNI_;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.kPHBODGJFBH_ = kPHBODGJFBH_;
+          }
+          if (((from_bitField0_ & 0x00000020) != 0)) {
+            result.costItemNum_ = costItemNum_;
+          }
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000040) != 0)) {
+            result.iGHBDNFEPHP_ = iGHBDNFEPHPBuilder_ == null
+                ? iGHBDNFEPHP_
+                : iGHBDNFEPHPBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000100) != 0)) {
+            result.scheduleId_ = scheduleId_;
+          }
+          if (((from_bitField0_ & 0x00000200) != 0)) {
+            result.costItemId_ = costItemId_;
+          }
+          if (((from_bitField0_ & 0x00001000) != 0)) {
+            result.BeyondGachaType_ = BeyondGachaType_;
+          }
+          if (((from_bitField0_ & 0x00002000) != 0)) {
+            result.endTime_ = endTime_;
+          }
+          if (((from_bitField0_ & 0x00004000) != 0)) {
+            result.beginTime_ = beginTime_;
+          }
+          if (((from_bitField0_ & 0x00008000) != 0)) {
+            result.kKNOHJJDFJM_ = kKNOHJJDFJM_;
+          }
+          if (((from_bitField0_ & 0x00010000) != 0)) {
+            result.lFCBAFGPIGP_ = lFCBAFGPIGP_;
+          }
+          if (((from_bitField0_ & 0x00020000) != 0)) {
+            result.fMAPLLGNPEG_ = fMAPLLGNPEG_;
+          }
+          if (((from_bitField0_ & 0x00040000) != 0)) {
+            result.aGNHIPDHCFK_ = aGNHIPDHCFK_;
+          }
+          if (((from_bitField0_ & 0x00080000) != 0)) {
+            result.eBIOLKDKFPA_ = eBIOLKDKFPA_;
+          }
+          if (((from_bitField0_ & 0x00100000) != 0)) {
+            result.bEAEFOOMDPP_ = bEAEFOOMDPP_;
+          }
+          if (((from_bitField0_ & 0x00200000) != 0)) {
+            result.lACPEKGIBDE_ = lACPEKGIBDE_;
+          }
+          if (((from_bitField0_ & 0x00400000) != 0)) {
+            result.gCBMCALPKIM_ = gCBMCALPKIM_;
+          }
+          if (((from_bitField0_ & 0x00800000) != 0)) {
+            result.mFDIIPCDOBI_ = mFDIIPCDOBI_;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.getDefaultInstance()) return this;
+          if (other.getIBBFIPONDLB() != 0) {
+            setIBBFIPONDLB(other.getIBBFIPONDLB());
+          }
+          if (other.getPreviewId() != 0) {
+            setPreviewId(other.getPreviewId());
+          }
+          if (other.getDailyGachaTimes() != 0) {
+            setDailyGachaTimes(other.getDailyGachaTimes());
+          }
+          if (other.getCAMKOBLMHNI() != 0) {
+            setCAMKOBLMHNI(other.getCAMKOBLMHNI());
+          }
+          if (other.getKPHBODGJFBH() != 0) {
+            setKPHBODGJFBH(other.getKPHBODGJFBH());
+          }
+          if (other.getCostItemNum() != 0) {
+            setCostItemNum(other.getCostItemNum());
+          }
+          if (other.hasIGHBDNFEPHP()) {
+            mergeIGHBDNFEPHP(other.getIGHBDNFEPHP());
+          }
+          if (bJJCPMOMJKDBuilder_ == null) {
+            if (!other.bJJCPMOMJKD_.isEmpty()) {
+              if (bJJCPMOMJKD_.isEmpty()) {
+                bJJCPMOMJKD_ = other.bJJCPMOMJKD_;
+                bitField0_ = (bitField0_ & ~0x00000080);
+              } else {
+                ensureBJJCPMOMJKDIsMutable();
+                bJJCPMOMJKD_.addAll(other.bJJCPMOMJKD_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.bJJCPMOMJKD_.isEmpty()) {
+              if (bJJCPMOMJKDBuilder_.isEmpty()) {
+                bJJCPMOMJKDBuilder_.dispose();
+                bJJCPMOMJKDBuilder_ = null;
+                bJJCPMOMJKD_ = other.bJJCPMOMJKD_;
+                bitField0_ = (bitField0_ & ~0x00000080);
+                bJJCPMOMJKDBuilder_ = 
+                  com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                     internalGetBJJCPMOMJKDFieldBuilder() : null;
+              } else {
+                bJJCPMOMJKDBuilder_.addAllMessages(other.bJJCPMOMJKD_);
+              }
+            }
+          }
+          if (other.getScheduleId() != 0) {
+            setScheduleId(other.getScheduleId());
+          }
+          if (other.getCostItemId() != 0) {
+            setCostItemId(other.getCostItemId());
+          }
+          if (lFABGJJKJLOBuilder_ == null) {
+            if (!other.lFABGJJKJLO_.isEmpty()) {
+              if (lFABGJJKJLO_.isEmpty()) {
+                lFABGJJKJLO_ = other.lFABGJJKJLO_;
+                bitField0_ = (bitField0_ & ~0x00000400);
+              } else {
+                ensureLFABGJJKJLOIsMutable();
+                lFABGJJKJLO_.addAll(other.lFABGJJKJLO_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.lFABGJJKJLO_.isEmpty()) {
+              if (lFABGJJKJLOBuilder_.isEmpty()) {
+                lFABGJJKJLOBuilder_.dispose();
+                lFABGJJKJLOBuilder_ = null;
+                lFABGJJKJLO_ = other.lFABGJJKJLO_;
+                bitField0_ = (bitField0_ & ~0x00000400);
+                lFABGJJKJLOBuilder_ = 
+                  com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                     internalGetLFABGJJKJLOFieldBuilder() : null;
+              } else {
+                lFABGJJKJLOBuilder_.addAllMessages(other.lFABGJJKJLO_);
+              }
+            }
+          }
+          if (bFNODDNDGCHBuilder_ == null) {
+            if (!other.bFNODDNDGCH_.isEmpty()) {
+              if (bFNODDNDGCH_.isEmpty()) {
+                bFNODDNDGCH_ = other.bFNODDNDGCH_;
+                bitField0_ = (bitField0_ & ~0x00000800);
+              } else {
+                ensureBFNODDNDGCHIsMutable();
+                bFNODDNDGCH_.addAll(other.bFNODDNDGCH_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.bFNODDNDGCH_.isEmpty()) {
+              if (bFNODDNDGCHBuilder_.isEmpty()) {
+                bFNODDNDGCHBuilder_.dispose();
+                bFNODDNDGCHBuilder_ = null;
+                bFNODDNDGCH_ = other.bFNODDNDGCH_;
+                bitField0_ = (bitField0_ & ~0x00000800);
+                bFNODDNDGCHBuilder_ = 
+                  com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                     internalGetBFNODDNDGCHFieldBuilder() : null;
+              } else {
+                bFNODDNDGCHBuilder_.addAllMessages(other.bFNODDNDGCH_);
+              }
+            }
+          }
+          if (other.getBeyondGachaType() != 0) {
+            setBeyondGachaType(other.getBeyondGachaType());
+          }
+          if (other.getEndTime() != 0) {
+            setEndTime(other.getEndTime());
+          }
+          if (other.getBeginTime() != 0) {
+            setBeginTime(other.getBeginTime());
+          }
+          if (!other.getKKNOHJJDFJM().isEmpty()) {
+            kKNOHJJDFJM_ = other.kKNOHJJDFJM_;
+            bitField0_ |= 0x00008000;
+            onChanged();
+          }
+          if (!other.getLFCBAFGPIGP().isEmpty()) {
+            lFCBAFGPIGP_ = other.lFCBAFGPIGP_;
+            bitField0_ |= 0x00010000;
+            onChanged();
+          }
+          if (!other.getFMAPLLGNPEG().isEmpty()) {
+            fMAPLLGNPEG_ = other.fMAPLLGNPEG_;
+            bitField0_ |= 0x00020000;
+            onChanged();
+          }
+          if (other.getAGNHIPDHCFK() != 0) {
+            setAGNHIPDHCFK(other.getAGNHIPDHCFK());
+          }
+          if (!other.getEBIOLKDKFPA().isEmpty()) {
+            eBIOLKDKFPA_ = other.eBIOLKDKFPA_;
+            bitField0_ |= 0x00080000;
+            onChanged();
+          }
+          if (other.getBEAEFOOMDPP() != 0) {
+            setBEAEFOOMDPP(other.getBEAEFOOMDPP());
+          }
+          if (!other.getLACPEKGIBDE().isEmpty()) {
+            lACPEKGIBDE_ = other.lACPEKGIBDE_;
+            bitField0_ |= 0x00200000;
+            onChanged();
+          }
+          if (other.getGCBMCALPKIM() != 0) {
+            setGCBMCALPKIM(other.getGCBMCALPKIM());
+          }
+          if (!other.getMFDIIPCDOBI().isEmpty()) {
+            mFDIIPCDOBI_ = other.mFDIIPCDOBI_;
+            bitField0_ |= 0x00800000;
+            onChanged();
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  iBBFIPONDLB_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  previewId_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  dailyGachaTimes_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                case 32: {
+                  cAMKOBLMHNI_ = input.readUInt32();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 32
+                case 40: {
+                  kPHBODGJFBH_ = input.readUInt32();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 40
+                case 48: {
+                  costItemNum_ = input.readUInt32();
+                  bitField0_ |= 0x00000020;
+                  break;
+                } // case 48
+                case 58: {
+                  input.readMessage(
+                      internalGetIGHBDNFEPHPFieldBuilder().getBuilder(),
+                      extensionRegistry);
+                  bitField0_ |= 0x00000040;
+                  break;
+                } // case 58
+                case 66: {
+                  emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD m =
+                      input.readMessage(
+                          emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.parser(),
+                          extensionRegistry);
+                  if (bJJCPMOMJKDBuilder_ == null) {
+                    ensureBJJCPMOMJKDIsMutable();
+                    bJJCPMOMJKD_.add(m);
+                  } else {
+                    bJJCPMOMJKDBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 66
+                case 72: {
+                  scheduleId_ = input.readUInt32();
+                  bitField0_ |= 0x00000100;
+                  break;
+                } // case 72
+                case 80: {
+                  costItemId_ = input.readUInt32();
+                  bitField0_ |= 0x00000200;
+                  break;
+                } // case 80
+                case 90: {
+                  emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo m =
+                      input.readMessage(
+                          emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.parser(),
+                          extensionRegistry);
+                  if (lFABGJJKJLOBuilder_ == null) {
+                    ensureLFABGJJKJLOIsMutable();
+                    lFABGJJKJLO_.add(m);
+                  } else {
+                    lFABGJJKJLOBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 90
+                case 98: {
+                  emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo m =
+                      input.readMessage(
+                          emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.parser(),
+                          extensionRegistry);
+                  if (bFNODDNDGCHBuilder_ == null) {
+                    ensureBFNODDNDGCHIsMutable();
+                    bFNODDNDGCH_.add(m);
+                  } else {
+                    bFNODDNDGCHBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 98
+                case 104: {
+                  BeyondGachaType_ = input.readUInt32();
+                  bitField0_ |= 0x00001000;
+                  break;
+                } // case 104
+                case 112: {
+                  endTime_ = input.readUInt32();
+                  bitField0_ |= 0x00002000;
+                  break;
+                } // case 112
+                case 120: {
+                  beginTime_ = input.readUInt32();
+                  bitField0_ |= 0x00004000;
+                  break;
+                } // case 120
+                case 1874: {
+                  kKNOHJJDFJM_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00008000;
+                  break;
+                } // case 1874
+                case 2354: {
+                  lFCBAFGPIGP_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00010000;
+                  break;
+                } // case 2354
+                case 4210: {
+                  fMAPLLGNPEG_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00020000;
+                  break;
+                } // case 4210
+                case 4968: {
+                  aGNHIPDHCFK_ = input.readUInt32();
+                  bitField0_ |= 0x00040000;
+                  break;
+                } // case 4968
+                case 6458: {
+                  eBIOLKDKFPA_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00080000;
+                  break;
+                } // case 6458
+                case 7208: {
+                  bEAEFOOMDPP_ = input.readUInt32();
+                  bitField0_ |= 0x00100000;
+                  break;
+                } // case 7208
+                case 8842: {
+                  lACPEKGIBDE_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00200000;
+                  break;
+                } // case 8842
+                case 13824: {
+                  gCBMCALPKIM_ = input.readUInt32();
+                  bitField0_ |= 0x00400000;
+                  break;
+                } // case 13824
+                case 14738: {
+                  mFDIIPCDOBI_ = input.readStringRequireUtf8();
+                  bitField0_ |= 0x00800000;
+                  break;
+                } // case 14738
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int iBBFIPONDLB_ ;
+        /**
+         * <code>uint32 IBBFIPONDLB = 1;</code>
+         * @return The iBBFIPONDLB.
+         */
+        @java.lang.Override
+        public int getIBBFIPONDLB() {
+          return iBBFIPONDLB_;
+        }
+        /**
+         * <code>uint32 IBBFIPONDLB = 1;</code>
+         * @param value The iBBFIPONDLB to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIBBFIPONDLB(int value) {
+
+          iBBFIPONDLB_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 IBBFIPONDLB = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIBBFIPONDLB() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          iBBFIPONDLB_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int previewId_ ;
+        /**
+         * <code>uint32 preview_id = 2;</code>
+         * @return The previewId.
+         */
+        @java.lang.Override
+        public int getPreviewId() {
+          return previewId_;
+        }
+        /**
+         * <code>uint32 preview_id = 2;</code>
+         * @param value The previewId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setPreviewId(int value) {
+
+          previewId_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 preview_id = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearPreviewId() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          previewId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int dailyGachaTimes_ ;
+        /**
+         * <code>uint32 daily_gacha_times = 3;</code>
+         * @return The dailyGachaTimes.
+         */
+        @java.lang.Override
+        public int getDailyGachaTimes() {
+          return dailyGachaTimes_;
+        }
+        /**
+         * <code>uint32 daily_gacha_times = 3;</code>
+         * @param value The dailyGachaTimes to set.
+         * @return This builder for chaining.
+         */
+        public Builder setDailyGachaTimes(int value) {
+
+          dailyGachaTimes_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 daily_gacha_times = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearDailyGachaTimes() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          dailyGachaTimes_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int cAMKOBLMHNI_ ;
+        /**
+         * <code>uint32 CAMKOBLMHNI = 4;</code>
+         * @return The cAMKOBLMHNI.
+         */
+        @java.lang.Override
+        public int getCAMKOBLMHNI() {
+          return cAMKOBLMHNI_;
+        }
+        /**
+         * <code>uint32 CAMKOBLMHNI = 4;</code>
+         * @param value The cAMKOBLMHNI to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCAMKOBLMHNI(int value) {
+
+          cAMKOBLMHNI_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 CAMKOBLMHNI = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearCAMKOBLMHNI() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          cAMKOBLMHNI_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int kPHBODGJFBH_ ;
+        /**
+         * <code>uint32 KPHBODGJFBH = 5;</code>
+         * @return The kPHBODGJFBH.
+         */
+        @java.lang.Override
+        public int getKPHBODGJFBH() {
+          return kPHBODGJFBH_;
+        }
+        /**
+         * <code>uint32 KPHBODGJFBH = 5;</code>
+         * @param value The kPHBODGJFBH to set.
+         * @return This builder for chaining.
+         */
+        public Builder setKPHBODGJFBH(int value) {
+
+          kPHBODGJFBH_ = value;
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 KPHBODGJFBH = 5;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearKPHBODGJFBH() {
+          bitField0_ = (bitField0_ & ~0x00000010);
+          kPHBODGJFBH_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int costItemNum_ ;
+        /**
+         * <code>uint32 cost_item_num = 6;</code>
+         * @return The costItemNum.
+         */
+        @java.lang.Override
+        public int getCostItemNum() {
+          return costItemNum_;
+        }
+        /**
+         * <code>uint32 cost_item_num = 6;</code>
+         * @param value The costItemNum to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCostItemNum(int value) {
+
+          costItemNum_ = value;
+          bitField0_ |= 0x00000020;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 cost_item_num = 6;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearCostItemNum() {
+          bitField0_ = (bitField0_ & ~0x00000020);
+          costItemNum_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo iGHBDNFEPHP_;
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo, emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.Builder, emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfoOrBuilder> iGHBDNFEPHPBuilder_;
+        /**
+         * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+         * @return Whether the iGHBDNFEPHP field is set.
+         */
+        public boolean hasIGHBDNFEPHP() {
+          return ((bitField0_ & 0x00000040) != 0);
+        }
+        /**
+         * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+         * @return The iGHBDNFEPHP.
+         */
+        public emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo getIGHBDNFEPHP() {
+          if (iGHBDNFEPHPBuilder_ == null) {
+            return iGHBDNFEPHP_ == null ? emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.getDefaultInstance() : iGHBDNFEPHP_;
+          } else {
+            return iGHBDNFEPHPBuilder_.getMessage();
+          }
+        }
+        /**
+         * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+         */
+        public Builder setIGHBDNFEPHP(emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo value) {
+          if (iGHBDNFEPHPBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            iGHBDNFEPHP_ = value;
+          } else {
+            iGHBDNFEPHPBuilder_.setMessage(value);
+          }
+          bitField0_ |= 0x00000040;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+         */
+        public Builder setIGHBDNFEPHP(
+            emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.Builder builderForValue) {
+          if (iGHBDNFEPHPBuilder_ == null) {
+            iGHBDNFEPHP_ = builderForValue.build();
+          } else {
+            iGHBDNFEPHPBuilder_.setMessage(builderForValue.build());
+          }
+          bitField0_ |= 0x00000040;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+         */
+        public Builder mergeIGHBDNFEPHP(emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo value) {
+          if (iGHBDNFEPHPBuilder_ == null) {
+            if (((bitField0_ & 0x00000040) != 0) &&
+              iGHBDNFEPHP_ != null &&
+              iGHBDNFEPHP_ != emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.getDefaultInstance()) {
+              getIGHBDNFEPHPBuilder().mergeFrom(value);
+            } else {
+              iGHBDNFEPHP_ = value;
+            }
+          } else {
+            iGHBDNFEPHPBuilder_.mergeFrom(value);
+          }
+          if (iGHBDNFEPHP_ != null) {
+            bitField0_ |= 0x00000040;
+            onChanged();
+          }
+          return this;
+        }
+        /**
+         * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+         */
+        public Builder clearIGHBDNFEPHP() {
+          bitField0_ = (bitField0_ & ~0x00000040);
+          iGHBDNFEPHP_ = null;
+          if (iGHBDNFEPHPBuilder_ != null) {
+            iGHBDNFEPHPBuilder_.dispose();
+            iGHBDNFEPHPBuilder_ = null;
+          }
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.Builder getIGHBDNFEPHPBuilder() {
+          bitField0_ |= 0x00000040;
+          onChanged();
+          return internalGetIGHBDNFEPHPFieldBuilder().getBuilder();
+        }
+        /**
+         * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfoOrBuilder getIGHBDNFEPHPOrBuilder() {
+          if (iGHBDNFEPHPBuilder_ != null) {
+            return iGHBDNFEPHPBuilder_.getMessageOrBuilder();
+          } else {
+            return iGHBDNFEPHP_ == null ?
+                emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.getDefaultInstance() : iGHBDNFEPHP_;
+          }
+        }
+        /**
+         * <code>.BeyondGachaWishInfo IGHBDNFEPHP = 7;</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo, emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.Builder, emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfoOrBuilder> 
+            internalGetIGHBDNFEPHPFieldBuilder() {
+          if (iGHBDNFEPHPBuilder_ == null) {
+            iGHBDNFEPHPBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo, emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfo.Builder, emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.BeyondGachaWishInfoOrBuilder>(
+                    getIGHBDNFEPHP(),
+                    getParentForChildren(),
+                    isClean());
+            iGHBDNFEPHP_ = null;
+          }
+          return iGHBDNFEPHPBuilder_;
+        }
+
+        private java.util.List<emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD> bJJCPMOMJKD_ =
+          java.util.Collections.emptyList();
+        private void ensureBJJCPMOMJKDIsMutable() {
+          if (!((bitField0_ & 0x00000080) != 0)) {
+            bJJCPMOMJKD_ = new java.util.ArrayList<emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD>(bJJCPMOMJKD_);
+            bitField0_ |= 0x00000080;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDDOrBuilder> bJJCPMOMJKDBuilder_;
+
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD> getBJJCPMOMJKDList() {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(bJJCPMOMJKD_);
+          } else {
+            return bJJCPMOMJKDBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public int getBJJCPMOMJKDCount() {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            return bJJCPMOMJKD_.size();
+          } else {
+            return bJJCPMOMJKDBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD getBJJCPMOMJKD(int index) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            return bJJCPMOMJKD_.get(index);
+          } else {
+            return bJJCPMOMJKDBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public Builder setBJJCPMOMJKD(
+            int index, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD value) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureBJJCPMOMJKDIsMutable();
+            bJJCPMOMJKD_.set(index, value);
+            onChanged();
+          } else {
+            bJJCPMOMJKDBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public Builder setBJJCPMOMJKD(
+            int index, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder builderForValue) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            ensureBJJCPMOMJKDIsMutable();
+            bJJCPMOMJKD_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            bJJCPMOMJKDBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public Builder addBJJCPMOMJKD(emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD value) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureBJJCPMOMJKDIsMutable();
+            bJJCPMOMJKD_.add(value);
+            onChanged();
+          } else {
+            bJJCPMOMJKDBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public Builder addBJJCPMOMJKD(
+            int index, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD value) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureBJJCPMOMJKDIsMutable();
+            bJJCPMOMJKD_.add(index, value);
+            onChanged();
+          } else {
+            bJJCPMOMJKDBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public Builder addBJJCPMOMJKD(
+            emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder builderForValue) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            ensureBJJCPMOMJKDIsMutable();
+            bJJCPMOMJKD_.add(builderForValue.build());
+            onChanged();
+          } else {
+            bJJCPMOMJKDBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public Builder addBJJCPMOMJKD(
+            int index, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder builderForValue) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            ensureBJJCPMOMJKDIsMutable();
+            bJJCPMOMJKD_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            bJJCPMOMJKDBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public Builder addAllBJJCPMOMJKD(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD> values) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            ensureBJJCPMOMJKDIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, bJJCPMOMJKD_);
+            onChanged();
+          } else {
+            bJJCPMOMJKDBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public Builder clearBJJCPMOMJKD() {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            bJJCPMOMJKD_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000080);
+            onChanged();
+          } else {
+            bJJCPMOMJKDBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public Builder removeBJJCPMOMJKD(int index) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            ensureBJJCPMOMJKDIsMutable();
+            bJJCPMOMJKD_.remove(index);
+            onChanged();
+          } else {
+            bJJCPMOMJKDBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder getBJJCPMOMJKDBuilder(
+            int index) {
+          return internalGetBJJCPMOMJKDFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDDOrBuilder getBJJCPMOMJKDOrBuilder(
+            int index) {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            return bJJCPMOMJKD_.get(index);  } else {
+            return bJJCPMOMJKDBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public java.util.List<? extends emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDDOrBuilder> 
+             getBJJCPMOMJKDOrBuilderList() {
+          if (bJJCPMOMJKDBuilder_ != null) {
+            return bJJCPMOMJKDBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(bJJCPMOMJKD_);
+          }
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder addBJJCPMOMJKDBuilder() {
+          return internalGetBJJCPMOMJKDFieldBuilder().addBuilder(
+              emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder addBJJCPMOMJKDBuilder(
+            int index) {
+          return internalGetBJJCPMOMJKDFieldBuilder().addBuilder(
+              index, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .AGGPLGEJKDD BJJCPMOMJKD = 8;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder> 
+             getBJJCPMOMJKDBuilderList() {
+          return internalGetBJJCPMOMJKDFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDDOrBuilder> 
+            internalGetBJJCPMOMJKDFieldBuilder() {
+          if (bJJCPMOMJKDBuilder_ == null) {
+            bJJCPMOMJKDBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDD.Builder, emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.AGGPLGEJKDDOrBuilder>(
+                    bJJCPMOMJKD_,
+                    ((bitField0_ & 0x00000080) != 0),
+                    getParentForChildren(),
+                    isClean());
+            bJJCPMOMJKD_ = null;
+          }
+          return bJJCPMOMJKDBuilder_;
+        }
+
+        private int scheduleId_ ;
+        /**
+         * <code>uint32 schedule_id = 9;</code>
+         * @return The scheduleId.
+         */
+        @java.lang.Override
+        public int getScheduleId() {
+          return scheduleId_;
+        }
+        /**
+         * <code>uint32 schedule_id = 9;</code>
+         * @param value The scheduleId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setScheduleId(int value) {
+
+          scheduleId_ = value;
+          bitField0_ |= 0x00000100;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 schedule_id = 9;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearScheduleId() {
+          bitField0_ = (bitField0_ & ~0x00000100);
+          scheduleId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int costItemId_ ;
+        /**
+         * <code>uint32 cost_item_id = 10;</code>
+         * @return The costItemId.
+         */
+        @java.lang.Override
+        public int getCostItemId() {
+          return costItemId_;
+        }
+        /**
+         * <code>uint32 cost_item_id = 10;</code>
+         * @param value The costItemId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setCostItemId(int value) {
+
+          costItemId_ = value;
+          bitField0_ |= 0x00000200;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 cost_item_id = 10;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearCostItemId() {
+          bitField0_ = (bitField0_ & ~0x00000200);
+          costItemId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> lFABGJJKJLO_ =
+          java.util.Collections.emptyList();
+        private void ensureLFABGJJKJLOIsMutable() {
+          if (!((bitField0_ & 0x00000400) != 0)) {
+            lFABGJJKJLO_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo>(lFABGJJKJLO_);
+            bitField0_ |= 0x00000400;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> lFABGJJKJLOBuilder_;
+
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> getLFABGJJKJLOList() {
+          if (lFABGJJKJLOBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(lFABGJJKJLO_);
+          } else {
+            return lFABGJJKJLOBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public int getLFABGJJKJLOCount() {
+          if (lFABGJJKJLOBuilder_ == null) {
+            return lFABGJJKJLO_.size();
+          } else {
+            return lFABGJJKJLOBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo getLFABGJJKJLO(int index) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            return lFABGJJKJLO_.get(index);
+          } else {
+            return lFABGJJKJLOBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public Builder setLFABGJJKJLO(
+            int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo value) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureLFABGJJKJLOIsMutable();
+            lFABGJJKJLO_.set(index, value);
+            onChanged();
+          } else {
+            lFABGJJKJLOBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public Builder setLFABGJJKJLO(
+            int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder builderForValue) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            ensureLFABGJJKJLOIsMutable();
+            lFABGJJKJLO_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            lFABGJJKJLOBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public Builder addLFABGJJKJLO(emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo value) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureLFABGJJKJLOIsMutable();
+            lFABGJJKJLO_.add(value);
+            onChanged();
+          } else {
+            lFABGJJKJLOBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public Builder addLFABGJJKJLO(
+            int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo value) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureLFABGJJKJLOIsMutable();
+            lFABGJJKJLO_.add(index, value);
+            onChanged();
+          } else {
+            lFABGJJKJLOBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public Builder addLFABGJJKJLO(
+            emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder builderForValue) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            ensureLFABGJJKJLOIsMutable();
+            lFABGJJKJLO_.add(builderForValue.build());
+            onChanged();
+          } else {
+            lFABGJJKJLOBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public Builder addLFABGJJKJLO(
+            int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder builderForValue) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            ensureLFABGJJKJLOIsMutable();
+            lFABGJJKJLO_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            lFABGJJKJLOBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public Builder addAllLFABGJJKJLO(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> values) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            ensureLFABGJJKJLOIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, lFABGJJKJLO_);
+            onChanged();
+          } else {
+            lFABGJJKJLOBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public Builder clearLFABGJJKJLO() {
+          if (lFABGJJKJLOBuilder_ == null) {
+            lFABGJJKJLO_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000400);
+            onChanged();
+          } else {
+            lFABGJJKJLOBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public Builder removeLFABGJJKJLO(int index) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            ensureLFABGJJKJLOIsMutable();
+            lFABGJJKJLO_.remove(index);
+            onChanged();
+          } else {
+            lFABGJJKJLOBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder getLFABGJJKJLOBuilder(
+            int index) {
+          return internalGetLFABGJJKJLOFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder getLFABGJJKJLOOrBuilder(
+            int index) {
+          if (lFABGJJKJLOBuilder_ == null) {
+            return lFABGJJKJLO_.get(index);  } else {
+            return lFABGJJKJLOBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
+             getLFABGJJKJLOOrBuilderList() {
+          if (lFABGJJKJLOBuilder_ != null) {
+            return lFABGJJKJLOBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(lFABGJJKJLO_);
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder addLFABGJJKJLOBuilder() {
+          return internalGetLFABGJJKJLOFieldBuilder().addBuilder(
+              emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.getDefaultInstance());
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder addLFABGJJKJLOBuilder(
+            int index) {
+          return internalGetLFABGJJKJLOFieldBuilder().addBuilder(
+              index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.getDefaultInstance());
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo LFABGJJKJLO = 11;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder> 
+             getLFABGJJKJLOBuilderList() {
+          return internalGetLFABGJJKJLOFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
+            internalGetLFABGJJKJLOFieldBuilder() {
+          if (lFABGJJKJLOBuilder_ == null) {
+            lFABGJJKJLOBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder>(
+                    lFABGJJKJLO_,
+                    ((bitField0_ & 0x00000400) != 0),
+                    getParentForChildren(),
+                    isClean());
+            lFABGJJKJLO_ = null;
+          }
+          return lFABGJJKJLOBuilder_;
+        }
+
+        private java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> bFNODDNDGCH_ =
+          java.util.Collections.emptyList();
+        private void ensureBFNODDNDGCHIsMutable() {
+          if (!((bitField0_ & 0x00000800) != 0)) {
+            bFNODDNDGCH_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo>(bFNODDNDGCH_);
+            bitField0_ |= 0x00000800;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> bFNODDNDGCHBuilder_;
+
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> getBFNODDNDGCHList() {
+          if (bFNODDNDGCHBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(bFNODDNDGCH_);
+          } else {
+            return bFNODDNDGCHBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public int getBFNODDNDGCHCount() {
+          if (bFNODDNDGCHBuilder_ == null) {
+            return bFNODDNDGCH_.size();
+          } else {
+            return bFNODDNDGCHBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo getBFNODDNDGCH(int index) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            return bFNODDNDGCH_.get(index);
+          } else {
+            return bFNODDNDGCHBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public Builder setBFNODDNDGCH(
+            int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo value) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureBFNODDNDGCHIsMutable();
+            bFNODDNDGCH_.set(index, value);
+            onChanged();
+          } else {
+            bFNODDNDGCHBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public Builder setBFNODDNDGCH(
+            int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder builderForValue) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            ensureBFNODDNDGCHIsMutable();
+            bFNODDNDGCH_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            bFNODDNDGCHBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public Builder addBFNODDNDGCH(emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo value) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureBFNODDNDGCHIsMutable();
+            bFNODDNDGCH_.add(value);
+            onChanged();
+          } else {
+            bFNODDNDGCHBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public Builder addBFNODDNDGCH(
+            int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo value) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureBFNODDNDGCHIsMutable();
+            bFNODDNDGCH_.add(index, value);
+            onChanged();
+          } else {
+            bFNODDNDGCHBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public Builder addBFNODDNDGCH(
+            emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder builderForValue) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            ensureBFNODDNDGCHIsMutable();
+            bFNODDNDGCH_.add(builderForValue.build());
+            onChanged();
+          } else {
+            bFNODDNDGCHBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public Builder addBFNODDNDGCH(
+            int index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder builderForValue) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            ensureBFNODDNDGCHIsMutable();
+            bFNODDNDGCH_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            bFNODDNDGCHBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public Builder addAllBFNODDNDGCH(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo> values) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            ensureBFNODDNDGCHIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, bFNODDNDGCH_);
+            onChanged();
+          } else {
+            bFNODDNDGCHBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public Builder clearBFNODDNDGCH() {
+          if (bFNODDNDGCHBuilder_ == null) {
+            bFNODDNDGCH_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000800);
+            onChanged();
+          } else {
+            bFNODDNDGCHBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public Builder removeBFNODDNDGCH(int index) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            ensureBFNODDNDGCHIsMutable();
+            bFNODDNDGCH_.remove(index);
+            onChanged();
+          } else {
+            bFNODDNDGCHBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder getBFNODDNDGCHBuilder(
+            int index) {
+          return internalGetBFNODDNDGCHFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder getBFNODDNDGCHOrBuilder(
+            int index) {
+          if (bFNODDNDGCHBuilder_ == null) {
+            return bFNODDNDGCH_.get(index);  } else {
+            return bFNODDNDGCHBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
+             getBFNODDNDGCHOrBuilderList() {
+          if (bFNODDNDGCHBuilder_ != null) {
+            return bFNODDNDGCHBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(bFNODDNDGCH_);
+          }
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder addBFNODDNDGCHBuilder() {
+          return internalGetBFNODDNDGCHFieldBuilder().addBuilder(
+              emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.getDefaultInstance());
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder addBFNODDNDGCHBuilder(
+            int index) {
+          return internalGetBFNODDNDGCHFieldBuilder().addBuilder(
+              index, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.getDefaultInstance());
+        }
+        /**
+         * <code>repeated ._BeyondGachaUpInfo BFNODDNDGCH = 12;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder> 
+             getBFNODDNDGCHBuilderList() {
+          return internalGetBFNODDNDGCHFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder> 
+            internalGetBFNODDNDGCHFieldBuilder() {
+          if (bFNODDNDGCHBuilder_ == null) {
+            bFNODDNDGCHBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfoOrBuilder>(
+                    bFNODDNDGCH_,
+                    ((bitField0_ & 0x00000800) != 0),
+                    getParentForChildren(),
+                    isClean());
+            bFNODDNDGCH_ = null;
+          }
+          return bFNODDNDGCHBuilder_;
+        }
+
+        private int BeyondGachaType_ ;
+        /**
+         * <code>uint32 _beyond_gacha_type = 13;</code>
+         * @return The beyondGachaType.
+         */
+        @java.lang.Override
+        public int getBeyondGachaType() {
+          return BeyondGachaType_;
+        }
+        /**
+         * <code>uint32 _beyond_gacha_type = 13;</code>
+         * @param value The beyondGachaType to set.
+         * @return This builder for chaining.
+         */
+        public Builder setBeyondGachaType(int value) {
+
+          BeyondGachaType_ = value;
+          bitField0_ |= 0x00001000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 _beyond_gacha_type = 13;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearBeyondGachaType() {
+          bitField0_ = (bitField0_ & ~0x00001000);
+          BeyondGachaType_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int endTime_ ;
+        /**
+         * <code>uint32 end_time = 14;</code>
+         * @return The endTime.
+         */
+        @java.lang.Override
+        public int getEndTime() {
+          return endTime_;
+        }
+        /**
+         * <code>uint32 end_time = 14;</code>
+         * @param value The endTime to set.
+         * @return This builder for chaining.
+         */
+        public Builder setEndTime(int value) {
+
+          endTime_ = value;
+          bitField0_ |= 0x00002000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 end_time = 14;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearEndTime() {
+          bitField0_ = (bitField0_ & ~0x00002000);
+          endTime_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int beginTime_ ;
+        /**
+         * <code>uint32 begin_time = 15;</code>
+         * @return The beginTime.
+         */
+        @java.lang.Override
+        public int getBeginTime() {
+          return beginTime_;
+        }
+        /**
+         * <code>uint32 begin_time = 15;</code>
+         * @param value The beginTime to set.
+         * @return This builder for chaining.
+         */
+        public Builder setBeginTime(int value) {
+
+          beginTime_ = value;
+          bitField0_ |= 0x00004000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 begin_time = 15;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearBeginTime() {
+          bitField0_ = (bitField0_ & ~0x00004000);
+          beginTime_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object kKNOHJJDFJM_ = "";
+        /**
+         * <code>string KKNOHJJDFJM = 234;</code>
+         * @return The kKNOHJJDFJM.
+         */
+        public java.lang.String getKKNOHJJDFJM() {
+          java.lang.Object ref = kKNOHJJDFJM_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            kKNOHJJDFJM_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string KKNOHJJDFJM = 234;</code>
+         * @return The bytes for kKNOHJJDFJM.
+         */
+        public com.google.protobuf.ByteString
+            getKKNOHJJDFJMBytes() {
+          java.lang.Object ref = kKNOHJJDFJM_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            kKNOHJJDFJM_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string KKNOHJJDFJM = 234;</code>
+         * @param value The kKNOHJJDFJM to set.
+         * @return This builder for chaining.
+         */
+        public Builder setKKNOHJJDFJM(
+            java.lang.String value) {
+          java.util.Objects.requireNonNull(value);
+          kKNOHJJDFJM_ = value;
+          bitField0_ |= 0x00008000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string KKNOHJJDFJM = 234;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearKKNOHJJDFJM() {
+          kKNOHJJDFJM_ = getDefaultInstance().getKKNOHJJDFJM();
+          bitField0_ = (bitField0_ & ~0x00008000);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string KKNOHJJDFJM = 234;</code>
+         * @param value The bytes for kKNOHJJDFJM to set.
+         * @return This builder for chaining.
+         */
+        public Builder setKKNOHJJDFJMBytes(
+            com.google.protobuf.ByteString value) {
+          java.util.Objects.requireNonNull(value);
+          checkByteStringIsUtf8(value);
+          kKNOHJJDFJM_ = value;
+          bitField0_ |= 0x00008000;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object lFCBAFGPIGP_ = "";
+        /**
+         * <code>string LFCBAFGPIGP = 294;</code>
+         * @return The lFCBAFGPIGP.
+         */
+        public java.lang.String getLFCBAFGPIGP() {
+          java.lang.Object ref = lFCBAFGPIGP_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            lFCBAFGPIGP_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string LFCBAFGPIGP = 294;</code>
+         * @return The bytes for lFCBAFGPIGP.
+         */
+        public com.google.protobuf.ByteString
+            getLFCBAFGPIGPBytes() {
+          java.lang.Object ref = lFCBAFGPIGP_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            lFCBAFGPIGP_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string LFCBAFGPIGP = 294;</code>
+         * @param value The lFCBAFGPIGP to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLFCBAFGPIGP(
+            java.lang.String value) {
+          java.util.Objects.requireNonNull(value);
+          lFCBAFGPIGP_ = value;
+          bitField0_ |= 0x00010000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string LFCBAFGPIGP = 294;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLFCBAFGPIGP() {
+          lFCBAFGPIGP_ = getDefaultInstance().getLFCBAFGPIGP();
+          bitField0_ = (bitField0_ & ~0x00010000);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string LFCBAFGPIGP = 294;</code>
+         * @param value The bytes for lFCBAFGPIGP to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLFCBAFGPIGPBytes(
+            com.google.protobuf.ByteString value) {
+          java.util.Objects.requireNonNull(value);
+          checkByteStringIsUtf8(value);
+          lFCBAFGPIGP_ = value;
+          bitField0_ |= 0x00010000;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object fMAPLLGNPEG_ = "";
+        /**
+         * <code>string FMAPLLGNPEG = 526;</code>
+         * @return The fMAPLLGNPEG.
+         */
+        public java.lang.String getFMAPLLGNPEG() {
+          java.lang.Object ref = fMAPLLGNPEG_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            fMAPLLGNPEG_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string FMAPLLGNPEG = 526;</code>
+         * @return The bytes for fMAPLLGNPEG.
+         */
+        public com.google.protobuf.ByteString
+            getFMAPLLGNPEGBytes() {
+          java.lang.Object ref = fMAPLLGNPEG_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            fMAPLLGNPEG_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string FMAPLLGNPEG = 526;</code>
+         * @param value The fMAPLLGNPEG to set.
+         * @return This builder for chaining.
+         */
+        public Builder setFMAPLLGNPEG(
+            java.lang.String value) {
+          java.util.Objects.requireNonNull(value);
+          fMAPLLGNPEG_ = value;
+          bitField0_ |= 0x00020000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string FMAPLLGNPEG = 526;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearFMAPLLGNPEG() {
+          fMAPLLGNPEG_ = getDefaultInstance().getFMAPLLGNPEG();
+          bitField0_ = (bitField0_ & ~0x00020000);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string FMAPLLGNPEG = 526;</code>
+         * @param value The bytes for fMAPLLGNPEG to set.
+         * @return This builder for chaining.
+         */
+        public Builder setFMAPLLGNPEGBytes(
+            com.google.protobuf.ByteString value) {
+          java.util.Objects.requireNonNull(value);
+          checkByteStringIsUtf8(value);
+          fMAPLLGNPEG_ = value;
+          bitField0_ |= 0x00020000;
+          onChanged();
+          return this;
+        }
+
+        private int aGNHIPDHCFK_ ;
+        /**
+         * <code>uint32 AGNHIPDHCFK = 621;</code>
+         * @return The aGNHIPDHCFK.
+         */
+        @java.lang.Override
+        public int getAGNHIPDHCFK() {
+          return aGNHIPDHCFK_;
+        }
+        /**
+         * <code>uint32 AGNHIPDHCFK = 621;</code>
+         * @param value The aGNHIPDHCFK to set.
+         * @return This builder for chaining.
+         */
+        public Builder setAGNHIPDHCFK(int value) {
+
+          aGNHIPDHCFK_ = value;
+          bitField0_ |= 0x00040000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 AGNHIPDHCFK = 621;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearAGNHIPDHCFK() {
+          bitField0_ = (bitField0_ & ~0x00040000);
+          aGNHIPDHCFK_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object eBIOLKDKFPA_ = "";
+        /**
+         * <code>string EBIOLKDKFPA = 807;</code>
+         * @return The eBIOLKDKFPA.
+         */
+        public java.lang.String getEBIOLKDKFPA() {
+          java.lang.Object ref = eBIOLKDKFPA_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            eBIOLKDKFPA_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string EBIOLKDKFPA = 807;</code>
+         * @return The bytes for eBIOLKDKFPA.
+         */
+        public com.google.protobuf.ByteString
+            getEBIOLKDKFPABytes() {
+          java.lang.Object ref = eBIOLKDKFPA_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            eBIOLKDKFPA_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string EBIOLKDKFPA = 807;</code>
+         * @param value The eBIOLKDKFPA to set.
+         * @return This builder for chaining.
+         */
+        public Builder setEBIOLKDKFPA(
+            java.lang.String value) {
+          java.util.Objects.requireNonNull(value);
+          eBIOLKDKFPA_ = value;
+          bitField0_ |= 0x00080000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string EBIOLKDKFPA = 807;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearEBIOLKDKFPA() {
+          eBIOLKDKFPA_ = getDefaultInstance().getEBIOLKDKFPA();
+          bitField0_ = (bitField0_ & ~0x00080000);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string EBIOLKDKFPA = 807;</code>
+         * @param value The bytes for eBIOLKDKFPA to set.
+         * @return This builder for chaining.
+         */
+        public Builder setEBIOLKDKFPABytes(
+            com.google.protobuf.ByteString value) {
+          java.util.Objects.requireNonNull(value);
+          checkByteStringIsUtf8(value);
+          eBIOLKDKFPA_ = value;
+          bitField0_ |= 0x00080000;
+          onChanged();
+          return this;
+        }
+
+        private int bEAEFOOMDPP_ ;
+        /**
+         * <code>uint32 BEAEFOOMDPP = 901;</code>
+         * @return The bEAEFOOMDPP.
+         */
+        @java.lang.Override
+        public int getBEAEFOOMDPP() {
+          return bEAEFOOMDPP_;
+        }
+        /**
+         * <code>uint32 BEAEFOOMDPP = 901;</code>
+         * @param value The bEAEFOOMDPP to set.
+         * @return This builder for chaining.
+         */
+        public Builder setBEAEFOOMDPP(int value) {
+
+          bEAEFOOMDPP_ = value;
+          bitField0_ |= 0x00100000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 BEAEFOOMDPP = 901;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearBEAEFOOMDPP() {
+          bitField0_ = (bitField0_ & ~0x00100000);
+          bEAEFOOMDPP_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object lACPEKGIBDE_ = "";
+        /**
+         * <code>string LACPEKGIBDE = 1105;</code>
+         * @return The lACPEKGIBDE.
+         */
+        public java.lang.String getLACPEKGIBDE() {
+          java.lang.Object ref = lACPEKGIBDE_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            lACPEKGIBDE_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string LACPEKGIBDE = 1105;</code>
+         * @return The bytes for lACPEKGIBDE.
+         */
+        public com.google.protobuf.ByteString
+            getLACPEKGIBDEBytes() {
+          java.lang.Object ref = lACPEKGIBDE_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            lACPEKGIBDE_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string LACPEKGIBDE = 1105;</code>
+         * @param value The lACPEKGIBDE to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLACPEKGIBDE(
+            java.lang.String value) {
+          java.util.Objects.requireNonNull(value);
+          lACPEKGIBDE_ = value;
+          bitField0_ |= 0x00200000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string LACPEKGIBDE = 1105;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLACPEKGIBDE() {
+          lACPEKGIBDE_ = getDefaultInstance().getLACPEKGIBDE();
+          bitField0_ = (bitField0_ & ~0x00200000);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string LACPEKGIBDE = 1105;</code>
+         * @param value The bytes for lACPEKGIBDE to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLACPEKGIBDEBytes(
+            com.google.protobuf.ByteString value) {
+          java.util.Objects.requireNonNull(value);
+          checkByteStringIsUtf8(value);
+          lACPEKGIBDE_ = value;
+          bitField0_ |= 0x00200000;
+          onChanged();
+          return this;
+        }
+
+        private int gCBMCALPKIM_ ;
+        /**
+         * <code>uint32 GCBMCALPKIM = 1728;</code>
+         * @return The gCBMCALPKIM.
+         */
+        @java.lang.Override
+        public int getGCBMCALPKIM() {
+          return gCBMCALPKIM_;
+        }
+        /**
+         * <code>uint32 GCBMCALPKIM = 1728;</code>
+         * @param value The gCBMCALPKIM to set.
+         * @return This builder for chaining.
+         */
+        public Builder setGCBMCALPKIM(int value) {
+
+          gCBMCALPKIM_ = value;
+          bitField0_ |= 0x00400000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 GCBMCALPKIM = 1728;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearGCBMCALPKIM() {
+          bitField0_ = (bitField0_ & ~0x00400000);
+          gCBMCALPKIM_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private java.lang.Object mFDIIPCDOBI_ = "";
+        /**
+         * <code>string MFDIIPCDOBI = 1842;</code>
+         * @return The mFDIIPCDOBI.
+         */
+        public java.lang.String getMFDIIPCDOBI() {
+          java.lang.Object ref = mFDIIPCDOBI_;
+          if (!(ref instanceof java.lang.String)) {
+            com.google.protobuf.ByteString bs =
+                (com.google.protobuf.ByteString) ref;
+            java.lang.String s = bs.toStringUtf8();
+            mFDIIPCDOBI_ = s;
+            return s;
+          } else {
+            return (java.lang.String) ref;
+          }
+        }
+        /**
+         * <code>string MFDIIPCDOBI = 1842;</code>
+         * @return The bytes for mFDIIPCDOBI.
+         */
+        public com.google.protobuf.ByteString
+            getMFDIIPCDOBIBytes() {
+          java.lang.Object ref = mFDIIPCDOBI_;
+          if (ref instanceof String) {
+            com.google.protobuf.ByteString b = 
+                com.google.protobuf.ByteString.copyFromUtf8(
+                    (java.lang.String) ref);
+            mFDIIPCDOBI_ = b;
+            return b;
+          } else {
+            return (com.google.protobuf.ByteString) ref;
+          }
+        }
+        /**
+         * <code>string MFDIIPCDOBI = 1842;</code>
+         * @param value The mFDIIPCDOBI to set.
+         * @return This builder for chaining.
+         */
+        public Builder setMFDIIPCDOBI(
+            java.lang.String value) {
+          java.util.Objects.requireNonNull(value);
+          mFDIIPCDOBI_ = value;
+          bitField0_ |= 0x00800000;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string MFDIIPCDOBI = 1842;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearMFDIIPCDOBI() {
+          mFDIIPCDOBI_ = getDefaultInstance().getMFDIIPCDOBI();
+          bitField0_ = (bitField0_ & ~0x00800000);
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>string MFDIIPCDOBI = 1842;</code>
+         * @param value The bytes for mFDIIPCDOBI to set.
+         * @return This builder for chaining.
+         */
+        public Builder setMFDIIPCDOBIBytes(
+            com.google.protobuf.ByteString value) {
+          java.util.Objects.requireNonNull(value);
+          checkByteStringIsUtf8(value);
+          mFDIIPCDOBI_ = value;
+          bitField0_ |= 0x00800000;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_GetBeyondGachaInfoRsp.BeyondGachaInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_GetBeyondGachaInfoRsp.BeyondGachaInfoEntry)
+      private static final emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<BeyondGachaInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<BeyondGachaInfoEntry>() {
+        @java.lang.Override
+        public BeyondGachaInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<BeyondGachaInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<BeyondGachaInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     private int bitField0_;
-    public static final int VERIFY_CODE_FIELD_NUMBER = 3;
-    private int verifyCode_ = 0;
-    /**
-     * <code>uint32 verify_code = 3;</code>
-     * @return The verifyCode.
-     */
-    @java.lang.Override
-    public int getVerifyCode() {
-      return verifyCode_;
-    }
-
-    public static final int IS_UNDER_MINORS_RESTRICT_FIELD_NUMBER = 6;
-    private boolean isUnderMinorsRestrict_ = false;
-    /**
-     * <code>bool is_under_minors_restrict = 6;</code>
-     * @return The isUnderMinorsRestrict.
-     */
-    @java.lang.Override
-    public boolean getIsUnderMinorsRestrict() {
-      return isUnderMinorsRestrict_;
-    }
-
-    public static final int IS_UNDER_GENERAL_RESTRICT_FIELD_NUMBER = 11;
-    private boolean isUnderGeneralRestrict_ = false;
-    /**
-     * <code>bool is_under_general_restrict = 11;</code>
-     * @return The isUnderGeneralRestrict.
-     */
-    @java.lang.Override
-    public boolean getIsUnderGeneralRestrict() {
-      return isUnderGeneralRestrict_;
-    }
-
-    public static final int GACHA_TYPE_STATE_FIELD_NUMBER = 13;
+    public static final int GACHA_TYPE_STATE_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState gachaTypeState_;
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      * @return Whether the gachaTypeState field is set.
      */
     @java.lang.Override
@@ -185,7 +3749,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      * @return The gachaTypeState.
      */
     @java.lang.Override
@@ -193,17 +3757,58 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return gachaTypeState_ == null ? emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.getDefaultInstance() : gachaTypeState_;
     }
     /**
-     * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+     * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder getGachaTypeStateOrBuilder() {
       return gachaTypeState_ == null ? emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.getDefaultInstance() : gachaTypeState_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int _BEYOND_GACHA_INFO_LIST_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry> BeyondGachaInfoList_;
+    /**
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry> getBeyondGachaInfoListList() {
+      return BeyondGachaInfoList_;
+    }
+    /**
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder> 
+        getBeyondGachaInfoListOrBuilderList() {
+      return BeyondGachaInfoList_;
+    }
+    /**
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    @java.lang.Override
+    public int getBeyondGachaInfoListCount() {
+      return BeyondGachaInfoList_.size();
+    }
+    /**
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry getBeyondGachaInfoList(int index) {
+      return BeyondGachaInfoList_.get(index);
+    }
+    /**
+     * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder getBeyondGachaInfoListOrBuilder(
+        int index) {
+      return BeyondGachaInfoList_.get(index);
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -211,45 +3816,37 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       return retcode_;
     }
 
-    public static final int _BEYOND_GACHA_INFO_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> BeyondGachaInfoList_;
+    public static final int VERIFY_CODE_FIELD_NUMBER = 10;
+    private int verifyCode_ = 0;
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>uint32 verify_code = 10;</code>
+     * @return The verifyCode.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> getBeyondGachaInfoListList() {
-      return BeyondGachaInfoList_;
+    public int getVerifyCode() {
+      return verifyCode_;
     }
+
+    public static final int EFKFJHLMKLG_FIELD_NUMBER = 11;
+    private boolean eFKFJHLMKLG_ = false;
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>bool EFKFJHLMKLG = 11;</code>
+     * @return The eFKFJHLMKLG.
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder> 
-        getBeyondGachaInfoListOrBuilderList() {
-      return BeyondGachaInfoList_;
+    public boolean getEFKFJHLMKLG() {
+      return eFKFJHLMKLG_;
     }
+
+    public static final int CFBBFNGADFC_FIELD_NUMBER = 14;
+    private boolean cFBBFNGADFC_ = false;
     /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+     * <code>bool CFBBFNGADFC = 14;</code>
+     * @return The cFBBFNGADFC.
      */
     @java.lang.Override
-    public int getBeyondGachaInfoListCount() {
-      return BeyondGachaInfoList_.size();
-    }
-    /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo getBeyondGachaInfoList(int index) {
-      return BeyondGachaInfoList_.get(index);
-    }
-    /**
-     * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder getBeyondGachaInfoListOrBuilder(
-        int index) {
-      return BeyondGachaInfoList_.get(index);
+    public boolean getCFBBFNGADFC() {
+      return cFBBFNGADFC_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -266,47 +3863,31 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (verifyCode_ != 0) {
-        output.writeUInt32(3, verifyCode_);
-      }
-      if (isUnderMinorsRestrict_ != false) {
-        output.writeBool(6, isUnderMinorsRestrict_);
-      }
-      if (isUnderGeneralRestrict_ != false) {
-        output.writeBool(11, isUnderGeneralRestrict_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getGachaTypeState());
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeMessage(2, getGachaTypeState());
       }
       for (int i = 0; i < BeyondGachaInfoList_.size(); i++) {
-        output.writeMessage(15, BeyondGachaInfoList_.get(i));
+        output.writeMessage(5, BeyondGachaInfoList_.get(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(9, retcode_);
+      }
+      if (verifyCode_ != 0) {
+        output.writeUInt32(10, verifyCode_);
+      }
+      if (eFKFJHLMKLG_ != false) {
+        output.writeBool(11, eFKFJHLMKLG_);
+      }
+      if (cFBBFNGADFC_ != false) {
+        output.writeBool(14, cFBBFNGADFC_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (verifyCode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, verifyCode_);
-      }
-      if (isUnderMinorsRestrict_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isUnderMinorsRestrict_);
-      }
-      if (isUnderGeneralRestrict_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, isUnderGeneralRestrict_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getGachaTypeState());
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeMessageSize(2, getGachaTypeState());
       }
 
           {
@@ -317,6 +3898,22 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
             }
             size += 1 * count;
           }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(9, retcode_);
+      }
+      if (verifyCode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, verifyCode_);
+      }
+      if (eFKFJHLMKLG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, eFKFJHLMKLG_);
+      }
+      if (cFBBFNGADFC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, cFBBFNGADFC_);
+      }
       return size;
     }
     @java.lang.Override
@@ -341,21 +3938,21 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp other = (emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp) obj;
 
-      if (getVerifyCode()
-          != other.getVerifyCode()) return false;
-      if (getIsUnderMinorsRestrict()
-          != other.getIsUnderMinorsRestrict()) return false;
-      if (getIsUnderGeneralRestrict()
-          != other.getIsUnderGeneralRestrict()) return false;
       if (hasGachaTypeState() != other.hasGachaTypeState()) return false;
       if (hasGachaTypeState()) {
         if (!getGachaTypeState()
             .equals(other.getGachaTypeState())) return false;
       }
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (!getBeyondGachaInfoListList()
           .equals(other.getBeyondGachaInfoListList())) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (getVerifyCode()
+          != other.getVerifyCode()) return false;
+      if (getEFKFJHLMKLG()
+          != other.getEFKFJHLMKLG()) return false;
+      if (getCFBBFNGADFC()
+          != other.getCFBBFNGADFC()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -367,24 +3964,24 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + VERIFY_CODE_FIELD_NUMBER;
-      hash = (53 * hash) + getVerifyCode();
-      hash = (37 * hash) + IS_UNDER_MINORS_RESTRICT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsUnderMinorsRestrict());
-      hash = (37 * hash) + IS_UNDER_GENERAL_RESTRICT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsUnderGeneralRestrict());
       if (hasGachaTypeState()) {
         hash = (37 * hash) + GACHA_TYPE_STATE_FIELD_NUMBER;
         hash = (53 * hash) + getGachaTypeState().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       if (getBeyondGachaInfoListCount() > 0) {
         hash = (37 * hash) + _BEYOND_GACHA_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getBeyondGachaInfoListList().hashCode();
       }
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + VERIFY_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getVerifyCode();
+      hash = (37 * hash) + EFKFJHLMKLG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getEFKFJHLMKLG());
+      hash = (37 * hash) + CFBBFNGADFC_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getCFBBFNGADFC());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -484,7 +4081,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
     }
     /**
      * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
+     * CmdId: 72
      * </pre>
      *
      * Protobuf type {@code _GetBeyondGachaInfoRsp}
@@ -527,22 +4124,22 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        verifyCode_ = 0;
-        isUnderMinorsRestrict_ = false;
-        isUnderGeneralRestrict_ = false;
         gachaTypeState_ = null;
         if (gachaTypeStateBuilder_ != null) {
           gachaTypeStateBuilder_.dispose();
           gachaTypeStateBuilder_ = null;
         }
-        retcode_ = 0;
         if (BeyondGachaInfoListBuilder_ == null) {
           BeyondGachaInfoList_ = java.util.Collections.emptyList();
         } else {
           BeyondGachaInfoList_ = null;
           BeyondGachaInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        verifyCode_ = 0;
+        eFKFJHLMKLG_ = false;
+        cFBBFNGADFC_ = false;
         return this;
       }
 
@@ -577,9 +4174,9 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp result) {
         if (BeyondGachaInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             BeyondGachaInfoList_ = java.util.Collections.unmodifiableList(BeyondGachaInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000020);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.BeyondGachaInfoList_ = BeyondGachaInfoList_;
         } else {
@@ -589,24 +4186,24 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
 
       private void buildPartial0(emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.verifyCode_ = verifyCode_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isUnderMinorsRestrict_ = isUnderMinorsRestrict_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isUnderGeneralRestrict_ = isUnderGeneralRestrict_;
-        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.gachaTypeState_ = gachaTypeStateBuilder_ == null
               ? gachaTypeState_
               : gachaTypeStateBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.retcode_ = retcode_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.verifyCode_ = verifyCode_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.eFKFJHLMKLG_ = eFKFJHLMKLG_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.cFBBFNGADFC_ = cFBBFNGADFC_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -623,26 +4220,14 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp other) {
         if (other == emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.getDefaultInstance()) return this;
-        if (other.getVerifyCode() != 0) {
-          setVerifyCode(other.getVerifyCode());
-        }
-        if (other.getIsUnderMinorsRestrict() != false) {
-          setIsUnderMinorsRestrict(other.getIsUnderMinorsRestrict());
-        }
-        if (other.getIsUnderGeneralRestrict() != false) {
-          setIsUnderGeneralRestrict(other.getIsUnderGeneralRestrict());
-        }
         if (other.hasGachaTypeState()) {
           mergeGachaTypeState(other.getGachaTypeState());
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         if (BeyondGachaInfoListBuilder_ == null) {
           if (!other.BeyondGachaInfoList_.isEmpty()) {
             if (BeyondGachaInfoList_.isEmpty()) {
               BeyondGachaInfoList_ = other.BeyondGachaInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureBeyondGachaInfoListIsMutable();
               BeyondGachaInfoList_.addAll(other.BeyondGachaInfoList_);
@@ -655,7 +4240,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
               BeyondGachaInfoListBuilder_.dispose();
               BeyondGachaInfoListBuilder_ = null;
               BeyondGachaInfoList_ = other.BeyondGachaInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000002);
               BeyondGachaInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetBeyondGachaInfoListFieldBuilder() : null;
@@ -663,6 +4248,18 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
               BeyondGachaInfoListBuilder_.addAllMessages(other.BeyondGachaInfoList_);
             }
           }
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        if (other.getVerifyCode() != 0) {
+          setVerifyCode(other.getVerifyCode());
+        }
+        if (other.getEFKFJHLMKLG() != false) {
+          setEFKFJHLMKLG(other.getEFKFJHLMKLG());
+        }
+        if (other.getCFBBFNGADFC() != false) {
+          setCFBBFNGADFC(other.getCFBBFNGADFC());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -688,37 +4285,17 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 24: {
-                verifyCode_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 48: {
-                isUnderMinorsRestrict_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 88: {
-                isUnderGeneralRestrict_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 88
-              case 106: {
+              case 18: {
                 input.readMessage(
                     internalGetGachaTypeStateFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 106
-              case 112: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 112
-              case 122: {
-                emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo m =
+              } // case 18
+              case 42: {
+                emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.parser(),
+                        emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.parser(),
                         extensionRegistry);
                 if (BeyondGachaInfoListBuilder_ == null) {
                   ensureBeyondGachaInfoListIsMutable();
@@ -727,7 +4304,27 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
                   BeyondGachaInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 42
+              case 72: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 72
+              case 80: {
+                verifyCode_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 80
+              case 88: {
+                eFKFJHLMKLG_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 88
+              case 112: {
+                cFBBFNGADFC_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -745,114 +4342,18 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private int verifyCode_ ;
-      /**
-       * <code>uint32 verify_code = 3;</code>
-       * @return The verifyCode.
-       */
-      @java.lang.Override
-      public int getVerifyCode() {
-        return verifyCode_;
-      }
-      /**
-       * <code>uint32 verify_code = 3;</code>
-       * @param value The verifyCode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setVerifyCode(int value) {
-
-        verifyCode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 verify_code = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearVerifyCode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        verifyCode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isUnderMinorsRestrict_ ;
-      /**
-       * <code>bool is_under_minors_restrict = 6;</code>
-       * @return The isUnderMinorsRestrict.
-       */
-      @java.lang.Override
-      public boolean getIsUnderMinorsRestrict() {
-        return isUnderMinorsRestrict_;
-      }
-      /**
-       * <code>bool is_under_minors_restrict = 6;</code>
-       * @param value The isUnderMinorsRestrict to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsUnderMinorsRestrict(boolean value) {
-
-        isUnderMinorsRestrict_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_under_minors_restrict = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsUnderMinorsRestrict() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isUnderMinorsRestrict_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isUnderGeneralRestrict_ ;
-      /**
-       * <code>bool is_under_general_restrict = 11;</code>
-       * @return The isUnderGeneralRestrict.
-       */
-      @java.lang.Override
-      public boolean getIsUnderGeneralRestrict() {
-        return isUnderGeneralRestrict_;
-      }
-      /**
-       * <code>bool is_under_general_restrict = 11;</code>
-       * @param value The isUnderGeneralRestrict to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsUnderGeneralRestrict(boolean value) {
-
-        isUnderGeneralRestrict_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_under_general_restrict = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsUnderGeneralRestrict() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isUnderGeneralRestrict_ = false;
-        onChanged();
-        return this;
-      }
-
       private emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState gachaTypeState_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder> gachaTypeStateBuilder_;
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        * @return Whether the gachaTypeState field is set.
        */
       public boolean hasGachaTypeState() {
-        return ((bitField0_ & 0x00000008) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        * @return The gachaTypeState.
        */
       public emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState getGachaTypeState() {
@@ -863,7 +4364,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public Builder setGachaTypeState(emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState value) {
         if (gachaTypeStateBuilder_ == null) {
@@ -872,12 +4373,12 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         } else {
           gachaTypeStateBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public Builder setGachaTypeState(
           emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder builderForValue) {
@@ -886,16 +4387,16 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         } else {
           gachaTypeStateBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public Builder mergeGachaTypeState(emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState value) {
         if (gachaTypeStateBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             gachaTypeState_ != null &&
             gachaTypeState_ != emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.getDefaultInstance()) {
             getGachaTypeStateBuilder().mergeFrom(value);
@@ -906,16 +4407,16 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
           gachaTypeStateBuilder_.mergeFrom(value);
         }
         if (gachaTypeState_ != null) {
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public Builder clearGachaTypeState() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000001);
         gachaTypeState_ = null;
         if (gachaTypeStateBuilder_ != null) {
           gachaTypeStateBuilder_.dispose();
@@ -925,15 +4426,15 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder getGachaTypeStateBuilder() {
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetGachaTypeStateFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder getGachaTypeStateOrBuilder() {
         if (gachaTypeStateBuilder_ != null) {
@@ -944,7 +4445,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.BeyondGachaTypeState gacha_type_state = 13;</code>
+       * <code>.BeyondGachaTypeState gacha_type_state = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState.Builder, emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeStateOrBuilder> 
@@ -960,54 +4461,22 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return gachaTypeStateBuilder_;
       }
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> BeyondGachaInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry> BeyondGachaInfoList_ =
         java.util.Collections.emptyList();
       private void ensureBeyondGachaInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000020) != 0)) {
-          BeyondGachaInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo>(BeyondGachaInfoList_);
-          bitField0_ |= 0x00000020;
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          BeyondGachaInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry>(BeyondGachaInfoList_);
+          bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder> BeyondGachaInfoListBuilder_;
+          emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder> BeyondGachaInfoListBuilder_;
 
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> getBeyondGachaInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry> getBeyondGachaInfoListList() {
         if (BeyondGachaInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(BeyondGachaInfoList_);
         } else {
@@ -1015,7 +4484,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
       public int getBeyondGachaInfoListCount() {
         if (BeyondGachaInfoListBuilder_ == null) {
@@ -1025,9 +4494,9 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
-      public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo getBeyondGachaInfoList(int index) {
+      public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry getBeyondGachaInfoList(int index) {
         if (BeyondGachaInfoListBuilder_ == null) {
           return BeyondGachaInfoList_.get(index);
         } else {
@@ -1035,10 +4504,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
       public Builder setBeyondGachaInfoList(
-          int index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo value) {
+          int index, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry value) {
         if (BeyondGachaInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureBeyondGachaInfoListIsMutable();
@@ -1050,10 +4519,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
       public Builder setBeyondGachaInfoList(
-          int index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder builderForValue) {
         if (BeyondGachaInfoListBuilder_ == null) {
           ensureBeyondGachaInfoListIsMutable();
           BeyondGachaInfoList_.set(index, builderForValue.build());
@@ -1064,9 +4533,9 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
-      public Builder addBeyondGachaInfoList(emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo value) {
+      public Builder addBeyondGachaInfoList(emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry value) {
         if (BeyondGachaInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureBeyondGachaInfoListIsMutable();
@@ -1078,10 +4547,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
       public Builder addBeyondGachaInfoList(
-          int index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo value) {
+          int index, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry value) {
         if (BeyondGachaInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureBeyondGachaInfoListIsMutable();
@@ -1093,10 +4562,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
       public Builder addBeyondGachaInfoList(
-          emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder builderForValue) {
+          emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder builderForValue) {
         if (BeyondGachaInfoListBuilder_ == null) {
           ensureBeyondGachaInfoListIsMutable();
           BeyondGachaInfoList_.add(builderForValue.build());
@@ -1107,10 +4576,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
       public Builder addBeyondGachaInfoList(
-          int index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder builderForValue) {
         if (BeyondGachaInfoListBuilder_ == null) {
           ensureBeyondGachaInfoListIsMutable();
           BeyondGachaInfoList_.add(index, builderForValue.build());
@@ -1121,10 +4590,10 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
       public Builder addAllBeyondGachaInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry> values) {
         if (BeyondGachaInfoListBuilder_ == null) {
           ensureBeyondGachaInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -1136,12 +4605,12 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
       public Builder clearBeyondGachaInfoList() {
         if (BeyondGachaInfoListBuilder_ == null) {
           BeyondGachaInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000020);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           BeyondGachaInfoListBuilder_.clear();
@@ -1149,7 +4618,7 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
       public Builder removeBeyondGachaInfoList(int index) {
         if (BeyondGachaInfoListBuilder_ == null) {
@@ -1162,16 +4631,16 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
-      public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder getBeyondGachaInfoListBuilder(
+      public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder getBeyondGachaInfoListBuilder(
           int index) {
         return internalGetBeyondGachaInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
-      public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder getBeyondGachaInfoListOrBuilder(
+      public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder getBeyondGachaInfoListOrBuilder(
           int index) {
         if (BeyondGachaInfoListBuilder_ == null) {
           return BeyondGachaInfoList_.get(index);  } else {
@@ -1179,9 +4648,9 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder> 
            getBeyondGachaInfoListOrBuilderList() {
         if (BeyondGachaInfoListBuilder_ != null) {
           return BeyondGachaInfoListBuilder_.getMessageOrBuilderList();
@@ -1190,40 +4659,168 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
-      public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder addBeyondGachaInfoListBuilder() {
+      public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder addBeyondGachaInfoListBuilder() {
         return internalGetBeyondGachaInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.getDefaultInstance());
+            emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
-      public emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder addBeyondGachaInfoListBuilder(
+      public emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder addBeyondGachaInfoListBuilder(
           int index) {
         return internalGetBeyondGachaInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.getDefaultInstance());
+            index, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaInfo _beyond_gacha_info_list = 15;</code>
+       * <code>repeated ._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry _beyond_gacha_info_list = 5;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder> 
            getBeyondGachaInfoListBuilderList() {
         return internalGetBeyondGachaInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder> 
+          emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder> 
           internalGetBeyondGachaInfoListFieldBuilder() {
         if (BeyondGachaInfoListBuilder_ == null) {
           BeyondGachaInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo.Builder, emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfoOrBuilder>(
+              emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry.Builder, emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntryOrBuilder>(
                   BeyondGachaInfoList_,
-                  ((bitField0_ & 0x00000020) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           BeyondGachaInfoList_ = null;
         }
         return BeyondGachaInfoListBuilder_;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 9;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 9;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int verifyCode_ ;
+      /**
+       * <code>uint32 verify_code = 10;</code>
+       * @return The verifyCode.
+       */
+      @java.lang.Override
+      public int getVerifyCode() {
+        return verifyCode_;
+      }
+      /**
+       * <code>uint32 verify_code = 10;</code>
+       * @param value The verifyCode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setVerifyCode(int value) {
+
+        verifyCode_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 verify_code = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearVerifyCode() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        verifyCode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean eFKFJHLMKLG_ ;
+      /**
+       * <code>bool EFKFJHLMKLG = 11;</code>
+       * @return The eFKFJHLMKLG.
+       */
+      @java.lang.Override
+      public boolean getEFKFJHLMKLG() {
+        return eFKFJHLMKLG_;
+      }
+      /**
+       * <code>bool EFKFJHLMKLG = 11;</code>
+       * @param value The eFKFJHLMKLG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEFKFJHLMKLG(boolean value) {
+
+        eFKFJHLMKLG_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool EFKFJHLMKLG = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEFKFJHLMKLG() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        eFKFJHLMKLG_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean cFBBFNGADFC_ ;
+      /**
+       * <code>bool CFBBFNGADFC = 14;</code>
+       * @return The cFBBFNGADFC.
+       */
+      @java.lang.Override
+      public boolean getCFBBFNGADFC() {
+        return cFBBFNGADFC_;
+      }
+      /**
+       * <code>bool CFBBFNGADFC = 14;</code>
+       * @param value The cFBBFNGADFC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCFBBFNGADFC(boolean value) {
+
+        cFBBFNGADFC_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool CFBBFNGADFC = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCFBBFNGADFC() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        cFBBFNGADFC_ = false;
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:_GetBeyondGachaInfoRsp)
@@ -1282,6 +4879,11 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__GetBeyondGachaInfoRsp_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1291,31 +4893,58 @@ public final class GetBeyondGachaInfoRsp extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_GetBeyondGachaInfoRsp.proto\032\032BeyondGa" +
-      "chaTypeState.proto\032\026_BeyondGachaInfo.pro" +
-      "to\"\350\001\n\026_GetBeyondGachaInfoRsp\022\023\n\013verify_" +
-      "code\030\003 \001(\r\022 \n\030is_under_minors_restrict\030\006" +
-      " \001(\010\022!\n\031is_under_general_restrict\030\013 \001(\010\022" +
-      "/\n\020gacha_type_state\030\r \001(\0132\025.BeyondGachaT" +
-      "ypeState\022\017\n\007retcode\030\016 \001(\005\0222\n\027_beyond_gac" +
-      "ha_info_list\030\017 \003(\0132\021._BeyondGachaInfoB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\034_GetBeyondGachaInfoRsp.proto\032\021AGGPLGEJ" +
+      "KDD.proto\032\032BeyondGachaTypeState.proto\032\031B" +
+      "eyondGachaWishInfo.proto\032\030_BeyondGachaUp" +
+      "Info.proto\"\333\006\n\026_GetBeyondGachaInfoRsp\022/\n" +
+      "\020gacha_type_state\030\002 \001(\0132\025.BeyondGachaTyp" +
+      "eState\022M\n\027_beyond_gacha_info_list\030\005 \003(\0132" +
+      ",._GetBeyondGachaInfoRsp.BeyondGachaInfo" +
+      "Entry\022\017\n\007retcode\030\t \001(\005\022\023\n\013verify_code\030\n " +
+      "\001(\r\022\023\n\013EFKFJHLMKLG\030\013 \001(\010\022\023\n\013CFBBFNGADFC\030" +
+      "\016 \001(\010\032\360\004\n\024BeyondGachaInfoEntry\022\023\n\013IBBFIP" +
+      "ONDLB\030\001 \001(\r\022\022\n\npreview_id\030\002 \001(\r\022\031\n\021daily" +
+      "_gacha_times\030\003 \001(\r\022\023\n\013CAMKOBLMHNI\030\004 \001(\r\022" +
+      "\023\n\013KPHBODGJFBH\030\005 \001(\r\022\025\n\rcost_item_num\030\006 " +
+      "\001(\r\022)\n\013IGHBDNFEPHP\030\007 \001(\0132\024.BeyondGachaWi" +
+      "shInfo\022!\n\013BJJCPMOMJKD\030\010 \003(\0132\014.AGGPLGEJKD" +
+      "D\022\023\n\013schedule_id\030\t \001(\r\022\024\n\014cost_item_id\030\n" +
+      " \001(\r\022(\n\013LFABGJJKJLO\030\013 \003(\0132\023._BeyondGacha" +
+      "UpInfo\022(\n\013BFNODDNDGCH\030\014 \003(\0132\023._BeyondGac" +
+      "haUpInfo\022\032\n\022_beyond_gacha_type\030\r \001(\r\022\020\n\010" +
+      "end_time\030\016 \001(\r\022\022\n\nbegin_time\030\017 \001(\r\022\024\n\013KK" +
+      "NOHJJDFJM\030\352\001 \001(\t\022\024\n\013LFCBAFGPIGP\030\246\002 \001(\t\022\024" +
+      "\n\013FMAPLLGNPEG\030\216\004 \001(\t\022\024\n\013AGNHIPDHCFK\030\355\004 \001" +
+      "(\r\022\024\n\013EBIOLKDKFPA\030\247\006 \001(\t\022\024\n\013BEAEFOOMDPP\030" +
+      "\205\007 \001(\r\022\024\n\013LACPEKGIBDE\030\321\010 \001(\t\022\024\n\013GCBMCALP" +
+      "KIM\030\300\r \001(\r\022\024\n\013MFDIIPCDOBI\030\262\016 \001(\tB\033\n\031emu." +
+      "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.BeyondGachaInfo.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondGachaUpInfo.getDescriptor(),
         });
     internal_static__GetBeyondGachaInfoRsp_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__GetBeyondGachaInfoRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__GetBeyondGachaInfoRsp_descriptor,
-        new java.lang.String[] { "VerifyCode", "IsUnderMinorsRestrict", "IsUnderGeneralRestrict", "GachaTypeState", "Retcode", "BeyondGachaInfoList", });
+        new java.lang.String[] { "GachaTypeState", "BeyondGachaInfoList", "Retcode", "VerifyCode", "EFKFJHLMKLG", "CFBBFNGADFC", });
+    internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_descriptor =
+      internal_static__GetBeyondGachaInfoRsp_descriptor.getNestedType(0);
+    internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__GetBeyondGachaInfoRsp_BeyondGachaInfoEntry_descriptor,
+        new java.lang.String[] { "IBBFIPONDLB", "PreviewId", "DailyGachaTimes", "CAMKOBLMHNI", "KPHBODGJFBH", "CostItemNum", "IGHBDNFEPHP", "BJJCPMOMJKD", "ScheduleId", "CostItemId", "LFABGJJKJLO", "BFNODDNDGCH", "BeyondGachaType", "EndTime", "BeginTime", "KKNOHJJDFJM", "LFCBAFGPIGP", "FMAPLLGNPEG", "AGNHIPDHCFK", "EBIOLKDKFPA", "BEAEFOOMDPP", "LACPEKGIBDE", "GCBMCALPKIM", "MFDIIPCDOBI", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.AGGPLGEJKDDOuterClass.getDescriptor();
     emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.BeyondGachaInfo.getDescriptor();
+    emu.grasscutter.net.proto.BeyondGachaWishInfoOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondGachaUpInfo.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

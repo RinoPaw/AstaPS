@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondFloorListSortType {
+  BeyondFloorListSortType_UNSPECIFIED = 0;
+  BeyondFloorListSortType_HOT = 1;
+  BeyondFloorListSortType_LIKE_NUM = 2;
+  BeyondFloorListSortType_FLOOR_DESC = 3;
+  BeyondFloorListSortType_FLOOR_ASC = 4;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondCostumeSetInfo.proto";
+
+message IIHJPCMIGLN {
+  uint32 avatar_id = 1;
+  repeated _BeyondCostumeSetInfo KGFDLBFHBII = 2;
+}

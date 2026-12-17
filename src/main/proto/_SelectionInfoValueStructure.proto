@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InstructionSelectionValueTypeInfo.proto";
+
+message _SelectionInfoValueStructure {
+  InstructionSelectionValueTypeInfo IDACEAMFJEI = 1;
+}

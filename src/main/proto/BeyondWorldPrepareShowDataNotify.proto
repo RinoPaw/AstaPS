@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondDungeonInfo.proto";
+import "CBMFBIOLFLD.proto";
+import "GMADGEFHHPF.proto";
+import "HJHOGHNMEKM.proto";
+import "HPMLCJAGFMP.proto";
+import "JIBNPEEAHJI.proto";
+
+// CmdId: 28876
+message BeyondWorldPrepareShowDataNotify {
+  repeated HPMLCJAGFMP LHLEHFPDLAI = 2;
+  BeyondDungeonInfo dungeon_info = 3;
+  bool BDEIAABBKNJ = 5;
+  repeated JIBNPEEAHJI BINEOLDGOBJ = 6;
+  CBMFBIOLFLD IKIHJPMEAHO = 7;
+  repeated HJHOGHNMEKM AGMGADJLACG = 8;
+  GMADGEFHHPF GNKMBIJLLLO = 13;
+  uint64 MCEHDOPIFGJ = 14;
+}

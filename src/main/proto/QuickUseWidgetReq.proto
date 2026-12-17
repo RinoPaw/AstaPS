@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "WidgetCameraInfo.proto";
+import "WidgetCreateLocationInfo.proto";
+import "WidgetCreatorInfo.proto";
+import "WidgetThunderBirdFeatherInfo.proto";
+import "_WidgetClientDetectorInfo.proto";
+import "_WidgetNewDetectorInfo.proto";
+import "_WidgetSorushInfo.proto";
+
+// CmdId: 20929
+message QuickUseWidgetReq {
+  bool _is_force_ignore_cd = 419;
+  uint32 client_sequence = 1118;
+  oneof detail {
+    WidgetCameraInfo camera_info = 164;
+    _WidgetSorushInfo sorush_info = 523;
+    WidgetThunderBirdFeatherInfo thunder_bird_feather_info = 812;
+    WidgetCreatorInfo creator_info = 1015;
+    WidgetCreateLocationInfo location_info = 1788;
+    _WidgetClientDetectorInfo client_detector_info = 13150;
+    _WidgetNewDetectorInfo new_detector_info = 18933;
+  }
+}

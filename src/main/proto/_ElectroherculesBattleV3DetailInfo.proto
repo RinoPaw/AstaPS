@@ -1,10 +1,14 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
-
-import "LBFLDOEMDHP.proto";
+option java_outer_classname = "_ElectroherculesBattleV3DetailInfoOuterClass";
 
 message _ElectroherculesBattleV3DetailInfo {
-  repeated LBFLDOEMDHP level_info_list = 9;
-  repeated uint32 open_stage_list = 2;
+  message LevelInfoEntry {
+    uint32 cost_time = 11;
+    uint32 level_id = 12;
+    bool is_finished = 15;
+  }
+  repeated uint32 open_stage_list = 3;
+  repeated _ElectroherculesBattleV3DetailInfo.LevelInfoEntry level_info_list = 8;
 }

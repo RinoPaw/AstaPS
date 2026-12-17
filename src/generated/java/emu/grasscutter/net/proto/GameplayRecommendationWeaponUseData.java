@@ -31,26 +31,26 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._GameplayRecommendationWeaponSourceType.Value source = 11;</code>
-     * @return The enum numeric value on the wire for source.
-     */
-    int getSourceValue();
-    /**
-     * <code>._GameplayRecommendationWeaponSourceType.Value source = 11;</code>
-     * @return The source.
-     */
-    emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value getSource();
-
-    /**
-     * <code>._GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;</code>
+     * <code>._GameplayRecommendationWeaponUsageRate _usage_rate = 6;</code>
      * @return The enum numeric value on the wire for usageRate.
      */
     int getUsageRateValue();
     /**
-     * <code>._GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;</code>
+     * <code>._GameplayRecommendationWeaponUsageRate _usage_rate = 6;</code>
      * @return The usageRate.
      */
-    emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value getUsageRate();
+    emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate getUsageRate();
+
+    /**
+     * <code>._GameplayRecommendationWeaponSourceType source = 13;</code>
+     * @return The enum numeric value on the wire for source.
+     */
+    int getSourceValue();
+    /**
+     * <code>._GameplayRecommendationWeaponSourceType source = 13;</code>
+     * @return The source.
+     */
+    emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType getSource();
 
     /**
      * <code>uint32 _use_weapon_id = 15;</code>
@@ -80,8 +80,8 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
       super(builder);
     }
     private _GameplayRecommendationWeaponUseData() {
-      source_ = 0;
       UsageRate_ = 0;
+      source_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -102,40 +102,40 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
               emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.class, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder.class);
     }
 
-    public static final int SOURCE_FIELD_NUMBER = 11;
-    private int source_ = 0;
-    /**
-     * <code>._GameplayRecommendationWeaponSourceType.Value source = 11;</code>
-     * @return The enum numeric value on the wire for source.
-     */
-    @java.lang.Override public int getSourceValue() {
-      return source_;
-    }
-    /**
-     * <code>._GameplayRecommendationWeaponSourceType.Value source = 11;</code>
-     * @return The source.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value getSource() {
-      emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value result = emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value.forNumber(source_);
-      return result == null ? emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value.UNRECOGNIZED : result;
-    }
-
-    public static final int _USAGE_RATE_FIELD_NUMBER = 13;
+    public static final int _USAGE_RATE_FIELD_NUMBER = 6;
     private int UsageRate_ = 0;
     /**
-     * <code>._GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;</code>
+     * <code>._GameplayRecommendationWeaponUsageRate _usage_rate = 6;</code>
      * @return The enum numeric value on the wire for usageRate.
      */
     @java.lang.Override public int getUsageRateValue() {
       return UsageRate_;
     }
     /**
-     * <code>._GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;</code>
+     * <code>._GameplayRecommendationWeaponUsageRate _usage_rate = 6;</code>
      * @return The usageRate.
      */
-    @java.lang.Override public emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value getUsageRate() {
-      emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value result = emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value.forNumber(UsageRate_);
-      return result == null ? emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value.UNRECOGNIZED : result;
+    @java.lang.Override public emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate getUsageRate() {
+      emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate result = emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.forNumber(UsageRate_);
+      return result == null ? emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.UNRECOGNIZED : result;
+    }
+
+    public static final int SOURCE_FIELD_NUMBER = 13;
+    private int source_ = 0;
+    /**
+     * <code>._GameplayRecommendationWeaponSourceType source = 13;</code>
+     * @return The enum numeric value on the wire for source.
+     */
+    @java.lang.Override public int getSourceValue() {
+      return source_;
+    }
+    /**
+     * <code>._GameplayRecommendationWeaponSourceType source = 13;</code>
+     * @return The source.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType getSource() {
+      emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType result = emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.forNumber(source_);
+      return result == null ? emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.UNRECOGNIZED : result;
     }
 
     public static final int _USE_WEAPON_ID_FIELD_NUMBER = 15;
@@ -163,11 +163,11 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (source_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value.None.getNumber()) {
-        output.writeEnum(11, source_);
+      if (UsageRate_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate_NONE.getNumber()) {
+        output.writeEnum(6, UsageRate_);
       }
-      if (UsageRate_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value.None.getNumber()) {
-        output.writeEnum(13, UsageRate_);
+      if (source_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType_NONE.getNumber()) {
+        output.writeEnum(13, source_);
       }
       if (UseWeaponId_ != 0) {
         output.writeUInt32(15, UseWeaponId_);
@@ -176,13 +176,13 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (source_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value.None.getNumber()) {
+      if (UsageRate_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, source_);
+          .computeEnumSize(6, UsageRate_);
       }
-      if (UsageRate_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value.None.getNumber()) {
+      if (source_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, UsageRate_);
+          .computeEnumSize(13, source_);
       }
       if (UseWeaponId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -212,8 +212,8 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
       }
       emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData other = (emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData) obj;
 
-      if (source_ != other.source_) return false;
       if (UsageRate_ != other.UsageRate_) return false;
+      if (source_ != other.source_) return false;
       if (getUseWeaponId()
           != other.getUseWeaponId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -227,10 +227,10 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SOURCE_FIELD_NUMBER;
-      hash = (53 * hash) + source_;
       hash = (37 * hash) + _USAGE_RATE_FIELD_NUMBER;
       hash = (53 * hash) + UsageRate_;
+      hash = (37 * hash) + SOURCE_FIELD_NUMBER;
+      hash = (53 * hash) + source_;
       hash = (37 * hash) + _USE_WEAPON_ID_FIELD_NUMBER;
       hash = (53 * hash) + getUseWeaponId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -364,8 +364,8 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        source_ = 0;
         UsageRate_ = 0;
+        source_ = 0;
         UseWeaponId_ = 0;
         return this;
       }
@@ -401,10 +401,10 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
       private void buildPartial0(emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.source_ = source_;
+          result.UsageRate_ = UsageRate_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.UsageRate_ = UsageRate_;
+          result.source_ = source_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.UseWeaponId_ = UseWeaponId_;
@@ -423,11 +423,11 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData other) {
         if (other == emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.getDefaultInstance()) return this;
-        if (other.source_ != 0) {
-          setSourceValue(other.getSourceValue());
-        }
         if (other.UsageRate_ != 0) {
           setUsageRateValue(other.getUsageRateValue());
+        }
+        if (other.source_ != 0) {
+          setSourceValue(other.getSourceValue());
         }
         if (other.getUseWeaponId() != 0) {
           setUseWeaponId(other.getUseWeaponId());
@@ -456,13 +456,13 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 88: {
-                source_ = input.readEnum();
+              case 48: {
+                UsageRate_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 48
               case 104: {
-                UsageRate_ = input.readEnum();
+                source_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 104
@@ -488,106 +488,106 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
       }
       private int bitField0_;
 
-      private int source_ = 0;
-      /**
-       * <code>._GameplayRecommendationWeaponSourceType.Value source = 11;</code>
-       * @return The enum numeric value on the wire for source.
-       */
-      @java.lang.Override public int getSourceValue() {
-        return source_;
-      }
-      /**
-       * <code>._GameplayRecommendationWeaponSourceType.Value source = 11;</code>
-       * @param value The enum numeric value on the wire for source to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSourceValue(int value) {
-        source_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._GameplayRecommendationWeaponSourceType.Value source = 11;</code>
-       * @return The source.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value getSource() {
-        emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value result = emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value.forNumber(source_);
-        return result == null ? emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>._GameplayRecommendationWeaponSourceType.Value source = 11;</code>
-       * @param value The source to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setSource(emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.Value value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000001;
-        source_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._GameplayRecommendationWeaponSourceType.Value source = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSource() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        source_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int UsageRate_ = 0;
       /**
-       * <code>._GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;</code>
+       * <code>._GameplayRecommendationWeaponUsageRate _usage_rate = 6;</code>
        * @return The enum numeric value on the wire for usageRate.
        */
       @java.lang.Override public int getUsageRateValue() {
         return UsageRate_;
       }
       /**
-       * <code>._GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;</code>
+       * <code>._GameplayRecommendationWeaponUsageRate _usage_rate = 6;</code>
        * @param value The enum numeric value on the wire for usageRate to set.
        * @return This builder for chaining.
        */
       public Builder setUsageRateValue(int value) {
         UsageRate_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;</code>
+       * <code>._GameplayRecommendationWeaponUsageRate _usage_rate = 6;</code>
        * @return The usageRate.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value getUsageRate() {
-        emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value result = emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value.forNumber(UsageRate_);
-        return result == null ? emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value.UNRECOGNIZED : result;
+      public emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate getUsageRate() {
+        emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate result = emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.forNumber(UsageRate_);
+        return result == null ? emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.UNRECOGNIZED : result;
       }
       /**
-       * <code>._GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;</code>
+       * <code>._GameplayRecommendationWeaponUsageRate _usage_rate = 6;</code>
        * @param value The usageRate to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setUsageRate(emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate.Value value) {
+      public Builder setUsageRate(emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate._GameplayRecommendationWeaponUsageRate value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         UsageRate_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponUsageRate.Value _usage_rate = 13;</code>
+       * <code>._GameplayRecommendationWeaponUsageRate _usage_rate = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearUsageRate() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         UsageRate_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int source_ = 0;
+      /**
+       * <code>._GameplayRecommendationWeaponSourceType source = 13;</code>
+       * @return The enum numeric value on the wire for source.
+       */
+      @java.lang.Override public int getSourceValue() {
+        return source_;
+      }
+      /**
+       * <code>._GameplayRecommendationWeaponSourceType source = 13;</code>
+       * @param value The enum numeric value on the wire for source to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSourceValue(int value) {
+        source_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._GameplayRecommendationWeaponSourceType source = 13;</code>
+       * @return The source.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType getSource() {
+        emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType result = emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.forNumber(source_);
+        return result == null ? emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>._GameplayRecommendationWeaponSourceType source = 13;</code>
+       * @param value The source to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setSource(emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType._GameplayRecommendationWeaponSourceType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        source_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._GameplayRecommendationWeaponSourceType source = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSource() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        source_ = 0;
         onChanged();
         return this;
       }
@@ -692,13 +692,12 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
       "\n*_GameplayRecommendationWeaponUseData.p" +
       "roto\032-_GameplayRecommendationWeaponSourc" +
       "eType.proto\032,_GameplayRecommendationWeap" +
-      "onUsageRate.proto\"\302\001\n$_GameplayRecommend" +
-      "ationWeaponUseData\022>\n\006source\030\013 \001(\0162.._Ga" +
-      "meplayRecommendationWeaponSourceType.Val" +
-      "ue\022B\n\013_usage_rate\030\r \001(\0162-._GameplayRecom" +
-      "mendationWeaponUsageRate.Value\022\026\n\016_use_w" +
-      "eapon_id\030\017 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "onUsageRate.proto\"\266\001\n$_GameplayRecommend" +
+      "ationWeaponUseData\022<\n\013_usage_rate\030\006 \001(\0162" +
+      "\'._GameplayRecommendationWeaponUsageRate" +
+      "\0228\n\006source\030\r \001(\0162(._GameplayRecommendati" +
+      "onWeaponSourceType\022\026\n\016_use_weapon_id\030\017 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -711,7 +710,7 @@ public final class GameplayRecommendationWeaponUseData extends com.google.protob
     internal_static__GameplayRecommendationWeaponUseData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__GameplayRecommendationWeaponUseData_descriptor,
-        new java.lang.String[] { "Source", "UsageRate", "UseWeaponId", });
+        new java.lang.String[] { "UsageRate", "Source", "UseWeaponId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GameplayRecommendationWeaponSourceType.getDescriptor();
     emu.grasscutter.net.proto.GameplayRecommendationWeaponUsageRate.getDescriptor();

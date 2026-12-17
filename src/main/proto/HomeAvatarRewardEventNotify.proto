@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "HomeAvatarRewardEventInfo.proto";
 
+// CmdId: 26918
 message HomeAvatarRewardEventNotify {
-  repeated HomeAvatarRewardEventInfo pending_list = 12;
-  HomeAvatarRewardEventInfo reward_event = 15;
-  bool is_event_trigger = 3;
+  repeated HomeAvatarRewardEventInfo pending_list = 8;
+  HomeAvatarRewardEventInfo reward_event = 12;
+  bool is_event_trigger = 14;
 }

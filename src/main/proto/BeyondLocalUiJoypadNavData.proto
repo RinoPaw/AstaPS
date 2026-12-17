@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalUiJoypadNavData {
+  int32 BPKGOMBKNHF = 501;
+  int32 LMFLKOINDJI = 502;
+  int32 NHHBLLEFEDK = 503;
+  int32 HFJFNCOHIIM = 504;
+  bool CJCNKJADPLC = 505;
+}

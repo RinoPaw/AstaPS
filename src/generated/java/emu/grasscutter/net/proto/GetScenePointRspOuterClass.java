@@ -31,123 +31,21 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
-     * @return A list containing the toBeExploreDungeonEntryList.
+     * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
+     * @return A list containing the notInteractDungeonEntryList.
      */
-    java.util.List<java.lang.Integer> getToBeExploreDungeonEntryListList();
+    java.util.List<java.lang.Integer> getNotInteractDungeonEntryListList();
     /**
-     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
-     * @return The count of toBeExploreDungeonEntryList.
+     * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
+     * @return The count of notInteractDungeonEntryList.
      */
-    int getToBeExploreDungeonEntryListCount();
+    int getNotInteractDungeonEntryListCount();
     /**
-     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
+     * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
      * @param index The index of the element to return.
-     * @return The toBeExploreDungeonEntryList at the given index.
+     * @return The notInteractDungeonEntryList at the given index.
      */
-    int getToBeExploreDungeonEntryList(int index);
-
-    /**
-     * <code>repeated uint32 locked_point_list = 14;</code>
-     * @return A list containing the lockedPointList.
-     */
-    java.util.List<java.lang.Integer> getLockedPointListList();
-    /**
-     * <code>repeated uint32 locked_point_list = 14;</code>
-     * @return The count of lockedPointList.
-     */
-    int getLockedPointListCount();
-    /**
-     * <code>repeated uint32 locked_point_list = 14;</code>
-     * @param index The index of the element to return.
-     * @return The lockedPointList at the given index.
-     */
-    int getLockedPointList(int index);
-
-    /**
-     * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-     * @return A list containing the pJFMFICCDMB.
-     */
-    java.util.List<java.lang.Integer> getPJFMFICCDMBList();
-    /**
-     * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-     * @return The count of pJFMFICCDMB.
-     */
-    int getPJFMFICCDMBCount();
-    /**
-     * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-     * @param index The index of the element to return.
-     * @return The pJFMFICCDMB at the given index.
-     */
-    int getPJFMFICCDMB(int index);
-
-    /**
-     * <code>repeated uint32 unhide_point_list = 9;</code>
-     * @return A list containing the unhidePointList.
-     */
-    java.util.List<java.lang.Integer> getUnhidePointListList();
-    /**
-     * <code>repeated uint32 unhide_point_list = 9;</code>
-     * @return The count of unhidePointList.
-     */
-    int getUnhidePointListCount();
-    /**
-     * <code>repeated uint32 unhide_point_list = 9;</code>
-     * @param index The index of the element to return.
-     * @return The unhidePointList at the given index.
-     */
-    int getUnhidePointList(int index);
-
-    /**
-     * <code>repeated uint32 unlocked_point_list = 1;</code>
-     * @return A list containing the unlockedPointList.
-     */
-    java.util.List<java.lang.Integer> getUnlockedPointListList();
-    /**
-     * <code>repeated uint32 unlocked_point_list = 1;</code>
-     * @return The count of unlockedPointList.
-     */
-    int getUnlockedPointListCount();
-    /**
-     * <code>repeated uint32 unlocked_point_list = 1;</code>
-     * @param index The index of the element to return.
-     * @return The unlockedPointList at the given index.
-     */
-    int getUnlockedPointList(int index);
-
-    /**
-     * <code>repeated uint32 hide_point_list = 4;</code>
-     * @return A list containing the hidePointList.
-     */
-    java.util.List<java.lang.Integer> getHidePointListList();
-    /**
-     * <code>repeated uint32 hide_point_list = 4;</code>
-     * @return The count of hidePointList.
-     */
-    int getHidePointListCount();
-    /**
-     * <code>repeated uint32 hide_point_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The hidePointList at the given index.
-     */
-    int getHidePointList(int index);
-
-    /**
-     * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-     * @return A list containing the lPEHNGHGPPL.
-     */
-    java.util.List<java.lang.Integer> getLPEHNGHGPPLList();
-    /**
-     * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-     * @return The count of lPEHNGHGPPL.
-     */
-    int getLPEHNGHGPPLCount();
-    /**
-     * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-     * @param index The index of the element to return.
-     * @return The lPEHNGHGPPL at the given index.
-     */
-    int getLPEHNGHGPPL(int index);
+    int getNotInteractDungeonEntryList(int index);
 
     /**
      * <code>repeated uint32 group_unlimit_point_list = 2;</code>
@@ -167,47 +65,153 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     int getGroupUnlimitPointList(int index);
 
     /**
-     * <code>repeated uint32 unlock_area_list = 11;</code>
+     * <code>repeated uint32 locked_point_list = 3;</code>
+     * @return A list containing the lockedPointList.
+     */
+    java.util.List<java.lang.Integer> getLockedPointListList();
+    /**
+     * <code>repeated uint32 locked_point_list = 3;</code>
+     * @return The count of lockedPointList.
+     */
+    int getLockedPointListCount();
+    /**
+     * <code>repeated uint32 locked_point_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The lockedPointList at the given index.
+     */
+    int getLockedPointList(int index);
+
+    /**
+     * <code>repeated uint32 hide_point_list = 4;</code>
+     * @return A list containing the hidePointList.
+     */
+    java.util.List<java.lang.Integer> getHidePointListList();
+    /**
+     * <code>repeated uint32 hide_point_list = 4;</code>
+     * @return The count of hidePointList.
+     */
+    int getHidePointListCount();
+    /**
+     * <code>repeated uint32 hide_point_list = 4;</code>
+     * @param index The index of the element to return.
+     * @return The hidePointList at the given index.
+     */
+    int getHidePointList(int index);
+
+    /**
+     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+     * @return A list containing the toBeExploreDungeonEntryList.
+     */
+    java.util.List<java.lang.Integer> getToBeExploreDungeonEntryListList();
+    /**
+     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+     * @return The count of toBeExploreDungeonEntryList.
+     */
+    int getToBeExploreDungeonEntryListCount();
+    /**
+     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+     * @param index The index of the element to return.
+     * @return The toBeExploreDungeonEntryList at the given index.
+     */
+    int getToBeExploreDungeonEntryList(int index);
+
+    /**
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>repeated uint32 unhide_point_list = 7;</code>
+     * @return A list containing the unhidePointList.
+     */
+    java.util.List<java.lang.Integer> getUnhidePointListList();
+    /**
+     * <code>repeated uint32 unhide_point_list = 7;</code>
+     * @return The count of unhidePointList.
+     */
+    int getUnhidePointListCount();
+    /**
+     * <code>repeated uint32 unhide_point_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The unhidePointList at the given index.
+     */
+    int getUnhidePointList(int index);
+
+    /**
+     * <code>bool is_relogin = 9;</code>
+     * @return The isRelogin.
+     */
+    boolean getIsRelogin();
+
+    /**
+     * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+     * @return A list containing the notExploredDungeonEntryList.
+     */
+    java.util.List<java.lang.Integer> getNotExploredDungeonEntryListList();
+    /**
+     * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+     * @return The count of notExploredDungeonEntryList.
+     */
+    int getNotExploredDungeonEntryListCount();
+    /**
+     * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+     * @param index The index of the element to return.
+     * @return The notExploredDungeonEntryList at the given index.
+     */
+    int getNotExploredDungeonEntryList(int index);
+
+    /**
+     * <code>repeated uint32 unlock_area_list = 12;</code>
      * @return A list containing the unlockAreaList.
      */
     java.util.List<java.lang.Integer> getUnlockAreaListList();
     /**
-     * <code>repeated uint32 unlock_area_list = 11;</code>
+     * <code>repeated uint32 unlock_area_list = 12;</code>
      * @return The count of unlockAreaList.
      */
     int getUnlockAreaListCount();
     /**
-     * <code>repeated uint32 unlock_area_list = 11;</code>
+     * <code>repeated uint32 unlock_area_list = 12;</code>
      * @param index The index of the element to return.
      * @return The unlockAreaList at the given index.
      */
     int getUnlockAreaList(int index);
 
     /**
-     * <code>uint32 belong_uid = 6;</code>
+     * <code>uint32 belong_uid = 13;</code>
      * @return The belongUid.
      */
     int getBelongUid();
 
     /**
-     * <code>bool is_relogin = 12;</code>
-     * @return The isRelogin.
-     */
-    boolean getIsRelogin();
-
-    /**
-     * <code>int32 retcode = 15;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 14;</code>
      * @return The sceneId.
      */
     int getSceneId();
+
+    /**
+     * <code>repeated uint32 unlocked_point_list = 15;</code>
+     * @return A list containing the unlockedPointList.
+     */
+    java.util.List<java.lang.Integer> getUnlockedPointListList();
+    /**
+     * <code>repeated uint32 unlocked_point_list = 15;</code>
+     * @return The count of unlockedPointList.
+     */
+    int getUnlockedPointListCount();
+    /**
+     * <code>repeated uint32 unlocked_point_list = 15;</code>
+     * @param index The index of the element to return.
+     * @return The unlockedPointList at the given index.
+     */
+    int getUnlockedPointList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 5429
+   * </pre>
+   *
    * Protobuf type {@code GetScenePointRsp}
    */
   public static final class GetScenePointRsp extends
@@ -229,15 +233,15 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private GetScenePointRsp() {
-      toBeExploreDungeonEntryList_ = emptyIntList();
-      lockedPointList_ = emptyIntList();
-      pJFMFICCDMB_ = emptyIntList();
-      unhidePointList_ = emptyIntList();
-      unlockedPointList_ = emptyIntList();
-      hidePointList_ = emptyIntList();
-      lPEHNGHGPPL_ = emptyIntList();
+      notInteractDungeonEntryList_ = emptyIntList();
       groupUnlimitPointList_ = emptyIntList();
+      lockedPointList_ = emptyIntList();
+      hidePointList_ = emptyIntList();
+      toBeExploreDungeonEntryList_ = emptyIntList();
+      unhidePointList_ = emptyIntList();
+      notExploredDungeonEntryList_ = emptyIntList();
       unlockAreaList_ = emptyIntList();
+      unlockedPointList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -258,215 +262,35 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.GetScenePointRspOuterClass.GetScenePointRsp.class, emu.grasscutter.net.proto.GetScenePointRspOuterClass.GetScenePointRsp.Builder.class);
     }
 
-    public static final int TO_BE_EXPLORE_DUNGEON_ENTRY_LIST_FIELD_NUMBER = 3;
+    public static final int NOT_INTERACT_DUNGEON_ENTRY_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList toBeExploreDungeonEntryList_ =
+    private com.google.protobuf.Internal.IntList notInteractDungeonEntryList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
-     * @return A list containing the toBeExploreDungeonEntryList.
+     * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
+     * @return A list containing the notInteractDungeonEntryList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getToBeExploreDungeonEntryListList() {
-      return toBeExploreDungeonEntryList_;
+        getNotInteractDungeonEntryListList() {
+      return notInteractDungeonEntryList_;
     }
     /**
-     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
-     * @return The count of toBeExploreDungeonEntryList.
+     * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
+     * @return The count of notInteractDungeonEntryList.
      */
-    public int getToBeExploreDungeonEntryListCount() {
-      return toBeExploreDungeonEntryList_.size();
+    public int getNotInteractDungeonEntryListCount() {
+      return notInteractDungeonEntryList_.size();
     }
     /**
-     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
+     * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
      * @param index The index of the element to return.
-     * @return The toBeExploreDungeonEntryList at the given index.
+     * @return The notInteractDungeonEntryList at the given index.
      */
-    public int getToBeExploreDungeonEntryList(int index) {
-      return toBeExploreDungeonEntryList_.getInt(index);
+    public int getNotInteractDungeonEntryList(int index) {
+      return notInteractDungeonEntryList_.getInt(index);
     }
-    private int toBeExploreDungeonEntryListMemoizedSerializedSize = -1;
-
-    public static final int LOCKED_POINT_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lockedPointList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 locked_point_list = 14;</code>
-     * @return A list containing the lockedPointList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getLockedPointListList() {
-      return lockedPointList_;
-    }
-    /**
-     * <code>repeated uint32 locked_point_list = 14;</code>
-     * @return The count of lockedPointList.
-     */
-    public int getLockedPointListCount() {
-      return lockedPointList_.size();
-    }
-    /**
-     * <code>repeated uint32 locked_point_list = 14;</code>
-     * @param index The index of the element to return.
-     * @return The lockedPointList at the given index.
-     */
-    public int getLockedPointList(int index) {
-      return lockedPointList_.getInt(index);
-    }
-    private int lockedPointListMemoizedSerializedSize = -1;
-
-    public static final int PJFMFICCDMB_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pJFMFICCDMB_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-     * @return A list containing the pJFMFICCDMB.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getPJFMFICCDMBList() {
-      return pJFMFICCDMB_;
-    }
-    /**
-     * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-     * @return The count of pJFMFICCDMB.
-     */
-    public int getPJFMFICCDMBCount() {
-      return pJFMFICCDMB_.size();
-    }
-    /**
-     * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-     * @param index The index of the element to return.
-     * @return The pJFMFICCDMB at the given index.
-     */
-    public int getPJFMFICCDMB(int index) {
-      return pJFMFICCDMB_.getInt(index);
-    }
-    private int pJFMFICCDMBMemoizedSerializedSize = -1;
-
-    public static final int UNHIDE_POINT_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unhidePointList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 unhide_point_list = 9;</code>
-     * @return A list containing the unhidePointList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getUnhidePointListList() {
-      return unhidePointList_;
-    }
-    /**
-     * <code>repeated uint32 unhide_point_list = 9;</code>
-     * @return The count of unhidePointList.
-     */
-    public int getUnhidePointListCount() {
-      return unhidePointList_.size();
-    }
-    /**
-     * <code>repeated uint32 unhide_point_list = 9;</code>
-     * @param index The index of the element to return.
-     * @return The unhidePointList at the given index.
-     */
-    public int getUnhidePointList(int index) {
-      return unhidePointList_.getInt(index);
-    }
-    private int unhidePointListMemoizedSerializedSize = -1;
-
-    public static final int UNLOCKED_POINT_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockedPointList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 unlocked_point_list = 1;</code>
-     * @return A list containing the unlockedPointList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getUnlockedPointListList() {
-      return unlockedPointList_;
-    }
-    /**
-     * <code>repeated uint32 unlocked_point_list = 1;</code>
-     * @return The count of unlockedPointList.
-     */
-    public int getUnlockedPointListCount() {
-      return unlockedPointList_.size();
-    }
-    /**
-     * <code>repeated uint32 unlocked_point_list = 1;</code>
-     * @param index The index of the element to return.
-     * @return The unlockedPointList at the given index.
-     */
-    public int getUnlockedPointList(int index) {
-      return unlockedPointList_.getInt(index);
-    }
-    private int unlockedPointListMemoizedSerializedSize = -1;
-
-    public static final int HIDE_POINT_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hidePointList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 hide_point_list = 4;</code>
-     * @return A list containing the hidePointList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getHidePointListList() {
-      return hidePointList_;
-    }
-    /**
-     * <code>repeated uint32 hide_point_list = 4;</code>
-     * @return The count of hidePointList.
-     */
-    public int getHidePointListCount() {
-      return hidePointList_.size();
-    }
-    /**
-     * <code>repeated uint32 hide_point_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The hidePointList at the given index.
-     */
-    public int getHidePointList(int index) {
-      return hidePointList_.getInt(index);
-    }
-    private int hidePointListMemoizedSerializedSize = -1;
-
-    public static final int LPEHNGHGPPL_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lPEHNGHGPPL_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-     * @return A list containing the lPEHNGHGPPL.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getLPEHNGHGPPLList() {
-      return lPEHNGHGPPL_;
-    }
-    /**
-     * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-     * @return The count of lPEHNGHGPPL.
-     */
-    public int getLPEHNGHGPPLCount() {
-      return lPEHNGHGPPL_.size();
-    }
-    /**
-     * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-     * @param index The index of the element to return.
-     * @return The lPEHNGHGPPL at the given index.
-     */
-    public int getLPEHNGHGPPL(int index) {
-      return lPEHNGHGPPL_.getInt(index);
-    }
-    private int lPEHNGHGPPLMemoizedSerializedSize = -1;
+    private int notInteractDungeonEntryListMemoizedSerializedSize = -1;
 
     public static final int GROUP_UNLIMIT_POINT_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
@@ -498,12 +322,184 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     }
     private int groupUnlimitPointListMemoizedSerializedSize = -1;
 
-    public static final int UNLOCK_AREA_LIST_FIELD_NUMBER = 11;
+    public static final int LOCKED_POINT_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList lockedPointList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 locked_point_list = 3;</code>
+     * @return A list containing the lockedPointList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getLockedPointListList() {
+      return lockedPointList_;
+    }
+    /**
+     * <code>repeated uint32 locked_point_list = 3;</code>
+     * @return The count of lockedPointList.
+     */
+    public int getLockedPointListCount() {
+      return lockedPointList_.size();
+    }
+    /**
+     * <code>repeated uint32 locked_point_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The lockedPointList at the given index.
+     */
+    public int getLockedPointList(int index) {
+      return lockedPointList_.getInt(index);
+    }
+    private int lockedPointListMemoizedSerializedSize = -1;
+
+    public static final int HIDE_POINT_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList hidePointList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 hide_point_list = 4;</code>
+     * @return A list containing the hidePointList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getHidePointListList() {
+      return hidePointList_;
+    }
+    /**
+     * <code>repeated uint32 hide_point_list = 4;</code>
+     * @return The count of hidePointList.
+     */
+    public int getHidePointListCount() {
+      return hidePointList_.size();
+    }
+    /**
+     * <code>repeated uint32 hide_point_list = 4;</code>
+     * @param index The index of the element to return.
+     * @return The hidePointList at the given index.
+     */
+    public int getHidePointList(int index) {
+      return hidePointList_.getInt(index);
+    }
+    private int hidePointListMemoizedSerializedSize = -1;
+
+    public static final int TO_BE_EXPLORE_DUNGEON_ENTRY_LIST_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList toBeExploreDungeonEntryList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+     * @return A list containing the toBeExploreDungeonEntryList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getToBeExploreDungeonEntryListList() {
+      return toBeExploreDungeonEntryList_;
+    }
+    /**
+     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+     * @return The count of toBeExploreDungeonEntryList.
+     */
+    public int getToBeExploreDungeonEntryListCount() {
+      return toBeExploreDungeonEntryList_.size();
+    }
+    /**
+     * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+     * @param index The index of the element to return.
+     * @return The toBeExploreDungeonEntryList at the given index.
+     */
+    public int getToBeExploreDungeonEntryList(int index) {
+      return toBeExploreDungeonEntryList_.getInt(index);
+    }
+    private int toBeExploreDungeonEntryListMemoizedSerializedSize = -1;
+
+    public static final int RETCODE_FIELD_NUMBER = 6;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int UNHIDE_POINT_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList unhidePointList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 unhide_point_list = 7;</code>
+     * @return A list containing the unhidePointList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getUnhidePointListList() {
+      return unhidePointList_;
+    }
+    /**
+     * <code>repeated uint32 unhide_point_list = 7;</code>
+     * @return The count of unhidePointList.
+     */
+    public int getUnhidePointListCount() {
+      return unhidePointList_.size();
+    }
+    /**
+     * <code>repeated uint32 unhide_point_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The unhidePointList at the given index.
+     */
+    public int getUnhidePointList(int index) {
+      return unhidePointList_.getInt(index);
+    }
+    private int unhidePointListMemoizedSerializedSize = -1;
+
+    public static final int IS_RELOGIN_FIELD_NUMBER = 9;
+    private boolean isRelogin_ = false;
+    /**
+     * <code>bool is_relogin = 9;</code>
+     * @return The isRelogin.
+     */
+    @java.lang.Override
+    public boolean getIsRelogin() {
+      return isRelogin_;
+    }
+
+    public static final int NOT_EXPLORED_DUNGEON_ENTRY_LIST_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList notExploredDungeonEntryList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+     * @return A list containing the notExploredDungeonEntryList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getNotExploredDungeonEntryListList() {
+      return notExploredDungeonEntryList_;
+    }
+    /**
+     * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+     * @return The count of notExploredDungeonEntryList.
+     */
+    public int getNotExploredDungeonEntryListCount() {
+      return notExploredDungeonEntryList_.size();
+    }
+    /**
+     * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+     * @param index The index of the element to return.
+     * @return The notExploredDungeonEntryList at the given index.
+     */
+    public int getNotExploredDungeonEntryList(int index) {
+      return notExploredDungeonEntryList_.getInt(index);
+    }
+    private int notExploredDungeonEntryListMemoizedSerializedSize = -1;
+
+    public static final int UNLOCK_AREA_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList unlockAreaList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 unlock_area_list = 11;</code>
+     * <code>repeated uint32 unlock_area_list = 12;</code>
      * @return A list containing the unlockAreaList.
      */
     @java.lang.Override
@@ -512,14 +508,14 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       return unlockAreaList_;
     }
     /**
-     * <code>repeated uint32 unlock_area_list = 11;</code>
+     * <code>repeated uint32 unlock_area_list = 12;</code>
      * @return The count of unlockAreaList.
      */
     public int getUnlockAreaListCount() {
       return unlockAreaList_.size();
     }
     /**
-     * <code>repeated uint32 unlock_area_list = 11;</code>
+     * <code>repeated uint32 unlock_area_list = 12;</code>
      * @param index The index of the element to return.
      * @return The unlockAreaList at the given index.
      */
@@ -528,10 +524,10 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     }
     private int unlockAreaListMemoizedSerializedSize = -1;
 
-    public static final int BELONG_UID_FIELD_NUMBER = 6;
+    public static final int BELONG_UID_FIELD_NUMBER = 13;
     private int belongUid_ = 0;
     /**
-     * <code>uint32 belong_uid = 6;</code>
+     * <code>uint32 belong_uid = 13;</code>
      * @return The belongUid.
      */
     @java.lang.Override
@@ -539,38 +535,46 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       return belongUid_;
     }
 
-    public static final int IS_RELOGIN_FIELD_NUMBER = 12;
-    private boolean isRelogin_ = false;
-    /**
-     * <code>bool is_relogin = 12;</code>
-     * @return The isRelogin.
-     */
-    @java.lang.Override
-    public boolean getIsRelogin() {
-      return isRelogin_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 15;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 15;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int SCENE_ID_FIELD_NUMBER = 13;
+    public static final int SCENE_ID_FIELD_NUMBER = 14;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 13;</code>
+     * <code>uint32 scene_id = 14;</code>
      * @return The sceneId.
      */
     @java.lang.Override
     public int getSceneId() {
       return sceneId_;
     }
+
+    public static final int UNLOCKED_POINT_LIST_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList unlockedPointList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 unlocked_point_list = 15;</code>
+     * @return A list containing the unlockedPointList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getUnlockedPointListList() {
+      return unlockedPointList_;
+    }
+    /**
+     * <code>repeated uint32 unlocked_point_list = 15;</code>
+     * @return The count of unlockedPointList.
+     */
+    public int getUnlockedPointListCount() {
+      return unlockedPointList_.size();
+    }
+    /**
+     * <code>repeated uint32 unlocked_point_list = 15;</code>
+     * @param index The index of the element to return.
+     * @return The unlockedPointList at the given index.
+     */
+    public int getUnlockedPointList(int index) {
+      return unlockedPointList_.getInt(index);
+    }
+    private int unlockedPointListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -587,12 +591,12 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getUnlockedPointListList().size() > 0) {
+      if (getNotInteractDungeonEntryListList().size() > 0) {
         output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(unlockedPointListMemoizedSerializedSize);
+        output.writeUInt32NoTag(notInteractDungeonEntryListMemoizedSerializedSize);
       }
-      for (int i = 0; i < unlockedPointList_.size(); i++) {
-        output.writeUInt32NoTag(unlockedPointList_.getInt(i));
+      for (int i = 0; i < notInteractDungeonEntryList_.size(); i++) {
+        output.writeUInt32NoTag(notInteractDungeonEntryList_.getInt(i));
       }
       if (getGroupUnlimitPointListList().size() > 0) {
         output.writeUInt32NoTag(18);
@@ -601,12 +605,12 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       for (int i = 0; i < groupUnlimitPointList_.size(); i++) {
         output.writeUInt32NoTag(groupUnlimitPointList_.getInt(i));
       }
-      if (getToBeExploreDungeonEntryListList().size() > 0) {
+      if (getLockedPointListList().size() > 0) {
         output.writeUInt32NoTag(26);
-        output.writeUInt32NoTag(toBeExploreDungeonEntryListMemoizedSerializedSize);
+        output.writeUInt32NoTag(lockedPointListMemoizedSerializedSize);
       }
-      for (int i = 0; i < toBeExploreDungeonEntryList_.size(); i++) {
-        output.writeUInt32NoTag(toBeExploreDungeonEntryList_.getInt(i));
+      for (int i = 0; i < lockedPointList_.size(); i++) {
+        output.writeUInt32NoTag(lockedPointList_.getInt(i));
       }
       if (getHidePointListList().size() > 0) {
         output.writeUInt32NoTag(34);
@@ -615,52 +619,52 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       for (int i = 0; i < hidePointList_.size(); i++) {
         output.writeUInt32NoTag(hidePointList_.getInt(i));
       }
-      if (getPJFMFICCDMBList().size() > 0) {
+      if (getToBeExploreDungeonEntryListList().size() > 0) {
         output.writeUInt32NoTag(42);
-        output.writeUInt32NoTag(pJFMFICCDMBMemoizedSerializedSize);
+        output.writeUInt32NoTag(toBeExploreDungeonEntryListMemoizedSerializedSize);
       }
-      for (int i = 0; i < pJFMFICCDMB_.size(); i++) {
-        output.writeUInt32NoTag(pJFMFICCDMB_.getInt(i));
+      for (int i = 0; i < toBeExploreDungeonEntryList_.size(); i++) {
+        output.writeUInt32NoTag(toBeExploreDungeonEntryList_.getInt(i));
       }
-      if (belongUid_ != 0) {
-        output.writeUInt32(6, belongUid_);
+      if (retcode_ != 0) {
+        output.writeInt32(6, retcode_);
       }
       if (getUnhidePointListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(unhidePointListMemoizedSerializedSize);
       }
       for (int i = 0; i < unhidePointList_.size(); i++) {
         output.writeUInt32NoTag(unhidePointList_.getInt(i));
       }
-      if (getLPEHNGHGPPLList().size() > 0) {
-        output.writeUInt32NoTag(82);
-        output.writeUInt32NoTag(lPEHNGHGPPLMemoizedSerializedSize);
+      if (isRelogin_ != false) {
+        output.writeBool(9, isRelogin_);
       }
-      for (int i = 0; i < lPEHNGHGPPL_.size(); i++) {
-        output.writeUInt32NoTag(lPEHNGHGPPL_.getInt(i));
+      if (getNotExploredDungeonEntryListList().size() > 0) {
+        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(notExploredDungeonEntryListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < notExploredDungeonEntryList_.size(); i++) {
+        output.writeUInt32NoTag(notExploredDungeonEntryList_.getInt(i));
       }
       if (getUnlockAreaListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(98);
         output.writeUInt32NoTag(unlockAreaListMemoizedSerializedSize);
       }
       for (int i = 0; i < unlockAreaList_.size(); i++) {
         output.writeUInt32NoTag(unlockAreaList_.getInt(i));
       }
-      if (isRelogin_ != false) {
-        output.writeBool(12, isRelogin_);
+      if (belongUid_ != 0) {
+        output.writeUInt32(13, belongUid_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(13, sceneId_);
+        output.writeUInt32(14, sceneId_);
       }
-      if (getLockedPointListList().size() > 0) {
-        output.writeUInt32NoTag(114);
-        output.writeUInt32NoTag(lockedPointListMemoizedSerializedSize);
+      if (getUnlockedPointListList().size() > 0) {
+        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(unlockedPointListMemoizedSerializedSize);
       }
-      for (int i = 0; i < lockedPointList_.size(); i++) {
-        output.writeUInt32NoTag(lockedPointList_.getInt(i));
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(15, retcode_);
+      for (int i = 0; i < unlockedPointList_.size(); i++) {
+        output.writeUInt32NoTag(unlockedPointList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -668,17 +672,17 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < unlockedPointList_.size(); i++) {
+        for (int i = 0; i < notInteractDungeonEntryList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(unlockedPointList_.getInt(i));
+            .computeUInt32SizeNoTag(notInteractDungeonEntryList_.getInt(i));
         }
         size += dataSize;
-        if (!getUnlockedPointListList().isEmpty()) {
+        if (!getNotInteractDungeonEntryListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        unlockedPointListMemoizedSerializedSize = dataSize;
+        notInteractDungeonEntryListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -696,17 +700,17 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < toBeExploreDungeonEntryList_.size(); i++) {
+        for (int i = 0; i < lockedPointList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(toBeExploreDungeonEntryList_.getInt(i));
+            .computeUInt32SizeNoTag(lockedPointList_.getInt(i));
         }
         size += dataSize;
-        if (!getToBeExploreDungeonEntryListList().isEmpty()) {
+        if (!getLockedPointListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        toBeExploreDungeonEntryListMemoizedSerializedSize = dataSize;
+        lockedPointListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -724,21 +728,21 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < pJFMFICCDMB_.size(); i++) {
+        for (int i = 0; i < toBeExploreDungeonEntryList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(pJFMFICCDMB_.getInt(i));
+            .computeUInt32SizeNoTag(toBeExploreDungeonEntryList_.getInt(i));
         }
         size += dataSize;
-        if (!getPJFMFICCDMBList().isEmpty()) {
+        if (!getToBeExploreDungeonEntryListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        pJFMFICCDMBMemoizedSerializedSize = dataSize;
+        toBeExploreDungeonEntryListMemoizedSerializedSize = dataSize;
       }
-      if (belongUid_ != 0) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, belongUid_);
+          .computeInt32Size(6, retcode_);
       }
       {
         int dataSize = 0;
@@ -754,19 +758,23 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         }
         unhidePointListMemoizedSerializedSize = dataSize;
       }
+      if (isRelogin_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, isRelogin_);
+      }
       {
         int dataSize = 0;
-        for (int i = 0; i < lPEHNGHGPPL_.size(); i++) {
+        for (int i = 0; i < notExploredDungeonEntryList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lPEHNGHGPPL_.getInt(i));
+            .computeUInt32SizeNoTag(notExploredDungeonEntryList_.getInt(i));
         }
         size += dataSize;
-        if (!getLPEHNGHGPPLList().isEmpty()) {
+        if (!getNotExploredDungeonEntryListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        lPEHNGHGPPLMemoizedSerializedSize = dataSize;
+        notExploredDungeonEntryListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
@@ -782,31 +790,27 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         }
         unlockAreaListMemoizedSerializedSize = dataSize;
       }
-      if (isRelogin_ != false) {
+      if (belongUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isRelogin_);
+          .computeUInt32Size(13, belongUid_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, sceneId_);
+          .computeUInt32Size(14, sceneId_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < lockedPointList_.size(); i++) {
+        for (int i = 0; i < unlockedPointList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lockedPointList_.getInt(i));
+            .computeUInt32SizeNoTag(unlockedPointList_.getInt(i));
         }
         size += dataSize;
-        if (!getLockedPointListList().isEmpty()) {
+        if (!getUnlockedPointListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        lockedPointListMemoizedSerializedSize = dataSize;
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(15, retcode_);
+        unlockedPointListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -832,32 +836,32 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.GetScenePointRspOuterClass.GetScenePointRsp other = (emu.grasscutter.net.proto.GetScenePointRspOuterClass.GetScenePointRsp) obj;
 
-      if (!getToBeExploreDungeonEntryListList()
-          .equals(other.getToBeExploreDungeonEntryListList())) return false;
-      if (!getLockedPointListList()
-          .equals(other.getLockedPointListList())) return false;
-      if (!getPJFMFICCDMBList()
-          .equals(other.getPJFMFICCDMBList())) return false;
-      if (!getUnhidePointListList()
-          .equals(other.getUnhidePointListList())) return false;
-      if (!getUnlockedPointListList()
-          .equals(other.getUnlockedPointListList())) return false;
-      if (!getHidePointListList()
-          .equals(other.getHidePointListList())) return false;
-      if (!getLPEHNGHGPPLList()
-          .equals(other.getLPEHNGHGPPLList())) return false;
+      if (!getNotInteractDungeonEntryListList()
+          .equals(other.getNotInteractDungeonEntryListList())) return false;
       if (!getGroupUnlimitPointListList()
           .equals(other.getGroupUnlimitPointListList())) return false;
+      if (!getLockedPointListList()
+          .equals(other.getLockedPointListList())) return false;
+      if (!getHidePointListList()
+          .equals(other.getHidePointListList())) return false;
+      if (!getToBeExploreDungeonEntryListList()
+          .equals(other.getToBeExploreDungeonEntryListList())) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!getUnhidePointListList()
+          .equals(other.getUnhidePointListList())) return false;
+      if (getIsRelogin()
+          != other.getIsRelogin()) return false;
+      if (!getNotExploredDungeonEntryListList()
+          .equals(other.getNotExploredDungeonEntryListList())) return false;
       if (!getUnlockAreaListList()
           .equals(other.getUnlockAreaListList())) return false;
       if (getBelongUid()
           != other.getBelongUid()) return false;
-      if (getIsRelogin()
-          != other.getIsRelogin()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getSceneId()
           != other.getSceneId()) return false;
+      if (!getUnlockedPointListList()
+          .equals(other.getUnlockedPointListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -869,37 +873,38 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getToBeExploreDungeonEntryListCount() > 0) {
-        hash = (37 * hash) + TO_BE_EXPLORE_DUNGEON_ENTRY_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getToBeExploreDungeonEntryListList().hashCode();
+      if (getNotInteractDungeonEntryListCount() > 0) {
+        hash = (37 * hash) + NOT_INTERACT_DUNGEON_ENTRY_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getNotInteractDungeonEntryListList().hashCode();
+      }
+      if (getGroupUnlimitPointListCount() > 0) {
+        hash = (37 * hash) + GROUP_UNLIMIT_POINT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getGroupUnlimitPointListList().hashCode();
       }
       if (getLockedPointListCount() > 0) {
         hash = (37 * hash) + LOCKED_POINT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getLockedPointListList().hashCode();
       }
-      if (getPJFMFICCDMBCount() > 0) {
-        hash = (37 * hash) + PJFMFICCDMB_FIELD_NUMBER;
-        hash = (53 * hash) + getPJFMFICCDMBList().hashCode();
-      }
-      if (getUnhidePointListCount() > 0) {
-        hash = (37 * hash) + UNHIDE_POINT_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getUnhidePointListList().hashCode();
-      }
-      if (getUnlockedPointListCount() > 0) {
-        hash = (37 * hash) + UNLOCKED_POINT_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getUnlockedPointListList().hashCode();
-      }
       if (getHidePointListCount() > 0) {
         hash = (37 * hash) + HIDE_POINT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getHidePointListList().hashCode();
       }
-      if (getLPEHNGHGPPLCount() > 0) {
-        hash = (37 * hash) + LPEHNGHGPPL_FIELD_NUMBER;
-        hash = (53 * hash) + getLPEHNGHGPPLList().hashCode();
+      if (getToBeExploreDungeonEntryListCount() > 0) {
+        hash = (37 * hash) + TO_BE_EXPLORE_DUNGEON_ENTRY_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getToBeExploreDungeonEntryListList().hashCode();
       }
-      if (getGroupUnlimitPointListCount() > 0) {
-        hash = (37 * hash) + GROUP_UNLIMIT_POINT_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getGroupUnlimitPointListList().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      if (getUnhidePointListCount() > 0) {
+        hash = (37 * hash) + UNHIDE_POINT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnhidePointListList().hashCode();
+      }
+      hash = (37 * hash) + IS_RELOGIN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsRelogin());
+      if (getNotExploredDungeonEntryListCount() > 0) {
+        hash = (37 * hash) + NOT_EXPLORED_DUNGEON_ENTRY_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getNotExploredDungeonEntryListList().hashCode();
       }
       if (getUnlockAreaListCount() > 0) {
         hash = (37 * hash) + UNLOCK_AREA_LIST_FIELD_NUMBER;
@@ -907,13 +912,12 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       }
       hash = (37 * hash) + BELONG_UID_FIELD_NUMBER;
       hash = (53 * hash) + getBelongUid();
-      hash = (37 * hash) + IS_RELOGIN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsRelogin());
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSceneId();
+      if (getUnlockedPointListCount() > 0) {
+        hash = (37 * hash) + UNLOCKED_POINT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnlockedPointListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1012,6 +1016,10 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5429
+     * </pre>
+     *
      * Protobuf type {@code GetScenePointRsp}
      */
     public static final class Builder extends
@@ -1045,19 +1053,19 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        toBeExploreDungeonEntryList_ = emptyIntList();
-        lockedPointList_ = emptyIntList();
-        pJFMFICCDMB_ = emptyIntList();
-        unhidePointList_ = emptyIntList();
-        unlockedPointList_ = emptyIntList();
-        hidePointList_ = emptyIntList();
-        lPEHNGHGPPL_ = emptyIntList();
+        notInteractDungeonEntryList_ = emptyIntList();
         groupUnlimitPointList_ = emptyIntList();
+        lockedPointList_ = emptyIntList();
+        hidePointList_ = emptyIntList();
+        toBeExploreDungeonEntryList_ = emptyIntList();
+        retcode_ = 0;
+        unhidePointList_ = emptyIntList();
+        isRelogin_ = false;
+        notExploredDungeonEntryList_ = emptyIntList();
         unlockAreaList_ = emptyIntList();
         belongUid_ = 0;
-        isRelogin_ = false;
-        retcode_ = 0;
         sceneId_ = 0;
+        unlockedPointList_ = emptyIntList();
         return this;
       }
 
@@ -1092,52 +1100,52 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.GetScenePointRspOuterClass.GetScenePointRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          toBeExploreDungeonEntryList_.makeImmutable();
-          result.toBeExploreDungeonEntryList_ = toBeExploreDungeonEntryList_;
+          notInteractDungeonEntryList_.makeImmutable();
+          result.notInteractDungeonEntryList_ = notInteractDungeonEntryList_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          lockedPointList_.makeImmutable();
-          result.lockedPointList_ = lockedPointList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          pJFMFICCDMB_.makeImmutable();
-          result.pJFMFICCDMB_ = pJFMFICCDMB_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          unhidePointList_.makeImmutable();
-          result.unhidePointList_ = unhidePointList_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          unlockedPointList_.makeImmutable();
-          result.unlockedPointList_ = unlockedPointList_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          hidePointList_.makeImmutable();
-          result.hidePointList_ = hidePointList_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          lPEHNGHGPPL_.makeImmutable();
-          result.lPEHNGHGPPL_ = lPEHNGHGPPL_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
           groupUnlimitPointList_.makeImmutable();
           result.groupUnlimitPointList_ = groupUnlimitPointList_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          lockedPointList_.makeImmutable();
+          result.lockedPointList_ = lockedPointList_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          hidePointList_.makeImmutable();
+          result.hidePointList_ = hidePointList_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          toBeExploreDungeonEntryList_.makeImmutable();
+          result.toBeExploreDungeonEntryList_ = toBeExploreDungeonEntryList_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.retcode_ = retcode_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          unhidePointList_.makeImmutable();
+          result.unhidePointList_ = unhidePointList_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.isRelogin_ = isRelogin_;
+        }
         if (((from_bitField0_ & 0x00000100) != 0)) {
+          notExploredDungeonEntryList_.makeImmutable();
+          result.notExploredDungeonEntryList_ = notExploredDungeonEntryList_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           unlockAreaList_.makeImmutable();
           result.unlockAreaList_ = unlockAreaList_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.belongUid_ = belongUid_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.isRelogin_ = isRelogin_;
-        }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.retcode_ = retcode_;
+          result.sceneId_ = sceneId_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.sceneId_ = sceneId_;
+          unlockedPointList_.makeImmutable();
+          result.unlockedPointList_ = unlockedPointList_;
         }
       }
 
@@ -1153,80 +1161,14 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetScenePointRspOuterClass.GetScenePointRsp other) {
         if (other == emu.grasscutter.net.proto.GetScenePointRspOuterClass.GetScenePointRsp.getDefaultInstance()) return this;
-        if (!other.toBeExploreDungeonEntryList_.isEmpty()) {
-          if (toBeExploreDungeonEntryList_.isEmpty()) {
-            toBeExploreDungeonEntryList_ = other.toBeExploreDungeonEntryList_;
-            toBeExploreDungeonEntryList_.makeImmutable();
+        if (!other.notInteractDungeonEntryList_.isEmpty()) {
+          if (notInteractDungeonEntryList_.isEmpty()) {
+            notInteractDungeonEntryList_ = other.notInteractDungeonEntryList_;
+            notInteractDungeonEntryList_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureToBeExploreDungeonEntryListIsMutable();
-            toBeExploreDungeonEntryList_.addAll(other.toBeExploreDungeonEntryList_);
-          }
-          onChanged();
-        }
-        if (!other.lockedPointList_.isEmpty()) {
-          if (lockedPointList_.isEmpty()) {
-            lockedPointList_ = other.lockedPointList_;
-            lockedPointList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureLockedPointListIsMutable();
-            lockedPointList_.addAll(other.lockedPointList_);
-          }
-          onChanged();
-        }
-        if (!other.pJFMFICCDMB_.isEmpty()) {
-          if (pJFMFICCDMB_.isEmpty()) {
-            pJFMFICCDMB_ = other.pJFMFICCDMB_;
-            pJFMFICCDMB_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensurePJFMFICCDMBIsMutable();
-            pJFMFICCDMB_.addAll(other.pJFMFICCDMB_);
-          }
-          onChanged();
-        }
-        if (!other.unhidePointList_.isEmpty()) {
-          if (unhidePointList_.isEmpty()) {
-            unhidePointList_ = other.unhidePointList_;
-            unhidePointList_.makeImmutable();
-            bitField0_ |= 0x00000008;
-          } else {
-            ensureUnhidePointListIsMutable();
-            unhidePointList_.addAll(other.unhidePointList_);
-          }
-          onChanged();
-        }
-        if (!other.unlockedPointList_.isEmpty()) {
-          if (unlockedPointList_.isEmpty()) {
-            unlockedPointList_ = other.unlockedPointList_;
-            unlockedPointList_.makeImmutable();
-            bitField0_ |= 0x00000010;
-          } else {
-            ensureUnlockedPointListIsMutable();
-            unlockedPointList_.addAll(other.unlockedPointList_);
-          }
-          onChanged();
-        }
-        if (!other.hidePointList_.isEmpty()) {
-          if (hidePointList_.isEmpty()) {
-            hidePointList_ = other.hidePointList_;
-            hidePointList_.makeImmutable();
-            bitField0_ |= 0x00000020;
-          } else {
-            ensureHidePointListIsMutable();
-            hidePointList_.addAll(other.hidePointList_);
-          }
-          onChanged();
-        }
-        if (!other.lPEHNGHGPPL_.isEmpty()) {
-          if (lPEHNGHGPPL_.isEmpty()) {
-            lPEHNGHGPPL_ = other.lPEHNGHGPPL_;
-            lPEHNGHGPPL_.makeImmutable();
-            bitField0_ |= 0x00000040;
-          } else {
-            ensureLPEHNGHGPPLIsMutable();
-            lPEHNGHGPPL_.addAll(other.lPEHNGHGPPL_);
+            ensureNotInteractDungeonEntryListIsMutable();
+            notInteractDungeonEntryList_.addAll(other.notInteractDungeonEntryList_);
           }
           onChanged();
         }
@@ -1234,10 +1176,71 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
           if (groupUnlimitPointList_.isEmpty()) {
             groupUnlimitPointList_ = other.groupUnlimitPointList_;
             groupUnlimitPointList_.makeImmutable();
-            bitField0_ |= 0x00000080;
+            bitField0_ |= 0x00000002;
           } else {
             ensureGroupUnlimitPointListIsMutable();
             groupUnlimitPointList_.addAll(other.groupUnlimitPointList_);
+          }
+          onChanged();
+        }
+        if (!other.lockedPointList_.isEmpty()) {
+          if (lockedPointList_.isEmpty()) {
+            lockedPointList_ = other.lockedPointList_;
+            lockedPointList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureLockedPointListIsMutable();
+            lockedPointList_.addAll(other.lockedPointList_);
+          }
+          onChanged();
+        }
+        if (!other.hidePointList_.isEmpty()) {
+          if (hidePointList_.isEmpty()) {
+            hidePointList_ = other.hidePointList_;
+            hidePointList_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureHidePointListIsMutable();
+            hidePointList_.addAll(other.hidePointList_);
+          }
+          onChanged();
+        }
+        if (!other.toBeExploreDungeonEntryList_.isEmpty()) {
+          if (toBeExploreDungeonEntryList_.isEmpty()) {
+            toBeExploreDungeonEntryList_ = other.toBeExploreDungeonEntryList_;
+            toBeExploreDungeonEntryList_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureToBeExploreDungeonEntryListIsMutable();
+            toBeExploreDungeonEntryList_.addAll(other.toBeExploreDungeonEntryList_);
+          }
+          onChanged();
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        if (!other.unhidePointList_.isEmpty()) {
+          if (unhidePointList_.isEmpty()) {
+            unhidePointList_ = other.unhidePointList_;
+            unhidePointList_.makeImmutable();
+            bitField0_ |= 0x00000040;
+          } else {
+            ensureUnhidePointListIsMutable();
+            unhidePointList_.addAll(other.unhidePointList_);
+          }
+          onChanged();
+        }
+        if (other.getIsRelogin() != false) {
+          setIsRelogin(other.getIsRelogin());
+        }
+        if (!other.notExploredDungeonEntryList_.isEmpty()) {
+          if (notExploredDungeonEntryList_.isEmpty()) {
+            notExploredDungeonEntryList_ = other.notExploredDungeonEntryList_;
+            notExploredDungeonEntryList_.makeImmutable();
+            bitField0_ |= 0x00000100;
+          } else {
+            ensureNotExploredDungeonEntryListIsMutable();
+            notExploredDungeonEntryList_.addAll(other.notExploredDungeonEntryList_);
           }
           onChanged();
         }
@@ -1245,7 +1248,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
           if (unlockAreaList_.isEmpty()) {
             unlockAreaList_ = other.unlockAreaList_;
             unlockAreaList_.makeImmutable();
-            bitField0_ |= 0x00000100;
+            bitField0_ |= 0x00000200;
           } else {
             ensureUnlockAreaListIsMutable();
             unlockAreaList_.addAll(other.unlockAreaList_);
@@ -1255,14 +1258,19 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         if (other.getBelongUid() != 0) {
           setBelongUid(other.getBelongUid());
         }
-        if (other.getIsRelogin() != false) {
-          setIsRelogin(other.getIsRelogin());
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
+        }
+        if (!other.unlockedPointList_.isEmpty()) {
+          if (unlockedPointList_.isEmpty()) {
+            unlockedPointList_ = other.unlockedPointList_;
+            unlockedPointList_.makeImmutable();
+            bitField0_ |= 0x00001000;
+          } else {
+            ensureUnlockedPointListIsMutable();
+            unlockedPointList_.addAll(other.unlockedPointList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1290,16 +1298,16 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 int v = input.readUInt32();
-                ensureUnlockedPointListIsMutable();
-                unlockedPointList_.addInt(v);
+                ensureNotInteractDungeonEntryListIsMutable();
+                notInteractDungeonEntryList_.addInt(v);
                 break;
               } // case 8
               case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureUnlockedPointListIsMutable();
+                ensureNotInteractDungeonEntryListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  unlockedPointList_.addInt(input.readUInt32());
+                  notInteractDungeonEntryList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -1322,16 +1330,16 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
               } // case 18
               case 24: {
                 int v = input.readUInt32();
-                ensureToBeExploreDungeonEntryListIsMutable();
-                toBeExploreDungeonEntryList_.addInt(v);
+                ensureLockedPointListIsMutable();
+                lockedPointList_.addInt(v);
                 break;
               } // case 24
               case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureToBeExploreDungeonEntryListIsMutable();
+                ensureLockedPointListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  toBeExploreDungeonEntryList_.addInt(input.readUInt32());
+                  lockedPointList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -1354,32 +1362,32 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
               } // case 34
               case 40: {
                 int v = input.readUInt32();
-                ensurePJFMFICCDMBIsMutable();
-                pJFMFICCDMB_.addInt(v);
+                ensureToBeExploreDungeonEntryListIsMutable();
+                toBeExploreDungeonEntryList_.addInt(v);
                 break;
               } // case 40
               case 42: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensurePJFMFICCDMBIsMutable();
+                ensureToBeExploreDungeonEntryListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  pJFMFICCDMB_.addInt(input.readUInt32());
+                  toBeExploreDungeonEntryList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
               } // case 42
               case 48: {
-                belongUid_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 72: {
+              case 56: {
                 int v = input.readUInt32();
                 ensureUnhidePointListIsMutable();
                 unhidePointList_.addInt(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureUnhidePointListIsMutable();
@@ -1388,30 +1396,35 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
-              case 80: {
-                int v = input.readUInt32();
-                ensureLPEHNGHGPPLIsMutable();
-                lPEHNGHGPPL_.addInt(v);
+              } // case 58
+              case 72: {
+                isRelogin_ = input.readBool();
+                bitField0_ |= 0x00000080;
                 break;
-              } // case 80
-              case 82: {
+              } // case 72
+              case 88: {
+                int v = input.readUInt32();
+                ensureNotExploredDungeonEntryListIsMutable();
+                notExploredDungeonEntryList_.addInt(v);
+                break;
+              } // case 88
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureLPEHNGHGPPLIsMutable();
+                ensureNotExploredDungeonEntryListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  lPEHNGHGPPL_.addInt(input.readUInt32());
+                  notExploredDungeonEntryList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
-              case 88: {
+              } // case 90
+              case 96: {
                 int v = input.readUInt32();
                 ensureUnlockAreaListIsMutable();
                 unlockAreaList_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 96
+              case 98: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureUnlockAreaListIsMutable();
@@ -1420,38 +1433,33 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
-              case 96: {
-                isRelogin_ = input.readBool();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 96
+              } // case 98
               case 104: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
+                belongUid_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
                 break;
               } // case 104
               case 112: {
-                int v = input.readUInt32();
-                ensureLockedPointListIsMutable();
-                lockedPointList_.addInt(v);
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
                 break;
               } // case 112
-              case 114: {
+              case 120: {
+                int v = input.readUInt32();
+                ensureUnlockedPointListIsMutable();
+                unlockedPointList_.addInt(v);
+                break;
+              } // case 120
+              case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureLockedPointListIsMutable();
+                ensureUnlockedPointListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  lockedPointList_.addInt(input.readUInt32());
+                  unlockedPointList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
-              case 120: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 120
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1469,590 +1477,86 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList toBeExploreDungeonEntryList_ = emptyIntList();
-      private void ensureToBeExploreDungeonEntryListIsMutable() {
-        if (!toBeExploreDungeonEntryList_.isModifiable()) {
-          toBeExploreDungeonEntryList_ = makeMutableCopy(toBeExploreDungeonEntryList_);
+      private com.google.protobuf.Internal.IntList notInteractDungeonEntryList_ = emptyIntList();
+      private void ensureNotInteractDungeonEntryListIsMutable() {
+        if (!notInteractDungeonEntryList_.isModifiable()) {
+          notInteractDungeonEntryList_ = makeMutableCopy(notInteractDungeonEntryList_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
-       * @return A list containing the toBeExploreDungeonEntryList.
+       * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
+       * @return A list containing the notInteractDungeonEntryList.
        */
       public java.util.List<java.lang.Integer>
-          getToBeExploreDungeonEntryListList() {
-        toBeExploreDungeonEntryList_.makeImmutable();
-        return toBeExploreDungeonEntryList_;
+          getNotInteractDungeonEntryListList() {
+        notInteractDungeonEntryList_.makeImmutable();
+        return notInteractDungeonEntryList_;
       }
       /**
-       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
-       * @return The count of toBeExploreDungeonEntryList.
+       * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
+       * @return The count of notInteractDungeonEntryList.
        */
-      public int getToBeExploreDungeonEntryListCount() {
-        return toBeExploreDungeonEntryList_.size();
+      public int getNotInteractDungeonEntryListCount() {
+        return notInteractDungeonEntryList_.size();
       }
       /**
-       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
+       * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
        * @param index The index of the element to return.
-       * @return The toBeExploreDungeonEntryList at the given index.
+       * @return The notInteractDungeonEntryList at the given index.
        */
-      public int getToBeExploreDungeonEntryList(int index) {
-        return toBeExploreDungeonEntryList_.getInt(index);
+      public int getNotInteractDungeonEntryList(int index) {
+        return notInteractDungeonEntryList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
+       * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
        * @param index The index to set the value at.
-       * @param value The toBeExploreDungeonEntryList to set.
+       * @param value The notInteractDungeonEntryList to set.
        * @return This builder for chaining.
        */
-      public Builder setToBeExploreDungeonEntryList(
+      public Builder setNotInteractDungeonEntryList(
           int index, int value) {
 
-        ensureToBeExploreDungeonEntryListIsMutable();
-        toBeExploreDungeonEntryList_.setInt(index, value);
+        ensureNotInteractDungeonEntryListIsMutable();
+        notInteractDungeonEntryList_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
-       * @param value The toBeExploreDungeonEntryList to add.
+       * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
+       * @param value The notInteractDungeonEntryList to add.
        * @return This builder for chaining.
        */
-      public Builder addToBeExploreDungeonEntryList(int value) {
+      public Builder addNotInteractDungeonEntryList(int value) {
 
-        ensureToBeExploreDungeonEntryListIsMutable();
-        toBeExploreDungeonEntryList_.addInt(value);
+        ensureNotInteractDungeonEntryListIsMutable();
+        notInteractDungeonEntryList_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
-       * @param values The toBeExploreDungeonEntryList to add.
+       * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
+       * @param values The notInteractDungeonEntryList to add.
        * @return This builder for chaining.
        */
-      public Builder addAllToBeExploreDungeonEntryList(
+      public Builder addAllNotInteractDungeonEntryList(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureToBeExploreDungeonEntryListIsMutable();
+        ensureNotInteractDungeonEntryListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, toBeExploreDungeonEntryList_);
+            values, notInteractDungeonEntryList_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 3;</code>
+       * <code>repeated uint32 not_interact_dungeon_entry_list = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearToBeExploreDungeonEntryList() {
-        toBeExploreDungeonEntryList_ = emptyIntList();
+      public Builder clearNotInteractDungeonEntryList() {
+        notInteractDungeonEntryList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList lockedPointList_ = emptyIntList();
-      private void ensureLockedPointListIsMutable() {
-        if (!lockedPointList_.isModifiable()) {
-          lockedPointList_ = makeMutableCopy(lockedPointList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 locked_point_list = 14;</code>
-       * @return A list containing the lockedPointList.
-       */
-      public java.util.List<java.lang.Integer>
-          getLockedPointListList() {
-        lockedPointList_.makeImmutable();
-        return lockedPointList_;
-      }
-      /**
-       * <code>repeated uint32 locked_point_list = 14;</code>
-       * @return The count of lockedPointList.
-       */
-      public int getLockedPointListCount() {
-        return lockedPointList_.size();
-      }
-      /**
-       * <code>repeated uint32 locked_point_list = 14;</code>
-       * @param index The index of the element to return.
-       * @return The lockedPointList at the given index.
-       */
-      public int getLockedPointList(int index) {
-        return lockedPointList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 locked_point_list = 14;</code>
-       * @param index The index to set the value at.
-       * @param value The lockedPointList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLockedPointList(
-          int index, int value) {
-
-        ensureLockedPointListIsMutable();
-        lockedPointList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 locked_point_list = 14;</code>
-       * @param value The lockedPointList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addLockedPointList(int value) {
-
-        ensureLockedPointListIsMutable();
-        lockedPointList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 locked_point_list = 14;</code>
-       * @param values The lockedPointList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllLockedPointList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureLockedPointListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, lockedPointList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 locked_point_list = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLockedPointList() {
-        lockedPointList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList pJFMFICCDMB_ = emptyIntList();
-      private void ensurePJFMFICCDMBIsMutable() {
-        if (!pJFMFICCDMB_.isModifiable()) {
-          pJFMFICCDMB_ = makeMutableCopy(pJFMFICCDMB_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-       * @return A list containing the pJFMFICCDMB.
-       */
-      public java.util.List<java.lang.Integer>
-          getPJFMFICCDMBList() {
-        pJFMFICCDMB_.makeImmutable();
-        return pJFMFICCDMB_;
-      }
-      /**
-       * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-       * @return The count of pJFMFICCDMB.
-       */
-      public int getPJFMFICCDMBCount() {
-        return pJFMFICCDMB_.size();
-      }
-      /**
-       * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-       * @param index The index of the element to return.
-       * @return The pJFMFICCDMB at the given index.
-       */
-      public int getPJFMFICCDMB(int index) {
-        return pJFMFICCDMB_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-       * @param index The index to set the value at.
-       * @param value The pJFMFICCDMB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPJFMFICCDMB(
-          int index, int value) {
-
-        ensurePJFMFICCDMBIsMutable();
-        pJFMFICCDMB_.setInt(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-       * @param value The pJFMFICCDMB to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPJFMFICCDMB(int value) {
-
-        ensurePJFMFICCDMBIsMutable();
-        pJFMFICCDMB_.addInt(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-       * @param values The pJFMFICCDMB to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPJFMFICCDMB(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensurePJFMFICCDMBIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, pJFMFICCDMB_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 PJFMFICCDMB = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPJFMFICCDMB() {
-        pJFMFICCDMB_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList unhidePointList_ = emptyIntList();
-      private void ensureUnhidePointListIsMutable() {
-        if (!unhidePointList_.isModifiable()) {
-          unhidePointList_ = makeMutableCopy(unhidePointList_);
-        }
-        bitField0_ |= 0x00000008;
-      }
-      /**
-       * <code>repeated uint32 unhide_point_list = 9;</code>
-       * @return A list containing the unhidePointList.
-       */
-      public java.util.List<java.lang.Integer>
-          getUnhidePointListList() {
-        unhidePointList_.makeImmutable();
-        return unhidePointList_;
-      }
-      /**
-       * <code>repeated uint32 unhide_point_list = 9;</code>
-       * @return The count of unhidePointList.
-       */
-      public int getUnhidePointListCount() {
-        return unhidePointList_.size();
-      }
-      /**
-       * <code>repeated uint32 unhide_point_list = 9;</code>
-       * @param index The index of the element to return.
-       * @return The unhidePointList at the given index.
-       */
-      public int getUnhidePointList(int index) {
-        return unhidePointList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 unhide_point_list = 9;</code>
-       * @param index The index to set the value at.
-       * @param value The unhidePointList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUnhidePointList(
-          int index, int value) {
-
-        ensureUnhidePointListIsMutable();
-        unhidePointList_.setInt(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 unhide_point_list = 9;</code>
-       * @param value The unhidePointList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addUnhidePointList(int value) {
-
-        ensureUnhidePointListIsMutable();
-        unhidePointList_.addInt(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 unhide_point_list = 9;</code>
-       * @param values The unhidePointList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllUnhidePointList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureUnhidePointListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, unhidePointList_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 unhide_point_list = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUnhidePointList() {
-        unhidePointList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList unlockedPointList_ = emptyIntList();
-      private void ensureUnlockedPointListIsMutable() {
-        if (!unlockedPointList_.isModifiable()) {
-          unlockedPointList_ = makeMutableCopy(unlockedPointList_);
-        }
-        bitField0_ |= 0x00000010;
-      }
-      /**
-       * <code>repeated uint32 unlocked_point_list = 1;</code>
-       * @return A list containing the unlockedPointList.
-       */
-      public java.util.List<java.lang.Integer>
-          getUnlockedPointListList() {
-        unlockedPointList_.makeImmutable();
-        return unlockedPointList_;
-      }
-      /**
-       * <code>repeated uint32 unlocked_point_list = 1;</code>
-       * @return The count of unlockedPointList.
-       */
-      public int getUnlockedPointListCount() {
-        return unlockedPointList_.size();
-      }
-      /**
-       * <code>repeated uint32 unlocked_point_list = 1;</code>
-       * @param index The index of the element to return.
-       * @return The unlockedPointList at the given index.
-       */
-      public int getUnlockedPointList(int index) {
-        return unlockedPointList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 unlocked_point_list = 1;</code>
-       * @param index The index to set the value at.
-       * @param value The unlockedPointList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUnlockedPointList(
-          int index, int value) {
-
-        ensureUnlockedPointListIsMutable();
-        unlockedPointList_.setInt(index, value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 unlocked_point_list = 1;</code>
-       * @param value The unlockedPointList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addUnlockedPointList(int value) {
-
-        ensureUnlockedPointListIsMutable();
-        unlockedPointList_.addInt(value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 unlocked_point_list = 1;</code>
-       * @param values The unlockedPointList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllUnlockedPointList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureUnlockedPointListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, unlockedPointList_);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 unlocked_point_list = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUnlockedPointList() {
-        unlockedPointList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList hidePointList_ = emptyIntList();
-      private void ensureHidePointListIsMutable() {
-        if (!hidePointList_.isModifiable()) {
-          hidePointList_ = makeMutableCopy(hidePointList_);
-        }
-        bitField0_ |= 0x00000020;
-      }
-      /**
-       * <code>repeated uint32 hide_point_list = 4;</code>
-       * @return A list containing the hidePointList.
-       */
-      public java.util.List<java.lang.Integer>
-          getHidePointListList() {
-        hidePointList_.makeImmutable();
-        return hidePointList_;
-      }
-      /**
-       * <code>repeated uint32 hide_point_list = 4;</code>
-       * @return The count of hidePointList.
-       */
-      public int getHidePointListCount() {
-        return hidePointList_.size();
-      }
-      /**
-       * <code>repeated uint32 hide_point_list = 4;</code>
-       * @param index The index of the element to return.
-       * @return The hidePointList at the given index.
-       */
-      public int getHidePointList(int index) {
-        return hidePointList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 hide_point_list = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The hidePointList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHidePointList(
-          int index, int value) {
-
-        ensureHidePointListIsMutable();
-        hidePointList_.setInt(index, value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 hide_point_list = 4;</code>
-       * @param value The hidePointList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addHidePointList(int value) {
-
-        ensureHidePointListIsMutable();
-        hidePointList_.addInt(value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 hide_point_list = 4;</code>
-       * @param values The hidePointList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllHidePointList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureHidePointListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, hidePointList_);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 hide_point_list = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHidePointList() {
-        hidePointList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList lPEHNGHGPPL_ = emptyIntList();
-      private void ensureLPEHNGHGPPLIsMutable() {
-        if (!lPEHNGHGPPL_.isModifiable()) {
-          lPEHNGHGPPL_ = makeMutableCopy(lPEHNGHGPPL_);
-        }
-        bitField0_ |= 0x00000040;
-      }
-      /**
-       * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-       * @return A list containing the lPEHNGHGPPL.
-       */
-      public java.util.List<java.lang.Integer>
-          getLPEHNGHGPPLList() {
-        lPEHNGHGPPL_.makeImmutable();
-        return lPEHNGHGPPL_;
-      }
-      /**
-       * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-       * @return The count of lPEHNGHGPPL.
-       */
-      public int getLPEHNGHGPPLCount() {
-        return lPEHNGHGPPL_.size();
-      }
-      /**
-       * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-       * @param index The index of the element to return.
-       * @return The lPEHNGHGPPL at the given index.
-       */
-      public int getLPEHNGHGPPL(int index) {
-        return lPEHNGHGPPL_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-       * @param index The index to set the value at.
-       * @param value The lPEHNGHGPPL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLPEHNGHGPPL(
-          int index, int value) {
-
-        ensureLPEHNGHGPPLIsMutable();
-        lPEHNGHGPPL_.setInt(index, value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-       * @param value The lPEHNGHGPPL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addLPEHNGHGPPL(int value) {
-
-        ensureLPEHNGHGPPLIsMutable();
-        lPEHNGHGPPL_.addInt(value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-       * @param values The lPEHNGHGPPL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllLPEHNGHGPPL(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureLPEHNGHGPPLIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, lPEHNGHGPPL_);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LPEHNGHGPPL = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLPEHNGHGPPL() {
-        lPEHNGHGPPL_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -2062,7 +1566,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         if (!groupUnlimitPointList_.isModifiable()) {
           groupUnlimitPointList_ = makeMutableCopy(groupUnlimitPointList_);
         }
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <code>repeated uint32 group_unlimit_point_list = 2;</code>
@@ -2099,7 +1603,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
 
         ensureGroupUnlimitPointListIsMutable();
         groupUnlimitPointList_.setInt(index, value);
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2112,7 +1616,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
 
         ensureGroupUnlimitPointListIsMutable();
         groupUnlimitPointList_.addInt(value);
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2126,7 +1630,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         ensureGroupUnlimitPointListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, groupUnlimitPointList_);
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2136,7 +1640,491 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearGroupUnlimitPointList() {
         groupUnlimitPointList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList lockedPointList_ = emptyIntList();
+      private void ensureLockedPointListIsMutable() {
+        if (!lockedPointList_.isModifiable()) {
+          lockedPointList_ = makeMutableCopy(lockedPointList_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 locked_point_list = 3;</code>
+       * @return A list containing the lockedPointList.
+       */
+      public java.util.List<java.lang.Integer>
+          getLockedPointListList() {
+        lockedPointList_.makeImmutable();
+        return lockedPointList_;
+      }
+      /**
+       * <code>repeated uint32 locked_point_list = 3;</code>
+       * @return The count of lockedPointList.
+       */
+      public int getLockedPointListCount() {
+        return lockedPointList_.size();
+      }
+      /**
+       * <code>repeated uint32 locked_point_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The lockedPointList at the given index.
+       */
+      public int getLockedPointList(int index) {
+        return lockedPointList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 locked_point_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The lockedPointList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLockedPointList(
+          int index, int value) {
+
+        ensureLockedPointListIsMutable();
+        lockedPointList_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 locked_point_list = 3;</code>
+       * @param value The lockedPointList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addLockedPointList(int value) {
+
+        ensureLockedPointListIsMutable();
+        lockedPointList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 locked_point_list = 3;</code>
+       * @param values The lockedPointList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllLockedPointList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureLockedPointListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, lockedPointList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 locked_point_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLockedPointList() {
+        lockedPointList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList hidePointList_ = emptyIntList();
+      private void ensureHidePointListIsMutable() {
+        if (!hidePointList_.isModifiable()) {
+          hidePointList_ = makeMutableCopy(hidePointList_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated uint32 hide_point_list = 4;</code>
+       * @return A list containing the hidePointList.
+       */
+      public java.util.List<java.lang.Integer>
+          getHidePointListList() {
+        hidePointList_.makeImmutable();
+        return hidePointList_;
+      }
+      /**
+       * <code>repeated uint32 hide_point_list = 4;</code>
+       * @return The count of hidePointList.
+       */
+      public int getHidePointListCount() {
+        return hidePointList_.size();
+      }
+      /**
+       * <code>repeated uint32 hide_point_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The hidePointList at the given index.
+       */
+      public int getHidePointList(int index) {
+        return hidePointList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 hide_point_list = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The hidePointList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHidePointList(
+          int index, int value) {
+
+        ensureHidePointListIsMutable();
+        hidePointList_.setInt(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 hide_point_list = 4;</code>
+       * @param value The hidePointList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addHidePointList(int value) {
+
+        ensureHidePointListIsMutable();
+        hidePointList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 hide_point_list = 4;</code>
+       * @param values The hidePointList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllHidePointList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureHidePointListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, hidePointList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 hide_point_list = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHidePointList() {
+        hidePointList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList toBeExploreDungeonEntryList_ = emptyIntList();
+      private void ensureToBeExploreDungeonEntryListIsMutable() {
+        if (!toBeExploreDungeonEntryList_.isModifiable()) {
+          toBeExploreDungeonEntryList_ = makeMutableCopy(toBeExploreDungeonEntryList_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+       * @return A list containing the toBeExploreDungeonEntryList.
+       */
+      public java.util.List<java.lang.Integer>
+          getToBeExploreDungeonEntryListList() {
+        toBeExploreDungeonEntryList_.makeImmutable();
+        return toBeExploreDungeonEntryList_;
+      }
+      /**
+       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+       * @return The count of toBeExploreDungeonEntryList.
+       */
+      public int getToBeExploreDungeonEntryListCount() {
+        return toBeExploreDungeonEntryList_.size();
+      }
+      /**
+       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+       * @param index The index of the element to return.
+       * @return The toBeExploreDungeonEntryList at the given index.
+       */
+      public int getToBeExploreDungeonEntryList(int index) {
+        return toBeExploreDungeonEntryList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+       * @param index The index to set the value at.
+       * @param value The toBeExploreDungeonEntryList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setToBeExploreDungeonEntryList(
+          int index, int value) {
+
+        ensureToBeExploreDungeonEntryListIsMutable();
+        toBeExploreDungeonEntryList_.setInt(index, value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+       * @param value The toBeExploreDungeonEntryList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addToBeExploreDungeonEntryList(int value) {
+
+        ensureToBeExploreDungeonEntryListIsMutable();
+        toBeExploreDungeonEntryList_.addInt(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+       * @param values The toBeExploreDungeonEntryList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllToBeExploreDungeonEntryList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureToBeExploreDungeonEntryListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, toBeExploreDungeonEntryList_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 to_be_explore_dungeon_entry_list = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearToBeExploreDungeonEntryList() {
+        toBeExploreDungeonEntryList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList unhidePointList_ = emptyIntList();
+      private void ensureUnhidePointListIsMutable() {
+        if (!unhidePointList_.isModifiable()) {
+          unhidePointList_ = makeMutableCopy(unhidePointList_);
+        }
+        bitField0_ |= 0x00000040;
+      }
+      /**
+       * <code>repeated uint32 unhide_point_list = 7;</code>
+       * @return A list containing the unhidePointList.
+       */
+      public java.util.List<java.lang.Integer>
+          getUnhidePointListList() {
+        unhidePointList_.makeImmutable();
+        return unhidePointList_;
+      }
+      /**
+       * <code>repeated uint32 unhide_point_list = 7;</code>
+       * @return The count of unhidePointList.
+       */
+      public int getUnhidePointListCount() {
+        return unhidePointList_.size();
+      }
+      /**
+       * <code>repeated uint32 unhide_point_list = 7;</code>
+       * @param index The index of the element to return.
+       * @return The unhidePointList at the given index.
+       */
+      public int getUnhidePointList(int index) {
+        return unhidePointList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 unhide_point_list = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The unhidePointList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnhidePointList(
+          int index, int value) {
+
+        ensureUnhidePointListIsMutable();
+        unhidePointList_.setInt(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unhide_point_list = 7;</code>
+       * @param value The unhidePointList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addUnhidePointList(int value) {
+
+        ensureUnhidePointListIsMutable();
+        unhidePointList_.addInt(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unhide_point_list = 7;</code>
+       * @param values The unhidePointList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUnhidePointList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureUnhidePointListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, unhidePointList_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unhide_point_list = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnhidePointList() {
+        unhidePointList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+
+      private boolean isRelogin_ ;
+      /**
+       * <code>bool is_relogin = 9;</code>
+       * @return The isRelogin.
+       */
+      @java.lang.Override
+      public boolean getIsRelogin() {
+        return isRelogin_;
+      }
+      /**
+       * <code>bool is_relogin = 9;</code>
+       * @param value The isRelogin to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsRelogin(boolean value) {
+
+        isRelogin_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_relogin = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsRelogin() {
         bitField0_ = (bitField0_ & ~0x00000080);
+        isRelogin_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList notExploredDungeonEntryList_ = emptyIntList();
+      private void ensureNotExploredDungeonEntryListIsMutable() {
+        if (!notExploredDungeonEntryList_.isModifiable()) {
+          notExploredDungeonEntryList_ = makeMutableCopy(notExploredDungeonEntryList_);
+        }
+        bitField0_ |= 0x00000100;
+      }
+      /**
+       * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+       * @return A list containing the notExploredDungeonEntryList.
+       */
+      public java.util.List<java.lang.Integer>
+          getNotExploredDungeonEntryListList() {
+        notExploredDungeonEntryList_.makeImmutable();
+        return notExploredDungeonEntryList_;
+      }
+      /**
+       * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+       * @return The count of notExploredDungeonEntryList.
+       */
+      public int getNotExploredDungeonEntryListCount() {
+        return notExploredDungeonEntryList_.size();
+      }
+      /**
+       * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+       * @param index The index of the element to return.
+       * @return The notExploredDungeonEntryList at the given index.
+       */
+      public int getNotExploredDungeonEntryList(int index) {
+        return notExploredDungeonEntryList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+       * @param index The index to set the value at.
+       * @param value The notExploredDungeonEntryList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNotExploredDungeonEntryList(
+          int index, int value) {
+
+        ensureNotExploredDungeonEntryListIsMutable();
+        notExploredDungeonEntryList_.setInt(index, value);
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+       * @param value The notExploredDungeonEntryList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addNotExploredDungeonEntryList(int value) {
+
+        ensureNotExploredDungeonEntryListIsMutable();
+        notExploredDungeonEntryList_.addInt(value);
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+       * @param values The notExploredDungeonEntryList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllNotExploredDungeonEntryList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureNotExploredDungeonEntryListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, notExploredDungeonEntryList_);
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 not_explored_dungeon_entry_list = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNotExploredDungeonEntryList() {
+        notExploredDungeonEntryList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000100);
         onChanged();
         return this;
       }
@@ -2146,10 +2134,10 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         if (!unlockAreaList_.isModifiable()) {
           unlockAreaList_ = makeMutableCopy(unlockAreaList_);
         }
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
       }
       /**
-       * <code>repeated uint32 unlock_area_list = 11;</code>
+       * <code>repeated uint32 unlock_area_list = 12;</code>
        * @return A list containing the unlockAreaList.
        */
       public java.util.List<java.lang.Integer>
@@ -2158,14 +2146,14 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         return unlockAreaList_;
       }
       /**
-       * <code>repeated uint32 unlock_area_list = 11;</code>
+       * <code>repeated uint32 unlock_area_list = 12;</code>
        * @return The count of unlockAreaList.
        */
       public int getUnlockAreaListCount() {
         return unlockAreaList_.size();
       }
       /**
-       * <code>repeated uint32 unlock_area_list = 11;</code>
+       * <code>repeated uint32 unlock_area_list = 12;</code>
        * @param index The index of the element to return.
        * @return The unlockAreaList at the given index.
        */
@@ -2173,7 +2161,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         return unlockAreaList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 unlock_area_list = 11;</code>
+       * <code>repeated uint32 unlock_area_list = 12;</code>
        * @param index The index to set the value at.
        * @param value The unlockAreaList to set.
        * @return This builder for chaining.
@@ -2183,12 +2171,12 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
 
         ensureUnlockAreaListIsMutable();
         unlockAreaList_.setInt(index, value);
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 unlock_area_list = 11;</code>
+       * <code>repeated uint32 unlock_area_list = 12;</code>
        * @param value The unlockAreaList to add.
        * @return This builder for chaining.
        */
@@ -2196,12 +2184,12 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
 
         ensureUnlockAreaListIsMutable();
         unlockAreaList_.addInt(value);
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 unlock_area_list = 11;</code>
+       * <code>repeated uint32 unlock_area_list = 12;</code>
        * @param values The unlockAreaList to add.
        * @return This builder for chaining.
        */
@@ -2210,24 +2198,24 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         ensureUnlockAreaListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, unlockAreaList_);
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 unlock_area_list = 11;</code>
+       * <code>repeated uint32 unlock_area_list = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockAreaList() {
         unlockAreaList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000200);
         onChanged();
         return this;
       }
 
       private int belongUid_ ;
       /**
-       * <code>uint32 belong_uid = 6;</code>
+       * <code>uint32 belong_uid = 13;</code>
        * @return The belongUid.
        */
       @java.lang.Override
@@ -2235,95 +2223,31 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         return belongUid_;
       }
       /**
-       * <code>uint32 belong_uid = 6;</code>
+       * <code>uint32 belong_uid = 13;</code>
        * @param value The belongUid to set.
        * @return This builder for chaining.
        */
       public Builder setBelongUid(int value) {
 
         belongUid_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 belong_uid = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBelongUid() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        belongUid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isRelogin_ ;
-      /**
-       * <code>bool is_relogin = 12;</code>
-       * @return The isRelogin.
-       */
-      @java.lang.Override
-      public boolean getIsRelogin() {
-        return isRelogin_;
-      }
-      /**
-       * <code>bool is_relogin = 12;</code>
-       * @param value The isRelogin to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsRelogin(boolean value) {
-
-        isRelogin_ = value;
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_relogin = 12;</code>
+       * <code>uint32 belong_uid = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsRelogin() {
+      public Builder clearBelongUid() {
         bitField0_ = (bitField0_ & ~0x00000400);
-        isRelogin_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 15;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 15;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        retcode_ = 0;
+        belongUid_ = 0;
         onChanged();
         return this;
       }
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 14;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -2331,24 +2255,108 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>uint32 scene_id = 14;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
       public Builder setSceneId(int value) {
 
         sceneId_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 scene_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneId() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        sceneId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList unlockedPointList_ = emptyIntList();
+      private void ensureUnlockedPointListIsMutable() {
+        if (!unlockedPointList_.isModifiable()) {
+          unlockedPointList_ = makeMutableCopy(unlockedPointList_);
+        }
+        bitField0_ |= 0x00001000;
+      }
+      /**
+       * <code>repeated uint32 unlocked_point_list = 15;</code>
+       * @return A list containing the unlockedPointList.
+       */
+      public java.util.List<java.lang.Integer>
+          getUnlockedPointListList() {
+        unlockedPointList_.makeImmutable();
+        return unlockedPointList_;
+      }
+      /**
+       * <code>repeated uint32 unlocked_point_list = 15;</code>
+       * @return The count of unlockedPointList.
+       */
+      public int getUnlockedPointListCount() {
+        return unlockedPointList_.size();
+      }
+      /**
+       * <code>repeated uint32 unlocked_point_list = 15;</code>
+       * @param index The index of the element to return.
+       * @return The unlockedPointList at the given index.
+       */
+      public int getUnlockedPointList(int index) {
+        return unlockedPointList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 unlocked_point_list = 15;</code>
+       * @param index The index to set the value at.
+       * @param value The unlockedPointList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnlockedPointList(
+          int index, int value) {
+
+        ensureUnlockedPointListIsMutable();
+        unlockedPointList_.setInt(index, value);
         bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 scene_id = 13;</code>
+       * <code>repeated uint32 unlocked_point_list = 15;</code>
+       * @param value The unlockedPointList to add.
        * @return This builder for chaining.
        */
-      public Builder clearSceneId() {
+      public Builder addUnlockedPointList(int value) {
+
+        ensureUnlockedPointListIsMutable();
+        unlockedPointList_.addInt(value);
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unlocked_point_list = 15;</code>
+       * @param values The unlockedPointList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUnlockedPointList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureUnlockedPointListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, unlockedPointList_);
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unlocked_point_list = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnlockedPointList() {
+        unlockedPointList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00001000);
-        sceneId_ = 0;
         onChanged();
         return this;
       }
@@ -2418,16 +2426,17 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026GetScenePointRsp.proto\"\331\002\n\020GetScenePoi" +
-      "ntRsp\022(\n to_be_explore_dungeon_entry_lis" +
-      "t\030\003 \003(\r\022\031\n\021locked_point_list\030\016 \003(\r\022\023\n\013PJ" +
-      "FMFICCDMB\030\005 \003(\r\022\031\n\021unhide_point_list\030\t \003" +
-      "(\r\022\033\n\023unlocked_point_list\030\001 \003(\r\022\027\n\017hide_" +
-      "point_list\030\004 \003(\r\022\023\n\013LPEHNGHGPPL\030\n \003(\r\022 \n" +
-      "\030group_unlimit_point_list\030\002 \003(\r\022\030\n\020unloc" +
-      "k_area_list\030\013 \003(\r\022\022\n\nbelong_uid\030\006 \001(\r\022\022\n" +
-      "\nis_relogin\030\014 \001(\010\022\017\n\007retcode\030\017 \001(\005\022\020\n\010sc" +
-      "ene_id\030\r \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "\n\026GetScenePointRsp.proto\"\201\003\n\020GetScenePoi" +
+      "ntRsp\022\'\n\037not_interact_dungeon_entry_list" +
+      "\030\001 \003(\r\022 \n\030group_unlimit_point_list\030\002 \003(\r" +
+      "\022\031\n\021locked_point_list\030\003 \003(\r\022\027\n\017hide_poin" +
+      "t_list\030\004 \003(\r\022(\n to_be_explore_dungeon_en" +
+      "try_list\030\005 \003(\r\022\017\n\007retcode\030\006 \001(\005\022\031\n\021unhid" +
+      "e_point_list\030\007 \003(\r\022\022\n\nis_relogin\030\t \001(\010\022\'" +
+      "\n\037not_explored_dungeon_entry_list\030\013 \003(\r\022" +
+      "\030\n\020unlock_area_list\030\014 \003(\r\022\022\n\nbelong_uid\030" +
+      "\r \001(\r\022\020\n\010scene_id\030\016 \001(\r\022\033\n\023unlocked_poin" +
+      "t_list\030\017 \003(\rB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -2439,7 +2448,7 @@ public final class GetScenePointRspOuterClass extends com.google.protobuf.Genera
     internal_static_GetScenePointRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetScenePointRsp_descriptor,
-        new java.lang.String[] { "ToBeExploreDungeonEntryList", "LockedPointList", "PJFMFICCDMB", "UnhidePointList", "UnlockedPointList", "HidePointList", "LPEHNGHGPPL", "GroupUnlimitPointList", "UnlockAreaList", "BelongUid", "IsRelogin", "Retcode", "SceneId", });
+        new java.lang.String[] { "NotInteractDungeonEntryList", "GroupUnlimitPointList", "LockedPointList", "HidePointList", "ToBeExploreDungeonEntryList", "Retcode", "UnhidePointList", "IsRelogin", "NotExploredDungeonEntryList", "UnlockAreaList", "BelongUid", "SceneId", "UnlockedPointList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

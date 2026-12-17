@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InBattleMechanicusSettleReason.proto";
+
+message InBattleMechanicusSettleNotify {
+  InBattleMechanicusSettleReason HDGJDMEDPEC = 1;
+  uint64 scene_time_ms = 2;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMetaTriggerElementReaction {
+  uint32 HILIEFHHKKD = 2;
+  uint32 LDOEBEKJJOJ = 7;
+  uint32 EEAIDGNLLDD = 9;
+  uint32 trigger_entity_id = 10;
+  int32 hit_index = 11;
+}

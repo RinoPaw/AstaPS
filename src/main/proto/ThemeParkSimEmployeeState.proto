@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum ThemeParkSimEmployeeState {
+  ThemeParkSimEmployeeState_THEME_PARK_SIM_EMPLOYEE_STATE_NONE = 0;
+  ThemeParkSimEmployeeState_THEME_PARK_SIM_EMPLOYEE_STATE_HIRED = 1;
+  ThemeParkSimEmployeeState_THEME_PARK_SIM_EMPLOYEE_STATE_CANDIDATE = 2;
+  ThemeParkSimEmployeeState_THEME_PARK_SIM_EMPLOYEE_STATE_WORKED = 3;
+}

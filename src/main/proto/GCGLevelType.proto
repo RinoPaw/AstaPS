@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum GCGLevelType {
+  GCGLevelType_GCG_LEVEL_NONE = 0;
+  GCGLevelType_GCG_LEVEL_CONST = 1;
+  GCGLevelType_GCG_LEVEL_WEEK = 2;
+  GCGLevelType_GCG_LEVEL_WORLD = 3;
+  GCGLevelType_GCG_LEVEL_BOSS = 4;
+  GCGLevelType_GCG_LEVEL_CHARACTER = 5;
+  GCGLevelType_GCG_LEVEL_BREAK = 6;
+  GCGLevelType_GCG_LEVEL_QUEST = 7;
+  GCGLevelType_GCG_LEVEL_GUIDE_GROUP = 8;
+  GCGLevelType_GCG_LEVEL_OTHER = 9;
+  GCGLevelType_GCG_LEVEL_JOURNEY = 10;
+  GCGLevelType_GCG_LEVEL_PVE = 11;
+  GCGLevelType_GCG_LEVEL_PVE_INFINITE = 12;
+  GCGLevelType_GCG_LEVEL_PVE_PUZZLE = 13;
+}

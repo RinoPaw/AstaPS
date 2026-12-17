@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondVector3Config.proto";
+
+message _BeyondFireEffectByAbsPosMpActionConfig {
+  int32 CLEFHMLGNIM = 1;
+  BeyondVector3Config born_pos = 2;
+  BeyondVector3Config born_rot = 3;
+  float NCMDLLPBLEJ = 4;
+  BeyondConfigReferenceConfig JPPNLBNCKLK = 5;
+  bool NENHBMCHEBE = 6;
+}

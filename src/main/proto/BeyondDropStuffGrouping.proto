@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondDropStuffGrouping {
+  BeyondDropStuffGrouping_INDIVIDUAL = 0;
+  BeyondDropStuffGrouping_GROUP = 1;
+}

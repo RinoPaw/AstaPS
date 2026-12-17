@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum AreaPlayType {
+  AreaPlayType_AREA_PLAY_NONE = 0;
+  AreaPlayType_AREA_PLAY_CLIMATE = 1;
+  AreaPlayType_AREA_PLAY_REGIONAL_PLAY = 2;
+}

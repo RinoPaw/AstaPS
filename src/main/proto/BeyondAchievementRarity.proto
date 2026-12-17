@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondAchievementRarity {
+  BeyondAchievementRarity_GOLD = 0;
+  BeyondAchievementRarity_SILVER = 1;
+  BeyondAchievementRarity_BRONZE = 2;
+}

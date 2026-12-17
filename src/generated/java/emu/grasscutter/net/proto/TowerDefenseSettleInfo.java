@@ -31,52 +31,52 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_succ = 7;</code>
+     * <code>bool is_succ = 4;</code>
      * @return The isSucc.
      */
     boolean getIsSucc();
 
     /**
-     * <code>bool is_new_record = 12;</code>
+     * <code>bool is_new_record = 5;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 _succ_wave = 13;</code>
-     * @return The succWave.
-     */
-    int getSuccWave();
-
-    /**
-     * <code>uint32 _left_hp = 3;</code>
+     * <code>uint32 _left_hp = 8;</code>
      * @return The leftHp.
      */
     int getLeftHp();
 
     /**
-     * <code>uint32 kill_num = 2;</code>
-     * @return The killNum.
+     * <code>uint32 max_hp = 11;</code>
+     * @return The maxHp.
      */
-    int getKillNum();
+    int getMaxHp();
 
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>uint32 _max_wave = 11;</code>
+     * <code>uint32 _max_wave = 13;</code>
      * @return The maxWave.
      */
     int getMaxWave();
 
     /**
-     * <code>uint32 max_hp = 5;</code>
-     * @return The maxHp.
+     * <code>uint32 _succ_wave = 14;</code>
+     * @return The succWave.
      */
-    int getMaxHp();
+    int getSuccWave();
+
+    /**
+     * <code>uint32 kill_num = 15;</code>
+     * @return The killNum.
+     */
+    int getKillNum();
   }
   /**
    * Protobuf type {@code _TowerDefenseSettleInfo}
@@ -120,10 +120,10 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.TowerDefenseSettleInfo._TowerDefenseSettleInfo.class, emu.grasscutter.net.proto.TowerDefenseSettleInfo._TowerDefenseSettleInfo.Builder.class);
     }
 
-    public static final int IS_SUCC_FIELD_NUMBER = 7;
+    public static final int IS_SUCC_FIELD_NUMBER = 4;
     private boolean isSucc_ = false;
     /**
-     * <code>bool is_succ = 7;</code>
+     * <code>bool is_succ = 4;</code>
      * @return The isSucc.
      */
     @java.lang.Override
@@ -131,10 +131,10 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
       return isSucc_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 12;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 5;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 12;</code>
+     * <code>bool is_new_record = 5;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -142,21 +142,10 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
       return isNewRecord_;
     }
 
-    public static final int _SUCC_WAVE_FIELD_NUMBER = 13;
-    private int SuccWave_ = 0;
-    /**
-     * <code>uint32 _succ_wave = 13;</code>
-     * @return The succWave.
-     */
-    @java.lang.Override
-    public int getSuccWave() {
-      return SuccWave_;
-    }
-
-    public static final int _LEFT_HP_FIELD_NUMBER = 3;
+    public static final int _LEFT_HP_FIELD_NUMBER = 8;
     private int LeftHp_ = 0;
     /**
-     * <code>uint32 _left_hp = 3;</code>
+     * <code>uint32 _left_hp = 8;</code>
      * @return The leftHp.
      */
     @java.lang.Override
@@ -164,21 +153,21 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
       return LeftHp_;
     }
 
-    public static final int KILL_NUM_FIELD_NUMBER = 2;
-    private int killNum_ = 0;
+    public static final int MAX_HP_FIELD_NUMBER = 11;
+    private int maxHp_ = 0;
     /**
-     * <code>uint32 kill_num = 2;</code>
-     * @return The killNum.
+     * <code>uint32 max_hp = 11;</code>
+     * @return The maxHp.
      */
     @java.lang.Override
-    public int getKillNum() {
-      return killNum_;
+    public int getMaxHp() {
+      return maxHp_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 8;
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 12;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -186,10 +175,10 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
       return levelId_;
     }
 
-    public static final int _MAX_WAVE_FIELD_NUMBER = 11;
+    public static final int _MAX_WAVE_FIELD_NUMBER = 13;
     private int MaxWave_ = 0;
     /**
-     * <code>uint32 _max_wave = 11;</code>
+     * <code>uint32 _max_wave = 13;</code>
      * @return The maxWave.
      */
     @java.lang.Override
@@ -197,15 +186,26 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
       return MaxWave_;
     }
 
-    public static final int MAX_HP_FIELD_NUMBER = 5;
-    private int maxHp_ = 0;
+    public static final int _SUCC_WAVE_FIELD_NUMBER = 14;
+    private int SuccWave_ = 0;
     /**
-     * <code>uint32 max_hp = 5;</code>
-     * @return The maxHp.
+     * <code>uint32 _succ_wave = 14;</code>
+     * @return The succWave.
      */
     @java.lang.Override
-    public int getMaxHp() {
-      return maxHp_;
+    public int getSuccWave() {
+      return SuccWave_;
+    }
+
+    public static final int KILL_NUM_FIELD_NUMBER = 15;
+    private int killNum_ = 0;
+    /**
+     * <code>uint32 kill_num = 15;</code>
+     * @return The killNum.
+     */
+    @java.lang.Override
+    public int getKillNum() {
+      return killNum_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -222,65 +222,65 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (killNum_ != 0) {
-        output.writeUInt32(2, killNum_);
-      }
-      if (LeftHp_ != 0) {
-        output.writeUInt32(3, LeftHp_);
-      }
-      if (maxHp_ != 0) {
-        output.writeUInt32(5, maxHp_);
-      }
       if (isSucc_ != false) {
-        output.writeBool(7, isSucc_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(8, levelId_);
-      }
-      if (MaxWave_ != 0) {
-        output.writeUInt32(11, MaxWave_);
+        output.writeBool(4, isSucc_);
       }
       if (isNewRecord_ != false) {
-        output.writeBool(12, isNewRecord_);
+        output.writeBool(5, isNewRecord_);
+      }
+      if (LeftHp_ != 0) {
+        output.writeUInt32(8, LeftHp_);
+      }
+      if (maxHp_ != 0) {
+        output.writeUInt32(11, maxHp_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(12, levelId_);
+      }
+      if (MaxWave_ != 0) {
+        output.writeUInt32(13, MaxWave_);
       }
       if (SuccWave_ != 0) {
-        output.writeUInt32(13, SuccWave_);
+        output.writeUInt32(14, SuccWave_);
+      }
+      if (killNum_ != 0) {
+        output.writeUInt32(15, killNum_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (killNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, killNum_);
-      }
-      if (LeftHp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, LeftHp_);
-      }
-      if (maxHp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, maxHp_);
-      }
       if (isSucc_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isSucc_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, levelId_);
-      }
-      if (MaxWave_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, MaxWave_);
+          .computeBoolSize(4, isSucc_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isNewRecord_);
+          .computeBoolSize(5, isNewRecord_);
+      }
+      if (LeftHp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, LeftHp_);
+      }
+      if (maxHp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, maxHp_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, levelId_);
+      }
+      if (MaxWave_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, MaxWave_);
       }
       if (SuccWave_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, SuccWave_);
+          .computeUInt32Size(14, SuccWave_);
+      }
+      if (killNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, killNum_);
       }
       return size;
     }
@@ -310,18 +310,18 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
           != other.getIsSucc()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
-      if (getSuccWave()
-          != other.getSuccWave()) return false;
       if (getLeftHp()
           != other.getLeftHp()) return false;
-      if (getKillNum()
-          != other.getKillNum()) return false;
+      if (getMaxHp()
+          != other.getMaxHp()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
       if (getMaxWave()
           != other.getMaxWave()) return false;
-      if (getMaxHp()
-          != other.getMaxHp()) return false;
+      if (getSuccWave()
+          != other.getSuccWave()) return false;
+      if (getKillNum()
+          != other.getKillNum()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -339,18 +339,18 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + _SUCC_WAVE_FIELD_NUMBER;
-      hash = (53 * hash) + getSuccWave();
       hash = (37 * hash) + _LEFT_HP_FIELD_NUMBER;
       hash = (53 * hash) + getLeftHp();
-      hash = (37 * hash) + KILL_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getKillNum();
+      hash = (37 * hash) + MAX_HP_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxHp();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + _MAX_WAVE_FIELD_NUMBER;
       hash = (53 * hash) + getMaxWave();
-      hash = (37 * hash) + MAX_HP_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxHp();
+      hash = (37 * hash) + _SUCC_WAVE_FIELD_NUMBER;
+      hash = (53 * hash) + getSuccWave();
+      hash = (37 * hash) + KILL_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getKillNum();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -484,12 +484,12 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         bitField0_ = 0;
         isSucc_ = false;
         isNewRecord_ = false;
-        SuccWave_ = 0;
         LeftHp_ = 0;
-        killNum_ = 0;
+        maxHp_ = 0;
         levelId_ = 0;
         MaxWave_ = 0;
-        maxHp_ = 0;
+        SuccWave_ = 0;
+        killNum_ = 0;
         return this;
       }
 
@@ -530,22 +530,22 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
           result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.SuccWave_ = SuccWave_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.LeftHp_ = LeftHp_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.killNum_ = killNum_;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.maxHp_ = maxHp_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.MaxWave_ = MaxWave_;
         }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.SuccWave_ = SuccWave_;
+        }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.maxHp_ = maxHp_;
+          result.killNum_ = killNum_;
         }
       }
 
@@ -567,14 +567,11 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getSuccWave() != 0) {
-          setSuccWave(other.getSuccWave());
-        }
         if (other.getLeftHp() != 0) {
           setLeftHp(other.getLeftHp());
         }
-        if (other.getKillNum() != 0) {
-          setKillNum(other.getKillNum());
+        if (other.getMaxHp() != 0) {
+          setMaxHp(other.getMaxHp());
         }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
@@ -582,8 +579,11 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         if (other.getMaxWave() != 0) {
           setMaxWave(other.getMaxWave());
         }
-        if (other.getMaxHp() != 0) {
-          setMaxHp(other.getMaxHp());
+        if (other.getSuccWave() != 0) {
+          setSuccWave(other.getSuccWave());
+        }
+        if (other.getKillNum() != 0) {
+          setKillNum(other.getKillNum());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -609,46 +609,46 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 16: {
-                killNum_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 16
-              case 24: {
-                LeftHp_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 40: {
-                maxHp_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 40
-              case 56: {
+              case 32: {
                 isSucc_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 64: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 64
-              case 88: {
-                MaxWave_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 88
-              case 96: {
+              } // case 32
+              case 40: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
-              case 104: {
-                SuccWave_ = input.readUInt32();
+              } // case 40
+              case 64: {
+                LeftHp_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
+              } // case 64
+              case 88: {
+                maxHp_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 88
+              case 96: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
+              case 104: {
+                MaxWave_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
               } // case 104
+              case 112: {
+                SuccWave_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 112
+              case 120: {
+                killNum_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -668,7 +668,7 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
 
       private boolean isSucc_ ;
       /**
-       * <code>bool is_succ = 7;</code>
+       * <code>bool is_succ = 4;</code>
        * @return The isSucc.
        */
       @java.lang.Override
@@ -676,7 +676,7 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         return isSucc_;
       }
       /**
-       * <code>bool is_succ = 7;</code>
+       * <code>bool is_succ = 4;</code>
        * @param value The isSucc to set.
        * @return This builder for chaining.
        */
@@ -688,7 +688,7 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool is_succ = 7;</code>
+       * <code>bool is_succ = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsSucc() {
@@ -700,7 +700,7 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 12;</code>
+       * <code>bool is_new_record = 5;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -708,7 +708,7 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 12;</code>
+       * <code>bool is_new_record = 5;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -720,7 +720,7 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool is_new_record = 12;</code>
+       * <code>bool is_new_record = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -730,41 +730,9 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private int SuccWave_ ;
-      /**
-       * <code>uint32 _succ_wave = 13;</code>
-       * @return The succWave.
-       */
-      @java.lang.Override
-      public int getSuccWave() {
-        return SuccWave_;
-      }
-      /**
-       * <code>uint32 _succ_wave = 13;</code>
-       * @param value The succWave to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSuccWave(int value) {
-
-        SuccWave_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _succ_wave = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSuccWave() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        SuccWave_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int LeftHp_ ;
       /**
-       * <code>uint32 _left_hp = 3;</code>
+       * <code>uint32 _left_hp = 8;</code>
        * @return The leftHp.
        */
       @java.lang.Override
@@ -772,127 +740,31 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         return LeftHp_;
       }
       /**
-       * <code>uint32 _left_hp = 3;</code>
+       * <code>uint32 _left_hp = 8;</code>
        * @param value The leftHp to set.
        * @return This builder for chaining.
        */
       public Builder setLeftHp(int value) {
 
         LeftHp_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _left_hp = 3;</code>
+       * <code>uint32 _left_hp = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearLeftHp() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         LeftHp_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int killNum_ ;
-      /**
-       * <code>uint32 kill_num = 2;</code>
-       * @return The killNum.
-       */
-      @java.lang.Override
-      public int getKillNum() {
-        return killNum_;
-      }
-      /**
-       * <code>uint32 kill_num = 2;</code>
-       * @param value The killNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKillNum(int value) {
-
-        killNum_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 kill_num = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKillNum() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        killNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 8;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 8;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int MaxWave_ ;
-      /**
-       * <code>uint32 _max_wave = 11;</code>
-       * @return The maxWave.
-       */
-      @java.lang.Override
-      public int getMaxWave() {
-        return MaxWave_;
-      }
-      /**
-       * <code>uint32 _max_wave = 11;</code>
-       * @param value The maxWave to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxWave(int value) {
-
-        MaxWave_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _max_wave = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaxWave() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        MaxWave_ = 0;
         onChanged();
         return this;
       }
 
       private int maxHp_ ;
       /**
-       * <code>uint32 max_hp = 5;</code>
+       * <code>uint32 max_hp = 11;</code>
        * @return The maxHp.
        */
       @java.lang.Override
@@ -900,24 +772,152 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
         return maxHp_;
       }
       /**
-       * <code>uint32 max_hp = 5;</code>
+       * <code>uint32 max_hp = 11;</code>
        * @param value The maxHp to set.
        * @return This builder for chaining.
        */
       public Builder setMaxHp(int value) {
 
         maxHp_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 max_hp = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaxHp() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        maxHp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 12;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 12;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int MaxWave_ ;
+      /**
+       * <code>uint32 _max_wave = 13;</code>
+       * @return The maxWave.
+       */
+      @java.lang.Override
+      public int getMaxWave() {
+        return MaxWave_;
+      }
+      /**
+       * <code>uint32 _max_wave = 13;</code>
+       * @param value The maxWave to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaxWave(int value) {
+
+        MaxWave_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _max_wave = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaxWave() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        MaxWave_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int SuccWave_ ;
+      /**
+       * <code>uint32 _succ_wave = 14;</code>
+       * @return The succWave.
+       */
+      @java.lang.Override
+      public int getSuccWave() {
+        return SuccWave_;
+      }
+      /**
+       * <code>uint32 _succ_wave = 14;</code>
+       * @param value The succWave to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuccWave(int value) {
+
+        SuccWave_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _succ_wave = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSuccWave() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        SuccWave_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int killNum_ ;
+      /**
+       * <code>uint32 kill_num = 15;</code>
+       * @return The killNum.
+       */
+      @java.lang.Override
+      public int getKillNum() {
+        return killNum_;
+      }
+      /**
+       * <code>uint32 kill_num = 15;</code>
+       * @param value The killNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKillNum(int value) {
+
+        killNum_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 max_hp = 5;</code>
+       * <code>uint32 kill_num = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMaxHp() {
+      public Builder clearKillNum() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        maxHp_ = 0;
+        killNum_ = 0;
         onChanged();
         return this;
       }
@@ -988,11 +988,11 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_TowerDefenseSettleInfo.proto\"\256\001\n\027_Tow" +
-      "erDefenseSettleInfo\022\017\n\007is_succ\030\007 \001(\010\022\025\n\r" +
-      "is_new_record\030\014 \001(\010\022\022\n\n_succ_wave\030\r \001(\r\022" +
-      "\020\n\010_left_hp\030\003 \001(\r\022\020\n\010kill_num\030\002 \001(\r\022\020\n\010l" +
-      "evel_id\030\010 \001(\r\022\021\n\t_max_wave\030\013 \001(\r\022\016\n\006max_" +
-      "hp\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "erDefenseSettleInfo\022\017\n\007is_succ\030\004 \001(\010\022\025\n\r" +
+      "is_new_record\030\005 \001(\010\022\020\n\010_left_hp\030\010 \001(\r\022\016\n" +
+      "\006max_hp\030\013 \001(\r\022\020\n\010level_id\030\014 \001(\r\022\021\n\t_max_" +
+      "wave\030\r \001(\r\022\022\n\n_succ_wave\030\016 \001(\r\022\020\n\010kill_n" +
+      "um\030\017 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1004,7 +1004,7 @@ public final class TowerDefenseSettleInfo extends com.google.protobuf.GeneratedF
     internal_static__TowerDefenseSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TowerDefenseSettleInfo_descriptor,
-        new java.lang.String[] { "IsSucc", "IsNewRecord", "SuccWave", "LeftHp", "KillNum", "LevelId", "MaxWave", "MaxHp", });
+        new java.lang.String[] { "IsSucc", "IsNewRecord", "LeftHp", "MaxHp", "LevelId", "MaxWave", "SuccWave", "KillNum", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

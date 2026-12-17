@@ -1,13 +1,14 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanternRiteV4DetailInfoOuterClass";
 
-import "EIKPBFHDENP.proto";
-import "LPDPPPHCNLA.proto";
-import "NMGCANGGNKB.proto";
+import "DBDAPFHEKEM.proto";
+import "EFGEDCHGPDJ.proto";
+import "GLHFPONHHNE.proto";
 
 message _LanternRiteV4DetailInfo {
-  EIKPBFHDENP MIMIPBMJFEK = 20000;
-  LPDPPPHCNLA BMMIHMMPHDD = 20001;
-  NMGCANGGNKB IOLIBNOCBBB = 20002;
+  GLHFPONHHNE HAGKMAOGFOM = 1;
+  EFGEDCHGPDJ KOBPLPLKKKN = 2;
+  DBDAPFHEKEM HOKJDCCCLKH = 3;
 }

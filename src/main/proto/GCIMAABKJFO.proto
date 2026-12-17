@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum GCIMAABKJFO {
+  GCIMAABKJFO_NONE = 0;
+  GCIMAABKJFO_LOCAL_BULLET = 1;
+  GCIMAABKJFO_DROP_GATHER = 2;
+  GCIMAABKJFO_ESP = 3;
+}

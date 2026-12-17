@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FurnitureMakeSlot.proto";
+import "ItemParam.proto";
+
+// CmdId: 9601
+message _TakeFurnitureMakeAllRsp {
+  repeated ItemParam output_item_list = 5;
+  repeated uint32 _make_id_list = 6;
+  repeated ItemParam return_item_list = 8;
+  FurnitureMakeSlot furniture_make_slot = 13;
+  int32 retcode = 15;
+}

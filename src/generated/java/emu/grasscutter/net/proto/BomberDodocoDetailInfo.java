@@ -31,27 +31,27 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE> 
+    java.util.List<emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry> 
         getLevelInfoListList();
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
-    emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE getLevelInfoList(int index);
+    emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry getLevelInfoList(int index);
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAEOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
-    emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAEOrBuilder getLevelInfoListOrBuilder(
+    emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,630 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.class, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE> levelInfoList_;
+    public interface LevelInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_BomberDodocoDetailInfo.LevelInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>bool is_open = 1;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+
+      /**
+       * <code>uint32 level_id = 2;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+
+      /**
+       * <code>bool is_finish = 12;</code>
+       * @return The isFinish.
+       */
+      boolean getIsFinish();
+    }
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * Protobuf type {@code _BomberDodocoDetailInfo.LevelInfoEntry}
+     */
+    public static final class LevelInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_BomberDodocoDetailInfo.LevelInfoEntry)
+        LevelInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelInfoEntry");
+      }
+      // Use LevelInfoEntry.newBuilder() to construct.
+      private LevelInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelInfoEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BomberDodocoDetailInfo.internal_static__BomberDodocoDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BomberDodocoDetailInfo.internal_static__BomberDodocoDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BomberDodocoDetailInfo.internal_static__BomberDodocoDetailInfo_LevelInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder.class);
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 1;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 1;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      public static final int LEVEL_ID_FIELD_NUMBER = 2;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 2;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      public static final int IS_FINISH_FIELD_NUMBER = 12;
+      private boolean isFinish_ = false;
+      /**
+       * <code>bool is_finish = 12;</code>
+       * @return The isFinish.
+       */
+      @java.lang.Override
+      public boolean getIsFinish() {
+        return isFinish_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (isOpen_ != false) {
+          output.writeBool(1, isOpen_);
+        }
+        if (levelId_ != 0) {
+          output.writeUInt32(2, levelId_);
+        }
+        if (isFinish_ != false) {
+          output.writeBool(12, isFinish_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(1, isOpen_);
+        }
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(2, levelId_);
+        }
+        if (isFinish_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(12, isFinish_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry other = (emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry) obj;
+
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (getIsFinish()
+            != other.getIsFinish()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsFinish());
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _BomberDodocoDetailInfo.LevelInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_BomberDodocoDetailInfo.LevelInfoEntry)
+          emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BomberDodocoDetailInfo.internal_static__BomberDodocoDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BomberDodocoDetailInfo.internal_static__BomberDodocoDetailInfo_LevelInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          isOpen_ = false;
+          levelId_ = 0;
+          isFinish_ = false;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BomberDodocoDetailInfo.internal_static__BomberDodocoDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry build() {
+          emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry result = new emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.levelId_ = levelId_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.isFinish_ = isFinish_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.getDefaultInstance()) return this;
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          if (other.getIsFinish() != false) {
+            setIsFinish(other.getIsFinish());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 96: {
+                  isFinish_ = input.readBool();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 96
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 1;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 1;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 2;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 2;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isFinish_ ;
+        /**
+         * <code>bool is_finish = 12;</code>
+         * @return The isFinish.
+         */
+        @java.lang.Override
+        public boolean getIsFinish() {
+          return isFinish_;
+        }
+        /**
+         * <code>bool is_finish = 12;</code>
+         * @param value The isFinish to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsFinish(boolean value) {
+
+          isFinish_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_finish = 12;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsFinish() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          isFinish_ = false;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_BomberDodocoDetailInfo.LevelInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_BomberDodocoDetailInfo.LevelInfoEntry)
+      private static final emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelInfoEntry>() {
+        @java.lang.Override
+        public LevelInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry> levelInfoList_;
+    /**
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE> getLevelInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAEOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE getLevelInfoList(int index) {
+    public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+     * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAEOrBuilder getLevelInfoListOrBuilder(
+    public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
     }
@@ -153,7 +740,7 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(7, levelInfoList_.get(i));
+        output.writeMessage(2, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,10 +1044,10 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 58: {
-                emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE m =
+              case 18: {
+                emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.parser(),
+                        emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.parser(),
                         extensionRegistry);
                 if (levelInfoListBuilder_ == null) {
                   ensureLevelInfoListIsMutable();
@@ -469,7 +1056,7 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,22 +1074,22 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE> levelInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE>(levelInfoList_);
+          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry>(levelInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAEOrBuilder> levelInfoListBuilder_;
+          emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE> getLevelInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelInfoList_);
         } else {
@@ -510,7 +1097,7 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,9 +1107,9 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE getLevelInfoList(int index) {
+      public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);
         } else {
@@ -530,10 +1117,10 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE value) {
+          int index, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -545,10 +1132,10 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.set(index, builderForValue.build());
@@ -559,9 +1146,9 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public Builder addLevelInfoList(emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE value) {
+      public Builder addLevelInfoList(emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -573,10 +1160,10 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE value) {
+          int index, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -588,10 +1175,10 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(
-          emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder builderForValue) {
+          emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(builderForValue.build());
@@ -602,10 +1189,10 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(index, builderForValue.build());
@@ -616,10 +1203,10 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder addAllLevelInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry> values) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1218,7 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +1231,7 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,16 +1244,16 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder getLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAEOrBuilder getLevelInfoListOrBuilder(
+      public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
           int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);  } else {
@@ -674,9 +1261,9 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAEOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder> 
            getLevelInfoListOrBuilderList() {
         if (levelInfoListBuilder_ != null) {
           return levelInfoListBuilder_.getMessageOrBuilderList();
@@ -685,33 +1272,33 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder addLevelInfoListBuilder() {
+      public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.getDefaultInstance());
+            emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder addLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.getDefaultInstance());
+            index, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .FMCJAEEPDAE level_info_list = 7;</code>
+       * <code>repeated ._BomberDodocoDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder> 
            getLevelInfoListBuilderList() {
         return internalGetLevelInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAEOrBuilder> 
+          emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder> 
           internalGetLevelInfoListFieldBuilder() {
         if (levelInfoListBuilder_ == null) {
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAE.Builder, emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.FMCJAEEPDAEOrBuilder>(
+              emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.BomberDodocoDetailInfo._BomberDodocoDetailInfo.LevelInfoEntryOrBuilder>(
                   levelInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +1364,11 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__BomberDodocoDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__BomberDodocoDetailInfo_LevelInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__BomberDodocoDetailInfo_LevelInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,15 +1378,16 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_BomberDodocoDetailInfo.proto\032\021FMCJAEE" +
-      "PDAE.proto\"@\n\027_BomberDodocoDetailInfo\022%\n" +
-      "\017level_info_list\030\007 \003(\0132\014.FMCJAEEPDAEB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\035_BomberDodocoDetailInfo.proto\"\243\001\n\027_Bom" +
+      "berDodocoDetailInfo\022@\n\017level_info_list\030\002" +
+      " \003(\0132\'._BomberDodocoDetailInfo.LevelInfo" +
+      "Entry\032F\n\016LevelInfoEntry\022\017\n\007is_open\030\001 \001(\010" +
+      "\022\020\n\010level_id\030\002 \001(\r\022\021\n\tis_finish\030\014 \001(\010B\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.getDescriptor(),
         });
     internal_static__BomberDodocoDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -802,8 +1395,13 @@ public final class BomberDodocoDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BomberDodocoDetailInfo_descriptor,
         new java.lang.String[] { "LevelInfoList", });
+    internal_static__BomberDodocoDetailInfo_LevelInfoEntry_descriptor =
+      internal_static__BomberDodocoDetailInfo_descriptor.getNestedType(0);
+    internal_static__BomberDodocoDetailInfo_LevelInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__BomberDodocoDetailInfo_LevelInfoEntry_descriptor,
+        new java.lang.String[] { "IsOpen", "LevelId", "IsFinish", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.FMCJAEEPDAEOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -5,9 +5,10 @@ option java_package = "emu.grasscutter.net.proto";
 import "WidgetSlotOp.proto";
 import "WidgetSlotTag.proto";
 
+// CmdId: 3510
 message SetWidgetSlotRsp {
+  uint32 material_id = 3;
   repeated WidgetSlotTag tag_list = 4;
-  WidgetSlotOp op = 15;
-  int32 retcode = 6;
-  uint32 material_id = 7;
+  int32 retcode = 7;
+  WidgetSlotOp op = 8;
 }

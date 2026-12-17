@@ -31,31 +31,27 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_beyond_gacha_item_new = 13;</code>
-     * @return The isBeyondGachaItemNew.
-     */
-    boolean getIsBeyondGachaItemNew();
-
-    /**
-     * <code>.ItemParam item_param = 14;</code>
+     * <code>.ItemParam item_param = 2;</code>
      * @return Whether the itemParam field is set.
      */
     boolean hasItemParam();
     /**
-     * <code>.ItemParam item_param = 14;</code>
+     * <code>.ItemParam item_param = 2;</code>
      * @return The itemParam.
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParam();
     /**
-     * <code>.ItemParam item_param = 14;</code>
+     * <code>.ItemParam item_param = 2;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder();
+
+    /**
+     * <code>bool _is_beyond_gacha_item_new = 9;</code>
+     * @return The isBeyondGachaItemNew.
+     */
+    boolean getIsBeyondGachaItemNew();
   }
   /**
-   * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
-   * </pre>
-   *
    * Protobuf type {@code _BeyondGachaTransferItem}
    */
   public static final class _BeyondGachaTransferItem extends
@@ -98,21 +94,10 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
     }
 
     private int bitField0_;
-    public static final int _IS_BEYOND_GACHA_ITEM_NEW_FIELD_NUMBER = 13;
-    private boolean IsBeyondGachaItemNew_ = false;
-    /**
-     * <code>bool _is_beyond_gacha_item_new = 13;</code>
-     * @return The isBeyondGachaItemNew.
-     */
-    @java.lang.Override
-    public boolean getIsBeyondGachaItemNew() {
-      return IsBeyondGachaItemNew_;
-    }
-
-    public static final int ITEM_PARAM_FIELD_NUMBER = 14;
+    public static final int ITEM_PARAM_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam itemParam_;
     /**
-     * <code>.ItemParam item_param = 14;</code>
+     * <code>.ItemParam item_param = 2;</code>
      * @return Whether the itemParam field is set.
      */
     @java.lang.Override
@@ -120,7 +105,7 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ItemParam item_param = 14;</code>
+     * <code>.ItemParam item_param = 2;</code>
      * @return The itemParam.
      */
     @java.lang.Override
@@ -128,11 +113,22 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
       return itemParam_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : itemParam_;
     }
     /**
-     * <code>.ItemParam item_param = 14;</code>
+     * <code>.ItemParam item_param = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder() {
       return itemParam_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : itemParam_;
+    }
+
+    public static final int _IS_BEYOND_GACHA_ITEM_NEW_FIELD_NUMBER = 9;
+    private boolean IsBeyondGachaItemNew_ = false;
+    /**
+     * <code>bool _is_beyond_gacha_item_new = 9;</code>
+     * @return The isBeyondGachaItemNew.
+     */
+    @java.lang.Override
+    public boolean getIsBeyondGachaItemNew() {
+      return IsBeyondGachaItemNew_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -149,23 +145,23 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (IsBeyondGachaItemNew_ != false) {
-        output.writeBool(13, IsBeyondGachaItemNew_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getItemParam());
+        output.writeMessage(2, getItemParam());
+      }
+      if (IsBeyondGachaItemNew_ != false) {
+        output.writeBool(9, IsBeyondGachaItemNew_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (IsBeyondGachaItemNew_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, IsBeyondGachaItemNew_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getItemParam());
+          .computeMessageSize(2, getItemParam());
+      }
+      if (IsBeyondGachaItemNew_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, IsBeyondGachaItemNew_);
       }
       return size;
     }
@@ -191,13 +187,13 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem other = (emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem) obj;
 
-      if (getIsBeyondGachaItemNew()
-          != other.getIsBeyondGachaItemNew()) return false;
       if (hasItemParam() != other.hasItemParam()) return false;
       if (hasItemParam()) {
         if (!getItemParam()
             .equals(other.getItemParam())) return false;
       }
+      if (getIsBeyondGachaItemNew()
+          != other.getIsBeyondGachaItemNew()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -209,13 +205,13 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + _IS_BEYOND_GACHA_ITEM_NEW_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsBeyondGachaItemNew());
       if (hasItemParam()) {
         hash = (37 * hash) + ITEM_PARAM_FIELD_NUMBER;
         hash = (53 * hash) + getItemParam().hashCode();
       }
+      hash = (37 * hash) + _IS_BEYOND_GACHA_ITEM_NEW_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsBeyondGachaItemNew());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -314,10 +310,6 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
       return builder;
     }
     /**
-     * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
-     * </pre>
-     *
      * Protobuf type {@code _BeyondGachaTransferItem}
      */
     public static final class Builder extends
@@ -357,12 +349,12 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        IsBeyondGachaItemNew_ = false;
         itemParam_ = null;
         if (itemParamBuilder_ != null) {
           itemParamBuilder_.dispose();
           itemParamBuilder_ = null;
         }
+        IsBeyondGachaItemNew_ = false;
         return this;
       }
 
@@ -396,15 +388,15 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
 
       private void buildPartial0(emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.IsBeyondGachaItemNew_ = IsBeyondGachaItemNew_;
-        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.itemParam_ = itemParamBuilder_ == null
               ? itemParam_
               : itemParamBuilder_.build();
           to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.IsBeyondGachaItemNew_ = IsBeyondGachaItemNew_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -421,11 +413,11 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem other) {
         if (other == emu.grasscutter.net.proto.BeyondGachaTransferItem._BeyondGachaTransferItem.getDefaultInstance()) return this;
-        if (other.getIsBeyondGachaItemNew() != false) {
-          setIsBeyondGachaItemNew(other.getIsBeyondGachaItemNew());
-        }
         if (other.hasItemParam()) {
           mergeItemParam(other.getItemParam());
+        }
+        if (other.getIsBeyondGachaItemNew() != false) {
+          setIsBeyondGachaItemNew(other.getIsBeyondGachaItemNew());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -451,18 +443,18 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 104: {
-                IsBeyondGachaItemNew_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 104
-              case 114: {
+              case 18: {
                 input.readMessage(
                     internalGetItemParamFieldBuilder().getBuilder(),
                     extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 18
+              case 72: {
+                IsBeyondGachaItemNew_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 114
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -480,50 +472,18 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private boolean IsBeyondGachaItemNew_ ;
-      /**
-       * <code>bool _is_beyond_gacha_item_new = 13;</code>
-       * @return The isBeyondGachaItemNew.
-       */
-      @java.lang.Override
-      public boolean getIsBeyondGachaItemNew() {
-        return IsBeyondGachaItemNew_;
-      }
-      /**
-       * <code>bool _is_beyond_gacha_item_new = 13;</code>
-       * @param value The isBeyondGachaItemNew to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsBeyondGachaItemNew(boolean value) {
-
-        IsBeyondGachaItemNew_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool _is_beyond_gacha_item_new = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsBeyondGachaItemNew() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        IsBeyondGachaItemNew_ = false;
-        onChanged();
-        return this;
-      }
-
       private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam itemParam_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemParamBuilder_;
       /**
-       * <code>.ItemParam item_param = 14;</code>
+       * <code>.ItemParam item_param = 2;</code>
        * @return Whether the itemParam field is set.
        */
       public boolean hasItemParam() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ItemParam item_param = 14;</code>
+       * <code>.ItemParam item_param = 2;</code>
        * @return The itemParam.
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParam() {
@@ -534,7 +494,7 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>.ItemParam item_param = 14;</code>
+       * <code>.ItemParam item_param = 2;</code>
        */
       public Builder setItemParam(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemParamBuilder_ == null) {
@@ -543,12 +503,12 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
         } else {
           itemParamBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.ItemParam item_param = 14;</code>
+       * <code>.ItemParam item_param = 2;</code>
        */
       public Builder setItemParam(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -557,16 +517,16 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
         } else {
           itemParamBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.ItemParam item_param = 14;</code>
+       * <code>.ItemParam item_param = 2;</code>
        */
       public Builder mergeItemParam(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemParamBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             itemParam_ != null &&
             itemParam_ != emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance()) {
             getItemParamBuilder().mergeFrom(value);
@@ -577,16 +537,16 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
           itemParamBuilder_.mergeFrom(value);
         }
         if (itemParam_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.ItemParam item_param = 14;</code>
+       * <code>.ItemParam item_param = 2;</code>
        */
       public Builder clearItemParam() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         itemParam_ = null;
         if (itemParamBuilder_ != null) {
           itemParamBuilder_.dispose();
@@ -596,15 +556,15 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.ItemParam item_param = 14;</code>
+       * <code>.ItemParam item_param = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemParamBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetItemParamFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ItemParam item_param = 14;</code>
+       * <code>.ItemParam item_param = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder() {
         if (itemParamBuilder_ != null) {
@@ -615,7 +575,7 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>.ItemParam item_param = 14;</code>
+       * <code>.ItemParam item_param = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -629,6 +589,38 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
           itemParam_ = null;
         }
         return itemParamBuilder_;
+      }
+
+      private boolean IsBeyondGachaItemNew_ ;
+      /**
+       * <code>bool _is_beyond_gacha_item_new = 9;</code>
+       * @return The isBeyondGachaItemNew.
+       */
+      @java.lang.Override
+      public boolean getIsBeyondGachaItemNew() {
+        return IsBeyondGachaItemNew_;
+      }
+      /**
+       * <code>bool _is_beyond_gacha_item_new = 9;</code>
+       * @param value The isBeyondGachaItemNew to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsBeyondGachaItemNew(boolean value) {
+
+        IsBeyondGachaItemNew_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool _is_beyond_gacha_item_new = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsBeyondGachaItemNew() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        IsBeyondGachaItemNew_ = false;
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:_BeyondGachaTransferItem)
@@ -697,9 +689,9 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\036_BeyondGachaTransferItem.proto\032\017ItemPa" +
-      "ram.proto\"]\n\030_BeyondGachaTransferItem\022!\n" +
-      "\031_is_beyond_gacha_item_new\030\r \001(\010\022\036\n\nitem" +
-      "_param\030\016 \001(\0132\n.ItemParamB\033\n\031emu.grasscut" +
+      "ram.proto\"]\n\030_BeyondGachaTransferItem\022\036\n" +
+      "\nitem_param\030\002 \001(\0132\n.ItemParam\022!\n\031_is_bey" +
+      "ond_gacha_item_new\030\t \001(\010B\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -712,7 +704,7 @@ public final class BeyondGachaTransferItem extends com.google.protobuf.Generated
     internal_static__BeyondGachaTransferItem_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondGachaTransferItem_descriptor,
-        new java.lang.String[] { "IsBeyondGachaItemNew", "ItemParam", });
+        new java.lang.String[] { "ItemParam", "IsBeyondGachaItemNew", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

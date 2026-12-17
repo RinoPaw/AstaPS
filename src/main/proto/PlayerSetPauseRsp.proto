@@ -2,8 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "Retcode.proto";
-
+// CmdId: 5596
 message PlayerSetPauseRsp {
-  int32 retcode = 10;
+  int32 retcode = 1;
 }

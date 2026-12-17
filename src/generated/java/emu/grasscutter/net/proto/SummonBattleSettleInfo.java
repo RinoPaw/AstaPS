@@ -31,34 +31,34 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_new_record = 3;</code>
+     * <code>bool is_new_record = 1;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 OADBBPOMHAN = 20000;</code>
-     * @return The oADBBPOMHAN.
+     * <code>uint32 level_id = 4;</code>
+     * @return The levelId.
      */
-    int getOADBBPOMHAN();
+    int getLevelId();
+
+    /**
+     * <code>uint32 KPHKGGPFLHA = 6;</code>
+     * @return The kPHKGGPFLHA.
+     */
+    int getKPHKGGPFLHA();
+
+    /**
+     * <code>uint32 difficulty = 10;</code>
+     * @return The difficulty.
+     */
+    int getDifficulty();
 
     /**
      * <code>uint32 score = 12;</code>
      * @return The score.
      */
     int getScore();
-
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
-
-    /**
-     * <code>uint32 difficulty = 15;</code>
-     * @return The difficulty.
-     */
-    int getDifficulty();
   }
   /**
    * Protobuf type {@code _SummonBattleSettleInfo}
@@ -102,10 +102,10 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.SummonBattleSettleInfo._SummonBattleSettleInfo.class, emu.grasscutter.net.proto.SummonBattleSettleInfo._SummonBattleSettleInfo.Builder.class);
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 1;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 3;</code>
+     * <code>bool is_new_record = 1;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -113,15 +113,37 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
       return isNewRecord_;
     }
 
-    public static final int OADBBPOMHAN_FIELD_NUMBER = 20000;
-    private int oADBBPOMHAN_ = 0;
+    public static final int LEVEL_ID_FIELD_NUMBER = 4;
+    private int levelId_ = 0;
     /**
-     * <code>uint32 OADBBPOMHAN = 20000;</code>
-     * @return The oADBBPOMHAN.
+     * <code>uint32 level_id = 4;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public int getOADBBPOMHAN() {
-      return oADBBPOMHAN_;
+    public int getLevelId() {
+      return levelId_;
+    }
+
+    public static final int KPHKGGPFLHA_FIELD_NUMBER = 6;
+    private int kPHKGGPFLHA_ = 0;
+    /**
+     * <code>uint32 KPHKGGPFLHA = 6;</code>
+     * @return The kPHKGGPFLHA.
+     */
+    @java.lang.Override
+    public int getKPHKGGPFLHA() {
+      return kPHKGGPFLHA_;
+    }
+
+    public static final int DIFFICULTY_FIELD_NUMBER = 10;
+    private int difficulty_ = 0;
+    /**
+     * <code>uint32 difficulty = 10;</code>
+     * @return The difficulty.
+     */
+    @java.lang.Override
+    public int getDifficulty() {
+      return difficulty_;
     }
 
     public static final int SCORE_FIELD_NUMBER = 12;
@@ -133,28 +155,6 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public int getScore() {
       return score_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
-    }
-
-    public static final int DIFFICULTY_FIELD_NUMBER = 15;
-    private int difficulty_ = 0;
-    /**
-     * <code>uint32 difficulty = 15;</code>
-     * @return The difficulty.
-     */
-    @java.lang.Override
-    public int getDifficulty() {
-      return difficulty_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -171,44 +171,44 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (levelId_ != 0) {
-        output.writeUInt32(1, levelId_);
-      }
       if (isNewRecord_ != false) {
-        output.writeBool(3, isNewRecord_);
+        output.writeBool(1, isNewRecord_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(4, levelId_);
+      }
+      if (kPHKGGPFLHA_ != 0) {
+        output.writeUInt32(6, kPHKGGPFLHA_);
+      }
+      if (difficulty_ != 0) {
+        output.writeUInt32(10, difficulty_);
       }
       if (score_ != 0) {
         output.writeUInt32(12, score_);
-      }
-      if (difficulty_ != 0) {
-        output.writeUInt32(15, difficulty_);
-      }
-      if (oADBBPOMHAN_ != 0) {
-        output.writeUInt32(20000, oADBBPOMHAN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, levelId_);
-      }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isNewRecord_);
+          .computeBoolSize(1, isNewRecord_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, levelId_);
+      }
+      if (kPHKGGPFLHA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, kPHKGGPFLHA_);
+      }
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, difficulty_);
       }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, score_);
-      }
-      if (difficulty_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, difficulty_);
-      }
-      if (oADBBPOMHAN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, oADBBPOMHAN_);
       }
       return size;
     }
@@ -236,14 +236,14 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
 
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
-      if (getOADBBPOMHAN()
-          != other.getOADBBPOMHAN()) return false;
-      if (getScore()
-          != other.getScore()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getKPHKGGPFLHA()
+          != other.getKPHKGGPFLHA()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
+      if (getScore()
+          != other.getScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -258,14 +258,14 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + OADBBPOMHAN_FIELD_NUMBER;
-      hash = (53 * hash) + getOADBBPOMHAN();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + KPHKGGPFLHA_FIELD_NUMBER;
+      hash = (53 * hash) + getKPHKGGPFLHA();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -398,10 +398,10 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
         super.clear();
         bitField0_ = 0;
         isNewRecord_ = false;
-        oADBBPOMHAN_ = 0;
-        score_ = 0;
         levelId_ = 0;
+        kPHKGGPFLHA_ = 0;
         difficulty_ = 0;
+        score_ = 0;
         return this;
       }
 
@@ -439,16 +439,16 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
           result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.oADBBPOMHAN_ = oADBBPOMHAN_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.score_ = score_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.kPHKGGPFLHA_ = kPHKGGPFLHA_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.difficulty_ = difficulty_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.score_ = score_;
         }
       }
 
@@ -467,17 +467,17 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getOADBBPOMHAN() != 0) {
-          setOADBBPOMHAN(other.getOADBBPOMHAN());
-        }
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
+        if (other.getKPHKGGPFLHA() != 0) {
+          setKPHKGGPFLHA(other.getKPHKGGPFLHA());
+        }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
+        }
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -504,30 +504,30 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
                 done = true;
                 break;
               case 8: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 24: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 96: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 96
-              case 120: {
-                difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 120
-              case 160000: {
-                oADBBPOMHAN_ = input.readUInt32();
+              } // case 8
+              case 32: {
+                levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
+              } // case 32
+              case 48: {
+                kPHKGGPFLHA_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 80: {
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 80
+              case 96: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -547,7 +547,7 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
 
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 3;</code>
+       * <code>bool is_new_record = 1;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -555,7 +555,7 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 3;</code>
+       * <code>bool is_new_record = 1;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
@@ -567,7 +567,7 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>bool is_new_record = 3;</code>
+       * <code>bool is_new_record = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
@@ -577,34 +577,98 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private int oADBBPOMHAN_ ;
+      private int levelId_ ;
       /**
-       * <code>uint32 OADBBPOMHAN = 20000;</code>
-       * @return The oADBBPOMHAN.
+       * <code>uint32 level_id = 4;</code>
+       * @return The levelId.
        */
       @java.lang.Override
-      public int getOADBBPOMHAN() {
-        return oADBBPOMHAN_;
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>uint32 OADBBPOMHAN = 20000;</code>
-       * @param value The oADBBPOMHAN to set.
+       * <code>uint32 level_id = 4;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setOADBBPOMHAN(int value) {
+      public Builder setLevelId(int value) {
 
-        oADBBPOMHAN_ = value;
+        levelId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OADBBPOMHAN = 20000;</code>
+       * <code>uint32 level_id = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOADBBPOMHAN() {
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        oADBBPOMHAN_ = 0;
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int kPHKGGPFLHA_ ;
+      /**
+       * <code>uint32 KPHKGGPFLHA = 6;</code>
+       * @return The kPHKGGPFLHA.
+       */
+      @java.lang.Override
+      public int getKPHKGGPFLHA() {
+        return kPHKGGPFLHA_;
+      }
+      /**
+       * <code>uint32 KPHKGGPFLHA = 6;</code>
+       * @param value The kPHKGGPFLHA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKPHKGGPFLHA(int value) {
+
+        kPHKGGPFLHA_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 KPHKGGPFLHA = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKPHKGGPFLHA() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        kPHKGGPFLHA_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int difficulty_ ;
+      /**
+       * <code>uint32 difficulty = 10;</code>
+       * @return The difficulty.
+       */
+      @java.lang.Override
+      public int getDifficulty() {
+        return difficulty_;
+      }
+      /**
+       * <code>uint32 difficulty = 10;</code>
+       * @param value The difficulty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDifficulty(int value) {
+
+        difficulty_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 difficulty = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDifficulty() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        difficulty_ = 0;
         onChanged();
         return this;
       }
@@ -626,7 +690,7 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
       public Builder setScore(int value) {
 
         score_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -635,72 +699,8 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        score_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int difficulty_ ;
-      /**
-       * <code>uint32 difficulty = 15;</code>
-       * @return The difficulty.
-       */
-      @java.lang.Override
-      public int getDifficulty() {
-        return difficulty_;
-      }
-      /**
-       * <code>uint32 difficulty = 15;</code>
-       * @param value The difficulty to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDifficulty(int value) {
-
-        difficulty_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 difficulty = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDifficulty() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        difficulty_ = 0;
+        score_ = 0;
         onChanged();
         return this;
       }
@@ -770,11 +770,11 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_SummonBattleSettleInfo.proto\"|\n\027_Summ" +
-      "onBattleSettleInfo\022\025\n\ris_new_record\030\003 \001(" +
-      "\010\022\025\n\013OADBBPOMHAN\030\240\234\001 \001(\r\022\r\n\005score\030\014 \001(\r\022" +
-      "\020\n\010level_id\030\001 \001(\r\022\022\n\ndifficulty\030\017 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\035_SummonBattleSettleInfo.proto\"z\n\027_Summ" +
+      "onBattleSettleInfo\022\025\n\ris_new_record\030\001 \001(" +
+      "\010\022\020\n\010level_id\030\004 \001(\r\022\023\n\013KPHKGGPFLHA\030\006 \001(\r" +
+      "\022\022\n\ndifficulty\030\n \001(\r\022\r\n\005score\030\014 \001(\rB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -785,7 +785,7 @@ public final class SummonBattleSettleInfo extends com.google.protobuf.GeneratedF
     internal_static__SummonBattleSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SummonBattleSettleInfo_descriptor,
-        new java.lang.String[] { "IsNewRecord", "OADBBPOMHAN", "Score", "LevelId", "Difficulty", });
+        new java.lang.String[] { "IsNewRecord", "LevelId", "KPHKGGPFLHA", "Difficulty", "Score", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

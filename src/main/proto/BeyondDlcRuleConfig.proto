@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondFreeDlcConfig.proto";
+import "BeyondPaidDlcConfig.proto";
+import "BeyondRewardDlcConfig.proto";
+
+message BeyondDlcRuleConfig {
+  repeated BeyondFreeDlcConfig DBGCAEBNCEE = 1;
+  repeated BeyondPaidDlcConfig HDHKLBMAACJ = 2;
+  bool JIGIMOJGEGB = 3;
+  repeated BeyondRewardDlcConfig ODOIBFMHDOF = 4;
+}

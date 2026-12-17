@@ -31,34 +31,34 @@ public final class Event extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM> 
-        getOptionListList();
-    /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
-     */
-    emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM getOptionList(int index);
-    /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
-     */
-    int getOptionListCount();
-    /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNMOrBuilder> 
-        getOptionListOrBuilderList();
-    /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
-     */
-    emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNMOrBuilder getOptionListOrBuilder(
-        int index);
-
-    /**
-     * <code>uint32 event_id = 9;</code>
+     * <code>uint32 event_id = 6;</code>
      * @return The eventId.
      */
     int getEventId();
+
+    /**
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.Event._Event.OptionEntry> 
+        getOptionListList();
+    /**
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
+     */
+    emu.grasscutter.net.proto.Event._Event.OptionEntry getOptionList(int index);
+    /**
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
+     */
+    int getOptionListCount();
+    /**
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder> 
+        getOptionListOrBuilderList();
+    /**
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
+     */
+    emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder getOptionListOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code _Event}
@@ -103,56 +103,569 @@ public final class Event extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.Event._Event.class, emu.grasscutter.net.proto.Event._Event.Builder.class);
     }
 
-    public static final int OPTION_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM> optionList_;
+    public interface OptionEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_Event.OptionEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>int32 LJPJFKMICBC = 6;</code>
+       * @return The lJPJFKMICBC.
+       */
+      int getLJPJFKMICBC();
+
+      /**
+       * <code>uint32 option_id = 14;</code>
+       * @return The optionId.
+       */
+      int getOptionId();
+    }
     /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+     * Protobuf type {@code _Event.OptionEntry}
+     */
+    public static final class OptionEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_Event.OptionEntry)
+        OptionEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "OptionEntry");
+      }
+      // Use OptionEntry.newBuilder() to construct.
+      private OptionEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private OptionEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.Event.internal_static__Event_OptionEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.Event.internal_static__Event_OptionEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.Event.internal_static__Event_OptionEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.Event._Event.OptionEntry.class, emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder.class);
+      }
+
+      public static final int LJPJFKMICBC_FIELD_NUMBER = 6;
+      private int lJPJFKMICBC_ = 0;
+      /**
+       * <code>int32 LJPJFKMICBC = 6;</code>
+       * @return The lJPJFKMICBC.
+       */
+      @java.lang.Override
+      public int getLJPJFKMICBC() {
+        return lJPJFKMICBC_;
+      }
+
+      public static final int OPTION_ID_FIELD_NUMBER = 14;
+      private int optionId_ = 0;
+      /**
+       * <code>uint32 option_id = 14;</code>
+       * @return The optionId.
+       */
+      @java.lang.Override
+      public int getOptionId() {
+        return optionId_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (lJPJFKMICBC_ != 0) {
+          output.writeInt32(6, lJPJFKMICBC_);
+        }
+        if (optionId_ != 0) {
+          output.writeUInt32(14, optionId_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (lJPJFKMICBC_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeInt32Size(6, lJPJFKMICBC_);
+        }
+        if (optionId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(14, optionId_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.Event._Event.OptionEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.Event._Event.OptionEntry other = (emu.grasscutter.net.proto.Event._Event.OptionEntry) obj;
+
+        if (getLJPJFKMICBC()
+            != other.getLJPJFKMICBC()) return false;
+        if (getOptionId()
+            != other.getOptionId()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + LJPJFKMICBC_FIELD_NUMBER;
+        hash = (53 * hash) + getLJPJFKMICBC();
+        hash = (37 * hash) + OPTION_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getOptionId();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.Event._Event.OptionEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _Event.OptionEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_Event.OptionEntry)
+          emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.Event.internal_static__Event_OptionEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.Event.internal_static__Event_OptionEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.Event._Event.OptionEntry.class, emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.Event._Event.OptionEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          lJPJFKMICBC_ = 0;
+          optionId_ = 0;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.Event.internal_static__Event_OptionEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.Event._Event.OptionEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.Event._Event.OptionEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.Event._Event.OptionEntry build() {
+          emu.grasscutter.net.proto.Event._Event.OptionEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.Event._Event.OptionEntry buildPartial() {
+          emu.grasscutter.net.proto.Event._Event.OptionEntry result = new emu.grasscutter.net.proto.Event._Event.OptionEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.Event._Event.OptionEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.lJPJFKMICBC_ = lJPJFKMICBC_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.optionId_ = optionId_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.Event._Event.OptionEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.Event._Event.OptionEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.Event._Event.OptionEntry other) {
+          if (other == emu.grasscutter.net.proto.Event._Event.OptionEntry.getDefaultInstance()) return this;
+          if (other.getLJPJFKMICBC() != 0) {
+            setLJPJFKMICBC(other.getLJPJFKMICBC());
+          }
+          if (other.getOptionId() != 0) {
+            setOptionId(other.getOptionId());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 48: {
+                  lJPJFKMICBC_ = input.readInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 48
+                case 112: {
+                  optionId_ = input.readUInt32();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 112
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int lJPJFKMICBC_ ;
+        /**
+         * <code>int32 LJPJFKMICBC = 6;</code>
+         * @return The lJPJFKMICBC.
+         */
+        @java.lang.Override
+        public int getLJPJFKMICBC() {
+          return lJPJFKMICBC_;
+        }
+        /**
+         * <code>int32 LJPJFKMICBC = 6;</code>
+         * @param value The lJPJFKMICBC to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLJPJFKMICBC(int value) {
+
+          lJPJFKMICBC_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>int32 LJPJFKMICBC = 6;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLJPJFKMICBC() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          lJPJFKMICBC_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private int optionId_ ;
+        /**
+         * <code>uint32 option_id = 14;</code>
+         * @return The optionId.
+         */
+        @java.lang.Override
+        public int getOptionId() {
+          return optionId_;
+        }
+        /**
+         * <code>uint32 option_id = 14;</code>
+         * @param value The optionId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setOptionId(int value) {
+
+          optionId_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 option_id = 14;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearOptionId() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          optionId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_Event.OptionEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_Event.OptionEntry)
+      private static final emu.grasscutter.net.proto.Event._Event.OptionEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.Event._Event.OptionEntry();
+      }
+
+      public static emu.grasscutter.net.proto.Event._Event.OptionEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<OptionEntry>
+          PARSER = new com.google.protobuf.AbstractParser<OptionEntry>() {
+        @java.lang.Override
+        public OptionEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<OptionEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<OptionEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.Event._Event.OptionEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int EVENT_ID_FIELD_NUMBER = 6;
+    private int eventId_ = 0;
+    /**
+     * <code>uint32 event_id = 6;</code>
+     * @return The eventId.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM> getOptionListList() {
+    public int getEventId() {
+      return eventId_;
+    }
+
+    public static final int OPTION_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.Event._Event.OptionEntry> optionList_;
+    /**
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.Event._Event.OptionEntry> getOptionListList() {
       return optionList_;
     }
     /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNMOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder> 
         getOptionListOrBuilderList() {
       return optionList_;
     }
     /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
      */
     @java.lang.Override
     public int getOptionListCount() {
       return optionList_.size();
     }
     /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM getOptionList(int index) {
+    public emu.grasscutter.net.proto.Event._Event.OptionEntry getOptionList(int index) {
       return optionList_.get(index);
     }
     /**
-     * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+     * <code>repeated ._Event.OptionEntry option_list = 7;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNMOrBuilder getOptionListOrBuilder(
+    public emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder getOptionListOrBuilder(
         int index) {
       return optionList_.get(index);
-    }
-
-    public static final int EVENT_ID_FIELD_NUMBER = 9;
-    private int eventId_ = 0;
-    /**
-     * <code>uint32 event_id = 9;</code>
-     * @return The eventId.
-     */
-    @java.lang.Override
-    public int getEventId() {
-      return eventId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -170,10 +683,10 @@ public final class Event extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (eventId_ != 0) {
-        output.writeUInt32(9, eventId_);
+        output.writeUInt32(6, eventId_);
       }
       for (int i = 0; i < optionList_.size(); i++) {
-        output.writeMessage(13, optionList_.get(i));
+        output.writeMessage(7, optionList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +694,7 @@ public final class Event extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (eventId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, eventId_);
+          .computeUInt32Size(6, eventId_);
       }
 
           {
@@ -216,10 +729,10 @@ public final class Event extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.Event._Event other = (emu.grasscutter.net.proto.Event._Event) obj;
 
-      if (!getOptionListList()
-          .equals(other.getOptionListList())) return false;
       if (getEventId()
           != other.getEventId()) return false;
+      if (!getOptionListList()
+          .equals(other.getOptionListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +744,12 @@ public final class Event extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + EVENT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEventId();
       if (getOptionListCount() > 0) {
         hash = (37 * hash) + OPTION_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOptionListList().hashCode();
       }
-      hash = (37 * hash) + EVENT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEventId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,14 +881,14 @@ public final class Event extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        eventId_ = 0;
         if (optionListBuilder_ == null) {
           optionList_ = java.util.Collections.emptyList();
         } else {
           optionList_ = null;
           optionListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        eventId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -410,9 +923,9 @@ public final class Event extends com.google.protobuf.GeneratedFile {
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.Event._Event result) {
         if (optionListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             optionList_ = java.util.Collections.unmodifiableList(optionList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.optionList_ = optionList_;
         } else {
@@ -422,7 +935,7 @@ public final class Event extends com.google.protobuf.GeneratedFile {
 
       private void buildPartial0(emu.grasscutter.net.proto.Event._Event result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.eventId_ = eventId_;
         }
       }
@@ -439,11 +952,14 @@ public final class Event extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.Event._Event other) {
         if (other == emu.grasscutter.net.proto.Event._Event.getDefaultInstance()) return this;
+        if (other.getEventId() != 0) {
+          setEventId(other.getEventId());
+        }
         if (optionListBuilder_ == null) {
           if (!other.optionList_.isEmpty()) {
             if (optionList_.isEmpty()) {
               optionList_ = other.optionList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureOptionListIsMutable();
               optionList_.addAll(other.optionList_);
@@ -456,7 +972,7 @@ public final class Event extends com.google.protobuf.GeneratedFile {
               optionListBuilder_.dispose();
               optionListBuilder_ = null;
               optionList_ = other.optionList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               optionListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetOptionListFieldBuilder() : null;
@@ -464,9 +980,6 @@ public final class Event extends com.google.protobuf.GeneratedFile {
               optionListBuilder_.addAllMessages(other.optionList_);
             }
           }
-        }
-        if (other.getEventId() != 0) {
-          setEventId(other.getEventId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -492,15 +1005,15 @@ public final class Event extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 48: {
                 eventId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 106: {
-                emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM m =
+              } // case 48
+              case 58: {
+                emu.grasscutter.net.proto.Event._Event.OptionEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.parser(),
+                        emu.grasscutter.net.proto.Event._Event.OptionEntry.parser(),
                         extensionRegistry);
                 if (optionListBuilder_ == null) {
                   ensureOptionListIsMutable();
@@ -509,7 +1022,7 @@ public final class Event extends com.google.protobuf.GeneratedFile {
                   optionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,22 +1040,54 @@ public final class Event extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM> optionList_ =
+      private int eventId_ ;
+      /**
+       * <code>uint32 event_id = 6;</code>
+       * @return The eventId.
+       */
+      @java.lang.Override
+      public int getEventId() {
+        return eventId_;
+      }
+      /**
+       * <code>uint32 event_id = 6;</code>
+       * @param value The eventId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEventId(int value) {
+
+        eventId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 event_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEventId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        eventId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.Event._Event.OptionEntry> optionList_ =
         java.util.Collections.emptyList();
       private void ensureOptionListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          optionList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM>(optionList_);
-          bitField0_ |= 0x00000001;
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          optionList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Event._Event.OptionEntry>(optionList_);
+          bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNMOrBuilder> optionListBuilder_;
+          emu.grasscutter.net.proto.Event._Event.OptionEntry, emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder, emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder> optionListBuilder_;
 
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM> getOptionListList() {
+      public java.util.List<emu.grasscutter.net.proto.Event._Event.OptionEntry> getOptionListList() {
         if (optionListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(optionList_);
         } else {
@@ -550,7 +1095,7 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
       public int getOptionListCount() {
         if (optionListBuilder_ == null) {
@@ -560,9 +1105,9 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
-      public emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM getOptionList(int index) {
+      public emu.grasscutter.net.proto.Event._Event.OptionEntry getOptionList(int index) {
         if (optionListBuilder_ == null) {
           return optionList_.get(index);
         } else {
@@ -570,10 +1115,10 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
       public Builder setOptionList(
-          int index, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM value) {
+          int index, emu.grasscutter.net.proto.Event._Event.OptionEntry value) {
         if (optionListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureOptionListIsMutable();
@@ -585,10 +1130,10 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
       public Builder setOptionList(
-          int index, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder builderForValue) {
         if (optionListBuilder_ == null) {
           ensureOptionListIsMutable();
           optionList_.set(index, builderForValue.build());
@@ -599,9 +1144,9 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
-      public Builder addOptionList(emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM value) {
+      public Builder addOptionList(emu.grasscutter.net.proto.Event._Event.OptionEntry value) {
         if (optionListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureOptionListIsMutable();
@@ -613,10 +1158,10 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
       public Builder addOptionList(
-          int index, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM value) {
+          int index, emu.grasscutter.net.proto.Event._Event.OptionEntry value) {
         if (optionListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureOptionListIsMutable();
@@ -628,10 +1173,10 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
       public Builder addOptionList(
-          emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder builderForValue) {
+          emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder builderForValue) {
         if (optionListBuilder_ == null) {
           ensureOptionListIsMutable();
           optionList_.add(builderForValue.build());
@@ -642,10 +1187,10 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
       public Builder addOptionList(
-          int index, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder builderForValue) {
         if (optionListBuilder_ == null) {
           ensureOptionListIsMutable();
           optionList_.add(index, builderForValue.build());
@@ -656,10 +1201,10 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
       public Builder addAllOptionList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.Event._Event.OptionEntry> values) {
         if (optionListBuilder_ == null) {
           ensureOptionListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -671,12 +1216,12 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
       public Builder clearOptionList() {
         if (optionListBuilder_ == null) {
           optionList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           optionListBuilder_.clear();
@@ -684,7 +1229,7 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
       public Builder removeOptionList(int index) {
         if (optionListBuilder_ == null) {
@@ -697,16 +1242,16 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
-      public emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder getOptionListBuilder(
+      public emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder getOptionListBuilder(
           int index) {
         return internalGetOptionListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
-      public emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNMOrBuilder getOptionListOrBuilder(
+      public emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder getOptionListOrBuilder(
           int index) {
         if (optionListBuilder_ == null) {
           return optionList_.get(index);  } else {
@@ -714,9 +1259,9 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNMOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder> 
            getOptionListOrBuilderList() {
         if (optionListBuilder_ != null) {
           return optionListBuilder_.getMessageOrBuilderList();
@@ -725,72 +1270,40 @@ public final class Event extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
-      public emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder addOptionListBuilder() {
+      public emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder addOptionListBuilder() {
         return internalGetOptionListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.getDefaultInstance());
+            emu.grasscutter.net.proto.Event._Event.OptionEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
-      public emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder addOptionListBuilder(
+      public emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder addOptionListBuilder(
           int index) {
         return internalGetOptionListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.getDefaultInstance());
+            index, emu.grasscutter.net.proto.Event._Event.OptionEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .AKEBFNIEJNM option_list = 13;</code>
+       * <code>repeated ._Event.OptionEntry option_list = 7;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder> 
            getOptionListBuilderList() {
         return internalGetOptionListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNMOrBuilder> 
+          emu.grasscutter.net.proto.Event._Event.OptionEntry, emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder, emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder> 
           internalGetOptionListFieldBuilder() {
         if (optionListBuilder_ == null) {
           optionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNM.Builder, emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.AKEBFNIEJNMOrBuilder>(
+              emu.grasscutter.net.proto.Event._Event.OptionEntry, emu.grasscutter.net.proto.Event._Event.OptionEntry.Builder, emu.grasscutter.net.proto.Event._Event.OptionEntryOrBuilder>(
                   optionList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           optionList_ = null;
         }
         return optionListBuilder_;
-      }
-
-      private int eventId_ ;
-      /**
-       * <code>uint32 event_id = 9;</code>
-       * @return The eventId.
-       */
-      @java.lang.Override
-      public int getEventId() {
-        return eventId_;
-      }
-      /**
-       * <code>uint32 event_id = 9;</code>
-       * @param value The eventId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEventId(int value) {
-
-        eventId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 event_id = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEventId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        eventId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:_Event)
@@ -849,6 +1362,11 @@ public final class Event extends com.google.protobuf.GeneratedFile {
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__Event_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__Event_OptionEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__Event_OptionEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -858,24 +1376,29 @@ public final class Event extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\014_Event.proto\032\021AKEBFNIEJNM.proto\"=\n\006_Ev" +
-      "ent\022!\n\013option_list\030\r \003(\0132\014.AKEBFNIEJNM\022\020" +
-      "\n\010event_id\030\t \001(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\014_Event.proto\"{\n\006_Event\022\020\n\010event_id\030\006 \001" +
+      "(\r\022(\n\013option_list\030\007 \003(\0132\023._Event.OptionE" +
+      "ntry\0325\n\013OptionEntry\022\023\n\013LJPJFKMICBC\030\006 \001(\005" +
+      "\022\021\n\toption_id\030\016 \001(\rB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.getDescriptor(),
         });
     internal_static__Event_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__Event_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__Event_descriptor,
-        new java.lang.String[] { "OptionList", "EventId", });
+        new java.lang.String[] { "EventId", "OptionList", });
+    internal_static__Event_OptionEntry_descriptor =
+      internal_static__Event_descriptor.getNestedType(0);
+    internal_static__Event_OptionEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__Event_OptionEntry_descriptor,
+        new java.lang.String[] { "LJPJFKMICBC", "OptionId", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.AKEBFNIEJNMOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

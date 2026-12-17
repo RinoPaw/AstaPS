@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RegionSearchState.proto";
+
+message RegionSearch {
+  bool is_entered = 4;
+  uint32 progress = 7;
+  uint32 region_search_id = 12;
+  RegionSearchState state = 14;
+}

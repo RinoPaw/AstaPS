@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTypedGuid.proto";
+import "InstructionGraphNodePinValue.proto";
+import "InstructionNodeTagConfig.proto";
+import "InstructionPinVisibilityControllerData.proto";
+import "InstructionStructBindingInfo.proto";
+import "JMLAGIHLFJD.proto";
+
+message BeyondLocalInstructionGraphNode {
+  uint32 id = 1;
+  BeyondTypedGuid MIPNDGNLMKK = 2;
+  BeyondTypedGuid server_guid = 3;
+  repeated InstructionGraphNodePinValue ALKGHHPPAJM = 4;
+  float x = 5;
+  float y = 6;
+  JMLAGIHLFJD NANMCOKCNIM = 7;
+  repeated InstructionNodeTagConfig HFJFGHOAJIK = 8;
+  uint32 LCGINPHBJNB = 9;
+  InstructionStructBindingInfo DKKMPHMIBPG = 10;
+  repeated InstructionPinVisibilityControllerData ILIDAJBKCKA = 11;
+}

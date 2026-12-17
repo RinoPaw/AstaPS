@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "FireworksLaunchSchemeData.proto";
 
+// CmdId: 28398
 message LaunchFireworksReq {
-  FireworksLaunchSchemeData scheme_data = 10;
+  FireworksLaunchSchemeData scheme_data = 9;
 }

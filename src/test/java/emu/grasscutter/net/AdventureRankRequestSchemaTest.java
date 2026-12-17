@@ -14,22 +14,22 @@ class AdventureRankRequestSchemaTest {
     @Test
     void canonicalDescriptorUsesNativeFieldAndUnsignedType() {
         var field = TakePlayerLevelRewardReq.getDescriptor().findFieldByName("level");
-        assertEquals(9, field.getNumber());
+        assertEquals(1, field.getNumber());
         assertEquals(FieldDescriptor.Type.UINT32, field.getType());
-        assertEquals(8154, PacketOpcodes.TakePlayerLevelRewardReq);
+        assertEquals(1739, PacketOpcodes.TakePlayerLevelRewardReq);
     }
 
     @ParameterizedTest
     @ValueSource(ints = {2, 3, 4})
     void decodesNativeKatheryneRequest(int level) throws Exception {
-        byte[] wire = {(byte) 0x48, (byte) level};
+        byte[] wire = {(byte) 0x08, (byte) level};
         assertEquals(level, TakePlayerLevelRewardReq.parseFrom(wire).getLevel());
     }
 
     @ParameterizedTest
     @ValueSource(ints = {2, 3, 4})
     void writesTheNativeWireLayout(int level) {
-        byte[] wire = {(byte) 0x48, (byte) level};
+        byte[] wire = {(byte) 0x08, (byte) level};
         assertArrayEquals(
                 wire, TakePlayerLevelRewardReq.newBuilder().setLevel(level).build().toByteArray());
     }

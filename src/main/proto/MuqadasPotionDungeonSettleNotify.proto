@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message MuqadasPotionDungeonSettleNotify {
+  uint32 level_id = 1;
+  uint32 final_score = 2;
+  uint32 capture_weakness_count = 3;
+  bool is_new_record = 4;
+  bool is_success = 5;
+}

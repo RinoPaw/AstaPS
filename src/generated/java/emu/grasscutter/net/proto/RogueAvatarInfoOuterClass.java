@@ -37,16 +37,16 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
     int getAvatarId();
 
     /**
-     * <code>bool is_alive = 3;</code>
-     * @return The isAlive.
-     */
-    boolean getIsAlive();
-
-    /**
      * <code>bool is_onstage = 2;</code>
      * @return The isOnstage.
      */
     boolean getIsOnstage();
+
+    /**
+     * <code>bool is_alive = 3;</code>
+     * @return The isAlive.
+     */
+    boolean getIsAlive();
   }
   /**
    * Protobuf type {@code RogueAvatarInfo}
@@ -101,17 +101,6 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
       return avatarId_;
     }
 
-    public static final int IS_ALIVE_FIELD_NUMBER = 3;
-    private boolean isAlive_ = false;
-    /**
-     * <code>bool is_alive = 3;</code>
-     * @return The isAlive.
-     */
-    @java.lang.Override
-    public boolean getIsAlive() {
-      return isAlive_;
-    }
-
     public static final int IS_ONSTAGE_FIELD_NUMBER = 2;
     private boolean isOnstage_ = false;
     /**
@@ -121,6 +110,17 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public boolean getIsOnstage() {
       return isOnstage_;
+    }
+
+    public static final int IS_ALIVE_FIELD_NUMBER = 3;
+    private boolean isAlive_ = false;
+    /**
+     * <code>bool is_alive = 3;</code>
+     * @return The isAlive.
+     */
+    @java.lang.Override
+    public boolean getIsAlive() {
+      return isAlive_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,10 +188,10 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
 
       if (getAvatarId()
           != other.getAvatarId()) return false;
-      if (getIsAlive()
-          != other.getIsAlive()) return false;
       if (getIsOnstage()
           != other.getIsOnstage()) return false;
+      if (getIsAlive()
+          != other.getIsAlive()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
-      hash = (37 * hash) + IS_ALIVE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsAlive());
       hash = (37 * hash) + IS_ONSTAGE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOnstage());
+      hash = (37 * hash) + IS_ALIVE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAlive());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -343,8 +343,8 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         avatarId_ = 0;
-        isAlive_ = false;
         isOnstage_ = false;
+        isAlive_ = false;
         return this;
       }
 
@@ -382,10 +382,10 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
           result.avatarId_ = avatarId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isAlive_ = isAlive_;
+          result.isOnstage_ = isOnstage_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isOnstage_ = isOnstage_;
+          result.isAlive_ = isAlive_;
         }
       }
 
@@ -404,11 +404,11 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
         if (other.getAvatarId() != 0) {
           setAvatarId(other.getAvatarId());
         }
-        if (other.getIsAlive() != false) {
-          setIsAlive(other.getIsAlive());
-        }
         if (other.getIsOnstage() != false) {
           setIsOnstage(other.getIsOnstage());
+        }
+        if (other.getIsAlive() != false) {
+          setIsAlive(other.getIsAlive());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -441,12 +441,12 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
               } // case 8
               case 16: {
                 isOnstage_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isAlive_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -498,38 +498,6 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private boolean isAlive_ ;
-      /**
-       * <code>bool is_alive = 3;</code>
-       * @return The isAlive.
-       */
-      @java.lang.Override
-      public boolean getIsAlive() {
-        return isAlive_;
-      }
-      /**
-       * <code>bool is_alive = 3;</code>
-       * @param value The isAlive to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsAlive(boolean value) {
-
-        isAlive_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_alive = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsAlive() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isAlive_ = false;
-        onChanged();
-        return this;
-      }
-
       private boolean isOnstage_ ;
       /**
        * <code>bool is_onstage = 2;</code>
@@ -547,7 +515,7 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
       public Builder setIsOnstage(boolean value) {
 
         isOnstage_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -556,8 +524,40 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearIsOnstage() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOnstage_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isAlive_ ;
+      /**
+       * <code>bool is_alive = 3;</code>
+       * @return The isAlive.
+       */
+      @java.lang.Override
+      public boolean getIsAlive() {
+        return isAlive_;
+      }
+      /**
+       * <code>bool is_alive = 3;</code>
+       * @param value The isAlive to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAlive(boolean value) {
+
+        isAlive_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_alive = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAlive() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isAlive_ = false;
         onChanged();
         return this;
       }
@@ -628,8 +628,8 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025RogueAvatarInfo.proto\"J\n\017RogueAvatarIn" +
-      "fo\022\021\n\tavatar_id\030\001 \001(\r\022\020\n\010is_alive\030\003 \001(\010\022" +
-      "\022\n\nis_onstage\030\002 \001(\010B\033\n\031emu.grasscutter.n" +
+      "fo\022\021\n\tavatar_id\030\001 \001(\r\022\022\n\nis_onstage\030\002 \001(" +
+      "\010\022\020\n\010is_alive\030\003 \001(\010B\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -641,7 +641,7 @@ public final class RogueAvatarInfoOuterClass extends com.google.protobuf.Generat
     internal_static_RogueAvatarInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RogueAvatarInfo_descriptor,
-        new java.lang.String[] { "AvatarId", "IsAlive", "IsOnstage", });
+        new java.lang.String[] { "AvatarId", "IsOnstage", "IsAlive", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -4,10 +4,11 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Vector.proto";
 
+// CmdId: 22822
 message ChangeAvatarReq {
-  Vector move_pos = 5;
-  uint32 skill_id = 6;
-  bool is_move = 20000;
-  bool FGGPBEPIJOG = 20001;
-  uint64 guid = 7;
+  Vector move_pos = 1;
+  bool JHBEOINEBCO = 6;
+  uint32 skill_id = 7;
+  bool GJOGKNPICLP = 11;
+  uint64 guid = 12;
 }

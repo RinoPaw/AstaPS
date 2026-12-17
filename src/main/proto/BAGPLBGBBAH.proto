@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AutoSaveDataTagType.proto";
+
+message BAGPLBGBBAH {
+  AutoSaveDataTagType tag_type = 1;
+}

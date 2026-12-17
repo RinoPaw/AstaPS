@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8372
+message CookGradeDataNotify {
+  uint32 grade = 9;
+}

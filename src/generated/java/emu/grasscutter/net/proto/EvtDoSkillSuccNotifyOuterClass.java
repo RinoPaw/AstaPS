@@ -31,6 +31,18 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 skill_id = 5;</code>
+     * @return The skillId.
+     */
+    int getSkillId();
+
+    /**
+     * <code>uint32 caster_id = 7;</code>
+     * @return The casterId.
+     */
+    int getCasterId();
+
+    /**
      * <code>.Vector forward = 11;</code>
      * @return Whether the forward field is set.
      */
@@ -46,29 +58,21 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getForwardOrBuilder();
 
     /**
-     * <code>.ForwardType forward_type = 7;</code>
+     * <code>.ForwardType forward_type = 13;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     int getForwardTypeValue();
     /**
-     * <code>.ForwardType forward_type = 7;</code>
+     * <code>.ForwardType forward_type = 13;</code>
      * @return The forwardType.
      */
     emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
-
-    /**
-     * <code>uint32 skill_id = 14;</code>
-     * @return The skillId.
-     */
-    int getSkillId();
-
-    /**
-     * <code>uint32 caster_id = 13;</code>
-     * @return The casterId.
-     */
-    int getCasterId();
   }
   /**
+   * <pre>
+   * CmdId: 20286
+   * </pre>
+   *
    * Protobuf type {@code EvtDoSkillSuccNotify}
    */
   public static final class EvtDoSkillSuccNotify extends
@@ -112,6 +116,28 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
     }
 
     private int bitField0_;
+    public static final int SKILL_ID_FIELD_NUMBER = 5;
+    private int skillId_ = 0;
+    /**
+     * <code>uint32 skill_id = 5;</code>
+     * @return The skillId.
+     */
+    @java.lang.Override
+    public int getSkillId() {
+      return skillId_;
+    }
+
+    public static final int CASTER_ID_FIELD_NUMBER = 7;
+    private int casterId_ = 0;
+    /**
+     * <code>uint32 caster_id = 7;</code>
+     * @return The casterId.
+     */
+    @java.lang.Override
+    public int getCasterId() {
+      return casterId_;
+    }
+
     public static final int FORWARD_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector forward_;
     /**
@@ -138,44 +164,22 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
       return forward_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : forward_;
     }
 
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 7;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 13;
     private int forwardType_ = 0;
     /**
-     * <code>.ForwardType forward_type = 7;</code>
+     * <code>.ForwardType forward_type = 13;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     @java.lang.Override public int getForwardTypeValue() {
       return forwardType_;
     }
     /**
-     * <code>.ForwardType forward_type = 7;</code>
+     * <code>.ForwardType forward_type = 13;</code>
      * @return The forwardType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
       emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
       return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
-    }
-
-    public static final int SKILL_ID_FIELD_NUMBER = 14;
-    private int skillId_ = 0;
-    /**
-     * <code>uint32 skill_id = 14;</code>
-     * @return The skillId.
-     */
-    @java.lang.Override
-    public int getSkillId() {
-      return skillId_;
-    }
-
-    public static final int CASTER_ID_FIELD_NUMBER = 13;
-    private int casterId_ = 0;
-    /**
-     * <code>uint32 caster_id = 13;</code>
-     * @return The casterId.
-     */
-    @java.lang.Override
-    public int getCasterId() {
-      return casterId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -192,37 +196,37 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(7, forwardType_);
+      if (skillId_ != 0) {
+        output.writeUInt32(5, skillId_);
+      }
+      if (casterId_ != 0) {
+        output.writeUInt32(7, casterId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(11, getForward());
       }
-      if (casterId_ != 0) {
-        output.writeUInt32(13, casterId_);
-      }
-      if (skillId_ != 0) {
-        output.writeUInt32(14, skillId_);
+      if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
+        output.writeEnum(13, forwardType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
+      if (skillId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(7, forwardType_);
+          .computeUInt32Size(5, skillId_);
+      }
+      if (casterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, casterId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(11, getForward());
       }
-      if (casterId_ != 0) {
+      if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, casterId_);
-      }
-      if (skillId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, skillId_);
+          .computeEnumSize(13, forwardType_);
       }
       return size;
     }
@@ -248,16 +252,16 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.EvtDoSkillSuccNotifyOuterClass.EvtDoSkillSuccNotify other = (emu.grasscutter.net.proto.EvtDoSkillSuccNotifyOuterClass.EvtDoSkillSuccNotify) obj;
 
+      if (getSkillId()
+          != other.getSkillId()) return false;
+      if (getCasterId()
+          != other.getCasterId()) return false;
       if (hasForward() != other.hasForward()) return false;
       if (hasForward()) {
         if (!getForward()
             .equals(other.getForward())) return false;
       }
       if (forwardType_ != other.forwardType_) return false;
-      if (getSkillId()
-          != other.getSkillId()) return false;
-      if (getCasterId()
-          != other.getCasterId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -269,16 +273,16 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SKILL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSkillId();
+      hash = (37 * hash) + CASTER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCasterId();
       if (hasForward()) {
         hash = (37 * hash) + FORWARD_FIELD_NUMBER;
         hash = (53 * hash) + getForward().hashCode();
       }
       hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + forwardType_;
-      hash = (37 * hash) + SKILL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSkillId();
-      hash = (37 * hash) + CASTER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCasterId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -377,6 +381,10 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20286
+     * </pre>
+     *
      * Protobuf type {@code EvtDoSkillSuccNotify}
      */
     public static final class Builder extends
@@ -416,14 +424,14 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        skillId_ = 0;
+        casterId_ = 0;
         forward_ = null;
         if (forwardBuilder_ != null) {
           forwardBuilder_.dispose();
           forwardBuilder_ = null;
         }
         forwardType_ = 0;
-        skillId_ = 0;
-        casterId_ = 0;
         return this;
       }
 
@@ -457,21 +465,21 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
 
       private void buildPartial0(emu.grasscutter.net.proto.EvtDoSkillSuccNotifyOuterClass.EvtDoSkillSuccNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.skillId_ = skillId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.casterId_ = casterId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.forward_ = forwardBuilder_ == null
               ? forward_
               : forwardBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.forwardType_ = forwardType_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.skillId_ = skillId_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.casterId_ = casterId_;
+          result.forwardType_ = forwardType_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -488,17 +496,17 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EvtDoSkillSuccNotifyOuterClass.EvtDoSkillSuccNotify other) {
         if (other == emu.grasscutter.net.proto.EvtDoSkillSuccNotifyOuterClass.EvtDoSkillSuccNotify.getDefaultInstance()) return this;
-        if (other.hasForward()) {
-          mergeForward(other.getForward());
-        }
-        if (other.forwardType_ != 0) {
-          setForwardTypeValue(other.getForwardTypeValue());
-        }
         if (other.getSkillId() != 0) {
           setSkillId(other.getSkillId());
         }
         if (other.getCasterId() != 0) {
           setCasterId(other.getCasterId());
+        }
+        if (other.hasForward()) {
+          mergeForward(other.getForward());
+        }
+        if (other.forwardType_ != 0) {
+          setForwardTypeValue(other.getForwardTypeValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -524,8 +532,13 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
+              case 40: {
+                skillId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
               case 56: {
-                forwardType_ = input.readEnum();
+                casterId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 56
@@ -533,19 +546,14 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
                 input.readMessage(
                     internalGetForwardFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 90
               case 104: {
-                casterId_ = input.readUInt32();
+                forwardType_ = input.readEnum();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 104
-              case 112: {
-                skillId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -563,6 +571,70 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private int skillId_ ;
+      /**
+       * <code>uint32 skill_id = 5;</code>
+       * @return The skillId.
+       */
+      @java.lang.Override
+      public int getSkillId() {
+        return skillId_;
+      }
+      /**
+       * <code>uint32 skill_id = 5;</code>
+       * @param value The skillId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSkillId(int value) {
+
+        skillId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 skill_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSkillId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        skillId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int casterId_ ;
+      /**
+       * <code>uint32 caster_id = 7;</code>
+       * @return The casterId.
+       */
+      @java.lang.Override
+      public int getCasterId() {
+        return casterId_;
+      }
+      /**
+       * <code>uint32 caster_id = 7;</code>
+       * @param value The casterId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCasterId(int value) {
+
+        casterId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 caster_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCasterId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        casterId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector forward_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> forwardBuilder_;
@@ -571,7 +643,7 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
        * @return Whether the forward field is set.
        */
       public boolean hasForward() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.Vector forward = 11;</code>
@@ -594,7 +666,7 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
         } else {
           forwardBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -608,7 +680,7 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
         } else {
           forwardBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -617,7 +689,7 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
        */
       public Builder mergeForward(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (forwardBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             forward_ != null &&
             forward_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getForwardBuilder().mergeFrom(value);
@@ -628,7 +700,7 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
           forwardBuilder_.mergeFrom(value);
         }
         if (forward_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -637,7 +709,7 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
        * <code>.Vector forward = 11;</code>
        */
       public Builder clearForward() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         forward_ = null;
         if (forwardBuilder_ != null) {
           forwardBuilder_.dispose();
@@ -650,7 +722,7 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
        * <code>.Vector forward = 11;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getForwardBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetForwardFieldBuilder().getBuilder();
       }
@@ -684,25 +756,25 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
 
       private int forwardType_ = 0;
       /**
-       * <code>.ForwardType forward_type = 7;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @return The enum numeric value on the wire for forwardType.
        */
       @java.lang.Override public int getForwardTypeValue() {
         return forwardType_;
       }
       /**
-       * <code>.ForwardType forward_type = 7;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @param value The enum numeric value on the wire for forwardType to set.
        * @return This builder for chaining.
        */
       public Builder setForwardTypeValue(int value) {
         forwardType_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 7;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @return The forwardType.
        */
       @java.lang.Override
@@ -711,89 +783,25 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
         return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ForwardType forward_type = 7;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @param value The forwardType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         forwardType_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 7;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearForwardType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        forwardType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int skillId_ ;
-      /**
-       * <code>uint32 skill_id = 14;</code>
-       * @return The skillId.
-       */
-      @java.lang.Override
-      public int getSkillId() {
-        return skillId_;
-      }
-      /**
-       * <code>uint32 skill_id = 14;</code>
-       * @param value The skillId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSkillId(int value) {
-
-        skillId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 skill_id = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSkillId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        skillId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int casterId_ ;
-      /**
-       * <code>uint32 caster_id = 13;</code>
-       * @return The casterId.
-       */
-      @java.lang.Override
-      public int getCasterId() {
-        return casterId_;
-      }
-      /**
-       * <code>uint32 caster_id = 13;</code>
-       * @param value The casterId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCasterId(int value) {
-
-        casterId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 caster_id = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCasterId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        casterId_ = 0;
+        forwardType_ = 0;
         onChanged();
         return this;
       }
@@ -865,9 +873,9 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032EvtDoSkillSuccNotify.proto\032\021ForwardTyp" +
       "e.proto\032\014Vector.proto\"y\n\024EvtDoSkillSuccN" +
-      "otify\022\030\n\007forward\030\013 \001(\0132\007.Vector\022\"\n\014forwa" +
-      "rd_type\030\007 \001(\0162\014.ForwardType\022\020\n\010skill_id\030" +
-      "\016 \001(\r\022\021\n\tcaster_id\030\r \001(\rB\033\n\031emu.grasscut" +
+      "otify\022\020\n\010skill_id\030\005 \001(\r\022\021\n\tcaster_id\030\007 \001" +
+      "(\r\022\030\n\007forward\030\013 \001(\0132\007.Vector\022\"\n\014forward_" +
+      "type\030\r \001(\0162\014.ForwardTypeB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -881,7 +889,7 @@ public final class EvtDoSkillSuccNotifyOuterClass extends com.google.protobuf.Ge
     internal_static_EvtDoSkillSuccNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EvtDoSkillSuccNotify_descriptor,
-        new java.lang.String[] { "Forward", "ForwardType", "SkillId", "CasterId", });
+        new java.lang.String[] { "SkillId", "CasterId", "Forward", "ForwardType", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ForwardTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();

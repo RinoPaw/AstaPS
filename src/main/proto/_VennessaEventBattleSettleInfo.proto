@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GalleryStopReason.proto";
+
+message _VennessaEventBattleSettleInfo {
+  uint32 level_id = 1;
+  GalleryStopReason reason = 2;
+  uint32 score = 9;
+  repeated uint32 score_list = 13;
+  bool is_new_record = 15;
+}

@@ -31,6 +31,18 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    java.lang.String getName();
+    /**
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    com.google.protobuf.ByteString
+        getNameBytes();
+
+    /**
      * <code>string title = 2;</code>
      * @return The title.
      */
@@ -65,18 +77,6 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
      */
     com.google.protobuf.ByteString
         getDispatchUrlBytes();
-
-    /**
-     * <code>string name = 1;</code>
-     * @return The name.
-     */
-    java.lang.String getName();
-    /**
-     * <code>string name = 1;</code>
-     * @return The bytes for name.
-     */
-    com.google.protobuf.ByteString
-        getNameBytes();
   }
   /**
    * Protobuf type {@code RegionSimpleInfo}
@@ -100,10 +100,10 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private RegionSimpleInfo() {
+      name_ = "";
       title_ = "";
       type_ = "";
       dispatchUrl_ = "";
-      name_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -122,6 +122,45 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
       return emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.internal_static_RegionSimpleInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.class, emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.Builder.class);
+    }
+
+    public static final int NAME_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object name_ = "";
+    /**
+     * <code>string name = 1;</code>
+     * @return The name.
+     */
+    @java.lang.Override
+    public java.lang.String getName() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        name_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string name = 1;</code>
+     * @return The bytes for name.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNameBytes() {
+      java.lang.Object ref = name_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        name_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int TITLE_FIELD_NUMBER = 2;
@@ -241,45 +280,6 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
       }
     }
 
-    public static final int NAME_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object name_ = "";
-    /**
-     * <code>string name = 1;</code>
-     * @return The name.
-     */
-    @java.lang.Override
-    public java.lang.String getName() {
-      java.lang.Object ref = name_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        name_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string name = 1;</code>
-     * @return The bytes for name.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getNameBytes() {
-      java.lang.Object ref = name_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        name_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -346,14 +346,14 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo other = (emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo) obj;
 
+      if (!getName()
+          .equals(other.getName())) return false;
       if (!getTitle()
           .equals(other.getTitle())) return false;
       if (!getType()
           .equals(other.getType())) return false;
       if (!getDispatchUrl()
           .equals(other.getDispatchUrl())) return false;
-      if (!getName()
-          .equals(other.getName())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -365,14 +365,14 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getName().hashCode();
       hash = (37 * hash) + TITLE_FIELD_NUMBER;
       hash = (53 * hash) + getTitle().hashCode();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getType().hashCode();
       hash = (37 * hash) + DISPATCH_URL_FIELD_NUMBER;
       hash = (53 * hash) + getDispatchUrl().hashCode();
-      hash = (37 * hash) + NAME_FIELD_NUMBER;
-      hash = (53 * hash) + getName().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -504,10 +504,10 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        name_ = "";
         title_ = "";
         type_ = "";
         dispatchUrl_ = "";
-        name_ = "";
         return this;
       }
 
@@ -542,16 +542,16 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.title_ = title_;
+          result.name_ = name_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.type_ = type_;
+          result.title_ = title_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.dispatchUrl_ = dispatchUrl_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.name_ = name_;
+          result.dispatchUrl_ = dispatchUrl_;
         }
       }
 
@@ -567,23 +567,23 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo other) {
         if (other == emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.RegionSimpleInfo.getDefaultInstance()) return this;
+        if (!other.getName().isEmpty()) {
+          name_ = other.name_;
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
         if (!other.getTitle().isEmpty()) {
           title_ = other.title_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (!other.getType().isEmpty()) {
           type_ = other.type_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (!other.getDispatchUrl().isEmpty()) {
           dispatchUrl_ = other.dispatchUrl_;
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        if (!other.getName().isEmpty()) {
-          name_ = other.name_;
           bitField0_ |= 0x00000008;
           onChanged();
         }
@@ -613,22 +613,22 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 10: {
                 name_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
                 title_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
                 type_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
                 dispatchUrl_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               default: {
@@ -647,6 +647,78 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       private int bitField0_;
+
+      private java.lang.Object name_ = "";
+      /**
+       * <code>string name = 1;</code>
+       * @return The name.
+       */
+      public java.lang.String getName() {
+        java.lang.Object ref = name_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          name_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @return The bytes for name.
+       */
+      public com.google.protobuf.ByteString
+          getNameBytes() {
+        java.lang.Object ref = name_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          name_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @param value The name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setName(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearName() {
+        name_ = getDefaultInstance().getName();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string name = 1;</code>
+       * @param value The bytes for name to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        name_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
 
       private java.lang.Object title_ = "";
       /**
@@ -691,7 +763,7 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         title_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -701,7 +773,7 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearTitle() {
         title_ = getDefaultInstance().getTitle();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -715,7 +787,7 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         title_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -763,7 +835,7 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         type_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -773,7 +845,7 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearType() {
         type_ = getDefaultInstance().getType();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -787,7 +859,7 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         type_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -835,7 +907,7 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         dispatchUrl_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -845,7 +917,7 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearDispatchUrl() {
         dispatchUrl_ = getDefaultInstance().getDispatchUrl();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -859,78 +931,6 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         dispatchUrl_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object name_ = "";
-      /**
-       * <code>string name = 1;</code>
-       * @return The name.
-       */
-      public java.lang.String getName() {
-        java.lang.Object ref = name_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          name_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string name = 1;</code>
-       * @return The bytes for name.
-       */
-      public com.google.protobuf.ByteString
-          getNameBytes() {
-        java.lang.Object ref = name_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          name_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string name = 1;</code>
-       * @param value The name to set.
-       * @return This builder for chaining.
-       */
-      public Builder setName(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        name_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string name = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearName() {
-        name_ = getDefaultInstance().getName();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string name = 1;</code>
-       * @param value The bytes for name to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNameBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        name_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
@@ -1002,8 +1002,8 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026RegionSimpleInfo.proto\"S\n\020RegionSimple" +
-      "Info\022\r\n\005title\030\002 \001(\t\022\014\n\004type\030\003 \001(\t\022\024\n\014dis" +
-      "patch_url\030\004 \001(\t\022\014\n\004name\030\001 \001(\tB\033\n\031emu.gra" +
+      "Info\022\014\n\004name\030\001 \001(\t\022\r\n\005title\030\002 \001(\t\022\014\n\004typ" +
+      "e\030\003 \001(\t\022\024\n\014dispatch_url\030\004 \001(\tB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1015,7 +1015,7 @@ public final class RegionSimpleInfoOuterClass extends com.google.protobuf.Genera
     internal_static_RegionSimpleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RegionSimpleInfo_descriptor,
-        new java.lang.String[] { "Title", "Type", "DispatchUrl", "Name", });
+        new java.lang.String[] { "Name", "Title", "Type", "DispatchUrl", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

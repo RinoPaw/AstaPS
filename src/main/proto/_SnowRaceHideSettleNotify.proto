@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ExhibitionDisplayInfo.proto";
+import "_SnowRaceHideSettleInfo.proto";
+
+// CmdId: 24106
+message _SnowRaceHideSettleNotify {
+  uint32 hunter_uid = 1;
+  repeated uint32 winner_list = 4;
+  bool is_record_score = 6;
+  bool AHJKAMNKLNP = 7;
+  uint32 cost_time = 8;
+  repeated ExhibitionDisplayInfo score_list = 10;
+  uint32 close_time = 11;
+  repeated _SnowRaceHideSettleInfo _settle_list = 13;
+  uint32 begin_time = 15;
+}

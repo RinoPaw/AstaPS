@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondHallDescription.proto";
+import "BeyondHallSceneLayout.proto";
+
+message BeyondHallInfo {
+  BeyondHallSceneLayout layout = 4;
+  BeyondHallDescription description = 6;
+  uint64 _hall_guid = 7;
+  uint32 FBIPOJNNGHJ = 9;
+  uint32 HNCHPIHOPGL = 10;
+  bool IPNHKGKAINP = 11;
+  uint32 owner_uid = 13;
+}

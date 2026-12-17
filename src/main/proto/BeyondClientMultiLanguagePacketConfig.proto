@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondClientMultiLanguageConfig.proto";
+
+message BeyondClientMultiLanguagePacketConfig {
+  repeated BeyondClientMultiLanguageConfig data_list = 1;
+  uint32 DHKFDKCLBDE = 2;
+  repeated uint32 PHPIFIPGLJB = 3;
+}

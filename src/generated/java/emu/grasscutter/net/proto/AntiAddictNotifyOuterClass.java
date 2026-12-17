@@ -31,36 +31,40 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string msg = 12;</code>
+     * <code>string msg = 4;</code>
      * @return The msg.
      */
     java.lang.String getMsg();
     /**
-     * <code>string msg = 12;</code>
+     * <code>string msg = 4;</code>
      * @return The bytes for msg.
      */
     com.google.protobuf.ByteString
         getMsgBytes();
 
     /**
-     * <code>string level = 5;</code>
+     * <code>string level = 7;</code>
      * @return The level.
      */
     java.lang.String getLevel();
     /**
-     * <code>string level = 5;</code>
+     * <code>string level = 7;</code>
      * @return The bytes for level.
      */
     com.google.protobuf.ByteString
         getLevelBytes();
 
     /**
-     * <code>int32 msg_type = 8;</code>
+     * <code>int32 msg_type = 11;</code>
      * @return The msgType.
      */
     int getMsgType();
   }
   /**
+   * <pre>
+   * CmdId: 3934
+   * </pre>
+   *
    * Protobuf type {@code AntiAddictNotify}
    */
   public static final class AntiAddictNotify extends
@@ -104,11 +108,11 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.AntiAddictNotifyOuterClass.AntiAddictNotify.class, emu.grasscutter.net.proto.AntiAddictNotifyOuterClass.AntiAddictNotify.Builder.class);
     }
 
-    public static final int MSG_FIELD_NUMBER = 12;
+    public static final int MSG_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private volatile java.lang.Object msg_ = "";
     /**
-     * <code>string msg = 12;</code>
+     * <code>string msg = 4;</code>
      * @return The msg.
      */
     @java.lang.Override
@@ -125,7 +129,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
       }
     }
     /**
-     * <code>string msg = 12;</code>
+     * <code>string msg = 4;</code>
      * @return The bytes for msg.
      */
     @java.lang.Override
@@ -143,11 +147,11 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
       }
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 5;
+    public static final int LEVEL_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object level_ = "";
     /**
-     * <code>string level = 5;</code>
+     * <code>string level = 7;</code>
      * @return The level.
      */
     @java.lang.Override
@@ -164,7 +168,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
       }
     }
     /**
-     * <code>string level = 5;</code>
+     * <code>string level = 7;</code>
      * @return The bytes for level.
      */
     @java.lang.Override
@@ -182,10 +186,10 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
       }
     }
 
-    public static final int MSG_TYPE_FIELD_NUMBER = 8;
+    public static final int MSG_TYPE_FIELD_NUMBER = 11;
     private int msgType_ = 0;
     /**
-     * <code>int32 msg_type = 8;</code>
+     * <code>int32 msg_type = 11;</code>
      * @return The msgType.
      */
     @java.lang.Override
@@ -207,28 +211,28 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(msg_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 4, msg_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(level_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 5, level_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 7, level_);
       }
       if (msgType_ != 0) {
-        output.writeInt32(8, msgType_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(msg_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 12, msg_);
+        output.writeInt32(11, msgType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(msg_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, msg_);
+      }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(level_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(5, level_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, level_);
       }
       if (msgType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, msgType_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(msg_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(12, msg_);
+          .computeInt32Size(11, msgType_);
       }
       return size;
     }
@@ -375,6 +379,10 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3934
+     * </pre>
+     *
      * Protobuf type {@code AntiAddictNotify}
      */
     public static final class Builder extends
@@ -504,21 +512,21 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 42: {
-                level_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 42
-              case 64: {
-                msgType_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 98: {
+              case 34: {
                 msg_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
+              } // case 34
+              case 58: {
+                level_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 58
+              case 88: {
+                msgType_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -538,7 +546,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
 
       private java.lang.Object msg_ = "";
       /**
-       * <code>string msg = 12;</code>
+       * <code>string msg = 4;</code>
        * @return The msg.
        */
       public java.lang.String getMsg() {
@@ -554,7 +562,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string msg = 12;</code>
+       * <code>string msg = 4;</code>
        * @return The bytes for msg.
        */
       public com.google.protobuf.ByteString
@@ -571,7 +579,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string msg = 12;</code>
+       * <code>string msg = 4;</code>
        * @param value The msg to set.
        * @return This builder for chaining.
        */
@@ -584,7 +592,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>string msg = 12;</code>
+       * <code>string msg = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsg() {
@@ -594,7 +602,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>string msg = 12;</code>
+       * <code>string msg = 4;</code>
        * @param value The bytes for msg to set.
        * @return This builder for chaining.
        */
@@ -610,7 +618,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
 
       private java.lang.Object level_ = "";
       /**
-       * <code>string level = 5;</code>
+       * <code>string level = 7;</code>
        * @return The level.
        */
       public java.lang.String getLevel() {
@@ -626,7 +634,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string level = 5;</code>
+       * <code>string level = 7;</code>
        * @return The bytes for level.
        */
       public com.google.protobuf.ByteString
@@ -643,7 +651,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>string level = 5;</code>
+       * <code>string level = 7;</code>
        * @param value The level to set.
        * @return This builder for chaining.
        */
@@ -656,7 +664,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>string level = 5;</code>
+       * <code>string level = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevel() {
@@ -666,7 +674,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>string level = 5;</code>
+       * <code>string level = 7;</code>
        * @param value The bytes for level to set.
        * @return This builder for chaining.
        */
@@ -682,7 +690,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
 
       private int msgType_ ;
       /**
-       * <code>int32 msg_type = 8;</code>
+       * <code>int32 msg_type = 11;</code>
        * @return The msgType.
        */
       @java.lang.Override
@@ -690,7 +698,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         return msgType_;
       }
       /**
-       * <code>int32 msg_type = 8;</code>
+       * <code>int32 msg_type = 11;</code>
        * @param value The msgType to set.
        * @return This builder for chaining.
        */
@@ -702,7 +710,7 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>int32 msg_type = 8;</code>
+       * <code>int32 msg_type = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearMsgType() {
@@ -778,8 +786,8 @@ public final class AntiAddictNotifyOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026AntiAddictNotify.proto\"@\n\020AntiAddictNo" +
-      "tify\022\013\n\003msg\030\014 \001(\t\022\r\n\005level\030\005 \001(\t\022\020\n\010msg_" +
-      "type\030\010 \001(\005B\033\n\031emu.grasscutter.net.protob" +
+      "tify\022\013\n\003msg\030\004 \001(\t\022\r\n\005level\030\007 \001(\t\022\020\n\010msg_" +
+      "type\030\013 \001(\005B\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

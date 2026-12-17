@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TribalReputationInfo.proto";
+
+// CmdId: 25130
+message _GetTribalReputationInfoRsp {
+  _TribalReputationInfo _tribal_reputation_info = 3;
+  int32 retcode = 13;
+}

@@ -31,24 +31,28 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 13;</code>
+     * <code>uint32 trial_avatar_index_id = 4;</code>
+     * @return The trialAvatarIndexId.
+     */
+    int getTrialAvatarIndexId();
+
+    /**
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 activity_id = 14;</code>
+     * <code>uint32 activity_id = 13;</code>
      * @return The activityId.
      */
     int getActivityId();
-
-    /**
-     * <code>uint32 trial_avatar_index_id = 2;</code>
-     * @return The trialAvatarIndexId.
-     */
-    int getTrialAvatarIndexId();
   }
   /**
+   * <pre>
+   * CmdId: 9154
+   * </pre>
+   *
    * Protobuf type {@code ReceivedTrialAvatarActivityRewardRsp}
    */
   public static final class ReceivedTrialAvatarActivityRewardRsp extends
@@ -90,10 +94,21 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
               emu.grasscutter.net.proto.ReceivedTrialAvatarActivityRewardRspOuterClass.ReceivedTrialAvatarActivityRewardRsp.class, emu.grasscutter.net.proto.ReceivedTrialAvatarActivityRewardRspOuterClass.ReceivedTrialAvatarActivityRewardRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 13;
+    public static final int TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER = 4;
+    private int trialAvatarIndexId_ = 0;
+    /**
+     * <code>uint32 trial_avatar_index_id = 4;</code>
+     * @return The trialAvatarIndexId.
+     */
+    @java.lang.Override
+    public int getTrialAvatarIndexId() {
+      return trialAvatarIndexId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 5;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 13;</code>
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -101,26 +116,15 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
       return retcode_;
     }
 
-    public static final int ACTIVITY_ID_FIELD_NUMBER = 14;
+    public static final int ACTIVITY_ID_FIELD_NUMBER = 13;
     private int activityId_ = 0;
     /**
-     * <code>uint32 activity_id = 14;</code>
+     * <code>uint32 activity_id = 13;</code>
      * @return The activityId.
      */
     @java.lang.Override
     public int getActivityId() {
       return activityId_;
-    }
-
-    public static final int TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER = 2;
-    private int trialAvatarIndexId_ = 0;
-    /**
-     * <code>uint32 trial_avatar_index_id = 2;</code>
-     * @return The trialAvatarIndexId.
-     */
-    @java.lang.Override
-    public int getTrialAvatarIndexId() {
-      return trialAvatarIndexId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,13 +142,13 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (trialAvatarIndexId_ != 0) {
-        output.writeUInt32(2, trialAvatarIndexId_);
+        output.writeUInt32(4, trialAvatarIndexId_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(13, retcode_);
+        output.writeInt32(5, retcode_);
       }
       if (activityId_ != 0) {
-        output.writeUInt32(14, activityId_);
+        output.writeUInt32(13, activityId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +156,15 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
       int size = 0;
       if (trialAvatarIndexId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, trialAvatarIndexId_);
+          .computeUInt32Size(4, trialAvatarIndexId_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(13, retcode_);
+          .computeInt32Size(5, retcode_);
       }
       if (activityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, activityId_);
+          .computeUInt32Size(13, activityId_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
       }
       emu.grasscutter.net.proto.ReceivedTrialAvatarActivityRewardRspOuterClass.ReceivedTrialAvatarActivityRewardRsp other = (emu.grasscutter.net.proto.ReceivedTrialAvatarActivityRewardRspOuterClass.ReceivedTrialAvatarActivityRewardRsp) obj;
 
+      if (getTrialAvatarIndexId()
+          != other.getTrialAvatarIndexId()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
       if (getActivityId()
           != other.getActivityId()) return false;
-      if (getTrialAvatarIndexId()
-          != other.getTrialAvatarIndexId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +207,12 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTrialAvatarIndexId();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + ACTIVITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getActivityId();
-      hash = (37 * hash) + TRIAL_AVATAR_INDEX_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTrialAvatarIndexId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9154
+     * </pre>
+     *
      * Protobuf type {@code ReceivedTrialAvatarActivityRewardRsp}
      */
     public static final class Builder extends
@@ -340,9 +348,9 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        trialAvatarIndexId_ = 0;
         retcode_ = 0;
         activityId_ = 0;
-        trialAvatarIndexId_ = 0;
         return this;
       }
 
@@ -377,13 +385,13 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
       private void buildPartial0(emu.grasscutter.net.proto.ReceivedTrialAvatarActivityRewardRspOuterClass.ReceivedTrialAvatarActivityRewardRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.trialAvatarIndexId_ = trialAvatarIndexId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.activityId_ = activityId_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.trialAvatarIndexId_ = trialAvatarIndexId_;
+          result.activityId_ = activityId_;
         }
       }
 
@@ -399,14 +407,14 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ReceivedTrialAvatarActivityRewardRspOuterClass.ReceivedTrialAvatarActivityRewardRsp other) {
         if (other == emu.grasscutter.net.proto.ReceivedTrialAvatarActivityRewardRspOuterClass.ReceivedTrialAvatarActivityRewardRsp.getDefaultInstance()) return this;
+        if (other.getTrialAvatarIndexId() != 0) {
+          setTrialAvatarIndexId(other.getTrialAvatarIndexId());
+        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
         if (other.getActivityId() != 0) {
           setActivityId(other.getActivityId());
-        }
-        if (other.getTrialAvatarIndexId() != 0) {
-          setTrialAvatarIndexId(other.getTrialAvatarIndexId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +440,21 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 32: {
                 trialAvatarIndexId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 104: {
-                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
-              case 112: {
-                activityId_ = input.readUInt32();
+              } // case 32
+              case 40: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 40
+              case 104: {
+                activityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,73 +472,9 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 13;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 13;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int activityId_ ;
-      /**
-       * <code>uint32 activity_id = 14;</code>
-       * @return The activityId.
-       */
-      @java.lang.Override
-      public int getActivityId() {
-        return activityId_;
-      }
-      /**
-       * <code>uint32 activity_id = 14;</code>
-       * @param value The activityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setActivityId(int value) {
-
-        activityId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 activity_id = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearActivityId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        activityId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int trialAvatarIndexId_ ;
       /**
-       * <code>uint32 trial_avatar_index_id = 2;</code>
+       * <code>uint32 trial_avatar_index_id = 4;</code>
        * @return The trialAvatarIndexId.
        */
       @java.lang.Override
@@ -538,24 +482,88 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
         return trialAvatarIndexId_;
       }
       /**
-       * <code>uint32 trial_avatar_index_id = 2;</code>
+       * <code>uint32 trial_avatar_index_id = 4;</code>
        * @param value The trialAvatarIndexId to set.
        * @return This builder for chaining.
        */
       public Builder setTrialAvatarIndexId(int value) {
 
         trialAvatarIndexId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 trial_avatar_index_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTrialAvatarIndexId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        trialAvatarIndexId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 5;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 5;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int activityId_ ;
+      /**
+       * <code>uint32 activity_id = 13;</code>
+       * @return The activityId.
+       */
+      @java.lang.Override
+      public int getActivityId() {
+        return activityId_;
+      }
+      /**
+       * <code>uint32 activity_id = 13;</code>
+       * @param value The activityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setActivityId(int value) {
+
+        activityId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 trial_avatar_index_id = 2;</code>
+       * <code>uint32 activity_id = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTrialAvatarIndexId() {
+      public Builder clearActivityId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        trialAvatarIndexId_ = 0;
+        activityId_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +635,8 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
     java.lang.String[] descriptorData = {
       "\n*ReceivedTrialAvatarActivityRewardRsp.p" +
       "roto\"k\n$ReceivedTrialAvatarActivityRewar" +
-      "dRsp\022\017\n\007retcode\030\r \001(\005\022\023\n\013activity_id\030\016 \001" +
-      "(\r\022\035\n\025trial_avatar_index_id\030\002 \001(\rB\033\n\031emu" +
+      "dRsp\022\035\n\025trial_avatar_index_id\030\004 \001(\r\022\017\n\007r" +
+      "etcode\030\005 \001(\005\022\023\n\013activity_id\030\r \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class ReceivedTrialAvatarActivityRewardRspOuterClass extends com.go
     internal_static_ReceivedTrialAvatarActivityRewardRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ReceivedTrialAvatarActivityRewardRsp_descriptor,
-        new java.lang.String[] { "Retcode", "ActivityId", "TrialAvatarIndexId", });
+        new java.lang.String[] { "TrialAvatarIndexId", "Retcode", "ActivityId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,54 +31,58 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> 
         getGroupCoolDownDataListList();
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getGroupCoolDownDataList(int index);
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     int getGroupCoolDownDataListCount();
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
         getGroupCoolDownDataListOrBuilderList();
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getGroupCoolDownDataListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> 
         getNormalCoolDownDataListList();
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getNormalCoolDownDataList(int index);
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     int getNormalCoolDownDataListCount();
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
         getNormalCoolDownDataListOrBuilderList();
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getNormalCoolDownDataListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 22749
+   * </pre>
+   *
    * Protobuf type {@code WidgetCoolDownNotify}
    */
   public static final class WidgetCoolDownNotify extends
@@ -122,18 +126,18 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.WidgetCoolDownNotifyOuterClass.WidgetCoolDownNotify.class, emu.grasscutter.net.proto.WidgetCoolDownNotifyOuterClass.WidgetCoolDownNotify.Builder.class);
     }
 
-    public static final int GROUP_COOL_DOWN_DATA_LIST_FIELD_NUMBER = 10;
+    public static final int GROUP_COOL_DOWN_DATA_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> groupCoolDownDataList_;
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getGroupCoolDownDataListList() {
       return groupCoolDownDataList_;
     }
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
@@ -141,21 +145,21 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
       return groupCoolDownDataList_;
     }
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     @java.lang.Override
     public int getGroupCoolDownDataListCount() {
       return groupCoolDownDataList_.size();
     }
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getGroupCoolDownDataList(int index) {
       return groupCoolDownDataList_.get(index);
     }
     /**
-     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+     * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getGroupCoolDownDataListOrBuilder(
@@ -163,18 +167,18 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
       return groupCoolDownDataList_.get(index);
     }
 
-    public static final int NORMAL_COOL_DOWN_DATA_LIST_FIELD_NUMBER = 3;
+    public static final int NORMAL_COOL_DOWN_DATA_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> normalCoolDownDataList_;
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getNormalCoolDownDataListList() {
       return normalCoolDownDataList_;
     }
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
@@ -182,21 +186,21 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
       return normalCoolDownDataList_;
     }
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     @java.lang.Override
     public int getNormalCoolDownDataListCount() {
       return normalCoolDownDataList_.size();
     }
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getNormalCoolDownDataList(int index) {
       return normalCoolDownDataList_.get(index);
     }
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getNormalCoolDownDataListOrBuilder(
@@ -218,11 +222,11 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < normalCoolDownDataList_.size(); i++) {
-        output.writeMessage(3, normalCoolDownDataList_.get(i));
-      }
       for (int i = 0; i < groupCoolDownDataList_.size(); i++) {
-        output.writeMessage(10, groupCoolDownDataList_.get(i));
+        output.writeMessage(2, groupCoolDownDataList_.get(i));
+      }
+      for (int i = 0; i < normalCoolDownDataList_.size(); i++) {
+        output.writeMessage(4, normalCoolDownDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -230,19 +234,19 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
       int size = 0;
 
           {
-            final int count = normalCoolDownDataList_.size();
+            final int count = groupCoolDownDataList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(normalCoolDownDataList_.get(i));
+                .computeMessageSizeNoTag(groupCoolDownDataList_.get(i));
             }
             size += 1 * count;
           }
 
           {
-            final int count = groupCoolDownDataList_.size();
+            final int count = normalCoolDownDataList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(groupCoolDownDataList_.get(i));
+                .computeMessageSizeNoTag(normalCoolDownDataList_.get(i));
             }
             size += 1 * count;
           }
@@ -391,6 +395,10 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22749
+     * </pre>
+     *
      * Protobuf type {@code WidgetCoolDownNotify}
      */
     public static final class Builder extends
@@ -583,20 +591,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 26: {
-                emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.parser(),
-                        extensionRegistry);
-                if (normalCoolDownDataListBuilder_ == null) {
-                  ensureNormalCoolDownDataListIsMutable();
-                  normalCoolDownDataList_.add(m);
-                } else {
-                  normalCoolDownDataListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 26
-              case 82: {
+              case 18: {
                 emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.parser(),
@@ -608,7 +603,20 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
                   groupCoolDownDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
+              } // case 18
+              case 34: {
+                emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.parser(),
+                        extensionRegistry);
+                if (normalCoolDownDataListBuilder_ == null) {
+                  ensureNormalCoolDownDataListIsMutable();
+                  normalCoolDownDataList_.add(m);
+                } else {
+                  normalCoolDownDataListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -639,7 +647,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> groupCoolDownDataListBuilder_;
 
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getGroupCoolDownDataListList() {
         if (groupCoolDownDataListBuilder_ == null) {
@@ -649,7 +657,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public int getGroupCoolDownDataListCount() {
         if (groupCoolDownDataListBuilder_ == null) {
@@ -659,7 +667,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getGroupCoolDownDataList(int index) {
         if (groupCoolDownDataListBuilder_ == null) {
@@ -669,7 +677,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public Builder setGroupCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
@@ -684,7 +692,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public Builder setGroupCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
@@ -698,7 +706,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public Builder addGroupCoolDownDataList(emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
         if (groupCoolDownDataListBuilder_ == null) {
@@ -712,7 +720,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public Builder addGroupCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
@@ -727,7 +735,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public Builder addGroupCoolDownDataList(
           emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
@@ -741,7 +749,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public Builder addGroupCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
@@ -755,7 +763,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public Builder addAllGroupCoolDownDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> values) {
@@ -770,7 +778,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public Builder clearGroupCoolDownDataList() {
         if (groupCoolDownDataListBuilder_ == null) {
@@ -783,7 +791,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public Builder removeGroupCoolDownDataList(int index) {
         if (groupCoolDownDataListBuilder_ == null) {
@@ -796,14 +804,14 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder getGroupCoolDownDataListBuilder(
           int index) {
         return internalGetGroupCoolDownDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getGroupCoolDownDataListOrBuilder(
           int index) {
@@ -813,7 +821,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
            getGroupCoolDownDataListOrBuilderList() {
@@ -824,14 +832,14 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addGroupCoolDownDataListBuilder() {
         return internalGetGroupCoolDownDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addGroupCoolDownDataListBuilder(
           int index) {
@@ -839,7 +847,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 10;</code>
+       * <code>repeated .WidgetCoolDownData group_cool_down_data_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder> 
            getGroupCoolDownDataListBuilderList() {
@@ -873,7 +881,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> normalCoolDownDataListBuilder_;
 
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getNormalCoolDownDataListList() {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -883,7 +891,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public int getNormalCoolDownDataListCount() {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -893,7 +901,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getNormalCoolDownDataList(int index) {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -903,7 +911,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public Builder setNormalCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
@@ -918,7 +926,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public Builder setNormalCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
@@ -932,7 +940,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public Builder addNormalCoolDownDataList(emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -946,7 +954,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public Builder addNormalCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
@@ -961,7 +969,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public Builder addNormalCoolDownDataList(
           emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
@@ -975,7 +983,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public Builder addNormalCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
@@ -989,7 +997,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public Builder addAllNormalCoolDownDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> values) {
@@ -1004,7 +1012,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public Builder clearNormalCoolDownDataList() {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -1017,7 +1025,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public Builder removeNormalCoolDownDataList(int index) {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -1030,14 +1038,14 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder getNormalCoolDownDataListBuilder(
           int index) {
         return internalGetNormalCoolDownDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getNormalCoolDownDataListOrBuilder(
           int index) {
@@ -1047,7 +1055,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
            getNormalCoolDownDataListOrBuilderList() {
@@ -1058,14 +1066,14 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addNormalCoolDownDataListBuilder() {
         return internalGetNormalCoolDownDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addNormalCoolDownDataListBuilder(
           int index) {
@@ -1073,7 +1081,7 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 3;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder> 
            getNormalCoolDownDataListBuilderList() {
@@ -1161,9 +1169,9 @@ public final class WidgetCoolDownNotifyOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032WidgetCoolDownNotify.proto\032\030WidgetCool" +
       "DownData.proto\"\207\001\n\024WidgetCoolDownNotify\022" +
-      "6\n\031group_cool_down_data_list\030\n \003(\0132\023.Wid" +
+      "6\n\031group_cool_down_data_list\030\002 \003(\0132\023.Wid" +
       "getCoolDownData\0227\n\032normal_cool_down_data" +
-      "_list\030\003 \003(\0132\023.WidgetCoolDownDataB\033\n\031emu." +
+      "_list\030\004 \003(\0132\023.WidgetCoolDownDataB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

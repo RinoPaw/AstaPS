@@ -31,17 +31,17 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+     * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
      * @return Whether the markPoint field is set.
      */
     boolean hasMarkPoint();
     /**
-     * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+     * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
      * @return The markPoint.
      */
     emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint getMarkPoint();
     /**
-     * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+     * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
      */
     emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPointOrBuilder getMarkPointOrBuilder();
   }
@@ -88,10 +88,10 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int _MARK_POINT_FIELD_NUMBER = 8;
+    public static final int _MARK_POINT_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint MarkPoint_;
     /**
-     * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+     * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
      * @return Whether the markPoint field is set.
      */
     @java.lang.Override
@@ -99,7 +99,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+     * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
      * @return The markPoint.
      */
     @java.lang.Override
@@ -107,7 +107,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
       return MarkPoint_ == null ? emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint.getDefaultInstance() : MarkPoint_;
     }
     /**
-     * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+     * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPointOrBuilder getMarkPointOrBuilder() {
@@ -129,7 +129,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(8, getMarkPoint());
+        output.writeMessage(12, getMarkPoint());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +137,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getMarkPoint());
+          .computeMessageSize(12, getMarkPoint());
       }
       return size;
     }
@@ -407,13 +407,13 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 66: {
+              case 98: {
                 input.readMessage(
                     internalGetMarkPointFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +435,14 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint, emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint.Builder, emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPointOrBuilder> MarkPointBuilder_;
       /**
-       * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+       * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
        * @return Whether the markPoint field is set.
        */
       public boolean hasMarkPoint() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+       * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
        * @return The markPoint.
        */
       public emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint getMarkPoint() {
@@ -453,7 +453,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+       * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
        */
       public Builder setMarkPoint(emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint value) {
         if (MarkPointBuilder_ == null) {
@@ -467,7 +467,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+       * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
        */
       public Builder setMarkPoint(
           emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint.Builder builderForValue) {
@@ -481,7 +481,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+       * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
        */
       public Builder mergeMarkPoint(emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint value) {
         if (MarkPointBuilder_ == null) {
@@ -502,7 +502,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+       * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
        */
       public Builder clearMarkPoint() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +515,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+       * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
        */
       public emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint.Builder getMarkPointBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +523,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
         return internalGetMarkPointFieldBuilder().getBuilder();
       }
       /**
-       * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+       * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
        */
       public emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPointOrBuilder getMarkPointOrBuilder() {
         if (MarkPointBuilder_ != null) {
@@ -534,7 +534,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>._TreasureKeyMarkPoint _mark_point = 8;</code>
+       * <code>._TreasureKeyMarkPoint _mark_point = 12;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint, emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPoint.Builder, emu.grasscutter.net.proto.TreasureKeyMarkPoint._TreasureKeyMarkPointOrBuilder> 
@@ -617,7 +617,7 @@ public final class TreasureKeyData extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\026_TreasureKeyData.proto\032\033_TreasureKeyMa" +
       "rkPoint.proto\"?\n\020_TreasureKeyData\022+\n\013_ma" +
-      "rk_point\030\010 \001(\0132\026._TreasureKeyMarkPointB\033" +
+      "rk_point\030\014 \001(\0132\026._TreasureKeyMarkPointB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,12 +31,6 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 avatar_level = 3;</code>
-     * @return The avatarLevel.
-     */
-    int getAvatarLevel();
-
-    /**
      * <code>uint32 uid = 1;</code>
      * @return The uid.
      */
@@ -47,6 +41,12 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
      * @return The avatarId.
      */
     int getAvatarId();
+
+    /**
+     * <code>uint32 avatar_level = 3;</code>
+     * @return The avatarLevel.
+     */
+    int getAvatarLevel();
   }
   /**
    * Protobuf type {@code ChannellerSlabAssistInfo}
@@ -90,17 +90,6 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.class, emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.Builder.class);
     }
 
-    public static final int AVATAR_LEVEL_FIELD_NUMBER = 3;
-    private int avatarLevel_ = 0;
-    /**
-     * <code>uint32 avatar_level = 3;</code>
-     * @return The avatarLevel.
-     */
-    @java.lang.Override
-    public int getAvatarLevel() {
-      return avatarLevel_;
-    }
-
     public static final int UID_FIELD_NUMBER = 1;
     private int uid_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
     @java.lang.Override
     public int getAvatarId() {
       return avatarId_;
+    }
+
+    public static final int AVATAR_LEVEL_FIELD_NUMBER = 3;
+    private int avatarLevel_ = 0;
+    /**
+     * <code>uint32 avatar_level = 3;</code>
+     * @return The avatarLevel.
+     */
+    @java.lang.Override
+    public int getAvatarLevel() {
+      return avatarLevel_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo other = (emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo) obj;
 
-      if (getAvatarLevel()
-          != other.getAvatarLevel()) return false;
       if (getUid()
           != other.getUid()) return false;
       if (getAvatarId()
           != other.getAvatarId()) return false;
+      if (getAvatarLevel()
+          != other.getAvatarLevel()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + AVATAR_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getAvatarLevel();
       hash = (37 * hash) + UID_FIELD_NUMBER;
       hash = (53 * hash) + getUid();
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
+      hash = (37 * hash) + AVATAR_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getAvatarLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarLevel_ = 0;
         uid_ = 0;
         avatarId_ = 0;
+        avatarLevel_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
       private void buildPartial0(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.avatarLevel_ = avatarLevel_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.uid_ = uid_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.avatarId_ = avatarId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.avatarLevel_ = avatarLevel_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo other) {
         if (other == emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo.getDefaultInstance()) return this;
-        if (other.getAvatarLevel() != 0) {
-          setAvatarLevel(other.getAvatarLevel());
-        }
         if (other.getUid() != 0) {
           setUid(other.getUid());
         }
         if (other.getAvatarId() != 0) {
           setAvatarId(other.getAvatarId());
+        }
+        if (other.getAvatarLevel() != 0) {
+          setAvatarLevel(other.getAvatarLevel());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,17 +434,17 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
                 break;
               case 8: {
                 uid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 avatarLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -464,38 +464,6 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private int avatarLevel_ ;
-      /**
-       * <code>uint32 avatar_level = 3;</code>
-       * @return The avatarLevel.
-       */
-      @java.lang.Override
-      public int getAvatarLevel() {
-        return avatarLevel_;
-      }
-      /**
-       * <code>uint32 avatar_level = 3;</code>
-       * @param value The avatarLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarLevel(int value) {
-
-        avatarLevel_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 avatar_level = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarLevel() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        avatarLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int uid_ ;
       /**
        * <code>uint32 uid = 1;</code>
@@ -513,7 +481,7 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
       public Builder setUid(int value) {
 
         uid_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -522,7 +490,7 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearUid() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         uid_ = 0;
         onChanged();
         return this;
@@ -545,7 +513,7 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
       public Builder setAvatarId(int value) {
 
         avatarId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -554,8 +522,40 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int avatarLevel_ ;
+      /**
+       * <code>uint32 avatar_level = 3;</code>
+       * @return The avatarLevel.
+       */
+      @java.lang.Override
+      public int getAvatarLevel() {
+        return avatarLevel_;
+      }
+      /**
+       * <code>uint32 avatar_level = 3;</code>
+       * @param value The avatarLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarLevel(int value) {
+
+        avatarLevel_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 avatar_level = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarLevel() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        avatarLevel_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036ChannellerSlabAssistInfo.proto\"P\n\030Chan" +
-      "nellerSlabAssistInfo\022\024\n\014avatar_level\030\003 \001" +
-      "(\r\022\013\n\003uid\030\001 \001(\r\022\021\n\tavatar_id\030\002 \001(\rB\033\n\031em" +
+      "nellerSlabAssistInfo\022\013\n\003uid\030\001 \001(\r\022\021\n\tava" +
+      "tar_id\030\002 \001(\r\022\024\n\014avatar_level\030\003 \001(\rB\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class ChannellerSlabAssistInfoOuterClass extends com.google.protobu
     internal_static_ChannellerSlabAssistInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChannellerSlabAssistInfo_descriptor,
-        new java.lang.String[] { "AvatarLevel", "Uid", "AvatarId", });
+        new java.lang.String[] { "Uid", "AvatarId", "AvatarLevel", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

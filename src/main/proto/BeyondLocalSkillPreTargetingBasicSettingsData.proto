@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondLocalBlueprintReferenceData.proto";
+import "BeyondLocalFloatLimitPairData.proto";
+import "FDMNBEOHOIM.proto";
+
+message BeyondLocalSkillPreTargetingBasicSettingsData {
+  int32 reference_object_type = 501;
+  bool enable_range_change_over_time = 502;
+  float radius = 503;
+  float height = 504;
+  float change_time = 505;
+  BeyondLocalFloatLimitPairData radius_range = 506;
+  BeyondLocalFloatLimitPairData height_range = 507;
+  bool enable_max_range_preview = 508;
+  bool IOHCLMDJODK = 509;
+  repeated BeyondEnumType JFCBMCPBHFI = 510;
+  float DKMEAPBBBCC = 511;
+  int32 BONDPDBEGOA = 512;
+  uint32 LDDAEPIFPLP = 513;
+  bool FGPMMPBCDIO = 514;
+  BeyondLocalBlueprintReferenceData success_pre_targeting_blueprint_reference = 515;
+  FDMNBEOHOIM PHNIILLCBBI = 516;
+  bool MAFBPNOAHNC = 517;
+}

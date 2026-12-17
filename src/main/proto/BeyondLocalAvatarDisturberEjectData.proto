@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondLocalAvatarDisturberEjectData {
+  BeyondEnumType dir_type = 1;
+  float eject_speed = 2;
+  bool LAMGKMKGGIP = 3;
+  BeyondVector3Config force_velocity = 4;
+  float attenuation_time = 5;
+  float keep_time = 6;
+  bool OHCGCGNPIIO = 7;
+  bool AEKFLFEKBCL = 8;
+  float BMMBPABPEKJ = 501;
+  int32 relative_to_player_dir = 502;
+  int32 FNMDNCCHAEO = 503;
+  BeyondEnumType dir_type_ui = 507;
+}

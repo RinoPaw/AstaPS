@@ -31,27 +31,27 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
-        getJPMAHMHMAHNList();
+        getHCGILIBDPDJList();
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getJPMAHMHMAHN(int index);
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getHCGILIBDPDJ(int index);
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
-    int getJPMAHMHMAHNCount();
+    int getHCGILIBDPDJCount();
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getJPMAHMHMAHNOrBuilderList();
+        getHCGILIBDPDJOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getJPMAHMHMAHNOrBuilder(
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getHCGILIBDPDJOrBuilder(
         int index);
   }
   /**
@@ -76,7 +76,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       super(builder);
     }
     private _LimitedTimeRewardAreaBannerDetailInfo() {
-      jPMAHMHMAHN_ = java.util.Collections.emptyList();
+      hCGILIBDPDJ_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -97,45 +97,45 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
               emu.grasscutter.net.proto.LimitedTimeRewardAreaBannerDetailInfo._LimitedTimeRewardAreaBannerDetailInfo.class, emu.grasscutter.net.proto.LimitedTimeRewardAreaBannerDetailInfo._LimitedTimeRewardAreaBannerDetailInfo.Builder.class);
     }
 
-    public static final int JPMAHMHMAHN_FIELD_NUMBER = 20000;
+    public static final int HCGILIBDPDJ_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> jPMAHMHMAHN_;
+    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> hCGILIBDPDJ_;
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getJPMAHMHMAHNList() {
-      return jPMAHMHMAHN_;
+    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getHCGILIBDPDJList() {
+      return hCGILIBDPDJ_;
     }
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getJPMAHMHMAHNOrBuilderList() {
-      return jPMAHMHMAHN_;
+        getHCGILIBDPDJOrBuilderList() {
+      return hCGILIBDPDJ_;
     }
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
     @java.lang.Override
-    public int getJPMAHMHMAHNCount() {
-      return jPMAHMHMAHN_.size();
+    public int getHCGILIBDPDJCount() {
+      return hCGILIBDPDJ_.size();
     }
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getJPMAHMHMAHN(int index) {
-      return jPMAHMHMAHN_.get(index);
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getHCGILIBDPDJ(int index) {
+      return hCGILIBDPDJ_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+     * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getJPMAHMHMAHNOrBuilder(
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getHCGILIBDPDJOrBuilder(
         int index) {
-      return jPMAHMHMAHN_.get(index);
+      return hCGILIBDPDJ_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -152,8 +152,8 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < jPMAHMHMAHN_.size(); i++) {
-        output.writeMessage(20000, jPMAHMHMAHN_.get(i));
+      for (int i = 0; i < hCGILIBDPDJ_.size(); i++) {
+        output.writeMessage(12, hCGILIBDPDJ_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -161,12 +161,12 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       int size = 0;
 
           {
-            final int count = jPMAHMHMAHN_.size();
+            final int count = hCGILIBDPDJ_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(jPMAHMHMAHN_.get(i));
+                .computeMessageSizeNoTag(hCGILIBDPDJ_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       return size;
     }
@@ -192,8 +192,8 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       }
       emu.grasscutter.net.proto.LimitedTimeRewardAreaBannerDetailInfo._LimitedTimeRewardAreaBannerDetailInfo other = (emu.grasscutter.net.proto.LimitedTimeRewardAreaBannerDetailInfo._LimitedTimeRewardAreaBannerDetailInfo) obj;
 
-      if (!getJPMAHMHMAHNList()
-          .equals(other.getJPMAHMHMAHNList())) return false;
+      if (!getHCGILIBDPDJList()
+          .equals(other.getHCGILIBDPDJList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,9 +205,9 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getJPMAHMHMAHNCount() > 0) {
-        hash = (37 * hash) + JPMAHMHMAHN_FIELD_NUMBER;
-        hash = (53 * hash) + getJPMAHMHMAHNList().hashCode();
+      if (getHCGILIBDPDJCount() > 0) {
+        hash = (37 * hash) + HCGILIBDPDJ_FIELD_NUMBER;
+        hash = (53 * hash) + getHCGILIBDPDJList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -340,11 +340,11 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (jPMAHMHMAHNBuilder_ == null) {
-          jPMAHMHMAHN_ = java.util.Collections.emptyList();
+        if (hCGILIBDPDJBuilder_ == null) {
+          hCGILIBDPDJ_ = java.util.Collections.emptyList();
         } else {
-          jPMAHMHMAHN_ = null;
-          jPMAHMHMAHNBuilder_.clear();
+          hCGILIBDPDJ_ = null;
+          hCGILIBDPDJBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         return this;
@@ -380,14 +380,14 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.LimitedTimeRewardAreaBannerDetailInfo._LimitedTimeRewardAreaBannerDetailInfo result) {
-        if (jPMAHMHMAHNBuilder_ == null) {
+        if (hCGILIBDPDJBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            jPMAHMHMAHN_ = java.util.Collections.unmodifiableList(jPMAHMHMAHN_);
+            hCGILIBDPDJ_ = java.util.Collections.unmodifiableList(hCGILIBDPDJ_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.jPMAHMHMAHN_ = jPMAHMHMAHN_;
+          result.hCGILIBDPDJ_ = hCGILIBDPDJ_;
         } else {
-          result.jPMAHMHMAHN_ = jPMAHMHMAHNBuilder_.build();
+          result.hCGILIBDPDJ_ = hCGILIBDPDJBuilder_.build();
         }
       }
 
@@ -407,29 +407,29 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LimitedTimeRewardAreaBannerDetailInfo._LimitedTimeRewardAreaBannerDetailInfo other) {
         if (other == emu.grasscutter.net.proto.LimitedTimeRewardAreaBannerDetailInfo._LimitedTimeRewardAreaBannerDetailInfo.getDefaultInstance()) return this;
-        if (jPMAHMHMAHNBuilder_ == null) {
-          if (!other.jPMAHMHMAHN_.isEmpty()) {
-            if (jPMAHMHMAHN_.isEmpty()) {
-              jPMAHMHMAHN_ = other.jPMAHMHMAHN_;
+        if (hCGILIBDPDJBuilder_ == null) {
+          if (!other.hCGILIBDPDJ_.isEmpty()) {
+            if (hCGILIBDPDJ_.isEmpty()) {
+              hCGILIBDPDJ_ = other.hCGILIBDPDJ_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureJPMAHMHMAHNIsMutable();
-              jPMAHMHMAHN_.addAll(other.jPMAHMHMAHN_);
+              ensureHCGILIBDPDJIsMutable();
+              hCGILIBDPDJ_.addAll(other.hCGILIBDPDJ_);
             }
             onChanged();
           }
         } else {
-          if (!other.jPMAHMHMAHN_.isEmpty()) {
-            if (jPMAHMHMAHNBuilder_.isEmpty()) {
-              jPMAHMHMAHNBuilder_.dispose();
-              jPMAHMHMAHNBuilder_ = null;
-              jPMAHMHMAHN_ = other.jPMAHMHMAHN_;
+          if (!other.hCGILIBDPDJ_.isEmpty()) {
+            if (hCGILIBDPDJBuilder_.isEmpty()) {
+              hCGILIBDPDJBuilder_.dispose();
+              hCGILIBDPDJBuilder_ = null;
+              hCGILIBDPDJ_ = other.hCGILIBDPDJ_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              jPMAHMHMAHNBuilder_ = 
+              hCGILIBDPDJBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetJPMAHMHMAHNFieldBuilder() : null;
+                   internalGetHCGILIBDPDJFieldBuilder() : null;
             } else {
-              jPMAHMHMAHNBuilder_.addAllMessages(other.jPMAHMHMAHN_);
+              hCGILIBDPDJBuilder_.addAllMessages(other.hCGILIBDPDJ_);
             }
           }
         }
@@ -457,19 +457,19 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 98: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
                         extensionRegistry);
-                if (jPMAHMHMAHNBuilder_ == null) {
-                  ensureJPMAHMHMAHNIsMutable();
-                  jPMAHMHMAHN_.add(m);
+                if (hCGILIBDPDJBuilder_ == null) {
+                  ensureHCGILIBDPDJIsMutable();
+                  hCGILIBDPDJ_.add(m);
                 } else {
-                  jPMAHMHMAHNBuilder_.addMessage(m);
+                  hCGILIBDPDJBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,238 +487,238 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> jPMAHMHMAHN_ =
+      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> hCGILIBDPDJ_ =
         java.util.Collections.emptyList();
-      private void ensureJPMAHMHMAHNIsMutable() {
+      private void ensureHCGILIBDPDJIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          jPMAHMHMAHN_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(jPMAHMHMAHN_);
+          hCGILIBDPDJ_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(hCGILIBDPDJ_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> jPMAHMHMAHNBuilder_;
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> hCGILIBDPDJBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getJPMAHMHMAHNList() {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(jPMAHMHMAHN_);
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getHCGILIBDPDJList() {
+        if (hCGILIBDPDJBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(hCGILIBDPDJ_);
         } else {
-          return jPMAHMHMAHNBuilder_.getMessageList();
+          return hCGILIBDPDJBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public int getJPMAHMHMAHNCount() {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          return jPMAHMHMAHN_.size();
+      public int getHCGILIBDPDJCount() {
+        if (hCGILIBDPDJBuilder_ == null) {
+          return hCGILIBDPDJ_.size();
         } else {
-          return jPMAHMHMAHNBuilder_.getCount();
+          return hCGILIBDPDJBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getJPMAHMHMAHN(int index) {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          return jPMAHMHMAHN_.get(index);
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getHCGILIBDPDJ(int index) {
+        if (hCGILIBDPDJBuilder_ == null) {
+          return hCGILIBDPDJ_.get(index);
         } else {
-          return jPMAHMHMAHNBuilder_.getMessage(index);
+          return hCGILIBDPDJBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public Builder setJPMAHMHMAHN(
+      public Builder setHCGILIBDPDJ(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (jPMAHMHMAHNBuilder_ == null) {
+        if (hCGILIBDPDJBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureJPMAHMHMAHNIsMutable();
-          jPMAHMHMAHN_.set(index, value);
+          ensureHCGILIBDPDJIsMutable();
+          hCGILIBDPDJ_.set(index, value);
           onChanged();
         } else {
-          jPMAHMHMAHNBuilder_.setMessage(index, value);
+          hCGILIBDPDJBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public Builder setJPMAHMHMAHN(
+      public Builder setHCGILIBDPDJ(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          ensureJPMAHMHMAHNIsMutable();
-          jPMAHMHMAHN_.set(index, builderForValue.build());
+        if (hCGILIBDPDJBuilder_ == null) {
+          ensureHCGILIBDPDJIsMutable();
+          hCGILIBDPDJ_.set(index, builderForValue.build());
           onChanged();
         } else {
-          jPMAHMHMAHNBuilder_.setMessage(index, builderForValue.build());
+          hCGILIBDPDJBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public Builder addJPMAHMHMAHN(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (jPMAHMHMAHNBuilder_ == null) {
+      public Builder addHCGILIBDPDJ(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (hCGILIBDPDJBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureJPMAHMHMAHNIsMutable();
-          jPMAHMHMAHN_.add(value);
+          ensureHCGILIBDPDJIsMutable();
+          hCGILIBDPDJ_.add(value);
           onChanged();
         } else {
-          jPMAHMHMAHNBuilder_.addMessage(value);
+          hCGILIBDPDJBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public Builder addJPMAHMHMAHN(
+      public Builder addHCGILIBDPDJ(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (jPMAHMHMAHNBuilder_ == null) {
+        if (hCGILIBDPDJBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureJPMAHMHMAHNIsMutable();
-          jPMAHMHMAHN_.add(index, value);
+          ensureHCGILIBDPDJIsMutable();
+          hCGILIBDPDJ_.add(index, value);
           onChanged();
         } else {
-          jPMAHMHMAHNBuilder_.addMessage(index, value);
+          hCGILIBDPDJBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public Builder addJPMAHMHMAHN(
+      public Builder addHCGILIBDPDJ(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          ensureJPMAHMHMAHNIsMutable();
-          jPMAHMHMAHN_.add(builderForValue.build());
+        if (hCGILIBDPDJBuilder_ == null) {
+          ensureHCGILIBDPDJIsMutable();
+          hCGILIBDPDJ_.add(builderForValue.build());
           onChanged();
         } else {
-          jPMAHMHMAHNBuilder_.addMessage(builderForValue.build());
+          hCGILIBDPDJBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public Builder addJPMAHMHMAHN(
+      public Builder addHCGILIBDPDJ(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          ensureJPMAHMHMAHNIsMutable();
-          jPMAHMHMAHN_.add(index, builderForValue.build());
+        if (hCGILIBDPDJBuilder_ == null) {
+          ensureHCGILIBDPDJIsMutable();
+          hCGILIBDPDJ_.add(index, builderForValue.build());
           onChanged();
         } else {
-          jPMAHMHMAHNBuilder_.addMessage(index, builderForValue.build());
+          hCGILIBDPDJBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public Builder addAllJPMAHMHMAHN(
+      public Builder addAllHCGILIBDPDJ(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          ensureJPMAHMHMAHNIsMutable();
+        if (hCGILIBDPDJBuilder_ == null) {
+          ensureHCGILIBDPDJIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, jPMAHMHMAHN_);
+              values, hCGILIBDPDJ_);
           onChanged();
         } else {
-          jPMAHMHMAHNBuilder_.addAllMessages(values);
+          hCGILIBDPDJBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public Builder clearJPMAHMHMAHN() {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          jPMAHMHMAHN_ = java.util.Collections.emptyList();
+      public Builder clearHCGILIBDPDJ() {
+        if (hCGILIBDPDJBuilder_ == null) {
+          hCGILIBDPDJ_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          jPMAHMHMAHNBuilder_.clear();
+          hCGILIBDPDJBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public Builder removeJPMAHMHMAHN(int index) {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          ensureJPMAHMHMAHNIsMutable();
-          jPMAHMHMAHN_.remove(index);
+      public Builder removeHCGILIBDPDJ(int index) {
+        if (hCGILIBDPDJBuilder_ == null) {
+          ensureHCGILIBDPDJIsMutable();
+          hCGILIBDPDJ_.remove(index);
           onChanged();
         } else {
-          jPMAHMHMAHNBuilder_.remove(index);
+          hCGILIBDPDJBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getJPMAHMHMAHNBuilder(
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getHCGILIBDPDJBuilder(
           int index) {
-        return internalGetJPMAHMHMAHNFieldBuilder().getBuilder(index);
+        return internalGetHCGILIBDPDJFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getJPMAHMHMAHNOrBuilder(
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getHCGILIBDPDJOrBuilder(
           int index) {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          return jPMAHMHMAHN_.get(index);  } else {
-          return jPMAHMHMAHNBuilder_.getMessageOrBuilder(index);
+        if (hCGILIBDPDJBuilder_ == null) {
+          return hCGILIBDPDJ_.get(index);  } else {
+          return hCGILIBDPDJBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-           getJPMAHMHMAHNOrBuilderList() {
-        if (jPMAHMHMAHNBuilder_ != null) {
-          return jPMAHMHMAHNBuilder_.getMessageOrBuilderList();
+           getHCGILIBDPDJOrBuilderList() {
+        if (hCGILIBDPDJBuilder_ != null) {
+          return hCGILIBDPDJBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(jPMAHMHMAHN_);
+          return java.util.Collections.unmodifiableList(hCGILIBDPDJ_);
         }
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addJPMAHMHMAHNBuilder() {
-        return internalGetJPMAHMHMAHNFieldBuilder().addBuilder(
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addHCGILIBDPDJBuilder() {
+        return internalGetHCGILIBDPDJFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addJPMAHMHMAHNBuilder(
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addHCGILIBDPDJBuilder(
           int index) {
-        return internalGetJPMAHMHMAHNFieldBuilder().addBuilder(
+        return internalGetHCGILIBDPDJFieldBuilder().addBuilder(
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair JPMAHMHMAHN = 20000;</code>
+       * <code>repeated .Uint32Pair HCGILIBDPDJ = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
-           getJPMAHMHMAHNBuilderList() {
-        return internalGetJPMAHMHMAHNFieldBuilder().getBuilderList();
+           getHCGILIBDPDJBuilderList() {
+        return internalGetHCGILIBDPDJFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-          internalGetJPMAHMHMAHNFieldBuilder() {
-        if (jPMAHMHMAHNBuilder_ == null) {
-          jPMAHMHMAHNBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+          internalGetHCGILIBDPDJFieldBuilder() {
+        if (hCGILIBDPDJBuilder_ == null) {
+          hCGILIBDPDJBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
-                  jPMAHMHMAHN_,
+                  hCGILIBDPDJ_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          jPMAHMHMAHN_ = null;
+          hCGILIBDPDJ_ = null;
         }
-        return jPMAHMHMAHNBuilder_;
+        return hCGILIBDPDJBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_LimitedTimeRewardAreaBannerDetailInfo)
@@ -787,10 +787,10 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
   static {
     java.lang.String[] descriptorData = {
       "\n,_LimitedTimeRewardAreaBannerDetailInfo" +
-      ".proto\032\020Uint32Pair.proto\"L\n&_LimitedTime" +
-      "RewardAreaBannerDetailInfo\022\"\n\013JPMAHMHMAH" +
-      "N\030\240\234\001 \003(\0132\013.Uint32PairB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      ".proto\032\020Uint32Pair.proto\"J\n&_LimitedTime" +
+      "RewardAreaBannerDetailInfo\022 \n\013HCGILIBDPD" +
+      "J\030\014 \003(\0132\013.Uint32PairB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -802,7 +802,7 @@ public final class LimitedTimeRewardAreaBannerDetailInfo extends com.google.prot
     internal_static__LimitedTimeRewardAreaBannerDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__LimitedTimeRewardAreaBannerDetailInfo_descriptor,
-        new java.lang.String[] { "JPMAHMHMAHN", });
+        new java.lang.String[] { "HCGILIBDPDJ", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.Uint32PairOuterClass.getDescriptor();
   }

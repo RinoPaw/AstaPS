@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24598
+message AvatarEnterElementViewNotify {
+  uint32 avatar_entity_id = 1;
+  bool is_triggerd = 15;
+}

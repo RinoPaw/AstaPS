@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _InazumaBadmintonLevelInfo {
-  uint32 FDNLFLGDJBJ = 9;
+  uint32 LDFAMDGOIEA = 3;
 }

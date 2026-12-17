@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "NKHPOGLOACO.proto";
+
+message DHNGFDLCCIC {
+  uint32 AJENKECDOCH = 4;
+  map<uint32, uint32> PAFJNINNDFF = 7;
+  uint32 LKDNHCGLCMB = 8;
+  repeated NKHPOGLOACO IODOIPNLNKM = 13;
+  uint32 KHFAIOADCCJ = 14;
+}

@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalConfigReferenceData.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondLocalEffectorConfigData {
+  int32 effect_ref = 1;
+  string attach_point = 2;
+  bool follow_pos = 3;
+  bool follow_rot = 4;
+  BeyondVector3Config bias = 5;
+  BeyondVector3Config rot = 6;
+  float scale = 7;
+  BeyondLocalConfigReferenceData client_frogprint_reference = 8;
+  repeated int32 FFLBFKCEKNC = 9;
+  BeyondLocalConfigReferenceData JPPNLBNCKLK = 10;
+  bool play_sound = 11;
+  uint32 attach_point_slot = 501;
+  uint32 item_id = 502;
+  string editor_name = 503;
+  bool pin = 504;
+  bool PCMNLGOFMLF = 505;
+  bool is_loop = 506;
+  int32 filter_type = 507;
+  int32 config_type = 508;
+}

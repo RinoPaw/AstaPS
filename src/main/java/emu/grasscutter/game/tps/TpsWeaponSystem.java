@@ -20,7 +20,7 @@ import emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncState
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo;
 import emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyOuterClass.TpsAmmunitionChangeNotify;
-import emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyOuterClass.TpsAmmunitionChangeNotifyEntry;
+import emu.grasscutter.net.proto.TpsAmmunitionChangeNotifyEntryOuterClass.TpsAmmunitionChangeNotifyEntry;
 import emu.grasscutter.net.proto.TpsAmmunitionChangeOuterClass.TpsAmmunitionChange;
 import emu.grasscutter.net.proto.TpsAmmunitionUpdateTypeOuterClass.TpsAmmunitionUpdateType;
 import emu.grasscutter.net.proto.TpsWeapon._TpsWeapon;
@@ -198,7 +198,7 @@ public final class TpsWeaponSystem {
                 info.addAmmunitionList(
                         TpsWeaponAmmunitionInfo.newBuilder()
                                 .setAmmunitionType(ammoTypeIsSlot ? slotId : 1)
-                                .setAmmunitionConfigId(ammunition.getId())
+                                .setItemId(ammunition.getId())
                                 .setCurrentAmmunition(current));
             }
         }
@@ -390,7 +390,7 @@ public final class TpsWeaponSystem {
         return value;
     }
 
-    /** Fills every reserve and tells the client (24371, and each worn weapon's ammunition list). */
+    /** Fills every reserve and sends the updated ammunition list for each worn weapon. */
     public static void refillAmmunition(Player player) {
         for (var data : GameData.getTpsAmmunitionDataMap().values()) {
             player.getTpsAmmunition().put(data.getId(), data.getTpsAmmoLimit());
@@ -418,11 +418,8 @@ public final class TpsWeaponSystem {
     }
 
     /**
-     * Gives the client its ammunition on entering a scene, the way a capture shows it: an empty
-     * TpsRegionalPlaySupplyInfoNotify (6579), then TpsAmmunitionChangeNotify (24371) with the
-     * reserve of each ammunition the worn weapons draw from ({1001: 1000, 1003: 12, 1005: 3}
-     * there), both before EnterSceneDoneRsp. Without 24371 the client's reserves stay at 0: the HUD
-     * shows 0 and a reload has nothing to load.
+     * Send the empty regional supply notification before the worn weapons' ammunition reserves.
+     * Both must arrive before EnterSceneDoneRsp so the client can display and reload the reserves.
      */
     public static void sendSceneAmmunition(Player player) {
         if (getWornAmmunition(player).isEmpty()) return;
@@ -430,9 +427,7 @@ public final class TpsWeaponSystem {
         sendAmmunitionNotify(player);
     }
 
-    /**
-     * TpsAmmunitionChangeNotify (24371) listing each worn ammunition with its reserve as the count.
-     */
+    /** Sends each worn weapon's ammunition type and current reserve. */
     public static int sendAmmunitionNotify(Player player) {
         var proto = TpsAmmunitionChangeNotify.newBuilder();
         getWornAmmunition(player)
@@ -442,9 +437,10 @@ public final class TpsWeaponSystem {
                                         .setAmmunitionConfigId(id)
                                         .setChangeCount(count)));
         var packet = new BasePacket(PacketOpcodes.TpsAmmunitionChangeNotify);
-        packet.setData(proto.build());
+        var notify = proto.build();
+        packet.setData(notify);
         player.sendPacket(packet);
-        Grasscutter.getLogger().info("TPS ammo: sent 24371 {}", proto.build());
+        Grasscutter.getLogger().info("TPS ammo: sent {} {}", packet.getOpcode(), notify);
         return proto.getAmmunitionListCount();
     }
 
@@ -460,7 +456,7 @@ public final class TpsWeaponSystem {
         pools.forEach((id, count) ->
                 meta.addAmmunitionList(
                         TpsAmmunitionChange.newBuilder()
-                                .setAmmunitionConfigId(id)
+                                .setItemId(id)
                                 .setChangeCount(count)));
 
         int sent = 0;
@@ -513,12 +509,12 @@ public final class TpsWeaponSystem {
                         update.toString().replace('\n', ' '));
         for (var change : update.getAmmunitionListList()) {
             int reserve =
-                    changeReserve(player, change.getAmmunitionConfigId(), change.getChangeCount());
+                    changeReserve(player, change.getItemId(), change.getChangeCount());
             Grasscutter.getLogger()
                     .debug(
                             "TPS ammunition {} {} {} -> {}",
                             update.getUpdateType(),
-                            change.getAmmunitionConfigId(),
+                            change.getItemId(),
                             change.getChangeCount(),
                             reserve);
         }
@@ -529,9 +525,9 @@ public final class TpsWeaponSystem {
                     .debug(
                             "TPS ammunition slot type={} ammunition={} f12={} f14={} (entity {})",
                             accessory.getAmmunitionType(),
-                            accessory.getAmmunitionConfigId(),
-                            accessory.getKAPHEDKKFGK(),
-                            accessory.getMHFBBNKOBPK(),
+                            accessory.getItemId(),
+                            accessory.getCurrentAmmunition(),
+                            accessory.getAmmunitionLimit(),
                             invoke.getEntityId());
         }
     }

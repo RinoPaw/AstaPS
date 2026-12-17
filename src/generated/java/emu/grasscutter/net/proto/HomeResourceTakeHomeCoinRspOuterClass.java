@@ -31,27 +31,31 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HomeResource home_coin = 12;</code>
+     * <code>.HomeResource home_coin = 2;</code>
      * @return Whether the homeCoin field is set.
      */
     boolean hasHomeCoin();
     /**
-     * <code>.HomeResource home_coin = 12;</code>
+     * <code>.HomeResource home_coin = 2;</code>
      * @return The homeCoin.
      */
     emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource getHomeCoin();
     /**
-     * <code>.HomeResource home_coin = 12;</code>
+     * <code>.HomeResource home_coin = 2;</code>
      */
     emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder getHomeCoinOrBuilder();
 
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 5037
+   * </pre>
+   *
    * Protobuf type {@code HomeResourceTakeHomeCoinRsp}
    */
   public static final class HomeResourceTakeHomeCoinRsp extends
@@ -94,10 +98,10 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
     }
 
     private int bitField0_;
-    public static final int HOME_COIN_FIELD_NUMBER = 12;
+    public static final int HOME_COIN_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource homeCoin_;
     /**
-     * <code>.HomeResource home_coin = 12;</code>
+     * <code>.HomeResource home_coin = 2;</code>
      * @return Whether the homeCoin field is set.
      */
     @java.lang.Override
@@ -105,7 +109,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HomeResource home_coin = 12;</code>
+     * <code>.HomeResource home_coin = 2;</code>
      * @return The homeCoin.
      */
     @java.lang.Override
@@ -113,17 +117,17 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
       return homeCoin_ == null ? emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.getDefaultInstance() : homeCoin_;
     }
     /**
-     * <code>.HomeResource home_coin = 12;</code>
+     * <code>.HomeResource home_coin = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder getHomeCoinOrBuilder() {
       return homeCoin_ == null ? emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.getDefaultInstance() : homeCoin_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 8;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -145,23 +149,23 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getHomeCoin());
+        output.writeMessage(2, getHomeCoin());
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getHomeCoin());
+          .computeMessageSize(2, getHomeCoin());
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(12, retcode_);
       }
       return size;
     }
@@ -309,6 +313,10 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5037
+     * </pre>
+     *
      * Protobuf type {@code HomeResourceTakeHomeCoinRsp}
      */
     public static final class Builder extends
@@ -442,18 +450,18 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 64: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 98: {
+              case 18: {
                 input.readMessage(
                     internalGetHomeCoinFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
+              } // case 18
+              case 96: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +483,14 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder> homeCoinBuilder_;
       /**
-       * <code>.HomeResource home_coin = 12;</code>
+       * <code>.HomeResource home_coin = 2;</code>
        * @return Whether the homeCoin field is set.
        */
       public boolean hasHomeCoin() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HomeResource home_coin = 12;</code>
+       * <code>.HomeResource home_coin = 2;</code>
        * @return The homeCoin.
        */
       public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource getHomeCoin() {
@@ -493,7 +501,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>.HomeResource home_coin = 12;</code>
+       * <code>.HomeResource home_coin = 2;</code>
        */
       public Builder setHomeCoin(emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource value) {
         if (homeCoinBuilder_ == null) {
@@ -507,7 +515,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.HomeResource home_coin = 12;</code>
+       * <code>.HomeResource home_coin = 2;</code>
        */
       public Builder setHomeCoin(
           emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder builderForValue) {
@@ -521,7 +529,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.HomeResource home_coin = 12;</code>
+       * <code>.HomeResource home_coin = 2;</code>
        */
       public Builder mergeHomeCoin(emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource value) {
         if (homeCoinBuilder_ == null) {
@@ -542,7 +550,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.HomeResource home_coin = 12;</code>
+       * <code>.HomeResource home_coin = 2;</code>
        */
       public Builder clearHomeCoin() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +563,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.HomeResource home_coin = 12;</code>
+       * <code>.HomeResource home_coin = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder getHomeCoinBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +571,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
         return internalGetHomeCoinFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeResource home_coin = 12;</code>
+       * <code>.HomeResource home_coin = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder getHomeCoinOrBuilder() {
         if (homeCoinBuilder_ != null) {
@@ -574,7 +582,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
         }
       }
       /**
-       * <code>.HomeResource home_coin = 12;</code>
+       * <code>.HomeResource home_coin = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResource.Builder, emu.grasscutter.net.proto.HomeResourceOuterClass.HomeResourceOrBuilder> 
@@ -592,7 +600,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -600,7 +608,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -612,7 +620,7 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -689,8 +697,8 @@ public final class HomeResourceTakeHomeCoinRspOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!HomeResourceTakeHomeCoinRsp.proto\032\022Hom" +
       "eResource.proto\"P\n\033HomeResourceTakeHomeC" +
-      "oinRsp\022 \n\thome_coin\030\014 \001(\0132\r.HomeResource" +
-      "\022\017\n\007retcode\030\010 \001(\005B\033\n\031emu.grasscutter.net" +
+      "oinRsp\022 \n\thome_coin\030\002 \001(\0132\r.HomeResource" +
+      "\022\017\n\007retcode\030\014 \001(\005B\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

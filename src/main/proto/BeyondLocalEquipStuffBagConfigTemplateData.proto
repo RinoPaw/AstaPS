@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalEquipStuffBagRowSlotInfoData.proto";
+
+message BeyondLocalEquipStuffBagConfigTemplateData {
+  repeated BeyondLocalEquipStuffBagRowSlotInfoData HHIMOGAHDPD = 2;
+}

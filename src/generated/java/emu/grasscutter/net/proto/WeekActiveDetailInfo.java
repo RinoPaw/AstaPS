@@ -31,67 +31,56 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _reward_week_list = 20000;</code>
-     * @return A list containing the rewardWeekList.
+     * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
+     * @return A list containing the jCIBMMLFHJD.
      */
-    java.util.List<java.lang.Integer> getRewardWeekListList();
+    java.util.List<java.lang.Integer> getJCIBMMLFHJDList();
     /**
-     * <code>repeated uint32 _reward_week_list = 20000;</code>
-     * @return The count of rewardWeekList.
+     * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
+     * @return The count of jCIBMMLFHJD.
      */
-    int getRewardWeekListCount();
+    int getJCIBMMLFHJDCount();
     /**
-     * <code>repeated uint32 _reward_week_list = 20000;</code>
+     * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
      * @param index The index of the element to return.
-     * @return The rewardWeekList at the given index.
+     * @return The jCIBMMLFHJD at the given index.
      */
-    int getRewardWeekList(int index);
+    int getJCIBMMLFHJD(int index);
 
     /**
-     * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-     * @return A list containing the claimedAvatarIdList.
+     * <code>uint32 GDMODFEMFOM = 5;</code>
+     * @return The gDMODFEMFOM.
      */
-    java.util.List<java.lang.Integer> getClaimedAvatarIdListList();
-    /**
-     * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-     * @return The count of claimedAvatarIdList.
-     */
-    int getClaimedAvatarIdListCount();
-    /**
-     * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The claimedAvatarIdList at the given index.
-     */
-    int getClaimedAvatarIdList(int index);
+    int getGDMODFEMFOM();
 
     /**
-     * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-     * @return A list containing the jOHCCPGDECJ.
+     * <code>uint32 avatar_id = 6;</code>
+     * @return The avatarId.
      */
-    java.util.List<java.lang.Integer> getJOHCCPGDECJList();
-    /**
-     * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-     * @return The count of jOHCCPGDECJ.
-     */
-    int getJOHCCPGDECJCount();
-    /**
-     * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-     * @param index The index of the element to return.
-     * @return The jOHCCPGDECJ at the given index.
-     */
-    int getJOHCCPGDECJ(int index);
+    int getAvatarId();
 
     /**
-     * <code>uint32 ILEHAFHFMJN = 20003;</code>
-     * @return The iLEHAFHFMJN.
-     */
-    int getILEHAFHFMJN();
-
-    /**
-     * <code>uint32 progress = 15;</code>
+     * <code>uint32 progress = 8;</code>
      * @return The progress.
      */
     int getProgress();
+
+    /**
+     * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+     * @return A list containing the pNAGEFHKLDD.
+     */
+    java.util.List<java.lang.Integer> getPNAGEFHKLDDList();
+    /**
+     * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+     * @return The count of pNAGEFHKLDD.
+     */
+    int getPNAGEFHKLDDCount();
+    /**
+     * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+     * @param index The index of the element to return.
+     * @return The pNAGEFHKLDD at the given index.
+     */
+    int getPNAGEFHKLDD(int index);
 
     /**
      * <code>bool _is_week_active_viewed = 12;</code>
@@ -100,10 +89,21 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     boolean getIsWeekActiveViewed();
 
     /**
-     * <code>uint32 avatar_id = 2;</code>
-     * @return The avatarId.
+     * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+     * @return A list containing the bFGJNKNCGPB.
      */
-    int getAvatarId();
+    java.util.List<java.lang.Integer> getBFGJNKNCGPBList();
+    /**
+     * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+     * @return The count of bFGJNKNCGPB.
+     */
+    int getBFGJNKNCGPBCount();
+    /**
+     * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+     * @param index The index of the element to return.
+     * @return The bFGJNKNCGPB at the given index.
+     */
+    int getBFGJNKNCGPB(int index);
   }
   /**
    * Protobuf type {@code _WeekActiveDetailInfo}
@@ -127,9 +127,9 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private _WeekActiveDetailInfo() {
-      RewardWeekList_ = emptyIntList();
-      ClaimedAvatarIdList_ = emptyIntList();
-      jOHCCPGDECJ_ = emptyIntList();
+      jCIBMMLFHJD_ = emptyIntList();
+      pNAGEFHKLDD_ = emptyIntList();
+      bFGJNKNCGPB_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -150,117 +150,98 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.WeekActiveDetailInfo._WeekActiveDetailInfo.class, emu.grasscutter.net.proto.WeekActiveDetailInfo._WeekActiveDetailInfo.Builder.class);
     }
 
-    public static final int _REWARD_WEEK_LIST_FIELD_NUMBER = 20000;
+    public static final int JCIBMMLFHJD_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList RewardWeekList_ =
+    private com.google.protobuf.Internal.IntList jCIBMMLFHJD_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _reward_week_list = 20000;</code>
-     * @return A list containing the rewardWeekList.
+     * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
+     * @return A list containing the jCIBMMLFHJD.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getRewardWeekListList() {
-      return RewardWeekList_;
+        getJCIBMMLFHJDList() {
+      return jCIBMMLFHJD_;
     }
     /**
-     * <code>repeated uint32 _reward_week_list = 20000;</code>
-     * @return The count of rewardWeekList.
+     * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
+     * @return The count of jCIBMMLFHJD.
      */
-    public int getRewardWeekListCount() {
-      return RewardWeekList_.size();
+    public int getJCIBMMLFHJDCount() {
+      return jCIBMMLFHJD_.size();
     }
     /**
-     * <code>repeated uint32 _reward_week_list = 20000;</code>
+     * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
      * @param index The index of the element to return.
-     * @return The rewardWeekList at the given index.
+     * @return The jCIBMMLFHJD at the given index.
      */
-    public int getRewardWeekList(int index) {
-      return RewardWeekList_.getInt(index);
+    public int getJCIBMMLFHJD(int index) {
+      return jCIBMMLFHJD_.getInt(index);
     }
-    private int RewardWeekListMemoizedSerializedSize = -1;
+    private int jCIBMMLFHJDMemoizedSerializedSize = -1;
 
-    public static final int _CLAIMED_AVATAR_ID_LIST_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ClaimedAvatarIdList_ =
-        emptyIntList();
+    public static final int GDMODFEMFOM_FIELD_NUMBER = 5;
+    private int gDMODFEMFOM_ = 0;
     /**
-     * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-     * @return A list containing the claimedAvatarIdList.
+     * <code>uint32 GDMODFEMFOM = 5;</code>
+     * @return The gDMODFEMFOM.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getClaimedAvatarIdListList() {
-      return ClaimedAvatarIdList_;
+    public int getGDMODFEMFOM() {
+      return gDMODFEMFOM_;
     }
-    /**
-     * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-     * @return The count of claimedAvatarIdList.
-     */
-    public int getClaimedAvatarIdListCount() {
-      return ClaimedAvatarIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The claimedAvatarIdList at the given index.
-     */
-    public int getClaimedAvatarIdList(int index) {
-      return ClaimedAvatarIdList_.getInt(index);
-    }
-    private int ClaimedAvatarIdListMemoizedSerializedSize = -1;
 
-    public static final int JOHCCPGDECJ_FIELD_NUMBER = 20002;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jOHCCPGDECJ_ =
-        emptyIntList();
+    public static final int AVATAR_ID_FIELD_NUMBER = 6;
+    private int avatarId_ = 0;
     /**
-     * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-     * @return A list containing the jOHCCPGDECJ.
+     * <code>uint32 avatar_id = 6;</code>
+     * @return The avatarId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getJOHCCPGDECJList() {
-      return jOHCCPGDECJ_;
-    }
-    /**
-     * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-     * @return The count of jOHCCPGDECJ.
-     */
-    public int getJOHCCPGDECJCount() {
-      return jOHCCPGDECJ_.size();
-    }
-    /**
-     * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-     * @param index The index of the element to return.
-     * @return The jOHCCPGDECJ at the given index.
-     */
-    public int getJOHCCPGDECJ(int index) {
-      return jOHCCPGDECJ_.getInt(index);
-    }
-    private int jOHCCPGDECJMemoizedSerializedSize = -1;
-
-    public static final int ILEHAFHFMJN_FIELD_NUMBER = 20003;
-    private int iLEHAFHFMJN_ = 0;
-    /**
-     * <code>uint32 ILEHAFHFMJN = 20003;</code>
-     * @return The iLEHAFHFMJN.
-     */
-    @java.lang.Override
-    public int getILEHAFHFMJN() {
-      return iLEHAFHFMJN_;
+    public int getAvatarId() {
+      return avatarId_;
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 15;
+    public static final int PROGRESS_FIELD_NUMBER = 8;
     private int progress_ = 0;
     /**
-     * <code>uint32 progress = 15;</code>
+     * <code>uint32 progress = 8;</code>
      * @return The progress.
      */
     @java.lang.Override
     public int getProgress() {
       return progress_;
     }
+
+    public static final int PNAGEFHKLDD_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList pNAGEFHKLDD_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+     * @return A list containing the pNAGEFHKLDD.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getPNAGEFHKLDDList() {
+      return pNAGEFHKLDD_;
+    }
+    /**
+     * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+     * @return The count of pNAGEFHKLDD.
+     */
+    public int getPNAGEFHKLDDCount() {
+      return pNAGEFHKLDD_.size();
+    }
+    /**
+     * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+     * @param index The index of the element to return.
+     * @return The pNAGEFHKLDD at the given index.
+     */
+    public int getPNAGEFHKLDD(int index) {
+      return pNAGEFHKLDD_.getInt(index);
+    }
+    private int pNAGEFHKLDDMemoizedSerializedSize = -1;
 
     public static final int _IS_WEEK_ACTIVE_VIEWED_FIELD_NUMBER = 12;
     private boolean IsWeekActiveViewed_ = false;
@@ -273,16 +254,35 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       return IsWeekActiveViewed_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 2;
-    private int avatarId_ = 0;
+    public static final int BFGJNKNCGPB_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList bFGJNKNCGPB_ =
+        emptyIntList();
     /**
-     * <code>uint32 avatar_id = 2;</code>
-     * @return The avatarId.
+     * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+     * @return A list containing the bFGJNKNCGPB.
      */
     @java.lang.Override
-    public int getAvatarId() {
-      return avatarId_;
+    public java.util.List<java.lang.Integer>
+        getBFGJNKNCGPBList() {
+      return bFGJNKNCGPB_;
     }
+    /**
+     * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+     * @return The count of bFGJNKNCGPB.
+     */
+    public int getBFGJNKNCGPBCount() {
+      return bFGJNKNCGPB_.size();
+    }
+    /**
+     * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+     * @param index The index of the element to return.
+     * @return The bFGJNKNCGPB at the given index.
+     */
+    public int getBFGJNKNCGPB(int index) {
+      return bFGJNKNCGPB_.getInt(index);
+    }
+    private int bFGJNKNCGPBMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -299,100 +299,100 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getJCIBMMLFHJDList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(jCIBMMLFHJDMemoizedSerializedSize);
+      }
+      for (int i = 0; i < jCIBMMLFHJD_.size(); i++) {
+        output.writeUInt32NoTag(jCIBMMLFHJD_.getInt(i));
+      }
+      if (gDMODFEMFOM_ != 0) {
+        output.writeUInt32(5, gDMODFEMFOM_);
+      }
       if (avatarId_ != 0) {
-        output.writeUInt32(2, avatarId_);
+        output.writeUInt32(6, avatarId_);
+      }
+      if (progress_ != 0) {
+        output.writeUInt32(8, progress_);
+      }
+      if (getPNAGEFHKLDDList().size() > 0) {
+        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(pNAGEFHKLDDMemoizedSerializedSize);
+      }
+      for (int i = 0; i < pNAGEFHKLDD_.size(); i++) {
+        output.writeUInt32NoTag(pNAGEFHKLDD_.getInt(i));
       }
       if (IsWeekActiveViewed_ != false) {
         output.writeBool(12, IsWeekActiveViewed_);
       }
-      if (progress_ != 0) {
-        output.writeUInt32(15, progress_);
+      if (getBFGJNKNCGPBList().size() > 0) {
+        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(bFGJNKNCGPBMemoizedSerializedSize);
       }
-      if (getRewardWeekListList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(RewardWeekListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < RewardWeekList_.size(); i++) {
-        output.writeUInt32NoTag(RewardWeekList_.getInt(i));
-      }
-      if (getClaimedAvatarIdListList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(ClaimedAvatarIdListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < ClaimedAvatarIdList_.size(); i++) {
-        output.writeUInt32NoTag(ClaimedAvatarIdList_.getInt(i));
-      }
-      if (getJOHCCPGDECJList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(jOHCCPGDECJMemoizedSerializedSize);
-      }
-      for (int i = 0; i < jOHCCPGDECJ_.size(); i++) {
-        output.writeUInt32NoTag(jOHCCPGDECJ_.getInt(i));
-      }
-      if (iLEHAFHFMJN_ != 0) {
-        output.writeUInt32(20003, iLEHAFHFMJN_);
+      for (int i = 0; i < bFGJNKNCGPB_.size(); i++) {
+        output.writeUInt32NoTag(bFGJNKNCGPB_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < jCIBMMLFHJD_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(jCIBMMLFHJD_.getInt(i));
+        }
+        size += dataSize;
+        if (!getJCIBMMLFHJDList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        jCIBMMLFHJDMemoizedSerializedSize = dataSize;
+      }
+      if (gDMODFEMFOM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, gDMODFEMFOM_);
+      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, avatarId_);
+          .computeUInt32Size(6, avatarId_);
+      }
+      if (progress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, progress_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < pNAGEFHKLDD_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(pNAGEFHKLDD_.getInt(i));
+        }
+        size += dataSize;
+        if (!getPNAGEFHKLDDList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        pNAGEFHKLDDMemoizedSerializedSize = dataSize;
       }
       if (IsWeekActiveViewed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(12, IsWeekActiveViewed_);
       }
-      if (progress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, progress_);
-      }
       {
         int dataSize = 0;
-        for (int i = 0; i < RewardWeekList_.size(); i++) {
+        for (int i = 0; i < bFGJNKNCGPB_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(RewardWeekList_.getInt(i));
+            .computeUInt32SizeNoTag(bFGJNKNCGPB_.getInt(i));
         }
         size += dataSize;
-        if (!getRewardWeekListList().isEmpty()) {
-          size += 3;
+        if (!getBFGJNKNCGPBList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        RewardWeekListMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < ClaimedAvatarIdList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(ClaimedAvatarIdList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getClaimedAvatarIdListList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        ClaimedAvatarIdListMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < jOHCCPGDECJ_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(jOHCCPGDECJ_.getInt(i));
-        }
-        size += dataSize;
-        if (!getJOHCCPGDECJList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        jOHCCPGDECJMemoizedSerializedSize = dataSize;
-      }
-      if (iLEHAFHFMJN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, iLEHAFHFMJN_);
+        bFGJNKNCGPBMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -418,20 +418,20 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.WeekActiveDetailInfo._WeekActiveDetailInfo other = (emu.grasscutter.net.proto.WeekActiveDetailInfo._WeekActiveDetailInfo) obj;
 
-      if (!getRewardWeekListList()
-          .equals(other.getRewardWeekListList())) return false;
-      if (!getClaimedAvatarIdListList()
-          .equals(other.getClaimedAvatarIdListList())) return false;
-      if (!getJOHCCPGDECJList()
-          .equals(other.getJOHCCPGDECJList())) return false;
-      if (getILEHAFHFMJN()
-          != other.getILEHAFHFMJN()) return false;
-      if (getProgress()
-          != other.getProgress()) return false;
-      if (getIsWeekActiveViewed()
-          != other.getIsWeekActiveViewed()) return false;
+      if (!getJCIBMMLFHJDList()
+          .equals(other.getJCIBMMLFHJDList())) return false;
+      if (getGDMODFEMFOM()
+          != other.getGDMODFEMFOM()) return false;
       if (getAvatarId()
           != other.getAvatarId()) return false;
+      if (getProgress()
+          != other.getProgress()) return false;
+      if (!getPNAGEFHKLDDList()
+          .equals(other.getPNAGEFHKLDDList())) return false;
+      if (getIsWeekActiveViewed()
+          != other.getIsWeekActiveViewed()) return false;
+      if (!getBFGJNKNCGPBList()
+          .equals(other.getBFGJNKNCGPBList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -443,27 +443,27 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getRewardWeekListCount() > 0) {
-        hash = (37 * hash) + _REWARD_WEEK_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getRewardWeekListList().hashCode();
+      if (getJCIBMMLFHJDCount() > 0) {
+        hash = (37 * hash) + JCIBMMLFHJD_FIELD_NUMBER;
+        hash = (53 * hash) + getJCIBMMLFHJDList().hashCode();
       }
-      if (getClaimedAvatarIdListCount() > 0) {
-        hash = (37 * hash) + _CLAIMED_AVATAR_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getClaimedAvatarIdListList().hashCode();
-      }
-      if (getJOHCCPGDECJCount() > 0) {
-        hash = (37 * hash) + JOHCCPGDECJ_FIELD_NUMBER;
-        hash = (53 * hash) + getJOHCCPGDECJList().hashCode();
-      }
-      hash = (37 * hash) + ILEHAFHFMJN_FIELD_NUMBER;
-      hash = (53 * hash) + getILEHAFHFMJN();
+      hash = (37 * hash) + GDMODFEMFOM_FIELD_NUMBER;
+      hash = (53 * hash) + getGDMODFEMFOM();
+      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAvatarId();
       hash = (37 * hash) + PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getProgress();
+      if (getPNAGEFHKLDDCount() > 0) {
+        hash = (37 * hash) + PNAGEFHKLDD_FIELD_NUMBER;
+        hash = (53 * hash) + getPNAGEFHKLDDList().hashCode();
+      }
       hash = (37 * hash) + _IS_WEEK_ACTIVE_VIEWED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsWeekActiveViewed());
-      hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAvatarId();
+      if (getBFGJNKNCGPBCount() > 0) {
+        hash = (37 * hash) + BFGJNKNCGPB_FIELD_NUMBER;
+        hash = (53 * hash) + getBFGJNKNCGPBList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -595,13 +595,13 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        RewardWeekList_ = emptyIntList();
-        ClaimedAvatarIdList_ = emptyIntList();
-        jOHCCPGDECJ_ = emptyIntList();
-        iLEHAFHFMJN_ = 0;
-        progress_ = 0;
-        IsWeekActiveViewed_ = false;
+        jCIBMMLFHJD_ = emptyIntList();
+        gDMODFEMFOM_ = 0;
         avatarId_ = 0;
+        progress_ = 0;
+        pNAGEFHKLDD_ = emptyIntList();
+        IsWeekActiveViewed_ = false;
+        bFGJNKNCGPB_ = emptyIntList();
         return this;
       }
 
@@ -636,28 +636,28 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.WeekActiveDetailInfo._WeekActiveDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          RewardWeekList_.makeImmutable();
-          result.RewardWeekList_ = RewardWeekList_;
+          jCIBMMLFHJD_.makeImmutable();
+          result.jCIBMMLFHJD_ = jCIBMMLFHJD_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          ClaimedAvatarIdList_.makeImmutable();
-          result.ClaimedAvatarIdList_ = ClaimedAvatarIdList_;
+          result.gDMODFEMFOM_ = gDMODFEMFOM_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          jOHCCPGDECJ_.makeImmutable();
-          result.jOHCCPGDECJ_ = jOHCCPGDECJ_;
+          result.avatarId_ = avatarId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.iLEHAFHFMJN_ = iLEHAFHFMJN_;
+          result.progress_ = progress_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.progress_ = progress_;
+          pNAGEFHKLDD_.makeImmutable();
+          result.pNAGEFHKLDD_ = pNAGEFHKLDD_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.IsWeekActiveViewed_ = IsWeekActiveViewed_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.avatarId_ = avatarId_;
+          bFGJNKNCGPB_.makeImmutable();
+          result.bFGJNKNCGPB_ = bFGJNKNCGPB_;
         }
       }
 
@@ -673,50 +673,50 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WeekActiveDetailInfo._WeekActiveDetailInfo other) {
         if (other == emu.grasscutter.net.proto.WeekActiveDetailInfo._WeekActiveDetailInfo.getDefaultInstance()) return this;
-        if (!other.RewardWeekList_.isEmpty()) {
-          if (RewardWeekList_.isEmpty()) {
-            RewardWeekList_ = other.RewardWeekList_;
-            RewardWeekList_.makeImmutable();
+        if (!other.jCIBMMLFHJD_.isEmpty()) {
+          if (jCIBMMLFHJD_.isEmpty()) {
+            jCIBMMLFHJD_ = other.jCIBMMLFHJD_;
+            jCIBMMLFHJD_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureRewardWeekListIsMutable();
-            RewardWeekList_.addAll(other.RewardWeekList_);
+            ensureJCIBMMLFHJDIsMutable();
+            jCIBMMLFHJD_.addAll(other.jCIBMMLFHJD_);
           }
           onChanged();
         }
-        if (!other.ClaimedAvatarIdList_.isEmpty()) {
-          if (ClaimedAvatarIdList_.isEmpty()) {
-            ClaimedAvatarIdList_ = other.ClaimedAvatarIdList_;
-            ClaimedAvatarIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureClaimedAvatarIdListIsMutable();
-            ClaimedAvatarIdList_.addAll(other.ClaimedAvatarIdList_);
-          }
-          onChanged();
+        if (other.getGDMODFEMFOM() != 0) {
+          setGDMODFEMFOM(other.getGDMODFEMFOM());
         }
-        if (!other.jOHCCPGDECJ_.isEmpty()) {
-          if (jOHCCPGDECJ_.isEmpty()) {
-            jOHCCPGDECJ_ = other.jOHCCPGDECJ_;
-            jOHCCPGDECJ_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureJOHCCPGDECJIsMutable();
-            jOHCCPGDECJ_.addAll(other.jOHCCPGDECJ_);
-          }
-          onChanged();
-        }
-        if (other.getILEHAFHFMJN() != 0) {
-          setILEHAFHFMJN(other.getILEHAFHFMJN());
+        if (other.getAvatarId() != 0) {
+          setAvatarId(other.getAvatarId());
         }
         if (other.getProgress() != 0) {
           setProgress(other.getProgress());
         }
+        if (!other.pNAGEFHKLDD_.isEmpty()) {
+          if (pNAGEFHKLDD_.isEmpty()) {
+            pNAGEFHKLDD_ = other.pNAGEFHKLDD_;
+            pNAGEFHKLDD_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensurePNAGEFHKLDDIsMutable();
+            pNAGEFHKLDD_.addAll(other.pNAGEFHKLDD_);
+          }
+          onChanged();
+        }
         if (other.getIsWeekActiveViewed() != false) {
           setIsWeekActiveViewed(other.getIsWeekActiveViewed());
         }
-        if (other.getAvatarId() != 0) {
-          setAvatarId(other.getAvatarId());
+        if (!other.bFGJNKNCGPB_.isEmpty()) {
+          if (bFGJNKNCGPB_.isEmpty()) {
+            bFGJNKNCGPB_ = other.bFGJNKNCGPB_;
+            bFGJNKNCGPB_.makeImmutable();
+            bitField0_ |= 0x00000040;
+          } else {
+            ensureBFGJNKNCGPBIsMutable();
+            bFGJNKNCGPB_.addAll(other.bFGJNKNCGPB_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -742,74 +742,74 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 16: {
-                avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+              case 24: {
+                int v = input.readUInt32();
+                ensureJCIBMMLFHJDIsMutable();
+                jCIBMMLFHJD_.addInt(v);
                 break;
-              } // case 16
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureJCIBMMLFHJDIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  jCIBMMLFHJD_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 40: {
+                gDMODFEMFOM_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 48: {
+                avatarId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 48
+              case 64: {
+                progress_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 64
+              case 80: {
+                int v = input.readUInt32();
+                ensurePNAGEFHKLDDIsMutable();
+                pNAGEFHKLDD_.addInt(v);
+                break;
+              } // case 80
+              case 82: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensurePNAGEFHKLDDIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  pNAGEFHKLDD_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 82
               case 96: {
                 IsWeekActiveViewed_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
               } // case 96
-              case 120: {
-                progress_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 120
-              case 160000: {
+              case 112: {
                 int v = input.readUInt32();
-                ensureRewardWeekListIsMutable();
-                RewardWeekList_.addInt(v);
+                ensureBFGJNKNCGPBIsMutable();
+                bFGJNKNCGPB_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureRewardWeekListIsMutable();
+                ensureBFGJNKNCGPBIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  RewardWeekList_.addInt(input.readUInt32());
+                  bFGJNKNCGPB_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureClaimedAvatarIdListIsMutable();
-                ClaimedAvatarIdList_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureClaimedAvatarIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  ClaimedAvatarIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
-              case 160016: {
-                int v = input.readUInt32();
-                ensureJOHCCPGDECJIsMutable();
-                jOHCCPGDECJ_.addInt(v);
-                break;
-              } // case 160016
-              case 160018: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureJOHCCPGDECJIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  jOHCCPGDECJ_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160018
-              case 160024: {
-                iLEHAFHFMJN_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160024
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -827,293 +827,157 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList RewardWeekList_ = emptyIntList();
-      private void ensureRewardWeekListIsMutable() {
-        if (!RewardWeekList_.isModifiable()) {
-          RewardWeekList_ = makeMutableCopy(RewardWeekList_);
+      private com.google.protobuf.Internal.IntList jCIBMMLFHJD_ = emptyIntList();
+      private void ensureJCIBMMLFHJDIsMutable() {
+        if (!jCIBMMLFHJD_.isModifiable()) {
+          jCIBMMLFHJD_ = makeMutableCopy(jCIBMMLFHJD_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 _reward_week_list = 20000;</code>
-       * @return A list containing the rewardWeekList.
+       * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
+       * @return A list containing the jCIBMMLFHJD.
        */
       public java.util.List<java.lang.Integer>
-          getRewardWeekListList() {
-        RewardWeekList_.makeImmutable();
-        return RewardWeekList_;
+          getJCIBMMLFHJDList() {
+        jCIBMMLFHJD_.makeImmutable();
+        return jCIBMMLFHJD_;
       }
       /**
-       * <code>repeated uint32 _reward_week_list = 20000;</code>
-       * @return The count of rewardWeekList.
+       * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
+       * @return The count of jCIBMMLFHJD.
        */
-      public int getRewardWeekListCount() {
-        return RewardWeekList_.size();
+      public int getJCIBMMLFHJDCount() {
+        return jCIBMMLFHJD_.size();
       }
       /**
-       * <code>repeated uint32 _reward_week_list = 20000;</code>
+       * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
        * @param index The index of the element to return.
-       * @return The rewardWeekList at the given index.
+       * @return The jCIBMMLFHJD at the given index.
        */
-      public int getRewardWeekList(int index) {
-        return RewardWeekList_.getInt(index);
+      public int getJCIBMMLFHJD(int index) {
+        return jCIBMMLFHJD_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _reward_week_list = 20000;</code>
+       * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
        * @param index The index to set the value at.
-       * @param value The rewardWeekList to set.
+       * @param value The jCIBMMLFHJD to set.
        * @return This builder for chaining.
        */
-      public Builder setRewardWeekList(
+      public Builder setJCIBMMLFHJD(
           int index, int value) {
 
-        ensureRewardWeekListIsMutable();
-        RewardWeekList_.setInt(index, value);
+        ensureJCIBMMLFHJDIsMutable();
+        jCIBMMLFHJD_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _reward_week_list = 20000;</code>
-       * @param value The rewardWeekList to add.
+       * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
+       * @param value The jCIBMMLFHJD to add.
        * @return This builder for chaining.
        */
-      public Builder addRewardWeekList(int value) {
+      public Builder addJCIBMMLFHJD(int value) {
 
-        ensureRewardWeekListIsMutable();
-        RewardWeekList_.addInt(value);
+        ensureJCIBMMLFHJDIsMutable();
+        jCIBMMLFHJD_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _reward_week_list = 20000;</code>
-       * @param values The rewardWeekList to add.
+       * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
+       * @param values The jCIBMMLFHJD to add.
        * @return This builder for chaining.
        */
-      public Builder addAllRewardWeekList(
+      public Builder addAllJCIBMMLFHJD(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureRewardWeekListIsMutable();
+        ensureJCIBMMLFHJDIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, RewardWeekList_);
+            values, jCIBMMLFHJD_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _reward_week_list = 20000;</code>
+       * <code>repeated uint32 JCIBMMLFHJD = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRewardWeekList() {
-        RewardWeekList_ = emptyIntList();
+      public Builder clearJCIBMMLFHJD() {
+        jCIBMMLFHJD_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList ClaimedAvatarIdList_ = emptyIntList();
-      private void ensureClaimedAvatarIdListIsMutable() {
-        if (!ClaimedAvatarIdList_.isModifiable()) {
-          ClaimedAvatarIdList_ = makeMutableCopy(ClaimedAvatarIdList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
+      private int gDMODFEMFOM_ ;
       /**
-       * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-       * @return A list containing the claimedAvatarIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getClaimedAvatarIdListList() {
-        ClaimedAvatarIdList_.makeImmutable();
-        return ClaimedAvatarIdList_;
-      }
-      /**
-       * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-       * @return The count of claimedAvatarIdList.
-       */
-      public int getClaimedAvatarIdListCount() {
-        return ClaimedAvatarIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The claimedAvatarIdList at the given index.
-       */
-      public int getClaimedAvatarIdList(int index) {
-        return ClaimedAvatarIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The claimedAvatarIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClaimedAvatarIdList(
-          int index, int value) {
-
-        ensureClaimedAvatarIdListIsMutable();
-        ClaimedAvatarIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-       * @param value The claimedAvatarIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addClaimedAvatarIdList(int value) {
-
-        ensureClaimedAvatarIdListIsMutable();
-        ClaimedAvatarIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-       * @param values The claimedAvatarIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllClaimedAvatarIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureClaimedAvatarIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, ClaimedAvatarIdList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _claimed_avatar_id_list = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClaimedAvatarIdList() {
-        ClaimedAvatarIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList jOHCCPGDECJ_ = emptyIntList();
-      private void ensureJOHCCPGDECJIsMutable() {
-        if (!jOHCCPGDECJ_.isModifiable()) {
-          jOHCCPGDECJ_ = makeMutableCopy(jOHCCPGDECJ_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-       * @return A list containing the jOHCCPGDECJ.
-       */
-      public java.util.List<java.lang.Integer>
-          getJOHCCPGDECJList() {
-        jOHCCPGDECJ_.makeImmutable();
-        return jOHCCPGDECJ_;
-      }
-      /**
-       * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-       * @return The count of jOHCCPGDECJ.
-       */
-      public int getJOHCCPGDECJCount() {
-        return jOHCCPGDECJ_.size();
-      }
-      /**
-       * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-       * @param index The index of the element to return.
-       * @return The jOHCCPGDECJ at the given index.
-       */
-      public int getJOHCCPGDECJ(int index) {
-        return jOHCCPGDECJ_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-       * @param index The index to set the value at.
-       * @param value The jOHCCPGDECJ to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJOHCCPGDECJ(
-          int index, int value) {
-
-        ensureJOHCCPGDECJIsMutable();
-        jOHCCPGDECJ_.setInt(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-       * @param value The jOHCCPGDECJ to add.
-       * @return This builder for chaining.
-       */
-      public Builder addJOHCCPGDECJ(int value) {
-
-        ensureJOHCCPGDECJIsMutable();
-        jOHCCPGDECJ_.addInt(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-       * @param values The jOHCCPGDECJ to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllJOHCCPGDECJ(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureJOHCCPGDECJIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, jOHCCPGDECJ_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 JOHCCPGDECJ = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJOHCCPGDECJ() {
-        jOHCCPGDECJ_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private int iLEHAFHFMJN_ ;
-      /**
-       * <code>uint32 ILEHAFHFMJN = 20003;</code>
-       * @return The iLEHAFHFMJN.
+       * <code>uint32 GDMODFEMFOM = 5;</code>
+       * @return The gDMODFEMFOM.
        */
       @java.lang.Override
-      public int getILEHAFHFMJN() {
-        return iLEHAFHFMJN_;
+      public int getGDMODFEMFOM() {
+        return gDMODFEMFOM_;
       }
       /**
-       * <code>uint32 ILEHAFHFMJN = 20003;</code>
-       * @param value The iLEHAFHFMJN to set.
+       * <code>uint32 GDMODFEMFOM = 5;</code>
+       * @param value The gDMODFEMFOM to set.
        * @return This builder for chaining.
        */
-      public Builder setILEHAFHFMJN(int value) {
+      public Builder setGDMODFEMFOM(int value) {
 
-        iLEHAFHFMJN_ = value;
-        bitField0_ |= 0x00000008;
+        gDMODFEMFOM_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 ILEHAFHFMJN = 20003;</code>
+       * <code>uint32 GDMODFEMFOM = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearILEHAFHFMJN() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        iLEHAFHFMJN_ = 0;
+      public Builder clearGDMODFEMFOM() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        gDMODFEMFOM_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int avatarId_ ;
+      /**
+       * <code>uint32 avatar_id = 6;</code>
+       * @return The avatarId.
+       */
+      @java.lang.Override
+      public int getAvatarId() {
+        return avatarId_;
+      }
+      /**
+       * <code>uint32 avatar_id = 6;</code>
+       * @param value The avatarId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarId(int value) {
+
+        avatarId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 avatar_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        avatarId_ = 0;
         onChanged();
         return this;
       }
 
       private int progress_ ;
       /**
-       * <code>uint32 progress = 15;</code>
+       * <code>uint32 progress = 8;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -1121,24 +985,108 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return progress_;
       }
       /**
-       * <code>uint32 progress = 15;</code>
+       * <code>uint32 progress = 8;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
       public Builder setProgress(int value) {
 
         progress_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 progress = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearProgress() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        progress_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList pNAGEFHKLDD_ = emptyIntList();
+      private void ensurePNAGEFHKLDDIsMutable() {
+        if (!pNAGEFHKLDD_.isModifiable()) {
+          pNAGEFHKLDD_ = makeMutableCopy(pNAGEFHKLDD_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+       * @return A list containing the pNAGEFHKLDD.
+       */
+      public java.util.List<java.lang.Integer>
+          getPNAGEFHKLDDList() {
+        pNAGEFHKLDD_.makeImmutable();
+        return pNAGEFHKLDD_;
+      }
+      /**
+       * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+       * @return The count of pNAGEFHKLDD.
+       */
+      public int getPNAGEFHKLDDCount() {
+        return pNAGEFHKLDD_.size();
+      }
+      /**
+       * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+       * @param index The index of the element to return.
+       * @return The pNAGEFHKLDD at the given index.
+       */
+      public int getPNAGEFHKLDD(int index) {
+        return pNAGEFHKLDD_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+       * @param index The index to set the value at.
+       * @param value The pNAGEFHKLDD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPNAGEFHKLDD(
+          int index, int value) {
+
+        ensurePNAGEFHKLDDIsMutable();
+        pNAGEFHKLDD_.setInt(index, value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 progress = 15;</code>
+       * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+       * @param value The pNAGEFHKLDD to add.
        * @return This builder for chaining.
        */
-      public Builder clearProgress() {
+      public Builder addPNAGEFHKLDD(int value) {
+
+        ensurePNAGEFHKLDDIsMutable();
+        pNAGEFHKLDD_.addInt(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+       * @param values The pNAGEFHKLDD to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPNAGEFHKLDD(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensurePNAGEFHKLDDIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, pNAGEFHKLDD_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PNAGEFHKLDD = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPNAGEFHKLDD() {
+        pNAGEFHKLDD_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
-        progress_ = 0;
         onChanged();
         return this;
       }
@@ -1175,34 +1123,86 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private int avatarId_ ;
-      /**
-       * <code>uint32 avatar_id = 2;</code>
-       * @return The avatarId.
-       */
-      @java.lang.Override
-      public int getAvatarId() {
-        return avatarId_;
+      private com.google.protobuf.Internal.IntList bFGJNKNCGPB_ = emptyIntList();
+      private void ensureBFGJNKNCGPBIsMutable() {
+        if (!bFGJNKNCGPB_.isModifiable()) {
+          bFGJNKNCGPB_ = makeMutableCopy(bFGJNKNCGPB_);
+        }
+        bitField0_ |= 0x00000040;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
-       * @param value The avatarId to set.
+       * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+       * @return A list containing the bFGJNKNCGPB.
+       */
+      public java.util.List<java.lang.Integer>
+          getBFGJNKNCGPBList() {
+        bFGJNKNCGPB_.makeImmutable();
+        return bFGJNKNCGPB_;
+      }
+      /**
+       * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+       * @return The count of bFGJNKNCGPB.
+       */
+      public int getBFGJNKNCGPBCount() {
+        return bFGJNKNCGPB_.size();
+      }
+      /**
+       * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+       * @param index The index of the element to return.
+       * @return The bFGJNKNCGPB at the given index.
+       */
+      public int getBFGJNKNCGPB(int index) {
+        return bFGJNKNCGPB_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+       * @param index The index to set the value at.
+       * @param value The bFGJNKNCGPB to set.
        * @return This builder for chaining.
        */
-      public Builder setAvatarId(int value) {
+      public Builder setBFGJNKNCGPB(
+          int index, int value) {
 
-        avatarId_ = value;
+        ensureBFGJNKNCGPBIsMutable();
+        bFGJNKNCGPB_.setInt(index, value);
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 2;</code>
+       * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+       * @param value The bFGJNKNCGPB to add.
        * @return This builder for chaining.
        */
-      public Builder clearAvatarId() {
+      public Builder addBFGJNKNCGPB(int value) {
+
+        ensureBFGJNKNCGPBIsMutable();
+        bFGJNKNCGPB_.addInt(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+       * @param values The bFGJNKNCGPB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBFGJNKNCGPB(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureBFGJNKNCGPBIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, bFGJNKNCGPB_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BFGJNKNCGPB = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBFGJNKNCGPB() {
+        bFGJNKNCGPB_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000040);
-        avatarId_ = 0;
         onChanged();
         return this;
       }
@@ -1272,13 +1272,13 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_WeekActiveDetailInfo.proto\"\312\001\n\025_WeekA" +
-      "ctiveDetailInfo\022\033\n\021_reward_week_list\030\240\234\001" +
-      " \003(\r\022!\n\027_claimed_avatar_id_list\030\241\234\001 \003(\r\022" +
-      "\025\n\013JOHCCPGDECJ\030\242\234\001 \003(\r\022\025\n\013ILEHAFHFMJN\030\243\234" +
-      "\001 \001(\r\022\020\n\010progress\030\017 \001(\r\022\036\n\026_is_week_acti" +
-      "ve_viewed\030\014 \001(\010\022\021\n\tavatar_id\030\002 \001(\rB\033\n\031em" +
-      "u.grasscutter.net.protob\006proto3"
+      "\n\033_WeekActiveDetailInfo.proto\"\260\001\n\025_WeekA" +
+      "ctiveDetailInfo\022\023\n\013JCIBMMLFHJD\030\003 \003(\r\022\023\n\013" +
+      "GDMODFEMFOM\030\005 \001(\r\022\021\n\tavatar_id\030\006 \001(\r\022\020\n\010" +
+      "progress\030\010 \001(\r\022\023\n\013PNAGEFHKLDD\030\n \003(\r\022\036\n\026_" +
+      "is_week_active_viewed\030\014 \001(\010\022\023\n\013BFGJNKNCG" +
+      "PB\030\016 \003(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1289,7 +1289,7 @@ public final class WeekActiveDetailInfo extends com.google.protobuf.GeneratedFil
     internal_static__WeekActiveDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__WeekActiveDetailInfo_descriptor,
-        new java.lang.String[] { "RewardWeekList", "ClaimedAvatarIdList", "JOHCCPGDECJ", "ILEHAFHFMJN", "Progress", "IsWeekActiveViewed", "AvatarId", });
+        new java.lang.String[] { "JCIBMMLFHJD", "GDMODFEMFOM", "AvatarId", "Progress", "PNAGEFHKLDD", "IsWeekActiveViewed", "BFGJNKNCGPB", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

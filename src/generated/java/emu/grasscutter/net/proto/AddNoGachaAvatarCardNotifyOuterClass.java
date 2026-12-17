@@ -31,66 +31,70 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> 
-        getTransferItemListList();
-    /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem getTransferItemList(int index);
-    /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    int getTransferItemListCount();
-    /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder> 
-        getTransferItemListOrBuilderList();
-    /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder getTransferItemListOrBuilder(
-        int index);
-
-    /**
-     * <code>uint32 avatar_id = 6;</code>
-     * @return The avatarId.
-     */
-    int getAvatarId();
-
-    /**
-     * <code>uint32 reason = 14;</code>
+     * <code>uint32 reason = 1;</code>
      * @return The reason.
      */
     int getReason();
 
     /**
-     * <code>bool is_transfer_to_item = 10;</code>
-     * @return The isTransferToItem.
-     */
-    boolean getIsTransferToItem();
-
-    /**
-     * <code>uint32 initial_level = 20000;</code>
+     * <code>uint32 initial_level = 2;</code>
      * @return The initialLevel.
      */
     int getInitialLevel();
 
     /**
-     * <code>uint32 item_id = 13;</code>
+     * <code>uint32 item_id = 3;</code>
      * @return The itemId.
      */
     int getItemId();
 
     /**
-     * <code>uint32 initial_promote_level = 20001;</code>
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> 
+        getTransferItemListList();
+    /**
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem getTransferItemList(int index);
+    /**
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    int getTransferItemListCount();
+    /**
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder> 
+        getTransferItemListOrBuilderList();
+    /**
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder getTransferItemListOrBuilder(
+        int index);
+
+    /**
+     * <code>uint32 avatar_id = 9;</code>
+     * @return The avatarId.
+     */
+    int getAvatarId();
+
+    /**
+     * <code>bool is_transfer_to_item = 11;</code>
+     * @return The isTransferToItem.
+     */
+    boolean getIsTransferToItem();
+
+    /**
+     * <code>uint32 initial_promote_level = 13;</code>
      * @return The initialPromoteLevel.
      */
     int getInitialPromoteLevel();
   }
   /**
+   * <pre>
+   * CmdId: 3005
+   * </pre>
+   *
    * Protobuf type {@code AddNoGachaAvatarCardNotify}
    */
   public static final class AddNoGachaAvatarCardNotify extends
@@ -133,62 +137,10 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
               emu.grasscutter.net.proto.AddNoGachaAvatarCardNotifyOuterClass.AddNoGachaAvatarCardNotify.class, emu.grasscutter.net.proto.AddNoGachaAvatarCardNotifyOuterClass.AddNoGachaAvatarCardNotify.Builder.class);
     }
 
-    public static final int TRANSFER_ITEM_LIST_FIELD_NUMBER = 9;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> transferItemList_;
-    /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> getTransferItemListList() {
-      return transferItemList_;
-    }
-    /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder> 
-        getTransferItemListOrBuilderList() {
-      return transferItemList_;
-    }
-    /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    @java.lang.Override
-    public int getTransferItemListCount() {
-      return transferItemList_.size();
-    }
-    /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem getTransferItemList(int index) {
-      return transferItemList_.get(index);
-    }
-    /**
-     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder getTransferItemListOrBuilder(
-        int index) {
-      return transferItemList_.get(index);
-    }
-
-    public static final int AVATAR_ID_FIELD_NUMBER = 6;
-    private int avatarId_ = 0;
-    /**
-     * <code>uint32 avatar_id = 6;</code>
-     * @return The avatarId.
-     */
-    @java.lang.Override
-    public int getAvatarId() {
-      return avatarId_;
-    }
-
-    public static final int REASON_FIELD_NUMBER = 14;
+    public static final int REASON_FIELD_NUMBER = 1;
     private int reason_ = 0;
     /**
-     * <code>uint32 reason = 14;</code>
+     * <code>uint32 reason = 1;</code>
      * @return The reason.
      */
     @java.lang.Override
@@ -196,21 +148,10 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       return reason_;
     }
 
-    public static final int IS_TRANSFER_TO_ITEM_FIELD_NUMBER = 10;
-    private boolean isTransferToItem_ = false;
-    /**
-     * <code>bool is_transfer_to_item = 10;</code>
-     * @return The isTransferToItem.
-     */
-    @java.lang.Override
-    public boolean getIsTransferToItem() {
-      return isTransferToItem_;
-    }
-
-    public static final int INITIAL_LEVEL_FIELD_NUMBER = 20000;
+    public static final int INITIAL_LEVEL_FIELD_NUMBER = 2;
     private int initialLevel_ = 0;
     /**
-     * <code>uint32 initial_level = 20000;</code>
+     * <code>uint32 initial_level = 2;</code>
      * @return The initialLevel.
      */
     @java.lang.Override
@@ -218,10 +159,10 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       return initialLevel_;
     }
 
-    public static final int ITEM_ID_FIELD_NUMBER = 13;
+    public static final int ITEM_ID_FIELD_NUMBER = 3;
     private int itemId_ = 0;
     /**
-     * <code>uint32 item_id = 13;</code>
+     * <code>uint32 item_id = 3;</code>
      * @return The itemId.
      */
     @java.lang.Override
@@ -229,10 +170,73 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       return itemId_;
     }
 
-    public static final int INITIAL_PROMOTE_LEVEL_FIELD_NUMBER = 20001;
+    public static final int TRANSFER_ITEM_LIST_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> transferItemList_;
+    /**
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> getTransferItemListList() {
+      return transferItemList_;
+    }
+    /**
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder> 
+        getTransferItemListOrBuilderList() {
+      return transferItemList_;
+    }
+    /**
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    @java.lang.Override
+    public int getTransferItemListCount() {
+      return transferItemList_.size();
+    }
+    /**
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem getTransferItemList(int index) {
+      return transferItemList_.get(index);
+    }
+    /**
+     * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder getTransferItemListOrBuilder(
+        int index) {
+      return transferItemList_.get(index);
+    }
+
+    public static final int AVATAR_ID_FIELD_NUMBER = 9;
+    private int avatarId_ = 0;
+    /**
+     * <code>uint32 avatar_id = 9;</code>
+     * @return The avatarId.
+     */
+    @java.lang.Override
+    public int getAvatarId() {
+      return avatarId_;
+    }
+
+    public static final int IS_TRANSFER_TO_ITEM_FIELD_NUMBER = 11;
+    private boolean isTransferToItem_ = false;
+    /**
+     * <code>bool is_transfer_to_item = 11;</code>
+     * @return The isTransferToItem.
+     */
+    @java.lang.Override
+    public boolean getIsTransferToItem() {
+      return isTransferToItem_;
+    }
+
+    public static final int INITIAL_PROMOTE_LEVEL_FIELD_NUMBER = 13;
     private int initialPromoteLevel_ = 0;
     /**
-     * <code>uint32 initial_promote_level = 20001;</code>
+     * <code>uint32 initial_promote_level = 13;</code>
      * @return The initialPromoteLevel.
      */
     @java.lang.Override
@@ -254,34 +258,42 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (avatarId_ != 0) {
-        output.writeUInt32(6, avatarId_);
-      }
-      for (int i = 0; i < transferItemList_.size(); i++) {
-        output.writeMessage(9, transferItemList_.get(i));
-      }
-      if (isTransferToItem_ != false) {
-        output.writeBool(10, isTransferToItem_);
-      }
-      if (itemId_ != 0) {
-        output.writeUInt32(13, itemId_);
-      }
       if (reason_ != 0) {
-        output.writeUInt32(14, reason_);
+        output.writeUInt32(1, reason_);
       }
       if (initialLevel_ != 0) {
-        output.writeUInt32(20000, initialLevel_);
+        output.writeUInt32(2, initialLevel_);
+      }
+      if (itemId_ != 0) {
+        output.writeUInt32(3, itemId_);
+      }
+      for (int i = 0; i < transferItemList_.size(); i++) {
+        output.writeMessage(5, transferItemList_.get(i));
+      }
+      if (avatarId_ != 0) {
+        output.writeUInt32(9, avatarId_);
+      }
+      if (isTransferToItem_ != false) {
+        output.writeBool(11, isTransferToItem_);
       }
       if (initialPromoteLevel_ != 0) {
-        output.writeUInt32(20001, initialPromoteLevel_);
+        output.writeUInt32(13, initialPromoteLevel_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (avatarId_ != 0) {
+      if (reason_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, avatarId_);
+          .computeUInt32Size(1, reason_);
+      }
+      if (initialLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, initialLevel_);
+      }
+      if (itemId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, itemId_);
       }
 
           {
@@ -292,25 +304,17 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
             }
             size += 1 * count;
           }
+      if (avatarId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, avatarId_);
+      }
       if (isTransferToItem_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isTransferToItem_);
-      }
-      if (itemId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, itemId_);
-      }
-      if (reason_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, reason_);
-      }
-      if (initialLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, initialLevel_);
+          .computeBoolSize(11, isTransferToItem_);
       }
       if (initialPromoteLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, initialPromoteLevel_);
+          .computeUInt32Size(13, initialPromoteLevel_);
       }
       return size;
     }
@@ -336,18 +340,18 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.AddNoGachaAvatarCardNotifyOuterClass.AddNoGachaAvatarCardNotify other = (emu.grasscutter.net.proto.AddNoGachaAvatarCardNotifyOuterClass.AddNoGachaAvatarCardNotify) obj;
 
-      if (!getTransferItemListList()
-          .equals(other.getTransferItemListList())) return false;
-      if (getAvatarId()
-          != other.getAvatarId()) return false;
       if (getReason()
           != other.getReason()) return false;
-      if (getIsTransferToItem()
-          != other.getIsTransferToItem()) return false;
       if (getInitialLevel()
           != other.getInitialLevel()) return false;
       if (getItemId()
           != other.getItemId()) return false;
+      if (!getTransferItemListList()
+          .equals(other.getTransferItemListList())) return false;
+      if (getAvatarId()
+          != other.getAvatarId()) return false;
+      if (getIsTransferToItem()
+          != other.getIsTransferToItem()) return false;
       if (getInitialPromoteLevel()
           != other.getInitialPromoteLevel()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -361,21 +365,21 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + REASON_FIELD_NUMBER;
+      hash = (53 * hash) + getReason();
+      hash = (37 * hash) + INITIAL_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getInitialLevel();
+      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getItemId();
       if (getTransferItemListCount() > 0) {
         hash = (37 * hash) + TRANSFER_ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTransferItemListList().hashCode();
       }
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
-      hash = (37 * hash) + REASON_FIELD_NUMBER;
-      hash = (53 * hash) + getReason();
       hash = (37 * hash) + IS_TRANSFER_TO_ITEM_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsTransferToItem());
-      hash = (37 * hash) + INITIAL_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getInitialLevel();
-      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getItemId();
       hash = (37 * hash) + INITIAL_PROMOTE_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getInitialPromoteLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -476,6 +480,10 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3005
+     * </pre>
+     *
      * Protobuf type {@code AddNoGachaAvatarCardNotify}
      */
     public static final class Builder extends
@@ -509,18 +517,18 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        reason_ = 0;
+        initialLevel_ = 0;
+        itemId_ = 0;
         if (transferItemListBuilder_ == null) {
           transferItemList_ = java.util.Collections.emptyList();
         } else {
           transferItemList_ = null;
           transferItemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         avatarId_ = 0;
-        reason_ = 0;
         isTransferToItem_ = false;
-        initialLevel_ = 0;
-        itemId_ = 0;
         initialPromoteLevel_ = 0;
         return this;
       }
@@ -556,9 +564,9 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AddNoGachaAvatarCardNotifyOuterClass.AddNoGachaAvatarCardNotify result) {
         if (transferItemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             transferItemList_ = java.util.Collections.unmodifiableList(transferItemList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.transferItemList_ = transferItemList_;
         } else {
@@ -568,20 +576,20 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
 
       private void buildPartial0(emu.grasscutter.net.proto.AddNoGachaAvatarCardNotifyOuterClass.AddNoGachaAvatarCardNotify result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.avatarId_ = avatarId_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.reason_ = reason_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isTransferToItem_ = isTransferToItem_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.initialLevel_ = initialLevel_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.itemId_ = itemId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.avatarId_ = avatarId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.isTransferToItem_ = isTransferToItem_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.initialPromoteLevel_ = initialPromoteLevel_;
@@ -600,11 +608,20 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AddNoGachaAvatarCardNotifyOuterClass.AddNoGachaAvatarCardNotify other) {
         if (other == emu.grasscutter.net.proto.AddNoGachaAvatarCardNotifyOuterClass.AddNoGachaAvatarCardNotify.getDefaultInstance()) return this;
+        if (other.getReason() != 0) {
+          setReason(other.getReason());
+        }
+        if (other.getInitialLevel() != 0) {
+          setInitialLevel(other.getInitialLevel());
+        }
+        if (other.getItemId() != 0) {
+          setItemId(other.getItemId());
+        }
         if (transferItemListBuilder_ == null) {
           if (!other.transferItemList_.isEmpty()) {
             if (transferItemList_.isEmpty()) {
               transferItemList_ = other.transferItemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureTransferItemListIsMutable();
               transferItemList_.addAll(other.transferItemList_);
@@ -617,7 +634,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
               transferItemListBuilder_.dispose();
               transferItemListBuilder_ = null;
               transferItemList_ = other.transferItemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000008);
               transferItemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetTransferItemListFieldBuilder() : null;
@@ -629,17 +646,8 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         if (other.getAvatarId() != 0) {
           setAvatarId(other.getAvatarId());
         }
-        if (other.getReason() != 0) {
-          setReason(other.getReason());
-        }
         if (other.getIsTransferToItem() != false) {
           setIsTransferToItem(other.getIsTransferToItem());
-        }
-        if (other.getInitialLevel() != 0) {
-          setInitialLevel(other.getInitialLevel());
-        }
-        if (other.getItemId() != 0) {
-          setItemId(other.getItemId());
         }
         if (other.getInitialPromoteLevel() != 0) {
           setInitialPromoteLevel(other.getInitialPromoteLevel());
@@ -668,12 +676,22 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 48: {
-                avatarId_ = input.readUInt32();
+              case 8: {
+                reason_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 16: {
+                initialLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 74: {
+              } // case 16
+              case 24: {
+                itemId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 42: {
                 emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.parser(),
@@ -685,32 +703,22 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
                   transferItemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
-              case 80: {
-                isTransferToItem_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 104: {
-                itemId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 104
-              case 112: {
-                reason_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
-              case 160000: {
-                initialLevel_ = input.readUInt32();
+              } // case 42
+              case 72: {
+                avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160000
-              case 160008: {
+              } // case 72
+              case 88: {
+                isTransferToItem_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 88
+              case 104: {
                 initialPromoteLevel_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160008
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -728,12 +736,108 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
       }
       private int bitField0_;
 
+      private int reason_ ;
+      /**
+       * <code>uint32 reason = 1;</code>
+       * @return The reason.
+       */
+      @java.lang.Override
+      public int getReason() {
+        return reason_;
+      }
+      /**
+       * <code>uint32 reason = 1;</code>
+       * @param value The reason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReason(int value) {
+
+        reason_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reason = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReason() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        reason_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int initialLevel_ ;
+      /**
+       * <code>uint32 initial_level = 2;</code>
+       * @return The initialLevel.
+       */
+      @java.lang.Override
+      public int getInitialLevel() {
+        return initialLevel_;
+      }
+      /**
+       * <code>uint32 initial_level = 2;</code>
+       * @param value The initialLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInitialLevel(int value) {
+
+        initialLevel_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 initial_level = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInitialLevel() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        initialLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int itemId_ ;
+      /**
+       * <code>uint32 item_id = 3;</code>
+       * @return The itemId.
+       */
+      @java.lang.Override
+      public int getItemId() {
+        return itemId_;
+      }
+      /**
+       * <code>uint32 item_id = 3;</code>
+       * @param value The itemId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemId(int value) {
+
+        itemId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 item_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        itemId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> transferItemList_ =
         java.util.Collections.emptyList();
       private void ensureTransferItemListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           transferItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem>(transferItemList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -741,7 +845,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
           emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem, emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.Builder, emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder> transferItemListBuilder_;
 
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> getTransferItemListList() {
         if (transferItemListBuilder_ == null) {
@@ -751,7 +855,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public int getTransferItemListCount() {
         if (transferItemListBuilder_ == null) {
@@ -761,7 +865,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem getTransferItemList(int index) {
         if (transferItemListBuilder_ == null) {
@@ -771,7 +875,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public Builder setTransferItemList(
           int index, emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem value) {
@@ -786,7 +890,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public Builder setTransferItemList(
           int index, emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.Builder builderForValue) {
@@ -800,7 +904,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public Builder addTransferItemList(emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem value) {
         if (transferItemListBuilder_ == null) {
@@ -814,7 +918,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public Builder addTransferItemList(
           int index, emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem value) {
@@ -829,7 +933,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public Builder addTransferItemList(
           emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.Builder builderForValue) {
@@ -843,7 +947,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public Builder addTransferItemList(
           int index, emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.Builder builderForValue) {
@@ -857,7 +961,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public Builder addAllTransferItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem> values) {
@@ -872,12 +976,12 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public Builder clearTransferItemList() {
         if (transferItemListBuilder_ == null) {
           transferItemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           transferItemListBuilder_.clear();
@@ -885,7 +989,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public Builder removeTransferItemList(int index) {
         if (transferItemListBuilder_ == null) {
@@ -898,14 +1002,14 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.Builder getTransferItemListBuilder(
           int index) {
         return internalGetTransferItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder getTransferItemListOrBuilder(
           int index) {
@@ -915,7 +1019,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder> 
            getTransferItemListOrBuilderList() {
@@ -926,14 +1030,14 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.Builder addTransferItemListBuilder() {
         return internalGetTransferItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.Builder addTransferItemListBuilder(
           int index) {
@@ -941,7 +1045,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
             index, emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.getDefaultInstance());
       }
       /**
-       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 9;</code>
+       * <code>repeated .AddNoGachaAvatarCardTransferItem transfer_item_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.Builder> 
            getTransferItemListBuilderList() {
@@ -954,7 +1058,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
           transferItemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem, emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItem.Builder, emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.AddNoGachaAvatarCardTransferItemOrBuilder>(
                   transferItemList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           transferItemList_ = null;
@@ -964,7 +1068,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 6;</code>
+       * <code>uint32 avatar_id = 9;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -972,63 +1076,31 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 6;</code>
+       * <code>uint32 avatar_id = 9;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
       public Builder setAvatarId(int value) {
 
         avatarId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 6;</code>
+       * <code>uint32 avatar_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000010);
         avatarId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int reason_ ;
-      /**
-       * <code>uint32 reason = 14;</code>
-       * @return The reason.
-       */
-      @java.lang.Override
-      public int getReason() {
-        return reason_;
-      }
-      /**
-       * <code>uint32 reason = 14;</code>
-       * @param value The reason to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReason(int value) {
-
-        reason_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 reason = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReason() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        reason_ = 0;
         onChanged();
         return this;
       }
 
       private boolean isTransferToItem_ ;
       /**
-       * <code>bool is_transfer_to_item = 10;</code>
+       * <code>bool is_transfer_to_item = 11;</code>
        * @return The isTransferToItem.
        */
       @java.lang.Override
@@ -1036,95 +1108,31 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return isTransferToItem_;
       }
       /**
-       * <code>bool is_transfer_to_item = 10;</code>
+       * <code>bool is_transfer_to_item = 11;</code>
        * @param value The isTransferToItem to set.
        * @return This builder for chaining.
        */
       public Builder setIsTransferToItem(boolean value) {
 
         isTransferToItem_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_transfer_to_item = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsTransferToItem() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isTransferToItem_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int initialLevel_ ;
-      /**
-       * <code>uint32 initial_level = 20000;</code>
-       * @return The initialLevel.
-       */
-      @java.lang.Override
-      public int getInitialLevel() {
-        return initialLevel_;
-      }
-      /**
-       * <code>uint32 initial_level = 20000;</code>
-       * @param value The initialLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInitialLevel(int value) {
-
-        initialLevel_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 initial_level = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInitialLevel() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        initialLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int itemId_ ;
-      /**
-       * <code>uint32 item_id = 13;</code>
-       * @return The itemId.
-       */
-      @java.lang.Override
-      public int getItemId() {
-        return itemId_;
-      }
-      /**
-       * <code>uint32 item_id = 13;</code>
-       * @param value The itemId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setItemId(int value) {
-
-        itemId_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 item_id = 13;</code>
+       * <code>bool is_transfer_to_item = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearItemId() {
+      public Builder clearIsTransferToItem() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        itemId_ = 0;
+        isTransferToItem_ = false;
         onChanged();
         return this;
       }
 
       private int initialPromoteLevel_ ;
       /**
-       * <code>uint32 initial_promote_level = 20001;</code>
+       * <code>uint32 initial_promote_level = 13;</code>
        * @return The initialPromoteLevel.
        */
       @java.lang.Override
@@ -1132,7 +1140,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return initialPromoteLevel_;
       }
       /**
-       * <code>uint32 initial_promote_level = 20001;</code>
+       * <code>uint32 initial_promote_level = 13;</code>
        * @param value The initialPromoteLevel to set.
        * @return This builder for chaining.
        */
@@ -1144,7 +1152,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 initial_promote_level = 20001;</code>
+       * <code>uint32 initial_promote_level = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearInitialPromoteLevel() {
@@ -1220,14 +1228,14 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n AddNoGachaAvatarCardNotify.proto\032&AddN" +
-      "oGachaAvatarCardTransferItem.proto\"\346\001\n\032A" +
-      "ddNoGachaAvatarCardNotify\022=\n\022transfer_it" +
-      "em_list\030\t \003(\0132!.AddNoGachaAvatarCardTran" +
-      "sferItem\022\021\n\tavatar_id\030\006 \001(\r\022\016\n\006reason\030\016 " +
-      "\001(\r\022\033\n\023is_transfer_to_item\030\n \001(\010\022\027\n\rinit" +
-      "ial_level\030\240\234\001 \001(\r\022\017\n\007item_id\030\r \001(\r\022\037\n\025in" +
-      "itial_promote_level\030\241\234\001 \001(\rB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "oGachaAvatarCardTransferItem.proto\"\342\001\n\032A" +
+      "ddNoGachaAvatarCardNotify\022\016\n\006reason\030\001 \001(" +
+      "\r\022\025\n\rinitial_level\030\002 \001(\r\022\017\n\007item_id\030\003 \001(" +
+      "\r\022=\n\022transfer_item_list\030\005 \003(\0132!.AddNoGac" +
+      "haAvatarCardTransferItem\022\021\n\tavatar_id\030\t " +
+      "\001(\r\022\033\n\023is_transfer_to_item\030\013 \001(\010\022\035\n\025init" +
+      "ial_promote_level\030\r \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1239,7 +1247,7 @@ public final class AddNoGachaAvatarCardNotifyOuterClass extends com.google.proto
     internal_static_AddNoGachaAvatarCardNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AddNoGachaAvatarCardNotify_descriptor,
-        new java.lang.String[] { "TransferItemList", "AvatarId", "Reason", "IsTransferToItem", "InitialLevel", "ItemId", "InitialPromoteLevel", });
+        new java.lang.String[] { "Reason", "InitialLevel", "ItemId", "TransferItemList", "AvatarId", "IsTransferToItem", "InitialPromoteLevel", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AddNoGachaAvatarCardTransferItemOuterClass.getDescriptor();
   }

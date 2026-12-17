@@ -31,6 +31,10 @@ public final class TowerMiddleLevelChangeTeamNotifyOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
   }
   /**
+   * <pre>
+   * CmdId: 29555
+   * </pre>
+   *
    * Protobuf type {@code TowerMiddleLevelChangeTeamNotify}
    */
   public static final class TowerMiddleLevelChangeTeamNotify extends
@@ -218,6 +222,10 @@ public final class TowerMiddleLevelChangeTeamNotifyOuterClass extends com.google
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29555
+     * </pre>
+     *
      * Protobuf type {@code TowerMiddleLevelChangeTeamNotify}
      */
     public static final class Builder extends

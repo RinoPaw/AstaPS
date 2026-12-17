@@ -31,35 +31,39 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint64 avatar_guid = 12;</code>
-     * @return The avatarGuid.
-     */
-    long getAvatarGuid();
-
-    /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 14;</code>
      * @return A list containing the equipGuidList.
      */
     java.util.List<java.lang.Long> getEquipGuidListList();
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 14;</code>
      * @return The count of equipGuidList.
      */
     int getEquipGuidListCount();
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 14;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
     long getEquipGuidList(int index);
+
+    /**
+     * <code>uint64 avatar_guid = 15;</code>
+     * @return The avatarGuid.
+     */
+    long getAvatarGuid();
   }
   /**
+   * <pre>
+   * CmdId: 6793
+   * </pre>
+   *
    * Protobuf type {@code WearTpsEquipRsp}
    */
   public static final class WearTpsEquipRsp extends
@@ -102,10 +106,10 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.WearTpsEquipRspOuterClass.WearTpsEquipRsp.class, emu.grasscutter.net.proto.WearTpsEquipRspOuterClass.WearTpsEquipRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
+    public static final int RETCODE_FIELD_NUMBER = 13;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 13;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -113,23 +117,12 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
       return retcode_;
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 12;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 12;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
-
-    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 13;
+    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList equipGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 14;</code>
      * @return A list containing the equipGuidList.
      */
     @java.lang.Override
@@ -138,14 +131,14 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
       return equipGuidList_;
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 14;</code>
      * @return The count of equipGuidList.
      */
     public int getEquipGuidListCount() {
       return equipGuidList_.size();
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 13;</code>
+     * <code>repeated uint64 equip_guid_list = 14;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
@@ -153,6 +146,17 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
       return equipGuidList_.getLong(index);
     }
     private int equipGuidListMemoizedSerializedSize = -1;
+
+    public static final int AVATAR_GUID_FIELD_NUMBER = 15;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 15;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
+    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -170,17 +174,17 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
                         throws java.io.IOException {
       getSerializedSize();
       if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
-      }
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(12, avatarGuid_);
+        output.writeInt32(13, retcode_);
       }
       if (getEquipGuidListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(equipGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < equipGuidList_.size(); i++) {
         output.writeUInt64NoTag(equipGuidList_.getLong(i));
+      }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(15, avatarGuid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -188,11 +192,7 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(12, avatarGuid_);
+          .computeInt32Size(13, retcode_);
       }
       {
         int dataSize = 0;
@@ -207,6 +207,10 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
               .computeInt32SizeNoTag(dataSize);
         }
         equipGuidListMemoizedSerializedSize = dataSize;
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(15, avatarGuid_);
       }
       return size;
     }
@@ -234,10 +238,10 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
 
       if (getRetcode()
           != other.getRetcode()) return false;
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
       if (!getEquipGuidListList()
           .equals(other.getEquipGuidListList())) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -251,13 +255,13 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAvatarGuid());
       if (getEquipGuidListCount() > 0) {
         hash = (37 * hash) + EQUIP_GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getEquipGuidListList().hashCode();
       }
+      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAvatarGuid());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -356,6 +360,10 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6793
+     * </pre>
+     *
      * Protobuf type {@code WearTpsEquipRsp}
      */
     public static final class Builder extends
@@ -390,8 +398,8 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        avatarGuid_ = 0L;
         equipGuidList_ = emptyLongList();
+        avatarGuid_ = 0L;
         return this;
       }
 
@@ -429,11 +437,11 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
           result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.avatarGuid_ = avatarGuid_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           equipGuidList_.makeImmutable();
           result.equipGuidList_ = equipGuidList_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.avatarGuid_ = avatarGuid_;
         }
       }
 
@@ -452,19 +460,19 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
-        }
         if (!other.equipGuidList_.isEmpty()) {
           if (equipGuidList_.isEmpty()) {
             equipGuidList_ = other.equipGuidList_;
             equipGuidList_.makeImmutable();
-            bitField0_ |= 0x00000004;
+            bitField0_ |= 0x00000002;
           } else {
             ensureEquipGuidListIsMutable();
             equipGuidList_.addAll(other.equipGuidList_);
           }
           onChanged();
+        }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -490,23 +498,18 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 104: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 96: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 104: {
+              } // case 104
+              case 112: {
                 long v = input.readUInt64();
                 ensureEquipGuidListIsMutable();
                 equipGuidList_.addLong(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEquipGuidListIsMutable();
@@ -515,7 +518,12 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 114
+              case 120: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -535,7 +543,7 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 13;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -543,7 +551,7 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 13;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -555,7 +563,7 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -565,47 +573,15 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private long avatarGuid_ ;
-      /**
-       * <code>uint64 avatar_guid = 12;</code>
-       * @return The avatarGuid.
-       */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
-      }
-      /**
-       * <code>uint64 avatar_guid = 12;</code>
-       * @param value The avatarGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarGuid(long value) {
-
-        avatarGuid_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 avatar_guid = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarGuid() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        avatarGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private com.google.protobuf.Internal.LongList equipGuidList_ = emptyLongList();
       private void ensureEquipGuidListIsMutable() {
         if (!equipGuidList_.isModifiable()) {
           equipGuidList_ = makeMutableCopy(equipGuidList_);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 14;</code>
        * @return A list containing the equipGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -614,14 +590,14 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
         return equipGuidList_;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 14;</code>
        * @return The count of equipGuidList.
        */
       public int getEquipGuidListCount() {
         return equipGuidList_.size();
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 14;</code>
        * @param index The index of the element to return.
        * @return The equipGuidList at the given index.
        */
@@ -629,7 +605,7 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
         return equipGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 14;</code>
        * @param index The index to set the value at.
        * @param value The equipGuidList to set.
        * @return This builder for chaining.
@@ -639,12 +615,12 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
 
         ensureEquipGuidListIsMutable();
         equipGuidList_.setLong(index, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 14;</code>
        * @param value The equipGuidList to add.
        * @return This builder for chaining.
        */
@@ -652,12 +628,12 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
 
         ensureEquipGuidListIsMutable();
         equipGuidList_.addLong(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>repeated uint64 equip_guid_list = 14;</code>
        * @param values The equipGuidList to add.
        * @return This builder for chaining.
        */
@@ -666,17 +642,49 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
         ensureEquipGuidListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, equipGuidList_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 equip_guid_list = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEquipGuidList() {
+        equipGuidList_ = emptyLongList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
+      private long avatarGuid_ ;
+      /**
+       * <code>uint64 avatar_guid = 15;</code>
+       * @return The avatarGuid.
+       */
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
+      }
+      /**
+       * <code>uint64 avatar_guid = 15;</code>
+       * @param value The avatarGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarGuid(long value) {
+
+        avatarGuid_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 13;</code>
+       * <code>uint64 avatar_guid = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEquipGuidList() {
-        equipGuidList_ = emptyLongList();
+      public Builder clearAvatarGuid() {
         bitField0_ = (bitField0_ & ~0x00000004);
+        avatarGuid_ = 0L;
         onChanged();
         return this;
       }
@@ -747,8 +755,8 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025WearTpsEquipRsp.proto\"P\n\017WearTpsEquipR" +
-      "sp\022\017\n\007retcode\030\007 \001(\005\022\023\n\013avatar_guid\030\014 \001(\004" +
-      "\022\027\n\017equip_guid_list\030\r \003(\004B\033\n\031emu.grasscu" +
+      "sp\022\017\n\007retcode\030\r \001(\005\022\027\n\017equip_guid_list\030\016" +
+      " \003(\004\022\023\n\013avatar_guid\030\017 \001(\004B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -760,7 +768,7 @@ public final class WearTpsEquipRspOuterClass extends com.google.protobuf.Generat
     internal_static_WearTpsEquipRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WearTpsEquipRsp_descriptor,
-        new java.lang.String[] { "Retcode", "AvatarGuid", "EquipGuidList", });
+        new java.lang.String[] { "Retcode", "EquipGuidList", "AvatarGuid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_QuestSceneryInfo.proto";
+
+// CmdId: 24712
+message _QuestSceneryInfoUpdateNotify {
+  _QuestSceneryInfo info = 8;
+}

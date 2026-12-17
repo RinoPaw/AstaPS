@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message DOEGIPLIEPL {
+  uint32 JCHIONCJNMB = 12;
+  int32 DGOJLBPIPAE = 14;
+  repeated uint32 uid_list = 15;
+}

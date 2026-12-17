@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _SpecificGameserver {
-  uint32 JNFCLADDNJC = 20000;
-  uint32 FOCNOCHNIAO = 20001;
+  uint32 PFCDKHHKCGL = 1;
+  uint32 FDJEALHKHID = 2;
 }

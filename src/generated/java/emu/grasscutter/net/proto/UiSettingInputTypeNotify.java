@@ -42,6 +42,10 @@ public final class UiSettingInputTypeNotify extends com.google.protobuf.Generate
     emu.grasscutter.net.proto.UiSettingInputType._UiSettingInputType getInputType();
   }
   /**
+   * <pre>
+   * CmdId: 8487
+   * </pre>
+   *
    * Protobuf type {@code _UiSettingInputTypeNotify}
    */
   public static final class _UiSettingInputTypeNotify extends
@@ -263,6 +267,10 @@ public final class UiSettingInputTypeNotify extends com.google.protobuf.Generate
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8487
+     * </pre>
+     *
      * Protobuf type {@code _UiSettingInputTypeNotify}
      */
     public static final class Builder extends

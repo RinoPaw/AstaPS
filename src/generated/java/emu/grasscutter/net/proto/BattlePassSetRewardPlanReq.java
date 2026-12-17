@@ -31,18 +31,22 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_no_remind = 10;</code>
-     * @return The isNoRemind.
-     */
-    boolean getIsNoRemind();
-
-    /**
-     * <code>uint32 _battle_pass_plan = 7;</code>
+     * <code>uint32 _battle_pass_plan = 4;</code>
      * @return The battlePassPlan.
      */
     int getBattlePassPlan();
+
+    /**
+     * <code>bool _is_no_remind = 15;</code>
+     * @return The isNoRemind.
+     */
+    boolean getIsNoRemind();
   }
   /**
+   * <pre>
+   * CmdId: 26653
+   * </pre>
+   *
    * Protobuf type {@code _BattlePassSetRewardPlanReq}
    */
   public static final class _BattlePassSetRewardPlanReq extends
@@ -84,26 +88,26 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.BattlePassSetRewardPlanReq._BattlePassSetRewardPlanReq.class, emu.grasscutter.net.proto.BattlePassSetRewardPlanReq._BattlePassSetRewardPlanReq.Builder.class);
     }
 
-    public static final int _IS_NO_REMIND_FIELD_NUMBER = 10;
-    private boolean IsNoRemind_ = false;
-    /**
-     * <code>bool _is_no_remind = 10;</code>
-     * @return The isNoRemind.
-     */
-    @java.lang.Override
-    public boolean getIsNoRemind() {
-      return IsNoRemind_;
-    }
-
-    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 7;
+    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 4;
     private int BattlePassPlan_ = 0;
     /**
-     * <code>uint32 _battle_pass_plan = 7;</code>
+     * <code>uint32 _battle_pass_plan = 4;</code>
      * @return The battlePassPlan.
      */
     @java.lang.Override
     public int getBattlePassPlan() {
       return BattlePassPlan_;
+    }
+
+    public static final int _IS_NO_REMIND_FIELD_NUMBER = 15;
+    private boolean IsNoRemind_ = false;
+    /**
+     * <code>bool _is_no_remind = 15;</code>
+     * @return The isNoRemind.
+     */
+    @java.lang.Override
+    public boolean getIsNoRemind() {
+      return IsNoRemind_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (BattlePassPlan_ != 0) {
-        output.writeUInt32(7, BattlePassPlan_);
+        output.writeUInt32(4, BattlePassPlan_);
       }
       if (IsNoRemind_ != false) {
-        output.writeBool(10, IsNoRemind_);
+        output.writeBool(15, IsNoRemind_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       int size = 0;
       if (BattlePassPlan_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, BattlePassPlan_);
+          .computeUInt32Size(4, BattlePassPlan_);
       }
       if (IsNoRemind_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, IsNoRemind_);
+          .computeBoolSize(15, IsNoRemind_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.BattlePassSetRewardPlanReq._BattlePassSetRewardPlanReq other = (emu.grasscutter.net.proto.BattlePassSetRewardPlanReq._BattlePassSetRewardPlanReq) obj;
 
-      if (getIsNoRemind()
-          != other.getIsNoRemind()) return false;
       if (getBattlePassPlan()
           != other.getBattlePassPlan()) return false;
+      if (getIsNoRemind()
+          != other.getIsNoRemind()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +181,11 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + _BATTLE_PASS_PLAN_FIELD_NUMBER;
+      hash = (53 * hash) + getBattlePassPlan();
       hash = (37 * hash) + _IS_NO_REMIND_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNoRemind());
-      hash = (37 * hash) + _BATTLE_PASS_PLAN_FIELD_NUMBER;
-      hash = (53 * hash) + getBattlePassPlan();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -280,6 +284,10 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26653
+     * </pre>
+     *
      * Protobuf type {@code _BattlePassSetRewardPlanReq}
      */
     public static final class Builder extends
@@ -313,8 +321,8 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        IsNoRemind_ = false;
         BattlePassPlan_ = 0;
+        IsNoRemind_ = false;
         return this;
       }
 
@@ -349,10 +357,10 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.BattlePassSetRewardPlanReq._BattlePassSetRewardPlanReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.IsNoRemind_ = IsNoRemind_;
+          result.BattlePassPlan_ = BattlePassPlan_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.BattlePassPlan_ = BattlePassPlan_;
+          result.IsNoRemind_ = IsNoRemind_;
         }
       }
 
@@ -368,11 +376,11 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BattlePassSetRewardPlanReq._BattlePassSetRewardPlanReq other) {
         if (other == emu.grasscutter.net.proto.BattlePassSetRewardPlanReq._BattlePassSetRewardPlanReq.getDefaultInstance()) return this;
-        if (other.getIsNoRemind() != false) {
-          setIsNoRemind(other.getIsNoRemind());
-        }
         if (other.getBattlePassPlan() != 0) {
           setBattlePassPlan(other.getBattlePassPlan());
+        }
+        if (other.getIsNoRemind() != false) {
+          setIsNoRemind(other.getIsNoRemind());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -398,16 +406,16 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 32: {
                 BattlePassPlan_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 80: {
-                IsNoRemind_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 32
+              case 120: {
+                IsNoRemind_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -425,41 +433,9 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private boolean IsNoRemind_ ;
-      /**
-       * <code>bool _is_no_remind = 10;</code>
-       * @return The isNoRemind.
-       */
-      @java.lang.Override
-      public boolean getIsNoRemind() {
-        return IsNoRemind_;
-      }
-      /**
-       * <code>bool _is_no_remind = 10;</code>
-       * @param value The isNoRemind to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNoRemind(boolean value) {
-
-        IsNoRemind_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool _is_no_remind = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNoRemind() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        IsNoRemind_ = false;
-        onChanged();
-        return this;
-      }
-
       private int BattlePassPlan_ ;
       /**
-       * <code>uint32 _battle_pass_plan = 7;</code>
+       * <code>uint32 _battle_pass_plan = 4;</code>
        * @return The battlePassPlan.
        */
       @java.lang.Override
@@ -467,24 +443,56 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
         return BattlePassPlan_;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 7;</code>
+       * <code>uint32 _battle_pass_plan = 4;</code>
        * @param value The battlePassPlan to set.
        * @return This builder for chaining.
        */
       public Builder setBattlePassPlan(int value) {
 
         BattlePassPlan_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _battle_pass_plan = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBattlePassPlan() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        BattlePassPlan_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean IsNoRemind_ ;
+      /**
+       * <code>bool _is_no_remind = 15;</code>
+       * @return The isNoRemind.
+       */
+      @java.lang.Override
+      public boolean getIsNoRemind() {
+        return IsNoRemind_;
+      }
+      /**
+       * <code>bool _is_no_remind = 15;</code>
+       * @param value The isNoRemind to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNoRemind(boolean value) {
+
+        IsNoRemind_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 7;</code>
+       * <code>bool _is_no_remind = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBattlePassPlan() {
+      public Builder clearIsNoRemind() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        BattlePassPlan_ = 0;
+        IsNoRemind_ = false;
         onChanged();
         return this;
       }
@@ -555,8 +563,8 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n!_BattlePassSetRewardPlanReq.proto\"O\n\033_" +
-      "BattlePassSetRewardPlanReq\022\025\n\r_is_no_rem" +
-      "ind\030\n \001(\010\022\031\n\021_battle_pass_plan\030\007 \001(\rB\033\n\031" +
+      "BattlePassSetRewardPlanReq\022\031\n\021_battle_pa" +
+      "ss_plan\030\004 \001(\r\022\025\n\r_is_no_remind\030\017 \001(\010B\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -568,7 +576,7 @@ public final class BattlePassSetRewardPlanReq extends com.google.protobuf.Genera
     internal_static__BattlePassSetRewardPlanReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BattlePassSetRewardPlanReq_descriptor,
-        new java.lang.String[] { "IsNoRemind", "BattlePassPlan", });
+        new java.lang.String[] { "BattlePassPlan", "IsNoRemind", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EvtFaceToDirInfo.proto";
+import "ForwardType.proto";
+
+// CmdId: 23296
+message EvtFaceToDirNotify {
+  ForwardType forward_type = 7;
+  EvtFaceToDirInfo evt_face_to_dir_info = 12;
+}

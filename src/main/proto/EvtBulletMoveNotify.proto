@@ -5,9 +5,10 @@ option java_package = "emu.grasscutter.net.proto";
 import "ForwardType.proto";
 import "Vector.proto";
 
+// CmdId: 210
 message EvtBulletMoveNotify {
-  Vector cur_pos = 3;
-  uint32 entity_id = 2;
-  ForwardType forward_type = 15;
-  bool EOCBPPKDLBH = 14;
+  bool JOCCGMDOPOL = 5;
+  uint32 entity_id = 10;
+  ForwardType forward_type = 14;
+  Vector cur_pos = 15;
 }

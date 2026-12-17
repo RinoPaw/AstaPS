@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondHallSlotInfo {
+  uint32 slot_id = 5;
+  uint32 audit_state = 7;
+  uint32 BNIPBCBNAMC = 9;
+  uint32 template_id = 10;
+}

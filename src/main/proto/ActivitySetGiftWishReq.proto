@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29395
+message ActivitySetGiftWishReq {
+  uint32 schedule_id = 6;
+  map<uint32, uint32> gift_num_map = 8;
+}

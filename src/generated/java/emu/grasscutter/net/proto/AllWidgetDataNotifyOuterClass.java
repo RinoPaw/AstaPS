@@ -31,123 +31,19 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
+     * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
+     * @return Whether the sorushWidgetData field is set.
      */
-    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
-        getWidgetSettingListList();
+    boolean hasSorushWidgetData();
     /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
+     * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
+     * @return The sorushWidgetData.
      */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getWidgetSettingList(int index);
+    emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData getSorushWidgetData();
     /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
+     * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
      */
-    int getWidgetSettingListCount();
-    /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getWidgetSettingListOrBuilderList();
-    /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-     */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getWidgetSettingListOrBuilder(
-        int index);
-
-    /**
-     * <code>.LunchBoxData lunch_box_data = 15;</code>
-     * @return Whether the lunchBoxData field is set.
-     */
-    boolean hasLunchBoxData();
-    /**
-     * <code>.LunchBoxData lunch_box_data = 15;</code>
-     * @return The lunchBoxData.
-     */
-    emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData getLunchBoxData();
-    /**
-     * <code>.LunchBoxData lunch_box_data = 15;</code>
-     */
-    emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder getLunchBoxDataOrBuilder();
-
-    /**
-     * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-     * @return Whether the treasureKeyData field is set.
-     */
-    boolean hasTreasureKeyData();
-    /**
-     * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-     * @return The treasureKeyData.
-     */
-    emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData getTreasureKeyData();
-    /**
-     * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-     */
-    emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder getTreasureKeyDataOrBuilder();
-
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
-        getAnchorPointMaterialNextUsableTimeListList();
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getAnchorPointMaterialNextUsableTimeList(int index);
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    int getAnchorPointMaterialNextUsableTimeListCount();
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getAnchorPointMaterialNextUsableTimeListOrBuilderList();
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getAnchorPointMaterialNextUsableTimeListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> 
-        getAnchorPointListList();
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData getAnchorPointList(int index);
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    int getAnchorPointListCount();
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> 
-        getAnchorPointListOrBuilderList();
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder getAnchorPointListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated uint32 background_active_widget_list = 14;</code>
-     * @return A list containing the backgroundActiveWidgetList.
-     */
-    java.util.List<java.lang.Integer> getBackgroundActiveWidgetListList();
-    /**
-     * <code>repeated uint32 background_active_widget_list = 14;</code>
-     * @return The count of backgroundActiveWidgetList.
-     */
-    int getBackgroundActiveWidgetListCount();
-    /**
-     * <code>repeated uint32 background_active_widget_list = 14;</code>
-     * @param index The index of the element to return.
-     * @return The backgroundActiveWidgetList at the given index.
-     */
-    int getBackgroundActiveWidgetList(int index);
+    emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder getSorushWidgetDataOrBuilder();
 
     /**
      * <code>repeated .WidgetSlotData slot_list = 3;</code>
@@ -174,36 +70,28 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         int index);
 
     /**
-     * <code>repeated uint32 _material_id_list = 1931;</code>
-     * @return A list containing the materialIdList.
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
      */
-    java.util.List<java.lang.Integer> getMaterialIdListList();
+    java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> 
+        getOneoffGatherPointDetectorDataListList();
     /**
-     * <code>repeated uint32 _material_id_list = 1931;</code>
-     * @return The count of materialIdList.
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
      */
-    int getMaterialIdListCount();
+    emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData getOneoffGatherPointDetectorDataList(int index);
     /**
-     * <code>repeated uint32 _material_id_list = 1931;</code>
-     * @param index The index of the element to return.
-     * @return The materialIdList at the given index.
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
      */
-    int getMaterialIdList(int index);
-
+    int getOneoffGatherPointDetectorDataListCount();
     /**
-     * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-     * @return Whether the sorushWidgetData field is set.
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
      */
-    boolean hasSorushWidgetData();
+    java.util.List<? extends emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> 
+        getOneoffGatherPointDetectorDataListOrBuilderList();
     /**
-     * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-     * @return The sorushWidgetData.
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
      */
-    emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData getSorushWidgetData();
-    /**
-     * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-     */
-    emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder getSorushWidgetDataOrBuilder();
+    emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder getOneoffGatherPointDetectorDataListOrBuilder(
+        int index);
 
     /**
      * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
@@ -221,6 +109,86 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
     emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorDataOrBuilder getSkyCrystalDetectorDataOrBuilder();
 
     /**
+     * <code>repeated uint32 background_active_widget_list = 7;</code>
+     * @return A list containing the backgroundActiveWidgetList.
+     */
+    java.util.List<java.lang.Integer> getBackgroundActiveWidgetListList();
+    /**
+     * <code>repeated uint32 background_active_widget_list = 7;</code>
+     * @return The count of backgroundActiveWidgetList.
+     */
+    int getBackgroundActiveWidgetListCount();
+    /**
+     * <code>repeated uint32 background_active_widget_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The backgroundActiveWidgetList at the given index.
+     */
+    int getBackgroundActiveWidgetList(int index);
+
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> 
+        getAnchorPointListList();
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData getAnchorPointList(int index);
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    int getAnchorPointListCount();
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> 
+        getAnchorPointListOrBuilderList();
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder getAnchorPointListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> 
+        getCoolDownGroupDataListList();
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getCoolDownGroupDataList(int index);
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    int getCoolDownGroupDataListCount();
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
+        getCoolDownGroupDataListOrBuilderList();
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getCoolDownGroupDataListOrBuilder(
+        int index);
+
+    /**
+     * <code>.LunchBoxData lunch_box_data = 11;</code>
+     * @return Whether the lunchBoxData field is set.
+     */
+    boolean hasLunchBoxData();
+    /**
+     * <code>.LunchBoxData lunch_box_data = 11;</code>
+     * @return The lunchBoxData.
+     */
+    emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData getLunchBoxData();
+    /**
+     * <code>.LunchBoxData lunch_box_data = 11;</code>
+     */
+    emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder getLunchBoxDataOrBuilder();
+
+    /**
      * <code>.WeatherWizardData weather_wizard_data = 12;</code>
      * @return Whether the weatherWizardData field is set.
      */
@@ -236,123 +204,159 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
     emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardDataOrBuilder getWeatherWizardDataOrBuilder();
 
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> 
         getClientCollectorDataListList();
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData getClientCollectorDataList(int index);
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     int getClientCollectorDataListCount();
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder> 
         getClientCollectorDataListOrBuilderList();
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder getClientCollectorDataListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> 
         getNormalCoolDownDataListList();
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getNormalCoolDownDataList(int index);
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     int getNormalCoolDownDataListCount();
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
         getNormalCoolDownDataListOrBuilderList();
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getNormalCoolDownDataListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> 
-        getCoolDownGroupDataListList();
+    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
+        getAnchorPointMaterialNextUsableTimeListList();
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
-    emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getCoolDownGroupDataList(int index);
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getAnchorPointMaterialNextUsableTimeList(int index);
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
-    int getCoolDownGroupDataListCount();
+    int getAnchorPointMaterialNextUsableTimeListCount();
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
-        getCoolDownGroupDataListOrBuilderList();
+    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getAnchorPointMaterialNextUsableTimeListOrBuilderList();
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
-    emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getCoolDownGroupDataListOrBuilder(
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getAnchorPointMaterialNextUsableTimeListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
+     * <code>uint32 _current_slot_num = 408;</code>
+     * @return The currentSlotNum.
      */
-    java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> 
-        getOneoffGatherPointDetectorDataListList();
-    /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-     */
-    emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData getOneoffGatherPointDetectorDataList(int index);
-    /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-     */
-    int getOneoffGatherPointDetectorDataListCount();
-    /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> 
-        getOneoffGatherPointDetectorDataListOrBuilderList();
-    /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-     */
-    emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder getOneoffGatherPointDetectorDataListOrBuilder(
-        int index);
+    int getCurrentSlotNum();
 
     /**
-     * <code>._WispCageData _wisp_cage_data = 1839;</code>
+     * <code>._WispCageData _wisp_cage_data = 664;</code>
      * @return Whether the wispCageData field is set.
      */
     boolean hasWispCageData();
     /**
-     * <code>._WispCageData _wisp_cage_data = 1839;</code>
+     * <code>._WispCageData _wisp_cage_data = 664;</code>
      * @return The wispCageData.
      */
     emu.grasscutter.net.proto.WispCageData._WispCageData getWispCageData();
     /**
-     * <code>._WispCageData _wisp_cage_data = 1839;</code>
+     * <code>._WispCageData _wisp_cage_data = 664;</code>
      */
     emu.grasscutter.net.proto.WispCageData._WispCageDataOrBuilder getWispCageDataOrBuilder();
 
     /**
-     * <code>uint32 _current_slot_num = 340;</code>
-     * @return The currentSlotNum.
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
      */
-    int getCurrentSlotNum();
+    java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
+        getWidgetSettingListList();
+    /**
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getWidgetSettingList(int index);
+    /**
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+     */
+    int getWidgetSettingListCount();
+    /**
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getWidgetSettingListOrBuilderList();
+    /**
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+     */
+    emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getWidgetSettingListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated uint32 _material_id_list = 1458;</code>
+     * @return A list containing the materialIdList.
+     */
+    java.util.List<java.lang.Integer> getMaterialIdListList();
+    /**
+     * <code>repeated uint32 _material_id_list = 1458;</code>
+     * @return The count of materialIdList.
+     */
+    int getMaterialIdListCount();
+    /**
+     * <code>repeated uint32 _material_id_list = 1458;</code>
+     * @param index The index of the element to return.
+     * @return The materialIdList at the given index.
+     */
+    int getMaterialIdList(int index);
+
+    /**
+     * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+     * @return Whether the treasureKeyData field is set.
+     */
+    boolean hasTreasureKeyData();
+    /**
+     * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+     * @return The treasureKeyData.
+     */
+    emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData getTreasureKeyData();
+    /**
+     * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+     */
+    emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder getTreasureKeyDataOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 2630
+   * </pre>
+   *
    * Protobuf type {@code AllWidgetDataNotify}
    */
   public static final class AllWidgetDataNotify extends
@@ -374,16 +378,16 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private AllWidgetDataNotify() {
-      WidgetSettingList_ = java.util.Collections.emptyList();
-      AnchorPointMaterialNextUsableTimeList_ = java.util.Collections.emptyList();
-      anchorPointList_ = java.util.Collections.emptyList();
-      backgroundActiveWidgetList_ = emptyIntList();
       slotList_ = java.util.Collections.emptyList();
-      MaterialIdList_ = emptyIntList();
+      oneoffGatherPointDetectorDataList_ = java.util.Collections.emptyList();
+      backgroundActiveWidgetList_ = emptyIntList();
+      anchorPointList_ = java.util.Collections.emptyList();
+      coolDownGroupDataList_ = java.util.Collections.emptyList();
       clientCollectorDataList_ = java.util.Collections.emptyList();
       normalCoolDownDataList_ = java.util.Collections.emptyList();
-      coolDownGroupDataList_ = java.util.Collections.emptyList();
-      oneoffGatherPointDetectorDataList_ = java.util.Collections.emptyList();
+      AnchorPointMaterialNextUsableTimeList_ = java.util.Collections.emptyList();
+      WidgetSettingList_ = java.util.Collections.emptyList();
+      MaterialIdList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -405,210 +409,31 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int _WIDGET_SETTING_LIST_FIELD_NUMBER = 601;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> WidgetSettingList_;
+    public static final int _SORUSH_WIDGET_DATA_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData SorushWidgetData_;
     /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
+     * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
+     * @return Whether the sorushWidgetData field is set.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getWidgetSettingListList() {
-      return WidgetSettingList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getWidgetSettingListOrBuilderList() {
-      return WidgetSettingList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-     */
-    @java.lang.Override
-    public int getWidgetSettingListCount() {
-      return WidgetSettingList_.size();
-    }
-    /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getWidgetSettingList(int index) {
-      return WidgetSettingList_.get(index);
-    }
-    /**
-     * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getWidgetSettingListOrBuilder(
-        int index) {
-      return WidgetSettingList_.get(index);
-    }
-
-    public static final int LUNCH_BOX_DATA_FIELD_NUMBER = 15;
-    private emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData lunchBoxData_;
-    /**
-     * <code>.LunchBoxData lunch_box_data = 15;</code>
-     * @return Whether the lunchBoxData field is set.
-     */
-    @java.lang.Override
-    public boolean hasLunchBoxData() {
+    public boolean hasSorushWidgetData() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.LunchBoxData lunch_box_data = 15;</code>
-     * @return The lunchBoxData.
+     * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
+     * @return The sorushWidgetData.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData getLunchBoxData() {
-      return lunchBoxData_ == null ? emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
+    public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData getSorushWidgetData() {
+      return SorushWidgetData_ == null ? emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance() : SorushWidgetData_;
     }
     /**
-     * <code>.LunchBoxData lunch_box_data = 15;</code>
+     * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder getLunchBoxDataOrBuilder() {
-      return lunchBoxData_ == null ? emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
+    public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder getSorushWidgetDataOrBuilder() {
+      return SorushWidgetData_ == null ? emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance() : SorushWidgetData_;
     }
-
-    public static final int _TREASURE_KEY_DATA_FIELD_NUMBER = 553;
-    private emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData TreasureKeyData_;
-    /**
-     * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-     * @return Whether the treasureKeyData field is set.
-     */
-    @java.lang.Override
-    public boolean hasTreasureKeyData() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-     * @return The treasureKeyData.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData getTreasureKeyData() {
-      return TreasureKeyData_ == null ? emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance() : TreasureKeyData_;
-    }
-    /**
-     * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder getTreasureKeyDataOrBuilder() {
-      return TreasureKeyData_ == null ? emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance() : TreasureKeyData_;
-    }
-
-    public static final int _ANCHOR_POINT_MATERIAL_NEXT_USABLE_TIME_LIST_FIELD_NUMBER = 696;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> AnchorPointMaterialNextUsableTimeList_;
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getAnchorPointMaterialNextUsableTimeListList() {
-      return AnchorPointMaterialNextUsableTimeList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-        getAnchorPointMaterialNextUsableTimeListOrBuilderList() {
-      return AnchorPointMaterialNextUsableTimeList_;
-    }
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    @java.lang.Override
-    public int getAnchorPointMaterialNextUsableTimeListCount() {
-      return AnchorPointMaterialNextUsableTimeList_.size();
-    }
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getAnchorPointMaterialNextUsableTimeList(int index) {
-      return AnchorPointMaterialNextUsableTimeList_.get(index);
-    }
-    /**
-     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getAnchorPointMaterialNextUsableTimeListOrBuilder(
-        int index) {
-      return AnchorPointMaterialNextUsableTimeList_.get(index);
-    }
-
-    public static final int ANCHOR_POINT_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> anchorPointList_;
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> getAnchorPointListList() {
-      return anchorPointList_;
-    }
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> 
-        getAnchorPointListOrBuilderList() {
-      return anchorPointList_;
-    }
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    @java.lang.Override
-    public int getAnchorPointListCount() {
-      return anchorPointList_.size();
-    }
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData getAnchorPointList(int index) {
-      return anchorPointList_.get(index);
-    }
-    /**
-     * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder getAnchorPointListOrBuilder(
-        int index) {
-      return anchorPointList_.get(index);
-    }
-
-    public static final int BACKGROUND_ACTIVE_WIDGET_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList backgroundActiveWidgetList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 background_active_widget_list = 14;</code>
-     * @return A list containing the backgroundActiveWidgetList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getBackgroundActiveWidgetListList() {
-      return backgroundActiveWidgetList_;
-    }
-    /**
-     * <code>repeated uint32 background_active_widget_list = 14;</code>
-     * @return The count of backgroundActiveWidgetList.
-     */
-    public int getBackgroundActiveWidgetListCount() {
-      return backgroundActiveWidgetList_.size();
-    }
-    /**
-     * <code>repeated uint32 background_active_widget_list = 14;</code>
-     * @param index The index of the element to return.
-     * @return The backgroundActiveWidgetList at the given index.
-     */
-    public int getBackgroundActiveWidgetList(int index) {
-      return backgroundActiveWidgetList_.getInt(index);
-    }
-    private int backgroundActiveWidgetListMemoizedSerializedSize = -1;
 
     public static final int SLOT_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
@@ -651,60 +476,45 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       return slotList_.get(index);
     }
 
-    public static final int _MATERIAL_ID_LIST_FIELD_NUMBER = 1931;
+    public static final int ONEOFF_GATHER_POINT_DETECTOR_DATA_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList MaterialIdList_ =
-        emptyIntList();
+    private java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> oneoffGatherPointDetectorDataList_;
     /**
-     * <code>repeated uint32 _material_id_list = 1931;</code>
-     * @return A list containing the materialIdList.
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getMaterialIdListList() {
-      return MaterialIdList_;
+    public java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> getOneoffGatherPointDetectorDataListList() {
+      return oneoffGatherPointDetectorDataList_;
     }
     /**
-     * <code>repeated uint32 _material_id_list = 1931;</code>
-     * @return The count of materialIdList.
-     */
-    public int getMaterialIdListCount() {
-      return MaterialIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 _material_id_list = 1931;</code>
-     * @param index The index of the element to return.
-     * @return The materialIdList at the given index.
-     */
-    public int getMaterialIdList(int index) {
-      return MaterialIdList_.getInt(index);
-    }
-    private int MaterialIdListMemoizedSerializedSize = -1;
-
-    public static final int _SORUSH_WIDGET_DATA_FIELD_NUMBER = 8;
-    private emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData SorushWidgetData_;
-    /**
-     * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-     * @return Whether the sorushWidgetData field is set.
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
      */
     @java.lang.Override
-    public boolean hasSorushWidgetData() {
-      return ((bitField0_ & 0x00000004) != 0);
+    public java.util.List<? extends emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> 
+        getOneoffGatherPointDetectorDataListOrBuilderList() {
+      return oneoffGatherPointDetectorDataList_;
     }
     /**
-     * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-     * @return The sorushWidgetData.
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData getSorushWidgetData() {
-      return SorushWidgetData_ == null ? emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance() : SorushWidgetData_;
+    public int getOneoffGatherPointDetectorDataListCount() {
+      return oneoffGatherPointDetectorDataList_.size();
     }
     /**
-     * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder getSorushWidgetDataOrBuilder() {
-      return SorushWidgetData_ == null ? emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance() : SorushWidgetData_;
+    public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData getOneoffGatherPointDetectorDataList(int index) {
+      return oneoffGatherPointDetectorDataList_.get(index);
+    }
+    /**
+     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder getOneoffGatherPointDetectorDataListOrBuilder(
+        int index) {
+      return oneoffGatherPointDetectorDataList_.get(index);
     }
 
     public static final int SKY_CRYSTAL_DETECTOR_DATA_FIELD_NUMBER = 5;
@@ -715,7 +525,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
      */
     @java.lang.Override
     public boolean hasSkyCrystalDetectorData() {
-      return ((bitField0_ & 0x00000008) != 0);
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
@@ -733,6 +543,144 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       return skyCrystalDetectorData_ == null ? emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.getDefaultInstance() : skyCrystalDetectorData_;
     }
 
+    public static final int BACKGROUND_ACTIVE_WIDGET_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList backgroundActiveWidgetList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 background_active_widget_list = 7;</code>
+     * @return A list containing the backgroundActiveWidgetList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getBackgroundActiveWidgetListList() {
+      return backgroundActiveWidgetList_;
+    }
+    /**
+     * <code>repeated uint32 background_active_widget_list = 7;</code>
+     * @return The count of backgroundActiveWidgetList.
+     */
+    public int getBackgroundActiveWidgetListCount() {
+      return backgroundActiveWidgetList_.size();
+    }
+    /**
+     * <code>repeated uint32 background_active_widget_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The backgroundActiveWidgetList at the given index.
+     */
+    public int getBackgroundActiveWidgetList(int index) {
+      return backgroundActiveWidgetList_.getInt(index);
+    }
+    private int backgroundActiveWidgetListMemoizedSerializedSize = -1;
+
+    public static final int ANCHOR_POINT_LIST_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> anchorPointList_;
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> getAnchorPointListList() {
+      return anchorPointList_;
+    }
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> 
+        getAnchorPointListOrBuilderList() {
+      return anchorPointList_;
+    }
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    @java.lang.Override
+    public int getAnchorPointListCount() {
+      return anchorPointList_.size();
+    }
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData getAnchorPointList(int index) {
+      return anchorPointList_.get(index);
+    }
+    /**
+     * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder getAnchorPointListOrBuilder(
+        int index) {
+      return anchorPointList_.get(index);
+    }
+
+    public static final int COOL_DOWN_GROUP_DATA_LIST_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> coolDownGroupDataList_;
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getCoolDownGroupDataListList() {
+      return coolDownGroupDataList_;
+    }
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
+        getCoolDownGroupDataListOrBuilderList() {
+      return coolDownGroupDataList_;
+    }
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    @java.lang.Override
+    public int getCoolDownGroupDataListCount() {
+      return coolDownGroupDataList_.size();
+    }
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getCoolDownGroupDataList(int index) {
+      return coolDownGroupDataList_.get(index);
+    }
+    /**
+     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getCoolDownGroupDataListOrBuilder(
+        int index) {
+      return coolDownGroupDataList_.get(index);
+    }
+
+    public static final int LUNCH_BOX_DATA_FIELD_NUMBER = 11;
+    private emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData lunchBoxData_;
+    /**
+     * <code>.LunchBoxData lunch_box_data = 11;</code>
+     * @return Whether the lunchBoxData field is set.
+     */
+    @java.lang.Override
+    public boolean hasLunchBoxData() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>.LunchBoxData lunch_box_data = 11;</code>
+     * @return The lunchBoxData.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData getLunchBoxData() {
+      return lunchBoxData_ == null ? emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
+    }
+    /**
+     * <code>.LunchBoxData lunch_box_data = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder getLunchBoxDataOrBuilder() {
+      return lunchBoxData_ == null ? emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
+    }
+
     public static final int WEATHER_WIZARD_DATA_FIELD_NUMBER = 12;
     private emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData weatherWizardData_;
     /**
@@ -741,7 +689,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
      */
     @java.lang.Override
     public boolean hasWeatherWizardData() {
-      return ((bitField0_ & 0x00000010) != 0);
+      return ((bitField0_ & 0x00000008) != 0);
     }
     /**
      * <code>.WeatherWizardData weather_wizard_data = 12;</code>
@@ -759,18 +707,18 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       return weatherWizardData_ == null ? emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData.getDefaultInstance() : weatherWizardData_;
     }
 
-    public static final int CLIENT_COLLECTOR_DATA_LIST_FIELD_NUMBER = 2;
+    public static final int CLIENT_COLLECTOR_DATA_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> clientCollectorDataList_;
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> getClientCollectorDataListList() {
       return clientCollectorDataList_;
     }
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder> 
@@ -778,21 +726,21 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       return clientCollectorDataList_;
     }
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     @java.lang.Override
     public int getClientCollectorDataListCount() {
       return clientCollectorDataList_.size();
     }
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData getClientCollectorDataList(int index) {
       return clientCollectorDataList_.get(index);
     }
     /**
-     * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+     * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder getClientCollectorDataListOrBuilder(
@@ -800,18 +748,18 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       return clientCollectorDataList_.get(index);
     }
 
-    public static final int NORMAL_COOL_DOWN_DATA_LIST_FIELD_NUMBER = 13;
+    public static final int NORMAL_COOL_DOWN_DATA_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> normalCoolDownDataList_;
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getNormalCoolDownDataListList() {
       return normalCoolDownDataList_;
     }
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
@@ -819,21 +767,21 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       return normalCoolDownDataList_;
     }
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     @java.lang.Override
     public int getNormalCoolDownDataListCount() {
       return normalCoolDownDataList_.size();
     }
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getNormalCoolDownDataList(int index) {
       return normalCoolDownDataList_.get(index);
     }
     /**
-     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+     * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getNormalCoolDownDataListOrBuilder(
@@ -841,100 +789,70 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       return normalCoolDownDataList_.get(index);
     }
 
-    public static final int COOL_DOWN_GROUP_DATA_LIST_FIELD_NUMBER = 9;
+    public static final int _ANCHOR_POINT_MATERIAL_NEXT_USABLE_TIME_LIST_FIELD_NUMBER = 376;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> coolDownGroupDataList_;
+    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> AnchorPointMaterialNextUsableTimeList_;
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getCoolDownGroupDataListList() {
-      return coolDownGroupDataList_;
+    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getAnchorPointMaterialNextUsableTimeListList() {
+      return AnchorPointMaterialNextUsableTimeList_;
     }
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
-        getCoolDownGroupDataListOrBuilderList() {
-      return coolDownGroupDataList_;
+    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getAnchorPointMaterialNextUsableTimeListOrBuilderList() {
+      return AnchorPointMaterialNextUsableTimeList_;
     }
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
     @java.lang.Override
-    public int getCoolDownGroupDataListCount() {
-      return coolDownGroupDataList_.size();
+    public int getAnchorPointMaterialNextUsableTimeListCount() {
+      return AnchorPointMaterialNextUsableTimeList_.size();
     }
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getCoolDownGroupDataList(int index) {
-      return coolDownGroupDataList_.get(index);
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getAnchorPointMaterialNextUsableTimeList(int index) {
+      return AnchorPointMaterialNextUsableTimeList_.get(index);
     }
     /**
-     * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+     * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getCoolDownGroupDataListOrBuilder(
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getAnchorPointMaterialNextUsableTimeListOrBuilder(
         int index) {
-      return coolDownGroupDataList_.get(index);
+      return AnchorPointMaterialNextUsableTimeList_.get(index);
     }
 
-    public static final int ONEOFF_GATHER_POINT_DETECTOR_DATA_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> oneoffGatherPointDetectorDataList_;
+    public static final int _CURRENT_SLOT_NUM_FIELD_NUMBER = 408;
+    private int CurrentSlotNum_ = 0;
     /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
+     * <code>uint32 _current_slot_num = 408;</code>
+     * @return The currentSlotNum.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> getOneoffGatherPointDetectorDataListList() {
-      return oneoffGatherPointDetectorDataList_;
-    }
-    /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> 
-        getOneoffGatherPointDetectorDataListOrBuilderList() {
-      return oneoffGatherPointDetectorDataList_;
-    }
-    /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-     */
-    @java.lang.Override
-    public int getOneoffGatherPointDetectorDataListCount() {
-      return oneoffGatherPointDetectorDataList_.size();
-    }
-    /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData getOneoffGatherPointDetectorDataList(int index) {
-      return oneoffGatherPointDetectorDataList_.get(index);
-    }
-    /**
-     * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder getOneoffGatherPointDetectorDataListOrBuilder(
-        int index) {
-      return oneoffGatherPointDetectorDataList_.get(index);
+    public int getCurrentSlotNum() {
+      return CurrentSlotNum_;
     }
 
-    public static final int _WISP_CAGE_DATA_FIELD_NUMBER = 1839;
+    public static final int _WISP_CAGE_DATA_FIELD_NUMBER = 664;
     private emu.grasscutter.net.proto.WispCageData._WispCageData WispCageData_;
     /**
-     * <code>._WispCageData _wisp_cage_data = 1839;</code>
+     * <code>._WispCageData _wisp_cage_data = 664;</code>
      * @return Whether the wispCageData field is set.
      */
     @java.lang.Override
     public boolean hasWispCageData() {
-      return ((bitField0_ & 0x00000020) != 0);
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
-     * <code>._WispCageData _wisp_cage_data = 1839;</code>
+     * <code>._WispCageData _wisp_cage_data = 664;</code>
      * @return The wispCageData.
      */
     @java.lang.Override
@@ -942,22 +860,108 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       return WispCageData_ == null ? emu.grasscutter.net.proto.WispCageData._WispCageData.getDefaultInstance() : WispCageData_;
     }
     /**
-     * <code>._WispCageData _wisp_cage_data = 1839;</code>
+     * <code>._WispCageData _wisp_cage_data = 664;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WispCageData._WispCageDataOrBuilder getWispCageDataOrBuilder() {
       return WispCageData_ == null ? emu.grasscutter.net.proto.WispCageData._WispCageData.getDefaultInstance() : WispCageData_;
     }
 
-    public static final int _CURRENT_SLOT_NUM_FIELD_NUMBER = 340;
-    private int CurrentSlotNum_ = 0;
+    public static final int _WIDGET_SETTING_LIST_FIELD_NUMBER = 1453;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> WidgetSettingList_;
     /**
-     * <code>uint32 _current_slot_num = 340;</code>
-     * @return The currentSlotNum.
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
      */
     @java.lang.Override
-    public int getCurrentSlotNum() {
-      return CurrentSlotNum_;
+    public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getWidgetSettingListList() {
+      return WidgetSettingList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+        getWidgetSettingListOrBuilderList() {
+      return WidgetSettingList_;
+    }
+    /**
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+     */
+    @java.lang.Override
+    public int getWidgetSettingListCount() {
+      return WidgetSettingList_.size();
+    }
+    /**
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getWidgetSettingList(int index) {
+      return WidgetSettingList_.get(index);
+    }
+    /**
+     * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getWidgetSettingListOrBuilder(
+        int index) {
+      return WidgetSettingList_.get(index);
+    }
+
+    public static final int _MATERIAL_ID_LIST_FIELD_NUMBER = 1458;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList MaterialIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 _material_id_list = 1458;</code>
+     * @return A list containing the materialIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getMaterialIdListList() {
+      return MaterialIdList_;
+    }
+    /**
+     * <code>repeated uint32 _material_id_list = 1458;</code>
+     * @return The count of materialIdList.
+     */
+    public int getMaterialIdListCount() {
+      return MaterialIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 _material_id_list = 1458;</code>
+     * @param index The index of the element to return.
+     * @return The materialIdList at the given index.
+     */
+    public int getMaterialIdList(int index) {
+      return MaterialIdList_.getInt(index);
+    }
+    private int MaterialIdListMemoizedSerializedSize = -1;
+
+    public static final int _TREASURE_KEY_DATA_FIELD_NUMBER = 1874;
+    private emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData TreasureKeyData_;
+    /**
+     * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+     * @return Whether the treasureKeyData field is set.
+     */
+    @java.lang.Override
+    public boolean hasTreasureKeyData() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+     * @return The treasureKeyData.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData getTreasureKeyData() {
+      return TreasureKeyData_ == null ? emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance() : TreasureKeyData_;
+    }
+    /**
+     * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder getTreasureKeyDataOrBuilder() {
+      return TreasureKeyData_ == null ? emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance() : TreasureKeyData_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -975,101 +979,79 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < clientCollectorDataList_.size(); i++) {
-        output.writeMessage(2, clientCollectorDataList_.get(i));
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(1, getSorushWidgetData());
       }
       for (int i = 0; i < slotList_.size(); i++) {
         output.writeMessage(3, slotList_.get(i));
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      for (int i = 0; i < oneoffGatherPointDetectorDataList_.size(); i++) {
+        output.writeMessage(4, oneoffGatherPointDetectorDataList_.get(i));
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(5, getSkyCrystalDetectorData());
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(8, getSorushWidgetData());
-      }
-      for (int i = 0; i < coolDownGroupDataList_.size(); i++) {
-        output.writeMessage(9, coolDownGroupDataList_.get(i));
-      }
-      for (int i = 0; i < oneoffGatherPointDetectorDataList_.size(); i++) {
-        output.writeMessage(10, oneoffGatherPointDetectorDataList_.get(i));
-      }
-      for (int i = 0; i < anchorPointList_.size(); i++) {
-        output.writeMessage(11, anchorPointList_.get(i));
-      }
-      if (((bitField0_ & 0x00000010) != 0)) {
-        output.writeMessage(12, getWeatherWizardData());
-      }
-      for (int i = 0; i < normalCoolDownDataList_.size(); i++) {
-        output.writeMessage(13, normalCoolDownDataList_.get(i));
-      }
       if (getBackgroundActiveWidgetListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(backgroundActiveWidgetListMemoizedSerializedSize);
       }
       for (int i = 0; i < backgroundActiveWidgetList_.size(); i++) {
         output.writeUInt32NoTag(backgroundActiveWidgetList_.getInt(i));
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getLunchBoxData());
+      for (int i = 0; i < anchorPointList_.size(); i++) {
+        output.writeMessage(8, anchorPointList_.get(i));
       }
-      if (CurrentSlotNum_ != 0) {
-        output.writeUInt32(340, CurrentSlotNum_);
+      for (int i = 0; i < coolDownGroupDataList_.size(); i++) {
+        output.writeMessage(10, coolDownGroupDataList_.get(i));
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(553, getTreasureKeyData());
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(11, getLunchBoxData());
       }
-      for (int i = 0; i < WidgetSettingList_.size(); i++) {
-        output.writeMessage(601, WidgetSettingList_.get(i));
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(12, getWeatherWizardData());
+      }
+      for (int i = 0; i < clientCollectorDataList_.size(); i++) {
+        output.writeMessage(14, clientCollectorDataList_.get(i));
+      }
+      for (int i = 0; i < normalCoolDownDataList_.size(); i++) {
+        output.writeMessage(15, normalCoolDownDataList_.get(i));
       }
       for (int i = 0; i < AnchorPointMaterialNextUsableTimeList_.size(); i++) {
-        output.writeMessage(696, AnchorPointMaterialNextUsableTimeList_.get(i));
+        output.writeMessage(376, AnchorPointMaterialNextUsableTimeList_.get(i));
       }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(1839, getWispCageData());
+      if (CurrentSlotNum_ != 0) {
+        output.writeUInt32(408, CurrentSlotNum_);
+      }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        output.writeMessage(664, getWispCageData());
+      }
+      for (int i = 0; i < WidgetSettingList_.size(); i++) {
+        output.writeMessage(1453, WidgetSettingList_.get(i));
       }
       if (getMaterialIdListList().size() > 0) {
-        output.writeUInt32NoTag(15450);
+        output.writeUInt32NoTag(11666);
         output.writeUInt32NoTag(MaterialIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < MaterialIdList_.size(); i++) {
         output.writeUInt32NoTag(MaterialIdList_.getInt(i));
       }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeMessage(1874, getTreasureKeyData());
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = clientCollectorDataList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(clientCollectorDataList_.get(i));
-            }
-            size += 1 * count;
-          }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getSorushWidgetData());
+      }
 
           {
             final int count = slotList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
                 .computeMessageSizeNoTag(slotList_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getSkyCrystalDetectorData());
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getSorushWidgetData());
-      }
-
-          {
-            final int count = coolDownGroupDataList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(coolDownGroupDataList_.get(i));
             }
             size += 1 * count;
           }
@@ -1082,28 +1064,10 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
             }
             size += 1 * count;
           }
-
-          {
-            final int count = anchorPointList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(anchorPointList_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getWeatherWizardData());
+          .computeMessageSize(5, getSkyCrystalDetectorData());
       }
-
-          {
-            final int count = normalCoolDownDataList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(normalCoolDownDataList_.get(i));
-            }
-            size += 1 * count;
-          }
       {
         int dataSize = 0;
         for (int i = 0; i < backgroundActiveWidgetList_.size(); i++) {
@@ -1118,26 +1082,49 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
         backgroundActiveWidgetListMemoizedSerializedSize = dataSize;
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+
+          {
+            final int count = anchorPointList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(anchorPointList_.get(i));
+            }
+            size += 1 * count;
+          }
+
+          {
+            final int count = coolDownGroupDataList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(coolDownGroupDataList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getLunchBoxData());
+          .computeMessageSize(11, getLunchBoxData());
       }
-      if (CurrentSlotNum_ != 0) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(340, CurrentSlotNum_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(553, getTreasureKeyData());
+          .computeMessageSize(12, getWeatherWizardData());
       }
 
           {
-            final int count = WidgetSettingList_.size();
+            final int count = clientCollectorDataList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(WidgetSettingList_.get(i));
+                .computeMessageSizeNoTag(clientCollectorDataList_.get(i));
             }
-            size += 2 * count;
+            size += 1 * count;
+          }
+
+          {
+            final int count = normalCoolDownDataList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(normalCoolDownDataList_.get(i));
+            }
+            size += 1 * count;
           }
 
           {
@@ -1148,10 +1135,23 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
             }
             size += 2 * count;
           }
-      if (((bitField0_ & 0x00000020) != 0)) {
+      if (CurrentSlotNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1839, getWispCageData());
+          .computeUInt32Size(408, CurrentSlotNum_);
       }
+      if (((bitField0_ & 0x00000010) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(664, getWispCageData());
+      }
+
+          {
+            final int count = WidgetSettingList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(WidgetSettingList_.get(i));
+            }
+            size += 2 * count;
+          }
       {
         int dataSize = 0;
         for (int i = 0; i < MaterialIdList_.size(); i++) {
@@ -1165,6 +1165,10 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
               .computeInt32SizeNoTag(dataSize);
         }
         MaterialIdListMemoizedSerializedSize = dataSize;
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1874, getTreasureKeyData());
       }
       return size;
     }
@@ -1190,37 +1194,30 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.AllWidgetDataNotifyOuterClass.AllWidgetDataNotify other = (emu.grasscutter.net.proto.AllWidgetDataNotifyOuterClass.AllWidgetDataNotify) obj;
 
-      if (!getWidgetSettingListList()
-          .equals(other.getWidgetSettingListList())) return false;
-      if (hasLunchBoxData() != other.hasLunchBoxData()) return false;
-      if (hasLunchBoxData()) {
-        if (!getLunchBoxData()
-            .equals(other.getLunchBoxData())) return false;
-      }
-      if (hasTreasureKeyData() != other.hasTreasureKeyData()) return false;
-      if (hasTreasureKeyData()) {
-        if (!getTreasureKeyData()
-            .equals(other.getTreasureKeyData())) return false;
-      }
-      if (!getAnchorPointMaterialNextUsableTimeListList()
-          .equals(other.getAnchorPointMaterialNextUsableTimeListList())) return false;
-      if (!getAnchorPointListList()
-          .equals(other.getAnchorPointListList())) return false;
-      if (!getBackgroundActiveWidgetListList()
-          .equals(other.getBackgroundActiveWidgetListList())) return false;
-      if (!getSlotListList()
-          .equals(other.getSlotListList())) return false;
-      if (!getMaterialIdListList()
-          .equals(other.getMaterialIdListList())) return false;
       if (hasSorushWidgetData() != other.hasSorushWidgetData()) return false;
       if (hasSorushWidgetData()) {
         if (!getSorushWidgetData()
             .equals(other.getSorushWidgetData())) return false;
       }
+      if (!getSlotListList()
+          .equals(other.getSlotListList())) return false;
+      if (!getOneoffGatherPointDetectorDataListList()
+          .equals(other.getOneoffGatherPointDetectorDataListList())) return false;
       if (hasSkyCrystalDetectorData() != other.hasSkyCrystalDetectorData()) return false;
       if (hasSkyCrystalDetectorData()) {
         if (!getSkyCrystalDetectorData()
             .equals(other.getSkyCrystalDetectorData())) return false;
+      }
+      if (!getBackgroundActiveWidgetListList()
+          .equals(other.getBackgroundActiveWidgetListList())) return false;
+      if (!getAnchorPointListList()
+          .equals(other.getAnchorPointListList())) return false;
+      if (!getCoolDownGroupDataListList()
+          .equals(other.getCoolDownGroupDataListList())) return false;
+      if (hasLunchBoxData() != other.hasLunchBoxData()) return false;
+      if (hasLunchBoxData()) {
+        if (!getLunchBoxData()
+            .equals(other.getLunchBoxData())) return false;
       }
       if (hasWeatherWizardData() != other.hasWeatherWizardData()) return false;
       if (hasWeatherWizardData()) {
@@ -1231,17 +1228,24 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           .equals(other.getClientCollectorDataListList())) return false;
       if (!getNormalCoolDownDataListList()
           .equals(other.getNormalCoolDownDataListList())) return false;
-      if (!getCoolDownGroupDataListList()
-          .equals(other.getCoolDownGroupDataListList())) return false;
-      if (!getOneoffGatherPointDetectorDataListList()
-          .equals(other.getOneoffGatherPointDetectorDataListList())) return false;
+      if (!getAnchorPointMaterialNextUsableTimeListList()
+          .equals(other.getAnchorPointMaterialNextUsableTimeListList())) return false;
+      if (getCurrentSlotNum()
+          != other.getCurrentSlotNum()) return false;
       if (hasWispCageData() != other.hasWispCageData()) return false;
       if (hasWispCageData()) {
         if (!getWispCageData()
             .equals(other.getWispCageData())) return false;
       }
-      if (getCurrentSlotNum()
-          != other.getCurrentSlotNum()) return false;
+      if (!getWidgetSettingListList()
+          .equals(other.getWidgetSettingListList())) return false;
+      if (!getMaterialIdListList()
+          .equals(other.getMaterialIdListList())) return false;
+      if (hasTreasureKeyData() != other.hasTreasureKeyData()) return false;
+      if (hasTreasureKeyData()) {
+        if (!getTreasureKeyData()
+            .equals(other.getTreasureKeyData())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1253,45 +1257,37 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getWidgetSettingListCount() > 0) {
-        hash = (37 * hash) + _WIDGET_SETTING_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getWidgetSettingListList().hashCode();
-      }
-      if (hasLunchBoxData()) {
-        hash = (37 * hash) + LUNCH_BOX_DATA_FIELD_NUMBER;
-        hash = (53 * hash) + getLunchBoxData().hashCode();
-      }
-      if (hasTreasureKeyData()) {
-        hash = (37 * hash) + _TREASURE_KEY_DATA_FIELD_NUMBER;
-        hash = (53 * hash) + getTreasureKeyData().hashCode();
-      }
-      if (getAnchorPointMaterialNextUsableTimeListCount() > 0) {
-        hash = (37 * hash) + _ANCHOR_POINT_MATERIAL_NEXT_USABLE_TIME_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getAnchorPointMaterialNextUsableTimeListList().hashCode();
-      }
-      if (getAnchorPointListCount() > 0) {
-        hash = (37 * hash) + ANCHOR_POINT_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getAnchorPointListList().hashCode();
-      }
-      if (getBackgroundActiveWidgetListCount() > 0) {
-        hash = (37 * hash) + BACKGROUND_ACTIVE_WIDGET_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getBackgroundActiveWidgetListList().hashCode();
+      if (hasSorushWidgetData()) {
+        hash = (37 * hash) + _SORUSH_WIDGET_DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getSorushWidgetData().hashCode();
       }
       if (getSlotListCount() > 0) {
         hash = (37 * hash) + SLOT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSlotListList().hashCode();
       }
-      if (getMaterialIdListCount() > 0) {
-        hash = (37 * hash) + _MATERIAL_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getMaterialIdListList().hashCode();
-      }
-      if (hasSorushWidgetData()) {
-        hash = (37 * hash) + _SORUSH_WIDGET_DATA_FIELD_NUMBER;
-        hash = (53 * hash) + getSorushWidgetData().hashCode();
+      if (getOneoffGatherPointDetectorDataListCount() > 0) {
+        hash = (37 * hash) + ONEOFF_GATHER_POINT_DETECTOR_DATA_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getOneoffGatherPointDetectorDataListList().hashCode();
       }
       if (hasSkyCrystalDetectorData()) {
         hash = (37 * hash) + SKY_CRYSTAL_DETECTOR_DATA_FIELD_NUMBER;
         hash = (53 * hash) + getSkyCrystalDetectorData().hashCode();
+      }
+      if (getBackgroundActiveWidgetListCount() > 0) {
+        hash = (37 * hash) + BACKGROUND_ACTIVE_WIDGET_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getBackgroundActiveWidgetListList().hashCode();
+      }
+      if (getAnchorPointListCount() > 0) {
+        hash = (37 * hash) + ANCHOR_POINT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getAnchorPointListList().hashCode();
+      }
+      if (getCoolDownGroupDataListCount() > 0) {
+        hash = (37 * hash) + COOL_DOWN_GROUP_DATA_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getCoolDownGroupDataListList().hashCode();
+      }
+      if (hasLunchBoxData()) {
+        hash = (37 * hash) + LUNCH_BOX_DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getLunchBoxData().hashCode();
       }
       if (hasWeatherWizardData()) {
         hash = (37 * hash) + WEATHER_WIZARD_DATA_FIELD_NUMBER;
@@ -1305,20 +1301,28 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         hash = (37 * hash) + NORMAL_COOL_DOWN_DATA_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getNormalCoolDownDataListList().hashCode();
       }
-      if (getCoolDownGroupDataListCount() > 0) {
-        hash = (37 * hash) + COOL_DOWN_GROUP_DATA_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getCoolDownGroupDataListList().hashCode();
+      if (getAnchorPointMaterialNextUsableTimeListCount() > 0) {
+        hash = (37 * hash) + _ANCHOR_POINT_MATERIAL_NEXT_USABLE_TIME_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getAnchorPointMaterialNextUsableTimeListList().hashCode();
       }
-      if (getOneoffGatherPointDetectorDataListCount() > 0) {
-        hash = (37 * hash) + ONEOFF_GATHER_POINT_DETECTOR_DATA_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getOneoffGatherPointDetectorDataListList().hashCode();
-      }
+      hash = (37 * hash) + _CURRENT_SLOT_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentSlotNum();
       if (hasWispCageData()) {
         hash = (37 * hash) + _WISP_CAGE_DATA_FIELD_NUMBER;
         hash = (53 * hash) + getWispCageData().hashCode();
       }
-      hash = (37 * hash) + _CURRENT_SLOT_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getCurrentSlotNum();
+      if (getWidgetSettingListCount() > 0) {
+        hash = (37 * hash) + _WIDGET_SETTING_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getWidgetSettingListList().hashCode();
+      }
+      if (getMaterialIdListCount() > 0) {
+        hash = (37 * hash) + _MATERIAL_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getMaterialIdListList().hashCode();
+      }
+      if (hasTreasureKeyData()) {
+        hash = (37 * hash) + _TREASURE_KEY_DATA_FIELD_NUMBER;
+        hash = (53 * hash) + getTreasureKeyData().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1417,6 +1421,10 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2630
+     * </pre>
+     *
      * Protobuf type {@code AllWidgetDataNotify}
      */
     public static final class Builder extends
@@ -1449,75 +1457,69 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetWidgetSettingListFieldBuilder();
-          internalGetLunchBoxDataFieldBuilder();
-          internalGetTreasureKeyDataFieldBuilder();
-          internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder();
-          internalGetAnchorPointListFieldBuilder();
-          internalGetSlotListFieldBuilder();
           internalGetSorushWidgetDataFieldBuilder();
+          internalGetSlotListFieldBuilder();
+          internalGetOneoffGatherPointDetectorDataListFieldBuilder();
           internalGetSkyCrystalDetectorDataFieldBuilder();
+          internalGetAnchorPointListFieldBuilder();
+          internalGetCoolDownGroupDataListFieldBuilder();
+          internalGetLunchBoxDataFieldBuilder();
           internalGetWeatherWizardDataFieldBuilder();
           internalGetClientCollectorDataListFieldBuilder();
           internalGetNormalCoolDownDataListFieldBuilder();
-          internalGetCoolDownGroupDataListFieldBuilder();
-          internalGetOneoffGatherPointDetectorDataListFieldBuilder();
+          internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder();
           internalGetWispCageDataFieldBuilder();
+          internalGetWidgetSettingListFieldBuilder();
+          internalGetTreasureKeyDataFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (WidgetSettingListBuilder_ == null) {
-          WidgetSettingList_ = java.util.Collections.emptyList();
-        } else {
-          WidgetSettingList_ = null;
-          WidgetSettingListBuilder_.clear();
+        SorushWidgetData_ = null;
+        if (SorushWidgetDataBuilder_ != null) {
+          SorushWidgetDataBuilder_.dispose();
+          SorushWidgetDataBuilder_ = null;
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        lunchBoxData_ = null;
-        if (lunchBoxDataBuilder_ != null) {
-          lunchBoxDataBuilder_.dispose();
-          lunchBoxDataBuilder_ = null;
-        }
-        TreasureKeyData_ = null;
-        if (TreasureKeyDataBuilder_ != null) {
-          TreasureKeyDataBuilder_.dispose();
-          TreasureKeyDataBuilder_ = null;
-        }
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          AnchorPointMaterialNextUsableTimeList_ = java.util.Collections.emptyList();
-        } else {
-          AnchorPointMaterialNextUsableTimeList_ = null;
-          AnchorPointMaterialNextUsableTimeListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000008);
-        if (anchorPointListBuilder_ == null) {
-          anchorPointList_ = java.util.Collections.emptyList();
-        } else {
-          anchorPointList_ = null;
-          anchorPointListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000010);
-        backgroundActiveWidgetList_ = emptyIntList();
         if (slotListBuilder_ == null) {
           slotList_ = java.util.Collections.emptyList();
         } else {
           slotList_ = null;
           slotListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000040);
-        MaterialIdList_ = emptyIntList();
-        SorushWidgetData_ = null;
-        if (SorushWidgetDataBuilder_ != null) {
-          SorushWidgetDataBuilder_.dispose();
-          SorushWidgetDataBuilder_ = null;
+        bitField0_ = (bitField0_ & ~0x00000002);
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          oneoffGatherPointDetectorDataList_ = java.util.Collections.emptyList();
+        } else {
+          oneoffGatherPointDetectorDataList_ = null;
+          oneoffGatherPointDetectorDataListBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000004);
         skyCrystalDetectorData_ = null;
         if (skyCrystalDetectorDataBuilder_ != null) {
           skyCrystalDetectorDataBuilder_.dispose();
           skyCrystalDetectorDataBuilder_ = null;
+        }
+        backgroundActiveWidgetList_ = emptyIntList();
+        if (anchorPointListBuilder_ == null) {
+          anchorPointList_ = java.util.Collections.emptyList();
+        } else {
+          anchorPointList_ = null;
+          anchorPointListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000020);
+        if (coolDownGroupDataListBuilder_ == null) {
+          coolDownGroupDataList_ = java.util.Collections.emptyList();
+        } else {
+          coolDownGroupDataList_ = null;
+          coolDownGroupDataListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000040);
+        lunchBoxData_ = null;
+        if (lunchBoxDataBuilder_ != null) {
+          lunchBoxDataBuilder_.dispose();
+          lunchBoxDataBuilder_ = null;
         }
         weatherWizardData_ = null;
         if (weatherWizardDataBuilder_ != null) {
@@ -1530,34 +1532,40 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           clientCollectorDataList_ = null;
           clientCollectorDataListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000800);
+        bitField0_ = (bitField0_ & ~0x00000200);
         if (normalCoolDownDataListBuilder_ == null) {
           normalCoolDownDataList_ = java.util.Collections.emptyList();
         } else {
           normalCoolDownDataList_ = null;
           normalCoolDownDataListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00001000);
-        if (coolDownGroupDataListBuilder_ == null) {
-          coolDownGroupDataList_ = java.util.Collections.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          AnchorPointMaterialNextUsableTimeList_ = java.util.Collections.emptyList();
         } else {
-          coolDownGroupDataList_ = null;
-          coolDownGroupDataListBuilder_.clear();
+          AnchorPointMaterialNextUsableTimeList_ = null;
+          AnchorPointMaterialNextUsableTimeListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00002000);
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          oneoffGatherPointDetectorDataList_ = java.util.Collections.emptyList();
-        } else {
-          oneoffGatherPointDetectorDataList_ = null;
-          oneoffGatherPointDetectorDataListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00000800);
+        CurrentSlotNum_ = 0;
         WispCageData_ = null;
         if (WispCageDataBuilder_ != null) {
           WispCageDataBuilder_.dispose();
           WispCageDataBuilder_ = null;
         }
-        CurrentSlotNum_ = 0;
+        if (WidgetSettingListBuilder_ == null) {
+          WidgetSettingList_ = java.util.Collections.emptyList();
+        } else {
+          WidgetSettingList_ = null;
+          WidgetSettingListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00004000);
+        MaterialIdList_ = emptyIntList();
+        TreasureKeyData_ = null;
+        if (TreasureKeyDataBuilder_ != null) {
+          TreasureKeyDataBuilder_.dispose();
+          TreasureKeyDataBuilder_ = null;
+        }
         return this;
       }
 
@@ -1591,129 +1599,129 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AllWidgetDataNotifyOuterClass.AllWidgetDataNotify result) {
-        if (WidgetSettingListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            WidgetSettingList_ = java.util.Collections.unmodifiableList(WidgetSettingList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.WidgetSettingList_ = WidgetSettingList_;
-        } else {
-          result.WidgetSettingList_ = WidgetSettingListBuilder_.build();
-        }
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
-            AnchorPointMaterialNextUsableTimeList_ = java.util.Collections.unmodifiableList(AnchorPointMaterialNextUsableTimeList_);
-            bitField0_ = (bitField0_ & ~0x00000008);
-          }
-          result.AnchorPointMaterialNextUsableTimeList_ = AnchorPointMaterialNextUsableTimeList_;
-        } else {
-          result.AnchorPointMaterialNextUsableTimeList_ = AnchorPointMaterialNextUsableTimeListBuilder_.build();
-        }
-        if (anchorPointListBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
-            anchorPointList_ = java.util.Collections.unmodifiableList(anchorPointList_);
-            bitField0_ = (bitField0_ & ~0x00000010);
-          }
-          result.anchorPointList_ = anchorPointList_;
-        } else {
-          result.anchorPointList_ = anchorPointListBuilder_.build();
-        }
         if (slotListBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             slotList_ = java.util.Collections.unmodifiableList(slotList_);
-            bitField0_ = (bitField0_ & ~0x00000040);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.slotList_ = slotList_;
         } else {
           result.slotList_ = slotListBuilder_.build();
         }
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            oneoffGatherPointDetectorDataList_ = java.util.Collections.unmodifiableList(oneoffGatherPointDetectorDataList_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.oneoffGatherPointDetectorDataList_ = oneoffGatherPointDetectorDataList_;
+        } else {
+          result.oneoffGatherPointDetectorDataList_ = oneoffGatherPointDetectorDataListBuilder_.build();
+        }
+        if (anchorPointListBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0)) {
+            anchorPointList_ = java.util.Collections.unmodifiableList(anchorPointList_);
+            bitField0_ = (bitField0_ & ~0x00000020);
+          }
+          result.anchorPointList_ = anchorPointList_;
+        } else {
+          result.anchorPointList_ = anchorPointListBuilder_.build();
+        }
+        if (coolDownGroupDataListBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            coolDownGroupDataList_ = java.util.Collections.unmodifiableList(coolDownGroupDataList_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.coolDownGroupDataList_ = coolDownGroupDataList_;
+        } else {
+          result.coolDownGroupDataList_ = coolDownGroupDataListBuilder_.build();
+        }
         if (clientCollectorDataListBuilder_ == null) {
-          if (((bitField0_ & 0x00000800) != 0)) {
+          if (((bitField0_ & 0x00000200) != 0)) {
             clientCollectorDataList_ = java.util.Collections.unmodifiableList(clientCollectorDataList_);
-            bitField0_ = (bitField0_ & ~0x00000800);
+            bitField0_ = (bitField0_ & ~0x00000200);
           }
           result.clientCollectorDataList_ = clientCollectorDataList_;
         } else {
           result.clientCollectorDataList_ = clientCollectorDataListBuilder_.build();
         }
         if (normalCoolDownDataListBuilder_ == null) {
-          if (((bitField0_ & 0x00001000) != 0)) {
+          if (((bitField0_ & 0x00000400) != 0)) {
             normalCoolDownDataList_ = java.util.Collections.unmodifiableList(normalCoolDownDataList_);
-            bitField0_ = (bitField0_ & ~0x00001000);
+            bitField0_ = (bitField0_ & ~0x00000400);
           }
           result.normalCoolDownDataList_ = normalCoolDownDataList_;
         } else {
           result.normalCoolDownDataList_ = normalCoolDownDataListBuilder_.build();
         }
-        if (coolDownGroupDataListBuilder_ == null) {
-          if (((bitField0_ & 0x00002000) != 0)) {
-            coolDownGroupDataList_ = java.util.Collections.unmodifiableList(coolDownGroupDataList_);
-            bitField0_ = (bitField0_ & ~0x00002000);
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          if (((bitField0_ & 0x00000800) != 0)) {
+            AnchorPointMaterialNextUsableTimeList_ = java.util.Collections.unmodifiableList(AnchorPointMaterialNextUsableTimeList_);
+            bitField0_ = (bitField0_ & ~0x00000800);
           }
-          result.coolDownGroupDataList_ = coolDownGroupDataList_;
+          result.AnchorPointMaterialNextUsableTimeList_ = AnchorPointMaterialNextUsableTimeList_;
         } else {
-          result.coolDownGroupDataList_ = coolDownGroupDataListBuilder_.build();
+          result.AnchorPointMaterialNextUsableTimeList_ = AnchorPointMaterialNextUsableTimeListBuilder_.build();
         }
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+        if (WidgetSettingListBuilder_ == null) {
           if (((bitField0_ & 0x00004000) != 0)) {
-            oneoffGatherPointDetectorDataList_ = java.util.Collections.unmodifiableList(oneoffGatherPointDetectorDataList_);
+            WidgetSettingList_ = java.util.Collections.unmodifiableList(WidgetSettingList_);
             bitField0_ = (bitField0_ & ~0x00004000);
           }
-          result.oneoffGatherPointDetectorDataList_ = oneoffGatherPointDetectorDataList_;
+          result.WidgetSettingList_ = WidgetSettingList_;
         } else {
-          result.oneoffGatherPointDetectorDataList_ = oneoffGatherPointDetectorDataListBuilder_.build();
+          result.WidgetSettingList_ = WidgetSettingListBuilder_.build();
         }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.AllWidgetDataNotifyOuterClass.AllWidgetDataNotify result) {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lunchBoxData_ = lunchBoxDataBuilder_ == null
-              ? lunchBoxData_
-              : lunchBoxDataBuilder_.build();
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.SorushWidgetData_ = SorushWidgetDataBuilder_ == null
+              ? SorushWidgetData_
+              : SorushWidgetDataBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.TreasureKeyData_ = TreasureKeyDataBuilder_ == null
-              ? TreasureKeyData_
-              : TreasureKeyDataBuilder_.build();
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.skyCrystalDetectorData_ = skyCrystalDetectorDataBuilder_ == null
+              ? skyCrystalDetectorData_
+              : skyCrystalDetectorDataBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           backgroundActiveWidgetList_.makeImmutable();
           result.backgroundActiveWidgetList_ = backgroundActiveWidgetList_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          MaterialIdList_.makeImmutable();
-          result.MaterialIdList_ = MaterialIdList_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.SorushWidgetData_ = SorushWidgetDataBuilder_ == null
-              ? SorushWidgetData_
-              : SorushWidgetDataBuilder_.build();
+          result.lunchBoxData_ = lunchBoxDataBuilder_ == null
+              ? lunchBoxData_
+              : lunchBoxDataBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.skyCrystalDetectorData_ = skyCrystalDetectorDataBuilder_ == null
-              ? skyCrystalDetectorData_
-              : skyCrystalDetectorDataBuilder_.build();
-          to_bitField0_ |= 0x00000008;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.weatherWizardData_ = weatherWizardDataBuilder_ == null
               ? weatherWizardData_
               : weatherWizardDataBuilder_.build();
-          to_bitField0_ |= 0x00000010;
+          to_bitField0_ |= 0x00000008;
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.CurrentSlotNum_ = CurrentSlotNum_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.WispCageData_ = WispCageDataBuilder_ == null
               ? WispCageData_
               : WispCageDataBuilder_.build();
-          to_bitField0_ |= 0x00000020;
+          to_bitField0_ |= 0x00000010;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          MaterialIdList_.makeImmutable();
+          result.MaterialIdList_ = MaterialIdList_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.CurrentSlotNum_ = CurrentSlotNum_;
+          result.TreasureKeyData_ = TreasureKeyDataBuilder_ == null
+              ? TreasureKeyData_
+              : TreasureKeyDataBuilder_.build();
+          to_bitField0_ |= 0x00000020;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1730,106 +1738,14 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AllWidgetDataNotifyOuterClass.AllWidgetDataNotify other) {
         if (other == emu.grasscutter.net.proto.AllWidgetDataNotifyOuterClass.AllWidgetDataNotify.getDefaultInstance()) return this;
-        if (WidgetSettingListBuilder_ == null) {
-          if (!other.WidgetSettingList_.isEmpty()) {
-            if (WidgetSettingList_.isEmpty()) {
-              WidgetSettingList_ = other.WidgetSettingList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureWidgetSettingListIsMutable();
-              WidgetSettingList_.addAll(other.WidgetSettingList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.WidgetSettingList_.isEmpty()) {
-            if (WidgetSettingListBuilder_.isEmpty()) {
-              WidgetSettingListBuilder_.dispose();
-              WidgetSettingListBuilder_ = null;
-              WidgetSettingList_ = other.WidgetSettingList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              WidgetSettingListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetWidgetSettingListFieldBuilder() : null;
-            } else {
-              WidgetSettingListBuilder_.addAllMessages(other.WidgetSettingList_);
-            }
-          }
-        }
-        if (other.hasLunchBoxData()) {
-          mergeLunchBoxData(other.getLunchBoxData());
-        }
-        if (other.hasTreasureKeyData()) {
-          mergeTreasureKeyData(other.getTreasureKeyData());
-        }
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          if (!other.AnchorPointMaterialNextUsableTimeList_.isEmpty()) {
-            if (AnchorPointMaterialNextUsableTimeList_.isEmpty()) {
-              AnchorPointMaterialNextUsableTimeList_ = other.AnchorPointMaterialNextUsableTimeList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
-            } else {
-              ensureAnchorPointMaterialNextUsableTimeListIsMutable();
-              AnchorPointMaterialNextUsableTimeList_.addAll(other.AnchorPointMaterialNextUsableTimeList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.AnchorPointMaterialNextUsableTimeList_.isEmpty()) {
-            if (AnchorPointMaterialNextUsableTimeListBuilder_.isEmpty()) {
-              AnchorPointMaterialNextUsableTimeListBuilder_.dispose();
-              AnchorPointMaterialNextUsableTimeListBuilder_ = null;
-              AnchorPointMaterialNextUsableTimeList_ = other.AnchorPointMaterialNextUsableTimeList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
-              AnchorPointMaterialNextUsableTimeListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder() : null;
-            } else {
-              AnchorPointMaterialNextUsableTimeListBuilder_.addAllMessages(other.AnchorPointMaterialNextUsableTimeList_);
-            }
-          }
-        }
-        if (anchorPointListBuilder_ == null) {
-          if (!other.anchorPointList_.isEmpty()) {
-            if (anchorPointList_.isEmpty()) {
-              anchorPointList_ = other.anchorPointList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
-            } else {
-              ensureAnchorPointListIsMutable();
-              anchorPointList_.addAll(other.anchorPointList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.anchorPointList_.isEmpty()) {
-            if (anchorPointListBuilder_.isEmpty()) {
-              anchorPointListBuilder_.dispose();
-              anchorPointListBuilder_ = null;
-              anchorPointList_ = other.anchorPointList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
-              anchorPointListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetAnchorPointListFieldBuilder() : null;
-            } else {
-              anchorPointListBuilder_.addAllMessages(other.anchorPointList_);
-            }
-          }
-        }
-        if (!other.backgroundActiveWidgetList_.isEmpty()) {
-          if (backgroundActiveWidgetList_.isEmpty()) {
-            backgroundActiveWidgetList_ = other.backgroundActiveWidgetList_;
-            backgroundActiveWidgetList_.makeImmutable();
-            bitField0_ |= 0x00000020;
-          } else {
-            ensureBackgroundActiveWidgetListIsMutable();
-            backgroundActiveWidgetList_.addAll(other.backgroundActiveWidgetList_);
-          }
-          onChanged();
+        if (other.hasSorushWidgetData()) {
+          mergeSorushWidgetData(other.getSorushWidgetData());
         }
         if (slotListBuilder_ == null) {
           if (!other.slotList_.isEmpty()) {
             if (slotList_.isEmpty()) {
               slotList_ = other.slotList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureSlotListIsMutable();
               slotList_.addAll(other.slotList_);
@@ -1842,7 +1758,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
               slotListBuilder_.dispose();
               slotListBuilder_ = null;
               slotList_ = other.slotList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
+              bitField0_ = (bitField0_ & ~0x00000002);
               slotListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetSlotListFieldBuilder() : null;
@@ -1851,109 +1767,11 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
             }
           }
         }
-        if (!other.MaterialIdList_.isEmpty()) {
-          if (MaterialIdList_.isEmpty()) {
-            MaterialIdList_ = other.MaterialIdList_;
-            MaterialIdList_.makeImmutable();
-            bitField0_ |= 0x00000080;
-          } else {
-            ensureMaterialIdListIsMutable();
-            MaterialIdList_.addAll(other.MaterialIdList_);
-          }
-          onChanged();
-        }
-        if (other.hasSorushWidgetData()) {
-          mergeSorushWidgetData(other.getSorushWidgetData());
-        }
-        if (other.hasSkyCrystalDetectorData()) {
-          mergeSkyCrystalDetectorData(other.getSkyCrystalDetectorData());
-        }
-        if (other.hasWeatherWizardData()) {
-          mergeWeatherWizardData(other.getWeatherWizardData());
-        }
-        if (clientCollectorDataListBuilder_ == null) {
-          if (!other.clientCollectorDataList_.isEmpty()) {
-            if (clientCollectorDataList_.isEmpty()) {
-              clientCollectorDataList_ = other.clientCollectorDataList_;
-              bitField0_ = (bitField0_ & ~0x00000800);
-            } else {
-              ensureClientCollectorDataListIsMutable();
-              clientCollectorDataList_.addAll(other.clientCollectorDataList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.clientCollectorDataList_.isEmpty()) {
-            if (clientCollectorDataListBuilder_.isEmpty()) {
-              clientCollectorDataListBuilder_.dispose();
-              clientCollectorDataListBuilder_ = null;
-              clientCollectorDataList_ = other.clientCollectorDataList_;
-              bitField0_ = (bitField0_ & ~0x00000800);
-              clientCollectorDataListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetClientCollectorDataListFieldBuilder() : null;
-            } else {
-              clientCollectorDataListBuilder_.addAllMessages(other.clientCollectorDataList_);
-            }
-          }
-        }
-        if (normalCoolDownDataListBuilder_ == null) {
-          if (!other.normalCoolDownDataList_.isEmpty()) {
-            if (normalCoolDownDataList_.isEmpty()) {
-              normalCoolDownDataList_ = other.normalCoolDownDataList_;
-              bitField0_ = (bitField0_ & ~0x00001000);
-            } else {
-              ensureNormalCoolDownDataListIsMutable();
-              normalCoolDownDataList_.addAll(other.normalCoolDownDataList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.normalCoolDownDataList_.isEmpty()) {
-            if (normalCoolDownDataListBuilder_.isEmpty()) {
-              normalCoolDownDataListBuilder_.dispose();
-              normalCoolDownDataListBuilder_ = null;
-              normalCoolDownDataList_ = other.normalCoolDownDataList_;
-              bitField0_ = (bitField0_ & ~0x00001000);
-              normalCoolDownDataListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetNormalCoolDownDataListFieldBuilder() : null;
-            } else {
-              normalCoolDownDataListBuilder_.addAllMessages(other.normalCoolDownDataList_);
-            }
-          }
-        }
-        if (coolDownGroupDataListBuilder_ == null) {
-          if (!other.coolDownGroupDataList_.isEmpty()) {
-            if (coolDownGroupDataList_.isEmpty()) {
-              coolDownGroupDataList_ = other.coolDownGroupDataList_;
-              bitField0_ = (bitField0_ & ~0x00002000);
-            } else {
-              ensureCoolDownGroupDataListIsMutable();
-              coolDownGroupDataList_.addAll(other.coolDownGroupDataList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.coolDownGroupDataList_.isEmpty()) {
-            if (coolDownGroupDataListBuilder_.isEmpty()) {
-              coolDownGroupDataListBuilder_.dispose();
-              coolDownGroupDataListBuilder_ = null;
-              coolDownGroupDataList_ = other.coolDownGroupDataList_;
-              bitField0_ = (bitField0_ & ~0x00002000);
-              coolDownGroupDataListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetCoolDownGroupDataListFieldBuilder() : null;
-            } else {
-              coolDownGroupDataListBuilder_.addAllMessages(other.coolDownGroupDataList_);
-            }
-          }
-        }
         if (oneoffGatherPointDetectorDataListBuilder_ == null) {
           if (!other.oneoffGatherPointDetectorDataList_.isEmpty()) {
             if (oneoffGatherPointDetectorDataList_.isEmpty()) {
               oneoffGatherPointDetectorDataList_ = other.oneoffGatherPointDetectorDataList_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureOneoffGatherPointDetectorDataListIsMutable();
               oneoffGatherPointDetectorDataList_.addAll(other.oneoffGatherPointDetectorDataList_);
@@ -1966,7 +1784,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
               oneoffGatherPointDetectorDataListBuilder_.dispose();
               oneoffGatherPointDetectorDataListBuilder_ = null;
               oneoffGatherPointDetectorDataList_ = other.oneoffGatherPointDetectorDataList_;
-              bitField0_ = (bitField0_ & ~0x00004000);
+              bitField0_ = (bitField0_ & ~0x00000004);
               oneoffGatherPointDetectorDataListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetOneoffGatherPointDetectorDataListFieldBuilder() : null;
@@ -1975,11 +1793,201 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
             }
           }
         }
-        if (other.hasWispCageData()) {
-          mergeWispCageData(other.getWispCageData());
+        if (other.hasSkyCrystalDetectorData()) {
+          mergeSkyCrystalDetectorData(other.getSkyCrystalDetectorData());
+        }
+        if (!other.backgroundActiveWidgetList_.isEmpty()) {
+          if (backgroundActiveWidgetList_.isEmpty()) {
+            backgroundActiveWidgetList_ = other.backgroundActiveWidgetList_;
+            backgroundActiveWidgetList_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureBackgroundActiveWidgetListIsMutable();
+            backgroundActiveWidgetList_.addAll(other.backgroundActiveWidgetList_);
+          }
+          onChanged();
+        }
+        if (anchorPointListBuilder_ == null) {
+          if (!other.anchorPointList_.isEmpty()) {
+            if (anchorPointList_.isEmpty()) {
+              anchorPointList_ = other.anchorPointList_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+            } else {
+              ensureAnchorPointListIsMutable();
+              anchorPointList_.addAll(other.anchorPointList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.anchorPointList_.isEmpty()) {
+            if (anchorPointListBuilder_.isEmpty()) {
+              anchorPointListBuilder_.dispose();
+              anchorPointListBuilder_ = null;
+              anchorPointList_ = other.anchorPointList_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+              anchorPointListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetAnchorPointListFieldBuilder() : null;
+            } else {
+              anchorPointListBuilder_.addAllMessages(other.anchorPointList_);
+            }
+          }
+        }
+        if (coolDownGroupDataListBuilder_ == null) {
+          if (!other.coolDownGroupDataList_.isEmpty()) {
+            if (coolDownGroupDataList_.isEmpty()) {
+              coolDownGroupDataList_ = other.coolDownGroupDataList_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensureCoolDownGroupDataListIsMutable();
+              coolDownGroupDataList_.addAll(other.coolDownGroupDataList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.coolDownGroupDataList_.isEmpty()) {
+            if (coolDownGroupDataListBuilder_.isEmpty()) {
+              coolDownGroupDataListBuilder_.dispose();
+              coolDownGroupDataListBuilder_ = null;
+              coolDownGroupDataList_ = other.coolDownGroupDataList_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              coolDownGroupDataListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetCoolDownGroupDataListFieldBuilder() : null;
+            } else {
+              coolDownGroupDataListBuilder_.addAllMessages(other.coolDownGroupDataList_);
+            }
+          }
+        }
+        if (other.hasLunchBoxData()) {
+          mergeLunchBoxData(other.getLunchBoxData());
+        }
+        if (other.hasWeatherWizardData()) {
+          mergeWeatherWizardData(other.getWeatherWizardData());
+        }
+        if (clientCollectorDataListBuilder_ == null) {
+          if (!other.clientCollectorDataList_.isEmpty()) {
+            if (clientCollectorDataList_.isEmpty()) {
+              clientCollectorDataList_ = other.clientCollectorDataList_;
+              bitField0_ = (bitField0_ & ~0x00000200);
+            } else {
+              ensureClientCollectorDataListIsMutable();
+              clientCollectorDataList_.addAll(other.clientCollectorDataList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.clientCollectorDataList_.isEmpty()) {
+            if (clientCollectorDataListBuilder_.isEmpty()) {
+              clientCollectorDataListBuilder_.dispose();
+              clientCollectorDataListBuilder_ = null;
+              clientCollectorDataList_ = other.clientCollectorDataList_;
+              bitField0_ = (bitField0_ & ~0x00000200);
+              clientCollectorDataListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetClientCollectorDataListFieldBuilder() : null;
+            } else {
+              clientCollectorDataListBuilder_.addAllMessages(other.clientCollectorDataList_);
+            }
+          }
+        }
+        if (normalCoolDownDataListBuilder_ == null) {
+          if (!other.normalCoolDownDataList_.isEmpty()) {
+            if (normalCoolDownDataList_.isEmpty()) {
+              normalCoolDownDataList_ = other.normalCoolDownDataList_;
+              bitField0_ = (bitField0_ & ~0x00000400);
+            } else {
+              ensureNormalCoolDownDataListIsMutable();
+              normalCoolDownDataList_.addAll(other.normalCoolDownDataList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.normalCoolDownDataList_.isEmpty()) {
+            if (normalCoolDownDataListBuilder_.isEmpty()) {
+              normalCoolDownDataListBuilder_.dispose();
+              normalCoolDownDataListBuilder_ = null;
+              normalCoolDownDataList_ = other.normalCoolDownDataList_;
+              bitField0_ = (bitField0_ & ~0x00000400);
+              normalCoolDownDataListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetNormalCoolDownDataListFieldBuilder() : null;
+            } else {
+              normalCoolDownDataListBuilder_.addAllMessages(other.normalCoolDownDataList_);
+            }
+          }
+        }
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          if (!other.AnchorPointMaterialNextUsableTimeList_.isEmpty()) {
+            if (AnchorPointMaterialNextUsableTimeList_.isEmpty()) {
+              AnchorPointMaterialNextUsableTimeList_ = other.AnchorPointMaterialNextUsableTimeList_;
+              bitField0_ = (bitField0_ & ~0x00000800);
+            } else {
+              ensureAnchorPointMaterialNextUsableTimeListIsMutable();
+              AnchorPointMaterialNextUsableTimeList_.addAll(other.AnchorPointMaterialNextUsableTimeList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.AnchorPointMaterialNextUsableTimeList_.isEmpty()) {
+            if (AnchorPointMaterialNextUsableTimeListBuilder_.isEmpty()) {
+              AnchorPointMaterialNextUsableTimeListBuilder_.dispose();
+              AnchorPointMaterialNextUsableTimeListBuilder_ = null;
+              AnchorPointMaterialNextUsableTimeList_ = other.AnchorPointMaterialNextUsableTimeList_;
+              bitField0_ = (bitField0_ & ~0x00000800);
+              AnchorPointMaterialNextUsableTimeListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder() : null;
+            } else {
+              AnchorPointMaterialNextUsableTimeListBuilder_.addAllMessages(other.AnchorPointMaterialNextUsableTimeList_);
+            }
+          }
         }
         if (other.getCurrentSlotNum() != 0) {
           setCurrentSlotNum(other.getCurrentSlotNum());
+        }
+        if (other.hasWispCageData()) {
+          mergeWispCageData(other.getWispCageData());
+        }
+        if (WidgetSettingListBuilder_ == null) {
+          if (!other.WidgetSettingList_.isEmpty()) {
+            if (WidgetSettingList_.isEmpty()) {
+              WidgetSettingList_ = other.WidgetSettingList_;
+              bitField0_ = (bitField0_ & ~0x00004000);
+            } else {
+              ensureWidgetSettingListIsMutable();
+              WidgetSettingList_.addAll(other.WidgetSettingList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.WidgetSettingList_.isEmpty()) {
+            if (WidgetSettingListBuilder_.isEmpty()) {
+              WidgetSettingListBuilder_.dispose();
+              WidgetSettingListBuilder_ = null;
+              WidgetSettingList_ = other.WidgetSettingList_;
+              bitField0_ = (bitField0_ & ~0x00004000);
+              WidgetSettingListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetWidgetSettingListFieldBuilder() : null;
+            } else {
+              WidgetSettingListBuilder_.addAllMessages(other.WidgetSettingList_);
+            }
+          }
+        }
+        if (!other.MaterialIdList_.isEmpty()) {
+          if (MaterialIdList_.isEmpty()) {
+            MaterialIdList_ = other.MaterialIdList_;
+            MaterialIdList_.makeImmutable();
+            bitField0_ |= 0x00008000;
+          } else {
+            ensureMaterialIdListIsMutable();
+            MaterialIdList_.addAll(other.MaterialIdList_);
+          }
+          onChanged();
+        }
+        if (other.hasTreasureKeyData()) {
+          mergeTreasureKeyData(other.getTreasureKeyData());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -2005,19 +2013,13 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 18: {
-                emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.parser(),
-                        extensionRegistry);
-                if (clientCollectorDataListBuilder_ == null) {
-                  ensureClientCollectorDataListIsMutable();
-                  clientCollectorDataList_.add(m);
-                } else {
-                  clientCollectorDataListBuilder_.addMessage(m);
-                }
+              case 10: {
+                input.readMessage(
+                    internalGetSorushWidgetDataFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 18
+              } // case 10
               case 26: {
                 emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData m =
                     input.readMessage(
@@ -2031,34 +2033,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
                 }
                 break;
               } // case 26
-              case 42: {
-                input.readMessage(
-                    internalGetSkyCrystalDetectorDataFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 42
-              case 66: {
-                input.readMessage(
-                    internalGetSorushWidgetDataFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 66
-              case 74: {
-                emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.parser(),
-                        extensionRegistry);
-                if (coolDownGroupDataListBuilder_ == null) {
-                  ensureCoolDownGroupDataListIsMutable();
-                  coolDownGroupDataList_.add(m);
-                } else {
-                  coolDownGroupDataListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 74
-              case 82: {
+              case 34: {
                 emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.parser(),
@@ -2070,8 +2045,31 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
                   oneoffGatherPointDetectorDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 90: {
+              } // case 34
+              case 42: {
+                input.readMessage(
+                    internalGetSkyCrystalDetectorDataFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 42
+              case 56: {
+                int v = input.readUInt32();
+                ensureBackgroundActiveWidgetListIsMutable();
+                backgroundActiveWidgetList_.addInt(v);
+                break;
+              } // case 56
+              case 58: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureBackgroundActiveWidgetListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  backgroundActiveWidgetList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 58
+              case 66: {
                 emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.parser(),
@@ -2083,15 +2081,48 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
                   anchorPointListBuilder_.addMessage(m);
                 }
                 break;
+              } // case 66
+              case 82: {
+                emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.parser(),
+                        extensionRegistry);
+                if (coolDownGroupDataListBuilder_ == null) {
+                  ensureCoolDownGroupDataListIsMutable();
+                  coolDownGroupDataList_.add(m);
+                } else {
+                  coolDownGroupDataListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 82
+              case 90: {
+                input.readMessage(
+                    internalGetLunchBoxDataFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000080;
+                break;
               } // case 90
               case 98: {
                 input.readMessage(
                     internalGetWeatherWizardDataFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 98
-              case 106: {
+              case 114: {
+                emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.parser(),
+                        extensionRegistry);
+                if (clientCollectorDataListBuilder_ == null) {
+                  ensureClientCollectorDataListIsMutable();
+                  clientCollectorDataList_.add(m);
+                } else {
+                  clientCollectorDataListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 114
+              case 122: {
                 emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.parser(),
@@ -2103,56 +2134,8 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
                   normalCoolDownDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
-              case 112: {
-                int v = input.readUInt32();
-                ensureBackgroundActiveWidgetListIsMutable();
-                backgroundActiveWidgetList_.addInt(v);
-                break;
-              } // case 112
-              case 114: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureBackgroundActiveWidgetListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  backgroundActiveWidgetList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 114
-              case 122: {
-                input.readMessage(
-                    internalGetLunchBoxDataFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
               } // case 122
-              case 2720: {
-                CurrentSlotNum_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 2720
-              case 4426: {
-                input.readMessage(
-                    internalGetTreasureKeyDataFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 4426
-              case 4810: {
-                emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
-                        extensionRegistry);
-                if (WidgetSettingListBuilder_ == null) {
-                  ensureWidgetSettingListIsMutable();
-                  WidgetSettingList_.add(m);
-                } else {
-                  WidgetSettingListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 4810
-              case 5570: {
+              case 3010: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -2164,21 +2147,39 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
                   AnchorPointMaterialNextUsableTimeListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 5570
-              case 14714: {
+              } // case 3010
+              case 3264: {
+                CurrentSlotNum_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 3264
+              case 5314: {
                 input.readMessage(
                     internalGetWispCageDataFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00002000;
                 break;
-              } // case 14714
-              case 15448: {
+              } // case 5314
+              case 11626: {
+                emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
+                        extensionRegistry);
+                if (WidgetSettingListBuilder_ == null) {
+                  ensureWidgetSettingListIsMutable();
+                  WidgetSettingList_.add(m);
+                } else {
+                  WidgetSettingListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 11626
+              case 11664: {
                 int v = input.readUInt32();
                 ensureMaterialIdListIsMutable();
                 MaterialIdList_.addInt(v);
                 break;
-              } // case 15448
-              case 15450: {
+              } // case 11664
+              case 11666: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMaterialIdListIsMutable();
@@ -2187,7 +2188,14 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
                 }
                 input.popLimit(limit);
                 break;
-              } // case 15450
+              } // case 11666
+              case 14994: {
+                input.readMessage(
+                    internalGetTreasureKeyDataFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 14994
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -2205,1036 +2213,131 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> WidgetSettingList_ =
-        java.util.Collections.emptyList();
-      private void ensureWidgetSettingListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          WidgetSettingList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(WidgetSettingList_);
+      private emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData SorushWidgetData_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder> SorushWidgetDataBuilder_;
+      /**
+       * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
+       * @return Whether the sorushWidgetData field is set.
+       */
+      public boolean hasSorushWidgetData() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
+       * @return The sorushWidgetData.
+       */
+      public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData getSorushWidgetData() {
+        if (SorushWidgetDataBuilder_ == null) {
+          return SorushWidgetData_ == null ? emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance() : SorushWidgetData_;
+        } else {
+          return SorushWidgetDataBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
+       */
+      public Builder setSorushWidgetData(emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData value) {
+        if (SorushWidgetDataBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          SorushWidgetData_ = value;
+        } else {
+          SorushWidgetDataBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
+       */
+      public Builder setSorushWidgetData(
+          emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder builderForValue) {
+        if (SorushWidgetDataBuilder_ == null) {
+          SorushWidgetData_ = builderForValue.build();
+        } else {
+          SorushWidgetDataBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
+       */
+      public Builder mergeSorushWidgetData(emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData value) {
+        if (SorushWidgetDataBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            SorushWidgetData_ != null &&
+            SorushWidgetData_ != emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance()) {
+            getSorushWidgetDataBuilder().mergeFrom(value);
+          } else {
+            SorushWidgetData_ = value;
+          }
+        } else {
+          SorushWidgetDataBuilder_.mergeFrom(value);
+        }
+        if (SorushWidgetData_ != null) {
           bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> WidgetSettingListBuilder_;
-
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getWidgetSettingListList() {
-        if (WidgetSettingListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(WidgetSettingList_);
-        } else {
-          return WidgetSettingListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public int getWidgetSettingListCount() {
-        if (WidgetSettingListBuilder_ == null) {
-          return WidgetSettingList_.size();
-        } else {
-          return WidgetSettingListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getWidgetSettingList(int index) {
-        if (WidgetSettingListBuilder_ == null) {
-          return WidgetSettingList_.get(index);
-        } else {
-          return WidgetSettingListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public Builder setWidgetSettingList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (WidgetSettingListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureWidgetSettingListIsMutable();
-          WidgetSettingList_.set(index, value);
-          onChanged();
-        } else {
-          WidgetSettingListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public Builder setWidgetSettingList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (WidgetSettingListBuilder_ == null) {
-          ensureWidgetSettingListIsMutable();
-          WidgetSettingList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          WidgetSettingListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public Builder addWidgetSettingList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (WidgetSettingListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureWidgetSettingListIsMutable();
-          WidgetSettingList_.add(value);
-          onChanged();
-        } else {
-          WidgetSettingListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public Builder addWidgetSettingList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (WidgetSettingListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureWidgetSettingListIsMutable();
-          WidgetSettingList_.add(index, value);
-          onChanged();
-        } else {
-          WidgetSettingListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public Builder addWidgetSettingList(
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (WidgetSettingListBuilder_ == null) {
-          ensureWidgetSettingListIsMutable();
-          WidgetSettingList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          WidgetSettingListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public Builder addWidgetSettingList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (WidgetSettingListBuilder_ == null) {
-          ensureWidgetSettingListIsMutable();
-          WidgetSettingList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          WidgetSettingListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public Builder addAllWidgetSettingList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
-        if (WidgetSettingListBuilder_ == null) {
-          ensureWidgetSettingListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, WidgetSettingList_);
-          onChanged();
-        } else {
-          WidgetSettingListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public Builder clearWidgetSettingList() {
-        if (WidgetSettingListBuilder_ == null) {
-          WidgetSettingList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          WidgetSettingListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public Builder removeWidgetSettingList(int index) {
-        if (WidgetSettingListBuilder_ == null) {
-          ensureWidgetSettingListIsMutable();
-          WidgetSettingList_.remove(index);
-          onChanged();
-        } else {
-          WidgetSettingListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getWidgetSettingListBuilder(
-          int index) {
-        return internalGetWidgetSettingListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getWidgetSettingListOrBuilder(
-          int index) {
-        if (WidgetSettingListBuilder_ == null) {
-          return WidgetSettingList_.get(index);  } else {
-          return WidgetSettingListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-           getWidgetSettingListOrBuilderList() {
-        if (WidgetSettingListBuilder_ != null) {
-          return WidgetSettingListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(WidgetSettingList_);
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addWidgetSettingListBuilder() {
-        return internalGetWidgetSettingListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addWidgetSettingListBuilder(
-          int index) {
-        return internalGetWidgetSettingListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .Uint32Pair _widget_setting_list = 601;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
-           getWidgetSettingListBuilderList() {
-        return internalGetWidgetSettingListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-          internalGetWidgetSettingListFieldBuilder() {
-        if (WidgetSettingListBuilder_ == null) {
-          WidgetSettingListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
-                  WidgetSettingList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          WidgetSettingList_ = null;
-        }
-        return WidgetSettingListBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData lunchBoxData_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder> lunchBoxDataBuilder_;
-      /**
-       * <code>.LunchBoxData lunch_box_data = 15;</code>
-       * @return Whether the lunchBoxData field is set.
-       */
-      public boolean hasLunchBoxData() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.LunchBoxData lunch_box_data = 15;</code>
-       * @return The lunchBoxData.
-       */
-      public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData getLunchBoxData() {
-        if (lunchBoxDataBuilder_ == null) {
-          return lunchBoxData_ == null ? emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
-        } else {
-          return lunchBoxDataBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.LunchBoxData lunch_box_data = 15;</code>
-       */
-      public Builder setLunchBoxData(emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData value) {
-        if (lunchBoxDataBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          lunchBoxData_ = value;
-        } else {
-          lunchBoxDataBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.LunchBoxData lunch_box_data = 15;</code>
-       */
-      public Builder setLunchBoxData(
-          emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder builderForValue) {
-        if (lunchBoxDataBuilder_ == null) {
-          lunchBoxData_ = builderForValue.build();
-        } else {
-          lunchBoxDataBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.LunchBoxData lunch_box_data = 15;</code>
-       */
-      public Builder mergeLunchBoxData(emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData value) {
-        if (lunchBoxDataBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            lunchBoxData_ != null &&
-            lunchBoxData_ != emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance()) {
-            getLunchBoxDataBuilder().mergeFrom(value);
-          } else {
-            lunchBoxData_ = value;
-          }
-        } else {
-          lunchBoxDataBuilder_.mergeFrom(value);
-        }
-        if (lunchBoxData_ != null) {
-          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 15;</code>
+       * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
        */
-      public Builder clearLunchBoxData() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        lunchBoxData_ = null;
-        if (lunchBoxDataBuilder_ != null) {
-          lunchBoxDataBuilder_.dispose();
-          lunchBoxDataBuilder_ = null;
+      public Builder clearSorushWidgetData() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        SorushWidgetData_ = null;
+        if (SorushWidgetDataBuilder_ != null) {
+          SorushWidgetDataBuilder_.dispose();
+          SorushWidgetDataBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 15;</code>
+       * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
        */
-      public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder getLunchBoxDataBuilder() {
-        bitField0_ |= 0x00000002;
+      public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder getSorushWidgetDataBuilder() {
+        bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetLunchBoxDataFieldBuilder().getBuilder();
+        return internalGetSorushWidgetDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 15;</code>
+       * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
        */
-      public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder getLunchBoxDataOrBuilder() {
-        if (lunchBoxDataBuilder_ != null) {
-          return lunchBoxDataBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder getSorushWidgetDataOrBuilder() {
+        if (SorushWidgetDataBuilder_ != null) {
+          return SorushWidgetDataBuilder_.getMessageOrBuilder();
         } else {
-          return lunchBoxData_ == null ?
-              emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
+          return SorushWidgetData_ == null ?
+              emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance() : SorushWidgetData_;
         }
       }
       /**
-       * <code>.LunchBoxData lunch_box_data = 15;</code>
+       * <code>._SorushWidgetData _sorush_widget_data = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder> 
-          internalGetLunchBoxDataFieldBuilder() {
-        if (lunchBoxDataBuilder_ == null) {
-          lunchBoxDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder>(
-                  getLunchBoxData(),
+          emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder> 
+          internalGetSorushWidgetDataFieldBuilder() {
+        if (SorushWidgetDataBuilder_ == null) {
+          SorushWidgetDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder>(
+                  getSorushWidgetData(),
                   getParentForChildren(),
                   isClean());
-          lunchBoxData_ = null;
+          SorushWidgetData_ = null;
         }
-        return lunchBoxDataBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData TreasureKeyData_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder> TreasureKeyDataBuilder_;
-      /**
-       * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-       * @return Whether the treasureKeyData field is set.
-       */
-      public boolean hasTreasureKeyData() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-       * @return The treasureKeyData.
-       */
-      public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData getTreasureKeyData() {
-        if (TreasureKeyDataBuilder_ == null) {
-          return TreasureKeyData_ == null ? emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance() : TreasureKeyData_;
-        } else {
-          return TreasureKeyDataBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-       */
-      public Builder setTreasureKeyData(emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData value) {
-        if (TreasureKeyDataBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          TreasureKeyData_ = value;
-        } else {
-          TreasureKeyDataBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-       */
-      public Builder setTreasureKeyData(
-          emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder builderForValue) {
-        if (TreasureKeyDataBuilder_ == null) {
-          TreasureKeyData_ = builderForValue.build();
-        } else {
-          TreasureKeyDataBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-       */
-      public Builder mergeTreasureKeyData(emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData value) {
-        if (TreasureKeyDataBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            TreasureKeyData_ != null &&
-            TreasureKeyData_ != emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance()) {
-            getTreasureKeyDataBuilder().mergeFrom(value);
-          } else {
-            TreasureKeyData_ = value;
-          }
-        } else {
-          TreasureKeyDataBuilder_.mergeFrom(value);
-        }
-        if (TreasureKeyData_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-       */
-      public Builder clearTreasureKeyData() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        TreasureKeyData_ = null;
-        if (TreasureKeyDataBuilder_ != null) {
-          TreasureKeyDataBuilder_.dispose();
-          TreasureKeyDataBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-       */
-      public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder getTreasureKeyDataBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetTreasureKeyDataFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-       */
-      public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder getTreasureKeyDataOrBuilder() {
-        if (TreasureKeyDataBuilder_ != null) {
-          return TreasureKeyDataBuilder_.getMessageOrBuilder();
-        } else {
-          return TreasureKeyData_ == null ?
-              emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance() : TreasureKeyData_;
-        }
-      }
-      /**
-       * <code>._TreasureKeyData _treasure_key_data = 553;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder> 
-          internalGetTreasureKeyDataFieldBuilder() {
-        if (TreasureKeyDataBuilder_ == null) {
-          TreasureKeyDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder>(
-                  getTreasureKeyData(),
-                  getParentForChildren(),
-                  isClean());
-          TreasureKeyData_ = null;
-        }
-        return TreasureKeyDataBuilder_;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> AnchorPointMaterialNextUsableTimeList_ =
-        java.util.Collections.emptyList();
-      private void ensureAnchorPointMaterialNextUsableTimeListIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
-          AnchorPointMaterialNextUsableTimeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(AnchorPointMaterialNextUsableTimeList_);
-          bitField0_ |= 0x00000008;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> AnchorPointMaterialNextUsableTimeListBuilder_;
-
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getAnchorPointMaterialNextUsableTimeListList() {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(AnchorPointMaterialNextUsableTimeList_);
-        } else {
-          return AnchorPointMaterialNextUsableTimeListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public int getAnchorPointMaterialNextUsableTimeListCount() {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          return AnchorPointMaterialNextUsableTimeList_.size();
-        } else {
-          return AnchorPointMaterialNextUsableTimeListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getAnchorPointMaterialNextUsableTimeList(int index) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          return AnchorPointMaterialNextUsableTimeList_.get(index);
-        } else {
-          return AnchorPointMaterialNextUsableTimeListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public Builder setAnchorPointMaterialNextUsableTimeList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
-          AnchorPointMaterialNextUsableTimeList_.set(index, value);
-          onChanged();
-        } else {
-          AnchorPointMaterialNextUsableTimeListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public Builder setAnchorPointMaterialNextUsableTimeList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
-          AnchorPointMaterialNextUsableTimeList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          AnchorPointMaterialNextUsableTimeListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public Builder addAnchorPointMaterialNextUsableTimeList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
-          AnchorPointMaterialNextUsableTimeList_.add(value);
-          onChanged();
-        } else {
-          AnchorPointMaterialNextUsableTimeListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public Builder addAnchorPointMaterialNextUsableTimeList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
-          AnchorPointMaterialNextUsableTimeList_.add(index, value);
-          onChanged();
-        } else {
-          AnchorPointMaterialNextUsableTimeListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public Builder addAnchorPointMaterialNextUsableTimeList(
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
-          AnchorPointMaterialNextUsableTimeList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          AnchorPointMaterialNextUsableTimeListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public Builder addAnchorPointMaterialNextUsableTimeList(
-          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
-          AnchorPointMaterialNextUsableTimeList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          AnchorPointMaterialNextUsableTimeListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public Builder addAllAnchorPointMaterialNextUsableTimeList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, AnchorPointMaterialNextUsableTimeList_);
-          onChanged();
-        } else {
-          AnchorPointMaterialNextUsableTimeListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public Builder clearAnchorPointMaterialNextUsableTimeList() {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          AnchorPointMaterialNextUsableTimeList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
-          onChanged();
-        } else {
-          AnchorPointMaterialNextUsableTimeListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public Builder removeAnchorPointMaterialNextUsableTimeList(int index) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
-          AnchorPointMaterialNextUsableTimeList_.remove(index);
-          onChanged();
-        } else {
-          AnchorPointMaterialNextUsableTimeListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getAnchorPointMaterialNextUsableTimeListBuilder(
-          int index) {
-        return internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getAnchorPointMaterialNextUsableTimeListOrBuilder(
-          int index) {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          return AnchorPointMaterialNextUsableTimeList_.get(index);  } else {
-          return AnchorPointMaterialNextUsableTimeListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-           getAnchorPointMaterialNextUsableTimeListOrBuilderList() {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ != null) {
-          return AnchorPointMaterialNextUsableTimeListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(AnchorPointMaterialNextUsableTimeList_);
-        }
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addAnchorPointMaterialNextUsableTimeListBuilder() {
-        return internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addAnchorPointMaterialNextUsableTimeListBuilder(
-          int index) {
-        return internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 696;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
-           getAnchorPointMaterialNextUsableTimeListBuilderList() {
-        return internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
-          internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder() {
-        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
-          AnchorPointMaterialNextUsableTimeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
-                  AnchorPointMaterialNextUsableTimeList_,
-                  ((bitField0_ & 0x00000008) != 0),
-                  getParentForChildren(),
-                  isClean());
-          AnchorPointMaterialNextUsableTimeList_ = null;
-        }
-        return AnchorPointMaterialNextUsableTimeListBuilder_;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> anchorPointList_ =
-        java.util.Collections.emptyList();
-      private void ensureAnchorPointListIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
-          anchorPointList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData>(anchorPointList_);
-          bitField0_ |= 0x00000010;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> anchorPointListBuilder_;
-
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> getAnchorPointListList() {
-        if (anchorPointListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(anchorPointList_);
-        } else {
-          return anchorPointListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public int getAnchorPointListCount() {
-        if (anchorPointListBuilder_ == null) {
-          return anchorPointList_.size();
-        } else {
-          return anchorPointListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData getAnchorPointList(int index) {
-        if (anchorPointListBuilder_ == null) {
-          return anchorPointList_.get(index);
-        } else {
-          return anchorPointListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public Builder setAnchorPointList(
-          int index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData value) {
-        if (anchorPointListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAnchorPointListIsMutable();
-          anchorPointList_.set(index, value);
-          onChanged();
-        } else {
-          anchorPointListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public Builder setAnchorPointList(
-          int index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder builderForValue) {
-        if (anchorPointListBuilder_ == null) {
-          ensureAnchorPointListIsMutable();
-          anchorPointList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          anchorPointListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public Builder addAnchorPointList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData value) {
-        if (anchorPointListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAnchorPointListIsMutable();
-          anchorPointList_.add(value);
-          onChanged();
-        } else {
-          anchorPointListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public Builder addAnchorPointList(
-          int index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData value) {
-        if (anchorPointListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureAnchorPointListIsMutable();
-          anchorPointList_.add(index, value);
-          onChanged();
-        } else {
-          anchorPointListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public Builder addAnchorPointList(
-          emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder builderForValue) {
-        if (anchorPointListBuilder_ == null) {
-          ensureAnchorPointListIsMutable();
-          anchorPointList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          anchorPointListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public Builder addAnchorPointList(
-          int index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder builderForValue) {
-        if (anchorPointListBuilder_ == null) {
-          ensureAnchorPointListIsMutable();
-          anchorPointList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          anchorPointListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public Builder addAllAnchorPointList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> values) {
-        if (anchorPointListBuilder_ == null) {
-          ensureAnchorPointListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, anchorPointList_);
-          onChanged();
-        } else {
-          anchorPointListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public Builder clearAnchorPointList() {
-        if (anchorPointListBuilder_ == null) {
-          anchorPointList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
-          onChanged();
-        } else {
-          anchorPointListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public Builder removeAnchorPointList(int index) {
-        if (anchorPointListBuilder_ == null) {
-          ensureAnchorPointListIsMutable();
-          anchorPointList_.remove(index);
-          onChanged();
-        } else {
-          anchorPointListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder getAnchorPointListBuilder(
-          int index) {
-        return internalGetAnchorPointListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder getAnchorPointListOrBuilder(
-          int index) {
-        if (anchorPointListBuilder_ == null) {
-          return anchorPointList_.get(index);  } else {
-          return anchorPointListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> 
-           getAnchorPointListOrBuilderList() {
-        if (anchorPointListBuilder_ != null) {
-          return anchorPointListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(anchorPointList_);
-        }
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder addAnchorPointListBuilder() {
-        return internalGetAnchorPointListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder addAnchorPointListBuilder(
-          int index) {
-        return internalGetAnchorPointListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AnchorPointData anchor_point_list = 11;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder> 
-           getAnchorPointListBuilderList() {
-        return internalGetAnchorPointListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> 
-          internalGetAnchorPointListFieldBuilder() {
-        if (anchorPointListBuilder_ == null) {
-          anchorPointListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder>(
-                  anchorPointList_,
-                  ((bitField0_ & 0x00000010) != 0),
-                  getParentForChildren(),
-                  isClean());
-          anchorPointList_ = null;
-        }
-        return anchorPointListBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList backgroundActiveWidgetList_ = emptyIntList();
-      private void ensureBackgroundActiveWidgetListIsMutable() {
-        if (!backgroundActiveWidgetList_.isModifiable()) {
-          backgroundActiveWidgetList_ = makeMutableCopy(backgroundActiveWidgetList_);
-        }
-        bitField0_ |= 0x00000020;
-      }
-      /**
-       * <code>repeated uint32 background_active_widget_list = 14;</code>
-       * @return A list containing the backgroundActiveWidgetList.
-       */
-      public java.util.List<java.lang.Integer>
-          getBackgroundActiveWidgetListList() {
-        backgroundActiveWidgetList_.makeImmutable();
-        return backgroundActiveWidgetList_;
-      }
-      /**
-       * <code>repeated uint32 background_active_widget_list = 14;</code>
-       * @return The count of backgroundActiveWidgetList.
-       */
-      public int getBackgroundActiveWidgetListCount() {
-        return backgroundActiveWidgetList_.size();
-      }
-      /**
-       * <code>repeated uint32 background_active_widget_list = 14;</code>
-       * @param index The index of the element to return.
-       * @return The backgroundActiveWidgetList at the given index.
-       */
-      public int getBackgroundActiveWidgetList(int index) {
-        return backgroundActiveWidgetList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 background_active_widget_list = 14;</code>
-       * @param index The index to set the value at.
-       * @param value The backgroundActiveWidgetList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBackgroundActiveWidgetList(
-          int index, int value) {
-
-        ensureBackgroundActiveWidgetListIsMutable();
-        backgroundActiveWidgetList_.setInt(index, value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 background_active_widget_list = 14;</code>
-       * @param value The backgroundActiveWidgetList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addBackgroundActiveWidgetList(int value) {
-
-        ensureBackgroundActiveWidgetListIsMutable();
-        backgroundActiveWidgetList_.addInt(value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 background_active_widget_list = 14;</code>
-       * @param values The backgroundActiveWidgetList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllBackgroundActiveWidgetList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureBackgroundActiveWidgetListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, backgroundActiveWidgetList_);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 background_active_widget_list = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBackgroundActiveWidgetList() {
-        backgroundActiveWidgetList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
+        return SorushWidgetDataBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData> slotList_ =
         java.util.Collections.emptyList();
       private void ensureSlotListIsMutable() {
-        if (!((bitField0_ & 0x00000040) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           slotList_ = new java.util.ArrayList<emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData>(slotList_);
-          bitField0_ |= 0x00000040;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -3378,7 +2481,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       public Builder clearSlotList() {
         if (slotListBuilder_ == null) {
           slotList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000040);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           slotListBuilder_.clear();
@@ -3455,7 +2558,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           slotListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotData.Builder, emu.grasscutter.net.proto.WidgetSlotDataOuterClass.WidgetSlotDataOrBuilder>(
                   slotList_,
-                  ((bitField0_ & 0x00000040) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           slotList_ = null;
@@ -3463,207 +2566,238 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return slotListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList MaterialIdList_ = emptyIntList();
-      private void ensureMaterialIdListIsMutable() {
-        if (!MaterialIdList_.isModifiable()) {
-          MaterialIdList_ = makeMutableCopy(MaterialIdList_);
-        }
-        bitField0_ |= 0x00000080;
-      }
-      /**
-       * <code>repeated uint32 _material_id_list = 1931;</code>
-       * @return A list containing the materialIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getMaterialIdListList() {
-        MaterialIdList_.makeImmutable();
-        return MaterialIdList_;
-      }
-      /**
-       * <code>repeated uint32 _material_id_list = 1931;</code>
-       * @return The count of materialIdList.
-       */
-      public int getMaterialIdListCount() {
-        return MaterialIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 _material_id_list = 1931;</code>
-       * @param index The index of the element to return.
-       * @return The materialIdList at the given index.
-       */
-      public int getMaterialIdList(int index) {
-        return MaterialIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 _material_id_list = 1931;</code>
-       * @param index The index to set the value at.
-       * @param value The materialIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaterialIdList(
-          int index, int value) {
-
-        ensureMaterialIdListIsMutable();
-        MaterialIdList_.setInt(index, value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _material_id_list = 1931;</code>
-       * @param value The materialIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addMaterialIdList(int value) {
-
-        ensureMaterialIdListIsMutable();
-        MaterialIdList_.addInt(value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _material_id_list = 1931;</code>
-       * @param values The materialIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllMaterialIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMaterialIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, MaterialIdList_);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _material_id_list = 1931;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaterialIdList() {
-        MaterialIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
-        return this;
+      private java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> oneoffGatherPointDetectorDataList_ =
+        java.util.Collections.emptyList();
+      private void ensureOneoffGatherPointDetectorDataListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          oneoffGatherPointDetectorDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData>(oneoffGatherPointDetectorDataList_);
+          bitField0_ |= 0x00000004;
+         }
       }
 
-      private emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData SorushWidgetData_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder> SorushWidgetDataBuilder_;
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> oneoffGatherPointDetectorDataListBuilder_;
+
       /**
-       * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-       * @return Whether the sorushWidgetData field is set.
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
        */
-      public boolean hasSorushWidgetData() {
-        return ((bitField0_ & 0x00000100) != 0);
-      }
-      /**
-       * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-       * @return The sorushWidgetData.
-       */
-      public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData getSorushWidgetData() {
-        if (SorushWidgetDataBuilder_ == null) {
-          return SorushWidgetData_ == null ? emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance() : SorushWidgetData_;
+      public java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> getOneoffGatherPointDetectorDataListList() {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(oneoffGatherPointDetectorDataList_);
         } else {
-          return SorushWidgetDataBuilder_.getMessage();
+          return oneoffGatherPointDetectorDataListBuilder_.getMessageList();
         }
       }
       /**
-       * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
        */
-      public Builder setSorushWidgetData(emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData value) {
-        if (SorushWidgetDataBuilder_ == null) {
+      public int getOneoffGatherPointDetectorDataListCount() {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          return oneoffGatherPointDetectorDataList_.size();
+        } else {
+          return oneoffGatherPointDetectorDataListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData getOneoffGatherPointDetectorDataList(int index) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          return oneoffGatherPointDetectorDataList_.get(index);
+        } else {
+          return oneoffGatherPointDetectorDataListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public Builder setOneoffGatherPointDetectorDataList(
+          int index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData value) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          SorushWidgetData_ = value;
-        } else {
-          SorushWidgetDataBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-       */
-      public Builder setSorushWidgetData(
-          emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder builderForValue) {
-        if (SorushWidgetDataBuilder_ == null) {
-          SorushWidgetData_ = builderForValue.build();
-        } else {
-          SorushWidgetDataBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-       */
-      public Builder mergeSorushWidgetData(emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData value) {
-        if (SorushWidgetDataBuilder_ == null) {
-          if (((bitField0_ & 0x00000100) != 0) &&
-            SorushWidgetData_ != null &&
-            SorushWidgetData_ != emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance()) {
-            getSorushWidgetDataBuilder().mergeFrom(value);
-          } else {
-            SorushWidgetData_ = value;
-          }
-        } else {
-          SorushWidgetDataBuilder_.mergeFrom(value);
-        }
-        if (SorushWidgetData_ != null) {
-          bitField0_ |= 0x00000100;
+          ensureOneoffGatherPointDetectorDataListIsMutable();
+          oneoffGatherPointDetectorDataList_.set(index, value);
           onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-       */
-      public Builder clearSorushWidgetData() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        SorushWidgetData_ = null;
-        if (SorushWidgetDataBuilder_ != null) {
-          SorushWidgetDataBuilder_.dispose();
-          SorushWidgetDataBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-       */
-      public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder getSorushWidgetDataBuilder() {
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return internalGetSorushWidgetDataFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
-       */
-      public emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder getSorushWidgetDataOrBuilder() {
-        if (SorushWidgetDataBuilder_ != null) {
-          return SorushWidgetDataBuilder_.getMessageOrBuilder();
         } else {
-          return SorushWidgetData_ == null ?
-              emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.getDefaultInstance() : SorushWidgetData_;
+          oneoffGatherPointDetectorDataListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public Builder setOneoffGatherPointDetectorDataList(
+          int index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder builderForValue) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          ensureOneoffGatherPointDetectorDataListIsMutable();
+          oneoffGatherPointDetectorDataList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          oneoffGatherPointDetectorDataListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public Builder addOneoffGatherPointDetectorDataList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData value) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureOneoffGatherPointDetectorDataListIsMutable();
+          oneoffGatherPointDetectorDataList_.add(value);
+          onChanged();
+        } else {
+          oneoffGatherPointDetectorDataListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public Builder addOneoffGatherPointDetectorDataList(
+          int index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData value) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureOneoffGatherPointDetectorDataListIsMutable();
+          oneoffGatherPointDetectorDataList_.add(index, value);
+          onChanged();
+        } else {
+          oneoffGatherPointDetectorDataListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public Builder addOneoffGatherPointDetectorDataList(
+          emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder builderForValue) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          ensureOneoffGatherPointDetectorDataListIsMutable();
+          oneoffGatherPointDetectorDataList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          oneoffGatherPointDetectorDataListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public Builder addOneoffGatherPointDetectorDataList(
+          int index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder builderForValue) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          ensureOneoffGatherPointDetectorDataListIsMutable();
+          oneoffGatherPointDetectorDataList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          oneoffGatherPointDetectorDataListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public Builder addAllOneoffGatherPointDetectorDataList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> values) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          ensureOneoffGatherPointDetectorDataListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, oneoffGatherPointDetectorDataList_);
+          onChanged();
+        } else {
+          oneoffGatherPointDetectorDataListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public Builder clearOneoffGatherPointDetectorDataList() {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          oneoffGatherPointDetectorDataList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          oneoffGatherPointDetectorDataListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public Builder removeOneoffGatherPointDetectorDataList(int index) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          ensureOneoffGatherPointDetectorDataListIsMutable();
+          oneoffGatherPointDetectorDataList_.remove(index);
+          onChanged();
+        } else {
+          oneoffGatherPointDetectorDataListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder getOneoffGatherPointDetectorDataListBuilder(
+          int index) {
+        return internalGetOneoffGatherPointDetectorDataListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder getOneoffGatherPointDetectorDataListOrBuilder(
+          int index) {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          return oneoffGatherPointDetectorDataList_.get(index);  } else {
+          return oneoffGatherPointDetectorDataListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>._SorushWidgetData _sorush_widget_data = 8;</code>
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
        */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder> 
-          internalGetSorushWidgetDataFieldBuilder() {
-        if (SorushWidgetDataBuilder_ == null) {
-          SorushWidgetDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetData.Builder, emu.grasscutter.net.proto.SorushWidgetData._SorushWidgetDataOrBuilder>(
-                  getSorushWidgetData(),
+      public java.util.List<? extends emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> 
+           getOneoffGatherPointDetectorDataListOrBuilderList() {
+        if (oneoffGatherPointDetectorDataListBuilder_ != null) {
+          return oneoffGatherPointDetectorDataListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(oneoffGatherPointDetectorDataList_);
+        }
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder addOneoffGatherPointDetectorDataListBuilder() {
+        return internalGetOneoffGatherPointDetectorDataListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder addOneoffGatherPointDetectorDataListBuilder(
+          int index) {
+        return internalGetOneoffGatherPointDetectorDataListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder> 
+           getOneoffGatherPointDetectorDataListBuilderList() {
+        return internalGetOneoffGatherPointDetectorDataListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> 
+          internalGetOneoffGatherPointDetectorDataListFieldBuilder() {
+        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
+          oneoffGatherPointDetectorDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder>(
+                  oneoffGatherPointDetectorDataList_,
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
-          SorushWidgetData_ = null;
+          oneoffGatherPointDetectorDataList_ = null;
         }
-        return SorushWidgetDataBuilder_;
+        return oneoffGatherPointDetectorDataListBuilder_;
       }
 
       private emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData skyCrystalDetectorData_;
@@ -3674,7 +2808,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
        * @return Whether the skyCrystalDetectorData field is set.
        */
       public boolean hasSkyCrystalDetectorData() {
-        return ((bitField0_ & 0x00000200) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
@@ -3697,7 +2831,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         } else {
           skyCrystalDetectorDataBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -3711,7 +2845,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         } else {
           skyCrystalDetectorDataBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -3720,7 +2854,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder mergeSkyCrystalDetectorData(emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData value) {
         if (skyCrystalDetectorDataBuilder_ == null) {
-          if (((bitField0_ & 0x00000200) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             skyCrystalDetectorData_ != null &&
             skyCrystalDetectorData_ != emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.getDefaultInstance()) {
             getSkyCrystalDetectorDataBuilder().mergeFrom(value);
@@ -3731,7 +2865,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           skyCrystalDetectorDataBuilder_.mergeFrom(value);
         }
         if (skyCrystalDetectorData_ != null) {
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
@@ -3740,7 +2874,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
        * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        */
       public Builder clearSkyCrystalDetectorData() {
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000008);
         skyCrystalDetectorData_ = null;
         if (skyCrystalDetectorDataBuilder_ != null) {
           skyCrystalDetectorDataBuilder_.dispose();
@@ -3753,7 +2887,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
        * <code>.SkyCrystalDetectorData sky_crystal_detector_data = 5;</code>
        */
       public emu.grasscutter.net.proto.SkyCrystalDetectorDataOuterClass.SkyCrystalDetectorData.Builder getSkyCrystalDetectorDataBuilder() {
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetSkyCrystalDetectorDataFieldBuilder().getBuilder();
       }
@@ -3785,6 +2919,677 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return skyCrystalDetectorDataBuilder_;
       }
 
+      private com.google.protobuf.Internal.IntList backgroundActiveWidgetList_ = emptyIntList();
+      private void ensureBackgroundActiveWidgetListIsMutable() {
+        if (!backgroundActiveWidgetList_.isModifiable()) {
+          backgroundActiveWidgetList_ = makeMutableCopy(backgroundActiveWidgetList_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <code>repeated uint32 background_active_widget_list = 7;</code>
+       * @return A list containing the backgroundActiveWidgetList.
+       */
+      public java.util.List<java.lang.Integer>
+          getBackgroundActiveWidgetListList() {
+        backgroundActiveWidgetList_.makeImmutable();
+        return backgroundActiveWidgetList_;
+      }
+      /**
+       * <code>repeated uint32 background_active_widget_list = 7;</code>
+       * @return The count of backgroundActiveWidgetList.
+       */
+      public int getBackgroundActiveWidgetListCount() {
+        return backgroundActiveWidgetList_.size();
+      }
+      /**
+       * <code>repeated uint32 background_active_widget_list = 7;</code>
+       * @param index The index of the element to return.
+       * @return The backgroundActiveWidgetList at the given index.
+       */
+      public int getBackgroundActiveWidgetList(int index) {
+        return backgroundActiveWidgetList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 background_active_widget_list = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The backgroundActiveWidgetList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBackgroundActiveWidgetList(
+          int index, int value) {
+
+        ensureBackgroundActiveWidgetListIsMutable();
+        backgroundActiveWidgetList_.setInt(index, value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 background_active_widget_list = 7;</code>
+       * @param value The backgroundActiveWidgetList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addBackgroundActiveWidgetList(int value) {
+
+        ensureBackgroundActiveWidgetListIsMutable();
+        backgroundActiveWidgetList_.addInt(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 background_active_widget_list = 7;</code>
+       * @param values The backgroundActiveWidgetList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBackgroundActiveWidgetList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureBackgroundActiveWidgetListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, backgroundActiveWidgetList_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 background_active_widget_list = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBackgroundActiveWidgetList() {
+        backgroundActiveWidgetList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> anchorPointList_ =
+        java.util.Collections.emptyList();
+      private void ensureAnchorPointListIsMutable() {
+        if (!((bitField0_ & 0x00000020) != 0)) {
+          anchorPointList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData>(anchorPointList_);
+          bitField0_ |= 0x00000020;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> anchorPointListBuilder_;
+
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> getAnchorPointListList() {
+        if (anchorPointListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(anchorPointList_);
+        } else {
+          return anchorPointListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public int getAnchorPointListCount() {
+        if (anchorPointListBuilder_ == null) {
+          return anchorPointList_.size();
+        } else {
+          return anchorPointListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData getAnchorPointList(int index) {
+        if (anchorPointListBuilder_ == null) {
+          return anchorPointList_.get(index);
+        } else {
+          return anchorPointListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public Builder setAnchorPointList(
+          int index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData value) {
+        if (anchorPointListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAnchorPointListIsMutable();
+          anchorPointList_.set(index, value);
+          onChanged();
+        } else {
+          anchorPointListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public Builder setAnchorPointList(
+          int index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder builderForValue) {
+        if (anchorPointListBuilder_ == null) {
+          ensureAnchorPointListIsMutable();
+          anchorPointList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          anchorPointListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public Builder addAnchorPointList(emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData value) {
+        if (anchorPointListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAnchorPointListIsMutable();
+          anchorPointList_.add(value);
+          onChanged();
+        } else {
+          anchorPointListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public Builder addAnchorPointList(
+          int index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData value) {
+        if (anchorPointListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureAnchorPointListIsMutable();
+          anchorPointList_.add(index, value);
+          onChanged();
+        } else {
+          anchorPointListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public Builder addAnchorPointList(
+          emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder builderForValue) {
+        if (anchorPointListBuilder_ == null) {
+          ensureAnchorPointListIsMutable();
+          anchorPointList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          anchorPointListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public Builder addAnchorPointList(
+          int index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder builderForValue) {
+        if (anchorPointListBuilder_ == null) {
+          ensureAnchorPointListIsMutable();
+          anchorPointList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          anchorPointListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public Builder addAllAnchorPointList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData> values) {
+        if (anchorPointListBuilder_ == null) {
+          ensureAnchorPointListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, anchorPointList_);
+          onChanged();
+        } else {
+          anchorPointListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public Builder clearAnchorPointList() {
+        if (anchorPointListBuilder_ == null) {
+          anchorPointList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000020);
+          onChanged();
+        } else {
+          anchorPointListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public Builder removeAnchorPointList(int index) {
+        if (anchorPointListBuilder_ == null) {
+          ensureAnchorPointListIsMutable();
+          anchorPointList_.remove(index);
+          onChanged();
+        } else {
+          anchorPointListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder getAnchorPointListBuilder(
+          int index) {
+        return internalGetAnchorPointListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder getAnchorPointListOrBuilder(
+          int index) {
+        if (anchorPointListBuilder_ == null) {
+          return anchorPointList_.get(index);  } else {
+          return anchorPointListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> 
+           getAnchorPointListOrBuilderList() {
+        if (anchorPointListBuilder_ != null) {
+          return anchorPointListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(anchorPointList_);
+        }
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder addAnchorPointListBuilder() {
+        return internalGetAnchorPointListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder addAnchorPointListBuilder(
+          int index) {
+        return internalGetAnchorPointListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .AnchorPointData anchor_point_list = 8;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder> 
+           getAnchorPointListBuilderList() {
+        return internalGetAnchorPointListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder> 
+          internalGetAnchorPointListFieldBuilder() {
+        if (anchorPointListBuilder_ == null) {
+          anchorPointListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointData.Builder, emu.grasscutter.net.proto.AnchorPointDataOuterClass.AnchorPointDataOrBuilder>(
+                  anchorPointList_,
+                  ((bitField0_ & 0x00000020) != 0),
+                  getParentForChildren(),
+                  isClean());
+          anchorPointList_ = null;
+        }
+        return anchorPointListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> coolDownGroupDataList_ =
+        java.util.Collections.emptyList();
+      private void ensureCoolDownGroupDataListIsMutable() {
+        if (!((bitField0_ & 0x00000040) != 0)) {
+          coolDownGroupDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData>(coolDownGroupDataList_);
+          bitField0_ |= 0x00000040;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> coolDownGroupDataListBuilder_;
+
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getCoolDownGroupDataListList() {
+        if (coolDownGroupDataListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(coolDownGroupDataList_);
+        } else {
+          return coolDownGroupDataListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public int getCoolDownGroupDataListCount() {
+        if (coolDownGroupDataListBuilder_ == null) {
+          return coolDownGroupDataList_.size();
+        } else {
+          return coolDownGroupDataListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getCoolDownGroupDataList(int index) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          return coolDownGroupDataList_.get(index);
+        } else {
+          return coolDownGroupDataListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public Builder setCoolDownGroupDataList(
+          int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureCoolDownGroupDataListIsMutable();
+          coolDownGroupDataList_.set(index, value);
+          onChanged();
+        } else {
+          coolDownGroupDataListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public Builder setCoolDownGroupDataList(
+          int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          ensureCoolDownGroupDataListIsMutable();
+          coolDownGroupDataList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          coolDownGroupDataListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public Builder addCoolDownGroupDataList(emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureCoolDownGroupDataListIsMutable();
+          coolDownGroupDataList_.add(value);
+          onChanged();
+        } else {
+          coolDownGroupDataListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public Builder addCoolDownGroupDataList(
+          int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureCoolDownGroupDataListIsMutable();
+          coolDownGroupDataList_.add(index, value);
+          onChanged();
+        } else {
+          coolDownGroupDataListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public Builder addCoolDownGroupDataList(
+          emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          ensureCoolDownGroupDataListIsMutable();
+          coolDownGroupDataList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          coolDownGroupDataListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public Builder addCoolDownGroupDataList(
+          int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          ensureCoolDownGroupDataListIsMutable();
+          coolDownGroupDataList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          coolDownGroupDataListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public Builder addAllCoolDownGroupDataList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> values) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          ensureCoolDownGroupDataListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, coolDownGroupDataList_);
+          onChanged();
+        } else {
+          coolDownGroupDataListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public Builder clearCoolDownGroupDataList() {
+        if (coolDownGroupDataListBuilder_ == null) {
+          coolDownGroupDataList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          coolDownGroupDataListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public Builder removeCoolDownGroupDataList(int index) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          ensureCoolDownGroupDataListIsMutable();
+          coolDownGroupDataList_.remove(index);
+          onChanged();
+        } else {
+          coolDownGroupDataListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder getCoolDownGroupDataListBuilder(
+          int index) {
+        return internalGetCoolDownGroupDataListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getCoolDownGroupDataListOrBuilder(
+          int index) {
+        if (coolDownGroupDataListBuilder_ == null) {
+          return coolDownGroupDataList_.get(index);  } else {
+          return coolDownGroupDataListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
+           getCoolDownGroupDataListOrBuilderList() {
+        if (coolDownGroupDataListBuilder_ != null) {
+          return coolDownGroupDataListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(coolDownGroupDataList_);
+        }
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addCoolDownGroupDataListBuilder() {
+        return internalGetCoolDownGroupDataListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addCoolDownGroupDataListBuilder(
+          int index) {
+        return internalGetCoolDownGroupDataListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 10;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder> 
+           getCoolDownGroupDataListBuilderList() {
+        return internalGetCoolDownGroupDataListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
+          internalGetCoolDownGroupDataListFieldBuilder() {
+        if (coolDownGroupDataListBuilder_ == null) {
+          coolDownGroupDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder>(
+                  coolDownGroupDataList_,
+                  ((bitField0_ & 0x00000040) != 0),
+                  getParentForChildren(),
+                  isClean());
+          coolDownGroupDataList_ = null;
+        }
+        return coolDownGroupDataListBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData lunchBoxData_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder> lunchBoxDataBuilder_;
+      /**
+       * <code>.LunchBoxData lunch_box_data = 11;</code>
+       * @return Whether the lunchBoxData field is set.
+       */
+      public boolean hasLunchBoxData() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <code>.LunchBoxData lunch_box_data = 11;</code>
+       * @return The lunchBoxData.
+       */
+      public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData getLunchBoxData() {
+        if (lunchBoxDataBuilder_ == null) {
+          return lunchBoxData_ == null ? emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
+        } else {
+          return lunchBoxDataBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.LunchBoxData lunch_box_data = 11;</code>
+       */
+      public Builder setLunchBoxData(emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData value) {
+        if (lunchBoxDataBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          lunchBoxData_ = value;
+        } else {
+          lunchBoxDataBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LunchBoxData lunch_box_data = 11;</code>
+       */
+      public Builder setLunchBoxData(
+          emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder builderForValue) {
+        if (lunchBoxDataBuilder_ == null) {
+          lunchBoxData_ = builderForValue.build();
+        } else {
+          lunchBoxDataBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LunchBoxData lunch_box_data = 11;</code>
+       */
+      public Builder mergeLunchBoxData(emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData value) {
+        if (lunchBoxDataBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            lunchBoxData_ != null &&
+            lunchBoxData_ != emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance()) {
+            getLunchBoxDataBuilder().mergeFrom(value);
+          } else {
+            lunchBoxData_ = value;
+          }
+        } else {
+          lunchBoxDataBuilder_.mergeFrom(value);
+        }
+        if (lunchBoxData_ != null) {
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.LunchBoxData lunch_box_data = 11;</code>
+       */
+      public Builder clearLunchBoxData() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        lunchBoxData_ = null;
+        if (lunchBoxDataBuilder_ != null) {
+          lunchBoxDataBuilder_.dispose();
+          lunchBoxDataBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LunchBoxData lunch_box_data = 11;</code>
+       */
+      public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder getLunchBoxDataBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return internalGetLunchBoxDataFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.LunchBoxData lunch_box_data = 11;</code>
+       */
+      public emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder getLunchBoxDataOrBuilder() {
+        if (lunchBoxDataBuilder_ != null) {
+          return lunchBoxDataBuilder_.getMessageOrBuilder();
+        } else {
+          return lunchBoxData_ == null ?
+              emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.getDefaultInstance() : lunchBoxData_;
+        }
+      }
+      /**
+       * <code>.LunchBoxData lunch_box_data = 11;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder> 
+          internalGetLunchBoxDataFieldBuilder() {
+        if (lunchBoxDataBuilder_ == null) {
+          lunchBoxDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxDataOrBuilder>(
+                  getLunchBoxData(),
+                  getParentForChildren(),
+                  isClean());
+          lunchBoxData_ = null;
+        }
+        return lunchBoxDataBuilder_;
+      }
+
       private emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData weatherWizardData_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData, emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData.Builder, emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardDataOrBuilder> weatherWizardDataBuilder_;
@@ -3793,7 +3598,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
        * @return Whether the weatherWizardData field is set.
        */
       public boolean hasWeatherWizardData() {
-        return ((bitField0_ & 0x00000400) != 0);
+        return ((bitField0_ & 0x00000100) != 0);
       }
       /**
        * <code>.WeatherWizardData weather_wizard_data = 12;</code>
@@ -3816,7 +3621,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         } else {
           weatherWizardDataBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -3830,7 +3635,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         } else {
           weatherWizardDataBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -3839,7 +3644,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
        */
       public Builder mergeWeatherWizardData(emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData value) {
         if (weatherWizardDataBuilder_ == null) {
-          if (((bitField0_ & 0x00000400) != 0) &&
+          if (((bitField0_ & 0x00000100) != 0) &&
             weatherWizardData_ != null &&
             weatherWizardData_ != emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData.getDefaultInstance()) {
             getWeatherWizardDataBuilder().mergeFrom(value);
@@ -3850,7 +3655,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           weatherWizardDataBuilder_.mergeFrom(value);
         }
         if (weatherWizardData_ != null) {
-          bitField0_ |= 0x00000400;
+          bitField0_ |= 0x00000100;
           onChanged();
         }
         return this;
@@ -3859,7 +3664,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
        * <code>.WeatherWizardData weather_wizard_data = 12;</code>
        */
       public Builder clearWeatherWizardData() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000100);
         weatherWizardData_ = null;
         if (weatherWizardDataBuilder_ != null) {
           weatherWizardDataBuilder_.dispose();
@@ -3872,7 +3677,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
        * <code>.WeatherWizardData weather_wizard_data = 12;</code>
        */
       public emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData.Builder getWeatherWizardDataBuilder() {
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000100;
         onChanged();
         return internalGetWeatherWizardDataFieldBuilder().getBuilder();
       }
@@ -3907,9 +3712,9 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       private java.util.List<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> clientCollectorDataList_ =
         java.util.Collections.emptyList();
       private void ensureClientCollectorDataListIsMutable() {
-        if (!((bitField0_ & 0x00000800) != 0)) {
+        if (!((bitField0_ & 0x00000200) != 0)) {
           clientCollectorDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData>(clientCollectorDataList_);
-          bitField0_ |= 0x00000800;
+          bitField0_ |= 0x00000200;
          }
       }
 
@@ -3917,7 +3722,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder> clientCollectorDataListBuilder_;
 
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> getClientCollectorDataListList() {
         if (clientCollectorDataListBuilder_ == null) {
@@ -3927,7 +3732,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public int getClientCollectorDataListCount() {
         if (clientCollectorDataListBuilder_ == null) {
@@ -3937,7 +3742,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData getClientCollectorDataList(int index) {
         if (clientCollectorDataListBuilder_ == null) {
@@ -3947,7 +3752,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public Builder setClientCollectorDataList(
           int index, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData value) {
@@ -3962,7 +3767,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public Builder setClientCollectorDataList(
           int index, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder builderForValue) {
@@ -3976,7 +3781,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public Builder addClientCollectorDataList(emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData value) {
         if (clientCollectorDataListBuilder_ == null) {
@@ -3990,7 +3795,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public Builder addClientCollectorDataList(
           int index, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData value) {
@@ -4005,7 +3810,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public Builder addClientCollectorDataList(
           emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder builderForValue) {
@@ -4019,7 +3824,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public Builder addClientCollectorDataList(
           int index, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder builderForValue) {
@@ -4033,7 +3838,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public Builder addAllClientCollectorDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData> values) {
@@ -4048,12 +3853,12 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public Builder clearClientCollectorDataList() {
         if (clientCollectorDataListBuilder_ == null) {
           clientCollectorDataList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000800);
+          bitField0_ = (bitField0_ & ~0x00000200);
           onChanged();
         } else {
           clientCollectorDataListBuilder_.clear();
@@ -4061,7 +3866,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public Builder removeClientCollectorDataList(int index) {
         if (clientCollectorDataListBuilder_ == null) {
@@ -4074,14 +3879,14 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder getClientCollectorDataListBuilder(
           int index) {
         return internalGetClientCollectorDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder getClientCollectorDataListOrBuilder(
           int index) {
@@ -4091,7 +3896,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder> 
            getClientCollectorDataListOrBuilderList() {
@@ -4102,14 +3907,14 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder addClientCollectorDataListBuilder() {
         return internalGetClientCollectorDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.getDefaultInstance());
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder addClientCollectorDataListBuilder(
           int index) {
@@ -4117,7 +3922,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.getDefaultInstance());
       }
       /**
-       * <code>repeated .ClientCollectorData client_collector_data_list = 2;</code>
+       * <code>repeated .ClientCollectorData client_collector_data_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder> 
            getClientCollectorDataListBuilderList() {
@@ -4130,7 +3935,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           clientCollectorDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorData.Builder, emu.grasscutter.net.proto.ClientCollectorDataOuterClass.ClientCollectorDataOrBuilder>(
                   clientCollectorDataList_,
-                  ((bitField0_ & 0x00000800) != 0),
+                  ((bitField0_ & 0x00000200) != 0),
                   getParentForChildren(),
                   isClean());
           clientCollectorDataList_ = null;
@@ -4141,9 +3946,9 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       private java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> normalCoolDownDataList_ =
         java.util.Collections.emptyList();
       private void ensureNormalCoolDownDataListIsMutable() {
-        if (!((bitField0_ & 0x00001000) != 0)) {
+        if (!((bitField0_ & 0x00000400) != 0)) {
           normalCoolDownDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData>(normalCoolDownDataList_);
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00000400;
          }
       }
 
@@ -4151,7 +3956,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> normalCoolDownDataListBuilder_;
 
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getNormalCoolDownDataListList() {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -4161,7 +3966,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public int getNormalCoolDownDataListCount() {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -4171,7 +3976,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getNormalCoolDownDataList(int index) {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -4181,7 +3986,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public Builder setNormalCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
@@ -4196,7 +4001,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public Builder setNormalCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
@@ -4210,7 +4015,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public Builder addNormalCoolDownDataList(emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -4224,7 +4029,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public Builder addNormalCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
@@ -4239,7 +4044,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public Builder addNormalCoolDownDataList(
           emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
@@ -4253,7 +4058,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public Builder addNormalCoolDownDataList(
           int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
@@ -4267,7 +4072,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public Builder addAllNormalCoolDownDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> values) {
@@ -4282,12 +4087,12 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public Builder clearNormalCoolDownDataList() {
         if (normalCoolDownDataListBuilder_ == null) {
           normalCoolDownDataList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00001000);
+          bitField0_ = (bitField0_ & ~0x00000400);
           onChanged();
         } else {
           normalCoolDownDataListBuilder_.clear();
@@ -4295,7 +4100,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public Builder removeNormalCoolDownDataList(int index) {
         if (normalCoolDownDataListBuilder_ == null) {
@@ -4308,14 +4113,14 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder getNormalCoolDownDataListBuilder(
           int index) {
         return internalGetNormalCoolDownDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getNormalCoolDownDataListOrBuilder(
           int index) {
@@ -4325,7 +4130,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
            getNormalCoolDownDataListOrBuilderList() {
@@ -4336,14 +4141,14 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addNormalCoolDownDataListBuilder() {
         return internalGetNormalCoolDownDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addNormalCoolDownDataListBuilder(
           int index) {
@@ -4351,7 +4156,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
             index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 13;</code>
+       * <code>repeated .WidgetCoolDownData normal_cool_down_data_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder> 
            getNormalCoolDownDataListBuilderList() {
@@ -4364,7 +4169,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           normalCoolDownDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder>(
                   normalCoolDownDataList_,
-                  ((bitField0_ & 0x00001000) != 0),
+                  ((bitField0_ & 0x00000400) != 0),
                   getParentForChildren(),
                   isClean());
           normalCoolDownDataList_ = null;
@@ -4372,486 +4177,284 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return normalCoolDownDataListBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> coolDownGroupDataList_ =
+      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> AnchorPointMaterialNextUsableTimeList_ =
         java.util.Collections.emptyList();
-      private void ensureCoolDownGroupDataListIsMutable() {
-        if (!((bitField0_ & 0x00002000) != 0)) {
-          coolDownGroupDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData>(coolDownGroupDataList_);
-          bitField0_ |= 0x00002000;
+      private void ensureAnchorPointMaterialNextUsableTimeListIsMutable() {
+        if (!((bitField0_ & 0x00000800) != 0)) {
+          AnchorPointMaterialNextUsableTimeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(AnchorPointMaterialNextUsableTimeList_);
+          bitField0_ |= 0x00000800;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> coolDownGroupDataListBuilder_;
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> AnchorPointMaterialNextUsableTimeListBuilder_;
 
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> getCoolDownGroupDataListList() {
-        if (coolDownGroupDataListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(coolDownGroupDataList_);
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getAnchorPointMaterialNextUsableTimeListList() {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(AnchorPointMaterialNextUsableTimeList_);
         } else {
-          return coolDownGroupDataListBuilder_.getMessageList();
+          return AnchorPointMaterialNextUsableTimeListBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public int getCoolDownGroupDataListCount() {
-        if (coolDownGroupDataListBuilder_ == null) {
-          return coolDownGroupDataList_.size();
+      public int getAnchorPointMaterialNextUsableTimeListCount() {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          return AnchorPointMaterialNextUsableTimeList_.size();
         } else {
-          return coolDownGroupDataListBuilder_.getCount();
+          return AnchorPointMaterialNextUsableTimeListBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData getCoolDownGroupDataList(int index) {
-        if (coolDownGroupDataListBuilder_ == null) {
-          return coolDownGroupDataList_.get(index);
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getAnchorPointMaterialNextUsableTimeList(int index) {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          return AnchorPointMaterialNextUsableTimeList_.get(index);
         } else {
-          return coolDownGroupDataListBuilder_.getMessage(index);
+          return AnchorPointMaterialNextUsableTimeListBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public Builder setCoolDownGroupDataList(
-          int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
-        if (coolDownGroupDataListBuilder_ == null) {
+      public Builder setAnchorPointMaterialNextUsableTimeList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureCoolDownGroupDataListIsMutable();
-          coolDownGroupDataList_.set(index, value);
+          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
+          AnchorPointMaterialNextUsableTimeList_.set(index, value);
           onChanged();
         } else {
-          coolDownGroupDataListBuilder_.setMessage(index, value);
+          AnchorPointMaterialNextUsableTimeListBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public Builder setCoolDownGroupDataList(
-          int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
-        if (coolDownGroupDataListBuilder_ == null) {
-          ensureCoolDownGroupDataListIsMutable();
-          coolDownGroupDataList_.set(index, builderForValue.build());
+      public Builder setAnchorPointMaterialNextUsableTimeList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
+          AnchorPointMaterialNextUsableTimeList_.set(index, builderForValue.build());
           onChanged();
         } else {
-          coolDownGroupDataListBuilder_.setMessage(index, builderForValue.build());
+          AnchorPointMaterialNextUsableTimeListBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public Builder addCoolDownGroupDataList(emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
-        if (coolDownGroupDataListBuilder_ == null) {
+      public Builder addAnchorPointMaterialNextUsableTimeList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureCoolDownGroupDataListIsMutable();
-          coolDownGroupDataList_.add(value);
+          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
+          AnchorPointMaterialNextUsableTimeList_.add(value);
           onChanged();
         } else {
-          coolDownGroupDataListBuilder_.addMessage(value);
+          AnchorPointMaterialNextUsableTimeListBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public Builder addCoolDownGroupDataList(
-          int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData value) {
-        if (coolDownGroupDataListBuilder_ == null) {
+      public Builder addAnchorPointMaterialNextUsableTimeList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureCoolDownGroupDataListIsMutable();
-          coolDownGroupDataList_.add(index, value);
+          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
+          AnchorPointMaterialNextUsableTimeList_.add(index, value);
           onChanged();
         } else {
-          coolDownGroupDataListBuilder_.addMessage(index, value);
+          AnchorPointMaterialNextUsableTimeListBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public Builder addCoolDownGroupDataList(
-          emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
-        if (coolDownGroupDataListBuilder_ == null) {
-          ensureCoolDownGroupDataListIsMutable();
-          coolDownGroupDataList_.add(builderForValue.build());
+      public Builder addAnchorPointMaterialNextUsableTimeList(
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
+          AnchorPointMaterialNextUsableTimeList_.add(builderForValue.build());
           onChanged();
         } else {
-          coolDownGroupDataListBuilder_.addMessage(builderForValue.build());
+          AnchorPointMaterialNextUsableTimeListBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public Builder addCoolDownGroupDataList(
-          int index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder builderForValue) {
-        if (coolDownGroupDataListBuilder_ == null) {
-          ensureCoolDownGroupDataListIsMutable();
-          coolDownGroupDataList_.add(index, builderForValue.build());
+      public Builder addAnchorPointMaterialNextUsableTimeList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
+          AnchorPointMaterialNextUsableTimeList_.add(index, builderForValue.build());
           onChanged();
         } else {
-          coolDownGroupDataListBuilder_.addMessage(index, builderForValue.build());
+          AnchorPointMaterialNextUsableTimeListBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public Builder addAllCoolDownGroupDataList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData> values) {
-        if (coolDownGroupDataListBuilder_ == null) {
-          ensureCoolDownGroupDataListIsMutable();
+      public Builder addAllAnchorPointMaterialNextUsableTimeList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, coolDownGroupDataList_);
+              values, AnchorPointMaterialNextUsableTimeList_);
           onChanged();
         } else {
-          coolDownGroupDataListBuilder_.addAllMessages(values);
+          AnchorPointMaterialNextUsableTimeListBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public Builder clearCoolDownGroupDataList() {
-        if (coolDownGroupDataListBuilder_ == null) {
-          coolDownGroupDataList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00002000);
+      public Builder clearAnchorPointMaterialNextUsableTimeList() {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          AnchorPointMaterialNextUsableTimeList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000800);
           onChanged();
         } else {
-          coolDownGroupDataListBuilder_.clear();
+          AnchorPointMaterialNextUsableTimeListBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public Builder removeCoolDownGroupDataList(int index) {
-        if (coolDownGroupDataListBuilder_ == null) {
-          ensureCoolDownGroupDataListIsMutable();
-          coolDownGroupDataList_.remove(index);
+      public Builder removeAnchorPointMaterialNextUsableTimeList(int index) {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          ensureAnchorPointMaterialNextUsableTimeListIsMutable();
+          AnchorPointMaterialNextUsableTimeList_.remove(index);
           onChanged();
         } else {
-          coolDownGroupDataListBuilder_.remove(index);
+          AnchorPointMaterialNextUsableTimeListBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder getCoolDownGroupDataListBuilder(
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getAnchorPointMaterialNextUsableTimeListBuilder(
           int index) {
-        return internalGetCoolDownGroupDataListFieldBuilder().getBuilder(index);
+        return internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder getCoolDownGroupDataListOrBuilder(
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getAnchorPointMaterialNextUsableTimeListOrBuilder(
           int index) {
-        if (coolDownGroupDataListBuilder_ == null) {
-          return coolDownGroupDataList_.get(index);  } else {
-          return coolDownGroupDataListBuilder_.getMessageOrBuilder(index);
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          return AnchorPointMaterialNextUsableTimeList_.get(index);  } else {
+          return AnchorPointMaterialNextUsableTimeListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
-           getCoolDownGroupDataListOrBuilderList() {
-        if (coolDownGroupDataListBuilder_ != null) {
-          return coolDownGroupDataListBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+           getAnchorPointMaterialNextUsableTimeListOrBuilderList() {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ != null) {
+          return AnchorPointMaterialNextUsableTimeListBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(coolDownGroupDataList_);
+          return java.util.Collections.unmodifiableList(AnchorPointMaterialNextUsableTimeList_);
         }
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addCoolDownGroupDataListBuilder() {
-        return internalGetCoolDownGroupDataListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addAnchorPointMaterialNextUsableTimeListBuilder() {
+        return internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder addCoolDownGroupDataListBuilder(
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addAnchorPointMaterialNextUsableTimeListBuilder(
           int index) {
-        return internalGetCoolDownGroupDataListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.getDefaultInstance());
+        return internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .WidgetCoolDownData cool_down_group_data_list = 9;</code>
+       * <code>repeated .Uint32Pair _anchor_point_material_next_usable_time_list = 376;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder> 
-           getCoolDownGroupDataListBuilderList() {
-        return internalGetCoolDownGroupDataListFieldBuilder().getBuilderList();
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
+           getAnchorPointMaterialNextUsableTimeListBuilderList() {
+        return internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder> 
-          internalGetCoolDownGroupDataListFieldBuilder() {
-        if (coolDownGroupDataListBuilder_ == null) {
-          coolDownGroupDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownData.Builder, emu.grasscutter.net.proto.WidgetCoolDownDataOuterClass.WidgetCoolDownDataOrBuilder>(
-                  coolDownGroupDataList_,
-                  ((bitField0_ & 0x00002000) != 0),
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+          internalGetAnchorPointMaterialNextUsableTimeListFieldBuilder() {
+        if (AnchorPointMaterialNextUsableTimeListBuilder_ == null) {
+          AnchorPointMaterialNextUsableTimeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
+                  AnchorPointMaterialNextUsableTimeList_,
+                  ((bitField0_ & 0x00000800) != 0),
                   getParentForChildren(),
                   isClean());
-          coolDownGroupDataList_ = null;
+          AnchorPointMaterialNextUsableTimeList_ = null;
         }
-        return coolDownGroupDataListBuilder_;
+        return AnchorPointMaterialNextUsableTimeListBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> oneoffGatherPointDetectorDataList_ =
-        java.util.Collections.emptyList();
-      private void ensureOneoffGatherPointDetectorDataListIsMutable() {
-        if (!((bitField0_ & 0x00004000) != 0)) {
-          oneoffGatherPointDetectorDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData>(oneoffGatherPointDetectorDataList_);
-          bitField0_ |= 0x00004000;
-         }
+      private int CurrentSlotNum_ ;
+      /**
+       * <code>uint32 _current_slot_num = 408;</code>
+       * @return The currentSlotNum.
+       */
+      @java.lang.Override
+      public int getCurrentSlotNum() {
+        return CurrentSlotNum_;
       }
+      /**
+       * <code>uint32 _current_slot_num = 408;</code>
+       * @param value The currentSlotNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurrentSlotNum(int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> oneoffGatherPointDetectorDataListBuilder_;
-
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> getOneoffGatherPointDetectorDataListList() {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(oneoffGatherPointDetectorDataList_);
-        } else {
-          return oneoffGatherPointDetectorDataListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public int getOneoffGatherPointDetectorDataListCount() {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          return oneoffGatherPointDetectorDataList_.size();
-        } else {
-          return oneoffGatherPointDetectorDataListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData getOneoffGatherPointDetectorDataList(int index) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          return oneoffGatherPointDetectorDataList_.get(index);
-        } else {
-          return oneoffGatherPointDetectorDataListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public Builder setOneoffGatherPointDetectorDataList(
-          int index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData value) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureOneoffGatherPointDetectorDataListIsMutable();
-          oneoffGatherPointDetectorDataList_.set(index, value);
-          onChanged();
-        } else {
-          oneoffGatherPointDetectorDataListBuilder_.setMessage(index, value);
-        }
+        CurrentSlotNum_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
+       * <code>uint32 _current_slot_num = 408;</code>
+       * @return This builder for chaining.
        */
-      public Builder setOneoffGatherPointDetectorDataList(
-          int index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder builderForValue) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          ensureOneoffGatherPointDetectorDataListIsMutable();
-          oneoffGatherPointDetectorDataList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          oneoffGatherPointDetectorDataListBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder clearCurrentSlotNum() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        CurrentSlotNum_ = 0;
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public Builder addOneoffGatherPointDetectorDataList(emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData value) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureOneoffGatherPointDetectorDataListIsMutable();
-          oneoffGatherPointDetectorDataList_.add(value);
-          onChanged();
-        } else {
-          oneoffGatherPointDetectorDataListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public Builder addOneoffGatherPointDetectorDataList(
-          int index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData value) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureOneoffGatherPointDetectorDataListIsMutable();
-          oneoffGatherPointDetectorDataList_.add(index, value);
-          onChanged();
-        } else {
-          oneoffGatherPointDetectorDataListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public Builder addOneoffGatherPointDetectorDataList(
-          emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder builderForValue) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          ensureOneoffGatherPointDetectorDataListIsMutable();
-          oneoffGatherPointDetectorDataList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          oneoffGatherPointDetectorDataListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public Builder addOneoffGatherPointDetectorDataList(
-          int index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder builderForValue) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          ensureOneoffGatherPointDetectorDataListIsMutable();
-          oneoffGatherPointDetectorDataList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          oneoffGatherPointDetectorDataListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public Builder addAllOneoffGatherPointDetectorDataList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData> values) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          ensureOneoffGatherPointDetectorDataListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, oneoffGatherPointDetectorDataList_);
-          onChanged();
-        } else {
-          oneoffGatherPointDetectorDataListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public Builder clearOneoffGatherPointDetectorDataList() {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          oneoffGatherPointDetectorDataList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00004000);
-          onChanged();
-        } else {
-          oneoffGatherPointDetectorDataListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public Builder removeOneoffGatherPointDetectorDataList(int index) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          ensureOneoffGatherPointDetectorDataListIsMutable();
-          oneoffGatherPointDetectorDataList_.remove(index);
-          onChanged();
-        } else {
-          oneoffGatherPointDetectorDataListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder getOneoffGatherPointDetectorDataListBuilder(
-          int index) {
-        return internalGetOneoffGatherPointDetectorDataListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder getOneoffGatherPointDetectorDataListOrBuilder(
-          int index) {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          return oneoffGatherPointDetectorDataList_.get(index);  } else {
-          return oneoffGatherPointDetectorDataListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> 
-           getOneoffGatherPointDetectorDataListOrBuilderList() {
-        if (oneoffGatherPointDetectorDataListBuilder_ != null) {
-          return oneoffGatherPointDetectorDataListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(oneoffGatherPointDetectorDataList_);
-        }
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder addOneoffGatherPointDetectorDataListBuilder() {
-        return internalGetOneoffGatherPointDetectorDataListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder addOneoffGatherPointDetectorDataListBuilder(
-          int index) {
-        return internalGetOneoffGatherPointDetectorDataListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .OneoffGatherPointDetectorData oneoff_gather_point_detector_data_list = 10;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder> 
-           getOneoffGatherPointDetectorDataListBuilderList() {
-        return internalGetOneoffGatherPointDetectorDataListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder> 
-          internalGetOneoffGatherPointDetectorDataListFieldBuilder() {
-        if (oneoffGatherPointDetectorDataListBuilder_ == null) {
-          oneoffGatherPointDetectorDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorData.Builder, emu.grasscutter.net.proto.OneoffGatherPointDetectorDataOuterClass.OneoffGatherPointDetectorDataOrBuilder>(
-                  oneoffGatherPointDetectorDataList_,
-                  ((bitField0_ & 0x00004000) != 0),
-                  getParentForChildren(),
-                  isClean());
-          oneoffGatherPointDetectorDataList_ = null;
-        }
-        return oneoffGatherPointDetectorDataListBuilder_;
       }
 
       private emu.grasscutter.net.proto.WispCageData._WispCageData WispCageData_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WispCageData._WispCageData, emu.grasscutter.net.proto.WispCageData._WispCageData.Builder, emu.grasscutter.net.proto.WispCageData._WispCageDataOrBuilder> WispCageDataBuilder_;
       /**
-       * <code>._WispCageData _wisp_cage_data = 1839;</code>
+       * <code>._WispCageData _wisp_cage_data = 664;</code>
        * @return Whether the wispCageData field is set.
        */
       public boolean hasWispCageData() {
-        return ((bitField0_ & 0x00008000) != 0);
+        return ((bitField0_ & 0x00002000) != 0);
       }
       /**
-       * <code>._WispCageData _wisp_cage_data = 1839;</code>
+       * <code>._WispCageData _wisp_cage_data = 664;</code>
        * @return The wispCageData.
        */
       public emu.grasscutter.net.proto.WispCageData._WispCageData getWispCageData() {
@@ -4862,7 +4465,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>._WispCageData _wisp_cage_data = 1839;</code>
+       * <code>._WispCageData _wisp_cage_data = 664;</code>
        */
       public Builder setWispCageData(emu.grasscutter.net.proto.WispCageData._WispCageData value) {
         if (WispCageDataBuilder_ == null) {
@@ -4871,12 +4474,12 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         } else {
           WispCageDataBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>._WispCageData _wisp_cage_data = 1839;</code>
+       * <code>._WispCageData _wisp_cage_data = 664;</code>
        */
       public Builder setWispCageData(
           emu.grasscutter.net.proto.WispCageData._WispCageData.Builder builderForValue) {
@@ -4885,16 +4488,16 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         } else {
           WispCageDataBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>._WispCageData _wisp_cage_data = 1839;</code>
+       * <code>._WispCageData _wisp_cage_data = 664;</code>
        */
       public Builder mergeWispCageData(emu.grasscutter.net.proto.WispCageData._WispCageData value) {
         if (WispCageDataBuilder_ == null) {
-          if (((bitField0_ & 0x00008000) != 0) &&
+          if (((bitField0_ & 0x00002000) != 0) &&
             WispCageData_ != null &&
             WispCageData_ != emu.grasscutter.net.proto.WispCageData._WispCageData.getDefaultInstance()) {
             getWispCageDataBuilder().mergeFrom(value);
@@ -4905,16 +4508,16 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
           WispCageDataBuilder_.mergeFrom(value);
         }
         if (WispCageData_ != null) {
-          bitField0_ |= 0x00008000;
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._WispCageData _wisp_cage_data = 1839;</code>
+       * <code>._WispCageData _wisp_cage_data = 664;</code>
        */
       public Builder clearWispCageData() {
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         WispCageData_ = null;
         if (WispCageDataBuilder_ != null) {
           WispCageDataBuilder_.dispose();
@@ -4924,15 +4527,15 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>._WispCageData _wisp_cage_data = 1839;</code>
+       * <code>._WispCageData _wisp_cage_data = 664;</code>
        */
       public emu.grasscutter.net.proto.WispCageData._WispCageData.Builder getWispCageDataBuilder() {
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return internalGetWispCageDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>._WispCageData _wisp_cage_data = 1839;</code>
+       * <code>._WispCageData _wisp_cage_data = 664;</code>
        */
       public emu.grasscutter.net.proto.WispCageData._WispCageDataOrBuilder getWispCageDataOrBuilder() {
         if (WispCageDataBuilder_ != null) {
@@ -4943,7 +4546,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>._WispCageData _wisp_cage_data = 1839;</code>
+       * <code>._WispCageData _wisp_cage_data = 664;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WispCageData._WispCageData, emu.grasscutter.net.proto.WispCageData._WispCageData.Builder, emu.grasscutter.net.proto.WispCageData._WispCageDataOrBuilder> 
@@ -4959,36 +4562,441 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
         return WispCageDataBuilder_;
       }
 
-      private int CurrentSlotNum_ ;
+      private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> WidgetSettingList_ =
+        java.util.Collections.emptyList();
+      private void ensureWidgetSettingListIsMutable() {
+        if (!((bitField0_ & 0x00004000) != 0)) {
+          WidgetSettingList_ = new java.util.ArrayList<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair>(WidgetSettingList_);
+          bitField0_ |= 0x00004000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> WidgetSettingListBuilder_;
+
       /**
-       * <code>uint32 _current_slot_num = 340;</code>
-       * @return The currentSlotNum.
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
        */
-      @java.lang.Override
-      public int getCurrentSlotNum() {
-        return CurrentSlotNum_;
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getWidgetSettingListList() {
+        if (WidgetSettingListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(WidgetSettingList_);
+        } else {
+          return WidgetSettingListBuilder_.getMessageList();
+        }
       }
       /**
-       * <code>uint32 _current_slot_num = 340;</code>
-       * @param value The currentSlotNum to set.
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public int getWidgetSettingListCount() {
+        if (WidgetSettingListBuilder_ == null) {
+          return WidgetSettingList_.size();
+        } else {
+          return WidgetSettingListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getWidgetSettingList(int index) {
+        if (WidgetSettingListBuilder_ == null) {
+          return WidgetSettingList_.get(index);
+        } else {
+          return WidgetSettingListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public Builder setWidgetSettingList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (WidgetSettingListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureWidgetSettingListIsMutable();
+          WidgetSettingList_.set(index, value);
+          onChanged();
+        } else {
+          WidgetSettingListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public Builder setWidgetSettingList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (WidgetSettingListBuilder_ == null) {
+          ensureWidgetSettingListIsMutable();
+          WidgetSettingList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          WidgetSettingListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public Builder addWidgetSettingList(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (WidgetSettingListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureWidgetSettingListIsMutable();
+          WidgetSettingList_.add(value);
+          onChanged();
+        } else {
+          WidgetSettingListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public Builder addWidgetSettingList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
+        if (WidgetSettingListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureWidgetSettingListIsMutable();
+          WidgetSettingList_.add(index, value);
+          onChanged();
+        } else {
+          WidgetSettingListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public Builder addWidgetSettingList(
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (WidgetSettingListBuilder_ == null) {
+          ensureWidgetSettingListIsMutable();
+          WidgetSettingList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          WidgetSettingListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public Builder addWidgetSettingList(
+          int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
+        if (WidgetSettingListBuilder_ == null) {
+          ensureWidgetSettingListIsMutable();
+          WidgetSettingList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          WidgetSettingListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public Builder addAllWidgetSettingList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
+        if (WidgetSettingListBuilder_ == null) {
+          ensureWidgetSettingListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, WidgetSettingList_);
+          onChanged();
+        } else {
+          WidgetSettingListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public Builder clearWidgetSettingList() {
+        if (WidgetSettingListBuilder_ == null) {
+          WidgetSettingList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00004000);
+          onChanged();
+        } else {
+          WidgetSettingListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public Builder removeWidgetSettingList(int index) {
+        if (WidgetSettingListBuilder_ == null) {
+          ensureWidgetSettingListIsMutable();
+          WidgetSettingList_.remove(index);
+          onChanged();
+        } else {
+          WidgetSettingListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getWidgetSettingListBuilder(
+          int index) {
+        return internalGetWidgetSettingListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getWidgetSettingListOrBuilder(
+          int index) {
+        if (WidgetSettingListBuilder_ == null) {
+          return WidgetSettingList_.get(index);  } else {
+          return WidgetSettingListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+           getWidgetSettingListOrBuilderList() {
+        if (WidgetSettingListBuilder_ != null) {
+          return WidgetSettingListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(WidgetSettingList_);
+        }
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addWidgetSettingListBuilder() {
+        return internalGetWidgetSettingListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addWidgetSettingListBuilder(
+          int index) {
+        return internalGetWidgetSettingListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .Uint32Pair _widget_setting_list = 1453;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
+           getWidgetSettingListBuilderList() {
+        return internalGetWidgetSettingListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
+          internalGetWidgetSettingListFieldBuilder() {
+        if (WidgetSettingListBuilder_ == null) {
+          WidgetSettingListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder>(
+                  WidgetSettingList_,
+                  ((bitField0_ & 0x00004000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          WidgetSettingList_ = null;
+        }
+        return WidgetSettingListBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList MaterialIdList_ = emptyIntList();
+      private void ensureMaterialIdListIsMutable() {
+        if (!MaterialIdList_.isModifiable()) {
+          MaterialIdList_ = makeMutableCopy(MaterialIdList_);
+        }
+        bitField0_ |= 0x00008000;
+      }
+      /**
+       * <code>repeated uint32 _material_id_list = 1458;</code>
+       * @return A list containing the materialIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getMaterialIdListList() {
+        MaterialIdList_.makeImmutable();
+        return MaterialIdList_;
+      }
+      /**
+       * <code>repeated uint32 _material_id_list = 1458;</code>
+       * @return The count of materialIdList.
+       */
+      public int getMaterialIdListCount() {
+        return MaterialIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 _material_id_list = 1458;</code>
+       * @param index The index of the element to return.
+       * @return The materialIdList at the given index.
+       */
+      public int getMaterialIdList(int index) {
+        return MaterialIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 _material_id_list = 1458;</code>
+       * @param index The index to set the value at.
+       * @param value The materialIdList to set.
        * @return This builder for chaining.
        */
-      public Builder setCurrentSlotNum(int value) {
+      public Builder setMaterialIdList(
+          int index, int value) {
 
-        CurrentSlotNum_ = value;
+        ensureMaterialIdListIsMutable();
+        MaterialIdList_.setInt(index, value);
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _material_id_list = 1458;</code>
+       * @param value The materialIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMaterialIdList(int value) {
+
+        ensureMaterialIdListIsMutable();
+        MaterialIdList_.addInt(value);
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _material_id_list = 1458;</code>
+       * @param values The materialIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllMaterialIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureMaterialIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, MaterialIdList_);
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _material_id_list = 1458;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaterialIdList() {
+        MaterialIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00008000);
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData TreasureKeyData_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder> TreasureKeyDataBuilder_;
+      /**
+       * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+       * @return Whether the treasureKeyData field is set.
+       */
+      public boolean hasTreasureKeyData() {
+        return ((bitField0_ & 0x00010000) != 0);
+      }
+      /**
+       * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+       * @return The treasureKeyData.
+       */
+      public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData getTreasureKeyData() {
+        if (TreasureKeyDataBuilder_ == null) {
+          return TreasureKeyData_ == null ? emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance() : TreasureKeyData_;
+        } else {
+          return TreasureKeyDataBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+       */
+      public Builder setTreasureKeyData(emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData value) {
+        if (TreasureKeyDataBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          TreasureKeyData_ = value;
+        } else {
+          TreasureKeyDataBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _current_slot_num = 340;</code>
-       * @return This builder for chaining.
+       * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
        */
-      public Builder clearCurrentSlotNum() {
-        bitField0_ = (bitField0_ & ~0x00010000);
-        CurrentSlotNum_ = 0;
+      public Builder setTreasureKeyData(
+          emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder builderForValue) {
+        if (TreasureKeyDataBuilder_ == null) {
+          TreasureKeyData_ = builderForValue.build();
+        } else {
+          TreasureKeyDataBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00010000;
         onChanged();
         return this;
+      }
+      /**
+       * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+       */
+      public Builder mergeTreasureKeyData(emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData value) {
+        if (TreasureKeyDataBuilder_ == null) {
+          if (((bitField0_ & 0x00010000) != 0) &&
+            TreasureKeyData_ != null &&
+            TreasureKeyData_ != emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance()) {
+            getTreasureKeyDataBuilder().mergeFrom(value);
+          } else {
+            TreasureKeyData_ = value;
+          }
+        } else {
+          TreasureKeyDataBuilder_.mergeFrom(value);
+        }
+        if (TreasureKeyData_ != null) {
+          bitField0_ |= 0x00010000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+       */
+      public Builder clearTreasureKeyData() {
+        bitField0_ = (bitField0_ & ~0x00010000);
+        TreasureKeyData_ = null;
+        if (TreasureKeyDataBuilder_ != null) {
+          TreasureKeyDataBuilder_.dispose();
+          TreasureKeyDataBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+       */
+      public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder getTreasureKeyDataBuilder() {
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return internalGetTreasureKeyDataFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+       */
+      public emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder getTreasureKeyDataOrBuilder() {
+        if (TreasureKeyDataBuilder_ != null) {
+          return TreasureKeyDataBuilder_.getMessageOrBuilder();
+        } else {
+          return TreasureKeyData_ == null ?
+              emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.getDefaultInstance() : TreasureKeyData_;
+        }
+      }
+      /**
+       * <code>._TreasureKeyData _treasure_key_data = 1874;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder> 
+          internalGetTreasureKeyDataFieldBuilder() {
+        if (TreasureKeyDataBuilder_ == null) {
+          TreasureKeyDataBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyData.Builder, emu.grasscutter.net.proto.TreasureKeyData._TreasureKeyDataOrBuilder>(
+                  getTreasureKeyData(),
+                  getParentForChildren(),
+                  isClean());
+          TreasureKeyData_ = null;
+        }
+        return TreasureKeyDataBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:AllWidgetDataNotify)
@@ -5064,28 +5072,28 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
       "a.proto\032\030WidgetCoolDownData.proto\032\024Widge" +
       "tSlotData.proto\032\027_SorushWidgetData.proto" +
       "\032\026_TreasureKeyData.proto\032\023_WispCageData." +
-      "proto\"\317\006\n\023AllWidgetDataNotify\022*\n\024_widget" +
-      "_setting_list\030\331\004 \003(\0132\013.Uint32Pair\022%\n\016lun" +
-      "ch_box_data\030\017 \001(\0132\r.LunchBoxData\022.\n\022_tre" +
-      "asure_key_data\030\251\004 \001(\0132\021._TreasureKeyData" +
-      "\022B\n,_anchor_point_material_next_usable_t" +
-      "ime_list\030\270\005 \003(\0132\013.Uint32Pair\022+\n\021anchor_p" +
-      "oint_list\030\013 \003(\0132\020.AnchorPointData\022%\n\035bac" +
-      "kground_active_widget_list\030\016 \003(\r\022\"\n\tslot" +
-      "_list\030\003 \003(\0132\017.WidgetSlotData\022\032\n\021_materia" +
-      "l_id_list\030\213\017 \003(\r\022/\n\023_sorush_widget_data\030" +
-      "\010 \001(\0132\022._SorushWidgetData\022:\n\031sky_crystal" +
-      "_detector_data\030\005 \001(\0132\027.SkyCrystalDetecto" +
-      "rData\022/\n\023weather_wizard_data\030\014 \001(\0132\022.Wea" +
-      "therWizardData\0228\n\032client_collector_data_" +
-      "list\030\002 \003(\0132\024.ClientCollectorData\0227\n\032norm" +
-      "al_cool_down_data_list\030\r \003(\0132\023.WidgetCoo" +
-      "lDownData\0226\n\031cool_down_group_data_list\030\t" +
-      " \003(\0132\023.WidgetCoolDownData\022N\n&oneoff_gath" +
-      "er_point_detector_data_list\030\n \003(\0132\036.Oneo" +
-      "ffGatherPointDetectorData\022(\n\017_wisp_cage_" +
-      "data\030\257\016 \001(\0132\016._WispCageData\022\032\n\021_current_" +
-      "slot_num\030\324\002 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "proto\"\317\006\n\023AllWidgetDataNotify\022/\n\023_sorush" +
+      "_widget_data\030\001 \001(\0132\022._SorushWidgetData\022\"" +
+      "\n\tslot_list\030\003 \003(\0132\017.WidgetSlotData\022N\n&on" +
+      "eoff_gather_point_detector_data_list\030\004 \003" +
+      "(\0132\036.OneoffGatherPointDetectorData\022:\n\031sk" +
+      "y_crystal_detector_data\030\005 \001(\0132\027.SkyCryst" +
+      "alDetectorData\022%\n\035background_active_widg" +
+      "et_list\030\007 \003(\r\022+\n\021anchor_point_list\030\010 \003(\013" +
+      "2\020.AnchorPointData\0226\n\031cool_down_group_da" +
+      "ta_list\030\n \003(\0132\023.WidgetCoolDownData\022%\n\016lu" +
+      "nch_box_data\030\013 \001(\0132\r.LunchBoxData\022/\n\023wea" +
+      "ther_wizard_data\030\014 \001(\0132\022.WeatherWizardDa" +
+      "ta\0228\n\032client_collector_data_list\030\016 \003(\0132\024" +
+      ".ClientCollectorData\0227\n\032normal_cool_down" +
+      "_data_list\030\017 \003(\0132\023.WidgetCoolDownData\022B\n" +
+      ",_anchor_point_material_next_usable_time" +
+      "_list\030\370\002 \003(\0132\013.Uint32Pair\022\032\n\021_current_sl" +
+      "ot_num\030\230\003 \001(\r\022(\n\017_wisp_cage_data\030\230\005 \001(\0132" +
+      "\016._WispCageData\022*\n\024_widget_setting_list\030" +
+      "\255\013 \003(\0132\013.Uint32Pair\022\032\n\021_material_id_list" +
+      "\030\262\013 \003(\r\022.\n\022_treasure_key_data\030\322\016 \001(\0132\021._" +
+      "TreasureKeyDataB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -5109,7 +5117,7 @@ public final class AllWidgetDataNotifyOuterClass extends com.google.protobuf.Gen
     internal_static_AllWidgetDataNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AllWidgetDataNotify_descriptor,
-        new java.lang.String[] { "WidgetSettingList", "LunchBoxData", "TreasureKeyData", "AnchorPointMaterialNextUsableTimeList", "AnchorPointList", "BackgroundActiveWidgetList", "SlotList", "MaterialIdList", "SorushWidgetData", "SkyCrystalDetectorData", "WeatherWizardData", "ClientCollectorDataList", "NormalCoolDownDataList", "CoolDownGroupDataList", "OneoffGatherPointDetectorDataList", "WispCageData", "CurrentSlotNum", });
+        new java.lang.String[] { "SorushWidgetData", "SlotList", "OneoffGatherPointDetectorDataList", "SkyCrystalDetectorData", "BackgroundActiveWidgetList", "AnchorPointList", "CoolDownGroupDataList", "LunchBoxData", "WeatherWizardData", "ClientCollectorDataList", "NormalCoolDownDataList", "AnchorPointMaterialNextUsableTimeList", "CurrentSlotNum", "WispCageData", "WidgetSettingList", "MaterialIdList", "TreasureKeyData", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AnchorPointDataOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ClientCollectorDataOuterClass.getDescriptor();

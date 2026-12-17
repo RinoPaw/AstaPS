@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChatInfo.proto";
+import "_BeyondChatIndex.proto";
+
+// CmdId: 26891
+message BeyondChatNotify {
+  ChatInfo chat_info = 5;
+  _BeyondChatIndex index = 9;
+}

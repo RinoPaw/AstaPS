@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ShopGoods.proto";
+
+// CmdId: 23583
+message BeyondWishItemNotify {
+  repeated ShopGoods MFNDFKCNNBH = 4;
+  repeated ShopGoods KFEMCIPLEBL = 10;
+}

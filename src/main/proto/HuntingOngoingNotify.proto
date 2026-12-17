@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HuntingPair.proto";
+import "Vector.proto";
+
+// CmdId: 599
+message HuntingOngoingNotify {
+  uint32 fail_time = 1;
+  bool is_started = 3;
+  bool is_final = 4;
+  Vector next_position = 5;
+  HuntingPair hunting_pair = 11;
+  uint32 finish_clue_count = 13;
+}

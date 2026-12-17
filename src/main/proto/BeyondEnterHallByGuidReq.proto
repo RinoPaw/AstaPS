@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 20387
+message BeyondEnterHallByGuidReq {
+  uint64 hall_guid = 2;
+  uint32 BLGJBENBHEK = 9;
+}

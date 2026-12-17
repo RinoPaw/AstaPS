@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _VennessaEventParkourSettleInfo {
+  uint32 score = 1;
+  uint32 use_time = 6;
+  uint32 coin_num = 7;
+  uint32 level_id = 12;
+  bool is_new_record = 15;
+}

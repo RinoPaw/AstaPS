@@ -31,6 +31,12 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_content_closed = 1;</code>
+     * @return The isContentClosed.
+     */
+    boolean getIsContentClosed();
+
+    /**
      * <code>repeated .RogueDiaryStageInfo stage_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo> 
@@ -55,6 +61,12 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
         int index);
 
     /**
+     * <code>bool is_have_progress = 3;</code>
+     * @return The isHaveProgress.
+     */
+    boolean getIsHaveProgress();
+
+    /**
      * <code>.RogueDiaryProgress cur_progress = 4;</code>
      * @return Whether the curProgress field is set.
      */
@@ -68,18 +80,6 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
      * <code>.RogueDiaryProgress cur_progress = 4;</code>
      */
     emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder getCurProgressOrBuilder();
-
-    /**
-     * <code>bool is_have_progress = 3;</code>
-     * @return The isHaveProgress.
-     */
-    boolean getIsHaveProgress();
-
-    /**
-     * <code>bool is_content_closed = 1;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
   }
   /**
    * Protobuf type {@code RogueDiaryActivityDetailInfo}
@@ -125,6 +125,17 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
     }
 
     private int bitField0_;
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 1;
+    private boolean isContentClosed_ = false;
+    /**
+     * <code>bool is_content_closed = 1;</code>
+     * @return The isContentClosed.
+     */
+    @java.lang.Override
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
+    }
+
     public static final int STAGE_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo> stageList_;
@@ -166,6 +177,17 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       return stageList_.get(index);
     }
 
+    public static final int IS_HAVE_PROGRESS_FIELD_NUMBER = 3;
+    private boolean isHaveProgress_ = false;
+    /**
+     * <code>bool is_have_progress = 3;</code>
+     * @return The isHaveProgress.
+     */
+    @java.lang.Override
+    public boolean getIsHaveProgress() {
+      return isHaveProgress_;
+    }
+
     public static final int CUR_PROGRESS_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress curProgress_;
     /**
@@ -190,28 +212,6 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
     @java.lang.Override
     public emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder getCurProgressOrBuilder() {
       return curProgress_ == null ? emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.getDefaultInstance() : curProgress_;
-    }
-
-    public static final int IS_HAVE_PROGRESS_FIELD_NUMBER = 3;
-    private boolean isHaveProgress_ = false;
-    /**
-     * <code>bool is_have_progress = 3;</code>
-     * @return The isHaveProgress.
-     */
-    @java.lang.Override
-    public boolean getIsHaveProgress() {
-      return isHaveProgress_;
-    }
-
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 1;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 1;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -289,17 +289,17 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.RogueDiaryActivityDetailInfoOuterClass.RogueDiaryActivityDetailInfo other = (emu.grasscutter.net.proto.RogueDiaryActivityDetailInfoOuterClass.RogueDiaryActivityDetailInfo) obj;
 
+      if (getIsContentClosed()
+          != other.getIsContentClosed()) return false;
       if (!getStageListList()
           .equals(other.getStageListList())) return false;
+      if (getIsHaveProgress()
+          != other.getIsHaveProgress()) return false;
       if (hasCurProgress() != other.hasCurProgress()) return false;
       if (hasCurProgress()) {
         if (!getCurProgress()
             .equals(other.getCurProgress())) return false;
       }
-      if (getIsHaveProgress()
-          != other.getIsHaveProgress()) return false;
-      if (getIsContentClosed()
-          != other.getIsContentClosed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -311,20 +311,20 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsContentClosed());
       if (getStageListCount() > 0) {
         hash = (37 * hash) + STAGE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getStageListList().hashCode();
       }
+      hash = (37 * hash) + IS_HAVE_PROGRESS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsHaveProgress());
       if (hasCurProgress()) {
         hash = (37 * hash) + CUR_PROGRESS_FIELD_NUMBER;
         hash = (53 * hash) + getCurProgress().hashCode();
       }
-      hash = (37 * hash) + IS_HAVE_PROGRESS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsHaveProgress());
-      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsContentClosed());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -463,20 +463,20 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isContentClosed_ = false;
         if (stageListBuilder_ == null) {
           stageList_ = java.util.Collections.emptyList();
         } else {
           stageList_ = null;
           stageListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isHaveProgress_ = false;
         curProgress_ = null;
         if (curProgressBuilder_ != null) {
           curProgressBuilder_.dispose();
           curProgressBuilder_ = null;
         }
-        isHaveProgress_ = false;
-        isContentClosed_ = false;
         return this;
       }
 
@@ -511,9 +511,9 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.RogueDiaryActivityDetailInfoOuterClass.RogueDiaryActivityDetailInfo result) {
         if (stageListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             stageList_ = java.util.Collections.unmodifiableList(stageList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.stageList_ = stageList_;
         } else {
@@ -523,18 +523,18 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
 
       private void buildPartial0(emu.grasscutter.net.proto.RogueDiaryActivityDetailInfoOuterClass.RogueDiaryActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.curProgress_ = curProgressBuilder_ == null
-              ? curProgress_
-              : curProgressBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isContentClosed_ = isContentClosed_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isHaveProgress_ = isHaveProgress_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          result.curProgress_ = curProgressBuilder_ == null
+              ? curProgress_
+              : curProgressBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -551,11 +551,14 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RogueDiaryActivityDetailInfoOuterClass.RogueDiaryActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.RogueDiaryActivityDetailInfoOuterClass.RogueDiaryActivityDetailInfo.getDefaultInstance()) return this;
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
+        }
         if (stageListBuilder_ == null) {
           if (!other.stageList_.isEmpty()) {
             if (stageList_.isEmpty()) {
               stageList_ = other.stageList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureStageListIsMutable();
               stageList_.addAll(other.stageList_);
@@ -568,7 +571,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
               stageListBuilder_.dispose();
               stageListBuilder_ = null;
               stageList_ = other.stageList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               stageListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetStageListFieldBuilder() : null;
@@ -577,14 +580,11 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
             }
           }
         }
-        if (other.hasCurProgress()) {
-          mergeCurProgress(other.getCurProgress());
-        }
         if (other.getIsHaveProgress() != false) {
           setIsHaveProgress(other.getIsHaveProgress());
         }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
+        if (other.hasCurProgress()) {
+          mergeCurProgress(other.getCurProgress());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -612,7 +612,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
                 break;
               case 8: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -637,7 +637,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
                 input.readMessage(
                     internalGetCurProgressFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               default: {
@@ -657,12 +657,44 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       }
       private int bitField0_;
 
+      private boolean isContentClosed_ ;
+      /**
+       * <code>bool is_content_closed = 1;</code>
+       * @return The isContentClosed.
+       */
+      @java.lang.Override
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
+      }
+      /**
+       * <code>bool is_content_closed = 1;</code>
+       * @param value The isContentClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsContentClosed(boolean value) {
+
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_content_closed = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isContentClosed_ = false;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo> stageList_ =
         java.util.Collections.emptyList();
       private void ensureStageListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           stageList_ = new java.util.ArrayList<emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo>(stageList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -806,7 +838,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       public Builder clearStageList() {
         if (stageListBuilder_ == null) {
           stageList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           stageListBuilder_.clear();
@@ -883,131 +915,12 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
           stageListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo, emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfo.Builder, emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.RogueDiaryStageInfoOrBuilder>(
                   stageList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           stageList_ = null;
         }
         return stageListBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress curProgress_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder> curProgressBuilder_;
-      /**
-       * <code>.RogueDiaryProgress cur_progress = 4;</code>
-       * @return Whether the curProgress field is set.
-       */
-      public boolean hasCurProgress() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.RogueDiaryProgress cur_progress = 4;</code>
-       * @return The curProgress.
-       */
-      public emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress getCurProgress() {
-        if (curProgressBuilder_ == null) {
-          return curProgress_ == null ? emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.getDefaultInstance() : curProgress_;
-        } else {
-          return curProgressBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.RogueDiaryProgress cur_progress = 4;</code>
-       */
-      public Builder setCurProgress(emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress value) {
-        if (curProgressBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          curProgress_ = value;
-        } else {
-          curProgressBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.RogueDiaryProgress cur_progress = 4;</code>
-       */
-      public Builder setCurProgress(
-          emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder builderForValue) {
-        if (curProgressBuilder_ == null) {
-          curProgress_ = builderForValue.build();
-        } else {
-          curProgressBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.RogueDiaryProgress cur_progress = 4;</code>
-       */
-      public Builder mergeCurProgress(emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress value) {
-        if (curProgressBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            curProgress_ != null &&
-            curProgress_ != emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.getDefaultInstance()) {
-            getCurProgressBuilder().mergeFrom(value);
-          } else {
-            curProgress_ = value;
-          }
-        } else {
-          curProgressBuilder_.mergeFrom(value);
-        }
-        if (curProgress_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.RogueDiaryProgress cur_progress = 4;</code>
-       */
-      public Builder clearCurProgress() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        curProgress_ = null;
-        if (curProgressBuilder_ != null) {
-          curProgressBuilder_.dispose();
-          curProgressBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.RogueDiaryProgress cur_progress = 4;</code>
-       */
-      public emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder getCurProgressBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetCurProgressFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.RogueDiaryProgress cur_progress = 4;</code>
-       */
-      public emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder getCurProgressOrBuilder() {
-        if (curProgressBuilder_ != null) {
-          return curProgressBuilder_.getMessageOrBuilder();
-        } else {
-          return curProgress_ == null ?
-              emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.getDefaultInstance() : curProgress_;
-        }
-      }
-      /**
-       * <code>.RogueDiaryProgress cur_progress = 4;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder> 
-          internalGetCurProgressFieldBuilder() {
-        if (curProgressBuilder_ == null) {
-          curProgressBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder>(
-                  getCurProgress(),
-                  getParentForChildren(),
-                  isClean());
-          curProgress_ = null;
-        }
-        return curProgressBuilder_;
       }
 
       private boolean isHaveProgress_ ;
@@ -1042,36 +955,123 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
         return this;
       }
 
-      private boolean isContentClosed_ ;
+      private emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress curProgress_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder> curProgressBuilder_;
       /**
-       * <code>bool is_content_closed = 1;</code>
-       * @return The isContentClosed.
+       * <code>.RogueDiaryProgress cur_progress = 4;</code>
+       * @return Whether the curProgress field is set.
        */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
+      public boolean hasCurProgress() {
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>bool is_content_closed = 1;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
+       * <code>.RogueDiaryProgress cur_progress = 4;</code>
+       * @return The curProgress.
        */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
+      public emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress getCurProgress() {
+        if (curProgressBuilder_ == null) {
+          return curProgress_ == null ? emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.getDefaultInstance() : curProgress_;
+        } else {
+          return curProgressBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.RogueDiaryProgress cur_progress = 4;</code>
+       */
+      public Builder setCurProgress(emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress value) {
+        if (curProgressBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          curProgress_ = value;
+        } else {
+          curProgressBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_content_closed = 1;</code>
-       * @return This builder for chaining.
+       * <code>.RogueDiaryProgress cur_progress = 4;</code>
        */
-      public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isContentClosed_ = false;
+      public Builder setCurProgress(
+          emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder builderForValue) {
+        if (curProgressBuilder_ == null) {
+          curProgress_ = builderForValue.build();
+        } else {
+          curProgressBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.RogueDiaryProgress cur_progress = 4;</code>
+       */
+      public Builder mergeCurProgress(emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress value) {
+        if (curProgressBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            curProgress_ != null &&
+            curProgress_ != emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.getDefaultInstance()) {
+            getCurProgressBuilder().mergeFrom(value);
+          } else {
+            curProgress_ = value;
+          }
+        } else {
+          curProgressBuilder_.mergeFrom(value);
+        }
+        if (curProgress_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.RogueDiaryProgress cur_progress = 4;</code>
+       */
+      public Builder clearCurProgress() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        curProgress_ = null;
+        if (curProgressBuilder_ != null) {
+          curProgressBuilder_.dispose();
+          curProgressBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.RogueDiaryProgress cur_progress = 4;</code>
+       */
+      public emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder getCurProgressBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetCurProgressFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.RogueDiaryProgress cur_progress = 4;</code>
+       */
+      public emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder getCurProgressOrBuilder() {
+        if (curProgressBuilder_ != null) {
+          return curProgressBuilder_.getMessageOrBuilder();
+        } else {
+          return curProgress_ == null ?
+              emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.getDefaultInstance() : curProgress_;
+        }
+      }
+      /**
+       * <code>.RogueDiaryProgress cur_progress = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder> 
+          internalGetCurProgressFieldBuilder() {
+        if (curProgressBuilder_ == null) {
+          curProgressBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgressOrBuilder>(
+                  getCurProgress(),
+                  getParentForChildren(),
+                  isClean());
+          curProgress_ = null;
+        }
+        return curProgressBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:RogueDiaryActivityDetailInfo)
@@ -1142,10 +1142,10 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
       "\n\"RogueDiaryActivityDetailInfo.proto\032\030Ro" +
       "gueDiaryProgress.proto\032\031RogueDiaryStageI" +
       "nfo.proto\"\250\001\n\034RogueDiaryActivityDetailIn" +
-      "fo\022(\n\nstage_list\030\002 \003(\0132\024.RogueDiaryStage" +
-      "Info\022)\n\014cur_progress\030\004 \001(\0132\023.RogueDiaryP" +
-      "rogress\022\030\n\020is_have_progress\030\003 \001(\010\022\031\n\021is_" +
-      "content_closed\030\001 \001(\010B\033\n\031emu.grasscutter." +
+      "fo\022\031\n\021is_content_closed\030\001 \001(\010\022(\n\nstage_l" +
+      "ist\030\002 \003(\0132\024.RogueDiaryStageInfo\022\030\n\020is_ha" +
+      "ve_progress\030\003 \001(\010\022)\n\014cur_progress\030\004 \001(\0132" +
+      "\023.RogueDiaryProgressB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1159,7 +1159,7 @@ public final class RogueDiaryActivityDetailInfoOuterClass extends com.google.pro
     internal_static_RogueDiaryActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RogueDiaryActivityDetailInfo_descriptor,
-        new java.lang.String[] { "StageList", "CurProgress", "IsHaveProgress", "IsContentClosed", });
+        new java.lang.String[] { "IsContentClosed", "StageList", "IsHaveProgress", "CurProgress", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.getDescriptor();
     emu.grasscutter.net.proto.RogueDiaryStageInfoOuterClass.getDescriptor();

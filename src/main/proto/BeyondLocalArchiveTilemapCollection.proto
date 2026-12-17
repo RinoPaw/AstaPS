@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalTilemapData.proto";
+
+message BeyondLocalArchiveTilemapCollection {
+  repeated BeyondLocalTilemapData tilemap_list = 1;
+}

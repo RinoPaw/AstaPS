@@ -31,12 +31,16 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 floor_id = 5;</code>
+     * <code>uint32 floor_id = 3;</code>
      * @return The floorId.
      */
     int getFloorId();
   }
   /**
+   * <pre>
+   * CmdId: 28488
+   * </pre>
+   *
    * Protobuf type {@code TowerGetFloorStarRewardReq}
    */
   public static final class TowerGetFloorStarRewardReq extends
@@ -78,10 +82,10 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
               emu.grasscutter.net.proto.TowerGetFloorStarRewardReqOuterClass.TowerGetFloorStarRewardReq.class, emu.grasscutter.net.proto.TowerGetFloorStarRewardReqOuterClass.TowerGetFloorStarRewardReq.Builder.class);
     }
 
-    public static final int FLOOR_ID_FIELD_NUMBER = 5;
+    public static final int FLOOR_ID_FIELD_NUMBER = 3;
     private int floorId_ = 0;
     /**
-     * <code>uint32 floor_id = 5;</code>
+     * <code>uint32 floor_id = 3;</code>
      * @return The floorId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (floorId_ != 0) {
-        output.writeUInt32(5, floorId_);
+        output.writeUInt32(3, floorId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
       int size = 0;
       if (floorId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, floorId_);
+          .computeUInt32Size(3, floorId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28488
+     * </pre>
+     *
      * Protobuf type {@code TowerGetFloorStarRewardReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 24: {
                 floorId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
 
       private int floorId_ ;
       /**
-       * <code>uint32 floor_id = 5;</code>
+       * <code>uint32 floor_id = 3;</code>
        * @return The floorId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
         return floorId_;
       }
       /**
-       * <code>uint32 floor_id = 5;</code>
+       * <code>uint32 floor_id = 3;</code>
        * @param value The floorId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 floor_id = 5;</code>
+       * <code>uint32 floor_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearFloorId() {
@@ -482,7 +490,7 @@ public final class TowerGetFloorStarRewardReqOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n TowerGetFloorStarRewardReq.proto\".\n\032To" +
-      "werGetFloorStarRewardReq\022\020\n\010floor_id\030\005 \001" +
+      "werGetFloorStarRewardReq\022\020\n\010floor_id\030\003 \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

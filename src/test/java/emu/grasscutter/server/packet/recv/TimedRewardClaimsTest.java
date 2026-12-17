@@ -191,7 +191,7 @@ class TimedRewardClaimsTest {
                         session,
                         null,
                         _TakeDailyTaskScoreRewardReq.getDefaultInstance().toByteArray());
-        assertEquals(PacketOpcodes.TakeDailyTaskScoreRewardRsp, sent.getFirst().getOpcode());
+        assertEquals(PacketOpcodes._TakeDailyTaskScoreRewardRsp, sent.getFirst().getOpcode());
         return _TakeDailyTaskScoreRewardRsp.parseFrom(sent.getFirst().getData());
     }
 

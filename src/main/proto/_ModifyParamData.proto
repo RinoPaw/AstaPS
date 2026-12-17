@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _ModifyParamData {
+  uint32 FHANOAEFEKB = 1;
+  repeated int32 param_index = 2;
+  oneof detail {
+    uint32 uint_value = 11;
+    int32 int_value = 12;
+    bool bool_value = 13;
+    float float_value = 14;
+    string string_value = 15;
+  }
+}

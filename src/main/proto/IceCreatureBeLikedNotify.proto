@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KJHPKEPJLFD.proto";
+import "LBFMIDMNLFF.proto";
+
+// CmdId: 26521
+message IceCreatureBeLikedNotify {
+  uint32 KOLFOIAGNHD = 5;
+  repeated LBFMIDMNLFF JLMCEJHGBKF = 8;
+  uint32 FAMFMAFAFLF = 11;
+  repeated KJHPKEPJLFD IDDJGKEJLHJ = 13;
+}

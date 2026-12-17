@@ -31,10 +31,10 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bytes client_secret_key = 5;</code>
-     * @return The clientSecretKey.
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
      */
-    com.google.protobuf.ByteString getClientSecretKey();
+    int getRetcode();
 
     /**
      * <code>repeated .RegionSimpleInfo region_list = 2;</code>
@@ -61,6 +61,12 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
         int index);
 
     /**
+     * <code>bytes client_secret_key = 5;</code>
+     * @return The clientSecretKey.
+     */
+    com.google.protobuf.ByteString getClientSecretKey();
+
+    /**
      * <code>bytes client_custom_config_encrypted = 6;</code>
      * @return The clientCustomConfigEncrypted.
      */
@@ -71,12 +77,6 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
      * @return The enableLoginPc.
      */
     boolean getEnableLoginPc();
-
-    /**
-     * <code>int32 retcode = 1;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
    * Protobuf type {@code QueryRegionListHttpRsp}
@@ -100,8 +100,8 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       super(builder);
     }
     private QueryRegionListHttpRsp() {
-      clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
       regionList_ = java.util.Collections.emptyList();
+      clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
       clientCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
     }
 
@@ -123,15 +123,15 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.QueryRegionListHttpRspOuterClass.QueryRegionListHttpRsp.class, emu.grasscutter.net.proto.QueryRegionListHttpRspOuterClass.QueryRegionListHttpRsp.Builder.class);
     }
 
-    public static final int CLIENT_SECRET_KEY_FIELD_NUMBER = 5;
-    private com.google.protobuf.ByteString clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
+    public static final int RETCODE_FIELD_NUMBER = 1;
+    private int retcode_ = 0;
     /**
-     * <code>bytes client_secret_key = 5;</code>
-     * @return The clientSecretKey.
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
      */
     @java.lang.Override
-    public com.google.protobuf.ByteString getClientSecretKey() {
-      return clientSecretKey_;
+    public int getRetcode() {
+      return retcode_;
     }
 
     public static final int REGION_LIST_FIELD_NUMBER = 2;
@@ -175,6 +175,17 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       return regionList_.get(index);
     }
 
+    public static final int CLIENT_SECRET_KEY_FIELD_NUMBER = 5;
+    private com.google.protobuf.ByteString clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
+    /**
+     * <code>bytes client_secret_key = 5;</code>
+     * @return The clientSecretKey.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString getClientSecretKey() {
+      return clientSecretKey_;
+    }
+
     public static final int CLIENT_CUSTOM_CONFIG_ENCRYPTED_FIELD_NUMBER = 6;
     private com.google.protobuf.ByteString clientCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
     /**
@@ -195,17 +206,6 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
     @java.lang.Override
     public boolean getEnableLoginPc() {
       return enableLoginPc_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 1;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 1;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -290,16 +290,16 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.QueryRegionListHttpRspOuterClass.QueryRegionListHttpRsp other = (emu.grasscutter.net.proto.QueryRegionListHttpRspOuterClass.QueryRegionListHttpRsp) obj;
 
-      if (!getClientSecretKey()
-          .equals(other.getClientSecretKey())) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getRegionListList()
           .equals(other.getRegionListList())) return false;
+      if (!getClientSecretKey()
+          .equals(other.getClientSecretKey())) return false;
       if (!getClientCustomConfigEncrypted()
           .equals(other.getClientCustomConfigEncrypted())) return false;
       if (getEnableLoginPc()
           != other.getEnableLoginPc()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -311,19 +311,19 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CLIENT_SECRET_KEY_FIELD_NUMBER;
-      hash = (53 * hash) + getClientSecretKey().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getRegionListCount() > 0) {
         hash = (37 * hash) + REGION_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getRegionListList().hashCode();
       }
+      hash = (37 * hash) + CLIENT_SECRET_KEY_FIELD_NUMBER;
+      hash = (53 * hash) + getClientSecretKey().hashCode();
       hash = (37 * hash) + CLIENT_CUSTOM_CONFIG_ENCRYPTED_FIELD_NUMBER;
       hash = (53 * hash) + getClientCustomConfigEncrypted().hashCode();
       hash = (37 * hash) + ENABLE_LOGIN_PC_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getEnableLoginPc());
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -455,7 +455,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
+        retcode_ = 0;
         if (regionListBuilder_ == null) {
           regionList_ = java.util.Collections.emptyList();
         } else {
@@ -463,9 +463,9 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
           regionListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
+        clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
         clientCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
         enableLoginPc_ = false;
-        retcode_ = 0;
         return this;
       }
 
@@ -513,16 +513,16 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.QueryRegionListHttpRspOuterClass.QueryRegionListHttpRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.clientSecretKey_ = clientSecretKey_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.clientCustomConfigEncrypted_ = clientCustomConfigEncrypted_;
+          result.clientSecretKey_ = clientSecretKey_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.enableLoginPc_ = enableLoginPc_;
+          result.clientCustomConfigEncrypted_ = clientCustomConfigEncrypted_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.retcode_ = retcode_;
+          result.enableLoginPc_ = enableLoginPc_;
         }
       }
 
@@ -538,8 +538,8 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QueryRegionListHttpRspOuterClass.QueryRegionListHttpRsp other) {
         if (other == emu.grasscutter.net.proto.QueryRegionListHttpRspOuterClass.QueryRegionListHttpRsp.getDefaultInstance()) return this;
-        if (!other.getClientSecretKey().isEmpty()) {
-          setClientSecretKey(other.getClientSecretKey());
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         if (regionListBuilder_ == null) {
           if (!other.regionList_.isEmpty()) {
@@ -567,14 +567,14 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
             }
           }
         }
+        if (!other.getClientSecretKey().isEmpty()) {
+          setClientSecretKey(other.getClientSecretKey());
+        }
         if (!other.getClientCustomConfigEncrypted().isEmpty()) {
           setClientCustomConfigEncrypted(other.getClientCustomConfigEncrypted());
         }
         if (other.getEnableLoginPc() != false) {
           setEnableLoginPc(other.getEnableLoginPc());
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -602,7 +602,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -620,17 +620,17 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
               } // case 18
               case 42: {
                 clientSecretKey_ = input.readBytes();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 42
               case 50: {
                 clientCustomConfigEncrypted_ = input.readBytes();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 50
               case 56: {
                 enableLoginPc_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 56
               default: {
@@ -650,34 +650,34 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.ByteString clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
+      private int retcode_ ;
       /**
-       * <code>bytes client_secret_key = 5;</code>
-       * @return The clientSecretKey.
+       * <code>int32 retcode = 1;</code>
+       * @return The retcode.
        */
       @java.lang.Override
-      public com.google.protobuf.ByteString getClientSecretKey() {
-        return clientSecretKey_;
+      public int getRetcode() {
+        return retcode_;
       }
       /**
-       * <code>bytes client_secret_key = 5;</code>
-       * @param value The clientSecretKey to set.
+       * <code>int32 retcode = 1;</code>
+       * @param value The retcode to set.
        * @return This builder for chaining.
        */
-      public Builder setClientSecretKey(com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        clientSecretKey_ = value;
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bytes client_secret_key = 5;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearClientSecretKey() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        clientSecretKey_ = getDefaultInstance().getClientSecretKey();
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -916,6 +916,38 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
         return regionListBuilder_;
       }
 
+      private com.google.protobuf.ByteString clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
+      /**
+       * <code>bytes client_secret_key = 5;</code>
+       * @return The clientSecretKey.
+       */
+      @java.lang.Override
+      public com.google.protobuf.ByteString getClientSecretKey() {
+        return clientSecretKey_;
+      }
+      /**
+       * <code>bytes client_secret_key = 5;</code>
+       * @param value The clientSecretKey to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientSecretKey(com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        clientSecretKey_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bytes client_secret_key = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClientSecretKey() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        clientSecretKey_ = getDefaultInstance().getClientSecretKey();
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.ByteString clientCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
       /**
        * <code>bytes client_custom_config_encrypted = 6;</code>
@@ -933,7 +965,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       public Builder setClientCustomConfigEncrypted(com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         clientCustomConfigEncrypted_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -942,7 +974,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearClientCustomConfigEncrypted() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         clientCustomConfigEncrypted_ = getDefaultInstance().getClientCustomConfigEncrypted();
         onChanged();
         return this;
@@ -965,7 +997,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
       public Builder setEnableLoginPc(boolean value) {
 
         enableLoginPc_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -974,40 +1006,8 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearEnableLoginPc() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        enableLoginPc_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 1;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 1;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        retcode_ = 0;
+        enableLoginPc_ = false;
         onChanged();
         return this;
       }
@@ -1079,10 +1079,10 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034QueryRegionListHttpRsp.proto\032\026RegionSi" +
       "mpleInfo.proto\"\255\001\n\026QueryRegionListHttpRs" +
-      "p\022\031\n\021client_secret_key\030\005 \001(\014\022&\n\013region_l" +
-      "ist\030\002 \003(\0132\021.RegionSimpleInfo\022&\n\036client_c" +
-      "ustom_config_encrypted\030\006 \001(\014\022\027\n\017enable_l" +
-      "ogin_pc\030\007 \001(\010\022\017\n\007retcode\030\001 \001(\005B\033\n\031emu.gr" +
+      "p\022\017\n\007retcode\030\001 \001(\005\022&\n\013region_list\030\002 \003(\0132" +
+      "\021.RegionSimpleInfo\022\031\n\021client_secret_key\030" +
+      "\005 \001(\014\022&\n\036client_custom_config_encrypted\030" +
+      "\006 \001(\014\022\027\n\017enable_login_pc\030\007 \001(\010B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1095,7 +1095,7 @@ public final class QueryRegionListHttpRspOuterClass extends com.google.protobuf.
     internal_static_QueryRegionListHttpRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_QueryRegionListHttpRsp_descriptor,
-        new java.lang.String[] { "ClientSecretKey", "RegionList", "ClientCustomConfigEncrypted", "EnableLoginPc", "Retcode", });
+        new java.lang.String[] { "Retcode", "RegionList", "ClientSecretKey", "ClientCustomConfigEncrypted", "EnableLoginPc", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.RegionSimpleInfoOuterClass.getDescriptor();
   }

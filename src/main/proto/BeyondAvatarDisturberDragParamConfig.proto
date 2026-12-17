@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondAvatarDisturberDragParamGadgetConfig.proto";
+import "BeyondAvatarDisturberDragParamLocalPosConfig.proto";
+import "BeyondAvatarDisturberDragParamWorldPosConfig.proto";
+import "BeyondAvatarDragAimType.proto";
+
+message BeyondAvatarDisturberDragParamConfig {
+  BeyondAvatarDragAimType aim_type = 1;
+  oneof detail {
+    BeyondAvatarDisturberDragParamLocalPosConfig beyond_avatar_disturber_drag_param_local_pos = 11;
+    BeyondAvatarDisturberDragParamWorldPosConfig beyond_avatar_disturber_drag_param_world_pos = 12;
+    BeyondAvatarDisturberDragParamGadgetConfig beyond_avatar_disturber_drag_param_gadget = 13;
+  }
+}

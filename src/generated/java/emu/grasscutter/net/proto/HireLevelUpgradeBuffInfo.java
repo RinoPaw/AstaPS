@@ -31,21 +31,21 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
-     * @return A list containing the mOLFPGIEHLM.
+     * <code>repeated uint32 DPEMKECBMNG = 6;</code>
+     * @return A list containing the dPEMKECBMNG.
      */
-    java.util.List<java.lang.Integer> getMOLFPGIEHLMList();
+    java.util.List<java.lang.Integer> getDPEMKECBMNGList();
     /**
-     * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
-     * @return The count of mOLFPGIEHLM.
+     * <code>repeated uint32 DPEMKECBMNG = 6;</code>
+     * @return The count of dPEMKECBMNG.
      */
-    int getMOLFPGIEHLMCount();
+    int getDPEMKECBMNGCount();
     /**
-     * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
+     * <code>repeated uint32 DPEMKECBMNG = 6;</code>
      * @param index The index of the element to return.
-     * @return The mOLFPGIEHLM at the given index.
+     * @return The dPEMKECBMNG at the given index.
      */
-    int getMOLFPGIEHLM(int index);
+    int getDPEMKECBMNG(int index);
   }
   /**
    * Protobuf type {@code _HireLevelUpgradeBuffInfo}
@@ -69,7 +69,7 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
       super(builder);
     }
     private _HireLevelUpgradeBuffInfo() {
-      mOLFPGIEHLM_ = emptyIntList();
+      dPEMKECBMNG_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -90,35 +90,35 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.class, emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.Builder.class);
     }
 
-    public static final int MOLFPGIEHLM_FIELD_NUMBER = 20000;
+    public static final int DPEMKECBMNG_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mOLFPGIEHLM_ =
+    private com.google.protobuf.Internal.IntList dPEMKECBMNG_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
-     * @return A list containing the mOLFPGIEHLM.
+     * <code>repeated uint32 DPEMKECBMNG = 6;</code>
+     * @return A list containing the dPEMKECBMNG.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getMOLFPGIEHLMList() {
-      return mOLFPGIEHLM_;
+        getDPEMKECBMNGList() {
+      return dPEMKECBMNG_;
     }
     /**
-     * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
-     * @return The count of mOLFPGIEHLM.
+     * <code>repeated uint32 DPEMKECBMNG = 6;</code>
+     * @return The count of dPEMKECBMNG.
      */
-    public int getMOLFPGIEHLMCount() {
-      return mOLFPGIEHLM_.size();
+    public int getDPEMKECBMNGCount() {
+      return dPEMKECBMNG_.size();
     }
     /**
-     * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
+     * <code>repeated uint32 DPEMKECBMNG = 6;</code>
      * @param index The index of the element to return.
-     * @return The mOLFPGIEHLM at the given index.
+     * @return The dPEMKECBMNG at the given index.
      */
-    public int getMOLFPGIEHLM(int index) {
-      return mOLFPGIEHLM_.getInt(index);
+    public int getDPEMKECBMNG(int index) {
+      return dPEMKECBMNG_.getInt(index);
     }
-    private int mOLFPGIEHLMMemoizedSerializedSize = -1;
+    private int dPEMKECBMNGMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -135,12 +135,12 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getMOLFPGIEHLMList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(mOLFPGIEHLMMemoizedSerializedSize);
+      if (getDPEMKECBMNGList().size() > 0) {
+        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(dPEMKECBMNGMemoizedSerializedSize);
       }
-      for (int i = 0; i < mOLFPGIEHLM_.size(); i++) {
-        output.writeUInt32NoTag(mOLFPGIEHLM_.getInt(i));
+      for (int i = 0; i < dPEMKECBMNG_.size(); i++) {
+        output.writeUInt32NoTag(dPEMKECBMNG_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -148,17 +148,17 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < mOLFPGIEHLM_.size(); i++) {
+        for (int i = 0; i < dPEMKECBMNG_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mOLFPGIEHLM_.getInt(i));
+            .computeUInt32SizeNoTag(dPEMKECBMNG_.getInt(i));
         }
         size += dataSize;
-        if (!getMOLFPGIEHLMList().isEmpty()) {
-          size += 3;
+        if (!getDPEMKECBMNGList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        mOLFPGIEHLMMemoizedSerializedSize = dataSize;
+        dPEMKECBMNGMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -184,8 +184,8 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo other = (emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo) obj;
 
-      if (!getMOLFPGIEHLMList()
-          .equals(other.getMOLFPGIEHLMList())) return false;
+      if (!getDPEMKECBMNGList()
+          .equals(other.getDPEMKECBMNGList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -197,9 +197,9 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getMOLFPGIEHLMCount() > 0) {
-        hash = (37 * hash) + MOLFPGIEHLM_FIELD_NUMBER;
-        hash = (53 * hash) + getMOLFPGIEHLMList().hashCode();
+      if (getDPEMKECBMNGCount() > 0) {
+        hash = (37 * hash) + DPEMKECBMNG_FIELD_NUMBER;
+        hash = (53 * hash) + getDPEMKECBMNGList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -332,7 +332,7 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mOLFPGIEHLM_ = emptyIntList();
+        dPEMKECBMNG_ = emptyIntList();
         return this;
       }
 
@@ -367,8 +367,8 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          mOLFPGIEHLM_.makeImmutable();
-          result.mOLFPGIEHLM_ = mOLFPGIEHLM_;
+          dPEMKECBMNG_.makeImmutable();
+          result.dPEMKECBMNG_ = dPEMKECBMNG_;
         }
       }
 
@@ -384,14 +384,14 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo other) {
         if (other == emu.grasscutter.net.proto.HireLevelUpgradeBuffInfo._HireLevelUpgradeBuffInfo.getDefaultInstance()) return this;
-        if (!other.mOLFPGIEHLM_.isEmpty()) {
-          if (mOLFPGIEHLM_.isEmpty()) {
-            mOLFPGIEHLM_ = other.mOLFPGIEHLM_;
-            mOLFPGIEHLM_.makeImmutable();
+        if (!other.dPEMKECBMNG_.isEmpty()) {
+          if (dPEMKECBMNG_.isEmpty()) {
+            dPEMKECBMNG_ = other.dPEMKECBMNG_;
+            dPEMKECBMNG_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureMOLFPGIEHLMIsMutable();
-            mOLFPGIEHLM_.addAll(other.mOLFPGIEHLM_);
+            ensureDPEMKECBMNGIsMutable();
+            dPEMKECBMNG_.addAll(other.dPEMKECBMNG_);
           }
           onChanged();
         }
@@ -419,22 +419,22 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 160000: {
+              case 48: {
                 int v = input.readUInt32();
-                ensureMOLFPGIEHLMIsMutable();
-                mOLFPGIEHLM_.addInt(v);
+                ensureDPEMKECBMNGIsMutable();
+                dPEMKECBMNG_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureMOLFPGIEHLMIsMutable();
+                ensureDPEMKECBMNGIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  mOLFPGIEHLM_.addInt(input.readUInt32());
+                  dPEMKECBMNG_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -452,85 +452,85 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mOLFPGIEHLM_ = emptyIntList();
-      private void ensureMOLFPGIEHLMIsMutable() {
-        if (!mOLFPGIEHLM_.isModifiable()) {
-          mOLFPGIEHLM_ = makeMutableCopy(mOLFPGIEHLM_);
+      private com.google.protobuf.Internal.IntList dPEMKECBMNG_ = emptyIntList();
+      private void ensureDPEMKECBMNGIsMutable() {
+        if (!dPEMKECBMNG_.isModifiable()) {
+          dPEMKECBMNG_ = makeMutableCopy(dPEMKECBMNG_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
-       * @return A list containing the mOLFPGIEHLM.
+       * <code>repeated uint32 DPEMKECBMNG = 6;</code>
+       * @return A list containing the dPEMKECBMNG.
        */
       public java.util.List<java.lang.Integer>
-          getMOLFPGIEHLMList() {
-        mOLFPGIEHLM_.makeImmutable();
-        return mOLFPGIEHLM_;
+          getDPEMKECBMNGList() {
+        dPEMKECBMNG_.makeImmutable();
+        return dPEMKECBMNG_;
       }
       /**
-       * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
-       * @return The count of mOLFPGIEHLM.
+       * <code>repeated uint32 DPEMKECBMNG = 6;</code>
+       * @return The count of dPEMKECBMNG.
        */
-      public int getMOLFPGIEHLMCount() {
-        return mOLFPGIEHLM_.size();
+      public int getDPEMKECBMNGCount() {
+        return dPEMKECBMNG_.size();
       }
       /**
-       * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
+       * <code>repeated uint32 DPEMKECBMNG = 6;</code>
        * @param index The index of the element to return.
-       * @return The mOLFPGIEHLM at the given index.
+       * @return The dPEMKECBMNG at the given index.
        */
-      public int getMOLFPGIEHLM(int index) {
-        return mOLFPGIEHLM_.getInt(index);
+      public int getDPEMKECBMNG(int index) {
+        return dPEMKECBMNG_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
+       * <code>repeated uint32 DPEMKECBMNG = 6;</code>
        * @param index The index to set the value at.
-       * @param value The mOLFPGIEHLM to set.
+       * @param value The dPEMKECBMNG to set.
        * @return This builder for chaining.
        */
-      public Builder setMOLFPGIEHLM(
+      public Builder setDPEMKECBMNG(
           int index, int value) {
 
-        ensureMOLFPGIEHLMIsMutable();
-        mOLFPGIEHLM_.setInt(index, value);
+        ensureDPEMKECBMNGIsMutable();
+        dPEMKECBMNG_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
-       * @param value The mOLFPGIEHLM to add.
+       * <code>repeated uint32 DPEMKECBMNG = 6;</code>
+       * @param value The dPEMKECBMNG to add.
        * @return This builder for chaining.
        */
-      public Builder addMOLFPGIEHLM(int value) {
+      public Builder addDPEMKECBMNG(int value) {
 
-        ensureMOLFPGIEHLMIsMutable();
-        mOLFPGIEHLM_.addInt(value);
+        ensureDPEMKECBMNGIsMutable();
+        dPEMKECBMNG_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
-       * @param values The mOLFPGIEHLM to add.
+       * <code>repeated uint32 DPEMKECBMNG = 6;</code>
+       * @param values The dPEMKECBMNG to add.
        * @return This builder for chaining.
        */
-      public Builder addAllMOLFPGIEHLM(
+      public Builder addAllDPEMKECBMNG(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMOLFPGIEHLMIsMutable();
+        ensureDPEMKECBMNGIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mOLFPGIEHLM_);
+            values, dPEMKECBMNG_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MOLFPGIEHLM = 20000;</code>
+       * <code>repeated uint32 DPEMKECBMNG = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMOLFPGIEHLM() {
-        mOLFPGIEHLM_ = emptyIntList();
+      public Builder clearDPEMKECBMNG() {
+        dPEMKECBMNG_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -601,10 +601,9 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_HireLevelUpgradeBuffInfo.proto\"2\n\031_Hi" +
-      "reLevelUpgradeBuffInfo\022\025\n\013MOLFPGIEHLM\030\240\234" +
-      "\001 \003(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "\n\037_HireLevelUpgradeBuffInfo.proto\"0\n\031_Hi" +
+      "reLevelUpgradeBuffInfo\022\023\n\013DPEMKECBMNG\030\006 " +
+      "\003(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -615,7 +614,7 @@ public final class HireLevelUpgradeBuffInfo extends com.google.protobuf.Generate
     internal_static__HireLevelUpgradeBuffInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__HireLevelUpgradeBuffInfo_descriptor,
-        new java.lang.String[] { "MOLFPGIEHLM", });
+        new java.lang.String[] { "DPEMKECBMNG", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

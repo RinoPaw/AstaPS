@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KDPFLHILCNP.proto";
+import "_CurrentPhase.proto";
+import "_EquipStuff.proto";
+import "_NormalStuff.proto";
+
+message BeyondSceneStuffData {
+  _CurrentPhase MHMACIJHHNM = 1;
+  KDPFLHILCNP DBNGKKFFHBJ = 2;
+  uint32 guid = 3;
+  oneof detail {
+    _NormalStuff normal_stuff = 100;
+    _EquipStuff equip_stuff = 101;
+  }
+}

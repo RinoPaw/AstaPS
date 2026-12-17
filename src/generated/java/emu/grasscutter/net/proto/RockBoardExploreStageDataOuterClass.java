@@ -31,6 +31,12 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
      * <code>bool is_open = 2;</code>
      * @return The isOpen.
      */
@@ -47,12 +53,6 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
      * @return The openTime.
      */
     int getOpenTime();
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
   }
   /**
    * Protobuf type {@code RockBoardExploreStageData}
@@ -96,6 +96,17 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
               emu.grasscutter.net.proto.RockBoardExploreStageDataOuterClass.RockBoardExploreStageData.class, emu.grasscutter.net.proto.RockBoardExploreStageDataOuterClass.RockBoardExploreStageData.Builder.class);
     }
 
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
     public static final int IS_OPEN_FIELD_NUMBER = 2;
     private boolean isOpen_ = false;
     /**
@@ -127,17 +138,6 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
     @java.lang.Override
     public int getOpenTime() {
       return openTime_;
-    }
-
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.RockBoardExploreStageDataOuterClass.RockBoardExploreStageData other = (emu.grasscutter.net.proto.RockBoardExploreStageDataOuterClass.RockBoardExploreStageData) obj;
 
+      if (getStageId()
+          != other.getStageId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (getIsFinish()
           != other.getIsFinish()) return false;
       if (getOpenTime()
           != other.getOpenTime()) return false;
-      if (getStageId()
-          != other.getStageId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,6 +229,8 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
@@ -237,8 +239,6 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
           getIsFinish());
       hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOpenTime();
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,10 +370,10 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        stageId_ = 0;
         isOpen_ = false;
         isFinish_ = false;
         openTime_ = 0;
-        stageId_ = 0;
         return this;
       }
 
@@ -408,16 +408,16 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
       private void buildPartial0(emu.grasscutter.net.proto.RockBoardExploreStageDataOuterClass.RockBoardExploreStageData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isFinish_ = isFinish_;
+          result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.openTime_ = openTime_;
+          result.isFinish_ = isFinish_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.stageId_ = stageId_;
+          result.openTime_ = openTime_;
         }
       }
 
@@ -433,6 +433,9 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RockBoardExploreStageDataOuterClass.RockBoardExploreStageData other) {
         if (other == emu.grasscutter.net.proto.RockBoardExploreStageDataOuterClass.RockBoardExploreStageData.getDefaultInstance()) return this;
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
@@ -441,9 +444,6 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
         }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
-        }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -471,22 +471,22 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -506,6 +506,38 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
       }
       private int bitField0_;
 
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private boolean isOpen_ ;
       /**
        * <code>bool is_open = 2;</code>
@@ -523,7 +555,7 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -532,7 +564,7 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
         onChanged();
         return this;
@@ -555,7 +587,7 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
       public Builder setIsFinish(boolean value) {
 
         isFinish_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -564,7 +596,7 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         isFinish_ = false;
         onChanged();
         return this;
@@ -587,7 +619,7 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
       public Builder setOpenTime(int value) {
 
         openTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -596,40 +628,8 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        openTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        stageId_ = 0;
+        openTime_ = 0;
         onChanged();
         return this;
       }
@@ -700,9 +700,9 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037RockBoardExploreStageData.proto\"d\n\031Roc" +
-      "kBoardExploreStageData\022\017\n\007is_open\030\002 \001(\010\022" +
-      "\021\n\tis_finish\030\003 \001(\010\022\021\n\topen_time\030\004 \001(\r\022\020\n" +
-      "\010stage_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "kBoardExploreStageData\022\020\n\010stage_id\030\001 \001(\r" +
+      "\022\017\n\007is_open\030\002 \001(\010\022\021\n\tis_finish\030\003 \001(\010\022\021\n\t" +
+      "open_time\030\004 \001(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -714,7 +714,7 @@ public final class RockBoardExploreStageDataOuterClass extends com.google.protob
     internal_static_RockBoardExploreStageData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RockBoardExploreStageData_descriptor,
-        new java.lang.String[] { "IsOpen", "IsFinish", "OpenTime", "StageId", });
+        new java.lang.String[] { "StageId", "IsOpen", "IsFinish", "OpenTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

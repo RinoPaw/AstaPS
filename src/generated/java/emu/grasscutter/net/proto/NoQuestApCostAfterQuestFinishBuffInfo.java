@@ -31,16 +31,16 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 progress = 5;</code>
+     * <code>bool GPODNNIJAMG = 2;</code>
+     * @return The gPODNNIJAMG.
+     */
+    boolean getGPODNNIJAMG();
+
+    /**
+     * <code>uint32 progress = 9;</code>
      * @return The progress.
      */
     int getProgress();
-
-    /**
-     * <code>bool NHLOILJDDIP = 6;</code>
-     * @return The nHLOILJDDIP.
-     */
-    boolean getNHLOILJDDIP();
   }
   /**
    * Protobuf type {@code _NoQuestApCostAfterQuestFinishBuffInfo}
@@ -84,26 +84,26 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
               emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.class, emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.Builder.class);
     }
 
-    public static final int PROGRESS_FIELD_NUMBER = 5;
+    public static final int GPODNNIJAMG_FIELD_NUMBER = 2;
+    private boolean gPODNNIJAMG_ = false;
+    /**
+     * <code>bool GPODNNIJAMG = 2;</code>
+     * @return The gPODNNIJAMG.
+     */
+    @java.lang.Override
+    public boolean getGPODNNIJAMG() {
+      return gPODNNIJAMG_;
+    }
+
+    public static final int PROGRESS_FIELD_NUMBER = 9;
     private int progress_ = 0;
     /**
-     * <code>uint32 progress = 5;</code>
+     * <code>uint32 progress = 9;</code>
      * @return The progress.
      */
     @java.lang.Override
     public int getProgress() {
       return progress_;
-    }
-
-    public static final int NHLOILJDDIP_FIELD_NUMBER = 6;
-    private boolean nHLOILJDDIP_ = false;
-    /**
-     * <code>bool NHLOILJDDIP = 6;</code>
-     * @return The nHLOILJDDIP.
-     */
-    @java.lang.Override
-    public boolean getNHLOILJDDIP() {
-      return nHLOILJDDIP_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (progress_ != 0) {
-        output.writeUInt32(5, progress_);
+      if (gPODNNIJAMG_ != false) {
+        output.writeBool(2, gPODNNIJAMG_);
       }
-      if (nHLOILJDDIP_ != false) {
-        output.writeBool(6, nHLOILJDDIP_);
+      if (progress_ != 0) {
+        output.writeUInt32(9, progress_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (gPODNNIJAMG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(2, gPODNNIJAMG_);
+      }
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, progress_);
-      }
-      if (nHLOILJDDIP_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, nHLOILJDDIP_);
+          .computeUInt32Size(9, progress_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
       }
       emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo other = (emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo) obj;
 
+      if (getGPODNNIJAMG()
+          != other.getGPODNNIJAMG()) return false;
       if (getProgress()
           != other.getProgress()) return false;
-      if (getNHLOILJDDIP()
-          != other.getNHLOILJDDIP()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +177,11 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + GPODNNIJAMG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getGPODNNIJAMG());
       hash = (37 * hash) + PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getProgress();
-      hash = (37 * hash) + NHLOILJDDIP_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getNHLOILJDDIP());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,8 +313,8 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        gPODNNIJAMG_ = false;
         progress_ = 0;
-        nHLOILJDDIP_ = false;
         return this;
       }
 
@@ -349,10 +349,10 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
       private void buildPartial0(emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.progress_ = progress_;
+          result.gPODNNIJAMG_ = gPODNNIJAMG_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.nHLOILJDDIP_ = nHLOILJDDIP_;
+          result.progress_ = progress_;
         }
       }
 
@@ -368,11 +368,11 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
 
       public Builder mergeFrom(emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo other) {
         if (other == emu.grasscutter.net.proto.NoQuestApCostAfterQuestFinishBuffInfo._NoQuestApCostAfterQuestFinishBuffInfo.getDefaultInstance()) return this;
+        if (other.getGPODNNIJAMG() != false) {
+          setGPODNNIJAMG(other.getGPODNNIJAMG());
+        }
         if (other.getProgress() != 0) {
           setProgress(other.getProgress());
-        }
-        if (other.getNHLOILJDDIP() != false) {
-          setNHLOILJDDIP(other.getNHLOILJDDIP());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -398,16 +398,16 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 40: {
-                progress_ = input.readUInt32();
+              case 16: {
+                gPODNNIJAMG_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 48: {
-                nHLOILJDDIP_ = input.readBool();
+              } // case 16
+              case 72: {
+                progress_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -425,9 +425,41 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
       }
       private int bitField0_;
 
+      private boolean gPODNNIJAMG_ ;
+      /**
+       * <code>bool GPODNNIJAMG = 2;</code>
+       * @return The gPODNNIJAMG.
+       */
+      @java.lang.Override
+      public boolean getGPODNNIJAMG() {
+        return gPODNNIJAMG_;
+      }
+      /**
+       * <code>bool GPODNNIJAMG = 2;</code>
+       * @param value The gPODNNIJAMG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGPODNNIJAMG(boolean value) {
+
+        gPODNNIJAMG_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool GPODNNIJAMG = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGPODNNIJAMG() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        gPODNNIJAMG_ = false;
+        onChanged();
+        return this;
+      }
+
       private int progress_ ;
       /**
-       * <code>uint32 progress = 5;</code>
+       * <code>uint32 progress = 9;</code>
        * @return The progress.
        */
       @java.lang.Override
@@ -435,56 +467,24 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
         return progress_;
       }
       /**
-       * <code>uint32 progress = 5;</code>
+       * <code>uint32 progress = 9;</code>
        * @param value The progress to set.
        * @return This builder for chaining.
        */
       public Builder setProgress(int value) {
 
         progress_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 progress = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearProgress() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        progress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean nHLOILJDDIP_ ;
-      /**
-       * <code>bool NHLOILJDDIP = 6;</code>
-       * @return The nHLOILJDDIP.
-       */
-      @java.lang.Override
-      public boolean getNHLOILJDDIP() {
-        return nHLOILJDDIP_;
-      }
-      /**
-       * <code>bool NHLOILJDDIP = 6;</code>
-       * @param value The nHLOILJDDIP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNHLOILJDDIP(boolean value) {
-
-        nHLOILJDDIP_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool NHLOILJDDIP = 6;</code>
+       * <code>uint32 progress = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNHLOILJDDIP() {
+      public Builder clearProgress() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        nHLOILJDDIP_ = false;
+        progress_ = 0;
         onChanged();
         return this;
       }
@@ -556,8 +556,8 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n,_NoQuestApCostAfterQuestFinishBuffInfo" +
       ".proto\"O\n&_NoQuestApCostAfterQuestFinish" +
-      "BuffInfo\022\020\n\010progress\030\005 \001(\r\022\023\n\013NHLOILJDDI" +
-      "P\030\006 \001(\010B\033\n\031emu.grasscutter.net.protob\006pr" +
+      "BuffInfo\022\023\n\013GPODNNIJAMG\030\002 \001(\010\022\020\n\010progres" +
+      "s\030\t \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -569,7 +569,7 @@ public final class NoQuestApCostAfterQuestFinishBuffInfo extends com.google.prot
     internal_static__NoQuestApCostAfterQuestFinishBuffInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__NoQuestApCostAfterQuestFinishBuffInfo_descriptor,
-        new java.lang.String[] { "Progress", "NHLOILJDDIP", });
+        new java.lang.String[] { "GPODNNIJAMG", "Progress", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

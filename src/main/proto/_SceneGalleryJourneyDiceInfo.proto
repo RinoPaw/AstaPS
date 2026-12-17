@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _SceneGalleryJourneyDiceInfo {
+  repeated uint32 ICGMGPBPDOJ = 1;
+  uint32 LGPMKHDOJAO = 2;
+  uint32 kill_elite_monster_num = 3;
+  uint32 score = 4;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27058
+message ActivityGetCanGiveFriendGiftRsp {
+  int32 retcode = 4;
+  map<uint32, uint32> gift_num_map = 5;
+  uint32 schedule_id = 15;
+}

@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondParamValueDictConst.proto";
+import "JAHIIAKDPAN.proto";
+import "_CurrentPhase.proto";
+
+message MKOJCOCABIE {
+  uint32 slot_id = 1;
+  _CurrentPhase HJNKGJEOLDD = 2;
+  repeated JAHIIAKDPAN OMDPKLGLNHM = 3;
+  uint32 FLPHKLFIKHJ = 4;
+  uint32 LJIBPFFGIEN = 5;
+  uint32 APLICNLJKFE = 6;
+  float AKGEPLLPDGA = 7;
+  uint32 HPADHKMDJJN = 8;
+  bool HIEHKJCNNOJ = 9;
+  BeyondServerParamValue IJJNNIAGIIH = 10;
+  float CCJAOODGPAP = 11;
+  uint64 HIIELGGFIKB = 12;
+  uint64 CJIEGNODIHA = 13;
+}

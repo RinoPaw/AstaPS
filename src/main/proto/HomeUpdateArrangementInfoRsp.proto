@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 6503
 message HomeUpdateArrangementInfoRsp {
-  int32 retcode = 9;
+  int32 retcode = 6;
 }

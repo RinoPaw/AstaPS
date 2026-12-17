@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message ICCPPEPMDEJ {
-  string PAAJJAHNMJP = 1;
-  int32 IJJECLJEAHH = 3;
-  bool is_active = 2;
-}

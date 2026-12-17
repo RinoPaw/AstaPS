@@ -31,32 +31,32 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._BeyondPlayerInfo.OLNNFFJAAPM online_state = 2;</code>
-     * @return The enum numeric value on the wire for onlineState.
-     */
-    int getOnlineStateValue();
-    /**
-     * <code>._BeyondPlayerInfo.OLNNFFJAAPM online_state = 2;</code>
-     * @return The onlineState.
-     */
-    emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM getOnlineState();
-
-    /**
-     * <code>._BeyondPlayerInfo.EMLLHGLCCJJ world_type = 3;</code>
-     * @return The enum numeric value on the wire for worldType.
-     */
-    int getWorldTypeValue();
-    /**
-     * <code>._BeyondPlayerInfo.EMLLHGLCCJJ world_type = 3;</code>
-     * @return The worldType.
-     */
-    emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ getWorldType();
-
-    /**
      * <code>uint32 uid = 1;</code>
      * @return The uid.
      */
     int getUid();
+
+    /**
+     * <code>.BeyondPlayerOnlineState online_state = 2;</code>
+     * @return The enum numeric value on the wire for onlineState.
+     */
+    int getOnlineStateValue();
+    /**
+     * <code>.BeyondPlayerOnlineState online_state = 2;</code>
+     * @return The onlineState.
+     */
+    emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState getOnlineState();
+
+    /**
+     * <code>.BeyondPlayerWorldType world_type = 3;</code>
+     * @return The enum numeric value on the wire for worldType.
+     */
+    int getWorldTypeValue();
+    /**
+     * <code>.BeyondPlayerWorldType world_type = 3;</code>
+     * @return The worldType.
+     */
+    emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType getWorldType();
 
     /**
      * <code>._BydPlayerDetailOnlineInfo byd_player_detail_online_info = 11;</code>
@@ -119,240 +119,6 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.class, emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.Builder.class);
     }
 
-    /**
-     * Protobuf enum {@code _BeyondPlayerInfo.OLNNFFJAAPM}
-     */
-    public enum OLNNFFJAAPM
-        implements com.google.protobuf.ProtocolMessageEnum {
-      /**
-       * <code>OLNNFFJAAPM_OFFLINE = 0;</code>
-       */
-      OLNNFFJAAPM_OFFLINE(0),
-      /**
-       * <code>OLNNFFJAAPM_ONLINE = 1;</code>
-       */
-      OLNNFFJAAPM_ONLINE(1),
-      UNRECOGNIZED(-1),
-      ;
-
-      static {
-        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-          /* major= */ 4,
-          /* minor= */ 36,
-          /* patch= */ 2,
-          /* suffix= */ "",
-          "OLNNFFJAAPM");
-      }
-      /**
-       * <code>OLNNFFJAAPM_OFFLINE = 0;</code>
-       */
-      public static final int OLNNFFJAAPM_OFFLINE_VALUE = 0;
-      /**
-       * <code>OLNNFFJAAPM_ONLINE = 1;</code>
-       */
-      public static final int OLNNFFJAAPM_ONLINE_VALUE = 1;
-
-
-      public final int getNumber() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalArgumentException(
-              "Can't get the number of an unknown enum value.");
-        }
-        return value;
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static OLNNFFJAAPM valueOf(int value) {
-        return forNumber(value);
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       */
-      public static OLNNFFJAAPM forNumber(int value) {
-        switch (value) {
-          case 0: return OLNNFFJAAPM_OFFLINE;
-          case 1: return OLNNFFJAAPM_ONLINE;
-          default: return null;
-        }
-      }
-
-      public static com.google.protobuf.Internal.EnumLiteMap<OLNNFFJAAPM>
-          internalGetValueMap() {
-        return internalValueMap;
-      }
-      private static final com.google.protobuf.Internal.EnumLiteMap<
-          OLNNFFJAAPM> internalValueMap =
-            new com.google.protobuf.Internal.EnumLiteMap<OLNNFFJAAPM>() {
-              public OLNNFFJAAPM findValueByNumber(int number) {
-                return OLNNFFJAAPM.forNumber(number);
-              }
-            };
-
-      public final com.google.protobuf.Descriptors.EnumValueDescriptor
-          getValueDescriptor() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalStateException(
-              "Can't get the descriptor of an unrecognized enum value.");
-        }
-        return getDescriptor().getValue(ordinal());
-      }
-      public final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptorForType() {
-        return getDescriptor();
-      }
-      public static com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.getDescriptor().getEnumType(0);
-      }
-
-      private static final OLNNFFJAAPM[] VALUES = values();
-
-      public static OLNNFFJAAPM valueOf(
-          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-        if (desc.getType() != getDescriptor()) {
-          throw new java.lang.IllegalArgumentException(
-            "EnumValueDescriptor is not for this type.");
-        }
-        if (desc.getIndex() == -1) {
-          return UNRECOGNIZED;
-        }
-        return VALUES[desc.getIndex()];
-      }
-
-      private final int value;
-
-      private OLNNFFJAAPM(int value) {
-        this.value = value;
-      }
-
-      // @@protoc_insertion_point(enum_scope:_BeyondPlayerInfo.OLNNFFJAAPM)
-    }
-
-    /**
-     * Protobuf enum {@code _BeyondPlayerInfo.EMLLHGLCCJJ}
-     */
-    public enum EMLLHGLCCJJ
-        implements com.google.protobuf.ProtocolMessageEnum {
-      /**
-       * <code>EMLLHGLCCJJ_TEYVAT = 0;</code>
-       */
-      EMLLHGLCCJJ_TEYVAT(0),
-      /**
-       * <code>EMLLHGLCCJJ_BEYOND = 1;</code>
-       */
-      EMLLHGLCCJJ_BEYOND(1),
-      UNRECOGNIZED(-1),
-      ;
-
-      static {
-        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-          /* major= */ 4,
-          /* minor= */ 36,
-          /* patch= */ 2,
-          /* suffix= */ "",
-          "EMLLHGLCCJJ");
-      }
-      /**
-       * <code>EMLLHGLCCJJ_TEYVAT = 0;</code>
-       */
-      public static final int EMLLHGLCCJJ_TEYVAT_VALUE = 0;
-      /**
-       * <code>EMLLHGLCCJJ_BEYOND = 1;</code>
-       */
-      public static final int EMLLHGLCCJJ_BEYOND_VALUE = 1;
-
-
-      public final int getNumber() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalArgumentException(
-              "Can't get the number of an unknown enum value.");
-        }
-        return value;
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static EMLLHGLCCJJ valueOf(int value) {
-        return forNumber(value);
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       */
-      public static EMLLHGLCCJJ forNumber(int value) {
-        switch (value) {
-          case 0: return EMLLHGLCCJJ_TEYVAT;
-          case 1: return EMLLHGLCCJJ_BEYOND;
-          default: return null;
-        }
-      }
-
-      public static com.google.protobuf.Internal.EnumLiteMap<EMLLHGLCCJJ>
-          internalGetValueMap() {
-        return internalValueMap;
-      }
-      private static final com.google.protobuf.Internal.EnumLiteMap<
-          EMLLHGLCCJJ> internalValueMap =
-            new com.google.protobuf.Internal.EnumLiteMap<EMLLHGLCCJJ>() {
-              public EMLLHGLCCJJ findValueByNumber(int number) {
-                return EMLLHGLCCJJ.forNumber(number);
-              }
-            };
-
-      public final com.google.protobuf.Descriptors.EnumValueDescriptor
-          getValueDescriptor() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalStateException(
-              "Can't get the descriptor of an unrecognized enum value.");
-        }
-        return getDescriptor().getValue(ordinal());
-      }
-      public final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptorForType() {
-        return getDescriptor();
-      }
-      public static com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.getDescriptor().getEnumType(1);
-      }
-
-      private static final EMLLHGLCCJJ[] VALUES = values();
-
-      public static EMLLHGLCCJJ valueOf(
-          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-        if (desc.getType() != getDescriptor()) {
-          throw new java.lang.IllegalArgumentException(
-            "EnumValueDescriptor is not for this type.");
-        }
-        if (desc.getIndex() == -1) {
-          return UNRECOGNIZED;
-        }
-        return VALUES[desc.getIndex()];
-      }
-
-      private final int value;
-
-      private EMLLHGLCCJJ(int value) {
-        this.value = value;
-      }
-
-      // @@protoc_insertion_point(enum_scope:_BeyondPlayerInfo.EMLLHGLCCJJ)
-    }
-
     private int detailCase_ = 0;
     @SuppressWarnings("serial")
     private java.lang.Object detail_;
@@ -393,42 +159,6 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
           detailCase_);
     }
 
-    public static final int ONLINE_STATE_FIELD_NUMBER = 2;
-    private int onlineState_ = 0;
-    /**
-     * <code>._BeyondPlayerInfo.OLNNFFJAAPM online_state = 2;</code>
-     * @return The enum numeric value on the wire for onlineState.
-     */
-    @java.lang.Override public int getOnlineStateValue() {
-      return onlineState_;
-    }
-    /**
-     * <code>._BeyondPlayerInfo.OLNNFFJAAPM online_state = 2;</code>
-     * @return The onlineState.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM getOnlineState() {
-      emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM result = emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM.forNumber(onlineState_);
-      return result == null ? emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM.UNRECOGNIZED : result;
-    }
-
-    public static final int WORLD_TYPE_FIELD_NUMBER = 3;
-    private int worldType_ = 0;
-    /**
-     * <code>._BeyondPlayerInfo.EMLLHGLCCJJ world_type = 3;</code>
-     * @return The enum numeric value on the wire for worldType.
-     */
-    @java.lang.Override public int getWorldTypeValue() {
-      return worldType_;
-    }
-    /**
-     * <code>._BeyondPlayerInfo.EMLLHGLCCJJ world_type = 3;</code>
-     * @return The worldType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ getWorldType() {
-      emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ result = emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ.forNumber(worldType_);
-      return result == null ? emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ.UNRECOGNIZED : result;
-    }
-
     public static final int UID_FIELD_NUMBER = 1;
     private int uid_ = 0;
     /**
@@ -438,6 +168,42 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public int getUid() {
       return uid_;
+    }
+
+    public static final int ONLINE_STATE_FIELD_NUMBER = 2;
+    private int onlineState_ = 0;
+    /**
+     * <code>.BeyondPlayerOnlineState online_state = 2;</code>
+     * @return The enum numeric value on the wire for onlineState.
+     */
+    @java.lang.Override public int getOnlineStateValue() {
+      return onlineState_;
+    }
+    /**
+     * <code>.BeyondPlayerOnlineState online_state = 2;</code>
+     * @return The onlineState.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState getOnlineState() {
+      emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState result = emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState.forNumber(onlineState_);
+      return result == null ? emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState.UNRECOGNIZED : result;
+    }
+
+    public static final int WORLD_TYPE_FIELD_NUMBER = 3;
+    private int worldType_ = 0;
+    /**
+     * <code>.BeyondPlayerWorldType world_type = 3;</code>
+     * @return The enum numeric value on the wire for worldType.
+     */
+    @java.lang.Override public int getWorldTypeValue() {
+      return worldType_;
+    }
+    /**
+     * <code>.BeyondPlayerWorldType world_type = 3;</code>
+     * @return The worldType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType getWorldType() {
+      emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType result = emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType.forNumber(worldType_);
+      return result == null ? emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType.UNRECOGNIZED : result;
     }
 
     public static final int BYD_PLAYER_DETAIL_ONLINE_INFO_FIELD_NUMBER = 11;
@@ -488,10 +254,10 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
       if (uid_ != 0) {
         output.writeUInt32(1, uid_);
       }
-      if (onlineState_ != emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM.OLNNFFJAAPM_OFFLINE.getNumber()) {
+      if (onlineState_ != emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState.BeyondPlayerOnlineState_OFFLINE.getNumber()) {
         output.writeEnum(2, onlineState_);
       }
-      if (worldType_ != emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ.EMLLHGLCCJJ_TEYVAT.getNumber()) {
+      if (worldType_ != emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType.BeyondPlayerWorldType_TEYVAT.getNumber()) {
         output.writeEnum(3, worldType_);
       }
       if (detailCase_ == 11) {
@@ -505,11 +271,11 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, uid_);
       }
-      if (onlineState_ != emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM.OLNNFFJAAPM_OFFLINE.getNumber()) {
+      if (onlineState_ != emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState.BeyondPlayerOnlineState_OFFLINE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(2, onlineState_);
       }
-      if (worldType_ != emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ.EMLLHGLCCJJ_TEYVAT.getNumber()) {
+      if (worldType_ != emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType.BeyondPlayerWorldType_TEYVAT.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(3, worldType_);
       }
@@ -541,10 +307,10 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo other = (emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo) obj;
 
-      if (onlineState_ != other.onlineState_) return false;
-      if (worldType_ != other.worldType_) return false;
       if (getUid()
           != other.getUid()) return false;
+      if (onlineState_ != other.onlineState_) return false;
+      if (worldType_ != other.worldType_) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
         case 11:
@@ -565,12 +331,12 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
       hash = (37 * hash) + ONLINE_STATE_FIELD_NUMBER;
       hash = (53 * hash) + onlineState_;
       hash = (37 * hash) + WORLD_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + worldType_;
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
       switch (detailCase_) {
         case 11:
           hash = (37 * hash) + BYD_PLAYER_DETAIL_ONLINE_INFO_FIELD_NUMBER;
@@ -710,9 +476,9 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        uid_ = 0;
         onlineState_ = 0;
         worldType_ = 0;
-        uid_ = 0;
         if (bydPlayerDetailOnlineInfoBuilder_ != null) {
           bydPlayerDetailOnlineInfoBuilder_.clear();
         }
@@ -753,13 +519,13 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.onlineState_ = onlineState_;
+          result.uid_ = uid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.worldType_ = worldType_;
+          result.onlineState_ = onlineState_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.uid_ = uid_;
+          result.worldType_ = worldType_;
         }
       }
 
@@ -784,14 +550,14 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo other) {
         if (other == emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.getDefaultInstance()) return this;
+        if (other.getUid() != 0) {
+          setUid(other.getUid());
+        }
         if (other.onlineState_ != 0) {
           setOnlineStateValue(other.getOnlineStateValue());
         }
         if (other.worldType_ != 0) {
           setWorldTypeValue(other.getWorldTypeValue());
-        }
-        if (other.getUid() != 0) {
-          setUid(other.getUid());
         }
         switch (other.getDetailCase()) {
           case BYD_PLAYER_DETAIL_ONLINE_INFO: {
@@ -828,17 +594,17 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
                 break;
               case 8: {
                 uid_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 onlineState_ = input.readEnum();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 worldType_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 90: {
@@ -880,110 +646,6 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
 
       private int bitField0_;
 
-      private int onlineState_ = 0;
-      /**
-       * <code>._BeyondPlayerInfo.OLNNFFJAAPM online_state = 2;</code>
-       * @return The enum numeric value on the wire for onlineState.
-       */
-      @java.lang.Override public int getOnlineStateValue() {
-        return onlineState_;
-      }
-      /**
-       * <code>._BeyondPlayerInfo.OLNNFFJAAPM online_state = 2;</code>
-       * @param value The enum numeric value on the wire for onlineState to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOnlineStateValue(int value) {
-        onlineState_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondPlayerInfo.OLNNFFJAAPM online_state = 2;</code>
-       * @return The onlineState.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM getOnlineState() {
-        emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM result = emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM.forNumber(onlineState_);
-        return result == null ? emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>._BeyondPlayerInfo.OLNNFFJAAPM online_state = 2;</code>
-       * @param value The onlineState to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setOnlineState(emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.OLNNFFJAAPM value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000001;
-        onlineState_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondPlayerInfo.OLNNFFJAAPM online_state = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOnlineState() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onlineState_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int worldType_ = 0;
-      /**
-       * <code>._BeyondPlayerInfo.EMLLHGLCCJJ world_type = 3;</code>
-       * @return The enum numeric value on the wire for worldType.
-       */
-      @java.lang.Override public int getWorldTypeValue() {
-        return worldType_;
-      }
-      /**
-       * <code>._BeyondPlayerInfo.EMLLHGLCCJJ world_type = 3;</code>
-       * @param value The enum numeric value on the wire for worldType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setWorldTypeValue(int value) {
-        worldType_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondPlayerInfo.EMLLHGLCCJJ world_type = 3;</code>
-       * @return The worldType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ getWorldType() {
-        emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ result = emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ.forNumber(worldType_);
-        return result == null ? emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>._BeyondPlayerInfo.EMLLHGLCCJJ world_type = 3;</code>
-       * @param value The worldType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setWorldType(emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo.EMLLHGLCCJJ value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        worldType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondPlayerInfo.EMLLHGLCCJJ world_type = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWorldType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        worldType_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int uid_ ;
       /**
        * <code>uint32 uid = 1;</code>
@@ -1001,7 +663,7 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
       public Builder setUid(int value) {
 
         uid_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -1010,8 +672,112 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearUid() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         uid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int onlineState_ = 0;
+      /**
+       * <code>.BeyondPlayerOnlineState online_state = 2;</code>
+       * @return The enum numeric value on the wire for onlineState.
+       */
+      @java.lang.Override public int getOnlineStateValue() {
+        return onlineState_;
+      }
+      /**
+       * <code>.BeyondPlayerOnlineState online_state = 2;</code>
+       * @param value The enum numeric value on the wire for onlineState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineStateValue(int value) {
+        onlineState_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondPlayerOnlineState online_state = 2;</code>
+       * @return The onlineState.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState getOnlineState() {
+        emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState result = emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState.forNumber(onlineState_);
+        return result == null ? emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.BeyondPlayerOnlineState online_state = 2;</code>
+       * @param value The onlineState to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineState(emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        onlineState_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondPlayerOnlineState online_state = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOnlineState() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onlineState_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int worldType_ = 0;
+      /**
+       * <code>.BeyondPlayerWorldType world_type = 3;</code>
+       * @return The enum numeric value on the wire for worldType.
+       */
+      @java.lang.Override public int getWorldTypeValue() {
+        return worldType_;
+      }
+      /**
+       * <code>.BeyondPlayerWorldType world_type = 3;</code>
+       * @param value The enum numeric value on the wire for worldType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWorldTypeValue(int value) {
+        worldType_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondPlayerWorldType world_type = 3;</code>
+       * @return The worldType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType getWorldType() {
+        emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType result = emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType.forNumber(worldType_);
+        return result == null ? emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.BeyondPlayerWorldType world_type = 3;</code>
+       * @param value The worldType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setWorldType(emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000004;
+        worldType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondPlayerWorldType world_type = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWorldType() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        worldType_ = 0;
         onChanged();
         return this;
       }
@@ -1221,22 +987,22 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027_BeyondPlayerInfo.proto\032 _BydPlayerDet" +
-      "ailOnlineInfo.proto\"\331\002\n\021_BeyondPlayerInf" +
-      "o\0224\n\014online_state\030\002 \001(\0162\036._BeyondPlayerI" +
-      "nfo.OLNNFFJAAPM\0222\n\nworld_type\030\003 \001(\0162\036._B" +
-      "eyondPlayerInfo.EMLLHGLCCJJ\022\013\n\003uid\030\001 \001(\r" +
-      "\022D\n\035byd_player_detail_online_info\030\013 \001(\0132" +
-      "\033._BydPlayerDetailOnlineInfoH\000\">\n\013OLNNFF" +
-      "JAAPM\022\027\n\023OLNNFFJAAPM_OFFLINE\020\000\022\026\n\022OLNNFF" +
-      "JAAPM_ONLINE\020\001\"=\n\013EMLLHGLCCJJ\022\026\n\022EMLLHGL" +
-      "CCJJ_TEYVAT\020\000\022\026\n\022EMLLHGLCCJJ_BEYOND\020\001B\010\n" +
-      "\006detailB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "\n\027_BeyondPlayerInfo.proto\032\035BeyondPlayerO" +
+      "nlineState.proto\032\033BeyondPlayerWorldType." +
+      "proto\032 _BydPlayerDetailOnlineInfo.proto\"" +
+      "\314\001\n\021_BeyondPlayerInfo\022\013\n\003uid\030\001 \001(\r\022.\n\014on" +
+      "line_state\030\002 \001(\0162\030.BeyondPlayerOnlineSta" +
+      "te\022*\n\nworld_type\030\003 \001(\0162\026.BeyondPlayerWor" +
+      "ldType\022D\n\035byd_player_detail_online_info\030" +
+      "\013 \001(\0132\033._BydPlayerDetailOnlineInfoH\000B\010\n\006" +
+      "detailB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.BydPlayerDetailOnlineInfo.getDescriptor(),
         });
     internal_static__BeyondPlayerInfo_descriptor =
@@ -1244,8 +1010,10 @@ public final class BeyondPlayerInfo extends com.google.protobuf.GeneratedFile {
     internal_static__BeyondPlayerInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondPlayerInfo_descriptor,
-        new java.lang.String[] { "OnlineState", "WorldType", "Uid", "BydPlayerDetailOnlineInfo", "Detail", });
+        new java.lang.String[] { "Uid", "OnlineState", "WorldType", "BydPlayerDetailOnlineInfo", "Detail", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.BydPlayerDetailOnlineInfo.getDescriptor();
   }
 

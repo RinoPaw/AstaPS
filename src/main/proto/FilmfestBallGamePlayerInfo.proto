@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_Vector2Int.proto";
+
+message FilmfestBallGamePlayerInfo {
+  uint32 uid = 1;
+  _Vector2Int pos = 2;
+  uint32 score = 3;
+  uint32 index = 4;
+  uint32 high_ball_count = 5;
+  uint32 low_ball_count = 6;
+  int32 rot = 8;
+  uint32 FKKLCMPHAGB = 9;
+  uint32 IFPDKLEPNGB = 10;
+  uint32 BFOIHFDJJAC = 11;
+  uint32 HMMLNHIMCEC = 12;
+  uint32 APDNBLNFGJB = 13;
+  uint32 DEGLEJPJNGJ = 14;
+  uint32 LJPPMOGHGDC = 15;
+  uint32 PKEMKLDPOGK = 16;
+}

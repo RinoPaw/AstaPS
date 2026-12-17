@@ -2,19 +2,14 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+import "BFBGNLLNDGM.proto";
 import "ChapterState.proto";
+import "IJAHBPBKCEC.proto";
 
+// CmdId: 21288
 message ChapterStateNotify {
-  message HFLGKINJOGD {
-    bool is_limit = 14;
-    uint32 BFCBJEKKPFC = 4;
-  }
-  message BLGJCHOIHMH {
-    bool is_limit = 1;
-    uint32 KNBEAIBAMLB = 4;
-  }
-  ChapterStateNotify.HFLGKINJOGD MLBMNAKEEOM = 20000;
-  ChapterStateNotify.BLGJCHOIHMH EHKKFCAGELK = 20001;
-  ChapterState chapter_state = 1;
-  uint32 chapter_id = 5;
+  IJAHBPBKCEC JKGCFCOENPN = 4;
+  uint32 chapter_id = 6;
+  BFBGNLLNDGM HNBMKFCBHNC = 7;
+  ChapterState chapter_state = 8;
 }

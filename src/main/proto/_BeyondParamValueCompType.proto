@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "AELIBNHFODD.proto";
+import "BeyondCompType.proto";
 
 message _BeyondParamValueCompType {
-  AELIBNHFODD value = 1;
+  BeyondCompType value = 1;
 }

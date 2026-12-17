@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message EBDNAFBMJBB {
+  repeated bytes snapshot_list = 1;
+}

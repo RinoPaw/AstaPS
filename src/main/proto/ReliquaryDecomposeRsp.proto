@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 21572
 message ReliquaryDecomposeRsp {
-  repeated uint64 guid_list = 7;
-  int32 retcode = 1;
+  repeated uint64 guid_list = 8;
+  int32 retcode = 11;
 }

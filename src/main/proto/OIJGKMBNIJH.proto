@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CGMHNMFEIHI.proto";
+import "HCMPIIFLMPO.proto";
+
+message OIJGKMBNIJH {
+  CGMHNMFEIHI BGBOPAHGHPL = 12;
+  HCMPIIFLMPO PDLDHDECODA = 15;
+}

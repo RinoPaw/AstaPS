@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondBlueprintReferenceConfig.proto";
+import "BeyondNodeTemplate.proto";
+import "CBMFBIOLFLD.proto";
+import "GMGOIGNCHJG.proto";
+import "IAEHIPCMPOG.proto";
+import "KOPAKEIMAJD.proto";
+import "MHECDCHMHKD.proto";
+
+message OEPFPOGFCOO {
+  BeyondNodeTemplate HMODAPDMLJL = 2;
+  uint32 type = 3;
+  repeated IAEHIPCMPOG ABNHPMINOEK = 5;
+  repeated GMGOIGNCHJG LDANIGCIIDE = 6;
+  repeated MHECDCHMHKD DMFOMOHNHFJ = 7;
+  repeated MHECDCHMHKD ABHALOPLBNL = 8;
+  BeyondBlueprintReferenceConfig FEPGEHDOBGA = 9;
+  KOPAKEIMAJD KANCCIIMAIJ = 10;
+  repeated CBMFBIOLFLD FIPMFJENBLL = 11;
+  bool NPDAFEOBKJE = 12;
+}

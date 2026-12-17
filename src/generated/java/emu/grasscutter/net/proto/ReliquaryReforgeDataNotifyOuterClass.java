@@ -31,36 +31,40 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cur_progress = 1;</code>
+     * <code>uint32 cur_progress = 11;</code>
      * @return The curProgress.
      */
     int getCurProgress();
 
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> 
         getReforgeRecordListList();
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord getReforgeRecordList(int index);
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     int getReforgeRecordListCount();
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecordOrBuilder> 
         getReforgeRecordListOrBuilderList();
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecordOrBuilder getReforgeRecordListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 29724
+   * </pre>
+   *
    * Protobuf type {@code ReliquaryReforgeDataNotify}
    */
   public static final class ReliquaryReforgeDataNotify extends
@@ -103,10 +107,10 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
               emu.grasscutter.net.proto.ReliquaryReforgeDataNotifyOuterClass.ReliquaryReforgeDataNotify.class, emu.grasscutter.net.proto.ReliquaryReforgeDataNotifyOuterClass.ReliquaryReforgeDataNotify.Builder.class);
     }
 
-    public static final int CUR_PROGRESS_FIELD_NUMBER = 1;
+    public static final int CUR_PROGRESS_FIELD_NUMBER = 11;
     private int curProgress_ = 0;
     /**
-     * <code>uint32 cur_progress = 1;</code>
+     * <code>uint32 cur_progress = 11;</code>
      * @return The curProgress.
      */
     @java.lang.Override
@@ -114,18 +118,18 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
       return curProgress_;
     }
 
-    public static final int REFORGE_RECORD_LIST_FIELD_NUMBER = 4;
+    public static final int REFORGE_RECORD_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> reforgeRecordList_;
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> getReforgeRecordListList() {
       return reforgeRecordList_;
     }
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecordOrBuilder> 
@@ -133,21 +137,21 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
       return reforgeRecordList_;
     }
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     @java.lang.Override
     public int getReforgeRecordListCount() {
       return reforgeRecordList_.size();
     }
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord getReforgeRecordList(int index) {
       return reforgeRecordList_.get(index);
     }
     /**
-     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+     * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecordOrBuilder getReforgeRecordListOrBuilder(
@@ -170,10 +174,10 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (curProgress_ != 0) {
-        output.writeUInt32(1, curProgress_);
+        output.writeUInt32(11, curProgress_);
       }
       for (int i = 0; i < reforgeRecordList_.size(); i++) {
-        output.writeMessage(4, reforgeRecordList_.get(i));
+        output.writeMessage(13, reforgeRecordList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +185,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
       int size = 0;
       if (curProgress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, curProgress_);
+          .computeUInt32Size(11, curProgress_);
       }
 
           {
@@ -335,6 +339,10 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29724
+     * </pre>
+     *
      * Protobuf type {@code ReliquaryReforgeDataNotify}
      */
     public static final class Builder extends
@@ -492,12 +500,12 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 88: {
                 curProgress_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 34: {
+              } // case 88
+              case 106: {
                 emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.parser(),
@@ -509,7 +517,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
                   reforgeRecordListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -529,7 +537,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
 
       private int curProgress_ ;
       /**
-       * <code>uint32 cur_progress = 1;</code>
+       * <code>uint32 cur_progress = 11;</code>
        * @return The curProgress.
        */
       @java.lang.Override
@@ -537,7 +545,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return curProgress_;
       }
       /**
-       * <code>uint32 cur_progress = 1;</code>
+       * <code>uint32 cur_progress = 11;</code>
        * @param value The curProgress to set.
        * @return This builder for chaining.
        */
@@ -549,7 +557,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 cur_progress = 1;</code>
+       * <code>uint32 cur_progress = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurProgress() {
@@ -572,7 +580,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
           emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord, emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.Builder, emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecordOrBuilder> reforgeRecordListBuilder_;
 
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> getReforgeRecordListList() {
         if (reforgeRecordListBuilder_ == null) {
@@ -582,7 +590,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public int getReforgeRecordListCount() {
         if (reforgeRecordListBuilder_ == null) {
@@ -592,7 +600,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord getReforgeRecordList(int index) {
         if (reforgeRecordListBuilder_ == null) {
@@ -602,7 +610,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public Builder setReforgeRecordList(
           int index, emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord value) {
@@ -617,7 +625,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public Builder setReforgeRecordList(
           int index, emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.Builder builderForValue) {
@@ -631,7 +639,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public Builder addReforgeRecordList(emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord value) {
         if (reforgeRecordListBuilder_ == null) {
@@ -645,7 +653,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public Builder addReforgeRecordList(
           int index, emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord value) {
@@ -660,7 +668,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public Builder addReforgeRecordList(
           emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.Builder builderForValue) {
@@ -674,7 +682,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public Builder addReforgeRecordList(
           int index, emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.Builder builderForValue) {
@@ -688,7 +696,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public Builder addAllReforgeRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord> values) {
@@ -703,7 +711,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public Builder clearReforgeRecordList() {
         if (reforgeRecordListBuilder_ == null) {
@@ -716,7 +724,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public Builder removeReforgeRecordList(int index) {
         if (reforgeRecordListBuilder_ == null) {
@@ -729,14 +737,14 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.Builder getReforgeRecordListBuilder(
           int index) {
         return internalGetReforgeRecordListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecordOrBuilder getReforgeRecordListOrBuilder(
           int index) {
@@ -746,7 +754,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecordOrBuilder> 
            getReforgeRecordListOrBuilderList() {
@@ -757,14 +765,14 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.Builder addReforgeRecordListBuilder() {
         return internalGetReforgeRecordListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.Builder addReforgeRecordListBuilder(
           int index) {
@@ -772,7 +780,7 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
             index, emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 4;</code>
+       * <code>repeated .ReliquaryReforgeRecord reforge_record_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.Builder> 
            getReforgeRecordListBuilderList() {
@@ -860,8 +868,8 @@ public final class ReliquaryReforgeDataNotifyOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n ReliquaryReforgeDataNotify.proto\032\034Reli" +
       "quaryReforgeRecord.proto\"h\n\032ReliquaryRef" +
-      "orgeDataNotify\022\024\n\014cur_progress\030\001 \001(\r\0224\n\023" +
-      "reforge_record_list\030\004 \003(\0132\027.ReliquaryRef" +
+      "orgeDataNotify\022\024\n\014cur_progress\030\013 \001(\r\0224\n\023" +
+      "reforge_record_list\030\r \003(\0132\027.ReliquaryRef" +
       "orgeRecordB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };

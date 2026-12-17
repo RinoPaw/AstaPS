@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondSingleAttachPointMoveConfig {
+  uint32 move_type = 1;
+  bool follow_forward_backward_input = 2;
+  float DIILKPMHMHO = 3;
+  bool follow_left_right_input = 4;
+  string attach_point_name = 5;
+  uint32 CHPMJIDKIKL = 6;
+}

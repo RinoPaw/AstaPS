@@ -31,22 +31,22 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 end_time = 8;</code>
+     * <code>uint32 end_time = 9;</code>
      * @return The endTime.
      */
     int getEndTime();
 
     /**
-     * <code>uint32 begin_time = 6;</code>
-     * @return The beginTime.
-     */
-    int getBeginTime();
-
-    /**
-     * <code>uint32 sheet_id = 4;</code>
+     * <code>uint32 sheet_id = 11;</code>
      * @return The sheetId.
      */
     int getSheetId();
+
+    /**
+     * <code>uint32 begin_time = 15;</code>
+     * @return The beginTime.
+     */
+    int getBeginTime();
   }
   /**
    * Protobuf type {@code ActivityShopSheetInfo}
@@ -90,10 +90,10 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.class, emu.grasscutter.net.proto.ActivityShopSheetInfoOuterClass.ActivityShopSheetInfo.Builder.class);
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 8;
+    public static final int END_TIME_FIELD_NUMBER = 9;
     private int endTime_ = 0;
     /**
-     * <code>uint32 end_time = 8;</code>
+     * <code>uint32 end_time = 9;</code>
      * @return The endTime.
      */
     @java.lang.Override
@@ -101,26 +101,26 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
       return endTime_;
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 6;
-    private int beginTime_ = 0;
-    /**
-     * <code>uint32 begin_time = 6;</code>
-     * @return The beginTime.
-     */
-    @java.lang.Override
-    public int getBeginTime() {
-      return beginTime_;
-    }
-
-    public static final int SHEET_ID_FIELD_NUMBER = 4;
+    public static final int SHEET_ID_FIELD_NUMBER = 11;
     private int sheetId_ = 0;
     /**
-     * <code>uint32 sheet_id = 4;</code>
+     * <code>uint32 sheet_id = 11;</code>
      * @return The sheetId.
      */
     @java.lang.Override
     public int getSheetId() {
       return sheetId_;
+    }
+
+    public static final int BEGIN_TIME_FIELD_NUMBER = 15;
+    private int beginTime_ = 0;
+    /**
+     * <code>uint32 begin_time = 15;</code>
+     * @return The beginTime.
+     */
+    @java.lang.Override
+    public int getBeginTime() {
+      return beginTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (endTime_ != 0) {
+        output.writeUInt32(9, endTime_);
+      }
       if (sheetId_ != 0) {
-        output.writeUInt32(4, sheetId_);
+        output.writeUInt32(11, sheetId_);
       }
       if (beginTime_ != 0) {
-        output.writeUInt32(6, beginTime_);
-      }
-      if (endTime_ != 0) {
-        output.writeUInt32(8, endTime_);
+        output.writeUInt32(15, beginTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (endTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, endTime_);
+      }
       if (sheetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, sheetId_);
+          .computeUInt32Size(11, sheetId_);
       }
       if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, beginTime_);
-      }
-      if (endTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, endTime_);
+          .computeUInt32Size(15, beginTime_);
       }
       return size;
     }
@@ -188,10 +188,10 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
 
       if (getEndTime()
           != other.getEndTime()) return false;
-      if (getBeginTime()
-          != other.getBeginTime()) return false;
       if (getSheetId()
           != other.getSheetId()) return false;
+      if (getBeginTime()
+          != other.getBeginTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,10 +205,10 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + END_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getEndTime();
-      hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getBeginTime();
       hash = (37 * hash) + SHEET_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSheetId();
+      hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getBeginTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,8 +341,8 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         endTime_ = 0;
-        beginTime_ = 0;
         sheetId_ = 0;
+        beginTime_ = 0;
         return this;
       }
 
@@ -380,10 +380,10 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
           result.endTime_ = endTime_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.beginTime_ = beginTime_;
+          result.sheetId_ = sheetId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.sheetId_ = sheetId_;
+          result.beginTime_ = beginTime_;
         }
       }
 
@@ -402,11 +402,11 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
         if (other.getEndTime() != 0) {
           setEndTime(other.getEndTime());
         }
-        if (other.getBeginTime() != 0) {
-          setBeginTime(other.getBeginTime());
-        }
         if (other.getSheetId() != 0) {
           setSheetId(other.getSheetId());
+        }
+        if (other.getBeginTime() != 0) {
+          setBeginTime(other.getBeginTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +432,21 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 32: {
-                sheetId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 48: {
-                beginTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 64: {
+              case 72: {
                 endTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
+              } // case 72
+              case 88: {
+                sheetId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
+              case 120: {
+                beginTime_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +466,7 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
 
       private int endTime_ ;
       /**
-       * <code>uint32 end_time = 8;</code>
+       * <code>uint32 end_time = 9;</code>
        * @return The endTime.
        */
       @java.lang.Override
@@ -474,7 +474,7 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
         return endTime_;
       }
       /**
-       * <code>uint32 end_time = 8;</code>
+       * <code>uint32 end_time = 9;</code>
        * @param value The endTime to set.
        * @return This builder for chaining.
        */
@@ -486,7 +486,7 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 end_time = 8;</code>
+       * <code>uint32 end_time = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearEndTime() {
@@ -496,41 +496,9 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private int beginTime_ ;
-      /**
-       * <code>uint32 begin_time = 6;</code>
-       * @return The beginTime.
-       */
-      @java.lang.Override
-      public int getBeginTime() {
-        return beginTime_;
-      }
-      /**
-       * <code>uint32 begin_time = 6;</code>
-       * @param value The beginTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBeginTime(int value) {
-
-        beginTime_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 begin_time = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBeginTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        beginTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int sheetId_ ;
       /**
-       * <code>uint32 sheet_id = 4;</code>
+       * <code>uint32 sheet_id = 11;</code>
        * @return The sheetId.
        */
       @java.lang.Override
@@ -538,24 +506,56 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
         return sheetId_;
       }
       /**
-       * <code>uint32 sheet_id = 4;</code>
+       * <code>uint32 sheet_id = 11;</code>
        * @param value The sheetId to set.
        * @return This builder for chaining.
        */
       public Builder setSheetId(int value) {
 
         sheetId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 sheet_id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSheetId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        sheetId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int beginTime_ ;
+      /**
+       * <code>uint32 begin_time = 15;</code>
+       * @return The beginTime.
+       */
+      @java.lang.Override
+      public int getBeginTime() {
+        return beginTime_;
+      }
+      /**
+       * <code>uint32 begin_time = 15;</code>
+       * @param value The beginTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeginTime(int value) {
+
+        beginTime_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 sheet_id = 4;</code>
+       * <code>uint32 begin_time = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSheetId() {
+      public Builder clearBeginTime() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        sheetId_ = 0;
+        beginTime_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033ActivityShopSheetInfo.proto\"O\n\025Activit" +
-      "yShopSheetInfo\022\020\n\010end_time\030\010 \001(\r\022\022\n\nbegi" +
-      "n_time\030\006 \001(\r\022\020\n\010sheet_id\030\004 \001(\rB\033\n\031emu.gr" +
+      "yShopSheetInfo\022\020\n\010end_time\030\t \001(\r\022\020\n\010shee" +
+      "t_id\030\013 \001(\r\022\022\n\nbegin_time\030\017 \001(\rB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class ActivityShopSheetInfoOuterClass extends com.google.protobuf.G
     internal_static_ActivityShopSheetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ActivityShopSheetInfo_descriptor,
-        new java.lang.String[] { "EndTime", "BeginTime", "SheetId", });
+        new java.lang.String[] { "EndTime", "SheetId", "BeginTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

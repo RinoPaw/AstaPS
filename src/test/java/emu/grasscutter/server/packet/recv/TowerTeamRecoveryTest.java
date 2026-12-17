@@ -10,16 +10,7 @@ import java.util.List;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
-/**
- * Pins TowerTeamSelectReq's field numbers to what the 7.2 client writes.
- *
- * <p>A dump that reads fields out of the client's parse routine alone loses this message's team
- * list - the client only ever sends it - and the abyss then silently gets no team. In 7.2,
- * tower_team_list is field 1 and floor_id is field 11.
- *
- * <p>These cases build the payload by hand at those numbers rather than through the generated
- * builder, so a regeneration that dropped tower_team_list again would fail here instead of in game.
- */
+/** Pin the floor and repeated teams with independently encoded 7.3 requests. */
 public class TowerTeamRecoveryTest {
 
     private static final long AMBER = 4294967297L;
@@ -33,12 +24,12 @@ public class TowerTeamRecoveryTest {
         return b.build().toByteArray();
     }
 
-    /** The request as the 7.2 client lays it out: teams at field 1, floor at field 11. */
+    /** Teams use field 3 and the floor uses field 2. */
     private static TowerTeamSelectReq onTheWire(int floorId, byte[]... teams) throws Exception {
         var baos = new ByteArrayOutputStream();
         var cos = CodedOutputStream.newInstance(baos);
-        for (byte[] t : teams) cos.writeByteArray(1, t);
-        cos.writeUInt32(11, floorId);
+        for (byte[] t : teams) cos.writeByteArray(3, t);
+        cos.writeUInt32(2, floorId);
         cos.flush();
         return TowerTeamSelectReq.parseFrom(baos.toByteArray());
     }
@@ -76,7 +67,7 @@ public class TowerTeamRecoveryTest {
     }
 
     @Test
-    @DisplayName("floor_id is field 11 and not confused with the team list")
+    @DisplayName("floor_id is field 2 and not confused with the team list")
     public void floorIdIsIndependentOfTheTeamList() throws Exception {
         var req = onTheWire(1025);
         assertEquals(1025, req.getFloorId());

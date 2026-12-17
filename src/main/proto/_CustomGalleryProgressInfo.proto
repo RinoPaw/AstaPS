@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _CustomGalleryProgressInfo {
+  uint32 NNIOKMFIHEE = 1;
+  uint32 theme_id = 2;
+  repeated string _score_board_list = 3;
+  uint32 NPPPANOAJFL = 5;
+  repeated uint32 uid_list = 11;
+}

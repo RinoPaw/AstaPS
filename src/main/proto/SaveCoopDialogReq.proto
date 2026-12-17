@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24019
+message SaveCoopDialogReq {
+  uint32 dialog_id = 8;
+  uint32 chapter_id = 11;
+}

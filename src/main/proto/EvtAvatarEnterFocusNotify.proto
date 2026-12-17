@@ -5,20 +5,21 @@ option java_package = "emu.grasscutter.net.proto";
 import "ForwardType.proto";
 import "Vector.proto";
 
+// CmdId: 1477
 message EvtAvatarEnterFocusNotify {
-  Vector focus_forward = 10;
-  ForwardType forward_type = 14;
-  bool MEBKKKCNDAK = 2;
-  bool PNELCGBOIFM = 4;
-  bool KLNNOPGOMKN = 20002;
-  int32 IMMFFEBPCJM = 1;
-  uint32 entity_id = 3;
-  bool CCDMIMGNCBM = 15;
-  bool JLNKDGGPICE = 20005;
-  bool ADMFCLBHILF = 20006;
-  bool KHOIOJCHLNL = 5;
-  bool FDCDPKDKNAL = 7;
-  bool HFFPEFBLBPC = 12;
-  bool JHJBHFINKDK = 11;
-  bool CFNHGMLGPHP = 13;
+  int32 LFONALCJMNF = 1;
+  bool KBPJGHLKJDI = 2;
+  bool use_focus_sticky = 3;
+  bool GIFEGOHMNBE = 4;
+  bool use_gyro = 5;
+  bool LCKBMGNGBHC = 6;
+  Vector focus_forward = 7;
+  bool disable_aim_layer = 8;
+  bool FBEHAMGMKCG = 9;
+  uint32 entity_id = 10;
+  bool JIPCEDGLCDJ = 11;
+  bool MIGHDECAAIJ = 12;
+  ForwardType forward_type = 13;
+  bool use_auto_focus = 14;
+  bool disable_anim = 15;
 }

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BalloonGallerySettleInfo.proto";
+
+// CmdId: 3814
+message HomeBalloonGallerySettleNotify {
+  uint32 rank = 1;
+  BalloonGallerySettleInfo settle_info = 6;
+  bool is_new_record = 11;
+  uint32 gallery_id = 13;
+}

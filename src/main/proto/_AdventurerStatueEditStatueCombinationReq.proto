@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CustomGadgetTreeInfo.proto";
+
+// CmdId: 7390
+message _AdventurerStatueEditStatueCombinationReq {
+  uint32 entity_id = 11;
+  CustomGadgetTreeInfo custom_gadget_tree_info = 14;
+}

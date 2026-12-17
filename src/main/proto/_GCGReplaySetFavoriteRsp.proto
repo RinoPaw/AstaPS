@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 23168
+message _GCGReplaySetFavoriteRsp {
+  uint32 id = 7;
+  bool _is_favorite = 9;
+  int32 retcode = 10;
+}

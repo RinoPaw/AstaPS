@@ -31,11 +31,11 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
      */
     int getSlotMaterialMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
      */
     boolean containsSlotMaterialMap(
         int key);
@@ -46,18 +46,18 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSlotMaterialMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSlotMaterialMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
      */
     int getSlotMaterialMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
      */
     int getSlotMaterialMapOrThrow(
         int key);
@@ -101,7 +101,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 10:
+        case 9:
           return internalGetSlotMaterialMap();
         default:
           throw new RuntimeException(
@@ -116,7 +116,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.class, emu.grasscutter.net.proto.LunchBoxDataOuterClass.LunchBoxData.Builder.class);
     }
 
-    public static final int SLOT_MATERIAL_MAP_FIELD_NUMBER = 10;
+    public static final int SLOT_MATERIAL_MAP_FIELD_NUMBER = 9;
     private static final class SlotMaterialMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -143,7 +143,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
       return internalGetSlotMaterialMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
      */
     @java.lang.Override
     public boolean containsSlotMaterialMap(
@@ -160,14 +160,14 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
       return getSlotMaterialMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getSlotMaterialMapMap() {
       return internalGetSlotMaterialMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
      */
     @java.lang.Override
     public int getSlotMaterialMapOrDefault(
@@ -179,7 +179,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+     * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
      */
     @java.lang.Override
     public int getSlotMaterialMapOrThrow(
@@ -212,7 +212,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
           output,
           internalGetSlotMaterialMap(),
           SlotMaterialMapDefaultEntryHolder.defaultEntry,
-          10);
+          9);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -225,7 +225,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(10, slotMaterialMap__);
+            .computeMessageSize(9, slotMaterialMap__);
       }
       return size;
     }
@@ -381,7 +381,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 10:
+          case 9:
             return internalGetSlotMaterialMap();
           default:
             throw new RuntimeException(
@@ -392,7 +392,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 10:
+          case 9:
             return internalGetMutableSlotMaterialMap();
           default:
             throw new RuntimeException(
@@ -500,7 +500,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 74: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 slotMaterialMap__ = input.readMessage(
                     SlotMaterialMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -508,7 +508,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
                     slotMaterialMap__.getKey(), slotMaterialMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -553,7 +553,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
         return internalGetSlotMaterialMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
        */
       @java.lang.Override
       public boolean containsSlotMaterialMap(
@@ -570,14 +570,14 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
         return getSlotMaterialMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getSlotMaterialMapMap() {
         return internalGetSlotMaterialMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
        */
       @java.lang.Override
       public int getSlotMaterialMapOrDefault(
@@ -589,7 +589,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
        */
       @java.lang.Override
       public int getSlotMaterialMapOrThrow(
@@ -609,7 +609,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
        */
       public Builder removeSlotMaterialMap(
           int key) {
@@ -628,7 +628,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
         return internalGetMutableSlotMaterialMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
        */
       public Builder putSlotMaterialMap(
           int key,
@@ -641,7 +641,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; slot_material_map = 10;</code>
+       * <code>map&lt;uint32, uint32&gt; slot_material_map = 9;</code>
        */
       public Builder putAllSlotMaterialMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -722,7 +722,7 @@ public final class LunchBoxDataOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022LunchBoxData.proto\"\205\001\n\014LunchBoxData\022=\n" +
-      "\021slot_material_map\030\n \003(\0132\".LunchBoxData." +
+      "\021slot_material_map\030\t \003(\0132\".LunchBoxData." +
       "SlotMaterialMapEntry\0326\n\024SlotMaterialMapE" +
       "ntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"

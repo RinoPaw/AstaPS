@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BHFFEKOLAFF.proto";
+
+message FLHEBMPPDNK {
+  uint32 difficulty = 3;
+  repeated BHFFEKOLAFF level_info_list = 13;
+  repeated uint32 KNIOKKHMBIE = 15;
+}

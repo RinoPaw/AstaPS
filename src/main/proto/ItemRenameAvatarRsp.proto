@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AvatarRenameCooldownInfo.proto";
+
+// CmdId: 7232
+message ItemRenameAvatarRsp {
+  AvatarRenameCooldownInfo KNDIBGJFDEC = 1;
+  int32 retcode = 2;
+  uint32 cd_time = 9;
+  uint32 rename_id = 14;
+}

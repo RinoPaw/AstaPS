@@ -45,10 +45,10 @@ final class IceCreatureWheelTest {
         assertEquals(50, config.costOf(20));
         assertFalse(initial.getUnlockedGadgetIdListList().contains(70000000));
 
-        // Independently encoded 7.2 request for type 20's alternate gadget and auto-replace = 2.
+        // Independently encoded 7.3 request for type 20's alternate gadget and auto-replace = 2.
         var req =
                 IceCreatureSetTypeGadgetReq.parseFrom(
-                        HexFormat.of().parseHex("18f797f22228024814"));
+                        HexFormat.of().parseHex("28f797f22230025014"));
         assertEquals(73174007, req.getGadgetId());
         assertTrue(IceCreatureSystem.setTypeGadget(player, req, config));
         var choice = IceCreatureSystem.data(player, config).getTypeGadgetList(1);
@@ -56,7 +56,7 @@ final class IceCreatureWheelTest {
         assertEquals(2, choice.getAutoReplaceValue());
         assertEquals(73174007, player.getIceCreatureTypeGadgets().get(20));
         assertEquals(
-                6439,
+                29930,
                 HandlerIceCreatureSetTypeGadgetReq.class.getAnnotation(Opcodes.class).value());
     }
 
@@ -90,13 +90,13 @@ final class IceCreatureWheelTest {
 
     @Test
     void buildRequestReadsNativeReplacementGuidFlagAndDetailFields() throws Exception {
-        // GEBEKBFOCHK: build_detail 2 (empty), gadget 15, replace fixed64 11, flag 12.
+        // Empty build detail at 1, flag at 2, gadget at 6 and packed uint64 GUIDs at 7.
         var req =
                 IceCreatureBuildReq.parseFrom(
-                        HexFormat.of().parseHex("120078f797f2225a0808070605040302016001"));
+                        HexFormat.of().parseHex("0a00100130f797f2223a09888e98a8c0e0808101"));
         assertEquals(73174007, req.getGadgetId());
         assertEquals(List.of(0x0102030405060708L), req.getReplaceGuidListList());
-        assertTrue(req.getUnk11());
+        assertTrue(req.getNCPHHGEHOCC());
         assertTrue(req.hasBuildDetail());
     }
 
@@ -122,30 +122,30 @@ final class IceCreatureWheelTest {
         var info = IceCreatureSystem.info(owner, record);
         var rsp = IceCreatureBuildRsp.newBuilder().setIceCreatureGadgetInfo(info).build();
         var input = CodedInputStream.newInstance(rsp.toByteArray());
-        assertEquals(66, input.readTag(), "IEJNLENCAIO info field 8");
+        assertEquals(50, input.readTag(), "gadget info at field 6");
         byte[] wire = input.readByteArray();
         var fields = CodedInputStream.newInstance(wire);
         boolean gadget = false, entity = false, guid = false, time = false, layer = false;
         while (!fields.isAtEnd()) {
             int tag = fields.readTag();
             switch (tag) {
-                case 96 -> {
+                case 80 -> {
                     assertEquals(73174007, fields.readUInt32());
                     gadget = true;
                 }
-                case 72 -> {
+                case 112 -> {
                     assertEquals(0x04000001, fields.readUInt32());
                     entity = true;
                 }
-                case 120 -> {
+                case 48 -> {
                     assertEquals(record.getGuid(), fields.readUInt64());
                     guid = true;
                 }
-                case 61 -> {
+                case 77 -> {
                     assertEquals(0x12345678, fields.readFixed32());
                     time = true;
                 }
-                case 48 -> {
+                case 88 -> {
                     assertEquals(123456, fields.readUInt32());
                     layer = true;
                 }
@@ -161,8 +161,8 @@ final class IceCreatureWheelTest {
         var restoreFields = CodedInputStream.newInstance(restored.toByteArray());
         assertEquals(16, restoreFields.readTag());
         assertEquals(123, restoreFields.readUInt32());
-        assertEquals(82, restoreFields.readTag(), "HOAJPGFOHHP gadget list field 10");
+        assertEquals(114, restoreFields.readTag(), "gadget list at field 14");
         assertArrayEquals(wire, restoreFields.readByteArray());
-        assertEquals(28174, PacketOpcodes.IceCreatureBuildRsp);
+        assertEquals(23357, PacketOpcodes.IceCreatureBuildRsp);
     }
 }

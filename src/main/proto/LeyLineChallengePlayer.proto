@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ProfilePicture.proto";
+
+message LeyLineChallengePlayer {
+  string nickname = 2;
+  ProfilePicture profile_picture = 3;
+  uint32 NADHEHDOFDL = 5;
+  uint32 uid = 6;
+  bool EEFBBDNDDHJ = 7;
+  string _xbox_gamertag = 13;
+  string online_id = 14;
+}

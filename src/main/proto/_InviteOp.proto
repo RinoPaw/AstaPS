@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _InviteOp {
+  repeated uint32 NFCEELNBEIL = 1;
+  uint32 NKJODNJBHLC = 2;
+}

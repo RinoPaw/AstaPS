@@ -31,18 +31,22 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 2;</code>
+     * <code>uint32 scene_id = 1;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 point_id = 8;</code>
+     * <code>uint32 point_id = 7;</code>
      * @return The pointId.
      */
     int getPointId();
   }
   /**
+   * <pre>
+   * CmdId: 26141
+   * </pre>
+   *
    * Protobuf type {@code UnlockTransPointReq}
    */
   public static final class UnlockTransPointReq extends
@@ -84,10 +88,10 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.UnlockTransPointReqOuterClass.UnlockTransPointReq.class, emu.grasscutter.net.proto.UnlockTransPointReqOuterClass.UnlockTransPointReq.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 2;
+    public static final int SCENE_ID_FIELD_NUMBER = 1;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 2;</code>
+     * <code>uint32 scene_id = 1;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
       return sceneId_;
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 8;
+    public static final int POINT_ID_FIELD_NUMBER = 7;
     private int pointId_ = 0;
     /**
-     * <code>uint32 point_id = 8;</code>
+     * <code>uint32 point_id = 7;</code>
      * @return The pointId.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (sceneId_ != 0) {
-        output.writeUInt32(2, sceneId_);
+        output.writeUInt32(1, sceneId_);
       }
       if (pointId_ != 0) {
-        output.writeUInt32(8, pointId_);
+        output.writeUInt32(7, pointId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, sceneId_);
+          .computeUInt32Size(1, sceneId_);
       }
       if (pointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, pointId_);
+          .computeUInt32Size(7, pointId_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26141
+     * </pre>
+     *
      * Protobuf type {@code UnlockTransPointReq}
      */
     public static final class Builder extends
@@ -397,16 +405,16 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 64: {
+              } // case 8
+              case 56: {
                 pointId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +434,7 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 2;</code>
+       * <code>uint32 scene_id = 1;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 2;</code>
+       * <code>uint32 scene_id = 1;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 scene_id = 2;</code>
+       * <code>uint32 scene_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -458,7 +466,7 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
 
       private int pointId_ ;
       /**
-       * <code>uint32 point_id = 8;</code>
+       * <code>uint32 point_id = 7;</code>
        * @return The pointId.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
         return pointId_;
       }
       /**
-       * <code>uint32 point_id = 8;</code>
+       * <code>uint32 point_id = 7;</code>
        * @param value The pointId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>uint32 point_id = 8;</code>
+       * <code>uint32 point_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPointId() {
@@ -554,8 +562,8 @@ public final class UnlockTransPointReqOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031UnlockTransPointReq.proto\"9\n\023UnlockTra" +
-      "nsPointReq\022\020\n\010scene_id\030\002 \001(\r\022\020\n\010point_id" +
-      "\030\010 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "nsPointReq\022\020\n\010scene_id\030\001 \001(\r\022\020\n\010point_id" +
+      "\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

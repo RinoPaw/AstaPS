@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CIGPINLGHGG.proto";
+
+message PIDBEFMELNL {
+  repeated CIGPINLGHGG level_info_list = 11;
+}

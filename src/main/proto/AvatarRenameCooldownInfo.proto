@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AvatarRenameCooldownInfo {
+  uint32 rename_id = 1;
+  fixed32 cd_time = 2;
+}

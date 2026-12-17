@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message _BeyondTurnToDirMpActionConfig {
+  BeyondVector3Config target_dir = 1;
+}

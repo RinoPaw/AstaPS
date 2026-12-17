@@ -21,7 +21,7 @@ import emu.grasscutter.game.quest.enums.QuestContent;
 import emu.grasscutter.game.world.data.TeleportProperties;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType;
-import emu.grasscutter.net.proto.SystemHintOuterClass;
+import emu.grasscutter.net.proto.ChatInfoOuterClass.ChatInfo.SystemHint;
 import emu.grasscutter.net.proto.SystemHintTypeOuterClass;
 import emu.grasscutter.scripts.data.SceneConfig;
 import emu.grasscutter.server.event.player.PlayerTeleportEvent;
@@ -261,7 +261,7 @@ public class World implements Iterable<Player> {
                         new PacketPlayerChatNotify(
                                 player,
                                 0,
-                                SystemHintOuterClass.SystemHint.newBuilder()
+                                SystemHint.newBuilder()
                                         .setType(
                                                 SystemHintTypeOuterClass.SystemHintType
                                                         .SYSTEM_HINT_TYPE_CHAT_ENTER_WORLD
@@ -327,7 +327,7 @@ public class World implements Iterable<Player> {
                     new PacketPlayerChatNotify(
                             player,
                             0,
-                            SystemHintOuterClass.SystemHint.newBuilder()
+                            SystemHint.newBuilder()
                                     .setType(
                                             SystemHintTypeOuterClass.SystemHintType
                                                     .SYSTEM_HINT_TYPE_CHAT_LEAVE_WORLD

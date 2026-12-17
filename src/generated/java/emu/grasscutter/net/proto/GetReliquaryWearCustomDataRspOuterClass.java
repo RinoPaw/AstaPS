@@ -31,36 +31,40 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> 
         getCustomDataListList();
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData getCustomDataList(int index);
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     int getCustomDataListCount();
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder> 
         getCustomDataListOrBuilderList();
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder getCustomDataListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 24027
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryWearCustomDataRsp}
    */
   public static final class GetReliquaryWearCustomDataRsp extends
@@ -103,10 +107,10 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
               emu.grasscutter.net.proto.GetReliquaryWearCustomDataRspOuterClass.GetReliquaryWearCustomDataRsp.class, emu.grasscutter.net.proto.GetReliquaryWearCustomDataRspOuterClass.GetReliquaryWearCustomDataRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 5;
+    public static final int RETCODE_FIELD_NUMBER = 6;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 5;</code>
+     * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -114,18 +118,18 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
       return retcode_;
     }
 
-    public static final int CUSTOM_DATA_LIST_FIELD_NUMBER = 7;
+    public static final int CUSTOM_DATA_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> customDataList_;
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> getCustomDataListList() {
       return customDataList_;
     }
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder> 
@@ -133,21 +137,21 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
       return customDataList_;
     }
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     @java.lang.Override
     public int getCustomDataListCount() {
       return customDataList_.size();
     }
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData getCustomDataList(int index) {
       return customDataList_.get(index);
     }
     /**
-     * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+     * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder getCustomDataListOrBuilder(
@@ -170,10 +174,10 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(5, retcode_);
+        output.writeInt32(6, retcode_);
       }
       for (int i = 0; i < customDataList_.size(); i++) {
-        output.writeMessage(7, customDataList_.get(i));
+        output.writeMessage(11, customDataList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,7 +185,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, retcode_);
+          .computeInt32Size(6, retcode_);
       }
 
           {
@@ -335,6 +339,10 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24027
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryWearCustomDataRsp}
      */
     public static final class Builder extends
@@ -492,12 +500,12 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 48: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 58: {
+              } // case 48
+              case 90: {
                 emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.parser(),
@@ -509,7 +517,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
                   customDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -529,7 +537,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 6;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -537,7 +545,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 6;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -549,7 +557,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>int32 retcode = 5;</code>
+       * <code>int32 retcode = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -572,7 +580,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
           emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder> customDataListBuilder_;
 
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> getCustomDataListList() {
         if (customDataListBuilder_ == null) {
@@ -582,7 +590,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public int getCustomDataListCount() {
         if (customDataListBuilder_ == null) {
@@ -592,7 +600,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData getCustomDataList(int index) {
         if (customDataListBuilder_ == null) {
@@ -602,7 +610,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public Builder setCustomDataList(
           int index, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData value) {
@@ -617,7 +625,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public Builder setCustomDataList(
           int index, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder builderForValue) {
@@ -631,7 +639,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public Builder addCustomDataList(emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData value) {
         if (customDataListBuilder_ == null) {
@@ -645,7 +653,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public Builder addCustomDataList(
           int index, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData value) {
@@ -660,7 +668,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public Builder addCustomDataList(
           emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder builderForValue) {
@@ -674,7 +682,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public Builder addCustomDataList(
           int index, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder builderForValue) {
@@ -688,7 +696,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public Builder addAllCustomDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData> values) {
@@ -703,7 +711,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public Builder clearCustomDataList() {
         if (customDataListBuilder_ == null) {
@@ -716,7 +724,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public Builder removeCustomDataList(int index) {
         if (customDataListBuilder_ == null) {
@@ -729,14 +737,14 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder getCustomDataListBuilder(
           int index) {
         return internalGetCustomDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder getCustomDataListOrBuilder(
           int index) {
@@ -746,7 +754,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomDataOrBuilder> 
            getCustomDataListOrBuilderList() {
@@ -757,14 +765,14 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder addCustomDataListBuilder() {
         return internalGetCustomDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder addCustomDataListBuilder(
           int index) {
@@ -772,7 +780,7 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
             index, emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.getDefaultInstance());
       }
       /**
-       * <code>repeated .ReliquaryWearCustomData custom_data_list = 7;</code>
+       * <code>repeated .ReliquaryWearCustomData custom_data_list = 11;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ReliquaryWearCustomDataOuterClass.ReliquaryWearCustomData.Builder> 
            getCustomDataListBuilderList() {
@@ -860,8 +868,8 @@ public final class GetReliquaryWearCustomDataRspOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#GetReliquaryWearCustomDataRsp.proto\032\035R" +
       "eliquaryWearCustomData.proto\"d\n\035GetReliq" +
-      "uaryWearCustomDataRsp\022\017\n\007retcode\030\005 \001(\005\0222" +
-      "\n\020custom_data_list\030\007 \003(\0132\030.ReliquaryWear" +
+      "uaryWearCustomDataRsp\022\017\n\007retcode\030\006 \001(\005\0222" +
+      "\n\020custom_data_list\030\013 \003(\0132\030.ReliquaryWear" +
       "CustomDataB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };

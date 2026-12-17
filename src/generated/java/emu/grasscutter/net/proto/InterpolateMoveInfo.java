@@ -31,6 +31,12 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 entity_id = 1;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
+
+    /**
      * <code>.Vector3Int pos = 2;</code>
      * @return Whether the pos field is set.
      */
@@ -46,53 +52,6 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getPosOrBuilder();
 
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
-     * @return Whether the gJKJDIEKAOM field is set.
-     */
-    boolean hasGJKJDIEKAOM();
-    /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
-     * @return The gJKJDIEKAOM.
-     */
-    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getGJKJDIEKAOM();
-    /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
-     */
-    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGJKJDIEKAOMOrBuilder();
-
-    /**
-     * <code>repeated int32 params = 8;</code>
-     * @return A list containing the params.
-     */
-    java.util.List<java.lang.Integer> getParamsList();
-    /**
-     * <code>repeated int32 params = 8;</code>
-     * @return The count of params.
-     */
-    int getParamsCount();
-    /**
-     * <code>repeated int32 params = 8;</code>
-     * @param index The index of the element to return.
-     * @return The params at the given index.
-     */
-    int getParams(int index);
-
-    /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-     * @return Whether the kIDEJAAFALA field is set.
-     */
-    boolean hasKIDEJAAFALA();
-    /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-     * @return The kIDEJAAFALA.
-     */
-    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getKIDEJAAFALA();
-    /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-     */
-    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getKIDEJAAFALAOrBuilder();
-
-    /**
      * <code>.Vector3Int rot = 3;</code>
      * @return Whether the rot field is set.
      */
@@ -106,12 +65,6 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
      * <code>.Vector3Int rot = 3;</code>
      */
     emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getRotOrBuilder();
-
-    /**
-     * <code>uint32 ref_id = 6;</code>
-     * @return The refId.
-     */
-    int getRefId();
 
     /**
      * <code>.MotionState state = 4;</code>
@@ -131,16 +84,63 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     int getSceneTime();
 
     /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
+     * <code>uint32 ref_id = 6;</code>
+     * @return The refId.
      */
-    int getEntityId();
+    int getRefId();
 
     /**
-     * <code>uint32 CLALDLOODKP = 7;</code>
-     * @return The cLALDLOODKP.
+     * <code>uint32 layer = 7;</code>
+     * @return The layer.
      */
-    int getCLALDLOODKP();
+    int getLayer();
+
+    /**
+     * <code>repeated int32 params = 8;</code>
+     * @return A list containing the params.
+     */
+    java.util.List<java.lang.Integer> getParamsList();
+    /**
+     * <code>repeated int32 params = 8;</code>
+     * @return The count of params.
+     */
+    int getParamsCount();
+    /**
+     * <code>repeated int32 params = 8;</code>
+     * @param index The index of the element to return.
+     * @return The params at the given index.
+     */
+    int getParams(int index);
+
+    /**
+     * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+     * @return Whether the iHNDKCOIHMA field is set.
+     */
+    boolean hasIHNDKCOIHMA();
+    /**
+     * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+     * @return The iHNDKCOIHMA.
+     */
+    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getIHNDKCOIHMA();
+    /**
+     * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+     */
+    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getIHNDKCOIHMAOrBuilder();
+
+    /**
+     * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+     * @return Whether the eEONMFNDDPL field is set.
+     */
+    boolean hasEEONMFNDDPL();
+    /**
+     * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+     * @return The eEONMFNDDPL.
+     */
+    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getEEONMFNDDPL();
+    /**
+     * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+     */
+    emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getEEONMFNDDPLOrBuilder();
   }
   /**
    * Protobuf type {@code _InterpolateMoveInfo}
@@ -164,8 +164,8 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       super(builder);
     }
     private _InterpolateMoveInfo() {
-      params_ = emptyIntList();
       state_ = 0;
+      params_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -187,6 +187,17 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     }
 
     private int bitField0_;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
+    private int entityId_ = 0;
+    /**
+     * <code>uint32 entity_id = 1;</code>
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
+    }
+
     public static final int POS_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int pos_;
     /**
@@ -213,30 +224,81 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       return pos_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : pos_;
     }
 
-    public static final int GJKJDIEKAOM_FIELD_NUMBER = 9;
-    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int gJKJDIEKAOM_;
+    public static final int ROT_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int rot_;
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
-     * @return Whether the gJKJDIEKAOM field is set.
+     * <code>.Vector3Int rot = 3;</code>
+     * @return Whether the rot field is set.
      */
     @java.lang.Override
-    public boolean hasGJKJDIEKAOM() {
+    public boolean hasRot() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
-     * @return The gJKJDIEKAOM.
+     * <code>.Vector3Int rot = 3;</code>
+     * @return The rot.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getGJKJDIEKAOM() {
-      return gJKJDIEKAOM_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gJKJDIEKAOM_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getRot() {
+      return rot_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : rot_;
     }
     /**
-     * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+     * <code>.Vector3Int rot = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGJKJDIEKAOMOrBuilder() {
-      return gJKJDIEKAOM_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gJKJDIEKAOM_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getRotOrBuilder() {
+      return rot_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : rot_;
+    }
+
+    public static final int STATE_FIELD_NUMBER = 4;
+    private int state_ = 0;
+    /**
+     * <code>.MotionState state = 4;</code>
+     * @return The enum numeric value on the wire for state.
+     */
+    @java.lang.Override public int getStateValue() {
+      return state_;
+    }
+    /**
+     * <code>.MotionState state = 4;</code>
+     * @return The state.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.MotionStateOuterClass.MotionState getState() {
+      emu.grasscutter.net.proto.MotionStateOuterClass.MotionState result = emu.grasscutter.net.proto.MotionStateOuterClass.MotionState.forNumber(state_);
+      return result == null ? emu.grasscutter.net.proto.MotionStateOuterClass.MotionState.UNRECOGNIZED : result;
+    }
+
+    public static final int SCENE_TIME_FIELD_NUMBER = 5;
+    private int sceneTime_ = 0;
+    /**
+     * <code>uint32 scene_time = 5;</code>
+     * @return The sceneTime.
+     */
+    @java.lang.Override
+    public int getSceneTime() {
+      return sceneTime_;
+    }
+
+    public static final int REF_ID_FIELD_NUMBER = 6;
+    private int refId_ = 0;
+    /**
+     * <code>uint32 ref_id = 6;</code>
+     * @return The refId.
+     */
+    @java.lang.Override
+    public int getRefId() {
+      return refId_;
+    }
+
+    public static final int LAYER_FIELD_NUMBER = 7;
+    private int layer_ = 0;
+    /**
+     * <code>uint32 layer = 7;</code>
+     * @return The layer.
+     */
+    @java.lang.Override
+    public int getLayer() {
+      return layer_;
     }
 
     public static final int PARAMS_FIELD_NUMBER = 8;
@@ -269,118 +331,56 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     }
     private int paramsMemoizedSerializedSize = -1;
 
-    public static final int KIDEJAAFALA_FIELD_NUMBER = 10;
-    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int kIDEJAAFALA_;
+    public static final int IHNDKCOIHMA_FIELD_NUMBER = 9;
+    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int iHNDKCOIHMA_;
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-     * @return Whether the kIDEJAAFALA field is set.
+     * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+     * @return Whether the iHNDKCOIHMA field is set.
      */
     @java.lang.Override
-    public boolean hasKIDEJAAFALA() {
+    public boolean hasIHNDKCOIHMA() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-     * @return The kIDEJAAFALA.
+     * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+     * @return The iHNDKCOIHMA.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getKIDEJAAFALA() {
-      return kIDEJAAFALA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : kIDEJAAFALA_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getIHNDKCOIHMA() {
+      return iHNDKCOIHMA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : iHNDKCOIHMA_;
     }
     /**
-     * <code>.Vector3Int KIDEJAAFALA = 10;</code>
+     * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getKIDEJAAFALAOrBuilder() {
-      return kIDEJAAFALA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : kIDEJAAFALA_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getIHNDKCOIHMAOrBuilder() {
+      return iHNDKCOIHMA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : iHNDKCOIHMA_;
     }
 
-    public static final int ROT_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int rot_;
+    public static final int EEONMFNDDPL_FIELD_NUMBER = 10;
+    private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int eEONMFNDDPL_;
     /**
-     * <code>.Vector3Int rot = 3;</code>
-     * @return Whether the rot field is set.
+     * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+     * @return Whether the eEONMFNDDPL field is set.
      */
     @java.lang.Override
-    public boolean hasRot() {
+    public boolean hasEEONMFNDDPL() {
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
-     * <code>.Vector3Int rot = 3;</code>
-     * @return The rot.
+     * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+     * @return The eEONMFNDDPL.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getRot() {
-      return rot_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : rot_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getEEONMFNDDPL() {
+      return eEONMFNDDPL_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : eEONMFNDDPL_;
     }
     /**
-     * <code>.Vector3Int rot = 3;</code>
+     * <code>.Vector3Int EEONMFNDDPL = 10;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getRotOrBuilder() {
-      return rot_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : rot_;
-    }
-
-    public static final int REF_ID_FIELD_NUMBER = 6;
-    private int refId_ = 0;
-    /**
-     * <code>uint32 ref_id = 6;</code>
-     * @return The refId.
-     */
-    @java.lang.Override
-    public int getRefId() {
-      return refId_;
-    }
-
-    public static final int STATE_FIELD_NUMBER = 4;
-    private int state_ = 0;
-    /**
-     * <code>.MotionState state = 4;</code>
-     * @return The enum numeric value on the wire for state.
-     */
-    @java.lang.Override public int getStateValue() {
-      return state_;
-    }
-    /**
-     * <code>.MotionState state = 4;</code>
-     * @return The state.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.MotionStateOuterClass.MotionState getState() {
-      emu.grasscutter.net.proto.MotionStateOuterClass.MotionState result = emu.grasscutter.net.proto.MotionStateOuterClass.MotionState.forNumber(state_);
-      return result == null ? emu.grasscutter.net.proto.MotionStateOuterClass.MotionState.UNRECOGNIZED : result;
-    }
-
-    public static final int SCENE_TIME_FIELD_NUMBER = 5;
-    private int sceneTime_ = 0;
-    /**
-     * <code>uint32 scene_time = 5;</code>
-     * @return The sceneTime.
-     */
-    @java.lang.Override
-    public int getSceneTime() {
-      return sceneTime_;
-    }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 1;
-    private int entityId_ = 0;
-    /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
-     */
-    @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
-    }
-
-    public static final int CLALDLOODKP_FIELD_NUMBER = 7;
-    private int cLALDLOODKP_ = 0;
-    /**
-     * <code>uint32 CLALDLOODKP = 7;</code>
-     * @return The cLALDLOODKP.
-     */
-    @java.lang.Override
-    public int getCLALDLOODKP() {
-      return cLALDLOODKP_;
+    public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getEEONMFNDDPLOrBuilder() {
+      return eEONMFNDDPL_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : eEONMFNDDPL_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -404,7 +404,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(2, getPos());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(3, getRot());
       }
       if (state_ != emu.grasscutter.net.proto.MotionStateOuterClass.MotionState.MotionState_MOTION_NONE.getNumber()) {
@@ -416,8 +416,8 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       if (refId_ != 0) {
         output.writeUInt32(6, refId_);
       }
-      if (cLALDLOODKP_ != 0) {
-        output.writeUInt32(7, cLALDLOODKP_);
+      if (layer_ != 0) {
+        output.writeUInt32(7, layer_);
       }
       if (getParamsList().size() > 0) {
         output.writeUInt32NoTag(66);
@@ -426,11 +426,11 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       for (int i = 0; i < params_.size(); i++) {
         output.writeInt32NoTag(params_.getInt(i));
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(9, getGJKJDIEKAOM());
-      }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(10, getKIDEJAAFALA());
+        output.writeMessage(9, getIHNDKCOIHMA());
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(10, getEEONMFNDDPL());
       }
       getUnknownFields().writeTo(output);
     }
@@ -444,7 +444,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getPos());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getRot());
       }
@@ -460,9 +460,9 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, refId_);
       }
-      if (cLALDLOODKP_ != 0) {
+      if (layer_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, cLALDLOODKP_);
+          .computeUInt32Size(7, layer_);
       }
       {
         int dataSize = 0;
@@ -478,13 +478,13 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         }
         paramsMemoizedSerializedSize = dataSize;
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getGJKJDIEKAOM());
-      }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getKIDEJAAFALA());
+          .computeMessageSize(9, getIHNDKCOIHMA());
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, getEEONMFNDDPL());
       }
       return size;
     }
@@ -510,37 +510,37 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo other = (emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo) obj;
 
+      if (getEntityId()
+          != other.getEntityId()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
-      }
-      if (hasGJKJDIEKAOM() != other.hasGJKJDIEKAOM()) return false;
-      if (hasGJKJDIEKAOM()) {
-        if (!getGJKJDIEKAOM()
-            .equals(other.getGJKJDIEKAOM())) return false;
-      }
-      if (!getParamsList()
-          .equals(other.getParamsList())) return false;
-      if (hasKIDEJAAFALA() != other.hasKIDEJAAFALA()) return false;
-      if (hasKIDEJAAFALA()) {
-        if (!getKIDEJAAFALA()
-            .equals(other.getKIDEJAAFALA())) return false;
       }
       if (hasRot() != other.hasRot()) return false;
       if (hasRot()) {
         if (!getRot()
             .equals(other.getRot())) return false;
       }
-      if (getRefId()
-          != other.getRefId()) return false;
       if (state_ != other.state_) return false;
       if (getSceneTime()
           != other.getSceneTime()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
-      if (getCLALDLOODKP()
-          != other.getCLALDLOODKP()) return false;
+      if (getRefId()
+          != other.getRefId()) return false;
+      if (getLayer()
+          != other.getLayer()) return false;
+      if (!getParamsList()
+          .equals(other.getParamsList())) return false;
+      if (hasIHNDKCOIHMA() != other.hasIHNDKCOIHMA()) return false;
+      if (hasIHNDKCOIHMA()) {
+        if (!getIHNDKCOIHMA()
+            .equals(other.getIHNDKCOIHMA())) return false;
+      }
+      if (hasEEONMFNDDPL() != other.hasEEONMFNDDPL()) return false;
+      if (hasEEONMFNDDPL()) {
+        if (!getEEONMFNDDPL()
+            .equals(other.getEEONMFNDDPL())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -552,36 +552,36 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
-      }
-      if (hasGJKJDIEKAOM()) {
-        hash = (37 * hash) + GJKJDIEKAOM_FIELD_NUMBER;
-        hash = (53 * hash) + getGJKJDIEKAOM().hashCode();
-      }
-      if (getParamsCount() > 0) {
-        hash = (37 * hash) + PARAMS_FIELD_NUMBER;
-        hash = (53 * hash) + getParamsList().hashCode();
-      }
-      if (hasKIDEJAAFALA()) {
-        hash = (37 * hash) + KIDEJAAFALA_FIELD_NUMBER;
-        hash = (53 * hash) + getKIDEJAAFALA().hashCode();
       }
       if (hasRot()) {
         hash = (37 * hash) + ROT_FIELD_NUMBER;
         hash = (53 * hash) + getRot().hashCode();
       }
-      hash = (37 * hash) + REF_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRefId();
       hash = (37 * hash) + STATE_FIELD_NUMBER;
       hash = (53 * hash) + state_;
       hash = (37 * hash) + SCENE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getSceneTime();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + CLALDLOODKP_FIELD_NUMBER;
-      hash = (53 * hash) + getCLALDLOODKP();
+      hash = (37 * hash) + REF_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRefId();
+      hash = (37 * hash) + LAYER_FIELD_NUMBER;
+      hash = (53 * hash) + getLayer();
+      if (getParamsCount() > 0) {
+        hash = (37 * hash) + PARAMS_FIELD_NUMBER;
+        hash = (53 * hash) + getParamsList().hashCode();
+      }
+      if (hasIHNDKCOIHMA()) {
+        hash = (37 * hash) + IHNDKCOIHMA_FIELD_NUMBER;
+        hash = (53 * hash) + getIHNDKCOIHMA().hashCode();
+      }
+      if (hasEEONMFNDDPL()) {
+        hash = (37 * hash) + EEONMFNDDPL_FIELD_NUMBER;
+        hash = (53 * hash) + getEEONMFNDDPL().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -713,41 +713,41 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
           internalGetPosFieldBuilder();
-          internalGetGJKJDIEKAOMFieldBuilder();
-          internalGetKIDEJAAFALAFieldBuilder();
           internalGetRotFieldBuilder();
+          internalGetIHNDKCOIHMAFieldBuilder();
+          internalGetEEONMFNDDPLFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        entityId_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
-        }
-        gJKJDIEKAOM_ = null;
-        if (gJKJDIEKAOMBuilder_ != null) {
-          gJKJDIEKAOMBuilder_.dispose();
-          gJKJDIEKAOMBuilder_ = null;
-        }
-        params_ = emptyIntList();
-        kIDEJAAFALA_ = null;
-        if (kIDEJAAFALABuilder_ != null) {
-          kIDEJAAFALABuilder_.dispose();
-          kIDEJAAFALABuilder_ = null;
         }
         rot_ = null;
         if (rotBuilder_ != null) {
           rotBuilder_.dispose();
           rotBuilder_ = null;
         }
-        refId_ = 0;
         state_ = 0;
         sceneTime_ = 0;
-        entityId_ = 0;
-        cLALDLOODKP_ = 0;
+        refId_ = 0;
+        layer_ = 0;
+        params_ = emptyIntList();
+        iHNDKCOIHMA_ = null;
+        if (iHNDKCOIHMABuilder_ != null) {
+          iHNDKCOIHMABuilder_.dispose();
+          iHNDKCOIHMABuilder_ = null;
+        }
+        eEONMFNDDPL_ = null;
+        if (eEONMFNDDPLBuilder_ != null) {
+          eEONMFNDDPLBuilder_.dispose();
+          eEONMFNDDPLBuilder_ = null;
+        }
         return this;
       }
 
@@ -781,49 +781,49 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
 
       private void buildPartial0(emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.entityId_ = entityId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gJKJDIEKAOM_ = gJKJDIEKAOMBuilder_ == null
-              ? gJKJDIEKAOM_
-              : gJKJDIEKAOMBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          params_.makeImmutable();
-          result.params_ = params_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.kIDEJAAFALA_ = kIDEJAAFALABuilder_ == null
-              ? kIDEJAAFALA_
-              : kIDEJAAFALABuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.rot_ = rotBuilder_ == null
               ? rot_
               : rotBuilder_.build();
-          to_bitField0_ |= 0x00000008;
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.state_ = state_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.sceneTime_ = sceneTime_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.refId_ = refId_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.state_ = state_;
+          result.layer_ = layer_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.sceneTime_ = sceneTime_;
+          params_.makeImmutable();
+          result.params_ = params_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.entityId_ = entityId_;
+          result.iHNDKCOIHMA_ = iHNDKCOIHMABuilder_ == null
+              ? iHNDKCOIHMA_
+              : iHNDKCOIHMABuilder_.build();
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.cLALDLOODKP_ = cLALDLOODKP_;
+          result.eEONMFNDDPL_ = eEONMFNDDPLBuilder_ == null
+              ? eEONMFNDDPL_
+              : eEONMFNDDPLBuilder_.build();
+          to_bitField0_ |= 0x00000008;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -840,31 +840,14 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo other) {
         if (other == emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.getDefaultInstance()) return this;
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
         if (other.hasPos()) {
           mergePos(other.getPos());
         }
-        if (other.hasGJKJDIEKAOM()) {
-          mergeGJKJDIEKAOM(other.getGJKJDIEKAOM());
-        }
-        if (!other.params_.isEmpty()) {
-          if (params_.isEmpty()) {
-            params_ = other.params_;
-            params_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureParamsIsMutable();
-            params_.addAll(other.params_);
-          }
-          onChanged();
-        }
-        if (other.hasKIDEJAAFALA()) {
-          mergeKIDEJAAFALA(other.getKIDEJAAFALA());
-        }
         if (other.hasRot()) {
           mergeRot(other.getRot());
-        }
-        if (other.getRefId() != 0) {
-          setRefId(other.getRefId());
         }
         if (other.state_ != 0) {
           setStateValue(other.getStateValue());
@@ -872,11 +855,28 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         if (other.getSceneTime() != 0) {
           setSceneTime(other.getSceneTime());
         }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
+        if (other.getRefId() != 0) {
+          setRefId(other.getRefId());
         }
-        if (other.getCLALDLOODKP() != 0) {
-          setCLALDLOODKP(other.getCLALDLOODKP());
+        if (other.getLayer() != 0) {
+          setLayer(other.getLayer());
+        }
+        if (!other.params_.isEmpty()) {
+          if (params_.isEmpty()) {
+            params_ = other.params_;
+            params_.makeImmutable();
+            bitField0_ |= 0x00000080;
+          } else {
+            ensureParamsIsMutable();
+            params_.addAll(other.params_);
+          }
+          onChanged();
+        }
+        if (other.hasIHNDKCOIHMA()) {
+          mergeIHNDKCOIHMA(other.getIHNDKCOIHMA());
+        }
+        if (other.hasEEONMFNDDPL()) {
+          mergeEEONMFNDDPL(other.getEEONMFNDDPL());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -904,31 +904,31 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
                 break;
               case 8: {
                 entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
                 input.readMessage(
                     internalGetRotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 32: {
                 state_ = input.readEnum();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 sceneTime_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
@@ -937,8 +937,8 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
                 break;
               } // case 48
               case 56: {
-                cLALDLOODKP_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                layer_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
@@ -959,16 +959,16 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
               } // case 66
               case 74: {
                 input.readMessage(
-                    internalGetGJKJDIEKAOMFieldBuilder().getBuilder(),
+                    internalGetIHNDKCOIHMAFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 74
               case 82: {
                 input.readMessage(
-                    internalGetKIDEJAAFALAFieldBuilder().getBuilder(),
+                    internalGetEEONMFNDDPLFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 82
               default: {
@@ -988,6 +988,38 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 1;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 1;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> posBuilder_;
@@ -996,7 +1028,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.Vector3Int pos = 2;</code>
@@ -1019,7 +1051,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1033,7 +1065,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1042,7 +1074,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
        */
       public Builder mergePos(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -1053,7 +1085,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -1062,7 +1094,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
        * <code>.Vector3Int pos = 2;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -1075,7 +1107,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
        * <code>.Vector3Int pos = 2;</code>
        */
       public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -1107,123 +1139,271 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         return posBuilder_;
       }
 
-      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int gJKJDIEKAOM_;
+      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int rot_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> gJKJDIEKAOMBuilder_;
+          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> rotBuilder_;
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
-       * @return Whether the gJKJDIEKAOM field is set.
+       * <code>.Vector3Int rot = 3;</code>
+       * @return Whether the rot field is set.
        */
-      public boolean hasGJKJDIEKAOM() {
-        return ((bitField0_ & 0x00000002) != 0);
+      public boolean hasRot() {
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
-       * @return The gJKJDIEKAOM.
+       * <code>.Vector3Int rot = 3;</code>
+       * @return The rot.
        */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getGJKJDIEKAOM() {
-        if (gJKJDIEKAOMBuilder_ == null) {
-          return gJKJDIEKAOM_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gJKJDIEKAOM_;
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getRot() {
+        if (rotBuilder_ == null) {
+          return rot_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : rot_;
         } else {
-          return gJKJDIEKAOMBuilder_.getMessage();
+          return rotBuilder_.getMessage();
         }
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int rot = 3;</code>
        */
-      public Builder setGJKJDIEKAOM(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (gJKJDIEKAOMBuilder_ == null) {
+      public Builder setRot(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (rotBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          gJKJDIEKAOM_ = value;
+          rot_ = value;
         } else {
-          gJKJDIEKAOMBuilder_.setMessage(value);
+          rotBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int rot = 3;</code>
        */
-      public Builder setGJKJDIEKAOM(
+      public Builder setRot(
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder builderForValue) {
-        if (gJKJDIEKAOMBuilder_ == null) {
-          gJKJDIEKAOM_ = builderForValue.build();
+        if (rotBuilder_ == null) {
+          rot_ = builderForValue.build();
         } else {
-          gJKJDIEKAOMBuilder_.setMessage(builderForValue.build());
+          rotBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int rot = 3;</code>
        */
-      public Builder mergeGJKJDIEKAOM(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (gJKJDIEKAOMBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            gJKJDIEKAOM_ != null &&
-            gJKJDIEKAOM_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
-            getGJKJDIEKAOMBuilder().mergeFrom(value);
+      public Builder mergeRot(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (rotBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            rot_ != null &&
+            rot_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
+            getRotBuilder().mergeFrom(value);
           } else {
-            gJKJDIEKAOM_ = value;
+            rot_ = value;
           }
         } else {
-          gJKJDIEKAOMBuilder_.mergeFrom(value);
+          rotBuilder_.mergeFrom(value);
         }
-        if (gJKJDIEKAOM_ != null) {
-          bitField0_ |= 0x00000002;
+        if (rot_ != null) {
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int rot = 3;</code>
        */
-      public Builder clearGJKJDIEKAOM() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        gJKJDIEKAOM_ = null;
-        if (gJKJDIEKAOMBuilder_ != null) {
-          gJKJDIEKAOMBuilder_.dispose();
-          gJKJDIEKAOMBuilder_ = null;
+      public Builder clearRot() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        rot_ = null;
+        if (rotBuilder_ != null) {
+          rotBuilder_.dispose();
+          rotBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int rot = 3;</code>
        */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getGJKJDIEKAOMBuilder() {
-        bitField0_ |= 0x00000002;
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getRotBuilder() {
+        bitField0_ |= 0x00000004;
         onChanged();
-        return internalGetGJKJDIEKAOMFieldBuilder().getBuilder();
+        return internalGetRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int rot = 3;</code>
        */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getGJKJDIEKAOMOrBuilder() {
-        if (gJKJDIEKAOMBuilder_ != null) {
-          return gJKJDIEKAOMBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getRotOrBuilder() {
+        if (rotBuilder_ != null) {
+          return rotBuilder_.getMessageOrBuilder();
         } else {
-          return gJKJDIEKAOM_ == null ?
-              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : gJKJDIEKAOM_;
+          return rot_ == null ?
+              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : rot_;
         }
       }
       /**
-       * <code>.Vector3Int GJKJDIEKAOM = 9;</code>
+       * <code>.Vector3Int rot = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> 
-          internalGetGJKJDIEKAOMFieldBuilder() {
-        if (gJKJDIEKAOMBuilder_ == null) {
-          gJKJDIEKAOMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+          internalGetRotFieldBuilder() {
+        if (rotBuilder_ == null) {
+          rotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
               emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder>(
-                  getGJKJDIEKAOM(),
+                  getRot(),
                   getParentForChildren(),
                   isClean());
-          gJKJDIEKAOM_ = null;
+          rot_ = null;
         }
-        return gJKJDIEKAOMBuilder_;
+        return rotBuilder_;
+      }
+
+      private int state_ = 0;
+      /**
+       * <code>.MotionState state = 4;</code>
+       * @return The enum numeric value on the wire for state.
+       */
+      @java.lang.Override public int getStateValue() {
+        return state_;
+      }
+      /**
+       * <code>.MotionState state = 4;</code>
+       * @param value The enum numeric value on the wire for state to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStateValue(int value) {
+        state_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MotionState state = 4;</code>
+       * @return The state.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.MotionStateOuterClass.MotionState getState() {
+        emu.grasscutter.net.proto.MotionStateOuterClass.MotionState result = emu.grasscutter.net.proto.MotionStateOuterClass.MotionState.forNumber(state_);
+        return result == null ? emu.grasscutter.net.proto.MotionStateOuterClass.MotionState.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.MotionState state = 4;</code>
+       * @param value The state to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setState(emu.grasscutter.net.proto.MotionStateOuterClass.MotionState value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000008;
+        state_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MotionState state = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearState() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        state_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int sceneTime_ ;
+      /**
+       * <code>uint32 scene_time = 5;</code>
+       * @return The sceneTime.
+       */
+      @java.lang.Override
+      public int getSceneTime() {
+        return sceneTime_;
+      }
+      /**
+       * <code>uint32 scene_time = 5;</code>
+       * @param value The sceneTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSceneTime(int value) {
+
+        sceneTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 scene_time = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneTime() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        sceneTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int refId_ ;
+      /**
+       * <code>uint32 ref_id = 6;</code>
+       * @return The refId.
+       */
+      @java.lang.Override
+      public int getRefId() {
+        return refId_;
+      }
+      /**
+       * <code>uint32 ref_id = 6;</code>
+       * @param value The refId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRefId(int value) {
+
+        refId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 ref_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRefId() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        refId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int layer_ ;
+      /**
+       * <code>uint32 layer = 7;</code>
+       * @return The layer.
+       */
+      @java.lang.Override
+      public int getLayer() {
+        return layer_;
+      }
+      /**
+       * <code>uint32 layer = 7;</code>
+       * @param value The layer to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLayer(int value) {
+
+        layer_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 layer = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLayer() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        layer_ = 0;
+        onChanged();
+        return this;
       }
 
       private com.google.protobuf.Internal.IntList params_ = emptyIntList();
@@ -1231,7 +1411,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         if (!params_.isModifiable()) {
           params_ = makeMutableCopy(params_);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
       }
       /**
        * <code>repeated int32 params = 8;</code>
@@ -1268,7 +1448,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
 
         ensureParamsIsMutable();
         params_.setInt(index, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1281,7 +1461,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
 
         ensureParamsIsMutable();
         params_.addInt(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1295,7 +1475,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
         ensureParamsIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, params_);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1305,427 +1485,247 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
        */
       public Builder clearParams() {
         params_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int kIDEJAAFALA_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> kIDEJAAFALABuilder_;
-      /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-       * @return Whether the kIDEJAAFALA field is set.
-       */
-      public boolean hasKIDEJAAFALA() {
-        return ((bitField0_ & 0x00000008) != 0);
-      }
-      /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-       * @return The kIDEJAAFALA.
-       */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getKIDEJAAFALA() {
-        if (kIDEJAAFALABuilder_ == null) {
-          return kIDEJAAFALA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : kIDEJAAFALA_;
-        } else {
-          return kIDEJAAFALABuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-       */
-      public Builder setKIDEJAAFALA(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (kIDEJAAFALABuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          kIDEJAAFALA_ = value;
-        } else {
-          kIDEJAAFALABuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-       */
-      public Builder setKIDEJAAFALA(
-          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder builderForValue) {
-        if (kIDEJAAFALABuilder_ == null) {
-          kIDEJAAFALA_ = builderForValue.build();
-        } else {
-          kIDEJAAFALABuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-       */
-      public Builder mergeKIDEJAAFALA(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (kIDEJAAFALABuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            kIDEJAAFALA_ != null &&
-            kIDEJAAFALA_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
-            getKIDEJAAFALABuilder().mergeFrom(value);
-          } else {
-            kIDEJAAFALA_ = value;
-          }
-        } else {
-          kIDEJAAFALABuilder_.mergeFrom(value);
-        }
-        if (kIDEJAAFALA_ != null) {
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-       */
-      public Builder clearKIDEJAAFALA() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        kIDEJAAFALA_ = null;
-        if (kIDEJAAFALABuilder_ != null) {
-          kIDEJAAFALABuilder_.dispose();
-          kIDEJAAFALABuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-       */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getKIDEJAAFALABuilder() {
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return internalGetKIDEJAAFALAFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-       */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getKIDEJAAFALAOrBuilder() {
-        if (kIDEJAAFALABuilder_ != null) {
-          return kIDEJAAFALABuilder_.getMessageOrBuilder();
-        } else {
-          return kIDEJAAFALA_ == null ?
-              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : kIDEJAAFALA_;
-        }
-      }
-      /**
-       * <code>.Vector3Int KIDEJAAFALA = 10;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> 
-          internalGetKIDEJAAFALAFieldBuilder() {
-        if (kIDEJAAFALABuilder_ == null) {
-          kIDEJAAFALABuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder>(
-                  getKIDEJAAFALA(),
-                  getParentForChildren(),
-                  isClean());
-          kIDEJAAFALA_ = null;
-        }
-        return kIDEJAAFALABuilder_;
-      }
-
-      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int rot_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> rotBuilder_;
-      /**
-       * <code>.Vector3Int rot = 3;</code>
-       * @return Whether the rot field is set.
-       */
-      public boolean hasRot() {
-        return ((bitField0_ & 0x00000010) != 0);
-      }
-      /**
-       * <code>.Vector3Int rot = 3;</code>
-       * @return The rot.
-       */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getRot() {
-        if (rotBuilder_ == null) {
-          return rot_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : rot_;
-        } else {
-          return rotBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector3Int rot = 3;</code>
-       */
-      public Builder setRot(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (rotBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          rot_ = value;
-        } else {
-          rotBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector3Int rot = 3;</code>
-       */
-      public Builder setRot(
-          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder builderForValue) {
-        if (rotBuilder_ == null) {
-          rot_ = builderForValue.build();
-        } else {
-          rotBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector3Int rot = 3;</code>
-       */
-      public Builder mergeRot(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
-        if (rotBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
-            rot_ != null &&
-            rot_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
-            getRotBuilder().mergeFrom(value);
-          } else {
-            rot_ = value;
-          }
-        } else {
-          rotBuilder_.mergeFrom(value);
-        }
-        if (rot_ != null) {
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector3Int rot = 3;</code>
-       */
-      public Builder clearRot() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        rot_ = null;
-        if (rotBuilder_ != null) {
-          rotBuilder_.dispose();
-          rotBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector3Int rot = 3;</code>
-       */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getRotBuilder() {
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return internalGetRotFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector3Int rot = 3;</code>
-       */
-      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getRotOrBuilder() {
-        if (rotBuilder_ != null) {
-          return rotBuilder_.getMessageOrBuilder();
-        } else {
-          return rot_ == null ?
-              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : rot_;
-        }
-      }
-      /**
-       * <code>.Vector3Int rot = 3;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> 
-          internalGetRotFieldBuilder() {
-        if (rotBuilder_ == null) {
-          rotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder>(
-                  getRot(),
-                  getParentForChildren(),
-                  isClean());
-          rot_ = null;
-        }
-        return rotBuilder_;
-      }
-
-      private int refId_ ;
-      /**
-       * <code>uint32 ref_id = 6;</code>
-       * @return The refId.
-       */
-      @java.lang.Override
-      public int getRefId() {
-        return refId_;
-      }
-      /**
-       * <code>uint32 ref_id = 6;</code>
-       * @param value The refId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRefId(int value) {
-
-        refId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 ref_id = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRefId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        refId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int state_ = 0;
-      /**
-       * <code>.MotionState state = 4;</code>
-       * @return The enum numeric value on the wire for state.
-       */
-      @java.lang.Override public int getStateValue() {
-        return state_;
-      }
-      /**
-       * <code>.MotionState state = 4;</code>
-       * @param value The enum numeric value on the wire for state to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStateValue(int value) {
-        state_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MotionState state = 4;</code>
-       * @return The state.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.MotionStateOuterClass.MotionState getState() {
-        emu.grasscutter.net.proto.MotionStateOuterClass.MotionState result = emu.grasscutter.net.proto.MotionStateOuterClass.MotionState.forNumber(state_);
-        return result == null ? emu.grasscutter.net.proto.MotionStateOuterClass.MotionState.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.MotionState state = 4;</code>
-       * @param value The state to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setState(emu.grasscutter.net.proto.MotionStateOuterClass.MotionState value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000040;
-        state_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MotionState state = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearState() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        state_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int sceneTime_ ;
-      /**
-       * <code>uint32 scene_time = 5;</code>
-       * @return The sceneTime.
-       */
-      @java.lang.Override
-      public int getSceneTime() {
-        return sceneTime_;
-      }
-      /**
-       * <code>uint32 scene_time = 5;</code>
-       * @param value The sceneTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSceneTime(int value) {
-
-        sceneTime_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 scene_time = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSceneTime() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        sceneTime_ = 0;
         onChanged();
         return this;
       }
 
-      private int entityId_ ;
+      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int iHNDKCOIHMA_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> iHNDKCOIHMABuilder_;
       /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return The entityId.
+       * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+       * @return Whether the iHNDKCOIHMA field is set.
        */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
+      public boolean hasIHNDKCOIHMA() {
+        return ((bitField0_ & 0x00000100) != 0);
       }
       /**
-       * <code>uint32 entity_id = 1;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
+       * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+       * @return The iHNDKCOIHMA.
        */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getIHNDKCOIHMA() {
+        if (iHNDKCOIHMABuilder_ == null) {
+          return iHNDKCOIHMA_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : iHNDKCOIHMA_;
+        } else {
+          return iHNDKCOIHMABuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+       */
+      public Builder setIHNDKCOIHMA(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (iHNDKCOIHMABuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          iHNDKCOIHMA_ = value;
+        } else {
+          iHNDKCOIHMABuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return This builder for chaining.
+       * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
        */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        entityId_ = 0;
+      public Builder setIHNDKCOIHMA(
+          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder builderForValue) {
+        if (iHNDKCOIHMABuilder_ == null) {
+          iHNDKCOIHMA_ = builderForValue.build();
+        } else {
+          iHNDKCOIHMABuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
-
-      private int cLALDLOODKP_ ;
       /**
-       * <code>uint32 CLALDLOODKP = 7;</code>
-       * @return The cLALDLOODKP.
+       * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
        */
-      @java.lang.Override
-      public int getCLALDLOODKP() {
-        return cLALDLOODKP_;
+      public Builder mergeIHNDKCOIHMA(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (iHNDKCOIHMABuilder_ == null) {
+          if (((bitField0_ & 0x00000100) != 0) &&
+            iHNDKCOIHMA_ != null &&
+            iHNDKCOIHMA_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
+            getIHNDKCOIHMABuilder().mergeFrom(value);
+          } else {
+            iHNDKCOIHMA_ = value;
+          }
+        } else {
+          iHNDKCOIHMABuilder_.mergeFrom(value);
+        }
+        if (iHNDKCOIHMA_ != null) {
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>uint32 CLALDLOODKP = 7;</code>
-       * @param value The cLALDLOODKP to set.
-       * @return This builder for chaining.
+       * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
        */
-      public Builder setCLALDLOODKP(int value) {
+      public Builder clearIHNDKCOIHMA() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        iHNDKCOIHMA_ = null;
+        if (iHNDKCOIHMABuilder_ != null) {
+          iHNDKCOIHMABuilder_.dispose();
+          iHNDKCOIHMABuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+       */
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getIHNDKCOIHMABuilder() {
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return internalGetIHNDKCOIHMAFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+       */
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getIHNDKCOIHMAOrBuilder() {
+        if (iHNDKCOIHMABuilder_ != null) {
+          return iHNDKCOIHMABuilder_.getMessageOrBuilder();
+        } else {
+          return iHNDKCOIHMA_ == null ?
+              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : iHNDKCOIHMA_;
+        }
+      }
+      /**
+       * <code>.Vector3Int IHNDKCOIHMA = 9;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> 
+          internalGetIHNDKCOIHMAFieldBuilder() {
+        if (iHNDKCOIHMABuilder_ == null) {
+          iHNDKCOIHMABuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder>(
+                  getIHNDKCOIHMA(),
+                  getParentForChildren(),
+                  isClean());
+          iHNDKCOIHMA_ = null;
+        }
+        return iHNDKCOIHMABuilder_;
+      }
 
-        cLALDLOODKP_ = value;
+      private emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int eEONMFNDDPL_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> eEONMFNDDPLBuilder_;
+      /**
+       * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+       * @return Whether the eEONMFNDDPL field is set.
+       */
+      public boolean hasEEONMFNDDPL() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+       * @return The eEONMFNDDPL.
+       */
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int getEEONMFNDDPL() {
+        if (eEONMFNDDPLBuilder_ == null) {
+          return eEONMFNDDPL_ == null ? emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : eEONMFNDDPL_;
+        } else {
+          return eEONMFNDDPLBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+       */
+      public Builder setEEONMFNDDPL(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (eEONMFNDDPLBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          eEONMFNDDPL_ = value;
+        } else {
+          eEONMFNDDPLBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 CLALDLOODKP = 7;</code>
-       * @return This builder for chaining.
+       * <code>.Vector3Int EEONMFNDDPL = 10;</code>
        */
-      public Builder clearCLALDLOODKP() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        cLALDLOODKP_ = 0;
+      public Builder setEEONMFNDDPL(
+          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder builderForValue) {
+        if (eEONMFNDDPLBuilder_ == null) {
+          eEONMFNDDPL_ = builderForValue.build();
+        } else {
+          eEONMFNDDPLBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+       */
+      public Builder mergeEEONMFNDDPL(emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int value) {
+        if (eEONMFNDDPLBuilder_ == null) {
+          if (((bitField0_ & 0x00000200) != 0) &&
+            eEONMFNDDPL_ != null &&
+            eEONMFNDDPL_ != emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance()) {
+            getEEONMFNDDPLBuilder().mergeFrom(value);
+          } else {
+            eEONMFNDDPL_ = value;
+          }
+        } else {
+          eEONMFNDDPLBuilder_.mergeFrom(value);
+        }
+        if (eEONMFNDDPL_ != null) {
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+       */
+      public Builder clearEEONMFNDDPL() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        eEONMFNDDPL_ = null;
+        if (eEONMFNDDPLBuilder_ != null) {
+          eEONMFNDDPLBuilder_.dispose();
+          eEONMFNDDPLBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+       */
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder getEEONMFNDDPLBuilder() {
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return internalGetEEONMFNDDPLFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+       */
+      public emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder getEEONMFNDDPLOrBuilder() {
+        if (eEONMFNDDPLBuilder_ != null) {
+          return eEONMFNDDPLBuilder_.getMessageOrBuilder();
+        } else {
+          return eEONMFNDDPL_ == null ?
+              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.getDefaultInstance() : eEONMFNDDPL_;
+        }
+      }
+      /**
+       * <code>.Vector3Int EEONMFNDDPL = 10;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder> 
+          internalGetEEONMFNDDPLFieldBuilder() {
+        if (eEONMFNDDPLBuilder_ == null) {
+          eEONMFNDDPLBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3Int.Builder, emu.grasscutter.net.proto.Vector3IntOuterClass.Vector3IntOrBuilder>(
+                  getEEONMFNDDPL(),
+                  getParentForChildren(),
+                  isClean());
+          eEONMFNDDPL_ = null;
+        }
+        return eEONMFNDDPLBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_InterpolateMoveInfo)
@@ -1794,15 +1794,15 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_InterpolateMoveInfo.proto\032\021MotionStat" +
-      "e.proto\032\020Vector3Int.proto\"\207\002\n\024_Interpola" +
-      "teMoveInfo\022\030\n\003pos\030\002 \001(\0132\013.Vector3Int\022 \n\013" +
-      "GJKJDIEKAOM\030\t \001(\0132\013.Vector3Int\022\016\n\006params" +
-      "\030\010 \003(\005\022 \n\013KIDEJAAFALA\030\n \001(\0132\013.Vector3Int" +
-      "\022\030\n\003rot\030\003 \001(\0132\013.Vector3Int\022\016\n\006ref_id\030\006 \001" +
-      "(\r\022\033\n\005state\030\004 \001(\0162\014.MotionState\022\022\n\nscene" +
-      "_time\030\005 \001(\r\022\021\n\tentity_id\030\001 \001(\r\022\023\n\013CLALDL" +
-      "OODKP\030\007 \001(\rB\033\n\031emu.grasscutter.net.proto" +
-      "b\006proto3"
+      "e.proto\032\020Vector3Int.proto\"\201\002\n\024_Interpola" +
+      "teMoveInfo\022\021\n\tentity_id\030\001 \001(\r\022\030\n\003pos\030\002 \001" +
+      "(\0132\013.Vector3Int\022\030\n\003rot\030\003 \001(\0132\013.Vector3In" +
+      "t\022\033\n\005state\030\004 \001(\0162\014.MotionState\022\022\n\nscene_" +
+      "time\030\005 \001(\r\022\016\n\006ref_id\030\006 \001(\r\022\r\n\005layer\030\007 \001(" +
+      "\r\022\016\n\006params\030\010 \003(\005\022 \n\013IHNDKCOIHMA\030\t \001(\0132\013" +
+      ".Vector3Int\022 \n\013EEONMFNDDPL\030\n \001(\0132\013.Vecto" +
+      "r3IntB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1815,7 +1815,7 @@ public final class InterpolateMoveInfo extends com.google.protobuf.GeneratedFile
     internal_static__InterpolateMoveInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__InterpolateMoveInfo_descriptor,
-        new java.lang.String[] { "Pos", "GJKJDIEKAOM", "Params", "KIDEJAAFALA", "Rot", "RefId", "State", "SceneTime", "EntityId", "CLALDLOODKP", });
+        new java.lang.String[] { "EntityId", "Pos", "Rot", "State", "SceneTime", "RefId", "Layer", "Params", "IHNDKCOIHMA", "EEONMFNDDPL", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MotionStateOuterClass.getDescriptor();
     emu.grasscutter.net.proto.Vector3IntOuterClass.getDescriptor();

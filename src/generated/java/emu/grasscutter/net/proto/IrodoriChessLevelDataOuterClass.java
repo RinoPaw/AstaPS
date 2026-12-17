@@ -31,40 +31,40 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-     * @return Whether the kHMINPCFODJ field is set.
-     */
-    boolean hasKHMINPCFODJ();
-    /**
-     * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-     * @return The kHMINPCFODJ.
-     */
-    emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getKHMINPCFODJ();
-    /**
-     * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-     */
-    emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getKHMINPCFODJOrBuilder();
-
-    /**
-     * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-     * @return Whether the dEOIKMODAPM field is set.
-     */
-    boolean hasDEOIKMODAPM();
-    /**
-     * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-     * @return The dEOIKMODAPM.
-     */
-    emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getDEOIKMODAPM();
-    /**
-     * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-     */
-    emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getDEOIKMODAPMOrBuilder();
-
-    /**
      * <code>uint32 open_time = 1;</code>
      * @return The openTime.
      */
     int getOpenTime();
+
+    /**
+     * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+     * @return Whether the oGOILKFMAGJ field is set.
+     */
+    boolean hasOGOILKFMAGJ();
+    /**
+     * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+     * @return The oGOILKFMAGJ.
+     */
+    emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getOGOILKFMAGJ();
+    /**
+     * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+     */
+    emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getOGOILKFMAGJOrBuilder();
+
+    /**
+     * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+     * @return Whether the mCLHCHAMNPM field is set.
+     */
+    boolean hasMCLHCHAMNPM();
+    /**
+     * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+     * @return The mCLHCHAMNPM.
+     */
+    emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getMCLHCHAMNPM();
+    /**
+     * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+     */
+    emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getMCLHCHAMNPMOrBuilder();
 
     /**
      * <code>uint32 level_id = 4;</code>
@@ -115,58 +115,6 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
-    public static final int KHMINPCFODJ_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData kHMINPCFODJ_;
-    /**
-     * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-     * @return Whether the kHMINPCFODJ field is set.
-     */
-    @java.lang.Override
-    public boolean hasKHMINPCFODJ() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-     * @return The kHMINPCFODJ.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getKHMINPCFODJ() {
-      return kHMINPCFODJ_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : kHMINPCFODJ_;
-    }
-    /**
-     * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getKHMINPCFODJOrBuilder() {
-      return kHMINPCFODJ_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : kHMINPCFODJ_;
-    }
-
-    public static final int DEOIKMODAPM_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData dEOIKMODAPM_;
-    /**
-     * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-     * @return Whether the dEOIKMODAPM field is set.
-     */
-    @java.lang.Override
-    public boolean hasDEOIKMODAPM() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-     * @return The dEOIKMODAPM.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getDEOIKMODAPM() {
-      return dEOIKMODAPM_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : dEOIKMODAPM_;
-    }
-    /**
-     * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getDEOIKMODAPMOrBuilder() {
-      return dEOIKMODAPM_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : dEOIKMODAPM_;
-    }
-
     public static final int OPEN_TIME_FIELD_NUMBER = 1;
     private int openTime_ = 0;
     /**
@@ -176,6 +124,58 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public int getOpenTime() {
       return openTime_;
+    }
+
+    public static final int OGOILKFMAGJ_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData oGOILKFMAGJ_;
+    /**
+     * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+     * @return Whether the oGOILKFMAGJ field is set.
+     */
+    @java.lang.Override
+    public boolean hasOGOILKFMAGJ() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+     * @return The oGOILKFMAGJ.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getOGOILKFMAGJ() {
+      return oGOILKFMAGJ_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : oGOILKFMAGJ_;
+    }
+    /**
+     * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getOGOILKFMAGJOrBuilder() {
+      return oGOILKFMAGJ_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : oGOILKFMAGJ_;
+    }
+
+    public static final int MCLHCHAMNPM_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData mCLHCHAMNPM_;
+    /**
+     * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+     * @return Whether the mCLHCHAMNPM field is set.
+     */
+    @java.lang.Override
+    public boolean hasMCLHCHAMNPM() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+     * @return The mCLHCHAMNPM.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getMCLHCHAMNPM() {
+      return mCLHCHAMNPM_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : mCLHCHAMNPM_;
+    }
+    /**
+     * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getMCLHCHAMNPMOrBuilder() {
+      return mCLHCHAMNPM_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : mCLHCHAMNPM_;
     }
 
     public static final int LEVEL_ID_FIELD_NUMBER = 4;
@@ -206,14 +206,14 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
       if (openTime_ != 0) {
         output.writeUInt32(1, openTime_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(4, levelId_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getKHMINPCFODJ());
+        output.writeMessage(2, getOGOILKFMAGJ());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getDEOIKMODAPM());
+        output.writeMessage(3, getMCLHCHAMNPM());
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(4, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -223,17 +223,17 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, openTime_);
       }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, levelId_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getKHMINPCFODJ());
+          .computeMessageSize(2, getOGOILKFMAGJ());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getDEOIKMODAPM());
+          .computeMessageSize(3, getMCLHCHAMNPM());
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, levelId_);
       }
       return size;
     }
@@ -259,18 +259,18 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData other = (emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData) obj;
 
-      if (hasKHMINPCFODJ() != other.hasKHMINPCFODJ()) return false;
-      if (hasKHMINPCFODJ()) {
-        if (!getKHMINPCFODJ()
-            .equals(other.getKHMINPCFODJ())) return false;
-      }
-      if (hasDEOIKMODAPM() != other.hasDEOIKMODAPM()) return false;
-      if (hasDEOIKMODAPM()) {
-        if (!getDEOIKMODAPM()
-            .equals(other.getDEOIKMODAPM())) return false;
-      }
       if (getOpenTime()
           != other.getOpenTime()) return false;
+      if (hasOGOILKFMAGJ() != other.hasOGOILKFMAGJ()) return false;
+      if (hasOGOILKFMAGJ()) {
+        if (!getOGOILKFMAGJ()
+            .equals(other.getOGOILKFMAGJ())) return false;
+      }
+      if (hasMCLHCHAMNPM() != other.hasMCLHCHAMNPM()) return false;
+      if (hasMCLHCHAMNPM()) {
+        if (!getMCLHCHAMNPM()
+            .equals(other.getMCLHCHAMNPM())) return false;
+      }
       if (getLevelId()
           != other.getLevelId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -284,16 +284,16 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasKHMINPCFODJ()) {
-        hash = (37 * hash) + KHMINPCFODJ_FIELD_NUMBER;
-        hash = (53 * hash) + getKHMINPCFODJ().hashCode();
-      }
-      if (hasDEOIKMODAPM()) {
-        hash = (37 * hash) + DEOIKMODAPM_FIELD_NUMBER;
-        hash = (53 * hash) + getDEOIKMODAPM().hashCode();
-      }
       hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOpenTime();
+      if (hasOGOILKFMAGJ()) {
+        hash = (37 * hash) + OGOILKFMAGJ_FIELD_NUMBER;
+        hash = (53 * hash) + getOGOILKFMAGJ().hashCode();
+      }
+      if (hasMCLHCHAMNPM()) {
+        hash = (37 * hash) + MCLHCHAMNPM_FIELD_NUMBER;
+        hash = (53 * hash) + getMCLHCHAMNPM().hashCode();
+      }
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -426,25 +426,25 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetKHMINPCFODJFieldBuilder();
-          internalGetDEOIKMODAPMFieldBuilder();
+          internalGetOGOILKFMAGJFieldBuilder();
+          internalGetMCLHCHAMNPMFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kHMINPCFODJ_ = null;
-        if (kHMINPCFODJBuilder_ != null) {
-          kHMINPCFODJBuilder_.dispose();
-          kHMINPCFODJBuilder_ = null;
-        }
-        dEOIKMODAPM_ = null;
-        if (dEOIKMODAPMBuilder_ != null) {
-          dEOIKMODAPMBuilder_.dispose();
-          dEOIKMODAPMBuilder_ = null;
-        }
         openTime_ = 0;
+        oGOILKFMAGJ_ = null;
+        if (oGOILKFMAGJBuilder_ != null) {
+          oGOILKFMAGJBuilder_.dispose();
+          oGOILKFMAGJBuilder_ = null;
+        }
+        mCLHCHAMNPM_ = null;
+        if (mCLHCHAMNPMBuilder_ != null) {
+          mCLHCHAMNPMBuilder_.dispose();
+          mCLHCHAMNPMBuilder_ = null;
+        }
         levelId_ = 0;
         return this;
       }
@@ -479,21 +479,21 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
 
       private void buildPartial0(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.kHMINPCFODJ_ = kHMINPCFODJBuilder_ == null
-              ? kHMINPCFODJ_
-              : kHMINPCFODJBuilder_.build();
+          result.openTime_ = openTime_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.oGOILKFMAGJ_ = oGOILKFMAGJBuilder_ == null
+              ? oGOILKFMAGJ_
+              : oGOILKFMAGJBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dEOIKMODAPM_ = dEOIKMODAPMBuilder_ == null
-              ? dEOIKMODAPM_
-              : dEOIKMODAPMBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.openTime_ = openTime_;
+          result.mCLHCHAMNPM_ = mCLHCHAMNPMBuilder_ == null
+              ? mCLHCHAMNPM_
+              : mCLHCHAMNPMBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.levelId_ = levelId_;
@@ -513,14 +513,14 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData other) {
         if (other == emu.grasscutter.net.proto.IrodoriChessLevelDataOuterClass.IrodoriChessLevelData.getDefaultInstance()) return this;
-        if (other.hasKHMINPCFODJ()) {
-          mergeKHMINPCFODJ(other.getKHMINPCFODJ());
-        }
-        if (other.hasDEOIKMODAPM()) {
-          mergeDEOIKMODAPM(other.getDEOIKMODAPM());
-        }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
+        }
+        if (other.hasOGOILKFMAGJ()) {
+          mergeOGOILKFMAGJ(other.getOGOILKFMAGJ());
+        }
+        if (other.hasMCLHCHAMNPM()) {
+          mergeMCLHCHAMNPM(other.getMCLHCHAMNPM());
         }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
@@ -551,28 +551,28 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
+              case 18: {
+                input.readMessage(
+                    internalGetOGOILKFMAGJFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                input.readMessage(
+                    internalGetMCLHCHAMNPMFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               case 32: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 160002: {
-                input.readMessage(
-                    internalGetKHMINPCFODJFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160002
-              case 160010: {
-                input.readMessage(
-                    internalGetDEOIKMODAPMFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -589,244 +589,6 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
         return this;
       }
       private int bitField0_;
-
-      private emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData kHMINPCFODJ_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder> kHMINPCFODJBuilder_;
-      /**
-       * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-       * @return Whether the kHMINPCFODJ field is set.
-       */
-      public boolean hasKHMINPCFODJ() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-       * @return The kHMINPCFODJ.
-       */
-      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getKHMINPCFODJ() {
-        if (kHMINPCFODJBuilder_ == null) {
-          return kHMINPCFODJ_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : kHMINPCFODJ_;
-        } else {
-          return kHMINPCFODJBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-       */
-      public Builder setKHMINPCFODJ(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData value) {
-        if (kHMINPCFODJBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          kHMINPCFODJ_ = value;
-        } else {
-          kHMINPCFODJBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-       */
-      public Builder setKHMINPCFODJ(
-          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder builderForValue) {
-        if (kHMINPCFODJBuilder_ == null) {
-          kHMINPCFODJ_ = builderForValue.build();
-        } else {
-          kHMINPCFODJBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-       */
-      public Builder mergeKHMINPCFODJ(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData value) {
-        if (kHMINPCFODJBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            kHMINPCFODJ_ != null &&
-            kHMINPCFODJ_ != emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance()) {
-            getKHMINPCFODJBuilder().mergeFrom(value);
-          } else {
-            kHMINPCFODJ_ = value;
-          }
-        } else {
-          kHMINPCFODJBuilder_.mergeFrom(value);
-        }
-        if (kHMINPCFODJ_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-       */
-      public Builder clearKHMINPCFODJ() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        kHMINPCFODJ_ = null;
-        if (kHMINPCFODJBuilder_ != null) {
-          kHMINPCFODJBuilder_.dispose();
-          kHMINPCFODJBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder getKHMINPCFODJBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetKHMINPCFODJFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getKHMINPCFODJOrBuilder() {
-        if (kHMINPCFODJBuilder_ != null) {
-          return kHMINPCFODJBuilder_.getMessageOrBuilder();
-        } else {
-          return kHMINPCFODJ_ == null ?
-              emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : kHMINPCFODJ_;
-        }
-      }
-      /**
-       * <code>.IrodoriChessMapData KHMINPCFODJ = 20000;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder> 
-          internalGetKHMINPCFODJFieldBuilder() {
-        if (kHMINPCFODJBuilder_ == null) {
-          kHMINPCFODJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder>(
-                  getKHMINPCFODJ(),
-                  getParentForChildren(),
-                  isClean());
-          kHMINPCFODJ_ = null;
-        }
-        return kHMINPCFODJBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData dEOIKMODAPM_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder> dEOIKMODAPMBuilder_;
-      /**
-       * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-       * @return Whether the dEOIKMODAPM field is set.
-       */
-      public boolean hasDEOIKMODAPM() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-       * @return The dEOIKMODAPM.
-       */
-      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getDEOIKMODAPM() {
-        if (dEOIKMODAPMBuilder_ == null) {
-          return dEOIKMODAPM_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : dEOIKMODAPM_;
-        } else {
-          return dEOIKMODAPMBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-       */
-      public Builder setDEOIKMODAPM(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData value) {
-        if (dEOIKMODAPMBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          dEOIKMODAPM_ = value;
-        } else {
-          dEOIKMODAPMBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-       */
-      public Builder setDEOIKMODAPM(
-          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder builderForValue) {
-        if (dEOIKMODAPMBuilder_ == null) {
-          dEOIKMODAPM_ = builderForValue.build();
-        } else {
-          dEOIKMODAPMBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-       */
-      public Builder mergeDEOIKMODAPM(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData value) {
-        if (dEOIKMODAPMBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            dEOIKMODAPM_ != null &&
-            dEOIKMODAPM_ != emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance()) {
-            getDEOIKMODAPMBuilder().mergeFrom(value);
-          } else {
-            dEOIKMODAPM_ = value;
-          }
-        } else {
-          dEOIKMODAPMBuilder_.mergeFrom(value);
-        }
-        if (dEOIKMODAPM_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-       */
-      public Builder clearDEOIKMODAPM() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        dEOIKMODAPM_ = null;
-        if (dEOIKMODAPMBuilder_ != null) {
-          dEOIKMODAPMBuilder_.dispose();
-          dEOIKMODAPMBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder getDEOIKMODAPMBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetDEOIKMODAPMFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getDEOIKMODAPMOrBuilder() {
-        if (dEOIKMODAPMBuilder_ != null) {
-          return dEOIKMODAPMBuilder_.getMessageOrBuilder();
-        } else {
-          return dEOIKMODAPM_ == null ?
-              emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : dEOIKMODAPM_;
-        }
-      }
-      /**
-       * <code>.IrodoriChessMapData DEOIKMODAPM = 20001;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder> 
-          internalGetDEOIKMODAPMFieldBuilder() {
-        if (dEOIKMODAPMBuilder_ == null) {
-          dEOIKMODAPMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder>(
-                  getDEOIKMODAPM(),
-                  getParentForChildren(),
-                  isClean());
-          dEOIKMODAPM_ = null;
-        }
-        return dEOIKMODAPMBuilder_;
-      }
 
       private int openTime_ ;
       /**
@@ -845,7 +607,7 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
       public Builder setOpenTime(int value) {
 
         openTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -854,10 +616,248 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         openTime_ = 0;
         onChanged();
         return this;
+      }
+
+      private emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData oGOILKFMAGJ_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder> oGOILKFMAGJBuilder_;
+      /**
+       * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+       * @return Whether the oGOILKFMAGJ field is set.
+       */
+      public boolean hasOGOILKFMAGJ() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+       * @return The oGOILKFMAGJ.
+       */
+      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getOGOILKFMAGJ() {
+        if (oGOILKFMAGJBuilder_ == null) {
+          return oGOILKFMAGJ_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : oGOILKFMAGJ_;
+        } else {
+          return oGOILKFMAGJBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+       */
+      public Builder setOGOILKFMAGJ(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData value) {
+        if (oGOILKFMAGJBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          oGOILKFMAGJ_ = value;
+        } else {
+          oGOILKFMAGJBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+       */
+      public Builder setOGOILKFMAGJ(
+          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder builderForValue) {
+        if (oGOILKFMAGJBuilder_ == null) {
+          oGOILKFMAGJ_ = builderForValue.build();
+        } else {
+          oGOILKFMAGJBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+       */
+      public Builder mergeOGOILKFMAGJ(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData value) {
+        if (oGOILKFMAGJBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            oGOILKFMAGJ_ != null &&
+            oGOILKFMAGJ_ != emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance()) {
+            getOGOILKFMAGJBuilder().mergeFrom(value);
+          } else {
+            oGOILKFMAGJ_ = value;
+          }
+        } else {
+          oGOILKFMAGJBuilder_.mergeFrom(value);
+        }
+        if (oGOILKFMAGJ_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+       */
+      public Builder clearOGOILKFMAGJ() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        oGOILKFMAGJ_ = null;
+        if (oGOILKFMAGJBuilder_ != null) {
+          oGOILKFMAGJBuilder_.dispose();
+          oGOILKFMAGJBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+       */
+      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder getOGOILKFMAGJBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return internalGetOGOILKFMAGJFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+       */
+      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getOGOILKFMAGJOrBuilder() {
+        if (oGOILKFMAGJBuilder_ != null) {
+          return oGOILKFMAGJBuilder_.getMessageOrBuilder();
+        } else {
+          return oGOILKFMAGJ_ == null ?
+              emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : oGOILKFMAGJ_;
+        }
+      }
+      /**
+       * <code>.IrodoriChessMapData OGOILKFMAGJ = 2;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder> 
+          internalGetOGOILKFMAGJFieldBuilder() {
+        if (oGOILKFMAGJBuilder_ == null) {
+          oGOILKFMAGJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder>(
+                  getOGOILKFMAGJ(),
+                  getParentForChildren(),
+                  isClean());
+          oGOILKFMAGJ_ = null;
+        }
+        return oGOILKFMAGJBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData mCLHCHAMNPM_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder> mCLHCHAMNPMBuilder_;
+      /**
+       * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+       * @return Whether the mCLHCHAMNPM field is set.
+       */
+      public boolean hasMCLHCHAMNPM() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+       * @return The mCLHCHAMNPM.
+       */
+      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData getMCLHCHAMNPM() {
+        if (mCLHCHAMNPMBuilder_ == null) {
+          return mCLHCHAMNPM_ == null ? emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : mCLHCHAMNPM_;
+        } else {
+          return mCLHCHAMNPMBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+       */
+      public Builder setMCLHCHAMNPM(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData value) {
+        if (mCLHCHAMNPMBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          mCLHCHAMNPM_ = value;
+        } else {
+          mCLHCHAMNPMBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+       */
+      public Builder setMCLHCHAMNPM(
+          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder builderForValue) {
+        if (mCLHCHAMNPMBuilder_ == null) {
+          mCLHCHAMNPM_ = builderForValue.build();
+        } else {
+          mCLHCHAMNPMBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+       */
+      public Builder mergeMCLHCHAMNPM(emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData value) {
+        if (mCLHCHAMNPMBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            mCLHCHAMNPM_ != null &&
+            mCLHCHAMNPM_ != emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance()) {
+            getMCLHCHAMNPMBuilder().mergeFrom(value);
+          } else {
+            mCLHCHAMNPM_ = value;
+          }
+        } else {
+          mCLHCHAMNPMBuilder_.mergeFrom(value);
+        }
+        if (mCLHCHAMNPM_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+       */
+      public Builder clearMCLHCHAMNPM() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        mCLHCHAMNPM_ = null;
+        if (mCLHCHAMNPMBuilder_ != null) {
+          mCLHCHAMNPMBuilder_.dispose();
+          mCLHCHAMNPMBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+       */
+      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder getMCLHCHAMNPMBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetMCLHCHAMNPMFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+       */
+      public emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder getMCLHCHAMNPMOrBuilder() {
+        if (mCLHCHAMNPMBuilder_ != null) {
+          return mCLHCHAMNPMBuilder_.getMessageOrBuilder();
+        } else {
+          return mCLHCHAMNPM_ == null ?
+              emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.getDefaultInstance() : mCLHCHAMNPM_;
+        }
+      }
+      /**
+       * <code>.IrodoriChessMapData MCLHCHAMNPM = 3;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder> 
+          internalGetMCLHCHAMNPMFieldBuilder() {
+        if (mCLHCHAMNPMBuilder_ == null) {
+          mCLHCHAMNPMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapData.Builder, emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.IrodoriChessMapDataOrBuilder>(
+                  getMCLHCHAMNPM(),
+                  getParentForChildren(),
+                  isClean());
+          mCLHCHAMNPM_ = null;
+        }
+        return mCLHCHAMNPMBuilder_;
       }
 
       private int levelId_ ;
@@ -958,12 +958,12 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033IrodoriChessLevelData.proto\032\031IrodoriCh" +
-      "essMapData.proto\"\226\001\n\025IrodoriChessLevelDa" +
-      "ta\022+\n\013KHMINPCFODJ\030\240\234\001 \001(\0132\024.IrodoriChess" +
-      "MapData\022+\n\013DEOIKMODAPM\030\241\234\001 \001(\0132\024.Irodori" +
-      "ChessMapData\022\021\n\topen_time\030\001 \001(\r\022\020\n\010level" +
-      "_id\030\004 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "essMapData.proto\"\222\001\n\025IrodoriChessLevelDa" +
+      "ta\022\021\n\topen_time\030\001 \001(\r\022)\n\013OGOILKFMAGJ\030\002 \001" +
+      "(\0132\024.IrodoriChessMapData\022)\n\013MCLHCHAMNPM\030" +
+      "\003 \001(\0132\024.IrodoriChessMapData\022\020\n\010level_id\030" +
+      "\004 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -975,7 +975,7 @@ public final class IrodoriChessLevelDataOuterClass extends com.google.protobuf.G
     internal_static_IrodoriChessLevelData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IrodoriChessLevelData_descriptor,
-        new java.lang.String[] { "KHMINPCFODJ", "DEOIKMODAPM", "OpenTime", "LevelId", });
+        new java.lang.String[] { "OpenTime", "OGOILKFMAGJ", "MCLHCHAMNPM", "LevelId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.IrodoriChessMapDataOuterClass.getDescriptor();
   }

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message GCGOpTimer {
+  fixed64 time_stamp = 3;
+  uint32 controller_id = 4;
+  fixed64 begin_time = 10;
+}

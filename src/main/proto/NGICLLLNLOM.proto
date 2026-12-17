@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondParamValueDictConst.proto";
+import "EIOADNHKGIL.proto";
+
+message NGICLLLNLOM {
+  string key = 1;
+  BeyondServerParamValue value = 2;
+  EIOADNHKGIL EDNDHOPLGPH = 3;
+}

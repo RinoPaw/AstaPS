@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 20819
 message PlayerLevelRewardUpdateNotify {
   repeated uint32 level_list = 13;
 }

@@ -31,35 +31,39 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string nickname = 3;</code>
-     * @return The nickname.
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
      */
-    java.lang.String getNickname();
-    /**
-     * <code>string nickname = 3;</code>
-     * @return The bytes for nickname.
-     */
-    com.google.protobuf.ByteString
-        getNicknameBytes();
+    int getUid();
 
     /**
-     * <code>.PlayerPreEnterMpNotify.State state = 11;</code>
+     * <code>.PlayerPreEnterMpNotify.State state = 10;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>.PlayerPreEnterMpNotify.State state = 11;</code>
+     * <code>.PlayerPreEnterMpNotify.State state = 10;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State getState();
 
     /**
-     * <code>uint32 uid = 10;</code>
-     * @return The uid.
+     * <code>string nickname = 11;</code>
+     * @return The nickname.
      */
-    int getUid();
+    java.lang.String getNickname();
+    /**
+     * <code>string nickname = 11;</code>
+     * @return The bytes for nickname.
+     */
+    com.google.protobuf.ByteString
+        getNicknameBytes();
   }
   /**
+   * <pre>
+   * CmdId: 4698
+   * </pre>
+   *
    * Protobuf type {@code PlayerPreEnterMpNotify}
    */
   public static final class PlayerPreEnterMpNotify extends
@@ -81,8 +85,8 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private PlayerPreEnterMpNotify() {
-      nickname_ = "";
       state_ = 0;
+      nickname_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -229,11 +233,40 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       // @@protoc_insertion_point(enum_scope:PlayerPreEnterMpNotify.State)
     }
 
-    public static final int NICKNAME_FIELD_NUMBER = 3;
+    public static final int UID_FIELD_NUMBER = 1;
+    private int uid_ = 0;
+    /**
+     * <code>uint32 uid = 1;</code>
+     * @return The uid.
+     */
+    @java.lang.Override
+    public int getUid() {
+      return uid_;
+    }
+
+    public static final int STATE_FIELD_NUMBER = 10;
+    private int state_ = 0;
+    /**
+     * <code>.PlayerPreEnterMpNotify.State state = 10;</code>
+     * @return The enum numeric value on the wire for state.
+     */
+    @java.lang.Override public int getStateValue() {
+      return state_;
+    }
+    /**
+     * <code>.PlayerPreEnterMpNotify.State state = 10;</code>
+     * @return The state.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State getState() {
+      emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State result = emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.forNumber(state_);
+      return result == null ? emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.UNRECOGNIZED : result;
+    }
+
+    public static final int NICKNAME_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private volatile java.lang.Object nickname_ = "";
     /**
-     * <code>string nickname = 3;</code>
+     * <code>string nickname = 11;</code>
      * @return The nickname.
      */
     @java.lang.Override
@@ -250,7 +283,7 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       }
     }
     /**
-     * <code>string nickname = 3;</code>
+     * <code>string nickname = 11;</code>
      * @return The bytes for nickname.
      */
     @java.lang.Override
@@ -268,35 +301,6 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       }
     }
 
-    public static final int STATE_FIELD_NUMBER = 11;
-    private int state_ = 0;
-    /**
-     * <code>.PlayerPreEnterMpNotify.State state = 11;</code>
-     * @return The enum numeric value on the wire for state.
-     */
-    @java.lang.Override public int getStateValue() {
-      return state_;
-    }
-    /**
-     * <code>.PlayerPreEnterMpNotify.State state = 11;</code>
-     * @return The state.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State getState() {
-      emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State result = emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.forNumber(state_);
-      return result == null ? emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.UNRECOGNIZED : result;
-    }
-
-    public static final int UID_FIELD_NUMBER = 10;
-    private int uid_ = 0;
-    /**
-     * <code>uint32 uid = 10;</code>
-     * @return The uid.
-     */
-    @java.lang.Override
-    public int getUid() {
-      return uid_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -311,29 +315,29 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 3, nickname_);
-      }
       if (uid_ != 0) {
-        output.writeUInt32(10, uid_);
+        output.writeUInt32(1, uid_);
       }
       if (state_ != emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.State_INVALID.getNumber()) {
-        output.writeEnum(11, state_);
+        output.writeEnum(10, state_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 11, nickname_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, nickname_);
-      }
       if (uid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, uid_);
+          .computeUInt32Size(1, uid_);
       }
       if (state_ != emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.State_INVALID.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, state_);
+          .computeEnumSize(10, state_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(nickname_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, nickname_);
       }
       return size;
     }
@@ -359,11 +363,11 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify other = (emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify) obj;
 
-      if (!getNickname()
-          .equals(other.getNickname())) return false;
-      if (state_ != other.state_) return false;
       if (getUid()
           != other.getUid()) return false;
+      if (state_ != other.state_) return false;
+      if (!getNickname()
+          .equals(other.getNickname())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -375,12 +379,12 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NICKNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getNickname().hashCode();
-      hash = (37 * hash) + STATE_FIELD_NUMBER;
-      hash = (53 * hash) + state_;
       hash = (37 * hash) + UID_FIELD_NUMBER;
       hash = (53 * hash) + getUid();
+      hash = (37 * hash) + STATE_FIELD_NUMBER;
+      hash = (53 * hash) + state_;
+      hash = (37 * hash) + NICKNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getNickname().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -479,6 +483,10 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4698
+     * </pre>
+     *
      * Protobuf type {@code PlayerPreEnterMpNotify}
      */
     public static final class Builder extends
@@ -512,9 +520,9 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nickname_ = "";
-        state_ = 0;
         uid_ = 0;
+        state_ = 0;
+        nickname_ = "";
         return this;
       }
 
@@ -549,13 +557,13 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nickname_ = nickname_;
+          result.uid_ = uid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.state_ = state_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.uid_ = uid_;
+          result.nickname_ = nickname_;
         }
       }
 
@@ -571,16 +579,16 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify other) {
         if (other == emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.getDefaultInstance()) return this;
-        if (!other.getNickname().isEmpty()) {
-          nickname_ = other.nickname_;
-          bitField0_ |= 0x00000001;
-          onChanged();
+        if (other.getUid() != 0) {
+          setUid(other.getUid());
         }
         if (other.state_ != 0) {
           setStateValue(other.getStateValue());
         }
-        if (other.getUid() != 0) {
-          setUid(other.getUid());
+        if (!other.getNickname().isEmpty()) {
+          nickname_ = other.nickname_;
+          bitField0_ |= 0x00000004;
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -606,21 +614,21 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 26: {
-                nickname_ = input.readStringRequireUtf8();
+              case 8: {
+                uid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 26
+              } // case 8
               case 80: {
-                uid_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 80
-              case 88: {
                 state_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 80
+              case 90: {
+                nickname_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -638,9 +646,93 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int uid_ ;
+      /**
+       * <code>uint32 uid = 1;</code>
+       * @return The uid.
+       */
+      @java.lang.Override
+      public int getUid() {
+        return uid_;
+      }
+      /**
+       * <code>uint32 uid = 1;</code>
+       * @param value The uid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUid(int value) {
+
+        uid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 uid = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        uid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int state_ = 0;
+      /**
+       * <code>.PlayerPreEnterMpNotify.State state = 10;</code>
+       * @return The enum numeric value on the wire for state.
+       */
+      @java.lang.Override public int getStateValue() {
+        return state_;
+      }
+      /**
+       * <code>.PlayerPreEnterMpNotify.State state = 10;</code>
+       * @param value The enum numeric value on the wire for state to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStateValue(int value) {
+        state_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.PlayerPreEnterMpNotify.State state = 10;</code>
+       * @return The state.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State getState() {
+        emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State result = emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.forNumber(state_);
+        return result == null ? emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.PlayerPreEnterMpNotify.State state = 10;</code>
+       * @param value The state to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setState(emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        state_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.PlayerPreEnterMpNotify.State state = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearState() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        state_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object nickname_ = "";
       /**
-       * <code>string nickname = 3;</code>
+       * <code>string nickname = 11;</code>
        * @return The nickname.
        */
       public java.lang.String getNickname() {
@@ -656,7 +748,7 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string nickname = 3;</code>
+       * <code>string nickname = 11;</code>
        * @return The bytes for nickname.
        */
       public com.google.protobuf.ByteString
@@ -673,7 +765,7 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string nickname = 3;</code>
+       * <code>string nickname = 11;</code>
        * @param value The nickname to set.
        * @return This builder for chaining.
        */
@@ -681,22 +773,22 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         nickname_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string nickname = 3;</code>
+       * <code>string nickname = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearNickname() {
         nickname_ = getDefaultInstance().getNickname();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
       /**
-       * <code>string nickname = 3;</code>
+       * <code>string nickname = 11;</code>
        * @param value The bytes for nickname to set.
        * @return This builder for chaining.
        */
@@ -705,91 +797,7 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         nickname_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private int state_ = 0;
-      /**
-       * <code>.PlayerPreEnterMpNotify.State state = 11;</code>
-       * @return The enum numeric value on the wire for state.
-       */
-      @java.lang.Override public int getStateValue() {
-        return state_;
-      }
-      /**
-       * <code>.PlayerPreEnterMpNotify.State state = 11;</code>
-       * @param value The enum numeric value on the wire for state to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStateValue(int value) {
-        state_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PlayerPreEnterMpNotify.State state = 11;</code>
-       * @return The state.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State getState() {
-        emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State result = emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.forNumber(state_);
-        return result == null ? emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.PlayerPreEnterMpNotify.State state = 11;</code>
-       * @param value The state to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setState(emu.grasscutter.net.proto.PlayerPreEnterMpNotifyOuterClass.PlayerPreEnterMpNotify.State value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        state_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PlayerPreEnterMpNotify.State state = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearState() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        state_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int uid_ ;
-      /**
-       * <code>uint32 uid = 10;</code>
-       * @return The uid.
-       */
-      @java.lang.Override
-      public int getUid() {
-        return uid_;
-      }
-      /**
-       * <code>uint32 uid = 10;</code>
-       * @param value The uid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUid(int value) {
-
-        uid_ = value;
         bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 uid = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUid() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        uid_ = 0;
         onChanged();
         return this;
       }
@@ -860,9 +868,9 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034PlayerPreEnterMpNotify.proto\"\245\001\n\026Playe" +
-      "rPreEnterMpNotify\022\020\n\010nickname\030\003 \001(\t\022,\n\005s" +
-      "tate\030\013 \001(\0162\035.PlayerPreEnterMpNotify.Stat" +
-      "e\022\013\n\003uid\030\n \001(\r\">\n\005State\022\021\n\rState_INVALID" +
+      "rPreEnterMpNotify\022\013\n\003uid\030\001 \001(\r\022,\n\005state\030" +
+      "\n \001(\0162\035.PlayerPreEnterMpNotify.State\022\020\n\010" +
+      "nickname\030\013 \001(\t\">\n\005State\022\021\n\rState_INVALID" +
       "\020\000\022\017\n\013State_START\020\001\022\021\n\rState_TIMEOUT\020\002B\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
@@ -875,7 +883,7 @@ public final class PlayerPreEnterMpNotifyOuterClass extends com.google.protobuf.
     internal_static_PlayerPreEnterMpNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerPreEnterMpNotify_descriptor,
-        new java.lang.String[] { "Nickname", "State", "Uid", });
+        new java.lang.String[] { "Uid", "State", "Nickname", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CCGFBPCFHNN.proto";
+import "KEICNMJCLDC.proto";
+
+message AJJHIHCEGIN {
+  CCGFBPCFHNN IBLCPOFIAFB = 1;
+  bool is_accept = 4;
+  uint32 progress = 9;
+  uint32 OPLLEOOIKKP = 10;
+  uint32 PNKGLAPGLMC = 11;
+  KEICNMJCLDC OEIDGICCFMP = 12;
+}

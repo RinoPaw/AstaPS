@@ -46,32 +46,32 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
     emu.grasscutter.net.proto.SelectionInfo._SelectionInfoOrBuilder getSelectionInfoOrBuilder();
 
     /**
-     * <code>._PrepareInfo prepare_info = 10;</code>
+     * <code>._PrepareInfo prepare_info = 4;</code>
      * @return Whether the prepareInfo field is set.
      */
     boolean hasPrepareInfo();
     /**
-     * <code>._PrepareInfo prepare_info = 10;</code>
+     * <code>._PrepareInfo prepare_info = 4;</code>
      * @return The prepareInfo.
      */
     emu.grasscutter.net.proto.PrepareInfo._PrepareInfo getPrepareInfo();
     /**
-     * <code>._PrepareInfo prepare_info = 10;</code>
+     * <code>._PrepareInfo prepare_info = 4;</code>
      */
     emu.grasscutter.net.proto.PrepareInfo._PrepareInfoOrBuilder getPrepareInfoOrBuilder();
 
     /**
-     * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+     * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
      * @return Whether the artifactSelectInfo field is set.
      */
     boolean hasArtifactSelectInfo();
     /**
-     * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+     * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
      * @return The artifactSelectInfo.
      */
     emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo getArtifactSelectInfo();
     /**
-     * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+     * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
      */
     emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfoOrBuilder getArtifactSelectInfoOrBuilder();
 
@@ -126,8 +126,8 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
       SELECTION_INFO(3),
-      PREPARE_INFO(10),
-      ARTIFACT_SELECT_INFO(8),
+      PREPARE_INFO(4),
+      ARTIFACT_SELECT_INFO(13),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -146,8 +146,8 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
       public static DetailCase forNumber(int value) {
         switch (value) {
           case 3: return SELECTION_INFO;
-          case 10: return PREPARE_INFO;
-          case 8: return ARTIFACT_SELECT_INFO;
+          case 4: return PREPARE_INFO;
+          case 13: return ARTIFACT_SELECT_INFO;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -194,63 +194,63 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
       return emu.grasscutter.net.proto.SelectionInfo._SelectionInfo.getDefaultInstance();
     }
 
-    public static final int PREPARE_INFO_FIELD_NUMBER = 10;
+    public static final int PREPARE_INFO_FIELD_NUMBER = 4;
     /**
-     * <code>._PrepareInfo prepare_info = 10;</code>
+     * <code>._PrepareInfo prepare_info = 4;</code>
      * @return Whether the prepareInfo field is set.
      */
     @java.lang.Override
     public boolean hasPrepareInfo() {
-      return detailCase_ == 10;
+      return detailCase_ == 4;
     }
     /**
-     * <code>._PrepareInfo prepare_info = 10;</code>
+     * <code>._PrepareInfo prepare_info = 4;</code>
      * @return The prepareInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PrepareInfo._PrepareInfo getPrepareInfo() {
-      if (detailCase_ == 10) {
+      if (detailCase_ == 4) {
          return (emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) detail_;
       }
       return emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.getDefaultInstance();
     }
     /**
-     * <code>._PrepareInfo prepare_info = 10;</code>
+     * <code>._PrepareInfo prepare_info = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.PrepareInfo._PrepareInfoOrBuilder getPrepareInfoOrBuilder() {
-      if (detailCase_ == 10) {
+      if (detailCase_ == 4) {
          return (emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) detail_;
       }
       return emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.getDefaultInstance();
     }
 
-    public static final int ARTIFACT_SELECT_INFO_FIELD_NUMBER = 8;
+    public static final int ARTIFACT_SELECT_INFO_FIELD_NUMBER = 13;
     /**
-     * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+     * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
      * @return Whether the artifactSelectInfo field is set.
      */
     @java.lang.Override
     public boolean hasArtifactSelectInfo() {
-      return detailCase_ == 8;
+      return detailCase_ == 13;
     }
     /**
-     * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+     * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
      * @return The artifactSelectInfo.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo getArtifactSelectInfo() {
-      if (detailCase_ == 8) {
+      if (detailCase_ == 13) {
          return (emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) detail_;
       }
       return emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.getDefaultInstance();
     }
     /**
-     * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+     * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfoOrBuilder getArtifactSelectInfoOrBuilder() {
-      if (detailCase_ == 8) {
+      if (detailCase_ == 13) {
          return (emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) detail_;
       }
       return emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.getDefaultInstance();
@@ -273,11 +273,11 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
       if (detailCase_ == 3) {
         output.writeMessage(3, (emu.grasscutter.net.proto.SelectionInfo._SelectionInfo) detail_);
       }
-      if (detailCase_ == 8) {
-        output.writeMessage(8, (emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) detail_);
+      if (detailCase_ == 4) {
+        output.writeMessage(4, (emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) detail_);
       }
-      if (detailCase_ == 10) {
-        output.writeMessage(10, (emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) detail_);
+      if (detailCase_ == 13) {
+        output.writeMessage(13, (emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) detail_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -287,13 +287,13 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, (emu.grasscutter.net.proto.SelectionInfo._SelectionInfo) detail_);
       }
-      if (detailCase_ == 8) {
+      if (detailCase_ == 4) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, (emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) detail_);
+          .computeMessageSize(4, (emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) detail_);
       }
-      if (detailCase_ == 10) {
+      if (detailCase_ == 13) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, (emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) detail_);
+          .computeMessageSize(13, (emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) detail_);
       }
       return size;
     }
@@ -325,11 +325,11 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
           if (!getSelectionInfo()
               .equals(other.getSelectionInfo())) return false;
           break;
-        case 10:
+        case 4:
           if (!getPrepareInfo()
               .equals(other.getPrepareInfo())) return false;
           break;
-        case 8:
+        case 13:
           if (!getArtifactSelectInfo()
               .equals(other.getArtifactSelectInfo())) return false;
           break;
@@ -352,11 +352,11 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
           hash = (37 * hash) + SELECTION_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getSelectionInfo().hashCode();
           break;
-        case 10:
+        case 4:
           hash = (37 * hash) + PREPARE_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getPrepareInfo().hashCode();
           break;
-        case 8:
+        case 13:
           hash = (37 * hash) + ARTIFACT_SELECT_INFO_FIELD_NUMBER;
           hash = (53 * hash) + getArtifactSelectInfo().hashCode();
           break;
@@ -548,11 +548,11 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
             selectionInfoBuilder_ != null) {
           result.detail_ = selectionInfoBuilder_.build();
         }
-        if (detailCase_ == 10 &&
+        if (detailCase_ == 4 &&
             prepareInfoBuilder_ != null) {
           result.detail_ = prepareInfoBuilder_.build();
         }
-        if (detailCase_ == 8 &&
+        if (detailCase_ == 13 &&
             artifactSelectInfoBuilder_ != null) {
           result.detail_ = artifactSelectInfoBuilder_.build();
         }
@@ -618,20 +618,20 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
                 detailCase_ = 3;
                 break;
               } // case 26
-              case 66: {
-                input.readMessage(
-                    internalGetArtifactSelectInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 8;
-                break;
-              } // case 66
-              case 82: {
+              case 34: {
                 input.readMessage(
                     internalGetPrepareInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 10;
+                detailCase_ = 4;
                 break;
-              } // case 82
+              } // case 34
+              case 106: {
+                input.readMessage(
+                    internalGetArtifactSelectInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 13;
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -807,33 +807,33 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PrepareInfo._PrepareInfo, emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.Builder, emu.grasscutter.net.proto.PrepareInfo._PrepareInfoOrBuilder> prepareInfoBuilder_;
       /**
-       * <code>._PrepareInfo prepare_info = 10;</code>
+       * <code>._PrepareInfo prepare_info = 4;</code>
        * @return Whether the prepareInfo field is set.
        */
       @java.lang.Override
       public boolean hasPrepareInfo() {
-        return detailCase_ == 10;
+        return detailCase_ == 4;
       }
       /**
-       * <code>._PrepareInfo prepare_info = 10;</code>
+       * <code>._PrepareInfo prepare_info = 4;</code>
        * @return The prepareInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PrepareInfo._PrepareInfo getPrepareInfo() {
         if (prepareInfoBuilder_ == null) {
-          if (detailCase_ == 10) {
+          if (detailCase_ == 4) {
             return (emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) detail_;
           }
           return emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 10) {
+          if (detailCase_ == 4) {
             return prepareInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._PrepareInfo prepare_info = 10;</code>
+       * <code>._PrepareInfo prepare_info = 4;</code>
        */
       public Builder setPrepareInfo(emu.grasscutter.net.proto.PrepareInfo._PrepareInfo value) {
         if (prepareInfoBuilder_ == null) {
@@ -843,11 +843,11 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         } else {
           prepareInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 10;
+        detailCase_ = 4;
         return this;
       }
       /**
-       * <code>._PrepareInfo prepare_info = 10;</code>
+       * <code>._PrepareInfo prepare_info = 4;</code>
        */
       public Builder setPrepareInfo(
           emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.Builder builderForValue) {
@@ -857,15 +857,15 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         } else {
           prepareInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 10;
+        detailCase_ = 4;
         return this;
       }
       /**
-       * <code>._PrepareInfo prepare_info = 10;</code>
+       * <code>._PrepareInfo prepare_info = 4;</code>
        */
       public Builder mergePrepareInfo(emu.grasscutter.net.proto.PrepareInfo._PrepareInfo value) {
         if (prepareInfoBuilder_ == null) {
-          if (detailCase_ == 10 &&
+          if (detailCase_ == 4 &&
               detail_ != emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.newBuilder((emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -874,27 +874,27 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
           }
           onChanged();
         } else {
-          if (detailCase_ == 10) {
+          if (detailCase_ == 4) {
             prepareInfoBuilder_.mergeFrom(value);
           } else {
             prepareInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 10;
+        detailCase_ = 4;
         return this;
       }
       /**
-       * <code>._PrepareInfo prepare_info = 10;</code>
+       * <code>._PrepareInfo prepare_info = 4;</code>
        */
       public Builder clearPrepareInfo() {
         if (prepareInfoBuilder_ == null) {
-          if (detailCase_ == 10) {
+          if (detailCase_ == 4) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 10) {
+          if (detailCase_ == 4) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -903,33 +903,33 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._PrepareInfo prepare_info = 10;</code>
+       * <code>._PrepareInfo prepare_info = 4;</code>
        */
       public emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.Builder getPrepareInfoBuilder() {
         return internalGetPrepareInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._PrepareInfo prepare_info = 10;</code>
+       * <code>._PrepareInfo prepare_info = 4;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.PrepareInfo._PrepareInfoOrBuilder getPrepareInfoOrBuilder() {
-        if ((detailCase_ == 10) && (prepareInfoBuilder_ != null)) {
+        if ((detailCase_ == 4) && (prepareInfoBuilder_ != null)) {
           return prepareInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 10) {
+          if (detailCase_ == 4) {
             return (emu.grasscutter.net.proto.PrepareInfo._PrepareInfo) detail_;
           }
           return emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._PrepareInfo prepare_info = 10;</code>
+       * <code>._PrepareInfo prepare_info = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PrepareInfo._PrepareInfo, emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.Builder, emu.grasscutter.net.proto.PrepareInfo._PrepareInfoOrBuilder> 
           internalGetPrepareInfoFieldBuilder() {
         if (prepareInfoBuilder_ == null) {
-          if (!(detailCase_ == 10)) {
+          if (!(detailCase_ == 4)) {
             detail_ = emu.grasscutter.net.proto.PrepareInfo._PrepareInfo.getDefaultInstance();
           }
           prepareInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -939,7 +939,7 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 10;
+        detailCase_ = 4;
         onChanged();
         return prepareInfoBuilder_;
       }
@@ -947,33 +947,33 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo, emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.Builder, emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfoOrBuilder> artifactSelectInfoBuilder_;
       /**
-       * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+       * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
        * @return Whether the artifactSelectInfo field is set.
        */
       @java.lang.Override
       public boolean hasArtifactSelectInfo() {
-        return detailCase_ == 8;
+        return detailCase_ == 13;
       }
       /**
-       * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+       * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
        * @return The artifactSelectInfo.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo getArtifactSelectInfo() {
         if (artifactSelectInfoBuilder_ == null) {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 13) {
             return (emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) detail_;
           }
           return emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.getDefaultInstance();
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 13) {
             return artifactSelectInfoBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+       * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
        */
       public Builder setArtifactSelectInfo(emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo value) {
         if (artifactSelectInfoBuilder_ == null) {
@@ -983,11 +983,11 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         } else {
           artifactSelectInfoBuilder_.setMessage(value);
         }
-        detailCase_ = 8;
+        detailCase_ = 13;
         return this;
       }
       /**
-       * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+       * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
        */
       public Builder setArtifactSelectInfo(
           emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.Builder builderForValue) {
@@ -997,15 +997,15 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         } else {
           artifactSelectInfoBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 8;
+        detailCase_ = 13;
         return this;
       }
       /**
-       * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+       * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
        */
       public Builder mergeArtifactSelectInfo(emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo value) {
         if (artifactSelectInfoBuilder_ == null) {
-          if (detailCase_ == 8 &&
+          if (detailCase_ == 13 &&
               detail_ != emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.newBuilder((emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1014,27 +1014,27 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
           }
           onChanged();
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 13) {
             artifactSelectInfoBuilder_.mergeFrom(value);
           } else {
             artifactSelectInfoBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 8;
+        detailCase_ = 13;
         return this;
       }
       /**
-       * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+       * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
        */
       public Builder clearArtifactSelectInfo() {
         if (artifactSelectInfoBuilder_ == null) {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 13) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 13) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1043,33 +1043,33 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+       * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
        */
       public emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.Builder getArtifactSelectInfoBuilder() {
         return internalGetArtifactSelectInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+       * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfoOrBuilder getArtifactSelectInfoOrBuilder() {
-        if ((detailCase_ == 8) && (artifactSelectInfoBuilder_ != null)) {
+        if ((detailCase_ == 13) && (artifactSelectInfoBuilder_ != null)) {
           return artifactSelectInfoBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 8) {
+          if (detailCase_ == 13) {
             return (emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) detail_;
           }
           return emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.getDefaultInstance();
         }
       }
       /**
-       * <code>._ArtifactSelectInfo artifact_select_info = 8;</code>
+       * <code>._ArtifactSelectInfo artifact_select_info = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo, emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.Builder, emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfoOrBuilder> 
           internalGetArtifactSelectInfoFieldBuilder() {
         if (artifactSelectInfoBuilder_ == null) {
-          if (!(detailCase_ == 8)) {
+          if (!(detailCase_ == 13)) {
             detail_ = emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.getDefaultInstance();
           }
           artifactSelectInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1079,7 +1079,7 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 8;
+        detailCase_ = 13;
         onChanged();
         return artifactSelectInfoBuilder_;
       }
@@ -1152,9 +1152,9 @@ public final class Battle extends com.google.protobuf.GeneratedFile {
       "\n\r_Battle.proto\032\031_ArtifactSelectInfo.pro" +
       "to\032\022_PrepareInfo.proto\032\024_SelectionInfo.p" +
       "roto\"\233\001\n\007_Battle\022)\n\016selection_info\030\003 \001(\013" +
-      "2\017._SelectionInfoH\000\022%\n\014prepare_info\030\n \001(" +
+      "2\017._SelectionInfoH\000\022%\n\014prepare_info\030\004 \001(" +
       "\0132\r._PrepareInfoH\000\0224\n\024artifact_select_in" +
-      "fo\030\010 \001(\0132\024._ArtifactSelectInfoH\000B\010\n\006deta" +
+      "fo\030\r \001(\0132\024._ArtifactSelectInfoH\000B\010\n\006deta" +
       "ilB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

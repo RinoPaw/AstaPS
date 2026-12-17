@@ -31,19 +31,13 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_succ = 6;</code>
-     * @return The isSucc.
-     */
-    boolean getIsSucc();
-
-    /**
-     * <code>bool is_new_record = 1;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 score = 2;</code>
+     * <code>uint32 score = 8;</code>
      * @return The score.
      */
     int getScore();
@@ -53,6 +47,12 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
      * @return The levelId.
      */
     int getLevelId();
+
+    /**
+     * <code>bool is_succ = 15;</code>
+     * @return The isSucc.
+     */
+    boolean getIsSucc();
   }
   /**
    * Protobuf type {@code _MapMarkSettleInfo}
@@ -96,21 +96,10 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.MapMarkSettleInfo._MapMarkSettleInfo.class, emu.grasscutter.net.proto.MapMarkSettleInfo._MapMarkSettleInfo.Builder.class);
     }
 
-    public static final int IS_SUCC_FIELD_NUMBER = 6;
-    private boolean isSucc_ = false;
-    /**
-     * <code>bool is_succ = 6;</code>
-     * @return The isSucc.
-     */
-    @java.lang.Override
-    public boolean getIsSucc() {
-      return isSucc_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 1;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 1;</code>
+     * <code>bool is_new_record = 7;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -118,10 +107,10 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       return isNewRecord_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 2;
+    public static final int SCORE_FIELD_NUMBER = 8;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 2;</code>
+     * <code>uint32 score = 8;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -140,6 +129,17 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       return levelId_;
     }
 
+    public static final int IS_SUCC_FIELD_NUMBER = 15;
+    private boolean isSucc_ = false;
+    /**
+     * <code>bool is_succ = 15;</code>
+     * @return The isSucc.
+     */
+    @java.lang.Override
+    public boolean getIsSucc() {
+      return isSucc_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -155,16 +155,16 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isNewRecord_ != false) {
-        output.writeBool(1, isNewRecord_);
+        output.writeBool(7, isNewRecord_);
       }
       if (score_ != 0) {
-        output.writeUInt32(2, score_);
-      }
-      if (isSucc_ != false) {
-        output.writeBool(6, isSucc_);
+        output.writeUInt32(8, score_);
       }
       if (levelId_ != 0) {
         output.writeUInt32(12, levelId_);
+      }
+      if (isSucc_ != false) {
+        output.writeBool(15, isSucc_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -172,19 +172,19 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, isNewRecord_);
+          .computeBoolSize(7, isNewRecord_);
       }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, score_);
-      }
-      if (isSucc_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isSucc_);
+          .computeUInt32Size(8, score_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(12, levelId_);
+      }
+      if (isSucc_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(15, isSucc_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.MapMarkSettleInfo._MapMarkSettleInfo other = (emu.grasscutter.net.proto.MapMarkSettleInfo._MapMarkSettleInfo) obj;
 
-      if (getIsSucc()
-          != other.getIsSucc()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
       if (getScore()
           != other.getScore()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getIsSucc()
+          != other.getIsSucc()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,9 +229,6 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IS_SUCC_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsSucc());
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
@@ -239,6 +236,9 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       hash = (53 * hash) + getScore();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + IS_SUCC_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsSucc());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,10 +370,10 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isSucc_ = false;
         isNewRecord_ = false;
         score_ = 0;
         levelId_ = 0;
+        isSucc_ = false;
         return this;
       }
 
@@ -408,16 +408,16 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.MapMarkSettleInfo._MapMarkSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isSucc_ = isSucc_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.score_ = score_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.levelId_ = levelId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.isSucc_ = isSucc_;
         }
       }
 
@@ -433,9 +433,6 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MapMarkSettleInfo._MapMarkSettleInfo other) {
         if (other == emu.grasscutter.net.proto.MapMarkSettleInfo._MapMarkSettleInfo.getDefaultInstance()) return this;
-        if (other.getIsSucc() != false) {
-          setIsSucc(other.getIsSucc());
-        }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
@@ -444,6 +441,9 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
         }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
+        }
+        if (other.getIsSucc() != false) {
+          setIsSucc(other.getIsSucc());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -469,26 +469,26 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 56: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 16: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 48: {
-                isSucc_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 56
+              case 64: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               case 96: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 96
+              case 120: {
+                isSucc_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -506,41 +506,9 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private boolean isSucc_ ;
-      /**
-       * <code>bool is_succ = 6;</code>
-       * @return The isSucc.
-       */
-      @java.lang.Override
-      public boolean getIsSucc() {
-        return isSucc_;
-      }
-      /**
-       * <code>bool is_succ = 6;</code>
-       * @param value The isSucc to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsSucc(boolean value) {
-
-        isSucc_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_succ = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsSucc() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isSucc_ = false;
-        onChanged();
-        return this;
-      }
-
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 1;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -548,23 +516,23 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 1;</code>
+       * <code>bool is_new_record = 7;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_new_record = 1;</code>
+       * <code>bool is_new_record = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         isNewRecord_ = false;
         onChanged();
         return this;
@@ -572,7 +540,7 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
 
       private int score_ ;
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>uint32 score = 8;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -580,23 +548,23 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
         return score_;
       }
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>uint32 score = 8;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
       public Builder setScore(int value) {
 
         score_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>uint32 score = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         score_ = 0;
         onChanged();
         return this;
@@ -619,7 +587,7 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -628,8 +596,40 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isSucc_ ;
+      /**
+       * <code>bool is_succ = 15;</code>
+       * @return The isSucc.
+       */
+      @java.lang.Override
+      public boolean getIsSucc() {
+        return isSucc_;
+      }
+      /**
+       * <code>bool is_succ = 15;</code>
+       * @param value The isSucc to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsSucc(boolean value) {
+
+        isSucc_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_succ = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsSucc() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isSucc_ = false;
         onChanged();
         return this;
       }
@@ -700,9 +700,9 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\030_MapMarkSettleInfo.proto\"]\n\022_MapMarkSe" +
-      "ttleInfo\022\017\n\007is_succ\030\006 \001(\010\022\025\n\ris_new_reco" +
-      "rd\030\001 \001(\010\022\r\n\005score\030\002 \001(\r\022\020\n\010level_id\030\014 \001(" +
-      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "ttleInfo\022\025\n\ris_new_record\030\007 \001(\010\022\r\n\005score" +
+      "\030\010 \001(\r\022\020\n\010level_id\030\014 \001(\r\022\017\n\007is_succ\030\017 \001(" +
+      "\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -713,7 +713,7 @@ public final class MapMarkSettleInfo extends com.google.protobuf.GeneratedFile {
     internal_static__MapMarkSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__MapMarkSettleInfo_descriptor,
-        new java.lang.String[] { "IsSucc", "IsNewRecord", "Score", "LevelId", });
+        new java.lang.String[] { "IsNewRecord", "Score", "LevelId", "IsSucc", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

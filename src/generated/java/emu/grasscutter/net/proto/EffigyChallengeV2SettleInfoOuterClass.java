@@ -31,40 +31,40 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 EEKKHPMNEJO = 20000;</code>
-     * @return The eEKKHPMNEJO.
+     * <code>bool KLDMBBEONNG = 1;</code>
+     * @return The kLDMBBEONNG.
      */
-    int getEEKKHPMNEJO();
+    boolean getKLDMBBEONNG();
 
     /**
-     * <code>uint32 JGOODOMJLLJ = 20001;</code>
-     * @return The jGOODOMJLLJ.
+     * <code>bool FOJIBILLBJC = 2;</code>
+     * @return The fOJIBILLBJC.
      */
-    int getJGOODOMJLLJ();
+    boolean getFOJIBILLBJC();
 
     /**
-     * <code>uint32 MMBMGOKCLJI = 20002;</code>
-     * @return The mMBMGOKCLJI.
+     * <code>uint32 AFAFNEJFEPI = 3;</code>
+     * @return The aFAFNEJFEPI.
      */
-    int getMMBMGOKCLJI();
+    int getAFAFNEJFEPI();
 
     /**
-     * <code>bool DACBILBGHCK = 20003;</code>
-     * @return The dACBILBGHCK.
-     */
-    boolean getDACBILBGHCK();
-
-    /**
-     * <code>bool CIKPIBCMPMB = 20004;</code>
-     * @return The cIKPIBCMPMB.
-     */
-    boolean getCIKPIBCMPMB();
-
-    /**
-     * <code>uint32 challenge_mode_difficulty = 20005;</code>
+     * <code>uint32 challenge_mode_difficulty = 4;</code>
      * @return The challengeModeDifficulty.
      */
     int getChallengeModeDifficulty();
+
+    /**
+     * <code>uint32 OCEBNCLMENF = 5;</code>
+     * @return The oCEBNCLMENF.
+     */
+    int getOCEBNCLMENF();
+
+    /**
+     * <code>uint32 MPKGINIGBNP = 6;</code>
+     * @return The mPKGINIGBNP.
+     */
+    int getMPKGINIGBNP();
   }
   /**
    * Protobuf type {@code EffigyChallengeV2SettleInfo}
@@ -108,70 +108,70 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
               emu.grasscutter.net.proto.EffigyChallengeV2SettleInfoOuterClass.EffigyChallengeV2SettleInfo.class, emu.grasscutter.net.proto.EffigyChallengeV2SettleInfoOuterClass.EffigyChallengeV2SettleInfo.Builder.class);
     }
 
-    public static final int EEKKHPMNEJO_FIELD_NUMBER = 20000;
-    private int eEKKHPMNEJO_ = 0;
+    public static final int KLDMBBEONNG_FIELD_NUMBER = 1;
+    private boolean kLDMBBEONNG_ = false;
     /**
-     * <code>uint32 EEKKHPMNEJO = 20000;</code>
-     * @return The eEKKHPMNEJO.
+     * <code>bool KLDMBBEONNG = 1;</code>
+     * @return The kLDMBBEONNG.
      */
     @java.lang.Override
-    public int getEEKKHPMNEJO() {
-      return eEKKHPMNEJO_;
+    public boolean getKLDMBBEONNG() {
+      return kLDMBBEONNG_;
     }
 
-    public static final int JGOODOMJLLJ_FIELD_NUMBER = 20001;
-    private int jGOODOMJLLJ_ = 0;
+    public static final int FOJIBILLBJC_FIELD_NUMBER = 2;
+    private boolean fOJIBILLBJC_ = false;
     /**
-     * <code>uint32 JGOODOMJLLJ = 20001;</code>
-     * @return The jGOODOMJLLJ.
+     * <code>bool FOJIBILLBJC = 2;</code>
+     * @return The fOJIBILLBJC.
      */
     @java.lang.Override
-    public int getJGOODOMJLLJ() {
-      return jGOODOMJLLJ_;
+    public boolean getFOJIBILLBJC() {
+      return fOJIBILLBJC_;
     }
 
-    public static final int MMBMGOKCLJI_FIELD_NUMBER = 20002;
-    private int mMBMGOKCLJI_ = 0;
+    public static final int AFAFNEJFEPI_FIELD_NUMBER = 3;
+    private int aFAFNEJFEPI_ = 0;
     /**
-     * <code>uint32 MMBMGOKCLJI = 20002;</code>
-     * @return The mMBMGOKCLJI.
+     * <code>uint32 AFAFNEJFEPI = 3;</code>
+     * @return The aFAFNEJFEPI.
      */
     @java.lang.Override
-    public int getMMBMGOKCLJI() {
-      return mMBMGOKCLJI_;
+    public int getAFAFNEJFEPI() {
+      return aFAFNEJFEPI_;
     }
 
-    public static final int DACBILBGHCK_FIELD_NUMBER = 20003;
-    private boolean dACBILBGHCK_ = false;
-    /**
-     * <code>bool DACBILBGHCK = 20003;</code>
-     * @return The dACBILBGHCK.
-     */
-    @java.lang.Override
-    public boolean getDACBILBGHCK() {
-      return dACBILBGHCK_;
-    }
-
-    public static final int CIKPIBCMPMB_FIELD_NUMBER = 20004;
-    private boolean cIKPIBCMPMB_ = false;
-    /**
-     * <code>bool CIKPIBCMPMB = 20004;</code>
-     * @return The cIKPIBCMPMB.
-     */
-    @java.lang.Override
-    public boolean getCIKPIBCMPMB() {
-      return cIKPIBCMPMB_;
-    }
-
-    public static final int CHALLENGE_MODE_DIFFICULTY_FIELD_NUMBER = 20005;
+    public static final int CHALLENGE_MODE_DIFFICULTY_FIELD_NUMBER = 4;
     private int challengeModeDifficulty_ = 0;
     /**
-     * <code>uint32 challenge_mode_difficulty = 20005;</code>
+     * <code>uint32 challenge_mode_difficulty = 4;</code>
      * @return The challengeModeDifficulty.
      */
     @java.lang.Override
     public int getChallengeModeDifficulty() {
       return challengeModeDifficulty_;
+    }
+
+    public static final int OCEBNCLMENF_FIELD_NUMBER = 5;
+    private int oCEBNCLMENF_ = 0;
+    /**
+     * <code>uint32 OCEBNCLMENF = 5;</code>
+     * @return The oCEBNCLMENF.
+     */
+    @java.lang.Override
+    public int getOCEBNCLMENF() {
+      return oCEBNCLMENF_;
+    }
+
+    public static final int MPKGINIGBNP_FIELD_NUMBER = 6;
+    private int mPKGINIGBNP_ = 0;
+    /**
+     * <code>uint32 MPKGINIGBNP = 6;</code>
+     * @return The mPKGINIGBNP.
+     */
+    @java.lang.Override
+    public int getMPKGINIGBNP() {
+      return mPKGINIGBNP_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,51 +188,51 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (eEKKHPMNEJO_ != 0) {
-        output.writeUInt32(20000, eEKKHPMNEJO_);
+      if (kLDMBBEONNG_ != false) {
+        output.writeBool(1, kLDMBBEONNG_);
       }
-      if (jGOODOMJLLJ_ != 0) {
-        output.writeUInt32(20001, jGOODOMJLLJ_);
+      if (fOJIBILLBJC_ != false) {
+        output.writeBool(2, fOJIBILLBJC_);
       }
-      if (mMBMGOKCLJI_ != 0) {
-        output.writeUInt32(20002, mMBMGOKCLJI_);
-      }
-      if (dACBILBGHCK_ != false) {
-        output.writeBool(20003, dACBILBGHCK_);
-      }
-      if (cIKPIBCMPMB_ != false) {
-        output.writeBool(20004, cIKPIBCMPMB_);
+      if (aFAFNEJFEPI_ != 0) {
+        output.writeUInt32(3, aFAFNEJFEPI_);
       }
       if (challengeModeDifficulty_ != 0) {
-        output.writeUInt32(20005, challengeModeDifficulty_);
+        output.writeUInt32(4, challengeModeDifficulty_);
+      }
+      if (oCEBNCLMENF_ != 0) {
+        output.writeUInt32(5, oCEBNCLMENF_);
+      }
+      if (mPKGINIGBNP_ != 0) {
+        output.writeUInt32(6, mPKGINIGBNP_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eEKKHPMNEJO_ != 0) {
+      if (kLDMBBEONNG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, eEKKHPMNEJO_);
+          .computeBoolSize(1, kLDMBBEONNG_);
       }
-      if (jGOODOMJLLJ_ != 0) {
+      if (fOJIBILLBJC_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, jGOODOMJLLJ_);
+          .computeBoolSize(2, fOJIBILLBJC_);
       }
-      if (mMBMGOKCLJI_ != 0) {
+      if (aFAFNEJFEPI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, mMBMGOKCLJI_);
-      }
-      if (dACBILBGHCK_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20003, dACBILBGHCK_);
-      }
-      if (cIKPIBCMPMB_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20004, cIKPIBCMPMB_);
+          .computeUInt32Size(3, aFAFNEJFEPI_);
       }
       if (challengeModeDifficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, challengeModeDifficulty_);
+          .computeUInt32Size(4, challengeModeDifficulty_);
+      }
+      if (oCEBNCLMENF_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, oCEBNCLMENF_);
+      }
+      if (mPKGINIGBNP_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, mPKGINIGBNP_);
       }
       return size;
     }
@@ -258,18 +258,18 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       }
       emu.grasscutter.net.proto.EffigyChallengeV2SettleInfoOuterClass.EffigyChallengeV2SettleInfo other = (emu.grasscutter.net.proto.EffigyChallengeV2SettleInfoOuterClass.EffigyChallengeV2SettleInfo) obj;
 
-      if (getEEKKHPMNEJO()
-          != other.getEEKKHPMNEJO()) return false;
-      if (getJGOODOMJLLJ()
-          != other.getJGOODOMJLLJ()) return false;
-      if (getMMBMGOKCLJI()
-          != other.getMMBMGOKCLJI()) return false;
-      if (getDACBILBGHCK()
-          != other.getDACBILBGHCK()) return false;
-      if (getCIKPIBCMPMB()
-          != other.getCIKPIBCMPMB()) return false;
+      if (getKLDMBBEONNG()
+          != other.getKLDMBBEONNG()) return false;
+      if (getFOJIBILLBJC()
+          != other.getFOJIBILLBJC()) return false;
+      if (getAFAFNEJFEPI()
+          != other.getAFAFNEJFEPI()) return false;
       if (getChallengeModeDifficulty()
           != other.getChallengeModeDifficulty()) return false;
+      if (getOCEBNCLMENF()
+          != other.getOCEBNCLMENF()) return false;
+      if (getMPKGINIGBNP()
+          != other.getMPKGINIGBNP()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,20 +281,20 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + EEKKHPMNEJO_FIELD_NUMBER;
-      hash = (53 * hash) + getEEKKHPMNEJO();
-      hash = (37 * hash) + JGOODOMJLLJ_FIELD_NUMBER;
-      hash = (53 * hash) + getJGOODOMJLLJ();
-      hash = (37 * hash) + MMBMGOKCLJI_FIELD_NUMBER;
-      hash = (53 * hash) + getMMBMGOKCLJI();
-      hash = (37 * hash) + DACBILBGHCK_FIELD_NUMBER;
+      hash = (37 * hash) + KLDMBBEONNG_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getDACBILBGHCK());
-      hash = (37 * hash) + CIKPIBCMPMB_FIELD_NUMBER;
+          getKLDMBBEONNG());
+      hash = (37 * hash) + FOJIBILLBJC_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCIKPIBCMPMB());
+          getFOJIBILLBJC());
+      hash = (37 * hash) + AFAFNEJFEPI_FIELD_NUMBER;
+      hash = (53 * hash) + getAFAFNEJFEPI();
       hash = (37 * hash) + CHALLENGE_MODE_DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getChallengeModeDifficulty();
+      hash = (37 * hash) + OCEBNCLMENF_FIELD_NUMBER;
+      hash = (53 * hash) + getOCEBNCLMENF();
+      hash = (37 * hash) + MPKGINIGBNP_FIELD_NUMBER;
+      hash = (53 * hash) + getMPKGINIGBNP();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -426,12 +426,12 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eEKKHPMNEJO_ = 0;
-        jGOODOMJLLJ_ = 0;
-        mMBMGOKCLJI_ = 0;
-        dACBILBGHCK_ = false;
-        cIKPIBCMPMB_ = false;
+        kLDMBBEONNG_ = false;
+        fOJIBILLBJC_ = false;
+        aFAFNEJFEPI_ = 0;
         challengeModeDifficulty_ = 0;
+        oCEBNCLMENF_ = 0;
+        mPKGINIGBNP_ = 0;
         return this;
       }
 
@@ -466,22 +466,22 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       private void buildPartial0(emu.grasscutter.net.proto.EffigyChallengeV2SettleInfoOuterClass.EffigyChallengeV2SettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.eEKKHPMNEJO_ = eEKKHPMNEJO_;
+          result.kLDMBBEONNG_ = kLDMBBEONNG_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.jGOODOMJLLJ_ = jGOODOMJLLJ_;
+          result.fOJIBILLBJC_ = fOJIBILLBJC_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mMBMGOKCLJI_ = mMBMGOKCLJI_;
+          result.aFAFNEJFEPI_ = aFAFNEJFEPI_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.dACBILBGHCK_ = dACBILBGHCK_;
+          result.challengeModeDifficulty_ = challengeModeDifficulty_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.cIKPIBCMPMB_ = cIKPIBCMPMB_;
+          result.oCEBNCLMENF_ = oCEBNCLMENF_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.challengeModeDifficulty_ = challengeModeDifficulty_;
+          result.mPKGINIGBNP_ = mPKGINIGBNP_;
         }
       }
 
@@ -497,23 +497,23 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EffigyChallengeV2SettleInfoOuterClass.EffigyChallengeV2SettleInfo other) {
         if (other == emu.grasscutter.net.proto.EffigyChallengeV2SettleInfoOuterClass.EffigyChallengeV2SettleInfo.getDefaultInstance()) return this;
-        if (other.getEEKKHPMNEJO() != 0) {
-          setEEKKHPMNEJO(other.getEEKKHPMNEJO());
+        if (other.getKLDMBBEONNG() != false) {
+          setKLDMBBEONNG(other.getKLDMBBEONNG());
         }
-        if (other.getJGOODOMJLLJ() != 0) {
-          setJGOODOMJLLJ(other.getJGOODOMJLLJ());
+        if (other.getFOJIBILLBJC() != false) {
+          setFOJIBILLBJC(other.getFOJIBILLBJC());
         }
-        if (other.getMMBMGOKCLJI() != 0) {
-          setMMBMGOKCLJI(other.getMMBMGOKCLJI());
-        }
-        if (other.getDACBILBGHCK() != false) {
-          setDACBILBGHCK(other.getDACBILBGHCK());
-        }
-        if (other.getCIKPIBCMPMB() != false) {
-          setCIKPIBCMPMB(other.getCIKPIBCMPMB());
+        if (other.getAFAFNEJFEPI() != 0) {
+          setAFAFNEJFEPI(other.getAFAFNEJFEPI());
         }
         if (other.getChallengeModeDifficulty() != 0) {
           setChallengeModeDifficulty(other.getChallengeModeDifficulty());
+        }
+        if (other.getOCEBNCLMENF() != 0) {
+          setOCEBNCLMENF(other.getOCEBNCLMENF());
+        }
+        if (other.getMPKGINIGBNP() != 0) {
+          setMPKGINIGBNP(other.getMPKGINIGBNP());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -539,36 +539,36 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                eEKKHPMNEJO_ = input.readUInt32();
+              case 8: {
+                kLDMBBEONNG_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                jGOODOMJLLJ_ = input.readUInt32();
+              } // case 8
+              case 16: {
+                fOJIBILLBJC_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
-              case 160016: {
-                mMBMGOKCLJI_ = input.readUInt32();
+              } // case 16
+              case 24: {
+                aFAFNEJFEPI_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
-              case 160024: {
-                dACBILBGHCK_ = input.readBool();
+              } // case 24
+              case 32: {
+                challengeModeDifficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160024
-              case 160032: {
-                cIKPIBCMPMB_ = input.readBool();
+              } // case 32
+              case 40: {
+                oCEBNCLMENF_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160032
-              case 160040: {
-                challengeModeDifficulty_ = input.readUInt32();
+              } // case 40
+              case 48: {
+                mPKGINIGBNP_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160040
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -586,169 +586,105 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private int eEKKHPMNEJO_ ;
+      private boolean kLDMBBEONNG_ ;
       /**
-       * <code>uint32 EEKKHPMNEJO = 20000;</code>
-       * @return The eEKKHPMNEJO.
+       * <code>bool KLDMBBEONNG = 1;</code>
+       * @return The kLDMBBEONNG.
        */
       @java.lang.Override
-      public int getEEKKHPMNEJO() {
-        return eEKKHPMNEJO_;
+      public boolean getKLDMBBEONNG() {
+        return kLDMBBEONNG_;
       }
       /**
-       * <code>uint32 EEKKHPMNEJO = 20000;</code>
-       * @param value The eEKKHPMNEJO to set.
+       * <code>bool KLDMBBEONNG = 1;</code>
+       * @param value The kLDMBBEONNG to set.
        * @return This builder for chaining.
        */
-      public Builder setEEKKHPMNEJO(int value) {
+      public Builder setKLDMBBEONNG(boolean value) {
 
-        eEKKHPMNEJO_ = value;
+        kLDMBBEONNG_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 EEKKHPMNEJO = 20000;</code>
+       * <code>bool KLDMBBEONNG = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEEKKHPMNEJO() {
+      public Builder clearKLDMBBEONNG() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        eEKKHPMNEJO_ = 0;
+        kLDMBBEONNG_ = false;
         onChanged();
         return this;
       }
 
-      private int jGOODOMJLLJ_ ;
+      private boolean fOJIBILLBJC_ ;
       /**
-       * <code>uint32 JGOODOMJLLJ = 20001;</code>
-       * @return The jGOODOMJLLJ.
+       * <code>bool FOJIBILLBJC = 2;</code>
+       * @return The fOJIBILLBJC.
        */
       @java.lang.Override
-      public int getJGOODOMJLLJ() {
-        return jGOODOMJLLJ_;
+      public boolean getFOJIBILLBJC() {
+        return fOJIBILLBJC_;
       }
       /**
-       * <code>uint32 JGOODOMJLLJ = 20001;</code>
-       * @param value The jGOODOMJLLJ to set.
+       * <code>bool FOJIBILLBJC = 2;</code>
+       * @param value The fOJIBILLBJC to set.
        * @return This builder for chaining.
        */
-      public Builder setJGOODOMJLLJ(int value) {
+      public Builder setFOJIBILLBJC(boolean value) {
 
-        jGOODOMJLLJ_ = value;
+        fOJIBILLBJC_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JGOODOMJLLJ = 20001;</code>
+       * <code>bool FOJIBILLBJC = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJGOODOMJLLJ() {
+      public Builder clearFOJIBILLBJC() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        jGOODOMJLLJ_ = 0;
+        fOJIBILLBJC_ = false;
         onChanged();
         return this;
       }
 
-      private int mMBMGOKCLJI_ ;
+      private int aFAFNEJFEPI_ ;
       /**
-       * <code>uint32 MMBMGOKCLJI = 20002;</code>
-       * @return The mMBMGOKCLJI.
+       * <code>uint32 AFAFNEJFEPI = 3;</code>
+       * @return The aFAFNEJFEPI.
        */
       @java.lang.Override
-      public int getMMBMGOKCLJI() {
-        return mMBMGOKCLJI_;
+      public int getAFAFNEJFEPI() {
+        return aFAFNEJFEPI_;
       }
       /**
-       * <code>uint32 MMBMGOKCLJI = 20002;</code>
-       * @param value The mMBMGOKCLJI to set.
+       * <code>uint32 AFAFNEJFEPI = 3;</code>
+       * @param value The aFAFNEJFEPI to set.
        * @return This builder for chaining.
        */
-      public Builder setMMBMGOKCLJI(int value) {
+      public Builder setAFAFNEJFEPI(int value) {
 
-        mMBMGOKCLJI_ = value;
+        aFAFNEJFEPI_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MMBMGOKCLJI = 20002;</code>
+       * <code>uint32 AFAFNEJFEPI = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMMBMGOKCLJI() {
+      public Builder clearAFAFNEJFEPI() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        mMBMGOKCLJI_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean dACBILBGHCK_ ;
-      /**
-       * <code>bool DACBILBGHCK = 20003;</code>
-       * @return The dACBILBGHCK.
-       */
-      @java.lang.Override
-      public boolean getDACBILBGHCK() {
-        return dACBILBGHCK_;
-      }
-      /**
-       * <code>bool DACBILBGHCK = 20003;</code>
-       * @param value The dACBILBGHCK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDACBILBGHCK(boolean value) {
-
-        dACBILBGHCK_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool DACBILBGHCK = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDACBILBGHCK() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        dACBILBGHCK_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean cIKPIBCMPMB_ ;
-      /**
-       * <code>bool CIKPIBCMPMB = 20004;</code>
-       * @return The cIKPIBCMPMB.
-       */
-      @java.lang.Override
-      public boolean getCIKPIBCMPMB() {
-        return cIKPIBCMPMB_;
-      }
-      /**
-       * <code>bool CIKPIBCMPMB = 20004;</code>
-       * @param value The cIKPIBCMPMB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCIKPIBCMPMB(boolean value) {
-
-        cIKPIBCMPMB_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool CIKPIBCMPMB = 20004;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCIKPIBCMPMB() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        cIKPIBCMPMB_ = false;
+        aFAFNEJFEPI_ = 0;
         onChanged();
         return this;
       }
 
       private int challengeModeDifficulty_ ;
       /**
-       * <code>uint32 challenge_mode_difficulty = 20005;</code>
+       * <code>uint32 challenge_mode_difficulty = 4;</code>
        * @return The challengeModeDifficulty.
        */
       @java.lang.Override
@@ -756,24 +692,88 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
         return challengeModeDifficulty_;
       }
       /**
-       * <code>uint32 challenge_mode_difficulty = 20005;</code>
+       * <code>uint32 challenge_mode_difficulty = 4;</code>
        * @param value The challengeModeDifficulty to set.
        * @return This builder for chaining.
        */
       public Builder setChallengeModeDifficulty(int value) {
 
         challengeModeDifficulty_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 challenge_mode_difficulty = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChallengeModeDifficulty() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        challengeModeDifficulty_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int oCEBNCLMENF_ ;
+      /**
+       * <code>uint32 OCEBNCLMENF = 5;</code>
+       * @return The oCEBNCLMENF.
+       */
+      @java.lang.Override
+      public int getOCEBNCLMENF() {
+        return oCEBNCLMENF_;
+      }
+      /**
+       * <code>uint32 OCEBNCLMENF = 5;</code>
+       * @param value The oCEBNCLMENF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOCEBNCLMENF(int value) {
+
+        oCEBNCLMENF_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 OCEBNCLMENF = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOCEBNCLMENF() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        oCEBNCLMENF_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int mPKGINIGBNP_ ;
+      /**
+       * <code>uint32 MPKGINIGBNP = 6;</code>
+       * @return The mPKGINIGBNP.
+       */
+      @java.lang.Override
+      public int getMPKGINIGBNP() {
+        return mPKGINIGBNP_;
+      }
+      /**
+       * <code>uint32 MPKGINIGBNP = 6;</code>
+       * @param value The mPKGINIGBNP to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMPKGINIGBNP(int value) {
+
+        mPKGINIGBNP_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 challenge_mode_difficulty = 20005;</code>
+       * <code>uint32 MPKGINIGBNP = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearChallengeModeDifficulty() {
+      public Builder clearMPKGINIGBNP() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        challengeModeDifficulty_ = 0;
+        mPKGINIGBNP_ = 0;
         onChanged();
         return this;
       }
@@ -843,13 +843,14 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!EffigyChallengeV2SettleInfo.proto\"\265\001\n\033" +
-      "EffigyChallengeV2SettleInfo\022\025\n\013EEKKHPMNE" +
-      "JO\030\240\234\001 \001(\r\022\025\n\013JGOODOMJLLJ\030\241\234\001 \001(\r\022\025\n\013MMB" +
-      "MGOKCLJI\030\242\234\001 \001(\r\022\025\n\013DACBILBGHCK\030\243\234\001 \001(\010\022" +
-      "\025\n\013CIKPIBCMPMB\030\244\234\001 \001(\010\022#\n\031challenge_mode" +
-      "_difficulty\030\245\234\001 \001(\rB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "\n!EffigyChallengeV2SettleInfo.proto\"\251\001\n\033" +
+      "EffigyChallengeV2SettleInfo\022\023\n\013KLDMBBEON" +
+      "NG\030\001 \001(\010\022\023\n\013FOJIBILLBJC\030\002 \001(\010\022\023\n\013AFAFNEJ" +
+      "FEPI\030\003 \001(\r\022!\n\031challenge_mode_difficulty\030" +
+      "\004 \001(\r\022\023\n\013OCEBNCLMENF\030\005 \001(\r\022\023\n\013MPKGINIGBN" +
+      "P\030\006 \001(\rBB\n\031emu.grasscutter.net.protoB%Ef" +
+      "figyChallengeV2SettleInfoOuterClassb\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -860,7 +861,7 @@ public final class EffigyChallengeV2SettleInfoOuterClass extends com.google.prot
     internal_static_EffigyChallengeV2SettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EffigyChallengeV2SettleInfo_descriptor,
-        new java.lang.String[] { "EEKKHPMNEJO", "JGOODOMJLLJ", "MMBMGOKCLJI", "DACBILBGHCK", "CIKPIBCMPMB", "ChallengeModeDifficulty", });
+        new java.lang.String[] { "KLDMBBEONNG", "FOJIBILLBJC", "AFAFNEJFEPI", "ChallengeModeDifficulty", "OCEBNCLMENF", "MPKGINIGBNP", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

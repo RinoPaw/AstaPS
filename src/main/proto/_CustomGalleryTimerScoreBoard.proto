@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _CustomGalleryTimerScoreBoard {
+  bool is_paused = 2;
+  int32 _passed_time = 4;
+  uint32 start_time = 7;
+}

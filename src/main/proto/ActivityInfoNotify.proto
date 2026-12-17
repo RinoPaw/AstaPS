@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ActivityInfo.proto";
 
+// CmdId: 27459
 message ActivityInfoNotify {
-  ActivityInfo activity_info = 13;
+  ActivityInfo activity_info = 14;
 }

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _AnecdoteDeleteReason {
+  _AnecdoteDeleteReason_NONE = 0;
+  _AnecdoteDeleteReason_ACTIVITY_SETTLE = 1;
+  _AnecdoteDeleteReason_CYCLE_REFRESH = 2;
+  _AnecdoteDeleteReason_FORCE_COND = 3;
+  _AnecdoteDeleteReason_QUEST_OCCUPIED = 4;
+  _AnecdoteDeleteReason_REPEAT_ACCEPT = 5;
+}

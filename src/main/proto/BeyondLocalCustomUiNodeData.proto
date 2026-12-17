@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiHierarchyComponentData.proto";
+import "_UiStaticComp.proto";
+
+message BeyondLocalCustomUiNodeData {
+  int32 OBEKOBKGAMJ = 501;
+  repeated BeyondLocalUiHierarchyComponentData JOOLLMPDFJG = 502;
+  repeated int32 EMNADOFFCGJ = 503;
+  int32 FPEODMDNILJ = 504;
+  repeated _UiStaticComp FOPNNMGFDGI = 505;
+}

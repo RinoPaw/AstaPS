@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+message _AquariumDivingTaskProgress {
+  repeated Uint32Pair _task_progress_pair_list = 7;
+  uint32 _aquarium_diving_task_id = 11;
+}

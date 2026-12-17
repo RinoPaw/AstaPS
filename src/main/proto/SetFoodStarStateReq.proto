@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24385
+message SetFoodStarStateReq {
+  uint32 food_id = 2;
+  bool is_starred = 8;
+}

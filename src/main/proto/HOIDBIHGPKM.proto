@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+message HOIDBIHGPKM {
+  uint32 finish_time = 11;
+  bool PHCGJIHKMLF = 12;
+  repeated Uint32Pair GDAHNEDFMPK = 14;
+}

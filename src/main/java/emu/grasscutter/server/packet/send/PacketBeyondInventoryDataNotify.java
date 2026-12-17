@@ -7,7 +7,7 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 
 public final class PacketBeyondInventoryDataNotify extends BasePacket {
     public PacketBeyondInventoryDataNotify(Player player) {
-        super(PacketOpcodes.BeyondInventoryDataNotify);
+        super(PacketOpcodes.BeyondCostumeInfoNotify);
         setData(BeyondInventorySystem.snapshot(player));
     }
 }

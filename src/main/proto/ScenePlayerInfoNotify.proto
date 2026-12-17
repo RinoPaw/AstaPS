@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ScenePlayerInfo.proto";
 
+// CmdId: 24982
 message ScenePlayerInfoNotify {
-  repeated ScenePlayerInfo player_info_list = 13;
+  repeated ScenePlayerInfo player_info_list = 4;
 }

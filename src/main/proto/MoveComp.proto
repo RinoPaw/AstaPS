@@ -2,17 +2,17 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+import "BeyondMoverRuntimeInfo.proto";
 import "MathQuaternion.proto";
-import "OLDIEOFBBML.proto";
 import "Vector.proto";
 
 message MoveComp {
-  MathQuaternion BOGKEFMDADE = 7;
-  Vector MOFGCKLDPPJ = 6;
-  repeated OLDIEOFBBML ACOLLKOJOBP = 1;
-  Vector FHFMKBHBEEI = 3;
-  MathQuaternion KNFKNLCHLMB = 8;
+  repeated BeyondMoverRuntimeInfo CIGCGOCIIAK = 1;
+  uint64 NNEDBPLOHFO = 2;
+  Vector FGIFAJKIIOF = 3;
+  Vector KKGODBCHEKN = 4;
   Vector init_pos = 5;
-  Vector FOLGPJCEEML = 4;
-  uint64 DLPEJGHPIIO = 2;
+  Vector GEDCJPNJFPF = 6;
+  MathQuaternion BHONDPMECDP = 7;
+  MathQuaternion CPDNCAAMBLN = 8;
 }

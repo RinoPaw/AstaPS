@@ -6,7 +6,7 @@ import emu.grasscutter.game.player.Player;
  * LeyLineChallenge entry flow.
  *
  * <p>Delegates to {@link StygianNativeEntry} so both the native activity-page {@code EnterReq}
- * (CmdId 20391) and any worktop fallback share the same validated 7.2 entry pipeline.
+ * and the worktop fallback use the same validation.
  */
 public final class LeyLineChallengeEnterFlow {
 

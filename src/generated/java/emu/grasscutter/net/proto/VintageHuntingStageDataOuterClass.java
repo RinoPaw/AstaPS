@@ -37,10 +37,10 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
     int getStageId();
 
     /**
-     * <code>uint32 record_value = 4;</code>
-     * @return The recordValue.
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
      */
-    int getRecordValue();
+    boolean getIsOpen();
 
     /**
      * <code>bool is_finish = 3;</code>
@@ -49,10 +49,10 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
     boolean getIsFinish();
 
     /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
+     * <code>uint32 record_value = 4;</code>
+     * @return The recordValue.
      */
-    boolean getIsOpen();
+    int getRecordValue();
 
     /**
      * <code>uint32 open_time = 5;</code>
@@ -113,15 +113,15 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
       return stageId_;
     }
 
-    public static final int RECORD_VALUE_FIELD_NUMBER = 4;
-    private int recordValue_ = 0;
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    private boolean isOpen_ = false;
     /**
-     * <code>uint32 record_value = 4;</code>
-     * @return The recordValue.
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
      */
     @java.lang.Override
-    public int getRecordValue() {
-      return recordValue_;
+    public boolean getIsOpen() {
+      return isOpen_;
     }
 
     public static final int IS_FINISH_FIELD_NUMBER = 3;
@@ -135,15 +135,15 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
       return isFinish_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
-    private boolean isOpen_ = false;
+    public static final int RECORD_VALUE_FIELD_NUMBER = 4;
+    private int recordValue_ = 0;
     /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
+     * <code>uint32 record_value = 4;</code>
+     * @return The recordValue.
      */
     @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
+    public int getRecordValue() {
+      return recordValue_;
     }
 
     public static final int OPEN_TIME_FIELD_NUMBER = 5;
@@ -236,12 +236,12 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
 
       if (getStageId()
           != other.getStageId()) return false;
-      if (getRecordValue()
-          != other.getRecordValue()) return false;
-      if (getIsFinish()
-          != other.getIsFinish()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (getIsFinish()
+          != other.getIsFinish()) return false;
+      if (getRecordValue()
+          != other.getRecordValue()) return false;
       if (getOpenTime()
           != other.getOpenTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -257,14 +257,14 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
-      hash = (37 * hash) + RECORD_VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + getRecordValue();
-      hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsFinish());
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsFinish());
+      hash = (37 * hash) + RECORD_VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + getRecordValue();
       hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOpenTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -399,9 +399,9 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
         super.clear();
         bitField0_ = 0;
         stageId_ = 0;
-        recordValue_ = 0;
-        isFinish_ = false;
         isOpen_ = false;
+        isFinish_ = false;
+        recordValue_ = 0;
         openTime_ = 0;
         return this;
       }
@@ -440,13 +440,13 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
           result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.recordValue_ = recordValue_;
+          result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isFinish_ = isFinish_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.recordValue_ = recordValue_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.openTime_ = openTime_;
@@ -468,14 +468,14 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
-        if (other.getRecordValue() != 0) {
-          setRecordValue(other.getRecordValue());
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
         }
         if (other.getIsFinish() != false) {
           setIsFinish(other.getIsFinish());
         }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
+        if (other.getRecordValue() != 0) {
+          setRecordValue(other.getRecordValue());
         }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
@@ -511,7 +511,7 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -521,7 +521,7 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
               } // case 24
               case 32: {
                 recordValue_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
@@ -578,34 +578,34 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
         return this;
       }
 
-      private int recordValue_ ;
+      private boolean isOpen_ ;
       /**
-       * <code>uint32 record_value = 4;</code>
-       * @return The recordValue.
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
        */
       @java.lang.Override
-      public int getRecordValue() {
-        return recordValue_;
+      public boolean getIsOpen() {
+        return isOpen_;
       }
       /**
-       * <code>uint32 record_value = 4;</code>
-       * @param value The recordValue to set.
+       * <code>bool is_open = 2;</code>
+       * @param value The isOpen to set.
        * @return This builder for chaining.
        */
-      public Builder setRecordValue(int value) {
+      public Builder setIsOpen(boolean value) {
 
-        recordValue_ = value;
+        isOpen_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 record_value = 4;</code>
+       * <code>bool is_open = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRecordValue() {
+      public Builder clearIsOpen() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        recordValue_ = 0;
+        isOpen_ = false;
         onChanged();
         return this;
       }
@@ -642,34 +642,34 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
         return this;
       }
 
-      private boolean isOpen_ ;
+      private int recordValue_ ;
       /**
-       * <code>bool is_open = 2;</code>
-       * @return The isOpen.
+       * <code>uint32 record_value = 4;</code>
+       * @return The recordValue.
        */
       @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
+      public int getRecordValue() {
+        return recordValue_;
       }
       /**
-       * <code>bool is_open = 2;</code>
-       * @param value The isOpen to set.
+       * <code>uint32 record_value = 4;</code>
+       * @param value The recordValue to set.
        * @return This builder for chaining.
        */
-      public Builder setIsOpen(boolean value) {
+      public Builder setRecordValue(int value) {
 
-        isOpen_ = value;
+        recordValue_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_open = 2;</code>
+       * <code>uint32 record_value = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsOpen() {
+      public Builder clearRecordValue() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        isOpen_ = false;
+        recordValue_ = 0;
         onChanged();
         return this;
       }
@@ -772,9 +772,9 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035VintageHuntingStageData.proto\"x\n\027Vinta" +
-      "geHuntingStageData\022\020\n\010stage_id\030\001 \001(\r\022\024\n\014" +
-      "record_value\030\004 \001(\r\022\021\n\tis_finish\030\003 \001(\010\022\017\n" +
-      "\007is_open\030\002 \001(\010\022\021\n\topen_time\030\005 \001(\rB\033\n\031emu" +
+      "geHuntingStageData\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007" +
+      "is_open\030\002 \001(\010\022\021\n\tis_finish\030\003 \001(\010\022\024\n\014reco" +
+      "rd_value\030\004 \001(\r\022\021\n\topen_time\030\005 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -786,7 +786,7 @@ public final class VintageHuntingStageDataOuterClass extends com.google.protobuf
     internal_static_VintageHuntingStageData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VintageHuntingStageData_descriptor,
-        new java.lang.String[] { "StageId", "RecordValue", "IsFinish", "IsOpen", "OpenTime", });
+        new java.lang.String[] { "StageId", "IsOpen", "IsFinish", "RecordValue", "OpenTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

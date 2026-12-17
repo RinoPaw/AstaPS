@@ -31,12 +31,16 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 24237
+   * </pre>
+   *
    * Protobuf type {@code BackMyWorldRsp}
    */
   public static final class BackMyWorldRsp extends
@@ -78,10 +82,10 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.BackMyWorldRspOuterClass.BackMyWorldRsp.class, emu.grasscutter.net.proto.BackMyWorldRspOuterClass.BackMyWorldRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(7, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(7, retcode_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24237
+     * </pre>
+     *
      * Protobuf type {@code BackMyWorldRsp}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 112: {
+              case 56: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -481,14 +489,13 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\024BackMyWorldRsp.proto\032\rRetcode.proto\"!\n" +
-      "\016BackMyWorldRsp\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "\n\024BackMyWorldRsp.proto\"!\n\016BackMyWorldRsp" +
+      "\022\017\n\007retcode\030\007 \001(\005B\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor(),
         });
     internal_static_BackMyWorldRsp_descriptor =
       getDescriptor().getMessageType(0);
@@ -497,7 +504,6 @@ public final class BackMyWorldRspOuterClass extends com.google.protobuf.Generate
         internal_static_BackMyWorldRsp_descriptor,
         new java.lang.String[] { "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

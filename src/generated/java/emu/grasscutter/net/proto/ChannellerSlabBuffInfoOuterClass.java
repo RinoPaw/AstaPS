@@ -31,21 +31,6 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-     * @return Whether the eBICDMABNFJ field is set.
-     */
-    boolean hasEBICDMABNFJ();
-    /**
-     * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-     * @return The eBICDMABNFJ.
-     */
-    emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo getEBICDMABNFJ();
-    /**
-     * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-     */
-    emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder getEBICDMABNFJOrBuilder();
-
-    /**
      * <code>repeated uint32 buff_id_list = 1;</code>
      * @return A list containing the buffIdList.
      */
@@ -63,19 +48,34 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
     int getBuffIdList(int index);
 
     /**
-     * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
-     * @return Whether the aKKLDFFAGMI field is set.
+     * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+     * @return Whether the cFELFKMBEAP field is set.
      */
-    boolean hasAKKLDFFAGMI();
+    boolean hasCFELFKMBEAP();
     /**
-     * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
-     * @return The aKKLDFFAGMI.
+     * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+     * @return The cFELFKMBEAP.
      */
-    emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo getAKKLDFFAGMI();
+    emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK getCFELFKMBEAP();
     /**
-     * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
+     * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
      */
-    emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder getAKKLDFFAGMIOrBuilder();
+    emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder getCFELFKMBEAPOrBuilder();
+
+    /**
+     * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
+     * @return Whether the oEHFEPLNEJA field is set.
+     */
+    boolean hasOEHFEPLNEJA();
+    /**
+     * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
+     * @return The oEHFEPLNEJA.
+     */
+    emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK getOEHFEPLNEJA();
+    /**
+     * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
+     */
+    emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder getOEHFEPLNEJAOrBuilder();
 
     /**
      * <code>repeated .ChannellerSlabAssistInfo assist_info_list = 4;</code>
@@ -146,32 +146,6 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int EBICDMABNFJ_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo eBICDMABNFJ_;
-    /**
-     * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-     * @return Whether the eBICDMABNFJ field is set.
-     */
-    @java.lang.Override
-    public boolean hasEBICDMABNFJ() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-     * @return The eBICDMABNFJ.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo getEBICDMABNFJ() {
-      return eBICDMABNFJ_ == null ? emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance() : eBICDMABNFJ_;
-    }
-    /**
-     * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder getEBICDMABNFJOrBuilder() {
-      return eBICDMABNFJ_ == null ? emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance() : eBICDMABNFJ_;
-    }
-
     public static final int BUFF_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList buffIdList_ =
@@ -202,30 +176,56 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
     }
     private int buffIdListMemoizedSerializedSize = -1;
 
-    public static final int AKKLDFFAGMI_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo aKKLDFFAGMI_;
+    public static final int CFELFKMBEAP_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK cFELFKMBEAP_;
     /**
-     * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
-     * @return Whether the aKKLDFFAGMI field is set.
+     * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+     * @return Whether the cFELFKMBEAP field is set.
      */
     @java.lang.Override
-    public boolean hasAKKLDFFAGMI() {
+    public boolean hasCFELFKMBEAP() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+     * @return The cFELFKMBEAP.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK getCFELFKMBEAP() {
+      return cFELFKMBEAP_ == null ? emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance() : cFELFKMBEAP_;
+    }
+    /**
+     * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder getCFELFKMBEAPOrBuilder() {
+      return cFELFKMBEAP_ == null ? emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance() : cFELFKMBEAP_;
+    }
+
+    public static final int OEHFEPLNEJA_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK oEHFEPLNEJA_;
+    /**
+     * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
+     * @return Whether the oEHFEPLNEJA field is set.
+     */
+    @java.lang.Override
+    public boolean hasOEHFEPLNEJA() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
-     * @return The aKKLDFFAGMI.
+     * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
+     * @return The oEHFEPLNEJA.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo getAKKLDFFAGMI() {
-      return aKKLDFFAGMI_ == null ? emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance() : aKKLDFFAGMI_;
+    public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK getOEHFEPLNEJA() {
+      return oEHFEPLNEJA_ == null ? emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance() : oEHFEPLNEJA_;
     }
     /**
-     * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
+     * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder getAKKLDFFAGMIOrBuilder() {
-      return aKKLDFFAGMI_ == null ? emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance() : aKKLDFFAGMI_;
+    public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder getOEHFEPLNEJAOrBuilder() {
+      return oEHFEPLNEJA_ == null ? emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance() : oEHFEPLNEJA_;
     }
 
     public static final int ASSIST_INFO_LIST_FIELD_NUMBER = 4;
@@ -291,14 +291,14 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       for (int i = 0; i < buffIdList_.size(); i++) {
         output.writeUInt32NoTag(buffIdList_.getInt(i));
       }
-      for (int i = 0; i < assistInfoList_.size(); i++) {
-        output.writeMessage(4, assistInfoList_.get(i));
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getEBICDMABNFJ());
+        output.writeMessage(2, getCFELFKMBEAP());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getAKKLDFFAGMI());
+        output.writeMessage(3, getOEHFEPLNEJA());
+      }
+      for (int i = 0; i < assistInfoList_.size(); i++) {
+        output.writeMessage(4, assistInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -318,6 +318,14 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
         }
         buffIdListMemoizedSerializedSize = dataSize;
       }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(2, getCFELFKMBEAP());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, getOEHFEPLNEJA());
+      }
 
           {
             final int count = assistInfoList_.size();
@@ -327,14 +335,6 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
             }
             size += 1 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getEBICDMABNFJ());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getAKKLDFFAGMI());
-      }
       return size;
     }
     @java.lang.Override
@@ -359,17 +359,17 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.ChannellerSlabBuffInfo other = (emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.ChannellerSlabBuffInfo) obj;
 
-      if (hasEBICDMABNFJ() != other.hasEBICDMABNFJ()) return false;
-      if (hasEBICDMABNFJ()) {
-        if (!getEBICDMABNFJ()
-            .equals(other.getEBICDMABNFJ())) return false;
-      }
       if (!getBuffIdListList()
           .equals(other.getBuffIdListList())) return false;
-      if (hasAKKLDFFAGMI() != other.hasAKKLDFFAGMI()) return false;
-      if (hasAKKLDFFAGMI()) {
-        if (!getAKKLDFFAGMI()
-            .equals(other.getAKKLDFFAGMI())) return false;
+      if (hasCFELFKMBEAP() != other.hasCFELFKMBEAP()) return false;
+      if (hasCFELFKMBEAP()) {
+        if (!getCFELFKMBEAP()
+            .equals(other.getCFELFKMBEAP())) return false;
+      }
+      if (hasOEHFEPLNEJA() != other.hasOEHFEPLNEJA()) return false;
+      if (hasOEHFEPLNEJA()) {
+        if (!getOEHFEPLNEJA()
+            .equals(other.getOEHFEPLNEJA())) return false;
       }
       if (!getAssistInfoListList()
           .equals(other.getAssistInfoListList())) return false;
@@ -384,17 +384,17 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasEBICDMABNFJ()) {
-        hash = (37 * hash) + EBICDMABNFJ_FIELD_NUMBER;
-        hash = (53 * hash) + getEBICDMABNFJ().hashCode();
-      }
       if (getBuffIdListCount() > 0) {
         hash = (37 * hash) + BUFF_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getBuffIdListList().hashCode();
       }
-      if (hasAKKLDFFAGMI()) {
-        hash = (37 * hash) + AKKLDFFAGMI_FIELD_NUMBER;
-        hash = (53 * hash) + getAKKLDFFAGMI().hashCode();
+      if (hasCFELFKMBEAP()) {
+        hash = (37 * hash) + CFELFKMBEAP_FIELD_NUMBER;
+        hash = (53 * hash) + getCFELFKMBEAP().hashCode();
+      }
+      if (hasOEHFEPLNEJA()) {
+        hash = (37 * hash) + OEHFEPLNEJA_FIELD_NUMBER;
+        hash = (53 * hash) + getOEHFEPLNEJA().hashCode();
       }
       if (getAssistInfoListCount() > 0) {
         hash = (37 * hash) + ASSIST_INFO_LIST_FIELD_NUMBER;
@@ -530,8 +530,8 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetEBICDMABNFJFieldBuilder();
-          internalGetAKKLDFFAGMIFieldBuilder();
+          internalGetCFELFKMBEAPFieldBuilder();
+          internalGetOEHFEPLNEJAFieldBuilder();
           internalGetAssistInfoListFieldBuilder();
         }
       }
@@ -539,16 +539,16 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eBICDMABNFJ_ = null;
-        if (eBICDMABNFJBuilder_ != null) {
-          eBICDMABNFJBuilder_.dispose();
-          eBICDMABNFJBuilder_ = null;
-        }
         buffIdList_ = emptyIntList();
-        aKKLDFFAGMI_ = null;
-        if (aKKLDFFAGMIBuilder_ != null) {
-          aKKLDFFAGMIBuilder_.dispose();
-          aKKLDFFAGMIBuilder_ = null;
+        cFELFKMBEAP_ = null;
+        if (cFELFKMBEAPBuilder_ != null) {
+          cFELFKMBEAPBuilder_.dispose();
+          cFELFKMBEAPBuilder_ = null;
+        }
+        oEHFEPLNEJA_ = null;
+        if (oEHFEPLNEJABuilder_ != null) {
+          oEHFEPLNEJABuilder_.dispose();
+          oEHFEPLNEJABuilder_ = null;
         }
         if (assistInfoListBuilder_ == null) {
           assistInfoList_ = java.util.Collections.emptyList();
@@ -603,21 +603,21 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
 
       private void buildPartial0(emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.ChannellerSlabBuffInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.eBICDMABNFJ_ = eBICDMABNFJBuilder_ == null
-              ? eBICDMABNFJ_
-              : eBICDMABNFJBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           buffIdList_.makeImmutable();
           result.buffIdList_ = buffIdList_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.cFELFKMBEAP_ = cFELFKMBEAPBuilder_ == null
+              ? cFELFKMBEAP_
+              : cFELFKMBEAPBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.aKKLDFFAGMI_ = aKKLDFFAGMIBuilder_ == null
-              ? aKKLDFFAGMI_
-              : aKKLDFFAGMIBuilder_.build();
+          result.oEHFEPLNEJA_ = oEHFEPLNEJABuilder_ == null
+              ? oEHFEPLNEJA_
+              : oEHFEPLNEJABuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
@@ -635,22 +635,22 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.ChannellerSlabBuffInfo other) {
         if (other == emu.grasscutter.net.proto.ChannellerSlabBuffInfoOuterClass.ChannellerSlabBuffInfo.getDefaultInstance()) return this;
-        if (other.hasEBICDMABNFJ()) {
-          mergeEBICDMABNFJ(other.getEBICDMABNFJ());
-        }
         if (!other.buffIdList_.isEmpty()) {
           if (buffIdList_.isEmpty()) {
             buffIdList_ = other.buffIdList_;
             buffIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000001;
           } else {
             ensureBuffIdListIsMutable();
             buffIdList_.addAll(other.buffIdList_);
           }
           onChanged();
         }
-        if (other.hasAKKLDFFAGMI()) {
-          mergeAKKLDFFAGMI(other.getAKKLDFFAGMI());
+        if (other.hasCFELFKMBEAP()) {
+          mergeCFELFKMBEAP(other.getCFELFKMBEAP());
+        }
+        if (other.hasOEHFEPLNEJA()) {
+          mergeOEHFEPLNEJA(other.getOEHFEPLNEJA());
         }
         if (assistInfoListBuilder_ == null) {
           if (!other.assistInfoList_.isEmpty()) {
@@ -718,6 +718,20 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
                 input.popLimit(limit);
                 break;
               } // case 10
+              case 18: {
+                input.readMessage(
+                    internalGetCFELFKMBEAPFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 18
+              case 26: {
+                input.readMessage(
+                    internalGetOEHFEPLNEJAFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
               case 34: {
                 emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo m =
                     input.readMessage(
@@ -731,20 +745,6 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
                 }
                 break;
               } // case 34
-              case 160002: {
-                input.readMessage(
-                    internalGetEBICDMABNFJFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160002
-              case 160010: {
-                input.readMessage(
-                    internalGetAKKLDFFAGMIFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -762,131 +762,12 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo eBICDMABNFJ_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder> eBICDMABNFJBuilder_;
-      /**
-       * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-       * @return Whether the eBICDMABNFJ field is set.
-       */
-      public boolean hasEBICDMABNFJ() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-       * @return The eBICDMABNFJ.
-       */
-      public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo getEBICDMABNFJ() {
-        if (eBICDMABNFJBuilder_ == null) {
-          return eBICDMABNFJ_ == null ? emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance() : eBICDMABNFJ_;
-        } else {
-          return eBICDMABNFJBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-       */
-      public Builder setEBICDMABNFJ(emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo value) {
-        if (eBICDMABNFJBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          eBICDMABNFJ_ = value;
-        } else {
-          eBICDMABNFJBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-       */
-      public Builder setEBICDMABNFJ(
-          emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder builderForValue) {
-        if (eBICDMABNFJBuilder_ == null) {
-          eBICDMABNFJ_ = builderForValue.build();
-        } else {
-          eBICDMABNFJBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-       */
-      public Builder mergeEBICDMABNFJ(emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo value) {
-        if (eBICDMABNFJBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            eBICDMABNFJ_ != null &&
-            eBICDMABNFJ_ != emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance()) {
-            getEBICDMABNFJBuilder().mergeFrom(value);
-          } else {
-            eBICDMABNFJ_ = value;
-          }
-        } else {
-          eBICDMABNFJBuilder_.mergeFrom(value);
-        }
-        if (eBICDMABNFJ_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-       */
-      public Builder clearEBICDMABNFJ() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        eBICDMABNFJ_ = null;
-        if (eBICDMABNFJBuilder_ != null) {
-          eBICDMABNFJBuilder_.dispose();
-          eBICDMABNFJBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder getEBICDMABNFJBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetEBICDMABNFJFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder getEBICDMABNFJOrBuilder() {
-        if (eBICDMABNFJBuilder_ != null) {
-          return eBICDMABNFJBuilder_.getMessageOrBuilder();
-        } else {
-          return eBICDMABNFJ_ == null ?
-              emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance() : eBICDMABNFJ_;
-        }
-      }
-      /**
-       * <code>.ChannelerSlabBuffSchemeInfo EBICDMABNFJ = 20000;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder> 
-          internalGetEBICDMABNFJFieldBuilder() {
-        if (eBICDMABNFJBuilder_ == null) {
-          eBICDMABNFJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder>(
-                  getEBICDMABNFJ(),
-                  getParentForChildren(),
-                  isClean());
-          eBICDMABNFJ_ = null;
-        }
-        return eBICDMABNFJBuilder_;
-      }
-
       private com.google.protobuf.Internal.IntList buffIdList_ = emptyIntList();
       private void ensureBuffIdListIsMutable() {
         if (!buffIdList_.isModifiable()) {
           buffIdList_ = makeMutableCopy(buffIdList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
       }
       /**
        * <code>repeated uint32 buff_id_list = 1;</code>
@@ -923,7 +804,7 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
 
         ensureBuffIdListIsMutable();
         buffIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -936,7 +817,7 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
 
         ensureBuffIdListIsMutable();
         buffIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -950,7 +831,7 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
         ensureBuffIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, buffIdList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -960,128 +841,247 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
        */
       public Builder clearBuffIdList() {
         buffIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo aKKLDFFAGMI_;
+      private emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK cFELFKMBEAP_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder> aKKLDFFAGMIBuilder_;
+          emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder> cFELFKMBEAPBuilder_;
       /**
-       * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
-       * @return Whether the aKKLDFFAGMI field is set.
+       * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+       * @return Whether the cFELFKMBEAP field is set.
        */
-      public boolean hasAKKLDFFAGMI() {
+      public boolean hasCFELFKMBEAP() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+       * @return The cFELFKMBEAP.
+       */
+      public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK getCFELFKMBEAP() {
+        if (cFELFKMBEAPBuilder_ == null) {
+          return cFELFKMBEAP_ == null ? emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance() : cFELFKMBEAP_;
+        } else {
+          return cFELFKMBEAPBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+       */
+      public Builder setCFELFKMBEAP(emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK value) {
+        if (cFELFKMBEAPBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          cFELFKMBEAP_ = value;
+        } else {
+          cFELFKMBEAPBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+       */
+      public Builder setCFELFKMBEAP(
+          emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder builderForValue) {
+        if (cFELFKMBEAPBuilder_ == null) {
+          cFELFKMBEAP_ = builderForValue.build();
+        } else {
+          cFELFKMBEAPBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+       */
+      public Builder mergeCFELFKMBEAP(emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK value) {
+        if (cFELFKMBEAPBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            cFELFKMBEAP_ != null &&
+            cFELFKMBEAP_ != emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance()) {
+            getCFELFKMBEAPBuilder().mergeFrom(value);
+          } else {
+            cFELFKMBEAP_ = value;
+          }
+        } else {
+          cFELFKMBEAPBuilder_.mergeFrom(value);
+        }
+        if (cFELFKMBEAP_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+       */
+      public Builder clearCFELFKMBEAP() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        cFELFKMBEAP_ = null;
+        if (cFELFKMBEAPBuilder_ != null) {
+          cFELFKMBEAPBuilder_.dispose();
+          cFELFKMBEAPBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+       */
+      public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder getCFELFKMBEAPBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return internalGetCFELFKMBEAPFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+       */
+      public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder getCFELFKMBEAPOrBuilder() {
+        if (cFELFKMBEAPBuilder_ != null) {
+          return cFELFKMBEAPBuilder_.getMessageOrBuilder();
+        } else {
+          return cFELFKMBEAP_ == null ?
+              emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance() : cFELFKMBEAP_;
+        }
+      }
+      /**
+       * <code>.KLLFNNHAOHK CFELFKMBEAP = 2;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder> 
+          internalGetCFELFKMBEAPFieldBuilder() {
+        if (cFELFKMBEAPBuilder_ == null) {
+          cFELFKMBEAPBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder>(
+                  getCFELFKMBEAP(),
+                  getParentForChildren(),
+                  isClean());
+          cFELFKMBEAP_ = null;
+        }
+        return cFELFKMBEAPBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK oEHFEPLNEJA_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder> oEHFEPLNEJABuilder_;
+      /**
+       * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
+       * @return Whether the oEHFEPLNEJA field is set.
+       */
+      public boolean hasOEHFEPLNEJA() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
-       * @return The aKKLDFFAGMI.
+       * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
+       * @return The oEHFEPLNEJA.
        */
-      public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo getAKKLDFFAGMI() {
-        if (aKKLDFFAGMIBuilder_ == null) {
-          return aKKLDFFAGMI_ == null ? emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance() : aKKLDFFAGMI_;
+      public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK getOEHFEPLNEJA() {
+        if (oEHFEPLNEJABuilder_ == null) {
+          return oEHFEPLNEJA_ == null ? emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance() : oEHFEPLNEJA_;
         } else {
-          return aKKLDFFAGMIBuilder_.getMessage();
+          return oEHFEPLNEJABuilder_.getMessage();
         }
       }
       /**
-       * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
+       * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
        */
-      public Builder setAKKLDFFAGMI(emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo value) {
-        if (aKKLDFFAGMIBuilder_ == null) {
+      public Builder setOEHFEPLNEJA(emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK value) {
+        if (oEHFEPLNEJABuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          aKKLDFFAGMI_ = value;
+          oEHFEPLNEJA_ = value;
         } else {
-          aKKLDFFAGMIBuilder_.setMessage(value);
+          oEHFEPLNEJABuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
+       * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
        */
-      public Builder setAKKLDFFAGMI(
-          emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder builderForValue) {
-        if (aKKLDFFAGMIBuilder_ == null) {
-          aKKLDFFAGMI_ = builderForValue.build();
+      public Builder setOEHFEPLNEJA(
+          emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder builderForValue) {
+        if (oEHFEPLNEJABuilder_ == null) {
+          oEHFEPLNEJA_ = builderForValue.build();
         } else {
-          aKKLDFFAGMIBuilder_.setMessage(builderForValue.build());
+          oEHFEPLNEJABuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
+       * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
        */
-      public Builder mergeAKKLDFFAGMI(emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo value) {
-        if (aKKLDFFAGMIBuilder_ == null) {
+      public Builder mergeOEHFEPLNEJA(emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK value) {
+        if (oEHFEPLNEJABuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
-            aKKLDFFAGMI_ != null &&
-            aKKLDFFAGMI_ != emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance()) {
-            getAKKLDFFAGMIBuilder().mergeFrom(value);
+            oEHFEPLNEJA_ != null &&
+            oEHFEPLNEJA_ != emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance()) {
+            getOEHFEPLNEJABuilder().mergeFrom(value);
           } else {
-            aKKLDFFAGMI_ = value;
+            oEHFEPLNEJA_ = value;
           }
         } else {
-          aKKLDFFAGMIBuilder_.mergeFrom(value);
+          oEHFEPLNEJABuilder_.mergeFrom(value);
         }
-        if (aKKLDFFAGMI_ != null) {
+        if (oEHFEPLNEJA_ != null) {
           bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
+       * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
        */
-      public Builder clearAKKLDFFAGMI() {
+      public Builder clearOEHFEPLNEJA() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        aKKLDFFAGMI_ = null;
-        if (aKKLDFFAGMIBuilder_ != null) {
-          aKKLDFFAGMIBuilder_.dispose();
-          aKKLDFFAGMIBuilder_ = null;
+        oEHFEPLNEJA_ = null;
+        if (oEHFEPLNEJABuilder_ != null) {
+          oEHFEPLNEJABuilder_.dispose();
+          oEHFEPLNEJABuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
+       * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
        */
-      public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder getAKKLDFFAGMIBuilder() {
+      public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder getOEHFEPLNEJABuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
-        return internalGetAKKLDFFAGMIFieldBuilder().getBuilder();
+        return internalGetOEHFEPLNEJAFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
+       * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
        */
-      public emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder getAKKLDFFAGMIOrBuilder() {
-        if (aKKLDFFAGMIBuilder_ != null) {
-          return aKKLDFFAGMIBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder getOEHFEPLNEJAOrBuilder() {
+        if (oEHFEPLNEJABuilder_ != null) {
+          return oEHFEPLNEJABuilder_.getMessageOrBuilder();
         } else {
-          return aKKLDFFAGMI_ == null ?
-              emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.getDefaultInstance() : aKKLDFFAGMI_;
+          return oEHFEPLNEJA_ == null ?
+              emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.getDefaultInstance() : oEHFEPLNEJA_;
         }
       }
       /**
-       * <code>.ChannelerSlabBuffSchemeInfo AKKLDFFAGMI = 20001;</code>
+       * <code>.KLLFNNHAOHK OEHFEPLNEJA = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder> 
-          internalGetAKKLDFFAGMIFieldBuilder() {
-        if (aKKLDFFAGMIBuilder_ == null) {
-          aKKLDFFAGMIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfo.Builder, emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.ChannelerSlabBuffSchemeInfoOrBuilder>(
-                  getAKKLDFFAGMI(),
+          emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder> 
+          internalGetOEHFEPLNEJAFieldBuilder() {
+        if (oEHFEPLNEJABuilder_ == null) {
+          oEHFEPLNEJABuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHK.Builder, emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.KLLFNNHAOHKOrBuilder>(
+                  getOEHFEPLNEJA(),
                   getParentForChildren(),
                   isClean());
-          aKKLDFFAGMI_ = null;
+          oEHFEPLNEJA_ = null;
         }
-        return aKKLDFFAGMIBuilder_;
+        return oEHFEPLNEJABuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.ChannellerSlabAssistInfo> assistInfoList_ =
@@ -1383,31 +1383,30 @@ public final class ChannellerSlabBuffInfoOuterClass extends com.google.protobuf.
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034ChannellerSlabBuffInfo.proto\032!Channele" +
-      "rSlabBuffSchemeInfo.proto\032\036ChannellerSla" +
-      "bAssistInfo.proto\"\315\001\n\026ChannellerSlabBuff" +
-      "Info\0223\n\013EBICDMABNFJ\030\240\234\001 \001(\0132\034.ChannelerS" +
-      "labBuffSchemeInfo\022\024\n\014buff_id_list\030\001 \003(\r\022" +
-      "3\n\013AKKLDFFAGMI\030\241\234\001 \001(\0132\034.ChannelerSlabBu" +
-      "ffSchemeInfo\0223\n\020assist_info_list\030\004 \003(\0132\031" +
-      ".ChannellerSlabAssistInfoB\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\n\034ChannellerSlabBuffInfo.proto\032\036Channell" +
+      "erSlabAssistInfo.proto\032\021KLLFNNHAOHK.prot" +
+      "o\"\251\001\n\026ChannellerSlabBuffInfo\022\024\n\014buff_id_" +
+      "list\030\001 \003(\r\022!\n\013CFELFKMBEAP\030\002 \001(\0132\014.KLLFNN" +
+      "HAOHK\022!\n\013OEHFEPLNEJA\030\003 \001(\0132\014.KLLFNNHAOHK" +
+      "\0223\n\020assist_info_list\030\004 \003(\0132\031.ChannellerS" +
+      "labAssistInfoB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.getDescriptor(),
         });
     internal_static_ChannellerSlabBuffInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_ChannellerSlabBuffInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChannellerSlabBuffInfo_descriptor,
-        new java.lang.String[] { "EBICDMABNFJ", "BuffIdList", "AKKLDFFAGMI", "AssistInfoList", });
+        new java.lang.String[] { "BuffIdList", "CFELFKMBEAP", "OEHFEPLNEJA", "AssistInfoList", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.ChannelerSlabBuffSchemeInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ChannellerSlabAssistInfoOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.KLLFNNHAOHKOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

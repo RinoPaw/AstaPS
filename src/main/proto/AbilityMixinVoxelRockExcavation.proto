@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinVoxelRockExcavation {
+  uint32 start_index = 1;
+  uint32 total_num = 3;
+  repeated uint32 KMCJDBEKIBI = 8;
+}

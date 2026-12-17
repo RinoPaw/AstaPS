@@ -31,27 +31,27 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 self_confidence = 10;</code>
-     * @return The selfConfidence.
-     */
-    int getSelfConfidence();
-
-    /**
-     * <code>.CoopPoint.State state = 14;</code>
+     * <code>.CoopPoint.State state = 6;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>.CoopPoint.State state = 14;</code>
+     * <code>.CoopPoint.State state = 6;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.State getState();
 
     /**
-     * <code>uint32 id = 13;</code>
+     * <code>uint32 id = 8;</code>
      * @return The id.
      */
     int getId();
+
+    /**
+     * <code>uint32 self_confidence = 15;</code>
+     * @return The selfConfidence.
+     */
+    int getSelfConfidence();
   }
   /**
    * Protobuf type {@code CoopPoint}
@@ -222,28 +222,17 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
       // @@protoc_insertion_point(enum_scope:CoopPoint.State)
     }
 
-    public static final int SELF_CONFIDENCE_FIELD_NUMBER = 10;
-    private int selfConfidence_ = 0;
-    /**
-     * <code>uint32 self_confidence = 10;</code>
-     * @return The selfConfidence.
-     */
-    @java.lang.Override
-    public int getSelfConfidence() {
-      return selfConfidence_;
-    }
-
-    public static final int STATE_FIELD_NUMBER = 14;
+    public static final int STATE_FIELD_NUMBER = 6;
     private int state_ = 0;
     /**
-     * <code>.CoopPoint.State state = 14;</code>
+     * <code>.CoopPoint.State state = 6;</code>
      * @return The enum numeric value on the wire for state.
      */
     @java.lang.Override public int getStateValue() {
       return state_;
     }
     /**
-     * <code>.CoopPoint.State state = 14;</code>
+     * <code>.CoopPoint.State state = 6;</code>
      * @return The state.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.State getState() {
@@ -251,15 +240,26 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
       return result == null ? emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.State.UNRECOGNIZED : result;
     }
 
-    public static final int ID_FIELD_NUMBER = 13;
+    public static final int ID_FIELD_NUMBER = 8;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 13;</code>
+     * <code>uint32 id = 8;</code>
      * @return The id.
      */
     @java.lang.Override
     public int getId() {
       return id_;
+    }
+
+    public static final int SELF_CONFIDENCE_FIELD_NUMBER = 15;
+    private int selfConfidence_ = 0;
+    /**
+     * <code>uint32 self_confidence = 15;</code>
+     * @return The selfConfidence.
+     */
+    @java.lang.Override
+    public int getSelfConfidence() {
+      return selfConfidence_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -276,30 +276,30 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (selfConfidence_ != 0) {
-        output.writeUInt32(10, selfConfidence_);
+      if (state_ != emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.State.State_UNSTARTED.getNumber()) {
+        output.writeEnum(6, state_);
       }
       if (id_ != 0) {
-        output.writeUInt32(13, id_);
+        output.writeUInt32(8, id_);
       }
-      if (state_ != emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.State.State_UNSTARTED.getNumber()) {
-        output.writeEnum(14, state_);
+      if (selfConfidence_ != 0) {
+        output.writeUInt32(15, selfConfidence_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (selfConfidence_ != 0) {
+      if (state_ != emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.State.State_UNSTARTED.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, selfConfidence_);
+          .computeEnumSize(6, state_);
       }
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, id_);
+          .computeUInt32Size(8, id_);
       }
-      if (state_ != emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.State.State_UNSTARTED.getNumber()) {
+      if (selfConfidence_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, state_);
+          .computeUInt32Size(15, selfConfidence_);
       }
       return size;
     }
@@ -325,11 +325,11 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint other = (emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint) obj;
 
-      if (getSelfConfidence()
-          != other.getSelfConfidence()) return false;
       if (state_ != other.state_) return false;
       if (getId()
           != other.getId()) return false;
+      if (getSelfConfidence()
+          != other.getSelfConfidence()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -341,12 +341,12 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SELF_CONFIDENCE_FIELD_NUMBER;
-      hash = (53 * hash) + getSelfConfidence();
       hash = (37 * hash) + STATE_FIELD_NUMBER;
       hash = (53 * hash) + state_;
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + getId();
+      hash = (37 * hash) + SELF_CONFIDENCE_FIELD_NUMBER;
+      hash = (53 * hash) + getSelfConfidence();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -478,9 +478,9 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        selfConfidence_ = 0;
         state_ = 0;
         id_ = 0;
+        selfConfidence_ = 0;
         return this;
       }
 
@@ -515,13 +515,13 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.selfConfidence_ = selfConfidence_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.state_ = state_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.selfConfidence_ = selfConfidence_;
         }
       }
 
@@ -537,14 +537,14 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint other) {
         if (other == emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.getDefaultInstance()) return this;
-        if (other.getSelfConfidence() != 0) {
-          setSelfConfidence(other.getSelfConfidence());
-        }
         if (other.state_ != 0) {
           setStateValue(other.getStateValue());
         }
         if (other.getId() != 0) {
           setId(other.getId());
+        }
+        if (other.getSelfConfidence() != 0) {
+          setSelfConfidence(other.getSelfConfidence());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -570,21 +570,21 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 80: {
-                selfConfidence_ = input.readUInt32();
+              case 48: {
+                state_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 104: {
+              } // case 48
+              case 64: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 104
-              case 112: {
-                state_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 64
+              case 120: {
+                selfConfidence_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -602,59 +602,27 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private int selfConfidence_ ;
-      /**
-       * <code>uint32 self_confidence = 10;</code>
-       * @return The selfConfidence.
-       */
-      @java.lang.Override
-      public int getSelfConfidence() {
-        return selfConfidence_;
-      }
-      /**
-       * <code>uint32 self_confidence = 10;</code>
-       * @param value The selfConfidence to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSelfConfidence(int value) {
-
-        selfConfidence_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 self_confidence = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSelfConfidence() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        selfConfidence_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int state_ = 0;
       /**
-       * <code>.CoopPoint.State state = 14;</code>
+       * <code>.CoopPoint.State state = 6;</code>
        * @return The enum numeric value on the wire for state.
        */
       @java.lang.Override public int getStateValue() {
         return state_;
       }
       /**
-       * <code>.CoopPoint.State state = 14;</code>
+       * <code>.CoopPoint.State state = 6;</code>
        * @param value The enum numeric value on the wire for state to set.
        * @return This builder for chaining.
        */
       public Builder setStateValue(int value) {
         state_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.CoopPoint.State state = 14;</code>
+       * <code>.CoopPoint.State state = 6;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -663,24 +631,24 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
         return result == null ? emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.State.UNRECOGNIZED : result;
       }
       /**
-       * <code>.CoopPoint.State state = 14;</code>
+       * <code>.CoopPoint.State state = 6;</code>
        * @param value The state to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setState(emu.grasscutter.net.proto.CoopPointOuterClass.CoopPoint.State value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         state_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.CoopPoint.State state = 14;</code>
+       * <code>.CoopPoint.State state = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         state_ = 0;
         onChanged();
         return this;
@@ -688,7 +656,7 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
 
       private int id_ ;
       /**
-       * <code>uint32 id = 13;</code>
+       * <code>uint32 id = 8;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -696,24 +664,56 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
         return id_;
       }
       /**
-       * <code>uint32 id = 13;</code>
+       * <code>uint32 id = 8;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
       public Builder setId(int value) {
 
         id_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int selfConfidence_ ;
+      /**
+       * <code>uint32 self_confidence = 15;</code>
+       * @return The selfConfidence.
+       */
+      @java.lang.Override
+      public int getSelfConfidence() {
+        return selfConfidence_;
+      }
+      /**
+       * <code>uint32 self_confidence = 15;</code>
+       * @param value The selfConfidence to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSelfConfidence(int value) {
+
+        selfConfidence_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 id = 13;</code>
+       * <code>uint32 self_confidence = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder clearSelfConfidence() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        id_ = 0;
+        selfConfidence_ = 0;
         onChanged();
         return this;
       }
@@ -783,9 +783,9 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017CoopPoint.proto\"\226\001\n\tCoopPoint\022\027\n\017self_" +
-      "confidence\030\n \001(\r\022\037\n\005state\030\016 \001(\0162\020.CoopPo" +
-      "int.State\022\n\n\002id\030\r \001(\r\"C\n\005State\022\023\n\017State_" +
+      "\n\017CoopPoint.proto\"\226\001\n\tCoopPoint\022\037\n\005state" +
+      "\030\006 \001(\0162\020.CoopPoint.State\022\n\n\002id\030\010 \001(\r\022\027\n\017" +
+      "self_confidence\030\017 \001(\r\"C\n\005State\022\023\n\017State_" +
       "UNSTARTED\020\000\022\021\n\rState_STARTED\020\001\022\022\n\016State_" +
       "FINISHED\020\002B\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
@@ -799,7 +799,7 @@ public final class CoopPointOuterClass extends com.google.protobuf.GeneratedFile
     internal_static_CoopPoint_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CoopPoint_descriptor,
-        new java.lang.String[] { "SelfConfidence", "State", "Id", });
+        new java.lang.String[] { "State", "Id", "SelfConfidence", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

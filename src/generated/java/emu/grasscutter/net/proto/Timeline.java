@@ -31,34 +31,25 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
-     * @return Whether the lCDHNFNNGNA field is set.
+     * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
+     * @return Whether the gEELCCPHNNN field is set.
      */
-    boolean hasLCDHNFNNGNA();
+    boolean hasGEELCCPHNNN();
     /**
-     * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
-     * @return The lCDHNFNNGNA.
+     * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
+     * @return The gEELCCPHNNN.
      */
-    emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC getLCDHNFNNGNA();
+    emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData getGEELCCPHNNN();
     /**
-     * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
+     * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
      */
-    emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder getLCDHNFNNGNAOrBuilder();
+    emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder getGEELCCPHNNNOrBuilder();
 
     /**
-     * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-     * @return Whether the dPANJEBHAKI field is set.
+     * <code>uint32 LLBGDKJNOOP = 2;</code>
+     * @return The lLBGDKJNOOP.
      */
-    boolean hasDPANJEBHAKI();
-    /**
-     * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-     * @return The dPANJEBHAKI.
-     */
-    emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC getDPANJEBHAKI();
-    /**
-     * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-     */
-    emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder getDPANJEBHAKIOrBuilder();
+    int getLLBGDKJNOOP();
 
     /**
      * <code>uint32 version = 3;</code>
@@ -67,10 +58,19 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
     int getVersion();
 
     /**
-     * <code>uint32 OLFKHJJGHHA = 2;</code>
-     * @return The oLFKHJJGHHA.
+     * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+     * @return Whether the eLIDCIMPDOD field is set.
      */
-    int getOLFKHJJGHHA();
+    boolean hasELIDCIMPDOD();
+    /**
+     * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+     * @return The eLIDCIMPDOD.
+     */
+    emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData getELIDCIMPDOD();
+    /**
+     * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+     */
+    emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder getELIDCIMPDODOrBuilder();
   }
   /**
    * Protobuf type {@code _Timeline}
@@ -115,56 +115,41 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int LCDHNFNNGNA_FIELD_NUMBER = 4;
-    private emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC lCDHNFNNGNA_;
+    public static final int GEELCCPHNNN_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData gEELCCPHNNN_;
     /**
-     * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
-     * @return Whether the lCDHNFNNGNA field is set.
+     * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
+     * @return Whether the gEELCCPHNNN field is set.
      */
     @java.lang.Override
-    public boolean hasLCDHNFNNGNA() {
+    public boolean hasGEELCCPHNNN() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
-     * @return The lCDHNFNNGNA.
+     * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
+     * @return The gEELCCPHNNN.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC getLCDHNFNNGNA() {
-      return lCDHNFNNGNA_ == null ? emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance() : lCDHNFNNGNA_;
+    public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData getGEELCCPHNNN() {
+      return gEELCCPHNNN_ == null ? emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance() : gEELCCPHNNN_;
     }
     /**
-     * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
+     * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder getLCDHNFNNGNAOrBuilder() {
-      return lCDHNFNNGNA_ == null ? emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance() : lCDHNFNNGNA_;
+    public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder getGEELCCPHNNNOrBuilder() {
+      return gEELCCPHNNN_ == null ? emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance() : gEELCCPHNNN_;
     }
 
-    public static final int DPANJEBHAKI_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC dPANJEBHAKI_;
+    public static final int LLBGDKJNOOP_FIELD_NUMBER = 2;
+    private int lLBGDKJNOOP_ = 0;
     /**
-     * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-     * @return Whether the dPANJEBHAKI field is set.
+     * <code>uint32 LLBGDKJNOOP = 2;</code>
+     * @return The lLBGDKJNOOP.
      */
     @java.lang.Override
-    public boolean hasDPANJEBHAKI() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-     * @return The dPANJEBHAKI.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC getDPANJEBHAKI() {
-      return dPANJEBHAKI_ == null ? emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance() : dPANJEBHAKI_;
-    }
-    /**
-     * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder getDPANJEBHAKIOrBuilder() {
-      return dPANJEBHAKI_ == null ? emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance() : dPANJEBHAKI_;
+    public int getLLBGDKJNOOP() {
+      return lLBGDKJNOOP_;
     }
 
     public static final int VERSION_FIELD_NUMBER = 3;
@@ -178,15 +163,30 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
       return version_;
     }
 
-    public static final int OLFKHJJGHHA_FIELD_NUMBER = 2;
-    private int oLFKHJJGHHA_ = 0;
+    public static final int ELIDCIMPDOD_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData eLIDCIMPDOD_;
     /**
-     * <code>uint32 OLFKHJJGHHA = 2;</code>
-     * @return The oLFKHJJGHHA.
+     * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+     * @return Whether the eLIDCIMPDOD field is set.
      */
     @java.lang.Override
-    public int getOLFKHJJGHHA() {
-      return oLFKHJJGHHA_;
+    public boolean hasELIDCIMPDOD() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+     * @return The eLIDCIMPDOD.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData getELIDCIMPDOD() {
+      return eLIDCIMPDOD_ == null ? emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance() : eLIDCIMPDOD_;
+    }
+    /**
+     * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder getELIDCIMPDODOrBuilder() {
+      return eLIDCIMPDOD_ == null ? emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance() : eLIDCIMPDOD_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -203,37 +203,37 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(1, getDPANJEBHAKI());
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(1, getGEELCCPHNNN());
       }
-      if (oLFKHJJGHHA_ != 0) {
-        output.writeUInt32(2, oLFKHJJGHHA_);
+      if (lLBGDKJNOOP_ != 0) {
+        output.writeUInt32(2, lLBGDKJNOOP_);
       }
       if (version_ != 0) {
         output.writeUInt32(3, version_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getLCDHNFNNGNA());
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(4, getELIDCIMPDOD());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getDPANJEBHAKI());
+          .computeMessageSize(1, getGEELCCPHNNN());
       }
-      if (oLFKHJJGHHA_ != 0) {
+      if (lLBGDKJNOOP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, oLFKHJJGHHA_);
+          .computeUInt32Size(2, lLBGDKJNOOP_);
       }
       if (version_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, version_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getLCDHNFNNGNA());
+          .computeMessageSize(4, getELIDCIMPDOD());
       }
       return size;
     }
@@ -259,20 +259,20 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.Timeline._Timeline other = (emu.grasscutter.net.proto.Timeline._Timeline) obj;
 
-      if (hasLCDHNFNNGNA() != other.hasLCDHNFNNGNA()) return false;
-      if (hasLCDHNFNNGNA()) {
-        if (!getLCDHNFNNGNA()
-            .equals(other.getLCDHNFNNGNA())) return false;
+      if (hasGEELCCPHNNN() != other.hasGEELCCPHNNN()) return false;
+      if (hasGEELCCPHNNN()) {
+        if (!getGEELCCPHNNN()
+            .equals(other.getGEELCCPHNNN())) return false;
       }
-      if (hasDPANJEBHAKI() != other.hasDPANJEBHAKI()) return false;
-      if (hasDPANJEBHAKI()) {
-        if (!getDPANJEBHAKI()
-            .equals(other.getDPANJEBHAKI())) return false;
-      }
+      if (getLLBGDKJNOOP()
+          != other.getLLBGDKJNOOP()) return false;
       if (getVersion()
           != other.getVersion()) return false;
-      if (getOLFKHJJGHHA()
-          != other.getOLFKHJJGHHA()) return false;
+      if (hasELIDCIMPDOD() != other.hasELIDCIMPDOD()) return false;
+      if (hasELIDCIMPDOD()) {
+        if (!getELIDCIMPDOD()
+            .equals(other.getELIDCIMPDOD())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -284,18 +284,18 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasLCDHNFNNGNA()) {
-        hash = (37 * hash) + LCDHNFNNGNA_FIELD_NUMBER;
-        hash = (53 * hash) + getLCDHNFNNGNA().hashCode();
+      if (hasGEELCCPHNNN()) {
+        hash = (37 * hash) + GEELCCPHNNN_FIELD_NUMBER;
+        hash = (53 * hash) + getGEELCCPHNNN().hashCode();
       }
-      if (hasDPANJEBHAKI()) {
-        hash = (37 * hash) + DPANJEBHAKI_FIELD_NUMBER;
-        hash = (53 * hash) + getDPANJEBHAKI().hashCode();
-      }
+      hash = (37 * hash) + LLBGDKJNOOP_FIELD_NUMBER;
+      hash = (53 * hash) + getLLBGDKJNOOP();
       hash = (37 * hash) + VERSION_FIELD_NUMBER;
       hash = (53 * hash) + getVersion();
-      hash = (37 * hash) + OLFKHJJGHHA_FIELD_NUMBER;
-      hash = (53 * hash) + getOLFKHJJGHHA();
+      if (hasELIDCIMPDOD()) {
+        hash = (37 * hash) + ELIDCIMPDOD_FIELD_NUMBER;
+        hash = (53 * hash) + getELIDCIMPDOD().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -426,26 +426,26 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetLCDHNFNNGNAFieldBuilder();
-          internalGetDPANJEBHAKIFieldBuilder();
+          internalGetGEELCCPHNNNFieldBuilder();
+          internalGetELIDCIMPDODFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        lCDHNFNNGNA_ = null;
-        if (lCDHNFNNGNABuilder_ != null) {
-          lCDHNFNNGNABuilder_.dispose();
-          lCDHNFNNGNABuilder_ = null;
+        gEELCCPHNNN_ = null;
+        if (gEELCCPHNNNBuilder_ != null) {
+          gEELCCPHNNNBuilder_.dispose();
+          gEELCCPHNNNBuilder_ = null;
         }
-        dPANJEBHAKI_ = null;
-        if (dPANJEBHAKIBuilder_ != null) {
-          dPANJEBHAKIBuilder_.dispose();
-          dPANJEBHAKIBuilder_ = null;
-        }
+        lLBGDKJNOOP_ = 0;
         version_ = 0;
-        oLFKHJJGHHA_ = 0;
+        eLIDCIMPDOD_ = null;
+        if (eLIDCIMPDODBuilder_ != null) {
+          eLIDCIMPDODBuilder_.dispose();
+          eLIDCIMPDODBuilder_ = null;
+        }
         return this;
       }
 
@@ -481,22 +481,22 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.lCDHNFNNGNA_ = lCDHNFNNGNABuilder_ == null
-              ? lCDHNFNNGNA_
-              : lCDHNFNNGNABuilder_.build();
+          result.gEELCCPHNNN_ = gEELCCPHNNNBuilder_ == null
+              ? gEELCCPHNNN_
+              : gEELCCPHNNNBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dPANJEBHAKI_ = dPANJEBHAKIBuilder_ == null
-              ? dPANJEBHAKI_
-              : dPANJEBHAKIBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          result.lLBGDKJNOOP_ = lLBGDKJNOOP_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.version_ = version_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.oLFKHJJGHHA_ = oLFKHJJGHHA_;
+          result.eLIDCIMPDOD_ = eLIDCIMPDODBuilder_ == null
+              ? eLIDCIMPDOD_
+              : eLIDCIMPDODBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -513,17 +513,17 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.Timeline._Timeline other) {
         if (other == emu.grasscutter.net.proto.Timeline._Timeline.getDefaultInstance()) return this;
-        if (other.hasLCDHNFNNGNA()) {
-          mergeLCDHNFNNGNA(other.getLCDHNFNNGNA());
+        if (other.hasGEELCCPHNNN()) {
+          mergeGEELCCPHNNN(other.getGEELCCPHNNN());
         }
-        if (other.hasDPANJEBHAKI()) {
-          mergeDPANJEBHAKI(other.getDPANJEBHAKI());
+        if (other.getLLBGDKJNOOP() != 0) {
+          setLLBGDKJNOOP(other.getLLBGDKJNOOP());
         }
         if (other.getVersion() != 0) {
           setVersion(other.getVersion());
         }
-        if (other.getOLFKHJJGHHA() != 0) {
-          setOLFKHJJGHHA(other.getOLFKHJJGHHA());
+        if (other.hasELIDCIMPDOD()) {
+          mergeELIDCIMPDOD(other.getELIDCIMPDOD());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -551,14 +551,14 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
                 break;
               case 10: {
                 input.readMessage(
-                    internalGetDPANJEBHAKIFieldBuilder().getBuilder(),
+                    internalGetGEELCCPHNNNFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 16: {
-                oLFKHJJGHHA_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                lLBGDKJNOOP_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -568,9 +568,9 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
               } // case 24
               case 34: {
                 input.readMessage(
-                    internalGetLCDHNFNNGNAFieldBuilder().getBuilder(),
+                    internalGetELIDCIMPDODFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               default: {
@@ -590,242 +590,155 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC lCDHNFNNGNA_;
+      private emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData gEELCCPHNNN_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder> lCDHNFNNGNABuilder_;
+          emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder> gEELCCPHNNNBuilder_;
       /**
-       * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
-       * @return Whether the lCDHNFNNGNA field is set.
+       * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
+       * @return Whether the gEELCCPHNNN field is set.
        */
-      public boolean hasLCDHNFNNGNA() {
+      public boolean hasGEELCCPHNNN() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
-       * @return The lCDHNFNNGNA.
+       * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
+       * @return The gEELCCPHNNN.
        */
-      public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC getLCDHNFNNGNA() {
-        if (lCDHNFNNGNABuilder_ == null) {
-          return lCDHNFNNGNA_ == null ? emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance() : lCDHNFNNGNA_;
+      public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData getGEELCCPHNNN() {
+        if (gEELCCPHNNNBuilder_ == null) {
+          return gEELCCPHNNN_ == null ? emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance() : gEELCCPHNNN_;
         } else {
-          return lCDHNFNNGNABuilder_.getMessage();
+          return gEELCCPHNNNBuilder_.getMessage();
         }
       }
       /**
-       * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
+       * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
        */
-      public Builder setLCDHNFNNGNA(emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC value) {
-        if (lCDHNFNNGNABuilder_ == null) {
+      public Builder setGEELCCPHNNN(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData value) {
+        if (gEELCCPHNNNBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          lCDHNFNNGNA_ = value;
+          gEELCCPHNNN_ = value;
         } else {
-          lCDHNFNNGNABuilder_.setMessage(value);
+          gEELCCPHNNNBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
+       * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
        */
-      public Builder setLCDHNFNNGNA(
-          emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder builderForValue) {
-        if (lCDHNFNNGNABuilder_ == null) {
-          lCDHNFNNGNA_ = builderForValue.build();
+      public Builder setGEELCCPHNNN(
+          emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder builderForValue) {
+        if (gEELCCPHNNNBuilder_ == null) {
+          gEELCCPHNNN_ = builderForValue.build();
         } else {
-          lCDHNFNNGNABuilder_.setMessage(builderForValue.build());
+          gEELCCPHNNNBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
+       * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
        */
-      public Builder mergeLCDHNFNNGNA(emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC value) {
-        if (lCDHNFNNGNABuilder_ == null) {
+      public Builder mergeGEELCCPHNNN(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData value) {
+        if (gEELCCPHNNNBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            lCDHNFNNGNA_ != null &&
-            lCDHNFNNGNA_ != emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance()) {
-            getLCDHNFNNGNABuilder().mergeFrom(value);
+            gEELCCPHNNN_ != null &&
+            gEELCCPHNNN_ != emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance()) {
+            getGEELCCPHNNNBuilder().mergeFrom(value);
           } else {
-            lCDHNFNNGNA_ = value;
+            gEELCCPHNNN_ = value;
           }
         } else {
-          lCDHNFNNGNABuilder_.mergeFrom(value);
+          gEELCCPHNNNBuilder_.mergeFrom(value);
         }
-        if (lCDHNFNNGNA_ != null) {
+        if (gEELCCPHNNN_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
+       * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
        */
-      public Builder clearLCDHNFNNGNA() {
+      public Builder clearGEELCCPHNNN() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        lCDHNFNNGNA_ = null;
-        if (lCDHNFNNGNABuilder_ != null) {
-          lCDHNFNNGNABuilder_.dispose();
-          lCDHNFNNGNABuilder_ = null;
+        gEELCCPHNNN_ = null;
+        if (gEELCCPHNNNBuilder_ != null) {
+          gEELCCPHNNNBuilder_.dispose();
+          gEELCCPHNNNBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
+       * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
        */
-      public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder getLCDHNFNNGNABuilder() {
+      public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder getGEELCCPHNNNBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetLCDHNFNNGNAFieldBuilder().getBuilder();
+        return internalGetGEELCCPHNNNFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
+       * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
        */
-      public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder getLCDHNFNNGNAOrBuilder() {
-        if (lCDHNFNNGNABuilder_ != null) {
-          return lCDHNFNNGNABuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder getGEELCCPHNNNOrBuilder() {
+        if (gEELCCPHNNNBuilder_ != null) {
+          return gEELCCPHNNNBuilder_.getMessageOrBuilder();
         } else {
-          return lCDHNFNNGNA_ == null ?
-              emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance() : lCDHNFNNGNA_;
+          return gEELCCPHNNN_ == null ?
+              emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance() : gEELCCPHNNN_;
         }
       }
       /**
-       * <code>.DLFMKKOHGGC LCDHNFNNGNA = 4;</code>
+       * <code>.BeyondLocalTimelineData GEELCCPHNNN = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder> 
-          internalGetLCDHNFNNGNAFieldBuilder() {
-        if (lCDHNFNNGNABuilder_ == null) {
-          lCDHNFNNGNABuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder>(
-                  getLCDHNFNNGNA(),
+          emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder> 
+          internalGetGEELCCPHNNNFieldBuilder() {
+        if (gEELCCPHNNNBuilder_ == null) {
+          gEELCCPHNNNBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder>(
+                  getGEELCCPHNNN(),
                   getParentForChildren(),
                   isClean());
-          lCDHNFNNGNA_ = null;
+          gEELCCPHNNN_ = null;
         }
-        return lCDHNFNNGNABuilder_;
+        return gEELCCPHNNNBuilder_;
       }
 
-      private emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC dPANJEBHAKI_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder> dPANJEBHAKIBuilder_;
+      private int lLBGDKJNOOP_ ;
       /**
-       * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-       * @return Whether the dPANJEBHAKI field is set.
+       * <code>uint32 LLBGDKJNOOP = 2;</code>
+       * @return The lLBGDKJNOOP.
        */
-      public boolean hasDPANJEBHAKI() {
-        return ((bitField0_ & 0x00000002) != 0);
+      @java.lang.Override
+      public int getLLBGDKJNOOP() {
+        return lLBGDKJNOOP_;
       }
       /**
-       * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-       * @return The dPANJEBHAKI.
+       * <code>uint32 LLBGDKJNOOP = 2;</code>
+       * @param value The lLBGDKJNOOP to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC getDPANJEBHAKI() {
-        if (dPANJEBHAKIBuilder_ == null) {
-          return dPANJEBHAKI_ == null ? emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance() : dPANJEBHAKI_;
-        } else {
-          return dPANJEBHAKIBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-       */
-      public Builder setDPANJEBHAKI(emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC value) {
-        if (dPANJEBHAKIBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          dPANJEBHAKI_ = value;
-        } else {
-          dPANJEBHAKIBuilder_.setMessage(value);
-        }
+      public Builder setLLBGDKJNOOP(int value) {
+
+        lLBGDKJNOOP_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
+       * <code>uint32 LLBGDKJNOOP = 2;</code>
+       * @return This builder for chaining.
        */
-      public Builder setDPANJEBHAKI(
-          emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder builderForValue) {
-        if (dPANJEBHAKIBuilder_ == null) {
-          dPANJEBHAKI_ = builderForValue.build();
-        } else {
-          dPANJEBHAKIBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-       */
-      public Builder mergeDPANJEBHAKI(emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC value) {
-        if (dPANJEBHAKIBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            dPANJEBHAKI_ != null &&
-            dPANJEBHAKI_ != emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance()) {
-            getDPANJEBHAKIBuilder().mergeFrom(value);
-          } else {
-            dPANJEBHAKI_ = value;
-          }
-        } else {
-          dPANJEBHAKIBuilder_.mergeFrom(value);
-        }
-        if (dPANJEBHAKI_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-       */
-      public Builder clearDPANJEBHAKI() {
+      public Builder clearLLBGDKJNOOP() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        dPANJEBHAKI_ = null;
-        if (dPANJEBHAKIBuilder_ != null) {
-          dPANJEBHAKIBuilder_.dispose();
-          dPANJEBHAKIBuilder_ = null;
-        }
+        lLBGDKJNOOP_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-       */
-      public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder getDPANJEBHAKIBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetDPANJEBHAKIFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-       */
-      public emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder getDPANJEBHAKIOrBuilder() {
-        if (dPANJEBHAKIBuilder_ != null) {
-          return dPANJEBHAKIBuilder_.getMessageOrBuilder();
-        } else {
-          return dPANJEBHAKI_ == null ?
-              emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.getDefaultInstance() : dPANJEBHAKI_;
-        }
-      }
-      /**
-       * <code>.DLFMKKOHGGC DPANJEBHAKI = 1;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder> 
-          internalGetDPANJEBHAKIFieldBuilder() {
-        if (dPANJEBHAKIBuilder_ == null) {
-          dPANJEBHAKIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGC.Builder, emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.DLFMKKOHGGCOrBuilder>(
-                  getDPANJEBHAKI(),
-                  getParentForChildren(),
-                  isClean());
-          dPANJEBHAKI_ = null;
-        }
-        return dPANJEBHAKIBuilder_;
       }
 
       private int version_ ;
@@ -860,36 +773,123 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private int oLFKHJJGHHA_ ;
+      private emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData eLIDCIMPDOD_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder> eLIDCIMPDODBuilder_;
       /**
-       * <code>uint32 OLFKHJJGHHA = 2;</code>
-       * @return The oLFKHJJGHHA.
+       * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+       * @return Whether the eLIDCIMPDOD field is set.
        */
-      @java.lang.Override
-      public int getOLFKHJJGHHA() {
-        return oLFKHJJGHHA_;
+      public boolean hasELIDCIMPDOD() {
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>uint32 OLFKHJJGHHA = 2;</code>
-       * @param value The oLFKHJJGHHA to set.
-       * @return This builder for chaining.
+       * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+       * @return The eLIDCIMPDOD.
        */
-      public Builder setOLFKHJJGHHA(int value) {
-
-        oLFKHJJGHHA_ = value;
+      public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData getELIDCIMPDOD() {
+        if (eLIDCIMPDODBuilder_ == null) {
+          return eLIDCIMPDOD_ == null ? emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance() : eLIDCIMPDOD_;
+        } else {
+          return eLIDCIMPDODBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+       */
+      public Builder setELIDCIMPDOD(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData value) {
+        if (eLIDCIMPDODBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          eLIDCIMPDOD_ = value;
+        } else {
+          eLIDCIMPDODBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OLFKHJJGHHA = 2;</code>
-       * @return This builder for chaining.
+       * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
        */
-      public Builder clearOLFKHJJGHHA() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        oLFKHJJGHHA_ = 0;
+      public Builder setELIDCIMPDOD(
+          emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder builderForValue) {
+        if (eLIDCIMPDODBuilder_ == null) {
+          eLIDCIMPDOD_ = builderForValue.build();
+        } else {
+          eLIDCIMPDODBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+       */
+      public Builder mergeELIDCIMPDOD(emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData value) {
+        if (eLIDCIMPDODBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            eLIDCIMPDOD_ != null &&
+            eLIDCIMPDOD_ != emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance()) {
+            getELIDCIMPDODBuilder().mergeFrom(value);
+          } else {
+            eLIDCIMPDOD_ = value;
+          }
+        } else {
+          eLIDCIMPDODBuilder_.mergeFrom(value);
+        }
+        if (eLIDCIMPDOD_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+       */
+      public Builder clearELIDCIMPDOD() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        eLIDCIMPDOD_ = null;
+        if (eLIDCIMPDODBuilder_ != null) {
+          eLIDCIMPDODBuilder_.dispose();
+          eLIDCIMPDODBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder getELIDCIMPDODBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetELIDCIMPDODFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder getELIDCIMPDODOrBuilder() {
+        if (eLIDCIMPDODBuilder_ != null) {
+          return eLIDCIMPDODBuilder_.getMessageOrBuilder();
+        } else {
+          return eLIDCIMPDOD_ == null ?
+              emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.getDefaultInstance() : eLIDCIMPDOD_;
+        }
+      }
+      /**
+       * <code>.BeyondLocalTimelineData ELIDCIMPDOD = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder> 
+          internalGetELIDCIMPDODFieldBuilder() {
+        if (eLIDCIMPDODBuilder_ == null) {
+          eLIDCIMPDODBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineData.Builder, emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.BeyondLocalTimelineDataOrBuilder>(
+                  getELIDCIMPDOD(),
+                  getParentForChildren(),
+                  isClean());
+          eLIDCIMPDOD_ = null;
+        }
+        return eLIDCIMPDODBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_Timeline)
@@ -957,25 +957,26 @@ public final class Timeline extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017_Timeline.proto\032\021DLFMKKOHGGC.proto\"w\n\t" +
-      "_Timeline\022!\n\013LCDHNFNNGNA\030\004 \001(\0132\014.DLFMKKO" +
-      "HGGC\022!\n\013DPANJEBHAKI\030\001 \001(\0132\014.DLFMKKOHGGC\022" +
-      "\017\n\007version\030\003 \001(\r\022\023\n\013OLFKHJJGHHA\030\002 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\017_Timeline.proto\032\035BeyondLocalTimelineDa" +
+      "ta.proto\"\217\001\n\t_Timeline\022-\n\013GEELCCPHNNN\030\001 " +
+      "\001(\0132\030.BeyondLocalTimelineData\022\023\n\013LLBGDKJ" +
+      "NOOP\030\002 \001(\r\022\017\n\007version\030\003 \001(\r\022-\n\013ELIDCIMPD" +
+      "OD\030\004 \001(\0132\030.BeyondLocalTimelineDataB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.getDescriptor(),
         });
     internal_static__Timeline_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__Timeline_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__Timeline_descriptor,
-        new java.lang.String[] { "LCDHNFNNGNA", "DPANJEBHAKI", "Version", "OLFKHJJGHHA", });
+        new java.lang.String[] { "GEELCCPHNNN", "LLBGDKJNOOP", "Version", "ELIDCIMPDOD", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.DLFMKKOHGGCOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondLocalTimelineDataOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -31,6 +31,12 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 id = 1;</code>
+     * @return The id.
+     */
+    int getId();
+
+    /**
      * <code>.Vector pos = 2;</code>
      * @return Whether the pos field is set.
      */
@@ -46,22 +52,16 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
 
     /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    int getOpenTime();
+
+    /**
      * <code>bool is_finished = 4;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
-
-    /**
-     * <code>uint32 total_progress = 6;</code>
-     * @return The totalProgress.
-     */
-    int getTotalProgress();
-
-    /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
-     */
-    int getId();
 
     /**
      * <code>uint32 cur_progress = 5;</code>
@@ -70,10 +70,10 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
     int getCurProgress();
 
     /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
+     * <code>uint32 total_progress = 6;</code>
+     * @return The totalProgress.
      */
-    int getOpenTime();
+    int getTotalProgress();
   }
   /**
    * Protobuf type {@code WinterCampStageInfo}
@@ -118,6 +118,17 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
+    /**
+     * <code>uint32 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public int getId() {
+      return id_;
+    }
+
     public static final int POS_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
@@ -144,6 +155,17 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
+    public static final int OPEN_TIME_FIELD_NUMBER = 3;
+    private int openTime_ = 0;
+    /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    @java.lang.Override
+    public int getOpenTime() {
+      return openTime_;
+    }
+
     public static final int IS_FINISHED_FIELD_NUMBER = 4;
     private boolean isFinished_ = false;
     /**
@@ -153,28 +175,6 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public boolean getIsFinished() {
       return isFinished_;
-    }
-
-    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 6;
-    private int totalProgress_ = 0;
-    /**
-     * <code>uint32 total_progress = 6;</code>
-     * @return The totalProgress.
-     */
-    @java.lang.Override
-    public int getTotalProgress() {
-      return totalProgress_;
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
-    /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public int getId() {
-      return id_;
     }
 
     public static final int CUR_PROGRESS_FIELD_NUMBER = 5;
@@ -188,15 +188,15 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
       return curProgress_;
     }
 
-    public static final int OPEN_TIME_FIELD_NUMBER = 3;
-    private int openTime_ = 0;
+    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 6;
+    private int totalProgress_ = 0;
     /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
+     * <code>uint32 total_progress = 6;</code>
+     * @return The totalProgress.
      */
     @java.lang.Override
-    public int getOpenTime() {
-      return openTime_;
+    public int getTotalProgress() {
+      return totalProgress_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -283,21 +283,21 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo other = (emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo) obj;
 
+      if (getId()
+          != other.getId()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (getIsFinished()
-          != other.getIsFinished()) return false;
-      if (getTotalProgress()
-          != other.getTotalProgress()) return false;
-      if (getId()
-          != other.getId()) return false;
-      if (getCurProgress()
-          != other.getCurProgress()) return false;
       if (getOpenTime()
           != other.getOpenTime()) return false;
+      if (getIsFinished()
+          != other.getIsFinished()) return false;
+      if (getCurProgress()
+          != other.getCurProgress()) return false;
+      if (getTotalProgress()
+          != other.getTotalProgress()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -309,21 +309,21 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinished());
-      hash = (37 * hash) + TOTAL_PROGRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalProgress();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
       hash = (37 * hash) + CUR_PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getCurProgress();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
+      hash = (37 * hash) + TOTAL_PROGRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalProgress();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -461,16 +461,16 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        id_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        isFinished_ = false;
-        totalProgress_ = 0;
-        id_ = 0;
-        curProgress_ = 0;
         openTime_ = 0;
+        isFinished_ = false;
+        curProgress_ = 0;
+        totalProgress_ = 0;
         return this;
       }
 
@@ -504,27 +504,27 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
 
       private void buildPartial0(emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.id_ = id_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isFinished_ = isFinished_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.totalProgress_ = totalProgress_;
+          result.openTime_ = openTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.id_ = id_;
+          result.isFinished_ = isFinished_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.curProgress_ = curProgress_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.openTime_ = openTime_;
+          result.totalProgress_ = totalProgress_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -541,23 +541,23 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo other) {
         if (other == emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance()) return this;
+        if (other.getId() != 0) {
+          setId(other.getId());
+        }
         if (other.hasPos()) {
           mergePos(other.getPos());
+        }
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
         }
         if (other.getIsFinished() != false) {
           setIsFinished(other.getIsFinished());
         }
-        if (other.getTotalProgress() != 0) {
-          setTotalProgress(other.getTotalProgress());
-        }
-        if (other.getId() != 0) {
-          setId(other.getId());
-        }
         if (other.getCurProgress() != 0) {
           setCurProgress(other.getCurProgress());
         }
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
+        if (other.getTotalProgress() != 0) {
+          setTotalProgress(other.getTotalProgress());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -585,24 +585,24 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
                 break;
               case 8: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 isFinished_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
@@ -612,7 +612,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
               } // case 40
               case 48: {
                 totalProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               default: {
@@ -632,6 +632,38 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
+      private int id_ ;
+      /**
+       * <code>uint32 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
+      }
+      /**
+       * <code>uint32 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
@@ -640,7 +672,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.Vector pos = 2;</code>
@@ -663,7 +695,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -677,7 +709,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -686,7 +718,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -697,7 +729,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -706,7 +738,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
        * <code>.Vector pos = 2;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -719,7 +751,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
        * <code>.Vector pos = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -751,6 +783,38 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
         return posBuilder_;
       }
 
+      private int openTime_ ;
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return The openTime.
+       */
+      @java.lang.Override
+      public int getOpenTime() {
+        return openTime_;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @param value The openTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOpenTime(int value) {
+
+        openTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOpenTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        openTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private boolean isFinished_ ;
       /**
        * <code>bool is_finished = 4;</code>
@@ -768,7 +832,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
       public Builder setIsFinished(boolean value) {
 
         isFinished_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -777,72 +841,8 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isFinished_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int totalProgress_ ;
-      /**
-       * <code>uint32 total_progress = 6;</code>
-       * @return The totalProgress.
-       */
-      @java.lang.Override
-      public int getTotalProgress() {
-        return totalProgress_;
-      }
-      /**
-       * <code>uint32 total_progress = 6;</code>
-       * @param value The totalProgress to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalProgress(int value) {
-
-        totalProgress_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 total_progress = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalProgress() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        totalProgress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int id_ ;
-      /**
-       * <code>uint32 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <code>uint32 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        id_ = 0;
+        isFinished_ = false;
         onChanged();
         return this;
       }
@@ -879,34 +879,34 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private int openTime_ ;
+      private int totalProgress_ ;
       /**
-       * <code>uint32 open_time = 3;</code>
-       * @return The openTime.
+       * <code>uint32 total_progress = 6;</code>
+       * @return The totalProgress.
        */
       @java.lang.Override
-      public int getOpenTime() {
-        return openTime_;
+      public int getTotalProgress() {
+        return totalProgress_;
       }
       /**
-       * <code>uint32 open_time = 3;</code>
-       * @param value The openTime to set.
+       * <code>uint32 total_progress = 6;</code>
+       * @param value The totalProgress to set.
        * @return This builder for chaining.
        */
-      public Builder setOpenTime(int value) {
+      public Builder setTotalProgress(int value) {
 
-        openTime_ = value;
+        totalProgress_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 open_time = 3;</code>
+       * <code>uint32 total_progress = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOpenTime() {
+      public Builder clearTotalProgress() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        openTime_ = 0;
+        totalProgress_ = 0;
         onChanged();
         return this;
       }
@@ -977,10 +977,10 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031WinterCampStageInfo.proto\032\014Vector.prot" +
-      "o\"\215\001\n\023WinterCampStageInfo\022\024\n\003pos\030\002 \001(\0132\007" +
-      ".Vector\022\023\n\013is_finished\030\004 \001(\010\022\026\n\016total_pr" +
-      "ogress\030\006 \001(\r\022\n\n\002id\030\001 \001(\r\022\024\n\014cur_progress" +
-      "\030\005 \001(\r\022\021\n\topen_time\030\003 \001(\rB\033\n\031emu.grasscu" +
+      "o\"\215\001\n\023WinterCampStageInfo\022\n\n\002id\030\001 \001(\r\022\024\n" +
+      "\003pos\030\002 \001(\0132\007.Vector\022\021\n\topen_time\030\003 \001(\r\022\023" +
+      "\n\013is_finished\030\004 \001(\010\022\024\n\014cur_progress\030\005 \001(" +
+      "\r\022\026\n\016total_progress\030\006 \001(\rB\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -993,7 +993,7 @@ public final class WinterCampStageInfoOuterClass extends com.google.protobuf.Gen
     internal_static_WinterCampStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WinterCampStageInfo_descriptor,
-        new java.lang.String[] { "Pos", "IsFinished", "TotalProgress", "Id", "CurProgress", "OpenTime", });
+        new java.lang.String[] { "Id", "Pos", "OpenTime", "IsFinished", "CurProgress", "TotalProgress", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

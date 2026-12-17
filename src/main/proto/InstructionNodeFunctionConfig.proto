@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InstructionNodeAudioFunctionConfig.proto";
+import "InstructionNodeFunctionKind.proto";
+
+message InstructionNodeFunctionConfig {
+  repeated InstructionNodeFunctionKind NPOJNCLMPGO = 2;
+  repeated InstructionNodeAudioFunctionConfig KNEMIKFNFDC = 3;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25124
+message EvtCostStaminaNotify {
+  float cost_stamina = 4;
+  uint32 skill_id = 13;
+}

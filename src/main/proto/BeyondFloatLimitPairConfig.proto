@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondFloatLimitPairConfig {
+  float min_value = 1;
+  float max_value = 2;
+}

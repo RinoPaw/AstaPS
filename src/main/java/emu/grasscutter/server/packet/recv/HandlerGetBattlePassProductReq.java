@@ -1,19 +1,7 @@
-/*
- * Decompiled with CFR 0.152.
- *
- * Could not load the following classes:
- *  emu.grasscutter.Grasscutter
- *  emu.grasscutter.net.packet.BasePacket
- *  emu.grasscutter.net.packet.Opcodes
- *  emu.grasscutter.net.packet.PacketHandler
- *  emu.grasscutter.net.proto.GetBattlePassProductReq
- *  emu.grasscutter.server.game.GameSession
- *  emu.grasscutter.server.packet.send.PacketGetBattlePassProductRsp
- */
 package emu.grasscutter.server.packet.recv;
 
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.net.packet.BasePacket;
+import emu.grasscutter.game.battlepass.BattlePassCompatHelper;
 import emu.grasscutter.net.packet.Opcodes;
 import emu.grasscutter.net.packet.PacketHandler;
 import emu.grasscutter.net.packet.PacketOpcodes;
@@ -49,6 +37,7 @@ public class HandlerGetBattlePassProductReq extends PacketHandler {
                             productId
                         });
         gameSession.send(
-                (BasePacket) new PacketGetBattlePassProductRsp(productId, string, n, 6700));
+                new PacketGetBattlePassProductRsp(
+                        productId, string, n, BattlePassCompatHelper.BEYOND_SCHEDULE_ID));
     }
 }

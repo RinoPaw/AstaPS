@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondAssetGuid.proto";
+import "BeyondUiVector2Config.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondUiStyleStateConfig {
+  BeyondAssetGuid GKFKPLLLMHH = 1;
+  BeyondUiVector2Config position_offset = 2;
+  BeyondUiVector2Config size_delta = 3;
+  BeyondUiVector2Config local_scale = 4;
+  BeyondVector3Config local_rotation = 5;
+}

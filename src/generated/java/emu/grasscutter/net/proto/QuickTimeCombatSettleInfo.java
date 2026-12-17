@@ -31,27 +31,33 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @return A list containing the kKBGBCAOLAP.
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
      */
-    java.util.List<java.lang.Integer> getKKBGBCAOLAPList();
-    /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @return The count of kKBGBCAOLAP.
-     */
-    int getKKBGBCAOLAPCount();
-    /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @param index The index of the element to return.
-     * @return The kKBGBCAOLAP at the given index.
-     */
-    int getKKBGBCAOLAP(int index);
+    int getStageId();
 
     /**
      * <code>uint32 difficulty = 2;</code>
      * @return The difficulty.
      */
     int getDifficulty();
+
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @return A list containing the pFBHFINDFKL.
+     */
+    java.util.List<java.lang.Integer> getPFBHFINDFKLList();
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @return The count of pFBHFINDFKL.
+     */
+    int getPFBHFINDFKLCount();
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @param index The index of the element to return.
+     * @return The pFBHFINDFKL at the given index.
+     */
+    int getPFBHFINDFKL(int index);
 
     /**
      * <code>uint32 total_score = 4;</code>
@@ -64,12 +70,6 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
   }
   /**
    * Protobuf type {@code _QuickTimeCombatSettleInfo}
@@ -93,7 +93,7 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       super(builder);
     }
     private _QuickTimeCombatSettleInfo() {
-      kKBGBCAOLAP_ = emptyIntList();
+      pFBHFINDFKL_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,35 +114,16 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.QuickTimeCombatSettleInfo._QuickTimeCombatSettleInfo.class, emu.grasscutter.net.proto.QuickTimeCombatSettleInfo._QuickTimeCombatSettleInfo.Builder.class);
     }
 
-    public static final int KKBGBCAOLAP_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kKBGBCAOLAP_ =
-        emptyIntList();
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
     /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @return A list containing the kKBGBCAOLAP.
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getKKBGBCAOLAPList() {
-      return kKBGBCAOLAP_;
+    public int getStageId() {
+      return stageId_;
     }
-    /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @return The count of kKBGBCAOLAP.
-     */
-    public int getKKBGBCAOLAPCount() {
-      return kKBGBCAOLAP_.size();
-    }
-    /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @param index The index of the element to return.
-     * @return The kKBGBCAOLAP at the given index.
-     */
-    public int getKKBGBCAOLAP(int index) {
-      return kKBGBCAOLAP_.getInt(index);
-    }
-    private int kKBGBCAOLAPMemoizedSerializedSize = -1;
 
     public static final int DIFFICULTY_FIELD_NUMBER = 2;
     private int difficulty_ = 0;
@@ -154,6 +135,36 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
     public int getDifficulty() {
       return difficulty_;
     }
+
+    public static final int PFBHFINDFKL_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList pFBHFINDFKL_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @return A list containing the pFBHFINDFKL.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getPFBHFINDFKLList() {
+      return pFBHFINDFKL_;
+    }
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @return The count of pFBHFINDFKL.
+     */
+    public int getPFBHFINDFKLCount() {
+      return pFBHFINDFKL_.size();
+    }
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @param index The index of the element to return.
+     * @return The pFBHFINDFKL at the given index.
+     */
+    public int getPFBHFINDFKL(int index) {
+      return pFBHFINDFKL_.getInt(index);
+    }
+    private int pFBHFINDFKLMemoizedSerializedSize = -1;
 
     public static final int TOTAL_SCORE_FIELD_NUMBER = 4;
     private int totalScore_ = 0;
@@ -177,17 +188,6 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       return isNewRecord_;
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -209,12 +209,12 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       if (difficulty_ != 0) {
         output.writeUInt32(2, difficulty_);
       }
-      if (getKKBGBCAOLAPList().size() > 0) {
+      if (getPFBHFINDFKLList().size() > 0) {
         output.writeUInt32NoTag(26);
-        output.writeUInt32NoTag(kKBGBCAOLAPMemoizedSerializedSize);
+        output.writeUInt32NoTag(pFBHFINDFKLMemoizedSerializedSize);
       }
-      for (int i = 0; i < kKBGBCAOLAP_.size(); i++) {
-        output.writeUInt32NoTag(kKBGBCAOLAP_.getInt(i));
+      for (int i = 0; i < pFBHFINDFKL_.size(); i++) {
+        output.writeUInt32NoTag(pFBHFINDFKL_.getInt(i));
       }
       if (totalScore_ != 0) {
         output.writeUInt32(4, totalScore_);
@@ -236,17 +236,17 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < kKBGBCAOLAP_.size(); i++) {
+        for (int i = 0; i < pFBHFINDFKL_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(kKBGBCAOLAP_.getInt(i));
+            .computeUInt32SizeNoTag(pFBHFINDFKL_.getInt(i));
         }
         size += dataSize;
-        if (!getKKBGBCAOLAPList().isEmpty()) {
+        if (!getPFBHFINDFKLList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        kKBGBCAOLAPMemoizedSerializedSize = dataSize;
+        pFBHFINDFKLMemoizedSerializedSize = dataSize;
       }
       if (totalScore_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -280,16 +280,16 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.QuickTimeCombatSettleInfo._QuickTimeCombatSettleInfo other = (emu.grasscutter.net.proto.QuickTimeCombatSettleInfo._QuickTimeCombatSettleInfo) obj;
 
-      if (!getKKBGBCAOLAPList()
-          .equals(other.getKKBGBCAOLAPList())) return false;
+      if (getStageId()
+          != other.getStageId()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
+      if (!getPFBHFINDFKLList()
+          .equals(other.getPFBHFINDFKLList())) return false;
       if (getTotalScore()
           != other.getTotalScore()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
-      if (getStageId()
-          != other.getStageId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -301,19 +301,19 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getKKBGBCAOLAPCount() > 0) {
-        hash = (37 * hash) + KKBGBCAOLAP_FIELD_NUMBER;
-        hash = (53 * hash) + getKKBGBCAOLAPList().hashCode();
-      }
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
+      if (getPFBHFINDFKLCount() > 0) {
+        hash = (37 * hash) + PFBHFINDFKL_FIELD_NUMBER;
+        hash = (53 * hash) + getPFBHFINDFKLList().hashCode();
+      }
       hash = (37 * hash) + TOTAL_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getTotalScore();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -445,11 +445,11 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kKBGBCAOLAP_ = emptyIntList();
+        stageId_ = 0;
         difficulty_ = 0;
+        pFBHFINDFKL_ = emptyIntList();
         totalScore_ = 0;
         isNewRecord_ = false;
-        stageId_ = 0;
         return this;
       }
 
@@ -484,20 +484,20 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.QuickTimeCombatSettleInfo._QuickTimeCombatSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          kKBGBCAOLAP_.makeImmutable();
-          result.kKBGBCAOLAP_ = kKBGBCAOLAP_;
+          result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.difficulty_ = difficulty_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.totalScore_ = totalScore_;
+          pFBHFINDFKL_.makeImmutable();
+          result.pFBHFINDFKL_ = pFBHFINDFKL_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+          result.totalScore_ = totalScore_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.stageId_ = stageId_;
+          result.isNewRecord_ = isNewRecord_;
         }
       }
 
@@ -513,28 +513,28 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QuickTimeCombatSettleInfo._QuickTimeCombatSettleInfo other) {
         if (other == emu.grasscutter.net.proto.QuickTimeCombatSettleInfo._QuickTimeCombatSettleInfo.getDefaultInstance()) return this;
-        if (!other.kKBGBCAOLAP_.isEmpty()) {
-          if (kKBGBCAOLAP_.isEmpty()) {
-            kKBGBCAOLAP_ = other.kKBGBCAOLAP_;
-            kKBGBCAOLAP_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureKKBGBCAOLAPIsMutable();
-            kKBGBCAOLAP_.addAll(other.kKBGBCAOLAP_);
-          }
-          onChanged();
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
         }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
+        }
+        if (!other.pFBHFINDFKL_.isEmpty()) {
+          if (pFBHFINDFKL_.isEmpty()) {
+            pFBHFINDFKL_ = other.pFBHFINDFKL_;
+            pFBHFINDFKL_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensurePFBHFINDFKLIsMutable();
+            pFBHFINDFKL_.addAll(other.pFBHFINDFKL_);
+          }
+          onChanged();
         }
         if (other.getTotalScore() != 0) {
           setTotalScore(other.getTotalScore());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
-        }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -562,7 +562,7 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -572,28 +572,28 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
               } // case 16
               case 24: {
                 int v = input.readUInt32();
-                ensureKKBGBCAOLAPIsMutable();
-                kKBGBCAOLAP_.addInt(v);
+                ensurePFBHFINDFKLIsMutable();
+                pFBHFINDFKL_.addInt(v);
                 break;
               } // case 24
               case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureKKBGBCAOLAPIsMutable();
+                ensurePFBHFINDFKLIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  kKBGBCAOLAP_.addInt(input.readUInt32());
+                  pFBHFINDFKL_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
               } // case 26
               case 32: {
                 totalScore_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -613,86 +613,34 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList kKBGBCAOLAP_ = emptyIntList();
-      private void ensureKKBGBCAOLAPIsMutable() {
-        if (!kKBGBCAOLAP_.isModifiable()) {
-          kKBGBCAOLAP_ = makeMutableCopy(kKBGBCAOLAP_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int stageId_ ;
       /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @return A list containing the kKBGBCAOLAP.
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
        */
-      public java.util.List<java.lang.Integer>
-          getKKBGBCAOLAPList() {
-        kKBGBCAOLAP_.makeImmutable();
-        return kKBGBCAOLAP_;
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
       }
       /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @return The count of kKBGBCAOLAP.
-       */
-      public int getKKBGBCAOLAPCount() {
-        return kKBGBCAOLAP_.size();
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @param index The index of the element to return.
-       * @return The kKBGBCAOLAP at the given index.
-       */
-      public int getKKBGBCAOLAP(int index) {
-        return kKBGBCAOLAP_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The kKBGBCAOLAP to set.
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
        * @return This builder for chaining.
        */
-      public Builder setKKBGBCAOLAP(
-          int index, int value) {
+      public Builder setStageId(int value) {
 
-        ensureKKBGBCAOLAPIsMutable();
-        kKBGBCAOLAP_.setInt(index, value);
+        stageId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @param value The kKBGBCAOLAP to add.
+       * <code>uint32 stage_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addKKBGBCAOLAP(int value) {
-
-        ensureKKBGBCAOLAPIsMutable();
-        kKBGBCAOLAP_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @param values The kKBGBCAOLAP to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllKKBGBCAOLAP(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureKKBGBCAOLAPIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, kKBGBCAOLAP_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKKBGBCAOLAP() {
-        kKBGBCAOLAP_ = emptyIntList();
+      public Builder clearStageId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
         onChanged();
         return this;
       }
@@ -729,6 +677,90 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
         return this;
       }
 
+      private com.google.protobuf.Internal.IntList pFBHFINDFKL_ = emptyIntList();
+      private void ensurePFBHFINDFKLIsMutable() {
+        if (!pFBHFINDFKL_.isModifiable()) {
+          pFBHFINDFKL_ = makeMutableCopy(pFBHFINDFKL_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @return A list containing the pFBHFINDFKL.
+       */
+      public java.util.List<java.lang.Integer>
+          getPFBHFINDFKLList() {
+        pFBHFINDFKL_.makeImmutable();
+        return pFBHFINDFKL_;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @return The count of pFBHFINDFKL.
+       */
+      public int getPFBHFINDFKLCount() {
+        return pFBHFINDFKL_.size();
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @param index The index of the element to return.
+       * @return The pFBHFINDFKL at the given index.
+       */
+      public int getPFBHFINDFKL(int index) {
+        return pFBHFINDFKL_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The pFBHFINDFKL to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPFBHFINDFKL(
+          int index, int value) {
+
+        ensurePFBHFINDFKLIsMutable();
+        pFBHFINDFKL_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @param value The pFBHFINDFKL to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPFBHFINDFKL(int value) {
+
+        ensurePFBHFINDFKLIsMutable();
+        pFBHFINDFKL_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @param values The pFBHFINDFKL to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPFBHFINDFKL(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensurePFBHFINDFKLIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, pFBHFINDFKL_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPFBHFINDFKL() {
+        pFBHFINDFKL_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+
       private int totalScore_ ;
       /**
        * <code>uint32 total_score = 4;</code>
@@ -746,7 +778,7 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       public Builder setTotalScore(int value) {
 
         totalScore_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -755,7 +787,7 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearTotalScore() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         totalScore_ = 0;
         onChanged();
         return this;
@@ -778,7 +810,7 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -787,40 +819,8 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        stageId_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -891,10 +891,10 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n _QuickTimeCombatSettleInfo.proto\"\203\001\n\032_" +
-      "QuickTimeCombatSettleInfo\022\023\n\013KKBGBCAOLAP" +
-      "\030\003 \003(\r\022\022\n\ndifficulty\030\002 \001(\r\022\023\n\013total_scor" +
-      "e\030\004 \001(\r\022\025\n\ris_new_record\030\005 \001(\010\022\020\n\010stage_" +
-      "id\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "QuickTimeCombatSettleInfo\022\020\n\010stage_id\030\001 " +
+      "\001(\r\022\022\n\ndifficulty\030\002 \001(\r\022\023\n\013PFBHFINDFKL\030\003" +
+      " \003(\r\022\023\n\013total_score\030\004 \001(\r\022\025\n\ris_new_reco" +
+      "rd\030\005 \001(\010B\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -906,7 +906,7 @@ public final class QuickTimeCombatSettleInfo extends com.google.protobuf.Generat
     internal_static__QuickTimeCombatSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__QuickTimeCombatSettleInfo_descriptor,
-        new java.lang.String[] { "KKBGBCAOLAP", "Difficulty", "TotalScore", "IsNewRecord", "StageId", });
+        new java.lang.String[] { "StageId", "Difficulty", "PFBHFINDFKL", "TotalScore", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

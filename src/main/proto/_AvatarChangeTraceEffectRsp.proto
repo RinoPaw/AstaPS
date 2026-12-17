@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 5144
 message _AvatarChangeTraceEffectRsp {
-  int32 retcode = 15;
-  uint32 _trace_effect_id = 14;
-  uint64 avatar_guid = 10;
+  uint64 avatar_guid = 3;
+  uint32 _trace_effect_id = 7;
+  int32 retcode = 10;
 }

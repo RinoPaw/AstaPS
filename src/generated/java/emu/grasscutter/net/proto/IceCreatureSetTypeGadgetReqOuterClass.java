@@ -31,29 +31,33 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 gadget_id = 3;</code>
+     * <code>uint32 gadget_id = 5;</code>
      * @return The gadgetId.
      */
     int getGadgetId();
 
     /**
-     * <code>uint32 type = 9;</code>
-     * @return The type.
-     */
-    int getType();
-
-    /**
-     * <code>.IceCreatureAutoReplace auto_replace = 5;</code>
+     * <code>.IceCreatureAutoReplace auto_replace = 6;</code>
      * @return The enum numeric value on the wire for autoReplace.
      */
     int getAutoReplaceValue();
     /**
-     * <code>.IceCreatureAutoReplace auto_replace = 5;</code>
+     * <code>.IceCreatureAutoReplace auto_replace = 6;</code>
      * @return The autoReplace.
      */
-    emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace getAutoReplace();
+    emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace getAutoReplace();
+
+    /**
+     * <code>uint32 type = 10;</code>
+     * @return The type.
+     */
+    int getType();
   }
   /**
+   * <pre>
+   * CmdId: 29930
+   * </pre>
+   *
    * Protobuf type {@code IceCreatureSetTypeGadgetReq}
    */
   public static final class IceCreatureSetTypeGadgetReq extends
@@ -96,10 +100,10 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
               emu.grasscutter.net.proto.IceCreatureSetTypeGadgetReqOuterClass.IceCreatureSetTypeGadgetReq.class, emu.grasscutter.net.proto.IceCreatureSetTypeGadgetReqOuterClass.IceCreatureSetTypeGadgetReq.Builder.class);
     }
 
-    public static final int GADGET_ID_FIELD_NUMBER = 3;
+    public static final int GADGET_ID_FIELD_NUMBER = 5;
     private int gadgetId_ = 0;
     /**
-     * <code>uint32 gadget_id = 3;</code>
+     * <code>uint32 gadget_id = 5;</code>
      * @return The gadgetId.
      */
     @java.lang.Override
@@ -107,33 +111,33 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
       return gadgetId_;
     }
 
-    public static final int TYPE_FIELD_NUMBER = 9;
-    private int type_ = 0;
-    /**
-     * <code>uint32 type = 9;</code>
-     * @return The type.
-     */
-    @java.lang.Override
-    public int getType() {
-      return type_;
-    }
-
-    public static final int AUTO_REPLACE_FIELD_NUMBER = 5;
+    public static final int AUTO_REPLACE_FIELD_NUMBER = 6;
     private int autoReplace_ = 0;
     /**
-     * <code>.IceCreatureAutoReplace auto_replace = 5;</code>
+     * <code>.IceCreatureAutoReplace auto_replace = 6;</code>
      * @return The enum numeric value on the wire for autoReplace.
      */
     @java.lang.Override public int getAutoReplaceValue() {
       return autoReplace_;
     }
     /**
-     * <code>.IceCreatureAutoReplace auto_replace = 5;</code>
+     * <code>.IceCreatureAutoReplace auto_replace = 6;</code>
      * @return The autoReplace.
      */
-    @java.lang.Override public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace getAutoReplace() {
-      emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace result = emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.forNumber(autoReplace_);
-      return result == null ? emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.UNRECOGNIZED : result;
+    @java.lang.Override public emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace getAutoReplace() {
+      emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace result = emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace.forNumber(autoReplace_);
+      return result == null ? emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace.UNRECOGNIZED : result;
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 10;
+    private int type_ = 0;
+    /**
+     * <code>uint32 type = 10;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public int getType() {
+      return type_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -151,13 +155,13 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (gadgetId_ != 0) {
-        output.writeUInt32(3, gadgetId_);
+        output.writeUInt32(5, gadgetId_);
       }
-      if (autoReplace_ != emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.ICE_CREATURE_AUTO_REPLACE_NONE.getNumber()) {
-        output.writeEnum(5, autoReplace_);
+      if (autoReplace_ != emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace.ICE_CREATURE_AUTO_REPLACE_NONE.getNumber()) {
+        output.writeEnum(6, autoReplace_);
       }
       if (type_ != 0) {
-        output.writeUInt32(9, type_);
+        output.writeUInt32(10, type_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -165,15 +169,15 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
       int size = 0;
       if (gadgetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, gadgetId_);
+          .computeUInt32Size(5, gadgetId_);
       }
-      if (autoReplace_ != emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.ICE_CREATURE_AUTO_REPLACE_NONE.getNumber()) {
+      if (autoReplace_ != emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace.ICE_CREATURE_AUTO_REPLACE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, autoReplace_);
+          .computeEnumSize(6, autoReplace_);
       }
       if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, type_);
+          .computeUInt32Size(10, type_);
       }
       return size;
     }
@@ -201,9 +205,9 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
 
       if (getGadgetId()
           != other.getGadgetId()) return false;
+      if (autoReplace_ != other.autoReplace_) return false;
       if (getType()
           != other.getType()) return false;
-      if (autoReplace_ != other.autoReplace_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -217,10 +221,10 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGadgetId();
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getType();
       hash = (37 * hash) + AUTO_REPLACE_FIELD_NUMBER;
       hash = (53 * hash) + autoReplace_;
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -319,6 +323,10 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29930
+     * </pre>
+     *
      * Protobuf type {@code IceCreatureSetTypeGadgetReq}
      */
     public static final class Builder extends
@@ -353,8 +361,8 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
         super.clear();
         bitField0_ = 0;
         gadgetId_ = 0;
-        type_ = 0;
         autoReplace_ = 0;
+        type_ = 0;
         return this;
       }
 
@@ -392,10 +400,10 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
           result.gadgetId_ = gadgetId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.type_ = type_;
+          result.autoReplace_ = autoReplace_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.autoReplace_ = autoReplace_;
+          result.type_ = type_;
         }
       }
 
@@ -414,11 +422,11 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
         if (other.getGadgetId() != 0) {
           setGadgetId(other.getGadgetId());
         }
-        if (other.getType() != 0) {
-          setType(other.getType());
-        }
         if (other.autoReplace_ != 0) {
           setAutoReplaceValue(other.getAutoReplaceValue());
+        }
+        if (other.getType() != 0) {
+          setType(other.getType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -444,21 +452,21 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 40: {
                 gadgetId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 40: {
-                autoReplace_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
               } // case 40
-              case 72: {
-                type_ = input.readUInt32();
+              case 48: {
+                autoReplace_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
+              } // case 48
+              case 80: {
+                type_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -478,7 +486,7 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
 
       private int gadgetId_ ;
       /**
-       * <code>uint32 gadget_id = 3;</code>
+       * <code>uint32 gadget_id = 5;</code>
        * @return The gadgetId.
        */
       @java.lang.Override
@@ -486,7 +494,7 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
         return gadgetId_;
       }
       /**
-       * <code>uint32 gadget_id = 3;</code>
+       * <code>uint32 gadget_id = 5;</code>
        * @param value The gadgetId to set.
        * @return This builder for chaining.
        */
@@ -498,7 +506,7 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 gadget_id = 3;</code>
+       * <code>uint32 gadget_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetId() {
@@ -508,9 +516,61 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
         return this;
       }
 
+      private int autoReplace_ = 0;
+      /**
+       * <code>.IceCreatureAutoReplace auto_replace = 6;</code>
+       * @return The enum numeric value on the wire for autoReplace.
+       */
+      @java.lang.Override public int getAutoReplaceValue() {
+        return autoReplace_;
+      }
+      /**
+       * <code>.IceCreatureAutoReplace auto_replace = 6;</code>
+       * @param value The enum numeric value on the wire for autoReplace to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAutoReplaceValue(int value) {
+        autoReplace_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IceCreatureAutoReplace auto_replace = 6;</code>
+       * @return The autoReplace.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace getAutoReplace() {
+        emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace result = emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace.forNumber(autoReplace_);
+        return result == null ? emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.IceCreatureAutoReplace auto_replace = 6;</code>
+       * @param value The autoReplace to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setAutoReplace(emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.IceCreatureAutoReplace value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        autoReplace_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IceCreatureAutoReplace auto_replace = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAutoReplace() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        autoReplace_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int type_ ;
       /**
-       * <code>uint32 type = 9;</code>
+       * <code>uint32 type = 10;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -518,76 +578,24 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
         return type_;
       }
       /**
-       * <code>uint32 type = 9;</code>
+       * <code>uint32 type = 10;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
       public Builder setType(int value) {
 
         type_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 type = 9;</code>
+       * <code>uint32 type = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        type_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int autoReplace_ = 0;
-      /**
-       * <code>.IceCreatureAutoReplace auto_replace = 5;</code>
-       * @return The enum numeric value on the wire for autoReplace.
-       */
-      @java.lang.Override public int getAutoReplaceValue() {
-        return autoReplace_;
-      }
-      /**
-       * <code>.IceCreatureAutoReplace auto_replace = 5;</code>
-       * @param value The enum numeric value on the wire for autoReplace to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAutoReplaceValue(int value) {
-        autoReplace_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IceCreatureAutoReplace auto_replace = 5;</code>
-       * @return The autoReplace.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace getAutoReplace() {
-        emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace result = emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.forNumber(autoReplace_);
-        return result == null ? emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.IceCreatureAutoReplace auto_replace = 5;</code>
-       * @param value The autoReplace to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setAutoReplace(emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureAutoReplace value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
-        autoReplace_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.IceCreatureAutoReplace auto_replace = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAutoReplace() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        autoReplace_ = 0;
+        type_ = 0;
         onChanged();
         return this;
       }
@@ -657,26 +665,26 @@ public final class IceCreatureSetTypeGadgetReqOuterClass extends com.google.prot
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!IceCreatureSetTypeGadgetReq.proto\032\033Ice" +
-      "CreatureDataNotify.proto\"m\n\033IceCreatureS" +
-      "etTypeGadgetReq\022\021\n\tgadget_id\030\003 \001(\r\022\014\n\004ty" +
-      "pe\030\t \001(\r\022-\n\014auto_replace\030\005 \001(\0162\027.IceCrea" +
-      "tureAutoReplaceB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n!IceCreatureSetTypeGadgetReq.proto\032\034Ice" +
+      "CreatureAutoReplace.proto\"m\n\033IceCreature" +
+      "SetTypeGadgetReq\022\021\n\tgadget_id\030\005 \001(\r\022-\n\014a" +
+      "uto_replace\030\006 \001(\0162\027.IceCreatureAutoRepla" +
+      "ce\022\014\n\004type\030\n \001(\rB\033\n\031emu.grasscutter.net." +
+      "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.getDescriptor(),
         });
     internal_static_IceCreatureSetTypeGadgetReq_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_IceCreatureSetTypeGadgetReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IceCreatureSetTypeGadgetReq_descriptor,
-        new java.lang.String[] { "GadgetId", "Type", "AutoReplace", });
+        new java.lang.String[] { "GadgetId", "AutoReplace", "Type", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.IceCreatureAutoReplaceOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -31,16 +31,16 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 JNFCLADDNJC = 20000;</code>
-     * @return The jNFCLADDNJC.
+     * <code>uint32 PFCDKHHKCGL = 1;</code>
+     * @return The pFCDKHHKCGL.
      */
-    int getJNFCLADDNJC();
+    int getPFCDKHHKCGL();
 
     /**
-     * <code>uint32 FOCNOCHNIAO = 20001;</code>
-     * @return The fOCNOCHNIAO.
+     * <code>uint32 FDJEALHKHID = 2;</code>
+     * @return The fDJEALHKHID.
      */
-    int getFOCNOCHNIAO();
+    int getFDJEALHKHID();
   }
   /**
    * Protobuf type {@code _SpecificGameserver}
@@ -84,26 +84,26 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
               emu.grasscutter.net.proto.SpecificGameserver._SpecificGameserver.class, emu.grasscutter.net.proto.SpecificGameserver._SpecificGameserver.Builder.class);
     }
 
-    public static final int JNFCLADDNJC_FIELD_NUMBER = 20000;
-    private int jNFCLADDNJC_ = 0;
+    public static final int PFCDKHHKCGL_FIELD_NUMBER = 1;
+    private int pFCDKHHKCGL_ = 0;
     /**
-     * <code>uint32 JNFCLADDNJC = 20000;</code>
-     * @return The jNFCLADDNJC.
+     * <code>uint32 PFCDKHHKCGL = 1;</code>
+     * @return The pFCDKHHKCGL.
      */
     @java.lang.Override
-    public int getJNFCLADDNJC() {
-      return jNFCLADDNJC_;
+    public int getPFCDKHHKCGL() {
+      return pFCDKHHKCGL_;
     }
 
-    public static final int FOCNOCHNIAO_FIELD_NUMBER = 20001;
-    private int fOCNOCHNIAO_ = 0;
+    public static final int FDJEALHKHID_FIELD_NUMBER = 2;
+    private int fDJEALHKHID_ = 0;
     /**
-     * <code>uint32 FOCNOCHNIAO = 20001;</code>
-     * @return The fOCNOCHNIAO.
+     * <code>uint32 FDJEALHKHID = 2;</code>
+     * @return The fDJEALHKHID.
      */
     @java.lang.Override
-    public int getFOCNOCHNIAO() {
-      return fOCNOCHNIAO_;
+    public int getFDJEALHKHID() {
+      return fDJEALHKHID_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (jNFCLADDNJC_ != 0) {
-        output.writeUInt32(20000, jNFCLADDNJC_);
+      if (pFCDKHHKCGL_ != 0) {
+        output.writeUInt32(1, pFCDKHHKCGL_);
       }
-      if (fOCNOCHNIAO_ != 0) {
-        output.writeUInt32(20001, fOCNOCHNIAO_);
+      if (fDJEALHKHID_ != 0) {
+        output.writeUInt32(2, fDJEALHKHID_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (jNFCLADDNJC_ != 0) {
+      if (pFCDKHHKCGL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, jNFCLADDNJC_);
+          .computeUInt32Size(1, pFCDKHHKCGL_);
       }
-      if (fOCNOCHNIAO_ != 0) {
+      if (fDJEALHKHID_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, fOCNOCHNIAO_);
+          .computeUInt32Size(2, fDJEALHKHID_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
       }
       emu.grasscutter.net.proto.SpecificGameserver._SpecificGameserver other = (emu.grasscutter.net.proto.SpecificGameserver._SpecificGameserver) obj;
 
-      if (getJNFCLADDNJC()
-          != other.getJNFCLADDNJC()) return false;
-      if (getFOCNOCHNIAO()
-          != other.getFOCNOCHNIAO()) return false;
+      if (getPFCDKHHKCGL()
+          != other.getPFCDKHHKCGL()) return false;
+      if (getFDJEALHKHID()
+          != other.getFDJEALHKHID()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + JNFCLADDNJC_FIELD_NUMBER;
-      hash = (53 * hash) + getJNFCLADDNJC();
-      hash = (37 * hash) + FOCNOCHNIAO_FIELD_NUMBER;
-      hash = (53 * hash) + getFOCNOCHNIAO();
+      hash = (37 * hash) + PFCDKHHKCGL_FIELD_NUMBER;
+      hash = (53 * hash) + getPFCDKHHKCGL();
+      hash = (37 * hash) + FDJEALHKHID_FIELD_NUMBER;
+      hash = (53 * hash) + getFDJEALHKHID();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        jNFCLADDNJC_ = 0;
-        fOCNOCHNIAO_ = 0;
+        pFCDKHHKCGL_ = 0;
+        fDJEALHKHID_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
       private void buildPartial0(emu.grasscutter.net.proto.SpecificGameserver._SpecificGameserver result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.jNFCLADDNJC_ = jNFCLADDNJC_;
+          result.pFCDKHHKCGL_ = pFCDKHHKCGL_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.fOCNOCHNIAO_ = fOCNOCHNIAO_;
+          result.fDJEALHKHID_ = fDJEALHKHID_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SpecificGameserver._SpecificGameserver other) {
         if (other == emu.grasscutter.net.proto.SpecificGameserver._SpecificGameserver.getDefaultInstance()) return this;
-        if (other.getJNFCLADDNJC() != 0) {
-          setJNFCLADDNJC(other.getJNFCLADDNJC());
+        if (other.getPFCDKHHKCGL() != 0) {
+          setPFCDKHHKCGL(other.getPFCDKHHKCGL());
         }
-        if (other.getFOCNOCHNIAO() != 0) {
-          setFOCNOCHNIAO(other.getFOCNOCHNIAO());
+        if (other.getFDJEALHKHID() != 0) {
+          setFDJEALHKHID(other.getFDJEALHKHID());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +397,16 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                jNFCLADDNJC_ = input.readUInt32();
+              case 8: {
+                pFCDKHHKCGL_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                fOCNOCHNIAO_ = input.readUInt32();
+              } // case 8
+              case 16: {
+                fDJEALHKHID_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,66 +424,66 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
-      private int jNFCLADDNJC_ ;
+      private int pFCDKHHKCGL_ ;
       /**
-       * <code>uint32 JNFCLADDNJC = 20000;</code>
-       * @return The jNFCLADDNJC.
+       * <code>uint32 PFCDKHHKCGL = 1;</code>
+       * @return The pFCDKHHKCGL.
        */
       @java.lang.Override
-      public int getJNFCLADDNJC() {
-        return jNFCLADDNJC_;
+      public int getPFCDKHHKCGL() {
+        return pFCDKHHKCGL_;
       }
       /**
-       * <code>uint32 JNFCLADDNJC = 20000;</code>
-       * @param value The jNFCLADDNJC to set.
+       * <code>uint32 PFCDKHHKCGL = 1;</code>
+       * @param value The pFCDKHHKCGL to set.
        * @return This builder for chaining.
        */
-      public Builder setJNFCLADDNJC(int value) {
+      public Builder setPFCDKHHKCGL(int value) {
 
-        jNFCLADDNJC_ = value;
+        pFCDKHHKCGL_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JNFCLADDNJC = 20000;</code>
+       * <code>uint32 PFCDKHHKCGL = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJNFCLADDNJC() {
+      public Builder clearPFCDKHHKCGL() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        jNFCLADDNJC_ = 0;
+        pFCDKHHKCGL_ = 0;
         onChanged();
         return this;
       }
 
-      private int fOCNOCHNIAO_ ;
+      private int fDJEALHKHID_ ;
       /**
-       * <code>uint32 FOCNOCHNIAO = 20001;</code>
-       * @return The fOCNOCHNIAO.
+       * <code>uint32 FDJEALHKHID = 2;</code>
+       * @return The fDJEALHKHID.
        */
       @java.lang.Override
-      public int getFOCNOCHNIAO() {
-        return fOCNOCHNIAO_;
+      public int getFDJEALHKHID() {
+        return fDJEALHKHID_;
       }
       /**
-       * <code>uint32 FOCNOCHNIAO = 20001;</code>
-       * @param value The fOCNOCHNIAO to set.
+       * <code>uint32 FDJEALHKHID = 2;</code>
+       * @param value The fDJEALHKHID to set.
        * @return This builder for chaining.
        */
-      public Builder setFOCNOCHNIAO(int value) {
+      public Builder setFDJEALHKHID(int value) {
 
-        fOCNOCHNIAO_ = value;
+        fDJEALHKHID_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FOCNOCHNIAO = 20001;</code>
+       * <code>uint32 FDJEALHKHID = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFOCNOCHNIAO() {
+      public Builder clearFDJEALHKHID() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        fOCNOCHNIAO_ = 0;
+        fDJEALHKHID_ = 0;
         onChanged();
         return this;
       }
@@ -553,10 +553,10 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\031_SpecificGameserver.proto\"C\n\023_Specific" +
-      "Gameserver\022\025\n\013JNFCLADDNJC\030\240\234\001 \001(\r\022\025\n\013FOC" +
-      "NOCHNIAO\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\031_SpecificGameserver.proto\"?\n\023_Specific" +
+      "Gameserver\022\023\n\013PFCDKHHKCGL\030\001 \001(\r\022\023\n\013FDJEA" +
+      "LHKHID\030\002 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -567,7 +567,7 @@ public final class SpecificGameserver extends com.google.protobuf.GeneratedFile 
     internal_static__SpecificGameserver_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SpecificGameserver_descriptor,
-        new java.lang.String[] { "JNFCLADDNJC", "FOCNOCHNIAO", });
+        new java.lang.String[] { "PFCDKHHKCGL", "FDJEALHKHID", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

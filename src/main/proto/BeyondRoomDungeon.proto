@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondRoomDungeon {
+  BeyondRoomDungeon_BEYOND_ROOM_DUNGEON_IDLE = 0;
+  BeyondRoomDungeon_BEYOND_ROOM_DUNGEON_DOWNLOAD_COMPLETE = 1;
+  BeyondRoomDungeon_BEYOND_ROOM_DUNGEON_UNPUBLISHED = 2;
+}

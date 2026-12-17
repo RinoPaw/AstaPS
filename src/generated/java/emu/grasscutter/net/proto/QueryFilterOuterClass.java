@@ -31,13 +31,13 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 area_mask = 9;</code>
+     * <code>int32 area_mask = 5;</code>
      * @return The areaMask.
      */
     int getAreaMask();
 
     /**
-     * <code>int32 type_id = 8;</code>
+     * <code>int32 type_id = 6;</code>
      * @return The typeId.
      */
     int getTypeId();
@@ -84,10 +84,10 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.class, emu.grasscutter.net.proto.QueryFilterOuterClass.QueryFilter.Builder.class);
     }
 
-    public static final int AREA_MASK_FIELD_NUMBER = 9;
+    public static final int AREA_MASK_FIELD_NUMBER = 5;
     private int areaMask_ = 0;
     /**
-     * <code>int32 area_mask = 9;</code>
+     * <code>int32 area_mask = 5;</code>
      * @return The areaMask.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
       return areaMask_;
     }
 
-    public static final int TYPE_ID_FIELD_NUMBER = 8;
+    public static final int TYPE_ID_FIELD_NUMBER = 6;
     private int typeId_ = 0;
     /**
-     * <code>int32 type_id = 8;</code>
+     * <code>int32 type_id = 6;</code>
      * @return The typeId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (typeId_ != 0) {
-        output.writeInt32(8, typeId_);
-      }
       if (areaMask_ != 0) {
-        output.writeInt32(9, areaMask_);
+        output.writeInt32(5, areaMask_);
+      }
+      if (typeId_ != 0) {
+        output.writeInt32(6, typeId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (typeId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, typeId_);
-      }
       if (areaMask_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, areaMask_);
+          .computeInt32Size(5, areaMask_);
+      }
+      if (typeId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, typeId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 64: {
-                typeId_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
-              case 72: {
+              case 40: {
                 areaMask_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
+              } // case 40
+              case 48: {
+                typeId_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
 
       private int areaMask_ ;
       /**
-       * <code>int32 area_mask = 9;</code>
+       * <code>int32 area_mask = 5;</code>
        * @return The areaMask.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
         return areaMask_;
       }
       /**
-       * <code>int32 area_mask = 9;</code>
+       * <code>int32 area_mask = 5;</code>
        * @param value The areaMask to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 area_mask = 9;</code>
+       * <code>int32 area_mask = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAreaMask() {
@@ -458,7 +458,7 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
 
       private int typeId_ ;
       /**
-       * <code>int32 type_id = 8;</code>
+       * <code>int32 type_id = 6;</code>
        * @return The typeId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
         return typeId_;
       }
       /**
-       * <code>int32 type_id = 8;</code>
+       * <code>int32 type_id = 6;</code>
        * @param value The typeId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>int32 type_id = 8;</code>
+       * <code>int32 type_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearTypeId() {
@@ -554,7 +554,7 @@ public final class QueryFilterOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021QueryFilter.proto\"1\n\013QueryFilter\022\021\n\tar" +
-      "ea_mask\030\t \001(\005\022\017\n\007type_id\030\010 \001(\005B\033\n\031emu.gr" +
+      "ea_mask\030\005 \001(\005\022\017\n\007type_id\030\006 \001(\005B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

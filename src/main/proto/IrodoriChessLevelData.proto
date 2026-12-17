@@ -5,8 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "IrodoriChessMapData.proto";
 
 message IrodoriChessLevelData {
-  IrodoriChessMapData KHMINPCFODJ = 20000;
-  IrodoriChessMapData DEOIKMODAPM = 20001;
   uint32 open_time = 1;
+  IrodoriChessMapData OGOILKFMAGJ = 2;
+  IrodoriChessMapData MCLHCHAMNPM = 3;
   uint32 level_id = 4;
 }

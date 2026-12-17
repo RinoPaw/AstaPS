@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AnecdoteInfo.proto";
+
+// CmdId: 23010
+message _AnecdoteInfoUpdateNotify {
+  repeated _AnecdoteInfo _anecdote_info_list = 4;
+}

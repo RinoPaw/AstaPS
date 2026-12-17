@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+// CmdId: 4390
+message _SetWidgetSettingRsp {
+  int32 retcode = 7;
+  repeated Uint32Pair _widget_setting_list = 13;
+}

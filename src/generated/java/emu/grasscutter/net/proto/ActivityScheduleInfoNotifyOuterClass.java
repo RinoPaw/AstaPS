@@ -31,36 +31,40 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> 
         getActivityScheduleListList();
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo getActivityScheduleList(int index);
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     int getActivityScheduleListCount();
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfoOrBuilder> 
         getActivityScheduleListOrBuilderList();
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfoOrBuilder getActivityScheduleListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 remain_fly_sea_lamp_num = 5;</code>
+     * <code>uint32 remain_fly_sea_lamp_num = 10;</code>
      * @return The remainFlySeaLampNum.
      */
     int getRemainFlySeaLampNum();
   }
   /**
+   * <pre>
+   * CmdId: 23215
+   * </pre>
+   *
    * Protobuf type {@code ActivityScheduleInfoNotify}
    */
   public static final class ActivityScheduleInfoNotify extends
@@ -103,18 +107,18 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
               emu.grasscutter.net.proto.ActivityScheduleInfoNotifyOuterClass.ActivityScheduleInfoNotify.class, emu.grasscutter.net.proto.ActivityScheduleInfoNotifyOuterClass.ActivityScheduleInfoNotify.Builder.class);
     }
 
-    public static final int ACTIVITY_SCHEDULE_LIST_FIELD_NUMBER = 4;
+    public static final int ACTIVITY_SCHEDULE_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> activityScheduleList_;
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> getActivityScheduleListList() {
       return activityScheduleList_;
     }
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfoOrBuilder> 
@@ -122,21 +126,21 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
       return activityScheduleList_;
     }
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     @java.lang.Override
     public int getActivityScheduleListCount() {
       return activityScheduleList_.size();
     }
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo getActivityScheduleList(int index) {
       return activityScheduleList_.get(index);
     }
     /**
-     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+     * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfoOrBuilder getActivityScheduleListOrBuilder(
@@ -144,10 +148,10 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
       return activityScheduleList_.get(index);
     }
 
-    public static final int REMAIN_FLY_SEA_LAMP_NUM_FIELD_NUMBER = 5;
+    public static final int REMAIN_FLY_SEA_LAMP_NUM_FIELD_NUMBER = 10;
     private int remainFlySeaLampNum_ = 0;
     /**
-     * <code>uint32 remain_fly_sea_lamp_num = 5;</code>
+     * <code>uint32 remain_fly_sea_lamp_num = 10;</code>
      * @return The remainFlySeaLampNum.
      */
     @java.lang.Override
@@ -170,10 +174,10 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < activityScheduleList_.size(); i++) {
-        output.writeMessage(4, activityScheduleList_.get(i));
+        output.writeMessage(7, activityScheduleList_.get(i));
       }
       if (remainFlySeaLampNum_ != 0) {
-        output.writeUInt32(5, remainFlySeaLampNum_);
+        output.writeUInt32(10, remainFlySeaLampNum_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,7 +194,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
           }
       if (remainFlySeaLampNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, remainFlySeaLampNum_);
+          .computeUInt32Size(10, remainFlySeaLampNum_);
       }
       return size;
     }
@@ -335,6 +339,10 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23215
+     * </pre>
+     *
      * Protobuf type {@code ActivityScheduleInfoNotify}
      */
     public static final class Builder extends
@@ -492,7 +500,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 58: {
                 emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.parser(),
@@ -504,12 +512,12 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
                   activityScheduleListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
-              case 40: {
+              } // case 58
+              case 80: {
                 remainFlySeaLampNum_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +548,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
           emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo, emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder, emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfoOrBuilder> activityScheduleListBuilder_;
 
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> getActivityScheduleListList() {
         if (activityScheduleListBuilder_ == null) {
@@ -550,7 +558,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public int getActivityScheduleListCount() {
         if (activityScheduleListBuilder_ == null) {
@@ -560,7 +568,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo getActivityScheduleList(int index) {
         if (activityScheduleListBuilder_ == null) {
@@ -570,7 +578,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public Builder setActivityScheduleList(
           int index, emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo value) {
@@ -585,7 +593,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public Builder setActivityScheduleList(
           int index, emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder builderForValue) {
@@ -599,7 +607,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public Builder addActivityScheduleList(emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo value) {
         if (activityScheduleListBuilder_ == null) {
@@ -613,7 +621,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public Builder addActivityScheduleList(
           int index, emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo value) {
@@ -628,7 +636,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public Builder addActivityScheduleList(
           emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder builderForValue) {
@@ -642,7 +650,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public Builder addActivityScheduleList(
           int index, emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder builderForValue) {
@@ -656,7 +664,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public Builder addAllActivityScheduleList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo> values) {
@@ -671,7 +679,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public Builder clearActivityScheduleList() {
         if (activityScheduleListBuilder_ == null) {
@@ -684,7 +692,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public Builder removeActivityScheduleList(int index) {
         if (activityScheduleListBuilder_ == null) {
@@ -697,14 +705,14 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder getActivityScheduleListBuilder(
           int index) {
         return internalGetActivityScheduleListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfoOrBuilder getActivityScheduleListOrBuilder(
           int index) {
@@ -714,7 +722,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfoOrBuilder> 
            getActivityScheduleListOrBuilderList() {
@@ -725,14 +733,14 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder addActivityScheduleListBuilder() {
         return internalGetActivityScheduleListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder addActivityScheduleListBuilder(
           int index) {
@@ -740,7 +748,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
             index, emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 4;</code>
+       * <code>repeated .ActivityScheduleInfo activity_schedule_list = 7;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityScheduleInfoOuterClass.ActivityScheduleInfo.Builder> 
            getActivityScheduleListBuilderList() {
@@ -763,7 +771,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
 
       private int remainFlySeaLampNum_ ;
       /**
-       * <code>uint32 remain_fly_sea_lamp_num = 5;</code>
+       * <code>uint32 remain_fly_sea_lamp_num = 10;</code>
        * @return The remainFlySeaLampNum.
        */
       @java.lang.Override
@@ -771,7 +779,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return remainFlySeaLampNum_;
       }
       /**
-       * <code>uint32 remain_fly_sea_lamp_num = 5;</code>
+       * <code>uint32 remain_fly_sea_lamp_num = 10;</code>
        * @param value The remainFlySeaLampNum to set.
        * @return This builder for chaining.
        */
@@ -783,7 +791,7 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 remain_fly_sea_lamp_num = 5;</code>
+       * <code>uint32 remain_fly_sea_lamp_num = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearRemainFlySeaLampNum() {
@@ -860,9 +868,9 @@ public final class ActivityScheduleInfoNotifyOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n ActivityScheduleInfoNotify.proto\032\032Acti" +
       "vityScheduleInfo.proto\"t\n\032ActivitySchedu" +
-      "leInfoNotify\0225\n\026activity_schedule_list\030\004" +
+      "leInfoNotify\0225\n\026activity_schedule_list\030\007" +
       " \003(\0132\025.ActivityScheduleInfo\022\037\n\027remain_fl" +
-      "y_sea_lamp_num\030\005 \001(\rB\033\n\031emu.grasscutter." +
+      "y_sea_lamp_num\030\n \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

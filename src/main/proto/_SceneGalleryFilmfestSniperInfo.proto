@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _SceneGalleryFilmfestSniperInfo {
+  uint32 BOGELENIBEO = 1;
+  uint32 DCMMILPPDOF = 2;
+  bool BEFCFFKNBHE = 3;
+  uint32 kill_monster_num = 4;
+  uint32 MDJHJEBIJHO = 5;
+  float KIOENIMKFJM = 6;
+}

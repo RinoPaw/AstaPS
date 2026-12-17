@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnvironmentWeatherType.proto";
+import "BeyondLocalClientFogWeatherConfigData.proto";
+
+message BeyondLocalClientEnvironmentWeatherConfigData {
+  uint32 weather_id = 1;
+  string weather_name = 2;
+  BeyondEnvironmentWeatherType weather_type = 3;
+  bool is_switch_by_time = 4;
+  oneof detail {
+    BeyondLocalClientFogWeatherConfigData fog_config = 51;
+  }
+}

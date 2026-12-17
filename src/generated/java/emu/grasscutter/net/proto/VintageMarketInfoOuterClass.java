@@ -31,45 +31,10 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     * <code>bool HIOHKBAPEHL = 1;</code>
+     * @return The hIOHKBAPEHL.
      */
-    java.util.List<emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo> 
-        getOpenStoreListList();
-    /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
-     */
-    emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo getOpenStoreList(int index);
-    /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
-     */
-    int getOpenStoreListCount();
-    /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfoOrBuilder> 
-        getOpenStoreListOrBuilderList();
-    /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
-     */
-    emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfoOrBuilder getOpenStoreListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-     * @return A list containing the pHKDBBBLAEE.
-     */
-    java.util.List<java.lang.Integer> getPHKDBBBLAEEList();
-    /**
-     * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-     * @return The count of pHKDBBBLAEE.
-     */
-    int getPHKDBBBLAEECount();
-    /**
-     * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The pHKDBBBLAEE at the given index.
-     */
-    int getPHKDBBBLAEE(int index);
+    boolean getHIOHKBAPEHL();
 
     /**
      * <code>.VintageMarketDealInfo deal_info = 2;</code>
@@ -87,72 +52,10 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
     emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfoOrBuilder getDealInfoOrBuilder();
 
     /**
-     * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-     * @return A list containing the ePNGDFELGLH.
+     * <code>bool HICLCMCJNHH = 3;</code>
+     * @return The hICLCMCJNHH.
      */
-    java.util.List<java.lang.Integer> getEPNGDFELGLHList();
-    /**
-     * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-     * @return The count of ePNGDFELGLH.
-     */
-    int getEPNGDFELGLHCount();
-    /**
-     * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The ePNGDFELGLH at the given index.
-     */
-    int getEPNGDFELGLH(int index);
-
-    /**
-     * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-     * @return A list containing the aMOAMHMFPJE.
-     */
-    java.util.List<java.lang.Integer> getAMOAMHMFPJEList();
-    /**
-     * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-     * @return The count of aMOAMHMFPJE.
-     */
-    int getAMOAMHMFPJECount();
-    /**
-     * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-     * @param index The index of the element to return.
-     * @return The aMOAMHMFPJE at the given index.
-     */
-    int getAMOAMHMFPJE(int index);
-
-    /**
-     * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-     * @return A list containing the fIEEOEHEEHP.
-     */
-    java.util.List<java.lang.Integer> getFIEEOEHEEHPList();
-    /**
-     * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-     * @return The count of fIEEOEHEEHP.
-     */
-    int getFIEEOEHEEHPCount();
-    /**
-     * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-     * @param index The index of the element to return.
-     * @return The fIEEOEHEEHP at the given index.
-     */
-    int getFIEEOEHEEHP(int index);
-
-    /**
-     * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-     * @return A list containing the iCAGNFOEFIB.
-     */
-    java.util.List<java.lang.Integer> getICAGNFOEFIBList();
-    /**
-     * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-     * @return The count of iCAGNFOEFIB.
-     */
-    int getICAGNFOEFIBCount();
-    /**
-     * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-     * @param index The index of the element to return.
-     * @return The iCAGNFOEFIB at the given index.
-     */
-    int getICAGNFOEFIB(int index);
+    boolean getHICLCMCJNHH();
 
     /**
      * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
@@ -187,88 +90,185 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
         int key);
 
     /**
-     * <code>uint32 HJJABBNNCIA = 20005;</code>
-     * @return The hJJABBNNCIA.
+     * <code>bool CFFECBKCBFM = 5;</code>
+     * @return The cFFECBKCBFM.
      */
-    int getHJJABBNNCIA();
+    boolean getCFFECBKCBFM();
 
     /**
-     * <code>bool CJJINCMINEC = 20006;</code>
-     * @return The cJJINCMINEC.
+     * <code>uint32 CDBKIGJIJJA = 6;</code>
+     * @return The cDBKIGJIJJA.
      */
-    boolean getCJJINCMINEC();
+    int getCDBKIGJIJJA();
 
     /**
-     * <code>bool LCBHLDGCDOJ = 20007;</code>
-     * @return The lCBHLDGCDOJ.
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
      */
-    boolean getLCBHLDGCDOJ();
+    java.util.List<emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo> 
+        getOpenStoreListList();
+    /**
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     */
+    emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo getOpenStoreList(int index);
+    /**
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     */
+    int getOpenStoreListCount();
+    /**
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfoOrBuilder> 
+        getOpenStoreListOrBuilderList();
+    /**
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     */
+    emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfoOrBuilder getOpenStoreListOrBuilder(
+        int index);
 
     /**
-     * <code>bool JLDIGMDFJFL = 20008;</code>
-     * @return The jLDIGMDFJFL.
+     * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+     * @return A list containing the pACEKHJMGPD.
      */
-    boolean getJLDIGMDFJFL();
+    java.util.List<java.lang.Integer> getPACEKHJMGPDList();
+    /**
+     * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+     * @return The count of pACEKHJMGPD.
+     */
+    int getPACEKHJMGPDCount();
+    /**
+     * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+     * @param index The index of the element to return.
+     * @return The pACEKHJMGPD at the given index.
+     */
+    int getPACEKHJMGPD(int index);
 
     /**
-     * <code>bool EFJKNJAGNFI = 20009;</code>
-     * @return The eFJKNJAGNFI.
+     * <code>bool FCGNOAGBGLC = 9;</code>
+     * @return The fCGNOAGBGLC.
      */
-    boolean getEFJKNJAGNFI();
+    boolean getFCGNOAGBGLC();
 
     /**
-     * <code>bool GFADKEIEMJI = 20010;</code>
-     * @return The gFADKEIEMJI.
+     * <code>bool LDDCAOEGBBB = 10;</code>
+     * @return The lDDCAOEGBBB.
      */
-    boolean getGFADKEIEMJI();
+    boolean getLDDCAOEGBBB();
 
     /**
-     * <code>bool JOMKHCMAPLM = 20011;</code>
-     * @return The jOMKHCMAPLM.
+     * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+     * @return A list containing the aNDKDDOJCEI.
      */
-    boolean getJOMKHCMAPLM();
+    java.util.List<java.lang.Integer> getANDKDDOJCEIList();
+    /**
+     * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+     * @return The count of aNDKDDOJCEI.
+     */
+    int getANDKDDOJCEICount();
+    /**
+     * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+     * @param index The index of the element to return.
+     * @return The aNDKDDOJCEI at the given index.
+     */
+    int getANDKDDOJCEI(int index);
 
     /**
-     * <code>bool JIMBIKEHCHI = 20012;</code>
-     * @return The jIMBIKEHCHI.
+     * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+     * @return A list containing the kHEPMKIPOEB.
      */
-    boolean getJIMBIKEHCHI();
+    java.util.List<java.lang.Integer> getKHEPMKIPOEBList();
+    /**
+     * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+     * @return The count of kHEPMKIPOEB.
+     */
+    int getKHEPMKIPOEBCount();
+    /**
+     * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+     * @param index The index of the element to return.
+     * @return The kHEPMKIPOEB at the given index.
+     */
+    int getKHEPMKIPOEB(int index);
 
     /**
-     * <code>bool PBDCICBAKEA = 20013;</code>
-     * @return The pBDCICBAKEA.
+     * <code>uint32 NEEADNNICAK = 13;</code>
+     * @return The nEEADNNICAK.
      */
-    boolean getPBDCICBAKEA();
+    int getNEEADNNICAK();
 
     /**
-     * <code>uint32 store_round = 20014;</code>
-     * @return The storeRound.
+     * <code>uint32 OGHKBPBCDJC = 14;</code>
+     * @return The oGHKBPBCDJC.
      */
-    int getStoreRound();
+    int getOGHKBPBCDJC();
 
     /**
-     * <code>uint32 OGPLNOGAOGB = 20015;</code>
-     * @return The oGPLNOGAOGB.
+     * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+     * @return A list containing the bBBGMPCBDEE.
      */
-    int getOGPLNOGAOGB();
+    java.util.List<java.lang.Integer> getBBBGMPCBDEEList();
+    /**
+     * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+     * @return The count of bBBGMPCBDEE.
+     */
+    int getBBBGMPCBDEECount();
+    /**
+     * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+     * @param index The index of the element to return.
+     * @return The bBBGMPCBDEE at the given index.
+     */
+    int getBBBGMPCBDEE(int index);
 
     /**
-     * <code>uint32 JDPHFJIIPAB = 20016;</code>
-     * @return The jDPHFJIIPAB.
+     * <code>bool JLBCEGONBOE = 16;</code>
+     * @return The jLBCEGONBOE.
      */
-    int getJDPHFJIIPAB();
+    boolean getJLBCEGONBOE();
 
     /**
-     * <code>uint32 help_skill_id = 20017;</code>
-     * @return The helpSkillId.
+     * <code>bool MFKLLPGEMIN = 17;</code>
+     * @return The mFKLLPGEMIN.
      */
-    int getHelpSkillId();
+    boolean getMFKLLPGEMIN();
 
     /**
-     * <code>uint32 ILEKNBEOBOG = 20018;</code>
-     * @return The iLEKNBEOBOG.
+     * <code>bool DHPHBDKKABK = 18;</code>
+     * @return The dHPHBDKKABK.
      */
-    int getILEKNBEOBOG();
+    boolean getDHPHBDKKABK();
+
+    /**
+     * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+     * @return A list containing the aDKOMLOGFGN.
+     */
+    java.util.List<java.lang.Integer> getADKOMLOGFGNList();
+    /**
+     * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+     * @return The count of aDKOMLOGFGN.
+     */
+    int getADKOMLOGFGNCount();
+    /**
+     * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+     * @param index The index of the element to return.
+     * @return The aDKOMLOGFGN at the given index.
+     */
+    int getADKOMLOGFGN(int index);
+
+    /**
+     * <code>uint32 DFPNPHCEEAF = 20;</code>
+     * @return The dFPNPHCEEAF.
+     */
+    int getDFPNPHCEEAF();
+
+    /**
+     * <code>uint32 FGPJDIOICPK = 21;</code>
+     * @return The fGPJDIOICPK.
+     */
+    int getFGPJDIOICPK();
+
+    /**
+     * <code>uint32 IKNEDFNNNDE = 22;</code>
+     * @return The iKNEDFNNNDE.
+     */
+    int getIKNEDFNNNDE();
   }
   /**
    * Protobuf type {@code VintageMarketInfo}
@@ -293,11 +293,11 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
     }
     private VintageMarketInfo() {
       openStoreList_ = java.util.Collections.emptyList();
-      pHKDBBBLAEE_ = emptyIntList();
-      ePNGDFELGLH_ = emptyIntList();
-      aMOAMHMFPJE_ = emptyIntList();
-      fIEEOEHEEHP_ = emptyIntList();
-      iCAGNFOEFIB_ = emptyIntList();
+      pACEKHJMGPD_ = emptyIntList();
+      aNDKDDOJCEI_ = emptyIntList();
+      kHEPMKIPOEB_ = emptyIntList();
+      bBBGMPCBDEE_ = emptyIntList();
+      aDKOMLOGFGN_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -331,76 +331,16 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int OPEN_STORE_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo> openStoreList_;
+    public static final int HIOHKBAPEHL_FIELD_NUMBER = 1;
+    private boolean hIOHKBAPEHL_ = false;
     /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     * <code>bool HIOHKBAPEHL = 1;</code>
+     * @return The hIOHKBAPEHL.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo> getOpenStoreListList() {
-      return openStoreList_;
+    public boolean getHIOHKBAPEHL() {
+      return hIOHKBAPEHL_;
     }
-    /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfoOrBuilder> 
-        getOpenStoreListOrBuilderList() {
-      return openStoreList_;
-    }
-    /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
-     */
-    @java.lang.Override
-    public int getOpenStoreListCount() {
-      return openStoreList_.size();
-    }
-    /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo getOpenStoreList(int index) {
-      return openStoreList_.get(index);
-    }
-    /**
-     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfoOrBuilder getOpenStoreListOrBuilder(
-        int index) {
-      return openStoreList_.get(index);
-    }
-
-    public static final int PHKDBBBLAEE_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pHKDBBBLAEE_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-     * @return A list containing the pHKDBBBLAEE.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getPHKDBBBLAEEList() {
-      return pHKDBBBLAEE_;
-    }
-    /**
-     * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-     * @return The count of pHKDBBBLAEE.
-     */
-    public int getPHKDBBBLAEECount() {
-      return pHKDBBBLAEE_.size();
-    }
-    /**
-     * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The pHKDBBBLAEE at the given index.
-     */
-    public int getPHKDBBBLAEE(int index) {
-      return pHKDBBBLAEE_.getInt(index);
-    }
-    private int pHKDBBBLAEEMemoizedSerializedSize = -1;
 
     public static final int DEAL_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo dealInfo_;
@@ -428,125 +368,16 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
       return dealInfo_ == null ? emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.getDefaultInstance() : dealInfo_;
     }
 
-    public static final int EPNGDFELGLH_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList ePNGDFELGLH_ =
-        emptyIntList();
+    public static final int HICLCMCJNHH_FIELD_NUMBER = 3;
+    private boolean hICLCMCJNHH_ = false;
     /**
-     * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-     * @return A list containing the ePNGDFELGLH.
+     * <code>bool HICLCMCJNHH = 3;</code>
+     * @return The hICLCMCJNHH.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getEPNGDFELGLHList() {
-      return ePNGDFELGLH_;
+    public boolean getHICLCMCJNHH() {
+      return hICLCMCJNHH_;
     }
-    /**
-     * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-     * @return The count of ePNGDFELGLH.
-     */
-    public int getEPNGDFELGLHCount() {
-      return ePNGDFELGLH_.size();
-    }
-    /**
-     * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The ePNGDFELGLH at the given index.
-     */
-    public int getEPNGDFELGLH(int index) {
-      return ePNGDFELGLH_.getInt(index);
-    }
-    private int ePNGDFELGLHMemoizedSerializedSize = -1;
-
-    public static final int AMOAMHMFPJE_FIELD_NUMBER = 20002;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList aMOAMHMFPJE_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-     * @return A list containing the aMOAMHMFPJE.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getAMOAMHMFPJEList() {
-      return aMOAMHMFPJE_;
-    }
-    /**
-     * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-     * @return The count of aMOAMHMFPJE.
-     */
-    public int getAMOAMHMFPJECount() {
-      return aMOAMHMFPJE_.size();
-    }
-    /**
-     * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-     * @param index The index of the element to return.
-     * @return The aMOAMHMFPJE at the given index.
-     */
-    public int getAMOAMHMFPJE(int index) {
-      return aMOAMHMFPJE_.getInt(index);
-    }
-    private int aMOAMHMFPJEMemoizedSerializedSize = -1;
-
-    public static final int FIEEOEHEEHP_FIELD_NUMBER = 20003;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fIEEOEHEEHP_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-     * @return A list containing the fIEEOEHEEHP.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getFIEEOEHEEHPList() {
-      return fIEEOEHEEHP_;
-    }
-    /**
-     * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-     * @return The count of fIEEOEHEEHP.
-     */
-    public int getFIEEOEHEEHPCount() {
-      return fIEEOEHEEHP_.size();
-    }
-    /**
-     * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-     * @param index The index of the element to return.
-     * @return The fIEEOEHEEHP at the given index.
-     */
-    public int getFIEEOEHEEHP(int index) {
-      return fIEEOEHEEHP_.getInt(index);
-    }
-    private int fIEEOEHEEHPMemoizedSerializedSize = -1;
-
-    public static final int ICAGNFOEFIB_FIELD_NUMBER = 20004;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iCAGNFOEFIB_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-     * @return A list containing the iCAGNFOEFIB.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getICAGNFOEFIBList() {
-      return iCAGNFOEFIB_;
-    }
-    /**
-     * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-     * @return The count of iCAGNFOEFIB.
-     */
-    public int getICAGNFOEFIBCount() {
-      return iCAGNFOEFIB_.size();
-    }
-    /**
-     * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-     * @param index The index of the element to return.
-     * @return The iCAGNFOEFIB at the given index.
-     */
-    public int getICAGNFOEFIB(int index) {
-      return iCAGNFOEFIB_.getInt(index);
-    }
-    private int iCAGNFOEFIBMemoizedSerializedSize = -1;
 
     public static final int BARGAIN_INFO_MAP_FIELD_NUMBER = 4;
     private static final class BargainInfoMapDefaultEntryHolder {
@@ -625,158 +456,327 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
       return map.get(key);
     }
 
-    public static final int HJJABBNNCIA_FIELD_NUMBER = 20005;
-    private int hJJABBNNCIA_ = 0;
+    public static final int CFFECBKCBFM_FIELD_NUMBER = 5;
+    private boolean cFFECBKCBFM_ = false;
     /**
-     * <code>uint32 HJJABBNNCIA = 20005;</code>
-     * @return The hJJABBNNCIA.
+     * <code>bool CFFECBKCBFM = 5;</code>
+     * @return The cFFECBKCBFM.
      */
     @java.lang.Override
-    public int getHJJABBNNCIA() {
-      return hJJABBNNCIA_;
+    public boolean getCFFECBKCBFM() {
+      return cFFECBKCBFM_;
     }
 
-    public static final int CJJINCMINEC_FIELD_NUMBER = 20006;
-    private boolean cJJINCMINEC_ = false;
+    public static final int CDBKIGJIJJA_FIELD_NUMBER = 6;
+    private int cDBKIGJIJJA_ = 0;
     /**
-     * <code>bool CJJINCMINEC = 20006;</code>
-     * @return The cJJINCMINEC.
+     * <code>uint32 CDBKIGJIJJA = 6;</code>
+     * @return The cDBKIGJIJJA.
      */
     @java.lang.Override
-    public boolean getCJJINCMINEC() {
-      return cJJINCMINEC_;
+    public int getCDBKIGJIJJA() {
+      return cDBKIGJIJJA_;
     }
 
-    public static final int LCBHLDGCDOJ_FIELD_NUMBER = 20007;
-    private boolean lCBHLDGCDOJ_ = false;
+    public static final int OPEN_STORE_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo> openStoreList_;
     /**
-     * <code>bool LCBHLDGCDOJ = 20007;</code>
-     * @return The lCBHLDGCDOJ.
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
      */
     @java.lang.Override
-    public boolean getLCBHLDGCDOJ() {
-      return lCBHLDGCDOJ_;
+    public java.util.List<emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo> getOpenStoreListList() {
+      return openStoreList_;
+    }
+    /**
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfoOrBuilder> 
+        getOpenStoreListOrBuilderList() {
+      return openStoreList_;
+    }
+    /**
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     */
+    @java.lang.Override
+    public int getOpenStoreListCount() {
+      return openStoreList_.size();
+    }
+    /**
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo getOpenStoreList(int index) {
+      return openStoreList_.get(index);
+    }
+    /**
+     * <code>repeated .VintageMarketStoreInfo open_store_list = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfoOrBuilder getOpenStoreListOrBuilder(
+        int index) {
+      return openStoreList_.get(index);
     }
 
-    public static final int JLDIGMDFJFL_FIELD_NUMBER = 20008;
-    private boolean jLDIGMDFJFL_ = false;
+    public static final int PACEKHJMGPD_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList pACEKHJMGPD_ =
+        emptyIntList();
     /**
-     * <code>bool JLDIGMDFJFL = 20008;</code>
-     * @return The jLDIGMDFJFL.
+     * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+     * @return A list containing the pACEKHJMGPD.
      */
     @java.lang.Override
-    public boolean getJLDIGMDFJFL() {
-      return jLDIGMDFJFL_;
+    public java.util.List<java.lang.Integer>
+        getPACEKHJMGPDList() {
+      return pACEKHJMGPD_;
+    }
+    /**
+     * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+     * @return The count of pACEKHJMGPD.
+     */
+    public int getPACEKHJMGPDCount() {
+      return pACEKHJMGPD_.size();
+    }
+    /**
+     * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+     * @param index The index of the element to return.
+     * @return The pACEKHJMGPD at the given index.
+     */
+    public int getPACEKHJMGPD(int index) {
+      return pACEKHJMGPD_.getInt(index);
+    }
+    private int pACEKHJMGPDMemoizedSerializedSize = -1;
+
+    public static final int FCGNOAGBGLC_FIELD_NUMBER = 9;
+    private boolean fCGNOAGBGLC_ = false;
+    /**
+     * <code>bool FCGNOAGBGLC = 9;</code>
+     * @return The fCGNOAGBGLC.
+     */
+    @java.lang.Override
+    public boolean getFCGNOAGBGLC() {
+      return fCGNOAGBGLC_;
     }
 
-    public static final int EFJKNJAGNFI_FIELD_NUMBER = 20009;
-    private boolean eFJKNJAGNFI_ = false;
+    public static final int LDDCAOEGBBB_FIELD_NUMBER = 10;
+    private boolean lDDCAOEGBBB_ = false;
     /**
-     * <code>bool EFJKNJAGNFI = 20009;</code>
-     * @return The eFJKNJAGNFI.
+     * <code>bool LDDCAOEGBBB = 10;</code>
+     * @return The lDDCAOEGBBB.
      */
     @java.lang.Override
-    public boolean getEFJKNJAGNFI() {
-      return eFJKNJAGNFI_;
+    public boolean getLDDCAOEGBBB() {
+      return lDDCAOEGBBB_;
     }
 
-    public static final int GFADKEIEMJI_FIELD_NUMBER = 20010;
-    private boolean gFADKEIEMJI_ = false;
+    public static final int ANDKDDOJCEI_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList aNDKDDOJCEI_ =
+        emptyIntList();
     /**
-     * <code>bool GFADKEIEMJI = 20010;</code>
-     * @return The gFADKEIEMJI.
+     * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+     * @return A list containing the aNDKDDOJCEI.
      */
     @java.lang.Override
-    public boolean getGFADKEIEMJI() {
-      return gFADKEIEMJI_;
+    public java.util.List<java.lang.Integer>
+        getANDKDDOJCEIList() {
+      return aNDKDDOJCEI_;
+    }
+    /**
+     * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+     * @return The count of aNDKDDOJCEI.
+     */
+    public int getANDKDDOJCEICount() {
+      return aNDKDDOJCEI_.size();
+    }
+    /**
+     * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+     * @param index The index of the element to return.
+     * @return The aNDKDDOJCEI at the given index.
+     */
+    public int getANDKDDOJCEI(int index) {
+      return aNDKDDOJCEI_.getInt(index);
+    }
+    private int aNDKDDOJCEIMemoizedSerializedSize = -1;
+
+    public static final int KHEPMKIPOEB_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList kHEPMKIPOEB_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+     * @return A list containing the kHEPMKIPOEB.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getKHEPMKIPOEBList() {
+      return kHEPMKIPOEB_;
+    }
+    /**
+     * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+     * @return The count of kHEPMKIPOEB.
+     */
+    public int getKHEPMKIPOEBCount() {
+      return kHEPMKIPOEB_.size();
+    }
+    /**
+     * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+     * @param index The index of the element to return.
+     * @return The kHEPMKIPOEB at the given index.
+     */
+    public int getKHEPMKIPOEB(int index) {
+      return kHEPMKIPOEB_.getInt(index);
+    }
+    private int kHEPMKIPOEBMemoizedSerializedSize = -1;
+
+    public static final int NEEADNNICAK_FIELD_NUMBER = 13;
+    private int nEEADNNICAK_ = 0;
+    /**
+     * <code>uint32 NEEADNNICAK = 13;</code>
+     * @return The nEEADNNICAK.
+     */
+    @java.lang.Override
+    public int getNEEADNNICAK() {
+      return nEEADNNICAK_;
     }
 
-    public static final int JOMKHCMAPLM_FIELD_NUMBER = 20011;
-    private boolean jOMKHCMAPLM_ = false;
+    public static final int OGHKBPBCDJC_FIELD_NUMBER = 14;
+    private int oGHKBPBCDJC_ = 0;
     /**
-     * <code>bool JOMKHCMAPLM = 20011;</code>
-     * @return The jOMKHCMAPLM.
+     * <code>uint32 OGHKBPBCDJC = 14;</code>
+     * @return The oGHKBPBCDJC.
      */
     @java.lang.Override
-    public boolean getJOMKHCMAPLM() {
-      return jOMKHCMAPLM_;
+    public int getOGHKBPBCDJC() {
+      return oGHKBPBCDJC_;
     }
 
-    public static final int JIMBIKEHCHI_FIELD_NUMBER = 20012;
-    private boolean jIMBIKEHCHI_ = false;
+    public static final int BBBGMPCBDEE_FIELD_NUMBER = 15;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList bBBGMPCBDEE_ =
+        emptyIntList();
     /**
-     * <code>bool JIMBIKEHCHI = 20012;</code>
-     * @return The jIMBIKEHCHI.
+     * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+     * @return A list containing the bBBGMPCBDEE.
      */
     @java.lang.Override
-    public boolean getJIMBIKEHCHI() {
-      return jIMBIKEHCHI_;
+    public java.util.List<java.lang.Integer>
+        getBBBGMPCBDEEList() {
+      return bBBGMPCBDEE_;
+    }
+    /**
+     * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+     * @return The count of bBBGMPCBDEE.
+     */
+    public int getBBBGMPCBDEECount() {
+      return bBBGMPCBDEE_.size();
+    }
+    /**
+     * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+     * @param index The index of the element to return.
+     * @return The bBBGMPCBDEE at the given index.
+     */
+    public int getBBBGMPCBDEE(int index) {
+      return bBBGMPCBDEE_.getInt(index);
+    }
+    private int bBBGMPCBDEEMemoizedSerializedSize = -1;
+
+    public static final int JLBCEGONBOE_FIELD_NUMBER = 16;
+    private boolean jLBCEGONBOE_ = false;
+    /**
+     * <code>bool JLBCEGONBOE = 16;</code>
+     * @return The jLBCEGONBOE.
+     */
+    @java.lang.Override
+    public boolean getJLBCEGONBOE() {
+      return jLBCEGONBOE_;
     }
 
-    public static final int PBDCICBAKEA_FIELD_NUMBER = 20013;
-    private boolean pBDCICBAKEA_ = false;
+    public static final int MFKLLPGEMIN_FIELD_NUMBER = 17;
+    private boolean mFKLLPGEMIN_ = false;
     /**
-     * <code>bool PBDCICBAKEA = 20013;</code>
-     * @return The pBDCICBAKEA.
+     * <code>bool MFKLLPGEMIN = 17;</code>
+     * @return The mFKLLPGEMIN.
      */
     @java.lang.Override
-    public boolean getPBDCICBAKEA() {
-      return pBDCICBAKEA_;
+    public boolean getMFKLLPGEMIN() {
+      return mFKLLPGEMIN_;
     }
 
-    public static final int STORE_ROUND_FIELD_NUMBER = 20014;
-    private int storeRound_ = 0;
+    public static final int DHPHBDKKABK_FIELD_NUMBER = 18;
+    private boolean dHPHBDKKABK_ = false;
     /**
-     * <code>uint32 store_round = 20014;</code>
-     * @return The storeRound.
+     * <code>bool DHPHBDKKABK = 18;</code>
+     * @return The dHPHBDKKABK.
      */
     @java.lang.Override
-    public int getStoreRound() {
-      return storeRound_;
+    public boolean getDHPHBDKKABK() {
+      return dHPHBDKKABK_;
     }
 
-    public static final int OGPLNOGAOGB_FIELD_NUMBER = 20015;
-    private int oGPLNOGAOGB_ = 0;
+    public static final int ADKOMLOGFGN_FIELD_NUMBER = 19;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList aDKOMLOGFGN_ =
+        emptyIntList();
     /**
-     * <code>uint32 OGPLNOGAOGB = 20015;</code>
-     * @return The oGPLNOGAOGB.
+     * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+     * @return A list containing the aDKOMLOGFGN.
      */
     @java.lang.Override
-    public int getOGPLNOGAOGB() {
-      return oGPLNOGAOGB_;
+    public java.util.List<java.lang.Integer>
+        getADKOMLOGFGNList() {
+      return aDKOMLOGFGN_;
+    }
+    /**
+     * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+     * @return The count of aDKOMLOGFGN.
+     */
+    public int getADKOMLOGFGNCount() {
+      return aDKOMLOGFGN_.size();
+    }
+    /**
+     * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+     * @param index The index of the element to return.
+     * @return The aDKOMLOGFGN at the given index.
+     */
+    public int getADKOMLOGFGN(int index) {
+      return aDKOMLOGFGN_.getInt(index);
+    }
+    private int aDKOMLOGFGNMemoizedSerializedSize = -1;
+
+    public static final int DFPNPHCEEAF_FIELD_NUMBER = 20;
+    private int dFPNPHCEEAF_ = 0;
+    /**
+     * <code>uint32 DFPNPHCEEAF = 20;</code>
+     * @return The dFPNPHCEEAF.
+     */
+    @java.lang.Override
+    public int getDFPNPHCEEAF() {
+      return dFPNPHCEEAF_;
     }
 
-    public static final int JDPHFJIIPAB_FIELD_NUMBER = 20016;
-    private int jDPHFJIIPAB_ = 0;
+    public static final int FGPJDIOICPK_FIELD_NUMBER = 21;
+    private int fGPJDIOICPK_ = 0;
     /**
-     * <code>uint32 JDPHFJIIPAB = 20016;</code>
-     * @return The jDPHFJIIPAB.
+     * <code>uint32 FGPJDIOICPK = 21;</code>
+     * @return The fGPJDIOICPK.
      */
     @java.lang.Override
-    public int getJDPHFJIIPAB() {
-      return jDPHFJIIPAB_;
+    public int getFGPJDIOICPK() {
+      return fGPJDIOICPK_;
     }
 
-    public static final int HELP_SKILL_ID_FIELD_NUMBER = 20017;
-    private int helpSkillId_ = 0;
+    public static final int IKNEDFNNNDE_FIELD_NUMBER = 22;
+    private int iKNEDFNNNDE_ = 0;
     /**
-     * <code>uint32 help_skill_id = 20017;</code>
-     * @return The helpSkillId.
+     * <code>uint32 IKNEDFNNNDE = 22;</code>
+     * @return The iKNEDFNNNDE.
      */
     @java.lang.Override
-    public int getHelpSkillId() {
-      return helpSkillId_;
-    }
-
-    public static final int ILEKNBEOBOG_FIELD_NUMBER = 20018;
-    private int iLEKNBEOBOG_ = 0;
-    /**
-     * <code>uint32 ILEKNBEOBOG = 20018;</code>
-     * @return The iLEKNBEOBOG.
-     */
-    @java.lang.Override
-    public int getILEKNBEOBOG() {
-      return iLEKNBEOBOG_;
+    public int getIKNEDFNNNDE() {
+      return iKNEDFNNNDE_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -794,8 +794,14 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (hIOHKBAPEHL_ != false) {
+        output.writeBool(1, hIOHKBAPEHL_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(2, getDealInfo());
+      }
+      if (hICLCMCJNHH_ != false) {
+        output.writeBool(3, hICLCMCJNHH_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
@@ -803,93 +809,95 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
           internalGetBargainInfoMap(),
           BargainInfoMapDefaultEntryHolder.defaultEntry,
           4);
+      if (cFFECBKCBFM_ != false) {
+        output.writeBool(5, cFFECBKCBFM_);
+      }
+      if (cDBKIGJIJJA_ != 0) {
+        output.writeUInt32(6, cDBKIGJIJJA_);
+      }
       for (int i = 0; i < openStoreList_.size(); i++) {
         output.writeMessage(7, openStoreList_.get(i));
       }
-      if (getPHKDBBBLAEEList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(pHKDBBBLAEEMemoizedSerializedSize);
+      if (getPACEKHJMGPDList().size() > 0) {
+        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(pACEKHJMGPDMemoizedSerializedSize);
       }
-      for (int i = 0; i < pHKDBBBLAEE_.size(); i++) {
-        output.writeUInt32NoTag(pHKDBBBLAEE_.getInt(i));
+      for (int i = 0; i < pACEKHJMGPD_.size(); i++) {
+        output.writeUInt32NoTag(pACEKHJMGPD_.getInt(i));
       }
-      if (getEPNGDFELGLHList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(ePNGDFELGLHMemoizedSerializedSize);
+      if (fCGNOAGBGLC_ != false) {
+        output.writeBool(9, fCGNOAGBGLC_);
       }
-      for (int i = 0; i < ePNGDFELGLH_.size(); i++) {
-        output.writeUInt32NoTag(ePNGDFELGLH_.getInt(i));
+      if (lDDCAOEGBBB_ != false) {
+        output.writeBool(10, lDDCAOEGBBB_);
       }
-      if (getAMOAMHMFPJEList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(aMOAMHMFPJEMemoizedSerializedSize);
+      if (getANDKDDOJCEIList().size() > 0) {
+        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(aNDKDDOJCEIMemoizedSerializedSize);
       }
-      for (int i = 0; i < aMOAMHMFPJE_.size(); i++) {
-        output.writeUInt32NoTag(aMOAMHMFPJE_.getInt(i));
+      for (int i = 0; i < aNDKDDOJCEI_.size(); i++) {
+        output.writeUInt32NoTag(aNDKDDOJCEI_.getInt(i));
       }
-      if (getFIEEOEHEEHPList().size() > 0) {
-        output.writeUInt32NoTag(160026);
-        output.writeUInt32NoTag(fIEEOEHEEHPMemoizedSerializedSize);
+      if (getKHEPMKIPOEBList().size() > 0) {
+        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(kHEPMKIPOEBMemoizedSerializedSize);
       }
-      for (int i = 0; i < fIEEOEHEEHP_.size(); i++) {
-        output.writeUInt32NoTag(fIEEOEHEEHP_.getInt(i));
+      for (int i = 0; i < kHEPMKIPOEB_.size(); i++) {
+        output.writeUInt32NoTag(kHEPMKIPOEB_.getInt(i));
       }
-      if (getICAGNFOEFIBList().size() > 0) {
-        output.writeUInt32NoTag(160034);
-        output.writeUInt32NoTag(iCAGNFOEFIBMemoizedSerializedSize);
+      if (nEEADNNICAK_ != 0) {
+        output.writeUInt32(13, nEEADNNICAK_);
       }
-      for (int i = 0; i < iCAGNFOEFIB_.size(); i++) {
-        output.writeUInt32NoTag(iCAGNFOEFIB_.getInt(i));
+      if (oGHKBPBCDJC_ != 0) {
+        output.writeUInt32(14, oGHKBPBCDJC_);
       }
-      if (hJJABBNNCIA_ != 0) {
-        output.writeUInt32(20005, hJJABBNNCIA_);
+      if (getBBBGMPCBDEEList().size() > 0) {
+        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(bBBGMPCBDEEMemoizedSerializedSize);
       }
-      if (cJJINCMINEC_ != false) {
-        output.writeBool(20006, cJJINCMINEC_);
+      for (int i = 0; i < bBBGMPCBDEE_.size(); i++) {
+        output.writeUInt32NoTag(bBBGMPCBDEE_.getInt(i));
       }
-      if (lCBHLDGCDOJ_ != false) {
-        output.writeBool(20007, lCBHLDGCDOJ_);
+      if (jLBCEGONBOE_ != false) {
+        output.writeBool(16, jLBCEGONBOE_);
       }
-      if (jLDIGMDFJFL_ != false) {
-        output.writeBool(20008, jLDIGMDFJFL_);
+      if (mFKLLPGEMIN_ != false) {
+        output.writeBool(17, mFKLLPGEMIN_);
       }
-      if (eFJKNJAGNFI_ != false) {
-        output.writeBool(20009, eFJKNJAGNFI_);
+      if (dHPHBDKKABK_ != false) {
+        output.writeBool(18, dHPHBDKKABK_);
       }
-      if (gFADKEIEMJI_ != false) {
-        output.writeBool(20010, gFADKEIEMJI_);
+      if (getADKOMLOGFGNList().size() > 0) {
+        output.writeUInt32NoTag(154);
+        output.writeUInt32NoTag(aDKOMLOGFGNMemoizedSerializedSize);
       }
-      if (jOMKHCMAPLM_ != false) {
-        output.writeBool(20011, jOMKHCMAPLM_);
+      for (int i = 0; i < aDKOMLOGFGN_.size(); i++) {
+        output.writeUInt32NoTag(aDKOMLOGFGN_.getInt(i));
       }
-      if (jIMBIKEHCHI_ != false) {
-        output.writeBool(20012, jIMBIKEHCHI_);
+      if (dFPNPHCEEAF_ != 0) {
+        output.writeUInt32(20, dFPNPHCEEAF_);
       }
-      if (pBDCICBAKEA_ != false) {
-        output.writeBool(20013, pBDCICBAKEA_);
+      if (fGPJDIOICPK_ != 0) {
+        output.writeUInt32(21, fGPJDIOICPK_);
       }
-      if (storeRound_ != 0) {
-        output.writeUInt32(20014, storeRound_);
-      }
-      if (oGPLNOGAOGB_ != 0) {
-        output.writeUInt32(20015, oGPLNOGAOGB_);
-      }
-      if (jDPHFJIIPAB_ != 0) {
-        output.writeUInt32(20016, jDPHFJIIPAB_);
-      }
-      if (helpSkillId_ != 0) {
-        output.writeUInt32(20017, helpSkillId_);
-      }
-      if (iLEKNBEOBOG_ != 0) {
-        output.writeUInt32(20018, iLEKNBEOBOG_);
+      if (iKNEDFNNNDE_ != 0) {
+        output.writeUInt32(22, iKNEDFNNNDE_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (hIOHKBAPEHL_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1, hIOHKBAPEHL_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getDealInfo());
+      }
+      if (hICLCMCJNHH_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(3, hICLCMCJNHH_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Boolean> entry
            : internalGetBargainInfoMap().getMap().entrySet()) {
@@ -900,6 +908,14 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(4, bargainInfoMap__);
+      }
+      if (cFFECBKCBFM_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(5, cFFECBKCBFM_);
+      }
+      if (cDBKIGJIJJA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, cDBKIGJIJJA_);
       }
 
           {
@@ -912,129 +928,113 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
           }
       {
         int dataSize = 0;
-        for (int i = 0; i < pHKDBBBLAEE_.size(); i++) {
+        for (int i = 0; i < pACEKHJMGPD_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(pHKDBBBLAEE_.getInt(i));
+            .computeUInt32SizeNoTag(pACEKHJMGPD_.getInt(i));
         }
         size += dataSize;
-        if (!getPHKDBBBLAEEList().isEmpty()) {
-          size += 3;
+        if (!getPACEKHJMGPDList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        pHKDBBBLAEEMemoizedSerializedSize = dataSize;
+        pACEKHJMGPDMemoizedSerializedSize = dataSize;
+      }
+      if (fCGNOAGBGLC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, fCGNOAGBGLC_);
+      }
+      if (lDDCAOEGBBB_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, lDDCAOEGBBB_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < ePNGDFELGLH_.size(); i++) {
+        for (int i = 0; i < aNDKDDOJCEI_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(ePNGDFELGLH_.getInt(i));
+            .computeUInt32SizeNoTag(aNDKDDOJCEI_.getInt(i));
         }
         size += dataSize;
-        if (!getEPNGDFELGLHList().isEmpty()) {
-          size += 3;
+        if (!getANDKDDOJCEIList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        ePNGDFELGLHMemoizedSerializedSize = dataSize;
+        aNDKDDOJCEIMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < aMOAMHMFPJE_.size(); i++) {
+        for (int i = 0; i < kHEPMKIPOEB_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(aMOAMHMFPJE_.getInt(i));
+            .computeUInt32SizeNoTag(kHEPMKIPOEB_.getInt(i));
         }
         size += dataSize;
-        if (!getAMOAMHMFPJEList().isEmpty()) {
-          size += 3;
+        if (!getKHEPMKIPOEBList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        aMOAMHMFPJEMemoizedSerializedSize = dataSize;
+        kHEPMKIPOEBMemoizedSerializedSize = dataSize;
+      }
+      if (nEEADNNICAK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, nEEADNNICAK_);
+      }
+      if (oGHKBPBCDJC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, oGHKBPBCDJC_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < fIEEOEHEEHP_.size(); i++) {
+        for (int i = 0; i < bBBGMPCBDEE_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(fIEEOEHEEHP_.getInt(i));
+            .computeUInt32SizeNoTag(bBBGMPCBDEE_.getInt(i));
         }
         size += dataSize;
-        if (!getFIEEOEHEEHPList().isEmpty()) {
-          size += 3;
+        if (!getBBBGMPCBDEEList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        fIEEOEHEEHPMemoizedSerializedSize = dataSize;
+        bBBGMPCBDEEMemoizedSerializedSize = dataSize;
+      }
+      if (jLBCEGONBOE_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(16, jLBCEGONBOE_);
+      }
+      if (mFKLLPGEMIN_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(17, mFKLLPGEMIN_);
+      }
+      if (dHPHBDKKABK_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(18, dHPHBDKKABK_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < iCAGNFOEFIB_.size(); i++) {
+        for (int i = 0; i < aDKOMLOGFGN_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(iCAGNFOEFIB_.getInt(i));
+            .computeUInt32SizeNoTag(aDKOMLOGFGN_.getInt(i));
         }
         size += dataSize;
-        if (!getICAGNFOEFIBList().isEmpty()) {
-          size += 3;
+        if (!getADKOMLOGFGNList().isEmpty()) {
+          size += 2;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        iCAGNFOEFIBMemoizedSerializedSize = dataSize;
+        aDKOMLOGFGNMemoizedSerializedSize = dataSize;
       }
-      if (hJJABBNNCIA_ != 0) {
+      if (dFPNPHCEEAF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, hJJABBNNCIA_);
+          .computeUInt32Size(20, dFPNPHCEEAF_);
       }
-      if (cJJINCMINEC_ != false) {
+      if (fGPJDIOICPK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20006, cJJINCMINEC_);
+          .computeUInt32Size(21, fGPJDIOICPK_);
       }
-      if (lCBHLDGCDOJ_ != false) {
+      if (iKNEDFNNNDE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20007, lCBHLDGCDOJ_);
-      }
-      if (jLDIGMDFJFL_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20008, jLDIGMDFJFL_);
-      }
-      if (eFJKNJAGNFI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20009, eFJKNJAGNFI_);
-      }
-      if (gFADKEIEMJI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20010, gFADKEIEMJI_);
-      }
-      if (jOMKHCMAPLM_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20011, jOMKHCMAPLM_);
-      }
-      if (jIMBIKEHCHI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20012, jIMBIKEHCHI_);
-      }
-      if (pBDCICBAKEA_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20013, pBDCICBAKEA_);
-      }
-      if (storeRound_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20014, storeRound_);
-      }
-      if (oGPLNOGAOGB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20015, oGPLNOGAOGB_);
-      }
-      if (jDPHFJIIPAB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20016, jDPHFJIIPAB_);
-      }
-      if (helpSkillId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20017, helpSkillId_);
-      }
-      if (iLEKNBEOBOG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20018, iLEKNBEOBOG_);
+          .computeUInt32Size(22, iKNEDFNNNDE_);
       }
       return size;
     }
@@ -1060,53 +1060,53 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo other = (emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo) obj;
 
-      if (!getOpenStoreListList()
-          .equals(other.getOpenStoreListList())) return false;
-      if (!getPHKDBBBLAEEList()
-          .equals(other.getPHKDBBBLAEEList())) return false;
+      if (getHIOHKBAPEHL()
+          != other.getHIOHKBAPEHL()) return false;
       if (hasDealInfo() != other.hasDealInfo()) return false;
       if (hasDealInfo()) {
         if (!getDealInfo()
             .equals(other.getDealInfo())) return false;
       }
-      if (!getEPNGDFELGLHList()
-          .equals(other.getEPNGDFELGLHList())) return false;
-      if (!getAMOAMHMFPJEList()
-          .equals(other.getAMOAMHMFPJEList())) return false;
-      if (!getFIEEOEHEEHPList()
-          .equals(other.getFIEEOEHEEHPList())) return false;
-      if (!getICAGNFOEFIBList()
-          .equals(other.getICAGNFOEFIBList())) return false;
+      if (getHICLCMCJNHH()
+          != other.getHICLCMCJNHH()) return false;
       if (!internalGetBargainInfoMap().equals(
           other.internalGetBargainInfoMap())) return false;
-      if (getHJJABBNNCIA()
-          != other.getHJJABBNNCIA()) return false;
-      if (getCJJINCMINEC()
-          != other.getCJJINCMINEC()) return false;
-      if (getLCBHLDGCDOJ()
-          != other.getLCBHLDGCDOJ()) return false;
-      if (getJLDIGMDFJFL()
-          != other.getJLDIGMDFJFL()) return false;
-      if (getEFJKNJAGNFI()
-          != other.getEFJKNJAGNFI()) return false;
-      if (getGFADKEIEMJI()
-          != other.getGFADKEIEMJI()) return false;
-      if (getJOMKHCMAPLM()
-          != other.getJOMKHCMAPLM()) return false;
-      if (getJIMBIKEHCHI()
-          != other.getJIMBIKEHCHI()) return false;
-      if (getPBDCICBAKEA()
-          != other.getPBDCICBAKEA()) return false;
-      if (getStoreRound()
-          != other.getStoreRound()) return false;
-      if (getOGPLNOGAOGB()
-          != other.getOGPLNOGAOGB()) return false;
-      if (getJDPHFJIIPAB()
-          != other.getJDPHFJIIPAB()) return false;
-      if (getHelpSkillId()
-          != other.getHelpSkillId()) return false;
-      if (getILEKNBEOBOG()
-          != other.getILEKNBEOBOG()) return false;
+      if (getCFFECBKCBFM()
+          != other.getCFFECBKCBFM()) return false;
+      if (getCDBKIGJIJJA()
+          != other.getCDBKIGJIJJA()) return false;
+      if (!getOpenStoreListList()
+          .equals(other.getOpenStoreListList())) return false;
+      if (!getPACEKHJMGPDList()
+          .equals(other.getPACEKHJMGPDList())) return false;
+      if (getFCGNOAGBGLC()
+          != other.getFCGNOAGBGLC()) return false;
+      if (getLDDCAOEGBBB()
+          != other.getLDDCAOEGBBB()) return false;
+      if (!getANDKDDOJCEIList()
+          .equals(other.getANDKDDOJCEIList())) return false;
+      if (!getKHEPMKIPOEBList()
+          .equals(other.getKHEPMKIPOEBList())) return false;
+      if (getNEEADNNICAK()
+          != other.getNEEADNNICAK()) return false;
+      if (getOGHKBPBCDJC()
+          != other.getOGHKBPBCDJC()) return false;
+      if (!getBBBGMPCBDEEList()
+          .equals(other.getBBBGMPCBDEEList())) return false;
+      if (getJLBCEGONBOE()
+          != other.getJLBCEGONBOE()) return false;
+      if (getMFKLLPGEMIN()
+          != other.getMFKLLPGEMIN()) return false;
+      if (getDHPHBDKKABK()
+          != other.getDHPHBDKKABK()) return false;
+      if (!getADKOMLOGFGNList()
+          .equals(other.getADKOMLOGFGNList())) return false;
+      if (getDFPNPHCEEAF()
+          != other.getDFPNPHCEEAF()) return false;
+      if (getFGPJDIOICPK()
+          != other.getFGPJDIOICPK()) return false;
+      if (getIKNEDFNNNDE()
+          != other.getIKNEDFNNNDE()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1118,74 +1118,74 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getOpenStoreListCount() > 0) {
-        hash = (37 * hash) + OPEN_STORE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getOpenStoreListList().hashCode();
-      }
-      if (getPHKDBBBLAEECount() > 0) {
-        hash = (37 * hash) + PHKDBBBLAEE_FIELD_NUMBER;
-        hash = (53 * hash) + getPHKDBBBLAEEList().hashCode();
-      }
+      hash = (37 * hash) + HIOHKBAPEHL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getHIOHKBAPEHL());
       if (hasDealInfo()) {
         hash = (37 * hash) + DEAL_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getDealInfo().hashCode();
       }
-      if (getEPNGDFELGLHCount() > 0) {
-        hash = (37 * hash) + EPNGDFELGLH_FIELD_NUMBER;
-        hash = (53 * hash) + getEPNGDFELGLHList().hashCode();
-      }
-      if (getAMOAMHMFPJECount() > 0) {
-        hash = (37 * hash) + AMOAMHMFPJE_FIELD_NUMBER;
-        hash = (53 * hash) + getAMOAMHMFPJEList().hashCode();
-      }
-      if (getFIEEOEHEEHPCount() > 0) {
-        hash = (37 * hash) + FIEEOEHEEHP_FIELD_NUMBER;
-        hash = (53 * hash) + getFIEEOEHEEHPList().hashCode();
-      }
-      if (getICAGNFOEFIBCount() > 0) {
-        hash = (37 * hash) + ICAGNFOEFIB_FIELD_NUMBER;
-        hash = (53 * hash) + getICAGNFOEFIBList().hashCode();
-      }
+      hash = (37 * hash) + HICLCMCJNHH_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getHICLCMCJNHH());
       if (!internalGetBargainInfoMap().getMap().isEmpty()) {
         hash = (37 * hash) + BARGAIN_INFO_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetBargainInfoMap().hashCode();
       }
-      hash = (37 * hash) + HJJABBNNCIA_FIELD_NUMBER;
-      hash = (53 * hash) + getHJJABBNNCIA();
-      hash = (37 * hash) + CJJINCMINEC_FIELD_NUMBER;
+      hash = (37 * hash) + CFFECBKCBFM_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCJJINCMINEC());
-      hash = (37 * hash) + LCBHLDGCDOJ_FIELD_NUMBER;
+          getCFFECBKCBFM());
+      hash = (37 * hash) + CDBKIGJIJJA_FIELD_NUMBER;
+      hash = (53 * hash) + getCDBKIGJIJJA();
+      if (getOpenStoreListCount() > 0) {
+        hash = (37 * hash) + OPEN_STORE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getOpenStoreListList().hashCode();
+      }
+      if (getPACEKHJMGPDCount() > 0) {
+        hash = (37 * hash) + PACEKHJMGPD_FIELD_NUMBER;
+        hash = (53 * hash) + getPACEKHJMGPDList().hashCode();
+      }
+      hash = (37 * hash) + FCGNOAGBGLC_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLCBHLDGCDOJ());
-      hash = (37 * hash) + JLDIGMDFJFL_FIELD_NUMBER;
+          getFCGNOAGBGLC());
+      hash = (37 * hash) + LDDCAOEGBBB_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJLDIGMDFJFL());
-      hash = (37 * hash) + EFJKNJAGNFI_FIELD_NUMBER;
+          getLDDCAOEGBBB());
+      if (getANDKDDOJCEICount() > 0) {
+        hash = (37 * hash) + ANDKDDOJCEI_FIELD_NUMBER;
+        hash = (53 * hash) + getANDKDDOJCEIList().hashCode();
+      }
+      if (getKHEPMKIPOEBCount() > 0) {
+        hash = (37 * hash) + KHEPMKIPOEB_FIELD_NUMBER;
+        hash = (53 * hash) + getKHEPMKIPOEBList().hashCode();
+      }
+      hash = (37 * hash) + NEEADNNICAK_FIELD_NUMBER;
+      hash = (53 * hash) + getNEEADNNICAK();
+      hash = (37 * hash) + OGHKBPBCDJC_FIELD_NUMBER;
+      hash = (53 * hash) + getOGHKBPBCDJC();
+      if (getBBBGMPCBDEECount() > 0) {
+        hash = (37 * hash) + BBBGMPCBDEE_FIELD_NUMBER;
+        hash = (53 * hash) + getBBBGMPCBDEEList().hashCode();
+      }
+      hash = (37 * hash) + JLBCEGONBOE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getEFJKNJAGNFI());
-      hash = (37 * hash) + GFADKEIEMJI_FIELD_NUMBER;
+          getJLBCEGONBOE());
+      hash = (37 * hash) + MFKLLPGEMIN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getGFADKEIEMJI());
-      hash = (37 * hash) + JOMKHCMAPLM_FIELD_NUMBER;
+          getMFKLLPGEMIN());
+      hash = (37 * hash) + DHPHBDKKABK_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJOMKHCMAPLM());
-      hash = (37 * hash) + JIMBIKEHCHI_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJIMBIKEHCHI());
-      hash = (37 * hash) + PBDCICBAKEA_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getPBDCICBAKEA());
-      hash = (37 * hash) + STORE_ROUND_FIELD_NUMBER;
-      hash = (53 * hash) + getStoreRound();
-      hash = (37 * hash) + OGPLNOGAOGB_FIELD_NUMBER;
-      hash = (53 * hash) + getOGPLNOGAOGB();
-      hash = (37 * hash) + JDPHFJIIPAB_FIELD_NUMBER;
-      hash = (53 * hash) + getJDPHFJIIPAB();
-      hash = (37 * hash) + HELP_SKILL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getHelpSkillId();
-      hash = (37 * hash) + ILEKNBEOBOG_FIELD_NUMBER;
-      hash = (53 * hash) + getILEKNBEOBOG();
+          getDHPHBDKKABK());
+      if (getADKOMLOGFGNCount() > 0) {
+        hash = (37 * hash) + ADKOMLOGFGN_FIELD_NUMBER;
+        hash = (53 * hash) + getADKOMLOGFGNList().hashCode();
+      }
+      hash = (37 * hash) + DFPNPHCEEAF_FIELD_NUMBER;
+      hash = (53 * hash) + getDFPNPHCEEAF();
+      hash = (37 * hash) + FGPJDIOICPK_FIELD_NUMBER;
+      hash = (53 * hash) + getFGPJDIOICPK();
+      hash = (37 * hash) + IKNEDFNNNDE_FIELD_NUMBER;
+      hash = (53 * hash) + getIKNEDFNNNDE();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1338,46 +1338,46 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetOpenStoreListFieldBuilder();
           internalGetDealInfoFieldBuilder();
+          internalGetOpenStoreListFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        hIOHKBAPEHL_ = false;
+        dealInfo_ = null;
+        if (dealInfoBuilder_ != null) {
+          dealInfoBuilder_.dispose();
+          dealInfoBuilder_ = null;
+        }
+        hICLCMCJNHH_ = false;
+        internalGetMutableBargainInfoMap().clear();
+        cFFECBKCBFM_ = false;
+        cDBKIGJIJJA_ = 0;
         if (openStoreListBuilder_ == null) {
           openStoreList_ = java.util.Collections.emptyList();
         } else {
           openStoreList_ = null;
           openStoreListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        pHKDBBBLAEE_ = emptyIntList();
-        dealInfo_ = null;
-        if (dealInfoBuilder_ != null) {
-          dealInfoBuilder_.dispose();
-          dealInfoBuilder_ = null;
-        }
-        ePNGDFELGLH_ = emptyIntList();
-        aMOAMHMFPJE_ = emptyIntList();
-        fIEEOEHEEHP_ = emptyIntList();
-        iCAGNFOEFIB_ = emptyIntList();
-        internalGetMutableBargainInfoMap().clear();
-        hJJABBNNCIA_ = 0;
-        cJJINCMINEC_ = false;
-        lCBHLDGCDOJ_ = false;
-        jLDIGMDFJFL_ = false;
-        eFJKNJAGNFI_ = false;
-        gFADKEIEMJI_ = false;
-        jOMKHCMAPLM_ = false;
-        jIMBIKEHCHI_ = false;
-        pBDCICBAKEA_ = false;
-        storeRound_ = 0;
-        oGPLNOGAOGB_ = 0;
-        jDPHFJIIPAB_ = 0;
-        helpSkillId_ = 0;
-        iLEKNBEOBOG_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000040);
+        pACEKHJMGPD_ = emptyIntList();
+        fCGNOAGBGLC_ = false;
+        lDDCAOEGBBB_ = false;
+        aNDKDDOJCEI_ = emptyIntList();
+        kHEPMKIPOEB_ = emptyIntList();
+        nEEADNNICAK_ = 0;
+        oGHKBPBCDJC_ = 0;
+        bBBGMPCBDEE_ = emptyIntList();
+        jLBCEGONBOE_ = false;
+        mFKLLPGEMIN_ = false;
+        dHPHBDKKABK_ = false;
+        aDKOMLOGFGN_ = emptyIntList();
+        dFPNPHCEEAF_ = 0;
+        fGPJDIOICPK_ = 0;
+        iKNEDFNNNDE_ = 0;
         return this;
       }
 
@@ -1412,9 +1412,9 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo result) {
         if (openStoreListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000040) != 0)) {
             openStoreList_ = java.util.Collections.unmodifiableList(openStoreList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000040);
           }
           result.openStoreList_ = openStoreList_;
         } else {
@@ -1424,78 +1424,78 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
 
       private void buildPartial0(emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          pHKDBBBLAEE_.makeImmutable();
-          result.pHKDBBBLAEE_ = pHKDBBBLAEE_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.hIOHKBAPEHL_ = hIOHKBAPEHL_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.dealInfo_ = dealInfoBuilder_ == null
               ? dealInfo_
               : dealInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.hICLCMCJNHH_ = hICLCMCJNHH_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          ePNGDFELGLH_.makeImmutable();
-          result.ePNGDFELGLH_ = ePNGDFELGLH_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          aMOAMHMFPJE_.makeImmutable();
-          result.aMOAMHMFPJE_ = aMOAMHMFPJE_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          fIEEOEHEEHP_.makeImmutable();
-          result.fIEEOEHEEHP_ = fIEEOEHEEHP_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          iCAGNFOEFIB_.makeImmutable();
-          result.iCAGNFOEFIB_ = iCAGNFOEFIB_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.bargainInfoMap_ = internalGetBargainInfoMap();
           result.bargainInfoMap_.makeImmutable();
         }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.cFFECBKCBFM_ = cFFECBKCBFM_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.cDBKIGJIJJA_ = cDBKIGJIJJA_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          pACEKHJMGPD_.makeImmutable();
+          result.pACEKHJMGPD_ = pACEKHJMGPD_;
+        }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.hJJABBNNCIA_ = hJJABBNNCIA_;
+          result.fCGNOAGBGLC_ = fCGNOAGBGLC_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.cJJINCMINEC_ = cJJINCMINEC_;
+          result.lDDCAOEGBBB_ = lDDCAOEGBBB_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.lCBHLDGCDOJ_ = lCBHLDGCDOJ_;
+          aNDKDDOJCEI_.makeImmutable();
+          result.aNDKDDOJCEI_ = aNDKDDOJCEI_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.jLDIGMDFJFL_ = jLDIGMDFJFL_;
+          kHEPMKIPOEB_.makeImmutable();
+          result.kHEPMKIPOEB_ = kHEPMKIPOEB_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.eFJKNJAGNFI_ = eFJKNJAGNFI_;
+          result.nEEADNNICAK_ = nEEADNNICAK_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.gFADKEIEMJI_ = gFADKEIEMJI_;
+          result.oGHKBPBCDJC_ = oGHKBPBCDJC_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.jOMKHCMAPLM_ = jOMKHCMAPLM_;
+          bBBGMPCBDEE_.makeImmutable();
+          result.bBBGMPCBDEE_ = bBBGMPCBDEE_;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.jIMBIKEHCHI_ = jIMBIKEHCHI_;
+          result.jLBCEGONBOE_ = jLBCEGONBOE_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.pBDCICBAKEA_ = pBDCICBAKEA_;
+          result.mFKLLPGEMIN_ = mFKLLPGEMIN_;
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.storeRound_ = storeRound_;
+          result.dHPHBDKKABK_ = dHPHBDKKABK_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.oGPLNOGAOGB_ = oGPLNOGAOGB_;
+          aDKOMLOGFGN_.makeImmutable();
+          result.aDKOMLOGFGN_ = aDKOMLOGFGN_;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.jDPHFJIIPAB_ = jDPHFJIIPAB_;
+          result.dFPNPHCEEAF_ = dFPNPHCEEAF_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.helpSkillId_ = helpSkillId_;
+          result.fGPJDIOICPK_ = fGPJDIOICPK_;
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
-          result.iLEKNBEOBOG_ = iLEKNBEOBOG_;
+          result.iKNEDFNNNDE_ = iKNEDFNNNDE_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1512,11 +1512,29 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo other) {
         if (other == emu.grasscutter.net.proto.VintageMarketInfoOuterClass.VintageMarketInfo.getDefaultInstance()) return this;
+        if (other.getHIOHKBAPEHL() != false) {
+          setHIOHKBAPEHL(other.getHIOHKBAPEHL());
+        }
+        if (other.hasDealInfo()) {
+          mergeDealInfo(other.getDealInfo());
+        }
+        if (other.getHICLCMCJNHH() != false) {
+          setHICLCMCJNHH(other.getHICLCMCJNHH());
+        }
+        internalGetMutableBargainInfoMap().mergeFrom(
+            other.internalGetBargainInfoMap());
+        bitField0_ |= 0x00000008;
+        if (other.getCFFECBKCBFM() != false) {
+          setCFFECBKCBFM(other.getCFFECBKCBFM());
+        }
+        if (other.getCDBKIGJIJJA() != 0) {
+          setCDBKIGJIJJA(other.getCDBKIGJIJJA());
+        }
         if (openStoreListBuilder_ == null) {
           if (!other.openStoreList_.isEmpty()) {
             if (openStoreList_.isEmpty()) {
               openStoreList_ = other.openStoreList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000040);
             } else {
               ensureOpenStoreListIsMutable();
               openStoreList_.addAll(other.openStoreList_);
@@ -1529,7 +1547,7 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
               openStoreListBuilder_.dispose();
               openStoreListBuilder_ = null;
               openStoreList_ = other.openStoreList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000040);
               openStoreListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetOpenStoreListFieldBuilder() : null;
@@ -1538,108 +1556,90 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
             }
           }
         }
-        if (!other.pHKDBBBLAEE_.isEmpty()) {
-          if (pHKDBBBLAEE_.isEmpty()) {
-            pHKDBBBLAEE_ = other.pHKDBBBLAEE_;
-            pHKDBBBLAEE_.makeImmutable();
-            bitField0_ |= 0x00000002;
+        if (!other.pACEKHJMGPD_.isEmpty()) {
+          if (pACEKHJMGPD_.isEmpty()) {
+            pACEKHJMGPD_ = other.pACEKHJMGPD_;
+            pACEKHJMGPD_.makeImmutable();
+            bitField0_ |= 0x00000080;
           } else {
-            ensurePHKDBBBLAEEIsMutable();
-            pHKDBBBLAEE_.addAll(other.pHKDBBBLAEE_);
+            ensurePACEKHJMGPDIsMutable();
+            pACEKHJMGPD_.addAll(other.pACEKHJMGPD_);
           }
           onChanged();
         }
-        if (other.hasDealInfo()) {
-          mergeDealInfo(other.getDealInfo());
+        if (other.getFCGNOAGBGLC() != false) {
+          setFCGNOAGBGLC(other.getFCGNOAGBGLC());
         }
-        if (!other.ePNGDFELGLH_.isEmpty()) {
-          if (ePNGDFELGLH_.isEmpty()) {
-            ePNGDFELGLH_ = other.ePNGDFELGLH_;
-            ePNGDFELGLH_.makeImmutable();
-            bitField0_ |= 0x00000008;
+        if (other.getLDDCAOEGBBB() != false) {
+          setLDDCAOEGBBB(other.getLDDCAOEGBBB());
+        }
+        if (!other.aNDKDDOJCEI_.isEmpty()) {
+          if (aNDKDDOJCEI_.isEmpty()) {
+            aNDKDDOJCEI_ = other.aNDKDDOJCEI_;
+            aNDKDDOJCEI_.makeImmutable();
+            bitField0_ |= 0x00000400;
           } else {
-            ensureEPNGDFELGLHIsMutable();
-            ePNGDFELGLH_.addAll(other.ePNGDFELGLH_);
+            ensureANDKDDOJCEIIsMutable();
+            aNDKDDOJCEI_.addAll(other.aNDKDDOJCEI_);
           }
           onChanged();
         }
-        if (!other.aMOAMHMFPJE_.isEmpty()) {
-          if (aMOAMHMFPJE_.isEmpty()) {
-            aMOAMHMFPJE_ = other.aMOAMHMFPJE_;
-            aMOAMHMFPJE_.makeImmutable();
-            bitField0_ |= 0x00000010;
+        if (!other.kHEPMKIPOEB_.isEmpty()) {
+          if (kHEPMKIPOEB_.isEmpty()) {
+            kHEPMKIPOEB_ = other.kHEPMKIPOEB_;
+            kHEPMKIPOEB_.makeImmutable();
+            bitField0_ |= 0x00000800;
           } else {
-            ensureAMOAMHMFPJEIsMutable();
-            aMOAMHMFPJE_.addAll(other.aMOAMHMFPJE_);
+            ensureKHEPMKIPOEBIsMutable();
+            kHEPMKIPOEB_.addAll(other.kHEPMKIPOEB_);
           }
           onChanged();
         }
-        if (!other.fIEEOEHEEHP_.isEmpty()) {
-          if (fIEEOEHEEHP_.isEmpty()) {
-            fIEEOEHEEHP_ = other.fIEEOEHEEHP_;
-            fIEEOEHEEHP_.makeImmutable();
-            bitField0_ |= 0x00000020;
+        if (other.getNEEADNNICAK() != 0) {
+          setNEEADNNICAK(other.getNEEADNNICAK());
+        }
+        if (other.getOGHKBPBCDJC() != 0) {
+          setOGHKBPBCDJC(other.getOGHKBPBCDJC());
+        }
+        if (!other.bBBGMPCBDEE_.isEmpty()) {
+          if (bBBGMPCBDEE_.isEmpty()) {
+            bBBGMPCBDEE_ = other.bBBGMPCBDEE_;
+            bBBGMPCBDEE_.makeImmutable();
+            bitField0_ |= 0x00004000;
           } else {
-            ensureFIEEOEHEEHPIsMutable();
-            fIEEOEHEEHP_.addAll(other.fIEEOEHEEHP_);
+            ensureBBBGMPCBDEEIsMutable();
+            bBBGMPCBDEE_.addAll(other.bBBGMPCBDEE_);
           }
           onChanged();
         }
-        if (!other.iCAGNFOEFIB_.isEmpty()) {
-          if (iCAGNFOEFIB_.isEmpty()) {
-            iCAGNFOEFIB_ = other.iCAGNFOEFIB_;
-            iCAGNFOEFIB_.makeImmutable();
-            bitField0_ |= 0x00000040;
+        if (other.getJLBCEGONBOE() != false) {
+          setJLBCEGONBOE(other.getJLBCEGONBOE());
+        }
+        if (other.getMFKLLPGEMIN() != false) {
+          setMFKLLPGEMIN(other.getMFKLLPGEMIN());
+        }
+        if (other.getDHPHBDKKABK() != false) {
+          setDHPHBDKKABK(other.getDHPHBDKKABK());
+        }
+        if (!other.aDKOMLOGFGN_.isEmpty()) {
+          if (aDKOMLOGFGN_.isEmpty()) {
+            aDKOMLOGFGN_ = other.aDKOMLOGFGN_;
+            aDKOMLOGFGN_.makeImmutable();
+            bitField0_ |= 0x00040000;
           } else {
-            ensureICAGNFOEFIBIsMutable();
-            iCAGNFOEFIB_.addAll(other.iCAGNFOEFIB_);
+            ensureADKOMLOGFGNIsMutable();
+            aDKOMLOGFGN_.addAll(other.aDKOMLOGFGN_);
           }
           onChanged();
         }
-        internalGetMutableBargainInfoMap().mergeFrom(
-            other.internalGetBargainInfoMap());
-        bitField0_ |= 0x00000080;
-        if (other.getHJJABBNNCIA() != 0) {
-          setHJJABBNNCIA(other.getHJJABBNNCIA());
+        if (other.getDFPNPHCEEAF() != 0) {
+          setDFPNPHCEEAF(other.getDFPNPHCEEAF());
         }
-        if (other.getCJJINCMINEC() != false) {
-          setCJJINCMINEC(other.getCJJINCMINEC());
+        if (other.getFGPJDIOICPK() != 0) {
+          setFGPJDIOICPK(other.getFGPJDIOICPK());
         }
-        if (other.getLCBHLDGCDOJ() != false) {
-          setLCBHLDGCDOJ(other.getLCBHLDGCDOJ());
-        }
-        if (other.getJLDIGMDFJFL() != false) {
-          setJLDIGMDFJFL(other.getJLDIGMDFJFL());
-        }
-        if (other.getEFJKNJAGNFI() != false) {
-          setEFJKNJAGNFI(other.getEFJKNJAGNFI());
-        }
-        if (other.getGFADKEIEMJI() != false) {
-          setGFADKEIEMJI(other.getGFADKEIEMJI());
-        }
-        if (other.getJOMKHCMAPLM() != false) {
-          setJOMKHCMAPLM(other.getJOMKHCMAPLM());
-        }
-        if (other.getJIMBIKEHCHI() != false) {
-          setJIMBIKEHCHI(other.getJIMBIKEHCHI());
-        }
-        if (other.getPBDCICBAKEA() != false) {
-          setPBDCICBAKEA(other.getPBDCICBAKEA());
-        }
-        if (other.getStoreRound() != 0) {
-          setStoreRound(other.getStoreRound());
-        }
-        if (other.getOGPLNOGAOGB() != 0) {
-          setOGPLNOGAOGB(other.getOGPLNOGAOGB());
-        }
-        if (other.getJDPHFJIIPAB() != 0) {
-          setJDPHFJIIPAB(other.getJDPHFJIIPAB());
-        }
-        if (other.getHelpSkillId() != 0) {
-          setHelpSkillId(other.getHelpSkillId());
-        }
-        if (other.getILEKNBEOBOG() != 0) {
-          setILEKNBEOBOG(other.getILEKNBEOBOG());
+        if (other.getIKNEDFNNNDE() != 0) {
+          setIKNEDFNNNDE(other.getIKNEDFNNNDE());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1665,22 +1665,42 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
+              case 8: {
+                hIOHKBAPEHL_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
               case 18: {
                 input.readMessage(
                     internalGetDealInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
+              case 24: {
+                hICLCMCJNHH_ = input.readBool();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
               case 34: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Boolean>
                 bargainInfoMap__ = input.readMessage(
                     BargainInfoMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableBargainInfoMap().getMutableMap().put(
                     bargainInfoMap__.getKey(), bargainInfoMap__.getValue());
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
+              case 40: {
+                cFFECBKCBFM_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                cDBKIGJIJJA_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               case 58: {
                 emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo m =
                     input.readMessage(
@@ -1694,156 +1714,136 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
                 }
                 break;
               } // case 58
-              case 160000: {
+              case 64: {
                 int v = input.readUInt32();
-                ensurePHKDBBBLAEEIsMutable();
-                pHKDBBBLAEE_.addInt(v);
+                ensurePACEKHJMGPDIsMutable();
+                pACEKHJMGPD_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensurePHKDBBBLAEEIsMutable();
+                ensurePACEKHJMGPDIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  pHKDBBBLAEE_.addInt(input.readUInt32());
+                  pACEKHJMGPD_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureEPNGDFELGLHIsMutable();
-                ePNGDFELGLH_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureEPNGDFELGLHIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  ePNGDFELGLH_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
-              case 160016: {
-                int v = input.readUInt32();
-                ensureAMOAMHMFPJEIsMutable();
-                aMOAMHMFPJE_.addInt(v);
-                break;
-              } // case 160016
-              case 160018: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureAMOAMHMFPJEIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  aMOAMHMFPJE_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160018
-              case 160024: {
-                int v = input.readUInt32();
-                ensureFIEEOEHEEHPIsMutable();
-                fIEEOEHEEHP_.addInt(v);
-                break;
-              } // case 160024
-              case 160026: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureFIEEOEHEEHPIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  fIEEOEHEEHP_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160026
-              case 160032: {
-                int v = input.readUInt32();
-                ensureICAGNFOEFIBIsMutable();
-                iCAGNFOEFIB_.addInt(v);
-                break;
-              } // case 160032
-              case 160034: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureICAGNFOEFIBIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  iCAGNFOEFIB_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160034
-              case 160040: {
-                hJJABBNNCIA_ = input.readUInt32();
+              } // case 66
+              case 72: {
+                fCGNOAGBGLC_ = input.readBool();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160040
-              case 160048: {
-                cJJINCMINEC_ = input.readBool();
+              } // case 72
+              case 80: {
+                lDDCAOEGBBB_ = input.readBool();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 160048
-              case 160056: {
-                lCBHLDGCDOJ_ = input.readBool();
-                bitField0_ |= 0x00000400;
+              } // case 80
+              case 88: {
+                int v = input.readUInt32();
+                ensureANDKDDOJCEIIsMutable();
+                aNDKDDOJCEI_.addInt(v);
                 break;
-              } // case 160056
-              case 160064: {
-                jLDIGMDFJFL_ = input.readBool();
-                bitField0_ |= 0x00000800;
+              } // case 88
+              case 90: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureANDKDDOJCEIIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  aNDKDDOJCEI_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
                 break;
-              } // case 160064
-              case 160072: {
-                eFJKNJAGNFI_ = input.readBool();
+              } // case 90
+              case 96: {
+                int v = input.readUInt32();
+                ensureKHEPMKIPOEBIsMutable();
+                kHEPMKIPOEB_.addInt(v);
+                break;
+              } // case 96
+              case 98: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureKHEPMKIPOEBIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  kHEPMKIPOEB_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 98
+              case 104: {
+                nEEADNNICAK_ = input.readUInt32();
                 bitField0_ |= 0x00001000;
                 break;
-              } // case 160072
-              case 160080: {
-                gFADKEIEMJI_ = input.readBool();
+              } // case 104
+              case 112: {
+                oGHKBPBCDJC_ = input.readUInt32();
                 bitField0_ |= 0x00002000;
                 break;
-              } // case 160080
-              case 160088: {
-                jOMKHCMAPLM_ = input.readBool();
-                bitField0_ |= 0x00004000;
+              } // case 112
+              case 120: {
+                int v = input.readUInt32();
+                ensureBBBGMPCBDEEIsMutable();
+                bBBGMPCBDEE_.addInt(v);
                 break;
-              } // case 160088
-              case 160096: {
-                jIMBIKEHCHI_ = input.readBool();
+              } // case 120
+              case 122: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureBBBGMPCBDEEIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  bBBGMPCBDEE_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 122
+              case 128: {
+                jLBCEGONBOE_ = input.readBool();
                 bitField0_ |= 0x00008000;
                 break;
-              } // case 160096
-              case 160104: {
-                pBDCICBAKEA_ = input.readBool();
+              } // case 128
+              case 136: {
+                mFKLLPGEMIN_ = input.readBool();
                 bitField0_ |= 0x00010000;
                 break;
-              } // case 160104
-              case 160112: {
-                storeRound_ = input.readUInt32();
+              } // case 136
+              case 144: {
+                dHPHBDKKABK_ = input.readBool();
                 bitField0_ |= 0x00020000;
                 break;
-              } // case 160112
-              case 160120: {
-                oGPLNOGAOGB_ = input.readUInt32();
-                bitField0_ |= 0x00040000;
+              } // case 144
+              case 152: {
+                int v = input.readUInt32();
+                ensureADKOMLOGFGNIsMutable();
+                aDKOMLOGFGN_.addInt(v);
                 break;
-              } // case 160120
-              case 160128: {
-                jDPHFJIIPAB_ = input.readUInt32();
+              } // case 152
+              case 154: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureADKOMLOGFGNIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  aDKOMLOGFGN_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 154
+              case 160: {
+                dFPNPHCEEAF_ = input.readUInt32();
                 bitField0_ |= 0x00080000;
                 break;
-              } // case 160128
-              case 160136: {
-                helpSkillId_ = input.readUInt32();
+              } // case 160
+              case 168: {
+                fGPJDIOICPK_ = input.readUInt32();
                 bitField0_ |= 0x00100000;
                 break;
-              } // case 160136
-              case 160144: {
-                iLEKNBEOBOG_ = input.readUInt32();
+              } // case 168
+              case 176: {
+                iKNEDFNNNDE_ = input.readUInt32();
                 bitField0_ |= 0x00200000;
                 break;
-              } // case 160144
+              } // case 176
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1861,12 +1861,384 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
+      private boolean hIOHKBAPEHL_ ;
+      /**
+       * <code>bool HIOHKBAPEHL = 1;</code>
+       * @return The hIOHKBAPEHL.
+       */
+      @java.lang.Override
+      public boolean getHIOHKBAPEHL() {
+        return hIOHKBAPEHL_;
+      }
+      /**
+       * <code>bool HIOHKBAPEHL = 1;</code>
+       * @param value The hIOHKBAPEHL to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHIOHKBAPEHL(boolean value) {
+
+        hIOHKBAPEHL_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool HIOHKBAPEHL = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHIOHKBAPEHL() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        hIOHKBAPEHL_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo dealInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfoOrBuilder> dealInfoBuilder_;
+      /**
+       * <code>.VintageMarketDealInfo deal_info = 2;</code>
+       * @return Whether the dealInfo field is set.
+       */
+      public boolean hasDealInfo() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <code>.VintageMarketDealInfo deal_info = 2;</code>
+       * @return The dealInfo.
+       */
+      public emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo getDealInfo() {
+        if (dealInfoBuilder_ == null) {
+          return dealInfo_ == null ? emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.getDefaultInstance() : dealInfo_;
+        } else {
+          return dealInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.VintageMarketDealInfo deal_info = 2;</code>
+       */
+      public Builder setDealInfo(emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo value) {
+        if (dealInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          dealInfo_ = value;
+        } else {
+          dealInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.VintageMarketDealInfo deal_info = 2;</code>
+       */
+      public Builder setDealInfo(
+          emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder builderForValue) {
+        if (dealInfoBuilder_ == null) {
+          dealInfo_ = builderForValue.build();
+        } else {
+          dealInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.VintageMarketDealInfo deal_info = 2;</code>
+       */
+      public Builder mergeDealInfo(emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo value) {
+        if (dealInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            dealInfo_ != null &&
+            dealInfo_ != emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.getDefaultInstance()) {
+            getDealInfoBuilder().mergeFrom(value);
+          } else {
+            dealInfo_ = value;
+          }
+        } else {
+          dealInfoBuilder_.mergeFrom(value);
+        }
+        if (dealInfo_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.VintageMarketDealInfo deal_info = 2;</code>
+       */
+      public Builder clearDealInfo() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        dealInfo_ = null;
+        if (dealInfoBuilder_ != null) {
+          dealInfoBuilder_.dispose();
+          dealInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.VintageMarketDealInfo deal_info = 2;</code>
+       */
+      public emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder getDealInfoBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return internalGetDealInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.VintageMarketDealInfo deal_info = 2;</code>
+       */
+      public emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfoOrBuilder getDealInfoOrBuilder() {
+        if (dealInfoBuilder_ != null) {
+          return dealInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return dealInfo_ == null ?
+              emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.getDefaultInstance() : dealInfo_;
+        }
+      }
+      /**
+       * <code>.VintageMarketDealInfo deal_info = 2;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfoOrBuilder> 
+          internalGetDealInfoFieldBuilder() {
+        if (dealInfoBuilder_ == null) {
+          dealInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfoOrBuilder>(
+                  getDealInfo(),
+                  getParentForChildren(),
+                  isClean());
+          dealInfo_ = null;
+        }
+        return dealInfoBuilder_;
+      }
+
+      private boolean hICLCMCJNHH_ ;
+      /**
+       * <code>bool HICLCMCJNHH = 3;</code>
+       * @return The hICLCMCJNHH.
+       */
+      @java.lang.Override
+      public boolean getHICLCMCJNHH() {
+        return hICLCMCJNHH_;
+      }
+      /**
+       * <code>bool HICLCMCJNHH = 3;</code>
+       * @param value The hICLCMCJNHH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHICLCMCJNHH(boolean value) {
+
+        hICLCMCJNHH_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool HICLCMCJNHH = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHICLCMCJNHH() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        hICLCMCJNHH_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Boolean> bargainInfoMap_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Boolean>
+          internalGetBargainInfoMap() {
+        if (bargainInfoMap_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              BargainInfoMapDefaultEntryHolder.defaultEntry);
+        }
+        return bargainInfoMap_;
+      }
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Boolean>
+          internalGetMutableBargainInfoMap() {
+        if (bargainInfoMap_ == null) {
+          bargainInfoMap_ = com.google.protobuf.MapField.newMapField(
+              BargainInfoMapDefaultEntryHolder.defaultEntry);
+        }
+        if (!bargainInfoMap_.isMutable()) {
+          bargainInfoMap_ = bargainInfoMap_.copy();
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return bargainInfoMap_;
+      }
+      public int getBargainInfoMapCount() {
+        return internalGetBargainInfoMap().getMap().size();
+      }
+      /**
+       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
+       */
+      @java.lang.Override
+      public boolean containsBargainInfoMap(
+          int key) {
+
+        return internalGetBargainInfoMap().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getBargainInfoMapMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Boolean> getBargainInfoMap() {
+        return getBargainInfoMapMap();
+      }
+      /**
+       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, java.lang.Boolean> getBargainInfoMapMap() {
+        return internalGetBargainInfoMap().getMap();
+      }
+      /**
+       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
+       */
+      @java.lang.Override
+      public boolean getBargainInfoMapOrDefault(
+          int key,
+          boolean defaultValue) {
+
+        java.util.Map<java.lang.Integer, java.lang.Boolean> map =
+            internalGetBargainInfoMap().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
+       */
+      @java.lang.Override
+      public boolean getBargainInfoMapOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Boolean> map =
+            internalGetBargainInfoMap().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearBargainInfoMap() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        internalGetMutableBargainInfoMap().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
+       */
+      public Builder removeBargainInfoMap(
+          int key) {
+
+        internalGetMutableBargainInfoMap().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Boolean>
+          getMutableBargainInfoMap() {
+        bitField0_ |= 0x00000008;
+        return internalGetMutableBargainInfoMap().getMutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
+       */
+      public Builder putBargainInfoMap(
+          int key,
+          boolean value) {
+
+
+        internalGetMutableBargainInfoMap().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000008;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
+       */
+      public Builder putAllBargainInfoMap(
+          java.util.Map<java.lang.Integer, java.lang.Boolean> values) {
+        internalGetMutableBargainInfoMap().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000008;
+        return this;
+      }
+
+      private boolean cFFECBKCBFM_ ;
+      /**
+       * <code>bool CFFECBKCBFM = 5;</code>
+       * @return The cFFECBKCBFM.
+       */
+      @java.lang.Override
+      public boolean getCFFECBKCBFM() {
+        return cFFECBKCBFM_;
+      }
+      /**
+       * <code>bool CFFECBKCBFM = 5;</code>
+       * @param value The cFFECBKCBFM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCFFECBKCBFM(boolean value) {
+
+        cFFECBKCBFM_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool CFFECBKCBFM = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCFFECBKCBFM() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        cFFECBKCBFM_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int cDBKIGJIJJA_ ;
+      /**
+       * <code>uint32 CDBKIGJIJJA = 6;</code>
+       * @return The cDBKIGJIJJA.
+       */
+      @java.lang.Override
+      public int getCDBKIGJIJJA() {
+        return cDBKIGJIJJA_;
+      }
+      /**
+       * <code>uint32 CDBKIGJIJJA = 6;</code>
+       * @param value The cDBKIGJIJJA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCDBKIGJIJJA(int value) {
+
+        cDBKIGJIJJA_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 CDBKIGJIJJA = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCDBKIGJIJJA() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        cDBKIGJIJJA_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo> openStoreList_ =
         java.util.Collections.emptyList();
       private void ensureOpenStoreListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000040) != 0)) {
           openStoreList_ = new java.util.ArrayList<emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo>(openStoreList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000040;
          }
       }
 
@@ -2010,7 +2382,7 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
       public Builder clearOpenStoreList() {
         if (openStoreListBuilder_ == null) {
           openStoreList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000040);
           onChanged();
         } else {
           openStoreListBuilder_.clear();
@@ -2087,7 +2459,7 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
           openStoreListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo, emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfo.Builder, emu.grasscutter.net.proto.VintageMarketStoreInfoOuterClass.VintageMarketStoreInfoOrBuilder>(
                   openStoreList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000040) != 0),
                   getParentForChildren(),
                   isClean());
           openStoreList_ = null;
@@ -2095,1114 +2467,742 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
         return openStoreListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList pHKDBBBLAEE_ = emptyIntList();
-      private void ensurePHKDBBBLAEEIsMutable() {
-        if (!pHKDBBBLAEE_.isModifiable()) {
-          pHKDBBBLAEE_ = makeMutableCopy(pHKDBBBLAEE_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-       * @return A list containing the pHKDBBBLAEE.
-       */
-      public java.util.List<java.lang.Integer>
-          getPHKDBBBLAEEList() {
-        pHKDBBBLAEE_.makeImmutable();
-        return pHKDBBBLAEE_;
-      }
-      /**
-       * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-       * @return The count of pHKDBBBLAEE.
-       */
-      public int getPHKDBBBLAEECount() {
-        return pHKDBBBLAEE_.size();
-      }
-      /**
-       * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The pHKDBBBLAEE at the given index.
-       */
-      public int getPHKDBBBLAEE(int index) {
-        return pHKDBBBLAEE_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The pHKDBBBLAEE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPHKDBBBLAEE(
-          int index, int value) {
-
-        ensurePHKDBBBLAEEIsMutable();
-        pHKDBBBLAEE_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-       * @param value The pHKDBBBLAEE to add.
-       * @return This builder for chaining.
-       */
-      public Builder addPHKDBBBLAEE(int value) {
-
-        ensurePHKDBBBLAEEIsMutable();
-        pHKDBBBLAEE_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-       * @param values The pHKDBBBLAEE to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPHKDBBBLAEE(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensurePHKDBBBLAEEIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, pHKDBBBLAEE_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 PHKDBBBLAEE = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPHKDBBBLAEE() {
-        pHKDBBBLAEE_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo dealInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfoOrBuilder> dealInfoBuilder_;
-      /**
-       * <code>.VintageMarketDealInfo deal_info = 2;</code>
-       * @return Whether the dealInfo field is set.
-       */
-      public boolean hasDealInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.VintageMarketDealInfo deal_info = 2;</code>
-       * @return The dealInfo.
-       */
-      public emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo getDealInfo() {
-        if (dealInfoBuilder_ == null) {
-          return dealInfo_ == null ? emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.getDefaultInstance() : dealInfo_;
-        } else {
-          return dealInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.VintageMarketDealInfo deal_info = 2;</code>
-       */
-      public Builder setDealInfo(emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo value) {
-        if (dealInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          dealInfo_ = value;
-        } else {
-          dealInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.VintageMarketDealInfo deal_info = 2;</code>
-       */
-      public Builder setDealInfo(
-          emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder builderForValue) {
-        if (dealInfoBuilder_ == null) {
-          dealInfo_ = builderForValue.build();
-        } else {
-          dealInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.VintageMarketDealInfo deal_info = 2;</code>
-       */
-      public Builder mergeDealInfo(emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo value) {
-        if (dealInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            dealInfo_ != null &&
-            dealInfo_ != emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.getDefaultInstance()) {
-            getDealInfoBuilder().mergeFrom(value);
-          } else {
-            dealInfo_ = value;
-          }
-        } else {
-          dealInfoBuilder_.mergeFrom(value);
-        }
-        if (dealInfo_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.VintageMarketDealInfo deal_info = 2;</code>
-       */
-      public Builder clearDealInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        dealInfo_ = null;
-        if (dealInfoBuilder_ != null) {
-          dealInfoBuilder_.dispose();
-          dealInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.VintageMarketDealInfo deal_info = 2;</code>
-       */
-      public emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder getDealInfoBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetDealInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.VintageMarketDealInfo deal_info = 2;</code>
-       */
-      public emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfoOrBuilder getDealInfoOrBuilder() {
-        if (dealInfoBuilder_ != null) {
-          return dealInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return dealInfo_ == null ?
-              emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.getDefaultInstance() : dealInfo_;
-        }
-      }
-      /**
-       * <code>.VintageMarketDealInfo deal_info = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfoOrBuilder> 
-          internalGetDealInfoFieldBuilder() {
-        if (dealInfoBuilder_ == null) {
-          dealInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfo.Builder, emu.grasscutter.net.proto.VintageMarketDealInfoOuterClass.VintageMarketDealInfoOrBuilder>(
-                  getDealInfo(),
-                  getParentForChildren(),
-                  isClean());
-          dealInfo_ = null;
-        }
-        return dealInfoBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList ePNGDFELGLH_ = emptyIntList();
-      private void ensureEPNGDFELGLHIsMutable() {
-        if (!ePNGDFELGLH_.isModifiable()) {
-          ePNGDFELGLH_ = makeMutableCopy(ePNGDFELGLH_);
-        }
-        bitField0_ |= 0x00000008;
-      }
-      /**
-       * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-       * @return A list containing the ePNGDFELGLH.
-       */
-      public java.util.List<java.lang.Integer>
-          getEPNGDFELGLHList() {
-        ePNGDFELGLH_.makeImmutable();
-        return ePNGDFELGLH_;
-      }
-      /**
-       * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-       * @return The count of ePNGDFELGLH.
-       */
-      public int getEPNGDFELGLHCount() {
-        return ePNGDFELGLH_.size();
-      }
-      /**
-       * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The ePNGDFELGLH at the given index.
-       */
-      public int getEPNGDFELGLH(int index) {
-        return ePNGDFELGLH_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The ePNGDFELGLH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEPNGDFELGLH(
-          int index, int value) {
-
-        ensureEPNGDFELGLHIsMutable();
-        ePNGDFELGLH_.setInt(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-       * @param value The ePNGDFELGLH to add.
-       * @return This builder for chaining.
-       */
-      public Builder addEPNGDFELGLH(int value) {
-
-        ensureEPNGDFELGLHIsMutable();
-        ePNGDFELGLH_.addInt(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-       * @param values The ePNGDFELGLH to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllEPNGDFELGLH(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureEPNGDFELGLHIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, ePNGDFELGLH_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 EPNGDFELGLH = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEPNGDFELGLH() {
-        ePNGDFELGLH_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList aMOAMHMFPJE_ = emptyIntList();
-      private void ensureAMOAMHMFPJEIsMutable() {
-        if (!aMOAMHMFPJE_.isModifiable()) {
-          aMOAMHMFPJE_ = makeMutableCopy(aMOAMHMFPJE_);
-        }
-        bitField0_ |= 0x00000010;
-      }
-      /**
-       * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-       * @return A list containing the aMOAMHMFPJE.
-       */
-      public java.util.List<java.lang.Integer>
-          getAMOAMHMFPJEList() {
-        aMOAMHMFPJE_.makeImmutable();
-        return aMOAMHMFPJE_;
-      }
-      /**
-       * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-       * @return The count of aMOAMHMFPJE.
-       */
-      public int getAMOAMHMFPJECount() {
-        return aMOAMHMFPJE_.size();
-      }
-      /**
-       * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-       * @param index The index of the element to return.
-       * @return The aMOAMHMFPJE at the given index.
-       */
-      public int getAMOAMHMFPJE(int index) {
-        return aMOAMHMFPJE_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-       * @param index The index to set the value at.
-       * @param value The aMOAMHMFPJE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAMOAMHMFPJE(
-          int index, int value) {
-
-        ensureAMOAMHMFPJEIsMutable();
-        aMOAMHMFPJE_.setInt(index, value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-       * @param value The aMOAMHMFPJE to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAMOAMHMFPJE(int value) {
-
-        ensureAMOAMHMFPJEIsMutable();
-        aMOAMHMFPJE_.addInt(value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-       * @param values The aMOAMHMFPJE to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllAMOAMHMFPJE(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureAMOAMHMFPJEIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, aMOAMHMFPJE_);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 AMOAMHMFPJE = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAMOAMHMFPJE() {
-        aMOAMHMFPJE_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList fIEEOEHEEHP_ = emptyIntList();
-      private void ensureFIEEOEHEEHPIsMutable() {
-        if (!fIEEOEHEEHP_.isModifiable()) {
-          fIEEOEHEEHP_ = makeMutableCopy(fIEEOEHEEHP_);
-        }
-        bitField0_ |= 0x00000020;
-      }
-      /**
-       * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-       * @return A list containing the fIEEOEHEEHP.
-       */
-      public java.util.List<java.lang.Integer>
-          getFIEEOEHEEHPList() {
-        fIEEOEHEEHP_.makeImmutable();
-        return fIEEOEHEEHP_;
-      }
-      /**
-       * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-       * @return The count of fIEEOEHEEHP.
-       */
-      public int getFIEEOEHEEHPCount() {
-        return fIEEOEHEEHP_.size();
-      }
-      /**
-       * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-       * @param index The index of the element to return.
-       * @return The fIEEOEHEEHP at the given index.
-       */
-      public int getFIEEOEHEEHP(int index) {
-        return fIEEOEHEEHP_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-       * @param index The index to set the value at.
-       * @param value The fIEEOEHEEHP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFIEEOEHEEHP(
-          int index, int value) {
-
-        ensureFIEEOEHEEHPIsMutable();
-        fIEEOEHEEHP_.setInt(index, value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-       * @param value The fIEEOEHEEHP to add.
-       * @return This builder for chaining.
-       */
-      public Builder addFIEEOEHEEHP(int value) {
-
-        ensureFIEEOEHEEHPIsMutable();
-        fIEEOEHEEHP_.addInt(value);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-       * @param values The fIEEOEHEEHP to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllFIEEOEHEEHP(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureFIEEOEHEEHPIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, fIEEOEHEEHP_);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 FIEEOEHEEHP = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFIEEOEHEEHP() {
-        fIEEOEHEEHP_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList iCAGNFOEFIB_ = emptyIntList();
-      private void ensureICAGNFOEFIBIsMutable() {
-        if (!iCAGNFOEFIB_.isModifiable()) {
-          iCAGNFOEFIB_ = makeMutableCopy(iCAGNFOEFIB_);
-        }
-        bitField0_ |= 0x00000040;
-      }
-      /**
-       * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-       * @return A list containing the iCAGNFOEFIB.
-       */
-      public java.util.List<java.lang.Integer>
-          getICAGNFOEFIBList() {
-        iCAGNFOEFIB_.makeImmutable();
-        return iCAGNFOEFIB_;
-      }
-      /**
-       * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-       * @return The count of iCAGNFOEFIB.
-       */
-      public int getICAGNFOEFIBCount() {
-        return iCAGNFOEFIB_.size();
-      }
-      /**
-       * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-       * @param index The index of the element to return.
-       * @return The iCAGNFOEFIB at the given index.
-       */
-      public int getICAGNFOEFIB(int index) {
-        return iCAGNFOEFIB_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-       * @param index The index to set the value at.
-       * @param value The iCAGNFOEFIB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setICAGNFOEFIB(
-          int index, int value) {
-
-        ensureICAGNFOEFIBIsMutable();
-        iCAGNFOEFIB_.setInt(index, value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-       * @param value The iCAGNFOEFIB to add.
-       * @return This builder for chaining.
-       */
-      public Builder addICAGNFOEFIB(int value) {
-
-        ensureICAGNFOEFIBIsMutable();
-        iCAGNFOEFIB_.addInt(value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-       * @param values The iCAGNFOEFIB to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllICAGNFOEFIB(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureICAGNFOEFIBIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, iCAGNFOEFIB_);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 ICAGNFOEFIB = 20004;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearICAGNFOEFIB() {
-        iCAGNFOEFIB_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Boolean> bargainInfoMap_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Boolean>
-          internalGetBargainInfoMap() {
-        if (bargainInfoMap_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              BargainInfoMapDefaultEntryHolder.defaultEntry);
-        }
-        return bargainInfoMap_;
-      }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Boolean>
-          internalGetMutableBargainInfoMap() {
-        if (bargainInfoMap_ == null) {
-          bargainInfoMap_ = com.google.protobuf.MapField.newMapField(
-              BargainInfoMapDefaultEntryHolder.defaultEntry);
-        }
-        if (!bargainInfoMap_.isMutable()) {
-          bargainInfoMap_ = bargainInfoMap_.copy();
+      private com.google.protobuf.Internal.IntList pACEKHJMGPD_ = emptyIntList();
+      private void ensurePACEKHJMGPDIsMutable() {
+        if (!pACEKHJMGPD_.isModifiable()) {
+          pACEKHJMGPD_ = makeMutableCopy(pACEKHJMGPD_);
         }
         bitField0_ |= 0x00000080;
+      }
+      /**
+       * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+       * @return A list containing the pACEKHJMGPD.
+       */
+      public java.util.List<java.lang.Integer>
+          getPACEKHJMGPDList() {
+        pACEKHJMGPD_.makeImmutable();
+        return pACEKHJMGPD_;
+      }
+      /**
+       * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+       * @return The count of pACEKHJMGPD.
+       */
+      public int getPACEKHJMGPDCount() {
+        return pACEKHJMGPD_.size();
+      }
+      /**
+       * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+       * @param index The index of the element to return.
+       * @return The pACEKHJMGPD at the given index.
+       */
+      public int getPACEKHJMGPD(int index) {
+        return pACEKHJMGPD_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+       * @param index The index to set the value at.
+       * @param value The pACEKHJMGPD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPACEKHJMGPD(
+          int index, int value) {
+
+        ensurePACEKHJMGPDIsMutable();
+        pACEKHJMGPD_.setInt(index, value);
+        bitField0_ |= 0x00000080;
         onChanged();
-        return bargainInfoMap_;
-      }
-      public int getBargainInfoMapCount() {
-        return internalGetBargainInfoMap().getMap().size();
+        return this;
       }
       /**
-       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
+       * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+       * @param value The pACEKHJMGPD to add.
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      public boolean containsBargainInfoMap(
-          int key) {
+      public Builder addPACEKHJMGPD(int value) {
 
-        return internalGetBargainInfoMap().getMap().containsKey(key);
+        ensurePACEKHJMGPDIsMutable();
+        pACEKHJMGPD_.addInt(value);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
       }
       /**
-       * Use {@link #getBargainInfoMapMap()} instead.
+       * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+       * @param values The pACEKHJMGPD to add.
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Boolean> getBargainInfoMap() {
-        return getBargainInfoMapMap();
+      public Builder addAllPACEKHJMGPD(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensurePACEKHJMGPDIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, pACEKHJMGPD_);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
       }
       /**
-       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
+       * <code>repeated uint32 PACEKHJMGPD = 8;</code>
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Boolean> getBargainInfoMapMap() {
-        return internalGetBargainInfoMap().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
-       */
-      @java.lang.Override
-      public boolean getBargainInfoMapOrDefault(
-          int key,
-          boolean defaultValue) {
-
-        java.util.Map<java.lang.Integer, java.lang.Boolean> map =
-            internalGetBargainInfoMap().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
-       */
-      @java.lang.Override
-      public boolean getBargainInfoMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Boolean> map =
-            internalGetBargainInfoMap().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearBargainInfoMap() {
+      public Builder clearPACEKHJMGPD() {
+        pACEKHJMGPD_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000080);
-        internalGetMutableBargainInfoMap().getMutableMap()
-            .clear();
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
-       */
-      public Builder removeBargainInfoMap(
-          int key) {
-
-        internalGetMutableBargainInfoMap().getMutableMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Boolean>
-          getMutableBargainInfoMap() {
-        bitField0_ |= 0x00000080;
-        return internalGetMutableBargainInfoMap().getMutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
-       */
-      public Builder putBargainInfoMap(
-          int key,
-          boolean value) {
-
-
-        internalGetMutableBargainInfoMap().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000080;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, bool&gt; bargain_info_map = 4;</code>
-       */
-      public Builder putAllBargainInfoMap(
-          java.util.Map<java.lang.Integer, java.lang.Boolean> values) {
-        internalGetMutableBargainInfoMap().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000080;
+        onChanged();
         return this;
       }
 
-      private int hJJABBNNCIA_ ;
+      private boolean fCGNOAGBGLC_ ;
       /**
-       * <code>uint32 HJJABBNNCIA = 20005;</code>
-       * @return The hJJABBNNCIA.
+       * <code>bool FCGNOAGBGLC = 9;</code>
+       * @return The fCGNOAGBGLC.
        */
       @java.lang.Override
-      public int getHJJABBNNCIA() {
-        return hJJABBNNCIA_;
+      public boolean getFCGNOAGBGLC() {
+        return fCGNOAGBGLC_;
       }
       /**
-       * <code>uint32 HJJABBNNCIA = 20005;</code>
-       * @param value The hJJABBNNCIA to set.
+       * <code>bool FCGNOAGBGLC = 9;</code>
+       * @param value The fCGNOAGBGLC to set.
        * @return This builder for chaining.
        */
-      public Builder setHJJABBNNCIA(int value) {
+      public Builder setFCGNOAGBGLC(boolean value) {
 
-        hJJABBNNCIA_ = value;
+        fCGNOAGBGLC_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 HJJABBNNCIA = 20005;</code>
+       * <code>bool FCGNOAGBGLC = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHJJABBNNCIA() {
+      public Builder clearFCGNOAGBGLC() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        hJJABBNNCIA_ = 0;
+        fCGNOAGBGLC_ = false;
         onChanged();
         return this;
       }
 
-      private boolean cJJINCMINEC_ ;
+      private boolean lDDCAOEGBBB_ ;
       /**
-       * <code>bool CJJINCMINEC = 20006;</code>
-       * @return The cJJINCMINEC.
+       * <code>bool LDDCAOEGBBB = 10;</code>
+       * @return The lDDCAOEGBBB.
        */
       @java.lang.Override
-      public boolean getCJJINCMINEC() {
-        return cJJINCMINEC_;
+      public boolean getLDDCAOEGBBB() {
+        return lDDCAOEGBBB_;
       }
       /**
-       * <code>bool CJJINCMINEC = 20006;</code>
-       * @param value The cJJINCMINEC to set.
+       * <code>bool LDDCAOEGBBB = 10;</code>
+       * @param value The lDDCAOEGBBB to set.
        * @return This builder for chaining.
        */
-      public Builder setCJJINCMINEC(boolean value) {
+      public Builder setLDDCAOEGBBB(boolean value) {
 
-        cJJINCMINEC_ = value;
+        lDDCAOEGBBB_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>bool CJJINCMINEC = 20006;</code>
+       * <code>bool LDDCAOEGBBB = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCJJINCMINEC() {
+      public Builder clearLDDCAOEGBBB() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        cJJINCMINEC_ = false;
+        lDDCAOEGBBB_ = false;
         onChanged();
         return this;
       }
 
-      private boolean lCBHLDGCDOJ_ ;
-      /**
-       * <code>bool LCBHLDGCDOJ = 20007;</code>
-       * @return The lCBHLDGCDOJ.
-       */
-      @java.lang.Override
-      public boolean getLCBHLDGCDOJ() {
-        return lCBHLDGCDOJ_;
+      private com.google.protobuf.Internal.IntList aNDKDDOJCEI_ = emptyIntList();
+      private void ensureANDKDDOJCEIIsMutable() {
+        if (!aNDKDDOJCEI_.isModifiable()) {
+          aNDKDDOJCEI_ = makeMutableCopy(aNDKDDOJCEI_);
+        }
+        bitField0_ |= 0x00000400;
       }
       /**
-       * <code>bool LCBHLDGCDOJ = 20007;</code>
-       * @param value The lCBHLDGCDOJ to set.
+       * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+       * @return A list containing the aNDKDDOJCEI.
+       */
+      public java.util.List<java.lang.Integer>
+          getANDKDDOJCEIList() {
+        aNDKDDOJCEI_.makeImmutable();
+        return aNDKDDOJCEI_;
+      }
+      /**
+       * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+       * @return The count of aNDKDDOJCEI.
+       */
+      public int getANDKDDOJCEICount() {
+        return aNDKDDOJCEI_.size();
+      }
+      /**
+       * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+       * @param index The index of the element to return.
+       * @return The aNDKDDOJCEI at the given index.
+       */
+      public int getANDKDDOJCEI(int index) {
+        return aNDKDDOJCEI_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+       * @param index The index to set the value at.
+       * @param value The aNDKDDOJCEI to set.
        * @return This builder for chaining.
        */
-      public Builder setLCBHLDGCDOJ(boolean value) {
+      public Builder setANDKDDOJCEI(
+          int index, int value) {
 
-        lCBHLDGCDOJ_ = value;
+        ensureANDKDDOJCEIIsMutable();
+        aNDKDDOJCEI_.setInt(index, value);
         bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>bool LCBHLDGCDOJ = 20007;</code>
+       * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+       * @param value The aNDKDDOJCEI to add.
        * @return This builder for chaining.
        */
-      public Builder clearLCBHLDGCDOJ() {
+      public Builder addANDKDDOJCEI(int value) {
+
+        ensureANDKDDOJCEIIsMutable();
+        aNDKDDOJCEI_.addInt(value);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+       * @param values The aNDKDDOJCEI to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllANDKDDOJCEI(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureANDKDDOJCEIIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, aNDKDDOJCEI_);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 ANDKDDOJCEI = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearANDKDDOJCEI() {
+        aNDKDDOJCEI_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000400);
-        lCBHLDGCDOJ_ = false;
         onChanged();
         return this;
       }
 
-      private boolean jLDIGMDFJFL_ ;
-      /**
-       * <code>bool JLDIGMDFJFL = 20008;</code>
-       * @return The jLDIGMDFJFL.
-       */
-      @java.lang.Override
-      public boolean getJLDIGMDFJFL() {
-        return jLDIGMDFJFL_;
+      private com.google.protobuf.Internal.IntList kHEPMKIPOEB_ = emptyIntList();
+      private void ensureKHEPMKIPOEBIsMutable() {
+        if (!kHEPMKIPOEB_.isModifiable()) {
+          kHEPMKIPOEB_ = makeMutableCopy(kHEPMKIPOEB_);
+        }
+        bitField0_ |= 0x00000800;
       }
       /**
-       * <code>bool JLDIGMDFJFL = 20008;</code>
-       * @param value The jLDIGMDFJFL to set.
+       * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+       * @return A list containing the kHEPMKIPOEB.
+       */
+      public java.util.List<java.lang.Integer>
+          getKHEPMKIPOEBList() {
+        kHEPMKIPOEB_.makeImmutable();
+        return kHEPMKIPOEB_;
+      }
+      /**
+       * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+       * @return The count of kHEPMKIPOEB.
+       */
+      public int getKHEPMKIPOEBCount() {
+        return kHEPMKIPOEB_.size();
+      }
+      /**
+       * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+       * @param index The index of the element to return.
+       * @return The kHEPMKIPOEB at the given index.
+       */
+      public int getKHEPMKIPOEB(int index) {
+        return kHEPMKIPOEB_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+       * @param index The index to set the value at.
+       * @param value The kHEPMKIPOEB to set.
        * @return This builder for chaining.
        */
-      public Builder setJLDIGMDFJFL(boolean value) {
+      public Builder setKHEPMKIPOEB(
+          int index, int value) {
 
-        jLDIGMDFJFL_ = value;
+        ensureKHEPMKIPOEBIsMutable();
+        kHEPMKIPOEB_.setInt(index, value);
         bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
       /**
-       * <code>bool JLDIGMDFJFL = 20008;</code>
+       * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+       * @param value The kHEPMKIPOEB to add.
        * @return This builder for chaining.
        */
-      public Builder clearJLDIGMDFJFL() {
+      public Builder addKHEPMKIPOEB(int value) {
+
+        ensureKHEPMKIPOEBIsMutable();
+        kHEPMKIPOEB_.addInt(value);
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+       * @param values The kHEPMKIPOEB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllKHEPMKIPOEB(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureKHEPMKIPOEBIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, kHEPMKIPOEB_);
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KHEPMKIPOEB = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKHEPMKIPOEB() {
+        kHEPMKIPOEB_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000800);
-        jLDIGMDFJFL_ = false;
         onChanged();
         return this;
       }
 
-      private boolean eFJKNJAGNFI_ ;
+      private int nEEADNNICAK_ ;
       /**
-       * <code>bool EFJKNJAGNFI = 20009;</code>
-       * @return The eFJKNJAGNFI.
+       * <code>uint32 NEEADNNICAK = 13;</code>
+       * @return The nEEADNNICAK.
        */
       @java.lang.Override
-      public boolean getEFJKNJAGNFI() {
-        return eFJKNJAGNFI_;
+      public int getNEEADNNICAK() {
+        return nEEADNNICAK_;
       }
       /**
-       * <code>bool EFJKNJAGNFI = 20009;</code>
-       * @param value The eFJKNJAGNFI to set.
+       * <code>uint32 NEEADNNICAK = 13;</code>
+       * @param value The nEEADNNICAK to set.
        * @return This builder for chaining.
        */
-      public Builder setEFJKNJAGNFI(boolean value) {
+      public Builder setNEEADNNICAK(int value) {
 
-        eFJKNJAGNFI_ = value;
+        nEEADNNICAK_ = value;
         bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool EFJKNJAGNFI = 20009;</code>
+       * <code>uint32 NEEADNNICAK = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEFJKNJAGNFI() {
+      public Builder clearNEEADNNICAK() {
         bitField0_ = (bitField0_ & ~0x00001000);
-        eFJKNJAGNFI_ = false;
+        nEEADNNICAK_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean gFADKEIEMJI_ ;
+      private int oGHKBPBCDJC_ ;
       /**
-       * <code>bool GFADKEIEMJI = 20010;</code>
-       * @return The gFADKEIEMJI.
+       * <code>uint32 OGHKBPBCDJC = 14;</code>
+       * @return The oGHKBPBCDJC.
        */
       @java.lang.Override
-      public boolean getGFADKEIEMJI() {
-        return gFADKEIEMJI_;
+      public int getOGHKBPBCDJC() {
+        return oGHKBPBCDJC_;
       }
       /**
-       * <code>bool GFADKEIEMJI = 20010;</code>
-       * @param value The gFADKEIEMJI to set.
+       * <code>uint32 OGHKBPBCDJC = 14;</code>
+       * @param value The oGHKBPBCDJC to set.
        * @return This builder for chaining.
        */
-      public Builder setGFADKEIEMJI(boolean value) {
+      public Builder setOGHKBPBCDJC(int value) {
 
-        gFADKEIEMJI_ = value;
+        oGHKBPBCDJC_ = value;
         bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool GFADKEIEMJI = 20010;</code>
+       * <code>uint32 OGHKBPBCDJC = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGFADKEIEMJI() {
+      public Builder clearOGHKBPBCDJC() {
         bitField0_ = (bitField0_ & ~0x00002000);
-        gFADKEIEMJI_ = false;
+        oGHKBPBCDJC_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean jOMKHCMAPLM_ ;
-      /**
-       * <code>bool JOMKHCMAPLM = 20011;</code>
-       * @return The jOMKHCMAPLM.
-       */
-      @java.lang.Override
-      public boolean getJOMKHCMAPLM() {
-        return jOMKHCMAPLM_;
+      private com.google.protobuf.Internal.IntList bBBGMPCBDEE_ = emptyIntList();
+      private void ensureBBBGMPCBDEEIsMutable() {
+        if (!bBBGMPCBDEE_.isModifiable()) {
+          bBBGMPCBDEE_ = makeMutableCopy(bBBGMPCBDEE_);
+        }
+        bitField0_ |= 0x00004000;
       }
       /**
-       * <code>bool JOMKHCMAPLM = 20011;</code>
-       * @param value The jOMKHCMAPLM to set.
+       * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+       * @return A list containing the bBBGMPCBDEE.
+       */
+      public java.util.List<java.lang.Integer>
+          getBBBGMPCBDEEList() {
+        bBBGMPCBDEE_.makeImmutable();
+        return bBBGMPCBDEE_;
+      }
+      /**
+       * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+       * @return The count of bBBGMPCBDEE.
+       */
+      public int getBBBGMPCBDEECount() {
+        return bBBGMPCBDEE_.size();
+      }
+      /**
+       * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+       * @param index The index of the element to return.
+       * @return The bBBGMPCBDEE at the given index.
+       */
+      public int getBBBGMPCBDEE(int index) {
+        return bBBGMPCBDEE_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+       * @param index The index to set the value at.
+       * @param value The bBBGMPCBDEE to set.
        * @return This builder for chaining.
        */
-      public Builder setJOMKHCMAPLM(boolean value) {
+      public Builder setBBBGMPCBDEE(
+          int index, int value) {
 
-        jOMKHCMAPLM_ = value;
+        ensureBBBGMPCBDEEIsMutable();
+        bBBGMPCBDEE_.setInt(index, value);
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool JOMKHCMAPLM = 20011;</code>
+       * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+       * @param value The bBBGMPCBDEE to add.
        * @return This builder for chaining.
        */
-      public Builder clearJOMKHCMAPLM() {
+      public Builder addBBBGMPCBDEE(int value) {
+
+        ensureBBBGMPCBDEEIsMutable();
+        bBBGMPCBDEE_.addInt(value);
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+       * @param values The bBBGMPCBDEE to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBBBGMPCBDEE(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureBBBGMPCBDEEIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, bBBGMPCBDEE_);
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BBBGMPCBDEE = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBBBGMPCBDEE() {
+        bBBGMPCBDEE_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00004000);
-        jOMKHCMAPLM_ = false;
         onChanged();
         return this;
       }
 
-      private boolean jIMBIKEHCHI_ ;
+      private boolean jLBCEGONBOE_ ;
       /**
-       * <code>bool JIMBIKEHCHI = 20012;</code>
-       * @return The jIMBIKEHCHI.
+       * <code>bool JLBCEGONBOE = 16;</code>
+       * @return The jLBCEGONBOE.
        */
       @java.lang.Override
-      public boolean getJIMBIKEHCHI() {
-        return jIMBIKEHCHI_;
+      public boolean getJLBCEGONBOE() {
+        return jLBCEGONBOE_;
       }
       /**
-       * <code>bool JIMBIKEHCHI = 20012;</code>
-       * @param value The jIMBIKEHCHI to set.
+       * <code>bool JLBCEGONBOE = 16;</code>
+       * @param value The jLBCEGONBOE to set.
        * @return This builder for chaining.
        */
-      public Builder setJIMBIKEHCHI(boolean value) {
+      public Builder setJLBCEGONBOE(boolean value) {
 
-        jIMBIKEHCHI_ = value;
+        jLBCEGONBOE_ = value;
         bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool JIMBIKEHCHI = 20012;</code>
+       * <code>bool JLBCEGONBOE = 16;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJIMBIKEHCHI() {
+      public Builder clearJLBCEGONBOE() {
         bitField0_ = (bitField0_ & ~0x00008000);
-        jIMBIKEHCHI_ = false;
+        jLBCEGONBOE_ = false;
         onChanged();
         return this;
       }
 
-      private boolean pBDCICBAKEA_ ;
+      private boolean mFKLLPGEMIN_ ;
       /**
-       * <code>bool PBDCICBAKEA = 20013;</code>
-       * @return The pBDCICBAKEA.
+       * <code>bool MFKLLPGEMIN = 17;</code>
+       * @return The mFKLLPGEMIN.
        */
       @java.lang.Override
-      public boolean getPBDCICBAKEA() {
-        return pBDCICBAKEA_;
+      public boolean getMFKLLPGEMIN() {
+        return mFKLLPGEMIN_;
       }
       /**
-       * <code>bool PBDCICBAKEA = 20013;</code>
-       * @param value The pBDCICBAKEA to set.
+       * <code>bool MFKLLPGEMIN = 17;</code>
+       * @param value The mFKLLPGEMIN to set.
        * @return This builder for chaining.
        */
-      public Builder setPBDCICBAKEA(boolean value) {
+      public Builder setMFKLLPGEMIN(boolean value) {
 
-        pBDCICBAKEA_ = value;
+        mFKLLPGEMIN_ = value;
         bitField0_ |= 0x00010000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool PBDCICBAKEA = 20013;</code>
+       * <code>bool MFKLLPGEMIN = 17;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPBDCICBAKEA() {
+      public Builder clearMFKLLPGEMIN() {
         bitField0_ = (bitField0_ & ~0x00010000);
-        pBDCICBAKEA_ = false;
+        mFKLLPGEMIN_ = false;
         onChanged();
         return this;
       }
 
-      private int storeRound_ ;
+      private boolean dHPHBDKKABK_ ;
       /**
-       * <code>uint32 store_round = 20014;</code>
-       * @return The storeRound.
+       * <code>bool DHPHBDKKABK = 18;</code>
+       * @return The dHPHBDKKABK.
        */
       @java.lang.Override
-      public int getStoreRound() {
-        return storeRound_;
+      public boolean getDHPHBDKKABK() {
+        return dHPHBDKKABK_;
       }
       /**
-       * <code>uint32 store_round = 20014;</code>
-       * @param value The storeRound to set.
+       * <code>bool DHPHBDKKABK = 18;</code>
+       * @param value The dHPHBDKKABK to set.
        * @return This builder for chaining.
        */
-      public Builder setStoreRound(int value) {
+      public Builder setDHPHBDKKABK(boolean value) {
 
-        storeRound_ = value;
+        dHPHBDKKABK_ = value;
         bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 store_round = 20014;</code>
+       * <code>bool DHPHBDKKABK = 18;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStoreRound() {
+      public Builder clearDHPHBDKKABK() {
         bitField0_ = (bitField0_ & ~0x00020000);
-        storeRound_ = 0;
+        dHPHBDKKABK_ = false;
         onChanged();
         return this;
       }
 
-      private int oGPLNOGAOGB_ ;
-      /**
-       * <code>uint32 OGPLNOGAOGB = 20015;</code>
-       * @return The oGPLNOGAOGB.
-       */
-      @java.lang.Override
-      public int getOGPLNOGAOGB() {
-        return oGPLNOGAOGB_;
+      private com.google.protobuf.Internal.IntList aDKOMLOGFGN_ = emptyIntList();
+      private void ensureADKOMLOGFGNIsMutable() {
+        if (!aDKOMLOGFGN_.isModifiable()) {
+          aDKOMLOGFGN_ = makeMutableCopy(aDKOMLOGFGN_);
+        }
+        bitField0_ |= 0x00040000;
       }
       /**
-       * <code>uint32 OGPLNOGAOGB = 20015;</code>
-       * @param value The oGPLNOGAOGB to set.
+       * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+       * @return A list containing the aDKOMLOGFGN.
+       */
+      public java.util.List<java.lang.Integer>
+          getADKOMLOGFGNList() {
+        aDKOMLOGFGN_.makeImmutable();
+        return aDKOMLOGFGN_;
+      }
+      /**
+       * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+       * @return The count of aDKOMLOGFGN.
+       */
+      public int getADKOMLOGFGNCount() {
+        return aDKOMLOGFGN_.size();
+      }
+      /**
+       * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+       * @param index The index of the element to return.
+       * @return The aDKOMLOGFGN at the given index.
+       */
+      public int getADKOMLOGFGN(int index) {
+        return aDKOMLOGFGN_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+       * @param index The index to set the value at.
+       * @param value The aDKOMLOGFGN to set.
        * @return This builder for chaining.
        */
-      public Builder setOGPLNOGAOGB(int value) {
+      public Builder setADKOMLOGFGN(
+          int index, int value) {
 
-        oGPLNOGAOGB_ = value;
+        ensureADKOMLOGFGNIsMutable();
+        aDKOMLOGFGN_.setInt(index, value);
         bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OGPLNOGAOGB = 20015;</code>
+       * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+       * @param value The aDKOMLOGFGN to add.
        * @return This builder for chaining.
        */
-      public Builder clearOGPLNOGAOGB() {
+      public Builder addADKOMLOGFGN(int value) {
+
+        ensureADKOMLOGFGNIsMutable();
+        aDKOMLOGFGN_.addInt(value);
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+       * @param values The aDKOMLOGFGN to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllADKOMLOGFGN(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureADKOMLOGFGNIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, aDKOMLOGFGN_);
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 ADKOMLOGFGN = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearADKOMLOGFGN() {
+        aDKOMLOGFGN_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00040000);
-        oGPLNOGAOGB_ = 0;
         onChanged();
         return this;
       }
 
-      private int jDPHFJIIPAB_ ;
+      private int dFPNPHCEEAF_ ;
       /**
-       * <code>uint32 JDPHFJIIPAB = 20016;</code>
-       * @return The jDPHFJIIPAB.
+       * <code>uint32 DFPNPHCEEAF = 20;</code>
+       * @return The dFPNPHCEEAF.
        */
       @java.lang.Override
-      public int getJDPHFJIIPAB() {
-        return jDPHFJIIPAB_;
+      public int getDFPNPHCEEAF() {
+        return dFPNPHCEEAF_;
       }
       /**
-       * <code>uint32 JDPHFJIIPAB = 20016;</code>
-       * @param value The jDPHFJIIPAB to set.
+       * <code>uint32 DFPNPHCEEAF = 20;</code>
+       * @param value The dFPNPHCEEAF to set.
        * @return This builder for chaining.
        */
-      public Builder setJDPHFJIIPAB(int value) {
+      public Builder setDFPNPHCEEAF(int value) {
 
-        jDPHFJIIPAB_ = value;
+        dFPNPHCEEAF_ = value;
         bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JDPHFJIIPAB = 20016;</code>
+       * <code>uint32 DFPNPHCEEAF = 20;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJDPHFJIIPAB() {
+      public Builder clearDFPNPHCEEAF() {
         bitField0_ = (bitField0_ & ~0x00080000);
-        jDPHFJIIPAB_ = 0;
+        dFPNPHCEEAF_ = 0;
         onChanged();
         return this;
       }
 
-      private int helpSkillId_ ;
+      private int fGPJDIOICPK_ ;
       /**
-       * <code>uint32 help_skill_id = 20017;</code>
-       * @return The helpSkillId.
+       * <code>uint32 FGPJDIOICPK = 21;</code>
+       * @return The fGPJDIOICPK.
        */
       @java.lang.Override
-      public int getHelpSkillId() {
-        return helpSkillId_;
+      public int getFGPJDIOICPK() {
+        return fGPJDIOICPK_;
       }
       /**
-       * <code>uint32 help_skill_id = 20017;</code>
-       * @param value The helpSkillId to set.
+       * <code>uint32 FGPJDIOICPK = 21;</code>
+       * @param value The fGPJDIOICPK to set.
        * @return This builder for chaining.
        */
-      public Builder setHelpSkillId(int value) {
+      public Builder setFGPJDIOICPK(int value) {
 
-        helpSkillId_ = value;
+        fGPJDIOICPK_ = value;
         bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 help_skill_id = 20017;</code>
+       * <code>uint32 FGPJDIOICPK = 21;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHelpSkillId() {
+      public Builder clearFGPJDIOICPK() {
         bitField0_ = (bitField0_ & ~0x00100000);
-        helpSkillId_ = 0;
+        fGPJDIOICPK_ = 0;
         onChanged();
         return this;
       }
 
-      private int iLEKNBEOBOG_ ;
+      private int iKNEDFNNNDE_ ;
       /**
-       * <code>uint32 ILEKNBEOBOG = 20018;</code>
-       * @return The iLEKNBEOBOG.
+       * <code>uint32 IKNEDFNNNDE = 22;</code>
+       * @return The iKNEDFNNNDE.
        */
       @java.lang.Override
-      public int getILEKNBEOBOG() {
-        return iLEKNBEOBOG_;
+      public int getIKNEDFNNNDE() {
+        return iKNEDFNNNDE_;
       }
       /**
-       * <code>uint32 ILEKNBEOBOG = 20018;</code>
-       * @param value The iLEKNBEOBOG to set.
+       * <code>uint32 IKNEDFNNNDE = 22;</code>
+       * @param value The iKNEDFNNNDE to set.
        * @return This builder for chaining.
        */
-      public Builder setILEKNBEOBOG(int value) {
+      public Builder setIKNEDFNNNDE(int value) {
 
-        iLEKNBEOBOG_ = value;
+        iKNEDFNNNDE_ = value;
         bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 ILEKNBEOBOG = 20018;</code>
+       * <code>uint32 IKNEDFNNNDE = 22;</code>
        * @return This builder for chaining.
        */
-      public Builder clearILEKNBEOBOG() {
+      public Builder clearIKNEDFNNNDE() {
         bitField0_ = (bitField0_ & ~0x00200000);
-        iLEKNBEOBOG_ = 0;
+        iKNEDFNNNDE_ = 0;
         onChanged();
         return this;
       }
@@ -3279,22 +3279,21 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\027VintageMarketInfo.proto\032\033VintageMarket" +
       "DealInfo.proto\032\034VintageMarketStoreInfo.p" +
-      "roto\"\240\005\n\021VintageMarketInfo\0220\n\017open_store" +
-      "_list\030\007 \003(\0132\027.VintageMarketStoreInfo\022\025\n\013" +
-      "PHKDBBBLAEE\030\240\234\001 \003(\r\022)\n\tdeal_info\030\002 \001(\0132\026" +
-      ".VintageMarketDealInfo\022\025\n\013EPNGDFELGLH\030\241\234" +
-      "\001 \003(\r\022\025\n\013AMOAMHMFPJE\030\242\234\001 \003(\r\022\025\n\013FIEEOEHE" +
-      "EHP\030\243\234\001 \003(\r\022\025\n\013ICAGNFOEFIB\030\244\234\001 \003(\r\022@\n\020ba" +
-      "rgain_info_map\030\004 \003(\0132&.VintageMarketInfo" +
-      ".BargainInfoMapEntry\022\025\n\013HJJABBNNCIA\030\245\234\001 " +
-      "\001(\r\022\025\n\013CJJINCMINEC\030\246\234\001 \001(\010\022\025\n\013LCBHLDGCDO" +
-      "J\030\247\234\001 \001(\010\022\025\n\013JLDIGMDFJFL\030\250\234\001 \001(\010\022\025\n\013EFJK" +
-      "NJAGNFI\030\251\234\001 \001(\010\022\025\n\013GFADKEIEMJI\030\252\234\001 \001(\010\022\025" +
-      "\n\013JOMKHCMAPLM\030\253\234\001 \001(\010\022\025\n\013JIMBIKEHCHI\030\254\234\001" +
-      " \001(\010\022\025\n\013PBDCICBAKEA\030\255\234\001 \001(\010\022\025\n\013store_rou" +
-      "nd\030\256\234\001 \001(\r\022\025\n\013OGPLNOGAOGB\030\257\234\001 \001(\r\022\025\n\013JDP" +
-      "HFJIIPAB\030\260\234\001 \001(\r\022\027\n\rhelp_skill_id\030\261\234\001 \001(" +
-      "\r\022\025\n\013ILEKNBEOBOG\030\262\234\001 \001(\r\0325\n\023BargainInfoM" +
+      "roto\"\370\004\n\021VintageMarketInfo\022\023\n\013HIOHKBAPEH" +
+      "L\030\001 \001(\010\022)\n\tdeal_info\030\002 \001(\0132\026.VintageMark" +
+      "etDealInfo\022\023\n\013HICLCMCJNHH\030\003 \001(\010\022@\n\020barga" +
+      "in_info_map\030\004 \003(\0132&.VintageMarketInfo.Ba" +
+      "rgainInfoMapEntry\022\023\n\013CFFECBKCBFM\030\005 \001(\010\022\023" +
+      "\n\013CDBKIGJIJJA\030\006 \001(\r\0220\n\017open_store_list\030\007" +
+      " \003(\0132\027.VintageMarketStoreInfo\022\023\n\013PACEKHJ" +
+      "MGPD\030\010 \003(\r\022\023\n\013FCGNOAGBGLC\030\t \001(\010\022\023\n\013LDDCA" +
+      "OEGBBB\030\n \001(\010\022\023\n\013ANDKDDOJCEI\030\013 \003(\r\022\023\n\013KHE" +
+      "PMKIPOEB\030\014 \003(\r\022\023\n\013NEEADNNICAK\030\r \001(\r\022\023\n\013O" +
+      "GHKBPBCDJC\030\016 \001(\r\022\023\n\013BBBGMPCBDEE\030\017 \003(\r\022\023\n" +
+      "\013JLBCEGONBOE\030\020 \001(\010\022\023\n\013MFKLLPGEMIN\030\021 \001(\010\022" +
+      "\023\n\013DHPHBDKKABK\030\022 \001(\010\022\023\n\013ADKOMLOGFGN\030\023 \003(" +
+      "\r\022\023\n\013DFPNPHCEEAF\030\024 \001(\r\022\023\n\013FGPJDIOICPK\030\025 " +
+      "\001(\r\022\023\n\013IKNEDFNNNDE\030\026 \001(\r\0325\n\023BargainInfoM" +
       "apEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\010:\0028\001B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
@@ -3309,7 +3308,7 @@ public final class VintageMarketInfoOuterClass extends com.google.protobuf.Gener
     internal_static_VintageMarketInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VintageMarketInfo_descriptor,
-        new java.lang.String[] { "OpenStoreList", "PHKDBBBLAEE", "DealInfo", "EPNGDFELGLH", "AMOAMHMFPJE", "FIEEOEHEEHP", "ICAGNFOEFIB", "BargainInfoMap", "HJJABBNNCIA", "CJJINCMINEC", "LCBHLDGCDOJ", "JLDIGMDFJFL", "EFJKNJAGNFI", "GFADKEIEMJI", "JOMKHCMAPLM", "JIMBIKEHCHI", "PBDCICBAKEA", "StoreRound", "OGPLNOGAOGB", "JDPHFJIIPAB", "HelpSkillId", "ILEKNBEOBOG", });
+        new java.lang.String[] { "HIOHKBAPEHL", "DealInfo", "HICLCMCJNHH", "BargainInfoMap", "CFFECBKCBFM", "CDBKIGJIJJA", "OpenStoreList", "PACEKHJMGPD", "FCGNOAGBGLC", "LDDCAOEGBBB", "ANDKDDOJCEI", "KHEPMKIPOEB", "NEEADNNICAK", "OGHKBPBCDJC", "BBBGMPCBDEE", "JLBCEGONBOE", "MFKLLPGEMIN", "DHPHBDKKABK", "ADKOMLOGFGN", "DFPNPHCEEAF", "FGPJDIOICPK", "IKNEDFNNNDE", });
     internal_static_VintageMarketInfo_BargainInfoMapEntry_descriptor =
       internal_static_VintageMarketInfo_descriptor.getNestedType(0);
     internal_static_VintageMarketInfo_BargainInfoMapEntry_fieldAccessorTable = new

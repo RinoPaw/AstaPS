@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HEJOMGKLBDO {
+  uint32 level_id = 1;
+  bool is_open = 2;
+  repeated uint32 POCFFOECLOL = 3;
+}

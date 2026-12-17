@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+// CmdId: 6215
+message UseMiracleRingReq {
+  Vector rot = 8;
+  uint32 miracle_ring_op_type = 14;
+  Vector pos = 15;
+}

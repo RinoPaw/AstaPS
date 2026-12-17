@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+
+message BeyondLocalEquipStuffAffixBasePropTypeConfigData {
+  BeyondEnumType prop_type = 1;
+}

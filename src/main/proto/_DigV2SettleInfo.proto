@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_DigV2SettleInfoOuterClass";
+
+import "GalleryStopReason.proto";
+
+message _DigV2SettleInfo {
+  GalleryStopReason _stop_reason = 1;
+  uint32 DLHPMJLGMPF = 7;
+  uint32 score = 11;
+  bool is_new_record = 12;
+}

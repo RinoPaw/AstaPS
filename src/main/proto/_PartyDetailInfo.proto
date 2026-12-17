@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _PartyDetailInfo {
-  bool GEHDFDEEKEL = 20000;
-  bool DHONHHFBAKP = 9;
+  bool FGCNHGCOGDK = 1;
+  bool FFMDFMLNLJN = 7;
 }

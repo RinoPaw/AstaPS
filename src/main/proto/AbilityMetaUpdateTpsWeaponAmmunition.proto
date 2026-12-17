@@ -7,8 +7,8 @@ import "TpsAmmunitionUpdateType.proto";
 import "TpsWeaponAccessoryInfo.proto";
 
 message AbilityMetaUpdateTpsWeaponAmmunition {
-  TpsAmmunitionUpdateType update_type = 8;
-  bool FENKFADBDID = 20000;
+  bool LICKDABHPMO = 5;
+  repeated TpsAmmunitionChange ammunition_list = 11;
+  TpsAmmunitionUpdateType update_type = 14;
   repeated TpsWeaponAccessoryInfo accessory_list = 15;
-  repeated TpsAmmunitionChange ammunition_list = 2;
 }

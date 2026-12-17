@@ -31,12 +31,16 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_can_use_skill = 7;</code>
+     * <code>bool is_can_use_skill = 4;</code>
      * @return The isCanUseSkill.
      */
     boolean getIsCanUseSkill();
   }
   /**
+   * <pre>
+   * CmdId: 27240
+   * </pre>
+   *
    * Protobuf type {@code CanUseSkillNotify}
    */
   public static final class CanUseSkillNotify extends
@@ -78,10 +82,10 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.CanUseSkillNotifyOuterClass.CanUseSkillNotify.class, emu.grasscutter.net.proto.CanUseSkillNotifyOuterClass.CanUseSkillNotify.Builder.class);
     }
 
-    public static final int IS_CAN_USE_SKILL_FIELD_NUMBER = 7;
+    public static final int IS_CAN_USE_SKILL_FIELD_NUMBER = 4;
     private boolean isCanUseSkill_ = false;
     /**
-     * <code>bool is_can_use_skill = 7;</code>
+     * <code>bool is_can_use_skill = 4;</code>
      * @return The isCanUseSkill.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isCanUseSkill_ != false) {
-        output.writeBool(7, isCanUseSkill_);
+        output.writeBool(4, isCanUseSkill_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (isCanUseSkill_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isCanUseSkill_);
+          .computeBoolSize(4, isCanUseSkill_);
       }
       return size;
     }
@@ -252,6 +256,10 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27240
+     * </pre>
+     *
      * Protobuf type {@code CanUseSkillNotify}
      */
     public static final class Builder extends
@@ -363,11 +371,11 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 32: {
                 isCanUseSkill_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +395,7 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
 
       private boolean isCanUseSkill_ ;
       /**
-       * <code>bool is_can_use_skill = 7;</code>
+       * <code>bool is_can_use_skill = 4;</code>
        * @return The isCanUseSkill.
        */
       @java.lang.Override
@@ -395,7 +403,7 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
         return isCanUseSkill_;
       }
       /**
-       * <code>bool is_can_use_skill = 7;</code>
+       * <code>bool is_can_use_skill = 4;</code>
        * @param value The isCanUseSkill to set.
        * @return This builder for chaining.
        */
@@ -407,7 +415,7 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool is_can_use_skill = 7;</code>
+       * <code>bool is_can_use_skill = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsCanUseSkill() {
@@ -483,7 +491,7 @@ public final class CanUseSkillNotifyOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027CanUseSkillNotify.proto\"-\n\021CanUseSkill" +
-      "Notify\022\030\n\020is_can_use_skill\030\007 \001(\010B\033\n\031emu." +
+      "Notify\022\030\n\020is_can_use_skill\030\004 \001(\010B\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -31,21 +31,25 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
-     * @return Whether the curveInfo field is set.
+     * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
+     * @return Whether the vineManRunPlatform field is set.
      */
-    boolean hasCurveInfo();
+    boolean hasVineManRunPlatform();
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
-     * @return The curveInfo.
+     * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
+     * @return The vineManRunPlatform.
      */
-    emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG getCurveInfo();
+    emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo getVineManRunPlatform();
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
+     * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
      */
-    emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder getCurveInfoOrBuilder();
+    emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfoOrBuilder getVineManRunPlatformOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 9454
+   * </pre>
+   *
    * Protobuf type {@code SnezhnayaTrainCallReq}
    */
   public static final class SnezhnayaTrainCallReq extends
@@ -88,30 +92,30 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
-    public static final int CURVE_INFO_FIELD_NUMBER = 14;
-    private emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG curveInfo_;
+    public static final int VINE_MAN_RUN_PLATFORM_FIELD_NUMBER = 5;
+    private emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo vineManRunPlatform_;
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
-     * @return Whether the curveInfo field is set.
+     * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
+     * @return Whether the vineManRunPlatform field is set.
      */
     @java.lang.Override
-    public boolean hasCurveInfo() {
+    public boolean hasVineManRunPlatform() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
-     * @return The curveInfo.
+     * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
+     * @return The vineManRunPlatform.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG getCurveInfo() {
-      return curveInfo_ == null ? emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.getDefaultInstance() : curveInfo_;
+    public emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo getVineManRunPlatform() {
+      return vineManRunPlatform_ == null ? emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.getDefaultInstance() : vineManRunPlatform_;
     }
     /**
-     * <code>.BMJNJLKCODG curve_info = 14;</code>
+     * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder getCurveInfoOrBuilder() {
-      return curveInfo_ == null ? emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.getDefaultInstance() : curveInfo_;
+    public emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfoOrBuilder getVineManRunPlatformOrBuilder() {
+      return vineManRunPlatform_ == null ? emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.getDefaultInstance() : vineManRunPlatform_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -129,7 +133,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(14, getCurveInfo());
+        output.writeMessage(5, getVineManRunPlatform());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getCurveInfo());
+          .computeMessageSize(5, getVineManRunPlatform());
       }
       return size;
     }
@@ -163,10 +167,10 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.SnezhnayaTrainCallReqOuterClass.SnezhnayaTrainCallReq other = (emu.grasscutter.net.proto.SnezhnayaTrainCallReqOuterClass.SnezhnayaTrainCallReq) obj;
 
-      if (hasCurveInfo() != other.hasCurveInfo()) return false;
-      if (hasCurveInfo()) {
-        if (!getCurveInfo()
-            .equals(other.getCurveInfo())) return false;
+      if (hasVineManRunPlatform() != other.hasVineManRunPlatform()) return false;
+      if (hasVineManRunPlatform()) {
+        if (!getVineManRunPlatform()
+            .equals(other.getVineManRunPlatform())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -179,9 +183,9 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasCurveInfo()) {
-        hash = (37 * hash) + CURVE_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getCurveInfo().hashCode();
+      if (hasVineManRunPlatform()) {
+        hash = (37 * hash) + VINE_MAN_RUN_PLATFORM_FIELD_NUMBER;
+        hash = (53 * hash) + getVineManRunPlatform().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -281,6 +285,10 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9454
+     * </pre>
+     *
      * Protobuf type {@code SnezhnayaTrainCallReq}
      */
     public static final class Builder extends
@@ -313,17 +321,17 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetCurveInfoFieldBuilder();
+          internalGetVineManRunPlatformFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        curveInfo_ = null;
-        if (curveInfoBuilder_ != null) {
-          curveInfoBuilder_.dispose();
-          curveInfoBuilder_ = null;
+        vineManRunPlatform_ = null;
+        if (vineManRunPlatformBuilder_ != null) {
+          vineManRunPlatformBuilder_.dispose();
+          vineManRunPlatformBuilder_ = null;
         }
         return this;
       }
@@ -360,9 +368,9 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.curveInfo_ = curveInfoBuilder_ == null
-              ? curveInfo_
-              : curveInfoBuilder_.build();
+          result.vineManRunPlatform_ = vineManRunPlatformBuilder_ == null
+              ? vineManRunPlatform_
+              : vineManRunPlatformBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
@@ -380,8 +388,8 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SnezhnayaTrainCallReqOuterClass.SnezhnayaTrainCallReq other) {
         if (other == emu.grasscutter.net.proto.SnezhnayaTrainCallReqOuterClass.SnezhnayaTrainCallReq.getDefaultInstance()) return this;
-        if (other.hasCurveInfo()) {
-          mergeCurveInfo(other.getCurveInfo());
+        if (other.hasVineManRunPlatform()) {
+          mergeVineManRunPlatform(other.getVineManRunPlatform());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -407,13 +415,13 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 114: {
+              case 42: {
                 input.readMessage(
-                    internalGetCurveInfoFieldBuilder().getBuilder(),
+                    internalGetVineManRunPlatformFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 114
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -431,123 +439,123 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG curveInfo_;
+      private emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo vineManRunPlatform_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.Builder, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder> curveInfoBuilder_;
+          emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo, emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.Builder, emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfoOrBuilder> vineManRunPlatformBuilder_;
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
-       * @return Whether the curveInfo field is set.
+       * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
+       * @return Whether the vineManRunPlatform field is set.
        */
-      public boolean hasCurveInfo() {
+      public boolean hasVineManRunPlatform() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
-       * @return The curveInfo.
+       * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
+       * @return The vineManRunPlatform.
        */
-      public emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG getCurveInfo() {
-        if (curveInfoBuilder_ == null) {
-          return curveInfo_ == null ? emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.getDefaultInstance() : curveInfo_;
+      public emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo getVineManRunPlatform() {
+        if (vineManRunPlatformBuilder_ == null) {
+          return vineManRunPlatform_ == null ? emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.getDefaultInstance() : vineManRunPlatform_;
         } else {
-          return curveInfoBuilder_.getMessage();
+          return vineManRunPlatformBuilder_.getMessage();
         }
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
        */
-      public Builder setCurveInfo(emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG value) {
-        if (curveInfoBuilder_ == null) {
+      public Builder setVineManRunPlatform(emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo value) {
+        if (vineManRunPlatformBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          curveInfo_ = value;
+          vineManRunPlatform_ = value;
         } else {
-          curveInfoBuilder_.setMessage(value);
+          vineManRunPlatformBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
        */
-      public Builder setCurveInfo(
-          emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.Builder builderForValue) {
-        if (curveInfoBuilder_ == null) {
-          curveInfo_ = builderForValue.build();
+      public Builder setVineManRunPlatform(
+          emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.Builder builderForValue) {
+        if (vineManRunPlatformBuilder_ == null) {
+          vineManRunPlatform_ = builderForValue.build();
         } else {
-          curveInfoBuilder_.setMessage(builderForValue.build());
+          vineManRunPlatformBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
        */
-      public Builder mergeCurveInfo(emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG value) {
-        if (curveInfoBuilder_ == null) {
+      public Builder mergeVineManRunPlatform(emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo value) {
+        if (vineManRunPlatformBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            curveInfo_ != null &&
-            curveInfo_ != emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.getDefaultInstance()) {
-            getCurveInfoBuilder().mergeFrom(value);
+            vineManRunPlatform_ != null &&
+            vineManRunPlatform_ != emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.getDefaultInstance()) {
+            getVineManRunPlatformBuilder().mergeFrom(value);
           } else {
-            curveInfo_ = value;
+            vineManRunPlatform_ = value;
           }
         } else {
-          curveInfoBuilder_.mergeFrom(value);
+          vineManRunPlatformBuilder_.mergeFrom(value);
         }
-        if (curveInfo_ != null) {
+        if (vineManRunPlatform_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
        */
-      public Builder clearCurveInfo() {
+      public Builder clearVineManRunPlatform() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        curveInfo_ = null;
-        if (curveInfoBuilder_ != null) {
-          curveInfoBuilder_.dispose();
-          curveInfoBuilder_ = null;
+        vineManRunPlatform_ = null;
+        if (vineManRunPlatformBuilder_ != null) {
+          vineManRunPlatformBuilder_.dispose();
+          vineManRunPlatformBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
        */
-      public emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.Builder getCurveInfoBuilder() {
+      public emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.Builder getVineManRunPlatformBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetCurveInfoFieldBuilder().getBuilder();
+        return internalGetVineManRunPlatformFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
        */
-      public emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder getCurveInfoOrBuilder() {
-        if (curveInfoBuilder_ != null) {
-          return curveInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfoOrBuilder getVineManRunPlatformOrBuilder() {
+        if (vineManRunPlatformBuilder_ != null) {
+          return vineManRunPlatformBuilder_.getMessageOrBuilder();
         } else {
-          return curveInfo_ == null ?
-              emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.getDefaultInstance() : curveInfo_;
+          return vineManRunPlatform_ == null ?
+              emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.getDefaultInstance() : vineManRunPlatform_;
         }
       }
       /**
-       * <code>.BMJNJLKCODG curve_info = 14;</code>
+       * <code>.VineManRunPlatformInfo vine_man_run_platform = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.Builder, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder> 
-          internalGetCurveInfoFieldBuilder() {
-        if (curveInfoBuilder_ == null) {
-          curveInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODG.Builder, emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.BMJNJLKCODGOrBuilder>(
-                  getCurveInfo(),
+          emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo, emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.Builder, emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfoOrBuilder> 
+          internalGetVineManRunPlatformFieldBuilder() {
+        if (vineManRunPlatformBuilder_ == null) {
+          vineManRunPlatformBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo, emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfo.Builder, emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.VineManRunPlatformInfoOrBuilder>(
+                  getVineManRunPlatform(),
                   getParentForChildren(),
                   isClean());
-          curveInfo_ = null;
+          vineManRunPlatform_ = null;
         }
-        return curveInfoBuilder_;
+        return vineManRunPlatformBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:SnezhnayaTrainCallReq)
@@ -615,24 +623,25 @@ public final class SnezhnayaTrainCallReqOuterClass extends com.google.protobuf.G
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033SnezhnayaTrainCallReq.proto\032\021BMJNJLKCO" +
-      "DG.proto\"9\n\025SnezhnayaTrainCallReq\022 \n\ncur" +
-      "ve_info\030\016 \001(\0132\014.BMJNJLKCODGB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "\n\033SnezhnayaTrainCallReq.proto\032\034VineManRu" +
+      "nPlatformInfo.proto\"O\n\025SnezhnayaTrainCal" +
+      "lReq\0226\n\025vine_man_run_platform\030\005 \001(\0132\027.Vi" +
+      "neManRunPlatformInfoB\033\n\031emu.grasscutter." +
+      "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.getDescriptor(),
         });
     internal_static_SnezhnayaTrainCallReq_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_SnezhnayaTrainCallReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SnezhnayaTrainCallReq_descriptor,
-        new java.lang.String[] { "CurveInfo", });
+        new java.lang.String[] { "VineManRunPlatform", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.BMJNJLKCODGOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.VineManRunPlatformInfoOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

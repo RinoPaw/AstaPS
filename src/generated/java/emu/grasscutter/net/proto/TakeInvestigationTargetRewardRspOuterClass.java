@@ -31,18 +31,22 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 quest_id = 15;</code>
+     * <code>uint32 quest_id = 5;</code>
      * @return The questId.
      */
     int getQuestId();
 
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 3362
+   * </pre>
+   *
    * Protobuf type {@code TakeInvestigationTargetRewardRsp}
    */
   public static final class TakeInvestigationTargetRewardRsp extends
@@ -84,10 +88,10 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
               emu.grasscutter.net.proto.TakeInvestigationTargetRewardRspOuterClass.TakeInvestigationTargetRewardRsp.class, emu.grasscutter.net.proto.TakeInvestigationTargetRewardRspOuterClass.TakeInvestigationTargetRewardRsp.Builder.class);
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 15;
+    public static final int QUEST_ID_FIELD_NUMBER = 5;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 15;</code>
+     * <code>uint32 quest_id = 5;</code>
      * @return The questId.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
       return questId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 12;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 12;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(12, retcode_);
-      }
       if (questId_ != 0) {
-        output.writeUInt32(15, questId_);
+        output.writeUInt32(5, questId_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(8, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, retcode_);
-      }
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, questId_);
+          .computeUInt32Size(5, questId_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, retcode_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3362
+     * </pre>
+     *
      * Protobuf type {@code TakeInvestigationTargetRewardRsp}
      */
     public static final class Builder extends
@@ -397,16 +405,16 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
               case 0:
                 done = true;
                 break;
-              case 96: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 120: {
+              case 40: {
                 questId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 40
+              case 64: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +434,7 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 5;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 5;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
         return this;
       }
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearQuestId() {
@@ -458,7 +466,7 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
         return this;
       }
       /**
-       * <code>int32 retcode = 12;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -555,7 +563,7 @@ public final class TakeInvestigationTargetRewardRspOuterClass extends com.google
     java.lang.String[] descriptorData = {
       "\n&TakeInvestigationTargetRewardRsp.proto" +
       "\"E\n TakeInvestigationTargetRewardRsp\022\020\n\010" +
-      "quest_id\030\017 \001(\r\022\017\n\007retcode\030\014 \001(\005B\033\n\031emu.g" +
+      "quest_id\030\005 \001(\r\022\017\n\007retcode\030\010 \001(\005B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

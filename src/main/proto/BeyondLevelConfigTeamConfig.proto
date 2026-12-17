@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLevelConfigTeamConfig {
+  uint32 id = 1;
+  bool OEMGOBGPKOB = 2;
+  uint32 min_range_player = 3;
+  repeated uint32 AGMGADJLACG = 4;
+}

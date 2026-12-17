@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MatchType.proto";
+
+// CmdId: 20440
+message PlayerCancelMatchRsp {
+  MatchType match_type = 4;
+  int32 retcode = 6;
+}

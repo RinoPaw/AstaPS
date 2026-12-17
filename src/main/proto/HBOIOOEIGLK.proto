@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGSkillPreviewInfo.proto";
+
+message HBOIOOEIGLK {
+  uint32 HKAEIKCGOBJ = 2;
+  uint32 IPLMBFFEOBM = 4;
+  GCGSkillPreviewInfo LLHJBBGJHLF = 10;
+}

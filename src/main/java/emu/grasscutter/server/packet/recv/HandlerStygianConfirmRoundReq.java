@@ -10,7 +10,6 @@ import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.server.game.GameSession;
 import java.io.IOException;
 
-/** 7.2.0 LeyLineChallengeSetRoundTeamReq (GDOHIHDCLIO, 21181) -> 25464. */
 @Opcodes(PacketOpcodes.LeyLineChallengeSetRoundTeamReq)
 public final class HandlerStygianConfirmRoundReq extends PacketHandler {
     @Override

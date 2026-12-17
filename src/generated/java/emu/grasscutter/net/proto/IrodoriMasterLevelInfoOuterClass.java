@@ -31,6 +31,12 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
+     */
+    int getLevelId();
+
+    /**
      * <code>repeated .IrodoriMasterLevelDetailInfo detail_info = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo> 
@@ -53,12 +59,6 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
      */
     emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfoOrBuilder getDetailInfoOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
   }
   /**
    * Protobuf type {@code IrodoriMasterLevelInfo}
@@ -103,6 +103,17 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.class, emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.Builder.class);
     }
 
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
+    }
+
     public static final int DETAIL_INFO_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo> detailInfo_;
@@ -142,17 +153,6 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
     public emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfoOrBuilder getDetailInfoOrBuilder(
         int index) {
       return detailInfo_.get(index);
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -216,10 +216,10 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo other = (emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo) obj;
 
-      if (!getDetailInfoList()
-          .equals(other.getDetailInfoList())) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (!getDetailInfoList()
+          .equals(other.getDetailInfoList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +231,12 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       if (getDetailInfoCount() > 0) {
         hash = (37 * hash) + DETAIL_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getDetailInfoList().hashCode();
       }
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,14 +368,14 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        levelId_ = 0;
         if (detailInfoBuilder_ == null) {
           detailInfo_ = java.util.Collections.emptyList();
         } else {
           detailInfo_ = null;
           detailInfoBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        levelId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -410,9 +410,9 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo result) {
         if (detailInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             detailInfo_ = java.util.Collections.unmodifiableList(detailInfo_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.detailInfo_ = detailInfo_;
         } else {
@@ -422,7 +422,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
 
       private void buildPartial0(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.levelId_ = levelId_;
         }
       }
@@ -439,11 +439,14 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo other) {
         if (other == emu.grasscutter.net.proto.IrodoriMasterLevelInfoOuterClass.IrodoriMasterLevelInfo.getDefaultInstance()) return this;
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
+        }
         if (detailInfoBuilder_ == null) {
           if (!other.detailInfo_.isEmpty()) {
             if (detailInfo_.isEmpty()) {
               detailInfo_ = other.detailInfo_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureDetailInfoIsMutable();
               detailInfo_.addAll(other.detailInfo_);
@@ -456,7 +459,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
               detailInfoBuilder_.dispose();
               detailInfoBuilder_ = null;
               detailInfo_ = other.detailInfo_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               detailInfoBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetDetailInfoFieldBuilder() : null;
@@ -464,9 +467,6 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
               detailInfoBuilder_.addAllMessages(other.detailInfo_);
             }
           }
-        }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -494,7 +494,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -527,12 +527,44 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo> detailInfo_ =
         java.util.Collections.emptyList();
       private void ensureDetailInfoIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           detailInfo_ = new java.util.ArrayList<emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo>(detailInfo_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -676,7 +708,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
       public Builder clearDetailInfo() {
         if (detailInfoBuilder_ == null) {
           detailInfo_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           detailInfoBuilder_.clear();
@@ -753,44 +785,12 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
           detailInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo, emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfo.Builder, emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.IrodoriMasterLevelDetailInfoOrBuilder>(
                   detailInfo_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           detailInfo_ = null;
         }
         return detailInfoBuilder_;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        levelId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:IrodoriMasterLevelInfo)
@@ -860,9 +860,9 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034IrodoriMasterLevelInfo.proto\032\"IrodoriM" +
       "asterLevelDetailInfo.proto\"^\n\026IrodoriMas" +
-      "terLevelInfo\0222\n\013detail_info\030\002 \003(\0132\035.Irod" +
-      "oriMasterLevelDetailInfo\022\020\n\010level_id\030\001 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "terLevelInfo\022\020\n\010level_id\030\001 \001(\r\0222\n\013detail" +
+      "_info\030\002 \003(\0132\035.IrodoriMasterLevelDetailIn" +
+      "foB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -874,7 +874,7 @@ public final class IrodoriMasterLevelInfoOuterClass extends com.google.protobuf.
     internal_static_IrodoriMasterLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IrodoriMasterLevelInfo_descriptor,
-        new java.lang.String[] { "DetailInfo", "LevelId", });
+        new java.lang.String[] { "LevelId", "DetailInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.IrodoriMasterLevelDetailInfoOuterClass.getDescriptor();
   }

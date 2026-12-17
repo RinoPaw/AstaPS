@@ -11,11 +11,11 @@ import org.junit.jupiter.api.Test;
 
 final class MapAreaProtocolTest {
     @Test
-    void changeNotifyUsesSevenTwoLayout() {
+    void changeNotifyUsesSevenThreeLayout() {
         var packet = new PacketMapAreaChangeNotify(56, true);
         assertEquals(PacketOpcodes.MapAreaChangeNotify, packet.getOpcode());
         // map_area_info_list on field 12 holding {map_area_id 56, is_open true}.
-        assertEquals("720408381001", HexFormat.of().formatHex(packet.getData()));
+        assertEquals("320408381001", HexFormat.of().formatHex(packet.getData()));
     }
 
     @Test

@@ -37,16 +37,16 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
     int getStageId();
 
     /**
-     * <code>uint32 success_times = 3;</code>
-     * @return The successTimes.
-     */
-    int getSuccessTimes();
-
-    /**
      * <code>bool is_open = 2;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
+
+    /**
+     * <code>uint32 success_times = 3;</code>
+     * @return The successTimes.
+     */
+    int getSuccessTimes();
   }
   /**
    * Protobuf type {@code SpiceStageData}
@@ -101,17 +101,6 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
       return stageId_;
     }
 
-    public static final int SUCCESS_TIMES_FIELD_NUMBER = 3;
-    private int successTimes_ = 0;
-    /**
-     * <code>uint32 success_times = 3;</code>
-     * @return The successTimes.
-     */
-    @java.lang.Override
-    public int getSuccessTimes() {
-      return successTimes_;
-    }
-
     public static final int IS_OPEN_FIELD_NUMBER = 2;
     private boolean isOpen_ = false;
     /**
@@ -121,6 +110,17 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public boolean getIsOpen() {
       return isOpen_;
+    }
+
+    public static final int SUCCESS_TIMES_FIELD_NUMBER = 3;
+    private int successTimes_ = 0;
+    /**
+     * <code>uint32 success_times = 3;</code>
+     * @return The successTimes.
+     */
+    @java.lang.Override
+    public int getSuccessTimes() {
+      return successTimes_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,10 +188,10 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
 
       if (getStageId()
           != other.getStageId()) return false;
-      if (getSuccessTimes()
-          != other.getSuccessTimes()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (getSuccessTimes()
+          != other.getSuccessTimes()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,11 +205,11 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
-      hash = (37 * hash) + SUCCESS_TIMES_FIELD_NUMBER;
-      hash = (53 * hash) + getSuccessTimes();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + SUCCESS_TIMES_FIELD_NUMBER;
+      hash = (53 * hash) + getSuccessTimes();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -342,8 +342,8 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
         super.clear();
         bitField0_ = 0;
         stageId_ = 0;
-        successTimes_ = 0;
         isOpen_ = false;
+        successTimes_ = 0;
         return this;
       }
 
@@ -381,10 +381,10 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
           result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.successTimes_ = successTimes_;
+          result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.successTimes_ = successTimes_;
         }
       }
 
@@ -403,11 +403,11 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
-        if (other.getSuccessTimes() != 0) {
-          setSuccessTimes(other.getSuccessTimes());
-        }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
+        }
+        if (other.getSuccessTimes() != 0) {
+          setSuccessTimes(other.getSuccessTimes());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -440,12 +440,12 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 successTimes_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -497,38 +497,6 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
         return this;
       }
 
-      private int successTimes_ ;
-      /**
-       * <code>uint32 success_times = 3;</code>
-       * @return The successTimes.
-       */
-      @java.lang.Override
-      public int getSuccessTimes() {
-        return successTimes_;
-      }
-      /**
-       * <code>uint32 success_times = 3;</code>
-       * @param value The successTimes to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSuccessTimes(int value) {
-
-        successTimes_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 success_times = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSuccessTimes() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        successTimes_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean isOpen_ ;
       /**
        * <code>bool is_open = 2;</code>
@@ -546,7 +514,7 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +523,40 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int successTimes_ ;
+      /**
+       * <code>uint32 success_times = 3;</code>
+       * @return The successTimes.
+       */
+      @java.lang.Override
+      public int getSuccessTimes() {
+        return successTimes_;
+      }
+      /**
+       * <code>uint32 success_times = 3;</code>
+       * @param value The successTimes to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSuccessTimes(int value) {
+
+        successTimes_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 success_times = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSuccessTimes() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        successTimes_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024SpiceStageData.proto\"J\n\016SpiceStageData" +
-      "\022\020\n\010stage_id\030\001 \001(\r\022\025\n\rsuccess_times\030\003 \001(" +
-      "\r\022\017\n\007is_open\030\002 \001(\010B\033\n\031emu.grasscutter.ne" +
+      "\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\025\n\rs" +
+      "uccess_times\030\003 \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class SpiceStageDataOuterClass extends com.google.protobuf.Generate
     internal_static_SpiceStageData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SpiceStageData_descriptor,
-        new java.lang.String[] { "StageId", "SuccessTimes", "IsOpen", });
+        new java.lang.String[] { "StageId", "IsOpen", "SuccessTimes", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

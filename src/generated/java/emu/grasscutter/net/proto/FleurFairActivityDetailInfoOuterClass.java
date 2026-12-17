@@ -31,40 +31,6 @@ public final class FleurFairActivityDetailInfoOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-     */
-    int getDungeonSectionInfoMapCount();
-    /**
-     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-     */
-    boolean containsDungeonSectionInfoMap(
-        int key);
-    /**
-     * Use {@link #getDungeonSectionInfoMapMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>
-    getDungeonSectionInfoMap();
-    /**
-     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-     */
-    java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>
-    getDungeonSectionInfoMapMap();
-    /**
-     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-     */
-    /* nullable */
-emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrDefault(
-        int key,
-        /* nullable */
-emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo defaultValue);
-    /**
-     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-     */
-    emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrThrow(
-        int key);
-
-    /**
      * <code>repeated .FleurFairChapterInfo chapter_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo> 
@@ -87,6 +53,18 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
      */
     emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfoOrBuilder getChapterInfoListOrBuilder(
         int index);
+
+    /**
+     * <code>bool is_content_closed = 2;</code>
+     * @return The isContentClosed.
+     */
+    boolean getIsContentClosed();
+
+    /**
+     * <code>uint32 content_close_time = 3;</code>
+     * @return The contentCloseTime.
+     */
+    int getContentCloseTime();
 
     /**
      * <code>map&lt;uint32, .FleurFairMinigameInfo&gt; minigame_info_map = 4;</code>
@@ -123,22 +101,38 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
         int key);
 
     /**
-     * <code>uint32 IOKLANDHJAP = 20000;</code>
-     * @return The iOKLANDHJAP.
+     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
      */
-    int getIOKLANDHJAP();
-
+    int getDungeonSectionInfoMapCount();
     /**
-     * <code>uint32 GHFCHBJDKGC = 20001;</code>
-     * @return The gHFCHBJDKGC.
+     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
      */
-    int getGHFCHBJDKGC();
-
+    boolean containsDungeonSectionInfoMap(
+        int key);
     /**
-     * <code>uint32 content_close_time = 3;</code>
-     * @return The contentCloseTime.
+     * Use {@link #getDungeonSectionInfoMapMap()} instead.
      */
-    int getContentCloseTime();
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>
+    getDungeonSectionInfoMap();
+    /**
+     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+     */
+    java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>
+    getDungeonSectionInfoMapMap();
+    /**
+     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+     */
+    /* nullable */
+emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrDefault(
+        int key,
+        /* nullable */
+emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo defaultValue);
+    /**
+     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+     */
+    emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrThrow(
+        int key);
 
     /**
      * <code>bool is_dungeon_unlocked = 6;</code>
@@ -147,10 +141,16 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
     boolean getIsDungeonUnlocked();
 
     /**
-     * <code>bool is_content_closed = 2;</code>
-     * @return The isContentClosed.
+     * <code>uint32 PAPENCAAADL = 7;</code>
+     * @return The pAPENCAAADL.
      */
-    boolean getIsContentClosed();
+    int getPAPENCAAADL();
+
+    /**
+     * <code>uint32 KFEOBKLGLEM = 8;</code>
+     * @return The kFEOBKLGLEM.
+     */
+    int getKFEOBKLGLEM();
   }
   /**
    * Protobuf type {@code FleurFairActivityDetailInfo}
@@ -192,10 +192,10 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 5:
-          return internalGetDungeonSectionInfoMap();
         case 4:
           return internalGetMinigameInfoMap();
+        case 5:
+          return internalGetDungeonSectionInfoMap();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -207,85 +207,6 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       return emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.internal_static_FleurFairActivityDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.FleurFairActivityDetailInfo.class, emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.FleurFairActivityDetailInfo.Builder.class);
-    }
-
-    public static final int DUNGEON_SECTION_INFO_MAP_FIELD_NUMBER = 5;
-    private static final class DungeonSectionInfoMapDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>newDefaultInstance(
-                  emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.MESSAGE,
-                  emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.getDefaultInstance());
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> dungeonSectionInfoMap_;
-    private com.google.protobuf.MapField<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>
-    internalGetDungeonSectionInfoMap() {
-      if (dungeonSectionInfoMap_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            DungeonSectionInfoMapDefaultEntryHolder.defaultEntry);
-      }
-      return dungeonSectionInfoMap_;
-    }
-    public int getDungeonSectionInfoMapCount() {
-      return internalGetDungeonSectionInfoMap().getMap().size();
-    }
-    /**
-     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-     */
-    @java.lang.Override
-    public boolean containsDungeonSectionInfoMap(
-        int key) {
-
-      return internalGetDungeonSectionInfoMap().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getDungeonSectionInfoMapMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> getDungeonSectionInfoMap() {
-      return getDungeonSectionInfoMapMap();
-    }
-    /**
-     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> getDungeonSectionInfoMapMap() {
-      return internalGetDungeonSectionInfoMap().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-     */
-    @java.lang.Override
-    public /* nullable */
-emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrDefault(
-        int key,
-        /* nullable */
-emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo defaultValue) {
-
-      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> map =
-          internalGetDungeonSectionInfoMap().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> map =
-          internalGetDungeonSectionInfoMap().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
     }
 
     public static final int CHAPTER_INFO_LIST_FIELD_NUMBER = 1;
@@ -327,6 +248,28 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
     public emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfoOrBuilder getChapterInfoListOrBuilder(
         int index) {
       return chapterInfoList_.get(index);
+    }
+
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 2;
+    private boolean isContentClosed_ = false;
+    /**
+     * <code>bool is_content_closed = 2;</code>
+     * @return The isContentClosed.
+     */
+    @java.lang.Override
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
+    }
+
+    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 3;
+    private int contentCloseTime_ = 0;
+    /**
+     * <code>uint32 content_close_time = 3;</code>
+     * @return The contentCloseTime.
+     */
+    @java.lang.Override
+    public int getContentCloseTime() {
+      return contentCloseTime_;
     }
 
     public static final int MINIGAME_INFO_MAP_FIELD_NUMBER = 4;
@@ -408,37 +351,83 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       return map.get(key);
     }
 
-    public static final int IOKLANDHJAP_FIELD_NUMBER = 20000;
-    private int iOKLANDHJAP_ = 0;
-    /**
-     * <code>uint32 IOKLANDHJAP = 20000;</code>
-     * @return The iOKLANDHJAP.
-     */
-    @java.lang.Override
-    public int getIOKLANDHJAP() {
-      return iOKLANDHJAP_;
+    public static final int DUNGEON_SECTION_INFO_MAP_FIELD_NUMBER = 5;
+    private static final class DungeonSectionInfoMapDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>newDefaultInstance(
+                  emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.MESSAGE,
+                  emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.getDefaultInstance());
     }
-
-    public static final int GHFCHBJDKGC_FIELD_NUMBER = 20001;
-    private int gHFCHBJDKGC_ = 0;
-    /**
-     * <code>uint32 GHFCHBJDKGC = 20001;</code>
-     * @return The gHFCHBJDKGC.
-     */
-    @java.lang.Override
-    public int getGHFCHBJDKGC() {
-      return gHFCHBJDKGC_;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> dungeonSectionInfoMap_;
+    private com.google.protobuf.MapField<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>
+    internalGetDungeonSectionInfoMap() {
+      if (dungeonSectionInfoMap_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            DungeonSectionInfoMapDefaultEntryHolder.defaultEntry);
+      }
+      return dungeonSectionInfoMap_;
     }
-
-    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 3;
-    private int contentCloseTime_ = 0;
+    public int getDungeonSectionInfoMapCount() {
+      return internalGetDungeonSectionInfoMap().getMap().size();
+    }
     /**
-     * <code>uint32 content_close_time = 3;</code>
-     * @return The contentCloseTime.
+     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
      */
     @java.lang.Override
-    public int getContentCloseTime() {
-      return contentCloseTime_;
+    public boolean containsDungeonSectionInfoMap(
+        int key) {
+
+      return internalGetDungeonSectionInfoMap().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getDungeonSectionInfoMapMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> getDungeonSectionInfoMap() {
+      return getDungeonSectionInfoMapMap();
+    }
+    /**
+     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> getDungeonSectionInfoMapMap() {
+      return internalGetDungeonSectionInfoMap().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+     */
+    @java.lang.Override
+    public /* nullable */
+emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrDefault(
+        int key,
+        /* nullable */
+emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo defaultValue) {
+
+      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> map =
+          internalGetDungeonSectionInfoMap().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> map =
+          internalGetDungeonSectionInfoMap().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
     }
 
     public static final int IS_DUNGEON_UNLOCKED_FIELD_NUMBER = 6;
@@ -452,15 +441,26 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       return isDungeonUnlocked_;
     }
 
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 2;
-    private boolean isContentClosed_ = false;
+    public static final int PAPENCAAADL_FIELD_NUMBER = 7;
+    private int pAPENCAAADL_ = 0;
     /**
-     * <code>bool is_content_closed = 2;</code>
-     * @return The isContentClosed.
+     * <code>uint32 PAPENCAAADL = 7;</code>
+     * @return The pAPENCAAADL.
      */
     @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
+    public int getPAPENCAAADL() {
+      return pAPENCAAADL_;
+    }
+
+    public static final int KFEOBKLGLEM_FIELD_NUMBER = 8;
+    private int kFEOBKLGLEM_ = 0;
+    /**
+     * <code>uint32 KFEOBKLGLEM = 8;</code>
+     * @return The kFEOBKLGLEM.
+     */
+    @java.lang.Override
+    public int getKFEOBKLGLEM() {
+      return kFEOBKLGLEM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -501,11 +501,11 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       if (isDungeonUnlocked_ != false) {
         output.writeBool(6, isDungeonUnlocked_);
       }
-      if (iOKLANDHJAP_ != 0) {
-        output.writeUInt32(20000, iOKLANDHJAP_);
+      if (pAPENCAAADL_ != 0) {
+        output.writeUInt32(7, pAPENCAAADL_);
       }
-      if (gHFCHBJDKGC_ != 0) {
-        output.writeUInt32(20001, gHFCHBJDKGC_);
+      if (kFEOBKLGLEM_ != 0) {
+        output.writeUInt32(8, kFEOBKLGLEM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -552,13 +552,13 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(6, isDungeonUnlocked_);
       }
-      if (iOKLANDHJAP_ != 0) {
+      if (pAPENCAAADL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, iOKLANDHJAP_);
+          .computeUInt32Size(7, pAPENCAAADL_);
       }
-      if (gHFCHBJDKGC_ != 0) {
+      if (kFEOBKLGLEM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, gHFCHBJDKGC_);
+          .computeUInt32Size(8, kFEOBKLGLEM_);
       }
       return size;
     }
@@ -584,22 +584,22 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       }
       emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.FleurFairActivityDetailInfo other = (emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.FleurFairActivityDetailInfo) obj;
 
-      if (!internalGetDungeonSectionInfoMap().equals(
-          other.internalGetDungeonSectionInfoMap())) return false;
       if (!getChapterInfoListList()
           .equals(other.getChapterInfoListList())) return false;
-      if (!internalGetMinigameInfoMap().equals(
-          other.internalGetMinigameInfoMap())) return false;
-      if (getIOKLANDHJAP()
-          != other.getIOKLANDHJAP()) return false;
-      if (getGHFCHBJDKGC()
-          != other.getGHFCHBJDKGC()) return false;
-      if (getContentCloseTime()
-          != other.getContentCloseTime()) return false;
-      if (getIsDungeonUnlocked()
-          != other.getIsDungeonUnlocked()) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
+      if (getContentCloseTime()
+          != other.getContentCloseTime()) return false;
+      if (!internalGetMinigameInfoMap().equals(
+          other.internalGetMinigameInfoMap())) return false;
+      if (!internalGetDungeonSectionInfoMap().equals(
+          other.internalGetDungeonSectionInfoMap())) return false;
+      if (getIsDungeonUnlocked()
+          != other.getIsDungeonUnlocked()) return false;
+      if (getPAPENCAAADL()
+          != other.getPAPENCAAADL()) return false;
+      if (getKFEOBKLGLEM()
+          != other.getKFEOBKLGLEM()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -611,30 +611,30 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetDungeonSectionInfoMap().getMap().isEmpty()) {
-        hash = (37 * hash) + DUNGEON_SECTION_INFO_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetDungeonSectionInfoMap().hashCode();
-      }
       if (getChapterInfoListCount() > 0) {
         hash = (37 * hash) + CHAPTER_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getChapterInfoListList().hashCode();
       }
+      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsContentClosed());
+      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getContentCloseTime();
       if (!internalGetMinigameInfoMap().getMap().isEmpty()) {
         hash = (37 * hash) + MINIGAME_INFO_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetMinigameInfoMap().hashCode();
       }
-      hash = (37 * hash) + IOKLANDHJAP_FIELD_NUMBER;
-      hash = (53 * hash) + getIOKLANDHJAP();
-      hash = (37 * hash) + GHFCHBJDKGC_FIELD_NUMBER;
-      hash = (53 * hash) + getGHFCHBJDKGC();
-      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentCloseTime();
+      if (!internalGetDungeonSectionInfoMap().getMap().isEmpty()) {
+        hash = (37 * hash) + DUNGEON_SECTION_INFO_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetDungeonSectionInfoMap().hashCode();
+      }
       hash = (37 * hash) + IS_DUNGEON_UNLOCKED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsDungeonUnlocked());
-      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsContentClosed());
+      hash = (37 * hash) + PAPENCAAADL_FIELD_NUMBER;
+      hash = (53 * hash) + getPAPENCAAADL();
+      hash = (37 * hash) + KFEOBKLGLEM_FIELD_NUMBER;
+      hash = (53 * hash) + getKFEOBKLGLEM();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -748,10 +748,10 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 5:
-            return internalGetDungeonSectionInfoMap();
           case 4:
             return internalGetMinigameInfoMap();
+          case 5:
+            return internalGetDungeonSectionInfoMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -761,10 +761,10 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 5:
-            return internalGetMutableDungeonSectionInfoMap();
           case 4:
             return internalGetMutableMinigameInfoMap();
+          case 5:
+            return internalGetMutableDungeonSectionInfoMap();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -792,20 +792,20 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableDungeonSectionInfoMap().clear();
         if (chapterInfoListBuilder_ == null) {
           chapterInfoList_ = java.util.Collections.emptyList();
         } else {
           chapterInfoList_ = null;
           chapterInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        internalGetMutableMinigameInfoMap().clear();
-        iOKLANDHJAP_ = 0;
-        gHFCHBJDKGC_ = 0;
-        contentCloseTime_ = 0;
-        isDungeonUnlocked_ = false;
+        bitField0_ = (bitField0_ & ~0x00000001);
         isContentClosed_ = false;
+        contentCloseTime_ = 0;
+        internalGetMutableMinigameInfoMap().clear();
+        internalGetMutableDungeonSectionInfoMap().clear();
+        isDungeonUnlocked_ = false;
+        pAPENCAAADL_ = 0;
+        kFEOBKLGLEM_ = 0;
         return this;
       }
 
@@ -840,9 +840,9 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.FleurFairActivityDetailInfo result) {
         if (chapterInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             chapterInfoList_ = java.util.Collections.unmodifiableList(chapterInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.chapterInfoList_ = chapterInfoList_;
         } else {
@@ -852,26 +852,26 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
 
       private void buildPartial0(emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.FleurFairActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.dungeonSectionInfoMap_ = internalGetDungeonSectionInfoMap().build(DungeonSectionInfoMapDefaultEntryHolder.defaultEntry);
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isContentClosed_ = isContentClosed_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.minigameInfoMap_ = internalGetMinigameInfoMap().build(MinigameInfoMapDefaultEntryHolder.defaultEntry);
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.iOKLANDHJAP_ = iOKLANDHJAP_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.gHFCHBJDKGC_ = gHFCHBJDKGC_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.contentCloseTime_ = contentCloseTime_;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.minigameInfoMap_ = internalGetMinigameInfoMap().build(MinigameInfoMapDefaultEntryHolder.defaultEntry);
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.dungeonSectionInfoMap_ = internalGetDungeonSectionInfoMap().build(DungeonSectionInfoMapDefaultEntryHolder.defaultEntry);
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.isDungeonUnlocked_ = isDungeonUnlocked_;
         }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.pAPENCAAADL_ = pAPENCAAADL_;
+        }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          result.kFEOBKLGLEM_ = kFEOBKLGLEM_;
         }
       }
 
@@ -887,14 +887,11 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.FleurFairActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.FleurFairActivityDetailInfoOuterClass.FleurFairActivityDetailInfo.getDefaultInstance()) return this;
-        internalGetMutableDungeonSectionInfoMap().mergeFrom(
-            other.internalGetDungeonSectionInfoMap());
-        bitField0_ |= 0x00000001;
         if (chapterInfoListBuilder_ == null) {
           if (!other.chapterInfoList_.isEmpty()) {
             if (chapterInfoList_.isEmpty()) {
               chapterInfoList_ = other.chapterInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureChapterInfoListIsMutable();
               chapterInfoList_.addAll(other.chapterInfoList_);
@@ -907,7 +904,7 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
               chapterInfoListBuilder_.dispose();
               chapterInfoListBuilder_ = null;
               chapterInfoList_ = other.chapterInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               chapterInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetChapterInfoListFieldBuilder() : null;
@@ -916,23 +913,26 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
             }
           }
         }
-        internalGetMutableMinigameInfoMap().mergeFrom(
-            other.internalGetMinigameInfoMap());
-        bitField0_ |= 0x00000004;
-        if (other.getIOKLANDHJAP() != 0) {
-          setIOKLANDHJAP(other.getIOKLANDHJAP());
-        }
-        if (other.getGHFCHBJDKGC() != 0) {
-          setGHFCHBJDKGC(other.getGHFCHBJDKGC());
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
         }
         if (other.getContentCloseTime() != 0) {
           setContentCloseTime(other.getContentCloseTime());
         }
+        internalGetMutableMinigameInfoMap().mergeFrom(
+            other.internalGetMinigameInfoMap());
+        bitField0_ |= 0x00000008;
+        internalGetMutableDungeonSectionInfoMap().mergeFrom(
+            other.internalGetDungeonSectionInfoMap());
+        bitField0_ |= 0x00000010;
         if (other.getIsDungeonUnlocked() != false) {
           setIsDungeonUnlocked(other.getIsDungeonUnlocked());
         }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
+        if (other.getPAPENCAAADL() != 0) {
+          setPAPENCAAADL(other.getPAPENCAAADL());
+        }
+        if (other.getKFEOBKLGLEM() != 0) {
+          setKFEOBKLGLEM(other.getKFEOBKLGLEM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -973,12 +973,12 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
               } // case 10
               case 16: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 contentCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
@@ -987,7 +987,7 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
                     MinigameInfoMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableMinigameInfoMap().ensureBuilderMap().put(
                     minigameInfoMap__.getKey(), minigameInfoMap__.getValue());
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
@@ -996,24 +996,24 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
                     DungeonSectionInfoMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableDungeonSectionInfoMap().ensureBuilderMap().put(
                     dungeonSectionInfoMap__.getKey(), dungeonSectionInfoMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 48: {
                 isDungeonUnlocked_ = input.readBool();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 160000: {
-                iOKLANDHJAP_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              case 56: {
+                pAPENCAAADL_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 160000
-              case 160008: {
-                gHFCHBJDKGC_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              } // case 56
+              case 64: {
+                kFEOBKLGLEM_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
                 break;
-              } // case 160008
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1031,166 +1031,12 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       }
       private int bitField0_;
 
-      private static final class DungeonSectionInfoMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> {
-        @java.lang.Override
-        public emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo build(emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder val) {
-          if (val instanceof emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo) { return (emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo) val; }
-          return ((emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder) val).build();
-        }
-
-        @java.lang.Override
-        public com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> defaultEntry() {
-          return DungeonSectionInfoMapDefaultEntryHolder.defaultEntry;
-        }
-      };
-      private static final DungeonSectionInfoMapConverter dungeonSectionInfoMapConverter = new DungeonSectionInfoMapConverter();
-
-      private com.google.protobuf.MapFieldBuilder<
-          java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder> dungeonSectionInfoMap_;
-      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder>
-          internalGetDungeonSectionInfoMap() {
-        if (dungeonSectionInfoMap_ == null) {
-          return new com.google.protobuf.MapFieldBuilder<>(dungeonSectionInfoMapConverter);
-        }
-        return dungeonSectionInfoMap_;
-      }
-      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder>
-          internalGetMutableDungeonSectionInfoMap() {
-        if (dungeonSectionInfoMap_ == null) {
-          dungeonSectionInfoMap_ = new com.google.protobuf.MapFieldBuilder<>(dungeonSectionInfoMapConverter);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return dungeonSectionInfoMap_;
-      }
-      public int getDungeonSectionInfoMapCount() {
-        return internalGetDungeonSectionInfoMap().ensureBuilderMap().size();
-      }
-      /**
-       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-       */
-      @java.lang.Override
-      public boolean containsDungeonSectionInfoMap(
-          int key) {
-
-        return internalGetDungeonSectionInfoMap().ensureBuilderMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getDungeonSectionInfoMapMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> getDungeonSectionInfoMap() {
-        return getDungeonSectionInfoMapMap();
-      }
-      /**
-       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> getDungeonSectionInfoMapMap() {
-        return internalGetDungeonSectionInfoMap().getImmutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-       */
-      @java.lang.Override
-      public /* nullable */
-emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrDefault(
-          int key,
-          /* nullable */
-emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo defaultValue) {
-
-        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder> map = internalGetMutableDungeonSectionInfoMap().ensureBuilderMap();
-        return map.containsKey(key) ? dungeonSectionInfoMapConverter.build(map.get(key)) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder> map = internalGetMutableDungeonSectionInfoMap().ensureBuilderMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return dungeonSectionInfoMapConverter.build(map.get(key));
-      }
-      public Builder clearDungeonSectionInfoMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        internalGetMutableDungeonSectionInfoMap().clear();
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-       */
-      public Builder removeDungeonSectionInfoMap(
-          int key) {
-
-        internalGetMutableDungeonSectionInfoMap().ensureBuilderMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>
-          getMutableDungeonSectionInfoMap() {
-        bitField0_ |= 0x00000001;
-        return internalGetMutableDungeonSectionInfoMap().ensureMessageMap();
-      }
-      /**
-       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-       */
-      public Builder putDungeonSectionInfoMap(
-          int key,
-          emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo value) {
-
-        java.util.Objects.requireNonNull(value, "map value");
-        internalGetMutableDungeonSectionInfoMap().ensureBuilderMap()
-            .put(key, value);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-       */
-      public Builder putAllDungeonSectionInfoMap(
-          java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> values) {
-        for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> e : values.entrySet()) {
-          java.util.Objects.requireNonNull(e.getKey());
-          java.util.Objects.requireNonNull(e.getValue());
-        }
-        internalGetMutableDungeonSectionInfoMap().ensureBuilderMap()
-            .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
-       */
-      public emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder putDungeonSectionInfoMapBuilderIfAbsent(
-          int key) {
-        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder> builderMap = internalGetMutableDungeonSectionInfoMap().ensureBuilderMap();
-        emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder entry = builderMap.get(key);
-        if (entry == null) {
-          entry = emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.newBuilder();
-          builderMap.put(key, entry);
-        }
-        if (entry instanceof emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo) {
-          entry = ((emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo) entry).toBuilder();
-          builderMap.put(key, entry);
-        }
-        return (emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder) entry;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo> chapterInfoList_ =
         java.util.Collections.emptyList();
       private void ensureChapterInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           chapterInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo>(chapterInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -1334,7 +1180,7 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
       public Builder clearChapterInfoList() {
         if (chapterInfoListBuilder_ == null) {
           chapterInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           chapterInfoListBuilder_.clear();
@@ -1411,12 +1257,76 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
           chapterInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo, emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfo.Builder, emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.FleurFairChapterInfoOrBuilder>(
                   chapterInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           chapterInfoList_ = null;
         }
         return chapterInfoListBuilder_;
+      }
+
+      private boolean isContentClosed_ ;
+      /**
+       * <code>bool is_content_closed = 2;</code>
+       * @return The isContentClosed.
+       */
+      @java.lang.Override
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
+      }
+      /**
+       * <code>bool is_content_closed = 2;</code>
+       * @param value The isContentClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsContentClosed(boolean value) {
+
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_content_closed = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isContentClosed_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int contentCloseTime_ ;
+      /**
+       * <code>uint32 content_close_time = 3;</code>
+       * @return The contentCloseTime.
+       */
+      @java.lang.Override
+      public int getContentCloseTime() {
+        return contentCloseTime_;
+      }
+      /**
+       * <code>uint32 content_close_time = 3;</code>
+       * @param value The contentCloseTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentCloseTime(int value) {
+
+        contentCloseTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 content_close_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContentCloseTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        contentCloseTime_ = 0;
+        onChanged();
+        return this;
       }
 
       private static final class MinigameInfoMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfoOrBuilder, emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo> {
@@ -1447,7 +1357,7 @@ emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeon
         if (minigameInfoMap_ == null) {
           minigameInfoMap_ = new com.google.protobuf.MapFieldBuilder<>(minigameInfoMapConverter);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return minigameInfoMap_;
       }
@@ -1505,7 +1415,7 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
         return minigameInfoMapConverter.build(map.get(key));
       }
       public Builder clearMinigameInfoMap() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         internalGetMutableMinigameInfoMap().clear();
         return this;
       }
@@ -1525,7 +1435,7 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo>
           getMutableMinigameInfoMap() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         return internalGetMutableMinigameInfoMap().ensureMessageMap();
       }
       /**
@@ -1538,7 +1448,7 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutableMinigameInfoMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
@@ -1552,7 +1462,7 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
         }
         internalGetMutableMinigameInfoMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
@@ -1573,100 +1483,158 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
         return (emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo.Builder) entry;
       }
 
-      private int iOKLANDHJAP_ ;
-      /**
-       * <code>uint32 IOKLANDHJAP = 20000;</code>
-       * @return The iOKLANDHJAP.
-       */
-      @java.lang.Override
-      public int getIOKLANDHJAP() {
-        return iOKLANDHJAP_;
-      }
-      /**
-       * <code>uint32 IOKLANDHJAP = 20000;</code>
-       * @param value The iOKLANDHJAP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIOKLANDHJAP(int value) {
+      private static final class DungeonSectionInfoMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> {
+        @java.lang.Override
+        public emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo build(emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder val) {
+          if (val instanceof emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo) { return (emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo) val; }
+          return ((emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder) val).build();
+        }
 
-        iOKLANDHJAP_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 IOKLANDHJAP = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIOKLANDHJAP() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        iOKLANDHJAP_ = 0;
-        onChanged();
-        return this;
-      }
+        @java.lang.Override
+        public com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> defaultEntry() {
+          return DungeonSectionInfoMapDefaultEntryHolder.defaultEntry;
+        }
+      };
+      private static final DungeonSectionInfoMapConverter dungeonSectionInfoMapConverter = new DungeonSectionInfoMapConverter();
 
-      private int gHFCHBJDKGC_ ;
-      /**
-       * <code>uint32 GHFCHBJDKGC = 20001;</code>
-       * @return The gHFCHBJDKGC.
-       */
-      @java.lang.Override
-      public int getGHFCHBJDKGC() {
-        return gHFCHBJDKGC_;
+      private com.google.protobuf.MapFieldBuilder<
+          java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder> dungeonSectionInfoMap_;
+      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder>
+          internalGetDungeonSectionInfoMap() {
+        if (dungeonSectionInfoMap_ == null) {
+          return new com.google.protobuf.MapFieldBuilder<>(dungeonSectionInfoMapConverter);
+        }
+        return dungeonSectionInfoMap_;
       }
-      /**
-       * <code>uint32 GHFCHBJDKGC = 20001;</code>
-       * @param value The gHFCHBJDKGC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGHFCHBJDKGC(int value) {
-
-        gHFCHBJDKGC_ = value;
+      private com.google.protobuf.MapFieldBuilder<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder>
+          internalGetMutableDungeonSectionInfoMap() {
+        if (dungeonSectionInfoMap_ == null) {
+          dungeonSectionInfoMap_ = new com.google.protobuf.MapFieldBuilder<>(dungeonSectionInfoMapConverter);
+        }
         bitField0_ |= 0x00000010;
         onChanged();
-        return this;
+        return dungeonSectionInfoMap_;
+      }
+      public int getDungeonSectionInfoMapCount() {
+        return internalGetDungeonSectionInfoMap().ensureBuilderMap().size();
       }
       /**
-       * <code>uint32 GHFCHBJDKGC = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGHFCHBJDKGC() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        gHFCHBJDKGC_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int contentCloseTime_ ;
-      /**
-       * <code>uint32 content_close_time = 3;</code>
-       * @return The contentCloseTime.
+       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
        */
       @java.lang.Override
-      public int getContentCloseTime() {
-        return contentCloseTime_;
-      }
-      /**
-       * <code>uint32 content_close_time = 3;</code>
-       * @param value The contentCloseTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setContentCloseTime(int value) {
+      public boolean containsDungeonSectionInfoMap(
+          int key) {
 
-        contentCloseTime_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
+        return internalGetDungeonSectionInfoMap().ensureBuilderMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getDungeonSectionInfoMapMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> getDungeonSectionInfoMap() {
+        return getDungeonSectionInfoMapMap();
+      }
+      /**
+       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> getDungeonSectionInfoMapMap() {
+        return internalGetDungeonSectionInfoMap().getImmutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+       */
+      @java.lang.Override
+      public /* nullable */
+emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrDefault(
+          int key,
+          /* nullable */
+emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo defaultValue) {
+
+        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder> map = internalGetMutableDungeonSectionInfoMap().ensureBuilderMap();
+        return map.containsKey(key) ? dungeonSectionInfoMapConverter.build(map.get(key)) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo getDungeonSectionInfoMapOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder> map = internalGetMutableDungeonSectionInfoMap().ensureBuilderMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return dungeonSectionInfoMapConverter.build(map.get(key));
+      }
+      public Builder clearDungeonSectionInfoMap() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        internalGetMutableDungeonSectionInfoMap().clear();
         return this;
       }
       /**
-       * <code>uint32 content_close_time = 3;</code>
-       * @return This builder for chaining.
+       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
        */
-      public Builder clearContentCloseTime() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        contentCloseTime_ = 0;
-        onChanged();
+      public Builder removeDungeonSectionInfoMap(
+          int key) {
+
+        internalGetMutableDungeonSectionInfoMap().ensureBuilderMap()
+            .remove(key);
         return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo>
+          getMutableDungeonSectionInfoMap() {
+        bitField0_ |= 0x00000010;
+        return internalGetMutableDungeonSectionInfoMap().ensureMessageMap();
+      }
+      /**
+       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+       */
+      public Builder putDungeonSectionInfoMap(
+          int key,
+          emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo value) {
+
+        java.util.Objects.requireNonNull(value, "map value");
+        internalGetMutableDungeonSectionInfoMap().ensureBuilderMap()
+            .put(key, value);
+        bitField0_ |= 0x00000010;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+       */
+      public Builder putAllDungeonSectionInfoMap(
+          java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> values) {
+        for (java.util.Map.Entry<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo> e : values.entrySet()) {
+          java.util.Objects.requireNonNull(e.getKey());
+          java.util.Objects.requireNonNull(e.getValue());
+        }
+        internalGetMutableDungeonSectionInfoMap().ensureBuilderMap()
+            .putAll(values);
+        bitField0_ |= 0x00000010;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, .FleurFairDungeonSectionInfo&gt; dungeon_section_info_map = 5;</code>
+       */
+      public emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder putDungeonSectionInfoMapBuilderIfAbsent(
+          int key) {
+        java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder> builderMap = internalGetMutableDungeonSectionInfoMap().ensureBuilderMap();
+        emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfoOrBuilder entry = builderMap.get(key);
+        if (entry == null) {
+          entry = emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.newBuilder();
+          builderMap.put(key, entry);
+        }
+        if (entry instanceof emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo) {
+          entry = ((emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo) entry).toBuilder();
+          builderMap.put(key, entry);
+        }
+        return (emu.grasscutter.net.proto.FleurFairDungeonSectionInfoOuterClass.FleurFairDungeonSectionInfo.Builder) entry;
       }
 
       private boolean isDungeonUnlocked_ ;
@@ -1686,7 +1654,7 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       public Builder setIsDungeonUnlocked(boolean value) {
 
         isDungeonUnlocked_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1695,40 +1663,72 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
        * @return This builder for chaining.
        */
       public Builder clearIsDungeonUnlocked() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000020);
         isDungeonUnlocked_ = false;
         onChanged();
         return this;
       }
 
-      private boolean isContentClosed_ ;
+      private int pAPENCAAADL_ ;
       /**
-       * <code>bool is_content_closed = 2;</code>
-       * @return The isContentClosed.
+       * <code>uint32 PAPENCAAADL = 7;</code>
+       * @return The pAPENCAAADL.
        */
       @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
+      public int getPAPENCAAADL() {
+        return pAPENCAAADL_;
       }
       /**
-       * <code>bool is_content_closed = 2;</code>
-       * @param value The isContentClosed to set.
+       * <code>uint32 PAPENCAAADL = 7;</code>
+       * @param value The pAPENCAAADL to set.
        * @return This builder for chaining.
        */
-      public Builder setIsContentClosed(boolean value) {
+      public Builder setPAPENCAAADL(int value) {
 
-        isContentClosed_ = value;
+        pAPENCAAADL_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 PAPENCAAADL = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPAPENCAAADL() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        pAPENCAAADL_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int kFEOBKLGLEM_ ;
+      /**
+       * <code>uint32 KFEOBKLGLEM = 8;</code>
+       * @return The kFEOBKLGLEM.
+       */
+      @java.lang.Override
+      public int getKFEOBKLGLEM() {
+        return kFEOBKLGLEM_;
+      }
+      /**
+       * <code>uint32 KFEOBKLGLEM = 8;</code>
+       * @param value The kFEOBKLGLEM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKFEOBKLGLEM(int value) {
+
+        kFEOBKLGLEM_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_content_closed = 2;</code>
+       * <code>uint32 KFEOBKLGLEM = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsContentClosed() {
+      public Builder clearKFEOBKLGLEM() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        isContentClosed_ = false;
+        kFEOBKLGLEM_ = 0;
         onChanged();
         return this;
       }
@@ -1790,15 +1790,15 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_FleurFairActivityDetailInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_FleurFairActivityDetailInfo_MinigameInfoMapEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_FleurFairActivityDetailInfo_MinigameInfoMapEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1811,21 +1811,21 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
       "\n!FleurFairActivityDetailInfo.proto\032\032Fle" +
       "urFairChapterInfo.proto\032!FleurFairDungeo" +
       "nSectionInfo.proto\032\033FleurFairMinigameInf" +
-      "o.proto\"\246\004\n\033FleurFairActivityDetailInfo\022" +
-      "Y\n\030dungeon_section_info_map\030\005 \003(\01327.Fleu" +
-      "rFairActivityDetailInfo.DungeonSectionIn" +
-      "foMapEntry\0220\n\021chapter_info_list\030\001 \003(\0132\025." +
-      "FleurFairChapterInfo\022L\n\021minigame_info_ma" +
-      "p\030\004 \003(\01321.FleurFairActivityDetailInfo.Mi" +
-      "nigameInfoMapEntry\022\025\n\013IOKLANDHJAP\030\240\234\001 \001(" +
-      "\r\022\025\n\013GHFCHBJDKGC\030\241\234\001 \001(\r\022\032\n\022content_clos" +
-      "e_time\030\003 \001(\r\022\033\n\023is_dungeon_unlocked\030\006 \001(" +
-      "\010\022\031\n\021is_content_closed\030\002 \001(\010\032Z\n\032DungeonS" +
-      "ectionInfoMapEntry\022\013\n\003key\030\001 \001(\r\022+\n\005value" +
-      "\030\002 \001(\0132\034.FleurFairDungeonSectionInfo:\0028\001" +
-      "\032N\n\024MinigameInfoMapEntry\022\013\n\003key\030\001 \001(\r\022%\n" +
-      "\005value\030\002 \001(\0132\026.FleurFairMinigameInfo:\0028\001" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "o.proto\"\242\004\n\033FleurFairActivityDetailInfo\022" +
+      "0\n\021chapter_info_list\030\001 \003(\0132\025.FleurFairCh" +
+      "apterInfo\022\031\n\021is_content_closed\030\002 \001(\010\022\032\n\022" +
+      "content_close_time\030\003 \001(\r\022L\n\021minigame_inf" +
+      "o_map\030\004 \003(\01321.FleurFairActivityDetailInf" +
+      "o.MinigameInfoMapEntry\022Y\n\030dungeon_sectio" +
+      "n_info_map\030\005 \003(\01327.FleurFairActivityDeta" +
+      "ilInfo.DungeonSectionInfoMapEntry\022\033\n\023is_" +
+      "dungeon_unlocked\030\006 \001(\010\022\023\n\013PAPENCAAADL\030\007 " +
+      "\001(\r\022\023\n\013KFEOBKLGLEM\030\010 \001(\r\032N\n\024MinigameInfo" +
+      "MapEntry\022\013\n\003key\030\001 \001(\r\022%\n\005value\030\002 \001(\0132\026.F" +
+      "leurFairMinigameInfo:\0028\001\032Z\n\032DungeonSecti" +
+      "onInfoMapEntry\022\013\n\003key\030\001 \001(\r\022+\n\005value\030\002 \001" +
+      "(\0132\034.FleurFairDungeonSectionInfo:\0028\001B\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1839,18 +1839,18 @@ emu.grasscutter.net.proto.FleurFairMinigameInfoOuterClass.FleurFairMinigameInfo 
     internal_static_FleurFairActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FleurFairActivityDetailInfo_descriptor,
-        new java.lang.String[] { "DungeonSectionInfoMap", "ChapterInfoList", "MinigameInfoMap", "IOKLANDHJAP", "GHFCHBJDKGC", "ContentCloseTime", "IsDungeonUnlocked", "IsContentClosed", });
-    internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_descriptor =
-      internal_static_FleurFairActivityDetailInfo_descriptor.getNestedType(0);
-    internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_descriptor,
-        new java.lang.String[] { "Key", "Value", });
+        new java.lang.String[] { "ChapterInfoList", "IsContentClosed", "ContentCloseTime", "MinigameInfoMap", "DungeonSectionInfoMap", "IsDungeonUnlocked", "PAPENCAAADL", "KFEOBKLGLEM", });
     internal_static_FleurFairActivityDetailInfo_MinigameInfoMapEntry_descriptor =
-      internal_static_FleurFairActivityDetailInfo_descriptor.getNestedType(1);
+      internal_static_FleurFairActivityDetailInfo_descriptor.getNestedType(0);
     internal_static_FleurFairActivityDetailInfo_MinigameInfoMapEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FleurFairActivityDetailInfo_MinigameInfoMapEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_descriptor =
+      internal_static_FleurFairActivityDetailInfo_descriptor.getNestedType(1);
+    internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_FleurFairActivityDetailInfo_DungeonSectionInfoMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.FleurFairChapterInfoOuterClass.getDescriptor();

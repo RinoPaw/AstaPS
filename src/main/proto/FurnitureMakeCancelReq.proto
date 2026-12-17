@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 2001
+message FurnitureMakeCancelReq {
+  uint32 index = 3;
+  uint32 make_id = 11;
+}

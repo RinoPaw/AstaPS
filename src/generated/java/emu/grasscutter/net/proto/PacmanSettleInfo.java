@@ -31,6 +31,24 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 coin_num = 1;</code>
+     * @return The coinNum.
+     */
+    int getCoinNum();
+
+    /**
+     * <code>uint32 killed_monster_num = 2;</code>
+     * @return The killedMonsterNum.
+     */
+    int getKilledMonsterNum();
+
+    /**
+     * <code>uint32 final_score = 3;</code>
+     * @return The finalScore.
+     */
+    int getFinalScore();
+
+    /**
      * <code>bool is_new_record = 4;</code>
      * @return The isNewRecord.
      */
@@ -46,24 +64,6 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
      * @return The reason.
      */
     emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason getReason();
-
-    /**
-     * <code>uint32 final_score = 3;</code>
-     * @return The finalScore.
-     */
-    int getFinalScore();
-
-    /**
-     * <code>uint32 coin_num = 1;</code>
-     * @return The coinNum.
-     */
-    int getCoinNum();
-
-    /**
-     * <code>uint32 killed_monster_num = 2;</code>
-     * @return The killedMonsterNum.
-     */
-    int getKilledMonsterNum();
   }
   /**
    * Protobuf type {@code _PacmanSettleInfo}
@@ -108,6 +108,39 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PacmanSettleInfo._PacmanSettleInfo.class, emu.grasscutter.net.proto.PacmanSettleInfo._PacmanSettleInfo.Builder.class);
     }
 
+    public static final int COIN_NUM_FIELD_NUMBER = 1;
+    private int coinNum_ = 0;
+    /**
+     * <code>uint32 coin_num = 1;</code>
+     * @return The coinNum.
+     */
+    @java.lang.Override
+    public int getCoinNum() {
+      return coinNum_;
+    }
+
+    public static final int KILLED_MONSTER_NUM_FIELD_NUMBER = 2;
+    private int killedMonsterNum_ = 0;
+    /**
+     * <code>uint32 killed_monster_num = 2;</code>
+     * @return The killedMonsterNum.
+     */
+    @java.lang.Override
+    public int getKilledMonsterNum() {
+      return killedMonsterNum_;
+    }
+
+    public static final int FINAL_SCORE_FIELD_NUMBER = 3;
+    private int finalScore_ = 0;
+    /**
+     * <code>uint32 final_score = 3;</code>
+     * @return The finalScore.
+     */
+    @java.lang.Override
+    public int getFinalScore() {
+      return finalScore_;
+    }
+
     public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
     private boolean isNewRecord_ = false;
     /**
@@ -135,39 +168,6 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override public emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason getReason() {
       emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason result = emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason.forNumber(reason_);
       return result == null ? emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason.UNRECOGNIZED : result;
-    }
-
-    public static final int FINAL_SCORE_FIELD_NUMBER = 3;
-    private int finalScore_ = 0;
-    /**
-     * <code>uint32 final_score = 3;</code>
-     * @return The finalScore.
-     */
-    @java.lang.Override
-    public int getFinalScore() {
-      return finalScore_;
-    }
-
-    public static final int COIN_NUM_FIELD_NUMBER = 1;
-    private int coinNum_ = 0;
-    /**
-     * <code>uint32 coin_num = 1;</code>
-     * @return The coinNum.
-     */
-    @java.lang.Override
-    public int getCoinNum() {
-      return coinNum_;
-    }
-
-    public static final int KILLED_MONSTER_NUM_FIELD_NUMBER = 2;
-    private int killedMonsterNum_ = 0;
-    /**
-     * <code>uint32 killed_monster_num = 2;</code>
-     * @return The killedMonsterNum.
-     */
-    @java.lang.Override
-    public int getKilledMonsterNum() {
-      return killedMonsterNum_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -247,15 +247,15 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.PacmanSettleInfo._PacmanSettleInfo other = (emu.grasscutter.net.proto.PacmanSettleInfo._PacmanSettleInfo) obj;
 
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
-      if (reason_ != other.reason_) return false;
-      if (getFinalScore()
-          != other.getFinalScore()) return false;
       if (getCoinNum()
           != other.getCoinNum()) return false;
       if (getKilledMonsterNum()
           != other.getKilledMonsterNum()) return false;
+      if (getFinalScore()
+          != other.getFinalScore()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (reason_ != other.reason_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -267,17 +267,17 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + COIN_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getCoinNum();
+      hash = (37 * hash) + KILLED_MONSTER_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getKilledMonsterNum();
+      hash = (37 * hash) + FINAL_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getFinalScore();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
       hash = (37 * hash) + REASON_FIELD_NUMBER;
       hash = (53 * hash) + reason_;
-      hash = (37 * hash) + FINAL_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getFinalScore();
-      hash = (37 * hash) + COIN_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getCoinNum();
-      hash = (37 * hash) + KILLED_MONSTER_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getKilledMonsterNum();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -409,11 +409,11 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isNewRecord_ = false;
-        reason_ = 0;
-        finalScore_ = 0;
         coinNum_ = 0;
         killedMonsterNum_ = 0;
+        finalScore_ = 0;
+        isNewRecord_ = false;
+        reason_ = 0;
         return this;
       }
 
@@ -448,19 +448,19 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.PacmanSettleInfo._PacmanSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+          result.coinNum_ = coinNum_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.reason_ = reason_;
+          result.killedMonsterNum_ = killedMonsterNum_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.finalScore_ = finalScore_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.coinNum_ = coinNum_;
+          result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.killedMonsterNum_ = killedMonsterNum_;
+          result.reason_ = reason_;
         }
       }
 
@@ -476,20 +476,20 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PacmanSettleInfo._PacmanSettleInfo other) {
         if (other == emu.grasscutter.net.proto.PacmanSettleInfo._PacmanSettleInfo.getDefaultInstance()) return this;
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
-        }
-        if (other.reason_ != 0) {
-          setReasonValue(other.getReasonValue());
-        }
-        if (other.getFinalScore() != 0) {
-          setFinalScore(other.getFinalScore());
-        }
         if (other.getCoinNum() != 0) {
           setCoinNum(other.getCoinNum());
         }
         if (other.getKilledMonsterNum() != 0) {
           setKilledMonsterNum(other.getKilledMonsterNum());
+        }
+        if (other.getFinalScore() != 0) {
+          setFinalScore(other.getFinalScore());
+        }
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
+        }
+        if (other.reason_ != 0) {
+          setReasonValue(other.getReasonValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -517,12 +517,12 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
                 break;
               case 8: {
                 coinNum_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 killedMonsterNum_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -532,12 +532,12 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
               } // case 24
               case 32: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 reason_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -557,86 +557,66 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private boolean isNewRecord_ ;
+      private int coinNum_ ;
       /**
-       * <code>bool is_new_record = 4;</code>
-       * @return The isNewRecord.
+       * <code>uint32 coin_num = 1;</code>
+       * @return The coinNum.
        */
       @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
+      public int getCoinNum() {
+        return coinNum_;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
-       * @param value The isNewRecord to set.
+       * <code>uint32 coin_num = 1;</code>
+       * @param value The coinNum to set.
        * @return This builder for chaining.
        */
-      public Builder setIsNewRecord(boolean value) {
+      public Builder setCoinNum(int value) {
 
-        isNewRecord_ = value;
+        coinNum_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>uint32 coin_num = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsNewRecord() {
+      public Builder clearCoinNum() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        isNewRecord_ = false;
+        coinNum_ = 0;
         onChanged();
         return this;
       }
 
-      private int reason_ = 0;
+      private int killedMonsterNum_ ;
       /**
-       * <code>._PacmanDungeonStopReason reason = 5;</code>
-       * @return The enum numeric value on the wire for reason.
-       */
-      @java.lang.Override public int getReasonValue() {
-        return reason_;
-      }
-      /**
-       * <code>._PacmanDungeonStopReason reason = 5;</code>
-       * @param value The enum numeric value on the wire for reason to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReasonValue(int value) {
-        reason_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._PacmanDungeonStopReason reason = 5;</code>
-       * @return The reason.
+       * <code>uint32 killed_monster_num = 2;</code>
+       * @return The killedMonsterNum.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason getReason() {
-        emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason result = emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason.forNumber(reason_);
-        return result == null ? emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason.UNRECOGNIZED : result;
+      public int getKilledMonsterNum() {
+        return killedMonsterNum_;
       }
       /**
-       * <code>._PacmanDungeonStopReason reason = 5;</code>
-       * @param value The reason to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>uint32 killed_monster_num = 2;</code>
+       * @param value The killedMonsterNum to set.
        * @return This builder for chaining.
        */
-      public Builder setReason(emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason value) {
-        java.util.Objects.requireNonNull(value);
+      public Builder setKilledMonsterNum(int value) {
+
+        killedMonsterNum_ = value;
         bitField0_ |= 0x00000002;
-        reason_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>._PacmanDungeonStopReason reason = 5;</code>
+       * <code>uint32 killed_monster_num = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearReason() {
+      public Builder clearKilledMonsterNum() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        reason_ = 0;
+        killedMonsterNum_ = 0;
         onChanged();
         return this;
       }
@@ -673,66 +653,86 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
 
-      private int coinNum_ ;
+      private boolean isNewRecord_ ;
       /**
-       * <code>uint32 coin_num = 1;</code>
-       * @return The coinNum.
+       * <code>bool is_new_record = 4;</code>
+       * @return The isNewRecord.
        */
       @java.lang.Override
-      public int getCoinNum() {
-        return coinNum_;
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
       }
       /**
-       * <code>uint32 coin_num = 1;</code>
-       * @param value The coinNum to set.
+       * <code>bool is_new_record = 4;</code>
+       * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
-      public Builder setCoinNum(int value) {
+      public Builder setIsNewRecord(boolean value) {
 
-        coinNum_ = value;
+        isNewRecord_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 coin_num = 1;</code>
+       * <code>bool is_new_record = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCoinNum() {
+      public Builder clearIsNewRecord() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        coinNum_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
 
-      private int killedMonsterNum_ ;
+      private int reason_ = 0;
       /**
-       * <code>uint32 killed_monster_num = 2;</code>
-       * @return The killedMonsterNum.
+       * <code>._PacmanDungeonStopReason reason = 5;</code>
+       * @return The enum numeric value on the wire for reason.
        */
-      @java.lang.Override
-      public int getKilledMonsterNum() {
-        return killedMonsterNum_;
+      @java.lang.Override public int getReasonValue() {
+        return reason_;
       }
       /**
-       * <code>uint32 killed_monster_num = 2;</code>
-       * @param value The killedMonsterNum to set.
+       * <code>._PacmanDungeonStopReason reason = 5;</code>
+       * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
-      public Builder setKilledMonsterNum(int value) {
-
-        killedMonsterNum_ = value;
+      public Builder setReasonValue(int value) {
+        reason_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 killed_monster_num = 2;</code>
+       * <code>._PacmanDungeonStopReason reason = 5;</code>
+       * @return The reason.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason getReason() {
+        emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason result = emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason.forNumber(reason_);
+        return result == null ? emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>._PacmanDungeonStopReason reason = 5;</code>
+       * @param value The reason to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearKilledMonsterNum() {
+      public Builder setReason(emu.grasscutter.net.proto.PacmanDungeonStopReason._PacmanDungeonStopReason value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000010;
+        reason_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._PacmanDungeonStopReason reason = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReason() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        killedMonsterNum_ = 0;
+        reason_ = 0;
         onChanged();
         return this;
       }
@@ -804,10 +804,10 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\027_PacmanSettleInfo.proto\032\036_PacmanDungeo" +
       "nStopReason.proto\"\230\001\n\021_PacmanSettleInfo\022" +
-      "\025\n\ris_new_record\030\004 \001(\010\022)\n\006reason\030\005 \001(\0162\031" +
-      "._PacmanDungeonStopReason\022\023\n\013final_score" +
-      "\030\003 \001(\r\022\020\n\010coin_num\030\001 \001(\r\022\032\n\022killed_monst" +
-      "er_num\030\002 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "\020\n\010coin_num\030\001 \001(\r\022\032\n\022killed_monster_num\030" +
+      "\002 \001(\r\022\023\n\013final_score\030\003 \001(\r\022\025\n\ris_new_rec" +
+      "ord\030\004 \001(\010\022)\n\006reason\030\005 \001(\0162\031._PacmanDunge" +
+      "onStopReasonB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -820,7 +820,7 @@ public final class PacmanSettleInfo extends com.google.protobuf.GeneratedFile {
     internal_static__PacmanSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PacmanSettleInfo_descriptor,
-        new java.lang.String[] { "IsNewRecord", "Reason", "FinalScore", "CoinNum", "KilledMonsterNum", });
+        new java.lang.String[] { "CoinNum", "KilledMonsterNum", "FinalScore", "IsNewRecord", "Reason", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.PacmanDungeonStopReason.getDescriptor();
   }

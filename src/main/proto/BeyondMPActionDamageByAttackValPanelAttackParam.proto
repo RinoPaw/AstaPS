@@ -1,0 +1,26 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondMPActionDamageByAttackValPanelAttackParam {
+  float damage_percent = 1;
+  float damage_extra = 2;
+  BeyondEnumType element_type = 3;
+  float element_durability = 4;
+  BeyondEnumType strike_type = 5;
+  BeyondEnumType attack_type = 6;
+  float en_break = 7;
+  bool ignore_attacker_property = 8;
+  bool true_damage = 9;
+  BeyondEnumType born_type = 10;
+  int32 LNFNENJPDAJ = 20;
+  BeyondEnumType damage_attenuation_type = 21;
+  float extra_shield_break = 23;
+  float shield_pierce_ratio = 24;
+  string attach_point = 31;
+  BeyondVector3Config offset = 32;
+  BeyondVector3Config NNEAFEBGEHP = 33;
+}

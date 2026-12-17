@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ShareCDInfo.proto";
 
+// CmdId: 25871
 message AllShareCDDataNotify {
-  map<uint32, ShareCDInfo> share_cd_info_map = 1;
-  bool is_all = 8;
+  map<uint32, ShareCDInfo> share_cd_info_map = 2;
+  bool is_all = 3;
 }

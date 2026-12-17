@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _SorushTrialDetailInfo {
-  repeated uint32 IIDDBDAEPKC = 20000;
-  repeated uint32 BBFEAFFLOBA = 20001;
-  map<uint32, uint32> KCGIACHFPOC = 20002;
-  repeated uint32 HOPCJHIJDDK = 20003;
+  repeated uint32 HNBCKPCFKMN = 1;
+  repeated uint32 MJCCBFOPDDN = 2;
+  repeated uint32 HPKKLBDHKDE = 3;
+  map<uint32, uint32> BJLHCMKMKDJ = 4;
 }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6342
+message _TeyvatDispatchFinishTaskReq {
+  uint32 _dispatch_task_id = 1;
+  uint32 level_id = 2;
+  repeated uint32 member_list = 7;
+}

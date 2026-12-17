@@ -208,17 +208,17 @@ public final class MultiplayerSystemTest {
                 };
         session.setState(GameSession.SessionState.ACTIVE);
         var router = new GameServerPacketHandler(PacketHandler.class);
-        var decline = HexFormat.of().parseHex("50c801");
-        var accept = PlayerApplyEnterMpResultReq.parseFrom(HexFormat.of().parseHex("50c8017001"));
+        var decline = HexFormat.of().parseHex("20c801");
+        var accept = PlayerApplyEnterMpResultReq.parseFrom(HexFormat.of().parseHex("20c8016001"));
         assertEquals(outsider.getUid(), accept.getApplyUid());
         assertTrue(accept.getIsAgreed());
 
-        router.handle(session, 4544, new byte[0], decline);
+        router.handle(session, 27007, new byte[0], decline);
 
         assertTrue(host.getCoopRequests().isEmpty());
         assertEquals(1, outsider.sent.size());
         var packet = outsider.sent.getFirst();
-        assertEquals(806, packet.getOpcode());
+        assertEquals(26260, packet.getOpcode());
         var result = PlayerApplyEnterMpResultNotify.parseFrom(packet.getData());
         assertEquals(host.getUid(), result.getTargetUid());
         assertFalse(result.getIsAgreed());

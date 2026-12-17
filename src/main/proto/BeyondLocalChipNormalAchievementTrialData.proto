@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalChipNormalAchievementTrialData {
+  int32 achievement_id = 1;
+  bool is_finished = 2;
+  uint32 progress = 3;
+}

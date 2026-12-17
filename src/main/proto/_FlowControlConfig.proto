@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _FlowControlConfig {
+  int32 CCJOECHKDHF = 1;
+  int32 FBHGMHHMNOI = 2;
+  int32 BDACNGBIKND = 3;
+  int32 LILDIDFHIMF = 4;
+}

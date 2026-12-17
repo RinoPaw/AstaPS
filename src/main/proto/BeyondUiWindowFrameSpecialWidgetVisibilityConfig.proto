@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiWidgetVisibilityEditConfig.proto";
+
+message BeyondUiWindowFrameSpecialWidgetVisibilityConfig {
+  BeyondUiWidgetVisibilityEditConfig widget_visibility_edit_data = 1;
+}

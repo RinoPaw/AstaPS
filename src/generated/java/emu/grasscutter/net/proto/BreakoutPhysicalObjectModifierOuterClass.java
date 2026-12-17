@@ -31,10 +31,10 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 combo = 12;</code>
-     * @return The combo.
+     * <code>uint32 type = 1;</code>
+     * @return The type.
      */
-    int getCombo();
+    int getType();
 
     /**
      * <code>uint32 id = 2;</code>
@@ -43,64 +43,10 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
     int getId();
 
     /**
-     * <code>int32 end_time = 11;</code>
-     * @return The endTime.
-     */
-    int getEndTime();
-
-    /**
      * <code>int32 param1 = 3;</code>
      * @return The param1.
      */
     int getParam1();
-
-    /**
-     * <code>uint32 skill_type = 14;</code>
-     * @return The skillType.
-     */
-    int getSkillType();
-
-    /**
-     * <code>int32 duration = 10;</code>
-     * @return The duration.
-     */
-    int getDuration();
-
-    /**
-     * <code>int32 param4 = 6;</code>
-     * @return The param4.
-     */
-    int getParam4();
-
-    /**
-     * <code>uint32 type = 1;</code>
-     * @return The type.
-     */
-    int getType();
-
-    /**
-     * <code>uint32 choose_player_count = 16;</code>
-     * @return The choosePlayerCount.
-     */
-    int getChoosePlayerCount();
-
-    /**
-     * <code>uint32 peer_id = 13;</code>
-     * @return The peerId.
-     */
-    int getPeerId();
-
-    /**
-     * <code>uint32 level = 15;</code>
-     * @return The level.
-     */
-    int getLevel();
-
-    /**
-     * <code>int32 param3 = 5;</code>
-     * @return The param3.
-     */
-    int getParam3();
 
     /**
      * <code>int32 param2 = 4;</code>
@@ -109,10 +55,16 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
     int getParam2();
 
     /**
-     * <code>int32 param6 = 8;</code>
-     * @return The param6.
+     * <code>int32 param3 = 5;</code>
+     * @return The param3.
      */
-    int getParam6();
+    int getParam3();
+
+    /**
+     * <code>int32 param4 = 6;</code>
+     * @return The param4.
+     */
+    int getParam4();
 
     /**
      * <code>int32 param5 = 7;</code>
@@ -121,10 +73,58 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
     int getParam5();
 
     /**
+     * <code>int32 param6 = 8;</code>
+     * @return The param6.
+     */
+    int getParam6();
+
+    /**
      * <code>bool bool1 = 9;</code>
      * @return The bool1.
      */
     boolean getBool1();
+
+    /**
+     * <code>int32 duration = 10;</code>
+     * @return The duration.
+     */
+    int getDuration();
+
+    /**
+     * <code>int32 end_time = 11;</code>
+     * @return The endTime.
+     */
+    int getEndTime();
+
+    /**
+     * <code>uint32 combo = 12;</code>
+     * @return The combo.
+     */
+    int getCombo();
+
+    /**
+     * <code>uint32 peer_id = 13;</code>
+     * @return The peerId.
+     */
+    int getPeerId();
+
+    /**
+     * <code>uint32 skill_type = 14;</code>
+     * @return The skillType.
+     */
+    int getSkillType();
+
+    /**
+     * <code>uint32 level = 15;</code>
+     * @return The level.
+     */
+    int getLevel();
+
+    /**
+     * <code>uint32 choose_player_count = 16;</code>
+     * @return The choosePlayerCount.
+     */
+    int getChoosePlayerCount();
   }
   /**
    * Protobuf type {@code BreakoutPhysicalObjectModifier}
@@ -168,15 +168,15 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
               emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.class, emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.Builder.class);
     }
 
-    public static final int COMBO_FIELD_NUMBER = 12;
-    private int combo_ = 0;
+    public static final int TYPE_FIELD_NUMBER = 1;
+    private int type_ = 0;
     /**
-     * <code>uint32 combo = 12;</code>
-     * @return The combo.
+     * <code>uint32 type = 1;</code>
+     * @return The type.
      */
     @java.lang.Override
-    public int getCombo() {
-      return combo_;
+    public int getType() {
+      return type_;
     }
 
     public static final int ID_FIELD_NUMBER = 2;
@@ -190,17 +190,6 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       return id_;
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 11;
-    private int endTime_ = 0;
-    /**
-     * <code>int32 end_time = 11;</code>
-     * @return The endTime.
-     */
-    @java.lang.Override
-    public int getEndTime() {
-      return endTime_;
-    }
-
     public static final int PARAM1_FIELD_NUMBER = 3;
     private int param1_ = 0;
     /**
@@ -210,94 +199,6 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
     @java.lang.Override
     public int getParam1() {
       return param1_;
-    }
-
-    public static final int SKILL_TYPE_FIELD_NUMBER = 14;
-    private int skillType_ = 0;
-    /**
-     * <code>uint32 skill_type = 14;</code>
-     * @return The skillType.
-     */
-    @java.lang.Override
-    public int getSkillType() {
-      return skillType_;
-    }
-
-    public static final int DURATION_FIELD_NUMBER = 10;
-    private int duration_ = 0;
-    /**
-     * <code>int32 duration = 10;</code>
-     * @return The duration.
-     */
-    @java.lang.Override
-    public int getDuration() {
-      return duration_;
-    }
-
-    public static final int PARAM4_FIELD_NUMBER = 6;
-    private int param4_ = 0;
-    /**
-     * <code>int32 param4 = 6;</code>
-     * @return The param4.
-     */
-    @java.lang.Override
-    public int getParam4() {
-      return param4_;
-    }
-
-    public static final int TYPE_FIELD_NUMBER = 1;
-    private int type_ = 0;
-    /**
-     * <code>uint32 type = 1;</code>
-     * @return The type.
-     */
-    @java.lang.Override
-    public int getType() {
-      return type_;
-    }
-
-    public static final int CHOOSE_PLAYER_COUNT_FIELD_NUMBER = 16;
-    private int choosePlayerCount_ = 0;
-    /**
-     * <code>uint32 choose_player_count = 16;</code>
-     * @return The choosePlayerCount.
-     */
-    @java.lang.Override
-    public int getChoosePlayerCount() {
-      return choosePlayerCount_;
-    }
-
-    public static final int PEER_ID_FIELD_NUMBER = 13;
-    private int peerId_ = 0;
-    /**
-     * <code>uint32 peer_id = 13;</code>
-     * @return The peerId.
-     */
-    @java.lang.Override
-    public int getPeerId() {
-      return peerId_;
-    }
-
-    public static final int LEVEL_FIELD_NUMBER = 15;
-    private int level_ = 0;
-    /**
-     * <code>uint32 level = 15;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      return level_;
-    }
-
-    public static final int PARAM3_FIELD_NUMBER = 5;
-    private int param3_ = 0;
-    /**
-     * <code>int32 param3 = 5;</code>
-     * @return The param3.
-     */
-    @java.lang.Override
-    public int getParam3() {
-      return param3_;
     }
 
     public static final int PARAM2_FIELD_NUMBER = 4;
@@ -311,15 +212,26 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       return param2_;
     }
 
-    public static final int PARAM6_FIELD_NUMBER = 8;
-    private int param6_ = 0;
+    public static final int PARAM3_FIELD_NUMBER = 5;
+    private int param3_ = 0;
     /**
-     * <code>int32 param6 = 8;</code>
-     * @return The param6.
+     * <code>int32 param3 = 5;</code>
+     * @return The param3.
      */
     @java.lang.Override
-    public int getParam6() {
-      return param6_;
+    public int getParam3() {
+      return param3_;
+    }
+
+    public static final int PARAM4_FIELD_NUMBER = 6;
+    private int param4_ = 0;
+    /**
+     * <code>int32 param4 = 6;</code>
+     * @return The param4.
+     */
+    @java.lang.Override
+    public int getParam4() {
+      return param4_;
     }
 
     public static final int PARAM5_FIELD_NUMBER = 7;
@@ -333,6 +245,17 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       return param5_;
     }
 
+    public static final int PARAM6_FIELD_NUMBER = 8;
+    private int param6_ = 0;
+    /**
+     * <code>int32 param6 = 8;</code>
+     * @return The param6.
+     */
+    @java.lang.Override
+    public int getParam6() {
+      return param6_;
+    }
+
     public static final int BOOL1_FIELD_NUMBER = 9;
     private boolean bool1_ = false;
     /**
@@ -342,6 +265,83 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
     @java.lang.Override
     public boolean getBool1() {
       return bool1_;
+    }
+
+    public static final int DURATION_FIELD_NUMBER = 10;
+    private int duration_ = 0;
+    /**
+     * <code>int32 duration = 10;</code>
+     * @return The duration.
+     */
+    @java.lang.Override
+    public int getDuration() {
+      return duration_;
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 11;
+    private int endTime_ = 0;
+    /**
+     * <code>int32 end_time = 11;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public int getEndTime() {
+      return endTime_;
+    }
+
+    public static final int COMBO_FIELD_NUMBER = 12;
+    private int combo_ = 0;
+    /**
+     * <code>uint32 combo = 12;</code>
+     * @return The combo.
+     */
+    @java.lang.Override
+    public int getCombo() {
+      return combo_;
+    }
+
+    public static final int PEER_ID_FIELD_NUMBER = 13;
+    private int peerId_ = 0;
+    /**
+     * <code>uint32 peer_id = 13;</code>
+     * @return The peerId.
+     */
+    @java.lang.Override
+    public int getPeerId() {
+      return peerId_;
+    }
+
+    public static final int SKILL_TYPE_FIELD_NUMBER = 14;
+    private int skillType_ = 0;
+    /**
+     * <code>uint32 skill_type = 14;</code>
+     * @return The skillType.
+     */
+    @java.lang.Override
+    public int getSkillType() {
+      return skillType_;
+    }
+
+    public static final int LEVEL_FIELD_NUMBER = 15;
+    private int level_ = 0;
+    /**
+     * <code>uint32 level = 15;</code>
+     * @return The level.
+     */
+    @java.lang.Override
+    public int getLevel() {
+      return level_;
+    }
+
+    public static final int CHOOSE_PLAYER_COUNT_FIELD_NUMBER = 16;
+    private int choosePlayerCount_ = 0;
+    /**
+     * <code>uint32 choose_player_count = 16;</code>
+     * @return The choosePlayerCount.
+     */
+    @java.lang.Override
+    public int getChoosePlayerCount() {
+      return choosePlayerCount_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -498,38 +498,38 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       }
       emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier other = (emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier) obj;
 
-      if (getCombo()
-          != other.getCombo()) return false;
-      if (getId()
-          != other.getId()) return false;
-      if (getEndTime()
-          != other.getEndTime()) return false;
-      if (getParam1()
-          != other.getParam1()) return false;
-      if (getSkillType()
-          != other.getSkillType()) return false;
-      if (getDuration()
-          != other.getDuration()) return false;
-      if (getParam4()
-          != other.getParam4()) return false;
       if (getType()
           != other.getType()) return false;
-      if (getChoosePlayerCount()
-          != other.getChoosePlayerCount()) return false;
-      if (getPeerId()
-          != other.getPeerId()) return false;
-      if (getLevel()
-          != other.getLevel()) return false;
-      if (getParam3()
-          != other.getParam3()) return false;
+      if (getId()
+          != other.getId()) return false;
+      if (getParam1()
+          != other.getParam1()) return false;
       if (getParam2()
           != other.getParam2()) return false;
-      if (getParam6()
-          != other.getParam6()) return false;
+      if (getParam3()
+          != other.getParam3()) return false;
+      if (getParam4()
+          != other.getParam4()) return false;
       if (getParam5()
           != other.getParam5()) return false;
+      if (getParam6()
+          != other.getParam6()) return false;
       if (getBool1()
           != other.getBool1()) return false;
+      if (getDuration()
+          != other.getDuration()) return false;
+      if (getEndTime()
+          != other.getEndTime()) return false;
+      if (getCombo()
+          != other.getCombo()) return false;
+      if (getPeerId()
+          != other.getPeerId()) return false;
+      if (getSkillType()
+          != other.getSkillType()) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
+      if (getChoosePlayerCount()
+          != other.getChoosePlayerCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -541,39 +541,39 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COMBO_FIELD_NUMBER;
-      hash = (53 * hash) + getCombo();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
-      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getEndTime();
-      hash = (37 * hash) + PARAM1_FIELD_NUMBER;
-      hash = (53 * hash) + getParam1();
-      hash = (37 * hash) + SKILL_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getSkillType();
-      hash = (37 * hash) + DURATION_FIELD_NUMBER;
-      hash = (53 * hash) + getDuration();
-      hash = (37 * hash) + PARAM4_FIELD_NUMBER;
-      hash = (53 * hash) + getParam4();
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getType();
-      hash = (37 * hash) + CHOOSE_PLAYER_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getChoosePlayerCount();
-      hash = (37 * hash) + PEER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPeerId();
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
-      hash = (37 * hash) + PARAM3_FIELD_NUMBER;
-      hash = (53 * hash) + getParam3();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + PARAM1_FIELD_NUMBER;
+      hash = (53 * hash) + getParam1();
       hash = (37 * hash) + PARAM2_FIELD_NUMBER;
       hash = (53 * hash) + getParam2();
-      hash = (37 * hash) + PARAM6_FIELD_NUMBER;
-      hash = (53 * hash) + getParam6();
+      hash = (37 * hash) + PARAM3_FIELD_NUMBER;
+      hash = (53 * hash) + getParam3();
+      hash = (37 * hash) + PARAM4_FIELD_NUMBER;
+      hash = (53 * hash) + getParam4();
       hash = (37 * hash) + PARAM5_FIELD_NUMBER;
       hash = (53 * hash) + getParam5();
+      hash = (37 * hash) + PARAM6_FIELD_NUMBER;
+      hash = (53 * hash) + getParam6();
       hash = (37 * hash) + BOOL1_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getBool1());
+      hash = (37 * hash) + DURATION_FIELD_NUMBER;
+      hash = (53 * hash) + getDuration();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime();
+      hash = (37 * hash) + COMBO_FIELD_NUMBER;
+      hash = (53 * hash) + getCombo();
+      hash = (37 * hash) + PEER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPeerId();
+      hash = (37 * hash) + SKILL_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getSkillType();
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
+      hash = (37 * hash) + CHOOSE_PLAYER_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getChoosePlayerCount();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -705,22 +705,22 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        combo_ = 0;
-        id_ = 0;
-        endTime_ = 0;
-        param1_ = 0;
-        skillType_ = 0;
-        duration_ = 0;
-        param4_ = 0;
         type_ = 0;
-        choosePlayerCount_ = 0;
-        peerId_ = 0;
-        level_ = 0;
-        param3_ = 0;
+        id_ = 0;
+        param1_ = 0;
         param2_ = 0;
-        param6_ = 0;
+        param3_ = 0;
+        param4_ = 0;
         param5_ = 0;
+        param6_ = 0;
         bool1_ = false;
+        duration_ = 0;
+        endTime_ = 0;
+        combo_ = 0;
+        peerId_ = 0;
+        skillType_ = 0;
+        level_ = 0;
+        choosePlayerCount_ = 0;
         return this;
       }
 
@@ -755,52 +755,52 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       private void buildPartial0(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.combo_ = combo_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.endTime_ = endTime_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.param1_ = param1_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.skillType_ = skillType_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.duration_ = duration_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.param4_ = param4_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.type_ = type_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.choosePlayerCount_ = choosePlayerCount_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.peerId_ = peerId_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.level_ = level_;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.param3_ = param3_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.param2_ = param2_;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.param6_ = param6_;
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.param3_ = param3_;
         }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.param4_ = param4_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.param5_ = param5_;
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.param6_ = param6_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.bool1_ = bool1_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.duration_ = duration_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.endTime_ = endTime_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.combo_ = combo_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.peerId_ = peerId_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.skillType_ = skillType_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.level_ = level_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.choosePlayerCount_ = choosePlayerCount_;
         }
       }
 
@@ -816,53 +816,53 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier other) {
         if (other == emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.getDefaultInstance()) return this;
-        if (other.getCombo() != 0) {
-          setCombo(other.getCombo());
+        if (other.getType() != 0) {
+          setType(other.getType());
         }
         if (other.getId() != 0) {
           setId(other.getId());
         }
-        if (other.getEndTime() != 0) {
-          setEndTime(other.getEndTime());
-        }
         if (other.getParam1() != 0) {
           setParam1(other.getParam1());
-        }
-        if (other.getSkillType() != 0) {
-          setSkillType(other.getSkillType());
-        }
-        if (other.getDuration() != 0) {
-          setDuration(other.getDuration());
-        }
-        if (other.getParam4() != 0) {
-          setParam4(other.getParam4());
-        }
-        if (other.getType() != 0) {
-          setType(other.getType());
-        }
-        if (other.getChoosePlayerCount() != 0) {
-          setChoosePlayerCount(other.getChoosePlayerCount());
-        }
-        if (other.getPeerId() != 0) {
-          setPeerId(other.getPeerId());
-        }
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
-        }
-        if (other.getParam3() != 0) {
-          setParam3(other.getParam3());
         }
         if (other.getParam2() != 0) {
           setParam2(other.getParam2());
         }
-        if (other.getParam6() != 0) {
-          setParam6(other.getParam6());
+        if (other.getParam3() != 0) {
+          setParam3(other.getParam3());
+        }
+        if (other.getParam4() != 0) {
+          setParam4(other.getParam4());
         }
         if (other.getParam5() != 0) {
           setParam5(other.getParam5());
         }
+        if (other.getParam6() != 0) {
+          setParam6(other.getParam6());
+        }
         if (other.getBool1() != false) {
           setBool1(other.getBool1());
+        }
+        if (other.getDuration() != 0) {
+          setDuration(other.getDuration());
+        }
+        if (other.getEndTime() != 0) {
+          setEndTime(other.getEndTime());
+        }
+        if (other.getCombo() != 0) {
+          setCombo(other.getCombo());
+        }
+        if (other.getPeerId() != 0) {
+          setPeerId(other.getPeerId());
+        }
+        if (other.getSkillType() != 0) {
+          setSkillType(other.getSkillType());
+        }
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
+        }
+        if (other.getChoosePlayerCount() != 0) {
+          setChoosePlayerCount(other.getChoosePlayerCount());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -890,7 +890,7 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
                 break;
               case 8: {
                 type_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -900,72 +900,72 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
               } // case 16
               case 24: {
                 param1_ = input.readInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 param2_ = input.readInt32();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 param3_ = input.readInt32();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 param4_ = input.readInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
                 param5_ = input.readInt32();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
                 param6_ = input.readInt32();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 64
               case 72: {
                 bool1_ = input.readBool();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 72
               case 80: {
                 duration_ = input.readInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 88: {
                 endTime_ = input.readInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 88
               case 96: {
                 combo_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 96
               case 104: {
                 peerId_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 104
               case 112: {
                 skillType_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 112
               case 120: {
                 level_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 120
               case 128: {
                 choosePlayerCount_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 128
               default: {
@@ -985,34 +985,34 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private int combo_ ;
+      private int type_ ;
       /**
-       * <code>uint32 combo = 12;</code>
-       * @return The combo.
+       * <code>uint32 type = 1;</code>
+       * @return The type.
        */
       @java.lang.Override
-      public int getCombo() {
-        return combo_;
+      public int getType() {
+        return type_;
       }
       /**
-       * <code>uint32 combo = 12;</code>
-       * @param value The combo to set.
+       * <code>uint32 type = 1;</code>
+       * @param value The type to set.
        * @return This builder for chaining.
        */
-      public Builder setCombo(int value) {
+      public Builder setType(int value) {
 
-        combo_ = value;
+        type_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 combo = 12;</code>
+       * <code>uint32 type = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCombo() {
+      public Builder clearType() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        combo_ = 0;
+        type_ = 0;
         onChanged();
         return this;
       }
@@ -1049,38 +1049,6 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
         return this;
       }
 
-      private int endTime_ ;
-      /**
-       * <code>int32 end_time = 11;</code>
-       * @return The endTime.
-       */
-      @java.lang.Override
-      public int getEndTime() {
-        return endTime_;
-      }
-      /**
-       * <code>int32 end_time = 11;</code>
-       * @param value The endTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEndTime(int value) {
-
-        endTime_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 end_time = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEndTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        endTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int param1_ ;
       /**
        * <code>int32 param1 = 3;</code>
@@ -1098,7 +1066,7 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       public Builder setParam1(int value) {
 
         param1_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1107,264 +1075,8 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearParam1() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         param1_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int skillType_ ;
-      /**
-       * <code>uint32 skill_type = 14;</code>
-       * @return The skillType.
-       */
-      @java.lang.Override
-      public int getSkillType() {
-        return skillType_;
-      }
-      /**
-       * <code>uint32 skill_type = 14;</code>
-       * @param value The skillType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSkillType(int value) {
-
-        skillType_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 skill_type = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSkillType() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        skillType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int duration_ ;
-      /**
-       * <code>int32 duration = 10;</code>
-       * @return The duration.
-       */
-      @java.lang.Override
-      public int getDuration() {
-        return duration_;
-      }
-      /**
-       * <code>int32 duration = 10;</code>
-       * @param value The duration to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDuration(int value) {
-
-        duration_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 duration = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDuration() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        duration_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int param4_ ;
-      /**
-       * <code>int32 param4 = 6;</code>
-       * @return The param4.
-       */
-      @java.lang.Override
-      public int getParam4() {
-        return param4_;
-      }
-      /**
-       * <code>int32 param4 = 6;</code>
-       * @param value The param4 to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParam4(int value) {
-
-        param4_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 param4 = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParam4() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        param4_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int type_ ;
-      /**
-       * <code>uint32 type = 1;</code>
-       * @return The type.
-       */
-      @java.lang.Override
-      public int getType() {
-        return type_;
-      }
-      /**
-       * <code>uint32 type = 1;</code>
-       * @param value The type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setType(int value) {
-
-        type_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 type = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        type_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int choosePlayerCount_ ;
-      /**
-       * <code>uint32 choose_player_count = 16;</code>
-       * @return The choosePlayerCount.
-       */
-      @java.lang.Override
-      public int getChoosePlayerCount() {
-        return choosePlayerCount_;
-      }
-      /**
-       * <code>uint32 choose_player_count = 16;</code>
-       * @param value The choosePlayerCount to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChoosePlayerCount(int value) {
-
-        choosePlayerCount_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 choose_player_count = 16;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChoosePlayerCount() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        choosePlayerCount_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int peerId_ ;
-      /**
-       * <code>uint32 peer_id = 13;</code>
-       * @return The peerId.
-       */
-      @java.lang.Override
-      public int getPeerId() {
-        return peerId_;
-      }
-      /**
-       * <code>uint32 peer_id = 13;</code>
-       * @param value The peerId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPeerId(int value) {
-
-        peerId_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 peer_id = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPeerId() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        peerId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int level_ ;
-      /**
-       * <code>uint32 level = 15;</code>
-       * @return The level.
-       */
-      @java.lang.Override
-      public int getLevel() {
-        return level_;
-      }
-      /**
-       * <code>uint32 level = 15;</code>
-       * @param value The level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevel(int value) {
-
-        level_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevel() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        level_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int param3_ ;
-      /**
-       * <code>int32 param3 = 5;</code>
-       * @return The param3.
-       */
-      @java.lang.Override
-      public int getParam3() {
-        return param3_;
-      }
-      /**
-       * <code>int32 param3 = 5;</code>
-       * @param value The param3 to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParam3(int value) {
-
-        param3_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 param3 = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParam3() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        param3_ = 0;
         onChanged();
         return this;
       }
@@ -1386,7 +1098,7 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       public Builder setParam2(int value) {
 
         param2_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1395,40 +1107,72 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearParam2() {
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00000008);
         param2_ = 0;
         onChanged();
         return this;
       }
 
-      private int param6_ ;
+      private int param3_ ;
       /**
-       * <code>int32 param6 = 8;</code>
-       * @return The param6.
+       * <code>int32 param3 = 5;</code>
+       * @return The param3.
        */
       @java.lang.Override
-      public int getParam6() {
-        return param6_;
+      public int getParam3() {
+        return param3_;
       }
       /**
-       * <code>int32 param6 = 8;</code>
-       * @param value The param6 to set.
+       * <code>int32 param3 = 5;</code>
+       * @param value The param3 to set.
        * @return This builder for chaining.
        */
-      public Builder setParam6(int value) {
+      public Builder setParam3(int value) {
 
-        param6_ = value;
-        bitField0_ |= 0x00002000;
+        param3_ = value;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 param6 = 8;</code>
+       * <code>int32 param3 = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearParam6() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        param6_ = 0;
+      public Builder clearParam3() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        param3_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int param4_ ;
+      /**
+       * <code>int32 param4 = 6;</code>
+       * @return The param4.
+       */
+      @java.lang.Override
+      public int getParam4() {
+        return param4_;
+      }
+      /**
+       * <code>int32 param4 = 6;</code>
+       * @param value The param4 to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParam4(int value) {
+
+        param4_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 param4 = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParam4() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        param4_ = 0;
         onChanged();
         return this;
       }
@@ -1450,7 +1194,7 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       public Builder setParam5(int value) {
 
         param5_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1459,8 +1203,40 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearParam5() {
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00000040);
         param5_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int param6_ ;
+      /**
+       * <code>int32 param6 = 8;</code>
+       * @return The param6.
+       */
+      @java.lang.Override
+      public int getParam6() {
+        return param6_;
+      }
+      /**
+       * <code>int32 param6 = 8;</code>
+       * @param value The param6 to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParam6(int value) {
+
+        param6_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 param6 = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParam6() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        param6_ = 0;
         onChanged();
         return this;
       }
@@ -1482,7 +1258,7 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
       public Builder setBool1(boolean value) {
 
         bool1_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -1491,8 +1267,232 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearBool1() {
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00000100);
         bool1_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int duration_ ;
+      /**
+       * <code>int32 duration = 10;</code>
+       * @return The duration.
+       */
+      @java.lang.Override
+      public int getDuration() {
+        return duration_;
+      }
+      /**
+       * <code>int32 duration = 10;</code>
+       * @param value The duration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDuration(int value) {
+
+        duration_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 duration = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDuration() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        duration_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int endTime_ ;
+      /**
+       * <code>int32 end_time = 11;</code>
+       * @return The endTime.
+       */
+      @java.lang.Override
+      public int getEndTime() {
+        return endTime_;
+      }
+      /**
+       * <code>int32 end_time = 11;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(int value) {
+
+        endTime_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 end_time = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        endTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int combo_ ;
+      /**
+       * <code>uint32 combo = 12;</code>
+       * @return The combo.
+       */
+      @java.lang.Override
+      public int getCombo() {
+        return combo_;
+      }
+      /**
+       * <code>uint32 combo = 12;</code>
+       * @param value The combo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCombo(int value) {
+
+        combo_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 combo = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCombo() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        combo_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int peerId_ ;
+      /**
+       * <code>uint32 peer_id = 13;</code>
+       * @return The peerId.
+       */
+      @java.lang.Override
+      public int getPeerId() {
+        return peerId_;
+      }
+      /**
+       * <code>uint32 peer_id = 13;</code>
+       * @param value The peerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPeerId(int value) {
+
+        peerId_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 peer_id = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPeerId() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        peerId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int skillType_ ;
+      /**
+       * <code>uint32 skill_type = 14;</code>
+       * @return The skillType.
+       */
+      @java.lang.Override
+      public int getSkillType() {
+        return skillType_;
+      }
+      /**
+       * <code>uint32 skill_type = 14;</code>
+       * @param value The skillType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSkillType(int value) {
+
+        skillType_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 skill_type = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSkillType() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        skillType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int level_ ;
+      /**
+       * <code>uint32 level = 15;</code>
+       * @return The level.
+       */
+      @java.lang.Override
+      public int getLevel() {
+        return level_;
+      }
+      /**
+       * <code>uint32 level = 15;</code>
+       * @param value The level to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevel(int value) {
+
+        level_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevel() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        level_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int choosePlayerCount_ ;
+      /**
+       * <code>uint32 choose_player_count = 16;</code>
+       * @return The choosePlayerCount.
+       */
+      @java.lang.Override
+      public int getChoosePlayerCount() {
+        return choosePlayerCount_;
+      }
+      /**
+       * <code>uint32 choose_player_count = 16;</code>
+       * @param value The choosePlayerCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChoosePlayerCount(int value) {
+
+        choosePlayerCount_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 choose_player_count = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChoosePlayerCount() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        choosePlayerCount_ = 0;
         onChanged();
         return this;
       }
@@ -1563,14 +1563,14 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
   static {
     java.lang.String[] descriptorData = {
       "\n$BreakoutPhysicalObjectModifier.proto\"\255" +
-      "\002\n\036BreakoutPhysicalObjectModifier\022\r\n\005com" +
-      "bo\030\014 \001(\r\022\n\n\002id\030\002 \001(\r\022\020\n\010end_time\030\013 \001(\005\022\016" +
-      "\n\006param1\030\003 \001(\005\022\022\n\nskill_type\030\016 \001(\r\022\020\n\010du" +
-      "ration\030\n \001(\005\022\016\n\006param4\030\006 \001(\005\022\014\n\004type\030\001 \001" +
-      "(\r\022\033\n\023choose_player_count\030\020 \001(\r\022\017\n\007peer_" +
-      "id\030\r \001(\r\022\r\n\005level\030\017 \001(\r\022\016\n\006param3\030\005 \001(\005\022" +
-      "\016\n\006param2\030\004 \001(\005\022\016\n\006param6\030\010 \001(\005\022\016\n\006param" +
-      "5\030\007 \001(\005\022\r\n\005bool1\030\t \001(\010B\033\n\031emu.grasscutte" +
+      "\002\n\036BreakoutPhysicalObjectModifier\022\014\n\004typ" +
+      "e\030\001 \001(\r\022\n\n\002id\030\002 \001(\r\022\016\n\006param1\030\003 \001(\005\022\016\n\006p" +
+      "aram2\030\004 \001(\005\022\016\n\006param3\030\005 \001(\005\022\016\n\006param4\030\006 " +
+      "\001(\005\022\016\n\006param5\030\007 \001(\005\022\016\n\006param6\030\010 \001(\005\022\r\n\005b" +
+      "ool1\030\t \001(\010\022\020\n\010duration\030\n \001(\005\022\020\n\010end_time" +
+      "\030\013 \001(\005\022\r\n\005combo\030\014 \001(\r\022\017\n\007peer_id\030\r \001(\r\022\022" +
+      "\n\nskill_type\030\016 \001(\r\022\r\n\005level\030\017 \001(\r\022\033\n\023cho" +
+      "ose_player_count\030\020 \001(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1582,7 +1582,7 @@ public final class BreakoutPhysicalObjectModifierOuterClass extends com.google.p
     internal_static_BreakoutPhysicalObjectModifier_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BreakoutPhysicalObjectModifier_descriptor,
-        new java.lang.String[] { "Combo", "Id", "EndTime", "Param1", "SkillType", "Duration", "Param4", "Type", "ChoosePlayerCount", "PeerId", "Level", "Param3", "Param2", "Param6", "Param5", "Bool1", });
+        new java.lang.String[] { "Type", "Id", "Param1", "Param2", "Param3", "Param4", "Param5", "Param6", "Bool1", "Duration", "EndTime", "Combo", "PeerId", "SkillType", "Level", "ChoosePlayerCount", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

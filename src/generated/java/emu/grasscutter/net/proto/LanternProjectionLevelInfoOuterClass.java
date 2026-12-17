@@ -31,10 +31,10 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 min_finish_time = 4;</code>
-     * @return The minFinishTime.
+     * <code>uint32 id = 1;</code>
+     * @return The id.
      */
-    int getMinFinishTime();
+    int getId();
 
     /**
      * <code>bool is_can_start = 2;</code>
@@ -43,22 +43,22 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
     boolean getIsCanStart();
 
     /**
-     * <code>bool is_show_tips = 5;</code>
-     * @return The isShowTips.
-     */
-    boolean getIsShowTips();
-
-    /**
      * <code>bool is_finished = 3;</code>
      * @return The isFinished.
      */
     boolean getIsFinished();
 
     /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
+     * <code>uint32 min_finish_time = 4;</code>
+     * @return The minFinishTime.
      */
-    int getId();
+    int getMinFinishTime();
+
+    /**
+     * <code>bool is_show_tips = 5;</code>
+     * @return The isShowTips.
+     */
+    boolean getIsShowTips();
   }
   /**
    * Protobuf type {@code LanternProjectionLevelInfo}
@@ -102,15 +102,15 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
               emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.class, emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.Builder.class);
     }
 
-    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 4;
-    private int minFinishTime_ = 0;
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
     /**
-     * <code>uint32 min_finish_time = 4;</code>
-     * @return The minFinishTime.
+     * <code>uint32 id = 1;</code>
+     * @return The id.
      */
     @java.lang.Override
-    public int getMinFinishTime() {
-      return minFinishTime_;
+    public int getId() {
+      return id_;
     }
 
     public static final int IS_CAN_START_FIELD_NUMBER = 2;
@@ -124,17 +124,6 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
       return isCanStart_;
     }
 
-    public static final int IS_SHOW_TIPS_FIELD_NUMBER = 5;
-    private boolean isShowTips_ = false;
-    /**
-     * <code>bool is_show_tips = 5;</code>
-     * @return The isShowTips.
-     */
-    @java.lang.Override
-    public boolean getIsShowTips() {
-      return isShowTips_;
-    }
-
     public static final int IS_FINISHED_FIELD_NUMBER = 3;
     private boolean isFinished_ = false;
     /**
@@ -146,15 +135,26 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
       return isFinished_;
     }
 
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
+    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 4;
+    private int minFinishTime_ = 0;
     /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
+     * <code>uint32 min_finish_time = 4;</code>
+     * @return The minFinishTime.
      */
     @java.lang.Override
-    public int getId() {
-      return id_;
+    public int getMinFinishTime() {
+      return minFinishTime_;
+    }
+
+    public static final int IS_SHOW_TIPS_FIELD_NUMBER = 5;
+    private boolean isShowTips_ = false;
+    /**
+     * <code>bool is_show_tips = 5;</code>
+     * @return The isShowTips.
+     */
+    @java.lang.Override
+    public boolean getIsShowTips() {
+      return isShowTips_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -234,16 +234,16 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo other = (emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo) obj;
 
-      if (getMinFinishTime()
-          != other.getMinFinishTime()) return false;
-      if (getIsCanStart()
-          != other.getIsCanStart()) return false;
-      if (getIsShowTips()
-          != other.getIsShowTips()) return false;
-      if (getIsFinished()
-          != other.getIsFinished()) return false;
       if (getId()
           != other.getId()) return false;
+      if (getIsCanStart()
+          != other.getIsCanStart()) return false;
+      if (getIsFinished()
+          != other.getIsFinished()) return false;
+      if (getMinFinishTime()
+          != other.getMinFinishTime()) return false;
+      if (getIsShowTips()
+          != other.getIsShowTips()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,19 +255,19 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MIN_FINISH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getMinFinishTime();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
       hash = (37 * hash) + IS_CAN_START_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsCanStart());
-      hash = (37 * hash) + IS_SHOW_TIPS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsShowTips());
       hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinished());
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
+      hash = (37 * hash) + MIN_FINISH_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getMinFinishTime();
+      hash = (37 * hash) + IS_SHOW_TIPS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsShowTips());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -399,11 +399,11 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        minFinishTime_ = 0;
-        isCanStart_ = false;
-        isShowTips_ = false;
-        isFinished_ = false;
         id_ = 0;
+        isCanStart_ = false;
+        isFinished_ = false;
+        minFinishTime_ = 0;
+        isShowTips_ = false;
         return this;
       }
 
@@ -438,19 +438,19 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.minFinishTime_ = minFinishTime_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isCanStart_ = isCanStart_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isShowTips_ = isShowTips_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isFinished_ = isFinished_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.minFinishTime_ = minFinishTime_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.id_ = id_;
+          result.isShowTips_ = isShowTips_;
         }
       }
 
@@ -466,20 +466,20 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo other) {
         if (other == emu.grasscutter.net.proto.LanternProjectionLevelInfoOuterClass.LanternProjectionLevelInfo.getDefaultInstance()) return this;
-        if (other.getMinFinishTime() != 0) {
-          setMinFinishTime(other.getMinFinishTime());
+        if (other.getId() != 0) {
+          setId(other.getId());
         }
         if (other.getIsCanStart() != false) {
           setIsCanStart(other.getIsCanStart());
         }
-        if (other.getIsShowTips() != false) {
-          setIsShowTips(other.getIsShowTips());
-        }
         if (other.getIsFinished() != false) {
           setIsFinished(other.getIsFinished());
         }
-        if (other.getId() != 0) {
-          setId(other.getId());
+        if (other.getMinFinishTime() != 0) {
+          setMinFinishTime(other.getMinFinishTime());
+        }
+        if (other.getIsShowTips() != false) {
+          setIsShowTips(other.getIsShowTips());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -507,7 +507,7 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
                 break;
               case 8: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -517,17 +517,17 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
               } // case 16
               case 24: {
                 isFinished_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 minFinishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 isShowTips_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -547,34 +547,34 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private int minFinishTime_ ;
+      private int id_ ;
       /**
-       * <code>uint32 min_finish_time = 4;</code>
-       * @return The minFinishTime.
+       * <code>uint32 id = 1;</code>
+       * @return The id.
        */
       @java.lang.Override
-      public int getMinFinishTime() {
-        return minFinishTime_;
+      public int getId() {
+        return id_;
       }
       /**
-       * <code>uint32 min_finish_time = 4;</code>
-       * @param value The minFinishTime to set.
+       * <code>uint32 id = 1;</code>
+       * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setMinFinishTime(int value) {
+      public Builder setId(int value) {
 
-        minFinishTime_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 min_finish_time = 4;</code>
+       * <code>uint32 id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMinFinishTime() {
+      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        minFinishTime_ = 0;
+        id_ = 0;
         onChanged();
         return this;
       }
@@ -611,38 +611,6 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
         return this;
       }
 
-      private boolean isShowTips_ ;
-      /**
-       * <code>bool is_show_tips = 5;</code>
-       * @return The isShowTips.
-       */
-      @java.lang.Override
-      public boolean getIsShowTips() {
-        return isShowTips_;
-      }
-      /**
-       * <code>bool is_show_tips = 5;</code>
-       * @param value The isShowTips to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsShowTips(boolean value) {
-
-        isShowTips_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_show_tips = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsShowTips() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isShowTips_ = false;
-        onChanged();
-        return this;
-      }
-
       private boolean isFinished_ ;
       /**
        * <code>bool is_finished = 3;</code>
@@ -660,7 +628,7 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
       public Builder setIsFinished(boolean value) {
 
         isFinished_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -669,40 +637,72 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearIsFinished() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         isFinished_ = false;
         onChanged();
         return this;
       }
 
-      private int id_ ;
+      private int minFinishTime_ ;
       /**
-       * <code>uint32 id = 1;</code>
-       * @return The id.
+       * <code>uint32 min_finish_time = 4;</code>
+       * @return The minFinishTime.
        */
       @java.lang.Override
-      public int getId() {
-        return id_;
+      public int getMinFinishTime() {
+        return minFinishTime_;
       }
       /**
-       * <code>uint32 id = 1;</code>
-       * @param value The id to set.
+       * <code>uint32 min_finish_time = 4;</code>
+       * @param value The minFinishTime to set.
        * @return This builder for chaining.
        */
-      public Builder setId(int value) {
+      public Builder setMinFinishTime(int value) {
 
-        id_ = value;
+        minFinishTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 min_finish_time = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMinFinishTime() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        minFinishTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isShowTips_ ;
+      /**
+       * <code>bool is_show_tips = 5;</code>
+       * @return The isShowTips.
+       */
+      @java.lang.Override
+      public boolean getIsShowTips() {
+        return isShowTips_;
+      }
+      /**
+       * <code>bool is_show_tips = 5;</code>
+       * @param value The isShowTips to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsShowTips(boolean value) {
+
+        isShowTips_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 id = 1;</code>
+       * <code>bool is_show_tips = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder clearIsShowTips() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        id_ = 0;
+        isShowTips_ = false;
         onChanged();
         return this;
       }
@@ -773,10 +773,10 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n LanternProjectionLevelInfo.proto\"\202\001\n\032L" +
-      "anternProjectionLevelInfo\022\027\n\017min_finish_" +
-      "time\030\004 \001(\r\022\024\n\014is_can_start\030\002 \001(\010\022\024\n\014is_s" +
-      "how_tips\030\005 \001(\010\022\023\n\013is_finished\030\003 \001(\010\022\n\n\002i" +
-      "d\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "anternProjectionLevelInfo\022\n\n\002id\030\001 \001(\r\022\024\n" +
+      "\014is_can_start\030\002 \001(\010\022\023\n\013is_finished\030\003 \001(\010" +
+      "\022\027\n\017min_finish_time\030\004 \001(\r\022\024\n\014is_show_tip" +
+      "s\030\005 \001(\010B\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -788,7 +788,7 @@ public final class LanternProjectionLevelInfoOuterClass extends com.google.proto
     internal_static_LanternProjectionLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LanternProjectionLevelInfo_descriptor,
-        new java.lang.String[] { "MinFinishTime", "IsCanStart", "IsShowTips", "IsFinished", "Id", });
+        new java.lang.String[] { "Id", "IsCanStart", "IsFinished", "MinFinishTime", "IsShowTips", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

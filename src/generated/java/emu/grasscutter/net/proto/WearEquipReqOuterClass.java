@@ -31,18 +31,22 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 8;</code>
-     * @return The avatarGuid.
-     */
-    long getAvatarGuid();
-
-    /**
-     * <code>uint64 equip_guid = 4;</code>
+     * <code>uint64 equip_guid = 2;</code>
      * @return The equipGuid.
      */
     long getEquipGuid();
+
+    /**
+     * <code>uint64 avatar_guid = 4;</code>
+     * @return The avatarGuid.
+     */
+    long getAvatarGuid();
   }
   /**
+   * <pre>
+   * CmdId: 2171
+   * </pre>
+   *
    * Protobuf type {@code WearEquipReq}
    */
   public static final class WearEquipReq extends
@@ -84,26 +88,26 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.WearEquipReqOuterClass.WearEquipReq.class, emu.grasscutter.net.proto.WearEquipReqOuterClass.WearEquipReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 8;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 8;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
-
-    public static final int EQUIP_GUID_FIELD_NUMBER = 4;
+    public static final int EQUIP_GUID_FIELD_NUMBER = 2;
     private long equipGuid_ = 0L;
     /**
-     * <code>uint64 equip_guid = 4;</code>
+     * <code>uint64 equip_guid = 2;</code>
      * @return The equipGuid.
      */
     @java.lang.Override
     public long getEquipGuid() {
       return equipGuid_;
+    }
+
+    public static final int AVATAR_GUID_FIELD_NUMBER = 4;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 4;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (equipGuid_ != 0L) {
-        output.writeUInt64(4, equipGuid_);
+        output.writeUInt64(2, equipGuid_);
       }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(8, avatarGuid_);
+        output.writeUInt64(4, avatarGuid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
       int size = 0;
       if (equipGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, equipGuid_);
+          .computeUInt64Size(2, equipGuid_);
       }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(8, avatarGuid_);
+          .computeUInt64Size(4, avatarGuid_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.WearEquipReqOuterClass.WearEquipReq other = (emu.grasscutter.net.proto.WearEquipReqOuterClass.WearEquipReq) obj;
 
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
       if (getEquipGuid()
           != other.getEquipGuid()) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,12 +181,12 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAvatarGuid());
       hash = (37 * hash) + EQUIP_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getEquipGuid());
+      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAvatarGuid());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -281,6 +285,10 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2171
+     * </pre>
+     *
      * Protobuf type {@code WearEquipReq}
      */
     public static final class Builder extends
@@ -314,8 +322,8 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarGuid_ = 0L;
         equipGuid_ = 0L;
+        avatarGuid_ = 0L;
         return this;
       }
 
@@ -350,10 +358,10 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.WearEquipReqOuterClass.WearEquipReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.avatarGuid_ = avatarGuid_;
+          result.equipGuid_ = equipGuid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.equipGuid_ = equipGuid_;
+          result.avatarGuid_ = avatarGuid_;
         }
       }
 
@@ -369,11 +377,11 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WearEquipReqOuterClass.WearEquipReq other) {
         if (other == emu.grasscutter.net.proto.WearEquipReqOuterClass.WearEquipReq.getDefaultInstance()) return this;
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
-        }
         if (other.getEquipGuid() != 0L) {
           setEquipGuid(other.getEquipGuid());
+        }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,16 +407,16 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 16: {
                 equipGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 32: {
+                avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 32
-              case 64: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,41 +434,9 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private long avatarGuid_ ;
-      /**
-       * <code>uint64 avatar_guid = 8;</code>
-       * @return The avatarGuid.
-       */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
-      }
-      /**
-       * <code>uint64 avatar_guid = 8;</code>
-       * @param value The avatarGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarGuid(long value) {
-
-        avatarGuid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 avatar_guid = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarGuid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        avatarGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private long equipGuid_ ;
       /**
-       * <code>uint64 equip_guid = 4;</code>
+       * <code>uint64 equip_guid = 2;</code>
        * @return The equipGuid.
        */
       @java.lang.Override
@@ -468,24 +444,56 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
         return equipGuid_;
       }
       /**
-       * <code>uint64 equip_guid = 4;</code>
+       * <code>uint64 equip_guid = 2;</code>
        * @param value The equipGuid to set.
        * @return This builder for chaining.
        */
       public Builder setEquipGuid(long value) {
 
         equipGuid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 equip_guid = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEquipGuid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        equipGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private long avatarGuid_ ;
+      /**
+       * <code>uint64 avatar_guid = 4;</code>
+       * @return The avatarGuid.
+       */
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
+      }
+      /**
+       * <code>uint64 avatar_guid = 4;</code>
+       * @param value The avatarGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarGuid(long value) {
+
+        avatarGuid_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 equip_guid = 4;</code>
+       * <code>uint64 avatar_guid = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEquipGuid() {
+      public Builder clearAvatarGuid() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        equipGuid_ = 0L;
+        avatarGuid_ = 0L;
         onChanged();
         return this;
       }
@@ -555,8 +563,8 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022WearEquipReq.proto\"7\n\014WearEquipReq\022\023\n\013" +
-      "avatar_guid\030\010 \001(\004\022\022\n\nequip_guid\030\004 \001(\004B\033\n" +
+      "\n\022WearEquipReq.proto\"7\n\014WearEquipReq\022\022\n\n" +
+      "equip_guid\030\002 \001(\004\022\023\n\013avatar_guid\030\004 \001(\004B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -568,7 +576,7 @@ public final class WearEquipReqOuterClass extends com.google.protobuf.GeneratedF
     internal_static_WearEquipReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WearEquipReq_descriptor,
-        new java.lang.String[] { "AvatarGuid", "EquipGuid", });
+        new java.lang.String[] { "EquipGuid", "AvatarGuid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

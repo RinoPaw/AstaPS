@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityScalarValueEntry.proto";
+
+message AbilityActionMoonCrystallizeWaterResonance {
+  repeated uint32 MBEPNJJNNGK = 6;
+  uint32 BPDKEDAKAPJ = 8;
+  repeated AbilityScalarValueEntry DHMPNDBAGAI = 13;
+}

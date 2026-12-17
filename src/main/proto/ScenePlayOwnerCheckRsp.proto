@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24012
+message ScenePlayOwnerCheckRsp {
+  int32 retcode = 3;
+  uint32 play_id = 7;
+  repeated uint32 param_list = 8;
+  uint32 wrong_uid = 11;
+  bool is_skip_match = 14;
+}

@@ -31,11 +31,11 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
      */
     int getFightPropMapCount();
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
      */
     boolean containsFightPropMap(
         int key);
@@ -46,29 +46,33 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
     java.util.Map<java.lang.Integer, java.lang.Float>
     getFightPropMap();
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Float>
     getFightPropMapMap();
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
      */
     float getFightPropMapOrDefault(
         int key,
         float defaultValue);
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
      */
     float getFightPropMapOrThrow(
         int key);
 
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     int getEntityId();
   }
   /**
+   * <pre>
+   * CmdId: 6587
+   * </pre>
+   *
    * Protobuf type {@code EntityFightPropUpdateNotify}
    */
   public static final class EntityFightPropUpdateNotify extends
@@ -107,7 +111,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 7:
+        case 6:
           return internalGetFightPropMap();
         default:
           throw new RuntimeException(
@@ -122,7 +126,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
               emu.grasscutter.net.proto.EntityFightPropUpdateNotifyOuterClass.EntityFightPropUpdateNotify.class, emu.grasscutter.net.proto.EntityFightPropUpdateNotifyOuterClass.EntityFightPropUpdateNotify.Builder.class);
     }
 
-    public static final int FIGHT_PROP_MAP_FIELD_NUMBER = 7;
+    public static final int FIGHT_PROP_MAP_FIELD_NUMBER = 6;
     private static final class FightPropMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Float> defaultEntry =
@@ -149,7 +153,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
       return internalGetFightPropMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
      */
     @java.lang.Override
     public boolean containsFightPropMap(
@@ -166,14 +170,14 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
       return getFightPropMapMap();
     }
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Float> getFightPropMapMap() {
       return internalGetFightPropMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
      */
     @java.lang.Override
     public float getFightPropMapOrDefault(
@@ -185,7 +189,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+     * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
      */
     @java.lang.Override
     public float getFightPropMapOrThrow(
@@ -199,10 +203,10 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
       return map.get(key);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 5;
+    public static final int ENTITY_ID_FIELD_NUMBER = 10;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -224,23 +228,19 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (entityId_ != 0) {
-        output.writeUInt32(5, entityId_);
-      }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetFightPropMap(),
           FightPropMapDefaultEntryHolder.defaultEntry,
-          7);
+          6);
+      if (entityId_ != 0) {
+        output.writeUInt32(10, entityId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, entityId_);
-      }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Float> entry
            : internalGetFightPropMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Float>
@@ -249,7 +249,11 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(7, fightPropMap__);
+            .computeMessageSize(6, fightPropMap__);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, entityId_);
       }
       return size;
     }
@@ -394,6 +398,10 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6587
+     * </pre>
+     *
      * Protobuf type {@code EntityFightPropUpdateNotify}
      */
     public static final class Builder extends
@@ -409,7 +417,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 7:
+          case 6:
             return internalGetFightPropMap();
           default:
             throw new RuntimeException(
@@ -420,7 +428,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 7:
+          case 6:
             return internalGetMutableFightPropMap();
           default:
             throw new RuntimeException(
@@ -535,12 +543,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 40: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 40
-              case 58: {
+              case 50: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Float>
                 fightPropMap__ = input.readMessage(
                     FightPropMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -548,7 +551,12 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
                     fightPropMap__.getKey(), fightPropMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 58
+              } // case 50
+              case 80: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -593,7 +601,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
         return internalGetFightPropMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
        */
       @java.lang.Override
       public boolean containsFightPropMap(
@@ -610,14 +618,14 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
         return getFightPropMapMap();
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Float> getFightPropMapMap() {
         return internalGetFightPropMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
        */
       @java.lang.Override
       public float getFightPropMapOrDefault(
@@ -629,7 +637,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
        */
       @java.lang.Override
       public float getFightPropMapOrThrow(
@@ -649,7 +657,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
        */
       public Builder removeFightPropMap(
           int key) {
@@ -668,7 +676,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
         return internalGetMutableFightPropMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
        */
       public Builder putFightPropMap(
           int key,
@@ -681,7 +689,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>map&lt;uint32, float&gt; fight_prop_map = 7;</code>
+       * <code>map&lt;uint32, float&gt; fight_prop_map = 6;</code>
        */
       public Builder putAllFightPropMap(
           java.util.Map<java.lang.Integer, java.lang.Float> values) {
@@ -693,7 +701,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -701,7 +709,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -713,7 +721,7 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -795,8 +803,8 @@ public final class EntityFightPropUpdateNotifyOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!EntityFightPropUpdateNotify.proto\"\255\001\n\033" +
       "EntityFightPropUpdateNotify\022F\n\016fight_pro" +
-      "p_map\030\007 \003(\0132..EntityFightPropUpdateNotif" +
-      "y.FightPropMapEntry\022\021\n\tentity_id\030\005 \001(\r\0323" +
+      "p_map\030\006 \003(\0132..EntityFightPropUpdateNotif" +
+      "y.FightPropMapEntry\022\021\n\tentity_id\030\n \001(\r\0323" +
       "\n\021FightPropMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005valu" +
       "e\030\002 \001(\002:\0028\001B\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"

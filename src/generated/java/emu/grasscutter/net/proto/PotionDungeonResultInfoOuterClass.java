@@ -31,28 +31,22 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 final_score = 6;</code>
-     * @return The finalScore.
-     */
-    int getFinalScore();
-
-    /**
      * <code>uint32 stage_id = 1;</code>
      * @return The stageId.
      */
     int getStageId();
 
     /**
-     * <code>uint32 difficulty_level = 3;</code>
-     * @return The difficultyLevel.
-     */
-    int getDifficultyLevel();
-
-    /**
      * <code>uint32 level_id = 2;</code>
      * @return The levelId.
      */
     int getLevelId();
+
+    /**
+     * <code>uint32 difficulty_level = 3;</code>
+     * @return The difficultyLevel.
+     */
+    int getDifficultyLevel();
 
     /**
      * <code>uint32 mode_id = 4;</code>
@@ -65,6 +59,12 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
      * @return The leftTime.
      */
     int getLeftTime();
+
+    /**
+     * <code>uint32 final_score = 6;</code>
+     * @return The finalScore.
+     */
+    int getFinalScore();
   }
   /**
    * Protobuf type {@code PotionDungeonResultInfo}
@@ -108,17 +108,6 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.class, emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.Builder.class);
     }
 
-    public static final int FINAL_SCORE_FIELD_NUMBER = 6;
-    private int finalScore_ = 0;
-    /**
-     * <code>uint32 final_score = 6;</code>
-     * @return The finalScore.
-     */
-    @java.lang.Override
-    public int getFinalScore() {
-      return finalScore_;
-    }
-
     public static final int STAGE_ID_FIELD_NUMBER = 1;
     private int stageId_ = 0;
     /**
@@ -130,17 +119,6 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       return stageId_;
     }
 
-    public static final int DIFFICULTY_LEVEL_FIELD_NUMBER = 3;
-    private int difficultyLevel_ = 0;
-    /**
-     * <code>uint32 difficulty_level = 3;</code>
-     * @return The difficultyLevel.
-     */
-    @java.lang.Override
-    public int getDifficultyLevel() {
-      return difficultyLevel_;
-    }
-
     public static final int LEVEL_ID_FIELD_NUMBER = 2;
     private int levelId_ = 0;
     /**
@@ -150,6 +128,17 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
     @java.lang.Override
     public int getLevelId() {
       return levelId_;
+    }
+
+    public static final int DIFFICULTY_LEVEL_FIELD_NUMBER = 3;
+    private int difficultyLevel_ = 0;
+    /**
+     * <code>uint32 difficulty_level = 3;</code>
+     * @return The difficultyLevel.
+     */
+    @java.lang.Override
+    public int getDifficultyLevel() {
+      return difficultyLevel_;
     }
 
     public static final int MODE_ID_FIELD_NUMBER = 4;
@@ -172,6 +161,17 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
     @java.lang.Override
     public int getLeftTime() {
       return leftTime_;
+    }
+
+    public static final int FINAL_SCORE_FIELD_NUMBER = 6;
+    private int finalScore_ = 0;
+    /**
+     * <code>uint32 final_score = 6;</code>
+     * @return The finalScore.
+     */
+    @java.lang.Override
+    public int getFinalScore() {
+      return finalScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -258,18 +258,18 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo other = (emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo) obj;
 
-      if (getFinalScore()
-          != other.getFinalScore()) return false;
       if (getStageId()
           != other.getStageId()) return false;
-      if (getDifficultyLevel()
-          != other.getDifficultyLevel()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getDifficultyLevel()
+          != other.getDifficultyLevel()) return false;
       if (getModeId()
           != other.getModeId()) return false;
       if (getLeftTime()
           != other.getLeftTime()) return false;
+      if (getFinalScore()
+          != other.getFinalScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,18 +281,18 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FINAL_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getFinalScore();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
-      hash = (37 * hash) + DIFFICULTY_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficultyLevel();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + DIFFICULTY_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficultyLevel();
       hash = (37 * hash) + MODE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getModeId();
       hash = (37 * hash) + LEFT_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getLeftTime();
+      hash = (37 * hash) + FINAL_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getFinalScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -424,12 +424,12 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        finalScore_ = 0;
         stageId_ = 0;
-        difficultyLevel_ = 0;
         levelId_ = 0;
+        difficultyLevel_ = 0;
         modeId_ = 0;
         leftTime_ = 0;
+        finalScore_ = 0;
         return this;
       }
 
@@ -464,22 +464,22 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.finalScore_ = finalScore_;
+          result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.stageId_ = stageId_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.difficultyLevel_ = difficultyLevel_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.levelId_ = levelId_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.modeId_ = modeId_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.leftTime_ = leftTime_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.finalScore_ = finalScore_;
         }
       }
 
@@ -495,23 +495,23 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo other) {
         if (other == emu.grasscutter.net.proto.PotionDungeonResultInfoOuterClass.PotionDungeonResultInfo.getDefaultInstance()) return this;
-        if (other.getFinalScore() != 0) {
-          setFinalScore(other.getFinalScore());
-        }
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
-        if (other.getDifficultyLevel() != 0) {
-          setDifficultyLevel(other.getDifficultyLevel());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
+        }
+        if (other.getDifficultyLevel() != 0) {
+          setDifficultyLevel(other.getDifficultyLevel());
         }
         if (other.getModeId() != 0) {
           setModeId(other.getModeId());
         }
         if (other.getLeftTime() != 0) {
           setLeftTime(other.getLeftTime());
+        }
+        if (other.getFinalScore() != 0) {
+          setFinalScore(other.getFinalScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -539,12 +539,12 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -554,17 +554,17 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
               } // case 24
               case 32: {
                 modeId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 leftTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 finalScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               default: {
@@ -584,38 +584,6 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private int finalScore_ ;
-      /**
-       * <code>uint32 final_score = 6;</code>
-       * @return The finalScore.
-       */
-      @java.lang.Override
-      public int getFinalScore() {
-        return finalScore_;
-      }
-      /**
-       * <code>uint32 final_score = 6;</code>
-       * @param value The finalScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFinalScore(int value) {
-
-        finalScore_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 final_score = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFinalScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        finalScore_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int stageId_ ;
       /**
        * <code>uint32 stage_id = 1;</code>
@@ -633,7 +601,7 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       public Builder setStageId(int value) {
 
         stageId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -642,8 +610,40 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 2;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 2;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -680,38 +680,6 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 2;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 2;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int modeId_ ;
       /**
        * <code>uint32 mode_id = 4;</code>
@@ -729,7 +697,7 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       public Builder setModeId(int value) {
 
         modeId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -738,7 +706,7 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearModeId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         modeId_ = 0;
         onChanged();
         return this;
@@ -761,7 +729,7 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
       public Builder setLeftTime(int value) {
 
         leftTime_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -770,8 +738,40 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearLeftTime() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         leftTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int finalScore_ ;
+      /**
+       * <code>uint32 final_score = 6;</code>
+       * @return The finalScore.
+       */
+      @java.lang.Override
+      public int getFinalScore() {
+        return finalScore_;
+      }
+      /**
+       * <code>uint32 final_score = 6;</code>
+       * @param value The finalScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFinalScore(int value) {
+
+        finalScore_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 final_score = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFinalScore() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        finalScore_ = 0;
         onChanged();
         return this;
       }
@@ -842,10 +842,10 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035PotionDungeonResultInfo.proto\"\220\001\n\027Poti" +
-      "onDungeonResultInfo\022\023\n\013final_score\030\006 \001(\r" +
-      "\022\020\n\010stage_id\030\001 \001(\r\022\030\n\020difficulty_level\030\003" +
-      " \001(\r\022\020\n\010level_id\030\002 \001(\r\022\017\n\007mode_id\030\004 \001(\r\022" +
-      "\021\n\tleft_time\030\005 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "onDungeonResultInfo\022\020\n\010stage_id\030\001 \001(\r\022\020\n" +
+      "\010level_id\030\002 \001(\r\022\030\n\020difficulty_level\030\003 \001(" +
+      "\r\022\017\n\007mode_id\030\004 \001(\r\022\021\n\tleft_time\030\005 \001(\r\022\023\n" +
+      "\013final_score\030\006 \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -857,7 +857,7 @@ public final class PotionDungeonResultInfoOuterClass extends com.google.protobuf
     internal_static_PotionDungeonResultInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PotionDungeonResultInfo_descriptor,
-        new java.lang.String[] { "FinalScore", "StageId", "DifficultyLevel", "LevelId", "ModeId", "LeftTime", });
+        new java.lang.String[] { "StageId", "LevelId", "DifficultyLevel", "ModeId", "LeftTime", "FinalScore", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

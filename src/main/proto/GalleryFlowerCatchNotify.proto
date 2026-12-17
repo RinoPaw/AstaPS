@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 20098
+message GalleryFlowerCatchNotify {
+  uint32 cur_score = 2;
+}

@@ -31,19 +31,19 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
-     * @return Whether the campInfo field is set.
+     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+     * @return Whether the raceInfo field is set.
      */
-    boolean hasCampInfo();
+    boolean hasRaceInfo();
     /**
-     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
-     * @return The campInfo.
+     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+     * @return The raceInfo.
      */
-    emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo getCampInfo();
+    emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo getRaceInfo();
     /**
-     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
      */
-    emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder getCampInfoOrBuilder();
+    emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder getRaceInfoOrBuilder();
 
     /**
      * <code>.SeaLampV3ShadowInfo shadow_info = 2;</code>
@@ -61,19 +61,19 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
     emu.grasscutter.net.proto.SeaLampV3ShadowInfoOuterClass.SeaLampV3ShadowInfoOrBuilder getShadowInfoOrBuilder();
 
     /**
-     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
-     * @return Whether the raceInfo field is set.
+     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+     * @return Whether the campInfo field is set.
      */
-    boolean hasRaceInfo();
+    boolean hasCampInfo();
     /**
-     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
-     * @return The raceInfo.
+     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+     * @return The campInfo.
      */
-    emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo getRaceInfo();
+    emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo getCampInfo();
     /**
-     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
      */
-    emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder getRaceInfoOrBuilder();
+    emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder getCampInfoOrBuilder();
   }
   /**
    * Protobuf type {@code SeaLampV3DetailInfo}
@@ -118,30 +118,30 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int CAMP_INFO_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo campInfo_;
+    public static final int RACE_INFO_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo raceInfo_;
     /**
-     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
-     * @return Whether the campInfo field is set.
+     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+     * @return Whether the raceInfo field is set.
      */
     @java.lang.Override
-    public boolean hasCampInfo() {
+    public boolean hasRaceInfo() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
-     * @return The campInfo.
+     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+     * @return The raceInfo.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo getCampInfo() {
-      return campInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance() : campInfo_;
+    public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo getRaceInfo() {
+      return raceInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance() : raceInfo_;
     }
     /**
-     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder getCampInfoOrBuilder() {
-      return campInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance() : campInfo_;
+    public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder getRaceInfoOrBuilder() {
+      return raceInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance() : raceInfo_;
     }
 
     public static final int SHADOW_INFO_FIELD_NUMBER = 2;
@@ -170,30 +170,30 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
       return shadowInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3ShadowInfoOuterClass.SeaLampV3ShadowInfo.getDefaultInstance() : shadowInfo_;
     }
 
-    public static final int RACE_INFO_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo raceInfo_;
+    public static final int CAMP_INFO_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo campInfo_;
     /**
-     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
-     * @return Whether the raceInfo field is set.
+     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+     * @return Whether the campInfo field is set.
      */
     @java.lang.Override
-    public boolean hasRaceInfo() {
+    public boolean hasCampInfo() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
-     * @return The raceInfo.
+     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+     * @return The campInfo.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo getRaceInfo() {
-      return raceInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance() : raceInfo_;
+    public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo getCampInfo() {
+      return campInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance() : campInfo_;
     }
     /**
-     * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+     * <code>.SeaLampV3CampInfo camp_info = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder getRaceInfoOrBuilder() {
-      return raceInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance() : raceInfo_;
+    public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder getCampInfoOrBuilder() {
+      return campInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance() : campInfo_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,20 +210,20 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(1, getRaceInfo());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(2, getShadowInfo());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(3, getCampInfo());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getRaceInfo());
       }
@@ -231,7 +231,7 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getShadowInfo());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getCampInfo());
       }
@@ -259,20 +259,20 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.SeaLampV3DetailInfoOuterClass.SeaLampV3DetailInfo other = (emu.grasscutter.net.proto.SeaLampV3DetailInfoOuterClass.SeaLampV3DetailInfo) obj;
 
-      if (hasCampInfo() != other.hasCampInfo()) return false;
-      if (hasCampInfo()) {
-        if (!getCampInfo()
-            .equals(other.getCampInfo())) return false;
+      if (hasRaceInfo() != other.hasRaceInfo()) return false;
+      if (hasRaceInfo()) {
+        if (!getRaceInfo()
+            .equals(other.getRaceInfo())) return false;
       }
       if (hasShadowInfo() != other.hasShadowInfo()) return false;
       if (hasShadowInfo()) {
         if (!getShadowInfo()
             .equals(other.getShadowInfo())) return false;
       }
-      if (hasRaceInfo() != other.hasRaceInfo()) return false;
-      if (hasRaceInfo()) {
-        if (!getRaceInfo()
-            .equals(other.getRaceInfo())) return false;
+      if (hasCampInfo() != other.hasCampInfo()) return false;
+      if (hasCampInfo()) {
+        if (!getCampInfo()
+            .equals(other.getCampInfo())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -285,17 +285,17 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasCampInfo()) {
-        hash = (37 * hash) + CAMP_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getCampInfo().hashCode();
+      if (hasRaceInfo()) {
+        hash = (37 * hash) + RACE_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getRaceInfo().hashCode();
       }
       if (hasShadowInfo()) {
         hash = (37 * hash) + SHADOW_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getShadowInfo().hashCode();
       }
-      if (hasRaceInfo()) {
-        hash = (37 * hash) + RACE_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getRaceInfo().hashCode();
+      if (hasCampInfo()) {
+        hash = (37 * hash) + CAMP_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getCampInfo().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -427,29 +427,29 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetCampInfoFieldBuilder();
-          internalGetShadowInfoFieldBuilder();
           internalGetRaceInfoFieldBuilder();
+          internalGetShadowInfoFieldBuilder();
+          internalGetCampInfoFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        campInfo_ = null;
-        if (campInfoBuilder_ != null) {
-          campInfoBuilder_.dispose();
-          campInfoBuilder_ = null;
+        raceInfo_ = null;
+        if (raceInfoBuilder_ != null) {
+          raceInfoBuilder_.dispose();
+          raceInfoBuilder_ = null;
         }
         shadowInfo_ = null;
         if (shadowInfoBuilder_ != null) {
           shadowInfoBuilder_.dispose();
           shadowInfoBuilder_ = null;
         }
-        raceInfo_ = null;
-        if (raceInfoBuilder_ != null) {
-          raceInfoBuilder_.dispose();
-          raceInfoBuilder_ = null;
+        campInfo_ = null;
+        if (campInfoBuilder_ != null) {
+          campInfoBuilder_.dispose();
+          campInfoBuilder_ = null;
         }
         return this;
       }
@@ -486,9 +486,9 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.campInfo_ = campInfoBuilder_ == null
-              ? campInfo_
-              : campInfoBuilder_.build();
+          result.raceInfo_ = raceInfoBuilder_ == null
+              ? raceInfo_
+              : raceInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -498,9 +498,9 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
           to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.raceInfo_ = raceInfoBuilder_ == null
-              ? raceInfo_
-              : raceInfoBuilder_.build();
+          result.campInfo_ = campInfoBuilder_ == null
+              ? campInfo_
+              : campInfoBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
         result.bitField0_ |= to_bitField0_;
@@ -518,14 +518,14 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SeaLampV3DetailInfoOuterClass.SeaLampV3DetailInfo other) {
         if (other == emu.grasscutter.net.proto.SeaLampV3DetailInfoOuterClass.SeaLampV3DetailInfo.getDefaultInstance()) return this;
-        if (other.hasCampInfo()) {
-          mergeCampInfo(other.getCampInfo());
+        if (other.hasRaceInfo()) {
+          mergeRaceInfo(other.getRaceInfo());
         }
         if (other.hasShadowInfo()) {
           mergeShadowInfo(other.getShadowInfo());
         }
-        if (other.hasRaceInfo()) {
-          mergeRaceInfo(other.getRaceInfo());
+        if (other.hasCampInfo()) {
+          mergeCampInfo(other.getCampInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -555,7 +555,7 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
                 input.readMessage(
                     internalGetRaceInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
@@ -569,7 +569,7 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
                 input.readMessage(
                     internalGetCampInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               default: {
@@ -589,123 +589,123 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo campInfo_;
+      private emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo raceInfo_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder> campInfoBuilder_;
+          emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder> raceInfoBuilder_;
       /**
-       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
-       * @return Whether the campInfo field is set.
+       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+       * @return Whether the raceInfo field is set.
        */
-      public boolean hasCampInfo() {
+      public boolean hasRaceInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
-       * @return The campInfo.
+       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+       * @return The raceInfo.
        */
-      public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo getCampInfo() {
-        if (campInfoBuilder_ == null) {
-          return campInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance() : campInfo_;
+      public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo getRaceInfo() {
+        if (raceInfoBuilder_ == null) {
+          return raceInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance() : raceInfo_;
         } else {
-          return campInfoBuilder_.getMessage();
+          return raceInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
        */
-      public Builder setCampInfo(emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo value) {
-        if (campInfoBuilder_ == null) {
+      public Builder setRaceInfo(emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo value) {
+        if (raceInfoBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          campInfo_ = value;
+          raceInfo_ = value;
         } else {
-          campInfoBuilder_.setMessage(value);
+          raceInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
        */
-      public Builder setCampInfo(
-          emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder builderForValue) {
-        if (campInfoBuilder_ == null) {
-          campInfo_ = builderForValue.build();
+      public Builder setRaceInfo(
+          emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder builderForValue) {
+        if (raceInfoBuilder_ == null) {
+          raceInfo_ = builderForValue.build();
         } else {
-          campInfoBuilder_.setMessage(builderForValue.build());
+          raceInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
        */
-      public Builder mergeCampInfo(emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo value) {
-        if (campInfoBuilder_ == null) {
+      public Builder mergeRaceInfo(emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo value) {
+        if (raceInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            campInfo_ != null &&
-            campInfo_ != emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance()) {
-            getCampInfoBuilder().mergeFrom(value);
+            raceInfo_ != null &&
+            raceInfo_ != emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance()) {
+            getRaceInfoBuilder().mergeFrom(value);
           } else {
-            campInfo_ = value;
+            raceInfo_ = value;
           }
         } else {
-          campInfoBuilder_.mergeFrom(value);
+          raceInfoBuilder_.mergeFrom(value);
         }
-        if (campInfo_ != null) {
+        if (raceInfo_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
        */
-      public Builder clearCampInfo() {
+      public Builder clearRaceInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        campInfo_ = null;
-        if (campInfoBuilder_ != null) {
-          campInfoBuilder_.dispose();
-          campInfoBuilder_ = null;
+        raceInfo_ = null;
+        if (raceInfoBuilder_ != null) {
+          raceInfoBuilder_.dispose();
+          raceInfoBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
        */
-      public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder getCampInfoBuilder() {
+      public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder getRaceInfoBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetCampInfoFieldBuilder().getBuilder();
+        return internalGetRaceInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
        */
-      public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder getCampInfoOrBuilder() {
-        if (campInfoBuilder_ != null) {
-          return campInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder getRaceInfoOrBuilder() {
+        if (raceInfoBuilder_ != null) {
+          return raceInfoBuilder_.getMessageOrBuilder();
         } else {
-          return campInfo_ == null ?
-              emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance() : campInfo_;
+          return raceInfo_ == null ?
+              emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance() : raceInfo_;
         }
       }
       /**
-       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder> 
-          internalGetCampInfoFieldBuilder() {
-        if (campInfoBuilder_ == null) {
-          campInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder>(
-                  getCampInfo(),
+          emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder> 
+          internalGetRaceInfoFieldBuilder() {
+        if (raceInfoBuilder_ == null) {
+          raceInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder>(
+                  getRaceInfo(),
                   getParentForChildren(),
                   isClean());
-          campInfo_ = null;
+          raceInfo_ = null;
         }
-        return campInfoBuilder_;
+        return raceInfoBuilder_;
       }
 
       private emu.grasscutter.net.proto.SeaLampV3ShadowInfoOuterClass.SeaLampV3ShadowInfo shadowInfo_;
@@ -827,123 +827,123 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
         return shadowInfoBuilder_;
       }
 
-      private emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo raceInfo_;
+      private emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo campInfo_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder> raceInfoBuilder_;
+          emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder> campInfoBuilder_;
       /**
-       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
-       * @return Whether the raceInfo field is set.
+       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+       * @return Whether the campInfo field is set.
        */
-      public boolean hasRaceInfo() {
+      public boolean hasCampInfo() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
-       * @return The raceInfo.
+       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
+       * @return The campInfo.
        */
-      public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo getRaceInfo() {
-        if (raceInfoBuilder_ == null) {
-          return raceInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance() : raceInfo_;
+      public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo getCampInfo() {
+        if (campInfoBuilder_ == null) {
+          return campInfo_ == null ? emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance() : campInfo_;
         } else {
-          return raceInfoBuilder_.getMessage();
+          return campInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
        */
-      public Builder setRaceInfo(emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo value) {
-        if (raceInfoBuilder_ == null) {
+      public Builder setCampInfo(emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo value) {
+        if (campInfoBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          raceInfo_ = value;
+          campInfo_ = value;
         } else {
-          raceInfoBuilder_.setMessage(value);
+          campInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
        */
-      public Builder setRaceInfo(
-          emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder builderForValue) {
-        if (raceInfoBuilder_ == null) {
-          raceInfo_ = builderForValue.build();
+      public Builder setCampInfo(
+          emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder builderForValue) {
+        if (campInfoBuilder_ == null) {
+          campInfo_ = builderForValue.build();
         } else {
-          raceInfoBuilder_.setMessage(builderForValue.build());
+          campInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
        */
-      public Builder mergeRaceInfo(emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo value) {
-        if (raceInfoBuilder_ == null) {
+      public Builder mergeCampInfo(emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo value) {
+        if (campInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
-            raceInfo_ != null &&
-            raceInfo_ != emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance()) {
-            getRaceInfoBuilder().mergeFrom(value);
+            campInfo_ != null &&
+            campInfo_ != emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance()) {
+            getCampInfoBuilder().mergeFrom(value);
           } else {
-            raceInfo_ = value;
+            campInfo_ = value;
           }
         } else {
-          raceInfoBuilder_.mergeFrom(value);
+          campInfoBuilder_.mergeFrom(value);
         }
-        if (raceInfo_ != null) {
+        if (campInfo_ != null) {
           bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
        */
-      public Builder clearRaceInfo() {
+      public Builder clearCampInfo() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        raceInfo_ = null;
-        if (raceInfoBuilder_ != null) {
-          raceInfoBuilder_.dispose();
-          raceInfoBuilder_ = null;
+        campInfo_ = null;
+        if (campInfoBuilder_ != null) {
+          campInfoBuilder_.dispose();
+          campInfoBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
        */
-      public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder getRaceInfoBuilder() {
+      public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder getCampInfoBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
-        return internalGetRaceInfoFieldBuilder().getBuilder();
+        return internalGetCampInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
        */
-      public emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder getRaceInfoOrBuilder() {
-        if (raceInfoBuilder_ != null) {
-          return raceInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder getCampInfoOrBuilder() {
+        if (campInfoBuilder_ != null) {
+          return campInfoBuilder_.getMessageOrBuilder();
         } else {
-          return raceInfo_ == null ?
-              emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.getDefaultInstance() : raceInfo_;
+          return campInfo_ == null ?
+              emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.getDefaultInstance() : campInfo_;
         }
       }
       /**
-       * <code>.SeaLampV3RaceInfo race_info = 1;</code>
+       * <code>.SeaLampV3CampInfo camp_info = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder> 
-          internalGetRaceInfoFieldBuilder() {
-        if (raceInfoBuilder_ == null) {
-          raceInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfo.Builder, emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.SeaLampV3RaceInfoOrBuilder>(
-                  getRaceInfo(),
+          emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder> 
+          internalGetCampInfoFieldBuilder() {
+        if (campInfoBuilder_ == null) {
+          campInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfo.Builder, emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.SeaLampV3CampInfoOrBuilder>(
+                  getCampInfo(),
                   getParentForChildren(),
                   isClean());
-          raceInfo_ = null;
+          campInfo_ = null;
         }
-        return raceInfoBuilder_;
+        return campInfoBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:SeaLampV3DetailInfo)
@@ -1014,11 +1014,11 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
       "\n\031SeaLampV3DetailInfo.proto\032\027SeaLampV3Ca" +
       "mpInfo.proto\032\027SeaLampV3RaceInfo.proto\032\031S" +
       "eaLampV3ShadowInfo.proto\"\216\001\n\023SeaLampV3De" +
-      "tailInfo\022%\n\tcamp_info\030\003 \001(\0132\022.SeaLampV3C" +
-      "ampInfo\022)\n\013shadow_info\030\002 \001(\0132\024.SeaLampV3" +
-      "ShadowInfo\022%\n\trace_info\030\001 \001(\0132\022.SeaLampV" +
-      "3RaceInfoB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "tailInfo\022%\n\trace_info\030\001 \001(\0132\022.SeaLampV3R" +
+      "aceInfo\022)\n\013shadow_info\030\002 \001(\0132\024.SeaLampV3" +
+      "ShadowInfo\022%\n\tcamp_info\030\003 \001(\0132\022.SeaLampV" +
+      "3CampInfoB:\n\031emu.grasscutter.net.protoB\035" +
+      "SeaLampV3DetailInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1032,7 +1032,7 @@ public final class SeaLampV3DetailInfoOuterClass extends com.google.protobuf.Gen
     internal_static_SeaLampV3DetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SeaLampV3DetailInfo_descriptor,
-        new java.lang.String[] { "CampInfo", "ShadowInfo", "RaceInfo", });
+        new java.lang.String[] { "RaceInfo", "ShadowInfo", "CampInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.SeaLampV3CampInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.SeaLampV3RaceInfoOuterClass.getDescriptor();

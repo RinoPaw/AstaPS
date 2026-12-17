@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 3362
 message TakeInvestigationTargetRewardRsp {
-  uint32 quest_id = 15;
-  int32 retcode = 12;
+  uint32 quest_id = 5;
+  int32 retcode = 8;
 }

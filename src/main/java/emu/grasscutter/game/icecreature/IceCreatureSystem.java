@@ -12,16 +12,16 @@ import emu.grasscutter.game.world.Scene;
 import emu.grasscutter.game.world.WorldAreaIndex;
 import emu.grasscutter.net.packet.PacketOpcodes;
 import emu.grasscutter.net.proto.AbilityScalarValueEntryOuterClass.AbilityScalarValueEntry;
-import emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM;
+import emu.grasscutter.net.proto.IceCreaturePlacementPayloadOuterClass.IceCreaturePlacementPayload;
 import emu.grasscutter.net.proto.IceCreatureAllGadgetInfoNotifyOuterClass.IceCreatureAllGadgetInfoNotify;
 import emu.grasscutter.net.proto.IceCreatureBuildReqOuterClass.IceCreatureBuildReq;
 import emu.grasscutter.net.proto.IceCreatureBuildRspOuterClass.IceCreatureBuildRsp;
 import emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureDataNotify;
-import emu.grasscutter.net.proto.IceCreatureDataNotifyOuterClass.IceCreatureTypeGadget;
+import emu.grasscutter.net.proto.IceCreatureTypeGadgetOuterClass.IceCreatureTypeGadget;
 import emu.grasscutter.net.proto.IceCreatureGadgetDisappearNotifyOuterClass.IceCreatureGadgetDisappearNotify;
-import emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail;
+import emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail;
 import emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo;
-import emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureLimitType;
+import emu.grasscutter.net.proto.IceCreatureLimitTypeOuterClass.IceCreatureLimitType;
 import emu.grasscutter.net.proto.IceCreatureGadgetRemoveReqOuterClass.IceCreatureGadgetRemoveReq;
 import emu.grasscutter.net.proto.IceCreatureGadgetRemoveRspOuterClass.IceCreatureGadgetRemoveRsp;
 import emu.grasscutter.net.proto.IceCreatureLikeReqOuterClass.IceCreatureLikeReq;
@@ -140,7 +140,7 @@ public final class IceCreatureSystem {
         record.setRot(new Position(req.getRot()));
         record.setCreateTime((int) (System.currentTimeMillis() / 1000));
         record.setCost(cost);
-        record.setFlag(req.getUnk11());
+        record.setFlag(req.getNCPHHGEHOCC());
         if (req.hasBuildDetail()) record.setBuildDetail(req.getBuildDetail().toByteArray());
         for (var value : req.getGlobalValueListList())
             record.getGlobalValues().add(value.toByteArray());
@@ -170,11 +170,10 @@ public final class IceCreatureSystem {
                             .toList();
             retcode = doomed.isEmpty() ? FAIL : OK;
             log(
-                    "remove request entities {} scene {} flag {}: matched {} of {} standing"
+                    "remove request entities {} scene {}: matched {} of {} standing"
                             + " creatures {}",
                     req.getEntityIdListList(),
                     req.getSceneId(),
-                    req.getUnk15(),
                     doomed.size(),
                     player.getIceCreatures().size(),
                     player.getIceCreatures().stream()
@@ -410,7 +409,7 @@ public final class IceCreatureSystem {
         var detail = IceCreatureGadgetDetail.newBuilder();
         if (record.getBuildDetail() != null) {
             try {
-                detail.setBuildDetail(BPAEPJHBOFM.parseFrom(record.getBuildDetail()));
+                detail.setBuildDetail(IceCreaturePlacementPayload.parseFrom(record.getBuildDetail()));
             } catch (InvalidProtocolBufferException e) {
                 log("skipped an unreadable build detail on guid {}", record.getGuid());
             }
@@ -427,8 +426,8 @@ public final class IceCreatureSystem {
                 .setLikeNum(record.getLikeNum())
                 .setCreatorUid(owner.getUid())
                 .setCreatorNickname(owner.getNickname() == null ? "" : owner.getNickname())
-                .setUnk9(totalLikes(owner))
-                .setUnk1401(record.isFlag())
+                .setCreatorLikeNum(totalLikes(owner))
+                .setNCPHHGEHOCC(record.isFlag())
                 .setDetail(detail)
                 .build();
     }

@@ -26,288 +26,162 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
     registerAllExtensions(
         (com.google.protobuf.ExtensionRegistryLite) registry);
   }
-  /**
-   * Protobuf enum {@code IceCreatureLimitType}
-   */
-  public enum IceCreatureLimitType
-      implements com.google.protobuf.ProtocolMessageEnum {
-    /**
-     * <code>ICE_CREATURE_LIMIT_TYPE_NONE = 0;</code>
-     */
-    ICE_CREATURE_LIMIT_TYPE_NONE(0),
-    /**
-     * <code>ICE_CREATURE_LIMIT_TYPE_AREA_LIMIT = 1;</code>
-     */
-    ICE_CREATURE_LIMIT_TYPE_AREA_LIMIT(1),
-    /**
-     * <code>ICE_CREATURE_LIMIT_TYPE_COST_LIMIT = 2;</code>
-     */
-    ICE_CREATURE_LIMIT_TYPE_COST_LIMIT(2),
-    UNRECOGNIZED(-1),
-    ;
-
-    static {
-      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-        /* major= */ 4,
-        /* minor= */ 36,
-        /* patch= */ 2,
-        /* suffix= */ "",
-        "IceCreatureLimitType");
-    }
-    /**
-     * <code>ICE_CREATURE_LIMIT_TYPE_NONE = 0;</code>
-     */
-    public static final int ICE_CREATURE_LIMIT_TYPE_NONE_VALUE = 0;
-    /**
-     * <code>ICE_CREATURE_LIMIT_TYPE_AREA_LIMIT = 1;</code>
-     */
-    public static final int ICE_CREATURE_LIMIT_TYPE_AREA_LIMIT_VALUE = 1;
-    /**
-     * <code>ICE_CREATURE_LIMIT_TYPE_COST_LIMIT = 2;</code>
-     */
-    public static final int ICE_CREATURE_LIMIT_TYPE_COST_LIMIT_VALUE = 2;
-
-
-    public final int getNumber() {
-      if (this == UNRECOGNIZED) {
-        throw new java.lang.IllegalArgumentException(
-            "Can't get the number of an unknown enum value.");
-      }
-      return value;
-    }
-
-    /**
-     * @param value The numeric wire value of the corresponding enum entry.
-     * @return The enum associated with the given numeric wire value.
-     * @deprecated Use {@link #forNumber(int)} instead.
-     */
-    @java.lang.Deprecated
-    public static IceCreatureLimitType valueOf(int value) {
-      return forNumber(value);
-    }
-
-    /**
-     * @param value The numeric wire value of the corresponding enum entry.
-     * @return The enum associated with the given numeric wire value.
-     */
-    public static IceCreatureLimitType forNumber(int value) {
-      switch (value) {
-        case 0: return ICE_CREATURE_LIMIT_TYPE_NONE;
-        case 1: return ICE_CREATURE_LIMIT_TYPE_AREA_LIMIT;
-        case 2: return ICE_CREATURE_LIMIT_TYPE_COST_LIMIT;
-        default: return null;
-      }
-    }
-
-    public static com.google.protobuf.Internal.EnumLiteMap<IceCreatureLimitType>
-        internalGetValueMap() {
-      return internalValueMap;
-    }
-    private static final com.google.protobuf.Internal.EnumLiteMap<
-        IceCreatureLimitType> internalValueMap =
-          new com.google.protobuf.Internal.EnumLiteMap<IceCreatureLimitType>() {
-            public IceCreatureLimitType findValueByNumber(int number) {
-              return IceCreatureLimitType.forNumber(number);
-            }
-          };
-
-    public final com.google.protobuf.Descriptors.EnumValueDescriptor
-        getValueDescriptor() {
-      if (this == UNRECOGNIZED) {
-        throw new java.lang.IllegalStateException(
-            "Can't get the descriptor of an unrecognized enum value.");
-      }
-      return getDescriptor().getValue(ordinal());
-    }
-    public final com.google.protobuf.Descriptors.EnumDescriptor
-        getDescriptorForType() {
-      return getDescriptor();
-    }
-    public static com.google.protobuf.Descriptors.EnumDescriptor
-        getDescriptor() {
-      return emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.getDescriptor().getEnumType(0);
-    }
-
-    private static final IceCreatureLimitType[] VALUES = values();
-
-    public static IceCreatureLimitType valueOf(
-        com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-      if (desc.getType() != getDescriptor()) {
-        throw new java.lang.IllegalArgumentException(
-          "EnumValueDescriptor is not for this type.");
-      }
-      if (desc.getIndex() == -1) {
-        return UNRECOGNIZED;
-      }
-      return VALUES[desc.getIndex()];
-    }
-
-    private final int value;
-
-    private IceCreatureLimitType(int value) {
-      this.value = value;
-    }
-
-    // @@protoc_insertion_point(enum_scope:IceCreatureLimitType)
-  }
-
   public interface IceCreatureGadgetInfoOrBuilder extends
       // @@protoc_insertion_point(interface_extends:IceCreatureGadgetInfo)
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 area_id = 4;</code>
-     * @return The areaId.
-     */
-    int getAreaId();
-
-    /**
-     * <code>fixed32 create_time = 7;</code>
-     * @return The createTime.
-     */
-    int getCreateTime();
-
-    /**
-     * <code>string creator_nickname = 2;</code>
-     * @return The creatorNickname.
-     */
-    java.lang.String getCreatorNickname();
-    /**
-     * <code>string creator_nickname = 2;</code>
-     * @return The bytes for creatorNickname.
-     */
-    com.google.protobuf.ByteString
-        getCreatorNicknameBytes();
-
-    /**
-     * <code>uint32 like_num = 5;</code>
-     * @return The likeNum.
-     */
-    int getLikeNum();
-
-    /**
-     * <code>string online_id = 13;</code>
-     * @return The onlineId.
-     */
-    java.lang.String getOnlineId();
-    /**
-     * <code>string online_id = 13;</code>
-     * @return The bytes for onlineId.
-     */
-    com.google.protobuf.ByteString
-        getOnlineIdBytes();
-
-    /**
-     * <code>uint64 guid = 15;</code>
-     * @return The guid.
-     */
-    long getGuid();
-
-    /**
-     * <code>uint32 gadget_id = 12;</code>
-     * @return The gadgetId.
-     */
-    int getGadgetId();
-
-    /**
-     * <code>.ProfilePicture creator_profile_picture = 11;</code>
+     * <code>.ProfilePicture creator_profile_picture = 1;</code>
      * @return Whether the creatorProfilePicture field is set.
      */
     boolean hasCreatorProfilePicture();
     /**
-     * <code>.ProfilePicture creator_profile_picture = 11;</code>
+     * <code>.ProfilePicture creator_profile_picture = 1;</code>
      * @return The creatorProfilePicture.
      */
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getCreatorProfilePicture();
     /**
-     * <code>.ProfilePicture creator_profile_picture = 11;</code>
+     * <code>.ProfilePicture creator_profile_picture = 1;</code>
      */
     emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getCreatorProfilePictureOrBuilder();
 
     /**
-     * <code>uint32 unk_9 = 10;</code>
-     * @return The unk9.
-     */
-    int getUnk9();
-
-    /**
-     * <code>string xbox_gamertag = 14;</code>
+     * <code>string xbox_gamertag = 2;</code>
      * @return The xboxGamertag.
      */
     java.lang.String getXboxGamertag();
     /**
-     * <code>string xbox_gamertag = 14;</code>
+     * <code>string xbox_gamertag = 2;</code>
      * @return The bytes for xboxGamertag.
      */
     com.google.protobuf.ByteString
         getXboxGamertagBytes();
 
     /**
-     * <code>uint32 entity_id = 9;</code>
-     * @return The entityId.
+     * <code>string creator_nickname = 3;</code>
+     * @return The creatorNickname.
      */
-    int getEntityId();
+    java.lang.String getCreatorNickname();
+    /**
+     * <code>string creator_nickname = 3;</code>
+     * @return The bytes for creatorNickname.
+     */
+    com.google.protobuf.ByteString
+        getCreatorNicknameBytes();
 
     /**
-     * <code>uint32 creator_uid = 8;</code>
+     * <code>.Vector pos = 4;</code>
+     * @return Whether the pos field is set.
+     */
+    boolean hasPos();
+    /**
+     * <code>.Vector pos = 4;</code>
+     * @return The pos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
+    /**
+     * <code>.Vector pos = 4;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
+
+    /**
+     * <code>uint32 creator_uid = 5;</code>
      * @return The creatorUid.
      */
     int getCreatorUid();
 
     /**
-     * <code>.Vector pos = 1;</code>
-     * @return Whether the pos field is set.
+     * <code>uint64 guid = 6;</code>
+     * @return The guid.
      */
-    boolean hasPos();
-    /**
-     * <code>.Vector pos = 1;</code>
-     * @return The pos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
-    /**
-     * <code>.Vector pos = 1;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
+    long getGuid();
 
     /**
-     * <code>uint32 map_layer_id = 6;</code>
+     * <code>uint32 area_id = 7;</code>
+     * @return The areaId.
+     */
+    int getAreaId();
+
+    /**
+     * <code>string online_id = 8;</code>
+     * @return The onlineId.
+     */
+    java.lang.String getOnlineId();
+    /**
+     * <code>string online_id = 8;</code>
+     * @return The bytes for onlineId.
+     */
+    com.google.protobuf.ByteString
+        getOnlineIdBytes();
+
+    /**
+     * <code>fixed32 create_time = 9;</code>
+     * @return The createTime.
+     */
+    int getCreateTime();
+
+    /**
+     * <code>uint32 gadget_id = 10;</code>
+     * @return The gadgetId.
+     */
+    int getGadgetId();
+
+    /**
+     * <code>uint32 map_layer_id = 11;</code>
      * @return The mapLayerId.
      */
     int getMapLayerId();
 
     /**
-     * <code>.IceCreatureGadgetDetail detail = 3;</code>
+     * <code>uint32 like_num = 12;</code>
+     * @return The likeNum.
+     */
+    int getLikeNum();
+
+    /**
+     * <code>uint32 _creator_like_num = 13;</code>
+     * @return The creatorLikeNum.
+     */
+    int getCreatorLikeNum();
+
+    /**
+     * <code>uint32 entity_id = 14;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
+
+    /**
+     * <code>.IceCreatureGadgetDetail detail = 15;</code>
      * @return Whether the detail field is set.
      */
     boolean hasDetail();
     /**
-     * <code>.IceCreatureGadgetDetail detail = 3;</code>
+     * <code>.IceCreatureGadgetDetail detail = 15;</code>
      * @return The detail.
      */
-    emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail getDetail();
+    emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail getDetail();
     /**
-     * <code>.IceCreatureGadgetDetail detail = 3;</code>
+     * <code>.IceCreatureGadgetDetail detail = 15;</code>
      */
-    emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetailOrBuilder getDetailOrBuilder();
+    emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetailOrBuilder getDetailOrBuilder();
 
     /**
-     * <code>uint32 scene_id = 739;</code>
-     * @return The sceneId.
-     */
-    int getSceneId();
-
-    /**
-     * <code>bool is_hidden = 1637;</code>
+     * <code>bool is_hidden = 138;</code>
      * @return The isHidden.
      */
     boolean getIsHidden();
 
     /**
-     * <code>bool unk_1401 = 1249;</code>
-     * @return The unk1401.
+     * <code>uint32 scene_id = 989;</code>
+     * @return The sceneId.
      */
-    boolean getUnk1401();
+    int getSceneId();
+
+    /**
+     * <code>bool NCPHHGEHOCC = 1245;</code>
+     * @return The nCPHHGEHOCC.
+     */
+    boolean getNCPHHGEHOCC();
   }
   /**
    * Protobuf type {@code IceCreatureGadgetInfo}
@@ -331,9 +205,9 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private IceCreatureGadgetInfo() {
+      xboxGamertag_ = "";
       creatorNickname_ = "";
       onlineId_ = "";
-      xboxGamertag_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -355,143 +229,10 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
-    public static final int AREA_ID_FIELD_NUMBER = 4;
-    private int areaId_ = 0;
-    /**
-     * <code>uint32 area_id = 4;</code>
-     * @return The areaId.
-     */
-    @java.lang.Override
-    public int getAreaId() {
-      return areaId_;
-    }
-
-    public static final int CREATE_TIME_FIELD_NUMBER = 7;
-    private int createTime_ = 0;
-    /**
-     * <code>fixed32 create_time = 7;</code>
-     * @return The createTime.
-     */
-    @java.lang.Override
-    public int getCreateTime() {
-      return createTime_;
-    }
-
-    public static final int CREATOR_NICKNAME_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object creatorNickname_ = "";
-    /**
-     * <code>string creator_nickname = 2;</code>
-     * @return The creatorNickname.
-     */
-    @java.lang.Override
-    public java.lang.String getCreatorNickname() {
-      java.lang.Object ref = creatorNickname_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        creatorNickname_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string creator_nickname = 2;</code>
-     * @return The bytes for creatorNickname.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getCreatorNicknameBytes() {
-      java.lang.Object ref = creatorNickname_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        creatorNickname_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int LIKE_NUM_FIELD_NUMBER = 5;
-    private int likeNum_ = 0;
-    /**
-     * <code>uint32 like_num = 5;</code>
-     * @return The likeNum.
-     */
-    @java.lang.Override
-    public int getLikeNum() {
-      return likeNum_;
-    }
-
-    public static final int ONLINE_ID_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object onlineId_ = "";
-    /**
-     * <code>string online_id = 13;</code>
-     * @return The onlineId.
-     */
-    @java.lang.Override
-    public java.lang.String getOnlineId() {
-      java.lang.Object ref = onlineId_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        onlineId_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string online_id = 13;</code>
-     * @return The bytes for onlineId.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getOnlineIdBytes() {
-      java.lang.Object ref = onlineId_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        onlineId_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int GUID_FIELD_NUMBER = 15;
-    private long guid_ = 0L;
-    /**
-     * <code>uint64 guid = 15;</code>
-     * @return The guid.
-     */
-    @java.lang.Override
-    public long getGuid() {
-      return guid_;
-    }
-
-    public static final int GADGET_ID_FIELD_NUMBER = 12;
-    private int gadgetId_ = 0;
-    /**
-     * <code>uint32 gadget_id = 12;</code>
-     * @return The gadgetId.
-     */
-    @java.lang.Override
-    public int getGadgetId() {
-      return gadgetId_;
-    }
-
-    public static final int CREATOR_PROFILE_PICTURE_FIELD_NUMBER = 11;
+    public static final int CREATOR_PROFILE_PICTURE_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture creatorProfilePicture_;
     /**
-     * <code>.ProfilePicture creator_profile_picture = 11;</code>
+     * <code>.ProfilePicture creator_profile_picture = 1;</code>
      * @return Whether the creatorProfilePicture field is set.
      */
     @java.lang.Override
@@ -499,7 +240,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ProfilePicture creator_profile_picture = 11;</code>
+     * <code>.ProfilePicture creator_profile_picture = 1;</code>
      * @return The creatorProfilePicture.
      */
     @java.lang.Override
@@ -507,29 +248,18 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       return creatorProfilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : creatorProfilePicture_;
     }
     /**
-     * <code>.ProfilePicture creator_profile_picture = 11;</code>
+     * <code>.ProfilePicture creator_profile_picture = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getCreatorProfilePictureOrBuilder() {
       return creatorProfilePicture_ == null ? emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance() : creatorProfilePicture_;
     }
 
-    public static final int UNK_9_FIELD_NUMBER = 10;
-    private int unk9_ = 0;
-    /**
-     * <code>uint32 unk_9 = 10;</code>
-     * @return The unk9.
-     */
-    @java.lang.Override
-    public int getUnk9() {
-      return unk9_;
-    }
-
-    public static final int XBOX_GAMERTAG_FIELD_NUMBER = 14;
+    public static final int XBOX_GAMERTAG_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object xboxGamertag_ = "";
     /**
-     * <code>string xbox_gamertag = 14;</code>
+     * <code>string xbox_gamertag = 2;</code>
      * @return The xboxGamertag.
      */
     @java.lang.Override
@@ -546,7 +276,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       }
     }
     /**
-     * <code>string xbox_gamertag = 14;</code>
+     * <code>string xbox_gamertag = 2;</code>
      * @return The bytes for xboxGamertag.
      */
     @java.lang.Override
@@ -564,32 +294,49 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       }
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 9;
-    private int entityId_ = 0;
+    public static final int CREATOR_NICKNAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object creatorNickname_ = "";
     /**
-     * <code>uint32 entity_id = 9;</code>
-     * @return The entityId.
+     * <code>string creator_nickname = 3;</code>
+     * @return The creatorNickname.
      */
     @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
+    public java.lang.String getCreatorNickname() {
+      java.lang.Object ref = creatorNickname_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        creatorNickname_ = s;
+        return s;
+      }
     }
-
-    public static final int CREATOR_UID_FIELD_NUMBER = 8;
-    private int creatorUid_ = 0;
     /**
-     * <code>uint32 creator_uid = 8;</code>
-     * @return The creatorUid.
+     * <code>string creator_nickname = 3;</code>
+     * @return The bytes for creatorNickname.
      */
     @java.lang.Override
-    public int getCreatorUid() {
-      return creatorUid_;
+    public com.google.protobuf.ByteString
+        getCreatorNicknameBytes() {
+      java.lang.Object ref = creatorNickname_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        creatorNickname_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
-    public static final int POS_FIELD_NUMBER = 1;
+    public static final int POS_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector pos = 4;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -597,7 +344,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector pos = 4;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -605,17 +352,111 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Vector pos = 1;</code>
+     * <code>.Vector pos = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
 
-    public static final int MAP_LAYER_ID_FIELD_NUMBER = 6;
+    public static final int CREATOR_UID_FIELD_NUMBER = 5;
+    private int creatorUid_ = 0;
+    /**
+     * <code>uint32 creator_uid = 5;</code>
+     * @return The creatorUid.
+     */
+    @java.lang.Override
+    public int getCreatorUid() {
+      return creatorUid_;
+    }
+
+    public static final int GUID_FIELD_NUMBER = 6;
+    private long guid_ = 0L;
+    /**
+     * <code>uint64 guid = 6;</code>
+     * @return The guid.
+     */
+    @java.lang.Override
+    public long getGuid() {
+      return guid_;
+    }
+
+    public static final int AREA_ID_FIELD_NUMBER = 7;
+    private int areaId_ = 0;
+    /**
+     * <code>uint32 area_id = 7;</code>
+     * @return The areaId.
+     */
+    @java.lang.Override
+    public int getAreaId() {
+      return areaId_;
+    }
+
+    public static final int ONLINE_ID_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object onlineId_ = "";
+    /**
+     * <code>string online_id = 8;</code>
+     * @return The onlineId.
+     */
+    @java.lang.Override
+    public java.lang.String getOnlineId() {
+      java.lang.Object ref = onlineId_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        onlineId_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string online_id = 8;</code>
+     * @return The bytes for onlineId.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getOnlineIdBytes() {
+      java.lang.Object ref = onlineId_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        onlineId_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int CREATE_TIME_FIELD_NUMBER = 9;
+    private int createTime_ = 0;
+    /**
+     * <code>fixed32 create_time = 9;</code>
+     * @return The createTime.
+     */
+    @java.lang.Override
+    public int getCreateTime() {
+      return createTime_;
+    }
+
+    public static final int GADGET_ID_FIELD_NUMBER = 10;
+    private int gadgetId_ = 0;
+    /**
+     * <code>uint32 gadget_id = 10;</code>
+     * @return The gadgetId.
+     */
+    @java.lang.Override
+    public int getGadgetId() {
+      return gadgetId_;
+    }
+
+    public static final int MAP_LAYER_ID_FIELD_NUMBER = 11;
     private int mapLayerId_ = 0;
     /**
-     * <code>uint32 map_layer_id = 6;</code>
+     * <code>uint32 map_layer_id = 11;</code>
      * @return The mapLayerId.
      */
     @java.lang.Override
@@ -623,10 +464,43 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       return mapLayerId_;
     }
 
-    public static final int DETAIL_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail detail_;
+    public static final int LIKE_NUM_FIELD_NUMBER = 12;
+    private int likeNum_ = 0;
     /**
-     * <code>.IceCreatureGadgetDetail detail = 3;</code>
+     * <code>uint32 like_num = 12;</code>
+     * @return The likeNum.
+     */
+    @java.lang.Override
+    public int getLikeNum() {
+      return likeNum_;
+    }
+
+    public static final int _CREATOR_LIKE_NUM_FIELD_NUMBER = 13;
+    private int CreatorLikeNum_ = 0;
+    /**
+     * <code>uint32 _creator_like_num = 13;</code>
+     * @return The creatorLikeNum.
+     */
+    @java.lang.Override
+    public int getCreatorLikeNum() {
+      return CreatorLikeNum_;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 14;
+    private int entityId_ = 0;
+    /**
+     * <code>uint32 entity_id = 14;</code>
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
+    }
+
+    public static final int DETAIL_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail detail_;
+    /**
+     * <code>.IceCreatureGadgetDetail detail = 15;</code>
      * @return Whether the detail field is set.
      */
     @java.lang.Override
@@ -634,36 +508,25 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.IceCreatureGadgetDetail detail = 3;</code>
+     * <code>.IceCreatureGadgetDetail detail = 15;</code>
      * @return The detail.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail getDetail() {
-      return detail_ == null ? emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.getDefaultInstance() : detail_;
+    public emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail getDetail() {
+      return detail_ == null ? emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.getDefaultInstance() : detail_;
     }
     /**
-     * <code>.IceCreatureGadgetDetail detail = 3;</code>
+     * <code>.IceCreatureGadgetDetail detail = 15;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetailOrBuilder getDetailOrBuilder() {
-      return detail_ == null ? emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.getDefaultInstance() : detail_;
+    public emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetailOrBuilder getDetailOrBuilder() {
+      return detail_ == null ? emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.getDefaultInstance() : detail_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 739;
-    private int sceneId_ = 0;
-    /**
-     * <code>uint32 scene_id = 739;</code>
-     * @return The sceneId.
-     */
-    @java.lang.Override
-    public int getSceneId() {
-      return sceneId_;
-    }
-
-    public static final int IS_HIDDEN_FIELD_NUMBER = 1637;
+    public static final int IS_HIDDEN_FIELD_NUMBER = 138;
     private boolean isHidden_ = false;
     /**
-     * <code>bool is_hidden = 1637;</code>
+     * <code>bool is_hidden = 138;</code>
      * @return The isHidden.
      */
     @java.lang.Override
@@ -671,15 +534,26 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       return isHidden_;
     }
 
-    public static final int UNK_1401_FIELD_NUMBER = 1249;
-    private boolean unk1401_ = false;
+    public static final int SCENE_ID_FIELD_NUMBER = 989;
+    private int sceneId_ = 0;
     /**
-     * <code>bool unk_1401 = 1249;</code>
-     * @return The unk1401.
+     * <code>uint32 scene_id = 989;</code>
+     * @return The sceneId.
      */
     @java.lang.Override
-    public boolean getUnk1401() {
-      return unk1401_;
+    public int getSceneId() {
+      return sceneId_;
+    }
+
+    public static final int NCPHHGEHOCC_FIELD_NUMBER = 1245;
+    private boolean nCPHHGEHOCC_ = false;
+    /**
+     * <code>bool NCPHHGEHOCC = 1245;</code>
+     * @return The nCPHHGEHOCC.
+     */
+    @java.lang.Override
+    public boolean getNCPHHGEHOCC() {
+      return nCPHHGEHOCC_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -696,132 +570,132 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(1, getPos());
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 2, creatorNickname_);
-      }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(3, getDetail());
-      }
-      if (areaId_ != 0) {
-        output.writeUInt32(4, areaId_);
-      }
-      if (likeNum_ != 0) {
-        output.writeUInt32(5, likeNum_);
-      }
-      if (mapLayerId_ != 0) {
-        output.writeUInt32(6, mapLayerId_);
-      }
-      if (createTime_ != 0) {
-        output.writeFixed32(7, createTime_);
-      }
-      if (creatorUid_ != 0) {
-        output.writeUInt32(8, creatorUid_);
-      }
-      if (entityId_ != 0) {
-        output.writeUInt32(9, entityId_);
-      }
-      if (unk9_ != 0) {
-        output.writeUInt32(10, unk9_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getCreatorProfilePicture());
-      }
-      if (gadgetId_ != 0) {
-        output.writeUInt32(12, gadgetId_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 13, onlineId_);
+        output.writeMessage(1, getCreatorProfilePicture());
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(xboxGamertag_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 14, xboxGamertag_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, xboxGamertag_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, creatorNickname_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(4, getPos());
+      }
+      if (creatorUid_ != 0) {
+        output.writeUInt32(5, creatorUid_);
       }
       if (guid_ != 0L) {
-        output.writeUInt64(15, guid_);
+        output.writeUInt64(6, guid_);
       }
-      if (sceneId_ != 0) {
-        output.writeUInt32(739, sceneId_);
+      if (areaId_ != 0) {
+        output.writeUInt32(7, areaId_);
       }
-      if (unk1401_ != false) {
-        output.writeBool(1249, unk1401_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 8, onlineId_);
+      }
+      if (createTime_ != 0) {
+        output.writeFixed32(9, createTime_);
+      }
+      if (gadgetId_ != 0) {
+        output.writeUInt32(10, gadgetId_);
+      }
+      if (mapLayerId_ != 0) {
+        output.writeUInt32(11, mapLayerId_);
+      }
+      if (likeNum_ != 0) {
+        output.writeUInt32(12, likeNum_);
+      }
+      if (CreatorLikeNum_ != 0) {
+        output.writeUInt32(13, CreatorLikeNum_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(14, entityId_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(15, getDetail());
       }
       if (isHidden_ != false) {
-        output.writeBool(1637, isHidden_);
+        output.writeBool(138, isHidden_);
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(989, sceneId_);
+      }
+      if (nCPHHGEHOCC_ != false) {
+        output.writeBool(1245, nCPHHGEHOCC_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1, getPos());
+          .computeMessageSize(1, getCreatorProfilePicture());
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(xboxGamertag_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, xboxGamertag_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(creatorNickname_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, creatorNickname_);
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, creatorNickname_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getDetail());
-      }
-      if (areaId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, areaId_);
-      }
-      if (likeNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, likeNum_);
-      }
-      if (mapLayerId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, mapLayerId_);
-      }
-      if (createTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(7, createTime_);
+          .computeMessageSize(4, getPos());
       }
       if (creatorUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, creatorUid_);
-      }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, entityId_);
-      }
-      if (unk9_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, unk9_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getCreatorProfilePicture());
-      }
-      if (gadgetId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, gadgetId_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(13, onlineId_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(xboxGamertag_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(14, xboxGamertag_);
+          .computeUInt32Size(5, creatorUid_);
       }
       if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(15, guid_);
+          .computeUInt64Size(6, guid_);
       }
-      if (sceneId_ != 0) {
+      if (areaId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(739, sceneId_);
+          .computeUInt32Size(7, areaId_);
       }
-      if (unk1401_ != false) {
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(onlineId_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(8, onlineId_);
+      }
+      if (createTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1249, unk1401_);
+          .computeFixed32Size(9, createTime_);
+      }
+      if (gadgetId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, gadgetId_);
+      }
+      if (mapLayerId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, mapLayerId_);
+      }
+      if (likeNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, likeNum_);
+      }
+      if (CreatorLikeNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, CreatorLikeNum_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, entityId_);
+      }
+      if (((bitField0_ & 0x00000004) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getDetail());
       }
       if (isHidden_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1637, isHidden_);
+          .computeBoolSize(138, isHidden_);
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(989, sceneId_);
+      }
+      if (nCPHHGEHOCC_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1245, nCPHHGEHOCC_);
       }
       return size;
     }
@@ -847,51 +721,51 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo other = (emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo) obj;
 
-      if (getAreaId()
-          != other.getAreaId()) return false;
-      if (getCreateTime()
-          != other.getCreateTime()) return false;
-      if (!getCreatorNickname()
-          .equals(other.getCreatorNickname())) return false;
-      if (getLikeNum()
-          != other.getLikeNum()) return false;
-      if (!getOnlineId()
-          .equals(other.getOnlineId())) return false;
-      if (getGuid()
-          != other.getGuid()) return false;
-      if (getGadgetId()
-          != other.getGadgetId()) return false;
       if (hasCreatorProfilePicture() != other.hasCreatorProfilePicture()) return false;
       if (hasCreatorProfilePicture()) {
         if (!getCreatorProfilePicture()
             .equals(other.getCreatorProfilePicture())) return false;
       }
-      if (getUnk9()
-          != other.getUnk9()) return false;
       if (!getXboxGamertag()
           .equals(other.getXboxGamertag())) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
-      if (getCreatorUid()
-          != other.getCreatorUid()) return false;
+      if (!getCreatorNickname()
+          .equals(other.getCreatorNickname())) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
+      if (getCreatorUid()
+          != other.getCreatorUid()) return false;
+      if (getGuid()
+          != other.getGuid()) return false;
+      if (getAreaId()
+          != other.getAreaId()) return false;
+      if (!getOnlineId()
+          .equals(other.getOnlineId())) return false;
+      if (getCreateTime()
+          != other.getCreateTime()) return false;
+      if (getGadgetId()
+          != other.getGadgetId()) return false;
       if (getMapLayerId()
           != other.getMapLayerId()) return false;
+      if (getLikeNum()
+          != other.getLikeNum()) return false;
+      if (getCreatorLikeNum()
+          != other.getCreatorLikeNum()) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
       if (hasDetail() != other.hasDetail()) return false;
       if (hasDetail()) {
         if (!getDetail()
             .equals(other.getDetail())) return false;
       }
-      if (getSceneId()
-          != other.getSceneId()) return false;
       if (getIsHidden()
           != other.getIsHidden()) return false;
-      if (getUnk1401()
-          != other.getUnk1401()) return false;
+      if (getSceneId()
+          != other.getSceneId()) return false;
+      if (getNCPHHGEHOCC()
+          != other.getNCPHHGEHOCC()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -903,51 +777,51 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + AREA_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAreaId();
-      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCreateTime();
-      hash = (37 * hash) + CREATOR_NICKNAME_FIELD_NUMBER;
-      hash = (53 * hash) + getCreatorNickname().hashCode();
-      hash = (37 * hash) + LIKE_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getLikeNum();
-      hash = (37 * hash) + ONLINE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getOnlineId().hashCode();
-      hash = (37 * hash) + GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getGuid());
-      hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGadgetId();
       if (hasCreatorProfilePicture()) {
         hash = (37 * hash) + CREATOR_PROFILE_PICTURE_FIELD_NUMBER;
         hash = (53 * hash) + getCreatorProfilePicture().hashCode();
       }
-      hash = (37 * hash) + UNK_9_FIELD_NUMBER;
-      hash = (53 * hash) + getUnk9();
       hash = (37 * hash) + XBOX_GAMERTAG_FIELD_NUMBER;
       hash = (53 * hash) + getXboxGamertag().hashCode();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + CREATOR_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getCreatorUid();
+      hash = (37 * hash) + CREATOR_NICKNAME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreatorNickname().hashCode();
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
+      hash = (37 * hash) + CREATOR_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getCreatorUid();
+      hash = (37 * hash) + GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGuid());
+      hash = (37 * hash) + AREA_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAreaId();
+      hash = (37 * hash) + ONLINE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOnlineId().hashCode();
+      hash = (37 * hash) + CREATE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCreateTime();
+      hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGadgetId();
       hash = (37 * hash) + MAP_LAYER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getMapLayerId();
+      hash = (37 * hash) + LIKE_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getLikeNum();
+      hash = (37 * hash) + _CREATOR_LIKE_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getCreatorLikeNum();
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
       if (hasDetail()) {
         hash = (37 * hash) + DETAIL_FIELD_NUMBER;
         hash = (53 * hash) + getDetail().hashCode();
       }
-      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSceneId();
       hash = (37 * hash) + IS_HIDDEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsHidden());
-      hash = (37 * hash) + UNK_1401_FIELD_NUMBER;
+      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSceneId();
+      hash = (37 * hash) + NCPHHGEHOCC_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getUnk1401());
+          getNCPHHGEHOCC());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1087,36 +961,36 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        areaId_ = 0;
-        createTime_ = 0;
-        creatorNickname_ = "";
-        likeNum_ = 0;
-        onlineId_ = "";
-        guid_ = 0L;
-        gadgetId_ = 0;
         creatorProfilePicture_ = null;
         if (creatorProfilePictureBuilder_ != null) {
           creatorProfilePictureBuilder_.dispose();
           creatorProfilePictureBuilder_ = null;
         }
-        unk9_ = 0;
         xboxGamertag_ = "";
-        entityId_ = 0;
-        creatorUid_ = 0;
+        creatorNickname_ = "";
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
+        creatorUid_ = 0;
+        guid_ = 0L;
+        areaId_ = 0;
+        onlineId_ = "";
+        createTime_ = 0;
+        gadgetId_ = 0;
         mapLayerId_ = 0;
+        likeNum_ = 0;
+        CreatorLikeNum_ = 0;
+        entityId_ = 0;
         detail_ = null;
         if (detailBuilder_ != null) {
           detailBuilder_.dispose();
           detailBuilder_ = null;
         }
-        sceneId_ = 0;
         isHidden_ = false;
-        unk1401_ = false;
+        sceneId_ = 0;
+        nCPHHGEHOCC_ = false;
         return this;
       }
 
@@ -1150,54 +1024,54 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
 
       private void buildPartial0(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.areaId_ = areaId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.createTime_ = createTime_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.creatorNickname_ = creatorNickname_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.likeNum_ = likeNum_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.onlineId_ = onlineId_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.guid_ = guid_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.gadgetId_ = gadgetId_;
-        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.creatorProfilePicture_ = creatorProfilePictureBuilder_ == null
               ? creatorProfilePicture_
               : creatorProfilePictureBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.unk9_ = unk9_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.xboxGamertag_ = xboxGamertag_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.entityId_ = entityId_;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.creatorNickname_ = creatorNickname_;
         }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.creatorUid_ = creatorUid_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.creatorUid_ = creatorUid_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.guid_ = guid_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.areaId_ = areaId_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.onlineId_ = onlineId_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.createTime_ = createTime_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.gadgetId_ = gadgetId_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.mapLayerId_ = mapLayerId_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.likeNum_ = likeNum_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.CreatorLikeNum_ = CreatorLikeNum_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
           result.detail_ = detailBuilder_ == null
@@ -1206,13 +1080,13 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
           to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.sceneId_ = sceneId_;
-        }
-        if (((from_bitField0_ & 0x00010000) != 0)) {
           result.isHidden_ = isHidden_;
         }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.sceneId_ = sceneId_;
+        }
         if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.unk1401_ = unk1401_;
+          result.nCPHHGEHOCC_ = nCPHHGEHOCC_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1229,65 +1103,65 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo other) {
         if (other == emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetInfo.getDefaultInstance()) return this;
-        if (other.getAreaId() != 0) {
-          setAreaId(other.getAreaId());
+        if (other.hasCreatorProfilePicture()) {
+          mergeCreatorProfilePicture(other.getCreatorProfilePicture());
         }
-        if (other.getCreateTime() != 0) {
-          setCreateTime(other.getCreateTime());
+        if (!other.getXboxGamertag().isEmpty()) {
+          xboxGamertag_ = other.xboxGamertag_;
+          bitField0_ |= 0x00000002;
+          onChanged();
         }
         if (!other.getCreatorNickname().isEmpty()) {
           creatorNickname_ = other.creatorNickname_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getLikeNum() != 0) {
-          setLikeNum(other.getLikeNum());
-        }
-        if (!other.getOnlineId().isEmpty()) {
-          onlineId_ = other.onlineId_;
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
-        if (other.getGuid() != 0L) {
-          setGuid(other.getGuid());
-        }
-        if (other.getGadgetId() != 0) {
-          setGadgetId(other.getGadgetId());
-        }
-        if (other.hasCreatorProfilePicture()) {
-          mergeCreatorProfilePicture(other.getCreatorProfilePicture());
-        }
-        if (other.getUnk9() != 0) {
-          setUnk9(other.getUnk9());
-        }
-        if (!other.getXboxGamertag().isEmpty()) {
-          xboxGamertag_ = other.xboxGamertag_;
-          bitField0_ |= 0x00000200;
-          onChanged();
-        }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
+        if (other.hasPos()) {
+          mergePos(other.getPos());
         }
         if (other.getCreatorUid() != 0) {
           setCreatorUid(other.getCreatorUid());
         }
-        if (other.hasPos()) {
-          mergePos(other.getPos());
+        if (other.getGuid() != 0L) {
+          setGuid(other.getGuid());
+        }
+        if (other.getAreaId() != 0) {
+          setAreaId(other.getAreaId());
+        }
+        if (!other.getOnlineId().isEmpty()) {
+          onlineId_ = other.onlineId_;
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        if (other.getCreateTime() != 0) {
+          setCreateTime(other.getCreateTime());
+        }
+        if (other.getGadgetId() != 0) {
+          setGadgetId(other.getGadgetId());
         }
         if (other.getMapLayerId() != 0) {
           setMapLayerId(other.getMapLayerId());
         }
+        if (other.getLikeNum() != 0) {
+          setLikeNum(other.getLikeNum());
+        }
+        if (other.getCreatorLikeNum() != 0) {
+          setCreatorLikeNum(other.getCreatorLikeNum());
+        }
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
         if (other.hasDetail()) {
           mergeDetail(other.getDetail());
-        }
-        if (other.getSceneId() != 0) {
-          setSceneId(other.getSceneId());
         }
         if (other.getIsHidden() != false) {
           setIsHidden(other.getIsHidden());
         }
-        if (other.getUnk1401() != false) {
-          setUnk1401(other.getUnk1401());
+        if (other.getSceneId() != 0) {
+          setSceneId(other.getSceneId());
+        }
+        if (other.getNCPHHGEHOCC() != false) {
+          setNCPHHGEHOCC(other.getNCPHHGEHOCC());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1315,100 +1189,100 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
                 break;
               case 10: {
                 input.readMessage(
-                    internalGetPosFieldBuilder().getBuilder(),
+                    internalGetCreatorProfilePictureFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
-                creatorNickname_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                xboxGamertag_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
+                creatorNickname_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 26
+              case 34: {
+                input.readMessage(
+                    internalGetPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 34
+              case 40: {
+                creatorUid_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
+              case 48: {
+                guid_ = input.readUInt64();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
+              case 56: {
+                areaId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 66: {
+                onlineId_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 66
+              case 77: {
+                createTime_ = input.readFixed32();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 77
+              case 80: {
+                gadgetId_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
+              case 88: {
+                mapLayerId_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
+              case 96: {
+                likeNum_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
+              case 104: {
+                CreatorLikeNum_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 104
+              case 112: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
+                break;
+              } // case 112
+              case 122: {
                 input.readMessage(
                     internalGetDetailFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 26
-              case 32: {
-                areaId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 32
-              case 40: {
-                likeNum_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 40
-              case 48: {
-                mapLayerId_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 48
-              case 61: {
-                createTime_ = input.readFixed32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 61
-              case 64: {
-                creatorUid_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 64
-              case 72: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 72
-              case 80: {
-                unk9_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 80
-              case 90: {
-                input.readMessage(
-                    internalGetCreatorProfilePictureFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 90
-              case 96: {
-                gadgetId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 96
-              case 106: {
-                onlineId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 106
-              case 114: {
-                xboxGamertag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 114
-              case 120: {
-                guid_ = input.readUInt64();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 120
-              case 5912: {
-                sceneId_ = input.readUInt32();
+              } // case 122
+              case 1104: {
+                isHidden_ = input.readBool();
                 bitField0_ |= 0x00008000;
                 break;
-              } // case 5912
-              case 9992: {
-                unk1401_ = input.readBool();
-                bitField0_ |= 0x00020000;
-                break;
-              } // case 9992
-              case 13096: {
-                isHidden_ = input.readBool();
+              } // case 1104
+              case 7912: {
+                sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00010000;
                 break;
-              } // case 13096
+              } // case 7912
+              case 9960: {
+                nCPHHGEHOCC_ = input.readBool();
+                bitField0_ |= 0x00020000;
+                break;
+              } // case 9960
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1426,322 +1300,18 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private int areaId_ ;
-      /**
-       * <code>uint32 area_id = 4;</code>
-       * @return The areaId.
-       */
-      @java.lang.Override
-      public int getAreaId() {
-        return areaId_;
-      }
-      /**
-       * <code>uint32 area_id = 4;</code>
-       * @param value The areaId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAreaId(int value) {
-
-        areaId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 area_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAreaId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        areaId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int createTime_ ;
-      /**
-       * <code>fixed32 create_time = 7;</code>
-       * @return The createTime.
-       */
-      @java.lang.Override
-      public int getCreateTime() {
-        return createTime_;
-      }
-      /**
-       * <code>fixed32 create_time = 7;</code>
-       * @param value The createTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreateTime(int value) {
-
-        createTime_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>fixed32 create_time = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCreateTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        createTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object creatorNickname_ = "";
-      /**
-       * <code>string creator_nickname = 2;</code>
-       * @return The creatorNickname.
-       */
-      public java.lang.String getCreatorNickname() {
-        java.lang.Object ref = creatorNickname_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          creatorNickname_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string creator_nickname = 2;</code>
-       * @return The bytes for creatorNickname.
-       */
-      public com.google.protobuf.ByteString
-          getCreatorNicknameBytes() {
-        java.lang.Object ref = creatorNickname_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          creatorNickname_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string creator_nickname = 2;</code>
-       * @param value The creatorNickname to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreatorNickname(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        creatorNickname_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string creator_nickname = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCreatorNickname() {
-        creatorNickname_ = getDefaultInstance().getCreatorNickname();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string creator_nickname = 2;</code>
-       * @param value The bytes for creatorNickname to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreatorNicknameBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        creatorNickname_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-
-      private int likeNum_ ;
-      /**
-       * <code>uint32 like_num = 5;</code>
-       * @return The likeNum.
-       */
-      @java.lang.Override
-      public int getLikeNum() {
-        return likeNum_;
-      }
-      /**
-       * <code>uint32 like_num = 5;</code>
-       * @param value The likeNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLikeNum(int value) {
-
-        likeNum_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 like_num = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLikeNum() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        likeNum_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object onlineId_ = "";
-      /**
-       * <code>string online_id = 13;</code>
-       * @return The onlineId.
-       */
-      public java.lang.String getOnlineId() {
-        java.lang.Object ref = onlineId_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          onlineId_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string online_id = 13;</code>
-       * @return The bytes for onlineId.
-       */
-      public com.google.protobuf.ByteString
-          getOnlineIdBytes() {
-        java.lang.Object ref = onlineId_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          onlineId_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string online_id = 13;</code>
-       * @param value The onlineId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOnlineId(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        onlineId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string online_id = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOnlineId() {
-        onlineId_ = getDefaultInstance().getOnlineId();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string online_id = 13;</code>
-       * @param value The bytes for onlineId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOnlineIdBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        onlineId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-
-      private long guid_ ;
-      /**
-       * <code>uint64 guid = 15;</code>
-       * @return The guid.
-       */
-      @java.lang.Override
-      public long getGuid() {
-        return guid_;
-      }
-      /**
-       * <code>uint64 guid = 15;</code>
-       * @param value The guid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGuid(long value) {
-
-        guid_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 guid = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        guid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int gadgetId_ ;
-      /**
-       * <code>uint32 gadget_id = 12;</code>
-       * @return The gadgetId.
-       */
-      @java.lang.Override
-      public int getGadgetId() {
-        return gadgetId_;
-      }
-      /**
-       * <code>uint32 gadget_id = 12;</code>
-       * @param value The gadgetId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGadgetId(int value) {
-
-        gadgetId_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 gadget_id = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGadgetId() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        gadgetId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture creatorProfilePicture_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> creatorProfilePictureBuilder_;
       /**
-       * <code>.ProfilePicture creator_profile_picture = 11;</code>
+       * <code>.ProfilePicture creator_profile_picture = 1;</code>
        * @return Whether the creatorProfilePicture field is set.
        */
       public boolean hasCreatorProfilePicture() {
-        return ((bitField0_ & 0x00000080) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ProfilePicture creator_profile_picture = 11;</code>
+       * <code>.ProfilePicture creator_profile_picture = 1;</code>
        * @return The creatorProfilePicture.
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture getCreatorProfilePicture() {
@@ -1752,7 +1322,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.ProfilePicture creator_profile_picture = 11;</code>
+       * <code>.ProfilePicture creator_profile_picture = 1;</code>
        */
       public Builder setCreatorProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (creatorProfilePictureBuilder_ == null) {
@@ -1761,12 +1331,12 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         } else {
           creatorProfilePictureBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.ProfilePicture creator_profile_picture = 11;</code>
+       * <code>.ProfilePicture creator_profile_picture = 1;</code>
        */
       public Builder setCreatorProfilePicture(
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder builderForValue) {
@@ -1775,16 +1345,16 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         } else {
           creatorProfilePictureBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.ProfilePicture creator_profile_picture = 11;</code>
+       * <code>.ProfilePicture creator_profile_picture = 1;</code>
        */
       public Builder mergeCreatorProfilePicture(emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture value) {
         if (creatorProfilePictureBuilder_ == null) {
-          if (((bitField0_ & 0x00000080) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             creatorProfilePicture_ != null &&
             creatorProfilePicture_ != emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.getDefaultInstance()) {
             getCreatorProfilePictureBuilder().mergeFrom(value);
@@ -1795,16 +1365,16 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
           creatorProfilePictureBuilder_.mergeFrom(value);
         }
         if (creatorProfilePicture_ != null) {
-          bitField0_ |= 0x00000080;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.ProfilePicture creator_profile_picture = 11;</code>
+       * <code>.ProfilePicture creator_profile_picture = 1;</code>
        */
       public Builder clearCreatorProfilePicture() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000001);
         creatorProfilePicture_ = null;
         if (creatorProfilePictureBuilder_ != null) {
           creatorProfilePictureBuilder_.dispose();
@@ -1814,15 +1384,15 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.ProfilePicture creator_profile_picture = 11;</code>
+       * <code>.ProfilePicture creator_profile_picture = 1;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder getCreatorProfilePictureBuilder() {
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetCreatorProfilePictureFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ProfilePicture creator_profile_picture = 11;</code>
+       * <code>.ProfilePicture creator_profile_picture = 1;</code>
        */
       public emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder getCreatorProfilePictureOrBuilder() {
         if (creatorProfilePictureBuilder_ != null) {
@@ -1833,7 +1403,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.ProfilePicture creator_profile_picture = 11;</code>
+       * <code>.ProfilePicture creator_profile_picture = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePicture.Builder, emu.grasscutter.net.proto.ProfilePictureOuterClass.ProfilePictureOrBuilder> 
@@ -1849,41 +1419,9 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return creatorProfilePictureBuilder_;
       }
 
-      private int unk9_ ;
-      /**
-       * <code>uint32 unk_9 = 10;</code>
-       * @return The unk9.
-       */
-      @java.lang.Override
-      public int getUnk9() {
-        return unk9_;
-      }
-      /**
-       * <code>uint32 unk_9 = 10;</code>
-       * @param value The unk9 to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUnk9(int value) {
-
-        unk9_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 unk_9 = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUnk9() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        unk9_ = 0;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object xboxGamertag_ = "";
       /**
-       * <code>string xbox_gamertag = 14;</code>
+       * <code>string xbox_gamertag = 2;</code>
        * @return The xboxGamertag.
        */
       public java.lang.String getXboxGamertag() {
@@ -1899,7 +1437,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>string xbox_gamertag = 14;</code>
+       * <code>string xbox_gamertag = 2;</code>
        * @return The bytes for xboxGamertag.
        */
       public com.google.protobuf.ByteString
@@ -1916,7 +1454,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>string xbox_gamertag = 14;</code>
+       * <code>string xbox_gamertag = 2;</code>
        * @param value The xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -1924,22 +1462,22 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         xboxGamertag_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>string xbox_gamertag = 14;</code>
+       * <code>string xbox_gamertag = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearXboxGamertag() {
         xboxGamertag_ = getDefaultInstance().getXboxGamertag();
-        bitField0_ = (bitField0_ & ~0x00000200);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
       /**
-       * <code>string xbox_gamertag = 14;</code>
+       * <code>string xbox_gamertag = 2;</code>
        * @param value The bytes for xboxGamertag to set.
        * @return This builder for chaining.
        */
@@ -1948,71 +1486,79 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         xboxGamertag_ = value;
-        bitField0_ |= 0x00000200;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
 
-      private int entityId_ ;
+      private java.lang.Object creatorNickname_ = "";
       /**
-       * <code>uint32 entity_id = 9;</code>
-       * @return The entityId.
+       * <code>string creator_nickname = 3;</code>
+       * @return The creatorNickname.
        */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
+      public java.lang.String getCreatorNickname() {
+        java.lang.Object ref = creatorNickname_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          creatorNickname_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
       }
       /**
-       * <code>uint32 entity_id = 9;</code>
-       * @param value The entityId to set.
+       * <code>string creator_nickname = 3;</code>
+       * @return The bytes for creatorNickname.
+       */
+      public com.google.protobuf.ByteString
+          getCreatorNicknameBytes() {
+        java.lang.Object ref = creatorNickname_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          creatorNickname_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string creator_nickname = 3;</code>
+       * @param value The creatorNickname to set.
        * @return This builder for chaining.
        */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000400;
+      public Builder setCreatorNickname(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        creatorNickname_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 entity_id = 9;</code>
+       * <code>string creator_nickname = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int creatorUid_ ;
-      /**
-       * <code>uint32 creator_uid = 8;</code>
-       * @return The creatorUid.
-       */
-      @java.lang.Override
-      public int getCreatorUid() {
-        return creatorUid_;
-      }
-      /**
-       * <code>uint32 creator_uid = 8;</code>
-       * @param value The creatorUid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreatorUid(int value) {
-
-        creatorUid_ = value;
-        bitField0_ |= 0x00000800;
+      public Builder clearCreatorNickname() {
+        creatorNickname_ = getDefaultInstance().getCreatorNickname();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 creator_uid = 8;</code>
+       * <code>string creator_nickname = 3;</code>
+       * @param value The bytes for creatorNickname to set.
        * @return This builder for chaining.
        */
-      public Builder clearCreatorUid() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        creatorUid_ = 0;
+      public Builder setCreatorNicknameBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        creatorNickname_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -2021,14 +1567,14 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 4;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00001000) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 4;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
@@ -2039,7 +1585,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
@@ -2048,12 +1594,12 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -2062,16 +1608,16 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00001000) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -2082,16 +1628,16 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00001000;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00000008);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -2101,15 +1647,15 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -2120,7 +1666,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.Vector pos = 1;</code>
+       * <code>.Vector pos = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -2136,9 +1682,241 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return posBuilder_;
       }
 
+      private int creatorUid_ ;
+      /**
+       * <code>uint32 creator_uid = 5;</code>
+       * @return The creatorUid.
+       */
+      @java.lang.Override
+      public int getCreatorUid() {
+        return creatorUid_;
+      }
+      /**
+       * <code>uint32 creator_uid = 5;</code>
+       * @param value The creatorUid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatorUid(int value) {
+
+        creatorUid_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 creator_uid = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreatorUid() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        creatorUid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long guid_ ;
+      /**
+       * <code>uint64 guid = 6;</code>
+       * @return The guid.
+       */
+      @java.lang.Override
+      public long getGuid() {
+        return guid_;
+      }
+      /**
+       * <code>uint64 guid = 6;</code>
+       * @param value The guid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGuid(long value) {
+
+        guid_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 guid = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGuid() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        guid_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private int areaId_ ;
+      /**
+       * <code>uint32 area_id = 7;</code>
+       * @return The areaId.
+       */
+      @java.lang.Override
+      public int getAreaId() {
+        return areaId_;
+      }
+      /**
+       * <code>uint32 area_id = 7;</code>
+       * @param value The areaId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAreaId(int value) {
+
+        areaId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 area_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAreaId() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        areaId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object onlineId_ = "";
+      /**
+       * <code>string online_id = 8;</code>
+       * @return The onlineId.
+       */
+      public java.lang.String getOnlineId() {
+        java.lang.Object ref = onlineId_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          onlineId_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string online_id = 8;</code>
+       * @return The bytes for onlineId.
+       */
+      public com.google.protobuf.ByteString
+          getOnlineIdBytes() {
+        java.lang.Object ref = onlineId_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          onlineId_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string online_id = 8;</code>
+       * @param value The onlineId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineId(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        onlineId_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string online_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOnlineId() {
+        onlineId_ = getDefaultInstance().getOnlineId();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string online_id = 8;</code>
+       * @param value The bytes for onlineId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOnlineIdBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        onlineId_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+
+      private int createTime_ ;
+      /**
+       * <code>fixed32 create_time = 9;</code>
+       * @return The createTime.
+       */
+      @java.lang.Override
+      public int getCreateTime() {
+        return createTime_;
+      }
+      /**
+       * <code>fixed32 create_time = 9;</code>
+       * @param value The createTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreateTime(int value) {
+
+        createTime_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>fixed32 create_time = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreateTime() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        createTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gadgetId_ ;
+      /**
+       * <code>uint32 gadget_id = 10;</code>
+       * @return The gadgetId.
+       */
+      @java.lang.Override
+      public int getGadgetId() {
+        return gadgetId_;
+      }
+      /**
+       * <code>uint32 gadget_id = 10;</code>
+       * @param value The gadgetId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGadgetId(int value) {
+
+        gadgetId_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 gadget_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGadgetId() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        gadgetId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int mapLayerId_ ;
       /**
-       * <code>uint32 map_layer_id = 6;</code>
+       * <code>uint32 map_layer_id = 11;</code>
        * @return The mapLayerId.
        */
       @java.lang.Override
@@ -2146,53 +1924,149 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return mapLayerId_;
       }
       /**
-       * <code>uint32 map_layer_id = 6;</code>
+       * <code>uint32 map_layer_id = 11;</code>
        * @param value The mapLayerId to set.
        * @return This builder for chaining.
        */
       public Builder setMapLayerId(int value) {
 
         mapLayerId_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 map_layer_id = 6;</code>
+       * <code>uint32 map_layer_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearMapLayerId() {
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00000400);
         mapLayerId_ = 0;
         onChanged();
         return this;
       }
 
-      private emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail detail_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.Builder, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetailOrBuilder> detailBuilder_;
+      private int likeNum_ ;
       /**
-       * <code>.IceCreatureGadgetDetail detail = 3;</code>
+       * <code>uint32 like_num = 12;</code>
+       * @return The likeNum.
+       */
+      @java.lang.Override
+      public int getLikeNum() {
+        return likeNum_;
+      }
+      /**
+       * <code>uint32 like_num = 12;</code>
+       * @param value The likeNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLikeNum(int value) {
+
+        likeNum_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 like_num = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLikeNum() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        likeNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int CreatorLikeNum_ ;
+      /**
+       * <code>uint32 _creator_like_num = 13;</code>
+       * @return The creatorLikeNum.
+       */
+      @java.lang.Override
+      public int getCreatorLikeNum() {
+        return CreatorLikeNum_;
+      }
+      /**
+       * <code>uint32 _creator_like_num = 13;</code>
+       * @param value The creatorLikeNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatorLikeNum(int value) {
+
+        CreatorLikeNum_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _creator_like_num = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreatorLikeNum() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        CreatorLikeNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 14;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 14;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail detail_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail, emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.Builder, emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetailOrBuilder> detailBuilder_;
+      /**
+       * <code>.IceCreatureGadgetDetail detail = 15;</code>
        * @return Whether the detail field is set.
        */
       public boolean hasDetail() {
         return ((bitField0_ & 0x00004000) != 0);
       }
       /**
-       * <code>.IceCreatureGadgetDetail detail = 3;</code>
+       * <code>.IceCreatureGadgetDetail detail = 15;</code>
        * @return The detail.
        */
-      public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail getDetail() {
+      public emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail getDetail() {
         if (detailBuilder_ == null) {
-          return detail_ == null ? emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.getDefaultInstance() : detail_;
+          return detail_ == null ? emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.getDefaultInstance() : detail_;
         } else {
           return detailBuilder_.getMessage();
         }
       }
       /**
-       * <code>.IceCreatureGadgetDetail detail = 3;</code>
+       * <code>.IceCreatureGadgetDetail detail = 15;</code>
        */
-      public Builder setDetail(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail value) {
+      public Builder setDetail(emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail value) {
         if (detailBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           detail_ = value;
@@ -2204,10 +2078,10 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetDetail detail = 3;</code>
+       * <code>.IceCreatureGadgetDetail detail = 15;</code>
        */
       public Builder setDetail(
-          emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.Builder builderForValue) {
+          emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.Builder builderForValue) {
         if (detailBuilder_ == null) {
           detail_ = builderForValue.build();
         } else {
@@ -2218,13 +2092,13 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetDetail detail = 3;</code>
+       * <code>.IceCreatureGadgetDetail detail = 15;</code>
        */
-      public Builder mergeDetail(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail value) {
+      public Builder mergeDetail(emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail value) {
         if (detailBuilder_ == null) {
           if (((bitField0_ & 0x00004000) != 0) &&
             detail_ != null &&
-            detail_ != emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.getDefaultInstance()) {
+            detail_ != emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.getDefaultInstance()) {
             getDetailBuilder().mergeFrom(value);
           } else {
             detail_ = value;
@@ -2239,7 +2113,7 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetDetail detail = 3;</code>
+       * <code>.IceCreatureGadgetDetail detail = 15;</code>
        */
       public Builder clearDetail() {
         bitField0_ = (bitField0_ & ~0x00004000);
@@ -2252,33 +2126,33 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.IceCreatureGadgetDetail detail = 3;</code>
+       * <code>.IceCreatureGadgetDetail detail = 15;</code>
        */
-      public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.Builder getDetailBuilder() {
+      public emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.Builder getDetailBuilder() {
         bitField0_ |= 0x00004000;
         onChanged();
         return internalGetDetailFieldBuilder().getBuilder();
       }
       /**
-       * <code>.IceCreatureGadgetDetail detail = 3;</code>
+       * <code>.IceCreatureGadgetDetail detail = 15;</code>
        */
-      public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetailOrBuilder getDetailOrBuilder() {
+      public emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetailOrBuilder getDetailOrBuilder() {
         if (detailBuilder_ != null) {
           return detailBuilder_.getMessageOrBuilder();
         } else {
           return detail_ == null ?
-              emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.getDefaultInstance() : detail_;
+              emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.getDefaultInstance() : detail_;
         }
       }
       /**
-       * <code>.IceCreatureGadgetDetail detail = 3;</code>
+       * <code>.IceCreatureGadgetDetail detail = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.Builder, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetailOrBuilder> 
+          emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail, emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.Builder, emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetailOrBuilder> 
           internalGetDetailFieldBuilder() {
         if (detailBuilder_ == null) {
           detailBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.Builder, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetailOrBuilder>(
+              emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail, emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetail.Builder, emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.IceCreatureGadgetDetailOrBuilder>(
                   getDetail(),
                   getParentForChildren(),
                   isClean());
@@ -2287,41 +2161,9 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return detailBuilder_;
       }
 
-      private int sceneId_ ;
-      /**
-       * <code>uint32 scene_id = 739;</code>
-       * @return The sceneId.
-       */
-      @java.lang.Override
-      public int getSceneId() {
-        return sceneId_;
-      }
-      /**
-       * <code>uint32 scene_id = 739;</code>
-       * @param value The sceneId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSceneId(int value) {
-
-        sceneId_ = value;
-        bitField0_ |= 0x00008000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 scene_id = 739;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        sceneId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean isHidden_ ;
       /**
-       * <code>bool is_hidden = 1637;</code>
+       * <code>bool is_hidden = 138;</code>
        * @return The isHidden.
        */
       @java.lang.Override
@@ -2329,56 +2171,88 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
         return isHidden_;
       }
       /**
-       * <code>bool is_hidden = 1637;</code>
+       * <code>bool is_hidden = 138;</code>
        * @param value The isHidden to set.
        * @return This builder for chaining.
        */
       public Builder setIsHidden(boolean value) {
 
         isHidden_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_hidden = 1637;</code>
+       * <code>bool is_hidden = 138;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsHidden() {
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         isHidden_ = false;
         onChanged();
         return this;
       }
 
-      private boolean unk1401_ ;
+      private int sceneId_ ;
       /**
-       * <code>bool unk_1401 = 1249;</code>
-       * @return The unk1401.
+       * <code>uint32 scene_id = 989;</code>
+       * @return The sceneId.
        */
       @java.lang.Override
-      public boolean getUnk1401() {
-        return unk1401_;
+      public int getSceneId() {
+        return sceneId_;
       }
       /**
-       * <code>bool unk_1401 = 1249;</code>
-       * @param value The unk1401 to set.
+       * <code>uint32 scene_id = 989;</code>
+       * @param value The sceneId to set.
        * @return This builder for chaining.
        */
-      public Builder setUnk1401(boolean value) {
+      public Builder setSceneId(int value) {
 
-        unk1401_ = value;
+        sceneId_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 scene_id = 989;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneId() {
+        bitField0_ = (bitField0_ & ~0x00010000);
+        sceneId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean nCPHHGEHOCC_ ;
+      /**
+       * <code>bool NCPHHGEHOCC = 1245;</code>
+       * @return The nCPHHGEHOCC.
+       */
+      @java.lang.Override
+      public boolean getNCPHHGEHOCC() {
+        return nCPHHGEHOCC_;
+      }
+      /**
+       * <code>bool NCPHHGEHOCC = 1245;</code>
+       * @param value The nCPHHGEHOCC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNCPHHGEHOCC(boolean value) {
+
+        nCPHHGEHOCC_ = value;
         bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool unk_1401 = 1249;</code>
+       * <code>bool NCPHHGEHOCC = 1245;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUnk1401() {
+      public Builder clearNCPHHGEHOCC() {
         bitField0_ = (bitField0_ & ~0x00020000);
-        unk1401_ = false;
+        nCPHHGEHOCC_ = false;
         onChanged();
         return this;
       }
@@ -2434,664 +2308,11 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
 
   }
 
-  public interface IceCreatureGadgetDetailOrBuilder extends
-      // @@protoc_insertion_point(interface_extends:IceCreatureGadgetDetail)
-      com.google.protobuf.MessageOrBuilder {
-
-    /**
-     * <code>bytes storage = 3;</code>
-     * @return The storage.
-     */
-    com.google.protobuf.ByteString getStorage();
-
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 13;</code>
-     * @return Whether the buildDetail field is set.
-     */
-    boolean hasBuildDetail();
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 13;</code>
-     * @return The buildDetail.
-     */
-    emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM getBuildDetail();
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 13;</code>
-     */
-    emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder getBuildDetailOrBuilder();
-  }
-  /**
-   * Protobuf type {@code IceCreatureGadgetDetail}
-   */
-  public static final class IceCreatureGadgetDetail extends
-      com.google.protobuf.GeneratedMessage implements
-      // @@protoc_insertion_point(message_implements:IceCreatureGadgetDetail)
-      IceCreatureGadgetDetailOrBuilder {
-  private static final long serialVersionUID = 0L;
-    static {
-      com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-        com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-        /* major= */ 4,
-        /* minor= */ 36,
-        /* patch= */ 2,
-        /* suffix= */ "",
-        "IceCreatureGadgetDetail");
-    }
-    // Use IceCreatureGadgetDetail.newBuilder() to construct.
-    private IceCreatureGadgetDetail(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
-      super(builder);
-    }
-    private IceCreatureGadgetDetail() {
-      storage_ = com.google.protobuf.ByteString.EMPTY;
-    }
-
-    public static final com.google.protobuf.Descriptors.Descriptor
-        getDescriptor() {
-      return emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.internal_static_IceCreatureGadgetDetail_descriptor;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
-      return emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.internal_static_IceCreatureGadgetDetail_descriptor;
-    }
-
-    @java.lang.Override
-    protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-        internalGetFieldAccessorTable() {
-      return emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.internal_static_IceCreatureGadgetDetail_fieldAccessorTable
-          .ensureFieldAccessorsInitialized(
-              emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.class, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.Builder.class);
-    }
-
-    private int bitField0_;
-    public static final int STORAGE_FIELD_NUMBER = 3;
-    private com.google.protobuf.ByteString storage_ = com.google.protobuf.ByteString.EMPTY;
-    /**
-     * <code>bytes storage = 3;</code>
-     * @return The storage.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString getStorage() {
-      return storage_;
-    }
-
-    public static final int BUILD_DETAIL_FIELD_NUMBER = 13;
-    private emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM buildDetail_;
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 13;</code>
-     * @return Whether the buildDetail field is set.
-     */
-    @java.lang.Override
-    public boolean hasBuildDetail() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 13;</code>
-     * @return The buildDetail.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM getBuildDetail() {
-      return buildDetail_ == null ? emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance() : buildDetail_;
-    }
-    /**
-     * <code>.BPAEPJHBOFM build_detail = 13;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder getBuildDetailOrBuilder() {
-      return buildDetail_ == null ? emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance() : buildDetail_;
-    }
-
-    private byte memoizedIsInitialized = -1;
-    @java.lang.Override
-    public final boolean isInitialized() {
-      byte isInitialized = memoizedIsInitialized;
-      if (isInitialized == 1) return true;
-      if (isInitialized == 0) return false;
-
-      memoizedIsInitialized = 1;
-      return true;
-    }
-
-    @java.lang.Override
-    public void writeTo(com.google.protobuf.CodedOutputStream output)
-                        throws java.io.IOException {
-      if (!storage_.isEmpty()) {
-        output.writeBytes(3, storage_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getBuildDetail());
-      }
-      getUnknownFields().writeTo(output);
-    }
-    private int computeSerializedSize_0() {
-      int size = 0;
-      if (!storage_.isEmpty()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(3, storage_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getBuildDetail());
-      }
-      return size;
-    }
-    @java.lang.Override
-    public int getSerializedSize() {
-      int size = memoizedSize;
-      if (size != -1) return size;
-
-      size = 0;
-      size += computeSerializedSize_0();
-      size += getUnknownFields().getSerializedSize();
-      memoizedSize = size;
-      return size;
-    }
-
-    @java.lang.Override
-    public boolean equals(final java.lang.Object obj) {
-      if (obj == this) {
-       return true;
-      }
-      if (!(obj instanceof emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail)) {
-        return super.equals(obj);
-      }
-      emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail other = (emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail) obj;
-
-      if (!getStorage()
-          .equals(other.getStorage())) return false;
-      if (hasBuildDetail() != other.hasBuildDetail()) return false;
-      if (hasBuildDetail()) {
-        if (!getBuildDetail()
-            .equals(other.getBuildDetail())) return false;
-      }
-      if (!getUnknownFields().equals(other.getUnknownFields())) return false;
-      return true;
-    }
-
-    @java.lang.Override
-    public int hashCode() {
-      if (memoizedHashCode != 0) {
-        return memoizedHashCode;
-      }
-      int hash = 41;
-      hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + STORAGE_FIELD_NUMBER;
-      hash = (53 * hash) + getStorage().hashCode();
-      if (hasBuildDetail()) {
-        hash = (37 * hash) + BUILD_DETAIL_FIELD_NUMBER;
-        hash = (53 * hash) + getBuildDetail().hashCode();
-      }
-      hash = (29 * hash) + getUnknownFields().hashCode();
-      memoizedHashCode = hash;
-      return hash;
-    }
-
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(
-        java.nio.ByteBuffer data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(
-        java.nio.ByteBuffer data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(
-        com.google.protobuf.ByteString data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(
-        com.google.protobuf.ByteString data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(byte[] data)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data);
-    }
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(
-        byte[] data,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws com.google.protobuf.InvalidProtocolBufferException {
-      return PARSER.parseFrom(data, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input);
-    }
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseDelimitedFrom(java.io.InputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseDelimitedWithIOException(PARSER, input);
-    }
-
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseDelimitedFrom(
-        java.io.InputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
-    }
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(
-        com.google.protobuf.CodedInputStream input)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input);
-    }
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail parseFrom(
-        com.google.protobuf.CodedInputStream input,
-        com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-        throws java.io.IOException {
-      return com.google.protobuf.GeneratedMessage
-          .parseWithIOException(PARSER, input, extensionRegistry);
-    }
-
-    @java.lang.Override
-    public Builder newBuilderForType() { return newBuilder(); }
-    public static Builder newBuilder() {
-      return DEFAULT_INSTANCE.toBuilder();
-    }
-    public static Builder newBuilder(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail prototype) {
-      return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
-    }
-    @java.lang.Override
-    public Builder toBuilder() {
-      return this == DEFAULT_INSTANCE
-          ? new Builder() : new Builder().mergeFrom(this);
-    }
-
-    @java.lang.Override
-    protected Builder newBuilderForType(
-        com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-      Builder builder = new Builder(parent);
-      return builder;
-    }
-    /**
-     * Protobuf type {@code IceCreatureGadgetDetail}
-     */
-    public static final class Builder extends
-        com.google.protobuf.GeneratedMessage.Builder<Builder> implements
-        // @@protoc_insertion_point(builder_implements:IceCreatureGadgetDetail)
-        emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetailOrBuilder {
-      public static final com.google.protobuf.Descriptors.Descriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.internal_static_IceCreatureGadgetDetail_descriptor;
-      }
-
-      @java.lang.Override
-      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
-          internalGetFieldAccessorTable() {
-        return emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.internal_static_IceCreatureGadgetDetail_fieldAccessorTable
-            .ensureFieldAccessorsInitialized(
-                emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.class, emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.Builder.class);
-      }
-
-      // Construct using emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.newBuilder()
-      private Builder() {
-        maybeForceBuilderInitialization();
-      }
-
-      private Builder(
-          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
-        super(parent);
-        maybeForceBuilderInitialization();
-      }
-      private void maybeForceBuilderInitialization() {
-        if (com.google.protobuf.GeneratedMessage
-                .alwaysUseFieldBuilders) {
-          internalGetBuildDetailFieldBuilder();
-        }
-      }
-      @java.lang.Override
-      public Builder clear() {
-        super.clear();
-        bitField0_ = 0;
-        storage_ = com.google.protobuf.ByteString.EMPTY;
-        buildDetail_ = null;
-        if (buildDetailBuilder_ != null) {
-          buildDetailBuilder_.dispose();
-          buildDetailBuilder_ = null;
-        }
-        return this;
-      }
-
-      @java.lang.Override
-      public com.google.protobuf.Descriptors.Descriptor
-          getDescriptorForType() {
-        return emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.internal_static_IceCreatureGadgetDetail_descriptor;
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail getDefaultInstanceForType() {
-        return emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.getDefaultInstance();
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail build() {
-        emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail result = buildPartial();
-        if (!result.isInitialized()) {
-          throw newUninitializedMessageException(result);
-        }
-        return result;
-      }
-
-      @java.lang.Override
-      public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail buildPartial() {
-        emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail result = new emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail(this);
-        if (bitField0_ != 0) { buildPartial0(result); }
-        onBuilt();
-        return result;
-      }
-
-      private void buildPartial0(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail result) {
-        int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.storage_ = storage_;
-        }
-        int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.buildDetail_ = buildDetailBuilder_ == null
-              ? buildDetail_
-              : buildDetailBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        result.bitField0_ |= to_bitField0_;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(com.google.protobuf.Message other) {
-        if (other instanceof emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail) {
-          return mergeFrom((emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail)other);
-        } else {
-          super.mergeFrom(other);
-          return this;
-        }
-      }
-
-      public Builder mergeFrom(emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail other) {
-        if (other == emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail.getDefaultInstance()) return this;
-        if (!other.getStorage().isEmpty()) {
-          setStorage(other.getStorage());
-        }
-        if (other.hasBuildDetail()) {
-          mergeBuildDetail(other.getBuildDetail());
-        }
-        this.mergeUnknownFields(other.getUnknownFields());
-        onChanged();
-        return this;
-      }
-
-      @java.lang.Override
-      public final boolean isInitialized() {
-        return true;
-      }
-
-      @java.lang.Override
-      public Builder mergeFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws java.io.IOException {
-        java.util.Objects.requireNonNull(extensionRegistry);
-        try {
-          boolean done = false;
-          while (!done) {
-            int tag = input.readTag();
-            switch (tag) {
-              case 0:
-                done = true;
-                break;
-              case 26: {
-                storage_ = input.readBytes();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 26
-              case 106: {
-                input.readMessage(
-                    internalGetBuildDetailFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 106
-              default: {
-                if (!super.parseUnknownField(input, extensionRegistry, tag)) {
-                  done = true; // was an endgroup tag
-                }
-                break;
-              } // default:
-            } // switch (tag)
-          } // while (!done)
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.unwrapIOException();
-        } finally {
-          onChanged();
-        } // finally
-        return this;
-      }
-      private int bitField0_;
-
-      private com.google.protobuf.ByteString storage_ = com.google.protobuf.ByteString.EMPTY;
-      /**
-       * <code>bytes storage = 3;</code>
-       * @return The storage.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString getStorage() {
-        return storage_;
-      }
-      /**
-       * <code>bytes storage = 3;</code>
-       * @param value The storage to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStorage(com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        storage_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bytes storage = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStorage() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        storage_ = getDefaultInstance().getStorage();
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM buildDetail_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder> buildDetailBuilder_;
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 13;</code>
-       * @return Whether the buildDetail field is set.
-       */
-      public boolean hasBuildDetail() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 13;</code>
-       * @return The buildDetail.
-       */
-      public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM getBuildDetail() {
-        if (buildDetailBuilder_ == null) {
-          return buildDetail_ == null ? emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance() : buildDetail_;
-        } else {
-          return buildDetailBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 13;</code>
-       */
-      public Builder setBuildDetail(emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM value) {
-        if (buildDetailBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          buildDetail_ = value;
-        } else {
-          buildDetailBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 13;</code>
-       */
-      public Builder setBuildDetail(
-          emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder builderForValue) {
-        if (buildDetailBuilder_ == null) {
-          buildDetail_ = builderForValue.build();
-        } else {
-          buildDetailBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 13;</code>
-       */
-      public Builder mergeBuildDetail(emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM value) {
-        if (buildDetailBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            buildDetail_ != null &&
-            buildDetail_ != emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance()) {
-            getBuildDetailBuilder().mergeFrom(value);
-          } else {
-            buildDetail_ = value;
-          }
-        } else {
-          buildDetailBuilder_.mergeFrom(value);
-        }
-        if (buildDetail_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 13;</code>
-       */
-      public Builder clearBuildDetail() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        buildDetail_ = null;
-        if (buildDetailBuilder_ != null) {
-          buildDetailBuilder_.dispose();
-          buildDetailBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 13;</code>
-       */
-      public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder getBuildDetailBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetBuildDetailFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 13;</code>
-       */
-      public emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder getBuildDetailOrBuilder() {
-        if (buildDetailBuilder_ != null) {
-          return buildDetailBuilder_.getMessageOrBuilder();
-        } else {
-          return buildDetail_ == null ?
-              emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.getDefaultInstance() : buildDetail_;
-        }
-      }
-      /**
-       * <code>.BPAEPJHBOFM build_detail = 13;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder> 
-          internalGetBuildDetailFieldBuilder() {
-        if (buildDetailBuilder_ == null) {
-          buildDetailBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFM.Builder, emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.BPAEPJHBOFMOrBuilder>(
-                  getBuildDetail(),
-                  getParentForChildren(),
-                  isClean());
-          buildDetail_ = null;
-        }
-        return buildDetailBuilder_;
-      }
-
-      // @@protoc_insertion_point(builder_scope:IceCreatureGadgetDetail)
-    }
-
-    // @@protoc_insertion_point(class_scope:IceCreatureGadgetDetail)
-    private static final emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail DEFAULT_INSTANCE;
-    static {
-      DEFAULT_INSTANCE = new emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail();
-    }
-
-    public static emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail getDefaultInstance() {
-      return DEFAULT_INSTANCE;
-    }
-
-    private static final com.google.protobuf.Parser<IceCreatureGadgetDetail>
-        PARSER = new com.google.protobuf.AbstractParser<IceCreatureGadgetDetail>() {
-      @java.lang.Override
-      public IceCreatureGadgetDetail parsePartialFrom(
-          com.google.protobuf.CodedInputStream input,
-          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
-          throws com.google.protobuf.InvalidProtocolBufferException {
-        Builder builder = newBuilder();
-        try {
-          builder.mergeFrom(input, extensionRegistry);
-        } catch (com.google.protobuf.InvalidProtocolBufferException e) {
-          throw e.setUnfinishedMessage(builder.buildPartial());
-        } catch (com.google.protobuf.UninitializedMessageException e) {
-          throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
-        } catch (java.io.IOException e) {
-          throw new com.google.protobuf.InvalidProtocolBufferException(e)
-              .setUnfinishedMessage(builder.buildPartial());
-        }
-        return builder.buildPartial();
-      }
-    };
-
-    public static com.google.protobuf.Parser<IceCreatureGadgetDetail> parser() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public com.google.protobuf.Parser<IceCreatureGadgetDetail> getParserForType() {
-      return PARSER;
-    }
-
-    @java.lang.Override
-    public emu.grasscutter.net.proto.IceCreatureGadgetInfoOuterClass.IceCreatureGadgetDetail getDefaultInstanceForType() {
-      return DEFAULT_INSTANCE;
-    }
-
-  }
-
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_IceCreatureGadgetInfo_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_IceCreatureGadgetInfo_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_IceCreatureGadgetDetail_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_IceCreatureGadgetDetail_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -3101,31 +2322,26 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033IceCreatureGadgetInfo.proto\032\021BPAEPJHBO" +
-      "FM.proto\032\024ProfilePicture.proto\032\014Vector.p" +
-      "roto\"\255\003\n\025IceCreatureGadgetInfo\022\017\n\007area_i" +
-      "d\030\004 \001(\r\022\023\n\013create_time\030\007 \001(\007\022\030\n\020creator_" +
-      "nickname\030\002 \001(\t\022\020\n\010like_num\030\005 \001(\r\022\021\n\tonli" +
-      "ne_id\030\r \001(\t\022\014\n\004guid\030\017 \001(\004\022\021\n\tgadget_id\030\014" +
-      " \001(\r\0220\n\027creator_profile_picture\030\013 \001(\0132\017." +
-      "ProfilePicture\022\r\n\005unk_9\030\n \001(\r\022\025\n\rxbox_ga" +
-      "mertag\030\016 \001(\t\022\021\n\tentity_id\030\t \001(\r\022\023\n\013creat" +
-      "or_uid\030\010 \001(\r\022\024\n\003pos\030\001 \001(\0132\007.Vector\022\024\n\014ma" +
-      "p_layer_id\030\006 \001(\r\022(\n\006detail\030\003 \001(\0132\030.IceCr" +
-      "eatureGadgetDetail\022\021\n\010scene_id\030\343\005 \001(\r\022\022\n" +
-      "\tis_hidden\030\345\014 \001(\010\022\021\n\010unk_1401\030\341\t \001(\010\"N\n\027" +
-      "IceCreatureGadgetDetail\022\017\n\007storage\030\003 \001(\014" +
-      "\022\"\n\014build_detail\030\r \001(\0132\014.BPAEPJHBOFM*\210\001\n" +
-      "\024IceCreatureLimitType\022 \n\034ICE_CREATURE_LI" +
-      "MIT_TYPE_NONE\020\000\022&\n\"ICE_CREATURE_LIMIT_TY" +
-      "PE_AREA_LIMIT\020\001\022&\n\"ICE_CREATURE_LIMIT_TY" +
-      "PE_COST_LIMIT\020\002B\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "\n\033IceCreatureGadgetInfo.proto\032\035IceCreatu" +
+      "reGadgetDetail.proto\032\024ProfilePicture.pro" +
+      "to\032\014Vector.proto\"\274\003\n\025IceCreatureGadgetIn" +
+      "fo\0220\n\027creator_profile_picture\030\001 \001(\0132\017.Pr" +
+      "ofilePicture\022\025\n\rxbox_gamertag\030\002 \001(\t\022\030\n\020c" +
+      "reator_nickname\030\003 \001(\t\022\024\n\003pos\030\004 \001(\0132\007.Vec" +
+      "tor\022\023\n\013creator_uid\030\005 \001(\r\022\014\n\004guid\030\006 \001(\004\022\017" +
+      "\n\007area_id\030\007 \001(\r\022\021\n\tonline_id\030\010 \001(\t\022\023\n\013cr" +
+      "eate_time\030\t \001(\007\022\021\n\tgadget_id\030\n \001(\r\022\024\n\014ma" +
+      "p_layer_id\030\013 \001(\r\022\020\n\010like_num\030\014 \001(\r\022\031\n\021_c" +
+      "reator_like_num\030\r \001(\r\022\021\n\tentity_id\030\016 \001(\r" +
+      "\022(\n\006detail\030\017 \001(\0132\030.IceCreatureGadgetDeta" +
+      "il\022\022\n\tis_hidden\030\212\001 \001(\010\022\021\n\010scene_id\030\335\007 \001(" +
+      "\r\022\024\n\013NCPHHGEHOCC\030\335\t \001(\010B\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ProfilePictureOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.VectorOuterClass.getDescriptor(),
         });
@@ -3134,15 +2350,9 @@ public final class IceCreatureGadgetInfoOuterClass extends com.google.protobuf.G
     internal_static_IceCreatureGadgetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IceCreatureGadgetInfo_descriptor,
-        new java.lang.String[] { "AreaId", "CreateTime", "CreatorNickname", "LikeNum", "OnlineId", "Guid", "GadgetId", "CreatorProfilePicture", "Unk9", "XboxGamertag", "EntityId", "CreatorUid", "Pos", "MapLayerId", "Detail", "SceneId", "IsHidden", "Unk1401", });
-    internal_static_IceCreatureGadgetDetail_descriptor =
-      getDescriptor().getMessageType(1);
-    internal_static_IceCreatureGadgetDetail_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_IceCreatureGadgetDetail_descriptor,
-        new java.lang.String[] { "Storage", "BuildDetail", });
+        new java.lang.String[] { "CreatorProfilePicture", "XboxGamertag", "CreatorNickname", "Pos", "CreatorUid", "Guid", "AreaId", "OnlineId", "CreateTime", "GadgetId", "MapLayerId", "LikeNum", "CreatorLikeNum", "EntityId", "Detail", "IsHidden", "SceneId", "NCPHHGEHOCC", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.BPAEPJHBOFMOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.IceCreatureGadgetDetailOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ProfilePictureOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

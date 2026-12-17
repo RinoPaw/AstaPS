@@ -37,6 +37,10 @@ public final class SetEquipBatchRspOuterClass extends com.google.protobuf.Genera
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 26735
+   * </pre>
+   *
    * Protobuf type {@code SetEquipBatchRsp}
    */
   public static final class SetEquipBatchRsp extends
@@ -251,6 +255,10 @@ public final class SetEquipBatchRspOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26735
+     * </pre>
+     *
      * Protobuf type {@code SetEquipBatchRsp}
      */
     public static final class Builder extends

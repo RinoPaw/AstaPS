@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+// CmdId: 5135
+message TakeResinCardDailyRewardRsp {
+  uint32 product_config_id = 3;
+  int32 retcode = 7;
+  repeated ItemParam item_vec = 13;
+}

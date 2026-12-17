@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BHGNOJDHNAC.proto";
+import "CKNNEFNPCKL.proto";
+import "CNGCDKOPKCC.proto";
+import "HKACGLEDKEL.proto";
+import "MLBJOILGCEH.proto";
+import "MLBMOPIAIGM.proto";
+import "NDNBOBLPJGO.proto";
+
+message LJDHBFNPBBK {
+  uint64 dungeon_guid = 1;
+  MLBMOPIAIGM ANALOFKCNAJ = 3;
+  repeated CNGCDKOPKCC MLCOGBEEKCG = 4;
+  BHGNOJDHNAC NMFPGKKFHLL = 5;
+  NDNBOBLPJGO HFFKPGJJCGH = 6;
+  HKACGLEDKEL HOJNLGIJGNL = 7;
+  bool MHFKKOLLEHG = 8;
+  MLBJOILGCEH NJEAEIAJHOK = 9;
+  CKNNEFNPCKL AFBBFAADIPI = 10;
+  uint32 battle_pass_id = 11;
+}

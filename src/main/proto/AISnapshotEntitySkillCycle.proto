@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AISnapshotEntitySkillCycle {
+  bool JOFPMFDMPPM = 1;
+  bool FIOLBFEIBKO = 3;
+  bool BHLCGLGPLHN = 9;
+  bool LCBAEMBEGME = 12;
+  uint32 skill_id = 14;
+}

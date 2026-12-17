@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalSuiteData.proto";
+
+message BeyondLocalArchiveSuiteCollection {
+  repeated BeyondLocalSuiteData suite_list = 1;
+}

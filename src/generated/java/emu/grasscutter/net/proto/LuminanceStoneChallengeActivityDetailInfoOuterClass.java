@@ -31,10 +31,10 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 best_score = 4;</code>
-     * @return The bestScore.
+     * <code>bool is_content_closed = 1;</code>
+     * @return The isContentClosed.
      */
-    int getBestScore();
+    boolean getIsContentClosed();
 
     /**
      * <code>uint32 current_stage_id = 2;</code>
@@ -43,16 +43,16 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
     int getCurrentStageId();
 
     /**
-     * <code>bool is_content_closed = 1;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
-
-    /**
      * <code>bool is_final_gallery_complete = 3;</code>
      * @return The isFinalGalleryComplete.
      */
     boolean getIsFinalGalleryComplete();
+
+    /**
+     * <code>uint32 best_score = 4;</code>
+     * @return The bestScore.
+     */
+    int getBestScore();
   }
   /**
    * Protobuf type {@code LuminanceStoneChallengeActivityDetailInfo}
@@ -96,15 +96,15 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
               emu.grasscutter.net.proto.LuminanceStoneChallengeActivityDetailInfoOuterClass.LuminanceStoneChallengeActivityDetailInfo.class, emu.grasscutter.net.proto.LuminanceStoneChallengeActivityDetailInfoOuterClass.LuminanceStoneChallengeActivityDetailInfo.Builder.class);
     }
 
-    public static final int BEST_SCORE_FIELD_NUMBER = 4;
-    private int bestScore_ = 0;
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 1;
+    private boolean isContentClosed_ = false;
     /**
-     * <code>uint32 best_score = 4;</code>
-     * @return The bestScore.
+     * <code>bool is_content_closed = 1;</code>
+     * @return The isContentClosed.
      */
     @java.lang.Override
-    public int getBestScore() {
-      return bestScore_;
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
     }
 
     public static final int CURRENT_STAGE_ID_FIELD_NUMBER = 2;
@@ -118,17 +118,6 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
       return currentStageId_;
     }
 
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 1;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 1;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
-    }
-
     public static final int IS_FINAL_GALLERY_COMPLETE_FIELD_NUMBER = 3;
     private boolean isFinalGalleryComplete_ = false;
     /**
@@ -138,6 +127,17 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
     @java.lang.Override
     public boolean getIsFinalGalleryComplete() {
       return isFinalGalleryComplete_;
+    }
+
+    public static final int BEST_SCORE_FIELD_NUMBER = 4;
+    private int bestScore_ = 0;
+    /**
+     * <code>uint32 best_score = 4;</code>
+     * @return The bestScore.
+     */
+    @java.lang.Override
+    public int getBestScore() {
+      return bestScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
       }
       emu.grasscutter.net.proto.LuminanceStoneChallengeActivityDetailInfoOuterClass.LuminanceStoneChallengeActivityDetailInfo other = (emu.grasscutter.net.proto.LuminanceStoneChallengeActivityDetailInfoOuterClass.LuminanceStoneChallengeActivityDetailInfo) obj;
 
-      if (getBestScore()
-          != other.getBestScore()) return false;
-      if (getCurrentStageId()
-          != other.getCurrentStageId()) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
+      if (getCurrentStageId()
+          != other.getCurrentStageId()) return false;
       if (getIsFinalGalleryComplete()
           != other.getIsFinalGalleryComplete()) return false;
+      if (getBestScore()
+          != other.getBestScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,16 +229,16 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getBestScore();
-      hash = (37 * hash) + CURRENT_STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCurrentStageId();
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
+      hash = (37 * hash) + CURRENT_STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentStageId();
       hash = (37 * hash) + IS_FINAL_GALLERY_COMPLETE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinalGalleryComplete());
+      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getBestScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,10 +370,10 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bestScore_ = 0;
-        currentStageId_ = 0;
         isContentClosed_ = false;
+        currentStageId_ = 0;
         isFinalGalleryComplete_ = false;
+        bestScore_ = 0;
         return this;
       }
 
@@ -408,16 +408,16 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
       private void buildPartial0(emu.grasscutter.net.proto.LuminanceStoneChallengeActivityDetailInfoOuterClass.LuminanceStoneChallengeActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bestScore_ = bestScore_;
+          result.isContentClosed_ = isContentClosed_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.currentStageId_ = currentStageId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          result.isFinalGalleryComplete_ = isFinalGalleryComplete_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isFinalGalleryComplete_ = isFinalGalleryComplete_;
+          result.bestScore_ = bestScore_;
         }
       }
 
@@ -433,17 +433,17 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LuminanceStoneChallengeActivityDetailInfoOuterClass.LuminanceStoneChallengeActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.LuminanceStoneChallengeActivityDetailInfoOuterClass.LuminanceStoneChallengeActivityDetailInfo.getDefaultInstance()) return this;
-        if (other.getBestScore() != 0) {
-          setBestScore(other.getBestScore());
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
         }
         if (other.getCurrentStageId() != 0) {
           setCurrentStageId(other.getCurrentStageId());
         }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
-        }
         if (other.getIsFinalGalleryComplete() != false) {
           setIsFinalGalleryComplete(other.getIsFinalGalleryComplete());
+        }
+        if (other.getBestScore() != 0) {
+          setBestScore(other.getBestScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -471,7 +471,7 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
                 break;
               case 8: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -481,12 +481,12 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
               } // case 16
               case 24: {
                 isFinalGalleryComplete_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -506,34 +506,34 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
       }
       private int bitField0_;
 
-      private int bestScore_ ;
+      private boolean isContentClosed_ ;
       /**
-       * <code>uint32 best_score = 4;</code>
-       * @return The bestScore.
+       * <code>bool is_content_closed = 1;</code>
+       * @return The isContentClosed.
        */
       @java.lang.Override
-      public int getBestScore() {
-        return bestScore_;
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
       }
       /**
-       * <code>uint32 best_score = 4;</code>
-       * @param value The bestScore to set.
+       * <code>bool is_content_closed = 1;</code>
+       * @param value The isContentClosed to set.
        * @return This builder for chaining.
        */
-      public Builder setBestScore(int value) {
+      public Builder setIsContentClosed(boolean value) {
 
-        bestScore_ = value;
+        isContentClosed_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 best_score = 4;</code>
+       * <code>bool is_content_closed = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBestScore() {
+      public Builder clearIsContentClosed() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        bestScore_ = 0;
+        isContentClosed_ = false;
         onChanged();
         return this;
       }
@@ -570,38 +570,6 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
         return this;
       }
 
-      private boolean isContentClosed_ ;
-      /**
-       * <code>bool is_content_closed = 1;</code>
-       * @return The isContentClosed.
-       */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
-      }
-      /**
-       * <code>bool is_content_closed = 1;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_content_closed = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isContentClosed_ = false;
-        onChanged();
-        return this;
-      }
-
       private boolean isFinalGalleryComplete_ ;
       /**
        * <code>bool is_final_gallery_complete = 3;</code>
@@ -619,7 +587,7 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
       public Builder setIsFinalGalleryComplete(boolean value) {
 
         isFinalGalleryComplete_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -628,8 +596,40 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
        * @return This builder for chaining.
        */
       public Builder clearIsFinalGalleryComplete() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         isFinalGalleryComplete_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int bestScore_ ;
+      /**
+       * <code>uint32 best_score = 4;</code>
+       * @return The bestScore.
+       */
+      @java.lang.Override
+      public int getBestScore() {
+        return bestScore_;
+      }
+      /**
+       * <code>uint32 best_score = 4;</code>
+       * @param value The bestScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBestScore(int value) {
+
+        bestScore_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 best_score = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBestScore() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        bestScore_ = 0;
         onChanged();
         return this;
       }
@@ -701,10 +701,10 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
     java.lang.String[] descriptorData = {
       "\n/LuminanceStoneChallengeActivityDetailI" +
       "nfo.proto\"\227\001\n)LuminanceStoneChallengeAct" +
-      "ivityDetailInfo\022\022\n\nbest_score\030\004 \001(\r\022\030\n\020c" +
-      "urrent_stage_id\030\002 \001(\r\022\031\n\021is_content_clos" +
-      "ed\030\001 \001(\010\022!\n\031is_final_gallery_complete\030\003 " +
-      "\001(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "ivityDetailInfo\022\031\n\021is_content_closed\030\001 \001" +
+      "(\010\022\030\n\020current_stage_id\030\002 \001(\r\022!\n\031is_final" +
+      "_gallery_complete\030\003 \001(\010\022\022\n\nbest_score\030\004 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -715,7 +715,7 @@ public final class LuminanceStoneChallengeActivityDetailInfoOuterClass extends c
     internal_static_LuminanceStoneChallengeActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LuminanceStoneChallengeActivityDetailInfo_descriptor,
-        new java.lang.String[] { "BestScore", "CurrentStageId", "IsContentClosed", "IsFinalGalleryComplete", });
+        new java.lang.String[] { "IsContentClosed", "CurrentStageId", "IsFinalGalleryComplete", "BestScore", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

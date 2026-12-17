@@ -31,51 +31,51 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+     * <code>.InvestigationMonster.LockState lock_state = 1;</code>
+     * @return The enum numeric value on the wire for lockState.
      */
-    java.util.List<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> 
-        getInvestigationMonsterDetailListList();
+    int getLockStateValue();
     /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+     * <code>.InvestigationMonster.LockState lock_state = 1;</code>
+     * @return The lockState.
      */
-    emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail getInvestigationMonsterDetailList(int index);
-    /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
-     */
-    int getInvestigationMonsterDetailListCount();
-    /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder> 
-        getInvestigationMonsterDetailListOrBuilderList();
-    /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
-     */
-    emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder getInvestigationMonsterDetailListOrBuilder(
-        int index);
+    emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState getLockState();
 
     /**
-     * <code>uint32 id = 15;</code>
+     * <code>uint32 id = 7;</code>
      * @return The id.
      */
     int getId();
 
     /**
-     * <code>uint32 city_id = 8;</code>
+     * <code>uint32 city_id = 12;</code>
      * @return The cityId.
      */
     int getCityId();
 
     /**
-     * <code>.InvestigationMonster.LockState lock_state = 9;</code>
-     * @return The enum numeric value on the wire for lockState.
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
      */
-    int getLockStateValue();
+    java.util.List<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> 
+        getInvestigationMonsterDetailListList();
     /**
-     * <code>.InvestigationMonster.LockState lock_state = 9;</code>
-     * @return The lockState.
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
      */
-    emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState getLockState();
+    emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail getInvestigationMonsterDetailList(int index);
+    /**
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
+     */
+    int getInvestigationMonsterDetailListCount();
+    /**
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder> 
+        getInvestigationMonsterDetailListOrBuilderList();
+    /**
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
+     */
+    emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder getInvestigationMonsterDetailListOrBuilder(
+        int index);
   }
   /**
    * Protobuf type {@code InvestigationMonster}
@@ -99,8 +99,8 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private InvestigationMonster() {
-      InvestigationMonsterDetailList_ = java.util.Collections.emptyList();
       lockState_ = 0;
+      InvestigationMonsterDetailList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -238,51 +238,28 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       // @@protoc_insertion_point(enum_scope:InvestigationMonster.LockState)
     }
 
-    public static final int _INVESTIGATION_MONSTER_DETAIL_LIST_FIELD_NUMBER = 1898;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> InvestigationMonsterDetailList_;
+    public static final int LOCK_STATE_FIELD_NUMBER = 1;
+    private int lockState_ = 0;
     /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+     * <code>.InvestigationMonster.LockState lock_state = 1;</code>
+     * @return The enum numeric value on the wire for lockState.
      */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> getInvestigationMonsterDetailListList() {
-      return InvestigationMonsterDetailList_;
+    @java.lang.Override public int getLockStateValue() {
+      return lockState_;
     }
     /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+     * <code>.InvestigationMonster.LockState lock_state = 1;</code>
+     * @return The lockState.
      */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder> 
-        getInvestigationMonsterDetailListOrBuilderList() {
-      return InvestigationMonsterDetailList_;
-    }
-    /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
-     */
-    @java.lang.Override
-    public int getInvestigationMonsterDetailListCount() {
-      return InvestigationMonsterDetailList_.size();
-    }
-    /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail getInvestigationMonsterDetailList(int index) {
-      return InvestigationMonsterDetailList_.get(index);
-    }
-    /**
-     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder getInvestigationMonsterDetailListOrBuilder(
-        int index) {
-      return InvestigationMonsterDetailList_.get(index);
+    @java.lang.Override public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState getLockState() {
+      emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState result = emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.forNumber(lockState_);
+      return result == null ? emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.UNRECOGNIZED : result;
     }
 
-    public static final int ID_FIELD_NUMBER = 15;
+    public static final int ID_FIELD_NUMBER = 7;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 15;</code>
+     * <code>uint32 id = 7;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -290,10 +267,10 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       return id_;
     }
 
-    public static final int CITY_ID_FIELD_NUMBER = 8;
+    public static final int CITY_ID_FIELD_NUMBER = 12;
     private int cityId_ = 0;
     /**
-     * <code>uint32 city_id = 8;</code>
+     * <code>uint32 city_id = 12;</code>
      * @return The cityId.
      */
     @java.lang.Override
@@ -301,22 +278,45 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       return cityId_;
     }
 
-    public static final int LOCK_STATE_FIELD_NUMBER = 9;
-    private int lockState_ = 0;
+    public static final int _INVESTIGATION_MONSTER_DETAIL_LIST_FIELD_NUMBER = 437;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> InvestigationMonsterDetailList_;
     /**
-     * <code>.InvestigationMonster.LockState lock_state = 9;</code>
-     * @return The enum numeric value on the wire for lockState.
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
      */
-    @java.lang.Override public int getLockStateValue() {
-      return lockState_;
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> getInvestigationMonsterDetailListList() {
+      return InvestigationMonsterDetailList_;
     }
     /**
-     * <code>.InvestigationMonster.LockState lock_state = 9;</code>
-     * @return The lockState.
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
      */
-    @java.lang.Override public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState getLockState() {
-      emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState result = emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.forNumber(lockState_);
-      return result == null ? emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.UNRECOGNIZED : result;
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder> 
+        getInvestigationMonsterDetailListOrBuilderList() {
+      return InvestigationMonsterDetailList_;
+    }
+    /**
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
+     */
+    @java.lang.Override
+    public int getInvestigationMonsterDetailListCount() {
+      return InvestigationMonsterDetailList_.size();
+    }
+    /**
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail getInvestigationMonsterDetailList(int index) {
+      return InvestigationMonsterDetailList_.get(index);
+    }
+    /**
+     * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder getInvestigationMonsterDetailListOrBuilder(
+        int index) {
+      return InvestigationMonsterDetailList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -333,33 +333,33 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (cityId_ != 0) {
-        output.writeUInt32(8, cityId_);
-      }
       if (lockState_ != emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.LockState_LOCK_NONE.getNumber()) {
-        output.writeEnum(9, lockState_);
+        output.writeEnum(1, lockState_);
       }
       if (id_ != 0) {
-        output.writeUInt32(15, id_);
+        output.writeUInt32(7, id_);
+      }
+      if (cityId_ != 0) {
+        output.writeUInt32(12, cityId_);
       }
       for (int i = 0; i < InvestigationMonsterDetailList_.size(); i++) {
-        output.writeMessage(1898, InvestigationMonsterDetailList_.get(i));
+        output.writeMessage(437, InvestigationMonsterDetailList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (cityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, cityId_);
-      }
       if (lockState_ != emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.LockState_LOCK_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, lockState_);
+          .computeEnumSize(1, lockState_);
       }
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, id_);
+          .computeUInt32Size(7, id_);
+      }
+      if (cityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, cityId_);
       }
 
           {
@@ -394,13 +394,13 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster other = (emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster) obj;
 
-      if (!getInvestigationMonsterDetailListList()
-          .equals(other.getInvestigationMonsterDetailListList())) return false;
+      if (lockState_ != other.lockState_) return false;
       if (getId()
           != other.getId()) return false;
       if (getCityId()
           != other.getCityId()) return false;
-      if (lockState_ != other.lockState_) return false;
+      if (!getInvestigationMonsterDetailListList()
+          .equals(other.getInvestigationMonsterDetailListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -412,16 +412,16 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getInvestigationMonsterDetailListCount() > 0) {
-        hash = (37 * hash) + _INVESTIGATION_MONSTER_DETAIL_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getInvestigationMonsterDetailListList().hashCode();
-      }
+      hash = (37 * hash) + LOCK_STATE_FIELD_NUMBER;
+      hash = (53 * hash) + lockState_;
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + getId();
       hash = (37 * hash) + CITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCityId();
-      hash = (37 * hash) + LOCK_STATE_FIELD_NUMBER;
-      hash = (53 * hash) + lockState_;
+      if (getInvestigationMonsterDetailListCount() > 0) {
+        hash = (37 * hash) + _INVESTIGATION_MONSTER_DETAIL_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getInvestigationMonsterDetailListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -553,16 +553,16 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        lockState_ = 0;
+        id_ = 0;
+        cityId_ = 0;
         if (InvestigationMonsterDetailListBuilder_ == null) {
           InvestigationMonsterDetailList_ = java.util.Collections.emptyList();
         } else {
           InvestigationMonsterDetailList_ = null;
           InvestigationMonsterDetailListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0;
-        cityId_ = 0;
-        lockState_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000008);
         return this;
       }
 
@@ -597,9 +597,9 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster result) {
         if (InvestigationMonsterDetailListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             InvestigationMonsterDetailList_ = java.util.Collections.unmodifiableList(InvestigationMonsterDetailList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.InvestigationMonsterDetailList_ = InvestigationMonsterDetailList_;
         } else {
@@ -609,14 +609,14 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
 
       private void buildPartial0(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.lockState_ = lockState_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.cityId_ = cityId_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.lockState_ = lockState_;
         }
       }
 
@@ -632,11 +632,20 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster other) {
         if (other == emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.getDefaultInstance()) return this;
+        if (other.lockState_ != 0) {
+          setLockStateValue(other.getLockStateValue());
+        }
+        if (other.getId() != 0) {
+          setId(other.getId());
+        }
+        if (other.getCityId() != 0) {
+          setCityId(other.getCityId());
+        }
         if (InvestigationMonsterDetailListBuilder_ == null) {
           if (!other.InvestigationMonsterDetailList_.isEmpty()) {
             if (InvestigationMonsterDetailList_.isEmpty()) {
               InvestigationMonsterDetailList_ = other.InvestigationMonsterDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureInvestigationMonsterDetailListIsMutable();
               InvestigationMonsterDetailList_.addAll(other.InvestigationMonsterDetailList_);
@@ -649,7 +658,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
               InvestigationMonsterDetailListBuilder_.dispose();
               InvestigationMonsterDetailListBuilder_ = null;
               InvestigationMonsterDetailList_ = other.InvestigationMonsterDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000008);
               InvestigationMonsterDetailListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetInvestigationMonsterDetailListFieldBuilder() : null;
@@ -657,15 +666,6 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
               InvestigationMonsterDetailListBuilder_.addAllMessages(other.InvestigationMonsterDetailList_);
             }
           }
-        }
-        if (other.getId() != 0) {
-          setId(other.getId());
-        }
-        if (other.getCityId() != 0) {
-          setCityId(other.getCityId());
-        }
-        if (other.lockState_ != 0) {
-          setLockStateValue(other.getLockStateValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -691,22 +691,22 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 64: {
-                cityId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 64
-              case 72: {
+              case 8: {
                 lockState_ = input.readEnum();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 120: {
+              } // case 8
+              case 56: {
                 id_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
-              case 15186: {
+              } // case 56
+              case 96: {
+                cityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              case 3498: {
                 emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail m =
                     input.readMessage(
                         emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.parser(),
@@ -718,7 +718,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
                   InvestigationMonsterDetailListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 15186
+              } // case 3498
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -736,12 +736,128 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
+      private int lockState_ = 0;
+      /**
+       * <code>.InvestigationMonster.LockState lock_state = 1;</code>
+       * @return The enum numeric value on the wire for lockState.
+       */
+      @java.lang.Override public int getLockStateValue() {
+        return lockState_;
+      }
+      /**
+       * <code>.InvestigationMonster.LockState lock_state = 1;</code>
+       * @param value The enum numeric value on the wire for lockState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLockStateValue(int value) {
+        lockState_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.InvestigationMonster.LockState lock_state = 1;</code>
+       * @return The lockState.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState getLockState() {
+        emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState result = emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.forNumber(lockState_);
+        return result == null ? emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.InvestigationMonster.LockState lock_state = 1;</code>
+       * @param value The lockState to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setLockState(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        lockState_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.InvestigationMonster.LockState lock_state = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLockState() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        lockState_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int id_ ;
+      /**
+       * <code>uint32 id = 7;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
+      }
+      /**
+       * <code>uint32 id = 7;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int cityId_ ;
+      /**
+       * <code>uint32 city_id = 12;</code>
+       * @return The cityId.
+       */
+      @java.lang.Override
+      public int getCityId() {
+        return cityId_;
+      }
+      /**
+       * <code>uint32 city_id = 12;</code>
+       * @param value The cityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityId(int value) {
+
+        cityId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 city_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCityId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        cityId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> InvestigationMonsterDetailList_ =
         java.util.Collections.emptyList();
       private void ensureInvestigationMonsterDetailListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           InvestigationMonsterDetailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail>(InvestigationMonsterDetailList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -749,7 +865,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
           emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail, emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.Builder, emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder> InvestigationMonsterDetailListBuilder_;
 
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> getInvestigationMonsterDetailListList() {
         if (InvestigationMonsterDetailListBuilder_ == null) {
@@ -759,7 +875,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public int getInvestigationMonsterDetailListCount() {
         if (InvestigationMonsterDetailListBuilder_ == null) {
@@ -769,7 +885,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail getInvestigationMonsterDetailList(int index) {
         if (InvestigationMonsterDetailListBuilder_ == null) {
@@ -779,7 +895,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public Builder setInvestigationMonsterDetailList(
           int index, emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail value) {
@@ -794,7 +910,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public Builder setInvestigationMonsterDetailList(
           int index, emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.Builder builderForValue) {
@@ -808,7 +924,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public Builder addInvestigationMonsterDetailList(emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail value) {
         if (InvestigationMonsterDetailListBuilder_ == null) {
@@ -822,7 +938,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public Builder addInvestigationMonsterDetailList(
           int index, emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail value) {
@@ -837,7 +953,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public Builder addInvestigationMonsterDetailList(
           emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.Builder builderForValue) {
@@ -851,7 +967,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public Builder addInvestigationMonsterDetailList(
           int index, emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.Builder builderForValue) {
@@ -865,7 +981,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public Builder addAllInvestigationMonsterDetailList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail> values) {
@@ -880,12 +996,12 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public Builder clearInvestigationMonsterDetailList() {
         if (InvestigationMonsterDetailListBuilder_ == null) {
           InvestigationMonsterDetailList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           InvestigationMonsterDetailListBuilder_.clear();
@@ -893,7 +1009,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public Builder removeInvestigationMonsterDetailList(int index) {
         if (InvestigationMonsterDetailListBuilder_ == null) {
@@ -906,14 +1022,14 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.Builder getInvestigationMonsterDetailListBuilder(
           int index) {
         return internalGetInvestigationMonsterDetailListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder getInvestigationMonsterDetailListOrBuilder(
           int index) {
@@ -923,7 +1039,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder> 
            getInvestigationMonsterDetailListOrBuilderList() {
@@ -934,14 +1050,14 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.Builder addInvestigationMonsterDetailListBuilder() {
         return internalGetInvestigationMonsterDetailListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.getDefaultInstance());
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.Builder addInvestigationMonsterDetailListBuilder(
           int index) {
@@ -949,7 +1065,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
             index, emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.getDefaultInstance());
       }
       /**
-       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 1898;</code>
+       * <code>repeated ._InvestigationMonsterDetail _investigation_monster_detail_list = 437;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.Builder> 
            getInvestigationMonsterDetailListBuilderList() {
@@ -962,128 +1078,12 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
           InvestigationMonsterDetailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail, emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetail.Builder, emu.grasscutter.net.proto.InvestigationMonsterDetail._InvestigationMonsterDetailOrBuilder>(
                   InvestigationMonsterDetailList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           InvestigationMonsterDetailList_ = null;
         }
         return InvestigationMonsterDetailListBuilder_;
-      }
-
-      private int id_ ;
-      /**
-       * <code>uint32 id = 15;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <code>uint32 id = 15;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 id = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        id_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int cityId_ ;
-      /**
-       * <code>uint32 city_id = 8;</code>
-       * @return The cityId.
-       */
-      @java.lang.Override
-      public int getCityId() {
-        return cityId_;
-      }
-      /**
-       * <code>uint32 city_id = 8;</code>
-       * @param value The cityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCityId(int value) {
-
-        cityId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 city_id = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCityId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        cityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int lockState_ = 0;
-      /**
-       * <code>.InvestigationMonster.LockState lock_state = 9;</code>
-       * @return The enum numeric value on the wire for lockState.
-       */
-      @java.lang.Override public int getLockStateValue() {
-        return lockState_;
-      }
-      /**
-       * <code>.InvestigationMonster.LockState lock_state = 9;</code>
-       * @param value The enum numeric value on the wire for lockState to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLockStateValue(int value) {
-        lockState_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.InvestigationMonster.LockState lock_state = 9;</code>
-       * @return The lockState.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState getLockState() {
-        emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState result = emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.forNumber(lockState_);
-        return result == null ? emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.InvestigationMonster.LockState lock_state = 9;</code>
-       * @param value The lockState to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setLockState(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.LockState value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000008;
-        lockState_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.InvestigationMonster.LockState lock_state = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLockState() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        lockState_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:InvestigationMonster)
@@ -1153,11 +1153,11 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032InvestigationMonster.proto\032!_Investiga" +
       "tionMonsterDetail.proto\"\363\001\n\024Investigatio" +
-      "nMonster\022I\n\"_investigation_monster_detai" +
-      "l_list\030\352\016 \003(\0132\034._InvestigationMonsterDet" +
-      "ail\022\n\n\002id\030\017 \001(\r\022\017\n\007city_id\030\010 \001(\r\0223\n\nlock" +
-      "_state\030\t \001(\0162\037.InvestigationMonster.Lock" +
-      "State\">\n\tLockState\022\027\n\023LockState_LOCK_NON" +
+      "nMonster\0223\n\nlock_state\030\001 \001(\0162\037.Investiga" +
+      "tionMonster.LockState\022\n\n\002id\030\007 \001(\r\022\017\n\007cit" +
+      "y_id\030\014 \001(\r\022I\n\"_investigation_monster_det" +
+      "ail_list\030\265\003 \003(\0132\034._InvestigationMonsterD" +
+      "etail\">\n\tLockState\022\027\n\023LockState_LOCK_NON" +
       "E\020\000\022\030\n\024LockState_LOCK_QUEST\020\001B\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
@@ -1171,7 +1171,7 @@ public final class InvestigationMonsterOuterClass extends com.google.protobuf.Ge
     internal_static_InvestigationMonster_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_InvestigationMonster_descriptor,
-        new java.lang.String[] { "InvestigationMonsterDetailList", "Id", "CityId", "LockState", });
+        new java.lang.String[] { "LockState", "Id", "CityId", "InvestigationMonsterDetailList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.InvestigationMonsterDetail.getDescriptor();
   }

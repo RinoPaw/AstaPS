@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_SceneGalleryFungusFighterV2InfoOuterClass";
+
+import "DNDIAGGDJKE.proto";
+
+message _SceneGalleryFungusFighterV2Info {
+  uint32 OMBLCCBLMJP = 1;
+  uint32 EDPIJMHOJPO = 2;
+  repeated DNDIAGGDJKE KGFEPBOEOFF = 3;
+  float NOFGGHELNLH = 4;
+  uint64 NMFIIILPEIN = 5;
+  string transaction = 6;
+}

@@ -333,18 +333,18 @@ final class RegionVersionConfigLoader {
                 builder.setNextResVersionConfig(nextResVersionConfig.toProto());
             }
             setString(gameBiz, builder::setGameBiz);
-            // gateserver_ipv6_ip is field 37 in 7.1 as in 7.0, still unnamed there.
-            setString(gateserverIpv6Ip, builder::setPNMHGJPJPPF);
-            setString(lmipnfimjna, builder::setLMIPNFIMJNA);
-            setString(pepknnpodeb, builder::setPEPKNNPODEB);
-            setString(gplmekcgbil, builder::setGPLMEKCGBIL);
-            setString(bhhdfkbghil, builder::setBHHDFKBGHIL);
-            setString(knpiodmjiid, builder::setKNPIODMJIID);
-            setString(gefkkphepje, builder::setGEFKKPHEPJE);
-            setString(nkejhlnpodc, builder::setNKEJHLNPODC);
-            setString(gehccafmaml, builder::setGEHCCAFMAML);
-            setString(kjnknehjmda, builder::setKJNKNEHJMDA);
-            setString(ijjpbbcjfkn, builder::setIJJPBBCJFKN);
+            // Keep the legacy configuration keys for existing deployments.
+            setString(gateserverIpv6Ip, builder::setGateserverIpv6Ip);
+            setString(lmipnfimjna, builder::setBeyondDownloadUrl);
+            setString(pepknnpodeb, builder::setBeyondFileserverUrl);
+            setString(gplmekcgbil, builder::setBeyondProfilePictureUrl);
+            setString(bhhdfkbghil, builder::setBeyondClientFrontUrl);
+            setString(knpiodmjiid, builder::setBeyondClientBackUrl);
+            setString(gefkkphepje, builder::setBeyondClientStaticUrl);
+            setString(nkejhlnpodc, builder::setBeyondClientFeedbackUrl);
+            setString(gehccafmaml, builder::setBeyondClientCreatorFeedbackUrl);
+            setString(kjnknehjmda, builder::setBeyondCommunityUrl);
+            setString(ijjpbbcjfkn, builder::setBeyondVersionHighlightUrl);
             return builder.build();
         }
 

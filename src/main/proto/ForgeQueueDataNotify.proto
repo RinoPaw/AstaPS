@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ForgeQueueData.proto";
 
+// CmdId: 4675
 message ForgeQueueDataNotify {
-  repeated uint32 removed_forge_queue_list = 14;
-  map<uint32, ForgeQueueData> forge_queue_map = 3;
+  map<uint32, ForgeQueueData> forge_queue_map = 4;
+  repeated uint32 removed_forge_queue_list = 6;
 }

@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BHNCLBCKACN.proto";
+import "BeyondCustomSkillBehaviorConfig.proto";
+import "EHKDGIANKHK.proto";
+import "JMCAIIBMAPP.proto";
+import "KFNFCADBAAD.proto";
+import "KKOKGGFENKH.proto";
+import "LGMPPIAEGHO.proto";
+import "NCKFBEBJEEG.proto";
+import "OEGALLLEBKC.proto";
+import "PECNINKIDIC.proto";
+
+message JJMPCNALDBK {
+  repeated EHKDGIANKHK LPCDCDHDDAI = 1;
+  repeated BeyondCustomSkillBehaviorConfig BBELGFAMCOH = 2;
+  bool PJJMLNBKBNC = 3;
+  OEGALLLEBKC EFJOALHGDCN = 4;
+  JMCAIIBMAPP FFHMDMLOKLF = 5;
+  PECNINKIDIC IEDLOLOKIFI = 6;
+  KFNFCADBAAD LLIKKBNHMGD = 7;
+  KKOKGGFENKH FOJIAHLNEKJ = 8;
+  LGMPPIAEGHO FPJPPHGCMBB = 9;
+  NCKFBEBJEEG OPAHFBBOHEI = 10;
+  BHNCLBCKACN MLDAPNJIEBN = 11;
+}

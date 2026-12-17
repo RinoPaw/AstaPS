@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondContentModerationCategory {
+  BeyondContentModerationCategory_UNSPECIFIED = 0;
+  BeyondContentModerationCategory_AD = 1;
+  BeyondContentModerationCategory_SENSITIVE = 2;
+  BeyondContentModerationCategory_VIOLENT_PORN = 3;
+  BeyondContentModerationCategory_FEUDAL_SUPERSTITION = 4;
+  BeyondContentModerationCategory_INFRINGEMENT = 5;
+  BeyondContentModerationCategory_MINORS = 6;
+  BeyondContentModerationCategory_HARASSMENT = 7;
+  BeyondContentModerationCategory_INCITING = 8;
+}

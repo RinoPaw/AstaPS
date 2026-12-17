@@ -10,13 +10,13 @@ import emu.grasscutter.net.proto.ResinCostTypeOuterClass.ResinCostType;
 import java.util.HexFormat;
 import org.junit.jupiter.api.Test;
 
-/** Verified 7.2 GadgetInteractReq field 1 normal-resin claim multiplier and blossom opcodes (#174). */
+/** Verified 7.3 GadgetInteractReq field 1 normal-resin claim multiplier and blossom opcodes (#174). */
 final class BlossomClaimProtocolTest {
     @Test
     void fieldOneSelectsSingleOrDoubleNormalResinClaimsForBlossomsAndDomains() throws Exception {
-        // Wire bytes: field 1 = 2 (08 02), op_type = FINISH (28 00), resin_cost_type = NORMAL (30 01),
+        // resin_cost_count (4) = 2, op_type (15) = FINISH, resin_cost_type (13) = NORMAL,
         // gadget_entity_id = 5 (58 05).
-        var req = GadgetInteractReq.parseFrom(HexFormat.of().parseHex("0802280030015805"));
+        var req = GadgetInteractReq.parseFrom(HexFormat.of().parseHex("2002780068015805"));
         assertTrue(BlossomManager.isClaimFinish(req));
         assertEquals(2, BlossomManager.normalClaimCount(req));
         assertEquals(
@@ -26,7 +26,7 @@ final class BlossomClaimProtocolTest {
     }
 
     @Test
-    void absentFieldOneDefaultsToSingleClaimAndTripleModesStayThreeRolls() {
+    void absentCostCountDefaultsToSingleClaimAndTripleModesStayThreeRolls() {
         var req =
                 GadgetInteractReq.newBuilder()
                         .setGadgetEntityId(5)
@@ -49,7 +49,7 @@ final class BlossomClaimProtocolTest {
     }
 
     @Test
-    void worldOwnerBlossomBriefInfoNotifyUsesVerifiedSevenTwoOpcode() {
-        assertEquals(20409, PacketOpcodes.WorldOwnerBlossomBriefInfoNotify);
+    void worldOwnerBlossomBriefInfoNotifyUsesVerifiedSevenThreeOpcode() {
+        assertEquals(1886, PacketOpcodes.WorldOwnerBlossomBriefInfoNotify);
     }
 }

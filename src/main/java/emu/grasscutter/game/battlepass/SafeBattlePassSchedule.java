@@ -7,12 +7,27 @@ import emu.grasscutter.net.proto.BattlePassScheduleOuterClass.BattlePassSchedule
 import emu.grasscutter.net.proto.BattlePassUnlockStatusOuterClass.BattlePassUnlockStatus;
 import emu.grasscutter.utils.GameDay;
 import java.time.Instant;
+import java.time.OffsetDateTime;
 
 /** Builds the compatibility schedule with generated protobuf classes only. */
 public final class SafeBattlePassSchedule {
-    public static final int SCHEDULE_ID = 6700;
-    public static final int BEGIN_TIME = 1785528000;
-    public static final int END_TIME = 1795982399;
+    public static final int SCHEDULE_ID = 7300;
+
+    // The 7.3 schedule has six 7-day cycles. Its Excel dates are 1998 placeholders.
+    // Align the local display window to the Shanghai reset in release week. This does
+    // not reset saved progress or grant a second set of rewards when the window rolls.
+    private static final long FIRST_WEEK =
+            OffsetDateTime.parse("2026-12-14T04:00:00+08:00").toEpochSecond();
+    private static final long WEEK = 7L * 24 * 3600;
+    private static final long PERIOD = 6 * WEEK;
+
+    record Window(int begin, int end, int cycle) {}
+
+    static Window window(long now) {
+        long elapsed = Math.floorMod(now - FIRST_WEEK, PERIOD);
+        long begin = now - elapsed;
+        return new Window((int) begin, (int) (begin + PERIOD - 1), (int) (elapsed / WEEK) + 1);
+    }
 
     private SafeBattlePassSchedule() {}
 
@@ -33,9 +48,9 @@ public final class SafeBattlePassSchedule {
                                         battlePassManager.getPlayer()))
                         : 1;
 
-        long activeTime = Math.clamp(now, BEGIN_TIME, END_TIME);
-        int cycleStart = (int) Math.max(BEGIN_TIME, GameDay.weeklyResetTime(activeTime));
-        int cycleEnd = (int) Math.min(END_TIME, GameDay.nextWeeklyResetTime(activeTime) - 1);
+        var window = window(now);
+        int cycleStart = (int) GameDay.weeklyResetTime(now);
+        int cycleEnd = (int) (GameDay.nextWeeklyResetTime(now) - 1);
 
         BattlePassProduct product =
                 BattlePassProduct.newBuilder()
@@ -55,15 +70,15 @@ public final class SafeBattlePassSchedule {
                                                 .BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_PAID
                                         : BattlePassUnlockStatus
                                                 .BattlePassUnlockStatus_BATTLE_PASS_UNLOCK_FREE)
-                        .setEndTime(END_TIME)
+                        .setEndTime(window.end())
                         .setCurCycle(
                                 BattlePassCycle.newBuilder()
                                         .setBeginTime(cycleStart)
                                         .setEndTime(cycleEnd)
-                                        .setCycleIdx(1)
+                                        .setCycleIdx(window.cycle())
                                         .build())
                         .setScheduleId(SCHEDULE_ID)
-                        .setBeginTime(BEGIN_TIME)
+                        .setBeginTime(window.begin())
                         .setLevel(level)
                         .setPaidPlatformFlags(paid ? 3 : 0)
                         .setCurCyclePoints(cyclePoints)
@@ -73,8 +88,8 @@ public final class SafeBattlePassSchedule {
             builder.addRewardPlanOptionList(
                     _BattlePassRewardPlanOption.newBuilder()
                             .setBattlePassPlan(plan)
-                            .setFBHFDJJIDBD(i)
-                            .setENGHPDCKACD(false)
+                            .setTierId(i)
+                            .setIsPlanLocked(false)
                             .build());
         }
 

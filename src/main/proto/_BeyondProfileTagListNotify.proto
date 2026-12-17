@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondProfileTag.proto";
+
+// CmdId: 29553
+message _BeyondProfileTagListNotify {
+  repeated _BeyondProfileTag _profile_tag_list = 2;
+  repeated uint32 tag_list = 9;
+}

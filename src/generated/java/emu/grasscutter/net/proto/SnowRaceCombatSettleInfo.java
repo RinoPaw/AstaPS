@@ -31,28 +31,28 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 4;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>uint32 difficulty = 7;</code>
+     * <code>uint32 difficulty = 8;</code>
      * @return The difficulty.
      */
     int getDifficulty();
 
     /**
-     * <code>uint32 use_time = 3;</code>
-     * @return The useTime.
+     * <code>uint32 score = 9;</code>
+     * @return The score.
      */
-    int getUseTime();
+    int getScore();
 
     /**
-     * <code>uint32 level_id = 11;</code>
+     * <code>uint32 level_id = 10;</code>
      * @return The levelId.
      */
     int getLevelId();
+
+    /**
+     * <code>uint32 use_time = 12;</code>
+     * @return The useTime.
+     */
+    int getUseTime();
 
     /**
      * <code>bool is_new_record = 14;</code>
@@ -102,21 +102,10 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.SnowRaceCombatSettleInfo._SnowRaceCombatSettleInfo.class, emu.grasscutter.net.proto.SnowRaceCombatSettleInfo._SnowRaceCombatSettleInfo.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 4;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 4;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int DIFFICULTY_FIELD_NUMBER = 7;
+    public static final int DIFFICULTY_FIELD_NUMBER = 8;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 7;</code>
+     * <code>uint32 difficulty = 8;</code>
      * @return The difficulty.
      */
     @java.lang.Override
@@ -124,26 +113,37 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
       return difficulty_;
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 3;
-    private int useTime_ = 0;
+    public static final int SCORE_FIELD_NUMBER = 9;
+    private int score_ = 0;
     /**
-     * <code>uint32 use_time = 3;</code>
-     * @return The useTime.
+     * <code>uint32 score = 9;</code>
+     * @return The score.
      */
     @java.lang.Override
-    public int getUseTime() {
-      return useTime_;
+    public int getScore() {
+      return score_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 11;
+    public static final int LEVEL_ID_FIELD_NUMBER = 10;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 11;</code>
+     * <code>uint32 level_id = 10;</code>
      * @return The levelId.
      */
     @java.lang.Override
     public int getLevelId() {
       return levelId_;
+    }
+
+    public static final int USE_TIME_FIELD_NUMBER = 12;
+    private int useTime_ = 0;
+    /**
+     * <code>uint32 use_time = 12;</code>
+     * @return The useTime.
+     */
+    @java.lang.Override
+    public int getUseTime() {
+      return useTime_;
     }
 
     public static final int IS_NEW_RECORD_FIELD_NUMBER = 14;
@@ -171,17 +171,17 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (useTime_ != 0) {
-        output.writeUInt32(3, useTime_);
+      if (difficulty_ != 0) {
+        output.writeUInt32(8, difficulty_);
       }
       if (score_ != 0) {
-        output.writeUInt32(4, score_);
-      }
-      if (difficulty_ != 0) {
-        output.writeUInt32(7, difficulty_);
+        output.writeUInt32(9, score_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(11, levelId_);
+        output.writeUInt32(10, levelId_);
+      }
+      if (useTime_ != 0) {
+        output.writeUInt32(12, useTime_);
       }
       if (isNewRecord_ != false) {
         output.writeBool(14, isNewRecord_);
@@ -190,21 +190,21 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (useTime_ != 0) {
+      if (difficulty_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, useTime_);
+          .computeUInt32Size(8, difficulty_);
       }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, score_);
-      }
-      if (difficulty_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, difficulty_);
+          .computeUInt32Size(9, score_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, levelId_);
+          .computeUInt32Size(10, levelId_);
+      }
+      if (useTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, useTime_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -234,14 +234,14 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.SnowRaceCombatSettleInfo._SnowRaceCombatSettleInfo other = (emu.grasscutter.net.proto.SnowRaceCombatSettleInfo._SnowRaceCombatSettleInfo) obj;
 
-      if (getScore()
-          != other.getScore()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
-      if (getUseTime()
-          != other.getUseTime()) return false;
+      if (getScore()
+          != other.getScore()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getUseTime()
+          != other.getUseTime()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -255,14 +255,14 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
-      hash = (37 * hash) + USE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getUseTime();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + USE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getUseTime();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
@@ -397,10 +397,10 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        score_ = 0;
         difficulty_ = 0;
-        useTime_ = 0;
+        score_ = 0;
         levelId_ = 0;
+        useTime_ = 0;
         isNewRecord_ = false;
         return this;
       }
@@ -436,16 +436,16 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.SnowRaceCombatSettleInfo._SnowRaceCombatSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.score_ = score_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.difficulty_ = difficulty_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.score_ = score_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.useTime_ = useTime_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.levelId_ = levelId_;
+          result.useTime_ = useTime_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.isNewRecord_ = isNewRecord_;
@@ -464,17 +464,17 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SnowRaceCombatSettleInfo._SnowRaceCombatSettleInfo other) {
         if (other == emu.grasscutter.net.proto.SnowRaceCombatSettleInfo._SnowRaceCombatSettleInfo.getDefaultInstance()) return this;
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
-        }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
         }
-        if (other.getUseTime() != 0) {
-          setUseTime(other.getUseTime());
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
         }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
+        }
+        if (other.getUseTime() != 0) {
+          setUseTime(other.getUseTime());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
@@ -503,26 +503,26 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 24: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 32: {
-                score_ = input.readUInt32();
+              case 64: {
+                difficulty_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 56: {
-                difficulty_ = input.readUInt32();
+              } // case 64
+              case 72: {
+                score_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
-              case 88: {
+              } // case 72
+              case 80: {
                 levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 80
+              case 96: {
+                useTime_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 88
+              } // case 96
               case 112: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000010;
@@ -545,41 +545,9 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private int score_ ;
-      /**
-       * <code>uint32 score = 4;</code>
-       * @return The score.
-       */
-      @java.lang.Override
-      public int getScore() {
-        return score_;
-      }
-      /**
-       * <code>uint32 score = 4;</code>
-       * @param value The score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScore(int value) {
-
-        score_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 score = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        score_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 7;</code>
+       * <code>uint32 difficulty = 8;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -587,63 +555,63 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 7;</code>
+       * <code>uint32 difficulty = 8;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
       public Builder setDifficulty(int value) {
 
         difficulty_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 difficulty = 7;</code>
+       * <code>uint32 difficulty = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         difficulty_ = 0;
         onChanged();
         return this;
       }
 
-      private int useTime_ ;
+      private int score_ ;
       /**
-       * <code>uint32 use_time = 3;</code>
-       * @return The useTime.
+       * <code>uint32 score = 9;</code>
+       * @return The score.
        */
       @java.lang.Override
-      public int getUseTime() {
-        return useTime_;
+      public int getScore() {
+        return score_;
       }
       /**
-       * <code>uint32 use_time = 3;</code>
-       * @param value The useTime to set.
+       * <code>uint32 score = 9;</code>
+       * @param value The score to set.
        * @return This builder for chaining.
        */
-      public Builder setUseTime(int value) {
+      public Builder setScore(int value) {
 
-        useTime_ = value;
-        bitField0_ |= 0x00000004;
+        score_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 use_time = 3;</code>
+       * <code>uint32 score = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearUseTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        useTime_ = 0;
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        score_ = 0;
         onChanged();
         return this;
       }
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 10;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -651,24 +619,56 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 10;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
       public Builder setLevelId(int value) {
 
         levelId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int useTime_ ;
+      /**
+       * <code>uint32 use_time = 12;</code>
+       * @return The useTime.
+       */
+      @java.lang.Override
+      public int getUseTime() {
+        return useTime_;
+      }
+      /**
+       * <code>uint32 use_time = 12;</code>
+       * @param value The useTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUseTime(int value) {
+
+        useTime_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 use_time = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearUseTime() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        levelId_ = 0;
+        useTime_ = 0;
         onChanged();
         return this;
       }
@@ -771,9 +771,9 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\037_SnowRaceCombatSettleInfo.proto\"y\n\031_Sn" +
-      "owRaceCombatSettleInfo\022\r\n\005score\030\004 \001(\r\022\022\n" +
-      "\ndifficulty\030\007 \001(\r\022\020\n\010use_time\030\003 \001(\r\022\020\n\010l" +
-      "evel_id\030\013 \001(\r\022\025\n\ris_new_record\030\016 \001(\010B\033\n\031" +
+      "owRaceCombatSettleInfo\022\022\n\ndifficulty\030\010 \001" +
+      "(\r\022\r\n\005score\030\t \001(\r\022\020\n\010level_id\030\n \001(\r\022\020\n\010u" +
+      "se_time\030\014 \001(\r\022\025\n\ris_new_record\030\016 \001(\010B\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -785,7 +785,7 @@ public final class SnowRaceCombatSettleInfo extends com.google.protobuf.Generate
     internal_static__SnowRaceCombatSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SnowRaceCombatSettleInfo_descriptor,
-        new java.lang.String[] { "Score", "Difficulty", "UseTime", "LevelId", "IsNewRecord", });
+        new java.lang.String[] { "Difficulty", "Score", "LevelId", "UseTime", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

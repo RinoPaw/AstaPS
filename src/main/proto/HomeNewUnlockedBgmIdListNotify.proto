@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 26825
 message HomeNewUnlockedBgmIdListNotify {
-  repeated uint32 new_unlocked_bgm_id_list = 4;
+  repeated uint32 new_unlocked_bgm_id_list = 9;
 }

@@ -31,6 +31,12 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 type = 1;</code>
+     * @return The type.
+     */
+    int getType();
+
+    /**
      * <code>.PropValue prop_value = 2;</code>
      * @return Whether the propValue field is set.
      */
@@ -44,12 +50,6 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
      * <code>.PropValue prop_value = 2;</code>
      */
     emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder getPropValueOrBuilder();
-
-    /**
-     * <code>uint32 type = 1;</code>
-     * @return The type.
-     */
-    int getType();
   }
   /**
    * Protobuf type {@code PropPair}
@@ -94,6 +94,17 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
+    public static final int TYPE_FIELD_NUMBER = 1;
+    private int type_ = 0;
+    /**
+     * <code>uint32 type = 1;</code>
+     * @return The type.
+     */
+    @java.lang.Override
+    public int getType() {
+      return type_;
+    }
+
     public static final int PROP_VALUE_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.PropValueOuterClass.PropValue propValue_;
     /**
@@ -118,17 +129,6 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder getPropValueOrBuilder() {
       return propValue_ == null ? emu.grasscutter.net.proto.PropValueOuterClass.PropValue.getDefaultInstance() : propValue_;
-    }
-
-    public static final int TYPE_FIELD_NUMBER = 1;
-    private int type_ = 0;
-    /**
-     * <code>uint32 type = 1;</code>
-     * @return The type.
-     */
-    @java.lang.Override
-    public int getType() {
-      return type_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -187,13 +187,13 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
       }
       emu.grasscutter.net.proto.PropPairOuterClass.PropPair other = (emu.grasscutter.net.proto.PropPairOuterClass.PropPair) obj;
 
+      if (getType()
+          != other.getType()) return false;
       if (hasPropValue() != other.hasPropValue()) return false;
       if (hasPropValue()) {
         if (!getPropValue()
             .equals(other.getPropValue())) return false;
       }
-      if (getType()
-          != other.getType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getType();
       if (hasPropValue()) {
         hash = (37 * hash) + PROP_VALUE_FIELD_NUMBER;
         hash = (53 * hash) + getPropValue().hashCode();
       }
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -348,12 +348,12 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        type_ = 0;
         propValue_ = null;
         if (propValueBuilder_ != null) {
           propValueBuilder_.dispose();
           propValueBuilder_ = null;
         }
-        type_ = 0;
         return this;
       }
 
@@ -387,15 +387,15 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
 
       private void buildPartial0(emu.grasscutter.net.proto.PropPairOuterClass.PropPair result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.type_ = type_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.propValue_ = propValueBuilder_ == null
               ? propValue_
               : propValueBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.type_ = type_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +412,11 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PropPairOuterClass.PropPair other) {
         if (other == emu.grasscutter.net.proto.PropPairOuterClass.PropPair.getDefaultInstance()) return this;
-        if (other.hasPropValue()) {
-          mergePropValue(other.getPropValue());
-        }
         if (other.getType() != 0) {
           setType(other.getType());
+        }
+        if (other.hasPropValue()) {
+          mergePropValue(other.getPropValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -444,14 +444,14 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
                 break;
               case 8: {
                 type_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetPropValueFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               default: {
@@ -471,6 +471,38 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
+      private int type_ ;
+      /**
+       * <code>uint32 type = 1;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public int getType() {
+        return type_;
+      }
+      /**
+       * <code>uint32 type = 1;</code>
+       * @param value The type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setType(int value) {
+
+        type_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        type_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.PropValueOuterClass.PropValue propValue_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.PropValueOuterClass.PropValue, emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder, emu.grasscutter.net.proto.PropValueOuterClass.PropValueOrBuilder> propValueBuilder_;
@@ -479,7 +511,7 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
        * @return Whether the propValue field is set.
        */
       public boolean hasPropValue() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.PropValue prop_value = 2;</code>
@@ -502,7 +534,7 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           propValueBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -516,7 +548,7 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
         } else {
           propValueBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -525,7 +557,7 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder mergePropValue(emu.grasscutter.net.proto.PropValueOuterClass.PropValue value) {
         if (propValueBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             propValue_ != null &&
             propValue_ != emu.grasscutter.net.proto.PropValueOuterClass.PropValue.getDefaultInstance()) {
             getPropValueBuilder().mergeFrom(value);
@@ -536,7 +568,7 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
           propValueBuilder_.mergeFrom(value);
         }
         if (propValue_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -545,7 +577,7 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
        * <code>.PropValue prop_value = 2;</code>
        */
       public Builder clearPropValue() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         propValue_ = null;
         if (propValueBuilder_ != null) {
           propValueBuilder_.dispose();
@@ -558,7 +590,7 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
        * <code>.PropValue prop_value = 2;</code>
        */
       public emu.grasscutter.net.proto.PropValueOuterClass.PropValue.Builder getPropValueBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetPropValueFieldBuilder().getBuilder();
       }
@@ -588,38 +620,6 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
           propValue_ = null;
         }
         return propValueBuilder_;
-      }
-
-      private int type_ ;
-      /**
-       * <code>uint32 type = 1;</code>
-       * @return The type.
-       */
-      @java.lang.Override
-      public int getType() {
-        return type_;
-      }
-      /**
-       * <code>uint32 type = 1;</code>
-       * @param value The type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setType(int value) {
-
-        type_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 type = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        type_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:PropPair)
@@ -688,8 +688,8 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
   static {
     java.lang.String[] descriptorData = {
       "\n\016PropPair.proto\032\017PropValue.proto\"8\n\010Pro" +
-      "pPair\022\036\n\nprop_value\030\002 \001(\0132\n.PropValue\022\014\n" +
-      "\004type\030\001 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "pPair\022\014\n\004type\030\001 \001(\r\022\036\n\nprop_value\030\002 \001(\0132" +
+      "\n.PropValueB\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -702,7 +702,7 @@ public final class PropPairOuterClass extends com.google.protobuf.GeneratedFile 
     internal_static_PropPair_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PropPair_descriptor,
-        new java.lang.String[] { "PropValue", "Type", });
+        new java.lang.String[] { "Type", "PropValue", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.PropValueOuterClass.getDescriptor();
   }

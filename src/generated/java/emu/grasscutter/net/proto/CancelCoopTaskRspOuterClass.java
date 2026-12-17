@@ -31,18 +31,22 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 chapter_id = 1;</code>
+     * @return The chapterId.
+     */
+    int getChapterId();
+
+    /**
      * <code>int32 retcode = 6;</code>
      * @return The retcode.
      */
     int getRetcode();
-
-    /**
-     * <code>uint32 chapter_id = 7;</code>
-     * @return The chapterId.
-     */
-    int getChapterId();
   }
   /**
+   * <pre>
+   * CmdId: 3489
+   * </pre>
+   *
    * Protobuf type {@code CancelCoopTaskRsp}
    */
   public static final class CancelCoopTaskRsp extends
@@ -84,6 +88,17 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.CancelCoopTaskRspOuterClass.CancelCoopTaskRsp.class, emu.grasscutter.net.proto.CancelCoopTaskRspOuterClass.CancelCoopTaskRsp.Builder.class);
     }
 
+    public static final int CHAPTER_ID_FIELD_NUMBER = 1;
+    private int chapterId_ = 0;
+    /**
+     * <code>uint32 chapter_id = 1;</code>
+     * @return The chapterId.
+     */
+    @java.lang.Override
+    public int getChapterId() {
+      return chapterId_;
+    }
+
     public static final int RETCODE_FIELD_NUMBER = 6;
     private int retcode_ = 0;
     /**
@@ -93,17 +108,6 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
-    }
-
-    public static final int CHAPTER_ID_FIELD_NUMBER = 7;
-    private int chapterId_ = 0;
-    /**
-     * <code>uint32 chapter_id = 7;</code>
-     * @return The chapterId.
-     */
-    @java.lang.Override
-    public int getChapterId() {
-      return chapterId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +124,23 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (chapterId_ != 0) {
+        output.writeUInt32(1, chapterId_);
+      }
       if (retcode_ != 0) {
         output.writeInt32(6, retcode_);
-      }
-      if (chapterId_ != 0) {
-        output.writeUInt32(7, chapterId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (chapterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, chapterId_);
+      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(6, retcode_);
-      }
-      if (chapterId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, chapterId_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.CancelCoopTaskRspOuterClass.CancelCoopTaskRsp other = (emu.grasscutter.net.proto.CancelCoopTaskRspOuterClass.CancelCoopTaskRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getChapterId()
           != other.getChapterId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + CHAPTER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getChapterId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3489
+     * </pre>
+     *
      * Protobuf type {@code CancelCoopTaskRsp}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         chapterId_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.CancelCoopTaskRspOuterClass.CancelCoopTaskRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.chapterId_ = chapterId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.chapterId_ = chapterId_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CancelCoopTaskRspOuterClass.CancelCoopTaskRsp other) {
         if (other == emu.grasscutter.net.proto.CancelCoopTaskRspOuterClass.CancelCoopTaskRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getChapterId() != 0) {
           setChapterId(other.getChapterId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 48: {
-                retcode_ = input.readInt32();
+              case 8: {
+                chapterId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 56: {
-                chapterId_ = input.readUInt32();
+              } // case 8
+              case 48: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 56
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -423,6 +431,38 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
         return this;
       }
       private int bitField0_;
+
+      private int chapterId_ ;
+      /**
+       * <code>uint32 chapter_id = 1;</code>
+       * @return The chapterId.
+       */
+      @java.lang.Override
+      public int getChapterId() {
+        return chapterId_;
+      }
+      /**
+       * <code>uint32 chapter_id = 1;</code>
+       * @param value The chapterId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChapterId(int value) {
+
+        chapterId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 chapter_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearChapterId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        chapterId_ = 0;
+        onChanged();
+        return this;
+      }
 
       private int retcode_ ;
       /**
@@ -441,7 +481,7 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
       public Builder setRetcode(int value) {
 
         retcode_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -450,40 +490,8 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int chapterId_ ;
-      /**
-       * <code>uint32 chapter_id = 7;</code>
-       * @return The chapterId.
-       */
-      @java.lang.Override
-      public int getChapterId() {
-        return chapterId_;
-      }
-      /**
-       * <code>uint32 chapter_id = 7;</code>
-       * @param value The chapterId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChapterId(int value) {
-
-        chapterId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 chapter_id = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChapterId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        chapterId_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +562,8 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027CancelCoopTaskRsp.proto\"8\n\021CancelCoopT" +
-      "askRsp\022\017\n\007retcode\030\006 \001(\005\022\022\n\nchapter_id\030\007 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "askRsp\022\022\n\nchapter_id\030\001 \001(\r\022\017\n\007retcode\030\006 " +
+      "\001(\005B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -566,7 +574,7 @@ public final class CancelCoopTaskRspOuterClass extends com.google.protobuf.Gener
     internal_static_CancelCoopTaskRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CancelCoopTaskRsp_descriptor,
-        new java.lang.String[] { "Retcode", "ChapterId", });
+        new java.lang.String[] { "ChapterId", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

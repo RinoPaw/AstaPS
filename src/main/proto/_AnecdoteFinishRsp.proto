@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6574
+message _AnecdoteFinishRsp {
+  int32 retcode = 2;
+  uint32 _anecdote_id = 15;
+}

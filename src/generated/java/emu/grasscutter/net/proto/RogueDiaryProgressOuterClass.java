@@ -31,6 +31,24 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
+     * <code>uint32 difficulty = 2;</code>
+     * @return The difficulty.
+     */
+    int getDifficulty();
+
+    /**
+     * <code>bool is_enter_dungeon = 3;</code>
+     * @return The isEnterDungeon.
+     */
+    boolean getIsEnterDungeon();
+
+    /**
      * <code>repeated uint32 optional_card_list = 4;</code>
      * @return A list containing the optionalCardList.
      */
@@ -48,28 +66,10 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
     int getOptionalCardList(int index);
 
     /**
-     * <code>bool is_enter_dungeon = 3;</code>
-     * @return The isEnterDungeon.
-     */
-    boolean getIsEnterDungeon();
-
-    /**
      * <code>uint32 cur_round = 5;</code>
      * @return The curRound.
      */
     int getCurRound();
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
-
-    /**
-     * <code>uint32 difficulty = 2;</code>
-     * @return The difficulty.
-     */
-    int getDifficulty();
   }
   /**
    * Protobuf type {@code RogueDiaryProgress}
@@ -114,6 +114,39 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.class, emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.Builder.class);
     }
 
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
+    public static final int DIFFICULTY_FIELD_NUMBER = 2;
+    private int difficulty_ = 0;
+    /**
+     * <code>uint32 difficulty = 2;</code>
+     * @return The difficulty.
+     */
+    @java.lang.Override
+    public int getDifficulty() {
+      return difficulty_;
+    }
+
+    public static final int IS_ENTER_DUNGEON_FIELD_NUMBER = 3;
+    private boolean isEnterDungeon_ = false;
+    /**
+     * <code>bool is_enter_dungeon = 3;</code>
+     * @return The isEnterDungeon.
+     */
+    @java.lang.Override
+    public boolean getIsEnterDungeon() {
+      return isEnterDungeon_;
+    }
+
     public static final int OPTIONAL_CARD_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList optionalCardList_ =
@@ -144,17 +177,6 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
     }
     private int optionalCardListMemoizedSerializedSize = -1;
 
-    public static final int IS_ENTER_DUNGEON_FIELD_NUMBER = 3;
-    private boolean isEnterDungeon_ = false;
-    /**
-     * <code>bool is_enter_dungeon = 3;</code>
-     * @return The isEnterDungeon.
-     */
-    @java.lang.Override
-    public boolean getIsEnterDungeon() {
-      return isEnterDungeon_;
-    }
-
     public static final int CUR_ROUND_FIELD_NUMBER = 5;
     private int curRound_ = 0;
     /**
@@ -164,28 +186,6 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public int getCurRound() {
       return curRound_;
-    }
-
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
-    public static final int DIFFICULTY_FIELD_NUMBER = 2;
-    private int difficulty_ = 0;
-    /**
-     * <code>uint32 difficulty = 2;</code>
-     * @return The difficulty.
-     */
-    @java.lang.Override
-    public int getDifficulty() {
-      return difficulty_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -280,16 +280,16 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress other = (emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress) obj;
 
-      if (!getOptionalCardListList()
-          .equals(other.getOptionalCardListList())) return false;
-      if (getIsEnterDungeon()
-          != other.getIsEnterDungeon()) return false;
-      if (getCurRound()
-          != other.getCurRound()) return false;
       if (getStageId()
           != other.getStageId()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
+      if (getIsEnterDungeon()
+          != other.getIsEnterDungeon()) return false;
+      if (!getOptionalCardListList()
+          .equals(other.getOptionalCardListList())) return false;
+      if (getCurRound()
+          != other.getCurRound()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -301,19 +301,19 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getOptionalCardListCount() > 0) {
-        hash = (37 * hash) + OPTIONAL_CARD_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getOptionalCardListList().hashCode();
-      }
-      hash = (37 * hash) + IS_ENTER_DUNGEON_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsEnterDungeon());
-      hash = (37 * hash) + CUR_ROUND_FIELD_NUMBER;
-      hash = (53 * hash) + getCurRound();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
+      hash = (37 * hash) + IS_ENTER_DUNGEON_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsEnterDungeon());
+      if (getOptionalCardListCount() > 0) {
+        hash = (37 * hash) + OPTIONAL_CARD_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getOptionalCardListList().hashCode();
+      }
+      hash = (37 * hash) + CUR_ROUND_FIELD_NUMBER;
+      hash = (53 * hash) + getCurRound();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -445,11 +445,11 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        optionalCardList_ = emptyIntList();
-        isEnterDungeon_ = false;
-        curRound_ = 0;
         stageId_ = 0;
         difficulty_ = 0;
+        isEnterDungeon_ = false;
+        optionalCardList_ = emptyIntList();
+        curRound_ = 0;
         return this;
       }
 
@@ -484,20 +484,20 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.stageId_ = stageId_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.difficulty_ = difficulty_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isEnterDungeon_ = isEnterDungeon_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           optionalCardList_.makeImmutable();
           result.optionalCardList_ = optionalCardList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isEnterDungeon_ = isEnterDungeon_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.curRound_ = curRound_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.stageId_ = stageId_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.difficulty_ = difficulty_;
+          result.curRound_ = curRound_;
         }
       }
 
@@ -513,28 +513,28 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress other) {
         if (other == emu.grasscutter.net.proto.RogueDiaryProgressOuterClass.RogueDiaryProgress.getDefaultInstance()) return this;
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
+        if (other.getDifficulty() != 0) {
+          setDifficulty(other.getDifficulty());
+        }
+        if (other.getIsEnterDungeon() != false) {
+          setIsEnterDungeon(other.getIsEnterDungeon());
+        }
         if (!other.optionalCardList_.isEmpty()) {
           if (optionalCardList_.isEmpty()) {
             optionalCardList_ = other.optionalCardList_;
             optionalCardList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000008;
           } else {
             ensureOptionalCardListIsMutable();
             optionalCardList_.addAll(other.optionalCardList_);
           }
           onChanged();
         }
-        if (other.getIsEnterDungeon() != false) {
-          setIsEnterDungeon(other.getIsEnterDungeon());
-        }
         if (other.getCurRound() != 0) {
           setCurRound(other.getCurRound());
-        }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
-        }
-        if (other.getDifficulty() != 0) {
-          setDifficulty(other.getDifficulty());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -562,17 +562,17 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isEnterDungeon_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
@@ -593,7 +593,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
               } // case 34
               case 40: {
                 curRound_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -613,12 +613,108 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int difficulty_ ;
+      /**
+       * <code>uint32 difficulty = 2;</code>
+       * @return The difficulty.
+       */
+      @java.lang.Override
+      public int getDifficulty() {
+        return difficulty_;
+      }
+      /**
+       * <code>uint32 difficulty = 2;</code>
+       * @param value The difficulty to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDifficulty(int value) {
+
+        difficulty_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 difficulty = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDifficulty() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        difficulty_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isEnterDungeon_ ;
+      /**
+       * <code>bool is_enter_dungeon = 3;</code>
+       * @return The isEnterDungeon.
+       */
+      @java.lang.Override
+      public boolean getIsEnterDungeon() {
+        return isEnterDungeon_;
+      }
+      /**
+       * <code>bool is_enter_dungeon = 3;</code>
+       * @param value The isEnterDungeon to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsEnterDungeon(boolean value) {
+
+        isEnterDungeon_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_enter_dungeon = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsEnterDungeon() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isEnterDungeon_ = false;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList optionalCardList_ = emptyIntList();
       private void ensureOptionalCardListIsMutable() {
         if (!optionalCardList_.isModifiable()) {
           optionalCardList_ = makeMutableCopy(optionalCardList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
       }
       /**
        * <code>repeated uint32 optional_card_list = 4;</code>
@@ -655,7 +751,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
 
         ensureOptionalCardListIsMutable();
         optionalCardList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -668,7 +764,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
 
         ensureOptionalCardListIsMutable();
         optionalCardList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -682,7 +778,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
         ensureOptionalCardListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, optionalCardList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -692,39 +788,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
        */
       public Builder clearOptionalCardList() {
         optionalCardList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private boolean isEnterDungeon_ ;
-      /**
-       * <code>bool is_enter_dungeon = 3;</code>
-       * @return The isEnterDungeon.
-       */
-      @java.lang.Override
-      public boolean getIsEnterDungeon() {
-        return isEnterDungeon_;
-      }
-      /**
-       * <code>bool is_enter_dungeon = 3;</code>
-       * @param value The isEnterDungeon to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsEnterDungeon(boolean value) {
-
-        isEnterDungeon_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_enter_dungeon = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsEnterDungeon() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isEnterDungeon_ = false;
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
@@ -746,7 +810,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
       public Builder setCurRound(int value) {
 
         curRound_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -755,72 +819,8 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearCurRound() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        curRound_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        stageId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int difficulty_ ;
-      /**
-       * <code>uint32 difficulty = 2;</code>
-       * @return The difficulty.
-       */
-      @java.lang.Override
-      public int getDifficulty() {
-        return difficulty_;
-      }
-      /**
-       * <code>uint32 difficulty = 2;</code>
-       * @param value The difficulty to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDifficulty(int value) {
-
-        difficulty_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 difficulty = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDifficulty() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        difficulty_ = 0;
+        curRound_ = 0;
         onChanged();
         return this;
       }
@@ -891,9 +891,9 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030RogueDiaryProgress.proto\"\203\001\n\022RogueDiar" +
-      "yProgress\022\032\n\022optional_card_list\030\004 \003(\r\022\030\n" +
-      "\020is_enter_dungeon\030\003 \001(\010\022\021\n\tcur_round\030\005 \001" +
-      "(\r\022\020\n\010stage_id\030\001 \001(\r\022\022\n\ndifficulty\030\002 \001(\r" +
+      "yProgress\022\020\n\010stage_id\030\001 \001(\r\022\022\n\ndifficult" +
+      "y\030\002 \001(\r\022\030\n\020is_enter_dungeon\030\003 \001(\010\022\032\n\022opt" +
+      "ional_card_list\030\004 \003(\r\022\021\n\tcur_round\030\005 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -905,7 +905,7 @@ public final class RogueDiaryProgressOuterClass extends com.google.protobuf.Gene
     internal_static_RogueDiaryProgress_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RogueDiaryProgress_descriptor,
-        new java.lang.String[] { "OptionalCardList", "IsEnterDungeon", "CurRound", "StageId", "Difficulty", });
+        new java.lang.String[] { "StageId", "Difficulty", "IsEnterDungeon", "OptionalCardList", "CurRound", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

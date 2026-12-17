@@ -31,23 +31,27 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 push_tips_id_list = 2;</code>
+     * <code>repeated uint32 push_tips_id_list = 1;</code>
      * @return A list containing the pushTipsIdList.
      */
     java.util.List<java.lang.Integer> getPushTipsIdListList();
     /**
-     * <code>repeated uint32 push_tips_id_list = 2;</code>
+     * <code>repeated uint32 push_tips_id_list = 1;</code>
      * @return The count of pushTipsIdList.
      */
     int getPushTipsIdListCount();
     /**
-     * <code>repeated uint32 push_tips_id_list = 2;</code>
+     * <code>repeated uint32 push_tips_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The pushTipsIdList at the given index.
      */
     int getPushTipsIdList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 1112
+   * </pre>
+   *
    * Protobuf type {@code GetPushTipsRewardReq}
    */
   public static final class GetPushTipsRewardReq extends
@@ -90,12 +94,12 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.GetPushTipsRewardReqOuterClass.GetPushTipsRewardReq.class, emu.grasscutter.net.proto.GetPushTipsRewardReqOuterClass.GetPushTipsRewardReq.Builder.class);
     }
 
-    public static final int PUSH_TIPS_ID_LIST_FIELD_NUMBER = 2;
+    public static final int PUSH_TIPS_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList pushTipsIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 push_tips_id_list = 2;</code>
+     * <code>repeated uint32 push_tips_id_list = 1;</code>
      * @return A list containing the pushTipsIdList.
      */
     @java.lang.Override
@@ -104,14 +108,14 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
       return pushTipsIdList_;
     }
     /**
-     * <code>repeated uint32 push_tips_id_list = 2;</code>
+     * <code>repeated uint32 push_tips_id_list = 1;</code>
      * @return The count of pushTipsIdList.
      */
     public int getPushTipsIdListCount() {
       return pushTipsIdList_.size();
     }
     /**
-     * <code>repeated uint32 push_tips_id_list = 2;</code>
+     * <code>repeated uint32 push_tips_id_list = 1;</code>
      * @param index The index of the element to return.
      * @return The pushTipsIdList at the given index.
      */
@@ -136,7 +140,7 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
                         throws java.io.IOException {
       getSerializedSize();
       if (getPushTipsIdListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(10);
         output.writeUInt32NoTag(pushTipsIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < pushTipsIdList_.size(); i++) {
@@ -299,6 +303,10 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1112
+     * </pre>
+     *
      * Protobuf type {@code GetPushTipsRewardReq}
      */
     public static final class Builder extends
@@ -419,13 +427,13 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
                 int v = input.readUInt32();
                 ensurePushTipsIdListIsMutable();
                 pushTipsIdList_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 8
+              case 10: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensurePushTipsIdListIsMutable();
@@ -434,7 +442,7 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
+              } // case 10
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +468,7 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 2;</code>
+       * <code>repeated uint32 push_tips_id_list = 1;</code>
        * @return A list containing the pushTipsIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +477,14 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
         return pushTipsIdList_;
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 2;</code>
+       * <code>repeated uint32 push_tips_id_list = 1;</code>
        * @return The count of pushTipsIdList.
        */
       public int getPushTipsIdListCount() {
         return pushTipsIdList_.size();
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 2;</code>
+       * <code>repeated uint32 push_tips_id_list = 1;</code>
        * @param index The index of the element to return.
        * @return The pushTipsIdList at the given index.
        */
@@ -484,7 +492,7 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
         return pushTipsIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 2;</code>
+       * <code>repeated uint32 push_tips_id_list = 1;</code>
        * @param index The index to set the value at.
        * @param value The pushTipsIdList to set.
        * @return This builder for chaining.
@@ -499,7 +507,7 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 2;</code>
+       * <code>repeated uint32 push_tips_id_list = 1;</code>
        * @param value The pushTipsIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +520,7 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 2;</code>
+       * <code>repeated uint32 push_tips_id_list = 1;</code>
        * @param values The pushTipsIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated uint32 push_tips_id_list = 2;</code>
+       * <code>repeated uint32 push_tips_id_list = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearPushTipsIdList() {
@@ -602,7 +610,7 @@ public final class GetPushTipsRewardReqOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032GetPushTipsRewardReq.proto\"1\n\024GetPushT" +
-      "ipsRewardReq\022\031\n\021push_tips_id_list\030\002 \003(\rB" +
+      "ipsRewardReq\022\031\n\021push_tips_id_list\030\001 \003(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

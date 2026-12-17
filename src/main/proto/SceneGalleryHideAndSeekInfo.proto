@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SceneGalleryHideAndSeekInfo {
+  repeated uint32 PHPKAIHHGMK = 1;
+  repeated uint32 NCCGMMAKOJB = 2;
+}

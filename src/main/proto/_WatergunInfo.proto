@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PPFJDGLONMD.proto";
+
+message _WatergunInfo {
+  bool is_single = 1;
+  uint32 match_id = 2;
+  repeated PPFJDGLONMD GECIDOOAMMJ = 3;
+  uint32 level_id = 4;
+}

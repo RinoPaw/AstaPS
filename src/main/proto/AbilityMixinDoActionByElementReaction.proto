@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinDoActionByElementReaction {
+  repeated uint32 ECOEHONLEHH = 3;
+  uint32 target_entity_id = 7;
+  uint32 reaction_type = 14;
+}

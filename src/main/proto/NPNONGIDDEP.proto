@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EOGIEJNGBII.proto";
+
+message NPNONGIDDEP {
+  uint32 collection_type = 1;
+  EOGIEJNGBII HJNLJCGHBII = 2;
+  EOGIEJNGBII CKIBKLBKEPH = 3;
+}

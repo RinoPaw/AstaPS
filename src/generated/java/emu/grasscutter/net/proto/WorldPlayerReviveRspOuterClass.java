@@ -481,15 +481,13 @@ public final class WorldPlayerReviveRspOuterClass extends com.google.protobuf.Ge
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032WorldPlayerReviveRsp.proto\032\rRetcode.pr" +
-      "oto\"\'\n\024WorldPlayerReviveRsp\022\017\n\007retcode\030\016" +
-      " \001(\005B\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\n\032WorldPlayerReviveRsp.proto\"\'\n\024WorldPla" +
+      "yerReviveRsp\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu.gra" +
+      "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor(),
         });
     internal_static_WorldPlayerReviveRsp_descriptor =
       getDescriptor().getMessageType(0);
@@ -498,7 +496,6 @@ public final class WorldPlayerReviveRspOuterClass extends com.google.protobuf.Ge
         internal_static_WorldPlayerReviveRsp_descriptor,
         new java.lang.String[] { "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiVector2Config.proto";
+
+message BeyondUiGraphicCastRegionConfig {
+  bool is_interactable = 1;
+  int32 region_size_type = 3;
+  BeyondUiVector2Config IDLHPDADCDL = 4;
+  BeyondUiVector2Config HIDKOJHMKDO = 5;
+}

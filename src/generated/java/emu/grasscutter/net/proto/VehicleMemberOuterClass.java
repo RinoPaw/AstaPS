@@ -31,16 +31,16 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 2;</code>
-     * @return The avatarGuid.
-     */
-    long getAvatarGuid();
-
-    /**
      * <code>uint32 uid = 1;</code>
      * @return The uid.
      */
     int getUid();
+
+    /**
+     * <code>uint64 avatar_guid = 2;</code>
+     * @return The avatarGuid.
+     */
+    long getAvatarGuid();
 
     /**
      * <code>uint32 pos = 3;</code>
@@ -90,17 +90,6 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember.class, emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 2;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 2;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
-
     public static final int UID_FIELD_NUMBER = 1;
     private int uid_ = 0;
     /**
@@ -110,6 +99,17 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public int getUid() {
       return uid_;
+    }
+
+    public static final int AVATAR_GUID_FIELD_NUMBER = 2;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 2;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
     }
 
     public static final int POS_FIELD_NUMBER = 3;
@@ -186,10 +186,10 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember other = (emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember) obj;
 
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
       if (getUid()
           != other.getUid()) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
       if (getPos()
           != other.getPos()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,11 +203,11 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + UID_FIELD_NUMBER;
+      hash = (53 * hash) + getUid();
       hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAvatarGuid());
-      hash = (37 * hash) + UID_FIELD_NUMBER;
-      hash = (53 * hash) + getUid();
       hash = (37 * hash) + POS_FIELD_NUMBER;
       hash = (53 * hash) + getPos();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -341,8 +341,8 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarGuid_ = 0L;
         uid_ = 0;
+        avatarGuid_ = 0L;
         pos_ = 0;
         return this;
       }
@@ -378,10 +378,10 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.avatarGuid_ = avatarGuid_;
+          result.uid_ = uid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.uid_ = uid_;
+          result.avatarGuid_ = avatarGuid_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.pos_ = pos_;
@@ -400,11 +400,11 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember other) {
         if (other == emu.grasscutter.net.proto.VehicleMemberOuterClass.VehicleMember.getDefaultInstance()) return this;
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
-        }
         if (other.getUid() != 0) {
           setUid(other.getUid());
+        }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
         }
         if (other.getPos() != 0) {
           setPos(other.getPos());
@@ -435,12 +435,12 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
                 break;
               case 8: {
                 uid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -465,38 +465,6 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private long avatarGuid_ ;
-      /**
-       * <code>uint64 avatar_guid = 2;</code>
-       * @return The avatarGuid.
-       */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
-      }
-      /**
-       * <code>uint64 avatar_guid = 2;</code>
-       * @param value The avatarGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarGuid(long value) {
-
-        avatarGuid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 avatar_guid = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarGuid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        avatarGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private int uid_ ;
       /**
        * <code>uint32 uid = 1;</code>
@@ -514,7 +482,7 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
       public Builder setUid(int value) {
 
         uid_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,8 +491,40 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearUid() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         uid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long avatarGuid_ ;
+      /**
+       * <code>uint64 avatar_guid = 2;</code>
+       * @return The avatarGuid.
+       */
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
+      }
+      /**
+       * <code>uint64 avatar_guid = 2;</code>
+       * @param value The avatarGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarGuid(long value) {
+
+        avatarGuid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 avatar_guid = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarGuid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        avatarGuid_ = 0L;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023VehicleMember.proto\">\n\rVehicleMember\022\023" +
-      "\n\013avatar_guid\030\002 \001(\004\022\013\n\003uid\030\001 \001(\r\022\013\n\003pos\030" +
+      "\n\023VehicleMember.proto\">\n\rVehicleMember\022\013" +
+      "\n\003uid\030\001 \001(\r\022\023\n\013avatar_guid\030\002 \001(\004\022\013\n\003pos\030" +
       "\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
@@ -640,7 +640,7 @@ public final class VehicleMemberOuterClass extends com.google.protobuf.Generated
     internal_static_VehicleMember_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VehicleMember_descriptor,
-        new java.lang.String[] { "AvatarGuid", "Uid", "Pos", });
+        new java.lang.String[] { "Uid", "AvatarGuid", "Pos", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

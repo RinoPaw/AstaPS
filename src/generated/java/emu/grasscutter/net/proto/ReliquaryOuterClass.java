@@ -31,21 +31,28 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-     * @return A list containing the purchasedAppendPropIdList.
+     * <code>uint32 level = 1;</code>
+     * @return The level.
      */
-    java.util.List<java.lang.Integer> getPurchasedAppendPropIdListList();
+    int getLevel();
+
     /**
-     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-     * @return The count of purchasedAppendPropIdList.
+     * <code>uint32 exp = 2;</code>
+     * @return The exp.
      */
-    int getPurchasedAppendPropIdListCount();
+    int getExp();
+
     /**
-     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-     * @param index The index of the element to return.
-     * @return The purchasedAppendPropIdList at the given index.
+     * <code>uint32 promote_level = 3;</code>
+     * @return The promoteLevel.
      */
-    int getPurchasedAppendPropIdList(int index);
+    int getPromoteLevel();
+
+    /**
+     * <code>uint32 main_prop_id = 4;</code>
+     * @return The mainPropId.
+     */
+    int getMainPropId();
 
     /**
      * <code>repeated uint32 append_prop_id_list = 5;</code>
@@ -65,6 +72,29 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
     int getAppendPropIdList(int index);
 
     /**
+     * <code>bool _is_relic_starred = 6;</code>
+     * @return The isRelicStarred.
+     */
+    boolean getIsRelicStarred();
+
+    /**
+     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+     * @return A list containing the purchasedAppendPropIdList.
+     */
+    java.util.List<java.lang.Integer> getPurchasedAppendPropIdListList();
+    /**
+     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+     * @return The count of purchasedAppendPropIdList.
+     */
+    int getPurchasedAppendPropIdListCount();
+    /**
+     * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The purchasedAppendPropIdList at the given index.
+     */
+    int getPurchasedAppendPropIdList(int index);
+
+    /**
      * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
      * @return A list containing the definiteAppendPropIdList.
      */
@@ -80,36 +110,6 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
      * @return The definiteAppendPropIdList at the given index.
      */
     int getDefiniteAppendPropIdList(int index);
-
-    /**
-     * <code>bool _is_relic_starred = 6;</code>
-     * @return The isRelicStarred.
-     */
-    boolean getIsRelicStarred();
-
-    /**
-     * <code>uint32 main_prop_id = 4;</code>
-     * @return The mainPropId.
-     */
-    int getMainPropId();
-
-    /**
-     * <code>uint32 promote_level = 3;</code>
-     * @return The promoteLevel.
-     */
-    int getPromoteLevel();
-
-    /**
-     * <code>uint32 exp = 2;</code>
-     * @return The exp.
-     */
-    int getExp();
-
-    /**
-     * <code>uint32 level = 1;</code>
-     * @return The level.
-     */
-    int getLevel();
   }
   /**
    * Protobuf type {@code Reliquary}
@@ -133,8 +133,8 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       super(builder);
     }
     private Reliquary() {
-      PurchasedAppendPropIdList_ = emptyIntList();
       appendPropIdList_ = emptyIntList();
+      PurchasedAppendPropIdList_ = emptyIntList();
       DefiniteAppendPropIdList_ = emptyIntList();
     }
 
@@ -154,6 +154,91 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       return emu.grasscutter.net.proto.ReliquaryOuterClass.internal_static_Reliquary_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.ReliquaryOuterClass.Reliquary.class, emu.grasscutter.net.proto.ReliquaryOuterClass.Reliquary.Builder.class);
+    }
+
+    public static final int LEVEL_FIELD_NUMBER = 1;
+    private int level_ = 0;
+    /**
+     * <code>uint32 level = 1;</code>
+     * @return The level.
+     */
+    @java.lang.Override
+    public int getLevel() {
+      return level_;
+    }
+
+    public static final int EXP_FIELD_NUMBER = 2;
+    private int exp_ = 0;
+    /**
+     * <code>uint32 exp = 2;</code>
+     * @return The exp.
+     */
+    @java.lang.Override
+    public int getExp() {
+      return exp_;
+    }
+
+    public static final int PROMOTE_LEVEL_FIELD_NUMBER = 3;
+    private int promoteLevel_ = 0;
+    /**
+     * <code>uint32 promote_level = 3;</code>
+     * @return The promoteLevel.
+     */
+    @java.lang.Override
+    public int getPromoteLevel() {
+      return promoteLevel_;
+    }
+
+    public static final int MAIN_PROP_ID_FIELD_NUMBER = 4;
+    private int mainPropId_ = 0;
+    /**
+     * <code>uint32 main_prop_id = 4;</code>
+     * @return The mainPropId.
+     */
+    @java.lang.Override
+    public int getMainPropId() {
+      return mainPropId_;
+    }
+
+    public static final int APPEND_PROP_ID_LIST_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList appendPropIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 append_prop_id_list = 5;</code>
+     * @return A list containing the appendPropIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getAppendPropIdListList() {
+      return appendPropIdList_;
+    }
+    /**
+     * <code>repeated uint32 append_prop_id_list = 5;</code>
+     * @return The count of appendPropIdList.
+     */
+    public int getAppendPropIdListCount() {
+      return appendPropIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 append_prop_id_list = 5;</code>
+     * @param index The index of the element to return.
+     * @return The appendPropIdList at the given index.
+     */
+    public int getAppendPropIdList(int index) {
+      return appendPropIdList_.getInt(index);
+    }
+    private int appendPropIdListMemoizedSerializedSize = -1;
+
+    public static final int _IS_RELIC_STARRED_FIELD_NUMBER = 6;
+    private boolean IsRelicStarred_ = false;
+    /**
+     * <code>bool _is_relic_starred = 6;</code>
+     * @return The isRelicStarred.
+     */
+    @java.lang.Override
+    public boolean getIsRelicStarred() {
+      return IsRelicStarred_;
     }
 
     public static final int _PURCHASED_APPEND_PROP_ID_LIST_FIELD_NUMBER = 7;
@@ -186,36 +271,6 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
     }
     private int PurchasedAppendPropIdListMemoizedSerializedSize = -1;
 
-    public static final int APPEND_PROP_ID_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList appendPropIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 append_prop_id_list = 5;</code>
-     * @return A list containing the appendPropIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getAppendPropIdListList() {
-      return appendPropIdList_;
-    }
-    /**
-     * <code>repeated uint32 append_prop_id_list = 5;</code>
-     * @return The count of appendPropIdList.
-     */
-    public int getAppendPropIdListCount() {
-      return appendPropIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 append_prop_id_list = 5;</code>
-     * @param index The index of the element to return.
-     * @return The appendPropIdList at the given index.
-     */
-    public int getAppendPropIdList(int index) {
-      return appendPropIdList_.getInt(index);
-    }
-    private int appendPropIdListMemoizedSerializedSize = -1;
-
     public static final int _DEFINITE_APPEND_PROP_ID_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList DefiniteAppendPropIdList_ =
@@ -245,61 +300,6 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       return DefiniteAppendPropIdList_.getInt(index);
     }
     private int DefiniteAppendPropIdListMemoizedSerializedSize = -1;
-
-    public static final int _IS_RELIC_STARRED_FIELD_NUMBER = 6;
-    private boolean IsRelicStarred_ = false;
-    /**
-     * <code>bool _is_relic_starred = 6;</code>
-     * @return The isRelicStarred.
-     */
-    @java.lang.Override
-    public boolean getIsRelicStarred() {
-      return IsRelicStarred_;
-    }
-
-    public static final int MAIN_PROP_ID_FIELD_NUMBER = 4;
-    private int mainPropId_ = 0;
-    /**
-     * <code>uint32 main_prop_id = 4;</code>
-     * @return The mainPropId.
-     */
-    @java.lang.Override
-    public int getMainPropId() {
-      return mainPropId_;
-    }
-
-    public static final int PROMOTE_LEVEL_FIELD_NUMBER = 3;
-    private int promoteLevel_ = 0;
-    /**
-     * <code>uint32 promote_level = 3;</code>
-     * @return The promoteLevel.
-     */
-    @java.lang.Override
-    public int getPromoteLevel() {
-      return promoteLevel_;
-    }
-
-    public static final int EXP_FIELD_NUMBER = 2;
-    private int exp_ = 0;
-    /**
-     * <code>uint32 exp = 2;</code>
-     * @return The exp.
-     */
-    @java.lang.Override
-    public int getExp() {
-      return exp_;
-    }
-
-    public static final int LEVEL_FIELD_NUMBER = 1;
-    private int level_ = 0;
-    /**
-     * <code>uint32 level = 1;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      return level_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -442,22 +442,22 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.ReliquaryOuterClass.Reliquary other = (emu.grasscutter.net.proto.ReliquaryOuterClass.Reliquary) obj;
 
-      if (!getPurchasedAppendPropIdListList()
-          .equals(other.getPurchasedAppendPropIdListList())) return false;
-      if (!getAppendPropIdListList()
-          .equals(other.getAppendPropIdListList())) return false;
-      if (!getDefiniteAppendPropIdListList()
-          .equals(other.getDefiniteAppendPropIdListList())) return false;
-      if (getIsRelicStarred()
-          != other.getIsRelicStarred()) return false;
-      if (getMainPropId()
-          != other.getMainPropId()) return false;
-      if (getPromoteLevel()
-          != other.getPromoteLevel()) return false;
-      if (getExp()
-          != other.getExp()) return false;
       if (getLevel()
           != other.getLevel()) return false;
+      if (getExp()
+          != other.getExp()) return false;
+      if (getPromoteLevel()
+          != other.getPromoteLevel()) return false;
+      if (getMainPropId()
+          != other.getMainPropId()) return false;
+      if (!getAppendPropIdListList()
+          .equals(other.getAppendPropIdListList())) return false;
+      if (getIsRelicStarred()
+          != other.getIsRelicStarred()) return false;
+      if (!getPurchasedAppendPropIdListList()
+          .equals(other.getPurchasedAppendPropIdListList())) return false;
+      if (!getDefiniteAppendPropIdListList()
+          .equals(other.getDefiniteAppendPropIdListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -469,29 +469,29 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPurchasedAppendPropIdListCount() > 0) {
-        hash = (37 * hash) + _PURCHASED_APPEND_PROP_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getPurchasedAppendPropIdListList().hashCode();
-      }
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
+      hash = (37 * hash) + EXP_FIELD_NUMBER;
+      hash = (53 * hash) + getExp();
+      hash = (37 * hash) + PROMOTE_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getPromoteLevel();
+      hash = (37 * hash) + MAIN_PROP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMainPropId();
       if (getAppendPropIdListCount() > 0) {
         hash = (37 * hash) + APPEND_PROP_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAppendPropIdListList().hashCode();
+      }
+      hash = (37 * hash) + _IS_RELIC_STARRED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsRelicStarred());
+      if (getPurchasedAppendPropIdListCount() > 0) {
+        hash = (37 * hash) + _PURCHASED_APPEND_PROP_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getPurchasedAppendPropIdListList().hashCode();
       }
       if (getDefiniteAppendPropIdListCount() > 0) {
         hash = (37 * hash) + _DEFINITE_APPEND_PROP_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDefiniteAppendPropIdListList().hashCode();
       }
-      hash = (37 * hash) + _IS_RELIC_STARRED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsRelicStarred());
-      hash = (37 * hash) + MAIN_PROP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMainPropId();
-      hash = (37 * hash) + PROMOTE_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getPromoteLevel();
-      hash = (37 * hash) + EXP_FIELD_NUMBER;
-      hash = (53 * hash) + getExp();
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -623,14 +623,14 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        PurchasedAppendPropIdList_ = emptyIntList();
-        appendPropIdList_ = emptyIntList();
-        DefiniteAppendPropIdList_ = emptyIntList();
-        IsRelicStarred_ = false;
-        mainPropId_ = 0;
-        promoteLevel_ = 0;
-        exp_ = 0;
         level_ = 0;
+        exp_ = 0;
+        promoteLevel_ = 0;
+        mainPropId_ = 0;
+        appendPropIdList_ = emptyIntList();
+        IsRelicStarred_ = false;
+        PurchasedAppendPropIdList_ = emptyIntList();
+        DefiniteAppendPropIdList_ = emptyIntList();
         return this;
       }
 
@@ -665,31 +665,31 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.ReliquaryOuterClass.Reliquary result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          PurchasedAppendPropIdList_.makeImmutable();
-          result.PurchasedAppendPropIdList_ = PurchasedAppendPropIdList_;
+          result.level_ = level_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.exp_ = exp_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.promoteLevel_ = promoteLevel_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.mainPropId_ = mainPropId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           appendPropIdList_.makeImmutable();
           result.appendPropIdList_ = appendPropIdList_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          DefiniteAppendPropIdList_.makeImmutable();
-          result.DefiniteAppendPropIdList_ = DefiniteAppendPropIdList_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.IsRelicStarred_ = IsRelicStarred_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.mainPropId_ = mainPropId_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.promoteLevel_ = promoteLevel_;
-        }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.exp_ = exp_;
+          PurchasedAppendPropIdList_.makeImmutable();
+          result.PurchasedAppendPropIdList_ = PurchasedAppendPropIdList_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.level_ = level_;
+          DefiniteAppendPropIdList_.makeImmutable();
+          result.DefiniteAppendPropIdList_ = DefiniteAppendPropIdList_;
         }
       }
 
@@ -705,25 +705,40 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ReliquaryOuterClass.Reliquary other) {
         if (other == emu.grasscutter.net.proto.ReliquaryOuterClass.Reliquary.getDefaultInstance()) return this;
-        if (!other.PurchasedAppendPropIdList_.isEmpty()) {
-          if (PurchasedAppendPropIdList_.isEmpty()) {
-            PurchasedAppendPropIdList_ = other.PurchasedAppendPropIdList_;
-            PurchasedAppendPropIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensurePurchasedAppendPropIdListIsMutable();
-            PurchasedAppendPropIdList_.addAll(other.PurchasedAppendPropIdList_);
-          }
-          onChanged();
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
+        }
+        if (other.getExp() != 0) {
+          setExp(other.getExp());
+        }
+        if (other.getPromoteLevel() != 0) {
+          setPromoteLevel(other.getPromoteLevel());
+        }
+        if (other.getMainPropId() != 0) {
+          setMainPropId(other.getMainPropId());
         }
         if (!other.appendPropIdList_.isEmpty()) {
           if (appendPropIdList_.isEmpty()) {
             appendPropIdList_ = other.appendPropIdList_;
             appendPropIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000010;
           } else {
             ensureAppendPropIdListIsMutable();
             appendPropIdList_.addAll(other.appendPropIdList_);
+          }
+          onChanged();
+        }
+        if (other.getIsRelicStarred() != false) {
+          setIsRelicStarred(other.getIsRelicStarred());
+        }
+        if (!other.PurchasedAppendPropIdList_.isEmpty()) {
+          if (PurchasedAppendPropIdList_.isEmpty()) {
+            PurchasedAppendPropIdList_ = other.PurchasedAppendPropIdList_;
+            PurchasedAppendPropIdList_.makeImmutable();
+            bitField0_ |= 0x00000040;
+          } else {
+            ensurePurchasedAppendPropIdListIsMutable();
+            PurchasedAppendPropIdList_.addAll(other.PurchasedAppendPropIdList_);
           }
           onChanged();
         }
@@ -731,27 +746,12 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
           if (DefiniteAppendPropIdList_.isEmpty()) {
             DefiniteAppendPropIdList_ = other.DefiniteAppendPropIdList_;
             DefiniteAppendPropIdList_.makeImmutable();
-            bitField0_ |= 0x00000004;
+            bitField0_ |= 0x00000080;
           } else {
             ensureDefiniteAppendPropIdListIsMutable();
             DefiniteAppendPropIdList_.addAll(other.DefiniteAppendPropIdList_);
           }
           onChanged();
-        }
-        if (other.getIsRelicStarred() != false) {
-          setIsRelicStarred(other.getIsRelicStarred());
-        }
-        if (other.getMainPropId() != 0) {
-          setMainPropId(other.getMainPropId());
-        }
-        if (other.getPromoteLevel() != 0) {
-          setPromoteLevel(other.getPromoteLevel());
-        }
-        if (other.getExp() != 0) {
-          setExp(other.getExp());
-        }
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -779,22 +779,22 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
                 break;
               case 8: {
                 level_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 exp_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 promoteLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 mainPropId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
@@ -815,7 +815,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
               } // case 42
               case 48: {
                 IsRelicStarred_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
@@ -867,86 +867,130 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList PurchasedAppendPropIdList_ = emptyIntList();
-      private void ensurePurchasedAppendPropIdListIsMutable() {
-        if (!PurchasedAppendPropIdList_.isModifiable()) {
-          PurchasedAppendPropIdList_ = makeMutableCopy(PurchasedAppendPropIdList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int level_ ;
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-       * @return A list containing the purchasedAppendPropIdList.
+       * <code>uint32 level = 1;</code>
+       * @return The level.
        */
-      public java.util.List<java.lang.Integer>
-          getPurchasedAppendPropIdListList() {
-        PurchasedAppendPropIdList_.makeImmutable();
-        return PurchasedAppendPropIdList_;
+      @java.lang.Override
+      public int getLevel() {
+        return level_;
       }
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-       * @return The count of purchasedAppendPropIdList.
-       */
-      public int getPurchasedAppendPropIdListCount() {
-        return PurchasedAppendPropIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-       * @param index The index of the element to return.
-       * @return The purchasedAppendPropIdList at the given index.
-       */
-      public int getPurchasedAppendPropIdList(int index) {
-        return PurchasedAppendPropIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-       * @param index The index to set the value at.
-       * @param value The purchasedAppendPropIdList to set.
+       * <code>uint32 level = 1;</code>
+       * @param value The level to set.
        * @return This builder for chaining.
        */
-      public Builder setPurchasedAppendPropIdList(
-          int index, int value) {
+      public Builder setLevel(int value) {
 
-        ensurePurchasedAppendPropIdListIsMutable();
-        PurchasedAppendPropIdList_.setInt(index, value);
+        level_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-       * @param value The purchasedAppendPropIdList to add.
+       * <code>uint32 level = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addPurchasedAppendPropIdList(int value) {
-
-        ensurePurchasedAppendPropIdListIsMutable();
-        PurchasedAppendPropIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-       * @param values The purchasedAppendPropIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPurchasedAppendPropIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensurePurchasedAppendPropIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, PurchasedAppendPropIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPurchasedAppendPropIdList() {
-        PurchasedAppendPropIdList_ = emptyIntList();
+      public Builder clearLevel() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        level_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int exp_ ;
+      /**
+       * <code>uint32 exp = 2;</code>
+       * @return The exp.
+       */
+      @java.lang.Override
+      public int getExp() {
+        return exp_;
+      }
+      /**
+       * <code>uint32 exp = 2;</code>
+       * @param value The exp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExp(int value) {
+
+        exp_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 exp = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExp() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        exp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int promoteLevel_ ;
+      /**
+       * <code>uint32 promote_level = 3;</code>
+       * @return The promoteLevel.
+       */
+      @java.lang.Override
+      public int getPromoteLevel() {
+        return promoteLevel_;
+      }
+      /**
+       * <code>uint32 promote_level = 3;</code>
+       * @param value The promoteLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPromoteLevel(int value) {
+
+        promoteLevel_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 promote_level = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPromoteLevel() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        promoteLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int mainPropId_ ;
+      /**
+       * <code>uint32 main_prop_id = 4;</code>
+       * @return The mainPropId.
+       */
+      @java.lang.Override
+      public int getMainPropId() {
+        return mainPropId_;
+      }
+      /**
+       * <code>uint32 main_prop_id = 4;</code>
+       * @param value The mainPropId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainPropId(int value) {
+
+        mainPropId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 main_prop_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMainPropId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        mainPropId_ = 0;
         onChanged();
         return this;
       }
@@ -956,7 +1000,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         if (!appendPropIdList_.isModifiable()) {
           appendPropIdList_ = makeMutableCopy(appendPropIdList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
       }
       /**
        * <code>repeated uint32 append_prop_id_list = 5;</code>
@@ -993,7 +1037,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
 
         ensureAppendPropIdListIsMutable();
         appendPropIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1006,7 +1050,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
 
         ensureAppendPropIdListIsMutable();
         appendPropIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1020,7 +1064,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         ensureAppendPropIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, appendPropIdList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1030,7 +1074,123 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
        */
       public Builder clearAppendPropIdList() {
         appendPropIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+
+      private boolean IsRelicStarred_ ;
+      /**
+       * <code>bool _is_relic_starred = 6;</code>
+       * @return The isRelicStarred.
+       */
+      @java.lang.Override
+      public boolean getIsRelicStarred() {
+        return IsRelicStarred_;
+      }
+      /**
+       * <code>bool _is_relic_starred = 6;</code>
+       * @param value The isRelicStarred to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsRelicStarred(boolean value) {
+
+        IsRelicStarred_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool _is_relic_starred = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsRelicStarred() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        IsRelicStarred_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList PurchasedAppendPropIdList_ = emptyIntList();
+      private void ensurePurchasedAppendPropIdListIsMutable() {
+        if (!PurchasedAppendPropIdList_.isModifiable()) {
+          PurchasedAppendPropIdList_ = makeMutableCopy(PurchasedAppendPropIdList_);
+        }
+        bitField0_ |= 0x00000040;
+      }
+      /**
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+       * @return A list containing the purchasedAppendPropIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getPurchasedAppendPropIdListList() {
+        PurchasedAppendPropIdList_.makeImmutable();
+        return PurchasedAppendPropIdList_;
+      }
+      /**
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+       * @return The count of purchasedAppendPropIdList.
+       */
+      public int getPurchasedAppendPropIdListCount() {
+        return PurchasedAppendPropIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+       * @param index The index of the element to return.
+       * @return The purchasedAppendPropIdList at the given index.
+       */
+      public int getPurchasedAppendPropIdList(int index) {
+        return PurchasedAppendPropIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The purchasedAppendPropIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPurchasedAppendPropIdList(
+          int index, int value) {
+
+        ensurePurchasedAppendPropIdListIsMutable();
+        PurchasedAppendPropIdList_.setInt(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+       * @param value The purchasedAppendPropIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPurchasedAppendPropIdList(int value) {
+
+        ensurePurchasedAppendPropIdListIsMutable();
+        PurchasedAppendPropIdList_.addInt(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+       * @param values The purchasedAppendPropIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPurchasedAppendPropIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensurePurchasedAppendPropIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, PurchasedAppendPropIdList_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _purchased_append_prop_id_list = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPurchasedAppendPropIdList() {
+        PurchasedAppendPropIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -1040,7 +1200,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         if (!DefiniteAppendPropIdList_.isModifiable()) {
           DefiniteAppendPropIdList_ = makeMutableCopy(DefiniteAppendPropIdList_);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
       }
       /**
        * <code>repeated uint32 _definite_append_prop_id_list = 8;</code>
@@ -1077,7 +1237,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
 
         ensureDefiniteAppendPropIdListIsMutable();
         DefiniteAppendPropIdList_.setInt(index, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1090,7 +1250,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
 
         ensureDefiniteAppendPropIdListIsMutable();
         DefiniteAppendPropIdList_.addInt(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1104,7 +1264,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
         ensureDefiniteAppendPropIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, DefiniteAppendPropIdList_);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1114,167 +1274,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
        */
       public Builder clearDefiniteAppendPropIdList() {
         DefiniteAppendPropIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private boolean IsRelicStarred_ ;
-      /**
-       * <code>bool _is_relic_starred = 6;</code>
-       * @return The isRelicStarred.
-       */
-      @java.lang.Override
-      public boolean getIsRelicStarred() {
-        return IsRelicStarred_;
-      }
-      /**
-       * <code>bool _is_relic_starred = 6;</code>
-       * @param value The isRelicStarred to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsRelicStarred(boolean value) {
-
-        IsRelicStarred_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool _is_relic_starred = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsRelicStarred() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        IsRelicStarred_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int mainPropId_ ;
-      /**
-       * <code>uint32 main_prop_id = 4;</code>
-       * @return The mainPropId.
-       */
-      @java.lang.Override
-      public int getMainPropId() {
-        return mainPropId_;
-      }
-      /**
-       * <code>uint32 main_prop_id = 4;</code>
-       * @param value The mainPropId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMainPropId(int value) {
-
-        mainPropId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 main_prop_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMainPropId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        mainPropId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int promoteLevel_ ;
-      /**
-       * <code>uint32 promote_level = 3;</code>
-       * @return The promoteLevel.
-       */
-      @java.lang.Override
-      public int getPromoteLevel() {
-        return promoteLevel_;
-      }
-      /**
-       * <code>uint32 promote_level = 3;</code>
-       * @param value The promoteLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPromoteLevel(int value) {
-
-        promoteLevel_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 promote_level = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPromoteLevel() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        promoteLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int exp_ ;
-      /**
-       * <code>uint32 exp = 2;</code>
-       * @return The exp.
-       */
-      @java.lang.Override
-      public int getExp() {
-        return exp_;
-      }
-      /**
-       * <code>uint32 exp = 2;</code>
-       * @param value The exp to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExp(int value) {
-
-        exp_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 exp = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearExp() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        exp_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int level_ ;
-      /**
-       * <code>uint32 level = 1;</code>
-       * @return The level.
-       */
-      @java.lang.Override
-      public int getLevel() {
-        return level_;
-      }
-      /**
-       * <code>uint32 level = 1;</code>
-       * @param value The level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevel(int value) {
-
-        level_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevel() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        level_ = 0;
         onChanged();
         return this;
       }
@@ -1344,12 +1344,12 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017Reliquary.proto\"\333\001\n\tReliquary\022&\n\036_purc" +
-      "hased_append_prop_id_list\030\007 \003(\r\022\033\n\023appen" +
-      "d_prop_id_list\030\005 \003(\r\022%\n\035_definite_append" +
-      "_prop_id_list\030\010 \003(\r\022\031\n\021_is_relic_starred" +
-      "\030\006 \001(\010\022\024\n\014main_prop_id\030\004 \001(\r\022\025\n\rpromote_" +
-      "level\030\003 \001(\r\022\013\n\003exp\030\002 \001(\r\022\r\n\005level\030\001 \001(\rB" +
+      "\n\017Reliquary.proto\"\333\001\n\tReliquary\022\r\n\005level" +
+      "\030\001 \001(\r\022\013\n\003exp\030\002 \001(\r\022\025\n\rpromote_level\030\003 \001" +
+      "(\r\022\024\n\014main_prop_id\030\004 \001(\r\022\033\n\023append_prop_" +
+      "id_list\030\005 \003(\r\022\031\n\021_is_relic_starred\030\006 \001(\010" +
+      "\022&\n\036_purchased_append_prop_id_list\030\007 \003(\r" +
+      "\022%\n\035_definite_append_prop_id_list\030\010 \003(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1361,7 +1361,7 @@ public final class ReliquaryOuterClass extends com.google.protobuf.GeneratedFile
     internal_static_Reliquary_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Reliquary_descriptor,
-        new java.lang.String[] { "PurchasedAppendPropIdList", "AppendPropIdList", "DefiniteAppendPropIdList", "IsRelicStarred", "MainPropId", "PromoteLevel", "Exp", "Level", });
+        new java.lang.String[] { "Level", "Exp", "PromoteLevel", "MainPropId", "AppendPropIdList", "IsRelicStarred", "PurchasedAppendPropIdList", "DefiniteAppendPropIdList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

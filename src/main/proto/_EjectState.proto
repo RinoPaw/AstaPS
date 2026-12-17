@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message _EjectState {
+  float PHINDIIIIFN = 4;
+  Vector NMACEPDPLLB = 8;
+  float GEIKLMNLFBB = 9;
+}

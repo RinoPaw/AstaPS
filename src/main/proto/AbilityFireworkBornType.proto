@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message AbilityFireworkBornType {
+  Vector pos = 5;
+  Vector move_dir = 10;
+  uint32 effect_index = 13;
+  Vector rot = 15;
+}

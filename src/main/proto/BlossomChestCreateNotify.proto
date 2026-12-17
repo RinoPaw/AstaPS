@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24775
+message BlossomChestCreateNotify {
+  uint32 refresh_id = 5;
+  uint32 circle_camp_id = 7;
+}

@@ -31,6 +31,24 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 dungeon_index = 1;</code>
+     * @return The dungeonIndex.
+     */
+    int getDungeonIndex();
+
+    /**
+     * <code>uint32 score = 2;</code>
+     * @return The score.
+     */
+    int getScore();
+
+    /**
+     * <code>bool is_first_pass_reward_taken = 3;</code>
+     * @return The isFirstPassRewardTaken.
+     */
+    boolean getIsFirstPassRewardTaken();
+
+    /**
      * <code>repeated uint32 last_condition_id_list = 4;</code>
      * @return A list containing the lastConditionIdList.
      */
@@ -48,34 +66,16 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
     int getLastConditionIdList(int index);
 
     /**
-     * <code>bool is_open = 6;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
-
-    /**
-     * <code>bool is_first_pass_reward_taken = 3;</code>
-     * @return The isFirstPassRewardTaken.
-     */
-    boolean getIsFirstPassRewardTaken();
-
-    /**
-     * <code>uint32 score = 2;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
      * <code>uint32 open_time = 5;</code>
      * @return The openTime.
      */
     int getOpenTime();
 
     /**
-     * <code>uint32 dungeon_index = 1;</code>
-     * @return The dungeonIndex.
+     * <code>bool is_open = 6;</code>
+     * @return The isOpen.
      */
-    int getDungeonIndex();
+    boolean getIsOpen();
   }
   /**
    * Protobuf type {@code ChannellerSlabLoopDungeonInfo}
@@ -120,6 +120,39 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
               emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.class, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.Builder.class);
     }
 
+    public static final int DUNGEON_INDEX_FIELD_NUMBER = 1;
+    private int dungeonIndex_ = 0;
+    /**
+     * <code>uint32 dungeon_index = 1;</code>
+     * @return The dungeonIndex.
+     */
+    @java.lang.Override
+    public int getDungeonIndex() {
+      return dungeonIndex_;
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 2;
+    private int score_ = 0;
+    /**
+     * <code>uint32 score = 2;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public int getScore() {
+      return score_;
+    }
+
+    public static final int IS_FIRST_PASS_REWARD_TAKEN_FIELD_NUMBER = 3;
+    private boolean isFirstPassRewardTaken_ = false;
+    /**
+     * <code>bool is_first_pass_reward_taken = 3;</code>
+     * @return The isFirstPassRewardTaken.
+     */
+    @java.lang.Override
+    public boolean getIsFirstPassRewardTaken() {
+      return isFirstPassRewardTaken_;
+    }
+
     public static final int LAST_CONDITION_ID_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList lastConditionIdList_ =
@@ -150,39 +183,6 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
     }
     private int lastConditionIdListMemoizedSerializedSize = -1;
 
-    public static final int IS_OPEN_FIELD_NUMBER = 6;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 6;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
-    public static final int IS_FIRST_PASS_REWARD_TAKEN_FIELD_NUMBER = 3;
-    private boolean isFirstPassRewardTaken_ = false;
-    /**
-     * <code>bool is_first_pass_reward_taken = 3;</code>
-     * @return The isFirstPassRewardTaken.
-     */
-    @java.lang.Override
-    public boolean getIsFirstPassRewardTaken() {
-      return isFirstPassRewardTaken_;
-    }
-
-    public static final int SCORE_FIELD_NUMBER = 2;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 2;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
     public static final int OPEN_TIME_FIELD_NUMBER = 5;
     private int openTime_ = 0;
     /**
@@ -194,15 +194,15 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
       return openTime_;
     }
 
-    public static final int DUNGEON_INDEX_FIELD_NUMBER = 1;
-    private int dungeonIndex_ = 0;
+    public static final int IS_OPEN_FIELD_NUMBER = 6;
+    private boolean isOpen_ = false;
     /**
-     * <code>uint32 dungeon_index = 1;</code>
-     * @return The dungeonIndex.
+     * <code>bool is_open = 6;</code>
+     * @return The isOpen.
      */
     @java.lang.Override
-    public int getDungeonIndex() {
-      return dungeonIndex_;
+    public boolean getIsOpen() {
+      return isOpen_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -304,18 +304,18 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo other = (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo) obj;
 
-      if (!getLastConditionIdListList()
-          .equals(other.getLastConditionIdListList())) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
-      if (getIsFirstPassRewardTaken()
-          != other.getIsFirstPassRewardTaken()) return false;
-      if (getScore()
-          != other.getScore()) return false;
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (getDungeonIndex()
           != other.getDungeonIndex()) return false;
+      if (getScore()
+          != other.getScore()) return false;
+      if (getIsFirstPassRewardTaken()
+          != other.getIsFirstPassRewardTaken()) return false;
+      if (!getLastConditionIdListList()
+          .equals(other.getLastConditionIdListList())) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -327,22 +327,22 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DUNGEON_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getDungeonIndex();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
+      hash = (37 * hash) + IS_FIRST_PASS_REWARD_TAKEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsFirstPassRewardTaken());
       if (getLastConditionIdListCount() > 0) {
         hash = (37 * hash) + LAST_CONDITION_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getLastConditionIdListList().hashCode();
       }
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
-      hash = (37 * hash) + IS_FIRST_PASS_REWARD_TAKEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsFirstPassRewardTaken());
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
-      hash = (37 * hash) + DUNGEON_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getDungeonIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -474,12 +474,12 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        lastConditionIdList_ = emptyIntList();
-        isOpen_ = false;
-        isFirstPassRewardTaken_ = false;
-        score_ = 0;
-        openTime_ = 0;
         dungeonIndex_ = 0;
+        score_ = 0;
+        isFirstPassRewardTaken_ = false;
+        lastConditionIdList_ = emptyIntList();
+        openTime_ = 0;
+        isOpen_ = false;
         return this;
       }
 
@@ -514,23 +514,23 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          lastConditionIdList_.makeImmutable();
-          result.lastConditionIdList_ = lastConditionIdList_;
+          result.dungeonIndex_ = dungeonIndex_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.score_ = score_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isFirstPassRewardTaken_ = isFirstPassRewardTaken_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.score_ = score_;
+          lastConditionIdList_.makeImmutable();
+          result.lastConditionIdList_ = lastConditionIdList_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.openTime_ = openTime_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.dungeonIndex_ = dungeonIndex_;
+          result.isOpen_ = isOpen_;
         }
       }
 
@@ -546,31 +546,31 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo other) {
         if (other == emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.getDefaultInstance()) return this;
+        if (other.getDungeonIndex() != 0) {
+          setDungeonIndex(other.getDungeonIndex());
+        }
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
+        }
+        if (other.getIsFirstPassRewardTaken() != false) {
+          setIsFirstPassRewardTaken(other.getIsFirstPassRewardTaken());
+        }
         if (!other.lastConditionIdList_.isEmpty()) {
           if (lastConditionIdList_.isEmpty()) {
             lastConditionIdList_ = other.lastConditionIdList_;
             lastConditionIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000008;
           } else {
             ensureLastConditionIdListIsMutable();
             lastConditionIdList_.addAll(other.lastConditionIdList_);
           }
           onChanged();
         }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
-        }
-        if (other.getIsFirstPassRewardTaken() != false) {
-          setIsFirstPassRewardTaken(other.getIsFirstPassRewardTaken());
-        }
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
-        }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
         }
-        if (other.getDungeonIndex() != 0) {
-          setDungeonIndex(other.getDungeonIndex());
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -598,12 +598,12 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
                 break;
               case 8: {
                 dungeonIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 score_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -634,7 +634,7 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
               } // case 40
               case 48: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               default: {
@@ -654,118 +654,66 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList lastConditionIdList_ = emptyIntList();
-      private void ensureLastConditionIdListIsMutable() {
-        if (!lastConditionIdList_.isModifiable()) {
-          lastConditionIdList_ = makeMutableCopy(lastConditionIdList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int dungeonIndex_ ;
       /**
-       * <code>repeated uint32 last_condition_id_list = 4;</code>
-       * @return A list containing the lastConditionIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getLastConditionIdListList() {
-        lastConditionIdList_.makeImmutable();
-        return lastConditionIdList_;
-      }
-      /**
-       * <code>repeated uint32 last_condition_id_list = 4;</code>
-       * @return The count of lastConditionIdList.
-       */
-      public int getLastConditionIdListCount() {
-        return lastConditionIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 last_condition_id_list = 4;</code>
-       * @param index The index of the element to return.
-       * @return The lastConditionIdList at the given index.
-       */
-      public int getLastConditionIdList(int index) {
-        return lastConditionIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 last_condition_id_list = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The lastConditionIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLastConditionIdList(
-          int index, int value) {
-
-        ensureLastConditionIdListIsMutable();
-        lastConditionIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 last_condition_id_list = 4;</code>
-       * @param value The lastConditionIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addLastConditionIdList(int value) {
-
-        ensureLastConditionIdListIsMutable();
-        lastConditionIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 last_condition_id_list = 4;</code>
-       * @param values The lastConditionIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllLastConditionIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureLastConditionIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, lastConditionIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 last_condition_id_list = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLastConditionIdList() {
-        lastConditionIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 6;</code>
-       * @return The isOpen.
+       * <code>uint32 dungeon_index = 1;</code>
+       * @return The dungeonIndex.
        */
       @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
+      public int getDungeonIndex() {
+        return dungeonIndex_;
       }
       /**
-       * <code>bool is_open = 6;</code>
-       * @param value The isOpen to set.
+       * <code>uint32 dungeon_index = 1;</code>
+       * @param value The dungeonIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setIsOpen(boolean value) {
+      public Builder setDungeonIndex(int value) {
 
-        isOpen_ = value;
+        dungeonIndex_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 dungeon_index = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDungeonIndex() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        dungeonIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int score_ ;
+      /**
+       * <code>uint32 score = 2;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+      /**
+       * <code>uint32 score = 2;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(int value) {
+
+        score_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_open = 6;</code>
+       * <code>uint32 score = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsOpen() {
+      public Builder clearScore() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        isOpen_ = false;
+        score_ = 0;
         onChanged();
         return this;
       }
@@ -802,34 +750,86 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
         return this;
       }
 
-      private int score_ ;
-      /**
-       * <code>uint32 score = 2;</code>
-       * @return The score.
-       */
-      @java.lang.Override
-      public int getScore() {
-        return score_;
+      private com.google.protobuf.Internal.IntList lastConditionIdList_ = emptyIntList();
+      private void ensureLastConditionIdListIsMutable() {
+        if (!lastConditionIdList_.isModifiable()) {
+          lastConditionIdList_ = makeMutableCopy(lastConditionIdList_);
+        }
+        bitField0_ |= 0x00000008;
       }
       /**
-       * <code>uint32 score = 2;</code>
-       * @param value The score to set.
+       * <code>repeated uint32 last_condition_id_list = 4;</code>
+       * @return A list containing the lastConditionIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getLastConditionIdListList() {
+        lastConditionIdList_.makeImmutable();
+        return lastConditionIdList_;
+      }
+      /**
+       * <code>repeated uint32 last_condition_id_list = 4;</code>
+       * @return The count of lastConditionIdList.
+       */
+      public int getLastConditionIdListCount() {
+        return lastConditionIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 last_condition_id_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The lastConditionIdList at the given index.
+       */
+      public int getLastConditionIdList(int index) {
+        return lastConditionIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 last_condition_id_list = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The lastConditionIdList to set.
        * @return This builder for chaining.
        */
-      public Builder setScore(int value) {
+      public Builder setLastConditionIdList(
+          int index, int value) {
 
-        score_ = value;
+        ensureLastConditionIdListIsMutable();
+        lastConditionIdList_.setInt(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 score = 2;</code>
+       * <code>repeated uint32 last_condition_id_list = 4;</code>
+       * @param value The lastConditionIdList to add.
        * @return This builder for chaining.
        */
-      public Builder clearScore() {
+      public Builder addLastConditionIdList(int value) {
+
+        ensureLastConditionIdListIsMutable();
+        lastConditionIdList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 last_condition_id_list = 4;</code>
+       * @param values The lastConditionIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllLastConditionIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureLastConditionIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, lastConditionIdList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 last_condition_id_list = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLastConditionIdList() {
+        lastConditionIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
-        score_ = 0;
         onChanged();
         return this;
       }
@@ -866,34 +866,34 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
         return this;
       }
 
-      private int dungeonIndex_ ;
+      private boolean isOpen_ ;
       /**
-       * <code>uint32 dungeon_index = 1;</code>
-       * @return The dungeonIndex.
+       * <code>bool is_open = 6;</code>
+       * @return The isOpen.
        */
       @java.lang.Override
-      public int getDungeonIndex() {
-        return dungeonIndex_;
+      public boolean getIsOpen() {
+        return isOpen_;
       }
       /**
-       * <code>uint32 dungeon_index = 1;</code>
-       * @param value The dungeonIndex to set.
+       * <code>bool is_open = 6;</code>
+       * @param value The isOpen to set.
        * @return This builder for chaining.
        */
-      public Builder setDungeonIndex(int value) {
+      public Builder setIsOpen(boolean value) {
 
-        dungeonIndex_ = value;
+        isOpen_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 dungeon_index = 1;</code>
+       * <code>bool is_open = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDungeonIndex() {
+      public Builder clearIsOpen() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        dungeonIndex_ = 0;
+        isOpen_ = false;
         onChanged();
         return this;
       }
@@ -964,11 +964,11 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n#ChannellerSlabLoopDungeonInfo.proto\"\255\001" +
-      "\n\035ChannellerSlabLoopDungeonInfo\022\036\n\026last_" +
-      "condition_id_list\030\004 \003(\r\022\017\n\007is_open\030\006 \001(\010" +
-      "\022\"\n\032is_first_pass_reward_taken\030\003 \001(\010\022\r\n\005" +
-      "score\030\002 \001(\r\022\021\n\topen_time\030\005 \001(\r\022\025\n\rdungeo" +
-      "n_index\030\001 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "\n\035ChannellerSlabLoopDungeonInfo\022\025\n\rdunge" +
+      "on_index\030\001 \001(\r\022\r\n\005score\030\002 \001(\r\022\"\n\032is_firs" +
+      "t_pass_reward_taken\030\003 \001(\010\022\036\n\026last_condit" +
+      "ion_id_list\030\004 \003(\r\022\021\n\topen_time\030\005 \001(\r\022\017\n\007" +
+      "is_open\030\006 \001(\010B\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -980,7 +980,7 @@ public final class ChannellerSlabLoopDungeonInfoOuterClass extends com.google.pr
     internal_static_ChannellerSlabLoopDungeonInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChannellerSlabLoopDungeonInfo_descriptor,
-        new java.lang.String[] { "LastConditionIdList", "IsOpen", "IsFirstPassRewardTaken", "Score", "OpenTime", "DungeonIndex", });
+        new java.lang.String[] { "DungeonIndex", "Score", "IsFirstPassRewardTaken", "LastConditionIdList", "OpenTime", "IsOpen", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

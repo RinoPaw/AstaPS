@@ -31,18 +31,6 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string sender = 3;</code>
-     * @return The sender.
-     */
-    java.lang.String getSender();
-    /**
-     * <code>string sender = 3;</code>
-     * @return The bytes for sender.
-     */
-    com.google.protobuf.ByteString
-        getSenderBytes();
-
-    /**
      * <code>string title = 1;</code>
      * @return The title.
      */
@@ -65,6 +53,18 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
      */
     com.google.protobuf.ByteString
         getContentBytes();
+
+    /**
+     * <code>string sender = 3;</code>
+     * @return The sender.
+     */
+    java.lang.String getSender();
+    /**
+     * <code>string sender = 3;</code>
+     * @return The bytes for sender.
+     */
+    com.google.protobuf.ByteString
+        getSenderBytes();
   }
   /**
    * Protobuf type {@code MailTextContent}
@@ -88,9 +88,9 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private MailTextContent() {
-      sender_ = "";
       title_ = "";
       content_ = "";
+      sender_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -109,45 +109,6 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
       return emu.grasscutter.net.proto.MailTextContentOuterClass.internal_static_MailTextContent_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.class, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder.class);
-    }
-
-    public static final int SENDER_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object sender_ = "";
-    /**
-     * <code>string sender = 3;</code>
-     * @return The sender.
-     */
-    @java.lang.Override
-    public java.lang.String getSender() {
-      java.lang.Object ref = sender_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        sender_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string sender = 3;</code>
-     * @return The bytes for sender.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getSenderBytes() {
-      java.lang.Object ref = sender_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        sender_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
     }
 
     public static final int TITLE_FIELD_NUMBER = 1;
@@ -228,6 +189,45 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
       }
     }
 
+    public static final int SENDER_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object sender_ = "";
+    /**
+     * <code>string sender = 3;</code>
+     * @return The sender.
+     */
+    @java.lang.Override
+    public java.lang.String getSender() {
+      java.lang.Object ref = sender_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        sender_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string sender = 3;</code>
+     * @return The bytes for sender.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSenderBytes() {
+      java.lang.Object ref = sender_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        sender_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -288,12 +288,12 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent other = (emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent) obj;
 
-      if (!getSender()
-          .equals(other.getSender())) return false;
       if (!getTitle()
           .equals(other.getTitle())) return false;
       if (!getContent()
           .equals(other.getContent())) return false;
+      if (!getSender()
+          .equals(other.getSender())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -305,12 +305,12 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SENDER_FIELD_NUMBER;
-      hash = (53 * hash) + getSender().hashCode();
       hash = (37 * hash) + TITLE_FIELD_NUMBER;
       hash = (53 * hash) + getTitle().hashCode();
       hash = (37 * hash) + CONTENT_FIELD_NUMBER;
       hash = (53 * hash) + getContent().hashCode();
+      hash = (37 * hash) + SENDER_FIELD_NUMBER;
+      hash = (53 * hash) + getSender().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -442,9 +442,9 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        sender_ = "";
         title_ = "";
         content_ = "";
+        sender_ = "";
         return this;
       }
 
@@ -479,13 +479,13 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.sender_ = sender_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.title_ = title_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.content_ = content_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.sender_ = sender_;
         }
       }
 
@@ -501,18 +501,18 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent other) {
         if (other == emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance()) return this;
-        if (!other.getSender().isEmpty()) {
-          sender_ = other.sender_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
         if (!other.getTitle().isEmpty()) {
           title_ = other.title_;
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         if (!other.getContent().isEmpty()) {
           content_ = other.content_;
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        if (!other.getSender().isEmpty()) {
+          sender_ = other.sender_;
           bitField0_ |= 0x00000004;
           onChanged();
         }
@@ -542,17 +542,17 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
                 break;
               case 10: {
                 title_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
                 content_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
                 sender_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               default: {
@@ -571,78 +571,6 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
         return this;
       }
       private int bitField0_;
-
-      private java.lang.Object sender_ = "";
-      /**
-       * <code>string sender = 3;</code>
-       * @return The sender.
-       */
-      public java.lang.String getSender() {
-        java.lang.Object ref = sender_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          sender_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string sender = 3;</code>
-       * @return The bytes for sender.
-       */
-      public com.google.protobuf.ByteString
-          getSenderBytes() {
-        java.lang.Object ref = sender_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          sender_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string sender = 3;</code>
-       * @param value The sender to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSender(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        sender_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string sender = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSender() {
-        sender_ = getDefaultInstance().getSender();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string sender = 3;</code>
-       * @param value The bytes for sender to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSenderBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        sender_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
 
       private java.lang.Object title_ = "";
       /**
@@ -687,7 +615,7 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         title_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -697,7 +625,7 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearTitle() {
         title_ = getDefaultInstance().getTitle();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -711,7 +639,7 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         title_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -759,7 +687,7 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         content_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -769,7 +697,7 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearContent() {
         content_ = getDefaultInstance().getContent();
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -783,6 +711,78 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         content_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object sender_ = "";
+      /**
+       * <code>string sender = 3;</code>
+       * @return The sender.
+       */
+      public java.lang.String getSender() {
+        java.lang.Object ref = sender_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          sender_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string sender = 3;</code>
+       * @return The bytes for sender.
+       */
+      public com.google.protobuf.ByteString
+          getSenderBytes() {
+        java.lang.Object ref = sender_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          sender_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string sender = 3;</code>
+       * @param value The sender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSender(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        sender_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string sender = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSender() {
+        sender_ = getDefaultInstance().getSender();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string sender = 3;</code>
+       * @param value The bytes for sender to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSenderBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        sender_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
@@ -854,8 +854,8 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025MailTextContent.proto\"A\n\017MailTextConte" +
-      "nt\022\016\n\006sender\030\003 \001(\t\022\r\n\005title\030\001 \001(\t\022\017\n\007con" +
-      "tent\030\002 \001(\tB\033\n\031emu.grasscutter.net.protob" +
+      "nt\022\r\n\005title\030\001 \001(\t\022\017\n\007content\030\002 \001(\t\022\016\n\006se" +
+      "nder\030\003 \001(\tB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -867,7 +867,7 @@ public final class MailTextContentOuterClass extends com.google.protobuf.Generat
     internal_static_MailTextContent_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MailTextContent_descriptor,
-        new java.lang.String[] { "Sender", "Title", "Content", });
+        new java.lang.String[] { "Title", "Content", "Sender", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

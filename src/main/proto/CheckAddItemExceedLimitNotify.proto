@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemExceedLimitMsgType.proto";
+
+// CmdId: 29343
+message CheckAddItemExceedLimitNotify {
+  ItemExceedLimitMsgType msg_type = 6;
+  repeated uint32 FBNGBNEGKDL = 8;
+  uint32 reason = 9;
+  bool is_drop = 13;
+  repeated uint32 BMOJCJKAAFE = 15;
+}

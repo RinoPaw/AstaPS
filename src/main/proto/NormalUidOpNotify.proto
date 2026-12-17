@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27978
+message NormalUidOpNotify {
+  uint32 duration = 7;
+  repeated uint32 param_list = 11;
+  uint32 param_index = 14;
+  repeated uint32 param_uid_list = 15;
+}

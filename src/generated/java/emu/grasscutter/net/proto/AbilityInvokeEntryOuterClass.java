@@ -31,77 +31,77 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bytes ability_data = 2;</code>
-     * @return The abilityData.
-     */
-    com.google.protobuf.ByteString getAbilityData();
-
-    /**
-     * <code>.AbilityInvokeEntryHead head = 5;</code>
+     * <code>.AbilityInvokeEntryHead head = 1;</code>
      * @return Whether the head field is set.
      */
     boolean hasHead();
     /**
-     * <code>.AbilityInvokeEntryHead head = 5;</code>
+     * <code>.AbilityInvokeEntryHead head = 1;</code>
      * @return The head.
      */
     emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead getHead();
     /**
-     * <code>.AbilityInvokeEntryHead head = 5;</code>
+     * <code>.AbilityInvokeEntryHead head = 1;</code>
      */
     emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHeadOrBuilder getHeadOrBuilder();
 
     /**
-     * <code>.ForwardType forward_type = 11;</code>
-     * @return The enum numeric value on the wire for forwardType.
-     */
-    int getForwardTypeValue();
-    /**
-     * <code>.ForwardType forward_type = 11;</code>
-     * @return The forwardType.
-     */
-    emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
-
-    /**
-     * <code>.AbilityInvokeArgument argument_type = 1;</code>
-     * @return The enum numeric value on the wire for argumentType.
-     */
-    int getArgumentTypeValue();
-    /**
-     * <code>.AbilityInvokeArgument argument_type = 1;</code>
-     * @return The argumentType.
-     */
-    emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument getArgumentType();
-
-    /**
-     * <code>double total_tick_time = 12;</code>
-     * @return The totalTickTime.
-     */
-    double getTotalTickTime();
-
-    /**
-     * <code>uint32 forward_peer = 4;</code>
-     * @return The forwardPeer.
-     */
-    int getForwardPeer();
-
-    /**
-     * <code>uint32 entity_id = 7;</code>
-     * @return The entityId.
-     */
-    int getEntityId();
-
-    /**
-     * <code>bool is_ignore_auth = 6;</code>
+     * <code>bool is_ignore_auth = 2;</code>
      * @return The isIgnoreAuth.
      */
     boolean getIsIgnoreAuth();
 
     /**
-     * <code>uint32 event_id = 14;</code>
+     * <code>uint32 event_id = 6;</code>
      * @return The eventId.
      */
     int getEventId();
+
+    /**
+     * <code>.AbilityInvokeArgument argument_type = 7;</code>
+     * @return The enum numeric value on the wire for argumentType.
+     */
+    int getArgumentTypeValue();
+    /**
+     * <code>.AbilityInvokeArgument argument_type = 7;</code>
+     * @return The argumentType.
+     */
+    emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument getArgumentType();
+
+    /**
+     * <code>.ForwardType forward_type = 9;</code>
+     * @return The enum numeric value on the wire for forwardType.
+     */
+    int getForwardTypeValue();
+    /**
+     * <code>.ForwardType forward_type = 9;</code>
+     * @return The forwardType.
+     */
+    emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
+
+    /**
+     * <code>double total_tick_time = 11;</code>
+     * @return The totalTickTime.
+     */
+    double getTotalTickTime();
+
+    /**
+     * <code>uint32 entity_id = 12;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
+
+    /**
+     * <code>uint32 forward_peer = 13;</code>
+     * @return The forwardPeer.
+     */
+    int getForwardPeer();
+
+    /**
+     * <code>bytes ability_data = 14;</code>
+     * @return The abilityData.
+     */
+    com.google.protobuf.ByteString getAbilityData();
   }
   /**
    * Protobuf type {@code AbilityInvokeEntry}
@@ -125,9 +125,9 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private AbilityInvokeEntry() {
-      abilityData_ = com.google.protobuf.ByteString.EMPTY;
-      forwardType_ = 0;
       argumentType_ = 0;
+      forwardType_ = 0;
+      abilityData_ = com.google.protobuf.ByteString.EMPTY;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -149,21 +149,10 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int ABILITY_DATA_FIELD_NUMBER = 2;
-    private com.google.protobuf.ByteString abilityData_ = com.google.protobuf.ByteString.EMPTY;
-    /**
-     * <code>bytes ability_data = 2;</code>
-     * @return The abilityData.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString getAbilityData() {
-      return abilityData_;
-    }
-
-    public static final int HEAD_FIELD_NUMBER = 5;
+    public static final int HEAD_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead head_;
     /**
-     * <code>.AbilityInvokeEntryHead head = 5;</code>
+     * <code>.AbilityInvokeEntryHead head = 1;</code>
      * @return Whether the head field is set.
      */
     @java.lang.Override
@@ -171,7 +160,7 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AbilityInvokeEntryHead head = 5;</code>
+     * <code>.AbilityInvokeEntryHead head = 1;</code>
      * @return The head.
      */
     @java.lang.Override
@@ -179,86 +168,17 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       return head_ == null ? emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead.getDefaultInstance() : head_;
     }
     /**
-     * <code>.AbilityInvokeEntryHead head = 5;</code>
+     * <code>.AbilityInvokeEntryHead head = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHeadOrBuilder getHeadOrBuilder() {
       return head_ == null ? emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead.getDefaultInstance() : head_;
     }
 
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 11;
-    private int forwardType_ = 0;
-    /**
-     * <code>.ForwardType forward_type = 11;</code>
-     * @return The enum numeric value on the wire for forwardType.
-     */
-    @java.lang.Override public int getForwardTypeValue() {
-      return forwardType_;
-    }
-    /**
-     * <code>.ForwardType forward_type = 11;</code>
-     * @return The forwardType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
-      emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
-      return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
-    }
-
-    public static final int ARGUMENT_TYPE_FIELD_NUMBER = 1;
-    private int argumentType_ = 0;
-    /**
-     * <code>.AbilityInvokeArgument argument_type = 1;</code>
-     * @return The enum numeric value on the wire for argumentType.
-     */
-    @java.lang.Override public int getArgumentTypeValue() {
-      return argumentType_;
-    }
-    /**
-     * <code>.AbilityInvokeArgument argument_type = 1;</code>
-     * @return The argumentType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument getArgumentType() {
-      emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument result = emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument.forNumber(argumentType_);
-      return result == null ? emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument.UNRECOGNIZED : result;
-    }
-
-    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 12;
-    private double totalTickTime_ = 0D;
-    /**
-     * <code>double total_tick_time = 12;</code>
-     * @return The totalTickTime.
-     */
-    @java.lang.Override
-    public double getTotalTickTime() {
-      return totalTickTime_;
-    }
-
-    public static final int FORWARD_PEER_FIELD_NUMBER = 4;
-    private int forwardPeer_ = 0;
-    /**
-     * <code>uint32 forward_peer = 4;</code>
-     * @return The forwardPeer.
-     */
-    @java.lang.Override
-    public int getForwardPeer() {
-      return forwardPeer_;
-    }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 7;
-    private int entityId_ = 0;
-    /**
-     * <code>uint32 entity_id = 7;</code>
-     * @return The entityId.
-     */
-    @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
-    }
-
-    public static final int IS_IGNORE_AUTH_FIELD_NUMBER = 6;
+    public static final int IS_IGNORE_AUTH_FIELD_NUMBER = 2;
     private boolean isIgnoreAuth_ = false;
     /**
-     * <code>bool is_ignore_auth = 6;</code>
+     * <code>bool is_ignore_auth = 2;</code>
      * @return The isIgnoreAuth.
      */
     @java.lang.Override
@@ -266,15 +186,95 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       return isIgnoreAuth_;
     }
 
-    public static final int EVENT_ID_FIELD_NUMBER = 14;
+    public static final int EVENT_ID_FIELD_NUMBER = 6;
     private int eventId_ = 0;
     /**
-     * <code>uint32 event_id = 14;</code>
+     * <code>uint32 event_id = 6;</code>
      * @return The eventId.
      */
     @java.lang.Override
     public int getEventId() {
       return eventId_;
+    }
+
+    public static final int ARGUMENT_TYPE_FIELD_NUMBER = 7;
+    private int argumentType_ = 0;
+    /**
+     * <code>.AbilityInvokeArgument argument_type = 7;</code>
+     * @return The enum numeric value on the wire for argumentType.
+     */
+    @java.lang.Override public int getArgumentTypeValue() {
+      return argumentType_;
+    }
+    /**
+     * <code>.AbilityInvokeArgument argument_type = 7;</code>
+     * @return The argumentType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument getArgumentType() {
+      emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument result = emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument.forNumber(argumentType_);
+      return result == null ? emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument.UNRECOGNIZED : result;
+    }
+
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 9;
+    private int forwardType_ = 0;
+    /**
+     * <code>.ForwardType forward_type = 9;</code>
+     * @return The enum numeric value on the wire for forwardType.
+     */
+    @java.lang.Override public int getForwardTypeValue() {
+      return forwardType_;
+    }
+    /**
+     * <code>.ForwardType forward_type = 9;</code>
+     * @return The forwardType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
+      emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
+      return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
+    }
+
+    public static final int TOTAL_TICK_TIME_FIELD_NUMBER = 11;
+    private double totalTickTime_ = 0D;
+    /**
+     * <code>double total_tick_time = 11;</code>
+     * @return The totalTickTime.
+     */
+    @java.lang.Override
+    public double getTotalTickTime() {
+      return totalTickTime_;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 12;
+    private int entityId_ = 0;
+    /**
+     * <code>uint32 entity_id = 12;</code>
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
+    }
+
+    public static final int FORWARD_PEER_FIELD_NUMBER = 13;
+    private int forwardPeer_ = 0;
+    /**
+     * <code>uint32 forward_peer = 13;</code>
+     * @return The forwardPeer.
+     */
+    @java.lang.Override
+    public int getForwardPeer() {
+      return forwardPeer_;
+    }
+
+    public static final int ABILITY_DATA_FIELD_NUMBER = 14;
+    private com.google.protobuf.ByteString abilityData_ = com.google.protobuf.ByteString.EMPTY;
+    /**
+     * <code>bytes ability_data = 14;</code>
+     * @return The abilityData.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString getAbilityData() {
+      return abilityData_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -291,72 +291,72 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (argumentType_ != emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument.AbilityInvokeArgument_ABILITY_NONE.getNumber()) {
-        output.writeEnum(1, argumentType_);
-      }
-      if (!abilityData_.isEmpty()) {
-        output.writeBytes(2, abilityData_);
-      }
-      if (forwardPeer_ != 0) {
-        output.writeUInt32(4, forwardPeer_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getHead());
+        output.writeMessage(1, getHead());
       }
       if (isIgnoreAuth_ != false) {
-        output.writeBool(6, isIgnoreAuth_);
-      }
-      if (entityId_ != 0) {
-        output.writeUInt32(7, entityId_);
-      }
-      if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(11, forwardType_);
-      }
-      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
-        output.writeDouble(12, totalTickTime_);
+        output.writeBool(2, isIgnoreAuth_);
       }
       if (eventId_ != 0) {
-        output.writeUInt32(14, eventId_);
+        output.writeUInt32(6, eventId_);
+      }
+      if (argumentType_ != emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument.AbilityInvokeArgument_ABILITY_NONE.getNumber()) {
+        output.writeEnum(7, argumentType_);
+      }
+      if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
+        output.writeEnum(9, forwardType_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
+        output.writeDouble(11, totalTickTime_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(12, entityId_);
+      }
+      if (forwardPeer_ != 0) {
+        output.writeUInt32(13, forwardPeer_);
+      }
+      if (!abilityData_.isEmpty()) {
+        output.writeBytes(14, abilityData_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (argumentType_ != emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument.AbilityInvokeArgument_ABILITY_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, argumentType_);
-      }
-      if (!abilityData_.isEmpty()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(2, abilityData_);
-      }
-      if (forwardPeer_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, forwardPeer_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getHead());
+          .computeMessageSize(1, getHead());
       }
       if (isIgnoreAuth_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isIgnoreAuth_);
-      }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, entityId_);
-      }
-      if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(11, forwardType_);
-      }
-      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeDoubleSize(12, totalTickTime_);
+          .computeBoolSize(2, isIgnoreAuth_);
       }
       if (eventId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, eventId_);
+          .computeUInt32Size(6, eventId_);
+      }
+      if (argumentType_ != emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument.AbilityInvokeArgument_ABILITY_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(7, argumentType_);
+      }
+      if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(9, forwardType_);
+      }
+      if (java.lang.Double.doubleToRawLongBits(totalTickTime_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeDoubleSize(11, totalTickTime_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, entityId_);
+      }
+      if (forwardPeer_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, forwardPeer_);
+      }
+      if (!abilityData_.isEmpty()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBytesSize(14, abilityData_);
       }
       return size;
     }
@@ -382,26 +382,26 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry other = (emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry) obj;
 
-      if (!getAbilityData()
-          .equals(other.getAbilityData())) return false;
       if (hasHead() != other.hasHead()) return false;
       if (hasHead()) {
         if (!getHead()
             .equals(other.getHead())) return false;
       }
-      if (forwardType_ != other.forwardType_) return false;
-      if (argumentType_ != other.argumentType_) return false;
-      if (java.lang.Double.doubleToLongBits(getTotalTickTime())
-          != java.lang.Double.doubleToLongBits(
-              other.getTotalTickTime())) return false;
-      if (getForwardPeer()
-          != other.getForwardPeer()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
       if (getIsIgnoreAuth()
           != other.getIsIgnoreAuth()) return false;
       if (getEventId()
           != other.getEventId()) return false;
+      if (argumentType_ != other.argumentType_) return false;
+      if (forwardType_ != other.forwardType_) return false;
+      if (java.lang.Double.doubleToLongBits(getTotalTickTime())
+          != java.lang.Double.doubleToLongBits(
+              other.getTotalTickTime())) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
+      if (getForwardPeer()
+          != other.getForwardPeer()) return false;
+      if (!getAbilityData()
+          .equals(other.getAbilityData())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -413,28 +413,28 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ABILITY_DATA_FIELD_NUMBER;
-      hash = (53 * hash) + getAbilityData().hashCode();
       if (hasHead()) {
         hash = (37 * hash) + HEAD_FIELD_NUMBER;
         hash = (53 * hash) + getHead().hashCode();
       }
-      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + forwardType_;
-      hash = (37 * hash) + ARGUMENT_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + argumentType_;
-      hash = (37 * hash) + TOTAL_TICK_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          java.lang.Double.doubleToLongBits(getTotalTickTime()));
-      hash = (37 * hash) + FORWARD_PEER_FIELD_NUMBER;
-      hash = (53 * hash) + getForwardPeer();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
       hash = (37 * hash) + IS_IGNORE_AUTH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsIgnoreAuth());
       hash = (37 * hash) + EVENT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getEventId();
+      hash = (37 * hash) + ARGUMENT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + argumentType_;
+      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + forwardType_;
+      hash = (37 * hash) + TOTAL_TICK_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          java.lang.Double.doubleToLongBits(getTotalTickTime()));
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
+      hash = (37 * hash) + FORWARD_PEER_FIELD_NUMBER;
+      hash = (53 * hash) + getForwardPeer();
+      hash = (37 * hash) + ABILITY_DATA_FIELD_NUMBER;
+      hash = (53 * hash) + getAbilityData().hashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -572,19 +572,19 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        abilityData_ = com.google.protobuf.ByteString.EMPTY;
         head_ = null;
         if (headBuilder_ != null) {
           headBuilder_.dispose();
           headBuilder_ = null;
         }
-        forwardType_ = 0;
-        argumentType_ = 0;
-        totalTickTime_ = 0D;
-        forwardPeer_ = 0;
-        entityId_ = 0;
         isIgnoreAuth_ = false;
         eventId_ = 0;
+        argumentType_ = 0;
+        forwardType_ = 0;
+        totalTickTime_ = 0D;
+        entityId_ = 0;
+        forwardPeer_ = 0;
+        abilityData_ = com.google.protobuf.ByteString.EMPTY;
         return this;
       }
 
@@ -618,36 +618,36 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
 
       private void buildPartial0(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.abilityData_ = abilityData_;
-        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.head_ = headBuilder_ == null
               ? head_
               : headBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isIgnoreAuth_ = isIgnoreAuth_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.forwardType_ = forwardType_;
+          result.eventId_ = eventId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.argumentType_ = argumentType_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.totalTickTime_ = totalTickTime_;
+          result.forwardType_ = forwardType_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.forwardPeer_ = forwardPeer_;
+          result.totalTickTime_ = totalTickTime_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isIgnoreAuth_ = isIgnoreAuth_;
+          result.forwardPeer_ = forwardPeer_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.eventId_ = eventId_;
+          result.abilityData_ = abilityData_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -664,32 +664,32 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry other) {
         if (other == emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass.AbilityInvokeEntry.getDefaultInstance()) return this;
-        if (!other.getAbilityData().isEmpty()) {
-          setAbilityData(other.getAbilityData());
-        }
         if (other.hasHead()) {
           mergeHead(other.getHead());
-        }
-        if (other.forwardType_ != 0) {
-          setForwardTypeValue(other.getForwardTypeValue());
-        }
-        if (other.argumentType_ != 0) {
-          setArgumentTypeValue(other.getArgumentTypeValue());
-        }
-        if (java.lang.Double.doubleToRawLongBits(other.getTotalTickTime()) != 0) {
-          setTotalTickTime(other.getTotalTickTime());
-        }
-        if (other.getForwardPeer() != 0) {
-          setForwardPeer(other.getForwardPeer());
-        }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
         }
         if (other.getIsIgnoreAuth() != false) {
           setIsIgnoreAuth(other.getIsIgnoreAuth());
         }
         if (other.getEventId() != 0) {
           setEventId(other.getEventId());
+        }
+        if (other.argumentType_ != 0) {
+          setArgumentTypeValue(other.getArgumentTypeValue());
+        }
+        if (other.forwardType_ != 0) {
+          setForwardTypeValue(other.getForwardTypeValue());
+        }
+        if (java.lang.Double.doubleToRawLongBits(other.getTotalTickTime()) != 0) {
+          setTotalTickTime(other.getTotalTickTime());
+        }
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
+        if (other.getForwardPeer() != 0) {
+          setForwardPeer(other.getForwardPeer());
+        }
+        if (!other.getAbilityData().isEmpty()) {
+          setAbilityData(other.getAbilityData());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -715,53 +715,53 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 8: {
-                argumentType_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 18: {
-                abilityData_ = input.readBytes();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 18
-              case 32: {
-                forwardPeer_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 32
-              case 42: {
+              case 10: {
                 input.readMessage(
                     internalGetHeadFieldBuilder().getBuilder(),
                     extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 16: {
+                isIgnoreAuth_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 42
+              } // case 16
               case 48: {
-                isIgnoreAuth_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                eventId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 48
               case 56: {
+                argumentType_ = input.readEnum();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 56
+              case 72: {
+                forwardType_ = input.readEnum();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 72
+              case 89: {
+                totalTickTime_ = input.readDouble();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 89
+              case 96: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 56
-              case 88: {
-                forwardType_ = input.readEnum();
-                bitField0_ |= 0x00000004;
+              } // case 96
+              case 104: {
+                forwardPeer_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
                 break;
-              } // case 88
-              case 97: {
-                totalTickTime_ = input.readDouble();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 97
-              case 112: {
-                eventId_ = input.readUInt32();
+              } // case 104
+              case 114: {
+                abilityData_ = input.readBytes();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 112
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -779,50 +779,18 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private com.google.protobuf.ByteString abilityData_ = com.google.protobuf.ByteString.EMPTY;
-      /**
-       * <code>bytes ability_data = 2;</code>
-       * @return The abilityData.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString getAbilityData() {
-        return abilityData_;
-      }
-      /**
-       * <code>bytes ability_data = 2;</code>
-       * @param value The abilityData to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAbilityData(com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        abilityData_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bytes ability_data = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAbilityData() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        abilityData_ = getDefaultInstance().getAbilityData();
-        onChanged();
-        return this;
-      }
-
       private emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead head_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead, emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead.Builder, emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHeadOrBuilder> headBuilder_;
       /**
-       * <code>.AbilityInvokeEntryHead head = 5;</code>
+       * <code>.AbilityInvokeEntryHead head = 1;</code>
        * @return Whether the head field is set.
        */
       public boolean hasHead() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AbilityInvokeEntryHead head = 5;</code>
+       * <code>.AbilityInvokeEntryHead head = 1;</code>
        * @return The head.
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead getHead() {
@@ -833,7 +801,7 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.AbilityInvokeEntryHead head = 5;</code>
+       * <code>.AbilityInvokeEntryHead head = 1;</code>
        */
       public Builder setHead(emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead value) {
         if (headBuilder_ == null) {
@@ -842,12 +810,12 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         } else {
           headBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.AbilityInvokeEntryHead head = 5;</code>
+       * <code>.AbilityInvokeEntryHead head = 1;</code>
        */
       public Builder setHead(
           emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead.Builder builderForValue) {
@@ -856,16 +824,16 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         } else {
           headBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.AbilityInvokeEntryHead head = 5;</code>
+       * <code>.AbilityInvokeEntryHead head = 1;</code>
        */
       public Builder mergeHead(emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead value) {
         if (headBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             head_ != null &&
             head_ != emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead.getDefaultInstance()) {
             getHeadBuilder().mergeFrom(value);
@@ -876,16 +844,16 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
           headBuilder_.mergeFrom(value);
         }
         if (head_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AbilityInvokeEntryHead head = 5;</code>
+       * <code>.AbilityInvokeEntryHead head = 1;</code>
        */
       public Builder clearHead() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         head_ = null;
         if (headBuilder_ != null) {
           headBuilder_.dispose();
@@ -895,15 +863,15 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilityInvokeEntryHead head = 5;</code>
+       * <code>.AbilityInvokeEntryHead head = 1;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead.Builder getHeadBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetHeadFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityInvokeEntryHead head = 5;</code>
+       * <code>.AbilityInvokeEntryHead head = 1;</code>
        */
       public emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHeadOrBuilder getHeadOrBuilder() {
         if (headBuilder_ != null) {
@@ -914,7 +882,7 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.AbilityInvokeEntryHead head = 5;</code>
+       * <code>.AbilityInvokeEntryHead head = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead, emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHead.Builder, emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.AbilityInvokeEntryHeadOrBuilder> 
@@ -930,68 +898,80 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return headBuilder_;
       }
 
-      private int forwardType_ = 0;
+      private boolean isIgnoreAuth_ ;
       /**
-       * <code>.ForwardType forward_type = 11;</code>
-       * @return The enum numeric value on the wire for forwardType.
-       */
-      @java.lang.Override public int getForwardTypeValue() {
-        return forwardType_;
-      }
-      /**
-       * <code>.ForwardType forward_type = 11;</code>
-       * @param value The enum numeric value on the wire for forwardType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setForwardTypeValue(int value) {
-        forwardType_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ForwardType forward_type = 11;</code>
-       * @return The forwardType.
+       * <code>bool is_ignore_auth = 2;</code>
+       * @return The isIgnoreAuth.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
-        emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
-        return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
+      public boolean getIsIgnoreAuth() {
+        return isIgnoreAuth_;
       }
       /**
-       * <code>.ForwardType forward_type = 11;</code>
-       * @param value The forwardType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>bool is_ignore_auth = 2;</code>
+       * @param value The isIgnoreAuth to set.
        * @return This builder for chaining.
        */
-      public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
-        forwardType_ = value.getNumber();
+      public Builder setIsIgnoreAuth(boolean value) {
+
+        isIgnoreAuth_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 11;</code>
+       * <code>bool is_ignore_auth = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearForwardType() {
+      public Builder clearIsIgnoreAuth() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isIgnoreAuth_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int eventId_ ;
+      /**
+       * <code>uint32 event_id = 6;</code>
+       * @return The eventId.
+       */
+      @java.lang.Override
+      public int getEventId() {
+        return eventId_;
+      }
+      /**
+       * <code>uint32 event_id = 6;</code>
+       * @param value The eventId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEventId(int value) {
+
+        eventId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 event_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEventId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        forwardType_ = 0;
+        eventId_ = 0;
         onChanged();
         return this;
       }
 
       private int argumentType_ = 0;
       /**
-       * <code>.AbilityInvokeArgument argument_type = 1;</code>
+       * <code>.AbilityInvokeArgument argument_type = 7;</code>
        * @return The enum numeric value on the wire for argumentType.
        */
       @java.lang.Override public int getArgumentTypeValue() {
         return argumentType_;
       }
       /**
-       * <code>.AbilityInvokeArgument argument_type = 1;</code>
+       * <code>.AbilityInvokeArgument argument_type = 7;</code>
        * @param value The enum numeric value on the wire for argumentType to set.
        * @return This builder for chaining.
        */
@@ -1002,7 +982,7 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilityInvokeArgument argument_type = 1;</code>
+       * <code>.AbilityInvokeArgument argument_type = 7;</code>
        * @return The argumentType.
        */
       @java.lang.Override
@@ -1011,7 +991,7 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return result == null ? emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.AbilityInvokeArgument.UNRECOGNIZED : result;
       }
       /**
-       * <code>.AbilityInvokeArgument argument_type = 1;</code>
+       * <code>.AbilityInvokeArgument argument_type = 7;</code>
        * @param value The argumentType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -1024,7 +1004,7 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.AbilityInvokeArgument argument_type = 1;</code>
+       * <code>.AbilityInvokeArgument argument_type = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearArgumentType() {
@@ -1034,9 +1014,61 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
+      private int forwardType_ = 0;
+      /**
+       * <code>.ForwardType forward_type = 9;</code>
+       * @return The enum numeric value on the wire for forwardType.
+       */
+      @java.lang.Override public int getForwardTypeValue() {
+        return forwardType_;
+      }
+      /**
+       * <code>.ForwardType forward_type = 9;</code>
+       * @param value The enum numeric value on the wire for forwardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setForwardTypeValue(int value) {
+        forwardType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ForwardType forward_type = 9;</code>
+       * @return The forwardType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
+        emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
+        return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.ForwardType forward_type = 9;</code>
+       * @param value The forwardType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000010;
+        forwardType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ForwardType forward_type = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearForwardType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        forwardType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private double totalTickTime_ ;
       /**
-       * <code>double total_tick_time = 12;</code>
+       * <code>double total_tick_time = 11;</code>
        * @return The totalTickTime.
        */
       @java.lang.Override
@@ -1044,63 +1076,31 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return totalTickTime_;
       }
       /**
-       * <code>double total_tick_time = 12;</code>
+       * <code>double total_tick_time = 11;</code>
        * @param value The totalTickTime to set.
        * @return This builder for chaining.
        */
       public Builder setTotalTickTime(double value) {
 
         totalTickTime_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>double total_tick_time = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalTickTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        totalTickTime_ = 0D;
-        onChanged();
-        return this;
-      }
-
-      private int forwardPeer_ ;
-      /**
-       * <code>uint32 forward_peer = 4;</code>
-       * @return The forwardPeer.
-       */
-      @java.lang.Override
-      public int getForwardPeer() {
-        return forwardPeer_;
-      }
-      /**
-       * <code>uint32 forward_peer = 4;</code>
-       * @param value The forwardPeer to set.
-       * @return This builder for chaining.
-       */
-      public Builder setForwardPeer(int value) {
-
-        forwardPeer_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 forward_peer = 4;</code>
+       * <code>double total_tick_time = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearForwardPeer() {
+      public Builder clearTotalTickTime() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        forwardPeer_ = 0;
+        totalTickTime_ = 0D;
         onChanged();
         return this;
       }
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>uint32 entity_id = 12;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -1108,7 +1108,7 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>uint32 entity_id = 12;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -1120,7 +1120,7 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>uint32 entity_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -1130,66 +1130,66 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private boolean isIgnoreAuth_ ;
+      private int forwardPeer_ ;
       /**
-       * <code>bool is_ignore_auth = 6;</code>
-       * @return The isIgnoreAuth.
+       * <code>uint32 forward_peer = 13;</code>
+       * @return The forwardPeer.
        */
       @java.lang.Override
-      public boolean getIsIgnoreAuth() {
-        return isIgnoreAuth_;
+      public int getForwardPeer() {
+        return forwardPeer_;
       }
       /**
-       * <code>bool is_ignore_auth = 6;</code>
-       * @param value The isIgnoreAuth to set.
+       * <code>uint32 forward_peer = 13;</code>
+       * @param value The forwardPeer to set.
        * @return This builder for chaining.
        */
-      public Builder setIsIgnoreAuth(boolean value) {
+      public Builder setForwardPeer(int value) {
 
-        isIgnoreAuth_ = value;
+        forwardPeer_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_ignore_auth = 6;</code>
+       * <code>uint32 forward_peer = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsIgnoreAuth() {
+      public Builder clearForwardPeer() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        isIgnoreAuth_ = false;
+        forwardPeer_ = 0;
         onChanged();
         return this;
       }
 
-      private int eventId_ ;
+      private com.google.protobuf.ByteString abilityData_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>uint32 event_id = 14;</code>
-       * @return The eventId.
+       * <code>bytes ability_data = 14;</code>
+       * @return The abilityData.
        */
       @java.lang.Override
-      public int getEventId() {
-        return eventId_;
+      public com.google.protobuf.ByteString getAbilityData() {
+        return abilityData_;
       }
       /**
-       * <code>uint32 event_id = 14;</code>
-       * @param value The eventId to set.
+       * <code>bytes ability_data = 14;</code>
+       * @param value The abilityData to set.
        * @return This builder for chaining.
        */
-      public Builder setEventId(int value) {
-
-        eventId_ = value;
+      public Builder setAbilityData(com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        abilityData_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 event_id = 14;</code>
+       * <code>bytes ability_data = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEventId() {
+      public Builder clearAbilityData() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        eventId_ = 0;
+        abilityData_ = getDefaultInstance().getAbilityData();
         onChanged();
         return this;
       }
@@ -1262,13 +1262,13 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
       "\n\030AbilityInvokeEntry.proto\032\033AbilityInvok" +
       "eArgument.proto\032\034AbilityInvokeEntryHead." +
       "proto\032\021ForwardType.proto\"\220\002\n\022AbilityInvo" +
-      "keEntry\022\024\n\014ability_data\030\002 \001(\014\022%\n\004head\030\005 " +
-      "\001(\0132\027.AbilityInvokeEntryHead\022\"\n\014forward_" +
-      "type\030\013 \001(\0162\014.ForwardType\022-\n\rargument_typ" +
-      "e\030\001 \001(\0162\026.AbilityInvokeArgument\022\027\n\017total" +
-      "_tick_time\030\014 \001(\001\022\024\n\014forward_peer\030\004 \001(\r\022\021" +
-      "\n\tentity_id\030\007 \001(\r\022\026\n\016is_ignore_auth\030\006 \001(" +
-      "\010\022\020\n\010event_id\030\016 \001(\rB\033\n\031emu.grasscutter.n" +
+      "keEntry\022%\n\004head\030\001 \001(\0132\027.AbilityInvokeEnt" +
+      "ryHead\022\026\n\016is_ignore_auth\030\002 \001(\010\022\020\n\010event_" +
+      "id\030\006 \001(\r\022-\n\rargument_type\030\007 \001(\0162\026.Abilit" +
+      "yInvokeArgument\022\"\n\014forward_type\030\t \001(\0162\014." +
+      "ForwardType\022\027\n\017total_tick_time\030\013 \001(\001\022\021\n\t" +
+      "entity_id\030\014 \001(\r\022\024\n\014forward_peer\030\r \001(\r\022\024\n" +
+      "\014ability_data\030\016 \001(\014B\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1283,7 +1283,7 @@ public final class AbilityInvokeEntryOuterClass extends com.google.protobuf.Gene
     internal_static_AbilityInvokeEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AbilityInvokeEntry_descriptor,
-        new java.lang.String[] { "AbilityData", "Head", "ForwardType", "ArgumentType", "TotalTickTime", "ForwardPeer", "EntityId", "IsIgnoreAuth", "EventId", });
+        new java.lang.String[] { "Head", "IsIgnoreAuth", "EventId", "ArgumentType", "ForwardType", "TotalTickTime", "EntityId", "ForwardPeer", "AbilityData", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityInvokeArgumentOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AbilityInvokeEntryHeadOuterClass.getDescriptor();

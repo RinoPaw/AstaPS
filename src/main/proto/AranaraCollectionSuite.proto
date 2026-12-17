@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AranaraCollectionState.proto";
+
+message AranaraCollectionSuite {
+  uint32 collection_type = 3;
+  map<uint32, AranaraCollectionState> collection_id_state_map = 4;
+}

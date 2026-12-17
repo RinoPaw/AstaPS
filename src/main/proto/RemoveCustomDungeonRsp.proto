@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26582
+message RemoveCustomDungeonRsp {
+  uint64 dungeon_guid = 7;
+  int32 retcode = 11;
+}

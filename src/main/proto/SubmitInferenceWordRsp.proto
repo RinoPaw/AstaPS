@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 21915
+message SubmitInferenceWordRsp {
+  int32 retcode = 3;
+  uint32 page_id = 5;
+  uint32 word_id = 7;
+  uint32 conclusion_id = 8;
+}

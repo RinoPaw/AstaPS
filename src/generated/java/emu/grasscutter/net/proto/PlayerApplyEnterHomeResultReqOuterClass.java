@@ -31,18 +31,22 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_agreed = 13;</code>
+     * <code>bool is_agreed = 10;</code>
      * @return The isAgreed.
      */
     boolean getIsAgreed();
 
     /**
-     * <code>uint32 apply_uid = 1;</code>
+     * <code>uint32 apply_uid = 12;</code>
      * @return The applyUid.
      */
     int getApplyUid();
   }
   /**
+   * <pre>
+   * CmdId: 2451
+   * </pre>
+   *
    * Protobuf type {@code PlayerApplyEnterHomeResultReq}
    */
   public static final class PlayerApplyEnterHomeResultReq extends
@@ -84,10 +88,10 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
               emu.grasscutter.net.proto.PlayerApplyEnterHomeResultReqOuterClass.PlayerApplyEnterHomeResultReq.class, emu.grasscutter.net.proto.PlayerApplyEnterHomeResultReqOuterClass.PlayerApplyEnterHomeResultReq.Builder.class);
     }
 
-    public static final int IS_AGREED_FIELD_NUMBER = 13;
+    public static final int IS_AGREED_FIELD_NUMBER = 10;
     private boolean isAgreed_ = false;
     /**
-     * <code>bool is_agreed = 13;</code>
+     * <code>bool is_agreed = 10;</code>
      * @return The isAgreed.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
       return isAgreed_;
     }
 
-    public static final int APPLY_UID_FIELD_NUMBER = 1;
+    public static final int APPLY_UID_FIELD_NUMBER = 12;
     private int applyUid_ = 0;
     /**
-     * <code>uint32 apply_uid = 1;</code>
+     * <code>uint32 apply_uid = 12;</code>
      * @return The applyUid.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (applyUid_ != 0) {
-        output.writeUInt32(1, applyUid_);
-      }
       if (isAgreed_ != false) {
-        output.writeBool(13, isAgreed_);
+        output.writeBool(10, isAgreed_);
+      }
+      if (applyUid_ != 0) {
+        output.writeUInt32(12, applyUid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (applyUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, applyUid_);
-      }
       if (isAgreed_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isAgreed_);
+          .computeBoolSize(10, isAgreed_);
+      }
+      if (applyUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, applyUid_);
       }
       return size;
     }
@@ -280,6 +284,10 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2451
+     * </pre>
+     *
      * Protobuf type {@code PlayerApplyEnterHomeResultReq}
      */
     public static final class Builder extends
@@ -398,16 +406,16 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 8: {
-                applyUid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 104: {
+              case 80: {
                 isAgreed_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
+              } // case 80
+              case 96: {
+                applyUid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +435,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
 
       private boolean isAgreed_ ;
       /**
-       * <code>bool is_agreed = 13;</code>
+       * <code>bool is_agreed = 10;</code>
        * @return The isAgreed.
        */
       @java.lang.Override
@@ -435,7 +443,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
         return isAgreed_;
       }
       /**
-       * <code>bool is_agreed = 13;</code>
+       * <code>bool is_agreed = 10;</code>
        * @param value The isAgreed to set.
        * @return This builder for chaining.
        */
@@ -447,7 +455,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>bool is_agreed = 13;</code>
+       * <code>bool is_agreed = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAgreed() {
@@ -459,7 +467,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
 
       private int applyUid_ ;
       /**
-       * <code>uint32 apply_uid = 1;</code>
+       * <code>uint32 apply_uid = 12;</code>
        * @return The applyUid.
        */
       @java.lang.Override
@@ -467,7 +475,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
         return applyUid_;
       }
       /**
-       * <code>uint32 apply_uid = 1;</code>
+       * <code>uint32 apply_uid = 12;</code>
        * @param value The applyUid to set.
        * @return This builder for chaining.
        */
@@ -479,7 +487,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 apply_uid = 1;</code>
+       * <code>uint32 apply_uid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearApplyUid() {
@@ -556,7 +564,7 @@ public final class PlayerApplyEnterHomeResultReqOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#PlayerApplyEnterHomeResultReq.proto\"E\n" +
       "\035PlayerApplyEnterHomeResultReq\022\021\n\tis_agr" +
-      "eed\030\r \001(\010\022\021\n\tapply_uid\030\001 \001(\rB\033\n\031emu.gras" +
+      "eed\030\n \001(\010\022\021\n\tapply_uid\030\014 \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

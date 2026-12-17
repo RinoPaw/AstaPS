@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "BargainSnapshot.proto";
 
+// CmdId: 23771
 message GetBargainDataRsp {
-  BargainSnapshot snapshot = 13;
-  int32 retcode = 1;
-  uint32 bargain_id = 14;
+  BargainSnapshot snapshot = 3;
+  uint32 bargain_id = 9;
+  int32 retcode = 10;
 }

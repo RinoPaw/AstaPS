@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BoxExtent.proto";
+
+message FFAJNAOLDCM {
+  _BoxExtent HJOEJNENNBE = 7;
+  sfixed64 GMIJFOLIAOG = 9;
+  oneof detail {
+    sfixed64 circle_radius = 727;
+    _BoxExtent box_extent = 1180;
+  }
+}

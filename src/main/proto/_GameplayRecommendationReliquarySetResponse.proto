@@ -1,8 +1,9 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-import "GHOKJJIDEFH.proto";
+import "GameplayRecommendationReliquaryEntry.proto";
 
 message _GameplayRecommendationReliquarySetResponse {
-  repeated GHOKJJIDEFH _reliquary_data_list = 4;
+  repeated GameplayRecommendationReliquaryEntry _reliquary_data_list = 6;
 }

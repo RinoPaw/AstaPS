@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message RoleCombatPlayerAvatarInfo {
+  uint32 uid = 8;
+  repeated uint32 avatar_id_list = 10;
+}

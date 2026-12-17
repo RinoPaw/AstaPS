@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondAiSensingViewType.proto";
+
+message PJGGKAAOPMM {
+  float feel_range = 1;
+  bool DBKPEHPAJEB = 2;
+  float view_range = 3;
+  BeyondAiSensingViewType view_panoramic = 4;
+  bool EGGBKJJFJEG = 5;
+}

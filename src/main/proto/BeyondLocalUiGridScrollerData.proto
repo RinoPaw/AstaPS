@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiVector2Data.proto";
+
+message BeyondLocalUiGridScrollerData {
+  int32 KJFBFINLLFJ = 501;
+  BeyondLocalUiVector2Data item_size = 502;
+  BeyondLocalUiVector2Data GBNGMNDILBH = 503;
+  BeyondLocalUiVector2Data JKILCBLHOEH = 504;
+  BeyondLocalUiVector2Data NGJEPKPJLPJ = 505;
+  int32 JFBOFPEJDNP = 506;
+  bool show_scroll_bar = 507;
+  bool LGNMMOOHJOA = 508;
+  uint32 line_count = 509;
+  int32 JDPGLMHNKAO = 510;
+  int32 HKGCICKOAFN = 511;
+  bool is_interactable = 512;
+}

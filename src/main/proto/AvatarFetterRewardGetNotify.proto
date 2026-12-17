@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 9868
+message AvatarFetterRewardGetNotify {
+  repeated uint32 _reward_id_list = 4;
+  uint32 reward_id = 6;
+  uint32 fetter_level = 10;
+  int32 retcode = 14;
+  uint64 avatar_guid = 15;
+}

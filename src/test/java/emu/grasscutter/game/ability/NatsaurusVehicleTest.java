@@ -185,17 +185,18 @@ public final class NatsaurusVehicleTest {
 
     @Test
     void scanInvokePayloadCarriesTheSelectedSaurian() {
-        // Byte-for-byte from a capture: the client held the interaction key beside Saurian 4194499
-        // and
-        // this was the whole ABILITY_MIXIN_CHECK_SCAN_ENTITY payload. The trailing 00 is padding
-        // the
-        // client writes after the id, so a decoder that took the first varint would read the tag
-        // byte.
-        var selected = com.google.protobuf.ByteString.copyFrom(hex("1205c381800200"));
+        // Field 7 in 7.3 carries the selected ID and a trailing padding value.
+        var selected = com.google.protobuf.ByteString.copyFrom(hex("3a05c381800200"));
+        assertEquals(4194499, CheckSubTagScanEntityMixin.firstScannedEntityId(selected));
         assertEquals(
                 4194499,
-                CheckSubTagScanEntityMixin.firstScannedEntityId(selected),
-                "the scanned Saurian must come out of the real payload");
+                CheckSubTagScanEntityMixin.firstScannedEntityId(
+                        com.google.protobuf.ByteString.copyFrom(hex("380038c3818002"))));
+        // The older field 2 capture must no longer select an entity.
+        assertEquals(
+                0,
+                CheckSubTagScanEntityMixin.firstScannedEntityId(
+                        com.google.protobuf.ByteString.copyFrom(hex("1205c381800200"))));
 
         // The release half of the same hold arrives with no payload at all. Treating that as "still
         // selected" would leave a stale target for the next attach to board.
@@ -214,7 +215,7 @@ public final class NatsaurusVehicleTest {
         assertEquals(
                 0,
                 CheckSubTagScanEntityMixin.firstScannedEntityId(
-                        com.google.protobuf.ByteString.copyFrom(hex("1205c381"))));
+                        com.google.protobuf.ByteString.copyFrom(hex("3a05c381"))));
     }
 
     @Test

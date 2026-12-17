@@ -31,28 +31,28 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.BattlePassRewardTag tag = 12;</code>
+     * <code>.BattlePassRewardTag tag = 4;</code>
      * @return Whether the tag field is set.
      */
     boolean hasTag();
     /**
-     * <code>.BattlePassRewardTag tag = 12;</code>
+     * <code>.BattlePassRewardTag tag = 4;</code>
      * @return The tag.
      */
     emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag getTag();
     /**
-     * <code>.BattlePassRewardTag tag = 12;</code>
+     * <code>.BattlePassRewardTag tag = 4;</code>
      */
     emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder getTagOrBuilder();
 
     /**
-     * <code>uint32 option_idx = 2;</code>
+     * <code>uint32 option_idx = 9;</code>
      * @return The optionIdx.
      */
     int getOptionIdx();
 
     /**
-     * <code>uint32 _battle_pass_plan = 14;</code>
+     * <code>uint32 _battle_pass_plan = 13;</code>
      * @return The battlePassPlan.
      */
     int getBattlePassPlan();
@@ -100,10 +100,10 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
     }
 
     private int bitField0_;
-    public static final int TAG_FIELD_NUMBER = 12;
+    public static final int TAG_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag tag_;
     /**
-     * <code>.BattlePassRewardTag tag = 12;</code>
+     * <code>.BattlePassRewardTag tag = 4;</code>
      * @return Whether the tag field is set.
      */
     @java.lang.Override
@@ -111,7 +111,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.BattlePassRewardTag tag = 12;</code>
+     * <code>.BattlePassRewardTag tag = 4;</code>
      * @return The tag.
      */
     @java.lang.Override
@@ -119,17 +119,17 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
       return tag_ == null ? emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.getDefaultInstance() : tag_;
     }
     /**
-     * <code>.BattlePassRewardTag tag = 12;</code>
+     * <code>.BattlePassRewardTag tag = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder getTagOrBuilder() {
       return tag_ == null ? emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.getDefaultInstance() : tag_;
     }
 
-    public static final int OPTION_IDX_FIELD_NUMBER = 2;
+    public static final int OPTION_IDX_FIELD_NUMBER = 9;
     private int optionIdx_ = 0;
     /**
-     * <code>uint32 option_idx = 2;</code>
+     * <code>uint32 option_idx = 9;</code>
      * @return The optionIdx.
      */
     @java.lang.Override
@@ -137,10 +137,10 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
       return optionIdx_;
     }
 
-    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 14;
+    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 13;
     private int BattlePassPlan_ = 0;
     /**
-     * <code>uint32 _battle_pass_plan = 14;</code>
+     * <code>uint32 _battle_pass_plan = 13;</code>
      * @return The battlePassPlan.
      */
     @java.lang.Override
@@ -162,30 +162,30 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (optionIdx_ != 0) {
-        output.writeUInt32(2, optionIdx_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(12, getTag());
+        output.writeMessage(4, getTag());
+      }
+      if (optionIdx_ != 0) {
+        output.writeUInt32(9, optionIdx_);
       }
       if (BattlePassPlan_ != 0) {
-        output.writeUInt32(14, BattlePassPlan_);
+        output.writeUInt32(13, BattlePassPlan_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (optionIdx_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, optionIdx_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getTag());
+          .computeMessageSize(4, getTag());
+      }
+      if (optionIdx_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, optionIdx_);
       }
       if (BattlePassPlan_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, BattlePassPlan_);
+          .computeUInt32Size(13, BattlePassPlan_);
       }
       return size;
     }
@@ -477,23 +477,23 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 16: {
-                optionIdx_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 98: {
+              case 34: {
                 input.readMessage(
                     internalGetTagFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 98
-              case 112: {
+              } // case 34
+              case 72: {
+                optionIdx_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 104: {
                 BattlePassPlan_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -515,14 +515,14 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder> tagBuilder_;
       /**
-       * <code>.BattlePassRewardTag tag = 12;</code>
+       * <code>.BattlePassRewardTag tag = 4;</code>
        * @return Whether the tag field is set.
        */
       public boolean hasTag() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.BattlePassRewardTag tag = 12;</code>
+       * <code>.BattlePassRewardTag tag = 4;</code>
        * @return The tag.
        */
       public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag getTag() {
@@ -533,7 +533,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>.BattlePassRewardTag tag = 12;</code>
+       * <code>.BattlePassRewardTag tag = 4;</code>
        */
       public Builder setTag(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag value) {
         if (tagBuilder_ == null) {
@@ -547,7 +547,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.BattlePassRewardTag tag = 12;</code>
+       * <code>.BattlePassRewardTag tag = 4;</code>
        */
       public Builder setTag(
           emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder builderForValue) {
@@ -561,7 +561,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.BattlePassRewardTag tag = 12;</code>
+       * <code>.BattlePassRewardTag tag = 4;</code>
        */
       public Builder mergeTag(emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag value) {
         if (tagBuilder_ == null) {
@@ -582,7 +582,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.BattlePassRewardTag tag = 12;</code>
+       * <code>.BattlePassRewardTag tag = 4;</code>
        */
       public Builder clearTag() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -595,7 +595,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>.BattlePassRewardTag tag = 12;</code>
+       * <code>.BattlePassRewardTag tag = 4;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder getTagBuilder() {
         bitField0_ |= 0x00000001;
@@ -603,7 +603,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         return internalGetTagFieldBuilder().getBuilder();
       }
       /**
-       * <code>.BattlePassRewardTag tag = 12;</code>
+       * <code>.BattlePassRewardTag tag = 4;</code>
        */
       public emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder getTagOrBuilder() {
         if (tagBuilder_ != null) {
@@ -614,7 +614,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         }
       }
       /**
-       * <code>.BattlePassRewardTag tag = 12;</code>
+       * <code>.BattlePassRewardTag tag = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTag.Builder, emu.grasscutter.net.proto.BattlePassRewardTagOuterClass.BattlePassRewardTagOrBuilder> 
@@ -632,7 +632,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
 
       private int optionIdx_ ;
       /**
-       * <code>uint32 option_idx = 2;</code>
+       * <code>uint32 option_idx = 9;</code>
        * @return The optionIdx.
        */
       @java.lang.Override
@@ -640,7 +640,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         return optionIdx_;
       }
       /**
-       * <code>uint32 option_idx = 2;</code>
+       * <code>uint32 option_idx = 9;</code>
        * @param value The optionIdx to set.
        * @return This builder for chaining.
        */
@@ -652,7 +652,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 option_idx = 2;</code>
+       * <code>uint32 option_idx = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearOptionIdx() {
@@ -664,7 +664,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
 
       private int BattlePassPlan_ ;
       /**
-       * <code>uint32 _battle_pass_plan = 14;</code>
+       * <code>uint32 _battle_pass_plan = 13;</code>
        * @return The battlePassPlan.
        */
       @java.lang.Override
@@ -672,7 +672,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         return BattlePassPlan_;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 14;</code>
+       * <code>uint32 _battle_pass_plan = 13;</code>
        * @param value The battlePassPlan to set.
        * @return This builder for chaining.
        */
@@ -684,7 +684,7 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 14;</code>
+       * <code>uint32 _battle_pass_plan = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearBattlePassPlan() {
@@ -761,9 +761,9 @@ public final class BattlePassRewardTakeOptionOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n BattlePassRewardTakeOption.proto\032\031Batt" +
       "lePassRewardTag.proto\"n\n\032BattlePassRewar" +
-      "dTakeOption\022!\n\003tag\030\014 \001(\0132\024.BattlePassRew" +
-      "ardTag\022\022\n\noption_idx\030\002 \001(\r\022\031\n\021_battle_pa" +
-      "ss_plan\030\016 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "dTakeOption\022!\n\003tag\030\004 \001(\0132\024.BattlePassRew" +
+      "ardTag\022\022\n\noption_idx\030\t \001(\r\022\031\n\021_battle_pa" +
+      "ss_plan\030\r \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

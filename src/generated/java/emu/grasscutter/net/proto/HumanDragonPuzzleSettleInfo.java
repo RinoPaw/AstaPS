@@ -31,13 +31,13 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 collect_num = 14;</code>
+     * <code>uint32 collect_num = 4;</code>
      * @return The collectNum.
      */
     int getCollectNum();
 
     /**
-     * <code>uint32 level_id = 11;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -84,10 +84,10 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.HumanDragonPuzzleSettleInfo._HumanDragonPuzzleSettleInfo.class, emu.grasscutter.net.proto.HumanDragonPuzzleSettleInfo._HumanDragonPuzzleSettleInfo.Builder.class);
     }
 
-    public static final int COLLECT_NUM_FIELD_NUMBER = 14;
+    public static final int COLLECT_NUM_FIELD_NUMBER = 4;
     private int collectNum_ = 0;
     /**
-     * <code>uint32 collect_num = 14;</code>
+     * <code>uint32 collect_num = 4;</code>
      * @return The collectNum.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
       return collectNum_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 11;
+    public static final int LEVEL_ID_FIELD_NUMBER = 7;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 11;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -120,23 +120,23 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (levelId_ != 0) {
-        output.writeUInt32(11, levelId_);
-      }
       if (collectNum_ != 0) {
-        output.writeUInt32(14, collectNum_);
+        output.writeUInt32(4, collectNum_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(7, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, levelId_);
-      }
       if (collectNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, collectNum_);
+          .computeUInt32Size(4, collectNum_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, levelId_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 88: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
-              case 112: {
+              case 32: {
                 collectNum_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 32
+              case 56: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
 
       private int collectNum_ ;
       /**
-       * <code>uint32 collect_num = 14;</code>
+       * <code>uint32 collect_num = 4;</code>
        * @return The collectNum.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
         return collectNum_;
       }
       /**
-       * <code>uint32 collect_num = 14;</code>
+       * <code>uint32 collect_num = 4;</code>
        * @param value The collectNum to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 collect_num = 14;</code>
+       * <code>uint32 collect_num = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCollectNum() {
@@ -458,7 +458,7 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 7;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 level_id = 11;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -555,7 +555,7 @@ public final class HumanDragonPuzzleSettleInfo extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\"_HumanDragonPuzzleSettleInfo.proto\"E\n\034" +
       "_HumanDragonPuzzleSettleInfo\022\023\n\013collect_" +
-      "num\030\016 \001(\r\022\020\n\010level_id\030\013 \001(\rB\033\n\031emu.grass" +
+      "num\030\004 \001(\r\022\020\n\010level_id\030\007 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

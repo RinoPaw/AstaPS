@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TreasureKeyMarkPoint.proto";
+
+// CmdId: 1932
+message _UseTreasureKeyRsp {
+  int32 retcode = 8;
+  _TreasureKeyMarkPoint _mark_point = 14;
+}

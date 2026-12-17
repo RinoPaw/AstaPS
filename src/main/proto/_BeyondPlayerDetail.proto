@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BKHCNBBBBLC.proto";
+import "DGPCEBNCNHC.proto";
+import "_BeyondPlayerSocialInfo.proto";
+import "_CostumeInfo.proto";
+
+message _BeyondPlayerDetail {
+  _BeyondPlayerSocialInfo _beyond_player_social_info = 1;
+  int64 HEBLEHKDGOJ = 100;
+  repeated DGPCEBNCNHC LDFMEOANCLO = 103;
+  repeated BKHCNBBBBLC JFBFLKGHEOG = 104;
+  repeated uint64 EFHPJILMBDN = 105;
+  repeated _CostumeInfo _costume_info_list = 106;
+}

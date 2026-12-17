@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondAiCombatTransition.proto";
+
+message BeyondLocalEntityAISkillCdInfoData {
+  float DLJEIEECMCE = 1;
+  float IBBDOBEDEGJ = 2;
+  float NJKKCOBCGGN = 3;
+  float OGHOFIECKOB = 4;
+  int32 cd_group_id = 5;
+  int32 GJDICPGHPAG = 6;
+  bool KJLHLDINDOE = 7;
+  bool HEFEBFIJAEF = 8;
+  BeyondAiCombatTransition EJIEAAHJCCG = 9;
+}

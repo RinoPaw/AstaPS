@@ -2,9 +2,11 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "NAOPGAHKGGG.proto";
-
 message GCGPlayCardCostInfo {
-  repeated NAOPGAHKGGG token_list = 13;
-  uint32 card_id = 15;
+  message TokenEntry {
+    uint32 key = 1;
+    uint32 value = 6;
+  }
+  repeated GCGPlayCardCostInfo.TokenEntry token_list = 3;
+  uint32 card_id = 11;
 }

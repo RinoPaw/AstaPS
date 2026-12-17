@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_TakeHuntingV2OfferRspOuterClass";
+
+// CmdId: 23827
+message _TakeHuntingV2OfferRsp {
+  uint32 city_id = 1;
+  uint32 _hunting_region_id = 4;
+  uint32 _tribal_reputation_id = 6;
+  int32 retcode = 13;
+}

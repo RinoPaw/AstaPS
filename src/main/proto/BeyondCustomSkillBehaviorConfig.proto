@@ -1,0 +1,66 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AbilityDragForceDir.proto";
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondCustomSkillStateBehavior.proto";
+import "BeyondVector3Config.proto";
+import "LPEJJDMCDCI.proto";
+import "_AttachPreInputComboJumpEffect.proto";
+import "_AttachShootHelperBydEffectEntry.proto";
+import "_BydCheckGround.proto";
+import "_EnterFocus.proto";
+import "_MonsterSteerByAiTarget.proto";
+import "_MonsterSteerByCvPos.proto";
+import "_SpecialCanDoSkill.proto";
+
+message BeyondCustomSkillBehaviorConfig {
+  message AbilityDragForce {
+    AbilityDragForceDir LLEBALEIBBG = 1;
+    BeyondVector3Config NNEAFEBGEHP = 2;
+    BeyondVector3Config AONCDNFCMFE = 3;
+    float velocity = 4;
+  }
+  message AttachEffect {
+    int32 AMIGFMHIDKP = 1;
+    string FEJBHJFMHHP = 2;
+    BeyondVector3Config offset = 3;
+    BeyondVector3Config DKEMLPCOONF = 4;
+    float NCMDLLPBLEJ = 5;
+    bool DHKDDLPHMEH = 6;
+    bool BLKKDNPDIJK = 7;
+    BeyondConfigReferenceConfig JPPNLBNCKLK = 8;
+    bool NENHBMCHEBE = 9;
+  }
+  message AvatarLevitate {
+    float speed = 1;
+    bool ONPAIGAABEE = 2;
+  }
+  message AvatarSteerByCamera {
+    float HMIBFLLOMOK = 1;
+  }
+  message ModifyCastSpeedRatio {
+    float delta = 1;
+  }
+  message PreTargeting {
+    int32 IDAFAKLPDEJ = 1;
+  }
+  BeyondCustomSkillStateBehavior PNAEPMKIJJM = 1;
+  oneof detail {
+    BeyondCustomSkillBehaviorConfig.AttachEffect attach_effect = 11;
+    BeyondCustomSkillBehaviorConfig.AvatarLevitate avatar_levitate = 12;
+    BeyondCustomSkillBehaviorConfig.AvatarSteerByCamera avatar_steer_by_camera = 13;
+    _EnterFocus enter_focus = 14;
+    LPEJJDMCDCI aim_ui = 15;
+    _AttachShootHelperBydEffectEntry attach_shoot_helper_byd_effect = 16;
+    _AttachPreInputComboJumpEffect attach_pre_input_combo_jump_effect = 17;
+    _MonsterSteerByAiTarget monster_steer_by_ai_target = 18;
+    _MonsterSteerByCvPos monster_steer_by_cv_pos = 19;
+    _SpecialCanDoSkill special_can_do_skill = 20;
+    BeyondCustomSkillBehaviorConfig.ModifyCastSpeedRatio modify_cast_speed_ratio = 21;
+    _BydCheckGround byd_check_ground = 22;
+    BeyondCustomSkillBehaviorConfig.AbilityDragForce ability_drag_force = 23;
+    BeyondCustomSkillBehaviorConfig.PreTargeting pre_targeting = 24;
+  }
+}

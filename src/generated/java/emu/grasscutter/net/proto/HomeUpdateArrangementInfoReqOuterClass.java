@@ -31,21 +31,25 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
      * @return Whether the sceneArrangementInfo field is set.
      */
     boolean hasSceneArrangementInfo();
     /**
-     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
      * @return The sceneArrangementInfo.
      */
     emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo getSceneArrangementInfo();
     /**
-     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
      */
     emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder getSceneArrangementInfoOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 26204
+   * </pre>
+   *
    * Protobuf type {@code HomeUpdateArrangementInfoReq}
    */
   public static final class HomeUpdateArrangementInfoReq extends
@@ -88,10 +92,10 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
     }
 
     private int bitField0_;
-    public static final int SCENE_ARRANGEMENT_INFO_FIELD_NUMBER = 10;
+    public static final int SCENE_ARRANGEMENT_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo sceneArrangementInfo_;
     /**
-     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
      * @return Whether the sceneArrangementInfo field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
      * @return The sceneArrangementInfo.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
       return sceneArrangementInfo_ == null ? emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.getDefaultInstance() : sceneArrangementInfo_;
     }
     /**
-     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+     * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder getSceneArrangementInfoOrBuilder() {
@@ -129,7 +133,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getSceneArrangementInfo());
+        output.writeMessage(2, getSceneArrangementInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getSceneArrangementInfo());
+          .computeMessageSize(2, getSceneArrangementInfo());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26204
+     * </pre>
+     *
      * Protobuf type {@code HomeUpdateArrangementInfoReq}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 18: {
                 input.readMessage(
                     internalGetSceneArrangementInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder> sceneArrangementInfoBuilder_;
       /**
-       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
        * @return Whether the sceneArrangementInfo field is set.
        */
       public boolean hasSceneArrangementInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
        * @return The sceneArrangementInfo.
        */
       public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo getSceneArrangementInfo() {
@@ -453,7 +461,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
        */
       public Builder setSceneArrangementInfo(emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo value) {
         if (sceneArrangementInfoBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
        */
       public Builder setSceneArrangementInfo(
           emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
        */
       public Builder mergeSceneArrangementInfo(emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo value) {
         if (sceneArrangementInfoBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
        */
       public Builder clearSceneArrangementInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder getSceneArrangementInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
         return internalGetSceneArrangementInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
        */
       public emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder getSceneArrangementInfoOrBuilder() {
         if (sceneArrangementInfoBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
         }
       }
       /**
-       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 10;</code>
+       * <code>.HomeSceneArrangementInfo scene_arrangement_info = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfo.Builder, emu.grasscutter.net.proto.HomeSceneArrangementInfoOuterClass.HomeSceneArrangementInfoOrBuilder> 
@@ -618,7 +626,7 @@ public final class HomeUpdateArrangementInfoReqOuterClass extends com.google.pro
       "\n\"HomeUpdateArrangementInfoReq.proto\032\036Ho" +
       "meSceneArrangementInfo.proto\"Y\n\034HomeUpda" +
       "teArrangementInfoReq\0229\n\026scene_arrangemen" +
-      "t_info\030\n \001(\0132\031.HomeSceneArrangementInfoB" +
+      "t_info\030\002 \001(\0132\031.HomeSceneArrangementInfoB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

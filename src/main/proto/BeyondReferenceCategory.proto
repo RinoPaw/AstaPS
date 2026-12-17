@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondReferenceCategory {
+  BeyondReferenceCategory_OFFICIAL = 0;
+  BeyondReferenceCategory_CUSTOM = 1;
+  BeyondReferenceCategory_SUB_BLUEPRINT = 2;
+}

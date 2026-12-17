@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondScanEntityConditionDistanceConfig {
+  float min_dist = 1;
+  float max_dist = 2;
+  string MOMNGKJANIL = 3;
+  bool is_check_distance = 4;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 7568
+message QuestUpdateQuestTimeVarNotify {
+  uint32 parent_quest_id = 1;
+  bool AOHEPCHDDPJ = 8;
+  bool GMPCBMKECKC = 13;
+}

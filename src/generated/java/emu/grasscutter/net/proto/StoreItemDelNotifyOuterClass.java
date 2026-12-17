@@ -31,17 +31,17 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return A list containing the guidList.
      */
     java.util.List<java.lang.Long> getGuidListList();
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return The count of guidList.
      */
     int getGuidListCount();
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @param index The index of the element to return.
      * @return The guidList at the given index.
      */
@@ -59,6 +59,10 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
     emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType();
   }
   /**
+   * <pre>
+   * CmdId: 24623
+   * </pre>
+   *
    * Protobuf type {@code StoreItemDelNotify}
    */
   public static final class StoreItemDelNotify extends
@@ -102,12 +106,12 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.StoreItemDelNotifyOuterClass.StoreItemDelNotify.class, emu.grasscutter.net.proto.StoreItemDelNotifyOuterClass.StoreItemDelNotify.Builder.class);
     }
 
-    public static final int GUID_LIST_FIELD_NUMBER = 15;
+    public static final int GUID_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList guidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return A list containing the guidList.
      */
     @java.lang.Override
@@ -116,14 +120,14 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
       return guidList_;
     }
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return The count of guidList.
      */
     public int getGuidListCount() {
       return guidList_.size();
     }
     /**
-     * <code>repeated uint64 guid_list = 15;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @param index The index of the element to return.
      * @return The guidList at the given index.
      */
@@ -165,24 +169,20 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
-        output.writeEnum(14, storeType_);
-      }
       if (getGuidListList().size() > 0) {
-        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(guidListMemoizedSerializedSize);
       }
       for (int i = 0; i < guidList_.size(); i++) {
         output.writeUInt64NoTag(guidList_.getLong(i));
       }
+      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
+        output.writeEnum(14, storeType_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, storeType_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < guidList_.size(); i++) {
@@ -196,6 +196,10 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
               .computeInt32SizeNoTag(dataSize);
         }
         guidListMemoizedSerializedSize = dataSize;
+      }
+      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(14, storeType_);
       }
       return size;
     }
@@ -339,6 +343,10 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24623
+     * </pre>
+     *
      * Protobuf type {@code StoreItemDelNotify}
      */
     public static final class Builder extends
@@ -466,18 +474,13 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 112: {
-                storeType_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 112
-              case 120: {
+              case 104: {
                 long v = input.readUInt64();
                 ensureGuidListIsMutable();
                 guidList_.addLong(v);
                 break;
-              } // case 120
-              case 122: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureGuidListIsMutable();
@@ -486,7 +489,12 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
                 }
                 input.popLimit(limit);
                 break;
-              } // case 122
+              } // case 106
+              case 112: {
+                storeType_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -512,7 +520,7 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @return A list containing the guidList.
        */
       public java.util.List<java.lang.Long>
@@ -521,14 +529,14 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
         return guidList_;
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @return The count of guidList.
        */
       public int getGuidListCount() {
         return guidList_.size();
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @param index The index of the element to return.
        * @return The guidList at the given index.
        */
@@ -536,7 +544,7 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
         return guidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The guidList to set.
        * @return This builder for chaining.
@@ -551,7 +559,7 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @param value The guidList to add.
        * @return This builder for chaining.
        */
@@ -564,7 +572,7 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @param values The guidList to add.
        * @return This builder for chaining.
        */
@@ -578,7 +586,7 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated uint64 guid_list = 15;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuidList() {
@@ -706,7 +714,7 @@ public final class StoreItemDelNotifyOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030StoreItemDelNotify.proto\032\017StoreType.pr" +
-      "oto\"G\n\022StoreItemDelNotify\022\021\n\tguid_list\030\017" +
+      "oto\"G\n\022StoreItemDelNotify\022\021\n\tguid_list\030\r" +
       " \003(\004\022\036\n\nstore_type\030\016 \001(\0162\n.StoreTypeB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };

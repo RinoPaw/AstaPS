@@ -422,7 +422,6 @@ public final class TeamManager extends BasePlayerDataManager {
                                 this.getEntity().getId(),
                                 "SGV_HexenzirkelLevel",
                                 (float) hexenzirkelCount));
-        this.getPlayer().sendPacket(new PacketTeamHexenzirkelChangeNotify((int) hexenzirkelCount));
     }
 
     /** How many Moonsign characters the active team is fielding - the client's Moonsign level. */
@@ -887,14 +886,7 @@ public final class TeamManager extends BasePlayerDataManager {
         this.setCurrentTeamId(teamId);
         this.updateTeamEntities(new PacketChooseCurAvatarTeamRsp(teamId));
 
-        // ChooseCurAvatarTeamRsp has no 7.1 CmdId (PacketOpcodes gives it 0), and
-        // GameSession.send()
-        // drops any packet whose opcode is <= 0 - so the client never learns the active team
-        // changed.
-        // It keeps showing the previous team as 出战, refuses to switch back to it, and shows no
-        // confirmation; only a relogin repairs the view, because the full team data goes out on
-        // login. Re-send the same notify that login and add/removeCustomTeam already use, which
-        // does have a 7.1 CmdId and carries cur_avatar_team_id.
+        // Refresh the active team marker and the team selection list after the switch.
         this.getPlayer().sendPacket(new PacketAvatarTeamAllDataNotify(this.getPlayer()));
         // Also nudge the team-config screen: AvatarTeamUpdateNotify is what the other team
         // operations (reorder, trial avatar) use to get that screen to redraw.
@@ -1294,6 +1286,28 @@ public final class TeamManager extends BasePlayerDataManager {
             emu.grasscutter.game.avatar.TartagliaTeamBonusHelper.onPlayerLogin(this.getPlayer());
         } catch (Throwable ignored) {
         }
+    }
+
+    /** Move the team contents between the two client IDs, preserving any holes in the ID set. */
+    public synchronized boolean moveTeam(int sourceId, int targetId) {
+        if (!teams.containsKey(sourceId) || !teams.containsKey(targetId)) return false;
+        if (sourceId == targetId) return true;
+
+        var ids = new ArrayList<>(teams.keySet());
+        Collections.sort(ids);
+        var order = new ArrayList<>(ids);
+        order.remove(Integer.valueOf(sourceId));
+        order.add(ids.indexOf(targetId), sourceId);
+
+        var previous = new LinkedHashMap<>(teams);
+        int activeId = currentTeamIndex;
+        for (int index = 0; index < ids.size(); index++) {
+            int id = ids.get(index);
+            int oldId = order.get(index);
+            teams.put(id, previous.get(oldId));
+            if (oldId == activeId) setCurrentTeamId(id);
+        }
+        return true;
     }
 
     public synchronized void addNewCustomTeam() {

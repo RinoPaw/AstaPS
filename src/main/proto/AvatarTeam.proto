@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message AvatarTeam {
-  string team_name = 2;
-  repeated uint64 avatar_guid_list = 12;
+  repeated uint64 avatar_guid_list = 2;
+  string team_name = 15;
 }

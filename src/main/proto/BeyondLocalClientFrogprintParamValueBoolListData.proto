@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalClientFrogprintParamValueBoolListData {
+  repeated bool value_list = 1;
+}

@@ -31,36 +31,40 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot> 
         getSnapshotListList();
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot getSnapshotList(int index);
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     int getSnapshotListCount();
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder> 
         getSnapshotListOrBuilderList();
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder getSnapshotListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 4062
+   * </pre>
+   *
    * Protobuf type {@code GetAllActivatedBargainDataRsp}
    */
   public static final class GetAllActivatedBargainDataRsp extends
@@ -103,18 +107,18 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
               emu.grasscutter.net.proto.GetAllActivatedBargainDataRspOuterClass.GetAllActivatedBargainDataRsp.class, emu.grasscutter.net.proto.GetAllActivatedBargainDataRspOuterClass.GetAllActivatedBargainDataRsp.Builder.class);
     }
 
-    public static final int SNAPSHOT_LIST_FIELD_NUMBER = 3;
+    public static final int SNAPSHOT_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot> snapshotList_;
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot> getSnapshotListList() {
       return snapshotList_;
     }
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder> 
@@ -122,21 +126,21 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
       return snapshotList_;
     }
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     @java.lang.Override
     public int getSnapshotListCount() {
       return snapshotList_.size();
     }
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot getSnapshotList(int index) {
       return snapshotList_.get(index);
     }
     /**
-     * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+     * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder getSnapshotListOrBuilder(
@@ -144,10 +148,10 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
       return snapshotList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 15;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -170,10 +174,10 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < snapshotList_.size(); i++) {
-        output.writeMessage(3, snapshotList_.get(i));
+        output.writeMessage(1, snapshotList_.get(i));
       }
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -190,7 +194,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
           }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -335,6 +339,10 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4062
+     * </pre>
+     *
      * Protobuf type {@code GetAllActivatedBargainDataRsp}
      */
     public static final class Builder extends
@@ -492,7 +500,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 10: {
                 emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.parser(),
@@ -504,12 +512,12 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
                   snapshotListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
-              case 112: {
+              } // case 10
+              case 120: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +548,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
           emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder> snapshotListBuilder_;
 
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot> getSnapshotListList() {
         if (snapshotListBuilder_ == null) {
@@ -550,7 +558,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public int getSnapshotListCount() {
         if (snapshotListBuilder_ == null) {
@@ -560,7 +568,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot getSnapshotList(int index) {
         if (snapshotListBuilder_ == null) {
@@ -570,7 +578,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public Builder setSnapshotList(
           int index, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot value) {
@@ -585,7 +593,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public Builder setSnapshotList(
           int index, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder builderForValue) {
@@ -599,7 +607,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public Builder addSnapshotList(emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot value) {
         if (snapshotListBuilder_ == null) {
@@ -613,7 +621,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public Builder addSnapshotList(
           int index, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot value) {
@@ -628,7 +636,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public Builder addSnapshotList(
           emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder builderForValue) {
@@ -642,7 +650,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public Builder addSnapshotList(
           int index, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder builderForValue) {
@@ -656,7 +664,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public Builder addAllSnapshotList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot> values) {
@@ -671,7 +679,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public Builder clearSnapshotList() {
         if (snapshotListBuilder_ == null) {
@@ -684,7 +692,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public Builder removeSnapshotList(int index) {
         if (snapshotListBuilder_ == null) {
@@ -697,14 +705,14 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder getSnapshotListBuilder(
           int index) {
         return internalGetSnapshotListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder getSnapshotListOrBuilder(
           int index) {
@@ -714,7 +722,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshotOrBuilder> 
            getSnapshotListOrBuilderList() {
@@ -725,14 +733,14 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder addSnapshotListBuilder() {
         return internalGetSnapshotListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.getDefaultInstance());
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder addSnapshotListBuilder(
           int index) {
@@ -740,7 +748,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
             index, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.getDefaultInstance());
       }
       /**
-       * <code>repeated .BargainSnapshot snapshot_list = 3;</code>
+       * <code>repeated .BargainSnapshot snapshot_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder> 
            getSnapshotListBuilderList() {
@@ -763,7 +771,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 15;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -771,7 +779,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 15;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -783,7 +791,7 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -860,8 +868,8 @@ public final class GetAllActivatedBargainDataRspOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#GetAllActivatedBargainDataRsp.proto\032\025B" +
       "argainSnapshot.proto\"Y\n\035GetAllActivatedB" +
-      "argainDataRsp\022\'\n\rsnapshot_list\030\003 \003(\0132\020.B" +
-      "argainSnapshot\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu.g" +
+      "argainDataRsp\022\'\n\rsnapshot_list\030\001 \003(\0132\020.B" +
+      "argainSnapshot\022\017\n\007retcode\030\017 \001(\005B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondBattlePassRewardTag.proto";
+
+message _BeyondBattlePassRewardTakeOption {
+  uint32 option_idx = 2;
+  _BeyondBattlePassRewardTag tag = 11;
+}

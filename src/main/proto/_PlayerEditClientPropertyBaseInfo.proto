@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _PlayerEditClientPropertyBaseInfo {
+  repeated int32 HBBLEBNILJG = 1;
+  repeated int32 FOCDGJANCNP = 4;
+  uint32 GKHPOFJOBDK = 5;
+  uint32 FEEJDKEGBLL = 6;
+  int32 PNKPGGNPMFO = 7;
+}

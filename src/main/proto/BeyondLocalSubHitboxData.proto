@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalBaseColliderData.proto";
+
+message BeyondLocalSubHitboxData {
+  int32 id = 1;
+  bool is_active = 2;
+  repeated BeyondLocalBaseColliderData hitboxs_list = 3;
+  string trigger_name = 502;
+}

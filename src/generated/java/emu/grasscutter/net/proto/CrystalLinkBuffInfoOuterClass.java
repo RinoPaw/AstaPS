@@ -31,16 +31,16 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 DFFHKNBEIJK = 20000;</code>
-     * @return The dFFHKNBEIJK.
+     * <code>uint32 GKFLFKPPDOO = 1;</code>
+     * @return The gKFLFKPPDOO.
      */
-    int getDFFHKNBEIJK();
+    int getGKFLFKPPDOO();
 
     /**
-     * <code>uint32 MCKPIIMDKMI = 20001;</code>
-     * @return The mCKPIIMDKMI.
+     * <code>uint32 HJILFKAKEHI = 2;</code>
+     * @return The hJILFKAKEHI.
      */
-    int getMCKPIIMDKMI();
+    int getHJILFKAKEHI();
   }
   /**
    * Protobuf type {@code CrystalLinkBuffInfo}
@@ -84,26 +84,26 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.class, emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.Builder.class);
     }
 
-    public static final int DFFHKNBEIJK_FIELD_NUMBER = 20000;
-    private int dFFHKNBEIJK_ = 0;
+    public static final int GKFLFKPPDOO_FIELD_NUMBER = 1;
+    private int gKFLFKPPDOO_ = 0;
     /**
-     * <code>uint32 DFFHKNBEIJK = 20000;</code>
-     * @return The dFFHKNBEIJK.
+     * <code>uint32 GKFLFKPPDOO = 1;</code>
+     * @return The gKFLFKPPDOO.
      */
     @java.lang.Override
-    public int getDFFHKNBEIJK() {
-      return dFFHKNBEIJK_;
+    public int getGKFLFKPPDOO() {
+      return gKFLFKPPDOO_;
     }
 
-    public static final int MCKPIIMDKMI_FIELD_NUMBER = 20001;
-    private int mCKPIIMDKMI_ = 0;
+    public static final int HJILFKAKEHI_FIELD_NUMBER = 2;
+    private int hJILFKAKEHI_ = 0;
     /**
-     * <code>uint32 MCKPIIMDKMI = 20001;</code>
-     * @return The mCKPIIMDKMI.
+     * <code>uint32 HJILFKAKEHI = 2;</code>
+     * @return The hJILFKAKEHI.
      */
     @java.lang.Override
-    public int getMCKPIIMDKMI() {
-      return mCKPIIMDKMI_;
+    public int getHJILFKAKEHI() {
+      return hJILFKAKEHI_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (dFFHKNBEIJK_ != 0) {
-        output.writeUInt32(20000, dFFHKNBEIJK_);
+      if (gKFLFKPPDOO_ != 0) {
+        output.writeUInt32(1, gKFLFKPPDOO_);
       }
-      if (mCKPIIMDKMI_ != 0) {
-        output.writeUInt32(20001, mCKPIIMDKMI_);
+      if (hJILFKAKEHI_ != 0) {
+        output.writeUInt32(2, hJILFKAKEHI_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (dFFHKNBEIJK_ != 0) {
+      if (gKFLFKPPDOO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, dFFHKNBEIJK_);
+          .computeUInt32Size(1, gKFLFKPPDOO_);
       }
-      if (mCKPIIMDKMI_ != 0) {
+      if (hJILFKAKEHI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, mCKPIIMDKMI_);
+          .computeUInt32Size(2, hJILFKAKEHI_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo other = (emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo) obj;
 
-      if (getDFFHKNBEIJK()
-          != other.getDFFHKNBEIJK()) return false;
-      if (getMCKPIIMDKMI()
-          != other.getMCKPIIMDKMI()) return false;
+      if (getGKFLFKPPDOO()
+          != other.getGKFLFKPPDOO()) return false;
+      if (getHJILFKAKEHI()
+          != other.getHJILFKAKEHI()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + DFFHKNBEIJK_FIELD_NUMBER;
-      hash = (53 * hash) + getDFFHKNBEIJK();
-      hash = (37 * hash) + MCKPIIMDKMI_FIELD_NUMBER;
-      hash = (53 * hash) + getMCKPIIMDKMI();
+      hash = (37 * hash) + GKFLFKPPDOO_FIELD_NUMBER;
+      hash = (53 * hash) + getGKFLFKPPDOO();
+      hash = (37 * hash) + HJILFKAKEHI_FIELD_NUMBER;
+      hash = (53 * hash) + getHJILFKAKEHI();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dFFHKNBEIJK_ = 0;
-        mCKPIIMDKMI_ = 0;
+        gKFLFKPPDOO_ = 0;
+        hJILFKAKEHI_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.dFFHKNBEIJK_ = dFFHKNBEIJK_;
+          result.gKFLFKPPDOO_ = gKFLFKPPDOO_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mCKPIIMDKMI_ = mCKPIIMDKMI_;
+          result.hJILFKAKEHI_ = hJILFKAKEHI_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo other) {
         if (other == emu.grasscutter.net.proto.CrystalLinkBuffInfoOuterClass.CrystalLinkBuffInfo.getDefaultInstance()) return this;
-        if (other.getDFFHKNBEIJK() != 0) {
-          setDFFHKNBEIJK(other.getDFFHKNBEIJK());
+        if (other.getGKFLFKPPDOO() != 0) {
+          setGKFLFKPPDOO(other.getGKFLFKPPDOO());
         }
-        if (other.getMCKPIIMDKMI() != 0) {
-          setMCKPIIMDKMI(other.getMCKPIIMDKMI());
+        if (other.getHJILFKAKEHI() != 0) {
+          setHJILFKAKEHI(other.getHJILFKAKEHI());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +397,16 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                dFFHKNBEIJK_ = input.readUInt32();
+              case 8: {
+                gKFLFKPPDOO_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                mCKPIIMDKMI_ = input.readUInt32();
+              } // case 8
+              case 16: {
+                hJILFKAKEHI_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,66 +424,66 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private int dFFHKNBEIJK_ ;
+      private int gKFLFKPPDOO_ ;
       /**
-       * <code>uint32 DFFHKNBEIJK = 20000;</code>
-       * @return The dFFHKNBEIJK.
+       * <code>uint32 GKFLFKPPDOO = 1;</code>
+       * @return The gKFLFKPPDOO.
        */
       @java.lang.Override
-      public int getDFFHKNBEIJK() {
-        return dFFHKNBEIJK_;
+      public int getGKFLFKPPDOO() {
+        return gKFLFKPPDOO_;
       }
       /**
-       * <code>uint32 DFFHKNBEIJK = 20000;</code>
-       * @param value The dFFHKNBEIJK to set.
+       * <code>uint32 GKFLFKPPDOO = 1;</code>
+       * @param value The gKFLFKPPDOO to set.
        * @return This builder for chaining.
        */
-      public Builder setDFFHKNBEIJK(int value) {
+      public Builder setGKFLFKPPDOO(int value) {
 
-        dFFHKNBEIJK_ = value;
+        gKFLFKPPDOO_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DFFHKNBEIJK = 20000;</code>
+       * <code>uint32 GKFLFKPPDOO = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDFFHKNBEIJK() {
+      public Builder clearGKFLFKPPDOO() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        dFFHKNBEIJK_ = 0;
+        gKFLFKPPDOO_ = 0;
         onChanged();
         return this;
       }
 
-      private int mCKPIIMDKMI_ ;
+      private int hJILFKAKEHI_ ;
       /**
-       * <code>uint32 MCKPIIMDKMI = 20001;</code>
-       * @return The mCKPIIMDKMI.
+       * <code>uint32 HJILFKAKEHI = 2;</code>
+       * @return The hJILFKAKEHI.
        */
       @java.lang.Override
-      public int getMCKPIIMDKMI() {
-        return mCKPIIMDKMI_;
+      public int getHJILFKAKEHI() {
+        return hJILFKAKEHI_;
       }
       /**
-       * <code>uint32 MCKPIIMDKMI = 20001;</code>
-       * @param value The mCKPIIMDKMI to set.
+       * <code>uint32 HJILFKAKEHI = 2;</code>
+       * @param value The hJILFKAKEHI to set.
        * @return This builder for chaining.
        */
-      public Builder setMCKPIIMDKMI(int value) {
+      public Builder setHJILFKAKEHI(int value) {
 
-        mCKPIIMDKMI_ = value;
+        hJILFKAKEHI_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MCKPIIMDKMI = 20001;</code>
+       * <code>uint32 HJILFKAKEHI = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMCKPIIMDKMI() {
+      public Builder clearHJILFKAKEHI() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        mCKPIIMDKMI_ = 0;
+        hJILFKAKEHI_ = 0;
         onChanged();
         return this;
       }
@@ -553,10 +553,10 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\031CrystalLinkBuffInfo.proto\"C\n\023CrystalLi" +
-      "nkBuffInfo\022\025\n\013DFFHKNBEIJK\030\240\234\001 \001(\r\022\025\n\013MCK" +
-      "PIIMDKMI\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\031CrystalLinkBuffInfo.proto\"?\n\023CrystalLi" +
+      "nkBuffInfo\022\023\n\013GKFLFKPPDOO\030\001 \001(\r\022\023\n\013HJILF" +
+      "KAKEHI\030\002 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -567,7 +567,7 @@ public final class CrystalLinkBuffInfoOuterClass extends com.google.protobuf.Gen
     internal_static_CrystalLinkBuffInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CrystalLinkBuffInfo_descriptor,
-        new java.lang.String[] { "DFFHKNBEIJK", "MCKPIIMDKMI", });
+        new java.lang.String[] { "GKFLFKPPDOO", "HJILFKAKEHI", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message NGDCOFEPGMI {
+  string game_ver = 1;
+  string client_cl = 2;
+  string resource_cl = 3;
+  string silence_cl = 4;
+  string data_cl = 5;
+}

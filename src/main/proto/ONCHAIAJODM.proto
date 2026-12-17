@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+message ONCHAIAJODM {
+  repeated Uint32Pair MBHDELFHOKJ = 5;
+  uint32 IPBEAFHJOOM = 11;
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondOptionSelectorCardColor.proto";
+import "BeyondUiTextContentConfig.proto";
+
+message BeyondOptionSelectorCardConfig {
+  uint32 card_id = 1;
+  bool is_known = 2;
+  uint32 card_icon_id = 3;
+  BeyondUiTextContentConfig card_title = 4;
+  string card_desc = 5;
+  BeyondOptionSelectorCardColor card_color = 6;
+  string label_desc = 7;
+  BeyondUiTextContentConfig rich_text_card_title = 8;
+  BeyondUiTextContentConfig rich_text_label_desc = 9;
+  uint32 FEKFKGFEJLD = 10;
+}

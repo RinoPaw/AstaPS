@@ -31,12 +31,16 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_claim_daily_attendance = 2;</code>
+     * <code>bool _is_claim_daily_attendance = 10;</code>
      * @return The isClaimDailyAttendance.
      */
     boolean getIsClaimDailyAttendance();
   }
   /**
+   * <pre>
+   * CmdId: 2164
+   * </pre>
+   *
    * Protobuf type {@code _TakeDailyTaskScoreRewardReq}
    */
   public static final class _TakeDailyTaskScoreRewardReq extends
@@ -78,10 +82,10 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.TakeDailyTaskScoreRewardReq._TakeDailyTaskScoreRewardReq.class, emu.grasscutter.net.proto.TakeDailyTaskScoreRewardReq._TakeDailyTaskScoreRewardReq.Builder.class);
     }
 
-    public static final int _IS_CLAIM_DAILY_ATTENDANCE_FIELD_NUMBER = 2;
+    public static final int _IS_CLAIM_DAILY_ATTENDANCE_FIELD_NUMBER = 10;
     private boolean IsClaimDailyAttendance_ = false;
     /**
-     * <code>bool _is_claim_daily_attendance = 2;</code>
+     * <code>bool _is_claim_daily_attendance = 10;</code>
      * @return The isClaimDailyAttendance.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (IsClaimDailyAttendance_ != false) {
-        output.writeBool(2, IsClaimDailyAttendance_);
+        output.writeBool(10, IsClaimDailyAttendance_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
       int size = 0;
       if (IsClaimDailyAttendance_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, IsClaimDailyAttendance_);
+          .computeBoolSize(10, IsClaimDailyAttendance_);
       }
       return size;
     }
@@ -252,6 +256,10 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2164
+     * </pre>
+     *
      * Protobuf type {@code _TakeDailyTaskScoreRewardReq}
      */
     public static final class Builder extends
@@ -363,11 +371,11 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 80: {
                 IsClaimDailyAttendance_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +395,7 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
 
       private boolean IsClaimDailyAttendance_ ;
       /**
-       * <code>bool _is_claim_daily_attendance = 2;</code>
+       * <code>bool _is_claim_daily_attendance = 10;</code>
        * @return The isClaimDailyAttendance.
        */
       @java.lang.Override
@@ -395,7 +403,7 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
         return IsClaimDailyAttendance_;
       }
       /**
-       * <code>bool _is_claim_daily_attendance = 2;</code>
+       * <code>bool _is_claim_daily_attendance = 10;</code>
        * @param value The isClaimDailyAttendance to set.
        * @return This builder for chaining.
        */
@@ -407,7 +415,7 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool _is_claim_daily_attendance = 2;</code>
+       * <code>bool _is_claim_daily_attendance = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsClaimDailyAttendance() {
@@ -484,7 +492,7 @@ public final class TakeDailyTaskScoreRewardReq extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\"_TakeDailyTaskScoreRewardReq.proto\"B\n\034" +
       "_TakeDailyTaskScoreRewardReq\022\"\n\032_is_clai" +
-      "m_daily_attendance\030\002 \001(\010B\033\n\031emu.grasscut" +
+      "m_daily_attendance\030\n \001(\010B\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

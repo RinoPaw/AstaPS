@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Birthday.proto";
 
+// CmdId: 7143
 message SetPlayerBirthdayRsp {
-  Birthday birthday = 5;
-  int32 retcode = 1;
+  int32 retcode = 2;
+  Birthday birthday = 9;
 }

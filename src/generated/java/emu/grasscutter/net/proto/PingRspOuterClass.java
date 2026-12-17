@@ -31,24 +31,28 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 client_time = 6;</code>
+     * <code>uint32 client_time = 5;</code>
      * @return The clientTime.
      */
     int getClientTime();
+
+    /**
+     * <code>uint32 seq = 9;</code>
+     * @return The seq.
+     */
+    int getSeq();
 
     /**
      * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
-
-    /**
-     * <code>uint32 seq = 1;</code>
-     * @return The seq.
-     */
-    int getSeq();
   }
   /**
+   * <pre>
+   * CmdId: 25922
+   * </pre>
+   *
    * Protobuf type {@code PingRsp}
    */
   public static final class PingRsp extends
@@ -90,15 +94,26 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PingRspOuterClass.PingRsp.class, emu.grasscutter.net.proto.PingRspOuterClass.PingRsp.Builder.class);
     }
 
-    public static final int CLIENT_TIME_FIELD_NUMBER = 6;
+    public static final int CLIENT_TIME_FIELD_NUMBER = 5;
     private int clientTime_ = 0;
     /**
-     * <code>uint32 client_time = 6;</code>
+     * <code>uint32 client_time = 5;</code>
      * @return The clientTime.
      */
     @java.lang.Override
     public int getClientTime() {
       return clientTime_;
+    }
+
+    public static final int SEQ_FIELD_NUMBER = 9;
+    private int seq_ = 0;
+    /**
+     * <code>uint32 seq = 9;</code>
+     * @return The seq.
+     */
+    @java.lang.Override
+    public int getSeq() {
+      return seq_;
     }
 
     public static final int RETCODE_FIELD_NUMBER = 11;
@@ -110,17 +125,6 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
-    }
-
-    public static final int SEQ_FIELD_NUMBER = 1;
-    private int seq_ = 0;
-    /**
-     * <code>uint32 seq = 1;</code>
-     * @return The seq.
-     */
-    @java.lang.Override
-    public int getSeq() {
-      return seq_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,11 +141,11 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (seq_ != 0) {
-        output.writeUInt32(1, seq_);
-      }
       if (clientTime_ != 0) {
-        output.writeUInt32(6, clientTime_);
+        output.writeUInt32(5, clientTime_);
+      }
+      if (seq_ != 0) {
+        output.writeUInt32(9, seq_);
       }
       if (retcode_ != 0) {
         output.writeInt32(11, retcode_);
@@ -150,13 +154,13 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (seq_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, seq_);
-      }
       if (clientTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, clientTime_);
+          .computeUInt32Size(5, clientTime_);
+      }
+      if (seq_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, seq_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -188,10 +192,10 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
 
       if (getClientTime()
           != other.getClientTime()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getSeq()
           != other.getSeq()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,10 +209,10 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CLIENT_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getClientTime();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + SEQ_FIELD_NUMBER;
       hash = (53 * hash) + getSeq();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25922
+     * </pre>
+     *
      * Protobuf type {@code PingRsp}
      */
     public static final class Builder extends
@@ -341,8 +349,8 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
         super.clear();
         bitField0_ = 0;
         clientTime_ = 0;
-        retcode_ = 0;
         seq_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -380,10 +388,10 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
           result.clientTime_ = clientTime_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
+          result.seq_ = seq_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.seq_ = seq_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -402,11 +410,11 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
         if (other.getClientTime() != 0) {
           setClientTime(other.getClientTime());
         }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getSeq() != 0) {
           setSeq(other.getSeq());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,19 +440,19 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 8: {
-                seq_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 48: {
+              case 40: {
                 clientTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 40
+              case 72: {
+                seq_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
               case 88: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 88
               default: {
@@ -466,7 +474,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
 
       private int clientTime_ ;
       /**
-       * <code>uint32 client_time = 6;</code>
+       * <code>uint32 client_time = 5;</code>
        * @return The clientTime.
        */
       @java.lang.Override
@@ -474,7 +482,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
         return clientTime_;
       }
       /**
-       * <code>uint32 client_time = 6;</code>
+       * <code>uint32 client_time = 5;</code>
        * @param value The clientTime to set.
        * @return This builder for chaining.
        */
@@ -486,12 +494,44 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 client_time = 6;</code>
+       * <code>uint32 client_time = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientTime() {
         bitField0_ = (bitField0_ & ~0x00000001);
         clientTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int seq_ ;
+      /**
+       * <code>uint32 seq = 9;</code>
+       * @return The seq.
+       */
+      @java.lang.Override
+      public int getSeq() {
+        return seq_;
+      }
+      /**
+       * <code>uint32 seq = 9;</code>
+       * @param value The seq to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSeq(int value) {
+
+        seq_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 seq = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSeq() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        seq_ = 0;
         onChanged();
         return this;
       }
@@ -513,7 +553,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder setRetcode(int value) {
 
         retcode_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -522,40 +562,8 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int seq_ ;
-      /**
-       * <code>uint32 seq = 1;</code>
-       * @return The seq.
-       */
-      @java.lang.Override
-      public int getSeq() {
-        return seq_;
-      }
-      /**
-       * <code>uint32 seq = 1;</code>
-       * @param value The seq to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSeq(int value) {
-
-        seq_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 seq = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSeq() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        seq_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -626,7 +634,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\rPingRsp.proto\"<\n\007PingRsp\022\023\n\013client_tim" +
-      "e\030\006 \001(\r\022\017\n\007retcode\030\013 \001(\005\022\013\n\003seq\030\001 \001(\rB\033\n" +
+      "e\030\005 \001(\r\022\013\n\003seq\030\t \001(\r\022\017\n\007retcode\030\013 \001(\005B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -638,7 +646,7 @@ public final class PingRspOuterClass extends com.google.protobuf.GeneratedFile {
     internal_static_PingRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PingRsp_descriptor,
-        new java.lang.String[] { "ClientTime", "Retcode", "Seq", });
+        new java.lang.String[] { "ClientTime", "Seq", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -65,7 +65,7 @@ public class PacketPlayerWorldSceneInfoListNotify extends BasePacket {
             proto.addInfoList(worldInfoBuilder.build());
         }
 
-        // 7.2 的世界区域列表在字段 693，不能写入兼容占位字段。
+        // 世界区域列表使用生成的协议字段。
         proto.addAllUnlockedAreaIdList(emu.grasscutter.game.world.WorldRegions.allAreaIds());
 
         this.setData(proto);

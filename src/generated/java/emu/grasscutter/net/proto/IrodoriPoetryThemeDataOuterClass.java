@@ -31,38 +31,16 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-     * @return A list containing the jKBNGDCEFOB.
+     * <code>uint32 theme_id = 1;</code>
+     * @return The themeId.
      */
-    java.util.List<java.lang.Integer> getJKBNGDCEFOBList();
-    /**
-     * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-     * @return The count of jKBNGDCEFOB.
-     */
-    int getJKBNGDCEFOBCount();
-    /**
-     * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The jKBNGDCEFOB at the given index.
-     */
-    int getJKBNGDCEFOB(int index);
+    int getThemeId();
 
     /**
-     * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-     * @return A list containing the eGEJCLMEEIO.
+     * <code>uint32 progress = 2;</code>
+     * @return The progress.
      */
-    java.util.List<java.lang.Integer> getEGEJCLMEEIOList();
-    /**
-     * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-     * @return The count of eGEJCLMEEIO.
-     */
-    int getEGEJCLMEEIOCount();
-    /**
-     * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The eGEJCLMEEIO at the given index.
-     */
-    int getEGEJCLMEEIO(int index);
+    int getProgress();
 
     /**
      * <code>uint32 max_progress = 3;</code>
@@ -71,28 +49,50 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
     int getMaxProgress();
 
     /**
-     * <code>uint32 AEHBFKFAAJB = 20002;</code>
-     * @return The aEHBFKFAAJB.
+     * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+     * @return A list containing the lHGBDMJENKN.
      */
-    int getAEHBFKFAAJB();
+    java.util.List<java.lang.Integer> getLHGBDMJENKNList();
+    /**
+     * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+     * @return The count of lHGBDMJENKN.
+     */
+    int getLHGBDMJENKNCount();
+    /**
+     * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+     * @param index The index of the element to return.
+     * @return The lHGBDMJENKN at the given index.
+     */
+    int getLHGBDMJENKN(int index);
 
     /**
-     * <code>uint32 FECKJOJEHCH = 20003;</code>
-     * @return The fECKJOJEHCH.
+     * <code>uint32 CMJNIJLLEGG = 5;</code>
+     * @return The cMJNIJLLEGG.
      */
-    int getFECKJOJEHCH();
+    int getCMJNIJLLEGG();
 
     /**
-     * <code>uint32 show_state = 1;</code>
-     * @return The showState.
+     * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+     * @return A list containing the lFBFEEAEOAP.
      */
-    int getShowState();
+    java.util.List<java.lang.Integer> getLFBFEEAEOAPList();
+    /**
+     * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+     * @return The count of lFBFEEAEOAP.
+     */
+    int getLFBFEEAEOAPCount();
+    /**
+     * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+     * @param index The index of the element to return.
+     * @return The lFBFEEAEOAP at the given index.
+     */
+    int getLFBFEEAEOAP(int index);
 
     /**
-     * <code>uint32 progress = 2;</code>
-     * @return The progress.
+     * <code>uint32 ONJDAPFEKDD = 7;</code>
+     * @return The oNJDAPFEKDD.
      */
-    int getProgress();
+    int getONJDAPFEKDD();
   }
   /**
    * Protobuf type {@code IrodoriPoetryThemeData}
@@ -116,8 +116,8 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       super(builder);
     }
     private IrodoriPoetryThemeData() {
-      jKBNGDCEFOB_ = emptyIntList();
-      eGEJCLMEEIO_ = emptyIntList();
+      lHGBDMJENKN_ = emptyIntList();
+      lFBFEEAEOAP_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -138,65 +138,27 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.class, emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.Builder.class);
     }
 
-    public static final int JKBNGDCEFOB_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jKBNGDCEFOB_ =
-        emptyIntList();
+    public static final int THEME_ID_FIELD_NUMBER = 1;
+    private int themeId_ = 0;
     /**
-     * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-     * @return A list containing the jKBNGDCEFOB.
+     * <code>uint32 theme_id = 1;</code>
+     * @return The themeId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getJKBNGDCEFOBList() {
-      return jKBNGDCEFOB_;
+    public int getThemeId() {
+      return themeId_;
     }
-    /**
-     * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-     * @return The count of jKBNGDCEFOB.
-     */
-    public int getJKBNGDCEFOBCount() {
-      return jKBNGDCEFOB_.size();
-    }
-    /**
-     * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The jKBNGDCEFOB at the given index.
-     */
-    public int getJKBNGDCEFOB(int index) {
-      return jKBNGDCEFOB_.getInt(index);
-    }
-    private int jKBNGDCEFOBMemoizedSerializedSize = -1;
 
-    public static final int EGEJCLMEEIO_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eGEJCLMEEIO_ =
-        emptyIntList();
+    public static final int PROGRESS_FIELD_NUMBER = 2;
+    private int progress_ = 0;
     /**
-     * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-     * @return A list containing the eGEJCLMEEIO.
+     * <code>uint32 progress = 2;</code>
+     * @return The progress.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getEGEJCLMEEIOList() {
-      return eGEJCLMEEIO_;
+    public int getProgress() {
+      return progress_;
     }
-    /**
-     * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-     * @return The count of eGEJCLMEEIO.
-     */
-    public int getEGEJCLMEEIOCount() {
-      return eGEJCLMEEIO_.size();
-    }
-    /**
-     * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The eGEJCLMEEIO at the given index.
-     */
-    public int getEGEJCLMEEIO(int index) {
-      return eGEJCLMEEIO_.getInt(index);
-    }
-    private int eGEJCLMEEIOMemoizedSerializedSize = -1;
 
     public static final int MAX_PROGRESS_FIELD_NUMBER = 3;
     private int maxProgress_ = 0;
@@ -209,48 +171,86 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       return maxProgress_;
     }
 
-    public static final int AEHBFKFAAJB_FIELD_NUMBER = 20002;
-    private int aEHBFKFAAJB_ = 0;
+    public static final int LHGBDMJENKN_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList lHGBDMJENKN_ =
+        emptyIntList();
     /**
-     * <code>uint32 AEHBFKFAAJB = 20002;</code>
-     * @return The aEHBFKFAAJB.
+     * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+     * @return A list containing the lHGBDMJENKN.
      */
     @java.lang.Override
-    public int getAEHBFKFAAJB() {
-      return aEHBFKFAAJB_;
+    public java.util.List<java.lang.Integer>
+        getLHGBDMJENKNList() {
+      return lHGBDMJENKN_;
+    }
+    /**
+     * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+     * @return The count of lHGBDMJENKN.
+     */
+    public int getLHGBDMJENKNCount() {
+      return lHGBDMJENKN_.size();
+    }
+    /**
+     * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+     * @param index The index of the element to return.
+     * @return The lHGBDMJENKN at the given index.
+     */
+    public int getLHGBDMJENKN(int index) {
+      return lHGBDMJENKN_.getInt(index);
+    }
+    private int lHGBDMJENKNMemoizedSerializedSize = -1;
+
+    public static final int CMJNIJLLEGG_FIELD_NUMBER = 5;
+    private int cMJNIJLLEGG_ = 0;
+    /**
+     * <code>uint32 CMJNIJLLEGG = 5;</code>
+     * @return The cMJNIJLLEGG.
+     */
+    @java.lang.Override
+    public int getCMJNIJLLEGG() {
+      return cMJNIJLLEGG_;
     }
 
-    public static final int FECKJOJEHCH_FIELD_NUMBER = 20003;
-    private int fECKJOJEHCH_ = 0;
+    public static final int LFBFEEAEOAP_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList lFBFEEAEOAP_ =
+        emptyIntList();
     /**
-     * <code>uint32 FECKJOJEHCH = 20003;</code>
-     * @return The fECKJOJEHCH.
+     * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+     * @return A list containing the lFBFEEAEOAP.
      */
     @java.lang.Override
-    public int getFECKJOJEHCH() {
-      return fECKJOJEHCH_;
+    public java.util.List<java.lang.Integer>
+        getLFBFEEAEOAPList() {
+      return lFBFEEAEOAP_;
     }
-
-    public static final int SHOW_STATE_FIELD_NUMBER = 1;
-    private int showState_ = 0;
     /**
-     * <code>uint32 show_state = 1;</code>
-     * @return The showState.
+     * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+     * @return The count of lFBFEEAEOAP.
      */
-    @java.lang.Override
-    public int getShowState() {
-      return showState_;
+    public int getLFBFEEAEOAPCount() {
+      return lFBFEEAEOAP_.size();
     }
-
-    public static final int PROGRESS_FIELD_NUMBER = 2;
-    private int progress_ = 0;
     /**
-     * <code>uint32 progress = 2;</code>
-     * @return The progress.
+     * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+     * @param index The index of the element to return.
+     * @return The lFBFEEAEOAP at the given index.
+     */
+    public int getLFBFEEAEOAP(int index) {
+      return lFBFEEAEOAP_.getInt(index);
+    }
+    private int lFBFEEAEOAPMemoizedSerializedSize = -1;
+
+    public static final int ONJDAPFEKDD_FIELD_NUMBER = 7;
+    private int oNJDAPFEKDD_ = 0;
+    /**
+     * <code>uint32 ONJDAPFEKDD = 7;</code>
+     * @return The oNJDAPFEKDD.
      */
     @java.lang.Override
-    public int getProgress() {
-      return progress_;
+    public int getONJDAPFEKDD() {
+      return oNJDAPFEKDD_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -268,8 +268,8 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (showState_ != 0) {
-        output.writeUInt32(1, showState_);
+      if (themeId_ != 0) {
+        output.writeUInt32(1, themeId_);
       }
       if (progress_ != 0) {
         output.writeUInt32(2, progress_);
@@ -277,33 +277,33 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       if (maxProgress_ != 0) {
         output.writeUInt32(3, maxProgress_);
       }
-      if (getJKBNGDCEFOBList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(jKBNGDCEFOBMemoizedSerializedSize);
+      if (getLHGBDMJENKNList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(lHGBDMJENKNMemoizedSerializedSize);
       }
-      for (int i = 0; i < jKBNGDCEFOB_.size(); i++) {
-        output.writeUInt32NoTag(jKBNGDCEFOB_.getInt(i));
+      for (int i = 0; i < lHGBDMJENKN_.size(); i++) {
+        output.writeUInt32NoTag(lHGBDMJENKN_.getInt(i));
       }
-      if (getEGEJCLMEEIOList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(eGEJCLMEEIOMemoizedSerializedSize);
+      if (cMJNIJLLEGG_ != 0) {
+        output.writeUInt32(5, cMJNIJLLEGG_);
       }
-      for (int i = 0; i < eGEJCLMEEIO_.size(); i++) {
-        output.writeUInt32NoTag(eGEJCLMEEIO_.getInt(i));
+      if (getLFBFEEAEOAPList().size() > 0) {
+        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(lFBFEEAEOAPMemoizedSerializedSize);
       }
-      if (aEHBFKFAAJB_ != 0) {
-        output.writeUInt32(20002, aEHBFKFAAJB_);
+      for (int i = 0; i < lFBFEEAEOAP_.size(); i++) {
+        output.writeUInt32NoTag(lFBFEEAEOAP_.getInt(i));
       }
-      if (fECKJOJEHCH_ != 0) {
-        output.writeUInt32(20003, fECKJOJEHCH_);
+      if (oNJDAPFEKDD_ != 0) {
+        output.writeUInt32(7, oNJDAPFEKDD_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (showState_ != 0) {
+      if (themeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, showState_);
+          .computeUInt32Size(1, themeId_);
       }
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -315,39 +315,39 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < jKBNGDCEFOB_.size(); i++) {
+        for (int i = 0; i < lHGBDMJENKN_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(jKBNGDCEFOB_.getInt(i));
+            .computeUInt32SizeNoTag(lHGBDMJENKN_.getInt(i));
         }
         size += dataSize;
-        if (!getJKBNGDCEFOBList().isEmpty()) {
-          size += 3;
+        if (!getLHGBDMJENKNList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        jKBNGDCEFOBMemoizedSerializedSize = dataSize;
+        lHGBDMJENKNMemoizedSerializedSize = dataSize;
+      }
+      if (cMJNIJLLEGG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, cMJNIJLLEGG_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < eGEJCLMEEIO_.size(); i++) {
+        for (int i = 0; i < lFBFEEAEOAP_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(eGEJCLMEEIO_.getInt(i));
+            .computeUInt32SizeNoTag(lFBFEEAEOAP_.getInt(i));
         }
         size += dataSize;
-        if (!getEGEJCLMEEIOList().isEmpty()) {
-          size += 3;
+        if (!getLFBFEEAEOAPList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        eGEJCLMEEIOMemoizedSerializedSize = dataSize;
+        lFBFEEAEOAPMemoizedSerializedSize = dataSize;
       }
-      if (aEHBFKFAAJB_ != 0) {
+      if (oNJDAPFEKDD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, aEHBFKFAAJB_);
-      }
-      if (fECKJOJEHCH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, fECKJOJEHCH_);
+          .computeUInt32Size(7, oNJDAPFEKDD_);
       }
       return size;
     }
@@ -373,20 +373,20 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData other = (emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData) obj;
 
-      if (!getJKBNGDCEFOBList()
-          .equals(other.getJKBNGDCEFOBList())) return false;
-      if (!getEGEJCLMEEIOList()
-          .equals(other.getEGEJCLMEEIOList())) return false;
-      if (getMaxProgress()
-          != other.getMaxProgress()) return false;
-      if (getAEHBFKFAAJB()
-          != other.getAEHBFKFAAJB()) return false;
-      if (getFECKJOJEHCH()
-          != other.getFECKJOJEHCH()) return false;
-      if (getShowState()
-          != other.getShowState()) return false;
+      if (getThemeId()
+          != other.getThemeId()) return false;
       if (getProgress()
           != other.getProgress()) return false;
+      if (getMaxProgress()
+          != other.getMaxProgress()) return false;
+      if (!getLHGBDMJENKNList()
+          .equals(other.getLHGBDMJENKNList())) return false;
+      if (getCMJNIJLLEGG()
+          != other.getCMJNIJLLEGG()) return false;
+      if (!getLFBFEEAEOAPList()
+          .equals(other.getLFBFEEAEOAPList())) return false;
+      if (getONJDAPFEKDD()
+          != other.getONJDAPFEKDD()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -398,24 +398,24 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getJKBNGDCEFOBCount() > 0) {
-        hash = (37 * hash) + JKBNGDCEFOB_FIELD_NUMBER;
-        hash = (53 * hash) + getJKBNGDCEFOBList().hashCode();
-      }
-      if (getEGEJCLMEEIOCount() > 0) {
-        hash = (37 * hash) + EGEJCLMEEIO_FIELD_NUMBER;
-        hash = (53 * hash) + getEGEJCLMEEIOList().hashCode();
-      }
-      hash = (37 * hash) + MAX_PROGRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxProgress();
-      hash = (37 * hash) + AEHBFKFAAJB_FIELD_NUMBER;
-      hash = (53 * hash) + getAEHBFKFAAJB();
-      hash = (37 * hash) + FECKJOJEHCH_FIELD_NUMBER;
-      hash = (53 * hash) + getFECKJOJEHCH();
-      hash = (37 * hash) + SHOW_STATE_FIELD_NUMBER;
-      hash = (53 * hash) + getShowState();
+      hash = (37 * hash) + THEME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getThemeId();
       hash = (37 * hash) + PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getProgress();
+      hash = (37 * hash) + MAX_PROGRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxProgress();
+      if (getLHGBDMJENKNCount() > 0) {
+        hash = (37 * hash) + LHGBDMJENKN_FIELD_NUMBER;
+        hash = (53 * hash) + getLHGBDMJENKNList().hashCode();
+      }
+      hash = (37 * hash) + CMJNIJLLEGG_FIELD_NUMBER;
+      hash = (53 * hash) + getCMJNIJLLEGG();
+      if (getLFBFEEAEOAPCount() > 0) {
+        hash = (37 * hash) + LFBFEEAEOAP_FIELD_NUMBER;
+        hash = (53 * hash) + getLFBFEEAEOAPList().hashCode();
+      }
+      hash = (37 * hash) + ONJDAPFEKDD_FIELD_NUMBER;
+      hash = (53 * hash) + getONJDAPFEKDD();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -547,13 +547,13 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        jKBNGDCEFOB_ = emptyIntList();
-        eGEJCLMEEIO_ = emptyIntList();
-        maxProgress_ = 0;
-        aEHBFKFAAJB_ = 0;
-        fECKJOJEHCH_ = 0;
-        showState_ = 0;
+        themeId_ = 0;
         progress_ = 0;
+        maxProgress_ = 0;
+        lHGBDMJENKN_ = emptyIntList();
+        cMJNIJLLEGG_ = 0;
+        lFBFEEAEOAP_ = emptyIntList();
+        oNJDAPFEKDD_ = 0;
         return this;
       }
 
@@ -588,27 +588,27 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          jKBNGDCEFOB_.makeImmutable();
-          result.jKBNGDCEFOB_ = jKBNGDCEFOB_;
+          result.themeId_ = themeId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          eGEJCLMEEIO_.makeImmutable();
-          result.eGEJCLMEEIO_ = eGEJCLMEEIO_;
+          result.progress_ = progress_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.maxProgress_ = maxProgress_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.aEHBFKFAAJB_ = aEHBFKFAAJB_;
+          lHGBDMJENKN_.makeImmutable();
+          result.lHGBDMJENKN_ = lHGBDMJENKN_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.fECKJOJEHCH_ = fECKJOJEHCH_;
+          result.cMJNIJLLEGG_ = cMJNIJLLEGG_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.showState_ = showState_;
+          lFBFEEAEOAP_.makeImmutable();
+          result.lFBFEEAEOAP_ = lFBFEEAEOAP_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.progress_ = progress_;
+          result.oNJDAPFEKDD_ = oNJDAPFEKDD_;
         }
       }
 
@@ -624,42 +624,42 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData other) {
         if (other == emu.grasscutter.net.proto.IrodoriPoetryThemeDataOuterClass.IrodoriPoetryThemeData.getDefaultInstance()) return this;
-        if (!other.jKBNGDCEFOB_.isEmpty()) {
-          if (jKBNGDCEFOB_.isEmpty()) {
-            jKBNGDCEFOB_ = other.jKBNGDCEFOB_;
-            jKBNGDCEFOB_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureJKBNGDCEFOBIsMutable();
-            jKBNGDCEFOB_.addAll(other.jKBNGDCEFOB_);
-          }
-          onChanged();
+        if (other.getThemeId() != 0) {
+          setThemeId(other.getThemeId());
         }
-        if (!other.eGEJCLMEEIO_.isEmpty()) {
-          if (eGEJCLMEEIO_.isEmpty()) {
-            eGEJCLMEEIO_ = other.eGEJCLMEEIO_;
-            eGEJCLMEEIO_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureEGEJCLMEEIOIsMutable();
-            eGEJCLMEEIO_.addAll(other.eGEJCLMEEIO_);
-          }
-          onChanged();
+        if (other.getProgress() != 0) {
+          setProgress(other.getProgress());
         }
         if (other.getMaxProgress() != 0) {
           setMaxProgress(other.getMaxProgress());
         }
-        if (other.getAEHBFKFAAJB() != 0) {
-          setAEHBFKFAAJB(other.getAEHBFKFAAJB());
+        if (!other.lHGBDMJENKN_.isEmpty()) {
+          if (lHGBDMJENKN_.isEmpty()) {
+            lHGBDMJENKN_ = other.lHGBDMJENKN_;
+            lHGBDMJENKN_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureLHGBDMJENKNIsMutable();
+            lHGBDMJENKN_.addAll(other.lHGBDMJENKN_);
+          }
+          onChanged();
         }
-        if (other.getFECKJOJEHCH() != 0) {
-          setFECKJOJEHCH(other.getFECKJOJEHCH());
+        if (other.getCMJNIJLLEGG() != 0) {
+          setCMJNIJLLEGG(other.getCMJNIJLLEGG());
         }
-        if (other.getShowState() != 0) {
-          setShowState(other.getShowState());
+        if (!other.lFBFEEAEOAP_.isEmpty()) {
+          if (lFBFEEAEOAP_.isEmpty()) {
+            lFBFEEAEOAP_ = other.lFBFEEAEOAP_;
+            lFBFEEAEOAP_.makeImmutable();
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureLFBFEEAEOAPIsMutable();
+            lFBFEEAEOAP_.addAll(other.lFBFEEAEOAP_);
+          }
+          onChanged();
         }
-        if (other.getProgress() != 0) {
-          setProgress(other.getProgress());
+        if (other.getONJDAPFEKDD() != 0) {
+          setONJDAPFEKDD(other.getONJDAPFEKDD());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -686,13 +686,13 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
                 done = true;
                 break;
               case 8: {
-                showState_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                themeId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 progress_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -700,48 +700,48 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
                 bitField0_ |= 0x00000004;
                 break;
               } // case 24
-              case 160000: {
+              case 32: {
                 int v = input.readUInt32();
-                ensureJKBNGDCEFOBIsMutable();
-                jKBNGDCEFOB_.addInt(v);
+                ensureLHGBDMJENKNIsMutable();
+                lHGBDMJENKN_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureJKBNGDCEFOBIsMutable();
+                ensureLHGBDMJENKNIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  jKBNGDCEFOB_.addInt(input.readUInt32());
+                  lHGBDMJENKN_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureEGEJCLMEEIOIsMutable();
-                eGEJCLMEEIO_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureEGEJCLMEEIOIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  eGEJCLMEEIO_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
-              case 160016: {
-                aEHBFKFAAJB_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160016
-              case 160024: {
-                fECKJOJEHCH_ = input.readUInt32();
+              } // case 34
+              case 40: {
+                cMJNIJLLEGG_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160024
+              } // case 40
+              case 48: {
+                int v = input.readUInt32();
+                ensureLFBFEEAEOAPIsMutable();
+                lFBFEEAEOAP_.addInt(v);
+                break;
+              } // case 48
+              case 50: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureLFBFEEAEOAPIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  lFBFEEAEOAP_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 50
+              case 56: {
+                oNJDAPFEKDD_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -759,170 +759,66 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList jKBNGDCEFOB_ = emptyIntList();
-      private void ensureJKBNGDCEFOBIsMutable() {
-        if (!jKBNGDCEFOB_.isModifiable()) {
-          jKBNGDCEFOB_ = makeMutableCopy(jKBNGDCEFOB_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int themeId_ ;
       /**
-       * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-       * @return A list containing the jKBNGDCEFOB.
+       * <code>uint32 theme_id = 1;</code>
+       * @return The themeId.
        */
-      public java.util.List<java.lang.Integer>
-          getJKBNGDCEFOBList() {
-        jKBNGDCEFOB_.makeImmutable();
-        return jKBNGDCEFOB_;
+      @java.lang.Override
+      public int getThemeId() {
+        return themeId_;
       }
       /**
-       * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-       * @return The count of jKBNGDCEFOB.
-       */
-      public int getJKBNGDCEFOBCount() {
-        return jKBNGDCEFOB_.size();
-      }
-      /**
-       * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The jKBNGDCEFOB at the given index.
-       */
-      public int getJKBNGDCEFOB(int index) {
-        return jKBNGDCEFOB_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The jKBNGDCEFOB to set.
+       * <code>uint32 theme_id = 1;</code>
+       * @param value The themeId to set.
        * @return This builder for chaining.
        */
-      public Builder setJKBNGDCEFOB(
-          int index, int value) {
+      public Builder setThemeId(int value) {
 
-        ensureJKBNGDCEFOBIsMutable();
-        jKBNGDCEFOB_.setInt(index, value);
+        themeId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-       * @param value The jKBNGDCEFOB to add.
+       * <code>uint32 theme_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addJKBNGDCEFOB(int value) {
-
-        ensureJKBNGDCEFOBIsMutable();
-        jKBNGDCEFOB_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-       * @param values The jKBNGDCEFOB to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllJKBNGDCEFOB(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureJKBNGDCEFOBIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, jKBNGDCEFOB_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 JKBNGDCEFOB = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJKBNGDCEFOB() {
-        jKBNGDCEFOB_ = emptyIntList();
+      public Builder clearThemeId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        themeId_ = 0;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList eGEJCLMEEIO_ = emptyIntList();
-      private void ensureEGEJCLMEEIOIsMutable() {
-        if (!eGEJCLMEEIO_.isModifiable()) {
-          eGEJCLMEEIO_ = makeMutableCopy(eGEJCLMEEIO_);
-        }
-        bitField0_ |= 0x00000002;
-      }
+      private int progress_ ;
       /**
-       * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-       * @return A list containing the eGEJCLMEEIO.
+       * <code>uint32 progress = 2;</code>
+       * @return The progress.
        */
-      public java.util.List<java.lang.Integer>
-          getEGEJCLMEEIOList() {
-        eGEJCLMEEIO_.makeImmutable();
-        return eGEJCLMEEIO_;
+      @java.lang.Override
+      public int getProgress() {
+        return progress_;
       }
       /**
-       * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-       * @return The count of eGEJCLMEEIO.
-       */
-      public int getEGEJCLMEEIOCount() {
-        return eGEJCLMEEIO_.size();
-      }
-      /**
-       * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The eGEJCLMEEIO at the given index.
-       */
-      public int getEGEJCLMEEIO(int index) {
-        return eGEJCLMEEIO_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The eGEJCLMEEIO to set.
+       * <code>uint32 progress = 2;</code>
+       * @param value The progress to set.
        * @return This builder for chaining.
        */
-      public Builder setEGEJCLMEEIO(
-          int index, int value) {
+      public Builder setProgress(int value) {
 
-        ensureEGEJCLMEEIOIsMutable();
-        eGEJCLMEEIO_.setInt(index, value);
+        progress_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-       * @param value The eGEJCLMEEIO to add.
+       * <code>uint32 progress = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder addEGEJCLMEEIO(int value) {
-
-        ensureEGEJCLMEEIOIsMutable();
-        eGEJCLMEEIO_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-       * @param values The eGEJCLMEEIO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllEGEJCLMEEIO(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureEGEJCLMEEIOIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, eGEJCLMEEIO_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 EGEJCLMEEIO = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEGEJCLMEEIO() {
-        eGEJCLMEEIO_ = emptyIntList();
+      public Builder clearProgress() {
         bitField0_ = (bitField0_ & ~0x00000002);
+        progress_ = 0;
         onChanged();
         return this;
       }
@@ -959,130 +855,234 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private int aEHBFKFAAJB_ ;
-      /**
-       * <code>uint32 AEHBFKFAAJB = 20002;</code>
-       * @return The aEHBFKFAAJB.
-       */
-      @java.lang.Override
-      public int getAEHBFKFAAJB() {
-        return aEHBFKFAAJB_;
+      private com.google.protobuf.Internal.IntList lHGBDMJENKN_ = emptyIntList();
+      private void ensureLHGBDMJENKNIsMutable() {
+        if (!lHGBDMJENKN_.isModifiable()) {
+          lHGBDMJENKN_ = makeMutableCopy(lHGBDMJENKN_);
+        }
+        bitField0_ |= 0x00000008;
       }
       /**
-       * <code>uint32 AEHBFKFAAJB = 20002;</code>
-       * @param value The aEHBFKFAAJB to set.
+       * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+       * @return A list containing the lHGBDMJENKN.
+       */
+      public java.util.List<java.lang.Integer>
+          getLHGBDMJENKNList() {
+        lHGBDMJENKN_.makeImmutable();
+        return lHGBDMJENKN_;
+      }
+      /**
+       * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+       * @return The count of lHGBDMJENKN.
+       */
+      public int getLHGBDMJENKNCount() {
+        return lHGBDMJENKN_.size();
+      }
+      /**
+       * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+       * @param index The index of the element to return.
+       * @return The lHGBDMJENKN at the given index.
+       */
+      public int getLHGBDMJENKN(int index) {
+        return lHGBDMJENKN_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The lHGBDMJENKN to set.
        * @return This builder for chaining.
        */
-      public Builder setAEHBFKFAAJB(int value) {
+      public Builder setLHGBDMJENKN(
+          int index, int value) {
 
-        aEHBFKFAAJB_ = value;
+        ensureLHGBDMJENKNIsMutable();
+        lHGBDMJENKN_.setInt(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 AEHBFKFAAJB = 20002;</code>
+       * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+       * @param value The lHGBDMJENKN to add.
        * @return This builder for chaining.
        */
-      public Builder clearAEHBFKFAAJB() {
+      public Builder addLHGBDMJENKN(int value) {
+
+        ensureLHGBDMJENKNIsMutable();
+        lHGBDMJENKN_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+       * @param values The lHGBDMJENKN to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllLHGBDMJENKN(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureLHGBDMJENKNIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, lHGBDMJENKN_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 LHGBDMJENKN = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLHGBDMJENKN() {
+        lHGBDMJENKN_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
-        aEHBFKFAAJB_ = 0;
         onChanged();
         return this;
       }
 
-      private int fECKJOJEHCH_ ;
+      private int cMJNIJLLEGG_ ;
       /**
-       * <code>uint32 FECKJOJEHCH = 20003;</code>
-       * @return The fECKJOJEHCH.
+       * <code>uint32 CMJNIJLLEGG = 5;</code>
+       * @return The cMJNIJLLEGG.
        */
       @java.lang.Override
-      public int getFECKJOJEHCH() {
-        return fECKJOJEHCH_;
+      public int getCMJNIJLLEGG() {
+        return cMJNIJLLEGG_;
       }
       /**
-       * <code>uint32 FECKJOJEHCH = 20003;</code>
-       * @param value The fECKJOJEHCH to set.
+       * <code>uint32 CMJNIJLLEGG = 5;</code>
+       * @param value The cMJNIJLLEGG to set.
        * @return This builder for chaining.
        */
-      public Builder setFECKJOJEHCH(int value) {
+      public Builder setCMJNIJLLEGG(int value) {
 
-        fECKJOJEHCH_ = value;
+        cMJNIJLLEGG_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FECKJOJEHCH = 20003;</code>
+       * <code>uint32 CMJNIJLLEGG = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFECKJOJEHCH() {
+      public Builder clearCMJNIJLLEGG() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        fECKJOJEHCH_ = 0;
+        cMJNIJLLEGG_ = 0;
         onChanged();
         return this;
       }
 
-      private int showState_ ;
-      /**
-       * <code>uint32 show_state = 1;</code>
-       * @return The showState.
-       */
-      @java.lang.Override
-      public int getShowState() {
-        return showState_;
+      private com.google.protobuf.Internal.IntList lFBFEEAEOAP_ = emptyIntList();
+      private void ensureLFBFEEAEOAPIsMutable() {
+        if (!lFBFEEAEOAP_.isModifiable()) {
+          lFBFEEAEOAP_ = makeMutableCopy(lFBFEEAEOAP_);
+        }
+        bitField0_ |= 0x00000020;
       }
       /**
-       * <code>uint32 show_state = 1;</code>
-       * @param value The showState to set.
+       * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+       * @return A list containing the lFBFEEAEOAP.
+       */
+      public java.util.List<java.lang.Integer>
+          getLFBFEEAEOAPList() {
+        lFBFEEAEOAP_.makeImmutable();
+        return lFBFEEAEOAP_;
+      }
+      /**
+       * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+       * @return The count of lFBFEEAEOAP.
+       */
+      public int getLFBFEEAEOAPCount() {
+        return lFBFEEAEOAP_.size();
+      }
+      /**
+       * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+       * @param index The index of the element to return.
+       * @return The lFBFEEAEOAP at the given index.
+       */
+      public int getLFBFEEAEOAP(int index) {
+        return lFBFEEAEOAP_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+       * @param index The index to set the value at.
+       * @param value The lFBFEEAEOAP to set.
        * @return This builder for chaining.
        */
-      public Builder setShowState(int value) {
+      public Builder setLFBFEEAEOAP(
+          int index, int value) {
 
-        showState_ = value;
+        ensureLFBFEEAEOAPIsMutable();
+        lFBFEEAEOAP_.setInt(index, value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 show_state = 1;</code>
+       * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+       * @param value The lFBFEEAEOAP to add.
        * @return This builder for chaining.
        */
-      public Builder clearShowState() {
+      public Builder addLFBFEEAEOAP(int value) {
+
+        ensureLFBFEEAEOAPIsMutable();
+        lFBFEEAEOAP_.addInt(value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+       * @param values The lFBFEEAEOAP to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllLFBFEEAEOAP(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureLFBFEEAEOAPIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, lFBFEEAEOAP_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 LFBFEEAEOAP = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLFBFEEAEOAP() {
+        lFBFEEAEOAP_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
-        showState_ = 0;
         onChanged();
         return this;
       }
 
-      private int progress_ ;
+      private int oNJDAPFEKDD_ ;
       /**
-       * <code>uint32 progress = 2;</code>
-       * @return The progress.
+       * <code>uint32 ONJDAPFEKDD = 7;</code>
+       * @return The oNJDAPFEKDD.
        */
       @java.lang.Override
-      public int getProgress() {
-        return progress_;
+      public int getONJDAPFEKDD() {
+        return oNJDAPFEKDD_;
       }
       /**
-       * <code>uint32 progress = 2;</code>
-       * @param value The progress to set.
+       * <code>uint32 ONJDAPFEKDD = 7;</code>
+       * @param value The oNJDAPFEKDD to set.
        * @return This builder for chaining.
        */
-      public Builder setProgress(int value) {
+      public Builder setONJDAPFEKDD(int value) {
 
-        progress_ = value;
+        oNJDAPFEKDD_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 progress = 2;</code>
+       * <code>uint32 ONJDAPFEKDD = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearProgress() {
+      public Builder clearONJDAPFEKDD() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        progress_ = 0;
+        oNJDAPFEKDD_ = 0;
         onChanged();
         return this;
       }
@@ -1152,13 +1152,12 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034IrodoriPoetryThemeData.proto\"\260\001\n\026Irodo" +
-      "riPoetryThemeData\022\025\n\013JKBNGDCEFOB\030\240\234\001 \003(\r" +
-      "\022\025\n\013EGEJCLMEEIO\030\241\234\001 \003(\r\022\024\n\014max_progress\030" +
-      "\003 \001(\r\022\025\n\013AEHBFKFAAJB\030\242\234\001 \001(\r\022\025\n\013FECKJOJE" +
-      "HCH\030\243\234\001 \001(\r\022\022\n\nshow_state\030\001 \001(\r\022\020\n\010progr" +
-      "ess\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "\n\034IrodoriPoetryThemeData.proto\"\246\001\n\026Irodo" +
+      "riPoetryThemeData\022\020\n\010theme_id\030\001 \001(\r\022\020\n\010p" +
+      "rogress\030\002 \001(\r\022\024\n\014max_progress\030\003 \001(\r\022\023\n\013L" +
+      "HGBDMJENKN\030\004 \003(\r\022\023\n\013CMJNIJLLEGG\030\005 \001(\r\022\023\n" +
+      "\013LFBFEEAEOAP\030\006 \003(\r\022\023\n\013ONJDAPFEKDD\030\007 \001(\rB" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1169,7 +1168,7 @@ public final class IrodoriPoetryThemeDataOuterClass extends com.google.protobuf.
     internal_static_IrodoriPoetryThemeData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IrodoriPoetryThemeData_descriptor,
-        new java.lang.String[] { "JKBNGDCEFOB", "EGEJCLMEEIO", "MaxProgress", "AEHBFKFAAJB", "FECKJOJEHCH", "ShowState", "Progress", });
+        new java.lang.String[] { "ThemeId", "Progress", "MaxProgress", "LHGBDMJENKN", "CMJNIJLLEGG", "LFBFEEAEOAP", "ONJDAPFEKDD", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

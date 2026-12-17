@@ -31,22 +31,22 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint64 LELJCNPGMEA = 1;</code>
+     * @return The lELJCNPGMEA.
+     */
+    long getLELJCNPGMEA();
+
+    /**
      * <code>bool is_enter_edit_mode = 2;</code>
      * @return The isEnterEditMode.
      */
     boolean getIsEnterEditMode();
 
     /**
-     * <code>uint32 GNNMNEGOHDN = 3;</code>
-     * @return The gNNMNEGOHDN.
+     * <code>uint32 slot_id = 3;</code>
+     * @return The slotId.
      */
-    int getGNNMNEGOHDN();
-
-    /**
-     * <code>uint64 IGBAONPMDHF = 1;</code>
-     * @return The iGBAONPMDHF.
-     */
-    long getIGBAONPMDHF();
+    int getSlotId();
   }
   /**
    * Protobuf type {@code _HallWorldInfo}
@@ -90,6 +90,17 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.HallWorldInfo._HallWorldInfo.class, emu.grasscutter.net.proto.HallWorldInfo._HallWorldInfo.Builder.class);
     }
 
+    public static final int LELJCNPGMEA_FIELD_NUMBER = 1;
+    private long lELJCNPGMEA_ = 0L;
+    /**
+     * <code>uint64 LELJCNPGMEA = 1;</code>
+     * @return The lELJCNPGMEA.
+     */
+    @java.lang.Override
+    public long getLELJCNPGMEA() {
+      return lELJCNPGMEA_;
+    }
+
     public static final int IS_ENTER_EDIT_MODE_FIELD_NUMBER = 2;
     private boolean isEnterEditMode_ = false;
     /**
@@ -101,26 +112,15 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
       return isEnterEditMode_;
     }
 
-    public static final int GNNMNEGOHDN_FIELD_NUMBER = 3;
-    private int gNNMNEGOHDN_ = 0;
+    public static final int SLOT_ID_FIELD_NUMBER = 3;
+    private int slotId_ = 0;
     /**
-     * <code>uint32 GNNMNEGOHDN = 3;</code>
-     * @return The gNNMNEGOHDN.
+     * <code>uint32 slot_id = 3;</code>
+     * @return The slotId.
      */
     @java.lang.Override
-    public int getGNNMNEGOHDN() {
-      return gNNMNEGOHDN_;
-    }
-
-    public static final int IGBAONPMDHF_FIELD_NUMBER = 1;
-    private long iGBAONPMDHF_ = 0L;
-    /**
-     * <code>uint64 IGBAONPMDHF = 1;</code>
-     * @return The iGBAONPMDHF.
-     */
-    @java.lang.Override
-    public long getIGBAONPMDHF() {
-      return iGBAONPMDHF_;
+    public int getSlotId() {
+      return slotId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (iGBAONPMDHF_ != 0L) {
-        output.writeUInt64(1, iGBAONPMDHF_);
+      if (lELJCNPGMEA_ != 0L) {
+        output.writeUInt64(1, lELJCNPGMEA_);
       }
       if (isEnterEditMode_ != false) {
         output.writeBool(2, isEnterEditMode_);
       }
-      if (gNNMNEGOHDN_ != 0) {
-        output.writeUInt32(3, gNNMNEGOHDN_);
+      if (slotId_ != 0) {
+        output.writeUInt32(3, slotId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iGBAONPMDHF_ != 0L) {
+      if (lELJCNPGMEA_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, iGBAONPMDHF_);
+          .computeUInt64Size(1, lELJCNPGMEA_);
       }
       if (isEnterEditMode_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isEnterEditMode_);
       }
-      if (gNNMNEGOHDN_ != 0) {
+      if (slotId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, gNNMNEGOHDN_);
+          .computeUInt32Size(3, slotId_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.HallWorldInfo._HallWorldInfo other = (emu.grasscutter.net.proto.HallWorldInfo._HallWorldInfo) obj;
 
+      if (getLELJCNPGMEA()
+          != other.getLELJCNPGMEA()) return false;
       if (getIsEnterEditMode()
           != other.getIsEnterEditMode()) return false;
-      if (getGNNMNEGOHDN()
-          != other.getGNNMNEGOHDN()) return false;
-      if (getIGBAONPMDHF()
-          != other.getIGBAONPMDHF()) return false;
+      if (getSlotId()
+          != other.getSlotId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,14 +203,14 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LELJCNPGMEA_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getLELJCNPGMEA());
       hash = (37 * hash) + IS_ENTER_EDIT_MODE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsEnterEditMode());
-      hash = (37 * hash) + GNNMNEGOHDN_FIELD_NUMBER;
-      hash = (53 * hash) + getGNNMNEGOHDN();
-      hash = (37 * hash) + IGBAONPMDHF_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getIGBAONPMDHF());
+      hash = (37 * hash) + SLOT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSlotId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -342,9 +342,9 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        lELJCNPGMEA_ = 0L;
         isEnterEditMode_ = false;
-        gNNMNEGOHDN_ = 0;
-        iGBAONPMDHF_ = 0L;
+        slotId_ = 0;
         return this;
       }
 
@@ -379,13 +379,13 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.HallWorldInfo._HallWorldInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isEnterEditMode_ = isEnterEditMode_;
+          result.lELJCNPGMEA_ = lELJCNPGMEA_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gNNMNEGOHDN_ = gNNMNEGOHDN_;
+          result.isEnterEditMode_ = isEnterEditMode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.iGBAONPMDHF_ = iGBAONPMDHF_;
+          result.slotId_ = slotId_;
         }
       }
 
@@ -401,14 +401,14 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HallWorldInfo._HallWorldInfo other) {
         if (other == emu.grasscutter.net.proto.HallWorldInfo._HallWorldInfo.getDefaultInstance()) return this;
+        if (other.getLELJCNPGMEA() != 0L) {
+          setLELJCNPGMEA(other.getLELJCNPGMEA());
+        }
         if (other.getIsEnterEditMode() != false) {
           setIsEnterEditMode(other.getIsEnterEditMode());
         }
-        if (other.getGNNMNEGOHDN() != 0) {
-          setGNNMNEGOHDN(other.getGNNMNEGOHDN());
-        }
-        if (other.getIGBAONPMDHF() != 0L) {
-          setIGBAONPMDHF(other.getIGBAONPMDHF());
+        if (other.getSlotId() != 0) {
+          setSlotId(other.getSlotId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,18 +435,18 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
                 done = true;
                 break;
               case 8: {
-                iGBAONPMDHF_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
+                lELJCNPGMEA_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isEnterEditMode_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                gNNMNEGOHDN_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                slotId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -466,6 +466,38 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
+      private long lELJCNPGMEA_ ;
+      /**
+       * <code>uint64 LELJCNPGMEA = 1;</code>
+       * @return The lELJCNPGMEA.
+       */
+      @java.lang.Override
+      public long getLELJCNPGMEA() {
+        return lELJCNPGMEA_;
+      }
+      /**
+       * <code>uint64 LELJCNPGMEA = 1;</code>
+       * @param value The lELJCNPGMEA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLELJCNPGMEA(long value) {
+
+        lELJCNPGMEA_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 LELJCNPGMEA = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLELJCNPGMEA() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        lELJCNPGMEA_ = 0L;
+        onChanged();
+        return this;
+      }
+
       private boolean isEnterEditMode_ ;
       /**
        * <code>bool is_enter_edit_mode = 2;</code>
@@ -483,7 +515,7 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
       public Builder setIsEnterEditMode(boolean value) {
 
         isEnterEditMode_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -492,72 +524,40 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearIsEnterEditMode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isEnterEditMode_ = false;
         onChanged();
         return this;
       }
 
-      private int gNNMNEGOHDN_ ;
+      private int slotId_ ;
       /**
-       * <code>uint32 GNNMNEGOHDN = 3;</code>
-       * @return The gNNMNEGOHDN.
+       * <code>uint32 slot_id = 3;</code>
+       * @return The slotId.
        */
       @java.lang.Override
-      public int getGNNMNEGOHDN() {
-        return gNNMNEGOHDN_;
+      public int getSlotId() {
+        return slotId_;
       }
       /**
-       * <code>uint32 GNNMNEGOHDN = 3;</code>
-       * @param value The gNNMNEGOHDN to set.
+       * <code>uint32 slot_id = 3;</code>
+       * @param value The slotId to set.
        * @return This builder for chaining.
        */
-      public Builder setGNNMNEGOHDN(int value) {
+      public Builder setSlotId(int value) {
 
-        gNNMNEGOHDN_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 GNNMNEGOHDN = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGNNMNEGOHDN() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        gNNMNEGOHDN_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private long iGBAONPMDHF_ ;
-      /**
-       * <code>uint64 IGBAONPMDHF = 1;</code>
-       * @return The iGBAONPMDHF.
-       */
-      @java.lang.Override
-      public long getIGBAONPMDHF() {
-        return iGBAONPMDHF_;
-      }
-      /**
-       * <code>uint64 IGBAONPMDHF = 1;</code>
-       * @param value The iGBAONPMDHF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIGBAONPMDHF(long value) {
-
-        iGBAONPMDHF_ = value;
+        slotId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 IGBAONPMDHF = 1;</code>
+       * <code>uint32 slot_id = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIGBAONPMDHF() {
+      public Builder clearSlotId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        iGBAONPMDHF_ = 0L;
+        slotId_ = 0;
         onChanged();
         return this;
       }
@@ -627,10 +627,10 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\024_HallWorldInfo.proto\"V\n\016_HallWorldInfo" +
-      "\022\032\n\022is_enter_edit_mode\030\002 \001(\010\022\023\n\013GNNMNEGO" +
-      "HDN\030\003 \001(\r\022\023\n\013IGBAONPMDHF\030\001 \001(\004B\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "\n\024_HallWorldInfo.proto\"R\n\016_HallWorldInfo" +
+      "\022\023\n\013LELJCNPGMEA\030\001 \001(\004\022\032\n\022is_enter_edit_m" +
+      "ode\030\002 \001(\010\022\017\n\007slot_id\030\003 \001(\rB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +641,7 @@ public final class HallWorldInfo extends com.google.protobuf.GeneratedFile {
     internal_static__HallWorldInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__HallWorldInfo_descriptor,
-        new java.lang.String[] { "IsEnterEditMode", "GNNMNEGOHDN", "IGBAONPMDHF", });
+        new java.lang.String[] { "LELJCNPGMEA", "IsEnterEditMode", "SlotId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

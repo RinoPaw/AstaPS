@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "NMLDKBNFBMC.proto";
+
+message OHLCNGJKDHJ {
+  NMLDKBNFBMC APHIHAPEPFF = 8;
+  repeated string param_list = 10;
+}

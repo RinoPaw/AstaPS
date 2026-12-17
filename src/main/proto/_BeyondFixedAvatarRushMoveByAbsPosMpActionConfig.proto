@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message _BeyondFixedAvatarRushMoveByAbsPosMpActionConfig {
+  BeyondVector3Config OLLGMNLAIBH = 2;
+  float DPGFMLEEEIG = 5;
+  float OPBCIPIDPIF = 6;
+  float speed = 7;
+  bool KNHKKFHHDBJ = 8;
+}

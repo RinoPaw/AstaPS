@@ -1,0 +1,151 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondBpRefDetailConfig.proto";
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondEnumType.proto";
+import "BeyondMonsterNativePushColliderConfig.proto";
+import "BeyondPropertyType.proto";
+import "BeyondRoleStatusCellParamConfig.proto";
+import "BeyondServerAttachPointConfig.proto";
+import "BeyondUgcAiDefendAreaParameterConfig.proto";
+import "BeyondUgcAiSensingParameterConfig.proto";
+import "BeyondUgcAiSkillParameterConfig.proto";
+import "BeyondUgcAiTacticParameterConfig.proto";
+import "BeyondUgcAiThreatParameterConfig.proto";
+import "BeyondVector3Config.proto";
+import "ENIKGKFHCKP.proto";
+import "EntityTagProperty.proto";
+import "FLLBKFONOGC.proto";
+import "MultiModelAccessoryProperty.proto";
+import "_EndureProperty.proto";
+
+message BeyondServerPropertyConfig {
+  message ArmyProperty {
+    uint32 faction_id = 1;
+    bool MDGJFGDFJLC = 2;
+  }
+  message AttachPointProperty {
+    repeated BeyondServerAttachPointConfig attach_point_list = 1;
+  }
+  message BindParamProperty {
+    repeated BeyondRoleStatusCellParamConfig HCOLHBLIBPE = 1;
+    repeated BeyondRoleStatusCellParamConfig NFHANKKCOHK = 2;
+  }
+  message BlueprintReferenceProperty {
+    repeated BeyondBpRefDetailConfig NFINDIKLDAI = 1;
+  }
+  message ClientOptimizationParamProperty {
+    bool CMHLPNHEPMI = 1;
+    int32 DKLKJNLNIKE = 2;
+  }
+  message CollisionProperty {
+    bool is_active = 1;
+    bool climbable = 2;
+    bool JPOACODOHEB = 3;
+  }
+  message CombatProperty {
+    float base_hp = 1;
+    float base_attack = 2;
+    float base_defense = 3;
+    bool lock_hp = 4;
+    uint32 level = 5;
+    BeyondConfigReferenceConfig NKPKOINIKKI = 6;
+    float element_mastery = 7;
+    float pyro_res = 8;
+    float dendro_res = 9;
+    float hydro_res = 10;
+    float electro_res = 11;
+    float anemo_res = 12;
+    float cryo_res = 13;
+    float geo_res = 14;
+    float physical_res = 15;
+    bool GAFBKBCFHBL = 16;
+    float PGLKBCEHBBA = 17;
+  }
+  message DefaultBornProperty {
+    bool MFBKPDFBNAD = 1;
+  }
+  message DefaultDefinedStateProperty {
+    repeated FLLBKFONOGC JBIJGHJGKDE = 2;
+  }
+  message DefaultTierConfigProperty {
+    int32 PHLDHDFIGHC = 1;
+  }
+  message DeploymentProperty {
+    BeyondVector3Config pos = 1;
+    BeyondVector3Config rot = 2;
+    BeyondVector3Config local_scale = 3;
+    float DLAHABKAOGJ = 4;
+  }
+  message EnmityProperty {
+    float LMDNDPMBJFJ = 1;
+  }
+  message ModeVisibilityProperty {
+    bool visible = 1;
+  }
+  message ModelColorMaterialProperty {
+    bool color_enabled = 1;
+    bool override_decoration_color = 2;
+    uint32 color = 3;
+    float CLPGGLPLBGD = 4;
+    int32 PJIJKBCDOFC = 5;
+    BeyondEnumType blend_mode = 6;
+    bool material_enabled = 7;
+    bool override_decoration_material = 8;
+    BeyondEnumType fill_material = 9;
+    float AIKBANBHCAJ = 10;
+    float PIENFFFFBJC = 11;
+    bool OAFKBNJCNDC = 12;
+    bool EGPDLMPAGFP = 13;
+    BeyondEnumType NGDJMLHPCJE = 14;
+  }
+  message MonsterDefinedStateProperty {
+    repeated ENIKGKFHCKP OHEIMGBCHHL = 1;
+  }
+  message NativePushColliderProperty {
+    bool CMNGEMLGAIF = 1;
+    repeated BeyondMonsterNativePushColliderConfig LGJKJPHKFOH = 2;
+  }
+  message SoundEffectProperty {
+    bool NENHBMCHEBE = 1;
+  }
+  message UgcMonsterAiProperty {
+    BeyondUgcAiSensingParameterConfig NEODGGIAKHJ = 1;
+    BeyondUgcAiDefendAreaParameterConfig NDMNICNLJGC = 2;
+    BeyondUgcAiThreatParameterConfig GFPAGAIODCE = 3;
+    BeyondUgcAiTacticParameterConfig OMPLKKEBCCD = 4;
+    uint32 init_pose_id = 5;
+    uint32 JNPKMAJNBMK = 6;
+    BeyondUgcAiSkillParameterConfig GJABKBMPOFJ = 7;
+  }
+  message VisionParamProperty {
+    bool AKLINPNCNNH = 1;
+  }
+  BeyondPropertyType BCAOACGDNHB = 1;
+  oneof detail {
+    BeyondServerPropertyConfig.DeploymentProperty deployment_property = 11;
+    BeyondServerPropertyConfig.DefaultDefinedStateProperty default_defined_state_property = 12;
+    BeyondServerPropertyConfig.BlueprintReferenceProperty blueprint_reference_property = 13;
+    BeyondServerPropertyConfig.DefaultBornProperty default_born_property = 14;
+    BeyondServerPropertyConfig.CollisionProperty collision_property = 15;
+    BeyondServerPropertyConfig.ArmyProperty army_property = 16;
+    BeyondServerPropertyConfig.CombatProperty combat_property = 17;
+    BeyondServerPropertyConfig.ModeVisibilityProperty mode_visibility_property = 18;
+    BeyondServerPropertyConfig.UgcMonsterAiProperty ugc_monster_ai_property = 19;
+    BeyondServerPropertyConfig.AttachPointProperty attach_point_property = 21;
+    BeyondServerPropertyConfig.VisionParamProperty vision_param_property = 22;
+    BeyondServerPropertyConfig.EnmityProperty enmity_property = 23;
+    MultiModelAccessoryProperty multi_model_accessory_property = 24;
+    BeyondServerPropertyConfig.DefaultTierConfigProperty default_tier_config_property = 25;
+    BeyondServerPropertyConfig.BindParamProperty bind_param_property = 26;
+    EntityTagProperty entity_tag_property = 27;
+    _EndureProperty endure_property = 28;
+    BeyondServerPropertyConfig.SoundEffectProperty sound_effect_property = 29;
+    BeyondServerPropertyConfig.ClientOptimizationParamProperty client_optimization_param_property = 30;
+    BeyondServerPropertyConfig.MonsterDefinedStateProperty monster_defined_state_property = 31;
+    BeyondServerPropertyConfig.ModelColorMaterialProperty model_color_material_property = 32;
+    BeyondServerPropertyConfig.NativePushColliderProperty native_push_collider_property = 33;
+  }
+}

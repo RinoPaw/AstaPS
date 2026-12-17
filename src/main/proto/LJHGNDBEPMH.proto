@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiVector2Config.proto";
+import "BeyondVector3Config.proto";
+
+message LJHGNDBEPMH {
+  BeyondVector3Config local_scale = 1;
+  BeyondUiVector2Config anchor_min = 2;
+  BeyondUiVector2Config anchor_max = 3;
+  BeyondUiVector2Config anchor_position = 4;
+  BeyondUiVector2Config size_delta = 5;
+  BeyondUiVector2Config pivot = 6;
+  uint32 LOGDNEMDCEO = 7;
+  BeyondVector3Config local_rotation = 8;
+}

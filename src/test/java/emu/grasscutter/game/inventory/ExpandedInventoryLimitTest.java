@@ -83,12 +83,12 @@ final class ExpandedInventoryLimitTest {
     void clientReceivesTheConfiguredMaximumCapacity() throws Exception {
         var response = StoreWeightLimitNotify.parseFrom(new PacketStoreWeightLimitNotify().getData());
         assertEquals(INVENTORY_LIMITS.all, response.getWeightLimit());
-        assertEquals(INVENTORY_LIMITS.all, response.getPHDOBIIMHLB());
-        assertEquals(INVENTORY_LIMITS.all, response.getADCHFHMCOJG());
-        assertEquals(INVENTORY_LIMITS.all, response.getNAEDDJBKCFC());
-        assertEquals(INVENTORY_LIMITS.all, response.getDECHDEGPBOE());
-        assertEquals(INVENTORY_LIMITS.all, response.getCKHIAGMBNCC());
-        assertEquals(INVENTORY_LIMITS.all, response.getGGGJAGOKMCI());
+        assertEquals(INVENTORY_LIMITS.all, response.getWeaponCountLimit());
+        assertEquals(INVENTORY_LIMITS.all, response.getMaterialCountLimit());
+        assertEquals(INVENTORY_LIMITS.all, response.getFurnitureCountLimit());
+        assertEquals(INVENTORY_LIMITS.all, response.getItemCountLimit());
+        assertEquals(INVENTORY_LIMITS.all, response.getReliquaryCountLimit());
+        assertEquals(INVENTORY_LIMITS.all, response.getBeyondHallFacilityCountLimit());
     }
 
     private static ItemData data(int id, int limit) {

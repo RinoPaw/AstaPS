@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalArchiveTopBarData {
+  repeated uint32 _gallery_context_entry_list = 1;
+}

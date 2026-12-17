@@ -31,27 +31,27 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> 
-        getFAMFKPMEOCCList();
+    java.util.List<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> 
+        getAIGKCJBFBDGList();
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
-    emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO getFAMFKPMEOCC(int index);
+    emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII getAIGKCJBFBDG(int index);
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
-    int getFAMFKPMEOCCCount();
+    int getAIGKCJBFBDGCount();
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder> 
-        getFAMFKPMEOCCOrBuilderList();
+    java.util.List<? extends emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMIIOrBuilder> 
+        getAIGKCJBFBDGOrBuilderList();
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
-    emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder getFAMFKPMEOCCOrBuilder(
+    emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMIIOrBuilder getAIGKCJBFBDGOrBuilder(
         int index);
   }
   /**
@@ -76,7 +76,7 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private CountDownComp() {
-      fAMFKPMEOCC_ = java.util.Collections.emptyList();
+      aIGKCJBFBDG_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -97,45 +97,45 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.class, emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.Builder.class);
     }
 
-    public static final int FAMFKPMEOCC_FIELD_NUMBER = 1;
+    public static final int AIGKCJBFBDG_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> fAMFKPMEOCC_;
+    private java.util.List<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> aIGKCJBFBDG_;
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> getFAMFKPMEOCCList() {
-      return fAMFKPMEOCC_;
+    public java.util.List<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> getAIGKCJBFBDGList() {
+      return aIGKCJBFBDG_;
     }
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder> 
-        getFAMFKPMEOCCOrBuilderList() {
-      return fAMFKPMEOCC_;
+    public java.util.List<? extends emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMIIOrBuilder> 
+        getAIGKCJBFBDGOrBuilderList() {
+      return aIGKCJBFBDG_;
     }
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
     @java.lang.Override
-    public int getFAMFKPMEOCCCount() {
-      return fAMFKPMEOCC_.size();
+    public int getAIGKCJBFBDGCount() {
+      return aIGKCJBFBDG_.size();
     }
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO getFAMFKPMEOCC(int index) {
-      return fAMFKPMEOCC_.get(index);
+    public emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII getAIGKCJBFBDG(int index) {
+      return aIGKCJBFBDG_.get(index);
     }
     /**
-     * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+     * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder getFAMFKPMEOCCOrBuilder(
+    public emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMIIOrBuilder getAIGKCJBFBDGOrBuilder(
         int index) {
-      return fAMFKPMEOCC_.get(index);
+      return aIGKCJBFBDG_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -152,8 +152,8 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < fAMFKPMEOCC_.size(); i++) {
-        output.writeMessage(1, fAMFKPMEOCC_.get(i));
+      for (int i = 0; i < aIGKCJBFBDG_.size(); i++) {
+        output.writeMessage(1, aIGKCJBFBDG_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -161,10 +161,10 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       int size = 0;
 
           {
-            final int count = fAMFKPMEOCC_.size();
+            final int count = aIGKCJBFBDG_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(fAMFKPMEOCC_.get(i));
+                .computeMessageSizeNoTag(aIGKCJBFBDG_.get(i));
             }
             size += 1 * count;
           }
@@ -192,8 +192,8 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp other = (emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp) obj;
 
-      if (!getFAMFKPMEOCCList()
-          .equals(other.getFAMFKPMEOCCList())) return false;
+      if (!getAIGKCJBFBDGList()
+          .equals(other.getAIGKCJBFBDGList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,9 +205,9 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getFAMFKPMEOCCCount() > 0) {
-        hash = (37 * hash) + FAMFKPMEOCC_FIELD_NUMBER;
-        hash = (53 * hash) + getFAMFKPMEOCCList().hashCode();
+      if (getAIGKCJBFBDGCount() > 0) {
+        hash = (37 * hash) + AIGKCJBFBDG_FIELD_NUMBER;
+        hash = (53 * hash) + getAIGKCJBFBDGList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -340,11 +340,11 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (fAMFKPMEOCCBuilder_ == null) {
-          fAMFKPMEOCC_ = java.util.Collections.emptyList();
+        if (aIGKCJBFBDGBuilder_ == null) {
+          aIGKCJBFBDG_ = java.util.Collections.emptyList();
         } else {
-          fAMFKPMEOCC_ = null;
-          fAMFKPMEOCCBuilder_.clear();
+          aIGKCJBFBDG_ = null;
+          aIGKCJBFBDGBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         return this;
@@ -380,14 +380,14 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp result) {
-        if (fAMFKPMEOCCBuilder_ == null) {
+        if (aIGKCJBFBDGBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            fAMFKPMEOCC_ = java.util.Collections.unmodifiableList(fAMFKPMEOCC_);
+            aIGKCJBFBDG_ = java.util.Collections.unmodifiableList(aIGKCJBFBDG_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.fAMFKPMEOCC_ = fAMFKPMEOCC_;
+          result.aIGKCJBFBDG_ = aIGKCJBFBDG_;
         } else {
-          result.fAMFKPMEOCC_ = fAMFKPMEOCCBuilder_.build();
+          result.aIGKCJBFBDG_ = aIGKCJBFBDGBuilder_.build();
         }
       }
 
@@ -407,29 +407,29 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp other) {
         if (other == emu.grasscutter.net.proto.CountDownCompOuterClass.CountDownComp.getDefaultInstance()) return this;
-        if (fAMFKPMEOCCBuilder_ == null) {
-          if (!other.fAMFKPMEOCC_.isEmpty()) {
-            if (fAMFKPMEOCC_.isEmpty()) {
-              fAMFKPMEOCC_ = other.fAMFKPMEOCC_;
+        if (aIGKCJBFBDGBuilder_ == null) {
+          if (!other.aIGKCJBFBDG_.isEmpty()) {
+            if (aIGKCJBFBDG_.isEmpty()) {
+              aIGKCJBFBDG_ = other.aIGKCJBFBDG_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureFAMFKPMEOCCIsMutable();
-              fAMFKPMEOCC_.addAll(other.fAMFKPMEOCC_);
+              ensureAIGKCJBFBDGIsMutable();
+              aIGKCJBFBDG_.addAll(other.aIGKCJBFBDG_);
             }
             onChanged();
           }
         } else {
-          if (!other.fAMFKPMEOCC_.isEmpty()) {
-            if (fAMFKPMEOCCBuilder_.isEmpty()) {
-              fAMFKPMEOCCBuilder_.dispose();
-              fAMFKPMEOCCBuilder_ = null;
-              fAMFKPMEOCC_ = other.fAMFKPMEOCC_;
+          if (!other.aIGKCJBFBDG_.isEmpty()) {
+            if (aIGKCJBFBDGBuilder_.isEmpty()) {
+              aIGKCJBFBDGBuilder_.dispose();
+              aIGKCJBFBDGBuilder_ = null;
+              aIGKCJBFBDG_ = other.aIGKCJBFBDG_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              fAMFKPMEOCCBuilder_ = 
+              aIGKCJBFBDGBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetFAMFKPMEOCCFieldBuilder() : null;
+                   internalGetAIGKCJBFBDGFieldBuilder() : null;
             } else {
-              fAMFKPMEOCCBuilder_.addAllMessages(other.fAMFKPMEOCC_);
+              aIGKCJBFBDGBuilder_.addAllMessages(other.aIGKCJBFBDG_);
             }
           }
         }
@@ -458,15 +458,15 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO m =
+                emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.parser(),
+                        emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.parser(),
                         extensionRegistry);
-                if (fAMFKPMEOCCBuilder_ == null) {
-                  ensureFAMFKPMEOCCIsMutable();
-                  fAMFKPMEOCC_.add(m);
+                if (aIGKCJBFBDGBuilder_ == null) {
+                  ensureAIGKCJBFBDGIsMutable();
+                  aIGKCJBFBDG_.add(m);
                 } else {
-                  fAMFKPMEOCCBuilder_.addMessage(m);
+                  aIGKCJBFBDGBuilder_.addMessage(m);
                 }
                 break;
               } // case 10
@@ -487,238 +487,238 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> fAMFKPMEOCC_ =
+      private java.util.List<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> aIGKCJBFBDG_ =
         java.util.Collections.emptyList();
-      private void ensureFAMFKPMEOCCIsMutable() {
+      private void ensureAIGKCJBFBDGIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          fAMFKPMEOCC_ = new java.util.ArrayList<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO>(fAMFKPMEOCC_);
+          aIGKCJBFBDG_ = new java.util.ArrayList<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII>(aIGKCJBFBDG_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder> fAMFKPMEOCCBuilder_;
+          emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMIIOrBuilder> aIGKCJBFBDGBuilder_;
 
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> getFAMFKPMEOCCList() {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(fAMFKPMEOCC_);
+      public java.util.List<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> getAIGKCJBFBDGList() {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(aIGKCJBFBDG_);
         } else {
-          return fAMFKPMEOCCBuilder_.getMessageList();
+          return aIGKCJBFBDGBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public int getFAMFKPMEOCCCount() {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          return fAMFKPMEOCC_.size();
+      public int getAIGKCJBFBDGCount() {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          return aIGKCJBFBDG_.size();
         } else {
-          return fAMFKPMEOCCBuilder_.getCount();
+          return aIGKCJBFBDGBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO getFAMFKPMEOCC(int index) {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          return fAMFKPMEOCC_.get(index);
+      public emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII getAIGKCJBFBDG(int index) {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          return aIGKCJBFBDG_.get(index);
         } else {
-          return fAMFKPMEOCCBuilder_.getMessage(index);
+          return aIGKCJBFBDGBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public Builder setFAMFKPMEOCC(
-          int index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO value) {
-        if (fAMFKPMEOCCBuilder_ == null) {
+      public Builder setAIGKCJBFBDG(
+          int index, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII value) {
+        if (aIGKCJBFBDGBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureFAMFKPMEOCCIsMutable();
-          fAMFKPMEOCC_.set(index, value);
+          ensureAIGKCJBFBDGIsMutable();
+          aIGKCJBFBDG_.set(index, value);
           onChanged();
         } else {
-          fAMFKPMEOCCBuilder_.setMessage(index, value);
+          aIGKCJBFBDGBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public Builder setFAMFKPMEOCC(
-          int index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder builderForValue) {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          ensureFAMFKPMEOCCIsMutable();
-          fAMFKPMEOCC_.set(index, builderForValue.build());
+      public Builder setAIGKCJBFBDG(
+          int index, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder builderForValue) {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          ensureAIGKCJBFBDGIsMutable();
+          aIGKCJBFBDG_.set(index, builderForValue.build());
           onChanged();
         } else {
-          fAMFKPMEOCCBuilder_.setMessage(index, builderForValue.build());
+          aIGKCJBFBDGBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public Builder addFAMFKPMEOCC(emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO value) {
-        if (fAMFKPMEOCCBuilder_ == null) {
+      public Builder addAIGKCJBFBDG(emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII value) {
+        if (aIGKCJBFBDGBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureFAMFKPMEOCCIsMutable();
-          fAMFKPMEOCC_.add(value);
+          ensureAIGKCJBFBDGIsMutable();
+          aIGKCJBFBDG_.add(value);
           onChanged();
         } else {
-          fAMFKPMEOCCBuilder_.addMessage(value);
+          aIGKCJBFBDGBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public Builder addFAMFKPMEOCC(
-          int index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO value) {
-        if (fAMFKPMEOCCBuilder_ == null) {
+      public Builder addAIGKCJBFBDG(
+          int index, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII value) {
+        if (aIGKCJBFBDGBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureFAMFKPMEOCCIsMutable();
-          fAMFKPMEOCC_.add(index, value);
+          ensureAIGKCJBFBDGIsMutable();
+          aIGKCJBFBDG_.add(index, value);
           onChanged();
         } else {
-          fAMFKPMEOCCBuilder_.addMessage(index, value);
+          aIGKCJBFBDGBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public Builder addFAMFKPMEOCC(
-          emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder builderForValue) {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          ensureFAMFKPMEOCCIsMutable();
-          fAMFKPMEOCC_.add(builderForValue.build());
+      public Builder addAIGKCJBFBDG(
+          emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder builderForValue) {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          ensureAIGKCJBFBDGIsMutable();
+          aIGKCJBFBDG_.add(builderForValue.build());
           onChanged();
         } else {
-          fAMFKPMEOCCBuilder_.addMessage(builderForValue.build());
+          aIGKCJBFBDGBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public Builder addFAMFKPMEOCC(
-          int index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder builderForValue) {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          ensureFAMFKPMEOCCIsMutable();
-          fAMFKPMEOCC_.add(index, builderForValue.build());
+      public Builder addAIGKCJBFBDG(
+          int index, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder builderForValue) {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          ensureAIGKCJBFBDGIsMutable();
+          aIGKCJBFBDG_.add(index, builderForValue.build());
           onChanged();
         } else {
-          fAMFKPMEOCCBuilder_.addMessage(index, builderForValue.build());
+          aIGKCJBFBDGBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public Builder addAllFAMFKPMEOCC(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO> values) {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          ensureFAMFKPMEOCCIsMutable();
+      public Builder addAllAIGKCJBFBDG(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII> values) {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          ensureAIGKCJBFBDGIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, fAMFKPMEOCC_);
+              values, aIGKCJBFBDG_);
           onChanged();
         } else {
-          fAMFKPMEOCCBuilder_.addAllMessages(values);
+          aIGKCJBFBDGBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public Builder clearFAMFKPMEOCC() {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          fAMFKPMEOCC_ = java.util.Collections.emptyList();
+      public Builder clearAIGKCJBFBDG() {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          aIGKCJBFBDG_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          fAMFKPMEOCCBuilder_.clear();
+          aIGKCJBFBDGBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public Builder removeFAMFKPMEOCC(int index) {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          ensureFAMFKPMEOCCIsMutable();
-          fAMFKPMEOCC_.remove(index);
+      public Builder removeAIGKCJBFBDG(int index) {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          ensureAIGKCJBFBDGIsMutable();
+          aIGKCJBFBDG_.remove(index);
           onChanged();
         } else {
-          fAMFKPMEOCCBuilder_.remove(index);
+          aIGKCJBFBDGBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder getFAMFKPMEOCCBuilder(
+      public emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder getAIGKCJBFBDGBuilder(
           int index) {
-        return internalGetFAMFKPMEOCCFieldBuilder().getBuilder(index);
+        return internalGetAIGKCJBFBDGFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder getFAMFKPMEOCCOrBuilder(
+      public emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMIIOrBuilder getAIGKCJBFBDGOrBuilder(
           int index) {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          return fAMFKPMEOCC_.get(index);  } else {
-          return fAMFKPMEOCCBuilder_.getMessageOrBuilder(index);
+        if (aIGKCJBFBDGBuilder_ == null) {
+          return aIGKCJBFBDG_.get(index);  } else {
+          return aIGKCJBFBDGBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder> 
-           getFAMFKPMEOCCOrBuilderList() {
-        if (fAMFKPMEOCCBuilder_ != null) {
-          return fAMFKPMEOCCBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMIIOrBuilder> 
+           getAIGKCJBFBDGOrBuilderList() {
+        if (aIGKCJBFBDGBuilder_ != null) {
+          return aIGKCJBFBDGBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(fAMFKPMEOCC_);
+          return java.util.Collections.unmodifiableList(aIGKCJBFBDG_);
         }
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder addFAMFKPMEOCCBuilder() {
-        return internalGetFAMFKPMEOCCFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.getDefaultInstance());
+      public emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder addAIGKCJBFBDGBuilder() {
+        return internalGetAIGKCJBFBDGFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.getDefaultInstance());
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder addFAMFKPMEOCCBuilder(
+      public emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder addAIGKCJBFBDGBuilder(
           int index) {
-        return internalGetFAMFKPMEOCCFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.getDefaultInstance());
+        return internalGetAIGKCJBFBDGFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.getDefaultInstance());
       }
       /**
-       * <code>repeated .OMIHJKKBJGO FAMFKPMEOCC = 1;</code>
+       * <code>repeated .IIOINGAMMII AIGKCJBFBDG = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder> 
-           getFAMFKPMEOCCBuilderList() {
-        return internalGetFAMFKPMEOCCFieldBuilder().getBuilderList();
+      public java.util.List<emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder> 
+           getAIGKCJBFBDGBuilderList() {
+        return internalGetAIGKCJBFBDGFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder> 
-          internalGetFAMFKPMEOCCFieldBuilder() {
-        if (fAMFKPMEOCCBuilder_ == null) {
-          fAMFKPMEOCCBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGO.Builder, emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.OMIHJKKBJGOOrBuilder>(
-                  fAMFKPMEOCC_,
+          emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMIIOrBuilder> 
+          internalGetAIGKCJBFBDGFieldBuilder() {
+        if (aIGKCJBFBDGBuilder_ == null) {
+          aIGKCJBFBDGBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMII.Builder, emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.IIOINGAMMIIOrBuilder>(
+                  aIGKCJBFBDG_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          fAMFKPMEOCC_ = null;
+          aIGKCJBFBDG_ = null;
         }
-        return fAMFKPMEOCCBuilder_;
+        return aIGKCJBFBDGBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:CountDownComp)
@@ -786,24 +786,24 @@ public final class CountDownCompOuterClass extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023CountDownComp.proto\032\021OMIHJKKBJGO.proto" +
-      "\"2\n\rCountDownComp\022!\n\013FAMFKPMEOCC\030\001 \003(\0132\014" +
-      ".OMIHJKKBJGOB\033\n\031emu.grasscutter.net.prot" +
+      "\n\023CountDownComp.proto\032\021IIOINGAMMII.proto" +
+      "\"2\n\rCountDownComp\022!\n\013AIGKCJBFBDG\030\001 \003(\0132\014" +
+      ".IIOINGAMMIIB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.getDescriptor(),
         });
     internal_static_CountDownComp_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_CountDownComp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CountDownComp_descriptor,
-        new java.lang.String[] { "FAMFKPMEOCC", });
+        new java.lang.String[] { "AIGKCJBFBDG", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.OMIHJKKBJGOOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.IIOINGAMMIIOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

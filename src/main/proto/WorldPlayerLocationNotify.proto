@@ -5,7 +5,8 @@ option java_package = "emu.grasscutter.net.proto";
 import "PlayerLocationInfo.proto";
 import "PlayerWorldLocationInfo.proto";
 
+// CmdId: 23210
 message WorldPlayerLocationNotify {
-  repeated PlayerLocationInfo player_loc_list = 3;
-  repeated PlayerWorldLocationInfo player_world_loc_list = 4;
+  repeated PlayerLocationInfo player_loc_list = 2;
+  repeated PlayerWorldLocationInfo player_world_loc_list = 12;
 }

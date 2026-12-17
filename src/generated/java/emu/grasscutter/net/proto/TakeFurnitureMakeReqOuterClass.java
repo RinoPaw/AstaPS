@@ -31,24 +31,28 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 make_id = 10;</code>
+     * <code>uint32 make_id = 2;</code>
      * @return The makeId.
      */
     int getMakeId();
+
+    /**
+     * <code>uint32 index = 5;</code>
+     * @return The index.
+     */
+    int getIndex();
 
     /**
      * <code>bool is_fast_finish = 15;</code>
      * @return The isFastFinish.
      */
     boolean getIsFastFinish();
-
-    /**
-     * <code>uint32 index = 4;</code>
-     * @return The index.
-     */
-    int getIndex();
   }
   /**
+   * <pre>
+   * CmdId: 29585
+   * </pre>
+   *
    * Protobuf type {@code TakeFurnitureMakeReq}
    */
   public static final class TakeFurnitureMakeReq extends
@@ -90,15 +94,26 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.TakeFurnitureMakeReqOuterClass.TakeFurnitureMakeReq.class, emu.grasscutter.net.proto.TakeFurnitureMakeReqOuterClass.TakeFurnitureMakeReq.Builder.class);
     }
 
-    public static final int MAKE_ID_FIELD_NUMBER = 10;
+    public static final int MAKE_ID_FIELD_NUMBER = 2;
     private int makeId_ = 0;
     /**
-     * <code>uint32 make_id = 10;</code>
+     * <code>uint32 make_id = 2;</code>
      * @return The makeId.
      */
     @java.lang.Override
     public int getMakeId() {
       return makeId_;
+    }
+
+    public static final int INDEX_FIELD_NUMBER = 5;
+    private int index_ = 0;
+    /**
+     * <code>uint32 index = 5;</code>
+     * @return The index.
+     */
+    @java.lang.Override
+    public int getIndex() {
+      return index_;
     }
 
     public static final int IS_FAST_FINISH_FIELD_NUMBER = 15;
@@ -110,17 +125,6 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public boolean getIsFastFinish() {
       return isFastFinish_;
-    }
-
-    public static final int INDEX_FIELD_NUMBER = 4;
-    private int index_ = 0;
-    /**
-     * <code>uint32 index = 4;</code>
-     * @return The index.
-     */
-    @java.lang.Override
-    public int getIndex() {
-      return index_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,11 +141,11 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (index_ != 0) {
-        output.writeUInt32(4, index_);
-      }
       if (makeId_ != 0) {
-        output.writeUInt32(10, makeId_);
+        output.writeUInt32(2, makeId_);
+      }
+      if (index_ != 0) {
+        output.writeUInt32(5, index_);
       }
       if (isFastFinish_ != false) {
         output.writeBool(15, isFastFinish_);
@@ -150,13 +154,13 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (index_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, index_);
-      }
       if (makeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, makeId_);
+          .computeUInt32Size(2, makeId_);
+      }
+      if (index_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, index_);
       }
       if (isFastFinish_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -188,10 +192,10 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
 
       if (getMakeId()
           != other.getMakeId()) return false;
-      if (getIsFastFinish()
-          != other.getIsFastFinish()) return false;
       if (getIndex()
           != other.getIndex()) return false;
+      if (getIsFastFinish()
+          != other.getIsFastFinish()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,11 +209,11 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + MAKE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getMakeId();
+      hash = (37 * hash) + INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getIndex();
       hash = (37 * hash) + IS_FAST_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFastFinish());
-      hash = (37 * hash) + INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -308,6 +312,10 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29585
+     * </pre>
+     *
      * Protobuf type {@code TakeFurnitureMakeReq}
      */
     public static final class Builder extends
@@ -342,8 +350,8 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         makeId_ = 0;
-        isFastFinish_ = false;
         index_ = 0;
+        isFastFinish_ = false;
         return this;
       }
 
@@ -381,10 +389,10 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
           result.makeId_ = makeId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isFastFinish_ = isFastFinish_;
+          result.index_ = index_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.index_ = index_;
+          result.isFastFinish_ = isFastFinish_;
         }
       }
 
@@ -403,11 +411,11 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
         if (other.getMakeId() != 0) {
           setMakeId(other.getMakeId());
         }
-        if (other.getIsFastFinish() != false) {
-          setIsFastFinish(other.getIsFastFinish());
-        }
         if (other.getIndex() != 0) {
           setIndex(other.getIndex());
+        }
+        if (other.getIsFastFinish() != false) {
+          setIsFastFinish(other.getIsFastFinish());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,19 +441,19 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 32: {
-                index_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 80: {
+              case 16: {
                 makeId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 16
+              case 40: {
+                index_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
               case 120: {
                 isFastFinish_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 120
               default: {
@@ -467,7 +475,7 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
 
       private int makeId_ ;
       /**
-       * <code>uint32 make_id = 10;</code>
+       * <code>uint32 make_id = 2;</code>
        * @return The makeId.
        */
       @java.lang.Override
@@ -475,7 +483,7 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
         return makeId_;
       }
       /**
-       * <code>uint32 make_id = 10;</code>
+       * <code>uint32 make_id = 2;</code>
        * @param value The makeId to set.
        * @return This builder for chaining.
        */
@@ -487,12 +495,44 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 make_id = 10;</code>
+       * <code>uint32 make_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearMakeId() {
         bitField0_ = (bitField0_ & ~0x00000001);
         makeId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int index_ ;
+      /**
+       * <code>uint32 index = 5;</code>
+       * @return The index.
+       */
+      @java.lang.Override
+      public int getIndex() {
+        return index_;
+      }
+      /**
+       * <code>uint32 index = 5;</code>
+       * @param value The index to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIndex(int value) {
+
+        index_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 index = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIndex() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        index_ = 0;
         onChanged();
         return this;
       }
@@ -514,7 +554,7 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
       public Builder setIsFastFinish(boolean value) {
 
         isFastFinish_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -523,40 +563,8 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearIsFastFinish() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isFastFinish_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int index_ ;
-      /**
-       * <code>uint32 index = 4;</code>
-       * @return The index.
-       */
-      @java.lang.Override
-      public int getIndex() {
-        return index_;
-      }
-      /**
-       * <code>uint32 index = 4;</code>
-       * @param value The index to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIndex(int value) {
-
-        index_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 index = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIndex() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        index_ = 0;
+        isFastFinish_ = false;
         onChanged();
         return this;
       }
@@ -627,8 +635,8 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032TakeFurnitureMakeReq.proto\"N\n\024TakeFurn" +
-      "itureMakeReq\022\017\n\007make_id\030\n \001(\r\022\026\n\016is_fast" +
-      "_finish\030\017 \001(\010\022\r\n\005index\030\004 \001(\rB\033\n\031emu.gras" +
+      "itureMakeReq\022\017\n\007make_id\030\002 \001(\r\022\r\n\005index\030\005" +
+      " \001(\r\022\026\n\016is_fast_finish\030\017 \001(\010B\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class TakeFurnitureMakeReqOuterClass extends com.google.protobuf.Ge
     internal_static_TakeFurnitureMakeReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TakeFurnitureMakeReq_descriptor,
-        new java.lang.String[] { "MakeId", "IsFastFinish", "Index", });
+        new java.lang.String[] { "MakeId", "Index", "IsFastFinish", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,63 +31,63 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <pre>
-     * Verified native 7.2 fields. Per-category semantic names remain unresolved.
-     * </pre>
-     *
-     * <code>uint32 PHDOBIIMHLB = 1;</code>
-     * @return The pHDOBIIMHLB.
+     * <code>uint32 weapon_count_limit = 1;</code>
+     * @return The weaponCountLimit.
      */
-    int getPHDOBIIMHLB();
-
-    /**
-     * <code>uint32 ADCHFHMCOJG = 4;</code>
-     * @return The aDCHFHMCOJG.
-     */
-    int getADCHFHMCOJG();
-
-    /**
-     * <code>uint32 NAEDDJBKCFC = 5;</code>
-     * @return The nAEDDJBKCFC.
-     */
-    int getNAEDDJBKCFC();
-
-    /**
-     * <code>uint32 DECHDEGPBOE = 7;</code>
-     * @return The dECHDEGPBOE.
-     */
-    int getDECHDEGPBOE();
-
-    /**
-     * <code>uint32 CKHIAGMBNCC = 9;</code>
-     * @return The cKHIAGMBNCC.
-     */
-    int getCKHIAGMBNCC();
-
-    /**
-     * <code>uint32 GGGJAGOKMCI = 14;</code>
-     * @return The gGGJAGOKMCI.
-     */
-    int getGGGJAGOKMCI();
-
-    /**
-     * <code>.StoreType store_type = 6;</code>
-     * @return The enum numeric value on the wire for storeType.
-     */
-    int getStoreTypeValue();
-    /**
-     * <code>.StoreType store_type = 6;</code>
-     * @return The storeType.
-     */
-    emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType();
+    int getWeaponCountLimit();
 
     /**
      * <code>uint32 weight_limit = 2;</code>
      * @return The weightLimit.
      */
     int getWeightLimit();
+
+    /**
+     * <code>uint32 _beyond_hall_facility_count_limit = 3;</code>
+     * @return The beyondHallFacilityCountLimit.
+     */
+    int getBeyondHallFacilityCountLimit();
+
+    /**
+     * <code>uint32 material_count_limit = 8;</code>
+     * @return The materialCountLimit.
+     */
+    int getMaterialCountLimit();
+
+    /**
+     * <code>uint32 furniture_count_limit = 9;</code>
+     * @return The furnitureCountLimit.
+     */
+    int getFurnitureCountLimit();
+
+    /**
+     * <code>uint32 reliquary_count_limit = 11;</code>
+     * @return The reliquaryCountLimit.
+     */
+    int getReliquaryCountLimit();
+
+    /**
+     * <code>.StoreType store_type = 12;</code>
+     * @return The enum numeric value on the wire for storeType.
+     */
+    int getStoreTypeValue();
+    /**
+     * <code>.StoreType store_type = 12;</code>
+     * @return The storeType.
+     */
+    emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType();
+
+    /**
+     * <code>uint32 item_count_limit = 14;</code>
+     * @return The itemCountLimit.
+     */
+    int getItemCountLimit();
   }
   /**
+   * <pre>
+   * CmdId: 8714
+   * </pre>
+   *
    * Protobuf type {@code StoreWeightLimitNotify}
    */
   public static final class StoreWeightLimitNotify extends
@@ -130,92 +130,15 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify.class, emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify.Builder.class);
     }
 
-    public static final int PHDOBIIMHLB_FIELD_NUMBER = 1;
-    private int pHDOBIIMHLB_ = 0;
+    public static final int WEAPON_COUNT_LIMIT_FIELD_NUMBER = 1;
+    private int weaponCountLimit_ = 0;
     /**
-     * <pre>
-     * Verified native 7.2 fields. Per-category semantic names remain unresolved.
-     * </pre>
-     *
-     * <code>uint32 PHDOBIIMHLB = 1;</code>
-     * @return The pHDOBIIMHLB.
+     * <code>uint32 weapon_count_limit = 1;</code>
+     * @return The weaponCountLimit.
      */
     @java.lang.Override
-    public int getPHDOBIIMHLB() {
-      return pHDOBIIMHLB_;
-    }
-
-    public static final int ADCHFHMCOJG_FIELD_NUMBER = 4;
-    private int aDCHFHMCOJG_ = 0;
-    /**
-     * <code>uint32 ADCHFHMCOJG = 4;</code>
-     * @return The aDCHFHMCOJG.
-     */
-    @java.lang.Override
-    public int getADCHFHMCOJG() {
-      return aDCHFHMCOJG_;
-    }
-
-    public static final int NAEDDJBKCFC_FIELD_NUMBER = 5;
-    private int nAEDDJBKCFC_ = 0;
-    /**
-     * <code>uint32 NAEDDJBKCFC = 5;</code>
-     * @return The nAEDDJBKCFC.
-     */
-    @java.lang.Override
-    public int getNAEDDJBKCFC() {
-      return nAEDDJBKCFC_;
-    }
-
-    public static final int DECHDEGPBOE_FIELD_NUMBER = 7;
-    private int dECHDEGPBOE_ = 0;
-    /**
-     * <code>uint32 DECHDEGPBOE = 7;</code>
-     * @return The dECHDEGPBOE.
-     */
-    @java.lang.Override
-    public int getDECHDEGPBOE() {
-      return dECHDEGPBOE_;
-    }
-
-    public static final int CKHIAGMBNCC_FIELD_NUMBER = 9;
-    private int cKHIAGMBNCC_ = 0;
-    /**
-     * <code>uint32 CKHIAGMBNCC = 9;</code>
-     * @return The cKHIAGMBNCC.
-     */
-    @java.lang.Override
-    public int getCKHIAGMBNCC() {
-      return cKHIAGMBNCC_;
-    }
-
-    public static final int GGGJAGOKMCI_FIELD_NUMBER = 14;
-    private int gGGJAGOKMCI_ = 0;
-    /**
-     * <code>uint32 GGGJAGOKMCI = 14;</code>
-     * @return The gGGJAGOKMCI.
-     */
-    @java.lang.Override
-    public int getGGGJAGOKMCI() {
-      return gGGJAGOKMCI_;
-    }
-
-    public static final int STORE_TYPE_FIELD_NUMBER = 6;
-    private int storeType_ = 0;
-    /**
-     * <code>.StoreType store_type = 6;</code>
-     * @return The enum numeric value on the wire for storeType.
-     */
-    @java.lang.Override public int getStoreTypeValue() {
-      return storeType_;
-    }
-    /**
-     * <code>.StoreType store_type = 6;</code>
-     * @return The storeType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType() {
-      emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType result = emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.forNumber(storeType_);
-      return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
+    public int getWeaponCountLimit() {
+      return weaponCountLimit_;
     }
 
     public static final int WEIGHT_LIMIT_FIELD_NUMBER = 2;
@@ -227,6 +150,79 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public int getWeightLimit() {
       return weightLimit_;
+    }
+
+    public static final int _BEYOND_HALL_FACILITY_COUNT_LIMIT_FIELD_NUMBER = 3;
+    private int BeyondHallFacilityCountLimit_ = 0;
+    /**
+     * <code>uint32 _beyond_hall_facility_count_limit = 3;</code>
+     * @return The beyondHallFacilityCountLimit.
+     */
+    @java.lang.Override
+    public int getBeyondHallFacilityCountLimit() {
+      return BeyondHallFacilityCountLimit_;
+    }
+
+    public static final int MATERIAL_COUNT_LIMIT_FIELD_NUMBER = 8;
+    private int materialCountLimit_ = 0;
+    /**
+     * <code>uint32 material_count_limit = 8;</code>
+     * @return The materialCountLimit.
+     */
+    @java.lang.Override
+    public int getMaterialCountLimit() {
+      return materialCountLimit_;
+    }
+
+    public static final int FURNITURE_COUNT_LIMIT_FIELD_NUMBER = 9;
+    private int furnitureCountLimit_ = 0;
+    /**
+     * <code>uint32 furniture_count_limit = 9;</code>
+     * @return The furnitureCountLimit.
+     */
+    @java.lang.Override
+    public int getFurnitureCountLimit() {
+      return furnitureCountLimit_;
+    }
+
+    public static final int RELIQUARY_COUNT_LIMIT_FIELD_NUMBER = 11;
+    private int reliquaryCountLimit_ = 0;
+    /**
+     * <code>uint32 reliquary_count_limit = 11;</code>
+     * @return The reliquaryCountLimit.
+     */
+    @java.lang.Override
+    public int getReliquaryCountLimit() {
+      return reliquaryCountLimit_;
+    }
+
+    public static final int STORE_TYPE_FIELD_NUMBER = 12;
+    private int storeType_ = 0;
+    /**
+     * <code>.StoreType store_type = 12;</code>
+     * @return The enum numeric value on the wire for storeType.
+     */
+    @java.lang.Override public int getStoreTypeValue() {
+      return storeType_;
+    }
+    /**
+     * <code>.StoreType store_type = 12;</code>
+     * @return The storeType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType() {
+      emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType result = emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.forNumber(storeType_);
+      return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
+    }
+
+    public static final int ITEM_COUNT_LIMIT_FIELD_NUMBER = 14;
+    private int itemCountLimit_ = 0;
+    /**
+     * <code>uint32 item_count_limit = 14;</code>
+     * @return The itemCountLimit.
+     */
+    @java.lang.Override
+    public int getItemCountLimit() {
+      return itemCountLimit_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -243,65 +239,65 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (pHDOBIIMHLB_ != 0) {
-        output.writeUInt32(1, pHDOBIIMHLB_);
+      if (weaponCountLimit_ != 0) {
+        output.writeUInt32(1, weaponCountLimit_);
       }
       if (weightLimit_ != 0) {
         output.writeUInt32(2, weightLimit_);
       }
-      if (aDCHFHMCOJG_ != 0) {
-        output.writeUInt32(4, aDCHFHMCOJG_);
+      if (BeyondHallFacilityCountLimit_ != 0) {
+        output.writeUInt32(3, BeyondHallFacilityCountLimit_);
       }
-      if (nAEDDJBKCFC_ != 0) {
-        output.writeUInt32(5, nAEDDJBKCFC_);
+      if (materialCountLimit_ != 0) {
+        output.writeUInt32(8, materialCountLimit_);
+      }
+      if (furnitureCountLimit_ != 0) {
+        output.writeUInt32(9, furnitureCountLimit_);
+      }
+      if (reliquaryCountLimit_ != 0) {
+        output.writeUInt32(11, reliquaryCountLimit_);
       }
       if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
-        output.writeEnum(6, storeType_);
+        output.writeEnum(12, storeType_);
       }
-      if (dECHDEGPBOE_ != 0) {
-        output.writeUInt32(7, dECHDEGPBOE_);
-      }
-      if (cKHIAGMBNCC_ != 0) {
-        output.writeUInt32(9, cKHIAGMBNCC_);
-      }
-      if (gGGJAGOKMCI_ != 0) {
-        output.writeUInt32(14, gGGJAGOKMCI_);
+      if (itemCountLimit_ != 0) {
+        output.writeUInt32(14, itemCountLimit_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (pHDOBIIMHLB_ != 0) {
+      if (weaponCountLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, pHDOBIIMHLB_);
+          .computeUInt32Size(1, weaponCountLimit_);
       }
       if (weightLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, weightLimit_);
       }
-      if (aDCHFHMCOJG_ != 0) {
+      if (BeyondHallFacilityCountLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, aDCHFHMCOJG_);
+          .computeUInt32Size(3, BeyondHallFacilityCountLimit_);
       }
-      if (nAEDDJBKCFC_ != 0) {
+      if (materialCountLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, nAEDDJBKCFC_);
+          .computeUInt32Size(8, materialCountLimit_);
+      }
+      if (furnitureCountLimit_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, furnitureCountLimit_);
+      }
+      if (reliquaryCountLimit_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, reliquaryCountLimit_);
       }
       if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(6, storeType_);
+          .computeEnumSize(12, storeType_);
       }
-      if (dECHDEGPBOE_ != 0) {
+      if (itemCountLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, dECHDEGPBOE_);
-      }
-      if (cKHIAGMBNCC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, cKHIAGMBNCC_);
-      }
-      if (gGGJAGOKMCI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, gGGJAGOKMCI_);
+          .computeUInt32Size(14, itemCountLimit_);
       }
       return size;
     }
@@ -327,21 +323,21 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify other = (emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify) obj;
 
-      if (getPHDOBIIMHLB()
-          != other.getPHDOBIIMHLB()) return false;
-      if (getADCHFHMCOJG()
-          != other.getADCHFHMCOJG()) return false;
-      if (getNAEDDJBKCFC()
-          != other.getNAEDDJBKCFC()) return false;
-      if (getDECHDEGPBOE()
-          != other.getDECHDEGPBOE()) return false;
-      if (getCKHIAGMBNCC()
-          != other.getCKHIAGMBNCC()) return false;
-      if (getGGGJAGOKMCI()
-          != other.getGGGJAGOKMCI()) return false;
-      if (storeType_ != other.storeType_) return false;
+      if (getWeaponCountLimit()
+          != other.getWeaponCountLimit()) return false;
       if (getWeightLimit()
           != other.getWeightLimit()) return false;
+      if (getBeyondHallFacilityCountLimit()
+          != other.getBeyondHallFacilityCountLimit()) return false;
+      if (getMaterialCountLimit()
+          != other.getMaterialCountLimit()) return false;
+      if (getFurnitureCountLimit()
+          != other.getFurnitureCountLimit()) return false;
+      if (getReliquaryCountLimit()
+          != other.getReliquaryCountLimit()) return false;
+      if (storeType_ != other.storeType_) return false;
+      if (getItemCountLimit()
+          != other.getItemCountLimit()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -353,22 +349,22 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PHDOBIIMHLB_FIELD_NUMBER;
-      hash = (53 * hash) + getPHDOBIIMHLB();
-      hash = (37 * hash) + ADCHFHMCOJG_FIELD_NUMBER;
-      hash = (53 * hash) + getADCHFHMCOJG();
-      hash = (37 * hash) + NAEDDJBKCFC_FIELD_NUMBER;
-      hash = (53 * hash) + getNAEDDJBKCFC();
-      hash = (37 * hash) + DECHDEGPBOE_FIELD_NUMBER;
-      hash = (53 * hash) + getDECHDEGPBOE();
-      hash = (37 * hash) + CKHIAGMBNCC_FIELD_NUMBER;
-      hash = (53 * hash) + getCKHIAGMBNCC();
-      hash = (37 * hash) + GGGJAGOKMCI_FIELD_NUMBER;
-      hash = (53 * hash) + getGGGJAGOKMCI();
-      hash = (37 * hash) + STORE_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + storeType_;
+      hash = (37 * hash) + WEAPON_COUNT_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + getWeaponCountLimit();
       hash = (37 * hash) + WEIGHT_LIMIT_FIELD_NUMBER;
       hash = (53 * hash) + getWeightLimit();
+      hash = (37 * hash) + _BEYOND_HALL_FACILITY_COUNT_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + getBeyondHallFacilityCountLimit();
+      hash = (37 * hash) + MATERIAL_COUNT_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + getMaterialCountLimit();
+      hash = (37 * hash) + FURNITURE_COUNT_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + getFurnitureCountLimit();
+      hash = (37 * hash) + RELIQUARY_COUNT_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + getReliquaryCountLimit();
+      hash = (37 * hash) + STORE_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + storeType_;
+      hash = (37 * hash) + ITEM_COUNT_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + getItemCountLimit();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -467,6 +463,10 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8714
+     * </pre>
+     *
      * Protobuf type {@code StoreWeightLimitNotify}
      */
     public static final class Builder extends
@@ -500,14 +500,14 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pHDOBIIMHLB_ = 0;
-        aDCHFHMCOJG_ = 0;
-        nAEDDJBKCFC_ = 0;
-        dECHDEGPBOE_ = 0;
-        cKHIAGMBNCC_ = 0;
-        gGGJAGOKMCI_ = 0;
-        storeType_ = 0;
+        weaponCountLimit_ = 0;
         weightLimit_ = 0;
+        BeyondHallFacilityCountLimit_ = 0;
+        materialCountLimit_ = 0;
+        furnitureCountLimit_ = 0;
+        reliquaryCountLimit_ = 0;
+        storeType_ = 0;
+        itemCountLimit_ = 0;
         return this;
       }
 
@@ -542,28 +542,28 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.pHDOBIIMHLB_ = pHDOBIIMHLB_;
+          result.weaponCountLimit_ = weaponCountLimit_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.aDCHFHMCOJG_ = aDCHFHMCOJG_;
+          result.weightLimit_ = weightLimit_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.nAEDDJBKCFC_ = nAEDDJBKCFC_;
+          result.BeyondHallFacilityCountLimit_ = BeyondHallFacilityCountLimit_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.dECHDEGPBOE_ = dECHDEGPBOE_;
+          result.materialCountLimit_ = materialCountLimit_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.cKHIAGMBNCC_ = cKHIAGMBNCC_;
+          result.furnitureCountLimit_ = furnitureCountLimit_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.gGGJAGOKMCI_ = gGGJAGOKMCI_;
+          result.reliquaryCountLimit_ = reliquaryCountLimit_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.storeType_ = storeType_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.weightLimit_ = weightLimit_;
+          result.itemCountLimit_ = itemCountLimit_;
         }
       }
 
@@ -579,29 +579,29 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify other) {
         if (other == emu.grasscutter.net.proto.StoreWeightLimitNotifyOuterClass.StoreWeightLimitNotify.getDefaultInstance()) return this;
-        if (other.getPHDOBIIMHLB() != 0) {
-          setPHDOBIIMHLB(other.getPHDOBIIMHLB());
+        if (other.getWeaponCountLimit() != 0) {
+          setWeaponCountLimit(other.getWeaponCountLimit());
         }
-        if (other.getADCHFHMCOJG() != 0) {
-          setADCHFHMCOJG(other.getADCHFHMCOJG());
+        if (other.getWeightLimit() != 0) {
+          setWeightLimit(other.getWeightLimit());
         }
-        if (other.getNAEDDJBKCFC() != 0) {
-          setNAEDDJBKCFC(other.getNAEDDJBKCFC());
+        if (other.getBeyondHallFacilityCountLimit() != 0) {
+          setBeyondHallFacilityCountLimit(other.getBeyondHallFacilityCountLimit());
         }
-        if (other.getDECHDEGPBOE() != 0) {
-          setDECHDEGPBOE(other.getDECHDEGPBOE());
+        if (other.getMaterialCountLimit() != 0) {
+          setMaterialCountLimit(other.getMaterialCountLimit());
         }
-        if (other.getCKHIAGMBNCC() != 0) {
-          setCKHIAGMBNCC(other.getCKHIAGMBNCC());
+        if (other.getFurnitureCountLimit() != 0) {
+          setFurnitureCountLimit(other.getFurnitureCountLimit());
         }
-        if (other.getGGGJAGOKMCI() != 0) {
-          setGGGJAGOKMCI(other.getGGGJAGOKMCI());
+        if (other.getReliquaryCountLimit() != 0) {
+          setReliquaryCountLimit(other.getReliquaryCountLimit());
         }
         if (other.storeType_ != 0) {
           setStoreTypeValue(other.getStoreTypeValue());
         }
-        if (other.getWeightLimit() != 0) {
-          setWeightLimit(other.getWeightLimit());
+        if (other.getItemCountLimit() != 0) {
+          setItemCountLimit(other.getItemCountLimit());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -628,43 +628,43 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
                 done = true;
                 break;
               case 8: {
-                pHDOBIIMHLB_ = input.readUInt32();
+                weaponCountLimit_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 weightLimit_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 16
-              case 32: {
-                aDCHFHMCOJG_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 40: {
-                nAEDDJBKCFC_ = input.readUInt32();
+              } // case 16
+              case 24: {
+                BeyondHallFacilityCountLimit_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 40
-              case 48: {
-                storeType_ = input.readEnum();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 48
-              case 56: {
-                dECHDEGPBOE_ = input.readUInt32();
+              } // case 24
+              case 64: {
+                materialCountLimit_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 56
+              } // case 64
               case 72: {
-                cKHIAGMBNCC_ = input.readUInt32();
+                furnitureCountLimit_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
               } // case 72
-              case 112: {
-                gGGJAGOKMCI_ = input.readUInt32();
+              case 88: {
+                reliquaryCountLimit_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
+                break;
+              } // case 88
+              case 96: {
+                storeType_ = input.readEnum();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 96
+              case 112: {
+                itemCountLimit_ = input.readUInt32();
+                bitField0_ |= 0x00000080;
                 break;
               } // case 112
               default: {
@@ -684,258 +684,34 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private int pHDOBIIMHLB_ ;
+      private int weaponCountLimit_ ;
       /**
-       * <pre>
-       * Verified native 7.2 fields. Per-category semantic names remain unresolved.
-       * </pre>
-       *
-       * <code>uint32 PHDOBIIMHLB = 1;</code>
-       * @return The pHDOBIIMHLB.
+       * <code>uint32 weapon_count_limit = 1;</code>
+       * @return The weaponCountLimit.
        */
       @java.lang.Override
-      public int getPHDOBIIMHLB() {
-        return pHDOBIIMHLB_;
+      public int getWeaponCountLimit() {
+        return weaponCountLimit_;
       }
       /**
-       * <pre>
-       * Verified native 7.2 fields. Per-category semantic names remain unresolved.
-       * </pre>
-       *
-       * <code>uint32 PHDOBIIMHLB = 1;</code>
-       * @param value The pHDOBIIMHLB to set.
+       * <code>uint32 weapon_count_limit = 1;</code>
+       * @param value The weaponCountLimit to set.
        * @return This builder for chaining.
        */
-      public Builder setPHDOBIIMHLB(int value) {
+      public Builder setWeaponCountLimit(int value) {
 
-        pHDOBIIMHLB_ = value;
+        weaponCountLimit_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <pre>
-       * Verified native 7.2 fields. Per-category semantic names remain unresolved.
-       * </pre>
-       *
-       * <code>uint32 PHDOBIIMHLB = 1;</code>
+       * <code>uint32 weapon_count_limit = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPHDOBIIMHLB() {
+      public Builder clearWeaponCountLimit() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        pHDOBIIMHLB_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int aDCHFHMCOJG_ ;
-      /**
-       * <code>uint32 ADCHFHMCOJG = 4;</code>
-       * @return The aDCHFHMCOJG.
-       */
-      @java.lang.Override
-      public int getADCHFHMCOJG() {
-        return aDCHFHMCOJG_;
-      }
-      /**
-       * <code>uint32 ADCHFHMCOJG = 4;</code>
-       * @param value The aDCHFHMCOJG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setADCHFHMCOJG(int value) {
-
-        aDCHFHMCOJG_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 ADCHFHMCOJG = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearADCHFHMCOJG() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        aDCHFHMCOJG_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int nAEDDJBKCFC_ ;
-      /**
-       * <code>uint32 NAEDDJBKCFC = 5;</code>
-       * @return The nAEDDJBKCFC.
-       */
-      @java.lang.Override
-      public int getNAEDDJBKCFC() {
-        return nAEDDJBKCFC_;
-      }
-      /**
-       * <code>uint32 NAEDDJBKCFC = 5;</code>
-       * @param value The nAEDDJBKCFC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNAEDDJBKCFC(int value) {
-
-        nAEDDJBKCFC_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NAEDDJBKCFC = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNAEDDJBKCFC() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        nAEDDJBKCFC_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int dECHDEGPBOE_ ;
-      /**
-       * <code>uint32 DECHDEGPBOE = 7;</code>
-       * @return The dECHDEGPBOE.
-       */
-      @java.lang.Override
-      public int getDECHDEGPBOE() {
-        return dECHDEGPBOE_;
-      }
-      /**
-       * <code>uint32 DECHDEGPBOE = 7;</code>
-       * @param value The dECHDEGPBOE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDECHDEGPBOE(int value) {
-
-        dECHDEGPBOE_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 DECHDEGPBOE = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDECHDEGPBOE() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        dECHDEGPBOE_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int cKHIAGMBNCC_ ;
-      /**
-       * <code>uint32 CKHIAGMBNCC = 9;</code>
-       * @return The cKHIAGMBNCC.
-       */
-      @java.lang.Override
-      public int getCKHIAGMBNCC() {
-        return cKHIAGMBNCC_;
-      }
-      /**
-       * <code>uint32 CKHIAGMBNCC = 9;</code>
-       * @param value The cKHIAGMBNCC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCKHIAGMBNCC(int value) {
-
-        cKHIAGMBNCC_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 CKHIAGMBNCC = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCKHIAGMBNCC() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        cKHIAGMBNCC_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gGGJAGOKMCI_ ;
-      /**
-       * <code>uint32 GGGJAGOKMCI = 14;</code>
-       * @return The gGGJAGOKMCI.
-       */
-      @java.lang.Override
-      public int getGGGJAGOKMCI() {
-        return gGGJAGOKMCI_;
-      }
-      /**
-       * <code>uint32 GGGJAGOKMCI = 14;</code>
-       * @param value The gGGJAGOKMCI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGGGJAGOKMCI(int value) {
-
-        gGGJAGOKMCI_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 GGGJAGOKMCI = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGGGJAGOKMCI() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        gGGJAGOKMCI_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int storeType_ = 0;
-      /**
-       * <code>.StoreType store_type = 6;</code>
-       * @return The enum numeric value on the wire for storeType.
-       */
-      @java.lang.Override public int getStoreTypeValue() {
-        return storeType_;
-      }
-      /**
-       * <code>.StoreType store_type = 6;</code>
-       * @param value The enum numeric value on the wire for storeType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStoreTypeValue(int value) {
-        storeType_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.StoreType store_type = 6;</code>
-       * @return The storeType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType() {
-        emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType result = emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.forNumber(storeType_);
-        return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.StoreType store_type = 6;</code>
-       * @param value The storeType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setStoreType(emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000040;
-        storeType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.StoreType store_type = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStoreType() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        storeType_ = 0;
+        weaponCountLimit_ = 0;
         onChanged();
         return this;
       }
@@ -957,7 +733,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
       public Builder setWeightLimit(int value) {
 
         weightLimit_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -966,8 +742,220 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearWeightLimit() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000002);
         weightLimit_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int BeyondHallFacilityCountLimit_ ;
+      /**
+       * <code>uint32 _beyond_hall_facility_count_limit = 3;</code>
+       * @return The beyondHallFacilityCountLimit.
+       */
+      @java.lang.Override
+      public int getBeyondHallFacilityCountLimit() {
+        return BeyondHallFacilityCountLimit_;
+      }
+      /**
+       * <code>uint32 _beyond_hall_facility_count_limit = 3;</code>
+       * @param value The beyondHallFacilityCountLimit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeyondHallFacilityCountLimit(int value) {
+
+        BeyondHallFacilityCountLimit_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _beyond_hall_facility_count_limit = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBeyondHallFacilityCountLimit() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        BeyondHallFacilityCountLimit_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int materialCountLimit_ ;
+      /**
+       * <code>uint32 material_count_limit = 8;</code>
+       * @return The materialCountLimit.
+       */
+      @java.lang.Override
+      public int getMaterialCountLimit() {
+        return materialCountLimit_;
+      }
+      /**
+       * <code>uint32 material_count_limit = 8;</code>
+       * @param value The materialCountLimit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaterialCountLimit(int value) {
+
+        materialCountLimit_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 material_count_limit = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaterialCountLimit() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        materialCountLimit_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int furnitureCountLimit_ ;
+      /**
+       * <code>uint32 furniture_count_limit = 9;</code>
+       * @return The furnitureCountLimit.
+       */
+      @java.lang.Override
+      public int getFurnitureCountLimit() {
+        return furnitureCountLimit_;
+      }
+      /**
+       * <code>uint32 furniture_count_limit = 9;</code>
+       * @param value The furnitureCountLimit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFurnitureCountLimit(int value) {
+
+        furnitureCountLimit_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 furniture_count_limit = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFurnitureCountLimit() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        furnitureCountLimit_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int reliquaryCountLimit_ ;
+      /**
+       * <code>uint32 reliquary_count_limit = 11;</code>
+       * @return The reliquaryCountLimit.
+       */
+      @java.lang.Override
+      public int getReliquaryCountLimit() {
+        return reliquaryCountLimit_;
+      }
+      /**
+       * <code>uint32 reliquary_count_limit = 11;</code>
+       * @param value The reliquaryCountLimit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReliquaryCountLimit(int value) {
+
+        reliquaryCountLimit_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reliquary_count_limit = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReliquaryCountLimit() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        reliquaryCountLimit_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int storeType_ = 0;
+      /**
+       * <code>.StoreType store_type = 12;</code>
+       * @return The enum numeric value on the wire for storeType.
+       */
+      @java.lang.Override public int getStoreTypeValue() {
+        return storeType_;
+      }
+      /**
+       * <code>.StoreType store_type = 12;</code>
+       * @param value The enum numeric value on the wire for storeType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreTypeValue(int value) {
+        storeType_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.StoreType store_type = 12;</code>
+       * @return The storeType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType() {
+        emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType result = emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.forNumber(storeType_);
+        return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.StoreType store_type = 12;</code>
+       * @param value The storeType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreType(emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000040;
+        storeType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.StoreType store_type = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStoreType() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        storeType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int itemCountLimit_ ;
+      /**
+       * <code>uint32 item_count_limit = 14;</code>
+       * @return The itemCountLimit.
+       */
+      @java.lang.Override
+      public int getItemCountLimit() {
+        return itemCountLimit_;
+      }
+      /**
+       * <code>uint32 item_count_limit = 14;</code>
+       * @param value The itemCountLimit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemCountLimit(int value) {
+
+        itemCountLimit_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 item_count_limit = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemCountLimit() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        itemCountLimit_ = 0;
         onChanged();
         return this;
       }
@@ -1038,13 +1026,14 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034StoreWeightLimitNotify.proto\032\017StoreTyp" +
-      "e.proto\"\314\001\n\026StoreWeightLimitNotify\022\023\n\013PH" +
-      "DOBIIMHLB\030\001 \001(\r\022\023\n\013ADCHFHMCOJG\030\004 \001(\r\022\023\n\013" +
-      "NAEDDJBKCFC\030\005 \001(\r\022\023\n\013DECHDEGPBOE\030\007 \001(\r\022\023" +
-      "\n\013CKHIAGMBNCC\030\t \001(\r\022\023\n\013GGGJAGOKMCI\030\016 \001(\r" +
-      "\022\036\n\nstore_type\030\006 \001(\0162\n.StoreType\022\024\n\014weig" +
-      "ht_limit\030\002 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "e.proto\"\213\002\n\026StoreWeightLimitNotify\022\032\n\022we" +
+      "apon_count_limit\030\001 \001(\r\022\024\n\014weight_limit\030\002" +
+      " \001(\r\022)\n!_beyond_hall_facility_count_limi" +
+      "t\030\003 \001(\r\022\034\n\024material_count_limit\030\010 \001(\r\022\035\n" +
+      "\025furniture_count_limit\030\t \001(\r\022\035\n\025reliquar" +
+      "y_count_limit\030\013 \001(\r\022\036\n\nstore_type\030\014 \001(\0162" +
+      "\n.StoreType\022\030\n\020item_count_limit\030\016 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1056,7 +1045,7 @@ public final class StoreWeightLimitNotifyOuterClass extends com.google.protobuf.
     internal_static_StoreWeightLimitNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_StoreWeightLimitNotify_descriptor,
-        new java.lang.String[] { "PHDOBIIMHLB", "ADCHFHMCOJG", "NAEDDJBKCFC", "DECHDEGPBOE", "CKHIAGMBNCC", "GGGJAGOKMCI", "StoreType", "WeightLimit", });
+        new java.lang.String[] { "WeaponCountLimit", "WeightLimit", "BeyondHallFacilityCountLimit", "MaterialCountLimit", "FurnitureCountLimit", "ReliquaryCountLimit", "StoreType", "ItemCountLimit", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.StoreTypeOuterClass.getDescriptor();
   }

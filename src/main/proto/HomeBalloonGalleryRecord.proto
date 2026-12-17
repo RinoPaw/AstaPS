@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeGroupPlayerInfo.proto";
+
+message HomeBalloonGalleryRecord {
+  HomeGroupPlayerInfo player_info = 5;
+  uint32 score = 12;
+  uint32 hit_count = 14;
+  uint32 timestamp = 15;
+}

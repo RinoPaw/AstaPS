@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _VennessaEventUndercoverPlayerInfo {
+  uint32 avatar_id = 1;
+  bool is_ready = 7;
+  string nickname = 8;
+  uint32 uid = 9;
+  uint32 costume_id = 10;
+  uint32 GCEKEKJAOMO = 13;
+}

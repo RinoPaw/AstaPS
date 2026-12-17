@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum AdShootingMode {
+  AdShootingMode_NONE = 0;
+  AdShootingMode_EDIT = 1;
+  AdShootingMode_FRIEND_REPLAY = 2;
+  AdShootingMode_SELF_REPLAY = 3;
+}

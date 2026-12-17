@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AuditState.proto";
+import "OHLCNGJKDHJ.proto";
+
+message GLAKEMCCKJN {
+  repeated OHLCNGJKDHJ EPPMABIGGDG = 1;
+  AuditState audit_state = 2;
+}

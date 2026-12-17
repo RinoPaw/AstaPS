@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGReason.proto";
+import "GCGZoneType.proto";
+import "HNECBEAABML.proto";
+
+message _GCGMsgTransferCardToOpponent {
+  GCGReason reason = 4;
+  GCGZoneType zone_type = 11;
+  repeated HNECBEAABML PDHCDKNCPME = 14;
+}

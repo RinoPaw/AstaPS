@@ -3,8 +3,8 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _AdventurerStatueDungeonSettleInfo {
+  bool is_succ = 1;
+  uint32 score = 3;
   uint32 level_id = 6;
-  uint32 score = 1;
-  bool is_succ = 12;
-  bool is_new_record = 10;
+  bool is_new_record = 15;
 }

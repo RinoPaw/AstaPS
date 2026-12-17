@@ -11,21 +11,21 @@ import "SceneWeaponInfo.proto";
 import "ServerBuff.proto";
 
 message SceneTeamAvatar {
-  AbilitySyncStateInfo avatar_ability_info = 6;
-  repeated SceneWeaponInfo tps_weapon_list = 20000;
-  SceneEntityInfo scene_entity_info = 12;
-  AbilitySyncStateInfo weapon_ability_info = 8;
-  repeated ServerBuff server_buff_list = 13;
-  AbilityControlBlock ability_control_block = 4;
-  SceneAvatarInfo scene_avatar_info = 1;
-  AvatarInfo avatar_info = 14;
-  uint32 player_uid = 3;
-  bool is_on_scene = 549;
-  bool is_reconnect = 2;
-  bool is_player_cur_avatar = 15;
-  uint32 weapon_entity_id = 5;
-  uint32 entity_id = 9;
-  uint32 scene_id = 10;
-  uint64 avatar_guid = 11;
-  uint64 weapon_guid = 7;
+  uint32 entity_id = 1;
+  bool is_player_cur_avatar = 2;
+  AbilityControlBlock ability_control_block = 3;
+  AvatarInfo avatar_info = 4;
+  SceneEntityInfo scene_entity_info = 5;
+  uint32 scene_id = 6;
+  AbilitySyncStateInfo avatar_ability_info = 7;
+  uint32 player_uid = 8;
+  uint32 weapon_entity_id = 9;
+  uint64 weapon_guid = 10;
+  SceneAvatarInfo scene_avatar_info = 11;
+  AbilitySyncStateInfo weapon_ability_info = 12;
+  uint64 avatar_guid = 13;
+  bool is_reconnect = 14;
+  repeated ServerBuff server_buff_list = 15;
+  bool is_on_scene = 1022;
+  repeated SceneWeaponInfo weapon_list = 1758;
 }

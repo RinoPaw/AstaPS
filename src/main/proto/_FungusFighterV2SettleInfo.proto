@@ -1,12 +1,13 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_FungusFighterV2SettleInfoOuterClass";
 
 message _FungusFighterV2SettleInfo {
-  uint32 PEOBIBCPNAL = 20000;
-  uint32 HGAHIABILNJ = 20001;
-  uint32 cost_time = 4;
-  bool is_new_record = 6;
-  uint32 CODAHBOBNAC = 20002;
   uint32 level_id = 1;
+  uint32 OMBLCCBLMJP = 2;
+  uint32 EDPIJMHOJPO = 3;
+  uint32 cost_time = 4;
+  uint32 OPGPMAGHOAA = 5;
+  bool is_new_record = 6;
 }

@@ -31,44 +31,44 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-     * @return A list containing the lAGLGAGKCOM.
+     * <code>uint32 NFHHGLKKEOF = 1;</code>
+     * @return The nFHHGLKKEOF.
      */
-    java.util.List<java.lang.Integer> getLAGLGAGKCOMList();
-    /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-     * @return The count of lAGLGAGKCOM.
-     */
-    int getLAGLGAGKCOMCount();
-    /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-     * @param index The index of the element to return.
-     * @return The lAGLGAGKCOM at the given index.
-     */
-    int getLAGLGAGKCOM(int index);
+    int getNFHHGLKKEOF();
 
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
-     * @return A list containing the gEALCGCOBII.
+     * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
+     * @return A list containing the jBBLOLDAFBE.
      */
-    java.util.List<java.lang.Integer> getGEALCGCOBIIList();
+    java.util.List<java.lang.Integer> getJBBLOLDAFBEList();
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
-     * @return The count of gEALCGCOBII.
+     * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
+     * @return The count of jBBLOLDAFBE.
      */
-    int getGEALCGCOBIICount();
+    int getJBBLOLDAFBECount();
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
+     * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
      * @param index The index of the element to return.
-     * @return The gEALCGCOBII at the given index.
+     * @return The jBBLOLDAFBE at the given index.
      */
-    int getGEALCGCOBII(int index);
+    int getJBBLOLDAFBE(int index);
 
     /**
-     * <code>uint32 KNFDKPPMJKB = 1;</code>
-     * @return The kNFDKPPMJKB.
+     * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+     * @return A list containing the dABLIOGDMIH.
      */
-    int getKNFDKPPMJKB();
+    java.util.List<java.lang.Integer> getDABLIOGDMIHList();
+    /**
+     * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+     * @return The count of dABLIOGDMIH.
+     */
+    int getDABLIOGDMIHCount();
+    /**
+     * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+     * @param index The index of the element to return.
+     * @return The dABLIOGDMIH at the given index.
+     */
+    int getDABLIOGDMIH(int index);
   }
   /**
    * Protobuf type {@code EnmityComp}
@@ -92,8 +92,8 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private EnmityComp() {
-      lAGLGAGKCOM_ = emptyIntList();
-      gEALCGCOBII_ = emptyIntList();
+      jBBLOLDAFBE_ = emptyIntList();
+      dABLIOGDMIH_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,76 +114,76 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.class, emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.Builder.class);
     }
 
-    public static final int LAGLGAGKCOM_FIELD_NUMBER = 3;
+    public static final int NFHHGLKKEOF_FIELD_NUMBER = 1;
+    private int nFHHGLKKEOF_ = 0;
+    /**
+     * <code>uint32 NFHHGLKKEOF = 1;</code>
+     * @return The nFHHGLKKEOF.
+     */
+    @java.lang.Override
+    public int getNFHHGLKKEOF() {
+      return nFHHGLKKEOF_;
+    }
+
+    public static final int JBBLOLDAFBE_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lAGLGAGKCOM_ =
+    private com.google.protobuf.Internal.IntList jBBLOLDAFBE_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-     * @return A list containing the lAGLGAGKCOM.
+     * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
+     * @return A list containing the jBBLOLDAFBE.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getLAGLGAGKCOMList() {
-      return lAGLGAGKCOM_;
+        getJBBLOLDAFBEList() {
+      return jBBLOLDAFBE_;
     }
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-     * @return The count of lAGLGAGKCOM.
+     * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
+     * @return The count of jBBLOLDAFBE.
      */
-    public int getLAGLGAGKCOMCount() {
-      return lAGLGAGKCOM_.size();
+    public int getJBBLOLDAFBECount() {
+      return jBBLOLDAFBE_.size();
     }
     /**
-     * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
+     * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
      * @param index The index of the element to return.
-     * @return The lAGLGAGKCOM at the given index.
+     * @return The jBBLOLDAFBE at the given index.
      */
-    public int getLAGLGAGKCOM(int index) {
-      return lAGLGAGKCOM_.getInt(index);
+    public int getJBBLOLDAFBE(int index) {
+      return jBBLOLDAFBE_.getInt(index);
     }
-    private int lAGLGAGKCOMMemoizedSerializedSize = -1;
+    private int jBBLOLDAFBEMemoizedSerializedSize = -1;
 
-    public static final int GEALCGCOBII_FIELD_NUMBER = 2;
+    public static final int DABLIOGDMIH_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gEALCGCOBII_ =
+    private com.google.protobuf.Internal.IntList dABLIOGDMIH_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
-     * @return A list containing the gEALCGCOBII.
+     * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+     * @return A list containing the dABLIOGDMIH.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getGEALCGCOBIIList() {
-      return gEALCGCOBII_;
+        getDABLIOGDMIHList() {
+      return dABLIOGDMIH_;
     }
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
-     * @return The count of gEALCGCOBII.
+     * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+     * @return The count of dABLIOGDMIH.
      */
-    public int getGEALCGCOBIICount() {
-      return gEALCGCOBII_.size();
+    public int getDABLIOGDMIHCount() {
+      return dABLIOGDMIH_.size();
     }
     /**
-     * <code>repeated uint32 GEALCGCOBII = 2;</code>
+     * <code>repeated uint32 DABLIOGDMIH = 3;</code>
      * @param index The index of the element to return.
-     * @return The gEALCGCOBII at the given index.
+     * @return The dABLIOGDMIH at the given index.
      */
-    public int getGEALCGCOBII(int index) {
-      return gEALCGCOBII_.getInt(index);
+    public int getDABLIOGDMIH(int index) {
+      return dABLIOGDMIH_.getInt(index);
     }
-    private int gEALCGCOBIIMemoizedSerializedSize = -1;
-
-    public static final int KNFDKPPMJKB_FIELD_NUMBER = 1;
-    private int kNFDKPPMJKB_ = 0;
-    /**
-     * <code>uint32 KNFDKPPMJKB = 1;</code>
-     * @return The kNFDKPPMJKB.
-     */
-    @java.lang.Override
-    public int getKNFDKPPMJKB() {
-      return kNFDKPPMJKB_;
-    }
+    private int dABLIOGDMIHMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -200,58 +200,58 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (kNFDKPPMJKB_ != 0) {
-        output.writeUInt32(1, kNFDKPPMJKB_);
+      if (nFHHGLKKEOF_ != 0) {
+        output.writeUInt32(1, nFHHGLKKEOF_);
       }
-      if (getGEALCGCOBIIList().size() > 0) {
+      if (getJBBLOLDAFBEList().size() > 0) {
         output.writeUInt32NoTag(18);
-        output.writeUInt32NoTag(gEALCGCOBIIMemoizedSerializedSize);
+        output.writeUInt32NoTag(jBBLOLDAFBEMemoizedSerializedSize);
       }
-      for (int i = 0; i < gEALCGCOBII_.size(); i++) {
-        output.writeUInt32NoTag(gEALCGCOBII_.getInt(i));
+      for (int i = 0; i < jBBLOLDAFBE_.size(); i++) {
+        output.writeUInt32NoTag(jBBLOLDAFBE_.getInt(i));
       }
-      if (getLAGLGAGKCOMList().size() > 0) {
+      if (getDABLIOGDMIHList().size() > 0) {
         output.writeUInt32NoTag(26);
-        output.writeUInt32NoTag(lAGLGAGKCOMMemoizedSerializedSize);
+        output.writeUInt32NoTag(dABLIOGDMIHMemoizedSerializedSize);
       }
-      for (int i = 0; i < lAGLGAGKCOM_.size(); i++) {
-        output.writeUInt32NoTag(lAGLGAGKCOM_.getInt(i));
+      for (int i = 0; i < dABLIOGDMIH_.size(); i++) {
+        output.writeUInt32NoTag(dABLIOGDMIH_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (kNFDKPPMJKB_ != 0) {
+      if (nFHHGLKKEOF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, kNFDKPPMJKB_);
+          .computeUInt32Size(1, nFHHGLKKEOF_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < gEALCGCOBII_.size(); i++) {
+        for (int i = 0; i < jBBLOLDAFBE_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(gEALCGCOBII_.getInt(i));
+            .computeUInt32SizeNoTag(jBBLOLDAFBE_.getInt(i));
         }
         size += dataSize;
-        if (!getGEALCGCOBIIList().isEmpty()) {
+        if (!getJBBLOLDAFBEList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        gEALCGCOBIIMemoizedSerializedSize = dataSize;
+        jBBLOLDAFBEMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < lAGLGAGKCOM_.size(); i++) {
+        for (int i = 0; i < dABLIOGDMIH_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lAGLGAGKCOM_.getInt(i));
+            .computeUInt32SizeNoTag(dABLIOGDMIH_.getInt(i));
         }
         size += dataSize;
-        if (!getLAGLGAGKCOMList().isEmpty()) {
+        if (!getDABLIOGDMIHList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        lAGLGAGKCOMMemoizedSerializedSize = dataSize;
+        dABLIOGDMIHMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -277,12 +277,12 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp other = (emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp) obj;
 
-      if (!getLAGLGAGKCOMList()
-          .equals(other.getLAGLGAGKCOMList())) return false;
-      if (!getGEALCGCOBIIList()
-          .equals(other.getGEALCGCOBIIList())) return false;
-      if (getKNFDKPPMJKB()
-          != other.getKNFDKPPMJKB()) return false;
+      if (getNFHHGLKKEOF()
+          != other.getNFHHGLKKEOF()) return false;
+      if (!getJBBLOLDAFBEList()
+          .equals(other.getJBBLOLDAFBEList())) return false;
+      if (!getDABLIOGDMIHList()
+          .equals(other.getDABLIOGDMIHList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -294,16 +294,16 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getLAGLGAGKCOMCount() > 0) {
-        hash = (37 * hash) + LAGLGAGKCOM_FIELD_NUMBER;
-        hash = (53 * hash) + getLAGLGAGKCOMList().hashCode();
+      hash = (37 * hash) + NFHHGLKKEOF_FIELD_NUMBER;
+      hash = (53 * hash) + getNFHHGLKKEOF();
+      if (getJBBLOLDAFBECount() > 0) {
+        hash = (37 * hash) + JBBLOLDAFBE_FIELD_NUMBER;
+        hash = (53 * hash) + getJBBLOLDAFBEList().hashCode();
       }
-      if (getGEALCGCOBIICount() > 0) {
-        hash = (37 * hash) + GEALCGCOBII_FIELD_NUMBER;
-        hash = (53 * hash) + getGEALCGCOBIIList().hashCode();
+      if (getDABLIOGDMIHCount() > 0) {
+        hash = (37 * hash) + DABLIOGDMIH_FIELD_NUMBER;
+        hash = (53 * hash) + getDABLIOGDMIHList().hashCode();
       }
-      hash = (37 * hash) + KNFDKPPMJKB_FIELD_NUMBER;
-      hash = (53 * hash) + getKNFDKPPMJKB();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -435,9 +435,9 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        lAGLGAGKCOM_ = emptyIntList();
-        gEALCGCOBII_ = emptyIntList();
-        kNFDKPPMJKB_ = 0;
+        nFHHGLKKEOF_ = 0;
+        jBBLOLDAFBE_ = emptyIntList();
+        dABLIOGDMIH_ = emptyIntList();
         return this;
       }
 
@@ -472,15 +472,15 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          lAGLGAGKCOM_.makeImmutable();
-          result.lAGLGAGKCOM_ = lAGLGAGKCOM_;
+          result.nFHHGLKKEOF_ = nFHHGLKKEOF_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          gEALCGCOBII_.makeImmutable();
-          result.gEALCGCOBII_ = gEALCGCOBII_;
+          jBBLOLDAFBE_.makeImmutable();
+          result.jBBLOLDAFBE_ = jBBLOLDAFBE_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.kNFDKPPMJKB_ = kNFDKPPMJKB_;
+          dABLIOGDMIH_.makeImmutable();
+          result.dABLIOGDMIH_ = dABLIOGDMIH_;
         }
       }
 
@@ -496,30 +496,30 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp other) {
         if (other == emu.grasscutter.net.proto.EnmityCompOuterClass.EnmityComp.getDefaultInstance()) return this;
-        if (!other.lAGLGAGKCOM_.isEmpty()) {
-          if (lAGLGAGKCOM_.isEmpty()) {
-            lAGLGAGKCOM_ = other.lAGLGAGKCOM_;
-            lAGLGAGKCOM_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureLAGLGAGKCOMIsMutable();
-            lAGLGAGKCOM_.addAll(other.lAGLGAGKCOM_);
-          }
-          onChanged();
+        if (other.getNFHHGLKKEOF() != 0) {
+          setNFHHGLKKEOF(other.getNFHHGLKKEOF());
         }
-        if (!other.gEALCGCOBII_.isEmpty()) {
-          if (gEALCGCOBII_.isEmpty()) {
-            gEALCGCOBII_ = other.gEALCGCOBII_;
-            gEALCGCOBII_.makeImmutable();
+        if (!other.jBBLOLDAFBE_.isEmpty()) {
+          if (jBBLOLDAFBE_.isEmpty()) {
+            jBBLOLDAFBE_ = other.jBBLOLDAFBE_;
+            jBBLOLDAFBE_.makeImmutable();
             bitField0_ |= 0x00000002;
           } else {
-            ensureGEALCGCOBIIIsMutable();
-            gEALCGCOBII_.addAll(other.gEALCGCOBII_);
+            ensureJBBLOLDAFBEIsMutable();
+            jBBLOLDAFBE_.addAll(other.jBBLOLDAFBE_);
           }
           onChanged();
         }
-        if (other.getKNFDKPPMJKB() != 0) {
-          setKNFDKPPMJKB(other.getKNFDKPPMJKB());
+        if (!other.dABLIOGDMIH_.isEmpty()) {
+          if (dABLIOGDMIH_.isEmpty()) {
+            dABLIOGDMIH_ = other.dABLIOGDMIH_;
+            dABLIOGDMIH_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureDABLIOGDMIHIsMutable();
+            dABLIOGDMIH_.addAll(other.dABLIOGDMIH_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -546,38 +546,38 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
                 done = true;
                 break;
               case 8: {
-                kNFDKPPMJKB_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                nFHHGLKKEOF_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 int v = input.readUInt32();
-                ensureGEALCGCOBIIIsMutable();
-                gEALCGCOBII_.addInt(v);
+                ensureJBBLOLDAFBEIsMutable();
+                jBBLOLDAFBE_.addInt(v);
                 break;
               } // case 16
               case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureGEALCGCOBIIIsMutable();
+                ensureJBBLOLDAFBEIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  gEALCGCOBII_.addInt(input.readUInt32());
+                  jBBLOLDAFBE_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
               } // case 18
               case 24: {
                 int v = input.readUInt32();
-                ensureLAGLGAGKCOMIsMutable();
-                lAGLGAGKCOM_.addInt(v);
+                ensureDABLIOGDMIHIsMutable();
+                dABLIOGDMIH_.addInt(v);
                 break;
               } // case 24
               case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureLAGLGAGKCOMIsMutable();
+                ensureDABLIOGDMIHIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  lAGLGAGKCOM_.addInt(input.readUInt32());
+                  dABLIOGDMIH_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -599,202 +599,202 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList lAGLGAGKCOM_ = emptyIntList();
-      private void ensureLAGLGAGKCOMIsMutable() {
-        if (!lAGLGAGKCOM_.isModifiable()) {
-          lAGLGAGKCOM_ = makeMutableCopy(lAGLGAGKCOM_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int nFHHGLKKEOF_ ;
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-       * @return A list containing the lAGLGAGKCOM.
+       * <code>uint32 NFHHGLKKEOF = 1;</code>
+       * @return The nFHHGLKKEOF.
        */
-      public java.util.List<java.lang.Integer>
-          getLAGLGAGKCOMList() {
-        lAGLGAGKCOM_.makeImmutable();
-        return lAGLGAGKCOM_;
+      @java.lang.Override
+      public int getNFHHGLKKEOF() {
+        return nFHHGLKKEOF_;
       }
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-       * @return The count of lAGLGAGKCOM.
-       */
-      public int getLAGLGAGKCOMCount() {
-        return lAGLGAGKCOM_.size();
-      }
-      /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-       * @param index The index of the element to return.
-       * @return The lAGLGAGKCOM at the given index.
-       */
-      public int getLAGLGAGKCOM(int index) {
-        return lAGLGAGKCOM_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The lAGLGAGKCOM to set.
+       * <code>uint32 NFHHGLKKEOF = 1;</code>
+       * @param value The nFHHGLKKEOF to set.
        * @return This builder for chaining.
        */
-      public Builder setLAGLGAGKCOM(
-          int index, int value) {
+      public Builder setNFHHGLKKEOF(int value) {
 
-        ensureLAGLGAGKCOMIsMutable();
-        lAGLGAGKCOM_.setInt(index, value);
+        nFHHGLKKEOF_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-       * @param value The lAGLGAGKCOM to add.
+       * <code>uint32 NFHHGLKKEOF = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addLAGLGAGKCOM(int value) {
-
-        ensureLAGLGAGKCOMIsMutable();
-        lAGLGAGKCOM_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-       * @param values The lAGLGAGKCOM to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllLAGLGAGKCOM(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureLAGLGAGKCOMIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, lAGLGAGKCOM_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LAGLGAGKCOM = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLAGLGAGKCOM() {
-        lAGLGAGKCOM_ = emptyIntList();
+      public Builder clearNFHHGLKKEOF() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        nFHHGLKKEOF_ = 0;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList gEALCGCOBII_ = emptyIntList();
-      private void ensureGEALCGCOBIIIsMutable() {
-        if (!gEALCGCOBII_.isModifiable()) {
-          gEALCGCOBII_ = makeMutableCopy(gEALCGCOBII_);
+      private com.google.protobuf.Internal.IntList jBBLOLDAFBE_ = emptyIntList();
+      private void ensureJBBLOLDAFBEIsMutable() {
+        if (!jBBLOLDAFBE_.isModifiable()) {
+          jBBLOLDAFBE_ = makeMutableCopy(jBBLOLDAFBE_);
         }
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
-       * @return A list containing the gEALCGCOBII.
+       * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
+       * @return A list containing the jBBLOLDAFBE.
        */
       public java.util.List<java.lang.Integer>
-          getGEALCGCOBIIList() {
-        gEALCGCOBII_.makeImmutable();
-        return gEALCGCOBII_;
+          getJBBLOLDAFBEList() {
+        jBBLOLDAFBE_.makeImmutable();
+        return jBBLOLDAFBE_;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
-       * @return The count of gEALCGCOBII.
+       * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
+       * @return The count of jBBLOLDAFBE.
        */
-      public int getGEALCGCOBIICount() {
-        return gEALCGCOBII_.size();
+      public int getJBBLOLDAFBECount() {
+        return jBBLOLDAFBE_.size();
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
        * @param index The index of the element to return.
-       * @return The gEALCGCOBII at the given index.
+       * @return The jBBLOLDAFBE at the given index.
        */
-      public int getGEALCGCOBII(int index) {
-        return gEALCGCOBII_.getInt(index);
+      public int getJBBLOLDAFBE(int index) {
+        return jBBLOLDAFBE_.getInt(index);
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
        * @param index The index to set the value at.
-       * @param value The gEALCGCOBII to set.
+       * @param value The jBBLOLDAFBE to set.
        * @return This builder for chaining.
        */
-      public Builder setGEALCGCOBII(
+      public Builder setJBBLOLDAFBE(
           int index, int value) {
 
-        ensureGEALCGCOBIIIsMutable();
-        gEALCGCOBII_.setInt(index, value);
+        ensureJBBLOLDAFBEIsMutable();
+        jBBLOLDAFBE_.setInt(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
-       * @param value The gEALCGCOBII to add.
+       * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
+       * @param value The jBBLOLDAFBE to add.
        * @return This builder for chaining.
        */
-      public Builder addGEALCGCOBII(int value) {
+      public Builder addJBBLOLDAFBE(int value) {
 
-        ensureGEALCGCOBIIIsMutable();
-        gEALCGCOBII_.addInt(value);
+        ensureJBBLOLDAFBEIsMutable();
+        jBBLOLDAFBE_.addInt(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
-       * @param values The gEALCGCOBII to add.
+       * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
+       * @param values The jBBLOLDAFBE to add.
        * @return This builder for chaining.
        */
-      public Builder addAllGEALCGCOBII(
+      public Builder addAllJBBLOLDAFBE(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureGEALCGCOBIIIsMutable();
+        ensureJBBLOLDAFBEIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, gEALCGCOBII_);
+            values, jBBLOLDAFBE_);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 GEALCGCOBII = 2;</code>
+       * <code>repeated uint32 JBBLOLDAFBE = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGEALCGCOBII() {
-        gEALCGCOBII_ = emptyIntList();
+      public Builder clearJBBLOLDAFBE() {
+        jBBLOLDAFBE_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private int kNFDKPPMJKB_ ;
-      /**
-       * <code>uint32 KNFDKPPMJKB = 1;</code>
-       * @return The kNFDKPPMJKB.
-       */
-      @java.lang.Override
-      public int getKNFDKPPMJKB() {
-        return kNFDKPPMJKB_;
+      private com.google.protobuf.Internal.IntList dABLIOGDMIH_ = emptyIntList();
+      private void ensureDABLIOGDMIHIsMutable() {
+        if (!dABLIOGDMIH_.isModifiable()) {
+          dABLIOGDMIH_ = makeMutableCopy(dABLIOGDMIH_);
+        }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>uint32 KNFDKPPMJKB = 1;</code>
-       * @param value The kNFDKPPMJKB to set.
+       * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+       * @return A list containing the dABLIOGDMIH.
+       */
+      public java.util.List<java.lang.Integer>
+          getDABLIOGDMIHList() {
+        dABLIOGDMIH_.makeImmutable();
+        return dABLIOGDMIH_;
+      }
+      /**
+       * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+       * @return The count of dABLIOGDMIH.
+       */
+      public int getDABLIOGDMIHCount() {
+        return dABLIOGDMIH_.size();
+      }
+      /**
+       * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+       * @param index The index of the element to return.
+       * @return The dABLIOGDMIH at the given index.
+       */
+      public int getDABLIOGDMIH(int index) {
+        return dABLIOGDMIH_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The dABLIOGDMIH to set.
        * @return This builder for chaining.
        */
-      public Builder setKNFDKPPMJKB(int value) {
+      public Builder setDABLIOGDMIH(
+          int index, int value) {
 
-        kNFDKPPMJKB_ = value;
+        ensureDABLIOGDMIHIsMutable();
+        dABLIOGDMIH_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KNFDKPPMJKB = 1;</code>
+       * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+       * @param value The dABLIOGDMIH to add.
        * @return This builder for chaining.
        */
-      public Builder clearKNFDKPPMJKB() {
+      public Builder addDABLIOGDMIH(int value) {
+
+        ensureDABLIOGDMIHIsMutable();
+        dABLIOGDMIH_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+       * @param values The dABLIOGDMIH to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllDABLIOGDMIH(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureDABLIOGDMIHIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, dABLIOGDMIH_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 DABLIOGDMIH = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDABLIOGDMIH() {
+        dABLIOGDMIH_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        kNFDKPPMJKB_ = 0;
         onChanged();
         return this;
       }
@@ -864,9 +864,9 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020EnmityComp.proto\"K\n\nEnmityComp\022\023\n\013LAGL" +
-      "GAGKCOM\030\003 \003(\r\022\023\n\013GEALCGCOBII\030\002 \003(\r\022\023\n\013KN" +
-      "FDKPPMJKB\030\001 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "\n\020EnmityComp.proto\"K\n\nEnmityComp\022\023\n\013NFHH" +
+      "GLKKEOF\030\001 \001(\r\022\023\n\013JBBLOLDAFBE\030\002 \003(\r\022\023\n\013DA" +
+      "BLIOGDMIH\030\003 \003(\rB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -878,7 +878,7 @@ public final class EnmityCompOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_EnmityComp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EnmityComp_descriptor,
-        new java.lang.String[] { "LAGLGAGKCOM", "GEALCGCOBII", "KNFDKPPMJKB", });
+        new java.lang.String[] { "NFHHGLKKEOF", "JBBLOLDAFBE", "DABLIOGDMIH", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

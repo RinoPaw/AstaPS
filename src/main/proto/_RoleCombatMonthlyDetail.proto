@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatFinishedLevelInfo.proto";
+import "RoleCombatMonthlyAvatarInfo.proto";
+import "_RoleCombatMonthlyBrief.proto";
+
+message _RoleCombatMonthlyDetail {
+  repeated uint32 star_round_id_list = 3;
+  _RoleCombatMonthlyBrief monthly_brief = 4;
+  uint32 coin_num = 5;
+  repeated RoleCombatFinishedLevelInfo finished_level_list = 6;
+  uint32 audience_support_count = 8;
+  repeated RoleCombatMonthlyAvatarInfo avatar_info_list = 9;
+  uint32 total_cost_time = 10;
+  uint32 support_avatar_rent_count = 12;
+  repeated uint32 tarot_card_id_list = 15;
+}

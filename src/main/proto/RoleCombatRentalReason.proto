@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum RoleCombatRentalReason {
+  RoleCombatRentalReason_RENT_SUCC = 0;
+  RoleCombatRentalReason_RENT_LIMIT = 1;
+  RoleCombatRentalReason_RENT_REPEATED = 2;
+}

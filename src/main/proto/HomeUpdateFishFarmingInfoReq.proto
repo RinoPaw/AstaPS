@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeFishFarmingInfo.proto";
+
+// CmdId: 5038
+message HomeUpdateFishFarmingInfoReq {
+  HomeFishFarmingInfo fish_farming_info = 14;
+}

@@ -31,12 +31,16 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 23408
+   * </pre>
+   *
    * Protobuf type {@code SaveReliquarySetSchemeRsp}
    */
   public static final class SaveReliquarySetSchemeRsp extends
@@ -78,10 +82,10 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
               emu.grasscutter.net.proto.SaveReliquarySetSchemeRspOuterClass.SaveReliquarySetSchemeRsp.class, emu.grasscutter.net.proto.SaveReliquarySetSchemeRspOuterClass.SaveReliquarySetSchemeRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
+        output.writeInt32(9, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
+          .computeInt32Size(9, retcode_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23408
+     * </pre>
+     *
      * Protobuf type {@code SaveReliquarySetSchemeRsp}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 72: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 9;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 9;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -482,7 +490,7 @@ public final class SaveReliquarySetSchemeRspOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037SaveReliquarySetSchemeRsp.proto\",\n\031Sav" +
-      "eReliquarySetSchemeRsp\022\017\n\007retcode\030\003 \001(\005B" +
+      "eReliquarySetSchemeRsp\022\017\n\007retcode\030\t \001(\005B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

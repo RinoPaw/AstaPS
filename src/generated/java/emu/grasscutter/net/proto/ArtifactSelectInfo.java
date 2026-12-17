@@ -31,21 +31,21 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
-     * @return A list containing the oHBPLEJNHBF.
+     * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
+     * @return A list containing the gHKMDMBHOCH.
      */
-    java.util.List<java.lang.Integer> getOHBPLEJNHBFList();
+    java.util.List<java.lang.Integer> getGHKMDMBHOCHList();
     /**
-     * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
-     * @return The count of oHBPLEJNHBF.
+     * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
+     * @return The count of gHKMDMBHOCH.
      */
-    int getOHBPLEJNHBFCount();
+    int getGHKMDMBHOCHCount();
     /**
-     * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
+     * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
      * @param index The index of the element to return.
-     * @return The oHBPLEJNHBF at the given index.
+     * @return The gHKMDMBHOCH at the given index.
      */
-    int getOHBPLEJNHBF(int index);
+    int getGHKMDMBHOCH(int index);
   }
   /**
    * Protobuf type {@code _ArtifactSelectInfo}
@@ -69,7 +69,7 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
       super(builder);
     }
     private _ArtifactSelectInfo() {
-      oHBPLEJNHBF_ = emptyIntList();
+      gHKMDMBHOCH_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -90,35 +90,35 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
               emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.class, emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.Builder.class);
     }
 
-    public static final int OHBPLEJNHBF_FIELD_NUMBER = 13;
+    public static final int GHKMDMBHOCH_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oHBPLEJNHBF_ =
+    private com.google.protobuf.Internal.IntList gHKMDMBHOCH_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
-     * @return A list containing the oHBPLEJNHBF.
+     * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
+     * @return A list containing the gHKMDMBHOCH.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getOHBPLEJNHBFList() {
-      return oHBPLEJNHBF_;
+        getGHKMDMBHOCHList() {
+      return gHKMDMBHOCH_;
     }
     /**
-     * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
-     * @return The count of oHBPLEJNHBF.
+     * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
+     * @return The count of gHKMDMBHOCH.
      */
-    public int getOHBPLEJNHBFCount() {
-      return oHBPLEJNHBF_.size();
+    public int getGHKMDMBHOCHCount() {
+      return gHKMDMBHOCH_.size();
     }
     /**
-     * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
+     * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
      * @param index The index of the element to return.
-     * @return The oHBPLEJNHBF at the given index.
+     * @return The gHKMDMBHOCH at the given index.
      */
-    public int getOHBPLEJNHBF(int index) {
-      return oHBPLEJNHBF_.getInt(index);
+    public int getGHKMDMBHOCH(int index) {
+      return gHKMDMBHOCH_.getInt(index);
     }
-    private int oHBPLEJNHBFMemoizedSerializedSize = -1;
+    private int gHKMDMBHOCHMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -135,12 +135,12 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getOHBPLEJNHBFList().size() > 0) {
-        output.writeUInt32NoTag(106);
-        output.writeUInt32NoTag(oHBPLEJNHBFMemoizedSerializedSize);
+      if (getGHKMDMBHOCHList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(gHKMDMBHOCHMemoizedSerializedSize);
       }
-      for (int i = 0; i < oHBPLEJNHBF_.size(); i++) {
-        output.writeUInt32NoTag(oHBPLEJNHBF_.getInt(i));
+      for (int i = 0; i < gHKMDMBHOCH_.size(); i++) {
+        output.writeUInt32NoTag(gHKMDMBHOCH_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -148,17 +148,17 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < oHBPLEJNHBF_.size(); i++) {
+        for (int i = 0; i < gHKMDMBHOCH_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(oHBPLEJNHBF_.getInt(i));
+            .computeUInt32SizeNoTag(gHKMDMBHOCH_.getInt(i));
         }
         size += dataSize;
-        if (!getOHBPLEJNHBFList().isEmpty()) {
+        if (!getGHKMDMBHOCHList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        oHBPLEJNHBFMemoizedSerializedSize = dataSize;
+        gHKMDMBHOCHMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -184,8 +184,8 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
       }
       emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo other = (emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo) obj;
 
-      if (!getOHBPLEJNHBFList()
-          .equals(other.getOHBPLEJNHBFList())) return false;
+      if (!getGHKMDMBHOCHList()
+          .equals(other.getGHKMDMBHOCHList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -197,9 +197,9 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getOHBPLEJNHBFCount() > 0) {
-        hash = (37 * hash) + OHBPLEJNHBF_FIELD_NUMBER;
-        hash = (53 * hash) + getOHBPLEJNHBFList().hashCode();
+      if (getGHKMDMBHOCHCount() > 0) {
+        hash = (37 * hash) + GHKMDMBHOCH_FIELD_NUMBER;
+        hash = (53 * hash) + getGHKMDMBHOCHList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -332,7 +332,7 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        oHBPLEJNHBF_ = emptyIntList();
+        gHKMDMBHOCH_ = emptyIntList();
         return this;
       }
 
@@ -367,8 +367,8 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
       private void buildPartial0(emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          oHBPLEJNHBF_.makeImmutable();
-          result.oHBPLEJNHBF_ = oHBPLEJNHBF_;
+          gHKMDMBHOCH_.makeImmutable();
+          result.gHKMDMBHOCH_ = gHKMDMBHOCH_;
         }
       }
 
@@ -384,14 +384,14 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo other) {
         if (other == emu.grasscutter.net.proto.ArtifactSelectInfo._ArtifactSelectInfo.getDefaultInstance()) return this;
-        if (!other.oHBPLEJNHBF_.isEmpty()) {
-          if (oHBPLEJNHBF_.isEmpty()) {
-            oHBPLEJNHBF_ = other.oHBPLEJNHBF_;
-            oHBPLEJNHBF_.makeImmutable();
+        if (!other.gHKMDMBHOCH_.isEmpty()) {
+          if (gHKMDMBHOCH_.isEmpty()) {
+            gHKMDMBHOCH_ = other.gHKMDMBHOCH_;
+            gHKMDMBHOCH_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureOHBPLEJNHBFIsMutable();
-            oHBPLEJNHBF_.addAll(other.oHBPLEJNHBF_);
+            ensureGHKMDMBHOCHIsMutable();
+            gHKMDMBHOCH_.addAll(other.gHKMDMBHOCH_);
           }
           onChanged();
         }
@@ -419,22 +419,22 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 16: {
                 int v = input.readUInt32();
-                ensureOHBPLEJNHBFIsMutable();
-                oHBPLEJNHBF_.addInt(v);
+                ensureGHKMDMBHOCHIsMutable();
+                gHKMDMBHOCH_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureOHBPLEJNHBFIsMutable();
+                ensureGHKMDMBHOCHIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  oHBPLEJNHBF_.addInt(input.readUInt32());
+                  gHKMDMBHOCH_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -452,85 +452,85 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList oHBPLEJNHBF_ = emptyIntList();
-      private void ensureOHBPLEJNHBFIsMutable() {
-        if (!oHBPLEJNHBF_.isModifiable()) {
-          oHBPLEJNHBF_ = makeMutableCopy(oHBPLEJNHBF_);
+      private com.google.protobuf.Internal.IntList gHKMDMBHOCH_ = emptyIntList();
+      private void ensureGHKMDMBHOCHIsMutable() {
+        if (!gHKMDMBHOCH_.isModifiable()) {
+          gHKMDMBHOCH_ = makeMutableCopy(gHKMDMBHOCH_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
-       * @return A list containing the oHBPLEJNHBF.
+       * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
+       * @return A list containing the gHKMDMBHOCH.
        */
       public java.util.List<java.lang.Integer>
-          getOHBPLEJNHBFList() {
-        oHBPLEJNHBF_.makeImmutable();
-        return oHBPLEJNHBF_;
+          getGHKMDMBHOCHList() {
+        gHKMDMBHOCH_.makeImmutable();
+        return gHKMDMBHOCH_;
       }
       /**
-       * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
-       * @return The count of oHBPLEJNHBF.
+       * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
+       * @return The count of gHKMDMBHOCH.
        */
-      public int getOHBPLEJNHBFCount() {
-        return oHBPLEJNHBF_.size();
+      public int getGHKMDMBHOCHCount() {
+        return gHKMDMBHOCH_.size();
       }
       /**
-       * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
+       * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
        * @param index The index of the element to return.
-       * @return The oHBPLEJNHBF at the given index.
+       * @return The gHKMDMBHOCH at the given index.
        */
-      public int getOHBPLEJNHBF(int index) {
-        return oHBPLEJNHBF_.getInt(index);
+      public int getGHKMDMBHOCH(int index) {
+        return gHKMDMBHOCH_.getInt(index);
       }
       /**
-       * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
+       * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
        * @param index The index to set the value at.
-       * @param value The oHBPLEJNHBF to set.
+       * @param value The gHKMDMBHOCH to set.
        * @return This builder for chaining.
        */
-      public Builder setOHBPLEJNHBF(
+      public Builder setGHKMDMBHOCH(
           int index, int value) {
 
-        ensureOHBPLEJNHBFIsMutable();
-        oHBPLEJNHBF_.setInt(index, value);
+        ensureGHKMDMBHOCHIsMutable();
+        gHKMDMBHOCH_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
-       * @param value The oHBPLEJNHBF to add.
+       * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
+       * @param value The gHKMDMBHOCH to add.
        * @return This builder for chaining.
        */
-      public Builder addOHBPLEJNHBF(int value) {
+      public Builder addGHKMDMBHOCH(int value) {
 
-        ensureOHBPLEJNHBFIsMutable();
-        oHBPLEJNHBF_.addInt(value);
+        ensureGHKMDMBHOCHIsMutable();
+        gHKMDMBHOCH_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
-       * @param values The oHBPLEJNHBF to add.
+       * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
+       * @param values The gHKMDMBHOCH to add.
        * @return This builder for chaining.
        */
-      public Builder addAllOHBPLEJNHBF(
+      public Builder addAllGHKMDMBHOCH(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureOHBPLEJNHBFIsMutable();
+        ensureGHKMDMBHOCHIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, oHBPLEJNHBF_);
+            values, gHKMDMBHOCH_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 OHBPLEJNHBF = 13;</code>
+       * <code>repeated uint32 GHKMDMBHOCH = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOHBPLEJNHBF() {
-        oHBPLEJNHBF_ = emptyIntList();
+      public Builder clearGHKMDMBHOCH() {
+        gHKMDMBHOCH_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -602,7 +602,7 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
   static {
     java.lang.String[] descriptorData = {
       "\n\031_ArtifactSelectInfo.proto\"*\n\023_Artifact" +
-      "SelectInfo\022\023\n\013OHBPLEJNHBF\030\r \003(\rB\033\n\031emu.g" +
+      "SelectInfo\022\023\n\013GHKMDMBHOCH\030\002 \003(\rB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -614,7 +614,7 @@ public final class ArtifactSelectInfo extends com.google.protobuf.GeneratedFile 
     internal_static__ArtifactSelectInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ArtifactSelectInfo_descriptor,
-        new java.lang.String[] { "OHBPLEJNHBF", });
+        new java.lang.String[] { "GHKMDMBHOCH", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

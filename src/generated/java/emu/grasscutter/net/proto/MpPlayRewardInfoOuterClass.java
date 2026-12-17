@@ -31,21 +31,10 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 qualify_uid_list = 3;</code>
-     * @return A list containing the qualifyUidList.
+     * <code>uint32 resin = 1;</code>
+     * @return The resin.
      */
-    java.util.List<java.lang.Integer> getQualifyUidListList();
-    /**
-     * <code>repeated uint32 qualify_uid_list = 3;</code>
-     * @return The count of qualifyUidList.
-     */
-    int getQualifyUidListCount();
-    /**
-     * <code>repeated uint32 qualify_uid_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The qualifyUidList at the given index.
-     */
-    int getQualifyUidList(int index);
+    int getResin();
 
     /**
      * <code>repeated uint32 remain_uid_list = 2;</code>
@@ -65,10 +54,21 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
     int getRemainUidList(int index);
 
     /**
-     * <code>uint32 resin = 1;</code>
-     * @return The resin.
+     * <code>repeated uint32 qualify_uid_list = 3;</code>
+     * @return A list containing the qualifyUidList.
      */
-    int getResin();
+    java.util.List<java.lang.Integer> getQualifyUidListList();
+    /**
+     * <code>repeated uint32 qualify_uid_list = 3;</code>
+     * @return The count of qualifyUidList.
+     */
+    int getQualifyUidListCount();
+    /**
+     * <code>repeated uint32 qualify_uid_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The qualifyUidList at the given index.
+     */
+    int getQualifyUidList(int index);
   }
   /**
    * Protobuf type {@code MpPlayRewardInfo}
@@ -92,8 +92,8 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private MpPlayRewardInfo() {
-      qualifyUidList_ = emptyIntList();
       remainUidList_ = emptyIntList();
+      qualifyUidList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,35 +114,16 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.MpPlayRewardInfoOuterClass.MpPlayRewardInfo.class, emu.grasscutter.net.proto.MpPlayRewardInfoOuterClass.MpPlayRewardInfo.Builder.class);
     }
 
-    public static final int QUALIFY_UID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList qualifyUidList_ =
-        emptyIntList();
+    public static final int RESIN_FIELD_NUMBER = 1;
+    private int resin_ = 0;
     /**
-     * <code>repeated uint32 qualify_uid_list = 3;</code>
-     * @return A list containing the qualifyUidList.
+     * <code>uint32 resin = 1;</code>
+     * @return The resin.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getQualifyUidListList() {
-      return qualifyUidList_;
+    public int getResin() {
+      return resin_;
     }
-    /**
-     * <code>repeated uint32 qualify_uid_list = 3;</code>
-     * @return The count of qualifyUidList.
-     */
-    public int getQualifyUidListCount() {
-      return qualifyUidList_.size();
-    }
-    /**
-     * <code>repeated uint32 qualify_uid_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The qualifyUidList at the given index.
-     */
-    public int getQualifyUidList(int index) {
-      return qualifyUidList_.getInt(index);
-    }
-    private int qualifyUidListMemoizedSerializedSize = -1;
 
     public static final int REMAIN_UID_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
@@ -174,16 +155,35 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
     }
     private int remainUidListMemoizedSerializedSize = -1;
 
-    public static final int RESIN_FIELD_NUMBER = 1;
-    private int resin_ = 0;
+    public static final int QUALIFY_UID_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList qualifyUidList_ =
+        emptyIntList();
     /**
-     * <code>uint32 resin = 1;</code>
-     * @return The resin.
+     * <code>repeated uint32 qualify_uid_list = 3;</code>
+     * @return A list containing the qualifyUidList.
      */
     @java.lang.Override
-    public int getResin() {
-      return resin_;
+    public java.util.List<java.lang.Integer>
+        getQualifyUidListList() {
+      return qualifyUidList_;
     }
+    /**
+     * <code>repeated uint32 qualify_uid_list = 3;</code>
+     * @return The count of qualifyUidList.
+     */
+    public int getQualifyUidListCount() {
+      return qualifyUidList_.size();
+    }
+    /**
+     * <code>repeated uint32 qualify_uid_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The qualifyUidList at the given index.
+     */
+    public int getQualifyUidList(int index) {
+      return qualifyUidList_.getInt(index);
+    }
+    private int qualifyUidListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -277,12 +277,12 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.MpPlayRewardInfoOuterClass.MpPlayRewardInfo other = (emu.grasscutter.net.proto.MpPlayRewardInfoOuterClass.MpPlayRewardInfo) obj;
 
-      if (!getQualifyUidListList()
-          .equals(other.getQualifyUidListList())) return false;
-      if (!getRemainUidListList()
-          .equals(other.getRemainUidListList())) return false;
       if (getResin()
           != other.getResin()) return false;
+      if (!getRemainUidListList()
+          .equals(other.getRemainUidListList())) return false;
+      if (!getQualifyUidListList()
+          .equals(other.getQualifyUidListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -294,16 +294,16 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getQualifyUidListCount() > 0) {
-        hash = (37 * hash) + QUALIFY_UID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getQualifyUidListList().hashCode();
-      }
+      hash = (37 * hash) + RESIN_FIELD_NUMBER;
+      hash = (53 * hash) + getResin();
       if (getRemainUidListCount() > 0) {
         hash = (37 * hash) + REMAIN_UID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getRemainUidListList().hashCode();
       }
-      hash = (37 * hash) + RESIN_FIELD_NUMBER;
-      hash = (53 * hash) + getResin();
+      if (getQualifyUidListCount() > 0) {
+        hash = (37 * hash) + QUALIFY_UID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getQualifyUidListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -435,9 +435,9 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        qualifyUidList_ = emptyIntList();
-        remainUidList_ = emptyIntList();
         resin_ = 0;
+        remainUidList_ = emptyIntList();
+        qualifyUidList_ = emptyIntList();
         return this;
       }
 
@@ -472,15 +472,15 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.MpPlayRewardInfoOuterClass.MpPlayRewardInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          qualifyUidList_.makeImmutable();
-          result.qualifyUidList_ = qualifyUidList_;
+          result.resin_ = resin_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           remainUidList_.makeImmutable();
           result.remainUidList_ = remainUidList_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.resin_ = resin_;
+          qualifyUidList_.makeImmutable();
+          result.qualifyUidList_ = qualifyUidList_;
         }
       }
 
@@ -496,16 +496,8 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MpPlayRewardInfoOuterClass.MpPlayRewardInfo other) {
         if (other == emu.grasscutter.net.proto.MpPlayRewardInfoOuterClass.MpPlayRewardInfo.getDefaultInstance()) return this;
-        if (!other.qualifyUidList_.isEmpty()) {
-          if (qualifyUidList_.isEmpty()) {
-            qualifyUidList_ = other.qualifyUidList_;
-            qualifyUidList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureQualifyUidListIsMutable();
-            qualifyUidList_.addAll(other.qualifyUidList_);
-          }
-          onChanged();
+        if (other.getResin() != 0) {
+          setResin(other.getResin());
         }
         if (!other.remainUidList_.isEmpty()) {
           if (remainUidList_.isEmpty()) {
@@ -518,8 +510,16 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
           }
           onChanged();
         }
-        if (other.getResin() != 0) {
-          setResin(other.getResin());
+        if (!other.qualifyUidList_.isEmpty()) {
+          if (qualifyUidList_.isEmpty()) {
+            qualifyUidList_ = other.qualifyUidList_;
+            qualifyUidList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureQualifyUidListIsMutable();
+            qualifyUidList_.addAll(other.qualifyUidList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -547,7 +547,7 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 resin_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -599,86 +599,34 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList qualifyUidList_ = emptyIntList();
-      private void ensureQualifyUidListIsMutable() {
-        if (!qualifyUidList_.isModifiable()) {
-          qualifyUidList_ = makeMutableCopy(qualifyUidList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int resin_ ;
       /**
-       * <code>repeated uint32 qualify_uid_list = 3;</code>
-       * @return A list containing the qualifyUidList.
+       * <code>uint32 resin = 1;</code>
+       * @return The resin.
        */
-      public java.util.List<java.lang.Integer>
-          getQualifyUidListList() {
-        qualifyUidList_.makeImmutable();
-        return qualifyUidList_;
+      @java.lang.Override
+      public int getResin() {
+        return resin_;
       }
       /**
-       * <code>repeated uint32 qualify_uid_list = 3;</code>
-       * @return The count of qualifyUidList.
-       */
-      public int getQualifyUidListCount() {
-        return qualifyUidList_.size();
-      }
-      /**
-       * <code>repeated uint32 qualify_uid_list = 3;</code>
-       * @param index The index of the element to return.
-       * @return The qualifyUidList at the given index.
-       */
-      public int getQualifyUidList(int index) {
-        return qualifyUidList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 qualify_uid_list = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The qualifyUidList to set.
+       * <code>uint32 resin = 1;</code>
+       * @param value The resin to set.
        * @return This builder for chaining.
        */
-      public Builder setQualifyUidList(
-          int index, int value) {
+      public Builder setResin(int value) {
 
-        ensureQualifyUidListIsMutable();
-        qualifyUidList_.setInt(index, value);
+        resin_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 qualify_uid_list = 3;</code>
-       * @param value The qualifyUidList to add.
+       * <code>uint32 resin = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addQualifyUidList(int value) {
-
-        ensureQualifyUidListIsMutable();
-        qualifyUidList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 qualify_uid_list = 3;</code>
-       * @param values The qualifyUidList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllQualifyUidList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureQualifyUidListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, qualifyUidList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 qualify_uid_list = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearQualifyUidList() {
-        qualifyUidList_ = emptyIntList();
+      public Builder clearResin() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        resin_ = 0;
         onChanged();
         return this;
       }
@@ -767,34 +715,86 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private int resin_ ;
-      /**
-       * <code>uint32 resin = 1;</code>
-       * @return The resin.
-       */
-      @java.lang.Override
-      public int getResin() {
-        return resin_;
+      private com.google.protobuf.Internal.IntList qualifyUidList_ = emptyIntList();
+      private void ensureQualifyUidListIsMutable() {
+        if (!qualifyUidList_.isModifiable()) {
+          qualifyUidList_ = makeMutableCopy(qualifyUidList_);
+        }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>uint32 resin = 1;</code>
-       * @param value The resin to set.
+       * <code>repeated uint32 qualify_uid_list = 3;</code>
+       * @return A list containing the qualifyUidList.
+       */
+      public java.util.List<java.lang.Integer>
+          getQualifyUidListList() {
+        qualifyUidList_.makeImmutable();
+        return qualifyUidList_;
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 3;</code>
+       * @return The count of qualifyUidList.
+       */
+      public int getQualifyUidListCount() {
+        return qualifyUidList_.size();
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The qualifyUidList at the given index.
+       */
+      public int getQualifyUidList(int index) {
+        return qualifyUidList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The qualifyUidList to set.
        * @return This builder for chaining.
        */
-      public Builder setResin(int value) {
+      public Builder setQualifyUidList(
+          int index, int value) {
 
-        resin_ = value;
+        ensureQualifyUidListIsMutable();
+        qualifyUidList_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 resin = 1;</code>
+       * <code>repeated uint32 qualify_uid_list = 3;</code>
+       * @param value The qualifyUidList to add.
        * @return This builder for chaining.
        */
-      public Builder clearResin() {
+      public Builder addQualifyUidList(int value) {
+
+        ensureQualifyUidListIsMutable();
+        qualifyUidList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 3;</code>
+       * @param values The qualifyUidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllQualifyUidList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureQualifyUidListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, qualifyUidList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQualifyUidList() {
+        qualifyUidList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        resin_ = 0;
         onChanged();
         return this;
       }
@@ -865,8 +865,8 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026MpPlayRewardInfo.proto\"T\n\020MpPlayReward" +
-      "Info\022\030\n\020qualify_uid_list\030\003 \003(\r\022\027\n\017remain" +
-      "_uid_list\030\002 \003(\r\022\r\n\005resin\030\001 \001(\rB\033\n\031emu.gr" +
+      "Info\022\r\n\005resin\030\001 \001(\r\022\027\n\017remain_uid_list\030\002" +
+      " \003(\r\022\030\n\020qualify_uid_list\030\003 \003(\rB\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -878,7 +878,7 @@ public final class MpPlayRewardInfoOuterClass extends com.google.protobuf.Genera
     internal_static_MpPlayRewardInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MpPlayRewardInfo_descriptor,
-        new java.lang.String[] { "QualifyUidList", "RemainUidList", "Resin", });
+        new java.lang.String[] { "Resin", "RemainUidList", "QualifyUidList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

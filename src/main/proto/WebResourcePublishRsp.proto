@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FJKALFLAENB.proto";
+
+message WebResourcePublishRsp {
+  message t62296 {
+    int32 code = 1;
+    string message = 2;
+    string request_id = 3;
+    FJKALFLAENB data = 4;
+    bytes JHCIDMDGNJM = 5;
+    string text_map_key = 6;
+  }
+  message t82085 {
+    int32 code = 1;
+    string message = 2;
+    string request_id = 3;
+    FJKALFLAENB data = 4;
+    bytes JHCIDMDGNJM = 5;
+    string text_map_key = 6;
+  }
+  int32 code = 1;
+  string message = 2;
+  string request_id = 3;
+  FJKALFLAENB data = 4;
+  bytes JHCIDMDGNJM = 5;
+  string text_map_key = 6;
+}

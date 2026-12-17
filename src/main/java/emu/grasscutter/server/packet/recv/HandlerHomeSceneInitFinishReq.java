@@ -37,7 +37,7 @@ public class HandlerHomeSceneInitFinishReq extends PacketHandler {
                 });
         session.send(new PacketHomeMarkPointNotify(session.getPlayer()));
 
-        // The recovered 7.2 protocol has this request but no named response. Never emit opcode 0.
+        // The 7.3 client requests a home snapshot. No matching response ID has been verified.
         if (PacketOpcodes.HomeSceneInitFinishRsp > 0) {
             session.send(new PacketHomeSceneInitFinishRsp());
         }

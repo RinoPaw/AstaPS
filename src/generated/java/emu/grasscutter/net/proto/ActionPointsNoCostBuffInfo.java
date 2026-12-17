@@ -31,15 +31,15 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.NGGGDAFGJDL NKCFBBKIHHC = 20000;</code>
-     * @return The enum numeric value on the wire for nKCFBBKIHHC.
+     * <code>.ThemeParkSimAction DCNPKDNJCHB = 1;</code>
+     * @return The enum numeric value on the wire for dCNPKDNJCHB.
      */
-    int getNKCFBBKIHHCValue();
+    int getDCNPKDNJCHBValue();
     /**
-     * <code>.NGGGDAFGJDL NKCFBBKIHHC = 20000;</code>
-     * @return The nKCFBBKIHHC.
+     * <code>.ThemeParkSimAction DCNPKDNJCHB = 1;</code>
+     * @return The dCNPKDNJCHB.
      */
-    emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL getNKCFBBKIHHC();
+    emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction getDCNPKDNJCHB();
   }
   /**
    * Protobuf type {@code _ActionPointsNoCostBuffInfo}
@@ -63,7 +63,7 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
       super(builder);
     }
     private _ActionPointsNoCostBuffInfo() {
-      nKCFBBKIHHC_ = 0;
+      dCNPKDNJCHB_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -84,22 +84,22 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.class, emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.Builder.class);
     }
 
-    public static final int NKCFBBKIHHC_FIELD_NUMBER = 20000;
-    private int nKCFBBKIHHC_ = 0;
+    public static final int DCNPKDNJCHB_FIELD_NUMBER = 1;
+    private int dCNPKDNJCHB_ = 0;
     /**
-     * <code>.NGGGDAFGJDL NKCFBBKIHHC = 20000;</code>
-     * @return The enum numeric value on the wire for nKCFBBKIHHC.
+     * <code>.ThemeParkSimAction DCNPKDNJCHB = 1;</code>
+     * @return The enum numeric value on the wire for dCNPKDNJCHB.
      */
-    @java.lang.Override public int getNKCFBBKIHHCValue() {
-      return nKCFBBKIHHC_;
+    @java.lang.Override public int getDCNPKDNJCHBValue() {
+      return dCNPKDNJCHB_;
     }
     /**
-     * <code>.NGGGDAFGJDL NKCFBBKIHHC = 20000;</code>
-     * @return The nKCFBBKIHHC.
+     * <code>.ThemeParkSimAction DCNPKDNJCHB = 1;</code>
+     * @return The dCNPKDNJCHB.
      */
-    @java.lang.Override public emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL getNKCFBBKIHHC() {
-      emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL result = emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL.forNumber(nKCFBBKIHHC_);
-      return result == null ? emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL.UNRECOGNIZED : result;
+    @java.lang.Override public emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction getDCNPKDNJCHB() {
+      emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction result = emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction.forNumber(dCNPKDNJCHB_);
+      return result == null ? emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -116,16 +116,16 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (nKCFBBKIHHC_ != emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL.NGGGDAFGJDL_THEME_PARK_SIM_ACTION_NONE.getNumber()) {
-        output.writeEnum(20000, nKCFBBKIHHC_);
+      if (dCNPKDNJCHB_ != emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction.ThemeParkSimAction_THEME_PARK_SIM_ACTION_NONE.getNumber()) {
+        output.writeEnum(1, dCNPKDNJCHB_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (nKCFBBKIHHC_ != emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL.NGGGDAFGJDL_THEME_PARK_SIM_ACTION_NONE.getNumber()) {
+      if (dCNPKDNJCHB_ != emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction.ThemeParkSimAction_THEME_PARK_SIM_ACTION_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(20000, nKCFBBKIHHC_);
+          .computeEnumSize(1, dCNPKDNJCHB_);
       }
       return size;
     }
@@ -151,7 +151,7 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo other = (emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo) obj;
 
-      if (nKCFBBKIHHC_ != other.nKCFBBKIHHC_) return false;
+      if (dCNPKDNJCHB_ != other.dCNPKDNJCHB_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -163,8 +163,8 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NKCFBBKIHHC_FIELD_NUMBER;
-      hash = (53 * hash) + nKCFBBKIHHC_;
+      hash = (37 * hash) + DCNPKDNJCHB_FIELD_NUMBER;
+      hash = (53 * hash) + dCNPKDNJCHB_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -296,7 +296,7 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nKCFBBKIHHC_ = 0;
+        dCNPKDNJCHB_ = 0;
         return this;
       }
 
@@ -331,7 +331,7 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nKCFBBKIHHC_ = nKCFBBKIHHC_;
+          result.dCNPKDNJCHB_ = dCNPKDNJCHB_;
         }
       }
 
@@ -347,8 +347,8 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo other) {
         if (other == emu.grasscutter.net.proto.ActionPointsNoCostBuffInfo._ActionPointsNoCostBuffInfo.getDefaultInstance()) return this;
-        if (other.nKCFBBKIHHC_ != 0) {
-          setNKCFBBKIHHCValue(other.getNKCFBBKIHHCValue());
+        if (other.dCNPKDNJCHB_ != 0) {
+          setDCNPKDNJCHBValue(other.getDCNPKDNJCHBValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -374,11 +374,11 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                nKCFBBKIHHC_ = input.readEnum();
+              case 8: {
+                dCNPKDNJCHB_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -396,54 +396,54 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private int nKCFBBKIHHC_ = 0;
+      private int dCNPKDNJCHB_ = 0;
       /**
-       * <code>.NGGGDAFGJDL NKCFBBKIHHC = 20000;</code>
-       * @return The enum numeric value on the wire for nKCFBBKIHHC.
+       * <code>.ThemeParkSimAction DCNPKDNJCHB = 1;</code>
+       * @return The enum numeric value on the wire for dCNPKDNJCHB.
        */
-      @java.lang.Override public int getNKCFBBKIHHCValue() {
-        return nKCFBBKIHHC_;
+      @java.lang.Override public int getDCNPKDNJCHBValue() {
+        return dCNPKDNJCHB_;
       }
       /**
-       * <code>.NGGGDAFGJDL NKCFBBKIHHC = 20000;</code>
-       * @param value The enum numeric value on the wire for nKCFBBKIHHC to set.
+       * <code>.ThemeParkSimAction DCNPKDNJCHB = 1;</code>
+       * @param value The enum numeric value on the wire for dCNPKDNJCHB to set.
        * @return This builder for chaining.
        */
-      public Builder setNKCFBBKIHHCValue(int value) {
-        nKCFBBKIHHC_ = value;
+      public Builder setDCNPKDNJCHBValue(int value) {
+        dCNPKDNJCHB_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.NGGGDAFGJDL NKCFBBKIHHC = 20000;</code>
-       * @return The nKCFBBKIHHC.
+       * <code>.ThemeParkSimAction DCNPKDNJCHB = 1;</code>
+       * @return The dCNPKDNJCHB.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL getNKCFBBKIHHC() {
-        emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL result = emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL.forNumber(nKCFBBKIHHC_);
-        return result == null ? emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL.UNRECOGNIZED : result;
+      public emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction getDCNPKDNJCHB() {
+        emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction result = emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction.forNumber(dCNPKDNJCHB_);
+        return result == null ? emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction.UNRECOGNIZED : result;
       }
       /**
-       * <code>.NGGGDAFGJDL NKCFBBKIHHC = 20000;</code>
-       * @param value The nKCFBBKIHHC to set.
+       * <code>.ThemeParkSimAction DCNPKDNJCHB = 1;</code>
+       * @param value The dCNPKDNJCHB to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setNKCFBBKIHHC(emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.NGGGDAFGJDL value) {
+      public Builder setDCNPKDNJCHB(emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.ThemeParkSimAction value) {
         java.util.Objects.requireNonNull(value);
         bitField0_ |= 0x00000001;
-        nKCFBBKIHHC_ = value.getNumber();
+        dCNPKDNJCHB_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.NGGGDAFGJDL NKCFBBKIHHC = 20000;</code>
+       * <code>.ThemeParkSimAction DCNPKDNJCHB = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNKCFBBKIHHC() {
+      public Builder clearDCNPKDNJCHB() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        nKCFBBKIHHC_ = 0;
+        dCNPKDNJCHB_ = 0;
         onChanged();
         return this;
       }
@@ -513,24 +513,25 @@ public final class ActionPointsNoCostBuffInfo extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_ActionPointsNoCostBuffInfo.proto\032\021NGG" +
-      "GDAFGJDL.proto\"B\n\033_ActionPointsNoCostBuf" +
-      "fInfo\022#\n\013NKCFBBKIHHC\030\240\234\001 \001(\0162\014.NGGGDAFGJ" +
-      "DLB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n!_ActionPointsNoCostBuffInfo.proto\032\030The" +
+      "meParkSimAction.proto\"G\n\033_ActionPointsNo" +
+      "CostBuffInfo\022(\n\013DCNPKDNJCHB\030\001 \001(\0162\023.Them" +
+      "eParkSimActionB\033\n\031emu.grasscutter.net.pr" +
+      "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.getDescriptor(),
         });
     internal_static__ActionPointsNoCostBuffInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__ActionPointsNoCostBuffInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ActionPointsNoCostBuffInfo_descriptor,
-        new java.lang.String[] { "NKCFBBKIHHC", });
+        new java.lang.String[] { "DCNPKDNJCHB", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.NGGGDAFGJDLOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.ThemeParkSimActionOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

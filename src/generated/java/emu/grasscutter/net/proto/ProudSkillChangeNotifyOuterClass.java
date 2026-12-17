@@ -31,21 +31,27 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 proud_skill_list = 9;</code>
+     * <code>repeated uint32 proud_skill_list = 3;</code>
      * @return A list containing the proudSkillList.
      */
     java.util.List<java.lang.Integer> getProudSkillListList();
     /**
-     * <code>repeated uint32 proud_skill_list = 9;</code>
+     * <code>repeated uint32 proud_skill_list = 3;</code>
      * @return The count of proudSkillList.
      */
     int getProudSkillListCount();
     /**
-     * <code>repeated uint32 proud_skill_list = 9;</code>
+     * <code>repeated uint32 proud_skill_list = 3;</code>
      * @param index The index of the element to return.
      * @return The proudSkillList at the given index.
      */
     int getProudSkillList(int index);
+
+    /**
+     * <code>uint64 avatar_guid = 5;</code>
+     * @return The avatarGuid.
+     */
+    long getAvatarGuid();
 
     /**
      * <code>uint32 skill_depot_id = 14;</code>
@@ -54,18 +60,16 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
     int getSkillDepotId();
 
     /**
-     * <code>uint32 entity_id = 2;</code>
+     * <code>uint32 entity_id = 15;</code>
      * @return The entityId.
      */
     int getEntityId();
-
-    /**
-     * <code>uint64 avatar_guid = 5;</code>
-     * @return The avatarGuid.
-     */
-    long getAvatarGuid();
   }
   /**
+   * <pre>
+   * CmdId: 20578
+   * </pre>
+   *
    * Protobuf type {@code ProudSkillChangeNotify}
    */
   public static final class ProudSkillChangeNotify extends
@@ -108,12 +112,12 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.ProudSkillChangeNotifyOuterClass.ProudSkillChangeNotify.class, emu.grasscutter.net.proto.ProudSkillChangeNotifyOuterClass.ProudSkillChangeNotify.Builder.class);
     }
 
-    public static final int PROUD_SKILL_LIST_FIELD_NUMBER = 9;
+    public static final int PROUD_SKILL_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList proudSkillList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 proud_skill_list = 9;</code>
+     * <code>repeated uint32 proud_skill_list = 3;</code>
      * @return A list containing the proudSkillList.
      */
     @java.lang.Override
@@ -122,14 +126,14 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
       return proudSkillList_;
     }
     /**
-     * <code>repeated uint32 proud_skill_list = 9;</code>
+     * <code>repeated uint32 proud_skill_list = 3;</code>
      * @return The count of proudSkillList.
      */
     public int getProudSkillListCount() {
       return proudSkillList_.size();
     }
     /**
-     * <code>repeated uint32 proud_skill_list = 9;</code>
+     * <code>repeated uint32 proud_skill_list = 3;</code>
      * @param index The index of the element to return.
      * @return The proudSkillList at the given index.
      */
@@ -137,6 +141,17 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
       return proudSkillList_.getInt(index);
     }
     private int proudSkillListMemoizedSerializedSize = -1;
+
+    public static final int AVATAR_GUID_FIELD_NUMBER = 5;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 5;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
+    }
 
     public static final int SKILL_DEPOT_ID_FIELD_NUMBER = 14;
     private int skillDepotId_ = 0;
@@ -149,26 +164,15 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
       return skillDepotId_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 2;
+    public static final int ENTITY_ID_FIELD_NUMBER = 15;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 2;</code>
+     * <code>uint32 entity_id = 15;</code>
      * @return The entityId.
      */
     @java.lang.Override
     public int getEntityId() {
       return entityId_;
-    }
-
-    public static final int AVATAR_GUID_FIELD_NUMBER = 5;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 5;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,34 +190,26 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (entityId_ != 0) {
-        output.writeUInt32(2, entityId_);
-      }
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(5, avatarGuid_);
-      }
       if (getProudSkillListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(proudSkillListMemoizedSerializedSize);
       }
       for (int i = 0; i < proudSkillList_.size(); i++) {
         output.writeUInt32NoTag(proudSkillList_.getInt(i));
       }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(5, avatarGuid_);
+      }
       if (skillDepotId_ != 0) {
         output.writeUInt32(14, skillDepotId_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(15, entityId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, entityId_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, avatarGuid_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < proudSkillList_.size(); i++) {
@@ -228,9 +224,17 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
         }
         proudSkillListMemoizedSerializedSize = dataSize;
       }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(5, avatarGuid_);
+      }
       if (skillDepotId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(14, skillDepotId_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, entityId_);
       }
       return size;
     }
@@ -258,12 +262,12 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
 
       if (!getProudSkillListList()
           .equals(other.getProudSkillListList())) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
       if (getSkillDepotId()
           != other.getSkillDepotId()) return false;
       if (getEntityId()
           != other.getEntityId()) return false;
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -279,13 +283,13 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
         hash = (37 * hash) + PROUD_SKILL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getProudSkillListList().hashCode();
       }
+      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAvatarGuid());
       hash = (37 * hash) + SKILL_DEPOT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSkillDepotId();
       hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAvatarGuid());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -384,6 +388,10 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20578
+     * </pre>
+     *
      * Protobuf type {@code ProudSkillChangeNotify}
      */
     public static final class Builder extends
@@ -418,9 +426,9 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         proudSkillList_ = emptyIntList();
+        avatarGuid_ = 0L;
         skillDepotId_ = 0;
         entityId_ = 0;
-        avatarGuid_ = 0L;
         return this;
       }
 
@@ -459,13 +467,13 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
           result.proudSkillList_ = proudSkillList_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.skillDepotId_ = skillDepotId_;
+          result.avatarGuid_ = avatarGuid_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.entityId_ = entityId_;
+          result.skillDepotId_ = skillDepotId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.avatarGuid_ = avatarGuid_;
+          result.entityId_ = entityId_;
         }
       }
 
@@ -492,14 +500,14 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
           }
           onChanged();
         }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
+        }
         if (other.getSkillDepotId() != 0) {
           setSkillDepotId(other.getSkillDepotId());
         }
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
-        }
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -525,23 +533,13 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 16: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 40: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 40
-              case 72: {
+              case 24: {
                 int v = input.readUInt32();
                 ensureProudSkillListIsMutable();
                 proudSkillList_.addInt(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureProudSkillListIsMutable();
@@ -550,12 +548,22 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
-              case 112: {
-                skillDepotId_ = input.readUInt32();
+              } // case 26
+              case 40: {
+                avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
+              } // case 40
+              case 112: {
+                skillDepotId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
               } // case 112
+              case 120: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -581,7 +589,7 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 9;</code>
+       * <code>repeated uint32 proud_skill_list = 3;</code>
        * @return A list containing the proudSkillList.
        */
       public java.util.List<java.lang.Integer>
@@ -590,14 +598,14 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
         return proudSkillList_;
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 9;</code>
+       * <code>repeated uint32 proud_skill_list = 3;</code>
        * @return The count of proudSkillList.
        */
       public int getProudSkillListCount() {
         return proudSkillList_.size();
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 9;</code>
+       * <code>repeated uint32 proud_skill_list = 3;</code>
        * @param index The index of the element to return.
        * @return The proudSkillList at the given index.
        */
@@ -605,7 +613,7 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
         return proudSkillList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 9;</code>
+       * <code>repeated uint32 proud_skill_list = 3;</code>
        * @param index The index to set the value at.
        * @param value The proudSkillList to set.
        * @return This builder for chaining.
@@ -620,7 +628,7 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 9;</code>
+       * <code>repeated uint32 proud_skill_list = 3;</code>
        * @param value The proudSkillList to add.
        * @return This builder for chaining.
        */
@@ -633,7 +641,7 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 9;</code>
+       * <code>repeated uint32 proud_skill_list = 3;</code>
        * @param values The proudSkillList to add.
        * @return This builder for chaining.
        */
@@ -647,76 +655,12 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 9;</code>
+       * <code>repeated uint32 proud_skill_list = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearProudSkillList() {
         proudSkillList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int skillDepotId_ ;
-      /**
-       * <code>uint32 skill_depot_id = 14;</code>
-       * @return The skillDepotId.
-       */
-      @java.lang.Override
-      public int getSkillDepotId() {
-        return skillDepotId_;
-      }
-      /**
-       * <code>uint32 skill_depot_id = 14;</code>
-       * @param value The skillDepotId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSkillDepotId(int value) {
-
-        skillDepotId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 skill_depot_id = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSkillDepotId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        skillDepotId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 2;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 2;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        entityId_ = 0;
         onChanged();
         return this;
       }
@@ -738,7 +682,7 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
       public Builder setAvatarGuid(long value) {
 
         avatarGuid_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -747,8 +691,72 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000002);
         avatarGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private int skillDepotId_ ;
+      /**
+       * <code>uint32 skill_depot_id = 14;</code>
+       * @return The skillDepotId.
+       */
+      @java.lang.Override
+      public int getSkillDepotId() {
+        return skillDepotId_;
+      }
+      /**
+       * <code>uint32 skill_depot_id = 14;</code>
+       * @param value The skillDepotId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSkillDepotId(int value) {
+
+        skillDepotId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 skill_depot_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSkillDepotId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        skillDepotId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 15;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 15;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        entityId_ = 0;
         onChanged();
         return this;
       }
@@ -819,9 +827,9 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034ProudSkillChangeNotify.proto\"r\n\026ProudS" +
-      "killChangeNotify\022\030\n\020proud_skill_list\030\t \003" +
-      "(\r\022\026\n\016skill_depot_id\030\016 \001(\r\022\021\n\tentity_id\030" +
-      "\002 \001(\r\022\023\n\013avatar_guid\030\005 \001(\004B\033\n\031emu.grassc" +
+      "killChangeNotify\022\030\n\020proud_skill_list\030\003 \003" +
+      "(\r\022\023\n\013avatar_guid\030\005 \001(\004\022\026\n\016skill_depot_i" +
+      "d\030\016 \001(\r\022\021\n\tentity_id\030\017 \001(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -833,7 +841,7 @@ public final class ProudSkillChangeNotifyOuterClass extends com.google.protobuf.
     internal_static_ProudSkillChangeNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ProudSkillChangeNotify_descriptor,
-        new java.lang.String[] { "ProudSkillList", "SkillDepotId", "EntityId", "AvatarGuid", });
+        new java.lang.String[] { "ProudSkillList", "AvatarGuid", "SkillDepotId", "EntityId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

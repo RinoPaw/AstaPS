@@ -31,19 +31,36 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.MonsterRoute monster_route = 9;</code>
-     * @return Whether the monsterRoute field is set.
+     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
      */
-    boolean hasMonsterRoute();
+    int getSkillCdMapCount();
     /**
-     * <code>.MonsterRoute monster_route = 9;</code>
-     * @return The monsterRoute.
+     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
      */
-    emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute getMonsterRoute();
+    boolean containsSkillCdMap(
+        int key);
     /**
-     * <code>.MonsterRoute monster_route = 9;</code>
+     * Use {@link #getSkillCdMapMap()} instead.
      */
-    emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder getMonsterRouteOrBuilder();
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getSkillCdMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
+     */
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getSkillCdMapMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
+     */
+    int getSkillCdMapOrDefault(
+        int key,
+        int defaultValue);
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
+     */
+    int getSkillCdMapOrThrow(
+        int key);
 
     /**
      * <code>.ServantInfo servant_info = 4;</code>
@@ -93,53 +110,6 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
         int key);
 
     /**
-     * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-     * @return Whether the hCPPLEOKNMH field is set.
-     */
-    boolean hasHCPPLEOKNMH();
-    /**
-     * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-     * @return The hCPPLEOKNMH.
-     */
-    emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC getHCPPLEOKNMH();
-    /**
-     * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-     */
-    emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHCOrBuilder getHCPPLEOKNMHOrBuilder();
-
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-     */
-    int getSkillCdMapCount();
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-     */
-    boolean containsSkillCdMap(
-        int key);
-    /**
-     * Use {@link #getSkillCdMapMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getSkillCdMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getSkillCdMapMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-     */
-    int getSkillCdMapOrDefault(
-        int key,
-        int defaultValue);
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-     */
-    int getSkillCdMapOrThrow(
-        int key);
-
-    /**
      * <code>map&lt;uint32, uint32&gt; skill_group_cd_map = 6;</code>
      */
     int getSkillGroupCdMapCount();
@@ -172,16 +142,67 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
         int key);
 
     /**
+     * <code>uint32 cur_tactic = 7;</code>
+     * @return The curTactic.
+     */
+    int getCurTactic();
+
+    /**
      * <code>bool is_entered_combat = 8;</code>
      * @return The isEnteredCombat.
      */
     boolean getIsEnteredCombat();
 
     /**
-     * <code>uint32 cur_tactic = 7;</code>
-     * @return The curTactic.
+     * <code>.MonsterRoute monster_route = 9;</code>
+     * @return Whether the monsterRoute field is set.
      */
-    int getCurTactic();
+    boolean hasMonsterRoute();
+    /**
+     * <code>.MonsterRoute monster_route = 9;</code>
+     * @return The monsterRoute.
+     */
+    emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute getMonsterRoute();
+    /**
+     * <code>.MonsterRoute monster_route = 9;</code>
+     */
+    emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder getMonsterRouteOrBuilder();
+
+    /**
+     * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+     * @return Whether the mDDBIGAOEBI field is set.
+     */
+    boolean hasMDDBIGAOEBI();
+    /**
+     * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+     * @return The mDDBIGAOEBI.
+     */
+    emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG getMDDBIGAOEBI();
+    /**
+     * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+     */
+    emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJGOrBuilder getMDDBIGAOEBIOrBuilder();
+
+    /**
+     * <code>bool with_tactic_return_to_born_pos_info = 11;</code>
+     * @return The withTacticReturnToBornPosInfo.
+     */
+    boolean getWithTacticReturnToBornPosInfo();
+
+    /**
+     * <code>.Vector born_pos = 12;</code>
+     * @return Whether the bornPos field is set.
+     */
+    boolean hasBornPos();
+    /**
+     * <code>.Vector born_pos = 12;</code>
+     * @return The bornPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos();
+    /**
+     * <code>.Vector born_pos = 12;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder();
   }
   /**
    * Protobuf type {@code SceneEntityAiInfo}
@@ -222,10 +243,10 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 5:
-          return internalGetAiThreatMap();
         case 3:
           return internalGetSkillCdMap();
+        case 5:
+          return internalGetAiThreatMap();
         case 6:
           return internalGetSkillGroupCdMap();
         default:
@@ -242,30 +263,81 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int MONSTER_ROUTE_FIELD_NUMBER = 9;
-    private emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute monsterRoute_;
-    /**
-     * <code>.MonsterRoute monster_route = 9;</code>
-     * @return Whether the monsterRoute field is set.
-     */
-    @java.lang.Override
-    public boolean hasMonsterRoute() {
-      return ((bitField0_ & 0x00000001) != 0);
+    public static final int SKILL_CD_MAP_FIELD_NUMBER = 3;
+    private static final class SkillCdMapDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, java.lang.Integer> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
+                  emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.internal_static_SceneEntityAiInfo_SkillCdMapEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, java.lang.Integer> skillCdMap_;
+    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+    internalGetSkillCdMap() {
+      if (skillCdMap_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            SkillCdMapDefaultEntryHolder.defaultEntry);
+      }
+      return skillCdMap_;
+    }
+    public int getSkillCdMapCount() {
+      return internalGetSkillCdMap().getMap().size();
     }
     /**
-     * <code>.MonsterRoute monster_route = 9;</code>
-     * @return The monsterRoute.
+     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute getMonsterRoute() {
-      return monsterRoute_ == null ? emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance() : monsterRoute_;
+    public boolean containsSkillCdMap(
+        int key) {
+
+      return internalGetSkillCdMap().getMap().containsKey(key);
     }
     /**
-     * <code>.MonsterRoute monster_route = 9;</code>
+     * Use {@link #getSkillCdMapMap()} instead.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder getMonsterRouteOrBuilder() {
-      return monsterRoute_ == null ? emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance() : monsterRoute_;
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillCdMap() {
+      return getSkillCdMapMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillCdMapMap() {
+      return internalGetSkillCdMap().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
+     */
+    @java.lang.Override
+    public int getSkillCdMapOrDefault(
+        int key,
+        int defaultValue) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetSkillCdMap().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
+     */
+    @java.lang.Override
+    public int getSkillCdMapOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetSkillCdMap().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
     }
 
     public static final int SERVANT_INFO_FIELD_NUMBER = 4;
@@ -276,7 +348,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
      */
     @java.lang.Override
     public boolean hasServantInfo() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <code>.ServantInfo servant_info = 4;</code>
@@ -371,109 +443,6 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       return map.get(key);
     }
 
-    public static final int HCPPLEOKNMH_FIELD_NUMBER = 10;
-    private emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC hCPPLEOKNMH_;
-    /**
-     * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-     * @return Whether the hCPPLEOKNMH field is set.
-     */
-    @java.lang.Override
-    public boolean hasHCPPLEOKNMH() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-     * @return The hCPPLEOKNMH.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC getHCPPLEOKNMH() {
-      return hCPPLEOKNMH_ == null ? emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.getDefaultInstance() : hCPPLEOKNMH_;
-    }
-    /**
-     * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHCOrBuilder getHCPPLEOKNMHOrBuilder() {
-      return hCPPLEOKNMH_ == null ? emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.getDefaultInstance() : hCPPLEOKNMH_;
-    }
-
-    public static final int SKILL_CD_MAP_FIELD_NUMBER = 3;
-    private static final class SkillCdMapDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, java.lang.Integer> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.internal_static_SceneEntityAiInfo_SkillCdMapEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0);
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> skillCdMap_;
-    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetSkillCdMap() {
-      if (skillCdMap_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            SkillCdMapDefaultEntryHolder.defaultEntry);
-      }
-      return skillCdMap_;
-    }
-    public int getSkillCdMapCount() {
-      return internalGetSkillCdMap().getMap().size();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-     */
-    @java.lang.Override
-    public boolean containsSkillCdMap(
-        int key) {
-
-      return internalGetSkillCdMap().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getSkillCdMapMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillCdMap() {
-      return getSkillCdMapMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillCdMapMap() {
-      return internalGetSkillCdMap().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-     */
-    @java.lang.Override
-    public int getSkillCdMapOrDefault(
-        int key,
-        int defaultValue) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetSkillCdMap().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-     */
-    @java.lang.Override
-    public int getSkillCdMapOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetSkillCdMap().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
-    }
-
     public static final int SKILL_GROUP_CD_MAP_FIELD_NUMBER = 6;
     private static final class SkillGroupCdMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
@@ -551,6 +520,17 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       return map.get(key);
     }
 
+    public static final int CUR_TACTIC_FIELD_NUMBER = 7;
+    private int curTactic_ = 0;
+    /**
+     * <code>uint32 cur_tactic = 7;</code>
+     * @return The curTactic.
+     */
+    @java.lang.Override
+    public int getCurTactic() {
+      return curTactic_;
+    }
+
     public static final int IS_ENTERED_COMBAT_FIELD_NUMBER = 8;
     private boolean isEnteredCombat_ = false;
     /**
@@ -562,15 +542,93 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       return isEnteredCombat_;
     }
 
-    public static final int CUR_TACTIC_FIELD_NUMBER = 7;
-    private int curTactic_ = 0;
+    public static final int MONSTER_ROUTE_FIELD_NUMBER = 9;
+    private emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute monsterRoute_;
     /**
-     * <code>uint32 cur_tactic = 7;</code>
-     * @return The curTactic.
+     * <code>.MonsterRoute monster_route = 9;</code>
+     * @return Whether the monsterRoute field is set.
      */
     @java.lang.Override
-    public int getCurTactic() {
-      return curTactic_;
+    public boolean hasMonsterRoute() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.MonsterRoute monster_route = 9;</code>
+     * @return The monsterRoute.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute getMonsterRoute() {
+      return monsterRoute_ == null ? emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance() : monsterRoute_;
+    }
+    /**
+     * <code>.MonsterRoute monster_route = 9;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder getMonsterRouteOrBuilder() {
+      return monsterRoute_ == null ? emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance() : monsterRoute_;
+    }
+
+    public static final int MDDBIGAOEBI_FIELD_NUMBER = 10;
+    private emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG mDDBIGAOEBI_;
+    /**
+     * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+     * @return Whether the mDDBIGAOEBI field is set.
+     */
+    @java.lang.Override
+    public boolean hasMDDBIGAOEBI() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+     * @return The mDDBIGAOEBI.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG getMDDBIGAOEBI() {
+      return mDDBIGAOEBI_ == null ? emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.getDefaultInstance() : mDDBIGAOEBI_;
+    }
+    /**
+     * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJGOrBuilder getMDDBIGAOEBIOrBuilder() {
+      return mDDBIGAOEBI_ == null ? emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.getDefaultInstance() : mDDBIGAOEBI_;
+    }
+
+    public static final int WITH_TACTIC_RETURN_TO_BORN_POS_INFO_FIELD_NUMBER = 11;
+    private boolean withTacticReturnToBornPosInfo_ = false;
+    /**
+     * <code>bool with_tactic_return_to_born_pos_info = 11;</code>
+     * @return The withTacticReturnToBornPosInfo.
+     */
+    @java.lang.Override
+    public boolean getWithTacticReturnToBornPosInfo() {
+      return withTacticReturnToBornPosInfo_;
+    }
+
+    public static final int BORN_POS_FIELD_NUMBER = 12;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector bornPos_;
+    /**
+     * <code>.Vector born_pos = 12;</code>
+     * @return Whether the bornPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasBornPos() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <code>.Vector born_pos = 12;</code>
+     * @return The bornPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos() {
+      return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
+    }
+    /**
+     * <code>.Vector born_pos = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
+      return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -593,7 +651,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
           internalGetSkillCdMap(),
           SkillCdMapDefaultEntryHolder.defaultEntry,
           3);
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(4, getServantInfo());
       }
       com.google.protobuf.GeneratedMessage
@@ -614,11 +672,17 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       if (isEnteredCombat_ != false) {
         output.writeBool(8, isEnteredCombat_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(9, getMonsterRoute());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(10, getHCPPLEOKNMH());
+        output.writeMessage(10, getMDDBIGAOEBI());
+      }
+      if (withTacticReturnToBornPosInfo_ != false) {
+        output.writeBool(11, withTacticReturnToBornPosInfo_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(12, getBornPos());
       }
       getUnknownFields().writeTo(output);
     }
@@ -634,7 +698,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(3, skillCdMap__);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getServantInfo());
       }
@@ -666,13 +730,21 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(8, isEnteredCombat_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(9, getMonsterRoute());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getHCPPLEOKNMH());
+          .computeMessageSize(10, getMDDBIGAOEBI());
+      }
+      if (withTacticReturnToBornPosInfo_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, withTacticReturnToBornPosInfo_);
+      }
+      if (((bitField0_ & 0x00000008) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(12, getBornPos());
       }
       return size;
     }
@@ -698,11 +770,8 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo other = (emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo) obj;
 
-      if (hasMonsterRoute() != other.hasMonsterRoute()) return false;
-      if (hasMonsterRoute()) {
-        if (!getMonsterRoute()
-            .equals(other.getMonsterRoute())) return false;
-      }
+      if (!internalGetSkillCdMap().equals(
+          other.internalGetSkillCdMap())) return false;
       if (hasServantInfo() != other.hasServantInfo()) return false;
       if (hasServantInfo()) {
         if (!getServantInfo()
@@ -710,19 +779,29 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       }
       if (!internalGetAiThreatMap().equals(
           other.internalGetAiThreatMap())) return false;
-      if (hasHCPPLEOKNMH() != other.hasHCPPLEOKNMH()) return false;
-      if (hasHCPPLEOKNMH()) {
-        if (!getHCPPLEOKNMH()
-            .equals(other.getHCPPLEOKNMH())) return false;
-      }
-      if (!internalGetSkillCdMap().equals(
-          other.internalGetSkillCdMap())) return false;
       if (!internalGetSkillGroupCdMap().equals(
           other.internalGetSkillGroupCdMap())) return false;
-      if (getIsEnteredCombat()
-          != other.getIsEnteredCombat()) return false;
       if (getCurTactic()
           != other.getCurTactic()) return false;
+      if (getIsEnteredCombat()
+          != other.getIsEnteredCombat()) return false;
+      if (hasMonsterRoute() != other.hasMonsterRoute()) return false;
+      if (hasMonsterRoute()) {
+        if (!getMonsterRoute()
+            .equals(other.getMonsterRoute())) return false;
+      }
+      if (hasMDDBIGAOEBI() != other.hasMDDBIGAOEBI()) return false;
+      if (hasMDDBIGAOEBI()) {
+        if (!getMDDBIGAOEBI()
+            .equals(other.getMDDBIGAOEBI())) return false;
+      }
+      if (getWithTacticReturnToBornPosInfo()
+          != other.getWithTacticReturnToBornPosInfo()) return false;
+      if (hasBornPos() != other.hasBornPos()) return false;
+      if (hasBornPos()) {
+        if (!getBornPos()
+            .equals(other.getBornPos())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -734,9 +813,9 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasMonsterRoute()) {
-        hash = (37 * hash) + MONSTER_ROUTE_FIELD_NUMBER;
-        hash = (53 * hash) + getMonsterRoute().hashCode();
+      if (!internalGetSkillCdMap().getMap().isEmpty()) {
+        hash = (37 * hash) + SKILL_CD_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetSkillCdMap().hashCode();
       }
       if (hasServantInfo()) {
         hash = (37 * hash) + SERVANT_INFO_FIELD_NUMBER;
@@ -746,23 +825,30 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
         hash = (37 * hash) + AI_THREAT_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetAiThreatMap().hashCode();
       }
-      if (hasHCPPLEOKNMH()) {
-        hash = (37 * hash) + HCPPLEOKNMH_FIELD_NUMBER;
-        hash = (53 * hash) + getHCPPLEOKNMH().hashCode();
-      }
-      if (!internalGetSkillCdMap().getMap().isEmpty()) {
-        hash = (37 * hash) + SKILL_CD_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetSkillCdMap().hashCode();
-      }
       if (!internalGetSkillGroupCdMap().getMap().isEmpty()) {
         hash = (37 * hash) + SKILL_GROUP_CD_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetSkillGroupCdMap().hashCode();
       }
+      hash = (37 * hash) + CUR_TACTIC_FIELD_NUMBER;
+      hash = (53 * hash) + getCurTactic();
       hash = (37 * hash) + IS_ENTERED_COMBAT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsEnteredCombat());
-      hash = (37 * hash) + CUR_TACTIC_FIELD_NUMBER;
-      hash = (53 * hash) + getCurTactic();
+      if (hasMonsterRoute()) {
+        hash = (37 * hash) + MONSTER_ROUTE_FIELD_NUMBER;
+        hash = (53 * hash) + getMonsterRoute().hashCode();
+      }
+      if (hasMDDBIGAOEBI()) {
+        hash = (37 * hash) + MDDBIGAOEBI_FIELD_NUMBER;
+        hash = (53 * hash) + getMDDBIGAOEBI().hashCode();
+      }
+      hash = (37 * hash) + WITH_TACTIC_RETURN_TO_BORN_POS_INFO_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getWithTacticReturnToBornPosInfo());
+      if (hasBornPos()) {
+        hash = (37 * hash) + BORN_POS_FIELD_NUMBER;
+        hash = (53 * hash) + getBornPos().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -876,10 +962,10 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 5:
-            return internalGetAiThreatMap();
           case 3:
             return internalGetSkillCdMap();
+          case 5:
+            return internalGetAiThreatMap();
           case 6:
             return internalGetSkillGroupCdMap();
           default:
@@ -891,10 +977,10 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 5:
-            return internalGetMutableAiThreatMap();
           case 3:
             return internalGetMutableSkillCdMap();
+          case 5:
+            return internalGetMutableAiThreatMap();
           case 6:
             return internalGetMutableSkillGroupCdMap();
           default:
@@ -923,35 +1009,42 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetMonsterRouteFieldBuilder();
           internalGetServantInfoFieldBuilder();
-          internalGetHCPPLEOKNMHFieldBuilder();
+          internalGetMonsterRouteFieldBuilder();
+          internalGetMDDBIGAOEBIFieldBuilder();
+          internalGetBornPosFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        monsterRoute_ = null;
-        if (monsterRouteBuilder_ != null) {
-          monsterRouteBuilder_.dispose();
-          monsterRouteBuilder_ = null;
-        }
+        internalGetMutableSkillCdMap().clear();
         servantInfo_ = null;
         if (servantInfoBuilder_ != null) {
           servantInfoBuilder_.dispose();
           servantInfoBuilder_ = null;
         }
         internalGetMutableAiThreatMap().clear();
-        hCPPLEOKNMH_ = null;
-        if (hCPPLEOKNMHBuilder_ != null) {
-          hCPPLEOKNMHBuilder_.dispose();
-          hCPPLEOKNMHBuilder_ = null;
-        }
-        internalGetMutableSkillCdMap().clear();
         internalGetMutableSkillGroupCdMap().clear();
-        isEnteredCombat_ = false;
         curTactic_ = 0;
+        isEnteredCombat_ = false;
+        monsterRoute_ = null;
+        if (monsterRouteBuilder_ != null) {
+          monsterRouteBuilder_.dispose();
+          monsterRouteBuilder_ = null;
+        }
+        mDDBIGAOEBI_ = null;
+        if (mDDBIGAOEBIBuilder_ != null) {
+          mDDBIGAOEBIBuilder_.dispose();
+          mDDBIGAOEBIBuilder_ = null;
+        }
+        withTacticReturnToBornPosInfo_ = false;
+        bornPos_ = null;
+        if (bornPosBuilder_ != null) {
+          bornPosBuilder_.dispose();
+          bornPosBuilder_ = null;
+        }
         return this;
       }
 
@@ -985,42 +1078,51 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
 
       private void buildPartial0(emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.monsterRoute_ = monsterRouteBuilder_ == null
-              ? monsterRoute_
-              : monsterRouteBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.skillCdMap_ = internalGetSkillCdMap();
+          result.skillCdMap_.makeImmutable();
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.servantInfo_ = servantInfoBuilder_ == null
               ? servantInfo_
               : servantInfoBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.aiThreatMap_ = internalGetAiThreatMap();
           result.aiThreatMap_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.hCPPLEOKNMH_ = hCPPLEOKNMHBuilder_ == null
-              ? hCPPLEOKNMH_
-              : hCPPLEOKNMHBuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.skillCdMap_ = internalGetSkillCdMap();
-          result.skillCdMap_.makeImmutable();
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.skillGroupCdMap_ = internalGetSkillGroupCdMap();
           result.skillGroupCdMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.curTactic_ = curTactic_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           result.isEnteredCombat_ = isEnteredCombat_;
         }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.monsterRoute_ = monsterRouteBuilder_ == null
+              ? monsterRoute_
+              : monsterRouteBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.curTactic_ = curTactic_;
+          result.mDDBIGAOEBI_ = mDDBIGAOEBIBuilder_ == null
+              ? mDDBIGAOEBI_
+              : mDDBIGAOEBIBuilder_.build();
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.withTacticReturnToBornPosInfo_ = withTacticReturnToBornPosInfo_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.bornPos_ = bornPosBuilder_ == null
+              ? bornPos_
+              : bornPosBuilder_.build();
+          to_bitField0_ |= 0x00000008;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1037,29 +1139,35 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo other) {
         if (other == emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance()) return this;
-        if (other.hasMonsterRoute()) {
-          mergeMonsterRoute(other.getMonsterRoute());
-        }
+        internalGetMutableSkillCdMap().mergeFrom(
+            other.internalGetSkillCdMap());
+        bitField0_ |= 0x00000001;
         if (other.hasServantInfo()) {
           mergeServantInfo(other.getServantInfo());
         }
         internalGetMutableAiThreatMap().mergeFrom(
             other.internalGetAiThreatMap());
         bitField0_ |= 0x00000004;
-        if (other.hasHCPPLEOKNMH()) {
-          mergeHCPPLEOKNMH(other.getHCPPLEOKNMH());
-        }
-        internalGetMutableSkillCdMap().mergeFrom(
-            other.internalGetSkillCdMap());
-        bitField0_ |= 0x00000010;
         internalGetMutableSkillGroupCdMap().mergeFrom(
             other.internalGetSkillGroupCdMap());
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000008;
+        if (other.getCurTactic() != 0) {
+          setCurTactic(other.getCurTactic());
+        }
         if (other.getIsEnteredCombat() != false) {
           setIsEnteredCombat(other.getIsEnteredCombat());
         }
-        if (other.getCurTactic() != 0) {
-          setCurTactic(other.getCurTactic());
+        if (other.hasMonsterRoute()) {
+          mergeMonsterRoute(other.getMonsterRoute());
+        }
+        if (other.hasMDDBIGAOEBI()) {
+          mergeMDDBIGAOEBI(other.getMDDBIGAOEBI());
+        }
+        if (other.getWithTacticReturnToBornPosInfo() != false) {
+          setWithTacticReturnToBornPosInfo(other.getWithTacticReturnToBornPosInfo());
+        }
+        if (other.hasBornPos()) {
+          mergeBornPos(other.getBornPos());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1091,7 +1199,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
                     SkillCdMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableSkillCdMap().getMutableMap().put(
                     skillCdMap__.getKey(), skillCdMap__.getValue());
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 26
               case 34: {
@@ -1116,33 +1224,45 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
                     SkillGroupCdMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableSkillGroupCdMap().getMutableMap().put(
                     skillGroupCdMap__.getKey(), skillGroupCdMap__.getValue());
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 50
               case 56: {
                 curTactic_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 56
               case 64: {
                 isEnteredCombat_ = input.readBool();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 64
               case 74: {
                 input.readMessage(
                     internalGetMonsterRouteFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 74
               case 82: {
                 input.readMessage(
-                    internalGetHCPPLEOKNMHFieldBuilder().getBuilder(),
+                    internalGetMDDBIGAOEBIFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 82
+              case 88: {
+                withTacticReturnToBornPosInfo_ = input.readBool();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 88
+              case 98: {
+                input.readMessage(
+                    internalGetBornPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1160,123 +1280,129 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute monsterRoute_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder> monsterRouteBuilder_;
-      /**
-       * <code>.MonsterRoute monster_route = 9;</code>
-       * @return Whether the monsterRoute field is set.
-       */
-      public boolean hasMonsterRoute() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.MonsterRoute monster_route = 9;</code>
-       * @return The monsterRoute.
-       */
-      public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute getMonsterRoute() {
-        if (monsterRouteBuilder_ == null) {
-          return monsterRoute_ == null ? emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance() : monsterRoute_;
-        } else {
-          return monsterRouteBuilder_.getMessage();
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> skillCdMap_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetSkillCdMap() {
+        if (skillCdMap_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              SkillCdMapDefaultEntryHolder.defaultEntry);
         }
+        return skillCdMap_;
       }
-      /**
-       * <code>.MonsterRoute monster_route = 9;</code>
-       */
-      public Builder setMonsterRoute(emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute value) {
-        if (monsterRouteBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          monsterRoute_ = value;
-        } else {
-          monsterRouteBuilder_.setMessage(value);
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableSkillCdMap() {
+        if (skillCdMap_ == null) {
+          skillCdMap_ = com.google.protobuf.MapField.newMapField(
+              SkillCdMapDefaultEntryHolder.defaultEntry);
+        }
+        if (!skillCdMap_.isMutable()) {
+          skillCdMap_ = skillCdMap_.copy();
         }
         bitField0_ |= 0x00000001;
         onChanged();
-        return this;
+        return skillCdMap_;
+      }
+      public int getSkillCdMapCount() {
+        return internalGetSkillCdMap().getMap().size();
       }
       /**
-       * <code>.MonsterRoute monster_route = 9;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
        */
-      public Builder setMonsterRoute(
-          emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder builderForValue) {
-        if (monsterRouteBuilder_ == null) {
-          monsterRoute_ = builderForValue.build();
-        } else {
-          monsterRouteBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
+      @java.lang.Override
+      public boolean containsSkillCdMap(
+          int key) {
+
+        return internalGetSkillCdMap().getMap().containsKey(key);
       }
       /**
-       * <code>.MonsterRoute monster_route = 9;</code>
+       * Use {@link #getSkillCdMapMap()} instead.
        */
-      public Builder mergeMonsterRoute(emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute value) {
-        if (monsterRouteBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            monsterRoute_ != null &&
-            monsterRoute_ != emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance()) {
-            getMonsterRouteBuilder().mergeFrom(value);
-          } else {
-            monsterRoute_ = value;
-          }
-        } else {
-          monsterRouteBuilder_.mergeFrom(value);
-        }
-        if (monsterRoute_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillCdMap() {
+        return getSkillCdMapMap();
       }
       /**
-       * <code>.MonsterRoute monster_route = 9;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
        */
-      public Builder clearMonsterRoute() {
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillCdMapMap() {
+        return internalGetSkillCdMap().getMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
+       */
+      @java.lang.Override
+      public int getSkillCdMapOrDefault(
+          int key,
+          int defaultValue) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetSkillCdMap().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
+       */
+      @java.lang.Override
+      public int getSkillCdMapOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetSkillCdMap().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearSkillCdMap() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        monsterRoute_ = null;
-        if (monsterRouteBuilder_ != null) {
-          monsterRouteBuilder_.dispose();
-          monsterRouteBuilder_ = null;
-        }
-        onChanged();
+        internalGetMutableSkillCdMap().getMutableMap()
+            .clear();
         return this;
       }
       /**
-       * <code>.MonsterRoute monster_route = 9;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
        */
-      public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder getMonsterRouteBuilder() {
+      public Builder removeSkillCdMap(
+          int key) {
+
+        internalGetMutableSkillCdMap().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer>
+          getMutableSkillCdMap() {
         bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetMonsterRouteFieldBuilder().getBuilder();
+        return internalGetMutableSkillCdMap().getMutableMap();
       }
       /**
-       * <code>.MonsterRoute monster_route = 9;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
        */
-      public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder getMonsterRouteOrBuilder() {
-        if (monsterRouteBuilder_ != null) {
-          return monsterRouteBuilder_.getMessageOrBuilder();
-        } else {
-          return monsterRoute_ == null ?
-              emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance() : monsterRoute_;
-        }
+      public Builder putSkillCdMap(
+          int key,
+          int value) {
+
+
+        internalGetMutableSkillCdMap().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000001;
+        return this;
       }
       /**
-       * <code>.MonsterRoute monster_route = 9;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
        */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder> 
-          internalGetMonsterRouteFieldBuilder() {
-        if (monsterRouteBuilder_ == null) {
-          monsterRouteBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder>(
-                  getMonsterRoute(),
-                  getParentForChildren(),
-                  isClean());
-          monsterRoute_ = null;
-        }
-        return monsterRouteBuilder_;
+      public Builder putAllSkillCdMap(
+          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
+        internalGetMutableSkillCdMap().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000001;
+        return this;
       }
 
       private emu.grasscutter.net.proto.ServantInfoOuterClass.ServantInfo servantInfo_;
@@ -1523,250 +1649,6 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC hCPPLEOKNMH_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC, emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.Builder, emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHCOrBuilder> hCPPLEOKNMHBuilder_;
-      /**
-       * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-       * @return Whether the hCPPLEOKNMH field is set.
-       */
-      public boolean hasHCPPLEOKNMH() {
-        return ((bitField0_ & 0x00000008) != 0);
-      }
-      /**
-       * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-       * @return The hCPPLEOKNMH.
-       */
-      public emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC getHCPPLEOKNMH() {
-        if (hCPPLEOKNMHBuilder_ == null) {
-          return hCPPLEOKNMH_ == null ? emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.getDefaultInstance() : hCPPLEOKNMH_;
-        } else {
-          return hCPPLEOKNMHBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-       */
-      public Builder setHCPPLEOKNMH(emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC value) {
-        if (hCPPLEOKNMHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          hCPPLEOKNMH_ = value;
-        } else {
-          hCPPLEOKNMHBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-       */
-      public Builder setHCPPLEOKNMH(
-          emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.Builder builderForValue) {
-        if (hCPPLEOKNMHBuilder_ == null) {
-          hCPPLEOKNMH_ = builderForValue.build();
-        } else {
-          hCPPLEOKNMHBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-       */
-      public Builder mergeHCPPLEOKNMH(emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC value) {
-        if (hCPPLEOKNMHBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            hCPPLEOKNMH_ != null &&
-            hCPPLEOKNMH_ != emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.getDefaultInstance()) {
-            getHCPPLEOKNMHBuilder().mergeFrom(value);
-          } else {
-            hCPPLEOKNMH_ = value;
-          }
-        } else {
-          hCPPLEOKNMHBuilder_.mergeFrom(value);
-        }
-        if (hCPPLEOKNMH_ != null) {
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-       */
-      public Builder clearHCPPLEOKNMH() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        hCPPLEOKNMH_ = null;
-        if (hCPPLEOKNMHBuilder_ != null) {
-          hCPPLEOKNMHBuilder_.dispose();
-          hCPPLEOKNMHBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-       */
-      public emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.Builder getHCPPLEOKNMHBuilder() {
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return internalGetHCPPLEOKNMHFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-       */
-      public emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHCOrBuilder getHCPPLEOKNMHOrBuilder() {
-        if (hCPPLEOKNMHBuilder_ != null) {
-          return hCPPLEOKNMHBuilder_.getMessageOrBuilder();
-        } else {
-          return hCPPLEOKNMH_ == null ?
-              emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.getDefaultInstance() : hCPPLEOKNMH_;
-        }
-      }
-      /**
-       * <code>.AGDDMMIAGHC HCPPLEOKNMH = 10;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC, emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.Builder, emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHCOrBuilder> 
-          internalGetHCPPLEOKNMHFieldBuilder() {
-        if (hCPPLEOKNMHBuilder_ == null) {
-          hCPPLEOKNMHBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC, emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHC.Builder, emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.AGDDMMIAGHCOrBuilder>(
-                  getHCPPLEOKNMH(),
-                  getParentForChildren(),
-                  isClean());
-          hCPPLEOKNMH_ = null;
-        }
-        return hCPPLEOKNMHBuilder_;
-      }
-
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> skillCdMap_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetSkillCdMap() {
-        if (skillCdMap_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              SkillCdMapDefaultEntryHolder.defaultEntry);
-        }
-        return skillCdMap_;
-      }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableSkillCdMap() {
-        if (skillCdMap_ == null) {
-          skillCdMap_ = com.google.protobuf.MapField.newMapField(
-              SkillCdMapDefaultEntryHolder.defaultEntry);
-        }
-        if (!skillCdMap_.isMutable()) {
-          skillCdMap_ = skillCdMap_.copy();
-        }
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return skillCdMap_;
-      }
-      public int getSkillCdMapCount() {
-        return internalGetSkillCdMap().getMap().size();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-       */
-      @java.lang.Override
-      public boolean containsSkillCdMap(
-          int key) {
-
-        return internalGetSkillCdMap().getMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getSkillCdMapMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillCdMap() {
-        return getSkillCdMapMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillCdMapMap() {
-        return internalGetSkillCdMap().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-       */
-      @java.lang.Override
-      public int getSkillCdMapOrDefault(
-          int key,
-          int defaultValue) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetSkillCdMap().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-       */
-      @java.lang.Override
-      public int getSkillCdMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetSkillCdMap().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearSkillCdMap() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        internalGetMutableSkillCdMap().getMutableMap()
-            .clear();
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-       */
-      public Builder removeSkillCdMap(
-          int key) {
-
-        internalGetMutableSkillCdMap().getMutableMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableSkillCdMap() {
-        bitField0_ |= 0x00000010;
-        return internalGetMutableSkillCdMap().getMutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-       */
-      public Builder putSkillCdMap(
-          int key,
-          int value) {
-
-
-        internalGetMutableSkillCdMap().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000010;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; skill_cd_map = 3;</code>
-       */
-      public Builder putAllSkillCdMap(
-          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableSkillCdMap().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000010;
-        return this;
-      }
-
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> skillGroupCdMap_;
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
@@ -1786,7 +1668,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
         if (!skillGroupCdMap_.isMutable()) {
           skillGroupCdMap_ = skillGroupCdMap_.copy();
         }
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000008;
         onChanged();
         return skillGroupCdMap_;
       }
@@ -1844,7 +1726,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
         return map.get(key);
       }
       public Builder clearSkillGroupCdMap() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000008);
         internalGetMutableSkillGroupCdMap().getMutableMap()
             .clear();
         return this;
@@ -1865,7 +1747,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableSkillGroupCdMap() {
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000008;
         return internalGetMutableSkillGroupCdMap().getMutableMap();
       }
       /**
@@ -1878,7 +1760,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
 
         internalGetMutableSkillGroupCdMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
@@ -1888,39 +1770,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableSkillGroupCdMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000020;
-        return this;
-      }
-
-      private boolean isEnteredCombat_ ;
-      /**
-       * <code>bool is_entered_combat = 8;</code>
-       * @return The isEnteredCombat.
-       */
-      @java.lang.Override
-      public boolean getIsEnteredCombat() {
-        return isEnteredCombat_;
-      }
-      /**
-       * <code>bool is_entered_combat = 8;</code>
-       * @param value The isEnteredCombat to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsEnteredCombat(boolean value) {
-
-        isEnteredCombat_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_entered_combat = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsEnteredCombat() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        isEnteredCombat_ = false;
-        onChanged();
+        bitField0_ |= 0x00000008;
         return this;
       }
 
@@ -1941,7 +1791,7 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       public Builder setCurTactic(int value) {
 
         curTactic_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1950,10 +1800,431 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearCurTactic() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000010);
         curTactic_ = 0;
         onChanged();
         return this;
+      }
+
+      private boolean isEnteredCombat_ ;
+      /**
+       * <code>bool is_entered_combat = 8;</code>
+       * @return The isEnteredCombat.
+       */
+      @java.lang.Override
+      public boolean getIsEnteredCombat() {
+        return isEnteredCombat_;
+      }
+      /**
+       * <code>bool is_entered_combat = 8;</code>
+       * @param value The isEnteredCombat to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsEnteredCombat(boolean value) {
+
+        isEnteredCombat_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_entered_combat = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsEnteredCombat() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        isEnteredCombat_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute monsterRoute_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder> monsterRouteBuilder_;
+      /**
+       * <code>.MonsterRoute monster_route = 9;</code>
+       * @return Whether the monsterRoute field is set.
+       */
+      public boolean hasMonsterRoute() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <code>.MonsterRoute monster_route = 9;</code>
+       * @return The monsterRoute.
+       */
+      public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute getMonsterRoute() {
+        if (monsterRouteBuilder_ == null) {
+          return monsterRoute_ == null ? emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance() : monsterRoute_;
+        } else {
+          return monsterRouteBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.MonsterRoute monster_route = 9;</code>
+       */
+      public Builder setMonsterRoute(emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute value) {
+        if (monsterRouteBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          monsterRoute_ = value;
+        } else {
+          monsterRouteBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MonsterRoute monster_route = 9;</code>
+       */
+      public Builder setMonsterRoute(
+          emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder builderForValue) {
+        if (monsterRouteBuilder_ == null) {
+          monsterRoute_ = builderForValue.build();
+        } else {
+          monsterRouteBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MonsterRoute monster_route = 9;</code>
+       */
+      public Builder mergeMonsterRoute(emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute value) {
+        if (monsterRouteBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0) &&
+            monsterRoute_ != null &&
+            monsterRoute_ != emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance()) {
+            getMonsterRouteBuilder().mergeFrom(value);
+          } else {
+            monsterRoute_ = value;
+          }
+        } else {
+          monsterRouteBuilder_.mergeFrom(value);
+        }
+        if (monsterRoute_ != null) {
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.MonsterRoute monster_route = 9;</code>
+       */
+      public Builder clearMonsterRoute() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        monsterRoute_ = null;
+        if (monsterRouteBuilder_ != null) {
+          monsterRouteBuilder_.dispose();
+          monsterRouteBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MonsterRoute monster_route = 9;</code>
+       */
+      public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder getMonsterRouteBuilder() {
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return internalGetMonsterRouteFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.MonsterRoute monster_route = 9;</code>
+       */
+      public emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder getMonsterRouteOrBuilder() {
+        if (monsterRouteBuilder_ != null) {
+          return monsterRouteBuilder_.getMessageOrBuilder();
+        } else {
+          return monsterRoute_ == null ?
+              emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.getDefaultInstance() : monsterRoute_;
+        }
+      }
+      /**
+       * <code>.MonsterRoute monster_route = 9;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder> 
+          internalGetMonsterRouteFieldBuilder() {
+        if (monsterRouteBuilder_ == null) {
+          monsterRouteBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRoute.Builder, emu.grasscutter.net.proto.MonsterRouteOuterClass.MonsterRouteOrBuilder>(
+                  getMonsterRoute(),
+                  getParentForChildren(),
+                  isClean());
+          monsterRoute_ = null;
+        }
+        return monsterRouteBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG mDDBIGAOEBI_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG, emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.Builder, emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJGOrBuilder> mDDBIGAOEBIBuilder_;
+      /**
+       * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+       * @return Whether the mDDBIGAOEBI field is set.
+       */
+      public boolean hasMDDBIGAOEBI() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+       * @return The mDDBIGAOEBI.
+       */
+      public emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG getMDDBIGAOEBI() {
+        if (mDDBIGAOEBIBuilder_ == null) {
+          return mDDBIGAOEBI_ == null ? emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.getDefaultInstance() : mDDBIGAOEBI_;
+        } else {
+          return mDDBIGAOEBIBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+       */
+      public Builder setMDDBIGAOEBI(emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG value) {
+        if (mDDBIGAOEBIBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          mDDBIGAOEBI_ = value;
+        } else {
+          mDDBIGAOEBIBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+       */
+      public Builder setMDDBIGAOEBI(
+          emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.Builder builderForValue) {
+        if (mDDBIGAOEBIBuilder_ == null) {
+          mDDBIGAOEBI_ = builderForValue.build();
+        } else {
+          mDDBIGAOEBIBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+       */
+      public Builder mergeMDDBIGAOEBI(emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG value) {
+        if (mDDBIGAOEBIBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            mDDBIGAOEBI_ != null &&
+            mDDBIGAOEBI_ != emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.getDefaultInstance()) {
+            getMDDBIGAOEBIBuilder().mergeFrom(value);
+          } else {
+            mDDBIGAOEBI_ = value;
+          }
+        } else {
+          mDDBIGAOEBIBuilder_.mergeFrom(value);
+        }
+        if (mDDBIGAOEBI_ != null) {
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+       */
+      public Builder clearMDDBIGAOEBI() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        mDDBIGAOEBI_ = null;
+        if (mDDBIGAOEBIBuilder_ != null) {
+          mDDBIGAOEBIBuilder_.dispose();
+          mDDBIGAOEBIBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+       */
+      public emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.Builder getMDDBIGAOEBIBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return internalGetMDDBIGAOEBIFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+       */
+      public emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJGOrBuilder getMDDBIGAOEBIOrBuilder() {
+        if (mDDBIGAOEBIBuilder_ != null) {
+          return mDDBIGAOEBIBuilder_.getMessageOrBuilder();
+        } else {
+          return mDDBIGAOEBI_ == null ?
+              emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.getDefaultInstance() : mDDBIGAOEBI_;
+        }
+      }
+      /**
+       * <code>.IKJMLLONJJG MDDBIGAOEBI = 10;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG, emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.Builder, emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJGOrBuilder> 
+          internalGetMDDBIGAOEBIFieldBuilder() {
+        if (mDDBIGAOEBIBuilder_ == null) {
+          mDDBIGAOEBIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG, emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJG.Builder, emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.IKJMLLONJJGOrBuilder>(
+                  getMDDBIGAOEBI(),
+                  getParentForChildren(),
+                  isClean());
+          mDDBIGAOEBI_ = null;
+        }
+        return mDDBIGAOEBIBuilder_;
+      }
+
+      private boolean withTacticReturnToBornPosInfo_ ;
+      /**
+       * <code>bool with_tactic_return_to_born_pos_info = 11;</code>
+       * @return The withTacticReturnToBornPosInfo.
+       */
+      @java.lang.Override
+      public boolean getWithTacticReturnToBornPosInfo() {
+        return withTacticReturnToBornPosInfo_;
+      }
+      /**
+       * <code>bool with_tactic_return_to_born_pos_info = 11;</code>
+       * @param value The withTacticReturnToBornPosInfo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWithTacticReturnToBornPosInfo(boolean value) {
+
+        withTacticReturnToBornPosInfo_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool with_tactic_return_to_born_pos_info = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWithTacticReturnToBornPosInfo() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        withTacticReturnToBornPosInfo_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector bornPos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> bornPosBuilder_;
+      /**
+       * <code>.Vector born_pos = 12;</code>
+       * @return Whether the bornPos field is set.
+       */
+      public boolean hasBornPos() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <code>.Vector born_pos = 12;</code>
+       * @return The bornPos.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos() {
+        if (bornPosBuilder_ == null) {
+          return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
+        } else {
+          return bornPosBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector born_pos = 12;</code>
+       */
+      public Builder setBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (bornPosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          bornPos_ = value;
+        } else {
+          bornPosBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector born_pos = 12;</code>
+       */
+      public Builder setBornPos(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (bornPosBuilder_ == null) {
+          bornPos_ = builderForValue.build();
+        } else {
+          bornPosBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector born_pos = 12;</code>
+       */
+      public Builder mergeBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (bornPosBuilder_ == null) {
+          if (((bitField0_ & 0x00000200) != 0) &&
+            bornPos_ != null &&
+            bornPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getBornPosBuilder().mergeFrom(value);
+          } else {
+            bornPos_ = value;
+          }
+        } else {
+          bornPosBuilder_.mergeFrom(value);
+        }
+        if (bornPos_ != null) {
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector born_pos = 12;</code>
+       */
+      public Builder clearBornPos() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        bornPos_ = null;
+        if (bornPosBuilder_ != null) {
+          bornPosBuilder_.dispose();
+          bornPosBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector born_pos = 12;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getBornPosBuilder() {
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return internalGetBornPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector born_pos = 12;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
+        if (bornPosBuilder_ != null) {
+          return bornPosBuilder_.getMessageOrBuilder();
+        } else {
+          return bornPos_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
+        }
+      }
+      /**
+       * <code>.Vector born_pos = 12;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetBornPosFieldBuilder() {
+        if (bornPosBuilder_ == null) {
+          bornPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getBornPos(),
+                  getParentForChildren(),
+                  isClean());
+          bornPos_ = null;
+        }
+        return bornPosBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:SceneEntityAiInfo)
@@ -2013,15 +2284,15 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_SceneEntityAiInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_SceneEntityAiInfo_AiThreatMapEntry_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_SceneEntityAiInfo_AiThreatMapEntry_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_SceneEntityAiInfo_SkillCdMapEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_SceneEntityAiInfo_SkillCdMapEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_SceneEntityAiInfo_AiThreatMapEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_SceneEntityAiInfo_AiThreatMapEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_SceneEntityAiInfo_SkillGroupCdMapEntry_descriptor;
   private static final 
@@ -2036,48 +2307,51 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027SceneEntityAiInfo.proto\032\021AGDDMMIAGHC.p" +
+      "\n\027SceneEntityAiInfo.proto\032\021IKJMLLONJJG.p" +
       "roto\032\022MonsterRoute.proto\032\021ServantInfo.pr" +
-      "oto\"\211\004\n\021SceneEntityAiInfo\022$\n\rmonster_rou" +
-      "te\030\t \001(\0132\r.MonsterRoute\022\"\n\014servant_info\030" +
-      "\004 \001(\0132\014.ServantInfo\022:\n\rai_threat_map\030\005 \003" +
-      "(\0132#.SceneEntityAiInfo.AiThreatMapEntry\022" +
-      "!\n\013HCPPLEOKNMH\030\n \001(\0132\014.AGDDMMIAGHC\0228\n\014sk" +
-      "ill_cd_map\030\003 \003(\0132\".SceneEntityAiInfo.Ski" +
-      "llCdMapEntry\022C\n\022skill_group_cd_map\030\006 \003(\013" +
-      "2\'.SceneEntityAiInfo.SkillGroupCdMapEntr" +
-      "y\022\031\n\021is_entered_combat\030\010 \001(\010\022\022\n\ncur_tact" +
-      "ic\030\007 \001(\r\0322\n\020AiThreatMapEntry\022\013\n\003key\030\001 \001(" +
-      "\r\022\r\n\005value\030\002 \001(\r:\0028\001\0321\n\017SkillCdMapEntry\022" +
-      "\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0326\n\024Skill" +
-      "GroupCdMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 " +
-      "\001(\r:\0028\001B\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "oto\032\014Vector.proto\"\321\004\n\021SceneEntityAiInfo\022" +
+      "8\n\014skill_cd_map\030\003 \003(\0132\".SceneEntityAiInf" +
+      "o.SkillCdMapEntry\022\"\n\014servant_info\030\004 \001(\0132" +
+      "\014.ServantInfo\022:\n\rai_threat_map\030\005 \003(\0132#.S" +
+      "ceneEntityAiInfo.AiThreatMapEntry\022C\n\022ski" +
+      "ll_group_cd_map\030\006 \003(\0132\'.SceneEntityAiInf" +
+      "o.SkillGroupCdMapEntry\022\022\n\ncur_tactic\030\007 \001" +
+      "(\r\022\031\n\021is_entered_combat\030\010 \001(\010\022$\n\rmonster" +
+      "_route\030\t \001(\0132\r.MonsterRoute\022!\n\013MDDBIGAOE" +
+      "BI\030\n \001(\0132\014.IKJMLLONJJG\022+\n#with_tactic_re" +
+      "turn_to_born_pos_info\030\013 \001(\010\022\031\n\010born_pos\030" +
+      "\014 \001(\0132\007.Vector\0321\n\017SkillCdMapEntry\022\013\n\003key" +
+      "\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0322\n\020AiThreatMap" +
+      "Entry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0326\n" +
+      "\024SkillGroupCdMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005va" +
+      "lue\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.MonsterRouteOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ServantInfoOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.VectorOuterClass.getDescriptor(),
         });
     internal_static_SceneEntityAiInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_SceneEntityAiInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneEntityAiInfo_descriptor,
-        new java.lang.String[] { "MonsterRoute", "ServantInfo", "AiThreatMap", "HCPPLEOKNMH", "SkillCdMap", "SkillGroupCdMap", "IsEnteredCombat", "CurTactic", });
-    internal_static_SceneEntityAiInfo_AiThreatMapEntry_descriptor =
-      internal_static_SceneEntityAiInfo_descriptor.getNestedType(0);
-    internal_static_SceneEntityAiInfo_AiThreatMapEntry_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_SceneEntityAiInfo_AiThreatMapEntry_descriptor,
-        new java.lang.String[] { "Key", "Value", });
+        new java.lang.String[] { "SkillCdMap", "ServantInfo", "AiThreatMap", "SkillGroupCdMap", "CurTactic", "IsEnteredCombat", "MonsterRoute", "MDDBIGAOEBI", "WithTacticReturnToBornPosInfo", "BornPos", });
     internal_static_SceneEntityAiInfo_SkillCdMapEntry_descriptor =
-      internal_static_SceneEntityAiInfo_descriptor.getNestedType(1);
+      internal_static_SceneEntityAiInfo_descriptor.getNestedType(0);
     internal_static_SceneEntityAiInfo_SkillCdMapEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneEntityAiInfo_SkillCdMapEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_SceneEntityAiInfo_AiThreatMapEntry_descriptor =
+      internal_static_SceneEntityAiInfo_descriptor.getNestedType(1);
+    internal_static_SceneEntityAiInfo_AiThreatMapEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_SceneEntityAiInfo_AiThreatMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     internal_static_SceneEntityAiInfo_SkillGroupCdMapEntry_descriptor =
       internal_static_SceneEntityAiInfo_descriptor.getNestedType(2);
@@ -2086,9 +2360,10 @@ public final class SceneEntityAiInfoOuterClass extends com.google.protobuf.Gener
         internal_static_SceneEntityAiInfo_SkillGroupCdMapEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.AGDDMMIAGHCOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.IKJMLLONJJGOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MonsterRouteOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ServantInfoOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

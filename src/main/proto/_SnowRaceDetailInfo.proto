@@ -2,9 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "LKEKPAMJHDK.proto";
+import "EOHBMOGKKGK.proto";
 
 message _SnowRaceDetailInfo {
-  LKEKPAMJHDK NFFJFIEHDLH = 20000;
-  uint32 EHDNIFLECDH = 20001;
+  uint32 GPDHJPIOPCJ = 2;
+  EOHBMOGKKGK DGMMOHENCKK = 12;
 }

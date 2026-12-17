@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5047
+message DungeonInterruptChallengeReq {
+  uint32 group_id = 3;
+  uint32 challenge_index = 9;
+  uint32 challenge_id = 13;
+}

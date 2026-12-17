@@ -31,34 +31,34 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN> 
+    java.util.List<emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry> 
         getStageInfoListList();
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN getStageInfoList(int index);
+    emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry getStageInfoList(int index);
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     int getStageInfoListCount();
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBNOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder> 
         getStageInfoListOrBuilderList();
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBNOrBuilder getStageInfoListOrBuilder(
+    emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder getStageInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 AFLBMHKMOEF = 20000;</code>
-     * @return The aFLBMHKMOEF.
+     * <code>uint32 CNNBJNHPJEI = 2;</code>
+     * @return The cNNBJNHPJEI.
      */
-    int getAFLBMHKMOEF();
+    int getCNNBJNHPJEI();
   }
   /**
    * Protobuf type {@code _GoalChallengeDetailInfo}
@@ -103,56 +103,1092 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.class, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.Builder.class);
     }
 
+    public interface StageInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_GoalChallengeDetailInfo.StageInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      int getStageId();
+
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @return The bestScore.
+       */
+      int getBestScore();
+
+      /**
+       * <code>bool is_finish = 4;</code>
+       * @return The isFinish.
+       */
+      boolean getIsFinish();
+
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      java.util.List<emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG> 
+          getMBBKDJAENBCList();
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG getMBBKDJAENBC(int index);
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      int getMBBKDJAENBCCount();
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      java.util.List<? extends emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPGOrBuilder> 
+          getMBBKDJAENBCOrBuilderList();
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPGOrBuilder getMBBKDJAENBCOrBuilder(
+          int index);
+    }
+    /**
+     * Protobuf type {@code _GoalChallengeDetailInfo.StageInfoEntry}
+     */
+    public static final class StageInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_GoalChallengeDetailInfo.StageInfoEntry)
+        StageInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "StageInfoEntry");
+      }
+      // Use StageInfoEntry.newBuilder() to construct.
+      private StageInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private StageInfoEntry() {
+        mBBKDJAENBC_ = java.util.Collections.emptyList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.GoalChallengeDetailInfo.internal_static__GoalChallengeDetailInfo_StageInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.GoalChallengeDetailInfo.internal_static__GoalChallengeDetailInfo_StageInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.GoalChallengeDetailInfo.internal_static__GoalChallengeDetailInfo_StageInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.class, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder.class);
+      }
+
+      public static final int STAGE_ID_FIELD_NUMBER = 1;
+      private int stageId_ = 0;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 2;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      public static final int BEST_SCORE_FIELD_NUMBER = 3;
+      private int bestScore_ = 0;
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @return The bestScore.
+       */
+      @java.lang.Override
+      public int getBestScore() {
+        return bestScore_;
+      }
+
+      public static final int IS_FINISH_FIELD_NUMBER = 4;
+      private boolean isFinish_ = false;
+      /**
+       * <code>bool is_finish = 4;</code>
+       * @return The isFinish.
+       */
+      @java.lang.Override
+      public boolean getIsFinish() {
+        return isFinish_;
+      }
+
+      public static final int MBBKDJAENBC_FIELD_NUMBER = 5;
+      @SuppressWarnings("serial")
+      private java.util.List<emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG> mBBKDJAENBC_;
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG> getMBBKDJAENBCList() {
+        return mBBKDJAENBC_;
+      }
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPGOrBuilder> 
+          getMBBKDJAENBCOrBuilderList() {
+        return mBBKDJAENBC_;
+      }
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      @java.lang.Override
+      public int getMBBKDJAENBCCount() {
+        return mBBKDJAENBC_.size();
+      }
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG getMBBKDJAENBC(int index) {
+        return mBBKDJAENBC_.get(index);
+      }
+      /**
+       * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPGOrBuilder getMBBKDJAENBCOrBuilder(
+          int index) {
+        return mBBKDJAENBC_.get(index);
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (stageId_ != 0) {
+          output.writeUInt32(1, stageId_);
+        }
+        if (isOpen_ != false) {
+          output.writeBool(2, isOpen_);
+        }
+        if (bestScore_ != 0) {
+          output.writeUInt32(3, bestScore_);
+        }
+        if (isFinish_ != false) {
+          output.writeBool(4, isFinish_);
+        }
+        for (int i = 0; i < mBBKDJAENBC_.size(); i++) {
+          output.writeMessage(5, mBBKDJAENBC_.get(i));
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (stageId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, stageId_);
+        }
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(2, isOpen_);
+        }
+        if (bestScore_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(3, bestScore_);
+        }
+        if (isFinish_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(4, isFinish_);
+        }
+
+            {
+              final int count = mBBKDJAENBC_.size();
+              for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                  .computeMessageSizeNoTag(mBBKDJAENBC_.get(i));
+              }
+              size += 1 * count;
+            }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry other = (emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry) obj;
+
+        if (getStageId()
+            != other.getStageId()) return false;
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (getBestScore()
+            != other.getBestScore()) return false;
+        if (getIsFinish()
+            != other.getIsFinish()) return false;
+        if (!getMBBKDJAENBCList()
+            .equals(other.getMBBKDJAENBCList())) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getStageId();
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
+        hash = (53 * hash) + getBestScore();
+        hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsFinish());
+        if (getMBBKDJAENBCCount() > 0) {
+          hash = (37 * hash) + MBBKDJAENBC_FIELD_NUMBER;
+          hash = (53 * hash) + getMBBKDJAENBCList().hashCode();
+        }
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _GoalChallengeDetailInfo.StageInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_GoalChallengeDetailInfo.StageInfoEntry)
+          emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.GoalChallengeDetailInfo.internal_static__GoalChallengeDetailInfo_StageInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.GoalChallengeDetailInfo.internal_static__GoalChallengeDetailInfo_StageInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.class, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          stageId_ = 0;
+          isOpen_ = false;
+          bestScore_ = 0;
+          isFinish_ = false;
+          if (mBBKDJAENBCBuilder_ == null) {
+            mBBKDJAENBC_ = java.util.Collections.emptyList();
+          } else {
+            mBBKDJAENBC_ = null;
+            mBBKDJAENBCBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000010);
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.GoalChallengeDetailInfo.internal_static__GoalChallengeDetailInfo_StageInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry build() {
+          emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry result = new emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry(this);
+          buildPartialRepeatedFields(result);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry result) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            if (((bitField0_ & 0x00000010) != 0)) {
+              mBBKDJAENBC_ = java.util.Collections.unmodifiableList(mBBKDJAENBC_);
+              bitField0_ = (bitField0_ & ~0x00000010);
+            }
+            result.mBBKDJAENBC_ = mBBKDJAENBC_;
+          } else {
+            result.mBBKDJAENBC_ = mBBKDJAENBCBuilder_.build();
+          }
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.stageId_ = stageId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.bestScore_ = bestScore_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.isFinish_ = isFinish_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.getDefaultInstance()) return this;
+          if (other.getStageId() != 0) {
+            setStageId(other.getStageId());
+          }
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          if (other.getBestScore() != 0) {
+            setBestScore(other.getBestScore());
+          }
+          if (other.getIsFinish() != false) {
+            setIsFinish(other.getIsFinish());
+          }
+          if (mBBKDJAENBCBuilder_ == null) {
+            if (!other.mBBKDJAENBC_.isEmpty()) {
+              if (mBBKDJAENBC_.isEmpty()) {
+                mBBKDJAENBC_ = other.mBBKDJAENBC_;
+                bitField0_ = (bitField0_ & ~0x00000010);
+              } else {
+                ensureMBBKDJAENBCIsMutable();
+                mBBKDJAENBC_.addAll(other.mBBKDJAENBC_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.mBBKDJAENBC_.isEmpty()) {
+              if (mBBKDJAENBCBuilder_.isEmpty()) {
+                mBBKDJAENBCBuilder_.dispose();
+                mBBKDJAENBCBuilder_ = null;
+                mBBKDJAENBC_ = other.mBBKDJAENBC_;
+                bitField0_ = (bitField0_ & ~0x00000010);
+                mBBKDJAENBCBuilder_ = 
+                  com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                     internalGetMBBKDJAENBCFieldBuilder() : null;
+              } else {
+                mBBKDJAENBCBuilder_.addAllMessages(other.mBBKDJAENBC_);
+              }
+            }
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  stageId_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  bestScore_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                case 32: {
+                  isFinish_ = input.readBool();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 32
+                case 42: {
+                  emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG m =
+                      input.readMessage(
+                          emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.parser(),
+                          extensionRegistry);
+                  if (mBBKDJAENBCBuilder_ == null) {
+                    ensureMBBKDJAENBCIsMutable();
+                    mBBKDJAENBC_.add(m);
+                  } else {
+                    mBBKDJAENBCBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 42
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int stageId_ ;
+        /**
+         * <code>uint32 stage_id = 1;</code>
+         * @return The stageId.
+         */
+        @java.lang.Override
+        public int getStageId() {
+          return stageId_;
+        }
+        /**
+         * <code>uint32 stage_id = 1;</code>
+         * @param value The stageId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setStageId(int value) {
+
+          stageId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 stage_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearStageId() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          stageId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int bestScore_ ;
+        /**
+         * <code>uint32 best_score = 3;</code>
+         * @return The bestScore.
+         */
+        @java.lang.Override
+        public int getBestScore() {
+          return bestScore_;
+        }
+        /**
+         * <code>uint32 best_score = 3;</code>
+         * @param value The bestScore to set.
+         * @return This builder for chaining.
+         */
+        public Builder setBestScore(int value) {
+
+          bestScore_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 best_score = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearBestScore() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          bestScore_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isFinish_ ;
+        /**
+         * <code>bool is_finish = 4;</code>
+         * @return The isFinish.
+         */
+        @java.lang.Override
+        public boolean getIsFinish() {
+          return isFinish_;
+        }
+        /**
+         * <code>bool is_finish = 4;</code>
+         * @param value The isFinish to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsFinish(boolean value) {
+
+          isFinish_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_finish = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsFinish() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          isFinish_ = false;
+          onChanged();
+          return this;
+        }
+
+        private java.util.List<emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG> mBBKDJAENBC_ =
+          java.util.Collections.emptyList();
+        private void ensureMBBKDJAENBCIsMutable() {
+          if (!((bitField0_ & 0x00000010) != 0)) {
+            mBBKDJAENBC_ = new java.util.ArrayList<emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG>(mBBKDJAENBC_);
+            bitField0_ |= 0x00000010;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPGOrBuilder> mBBKDJAENBCBuilder_;
+
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG> getMBBKDJAENBCList() {
+          if (mBBKDJAENBCBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(mBBKDJAENBC_);
+          } else {
+            return mBBKDJAENBCBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public int getMBBKDJAENBCCount() {
+          if (mBBKDJAENBCBuilder_ == null) {
+            return mBBKDJAENBC_.size();
+          } else {
+            return mBBKDJAENBCBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG getMBBKDJAENBC(int index) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            return mBBKDJAENBC_.get(index);
+          } else {
+            return mBBKDJAENBCBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public Builder setMBBKDJAENBC(
+            int index, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG value) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureMBBKDJAENBCIsMutable();
+            mBBKDJAENBC_.set(index, value);
+            onChanged();
+          } else {
+            mBBKDJAENBCBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public Builder setMBBKDJAENBC(
+            int index, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder builderForValue) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            ensureMBBKDJAENBCIsMutable();
+            mBBKDJAENBC_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            mBBKDJAENBCBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public Builder addMBBKDJAENBC(emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG value) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureMBBKDJAENBCIsMutable();
+            mBBKDJAENBC_.add(value);
+            onChanged();
+          } else {
+            mBBKDJAENBCBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public Builder addMBBKDJAENBC(
+            int index, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG value) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureMBBKDJAENBCIsMutable();
+            mBBKDJAENBC_.add(index, value);
+            onChanged();
+          } else {
+            mBBKDJAENBCBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public Builder addMBBKDJAENBC(
+            emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder builderForValue) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            ensureMBBKDJAENBCIsMutable();
+            mBBKDJAENBC_.add(builderForValue.build());
+            onChanged();
+          } else {
+            mBBKDJAENBCBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public Builder addMBBKDJAENBC(
+            int index, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder builderForValue) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            ensureMBBKDJAENBCIsMutable();
+            mBBKDJAENBC_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            mBBKDJAENBCBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public Builder addAllMBBKDJAENBC(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG> values) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            ensureMBBKDJAENBCIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, mBBKDJAENBC_);
+            onChanged();
+          } else {
+            mBBKDJAENBCBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public Builder clearMBBKDJAENBC() {
+          if (mBBKDJAENBCBuilder_ == null) {
+            mBBKDJAENBC_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000010);
+            onChanged();
+          } else {
+            mBBKDJAENBCBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public Builder removeMBBKDJAENBC(int index) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            ensureMBBKDJAENBCIsMutable();
+            mBBKDJAENBC_.remove(index);
+            onChanged();
+          } else {
+            mBBKDJAENBCBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder getMBBKDJAENBCBuilder(
+            int index) {
+          return internalGetMBBKDJAENBCFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPGOrBuilder getMBBKDJAENBCOrBuilder(
+            int index) {
+          if (mBBKDJAENBCBuilder_ == null) {
+            return mBBKDJAENBC_.get(index);  } else {
+            return mBBKDJAENBCBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public java.util.List<? extends emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPGOrBuilder> 
+             getMBBKDJAENBCOrBuilderList() {
+          if (mBBKDJAENBCBuilder_ != null) {
+            return mBBKDJAENBCBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(mBBKDJAENBC_);
+          }
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder addMBBKDJAENBCBuilder() {
+          return internalGetMBBKDJAENBCFieldBuilder().addBuilder(
+              emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder addMBBKDJAENBCBuilder(
+            int index) {
+          return internalGetMBBKDJAENBCFieldBuilder().addBuilder(
+              index, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .DGOFDDBBBPG MBBKDJAENBC = 5;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder> 
+             getMBBKDJAENBCBuilderList() {
+          return internalGetMBBKDJAENBCFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPGOrBuilder> 
+            internalGetMBBKDJAENBCFieldBuilder() {
+          if (mBBKDJAENBCBuilder_ == null) {
+            mBBKDJAENBCBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPG.Builder, emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.DGOFDDBBBPGOrBuilder>(
+                    mBBKDJAENBC_,
+                    ((bitField0_ & 0x00000010) != 0),
+                    getParentForChildren(),
+                    isClean());
+            mBBKDJAENBC_ = null;
+          }
+          return mBBKDJAENBCBuilder_;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_GoalChallengeDetailInfo.StageInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_GoalChallengeDetailInfo.StageInfoEntry)
+      private static final emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<StageInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<StageInfoEntry>() {
+        @java.lang.Override
+        public StageInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<StageInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<StageInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int STAGE_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN> stageInfoList_;
+    private java.util.List<emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry> stageInfoList_;
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN> getStageInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry> getStageInfoListList() {
       return stageInfoList_;
     }
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBNOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder> 
         getStageInfoListOrBuilderList() {
       return stageInfoList_;
     }
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
     public int getStageInfoListCount() {
       return stageInfoList_.size();
     }
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN getStageInfoList(int index) {
+    public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry getStageInfoList(int index) {
       return stageInfoList_.get(index);
     }
     /**
-     * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+     * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBNOrBuilder getStageInfoListOrBuilder(
+    public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder getStageInfoListOrBuilder(
         int index) {
       return stageInfoList_.get(index);
     }
 
-    public static final int AFLBMHKMOEF_FIELD_NUMBER = 20000;
-    private int aFLBMHKMOEF_ = 0;
+    public static final int CNNBJNHPJEI_FIELD_NUMBER = 2;
+    private int cNNBJNHPJEI_ = 0;
     /**
-     * <code>uint32 AFLBMHKMOEF = 20000;</code>
-     * @return The aFLBMHKMOEF.
+     * <code>uint32 CNNBJNHPJEI = 2;</code>
+     * @return The cNNBJNHPJEI.
      */
     @java.lang.Override
-    public int getAFLBMHKMOEF() {
-      return aFLBMHKMOEF_;
+    public int getCNNBJNHPJEI() {
+      return cNNBJNHPJEI_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -172,8 +1208,8 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
       for (int i = 0; i < stageInfoList_.size(); i++) {
         output.writeMessage(1, stageInfoList_.get(i));
       }
-      if (aFLBMHKMOEF_ != 0) {
-        output.writeUInt32(20000, aFLBMHKMOEF_);
+      if (cNNBJNHPJEI_ != 0) {
+        output.writeUInt32(2, cNNBJNHPJEI_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -188,9 +1224,9 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
             }
             size += 1 * count;
           }
-      if (aFLBMHKMOEF_ != 0) {
+      if (cNNBJNHPJEI_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, aFLBMHKMOEF_);
+          .computeUInt32Size(2, cNNBJNHPJEI_);
       }
       return size;
     }
@@ -218,8 +1254,8 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
 
       if (!getStageInfoListList()
           .equals(other.getStageInfoListList())) return false;
-      if (getAFLBMHKMOEF()
-          != other.getAFLBMHKMOEF()) return false;
+      if (getCNNBJNHPJEI()
+          != other.getCNNBJNHPJEI()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -235,8 +1271,8 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         hash = (37 * hash) + STAGE_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getStageInfoListList().hashCode();
       }
-      hash = (37 * hash) + AFLBMHKMOEF_FIELD_NUMBER;
-      hash = (53 * hash) + getAFLBMHKMOEF();
+      hash = (37 * hash) + CNNBJNHPJEI_FIELD_NUMBER;
+      hash = (53 * hash) + getCNNBJNHPJEI();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -375,7 +1411,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
           stageInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        aFLBMHKMOEF_ = 0;
+        cNNBJNHPJEI_ = 0;
         return this;
       }
 
@@ -423,7 +1459,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.aFLBMHKMOEF_ = aFLBMHKMOEF_;
+          result.cNNBJNHPJEI_ = cNNBJNHPJEI_;
         }
       }
 
@@ -465,8 +1501,8 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
             }
           }
         }
-        if (other.getAFLBMHKMOEF() != 0) {
-          setAFLBMHKMOEF(other.getAFLBMHKMOEF());
+        if (other.getCNNBJNHPJEI() != 0) {
+          setCNNBJNHPJEI(other.getCNNBJNHPJEI());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -493,9 +1529,9 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN m =
+                emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.parser(),
+                        emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.parser(),
                         extensionRegistry);
                 if (stageInfoListBuilder_ == null) {
                   ensureStageInfoListIsMutable();
@@ -505,11 +1541,11 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
                 }
                 break;
               } // case 10
-              case 160000: {
-                aFLBMHKMOEF_ = input.readUInt32();
+              case 16: {
+                cNNBJNHPJEI_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
+              } // case 16
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,22 +1563,22 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN> stageInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry> stageInfoList_ =
         java.util.Collections.emptyList();
       private void ensureStageInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          stageInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN>(stageInfoList_);
+          stageInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry>(stageInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBNOrBuilder> stageInfoListBuilder_;
+          emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder> stageInfoListBuilder_;
 
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN> getStageInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry> getStageInfoListList() {
         if (stageInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(stageInfoList_);
         } else {
@@ -550,7 +1586,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public int getStageInfoListCount() {
         if (stageInfoListBuilder_ == null) {
@@ -560,9 +1596,9 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN getStageInfoList(int index) {
+      public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry getStageInfoList(int index) {
         if (stageInfoListBuilder_ == null) {
           return stageInfoList_.get(index);
         } else {
@@ -570,10 +1606,10 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder setStageInfoList(
-          int index, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN value) {
+          int index, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry value) {
         if (stageInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureStageInfoListIsMutable();
@@ -585,10 +1621,10 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder setStageInfoList(
-          int index, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder builderForValue) {
         if (stageInfoListBuilder_ == null) {
           ensureStageInfoListIsMutable();
           stageInfoList_.set(index, builderForValue.build());
@@ -599,9 +1635,9 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public Builder addStageInfoList(emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN value) {
+      public Builder addStageInfoList(emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry value) {
         if (stageInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureStageInfoListIsMutable();
@@ -613,10 +1649,10 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder addStageInfoList(
-          int index, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN value) {
+          int index, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry value) {
         if (stageInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureStageInfoListIsMutable();
@@ -628,10 +1664,10 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder addStageInfoList(
-          emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder builderForValue) {
+          emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder builderForValue) {
         if (stageInfoListBuilder_ == null) {
           ensureStageInfoListIsMutable();
           stageInfoList_.add(builderForValue.build());
@@ -642,10 +1678,10 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder addStageInfoList(
-          int index, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder builderForValue) {
         if (stageInfoListBuilder_ == null) {
           ensureStageInfoListIsMutable();
           stageInfoList_.add(index, builderForValue.build());
@@ -656,10 +1692,10 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder addAllStageInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry> values) {
         if (stageInfoListBuilder_ == null) {
           ensureStageInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -671,7 +1707,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder clearStageInfoList() {
         if (stageInfoListBuilder_ == null) {
@@ -684,7 +1720,7 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
       public Builder removeStageInfoList(int index) {
         if (stageInfoListBuilder_ == null) {
@@ -697,16 +1733,16 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder getStageInfoListBuilder(
+      public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder getStageInfoListBuilder(
           int index) {
         return internalGetStageInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBNOrBuilder getStageInfoListOrBuilder(
+      public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder getStageInfoListOrBuilder(
           int index) {
         if (stageInfoListBuilder_ == null) {
           return stageInfoList_.get(index);  } else {
@@ -714,9 +1750,9 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBNOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder> 
            getStageInfoListOrBuilderList() {
         if (stageInfoListBuilder_ != null) {
           return stageInfoListBuilder_.getMessageOrBuilderList();
@@ -725,33 +1761,33 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder addStageInfoListBuilder() {
+      public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder addStageInfoListBuilder() {
         return internalGetStageInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.getDefaultInstance());
+            emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder addStageInfoListBuilder(
+      public emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder addStageInfoListBuilder(
           int index) {
         return internalGetStageInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.getDefaultInstance());
+            index, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .CCINMGMEJBN stage_info_list = 1;</code>
+       * <code>repeated ._GoalChallengeDetailInfo.StageInfoEntry stage_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder> 
            getStageInfoListBuilderList() {
         return internalGetStageInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBNOrBuilder> 
+          emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder> 
           internalGetStageInfoListFieldBuilder() {
         if (stageInfoListBuilder_ == null) {
           stageInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBN.Builder, emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.CCINMGMEJBNOrBuilder>(
+              emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntry.Builder, emu.grasscutter.net.proto.GoalChallengeDetailInfo._GoalChallengeDetailInfo.StageInfoEntryOrBuilder>(
                   stageInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -761,34 +1797,34 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
         return stageInfoListBuilder_;
       }
 
-      private int aFLBMHKMOEF_ ;
+      private int cNNBJNHPJEI_ ;
       /**
-       * <code>uint32 AFLBMHKMOEF = 20000;</code>
-       * @return The aFLBMHKMOEF.
+       * <code>uint32 CNNBJNHPJEI = 2;</code>
+       * @return The cNNBJNHPJEI.
        */
       @java.lang.Override
-      public int getAFLBMHKMOEF() {
-        return aFLBMHKMOEF_;
+      public int getCNNBJNHPJEI() {
+        return cNNBJNHPJEI_;
       }
       /**
-       * <code>uint32 AFLBMHKMOEF = 20000;</code>
-       * @param value The aFLBMHKMOEF to set.
+       * <code>uint32 CNNBJNHPJEI = 2;</code>
+       * @param value The cNNBJNHPJEI to set.
        * @return This builder for chaining.
        */
-      public Builder setAFLBMHKMOEF(int value) {
+      public Builder setCNNBJNHPJEI(int value) {
 
-        aFLBMHKMOEF_ = value;
+        cNNBJNHPJEI_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 AFLBMHKMOEF = 20000;</code>
+       * <code>uint32 CNNBJNHPJEI = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAFLBMHKMOEF() {
+      public Builder clearCNNBJNHPJEI() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        aFLBMHKMOEF_ = 0;
+        cNNBJNHPJEI_ = 0;
         onChanged();
         return this;
       }
@@ -849,6 +1885,11 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__GoalChallengeDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__GoalChallengeDetailInfo_StageInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__GoalChallengeDetailInfo_StageInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -858,25 +1899,35 @@ public final class GoalChallengeDetailInfo extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\036_GoalChallengeDetailInfo.proto\032\021CCINMG" +
-      "MEJBN.proto\"X\n\030_GoalChallengeDetailInfo\022" +
-      "%\n\017stage_info_list\030\001 \003(\0132\014.CCINMGMEJBN\022\025" +
-      "\n\013AFLBMHKMOEF\030\240\234\001 \001(\rB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "\n\036_GoalChallengeDetailInfo.proto\032\021DGOFDD" +
+      "BBBPG.proto\"\361\001\n\030_GoalChallengeDetailInfo" +
+      "\022A\n\017stage_info_list\030\001 \003(\0132(._GoalChallen" +
+      "geDetailInfo.StageInfoEntry\022\023\n\013CNNBJNHPJ" +
+      "EI\030\002 \001(\r\032}\n\016StageInfoEntry\022\020\n\010stage_id\030\001" +
+      " \001(\r\022\017\n\007is_open\030\002 \001(\010\022\022\n\nbest_score\030\003 \001(" +
+      "\r\022\021\n\tis_finish\030\004 \001(\010\022!\n\013MBBKDJAENBC\030\005 \003(" +
+      "\0132\014.DGOFDDBBBPGB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.getDescriptor(),
         });
     internal_static__GoalChallengeDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__GoalChallengeDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__GoalChallengeDetailInfo_descriptor,
-        new java.lang.String[] { "StageInfoList", "AFLBMHKMOEF", });
+        new java.lang.String[] { "StageInfoList", "CNNBJNHPJEI", });
+    internal_static__GoalChallengeDetailInfo_StageInfoEntry_descriptor =
+      internal_static__GoalChallengeDetailInfo_descriptor.getNestedType(0);
+    internal_static__GoalChallengeDetailInfo_StageInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__GoalChallengeDetailInfo_StageInfoEntry_descriptor,
+        new java.lang.String[] { "StageId", "IsOpen", "BestScore", "IsFinish", "MBBKDJAENBC", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.CCINMGMEJBNOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.DGOFDDBBBPGOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

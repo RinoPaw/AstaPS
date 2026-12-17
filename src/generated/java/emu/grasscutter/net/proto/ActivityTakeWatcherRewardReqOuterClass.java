@@ -31,18 +31,22 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 activity_id = 8;</code>
-     * @return The activityId.
-     */
-    int getActivityId();
-
-    /**
-     * <code>uint32 watcher_id = 6;</code>
+     * <code>uint32 watcher_id = 2;</code>
      * @return The watcherId.
      */
     int getWatcherId();
+
+    /**
+     * <code>uint32 activity_id = 3;</code>
+     * @return The activityId.
+     */
+    int getActivityId();
   }
   /**
+   * <pre>
+   * CmdId: 8458
+   * </pre>
+   *
    * Protobuf type {@code ActivityTakeWatcherRewardReq}
    */
   public static final class ActivityTakeWatcherRewardReq extends
@@ -84,26 +88,26 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
               emu.grasscutter.net.proto.ActivityTakeWatcherRewardReqOuterClass.ActivityTakeWatcherRewardReq.class, emu.grasscutter.net.proto.ActivityTakeWatcherRewardReqOuterClass.ActivityTakeWatcherRewardReq.Builder.class);
     }
 
-    public static final int ACTIVITY_ID_FIELD_NUMBER = 8;
-    private int activityId_ = 0;
-    /**
-     * <code>uint32 activity_id = 8;</code>
-     * @return The activityId.
-     */
-    @java.lang.Override
-    public int getActivityId() {
-      return activityId_;
-    }
-
-    public static final int WATCHER_ID_FIELD_NUMBER = 6;
+    public static final int WATCHER_ID_FIELD_NUMBER = 2;
     private int watcherId_ = 0;
     /**
-     * <code>uint32 watcher_id = 6;</code>
+     * <code>uint32 watcher_id = 2;</code>
      * @return The watcherId.
      */
     @java.lang.Override
     public int getWatcherId() {
       return watcherId_;
+    }
+
+    public static final int ACTIVITY_ID_FIELD_NUMBER = 3;
+    private int activityId_ = 0;
+    /**
+     * <code>uint32 activity_id = 3;</code>
+     * @return The activityId.
+     */
+    @java.lang.Override
+    public int getActivityId() {
+      return activityId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (watcherId_ != 0) {
-        output.writeUInt32(6, watcherId_);
+        output.writeUInt32(2, watcherId_);
       }
       if (activityId_ != 0) {
-        output.writeUInt32(8, activityId_);
+        output.writeUInt32(3, activityId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
       int size = 0;
       if (watcherId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, watcherId_);
+          .computeUInt32Size(2, watcherId_);
       }
       if (activityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, activityId_);
+          .computeUInt32Size(3, activityId_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.ActivityTakeWatcherRewardReqOuterClass.ActivityTakeWatcherRewardReq other = (emu.grasscutter.net.proto.ActivityTakeWatcherRewardReqOuterClass.ActivityTakeWatcherRewardReq) obj;
 
-      if (getActivityId()
-          != other.getActivityId()) return false;
       if (getWatcherId()
           != other.getWatcherId()) return false;
+      if (getActivityId()
+          != other.getActivityId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ACTIVITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getActivityId();
       hash = (37 * hash) + WATCHER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getWatcherId();
+      hash = (37 * hash) + ACTIVITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getActivityId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8458
+     * </pre>
+     *
      * Protobuf type {@code ActivityTakeWatcherRewardReq}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        activityId_ = 0;
         watcherId_ = 0;
+        activityId_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
       private void buildPartial0(emu.grasscutter.net.proto.ActivityTakeWatcherRewardReqOuterClass.ActivityTakeWatcherRewardReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.activityId_ = activityId_;
+          result.watcherId_ = watcherId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.watcherId_ = watcherId_;
+          result.activityId_ = activityId_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ActivityTakeWatcherRewardReqOuterClass.ActivityTakeWatcherRewardReq other) {
         if (other == emu.grasscutter.net.proto.ActivityTakeWatcherRewardReqOuterClass.ActivityTakeWatcherRewardReq.getDefaultInstance()) return this;
-        if (other.getActivityId() != 0) {
-          setActivityId(other.getActivityId());
-        }
         if (other.getWatcherId() != 0) {
           setWatcherId(other.getWatcherId());
+        }
+        if (other.getActivityId() != 0) {
+          setActivityId(other.getActivityId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 16: {
                 watcherId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 64: {
-                activityId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
+              } // case 16
+              case 24: {
+                activityId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +432,9 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private int activityId_ ;
-      /**
-       * <code>uint32 activity_id = 8;</code>
-       * @return The activityId.
-       */
-      @java.lang.Override
-      public int getActivityId() {
-        return activityId_;
-      }
-      /**
-       * <code>uint32 activity_id = 8;</code>
-       * @param value The activityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setActivityId(int value) {
-
-        activityId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 activity_id = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearActivityId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        activityId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int watcherId_ ;
       /**
-       * <code>uint32 watcher_id = 6;</code>
+       * <code>uint32 watcher_id = 2;</code>
        * @return The watcherId.
        */
       @java.lang.Override
@@ -466,24 +442,56 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
         return watcherId_;
       }
       /**
-       * <code>uint32 watcher_id = 6;</code>
+       * <code>uint32 watcher_id = 2;</code>
        * @param value The watcherId to set.
        * @return This builder for chaining.
        */
       public Builder setWatcherId(int value) {
 
         watcherId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 watcher_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWatcherId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        watcherId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int activityId_ ;
+      /**
+       * <code>uint32 activity_id = 3;</code>
+       * @return The activityId.
+       */
+      @java.lang.Override
+      public int getActivityId() {
+        return activityId_;
+      }
+      /**
+       * <code>uint32 activity_id = 3;</code>
+       * @param value The activityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setActivityId(int value) {
+
+        activityId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 watcher_id = 6;</code>
+       * <code>uint32 activity_id = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearWatcherId() {
+      public Builder clearActivityId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        watcherId_ = 0;
+        activityId_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +562,8 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
   static {
     java.lang.String[] descriptorData = {
       "\n\"ActivityTakeWatcherRewardReq.proto\"G\n\034" +
-      "ActivityTakeWatcherRewardReq\022\023\n\013activity" +
-      "_id\030\010 \001(\r\022\022\n\nwatcher_id\030\006 \001(\rB\033\n\031emu.gra" +
+      "ActivityTakeWatcherRewardReq\022\022\n\nwatcher_" +
+      "id\030\002 \001(\r\022\023\n\013activity_id\030\003 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +575,7 @@ public final class ActivityTakeWatcherRewardReqOuterClass extends com.google.pro
     internal_static_ActivityTakeWatcherRewardReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ActivityTakeWatcherRewardReq_descriptor,
-        new java.lang.String[] { "ActivityId", "WatcherId", });
+        new java.lang.String[] { "WatcherId", "ActivityId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

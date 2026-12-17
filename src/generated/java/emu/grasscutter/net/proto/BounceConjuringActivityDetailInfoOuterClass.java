@@ -55,16 +55,16 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
         int index);
 
     /**
-     * <code>bool is_content_closed = 3;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
-
-    /**
      * <code>uint32 content_close_time = 2;</code>
      * @return The contentCloseTime.
      */
     int getContentCloseTime();
+
+    /**
+     * <code>bool is_content_closed = 3;</code>
+     * @return The isContentClosed.
+     */
+    boolean getIsContentClosed();
   }
   /**
    * Protobuf type {@code BounceConjuringActivityDetailInfo}
@@ -150,17 +150,6 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
       return chapterInfoList_.get(index);
     }
 
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 3;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 3;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
-    }
-
     public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 2;
     private int contentCloseTime_ = 0;
     /**
@@ -170,6 +159,17 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
     @java.lang.Override
     public int getContentCloseTime() {
       return contentCloseTime_;
+    }
+
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 3;
+    private boolean isContentClosed_ = false;
+    /**
+     * <code>bool is_content_closed = 3;</code>
+     * @return The isContentClosed.
+     */
+    @java.lang.Override
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -242,10 +242,10 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
 
       if (!getChapterInfoListList()
           .equals(other.getChapterInfoListList())) return false;
-      if (getIsContentClosed()
-          != other.getIsContentClosed()) return false;
       if (getContentCloseTime()
           != other.getContentCloseTime()) return false;
+      if (getIsContentClosed()
+          != other.getIsContentClosed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -261,11 +261,11 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
         hash = (37 * hash) + CHAPTER_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getChapterInfoListList().hashCode();
       }
+      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getContentCloseTime();
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
-      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentCloseTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -404,8 +404,8 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
           chapterInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        isContentClosed_ = false;
         contentCloseTime_ = 0;
+        isContentClosed_ = false;
         return this;
       }
 
@@ -453,10 +453,10 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
       private void buildPartial0(emu.grasscutter.net.proto.BounceConjuringActivityDetailInfoOuterClass.BounceConjuringActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          result.contentCloseTime_ = contentCloseTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.contentCloseTime_ = contentCloseTime_;
+          result.isContentClosed_ = isContentClosed_;
         }
       }
 
@@ -498,11 +498,11 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
             }
           }
         }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
-        }
         if (other.getContentCloseTime() != 0) {
           setContentCloseTime(other.getContentCloseTime());
+        }
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -543,12 +543,12 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
               } // case 10
               case 16: {
                 contentCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -802,38 +802,6 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
         return chapterInfoListBuilder_;
       }
 
-      private boolean isContentClosed_ ;
-      /**
-       * <code>bool is_content_closed = 3;</code>
-       * @return The isContentClosed.
-       */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
-      }
-      /**
-       * <code>bool is_content_closed = 3;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_content_closed = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isContentClosed_ = false;
-        onChanged();
-        return this;
-      }
-
       private int contentCloseTime_ ;
       /**
        * <code>uint32 content_close_time = 2;</code>
@@ -851,7 +819,7 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
       public Builder setContentCloseTime(int value) {
 
         contentCloseTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -860,8 +828,40 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
        * @return This builder for chaining.
        */
       public Builder clearContentCloseTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         contentCloseTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isContentClosed_ ;
+      /**
+       * <code>bool is_content_closed = 3;</code>
+       * @return The isContentClosed.
+       */
+      @java.lang.Override
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
+      }
+      /**
+       * <code>bool is_content_closed = 3;</code>
+       * @param value The isContentClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsContentClosed(boolean value) {
+
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_content_closed = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isContentClosed_ = false;
         onChanged();
         return this;
       }
@@ -935,8 +935,8 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
       "o\032 BounceConjuringChapterInfo.proto\"\222\001\n!" +
       "BounceConjuringActivityDetailInfo\0226\n\021cha" +
       "pter_info_list\030\001 \003(\0132\033.BounceConjuringCh" +
-      "apterInfo\022\031\n\021is_content_closed\030\003 \001(\010\022\032\n\022" +
-      "content_close_time\030\002 \001(\rB\033\n\031emu.grasscut" +
+      "apterInfo\022\032\n\022content_close_time\030\002 \001(\r\022\031\n" +
+      "\021is_content_closed\030\003 \001(\010B\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -949,7 +949,7 @@ public final class BounceConjuringActivityDetailInfoOuterClass extends com.googl
     internal_static_BounceConjuringActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BounceConjuringActivityDetailInfo_descriptor,
-        new java.lang.String[] { "ChapterInfoList", "IsContentClosed", "ContentCloseTime", });
+        new java.lang.String[] { "ChapterInfoList", "ContentCloseTime", "IsContentClosed", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BounceConjuringChapterInfoOuterClass.getDescriptor();
   }

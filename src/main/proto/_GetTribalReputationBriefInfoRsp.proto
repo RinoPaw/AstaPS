@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TribalReputationBriefInfo.proto";
+
+// CmdId: 308
+message _GetTribalReputationBriefInfoRsp {
+  repeated uint32 _taken_total_level_reward_list = 1;
+  int32 retcode = 11;
+  repeated _TribalReputationBriefInfo _tribal_reputation_brief_info_list = 12;
+  uint32 city_id = 14;
+}

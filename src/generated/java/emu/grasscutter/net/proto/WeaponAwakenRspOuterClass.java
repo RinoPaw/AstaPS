@@ -31,11 +31,17 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+     * <code>uint64 target_weapon_guid = 2;</code>
+     * @return The targetWeaponGuid.
+     */
+    long getTargetWeaponGuid();
+
+    /**
+     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
      */
     int getCurAffixLevelMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
      */
     boolean containsCurAffixLevelMap(
         int key);
@@ -46,28 +52,46 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getCurAffixLevelMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getCurAffixLevelMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
      */
     int getCurAffixLevelMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
      */
     int getCurAffixLevelMapOrThrow(
         int key);
 
     /**
-     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+     * <code>uint32 target_weapon_awaken_level = 5;</code>
+     * @return The targetWeaponAwakenLevel.
+     */
+    int getTargetWeaponAwakenLevel();
+
+    /**
+     * <code>uint64 avatar_guid = 9;</code>
+     * @return The avatarGuid.
+     */
+    long getAvatarGuid();
+
+    /**
+     * <code>int32 retcode = 12;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
      */
     int getOldAffixLevelMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
      */
     boolean containsOldAffixLevelMap(
         int key);
@@ -78,47 +102,27 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getOldAffixLevelMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getOldAffixLevelMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
      */
     int getOldAffixLevelMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
      */
     int getOldAffixLevelMapOrThrow(
         int key);
-
-    /**
-     * <code>uint64 avatar_guid = 7;</code>
-     * @return The avatarGuid.
-     */
-    long getAvatarGuid();
-
-    /**
-     * <code>uint64 target_weapon_guid = 4;</code>
-     * @return The targetWeaponGuid.
-     */
-    long getTargetWeaponGuid();
-
-    /**
-     * <code>int32 retcode = 14;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 target_weapon_awaken_level = 10;</code>
-     * @return The targetWeaponAwakenLevel.
-     */
-    int getTargetWeaponAwakenLevel();
   }
   /**
+   * <pre>
+   * CmdId: 2227
+   * </pre>
+   *
    * Protobuf type {@code WeaponAwakenRsp}
    */
   public static final class WeaponAwakenRsp extends
@@ -157,9 +161,9 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 13:
+        case 3:
           return internalGetCurAffixLevelMap();
-        case 1:
+        case 13:
           return internalGetOldAffixLevelMap();
         default:
           throw new RuntimeException(
@@ -174,7 +178,18 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.WeaponAwakenRspOuterClass.WeaponAwakenRsp.class, emu.grasscutter.net.proto.WeaponAwakenRspOuterClass.WeaponAwakenRsp.Builder.class);
     }
 
-    public static final int CUR_AFFIX_LEVEL_MAP_FIELD_NUMBER = 13;
+    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 2;
+    private long targetWeaponGuid_ = 0L;
+    /**
+     * <code>uint64 target_weapon_guid = 2;</code>
+     * @return The targetWeaponGuid.
+     */
+    @java.lang.Override
+    public long getTargetWeaponGuid() {
+      return targetWeaponGuid_;
+    }
+
+    public static final int CUR_AFFIX_LEVEL_MAP_FIELD_NUMBER = 3;
     private static final class CurAffixLevelMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -201,7 +216,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       return internalGetCurAffixLevelMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
      */
     @java.lang.Override
     public boolean containsCurAffixLevelMap(
@@ -218,14 +233,14 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       return getCurAffixLevelMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getCurAffixLevelMapMap() {
       return internalGetCurAffixLevelMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
      */
     @java.lang.Override
     public int getCurAffixLevelMapOrDefault(
@@ -237,7 +252,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+     * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
      */
     @java.lang.Override
     public int getCurAffixLevelMapOrThrow(
@@ -251,7 +266,40 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       return map.get(key);
     }
 
-    public static final int OLD_AFFIX_LEVEL_MAP_FIELD_NUMBER = 1;
+    public static final int TARGET_WEAPON_AWAKEN_LEVEL_FIELD_NUMBER = 5;
+    private int targetWeaponAwakenLevel_ = 0;
+    /**
+     * <code>uint32 target_weapon_awaken_level = 5;</code>
+     * @return The targetWeaponAwakenLevel.
+     */
+    @java.lang.Override
+    public int getTargetWeaponAwakenLevel() {
+      return targetWeaponAwakenLevel_;
+    }
+
+    public static final int AVATAR_GUID_FIELD_NUMBER = 9;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 9;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 12;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 12;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int OLD_AFFIX_LEVEL_MAP_FIELD_NUMBER = 13;
     private static final class OldAffixLevelMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -278,7 +326,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       return internalGetOldAffixLevelMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
      */
     @java.lang.Override
     public boolean containsOldAffixLevelMap(
@@ -295,14 +343,14 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       return getOldAffixLevelMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getOldAffixLevelMapMap() {
       return internalGetOldAffixLevelMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
      */
     @java.lang.Override
     public int getOldAffixLevelMapOrDefault(
@@ -314,7 +362,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+     * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
      */
     @java.lang.Override
     public int getOldAffixLevelMapOrThrow(
@@ -326,50 +374,6 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         throw new java.lang.IllegalArgumentException();
       }
       return map.get(key);
-    }
-
-    public static final int AVATAR_GUID_FIELD_NUMBER = 7;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 7;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
-
-    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 4;
-    private long targetWeaponGuid_ = 0L;
-    /**
-     * <code>uint64 target_weapon_guid = 4;</code>
-     * @return The targetWeaponGuid.
-     */
-    @java.lang.Override
-    public long getTargetWeaponGuid() {
-      return targetWeaponGuid_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 14;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 14;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int TARGET_WEAPON_AWAKEN_LEVEL_FIELD_NUMBER = 10;
-    private int targetWeaponAwakenLevel_ = 0;
-    /**
-     * <code>uint32 target_weapon_awaken_level = 10;</code>
-     * @return The targetWeaponAwakenLevel.
-     */
-    @java.lang.Override
-    public int getTargetWeaponAwakenLevel() {
-      return targetWeaponAwakenLevel_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -386,55 +390,37 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetOldAffixLevelMap(),
-          OldAffixLevelMapDefaultEntryHolder.defaultEntry,
-          1);
       if (targetWeaponGuid_ != 0L) {
-        output.writeUInt64(4, targetWeaponGuid_);
-      }
-      if (avatarGuid_ != 0L) {
-        output.writeUInt64(7, avatarGuid_);
-      }
-      if (targetWeaponAwakenLevel_ != 0) {
-        output.writeUInt32(10, targetWeaponAwakenLevel_);
+        output.writeUInt64(2, targetWeaponGuid_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetCurAffixLevelMap(),
           CurAffixLevelMapDefaultEntryHolder.defaultEntry,
-          13);
-      if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+          3);
+      if (targetWeaponAwakenLevel_ != 0) {
+        output.writeUInt32(5, targetWeaponAwakenLevel_);
       }
+      if (avatarGuid_ != 0L) {
+        output.writeUInt64(9, avatarGuid_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(12, retcode_);
+      }
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
+          internalGetOldAffixLevelMap(),
+          OldAffixLevelMapDefaultEntryHolder.defaultEntry,
+          13);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetOldAffixLevelMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        oldAffixLevelMap__ = OldAffixLevelMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(1, oldAffixLevelMap__);
-      }
       if (targetWeaponGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, targetWeaponGuid_);
-      }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(7, avatarGuid_);
-      }
-      if (targetWeaponAwakenLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, targetWeaponAwakenLevel_);
+          .computeUInt64Size(2, targetWeaponGuid_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetCurAffixLevelMap().getMap().entrySet()) {
@@ -444,11 +430,29 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(13, curAffixLevelMap__);
+            .computeMessageSize(3, curAffixLevelMap__);
+      }
+      if (targetWeaponAwakenLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, targetWeaponAwakenLevel_);
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(9, avatarGuid_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(12, retcode_);
+      }
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetOldAffixLevelMap().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        oldAffixLevelMap__ = OldAffixLevelMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(13, oldAffixLevelMap__);
       }
       return size;
     }
@@ -474,18 +478,18 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.WeaponAwakenRspOuterClass.WeaponAwakenRsp other = (emu.grasscutter.net.proto.WeaponAwakenRspOuterClass.WeaponAwakenRsp) obj;
 
-      if (!internalGetCurAffixLevelMap().equals(
-          other.internalGetCurAffixLevelMap())) return false;
-      if (!internalGetOldAffixLevelMap().equals(
-          other.internalGetOldAffixLevelMap())) return false;
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
       if (getTargetWeaponGuid()
           != other.getTargetWeaponGuid()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
+      if (!internalGetCurAffixLevelMap().equals(
+          other.internalGetCurAffixLevelMap())) return false;
       if (getTargetWeaponAwakenLevel()
           != other.getTargetWeaponAwakenLevel()) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (!internalGetOldAffixLevelMap().equals(
+          other.internalGetOldAffixLevelMap())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -497,24 +501,24 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TARGET_WEAPON_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getTargetWeaponGuid());
       if (!internalGetCurAffixLevelMap().getMap().isEmpty()) {
         hash = (37 * hash) + CUR_AFFIX_LEVEL_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetCurAffixLevelMap().hashCode();
       }
+      hash = (37 * hash) + TARGET_WEAPON_AWAKEN_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetWeaponAwakenLevel();
+      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAvatarGuid());
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (!internalGetOldAffixLevelMap().getMap().isEmpty()) {
         hash = (37 * hash) + OLD_AFFIX_LEVEL_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetOldAffixLevelMap().hashCode();
       }
-      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAvatarGuid());
-      hash = (37 * hash) + TARGET_WEAPON_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getTargetWeaponGuid());
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + TARGET_WEAPON_AWAKEN_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetWeaponAwakenLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -613,6 +617,10 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2227
+     * </pre>
+     *
      * Protobuf type {@code WeaponAwakenRsp}
      */
     public static final class Builder extends
@@ -628,9 +636,9 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 13:
+          case 3:
             return internalGetCurAffixLevelMap();
-          case 1:
+          case 13:
             return internalGetOldAffixLevelMap();
           default:
             throw new RuntimeException(
@@ -641,9 +649,9 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 13:
+          case 3:
             return internalGetMutableCurAffixLevelMap();
-          case 1:
+          case 13:
             return internalGetMutableOldAffixLevelMap();
           default:
             throw new RuntimeException(
@@ -672,12 +680,12 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableCurAffixLevelMap().clear();
-        internalGetMutableOldAffixLevelMap().clear();
-        avatarGuid_ = 0L;
         targetWeaponGuid_ = 0L;
-        retcode_ = 0;
+        internalGetMutableCurAffixLevelMap().clear();
         targetWeaponAwakenLevel_ = 0;
+        avatarGuid_ = 0L;
+        retcode_ = 0;
+        internalGetMutableOldAffixLevelMap().clear();
         return this;
       }
 
@@ -712,24 +720,24 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.WeaponAwakenRspOuterClass.WeaponAwakenRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.targetWeaponGuid_ = targetWeaponGuid_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.curAffixLevelMap_ = internalGetCurAffixLevelMap();
           result.curAffixLevelMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.oldAffixLevelMap_ = internalGetOldAffixLevelMap();
-          result.oldAffixLevelMap_.makeImmutable();
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.avatarGuid_ = avatarGuid_;
+          result.targetWeaponAwakenLevel_ = targetWeaponAwakenLevel_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.targetWeaponGuid_ = targetWeaponGuid_;
+          result.avatarGuid_ = avatarGuid_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.targetWeaponAwakenLevel_ = targetWeaponAwakenLevel_;
+          result.oldAffixLevelMap_ = internalGetOldAffixLevelMap();
+          result.oldAffixLevelMap_.makeImmutable();
         }
       }
 
@@ -745,24 +753,24 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WeaponAwakenRspOuterClass.WeaponAwakenRsp other) {
         if (other == emu.grasscutter.net.proto.WeaponAwakenRspOuterClass.WeaponAwakenRsp.getDefaultInstance()) return this;
-        internalGetMutableCurAffixLevelMap().mergeFrom(
-            other.internalGetCurAffixLevelMap());
-        bitField0_ |= 0x00000001;
-        internalGetMutableOldAffixLevelMap().mergeFrom(
-            other.internalGetOldAffixLevelMap());
-        bitField0_ |= 0x00000002;
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
-        }
         if (other.getTargetWeaponGuid() != 0L) {
           setTargetWeaponGuid(other.getTargetWeaponGuid());
+        }
+        internalGetMutableCurAffixLevelMap().mergeFrom(
+            other.internalGetCurAffixLevelMap());
+        bitField0_ |= 0x00000002;
+        if (other.getTargetWeaponAwakenLevel() != 0) {
+          setTargetWeaponAwakenLevel(other.getTargetWeaponAwakenLevel());
+        }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
-        if (other.getTargetWeaponAwakenLevel() != 0) {
-          setTargetWeaponAwakenLevel(other.getTargetWeaponAwakenLevel());
-        }
+        internalGetMutableOldAffixLevelMap().mergeFrom(
+            other.internalGetOldAffixLevelMap());
+        bitField0_ |= 0x00000020;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -787,44 +795,44 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 10: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                oldAffixLevelMap__ = input.readMessage(
-                    OldAffixLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableOldAffixLevelMap().getMutableMap().put(
-                    oldAffixLevelMap__.getKey(), oldAffixLevelMap__.getValue());
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 10
-              case 32: {
+              case 16: {
                 targetWeaponGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 56: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 80: {
-                targetWeaponAwakenLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 80
-              case 106: {
+              } // case 16
+              case 26: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 curAffixLevelMap__ = input.readMessage(
                     CurAffixLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableCurAffixLevelMap().getMutableMap().put(
                     curAffixLevelMap__.getKey(), curAffixLevelMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 106
-              case 112: {
+              } // case 26
+              case 40: {
+                targetWeaponAwakenLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 72: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 96: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 112
+              } // case 96
+              case 106: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                oldAffixLevelMap__ = input.readMessage(
+                    OldAffixLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableOldAffixLevelMap().getMutableMap().put(
+                    oldAffixLevelMap__.getKey(), oldAffixLevelMap__.getValue());
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -841,6 +849,38 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       private int bitField0_;
+
+      private long targetWeaponGuid_ ;
+      /**
+       * <code>uint64 target_weapon_guid = 2;</code>
+       * @return The targetWeaponGuid.
+       */
+      @java.lang.Override
+      public long getTargetWeaponGuid() {
+        return targetWeaponGuid_;
+      }
+      /**
+       * <code>uint64 target_weapon_guid = 2;</code>
+       * @param value The targetWeaponGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetWeaponGuid(long value) {
+
+        targetWeaponGuid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 target_weapon_guid = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetWeaponGuid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        targetWeaponGuid_ = 0L;
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> curAffixLevelMap_;
@@ -861,7 +901,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         if (!curAffixLevelMap_.isMutable()) {
           curAffixLevelMap_ = curAffixLevelMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return curAffixLevelMap_;
       }
@@ -869,7 +909,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         return internalGetCurAffixLevelMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
        */
       @java.lang.Override
       public boolean containsCurAffixLevelMap(
@@ -886,14 +926,14 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         return getCurAffixLevelMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getCurAffixLevelMapMap() {
         return internalGetCurAffixLevelMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
        */
       @java.lang.Override
       public int getCurAffixLevelMapOrDefault(
@@ -905,7 +945,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
        */
       @java.lang.Override
       public int getCurAffixLevelMapOrThrow(
@@ -919,13 +959,13 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         return map.get(key);
       }
       public Builder clearCurAffixLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         internalGetMutableCurAffixLevelMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
        */
       public Builder removeCurAffixLevelMap(
           int key) {
@@ -940,11 +980,11 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableCurAffixLevelMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return internalGetMutableCurAffixLevelMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
        */
       public Builder putCurAffixLevelMap(
           int key,
@@ -953,17 +993,113 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
 
         internalGetMutableCurAffixLevelMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 13;</code>
+       * <code>map&lt;uint32, uint32&gt; cur_affix_level_map = 3;</code>
        */
       public Builder putAllCurAffixLevelMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableCurAffixLevelMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
+        return this;
+      }
+
+      private int targetWeaponAwakenLevel_ ;
+      /**
+       * <code>uint32 target_weapon_awaken_level = 5;</code>
+       * @return The targetWeaponAwakenLevel.
+       */
+      @java.lang.Override
+      public int getTargetWeaponAwakenLevel() {
+        return targetWeaponAwakenLevel_;
+      }
+      /**
+       * <code>uint32 target_weapon_awaken_level = 5;</code>
+       * @param value The targetWeaponAwakenLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetWeaponAwakenLevel(int value) {
+
+        targetWeaponAwakenLevel_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 target_weapon_awaken_level = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetWeaponAwakenLevel() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        targetWeaponAwakenLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long avatarGuid_ ;
+      /**
+       * <code>uint64 avatar_guid = 9;</code>
+       * @return The avatarGuid.
+       */
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
+      }
+      /**
+       * <code>uint64 avatar_guid = 9;</code>
+       * @param value The avatarGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarGuid(long value) {
+
+        avatarGuid_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 avatar_guid = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarGuid() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        avatarGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        retcode_ = 0;
+        onChanged();
         return this;
       }
 
@@ -986,7 +1122,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         if (!oldAffixLevelMap_.isMutable()) {
           oldAffixLevelMap_ = oldAffixLevelMap_.copy();
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         onChanged();
         return oldAffixLevelMap_;
       }
@@ -994,7 +1130,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         return internalGetOldAffixLevelMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
        */
       @java.lang.Override
       public boolean containsOldAffixLevelMap(
@@ -1011,14 +1147,14 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         return getOldAffixLevelMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getOldAffixLevelMapMap() {
         return internalGetOldAffixLevelMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
        */
       @java.lang.Override
       public int getOldAffixLevelMapOrDefault(
@@ -1030,7 +1166,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
        */
       @java.lang.Override
       public int getOldAffixLevelMapOrThrow(
@@ -1044,13 +1180,13 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
         return map.get(key);
       }
       public Builder clearOldAffixLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000020);
         internalGetMutableOldAffixLevelMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
        */
       public Builder removeOldAffixLevelMap(
           int key) {
@@ -1065,11 +1201,11 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableOldAffixLevelMap() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         return internalGetMutableOldAffixLevelMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
        */
       public Builder putOldAffixLevelMap(
           int key,
@@ -1078,145 +1214,17 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
 
         internalGetMutableOldAffixLevelMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 1;</code>
+       * <code>map&lt;uint32, uint32&gt; old_affix_level_map = 13;</code>
        */
       public Builder putAllOldAffixLevelMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableOldAffixLevelMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000002;
-        return this;
-      }
-
-      private long avatarGuid_ ;
-      /**
-       * <code>uint64 avatar_guid = 7;</code>
-       * @return The avatarGuid.
-       */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
-      }
-      /**
-       * <code>uint64 avatar_guid = 7;</code>
-       * @param value The avatarGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarGuid(long value) {
-
-        avatarGuid_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 avatar_guid = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarGuid() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        avatarGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private long targetWeaponGuid_ ;
-      /**
-       * <code>uint64 target_weapon_guid = 4;</code>
-       * @return The targetWeaponGuid.
-       */
-      @java.lang.Override
-      public long getTargetWeaponGuid() {
-        return targetWeaponGuid_;
-      }
-      /**
-       * <code>uint64 target_weapon_guid = 4;</code>
-       * @param value The targetWeaponGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetWeaponGuid(long value) {
-
-        targetWeaponGuid_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 target_weapon_guid = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetWeaponGuid() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        targetWeaponGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int targetWeaponAwakenLevel_ ;
-      /**
-       * <code>uint32 target_weapon_awaken_level = 10;</code>
-       * @return The targetWeaponAwakenLevel.
-       */
-      @java.lang.Override
-      public int getTargetWeaponAwakenLevel() {
-        return targetWeaponAwakenLevel_;
-      }
-      /**
-       * <code>uint32 target_weapon_awaken_level = 10;</code>
-       * @param value The targetWeaponAwakenLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetWeaponAwakenLevel(int value) {
-
-        targetWeaponAwakenLevel_ = value;
         bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 target_weapon_awaken_level = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetWeaponAwakenLevel() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        targetWeaponAwakenLevel_ = 0;
-        onChanged();
         return this;
       }
 
@@ -1296,13 +1304,13 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025WeaponAwakenRsp.proto\"\363\002\n\017WeaponAwaken" +
-      "Rsp\022C\n\023cur_affix_level_map\030\r \003(\0132&.Weapo" +
-      "nAwakenRsp.CurAffixLevelMapEntry\022C\n\023old_" +
-      "affix_level_map\030\001 \003(\0132&.WeaponAwakenRsp." +
-      "OldAffixLevelMapEntry\022\023\n\013avatar_guid\030\007 \001" +
-      "(\004\022\032\n\022target_weapon_guid\030\004 \001(\004\022\017\n\007retcod" +
-      "e\030\016 \001(\005\022\"\n\032target_weapon_awaken_level\030\n " +
-      "\001(\r\0327\n\025CurAffixLevelMapEntry\022\013\n\003key\030\001 \001(" +
+      "Rsp\022\032\n\022target_weapon_guid\030\002 \001(\004\022C\n\023cur_a" +
+      "ffix_level_map\030\003 \003(\0132&.WeaponAwakenRsp.C" +
+      "urAffixLevelMapEntry\022\"\n\032target_weapon_aw" +
+      "aken_level\030\005 \001(\r\022\023\n\013avatar_guid\030\t \001(\004\022\017\n" +
+      "\007retcode\030\014 \001(\005\022C\n\023old_affix_level_map\030\r " +
+      "\003(\0132&.WeaponAwakenRsp.OldAffixLevelMapEn" +
+      "try\0327\n\025CurAffixLevelMapEntry\022\013\n\003key\030\001 \001(" +
       "\r\022\r\n\005value\030\002 \001(\r:\0028\001\0327\n\025OldAffixLevelMap" +
       "Entry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
@@ -1316,7 +1324,7 @@ public final class WeaponAwakenRspOuterClass extends com.google.protobuf.Generat
     internal_static_WeaponAwakenRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WeaponAwakenRsp_descriptor,
-        new java.lang.String[] { "CurAffixLevelMap", "OldAffixLevelMap", "AvatarGuid", "TargetWeaponGuid", "Retcode", "TargetWeaponAwakenLevel", });
+        new java.lang.String[] { "TargetWeaponGuid", "CurAffixLevelMap", "TargetWeaponAwakenLevel", "AvatarGuid", "Retcode", "OldAffixLevelMap", });
     internal_static_WeaponAwakenRsp_CurAffixLevelMapEntry_descriptor =
       internal_static_WeaponAwakenRsp_descriptor.getNestedType(0);
     internal_static_WeaponAwakenRsp_CurAffixLevelMapEntry_fieldAccessorTable = new

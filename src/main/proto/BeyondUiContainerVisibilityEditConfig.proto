@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IDPKAOCICNE.proto";
+
+message BeyondUiContainerVisibilityEditConfig {
+  repeated IDPKAOCICNE OBFJDKEIKNO = 1;
+  bool IPOIKLPBOMG = 2;
+}

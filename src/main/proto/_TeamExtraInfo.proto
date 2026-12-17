@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTeam.proto";
+import "NPIANBEODEP.proto";
+
+message _TeamExtraInfo {
+  BeyondTeam status = 1;
+  bool IFGJCDGIBIF = 2;
+  NPIANBEODEP PLNHHIILHBJ = 3;
+}

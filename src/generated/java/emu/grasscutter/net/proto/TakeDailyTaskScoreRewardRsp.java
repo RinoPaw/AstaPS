@@ -31,76 +31,80 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-     * @return A list containing the exceededItemTypeList.
-     */
-    java.util.List<java.lang.Integer> getExceededItemTypeListList();
-    /**
-     * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-     * @return The count of exceededItemTypeList.
-     */
-    int getExceededItemTypeListCount();
-    /**
-     * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The exceededItemTypeList at the given index.
-     */
-    int getExceededItemTypeList(int index);
-
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
-        getItemListList();
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    int getItemListCount();
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getItemListOrBuilderList();
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated uint32 exceeded_item_list = 20001;</code>
-     * @return A list containing the exceededItemList.
-     */
-    java.util.List<java.lang.Integer> getExceededItemListList();
-    /**
-     * <code>repeated uint32 exceeded_item_list = 20001;</code>
-     * @return The count of exceededItemList.
-     */
-    int getExceededItemListCount();
-    /**
-     * <code>repeated uint32 exceeded_item_list = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The exceededItemList at the given index.
-     */
-    int getExceededItemList(int index);
-
-    /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>bool _is_claim_daily_attendance = 6;</code>
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
+        getItemListList();
+    /**
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
+    /**
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    int getItemListCount();
+    /**
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getItemListOrBuilderList();
+    /**
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+     * @return A list containing the fBNGBNEGKDL.
+     */
+    java.util.List<java.lang.Integer> getFBNGBNEGKDLList();
+    /**
+     * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+     * @return The count of fBNGBNEGKDL.
+     */
+    int getFBNGBNEGKDLCount();
+    /**
+     * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+     * @param index The index of the element to return.
+     * @return The fBNGBNEGKDL at the given index.
+     */
+    int getFBNGBNEGKDL(int index);
+
+    /**
+     * <code>bool _is_claim_daily_attendance = 10;</code>
      * @return The isClaimDailyAttendance.
      */
     boolean getIsClaimDailyAttendance();
+
+    /**
+     * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+     * @return A list containing the bMOJCJKAAFE.
+     */
+    java.util.List<java.lang.Integer> getBMOJCJKAAFEList();
+    /**
+     * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+     * @return The count of bMOJCJKAAFE.
+     */
+    int getBMOJCJKAAFECount();
+    /**
+     * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+     * @param index The index of the element to return.
+     * @return The bMOJCJKAAFE at the given index.
+     */
+    int getBMOJCJKAAFE(int index);
   }
   /**
+   * <pre>
+   * CmdId: 3837
+   * </pre>
+   *
    * Protobuf type {@code _TakeDailyTaskScoreRewardRsp}
    */
   public static final class _TakeDailyTaskScoreRewardRsp extends
@@ -122,9 +126,9 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       super(builder);
     }
     private _TakeDailyTaskScoreRewardRsp() {
-      exceededItemTypeList_ = emptyIntList();
       itemList_ = java.util.Collections.emptyList();
-      exceededItemList_ = emptyIntList();
+      fBNGBNEGKDL_ = emptyIntList();
+      bMOJCJKAAFE_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -145,111 +149,10 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.TakeDailyTaskScoreRewardRsp._TakeDailyTaskScoreRewardRsp.class, emu.grasscutter.net.proto.TakeDailyTaskScoreRewardRsp._TakeDailyTaskScoreRewardRsp.Builder.class);
     }
 
-    public static final int EXCEEDED_ITEM_TYPE_LIST_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList exceededItemTypeList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-     * @return A list containing the exceededItemTypeList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getExceededItemTypeListList() {
-      return exceededItemTypeList_;
-    }
-    /**
-     * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-     * @return The count of exceededItemTypeList.
-     */
-    public int getExceededItemTypeListCount() {
-      return exceededItemTypeList_.size();
-    }
-    /**
-     * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The exceededItemTypeList at the given index.
-     */
-    public int getExceededItemTypeList(int index) {
-      return exceededItemTypeList_.getInt(index);
-    }
-    private int exceededItemTypeListMemoizedSerializedSize = -1;
-
-    public static final int ITEM_LIST_FIELD_NUMBER = 12;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
-      return itemList_;
-    }
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getItemListOrBuilderList() {
-      return itemList_;
-    }
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    @java.lang.Override
-    public int getItemListCount() {
-      return itemList_.size();
-    }
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
-      return itemList_.get(index);
-    }
-    /**
-     * <code>repeated .ItemParam item_list = 12;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
-        int index) {
-      return itemList_.get(index);
-    }
-
-    public static final int EXCEEDED_ITEM_LIST_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList exceededItemList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 exceeded_item_list = 20001;</code>
-     * @return A list containing the exceededItemList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getExceededItemListList() {
-      return exceededItemList_;
-    }
-    /**
-     * <code>repeated uint32 exceeded_item_list = 20001;</code>
-     * @return The count of exceededItemList.
-     */
-    public int getExceededItemListCount() {
-      return exceededItemList_.size();
-    }
-    /**
-     * <code>repeated uint32 exceeded_item_list = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The exceededItemList at the given index.
-     */
-    public int getExceededItemList(int index) {
-      return exceededItemList_.getInt(index);
-    }
-    private int exceededItemListMemoizedSerializedSize = -1;
-
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -257,16 +160,117 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       return retcode_;
     }
 
-    public static final int _IS_CLAIM_DAILY_ATTENDANCE_FIELD_NUMBER = 6;
+    public static final int ITEM_LIST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
+    /**
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
+      return itemList_;
+    }
+    /**
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getItemListOrBuilderList() {
+      return itemList_;
+    }
+    /**
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    @java.lang.Override
+    public int getItemListCount() {
+      return itemList_.size();
+    }
+    /**
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
+      return itemList_.get(index);
+    }
+    /**
+     * <code>repeated .ItemParam item_list = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
+        int index) {
+      return itemList_.get(index);
+    }
+
+    public static final int FBNGBNEGKDL_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList fBNGBNEGKDL_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+     * @return A list containing the fBNGBNEGKDL.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getFBNGBNEGKDLList() {
+      return fBNGBNEGKDL_;
+    }
+    /**
+     * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+     * @return The count of fBNGBNEGKDL.
+     */
+    public int getFBNGBNEGKDLCount() {
+      return fBNGBNEGKDL_.size();
+    }
+    /**
+     * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+     * @param index The index of the element to return.
+     * @return The fBNGBNEGKDL at the given index.
+     */
+    public int getFBNGBNEGKDL(int index) {
+      return fBNGBNEGKDL_.getInt(index);
+    }
+    private int fBNGBNEGKDLMemoizedSerializedSize = -1;
+
+    public static final int _IS_CLAIM_DAILY_ATTENDANCE_FIELD_NUMBER = 10;
     private boolean IsClaimDailyAttendance_ = false;
     /**
-     * <code>bool _is_claim_daily_attendance = 6;</code>
+     * <code>bool _is_claim_daily_attendance = 10;</code>
      * @return The isClaimDailyAttendance.
      */
     @java.lang.Override
     public boolean getIsClaimDailyAttendance() {
       return IsClaimDailyAttendance_;
     }
+
+    public static final int BMOJCJKAAFE_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList bMOJCJKAAFE_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+     * @return A list containing the bMOJCJKAAFE.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getBMOJCJKAAFEList() {
+      return bMOJCJKAAFE_;
+    }
+    /**
+     * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+     * @return The count of bMOJCJKAAFE.
+     */
+    public int getBMOJCJKAAFECount() {
+      return bMOJCJKAAFE_.size();
+    }
+    /**
+     * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+     * @param index The index of the element to return.
+     * @return The bMOJCJKAAFE at the given index.
+     */
+    public int getBMOJCJKAAFE(int index) {
+      return bMOJCJKAAFE_.getInt(index);
+    }
+    private int bMOJCJKAAFEMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -284,27 +288,27 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
                         throws java.io.IOException {
       getSerializedSize();
       if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
-      }
-      if (IsClaimDailyAttendance_ != false) {
-        output.writeBool(6, IsClaimDailyAttendance_);
+        output.writeInt32(1, retcode_);
       }
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(12, itemList_.get(i));
+        output.writeMessage(6, itemList_.get(i));
       }
-      if (getExceededItemTypeListList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(exceededItemTypeListMemoizedSerializedSize);
+      if (getFBNGBNEGKDLList().size() > 0) {
+        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(fBNGBNEGKDLMemoizedSerializedSize);
       }
-      for (int i = 0; i < exceededItemTypeList_.size(); i++) {
-        output.writeUInt32NoTag(exceededItemTypeList_.getInt(i));
+      for (int i = 0; i < fBNGBNEGKDL_.size(); i++) {
+        output.writeUInt32NoTag(fBNGBNEGKDL_.getInt(i));
       }
-      if (getExceededItemListList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(exceededItemListMemoizedSerializedSize);
+      if (IsClaimDailyAttendance_ != false) {
+        output.writeBool(10, IsClaimDailyAttendance_);
       }
-      for (int i = 0; i < exceededItemList_.size(); i++) {
-        output.writeUInt32NoTag(exceededItemList_.getInt(i));
+      if (getBMOJCJKAAFEList().size() > 0) {
+        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(bMOJCJKAAFEMemoizedSerializedSize);
+      }
+      for (int i = 0; i < bMOJCJKAAFE_.size(); i++) {
+        output.writeUInt32NoTag(bMOJCJKAAFE_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -312,11 +316,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
-      }
-      if (IsClaimDailyAttendance_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, IsClaimDailyAttendance_);
+          .computeInt32Size(1, retcode_);
       }
 
           {
@@ -329,31 +329,35 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
           }
       {
         int dataSize = 0;
-        for (int i = 0; i < exceededItemTypeList_.size(); i++) {
+        for (int i = 0; i < fBNGBNEGKDL_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(exceededItemTypeList_.getInt(i));
+            .computeUInt32SizeNoTag(fBNGBNEGKDL_.getInt(i));
         }
         size += dataSize;
-        if (!getExceededItemTypeListList().isEmpty()) {
-          size += 3;
+        if (!getFBNGBNEGKDLList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        exceededItemTypeListMemoizedSerializedSize = dataSize;
+        fBNGBNEGKDLMemoizedSerializedSize = dataSize;
+      }
+      if (IsClaimDailyAttendance_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(10, IsClaimDailyAttendance_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < exceededItemList_.size(); i++) {
+        for (int i = 0; i < bMOJCJKAAFE_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(exceededItemList_.getInt(i));
+            .computeUInt32SizeNoTag(bMOJCJKAAFE_.getInt(i));
         }
         size += dataSize;
-        if (!getExceededItemListList().isEmpty()) {
-          size += 3;
+        if (!getBMOJCJKAAFEList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        exceededItemListMemoizedSerializedSize = dataSize;
+        bMOJCJKAAFEMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -379,16 +383,16 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.TakeDailyTaskScoreRewardRsp._TakeDailyTaskScoreRewardRsp other = (emu.grasscutter.net.proto.TakeDailyTaskScoreRewardRsp._TakeDailyTaskScoreRewardRsp) obj;
 
-      if (!getExceededItemTypeListList()
-          .equals(other.getExceededItemTypeListList())) return false;
-      if (!getItemListList()
-          .equals(other.getItemListList())) return false;
-      if (!getExceededItemListList()
-          .equals(other.getExceededItemListList())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getItemListList()
+          .equals(other.getItemListList())) return false;
+      if (!getFBNGBNEGKDLList()
+          .equals(other.getFBNGBNEGKDLList())) return false;
       if (getIsClaimDailyAttendance()
           != other.getIsClaimDailyAttendance()) return false;
+      if (!getBMOJCJKAAFEList()
+          .equals(other.getBMOJCJKAAFEList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -400,23 +404,23 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getExceededItemTypeListCount() > 0) {
-        hash = (37 * hash) + EXCEEDED_ITEM_TYPE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getExceededItemTypeListList().hashCode();
-      }
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getItemListCount() > 0) {
         hash = (37 * hash) + ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemListList().hashCode();
       }
-      if (getExceededItemListCount() > 0) {
-        hash = (37 * hash) + EXCEEDED_ITEM_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getExceededItemListList().hashCode();
+      if (getFBNGBNEGKDLCount() > 0) {
+        hash = (37 * hash) + FBNGBNEGKDL_FIELD_NUMBER;
+        hash = (53 * hash) + getFBNGBNEGKDLList().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + _IS_CLAIM_DAILY_ATTENDANCE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsClaimDailyAttendance());
+      if (getBMOJCJKAAFECount() > 0) {
+        hash = (37 * hash) + BMOJCJKAAFE_FIELD_NUMBER;
+        hash = (53 * hash) + getBMOJCJKAAFEList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -515,6 +519,10 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3837
+     * </pre>
+     *
      * Protobuf type {@code _TakeDailyTaskScoreRewardRsp}
      */
     public static final class Builder extends
@@ -548,7 +556,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        exceededItemTypeList_ = emptyIntList();
+        retcode_ = 0;
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
         } else {
@@ -556,9 +564,9 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
           itemListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
-        exceededItemList_ = emptyIntList();
-        retcode_ = 0;
+        fBNGBNEGKDL_ = emptyIntList();
         IsClaimDailyAttendance_ = false;
+        bMOJCJKAAFE_ = emptyIntList();
         return this;
       }
 
@@ -606,18 +614,18 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.TakeDailyTaskScoreRewardRsp._TakeDailyTaskScoreRewardRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          exceededItemTypeList_.makeImmutable();
-          result.exceededItemTypeList_ = exceededItemTypeList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          exceededItemList_.makeImmutable();
-          result.exceededItemList_ = exceededItemList_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.retcode_ = retcode_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          fBNGBNEGKDL_.makeImmutable();
+          result.fBNGBNEGKDL_ = fBNGBNEGKDL_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.IsClaimDailyAttendance_ = IsClaimDailyAttendance_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          bMOJCJKAAFE_.makeImmutable();
+          result.bMOJCJKAAFE_ = bMOJCJKAAFE_;
         }
       }
 
@@ -633,16 +641,8 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TakeDailyTaskScoreRewardRsp._TakeDailyTaskScoreRewardRsp other) {
         if (other == emu.grasscutter.net.proto.TakeDailyTaskScoreRewardRsp._TakeDailyTaskScoreRewardRsp.getDefaultInstance()) return this;
-        if (!other.exceededItemTypeList_.isEmpty()) {
-          if (exceededItemTypeList_.isEmpty()) {
-            exceededItemTypeList_ = other.exceededItemTypeList_;
-            exceededItemTypeList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureExceededItemTypeListIsMutable();
-            exceededItemTypeList_.addAll(other.exceededItemTypeList_);
-          }
-          onChanged();
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         if (itemListBuilder_ == null) {
           if (!other.itemList_.isEmpty()) {
@@ -670,22 +670,30 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
             }
           }
         }
-        if (!other.exceededItemList_.isEmpty()) {
-          if (exceededItemList_.isEmpty()) {
-            exceededItemList_ = other.exceededItemList_;
-            exceededItemList_.makeImmutable();
+        if (!other.fBNGBNEGKDL_.isEmpty()) {
+          if (fBNGBNEGKDL_.isEmpty()) {
+            fBNGBNEGKDL_ = other.fBNGBNEGKDL_;
+            fBNGBNEGKDL_.makeImmutable();
             bitField0_ |= 0x00000004;
           } else {
-            ensureExceededItemListIsMutable();
-            exceededItemList_.addAll(other.exceededItemList_);
+            ensureFBNGBNEGKDLIsMutable();
+            fBNGBNEGKDL_.addAll(other.fBNGBNEGKDL_);
           }
           onChanged();
         }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getIsClaimDailyAttendance() != false) {
           setIsClaimDailyAttendance(other.getIsClaimDailyAttendance());
+        }
+        if (!other.bMOJCJKAAFE_.isEmpty()) {
+          if (bMOJCJKAAFE_.isEmpty()) {
+            bMOJCJKAAFE_ = other.bMOJCJKAAFE_;
+            bMOJCJKAAFE_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureBMOJCJKAAFEIsMutable();
+            bMOJCJKAAFE_.addAll(other.bMOJCJKAAFE_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -711,17 +719,12 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 48: {
-                IsClaimDailyAttendance_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 48
-              case 98: {
+              } // case 8
+              case 50: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -733,39 +736,44 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
                   itemListBuilder_.addMessage(m);
                 }
                 break;
+              } // case 50
+              case 72: {
+                int v = input.readUInt32();
+                ensureFBNGBNEGKDLIsMutable();
+                fBNGBNEGKDL_.addInt(v);
+                break;
+              } // case 72
+              case 74: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureFBNGBNEGKDLIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  fBNGBNEGKDL_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 74
+              case 80: {
+                IsClaimDailyAttendance_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 80
+              case 96: {
+                int v = input.readUInt32();
+                ensureBMOJCJKAAFEIsMutable();
+                bMOJCJKAAFE_.addInt(v);
+                break;
+              } // case 96
+              case 98: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureBMOJCJKAAFEIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  bMOJCJKAAFE_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
               } // case 98
-              case 160000: {
-                int v = input.readUInt32();
-                ensureExceededItemTypeListIsMutable();
-                exceededItemTypeList_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureExceededItemTypeListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  exceededItemTypeList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureExceededItemListIsMutable();
-                exceededItemList_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureExceededItemListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  exceededItemList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -783,86 +791,34 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList exceededItemTypeList_ = emptyIntList();
-      private void ensureExceededItemTypeListIsMutable() {
-        if (!exceededItemTypeList_.isModifiable()) {
-          exceededItemTypeList_ = makeMutableCopy(exceededItemTypeList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int retcode_ ;
       /**
-       * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-       * @return A list containing the exceededItemTypeList.
+       * <code>int32 retcode = 1;</code>
+       * @return The retcode.
        */
-      public java.util.List<java.lang.Integer>
-          getExceededItemTypeListList() {
-        exceededItemTypeList_.makeImmutable();
-        return exceededItemTypeList_;
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
       }
       /**
-       * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-       * @return The count of exceededItemTypeList.
-       */
-      public int getExceededItemTypeListCount() {
-        return exceededItemTypeList_.size();
-      }
-      /**
-       * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The exceededItemTypeList at the given index.
-       */
-      public int getExceededItemTypeList(int index) {
-        return exceededItemTypeList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The exceededItemTypeList to set.
+       * <code>int32 retcode = 1;</code>
+       * @param value The retcode to set.
        * @return This builder for chaining.
        */
-      public Builder setExceededItemTypeList(
-          int index, int value) {
+      public Builder setRetcode(int value) {
 
-        ensureExceededItemTypeListIsMutable();
-        exceededItemTypeList_.setInt(index, value);
+        retcode_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-       * @param value The exceededItemTypeList to add.
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addExceededItemTypeList(int value) {
-
-        ensureExceededItemTypeListIsMutable();
-        exceededItemTypeList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-       * @param values The exceededItemTypeList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllExceededItemTypeList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureExceededItemTypeListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, exceededItemTypeList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 exceeded_item_type_list = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearExceededItemTypeList() {
-        exceededItemTypeList_ = emptyIntList();
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -880,7 +836,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -890,7 +846,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -900,7 +856,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -910,7 +866,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -925,7 +881,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -939,7 +895,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -953,7 +909,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -968,7 +924,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -982,7 +938,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -996,7 +952,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -1011,7 +967,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
@@ -1024,7 +980,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -1037,14 +993,14 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -1054,7 +1010,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -1065,14 +1021,14 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -1080,7 +1036,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 12;</code>
+       * <code>repeated .ItemParam item_list = 6;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -1101,125 +1057,93 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return itemListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList exceededItemList_ = emptyIntList();
-      private void ensureExceededItemListIsMutable() {
-        if (!exceededItemList_.isModifiable()) {
-          exceededItemList_ = makeMutableCopy(exceededItemList_);
+      private com.google.protobuf.Internal.IntList fBNGBNEGKDL_ = emptyIntList();
+      private void ensureFBNGBNEGKDLIsMutable() {
+        if (!fBNGBNEGKDL_.isModifiable()) {
+          fBNGBNEGKDL_ = makeMutableCopy(fBNGBNEGKDL_);
         }
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 exceeded_item_list = 20001;</code>
-       * @return A list containing the exceededItemList.
+       * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+       * @return A list containing the fBNGBNEGKDL.
        */
       public java.util.List<java.lang.Integer>
-          getExceededItemListList() {
-        exceededItemList_.makeImmutable();
-        return exceededItemList_;
+          getFBNGBNEGKDLList() {
+        fBNGBNEGKDL_.makeImmutable();
+        return fBNGBNEGKDL_;
       }
       /**
-       * <code>repeated uint32 exceeded_item_list = 20001;</code>
-       * @return The count of exceededItemList.
+       * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+       * @return The count of fBNGBNEGKDL.
        */
-      public int getExceededItemListCount() {
-        return exceededItemList_.size();
+      public int getFBNGBNEGKDLCount() {
+        return fBNGBNEGKDL_.size();
       }
       /**
-       * <code>repeated uint32 exceeded_item_list = 20001;</code>
+       * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
        * @param index The index of the element to return.
-       * @return The exceededItemList at the given index.
+       * @return The fBNGBNEGKDL at the given index.
        */
-      public int getExceededItemList(int index) {
-        return exceededItemList_.getInt(index);
+      public int getFBNGBNEGKDL(int index) {
+        return fBNGBNEGKDL_.getInt(index);
       }
       /**
-       * <code>repeated uint32 exceeded_item_list = 20001;</code>
+       * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
        * @param index The index to set the value at.
-       * @param value The exceededItemList to set.
+       * @param value The fBNGBNEGKDL to set.
        * @return This builder for chaining.
        */
-      public Builder setExceededItemList(
+      public Builder setFBNGBNEGKDL(
           int index, int value) {
 
-        ensureExceededItemListIsMutable();
-        exceededItemList_.setInt(index, value);
+        ensureFBNGBNEGKDLIsMutable();
+        fBNGBNEGKDL_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 exceeded_item_list = 20001;</code>
-       * @param value The exceededItemList to add.
+       * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+       * @param value The fBNGBNEGKDL to add.
        * @return This builder for chaining.
        */
-      public Builder addExceededItemList(int value) {
+      public Builder addFBNGBNEGKDL(int value) {
 
-        ensureExceededItemListIsMutable();
-        exceededItemList_.addInt(value);
+        ensureFBNGBNEGKDLIsMutable();
+        fBNGBNEGKDL_.addInt(value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 exceeded_item_list = 20001;</code>
-       * @param values The exceededItemList to add.
+       * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
+       * @param values The fBNGBNEGKDL to add.
        * @return This builder for chaining.
        */
-      public Builder addAllExceededItemList(
+      public Builder addAllFBNGBNEGKDL(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureExceededItemListIsMutable();
+        ensureFBNGBNEGKDLIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, exceededItemList_);
+            values, fBNGBNEGKDL_);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 exceeded_item_list = 20001;</code>
+       * <code>repeated uint32 FBNGBNEGKDL = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearExceededItemList() {
-        exceededItemList_ = emptyIntList();
+      public Builder clearFBNGBNEGKDL() {
+        fBNGBNEGKDL_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        retcode_ = 0;
         onChanged();
         return this;
       }
 
       private boolean IsClaimDailyAttendance_ ;
       /**
-       * <code>bool _is_claim_daily_attendance = 6;</code>
+       * <code>bool _is_claim_daily_attendance = 10;</code>
        * @return The isClaimDailyAttendance.
        */
       @java.lang.Override
@@ -1227,24 +1151,108 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
         return IsClaimDailyAttendance_;
       }
       /**
-       * <code>bool _is_claim_daily_attendance = 6;</code>
+       * <code>bool _is_claim_daily_attendance = 10;</code>
        * @param value The isClaimDailyAttendance to set.
        * @return This builder for chaining.
        */
       public Builder setIsClaimDailyAttendance(boolean value) {
 
         IsClaimDailyAttendance_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool _is_claim_daily_attendance = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsClaimDailyAttendance() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        IsClaimDailyAttendance_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList bMOJCJKAAFE_ = emptyIntList();
+      private void ensureBMOJCJKAAFEIsMutable() {
+        if (!bMOJCJKAAFE_.isModifiable()) {
+          bMOJCJKAAFE_ = makeMutableCopy(bMOJCJKAAFE_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+       * @return A list containing the bMOJCJKAAFE.
+       */
+      public java.util.List<java.lang.Integer>
+          getBMOJCJKAAFEList() {
+        bMOJCJKAAFE_.makeImmutable();
+        return bMOJCJKAAFE_;
+      }
+      /**
+       * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+       * @return The count of bMOJCJKAAFE.
+       */
+      public int getBMOJCJKAAFECount() {
+        return bMOJCJKAAFE_.size();
+      }
+      /**
+       * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+       * @param index The index of the element to return.
+       * @return The bMOJCJKAAFE at the given index.
+       */
+      public int getBMOJCJKAAFE(int index) {
+        return bMOJCJKAAFE_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+       * @param index The index to set the value at.
+       * @param value The bMOJCJKAAFE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBMOJCJKAAFE(
+          int index, int value) {
+
+        ensureBMOJCJKAAFEIsMutable();
+        bMOJCJKAAFE_.setInt(index, value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool _is_claim_daily_attendance = 6;</code>
+       * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+       * @param value The bMOJCJKAAFE to add.
        * @return This builder for chaining.
        */
-      public Builder clearIsClaimDailyAttendance() {
+      public Builder addBMOJCJKAAFE(int value) {
+
+        ensureBMOJCJKAAFEIsMutable();
+        bMOJCJKAAFE_.addInt(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+       * @param values The bMOJCJKAAFE to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBMOJCJKAAFE(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureBMOJCJKAAFEIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, bMOJCJKAAFE_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BMOJCJKAAFE = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBMOJCJKAAFE() {
+        bMOJCJKAAFE_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
-        IsClaimDailyAttendance_ = false;
         onChanged();
         return this;
       }
@@ -1315,12 +1323,12 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\"_TakeDailyTaskScoreRewardRsp.proto\032\017It" +
-      "emParam.proto\"\263\001\n\034_TakeDailyTaskScoreRew" +
-      "ardRsp\022!\n\027exceeded_item_type_list\030\240\234\001 \003(" +
-      "\r\022\035\n\titem_list\030\014 \003(\0132\n.ItemParam\022\034\n\022exce" +
-      "eded_item_list\030\241\234\001 \003(\r\022\017\n\007retcode\030\003 \001(\005\022" +
-      "\"\n\032_is_claim_daily_attendance\030\006 \001(\010B\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "emParam.proto\"\234\001\n\034_TakeDailyTaskScoreRew" +
+      "ardRsp\022\017\n\007retcode\030\001 \001(\005\022\035\n\titem_list\030\006 \003" +
+      "(\0132\n.ItemParam\022\023\n\013FBNGBNEGKDL\030\t \003(\r\022\"\n\032_" +
+      "is_claim_daily_attendance\030\n \001(\010\022\023\n\013BMOJC" +
+      "JKAAFE\030\014 \003(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1332,7 +1340,7 @@ public final class TakeDailyTaskScoreRewardRsp extends com.google.protobuf.Gener
     internal_static__TakeDailyTaskScoreRewardRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TakeDailyTaskScoreRewardRsp_descriptor,
-        new java.lang.String[] { "ExceededItemTypeList", "ItemList", "ExceededItemList", "Retcode", "IsClaimDailyAttendance", });
+        new java.lang.String[] { "Retcode", "ItemList", "FBNGBNEGKDL", "IsClaimDailyAttendance", "BMOJCJKAAFE", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

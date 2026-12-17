@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalScriptRefDetailData.proto";
+
+message BeyondLocalUiNodeData {
+  bool FLBIJLHCNFN = 501;
+  repeated BeyondLocalScriptRefDetailData LONHPGJLKFJ = 502;
+}

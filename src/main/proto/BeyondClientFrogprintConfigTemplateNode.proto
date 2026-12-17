@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondClientFrogprintNodeType.proto";
+import "BeyondClientFrogprintTemplateNodeParameter.proto";
+import "CEDGBMEBLMO.proto";
+import "LBFAOGPIDFD.proto";
+
+message BeyondClientFrogprintConfigTemplateNode {
+  uint32 node_id = 1;
+  BeyondClientFrogprintNodeType node_type = 2;
+  repeated BeyondClientFrogprintTemplateNodeParameter JKKBBDHBOGC = 3;
+  repeated LBFAOGPIDFD MIAIPEAFPPP = 4;
+  repeated BeyondClientFrogprintTemplateNodeParameter FPJDHOBHNMI = 5;
+  repeated CEDGBMEBLMO BMGAKLBAIKB = 6;
+}

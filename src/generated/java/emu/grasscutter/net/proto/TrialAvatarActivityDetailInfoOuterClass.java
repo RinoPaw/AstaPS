@@ -31,34 +31,34 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo> 
         getRewardInfoListList();
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo getRewardInfoList(int index);
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     int getRewardInfoListCount();
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfoOrBuilder> 
         getRewardInfoListOrBuilderList();
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfoOrBuilder getRewardInfoListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 CBPJGGEBMBI = 20000;</code>
-     * @return The cBPJGGEBMBI.
+     * <code>uint32 MMIEEPCAAIO = 12;</code>
+     * @return The mMIEEPCAAIO.
      */
-    int getCBPJGGEBMBI();
+    int getMMIEEPCAAIO();
   }
   /**
    * Protobuf type {@code TrialAvatarActivityDetailInfo}
@@ -103,18 +103,18 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
               emu.grasscutter.net.proto.TrialAvatarActivityDetailInfoOuterClass.TrialAvatarActivityDetailInfo.class, emu.grasscutter.net.proto.TrialAvatarActivityDetailInfoOuterClass.TrialAvatarActivityDetailInfo.Builder.class);
     }
 
-    public static final int REWARD_INFO_LIST_FIELD_NUMBER = 9;
+    public static final int REWARD_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo> rewardInfoList_;
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo> getRewardInfoListList() {
       return rewardInfoList_;
     }
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfoOrBuilder> 
@@ -122,21 +122,21 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
       return rewardInfoList_;
     }
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     @java.lang.Override
     public int getRewardInfoListCount() {
       return rewardInfoList_.size();
     }
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo getRewardInfoList(int index) {
       return rewardInfoList_.get(index);
     }
     /**
-     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+     * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfoOrBuilder getRewardInfoListOrBuilder(
@@ -144,15 +144,15 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
       return rewardInfoList_.get(index);
     }
 
-    public static final int CBPJGGEBMBI_FIELD_NUMBER = 20000;
-    private int cBPJGGEBMBI_ = 0;
+    public static final int MMIEEPCAAIO_FIELD_NUMBER = 12;
+    private int mMIEEPCAAIO_ = 0;
     /**
-     * <code>uint32 CBPJGGEBMBI = 20000;</code>
-     * @return The cBPJGGEBMBI.
+     * <code>uint32 MMIEEPCAAIO = 12;</code>
+     * @return The mMIEEPCAAIO.
      */
     @java.lang.Override
-    public int getCBPJGGEBMBI() {
-      return cBPJGGEBMBI_;
+    public int getMMIEEPCAAIO() {
+      return mMIEEPCAAIO_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -170,10 +170,10 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < rewardInfoList_.size(); i++) {
-        output.writeMessage(9, rewardInfoList_.get(i));
+        output.writeMessage(1, rewardInfoList_.get(i));
       }
-      if (cBPJGGEBMBI_ != 0) {
-        output.writeUInt32(20000, cBPJGGEBMBI_);
+      if (mMIEEPCAAIO_ != 0) {
+        output.writeUInt32(12, mMIEEPCAAIO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -188,9 +188,9 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
             }
             size += 1 * count;
           }
-      if (cBPJGGEBMBI_ != 0) {
+      if (mMIEEPCAAIO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, cBPJGGEBMBI_);
+          .computeUInt32Size(12, mMIEEPCAAIO_);
       }
       return size;
     }
@@ -218,8 +218,8 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
 
       if (!getRewardInfoListList()
           .equals(other.getRewardInfoListList())) return false;
-      if (getCBPJGGEBMBI()
-          != other.getCBPJGGEBMBI()) return false;
+      if (getMMIEEPCAAIO()
+          != other.getMMIEEPCAAIO()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -235,8 +235,8 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         hash = (37 * hash) + REWARD_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getRewardInfoListList().hashCode();
       }
-      hash = (37 * hash) + CBPJGGEBMBI_FIELD_NUMBER;
-      hash = (53 * hash) + getCBPJGGEBMBI();
+      hash = (37 * hash) + MMIEEPCAAIO_FIELD_NUMBER;
+      hash = (53 * hash) + getMMIEEPCAAIO();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -375,7 +375,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
           rewardInfoListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        cBPJGGEBMBI_ = 0;
+        mMIEEPCAAIO_ = 0;
         return this;
       }
 
@@ -423,7 +423,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.TrialAvatarActivityDetailInfoOuterClass.TrialAvatarActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.cBPJGGEBMBI_ = cBPJGGEBMBI_;
+          result.mMIEEPCAAIO_ = mMIEEPCAAIO_;
         }
       }
 
@@ -465,8 +465,8 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
             }
           }
         }
-        if (other.getCBPJGGEBMBI() != 0) {
-          setCBPJGGEBMBI(other.getCBPJGGEBMBI());
+        if (other.getMMIEEPCAAIO() != 0) {
+          setMMIEEPCAAIO(other.getMMIEEPCAAIO());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -492,7 +492,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 74: {
+              case 10: {
                 emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.parser(),
@@ -504,12 +504,12 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
                   rewardInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
-              case 160000: {
-                cBPJGGEBMBI_ = input.readUInt32();
+              } // case 10
+              case 96: {
+                mMIEEPCAAIO_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +540,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
           emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo, emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.Builder, emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfoOrBuilder> rewardInfoListBuilder_;
 
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo> getRewardInfoListList() {
         if (rewardInfoListBuilder_ == null) {
@@ -550,7 +550,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public int getRewardInfoListCount() {
         if (rewardInfoListBuilder_ == null) {
@@ -560,7 +560,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo getRewardInfoList(int index) {
         if (rewardInfoListBuilder_ == null) {
@@ -570,7 +570,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public Builder setRewardInfoList(
           int index, emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo value) {
@@ -585,7 +585,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public Builder setRewardInfoList(
           int index, emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.Builder builderForValue) {
@@ -599,7 +599,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public Builder addRewardInfoList(emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo value) {
         if (rewardInfoListBuilder_ == null) {
@@ -613,7 +613,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public Builder addRewardInfoList(
           int index, emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo value) {
@@ -628,7 +628,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public Builder addRewardInfoList(
           emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.Builder builderForValue) {
@@ -642,7 +642,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public Builder addRewardInfoList(
           int index, emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.Builder builderForValue) {
@@ -656,7 +656,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public Builder addAllRewardInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo> values) {
@@ -671,7 +671,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public Builder clearRewardInfoList() {
         if (rewardInfoListBuilder_ == null) {
@@ -684,7 +684,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public Builder removeRewardInfoList(int index) {
         if (rewardInfoListBuilder_ == null) {
@@ -697,14 +697,14 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.Builder getRewardInfoListBuilder(
           int index) {
         return internalGetRewardInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfoOrBuilder getRewardInfoListOrBuilder(
           int index) {
@@ -714,7 +714,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfoOrBuilder> 
            getRewardInfoListOrBuilderList() {
@@ -725,14 +725,14 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         }
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.Builder addRewardInfoListBuilder() {
         return internalGetRewardInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.Builder addRewardInfoListBuilder(
           int index) {
@@ -740,7 +740,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
             index, emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 9;</code>
+       * <code>repeated .TrialAvatarActivityRewardDetailInfo reward_info_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.TrialAvatarActivityRewardDetailInfo.Builder> 
            getRewardInfoListBuilderList() {
@@ -761,34 +761,34 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
         return rewardInfoListBuilder_;
       }
 
-      private int cBPJGGEBMBI_ ;
+      private int mMIEEPCAAIO_ ;
       /**
-       * <code>uint32 CBPJGGEBMBI = 20000;</code>
-       * @return The cBPJGGEBMBI.
+       * <code>uint32 MMIEEPCAAIO = 12;</code>
+       * @return The mMIEEPCAAIO.
        */
       @java.lang.Override
-      public int getCBPJGGEBMBI() {
-        return cBPJGGEBMBI_;
+      public int getMMIEEPCAAIO() {
+        return mMIEEPCAAIO_;
       }
       /**
-       * <code>uint32 CBPJGGEBMBI = 20000;</code>
-       * @param value The cBPJGGEBMBI to set.
+       * <code>uint32 MMIEEPCAAIO = 12;</code>
+       * @param value The mMIEEPCAAIO to set.
        * @return This builder for chaining.
        */
-      public Builder setCBPJGGEBMBI(int value) {
+      public Builder setMMIEEPCAAIO(int value) {
 
-        cBPJGGEBMBI_ = value;
+        mMIEEPCAAIO_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 CBPJGGEBMBI = 20000;</code>
+       * <code>uint32 MMIEEPCAAIO = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCBPJGGEBMBI() {
+      public Builder clearMMIEEPCAAIO() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        cBPJGGEBMBI_ = 0;
+        mMIEEPCAAIO_ = 0;
         onChanged();
         return this;
       }
@@ -860,10 +860,10 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#TrialAvatarActivityDetailInfo.proto\032)T" +
       "rialAvatarActivityRewardDetailInfo.proto" +
-      "\"v\n\035TrialAvatarActivityDetailInfo\022>\n\020rew" +
-      "ard_info_list\030\t \003(\0132$.TrialAvatarActivit" +
-      "yRewardDetailInfo\022\025\n\013CBPJGGEBMBI\030\240\234\001 \001(\r" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\"t\n\035TrialAvatarActivityDetailInfo\022>\n\020rew" +
+      "ard_info_list\030\001 \003(\0132$.TrialAvatarActivit" +
+      "yRewardDetailInfo\022\023\n\013MMIEEPCAAIO\030\014 \001(\rB\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -875,7 +875,7 @@ public final class TrialAvatarActivityDetailInfoOuterClass extends com.google.pr
     internal_static_TrialAvatarActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TrialAvatarActivityDetailInfo_descriptor,
-        new java.lang.String[] { "RewardInfoList", "CBPJGGEBMBI", });
+        new java.lang.String[] { "RewardInfoList", "MMIEEPCAAIO", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.TrialAvatarActivityRewardDetailInfoOuterClass.getDescriptor();
   }

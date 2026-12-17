@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMetaModifierDurabilityChange {
+  float remain_durability = 3;
+  float reduce_durability = 7;
+  bool is_serverbuff_modifier = 9;
+}

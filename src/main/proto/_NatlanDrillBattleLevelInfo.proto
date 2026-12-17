@@ -2,14 +2,14 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "IPHFKFLNBGH.proto";
+import "GOLDHFIHCMA.proto";
 
 message _NatlanDrillBattleLevelInfo {
-  IPHFKFLNBGH IANMIFHGOMJ = 20000;
-  bool is_finished = 4;
-  uint32 MOLLHFILBFO = 20001;
-  uint32 DEADDOKKEHM = 7;
-  uint32 DHIFGDJPNCH = 20003;
-  uint32 KECOPPMCKBN = 20004;
-  uint32 LGKKNHDOBHE = 20005;
+  uint32 BBKHIKDIGJI = 1;
+  uint32 BJDPDLCHLDF = 5;
+  uint32 JHFOCKNFOCC = 7;
+  GOLDHFIHCMA KBIDOJFIJAF = 8;
+  bool is_finished = 9;
+  uint32 DJLLKDDPDIE = 12;
+  uint32 OONNBOGPFMF = 15;
 }

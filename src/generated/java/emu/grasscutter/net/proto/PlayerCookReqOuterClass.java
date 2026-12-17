@@ -31,42 +31,46 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cook_count = 12;</code>
-     * @return The cookCount.
-     */
-    int getCookCount();
-
-    /**
-     * <code>uint32 qte_quality = 4;</code>
+     * <code>uint32 qte_quality = 3;</code>
      * @return The qteQuality.
      */
     int getQteQuality();
 
     /**
-     * <code>uint32 EBPHDCJFJEF = 2;</code>
-     * @return The eBPHDCJFJEF.
-     */
-    int getEBPHDCJFJEF();
-
-    /**
-     * <code>uint32 assist_avatar = 6;</code>
-     * @return The assistAvatar.
-     */
-    int getAssistAvatar();
-
-    /**
-     * <code>uint32 MJAKDGHIIFB = 13;</code>
-     * @return The mJAKDGHIIFB.
-     */
-    int getMJAKDGHIIFB();
-
-    /**
-     * <code>uint32 recipe_id = 8;</code>
+     * <code>uint32 recipe_id = 4;</code>
      * @return The recipeId.
      */
     int getRecipeId();
+
+    /**
+     * <code>uint32 GFLBGMPGCIE = 8;</code>
+     * @return The gFLBGMPGCIE.
+     */
+    int getGFLBGMPGCIE();
+
+    /**
+     * <code>uint32 DBKPLLAKLAB = 13;</code>
+     * @return The dBKPLLAKLAB.
+     */
+    int getDBKPLLAKLAB();
+
+    /**
+     * <code>uint32 cook_count = 14;</code>
+     * @return The cookCount.
+     */
+    int getCookCount();
+
+    /**
+     * <code>uint32 assist_avatar = 15;</code>
+     * @return The assistAvatar.
+     */
+    int getAssistAvatar();
   }
   /**
+   * <pre>
+   * CmdId: 25501
+   * </pre>
+   *
    * Protobuf type {@code PlayerCookReq}
    */
   public static final class PlayerCookReq extends
@@ -108,21 +112,10 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq.class, emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq.Builder.class);
     }
 
-    public static final int COOK_COUNT_FIELD_NUMBER = 12;
-    private int cookCount_ = 0;
-    /**
-     * <code>uint32 cook_count = 12;</code>
-     * @return The cookCount.
-     */
-    @java.lang.Override
-    public int getCookCount() {
-      return cookCount_;
-    }
-
-    public static final int QTE_QUALITY_FIELD_NUMBER = 4;
+    public static final int QTE_QUALITY_FIELD_NUMBER = 3;
     private int qteQuality_ = 0;
     /**
-     * <code>uint32 qte_quality = 4;</code>
+     * <code>uint32 qte_quality = 3;</code>
      * @return The qteQuality.
      */
     @java.lang.Override
@@ -130,48 +123,59 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
       return qteQuality_;
     }
 
-    public static final int EBPHDCJFJEF_FIELD_NUMBER = 2;
-    private int eBPHDCJFJEF_ = 0;
-    /**
-     * <code>uint32 EBPHDCJFJEF = 2;</code>
-     * @return The eBPHDCJFJEF.
-     */
-    @java.lang.Override
-    public int getEBPHDCJFJEF() {
-      return eBPHDCJFJEF_;
-    }
-
-    public static final int ASSIST_AVATAR_FIELD_NUMBER = 6;
-    private int assistAvatar_ = 0;
-    /**
-     * <code>uint32 assist_avatar = 6;</code>
-     * @return The assistAvatar.
-     */
-    @java.lang.Override
-    public int getAssistAvatar() {
-      return assistAvatar_;
-    }
-
-    public static final int MJAKDGHIIFB_FIELD_NUMBER = 13;
-    private int mJAKDGHIIFB_ = 0;
-    /**
-     * <code>uint32 MJAKDGHIIFB = 13;</code>
-     * @return The mJAKDGHIIFB.
-     */
-    @java.lang.Override
-    public int getMJAKDGHIIFB() {
-      return mJAKDGHIIFB_;
-    }
-
-    public static final int RECIPE_ID_FIELD_NUMBER = 8;
+    public static final int RECIPE_ID_FIELD_NUMBER = 4;
     private int recipeId_ = 0;
     /**
-     * <code>uint32 recipe_id = 8;</code>
+     * <code>uint32 recipe_id = 4;</code>
      * @return The recipeId.
      */
     @java.lang.Override
     public int getRecipeId() {
       return recipeId_;
+    }
+
+    public static final int GFLBGMPGCIE_FIELD_NUMBER = 8;
+    private int gFLBGMPGCIE_ = 0;
+    /**
+     * <code>uint32 GFLBGMPGCIE = 8;</code>
+     * @return The gFLBGMPGCIE.
+     */
+    @java.lang.Override
+    public int getGFLBGMPGCIE() {
+      return gFLBGMPGCIE_;
+    }
+
+    public static final int DBKPLLAKLAB_FIELD_NUMBER = 13;
+    private int dBKPLLAKLAB_ = 0;
+    /**
+     * <code>uint32 DBKPLLAKLAB = 13;</code>
+     * @return The dBKPLLAKLAB.
+     */
+    @java.lang.Override
+    public int getDBKPLLAKLAB() {
+      return dBKPLLAKLAB_;
+    }
+
+    public static final int COOK_COUNT_FIELD_NUMBER = 14;
+    private int cookCount_ = 0;
+    /**
+     * <code>uint32 cook_count = 14;</code>
+     * @return The cookCount.
+     */
+    @java.lang.Override
+    public int getCookCount() {
+      return cookCount_;
+    }
+
+    public static final int ASSIST_AVATAR_FIELD_NUMBER = 15;
+    private int assistAvatar_ = 0;
+    /**
+     * <code>uint32 assist_avatar = 15;</code>
+     * @return The assistAvatar.
+     */
+    @java.lang.Override
+    public int getAssistAvatar() {
+      return assistAvatar_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,51 +192,51 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (eBPHDCJFJEF_ != 0) {
-        output.writeUInt32(2, eBPHDCJFJEF_);
-      }
       if (qteQuality_ != 0) {
-        output.writeUInt32(4, qteQuality_);
-      }
-      if (assistAvatar_ != 0) {
-        output.writeUInt32(6, assistAvatar_);
+        output.writeUInt32(3, qteQuality_);
       }
       if (recipeId_ != 0) {
-        output.writeUInt32(8, recipeId_);
+        output.writeUInt32(4, recipeId_);
+      }
+      if (gFLBGMPGCIE_ != 0) {
+        output.writeUInt32(8, gFLBGMPGCIE_);
+      }
+      if (dBKPLLAKLAB_ != 0) {
+        output.writeUInt32(13, dBKPLLAKLAB_);
       }
       if (cookCount_ != 0) {
-        output.writeUInt32(12, cookCount_);
+        output.writeUInt32(14, cookCount_);
       }
-      if (mJAKDGHIIFB_ != 0) {
-        output.writeUInt32(13, mJAKDGHIIFB_);
+      if (assistAvatar_ != 0) {
+        output.writeUInt32(15, assistAvatar_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (eBPHDCJFJEF_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, eBPHDCJFJEF_);
-      }
       if (qteQuality_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, qteQuality_);
-      }
-      if (assistAvatar_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, assistAvatar_);
+          .computeUInt32Size(3, qteQuality_);
       }
       if (recipeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, recipeId_);
+          .computeUInt32Size(4, recipeId_);
+      }
+      if (gFLBGMPGCIE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, gFLBGMPGCIE_);
+      }
+      if (dBKPLLAKLAB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, dBKPLLAKLAB_);
       }
       if (cookCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, cookCount_);
+          .computeUInt32Size(14, cookCount_);
       }
-      if (mJAKDGHIIFB_ != 0) {
+      if (assistAvatar_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, mJAKDGHIIFB_);
+          .computeUInt32Size(15, assistAvatar_);
       }
       return size;
     }
@@ -258,18 +262,18 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq other = (emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq) obj;
 
-      if (getCookCount()
-          != other.getCookCount()) return false;
       if (getQteQuality()
           != other.getQteQuality()) return false;
-      if (getEBPHDCJFJEF()
-          != other.getEBPHDCJFJEF()) return false;
-      if (getAssistAvatar()
-          != other.getAssistAvatar()) return false;
-      if (getMJAKDGHIIFB()
-          != other.getMJAKDGHIIFB()) return false;
       if (getRecipeId()
           != other.getRecipeId()) return false;
+      if (getGFLBGMPGCIE()
+          != other.getGFLBGMPGCIE()) return false;
+      if (getDBKPLLAKLAB()
+          != other.getDBKPLLAKLAB()) return false;
+      if (getCookCount()
+          != other.getCookCount()) return false;
+      if (getAssistAvatar()
+          != other.getAssistAvatar()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,18 +285,18 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COOK_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getCookCount();
       hash = (37 * hash) + QTE_QUALITY_FIELD_NUMBER;
       hash = (53 * hash) + getQteQuality();
-      hash = (37 * hash) + EBPHDCJFJEF_FIELD_NUMBER;
-      hash = (53 * hash) + getEBPHDCJFJEF();
-      hash = (37 * hash) + ASSIST_AVATAR_FIELD_NUMBER;
-      hash = (53 * hash) + getAssistAvatar();
-      hash = (37 * hash) + MJAKDGHIIFB_FIELD_NUMBER;
-      hash = (53 * hash) + getMJAKDGHIIFB();
       hash = (37 * hash) + RECIPE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getRecipeId();
+      hash = (37 * hash) + GFLBGMPGCIE_FIELD_NUMBER;
+      hash = (53 * hash) + getGFLBGMPGCIE();
+      hash = (37 * hash) + DBKPLLAKLAB_FIELD_NUMBER;
+      hash = (53 * hash) + getDBKPLLAKLAB();
+      hash = (37 * hash) + COOK_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getCookCount();
+      hash = (37 * hash) + ASSIST_AVATAR_FIELD_NUMBER;
+      hash = (53 * hash) + getAssistAvatar();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -391,6 +395,10 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25501
+     * </pre>
+     *
      * Protobuf type {@code PlayerCookReq}
      */
     public static final class Builder extends
@@ -424,12 +432,12 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cookCount_ = 0;
         qteQuality_ = 0;
-        eBPHDCJFJEF_ = 0;
-        assistAvatar_ = 0;
-        mJAKDGHIIFB_ = 0;
         recipeId_ = 0;
+        gFLBGMPGCIE_ = 0;
+        dBKPLLAKLAB_ = 0;
+        cookCount_ = 0;
+        assistAvatar_ = 0;
         return this;
       }
 
@@ -464,22 +472,22 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.cookCount_ = cookCount_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.qteQuality_ = qteQuality_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.recipeId_ = recipeId_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.eBPHDCJFJEF_ = eBPHDCJFJEF_;
+          result.gFLBGMPGCIE_ = gFLBGMPGCIE_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.assistAvatar_ = assistAvatar_;
+          result.dBKPLLAKLAB_ = dBKPLLAKLAB_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.mJAKDGHIIFB_ = mJAKDGHIIFB_;
+          result.cookCount_ = cookCount_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.recipeId_ = recipeId_;
+          result.assistAvatar_ = assistAvatar_;
         }
       }
 
@@ -495,23 +503,23 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq other) {
         if (other == emu.grasscutter.net.proto.PlayerCookReqOuterClass.PlayerCookReq.getDefaultInstance()) return this;
-        if (other.getCookCount() != 0) {
-          setCookCount(other.getCookCount());
-        }
         if (other.getQteQuality() != 0) {
           setQteQuality(other.getQteQuality());
         }
-        if (other.getEBPHDCJFJEF() != 0) {
-          setEBPHDCJFJEF(other.getEBPHDCJFJEF());
+        if (other.getRecipeId() != 0) {
+          setRecipeId(other.getRecipeId());
+        }
+        if (other.getGFLBGMPGCIE() != 0) {
+          setGFLBGMPGCIE(other.getGFLBGMPGCIE());
+        }
+        if (other.getDBKPLLAKLAB() != 0) {
+          setDBKPLLAKLAB(other.getDBKPLLAKLAB());
+        }
+        if (other.getCookCount() != 0) {
+          setCookCount(other.getCookCount());
         }
         if (other.getAssistAvatar() != 0) {
           setAssistAvatar(other.getAssistAvatar());
-        }
-        if (other.getMJAKDGHIIFB() != 0) {
-          setMJAKDGHIIFB(other.getMJAKDGHIIFB());
-        }
-        if (other.getRecipeId() != 0) {
-          setRecipeId(other.getRecipeId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -537,36 +545,36 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 16: {
-                eBPHDCJFJEF_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 32: {
+              case 24: {
                 qteQuality_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 24
+              case 32: {
+                recipeId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 32
-              case 48: {
-                assistAvatar_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
               case 64: {
-                recipeId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                gFLBGMPGCIE_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 64
-              case 96: {
-                cookCount_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 96
               case 104: {
-                mJAKDGHIIFB_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                dBKPLLAKLAB_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 104
+              case 112: {
+                cookCount_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 112
+              case 120: {
+                assistAvatar_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -584,41 +592,9 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private int cookCount_ ;
-      /**
-       * <code>uint32 cook_count = 12;</code>
-       * @return The cookCount.
-       */
-      @java.lang.Override
-      public int getCookCount() {
-        return cookCount_;
-      }
-      /**
-       * <code>uint32 cook_count = 12;</code>
-       * @param value The cookCount to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCookCount(int value) {
-
-        cookCount_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cook_count = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCookCount() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        cookCount_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int qteQuality_ ;
       /**
-       * <code>uint32 qte_quality = 4;</code>
+       * <code>uint32 qte_quality = 3;</code>
        * @return The qteQuality.
        */
       @java.lang.Override
@@ -626,127 +602,31 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
         return qteQuality_;
       }
       /**
-       * <code>uint32 qte_quality = 4;</code>
+       * <code>uint32 qte_quality = 3;</code>
        * @param value The qteQuality to set.
        * @return This builder for chaining.
        */
       public Builder setQteQuality(int value) {
 
         qteQuality_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 qte_quality = 4;</code>
+       * <code>uint32 qte_quality = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearQteQuality() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         qteQuality_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int eBPHDCJFJEF_ ;
-      /**
-       * <code>uint32 EBPHDCJFJEF = 2;</code>
-       * @return The eBPHDCJFJEF.
-       */
-      @java.lang.Override
-      public int getEBPHDCJFJEF() {
-        return eBPHDCJFJEF_;
-      }
-      /**
-       * <code>uint32 EBPHDCJFJEF = 2;</code>
-       * @param value The eBPHDCJFJEF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEBPHDCJFJEF(int value) {
-
-        eBPHDCJFJEF_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 EBPHDCJFJEF = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEBPHDCJFJEF() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        eBPHDCJFJEF_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int assistAvatar_ ;
-      /**
-       * <code>uint32 assist_avatar = 6;</code>
-       * @return The assistAvatar.
-       */
-      @java.lang.Override
-      public int getAssistAvatar() {
-        return assistAvatar_;
-      }
-      /**
-       * <code>uint32 assist_avatar = 6;</code>
-       * @param value The assistAvatar to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAssistAvatar(int value) {
-
-        assistAvatar_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 assist_avatar = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAssistAvatar() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        assistAvatar_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int mJAKDGHIIFB_ ;
-      /**
-       * <code>uint32 MJAKDGHIIFB = 13;</code>
-       * @return The mJAKDGHIIFB.
-       */
-      @java.lang.Override
-      public int getMJAKDGHIIFB() {
-        return mJAKDGHIIFB_;
-      }
-      /**
-       * <code>uint32 MJAKDGHIIFB = 13;</code>
-       * @param value The mJAKDGHIIFB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMJAKDGHIIFB(int value) {
-
-        mJAKDGHIIFB_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 MJAKDGHIIFB = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMJAKDGHIIFB() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        mJAKDGHIIFB_ = 0;
         onChanged();
         return this;
       }
 
       private int recipeId_ ;
       /**
-       * <code>uint32 recipe_id = 8;</code>
+       * <code>uint32 recipe_id = 4;</code>
        * @return The recipeId.
        */
       @java.lang.Override
@@ -754,24 +634,152 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
         return recipeId_;
       }
       /**
-       * <code>uint32 recipe_id = 8;</code>
+       * <code>uint32 recipe_id = 4;</code>
        * @param value The recipeId to set.
        * @return This builder for chaining.
        */
       public Builder setRecipeId(int value) {
 
         recipeId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 recipe_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRecipeId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        recipeId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gFLBGMPGCIE_ ;
+      /**
+       * <code>uint32 GFLBGMPGCIE = 8;</code>
+       * @return The gFLBGMPGCIE.
+       */
+      @java.lang.Override
+      public int getGFLBGMPGCIE() {
+        return gFLBGMPGCIE_;
+      }
+      /**
+       * <code>uint32 GFLBGMPGCIE = 8;</code>
+       * @param value The gFLBGMPGCIE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGFLBGMPGCIE(int value) {
+
+        gFLBGMPGCIE_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 GFLBGMPGCIE = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGFLBGMPGCIE() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        gFLBGMPGCIE_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int dBKPLLAKLAB_ ;
+      /**
+       * <code>uint32 DBKPLLAKLAB = 13;</code>
+       * @return The dBKPLLAKLAB.
+       */
+      @java.lang.Override
+      public int getDBKPLLAKLAB() {
+        return dBKPLLAKLAB_;
+      }
+      /**
+       * <code>uint32 DBKPLLAKLAB = 13;</code>
+       * @param value The dBKPLLAKLAB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDBKPLLAKLAB(int value) {
+
+        dBKPLLAKLAB_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 DBKPLLAKLAB = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDBKPLLAKLAB() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        dBKPLLAKLAB_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int cookCount_ ;
+      /**
+       * <code>uint32 cook_count = 14;</code>
+       * @return The cookCount.
+       */
+      @java.lang.Override
+      public int getCookCount() {
+        return cookCount_;
+      }
+      /**
+       * <code>uint32 cook_count = 14;</code>
+       * @param value The cookCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCookCount(int value) {
+
+        cookCount_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cook_count = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCookCount() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        cookCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int assistAvatar_ ;
+      /**
+       * <code>uint32 assist_avatar = 15;</code>
+       * @return The assistAvatar.
+       */
+      @java.lang.Override
+      public int getAssistAvatar() {
+        return assistAvatar_;
+      }
+      /**
+       * <code>uint32 assist_avatar = 15;</code>
+       * @param value The assistAvatar to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAssistAvatar(int value) {
+
+        assistAvatar_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 recipe_id = 8;</code>
+       * <code>uint32 assist_avatar = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRecipeId() {
+      public Builder clearAssistAvatar() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        recipeId_ = 0;
+        assistAvatar_ = 0;
         onChanged();
         return this;
       }
@@ -842,9 +850,9 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023PlayerCookReq.proto\"\214\001\n\rPlayerCookReq\022" +
-      "\022\n\ncook_count\030\014 \001(\r\022\023\n\013qte_quality\030\004 \001(\r" +
-      "\022\023\n\013EBPHDCJFJEF\030\002 \001(\r\022\025\n\rassist_avatar\030\006" +
-      " \001(\r\022\023\n\013MJAKDGHIIFB\030\r \001(\r\022\021\n\trecipe_id\030\010" +
+      "\023\n\013qte_quality\030\003 \001(\r\022\021\n\trecipe_id\030\004 \001(\r\022" +
+      "\023\n\013GFLBGMPGCIE\030\010 \001(\r\022\023\n\013DBKPLLAKLAB\030\r \001(" +
+      "\r\022\022\n\ncook_count\030\016 \001(\r\022\025\n\rassist_avatar\030\017" +
       " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };
@@ -857,7 +865,7 @@ public final class PlayerCookReqOuterClass extends com.google.protobuf.Generated
     internal_static_PlayerCookReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerCookReq_descriptor,
-        new java.lang.String[] { "CookCount", "QteQuality", "EBPHDCJFJEF", "AssistAvatar", "MJAKDGHIIFB", "RecipeId", });
+        new java.lang.String[] { "QteQuality", "RecipeId", "GFLBGMPGCIE", "DBKPLLAKLAB", "CookCount", "AssistAvatar", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

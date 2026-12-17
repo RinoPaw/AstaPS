@@ -31,19 +31,19 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
-     * @return Whether the asterLarge field is set.
+     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+     * @return Whether the asterLittle field is set.
      */
-    boolean hasAsterLarge();
+    boolean hasAsterLittle();
     /**
-     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
-     * @return The asterLarge.
+     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+     * @return The asterLittle.
      */
-    emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo getAsterLarge();
+    emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo getAsterLittle();
     /**
-     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
      */
-    emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder getAsterLargeOrBuilder();
+    emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder getAsterLittleOrBuilder();
 
     /**
      * <code>.AsterMidDetailInfo aster_mid = 2;</code>
@@ -61,19 +61,19 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
     emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfoOrBuilder getAsterMidOrBuilder();
 
     /**
-     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
-     * @return Whether the asterLittle field is set.
+     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+     * @return Whether the asterLarge field is set.
      */
-    boolean hasAsterLittle();
+    boolean hasAsterLarge();
     /**
-     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
-     * @return The asterLittle.
+     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+     * @return The asterLarge.
      */
-    emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo getAsterLittle();
+    emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo getAsterLarge();
     /**
-     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
      */
-    emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder getAsterLittleOrBuilder();
+    emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder getAsterLargeOrBuilder();
 
     /**
      * <code>.AsterProgressDetailInfo aster_progress = 5;</code>
@@ -91,16 +91,16 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
     emu.grasscutter.net.proto.AsterProgressDetailInfoOuterClass.AsterProgressDetailInfoOrBuilder getAsterProgressOrBuilder();
 
     /**
-     * <code>uint32 content_close_time = 10;</code>
-     * @return The contentCloseTime.
+     * <code>uint32 DECDDMCLABH = 6;</code>
+     * @return The dECDDMCLABH.
      */
-    int getContentCloseTime();
+    int getDECDDMCLABH();
 
     /**
-     * <code>uint32 DGBIKMCIGLN = 20000;</code>
-     * @return The dGBIKMCIGLN.
+     * <code>uint32 OIHCIFBBBEG = 7;</code>
+     * @return The oIHCIFBBBEG.
      */
-    int getDGBIKMCIGLN();
+    int getOIHCIFBBBEG();
 
     /**
      * <code>bool is_special_reward_taken = 8;</code>
@@ -115,10 +115,10 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
     boolean getIsContentClosed();
 
     /**
-     * <code>uint32 BGHKDINALDB = 20001;</code>
-     * @return The bGHKDINALDB.
+     * <code>uint32 content_close_time = 10;</code>
+     * @return The contentCloseTime.
      */
-    int getBGHKDINALDB();
+    int getContentCloseTime();
   }
   /**
    * Protobuf type {@code AsterActivityDetailInfo}
@@ -163,30 +163,30 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
     }
 
     private int bitField0_;
-    public static final int ASTER_LARGE_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo asterLarge_;
+    public static final int ASTER_LITTLE_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo asterLittle_;
     /**
-     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
-     * @return Whether the asterLarge field is set.
+     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+     * @return Whether the asterLittle field is set.
      */
     @java.lang.Override
-    public boolean hasAsterLarge() {
+    public boolean hasAsterLittle() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
-     * @return The asterLarge.
+     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+     * @return The asterLittle.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo getAsterLarge() {
-      return asterLarge_ == null ? emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance() : asterLarge_;
+    public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo getAsterLittle() {
+      return asterLittle_ == null ? emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance() : asterLittle_;
     }
     /**
-     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder getAsterLargeOrBuilder() {
-      return asterLarge_ == null ? emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance() : asterLarge_;
+    public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder getAsterLittleOrBuilder() {
+      return asterLittle_ == null ? emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance() : asterLittle_;
     }
 
     public static final int ASTER_MID_FIELD_NUMBER = 2;
@@ -215,30 +215,30 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       return asterMid_ == null ? emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo.getDefaultInstance() : asterMid_;
     }
 
-    public static final int ASTER_LITTLE_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo asterLittle_;
+    public static final int ASTER_LARGE_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo asterLarge_;
     /**
-     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
-     * @return Whether the asterLittle field is set.
+     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+     * @return Whether the asterLarge field is set.
      */
     @java.lang.Override
-    public boolean hasAsterLittle() {
+    public boolean hasAsterLarge() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
-     * @return The asterLittle.
+     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+     * @return The asterLarge.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo getAsterLittle() {
-      return asterLittle_ == null ? emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance() : asterLittle_;
+    public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo getAsterLarge() {
+      return asterLarge_ == null ? emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance() : asterLarge_;
     }
     /**
-     * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+     * <code>.AsterLargeDetailInfo aster_large = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder getAsterLittleOrBuilder() {
-      return asterLittle_ == null ? emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance() : asterLittle_;
+    public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder getAsterLargeOrBuilder() {
+      return asterLarge_ == null ? emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance() : asterLarge_;
     }
 
     public static final int ASTER_PROGRESS_FIELD_NUMBER = 5;
@@ -267,26 +267,26 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       return asterProgress_ == null ? emu.grasscutter.net.proto.AsterProgressDetailInfoOuterClass.AsterProgressDetailInfo.getDefaultInstance() : asterProgress_;
     }
 
-    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 10;
-    private int contentCloseTime_ = 0;
+    public static final int DECDDMCLABH_FIELD_NUMBER = 6;
+    private int dECDDMCLABH_ = 0;
     /**
-     * <code>uint32 content_close_time = 10;</code>
-     * @return The contentCloseTime.
+     * <code>uint32 DECDDMCLABH = 6;</code>
+     * @return The dECDDMCLABH.
      */
     @java.lang.Override
-    public int getContentCloseTime() {
-      return contentCloseTime_;
+    public int getDECDDMCLABH() {
+      return dECDDMCLABH_;
     }
 
-    public static final int DGBIKMCIGLN_FIELD_NUMBER = 20000;
-    private int dGBIKMCIGLN_ = 0;
+    public static final int OIHCIFBBBEG_FIELD_NUMBER = 7;
+    private int oIHCIFBBBEG_ = 0;
     /**
-     * <code>uint32 DGBIKMCIGLN = 20000;</code>
-     * @return The dGBIKMCIGLN.
+     * <code>uint32 OIHCIFBBBEG = 7;</code>
+     * @return The oIHCIFBBBEG.
      */
     @java.lang.Override
-    public int getDGBIKMCIGLN() {
-      return dGBIKMCIGLN_;
+    public int getOIHCIFBBBEG() {
+      return oIHCIFBBBEG_;
     }
 
     public static final int IS_SPECIAL_REWARD_TAKEN_FIELD_NUMBER = 8;
@@ -311,15 +311,15 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       return isContentClosed_;
     }
 
-    public static final int BGHKDINALDB_FIELD_NUMBER = 20001;
-    private int bGHKDINALDB_ = 0;
+    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 10;
+    private int contentCloseTime_ = 0;
     /**
-     * <code>uint32 BGHKDINALDB = 20001;</code>
-     * @return The bGHKDINALDB.
+     * <code>uint32 content_close_time = 10;</code>
+     * @return The contentCloseTime.
      */
     @java.lang.Override
-    public int getBGHKDINALDB() {
-      return bGHKDINALDB_;
+    public int getContentCloseTime() {
+      return contentCloseTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -336,17 +336,23 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(1, getAsterLittle());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(2, getAsterMid());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(3, getAsterLarge());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         output.writeMessage(5, getAsterProgress());
+      }
+      if (dECDDMCLABH_ != 0) {
+        output.writeUInt32(6, dECDDMCLABH_);
+      }
+      if (oIHCIFBBBEG_ != 0) {
+        output.writeUInt32(7, oIHCIFBBBEG_);
       }
       if (isSpecialRewardTaken_ != false) {
         output.writeBool(8, isSpecialRewardTaken_);
@@ -357,17 +363,11 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       if (contentCloseTime_ != 0) {
         output.writeUInt32(10, contentCloseTime_);
       }
-      if (dGBIKMCIGLN_ != 0) {
-        output.writeUInt32(20000, dGBIKMCIGLN_);
-      }
-      if (bGHKDINALDB_ != 0) {
-        output.writeUInt32(20001, bGHKDINALDB_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getAsterLittle());
       }
@@ -375,13 +375,21 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getAsterMid());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getAsterLarge());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(5, getAsterProgress());
+      }
+      if (dECDDMCLABH_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, dECDDMCLABH_);
+      }
+      if (oIHCIFBBBEG_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, oIHCIFBBBEG_);
       }
       if (isSpecialRewardTaken_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -394,14 +402,6 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       if (contentCloseTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, contentCloseTime_);
-      }
-      if (dGBIKMCIGLN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, dGBIKMCIGLN_);
-      }
-      if (bGHKDINALDB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, bGHKDINALDB_);
       }
       return size;
     }
@@ -427,36 +427,36 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.AsterActivityDetailInfoOuterClass.AsterActivityDetailInfo other = (emu.grasscutter.net.proto.AsterActivityDetailInfoOuterClass.AsterActivityDetailInfo) obj;
 
-      if (hasAsterLarge() != other.hasAsterLarge()) return false;
-      if (hasAsterLarge()) {
-        if (!getAsterLarge()
-            .equals(other.getAsterLarge())) return false;
+      if (hasAsterLittle() != other.hasAsterLittle()) return false;
+      if (hasAsterLittle()) {
+        if (!getAsterLittle()
+            .equals(other.getAsterLittle())) return false;
       }
       if (hasAsterMid() != other.hasAsterMid()) return false;
       if (hasAsterMid()) {
         if (!getAsterMid()
             .equals(other.getAsterMid())) return false;
       }
-      if (hasAsterLittle() != other.hasAsterLittle()) return false;
-      if (hasAsterLittle()) {
-        if (!getAsterLittle()
-            .equals(other.getAsterLittle())) return false;
+      if (hasAsterLarge() != other.hasAsterLarge()) return false;
+      if (hasAsterLarge()) {
+        if (!getAsterLarge()
+            .equals(other.getAsterLarge())) return false;
       }
       if (hasAsterProgress() != other.hasAsterProgress()) return false;
       if (hasAsterProgress()) {
         if (!getAsterProgress()
             .equals(other.getAsterProgress())) return false;
       }
-      if (getContentCloseTime()
-          != other.getContentCloseTime()) return false;
-      if (getDGBIKMCIGLN()
-          != other.getDGBIKMCIGLN()) return false;
+      if (getDECDDMCLABH()
+          != other.getDECDDMCLABH()) return false;
+      if (getOIHCIFBBBEG()
+          != other.getOIHCIFBBBEG()) return false;
       if (getIsSpecialRewardTaken()
           != other.getIsSpecialRewardTaken()) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
-      if (getBGHKDINALDB()
-          != other.getBGHKDINALDB()) return false;
+      if (getContentCloseTime()
+          != other.getContentCloseTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -468,34 +468,34 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasAsterLarge()) {
-        hash = (37 * hash) + ASTER_LARGE_FIELD_NUMBER;
-        hash = (53 * hash) + getAsterLarge().hashCode();
+      if (hasAsterLittle()) {
+        hash = (37 * hash) + ASTER_LITTLE_FIELD_NUMBER;
+        hash = (53 * hash) + getAsterLittle().hashCode();
       }
       if (hasAsterMid()) {
         hash = (37 * hash) + ASTER_MID_FIELD_NUMBER;
         hash = (53 * hash) + getAsterMid().hashCode();
       }
-      if (hasAsterLittle()) {
-        hash = (37 * hash) + ASTER_LITTLE_FIELD_NUMBER;
-        hash = (53 * hash) + getAsterLittle().hashCode();
+      if (hasAsterLarge()) {
+        hash = (37 * hash) + ASTER_LARGE_FIELD_NUMBER;
+        hash = (53 * hash) + getAsterLarge().hashCode();
       }
       if (hasAsterProgress()) {
         hash = (37 * hash) + ASTER_PROGRESS_FIELD_NUMBER;
         hash = (53 * hash) + getAsterProgress().hashCode();
       }
-      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentCloseTime();
-      hash = (37 * hash) + DGBIKMCIGLN_FIELD_NUMBER;
-      hash = (53 * hash) + getDGBIKMCIGLN();
+      hash = (37 * hash) + DECDDMCLABH_FIELD_NUMBER;
+      hash = (53 * hash) + getDECDDMCLABH();
+      hash = (37 * hash) + OIHCIFBBBEG_FIELD_NUMBER;
+      hash = (53 * hash) + getOIHCIFBBBEG();
       hash = (37 * hash) + IS_SPECIAL_REWARD_TAKEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsSpecialRewardTaken());
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
-      hash = (37 * hash) + BGHKDINALDB_FIELD_NUMBER;
-      hash = (53 * hash) + getBGHKDINALDB();
+      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getContentCloseTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -626,9 +626,9 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetAsterLargeFieldBuilder();
-          internalGetAsterMidFieldBuilder();
           internalGetAsterLittleFieldBuilder();
+          internalGetAsterMidFieldBuilder();
+          internalGetAsterLargeFieldBuilder();
           internalGetAsterProgressFieldBuilder();
         }
       }
@@ -636,31 +636,31 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        asterLarge_ = null;
-        if (asterLargeBuilder_ != null) {
-          asterLargeBuilder_.dispose();
-          asterLargeBuilder_ = null;
+        asterLittle_ = null;
+        if (asterLittleBuilder_ != null) {
+          asterLittleBuilder_.dispose();
+          asterLittleBuilder_ = null;
         }
         asterMid_ = null;
         if (asterMidBuilder_ != null) {
           asterMidBuilder_.dispose();
           asterMidBuilder_ = null;
         }
-        asterLittle_ = null;
-        if (asterLittleBuilder_ != null) {
-          asterLittleBuilder_.dispose();
-          asterLittleBuilder_ = null;
+        asterLarge_ = null;
+        if (asterLargeBuilder_ != null) {
+          asterLargeBuilder_.dispose();
+          asterLargeBuilder_ = null;
         }
         asterProgress_ = null;
         if (asterProgressBuilder_ != null) {
           asterProgressBuilder_.dispose();
           asterProgressBuilder_ = null;
         }
-        contentCloseTime_ = 0;
-        dGBIKMCIGLN_ = 0;
+        dECDDMCLABH_ = 0;
+        oIHCIFBBBEG_ = 0;
         isSpecialRewardTaken_ = false;
         isContentClosed_ = false;
-        bGHKDINALDB_ = 0;
+        contentCloseTime_ = 0;
         return this;
       }
 
@@ -696,9 +696,9 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.asterLarge_ = asterLargeBuilder_ == null
-              ? asterLarge_
-              : asterLargeBuilder_.build();
+          result.asterLittle_ = asterLittleBuilder_ == null
+              ? asterLittle_
+              : asterLittleBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
@@ -708,9 +708,9 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
           to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.asterLittle_ = asterLittleBuilder_ == null
-              ? asterLittle_
-              : asterLittleBuilder_.build();
+          result.asterLarge_ = asterLargeBuilder_ == null
+              ? asterLarge_
+              : asterLargeBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
@@ -720,10 +720,10 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
           to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.contentCloseTime_ = contentCloseTime_;
+          result.dECDDMCLABH_ = dECDDMCLABH_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.dGBIKMCIGLN_ = dGBIKMCIGLN_;
+          result.oIHCIFBBBEG_ = oIHCIFBBBEG_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.isSpecialRewardTaken_ = isSpecialRewardTaken_;
@@ -732,7 +732,7 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
           result.isContentClosed_ = isContentClosed_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.bGHKDINALDB_ = bGHKDINALDB_;
+          result.contentCloseTime_ = contentCloseTime_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -749,23 +749,23 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AsterActivityDetailInfoOuterClass.AsterActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.AsterActivityDetailInfoOuterClass.AsterActivityDetailInfo.getDefaultInstance()) return this;
-        if (other.hasAsterLarge()) {
-          mergeAsterLarge(other.getAsterLarge());
+        if (other.hasAsterLittle()) {
+          mergeAsterLittle(other.getAsterLittle());
         }
         if (other.hasAsterMid()) {
           mergeAsterMid(other.getAsterMid());
         }
-        if (other.hasAsterLittle()) {
-          mergeAsterLittle(other.getAsterLittle());
+        if (other.hasAsterLarge()) {
+          mergeAsterLarge(other.getAsterLarge());
         }
         if (other.hasAsterProgress()) {
           mergeAsterProgress(other.getAsterProgress());
         }
-        if (other.getContentCloseTime() != 0) {
-          setContentCloseTime(other.getContentCloseTime());
+        if (other.getDECDDMCLABH() != 0) {
+          setDECDDMCLABH(other.getDECDDMCLABH());
         }
-        if (other.getDGBIKMCIGLN() != 0) {
-          setDGBIKMCIGLN(other.getDGBIKMCIGLN());
+        if (other.getOIHCIFBBBEG() != 0) {
+          setOIHCIFBBBEG(other.getOIHCIFBBBEG());
         }
         if (other.getIsSpecialRewardTaken() != false) {
           setIsSpecialRewardTaken(other.getIsSpecialRewardTaken());
@@ -773,8 +773,8 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
         }
-        if (other.getBGHKDINALDB() != 0) {
-          setBGHKDINALDB(other.getBGHKDINALDB());
+        if (other.getContentCloseTime() != 0) {
+          setContentCloseTime(other.getContentCloseTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -804,7 +804,7 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
                 input.readMessage(
                     internalGetAsterLittleFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
@@ -818,7 +818,7 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
                 input.readMessage(
                     internalGetAsterLargeFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 42: {
@@ -828,6 +828,16 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
                 bitField0_ |= 0x00000008;
                 break;
               } // case 42
+              case 48: {
+                dECDDMCLABH_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 48
+              case 56: {
+                oIHCIFBBBEG_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 56
               case 64: {
                 isSpecialRewardTaken_ = input.readBool();
                 bitField0_ |= 0x00000040;
@@ -840,19 +850,9 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
               } // case 72
               case 80: {
                 contentCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 80
-              case 160000: {
-                dGBIKMCIGLN_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 160000
-              case 160008: {
-                bGHKDINALDB_ = input.readUInt32();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160008
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -870,123 +870,123 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo asterLarge_;
+      private emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo asterLittle_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder> asterLargeBuilder_;
+          emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder> asterLittleBuilder_;
       /**
-       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
-       * @return Whether the asterLarge field is set.
+       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+       * @return Whether the asterLittle field is set.
        */
-      public boolean hasAsterLarge() {
+      public boolean hasAsterLittle() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
-       * @return The asterLarge.
+       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+       * @return The asterLittle.
        */
-      public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo getAsterLarge() {
-        if (asterLargeBuilder_ == null) {
-          return asterLarge_ == null ? emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance() : asterLarge_;
+      public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo getAsterLittle() {
+        if (asterLittleBuilder_ == null) {
+          return asterLittle_ == null ? emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance() : asterLittle_;
         } else {
-          return asterLargeBuilder_.getMessage();
+          return asterLittleBuilder_.getMessage();
         }
       }
       /**
-       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
        */
-      public Builder setAsterLarge(emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo value) {
-        if (asterLargeBuilder_ == null) {
+      public Builder setAsterLittle(emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo value) {
+        if (asterLittleBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          asterLarge_ = value;
+          asterLittle_ = value;
         } else {
-          asterLargeBuilder_.setMessage(value);
+          asterLittleBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
        */
-      public Builder setAsterLarge(
-          emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder builderForValue) {
-        if (asterLargeBuilder_ == null) {
-          asterLarge_ = builderForValue.build();
+      public Builder setAsterLittle(
+          emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder builderForValue) {
+        if (asterLittleBuilder_ == null) {
+          asterLittle_ = builderForValue.build();
         } else {
-          asterLargeBuilder_.setMessage(builderForValue.build());
+          asterLittleBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
        */
-      public Builder mergeAsterLarge(emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo value) {
-        if (asterLargeBuilder_ == null) {
+      public Builder mergeAsterLittle(emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo value) {
+        if (asterLittleBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            asterLarge_ != null &&
-            asterLarge_ != emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance()) {
-            getAsterLargeBuilder().mergeFrom(value);
+            asterLittle_ != null &&
+            asterLittle_ != emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance()) {
+            getAsterLittleBuilder().mergeFrom(value);
           } else {
-            asterLarge_ = value;
+            asterLittle_ = value;
           }
         } else {
-          asterLargeBuilder_.mergeFrom(value);
+          asterLittleBuilder_.mergeFrom(value);
         }
-        if (asterLarge_ != null) {
+        if (asterLittle_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
        */
-      public Builder clearAsterLarge() {
+      public Builder clearAsterLittle() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        asterLarge_ = null;
-        if (asterLargeBuilder_ != null) {
-          asterLargeBuilder_.dispose();
-          asterLargeBuilder_ = null;
+        asterLittle_ = null;
+        if (asterLittleBuilder_ != null) {
+          asterLittleBuilder_.dispose();
+          asterLittleBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
        */
-      public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder getAsterLargeBuilder() {
+      public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder getAsterLittleBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetAsterLargeFieldBuilder().getBuilder();
+        return internalGetAsterLittleFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
        */
-      public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder getAsterLargeOrBuilder() {
-        if (asterLargeBuilder_ != null) {
-          return asterLargeBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder getAsterLittleOrBuilder() {
+        if (asterLittleBuilder_ != null) {
+          return asterLittleBuilder_.getMessageOrBuilder();
         } else {
-          return asterLarge_ == null ?
-              emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance() : asterLarge_;
+          return asterLittle_ == null ?
+              emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance() : asterLittle_;
         }
       }
       /**
-       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder> 
-          internalGetAsterLargeFieldBuilder() {
-        if (asterLargeBuilder_ == null) {
-          asterLargeBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder>(
-                  getAsterLarge(),
+          emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder> 
+          internalGetAsterLittleFieldBuilder() {
+        if (asterLittleBuilder_ == null) {
+          asterLittleBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder>(
+                  getAsterLittle(),
                   getParentForChildren(),
                   isClean());
-          asterLarge_ = null;
+          asterLittle_ = null;
         }
-        return asterLargeBuilder_;
+        return asterLittleBuilder_;
       }
 
       private emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo asterMid_;
@@ -1108,123 +1108,123 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
         return asterMidBuilder_;
       }
 
-      private emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo asterLittle_;
+      private emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo asterLarge_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder> asterLittleBuilder_;
+          emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder> asterLargeBuilder_;
       /**
-       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
-       * @return Whether the asterLittle field is set.
+       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+       * @return Whether the asterLarge field is set.
        */
-      public boolean hasAsterLittle() {
+      public boolean hasAsterLarge() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
-       * @return The asterLittle.
+       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
+       * @return The asterLarge.
        */
-      public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo getAsterLittle() {
-        if (asterLittleBuilder_ == null) {
-          return asterLittle_ == null ? emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance() : asterLittle_;
+      public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo getAsterLarge() {
+        if (asterLargeBuilder_ == null) {
+          return asterLarge_ == null ? emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance() : asterLarge_;
         } else {
-          return asterLittleBuilder_.getMessage();
+          return asterLargeBuilder_.getMessage();
         }
       }
       /**
-       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
        */
-      public Builder setAsterLittle(emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo value) {
-        if (asterLittleBuilder_ == null) {
+      public Builder setAsterLarge(emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo value) {
+        if (asterLargeBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          asterLittle_ = value;
+          asterLarge_ = value;
         } else {
-          asterLittleBuilder_.setMessage(value);
+          asterLargeBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
        */
-      public Builder setAsterLittle(
-          emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder builderForValue) {
-        if (asterLittleBuilder_ == null) {
-          asterLittle_ = builderForValue.build();
+      public Builder setAsterLarge(
+          emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder builderForValue) {
+        if (asterLargeBuilder_ == null) {
+          asterLarge_ = builderForValue.build();
         } else {
-          asterLittleBuilder_.setMessage(builderForValue.build());
+          asterLargeBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
        */
-      public Builder mergeAsterLittle(emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo value) {
-        if (asterLittleBuilder_ == null) {
+      public Builder mergeAsterLarge(emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo value) {
+        if (asterLargeBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
-            asterLittle_ != null &&
-            asterLittle_ != emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance()) {
-            getAsterLittleBuilder().mergeFrom(value);
+            asterLarge_ != null &&
+            asterLarge_ != emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance()) {
+            getAsterLargeBuilder().mergeFrom(value);
           } else {
-            asterLittle_ = value;
+            asterLarge_ = value;
           }
         } else {
-          asterLittleBuilder_.mergeFrom(value);
+          asterLargeBuilder_.mergeFrom(value);
         }
-        if (asterLittle_ != null) {
+        if (asterLarge_ != null) {
           bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
        */
-      public Builder clearAsterLittle() {
+      public Builder clearAsterLarge() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        asterLittle_ = null;
-        if (asterLittleBuilder_ != null) {
-          asterLittleBuilder_.dispose();
-          asterLittleBuilder_ = null;
+        asterLarge_ = null;
+        if (asterLargeBuilder_ != null) {
+          asterLargeBuilder_.dispose();
+          asterLargeBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
        */
-      public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder getAsterLittleBuilder() {
+      public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder getAsterLargeBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
-        return internalGetAsterLittleFieldBuilder().getBuilder();
+        return internalGetAsterLargeFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
        */
-      public emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder getAsterLittleOrBuilder() {
-        if (asterLittleBuilder_ != null) {
-          return asterLittleBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder getAsterLargeOrBuilder() {
+        if (asterLargeBuilder_ != null) {
+          return asterLargeBuilder_.getMessageOrBuilder();
         } else {
-          return asterLittle_ == null ?
-              emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.getDefaultInstance() : asterLittle_;
+          return asterLarge_ == null ?
+              emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.getDefaultInstance() : asterLarge_;
         }
       }
       /**
-       * <code>.AsterLittleDetailInfo aster_little = 1;</code>
+       * <code>.AsterLargeDetailInfo aster_large = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder> 
-          internalGetAsterLittleFieldBuilder() {
-        if (asterLittleBuilder_ == null) {
-          asterLittleBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfo.Builder, emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.AsterLittleDetailInfoOrBuilder>(
-                  getAsterLittle(),
+          emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder> 
+          internalGetAsterLargeFieldBuilder() {
+        if (asterLargeBuilder_ == null) {
+          asterLargeBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfo.Builder, emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.AsterLargeDetailInfoOrBuilder>(
+                  getAsterLarge(),
                   getParentForChildren(),
                   isClean());
-          asterLittle_ = null;
+          asterLarge_ = null;
         }
-        return asterLittleBuilder_;
+        return asterLargeBuilder_;
       }
 
       private emu.grasscutter.net.proto.AsterProgressDetailInfoOuterClass.AsterProgressDetailInfo asterProgress_;
@@ -1346,66 +1346,66 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
         return asterProgressBuilder_;
       }
 
-      private int contentCloseTime_ ;
+      private int dECDDMCLABH_ ;
       /**
-       * <code>uint32 content_close_time = 10;</code>
-       * @return The contentCloseTime.
+       * <code>uint32 DECDDMCLABH = 6;</code>
+       * @return The dECDDMCLABH.
        */
       @java.lang.Override
-      public int getContentCloseTime() {
-        return contentCloseTime_;
+      public int getDECDDMCLABH() {
+        return dECDDMCLABH_;
       }
       /**
-       * <code>uint32 content_close_time = 10;</code>
-       * @param value The contentCloseTime to set.
+       * <code>uint32 DECDDMCLABH = 6;</code>
+       * @param value The dECDDMCLABH to set.
        * @return This builder for chaining.
        */
-      public Builder setContentCloseTime(int value) {
+      public Builder setDECDDMCLABH(int value) {
 
-        contentCloseTime_ = value;
+        dECDDMCLABH_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 content_close_time = 10;</code>
+       * <code>uint32 DECDDMCLABH = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearContentCloseTime() {
+      public Builder clearDECDDMCLABH() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        contentCloseTime_ = 0;
+        dECDDMCLABH_ = 0;
         onChanged();
         return this;
       }
 
-      private int dGBIKMCIGLN_ ;
+      private int oIHCIFBBBEG_ ;
       /**
-       * <code>uint32 DGBIKMCIGLN = 20000;</code>
-       * @return The dGBIKMCIGLN.
+       * <code>uint32 OIHCIFBBBEG = 7;</code>
+       * @return The oIHCIFBBBEG.
        */
       @java.lang.Override
-      public int getDGBIKMCIGLN() {
-        return dGBIKMCIGLN_;
+      public int getOIHCIFBBBEG() {
+        return oIHCIFBBBEG_;
       }
       /**
-       * <code>uint32 DGBIKMCIGLN = 20000;</code>
-       * @param value The dGBIKMCIGLN to set.
+       * <code>uint32 OIHCIFBBBEG = 7;</code>
+       * @param value The oIHCIFBBBEG to set.
        * @return This builder for chaining.
        */
-      public Builder setDGBIKMCIGLN(int value) {
+      public Builder setOIHCIFBBBEG(int value) {
 
-        dGBIKMCIGLN_ = value;
+        oIHCIFBBBEG_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DGBIKMCIGLN = 20000;</code>
+       * <code>uint32 OIHCIFBBBEG = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDGBIKMCIGLN() {
+      public Builder clearOIHCIFBBBEG() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        dGBIKMCIGLN_ = 0;
+        oIHCIFBBBEG_ = 0;
         onChanged();
         return this;
       }
@@ -1474,34 +1474,34 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private int bGHKDINALDB_ ;
+      private int contentCloseTime_ ;
       /**
-       * <code>uint32 BGHKDINALDB = 20001;</code>
-       * @return The bGHKDINALDB.
+       * <code>uint32 content_close_time = 10;</code>
+       * @return The contentCloseTime.
        */
       @java.lang.Override
-      public int getBGHKDINALDB() {
-        return bGHKDINALDB_;
+      public int getContentCloseTime() {
+        return contentCloseTime_;
       }
       /**
-       * <code>uint32 BGHKDINALDB = 20001;</code>
-       * @param value The bGHKDINALDB to set.
+       * <code>uint32 content_close_time = 10;</code>
+       * @param value The contentCloseTime to set.
        * @return This builder for chaining.
        */
-      public Builder setBGHKDINALDB(int value) {
+      public Builder setContentCloseTime(int value) {
 
-        bGHKDINALDB_ = value;
+        contentCloseTime_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 BGHKDINALDB = 20001;</code>
+       * <code>uint32 content_close_time = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBGHKDINALDB() {
+      public Builder clearContentCloseTime() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        bGHKDINALDB_ = 0;
+        contentCloseTime_ = 0;
         onChanged();
         return this;
       }
@@ -1574,17 +1574,16 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
       "\n\035AsterActivityDetailInfo.proto\032\032AsterLa" +
       "rgeDetailInfo.proto\032\033AsterLittleDetailIn" +
       "fo.proto\032\030AsterMidDetailInfo.proto\032\035Aste" +
-      "rProgressDetailInfo.proto\"\323\002\n\027AsterActiv" +
-      "ityDetailInfo\022*\n\013aster_large\030\003 \001(\0132\025.Ast" +
-      "erLargeDetailInfo\022&\n\taster_mid\030\002 \001(\0132\023.A" +
-      "sterMidDetailInfo\022,\n\014aster_little\030\001 \001(\0132" +
-      "\026.AsterLittleDetailInfo\0220\n\016aster_progres" +
-      "s\030\005 \001(\0132\030.AsterProgressDetailInfo\022\032\n\022con" +
-      "tent_close_time\030\n \001(\r\022\025\n\013DGBIKMCIGLN\030\240\234\001" +
-      " \001(\r\022\037\n\027is_special_reward_taken\030\010 \001(\010\022\031\n" +
-      "\021is_content_closed\030\t \001(\010\022\025\n\013BGHKDINALDB\030" +
-      "\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "rProgressDetailInfo.proto\"\317\002\n\027AsterActiv" +
+      "ityDetailInfo\022,\n\014aster_little\030\001 \001(\0132\026.As" +
+      "terLittleDetailInfo\022&\n\taster_mid\030\002 \001(\0132\023" +
+      ".AsterMidDetailInfo\022*\n\013aster_large\030\003 \001(\013" +
+      "2\025.AsterLargeDetailInfo\0220\n\016aster_progres" +
+      "s\030\005 \001(\0132\030.AsterProgressDetailInfo\022\023\n\013DEC" +
+      "DDMCLABH\030\006 \001(\r\022\023\n\013OIHCIFBBBEG\030\007 \001(\r\022\037\n\027i" +
+      "s_special_reward_taken\030\010 \001(\010\022\031\n\021is_conte" +
+      "nt_closed\030\t \001(\010\022\032\n\022content_close_time\030\n " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1599,7 +1598,7 @@ public final class AsterActivityDetailInfoOuterClass extends com.google.protobuf
     internal_static_AsterActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AsterActivityDetailInfo_descriptor,
-        new java.lang.String[] { "AsterLarge", "AsterMid", "AsterLittle", "AsterProgress", "ContentCloseTime", "DGBIKMCIGLN", "IsSpecialRewardTaken", "IsContentClosed", "BGHKDINALDB", });
+        new java.lang.String[] { "AsterLittle", "AsterMid", "AsterLarge", "AsterProgress", "DECDDMCLABH", "OIHCIFBBBEG", "IsSpecialRewardTaken", "IsContentClosed", "ContentCloseTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AsterLargeDetailInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AsterLittleDetailInfoOuterClass.getDescriptor();

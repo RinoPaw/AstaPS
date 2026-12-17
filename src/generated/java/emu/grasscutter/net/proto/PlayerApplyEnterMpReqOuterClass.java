@@ -37,6 +37,10 @@ public final class PlayerApplyEnterMpReqOuterClass extends com.google.protobuf.G
     int getTargetUid();
   }
   /**
+   * <pre>
+   * CmdId: 25091
+   * </pre>
+   *
    * Protobuf type {@code PlayerApplyEnterMpReq}
    */
   public static final class PlayerApplyEnterMpReq extends
@@ -251,6 +255,10 @@ public final class PlayerApplyEnterMpReqOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25091
+     * </pre>
+     *
      * Protobuf type {@code PlayerApplyEnterMpReq}
      */
     public static final class Builder extends

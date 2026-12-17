@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGReason.proto";
+
+message GCGMsgSelectOnStage {
+  uint32 controller_id = 5;
+  GCGReason reason = 9;
+  uint32 card_guid = 12;
+}

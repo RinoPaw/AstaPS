@@ -481,15 +481,13 @@ public final class AvatarChangeElementTypeRspOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n AvatarChangeElementTypeRsp.proto\032\rRetc" +
-      "ode.proto\"-\n\032AvatarChangeElementTypeRsp\022" +
-      "\017\n\007retcode\030\017 \001(\005B\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n AvatarChangeElementTypeRsp.proto\"-\n\032Av" +
+      "atarChangeElementTypeRsp\022\017\n\007retcode\030\017 \001(" +
+      "\005B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor(),
         });
     internal_static_AvatarChangeElementTypeRsp_descriptor =
       getDescriptor().getMessageType(0);
@@ -498,7 +496,6 @@ public final class AvatarChangeElementTypeRspOuterClass extends com.google.proto
         internal_static_AvatarChangeElementTypeRsp_descriptor,
         new java.lang.String[] { "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

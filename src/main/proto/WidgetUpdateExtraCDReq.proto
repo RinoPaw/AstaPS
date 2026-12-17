@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "WidgetExtraCdType.proto";
+
+// CmdId: 9400
+message WidgetUpdateExtraCDReq {
+  uint32 cd_group = 4;
+  WidgetExtraCdType extra_cd_type = 10;
+  uint32 material_id = 11;
+}

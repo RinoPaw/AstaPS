@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalMonsterPatrolRoutePointData.proto";
+
+message BeyondLocalMonsterPatrolRoutePointListData {
+  int32 route_id = 1;
+  repeated BeyondLocalMonsterPatrolRoutePointData route_points = 2;
+}

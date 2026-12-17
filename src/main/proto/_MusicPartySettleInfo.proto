@@ -6,9 +6,9 @@ import "DungeonSettleExhibitionInfo.proto";
 import "ExhibitionDisplayInfo.proto";
 
 message _MusicPartySettleInfo {
-  repeated ExhibitionDisplayInfo score_list = 15;
-  repeated DungeonSettleExhibitionInfo settle_info_list = 2;
-  repeated uint32 winner_uid_list = 14;
-  uint32 score = 3;
-  uint32 LLCEEFFOGBH = 11;
+  repeated uint32 winner_uid_list = 7;
+  repeated DungeonSettleExhibitionInfo settle_info_list = 8;
+  uint32 EBJGKNMBDKC = 9;
+  repeated ExhibitionDisplayInfo score_list = 10;
+  uint32 score = 11;
 }

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTypedGuid.proto";
+
+message _ConfigSignalEvent {
+  string signal_name = 1;
+  BeyondTypedGuid OMGLMMIOCHF = 2;
+  BeyondTypedGuid BJHGPNJIPJG = 3;
+  BeyondTypedGuid HAALKFEBPGJ = 4;
+}

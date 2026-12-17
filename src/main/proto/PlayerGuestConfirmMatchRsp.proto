@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MatchType.proto";
+
+// CmdId: 27683
+message PlayerGuestConfirmMatchRsp {
+  uint32 match_id = 4;
+  MatchType match_type = 5;
+  bool is_agreed = 9;
+  int32 retcode = 15;
+}

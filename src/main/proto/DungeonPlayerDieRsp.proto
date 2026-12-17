@@ -2,8 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "Retcode.proto";
-
+// CmdId: 26540
 message DungeonPlayerDieRsp {
-  int32 retcode = 6;
+  int32 retcode = 3;
 }

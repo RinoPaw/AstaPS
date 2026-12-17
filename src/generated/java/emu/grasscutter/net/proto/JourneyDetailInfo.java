@@ -31,64 +31,64 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
-     * @return Whether the journeyGearInfo field is set.
+     * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
+     * @return Whether the gOAIJBIBIDB field is set.
      */
-    boolean hasJourneyGearInfo();
+    boolean hasGOAIJBIBIDB();
     /**
-     * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
-     * @return The journeyGearInfo.
+     * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
+     * @return The gOAIJBIBIDB.
      */
-    emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo getJourneyGearInfo();
+    emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN getGOAIJBIBIDB();
     /**
-     * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
+     * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
      */
-    emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfoOrBuilder getJourneyGearInfoOrBuilder();
+    emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHNOrBuilder getGOAIJBIBIDBOrBuilder();
 
     /**
-     * <code>.JourneySealInfo journey_seal_info = 20001;</code>
-     * @return Whether the journeySealInfo field is set.
+     * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
+     * @return Whether the cLAAJJPBPMJ field is set.
      */
-    boolean hasJourneySealInfo();
+    boolean hasCLAAJJPBPMJ();
     /**
-     * <code>.JourneySealInfo journey_seal_info = 20001;</code>
-     * @return The journeySealInfo.
+     * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
+     * @return The cLAAJJPBPMJ.
      */
-    emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo getJourneySealInfo();
+    emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL getCLAAJJPBPMJ();
     /**
-     * <code>.JourneySealInfo journey_seal_info = 20001;</code>
+     * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
      */
-    emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfoOrBuilder getJourneySealInfoOrBuilder();
+    emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHILOrBuilder getCLAAJJPBPMJOrBuilder();
 
     /**
-     * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
-     * @return Whether the journeyGcgInfo field is set.
+     * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
+     * @return Whether the jAOPELHOHHC field is set.
      */
-    boolean hasJourneyGcgInfo();
+    boolean hasJAOPELHOHHC();
     /**
-     * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
-     * @return The journeyGcgInfo.
+     * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
+     * @return The jAOPELHOHHC.
      */
-    emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo getJourneyGcgInfo();
+    emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE getJAOPELHOHHC();
     /**
-     * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
+     * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
      */
-    emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfoOrBuilder getJourneyGcgInfoOrBuilder();
+    emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDEOrBuilder getJAOPELHOHHCOrBuilder();
 
     /**
-     * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
-     * @return Whether the journeyDiceDungeonInfo field is set.
+     * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
+     * @return Whether the lFPPLDBAHGD field is set.
      */
-    boolean hasJourneyDiceDungeonInfo();
+    boolean hasLFPPLDBAHGD();
     /**
-     * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
-     * @return The journeyDiceDungeonInfo.
+     * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
+     * @return The lFPPLDBAHGD.
      */
-    emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo getJourneyDiceDungeonInfo();
+    emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM getLFPPLDBAHGD();
     /**
-     * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
+     * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
      */
-    emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfoOrBuilder getJourneyDiceDungeonInfoOrBuilder();
+    emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOMOrBuilder getLFPPLDBAHGDOrBuilder();
   }
   /**
    * Protobuf type {@code _JourneyDetailInfo}
@@ -133,108 +133,108 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int JOURNEY_GEAR_INFO_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo journeyGearInfo_;
+    public static final int GOAIJBIBIDB_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN gOAIJBIBIDB_;
     /**
-     * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
-     * @return Whether the journeyGearInfo field is set.
+     * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
+     * @return Whether the gOAIJBIBIDB field is set.
      */
     @java.lang.Override
-    public boolean hasJourneyGearInfo() {
+    public boolean hasGOAIJBIBIDB() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
-     * @return The journeyGearInfo.
+     * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
+     * @return The gOAIJBIBIDB.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo getJourneyGearInfo() {
-      return journeyGearInfo_ == null ? emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.getDefaultInstance() : journeyGearInfo_;
+    public emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN getGOAIJBIBIDB() {
+      return gOAIJBIBIDB_ == null ? emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.getDefaultInstance() : gOAIJBIBIDB_;
     }
     /**
-     * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
+     * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfoOrBuilder getJourneyGearInfoOrBuilder() {
-      return journeyGearInfo_ == null ? emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.getDefaultInstance() : journeyGearInfo_;
+    public emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHNOrBuilder getGOAIJBIBIDBOrBuilder() {
+      return gOAIJBIBIDB_ == null ? emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.getDefaultInstance() : gOAIJBIBIDB_;
     }
 
-    public static final int JOURNEY_SEAL_INFO_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo journeySealInfo_;
+    public static final int CLAAJJPBPMJ_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL cLAAJJPBPMJ_;
     /**
-     * <code>.JourneySealInfo journey_seal_info = 20001;</code>
-     * @return Whether the journeySealInfo field is set.
+     * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
+     * @return Whether the cLAAJJPBPMJ field is set.
      */
     @java.lang.Override
-    public boolean hasJourneySealInfo() {
+    public boolean hasCLAAJJPBPMJ() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.JourneySealInfo journey_seal_info = 20001;</code>
-     * @return The journeySealInfo.
+     * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
+     * @return The cLAAJJPBPMJ.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo getJourneySealInfo() {
-      return journeySealInfo_ == null ? emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.getDefaultInstance() : journeySealInfo_;
+    public emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL getCLAAJJPBPMJ() {
+      return cLAAJJPBPMJ_ == null ? emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.getDefaultInstance() : cLAAJJPBPMJ_;
     }
     /**
-     * <code>.JourneySealInfo journey_seal_info = 20001;</code>
+     * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfoOrBuilder getJourneySealInfoOrBuilder() {
-      return journeySealInfo_ == null ? emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.getDefaultInstance() : journeySealInfo_;
+    public emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHILOrBuilder getCLAAJJPBPMJOrBuilder() {
+      return cLAAJJPBPMJ_ == null ? emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.getDefaultInstance() : cLAAJJPBPMJ_;
     }
 
-    public static final int JOURNEY_GCG_INFO_FIELD_NUMBER = 20002;
-    private emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo journeyGcgInfo_;
+    public static final int JAOPELHOHHC_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE jAOPELHOHHC_;
     /**
-     * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
-     * @return Whether the journeyGcgInfo field is set.
+     * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
+     * @return Whether the jAOPELHOHHC field is set.
      */
     @java.lang.Override
-    public boolean hasJourneyGcgInfo() {
+    public boolean hasJAOPELHOHHC() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
-     * @return The journeyGcgInfo.
+     * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
+     * @return The jAOPELHOHHC.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo getJourneyGcgInfo() {
-      return journeyGcgInfo_ == null ? emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.getDefaultInstance() : journeyGcgInfo_;
+    public emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE getJAOPELHOHHC() {
+      return jAOPELHOHHC_ == null ? emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.getDefaultInstance() : jAOPELHOHHC_;
     }
     /**
-     * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
+     * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfoOrBuilder getJourneyGcgInfoOrBuilder() {
-      return journeyGcgInfo_ == null ? emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.getDefaultInstance() : journeyGcgInfo_;
+    public emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDEOrBuilder getJAOPELHOHHCOrBuilder() {
+      return jAOPELHOHHC_ == null ? emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.getDefaultInstance() : jAOPELHOHHC_;
     }
 
-    public static final int JOURNEY_DICE_DUNGEON_INFO_FIELD_NUMBER = 20003;
-    private emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo journeyDiceDungeonInfo_;
+    public static final int LFPPLDBAHGD_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM lFPPLDBAHGD_;
     /**
-     * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
-     * @return Whether the journeyDiceDungeonInfo field is set.
+     * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
+     * @return Whether the lFPPLDBAHGD field is set.
      */
     @java.lang.Override
-    public boolean hasJourneyDiceDungeonInfo() {
+    public boolean hasLFPPLDBAHGD() {
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
-     * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
-     * @return The journeyDiceDungeonInfo.
+     * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
+     * @return The lFPPLDBAHGD.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo getJourneyDiceDungeonInfo() {
-      return journeyDiceDungeonInfo_ == null ? emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.getDefaultInstance() : journeyDiceDungeonInfo_;
+    public emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM getLFPPLDBAHGD() {
+      return lFPPLDBAHGD_ == null ? emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.getDefaultInstance() : lFPPLDBAHGD_;
     }
     /**
-     * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
+     * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfoOrBuilder getJourneyDiceDungeonInfoOrBuilder() {
-      return journeyDiceDungeonInfo_ == null ? emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.getDefaultInstance() : journeyDiceDungeonInfo_;
+    public emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOMOrBuilder getLFPPLDBAHGDOrBuilder() {
+      return lFPPLDBAHGD_ == null ? emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.getDefaultInstance() : lFPPLDBAHGD_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -252,16 +252,16 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getJourneyGearInfo());
+        output.writeMessage(1, getGOAIJBIBIDB());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getJourneySealInfo());
+        output.writeMessage(2, getCLAAJJPBPMJ());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(20002, getJourneyGcgInfo());
+        output.writeMessage(3, getJAOPELHOHHC());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(20003, getJourneyDiceDungeonInfo());
+        output.writeMessage(4, getLFPPLDBAHGD());
       }
       getUnknownFields().writeTo(output);
     }
@@ -269,19 +269,19 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getJourneyGearInfo());
+          .computeMessageSize(1, getGOAIJBIBIDB());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getJourneySealInfo());
+          .computeMessageSize(2, getCLAAJJPBPMJ());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20002, getJourneyGcgInfo());
+          .computeMessageSize(3, getJAOPELHOHHC());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20003, getJourneyDiceDungeonInfo());
+          .computeMessageSize(4, getLFPPLDBAHGD());
       }
       return size;
     }
@@ -307,25 +307,25 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.JourneyDetailInfo._JourneyDetailInfo other = (emu.grasscutter.net.proto.JourneyDetailInfo._JourneyDetailInfo) obj;
 
-      if (hasJourneyGearInfo() != other.hasJourneyGearInfo()) return false;
-      if (hasJourneyGearInfo()) {
-        if (!getJourneyGearInfo()
-            .equals(other.getJourneyGearInfo())) return false;
+      if (hasGOAIJBIBIDB() != other.hasGOAIJBIBIDB()) return false;
+      if (hasGOAIJBIBIDB()) {
+        if (!getGOAIJBIBIDB()
+            .equals(other.getGOAIJBIBIDB())) return false;
       }
-      if (hasJourneySealInfo() != other.hasJourneySealInfo()) return false;
-      if (hasJourneySealInfo()) {
-        if (!getJourneySealInfo()
-            .equals(other.getJourneySealInfo())) return false;
+      if (hasCLAAJJPBPMJ() != other.hasCLAAJJPBPMJ()) return false;
+      if (hasCLAAJJPBPMJ()) {
+        if (!getCLAAJJPBPMJ()
+            .equals(other.getCLAAJJPBPMJ())) return false;
       }
-      if (hasJourneyGcgInfo() != other.hasJourneyGcgInfo()) return false;
-      if (hasJourneyGcgInfo()) {
-        if (!getJourneyGcgInfo()
-            .equals(other.getJourneyGcgInfo())) return false;
+      if (hasJAOPELHOHHC() != other.hasJAOPELHOHHC()) return false;
+      if (hasJAOPELHOHHC()) {
+        if (!getJAOPELHOHHC()
+            .equals(other.getJAOPELHOHHC())) return false;
       }
-      if (hasJourneyDiceDungeonInfo() != other.hasJourneyDiceDungeonInfo()) return false;
-      if (hasJourneyDiceDungeonInfo()) {
-        if (!getJourneyDiceDungeonInfo()
-            .equals(other.getJourneyDiceDungeonInfo())) return false;
+      if (hasLFPPLDBAHGD() != other.hasLFPPLDBAHGD()) return false;
+      if (hasLFPPLDBAHGD()) {
+        if (!getLFPPLDBAHGD()
+            .equals(other.getLFPPLDBAHGD())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -338,21 +338,21 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasJourneyGearInfo()) {
-        hash = (37 * hash) + JOURNEY_GEAR_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getJourneyGearInfo().hashCode();
+      if (hasGOAIJBIBIDB()) {
+        hash = (37 * hash) + GOAIJBIBIDB_FIELD_NUMBER;
+        hash = (53 * hash) + getGOAIJBIBIDB().hashCode();
       }
-      if (hasJourneySealInfo()) {
-        hash = (37 * hash) + JOURNEY_SEAL_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getJourneySealInfo().hashCode();
+      if (hasCLAAJJPBPMJ()) {
+        hash = (37 * hash) + CLAAJJPBPMJ_FIELD_NUMBER;
+        hash = (53 * hash) + getCLAAJJPBPMJ().hashCode();
       }
-      if (hasJourneyGcgInfo()) {
-        hash = (37 * hash) + JOURNEY_GCG_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getJourneyGcgInfo().hashCode();
+      if (hasJAOPELHOHHC()) {
+        hash = (37 * hash) + JAOPELHOHHC_FIELD_NUMBER;
+        hash = (53 * hash) + getJAOPELHOHHC().hashCode();
       }
-      if (hasJourneyDiceDungeonInfo()) {
-        hash = (37 * hash) + JOURNEY_DICE_DUNGEON_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getJourneyDiceDungeonInfo().hashCode();
+      if (hasLFPPLDBAHGD()) {
+        hash = (37 * hash) + LFPPLDBAHGD_FIELD_NUMBER;
+        hash = (53 * hash) + getLFPPLDBAHGD().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -484,35 +484,35 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetJourneyGearInfoFieldBuilder();
-          internalGetJourneySealInfoFieldBuilder();
-          internalGetJourneyGcgInfoFieldBuilder();
-          internalGetJourneyDiceDungeonInfoFieldBuilder();
+          internalGetGOAIJBIBIDBFieldBuilder();
+          internalGetCLAAJJPBPMJFieldBuilder();
+          internalGetJAOPELHOHHCFieldBuilder();
+          internalGetLFPPLDBAHGDFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        journeyGearInfo_ = null;
-        if (journeyGearInfoBuilder_ != null) {
-          journeyGearInfoBuilder_.dispose();
-          journeyGearInfoBuilder_ = null;
+        gOAIJBIBIDB_ = null;
+        if (gOAIJBIBIDBBuilder_ != null) {
+          gOAIJBIBIDBBuilder_.dispose();
+          gOAIJBIBIDBBuilder_ = null;
         }
-        journeySealInfo_ = null;
-        if (journeySealInfoBuilder_ != null) {
-          journeySealInfoBuilder_.dispose();
-          journeySealInfoBuilder_ = null;
+        cLAAJJPBPMJ_ = null;
+        if (cLAAJJPBPMJBuilder_ != null) {
+          cLAAJJPBPMJBuilder_.dispose();
+          cLAAJJPBPMJBuilder_ = null;
         }
-        journeyGcgInfo_ = null;
-        if (journeyGcgInfoBuilder_ != null) {
-          journeyGcgInfoBuilder_.dispose();
-          journeyGcgInfoBuilder_ = null;
+        jAOPELHOHHC_ = null;
+        if (jAOPELHOHHCBuilder_ != null) {
+          jAOPELHOHHCBuilder_.dispose();
+          jAOPELHOHHCBuilder_ = null;
         }
-        journeyDiceDungeonInfo_ = null;
-        if (journeyDiceDungeonInfoBuilder_ != null) {
-          journeyDiceDungeonInfoBuilder_.dispose();
-          journeyDiceDungeonInfoBuilder_ = null;
+        lFPPLDBAHGD_ = null;
+        if (lFPPLDBAHGDBuilder_ != null) {
+          lFPPLDBAHGDBuilder_.dispose();
+          lFPPLDBAHGDBuilder_ = null;
         }
         return this;
       }
@@ -549,27 +549,27 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.journeyGearInfo_ = journeyGearInfoBuilder_ == null
-              ? journeyGearInfo_
-              : journeyGearInfoBuilder_.build();
+          result.gOAIJBIBIDB_ = gOAIJBIBIDBBuilder_ == null
+              ? gOAIJBIBIDB_
+              : gOAIJBIBIDBBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.journeySealInfo_ = journeySealInfoBuilder_ == null
-              ? journeySealInfo_
-              : journeySealInfoBuilder_.build();
+          result.cLAAJJPBPMJ_ = cLAAJJPBPMJBuilder_ == null
+              ? cLAAJJPBPMJ_
+              : cLAAJJPBPMJBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.journeyGcgInfo_ = journeyGcgInfoBuilder_ == null
-              ? journeyGcgInfo_
-              : journeyGcgInfoBuilder_.build();
+          result.jAOPELHOHHC_ = jAOPELHOHHCBuilder_ == null
+              ? jAOPELHOHHC_
+              : jAOPELHOHHCBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.journeyDiceDungeonInfo_ = journeyDiceDungeonInfoBuilder_ == null
-              ? journeyDiceDungeonInfo_
-              : journeyDiceDungeonInfoBuilder_.build();
+          result.lFPPLDBAHGD_ = lFPPLDBAHGDBuilder_ == null
+              ? lFPPLDBAHGD_
+              : lFPPLDBAHGDBuilder_.build();
           to_bitField0_ |= 0x00000008;
         }
         result.bitField0_ |= to_bitField0_;
@@ -587,17 +587,17 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.JourneyDetailInfo._JourneyDetailInfo other) {
         if (other == emu.grasscutter.net.proto.JourneyDetailInfo._JourneyDetailInfo.getDefaultInstance()) return this;
-        if (other.hasJourneyGearInfo()) {
-          mergeJourneyGearInfo(other.getJourneyGearInfo());
+        if (other.hasGOAIJBIBIDB()) {
+          mergeGOAIJBIBIDB(other.getGOAIJBIBIDB());
         }
-        if (other.hasJourneySealInfo()) {
-          mergeJourneySealInfo(other.getJourneySealInfo());
+        if (other.hasCLAAJJPBPMJ()) {
+          mergeCLAAJJPBPMJ(other.getCLAAJJPBPMJ());
         }
-        if (other.hasJourneyGcgInfo()) {
-          mergeJourneyGcgInfo(other.getJourneyGcgInfo());
+        if (other.hasJAOPELHOHHC()) {
+          mergeJAOPELHOHHC(other.getJAOPELHOHHC());
         }
-        if (other.hasJourneyDiceDungeonInfo()) {
-          mergeJourneyDiceDungeonInfo(other.getJourneyDiceDungeonInfo());
+        if (other.hasLFPPLDBAHGD()) {
+          mergeLFPPLDBAHGD(other.getLFPPLDBAHGD());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -623,34 +623,34 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 10: {
                 input.readMessage(
-                    internalGetJourneyGearInfoFieldBuilder().getBuilder(),
+                    internalGetGOAIJBIBIDBFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
-              case 160010: {
+              } // case 10
+              case 18: {
                 input.readMessage(
-                    internalGetJourneySealInfoFieldBuilder().getBuilder(),
+                    internalGetCLAAJJPBPMJFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160010
-              case 160018: {
+              } // case 18
+              case 26: {
                 input.readMessage(
-                    internalGetJourneyGcgInfoFieldBuilder().getBuilder(),
+                    internalGetJAOPELHOHHCFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160018
-              case 160026: {
+              } // case 26
+              case 34: {
                 input.readMessage(
-                    internalGetJourneyDiceDungeonInfoFieldBuilder().getBuilder(),
+                    internalGetLFPPLDBAHGDFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160026
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -668,480 +668,480 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo journeyGearInfo_;
+      private emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN gOAIJBIBIDB_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo, emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.Builder, emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfoOrBuilder> journeyGearInfoBuilder_;
+          emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN, emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.Builder, emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHNOrBuilder> gOAIJBIBIDBBuilder_;
       /**
-       * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
-       * @return Whether the journeyGearInfo field is set.
+       * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
+       * @return Whether the gOAIJBIBIDB field is set.
        */
-      public boolean hasJourneyGearInfo() {
+      public boolean hasGOAIJBIBIDB() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
-       * @return The journeyGearInfo.
+       * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
+       * @return The gOAIJBIBIDB.
        */
-      public emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo getJourneyGearInfo() {
-        if (journeyGearInfoBuilder_ == null) {
-          return journeyGearInfo_ == null ? emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.getDefaultInstance() : journeyGearInfo_;
+      public emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN getGOAIJBIBIDB() {
+        if (gOAIJBIBIDBBuilder_ == null) {
+          return gOAIJBIBIDB_ == null ? emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.getDefaultInstance() : gOAIJBIBIDB_;
         } else {
-          return journeyGearInfoBuilder_.getMessage();
+          return gOAIJBIBIDBBuilder_.getMessage();
         }
       }
       /**
-       * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
+       * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
        */
-      public Builder setJourneyGearInfo(emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo value) {
-        if (journeyGearInfoBuilder_ == null) {
+      public Builder setGOAIJBIBIDB(emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN value) {
+        if (gOAIJBIBIDBBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          journeyGearInfo_ = value;
+          gOAIJBIBIDB_ = value;
         } else {
-          journeyGearInfoBuilder_.setMessage(value);
+          gOAIJBIBIDBBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
+       * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
        */
-      public Builder setJourneyGearInfo(
-          emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.Builder builderForValue) {
-        if (journeyGearInfoBuilder_ == null) {
-          journeyGearInfo_ = builderForValue.build();
+      public Builder setGOAIJBIBIDB(
+          emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.Builder builderForValue) {
+        if (gOAIJBIBIDBBuilder_ == null) {
+          gOAIJBIBIDB_ = builderForValue.build();
         } else {
-          journeyGearInfoBuilder_.setMessage(builderForValue.build());
+          gOAIJBIBIDBBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
+       * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
        */
-      public Builder mergeJourneyGearInfo(emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo value) {
-        if (journeyGearInfoBuilder_ == null) {
+      public Builder mergeGOAIJBIBIDB(emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN value) {
+        if (gOAIJBIBIDBBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            journeyGearInfo_ != null &&
-            journeyGearInfo_ != emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.getDefaultInstance()) {
-            getJourneyGearInfoBuilder().mergeFrom(value);
+            gOAIJBIBIDB_ != null &&
+            gOAIJBIBIDB_ != emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.getDefaultInstance()) {
+            getGOAIJBIBIDBBuilder().mergeFrom(value);
           } else {
-            journeyGearInfo_ = value;
+            gOAIJBIBIDB_ = value;
           }
         } else {
-          journeyGearInfoBuilder_.mergeFrom(value);
+          gOAIJBIBIDBBuilder_.mergeFrom(value);
         }
-        if (journeyGearInfo_ != null) {
+        if (gOAIJBIBIDB_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
+       * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
        */
-      public Builder clearJourneyGearInfo() {
+      public Builder clearGOAIJBIBIDB() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        journeyGearInfo_ = null;
-        if (journeyGearInfoBuilder_ != null) {
-          journeyGearInfoBuilder_.dispose();
-          journeyGearInfoBuilder_ = null;
+        gOAIJBIBIDB_ = null;
+        if (gOAIJBIBIDBBuilder_ != null) {
+          gOAIJBIBIDBBuilder_.dispose();
+          gOAIJBIBIDBBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
+       * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
        */
-      public emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.Builder getJourneyGearInfoBuilder() {
+      public emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.Builder getGOAIJBIBIDBBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetJourneyGearInfoFieldBuilder().getBuilder();
+        return internalGetGOAIJBIBIDBFieldBuilder().getBuilder();
       }
       /**
-       * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
+       * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
        */
-      public emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfoOrBuilder getJourneyGearInfoOrBuilder() {
-        if (journeyGearInfoBuilder_ != null) {
-          return journeyGearInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHNOrBuilder getGOAIJBIBIDBOrBuilder() {
+        if (gOAIJBIBIDBBuilder_ != null) {
+          return gOAIJBIBIDBBuilder_.getMessageOrBuilder();
         } else {
-          return journeyGearInfo_ == null ?
-              emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.getDefaultInstance() : journeyGearInfo_;
+          return gOAIJBIBIDB_ == null ?
+              emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.getDefaultInstance() : gOAIJBIBIDB_;
         }
       }
       /**
-       * <code>.JourneyGearInfo journey_gear_info = 20000;</code>
+       * <code>.CEIFLIDGAHN GOAIJBIBIDB = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo, emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.Builder, emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfoOrBuilder> 
-          internalGetJourneyGearInfoFieldBuilder() {
-        if (journeyGearInfoBuilder_ == null) {
-          journeyGearInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo, emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfo.Builder, emu.grasscutter.net.proto.JourneyGearInfoOuterClass.JourneyGearInfoOrBuilder>(
-                  getJourneyGearInfo(),
+          emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN, emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.Builder, emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHNOrBuilder> 
+          internalGetGOAIJBIBIDBFieldBuilder() {
+        if (gOAIJBIBIDBBuilder_ == null) {
+          gOAIJBIBIDBBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN, emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHN.Builder, emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.CEIFLIDGAHNOrBuilder>(
+                  getGOAIJBIBIDB(),
                   getParentForChildren(),
                   isClean());
-          journeyGearInfo_ = null;
+          gOAIJBIBIDB_ = null;
         }
-        return journeyGearInfoBuilder_;
+        return gOAIJBIBIDBBuilder_;
       }
 
-      private emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo journeySealInfo_;
+      private emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL cLAAJJPBPMJ_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo, emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.Builder, emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfoOrBuilder> journeySealInfoBuilder_;
+          emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL, emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.Builder, emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHILOrBuilder> cLAAJJPBPMJBuilder_;
       /**
-       * <code>.JourneySealInfo journey_seal_info = 20001;</code>
-       * @return Whether the journeySealInfo field is set.
+       * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
+       * @return Whether the cLAAJJPBPMJ field is set.
        */
-      public boolean hasJourneySealInfo() {
+      public boolean hasCLAAJJPBPMJ() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.JourneySealInfo journey_seal_info = 20001;</code>
-       * @return The journeySealInfo.
+       * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
+       * @return The cLAAJJPBPMJ.
        */
-      public emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo getJourneySealInfo() {
-        if (journeySealInfoBuilder_ == null) {
-          return journeySealInfo_ == null ? emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.getDefaultInstance() : journeySealInfo_;
+      public emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL getCLAAJJPBPMJ() {
+        if (cLAAJJPBPMJBuilder_ == null) {
+          return cLAAJJPBPMJ_ == null ? emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.getDefaultInstance() : cLAAJJPBPMJ_;
         } else {
-          return journeySealInfoBuilder_.getMessage();
+          return cLAAJJPBPMJBuilder_.getMessage();
         }
       }
       /**
-       * <code>.JourneySealInfo journey_seal_info = 20001;</code>
+       * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
        */
-      public Builder setJourneySealInfo(emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo value) {
-        if (journeySealInfoBuilder_ == null) {
+      public Builder setCLAAJJPBPMJ(emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL value) {
+        if (cLAAJJPBPMJBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          journeySealInfo_ = value;
+          cLAAJJPBPMJ_ = value;
         } else {
-          journeySealInfoBuilder_.setMessage(value);
+          cLAAJJPBPMJBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneySealInfo journey_seal_info = 20001;</code>
+       * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
        */
-      public Builder setJourneySealInfo(
-          emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.Builder builderForValue) {
-        if (journeySealInfoBuilder_ == null) {
-          journeySealInfo_ = builderForValue.build();
+      public Builder setCLAAJJPBPMJ(
+          emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.Builder builderForValue) {
+        if (cLAAJJPBPMJBuilder_ == null) {
+          cLAAJJPBPMJ_ = builderForValue.build();
         } else {
-          journeySealInfoBuilder_.setMessage(builderForValue.build());
+          cLAAJJPBPMJBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneySealInfo journey_seal_info = 20001;</code>
+       * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
        */
-      public Builder mergeJourneySealInfo(emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo value) {
-        if (journeySealInfoBuilder_ == null) {
+      public Builder mergeCLAAJJPBPMJ(emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL value) {
+        if (cLAAJJPBPMJBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
-            journeySealInfo_ != null &&
-            journeySealInfo_ != emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.getDefaultInstance()) {
-            getJourneySealInfoBuilder().mergeFrom(value);
+            cLAAJJPBPMJ_ != null &&
+            cLAAJJPBPMJ_ != emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.getDefaultInstance()) {
+            getCLAAJJPBPMJBuilder().mergeFrom(value);
           } else {
-            journeySealInfo_ = value;
+            cLAAJJPBPMJ_ = value;
           }
         } else {
-          journeySealInfoBuilder_.mergeFrom(value);
+          cLAAJJPBPMJBuilder_.mergeFrom(value);
         }
-        if (journeySealInfo_ != null) {
+        if (cLAAJJPBPMJ_ != null) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.JourneySealInfo journey_seal_info = 20001;</code>
+       * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
        */
-      public Builder clearJourneySealInfo() {
+      public Builder clearCLAAJJPBPMJ() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        journeySealInfo_ = null;
-        if (journeySealInfoBuilder_ != null) {
-          journeySealInfoBuilder_.dispose();
-          journeySealInfoBuilder_ = null;
+        cLAAJJPBPMJ_ = null;
+        if (cLAAJJPBPMJBuilder_ != null) {
+          cLAAJJPBPMJBuilder_.dispose();
+          cLAAJJPBPMJBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneySealInfo journey_seal_info = 20001;</code>
+       * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
        */
-      public emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.Builder getJourneySealInfoBuilder() {
+      public emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.Builder getCLAAJJPBPMJBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
-        return internalGetJourneySealInfoFieldBuilder().getBuilder();
+        return internalGetCLAAJJPBPMJFieldBuilder().getBuilder();
       }
       /**
-       * <code>.JourneySealInfo journey_seal_info = 20001;</code>
+       * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
        */
-      public emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfoOrBuilder getJourneySealInfoOrBuilder() {
-        if (journeySealInfoBuilder_ != null) {
-          return journeySealInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHILOrBuilder getCLAAJJPBPMJOrBuilder() {
+        if (cLAAJJPBPMJBuilder_ != null) {
+          return cLAAJJPBPMJBuilder_.getMessageOrBuilder();
         } else {
-          return journeySealInfo_ == null ?
-              emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.getDefaultInstance() : journeySealInfo_;
+          return cLAAJJPBPMJ_ == null ?
+              emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.getDefaultInstance() : cLAAJJPBPMJ_;
         }
       }
       /**
-       * <code>.JourneySealInfo journey_seal_info = 20001;</code>
+       * <code>.KKJDNGAAHIL CLAAJJPBPMJ = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo, emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.Builder, emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfoOrBuilder> 
-          internalGetJourneySealInfoFieldBuilder() {
-        if (journeySealInfoBuilder_ == null) {
-          journeySealInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo, emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfo.Builder, emu.grasscutter.net.proto.JourneySealInfoOuterClass.JourneySealInfoOrBuilder>(
-                  getJourneySealInfo(),
+          emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL, emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.Builder, emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHILOrBuilder> 
+          internalGetCLAAJJPBPMJFieldBuilder() {
+        if (cLAAJJPBPMJBuilder_ == null) {
+          cLAAJJPBPMJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL, emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHIL.Builder, emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.KKJDNGAAHILOrBuilder>(
+                  getCLAAJJPBPMJ(),
                   getParentForChildren(),
                   isClean());
-          journeySealInfo_ = null;
+          cLAAJJPBPMJ_ = null;
         }
-        return journeySealInfoBuilder_;
+        return cLAAJJPBPMJBuilder_;
       }
 
-      private emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo journeyGcgInfo_;
+      private emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE jAOPELHOHHC_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo, emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.Builder, emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfoOrBuilder> journeyGcgInfoBuilder_;
+          emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE, emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.Builder, emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDEOrBuilder> jAOPELHOHHCBuilder_;
       /**
-       * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
-       * @return Whether the journeyGcgInfo field is set.
+       * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
+       * @return Whether the jAOPELHOHHC field is set.
        */
-      public boolean hasJourneyGcgInfo() {
+      public boolean hasJAOPELHOHHC() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
-       * @return The journeyGcgInfo.
+       * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
+       * @return The jAOPELHOHHC.
        */
-      public emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo getJourneyGcgInfo() {
-        if (journeyGcgInfoBuilder_ == null) {
-          return journeyGcgInfo_ == null ? emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.getDefaultInstance() : journeyGcgInfo_;
+      public emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE getJAOPELHOHHC() {
+        if (jAOPELHOHHCBuilder_ == null) {
+          return jAOPELHOHHC_ == null ? emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.getDefaultInstance() : jAOPELHOHHC_;
         } else {
-          return journeyGcgInfoBuilder_.getMessage();
+          return jAOPELHOHHCBuilder_.getMessage();
         }
       }
       /**
-       * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
+       * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
        */
-      public Builder setJourneyGcgInfo(emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo value) {
-        if (journeyGcgInfoBuilder_ == null) {
+      public Builder setJAOPELHOHHC(emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE value) {
+        if (jAOPELHOHHCBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          journeyGcgInfo_ = value;
+          jAOPELHOHHC_ = value;
         } else {
-          journeyGcgInfoBuilder_.setMessage(value);
+          jAOPELHOHHCBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
+       * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
        */
-      public Builder setJourneyGcgInfo(
-          emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.Builder builderForValue) {
-        if (journeyGcgInfoBuilder_ == null) {
-          journeyGcgInfo_ = builderForValue.build();
+      public Builder setJAOPELHOHHC(
+          emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.Builder builderForValue) {
+        if (jAOPELHOHHCBuilder_ == null) {
+          jAOPELHOHHC_ = builderForValue.build();
         } else {
-          journeyGcgInfoBuilder_.setMessage(builderForValue.build());
+          jAOPELHOHHCBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
+       * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
        */
-      public Builder mergeJourneyGcgInfo(emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo value) {
-        if (journeyGcgInfoBuilder_ == null) {
+      public Builder mergeJAOPELHOHHC(emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE value) {
+        if (jAOPELHOHHCBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
-            journeyGcgInfo_ != null &&
-            journeyGcgInfo_ != emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.getDefaultInstance()) {
-            getJourneyGcgInfoBuilder().mergeFrom(value);
+            jAOPELHOHHC_ != null &&
+            jAOPELHOHHC_ != emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.getDefaultInstance()) {
+            getJAOPELHOHHCBuilder().mergeFrom(value);
           } else {
-            journeyGcgInfo_ = value;
+            jAOPELHOHHC_ = value;
           }
         } else {
-          journeyGcgInfoBuilder_.mergeFrom(value);
+          jAOPELHOHHCBuilder_.mergeFrom(value);
         }
-        if (journeyGcgInfo_ != null) {
+        if (jAOPELHOHHC_ != null) {
           bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
+       * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
        */
-      public Builder clearJourneyGcgInfo() {
+      public Builder clearJAOPELHOHHC() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        journeyGcgInfo_ = null;
-        if (journeyGcgInfoBuilder_ != null) {
-          journeyGcgInfoBuilder_.dispose();
-          journeyGcgInfoBuilder_ = null;
+        jAOPELHOHHC_ = null;
+        if (jAOPELHOHHCBuilder_ != null) {
+          jAOPELHOHHCBuilder_.dispose();
+          jAOPELHOHHCBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
+       * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
        */
-      public emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.Builder getJourneyGcgInfoBuilder() {
+      public emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.Builder getJAOPELHOHHCBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
-        return internalGetJourneyGcgInfoFieldBuilder().getBuilder();
+        return internalGetJAOPELHOHHCFieldBuilder().getBuilder();
       }
       /**
-       * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
+       * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
        */
-      public emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfoOrBuilder getJourneyGcgInfoOrBuilder() {
-        if (journeyGcgInfoBuilder_ != null) {
-          return journeyGcgInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDEOrBuilder getJAOPELHOHHCOrBuilder() {
+        if (jAOPELHOHHCBuilder_ != null) {
+          return jAOPELHOHHCBuilder_.getMessageOrBuilder();
         } else {
-          return journeyGcgInfo_ == null ?
-              emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.getDefaultInstance() : journeyGcgInfo_;
+          return jAOPELHOHHC_ == null ?
+              emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.getDefaultInstance() : jAOPELHOHHC_;
         }
       }
       /**
-       * <code>.JourneyPickInfo journey_gcg_info = 20002;</code>
+       * <code>.IONPPPCGBDE JAOPELHOHHC = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo, emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.Builder, emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfoOrBuilder> 
-          internalGetJourneyGcgInfoFieldBuilder() {
-        if (journeyGcgInfoBuilder_ == null) {
-          journeyGcgInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo, emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfo.Builder, emu.grasscutter.net.proto.JourneyPickInfoOuterClass.JourneyPickInfoOrBuilder>(
-                  getJourneyGcgInfo(),
+          emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE, emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.Builder, emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDEOrBuilder> 
+          internalGetJAOPELHOHHCFieldBuilder() {
+        if (jAOPELHOHHCBuilder_ == null) {
+          jAOPELHOHHCBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE, emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDE.Builder, emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.IONPPPCGBDEOrBuilder>(
+                  getJAOPELHOHHC(),
                   getParentForChildren(),
                   isClean());
-          journeyGcgInfo_ = null;
+          jAOPELHOHHC_ = null;
         }
-        return journeyGcgInfoBuilder_;
+        return jAOPELHOHHCBuilder_;
       }
 
-      private emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo journeyDiceDungeonInfo_;
+      private emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM lFPPLDBAHGD_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo, emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.Builder, emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfoOrBuilder> journeyDiceDungeonInfoBuilder_;
+          emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM, emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.Builder, emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOMOrBuilder> lFPPLDBAHGDBuilder_;
       /**
-       * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
-       * @return Whether the journeyDiceDungeonInfo field is set.
+       * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
+       * @return Whether the lFPPLDBAHGD field is set.
        */
-      public boolean hasJourneyDiceDungeonInfo() {
+      public boolean hasLFPPLDBAHGD() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
-       * @return The journeyDiceDungeonInfo.
+       * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
+       * @return The lFPPLDBAHGD.
        */
-      public emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo getJourneyDiceDungeonInfo() {
-        if (journeyDiceDungeonInfoBuilder_ == null) {
-          return journeyDiceDungeonInfo_ == null ? emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.getDefaultInstance() : journeyDiceDungeonInfo_;
+      public emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM getLFPPLDBAHGD() {
+        if (lFPPLDBAHGDBuilder_ == null) {
+          return lFPPLDBAHGD_ == null ? emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.getDefaultInstance() : lFPPLDBAHGD_;
         } else {
-          return journeyDiceDungeonInfoBuilder_.getMessage();
+          return lFPPLDBAHGDBuilder_.getMessage();
         }
       }
       /**
-       * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
+       * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
        */
-      public Builder setJourneyDiceDungeonInfo(emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo value) {
-        if (journeyDiceDungeonInfoBuilder_ == null) {
+      public Builder setLFPPLDBAHGD(emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM value) {
+        if (lFPPLDBAHGDBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          journeyDiceDungeonInfo_ = value;
+          lFPPLDBAHGD_ = value;
         } else {
-          journeyDiceDungeonInfoBuilder_.setMessage(value);
+          lFPPLDBAHGDBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
+       * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
        */
-      public Builder setJourneyDiceDungeonInfo(
-          emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.Builder builderForValue) {
-        if (journeyDiceDungeonInfoBuilder_ == null) {
-          journeyDiceDungeonInfo_ = builderForValue.build();
+      public Builder setLFPPLDBAHGD(
+          emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.Builder builderForValue) {
+        if (lFPPLDBAHGDBuilder_ == null) {
+          lFPPLDBAHGD_ = builderForValue.build();
         } else {
-          journeyDiceDungeonInfoBuilder_.setMessage(builderForValue.build());
+          lFPPLDBAHGDBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
+       * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
        */
-      public Builder mergeJourneyDiceDungeonInfo(emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo value) {
-        if (journeyDiceDungeonInfoBuilder_ == null) {
+      public Builder mergeLFPPLDBAHGD(emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM value) {
+        if (lFPPLDBAHGDBuilder_ == null) {
           if (((bitField0_ & 0x00000008) != 0) &&
-            journeyDiceDungeonInfo_ != null &&
-            journeyDiceDungeonInfo_ != emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.getDefaultInstance()) {
-            getJourneyDiceDungeonInfoBuilder().mergeFrom(value);
+            lFPPLDBAHGD_ != null &&
+            lFPPLDBAHGD_ != emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.getDefaultInstance()) {
+            getLFPPLDBAHGDBuilder().mergeFrom(value);
           } else {
-            journeyDiceDungeonInfo_ = value;
+            lFPPLDBAHGD_ = value;
           }
         } else {
-          journeyDiceDungeonInfoBuilder_.mergeFrom(value);
+          lFPPLDBAHGDBuilder_.mergeFrom(value);
         }
-        if (journeyDiceDungeonInfo_ != null) {
+        if (lFPPLDBAHGD_ != null) {
           bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
+       * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
        */
-      public Builder clearJourneyDiceDungeonInfo() {
+      public Builder clearLFPPLDBAHGD() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        journeyDiceDungeonInfo_ = null;
-        if (journeyDiceDungeonInfoBuilder_ != null) {
-          journeyDiceDungeonInfoBuilder_.dispose();
-          journeyDiceDungeonInfoBuilder_ = null;
+        lFPPLDBAHGD_ = null;
+        if (lFPPLDBAHGDBuilder_ != null) {
+          lFPPLDBAHGDBuilder_.dispose();
+          lFPPLDBAHGDBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
+       * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
        */
-      public emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.Builder getJourneyDiceDungeonInfoBuilder() {
+      public emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.Builder getLFPPLDBAHGDBuilder() {
         bitField0_ |= 0x00000008;
         onChanged();
-        return internalGetJourneyDiceDungeonInfoFieldBuilder().getBuilder();
+        return internalGetLFPPLDBAHGDFieldBuilder().getBuilder();
       }
       /**
-       * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
+       * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
        */
-      public emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfoOrBuilder getJourneyDiceDungeonInfoOrBuilder() {
-        if (journeyDiceDungeonInfoBuilder_ != null) {
-          return journeyDiceDungeonInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOMOrBuilder getLFPPLDBAHGDOrBuilder() {
+        if (lFPPLDBAHGDBuilder_ != null) {
+          return lFPPLDBAHGDBuilder_.getMessageOrBuilder();
         } else {
-          return journeyDiceDungeonInfo_ == null ?
-              emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.getDefaultInstance() : journeyDiceDungeonInfo_;
+          return lFPPLDBAHGD_ == null ?
+              emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.getDefaultInstance() : lFPPLDBAHGD_;
         }
       }
       /**
-       * <code>.JourneyDiceDungeonInfo journey_dice_dungeon_info = 20003;</code>
+       * <code>.LGIJACJDAOM LFPPLDBAHGD = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo, emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.Builder, emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfoOrBuilder> 
-          internalGetJourneyDiceDungeonInfoFieldBuilder() {
-        if (journeyDiceDungeonInfoBuilder_ == null) {
-          journeyDiceDungeonInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo, emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfo.Builder, emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.JourneyDiceDungeonInfoOrBuilder>(
-                  getJourneyDiceDungeonInfo(),
+          emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM, emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.Builder, emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOMOrBuilder> 
+          internalGetLFPPLDBAHGDFieldBuilder() {
+        if (lFPPLDBAHGDBuilder_ == null) {
+          lFPPLDBAHGDBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM, emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOM.Builder, emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.LGIJACJDAOMOrBuilder>(
+                  getLFPPLDBAHGD(),
                   getParentForChildren(),
                   isClean());
-          journeyDiceDungeonInfo_ = null;
+          lFPPLDBAHGD_ = null;
         }
-        return journeyDiceDungeonInfoBuilder_;
+        return lFPPLDBAHGDBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_JourneyDetailInfo)
@@ -1209,36 +1209,34 @@ public final class JourneyDetailInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\030_JourneyDetailInfo.proto\032\034JourneyDiceD" +
-      "ungeonInfo.proto\032\025JourneyGearInfo.proto\032" +
-      "\025JourneyPickInfo.proto\032\025JourneySealInfo." +
-      "proto\"\336\001\n\022_JourneyDetailInfo\022-\n\021journey_" +
-      "gear_info\030\240\234\001 \001(\0132\020.JourneyGearInfo\022-\n\021j" +
-      "ourney_seal_info\030\241\234\001 \001(\0132\020.JourneySealIn" +
-      "fo\022,\n\020journey_gcg_info\030\242\234\001 \001(\0132\020.Journey" +
-      "PickInfo\022<\n\031journey_dice_dungeon_info\030\243\234" +
-      "\001 \001(\0132\027.JourneyDiceDungeonInfoB\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "\n\030_JourneyDetailInfo.proto\032\021CEIFLIDGAHN." +
+      "proto\032\021IONPPPCGBDE.proto\032\021KKJDNGAAHIL.pr" +
+      "oto\032\021LGIJACJDAOM.proto\"\240\001\n\022_JourneyDetai" +
+      "lInfo\022!\n\013GOAIJBIBIDB\030\001 \001(\0132\014.CEIFLIDGAHN" +
+      "\022!\n\013CLAAJJPBPMJ\030\002 \001(\0132\014.KKJDNGAAHIL\022!\n\013J" +
+      "AOPELHOHHC\030\003 \001(\0132\014.IONPPPCGBDE\022!\n\013LFPPLD" +
+      "BAHGD\030\004 \001(\0132\014.LGIJACJDAOMB\033\n\031emu.grasscu" +
+      "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.JourneyGearInfoOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.JourneyPickInfoOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.JourneySealInfoOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.getDescriptor(),
         });
     internal_static__JourneyDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__JourneyDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__JourneyDetailInfo_descriptor,
-        new java.lang.String[] { "JourneyGearInfo", "JourneySealInfo", "JourneyGcgInfo", "JourneyDiceDungeonInfo", });
+        new java.lang.String[] { "GOAIJBIBIDB", "CLAAJJPBPMJ", "JAOPELHOHHC", "LFPPLDBAHGD", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.JourneyDiceDungeonInfoOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.JourneyGearInfoOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.JourneyPickInfoOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.JourneySealInfoOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.CEIFLIDGAHNOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.IONPPPCGBDEOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.KKJDNGAAHILOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.LGIJACJDAOMOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

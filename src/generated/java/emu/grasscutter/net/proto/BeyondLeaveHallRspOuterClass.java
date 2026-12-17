@@ -37,10 +37,6 @@ public final class BeyondLeaveHallRspOuterClass extends com.google.protobuf.Gene
     int getRetcode();
   }
   /**
-   * <pre>
-   * 7.2 PAIHBMMJFJH / 26408.
-   * </pre>
-   *
    * Protobuf type {@code BeyondLeaveHallRsp}
    */
   public static final class BeyondLeaveHallRsp extends
@@ -255,10 +251,6 @@ public final class BeyondLeaveHallRspOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
-     * <pre>
-     * 7.2 PAIHBMMJFJH / 26408.
-     * </pre>
-     *
      * Protobuf type {@code BeyondLeaveHallRsp}
      */
     public static final class Builder extends

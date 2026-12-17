@@ -31,6 +31,34 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>.CodexType type = 3;</code>
+     * @return The enum numeric value on the wire for type.
+     */
+    int getTypeValue();
+    /**
+     * <code>.CodexType type = 3;</code>
+     * @return The type.
+     */
+    emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType();
+
+    /**
+     * <code>repeated uint32 codex_id_list = 8;</code>
+     * @return A list containing the codexIdList.
+     */
+    java.util.List<java.lang.Integer> getCodexIdListList();
+    /**
+     * <code>repeated uint32 codex_id_list = 8;</code>
+     * @return The count of codexIdList.
+     */
+    int getCodexIdListCount();
+    /**
+     * <code>repeated uint32 codex_id_list = 8;</code>
+     * @param index The index of the element to return.
+     * @return The codexIdList at the given index.
+     */
+    int getCodexIdList(int index);
+
+    /**
      * <code>repeated bool have_viewed_list = 10;</code>
      * @return A list containing the haveViewedList.
      */
@@ -48,28 +76,11 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
     boolean getHaveViewedList(int index);
 
     /**
-     * <code>repeated uint32 codex_id_list = 2;</code>
-     * @return A list containing the codexIdList.
-     */
-    java.util.List<java.lang.Integer> getCodexIdListList();
-    /**
-     * <code>repeated uint32 codex_id_list = 2;</code>
-     * @return The count of codexIdList.
-     */
-    int getCodexIdListCount();
-    /**
-     * <code>repeated uint32 codex_id_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The codexIdList at the given index.
-     */
-    int getCodexIdList(int index);
-
-    /**
-     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
      */
     int getWeaponMaxPromoteLevelMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
      */
     boolean containsWeaponMaxPromoteLevelMap(
         int key);
@@ -80,32 +91,21 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getWeaponMaxPromoteLevelMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getWeaponMaxPromoteLevelMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
      */
     int getWeaponMaxPromoteLevelMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
      */
     int getWeaponMaxPromoteLevelMapOrThrow(
         int key);
-
-    /**
-     * <code>.CodexType type = 8;</code>
-     * @return The enum numeric value on the wire for type.
-     */
-    int getTypeValue();
-    /**
-     * <code>.CodexType type = 8;</code>
-     * @return The type.
-     */
-    emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType();
   }
   /**
    * Protobuf type {@code CodexTypeData}
@@ -129,9 +129,9 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       super(builder);
     }
     private CodexTypeData() {
-      haveViewedList_ = emptyBooleanList();
-      codexIdList_ = emptyIntList();
       type_ = 0;
+      codexIdList_ = emptyIntList();
+      haveViewedList_ = emptyBooleanList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -149,7 +149,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 7:
+        case 12:
           return internalGetWeaponMaxPromoteLevelMap();
         default:
           throw new RuntimeException(
@@ -163,6 +163,54 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.class, emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.Builder.class);
     }
+
+    public static final int TYPE_FIELD_NUMBER = 3;
+    private int type_ = 0;
+    /**
+     * <code>.CodexType type = 3;</code>
+     * @return The enum numeric value on the wire for type.
+     */
+    @java.lang.Override public int getTypeValue() {
+      return type_;
+    }
+    /**
+     * <code>.CodexType type = 3;</code>
+     * @return The type.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType() {
+      emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType result = emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.forNumber(type_);
+      return result == null ? emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.UNRECOGNIZED : result;
+    }
+
+    public static final int CODEX_ID_LIST_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList codexIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 codex_id_list = 8;</code>
+     * @return A list containing the codexIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getCodexIdListList() {
+      return codexIdList_;
+    }
+    /**
+     * <code>repeated uint32 codex_id_list = 8;</code>
+     * @return The count of codexIdList.
+     */
+    public int getCodexIdListCount() {
+      return codexIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 codex_id_list = 8;</code>
+     * @param index The index of the element to return.
+     * @return The codexIdList at the given index.
+     */
+    public int getCodexIdList(int index) {
+      return codexIdList_.getInt(index);
+    }
+    private int codexIdListMemoizedSerializedSize = -1;
 
     public static final int HAVE_VIEWED_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
@@ -194,37 +242,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
     }
     private int haveViewedListMemoizedSerializedSize = -1;
 
-    public static final int CODEX_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList codexIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 codex_id_list = 2;</code>
-     * @return A list containing the codexIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getCodexIdListList() {
-      return codexIdList_;
-    }
-    /**
-     * <code>repeated uint32 codex_id_list = 2;</code>
-     * @return The count of codexIdList.
-     */
-    public int getCodexIdListCount() {
-      return codexIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 codex_id_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The codexIdList at the given index.
-     */
-    public int getCodexIdList(int index) {
-      return codexIdList_.getInt(index);
-    }
-    private int codexIdListMemoizedSerializedSize = -1;
-
-    public static final int WEAPON_MAX_PROMOTE_LEVEL_MAP_FIELD_NUMBER = 7;
+    public static final int WEAPON_MAX_PROMOTE_LEVEL_MAP_FIELD_NUMBER = 12;
     private static final class WeaponMaxPromoteLevelMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -251,7 +269,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       return internalGetWeaponMaxPromoteLevelMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
      */
     @java.lang.Override
     public boolean containsWeaponMaxPromoteLevelMap(
@@ -268,14 +286,14 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       return getWeaponMaxPromoteLevelMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getWeaponMaxPromoteLevelMapMap() {
       return internalGetWeaponMaxPromoteLevelMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
      */
     @java.lang.Override
     public int getWeaponMaxPromoteLevelMapOrDefault(
@@ -287,7 +305,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+     * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
      */
     @java.lang.Override
     public int getWeaponMaxPromoteLevelMapOrThrow(
@@ -299,24 +317,6 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         throw new java.lang.IllegalArgumentException();
       }
       return map.get(key);
-    }
-
-    public static final int TYPE_FIELD_NUMBER = 8;
-    private int type_ = 0;
-    /**
-     * <code>.CodexType type = 8;</code>
-     * @return The enum numeric value on the wire for type.
-     */
-    @java.lang.Override public int getTypeValue() {
-      return type_;
-    }
-    /**
-     * <code>.CodexType type = 8;</code>
-     * @return The type.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType() {
-      emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType result = emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.forNumber(type_);
-      return result == null ? emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -334,21 +334,15 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
+        output.writeEnum(3, type_);
+      }
       if (getCodexIdListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(66);
         output.writeUInt32NoTag(codexIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < codexIdList_.size(); i++) {
         output.writeUInt32NoTag(codexIdList_.getInt(i));
-      }
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetWeaponMaxPromoteLevelMap(),
-          WeaponMaxPromoteLevelMapDefaultEntryHolder.defaultEntry,
-          7);
-      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
-        output.writeEnum(8, type_);
       }
       if (getHaveViewedListList().size() > 0) {
         output.writeUInt32NoTag(82);
@@ -357,10 +351,20 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       for (int i = 0; i < haveViewedList_.size(); i++) {
         output.writeBoolNoTag(haveViewedList_.getBoolean(i));
       }
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
+          internalGetWeaponMaxPromoteLevelMap(),
+          WeaponMaxPromoteLevelMapDefaultEntryHolder.defaultEntry,
+          12);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(3, type_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < codexIdList_.size(); i++) {
@@ -375,20 +379,6 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         }
         codexIdListMemoizedSerializedSize = dataSize;
       }
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetWeaponMaxPromoteLevelMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        weaponMaxPromoteLevelMap__ = WeaponMaxPromoteLevelMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(7, weaponMaxPromoteLevelMap__);
-      }
-      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(8, type_);
-      }
       {
         int dataSize = 0;
         dataSize = 1 * getHaveViewedListList().size();
@@ -399,6 +389,16 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
               .computeInt32SizeNoTag(dataSize);
         }
         haveViewedListMemoizedSerializedSize = dataSize;
+      }
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetWeaponMaxPromoteLevelMap().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        weaponMaxPromoteLevelMap__ = WeaponMaxPromoteLevelMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(12, weaponMaxPromoteLevelMap__);
       }
       return size;
     }
@@ -424,13 +424,13 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData other = (emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData) obj;
 
-      if (!getHaveViewedListList()
-          .equals(other.getHaveViewedListList())) return false;
+      if (type_ != other.type_) return false;
       if (!getCodexIdListList()
           .equals(other.getCodexIdListList())) return false;
+      if (!getHaveViewedListList()
+          .equals(other.getHaveViewedListList())) return false;
       if (!internalGetWeaponMaxPromoteLevelMap().equals(
           other.internalGetWeaponMaxPromoteLevelMap())) return false;
-      if (type_ != other.type_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -442,20 +442,20 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getHaveViewedListCount() > 0) {
-        hash = (37 * hash) + HAVE_VIEWED_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getHaveViewedListList().hashCode();
-      }
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + type_;
       if (getCodexIdListCount() > 0) {
         hash = (37 * hash) + CODEX_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getCodexIdListList().hashCode();
+      }
+      if (getHaveViewedListCount() > 0) {
+        hash = (37 * hash) + HAVE_VIEWED_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getHaveViewedListList().hashCode();
       }
       if (!internalGetWeaponMaxPromoteLevelMap().getMap().isEmpty()) {
         hash = (37 * hash) + WEAPON_MAX_PROMOTE_LEVEL_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetWeaponMaxPromoteLevelMap().hashCode();
       }
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + type_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -569,7 +569,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 7:
+          case 12:
             return internalGetWeaponMaxPromoteLevelMap();
           default:
             throw new RuntimeException(
@@ -580,7 +580,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 7:
+          case 12:
             return internalGetMutableWeaponMaxPromoteLevelMap();
           default:
             throw new RuntimeException(
@@ -609,10 +609,10 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        haveViewedList_ = emptyBooleanList();
-        codexIdList_ = emptyIntList();
-        internalGetMutableWeaponMaxPromoteLevelMap().clear();
         type_ = 0;
+        codexIdList_ = emptyIntList();
+        haveViewedList_ = emptyBooleanList();
+        internalGetMutableWeaponMaxPromoteLevelMap().clear();
         return this;
       }
 
@@ -647,19 +647,19 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          haveViewedList_.makeImmutable();
-          result.haveViewedList_ = haveViewedList_;
+          result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           codexIdList_.makeImmutable();
           result.codexIdList_ = codexIdList_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.weaponMaxPromoteLevelMap_ = internalGetWeaponMaxPromoteLevelMap();
-          result.weaponMaxPromoteLevelMap_.makeImmutable();
+          haveViewedList_.makeImmutable();
+          result.haveViewedList_ = haveViewedList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.type_ = type_;
+          result.weaponMaxPromoteLevelMap_ = internalGetWeaponMaxPromoteLevelMap();
+          result.weaponMaxPromoteLevelMap_.makeImmutable();
         }
       }
 
@@ -675,16 +675,8 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData other) {
         if (other == emu.grasscutter.net.proto.CodexTypeDataOuterClass.CodexTypeData.getDefaultInstance()) return this;
-        if (!other.haveViewedList_.isEmpty()) {
-          if (haveViewedList_.isEmpty()) {
-            haveViewedList_ = other.haveViewedList_;
-            haveViewedList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureHaveViewedListIsMutable();
-            haveViewedList_.addAll(other.haveViewedList_);
-          }
-          onChanged();
+        if (other.type_ != 0) {
+          setTypeValue(other.getTypeValue());
         }
         if (!other.codexIdList_.isEmpty()) {
           if (codexIdList_.isEmpty()) {
@@ -697,12 +689,20 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
           }
           onChanged();
         }
+        if (!other.haveViewedList_.isEmpty()) {
+          if (haveViewedList_.isEmpty()) {
+            haveViewedList_ = other.haveViewedList_;
+            haveViewedList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureHaveViewedListIsMutable();
+            haveViewedList_.addAll(other.haveViewedList_);
+          }
+          onChanged();
+        }
         internalGetMutableWeaponMaxPromoteLevelMap().mergeFrom(
             other.internalGetWeaponMaxPromoteLevelMap());
-        bitField0_ |= 0x00000004;
-        if (other.type_ != 0) {
-          setTypeValue(other.getTypeValue());
-        }
+        bitField0_ |= 0x00000008;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -727,13 +727,18 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 24: {
+                type_ = input.readEnum();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 24
+              case 64: {
                 int v = input.readUInt32();
                 ensureCodexIdListIsMutable();
                 codexIdList_.addInt(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureCodexIdListIsMutable();
@@ -742,21 +747,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
-              case 58: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                weaponMaxPromoteLevelMap__ = input.readMessage(
-                    WeaponMaxPromoteLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableWeaponMaxPromoteLevelMap().getMutableMap().put(
-                    weaponMaxPromoteLevelMap__.getKey(), weaponMaxPromoteLevelMap__.getValue());
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 58
-              case 64: {
-                type_ = input.readEnum();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
+              } // case 66
               case 80: {
                 boolean v = input.readBool();
                 ensureHaveViewedListIsMutable();
@@ -774,6 +765,15 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
                 input.popLimit(limit);
                 break;
               } // case 82
+              case 98: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                weaponMaxPromoteLevelMap__ = input.readMessage(
+                    WeaponMaxPromoteLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableWeaponMaxPromoteLevelMap().getMutableMap().put(
+                    weaponMaxPromoteLevelMap__.getKey(), weaponMaxPromoteLevelMap__.getValue());
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -791,18 +791,154 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
+      private int type_ = 0;
+      /**
+       * <code>.CodexType type = 3;</code>
+       * @return The enum numeric value on the wire for type.
+       */
+      @java.lang.Override public int getTypeValue() {
+        return type_;
+      }
+      /**
+       * <code>.CodexType type = 3;</code>
+       * @param value The enum numeric value on the wire for type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTypeValue(int value) {
+        type_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CodexType type = 3;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType() {
+        emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType result = emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.forNumber(type_);
+        return result == null ? emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.CodexType type = 3;</code>
+       * @param value The type to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setType(emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        type_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.CodexType type = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        type_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList codexIdList_ = emptyIntList();
+      private void ensureCodexIdListIsMutable() {
+        if (!codexIdList_.isModifiable()) {
+          codexIdList_ = makeMutableCopy(codexIdList_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 codex_id_list = 8;</code>
+       * @return A list containing the codexIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getCodexIdListList() {
+        codexIdList_.makeImmutable();
+        return codexIdList_;
+      }
+      /**
+       * <code>repeated uint32 codex_id_list = 8;</code>
+       * @return The count of codexIdList.
+       */
+      public int getCodexIdListCount() {
+        return codexIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 codex_id_list = 8;</code>
+       * @param index The index of the element to return.
+       * @return The codexIdList at the given index.
+       */
+      public int getCodexIdList(int index) {
+        return codexIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 codex_id_list = 8;</code>
+       * @param index The index to set the value at.
+       * @param value The codexIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCodexIdList(
+          int index, int value) {
+
+        ensureCodexIdListIsMutable();
+        codexIdList_.setInt(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 codex_id_list = 8;</code>
+       * @param value The codexIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCodexIdList(int value) {
+
+        ensureCodexIdListIsMutable();
+        codexIdList_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 codex_id_list = 8;</code>
+       * @param values The codexIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllCodexIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureCodexIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, codexIdList_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 codex_id_list = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCodexIdList() {
+        codexIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.BooleanList haveViewedList_ = emptyBooleanList();
       private void ensureHaveViewedListIsMutable() {
         if (!haveViewedList_.isModifiable()) {
           haveViewedList_ = makeMutableCopy(haveViewedList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
       }
       private void ensureHaveViewedListIsMutable(int capacity) {
         if (!haveViewedList_.isModifiable()) {
           haveViewedList_ = makeMutableCopy(haveViewedList_, capacity);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
       }
       /**
        * <code>repeated bool have_viewed_list = 10;</code>
@@ -839,7 +975,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
 
         ensureHaveViewedListIsMutable();
         haveViewedList_.setBoolean(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -852,7 +988,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
 
         ensureHaveViewedListIsMutable();
         haveViewedList_.addBoolean(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -866,7 +1002,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         ensureHaveViewedListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, haveViewedList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -876,91 +1012,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
        */
       public Builder clearHaveViewedList() {
         haveViewedList_ = emptyBooleanList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList codexIdList_ = emptyIntList();
-      private void ensureCodexIdListIsMutable() {
-        if (!codexIdList_.isModifiable()) {
-          codexIdList_ = makeMutableCopy(codexIdList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 codex_id_list = 2;</code>
-       * @return A list containing the codexIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getCodexIdListList() {
-        codexIdList_.makeImmutable();
-        return codexIdList_;
-      }
-      /**
-       * <code>repeated uint32 codex_id_list = 2;</code>
-       * @return The count of codexIdList.
-       */
-      public int getCodexIdListCount() {
-        return codexIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 codex_id_list = 2;</code>
-       * @param index The index of the element to return.
-       * @return The codexIdList at the given index.
-       */
-      public int getCodexIdList(int index) {
-        return codexIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 codex_id_list = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The codexIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCodexIdList(
-          int index, int value) {
-
-        ensureCodexIdListIsMutable();
-        codexIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 codex_id_list = 2;</code>
-       * @param value The codexIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addCodexIdList(int value) {
-
-        ensureCodexIdListIsMutable();
-        codexIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 codex_id_list = 2;</code>
-       * @param values The codexIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllCodexIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureCodexIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, codexIdList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 codex_id_list = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCodexIdList() {
-        codexIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -984,7 +1036,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         if (!weaponMaxPromoteLevelMap_.isMutable()) {
           weaponMaxPromoteLevelMap_ = weaponMaxPromoteLevelMap_.copy();
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return weaponMaxPromoteLevelMap_;
       }
@@ -992,7 +1044,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         return internalGetWeaponMaxPromoteLevelMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
        */
       @java.lang.Override
       public boolean containsWeaponMaxPromoteLevelMap(
@@ -1009,14 +1061,14 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         return getWeaponMaxPromoteLevelMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getWeaponMaxPromoteLevelMapMap() {
         return internalGetWeaponMaxPromoteLevelMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
        */
       @java.lang.Override
       public int getWeaponMaxPromoteLevelMapOrDefault(
@@ -1028,7 +1080,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
        */
       @java.lang.Override
       public int getWeaponMaxPromoteLevelMapOrThrow(
@@ -1042,13 +1094,13 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
         return map.get(key);
       }
       public Builder clearWeaponMaxPromoteLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         internalGetMutableWeaponMaxPromoteLevelMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
        */
       public Builder removeWeaponMaxPromoteLevelMap(
           int key) {
@@ -1063,11 +1115,11 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableWeaponMaxPromoteLevelMap() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         return internalGetMutableWeaponMaxPromoteLevelMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
        */
       public Builder putWeaponMaxPromoteLevelMap(
           int key,
@@ -1076,69 +1128,17 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
 
         internalGetMutableWeaponMaxPromoteLevelMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 7;</code>
+       * <code>map&lt;uint32, uint32&gt; weapon_max_promote_level_map = 12;</code>
        */
       public Builder putAllWeaponMaxPromoteLevelMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableWeaponMaxPromoteLevelMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000004;
-        return this;
-      }
-
-      private int type_ = 0;
-      /**
-       * <code>.CodexType type = 8;</code>
-       * @return The enum numeric value on the wire for type.
-       */
-      @java.lang.Override public int getTypeValue() {
-        return type_;
-      }
-      /**
-       * <code>.CodexType type = 8;</code>
-       * @param value The enum numeric value on the wire for type to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTypeValue(int value) {
-        type_ = value;
         bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.CodexType type = 8;</code>
-       * @return The type.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType() {
-        emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType result = emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.forNumber(type_);
-        return result == null ? emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.CodexType type = 8;</code>
-       * @param value The type to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setType(emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000008;
-        type_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.CodexType type = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearType() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        type_ = 0;
-        onChanged();
         return this;
       }
 
@@ -1213,11 +1213,11 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023CodexTypeData.proto\032\017CodexType.proto\"\357" +
-      "\001\n\rCodexTypeData\022\030\n\020have_viewed_list\030\n \003" +
-      "(\010\022\025\n\rcodex_id_list\030\002 \003(\r\022R\n\034weapon_max_" +
-      "promote_level_map\030\007 \003(\0132,.CodexTypeData." +
-      "WeaponMaxPromoteLevelMapEntry\022\030\n\004type\030\010 " +
-      "\001(\0162\n.CodexType\032?\n\035WeaponMaxPromoteLevel" +
+      "\001\n\rCodexTypeData\022\030\n\004type\030\003 \001(\0162\n.CodexTy" +
+      "pe\022\025\n\rcodex_id_list\030\010 \003(\r\022\030\n\020have_viewed" +
+      "_list\030\n \003(\010\022R\n\034weapon_max_promote_level_" +
+      "map\030\014 \003(\0132,.CodexTypeData.WeaponMaxPromo" +
+      "teLevelMapEntry\032?\n\035WeaponMaxPromoteLevel" +
       "MapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
@@ -1231,7 +1231,7 @@ public final class CodexTypeDataOuterClass extends com.google.protobuf.Generated
     internal_static_CodexTypeData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CodexTypeData_descriptor,
-        new java.lang.String[] { "HaveViewedList", "CodexIdList", "WeaponMaxPromoteLevelMap", "Type", });
+        new java.lang.String[] { "Type", "CodexIdList", "HaveViewedList", "WeaponMaxPromoteLevelMap", });
     internal_static_CodexTypeData_WeaponMaxPromoteLevelMapEntry_descriptor =
       internal_static_CodexTypeData_descriptor.getNestedType(0);
     internal_static_CodexTypeData_WeaponMaxPromoteLevelMapEntry_fieldAccessorTable = new

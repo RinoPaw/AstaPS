@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 7816
+message GetBeyondShopCartBydMcoinCostReq {
+  repeated uint32 goods_id_list = 15;
+}

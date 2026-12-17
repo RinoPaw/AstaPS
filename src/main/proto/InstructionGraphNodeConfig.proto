@@ -1,0 +1,40 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "APFJAIKOGGC.proto";
+import "InstructionNodeCategory.proto";
+import "InstructionNodeOperator.proto";
+import "InstructionNodeTagConfig.proto";
+import "InstructionNodeType.proto";
+import "InstructionPinConfig.proto";
+import "JDCKELPBPKF.proto";
+import "LODCKAGDJML.proto";
+import "_FlowControlConfig.proto";
+
+message InstructionGraphNodeConfig {
+  message CardText {
+    string keyword = 1;
+  }
+  repeated LODCKAGDJML CAJPAEIDCNE = 4;
+  repeated InstructionPinConfig in_pin_list = 100;
+  repeated InstructionPinConfig out_pin_list = 101;
+  repeated InstructionPinConfig in_param_list = 102;
+  repeated InstructionPinConfig out_param_list = 103;
+  repeated JDCKELPBPKF LNFGNKBNILC = 104;
+  repeated InstructionPinConfig extra_param_list = 106;
+  repeated InstructionNodeTagConfig tag_list = 107;
+  bool AAPFIEOABDD = 108;
+  string name = 200;
+  string desc = 201;
+  InstructionNodeCategory LDKHCKFEOFE = 203;
+  InstructionNodeType DKBIPBAMPAL = 204;
+  InstructionNodeOperator KGDFHHAGOBH = 205;
+  uint32 KNOFLEFPHLH = 206;
+  uint32 IGEFJIJJHDG = 207;
+  repeated InstructionGraphNodeConfig.CardText _card_text = 208;
+  APFJAIKOGGC DDLIOGPIPAH = 209;
+  oneof detail {
+    _FlowControlConfig flow_control_config = 1000;
+  }
+}

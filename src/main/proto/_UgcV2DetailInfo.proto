@@ -1,11 +1,12 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_UgcV2DetailInfoOuterClass";
 
 import "_UgcV2OfficialLevelData.proto";
 
 message _UgcV2DetailInfo {
+  bool MIEGPNFIJJL = 1;
   repeated _UgcV2OfficialLevelData _official_level_data_list = 2;
-  bool IEIJBECPIKD = 20000;
-  bool AIKDBBNMIJB = 20001;
+  bool MAMNDIFOAPE = 3;
 }

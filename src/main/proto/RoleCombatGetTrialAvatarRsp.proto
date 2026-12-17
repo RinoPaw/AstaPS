@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AvatarInfo.proto";
+
+// CmdId: 6823
+message RoleCombatGetTrialAvatarRsp {
+  map<uint32, float> avatar_score_map = 2;
+  int32 retcode = 4;
+  repeated AvatarInfo avatar_info_list = 9;
+}

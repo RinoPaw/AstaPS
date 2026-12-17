@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _CharMasterSettleInfo {
-  uint32 reward_id = 4;
+  uint32 reward_id = 14;
 }

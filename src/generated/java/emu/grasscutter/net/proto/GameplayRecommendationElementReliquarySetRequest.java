@@ -31,7 +31,7 @@ public final class GameplayRecommendationElementReliquarySetRequest extends com.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 element_type = 6;</code>
+     * <code>uint32 element_type = 11;</code>
      * @return The elementType.
      */
     int getElementType();
@@ -78,10 +78,10 @@ public final class GameplayRecommendationElementReliquarySetRequest extends com.
               emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.class, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.Builder.class);
     }
 
-    public static final int ELEMENT_TYPE_FIELD_NUMBER = 6;
+    public static final int ELEMENT_TYPE_FIELD_NUMBER = 11;
     private int elementType_ = 0;
     /**
-     * <code>uint32 element_type = 6;</code>
+     * <code>uint32 element_type = 11;</code>
      * @return The elementType.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class GameplayRecommendationElementReliquarySetRequest extends com.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (elementType_ != 0) {
-        output.writeUInt32(6, elementType_);
+        output.writeUInt32(11, elementType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class GameplayRecommendationElementReliquarySetRequest extends com.
       int size = 0;
       if (elementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, elementType_);
+          .computeUInt32Size(11, elementType_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class GameplayRecommendationElementReliquarySetRequest extends com.
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 88: {
                 elementType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class GameplayRecommendationElementReliquarySetRequest extends com.
 
       private int elementType_ ;
       /**
-       * <code>uint32 element_type = 6;</code>
+       * <code>uint32 element_type = 11;</code>
        * @return The elementType.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class GameplayRecommendationElementReliquarySetRequest extends com.
         return elementType_;
       }
       /**
-       * <code>uint32 element_type = 6;</code>
+       * <code>uint32 element_type = 11;</code>
        * @param value The elementType to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class GameplayRecommendationElementReliquarySetRequest extends com.
         return this;
       }
       /**
-       * <code>uint32 element_type = 6;</code>
+       * <code>uint32 element_type = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearElementType() {
@@ -484,7 +484,7 @@ public final class GameplayRecommendationElementReliquarySetRequest extends com.
       "\n7_GameplayRecommendationElementReliquar" +
       "ySetRequest.proto\"I\n1_GameplayRecommenda" +
       "tionElementReliquarySetRequest\022\024\n\014elemen" +
-      "t_type\030\006 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "t_type\030\013 \001(\rB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

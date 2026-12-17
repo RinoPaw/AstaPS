@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MsgParam.proto";
+import "SvrMsgId.proto";
+
+// CmdId: 27507
+message ShowMessageNotify {
+  repeated MsgParam params = 5;
+  SvrMsgId msg_id = 7;
+}

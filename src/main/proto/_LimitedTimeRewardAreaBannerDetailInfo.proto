@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "Uint32Pair.proto";
 
 message _LimitedTimeRewardAreaBannerDetailInfo {
-  repeated Uint32Pair JPMAHMHMAHN = 20000;
+  repeated Uint32Pair HCGILIBDPDJ = 12;
 }

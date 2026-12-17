@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiVector2Config.proto";
+import "IDBPOJKOHBP.proto";
+
+message BeyondUiCustomButtonFeatureConfig {
+  int32 LBPGNJDOLDK = 1;
+  int32 joystick_event = 2;
+  uint32 JAMHFEEIDFP = 3;
+  int32 skill_button_type = 4;
+  float skill_cd = 5;
+  int32 avatar_skill_id = 6;
+  IDBPOJKOHBP EJELBIPPCEF = 7;
+  BeyondUiVector2Config NOGDNHNFMLO = 8;
+  BeyondUiVector2Config FACHAGIHKIM = 9;
+  int32 BGHCPHGFPKE = 10;
+  int32 BGNIADEDLKF = 11;
+}

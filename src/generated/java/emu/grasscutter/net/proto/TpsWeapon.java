@@ -31,6 +31,23 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>repeated uint32 accessory_id_list = 2;</code>
+     * @return A list containing the accessoryIdList.
+     */
+    java.util.List<java.lang.Integer> getAccessoryIdListList();
+    /**
+     * <code>repeated uint32 accessory_id_list = 2;</code>
+     * @return The count of accessoryIdList.
+     */
+    int getAccessoryIdListCount();
+    /**
+     * <code>repeated uint32 accessory_id_list = 2;</code>
+     * @param index The index of the element to return.
+     * @return The accessoryIdList at the given index.
+     */
+    int getAccessoryIdList(int index);
+
+    /**
      * <code>map&lt;uint32, uint32&gt; affix_map = 3;</code>
      */
     int getAffixMapCount();
@@ -61,23 +78,6 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
      */
     int getAffixMapOrThrow(
         int key);
-
-    /**
-     * <code>repeated uint32 accessory_id_list = 2;</code>
-     * @return A list containing the accessoryIdList.
-     */
-    java.util.List<java.lang.Integer> getAccessoryIdListList();
-    /**
-     * <code>repeated uint32 accessory_id_list = 2;</code>
-     * @return The count of accessoryIdList.
-     */
-    int getAccessoryIdListCount();
-    /**
-     * <code>repeated uint32 accessory_id_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The accessoryIdList at the given index.
-     */
-    int getAccessoryIdList(int index);
   }
   /**
    * Protobuf type {@code _TpsWeapon}
@@ -133,6 +133,36 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.TpsWeapon._TpsWeapon.class, emu.grasscutter.net.proto.TpsWeapon._TpsWeapon.Builder.class);
     }
+
+    public static final int ACCESSORY_ID_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList accessoryIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 accessory_id_list = 2;</code>
+     * @return A list containing the accessoryIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getAccessoryIdListList() {
+      return accessoryIdList_;
+    }
+    /**
+     * <code>repeated uint32 accessory_id_list = 2;</code>
+     * @return The count of accessoryIdList.
+     */
+    public int getAccessoryIdListCount() {
+      return accessoryIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 accessory_id_list = 2;</code>
+     * @param index The index of the element to return.
+     * @return The accessoryIdList at the given index.
+     */
+    public int getAccessoryIdList(int index) {
+      return accessoryIdList_.getInt(index);
+    }
+    private int accessoryIdListMemoizedSerializedSize = -1;
 
     public static final int AFFIX_MAP_FIELD_NUMBER = 3;
     private static final class AffixMapDefaultEntryHolder {
@@ -210,36 +240,6 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
       }
       return map.get(key);
     }
-
-    public static final int ACCESSORY_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList accessoryIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 accessory_id_list = 2;</code>
-     * @return A list containing the accessoryIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getAccessoryIdListList() {
-      return accessoryIdList_;
-    }
-    /**
-     * <code>repeated uint32 accessory_id_list = 2;</code>
-     * @return The count of accessoryIdList.
-     */
-    public int getAccessoryIdListCount() {
-      return accessoryIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 accessory_id_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The accessoryIdList at the given index.
-     */
-    public int getAccessoryIdList(int index) {
-      return accessoryIdList_.getInt(index);
-    }
-    private int accessoryIdListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -321,10 +321,10 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.TpsWeapon._TpsWeapon other = (emu.grasscutter.net.proto.TpsWeapon._TpsWeapon) obj;
 
-      if (!internalGetAffixMap().equals(
-          other.internalGetAffixMap())) return false;
       if (!getAccessoryIdListList()
           .equals(other.getAccessoryIdListList())) return false;
+      if (!internalGetAffixMap().equals(
+          other.internalGetAffixMap())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -336,13 +336,13 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetAffixMap().getMap().isEmpty()) {
-        hash = (37 * hash) + AFFIX_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetAffixMap().hashCode();
-      }
       if (getAccessoryIdListCount() > 0) {
         hash = (37 * hash) + ACCESSORY_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAccessoryIdListList().hashCode();
+      }
+      if (!internalGetAffixMap().getMap().isEmpty()) {
+        hash = (37 * hash) + AFFIX_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetAffixMap().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -497,8 +497,8 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableAffixMap().clear();
         accessoryIdList_ = emptyIntList();
+        internalGetMutableAffixMap().clear();
         return this;
       }
 
@@ -533,12 +533,12 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.TpsWeapon._TpsWeapon result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.affixMap_ = internalGetAffixMap();
-          result.affixMap_.makeImmutable();
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           accessoryIdList_.makeImmutable();
           result.accessoryIdList_ = accessoryIdList_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.affixMap_ = internalGetAffixMap();
+          result.affixMap_.makeImmutable();
         }
       }
 
@@ -554,20 +554,20 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TpsWeapon._TpsWeapon other) {
         if (other == emu.grasscutter.net.proto.TpsWeapon._TpsWeapon.getDefaultInstance()) return this;
-        internalGetMutableAffixMap().mergeFrom(
-            other.internalGetAffixMap());
-        bitField0_ |= 0x00000001;
         if (!other.accessoryIdList_.isEmpty()) {
           if (accessoryIdList_.isEmpty()) {
             accessoryIdList_ = other.accessoryIdList_;
             accessoryIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000001;
           } else {
             ensureAccessoryIdListIsMutable();
             accessoryIdList_.addAll(other.accessoryIdList_);
           }
           onChanged();
         }
+        internalGetMutableAffixMap().mergeFrom(
+            other.internalGetAffixMap());
+        bitField0_ |= 0x00000002;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -614,7 +614,7 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
                     AffixMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableAffixMap().getMutableMap().put(
                     affixMap__.getKey(), affixMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 26
               default: {
@@ -633,6 +633,90 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
         return this;
       }
       private int bitField0_;
+
+      private com.google.protobuf.Internal.IntList accessoryIdList_ = emptyIntList();
+      private void ensureAccessoryIdListIsMutable() {
+        if (!accessoryIdList_.isModifiable()) {
+          accessoryIdList_ = makeMutableCopy(accessoryIdList_);
+        }
+        bitField0_ |= 0x00000001;
+      }
+      /**
+       * <code>repeated uint32 accessory_id_list = 2;</code>
+       * @return A list containing the accessoryIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getAccessoryIdListList() {
+        accessoryIdList_.makeImmutable();
+        return accessoryIdList_;
+      }
+      /**
+       * <code>repeated uint32 accessory_id_list = 2;</code>
+       * @return The count of accessoryIdList.
+       */
+      public int getAccessoryIdListCount() {
+        return accessoryIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 accessory_id_list = 2;</code>
+       * @param index The index of the element to return.
+       * @return The accessoryIdList at the given index.
+       */
+      public int getAccessoryIdList(int index) {
+        return accessoryIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 accessory_id_list = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The accessoryIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAccessoryIdList(
+          int index, int value) {
+
+        ensureAccessoryIdListIsMutable();
+        accessoryIdList_.setInt(index, value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 accessory_id_list = 2;</code>
+       * @param value The accessoryIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAccessoryIdList(int value) {
+
+        ensureAccessoryIdListIsMutable();
+        accessoryIdList_.addInt(value);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 accessory_id_list = 2;</code>
+       * @param values The accessoryIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllAccessoryIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureAccessoryIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, accessoryIdList_);
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 accessory_id_list = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAccessoryIdList() {
+        accessoryIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> affixMap_;
@@ -653,7 +737,7 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
         if (!affixMap_.isMutable()) {
           affixMap_ = affixMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return affixMap_;
       }
@@ -711,7 +795,7 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
         return map.get(key);
       }
       public Builder clearAffixMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         internalGetMutableAffixMap().getMutableMap()
             .clear();
         return this;
@@ -732,7 +816,7 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableAffixMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return internalGetMutableAffixMap().getMutableMap();
       }
       /**
@@ -745,7 +829,7 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
 
         internalGetMutableAffixMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
@@ -755,91 +839,7 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableAffixMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList accessoryIdList_ = emptyIntList();
-      private void ensureAccessoryIdListIsMutable() {
-        if (!accessoryIdList_.isModifiable()) {
-          accessoryIdList_ = makeMutableCopy(accessoryIdList_);
-        }
         bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 accessory_id_list = 2;</code>
-       * @return A list containing the accessoryIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getAccessoryIdListList() {
-        accessoryIdList_.makeImmutable();
-        return accessoryIdList_;
-      }
-      /**
-       * <code>repeated uint32 accessory_id_list = 2;</code>
-       * @return The count of accessoryIdList.
-       */
-      public int getAccessoryIdListCount() {
-        return accessoryIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 accessory_id_list = 2;</code>
-       * @param index The index of the element to return.
-       * @return The accessoryIdList at the given index.
-       */
-      public int getAccessoryIdList(int index) {
-        return accessoryIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 accessory_id_list = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The accessoryIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAccessoryIdList(
-          int index, int value) {
-
-        ensureAccessoryIdListIsMutable();
-        accessoryIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 accessory_id_list = 2;</code>
-       * @param value The accessoryIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAccessoryIdList(int value) {
-
-        ensureAccessoryIdListIsMutable();
-        accessoryIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 accessory_id_list = 2;</code>
-       * @param values The accessoryIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllAccessoryIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureAccessoryIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, accessoryIdList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 accessory_id_list = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAccessoryIdList() {
-        accessoryIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
         return this;
       }
 
@@ -913,9 +913,9 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020_TpsWeapon.proto\"\206\001\n\n_TpsWeapon\022,\n\taff" +
-      "ix_map\030\003 \003(\0132\031._TpsWeapon.AffixMapEntry\022" +
-      "\031\n\021accessory_id_list\030\002 \003(\r\032/\n\rAffixMapEn" +
+      "\n\020_TpsWeapon.proto\"\206\001\n\n_TpsWeapon\022\031\n\021acc" +
+      "essory_id_list\030\002 \003(\r\022,\n\taffix_map\030\003 \003(\0132" +
+      "\031._TpsWeapon.AffixMapEntry\032/\n\rAffixMapEn" +
       "try\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
@@ -928,7 +928,7 @@ public final class TpsWeapon extends com.google.protobuf.GeneratedFile {
     internal_static__TpsWeapon_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TpsWeapon_descriptor,
-        new java.lang.String[] { "AffixMap", "AccessoryIdList", });
+        new java.lang.String[] { "AccessoryIdList", "AffixMap", });
     internal_static__TpsWeapon_AffixMapEntry_descriptor =
       internal_static__TpsWeapon_descriptor.getNestedType(0);
     internal_static__TpsWeapon_AffixMapEntry_fieldAccessorTable = new

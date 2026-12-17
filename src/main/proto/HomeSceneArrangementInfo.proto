@@ -8,20 +8,20 @@ import "HomeFurnitureData.proto";
 import "Vector.proto";
 
 message HomeSceneArrangementInfo {
-  Vector born_rot = 7;
-  repeated HomeFurnitureData stair_list = 20000;
-  HomeFurnitureData main_house = 6;
-  Vector MEEACPBAEJN = 20001;
-  Vector IILKHACKPAI = 20002;
-  repeated HomeFurnitureData door_list = 20003;
-  Vector born_pos = 5;
-  Vector djinn_pos = 14;
-  repeated HomeBlockPlaceInfo block_place_pos_list = 1093;
-  repeated HomeBlockArrangementInfo block_arrangement_info_list = 15;
-  uint32 scene_id = 1;
-  uint32 bgm_id = 13;
+  bool NMLBGLGGDLM = 1;
   uint32 comfort_value = 2;
-  bool OADJEMPMKIF = 20005;
-  bool KGGKIAHPDGO = 20006;
+  Vector born_pos = 3;
+  uint32 scene_id = 4;
+  repeated HomeFurnitureData MIACKHOKGAM = 5;
+  bool IOFGNEANKOJ = 6;
+  Vector JLGFNAEABOA = 8;
+  repeated HomeFurnitureData KDJKDGOCICI = 9;
+  Vector born_rot = 10;
+  Vector djinn_pos = 11;
   uint32 tmp_version = 12;
+  HomeFurnitureData main_house = 13;
+  uint32 bgm_id = 14;
+  repeated HomeBlockArrangementInfo block_arrangement_info_list = 15;
+  repeated HomeBlockPlaceInfo block_place_pos_list = 624;
+  Vector AMAGFMEMMFD = 738;
 }

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeBalloonRecord.proto";
+import "HomeRacingRecord.proto";
+import "HomeSeekFurnitureAllRecord.proto";
+import "HomeStakeRecord.proto";
+import "_HomeExplosionRecord.proto";
+
+message HomeGroupRecord {
+  uint32 group_id = 9;
+  oneof detail {
+    HomeStakeRecord stake_play_info = 253;
+    HomeSeekFurnitureAllRecord seek_furniture_gallery_info = 562;
+    _HomeExplosionRecord explosion_info = 936;
+    HomeBalloonRecord balloon_gallery_info = 1126;
+    HomeRacingRecord racing_gallery_info = 1571;
+  }
+}

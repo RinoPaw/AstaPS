@@ -31,26 +31,26 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 profile_picture_id = 3;</code>
+     * <code>uint32 profile_picture_id = 2;</code>
      * @return The profilePictureId.
      */
     int getProfilePictureId();
 
     /**
-     * <code>bool JEKNGDGAGGK = 4;</code>
-     * @return The jEKNGDGAGGK.
+     * <code>uint32 custom_profile_picture_index = 6;</code>
+     * @return The customProfilePictureIndex.
      */
-    boolean getJEKNGDGAGGK();
+    int getCustomProfilePictureIndex();
 
     /**
-     * <code>uint32 GOLIGBNCFBH = 5;</code>
-     * @return The gOLIGBNCFBH.
+     * <code>bool is_custom_profile_picture = 11;</code>
+     * @return The isCustomProfilePicture.
      */
-    int getGOLIGBNCFBH();
+    boolean getIsCustomProfilePicture();
   }
   /**
    * <pre>
-   * 7.2 OABOBENNMGC / 23195; captured from the Beyond portrait editor.
+   * CmdId: 1687
    * </pre>
    *
    * Protobuf type {@code SetBeyondProfilePictureReq}
@@ -94,10 +94,10 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
               emu.grasscutter.net.proto.SetBeyondProfilePictureReqOuterClass.SetBeyondProfilePictureReq.class, emu.grasscutter.net.proto.SetBeyondProfilePictureReqOuterClass.SetBeyondProfilePictureReq.Builder.class);
     }
 
-    public static final int PROFILE_PICTURE_ID_FIELD_NUMBER = 3;
+    public static final int PROFILE_PICTURE_ID_FIELD_NUMBER = 2;
     private int profilePictureId_ = 0;
     /**
-     * <code>uint32 profile_picture_id = 3;</code>
+     * <code>uint32 profile_picture_id = 2;</code>
      * @return The profilePictureId.
      */
     @java.lang.Override
@@ -105,26 +105,26 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
       return profilePictureId_;
     }
 
-    public static final int JEKNGDGAGGK_FIELD_NUMBER = 4;
-    private boolean jEKNGDGAGGK_ = false;
+    public static final int CUSTOM_PROFILE_PICTURE_INDEX_FIELD_NUMBER = 6;
+    private int customProfilePictureIndex_ = 0;
     /**
-     * <code>bool JEKNGDGAGGK = 4;</code>
-     * @return The jEKNGDGAGGK.
+     * <code>uint32 custom_profile_picture_index = 6;</code>
+     * @return The customProfilePictureIndex.
      */
     @java.lang.Override
-    public boolean getJEKNGDGAGGK() {
-      return jEKNGDGAGGK_;
+    public int getCustomProfilePictureIndex() {
+      return customProfilePictureIndex_;
     }
 
-    public static final int GOLIGBNCFBH_FIELD_NUMBER = 5;
-    private int gOLIGBNCFBH_ = 0;
+    public static final int IS_CUSTOM_PROFILE_PICTURE_FIELD_NUMBER = 11;
+    private boolean isCustomProfilePicture_ = false;
     /**
-     * <code>uint32 GOLIGBNCFBH = 5;</code>
-     * @return The gOLIGBNCFBH.
+     * <code>bool is_custom_profile_picture = 11;</code>
+     * @return The isCustomProfilePicture.
      */
     @java.lang.Override
-    public int getGOLIGBNCFBH() {
-      return gOLIGBNCFBH_;
+    public boolean getIsCustomProfilePicture() {
+      return isCustomProfilePicture_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -142,13 +142,13 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (profilePictureId_ != 0) {
-        output.writeUInt32(3, profilePictureId_);
+        output.writeUInt32(2, profilePictureId_);
       }
-      if (jEKNGDGAGGK_ != false) {
-        output.writeBool(4, jEKNGDGAGGK_);
+      if (customProfilePictureIndex_ != 0) {
+        output.writeUInt32(6, customProfilePictureIndex_);
       }
-      if (gOLIGBNCFBH_ != 0) {
-        output.writeUInt32(5, gOLIGBNCFBH_);
+      if (isCustomProfilePicture_ != false) {
+        output.writeBool(11, isCustomProfilePicture_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -156,15 +156,15 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
       int size = 0;
       if (profilePictureId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, profilePictureId_);
+          .computeUInt32Size(2, profilePictureId_);
       }
-      if (jEKNGDGAGGK_ != false) {
+      if (customProfilePictureIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, jEKNGDGAGGK_);
+          .computeUInt32Size(6, customProfilePictureIndex_);
       }
-      if (gOLIGBNCFBH_ != 0) {
+      if (isCustomProfilePicture_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, gOLIGBNCFBH_);
+          .computeBoolSize(11, isCustomProfilePicture_);
       }
       return size;
     }
@@ -192,10 +192,10 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
 
       if (getProfilePictureId()
           != other.getProfilePictureId()) return false;
-      if (getJEKNGDGAGGK()
-          != other.getJEKNGDGAGGK()) return false;
-      if (getGOLIGBNCFBH()
-          != other.getGOLIGBNCFBH()) return false;
+      if (getCustomProfilePictureIndex()
+          != other.getCustomProfilePictureIndex()) return false;
+      if (getIsCustomProfilePicture()
+          != other.getIsCustomProfilePicture()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -209,11 +209,11 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + PROFILE_PICTURE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getProfilePictureId();
-      hash = (37 * hash) + JEKNGDGAGGK_FIELD_NUMBER;
+      hash = (37 * hash) + CUSTOM_PROFILE_PICTURE_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getCustomProfilePictureIndex();
+      hash = (37 * hash) + IS_CUSTOM_PROFILE_PICTURE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJEKNGDGAGGK());
-      hash = (37 * hash) + GOLIGBNCFBH_FIELD_NUMBER;
-      hash = (53 * hash) + getGOLIGBNCFBH();
+          getIsCustomProfilePicture());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,7 +313,7 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
     }
     /**
      * <pre>
-     * 7.2 OABOBENNMGC / 23195; captured from the Beyond portrait editor.
+     * CmdId: 1687
      * </pre>
      *
      * Protobuf type {@code SetBeyondProfilePictureReq}
@@ -350,8 +350,8 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         profilePictureId_ = 0;
-        jEKNGDGAGGK_ = false;
-        gOLIGBNCFBH_ = 0;
+        customProfilePictureIndex_ = 0;
+        isCustomProfilePicture_ = false;
         return this;
       }
 
@@ -389,10 +389,10 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
           result.profilePictureId_ = profilePictureId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.jEKNGDGAGGK_ = jEKNGDGAGGK_;
+          result.customProfilePictureIndex_ = customProfilePictureIndex_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.gOLIGBNCFBH_ = gOLIGBNCFBH_;
+          result.isCustomProfilePicture_ = isCustomProfilePicture_;
         }
       }
 
@@ -411,11 +411,11 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
         if (other.getProfilePictureId() != 0) {
           setProfilePictureId(other.getProfilePictureId());
         }
-        if (other.getJEKNGDGAGGK() != false) {
-          setJEKNGDGAGGK(other.getJEKNGDGAGGK());
+        if (other.getCustomProfilePictureIndex() != 0) {
+          setCustomProfilePictureIndex(other.getCustomProfilePictureIndex());
         }
-        if (other.getGOLIGBNCFBH() != 0) {
-          setGOLIGBNCFBH(other.getGOLIGBNCFBH());
+        if (other.getIsCustomProfilePicture() != false) {
+          setIsCustomProfilePicture(other.getIsCustomProfilePicture());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -441,21 +441,21 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 16: {
                 profilePictureId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 32: {
-                jEKNGDGAGGK_ = input.readBool();
+              } // case 16
+              case 48: {
+                customProfilePictureIndex_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 40: {
-                gOLIGBNCFBH_ = input.readUInt32();
+              } // case 48
+              case 88: {
+                isCustomProfilePicture_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 40
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,7 +475,7 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
 
       private int profilePictureId_ ;
       /**
-       * <code>uint32 profile_picture_id = 3;</code>
+       * <code>uint32 profile_picture_id = 2;</code>
        * @return The profilePictureId.
        */
       @java.lang.Override
@@ -483,7 +483,7 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
         return profilePictureId_;
       }
       /**
-       * <code>uint32 profile_picture_id = 3;</code>
+       * <code>uint32 profile_picture_id = 2;</code>
        * @param value The profilePictureId to set.
        * @return This builder for chaining.
        */
@@ -495,7 +495,7 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 profile_picture_id = 3;</code>
+       * <code>uint32 profile_picture_id = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearProfilePictureId() {
@@ -505,66 +505,66 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
         return this;
       }
 
-      private boolean jEKNGDGAGGK_ ;
+      private int customProfilePictureIndex_ ;
       /**
-       * <code>bool JEKNGDGAGGK = 4;</code>
-       * @return The jEKNGDGAGGK.
+       * <code>uint32 custom_profile_picture_index = 6;</code>
+       * @return The customProfilePictureIndex.
        */
       @java.lang.Override
-      public boolean getJEKNGDGAGGK() {
-        return jEKNGDGAGGK_;
+      public int getCustomProfilePictureIndex() {
+        return customProfilePictureIndex_;
       }
       /**
-       * <code>bool JEKNGDGAGGK = 4;</code>
-       * @param value The jEKNGDGAGGK to set.
+       * <code>uint32 custom_profile_picture_index = 6;</code>
+       * @param value The customProfilePictureIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setJEKNGDGAGGK(boolean value) {
+      public Builder setCustomProfilePictureIndex(int value) {
 
-        jEKNGDGAGGK_ = value;
+        customProfilePictureIndex_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool JEKNGDGAGGK = 4;</code>
+       * <code>uint32 custom_profile_picture_index = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJEKNGDGAGGK() {
+      public Builder clearCustomProfilePictureIndex() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        jEKNGDGAGGK_ = false;
+        customProfilePictureIndex_ = 0;
         onChanged();
         return this;
       }
 
-      private int gOLIGBNCFBH_ ;
+      private boolean isCustomProfilePicture_ ;
       /**
-       * <code>uint32 GOLIGBNCFBH = 5;</code>
-       * @return The gOLIGBNCFBH.
+       * <code>bool is_custom_profile_picture = 11;</code>
+       * @return The isCustomProfilePicture.
        */
       @java.lang.Override
-      public int getGOLIGBNCFBH() {
-        return gOLIGBNCFBH_;
+      public boolean getIsCustomProfilePicture() {
+        return isCustomProfilePicture_;
       }
       /**
-       * <code>uint32 GOLIGBNCFBH = 5;</code>
-       * @param value The gOLIGBNCFBH to set.
+       * <code>bool is_custom_profile_picture = 11;</code>
+       * @param value The isCustomProfilePicture to set.
        * @return This builder for chaining.
        */
-      public Builder setGOLIGBNCFBH(int value) {
+      public Builder setIsCustomProfilePicture(boolean value) {
 
-        gOLIGBNCFBH_ = value;
+        isCustomProfilePicture_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 GOLIGBNCFBH = 5;</code>
+       * <code>bool is_custom_profile_picture = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGOLIGBNCFBH() {
+      public Builder clearIsCustomProfilePicture() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        gOLIGBNCFBH_ = 0;
+        isCustomProfilePicture_ = false;
         onChanged();
         return this;
       }
@@ -634,11 +634,12 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n SetBeyondProfilePictureReq.proto\"b\n\032Se" +
-      "tBeyondProfilePictureReq\022\032\n\022profile_pict" +
-      "ure_id\030\003 \001(\r\022\023\n\013JEKNGDGAGGK\030\004 \001(\010\022\023\n\013GOL" +
-      "IGBNCFBH\030\005 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n SetBeyondProfilePictureReq.proto\"\201\001\n\032S" +
+      "etBeyondProfilePictureReq\022\032\n\022profile_pic" +
+      "ture_id\030\002 \001(\r\022$\n\034custom_profile_picture_" +
+      "index\030\006 \001(\r\022!\n\031is_custom_profile_picture" +
+      "\030\013 \001(\010B\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -649,7 +650,7 @@ public final class SetBeyondProfilePictureReqOuterClass extends com.google.proto
     internal_static_SetBeyondProfilePictureReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SetBeyondProfilePictureReq_descriptor,
-        new java.lang.String[] { "ProfilePictureId", "JEKNGDGAGGK", "GOLIGBNCFBH", });
+        new java.lang.String[] { "ProfilePictureId", "CustomProfilePictureIndex", "IsCustomProfilePicture", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

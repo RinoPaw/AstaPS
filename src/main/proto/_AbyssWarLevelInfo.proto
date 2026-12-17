@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "QuestAbyssWarLevelStatus.proto";
+
+message _AbyssWarLevelInfo {
+  QuestAbyssWarLevelStatus state = 5;
+  uint32 level_id = 13;
+}

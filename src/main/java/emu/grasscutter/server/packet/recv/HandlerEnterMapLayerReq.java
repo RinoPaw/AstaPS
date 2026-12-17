@@ -3,7 +3,7 @@ package emu.grasscutter.server.packet.recv;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.server.game.GameSession;
 
-@Opcodes(PacketOpcodes.EnterMapLayerReq)
+@Opcodes(PacketOpcodes._EnterMapLayerReq)
 public class HandlerEnterMapLayerReq extends PacketHandler {
 
     @Override

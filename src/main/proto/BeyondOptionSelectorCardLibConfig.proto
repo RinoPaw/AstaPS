@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondOptionSelectorCardConfig.proto";
+
+message BeyondOptionSelectorCardLibConfig {
+  repeated BeyondOptionSelectorCardConfig card_list = 1;
+}

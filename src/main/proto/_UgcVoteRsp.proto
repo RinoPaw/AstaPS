@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UgcType.proto";
+import "_UgcVote.proto";
+
+// CmdId: 4223
+message _UgcVoteRsp {
+  _UgcVote _ugc_vote = 1;
+  UgcType ugc_type = 5;
+  int32 retcode = 6;
+  uint64 ugc_guid = 8;
+}

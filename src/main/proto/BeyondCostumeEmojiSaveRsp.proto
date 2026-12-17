@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondExpressionInfo.proto";
+
+// CmdId: 8847
+message BeyondCostumeEmojiSaveRsp {
+  repeated _BeyondExpressionInfo expression_info_list = 1;
+  int32 retcode = 4;
+  uint64 avatar_guid = 8;
+}

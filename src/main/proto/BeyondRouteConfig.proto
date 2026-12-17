@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondRoutePointConfig.proto";
+
+message BeyondRouteConfig {
+  int32 route_id = 1;
+  BeyondEnumType move_type = 2;
+  repeated BeyondRoutePointConfig point_list = 3;
+}

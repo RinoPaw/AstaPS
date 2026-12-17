@@ -42,6 +42,10 @@ public final class PlayerQuitFromHomeNotifyOuterClass extends com.google.protobu
     emu.grasscutter.net.proto.PlayerQuitFromHomeNotifyOuterClass.PlayerQuitFromHomeNotify.QuitReason getReason();
   }
   /**
+   * <pre>
+   * CmdId: 9293
+   * </pre>
+   *
    * Protobuf type {@code PlayerQuitFromHomeNotify}
    */
   public static final class PlayerQuitFromHomeNotify extends
@@ -425,6 +429,10 @@ public final class PlayerQuitFromHomeNotifyOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9293
+     * </pre>
+     *
      * Protobuf type {@code PlayerQuitFromHomeNotify}
      */
     public static final class Builder extends

@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UgcMusicBriefInfo.proto";
+import "UgcSaveOperation.proto";
+import "UgcType.proto";
+import "_UgcLanV5CardBriefInfo.proto";
+
+// CmdId: 27864
+message SaveUgcRsp {
+  int32 retcode = 1;
+  UgcType ugc_type = 3;
+  bool ABOJJEELDIM = 4;
+  UgcSaveOperation save_operation = 9;
+  uint64 ugc_guid = 12;
+  oneof detail {
+    UgcMusicBriefInfo music_brief_info = 11;
+    _UgcLanV5CardBriefInfo lan_v5_card_brief_info = 13;
+  }
+}

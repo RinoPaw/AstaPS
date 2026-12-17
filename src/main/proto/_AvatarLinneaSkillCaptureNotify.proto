@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6225
+message _AvatarLinneaSkillCaptureNotify {
+  int32 retcode = 2;
+  uint32 _cur_week_capture_num = 3;
+  uint32 entity_id = 8;
+  uint32 avatar_id = 9;
+}

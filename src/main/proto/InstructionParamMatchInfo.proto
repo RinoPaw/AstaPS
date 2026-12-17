@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "JKIHPHHPHKI.proto";
+import "_MatchInfoGenericsServerParamDict.proto";
+import "_PinName.proto";
+
+message InstructionParamMatchInfo {
+  _PinName KABCDKIBNGL = 1;
+  int32 GMPCJBILCLH = 2;
+  JKIHPHHPHKI match_type = 3;
+  oneof detail {
+    _MatchInfoGenericsServerParamDict match_info_generics_server_param_dict = 100;
+  }
+}

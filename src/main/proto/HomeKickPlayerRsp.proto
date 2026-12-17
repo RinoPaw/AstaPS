@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 20709
 message HomeKickPlayerRsp {
-  int32 retcode = 14;
-  uint32 target_uid = 6;
-  bool is_kick_all = 9;
+  uint32 target_uid = 3;
+  bool is_kick_all = 4;
+  int32 retcode = 11;
 }

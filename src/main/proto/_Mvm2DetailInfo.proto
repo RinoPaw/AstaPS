@@ -1,11 +1,12 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_Mvm2DetailInfoOuterClass";
 
-import "CGPKHBGAFMM.proto";
-import "OMNMAIIHHDJ.proto";
+import "KCPBBBOHBAF.proto";
+import "MOIDNMKAAJO.proto";
 
 message _Mvm2DetailInfo {
-  repeated CGPKHBGAFMM OGDLCAIMFHD = 20000;
-  OMNMAIIHHDJ PNBPGDLCHNC = 20001;
+  KCPBBBOHBAF FHDALNGIECN = 3;
+  repeated MOIDNMKAAJO DBGPOMJFHGI = 9;
 }

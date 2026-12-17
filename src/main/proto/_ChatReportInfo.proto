@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondChatIndex.proto";
+
+message _ChatReportInfo {
+  uint32 _report_chat_time = 2;
+  uint32 target_uid = 5;
+  string _report_text = 8;
+  _BeyondChatIndex _report_index = 9;
+}

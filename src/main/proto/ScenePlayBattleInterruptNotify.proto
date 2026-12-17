@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 28540
+message ScenePlayBattleInterruptNotify {
+  uint32 interrupt_state = 8;
+  uint32 play_id = 9;
+  uint32 play_type = 13;
+}

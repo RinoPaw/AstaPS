@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UgcType.proto";
+
+// CmdId: 20279
+message MusicGameUgcReportRsp {
+  UgcType ugc_type = 3;
+  int32 retcode = 4;
+  uint64 target_guid = 5;
+  uint32 cd_time = 14;
+}

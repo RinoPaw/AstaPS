@@ -31,6 +31,24 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 open_time = 1;</code>
+     * @return The openTime.
+     */
+    int getOpenTime();
+
+    /**
+     * <code>uint32 best_record = 2;</code>
+     * @return The bestRecord.
+     */
+    int getBestRecord();
+
+    /**
+     * <code>bool is_open = 3;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
      * <code>.Vector pos = 4;</code>
      * @return Whether the pos field is set.
      */
@@ -44,24 +62,6 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
      * <code>.Vector pos = 4;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
-
-    /**
-     * <code>bool is_open = 3;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
-
-    /**
-     * <code>uint32 best_record = 2;</code>
-     * @return The bestRecord.
-     */
-    int getBestRecord();
-
-    /**
-     * <code>uint32 open_time = 1;</code>
-     * @return The openTime.
-     */
-    int getOpenTime();
   }
   /**
    * Protobuf type {@code ParkourLevelInfo}
@@ -106,6 +106,39 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
+    public static final int OPEN_TIME_FIELD_NUMBER = 1;
+    private int openTime_ = 0;
+    /**
+     * <code>uint32 open_time = 1;</code>
+     * @return The openTime.
+     */
+    @java.lang.Override
+    public int getOpenTime() {
+      return openTime_;
+    }
+
+    public static final int BEST_RECORD_FIELD_NUMBER = 2;
+    private int bestRecord_ = 0;
+    /**
+     * <code>uint32 best_record = 2;</code>
+     * @return The bestRecord.
+     */
+    @java.lang.Override
+    public int getBestRecord() {
+      return bestRecord_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 3;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 3;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
     public static final int POS_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
@@ -130,39 +163,6 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-
-    public static final int IS_OPEN_FIELD_NUMBER = 3;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 3;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
-    public static final int BEST_RECORD_FIELD_NUMBER = 2;
-    private int bestRecord_ = 0;
-    /**
-     * <code>uint32 best_record = 2;</code>
-     * @return The bestRecord.
-     */
-    @java.lang.Override
-    public int getBestRecord() {
-      return bestRecord_;
-    }
-
-    public static final int OPEN_TIME_FIELD_NUMBER = 1;
-    private int openTime_ = 0;
-    /**
-     * <code>uint32 open_time = 1;</code>
-     * @return The openTime.
-     */
-    @java.lang.Override
-    public int getOpenTime() {
-      return openTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -235,17 +235,17 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo other = (emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo) obj;
 
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
+      if (getBestRecord()
+          != other.getBestRecord()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
-      if (getBestRecord()
-          != other.getBestRecord()) return false;
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -257,17 +257,17 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
+      hash = (37 * hash) + BEST_RECORD_FIELD_NUMBER;
+      hash = (53 * hash) + getBestRecord();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
-      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsOpen());
-      hash = (37 * hash) + BEST_RECORD_FIELD_NUMBER;
-      hash = (53 * hash) + getBestRecord();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -405,14 +405,14 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        openTime_ = 0;
+        bestRecord_ = 0;
+        isOpen_ = false;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        isOpen_ = false;
-        bestRecord_ = 0;
-        openTime_ = 0;
         return this;
       }
 
@@ -446,21 +446,21 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.openTime_ = openTime_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.bestRecord_ = bestRecord_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isOpen_ = isOpen_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isOpen_ = isOpen_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.bestRecord_ = bestRecord_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.openTime_ = openTime_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -477,17 +477,17 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo other) {
         if (other == emu.grasscutter.net.proto.ParkourLevelInfoOuterClass.ParkourLevelInfo.getDefaultInstance()) return this;
-        if (other.hasPos()) {
-          mergePos(other.getPos());
-        }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
         }
         if (other.getBestRecord() != 0) {
           setBestRecord(other.getBestRecord());
         }
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
+        }
+        if (other.hasPos()) {
+          mergePos(other.getPos());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -515,24 +515,24 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 bestRecord_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               default: {
@@ -552,6 +552,102 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
+      private int openTime_ ;
+      /**
+       * <code>uint32 open_time = 1;</code>
+       * @return The openTime.
+       */
+      @java.lang.Override
+      public int getOpenTime() {
+        return openTime_;
+      }
+      /**
+       * <code>uint32 open_time = 1;</code>
+       * @param value The openTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOpenTime(int value) {
+
+        openTime_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 open_time = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOpenTime() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        openTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int bestRecord_ ;
+      /**
+       * <code>uint32 best_record = 2;</code>
+       * @return The bestRecord.
+       */
+      @java.lang.Override
+      public int getBestRecord() {
+        return bestRecord_;
+      }
+      /**
+       * <code>uint32 best_record = 2;</code>
+       * @param value The bestRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBestRecord(int value) {
+
+        bestRecord_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 best_record = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBestRecord() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        bestRecord_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 3;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 3;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
@@ -560,7 +656,7 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <code>.Vector pos = 4;</code>
@@ -583,7 +679,7 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -597,7 +693,7 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -606,7 +702,7 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -617,7 +713,7 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
@@ -626,7 +722,7 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
        * <code>.Vector pos = 4;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -639,7 +735,7 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
        * <code>.Vector pos = 4;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -669,102 +765,6 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
           pos_ = null;
         }
         return posBuilder_;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 3;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 3;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int bestRecord_ ;
-      /**
-       * <code>uint32 best_record = 2;</code>
-       * @return The bestRecord.
-       */
-      @java.lang.Override
-      public int getBestRecord() {
-        return bestRecord_;
-      }
-      /**
-       * <code>uint32 best_record = 2;</code>
-       * @param value The bestRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBestRecord(int value) {
-
-        bestRecord_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 best_record = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBestRecord() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        bestRecord_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int openTime_ ;
-      /**
-       * <code>uint32 open_time = 1;</code>
-       * @return The openTime.
-       */
-      @java.lang.Override
-      public int getOpenTime() {
-        return openTime_;
-      }
-      /**
-       * <code>uint32 open_time = 1;</code>
-       * @param value The openTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOpenTime(int value) {
-
-        openTime_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 open_time = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        openTime_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:ParkourLevelInfo)
@@ -833,9 +833,9 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026ParkourLevelInfo.proto\032\014Vector.proto\"a" +
-      "\n\020ParkourLevelInfo\022\024\n\003pos\030\004 \001(\0132\007.Vector" +
-      "\022\017\n\007is_open\030\003 \001(\010\022\023\n\013best_record\030\002 \001(\r\022\021" +
-      "\n\topen_time\030\001 \001(\rB\033\n\031emu.grasscutter.net" +
+      "\n\020ParkourLevelInfo\022\021\n\topen_time\030\001 \001(\r\022\023\n" +
+      "\013best_record\030\002 \001(\r\022\017\n\007is_open\030\003 \001(\010\022\024\n\003p" +
+      "os\030\004 \001(\0132\007.VectorB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -848,7 +848,7 @@ public final class ParkourLevelInfoOuterClass extends com.google.protobuf.Genera
     internal_static_ParkourLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ParkourLevelInfo_descriptor,
-        new java.lang.String[] { "Pos", "IsOpen", "BestRecord", "OpenTime", });
+        new java.lang.String[] { "OpenTime", "BestRecord", "IsOpen", "Pos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

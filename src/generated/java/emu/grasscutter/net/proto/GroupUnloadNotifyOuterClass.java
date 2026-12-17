@@ -31,23 +31,27 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 group_list = 7;</code>
+     * <code>repeated uint32 group_list = 15;</code>
      * @return A list containing the groupList.
      */
     java.util.List<java.lang.Integer> getGroupListList();
     /**
-     * <code>repeated uint32 group_list = 7;</code>
+     * <code>repeated uint32 group_list = 15;</code>
      * @return The count of groupList.
      */
     int getGroupListCount();
     /**
-     * <code>repeated uint32 group_list = 7;</code>
+     * <code>repeated uint32 group_list = 15;</code>
      * @param index The index of the element to return.
      * @return The groupList at the given index.
      */
     int getGroupList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 8638
+   * </pre>
+   *
    * Protobuf type {@code GroupUnloadNotify}
    */
   public static final class GroupUnloadNotify extends
@@ -90,12 +94,12 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.GroupUnloadNotifyOuterClass.GroupUnloadNotify.class, emu.grasscutter.net.proto.GroupUnloadNotifyOuterClass.GroupUnloadNotify.Builder.class);
     }
 
-    public static final int GROUP_LIST_FIELD_NUMBER = 7;
+    public static final int GROUP_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList groupList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 group_list = 7;</code>
+     * <code>repeated uint32 group_list = 15;</code>
      * @return A list containing the groupList.
      */
     @java.lang.Override
@@ -104,14 +108,14 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
       return groupList_;
     }
     /**
-     * <code>repeated uint32 group_list = 7;</code>
+     * <code>repeated uint32 group_list = 15;</code>
      * @return The count of groupList.
      */
     public int getGroupListCount() {
       return groupList_.size();
     }
     /**
-     * <code>repeated uint32 group_list = 7;</code>
+     * <code>repeated uint32 group_list = 15;</code>
      * @param index The index of the element to return.
      * @return The groupList at the given index.
      */
@@ -136,7 +140,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
                         throws java.io.IOException {
       getSerializedSize();
       if (getGroupListList().size() > 0) {
-        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(groupListMemoizedSerializedSize);
       }
       for (int i = 0; i < groupList_.size(); i++) {
@@ -299,6 +303,10 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8638
+     * </pre>
+     *
      * Protobuf type {@code GroupUnloadNotify}
      */
     public static final class Builder extends
@@ -419,13 +427,13 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 120: {
                 int v = input.readUInt32();
                 ensureGroupListIsMutable();
                 groupList_.addInt(v);
                 break;
-              } // case 56
-              case 58: {
+              } // case 120
+              case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureGroupListIsMutable();
@@ -434,7 +442,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
                 }
                 input.popLimit(limit);
                 break;
-              } // case 58
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +468,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 group_list = 7;</code>
+       * <code>repeated uint32 group_list = 15;</code>
        * @return A list containing the groupList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +477,14 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
         return groupList_;
       }
       /**
-       * <code>repeated uint32 group_list = 7;</code>
+       * <code>repeated uint32 group_list = 15;</code>
        * @return The count of groupList.
        */
       public int getGroupListCount() {
         return groupList_.size();
       }
       /**
-       * <code>repeated uint32 group_list = 7;</code>
+       * <code>repeated uint32 group_list = 15;</code>
        * @param index The index of the element to return.
        * @return The groupList at the given index.
        */
@@ -484,7 +492,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
         return groupList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 group_list = 7;</code>
+       * <code>repeated uint32 group_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The groupList to set.
        * @return This builder for chaining.
@@ -499,7 +507,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 group_list = 7;</code>
+       * <code>repeated uint32 group_list = 15;</code>
        * @param value The groupList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +520,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 group_list = 7;</code>
+       * <code>repeated uint32 group_list = 15;</code>
        * @param values The groupList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 group_list = 7;</code>
+       * <code>repeated uint32 group_list = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearGroupList() {
@@ -602,7 +610,7 @@ public final class GroupUnloadNotifyOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027GroupUnloadNotify.proto\"\'\n\021GroupUnload" +
-      "Notify\022\022\n\ngroup_list\030\007 \003(\rB\033\n\031emu.grassc" +
+      "Notify\022\022\n\ngroup_list\030\017 \003(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

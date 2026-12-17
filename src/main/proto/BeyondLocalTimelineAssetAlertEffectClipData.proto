@@ -1,0 +1,59 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalFloatLimitPairData.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondLocalTimelineAssetAlertEffectClipData {
+  bool is_infinity = 1;
+  float fill_duration = 2;
+  uint32 fill_color = 3;
+  BeyondVector3Config pos_offset = 4;
+  BeyondVector3Config rot_offset = 5;
+  float scale = 6;
+  uint32 res_id = 7;
+  float duration_ms = 8;
+  int32 stop_action = 9;
+  float remaining_lifetime_after_stop_emit = 10;
+  int32 disable_action = 11;
+  float keep_duration = 12;
+  float decal_ground_offset = 13;
+  bool enable_semi_transparent = 14;
+  float change_duration = 15;
+  float HAGFLBGCNII = 21;
+  float IHMDODKJFJC = 22;
+  int32 GBIOIAPNNFH = 24;
+  float JJGLILEGFHO = 31;
+  float ring_inner_radius = 32;
+  int32 GOAJCHFMNNH = 34;
+  float GANPPBADAJA = 41;
+  float sector_inner_radius = 42;
+  float sector_angle = 43;
+  int32 ANEDFGPNFGI = 45;
+  int32 HAPAGBIGBKA = 51;
+  float ACPAPCIHMPM = 52;
+  BeyondLocalFloatLimitPairData DANCEOEOGDC = 53;
+  int32 BDCPBBFBPBP = 61;
+  float NMJPOBOKDEJ = 62;
+  float IBLOHOOLMGM = 63;
+  BeyondLocalFloatLimitPairData DDNEJNDEAOJ = 64;
+  BeyondLocalFloatLimitPairData MGDBFOKALPM = 65;
+  int32 DGMBKLFBHDO = 71;
+  float IJIJIGHIJNL = 72;
+  float ENGHFFCDFMK = 73;
+  float GECAKLLFKIN = 74;
+  BeyondLocalFloatLimitPairData IEABGJOEAJJ = 75;
+  BeyondLocalFloatLimitPairData ILFBLEDBNBE = 76;
+  BeyondLocalFloatLimitPairData FLPFFHKODAA = 77;
+  int32 ILBMPHGIGBN = 81;
+  float LKPLNBLFPEA = 82;
+  float BDPOMECAGOA = 83;
+  BeyondLocalFloatLimitPairData MABLFBDLOON = 84;
+  BeyondLocalFloatLimitPairData NJHPEEPFACA = 85;
+  int32 JDPJHHOLEKH = 91;
+  float EOEBNFEDHDI = 92;
+  float EFFHCGOHLIH = 93;
+  BeyondLocalFloatLimitPairData KFEJEODIPCC = 94;
+  BeyondLocalFloatLimitPairData CJENOODPINL = 95;
+}

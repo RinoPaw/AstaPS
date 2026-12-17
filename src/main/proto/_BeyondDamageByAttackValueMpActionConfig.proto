@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+import "FBJBGKCHBAG.proto";
+import "KOJNKHAMHOH.proto";
+
+message _BeyondDamageByAttackValueMpActionConfig {
+  string OCNGAPLFOGO = 1;
+  BeyondVector3Config offset = 2;
+  BeyondVector3Config NNEAFEBGEHP = 3;
+  KOJNKHAMHOH IBFLEJGBOAG = 4;
+  FBJBGKCHBAG FGHOLOKNABN = 5;
+}

@@ -43,10 +43,10 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
         getValueBytes();
 
     /**
-     * <code>uint32 KINEJLPEJOA = 2;</code>
-     * @return The kINEJLPEJOA.
+     * <code>uint32 hash_code = 2;</code>
+     * @return The hashCode.
      */
-    int getKINEJLPEJOA();
+    int getHashCode();
   }
   /**
    * Protobuf type {@code _BeyondParamValueString}
@@ -130,15 +130,15 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
       }
     }
 
-    public static final int KINEJLPEJOA_FIELD_NUMBER = 2;
-    private int kINEJLPEJOA_ = 0;
+    public static final int HASH_CODE_FIELD_NUMBER = 2;
+    private int hashCode_ = 0;
     /**
-     * <code>uint32 KINEJLPEJOA = 2;</code>
-     * @return The kINEJLPEJOA.
+     * <code>uint32 hash_code = 2;</code>
+     * @return The hashCode.
      */
     @java.lang.Override
-    public int getKINEJLPEJOA() {
-      return kINEJLPEJOA_;
+    public int getHashCode() {
+      return hashCode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -158,8 +158,8 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(value_)) {
         com.google.protobuf.GeneratedMessage.writeString(output, 1, value_);
       }
-      if (kINEJLPEJOA_ != 0) {
-        output.writeUInt32(2, kINEJLPEJOA_);
+      if (hashCode_ != 0) {
+        output.writeUInt32(2, hashCode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -168,9 +168,9 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(value_)) {
         size += com.google.protobuf.GeneratedMessage.computeStringSize(1, value_);
       }
-      if (kINEJLPEJOA_ != 0) {
+      if (hashCode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, kINEJLPEJOA_);
+          .computeUInt32Size(2, hashCode_);
       }
       return size;
     }
@@ -198,8 +198,8 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
 
       if (!getValue()
           .equals(other.getValue())) return false;
-      if (getKINEJLPEJOA()
-          != other.getKINEJLPEJOA()) return false;
+      if (getHashCode()
+          != other.getHashCode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -213,8 +213,8 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + VALUE_FIELD_NUMBER;
       hash = (53 * hash) + getValue().hashCode();
-      hash = (37 * hash) + KINEJLPEJOA_FIELD_NUMBER;
-      hash = (53 * hash) + getKINEJLPEJOA();
+      hash = (37 * hash) + HASH_CODE_FIELD_NUMBER;
+      hash = (53 * hash) + getHashCode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -347,7 +347,7 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
         super.clear();
         bitField0_ = 0;
         value_ = "";
-        kINEJLPEJOA_ = 0;
+        hashCode_ = 0;
         return this;
       }
 
@@ -385,7 +385,7 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
           result.value_ = value_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.kINEJLPEJOA_ = kINEJLPEJOA_;
+          result.hashCode_ = hashCode_;
         }
       }
 
@@ -406,8 +406,8 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (other.getKINEJLPEJOA() != 0) {
-          setKINEJLPEJOA(other.getKINEJLPEJOA());
+        if (other.getHashCode() != 0) {
+          setHashCode(other.getHashCode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -439,7 +439,7 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
                 break;
               } // case 10
               case 16: {
-                kINEJLPEJOA_ = input.readUInt32();
+                hashCode_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -532,34 +532,34 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private int kINEJLPEJOA_ ;
+      private int hashCode_ ;
       /**
-       * <code>uint32 KINEJLPEJOA = 2;</code>
-       * @return The kINEJLPEJOA.
+       * <code>uint32 hash_code = 2;</code>
+       * @return The hashCode.
        */
       @java.lang.Override
-      public int getKINEJLPEJOA() {
-        return kINEJLPEJOA_;
+      public int getHashCode() {
+        return hashCode_;
       }
       /**
-       * <code>uint32 KINEJLPEJOA = 2;</code>
-       * @param value The kINEJLPEJOA to set.
+       * <code>uint32 hash_code = 2;</code>
+       * @param value The hashCode to set.
        * @return This builder for chaining.
        */
-      public Builder setKINEJLPEJOA(int value) {
+      public Builder setHashCode(int value) {
 
-        kINEJLPEJOA_ = value;
+        hashCode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KINEJLPEJOA = 2;</code>
+       * <code>uint32 hash_code = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKINEJLPEJOA() {
+      public Builder clearHashCode() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        kINEJLPEJOA_ = 0;
+        hashCode_ = 0;
         onChanged();
         return this;
       }
@@ -629,10 +629,10 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_BeyondParamValueString.proto\"=\n\027_Beyo" +
-      "ndParamValueString\022\r\n\005value\030\001 \001(\t\022\023\n\013KIN" +
-      "EJLPEJOA\030\002 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "\n\035_BeyondParamValueString.proto\";\n\027_Beyo" +
+      "ndParamValueString\022\r\n\005value\030\001 \001(\t\022\021\n\thas" +
+      "h_code\030\002 \001(\rB\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -643,7 +643,7 @@ public final class BeyondParamValueString extends com.google.protobuf.GeneratedF
     internal_static__BeyondParamValueString_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondParamValueString_descriptor,
-        new java.lang.String[] { "Value", "KINEJLPEJOA", });
+        new java.lang.String[] { "Value", "HashCode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

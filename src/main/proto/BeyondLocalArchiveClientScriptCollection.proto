@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalClientScriptData.proto";
+
+message BeyondLocalArchiveClientScriptCollection {
+  repeated BeyondLocalClientScriptData script_list = 1;
+  uint32 version = 2;
+}

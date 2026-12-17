@@ -31,11 +31,11 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
      */
     int getGadgetChainLevelMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
      */
     boolean containsGadgetChainLevelMap(
         int key);
@@ -46,23 +46,27 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getGadgetChainLevelMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getGadgetChainLevelMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
      */
     int getGadgetChainLevelMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
      */
     int getGadgetChainLevelMapOrThrow(
         int key);
   }
   /**
+   * <pre>
+   * CmdId: 8712
+   * </pre>
+   *
    * Protobuf type {@code GadgetChainLevelUpdateNotify}
    */
   public static final class GadgetChainLevelUpdateNotify extends
@@ -101,7 +105,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 15:
+        case 8:
           return internalGetGadgetChainLevelMap();
         default:
           throw new RuntimeException(
@@ -116,7 +120,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
               emu.grasscutter.net.proto.GadgetChainLevelUpdateNotifyOuterClass.GadgetChainLevelUpdateNotify.class, emu.grasscutter.net.proto.GadgetChainLevelUpdateNotifyOuterClass.GadgetChainLevelUpdateNotify.Builder.class);
     }
 
-    public static final int GADGET_CHAIN_LEVEL_MAP_FIELD_NUMBER = 15;
+    public static final int GADGET_CHAIN_LEVEL_MAP_FIELD_NUMBER = 8;
     private static final class GadgetChainLevelMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -143,7 +147,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
       return internalGetGadgetChainLevelMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
      */
     @java.lang.Override
     public boolean containsGadgetChainLevelMap(
@@ -160,14 +164,14 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
       return getGadgetChainLevelMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getGadgetChainLevelMapMap() {
       return internalGetGadgetChainLevelMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
      */
     @java.lang.Override
     public int getGadgetChainLevelMapOrDefault(
@@ -179,7 +183,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+     * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
      */
     @java.lang.Override
     public int getGadgetChainLevelMapOrThrow(
@@ -212,7 +216,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
           output,
           internalGetGadgetChainLevelMap(),
           GadgetChainLevelMapDefaultEntryHolder.defaultEntry,
-          15);
+          8);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -225,7 +229,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(15, gadgetChainLevelMap__);
+            .computeMessageSize(8, gadgetChainLevelMap__);
       }
       return size;
     }
@@ -366,6 +370,10 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8712
+     * </pre>
+     *
      * Protobuf type {@code GadgetChainLevelUpdateNotify}
      */
     public static final class Builder extends
@@ -381,7 +389,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 15:
+          case 8:
             return internalGetGadgetChainLevelMap();
           default:
             throw new RuntimeException(
@@ -392,7 +400,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 15:
+          case 8:
             return internalGetMutableGadgetChainLevelMap();
           default:
             throw new RuntimeException(
@@ -500,7 +508,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 122: {
+              case 66: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 gadgetChainLevelMap__ = input.readMessage(
                     GadgetChainLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -508,7 +516,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
                     gadgetChainLevelMap__.getKey(), gadgetChainLevelMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 122
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -553,7 +561,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
         return internalGetGadgetChainLevelMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
        */
       @java.lang.Override
       public boolean containsGadgetChainLevelMap(
@@ -570,14 +578,14 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
         return getGadgetChainLevelMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getGadgetChainLevelMapMap() {
         return internalGetGadgetChainLevelMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
        */
       @java.lang.Override
       public int getGadgetChainLevelMapOrDefault(
@@ -589,7 +597,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
        */
       @java.lang.Override
       public int getGadgetChainLevelMapOrThrow(
@@ -609,7 +617,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
        */
       public Builder removeGadgetChainLevelMap(
           int key) {
@@ -628,7 +636,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
         return internalGetMutableGadgetChainLevelMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
        */
       public Builder putGadgetChainLevelMap(
           int key,
@@ -641,7 +649,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 15;</code>
+       * <code>map&lt;uint32, uint32&gt; gadget_chain_level_map = 8;</code>
        */
       public Builder putAllGadgetChainLevelMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
@@ -723,7 +731,7 @@ public final class GadgetChainLevelUpdateNotifyOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"GadgetChainLevelUpdateNotify.proto\"\262\001\n" +
       "\034GadgetChainLevelUpdateNotify\022V\n\026gadget_" +
-      "chain_level_map\030\017 \003(\01326.GadgetChainLevel" +
+      "chain_level_map\030\010 \003(\01326.GadgetChainLevel" +
       "UpdateNotify.GadgetChainLevelMapEntry\032:\n" +
       "\030GadgetChainLevelMapEntry\022\013\n\003key\030\001 \001(\r\022\r" +
       "\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net" +

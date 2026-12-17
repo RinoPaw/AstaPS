@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondArchive {
+  BeyondArchive_BEYOND_ARCHIVE_NONE = 0;
+  BeyondArchive_BEYOND_ARCHIVE_AUDIT = 1;
+  BeyondArchive_BEYOND_ARCHIVE_READY = 2;
+  BeyondArchive_BEYOND_ARCHIVE_PUBLISHED = 3;
+  BeyondArchive_BEYOND_ARCHIVE_UNPUBLISHED = 4;
+  BeyondArchive_BEYOND_ARCHIVE_BANNED = 5;
+  BeyondArchive_BEYOND_ARCHIVE_DELETE = 6;
+}

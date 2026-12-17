@@ -31,28 +31,28 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 ammunition_type = 6;</code>
+     * <code>uint32 item_id = 2;</code>
+     * @return The itemId.
+     */
+    int getItemId();
+
+    /**
+     * <code>uint32 ammunition_type = 5;</code>
      * @return The ammunitionType.
      */
     int getAmmunitionType();
 
     /**
-     * <code>uint32 ammunition_config_id = 20001;</code>
-     * @return The ammunitionConfigId.
+     * <code>uint32 current_ammunition = 8;</code>
+     * @return The currentAmmunition.
      */
-    int getAmmunitionConfigId();
+    int getCurrentAmmunition();
 
     /**
-     * <code>uint32 KAPHEDKKFGK = 20002;</code>
-     * @return The kAPHEDKKFGK.
+     * <code>uint32 ammunition_limit = 10;</code>
+     * @return The ammunitionLimit.
      */
-    int getKAPHEDKKFGK();
-
-    /**
-     * <code>uint32 MHFBBNKOBPK = 20003;</code>
-     * @return The mHFBBNKOBPK.
-     */
-    int getMHFBBNKOBPK();
+    int getAmmunitionLimit();
   }
   /**
    * Protobuf type {@code TpsWeaponAccessoryInfo}
@@ -96,10 +96,21 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.class, emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.Builder.class);
     }
 
-    public static final int AMMUNITION_TYPE_FIELD_NUMBER = 6;
+    public static final int ITEM_ID_FIELD_NUMBER = 2;
+    private int itemId_ = 0;
+    /**
+     * <code>uint32 item_id = 2;</code>
+     * @return The itemId.
+     */
+    @java.lang.Override
+    public int getItemId() {
+      return itemId_;
+    }
+
+    public static final int AMMUNITION_TYPE_FIELD_NUMBER = 5;
     private int ammunitionType_ = 0;
     /**
-     * <code>uint32 ammunition_type = 6;</code>
+     * <code>uint32 ammunition_type = 5;</code>
      * @return The ammunitionType.
      */
     @java.lang.Override
@@ -107,37 +118,26 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
       return ammunitionType_;
     }
 
-    public static final int AMMUNITION_CONFIG_ID_FIELD_NUMBER = 20001;
-    private int ammunitionConfigId_ = 0;
+    public static final int CURRENT_AMMUNITION_FIELD_NUMBER = 8;
+    private int currentAmmunition_ = 0;
     /**
-     * <code>uint32 ammunition_config_id = 20001;</code>
-     * @return The ammunitionConfigId.
+     * <code>uint32 current_ammunition = 8;</code>
+     * @return The currentAmmunition.
      */
     @java.lang.Override
-    public int getAmmunitionConfigId() {
-      return ammunitionConfigId_;
+    public int getCurrentAmmunition() {
+      return currentAmmunition_;
     }
 
-    public static final int KAPHEDKKFGK_FIELD_NUMBER = 20002;
-    private int kAPHEDKKFGK_ = 0;
+    public static final int AMMUNITION_LIMIT_FIELD_NUMBER = 10;
+    private int ammunitionLimit_ = 0;
     /**
-     * <code>uint32 KAPHEDKKFGK = 20002;</code>
-     * @return The kAPHEDKKFGK.
+     * <code>uint32 ammunition_limit = 10;</code>
+     * @return The ammunitionLimit.
      */
     @java.lang.Override
-    public int getKAPHEDKKFGK() {
-      return kAPHEDKKFGK_;
-    }
-
-    public static final int MHFBBNKOBPK_FIELD_NUMBER = 20003;
-    private int mHFBBNKOBPK_ = 0;
-    /**
-     * <code>uint32 MHFBBNKOBPK = 20003;</code>
-     * @return The mHFBBNKOBPK.
-     */
-    @java.lang.Override
-    public int getMHFBBNKOBPK() {
-      return mHFBBNKOBPK_;
+    public int getAmmunitionLimit() {
+      return ammunitionLimit_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +154,37 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (itemId_ != 0) {
+        output.writeUInt32(2, itemId_);
+      }
       if (ammunitionType_ != 0) {
-        output.writeUInt32(6, ammunitionType_);
+        output.writeUInt32(5, ammunitionType_);
       }
-      if (ammunitionConfigId_ != 0) {
-        output.writeUInt32(20001, ammunitionConfigId_);
+      if (currentAmmunition_ != 0) {
+        output.writeUInt32(8, currentAmmunition_);
       }
-      if (kAPHEDKKFGK_ != 0) {
-        output.writeUInt32(20002, kAPHEDKKFGK_);
-      }
-      if (mHFBBNKOBPK_ != 0) {
-        output.writeUInt32(20003, mHFBBNKOBPK_);
+      if (ammunitionLimit_ != 0) {
+        output.writeUInt32(10, ammunitionLimit_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (itemId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, itemId_);
+      }
       if (ammunitionType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, ammunitionType_);
+          .computeUInt32Size(5, ammunitionType_);
       }
-      if (ammunitionConfigId_ != 0) {
+      if (currentAmmunition_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, ammunitionConfigId_);
+          .computeUInt32Size(8, currentAmmunition_);
       }
-      if (kAPHEDKKFGK_ != 0) {
+      if (ammunitionLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, kAPHEDKKFGK_);
-      }
-      if (mHFBBNKOBPK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, mHFBBNKOBPK_);
+          .computeUInt32Size(10, ammunitionLimit_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo other = (emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo) obj;
 
+      if (getItemId()
+          != other.getItemId()) return false;
       if (getAmmunitionType()
           != other.getAmmunitionType()) return false;
-      if (getAmmunitionConfigId()
-          != other.getAmmunitionConfigId()) return false;
-      if (getKAPHEDKKFGK()
-          != other.getKAPHEDKKFGK()) return false;
-      if (getMHFBBNKOBPK()
-          != other.getMHFBBNKOBPK()) return false;
+      if (getCurrentAmmunition()
+          != other.getCurrentAmmunition()) return false;
+      if (getAmmunitionLimit()
+          != other.getAmmunitionLimit()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,14 +229,14 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getItemId();
       hash = (37 * hash) + AMMUNITION_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getAmmunitionType();
-      hash = (37 * hash) + AMMUNITION_CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAmmunitionConfigId();
-      hash = (37 * hash) + KAPHEDKKFGK_FIELD_NUMBER;
-      hash = (53 * hash) + getKAPHEDKKFGK();
-      hash = (37 * hash) + MHFBBNKOBPK_FIELD_NUMBER;
-      hash = (53 * hash) + getMHFBBNKOBPK();
+      hash = (37 * hash) + CURRENT_AMMUNITION_FIELD_NUMBER;
+      hash = (53 * hash) + getCurrentAmmunition();
+      hash = (37 * hash) + AMMUNITION_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + getAmmunitionLimit();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,10 +368,10 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        itemId_ = 0;
         ammunitionType_ = 0;
-        ammunitionConfigId_ = 0;
-        kAPHEDKKFGK_ = 0;
-        mHFBBNKOBPK_ = 0;
+        currentAmmunition_ = 0;
+        ammunitionLimit_ = 0;
         return this;
       }
 
@@ -406,16 +406,16 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.ammunitionType_ = ammunitionType_;
+          result.itemId_ = itemId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.ammunitionConfigId_ = ammunitionConfigId_;
+          result.ammunitionType_ = ammunitionType_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.kAPHEDKKFGK_ = kAPHEDKKFGK_;
+          result.currentAmmunition_ = currentAmmunition_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.mHFBBNKOBPK_ = mHFBBNKOBPK_;
+          result.ammunitionLimit_ = ammunitionLimit_;
         }
       }
 
@@ -431,17 +431,17 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo other) {
         if (other == emu.grasscutter.net.proto.TpsWeaponAccessoryInfoOuterClass.TpsWeaponAccessoryInfo.getDefaultInstance()) return this;
+        if (other.getItemId() != 0) {
+          setItemId(other.getItemId());
+        }
         if (other.getAmmunitionType() != 0) {
           setAmmunitionType(other.getAmmunitionType());
         }
-        if (other.getAmmunitionConfigId() != 0) {
-          setAmmunitionConfigId(other.getAmmunitionConfigId());
+        if (other.getCurrentAmmunition() != 0) {
+          setCurrentAmmunition(other.getCurrentAmmunition());
         }
-        if (other.getKAPHEDKKFGK() != 0) {
-          setKAPHEDKKFGK(other.getKAPHEDKKFGK());
-        }
-        if (other.getMHFBBNKOBPK() != 0) {
-          setMHFBBNKOBPK(other.getMHFBBNKOBPK());
+        if (other.getAmmunitionLimit() != 0) {
+          setAmmunitionLimit(other.getAmmunitionLimit());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -467,26 +467,26 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 48: {
-                ammunitionType_ = input.readUInt32();
+              case 16: {
+                itemId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 160008: {
-                ammunitionConfigId_ = input.readUInt32();
+              } // case 16
+              case 40: {
+                ammunitionType_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
-              case 160016: {
-                kAPHEDKKFGK_ = input.readUInt32();
+              } // case 40
+              case 64: {
+                currentAmmunition_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
-              case 160024: {
-                mHFBBNKOBPK_ = input.readUInt32();
+              } // case 64
+              case 80: {
+                ammunitionLimit_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160024
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -504,9 +504,41 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int itemId_ ;
+      /**
+       * <code>uint32 item_id = 2;</code>
+       * @return The itemId.
+       */
+      @java.lang.Override
+      public int getItemId() {
+        return itemId_;
+      }
+      /**
+       * <code>uint32 item_id = 2;</code>
+       * @param value The itemId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setItemId(int value) {
+
+        itemId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 item_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearItemId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        itemId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int ammunitionType_ ;
       /**
-       * <code>uint32 ammunition_type = 6;</code>
+       * <code>uint32 ammunition_type = 5;</code>
        * @return The ammunitionType.
        */
       @java.lang.Override
@@ -514,120 +546,88 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
         return ammunitionType_;
       }
       /**
-       * <code>uint32 ammunition_type = 6;</code>
+       * <code>uint32 ammunition_type = 5;</code>
        * @param value The ammunitionType to set.
        * @return This builder for chaining.
        */
       public Builder setAmmunitionType(int value) {
 
         ammunitionType_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 ammunition_type = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAmmunitionType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        ammunitionType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int ammunitionConfigId_ ;
-      /**
-       * <code>uint32 ammunition_config_id = 20001;</code>
-       * @return The ammunitionConfigId.
-       */
-      @java.lang.Override
-      public int getAmmunitionConfigId() {
-        return ammunitionConfigId_;
-      }
-      /**
-       * <code>uint32 ammunition_config_id = 20001;</code>
-       * @param value The ammunitionConfigId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAmmunitionConfigId(int value) {
-
-        ammunitionConfigId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 ammunition_config_id = 20001;</code>
+       * <code>uint32 ammunition_type = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAmmunitionConfigId() {
+      public Builder clearAmmunitionType() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        ammunitionConfigId_ = 0;
+        ammunitionType_ = 0;
         onChanged();
         return this;
       }
 
-      private int kAPHEDKKFGK_ ;
+      private int currentAmmunition_ ;
       /**
-       * <code>uint32 KAPHEDKKFGK = 20002;</code>
-       * @return The kAPHEDKKFGK.
+       * <code>uint32 current_ammunition = 8;</code>
+       * @return The currentAmmunition.
        */
       @java.lang.Override
-      public int getKAPHEDKKFGK() {
-        return kAPHEDKKFGK_;
+      public int getCurrentAmmunition() {
+        return currentAmmunition_;
       }
       /**
-       * <code>uint32 KAPHEDKKFGK = 20002;</code>
-       * @param value The kAPHEDKKFGK to set.
+       * <code>uint32 current_ammunition = 8;</code>
+       * @param value The currentAmmunition to set.
        * @return This builder for chaining.
        */
-      public Builder setKAPHEDKKFGK(int value) {
+      public Builder setCurrentAmmunition(int value) {
 
-        kAPHEDKKFGK_ = value;
+        currentAmmunition_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KAPHEDKKFGK = 20002;</code>
+       * <code>uint32 current_ammunition = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKAPHEDKKFGK() {
+      public Builder clearCurrentAmmunition() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        kAPHEDKKFGK_ = 0;
+        currentAmmunition_ = 0;
         onChanged();
         return this;
       }
 
-      private int mHFBBNKOBPK_ ;
+      private int ammunitionLimit_ ;
       /**
-       * <code>uint32 MHFBBNKOBPK = 20003;</code>
-       * @return The mHFBBNKOBPK.
+       * <code>uint32 ammunition_limit = 10;</code>
+       * @return The ammunitionLimit.
        */
       @java.lang.Override
-      public int getMHFBBNKOBPK() {
-        return mHFBBNKOBPK_;
+      public int getAmmunitionLimit() {
+        return ammunitionLimit_;
       }
       /**
-       * <code>uint32 MHFBBNKOBPK = 20003;</code>
-       * @param value The mHFBBNKOBPK to set.
+       * <code>uint32 ammunition_limit = 10;</code>
+       * @param value The ammunitionLimit to set.
        * @return This builder for chaining.
        */
-      public Builder setMHFBBNKOBPK(int value) {
+      public Builder setAmmunitionLimit(int value) {
 
-        mHFBBNKOBPK_ = value;
+        ammunitionLimit_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MHFBBNKOBPK = 20003;</code>
+       * <code>uint32 ammunition_limit = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMHFBBNKOBPK() {
+      public Builder clearAmmunitionLimit() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        mHFBBNKOBPK_ = 0;
+        ammunitionLimit_ = 0;
         onChanged();
         return this;
       }
@@ -697,11 +697,11 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034TpsWeaponAccessoryInfo.proto\"\177\n\026TpsWea" +
-      "ponAccessoryInfo\022\027\n\017ammunition_type\030\006 \001(" +
-      "\r\022\036\n\024ammunition_config_id\030\241\234\001 \001(\r\022\025\n\013KAP" +
-      "HEDKKFGK\030\242\234\001 \001(\r\022\025\n\013MHFBBNKOBPK\030\243\234\001 \001(\rB" +
-      "\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\034TpsWeaponAccessoryInfo.proto\"x\n\026TpsWea" +
+      "ponAccessoryInfo\022\017\n\007item_id\030\002 \001(\r\022\027\n\017amm" +
+      "unition_type\030\005 \001(\r\022\032\n\022current_ammunition" +
+      "\030\010 \001(\r\022\030\n\020ammunition_limit\030\n \001(\rB\033\n\031emu." +
+      "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -712,7 +712,7 @@ public final class TpsWeaponAccessoryInfoOuterClass extends com.google.protobuf.
     internal_static_TpsWeaponAccessoryInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TpsWeaponAccessoryInfo_descriptor,
-        new java.lang.String[] { "AmmunitionType", "AmmunitionConfigId", "KAPHEDKKFGK", "MHFBBNKOBPK", });
+        new java.lang.String[] { "ItemId", "AmmunitionType", "CurrentAmmunition", "AmmunitionLimit", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

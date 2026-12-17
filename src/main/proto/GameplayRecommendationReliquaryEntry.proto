@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OJKKNONHOND.proto";
+
+message GameplayRecommendationReliquaryEntry {
+  map<uint32, OJKKNONHOND> DOLAENLOPFM = 7;
+  map<uint32, uint32> EMDMGGHCPPH = 8;
+  repeated uint32 CLHDKJDOKKO = 9;
+  repeated uint32 PHMHEEDPKEP = 12;
+  uint32 permillage = 13;
+}

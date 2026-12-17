@@ -31,6 +31,18 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 block_id = 1;</code>
+     * @return The blockId.
+     */
+    int getBlockId();
+
+    /**
+     * <code>uint32 data_version = 2;</code>
+     * @return The dataVersion.
+     */
+    int getDataVersion();
+
+    /**
      * <code>bytes bin_data = 3;</code>
      * @return The binData.
      */
@@ -41,18 +53,6 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
      * @return The isDirty.
      */
     boolean getIsDirty();
-
-    /**
-     * <code>uint32 data_version = 2;</code>
-     * @return The dataVersion.
-     */
-    int getDataVersion();
-
-    /**
-     * <code>uint32 block_id = 1;</code>
-     * @return The blockId.
-     */
-    int getBlockId();
   }
   /**
    * Protobuf type {@code BlockInfo}
@@ -97,6 +97,28 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo.class, emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo.Builder.class);
     }
 
+    public static final int BLOCK_ID_FIELD_NUMBER = 1;
+    private int blockId_ = 0;
+    /**
+     * <code>uint32 block_id = 1;</code>
+     * @return The blockId.
+     */
+    @java.lang.Override
+    public int getBlockId() {
+      return blockId_;
+    }
+
+    public static final int DATA_VERSION_FIELD_NUMBER = 2;
+    private int dataVersion_ = 0;
+    /**
+     * <code>uint32 data_version = 2;</code>
+     * @return The dataVersion.
+     */
+    @java.lang.Override
+    public int getDataVersion() {
+      return dataVersion_;
+    }
+
     public static final int BIN_DATA_FIELD_NUMBER = 3;
     private com.google.protobuf.ByteString binData_ = com.google.protobuf.ByteString.EMPTY;
     /**
@@ -117,28 +139,6 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public boolean getIsDirty() {
       return isDirty_;
-    }
-
-    public static final int DATA_VERSION_FIELD_NUMBER = 2;
-    private int dataVersion_ = 0;
-    /**
-     * <code>uint32 data_version = 2;</code>
-     * @return The dataVersion.
-     */
-    @java.lang.Override
-    public int getDataVersion() {
-      return dataVersion_;
-    }
-
-    public static final int BLOCK_ID_FIELD_NUMBER = 1;
-    private int blockId_ = 0;
-    /**
-     * <code>uint32 block_id = 1;</code>
-     * @return The blockId.
-     */
-    @java.lang.Override
-    public int getBlockId() {
-      return blockId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -211,14 +211,14 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo other = (emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo) obj;
 
+      if (getBlockId()
+          != other.getBlockId()) return false;
+      if (getDataVersion()
+          != other.getDataVersion()) return false;
       if (!getBinData()
           .equals(other.getBinData())) return false;
       if (getIsDirty()
           != other.getIsDirty()) return false;
-      if (getDataVersion()
-          != other.getDataVersion()) return false;
-      if (getBlockId()
-          != other.getBlockId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -230,15 +230,15 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + BLOCK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getBlockId();
+      hash = (37 * hash) + DATA_VERSION_FIELD_NUMBER;
+      hash = (53 * hash) + getDataVersion();
       hash = (37 * hash) + BIN_DATA_FIELD_NUMBER;
       hash = (53 * hash) + getBinData().hashCode();
       hash = (37 * hash) + IS_DIRTY_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsDirty());
-      hash = (37 * hash) + DATA_VERSION_FIELD_NUMBER;
-      hash = (53 * hash) + getDataVersion();
-      hash = (37 * hash) + BLOCK_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getBlockId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,10 +370,10 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        blockId_ = 0;
+        dataVersion_ = 0;
         binData_ = com.google.protobuf.ByteString.EMPTY;
         isDirty_ = false;
-        dataVersion_ = 0;
-        blockId_ = 0;
         return this;
       }
 
@@ -408,16 +408,16 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.binData_ = binData_;
+          result.blockId_ = blockId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isDirty_ = isDirty_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.dataVersion_ = dataVersion_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.binData_ = binData_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.blockId_ = blockId_;
+          result.isDirty_ = isDirty_;
         }
       }
 
@@ -433,17 +433,17 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo other) {
         if (other == emu.grasscutter.net.proto.BlockInfoOuterClass.BlockInfo.getDefaultInstance()) return this;
+        if (other.getBlockId() != 0) {
+          setBlockId(other.getBlockId());
+        }
+        if (other.getDataVersion() != 0) {
+          setDataVersion(other.getDataVersion());
+        }
         if (!other.getBinData().isEmpty()) {
           setBinData(other.getBinData());
         }
         if (other.getIsDirty() != false) {
           setIsDirty(other.getIsDirty());
-        }
-        if (other.getDataVersion() != 0) {
-          setDataVersion(other.getDataVersion());
-        }
-        if (other.getBlockId() != 0) {
-          setBlockId(other.getBlockId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -471,22 +471,22 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
                 break;
               case 8: {
                 blockId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 dataVersion_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 binData_ = input.readBytes();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 32: {
                 isDirty_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -506,6 +506,70 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
+      private int blockId_ ;
+      /**
+       * <code>uint32 block_id = 1;</code>
+       * @return The blockId.
+       */
+      @java.lang.Override
+      public int getBlockId() {
+        return blockId_;
+      }
+      /**
+       * <code>uint32 block_id = 1;</code>
+       * @param value The blockId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBlockId(int value) {
+
+        blockId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 block_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBlockId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        blockId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int dataVersion_ ;
+      /**
+       * <code>uint32 data_version = 2;</code>
+       * @return The dataVersion.
+       */
+      @java.lang.Override
+      public int getDataVersion() {
+        return dataVersion_;
+      }
+      /**
+       * <code>uint32 data_version = 2;</code>
+       * @param value The dataVersion to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDataVersion(int value) {
+
+        dataVersion_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 data_version = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDataVersion() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        dataVersion_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.ByteString binData_ = com.google.protobuf.ByteString.EMPTY;
       /**
        * <code>bytes bin_data = 3;</code>
@@ -523,7 +587,7 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
       public Builder setBinData(com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         binData_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -532,7 +596,7 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearBinData() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         binData_ = getDefaultInstance().getBinData();
         onChanged();
         return this;
@@ -555,7 +619,7 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
       public Builder setIsDirty(boolean value) {
 
         isDirty_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -564,72 +628,8 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
        * @return This builder for chaining.
        */
       public Builder clearIsDirty() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isDirty_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int dataVersion_ ;
-      /**
-       * <code>uint32 data_version = 2;</code>
-       * @return The dataVersion.
-       */
-      @java.lang.Override
-      public int getDataVersion() {
-        return dataVersion_;
-      }
-      /**
-       * <code>uint32 data_version = 2;</code>
-       * @param value The dataVersion to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDataVersion(int value) {
-
-        dataVersion_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 data_version = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDataVersion() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        dataVersion_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int blockId_ ;
-      /**
-       * <code>uint32 block_id = 1;</code>
-       * @return The blockId.
-       */
-      @java.lang.Override
-      public int getBlockId() {
-        return blockId_;
-      }
-      /**
-       * <code>uint32 block_id = 1;</code>
-       * @param value The blockId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBlockId(int value) {
-
-        blockId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 block_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBlockId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        blockId_ = 0;
+        isDirty_ = false;
         onChanged();
         return this;
       }
@@ -699,9 +699,9 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\017BlockInfo.proto\"W\n\tBlockInfo\022\020\n\010bin_da" +
-      "ta\030\003 \001(\014\022\020\n\010is_dirty\030\004 \001(\010\022\024\n\014data_versi" +
-      "on\030\002 \001(\r\022\020\n\010block_id\030\001 \001(\rB\033\n\031emu.grassc" +
+      "\n\017BlockInfo.proto\"W\n\tBlockInfo\022\020\n\010block_" +
+      "id\030\001 \001(\r\022\024\n\014data_version\030\002 \001(\r\022\020\n\010bin_da" +
+      "ta\030\003 \001(\014\022\020\n\010is_dirty\030\004 \001(\010B\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +713,7 @@ public final class BlockInfoOuterClass extends com.google.protobuf.GeneratedFile
     internal_static_BlockInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BlockInfo_descriptor,
-        new java.lang.String[] { "BinData", "IsDirty", "DataVersion", "BlockId", });
+        new java.lang.String[] { "BlockId", "DataVersion", "BinData", "IsDirty", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

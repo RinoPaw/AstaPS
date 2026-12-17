@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ArtifactOpInfo.proto";
+import "_BuildOpInfo.proto";
+import "_DestroyOpInfo.proto";
+import "_SkillOpInfo.proto";
+import "_UpgradeOpInfo.proto";
+
+// CmdId: 24871
+message _TowerDefenseOperationNotify {
+  int32 retcode = 1;
+  oneof detail {
+    _UpgradeOpInfo upgrade_op_info = 318;
+    _ArtifactOpInfo artifact_op_info = 701;
+    _SkillOpInfo skill_op_info = 1171;
+    _BuildOpInfo build_op_info = 1672;
+    _DestroyOpInfo destroy_op_info = 1768;
+  }
+}

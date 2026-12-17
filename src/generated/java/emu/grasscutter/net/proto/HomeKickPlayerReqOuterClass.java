@@ -31,18 +31,22 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_uid = 11;</code>
-     * @return The targetUid.
-     */
-    int getTargetUid();
-
-    /**
-     * <code>bool is_kick_all = 9;</code>
+     * <code>bool is_kick_all = 8;</code>
      * @return The isKickAll.
      */
     boolean getIsKickAll();
+
+    /**
+     * <code>uint32 target_uid = 15;</code>
+     * @return The targetUid.
+     */
+    int getTargetUid();
   }
   /**
+   * <pre>
+   * CmdId: 8588
+   * </pre>
+   *
    * Protobuf type {@code HomeKickPlayerReq}
    */
   public static final class HomeKickPlayerReq extends
@@ -84,26 +88,26 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.HomeKickPlayerReqOuterClass.HomeKickPlayerReq.class, emu.grasscutter.net.proto.HomeKickPlayerReqOuterClass.HomeKickPlayerReq.Builder.class);
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 11;
-    private int targetUid_ = 0;
-    /**
-     * <code>uint32 target_uid = 11;</code>
-     * @return The targetUid.
-     */
-    @java.lang.Override
-    public int getTargetUid() {
-      return targetUid_;
-    }
-
-    public static final int IS_KICK_ALL_FIELD_NUMBER = 9;
+    public static final int IS_KICK_ALL_FIELD_NUMBER = 8;
     private boolean isKickAll_ = false;
     /**
-     * <code>bool is_kick_all = 9;</code>
+     * <code>bool is_kick_all = 8;</code>
      * @return The isKickAll.
      */
     @java.lang.Override
     public boolean getIsKickAll() {
       return isKickAll_;
+    }
+
+    public static final int TARGET_UID_FIELD_NUMBER = 15;
+    private int targetUid_ = 0;
+    /**
+     * <code>uint32 target_uid = 15;</code>
+     * @return The targetUid.
+     */
+    @java.lang.Override
+    public int getTargetUid() {
+      return targetUid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isKickAll_ != false) {
-        output.writeBool(9, isKickAll_);
+        output.writeBool(8, isKickAll_);
       }
       if (targetUid_ != 0) {
-        output.writeUInt32(11, targetUid_);
+        output.writeUInt32(15, targetUid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (isKickAll_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isKickAll_);
+          .computeBoolSize(8, isKickAll_);
       }
       if (targetUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, targetUid_);
+          .computeUInt32Size(15, targetUid_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.HomeKickPlayerReqOuterClass.HomeKickPlayerReq other = (emu.grasscutter.net.proto.HomeKickPlayerReqOuterClass.HomeKickPlayerReq) obj;
 
-      if (getTargetUid()
-          != other.getTargetUid()) return false;
       if (getIsKickAll()
           != other.getIsKickAll()) return false;
+      if (getTargetUid()
+          != other.getTargetUid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +181,11 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetUid();
       hash = (37 * hash) + IS_KICK_ALL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsKickAll());
+      hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetUid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -280,6 +284,10 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8588
+     * </pre>
+     *
      * Protobuf type {@code HomeKickPlayerReq}
      */
     public static final class Builder extends
@@ -313,8 +321,8 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        targetUid_ = 0;
         isKickAll_ = false;
+        targetUid_ = 0;
         return this;
       }
 
@@ -349,10 +357,10 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.HomeKickPlayerReqOuterClass.HomeKickPlayerReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.targetUid_ = targetUid_;
+          result.isKickAll_ = isKickAll_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isKickAll_ = isKickAll_;
+          result.targetUid_ = targetUid_;
         }
       }
 
@@ -368,11 +376,11 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeKickPlayerReqOuterClass.HomeKickPlayerReq other) {
         if (other == emu.grasscutter.net.proto.HomeKickPlayerReqOuterClass.HomeKickPlayerReq.getDefaultInstance()) return this;
-        if (other.getTargetUid() != 0) {
-          setTargetUid(other.getTargetUid());
-        }
         if (other.getIsKickAll() != false) {
           setIsKickAll(other.getIsKickAll());
+        }
+        if (other.getTargetUid() != 0) {
+          setTargetUid(other.getTargetUid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -398,16 +406,16 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 64: {
                 isKickAll_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
-              case 88: {
-                targetUid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
+              } // case 64
+              case 120: {
+                targetUid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -425,41 +433,9 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int targetUid_ ;
-      /**
-       * <code>uint32 target_uid = 11;</code>
-       * @return The targetUid.
-       */
-      @java.lang.Override
-      public int getTargetUid() {
-        return targetUid_;
-      }
-      /**
-       * <code>uint32 target_uid = 11;</code>
-       * @param value The targetUid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetUid(int value) {
-
-        targetUid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 target_uid = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetUid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        targetUid_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean isKickAll_ ;
       /**
-       * <code>bool is_kick_all = 9;</code>
+       * <code>bool is_kick_all = 8;</code>
        * @return The isKickAll.
        */
       @java.lang.Override
@@ -467,24 +443,56 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
         return isKickAll_;
       }
       /**
-       * <code>bool is_kick_all = 9;</code>
+       * <code>bool is_kick_all = 8;</code>
        * @param value The isKickAll to set.
        * @return This builder for chaining.
        */
       public Builder setIsKickAll(boolean value) {
 
         isKickAll_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_kick_all = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsKickAll() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isKickAll_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int targetUid_ ;
+      /**
+       * <code>uint32 target_uid = 15;</code>
+       * @return The targetUid.
+       */
+      @java.lang.Override
+      public int getTargetUid() {
+        return targetUid_;
+      }
+      /**
+       * <code>uint32 target_uid = 15;</code>
+       * @param value The targetUid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetUid(int value) {
+
+        targetUid_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_kick_all = 9;</code>
+       * <code>uint32 target_uid = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsKickAll() {
+      public Builder clearTargetUid() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        isKickAll_ = false;
+        targetUid_ = 0;
         onChanged();
         return this;
       }
@@ -555,8 +563,8 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027HomeKickPlayerReq.proto\"<\n\021HomeKickPla" +
-      "yerReq\022\022\n\ntarget_uid\030\013 \001(\r\022\023\n\013is_kick_al" +
-      "l\030\t \001(\010B\033\n\031emu.grasscutter.net.protob\006pr" +
+      "yerReq\022\023\n\013is_kick_all\030\010 \001(\010\022\022\n\ntarget_ui" +
+      "d\030\017 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -568,7 +576,7 @@ public final class HomeKickPlayerReqOuterClass extends com.google.protobuf.Gener
     internal_static_HomeKickPlayerReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeKickPlayerReq_descriptor,
-        new java.lang.String[] { "TargetUid", "IsKickAll", });
+        new java.lang.String[] { "IsKickAll", "TargetUid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

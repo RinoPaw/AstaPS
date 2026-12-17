@@ -950,7 +950,7 @@ public class BlossomManager {
     record ClaimCost(int rolls, int itemId, int amount) {}
 
     /**
-     * Global 7.1 GadgetInteractReq field 14 selects one (20 resin) or two (40 resin) original-resin
+     * GadgetInteractReq.resin_cost_count selects one (20 resin) or two (40 resin) original-resin
      * claims. Both use ResinCostType_NORMAL on the wire.
      */
     static ClaimCost claimCost(
@@ -973,7 +973,7 @@ public class BlossomManager {
 
     /** Only a completed gadget interaction can authorize a resin charge or payout. */
     public static boolean isClaimFinish(GadgetInteractReqOuterClass.GadgetInteractReq req) {
-        // Global 7.1 encodes FINISH as the proto3 default op type. A missing
+        // The client encodes FINISH as the proto3 default op type. A missing
         // op field alone cannot distinguish FINISH from an empty request.
         // Require the target entity as well; an empty payload is never a claim.
         return req != null
@@ -982,11 +982,10 @@ public class BlossomManager {
     }
 
     /**
-     * How many rewards a normal-resin claim takes (1 for 20 resin, 2 for 40). 7.2 sends it on field
-     * 1 (`ODEBNMEHOIM`, Java API `EBEELPIEKEL`; field 14 in 7.1); an absent count is one claim.
+     * How many rewards a normal-resin claim takes (1 for 20 resin, 2 for 40). An absent count is one claim.
      */
     static int normalClaimCount(GadgetInteractReqOuterClass.GadgetInteractReq req) {
-        int count = req.getEBEELPIEKEL();
+        int count = req.getResinCostCount();
         return count == 0 ? 1 : count;
     }
 

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiVector2Config.proto";
+import "IDBPOJKOHBP.proto";
+
+message BeyondUiSpriteInTextConfig {
+  int32 NCHBEPCBLDE = 1;
+  int32 GMFNLKLIHJE = 2;
+  uint64 ODDANDNPEJB = 3;
+  IDBPOJKOHBP JLIGMGFENPM = 4;
+  string formal_variable_name = 5;
+  bool PMDLEAEDJFI = 6;
+  int32 FNGIFEKIBII = 7;
+  BeyondUiVector2Config offset = 8;
+  float scale = 9;
+  uint32 id = 10;
+  int32 BLEICIKCNME = 11;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message NKHPOGLOACO {
+  uint32 FOGIPOLLLLP = 5;
+  uint32 rotation = 12;
+  uint32 DHMJFOHLJAP = 13;
+}

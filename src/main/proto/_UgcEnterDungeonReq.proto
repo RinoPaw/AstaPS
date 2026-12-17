@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_EnterUgcDungeonType.proto";
+import "_UgcDungeonAvatarInfo.proto";
+
+// CmdId: 28558
+message _UgcEnterDungeonReq {
+  uint32 dungeon_id = 1;
+  repeated _UgcDungeonAvatarInfo avatar_info_list = 2;
+  _EnterUgcDungeonType enter_type = 3;
+  uint64 dungeon_guid = 10;
+  uint32 room_id = 12;
+}

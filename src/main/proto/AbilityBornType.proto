@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message AbilityBornType {
+  Vector pos = 3;
+  Vector move_dir = 11;
+  Vector rot = 13;
+}

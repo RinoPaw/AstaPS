@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _BeyondTryStartCustomSkillBySlotMpActionConfig {
+  int32 slot_id = 1;
+  bool JKPOFLFBGMK = 2;
+}

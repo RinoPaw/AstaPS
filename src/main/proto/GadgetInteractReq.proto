@@ -5,18 +5,19 @@ option java_package = "emu.grasscutter.net.proto";
 import "InterOpType.proto";
 import "ResinCostType.proto";
 
+// CmdId: 27430
 message GadgetInteractReq {
-  bool DOGHJJCHDLF = 20000;
-  bool IKMNHOHNBKJ = 20001;
-  bool LPCDPGNKGFL = 20002;
-  bool IKDIFBEOEKM = 20003;
-  bool AJDBEGMCGKD = 8;
-  bool HDJABIODGCI = 20005;
-  InterOpType op_type = 5;
-  uint32 EBEELPIEKEL = 1;
-  ResinCostType resin_cost_type = 6;
-  uint32 gadget_id = 7;
-  uint32 ALLPOOBNNPH = 15;
+  bool is_use_condense_resin = 2;
+  uint32 interact_count = 3;
+  uint32 resin_cost_count = 4;
+  bool KNPJCGDIFEH = 5;
+  bool PAEGGEDEPGN = 6;
+  bool PJGKBOIGENO = 7;
+  uint32 gadget_id = 8;
+  uint32 ui_interact_id = 10;
   uint32 gadget_entity_id = 11;
-  uint32 CJIPKAIPCIB = 12;
+  bool BKNCLOBPHLD = 12;
+  ResinCostType resin_cost_type = 13;
+  bool NAFEAONMGMK = 14;
+  InterOpType op_type = 15;
 }

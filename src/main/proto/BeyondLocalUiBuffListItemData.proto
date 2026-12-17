@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiBuffListItemBaseData.proto";
+import "BeyondLocalUiBuffListItemBuffMappingData.proto";
+import "NPFFNEJOPAL.proto";
+
+message BeyondLocalUiBuffListItemData {
+  message BuffEditData {
+    repeated BeyondLocalUiBuffListItemBuffMappingData GBEGJPNMJBP = 501;
+  }
+  message ValueEditData {
+    repeated NPFFNEJOPAL variable_mapping_list = 501;
+  }
+  BeyondLocalUiBuffListItemBaseData base_edit_data = 501;
+  BeyondLocalUiBuffListItemData.ValueEditData value_edit_data = 502;
+  int32 item_id = 503;
+  bool is_show_editor_visual = 504;
+  BeyondLocalUiBuffListItemData.BuffEditData buff_edit_data = 505;
+}

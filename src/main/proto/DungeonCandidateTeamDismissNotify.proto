@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DungeonCandidateTeamDismissReason.proto";
+
+// CmdId: 2223
+message DungeonCandidateTeamDismissNotify {
+  DungeonCandidateTeamDismissReason reason = 1;
+  uint32 player_uid = 13;
+}

@@ -6,10 +6,11 @@ import "AvatarEnterSceneInfo.proto";
 import "MPLevelEntityInfo.proto";
 import "TeamEnterSceneInfo.proto";
 
+// CmdId: 29565
 message PlayerEnterSceneInfoNotify {
-  repeated AvatarEnterSceneInfo avatar_enter_info = 2;
-  TeamEnterSceneInfo team_enter_info = 15;
-  MPLevelEntityInfo mp_level_entity_info = 14;
-  uint32 enter_scene_token = 7;
-  uint32 cur_avatar_entity_id = 12;
+  repeated AvatarEnterSceneInfo avatar_enter_info = 4;
+  uint32 enter_scene_token = 6;
+  uint32 cur_avatar_entity_id = 10;
+  TeamEnterSceneInfo team_enter_info = 12;
+  MPLevelEntityInfo mp_level_entity_info = 13;
 }

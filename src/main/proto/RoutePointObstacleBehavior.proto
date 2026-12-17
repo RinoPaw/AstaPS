@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum RoutePointObstacleBehavior {
+  RoutePointObstacleBehavior_KEEP_MOVE = 0;
+  RoutePointObstacleBehavior_TELEPORT_BY_OBSTACLE = 1;
+  RoutePointObstacleBehavior_FADE_IN_OUT_TELEPORT_BY_OBSTACLE = 2;
+}

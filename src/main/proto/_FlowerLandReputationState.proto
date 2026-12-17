@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _FlowerLandReputationState {
+  _FlowerLandReputationState_NONE = 0;
+  _FlowerLandReputationState_DAMESELETTE_LEAVE = 1;
+  _FlowerLandReputationState_NO_AVAILABLE_TASK = 2;
+}

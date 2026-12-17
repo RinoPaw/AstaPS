@@ -31,16 +31,16 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 costume_id = 2;</code>
-     * @return The costumeId.
-     */
-    int getCostumeId();
-
-    /**
      * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     int getAvatarId();
+
+    /**
+     * <code>uint32 costume_id = 2;</code>
+     * @return The costumeId.
+     */
+    int getCostumeId();
   }
   /**
    * Protobuf type {@code HomeMarkPointNPCData}
@@ -84,17 +84,6 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.HomeMarkPointNPCDataOuterClass.HomeMarkPointNPCData.class, emu.grasscutter.net.proto.HomeMarkPointNPCDataOuterClass.HomeMarkPointNPCData.Builder.class);
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 2;
-    private int costumeId_ = 0;
-    /**
-     * <code>uint32 costume_id = 2;</code>
-     * @return The costumeId.
-     */
-    @java.lang.Override
-    public int getCostumeId() {
-      return costumeId_;
-    }
-
     public static final int AVATAR_ID_FIELD_NUMBER = 1;
     private int avatarId_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public int getAvatarId() {
       return avatarId_;
+    }
+
+    public static final int COSTUME_ID_FIELD_NUMBER = 2;
+    private int costumeId_ = 0;
+    /**
+     * <code>uint32 costume_id = 2;</code>
+     * @return The costumeId.
+     */
+    @java.lang.Override
+    public int getCostumeId() {
+      return costumeId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.HomeMarkPointNPCDataOuterClass.HomeMarkPointNPCData other = (emu.grasscutter.net.proto.HomeMarkPointNPCDataOuterClass.HomeMarkPointNPCData) obj;
 
-      if (getCostumeId()
-          != other.getCostumeId()) return false;
       if (getAvatarId()
           != other.getAvatarId()) return false;
+      if (getCostumeId()
+          != other.getCostumeId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCostumeId();
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
+      hash = (37 * hash) + COSTUME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCostumeId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        costumeId_ = 0;
         avatarId_ = 0;
+        costumeId_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.HomeMarkPointNPCDataOuterClass.HomeMarkPointNPCData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.costumeId_ = costumeId_;
+          result.avatarId_ = avatarId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.avatarId_ = avatarId_;
+          result.costumeId_ = costumeId_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeMarkPointNPCDataOuterClass.HomeMarkPointNPCData other) {
         if (other == emu.grasscutter.net.proto.HomeMarkPointNPCDataOuterClass.HomeMarkPointNPCData.getDefaultInstance()) return this;
-        if (other.getCostumeId() != 0) {
-          setCostumeId(other.getCostumeId());
-        }
         if (other.getAvatarId() != 0) {
           setAvatarId(other.getAvatarId());
+        }
+        if (other.getCostumeId() != 0) {
+          setCostumeId(other.getCostumeId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 costumeId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private int costumeId_ ;
-      /**
-       * <code>uint32 costume_id = 2;</code>
-       * @return The costumeId.
-       */
-      @java.lang.Override
-      public int getCostumeId() {
-        return costumeId_;
-      }
-      /**
-       * <code>uint32 costume_id = 2;</code>
-       * @param value The costumeId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCostumeId(int value) {
-
-        costumeId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 costume_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCostumeId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        costumeId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int avatarId_ ;
       /**
        * <code>uint32 avatar_id = 1;</code>
@@ -473,7 +441,7 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
       public Builder setAvatarId(int value) {
 
         avatarId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int costumeId_ ;
+      /**
+       * <code>uint32 costume_id = 2;</code>
+       * @return The costumeId.
+       */
+      @java.lang.Override
+      public int getCostumeId() {
+        return costumeId_;
+      }
+      /**
+       * <code>uint32 costume_id = 2;</code>
+       * @param value The costumeId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCostumeId(int value) {
+
+        costumeId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 costume_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostumeId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        costumeId_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032HomeMarkPointNPCData.proto\"=\n\024HomeMark" +
-      "PointNPCData\022\022\n\ncostume_id\030\002 \001(\r\022\021\n\tavat" +
-      "ar_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "PointNPCData\022\021\n\tavatar_id\030\001 \001(\r\022\022\n\ncostu" +
+      "me_id\030\002 \001(\rB\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class HomeMarkPointNPCDataOuterClass extends com.google.protobuf.Ge
     internal_static_HomeMarkPointNPCData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeMarkPointNPCData_descriptor,
-        new java.lang.String[] { "CostumeId", "AvatarId", });
+        new java.lang.String[] { "AvatarId", "CostumeId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

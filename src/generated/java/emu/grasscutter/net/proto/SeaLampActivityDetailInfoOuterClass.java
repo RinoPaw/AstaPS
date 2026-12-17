@@ -31,38 +31,10 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-     * @return A list containing the mGKPFINDMBE.
+     * <code>uint32 MLICDCLNPFD = 1;</code>
+     * @return The mLICDCLNPFD.
      */
-    java.util.List<java.lang.Integer> getMGKPFINDMBEList();
-    /**
-     * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-     * @return The count of mGKPFINDMBE.
-     */
-    int getMGKPFINDMBECount();
-    /**
-     * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The mGKPFINDMBE at the given index.
-     */
-    int getMGKPFINDMBE(int index);
-
-    /**
-     * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-     * @return A list containing the iCNIKLDGHJA.
-     */
-    java.util.List<java.lang.Integer> getICNIKLDGHJAList();
-    /**
-     * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-     * @return The count of iCNIKLDGHJA.
-     */
-    int getICNIKLDGHJACount();
-    /**
-     * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The iCNIKLDGHJA at the given index.
-     */
-    int getICNIKLDGHJA(int index);
+    int getMLICDCLNPFD();
 
     /**
      * <code>uint32 progress = 2;</code>
@@ -71,28 +43,56 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
     int getProgress();
 
     /**
-     * <code>uint32 PLOPGFGAFLJ = 20002;</code>
-     * @return The pLOPGFGAFLJ.
-     */
-    int getPLOPGFGAFLJ();
-
-    /**
-     * <code>uint32 phase_id = 20003;</code>
-     * @return The phaseId.
-     */
-    int getPhaseId();
-
-    /**
      * <code>uint32 days = 3;</code>
      * @return The days.
      */
     int getDays();
 
     /**
-     * <code>uint32 AEBFOBBJKLH = 20004;</code>
-     * @return The aEBFOBBJKLH.
+     * <code>uint32 DKFEEMAGCJA = 4;</code>
+     * @return The dKFEEMAGCJA.
      */
-    int getAEBFOBBJKLH();
+    int getDKFEEMAGCJA();
+
+    /**
+     * <code>repeated uint32 DAGFBKENODE = 5;</code>
+     * @return A list containing the dAGFBKENODE.
+     */
+    java.util.List<java.lang.Integer> getDAGFBKENODEList();
+    /**
+     * <code>repeated uint32 DAGFBKENODE = 5;</code>
+     * @return The count of dAGFBKENODE.
+     */
+    int getDAGFBKENODECount();
+    /**
+     * <code>repeated uint32 DAGFBKENODE = 5;</code>
+     * @param index The index of the element to return.
+     * @return The dAGFBKENODE at the given index.
+     */
+    int getDAGFBKENODE(int index);
+
+    /**
+     * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+     * @return A list containing the ePJDKFLHMMH.
+     */
+    java.util.List<java.lang.Integer> getEPJDKFLHMMHList();
+    /**
+     * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+     * @return The count of ePJDKFLHMMH.
+     */
+    int getEPJDKFLHMMHCount();
+    /**
+     * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+     * @param index The index of the element to return.
+     * @return The ePJDKFLHMMH at the given index.
+     */
+    int getEPJDKFLHMMH(int index);
+
+    /**
+     * <code>uint32 CCMBEOFIILB = 7;</code>
+     * @return The cCMBEOFIILB.
+     */
+    int getCCMBEOFIILB();
   }
   /**
    * Protobuf type {@code SeaLampActivityDetailInfo}
@@ -116,8 +116,8 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       super(builder);
     }
     private SeaLampActivityDetailInfo() {
-      mGKPFINDMBE_ = emptyIntList();
-      iCNIKLDGHJA_ = emptyIntList();
+      dAGFBKENODE_ = emptyIntList();
+      ePJDKFLHMMH_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -138,65 +138,16 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
               emu.grasscutter.net.proto.SeaLampActivityDetailInfoOuterClass.SeaLampActivityDetailInfo.class, emu.grasscutter.net.proto.SeaLampActivityDetailInfoOuterClass.SeaLampActivityDetailInfo.Builder.class);
     }
 
-    public static final int MGKPFINDMBE_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mGKPFINDMBE_ =
-        emptyIntList();
+    public static final int MLICDCLNPFD_FIELD_NUMBER = 1;
+    private int mLICDCLNPFD_ = 0;
     /**
-     * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-     * @return A list containing the mGKPFINDMBE.
+     * <code>uint32 MLICDCLNPFD = 1;</code>
+     * @return The mLICDCLNPFD.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getMGKPFINDMBEList() {
-      return mGKPFINDMBE_;
+    public int getMLICDCLNPFD() {
+      return mLICDCLNPFD_;
     }
-    /**
-     * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-     * @return The count of mGKPFINDMBE.
-     */
-    public int getMGKPFINDMBECount() {
-      return mGKPFINDMBE_.size();
-    }
-    /**
-     * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The mGKPFINDMBE at the given index.
-     */
-    public int getMGKPFINDMBE(int index) {
-      return mGKPFINDMBE_.getInt(index);
-    }
-    private int mGKPFINDMBEMemoizedSerializedSize = -1;
-
-    public static final int ICNIKLDGHJA_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList iCNIKLDGHJA_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-     * @return A list containing the iCNIKLDGHJA.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getICNIKLDGHJAList() {
-      return iCNIKLDGHJA_;
-    }
-    /**
-     * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-     * @return The count of iCNIKLDGHJA.
-     */
-    public int getICNIKLDGHJACount() {
-      return iCNIKLDGHJA_.size();
-    }
-    /**
-     * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The iCNIKLDGHJA at the given index.
-     */
-    public int getICNIKLDGHJA(int index) {
-      return iCNIKLDGHJA_.getInt(index);
-    }
-    private int iCNIKLDGHJAMemoizedSerializedSize = -1;
 
     public static final int PROGRESS_FIELD_NUMBER = 2;
     private int progress_ = 0;
@@ -207,28 +158,6 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
     @java.lang.Override
     public int getProgress() {
       return progress_;
-    }
-
-    public static final int PLOPGFGAFLJ_FIELD_NUMBER = 20002;
-    private int pLOPGFGAFLJ_ = 0;
-    /**
-     * <code>uint32 PLOPGFGAFLJ = 20002;</code>
-     * @return The pLOPGFGAFLJ.
-     */
-    @java.lang.Override
-    public int getPLOPGFGAFLJ() {
-      return pLOPGFGAFLJ_;
-    }
-
-    public static final int PHASE_ID_FIELD_NUMBER = 20003;
-    private int phaseId_ = 0;
-    /**
-     * <code>uint32 phase_id = 20003;</code>
-     * @return The phaseId.
-     */
-    @java.lang.Override
-    public int getPhaseId() {
-      return phaseId_;
     }
 
     public static final int DAYS_FIELD_NUMBER = 3;
@@ -242,15 +171,86 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       return days_;
     }
 
-    public static final int AEBFOBBJKLH_FIELD_NUMBER = 20004;
-    private int aEBFOBBJKLH_ = 0;
+    public static final int DKFEEMAGCJA_FIELD_NUMBER = 4;
+    private int dKFEEMAGCJA_ = 0;
     /**
-     * <code>uint32 AEBFOBBJKLH = 20004;</code>
-     * @return The aEBFOBBJKLH.
+     * <code>uint32 DKFEEMAGCJA = 4;</code>
+     * @return The dKFEEMAGCJA.
      */
     @java.lang.Override
-    public int getAEBFOBBJKLH() {
-      return aEBFOBBJKLH_;
+    public int getDKFEEMAGCJA() {
+      return dKFEEMAGCJA_;
+    }
+
+    public static final int DAGFBKENODE_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList dAGFBKENODE_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 DAGFBKENODE = 5;</code>
+     * @return A list containing the dAGFBKENODE.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getDAGFBKENODEList() {
+      return dAGFBKENODE_;
+    }
+    /**
+     * <code>repeated uint32 DAGFBKENODE = 5;</code>
+     * @return The count of dAGFBKENODE.
+     */
+    public int getDAGFBKENODECount() {
+      return dAGFBKENODE_.size();
+    }
+    /**
+     * <code>repeated uint32 DAGFBKENODE = 5;</code>
+     * @param index The index of the element to return.
+     * @return The dAGFBKENODE at the given index.
+     */
+    public int getDAGFBKENODE(int index) {
+      return dAGFBKENODE_.getInt(index);
+    }
+    private int dAGFBKENODEMemoizedSerializedSize = -1;
+
+    public static final int EPJDKFLHMMH_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList ePJDKFLHMMH_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+     * @return A list containing the ePJDKFLHMMH.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getEPJDKFLHMMHList() {
+      return ePJDKFLHMMH_;
+    }
+    /**
+     * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+     * @return The count of ePJDKFLHMMH.
+     */
+    public int getEPJDKFLHMMHCount() {
+      return ePJDKFLHMMH_.size();
+    }
+    /**
+     * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+     * @param index The index of the element to return.
+     * @return The ePJDKFLHMMH at the given index.
+     */
+    public int getEPJDKFLHMMH(int index) {
+      return ePJDKFLHMMH_.getInt(index);
+    }
+    private int ePJDKFLHMMHMemoizedSerializedSize = -1;
+
+    public static final int CCMBEOFIILB_FIELD_NUMBER = 7;
+    private int cCMBEOFIILB_ = 0;
+    /**
+     * <code>uint32 CCMBEOFIILB = 7;</code>
+     * @return The cCMBEOFIILB.
+     */
+    @java.lang.Override
+    public int getCCMBEOFIILB() {
+      return cCMBEOFIILB_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -268,39 +268,43 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (mLICDCLNPFD_ != 0) {
+        output.writeUInt32(1, mLICDCLNPFD_);
+      }
       if (progress_ != 0) {
         output.writeUInt32(2, progress_);
       }
       if (days_ != 0) {
         output.writeUInt32(3, days_);
       }
-      if (getMGKPFINDMBEList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(mGKPFINDMBEMemoizedSerializedSize);
+      if (dKFEEMAGCJA_ != 0) {
+        output.writeUInt32(4, dKFEEMAGCJA_);
       }
-      for (int i = 0; i < mGKPFINDMBE_.size(); i++) {
-        output.writeUInt32NoTag(mGKPFINDMBE_.getInt(i));
+      if (getDAGFBKENODEList().size() > 0) {
+        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(dAGFBKENODEMemoizedSerializedSize);
       }
-      if (getICNIKLDGHJAList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(iCNIKLDGHJAMemoizedSerializedSize);
+      for (int i = 0; i < dAGFBKENODE_.size(); i++) {
+        output.writeUInt32NoTag(dAGFBKENODE_.getInt(i));
       }
-      for (int i = 0; i < iCNIKLDGHJA_.size(); i++) {
-        output.writeUInt32NoTag(iCNIKLDGHJA_.getInt(i));
+      if (getEPJDKFLHMMHList().size() > 0) {
+        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(ePJDKFLHMMHMemoizedSerializedSize);
       }
-      if (pLOPGFGAFLJ_ != 0) {
-        output.writeUInt32(20002, pLOPGFGAFLJ_);
+      for (int i = 0; i < ePJDKFLHMMH_.size(); i++) {
+        output.writeUInt32NoTag(ePJDKFLHMMH_.getInt(i));
       }
-      if (phaseId_ != 0) {
-        output.writeUInt32(20003, phaseId_);
-      }
-      if (aEBFOBBJKLH_ != 0) {
-        output.writeUInt32(20004, aEBFOBBJKLH_);
+      if (cCMBEOFIILB_ != 0) {
+        output.writeUInt32(7, cCMBEOFIILB_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (mLICDCLNPFD_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, mLICDCLNPFD_);
+      }
       if (progress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, progress_);
@@ -309,45 +313,41 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, days_);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < mGKPFINDMBE_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mGKPFINDMBE_.getInt(i));
-        }
-        size += dataSize;
-        if (!getMGKPFINDMBEList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        mGKPFINDMBEMemoizedSerializedSize = dataSize;
+      if (dKFEEMAGCJA_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, dKFEEMAGCJA_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < iCNIKLDGHJA_.size(); i++) {
+        for (int i = 0; i < dAGFBKENODE_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(iCNIKLDGHJA_.getInt(i));
+            .computeUInt32SizeNoTag(dAGFBKENODE_.getInt(i));
         }
         size += dataSize;
-        if (!getICNIKLDGHJAList().isEmpty()) {
-          size += 3;
+        if (!getDAGFBKENODEList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        iCNIKLDGHJAMemoizedSerializedSize = dataSize;
+        dAGFBKENODEMemoizedSerializedSize = dataSize;
       }
-      if (pLOPGFGAFLJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, pLOPGFGAFLJ_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < ePJDKFLHMMH_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(ePJDKFLHMMH_.getInt(i));
+        }
+        size += dataSize;
+        if (!getEPJDKFLHMMHList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        ePJDKFLHMMHMemoizedSerializedSize = dataSize;
       }
-      if (phaseId_ != 0) {
+      if (cCMBEOFIILB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, phaseId_);
-      }
-      if (aEBFOBBJKLH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, aEBFOBBJKLH_);
+          .computeUInt32Size(7, cCMBEOFIILB_);
       }
       return size;
     }
@@ -373,20 +373,20 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.SeaLampActivityDetailInfoOuterClass.SeaLampActivityDetailInfo other = (emu.grasscutter.net.proto.SeaLampActivityDetailInfoOuterClass.SeaLampActivityDetailInfo) obj;
 
-      if (!getMGKPFINDMBEList()
-          .equals(other.getMGKPFINDMBEList())) return false;
-      if (!getICNIKLDGHJAList()
-          .equals(other.getICNIKLDGHJAList())) return false;
+      if (getMLICDCLNPFD()
+          != other.getMLICDCLNPFD()) return false;
       if (getProgress()
           != other.getProgress()) return false;
-      if (getPLOPGFGAFLJ()
-          != other.getPLOPGFGAFLJ()) return false;
-      if (getPhaseId()
-          != other.getPhaseId()) return false;
       if (getDays()
           != other.getDays()) return false;
-      if (getAEBFOBBJKLH()
-          != other.getAEBFOBBJKLH()) return false;
+      if (getDKFEEMAGCJA()
+          != other.getDKFEEMAGCJA()) return false;
+      if (!getDAGFBKENODEList()
+          .equals(other.getDAGFBKENODEList())) return false;
+      if (!getEPJDKFLHMMHList()
+          .equals(other.getEPJDKFLHMMHList())) return false;
+      if (getCCMBEOFIILB()
+          != other.getCCMBEOFIILB()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -398,24 +398,24 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getMGKPFINDMBECount() > 0) {
-        hash = (37 * hash) + MGKPFINDMBE_FIELD_NUMBER;
-        hash = (53 * hash) + getMGKPFINDMBEList().hashCode();
-      }
-      if (getICNIKLDGHJACount() > 0) {
-        hash = (37 * hash) + ICNIKLDGHJA_FIELD_NUMBER;
-        hash = (53 * hash) + getICNIKLDGHJAList().hashCode();
-      }
+      hash = (37 * hash) + MLICDCLNPFD_FIELD_NUMBER;
+      hash = (53 * hash) + getMLICDCLNPFD();
       hash = (37 * hash) + PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getProgress();
-      hash = (37 * hash) + PLOPGFGAFLJ_FIELD_NUMBER;
-      hash = (53 * hash) + getPLOPGFGAFLJ();
-      hash = (37 * hash) + PHASE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPhaseId();
       hash = (37 * hash) + DAYS_FIELD_NUMBER;
       hash = (53 * hash) + getDays();
-      hash = (37 * hash) + AEBFOBBJKLH_FIELD_NUMBER;
-      hash = (53 * hash) + getAEBFOBBJKLH();
+      hash = (37 * hash) + DKFEEMAGCJA_FIELD_NUMBER;
+      hash = (53 * hash) + getDKFEEMAGCJA();
+      if (getDAGFBKENODECount() > 0) {
+        hash = (37 * hash) + DAGFBKENODE_FIELD_NUMBER;
+        hash = (53 * hash) + getDAGFBKENODEList().hashCode();
+      }
+      if (getEPJDKFLHMMHCount() > 0) {
+        hash = (37 * hash) + EPJDKFLHMMH_FIELD_NUMBER;
+        hash = (53 * hash) + getEPJDKFLHMMHList().hashCode();
+      }
+      hash = (37 * hash) + CCMBEOFIILB_FIELD_NUMBER;
+      hash = (53 * hash) + getCCMBEOFIILB();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -547,13 +547,13 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mGKPFINDMBE_ = emptyIntList();
-        iCNIKLDGHJA_ = emptyIntList();
+        mLICDCLNPFD_ = 0;
         progress_ = 0;
-        pLOPGFGAFLJ_ = 0;
-        phaseId_ = 0;
         days_ = 0;
-        aEBFOBBJKLH_ = 0;
+        dKFEEMAGCJA_ = 0;
+        dAGFBKENODE_ = emptyIntList();
+        ePJDKFLHMMH_ = emptyIntList();
+        cCMBEOFIILB_ = 0;
         return this;
       }
 
@@ -588,27 +588,27 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       private void buildPartial0(emu.grasscutter.net.proto.SeaLampActivityDetailInfoOuterClass.SeaLampActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          mGKPFINDMBE_.makeImmutable();
-          result.mGKPFINDMBE_ = mGKPFINDMBE_;
+          result.mLICDCLNPFD_ = mLICDCLNPFD_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          iCNIKLDGHJA_.makeImmutable();
-          result.iCNIKLDGHJA_ = iCNIKLDGHJA_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.progress_ = progress_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.pLOPGFGAFLJ_ = pLOPGFGAFLJ_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.phaseId_ = phaseId_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.days_ = days_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.dKFEEMAGCJA_ = dKFEEMAGCJA_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          dAGFBKENODE_.makeImmutable();
+          result.dAGFBKENODE_ = dAGFBKENODE_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          ePJDKFLHMMH_.makeImmutable();
+          result.ePJDKFLHMMH_ = ePJDKFLHMMH_;
+        }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.aEBFOBBJKLH_ = aEBFOBBJKLH_;
+          result.cCMBEOFIILB_ = cCMBEOFIILB_;
         }
       }
 
@@ -624,42 +624,42 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SeaLampActivityDetailInfoOuterClass.SeaLampActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.SeaLampActivityDetailInfoOuterClass.SeaLampActivityDetailInfo.getDefaultInstance()) return this;
-        if (!other.mGKPFINDMBE_.isEmpty()) {
-          if (mGKPFINDMBE_.isEmpty()) {
-            mGKPFINDMBE_ = other.mGKPFINDMBE_;
-            mGKPFINDMBE_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureMGKPFINDMBEIsMutable();
-            mGKPFINDMBE_.addAll(other.mGKPFINDMBE_);
-          }
-          onChanged();
-        }
-        if (!other.iCNIKLDGHJA_.isEmpty()) {
-          if (iCNIKLDGHJA_.isEmpty()) {
-            iCNIKLDGHJA_ = other.iCNIKLDGHJA_;
-            iCNIKLDGHJA_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureICNIKLDGHJAIsMutable();
-            iCNIKLDGHJA_.addAll(other.iCNIKLDGHJA_);
-          }
-          onChanged();
+        if (other.getMLICDCLNPFD() != 0) {
+          setMLICDCLNPFD(other.getMLICDCLNPFD());
         }
         if (other.getProgress() != 0) {
           setProgress(other.getProgress());
         }
-        if (other.getPLOPGFGAFLJ() != 0) {
-          setPLOPGFGAFLJ(other.getPLOPGFGAFLJ());
-        }
-        if (other.getPhaseId() != 0) {
-          setPhaseId(other.getPhaseId());
-        }
         if (other.getDays() != 0) {
           setDays(other.getDays());
         }
-        if (other.getAEBFOBBJKLH() != 0) {
-          setAEBFOBBJKLH(other.getAEBFOBBJKLH());
+        if (other.getDKFEEMAGCJA() != 0) {
+          setDKFEEMAGCJA(other.getDKFEEMAGCJA());
+        }
+        if (!other.dAGFBKENODE_.isEmpty()) {
+          if (dAGFBKENODE_.isEmpty()) {
+            dAGFBKENODE_ = other.dAGFBKENODE_;
+            dAGFBKENODE_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureDAGFBKENODEIsMutable();
+            dAGFBKENODE_.addAll(other.dAGFBKENODE_);
+          }
+          onChanged();
+        }
+        if (!other.ePJDKFLHMMH_.isEmpty()) {
+          if (ePJDKFLHMMH_.isEmpty()) {
+            ePJDKFLHMMH_ = other.ePJDKFLHMMH_;
+            ePJDKFLHMMH_.makeImmutable();
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureEPJDKFLHMMHIsMutable();
+            ePJDKFLHMMH_.addAll(other.ePJDKFLHMMH_);
+          }
+          onChanged();
+        }
+        if (other.getCCMBEOFIILB() != 0) {
+          setCCMBEOFIILB(other.getCCMBEOFIILB());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -685,63 +685,63 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
+              case 8: {
+                mLICDCLNPFD_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
               case 16: {
                 progress_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 days_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
-              case 160000: {
-                int v = input.readUInt32();
-                ensureMGKPFINDMBEIsMutable();
-                mGKPFINDMBE_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureMGKPFINDMBEIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  mGKPFINDMBE_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureICNIKLDGHJAIsMutable();
-                iCNIKLDGHJA_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureICNIKLDGHJAIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  iCNIKLDGHJA_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
-              case 160016: {
-                pLOPGFGAFLJ_ = input.readUInt32();
+              case 32: {
+                dKFEEMAGCJA_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160016
-              case 160024: {
-                phaseId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+              } // case 32
+              case 40: {
+                int v = input.readUInt32();
+                ensureDAGFBKENODEIsMutable();
+                dAGFBKENODE_.addInt(v);
                 break;
-              } // case 160024
-              case 160032: {
-                aEBFOBBJKLH_ = input.readUInt32();
+              } // case 40
+              case 42: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureDAGFBKENODEIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  dAGFBKENODE_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 42
+              case 48: {
+                int v = input.readUInt32();
+                ensureEPJDKFLHMMHIsMutable();
+                ePJDKFLHMMH_.addInt(v);
+                break;
+              } // case 48
+              case 50: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureEPJDKFLHMMHIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  ePJDKFLHMMH_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 50
+              case 56: {
+                cCMBEOFIILB_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160032
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -759,170 +759,34 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mGKPFINDMBE_ = emptyIntList();
-      private void ensureMGKPFINDMBEIsMutable() {
-        if (!mGKPFINDMBE_.isModifiable()) {
-          mGKPFINDMBE_ = makeMutableCopy(mGKPFINDMBE_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int mLICDCLNPFD_ ;
       /**
-       * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-       * @return A list containing the mGKPFINDMBE.
+       * <code>uint32 MLICDCLNPFD = 1;</code>
+       * @return The mLICDCLNPFD.
        */
-      public java.util.List<java.lang.Integer>
-          getMGKPFINDMBEList() {
-        mGKPFINDMBE_.makeImmutable();
-        return mGKPFINDMBE_;
+      @java.lang.Override
+      public int getMLICDCLNPFD() {
+        return mLICDCLNPFD_;
       }
       /**
-       * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-       * @return The count of mGKPFINDMBE.
-       */
-      public int getMGKPFINDMBECount() {
-        return mGKPFINDMBE_.size();
-      }
-      /**
-       * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The mGKPFINDMBE at the given index.
-       */
-      public int getMGKPFINDMBE(int index) {
-        return mGKPFINDMBE_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The mGKPFINDMBE to set.
+       * <code>uint32 MLICDCLNPFD = 1;</code>
+       * @param value The mLICDCLNPFD to set.
        * @return This builder for chaining.
        */
-      public Builder setMGKPFINDMBE(
-          int index, int value) {
+      public Builder setMLICDCLNPFD(int value) {
 
-        ensureMGKPFINDMBEIsMutable();
-        mGKPFINDMBE_.setInt(index, value);
+        mLICDCLNPFD_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-       * @param value The mGKPFINDMBE to add.
+       * <code>uint32 MLICDCLNPFD = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addMGKPFINDMBE(int value) {
-
-        ensureMGKPFINDMBEIsMutable();
-        mGKPFINDMBE_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-       * @param values The mGKPFINDMBE to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllMGKPFINDMBE(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMGKPFINDMBEIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mGKPFINDMBE_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MGKPFINDMBE = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMGKPFINDMBE() {
-        mGKPFINDMBE_ = emptyIntList();
+      public Builder clearMLICDCLNPFD() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList iCNIKLDGHJA_ = emptyIntList();
-      private void ensureICNIKLDGHJAIsMutable() {
-        if (!iCNIKLDGHJA_.isModifiable()) {
-          iCNIKLDGHJA_ = makeMutableCopy(iCNIKLDGHJA_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-       * @return A list containing the iCNIKLDGHJA.
-       */
-      public java.util.List<java.lang.Integer>
-          getICNIKLDGHJAList() {
-        iCNIKLDGHJA_.makeImmutable();
-        return iCNIKLDGHJA_;
-      }
-      /**
-       * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-       * @return The count of iCNIKLDGHJA.
-       */
-      public int getICNIKLDGHJACount() {
-        return iCNIKLDGHJA_.size();
-      }
-      /**
-       * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The iCNIKLDGHJA at the given index.
-       */
-      public int getICNIKLDGHJA(int index) {
-        return iCNIKLDGHJA_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The iCNIKLDGHJA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setICNIKLDGHJA(
-          int index, int value) {
-
-        ensureICNIKLDGHJAIsMutable();
-        iCNIKLDGHJA_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-       * @param value The iCNIKLDGHJA to add.
-       * @return This builder for chaining.
-       */
-      public Builder addICNIKLDGHJA(int value) {
-
-        ensureICNIKLDGHJAIsMutable();
-        iCNIKLDGHJA_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-       * @param values The iCNIKLDGHJA to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllICNIKLDGHJA(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureICNIKLDGHJAIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, iCNIKLDGHJA_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 ICNIKLDGHJA = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearICNIKLDGHJA() {
-        iCNIKLDGHJA_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        mLICDCLNPFD_ = 0;
         onChanged();
         return this;
       }
@@ -944,7 +808,7 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       public Builder setProgress(int value) {
 
         progress_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -953,72 +817,8 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearProgress() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         progress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int pLOPGFGAFLJ_ ;
-      /**
-       * <code>uint32 PLOPGFGAFLJ = 20002;</code>
-       * @return The pLOPGFGAFLJ.
-       */
-      @java.lang.Override
-      public int getPLOPGFGAFLJ() {
-        return pLOPGFGAFLJ_;
-      }
-      /**
-       * <code>uint32 PLOPGFGAFLJ = 20002;</code>
-       * @param value The pLOPGFGAFLJ to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPLOPGFGAFLJ(int value) {
-
-        pLOPGFGAFLJ_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 PLOPGFGAFLJ = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPLOPGFGAFLJ() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        pLOPGFGAFLJ_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int phaseId_ ;
-      /**
-       * <code>uint32 phase_id = 20003;</code>
-       * @return The phaseId.
-       */
-      @java.lang.Override
-      public int getPhaseId() {
-        return phaseId_;
-      }
-      /**
-       * <code>uint32 phase_id = 20003;</code>
-       * @param value The phaseId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPhaseId(int value) {
-
-        phaseId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 phase_id = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPhaseId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        phaseId_ = 0;
         onChanged();
         return this;
       }
@@ -1040,7 +840,7 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       public Builder setDays(int value) {
 
         days_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1049,40 +849,240 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearDays() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000004);
         days_ = 0;
         onChanged();
         return this;
       }
 
-      private int aEBFOBBJKLH_ ;
+      private int dKFEEMAGCJA_ ;
       /**
-       * <code>uint32 AEBFOBBJKLH = 20004;</code>
-       * @return The aEBFOBBJKLH.
+       * <code>uint32 DKFEEMAGCJA = 4;</code>
+       * @return The dKFEEMAGCJA.
        */
       @java.lang.Override
-      public int getAEBFOBBJKLH() {
-        return aEBFOBBJKLH_;
+      public int getDKFEEMAGCJA() {
+        return dKFEEMAGCJA_;
       }
       /**
-       * <code>uint32 AEBFOBBJKLH = 20004;</code>
-       * @param value The aEBFOBBJKLH to set.
+       * <code>uint32 DKFEEMAGCJA = 4;</code>
+       * @param value The dKFEEMAGCJA to set.
        * @return This builder for chaining.
        */
-      public Builder setAEBFOBBJKLH(int value) {
+      public Builder setDKFEEMAGCJA(int value) {
 
-        aEBFOBBJKLH_ = value;
+        dKFEEMAGCJA_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 DKFEEMAGCJA = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDKFEEMAGCJA() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        dKFEEMAGCJA_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList dAGFBKENODE_ = emptyIntList();
+      private void ensureDAGFBKENODEIsMutable() {
+        if (!dAGFBKENODE_.isModifiable()) {
+          dAGFBKENODE_ = makeMutableCopy(dAGFBKENODE_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <code>repeated uint32 DAGFBKENODE = 5;</code>
+       * @return A list containing the dAGFBKENODE.
+       */
+      public java.util.List<java.lang.Integer>
+          getDAGFBKENODEList() {
+        dAGFBKENODE_.makeImmutable();
+        return dAGFBKENODE_;
+      }
+      /**
+       * <code>repeated uint32 DAGFBKENODE = 5;</code>
+       * @return The count of dAGFBKENODE.
+       */
+      public int getDAGFBKENODECount() {
+        return dAGFBKENODE_.size();
+      }
+      /**
+       * <code>repeated uint32 DAGFBKENODE = 5;</code>
+       * @param index The index of the element to return.
+       * @return The dAGFBKENODE at the given index.
+       */
+      public int getDAGFBKENODE(int index) {
+        return dAGFBKENODE_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 DAGFBKENODE = 5;</code>
+       * @param index The index to set the value at.
+       * @param value The dAGFBKENODE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDAGFBKENODE(
+          int index, int value) {
+
+        ensureDAGFBKENODEIsMutable();
+        dAGFBKENODE_.setInt(index, value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 DAGFBKENODE = 5;</code>
+       * @param value The dAGFBKENODE to add.
+       * @return This builder for chaining.
+       */
+      public Builder addDAGFBKENODE(int value) {
+
+        ensureDAGFBKENODEIsMutable();
+        dAGFBKENODE_.addInt(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 DAGFBKENODE = 5;</code>
+       * @param values The dAGFBKENODE to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllDAGFBKENODE(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureDAGFBKENODEIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, dAGFBKENODE_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 DAGFBKENODE = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDAGFBKENODE() {
+        dAGFBKENODE_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList ePJDKFLHMMH_ = emptyIntList();
+      private void ensureEPJDKFLHMMHIsMutable() {
+        if (!ePJDKFLHMMH_.isModifiable()) {
+          ePJDKFLHMMH_ = makeMutableCopy(ePJDKFLHMMH_);
+        }
+        bitField0_ |= 0x00000020;
+      }
+      /**
+       * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+       * @return A list containing the ePJDKFLHMMH.
+       */
+      public java.util.List<java.lang.Integer>
+          getEPJDKFLHMMHList() {
+        ePJDKFLHMMH_.makeImmutable();
+        return ePJDKFLHMMH_;
+      }
+      /**
+       * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+       * @return The count of ePJDKFLHMMH.
+       */
+      public int getEPJDKFLHMMHCount() {
+        return ePJDKFLHMMH_.size();
+      }
+      /**
+       * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+       * @param index The index of the element to return.
+       * @return The ePJDKFLHMMH at the given index.
+       */
+      public int getEPJDKFLHMMH(int index) {
+        return ePJDKFLHMMH_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+       * @param index The index to set the value at.
+       * @param value The ePJDKFLHMMH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEPJDKFLHMMH(
+          int index, int value) {
+
+        ensureEPJDKFLHMMHIsMutable();
+        ePJDKFLHMMH_.setInt(index, value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+       * @param value The ePJDKFLHMMH to add.
+       * @return This builder for chaining.
+       */
+      public Builder addEPJDKFLHMMH(int value) {
+
+        ensureEPJDKFLHMMHIsMutable();
+        ePJDKFLHMMH_.addInt(value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+       * @param values The ePJDKFLHMMH to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllEPJDKFLHMMH(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureEPJDKFLHMMHIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, ePJDKFLHMMH_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 EPJDKFLHMMH = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEPJDKFLHMMH() {
+        ePJDKFLHMMH_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+
+      private int cCMBEOFIILB_ ;
+      /**
+       * <code>uint32 CCMBEOFIILB = 7;</code>
+       * @return The cCMBEOFIILB.
+       */
+      @java.lang.Override
+      public int getCCMBEOFIILB() {
+        return cCMBEOFIILB_;
+      }
+      /**
+       * <code>uint32 CCMBEOFIILB = 7;</code>
+       * @param value The cCMBEOFIILB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCCMBEOFIILB(int value) {
+
+        cCMBEOFIILB_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 AEBFOBBJKLH = 20004;</code>
+       * <code>uint32 CCMBEOFIILB = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAEBFOBBJKLH() {
+      public Builder clearCCMBEOFIILB() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        aEBFOBBJKLH_ = 0;
+        cCMBEOFIILB_ = 0;
         onChanged();
         return this;
       }
@@ -1152,13 +1152,12 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037SeaLampActivityDetailInfo.proto\"\253\001\n\031Se" +
-      "aLampActivityDetailInfo\022\025\n\013MGKPFINDMBE\030\240" +
-      "\234\001 \003(\r\022\025\n\013ICNIKLDGHJA\030\241\234\001 \003(\r\022\020\n\010progres" +
-      "s\030\002 \001(\r\022\025\n\013PLOPGFGAFLJ\030\242\234\001 \001(\r\022\022\n\010phase_" +
-      "id\030\243\234\001 \001(\r\022\014\n\004days\030\003 \001(\r\022\025\n\013AEBFOBBJKLH\030" +
-      "\244\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "\n\037SeaLampActivityDetailInfo.proto\"\244\001\n\031Se" +
+      "aLampActivityDetailInfo\022\023\n\013MLICDCLNPFD\030\001" +
+      " \001(\r\022\020\n\010progress\030\002 \001(\r\022\014\n\004days\030\003 \001(\r\022\023\n\013" +
+      "DKFEEMAGCJA\030\004 \001(\r\022\023\n\013DAGFBKENODE\030\005 \003(\r\022\023" +
+      "\n\013EPJDKFLHMMH\030\006 \003(\r\022\023\n\013CCMBEOFIILB\030\007 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1169,7 +1168,7 @@ public final class SeaLampActivityDetailInfoOuterClass extends com.google.protob
     internal_static_SeaLampActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SeaLampActivityDetailInfo_descriptor,
-        new java.lang.String[] { "MGKPFINDMBE", "ICNIKLDGHJA", "Progress", "PLOPGFGAFLJ", "PhaseId", "Days", "AEBFOBBJKLH", });
+        new java.lang.String[] { "MLICDCLNPFD", "Progress", "Days", "DKFEEMAGCJA", "DAGFBKENODE", "EPJDKFLHMMH", "CCMBEOFIILB", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

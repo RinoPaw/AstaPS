@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message CookRecipeData {
-  uint32 proficiency = 2;
-  uint32 recipe_id = 3;
+  uint32 proficiency = 7;
+  uint32 recipe_id = 13;
 }

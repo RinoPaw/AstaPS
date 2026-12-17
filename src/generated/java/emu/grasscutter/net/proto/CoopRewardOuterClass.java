@@ -31,18 +31,18 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 id = 3;</code>
+     * <code>uint32 id = 11;</code>
      * @return The id.
      */
     int getId();
 
     /**
-     * <code>.CoopReward.State state = 5;</code>
+     * <code>.CoopReward.State state = 12;</code>
      * @return The enum numeric value on the wire for state.
      */
     int getStateValue();
     /**
-     * <code>.CoopReward.State state = 5;</code>
+     * <code>.CoopReward.State state = 12;</code>
      * @return The state.
      */
     emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.State getState();
@@ -216,10 +216,10 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
       // @@protoc_insertion_point(enum_scope:CoopReward.State)
     }
 
-    public static final int ID_FIELD_NUMBER = 3;
+    public static final int ID_FIELD_NUMBER = 11;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 3;</code>
+     * <code>uint32 id = 11;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -227,17 +227,17 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
       return id_;
     }
 
-    public static final int STATE_FIELD_NUMBER = 5;
+    public static final int STATE_FIELD_NUMBER = 12;
     private int state_ = 0;
     /**
-     * <code>.CoopReward.State state = 5;</code>
+     * <code>.CoopReward.State state = 12;</code>
      * @return The enum numeric value on the wire for state.
      */
     @java.lang.Override public int getStateValue() {
       return state_;
     }
     /**
-     * <code>.CoopReward.State state = 5;</code>
+     * <code>.CoopReward.State state = 12;</code>
      * @return The state.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.State getState() {
@@ -260,10 +260,10 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (id_ != 0) {
-        output.writeUInt32(3, id_);
+        output.writeUInt32(11, id_);
       }
       if (state_ != emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.State.State_UNLOCK.getNumber()) {
-        output.writeEnum(5, state_);
+        output.writeEnum(12, state_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -271,11 +271,11 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, id_);
+          .computeUInt32Size(11, id_);
       }
       if (state_ != emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.State.State_UNLOCK.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(5, state_);
+          .computeEnumSize(12, state_);
       }
       return size;
     }
@@ -535,16 +535,16 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 88: {
                 id_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 40: {
+              } // case 88
+              case 96: {
                 state_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -564,7 +564,7 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
 
       private int id_ ;
       /**
-       * <code>uint32 id = 3;</code>
+       * <code>uint32 id = 11;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -572,7 +572,7 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
         return id_;
       }
       /**
-       * <code>uint32 id = 3;</code>
+       * <code>uint32 id = 11;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -584,7 +584,7 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 id = 3;</code>
+       * <code>uint32 id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -596,14 +596,14 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
 
       private int state_ = 0;
       /**
-       * <code>.CoopReward.State state = 5;</code>
+       * <code>.CoopReward.State state = 12;</code>
        * @return The enum numeric value on the wire for state.
        */
       @java.lang.Override public int getStateValue() {
         return state_;
       }
       /**
-       * <code>.CoopReward.State state = 5;</code>
+       * <code>.CoopReward.State state = 12;</code>
        * @param value The enum numeric value on the wire for state to set.
        * @return This builder for chaining.
        */
@@ -614,7 +614,7 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.CoopReward.State state = 5;</code>
+       * <code>.CoopReward.State state = 12;</code>
        * @return The state.
        */
       @java.lang.Override
@@ -623,7 +623,7 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
         return result == null ? emu.grasscutter.net.proto.CoopRewardOuterClass.CoopReward.State.UNRECOGNIZED : result;
       }
       /**
-       * <code>.CoopReward.State state = 5;</code>
+       * <code>.CoopReward.State state = 12;</code>
        * @param value The state to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -636,7 +636,7 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.CoopReward.State state = 5;</code>
+       * <code>.CoopReward.State state = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearState() {
@@ -711,8 +711,8 @@ public final class CoopRewardOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020CoopReward.proto\"v\n\nCoopReward\022\n\n\002id\030\003" +
-      " \001(\r\022 \n\005state\030\005 \001(\0162\021.CoopReward.State\":" +
+      "\n\020CoopReward.proto\"v\n\nCoopReward\022\n\n\002id\030\013" +
+      " \001(\r\022 \n\005state\030\014 \001(\0162\021.CoopReward.State\":" +
       "\n\005State\022\020\n\014State_UNLOCK\020\000\022\016\n\nState_LOCK\020" +
       "\001\022\017\n\013State_TAKEN\020\002B\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"

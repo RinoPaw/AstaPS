@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Quest.proto";
 
+// CmdId: 22427
 message QuestListUpdateNotify {
-  repeated Quest quest_list = 3;
+  repeated Quest quest_list = 9;
 }

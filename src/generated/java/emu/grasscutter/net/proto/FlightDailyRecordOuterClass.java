@@ -31,6 +31,24 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_touched = 1;</code>
+     * @return The isTouched.
+     */
+    boolean getIsTouched();
+
+    /**
+     * <code>uint32 best_score = 2;</code>
+     * @return The bestScore.
+     */
+    int getBestScore();
+
+    /**
+     * <code>uint32 start_time = 3;</code>
+     * @return The startTime.
+     */
+    int getStartTime();
+
+    /**
      * <code>repeated uint32 watcher_id_list = 4;</code>
      * @return A list containing the watcherIdList.
      */
@@ -48,28 +66,10 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
     int getWatcherIdList(int index);
 
     /**
-     * <code>uint32 best_score = 2;</code>
-     * @return The bestScore.
-     */
-    int getBestScore();
-
-    /**
-     * <code>uint32 start_time = 3;</code>
-     * @return The startTime.
-     */
-    int getStartTime();
-
-    /**
      * <code>uint32 group_id = 5;</code>
      * @return The groupId.
      */
     int getGroupId();
-
-    /**
-     * <code>bool is_touched = 1;</code>
-     * @return The isTouched.
-     */
-    boolean getIsTouched();
   }
   /**
    * Protobuf type {@code FlightDailyRecord}
@@ -114,6 +114,39 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.class, emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.Builder.class);
     }
 
+    public static final int IS_TOUCHED_FIELD_NUMBER = 1;
+    private boolean isTouched_ = false;
+    /**
+     * <code>bool is_touched = 1;</code>
+     * @return The isTouched.
+     */
+    @java.lang.Override
+    public boolean getIsTouched() {
+      return isTouched_;
+    }
+
+    public static final int BEST_SCORE_FIELD_NUMBER = 2;
+    private int bestScore_ = 0;
+    /**
+     * <code>uint32 best_score = 2;</code>
+     * @return The bestScore.
+     */
+    @java.lang.Override
+    public int getBestScore() {
+      return bestScore_;
+    }
+
+    public static final int START_TIME_FIELD_NUMBER = 3;
+    private int startTime_ = 0;
+    /**
+     * <code>uint32 start_time = 3;</code>
+     * @return The startTime.
+     */
+    @java.lang.Override
+    public int getStartTime() {
+      return startTime_;
+    }
+
     public static final int WATCHER_ID_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList watcherIdList_ =
@@ -144,28 +177,6 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
     }
     private int watcherIdListMemoizedSerializedSize = -1;
 
-    public static final int BEST_SCORE_FIELD_NUMBER = 2;
-    private int bestScore_ = 0;
-    /**
-     * <code>uint32 best_score = 2;</code>
-     * @return The bestScore.
-     */
-    @java.lang.Override
-    public int getBestScore() {
-      return bestScore_;
-    }
-
-    public static final int START_TIME_FIELD_NUMBER = 3;
-    private int startTime_ = 0;
-    /**
-     * <code>uint32 start_time = 3;</code>
-     * @return The startTime.
-     */
-    @java.lang.Override
-    public int getStartTime() {
-      return startTime_;
-    }
-
     public static final int GROUP_ID_FIELD_NUMBER = 5;
     private int groupId_ = 0;
     /**
@@ -175,17 +186,6 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public int getGroupId() {
       return groupId_;
-    }
-
-    public static final int IS_TOUCHED_FIELD_NUMBER = 1;
-    private boolean isTouched_ = false;
-    /**
-     * <code>bool is_touched = 1;</code>
-     * @return The isTouched.
-     */
-    @java.lang.Override
-    public boolean getIsTouched() {
-      return isTouched_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -280,16 +280,16 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord other = (emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord) obj;
 
-      if (!getWatcherIdListList()
-          .equals(other.getWatcherIdListList())) return false;
+      if (getIsTouched()
+          != other.getIsTouched()) return false;
       if (getBestScore()
           != other.getBestScore()) return false;
       if (getStartTime()
           != other.getStartTime()) return false;
+      if (!getWatcherIdListList()
+          .equals(other.getWatcherIdListList())) return false;
       if (getGroupId()
           != other.getGroupId()) return false;
-      if (getIsTouched()
-          != other.getIsTouched()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -301,19 +301,19 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getWatcherIdListCount() > 0) {
-        hash = (37 * hash) + WATCHER_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getWatcherIdListList().hashCode();
-      }
+      hash = (37 * hash) + IS_TOUCHED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsTouched());
       hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getBestScore();
       hash = (37 * hash) + START_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getStartTime();
+      if (getWatcherIdListCount() > 0) {
+        hash = (37 * hash) + WATCHER_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getWatcherIdListList().hashCode();
+      }
       hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGroupId();
-      hash = (37 * hash) + IS_TOUCHED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsTouched());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -445,11 +445,11 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        watcherIdList_ = emptyIntList();
+        isTouched_ = false;
         bestScore_ = 0;
         startTime_ = 0;
+        watcherIdList_ = emptyIntList();
         groupId_ = 0;
-        isTouched_ = false;
         return this;
       }
 
@@ -484,8 +484,7 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          watcherIdList_.makeImmutable();
-          result.watcherIdList_ = watcherIdList_;
+          result.isTouched_ = isTouched_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.bestScore_ = bestScore_;
@@ -494,10 +493,11 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
           result.startTime_ = startTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.groupId_ = groupId_;
+          watcherIdList_.makeImmutable();
+          result.watcherIdList_ = watcherIdList_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isTouched_ = isTouched_;
+          result.groupId_ = groupId_;
         }
       }
 
@@ -513,16 +513,8 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord other) {
         if (other == emu.grasscutter.net.proto.FlightDailyRecordOuterClass.FlightDailyRecord.getDefaultInstance()) return this;
-        if (!other.watcherIdList_.isEmpty()) {
-          if (watcherIdList_.isEmpty()) {
-            watcherIdList_ = other.watcherIdList_;
-            watcherIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureWatcherIdListIsMutable();
-            watcherIdList_.addAll(other.watcherIdList_);
-          }
-          onChanged();
+        if (other.getIsTouched() != false) {
+          setIsTouched(other.getIsTouched());
         }
         if (other.getBestScore() != 0) {
           setBestScore(other.getBestScore());
@@ -530,11 +522,19 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
         if (other.getStartTime() != 0) {
           setStartTime(other.getStartTime());
         }
+        if (!other.watcherIdList_.isEmpty()) {
+          if (watcherIdList_.isEmpty()) {
+            watcherIdList_ = other.watcherIdList_;
+            watcherIdList_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureWatcherIdListIsMutable();
+            watcherIdList_.addAll(other.watcherIdList_);
+          }
+          onChanged();
+        }
         if (other.getGroupId() != 0) {
           setGroupId(other.getGroupId());
-        }
-        if (other.getIsTouched() != false) {
-          setIsTouched(other.getIsTouched());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -562,7 +562,7 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
                 break;
               case 8: {
                 isTouched_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -593,7 +593,7 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
               } // case 34
               case 40: {
                 groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -613,86 +613,34 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList watcherIdList_ = emptyIntList();
-      private void ensureWatcherIdListIsMutable() {
-        if (!watcherIdList_.isModifiable()) {
-          watcherIdList_ = makeMutableCopy(watcherIdList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private boolean isTouched_ ;
       /**
-       * <code>repeated uint32 watcher_id_list = 4;</code>
-       * @return A list containing the watcherIdList.
+       * <code>bool is_touched = 1;</code>
+       * @return The isTouched.
        */
-      public java.util.List<java.lang.Integer>
-          getWatcherIdListList() {
-        watcherIdList_.makeImmutable();
-        return watcherIdList_;
+      @java.lang.Override
+      public boolean getIsTouched() {
+        return isTouched_;
       }
       /**
-       * <code>repeated uint32 watcher_id_list = 4;</code>
-       * @return The count of watcherIdList.
-       */
-      public int getWatcherIdListCount() {
-        return watcherIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 watcher_id_list = 4;</code>
-       * @param index The index of the element to return.
-       * @return The watcherIdList at the given index.
-       */
-      public int getWatcherIdList(int index) {
-        return watcherIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 watcher_id_list = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The watcherIdList to set.
+       * <code>bool is_touched = 1;</code>
+       * @param value The isTouched to set.
        * @return This builder for chaining.
        */
-      public Builder setWatcherIdList(
-          int index, int value) {
+      public Builder setIsTouched(boolean value) {
 
-        ensureWatcherIdListIsMutable();
-        watcherIdList_.setInt(index, value);
+        isTouched_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 watcher_id_list = 4;</code>
-       * @param value The watcherIdList to add.
+       * <code>bool is_touched = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addWatcherIdList(int value) {
-
-        ensureWatcherIdListIsMutable();
-        watcherIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 watcher_id_list = 4;</code>
-       * @param values The watcherIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllWatcherIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureWatcherIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, watcherIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 watcher_id_list = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWatcherIdList() {
-        watcherIdList_ = emptyIntList();
+      public Builder clearIsTouched() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        isTouched_ = false;
         onChanged();
         return this;
       }
@@ -761,6 +709,90 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
+      private com.google.protobuf.Internal.IntList watcherIdList_ = emptyIntList();
+      private void ensureWatcherIdListIsMutable() {
+        if (!watcherIdList_.isModifiable()) {
+          watcherIdList_ = makeMutableCopy(watcherIdList_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated uint32 watcher_id_list = 4;</code>
+       * @return A list containing the watcherIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getWatcherIdListList() {
+        watcherIdList_.makeImmutable();
+        return watcherIdList_;
+      }
+      /**
+       * <code>repeated uint32 watcher_id_list = 4;</code>
+       * @return The count of watcherIdList.
+       */
+      public int getWatcherIdListCount() {
+        return watcherIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 watcher_id_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The watcherIdList at the given index.
+       */
+      public int getWatcherIdList(int index) {
+        return watcherIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 watcher_id_list = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The watcherIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWatcherIdList(
+          int index, int value) {
+
+        ensureWatcherIdListIsMutable();
+        watcherIdList_.setInt(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 watcher_id_list = 4;</code>
+       * @param value The watcherIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addWatcherIdList(int value) {
+
+        ensureWatcherIdListIsMutable();
+        watcherIdList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 watcher_id_list = 4;</code>
+       * @param values The watcherIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllWatcherIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureWatcherIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, watcherIdList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 watcher_id_list = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWatcherIdList() {
+        watcherIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+
       private int groupId_ ;
       /**
        * <code>uint32 group_id = 5;</code>
@@ -778,7 +810,7 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
       public Builder setGroupId(int value) {
 
         groupId_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -787,40 +819,8 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        groupId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isTouched_ ;
-      /**
-       * <code>bool is_touched = 1;</code>
-       * @return The isTouched.
-       */
-      @java.lang.Override
-      public boolean getIsTouched() {
-        return isTouched_;
-      }
-      /**
-       * <code>bool is_touched = 1;</code>
-       * @param value The isTouched to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsTouched(boolean value) {
-
-        isTouched_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_touched = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsTouched() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        isTouched_ = false;
+        groupId_ = 0;
         onChanged();
         return this;
       }
@@ -891,9 +891,9 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027FlightDailyRecord.proto\"z\n\021FlightDaily" +
-      "Record\022\027\n\017watcher_id_list\030\004 \003(\r\022\022\n\nbest_" +
-      "score\030\002 \001(\r\022\022\n\nstart_time\030\003 \001(\r\022\020\n\010group" +
-      "_id\030\005 \001(\r\022\022\n\nis_touched\030\001 \001(\010B\033\n\031emu.gra" +
+      "Record\022\022\n\nis_touched\030\001 \001(\010\022\022\n\nbest_score" +
+      "\030\002 \001(\r\022\022\n\nstart_time\030\003 \001(\r\022\027\n\017watcher_id" +
+      "_list\030\004 \003(\r\022\020\n\010group_id\030\005 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -905,7 +905,7 @@ public final class FlightDailyRecordOuterClass extends com.google.protobuf.Gener
     internal_static_FlightDailyRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FlightDailyRecord_descriptor,
-        new java.lang.String[] { "WatcherIdList", "BestScore", "StartTime", "GroupId", "IsTouched", });
+        new java.lang.String[] { "IsTouched", "BestScore", "StartTime", "WatcherIdList", "GroupId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

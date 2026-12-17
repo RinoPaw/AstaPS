@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondSkillCooldownEntry.proto";
+import "HEAJLNAIDDG.proto";
+import "_CurrentPhase.proto";
+import "_TacticReturnToBornPosInfo.proto";
+
+message IKJMLLONJJG {
+  _CurrentPhase LGJJOCHDJDD = 1;
+  uint32 KJFNAPNOIBN = 2;
+  _TacticReturnToBornPosInfo MDCFHAFPKIH = 3;
+  repeated BeyondSkillCooldownEntry BEOFJELBONI = 4;
+  repeated BeyondSkillCooldownEntry OKBDCCDPPBF = 5;
+  HEAJLNAIDDG NILHNLKHKKL = 6;
+}

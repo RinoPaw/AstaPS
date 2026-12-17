@@ -1,0 +1,100 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AJAHKAFGCBE.proto";
+import "BeyondAssetGuid.proto";
+import "BeyondLocalAsyncMsgTemplateData.proto";
+import "BeyondLocalClientScriptData.proto";
+import "BeyondLocalCountdownData.proto";
+import "BeyondLocalCustomMapData.proto";
+import "BeyondLocalEditObjectData.proto";
+import "BeyondLocalInstructionGraphPayload.proto";
+import "BeyondLocalPCGGeneratorConfigData.proto";
+import "BeyondLocalPointConfigData.proto";
+import "BeyondLocalPrefabData.proto";
+import "BeyondLocalSuiteData.proto";
+import "BeyondLocalTagData.proto";
+import "DKLCLOPCHPN.proto";
+import "HAIGGGDJGEL.proto";
+import "JMNHNGJBKON.proto";
+import "LFPKPMGHNMG.proto";
+import "PMGNJGEPEPB.proto";
+import "_AssistantEditorFolder.proto";
+import "_ConfigPrefabInstance.proto";
+import "_EditCamera.proto";
+import "_LevelConfig.proto";
+import "_NodeConfig.proto";
+import "_SignalEditData.proto";
+import "_StructObject.proto";
+import "_UiNode.proto";
+
+message BeyondArchiveAsset {
+  message AsyncMsgTemplate {
+    BeyondLocalAsyncMsgTemplateData data = 1;
+  }
+  message ClientScript {
+    BeyondLocalClientScriptData data = 1;
+  }
+  message ConfigPrefab {
+    LFPKPMGHNMG data = 1;
+  }
+  message CountDown {
+    BeyondLocalCountdownData data = 1;
+  }
+  message CustomMap {
+    BeyondLocalCustomMapData data = 1;
+  }
+  message DummyPoint {
+    BeyondLocalPointConfigData data = 1;
+  }
+  message EditObj {
+    BeyondLocalEditObjectData data = 1;
+    PMGNJGEPEPB IKJADLMKOFC = 2;
+    DKLCLOPCHPN IEEEMLCNKFF = 3;
+  }
+  message InstructionGraph {
+    BeyondLocalInstructionGraphPayload data = 1;
+    HAIGGGDJGEL PCBKEDLONBA = 2;
+  }
+  message PcgInstance {
+    BeyondLocalPCGGeneratorConfigData data = 1;
+  }
+  message Prefab {
+    BeyondLocalPrefabData data = 1;
+    AJAHKAFGCBE IKJADLMKOFC = 2;
+    JMNHNGJBKON IEEEMLCNKFF = 3;
+  }
+  message Suite {
+    BeyondLocalSuiteData data = 1;
+  }
+  message Tag {
+    BeyondLocalTagData data = 1;
+  }
+  message Tilemap {
+  }
+  BeyondAssetGuid guid = 1;
+  oneof detail {
+    BeyondArchiveAsset.Prefab prefab = 11;
+    BeyondArchiveAsset.EditObj edit_obj = 12;
+    BeyondArchiveAsset.Tilemap tilemap = 13;
+    BeyondArchiveAsset.ConfigPrefab config_prefab = 14;
+    BeyondArchiveAsset.DummyPoint dummy_point = 15;
+    _ConfigPrefabInstance config_prefab_instance = 16;
+    _UiNode ui_node = 17;
+    BeyondArchiveAsset.CountDown count_down = 18;
+    _EditCamera edit_camera = 19;
+    BeyondArchiveAsset.InstructionGraph instruction_graph = 20;
+    _NodeConfig node_config = 21;
+    _AssistantEditorFolder assistant_editor_folder = 22;
+    _LevelConfig level_config = 23;
+    _SignalEditData signal_edit_data = 24;
+    _StructObject struct_object = 25;
+    BeyondArchiveAsset.Suite suite = 26;
+    BeyondArchiveAsset.Tag tag = 27;
+    BeyondArchiveAsset.PcgInstance pcg_instance = 28;
+    BeyondArchiveAsset.CustomMap custom_map = 29;
+    BeyondArchiveAsset.ClientScript client_script = 30;
+    BeyondArchiveAsset.AsyncMsgTemplate async_msg_template = 31;
+  }
+}

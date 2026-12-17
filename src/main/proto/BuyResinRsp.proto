@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 3860
 message BuyResinRsp {
-  int32 retcode = 6;
-  uint32 cur_value = 12;
+  uint32 cur_value = 4;
+  int32 retcode = 14;
 }

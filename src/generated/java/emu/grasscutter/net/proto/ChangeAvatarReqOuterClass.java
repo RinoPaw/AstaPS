@@ -31,45 +31,49 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector move_pos = 5;</code>
+     * <code>.Vector move_pos = 1;</code>
      * @return Whether the movePos field is set.
      */
     boolean hasMovePos();
     /**
-     * <code>.Vector move_pos = 5;</code>
+     * <code>.Vector move_pos = 1;</code>
      * @return The movePos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getMovePos();
     /**
-     * <code>.Vector move_pos = 5;</code>
+     * <code>.Vector move_pos = 1;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getMovePosOrBuilder();
 
     /**
-     * <code>uint32 skill_id = 6;</code>
+     * <code>bool JHBEOINEBCO = 6;</code>
+     * @return The jHBEOINEBCO.
+     */
+    boolean getJHBEOINEBCO();
+
+    /**
+     * <code>uint32 skill_id = 7;</code>
      * @return The skillId.
      */
     int getSkillId();
 
     /**
-     * <code>bool is_move = 20000;</code>
-     * @return The isMove.
+     * <code>bool GJOGKNPICLP = 11;</code>
+     * @return The gJOGKNPICLP.
      */
-    boolean getIsMove();
+    boolean getGJOGKNPICLP();
 
     /**
-     * <code>bool FGGPBEPIJOG = 20001;</code>
-     * @return The fGGPBEPIJOG.
-     */
-    boolean getFGGPBEPIJOG();
-
-    /**
-     * <code>uint64 guid = 7;</code>
+     * <code>uint64 guid = 12;</code>
      * @return The guid.
      */
     long getGuid();
   }
   /**
+   * <pre>
+   * CmdId: 22822
+   * </pre>
+   *
    * Protobuf type {@code ChangeAvatarReq}
    */
   public static final class ChangeAvatarReq extends
@@ -112,10 +116,10 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
     }
 
     private int bitField0_;
-    public static final int MOVE_POS_FIELD_NUMBER = 5;
+    public static final int MOVE_POS_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector movePos_;
     /**
-     * <code>.Vector move_pos = 5;</code>
+     * <code>.Vector move_pos = 1;</code>
      * @return Whether the movePos field is set.
      */
     @java.lang.Override
@@ -123,7 +127,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector move_pos = 5;</code>
+     * <code>.Vector move_pos = 1;</code>
      * @return The movePos.
      */
     @java.lang.Override
@@ -131,17 +135,28 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
       return movePos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : movePos_;
     }
     /**
-     * <code>.Vector move_pos = 5;</code>
+     * <code>.Vector move_pos = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getMovePosOrBuilder() {
       return movePos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : movePos_;
     }
 
-    public static final int SKILL_ID_FIELD_NUMBER = 6;
+    public static final int JHBEOINEBCO_FIELD_NUMBER = 6;
+    private boolean jHBEOINEBCO_ = false;
+    /**
+     * <code>bool JHBEOINEBCO = 6;</code>
+     * @return The jHBEOINEBCO.
+     */
+    @java.lang.Override
+    public boolean getJHBEOINEBCO() {
+      return jHBEOINEBCO_;
+    }
+
+    public static final int SKILL_ID_FIELD_NUMBER = 7;
     private int skillId_ = 0;
     /**
-     * <code>uint32 skill_id = 6;</code>
+     * <code>uint32 skill_id = 7;</code>
      * @return The skillId.
      */
     @java.lang.Override
@@ -149,32 +164,21 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
       return skillId_;
     }
 
-    public static final int IS_MOVE_FIELD_NUMBER = 20000;
-    private boolean isMove_ = false;
+    public static final int GJOGKNPICLP_FIELD_NUMBER = 11;
+    private boolean gJOGKNPICLP_ = false;
     /**
-     * <code>bool is_move = 20000;</code>
-     * @return The isMove.
+     * <code>bool GJOGKNPICLP = 11;</code>
+     * @return The gJOGKNPICLP.
      */
     @java.lang.Override
-    public boolean getIsMove() {
-      return isMove_;
+    public boolean getGJOGKNPICLP() {
+      return gJOGKNPICLP_;
     }
 
-    public static final int FGGPBEPIJOG_FIELD_NUMBER = 20001;
-    private boolean fGGPBEPIJOG_ = false;
-    /**
-     * <code>bool FGGPBEPIJOG = 20001;</code>
-     * @return The fGGPBEPIJOG.
-     */
-    @java.lang.Override
-    public boolean getFGGPBEPIJOG() {
-      return fGGPBEPIJOG_;
-    }
-
-    public static final int GUID_FIELD_NUMBER = 7;
+    public static final int GUID_FIELD_NUMBER = 12;
     private long guid_ = 0L;
     /**
-     * <code>uint64 guid = 7;</code>
+     * <code>uint64 guid = 12;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -197,19 +201,19 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getMovePos());
+        output.writeMessage(1, getMovePos());
+      }
+      if (jHBEOINEBCO_ != false) {
+        output.writeBool(6, jHBEOINEBCO_);
       }
       if (skillId_ != 0) {
-        output.writeUInt32(6, skillId_);
+        output.writeUInt32(7, skillId_);
+      }
+      if (gJOGKNPICLP_ != false) {
+        output.writeBool(11, gJOGKNPICLP_);
       }
       if (guid_ != 0L) {
-        output.writeUInt64(7, guid_);
-      }
-      if (isMove_ != false) {
-        output.writeBool(20000, isMove_);
-      }
-      if (fGGPBEPIJOG_ != false) {
-        output.writeBool(20001, fGGPBEPIJOG_);
+        output.writeUInt64(12, guid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -217,23 +221,23 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getMovePos());
+          .computeMessageSize(1, getMovePos());
+      }
+      if (jHBEOINEBCO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(6, jHBEOINEBCO_);
       }
       if (skillId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, skillId_);
+          .computeUInt32Size(7, skillId_);
+      }
+      if (gJOGKNPICLP_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, gJOGKNPICLP_);
       }
       if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(7, guid_);
-      }
-      if (isMove_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, isMove_);
-      }
-      if (fGGPBEPIJOG_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, fGGPBEPIJOG_);
+          .computeUInt64Size(12, guid_);
       }
       return size;
     }
@@ -264,12 +268,12 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         if (!getMovePos()
             .equals(other.getMovePos())) return false;
       }
+      if (getJHBEOINEBCO()
+          != other.getJHBEOINEBCO()) return false;
       if (getSkillId()
           != other.getSkillId()) return false;
-      if (getIsMove()
-          != other.getIsMove()) return false;
-      if (getFGGPBEPIJOG()
-          != other.getFGGPBEPIJOG()) return false;
+      if (getGJOGKNPICLP()
+          != other.getGJOGKNPICLP()) return false;
       if (getGuid()
           != other.getGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -287,14 +291,14 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         hash = (37 * hash) + MOVE_POS_FIELD_NUMBER;
         hash = (53 * hash) + getMovePos().hashCode();
       }
+      hash = (37 * hash) + JHBEOINEBCO_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getJHBEOINEBCO());
       hash = (37 * hash) + SKILL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSkillId();
-      hash = (37 * hash) + IS_MOVE_FIELD_NUMBER;
+      hash = (37 * hash) + GJOGKNPICLP_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsMove());
-      hash = (37 * hash) + FGGPBEPIJOG_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getFGGPBEPIJOG());
+          getGJOGKNPICLP());
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getGuid());
@@ -396,6 +400,10 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22822
+     * </pre>
+     *
      * Protobuf type {@code ChangeAvatarReq}
      */
     public static final class Builder extends
@@ -440,9 +448,9 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
           movePosBuilder_.dispose();
           movePosBuilder_ = null;
         }
+        jHBEOINEBCO_ = false;
         skillId_ = 0;
-        isMove_ = false;
-        fGGPBEPIJOG_ = false;
+        gJOGKNPICLP_ = false;
         guid_ = 0L;
         return this;
       }
@@ -485,13 +493,13 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.skillId_ = skillId_;
+          result.jHBEOINEBCO_ = jHBEOINEBCO_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isMove_ = isMove_;
+          result.skillId_ = skillId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.fGGPBEPIJOG_ = fGGPBEPIJOG_;
+          result.gJOGKNPICLP_ = gJOGKNPICLP_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.guid_ = guid_;
@@ -514,14 +522,14 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         if (other.hasMovePos()) {
           mergeMovePos(other.getMovePos());
         }
+        if (other.getJHBEOINEBCO() != false) {
+          setJHBEOINEBCO(other.getJHBEOINEBCO());
+        }
         if (other.getSkillId() != 0) {
           setSkillId(other.getSkillId());
         }
-        if (other.getIsMove() != false) {
-          setIsMove(other.getIsMove());
-        }
-        if (other.getFGGPBEPIJOG() != false) {
-          setFGGPBEPIJOG(other.getFGGPBEPIJOG());
+        if (other.getGJOGKNPICLP() != false) {
+          setGJOGKNPICLP(other.getGJOGKNPICLP());
         }
         if (other.getGuid() != 0L) {
           setGuid(other.getGuid());
@@ -550,33 +558,33 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 10: {
                 input.readMessage(
                     internalGetMovePosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 42
+              } // case 10
               case 48: {
-                skillId_ = input.readUInt32();
+                jHBEOINEBCO_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 48
               case 56: {
+                skillId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
+              case 88: {
+                gJOGKNPICLP_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 88
+              case 96: {
                 guid_ = input.readUInt64();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 56
-              case 160000: {
-                isMove_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
-              case 160008: {
-                fGGPBEPIJOG_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160008
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -598,14 +606,14 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> movePosBuilder_;
       /**
-       * <code>.Vector move_pos = 5;</code>
+       * <code>.Vector move_pos = 1;</code>
        * @return Whether the movePos field is set.
        */
       public boolean hasMovePos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector move_pos = 5;</code>
+       * <code>.Vector move_pos = 1;</code>
        * @return The movePos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getMovePos() {
@@ -616,7 +624,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.Vector move_pos = 5;</code>
+       * <code>.Vector move_pos = 1;</code>
        */
       public Builder setMovePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (movePosBuilder_ == null) {
@@ -630,7 +638,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.Vector move_pos = 5;</code>
+       * <code>.Vector move_pos = 1;</code>
        */
       public Builder setMovePos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -644,7 +652,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.Vector move_pos = 5;</code>
+       * <code>.Vector move_pos = 1;</code>
        */
       public Builder mergeMovePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (movePosBuilder_ == null) {
@@ -665,7 +673,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.Vector move_pos = 5;</code>
+       * <code>.Vector move_pos = 1;</code>
        */
       public Builder clearMovePos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -678,7 +686,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.Vector move_pos = 5;</code>
+       * <code>.Vector move_pos = 1;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getMovePosBuilder() {
         bitField0_ |= 0x00000001;
@@ -686,7 +694,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         return internalGetMovePosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector move_pos = 5;</code>
+       * <code>.Vector move_pos = 1;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getMovePosOrBuilder() {
         if (movePosBuilder_ != null) {
@@ -697,7 +705,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.Vector move_pos = 5;</code>
+       * <code>.Vector move_pos = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -713,9 +721,41 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         return movePosBuilder_;
       }
 
+      private boolean jHBEOINEBCO_ ;
+      /**
+       * <code>bool JHBEOINEBCO = 6;</code>
+       * @return The jHBEOINEBCO.
+       */
+      @java.lang.Override
+      public boolean getJHBEOINEBCO() {
+        return jHBEOINEBCO_;
+      }
+      /**
+       * <code>bool JHBEOINEBCO = 6;</code>
+       * @param value The jHBEOINEBCO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJHBEOINEBCO(boolean value) {
+
+        jHBEOINEBCO_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool JHBEOINEBCO = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJHBEOINEBCO() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        jHBEOINEBCO_ = false;
+        onChanged();
+        return this;
+      }
+
       private int skillId_ ;
       /**
-       * <code>uint32 skill_id = 6;</code>
+       * <code>uint32 skill_id = 7;</code>
        * @return The skillId.
        */
       @java.lang.Override
@@ -723,95 +763,63 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         return skillId_;
       }
       /**
-       * <code>uint32 skill_id = 6;</code>
+       * <code>uint32 skill_id = 7;</code>
        * @param value The skillId to set.
        * @return This builder for chaining.
        */
       public Builder setSkillId(int value) {
 
         skillId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 skill_id = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSkillId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        skillId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isMove_ ;
-      /**
-       * <code>bool is_move = 20000;</code>
-       * @return The isMove.
-       */
-      @java.lang.Override
-      public boolean getIsMove() {
-        return isMove_;
-      }
-      /**
-       * <code>bool is_move = 20000;</code>
-       * @param value The isMove to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsMove(boolean value) {
-
-        isMove_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_move = 20000;</code>
+       * <code>uint32 skill_id = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsMove() {
+      public Builder clearSkillId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        isMove_ = false;
+        skillId_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean fGGPBEPIJOG_ ;
+      private boolean gJOGKNPICLP_ ;
       /**
-       * <code>bool FGGPBEPIJOG = 20001;</code>
-       * @return The fGGPBEPIJOG.
+       * <code>bool GJOGKNPICLP = 11;</code>
+       * @return The gJOGKNPICLP.
        */
       @java.lang.Override
-      public boolean getFGGPBEPIJOG() {
-        return fGGPBEPIJOG_;
+      public boolean getGJOGKNPICLP() {
+        return gJOGKNPICLP_;
       }
       /**
-       * <code>bool FGGPBEPIJOG = 20001;</code>
-       * @param value The fGGPBEPIJOG to set.
+       * <code>bool GJOGKNPICLP = 11;</code>
+       * @param value The gJOGKNPICLP to set.
        * @return This builder for chaining.
        */
-      public Builder setFGGPBEPIJOG(boolean value) {
+      public Builder setGJOGKNPICLP(boolean value) {
 
-        fGGPBEPIJOG_ = value;
+        gJOGKNPICLP_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool FGGPBEPIJOG = 20001;</code>
+       * <code>bool GJOGKNPICLP = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFGGPBEPIJOG() {
+      public Builder clearGJOGKNPICLP() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        fGGPBEPIJOG_ = false;
+        gJOGKNPICLP_ = false;
         onChanged();
         return this;
       }
 
       private long guid_ ;
       /**
-       * <code>uint64 guid = 7;</code>
+       * <code>uint64 guid = 12;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -819,7 +827,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         return guid_;
       }
       /**
-       * <code>uint64 guid = 7;</code>
+       * <code>uint64 guid = 12;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -831,7 +839,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>uint64 guid = 7;</code>
+       * <code>uint64 guid = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -907,9 +915,9 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025ChangeAvatarReq.proto\032\014Vector.proto\"v\n" +
-      "\017ChangeAvatarReq\022\031\n\010move_pos\030\005 \001(\0132\007.Vec" +
-      "tor\022\020\n\010skill_id\030\006 \001(\r\022\021\n\007is_move\030\240\234\001 \001(\010" +
-      "\022\025\n\013FGGPBEPIJOG\030\241\234\001 \001(\010\022\014\n\004guid\030\007 \001(\004B\033\n" +
+      "\017ChangeAvatarReq\022\031\n\010move_pos\030\001 \001(\0132\007.Vec" +
+      "tor\022\023\n\013JHBEOINEBCO\030\006 \001(\010\022\020\n\010skill_id\030\007 \001" +
+      "(\r\022\023\n\013GJOGKNPICLP\030\013 \001(\010\022\014\n\004guid\030\014 \001(\004B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -922,7 +930,7 @@ public final class ChangeAvatarReqOuterClass extends com.google.protobuf.Generat
     internal_static_ChangeAvatarReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChangeAvatarReq_descriptor,
-        new java.lang.String[] { "MovePos", "SkillId", "IsMove", "FGGPBEPIJOG", "Guid", });
+        new java.lang.String[] { "MovePos", "JHBEOINEBCO", "SkillId", "GJOGKNPICLP", "Guid", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

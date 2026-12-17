@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 24765
 message SetPlayerSignatureRsp {
-  string signature = 12;
-  int32 retcode = 11;
+  string signature = 5;
+  int32 retcode = 6;
 }

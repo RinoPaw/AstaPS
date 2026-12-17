@@ -31,34 +31,34 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 15;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>uint32 max_hp = 12;</code>
-     * @return The maxHp.
-     */
-    int getMaxHp();
-
-    /**
-     * <code>uint32 kill_num = 9;</code>
-     * @return The killNum.
-     */
-    int getKillNum();
-
-    /**
-     * <code>bool is_new_record = 6;</code>
+     * <code>bool is_new_record = 3;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 hp = 11;</code>
+     * <code>uint32 score = 5;</code>
+     * @return The score.
+     */
+    int getScore();
+
+    /**
+     * <code>uint32 hp = 10;</code>
      * @return The hp.
      */
     int getHp();
+
+    /**
+     * <code>uint32 max_hp = 11;</code>
+     * @return The maxHp.
+     */
+    int getMaxHp();
+
+    /**
+     * <code>uint32 kill_num = 12;</code>
+     * @return The killNum.
+     */
+    int getKillNum();
   }
   /**
    * Protobuf type {@code _TpsDefenseSettleInfo}
@@ -102,43 +102,10 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.TpsDefenseSettleInfo._TpsDefenseSettleInfo.class, emu.grasscutter.net.proto.TpsDefenseSettleInfo._TpsDefenseSettleInfo.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 15;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 15;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int MAX_HP_FIELD_NUMBER = 12;
-    private int maxHp_ = 0;
-    /**
-     * <code>uint32 max_hp = 12;</code>
-     * @return The maxHp.
-     */
-    @java.lang.Override
-    public int getMaxHp() {
-      return maxHp_;
-    }
-
-    public static final int KILL_NUM_FIELD_NUMBER = 9;
-    private int killNum_ = 0;
-    /**
-     * <code>uint32 kill_num = 9;</code>
-     * @return The killNum.
-     */
-    @java.lang.Override
-    public int getKillNum() {
-      return killNum_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 6;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 6;</code>
+     * <code>bool is_new_record = 3;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -146,15 +113,48 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
       return isNewRecord_;
     }
 
-    public static final int HP_FIELD_NUMBER = 11;
+    public static final int SCORE_FIELD_NUMBER = 5;
+    private int score_ = 0;
+    /**
+     * <code>uint32 score = 5;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public int getScore() {
+      return score_;
+    }
+
+    public static final int HP_FIELD_NUMBER = 10;
     private int hp_ = 0;
     /**
-     * <code>uint32 hp = 11;</code>
+     * <code>uint32 hp = 10;</code>
      * @return The hp.
      */
     @java.lang.Override
     public int getHp() {
       return hp_;
+    }
+
+    public static final int MAX_HP_FIELD_NUMBER = 11;
+    private int maxHp_ = 0;
+    /**
+     * <code>uint32 max_hp = 11;</code>
+     * @return The maxHp.
+     */
+    @java.lang.Override
+    public int getMaxHp() {
+      return maxHp_;
+    }
+
+    public static final int KILL_NUM_FIELD_NUMBER = 12;
+    private int killNum_ = 0;
+    /**
+     * <code>uint32 kill_num = 12;</code>
+     * @return The killNum.
+     */
+    @java.lang.Override
+    public int getKillNum() {
+      return killNum_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -172,19 +172,19 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isNewRecord_ != false) {
-        output.writeBool(6, isNewRecord_);
-      }
-      if (killNum_ != 0) {
-        output.writeUInt32(9, killNum_);
-      }
-      if (hp_ != 0) {
-        output.writeUInt32(11, hp_);
-      }
-      if (maxHp_ != 0) {
-        output.writeUInt32(12, maxHp_);
+        output.writeBool(3, isNewRecord_);
       }
       if (score_ != 0) {
-        output.writeUInt32(15, score_);
+        output.writeUInt32(5, score_);
+      }
+      if (hp_ != 0) {
+        output.writeUInt32(10, hp_);
+      }
+      if (maxHp_ != 0) {
+        output.writeUInt32(11, maxHp_);
+      }
+      if (killNum_ != 0) {
+        output.writeUInt32(12, killNum_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -192,23 +192,23 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isNewRecord_);
-      }
-      if (killNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, killNum_);
-      }
-      if (hp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, hp_);
-      }
-      if (maxHp_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, maxHp_);
+          .computeBoolSize(3, isNewRecord_);
       }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, score_);
+          .computeUInt32Size(5, score_);
+      }
+      if (hp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, hp_);
+      }
+      if (maxHp_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, maxHp_);
+      }
+      if (killNum_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, killNum_);
       }
       return size;
     }
@@ -234,16 +234,16 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.TpsDefenseSettleInfo._TpsDefenseSettleInfo other = (emu.grasscutter.net.proto.TpsDefenseSettleInfo._TpsDefenseSettleInfo) obj;
 
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
       if (getScore()
           != other.getScore()) return false;
+      if (getHp()
+          != other.getHp()) return false;
       if (getMaxHp()
           != other.getMaxHp()) return false;
       if (getKillNum()
           != other.getKillNum()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
-      if (getHp()
-          != other.getHp()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,17 +255,17 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsNewRecord());
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getScore();
+      hash = (37 * hash) + HP_FIELD_NUMBER;
+      hash = (53 * hash) + getHp();
       hash = (37 * hash) + MAX_HP_FIELD_NUMBER;
       hash = (53 * hash) + getMaxHp();
       hash = (37 * hash) + KILL_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getKillNum();
-      hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsNewRecord());
-      hash = (37 * hash) + HP_FIELD_NUMBER;
-      hash = (53 * hash) + getHp();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -397,11 +397,11 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isNewRecord_ = false;
         score_ = 0;
+        hp_ = 0;
         maxHp_ = 0;
         killNum_ = 0;
-        isNewRecord_ = false;
-        hp_ = 0;
         return this;
       }
 
@@ -436,19 +436,19 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.TpsDefenseSettleInfo._TpsDefenseSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.score_ = score_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.maxHp_ = maxHp_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.killNum_ = killNum_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.score_ = score_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.hp_ = hp_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.maxHp_ = maxHp_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.killNum_ = killNum_;
         }
       }
 
@@ -464,20 +464,20 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TpsDefenseSettleInfo._TpsDefenseSettleInfo other) {
         if (other == emu.grasscutter.net.proto.TpsDefenseSettleInfo._TpsDefenseSettleInfo.getDefaultInstance()) return this;
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
+        }
         if (other.getScore() != 0) {
           setScore(other.getScore());
+        }
+        if (other.getHp() != 0) {
+          setHp(other.getHp());
         }
         if (other.getMaxHp() != 0) {
           setMaxHp(other.getMaxHp());
         }
         if (other.getKillNum() != 0) {
           setKillNum(other.getKillNum());
-        }
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
-        }
-        if (other.getHp() != 0) {
-          setHp(other.getHp());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -503,31 +503,31 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 24: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 72: {
-                killNum_ = input.readUInt32();
+              } // case 24
+              case 40: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 80: {
+                hp_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 72
+              } // case 80
               case 88: {
-                hp_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                maxHp_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 88
               case 96: {
-                maxHp_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                killNum_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 96
-              case 120: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -545,105 +545,9 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private int score_ ;
-      /**
-       * <code>uint32 score = 15;</code>
-       * @return The score.
-       */
-      @java.lang.Override
-      public int getScore() {
-        return score_;
-      }
-      /**
-       * <code>uint32 score = 15;</code>
-       * @param value The score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScore(int value) {
-
-        score_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 score = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        score_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int maxHp_ ;
-      /**
-       * <code>uint32 max_hp = 12;</code>
-       * @return The maxHp.
-       */
-      @java.lang.Override
-      public int getMaxHp() {
-        return maxHp_;
-      }
-      /**
-       * <code>uint32 max_hp = 12;</code>
-       * @param value The maxHp to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxHp(int value) {
-
-        maxHp_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 max_hp = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaxHp() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        maxHp_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int killNum_ ;
-      /**
-       * <code>uint32 kill_num = 9;</code>
-       * @return The killNum.
-       */
-      @java.lang.Override
-      public int getKillNum() {
-        return killNum_;
-      }
-      /**
-       * <code>uint32 kill_num = 9;</code>
-       * @param value The killNum to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKillNum(int value) {
-
-        killNum_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 kill_num = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKillNum() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        killNum_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean isNewRecord_ ;
       /**
-       * <code>bool is_new_record = 6;</code>
+       * <code>bool is_new_record = 3;</code>
        * @return The isNewRecord.
        */
       @java.lang.Override
@@ -651,31 +555,63 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
         return isNewRecord_;
       }
       /**
-       * <code>bool is_new_record = 6;</code>
+       * <code>bool is_new_record = 3;</code>
        * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_new_record = 6;</code>
+       * <code>bool is_new_record = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000001);
         isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int score_ ;
+      /**
+       * <code>uint32 score = 5;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+      /**
+       * <code>uint32 score = 5;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(int value) {
+
+        score_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 score = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        score_ = 0;
         onChanged();
         return this;
       }
 
       private int hp_ ;
       /**
-       * <code>uint32 hp = 11;</code>
+       * <code>uint32 hp = 10;</code>
        * @return The hp.
        */
       @java.lang.Override
@@ -683,24 +619,88 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
         return hp_;
       }
       /**
-       * <code>uint32 hp = 11;</code>
+       * <code>uint32 hp = 10;</code>
        * @param value The hp to set.
        * @return This builder for chaining.
        */
       public Builder setHp(int value) {
 
         hp_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 hp = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHp() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        hp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int maxHp_ ;
+      /**
+       * <code>uint32 max_hp = 11;</code>
+       * @return The maxHp.
+       */
+      @java.lang.Override
+      public int getMaxHp() {
+        return maxHp_;
+      }
+      /**
+       * <code>uint32 max_hp = 11;</code>
+       * @param value The maxHp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaxHp(int value) {
+
+        maxHp_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 max_hp = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaxHp() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        maxHp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int killNum_ ;
+      /**
+       * <code>uint32 kill_num = 12;</code>
+       * @return The killNum.
+       */
+      @java.lang.Override
+      public int getKillNum() {
+        return killNum_;
+      }
+      /**
+       * <code>uint32 kill_num = 12;</code>
+       * @param value The killNum to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKillNum(int value) {
+
+        killNum_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 hp = 11;</code>
+       * <code>uint32 kill_num = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHp() {
+      public Builder clearKillNum() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        hp_ = 0;
+        killNum_ = 0;
         onChanged();
         return this;
       }
@@ -771,9 +771,9 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\033_TpsDefenseSettleInfo.proto\"k\n\025_TpsDef" +
-      "enseSettleInfo\022\r\n\005score\030\017 \001(\r\022\016\n\006max_hp\030" +
-      "\014 \001(\r\022\020\n\010kill_num\030\t \001(\r\022\025\n\ris_new_record" +
-      "\030\006 \001(\010\022\n\n\002hp\030\013 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "enseSettleInfo\022\025\n\ris_new_record\030\003 \001(\010\022\r\n" +
+      "\005score\030\005 \001(\r\022\n\n\002hp\030\n \001(\r\022\016\n\006max_hp\030\013 \001(\r" +
+      "\022\020\n\010kill_num\030\014 \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -785,7 +785,7 @@ public final class TpsDefenseSettleInfo extends com.google.protobuf.GeneratedFil
     internal_static__TpsDefenseSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TpsDefenseSettleInfo_descriptor,
-        new java.lang.String[] { "Score", "MaxHp", "KillNum", "IsNewRecord", "Hp", });
+        new java.lang.String[] { "IsNewRecord", "Score", "Hp", "MaxHp", "KillNum", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

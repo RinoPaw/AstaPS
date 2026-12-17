@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGHintType.proto";
+
+// CmdId: 24771
+message GCGHintNotify {
+  GCGHintType hint_type = 7;
+}

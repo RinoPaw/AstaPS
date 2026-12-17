@@ -3,7 +3,7 @@ package emu.grasscutter.net;
 import static org.junit.jupiter.api.Assertions.assertEquals;
 
 import emu.grasscutter.net.packet.PacketOpcodes;
-import emu.grasscutter.net.proto.AABLEDJBAKKOuterClass.AABLEDJBAKK;
+import emu.grasscutter.net.proto.BeyondLocalRoleStatusSlotDataOuterClass.BeyondLocalRoleStatusSlotData;
 import emu.grasscutter.net.proto.AbilityMetaUpdateTpsWeaponAmmunitionOuterClass.AbilityMetaUpdateTpsWeaponAmmunition;
 import emu.grasscutter.net.proto.ActivityInfoOuterClass.ActivityInfo;
 import emu.grasscutter.net.proto.AvatarEnterSceneInfoOuterClass.AvatarEnterSceneInfo;
@@ -19,7 +19,7 @@ import java.util.HexFormat;
 import java.util.List;
 import org.junit.jupiter.api.Test;
 
-/** Pins descriptor-based 7.2 Java generation against the protobuf runtime used by AstaPS. */
+/** Pins descriptor-based 7.3 Java generation against the protobuf runtime used by AstaPS. */
 public final class ProtocolGenerationTest {
     @Test
     public void generatedMessagesKeepDescriptorsAndRoundTrip() throws Exception {
@@ -30,11 +30,10 @@ public final class ProtocolGenerationTest {
         assertEquals(5, decoded.getDay());
         assertEquals("Birthday.proto", Birthday.getDescriptor().getFile().getName());
 
-        var obfuscatedDescriptor = AABLEDJBAKK.getDescriptor().getFile();
-        assertEquals("AABLEDJBAKK.proto", obfuscatedDescriptor.getName());
-        assertEquals(2, obfuscatedDescriptor.getDependencies().size());
-        assertEquals("APIBGNMPLHD.proto", obfuscatedDescriptor.getDependencies().get(0).getName());
-        assertEquals("JMBPOAGEPCL.proto", obfuscatedDescriptor.getDependencies().get(1).getName());
+        // An unnamed enum must stay reachable through its named parent.
+        var slot = BeyondLocalRoleStatusSlotData.getDescriptor().findFieldByNumber(2);
+        assertEquals("AIFHODMHPFG.proto", slot.getEnumType().getFile().getName());
+        assertEquals("AIFHODMHPFG_FIRST_SLOT", slot.getEnumType().findValueByNumber(3).getName());
 
         var tpsNotify = TpsEquipChangeNotify.newBuilder().setAvatarGuid(123456789L).build();
         var decodedTpsNotify = TpsEquipChangeNotify.parseFrom(tpsNotify.toByteArray());
@@ -56,7 +55,7 @@ public final class ProtocolGenerationTest {
                 "TpsWeaponAccessoryInfo.proto",
                 ammunitionDescriptor.getDependencies().get(2).getName());
         assertEquals(
-                6,
+                5,
                 ammunitionDescriptor
                         .getDependencies()
                         .get(2)
@@ -65,17 +64,17 @@ public final class ProtocolGenerationTest {
                         .getNumber());
 
         assertEquals(
-                20000, AvatarInfo.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
+                37, AvatarInfo.getDescriptor().findFieldByName("weapon_list").getNumber());
         assertEquals(
-                20000,
-                SceneAvatarInfo.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
+                31,
+                SceneAvatarInfo.getDescriptor().findFieldByName("weapon_list").getNumber());
         assertEquals(
-                20000,
-                SceneTeamAvatar.getDescriptor().findFieldByName("tps_weapon_list").getNumber());
+                1758,
+                SceneTeamAvatar.getDescriptor().findFieldByName("weapon_list").getNumber());
         assertEquals(
-                20000,
+                9,
                 AvatarEnterSceneInfo.getDescriptor()
-                        .findFieldByName("tps_weapon_list")
+                        .findFieldByName("weapon_list")
                         .getNumber());
         assertEquals(
                 12, SceneWeaponInfo.getDescriptor().findFieldByName("ammunition_list").getNumber());
@@ -85,13 +84,13 @@ public final class ProtocolGenerationTest {
 
     @Test
     public void activityMessagesUseTheClientFieldNumbers() throws Exception {
-        assertEquals(22947, PacketOpcodes.GetActivityInfoReq);
+        assertEquals(29645, PacketOpcodes.GetActivityInfoReq);
 
-        // Activity IDs 5001 and 5003 on the 7.2 packed field 5.
-        var request = GetActivityInfoReq.parseFrom(HexFormat.of().parseHex("2a0489278b27"));
+        // Activity IDs 5001 and 5003 on the 7.3 packed field 8.
+        var request = GetActivityInfoReq.parseFrom(HexFormat.of().parseHex("420489278b27"));
         assertEquals(List.of(5001, 5003), request.getActivityIdListList());
 
         assertEquals(
-                20002, ActivityInfo.getDescriptor().findFieldByName("meet_cond_list").getNumber());
+                4, ActivityInfo.getDescriptor().findFieldByName("meet_cond_list").getNumber());
     }
 }

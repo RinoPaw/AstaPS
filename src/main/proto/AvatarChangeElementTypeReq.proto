@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 27568
 message AvatarChangeElementTypeReq {
-  uint32 scene_id = 10;
-  uint32 area_id = 7;
+  uint32 area_id = 6;
+  uint32 scene_id = 15;
 }

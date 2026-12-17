@@ -31,6 +31,12 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 id = 1;</code>
+     * @return The id.
+     */
+    int getId();
+
+    /**
      * <code>uint32 param = 2;</code>
      * @return The param.
      */
@@ -41,12 +47,6 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
      * @return The detailParam.
      */
     int getDetailParam();
-
-    /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
-     */
-    int getId();
   }
   /**
    * Protobuf type {@code ExhibitionDisplayInfo}
@@ -90,6 +90,17 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.class, emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.Builder.class);
     }
 
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
+    /**
+     * <code>uint32 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public int getId() {
+      return id_;
+    }
+
     public static final int PARAM_FIELD_NUMBER = 2;
     private int param_ = 0;
     /**
@@ -110,17 +121,6 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public int getDetailParam() {
       return detailParam_;
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
-    /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public int getId() {
-      return id_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo other = (emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo) obj;
 
+      if (getId()
+          != other.getId()) return false;
       if (getParam()
           != other.getParam()) return false;
       if (getDetailParam()
           != other.getDetailParam()) return false;
-      if (getId()
-          != other.getId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
       hash = (37 * hash) + PARAM_FIELD_NUMBER;
       hash = (53 * hash) + getParam();
       hash = (37 * hash) + DETAIL_PARAM_FIELD_NUMBER;
       hash = (53 * hash) + getDetailParam();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        id_ = 0;
         param_ = 0;
         detailParam_ = 0;
-        id_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.param_ = param_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.detailParam_ = detailParam_;
+          result.param_ = param_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.id_ = id_;
+          result.detailParam_ = detailParam_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo other) {
         if (other == emu.grasscutter.net.proto.ExhibitionDisplayInfoOuterClass.ExhibitionDisplayInfo.getDefaultInstance()) return this;
+        if (other.getId() != 0) {
+          setId(other.getId());
+        }
         if (other.getParam() != 0) {
           setParam(other.getParam());
         }
         if (other.getDetailParam() != 0) {
           setDetailParam(other.getDetailParam());
-        }
-        if (other.getId() != 0) {
-          setId(other.getId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,17 +434,17 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
                 break;
               case 8: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 param_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 detailParam_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -464,6 +464,38 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private int id_ ;
+      /**
+       * <code>uint32 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
+      }
+      /**
+       * <code>uint32 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int param_ ;
       /**
        * <code>uint32 param = 2;</code>
@@ -481,7 +513,7 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
       public Builder setParam(int value) {
 
         param_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -490,7 +522,7 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearParam() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         param_ = 0;
         onChanged();
         return this;
@@ -513,7 +545,7 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
       public Builder setDetailParam(int value) {
 
         detailParam_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -522,40 +554,8 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearDetailParam() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        detailParam_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int id_ ;
-      /**
-       * <code>uint32 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <code>uint32 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        id_ = 0;
+        detailParam_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033ExhibitionDisplayInfo.proto\"H\n\025Exhibit" +
-      "ionDisplayInfo\022\r\n\005param\030\002 \001(\r\022\024\n\014detail_" +
-      "param\030\003 \001(\r\022\n\n\002id\030\001 \001(\rB\033\n\031emu.grasscutt" +
+      "ionDisplayInfo\022\n\n\002id\030\001 \001(\r\022\r\n\005param\030\002 \001(" +
+      "\r\022\024\n\014detail_param\030\003 \001(\rB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class ExhibitionDisplayInfoOuterClass extends com.google.protobuf.G
     internal_static_ExhibitionDisplayInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ExhibitionDisplayInfo_descriptor,
-        new java.lang.String[] { "Param", "DetailParam", "Id", });
+        new java.lang.String[] { "Id", "Param", "DetailParam", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

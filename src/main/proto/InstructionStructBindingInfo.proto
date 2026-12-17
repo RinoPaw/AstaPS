@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTypedGuid.proto";
+import "MCKNMLHKEGO.proto";
+import "_InfoServerParamDictionary.proto";
+import "_InfoStructId.proto";
+
+message InstructionStructBindingInfo {
+  BeyondTypedGuid MIPNDGNLMKK = 1;
+  uint32 PLDKPGMCBOD = 2;
+  MCKNMLHKEGO CJCPIDEDBFG = 3;
+  oneof detail {
+    _InfoStructId info_struct_id = 100;
+    _InfoServerParamDictionary info_server_param_dictionary = 101;
+  }
+}

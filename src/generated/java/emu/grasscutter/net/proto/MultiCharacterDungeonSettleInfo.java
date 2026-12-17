@@ -31,57 +31,16 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-     * @return A list containing the jOPIGPEPHCN.
-     */
-    java.util.List<java.lang.Integer> getJOPIGPEPHCNList();
-    /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-     * @return The count of jOPIGPEPHCN.
-     */
-    int getJOPIGPEPHCNCount();
-    /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The jOPIGPEPHCN at the given index.
-     */
-    int getJOPIGPEPHCN(int index);
-
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF> 
-        getTeamInfoListList();
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF getTeamInfoList(int index);
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    int getTeamInfoListCount();
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBFOrBuilder> 
-        getTeamInfoListOrBuilderList();
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBFOrBuilder getTeamInfoListOrBuilder(
-        int index);
-
-    /**
      * <code>uint32 stage_id = 1;</code>
      * @return The stageId.
      */
     int getStageId();
 
     /**
-     * <code>bool is_new_record = 6;</code>
-     * @return The isNewRecord.
+     * <code>uint32 difficulty = 2;</code>
+     * @return The difficulty.
      */
-    boolean getIsNewRecord();
+    int getDifficulty();
 
     /**
      * <code>uint32 level_id = 3;</code>
@@ -90,10 +49,51 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
     int getLevelId();
 
     /**
-     * <code>uint32 difficulty = 2;</code>
-     * @return The difficulty.
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
      */
-    int getDifficulty();
+    java.util.List<emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG> 
+        getTeamInfoListList();
+    /**
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG getTeamInfoList(int index);
+    /**
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+     */
+    int getTeamInfoListCount();
+    /**
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAGOrBuilder> 
+        getTeamInfoListOrBuilderList();
+    /**
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAGOrBuilder getTeamInfoListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+     * @return A list containing the fNCFDJHKJOA.
+     */
+    java.util.List<java.lang.Integer> getFNCFDJHKJOAList();
+    /**
+     * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+     * @return The count of fNCFDJHKJOA.
+     */
+    int getFNCFDJHKJOACount();
+    /**
+     * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+     * @param index The index of the element to return.
+     * @return The fNCFDJHKJOA at the given index.
+     */
+    int getFNCFDJHKJOA(int index);
+
+    /**
+     * <code>bool is_new_record = 6;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
   }
   /**
    * Protobuf type {@code _MultiCharacterDungeonSettleInfo}
@@ -117,8 +117,8 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       super(builder);
     }
     private _MultiCharacterDungeonSettleInfo() {
-      jOPIGPEPHCN_ = emptyIntList();
       teamInfoList_ = java.util.Collections.emptyList();
+      fNCFDJHKJOA_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -139,77 +139,6 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
               emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo.class, emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo.Builder.class);
     }
 
-    public static final int JOPIGPEPHCN_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList jOPIGPEPHCN_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-     * @return A list containing the jOPIGPEPHCN.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getJOPIGPEPHCNList() {
-      return jOPIGPEPHCN_;
-    }
-    /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-     * @return The count of jOPIGPEPHCN.
-     */
-    public int getJOPIGPEPHCNCount() {
-      return jOPIGPEPHCN_.size();
-    }
-    /**
-     * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The jOPIGPEPHCN at the given index.
-     */
-    public int getJOPIGPEPHCN(int index) {
-      return jOPIGPEPHCN_.getInt(index);
-    }
-    private int jOPIGPEPHCNMemoizedSerializedSize = -1;
-
-    public static final int TEAM_INFO_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF> teamInfoList_;
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF> getTeamInfoListList() {
-      return teamInfoList_;
-    }
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBFOrBuilder> 
-        getTeamInfoListOrBuilderList() {
-      return teamInfoList_;
-    }
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    @java.lang.Override
-    public int getTeamInfoListCount() {
-      return teamInfoList_.size();
-    }
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF getTeamInfoList(int index) {
-      return teamInfoList_.get(index);
-    }
-    /**
-     * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBFOrBuilder getTeamInfoListOrBuilder(
-        int index) {
-      return teamInfoList_.get(index);
-    }
-
     public static final int STAGE_ID_FIELD_NUMBER = 1;
     private int stageId_ = 0;
     /**
@@ -221,15 +150,15 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       return stageId_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 6;
-    private boolean isNewRecord_ = false;
+    public static final int DIFFICULTY_FIELD_NUMBER = 2;
+    private int difficulty_ = 0;
     /**
-     * <code>bool is_new_record = 6;</code>
-     * @return The isNewRecord.
+     * <code>uint32 difficulty = 2;</code>
+     * @return The difficulty.
      */
     @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
+    public int getDifficulty() {
+      return difficulty_;
     }
 
     public static final int LEVEL_ID_FIELD_NUMBER = 3;
@@ -243,15 +172,86 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       return levelId_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 2;
-    private int difficulty_ = 0;
+    public static final int TEAM_INFO_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG> teamInfoList_;
     /**
-     * <code>uint32 difficulty = 2;</code>
-     * @return The difficulty.
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
      */
     @java.lang.Override
-    public int getDifficulty() {
-      return difficulty_;
+    public java.util.List<emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG> getTeamInfoListList() {
+      return teamInfoList_;
+    }
+    /**
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAGOrBuilder> 
+        getTeamInfoListOrBuilderList() {
+      return teamInfoList_;
+    }
+    /**
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+     */
+    @java.lang.Override
+    public int getTeamInfoListCount() {
+      return teamInfoList_.size();
+    }
+    /**
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG getTeamInfoList(int index) {
+      return teamInfoList_.get(index);
+    }
+    /**
+     * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAGOrBuilder getTeamInfoListOrBuilder(
+        int index) {
+      return teamInfoList_.get(index);
+    }
+
+    public static final int FNCFDJHKJOA_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList fNCFDJHKJOA_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+     * @return A list containing the fNCFDJHKJOA.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getFNCFDJHKJOAList() {
+      return fNCFDJHKJOA_;
+    }
+    /**
+     * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+     * @return The count of fNCFDJHKJOA.
+     */
+    public int getFNCFDJHKJOACount() {
+      return fNCFDJHKJOA_.size();
+    }
+    /**
+     * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+     * @param index The index of the element to return.
+     * @return The fNCFDJHKJOA at the given index.
+     */
+    public int getFNCFDJHKJOA(int index) {
+      return fNCFDJHKJOA_.getInt(index);
+    }
+    private int fNCFDJHKJOAMemoizedSerializedSize = -1;
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 6;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 6;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -281,15 +281,15 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       for (int i = 0; i < teamInfoList_.size(); i++) {
         output.writeMessage(4, teamInfoList_.get(i));
       }
+      if (getFNCFDJHKJOAList().size() > 0) {
+        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(fNCFDJHKJOAMemoizedSerializedSize);
+      }
+      for (int i = 0; i < fNCFDJHKJOA_.size(); i++) {
+        output.writeUInt32NoTag(fNCFDJHKJOA_.getInt(i));
+      }
       if (isNewRecord_ != false) {
         output.writeBool(6, isNewRecord_);
-      }
-      if (getJOPIGPEPHCNList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(jOPIGPEPHCNMemoizedSerializedSize);
-      }
-      for (int i = 0; i < jOPIGPEPHCN_.size(); i++) {
-        output.writeUInt32NoTag(jOPIGPEPHCN_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -316,23 +316,23 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
             }
             size += 1 * count;
           }
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isNewRecord_);
-      }
       {
         int dataSize = 0;
-        for (int i = 0; i < jOPIGPEPHCN_.size(); i++) {
+        for (int i = 0; i < fNCFDJHKJOA_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(jOPIGPEPHCN_.getInt(i));
+            .computeUInt32SizeNoTag(fNCFDJHKJOA_.getInt(i));
         }
         size += dataSize;
-        if (!getJOPIGPEPHCNList().isEmpty()) {
-          size += 3;
+        if (!getFNCFDJHKJOAList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        jOPIGPEPHCNMemoizedSerializedSize = dataSize;
+        fNCFDJHKJOAMemoizedSerializedSize = dataSize;
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(6, isNewRecord_);
       }
       return size;
     }
@@ -358,18 +358,18 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo other = (emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo) obj;
 
-      if (!getJOPIGPEPHCNList()
-          .equals(other.getJOPIGPEPHCNList())) return false;
-      if (!getTeamInfoListList()
-          .equals(other.getTeamInfoListList())) return false;
       if (getStageId()
           != other.getStageId()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
-      if (getLevelId()
-          != other.getLevelId()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
+      if (!getTeamInfoListList()
+          .equals(other.getTeamInfoListList())) return false;
+      if (!getFNCFDJHKJOAList()
+          .equals(other.getFNCFDJHKJOAList())) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -381,23 +381,23 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getJOPIGPEPHCNCount() > 0) {
-        hash = (37 * hash) + JOPIGPEPHCN_FIELD_NUMBER;
-        hash = (53 * hash) + getJOPIGPEPHCNList().hashCode();
-      }
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
+      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficulty();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       if (getTeamInfoListCount() > 0) {
         hash = (37 * hash) + TEAM_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTeamInfoListList().hashCode();
       }
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
+      if (getFNCFDJHKJOACount() > 0) {
+        hash = (37 * hash) + FNCFDJHKJOA_FIELD_NUMBER;
+        hash = (53 * hash) + getFNCFDJHKJOAList().hashCode();
+      }
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficulty();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -529,18 +529,18 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        jOPIGPEPHCN_ = emptyIntList();
+        stageId_ = 0;
+        difficulty_ = 0;
+        levelId_ = 0;
         if (teamInfoListBuilder_ == null) {
           teamInfoList_ = java.util.Collections.emptyList();
         } else {
           teamInfoList_ = null;
           teamInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        stageId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000008);
+        fNCFDJHKJOA_ = emptyIntList();
         isNewRecord_ = false;
-        levelId_ = 0;
-        difficulty_ = 0;
         return this;
       }
 
@@ -575,9 +575,9 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo result) {
         if (teamInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             teamInfoList_ = java.util.Collections.unmodifiableList(teamInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.teamInfoList_ = teamInfoList_;
         } else {
@@ -588,20 +588,20 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          jOPIGPEPHCN_.makeImmutable();
-          result.jOPIGPEPHCN_ = jOPIGPEPHCN_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.stageId_ = stageId_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.difficulty_ = difficulty_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.levelId_ = levelId_;
         }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          fNCFDJHKJOA_.makeImmutable();
+          result.fNCFDJHKJOA_ = fNCFDJHKJOA_;
+        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.difficulty_ = difficulty_;
+          result.isNewRecord_ = isNewRecord_;
         }
       }
 
@@ -617,22 +617,20 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.MultiCharacterDungeonSettleInfo._MultiCharacterDungeonSettleInfo.getDefaultInstance()) return this;
-        if (!other.jOPIGPEPHCN_.isEmpty()) {
-          if (jOPIGPEPHCN_.isEmpty()) {
-            jOPIGPEPHCN_ = other.jOPIGPEPHCN_;
-            jOPIGPEPHCN_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureJOPIGPEPHCNIsMutable();
-            jOPIGPEPHCN_.addAll(other.jOPIGPEPHCN_);
-          }
-          onChanged();
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
+        if (other.getDifficulty() != 0) {
+          setDifficulty(other.getDifficulty());
+        }
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (teamInfoListBuilder_ == null) {
           if (!other.teamInfoList_.isEmpty()) {
             if (teamInfoList_.isEmpty()) {
               teamInfoList_ = other.teamInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureTeamInfoListIsMutable();
               teamInfoList_.addAll(other.teamInfoList_);
@@ -645,7 +643,7 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
               teamInfoListBuilder_.dispose();
               teamInfoListBuilder_ = null;
               teamInfoList_ = other.teamInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000008);
               teamInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetTeamInfoListFieldBuilder() : null;
@@ -654,17 +652,19 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
             }
           }
         }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
+        if (!other.fNCFDJHKJOA_.isEmpty()) {
+          if (fNCFDJHKJOA_.isEmpty()) {
+            fNCFDJHKJOA_ = other.fNCFDJHKJOA_;
+            fNCFDJHKJOA_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureFNCFDJHKJOAIsMutable();
+            fNCFDJHKJOA_.addAll(other.fNCFDJHKJOA_);
+          }
+          onChanged();
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
-        }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
-        }
-        if (other.getDifficulty() != 0) {
-          setDifficulty(other.getDifficulty());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -692,23 +692,23 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
-                emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF m =
+                emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.parser(),
+                        emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.parser(),
                         extensionRegistry);
                 if (teamInfoListBuilder_ == null) {
                   ensureTeamInfoListIsMutable();
@@ -718,27 +718,27 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
                 }
                 break;
               } // case 34
-              case 48: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 160000: {
+              case 40: {
                 int v = input.readUInt32();
-                ensureJOPIGPEPHCNIsMutable();
-                jOPIGPEPHCN_.addInt(v);
+                ensureFNCFDJHKJOAIsMutable();
+                fNCFDJHKJOA_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 40
+              case 42: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureJOPIGPEPHCNIsMutable();
+                ensureFNCFDJHKJOAIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  jOPIGPEPHCN_.addInt(input.readUInt32());
+                  fNCFDJHKJOA_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 42
+              case 48: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -755,324 +755,6 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
         return this;
       }
       private int bitField0_;
-
-      private com.google.protobuf.Internal.IntList jOPIGPEPHCN_ = emptyIntList();
-      private void ensureJOPIGPEPHCNIsMutable() {
-        if (!jOPIGPEPHCN_.isModifiable()) {
-          jOPIGPEPHCN_ = makeMutableCopy(jOPIGPEPHCN_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-       * @return A list containing the jOPIGPEPHCN.
-       */
-      public java.util.List<java.lang.Integer>
-          getJOPIGPEPHCNList() {
-        jOPIGPEPHCN_.makeImmutable();
-        return jOPIGPEPHCN_;
-      }
-      /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-       * @return The count of jOPIGPEPHCN.
-       */
-      public int getJOPIGPEPHCNCount() {
-        return jOPIGPEPHCN_.size();
-      }
-      /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The jOPIGPEPHCN at the given index.
-       */
-      public int getJOPIGPEPHCN(int index) {
-        return jOPIGPEPHCN_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The jOPIGPEPHCN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJOPIGPEPHCN(
-          int index, int value) {
-
-        ensureJOPIGPEPHCNIsMutable();
-        jOPIGPEPHCN_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-       * @param value The jOPIGPEPHCN to add.
-       * @return This builder for chaining.
-       */
-      public Builder addJOPIGPEPHCN(int value) {
-
-        ensureJOPIGPEPHCNIsMutable();
-        jOPIGPEPHCN_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-       * @param values The jOPIGPEPHCN to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllJOPIGPEPHCN(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureJOPIGPEPHCNIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, jOPIGPEPHCN_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 JOPIGPEPHCN = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJOPIGPEPHCN() {
-        jOPIGPEPHCN_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF> teamInfoList_ =
-        java.util.Collections.emptyList();
-      private void ensureTeamInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          teamInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF>(teamInfoList_);
-          bitField0_ |= 0x00000002;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBFOrBuilder> teamInfoListBuilder_;
-
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF> getTeamInfoListList() {
-        if (teamInfoListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(teamInfoList_);
-        } else {
-          return teamInfoListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public int getTeamInfoListCount() {
-        if (teamInfoListBuilder_ == null) {
-          return teamInfoList_.size();
-        } else {
-          return teamInfoListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF getTeamInfoList(int index) {
-        if (teamInfoListBuilder_ == null) {
-          return teamInfoList_.get(index);
-        } else {
-          return teamInfoListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public Builder setTeamInfoList(
-          int index, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF value) {
-        if (teamInfoListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureTeamInfoListIsMutable();
-          teamInfoList_.set(index, value);
-          onChanged();
-        } else {
-          teamInfoListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public Builder setTeamInfoList(
-          int index, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder builderForValue) {
-        if (teamInfoListBuilder_ == null) {
-          ensureTeamInfoListIsMutable();
-          teamInfoList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          teamInfoListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public Builder addTeamInfoList(emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF value) {
-        if (teamInfoListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureTeamInfoListIsMutable();
-          teamInfoList_.add(value);
-          onChanged();
-        } else {
-          teamInfoListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public Builder addTeamInfoList(
-          int index, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF value) {
-        if (teamInfoListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureTeamInfoListIsMutable();
-          teamInfoList_.add(index, value);
-          onChanged();
-        } else {
-          teamInfoListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public Builder addTeamInfoList(
-          emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder builderForValue) {
-        if (teamInfoListBuilder_ == null) {
-          ensureTeamInfoListIsMutable();
-          teamInfoList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          teamInfoListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public Builder addTeamInfoList(
-          int index, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder builderForValue) {
-        if (teamInfoListBuilder_ == null) {
-          ensureTeamInfoListIsMutable();
-          teamInfoList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          teamInfoListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public Builder addAllTeamInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF> values) {
-        if (teamInfoListBuilder_ == null) {
-          ensureTeamInfoListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, teamInfoList_);
-          onChanged();
-        } else {
-          teamInfoListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public Builder clearTeamInfoList() {
-        if (teamInfoListBuilder_ == null) {
-          teamInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-        } else {
-          teamInfoListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public Builder removeTeamInfoList(int index) {
-        if (teamInfoListBuilder_ == null) {
-          ensureTeamInfoListIsMutable();
-          teamInfoList_.remove(index);
-          onChanged();
-        } else {
-          teamInfoListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder getTeamInfoListBuilder(
-          int index) {
-        return internalGetTeamInfoListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBFOrBuilder getTeamInfoListOrBuilder(
-          int index) {
-        if (teamInfoListBuilder_ == null) {
-          return teamInfoList_.get(index);  } else {
-          return teamInfoListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBFOrBuilder> 
-           getTeamInfoListOrBuilderList() {
-        if (teamInfoListBuilder_ != null) {
-          return teamInfoListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(teamInfoList_);
-        }
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder addTeamInfoListBuilder() {
-        return internalGetTeamInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder addTeamInfoListBuilder(
-          int index) {
-        return internalGetTeamInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .AGMBEFMBBBF team_info_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder> 
-           getTeamInfoListBuilderList() {
-        return internalGetTeamInfoListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBFOrBuilder> 
-          internalGetTeamInfoListFieldBuilder() {
-        if (teamInfoListBuilder_ == null) {
-          teamInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBF.Builder, emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.AGMBEFMBBBFOrBuilder>(
-                  teamInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
-                  getParentForChildren(),
-                  isClean());
-          teamInfoList_ = null;
-        }
-        return teamInfoListBuilder_;
-      }
 
       private int stageId_ ;
       /**
@@ -1091,7 +773,7 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       public Builder setStageId(int value) {
 
         stageId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -1100,72 +782,8 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         stageId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 6;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 6;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 3;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 3;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -1187,7 +805,7 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
       public Builder setDifficulty(int value) {
 
         difficulty_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1196,8 +814,390 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000002);
         difficulty_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 3;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 3;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG> teamInfoList_ =
+        java.util.Collections.emptyList();
+      private void ensureTeamInfoListIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          teamInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG>(teamInfoList_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAGOrBuilder> teamInfoListBuilder_;
+
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG> getTeamInfoListList() {
+        if (teamInfoListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(teamInfoList_);
+        } else {
+          return teamInfoListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public int getTeamInfoListCount() {
+        if (teamInfoListBuilder_ == null) {
+          return teamInfoList_.size();
+        } else {
+          return teamInfoListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG getTeamInfoList(int index) {
+        if (teamInfoListBuilder_ == null) {
+          return teamInfoList_.get(index);
+        } else {
+          return teamInfoListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public Builder setTeamInfoList(
+          int index, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG value) {
+        if (teamInfoListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTeamInfoListIsMutable();
+          teamInfoList_.set(index, value);
+          onChanged();
+        } else {
+          teamInfoListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public Builder setTeamInfoList(
+          int index, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder builderForValue) {
+        if (teamInfoListBuilder_ == null) {
+          ensureTeamInfoListIsMutable();
+          teamInfoList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          teamInfoListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public Builder addTeamInfoList(emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG value) {
+        if (teamInfoListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTeamInfoListIsMutable();
+          teamInfoList_.add(value);
+          onChanged();
+        } else {
+          teamInfoListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public Builder addTeamInfoList(
+          int index, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG value) {
+        if (teamInfoListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTeamInfoListIsMutable();
+          teamInfoList_.add(index, value);
+          onChanged();
+        } else {
+          teamInfoListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public Builder addTeamInfoList(
+          emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder builderForValue) {
+        if (teamInfoListBuilder_ == null) {
+          ensureTeamInfoListIsMutable();
+          teamInfoList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          teamInfoListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public Builder addTeamInfoList(
+          int index, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder builderForValue) {
+        if (teamInfoListBuilder_ == null) {
+          ensureTeamInfoListIsMutable();
+          teamInfoList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          teamInfoListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public Builder addAllTeamInfoList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG> values) {
+        if (teamInfoListBuilder_ == null) {
+          ensureTeamInfoListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, teamInfoList_);
+          onChanged();
+        } else {
+          teamInfoListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public Builder clearTeamInfoList() {
+        if (teamInfoListBuilder_ == null) {
+          teamInfoList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          teamInfoListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public Builder removeTeamInfoList(int index) {
+        if (teamInfoListBuilder_ == null) {
+          ensureTeamInfoListIsMutable();
+          teamInfoList_.remove(index);
+          onChanged();
+        } else {
+          teamInfoListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder getTeamInfoListBuilder(
+          int index) {
+        return internalGetTeamInfoListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAGOrBuilder getTeamInfoListOrBuilder(
+          int index) {
+        if (teamInfoListBuilder_ == null) {
+          return teamInfoList_.get(index);  } else {
+          return teamInfoListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAGOrBuilder> 
+           getTeamInfoListOrBuilderList() {
+        if (teamInfoListBuilder_ != null) {
+          return teamInfoListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(teamInfoList_);
+        }
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder addTeamInfoListBuilder() {
+        return internalGetTeamInfoListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder addTeamInfoListBuilder(
+          int index) {
+        return internalGetTeamInfoListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .KKHHINENDAG team_info_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder> 
+           getTeamInfoListBuilderList() {
+        return internalGetTeamInfoListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAGOrBuilder> 
+          internalGetTeamInfoListFieldBuilder() {
+        if (teamInfoListBuilder_ == null) {
+          teamInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAG.Builder, emu.grasscutter.net.proto.KKHHINENDAGOuterClass.KKHHINENDAGOrBuilder>(
+                  teamInfoList_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          teamInfoList_ = null;
+        }
+        return teamInfoListBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList fNCFDJHKJOA_ = emptyIntList();
+      private void ensureFNCFDJHKJOAIsMutable() {
+        if (!fNCFDJHKJOA_.isModifiable()) {
+          fNCFDJHKJOA_ = makeMutableCopy(fNCFDJHKJOA_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+       * @return A list containing the fNCFDJHKJOA.
+       */
+      public java.util.List<java.lang.Integer>
+          getFNCFDJHKJOAList() {
+        fNCFDJHKJOA_.makeImmutable();
+        return fNCFDJHKJOA_;
+      }
+      /**
+       * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+       * @return The count of fNCFDJHKJOA.
+       */
+      public int getFNCFDJHKJOACount() {
+        return fNCFDJHKJOA_.size();
+      }
+      /**
+       * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+       * @param index The index of the element to return.
+       * @return The fNCFDJHKJOA at the given index.
+       */
+      public int getFNCFDJHKJOA(int index) {
+        return fNCFDJHKJOA_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+       * @param index The index to set the value at.
+       * @param value The fNCFDJHKJOA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFNCFDJHKJOA(
+          int index, int value) {
+
+        ensureFNCFDJHKJOAIsMutable();
+        fNCFDJHKJOA_.setInt(index, value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+       * @param value The fNCFDJHKJOA to add.
+       * @return This builder for chaining.
+       */
+      public Builder addFNCFDJHKJOA(int value) {
+
+        ensureFNCFDJHKJOAIsMutable();
+        fNCFDJHKJOA_.addInt(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+       * @param values The fNCFDJHKJOA to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllFNCFDJHKJOA(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureFNCFDJHKJOAIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, fNCFDJHKJOA_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FNCFDJHKJOA = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFNCFDJHKJOA() {
+        fNCFDJHKJOA_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 6;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 6;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -1268,26 +1268,26 @@ public final class MultiCharacterDungeonSettleInfo extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n&_MultiCharacterDungeonSettleInfo.proto" +
-      "\032\021AGMBEFMBBBF.proto\"\256\001\n _MultiCharacterD" +
-      "ungeonSettleInfo\022\025\n\013JOPIGPEPHCN\030\240\234\001 \003(\r\022" +
-      "$\n\016team_info_list\030\004 \003(\0132\014.AGMBEFMBBBF\022\020\n" +
-      "\010stage_id\030\001 \001(\r\022\025\n\ris_new_record\030\006 \001(\010\022\020" +
-      "\n\010level_id\030\003 \001(\r\022\022\n\ndifficulty\030\002 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\032\021KKHHINENDAG.proto\"\254\001\n _MultiCharacterD" +
+      "ungeonSettleInfo\022\020\n\010stage_id\030\001 \001(\r\022\022\n\ndi" +
+      "fficulty\030\002 \001(\r\022\020\n\010level_id\030\003 \001(\r\022$\n\016team" +
+      "_info_list\030\004 \003(\0132\014.KKHHINENDAG\022\023\n\013FNCFDJ" +
+      "HKJOA\030\005 \003(\r\022\025\n\ris_new_record\030\006 \001(\010B\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.KKHHINENDAGOuterClass.getDescriptor(),
         });
     internal_static__MultiCharacterDungeonSettleInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__MultiCharacterDungeonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__MultiCharacterDungeonSettleInfo_descriptor,
-        new java.lang.String[] { "JOPIGPEPHCN", "TeamInfoList", "StageId", "IsNewRecord", "LevelId", "Difficulty", });
+        new java.lang.String[] { "StageId", "Difficulty", "LevelId", "TeamInfoList", "FNCFDJHKJOA", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.AGMBEFMBBBFOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.KKHHINENDAGOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

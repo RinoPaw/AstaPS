@@ -7,8 +7,8 @@ import "ChannellerSlabBuffInfo.proto";
 import "ChannellerSlabLoopDungeonStageInfo.proto";
 
 message ChannelerSlabActivityDetailInfo {
-  ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;
   repeated ChannelerSlabChallengeStage stage_list = 1;
-  ChannellerSlabBuffInfo buff_info = 3;
   uint32 play_end_time = 2;
+  ChannellerSlabBuffInfo buff_info = 3;
+  ChannellerSlabLoopDungeonStageInfo loop_dungeon_stage_info = 4;
 }

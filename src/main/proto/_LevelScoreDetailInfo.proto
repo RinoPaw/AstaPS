@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_LevelScoreLevelInfo.proto";
+
+message _LevelScoreDetailInfo {
+  repeated _LevelScoreLevelInfo ELAMGMFNMDI = 1;
+  repeated _LevelScoreLevelInfo level_list = 2;
+  uint32 AKJGCMFPFJP = 11;
+  repeated uint64 PLLAFKMKOCK = 15;
+}

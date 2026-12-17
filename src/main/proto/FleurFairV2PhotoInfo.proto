@@ -1,9 +1,17 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "FleurFairV2PhotoInfoOuterClass";
 
-import "FleurFairV2PhotoPosData.proto";
+import "Vector.proto";
 
 message FleurFairV2PhotoInfo {
-  repeated FleurFairV2PhotoPosData photo_pos_data_list = 1;
+  message PhotoPosDataEntry {
+    uint32 pos_id = 1;
+    bool is_open = 2;
+    uint32 open_time = 3;
+    Vector center = 4;
+    bool is_view = 5;
+  }
+  repeated FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;
 }

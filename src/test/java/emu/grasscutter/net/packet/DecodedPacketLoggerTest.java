@@ -37,7 +37,7 @@ final class DecodedPacketLoggerTest {
 
         assertFalse(decodedOnly.contains("rawWireFields="));
         assertTrue(decodedAndRaw.contains("entity_id: 42"));
-        assertTrue(decodedAndRaw.contains("rawWireFields=#5=varint(42)"));
+        assertTrue(decodedAndRaw.contains("rawWireFields=#15=varint(42)"));
     }
 
     @Test

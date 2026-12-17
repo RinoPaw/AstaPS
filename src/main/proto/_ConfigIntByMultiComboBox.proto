@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PGPMEDOFHPP.proto";
+
+message _ConfigIntByMultiComboBox {
+  repeated string HBLIKGHCJAD = 1;
+  repeated PGPMEDOFHPP NPNDGNFPHHC = 2;
+}

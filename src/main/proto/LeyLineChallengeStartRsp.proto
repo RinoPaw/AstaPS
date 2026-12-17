@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27833
+message LeyLineChallengeStartRsp {
+  int32 retcode = 1;
+  repeated uint32 EAAGCMNMDEH = 6;
+  repeated uint32 avatar_id_list = 7;
+}

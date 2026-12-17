@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GalleryElectroherculesBattleStartParam.proto";
+import "GalleryFlowerStartParam.proto";
+
+// CmdId: 7523
+message GalleryStartNotify {
+  uint32 start_time = 1;
+  uint32 gallery_id = 2;
+  uint32 owner_uid = 8;
+  uint32 player_count = 10;
+  uint32 end_time = 13;
+  oneof detail {
+    GalleryFlowerStartParam flower_start_param = 3;
+    GalleryElectroherculesBattleStartParam electrohercules_start_param = 14;
+  }
+}

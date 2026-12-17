@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "UgcType.proto";
 
+// CmdId: 8516
 message CheckUgcUpdateReq {
-  UgcType ugc_type = 15;
+  UgcType ugc_type = 4;
 }

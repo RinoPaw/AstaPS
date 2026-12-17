@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_PinName.proto";
+
+message _ConfigPinVisibilityController {
+  _PinName OEABGPOGDNI = 1;
+  _PinName HJELOFINNIP = 2;
+  uint32 JHNCDBHBMFB = 3;
+  uint32 NCMKBCJFMCA = 4;
+}

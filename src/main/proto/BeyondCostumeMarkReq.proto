@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 1873
+message BeyondCostumeMarkReq {
+  bool NMJFHEMANGK = 3;
+  uint32 costume_id = 7;
+  uint32 DJPBDGMCMBB = 9;
+  uint32 GGHJOPBGLPC = 15;
+}

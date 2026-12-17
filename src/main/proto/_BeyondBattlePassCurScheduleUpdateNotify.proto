@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "_BeyondBattlePassSchedule.proto";
 
+// CmdId: 4299
 message _BeyondBattlePassCurScheduleUpdateNotify {
-  _BeyondBattlePassSchedule cur_schedule = 11;
-  uint32 GOKJFDPPOHF = 8;
-  bool _have_cur_beyond_schedule = 1;
+  bool _have_cur_beyond_schedule = 5;
+  _BeyondBattlePassSchedule cur_schedule = 6;
+  uint32 battle_pass_id = 15;
 }

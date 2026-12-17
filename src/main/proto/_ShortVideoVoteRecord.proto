@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _ShortVideoVoteRecord {
-  uint64 key = 6;
-  uint32 value = 10;
+  uint64 key = 4;
+  uint32 value = 15;
 }

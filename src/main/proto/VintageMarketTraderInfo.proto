@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "ItemParam.proto";
 
 message VintageMarketTraderInfo {
-  repeated ItemParam available_item_list = 2;
   uint32 trader_id = 1;
+  repeated ItemParam available_item_list = 2;
 }

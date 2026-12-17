@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MatchType.proto";
+
+// CmdId: 2017
+message PlayerGuestConfirmMatchReq {
+  MatchType match_type = 14;
+  bool is_agreed = 15;
+}

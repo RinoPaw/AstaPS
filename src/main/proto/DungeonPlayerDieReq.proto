@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "PlayerDieType.proto";
 
+// CmdId: 29293
 message DungeonPlayerDieReq {
-  uint32 dungeon_id = 6;
-  PlayerDieType die_type = 11;
+  uint32 dungeon_id = 2;
+  PlayerDieType die_type = 15;
 }

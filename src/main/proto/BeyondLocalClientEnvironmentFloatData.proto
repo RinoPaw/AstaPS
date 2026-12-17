@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalTimePointInfoFloatData.proto";
+
+message BeyondLocalClientEnvironmentFloatData {
+  int32 value_type = 1;
+  float input_value = 2;
+  repeated BeyondLocalTimePointInfoFloatData time_point_list = 3;
+}

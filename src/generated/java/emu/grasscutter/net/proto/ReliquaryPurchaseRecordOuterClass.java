@@ -31,16 +31,16 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 purchase_count = 9;</code>
-     * @return The purchaseCount.
-     */
-    int getPurchaseCount();
-
-    /**
-     * <code>uint32 reliquary_set_id = 15;</code>
+     * <code>uint32 reliquary_set_id = 4;</code>
      * @return The reliquarySetId.
      */
     int getReliquarySetId();
+
+    /**
+     * <code>uint32 purchase_count = 11;</code>
+     * @return The purchaseCount.
+     */
+    int getPurchaseCount();
   }
   /**
    * Protobuf type {@code ReliquaryPurchaseRecord}
@@ -84,26 +84,26 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.class, emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.Builder.class);
     }
 
-    public static final int PURCHASE_COUNT_FIELD_NUMBER = 9;
-    private int purchaseCount_ = 0;
-    /**
-     * <code>uint32 purchase_count = 9;</code>
-     * @return The purchaseCount.
-     */
-    @java.lang.Override
-    public int getPurchaseCount() {
-      return purchaseCount_;
-    }
-
-    public static final int RELIQUARY_SET_ID_FIELD_NUMBER = 15;
+    public static final int RELIQUARY_SET_ID_FIELD_NUMBER = 4;
     private int reliquarySetId_ = 0;
     /**
-     * <code>uint32 reliquary_set_id = 15;</code>
+     * <code>uint32 reliquary_set_id = 4;</code>
      * @return The reliquarySetId.
      */
     @java.lang.Override
     public int getReliquarySetId() {
       return reliquarySetId_;
+    }
+
+    public static final int PURCHASE_COUNT_FIELD_NUMBER = 11;
+    private int purchaseCount_ = 0;
+    /**
+     * <code>uint32 purchase_count = 11;</code>
+     * @return The purchaseCount.
+     */
+    @java.lang.Override
+    public int getPurchaseCount() {
+      return purchaseCount_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (purchaseCount_ != 0) {
-        output.writeUInt32(9, purchaseCount_);
-      }
       if (reliquarySetId_ != 0) {
-        output.writeUInt32(15, reliquarySetId_);
+        output.writeUInt32(4, reliquarySetId_);
+      }
+      if (purchaseCount_ != 0) {
+        output.writeUInt32(11, purchaseCount_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (purchaseCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, purchaseCount_);
-      }
       if (reliquarySetId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, reliquarySetId_);
+          .computeUInt32Size(4, reliquarySetId_);
+      }
+      if (purchaseCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, purchaseCount_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord other = (emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord) obj;
 
-      if (getPurchaseCount()
-          != other.getPurchaseCount()) return false;
       if (getReliquarySetId()
           != other.getReliquarySetId()) return false;
+      if (getPurchaseCount()
+          != other.getPurchaseCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PURCHASE_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getPurchaseCount();
       hash = (37 * hash) + RELIQUARY_SET_ID_FIELD_NUMBER;
       hash = (53 * hash) + getReliquarySetId();
+      hash = (37 * hash) + PURCHASE_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getPurchaseCount();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        purchaseCount_ = 0;
         reliquarySetId_ = 0;
+        purchaseCount_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.purchaseCount_ = purchaseCount_;
+          result.reliquarySetId_ = reliquarySetId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.reliquarySetId_ = reliquarySetId_;
+          result.purchaseCount_ = purchaseCount_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord other) {
         if (other == emu.grasscutter.net.proto.ReliquaryPurchaseRecordOuterClass.ReliquaryPurchaseRecord.getDefaultInstance()) return this;
-        if (other.getPurchaseCount() != 0) {
-          setPurchaseCount(other.getPurchaseCount());
-        }
         if (other.getReliquarySetId() != 0) {
           setReliquarySetId(other.getReliquarySetId());
+        }
+        if (other.getPurchaseCount() != 0) {
+          setPurchaseCount(other.getPurchaseCount());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +397,16 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 72: {
-                purchaseCount_ = input.readUInt32();
+              case 32: {
+                reliquarySetId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 120: {
-                reliquarySetId_ = input.readUInt32();
+              } // case 32
+              case 88: {
+                purchaseCount_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +424,9 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private int purchaseCount_ ;
-      /**
-       * <code>uint32 purchase_count = 9;</code>
-       * @return The purchaseCount.
-       */
-      @java.lang.Override
-      public int getPurchaseCount() {
-        return purchaseCount_;
-      }
-      /**
-       * <code>uint32 purchase_count = 9;</code>
-       * @param value The purchaseCount to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPurchaseCount(int value) {
-
-        purchaseCount_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 purchase_count = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPurchaseCount() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        purchaseCount_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int reliquarySetId_ ;
       /**
-       * <code>uint32 reliquary_set_id = 15;</code>
+       * <code>uint32 reliquary_set_id = 4;</code>
        * @return The reliquarySetId.
        */
       @java.lang.Override
@@ -466,24 +434,56 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
         return reliquarySetId_;
       }
       /**
-       * <code>uint32 reliquary_set_id = 15;</code>
+       * <code>uint32 reliquary_set_id = 4;</code>
        * @param value The reliquarySetId to set.
        * @return This builder for chaining.
        */
       public Builder setReliquarySetId(int value) {
 
         reliquarySetId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reliquary_set_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReliquarySetId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        reliquarySetId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int purchaseCount_ ;
+      /**
+       * <code>uint32 purchase_count = 11;</code>
+       * @return The purchaseCount.
+       */
+      @java.lang.Override
+      public int getPurchaseCount() {
+        return purchaseCount_;
+      }
+      /**
+       * <code>uint32 purchase_count = 11;</code>
+       * @param value The purchaseCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPurchaseCount(int value) {
+
+        purchaseCount_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 reliquary_set_id = 15;</code>
+       * <code>uint32 purchase_count = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearReliquarySetId() {
+      public Builder clearPurchaseCount() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        reliquarySetId_ = 0;
+        purchaseCount_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035ReliquaryPurchaseRecord.proto\"K\n\027Reliq" +
-      "uaryPurchaseRecord\022\026\n\016purchase_count\030\t \001" +
-      "(\r\022\030\n\020reliquary_set_id\030\017 \001(\rB\033\n\031emu.gras" +
+      "uaryPurchaseRecord\022\030\n\020reliquary_set_id\030\004" +
+      " \001(\r\022\026\n\016purchase_count\030\013 \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class ReliquaryPurchaseRecordOuterClass extends com.google.protobuf
     internal_static_ReliquaryPurchaseRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ReliquaryPurchaseRecord_descriptor,
-        new java.lang.String[] { "PurchaseCount", "ReliquarySetId", });
+        new java.lang.String[] { "ReliquarySetId", "PurchaseCount", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

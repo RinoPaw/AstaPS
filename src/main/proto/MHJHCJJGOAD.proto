@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message MHJHCJJGOAD {
-  uint32 POBNCEDDLGD = 13;
-  uint32 progress = 15;
-}

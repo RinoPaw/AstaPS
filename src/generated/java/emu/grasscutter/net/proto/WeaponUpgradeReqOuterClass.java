@@ -31,53 +31,57 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 target_weapon_guid = 15;</code>
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
+        getItemParamListList();
+    /**
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index);
+    /**
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    int getItemParamListCount();
+    /**
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getItemParamListOrBuilderList();
+    /**
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
+        int index);
+
+    /**
+     * <code>uint64 target_weapon_guid = 5;</code>
      * @return The targetWeaponGuid.
      */
     long getTargetWeaponGuid();
 
     /**
-     * <code>repeated uint64 food_weapon_guid_list = 2;</code>
+     * <code>repeated uint64 food_weapon_guid_list = 14;</code>
      * @return A list containing the foodWeaponGuidList.
      */
     java.util.List<java.lang.Long> getFoodWeaponGuidListList();
     /**
-     * <code>repeated uint64 food_weapon_guid_list = 2;</code>
+     * <code>repeated uint64 food_weapon_guid_list = 14;</code>
      * @return The count of foodWeaponGuidList.
      */
     int getFoodWeaponGuidListCount();
     /**
-     * <code>repeated uint64 food_weapon_guid_list = 2;</code>
+     * <code>repeated uint64 food_weapon_guid_list = 14;</code>
      * @param index The index of the element to return.
      * @return The foodWeaponGuidList at the given index.
      */
     long getFoodWeaponGuidList(int index);
-
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
-        getItemParamListList();
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index);
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    int getItemParamListCount();
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getItemParamListOrBuilderList();
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
-        int index);
   }
   /**
+   * <pre>
+   * CmdId: 26435
+   * </pre>
+   *
    * Protobuf type {@code WeaponUpgradeReq}
    */
   public static final class WeaponUpgradeReq extends
@@ -99,8 +103,8 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private WeaponUpgradeReq() {
-      foodWeaponGuidList_ = emptyLongList();
       itemParamList_ = java.util.Collections.emptyList();
+      foodWeaponGuidList_ = emptyLongList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -121,10 +125,51 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.WeaponUpgradeReqOuterClass.WeaponUpgradeReq.class, emu.grasscutter.net.proto.WeaponUpgradeReqOuterClass.WeaponUpgradeReq.Builder.class);
     }
 
-    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 15;
+    public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_;
+    /**
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemParamListList() {
+      return itemParamList_;
+    }
+    /**
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getItemParamListOrBuilderList() {
+      return itemParamList_;
+    }
+    /**
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    @java.lang.Override
+    public int getItemParamListCount() {
+      return itemParamList_.size();
+    }
+    /**
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index) {
+      return itemParamList_.get(index);
+    }
+    /**
+     * <code>repeated .ItemParam item_param_list = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
+        int index) {
+      return itemParamList_.get(index);
+    }
+
+    public static final int TARGET_WEAPON_GUID_FIELD_NUMBER = 5;
     private long targetWeaponGuid_ = 0L;
     /**
-     * <code>uint64 target_weapon_guid = 15;</code>
+     * <code>uint64 target_weapon_guid = 5;</code>
      * @return The targetWeaponGuid.
      */
     @java.lang.Override
@@ -132,12 +177,12 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       return targetWeaponGuid_;
     }
 
-    public static final int FOOD_WEAPON_GUID_LIST_FIELD_NUMBER = 2;
+    public static final int FOOD_WEAPON_GUID_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList foodWeaponGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 food_weapon_guid_list = 2;</code>
+     * <code>repeated uint64 food_weapon_guid_list = 14;</code>
      * @return A list containing the foodWeaponGuidList.
      */
     @java.lang.Override
@@ -146,14 +191,14 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       return foodWeaponGuidList_;
     }
     /**
-     * <code>repeated uint64 food_weapon_guid_list = 2;</code>
+     * <code>repeated uint64 food_weapon_guid_list = 14;</code>
      * @return The count of foodWeaponGuidList.
      */
     public int getFoodWeaponGuidListCount() {
       return foodWeaponGuidList_.size();
     }
     /**
-     * <code>repeated uint64 food_weapon_guid_list = 2;</code>
+     * <code>repeated uint64 food_weapon_guid_list = 14;</code>
      * @param index The index of the element to return.
      * @return The foodWeaponGuidList at the given index.
      */
@@ -161,47 +206,6 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       return foodWeaponGuidList_.getLong(index);
     }
     private int foodWeaponGuidListMemoizedSerializedSize = -1;
-
-    public static final int ITEM_PARAM_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_;
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemParamListList() {
-      return itemParamList_;
-    }
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getItemParamListOrBuilderList() {
-      return itemParamList_;
-    }
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    @java.lang.Override
-    public int getItemParamListCount() {
-      return itemParamList_.size();
-    }
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index) {
-      return itemParamList_.get(index);
-    }
-    /**
-     * <code>repeated .ItemParam item_param_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
-        int index) {
-      return itemParamList_.get(index);
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -218,23 +222,36 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      for (int i = 0; i < itemParamList_.size(); i++) {
+        output.writeMessage(2, itemParamList_.get(i));
+      }
+      if (targetWeaponGuid_ != 0L) {
+        output.writeUInt64(5, targetWeaponGuid_);
+      }
       if (getFoodWeaponGuidListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(foodWeaponGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < foodWeaponGuidList_.size(); i++) {
         output.writeUInt64NoTag(foodWeaponGuidList_.getLong(i));
       }
-      for (int i = 0; i < itemParamList_.size(); i++) {
-        output.writeMessage(11, itemParamList_.get(i));
-      }
-      if (targetWeaponGuid_ != 0L) {
-        output.writeUInt64(15, targetWeaponGuid_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = itemParamList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(itemParamList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (targetWeaponGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(5, targetWeaponGuid_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < foodWeaponGuidList_.size(); i++) {
@@ -248,19 +265,6 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
               .computeInt32SizeNoTag(dataSize);
         }
         foodWeaponGuidListMemoizedSerializedSize = dataSize;
-      }
-
-          {
-            final int count = itemParamList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(itemParamList_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (targetWeaponGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(15, targetWeaponGuid_);
       }
       return size;
     }
@@ -286,12 +290,12 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.WeaponUpgradeReqOuterClass.WeaponUpgradeReq other = (emu.grasscutter.net.proto.WeaponUpgradeReqOuterClass.WeaponUpgradeReq) obj;
 
+      if (!getItemParamListList()
+          .equals(other.getItemParamListList())) return false;
       if (getTargetWeaponGuid()
           != other.getTargetWeaponGuid()) return false;
       if (!getFoodWeaponGuidListList()
           .equals(other.getFoodWeaponGuidListList())) return false;
-      if (!getItemParamListList()
-          .equals(other.getItemParamListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -303,16 +307,16 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (getItemParamListCount() > 0) {
+        hash = (37 * hash) + ITEM_PARAM_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getItemParamListList().hashCode();
+      }
       hash = (37 * hash) + TARGET_WEAPON_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getTargetWeaponGuid());
       if (getFoodWeaponGuidListCount() > 0) {
         hash = (37 * hash) + FOOD_WEAPON_GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getFoodWeaponGuidListList().hashCode();
-      }
-      if (getItemParamListCount() > 0) {
-        hash = (37 * hash) + ITEM_PARAM_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getItemParamListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -412,6 +416,10 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26435
+     * </pre>
+     *
      * Protobuf type {@code WeaponUpgradeReq}
      */
     public static final class Builder extends
@@ -445,15 +453,15 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        targetWeaponGuid_ = 0L;
-        foodWeaponGuidList_ = emptyLongList();
         if (itemParamListBuilder_ == null) {
           itemParamList_ = java.util.Collections.emptyList();
         } else {
           itemParamList_ = null;
           itemParamListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
+        targetWeaponGuid_ = 0L;
+        foodWeaponGuidList_ = emptyLongList();
         return this;
       }
 
@@ -488,9 +496,9 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.WeaponUpgradeReqOuterClass.WeaponUpgradeReq result) {
         if (itemParamListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             itemParamList_ = java.util.Collections.unmodifiableList(itemParamList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.itemParamList_ = itemParamList_;
         } else {
@@ -500,10 +508,10 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.WeaponUpgradeReqOuterClass.WeaponUpgradeReq result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.targetWeaponGuid_ = targetWeaponGuid_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           foodWeaponGuidList_.makeImmutable();
           result.foodWeaponGuidList_ = foodWeaponGuidList_;
         }
@@ -521,25 +529,11 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WeaponUpgradeReqOuterClass.WeaponUpgradeReq other) {
         if (other == emu.grasscutter.net.proto.WeaponUpgradeReqOuterClass.WeaponUpgradeReq.getDefaultInstance()) return this;
-        if (other.getTargetWeaponGuid() != 0L) {
-          setTargetWeaponGuid(other.getTargetWeaponGuid());
-        }
-        if (!other.foodWeaponGuidList_.isEmpty()) {
-          if (foodWeaponGuidList_.isEmpty()) {
-            foodWeaponGuidList_ = other.foodWeaponGuidList_;
-            foodWeaponGuidList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureFoodWeaponGuidListIsMutable();
-            foodWeaponGuidList_.addAll(other.foodWeaponGuidList_);
-          }
-          onChanged();
-        }
         if (itemParamListBuilder_ == null) {
           if (!other.itemParamList_.isEmpty()) {
             if (itemParamList_.isEmpty()) {
               itemParamList_ = other.itemParamList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureItemParamListIsMutable();
               itemParamList_.addAll(other.itemParamList_);
@@ -552,7 +546,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
               itemParamListBuilder_.dispose();
               itemParamListBuilder_ = null;
               itemParamList_ = other.itemParamList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000001);
               itemParamListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetItemParamListFieldBuilder() : null;
@@ -560,6 +554,20 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
               itemParamListBuilder_.addAllMessages(other.itemParamList_);
             }
           }
+        }
+        if (other.getTargetWeaponGuid() != 0L) {
+          setTargetWeaponGuid(other.getTargetWeaponGuid());
+        }
+        if (!other.foodWeaponGuidList_.isEmpty()) {
+          if (foodWeaponGuidList_.isEmpty()) {
+            foodWeaponGuidList_ = other.foodWeaponGuidList_;
+            foodWeaponGuidList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureFoodWeaponGuidListIsMutable();
+            foodWeaponGuidList_.addAll(other.foodWeaponGuidList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -585,23 +593,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 16: {
-                long v = input.readUInt64();
-                ensureFoodWeaponGuidListIsMutable();
-                foodWeaponGuidList_.addLong(v);
-                break;
-              } // case 16
               case 18: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureFoodWeaponGuidListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  foodWeaponGuidList_.addLong(input.readUInt64());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 18
-              case 90: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -613,12 +605,28 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
                   itemParamListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 90
-              case 120: {
+              } // case 18
+              case 40: {
                 targetWeaponGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 40
+              case 112: {
+                long v = input.readUInt64();
+                ensureFoodWeaponGuidListIsMutable();
+                foodWeaponGuidList_.addLong(v);
+                break;
+              } // case 112
+              case 114: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureFoodWeaponGuidListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  foodWeaponGuidList_.addLong(input.readUInt64());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -636,128 +644,12 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private long targetWeaponGuid_ ;
-      /**
-       * <code>uint64 target_weapon_guid = 15;</code>
-       * @return The targetWeaponGuid.
-       */
-      @java.lang.Override
-      public long getTargetWeaponGuid() {
-        return targetWeaponGuid_;
-      }
-      /**
-       * <code>uint64 target_weapon_guid = 15;</code>
-       * @param value The targetWeaponGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetWeaponGuid(long value) {
-
-        targetWeaponGuid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 target_weapon_guid = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetWeaponGuid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        targetWeaponGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.LongList foodWeaponGuidList_ = emptyLongList();
-      private void ensureFoodWeaponGuidListIsMutable() {
-        if (!foodWeaponGuidList_.isModifiable()) {
-          foodWeaponGuidList_ = makeMutableCopy(foodWeaponGuidList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint64 food_weapon_guid_list = 2;</code>
-       * @return A list containing the foodWeaponGuidList.
-       */
-      public java.util.List<java.lang.Long>
-          getFoodWeaponGuidListList() {
-        foodWeaponGuidList_.makeImmutable();
-        return foodWeaponGuidList_;
-      }
-      /**
-       * <code>repeated uint64 food_weapon_guid_list = 2;</code>
-       * @return The count of foodWeaponGuidList.
-       */
-      public int getFoodWeaponGuidListCount() {
-        return foodWeaponGuidList_.size();
-      }
-      /**
-       * <code>repeated uint64 food_weapon_guid_list = 2;</code>
-       * @param index The index of the element to return.
-       * @return The foodWeaponGuidList at the given index.
-       */
-      public long getFoodWeaponGuidList(int index) {
-        return foodWeaponGuidList_.getLong(index);
-      }
-      /**
-       * <code>repeated uint64 food_weapon_guid_list = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The foodWeaponGuidList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFoodWeaponGuidList(
-          int index, long value) {
-
-        ensureFoodWeaponGuidListIsMutable();
-        foodWeaponGuidList_.setLong(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 food_weapon_guid_list = 2;</code>
-       * @param value The foodWeaponGuidList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addFoodWeaponGuidList(long value) {
-
-        ensureFoodWeaponGuidListIsMutable();
-        foodWeaponGuidList_.addLong(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 food_weapon_guid_list = 2;</code>
-       * @param values The foodWeaponGuidList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllFoodWeaponGuidList(
-          java.lang.Iterable<? extends java.lang.Long> values) {
-        ensureFoodWeaponGuidListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, foodWeaponGuidList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 food_weapon_guid_list = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFoodWeaponGuidList() {
-        foodWeaponGuidList_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemParamList_ =
         java.util.Collections.emptyList();
       private void ensureItemParamListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           itemParamList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(itemParamList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -765,7 +657,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemParamListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemParamListList() {
         if (itemParamListBuilder_ == null) {
@@ -775,7 +667,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public int getItemParamListCount() {
         if (itemParamListBuilder_ == null) {
@@ -785,7 +677,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParamList(int index) {
         if (itemParamListBuilder_ == null) {
@@ -795,7 +687,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public Builder setItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -810,7 +702,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public Builder setItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -824,7 +716,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public Builder addItemParamList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemParamListBuilder_ == null) {
@@ -838,7 +730,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public Builder addItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -853,7 +745,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public Builder addItemParamList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -867,7 +759,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public Builder addItemParamList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -881,7 +773,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public Builder addAllItemParamList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -896,12 +788,12 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public Builder clearItemParamList() {
         if (itemParamListBuilder_ == null) {
           itemParamList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           itemParamListBuilder_.clear();
@@ -909,7 +801,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public Builder removeItemParamList(int index) {
         if (itemParamListBuilder_ == null) {
@@ -922,14 +814,14 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemParamListBuilder(
           int index) {
         return internalGetItemParamListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamListOrBuilder(
           int index) {
@@ -939,7 +831,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemParamListOrBuilderList() {
@@ -950,14 +842,14 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemParamListBuilder() {
         return internalGetItemParamListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemParamListBuilder(
           int index) {
@@ -965,7 +857,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_param_list = 11;</code>
+       * <code>repeated .ItemParam item_param_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemParamListBuilderList() {
@@ -978,12 +870,128 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
           itemParamListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   itemParamList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           itemParamList_ = null;
         }
         return itemParamListBuilder_;
+      }
+
+      private long targetWeaponGuid_ ;
+      /**
+       * <code>uint64 target_weapon_guid = 5;</code>
+       * @return The targetWeaponGuid.
+       */
+      @java.lang.Override
+      public long getTargetWeaponGuid() {
+        return targetWeaponGuid_;
+      }
+      /**
+       * <code>uint64 target_weapon_guid = 5;</code>
+       * @param value The targetWeaponGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetWeaponGuid(long value) {
+
+        targetWeaponGuid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 target_weapon_guid = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetWeaponGuid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        targetWeaponGuid_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.LongList foodWeaponGuidList_ = emptyLongList();
+      private void ensureFoodWeaponGuidListIsMutable() {
+        if (!foodWeaponGuidList_.isModifiable()) {
+          foodWeaponGuidList_ = makeMutableCopy(foodWeaponGuidList_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint64 food_weapon_guid_list = 14;</code>
+       * @return A list containing the foodWeaponGuidList.
+       */
+      public java.util.List<java.lang.Long>
+          getFoodWeaponGuidListList() {
+        foodWeaponGuidList_.makeImmutable();
+        return foodWeaponGuidList_;
+      }
+      /**
+       * <code>repeated uint64 food_weapon_guid_list = 14;</code>
+       * @return The count of foodWeaponGuidList.
+       */
+      public int getFoodWeaponGuidListCount() {
+        return foodWeaponGuidList_.size();
+      }
+      /**
+       * <code>repeated uint64 food_weapon_guid_list = 14;</code>
+       * @param index The index of the element to return.
+       * @return The foodWeaponGuidList at the given index.
+       */
+      public long getFoodWeaponGuidList(int index) {
+        return foodWeaponGuidList_.getLong(index);
+      }
+      /**
+       * <code>repeated uint64 food_weapon_guid_list = 14;</code>
+       * @param index The index to set the value at.
+       * @param value The foodWeaponGuidList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFoodWeaponGuidList(
+          int index, long value) {
+
+        ensureFoodWeaponGuidListIsMutable();
+        foodWeaponGuidList_.setLong(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 food_weapon_guid_list = 14;</code>
+       * @param value The foodWeaponGuidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addFoodWeaponGuidList(long value) {
+
+        ensureFoodWeaponGuidListIsMutable();
+        foodWeaponGuidList_.addLong(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 food_weapon_guid_list = 14;</code>
+       * @param values The foodWeaponGuidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllFoodWeaponGuidList(
+          java.lang.Iterable<? extends java.lang.Long> values) {
+        ensureFoodWeaponGuidListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, foodWeaponGuidList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 food_weapon_guid_list = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFoodWeaponGuidList() {
+        foodWeaponGuidList_ = emptyLongList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:WeaponUpgradeReq)
@@ -1052,11 +1060,10 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026WeaponUpgradeReq.proto\032\017ItemParam.prot" +
-      "o\"r\n\020WeaponUpgradeReq\022\032\n\022target_weapon_g" +
-      "uid\030\017 \001(\004\022\035\n\025food_weapon_guid_list\030\002 \003(\004" +
-      "\022#\n\017item_param_list\030\013 \003(\0132\n.ItemParamB7\n" +
-      "\031emu.grasscutter.net.protoB\032WeaponUpgrad" +
-      "eReqOuterClassb\006proto3"
+      "o\"r\n\020WeaponUpgradeReq\022#\n\017item_param_list" +
+      "\030\002 \003(\0132\n.ItemParam\022\032\n\022target_weapon_guid" +
+      "\030\005 \001(\004\022\035\n\025food_weapon_guid_list\030\016 \003(\004B\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1068,7 +1075,7 @@ public final class WeaponUpgradeReqOuterClass extends com.google.protobuf.Genera
     internal_static_WeaponUpgradeReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WeaponUpgradeReq_descriptor,
-        new java.lang.String[] { "TargetWeaponGuid", "FoodWeaponGuidList", "ItemParamList", });
+        new java.lang.String[] { "ItemParamList", "TargetWeaponGuid", "FoodWeaponGuidList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

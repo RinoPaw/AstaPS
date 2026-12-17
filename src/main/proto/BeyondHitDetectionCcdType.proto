@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondHitDetectionCcdType {
+  BeyondHitDetectionCcdType_ONLY_HIGH_SPEED = 0;
+  BeyondHitDetectionCcdType_ALWAYS = 1;
+}

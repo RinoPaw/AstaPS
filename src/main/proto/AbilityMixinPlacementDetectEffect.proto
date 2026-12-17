@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinPlacementDetectEffect {
+  uint32 PEFJFGCENKJ = 2;
+  uint32 entity_id = 5;
+}

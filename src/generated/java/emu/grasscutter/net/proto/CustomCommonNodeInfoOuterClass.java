@@ -31,6 +31,30 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int32 parent_index = 1;</code>
+     * @return The parentIndex.
+     */
+    int getParentIndex();
+
+    /**
+     * <code>uint32 config_id = 2;</code>
+     * @return The configId.
+     */
+    int getConfigId();
+
+    /**
+     * <code>string slot_identifier = 3;</code>
+     * @return The slotIdentifier.
+     */
+    java.lang.String getSlotIdentifier();
+    /**
+     * <code>string slot_identifier = 3;</code>
+     * @return The bytes for slotIdentifier.
+     */
+    com.google.protobuf.ByteString
+        getSlotIdentifierBytes();
+
+    /**
      * <code>repeated int32 param_list = 4;</code>
      * @return A list containing the paramList.
      */
@@ -46,30 +70,6 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
      * @return The paramList at the given index.
      */
     int getParamList(int index);
-
-    /**
-     * <code>string slot_identifier = 3;</code>
-     * @return The slotIdentifier.
-     */
-    java.lang.String getSlotIdentifier();
-    /**
-     * <code>string slot_identifier = 3;</code>
-     * @return The bytes for slotIdentifier.
-     */
-    com.google.protobuf.ByteString
-        getSlotIdentifierBytes();
-
-    /**
-     * <code>uint32 config_id = 2;</code>
-     * @return The configId.
-     */
-    int getConfigId();
-
-    /**
-     * <code>int32 parent_index = 1;</code>
-     * @return The parentIndex.
-     */
-    int getParentIndex();
   }
   /**
    * Protobuf type {@code CustomCommonNodeInfo}
@@ -93,8 +93,8 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private CustomCommonNodeInfo() {
-      paramList_ = emptyIntList();
       slotIdentifier_ = "";
+      paramList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,35 +115,27 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.class, emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.Builder.class);
     }
 
-    public static final int PARAM_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList paramList_ =
-        emptyIntList();
+    public static final int PARENT_INDEX_FIELD_NUMBER = 1;
+    private int parentIndex_ = 0;
     /**
-     * <code>repeated int32 param_list = 4;</code>
-     * @return A list containing the paramList.
+     * <code>int32 parent_index = 1;</code>
+     * @return The parentIndex.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getParamListList() {
-      return paramList_;
+    public int getParentIndex() {
+      return parentIndex_;
     }
+
+    public static final int CONFIG_ID_FIELD_NUMBER = 2;
+    private int configId_ = 0;
     /**
-     * <code>repeated int32 param_list = 4;</code>
-     * @return The count of paramList.
+     * <code>uint32 config_id = 2;</code>
+     * @return The configId.
      */
-    public int getParamListCount() {
-      return paramList_.size();
+    @java.lang.Override
+    public int getConfigId() {
+      return configId_;
     }
-    /**
-     * <code>repeated int32 param_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The paramList at the given index.
-     */
-    public int getParamList(int index) {
-      return paramList_.getInt(index);
-    }
-    private int paramListMemoizedSerializedSize = -1;
 
     public static final int SLOT_IDENTIFIER_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
@@ -184,27 +176,35 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
       }
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 2;
-    private int configId_ = 0;
+    public static final int PARAM_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList paramList_ =
+        emptyIntList();
     /**
-     * <code>uint32 config_id = 2;</code>
-     * @return The configId.
+     * <code>repeated int32 param_list = 4;</code>
+     * @return A list containing the paramList.
      */
     @java.lang.Override
-    public int getConfigId() {
-      return configId_;
+    public java.util.List<java.lang.Integer>
+        getParamListList() {
+      return paramList_;
     }
-
-    public static final int PARENT_INDEX_FIELD_NUMBER = 1;
-    private int parentIndex_ = 0;
     /**
-     * <code>int32 parent_index = 1;</code>
-     * @return The parentIndex.
+     * <code>repeated int32 param_list = 4;</code>
+     * @return The count of paramList.
      */
-    @java.lang.Override
-    public int getParentIndex() {
-      return parentIndex_;
+    public int getParamListCount() {
+      return paramList_.size();
     }
+    /**
+     * <code>repeated int32 param_list = 4;</code>
+     * @param index The index of the element to return.
+     * @return The paramList at the given index.
+     */
+    public int getParamList(int index) {
+      return paramList_.getInt(index);
+    }
+    private int paramListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -290,14 +290,14 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo other = (emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo) obj;
 
-      if (!getParamListList()
-          .equals(other.getParamListList())) return false;
-      if (!getSlotIdentifier()
-          .equals(other.getSlotIdentifier())) return false;
-      if (getConfigId()
-          != other.getConfigId()) return false;
       if (getParentIndex()
           != other.getParentIndex()) return false;
+      if (getConfigId()
+          != other.getConfigId()) return false;
+      if (!getSlotIdentifier()
+          .equals(other.getSlotIdentifier())) return false;
+      if (!getParamListList()
+          .equals(other.getParamListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -309,16 +309,16 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PARENT_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getParentIndex();
+      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigId();
+      hash = (37 * hash) + SLOT_IDENTIFIER_FIELD_NUMBER;
+      hash = (53 * hash) + getSlotIdentifier().hashCode();
       if (getParamListCount() > 0) {
         hash = (37 * hash) + PARAM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getParamListList().hashCode();
       }
-      hash = (37 * hash) + SLOT_IDENTIFIER_FIELD_NUMBER;
-      hash = (53 * hash) + getSlotIdentifier().hashCode();
-      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getConfigId();
-      hash = (37 * hash) + PARENT_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getParentIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -450,10 +450,10 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        paramList_ = emptyIntList();
-        slotIdentifier_ = "";
-        configId_ = 0;
         parentIndex_ = 0;
+        configId_ = 0;
+        slotIdentifier_ = "";
+        paramList_ = emptyIntList();
         return this;
       }
 
@@ -488,17 +488,17 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          paramList_.makeImmutable();
-          result.paramList_ = paramList_;
+          result.parentIndex_ = parentIndex_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.slotIdentifier_ = slotIdentifier_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.configId_ = configId_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.slotIdentifier_ = slotIdentifier_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.parentIndex_ = parentIndex_;
+          paramList_.makeImmutable();
+          result.paramList_ = paramList_;
         }
       }
 
@@ -514,27 +514,27 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo other) {
         if (other == emu.grasscutter.net.proto.CustomCommonNodeInfoOuterClass.CustomCommonNodeInfo.getDefaultInstance()) return this;
+        if (other.getParentIndex() != 0) {
+          setParentIndex(other.getParentIndex());
+        }
+        if (other.getConfigId() != 0) {
+          setConfigId(other.getConfigId());
+        }
+        if (!other.getSlotIdentifier().isEmpty()) {
+          slotIdentifier_ = other.slotIdentifier_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
         if (!other.paramList_.isEmpty()) {
           if (paramList_.isEmpty()) {
             paramList_ = other.paramList_;
             paramList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000008;
           } else {
             ensureParamListIsMutable();
             paramList_.addAll(other.paramList_);
           }
           onChanged();
-        }
-        if (!other.getSlotIdentifier().isEmpty()) {
-          slotIdentifier_ = other.slotIdentifier_;
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        if (other.getConfigId() != 0) {
-          setConfigId(other.getConfigId());
-        }
-        if (other.getParentIndex() != 0) {
-          setParentIndex(other.getParentIndex());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -562,17 +562,17 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 parentIndex_ = input.readInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 configId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 slotIdentifier_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 32: {
@@ -608,86 +608,66 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
-      private void ensureParamListIsMutable() {
-        if (!paramList_.isModifiable()) {
-          paramList_ = makeMutableCopy(paramList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int parentIndex_ ;
       /**
-       * <code>repeated int32 param_list = 4;</code>
-       * @return A list containing the paramList.
+       * <code>int32 parent_index = 1;</code>
+       * @return The parentIndex.
        */
-      public java.util.List<java.lang.Integer>
-          getParamListList() {
-        paramList_.makeImmutable();
-        return paramList_;
+      @java.lang.Override
+      public int getParentIndex() {
+        return parentIndex_;
       }
       /**
-       * <code>repeated int32 param_list = 4;</code>
-       * @return The count of paramList.
-       */
-      public int getParamListCount() {
-        return paramList_.size();
-      }
-      /**
-       * <code>repeated int32 param_list = 4;</code>
-       * @param index The index of the element to return.
-       * @return The paramList at the given index.
-       */
-      public int getParamList(int index) {
-        return paramList_.getInt(index);
-      }
-      /**
-       * <code>repeated int32 param_list = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The paramList to set.
+       * <code>int32 parent_index = 1;</code>
+       * @param value The parentIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setParamList(
-          int index, int value) {
+      public Builder setParentIndex(int value) {
 
-        ensureParamListIsMutable();
-        paramList_.setInt(index, value);
+        parentIndex_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int32 param_list = 4;</code>
-       * @param value The paramList to add.
+       * <code>int32 parent_index = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addParamList(int value) {
-
-        ensureParamListIsMutable();
-        paramList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 param_list = 4;</code>
-       * @param values The paramList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllParamList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureParamListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, paramList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 param_list = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParamList() {
-        paramList_ = emptyIntList();
+      public Builder clearParentIndex() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        parentIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int configId_ ;
+      /**
+       * <code>uint32 config_id = 2;</code>
+       * @return The configId.
+       */
+      @java.lang.Override
+      public int getConfigId() {
+        return configId_;
+      }
+      /**
+       * <code>uint32 config_id = 2;</code>
+       * @param value The configId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigId(int value) {
+
+        configId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 config_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearConfigId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        configId_ = 0;
         onChanged();
         return this;
       }
@@ -735,7 +715,7 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         slotIdentifier_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -745,7 +725,7 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
        */
       public Builder clearSlotIdentifier() {
         slotIdentifier_ = getDefaultInstance().getSlotIdentifier();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -759,71 +739,91 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         slotIdentifier_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private int configId_ ;
-      /**
-       * <code>uint32 config_id = 2;</code>
-       * @return The configId.
-       */
-      @java.lang.Override
-      public int getConfigId() {
-        return configId_;
-      }
-      /**
-       * <code>uint32 config_id = 2;</code>
-       * @param value The configId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setConfigId(int value) {
-
-        configId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
-      /**
-       * <code>uint32 config_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        configId_ = 0;
-        onChanged();
-        return this;
-      }
 
-      private int parentIndex_ ;
-      /**
-       * <code>int32 parent_index = 1;</code>
-       * @return The parentIndex.
-       */
-      @java.lang.Override
-      public int getParentIndex() {
-        return parentIndex_;
+      private com.google.protobuf.Internal.IntList paramList_ = emptyIntList();
+      private void ensureParamListIsMutable() {
+        if (!paramList_.isModifiable()) {
+          paramList_ = makeMutableCopy(paramList_);
+        }
+        bitField0_ |= 0x00000008;
       }
       /**
-       * <code>int32 parent_index = 1;</code>
-       * @param value The parentIndex to set.
+       * <code>repeated int32 param_list = 4;</code>
+       * @return A list containing the paramList.
+       */
+      public java.util.List<java.lang.Integer>
+          getParamListList() {
+        paramList_.makeImmutable();
+        return paramList_;
+      }
+      /**
+       * <code>repeated int32 param_list = 4;</code>
+       * @return The count of paramList.
+       */
+      public int getParamListCount() {
+        return paramList_.size();
+      }
+      /**
+       * <code>repeated int32 param_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The paramList at the given index.
+       */
+      public int getParamList(int index) {
+        return paramList_.getInt(index);
+      }
+      /**
+       * <code>repeated int32 param_list = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The paramList to set.
        * @return This builder for chaining.
        */
-      public Builder setParentIndex(int value) {
+      public Builder setParamList(
+          int index, int value) {
 
-        parentIndex_ = value;
+        ensureParamListIsMutable();
+        paramList_.setInt(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 parent_index = 1;</code>
+       * <code>repeated int32 param_list = 4;</code>
+       * @param value The paramList to add.
        * @return This builder for chaining.
        */
-      public Builder clearParentIndex() {
+      public Builder addParamList(int value) {
+
+        ensureParamListIsMutable();
+        paramList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 param_list = 4;</code>
+       * @param values The paramList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllParamList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureParamListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, paramList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 param_list = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParamList() {
+        paramList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
-        parentIndex_ = 0;
         onChanged();
         return this;
       }
@@ -894,9 +894,9 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032CustomCommonNodeInfo.proto\"l\n\024CustomCo" +
-      "mmonNodeInfo\022\022\n\nparam_list\030\004 \003(\005\022\027\n\017slot" +
-      "_identifier\030\003 \001(\t\022\021\n\tconfig_id\030\002 \001(\r\022\024\n\014" +
-      "parent_index\030\001 \001(\005B\033\n\031emu.grasscutter.ne" +
+      "mmonNodeInfo\022\024\n\014parent_index\030\001 \001(\005\022\021\n\tco" +
+      "nfig_id\030\002 \001(\r\022\027\n\017slot_identifier\030\003 \001(\t\022\022" +
+      "\n\nparam_list\030\004 \003(\005B\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -908,7 +908,7 @@ public final class CustomCommonNodeInfoOuterClass extends com.google.protobuf.Ge
     internal_static_CustomCommonNodeInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CustomCommonNodeInfo_descriptor,
-        new java.lang.String[] { "ParamList", "SlotIdentifier", "ConfigId", "ParentIndex", });
+        new java.lang.String[] { "ParentIndex", "ConfigId", "SlotIdentifier", "ParamList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

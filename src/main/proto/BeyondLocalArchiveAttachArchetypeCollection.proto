@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalAttachArchetypeData.proto";
+
+message BeyondLocalArchiveAttachArchetypeCollection {
+  repeated BeyondLocalAttachArchetypeData KLFCEDBNIFH = 1;
+  repeated BeyondLocalAttachArchetypeData LOKFJJLFGBN = 2;
+}

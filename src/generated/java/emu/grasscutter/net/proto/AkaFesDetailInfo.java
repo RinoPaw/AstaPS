@@ -31,94 +31,94 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
-     * @return Whether the astrolabeInfo field is set.
+     * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
+     * @return Whether the dMMNOIPGLGG field is set.
      */
-    boolean hasAstrolabeInfo();
+    boolean hasDMMNOIPGLGG();
     /**
-     * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
-     * @return The astrolabeInfo.
+     * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
+     * @return The dMMNOIPGLGG.
      */
-    emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo getAstrolabeInfo();
+    emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI getDMMNOIPGLGG();
     /**
-     * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
+     * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
      */
-    emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfoOrBuilder getAstrolabeInfoOrBuilder();
+    emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKIOrBuilder getDMMNOIPGLGGOrBuilder();
 
     /**
-     * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
-     * @return Whether the archaeologyInfo field is set.
+     * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
+     * @return Whether the fIMIJDPMMGK field is set.
      */
-    boolean hasArchaeologyInfo();
+    boolean hasFIMIJDPMMGK();
     /**
-     * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
-     * @return The archaeologyInfo.
+     * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
+     * @return The fIMIJDPMMGK.
      */
-    emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo getArchaeologyInfo();
+    emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA getFIMIJDPMMGK();
     /**
-     * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
+     * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
      */
-    emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfoOrBuilder getArchaeologyInfoOrBuilder();
+    emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJAOrBuilder getFIMIJDPMMGKOrBuilder();
 
     /**
-     * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
-     * @return Whether the nJACKJJLCHN field is set.
+     * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
+     * @return Whether the iDBKOBDDENB field is set.
      */
-    boolean hasNJACKJJLCHN();
+    boolean hasIDBKOBDDENB();
     /**
-     * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
-     * @return The nJACKJJLCHN.
+     * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
+     * @return The iDBKOBDDENB.
      */
-    emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH getNJACKJJLCHN();
+    emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ getIDBKOBDDENB();
     /**
-     * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
+     * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
      */
-    emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMHOrBuilder getNJACKJJLCHNOrBuilder();
+    emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJOrBuilder getIDBKOBDDENBOrBuilder();
 
     /**
-     * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
-     * @return Whether the gFIMJAILAFF field is set.
+     * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
+     * @return Whether the oPHJOIHAGND field is set.
      */
-    boolean hasGFIMJAILAFF();
+    boolean hasOPHJOIHAGND();
     /**
-     * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
-     * @return The gFIMJAILAFF.
+     * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
+     * @return The oPHJOIHAGND.
      */
-    emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL getGFIMJAILAFF();
+    emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC getOPHJOIHAGND();
     /**
-     * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
+     * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
      */
-    emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLLOrBuilder getGFIMJAILAFFOrBuilder();
+    emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBCOrBuilder getOPHJOIHAGNDOrBuilder();
 
     /**
-     * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
-     * @return Whether the nNADFEPJILG field is set.
+     * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
+     * @return Whether the bDKLPCBKMKM field is set.
      */
-    boolean hasNNADFEPJILG();
+    boolean hasBDKLPCBKMKM();
     /**
-     * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
-     * @return The nNADFEPJILG.
+     * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
+     * @return The bDKLPCBKMKM.
      */
-    emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP getNNADFEPJILG();
+    emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG getBDKLPCBKMKM();
     /**
-     * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
+     * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
      */
-    emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDPOrBuilder getNNADFEPJILGOrBuilder();
+    emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGGOrBuilder getBDKLPCBKMKMOrBuilder();
 
     /**
-     * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
-     * @return Whether the fPCNHHHBHPF field is set.
+     * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
+     * @return Whether the kGCJHKFEAFA field is set.
      */
-    boolean hasFPCNHHHBHPF();
+    boolean hasKGCJHKFEAFA();
     /**
-     * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
-     * @return The fPCNHHHBHPF.
+     * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
+     * @return The kGCJHKFEAFA.
      */
-    emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB getFPCNHHHBHPF();
+    emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA getKGCJHKFEAFA();
     /**
-     * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
+     * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
      */
-    emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHBOrBuilder getFPCNHHHBHPFOrBuilder();
+    emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNAOrBuilder getKGCJHKFEAFAOrBuilder();
   }
   /**
    * Protobuf type {@code _AkaFesDetailInfo}
@@ -163,160 +163,160 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int ASTROLABE_INFO_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo astrolabeInfo_;
+    public static final int DMMNOIPGLGG_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI dMMNOIPGLGG_;
     /**
-     * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
-     * @return Whether the astrolabeInfo field is set.
+     * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
+     * @return Whether the dMMNOIPGLGG field is set.
      */
     @java.lang.Override
-    public boolean hasAstrolabeInfo() {
+    public boolean hasDMMNOIPGLGG() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
-     * @return The astrolabeInfo.
+     * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
+     * @return The dMMNOIPGLGG.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo getAstrolabeInfo() {
-      return astrolabeInfo_ == null ? emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.getDefaultInstance() : astrolabeInfo_;
+    public emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI getDMMNOIPGLGG() {
+      return dMMNOIPGLGG_ == null ? emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.getDefaultInstance() : dMMNOIPGLGG_;
     }
     /**
-     * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
+     * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfoOrBuilder getAstrolabeInfoOrBuilder() {
-      return astrolabeInfo_ == null ? emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.getDefaultInstance() : astrolabeInfo_;
+    public emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKIOrBuilder getDMMNOIPGLGGOrBuilder() {
+      return dMMNOIPGLGG_ == null ? emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.getDefaultInstance() : dMMNOIPGLGG_;
     }
 
-    public static final int ARCHAEOLOGY_INFO_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo archaeologyInfo_;
+    public static final int FIMIJDPMMGK_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA fIMIJDPMMGK_;
     /**
-     * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
-     * @return Whether the archaeologyInfo field is set.
+     * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
+     * @return Whether the fIMIJDPMMGK field is set.
      */
     @java.lang.Override
-    public boolean hasArchaeologyInfo() {
+    public boolean hasFIMIJDPMMGK() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
-     * @return The archaeologyInfo.
+     * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
+     * @return The fIMIJDPMMGK.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo getArchaeologyInfo() {
-      return archaeologyInfo_ == null ? emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.getDefaultInstance() : archaeologyInfo_;
+    public emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA getFIMIJDPMMGK() {
+      return fIMIJDPMMGK_ == null ? emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.getDefaultInstance() : fIMIJDPMMGK_;
     }
     /**
-     * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
+     * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfoOrBuilder getArchaeologyInfoOrBuilder() {
-      return archaeologyInfo_ == null ? emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.getDefaultInstance() : archaeologyInfo_;
+    public emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJAOrBuilder getFIMIJDPMMGKOrBuilder() {
+      return fIMIJDPMMGK_ == null ? emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.getDefaultInstance() : fIMIJDPMMGK_;
     }
 
-    public static final int NJACKJJLCHN_FIELD_NUMBER = 20002;
-    private emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH nJACKJJLCHN_;
+    public static final int IDBKOBDDENB_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ iDBKOBDDENB_;
     /**
-     * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
-     * @return Whether the nJACKJJLCHN field is set.
+     * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
+     * @return Whether the iDBKOBDDENB field is set.
      */
     @java.lang.Override
-    public boolean hasNJACKJJLCHN() {
+    public boolean hasIDBKOBDDENB() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
-     * @return The nJACKJJLCHN.
+     * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
+     * @return The iDBKOBDDENB.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH getNJACKJJLCHN() {
-      return nJACKJJLCHN_ == null ? emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.getDefaultInstance() : nJACKJJLCHN_;
+    public emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ getIDBKOBDDENB() {
+      return iDBKOBDDENB_ == null ? emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.getDefaultInstance() : iDBKOBDDENB_;
     }
     /**
-     * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
+     * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMHOrBuilder getNJACKJJLCHNOrBuilder() {
-      return nJACKJJLCHN_ == null ? emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.getDefaultInstance() : nJACKJJLCHN_;
+    public emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJOrBuilder getIDBKOBDDENBOrBuilder() {
+      return iDBKOBDDENB_ == null ? emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.getDefaultInstance() : iDBKOBDDENB_;
     }
 
-    public static final int GFIMJAILAFF_FIELD_NUMBER = 20003;
-    private emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL gFIMJAILAFF_;
+    public static final int OPHJOIHAGND_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC oPHJOIHAGND_;
     /**
-     * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
-     * @return Whether the gFIMJAILAFF field is set.
+     * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
+     * @return Whether the oPHJOIHAGND field is set.
      */
     @java.lang.Override
-    public boolean hasGFIMJAILAFF() {
+    public boolean hasOPHJOIHAGND() {
       return ((bitField0_ & 0x00000008) != 0);
     }
     /**
-     * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
-     * @return The gFIMJAILAFF.
+     * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
+     * @return The oPHJOIHAGND.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL getGFIMJAILAFF() {
-      return gFIMJAILAFF_ == null ? emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.getDefaultInstance() : gFIMJAILAFF_;
+    public emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC getOPHJOIHAGND() {
+      return oPHJOIHAGND_ == null ? emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.getDefaultInstance() : oPHJOIHAGND_;
     }
     /**
-     * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
+     * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLLOrBuilder getGFIMJAILAFFOrBuilder() {
-      return gFIMJAILAFF_ == null ? emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.getDefaultInstance() : gFIMJAILAFF_;
+    public emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBCOrBuilder getOPHJOIHAGNDOrBuilder() {
+      return oPHJOIHAGND_ == null ? emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.getDefaultInstance() : oPHJOIHAGND_;
     }
 
-    public static final int NNADFEPJILG_FIELD_NUMBER = 20004;
-    private emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP nNADFEPJILG_;
+    public static final int BDKLPCBKMKM_FIELD_NUMBER = 5;
+    private emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG bDKLPCBKMKM_;
     /**
-     * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
-     * @return Whether the nNADFEPJILG field is set.
+     * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
+     * @return Whether the bDKLPCBKMKM field is set.
      */
     @java.lang.Override
-    public boolean hasNNADFEPJILG() {
+    public boolean hasBDKLPCBKMKM() {
       return ((bitField0_ & 0x00000010) != 0);
     }
     /**
-     * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
-     * @return The nNADFEPJILG.
+     * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
+     * @return The bDKLPCBKMKM.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP getNNADFEPJILG() {
-      return nNADFEPJILG_ == null ? emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.getDefaultInstance() : nNADFEPJILG_;
+    public emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG getBDKLPCBKMKM() {
+      return bDKLPCBKMKM_ == null ? emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.getDefaultInstance() : bDKLPCBKMKM_;
     }
     /**
-     * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
+     * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDPOrBuilder getNNADFEPJILGOrBuilder() {
-      return nNADFEPJILG_ == null ? emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.getDefaultInstance() : nNADFEPJILG_;
+    public emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGGOrBuilder getBDKLPCBKMKMOrBuilder() {
+      return bDKLPCBKMKM_ == null ? emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.getDefaultInstance() : bDKLPCBKMKM_;
     }
 
-    public static final int FPCNHHHBHPF_FIELD_NUMBER = 20005;
-    private emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB fPCNHHHBHPF_;
+    public static final int KGCJHKFEAFA_FIELD_NUMBER = 6;
+    private emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA kGCJHKFEAFA_;
     /**
-     * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
-     * @return Whether the fPCNHHHBHPF field is set.
+     * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
+     * @return Whether the kGCJHKFEAFA field is set.
      */
     @java.lang.Override
-    public boolean hasFPCNHHHBHPF() {
+    public boolean hasKGCJHKFEAFA() {
       return ((bitField0_ & 0x00000020) != 0);
     }
     /**
-     * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
-     * @return The fPCNHHHBHPF.
+     * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
+     * @return The kGCJHKFEAFA.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB getFPCNHHHBHPF() {
-      return fPCNHHHBHPF_ == null ? emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.getDefaultInstance() : fPCNHHHBHPF_;
+    public emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA getKGCJHKFEAFA() {
+      return kGCJHKFEAFA_ == null ? emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.getDefaultInstance() : kGCJHKFEAFA_;
     }
     /**
-     * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
+     * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHBOrBuilder getFPCNHHHBHPFOrBuilder() {
-      return fPCNHHHBHPF_ == null ? emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.getDefaultInstance() : fPCNHHHBHPF_;
+    public emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNAOrBuilder getKGCJHKFEAFAOrBuilder() {
+      return kGCJHKFEAFA_ == null ? emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.getDefaultInstance() : kGCJHKFEAFA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -334,22 +334,22 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getAstrolabeInfo());
+        output.writeMessage(1, getDMMNOIPGLGG());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getArchaeologyInfo());
+        output.writeMessage(2, getFIMIJDPMMGK());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(20002, getNJACKJJLCHN());
+        output.writeMessage(3, getIDBKOBDDENB());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(20003, getGFIMJAILAFF());
+        output.writeMessage(4, getOPHJOIHAGND());
       }
       if (((bitField0_ & 0x00000010) != 0)) {
-        output.writeMessage(20004, getNNADFEPJILG());
+        output.writeMessage(5, getBDKLPCBKMKM());
       }
       if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(20005, getFPCNHHHBHPF());
+        output.writeMessage(6, getKGCJHKFEAFA());
       }
       getUnknownFields().writeTo(output);
     }
@@ -357,27 +357,27 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getAstrolabeInfo());
+          .computeMessageSize(1, getDMMNOIPGLGG());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getArchaeologyInfo());
+          .computeMessageSize(2, getFIMIJDPMMGK());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20002, getNJACKJJLCHN());
+          .computeMessageSize(3, getIDBKOBDDENB());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20003, getGFIMJAILAFF());
+          .computeMessageSize(4, getOPHJOIHAGND());
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20004, getNNADFEPJILG());
+          .computeMessageSize(5, getBDKLPCBKMKM());
       }
       if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20005, getFPCNHHHBHPF());
+          .computeMessageSize(6, getKGCJHKFEAFA());
       }
       return size;
     }
@@ -403,35 +403,35 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.AkaFesDetailInfo._AkaFesDetailInfo other = (emu.grasscutter.net.proto.AkaFesDetailInfo._AkaFesDetailInfo) obj;
 
-      if (hasAstrolabeInfo() != other.hasAstrolabeInfo()) return false;
-      if (hasAstrolabeInfo()) {
-        if (!getAstrolabeInfo()
-            .equals(other.getAstrolabeInfo())) return false;
+      if (hasDMMNOIPGLGG() != other.hasDMMNOIPGLGG()) return false;
+      if (hasDMMNOIPGLGG()) {
+        if (!getDMMNOIPGLGG()
+            .equals(other.getDMMNOIPGLGG())) return false;
       }
-      if (hasArchaeologyInfo() != other.hasArchaeologyInfo()) return false;
-      if (hasArchaeologyInfo()) {
-        if (!getArchaeologyInfo()
-            .equals(other.getArchaeologyInfo())) return false;
+      if (hasFIMIJDPMMGK() != other.hasFIMIJDPMMGK()) return false;
+      if (hasFIMIJDPMMGK()) {
+        if (!getFIMIJDPMMGK()
+            .equals(other.getFIMIJDPMMGK())) return false;
       }
-      if (hasNJACKJJLCHN() != other.hasNJACKJJLCHN()) return false;
-      if (hasNJACKJJLCHN()) {
-        if (!getNJACKJJLCHN()
-            .equals(other.getNJACKJJLCHN())) return false;
+      if (hasIDBKOBDDENB() != other.hasIDBKOBDDENB()) return false;
+      if (hasIDBKOBDDENB()) {
+        if (!getIDBKOBDDENB()
+            .equals(other.getIDBKOBDDENB())) return false;
       }
-      if (hasGFIMJAILAFF() != other.hasGFIMJAILAFF()) return false;
-      if (hasGFIMJAILAFF()) {
-        if (!getGFIMJAILAFF()
-            .equals(other.getGFIMJAILAFF())) return false;
+      if (hasOPHJOIHAGND() != other.hasOPHJOIHAGND()) return false;
+      if (hasOPHJOIHAGND()) {
+        if (!getOPHJOIHAGND()
+            .equals(other.getOPHJOIHAGND())) return false;
       }
-      if (hasNNADFEPJILG() != other.hasNNADFEPJILG()) return false;
-      if (hasNNADFEPJILG()) {
-        if (!getNNADFEPJILG()
-            .equals(other.getNNADFEPJILG())) return false;
+      if (hasBDKLPCBKMKM() != other.hasBDKLPCBKMKM()) return false;
+      if (hasBDKLPCBKMKM()) {
+        if (!getBDKLPCBKMKM()
+            .equals(other.getBDKLPCBKMKM())) return false;
       }
-      if (hasFPCNHHHBHPF() != other.hasFPCNHHHBHPF()) return false;
-      if (hasFPCNHHHBHPF()) {
-        if (!getFPCNHHHBHPF()
-            .equals(other.getFPCNHHHBHPF())) return false;
+      if (hasKGCJHKFEAFA() != other.hasKGCJHKFEAFA()) return false;
+      if (hasKGCJHKFEAFA()) {
+        if (!getKGCJHKFEAFA()
+            .equals(other.getKGCJHKFEAFA())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -444,29 +444,29 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasAstrolabeInfo()) {
-        hash = (37 * hash) + ASTROLABE_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getAstrolabeInfo().hashCode();
+      if (hasDMMNOIPGLGG()) {
+        hash = (37 * hash) + DMMNOIPGLGG_FIELD_NUMBER;
+        hash = (53 * hash) + getDMMNOIPGLGG().hashCode();
       }
-      if (hasArchaeologyInfo()) {
-        hash = (37 * hash) + ARCHAEOLOGY_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getArchaeologyInfo().hashCode();
+      if (hasFIMIJDPMMGK()) {
+        hash = (37 * hash) + FIMIJDPMMGK_FIELD_NUMBER;
+        hash = (53 * hash) + getFIMIJDPMMGK().hashCode();
       }
-      if (hasNJACKJJLCHN()) {
-        hash = (37 * hash) + NJACKJJLCHN_FIELD_NUMBER;
-        hash = (53 * hash) + getNJACKJJLCHN().hashCode();
+      if (hasIDBKOBDDENB()) {
+        hash = (37 * hash) + IDBKOBDDENB_FIELD_NUMBER;
+        hash = (53 * hash) + getIDBKOBDDENB().hashCode();
       }
-      if (hasGFIMJAILAFF()) {
-        hash = (37 * hash) + GFIMJAILAFF_FIELD_NUMBER;
-        hash = (53 * hash) + getGFIMJAILAFF().hashCode();
+      if (hasOPHJOIHAGND()) {
+        hash = (37 * hash) + OPHJOIHAGND_FIELD_NUMBER;
+        hash = (53 * hash) + getOPHJOIHAGND().hashCode();
       }
-      if (hasNNADFEPJILG()) {
-        hash = (37 * hash) + NNADFEPJILG_FIELD_NUMBER;
-        hash = (53 * hash) + getNNADFEPJILG().hashCode();
+      if (hasBDKLPCBKMKM()) {
+        hash = (37 * hash) + BDKLPCBKMKM_FIELD_NUMBER;
+        hash = (53 * hash) + getBDKLPCBKMKM().hashCode();
       }
-      if (hasFPCNHHHBHPF()) {
-        hash = (37 * hash) + FPCNHHHBHPF_FIELD_NUMBER;
-        hash = (53 * hash) + getFPCNHHHBHPF().hashCode();
+      if (hasKGCJHKFEAFA()) {
+        hash = (37 * hash) + KGCJHKFEAFA_FIELD_NUMBER;
+        hash = (53 * hash) + getKGCJHKFEAFA().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -598,47 +598,47 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetAstrolabeInfoFieldBuilder();
-          internalGetArchaeologyInfoFieldBuilder();
-          internalGetNJACKJJLCHNFieldBuilder();
-          internalGetGFIMJAILAFFFieldBuilder();
-          internalGetNNADFEPJILGFieldBuilder();
-          internalGetFPCNHHHBHPFFieldBuilder();
+          internalGetDMMNOIPGLGGFieldBuilder();
+          internalGetFIMIJDPMMGKFieldBuilder();
+          internalGetIDBKOBDDENBFieldBuilder();
+          internalGetOPHJOIHAGNDFieldBuilder();
+          internalGetBDKLPCBKMKMFieldBuilder();
+          internalGetKGCJHKFEAFAFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        astrolabeInfo_ = null;
-        if (astrolabeInfoBuilder_ != null) {
-          astrolabeInfoBuilder_.dispose();
-          astrolabeInfoBuilder_ = null;
+        dMMNOIPGLGG_ = null;
+        if (dMMNOIPGLGGBuilder_ != null) {
+          dMMNOIPGLGGBuilder_.dispose();
+          dMMNOIPGLGGBuilder_ = null;
         }
-        archaeologyInfo_ = null;
-        if (archaeologyInfoBuilder_ != null) {
-          archaeologyInfoBuilder_.dispose();
-          archaeologyInfoBuilder_ = null;
+        fIMIJDPMMGK_ = null;
+        if (fIMIJDPMMGKBuilder_ != null) {
+          fIMIJDPMMGKBuilder_.dispose();
+          fIMIJDPMMGKBuilder_ = null;
         }
-        nJACKJJLCHN_ = null;
-        if (nJACKJJLCHNBuilder_ != null) {
-          nJACKJJLCHNBuilder_.dispose();
-          nJACKJJLCHNBuilder_ = null;
+        iDBKOBDDENB_ = null;
+        if (iDBKOBDDENBBuilder_ != null) {
+          iDBKOBDDENBBuilder_.dispose();
+          iDBKOBDDENBBuilder_ = null;
         }
-        gFIMJAILAFF_ = null;
-        if (gFIMJAILAFFBuilder_ != null) {
-          gFIMJAILAFFBuilder_.dispose();
-          gFIMJAILAFFBuilder_ = null;
+        oPHJOIHAGND_ = null;
+        if (oPHJOIHAGNDBuilder_ != null) {
+          oPHJOIHAGNDBuilder_.dispose();
+          oPHJOIHAGNDBuilder_ = null;
         }
-        nNADFEPJILG_ = null;
-        if (nNADFEPJILGBuilder_ != null) {
-          nNADFEPJILGBuilder_.dispose();
-          nNADFEPJILGBuilder_ = null;
+        bDKLPCBKMKM_ = null;
+        if (bDKLPCBKMKMBuilder_ != null) {
+          bDKLPCBKMKMBuilder_.dispose();
+          bDKLPCBKMKMBuilder_ = null;
         }
-        fPCNHHHBHPF_ = null;
-        if (fPCNHHHBHPFBuilder_ != null) {
-          fPCNHHHBHPFBuilder_.dispose();
-          fPCNHHHBHPFBuilder_ = null;
+        kGCJHKFEAFA_ = null;
+        if (kGCJHKFEAFABuilder_ != null) {
+          kGCJHKFEAFABuilder_.dispose();
+          kGCJHKFEAFABuilder_ = null;
         }
         return this;
       }
@@ -675,39 +675,39 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.astrolabeInfo_ = astrolabeInfoBuilder_ == null
-              ? astrolabeInfo_
-              : astrolabeInfoBuilder_.build();
+          result.dMMNOIPGLGG_ = dMMNOIPGLGGBuilder_ == null
+              ? dMMNOIPGLGG_
+              : dMMNOIPGLGGBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.archaeologyInfo_ = archaeologyInfoBuilder_ == null
-              ? archaeologyInfo_
-              : archaeologyInfoBuilder_.build();
+          result.fIMIJDPMMGK_ = fIMIJDPMMGKBuilder_ == null
+              ? fIMIJDPMMGK_
+              : fIMIJDPMMGKBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.nJACKJJLCHN_ = nJACKJJLCHNBuilder_ == null
-              ? nJACKJJLCHN_
-              : nJACKJJLCHNBuilder_.build();
+          result.iDBKOBDDENB_ = iDBKOBDDENBBuilder_ == null
+              ? iDBKOBDDENB_
+              : iDBKOBDDENBBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.gFIMJAILAFF_ = gFIMJAILAFFBuilder_ == null
-              ? gFIMJAILAFF_
-              : gFIMJAILAFFBuilder_.build();
+          result.oPHJOIHAGND_ = oPHJOIHAGNDBuilder_ == null
+              ? oPHJOIHAGND_
+              : oPHJOIHAGNDBuilder_.build();
           to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.nNADFEPJILG_ = nNADFEPJILGBuilder_ == null
-              ? nNADFEPJILG_
-              : nNADFEPJILGBuilder_.build();
+          result.bDKLPCBKMKM_ = bDKLPCBKMKMBuilder_ == null
+              ? bDKLPCBKMKM_
+              : bDKLPCBKMKMBuilder_.build();
           to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.fPCNHHHBHPF_ = fPCNHHHBHPFBuilder_ == null
-              ? fPCNHHHBHPF_
-              : fPCNHHHBHPFBuilder_.build();
+          result.kGCJHKFEAFA_ = kGCJHKFEAFABuilder_ == null
+              ? kGCJHKFEAFA_
+              : kGCJHKFEAFABuilder_.build();
           to_bitField0_ |= 0x00000020;
         }
         result.bitField0_ |= to_bitField0_;
@@ -725,23 +725,23 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AkaFesDetailInfo._AkaFesDetailInfo other) {
         if (other == emu.grasscutter.net.proto.AkaFesDetailInfo._AkaFesDetailInfo.getDefaultInstance()) return this;
-        if (other.hasAstrolabeInfo()) {
-          mergeAstrolabeInfo(other.getAstrolabeInfo());
+        if (other.hasDMMNOIPGLGG()) {
+          mergeDMMNOIPGLGG(other.getDMMNOIPGLGG());
         }
-        if (other.hasArchaeologyInfo()) {
-          mergeArchaeologyInfo(other.getArchaeologyInfo());
+        if (other.hasFIMIJDPMMGK()) {
+          mergeFIMIJDPMMGK(other.getFIMIJDPMMGK());
         }
-        if (other.hasNJACKJJLCHN()) {
-          mergeNJACKJJLCHN(other.getNJACKJJLCHN());
+        if (other.hasIDBKOBDDENB()) {
+          mergeIDBKOBDDENB(other.getIDBKOBDDENB());
         }
-        if (other.hasGFIMJAILAFF()) {
-          mergeGFIMJAILAFF(other.getGFIMJAILAFF());
+        if (other.hasOPHJOIHAGND()) {
+          mergeOPHJOIHAGND(other.getOPHJOIHAGND());
         }
-        if (other.hasNNADFEPJILG()) {
-          mergeNNADFEPJILG(other.getNNADFEPJILG());
+        if (other.hasBDKLPCBKMKM()) {
+          mergeBDKLPCBKMKM(other.getBDKLPCBKMKM());
         }
-        if (other.hasFPCNHHHBHPF()) {
-          mergeFPCNHHHBHPF(other.getFPCNHHHBHPF());
+        if (other.hasKGCJHKFEAFA()) {
+          mergeKGCJHKFEAFA(other.getKGCJHKFEAFA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -767,48 +767,48 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
+              case 10: {
                 input.readMessage(
-                    internalGetAstrolabeInfoFieldBuilder().getBuilder(),
+                    internalGetDMMNOIPGLGGFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
-              case 160010: {
+              } // case 10
+              case 18: {
                 input.readMessage(
-                    internalGetArchaeologyInfoFieldBuilder().getBuilder(),
+                    internalGetFIMIJDPMMGKFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160010
-              case 160018: {
+              } // case 18
+              case 26: {
                 input.readMessage(
-                    internalGetNJACKJJLCHNFieldBuilder().getBuilder(),
+                    internalGetIDBKOBDDENBFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160018
-              case 160026: {
+              } // case 26
+              case 34: {
                 input.readMessage(
-                    internalGetGFIMJAILAFFFieldBuilder().getBuilder(),
+                    internalGetOPHJOIHAGNDFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160026
-              case 160034: {
+              } // case 34
+              case 42: {
                 input.readMessage(
-                    internalGetNNADFEPJILGFieldBuilder().getBuilder(),
+                    internalGetBDKLPCBKMKMFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160034
-              case 160042: {
+              } // case 42
+              case 50: {
                 input.readMessage(
-                    internalGetFPCNHHHBHPFFieldBuilder().getBuilder(),
+                    internalGetKGCJHKFEAFAFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160042
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -826,718 +826,718 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo astrolabeInfo_;
+      private emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI dMMNOIPGLGG_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo, emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.Builder, emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfoOrBuilder> astrolabeInfoBuilder_;
+          emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI, emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.Builder, emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKIOrBuilder> dMMNOIPGLGGBuilder_;
       /**
-       * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
-       * @return Whether the astrolabeInfo field is set.
+       * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
+       * @return Whether the dMMNOIPGLGG field is set.
        */
-      public boolean hasAstrolabeInfo() {
+      public boolean hasDMMNOIPGLGG() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
-       * @return The astrolabeInfo.
+       * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
+       * @return The dMMNOIPGLGG.
        */
-      public emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo getAstrolabeInfo() {
-        if (astrolabeInfoBuilder_ == null) {
-          return astrolabeInfo_ == null ? emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.getDefaultInstance() : astrolabeInfo_;
+      public emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI getDMMNOIPGLGG() {
+        if (dMMNOIPGLGGBuilder_ == null) {
+          return dMMNOIPGLGG_ == null ? emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.getDefaultInstance() : dMMNOIPGLGG_;
         } else {
-          return astrolabeInfoBuilder_.getMessage();
+          return dMMNOIPGLGGBuilder_.getMessage();
         }
       }
       /**
-       * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
+       * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
        */
-      public Builder setAstrolabeInfo(emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo value) {
-        if (astrolabeInfoBuilder_ == null) {
+      public Builder setDMMNOIPGLGG(emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI value) {
+        if (dMMNOIPGLGGBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          astrolabeInfo_ = value;
+          dMMNOIPGLGG_ = value;
         } else {
-          astrolabeInfoBuilder_.setMessage(value);
+          dMMNOIPGLGGBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
+       * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
        */
-      public Builder setAstrolabeInfo(
-          emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.Builder builderForValue) {
-        if (astrolabeInfoBuilder_ == null) {
-          astrolabeInfo_ = builderForValue.build();
+      public Builder setDMMNOIPGLGG(
+          emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.Builder builderForValue) {
+        if (dMMNOIPGLGGBuilder_ == null) {
+          dMMNOIPGLGG_ = builderForValue.build();
         } else {
-          astrolabeInfoBuilder_.setMessage(builderForValue.build());
+          dMMNOIPGLGGBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
+       * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
        */
-      public Builder mergeAstrolabeInfo(emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo value) {
-        if (astrolabeInfoBuilder_ == null) {
+      public Builder mergeDMMNOIPGLGG(emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI value) {
+        if (dMMNOIPGLGGBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            astrolabeInfo_ != null &&
-            astrolabeInfo_ != emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.getDefaultInstance()) {
-            getAstrolabeInfoBuilder().mergeFrom(value);
+            dMMNOIPGLGG_ != null &&
+            dMMNOIPGLGG_ != emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.getDefaultInstance()) {
+            getDMMNOIPGLGGBuilder().mergeFrom(value);
           } else {
-            astrolabeInfo_ = value;
+            dMMNOIPGLGG_ = value;
           }
         } else {
-          astrolabeInfoBuilder_.mergeFrom(value);
+          dMMNOIPGLGGBuilder_.mergeFrom(value);
         }
-        if (astrolabeInfo_ != null) {
+        if (dMMNOIPGLGG_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
+       * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
        */
-      public Builder clearAstrolabeInfo() {
+      public Builder clearDMMNOIPGLGG() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        astrolabeInfo_ = null;
-        if (astrolabeInfoBuilder_ != null) {
-          astrolabeInfoBuilder_.dispose();
-          astrolabeInfoBuilder_ = null;
+        dMMNOIPGLGG_ = null;
+        if (dMMNOIPGLGGBuilder_ != null) {
+          dMMNOIPGLGGBuilder_.dispose();
+          dMMNOIPGLGGBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
+       * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
        */
-      public emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.Builder getAstrolabeInfoBuilder() {
+      public emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.Builder getDMMNOIPGLGGBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetAstrolabeInfoFieldBuilder().getBuilder();
+        return internalGetDMMNOIPGLGGFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
+       * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
        */
-      public emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfoOrBuilder getAstrolabeInfoOrBuilder() {
-        if (astrolabeInfoBuilder_ != null) {
-          return astrolabeInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKIOrBuilder getDMMNOIPGLGGOrBuilder() {
+        if (dMMNOIPGLGGBuilder_ != null) {
+          return dMMNOIPGLGGBuilder_.getMessageOrBuilder();
         } else {
-          return astrolabeInfo_ == null ?
-              emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.getDefaultInstance() : astrolabeInfo_;
+          return dMMNOIPGLGG_ == null ?
+              emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.getDefaultInstance() : dMMNOIPGLGG_;
         }
       }
       /**
-       * <code>.AkaFesAstrolabeInfo astrolabe_info = 20000;</code>
+       * <code>.ACFDPNNAEKI DMMNOIPGLGG = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo, emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.Builder, emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfoOrBuilder> 
-          internalGetAstrolabeInfoFieldBuilder() {
-        if (astrolabeInfoBuilder_ == null) {
-          astrolabeInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo, emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfo.Builder, emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.AkaFesAstrolabeInfoOrBuilder>(
-                  getAstrolabeInfo(),
+          emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI, emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.Builder, emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKIOrBuilder> 
+          internalGetDMMNOIPGLGGFieldBuilder() {
+        if (dMMNOIPGLGGBuilder_ == null) {
+          dMMNOIPGLGGBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI, emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKI.Builder, emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.ACFDPNNAEKIOrBuilder>(
+                  getDMMNOIPGLGG(),
                   getParentForChildren(),
                   isClean());
-          astrolabeInfo_ = null;
+          dMMNOIPGLGG_ = null;
         }
-        return astrolabeInfoBuilder_;
+        return dMMNOIPGLGGBuilder_;
       }
 
-      private emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo archaeologyInfo_;
+      private emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA fIMIJDPMMGK_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo, emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.Builder, emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfoOrBuilder> archaeologyInfoBuilder_;
+          emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA, emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.Builder, emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJAOrBuilder> fIMIJDPMMGKBuilder_;
       /**
-       * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
-       * @return Whether the archaeologyInfo field is set.
+       * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
+       * @return Whether the fIMIJDPMMGK field is set.
        */
-      public boolean hasArchaeologyInfo() {
+      public boolean hasFIMIJDPMMGK() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
-       * @return The archaeologyInfo.
+       * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
+       * @return The fIMIJDPMMGK.
        */
-      public emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo getArchaeologyInfo() {
-        if (archaeologyInfoBuilder_ == null) {
-          return archaeologyInfo_ == null ? emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.getDefaultInstance() : archaeologyInfo_;
+      public emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA getFIMIJDPMMGK() {
+        if (fIMIJDPMMGKBuilder_ == null) {
+          return fIMIJDPMMGK_ == null ? emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.getDefaultInstance() : fIMIJDPMMGK_;
         } else {
-          return archaeologyInfoBuilder_.getMessage();
+          return fIMIJDPMMGKBuilder_.getMessage();
         }
       }
       /**
-       * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
+       * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
        */
-      public Builder setArchaeologyInfo(emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo value) {
-        if (archaeologyInfoBuilder_ == null) {
+      public Builder setFIMIJDPMMGK(emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA value) {
+        if (fIMIJDPMMGKBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          archaeologyInfo_ = value;
+          fIMIJDPMMGK_ = value;
         } else {
-          archaeologyInfoBuilder_.setMessage(value);
+          fIMIJDPMMGKBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
+       * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
        */
-      public Builder setArchaeologyInfo(
-          emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.Builder builderForValue) {
-        if (archaeologyInfoBuilder_ == null) {
-          archaeologyInfo_ = builderForValue.build();
+      public Builder setFIMIJDPMMGK(
+          emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.Builder builderForValue) {
+        if (fIMIJDPMMGKBuilder_ == null) {
+          fIMIJDPMMGK_ = builderForValue.build();
         } else {
-          archaeologyInfoBuilder_.setMessage(builderForValue.build());
+          fIMIJDPMMGKBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
+       * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
        */
-      public Builder mergeArchaeologyInfo(emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo value) {
-        if (archaeologyInfoBuilder_ == null) {
+      public Builder mergeFIMIJDPMMGK(emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA value) {
+        if (fIMIJDPMMGKBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0) &&
-            archaeologyInfo_ != null &&
-            archaeologyInfo_ != emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.getDefaultInstance()) {
-            getArchaeologyInfoBuilder().mergeFrom(value);
+            fIMIJDPMMGK_ != null &&
+            fIMIJDPMMGK_ != emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.getDefaultInstance()) {
+            getFIMIJDPMMGKBuilder().mergeFrom(value);
           } else {
-            archaeologyInfo_ = value;
+            fIMIJDPMMGK_ = value;
           }
         } else {
-          archaeologyInfoBuilder_.mergeFrom(value);
+          fIMIJDPMMGKBuilder_.mergeFrom(value);
         }
-        if (archaeologyInfo_ != null) {
+        if (fIMIJDPMMGK_ != null) {
           bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
+       * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
        */
-      public Builder clearArchaeologyInfo() {
+      public Builder clearFIMIJDPMMGK() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        archaeologyInfo_ = null;
-        if (archaeologyInfoBuilder_ != null) {
-          archaeologyInfoBuilder_.dispose();
-          archaeologyInfoBuilder_ = null;
+        fIMIJDPMMGK_ = null;
+        if (fIMIJDPMMGKBuilder_ != null) {
+          fIMIJDPMMGKBuilder_.dispose();
+          fIMIJDPMMGKBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
+       * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
        */
-      public emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.Builder getArchaeologyInfoBuilder() {
+      public emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.Builder getFIMIJDPMMGKBuilder() {
         bitField0_ |= 0x00000002;
         onChanged();
-        return internalGetArchaeologyInfoFieldBuilder().getBuilder();
+        return internalGetFIMIJDPMMGKFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
+       * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
        */
-      public emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfoOrBuilder getArchaeologyInfoOrBuilder() {
-        if (archaeologyInfoBuilder_ != null) {
-          return archaeologyInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJAOrBuilder getFIMIJDPMMGKOrBuilder() {
+        if (fIMIJDPMMGKBuilder_ != null) {
+          return fIMIJDPMMGKBuilder_.getMessageOrBuilder();
         } else {
-          return archaeologyInfo_ == null ?
-              emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.getDefaultInstance() : archaeologyInfo_;
+          return fIMIJDPMMGK_ == null ?
+              emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.getDefaultInstance() : fIMIJDPMMGK_;
         }
       }
       /**
-       * <code>.AkaFesArchaeologyInfo archaeology_info = 20001;</code>
+       * <code>.DLENMHOALJA FIMIJDPMMGK = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo, emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.Builder, emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfoOrBuilder> 
-          internalGetArchaeologyInfoFieldBuilder() {
-        if (archaeologyInfoBuilder_ == null) {
-          archaeologyInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo, emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfo.Builder, emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.AkaFesArchaeologyInfoOrBuilder>(
-                  getArchaeologyInfo(),
+          emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA, emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.Builder, emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJAOrBuilder> 
+          internalGetFIMIJDPMMGKFieldBuilder() {
+        if (fIMIJDPMMGKBuilder_ == null) {
+          fIMIJDPMMGKBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA, emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJA.Builder, emu.grasscutter.net.proto.DLENMHOALJAOuterClass.DLENMHOALJAOrBuilder>(
+                  getFIMIJDPMMGK(),
                   getParentForChildren(),
                   isClean());
-          archaeologyInfo_ = null;
+          fIMIJDPMMGK_ = null;
         }
-        return archaeologyInfoBuilder_;
+        return fIMIJDPMMGKBuilder_;
       }
 
-      private emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH nJACKJJLCHN_;
+      private emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ iDBKOBDDENB_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH, emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.Builder, emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMHOrBuilder> nJACKJJLCHNBuilder_;
+          emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ, emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.Builder, emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJOrBuilder> iDBKOBDDENBBuilder_;
       /**
-       * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
-       * @return Whether the nJACKJJLCHN field is set.
+       * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
+       * @return Whether the iDBKOBDDENB field is set.
        */
-      public boolean hasNJACKJJLCHN() {
+      public boolean hasIDBKOBDDENB() {
         return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
-       * @return The nJACKJJLCHN.
+       * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
+       * @return The iDBKOBDDENB.
        */
-      public emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH getNJACKJJLCHN() {
-        if (nJACKJJLCHNBuilder_ == null) {
-          return nJACKJJLCHN_ == null ? emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.getDefaultInstance() : nJACKJJLCHN_;
+      public emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ getIDBKOBDDENB() {
+        if (iDBKOBDDENBBuilder_ == null) {
+          return iDBKOBDDENB_ == null ? emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.getDefaultInstance() : iDBKOBDDENB_;
         } else {
-          return nJACKJJLCHNBuilder_.getMessage();
+          return iDBKOBDDENBBuilder_.getMessage();
         }
       }
       /**
-       * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
+       * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
        */
-      public Builder setNJACKJJLCHN(emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH value) {
-        if (nJACKJJLCHNBuilder_ == null) {
+      public Builder setIDBKOBDDENB(emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ value) {
+        if (iDBKOBDDENBBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          nJACKJJLCHN_ = value;
+          iDBKOBDDENB_ = value;
         } else {
-          nJACKJJLCHNBuilder_.setMessage(value);
+          iDBKOBDDENBBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
+       * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
        */
-      public Builder setNJACKJJLCHN(
-          emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.Builder builderForValue) {
-        if (nJACKJJLCHNBuilder_ == null) {
-          nJACKJJLCHN_ = builderForValue.build();
+      public Builder setIDBKOBDDENB(
+          emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.Builder builderForValue) {
+        if (iDBKOBDDENBBuilder_ == null) {
+          iDBKOBDDENB_ = builderForValue.build();
         } else {
-          nJACKJJLCHNBuilder_.setMessage(builderForValue.build());
+          iDBKOBDDENBBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
+       * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
        */
-      public Builder mergeNJACKJJLCHN(emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH value) {
-        if (nJACKJJLCHNBuilder_ == null) {
+      public Builder mergeIDBKOBDDENB(emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ value) {
+        if (iDBKOBDDENBBuilder_ == null) {
           if (((bitField0_ & 0x00000004) != 0) &&
-            nJACKJJLCHN_ != null &&
-            nJACKJJLCHN_ != emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.getDefaultInstance()) {
-            getNJACKJJLCHNBuilder().mergeFrom(value);
+            iDBKOBDDENB_ != null &&
+            iDBKOBDDENB_ != emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.getDefaultInstance()) {
+            getIDBKOBDDENBBuilder().mergeFrom(value);
           } else {
-            nJACKJJLCHN_ = value;
+            iDBKOBDDENB_ = value;
           }
         } else {
-          nJACKJJLCHNBuilder_.mergeFrom(value);
+          iDBKOBDDENBBuilder_.mergeFrom(value);
         }
-        if (nJACKJJLCHN_ != null) {
+        if (iDBKOBDDENB_ != null) {
           bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
+       * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
        */
-      public Builder clearNJACKJJLCHN() {
+      public Builder clearIDBKOBDDENB() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        nJACKJJLCHN_ = null;
-        if (nJACKJJLCHNBuilder_ != null) {
-          nJACKJJLCHNBuilder_.dispose();
-          nJACKJJLCHNBuilder_ = null;
+        iDBKOBDDENB_ = null;
+        if (iDBKOBDDENBBuilder_ != null) {
+          iDBKOBDDENBBuilder_.dispose();
+          iDBKOBDDENBBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
+       * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
        */
-      public emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.Builder getNJACKJJLCHNBuilder() {
+      public emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.Builder getIDBKOBDDENBBuilder() {
         bitField0_ |= 0x00000004;
         onChanged();
-        return internalGetNJACKJJLCHNFieldBuilder().getBuilder();
+        return internalGetIDBKOBDDENBFieldBuilder().getBuilder();
       }
       /**
-       * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
+       * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
        */
-      public emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMHOrBuilder getNJACKJJLCHNOrBuilder() {
-        if (nJACKJJLCHNBuilder_ != null) {
-          return nJACKJJLCHNBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJOrBuilder getIDBKOBDDENBOrBuilder() {
+        if (iDBKOBDDENBBuilder_ != null) {
+          return iDBKOBDDENBBuilder_.getMessageOrBuilder();
         } else {
-          return nJACKJJLCHN_ == null ?
-              emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.getDefaultInstance() : nJACKJJLCHN_;
+          return iDBKOBDDENB_ == null ?
+              emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.getDefaultInstance() : iDBKOBDDENB_;
         }
       }
       /**
-       * <code>.DOAKNFOOGMH NJACKJJLCHN = 20002;</code>
+       * <code>.CEIONOFEPCJ IDBKOBDDENB = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH, emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.Builder, emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMHOrBuilder> 
-          internalGetNJACKJJLCHNFieldBuilder() {
-        if (nJACKJJLCHNBuilder_ == null) {
-          nJACKJJLCHNBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH, emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMH.Builder, emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.DOAKNFOOGMHOrBuilder>(
-                  getNJACKJJLCHN(),
+          emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ, emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.Builder, emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJOrBuilder> 
+          internalGetIDBKOBDDENBFieldBuilder() {
+        if (iDBKOBDDENBBuilder_ == null) {
+          iDBKOBDDENBBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ, emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJ.Builder, emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.CEIONOFEPCJOrBuilder>(
+                  getIDBKOBDDENB(),
                   getParentForChildren(),
                   isClean());
-          nJACKJJLCHN_ = null;
+          iDBKOBDDENB_ = null;
         }
-        return nJACKJJLCHNBuilder_;
+        return iDBKOBDDENBBuilder_;
       }
 
-      private emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL gFIMJAILAFF_;
+      private emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC oPHJOIHAGND_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL, emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.Builder, emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLLOrBuilder> gFIMJAILAFFBuilder_;
+          emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC, emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.Builder, emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBCOrBuilder> oPHJOIHAGNDBuilder_;
       /**
-       * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
-       * @return Whether the gFIMJAILAFF field is set.
+       * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
+       * @return Whether the oPHJOIHAGND field is set.
        */
-      public boolean hasGFIMJAILAFF() {
+      public boolean hasOPHJOIHAGND() {
         return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
-       * @return The gFIMJAILAFF.
+       * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
+       * @return The oPHJOIHAGND.
        */
-      public emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL getGFIMJAILAFF() {
-        if (gFIMJAILAFFBuilder_ == null) {
-          return gFIMJAILAFF_ == null ? emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.getDefaultInstance() : gFIMJAILAFF_;
+      public emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC getOPHJOIHAGND() {
+        if (oPHJOIHAGNDBuilder_ == null) {
+          return oPHJOIHAGND_ == null ? emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.getDefaultInstance() : oPHJOIHAGND_;
         } else {
-          return gFIMJAILAFFBuilder_.getMessage();
+          return oPHJOIHAGNDBuilder_.getMessage();
         }
       }
       /**
-       * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
+       * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
        */
-      public Builder setGFIMJAILAFF(emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL value) {
-        if (gFIMJAILAFFBuilder_ == null) {
+      public Builder setOPHJOIHAGND(emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC value) {
+        if (oPHJOIHAGNDBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          gFIMJAILAFF_ = value;
+          oPHJOIHAGND_ = value;
         } else {
-          gFIMJAILAFFBuilder_.setMessage(value);
+          oPHJOIHAGNDBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
+       * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
        */
-      public Builder setGFIMJAILAFF(
-          emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.Builder builderForValue) {
-        if (gFIMJAILAFFBuilder_ == null) {
-          gFIMJAILAFF_ = builderForValue.build();
+      public Builder setOPHJOIHAGND(
+          emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.Builder builderForValue) {
+        if (oPHJOIHAGNDBuilder_ == null) {
+          oPHJOIHAGND_ = builderForValue.build();
         } else {
-          gFIMJAILAFFBuilder_.setMessage(builderForValue.build());
+          oPHJOIHAGNDBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
+       * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
        */
-      public Builder mergeGFIMJAILAFF(emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL value) {
-        if (gFIMJAILAFFBuilder_ == null) {
+      public Builder mergeOPHJOIHAGND(emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC value) {
+        if (oPHJOIHAGNDBuilder_ == null) {
           if (((bitField0_ & 0x00000008) != 0) &&
-            gFIMJAILAFF_ != null &&
-            gFIMJAILAFF_ != emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.getDefaultInstance()) {
-            getGFIMJAILAFFBuilder().mergeFrom(value);
+            oPHJOIHAGND_ != null &&
+            oPHJOIHAGND_ != emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.getDefaultInstance()) {
+            getOPHJOIHAGNDBuilder().mergeFrom(value);
           } else {
-            gFIMJAILAFF_ = value;
+            oPHJOIHAGND_ = value;
           }
         } else {
-          gFIMJAILAFFBuilder_.mergeFrom(value);
+          oPHJOIHAGNDBuilder_.mergeFrom(value);
         }
-        if (gFIMJAILAFF_ != null) {
+        if (oPHJOIHAGND_ != null) {
           bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
+       * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
        */
-      public Builder clearGFIMJAILAFF() {
+      public Builder clearOPHJOIHAGND() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        gFIMJAILAFF_ = null;
-        if (gFIMJAILAFFBuilder_ != null) {
-          gFIMJAILAFFBuilder_.dispose();
-          gFIMJAILAFFBuilder_ = null;
+        oPHJOIHAGND_ = null;
+        if (oPHJOIHAGNDBuilder_ != null) {
+          oPHJOIHAGNDBuilder_.dispose();
+          oPHJOIHAGNDBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
+       * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
        */
-      public emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.Builder getGFIMJAILAFFBuilder() {
+      public emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.Builder getOPHJOIHAGNDBuilder() {
         bitField0_ |= 0x00000008;
         onChanged();
-        return internalGetGFIMJAILAFFFieldBuilder().getBuilder();
+        return internalGetOPHJOIHAGNDFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
+       * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
        */
-      public emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLLOrBuilder getGFIMJAILAFFOrBuilder() {
-        if (gFIMJAILAFFBuilder_ != null) {
-          return gFIMJAILAFFBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBCOrBuilder getOPHJOIHAGNDOrBuilder() {
+        if (oPHJOIHAGNDBuilder_ != null) {
+          return oPHJOIHAGNDBuilder_.getMessageOrBuilder();
         } else {
-          return gFIMJAILAFF_ == null ?
-              emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.getDefaultInstance() : gFIMJAILAFF_;
+          return oPHJOIHAGND_ == null ?
+              emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.getDefaultInstance() : oPHJOIHAGND_;
         }
       }
       /**
-       * <code>.MENHFPBEHLL GFIMJAILAFF = 20003;</code>
+       * <code>.KBGOHBPOIBC OPHJOIHAGND = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL, emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.Builder, emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLLOrBuilder> 
-          internalGetGFIMJAILAFFFieldBuilder() {
-        if (gFIMJAILAFFBuilder_ == null) {
-          gFIMJAILAFFBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL, emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLL.Builder, emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.MENHFPBEHLLOrBuilder>(
-                  getGFIMJAILAFF(),
+          emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC, emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.Builder, emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBCOrBuilder> 
+          internalGetOPHJOIHAGNDFieldBuilder() {
+        if (oPHJOIHAGNDBuilder_ == null) {
+          oPHJOIHAGNDBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC, emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBC.Builder, emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.KBGOHBPOIBCOrBuilder>(
+                  getOPHJOIHAGND(),
                   getParentForChildren(),
                   isClean());
-          gFIMJAILAFF_ = null;
+          oPHJOIHAGND_ = null;
         }
-        return gFIMJAILAFFBuilder_;
+        return oPHJOIHAGNDBuilder_;
       }
 
-      private emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP nNADFEPJILG_;
+      private emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG bDKLPCBKMKM_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP, emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.Builder, emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDPOrBuilder> nNADFEPJILGBuilder_;
+          emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG, emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.Builder, emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGGOrBuilder> bDKLPCBKMKMBuilder_;
       /**
-       * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
-       * @return Whether the nNADFEPJILG field is set.
+       * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
+       * @return Whether the bDKLPCBKMKM field is set.
        */
-      public boolean hasNNADFEPJILG() {
+      public boolean hasBDKLPCBKMKM() {
         return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
-       * @return The nNADFEPJILG.
+       * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
+       * @return The bDKLPCBKMKM.
        */
-      public emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP getNNADFEPJILG() {
-        if (nNADFEPJILGBuilder_ == null) {
-          return nNADFEPJILG_ == null ? emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.getDefaultInstance() : nNADFEPJILG_;
+      public emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG getBDKLPCBKMKM() {
+        if (bDKLPCBKMKMBuilder_ == null) {
+          return bDKLPCBKMKM_ == null ? emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.getDefaultInstance() : bDKLPCBKMKM_;
         } else {
-          return nNADFEPJILGBuilder_.getMessage();
+          return bDKLPCBKMKMBuilder_.getMessage();
         }
       }
       /**
-       * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
+       * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
        */
-      public Builder setNNADFEPJILG(emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP value) {
-        if (nNADFEPJILGBuilder_ == null) {
+      public Builder setBDKLPCBKMKM(emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG value) {
+        if (bDKLPCBKMKMBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          nNADFEPJILG_ = value;
+          bDKLPCBKMKM_ = value;
         } else {
-          nNADFEPJILGBuilder_.setMessage(value);
+          bDKLPCBKMKMBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
+       * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
        */
-      public Builder setNNADFEPJILG(
-          emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.Builder builderForValue) {
-        if (nNADFEPJILGBuilder_ == null) {
-          nNADFEPJILG_ = builderForValue.build();
+      public Builder setBDKLPCBKMKM(
+          emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.Builder builderForValue) {
+        if (bDKLPCBKMKMBuilder_ == null) {
+          bDKLPCBKMKM_ = builderForValue.build();
         } else {
-          nNADFEPJILGBuilder_.setMessage(builderForValue.build());
+          bDKLPCBKMKMBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
+       * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
        */
-      public Builder mergeNNADFEPJILG(emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP value) {
-        if (nNADFEPJILGBuilder_ == null) {
+      public Builder mergeBDKLPCBKMKM(emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG value) {
+        if (bDKLPCBKMKMBuilder_ == null) {
           if (((bitField0_ & 0x00000010) != 0) &&
-            nNADFEPJILG_ != null &&
-            nNADFEPJILG_ != emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.getDefaultInstance()) {
-            getNNADFEPJILGBuilder().mergeFrom(value);
+            bDKLPCBKMKM_ != null &&
+            bDKLPCBKMKM_ != emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.getDefaultInstance()) {
+            getBDKLPCBKMKMBuilder().mergeFrom(value);
           } else {
-            nNADFEPJILG_ = value;
+            bDKLPCBKMKM_ = value;
           }
         } else {
-          nNADFEPJILGBuilder_.mergeFrom(value);
+          bDKLPCBKMKMBuilder_.mergeFrom(value);
         }
-        if (nNADFEPJILG_ != null) {
+        if (bDKLPCBKMKM_ != null) {
           bitField0_ |= 0x00000010;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
+       * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
        */
-      public Builder clearNNADFEPJILG() {
+      public Builder clearBDKLPCBKMKM() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        nNADFEPJILG_ = null;
-        if (nNADFEPJILGBuilder_ != null) {
-          nNADFEPJILGBuilder_.dispose();
-          nNADFEPJILGBuilder_ = null;
+        bDKLPCBKMKM_ = null;
+        if (bDKLPCBKMKMBuilder_ != null) {
+          bDKLPCBKMKMBuilder_.dispose();
+          bDKLPCBKMKMBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
+       * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
        */
-      public emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.Builder getNNADFEPJILGBuilder() {
+      public emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.Builder getBDKLPCBKMKMBuilder() {
         bitField0_ |= 0x00000010;
         onChanged();
-        return internalGetNNADFEPJILGFieldBuilder().getBuilder();
+        return internalGetBDKLPCBKMKMFieldBuilder().getBuilder();
       }
       /**
-       * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
+       * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
        */
-      public emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDPOrBuilder getNNADFEPJILGOrBuilder() {
-        if (nNADFEPJILGBuilder_ != null) {
-          return nNADFEPJILGBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGGOrBuilder getBDKLPCBKMKMOrBuilder() {
+        if (bDKLPCBKMKMBuilder_ != null) {
+          return bDKLPCBKMKMBuilder_.getMessageOrBuilder();
         } else {
-          return nNADFEPJILG_ == null ?
-              emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.getDefaultInstance() : nNADFEPJILG_;
+          return bDKLPCBKMKM_ == null ?
+              emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.getDefaultInstance() : bDKLPCBKMKM_;
         }
       }
       /**
-       * <code>.GHEKEDLIEDP NNADFEPJILG = 20004;</code>
+       * <code>.EIEMBDNKJGG BDKLPCBKMKM = 5;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP, emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.Builder, emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDPOrBuilder> 
-          internalGetNNADFEPJILGFieldBuilder() {
-        if (nNADFEPJILGBuilder_ == null) {
-          nNADFEPJILGBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP, emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDP.Builder, emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.GHEKEDLIEDPOrBuilder>(
-                  getNNADFEPJILG(),
+          emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG, emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.Builder, emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGGOrBuilder> 
+          internalGetBDKLPCBKMKMFieldBuilder() {
+        if (bDKLPCBKMKMBuilder_ == null) {
+          bDKLPCBKMKMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG, emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGG.Builder, emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.EIEMBDNKJGGOrBuilder>(
+                  getBDKLPCBKMKM(),
                   getParentForChildren(),
                   isClean());
-          nNADFEPJILG_ = null;
+          bDKLPCBKMKM_ = null;
         }
-        return nNADFEPJILGBuilder_;
+        return bDKLPCBKMKMBuilder_;
       }
 
-      private emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB fPCNHHHBHPF_;
+      private emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA kGCJHKFEAFA_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB, emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.Builder, emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHBOrBuilder> fPCNHHHBHPFBuilder_;
+          emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA, emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.Builder, emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNAOrBuilder> kGCJHKFEAFABuilder_;
       /**
-       * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
-       * @return Whether the fPCNHHHBHPF field is set.
+       * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
+       * @return Whether the kGCJHKFEAFA field is set.
        */
-      public boolean hasFPCNHHHBHPF() {
+      public boolean hasKGCJHKFEAFA() {
         return ((bitField0_ & 0x00000020) != 0);
       }
       /**
-       * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
-       * @return The fPCNHHHBHPF.
+       * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
+       * @return The kGCJHKFEAFA.
        */
-      public emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB getFPCNHHHBHPF() {
-        if (fPCNHHHBHPFBuilder_ == null) {
-          return fPCNHHHBHPF_ == null ? emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.getDefaultInstance() : fPCNHHHBHPF_;
+      public emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA getKGCJHKFEAFA() {
+        if (kGCJHKFEAFABuilder_ == null) {
+          return kGCJHKFEAFA_ == null ? emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.getDefaultInstance() : kGCJHKFEAFA_;
         } else {
-          return fPCNHHHBHPFBuilder_.getMessage();
+          return kGCJHKFEAFABuilder_.getMessage();
         }
       }
       /**
-       * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
+       * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
        */
-      public Builder setFPCNHHHBHPF(emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB value) {
-        if (fPCNHHHBHPFBuilder_ == null) {
+      public Builder setKGCJHKFEAFA(emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA value) {
+        if (kGCJHKFEAFABuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          fPCNHHHBHPF_ = value;
+          kGCJHKFEAFA_ = value;
         } else {
-          fPCNHHHBHPFBuilder_.setMessage(value);
+          kGCJHKFEAFABuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
+       * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
        */
-      public Builder setFPCNHHHBHPF(
-          emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.Builder builderForValue) {
-        if (fPCNHHHBHPFBuilder_ == null) {
-          fPCNHHHBHPF_ = builderForValue.build();
+      public Builder setKGCJHKFEAFA(
+          emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.Builder builderForValue) {
+        if (kGCJHKFEAFABuilder_ == null) {
+          kGCJHKFEAFA_ = builderForValue.build();
         } else {
-          fPCNHHHBHPFBuilder_.setMessage(builderForValue.build());
+          kGCJHKFEAFABuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
+       * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
        */
-      public Builder mergeFPCNHHHBHPF(emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB value) {
-        if (fPCNHHHBHPFBuilder_ == null) {
+      public Builder mergeKGCJHKFEAFA(emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA value) {
+        if (kGCJHKFEAFABuilder_ == null) {
           if (((bitField0_ & 0x00000020) != 0) &&
-            fPCNHHHBHPF_ != null &&
-            fPCNHHHBHPF_ != emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.getDefaultInstance()) {
-            getFPCNHHHBHPFBuilder().mergeFrom(value);
+            kGCJHKFEAFA_ != null &&
+            kGCJHKFEAFA_ != emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.getDefaultInstance()) {
+            getKGCJHKFEAFABuilder().mergeFrom(value);
           } else {
-            fPCNHHHBHPF_ = value;
+            kGCJHKFEAFA_ = value;
           }
         } else {
-          fPCNHHHBHPFBuilder_.mergeFrom(value);
+          kGCJHKFEAFABuilder_.mergeFrom(value);
         }
-        if (fPCNHHHBHPF_ != null) {
+        if (kGCJHKFEAFA_ != null) {
           bitField0_ |= 0x00000020;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
+       * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
        */
-      public Builder clearFPCNHHHBHPF() {
+      public Builder clearKGCJHKFEAFA() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        fPCNHHHBHPF_ = null;
-        if (fPCNHHHBHPFBuilder_ != null) {
-          fPCNHHHBHPFBuilder_.dispose();
-          fPCNHHHBHPFBuilder_ = null;
+        kGCJHKFEAFA_ = null;
+        if (kGCJHKFEAFABuilder_ != null) {
+          kGCJHKFEAFABuilder_.dispose();
+          kGCJHKFEAFABuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
+       * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
        */
-      public emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.Builder getFPCNHHHBHPFBuilder() {
+      public emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.Builder getKGCJHKFEAFABuilder() {
         bitField0_ |= 0x00000020;
         onChanged();
-        return internalGetFPCNHHHBHPFFieldBuilder().getBuilder();
+        return internalGetKGCJHKFEAFAFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
+       * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
        */
-      public emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHBOrBuilder getFPCNHHHBHPFOrBuilder() {
-        if (fPCNHHHBHPFBuilder_ != null) {
-          return fPCNHHHBHPFBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNAOrBuilder getKGCJHKFEAFAOrBuilder() {
+        if (kGCJHKFEAFABuilder_ != null) {
+          return kGCJHKFEAFABuilder_.getMessageOrBuilder();
         } else {
-          return fPCNHHHBHPF_ == null ?
-              emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.getDefaultInstance() : fPCNHHHBHPF_;
+          return kGCJHKFEAFA_ == null ?
+              emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.getDefaultInstance() : kGCJHKFEAFA_;
         }
       }
       /**
-       * <code>.EPNAGILGGHB FPCNHHHBHPF = 20005;</code>
+       * <code>.PFKJMIKKBNA KGCJHKFEAFA = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB, emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.Builder, emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHBOrBuilder> 
-          internalGetFPCNHHHBHPFFieldBuilder() {
-        if (fPCNHHHBHPFBuilder_ == null) {
-          fPCNHHHBHPFBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB, emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHB.Builder, emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.EPNAGILGGHBOrBuilder>(
-                  getFPCNHHHBHPF(),
+          emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA, emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.Builder, emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNAOrBuilder> 
+          internalGetKGCJHKFEAFAFieldBuilder() {
+        if (kGCJHKFEAFABuilder_ == null) {
+          kGCJHKFEAFABuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA, emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNA.Builder, emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.PFKJMIKKBNAOrBuilder>(
+                  getKGCJHKFEAFA(),
                   getParentForChildren(),
                   isClean());
-          fPCNHHHBHPF_ = null;
+          kGCJHKFEAFA_ = null;
         }
-        return fPCNHHHBHPFBuilder_;
+        return kGCJHKFEAFABuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_AkaFesDetailInfo)
@@ -1605,42 +1605,41 @@ public final class AkaFesDetailInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027_AkaFesDetailInfo.proto\032\033AkaFesArchaeo" +
-      "logyInfo.proto\032\031AkaFesAstrolabeInfo.prot" +
-      "o\032\021DOAKNFOOGMH.proto\032\021EPNAGILGGHB.proto\032" +
-      "\021GHEKEDLIEDP.proto\032\021MENHFPBEHLL.proto\"\213\002" +
-      "\n\021_AkaFesDetailInfo\022.\n\016astrolabe_info\030\240\234" +
-      "\001 \001(\0132\024.AkaFesAstrolabeInfo\0222\n\020archaeolo" +
-      "gy_info\030\241\234\001 \001(\0132\026.AkaFesArchaeologyInfo\022" +
-      "#\n\013NJACKJJLCHN\030\242\234\001 \001(\0132\014.DOAKNFOOGMH\022#\n\013" +
-      "GFIMJAILAFF\030\243\234\001 \001(\0132\014.MENHFPBEHLL\022#\n\013NNA" +
-      "DFEPJILG\030\244\234\001 \001(\0132\014.GHEKEDLIEDP\022#\n\013FPCNHH" +
-      "HBHPF\030\245\234\001 \001(\0132\014.EPNAGILGGHBB\033\n\031emu.grass" +
-      "cutter.net.protob\006proto3"
+      "\n\027_AkaFesDetailInfo.proto\032\021ACFDPNNAEKI.p" +
+      "roto\032\021CEIONOFEPCJ.proto\032\021DLENMHOALJA.pro" +
+      "to\032\021EIEMBDNKJGG.proto\032\021KBGOHBPOIBC.proto" +
+      "\032\021PFKJMIKKBNA.proto\"\345\001\n\021_AkaFesDetailInf" +
+      "o\022!\n\013DMMNOIPGLGG\030\001 \001(\0132\014.ACFDPNNAEKI\022!\n\013" +
+      "FIMIJDPMMGK\030\002 \001(\0132\014.DLENMHOALJA\022!\n\013IDBKO" +
+      "BDDENB\030\003 \001(\0132\014.CEIONOFEPCJ\022!\n\013OPHJOIHAGN" +
+      "D\030\004 \001(\0132\014.KBGOHBPOIBC\022!\n\013BDKLPCBKMKM\030\005 \001" +
+      "(\0132\014.EIEMBDNKJGG\022!\n\013KGCJHKFEAFA\030\006 \001(\0132\014." +
+      "PFKJMIKKBNAB\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.DLENMHOALJAOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.getDescriptor(),
         });
     internal_static__AkaFesDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__AkaFesDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AkaFesDetailInfo_descriptor,
-        new java.lang.String[] { "AstrolabeInfo", "ArchaeologyInfo", "NJACKJJLCHN", "GFIMJAILAFF", "NNADFEPJILG", "FPCNHHHBHPF", });
+        new java.lang.String[] { "DMMNOIPGLGG", "FIMIJDPMMGK", "IDBKOBDDENB", "OPHJOIHAGND", "BDKLPCBKMKM", "KGCJHKFEAFA", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.AkaFesArchaeologyInfoOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.AkaFesAstrolabeInfoOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.DOAKNFOOGMHOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.EPNAGILGGHBOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.GHEKEDLIEDPOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.MENHFPBEHLLOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.ACFDPNNAEKIOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.CEIONOFEPCJOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.DLENMHOALJAOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.EIEMBDNKJGGOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.KBGOHBPOIBCOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.PFKJMIKKBNAOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

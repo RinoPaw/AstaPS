@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HitTreeInfo.proto";
+
+// CmdId: 29955
+message WidgetQuickHitTreeReq {
+  repeated HitTreeInfo hit_tree_info_list = 1;
+}

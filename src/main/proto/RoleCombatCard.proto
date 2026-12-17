@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message RoleCombatCard {
+  repeated uint32 FLKAELCBIMI = 1;
+  uint32 card_id = 2;
+  uint32 card_type = 3;
+  uint64 source_avatar_guid = 7;
+  bool AFPCBOFJCLM = 8;
+  bool is_bonus = 13;
+  uint32 count = 14;
+  uint64 avatar_guid = 15;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26166
+message BeyondHallSwitchSceneTemplateReq {
+  uint32 template_id = 4;
+  uint32 slot_id = 13;
+}

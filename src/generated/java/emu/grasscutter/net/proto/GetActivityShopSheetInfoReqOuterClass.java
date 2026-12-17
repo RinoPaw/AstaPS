@@ -37,6 +37,10 @@ public final class GetActivityShopSheetInfoReqOuterClass extends com.google.prot
     int getShopType();
   }
   /**
+   * <pre>
+   * CmdId: 29179
+   * </pre>
+   *
    * Protobuf type {@code GetActivityShopSheetInfoReq}
    */
   public static final class GetActivityShopSheetInfoReq extends
@@ -251,6 +255,10 @@ public final class GetActivityShopSheetInfoReqOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29179
+     * </pre>
+     *
      * Protobuf type {@code GetActivityShopSheetInfoReq}
      */
     public static final class Builder extends
@@ -483,9 +491,8 @@ public final class GetActivityShopSheetInfoReqOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!GetActivityShopSheetInfoReq.proto\"0\n\033G" +
       "etActivityShopSheetInfoReq\022\021\n\tshop_type\030" +
-      "\001 \001(\rBB\n\031emu.grasscutter.net.protoB%GetA" +
-      "ctivityShopSheetInfoReqOuterClassb\006proto" +
-      "3"
+      "\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,

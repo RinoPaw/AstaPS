@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5358
+message DeleteBeyondGiftHistoryReq {
+  bool ELOFKAPOECC = 8;
+  string transaction = 9;
+}

@@ -31,12 +31,16 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 29527
+   * </pre>
+   *
    * Protobuf type {@code AddBackupAvatarTeamRsp}
    */
   public static final class AddBackupAvatarTeamRsp extends
@@ -78,10 +82,10 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.AddBackupAvatarTeamRspOuterClass.AddBackupAvatarTeamRsp.class, emu.grasscutter.net.proto.AddBackupAvatarTeamRspOuterClass.AddBackupAvatarTeamRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
+    public static final int RETCODE_FIELD_NUMBER = 11;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 7;</code>
+     * <code>int32 retcode = 11;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
+        output.writeInt32(11, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
+          .computeInt32Size(11, retcode_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29527
+     * </pre>
+     *
      * Protobuf type {@code AddBackupAvatarTeamRsp}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 88: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 11;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 11;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>int32 retcode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -481,15 +489,13 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034AddBackupAvatarTeamRsp.proto\032\rRetcode." +
-      "proto\")\n\026AddBackupAvatarTeamRsp\022\017\n\007retco" +
-      "de\030\007 \001(\005B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\034AddBackupAvatarTeamRsp.proto\")\n\026AddBac" +
+      "kupAvatarTeamRsp\022\017\n\007retcode\030\013 \001(\005B\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor(),
         });
     internal_static_AddBackupAvatarTeamRsp_descriptor =
       getDescriptor().getMessageType(0);
@@ -498,7 +504,6 @@ public final class AddBackupAvatarTeamRspOuterClass extends com.google.protobuf.
         internal_static_AddBackupAvatarTeamRsp_descriptor,
         new java.lang.String[] { "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

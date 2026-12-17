@@ -31,18 +31,22 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
-     */
-    int getEntityId();
-
-    /**
-     * <code>float cur_stamina = 8;</code>
+     * <code>float cur_stamina = 3;</code>
      * @return The curStamina.
      */
     float getCurStamina();
+
+    /**
+     * <code>uint32 entity_id = 13;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
   }
   /**
+   * <pre>
+   * CmdId: 23567
+   * </pre>
+   *
    * Protobuf type {@code VehicleStaminaNotify}
    */
   public static final class VehicleStaminaNotify extends
@@ -84,26 +88,26 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.VehicleStaminaNotifyOuterClass.VehicleStaminaNotify.class, emu.grasscutter.net.proto.VehicleStaminaNotifyOuterClass.VehicleStaminaNotify.Builder.class);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 1;
-    private int entityId_ = 0;
-    /**
-     * <code>uint32 entity_id = 1;</code>
-     * @return The entityId.
-     */
-    @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
-    }
-
-    public static final int CUR_STAMINA_FIELD_NUMBER = 8;
+    public static final int CUR_STAMINA_FIELD_NUMBER = 3;
     private float curStamina_ = 0F;
     /**
-     * <code>float cur_stamina = 8;</code>
+     * <code>float cur_stamina = 3;</code>
      * @return The curStamina.
      */
     @java.lang.Override
     public float getCurStamina() {
       return curStamina_;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 13;
+    private int entityId_ = 0;
+    /**
+     * <code>uint32 entity_id = 13;</code>
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +124,23 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (entityId_ != 0) {
-        output.writeUInt32(1, entityId_);
-      }
       if (java.lang.Float.floatToRawIntBits(curStamina_) != 0) {
-        output.writeFloat(8, curStamina_);
+        output.writeFloat(3, curStamina_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(13, entityId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, entityId_);
-      }
       if (java.lang.Float.floatToRawIntBits(curStamina_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(8, curStamina_);
+          .computeFloatSize(3, curStamina_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, entityId_);
       }
       return size;
     }
@@ -162,11 +166,11 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.VehicleStaminaNotifyOuterClass.VehicleStaminaNotify other = (emu.grasscutter.net.proto.VehicleStaminaNotifyOuterClass.VehicleStaminaNotify) obj;
 
-      if (getEntityId()
-          != other.getEntityId()) return false;
       if (java.lang.Float.floatToIntBits(getCurStamina())
           != java.lang.Float.floatToIntBits(
               other.getCurStamina())) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -178,11 +182,11 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
       hash = (37 * hash) + CUR_STAMINA_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getCurStamina());
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -281,6 +285,10 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23567
+     * </pre>
+     *
      * Protobuf type {@code VehicleStaminaNotify}
      */
     public static final class Builder extends
@@ -314,8 +322,8 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        entityId_ = 0;
         curStamina_ = 0F;
+        entityId_ = 0;
         return this;
       }
 
@@ -350,10 +358,10 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.VehicleStaminaNotifyOuterClass.VehicleStaminaNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.entityId_ = entityId_;
+          result.curStamina_ = curStamina_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.curStamina_ = curStamina_;
+          result.entityId_ = entityId_;
         }
       }
 
@@ -369,11 +377,11 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VehicleStaminaNotifyOuterClass.VehicleStaminaNotify other) {
         if (other == emu.grasscutter.net.proto.VehicleStaminaNotifyOuterClass.VehicleStaminaNotify.getDefaultInstance()) return this;
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
-        }
         if (java.lang.Float.floatToRawIntBits(other.getCurStamina()) != 0) {
           setCurStamina(other.getCurStamina());
+        }
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,16 +407,16 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 8: {
-                entityId_ = input.readUInt32();
+              case 29: {
+                curStamina_ = input.readFloat();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 69: {
-                curStamina_ = input.readFloat();
+              } // case 29
+              case 104: {
+                entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 69
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,41 +434,9 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private float curStamina_ ;
       /**
-       * <code>float cur_stamina = 8;</code>
+       * <code>float cur_stamina = 3;</code>
        * @return The curStamina.
        */
       @java.lang.Override
@@ -468,24 +444,56 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
         return curStamina_;
       }
       /**
-       * <code>float cur_stamina = 8;</code>
+       * <code>float cur_stamina = 3;</code>
        * @param value The curStamina to set.
        * @return This builder for chaining.
        */
       public Builder setCurStamina(float value) {
 
         curStamina_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float cur_stamina = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurStamina() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        curStamina_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 13;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 13;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>float cur_stamina = 8;</code>
+       * <code>uint32 entity_id = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCurStamina() {
+      public Builder clearEntityId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        curStamina_ = 0F;
+        entityId_ = 0;
         onChanged();
         return this;
       }
@@ -556,8 +564,8 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032VehicleStaminaNotify.proto\">\n\024VehicleS" +
-      "taminaNotify\022\021\n\tentity_id\030\001 \001(\r\022\023\n\013cur_s" +
-      "tamina\030\010 \001(\002B\033\n\031emu.grasscutter.net.prot" +
+      "taminaNotify\022\023\n\013cur_stamina\030\003 \001(\002\022\021\n\tent" +
+      "ity_id\030\r \001(\rB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -569,7 +577,7 @@ public final class VehicleStaminaNotifyOuterClass extends com.google.protobuf.Ge
     internal_static_VehicleStaminaNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VehicleStaminaNotify_descriptor,
-        new java.lang.String[] { "EntityId", "CurStamina", });
+        new java.lang.String[] { "CurStamina", "EntityId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

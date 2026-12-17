@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _OpType {
+  _OpType_NONE = 0;
+  _OpType_UPDATE = 1;
+  _OpType_FINISH = 2;
+}

@@ -31,60 +31,60 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      * @return Whether the center field is set.
      */
     boolean hasCenter();
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      * @return The center.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter();
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder();
 
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
-     * @return A list containing the mNLKHICGNNH.
+     * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
+     * @return A list containing the aBKGKANIDEJ.
      */
-    java.util.List<java.lang.Integer> getMNLKHICGNNHList();
+    java.util.List<java.lang.Integer> getABKGKANIDEJList();
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
-     * @return The count of mNLKHICGNNH.
+     * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
+     * @return The count of aBKGKANIDEJ.
      */
-    int getMNLKHICGNNHCount();
+    int getABKGKANIDEJCount();
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+     * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
      * @param index The index of the element to return.
-     * @return The mNLKHICGNNH at the given index.
+     * @return The aBKGKANIDEJ at the given index.
      */
-    int getMNLKHICGNNH(int index);
+    int getABKGKANIDEJ(int index);
 
     /**
-     * <code>uint32 pos_id = 13;</code>
-     * @return The posId.
-     */
-    int getPosId();
-
-    /**
-     * <code>uint32 open_time = 11;</code>
+     * <code>uint32 open_time = 4;</code>
      * @return The openTime.
      */
     int getOpenTime();
 
     /**
-     * <code>bool is_open = 4;</code>
+     * <code>bool is_open = 5;</code>
      * @return The isOpen.
      */
     boolean getIsOpen();
 
     /**
-     * <code>bool is_view = 15;</code>
+     * <code>bool is_view = 6;</code>
      * @return The isView.
      */
     boolean getIsView();
+
+    /**
+     * <code>uint32 pos_id = 14;</code>
+     * @return The posId.
+     */
+    int getPosId();
   }
   /**
    * Protobuf type {@code PhotoPosData}
@@ -108,7 +108,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private PhotoPosData() {
-      mNLKHICGNNH_ = emptyIntList();
+      aBKGKANIDEJ_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -130,10 +130,10 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
     }
 
     private int bitField0_;
-    public static final int CENTER_FIELD_NUMBER = 5;
+    public static final int CENTER_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector center_;
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      * @return Whether the center field is set.
      */
     @java.lang.Override
@@ -141,7 +141,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      * @return The center.
      */
     @java.lang.Override
@@ -149,58 +149,47 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
     }
     /**
-     * <code>.Vector center = 5;</code>
+     * <code>.Vector center = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
       return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
     }
 
-    public static final int MNLKHICGNNH_FIELD_NUMBER = 20000;
+    public static final int ABKGKANIDEJ_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mNLKHICGNNH_ =
+    private com.google.protobuf.Internal.IntList aBKGKANIDEJ_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
-     * @return A list containing the mNLKHICGNNH.
+     * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
+     * @return A list containing the aBKGKANIDEJ.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getMNLKHICGNNHList() {
-      return mNLKHICGNNH_;
+        getABKGKANIDEJList() {
+      return aBKGKANIDEJ_;
     }
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
-     * @return The count of mNLKHICGNNH.
+     * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
+     * @return The count of aBKGKANIDEJ.
      */
-    public int getMNLKHICGNNHCount() {
-      return mNLKHICGNNH_.size();
+    public int getABKGKANIDEJCount() {
+      return aBKGKANIDEJ_.size();
     }
     /**
-     * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+     * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
      * @param index The index of the element to return.
-     * @return The mNLKHICGNNH at the given index.
+     * @return The aBKGKANIDEJ at the given index.
      */
-    public int getMNLKHICGNNH(int index) {
-      return mNLKHICGNNH_.getInt(index);
+    public int getABKGKANIDEJ(int index) {
+      return aBKGKANIDEJ_.getInt(index);
     }
-    private int mNLKHICGNNHMemoizedSerializedSize = -1;
+    private int aBKGKANIDEJMemoizedSerializedSize = -1;
 
-    public static final int POS_ID_FIELD_NUMBER = 13;
-    private int posId_ = 0;
-    /**
-     * <code>uint32 pos_id = 13;</code>
-     * @return The posId.
-     */
-    @java.lang.Override
-    public int getPosId() {
-      return posId_;
-    }
-
-    public static final int OPEN_TIME_FIELD_NUMBER = 11;
+    public static final int OPEN_TIME_FIELD_NUMBER = 4;
     private int openTime_ = 0;
     /**
-     * <code>uint32 open_time = 11;</code>
+     * <code>uint32 open_time = 4;</code>
      * @return The openTime.
      */
     @java.lang.Override
@@ -208,10 +197,10 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       return openTime_;
     }
 
-    public static final int IS_OPEN_FIELD_NUMBER = 4;
+    public static final int IS_OPEN_FIELD_NUMBER = 5;
     private boolean isOpen_ = false;
     /**
-     * <code>bool is_open = 4;</code>
+     * <code>bool is_open = 5;</code>
      * @return The isOpen.
      */
     @java.lang.Override
@@ -219,15 +208,26 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       return isOpen_;
     }
 
-    public static final int IS_VIEW_FIELD_NUMBER = 15;
+    public static final int IS_VIEW_FIELD_NUMBER = 6;
     private boolean isView_ = false;
     /**
-     * <code>bool is_view = 15;</code>
+     * <code>bool is_view = 6;</code>
      * @return The isView.
      */
     @java.lang.Override
     public boolean getIsView() {
       return isView_;
+    }
+
+    public static final int POS_ID_FIELD_NUMBER = 14;
+    private int posId_ = 0;
+    /**
+     * <code>uint32 pos_id = 14;</code>
+     * @return The posId.
+     */
+    @java.lang.Override
+    public int getPosId() {
+      return posId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -245,65 +245,65 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (isOpen_ != false) {
-        output.writeBool(4, isOpen_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getCenter());
+        output.writeMessage(1, getCenter());
+      }
+      if (getABKGKANIDEJList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(aBKGKANIDEJMemoizedSerializedSize);
+      }
+      for (int i = 0; i < aBKGKANIDEJ_.size(); i++) {
+        output.writeUInt32NoTag(aBKGKANIDEJ_.getInt(i));
       }
       if (openTime_ != 0) {
-        output.writeUInt32(11, openTime_);
+        output.writeUInt32(4, openTime_);
       }
-      if (posId_ != 0) {
-        output.writeUInt32(13, posId_);
+      if (isOpen_ != false) {
+        output.writeBool(5, isOpen_);
       }
       if (isView_ != false) {
-        output.writeBool(15, isView_);
+        output.writeBool(6, isView_);
       }
-      if (getMNLKHICGNNHList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(mNLKHICGNNHMemoizedSerializedSize);
-      }
-      for (int i = 0; i < mNLKHICGNNH_.size(); i++) {
-        output.writeUInt32NoTag(mNLKHICGNNH_.getInt(i));
+      if (posId_ != 0) {
+        output.writeUInt32(14, posId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isOpen_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isOpen_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getCenter());
-      }
-      if (openTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, openTime_);
-      }
-      if (posId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, posId_);
-      }
-      if (isView_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, isView_);
+          .computeMessageSize(1, getCenter());
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < mNLKHICGNNH_.size(); i++) {
+        for (int i = 0; i < aBKGKANIDEJ_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mNLKHICGNNH_.getInt(i));
+            .computeUInt32SizeNoTag(aBKGKANIDEJ_.getInt(i));
         }
         size += dataSize;
-        if (!getMNLKHICGNNHList().isEmpty()) {
-          size += 3;
+        if (!getABKGKANIDEJList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        mNLKHICGNNHMemoizedSerializedSize = dataSize;
+        aBKGKANIDEJMemoizedSerializedSize = dataSize;
+      }
+      if (openTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, openTime_);
+      }
+      if (isOpen_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(5, isOpen_);
+      }
+      if (isView_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(6, isView_);
+      }
+      if (posId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, posId_);
       }
       return size;
     }
@@ -334,16 +334,16 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         if (!getCenter()
             .equals(other.getCenter())) return false;
       }
-      if (!getMNLKHICGNNHList()
-          .equals(other.getMNLKHICGNNHList())) return false;
-      if (getPosId()
-          != other.getPosId()) return false;
+      if (!getABKGKANIDEJList()
+          .equals(other.getABKGKANIDEJList())) return false;
       if (getOpenTime()
           != other.getOpenTime()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (getIsView()
           != other.getIsView()) return false;
+      if (getPosId()
+          != other.getPosId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -359,12 +359,10 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         hash = (37 * hash) + CENTER_FIELD_NUMBER;
         hash = (53 * hash) + getCenter().hashCode();
       }
-      if (getMNLKHICGNNHCount() > 0) {
-        hash = (37 * hash) + MNLKHICGNNH_FIELD_NUMBER;
-        hash = (53 * hash) + getMNLKHICGNNHList().hashCode();
+      if (getABKGKANIDEJCount() > 0) {
+        hash = (37 * hash) + ABKGKANIDEJ_FIELD_NUMBER;
+        hash = (53 * hash) + getABKGKANIDEJList().hashCode();
       }
-      hash = (37 * hash) + POS_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPosId();
       hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
@@ -373,6 +371,8 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       hash = (37 * hash) + IS_VIEW_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsView());
+      hash = (37 * hash) + POS_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPosId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -515,11 +515,11 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
           centerBuilder_.dispose();
           centerBuilder_ = null;
         }
-        mNLKHICGNNH_ = emptyIntList();
-        posId_ = 0;
+        aBKGKANIDEJ_ = emptyIntList();
         openTime_ = 0;
         isOpen_ = false;
         isView_ = false;
+        posId_ = 0;
         return this;
       }
 
@@ -561,20 +561,20 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          mNLKHICGNNH_.makeImmutable();
-          result.mNLKHICGNNH_ = mNLKHICGNNH_;
+          aBKGKANIDEJ_.makeImmutable();
+          result.aBKGKANIDEJ_ = aBKGKANIDEJ_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.posId_ = posId_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.openTime_ = openTime_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isOpen_ = isOpen_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.isView_ = isView_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.posId_ = posId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -594,19 +594,16 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         if (other.hasCenter()) {
           mergeCenter(other.getCenter());
         }
-        if (!other.mNLKHICGNNH_.isEmpty()) {
-          if (mNLKHICGNNH_.isEmpty()) {
-            mNLKHICGNNH_ = other.mNLKHICGNNH_;
-            mNLKHICGNNH_.makeImmutable();
+        if (!other.aBKGKANIDEJ_.isEmpty()) {
+          if (aBKGKANIDEJ_.isEmpty()) {
+            aBKGKANIDEJ_ = other.aBKGKANIDEJ_;
+            aBKGKANIDEJ_.makeImmutable();
             bitField0_ |= 0x00000002;
           } else {
-            ensureMNLKHICGNNHIsMutable();
-            mNLKHICGNNH_.addAll(other.mNLKHICGNNH_);
+            ensureABKGKANIDEJIsMutable();
+            aBKGKANIDEJ_.addAll(other.aBKGKANIDEJ_);
           }
           onChanged();
-        }
-        if (other.getPosId() != 0) {
-          setPosId(other.getPosId());
         }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
@@ -616,6 +613,9 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         }
         if (other.getIsView() != false) {
           setIsView(other.getIsView());
+        }
+        if (other.getPosId() != 0) {
+          setPosId(other.getPosId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -641,49 +641,49 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 32: {
-                isOpen_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 32
-              case 42: {
+              case 10: {
                 input.readMessage(
                     internalGetCenterFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 42
-              case 88: {
-                openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 88
-              case 104: {
-                posId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 104
-              case 120: {
-                isView_ = input.readBool();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 120
-              case 160000: {
+              } // case 10
+              case 24: {
                 int v = input.readUInt32();
-                ensureMNLKHICGNNHIsMutable();
-                mNLKHICGNNH_.addInt(v);
+                ensureABKGKANIDEJIsMutable();
+                aBKGKANIDEJ_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureMNLKHICGNNHIsMutable();
+                ensureABKGKANIDEJIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  mNLKHICGNNH_.addInt(input.readUInt32());
+                  aBKGKANIDEJ_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 26
+              case 32: {
+                openTime_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
+              case 40: {
+                isOpen_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 40
+              case 48: {
+                isView_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 48
+              case 112: {
+                posId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -705,14 +705,14 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> centerBuilder_;
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        * @return Whether the center field is set.
        */
       public boolean hasCenter() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        * @return The center.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter() {
@@ -723,7 +723,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public Builder setCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (centerBuilder_ == null) {
@@ -737,7 +737,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public Builder setCenter(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -751,7 +751,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public Builder mergeCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (centerBuilder_ == null) {
@@ -772,7 +772,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public Builder clearCenter() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -785,7 +785,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getCenterBuilder() {
         bitField0_ |= 0x00000001;
@@ -793,7 +793,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return internalGetCenterFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
         if (centerBuilder_ != null) {
@@ -804,7 +804,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>.Vector center = 5;</code>
+       * <code>.Vector center = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -820,125 +820,93 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return centerBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList mNLKHICGNNH_ = emptyIntList();
-      private void ensureMNLKHICGNNHIsMutable() {
-        if (!mNLKHICGNNH_.isModifiable()) {
-          mNLKHICGNNH_ = makeMutableCopy(mNLKHICGNNH_);
+      private com.google.protobuf.Internal.IntList aBKGKANIDEJ_ = emptyIntList();
+      private void ensureABKGKANIDEJIsMutable() {
+        if (!aBKGKANIDEJ_.isModifiable()) {
+          aBKGKANIDEJ_ = makeMutableCopy(aBKGKANIDEJ_);
         }
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
-       * @return A list containing the mNLKHICGNNH.
+       * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
+       * @return A list containing the aBKGKANIDEJ.
        */
       public java.util.List<java.lang.Integer>
-          getMNLKHICGNNHList() {
-        mNLKHICGNNH_.makeImmutable();
-        return mNLKHICGNNH_;
+          getABKGKANIDEJList() {
+        aBKGKANIDEJ_.makeImmutable();
+        return aBKGKANIDEJ_;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
-       * @return The count of mNLKHICGNNH.
+       * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
+       * @return The count of aBKGKANIDEJ.
        */
-      public int getMNLKHICGNNHCount() {
-        return mNLKHICGNNH_.size();
+      public int getABKGKANIDEJCount() {
+        return aBKGKANIDEJ_.size();
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
        * @param index The index of the element to return.
-       * @return The mNLKHICGNNH at the given index.
+       * @return The aBKGKANIDEJ at the given index.
        */
-      public int getMNLKHICGNNH(int index) {
-        return mNLKHICGNNH_.getInt(index);
+      public int getABKGKANIDEJ(int index) {
+        return aBKGKANIDEJ_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
        * @param index The index to set the value at.
-       * @param value The mNLKHICGNNH to set.
+       * @param value The aBKGKANIDEJ to set.
        * @return This builder for chaining.
        */
-      public Builder setMNLKHICGNNH(
+      public Builder setABKGKANIDEJ(
           int index, int value) {
 
-        ensureMNLKHICGNNHIsMutable();
-        mNLKHICGNNH_.setInt(index, value);
+        ensureABKGKANIDEJIsMutable();
+        aBKGKANIDEJ_.setInt(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
-       * @param value The mNLKHICGNNH to add.
+       * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
+       * @param value The aBKGKANIDEJ to add.
        * @return This builder for chaining.
        */
-      public Builder addMNLKHICGNNH(int value) {
+      public Builder addABKGKANIDEJ(int value) {
 
-        ensureMNLKHICGNNHIsMutable();
-        mNLKHICGNNH_.addInt(value);
+        ensureABKGKANIDEJIsMutable();
+        aBKGKANIDEJ_.addInt(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
-       * @param values The mNLKHICGNNH to add.
+       * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
+       * @param values The aBKGKANIDEJ to add.
        * @return This builder for chaining.
        */
-      public Builder addAllMNLKHICGNNH(
+      public Builder addAllABKGKANIDEJ(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMNLKHICGNNHIsMutable();
+        ensureABKGKANIDEJIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mNLKHICGNNH_);
+            values, aBKGKANIDEJ_);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MNLKHICGNNH = 20000;</code>
+       * <code>repeated uint32 ABKGKANIDEJ = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMNLKHICGNNH() {
-        mNLKHICGNNH_ = emptyIntList();
+      public Builder clearABKGKANIDEJ() {
+        aBKGKANIDEJ_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int posId_ ;
-      /**
-       * <code>uint32 pos_id = 13;</code>
-       * @return The posId.
-       */
-      @java.lang.Override
-      public int getPosId() {
-        return posId_;
-      }
-      /**
-       * <code>uint32 pos_id = 13;</code>
-       * @param value The posId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPosId(int value) {
-
-        posId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 pos_id = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPosId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        posId_ = 0;
         onChanged();
         return this;
       }
 
       private int openTime_ ;
       /**
-       * <code>uint32 open_time = 11;</code>
+       * <code>uint32 open_time = 4;</code>
        * @return The openTime.
        */
       @java.lang.Override
@@ -946,23 +914,23 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return openTime_;
       }
       /**
-       * <code>uint32 open_time = 11;</code>
+       * <code>uint32 open_time = 4;</code>
        * @param value The openTime to set.
        * @return This builder for chaining.
        */
       public Builder setOpenTime(int value) {
 
         openTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 open_time = 11;</code>
+       * <code>uint32 open_time = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         openTime_ = 0;
         onChanged();
         return this;
@@ -970,7 +938,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean isOpen_ ;
       /**
-       * <code>bool is_open = 4;</code>
+       * <code>bool is_open = 5;</code>
        * @return The isOpen.
        */
       @java.lang.Override
@@ -978,23 +946,23 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return isOpen_;
       }
       /**
-       * <code>bool is_open = 4;</code>
+       * <code>bool is_open = 5;</code>
        * @param value The isOpen to set.
        * @return This builder for chaining.
        */
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_open = 4;</code>
+       * <code>bool is_open = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         isOpen_ = false;
         onChanged();
         return this;
@@ -1002,7 +970,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
 
       private boolean isView_ ;
       /**
-       * <code>bool is_view = 15;</code>
+       * <code>bool is_view = 6;</code>
        * @return The isView.
        */
       @java.lang.Override
@@ -1010,24 +978,56 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
         return isView_;
       }
       /**
-       * <code>bool is_view = 15;</code>
+       * <code>bool is_view = 6;</code>
        * @param value The isView to set.
        * @return This builder for chaining.
        */
       public Builder setIsView(boolean value) {
 
         isView_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_view = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsView() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        isView_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int posId_ ;
+      /**
+       * <code>uint32 pos_id = 14;</code>
+       * @return The posId.
+       */
+      @java.lang.Override
+      public int getPosId() {
+        return posId_;
+      }
+      /**
+       * <code>uint32 pos_id = 14;</code>
+       * @param value The posId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPosId(int value) {
+
+        posId_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_view = 15;</code>
+       * <code>uint32 pos_id = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsView() {
+      public Builder clearPosId() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        isView_ = false;
+        posId_ = 0;
         onChanged();
         return this;
       }
@@ -1097,12 +1097,12 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022PhotoPosData.proto\032\014Vector.proto\"\203\001\n\014P" +
-      "hotoPosData\022\027\n\006center\030\005 \001(\0132\007.Vector\022\025\n\013" +
-      "MNLKHICGNNH\030\240\234\001 \003(\r\022\016\n\006pos_id\030\r \001(\r\022\021\n\to" +
-      "pen_time\030\013 \001(\r\022\017\n\007is_open\030\004 \001(\010\022\017\n\007is_vi" +
-      "ew\030\017 \001(\010B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\022PhotoPosData.proto\032\014Vector.proto\"\201\001\n\014P" +
+      "hotoPosData\022\027\n\006center\030\001 \001(\0132\007.Vector\022\023\n\013" +
+      "ABKGKANIDEJ\030\003 \003(\r\022\021\n\topen_time\030\004 \001(\r\022\017\n\007" +
+      "is_open\030\005 \001(\010\022\017\n\007is_view\030\006 \001(\010\022\016\n\006pos_id" +
+      "\030\016 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1114,7 +1114,7 @@ public final class PhotoPosDataOuterClass extends com.google.protobuf.GeneratedF
     internal_static_PhotoPosData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PhotoPosData_descriptor,
-        new java.lang.String[] { "Center", "MNLKHICGNNH", "PosId", "OpenTime", "IsOpen", "IsView", });
+        new java.lang.String[] { "Center", "ABKGKANIDEJ", "OpenTime", "IsOpen", "IsView", "PosId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

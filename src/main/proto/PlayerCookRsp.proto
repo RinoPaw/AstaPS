@@ -5,11 +5,12 @@ option java_package = "emu.grasscutter.net.proto";
 import "CookRecipeData.proto";
 import "ItemParam.proto";
 
+// CmdId: 29823
 message PlayerCookRsp {
-  CookRecipeData recipe_data = 13;
-  repeated ItemParam extral_item_list = 11;
-  repeated ItemParam item_list = 5;
-  uint32 qte_quality = 1;
-  uint32 cook_count = 14;
-  int32 retcode = 9;
+  int32 retcode = 2;
+  repeated ItemParam extral_item_list = 5;
+  uint32 qte_quality = 8;
+  CookRecipeData recipe_data = 9;
+  repeated ItemParam item_list = 10;
+  uint32 cook_count = 15;
 }

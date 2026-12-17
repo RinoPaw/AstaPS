@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondSkillJumpInterval {
+  uint32 JBCGEEGKCHN = 1;
+  float start_ratio = 2;
+  float end_ratio = 3;
+}

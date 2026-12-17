@@ -92,7 +92,7 @@ final class ReliquaryTransactionTest {
         new ReliquarySystem(player, 41)
                 .handle(PacketOpcodes.GetReliquaryOfferingReq, request.build().toByteArray());
         var packet =
-                player.sent.stream().filter(p -> p.getOpcode() == 28301).findFirst().orElseThrow();
+                player.sent.stream().filter(p -> p.getOpcode() == 5894).findFirst().orElseThrow();
         assertNotNull(packet.getHeader());
         return GetReliquaryOfferingRsp.parseFrom(packet.getData());
     }
@@ -189,13 +189,13 @@ final class ReliquaryTransactionTest {
                         .addReliquaryFilterStateMap(
                                 Uint32Pair.newBuilder().setKey(3).setValue(15002))
                         .build();
-        new ReliquarySystem(player, 0).handle(842, data.toByteArray());
+        new ReliquarySystem(player, 0).handle(8956, data.toByteArray());
         assertEquals(1, player.saves);
         var gson = new Gson();
         player.state = gson.fromJson(gson.toJson(player.state), ReliquaryState.class);
         player.sent.clear();
         new ReliquarySystem(player, 0).sendFilter();
-        assertEquals(6229, player.sent.get(0).getOpcode());
+        assertEquals(7031, player.sent.get(0).getOpcode());
         assertEquals(
                 data.getReliquaryFilterStateMapList(),
                 ReliquaryFilterStateNotify.parseFrom(player.sent.get(0).getData())

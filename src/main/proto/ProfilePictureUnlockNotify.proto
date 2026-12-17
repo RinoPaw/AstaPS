@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 28267
+message ProfilePictureUnlockNotify {
+  repeated uint32 unlocked_profile_frame_list = 2;
+  repeated uint32 special_profile_picture_list = 12;
+}

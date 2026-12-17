@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "COMCDACCIKL.proto";
+import "EHBIMPCBPID.proto";
+import "FKNBBNGEHMC.proto";
+import "FPHBHHBGLPI.proto";
+import "JELNKCBAOFK.proto";
+import "JOMFJPAEDGJ.proto";
+import "OKNCKPDFLCH.proto";
+
+message LevelDetailRespData {
+  uint64 level_id = 1;
+  JELNKCBAOFK PMHJKBINNLC = 2;
+  FKNBBNGEHMC PAHNECHFINN = 4;
+  EHBIMPCBPID GCNNPCNPKFO = 5;
+  repeated OKNCKPDFLCH LAADIHMPGKI = 7;
+  FPHBHHBGLPI NHCFPAAMECC = 8;
+  JOMFJPAEDGJ BHMOLPACHND = 9;
+  repeated string LOICBJJCFAK = 10;
+  repeated COMCDACCIKL IKKIKHGOBLK = 11;
+}

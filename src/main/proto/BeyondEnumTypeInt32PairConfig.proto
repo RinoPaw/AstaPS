@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "BeyondEnumTypeInt32PairConfigOuterClass";
+
+import "BeyondEnumType.proto";
+
+message BeyondEnumTypeInt32PairConfig {
+  BeyondEnumType key = 1;
+  int32 value = 2;
+}

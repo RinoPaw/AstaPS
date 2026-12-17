@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondPlayerDetail.proto";
+
+// CmdId: 1998
+message _GetBeyondPlayerDetailRsp {
+  int32 retcode = 5;
+  uint32 param = 7;
+  repeated _BeyondPlayerDetail _beyond_player_detail_list = 11;
+  repeated uint32 _invalid_player_uid_list = 13;
+}

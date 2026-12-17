@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message UnionCmd {
-  bytes body = 14;
-  uint32 message_id = 2;
+  bytes body = 1;
+  uint32 message_id = 10;
 }

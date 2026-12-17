@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondShadowColor {
+  BeyondShadowColor_BEYOND_SHADOW_COLOR_DEFAULT = 0;
+  BeyondShadowColor_BEYOND_SHADOW_COLOR_WHITE = 1;
+  BeyondShadowColor_BEYOND_SHADOW_COLOR_GREEN = 2;
+  BeyondShadowColor_BEYOND_SHADOW_COLOR_BLUE = 3;
+  BeyondShadowColor_BEYOND_SHADOW_COLOR_ORANGE = 4;
+  BeyondShadowColor_BEYOND_SHADOW_COLOR_RED = 5;
+}

@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondMPActionTriggerAttackEventPanelHitEffect {
+  int32 hit_scene_effect = 1;
+  float hit_scene_effect_scale = 2;
+  BeyondVector3Config LALICLDLHNJ = 3;
+  BeyondVector3Config FHLFAEADFDG = 4;
+  int32 BGOLFJPFBAE = 5;
+  float OCAHPKHBLBO = 6;
+  BeyondVector3Config CFEDIGIJCFN = 7;
+  BeyondVector3Config LLANHGHPHND = 8;
+  BeyondEnumType retreat_type = 10;
+  bool mute_hit_text = 11;
+  int32 display_level = 20;
+  int32 level = 21;
+  float impulse_x = 22;
+  float impulse_y = 23;
+  bool BKNKFFCGBOE = 30;
+  bool CBBOCIBKGKH = 31;
+}

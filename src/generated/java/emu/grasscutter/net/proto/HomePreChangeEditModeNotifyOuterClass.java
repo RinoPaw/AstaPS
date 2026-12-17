@@ -31,12 +31,16 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_enter_edit_mode = 3;</code>
+     * <code>bool is_enter_edit_mode = 1;</code>
      * @return The isEnterEditMode.
      */
     boolean getIsEnterEditMode();
   }
   /**
+   * <pre>
+   * CmdId: 25310
+   * </pre>
+   *
    * Protobuf type {@code HomePreChangeEditModeNotify}
    */
   public static final class HomePreChangeEditModeNotify extends
@@ -78,10 +82,10 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
               emu.grasscutter.net.proto.HomePreChangeEditModeNotifyOuterClass.HomePreChangeEditModeNotify.class, emu.grasscutter.net.proto.HomePreChangeEditModeNotifyOuterClass.HomePreChangeEditModeNotify.Builder.class);
     }
 
-    public static final int IS_ENTER_EDIT_MODE_FIELD_NUMBER = 3;
+    public static final int IS_ENTER_EDIT_MODE_FIELD_NUMBER = 1;
     private boolean isEnterEditMode_ = false;
     /**
-     * <code>bool is_enter_edit_mode = 3;</code>
+     * <code>bool is_enter_edit_mode = 1;</code>
      * @return The isEnterEditMode.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isEnterEditMode_ != false) {
-        output.writeBool(3, isEnterEditMode_);
+        output.writeBool(1, isEnterEditMode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
       int size = 0;
       if (isEnterEditMode_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isEnterEditMode_);
+          .computeBoolSize(1, isEnterEditMode_);
       }
       return size;
     }
@@ -252,6 +256,10 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25310
+     * </pre>
+     *
      * Protobuf type {@code HomePreChangeEditModeNotify}
      */
     public static final class Builder extends
@@ -363,11 +371,11 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 isEnterEditMode_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +395,7 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
 
       private boolean isEnterEditMode_ ;
       /**
-       * <code>bool is_enter_edit_mode = 3;</code>
+       * <code>bool is_enter_edit_mode = 1;</code>
        * @return The isEnterEditMode.
        */
       @java.lang.Override
@@ -395,7 +403,7 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
         return isEnterEditMode_;
       }
       /**
-       * <code>bool is_enter_edit_mode = 3;</code>
+       * <code>bool is_enter_edit_mode = 1;</code>
        * @param value The isEnterEditMode to set.
        * @return This builder for chaining.
        */
@@ -407,7 +415,7 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>bool is_enter_edit_mode = 3;</code>
+       * <code>bool is_enter_edit_mode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEnterEditMode() {
@@ -484,7 +492,7 @@ public final class HomePreChangeEditModeNotifyOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!HomePreChangeEditModeNotify.proto\"9\n\033H" +
       "omePreChangeEditModeNotify\022\032\n\022is_enter_e" +
-      "dit_mode\030\003 \001(\010B\033\n\031emu.grasscutter.net.pr" +
+      "dit_mode\030\001 \001(\010B\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

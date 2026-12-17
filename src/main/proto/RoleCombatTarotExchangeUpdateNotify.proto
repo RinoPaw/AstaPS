@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatTarotExchangeInfo.proto";
+
+// CmdId: 3308
+message RoleCombatTarotExchangeUpdateNotify {
+  RoleCombatTarotExchangeInfo exchange_info = 9;
+}

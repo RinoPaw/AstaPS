@@ -31,24 +31,28 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 4;</code>
+     * <code>uint32 scene_id = 6;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>uint32 dungeon_entry_scene_point_id = 6;</code>
+     * <code>uint32 dungeon_entry_scene_point_id = 7;</code>
      * @return The dungeonEntryScenePointId.
      */
     int getDungeonEntryScenePointId();
 
     /**
-     * <code>uint32 dungeon_entry_config_id = 15;</code>
+     * <code>uint32 dungeon_entry_config_id = 11;</code>
      * @return The dungeonEntryConfigId.
      */
     int getDungeonEntryConfigId();
   }
   /**
+   * <pre>
+   * CmdId: 26587
+   * </pre>
+   *
    * Protobuf type {@code DungeonEntryToBeExploreNotify}
    */
   public static final class DungeonEntryToBeExploreNotify extends
@@ -90,10 +94,10 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
               emu.grasscutter.net.proto.DungeonEntryToBeExploreNotifyOuterClass.DungeonEntryToBeExploreNotify.class, emu.grasscutter.net.proto.DungeonEntryToBeExploreNotifyOuterClass.DungeonEntryToBeExploreNotify.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 4;
+    public static final int SCENE_ID_FIELD_NUMBER = 6;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 4;</code>
+     * <code>uint32 scene_id = 6;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -101,10 +105,10 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
       return sceneId_;
     }
 
-    public static final int DUNGEON_ENTRY_SCENE_POINT_ID_FIELD_NUMBER = 6;
+    public static final int DUNGEON_ENTRY_SCENE_POINT_ID_FIELD_NUMBER = 7;
     private int dungeonEntryScenePointId_ = 0;
     /**
-     * <code>uint32 dungeon_entry_scene_point_id = 6;</code>
+     * <code>uint32 dungeon_entry_scene_point_id = 7;</code>
      * @return The dungeonEntryScenePointId.
      */
     @java.lang.Override
@@ -112,10 +116,10 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
       return dungeonEntryScenePointId_;
     }
 
-    public static final int DUNGEON_ENTRY_CONFIG_ID_FIELD_NUMBER = 15;
+    public static final int DUNGEON_ENTRY_CONFIG_ID_FIELD_NUMBER = 11;
     private int dungeonEntryConfigId_ = 0;
     /**
-     * <code>uint32 dungeon_entry_config_id = 15;</code>
+     * <code>uint32 dungeon_entry_config_id = 11;</code>
      * @return The dungeonEntryConfigId.
      */
     @java.lang.Override
@@ -138,13 +142,13 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (sceneId_ != 0) {
-        output.writeUInt32(4, sceneId_);
+        output.writeUInt32(6, sceneId_);
       }
       if (dungeonEntryScenePointId_ != 0) {
-        output.writeUInt32(6, dungeonEntryScenePointId_);
+        output.writeUInt32(7, dungeonEntryScenePointId_);
       }
       if (dungeonEntryConfigId_ != 0) {
-        output.writeUInt32(15, dungeonEntryConfigId_);
+        output.writeUInt32(11, dungeonEntryConfigId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +156,15 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
       int size = 0;
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, sceneId_);
+          .computeUInt32Size(6, sceneId_);
       }
       if (dungeonEntryScenePointId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, dungeonEntryScenePointId_);
+          .computeUInt32Size(7, dungeonEntryScenePointId_);
       }
       if (dungeonEntryConfigId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, dungeonEntryConfigId_);
+          .computeUInt32Size(11, dungeonEntryConfigId_);
       }
       return size;
     }
@@ -307,6 +311,10 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26587
+     * </pre>
+     *
      * Protobuf type {@code DungeonEntryToBeExploreNotify}
      */
     public static final class Builder extends
@@ -432,21 +440,21 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 48: {
                 sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 48: {
+              } // case 48
+              case 56: {
                 dungeonEntryScenePointId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
-              case 120: {
+              } // case 56
+              case 88: {
                 dungeonEntryConfigId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +474,7 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 4;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -474,7 +482,7 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 4;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -486,7 +494,7 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 scene_id = 4;</code>
+       * <code>uint32 scene_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -498,7 +506,7 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
 
       private int dungeonEntryScenePointId_ ;
       /**
-       * <code>uint32 dungeon_entry_scene_point_id = 6;</code>
+       * <code>uint32 dungeon_entry_scene_point_id = 7;</code>
        * @return The dungeonEntryScenePointId.
        */
       @java.lang.Override
@@ -506,7 +514,7 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
         return dungeonEntryScenePointId_;
       }
       /**
-       * <code>uint32 dungeon_entry_scene_point_id = 6;</code>
+       * <code>uint32 dungeon_entry_scene_point_id = 7;</code>
        * @param value The dungeonEntryScenePointId to set.
        * @return This builder for chaining.
        */
@@ -518,7 +526,7 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 dungeon_entry_scene_point_id = 6;</code>
+       * <code>uint32 dungeon_entry_scene_point_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonEntryScenePointId() {
@@ -530,7 +538,7 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
 
       private int dungeonEntryConfigId_ ;
       /**
-       * <code>uint32 dungeon_entry_config_id = 15;</code>
+       * <code>uint32 dungeon_entry_config_id = 11;</code>
        * @return The dungeonEntryConfigId.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
         return dungeonEntryConfigId_;
       }
       /**
-       * <code>uint32 dungeon_entry_config_id = 15;</code>
+       * <code>uint32 dungeon_entry_config_id = 11;</code>
        * @param value The dungeonEntryConfigId to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
         return this;
       }
       /**
-       * <code>uint32 dungeon_entry_config_id = 15;</code>
+       * <code>uint32 dungeon_entry_config_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonEntryConfigId() {
@@ -627,8 +635,8 @@ public final class DungeonEntryToBeExploreNotifyOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#DungeonEntryToBeExploreNotify.proto\"x\n" +
       "\035DungeonEntryToBeExploreNotify\022\020\n\010scene_" +
-      "id\030\004 \001(\r\022$\n\034dungeon_entry_scene_point_id" +
-      "\030\006 \001(\r\022\037\n\027dungeon_entry_config_id\030\017 \001(\rB" +
+      "id\030\006 \001(\r\022$\n\034dungeon_entry_scene_point_id" +
+      "\030\007 \001(\r\022\037\n\027dungeon_entry_config_id\030\013 \001(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

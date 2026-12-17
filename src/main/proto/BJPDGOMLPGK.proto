@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondReferenceCategory.proto";
+
+message BJPDGOMLPGK {
+  BeyondReferenceCategory HFEOPMBNFCC = 1;
+  uint32 MGHIPCHMOHF = 2;
+}

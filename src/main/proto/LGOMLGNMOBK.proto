@@ -1,0 +1,25 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HFMFJMBIGAP.proto";
+import "ProfilePicture.proto";
+import "Uint32Pair.proto";
+import "Vector.proto";
+
+message LGOMLGNMOBK {
+  ProfilePicture profile_picture = 1;
+  uint32 score = 2;
+  repeated HFMFJMBIGAP DKGOPAPGCAB = 3;
+  uint32 GBEOAFMOPIB = 5;
+  uint32 uid = 6;
+  repeated HFMFJMBIGAP HFJLHJKAGGB = 7;
+  string online_id = 8;
+  uint32 BMDKONIPBBE = 9;
+  uint32 progress = 10;
+  string _xbox_gamertag = 11;
+  Vector EIIAKABNIKF = 12;
+  repeated Uint32Pair CFKEECBDCFG = 13;
+  string nick_name = 14;
+  uint32 finish_time = 15;
+}

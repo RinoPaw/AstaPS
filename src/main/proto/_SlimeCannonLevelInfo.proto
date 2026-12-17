@@ -3,11 +3,11 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _SlimeCannonLevelInfo {
-  uint32 level_id = 6;
-  uint32 _max_combo_num = 9;
-  bool is_finish = 13;
-  bool is_open = 8;
-  uint32 score = 14;
-  uint32 _max_wave = 15;
-  uint32 use_time = 1;
+  bool is_open = 1;
+  bool is_finish = 3;
+  uint32 _max_combo_num = 4;
+  uint32 use_time = 5;
+  uint32 score = 9;
+  uint32 _max_wave = 11;
+  uint32 level_id = 15;
 }

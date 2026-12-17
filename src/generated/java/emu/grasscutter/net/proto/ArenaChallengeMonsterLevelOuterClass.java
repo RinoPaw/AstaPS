@@ -31,16 +31,16 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 KHJHFLNMNPC = 1;</code>
-     * @return The kHJHFLNMNPC.
+     * <code>uint32 NFJOGBENLOH = 1;</code>
+     * @return The nFJOGBENLOH.
      */
-    int getKHJHFLNMNPC();
+    int getNFJOGBENLOH();
 
     /**
-     * <code>uint32 BLCPLGCJEBJ = 2;</code>
-     * @return The bLCPLGCJEBJ.
+     * <code>uint32 difficult = 2;</code>
+     * @return The difficult.
      */
-    int getBLCPLGCJEBJ();
+    int getDifficult();
   }
   /**
    * Protobuf type {@code ArenaChallengeMonsterLevel}
@@ -84,26 +84,26 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
               emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.class, emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.Builder.class);
     }
 
-    public static final int KHJHFLNMNPC_FIELD_NUMBER = 1;
-    private int kHJHFLNMNPC_ = 0;
+    public static final int NFJOGBENLOH_FIELD_NUMBER = 1;
+    private int nFJOGBENLOH_ = 0;
     /**
-     * <code>uint32 KHJHFLNMNPC = 1;</code>
-     * @return The kHJHFLNMNPC.
+     * <code>uint32 NFJOGBENLOH = 1;</code>
+     * @return The nFJOGBENLOH.
      */
     @java.lang.Override
-    public int getKHJHFLNMNPC() {
-      return kHJHFLNMNPC_;
+    public int getNFJOGBENLOH() {
+      return nFJOGBENLOH_;
     }
 
-    public static final int BLCPLGCJEBJ_FIELD_NUMBER = 2;
-    private int bLCPLGCJEBJ_ = 0;
+    public static final int DIFFICULT_FIELD_NUMBER = 2;
+    private int difficult_ = 0;
     /**
-     * <code>uint32 BLCPLGCJEBJ = 2;</code>
-     * @return The bLCPLGCJEBJ.
+     * <code>uint32 difficult = 2;</code>
+     * @return The difficult.
      */
     @java.lang.Override
-    public int getBLCPLGCJEBJ() {
-      return bLCPLGCJEBJ_;
+    public int getDifficult() {
+      return difficult_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (kHJHFLNMNPC_ != 0) {
-        output.writeUInt32(1, kHJHFLNMNPC_);
+      if (nFJOGBENLOH_ != 0) {
+        output.writeUInt32(1, nFJOGBENLOH_);
       }
-      if (bLCPLGCJEBJ_ != 0) {
-        output.writeUInt32(2, bLCPLGCJEBJ_);
+      if (difficult_ != 0) {
+        output.writeUInt32(2, difficult_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (kHJHFLNMNPC_ != 0) {
+      if (nFJOGBENLOH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, kHJHFLNMNPC_);
+          .computeUInt32Size(1, nFJOGBENLOH_);
       }
-      if (bLCPLGCJEBJ_ != 0) {
+      if (difficult_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, bLCPLGCJEBJ_);
+          .computeUInt32Size(2, difficult_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel other = (emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel) obj;
 
-      if (getKHJHFLNMNPC()
-          != other.getKHJHFLNMNPC()) return false;
-      if (getBLCPLGCJEBJ()
-          != other.getBLCPLGCJEBJ()) return false;
+      if (getNFJOGBENLOH()
+          != other.getNFJOGBENLOH()) return false;
+      if (getDifficult()
+          != other.getDifficult()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + KHJHFLNMNPC_FIELD_NUMBER;
-      hash = (53 * hash) + getKHJHFLNMNPC();
-      hash = (37 * hash) + BLCPLGCJEBJ_FIELD_NUMBER;
-      hash = (53 * hash) + getBLCPLGCJEBJ();
+      hash = (37 * hash) + NFJOGBENLOH_FIELD_NUMBER;
+      hash = (53 * hash) + getNFJOGBENLOH();
+      hash = (37 * hash) + DIFFICULT_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficult();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kHJHFLNMNPC_ = 0;
-        bLCPLGCJEBJ_ = 0;
+        nFJOGBENLOH_ = 0;
+        difficult_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.kHJHFLNMNPC_ = kHJHFLNMNPC_;
+          result.nFJOGBENLOH_ = nFJOGBENLOH_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.bLCPLGCJEBJ_ = bLCPLGCJEBJ_;
+          result.difficult_ = difficult_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel other) {
         if (other == emu.grasscutter.net.proto.ArenaChallengeMonsterLevelOuterClass.ArenaChallengeMonsterLevel.getDefaultInstance()) return this;
-        if (other.getKHJHFLNMNPC() != 0) {
-          setKHJHFLNMNPC(other.getKHJHFLNMNPC());
+        if (other.getNFJOGBENLOH() != 0) {
+          setNFJOGBENLOH(other.getNFJOGBENLOH());
         }
-        if (other.getBLCPLGCJEBJ() != 0) {
-          setBLCPLGCJEBJ(other.getBLCPLGCJEBJ());
+        if (other.getDifficult() != 0) {
+          setDifficult(other.getDifficult());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -398,12 +398,12 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
                 done = true;
                 break;
               case 8: {
-                kHJHFLNMNPC_ = input.readUInt32();
+                nFJOGBENLOH_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                bLCPLGCJEBJ_ = input.readUInt32();
+                difficult_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -424,66 +424,66 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private int kHJHFLNMNPC_ ;
+      private int nFJOGBENLOH_ ;
       /**
-       * <code>uint32 KHJHFLNMNPC = 1;</code>
-       * @return The kHJHFLNMNPC.
+       * <code>uint32 NFJOGBENLOH = 1;</code>
+       * @return The nFJOGBENLOH.
        */
       @java.lang.Override
-      public int getKHJHFLNMNPC() {
-        return kHJHFLNMNPC_;
+      public int getNFJOGBENLOH() {
+        return nFJOGBENLOH_;
       }
       /**
-       * <code>uint32 KHJHFLNMNPC = 1;</code>
-       * @param value The kHJHFLNMNPC to set.
+       * <code>uint32 NFJOGBENLOH = 1;</code>
+       * @param value The nFJOGBENLOH to set.
        * @return This builder for chaining.
        */
-      public Builder setKHJHFLNMNPC(int value) {
+      public Builder setNFJOGBENLOH(int value) {
 
-        kHJHFLNMNPC_ = value;
+        nFJOGBENLOH_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KHJHFLNMNPC = 1;</code>
+       * <code>uint32 NFJOGBENLOH = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKHJHFLNMNPC() {
+      public Builder clearNFJOGBENLOH() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        kHJHFLNMNPC_ = 0;
+        nFJOGBENLOH_ = 0;
         onChanged();
         return this;
       }
 
-      private int bLCPLGCJEBJ_ ;
+      private int difficult_ ;
       /**
-       * <code>uint32 BLCPLGCJEBJ = 2;</code>
-       * @return The bLCPLGCJEBJ.
+       * <code>uint32 difficult = 2;</code>
+       * @return The difficult.
        */
       @java.lang.Override
-      public int getBLCPLGCJEBJ() {
-        return bLCPLGCJEBJ_;
+      public int getDifficult() {
+        return difficult_;
       }
       /**
-       * <code>uint32 BLCPLGCJEBJ = 2;</code>
-       * @param value The bLCPLGCJEBJ to set.
+       * <code>uint32 difficult = 2;</code>
+       * @param value The difficult to set.
        * @return This builder for chaining.
        */
-      public Builder setBLCPLGCJEBJ(int value) {
+      public Builder setDifficult(int value) {
 
-        bLCPLGCJEBJ_ = value;
+        difficult_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 BLCPLGCJEBJ = 2;</code>
+       * <code>uint32 difficult = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBLCPLGCJEBJ() {
+      public Builder clearDifficult() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        bLCPLGCJEBJ_ = 0;
+        difficult_ = 0;
         onChanged();
         return this;
       }
@@ -553,10 +553,10 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n ArenaChallengeMonsterLevel.proto\"F\n\032Ar" +
-      "enaChallengeMonsterLevel\022\023\n\013KHJHFLNMNPC\030" +
-      "\001 \001(\r\022\023\n\013BLCPLGCJEBJ\030\002 \001(\rB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "\n ArenaChallengeMonsterLevel.proto\"D\n\032Ar" +
+      "enaChallengeMonsterLevel\022\023\n\013NFJOGBENLOH\030" +
+      "\001 \001(\r\022\021\n\tdifficult\030\002 \001(\rB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -567,7 +567,7 @@ public final class ArenaChallengeMonsterLevelOuterClass extends com.google.proto
     internal_static_ArenaChallengeMonsterLevel_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ArenaChallengeMonsterLevel_descriptor,
-        new java.lang.String[] { "KHJHFLNMNPC", "BLCPLGCJEBJ", });
+        new java.lang.String[] { "NFJOGBENLOH", "Difficult", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

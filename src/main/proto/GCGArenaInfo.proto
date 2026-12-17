@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LOCKJADGDED.proto";
+
+message GCGArenaInfo {
+  uint32 FDJNIJOEOHG = 1;
+  LOCKJADGDED LCEDOEAMEFM = 3;
+  uint32 GHEGMMBAANO = 4;
+  uint32 LNLEPLMAAOF = 7;
+  uint32 ALNONMNPMJE = 8;
+  uint32 GBEEIAALGGD = 9;
+  uint32 OMPOEOKIBKO = 12;
+  bool MMFBDHJGHIB = 13;
+  uint32 schedule_id = 14;
+  repeated uint32 character_card_list = 15;
+}

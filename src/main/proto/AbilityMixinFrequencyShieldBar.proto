@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinFrequencyShieldBar {
+  uint32 max_shield = 5;
+  uint32 shield = 13;
+  uint32 player_num = 14;
+}

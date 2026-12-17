@@ -31,40 +31,40 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 14;</code>
-     * @return The levelId.
+     * <code>uint32 GMOIGDPFGBE = 6;</code>
+     * @return The gMOIGDPFGBE.
      */
-    int getLevelId();
-
-    /**
-     * <code>uint32 NKMECOILMIO = 20000;</code>
-     * @return The nKMECOILMIO.
-     */
-    int getNKMECOILMIO();
-
-    /**
-     * <code>uint32 difficulty_id = 12;</code>
-     * @return The difficultyId.
-     */
-    int getDifficultyId();
-
-    /**
-     * <code>bool is_new_record = 13;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
-
-    /**
-     * <code>uint32 GBHMBBOAMLK = 20001;</code>
-     * @return The gBHMBBOAMLK.
-     */
-    int getGBHMBBOAMLK();
+    int getGMOIGDPFGBE();
 
     /**
      * <code>uint32 score = 8;</code>
      * @return The score.
      */
     int getScore();
+
+    /**
+     * <code>uint32 FJHKIBEMGLO = 9;</code>
+     * @return The fJHKIBEMGLO.
+     */
+    int getFJHKIBEMGLO();
+
+    /**
+     * <code>bool is_new_record = 10;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
+
+    /**
+     * <code>uint32 difficulty_id = 11;</code>
+     * @return The difficultyId.
+     */
+    int getDifficultyId();
+
+    /**
+     * <code>uint32 level_id = 12;</code>
+     * @return The levelId.
+     */
+    int getLevelId();
   }
   /**
    * Protobuf type {@code _TradeShowBattleSettleInfo}
@@ -108,59 +108,15 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.TradeShowBattleSettleInfo._TradeShowBattleSettleInfo.class, emu.grasscutter.net.proto.TradeShowBattleSettleInfo._TradeShowBattleSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 14;
-    private int levelId_ = 0;
+    public static final int GMOIGDPFGBE_FIELD_NUMBER = 6;
+    private int gMOIGDPFGBE_ = 0;
     /**
-     * <code>uint32 level_id = 14;</code>
-     * @return The levelId.
+     * <code>uint32 GMOIGDPFGBE = 6;</code>
+     * @return The gMOIGDPFGBE.
      */
     @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
-    }
-
-    public static final int NKMECOILMIO_FIELD_NUMBER = 20000;
-    private int nKMECOILMIO_ = 0;
-    /**
-     * <code>uint32 NKMECOILMIO = 20000;</code>
-     * @return The nKMECOILMIO.
-     */
-    @java.lang.Override
-    public int getNKMECOILMIO() {
-      return nKMECOILMIO_;
-    }
-
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 12;
-    private int difficultyId_ = 0;
-    /**
-     * <code>uint32 difficulty_id = 12;</code>
-     * @return The difficultyId.
-     */
-    @java.lang.Override
-    public int getDifficultyId() {
-      return difficultyId_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 13;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 13;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
-    }
-
-    public static final int GBHMBBOAMLK_FIELD_NUMBER = 20001;
-    private int gBHMBBOAMLK_ = 0;
-    /**
-     * <code>uint32 GBHMBBOAMLK = 20001;</code>
-     * @return The gBHMBBOAMLK.
-     */
-    @java.lang.Override
-    public int getGBHMBBOAMLK() {
-      return gBHMBBOAMLK_;
+    public int getGMOIGDPFGBE() {
+      return gMOIGDPFGBE_;
     }
 
     public static final int SCORE_FIELD_NUMBER = 8;
@@ -172,6 +128,50 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
     @java.lang.Override
     public int getScore() {
       return score_;
+    }
+
+    public static final int FJHKIBEMGLO_FIELD_NUMBER = 9;
+    private int fJHKIBEMGLO_ = 0;
+    /**
+     * <code>uint32 FJHKIBEMGLO = 9;</code>
+     * @return The fJHKIBEMGLO.
+     */
+    @java.lang.Override
+    public int getFJHKIBEMGLO() {
+      return fJHKIBEMGLO_;
+    }
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 10;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 10;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
+    }
+
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 11;
+    private int difficultyId_ = 0;
+    /**
+     * <code>uint32 difficulty_id = 11;</code>
+     * @return The difficultyId.
+     */
+    @java.lang.Override
+    public int getDifficultyId() {
+      return difficultyId_;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 12;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 12;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,51 +188,51 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (gMOIGDPFGBE_ != 0) {
+        output.writeUInt32(6, gMOIGDPFGBE_);
+      }
       if (score_ != 0) {
         output.writeUInt32(8, score_);
       }
-      if (difficultyId_ != 0) {
-        output.writeUInt32(12, difficultyId_);
+      if (fJHKIBEMGLO_ != 0) {
+        output.writeUInt32(9, fJHKIBEMGLO_);
       }
       if (isNewRecord_ != false) {
-        output.writeBool(13, isNewRecord_);
+        output.writeBool(10, isNewRecord_);
+      }
+      if (difficultyId_ != 0) {
+        output.writeUInt32(11, difficultyId_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(14, levelId_);
-      }
-      if (nKMECOILMIO_ != 0) {
-        output.writeUInt32(20000, nKMECOILMIO_);
-      }
-      if (gBHMBBOAMLK_ != 0) {
-        output.writeUInt32(20001, gBHMBBOAMLK_);
+        output.writeUInt32(12, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (gMOIGDPFGBE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, gMOIGDPFGBE_);
+      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, score_);
       }
-      if (difficultyId_ != 0) {
+      if (fJHKIBEMGLO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, difficultyId_);
+          .computeUInt32Size(9, fJHKIBEMGLO_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isNewRecord_);
+          .computeBoolSize(10, isNewRecord_);
+      }
+      if (difficultyId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, difficultyId_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, levelId_);
-      }
-      if (nKMECOILMIO_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, nKMECOILMIO_);
-      }
-      if (gBHMBBOAMLK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, gBHMBBOAMLK_);
+          .computeUInt32Size(12, levelId_);
       }
       return size;
     }
@@ -258,18 +258,18 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.TradeShowBattleSettleInfo._TradeShowBattleSettleInfo other = (emu.grasscutter.net.proto.TradeShowBattleSettleInfo._TradeShowBattleSettleInfo) obj;
 
-      if (getLevelId()
-          != other.getLevelId()) return false;
-      if (getNKMECOILMIO()
-          != other.getNKMECOILMIO()) return false;
-      if (getDifficultyId()
-          != other.getDifficultyId()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
-      if (getGBHMBBOAMLK()
-          != other.getGBHMBBOAMLK()) return false;
+      if (getGMOIGDPFGBE()
+          != other.getGMOIGDPFGBE()) return false;
       if (getScore()
           != other.getScore()) return false;
+      if (getFJHKIBEMGLO()
+          != other.getFJHKIBEMGLO()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (getDifficultyId()
+          != other.getDifficultyId()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,19 +281,19 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + NKMECOILMIO_FIELD_NUMBER;
-      hash = (53 * hash) + getNKMECOILMIO();
-      hash = (37 * hash) + DIFFICULTY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficultyId();
+      hash = (37 * hash) + GMOIGDPFGBE_FIELD_NUMBER;
+      hash = (53 * hash) + getGMOIGDPFGBE();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
+      hash = (37 * hash) + FJHKIBEMGLO_FIELD_NUMBER;
+      hash = (53 * hash) + getFJHKIBEMGLO();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + GBHMBBOAMLK_FIELD_NUMBER;
-      hash = (53 * hash) + getGBHMBBOAMLK();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
+      hash = (37 * hash) + DIFFICULTY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficultyId();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -425,12 +425,12 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        levelId_ = 0;
-        nKMECOILMIO_ = 0;
-        difficultyId_ = 0;
-        isNewRecord_ = false;
-        gBHMBBOAMLK_ = 0;
+        gMOIGDPFGBE_ = 0;
         score_ = 0;
+        fJHKIBEMGLO_ = 0;
+        isNewRecord_ = false;
+        difficultyId_ = 0;
+        levelId_ = 0;
         return this;
       }
 
@@ -465,22 +465,22 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.TradeShowBattleSettleInfo._TradeShowBattleSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.levelId_ = levelId_;
+          result.gMOIGDPFGBE_ = gMOIGDPFGBE_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.nKMECOILMIO_ = nKMECOILMIO_;
+          result.score_ = score_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.difficultyId_ = difficultyId_;
+          result.fJHKIBEMGLO_ = fJHKIBEMGLO_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.gBHMBBOAMLK_ = gBHMBBOAMLK_;
+          result.difficultyId_ = difficultyId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.score_ = score_;
+          result.levelId_ = levelId_;
         }
       }
 
@@ -496,23 +496,23 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TradeShowBattleSettleInfo._TradeShowBattleSettleInfo other) {
         if (other == emu.grasscutter.net.proto.TradeShowBattleSettleInfo._TradeShowBattleSettleInfo.getDefaultInstance()) return this;
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
+        if (other.getGMOIGDPFGBE() != 0) {
+          setGMOIGDPFGBE(other.getGMOIGDPFGBE());
         }
-        if (other.getNKMECOILMIO() != 0) {
-          setNKMECOILMIO(other.getNKMECOILMIO());
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
         }
-        if (other.getDifficultyId() != 0) {
-          setDifficultyId(other.getDifficultyId());
+        if (other.getFJHKIBEMGLO() != 0) {
+          setFJHKIBEMGLO(other.getFJHKIBEMGLO());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getGBHMBBOAMLK() != 0) {
-          setGBHMBBOAMLK(other.getGBHMBBOAMLK());
+        if (other.getDifficultyId() != 0) {
+          setDifficultyId(other.getDifficultyId());
         }
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -538,36 +538,36 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
+              case 48: {
+                gMOIGDPFGBE_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 48
               case 64: {
                 score_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 64
-              case 96: {
-                difficultyId_ = input.readUInt32();
+              case 72: {
+                fJHKIBEMGLO_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 96
-              case 104: {
+              } // case 72
+              case 80: {
                 isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 104
-              case 112: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 112
-              case 160000: {
-                nKMECOILMIO_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
-              case 160008: {
-                gBHMBBOAMLK_ = input.readUInt32();
+              } // case 80
+              case 88: {
+                difficultyId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160008
+              } // case 88
+              case 96: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -585,162 +585,34 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private int levelId_ ;
+      private int gMOIGDPFGBE_ ;
       /**
-       * <code>uint32 level_id = 14;</code>
-       * @return The levelId.
+       * <code>uint32 GMOIGDPFGBE = 6;</code>
+       * @return The gMOIGDPFGBE.
        */
       @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
+      public int getGMOIGDPFGBE() {
+        return gMOIGDPFGBE_;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
-       * @param value The levelId to set.
+       * <code>uint32 GMOIGDPFGBE = 6;</code>
+       * @param value The gMOIGDPFGBE to set.
        * @return This builder for chaining.
        */
-      public Builder setLevelId(int value) {
+      public Builder setGMOIGDPFGBE(int value) {
 
-        levelId_ = value;
+        gMOIGDPFGBE_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 14;</code>
+       * <code>uint32 GMOIGDPFGBE = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearGMOIGDPFGBE() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int nKMECOILMIO_ ;
-      /**
-       * <code>uint32 NKMECOILMIO = 20000;</code>
-       * @return The nKMECOILMIO.
-       */
-      @java.lang.Override
-      public int getNKMECOILMIO() {
-        return nKMECOILMIO_;
-      }
-      /**
-       * <code>uint32 NKMECOILMIO = 20000;</code>
-       * @param value The nKMECOILMIO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNKMECOILMIO(int value) {
-
-        nKMECOILMIO_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NKMECOILMIO = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNKMECOILMIO() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        nKMECOILMIO_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int difficultyId_ ;
-      /**
-       * <code>uint32 difficulty_id = 12;</code>
-       * @return The difficultyId.
-       */
-      @java.lang.Override
-      public int getDifficultyId() {
-        return difficultyId_;
-      }
-      /**
-       * <code>uint32 difficulty_id = 12;</code>
-       * @param value The difficultyId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDifficultyId(int value) {
-
-        difficultyId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 difficulty_id = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDifficultyId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        difficultyId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 13;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 13;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int gBHMBBOAMLK_ ;
-      /**
-       * <code>uint32 GBHMBBOAMLK = 20001;</code>
-       * @return The gBHMBBOAMLK.
-       */
-      @java.lang.Override
-      public int getGBHMBBOAMLK() {
-        return gBHMBBOAMLK_;
-      }
-      /**
-       * <code>uint32 GBHMBBOAMLK = 20001;</code>
-       * @param value The gBHMBBOAMLK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGBHMBBOAMLK(int value) {
-
-        gBHMBBOAMLK_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 GBHMBBOAMLK = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGBHMBBOAMLK() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        gBHMBBOAMLK_ = 0;
+        gMOIGDPFGBE_ = 0;
         onChanged();
         return this;
       }
@@ -762,7 +634,7 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
       public Builder setScore(int value) {
 
         score_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -771,8 +643,136 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000002);
         score_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int fJHKIBEMGLO_ ;
+      /**
+       * <code>uint32 FJHKIBEMGLO = 9;</code>
+       * @return The fJHKIBEMGLO.
+       */
+      @java.lang.Override
+      public int getFJHKIBEMGLO() {
+        return fJHKIBEMGLO_;
+      }
+      /**
+       * <code>uint32 FJHKIBEMGLO = 9;</code>
+       * @param value The fJHKIBEMGLO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFJHKIBEMGLO(int value) {
+
+        fJHKIBEMGLO_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 FJHKIBEMGLO = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFJHKIBEMGLO() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        fJHKIBEMGLO_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 10;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 10;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int difficultyId_ ;
+      /**
+       * <code>uint32 difficulty_id = 11;</code>
+       * @return The difficultyId.
+       */
+      @java.lang.Override
+      public int getDifficultyId() {
+        return difficultyId_;
+      }
+      /**
+       * <code>uint32 difficulty_id = 11;</code>
+       * @param value The difficultyId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDifficultyId(int value) {
+
+        difficultyId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 difficulty_id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDifficultyId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        difficultyId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 12;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 12;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -842,12 +842,12 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n _TradeShowBattleSettleInfo.proto\"\231\001\n\032_" +
-      "TradeShowBattleSettleInfo\022\020\n\010level_id\030\016 " +
-      "\001(\r\022\025\n\013NKMECOILMIO\030\240\234\001 \001(\r\022\025\n\rdifficulty" +
-      "_id\030\014 \001(\r\022\025\n\ris_new_record\030\r \001(\010\022\025\n\013GBHM" +
-      "BBOAMLK\030\241\234\001 \001(\r\022\r\n\005score\030\010 \001(\rB\033\n\031emu.gr" +
-      "asscutter.net.protob\006proto3"
+      "\n _TradeShowBattleSettleInfo.proto\"\225\001\n\032_" +
+      "TradeShowBattleSettleInfo\022\023\n\013GMOIGDPFGBE" +
+      "\030\006 \001(\r\022\r\n\005score\030\010 \001(\r\022\023\n\013FJHKIBEMGLO\030\t \001" +
+      "(\r\022\025\n\ris_new_record\030\n \001(\010\022\025\n\rdifficulty_" +
+      "id\030\013 \001(\r\022\020\n\010level_id\030\014 \001(\rB\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -858,7 +858,7 @@ public final class TradeShowBattleSettleInfo extends com.google.protobuf.Generat
     internal_static__TradeShowBattleSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TradeShowBattleSettleInfo_descriptor,
-        new java.lang.String[] { "LevelId", "NKMECOILMIO", "DifficultyId", "IsNewRecord", "GBHMBBOAMLK", "Score", });
+        new java.lang.String[] { "GMOIGDPFGBE", "Score", "FJHKIBEMGLO", "IsNewRecord", "DifficultyId", "LevelId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

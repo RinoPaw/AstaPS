@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondLocalBaseAttackShapeConfigData.proto";
+import "BeyondLocalConfigReferenceData.proto";
+import "BeyondLocalMpActionAttackParamConfigData.proto";
+import "BeyondLocalMpActionEnmityParamConfigData.proto";
+import "BeyondLocalMpActionHitEffectParamConfigData.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondLocalMPActionConfigDetailTriggerAttackEventData {
+  BeyondEnumType target_type = 1;
+  repeated BeyondEnumType FCFBEKKLJIL = 2;
+  BeyondEnumType trigger_type = 3;
+  BeyondLocalBaseAttackShapeConfigData attack_shape = 4;
+  BeyondEnumType check_hit_layer_type = 5;
+  string attach_point = 6;
+  BeyondVector3Config offset = 7;
+  BeyondVector3Config angle_offset = 8;
+  int32 hit_scene_effect = 9;
+  BeyondLocalMpActionAttackParamConfigData attack_param = 10;
+  BeyondLocalMpActionHitEffectParamConfigData hit_effect_param = 11;
+  BeyondEnumType config_born_type = 12;
+  float hit_scene_effect_scale = 13;
+  BeyondVector3Config hit_scene_effect_offset = 14;
+  BeyondVector3Config hit_scene_effect_rotate = 15;
+  bool MCGHENPBFEO = 20;
+  BeyondLocalMpActionEnmityParamConfigData enmity = 21;
+  BeyondLocalConfigReferenceData effect_ref = 22;
+  bool is_play_default_sound_effect = 23;
+}

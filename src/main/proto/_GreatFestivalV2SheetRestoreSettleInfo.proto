@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_GreatFestivalV2SheetRestoreSettleInfoOuterClass";
+
+import "KJKJKIOKJIB.proto";
+
+message _GreatFestivalV2SheetRestoreSettleInfo {
+  uint32 finish_time = 1;
+  repeated KJKJKIOKJIB GFNCACFEDLO = 2;
+  uint32 CPLPNEMOADK = 3;
+  bool PCFPPIFPLBO = 4;
+}

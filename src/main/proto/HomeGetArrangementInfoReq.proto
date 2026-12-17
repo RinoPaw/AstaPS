@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 8779
 message HomeGetArrangementInfoReq {
-  repeated uint32 scene_id_list = 3;
+  repeated uint32 scene_id_list = 11;
 }

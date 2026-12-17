@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message RoguelikeRuneRecord {
-  uint32 rune_id = 20000;
-  uint32 KPHKIPBJFMO = 3;
-  uint32 HAKBGHFECEJ = 20002;
+  uint32 JDNEACKABBN = 1;
+  uint32 GMDJIAHBBOP = 2;
+  uint32 MMEGKDLJDMP = 3;
 }

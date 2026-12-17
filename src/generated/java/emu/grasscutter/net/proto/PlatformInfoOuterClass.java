@@ -31,64 +31,28 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Route route = 15;</code>
-     * @return Whether the route field is set.
+     * <code>uint32 route_id = 1;</code>
+     * @return The routeId.
      */
-    boolean hasRoute();
-    /**
-     * <code>.Route route = 15;</code>
-     * @return The route.
-     */
-    emu.grasscutter.net.proto.RouteOuterClass.Route getRoute();
-    /**
-     * <code>.Route route = 15;</code>
-     */
-    emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder getRouteOrBuilder();
+    int getRouteId();
 
     /**
-     * <code>.Vector pos_offset = 11;</code>
-     * @return Whether the posOffset field is set.
+     * <code>int32 start_index = 2;</code>
+     * @return The startIndex.
      */
-    boolean hasPosOffset();
-    /**
-     * <code>.Vector pos_offset = 11;</code>
-     * @return The posOffset.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getPosOffset();
-    /**
-     * <code>.Vector pos_offset = 11;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOffsetOrBuilder();
+    int getStartIndex();
 
     /**
-     * <code>.MathQuaternion start_rot = 9;</code>
-     * @return Whether the startRot field is set.
+     * <code>uint32 start_route_time = 3;</code>
+     * @return The startRouteTime.
      */
-    boolean hasStartRot();
-    /**
-     * <code>.MathQuaternion start_rot = 9;</code>
-     * @return The startRot.
-     */
-    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getStartRot();
-    /**
-     * <code>.MathQuaternion start_rot = 9;</code>
-     */
-    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getStartRotOrBuilder();
+    int getStartRouteTime();
 
     /**
-     * <code>.MathQuaternion rot_offset = 12;</code>
-     * @return Whether the rotOffset field is set.
+     * <code>uint32 start_scene_time = 4;</code>
+     * @return The startSceneTime.
      */
-    boolean hasRotOffset();
-    /**
-     * <code>.MathQuaternion rot_offset = 12;</code>
-     * @return The rotOffset.
-     */
-    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getRotOffset();
-    /**
-     * <code>.MathQuaternion rot_offset = 12;</code>
-     */
-    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getRotOffsetOrBuilder();
+    int getStartSceneTime();
 
     /**
      * <code>.Vector start_pos = 7;</code>
@@ -106,43 +70,61 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getStartPosOrBuilder();
 
     /**
-     * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-     * @return Whether the oLLBAKGPGHF field is set.
+     * <code>bool is_started = 8;</code>
+     * @return The isStarted.
      */
-    boolean hasOLLBAKGPGHF();
-    /**
-     * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-     * @return The oLLBAKGPGHF.
-     */
-    emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL getOLLBAKGPGHF();
-    /**
-     * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-     */
-    emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLLOrBuilder getOLLBAKGPGHFOrBuilder();
+    boolean getIsStarted();
 
     /**
-     * <code>uint32 start_route_time = 3;</code>
-     * @return The startRouteTime.
+     * <code>.MathQuaternion start_rot = 9;</code>
+     * @return Whether the startRot field is set.
      */
-    int getStartRouteTime();
+    boolean hasStartRot();
+    /**
+     * <code>.MathQuaternion start_rot = 9;</code>
+     * @return The startRot.
+     */
+    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getStartRot();
+    /**
+     * <code>.MathQuaternion start_rot = 9;</code>
+     */
+    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getStartRotOrBuilder();
 
     /**
-     * <code>int32 start_index = 2;</code>
-     * @return The startIndex.
+     * <code>uint32 stop_scene_time = 10;</code>
+     * @return The stopSceneTime.
      */
-    int getStartIndex();
+    int getStopSceneTime();
 
     /**
-     * <code>uint32 start_scene_time = 4;</code>
-     * @return The startSceneTime.
+     * <code>.Vector pos_offset = 11;</code>
+     * @return Whether the posOffset field is set.
      */
-    int getStartSceneTime();
+    boolean hasPosOffset();
+    /**
+     * <code>.Vector pos_offset = 11;</code>
+     * @return The posOffset.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getPosOffset();
+    /**
+     * <code>.Vector pos_offset = 11;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOffsetOrBuilder();
 
     /**
-     * <code>uint32 point_id = 16;</code>
-     * @return The pointId.
+     * <code>.MathQuaternion rot_offset = 12;</code>
+     * @return Whether the rotOffset field is set.
      */
-    int getPointId();
+    boolean hasRotOffset();
+    /**
+     * <code>.MathQuaternion rot_offset = 12;</code>
+     * @return The rotOffset.
+     */
+    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getRotOffset();
+    /**
+     * <code>.MathQuaternion rot_offset = 12;</code>
+     */
+    emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getRotOffsetOrBuilder();
 
     /**
      * <code>.MovingPlatformType moving_platform_type = 13;</code>
@@ -156,28 +138,46 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
     emu.grasscutter.net.proto.MovingPlatformTypeOuterClass.MovingPlatformType getMovingPlatformType();
 
     /**
-     * <code>uint32 stop_scene_time = 10;</code>
-     * @return The stopSceneTime.
-     */
-    int getStopSceneTime();
-
-    /**
-     * <code>bool is_started = 8;</code>
-     * @return The isStarted.
-     */
-    boolean getIsStarted();
-
-    /**
      * <code>bool is_active = 14;</code>
      * @return The isActive.
      */
     boolean getIsActive();
 
     /**
-     * <code>uint32 route_id = 1;</code>
-     * @return The routeId.
+     * <code>.Route route = 15;</code>
+     * @return Whether the route field is set.
      */
-    int getRouteId();
+    boolean hasRoute();
+    /**
+     * <code>.Route route = 15;</code>
+     * @return The route.
+     */
+    emu.grasscutter.net.proto.RouteOuterClass.Route getRoute();
+    /**
+     * <code>.Route route = 15;</code>
+     */
+    emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder getRouteOrBuilder();
+
+    /**
+     * <code>uint32 point_id = 16;</code>
+     * @return The pointId.
+     */
+    int getPointId();
+
+    /**
+     * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+     * @return Whether the eHCINMKCJDM field is set.
+     */
+    boolean hasEHCINMKCJDM();
+    /**
+     * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+     * @return The eHCINMKCJDM.
+     */
+    emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ getEHCINMKCJDM();
+    /**
+     * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+     */
+    emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJOrBuilder getEHCINMKCJDMOrBuilder();
   }
   /**
    * Protobuf type {@code PlatformInfo}
@@ -223,56 +223,85 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
     }
 
     private int bitField0_;
-    public static final int ROUTE_FIELD_NUMBER = 15;
-    private emu.grasscutter.net.proto.RouteOuterClass.Route route_;
+    public static final int ROUTE_ID_FIELD_NUMBER = 1;
+    private int routeId_ = 0;
     /**
-     * <code>.Route route = 15;</code>
-     * @return Whether the route field is set.
+     * <code>uint32 route_id = 1;</code>
+     * @return The routeId.
      */
     @java.lang.Override
-    public boolean hasRoute() {
+    public int getRouteId() {
+      return routeId_;
+    }
+
+    public static final int START_INDEX_FIELD_NUMBER = 2;
+    private int startIndex_ = 0;
+    /**
+     * <code>int32 start_index = 2;</code>
+     * @return The startIndex.
+     */
+    @java.lang.Override
+    public int getStartIndex() {
+      return startIndex_;
+    }
+
+    public static final int START_ROUTE_TIME_FIELD_NUMBER = 3;
+    private int startRouteTime_ = 0;
+    /**
+     * <code>uint32 start_route_time = 3;</code>
+     * @return The startRouteTime.
+     */
+    @java.lang.Override
+    public int getStartRouteTime() {
+      return startRouteTime_;
+    }
+
+    public static final int START_SCENE_TIME_FIELD_NUMBER = 4;
+    private int startSceneTime_ = 0;
+    /**
+     * <code>uint32 start_scene_time = 4;</code>
+     * @return The startSceneTime.
+     */
+    @java.lang.Override
+    public int getStartSceneTime() {
+      return startSceneTime_;
+    }
+
+    public static final int START_POS_FIELD_NUMBER = 7;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector startPos_;
+    /**
+     * <code>.Vector start_pos = 7;</code>
+     * @return Whether the startPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasStartPos() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Route route = 15;</code>
-     * @return The route.
+     * <code>.Vector start_pos = 7;</code>
+     * @return The startPos.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.RouteOuterClass.Route getRoute() {
-      return route_ == null ? emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance() : route_;
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getStartPos() {
+      return startPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : startPos_;
     }
     /**
-     * <code>.Route route = 15;</code>
+     * <code>.Vector start_pos = 7;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder getRouteOrBuilder() {
-      return route_ == null ? emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance() : route_;
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getStartPosOrBuilder() {
+      return startPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : startPos_;
     }
 
-    public static final int POS_OFFSET_FIELD_NUMBER = 11;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector posOffset_;
+    public static final int IS_STARTED_FIELD_NUMBER = 8;
+    private boolean isStarted_ = false;
     /**
-     * <code>.Vector pos_offset = 11;</code>
-     * @return Whether the posOffset field is set.
+     * <code>bool is_started = 8;</code>
+     * @return The isStarted.
      */
     @java.lang.Override
-    public boolean hasPosOffset() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.Vector pos_offset = 11;</code>
-     * @return The posOffset.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosOffset() {
-      return posOffset_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : posOffset_;
-    }
-    /**
-     * <code>.Vector pos_offset = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOffsetOrBuilder() {
-      return posOffset_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : posOffset_;
+    public boolean getIsStarted() {
+      return isStarted_;
     }
 
     public static final int START_ROT_FIELD_NUMBER = 9;
@@ -283,7 +312,7 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
      */
     @java.lang.Override
     public boolean hasStartRot() {
-      return ((bitField0_ & 0x00000004) != 0);
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <code>.MathQuaternion start_rot = 9;</code>
@@ -299,6 +328,43 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getStartRotOrBuilder() {
       return startRot_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : startRot_;
+    }
+
+    public static final int STOP_SCENE_TIME_FIELD_NUMBER = 10;
+    private int stopSceneTime_ = 0;
+    /**
+     * <code>uint32 stop_scene_time = 10;</code>
+     * @return The stopSceneTime.
+     */
+    @java.lang.Override
+    public int getStopSceneTime() {
+      return stopSceneTime_;
+    }
+
+    public static final int POS_OFFSET_FIELD_NUMBER = 11;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector posOffset_;
+    /**
+     * <code>.Vector pos_offset = 11;</code>
+     * @return Whether the posOffset field is set.
+     */
+    @java.lang.Override
+    public boolean hasPosOffset() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>.Vector pos_offset = 11;</code>
+     * @return The posOffset.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosOffset() {
+      return posOffset_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : posOffset_;
+    }
+    /**
+     * <code>.Vector pos_offset = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOffsetOrBuilder() {
+      return posOffset_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : posOffset_;
     }
 
     public static final int ROT_OFFSET_FIELD_NUMBER = 12;
@@ -327,102 +393,6 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       return rotOffset_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : rotOffset_;
     }
 
-    public static final int START_POS_FIELD_NUMBER = 7;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector startPos_;
-    /**
-     * <code>.Vector start_pos = 7;</code>
-     * @return Whether the startPos field is set.
-     */
-    @java.lang.Override
-    public boolean hasStartPos() {
-      return ((bitField0_ & 0x00000010) != 0);
-    }
-    /**
-     * <code>.Vector start_pos = 7;</code>
-     * @return The startPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getStartPos() {
-      return startPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : startPos_;
-    }
-    /**
-     * <code>.Vector start_pos = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getStartPosOrBuilder() {
-      return startPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : startPos_;
-    }
-
-    public static final int OLLBAKGPGHF_FIELD_NUMBER = 17;
-    private emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL oLLBAKGPGHF_;
-    /**
-     * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-     * @return Whether the oLLBAKGPGHF field is set.
-     */
-    @java.lang.Override
-    public boolean hasOLLBAKGPGHF() {
-      return ((bitField0_ & 0x00000020) != 0);
-    }
-    /**
-     * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-     * @return The oLLBAKGPGHF.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL getOLLBAKGPGHF() {
-      return oLLBAKGPGHF_ == null ? emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.getDefaultInstance() : oLLBAKGPGHF_;
-    }
-    /**
-     * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLLOrBuilder getOLLBAKGPGHFOrBuilder() {
-      return oLLBAKGPGHF_ == null ? emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.getDefaultInstance() : oLLBAKGPGHF_;
-    }
-
-    public static final int START_ROUTE_TIME_FIELD_NUMBER = 3;
-    private int startRouteTime_ = 0;
-    /**
-     * <code>uint32 start_route_time = 3;</code>
-     * @return The startRouteTime.
-     */
-    @java.lang.Override
-    public int getStartRouteTime() {
-      return startRouteTime_;
-    }
-
-    public static final int START_INDEX_FIELD_NUMBER = 2;
-    private int startIndex_ = 0;
-    /**
-     * <code>int32 start_index = 2;</code>
-     * @return The startIndex.
-     */
-    @java.lang.Override
-    public int getStartIndex() {
-      return startIndex_;
-    }
-
-    public static final int START_SCENE_TIME_FIELD_NUMBER = 4;
-    private int startSceneTime_ = 0;
-    /**
-     * <code>uint32 start_scene_time = 4;</code>
-     * @return The startSceneTime.
-     */
-    @java.lang.Override
-    public int getStartSceneTime() {
-      return startSceneTime_;
-    }
-
-    public static final int POINT_ID_FIELD_NUMBER = 16;
-    private int pointId_ = 0;
-    /**
-     * <code>uint32 point_id = 16;</code>
-     * @return The pointId.
-     */
-    @java.lang.Override
-    public int getPointId() {
-      return pointId_;
-    }
-
     public static final int MOVING_PLATFORM_TYPE_FIELD_NUMBER = 13;
     private int movingPlatformType_ = 0;
     /**
@@ -441,28 +411,6 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       return result == null ? emu.grasscutter.net.proto.MovingPlatformTypeOuterClass.MovingPlatformType.UNRECOGNIZED : result;
     }
 
-    public static final int STOP_SCENE_TIME_FIELD_NUMBER = 10;
-    private int stopSceneTime_ = 0;
-    /**
-     * <code>uint32 stop_scene_time = 10;</code>
-     * @return The stopSceneTime.
-     */
-    @java.lang.Override
-    public int getStopSceneTime() {
-      return stopSceneTime_;
-    }
-
-    public static final int IS_STARTED_FIELD_NUMBER = 8;
-    private boolean isStarted_ = false;
-    /**
-     * <code>bool is_started = 8;</code>
-     * @return The isStarted.
-     */
-    @java.lang.Override
-    public boolean getIsStarted() {
-      return isStarted_;
-    }
-
     public static final int IS_ACTIVE_FIELD_NUMBER = 14;
     private boolean isActive_ = false;
     /**
@@ -474,15 +422,67 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       return isActive_;
     }
 
-    public static final int ROUTE_ID_FIELD_NUMBER = 1;
-    private int routeId_ = 0;
+    public static final int ROUTE_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.RouteOuterClass.Route route_;
     /**
-     * <code>uint32 route_id = 1;</code>
-     * @return The routeId.
+     * <code>.Route route = 15;</code>
+     * @return Whether the route field is set.
      */
     @java.lang.Override
-    public int getRouteId() {
-      return routeId_;
+    public boolean hasRoute() {
+      return ((bitField0_ & 0x00000010) != 0);
+    }
+    /**
+     * <code>.Route route = 15;</code>
+     * @return The route.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.RouteOuterClass.Route getRoute() {
+      return route_ == null ? emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance() : route_;
+    }
+    /**
+     * <code>.Route route = 15;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder getRouteOrBuilder() {
+      return route_ == null ? emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance() : route_;
+    }
+
+    public static final int POINT_ID_FIELD_NUMBER = 16;
+    private int pointId_ = 0;
+    /**
+     * <code>uint32 point_id = 16;</code>
+     * @return The pointId.
+     */
+    @java.lang.Override
+    public int getPointId() {
+      return pointId_;
+    }
+
+    public static final int EHCINMKCJDM_FIELD_NUMBER = 17;
+    private emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ eHCINMKCJDM_;
+    /**
+     * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+     * @return Whether the eHCINMKCJDM field is set.
+     */
+    @java.lang.Override
+    public boolean hasEHCINMKCJDM() {
+      return ((bitField0_ & 0x00000020) != 0);
+    }
+    /**
+     * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+     * @return The eHCINMKCJDM.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ getEHCINMKCJDM() {
+      return eHCINMKCJDM_ == null ? emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.getDefaultInstance() : eHCINMKCJDM_;
+    }
+    /**
+     * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJOrBuilder getEHCINMKCJDMOrBuilder() {
+      return eHCINMKCJDM_ == null ? emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.getDefaultInstance() : eHCINMKCJDM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -511,19 +511,19 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       if (startSceneTime_ != 0) {
         output.writeUInt32(4, startSceneTime_);
       }
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(7, getStartPos());
       }
       if (isStarted_ != false) {
         output.writeBool(8, isStarted_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(9, getStartRot());
       }
       if (stopSceneTime_ != 0) {
         output.writeUInt32(10, stopSceneTime_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(11, getPosOffset());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
@@ -535,14 +535,14 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       if (isActive_ != false) {
         output.writeBool(14, isActive_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         output.writeMessage(15, getRoute());
       }
       if (pointId_ != 0) {
         output.writeUInt32(16, pointId_);
       }
       if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(17, getOLLBAKGPGHF());
+        output.writeMessage(17, getEHCINMKCJDM());
       }
       getUnknownFields().writeTo(output);
     }
@@ -564,7 +564,7 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(4, startSceneTime_);
       }
-      if (((bitField0_ & 0x00000010) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, getStartPos());
       }
@@ -572,7 +572,7 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(8, isStarted_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(9, getStartRot());
       }
@@ -580,7 +580,7 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, stopSceneTime_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(11, getPosOffset());
       }
@@ -596,7 +596,7 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(14, isActive_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(15, getRoute());
       }
@@ -606,7 +606,7 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       }
       if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(17, getOLLBAKGPGHF());
+          .computeMessageSize(17, getEHCINMKCJDM());
       }
       return size;
     }
@@ -632,53 +632,53 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.PlatformInfoOuterClass.PlatformInfo other = (emu.grasscutter.net.proto.PlatformInfoOuterClass.PlatformInfo) obj;
 
-      if (hasRoute() != other.hasRoute()) return false;
-      if (hasRoute()) {
-        if (!getRoute()
-            .equals(other.getRoute())) return false;
+      if (getRouteId()
+          != other.getRouteId()) return false;
+      if (getStartIndex()
+          != other.getStartIndex()) return false;
+      if (getStartRouteTime()
+          != other.getStartRouteTime()) return false;
+      if (getStartSceneTime()
+          != other.getStartSceneTime()) return false;
+      if (hasStartPos() != other.hasStartPos()) return false;
+      if (hasStartPos()) {
+        if (!getStartPos()
+            .equals(other.getStartPos())) return false;
       }
-      if (hasPosOffset() != other.hasPosOffset()) return false;
-      if (hasPosOffset()) {
-        if (!getPosOffset()
-            .equals(other.getPosOffset())) return false;
-      }
+      if (getIsStarted()
+          != other.getIsStarted()) return false;
       if (hasStartRot() != other.hasStartRot()) return false;
       if (hasStartRot()) {
         if (!getStartRot()
             .equals(other.getStartRot())) return false;
+      }
+      if (getStopSceneTime()
+          != other.getStopSceneTime()) return false;
+      if (hasPosOffset() != other.hasPosOffset()) return false;
+      if (hasPosOffset()) {
+        if (!getPosOffset()
+            .equals(other.getPosOffset())) return false;
       }
       if (hasRotOffset() != other.hasRotOffset()) return false;
       if (hasRotOffset()) {
         if (!getRotOffset()
             .equals(other.getRotOffset())) return false;
       }
-      if (hasStartPos() != other.hasStartPos()) return false;
-      if (hasStartPos()) {
-        if (!getStartPos()
-            .equals(other.getStartPos())) return false;
-      }
-      if (hasOLLBAKGPGHF() != other.hasOLLBAKGPGHF()) return false;
-      if (hasOLLBAKGPGHF()) {
-        if (!getOLLBAKGPGHF()
-            .equals(other.getOLLBAKGPGHF())) return false;
-      }
-      if (getStartRouteTime()
-          != other.getStartRouteTime()) return false;
-      if (getStartIndex()
-          != other.getStartIndex()) return false;
-      if (getStartSceneTime()
-          != other.getStartSceneTime()) return false;
-      if (getPointId()
-          != other.getPointId()) return false;
       if (movingPlatformType_ != other.movingPlatformType_) return false;
-      if (getStopSceneTime()
-          != other.getStopSceneTime()) return false;
-      if (getIsStarted()
-          != other.getIsStarted()) return false;
       if (getIsActive()
           != other.getIsActive()) return false;
-      if (getRouteId()
-          != other.getRouteId()) return false;
+      if (hasRoute() != other.hasRoute()) return false;
+      if (hasRoute()) {
+        if (!getRoute()
+            .equals(other.getRoute())) return false;
+      }
+      if (getPointId()
+          != other.getPointId()) return false;
+      if (hasEHCINMKCJDM() != other.hasEHCINMKCJDM()) return false;
+      if (hasEHCINMKCJDM()) {
+        if (!getEHCINMKCJDM()
+            .equals(other.getEHCINMKCJDM())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -690,50 +690,50 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasRoute()) {
-        hash = (37 * hash) + ROUTE_FIELD_NUMBER;
-        hash = (53 * hash) + getRoute().hashCode();
+      hash = (37 * hash) + ROUTE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRouteId();
+      hash = (37 * hash) + START_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getStartIndex();
+      hash = (37 * hash) + START_ROUTE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartRouteTime();
+      hash = (37 * hash) + START_SCENE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStartSceneTime();
+      if (hasStartPos()) {
+        hash = (37 * hash) + START_POS_FIELD_NUMBER;
+        hash = (53 * hash) + getStartPos().hashCode();
       }
-      if (hasPosOffset()) {
-        hash = (37 * hash) + POS_OFFSET_FIELD_NUMBER;
-        hash = (53 * hash) + getPosOffset().hashCode();
-      }
+      hash = (37 * hash) + IS_STARTED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsStarted());
       if (hasStartRot()) {
         hash = (37 * hash) + START_ROT_FIELD_NUMBER;
         hash = (53 * hash) + getStartRot().hashCode();
+      }
+      hash = (37 * hash) + STOP_SCENE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getStopSceneTime();
+      if (hasPosOffset()) {
+        hash = (37 * hash) + POS_OFFSET_FIELD_NUMBER;
+        hash = (53 * hash) + getPosOffset().hashCode();
       }
       if (hasRotOffset()) {
         hash = (37 * hash) + ROT_OFFSET_FIELD_NUMBER;
         hash = (53 * hash) + getRotOffset().hashCode();
       }
-      if (hasStartPos()) {
-        hash = (37 * hash) + START_POS_FIELD_NUMBER;
-        hash = (53 * hash) + getStartPos().hashCode();
-      }
-      if (hasOLLBAKGPGHF()) {
-        hash = (37 * hash) + OLLBAKGPGHF_FIELD_NUMBER;
-        hash = (53 * hash) + getOLLBAKGPGHF().hashCode();
-      }
-      hash = (37 * hash) + START_ROUTE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStartRouteTime();
-      hash = (37 * hash) + START_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getStartIndex();
-      hash = (37 * hash) + START_SCENE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStartSceneTime();
-      hash = (37 * hash) + POINT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPointId();
       hash = (37 * hash) + MOVING_PLATFORM_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + movingPlatformType_;
-      hash = (37 * hash) + STOP_SCENE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getStopSceneTime();
-      hash = (37 * hash) + IS_STARTED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsStarted());
       hash = (37 * hash) + IS_ACTIVE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsActive());
-      hash = (37 * hash) + ROUTE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRouteId();
+      if (hasRoute()) {
+        hash = (37 * hash) + ROUTE_FIELD_NUMBER;
+        hash = (53 * hash) + getRoute().hashCode();
+      }
+      hash = (37 * hash) + POINT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPointId();
+      if (hasEHCINMKCJDM()) {
+        hash = (37 * hash) + EHCINMKCJDM_FIELD_NUMBER;
+        hash = (53 * hash) + getEHCINMKCJDM().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -864,57 +864,57 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetRouteFieldBuilder();
-          internalGetPosOffsetFieldBuilder();
-          internalGetStartRotFieldBuilder();
-          internalGetRotOffsetFieldBuilder();
           internalGetStartPosFieldBuilder();
-          internalGetOLLBAKGPGHFFieldBuilder();
+          internalGetStartRotFieldBuilder();
+          internalGetPosOffsetFieldBuilder();
+          internalGetRotOffsetFieldBuilder();
+          internalGetRouteFieldBuilder();
+          internalGetEHCINMKCJDMFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        route_ = null;
-        if (routeBuilder_ != null) {
-          routeBuilder_.dispose();
-          routeBuilder_ = null;
+        routeId_ = 0;
+        startIndex_ = 0;
+        startRouteTime_ = 0;
+        startSceneTime_ = 0;
+        startPos_ = null;
+        if (startPosBuilder_ != null) {
+          startPosBuilder_.dispose();
+          startPosBuilder_ = null;
         }
-        posOffset_ = null;
-        if (posOffsetBuilder_ != null) {
-          posOffsetBuilder_.dispose();
-          posOffsetBuilder_ = null;
-        }
+        isStarted_ = false;
         startRot_ = null;
         if (startRotBuilder_ != null) {
           startRotBuilder_.dispose();
           startRotBuilder_ = null;
+        }
+        stopSceneTime_ = 0;
+        posOffset_ = null;
+        if (posOffsetBuilder_ != null) {
+          posOffsetBuilder_.dispose();
+          posOffsetBuilder_ = null;
         }
         rotOffset_ = null;
         if (rotOffsetBuilder_ != null) {
           rotOffsetBuilder_.dispose();
           rotOffsetBuilder_ = null;
         }
-        startPos_ = null;
-        if (startPosBuilder_ != null) {
-          startPosBuilder_.dispose();
-          startPosBuilder_ = null;
-        }
-        oLLBAKGPGHF_ = null;
-        if (oLLBAKGPGHFBuilder_ != null) {
-          oLLBAKGPGHFBuilder_.dispose();
-          oLLBAKGPGHFBuilder_ = null;
-        }
-        startRouteTime_ = 0;
-        startIndex_ = 0;
-        startSceneTime_ = 0;
-        pointId_ = 0;
         movingPlatformType_ = 0;
-        stopSceneTime_ = 0;
-        isStarted_ = false;
         isActive_ = false;
-        routeId_ = 0;
+        route_ = null;
+        if (routeBuilder_ != null) {
+          routeBuilder_.dispose();
+          routeBuilder_ = null;
+        }
+        pointId_ = 0;
+        eHCINMKCJDM_ = null;
+        if (eHCINMKCJDMBuilder_ != null) {
+          eHCINMKCJDMBuilder_.dispose();
+          eHCINMKCJDMBuilder_ = null;
+        }
         return this;
       }
 
@@ -948,69 +948,69 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
 
       private void buildPartial0(emu.grasscutter.net.proto.PlatformInfoOuterClass.PlatformInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.route_ = routeBuilder_ == null
-              ? route_
-              : routeBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.routeId_ = routeId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.posOffset_ = posOffsetBuilder_ == null
-              ? posOffset_
-              : posOffsetBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          result.startIndex_ = startIndex_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.startRouteTime_ = startRouteTime_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.startSceneTime_ = startSceneTime_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.startPos_ = startPosBuilder_ == null
+              ? startPos_
+              : startPosBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.isStarted_ = isStarted_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.startRot_ = startRotBuilder_ == null
               ? startRot_
               : startRotBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.stopSceneTime_ = stopSceneTime_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.posOffset_ = posOffsetBuilder_ == null
+              ? posOffset_
+              : posOffsetBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.rotOffset_ = rotOffsetBuilder_ == null
               ? rotOffset_
               : rotOffsetBuilder_.build();
           to_bitField0_ |= 0x00000008;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.startPos_ = startPosBuilder_ == null
-              ? startPos_
-              : startPosBuilder_.build();
-          to_bitField0_ |= 0x00000010;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.oLLBAKGPGHF_ = oLLBAKGPGHFBuilder_ == null
-              ? oLLBAKGPGHF_
-              : oLLBAKGPGHFBuilder_.build();
-          to_bitField0_ |= 0x00000020;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.startRouteTime_ = startRouteTime_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.startIndex_ = startIndex_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.startSceneTime_ = startSceneTime_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.pointId_ = pointId_;
-        }
         if (((from_bitField0_ & 0x00000400) != 0)) {
           result.movingPlatformType_ = movingPlatformType_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.stopSceneTime_ = stopSceneTime_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.isStarted_ = isStarted_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.isActive_ = isActive_;
         }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.route_ = routeBuilder_ == null
+              ? route_
+              : routeBuilder_.build();
+          to_bitField0_ |= 0x00000010;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.pointId_ = pointId_;
+        }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.routeId_ = routeId_;
+          result.eHCINMKCJDM_ = eHCINMKCJDMBuilder_ == null
+              ? eHCINMKCJDM_
+              : eHCINMKCJDMBuilder_.build();
+          to_bitField0_ |= 0x00000020;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1027,50 +1027,50 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlatformInfoOuterClass.PlatformInfo other) {
         if (other == emu.grasscutter.net.proto.PlatformInfoOuterClass.PlatformInfo.getDefaultInstance()) return this;
-        if (other.hasRoute()) {
-          mergeRoute(other.getRoute());
-        }
-        if (other.hasPosOffset()) {
-          mergePosOffset(other.getPosOffset());
-        }
-        if (other.hasStartRot()) {
-          mergeStartRot(other.getStartRot());
-        }
-        if (other.hasRotOffset()) {
-          mergeRotOffset(other.getRotOffset());
-        }
-        if (other.hasStartPos()) {
-          mergeStartPos(other.getStartPos());
-        }
-        if (other.hasOLLBAKGPGHF()) {
-          mergeOLLBAKGPGHF(other.getOLLBAKGPGHF());
-        }
-        if (other.getStartRouteTime() != 0) {
-          setStartRouteTime(other.getStartRouteTime());
+        if (other.getRouteId() != 0) {
+          setRouteId(other.getRouteId());
         }
         if (other.getStartIndex() != 0) {
           setStartIndex(other.getStartIndex());
         }
+        if (other.getStartRouteTime() != 0) {
+          setStartRouteTime(other.getStartRouteTime());
+        }
         if (other.getStartSceneTime() != 0) {
           setStartSceneTime(other.getStartSceneTime());
         }
-        if (other.getPointId() != 0) {
-          setPointId(other.getPointId());
-        }
-        if (other.movingPlatformType_ != 0) {
-          setMovingPlatformTypeValue(other.getMovingPlatformTypeValue());
-        }
-        if (other.getStopSceneTime() != 0) {
-          setStopSceneTime(other.getStopSceneTime());
+        if (other.hasStartPos()) {
+          mergeStartPos(other.getStartPos());
         }
         if (other.getIsStarted() != false) {
           setIsStarted(other.getIsStarted());
         }
+        if (other.hasStartRot()) {
+          mergeStartRot(other.getStartRot());
+        }
+        if (other.getStopSceneTime() != 0) {
+          setStopSceneTime(other.getStopSceneTime());
+        }
+        if (other.hasPosOffset()) {
+          mergePosOffset(other.getPosOffset());
+        }
+        if (other.hasRotOffset()) {
+          mergeRotOffset(other.getRotOffset());
+        }
+        if (other.movingPlatformType_ != 0) {
+          setMovingPlatformTypeValue(other.getMovingPlatformTypeValue());
+        }
         if (other.getIsActive() != false) {
           setIsActive(other.getIsActive());
         }
-        if (other.getRouteId() != 0) {
-          setRouteId(other.getRouteId());
+        if (other.hasRoute()) {
+          mergeRoute(other.getRoute());
+        }
+        if (other.getPointId() != 0) {
+          setPointId(other.getPointId());
+        }
+        if (other.hasEHCINMKCJDM()) {
+          mergeEHCINMKCJDM(other.getEHCINMKCJDM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1098,22 +1098,22 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 routeId_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 startIndex_ = input.readInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 startRouteTime_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 startSceneTime_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 58: {
@@ -1125,33 +1125,33 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
               } // case 58
               case 64: {
                 isStarted_ = input.readBool();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 64
               case 74: {
                 input.readMessage(
                     internalGetStartRotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 74
               case 80: {
                 stopSceneTime_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 80
               case 90: {
                 input.readMessage(
                     internalGetPosOffsetFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 90
               case 98: {
                 input.readMessage(
                     internalGetRotOffsetFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 98
               case 104: {
@@ -1161,26 +1161,26 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
               } // case 104
               case 112: {
                 isActive_ = input.readBool();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 112
               case 122: {
                 input.readMessage(
                     internalGetRouteFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 122
               case 128: {
                 pointId_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 128
               case 138: {
                 input.readMessage(
-                    internalGetOLLBAKGPGHFFieldBuilder().getBuilder(),
+                    internalGetEHCINMKCJDMFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 138
               default: {
@@ -1200,480 +1200,132 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.RouteOuterClass.Route route_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.RouteOuterClass.Route, emu.grasscutter.net.proto.RouteOuterClass.Route.Builder, emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder> routeBuilder_;
+      private int routeId_ ;
       /**
-       * <code>.Route route = 15;</code>
-       * @return Whether the route field is set.
+       * <code>uint32 route_id = 1;</code>
+       * @return The routeId.
        */
-      public boolean hasRoute() {
-        return ((bitField0_ & 0x00000001) != 0);
+      @java.lang.Override
+      public int getRouteId() {
+        return routeId_;
       }
       /**
-       * <code>.Route route = 15;</code>
-       * @return The route.
+       * <code>uint32 route_id = 1;</code>
+       * @param value The routeId to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.RouteOuterClass.Route getRoute() {
-        if (routeBuilder_ == null) {
-          return route_ == null ? emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance() : route_;
-        } else {
-          return routeBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Route route = 15;</code>
-       */
-      public Builder setRoute(emu.grasscutter.net.proto.RouteOuterClass.Route value) {
-        if (routeBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          route_ = value;
-        } else {
-          routeBuilder_.setMessage(value);
-        }
+      public Builder setRouteId(int value) {
+
+        routeId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Route route = 15;</code>
+       * <code>uint32 route_id = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setRoute(
-          emu.grasscutter.net.proto.RouteOuterClass.Route.Builder builderForValue) {
-        if (routeBuilder_ == null) {
-          route_ = builderForValue.build();
-        } else {
-          routeBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Route route = 15;</code>
-       */
-      public Builder mergeRoute(emu.grasscutter.net.proto.RouteOuterClass.Route value) {
-        if (routeBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            route_ != null &&
-            route_ != emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance()) {
-            getRouteBuilder().mergeFrom(value);
-          } else {
-            route_ = value;
-          }
-        } else {
-          routeBuilder_.mergeFrom(value);
-        }
-        if (route_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Route route = 15;</code>
-       */
-      public Builder clearRoute() {
+      public Builder clearRouteId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        route_ = null;
-        if (routeBuilder_ != null) {
-          routeBuilder_.dispose();
-          routeBuilder_ = null;
-        }
+        routeId_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.Route route = 15;</code>
-       */
-      public emu.grasscutter.net.proto.RouteOuterClass.Route.Builder getRouteBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetRouteFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Route route = 15;</code>
-       */
-      public emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder getRouteOrBuilder() {
-        if (routeBuilder_ != null) {
-          return routeBuilder_.getMessageOrBuilder();
-        } else {
-          return route_ == null ?
-              emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance() : route_;
-        }
-      }
-      /**
-       * <code>.Route route = 15;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.RouteOuterClass.Route, emu.grasscutter.net.proto.RouteOuterClass.Route.Builder, emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder> 
-          internalGetRouteFieldBuilder() {
-        if (routeBuilder_ == null) {
-          routeBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.RouteOuterClass.Route, emu.grasscutter.net.proto.RouteOuterClass.Route.Builder, emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder>(
-                  getRoute(),
-                  getParentForChildren(),
-                  isClean());
-          route_ = null;
-        }
-        return routeBuilder_;
       }
 
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector posOffset_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posOffsetBuilder_;
+      private int startIndex_ ;
       /**
-       * <code>.Vector pos_offset = 11;</code>
-       * @return Whether the posOffset field is set.
+       * <code>int32 start_index = 2;</code>
+       * @return The startIndex.
        */
-      public boolean hasPosOffset() {
-        return ((bitField0_ & 0x00000002) != 0);
+      @java.lang.Override
+      public int getStartIndex() {
+        return startIndex_;
       }
       /**
-       * <code>.Vector pos_offset = 11;</code>
-       * @return The posOffset.
+       * <code>int32 start_index = 2;</code>
+       * @param value The startIndex to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosOffset() {
-        if (posOffsetBuilder_ == null) {
-          return posOffset_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : posOffset_;
-        } else {
-          return posOffsetBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector pos_offset = 11;</code>
-       */
-      public Builder setPosOffset(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (posOffsetBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          posOffset_ = value;
-        } else {
-          posOffsetBuilder_.setMessage(value);
-        }
+      public Builder setStartIndex(int value) {
+
+        startIndex_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector pos_offset = 11;</code>
+       * <code>int32 start_index = 2;</code>
+       * @return This builder for chaining.
        */
-      public Builder setPosOffset(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (posOffsetBuilder_ == null) {
-          posOffset_ = builderForValue.build();
-        } else {
-          posOffsetBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector pos_offset = 11;</code>
-       */
-      public Builder mergePosOffset(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (posOffsetBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            posOffset_ != null &&
-            posOffset_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getPosOffsetBuilder().mergeFrom(value);
-          } else {
-            posOffset_ = value;
-          }
-        } else {
-          posOffsetBuilder_.mergeFrom(value);
-        }
-        if (posOffset_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector pos_offset = 11;</code>
-       */
-      public Builder clearPosOffset() {
+      public Builder clearStartIndex() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        posOffset_ = null;
-        if (posOffsetBuilder_ != null) {
-          posOffsetBuilder_.dispose();
-          posOffsetBuilder_ = null;
-        }
+        startIndex_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.Vector pos_offset = 11;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosOffsetBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetPosOffsetFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector pos_offset = 11;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOffsetOrBuilder() {
-        if (posOffsetBuilder_ != null) {
-          return posOffsetBuilder_.getMessageOrBuilder();
-        } else {
-          return posOffset_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : posOffset_;
-        }
-      }
-      /**
-       * <code>.Vector pos_offset = 11;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetPosOffsetFieldBuilder() {
-        if (posOffsetBuilder_ == null) {
-          posOffsetBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getPosOffset(),
-                  getParentForChildren(),
-                  isClean());
-          posOffset_ = null;
-        }
-        return posOffsetBuilder_;
       }
 
-      private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion startRot_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> startRotBuilder_;
+      private int startRouteTime_ ;
       /**
-       * <code>.MathQuaternion start_rot = 9;</code>
-       * @return Whether the startRot field is set.
+       * <code>uint32 start_route_time = 3;</code>
+       * @return The startRouteTime.
        */
-      public boolean hasStartRot() {
-        return ((bitField0_ & 0x00000004) != 0);
+      @java.lang.Override
+      public int getStartRouteTime() {
+        return startRouteTime_;
       }
       /**
-       * <code>.MathQuaternion start_rot = 9;</code>
-       * @return The startRot.
+       * <code>uint32 start_route_time = 3;</code>
+       * @param value The startRouteTime to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getStartRot() {
-        if (startRotBuilder_ == null) {
-          return startRot_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : startRot_;
-        } else {
-          return startRotBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.MathQuaternion start_rot = 9;</code>
-       */
-      public Builder setStartRot(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
-        if (startRotBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          startRot_ = value;
-        } else {
-          startRotBuilder_.setMessage(value);
-        }
+      public Builder setStartRouteTime(int value) {
+
+        startRouteTime_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.MathQuaternion start_rot = 9;</code>
+       * <code>uint32 start_route_time = 3;</code>
+       * @return This builder for chaining.
        */
-      public Builder setStartRot(
-          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder builderForValue) {
-        if (startRotBuilder_ == null) {
-          startRot_ = builderForValue.build();
-        } else {
-          startRotBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MathQuaternion start_rot = 9;</code>
-       */
-      public Builder mergeStartRot(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
-        if (startRotBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            startRot_ != null &&
-            startRot_ != emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance()) {
-            getStartRotBuilder().mergeFrom(value);
-          } else {
-            startRot_ = value;
-          }
-        } else {
-          startRotBuilder_.mergeFrom(value);
-        }
-        if (startRot_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.MathQuaternion start_rot = 9;</code>
-       */
-      public Builder clearStartRot() {
+      public Builder clearStartRouteTime() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        startRot_ = null;
-        if (startRotBuilder_ != null) {
-          startRotBuilder_.dispose();
-          startRotBuilder_ = null;
-        }
+        startRouteTime_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.MathQuaternion start_rot = 9;</code>
-       */
-      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder getStartRotBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetStartRotFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.MathQuaternion start_rot = 9;</code>
-       */
-      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getStartRotOrBuilder() {
-        if (startRotBuilder_ != null) {
-          return startRotBuilder_.getMessageOrBuilder();
-        } else {
-          return startRot_ == null ?
-              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : startRot_;
-        }
-      }
-      /**
-       * <code>.MathQuaternion start_rot = 9;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> 
-          internalGetStartRotFieldBuilder() {
-        if (startRotBuilder_ == null) {
-          startRotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder>(
-                  getStartRot(),
-                  getParentForChildren(),
-                  isClean());
-          startRot_ = null;
-        }
-        return startRotBuilder_;
       }
 
-      private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion rotOffset_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> rotOffsetBuilder_;
+      private int startSceneTime_ ;
       /**
-       * <code>.MathQuaternion rot_offset = 12;</code>
-       * @return Whether the rotOffset field is set.
+       * <code>uint32 start_scene_time = 4;</code>
+       * @return The startSceneTime.
        */
-      public boolean hasRotOffset() {
-        return ((bitField0_ & 0x00000008) != 0);
+      @java.lang.Override
+      public int getStartSceneTime() {
+        return startSceneTime_;
       }
       /**
-       * <code>.MathQuaternion rot_offset = 12;</code>
-       * @return The rotOffset.
+       * <code>uint32 start_scene_time = 4;</code>
+       * @param value The startSceneTime to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getRotOffset() {
-        if (rotOffsetBuilder_ == null) {
-          return rotOffset_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : rotOffset_;
-        } else {
-          return rotOffsetBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.MathQuaternion rot_offset = 12;</code>
-       */
-      public Builder setRotOffset(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
-        if (rotOffsetBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          rotOffset_ = value;
-        } else {
-          rotOffsetBuilder_.setMessage(value);
-        }
+      public Builder setStartSceneTime(int value) {
+
+        startSceneTime_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.MathQuaternion rot_offset = 12;</code>
+       * <code>uint32 start_scene_time = 4;</code>
+       * @return This builder for chaining.
        */
-      public Builder setRotOffset(
-          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder builderForValue) {
-        if (rotOffsetBuilder_ == null) {
-          rotOffset_ = builderForValue.build();
-        } else {
-          rotOffsetBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MathQuaternion rot_offset = 12;</code>
-       */
-      public Builder mergeRotOffset(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
-        if (rotOffsetBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            rotOffset_ != null &&
-            rotOffset_ != emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance()) {
-            getRotOffsetBuilder().mergeFrom(value);
-          } else {
-            rotOffset_ = value;
-          }
-        } else {
-          rotOffsetBuilder_.mergeFrom(value);
-        }
-        if (rotOffset_ != null) {
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.MathQuaternion rot_offset = 12;</code>
-       */
-      public Builder clearRotOffset() {
+      public Builder clearStartSceneTime() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        rotOffset_ = null;
-        if (rotOffsetBuilder_ != null) {
-          rotOffsetBuilder_.dispose();
-          rotOffsetBuilder_ = null;
-        }
+        startSceneTime_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.MathQuaternion rot_offset = 12;</code>
-       */
-      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder getRotOffsetBuilder() {
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return internalGetRotOffsetFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.MathQuaternion rot_offset = 12;</code>
-       */
-      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getRotOffsetOrBuilder() {
-        if (rotOffsetBuilder_ != null) {
-          return rotOffsetBuilder_.getMessageOrBuilder();
-        } else {
-          return rotOffset_ == null ?
-              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : rotOffset_;
-        }
-      }
-      /**
-       * <code>.MathQuaternion rot_offset = 12;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> 
-          internalGetRotOffsetFieldBuilder() {
-        if (rotOffsetBuilder_ == null) {
-          rotOffsetBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder>(
-                  getRotOffset(),
-                  getParentForChildren(),
-                  isClean());
-          rotOffset_ = null;
-        }
-        return rotOffsetBuilder_;
       }
 
       private emu.grasscutter.net.proto.VectorOuterClass.Vector startPos_;
@@ -1795,251 +1447,425 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
         return startPosBuilder_;
       }
 
-      private emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL oLLBAKGPGHF_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL, emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.Builder, emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLLOrBuilder> oLLBAKGPGHFBuilder_;
+      private boolean isStarted_ ;
       /**
-       * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-       * @return Whether the oLLBAKGPGHF field is set.
-       */
-      public boolean hasOLLBAKGPGHF() {
-        return ((bitField0_ & 0x00000020) != 0);
-      }
-      /**
-       * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-       * @return The oLLBAKGPGHF.
-       */
-      public emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL getOLLBAKGPGHF() {
-        if (oLLBAKGPGHFBuilder_ == null) {
-          return oLLBAKGPGHF_ == null ? emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.getDefaultInstance() : oLLBAKGPGHF_;
-        } else {
-          return oLLBAKGPGHFBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-       */
-      public Builder setOLLBAKGPGHF(emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL value) {
-        if (oLLBAKGPGHFBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          oLLBAKGPGHF_ = value;
-        } else {
-          oLLBAKGPGHFBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-       */
-      public Builder setOLLBAKGPGHF(
-          emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.Builder builderForValue) {
-        if (oLLBAKGPGHFBuilder_ == null) {
-          oLLBAKGPGHF_ = builderForValue.build();
-        } else {
-          oLLBAKGPGHFBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-       */
-      public Builder mergeOLLBAKGPGHF(emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL value) {
-        if (oLLBAKGPGHFBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
-            oLLBAKGPGHF_ != null &&
-            oLLBAKGPGHF_ != emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.getDefaultInstance()) {
-            getOLLBAKGPGHFBuilder().mergeFrom(value);
-          } else {
-            oLLBAKGPGHF_ = value;
-          }
-        } else {
-          oLLBAKGPGHFBuilder_.mergeFrom(value);
-        }
-        if (oLLBAKGPGHF_ != null) {
-          bitField0_ |= 0x00000020;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-       */
-      public Builder clearOLLBAKGPGHF() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        oLLBAKGPGHF_ = null;
-        if (oLLBAKGPGHFBuilder_ != null) {
-          oLLBAKGPGHFBuilder_.dispose();
-          oLLBAKGPGHFBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-       */
-      public emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.Builder getOLLBAKGPGHFBuilder() {
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return internalGetOLLBAKGPGHFFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-       */
-      public emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLLOrBuilder getOLLBAKGPGHFOrBuilder() {
-        if (oLLBAKGPGHFBuilder_ != null) {
-          return oLLBAKGPGHFBuilder_.getMessageOrBuilder();
-        } else {
-          return oLLBAKGPGHF_ == null ?
-              emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.getDefaultInstance() : oLLBAKGPGHF_;
-        }
-      }
-      /**
-       * <code>.COIPEEFKJLL OLLBAKGPGHF = 17;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL, emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.Builder, emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLLOrBuilder> 
-          internalGetOLLBAKGPGHFFieldBuilder() {
-        if (oLLBAKGPGHFBuilder_ == null) {
-          oLLBAKGPGHFBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL, emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLL.Builder, emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.COIPEEFKJLLOrBuilder>(
-                  getOLLBAKGPGHF(),
-                  getParentForChildren(),
-                  isClean());
-          oLLBAKGPGHF_ = null;
-        }
-        return oLLBAKGPGHFBuilder_;
-      }
-
-      private int startRouteTime_ ;
-      /**
-       * <code>uint32 start_route_time = 3;</code>
-       * @return The startRouteTime.
+       * <code>bool is_started = 8;</code>
+       * @return The isStarted.
        */
       @java.lang.Override
-      public int getStartRouteTime() {
-        return startRouteTime_;
+      public boolean getIsStarted() {
+        return isStarted_;
       }
       /**
-       * <code>uint32 start_route_time = 3;</code>
-       * @param value The startRouteTime to set.
+       * <code>bool is_started = 8;</code>
+       * @param value The isStarted to set.
        * @return This builder for chaining.
        */
-      public Builder setStartRouteTime(int value) {
+      public Builder setIsStarted(boolean value) {
 
-        startRouteTime_ = value;
+        isStarted_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_started = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsStarted() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        isStarted_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion startRot_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> startRotBuilder_;
+      /**
+       * <code>.MathQuaternion start_rot = 9;</code>
+       * @return Whether the startRot field is set.
+       */
+      public boolean hasStartRot() {
+        return ((bitField0_ & 0x00000040) != 0);
+      }
+      /**
+       * <code>.MathQuaternion start_rot = 9;</code>
+       * @return The startRot.
+       */
+      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getStartRot() {
+        if (startRotBuilder_ == null) {
+          return startRot_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : startRot_;
+        } else {
+          return startRotBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.MathQuaternion start_rot = 9;</code>
+       */
+      public Builder setStartRot(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
+        if (startRotBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          startRot_ = value;
+        } else {
+          startRotBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 start_route_time = 3;</code>
-       * @return This builder for chaining.
+       * <code>.MathQuaternion start_rot = 9;</code>
        */
-      public Builder clearStartRouteTime() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        startRouteTime_ = 0;
+      public Builder setStartRot(
+          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder builderForValue) {
+        if (startRotBuilder_ == null) {
+          startRot_ = builderForValue.build();
+        } else {
+          startRotBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
-
-      private int startIndex_ ;
       /**
-       * <code>int32 start_index = 2;</code>
-       * @return The startIndex.
+       * <code>.MathQuaternion start_rot = 9;</code>
        */
-      @java.lang.Override
-      public int getStartIndex() {
-        return startIndex_;
+      public Builder mergeStartRot(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
+        if (startRotBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0) &&
+            startRot_ != null &&
+            startRot_ != emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance()) {
+            getStartRotBuilder().mergeFrom(value);
+          } else {
+            startRot_ = value;
+          }
+        } else {
+          startRotBuilder_.mergeFrom(value);
+        }
+        if (startRot_ != null) {
+          bitField0_ |= 0x00000040;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>int32 start_index = 2;</code>
-       * @param value The startIndex to set.
+       * <code>.MathQuaternion start_rot = 9;</code>
+       */
+      public Builder clearStartRot() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        startRot_ = null;
+        if (startRotBuilder_ != null) {
+          startRotBuilder_.dispose();
+          startRotBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MathQuaternion start_rot = 9;</code>
+       */
+      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder getStartRotBuilder() {
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return internalGetStartRotFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.MathQuaternion start_rot = 9;</code>
+       */
+      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getStartRotOrBuilder() {
+        if (startRotBuilder_ != null) {
+          return startRotBuilder_.getMessageOrBuilder();
+        } else {
+          return startRot_ == null ?
+              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : startRot_;
+        }
+      }
+      /**
+       * <code>.MathQuaternion start_rot = 9;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> 
+          internalGetStartRotFieldBuilder() {
+        if (startRotBuilder_ == null) {
+          startRotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder>(
+                  getStartRot(),
+                  getParentForChildren(),
+                  isClean());
+          startRot_ = null;
+        }
+        return startRotBuilder_;
+      }
+
+      private int stopSceneTime_ ;
+      /**
+       * <code>uint32 stop_scene_time = 10;</code>
+       * @return The stopSceneTime.
+       */
+      @java.lang.Override
+      public int getStopSceneTime() {
+        return stopSceneTime_;
+      }
+      /**
+       * <code>uint32 stop_scene_time = 10;</code>
+       * @param value The stopSceneTime to set.
        * @return This builder for chaining.
        */
-      public Builder setStartIndex(int value) {
+      public Builder setStopSceneTime(int value) {
 
-        startIndex_ = value;
+        stopSceneTime_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 start_index = 2;</code>
+       * <code>uint32 stop_scene_time = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStartIndex() {
+      public Builder clearStopSceneTime() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        startIndex_ = 0;
+        stopSceneTime_ = 0;
         onChanged();
         return this;
       }
 
-      private int startSceneTime_ ;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector posOffset_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posOffsetBuilder_;
       /**
-       * <code>uint32 start_scene_time = 4;</code>
-       * @return The startSceneTime.
+       * <code>.Vector pos_offset = 11;</code>
+       * @return Whether the posOffset field is set.
        */
-      @java.lang.Override
-      public int getStartSceneTime() {
-        return startSceneTime_;
+      public boolean hasPosOffset() {
+        return ((bitField0_ & 0x00000100) != 0);
       }
       /**
-       * <code>uint32 start_scene_time = 4;</code>
-       * @param value The startSceneTime to set.
-       * @return This builder for chaining.
+       * <code>.Vector pos_offset = 11;</code>
+       * @return The posOffset.
        */
-      public Builder setStartSceneTime(int value) {
-
-        startSceneTime_ = value;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPosOffset() {
+        if (posOffsetBuilder_ == null) {
+          return posOffset_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : posOffset_;
+        } else {
+          return posOffsetBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector pos_offset = 11;</code>
+       */
+      public Builder setPosOffset(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (posOffsetBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          posOffset_ = value;
+        } else {
+          posOffsetBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 start_scene_time = 4;</code>
-       * @return This builder for chaining.
+       * <code>.Vector pos_offset = 11;</code>
        */
-      public Builder clearStartSceneTime() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        startSceneTime_ = 0;
+      public Builder setPosOffset(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (posOffsetBuilder_ == null) {
+          posOffset_ = builderForValue.build();
+        } else {
+          posOffsetBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
-
-      private int pointId_ ;
       /**
-       * <code>uint32 point_id = 16;</code>
-       * @return The pointId.
+       * <code>.Vector pos_offset = 11;</code>
        */
-      @java.lang.Override
-      public int getPointId() {
-        return pointId_;
+      public Builder mergePosOffset(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (posOffsetBuilder_ == null) {
+          if (((bitField0_ & 0x00000100) != 0) &&
+            posOffset_ != null &&
+            posOffset_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getPosOffsetBuilder().mergeFrom(value);
+          } else {
+            posOffset_ = value;
+          }
+        } else {
+          posOffsetBuilder_.mergeFrom(value);
+        }
+        if (posOffset_ != null) {
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>uint32 point_id = 16;</code>
-       * @param value The pointId to set.
-       * @return This builder for chaining.
+       * <code>.Vector pos_offset = 11;</code>
        */
-      public Builder setPointId(int value) {
+      public Builder clearPosOffset() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        posOffset_ = null;
+        if (posOffsetBuilder_ != null) {
+          posOffsetBuilder_.dispose();
+          posOffsetBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector pos_offset = 11;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosOffsetBuilder() {
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return internalGetPosOffsetFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector pos_offset = 11;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOffsetOrBuilder() {
+        if (posOffsetBuilder_ != null) {
+          return posOffsetBuilder_.getMessageOrBuilder();
+        } else {
+          return posOffset_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : posOffset_;
+        }
+      }
+      /**
+       * <code>.Vector pos_offset = 11;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetPosOffsetFieldBuilder() {
+        if (posOffsetBuilder_ == null) {
+          posOffsetBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getPosOffset(),
+                  getParentForChildren(),
+                  isClean());
+          posOffset_ = null;
+        }
+        return posOffsetBuilder_;
+      }
 
-        pointId_ = value;
+      private emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion rotOffset_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> rotOffsetBuilder_;
+      /**
+       * <code>.MathQuaternion rot_offset = 12;</code>
+       * @return Whether the rotOffset field is set.
+       */
+      public boolean hasRotOffset() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <code>.MathQuaternion rot_offset = 12;</code>
+       * @return The rotOffset.
+       */
+      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion getRotOffset() {
+        if (rotOffsetBuilder_ == null) {
+          return rotOffset_ == null ? emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : rotOffset_;
+        } else {
+          return rotOffsetBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.MathQuaternion rot_offset = 12;</code>
+       */
+      public Builder setRotOffset(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
+        if (rotOffsetBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          rotOffset_ = value;
+        } else {
+          rotOffsetBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 point_id = 16;</code>
-       * @return This builder for chaining.
+       * <code>.MathQuaternion rot_offset = 12;</code>
        */
-      public Builder clearPointId() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        pointId_ = 0;
+      public Builder setRotOffset(
+          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder builderForValue) {
+        if (rotOffsetBuilder_ == null) {
+          rotOffset_ = builderForValue.build();
+        } else {
+          rotOffsetBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.MathQuaternion rot_offset = 12;</code>
+       */
+      public Builder mergeRotOffset(emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion value) {
+        if (rotOffsetBuilder_ == null) {
+          if (((bitField0_ & 0x00000200) != 0) &&
+            rotOffset_ != null &&
+            rotOffset_ != emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance()) {
+            getRotOffsetBuilder().mergeFrom(value);
+          } else {
+            rotOffset_ = value;
+          }
+        } else {
+          rotOffsetBuilder_.mergeFrom(value);
+        }
+        if (rotOffset_ != null) {
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.MathQuaternion rot_offset = 12;</code>
+       */
+      public Builder clearRotOffset() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        rotOffset_ = null;
+        if (rotOffsetBuilder_ != null) {
+          rotOffsetBuilder_.dispose();
+          rotOffsetBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MathQuaternion rot_offset = 12;</code>
+       */
+      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder getRotOffsetBuilder() {
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return internalGetRotOffsetFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.MathQuaternion rot_offset = 12;</code>
+       */
+      public emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder getRotOffsetOrBuilder() {
+        if (rotOffsetBuilder_ != null) {
+          return rotOffsetBuilder_.getMessageOrBuilder();
+        } else {
+          return rotOffset_ == null ?
+              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.getDefaultInstance() : rotOffset_;
+        }
+      }
+      /**
+       * <code>.MathQuaternion rot_offset = 12;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder> 
+          internalGetRotOffsetFieldBuilder() {
+        if (rotOffsetBuilder_ == null) {
+          rotOffsetBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternion.Builder, emu.grasscutter.net.proto.MathQuaternionOuterClass.MathQuaternionOrBuilder>(
+                  getRotOffset(),
+                  getParentForChildren(),
+                  isClean());
+          rotOffset_ = null;
+        }
+        return rotOffsetBuilder_;
       }
 
       private int movingPlatformType_ = 0;
@@ -2094,70 +1920,6 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private int stopSceneTime_ ;
-      /**
-       * <code>uint32 stop_scene_time = 10;</code>
-       * @return The stopSceneTime.
-       */
-      @java.lang.Override
-      public int getStopSceneTime() {
-        return stopSceneTime_;
-      }
-      /**
-       * <code>uint32 stop_scene_time = 10;</code>
-       * @param value The stopSceneTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStopSceneTime(int value) {
-
-        stopSceneTime_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stop_scene_time = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStopSceneTime() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        stopSceneTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isStarted_ ;
-      /**
-       * <code>bool is_started = 8;</code>
-       * @return The isStarted.
-       */
-      @java.lang.Override
-      public boolean getIsStarted() {
-        return isStarted_;
-      }
-      /**
-       * <code>bool is_started = 8;</code>
-       * @param value The isStarted to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsStarted(boolean value) {
-
-        isStarted_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_started = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsStarted() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        isStarted_ = false;
-        onChanged();
-        return this;
-      }
-
       private boolean isActive_ ;
       /**
        * <code>bool is_active = 14;</code>
@@ -2175,7 +1937,7 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       public Builder setIsActive(boolean value) {
 
         isActive_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -2184,42 +1946,280 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearIsActive() {
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00000800);
         isActive_ = false;
         onChanged();
         return this;
       }
 
-      private int routeId_ ;
+      private emu.grasscutter.net.proto.RouteOuterClass.Route route_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.RouteOuterClass.Route, emu.grasscutter.net.proto.RouteOuterClass.Route.Builder, emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder> routeBuilder_;
       /**
-       * <code>uint32 route_id = 1;</code>
-       * @return The routeId.
+       * <code>.Route route = 15;</code>
+       * @return Whether the route field is set.
        */
-      @java.lang.Override
-      public int getRouteId() {
-        return routeId_;
+      public boolean hasRoute() {
+        return ((bitField0_ & 0x00001000) != 0);
       }
       /**
-       * <code>uint32 route_id = 1;</code>
-       * @param value The routeId to set.
+       * <code>.Route route = 15;</code>
+       * @return The route.
+       */
+      public emu.grasscutter.net.proto.RouteOuterClass.Route getRoute() {
+        if (routeBuilder_ == null) {
+          return route_ == null ? emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance() : route_;
+        } else {
+          return routeBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Route route = 15;</code>
+       */
+      public Builder setRoute(emu.grasscutter.net.proto.RouteOuterClass.Route value) {
+        if (routeBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          route_ = value;
+        } else {
+          routeBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Route route = 15;</code>
+       */
+      public Builder setRoute(
+          emu.grasscutter.net.proto.RouteOuterClass.Route.Builder builderForValue) {
+        if (routeBuilder_ == null) {
+          route_ = builderForValue.build();
+        } else {
+          routeBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Route route = 15;</code>
+       */
+      public Builder mergeRoute(emu.grasscutter.net.proto.RouteOuterClass.Route value) {
+        if (routeBuilder_ == null) {
+          if (((bitField0_ & 0x00001000) != 0) &&
+            route_ != null &&
+            route_ != emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance()) {
+            getRouteBuilder().mergeFrom(value);
+          } else {
+            route_ = value;
+          }
+        } else {
+          routeBuilder_.mergeFrom(value);
+        }
+        if (route_ != null) {
+          bitField0_ |= 0x00001000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Route route = 15;</code>
+       */
+      public Builder clearRoute() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        route_ = null;
+        if (routeBuilder_ != null) {
+          routeBuilder_.dispose();
+          routeBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Route route = 15;</code>
+       */
+      public emu.grasscutter.net.proto.RouteOuterClass.Route.Builder getRouteBuilder() {
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return internalGetRouteFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Route route = 15;</code>
+       */
+      public emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder getRouteOrBuilder() {
+        if (routeBuilder_ != null) {
+          return routeBuilder_.getMessageOrBuilder();
+        } else {
+          return route_ == null ?
+              emu.grasscutter.net.proto.RouteOuterClass.Route.getDefaultInstance() : route_;
+        }
+      }
+      /**
+       * <code>.Route route = 15;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.RouteOuterClass.Route, emu.grasscutter.net.proto.RouteOuterClass.Route.Builder, emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder> 
+          internalGetRouteFieldBuilder() {
+        if (routeBuilder_ == null) {
+          routeBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.RouteOuterClass.Route, emu.grasscutter.net.proto.RouteOuterClass.Route.Builder, emu.grasscutter.net.proto.RouteOuterClass.RouteOrBuilder>(
+                  getRoute(),
+                  getParentForChildren(),
+                  isClean());
+          route_ = null;
+        }
+        return routeBuilder_;
+      }
+
+      private int pointId_ ;
+      /**
+       * <code>uint32 point_id = 16;</code>
+       * @return The pointId.
+       */
+      @java.lang.Override
+      public int getPointId() {
+        return pointId_;
+      }
+      /**
+       * <code>uint32 point_id = 16;</code>
+       * @param value The pointId to set.
        * @return This builder for chaining.
        */
-      public Builder setRouteId(int value) {
+      public Builder setPointId(int value) {
 
-        routeId_ = value;
+        pointId_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 point_id = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPointId() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        pointId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ eHCINMKCJDM_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ, emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.Builder, emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJOrBuilder> eHCINMKCJDMBuilder_;
+      /**
+       * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+       * @return Whether the eHCINMKCJDM field is set.
+       */
+      public boolean hasEHCINMKCJDM() {
+        return ((bitField0_ & 0x00004000) != 0);
+      }
+      /**
+       * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+       * @return The eHCINMKCJDM.
+       */
+      public emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ getEHCINMKCJDM() {
+        if (eHCINMKCJDMBuilder_ == null) {
+          return eHCINMKCJDM_ == null ? emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.getDefaultInstance() : eHCINMKCJDM_;
+        } else {
+          return eHCINMKCJDMBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+       */
+      public Builder setEHCINMKCJDM(emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ value) {
+        if (eHCINMKCJDMBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          eHCINMKCJDM_ = value;
+        } else {
+          eHCINMKCJDMBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 route_id = 1;</code>
-       * @return This builder for chaining.
+       * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
        */
-      public Builder clearRouteId() {
-        bitField0_ = (bitField0_ & ~0x00004000);
-        routeId_ = 0;
+      public Builder setEHCINMKCJDM(
+          emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.Builder builderForValue) {
+        if (eHCINMKCJDMBuilder_ == null) {
+          eHCINMKCJDM_ = builderForValue.build();
+        } else {
+          eHCINMKCJDMBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00004000;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+       */
+      public Builder mergeEHCINMKCJDM(emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ value) {
+        if (eHCINMKCJDMBuilder_ == null) {
+          if (((bitField0_ & 0x00004000) != 0) &&
+            eHCINMKCJDM_ != null &&
+            eHCINMKCJDM_ != emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.getDefaultInstance()) {
+            getEHCINMKCJDMBuilder().mergeFrom(value);
+          } else {
+            eHCINMKCJDM_ = value;
+          }
+        } else {
+          eHCINMKCJDMBuilder_.mergeFrom(value);
+        }
+        if (eHCINMKCJDM_ != null) {
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+       */
+      public Builder clearEHCINMKCJDM() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        eHCINMKCJDM_ = null;
+        if (eHCINMKCJDMBuilder_ != null) {
+          eHCINMKCJDMBuilder_.dispose();
+          eHCINMKCJDMBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+       */
+      public emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.Builder getEHCINMKCJDMBuilder() {
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return internalGetEHCINMKCJDMFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+       */
+      public emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJOrBuilder getEHCINMKCJDMOrBuilder() {
+        if (eHCINMKCJDMBuilder_ != null) {
+          return eHCINMKCJDMBuilder_.getMessageOrBuilder();
+        } else {
+          return eHCINMKCJDM_ == null ?
+              emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.getDefaultInstance() : eHCINMKCJDM_;
+        }
+      }
+      /**
+       * <code>.FDIJKMMANEJ EHCINMKCJDM = 17;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ, emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.Builder, emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJOrBuilder> 
+          internalGetEHCINMKCJDMFieldBuilder() {
+        if (eHCINMKCJDMBuilder_ == null) {
+          eHCINMKCJDMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ, emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJ.Builder, emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.FDIJKMMANEJOrBuilder>(
+                  getEHCINMKCJDM(),
+                  getParentForChildren(),
+                  isClean());
+          eHCINMKCJDM_ = null;
+        }
+        return eHCINMKCJDMBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:PlatformInfo)
@@ -2287,26 +2287,26 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022PlatformInfo.proto\032\021COIPEEFKJLL.proto\032" +
+      "\n\022PlatformInfo.proto\032\021FDIJKMMANEJ.proto\032" +
       "\024MathQuaternion.proto\032\030MovingPlatformTyp" +
       "e.proto\032\013Route.proto\032\014Vector.proto\"\252\003\n\014P" +
-      "latformInfo\022\025\n\005route\030\017 \001(\0132\006.Route\022\033\n\npo" +
-      "s_offset\030\013 \001(\0132\007.Vector\022\"\n\tstart_rot\030\t \001" +
-      "(\0132\017.MathQuaternion\022#\n\nrot_offset\030\014 \001(\0132" +
-      "\017.MathQuaternion\022\032\n\tstart_pos\030\007 \001(\0132\007.Ve" +
-      "ctor\022!\n\013OLLBAKGPGHF\030\021 \001(\0132\014.COIPEEFKJLL\022" +
-      "\030\n\020start_route_time\030\003 \001(\r\022\023\n\013start_index" +
-      "\030\002 \001(\005\022\030\n\020start_scene_time\030\004 \001(\r\022\020\n\010poin" +
-      "t_id\030\020 \001(\r\0221\n\024moving_platform_type\030\r \001(\016" +
-      "2\023.MovingPlatformType\022\027\n\017stop_scene_time" +
-      "\030\n \001(\r\022\022\n\nis_started\030\010 \001(\010\022\021\n\tis_active\030" +
-      "\016 \001(\010\022\020\n\010route_id\030\001 \001(\rB\033\n\031emu.grasscutt" +
+      "latformInfo\022\020\n\010route_id\030\001 \001(\r\022\023\n\013start_i" +
+      "ndex\030\002 \001(\005\022\030\n\020start_route_time\030\003 \001(\r\022\030\n\020" +
+      "start_scene_time\030\004 \001(\r\022\032\n\tstart_pos\030\007 \001(" +
+      "\0132\007.Vector\022\022\n\nis_started\030\010 \001(\010\022\"\n\tstart_" +
+      "rot\030\t \001(\0132\017.MathQuaternion\022\027\n\017stop_scene" +
+      "_time\030\n \001(\r\022\033\n\npos_offset\030\013 \001(\0132\007.Vector" +
+      "\022#\n\nrot_offset\030\014 \001(\0132\017.MathQuaternion\0221\n" +
+      "\024moving_platform_type\030\r \001(\0162\023.MovingPlat" +
+      "formType\022\021\n\tis_active\030\016 \001(\010\022\025\n\005route\030\017 \001" +
+      "(\0132\006.Route\022\020\n\010point_id\030\020 \001(\r\022!\n\013EHCINMKC" +
+      "JDM\030\021 \001(\0132\014.FDIJKMMANEJB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.MathQuaternionOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.MovingPlatformTypeOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.RouteOuterClass.getDescriptor(),
@@ -2317,9 +2317,9 @@ public final class PlatformInfoOuterClass extends com.google.protobuf.GeneratedF
     internal_static_PlatformInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlatformInfo_descriptor,
-        new java.lang.String[] { "Route", "PosOffset", "StartRot", "RotOffset", "StartPos", "OLLBAKGPGHF", "StartRouteTime", "StartIndex", "StartSceneTime", "PointId", "MovingPlatformType", "StopSceneTime", "IsStarted", "IsActive", "RouteId", });
+        new java.lang.String[] { "RouteId", "StartIndex", "StartRouteTime", "StartSceneTime", "StartPos", "IsStarted", "StartRot", "StopSceneTime", "PosOffset", "RotOffset", "MovingPlatformType", "IsActive", "Route", "PointId", "EHCINMKCJDM", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.COIPEEFKJLLOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.FDIJKMMANEJOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MathQuaternionOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MovingPlatformTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.RouteOuterClass.getDescriptor();

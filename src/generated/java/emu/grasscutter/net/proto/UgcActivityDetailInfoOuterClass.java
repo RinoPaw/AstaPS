@@ -31,25 +31,31 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>bool is_ugc_feature_closed = 7;</code>
+     * @return The isUgcFeatureClosed.
+     */
+    boolean getIsUgcFeatureClosed();
+
+    /**
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> 
         getOfficialCustomDungeonListList();
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon getOfficialCustomDungeonList(int index);
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     int getOfficialCustomDungeonListCount();
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder> 
         getOfficialCustomDungeonListOrBuilderList();
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder getOfficialCustomDungeonListOrBuilder(
         int index);
@@ -61,13 +67,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
     int getCustomDungeonGroupId();
 
     /**
-     * <code>bool is_ugc_feature_closed = 14;</code>
-     * @return The isUgcFeatureClosed.
-     */
-    boolean getIsUgcFeatureClosed();
-
-    /**
-     * <code>bool is_enable_ugc = 8;</code>
+     * <code>bool is_enable_ugc = 15;</code>
      * @return The isEnableUgc.
      */
     boolean getIsEnableUgc();
@@ -115,18 +115,29 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo.class, emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo.Builder.class);
     }
 
-    public static final int OFFICIAL_CUSTOM_DUNGEON_LIST_FIELD_NUMBER = 1;
+    public static final int IS_UGC_FEATURE_CLOSED_FIELD_NUMBER = 7;
+    private boolean isUgcFeatureClosed_ = false;
+    /**
+     * <code>bool is_ugc_feature_closed = 7;</code>
+     * @return The isUgcFeatureClosed.
+     */
+    @java.lang.Override
+    public boolean getIsUgcFeatureClosed() {
+      return isUgcFeatureClosed_;
+    }
+
+    public static final int OFFICIAL_CUSTOM_DUNGEON_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> officialCustomDungeonList_;
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> getOfficialCustomDungeonListList() {
       return officialCustomDungeonList_;
     }
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder> 
@@ -134,21 +145,21 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
       return officialCustomDungeonList_;
     }
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public int getOfficialCustomDungeonListCount() {
       return officialCustomDungeonList_.size();
     }
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon getOfficialCustomDungeonList(int index) {
       return officialCustomDungeonList_.get(index);
     }
     /**
-     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+     * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder getOfficialCustomDungeonListOrBuilder(
@@ -167,21 +178,10 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
       return customDungeonGroupId_;
     }
 
-    public static final int IS_UGC_FEATURE_CLOSED_FIELD_NUMBER = 14;
-    private boolean isUgcFeatureClosed_ = false;
-    /**
-     * <code>bool is_ugc_feature_closed = 14;</code>
-     * @return The isUgcFeatureClosed.
-     */
-    @java.lang.Override
-    public boolean getIsUgcFeatureClosed() {
-      return isUgcFeatureClosed_;
-    }
-
-    public static final int IS_ENABLE_UGC_FIELD_NUMBER = 8;
+    public static final int IS_ENABLE_UGC_FIELD_NUMBER = 15;
     private boolean isEnableUgc_ = false;
     /**
-     * <code>bool is_enable_ugc = 8;</code>
+     * <code>bool is_enable_ugc = 15;</code>
      * @return The isEnableUgc.
      */
     @java.lang.Override
@@ -203,22 +203,26 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < officialCustomDungeonList_.size(); i++) {
-        output.writeMessage(1, officialCustomDungeonList_.get(i));
+      if (isUgcFeatureClosed_ != false) {
+        output.writeBool(7, isUgcFeatureClosed_);
       }
-      if (isEnableUgc_ != false) {
-        output.writeBool(8, isEnableUgc_);
+      for (int i = 0; i < officialCustomDungeonList_.size(); i++) {
+        output.writeMessage(10, officialCustomDungeonList_.get(i));
       }
       if (customDungeonGroupId_ != 0) {
         output.writeUInt32(13, customDungeonGroupId_);
       }
-      if (isUgcFeatureClosed_ != false) {
-        output.writeBool(14, isUgcFeatureClosed_);
+      if (isEnableUgc_ != false) {
+        output.writeBool(15, isEnableUgc_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (isUgcFeatureClosed_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, isUgcFeatureClosed_);
+      }
 
           {
             final int count = officialCustomDungeonList_.size();
@@ -228,17 +232,13 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
             }
             size += 1 * count;
           }
-      if (isEnableUgc_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isEnableUgc_);
-      }
       if (customDungeonGroupId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, customDungeonGroupId_);
       }
-      if (isUgcFeatureClosed_ != false) {
+      if (isEnableUgc_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isUgcFeatureClosed_);
+          .computeBoolSize(15, isEnableUgc_);
       }
       return size;
     }
@@ -264,12 +264,12 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo other = (emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo) obj;
 
+      if (getIsUgcFeatureClosed()
+          != other.getIsUgcFeatureClosed()) return false;
       if (!getOfficialCustomDungeonListList()
           .equals(other.getOfficialCustomDungeonListList())) return false;
       if (getCustomDungeonGroupId()
           != other.getCustomDungeonGroupId()) return false;
-      if (getIsUgcFeatureClosed()
-          != other.getIsUgcFeatureClosed()) return false;
       if (getIsEnableUgc()
           != other.getIsEnableUgc()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -283,15 +283,15 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_UGC_FEATURE_CLOSED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsUgcFeatureClosed());
       if (getOfficialCustomDungeonListCount() > 0) {
         hash = (37 * hash) + OFFICIAL_CUSTOM_DUNGEON_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOfficialCustomDungeonListList().hashCode();
       }
       hash = (37 * hash) + CUSTOM_DUNGEON_GROUP_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCustomDungeonGroupId();
-      hash = (37 * hash) + IS_UGC_FEATURE_CLOSED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsUgcFeatureClosed());
       hash = (37 * hash) + IS_ENABLE_UGC_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsEnableUgc());
@@ -426,15 +426,15 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isUgcFeatureClosed_ = false;
         if (officialCustomDungeonListBuilder_ == null) {
           officialCustomDungeonList_ = java.util.Collections.emptyList();
         } else {
           officialCustomDungeonList_ = null;
           officialCustomDungeonListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         customDungeonGroupId_ = 0;
-        isUgcFeatureClosed_ = false;
         isEnableUgc_ = false;
         return this;
       }
@@ -470,9 +470,9 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo result) {
         if (officialCustomDungeonListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             officialCustomDungeonList_ = java.util.Collections.unmodifiableList(officialCustomDungeonList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.officialCustomDungeonList_ = officialCustomDungeonList_;
         } else {
@@ -482,11 +482,11 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
 
       private void buildPartial0(emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.customDungeonGroupId_ = customDungeonGroupId_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isUgcFeatureClosed_ = isUgcFeatureClosed_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isUgcFeatureClosed_ = isUgcFeatureClosed_;
+          result.customDungeonGroupId_ = customDungeonGroupId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isEnableUgc_ = isEnableUgc_;
@@ -505,11 +505,14 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.UgcActivityDetailInfoOuterClass.UgcActivityDetailInfo.getDefaultInstance()) return this;
+        if (other.getIsUgcFeatureClosed() != false) {
+          setIsUgcFeatureClosed(other.getIsUgcFeatureClosed());
+        }
         if (officialCustomDungeonListBuilder_ == null) {
           if (!other.officialCustomDungeonList_.isEmpty()) {
             if (officialCustomDungeonList_.isEmpty()) {
               officialCustomDungeonList_ = other.officialCustomDungeonList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureOfficialCustomDungeonListIsMutable();
               officialCustomDungeonList_.addAll(other.officialCustomDungeonList_);
@@ -522,7 +525,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
               officialCustomDungeonListBuilder_.dispose();
               officialCustomDungeonListBuilder_ = null;
               officialCustomDungeonList_ = other.officialCustomDungeonList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               officialCustomDungeonListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetOfficialCustomDungeonListFieldBuilder() : null;
@@ -533,9 +536,6 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         }
         if (other.getCustomDungeonGroupId() != 0) {
           setCustomDungeonGroupId(other.getCustomDungeonGroupId());
-        }
-        if (other.getIsUgcFeatureClosed() != false) {
-          setIsUgcFeatureClosed(other.getIsUgcFeatureClosed());
         }
         if (other.getIsEnableUgc() != false) {
           setIsEnableUgc(other.getIsEnableUgc());
@@ -564,7 +564,12 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 56: {
+                isUgcFeatureClosed_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 56
+              case 82: {
                 emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon m =
                     input.readMessage(
                         emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.parser(),
@@ -576,22 +581,17 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
                   officialCustomDungeonListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 64: {
+              } // case 82
+              case 104: {
+                customDungeonGroupId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
+              case 120: {
                 isEnableUgc_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 64
-              case 104: {
-                customDungeonGroupId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 104
-              case 112: {
-                isUgcFeatureClosed_ = input.readBool();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -609,12 +609,44 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private boolean isUgcFeatureClosed_ ;
+      /**
+       * <code>bool is_ugc_feature_closed = 7;</code>
+       * @return The isUgcFeatureClosed.
+       */
+      @java.lang.Override
+      public boolean getIsUgcFeatureClosed() {
+        return isUgcFeatureClosed_;
+      }
+      /**
+       * <code>bool is_ugc_feature_closed = 7;</code>
+       * @param value The isUgcFeatureClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsUgcFeatureClosed(boolean value) {
+
+        isUgcFeatureClosed_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_ugc_feature_closed = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsUgcFeatureClosed() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isUgcFeatureClosed_ = false;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> officialCustomDungeonList_ =
         java.util.Collections.emptyList();
       private void ensureOfficialCustomDungeonListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           officialCustomDungeonList_ = new java.util.ArrayList<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon>(officialCustomDungeonList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -622,7 +654,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder> officialCustomDungeonListBuilder_;
 
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> getOfficialCustomDungeonListList() {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -632,7 +664,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public int getOfficialCustomDungeonListCount() {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -642,7 +674,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon getOfficialCustomDungeonList(int index) {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -652,7 +684,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder setOfficialCustomDungeonList(
           int index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon value) {
@@ -667,7 +699,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder setOfficialCustomDungeonList(
           int index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder builderForValue) {
@@ -681,7 +713,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addOfficialCustomDungeonList(emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon value) {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -695,7 +727,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addOfficialCustomDungeonList(
           int index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon value) {
@@ -710,7 +742,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addOfficialCustomDungeonList(
           emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder builderForValue) {
@@ -724,7 +756,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addOfficialCustomDungeonList(
           int index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder builderForValue) {
@@ -738,7 +770,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder addAllOfficialCustomDungeonList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon> values) {
@@ -753,12 +785,12 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder clearOfficialCustomDungeonList() {
         if (officialCustomDungeonListBuilder_ == null) {
           officialCustomDungeonList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           officialCustomDungeonListBuilder_.clear();
@@ -766,7 +798,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public Builder removeOfficialCustomDungeonList(int index) {
         if (officialCustomDungeonListBuilder_ == null) {
@@ -779,14 +811,14 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder getOfficialCustomDungeonListBuilder(
           int index) {
         return internalGetOfficialCustomDungeonListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder getOfficialCustomDungeonListOrBuilder(
           int index) {
@@ -796,7 +828,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder> 
            getOfficialCustomDungeonListOrBuilderList() {
@@ -807,14 +839,14 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder addOfficialCustomDungeonListBuilder() {
         return internalGetOfficialCustomDungeonListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.getDefaultInstance());
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder addOfficialCustomDungeonListBuilder(
           int index) {
@@ -822,7 +854,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.getDefaultInstance());
       }
       /**
-       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 1;</code>
+       * <code>repeated .OfficialCustomDungeon official_custom_dungeon_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder> 
            getOfficialCustomDungeonListBuilderList() {
@@ -835,7 +867,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
           officialCustomDungeonListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeon.Builder, emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.OfficialCustomDungeonOrBuilder>(
                   officialCustomDungeonList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           officialCustomDungeonList_ = null;
@@ -860,7 +892,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
       public Builder setCustomDungeonGroupId(int value) {
 
         customDungeonGroupId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -869,47 +901,15 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearCustomDungeonGroupId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        customDungeonGroupId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isUgcFeatureClosed_ ;
-      /**
-       * <code>bool is_ugc_feature_closed = 14;</code>
-       * @return The isUgcFeatureClosed.
-       */
-      @java.lang.Override
-      public boolean getIsUgcFeatureClosed() {
-        return isUgcFeatureClosed_;
-      }
-      /**
-       * <code>bool is_ugc_feature_closed = 14;</code>
-       * @param value The isUgcFeatureClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsUgcFeatureClosed(boolean value) {
-
-        isUgcFeatureClosed_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_ugc_feature_closed = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsUgcFeatureClosed() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        isUgcFeatureClosed_ = false;
+        customDungeonGroupId_ = 0;
         onChanged();
         return this;
       }
 
       private boolean isEnableUgc_ ;
       /**
-       * <code>bool is_enable_ugc = 8;</code>
+       * <code>bool is_enable_ugc = 15;</code>
        * @return The isEnableUgc.
        */
       @java.lang.Override
@@ -917,7 +917,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return isEnableUgc_;
       }
       /**
-       * <code>bool is_enable_ugc = 8;</code>
+       * <code>bool is_enable_ugc = 15;</code>
        * @param value The isEnableUgc to set.
        * @return This builder for chaining.
        */
@@ -929,7 +929,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool is_enable_ugc = 8;</code>
+       * <code>bool is_enable_ugc = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEnableUgc() {
@@ -1006,10 +1006,10 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033UgcActivityDetailInfo.proto\032\033OfficialC" +
       "ustomDungeon.proto\"\254\001\n\025UgcActivityDetail" +
-      "Info\022<\n\034official_custom_dungeon_list\030\001 \003" +
-      "(\0132\026.OfficialCustomDungeon\022\037\n\027custom_dun" +
-      "geon_group_id\030\r \001(\r\022\035\n\025is_ugc_feature_cl" +
-      "osed\030\016 \001(\010\022\025\n\ris_enable_ugc\030\010 \001(\010B\033\n\031emu" +
+      "Info\022\035\n\025is_ugc_feature_closed\030\007 \001(\010\022<\n\034o" +
+      "fficial_custom_dungeon_list\030\n \003(\0132\026.Offi" +
+      "cialCustomDungeon\022\037\n\027custom_dungeon_grou" +
+      "p_id\030\r \001(\r\022\025\n\ris_enable_ugc\030\017 \001(\010B\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1022,7 +1022,7 @@ public final class UgcActivityDetailInfoOuterClass extends com.google.protobuf.G
     internal_static_UgcActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_UgcActivityDetailInfo_descriptor,
-        new java.lang.String[] { "OfficialCustomDungeonList", "CustomDungeonGroupId", "IsUgcFeatureClosed", "IsEnableUgc", });
+        new java.lang.String[] { "IsUgcFeatureClosed", "OfficialCustomDungeonList", "CustomDungeonGroupId", "IsEnableUgc", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.OfficialCustomDungeonOuterClass.getDescriptor();
   }

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KKOEPODBEIO.proto";
+import "MatchType.proto";
+import "OHDEJLJHPJI.proto";
+
+// CmdId: 6936
+message PlayerStartMatchRsp {
+  uint32 match_id = 2;
+  uint32 mp_play_id = 5;
+  uint32 param = 7;
+  MatchType match_type = 9;
+  uint32 dungeon_id = 12;
+  uint32 punish_end_time = 13;
+  int32 retcode = 15;
+  KKOEPODBEIO BLGFLAHKLEC = 528;
+  repeated OHDEJLJHPJI JJHKBDBOLEI = 1803;
+}

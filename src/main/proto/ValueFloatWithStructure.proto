@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message ValueFloatWithStructure {
+  float value = 1;
+  bool POMIIIHEEEO = 2;
+  string structure_name = 3;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ClientBeyondAbsoluteRouteEditData__Local.proto";
+
+message _BeyondAbsoluteRouteProperty {
+  ClientBeyondAbsoluteRouteEditData__Local GLGMOALJDMD = 1;
+}

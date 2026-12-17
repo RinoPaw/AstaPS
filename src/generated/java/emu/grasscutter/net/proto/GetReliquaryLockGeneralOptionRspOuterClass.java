@@ -31,46 +31,50 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 1;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+     * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
      * @return A list containing the disabledReliquarySetIdList.
      */
     java.util.List<java.lang.Integer> getDisabledReliquarySetIdListList();
     /**
-     * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+     * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
      * @return The count of disabledReliquarySetIdList.
      */
     int getDisabledReliquarySetIdListCount();
     /**
-     * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+     * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
      * @param index The index of the element to return.
      * @return The disabledReliquarySetIdList at the given index.
      */
     int getDisabledReliquarySetIdList(int index);
 
     /**
-     * <code>repeated uint32 enabled_option_id_list = 13;</code>
+     * <code>repeated uint32 enabled_option_id_list = 11;</code>
      * @return A list containing the enabledOptionIdList.
      */
     java.util.List<java.lang.Integer> getEnabledOptionIdListList();
     /**
-     * <code>repeated uint32 enabled_option_id_list = 13;</code>
+     * <code>repeated uint32 enabled_option_id_list = 11;</code>
      * @return The count of enabledOptionIdList.
      */
     int getEnabledOptionIdListCount();
     /**
-     * <code>repeated uint32 enabled_option_id_list = 13;</code>
+     * <code>repeated uint32 enabled_option_id_list = 11;</code>
      * @param index The index of the element to return.
      * @return The enabledOptionIdList at the given index.
      */
     int getEnabledOptionIdList(int index);
+
+    /**
+     * <code>int32 retcode = 13;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 27325
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryLockGeneralOptionRsp}
    */
   public static final class GetReliquaryLockGeneralOptionRsp extends
@@ -114,23 +118,12 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
               emu.grasscutter.net.proto.GetReliquaryLockGeneralOptionRspOuterClass.GetReliquaryLockGeneralOptionRsp.class, emu.grasscutter.net.proto.GetReliquaryLockGeneralOptionRspOuterClass.GetReliquaryLockGeneralOptionRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 1;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int DISABLED_RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 5;
+    public static final int DISABLED_RELIQUARY_SET_ID_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList disabledReliquarySetIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+     * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
      * @return A list containing the disabledReliquarySetIdList.
      */
     @java.lang.Override
@@ -139,14 +132,14 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       return disabledReliquarySetIdList_;
     }
     /**
-     * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+     * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
      * @return The count of disabledReliquarySetIdList.
      */
     public int getDisabledReliquarySetIdListCount() {
       return disabledReliquarySetIdList_.size();
     }
     /**
-     * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+     * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
      * @param index The index of the element to return.
      * @return The disabledReliquarySetIdList at the given index.
      */
@@ -155,12 +148,12 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
     }
     private int disabledReliquarySetIdListMemoizedSerializedSize = -1;
 
-    public static final int ENABLED_OPTION_ID_LIST_FIELD_NUMBER = 13;
+    public static final int ENABLED_OPTION_ID_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList enabledOptionIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 enabled_option_id_list = 13;</code>
+     * <code>repeated uint32 enabled_option_id_list = 11;</code>
      * @return A list containing the enabledOptionIdList.
      */
     @java.lang.Override
@@ -169,14 +162,14 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       return enabledOptionIdList_;
     }
     /**
-     * <code>repeated uint32 enabled_option_id_list = 13;</code>
+     * <code>repeated uint32 enabled_option_id_list = 11;</code>
      * @return The count of enabledOptionIdList.
      */
     public int getEnabledOptionIdListCount() {
       return enabledOptionIdList_.size();
     }
     /**
-     * <code>repeated uint32 enabled_option_id_list = 13;</code>
+     * <code>repeated uint32 enabled_option_id_list = 11;</code>
      * @param index The index of the element to return.
      * @return The enabledOptionIdList at the given index.
      */
@@ -184,6 +177,17 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       return enabledOptionIdList_.getInt(index);
     }
     private int enabledOptionIdListMemoizedSerializedSize = -1;
+
+    public static final int RETCODE_FIELD_NUMBER = 13;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 13;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -200,31 +204,27 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
-      }
       if (getDisabledReliquarySetIdListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(82);
         output.writeUInt32NoTag(disabledReliquarySetIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < disabledReliquarySetIdList_.size(); i++) {
         output.writeUInt32NoTag(disabledReliquarySetIdList_.getInt(i));
       }
       if (getEnabledOptionIdListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(enabledOptionIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < enabledOptionIdList_.size(); i++) {
         output.writeUInt32NoTag(enabledOptionIdList_.getInt(i));
       }
+      if (retcode_ != 0) {
+        output.writeInt32(13, retcode_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < disabledReliquarySetIdList_.size(); i++) {
@@ -253,6 +253,10 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
         }
         enabledOptionIdListMemoizedSerializedSize = dataSize;
       }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(13, retcode_);
+      }
       return size;
     }
     @java.lang.Override
@@ -277,12 +281,12 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       }
       emu.grasscutter.net.proto.GetReliquaryLockGeneralOptionRspOuterClass.GetReliquaryLockGeneralOptionRsp other = (emu.grasscutter.net.proto.GetReliquaryLockGeneralOptionRspOuterClass.GetReliquaryLockGeneralOptionRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (!getDisabledReliquarySetIdListList()
           .equals(other.getDisabledReliquarySetIdListList())) return false;
       if (!getEnabledOptionIdListList()
           .equals(other.getEnabledOptionIdListList())) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -294,8 +298,6 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       if (getDisabledReliquarySetIdListCount() > 0) {
         hash = (37 * hash) + DISABLED_RELIQUARY_SET_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDisabledReliquarySetIdListList().hashCode();
@@ -304,6 +306,8 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
         hash = (37 * hash) + ENABLED_OPTION_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getEnabledOptionIdListList().hashCode();
       }
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -402,6 +406,10 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27325
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryLockGeneralOptionRsp}
      */
     public static final class Builder extends
@@ -435,9 +443,9 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         disabledReliquarySetIdList_ = emptyIntList();
         enabledOptionIdList_ = emptyIntList();
+        retcode_ = 0;
         return this;
       }
 
@@ -472,15 +480,15 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       private void buildPartial0(emu.grasscutter.net.proto.GetReliquaryLockGeneralOptionRspOuterClass.GetReliquaryLockGeneralOptionRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           disabledReliquarySetIdList_.makeImmutable();
           result.disabledReliquarySetIdList_ = disabledReliquarySetIdList_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           enabledOptionIdList_.makeImmutable();
           result.enabledOptionIdList_ = enabledOptionIdList_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.retcode_ = retcode_;
         }
       }
 
@@ -496,14 +504,11 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetReliquaryLockGeneralOptionRspOuterClass.GetReliquaryLockGeneralOptionRsp other) {
         if (other == emu.grasscutter.net.proto.GetReliquaryLockGeneralOptionRspOuterClass.GetReliquaryLockGeneralOptionRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (!other.disabledReliquarySetIdList_.isEmpty()) {
           if (disabledReliquarySetIdList_.isEmpty()) {
             disabledReliquarySetIdList_ = other.disabledReliquarySetIdList_;
             disabledReliquarySetIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000001;
           } else {
             ensureDisabledReliquarySetIdListIsMutable();
             disabledReliquarySetIdList_.addAll(other.disabledReliquarySetIdList_);
@@ -514,12 +519,15 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
           if (enabledOptionIdList_.isEmpty()) {
             enabledOptionIdList_ = other.enabledOptionIdList_;
             enabledOptionIdList_.makeImmutable();
-            bitField0_ |= 0x00000004;
+            bitField0_ |= 0x00000002;
           } else {
             ensureEnabledOptionIdListIsMutable();
             enabledOptionIdList_.addAll(other.enabledOptionIdList_);
           }
           onChanged();
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -545,18 +553,13 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
               case 0:
                 done = true;
                 break;
-              case 8: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 8
-              case 40: {
+              case 80: {
                 int v = input.readUInt32();
                 ensureDisabledReliquarySetIdListIsMutable();
                 disabledReliquarySetIdList_.addInt(v);
                 break;
-              } // case 40
-              case 42: {
+              } // case 80
+              case 82: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureDisabledReliquarySetIdListIsMutable();
@@ -565,14 +568,14 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
-              case 104: {
+              } // case 82
+              case 88: {
                 int v = input.readUInt32();
                 ensureEnabledOptionIdListIsMutable();
                 enabledOptionIdList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 88
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEnabledOptionIdListIsMutable();
@@ -581,7 +584,12 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 90
+              case 104: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -599,47 +607,15 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 1;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 1;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private com.google.protobuf.Internal.IntList disabledReliquarySetIdList_ = emptyIntList();
       private void ensureDisabledReliquarySetIdListIsMutable() {
         if (!disabledReliquarySetIdList_.isModifiable()) {
           disabledReliquarySetIdList_ = makeMutableCopy(disabledReliquarySetIdList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+       * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
        * @return A list containing the disabledReliquarySetIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -648,14 +624,14 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
         return disabledReliquarySetIdList_;
       }
       /**
-       * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+       * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
        * @return The count of disabledReliquarySetIdList.
        */
       public int getDisabledReliquarySetIdListCount() {
         return disabledReliquarySetIdList_.size();
       }
       /**
-       * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+       * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
        * @param index The index of the element to return.
        * @return The disabledReliquarySetIdList at the given index.
        */
@@ -663,7 +639,7 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
         return disabledReliquarySetIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+       * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The disabledReliquarySetIdList to set.
        * @return This builder for chaining.
@@ -673,12 +649,12 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
 
         ensureDisabledReliquarySetIdListIsMutable();
         disabledReliquarySetIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+       * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
        * @param value The disabledReliquarySetIdList to add.
        * @return This builder for chaining.
        */
@@ -686,12 +662,12 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
 
         ensureDisabledReliquarySetIdListIsMutable();
         disabledReliquarySetIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+       * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
        * @param values The disabledReliquarySetIdList to add.
        * @return This builder for chaining.
        */
@@ -700,17 +676,17 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
         ensureDisabledReliquarySetIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, disabledReliquarySetIdList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 disabled_reliquary_set_id_list = 5;</code>
+       * <code>repeated uint32 disabled_reliquary_set_id_list = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearDisabledReliquarySetIdList() {
         disabledReliquarySetIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -720,10 +696,10 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
         if (!enabledOptionIdList_.isModifiable()) {
           enabledOptionIdList_ = makeMutableCopy(enabledOptionIdList_);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 enabled_option_id_list = 13;</code>
+       * <code>repeated uint32 enabled_option_id_list = 11;</code>
        * @return A list containing the enabledOptionIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -732,14 +708,14 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
         return enabledOptionIdList_;
       }
       /**
-       * <code>repeated uint32 enabled_option_id_list = 13;</code>
+       * <code>repeated uint32 enabled_option_id_list = 11;</code>
        * @return The count of enabledOptionIdList.
        */
       public int getEnabledOptionIdListCount() {
         return enabledOptionIdList_.size();
       }
       /**
-       * <code>repeated uint32 enabled_option_id_list = 13;</code>
+       * <code>repeated uint32 enabled_option_id_list = 11;</code>
        * @param index The index of the element to return.
        * @return The enabledOptionIdList at the given index.
        */
@@ -747,7 +723,7 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
         return enabledOptionIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 enabled_option_id_list = 13;</code>
+       * <code>repeated uint32 enabled_option_id_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The enabledOptionIdList to set.
        * @return This builder for chaining.
@@ -757,12 +733,12 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
 
         ensureEnabledOptionIdListIsMutable();
         enabledOptionIdList_.setInt(index, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 enabled_option_id_list = 13;</code>
+       * <code>repeated uint32 enabled_option_id_list = 11;</code>
        * @param value The enabledOptionIdList to add.
        * @return This builder for chaining.
        */
@@ -770,12 +746,12 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
 
         ensureEnabledOptionIdListIsMutable();
         enabledOptionIdList_.addInt(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 enabled_option_id_list = 13;</code>
+       * <code>repeated uint32 enabled_option_id_list = 11;</code>
        * @param values The enabledOptionIdList to add.
        * @return This builder for chaining.
        */
@@ -784,17 +760,49 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
         ensureEnabledOptionIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, enabledOptionIdList_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 enabled_option_id_list = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEnabledOptionIdList() {
+        enabledOptionIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 13;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 13;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 enabled_option_id_list = 13;</code>
+       * <code>int32 retcode = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEnabledOptionIdList() {
-        enabledOptionIdList_ = emptyIntList();
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000004);
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -865,10 +873,10 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
   static {
     java.lang.String[] descriptorData = {
       "\n&GetReliquaryLockGeneralOptionRsp.proto" +
-      "\"{\n GetReliquaryLockGeneralOptionRsp\022\017\n\007" +
-      "retcode\030\001 \001(\005\022&\n\036disabled_reliquary_set_" +
-      "id_list\030\005 \003(\r\022\036\n\026enabled_option_id_list\030" +
-      "\r \003(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "\"{\n GetReliquaryLockGeneralOptionRsp\022&\n\036" +
+      "disabled_reliquary_set_id_list\030\n \003(\r\022\036\n\026" +
+      "enabled_option_id_list\030\013 \003(\r\022\017\n\007retcode\030" +
+      "\r \001(\005B\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -880,7 +888,7 @@ public final class GetReliquaryLockGeneralOptionRspOuterClass extends com.google
     internal_static_GetReliquaryLockGeneralOptionRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetReliquaryLockGeneralOptionRsp_descriptor,
-        new java.lang.String[] { "Retcode", "DisabledReliquarySetIdList", "EnabledOptionIdList", });
+        new java.lang.String[] { "DisabledReliquarySetIdList", "EnabledOptionIdList", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

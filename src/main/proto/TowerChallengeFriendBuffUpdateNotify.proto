@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FriendBrief.proto";
+
+// CmdId: 21819
+message TowerChallengeFriendBuffUpdateNotify {
+  uint32 DPHHGNIGLDD = 2;
+  uint32 level_id = 11;
+  FriendBrief _friend_brief = 13;
+}

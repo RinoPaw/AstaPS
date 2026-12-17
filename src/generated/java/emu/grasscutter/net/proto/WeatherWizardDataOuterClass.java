@@ -31,7 +31,7 @@ public final class WeatherWizardDataOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 shield_value = 7;</code>
+     * <code>uint32 shield_value = 9;</code>
      * @return The shieldValue.
      */
     int getShieldValue();
@@ -78,10 +78,10 @@ public final class WeatherWizardDataOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData.class, emu.grasscutter.net.proto.WeatherWizardDataOuterClass.WeatherWizardData.Builder.class);
     }
 
-    public static final int SHIELD_VALUE_FIELD_NUMBER = 7;
+    public static final int SHIELD_VALUE_FIELD_NUMBER = 9;
     private int shieldValue_ = 0;
     /**
-     * <code>uint32 shield_value = 7;</code>
+     * <code>uint32 shield_value = 9;</code>
      * @return The shieldValue.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class WeatherWizardDataOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (shieldValue_ != 0) {
-        output.writeUInt32(7, shieldValue_);
+        output.writeUInt32(9, shieldValue_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class WeatherWizardDataOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (shieldValue_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, shieldValue_);
+          .computeUInt32Size(9, shieldValue_);
       }
       return size;
     }
@@ -362,11 +362,11 @@ public final class WeatherWizardDataOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 72: {
                 shieldValue_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +386,7 @@ public final class WeatherWizardDataOuterClass extends com.google.protobuf.Gener
 
       private int shieldValue_ ;
       /**
-       * <code>uint32 shield_value = 7;</code>
+       * <code>uint32 shield_value = 9;</code>
        * @return The shieldValue.
        */
       @java.lang.Override
@@ -394,7 +394,7 @@ public final class WeatherWizardDataOuterClass extends com.google.protobuf.Gener
         return shieldValue_;
       }
       /**
-       * <code>uint32 shield_value = 7;</code>
+       * <code>uint32 shield_value = 9;</code>
        * @param value The shieldValue to set.
        * @return This builder for chaining.
        */
@@ -406,7 +406,7 @@ public final class WeatherWizardDataOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 shield_value = 7;</code>
+       * <code>uint32 shield_value = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearShieldValue() {
@@ -482,7 +482,7 @@ public final class WeatherWizardDataOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027WeatherWizardData.proto\")\n\021WeatherWiza" +
-      "rdData\022\024\n\014shield_value\030\007 \001(\rB\033\n\031emu.gras" +
+      "rdData\022\024\n\014shield_value\030\t \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

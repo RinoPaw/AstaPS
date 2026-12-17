@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message ActivityShopSheetInfo {
-  uint32 end_time = 8;
-  uint32 begin_time = 6;
-  uint32 sheet_id = 4;
+  uint32 end_time = 9;
+  uint32 sheet_id = 11;
+  uint32 begin_time = 15;
 }

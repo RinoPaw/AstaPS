@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "_BeyondMaterialDeleteInfo.proto";
 
 message _BeyondMaterial {
-  _BeyondMaterialDeleteInfo delete_info = 2;
   uint32 count = 1;
+  _BeyondMaterialDeleteInfo delete_info = 2;
 }

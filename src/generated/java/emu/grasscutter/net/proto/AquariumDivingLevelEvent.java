@@ -31,17 +31,17 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _event_param_list = 15;</code>
+     * <code>repeated uint32 _event_param_list = 6;</code>
      * @return A list containing the eventParamList.
      */
     java.util.List<java.lang.Integer> getEventParamListList();
     /**
-     * <code>repeated uint32 _event_param_list = 15;</code>
+     * <code>repeated uint32 _event_param_list = 6;</code>
      * @return The count of eventParamList.
      */
     int getEventParamListCount();
     /**
-     * <code>repeated uint32 _event_param_list = 15;</code>
+     * <code>repeated uint32 _event_param_list = 6;</code>
      * @param index The index of the element to return.
      * @return The eventParamList at the given index.
      */
@@ -54,12 +54,12 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
     int getLevelId();
 
     /**
-     * <code>._AquariumDivingLevelEventType event_type = 14;</code>
+     * <code>._AquariumDivingLevelEventType event_type = 12;</code>
      * @return The enum numeric value on the wire for eventType.
      */
     int getEventTypeValue();
     /**
-     * <code>._AquariumDivingLevelEventType event_type = 14;</code>
+     * <code>._AquariumDivingLevelEventType event_type = 12;</code>
      * @return The eventType.
      */
     emu.grasscutter.net.proto.AquariumDivingLevelEventType._AquariumDivingLevelEventType getEventType();
@@ -108,12 +108,12 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.AquariumDivingLevelEvent._AquariumDivingLevelEvent.class, emu.grasscutter.net.proto.AquariumDivingLevelEvent._AquariumDivingLevelEvent.Builder.class);
     }
 
-    public static final int _EVENT_PARAM_LIST_FIELD_NUMBER = 15;
+    public static final int _EVENT_PARAM_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList EventParamList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 _event_param_list = 15;</code>
+     * <code>repeated uint32 _event_param_list = 6;</code>
      * @return A list containing the eventParamList.
      */
     @java.lang.Override
@@ -122,14 +122,14 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
       return EventParamList_;
     }
     /**
-     * <code>repeated uint32 _event_param_list = 15;</code>
+     * <code>repeated uint32 _event_param_list = 6;</code>
      * @return The count of eventParamList.
      */
     public int getEventParamListCount() {
       return EventParamList_.size();
     }
     /**
-     * <code>repeated uint32 _event_param_list = 15;</code>
+     * <code>repeated uint32 _event_param_list = 6;</code>
      * @param index The index of the element to return.
      * @return The eventParamList at the given index.
      */
@@ -149,17 +149,17 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
       return levelId_;
     }
 
-    public static final int EVENT_TYPE_FIELD_NUMBER = 14;
+    public static final int EVENT_TYPE_FIELD_NUMBER = 12;
     private int eventType_ = 0;
     /**
-     * <code>._AquariumDivingLevelEventType event_type = 14;</code>
+     * <code>._AquariumDivingLevelEventType event_type = 12;</code>
      * @return The enum numeric value on the wire for eventType.
      */
     @java.lang.Override public int getEventTypeValue() {
       return eventType_;
     }
     /**
-     * <code>._AquariumDivingLevelEventType event_type = 14;</code>
+     * <code>._AquariumDivingLevelEventType event_type = 12;</code>
      * @return The eventType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.AquariumDivingLevelEventType._AquariumDivingLevelEventType getEventType() {
@@ -182,31 +182,23 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (levelId_ != 0) {
-        output.writeUInt32(7, levelId_);
-      }
-      if (eventType_ != emu.grasscutter.net.proto.AquariumDivingLevelEventType._AquariumDivingLevelEventType._AquariumDivingLevelEventType_AQUARIUM_DIVING_LEVEL_EVENT_NONE.getNumber()) {
-        output.writeEnum(14, eventType_);
-      }
       if (getEventParamListList().size() > 0) {
-        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(EventParamListMemoizedSerializedSize);
       }
       for (int i = 0; i < EventParamList_.size(); i++) {
         output.writeUInt32NoTag(EventParamList_.getInt(i));
       }
+      if (levelId_ != 0) {
+        output.writeUInt32(7, levelId_);
+      }
+      if (eventType_ != emu.grasscutter.net.proto.AquariumDivingLevelEventType._AquariumDivingLevelEventType._AquariumDivingLevelEventType_AQUARIUM_DIVING_LEVEL_EVENT_NONE.getNumber()) {
+        output.writeEnum(12, eventType_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, levelId_);
-      }
-      if (eventType_ != emu.grasscutter.net.proto.AquariumDivingLevelEventType._AquariumDivingLevelEventType._AquariumDivingLevelEventType_AQUARIUM_DIVING_LEVEL_EVENT_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, eventType_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < EventParamList_.size(); i++) {
@@ -220,6 +212,14 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
               .computeInt32SizeNoTag(dataSize);
         }
         EventParamListMemoizedSerializedSize = dataSize;
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, levelId_);
+      }
+      if (eventType_ != emu.grasscutter.net.proto.AquariumDivingLevelEventType._AquariumDivingLevelEventType._AquariumDivingLevelEventType_AQUARIUM_DIVING_LEVEL_EVENT_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(12, eventType_);
       }
       return size;
     }
@@ -501,23 +501,13 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 56: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 112: {
-                eventType_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
-              case 120: {
+              case 48: {
                 int v = input.readUInt32();
                 ensureEventParamListIsMutable();
                 EventParamList_.addInt(v);
                 break;
-              } // case 120
-              case 122: {
+              } // case 48
+              case 50: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEventParamListIsMutable();
@@ -526,7 +516,17 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
                 }
                 input.popLimit(limit);
                 break;
-              } // case 122
+              } // case 50
+              case 56: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 96: {
+                eventType_ = input.readEnum();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -552,7 +552,7 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 _event_param_list = 15;</code>
+       * <code>repeated uint32 _event_param_list = 6;</code>
        * @return A list containing the eventParamList.
        */
       public java.util.List<java.lang.Integer>
@@ -561,14 +561,14 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
         return EventParamList_;
       }
       /**
-       * <code>repeated uint32 _event_param_list = 15;</code>
+       * <code>repeated uint32 _event_param_list = 6;</code>
        * @return The count of eventParamList.
        */
       public int getEventParamListCount() {
         return EventParamList_.size();
       }
       /**
-       * <code>repeated uint32 _event_param_list = 15;</code>
+       * <code>repeated uint32 _event_param_list = 6;</code>
        * @param index The index of the element to return.
        * @return The eventParamList at the given index.
        */
@@ -576,7 +576,7 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
         return EventParamList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 _event_param_list = 15;</code>
+       * <code>repeated uint32 _event_param_list = 6;</code>
        * @param index The index to set the value at.
        * @param value The eventParamList to set.
        * @return This builder for chaining.
@@ -591,7 +591,7 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 _event_param_list = 15;</code>
+       * <code>repeated uint32 _event_param_list = 6;</code>
        * @param value The eventParamList to add.
        * @return This builder for chaining.
        */
@@ -604,7 +604,7 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 _event_param_list = 15;</code>
+       * <code>repeated uint32 _event_param_list = 6;</code>
        * @param values The eventParamList to add.
        * @return This builder for chaining.
        */
@@ -618,7 +618,7 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 _event_param_list = 15;</code>
+       * <code>repeated uint32 _event_param_list = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventParamList() {
@@ -662,14 +662,14 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
 
       private int eventType_ = 0;
       /**
-       * <code>._AquariumDivingLevelEventType event_type = 14;</code>
+       * <code>._AquariumDivingLevelEventType event_type = 12;</code>
        * @return The enum numeric value on the wire for eventType.
        */
       @java.lang.Override public int getEventTypeValue() {
         return eventType_;
       }
       /**
-       * <code>._AquariumDivingLevelEventType event_type = 14;</code>
+       * <code>._AquariumDivingLevelEventType event_type = 12;</code>
        * @param value The enum numeric value on the wire for eventType to set.
        * @return This builder for chaining.
        */
@@ -680,7 +680,7 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._AquariumDivingLevelEventType event_type = 14;</code>
+       * <code>._AquariumDivingLevelEventType event_type = 12;</code>
        * @return The eventType.
        */
       @java.lang.Override
@@ -689,7 +689,7 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
         return result == null ? emu.grasscutter.net.proto.AquariumDivingLevelEventType._AquariumDivingLevelEventType.UNRECOGNIZED : result;
       }
       /**
-       * <code>._AquariumDivingLevelEventType event_type = 14;</code>
+       * <code>._AquariumDivingLevelEventType event_type = 12;</code>
        * @param value The eventType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -702,7 +702,7 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>._AquariumDivingLevelEventType event_type = 14;</code>
+       * <code>._AquariumDivingLevelEventType event_type = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEventType() {
@@ -780,7 +780,7 @@ public final class AquariumDivingLevelEvent extends com.google.protobuf.Generate
       "\n\037_AquariumDivingLevelEvent.proto\032#_Aqua" +
       "riumDivingLevelEventType.proto\"|\n\031_Aquar" +
       "iumDivingLevelEvent\022\031\n\021_event_param_list" +
-      "\030\017 \003(\r\022\020\n\010level_id\030\007 \001(\r\0222\n\nevent_type\030\016" +
+      "\030\006 \003(\r\022\020\n\010level_id\030\007 \001(\r\0222\n\nevent_type\030\014" +
       " \001(\0162\036._AquariumDivingLevelEventTypeB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };

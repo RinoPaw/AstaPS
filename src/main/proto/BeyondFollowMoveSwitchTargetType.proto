@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondFollowMoveSwitchTargetType {
+  BeyondFollowMoveSwitchTargetType_NONE = 0;
+  BeyondFollowMoveSwitchTargetType_BY_TIME = 1;
+  BeyondFollowMoveSwitchTargetType_BY_SPEED = 2;
+}

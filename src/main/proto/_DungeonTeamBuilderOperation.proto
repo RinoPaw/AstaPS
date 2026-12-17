@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_InviteOp.proto";
+import "_KickOp.proto";
+import "_LeaveOp.proto";
+import "_ReplyOp.proto";
+import "_SetPlayerStateOp.proto";
+import "_SetTeamOp.proto";
+
+message _DungeonTeamBuilderOperation {
+  oneof detail {
+    _InviteOp invite_op = 1;
+    _LeaveOp leave_op = 2;
+    _KickOp kick_op = 3;
+    _ReplyOp reply_op = 4;
+    _SetTeamOp set_team_op = 5;
+    _SetPlayerStateOp set_player_state_op = 6;
+  }
+}

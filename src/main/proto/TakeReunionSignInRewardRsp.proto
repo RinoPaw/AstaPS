@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReunionSignInInfo.proto";
+
+// CmdId: 24532
+message TakeReunionSignInRewardRsp {
+  int32 retcode = 6;
+  ReunionSignInInfo sign_in_info = 12;
+}

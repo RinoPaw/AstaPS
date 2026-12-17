@@ -31,13 +31,7 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 5;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>bool is_in_mp_mode = 2;</code>
+     * <code>bool is_in_mp_mode = 10;</code>
      * @return The isInMpMode.
      */
     boolean getIsInMpMode();
@@ -47,8 +41,18 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
      * @return The quitMpValidTime.
      */
     int getQuitMpValidTime();
+
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 9820
+   * </pre>
+   *
    * Protobuf type {@code GetWorldMpInfoRsp}
    */
   public static final class GetWorldMpInfoRsp extends
@@ -90,21 +94,10 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.GetWorldMpInfoRspOuterClass.GetWorldMpInfoRsp.class, emu.grasscutter.net.proto.GetWorldMpInfoRspOuterClass.GetWorldMpInfoRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 5;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 5;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int IS_IN_MP_MODE_FIELD_NUMBER = 2;
+    public static final int IS_IN_MP_MODE_FIELD_NUMBER = 10;
     private boolean isInMpMode_ = false;
     /**
-     * <code>bool is_in_mp_mode = 2;</code>
+     * <code>bool is_in_mp_mode = 10;</code>
      * @return The isInMpMode.
      */
     @java.lang.Override
@@ -123,6 +116,17 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       return quitMpValidTime_;
     }
 
+    public static final int RETCODE_FIELD_NUMBER = 14;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -138,13 +142,13 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isInMpMode_ != false) {
-        output.writeBool(2, isInMpMode_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(5, retcode_);
+        output.writeBool(10, isInMpMode_);
       }
       if (quitMpValidTime_ != 0) {
         output.writeUInt32(13, quitMpValidTime_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(14, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +156,15 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (isInMpMode_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isInMpMode_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(5, retcode_);
+          .computeBoolSize(10, isInMpMode_);
       }
       if (quitMpValidTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, quitMpValidTime_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(14, retcode_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.GetWorldMpInfoRspOuterClass.GetWorldMpInfoRsp other = (emu.grasscutter.net.proto.GetWorldMpInfoRspOuterClass.GetWorldMpInfoRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getIsInMpMode()
           != other.getIsInMpMode()) return false;
       if (getQuitMpValidTime()
           != other.getQuitMpValidTime()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +207,13 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + IS_IN_MP_MODE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsInMpMode());
       hash = (37 * hash) + QUIT_MP_VALID_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getQuitMpValidTime();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -308,6 +312,10 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9820
+     * </pre>
+     *
      * Protobuf type {@code GetWorldMpInfoRsp}
      */
     public static final class Builder extends
@@ -341,9 +349,9 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         isInMpMode_ = false;
         quitMpValidTime_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -378,13 +386,13 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.GetWorldMpInfoRspOuterClass.GetWorldMpInfoRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isInMpMode_ = isInMpMode_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.quitMpValidTime_ = quitMpValidTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.retcode_ = retcode_;
         }
       }
 
@@ -400,14 +408,14 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetWorldMpInfoRspOuterClass.GetWorldMpInfoRsp other) {
         if (other == emu.grasscutter.net.proto.GetWorldMpInfoRspOuterClass.GetWorldMpInfoRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getIsInMpMode() != false) {
           setIsInMpMode(other.getIsInMpMode());
         }
         if (other.getQuitMpValidTime() != 0) {
           setQuitMpValidTime(other.getQuitMpValidTime());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,21 +441,21 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 80: {
                 isInMpMode_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 40: {
-                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 80
               case 104: {
                 quitMpValidTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 104
+              case 112: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -465,41 +473,9 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 5;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 5;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean isInMpMode_ ;
       /**
-       * <code>bool is_in_mp_mode = 2;</code>
+       * <code>bool is_in_mp_mode = 10;</code>
        * @return The isInMpMode.
        */
       @java.lang.Override
@@ -507,23 +483,23 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
         return isInMpMode_;
       }
       /**
-       * <code>bool is_in_mp_mode = 2;</code>
+       * <code>bool is_in_mp_mode = 10;</code>
        * @param value The isInMpMode to set.
        * @return This builder for chaining.
        */
       public Builder setIsInMpMode(boolean value) {
 
         isInMpMode_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_in_mp_mode = 2;</code>
+       * <code>bool is_in_mp_mode = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsInMpMode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         isInMpMode_ = false;
         onChanged();
         return this;
@@ -546,7 +522,7 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
       public Builder setQuitMpValidTime(int value) {
 
         quitMpValidTime_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +531,40 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearQuitMpValidTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         quitMpValidTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +635,8 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027GetWorldMpInfoRsp.proto\"W\n\021GetWorldMpI" +
-      "nfoRsp\022\017\n\007retcode\030\005 \001(\005\022\025\n\ris_in_mp_mode" +
-      "\030\002 \001(\010\022\032\n\022quit_mp_valid_time\030\r \001(\rB\033\n\031em" +
+      "nfoRsp\022\025\n\ris_in_mp_mode\030\n \001(\010\022\032\n\022quit_mp" +
+      "_valid_time\030\r \001(\r\022\017\n\007retcode\030\016 \001(\005B\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class GetWorldMpInfoRspOuterClass extends com.google.protobuf.Gener
     internal_static_GetWorldMpInfoRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetWorldMpInfoRsp_descriptor,
-        new java.lang.String[] { "Retcode", "IsInMpMode", "QuitMpValidTime", });
+        new java.lang.String[] { "IsInMpMode", "QuitMpValidTime", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

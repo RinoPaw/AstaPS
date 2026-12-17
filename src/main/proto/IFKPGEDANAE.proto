@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_TowerChallengeExtraBrief.proto";
+
+message IFKPGEDANAE {
+  uint32 level_id = 6;
+  uint32 play_type = 8;
+  oneof detail {
+    _TowerChallengeExtraBrief tower_challenge_extra_brief = 958;
+  }
+}

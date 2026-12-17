@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalMonsterPatrolRouteData.proto";
+
+message BeyondLocalMonsterPatrolRouteBehaviourData {
+  int32 init_route_id = 1;
+  repeated BeyondLocalMonsterPatrolRouteData DDBPHFLEMMB = 2;
+}

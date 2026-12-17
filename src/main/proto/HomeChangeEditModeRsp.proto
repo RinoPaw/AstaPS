@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 5725
 message HomeChangeEditModeRsp {
-  int32 retcode = 1;
-  bool is_enter_edit_mode = 10;
+  bool is_enter_edit_mode = 6;
+  int32 retcode = 12;
 }

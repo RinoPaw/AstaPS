@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ChatEmojiCollectionData.proto";
 
+// CmdId: 22022
 message SetChatEmojiCollectionReq {
-  ChatEmojiCollectionData chat_emoji_collection_data = 2;
+  ChatEmojiCollectionData chat_emoji_collection_data = 15;
 }

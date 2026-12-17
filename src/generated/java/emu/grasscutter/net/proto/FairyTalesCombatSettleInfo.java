@@ -31,31 +31,10 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-     * @return Whether the iEAJFKDOABH field is set.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
-    boolean hasIEAJFKDOABH();
-    /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-     * @return The iEAJFKDOABH.
-     */
-    emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB getIEAJFKDOABH();
-    /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-     */
-    emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder getIEAJFKDOABHOrBuilder();
-
-    /**
-     * <code>uint32 total_score = 4;</code>
-     * @return The totalScore.
-     */
-    int getTotalScore();
-
-    /**
-     * <code>uint32 difficulty = 3;</code>
-     * @return The difficulty.
-     */
-    int getDifficulty();
+    int getLevelId();
 
     /**
      * <code>bool is_new_record = 2;</code>
@@ -64,10 +43,31 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>uint32 difficulty = 3;</code>
+     * @return The difficulty.
      */
-    int getLevelId();
+    int getDifficulty();
+
+    /**
+     * <code>uint32 total_score = 4;</code>
+     * @return The totalScore.
+     */
+    int getTotalScore();
+
+    /**
+     * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+     * @return Whether the mKAJMHCDKOA field is set.
+     */
+    boolean hasMKAJMHCDKOA();
+    /**
+     * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+     * @return The mKAJMHCDKOA.
+     */
+    emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC getMKAJMHCDKOA();
+    /**
+     * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+     */
+    emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFCOrBuilder getMKAJMHCDKOAOrBuilder();
   }
   /**
    * Protobuf type {@code _FairyTalesCombatSettleInfo}
@@ -112,52 +112,15 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int IEAJFKDOABH_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB iEAJFKDOABH_;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
     /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-     * @return Whether the iEAJFKDOABH field is set.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public boolean hasIEAJFKDOABH() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-     * @return The iEAJFKDOABH.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB getIEAJFKDOABH() {
-      return iEAJFKDOABH_ == null ? emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.getDefaultInstance() : iEAJFKDOABH_;
-    }
-    /**
-     * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder getIEAJFKDOABHOrBuilder() {
-      return iEAJFKDOABH_ == null ? emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.getDefaultInstance() : iEAJFKDOABH_;
-    }
-
-    public static final int TOTAL_SCORE_FIELD_NUMBER = 4;
-    private int totalScore_ = 0;
-    /**
-     * <code>uint32 total_score = 4;</code>
-     * @return The totalScore.
-     */
-    @java.lang.Override
-    public int getTotalScore() {
-      return totalScore_;
-    }
-
-    public static final int DIFFICULTY_FIELD_NUMBER = 3;
-    private int difficulty_ = 0;
-    /**
-     * <code>uint32 difficulty = 3;</code>
-     * @return The difficulty.
-     */
-    @java.lang.Override
-    public int getDifficulty() {
-      return difficulty_;
+    public int getLevelId() {
+      return levelId_;
     }
 
     public static final int IS_NEW_RECORD_FIELD_NUMBER = 2;
@@ -171,15 +134,52 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       return isNewRecord_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
+    public static final int DIFFICULTY_FIELD_NUMBER = 3;
+    private int difficulty_ = 0;
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>uint32 difficulty = 3;</code>
+     * @return The difficulty.
      */
     @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
+    public int getDifficulty() {
+      return difficulty_;
+    }
+
+    public static final int TOTAL_SCORE_FIELD_NUMBER = 4;
+    private int totalScore_ = 0;
+    /**
+     * <code>uint32 total_score = 4;</code>
+     * @return The totalScore.
+     */
+    @java.lang.Override
+    public int getTotalScore() {
+      return totalScore_;
+    }
+
+    public static final int MKAJMHCDKOA_FIELD_NUMBER = 5;
+    private emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC mKAJMHCDKOA_;
+    /**
+     * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+     * @return Whether the mKAJMHCDKOA field is set.
+     */
+    @java.lang.Override
+    public boolean hasMKAJMHCDKOA() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+     * @return The mKAJMHCDKOA.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC getMKAJMHCDKOA() {
+      return mKAJMHCDKOA_ == null ? emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.getDefaultInstance() : mKAJMHCDKOA_;
+    }
+    /**
+     * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFCOrBuilder getMKAJMHCDKOAOrBuilder() {
+      return mKAJMHCDKOA_ == null ? emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.getDefaultInstance() : mKAJMHCDKOA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -209,7 +209,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         output.writeUInt32(4, totalScore_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getIEAJFKDOABH());
+        output.writeMessage(5, getMKAJMHCDKOA());
       }
       getUnknownFields().writeTo(output);
     }
@@ -233,7 +233,7 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getIEAJFKDOABH());
+          .computeMessageSize(5, getMKAJMHCDKOA());
       }
       return size;
     }
@@ -259,19 +259,19 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.FairyTalesCombatSettleInfo._FairyTalesCombatSettleInfo other = (emu.grasscutter.net.proto.FairyTalesCombatSettleInfo._FairyTalesCombatSettleInfo) obj;
 
-      if (hasIEAJFKDOABH() != other.hasIEAJFKDOABH()) return false;
-      if (hasIEAJFKDOABH()) {
-        if (!getIEAJFKDOABH()
-            .equals(other.getIEAJFKDOABH())) return false;
-      }
-      if (getTotalScore()
-          != other.getTotalScore()) return false;
-      if (getDifficulty()
-          != other.getDifficulty()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (getDifficulty()
+          != other.getDifficulty()) return false;
+      if (getTotalScore()
+          != other.getTotalScore()) return false;
+      if (hasMKAJMHCDKOA() != other.hasMKAJMHCDKOA()) return false;
+      if (hasMKAJMHCDKOA()) {
+        if (!getMKAJMHCDKOA()
+            .equals(other.getMKAJMHCDKOA())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -283,19 +283,19 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasIEAJFKDOABH()) {
-        hash = (37 * hash) + IEAJFKDOABH_FIELD_NUMBER;
-        hash = (53 * hash) + getIEAJFKDOABH().hashCode();
-      }
-      hash = (37 * hash) + TOTAL_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalScore();
-      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficulty();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficulty();
+      hash = (37 * hash) + TOTAL_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalScore();
+      if (hasMKAJMHCDKOA()) {
+        hash = (37 * hash) + MKAJMHCDKOA_FIELD_NUMBER;
+        hash = (53 * hash) + getMKAJMHCDKOA().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -426,22 +426,22 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetIEAJFKDOABHFieldBuilder();
+          internalGetMKAJMHCDKOAFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iEAJFKDOABH_ = null;
-        if (iEAJFKDOABHBuilder_ != null) {
-          iEAJFKDOABHBuilder_.dispose();
-          iEAJFKDOABHBuilder_ = null;
-        }
-        totalScore_ = 0;
-        difficulty_ = 0;
-        isNewRecord_ = false;
         levelId_ = 0;
+        isNewRecord_ = false;
+        difficulty_ = 0;
+        totalScore_ = 0;
+        mKAJMHCDKOA_ = null;
+        if (mKAJMHCDKOABuilder_ != null) {
+          mKAJMHCDKOABuilder_.dispose();
+          mKAJMHCDKOABuilder_ = null;
+        }
         return this;
       }
 
@@ -475,24 +475,24 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.FairyTalesCombatSettleInfo._FairyTalesCombatSettleInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.iEAJFKDOABH_ = iEAJFKDOABHBuilder_ == null
-              ? iEAJFKDOABH_
-              : iEAJFKDOABHBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.totalScore_ = totalScore_;
+          result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.difficulty_ = difficulty_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+          result.totalScore_ = totalScore_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.levelId_ = levelId_;
+          result.mKAJMHCDKOA_ = mKAJMHCDKOABuilder_ == null
+              ? mKAJMHCDKOA_
+              : mKAJMHCDKOABuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -509,20 +509,20 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FairyTalesCombatSettleInfo._FairyTalesCombatSettleInfo other) {
         if (other == emu.grasscutter.net.proto.FairyTalesCombatSettleInfo._FairyTalesCombatSettleInfo.getDefaultInstance()) return this;
-        if (other.hasIEAJFKDOABH()) {
-          mergeIEAJFKDOABH(other.getIEAJFKDOABH());
-        }
-        if (other.getTotalScore() != 0) {
-          setTotalScore(other.getTotalScore());
-        }
-        if (other.getDifficulty() != 0) {
-          setDifficulty(other.getDifficulty());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
+        if (other.getDifficulty() != 0) {
+          setDifficulty(other.getDifficulty());
+        }
+        if (other.getTotalScore() != 0) {
+          setTotalScore(other.getTotalScore());
+        }
+        if (other.hasMKAJMHCDKOA()) {
+          mergeMKAJMHCDKOA(other.getMKAJMHCDKOA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -550,12 +550,12 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -565,16 +565,16 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
               } // case 24
               case 32: {
                 totalScore_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 160002: {
+              case 42: {
                 input.readMessage(
-                    internalGetIEAJFKDOABHFieldBuilder().getBuilder(),
+                    internalGetMKAJMHCDKOAFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 160002
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -592,153 +592,66 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB iEAJFKDOABH_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder> iEAJFKDOABHBuilder_;
+      private int levelId_ ;
       /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-       * @return Whether the iEAJFKDOABH field is set.
-       */
-      public boolean hasIEAJFKDOABH() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-       * @return The iEAJFKDOABH.
-       */
-      public emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB getIEAJFKDOABH() {
-        if (iEAJFKDOABHBuilder_ == null) {
-          return iEAJFKDOABH_ == null ? emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.getDefaultInstance() : iEAJFKDOABH_;
-        } else {
-          return iEAJFKDOABHBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-       */
-      public Builder setIEAJFKDOABH(emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB value) {
-        if (iEAJFKDOABHBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          iEAJFKDOABH_ = value;
-        } else {
-          iEAJFKDOABHBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-       */
-      public Builder setIEAJFKDOABH(
-          emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder builderForValue) {
-        if (iEAJFKDOABHBuilder_ == null) {
-          iEAJFKDOABH_ = builderForValue.build();
-        } else {
-          iEAJFKDOABHBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-       */
-      public Builder mergeIEAJFKDOABH(emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB value) {
-        if (iEAJFKDOABHBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            iEAJFKDOABH_ != null &&
-            iEAJFKDOABH_ != emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.getDefaultInstance()) {
-            getIEAJFKDOABHBuilder().mergeFrom(value);
-          } else {
-            iEAJFKDOABH_ = value;
-          }
-        } else {
-          iEAJFKDOABHBuilder_.mergeFrom(value);
-        }
-        if (iEAJFKDOABH_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-       */
-      public Builder clearIEAJFKDOABH() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        iEAJFKDOABH_ = null;
-        if (iEAJFKDOABHBuilder_ != null) {
-          iEAJFKDOABHBuilder_.dispose();
-          iEAJFKDOABHBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder getIEAJFKDOABHBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetIEAJFKDOABHFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder getIEAJFKDOABHOrBuilder() {
-        if (iEAJFKDOABHBuilder_ != null) {
-          return iEAJFKDOABHBuilder_.getMessageOrBuilder();
-        } else {
-          return iEAJFKDOABH_ == null ?
-              emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.getDefaultInstance() : iEAJFKDOABH_;
-        }
-      }
-      /**
-       * <code>.NMBMNBEAFOB IEAJFKDOABH = 20000;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder> 
-          internalGetIEAJFKDOABHFieldBuilder() {
-        if (iEAJFKDOABHBuilder_ == null) {
-          iEAJFKDOABHBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOB.Builder, emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.NMBMNBEAFOBOrBuilder>(
-                  getIEAJFKDOABH(),
-                  getParentForChildren(),
-                  isClean());
-          iEAJFKDOABH_ = null;
-        }
-        return iEAJFKDOABHBuilder_;
-      }
-
-      private int totalScore_ ;
-      /**
-       * <code>uint32 total_score = 4;</code>
-       * @return The totalScore.
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
        */
       @java.lang.Override
-      public int getTotalScore() {
-        return totalScore_;
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>uint32 total_score = 4;</code>
-       * @param value The totalScore to set.
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setTotalScore(int value) {
+      public Builder setLevelId(int value) {
 
-        totalScore_ = value;
+        levelId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 2;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 2;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 total_score = 4;</code>
+       * <code>bool is_new_record = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTotalScore() {
+      public Builder clearIsNewRecord() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        totalScore_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -775,68 +688,155 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
         return this;
       }
 
-      private boolean isNewRecord_ ;
+      private int totalScore_ ;
       /**
-       * <code>bool is_new_record = 2;</code>
-       * @return The isNewRecord.
+       * <code>uint32 total_score = 4;</code>
+       * @return The totalScore.
        */
       @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
+      public int getTotalScore() {
+        return totalScore_;
       }
       /**
-       * <code>bool is_new_record = 2;</code>
-       * @param value The isNewRecord to set.
+       * <code>uint32 total_score = 4;</code>
+       * @param value The totalScore to set.
        * @return This builder for chaining.
        */
-      public Builder setIsNewRecord(boolean value) {
+      public Builder setTotalScore(int value) {
 
-        isNewRecord_ = value;
+        totalScore_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>uint32 total_score = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsNewRecord() {
+      public Builder clearTotalScore() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        isNewRecord_ = false;
+        totalScore_ = 0;
         onChanged();
         return this;
       }
 
-      private int levelId_ ;
+      private emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC mKAJMHCDKOA_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC, emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.Builder, emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFCOrBuilder> mKAJMHCDKOABuilder_;
       /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
+       * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+       * @return Whether the mKAJMHCDKOA field is set.
        */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
+      public boolean hasMKAJMHCDKOA() {
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
+       * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+       * @return The mKAJMHCDKOA.
        */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
+      public emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC getMKAJMHCDKOA() {
+        if (mKAJMHCDKOABuilder_ == null) {
+          return mKAJMHCDKOA_ == null ? emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.getDefaultInstance() : mKAJMHCDKOA_;
+        } else {
+          return mKAJMHCDKOABuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+       */
+      public Builder setMKAJMHCDKOA(emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC value) {
+        if (mKAJMHCDKOABuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          mKAJMHCDKOA_ = value;
+        } else {
+          mKAJMHCDKOABuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
+       * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
        */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        levelId_ = 0;
+      public Builder setMKAJMHCDKOA(
+          emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.Builder builderForValue) {
+        if (mKAJMHCDKOABuilder_ == null) {
+          mKAJMHCDKOA_ = builderForValue.build();
+        } else {
+          mKAJMHCDKOABuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+       */
+      public Builder mergeMKAJMHCDKOA(emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC value) {
+        if (mKAJMHCDKOABuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            mKAJMHCDKOA_ != null &&
+            mKAJMHCDKOA_ != emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.getDefaultInstance()) {
+            getMKAJMHCDKOABuilder().mergeFrom(value);
+          } else {
+            mKAJMHCDKOA_ = value;
+          }
+        } else {
+          mKAJMHCDKOABuilder_.mergeFrom(value);
+        }
+        if (mKAJMHCDKOA_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+       */
+      public Builder clearMKAJMHCDKOA() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        mKAJMHCDKOA_ = null;
+        if (mKAJMHCDKOABuilder_ != null) {
+          mKAJMHCDKOABuilder_.dispose();
+          mKAJMHCDKOABuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+       */
+      public emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.Builder getMKAJMHCDKOABuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetMKAJMHCDKOAFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+       */
+      public emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFCOrBuilder getMKAJMHCDKOAOrBuilder() {
+        if (mKAJMHCDKOABuilder_ != null) {
+          return mKAJMHCDKOABuilder_.getMessageOrBuilder();
+        } else {
+          return mKAJMHCDKOA_ == null ?
+              emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.getDefaultInstance() : mKAJMHCDKOA_;
+        }
+      }
+      /**
+       * <code>.GFJPPHICJFC MKAJMHCDKOA = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC, emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.Builder, emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFCOrBuilder> 
+          internalGetMKAJMHCDKOAFieldBuilder() {
+        if (mKAJMHCDKOABuilder_ == null) {
+          mKAJMHCDKOABuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC, emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFC.Builder, emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.GFJPPHICJFCOrBuilder>(
+                  getMKAJMHCDKOA(),
+                  getParentForChildren(),
+                  isClean());
+          mKAJMHCDKOA_ = null;
+        }
+        return mKAJMHCDKOABuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_FairyTalesCombatSettleInfo)
@@ -904,27 +904,26 @@ public final class FairyTalesCombatSettleInfo extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_FairyTalesCombatSettleInfo.proto\032\021NMB" +
-      "MNBEAFOB.proto\"\224\001\n\033_FairyTalesCombatSett" +
-      "leInfo\022#\n\013IEAJFKDOABH\030\240\234\001 \001(\0132\014.NMBMNBEA" +
-      "FOB\022\023\n\013total_score\030\004 \001(\r\022\022\n\ndifficulty\030\003" +
-      " \001(\r\022\025\n\ris_new_record\030\002 \001(\010\022\020\n\010level_id\030" +
-      "\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "\n!_FairyTalesCombatSettleInfo.proto\032\021GFJ" +
+      "PPHICJFC.proto\"\222\001\n\033_FairyTalesCombatSett" +
+      "leInfo\022\020\n\010level_id\030\001 \001(\r\022\025\n\ris_new_recor" +
+      "d\030\002 \001(\010\022\022\n\ndifficulty\030\003 \001(\r\022\023\n\013total_sco" +
+      "re\030\004 \001(\r\022!\n\013MKAJMHCDKOA\030\005 \001(\0132\014.GFJPPHIC" +
+      "JFCB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.getDescriptor(),
         });
     internal_static__FairyTalesCombatSettleInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__FairyTalesCombatSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__FairyTalesCombatSettleInfo_descriptor,
-        new java.lang.String[] { "IEAJFKDOABH", "TotalScore", "Difficulty", "IsNewRecord", "LevelId", });
+        new java.lang.String[] { "LevelId", "IsNewRecord", "Difficulty", "TotalScore", "MKAJMHCDKOA", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.NMBMNBEAFOBOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.GFJPPHICJFCOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

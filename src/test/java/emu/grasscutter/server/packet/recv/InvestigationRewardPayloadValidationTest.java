@@ -30,7 +30,7 @@ import sun.misc.Unsafe;
 
 /**
  * Whole-payload validation at the existing handlers, without accounts or external resources. The
- * 7.2 chapter and target requests use fields 3 and 15.
+ * 7.3 chapter and target requests use fields 13 and 2.
  */
 @ExtendWith(ServerResourceFixture.class)
 final class InvestigationRewardPayloadValidationTest {
@@ -154,8 +154,8 @@ final class InvestigationRewardPayloadValidationTest {
         var cases =
                 List.of(
                         "{id}",
-                        "0802{id}1003",
-                        "0a020001{id}1501020304",
+                        "0802{id}1803",
+                        "0a020001{id}1d01020304",
                         "0b10030c{id}210102030405060708",
                         "{zero}{id}",
                         "{id}{zero}{id}");
@@ -165,16 +165,16 @@ final class InvestigationRewardPayloadValidationTest {
     }
 
     private static String payload(boolean target, String template) {
-        return template.replace("{id}", target ? "78e1d403" : "18914e")
-                .replace("{tag}", target ? "78" : "18")
-                .replace("{zero}", target ? "7800" : "1800")
+        return template.replace("{id}", target ? "10e1d403" : "68914e")
+                .replace("{tag}", target ? "10" : "68")
+                .replace("{zero}", target ? "1000" : "6800")
                 // A length-delimited ID is deliberately followed by an otherwise valid varint.
-                .replace("{wrong}", target ? "7ae1d403" : "1a914e")
-                .replace("{fixed64}", (target ? "79" : "19") + "0000000000000000")
-                .replace("{fixed32}", (target ? "7d" : "1d") + "00000000")
-                .replace("{group}", target ? "7b7c" : "1b1c")
-                .replace("{invalid}", target ? "7e" : "1e")
-                .replace("{end}", target ? "7c" : "1c");
+                .replace("{wrong}", target ? "12e1d403" : "6a914e")
+                .replace("{fixed64}", (target ? "11" : "69") + "0000000000000000")
+                .replace("{fixed32}", (target ? "15" : "6d") + "00000000")
+                .replace("{group}", target ? "1314" : "6b6c")
+                .replace("{invalid}", target ? "16" : "6e")
+                .replace("{end}", target ? "14" : "6c");
     }
 
     @ParameterizedTest(name = "target={0}, malformed={1}")

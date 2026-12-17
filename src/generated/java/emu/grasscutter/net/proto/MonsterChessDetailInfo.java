@@ -31,25 +31,25 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo> 
         getMonsterChessRecordInfoList();
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo getMonsterChessRecordInfo(int index);
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     int getMonsterChessRecordInfoCount();
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfoOrBuilder> 
         getMonsterChessRecordInfoOrBuilderList();
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfoOrBuilder getMonsterChessRecordInfoOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.MonsterChessDetailInfo._MonsterChessDetailInfo.class, emu.grasscutter.net.proto.MonsterChessDetailInfo._MonsterChessDetailInfo.Builder.class);
     }
 
-    public static final int _MONSTER_CHESS_RECORD_INFO_FIELD_NUMBER = 4;
+    public static final int _MONSTER_CHESS_RECORD_INFO_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo> MonsterChessRecordInfo_;
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo> getMonsterChessRecordInfoList() {
       return MonsterChessRecordInfo_;
     }
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
       return MonsterChessRecordInfo_;
     }
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     @java.lang.Override
     public int getMonsterChessRecordInfoCount() {
       return MonsterChessRecordInfo_.size();
     }
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo getMonsterChessRecordInfo(int index) {
       return MonsterChessRecordInfo_.get(index);
     }
     /**
-     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+     * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfoOrBuilder getMonsterChessRecordInfoOrBuilder(
@@ -153,7 +153,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < MonsterChessRecordInfo_.size(); i++) {
-        output.writeMessage(4, MonsterChessRecordInfo_.get(i));
+        output.writeMessage(9, MonsterChessRecordInfo_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 74: {
                 emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.parser(),
@@ -469,7 +469,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
                   MonsterChessRecordInfoBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
           emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo, emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.Builder, emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfoOrBuilder> MonsterChessRecordInfoBuilder_;
 
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo> getMonsterChessRecordInfoList() {
         if (MonsterChessRecordInfoBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public int getMonsterChessRecordInfoCount() {
         if (MonsterChessRecordInfoBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo getMonsterChessRecordInfo(int index) {
         if (MonsterChessRecordInfoBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public Builder setMonsterChessRecordInfo(
           int index, emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo value) {
@@ -545,7 +545,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public Builder setMonsterChessRecordInfo(
           int index, emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public Builder addMonsterChessRecordInfo(emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo value) {
         if (MonsterChessRecordInfoBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public Builder addMonsterChessRecordInfo(
           int index, emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo value) {
@@ -588,7 +588,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public Builder addMonsterChessRecordInfo(
           emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public Builder addMonsterChessRecordInfo(
           int index, emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public Builder addAllMonsterChessRecordInfo(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo> values) {
@@ -631,7 +631,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public Builder clearMonsterChessRecordInfo() {
         if (MonsterChessRecordInfoBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public Builder removeMonsterChessRecordInfo(int index) {
         if (MonsterChessRecordInfoBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.Builder getMonsterChessRecordInfoBuilder(
           int index) {
         return internalGetMonsterChessRecordInfoFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfoOrBuilder getMonsterChessRecordInfoOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfoOrBuilder> 
            getMonsterChessRecordInfoOrBuilderList() {
@@ -685,14 +685,14 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.Builder addMonsterChessRecordInfoBuilder() {
         return internalGetMonsterChessRecordInfoFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.Builder addMonsterChessRecordInfoBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
             index, emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 4;</code>
+       * <code>repeated ._MonsterChessRecordInfo _monster_chess_record_info = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MonsterChessRecordInfo._MonsterChessRecordInfo.Builder> 
            getMonsterChessRecordInfoBuilderList() {
@@ -789,7 +789,7 @@ public final class MonsterChessDetailInfo extends com.google.protobuf.GeneratedF
       "\n\035_MonsterChessDetailInfo.proto\032\035_Monste" +
       "rChessRecordInfo.proto\"W\n\027_MonsterChessD" +
       "etailInfo\022<\n\032_monster_chess_record_info\030" +
-      "\004 \003(\0132\030._MonsterChessRecordInfoB\033\n\031emu.g" +
+      "\t \003(\0132\030._MonsterChessRecordInfoB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

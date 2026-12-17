@@ -14,7 +14,7 @@ public class PacketTakeDailyTaskScoreRewardRsp extends BasePacket {
 
     public PacketTakeDailyTaskScoreRewardRsp(
             int retcode, boolean isClaimDailyAttendance, List<ItemParamData> items) {
-        super(PacketOpcodes.TakeDailyTaskScoreRewardRsp);
+        super(PacketOpcodes._TakeDailyTaskScoreRewardRsp);
 
         var proto =
                 _TakeDailyTaskScoreRewardRsp.newBuilder()

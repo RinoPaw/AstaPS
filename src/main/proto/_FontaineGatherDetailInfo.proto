@@ -2,8 +2,14 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "HGLMBIEIGIN.proto";
+import "FDFPNCJADDE.proto";
 
 message _FontaineGatherDetailInfo {
-  repeated HGLMBIEIGIN stage_info_list = 1;
+  message StageInfoEntry {
+    uint32 stage_id = 1;
+    bool is_open = 2;
+    bool is_finished = 3;
+    repeated FDFPNCJADDE JMIIDHJPNHI = 4;
+  }
+  repeated _FontaineGatherDetailInfo.StageInfoEntry stage_info_list = 1;
 }

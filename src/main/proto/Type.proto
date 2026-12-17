@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum Type {
+  Type_NULL = 0;
+  Type_ACTIVE = 1;
+  Type_PASSIVE = 2;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "VectorPlane.proto";
+
+message _GatherGroupArea {
+  uint32 _item_count = 5;
+  uint32 scene_id = 6;
+  VectorPlane center = 9;
+  uint32 _map_layer_id = 13;
+  float radius = 14;
+}

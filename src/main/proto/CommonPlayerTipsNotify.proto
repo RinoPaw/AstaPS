@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 1900
 message CommonPlayerTipsNotify {
-  repeated string text_map_id_list = 3;
-  uint32 notify_type = 2;
+  uint32 notify_type = 6;
+  repeated string text_map_id_list = 11;
 }

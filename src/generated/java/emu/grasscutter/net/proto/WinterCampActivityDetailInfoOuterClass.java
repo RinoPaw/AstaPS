@@ -31,6 +31,12 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_content_closed = 1;</code>
+     * @return The isContentClosed.
+     */
+    boolean getIsContentClosed();
+
+    /**
      * <code>.WinterCampStageInfo explore_info = 2;</code>
      * @return Whether the exploreInfo field is set.
      */
@@ -44,6 +50,21 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
      * <code>.WinterCampStageInfo explore_info = 2;</code>
      */
     emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder getExploreInfoOrBuilder();
+
+    /**
+     * <code>.WinterCampStageInfo battle_info = 3;</code>
+     * @return Whether the battleInfo field is set.
+     */
+    boolean hasBattleInfo();
+    /**
+     * <code>.WinterCampStageInfo battle_info = 3;</code>
+     * @return The battleInfo.
+     */
+    emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo getBattleInfo();
+    /**
+     * <code>.WinterCampStageInfo battle_info = 3;</code>
+     */
+    emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder getBattleInfoOrBuilder();
 
     /**
      * <code>repeated .WinterCampRaceStageInfo race_info_list = 4;</code>
@@ -70,53 +91,55 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
         int index);
 
     /**
-     * <code>.WinterCampStageInfo battle_info = 3;</code>
-     * @return Whether the battleInfo field is set.
+     * <code>repeated uint32 NLJPALKLBMN = 5;</code>
+     * @return A list containing the nLJPALKLBMN.
      */
-    boolean hasBattleInfo();
+    java.util.List<java.lang.Integer> getNLJPALKLBMNList();
     /**
-     * <code>.WinterCampStageInfo battle_info = 3;</code>
-     * @return The battleInfo.
+     * <code>repeated uint32 NLJPALKLBMN = 5;</code>
+     * @return The count of nLJPALKLBMN.
      */
-    emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo getBattleInfo();
+    int getNLJPALKLBMNCount();
     /**
-     * <code>.WinterCampStageInfo battle_info = 3;</code>
+     * <code>repeated uint32 NLJPALKLBMN = 5;</code>
+     * @param index The index of the element to return.
+     * @return The nLJPALKLBMN at the given index.
      */
-    emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder getBattleInfoOrBuilder();
+    int getNLJPALKLBMN(int index);
 
     /**
-     * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
-     * @return A list containing the lFFBHOJNFDO.
+     * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+     * @return A list containing the kLMHMAKMDMM.
      */
-    java.util.List<java.lang.Integer> getLFFBHOJNFDOList();
+    java.util.List<java.lang.Integer> getKLMHMAKMDMMList();
     /**
-     * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
-     * @return The count of lFFBHOJNFDO.
+     * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+     * @return The count of kLMHMAKMDMM.
      */
-    int getLFFBHOJNFDOCount();
+    int getKLMHMAKMDMMCount();
     /**
-     * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
+     * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
      * @param index The index of the element to return.
-     * @return The lFFBHOJNFDO at the given index.
+     * @return The kLMHMAKMDMM at the given index.
      */
-    int getLFFBHOJNFDO(int index);
+    int getKLMHMAKMDMM(int index);
 
     /**
-     * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-     * @return A list containing the pGGALHOEMKP.
+     * <code>repeated uint32 CBADHEACHFL = 7;</code>
+     * @return A list containing the cBADHEACHFL.
      */
-    java.util.List<java.lang.Integer> getPGGALHOEMKPList();
+    java.util.List<java.lang.Integer> getCBADHEACHFLList();
     /**
-     * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-     * @return The count of pGGALHOEMKP.
+     * <code>repeated uint32 CBADHEACHFL = 7;</code>
+     * @return The count of cBADHEACHFL.
      */
-    int getPGGALHOEMKPCount();
+    int getCBADHEACHFLCount();
     /**
-     * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
+     * <code>repeated uint32 CBADHEACHFL = 7;</code>
      * @param index The index of the element to return.
-     * @return The pGGALHOEMKP at the given index.
+     * @return The cBADHEACHFL at the given index.
      */
-    int getPGGALHOEMKP(int index);
+    int getCBADHEACHFL(int index);
 
     /**
      * <code>repeated .ItemParam used_item_list = 8;</code>
@@ -141,29 +164,6 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getUsedItemListOrBuilder(
         int index);
-
-    /**
-     * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-     * @return A list containing the cNLIGPFPPDC.
-     */
-    java.util.List<java.lang.Integer> getCNLIGPFPPDCList();
-    /**
-     * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-     * @return The count of cNLIGPFPPDC.
-     */
-    int getCNLIGPFPPDCCount();
-    /**
-     * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-     * @param index The index of the element to return.
-     * @return The cNLIGPFPPDC at the given index.
-     */
-    int getCNLIGPFPPDC(int index);
-
-    /**
-     * <code>bool is_content_closed = 1;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
   }
   /**
    * Protobuf type {@code WinterCampActivityDetailInfo}
@@ -188,10 +188,10 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
     }
     private WinterCampActivityDetailInfo() {
       raceInfoList_ = java.util.Collections.emptyList();
-      lFFBHOJNFDO_ = emptyIntList();
-      pGGALHOEMKP_ = emptyIntList();
+      nLJPALKLBMN_ = emptyIntList();
+      kLMHMAKMDMM_ = emptyIntList();
+      cBADHEACHFL_ = emptyIntList();
       usedItemList_ = java.util.Collections.emptyList();
-      cNLIGPFPPDC_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -213,6 +213,17 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
     }
 
     private int bitField0_;
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 1;
+    private boolean isContentClosed_ = false;
+    /**
+     * <code>bool is_content_closed = 1;</code>
+     * @return The isContentClosed.
+     */
+    @java.lang.Override
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
+    }
+
     public static final int EXPLORE_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo exploreInfo_;
     /**
@@ -237,6 +248,32 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
     @java.lang.Override
     public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder getExploreInfoOrBuilder() {
       return exploreInfo_ == null ? emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance() : exploreInfo_;
+    }
+
+    public static final int BATTLE_INFO_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo battleInfo_;
+    /**
+     * <code>.WinterCampStageInfo battle_info = 3;</code>
+     * @return Whether the battleInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasBattleInfo() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.WinterCampStageInfo battle_info = 3;</code>
+     * @return The battleInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo getBattleInfo() {
+      return battleInfo_ == null ? emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance() : battleInfo_;
+    }
+    /**
+     * <code>.WinterCampStageInfo battle_info = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder getBattleInfoOrBuilder() {
+      return battleInfo_ == null ? emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance() : battleInfo_;
     }
 
     public static final int RACE_INFO_LIST_FIELD_NUMBER = 4;
@@ -280,91 +317,95 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       return raceInfoList_.get(index);
     }
 
-    public static final int BATTLE_INFO_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo battleInfo_;
-    /**
-     * <code>.WinterCampStageInfo battle_info = 3;</code>
-     * @return Whether the battleInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasBattleInfo() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.WinterCampStageInfo battle_info = 3;</code>
-     * @return The battleInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo getBattleInfo() {
-      return battleInfo_ == null ? emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance() : battleInfo_;
-    }
-    /**
-     * <code>.WinterCampStageInfo battle_info = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder getBattleInfoOrBuilder() {
-      return battleInfo_ == null ? emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance() : battleInfo_;
-    }
-
-    public static final int LFFBHOJNFDO_FIELD_NUMBER = 20000;
+    public static final int NLJPALKLBMN_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lFFBHOJNFDO_ =
+    private com.google.protobuf.Internal.IntList nLJPALKLBMN_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
-     * @return A list containing the lFFBHOJNFDO.
+     * <code>repeated uint32 NLJPALKLBMN = 5;</code>
+     * @return A list containing the nLJPALKLBMN.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getLFFBHOJNFDOList() {
-      return lFFBHOJNFDO_;
+        getNLJPALKLBMNList() {
+      return nLJPALKLBMN_;
     }
     /**
-     * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
-     * @return The count of lFFBHOJNFDO.
+     * <code>repeated uint32 NLJPALKLBMN = 5;</code>
+     * @return The count of nLJPALKLBMN.
      */
-    public int getLFFBHOJNFDOCount() {
-      return lFFBHOJNFDO_.size();
+    public int getNLJPALKLBMNCount() {
+      return nLJPALKLBMN_.size();
     }
     /**
-     * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
+     * <code>repeated uint32 NLJPALKLBMN = 5;</code>
      * @param index The index of the element to return.
-     * @return The lFFBHOJNFDO at the given index.
+     * @return The nLJPALKLBMN at the given index.
      */
-    public int getLFFBHOJNFDO(int index) {
-      return lFFBHOJNFDO_.getInt(index);
+    public int getNLJPALKLBMN(int index) {
+      return nLJPALKLBMN_.getInt(index);
     }
-    private int lFFBHOJNFDOMemoizedSerializedSize = -1;
+    private int nLJPALKLBMNMemoizedSerializedSize = -1;
 
-    public static final int PGGALHOEMKP_FIELD_NUMBER = 20001;
+    public static final int KLMHMAKMDMM_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList pGGALHOEMKP_ =
+    private com.google.protobuf.Internal.IntList kLMHMAKMDMM_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-     * @return A list containing the pGGALHOEMKP.
+     * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+     * @return A list containing the kLMHMAKMDMM.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getPGGALHOEMKPList() {
-      return pGGALHOEMKP_;
+        getKLMHMAKMDMMList() {
+      return kLMHMAKMDMM_;
     }
     /**
-     * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-     * @return The count of pGGALHOEMKP.
+     * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+     * @return The count of kLMHMAKMDMM.
      */
-    public int getPGGALHOEMKPCount() {
-      return pGGALHOEMKP_.size();
+    public int getKLMHMAKMDMMCount() {
+      return kLMHMAKMDMM_.size();
     }
     /**
-     * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
+     * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
      * @param index The index of the element to return.
-     * @return The pGGALHOEMKP at the given index.
+     * @return The kLMHMAKMDMM at the given index.
      */
-    public int getPGGALHOEMKP(int index) {
-      return pGGALHOEMKP_.getInt(index);
+    public int getKLMHMAKMDMM(int index) {
+      return kLMHMAKMDMM_.getInt(index);
     }
-    private int pGGALHOEMKPMemoizedSerializedSize = -1;
+    private int kLMHMAKMDMMMemoizedSerializedSize = -1;
+
+    public static final int CBADHEACHFL_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList cBADHEACHFL_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 CBADHEACHFL = 7;</code>
+     * @return A list containing the cBADHEACHFL.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getCBADHEACHFLList() {
+      return cBADHEACHFL_;
+    }
+    /**
+     * <code>repeated uint32 CBADHEACHFL = 7;</code>
+     * @return The count of cBADHEACHFL.
+     */
+    public int getCBADHEACHFLCount() {
+      return cBADHEACHFL_.size();
+    }
+    /**
+     * <code>repeated uint32 CBADHEACHFL = 7;</code>
+     * @param index The index of the element to return.
+     * @return The cBADHEACHFL at the given index.
+     */
+    public int getCBADHEACHFL(int index) {
+      return cBADHEACHFL_.getInt(index);
+    }
+    private int cBADHEACHFLMemoizedSerializedSize = -1;
 
     public static final int USED_ITEM_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
@@ -407,47 +448,6 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       return usedItemList_.get(index);
     }
 
-    public static final int CNLIGPFPPDC_FIELD_NUMBER = 20002;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cNLIGPFPPDC_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-     * @return A list containing the cNLIGPFPPDC.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getCNLIGPFPPDCList() {
-      return cNLIGPFPPDC_;
-    }
-    /**
-     * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-     * @return The count of cNLIGPFPPDC.
-     */
-    public int getCNLIGPFPPDCCount() {
-      return cNLIGPFPPDC_.size();
-    }
-    /**
-     * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-     * @param index The index of the element to return.
-     * @return The cNLIGPFPPDC at the given index.
-     */
-    public int getCNLIGPFPPDC(int index) {
-      return cNLIGPFPPDC_.getInt(index);
-    }
-    private int cNLIGPFPPDCMemoizedSerializedSize = -1;
-
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 1;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 1;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -475,29 +475,29 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       for (int i = 0; i < raceInfoList_.size(); i++) {
         output.writeMessage(4, raceInfoList_.get(i));
       }
+      if (getNLJPALKLBMNList().size() > 0) {
+        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(nLJPALKLBMNMemoizedSerializedSize);
+      }
+      for (int i = 0; i < nLJPALKLBMN_.size(); i++) {
+        output.writeUInt32NoTag(nLJPALKLBMN_.getInt(i));
+      }
+      if (getKLMHMAKMDMMList().size() > 0) {
+        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(kLMHMAKMDMMMemoizedSerializedSize);
+      }
+      for (int i = 0; i < kLMHMAKMDMM_.size(); i++) {
+        output.writeUInt32NoTag(kLMHMAKMDMM_.getInt(i));
+      }
+      if (getCBADHEACHFLList().size() > 0) {
+        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(cBADHEACHFLMemoizedSerializedSize);
+      }
+      for (int i = 0; i < cBADHEACHFL_.size(); i++) {
+        output.writeUInt32NoTag(cBADHEACHFL_.getInt(i));
+      }
       for (int i = 0; i < usedItemList_.size(); i++) {
         output.writeMessage(8, usedItemList_.get(i));
-      }
-      if (getLFFBHOJNFDOList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(lFFBHOJNFDOMemoizedSerializedSize);
-      }
-      for (int i = 0; i < lFFBHOJNFDO_.size(); i++) {
-        output.writeUInt32NoTag(lFFBHOJNFDO_.getInt(i));
-      }
-      if (getPGGALHOEMKPList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(pGGALHOEMKPMemoizedSerializedSize);
-      }
-      for (int i = 0; i < pGGALHOEMKP_.size(); i++) {
-        output.writeUInt32NoTag(pGGALHOEMKP_.getInt(i));
-      }
-      if (getCNLIGPFPPDCList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(cNLIGPFPPDCMemoizedSerializedSize);
-      }
-      for (int i = 0; i < cNLIGPFPPDC_.size(); i++) {
-        output.writeUInt32NoTag(cNLIGPFPPDC_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -524,6 +524,48 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
             }
             size += 1 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < nLJPALKLBMN_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(nLJPALKLBMN_.getInt(i));
+        }
+        size += dataSize;
+        if (!getNLJPALKLBMNList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        nLJPALKLBMNMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < kLMHMAKMDMM_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(kLMHMAKMDMM_.getInt(i));
+        }
+        size += dataSize;
+        if (!getKLMHMAKMDMMList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        kLMHMAKMDMMMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < cBADHEACHFL_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(cBADHEACHFL_.getInt(i));
+        }
+        size += dataSize;
+        if (!getCBADHEACHFLList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        cBADHEACHFLMemoizedSerializedSize = dataSize;
+      }
 
           {
             final int count = usedItemList_.size();
@@ -533,48 +575,6 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
             }
             size += 1 * count;
           }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < lFFBHOJNFDO_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lFFBHOJNFDO_.getInt(i));
-        }
-        size += dataSize;
-        if (!getLFFBHOJNFDOList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        lFFBHOJNFDOMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < pGGALHOEMKP_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(pGGALHOEMKP_.getInt(i));
-        }
-        size += dataSize;
-        if (!getPGGALHOEMKPList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        pGGALHOEMKPMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < cNLIGPFPPDC_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(cNLIGPFPPDC_.getInt(i));
-        }
-        size += dataSize;
-        if (!getCNLIGPFPPDCList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        cNLIGPFPPDCMemoizedSerializedSize = dataSize;
-      }
       return size;
     }
     @java.lang.Override
@@ -599,28 +599,28 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.WinterCampActivityDetailInfoOuterClass.WinterCampActivityDetailInfo other = (emu.grasscutter.net.proto.WinterCampActivityDetailInfoOuterClass.WinterCampActivityDetailInfo) obj;
 
+      if (getIsContentClosed()
+          != other.getIsContentClosed()) return false;
       if (hasExploreInfo() != other.hasExploreInfo()) return false;
       if (hasExploreInfo()) {
         if (!getExploreInfo()
             .equals(other.getExploreInfo())) return false;
       }
-      if (!getRaceInfoListList()
-          .equals(other.getRaceInfoListList())) return false;
       if (hasBattleInfo() != other.hasBattleInfo()) return false;
       if (hasBattleInfo()) {
         if (!getBattleInfo()
             .equals(other.getBattleInfo())) return false;
       }
-      if (!getLFFBHOJNFDOList()
-          .equals(other.getLFFBHOJNFDOList())) return false;
-      if (!getPGGALHOEMKPList()
-          .equals(other.getPGGALHOEMKPList())) return false;
+      if (!getRaceInfoListList()
+          .equals(other.getRaceInfoListList())) return false;
+      if (!getNLJPALKLBMNList()
+          .equals(other.getNLJPALKLBMNList())) return false;
+      if (!getKLMHMAKMDMMList()
+          .equals(other.getKLMHMAKMDMMList())) return false;
+      if (!getCBADHEACHFLList()
+          .equals(other.getCBADHEACHFLList())) return false;
       if (!getUsedItemListList()
           .equals(other.getUsedItemListList())) return false;
-      if (!getCNLIGPFPPDCList()
-          .equals(other.getCNLIGPFPPDCList())) return false;
-      if (getIsContentClosed()
-          != other.getIsContentClosed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -632,37 +632,37 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsContentClosed());
       if (hasExploreInfo()) {
         hash = (37 * hash) + EXPLORE_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getExploreInfo().hashCode();
-      }
-      if (getRaceInfoListCount() > 0) {
-        hash = (37 * hash) + RACE_INFO_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getRaceInfoListList().hashCode();
       }
       if (hasBattleInfo()) {
         hash = (37 * hash) + BATTLE_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getBattleInfo().hashCode();
       }
-      if (getLFFBHOJNFDOCount() > 0) {
-        hash = (37 * hash) + LFFBHOJNFDO_FIELD_NUMBER;
-        hash = (53 * hash) + getLFFBHOJNFDOList().hashCode();
+      if (getRaceInfoListCount() > 0) {
+        hash = (37 * hash) + RACE_INFO_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRaceInfoListList().hashCode();
       }
-      if (getPGGALHOEMKPCount() > 0) {
-        hash = (37 * hash) + PGGALHOEMKP_FIELD_NUMBER;
-        hash = (53 * hash) + getPGGALHOEMKPList().hashCode();
+      if (getNLJPALKLBMNCount() > 0) {
+        hash = (37 * hash) + NLJPALKLBMN_FIELD_NUMBER;
+        hash = (53 * hash) + getNLJPALKLBMNList().hashCode();
+      }
+      if (getKLMHMAKMDMMCount() > 0) {
+        hash = (37 * hash) + KLMHMAKMDMM_FIELD_NUMBER;
+        hash = (53 * hash) + getKLMHMAKMDMMList().hashCode();
+      }
+      if (getCBADHEACHFLCount() > 0) {
+        hash = (37 * hash) + CBADHEACHFL_FIELD_NUMBER;
+        hash = (53 * hash) + getCBADHEACHFLList().hashCode();
       }
       if (getUsedItemListCount() > 0) {
         hash = (37 * hash) + USED_ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getUsedItemListList().hashCode();
       }
-      if (getCNLIGPFPPDCCount() > 0) {
-        hash = (37 * hash) + CNLIGPFPPDC_FIELD_NUMBER;
-        hash = (53 * hash) + getCNLIGPFPPDCList().hashCode();
-      }
-      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsContentClosed());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -794,8 +794,8 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
           internalGetExploreInfoFieldBuilder();
-          internalGetRaceInfoListFieldBuilder();
           internalGetBattleInfoFieldBuilder();
+          internalGetRaceInfoListFieldBuilder();
           internalGetUsedItemListFieldBuilder();
         }
       }
@@ -803,10 +803,16 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isContentClosed_ = false;
         exploreInfo_ = null;
         if (exploreInfoBuilder_ != null) {
           exploreInfoBuilder_.dispose();
           exploreInfoBuilder_ = null;
+        }
+        battleInfo_ = null;
+        if (battleInfoBuilder_ != null) {
+          battleInfoBuilder_.dispose();
+          battleInfoBuilder_ = null;
         }
         if (raceInfoListBuilder_ == null) {
           raceInfoList_ = java.util.Collections.emptyList();
@@ -814,23 +820,17 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
           raceInfoList_ = null;
           raceInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        battleInfo_ = null;
-        if (battleInfoBuilder_ != null) {
-          battleInfoBuilder_.dispose();
-          battleInfoBuilder_ = null;
-        }
-        lFFBHOJNFDO_ = emptyIntList();
-        pGGALHOEMKP_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        nLJPALKLBMN_ = emptyIntList();
+        kLMHMAKMDMM_ = emptyIntList();
+        cBADHEACHFL_ = emptyIntList();
         if (usedItemListBuilder_ == null) {
           usedItemList_ = java.util.Collections.emptyList();
         } else {
           usedItemList_ = null;
           usedItemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000020);
-        cNLIGPFPPDC_ = emptyIntList();
-        isContentClosed_ = false;
+        bitField0_ = (bitField0_ & ~0x00000080);
         return this;
       }
 
@@ -865,18 +865,18 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.WinterCampActivityDetailInfoOuterClass.WinterCampActivityDetailInfo result) {
         if (raceInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             raceInfoList_ = java.util.Collections.unmodifiableList(raceInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.raceInfoList_ = raceInfoList_;
         } else {
           result.raceInfoList_ = raceInfoListBuilder_.build();
         }
         if (usedItemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0)) {
+          if (((bitField0_ & 0x00000080) != 0)) {
             usedItemList_ = java.util.Collections.unmodifiableList(usedItemList_);
-            bitField0_ = (bitField0_ & ~0x00000020);
+            bitField0_ = (bitField0_ & ~0x00000080);
           }
           result.usedItemList_ = usedItemList_;
         } else {
@@ -886,8 +886,11 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
 
       private void buildPartial0(emu.grasscutter.net.proto.WinterCampActivityDetailInfoOuterClass.WinterCampActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isContentClosed_ = isContentClosed_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.exploreInfo_ = exploreInfoBuilder_ == null
               ? exploreInfo_
               : exploreInfoBuilder_.build();
@@ -899,20 +902,17 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
               : battleInfoBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          lFFBHOJNFDO_.makeImmutable();
-          result.lFFBHOJNFDO_ = lFFBHOJNFDO_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          pGGALHOEMKP_.makeImmutable();
-          result.pGGALHOEMKP_ = pGGALHOEMKP_;
+          nLJPALKLBMN_.makeImmutable();
+          result.nLJPALKLBMN_ = nLJPALKLBMN_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          kLMHMAKMDMM_.makeImmutable();
+          result.kLMHMAKMDMM_ = kLMHMAKMDMM_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          cNLIGPFPPDC_.makeImmutable();
-          result.cNLIGPFPPDC_ = cNLIGPFPPDC_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          cBADHEACHFL_.makeImmutable();
+          result.cBADHEACHFL_ = cBADHEACHFL_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -929,14 +929,20 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WinterCampActivityDetailInfoOuterClass.WinterCampActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.WinterCampActivityDetailInfoOuterClass.WinterCampActivityDetailInfo.getDefaultInstance()) return this;
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
+        }
         if (other.hasExploreInfo()) {
           mergeExploreInfo(other.getExploreInfo());
+        }
+        if (other.hasBattleInfo()) {
+          mergeBattleInfo(other.getBattleInfo());
         }
         if (raceInfoListBuilder_ == null) {
           if (!other.raceInfoList_.isEmpty()) {
             if (raceInfoList_.isEmpty()) {
               raceInfoList_ = other.raceInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureRaceInfoListIsMutable();
               raceInfoList_.addAll(other.raceInfoList_);
@@ -949,7 +955,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
               raceInfoListBuilder_.dispose();
               raceInfoListBuilder_ = null;
               raceInfoList_ = other.raceInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000008);
               raceInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetRaceInfoListFieldBuilder() : null;
@@ -958,28 +964,36 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
             }
           }
         }
-        if (other.hasBattleInfo()) {
-          mergeBattleInfo(other.getBattleInfo());
-        }
-        if (!other.lFFBHOJNFDO_.isEmpty()) {
-          if (lFFBHOJNFDO_.isEmpty()) {
-            lFFBHOJNFDO_ = other.lFFBHOJNFDO_;
-            lFFBHOJNFDO_.makeImmutable();
-            bitField0_ |= 0x00000008;
+        if (!other.nLJPALKLBMN_.isEmpty()) {
+          if (nLJPALKLBMN_.isEmpty()) {
+            nLJPALKLBMN_ = other.nLJPALKLBMN_;
+            nLJPALKLBMN_.makeImmutable();
+            bitField0_ |= 0x00000010;
           } else {
-            ensureLFFBHOJNFDOIsMutable();
-            lFFBHOJNFDO_.addAll(other.lFFBHOJNFDO_);
+            ensureNLJPALKLBMNIsMutable();
+            nLJPALKLBMN_.addAll(other.nLJPALKLBMN_);
           }
           onChanged();
         }
-        if (!other.pGGALHOEMKP_.isEmpty()) {
-          if (pGGALHOEMKP_.isEmpty()) {
-            pGGALHOEMKP_ = other.pGGALHOEMKP_;
-            pGGALHOEMKP_.makeImmutable();
-            bitField0_ |= 0x00000010;
+        if (!other.kLMHMAKMDMM_.isEmpty()) {
+          if (kLMHMAKMDMM_.isEmpty()) {
+            kLMHMAKMDMM_ = other.kLMHMAKMDMM_;
+            kLMHMAKMDMM_.makeImmutable();
+            bitField0_ |= 0x00000020;
           } else {
-            ensurePGGALHOEMKPIsMutable();
-            pGGALHOEMKP_.addAll(other.pGGALHOEMKP_);
+            ensureKLMHMAKMDMMIsMutable();
+            kLMHMAKMDMM_.addAll(other.kLMHMAKMDMM_);
+          }
+          onChanged();
+        }
+        if (!other.cBADHEACHFL_.isEmpty()) {
+          if (cBADHEACHFL_.isEmpty()) {
+            cBADHEACHFL_ = other.cBADHEACHFL_;
+            cBADHEACHFL_.makeImmutable();
+            bitField0_ |= 0x00000040;
+          } else {
+            ensureCBADHEACHFLIsMutable();
+            cBADHEACHFL_.addAll(other.cBADHEACHFL_);
           }
           onChanged();
         }
@@ -987,7 +1001,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
           if (!other.usedItemList_.isEmpty()) {
             if (usedItemList_.isEmpty()) {
               usedItemList_ = other.usedItemList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000080);
             } else {
               ensureUsedItemListIsMutable();
               usedItemList_.addAll(other.usedItemList_);
@@ -1000,7 +1014,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
               usedItemListBuilder_.dispose();
               usedItemListBuilder_ = null;
               usedItemList_ = other.usedItemList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
+              bitField0_ = (bitField0_ & ~0x00000080);
               usedItemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetUsedItemListFieldBuilder() : null;
@@ -1008,20 +1022,6 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
               usedItemListBuilder_.addAllMessages(other.usedItemList_);
             }
           }
-        }
-        if (!other.cNLIGPFPPDC_.isEmpty()) {
-          if (cNLIGPFPPDC_.isEmpty()) {
-            cNLIGPFPPDC_ = other.cNLIGPFPPDC_;
-            cNLIGPFPPDC_.makeImmutable();
-            bitField0_ |= 0x00000040;
-          } else {
-            ensureCNLIGPFPPDCIsMutable();
-            cNLIGPFPPDC_.addAll(other.cNLIGPFPPDC_);
-          }
-          onChanged();
-        }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1049,14 +1049,14 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
                 break;
               case 8: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetExploreInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
@@ -1079,6 +1079,54 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
                 }
                 break;
               } // case 34
+              case 40: {
+                int v = input.readUInt32();
+                ensureNLJPALKLBMNIsMutable();
+                nLJPALKLBMN_.addInt(v);
+                break;
+              } // case 40
+              case 42: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureNLJPALKLBMNIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  nLJPALKLBMN_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 42
+              case 48: {
+                int v = input.readUInt32();
+                ensureKLMHMAKMDMMIsMutable();
+                kLMHMAKMDMM_.addInt(v);
+                break;
+              } // case 48
+              case 50: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureKLMHMAKMDMMIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  kLMHMAKMDMM_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 50
+              case 56: {
+                int v = input.readUInt32();
+                ensureCBADHEACHFLIsMutable();
+                cBADHEACHFL_.addInt(v);
+                break;
+              } // case 56
+              case 58: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureCBADHEACHFLIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  cBADHEACHFL_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 58
               case 66: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
@@ -1092,54 +1140,6 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
                 }
                 break;
               } // case 66
-              case 160000: {
-                int v = input.readUInt32();
-                ensureLFFBHOJNFDOIsMutable();
-                lFFBHOJNFDO_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureLFFBHOJNFDOIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  lFFBHOJNFDO_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensurePGGALHOEMKPIsMutable();
-                pGGALHOEMKP_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensurePGGALHOEMKPIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  pGGALHOEMKP_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
-              case 160016: {
-                int v = input.readUInt32();
-                ensureCNLIGPFPPDCIsMutable();
-                cNLIGPFPPDC_.addInt(v);
-                break;
-              } // case 160016
-              case 160018: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureCNLIGPFPPDCIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  cNLIGPFPPDC_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160018
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1157,6 +1157,38 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       }
       private int bitField0_;
 
+      private boolean isContentClosed_ ;
+      /**
+       * <code>bool is_content_closed = 1;</code>
+       * @return The isContentClosed.
+       */
+      @java.lang.Override
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
+      }
+      /**
+       * <code>bool is_content_closed = 1;</code>
+       * @param value The isContentClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsContentClosed(boolean value) {
+
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_content_closed = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isContentClosed_ = false;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo exploreInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder> exploreInfoBuilder_;
@@ -1165,7 +1197,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
        * @return Whether the exploreInfo field is set.
        */
       public boolean hasExploreInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.WinterCampStageInfo explore_info = 2;</code>
@@ -1188,7 +1220,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
         } else {
           exploreInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1202,7 +1234,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
         } else {
           exploreInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1211,7 +1243,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
        */
       public Builder mergeExploreInfo(emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo value) {
         if (exploreInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             exploreInfo_ != null &&
             exploreInfo_ != emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance()) {
             getExploreInfoBuilder().mergeFrom(value);
@@ -1222,7 +1254,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
           exploreInfoBuilder_.mergeFrom(value);
         }
         if (exploreInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -1231,7 +1263,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
        * <code>.WinterCampStageInfo explore_info = 2;</code>
        */
       public Builder clearExploreInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         exploreInfo_ = null;
         if (exploreInfoBuilder_ != null) {
           exploreInfoBuilder_.dispose();
@@ -1244,7 +1276,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
        * <code>.WinterCampStageInfo explore_info = 2;</code>
        */
       public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder getExploreInfoBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetExploreInfoFieldBuilder().getBuilder();
       }
@@ -1276,12 +1308,131 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
         return exploreInfoBuilder_;
       }
 
+      private emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo battleInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder> battleInfoBuilder_;
+      /**
+       * <code>.WinterCampStageInfo battle_info = 3;</code>
+       * @return Whether the battleInfo field is set.
+       */
+      public boolean hasBattleInfo() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>.WinterCampStageInfo battle_info = 3;</code>
+       * @return The battleInfo.
+       */
+      public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo getBattleInfo() {
+        if (battleInfoBuilder_ == null) {
+          return battleInfo_ == null ? emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance() : battleInfo_;
+        } else {
+          return battleInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.WinterCampStageInfo battle_info = 3;</code>
+       */
+      public Builder setBattleInfo(emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo value) {
+        if (battleInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          battleInfo_ = value;
+        } else {
+          battleInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.WinterCampStageInfo battle_info = 3;</code>
+       */
+      public Builder setBattleInfo(
+          emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder builderForValue) {
+        if (battleInfoBuilder_ == null) {
+          battleInfo_ = builderForValue.build();
+        } else {
+          battleInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.WinterCampStageInfo battle_info = 3;</code>
+       */
+      public Builder mergeBattleInfo(emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo value) {
+        if (battleInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            battleInfo_ != null &&
+            battleInfo_ != emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance()) {
+            getBattleInfoBuilder().mergeFrom(value);
+          } else {
+            battleInfo_ = value;
+          }
+        } else {
+          battleInfoBuilder_.mergeFrom(value);
+        }
+        if (battleInfo_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.WinterCampStageInfo battle_info = 3;</code>
+       */
+      public Builder clearBattleInfo() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        battleInfo_ = null;
+        if (battleInfoBuilder_ != null) {
+          battleInfoBuilder_.dispose();
+          battleInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.WinterCampStageInfo battle_info = 3;</code>
+       */
+      public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder getBattleInfoBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetBattleInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.WinterCampStageInfo battle_info = 3;</code>
+       */
+      public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder getBattleInfoOrBuilder() {
+        if (battleInfoBuilder_ != null) {
+          return battleInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return battleInfo_ == null ?
+              emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance() : battleInfo_;
+        }
+      }
+      /**
+       * <code>.WinterCampStageInfo battle_info = 3;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder> 
+          internalGetBattleInfoFieldBuilder() {
+        if (battleInfoBuilder_ == null) {
+          battleInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder>(
+                  getBattleInfo(),
+                  getParentForChildren(),
+                  isClean());
+          battleInfo_ = null;
+        }
+        return battleInfoBuilder_;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.WinterCampRaceStageInfoOuterClass.WinterCampRaceStageInfo> raceInfoList_ =
         java.util.Collections.emptyList();
       private void ensureRaceInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           raceInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.WinterCampRaceStageInfoOuterClass.WinterCampRaceStageInfo>(raceInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -1425,7 +1576,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       public Builder clearRaceInfoList() {
         if (raceInfoListBuilder_ == null) {
           raceInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           raceInfoListBuilder_.clear();
@@ -1502,7 +1653,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
           raceInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.WinterCampRaceStageInfoOuterClass.WinterCampRaceStageInfo, emu.grasscutter.net.proto.WinterCampRaceStageInfoOuterClass.WinterCampRaceStageInfo.Builder, emu.grasscutter.net.proto.WinterCampRaceStageInfoOuterClass.WinterCampRaceStageInfoOrBuilder>(
                   raceInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           raceInfoList_ = null;
@@ -1510,289 +1661,254 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
         return raceInfoListBuilder_;
       }
 
-      private emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo battleInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder> battleInfoBuilder_;
-      /**
-       * <code>.WinterCampStageInfo battle_info = 3;</code>
-       * @return Whether the battleInfo field is set.
-       */
-      public boolean hasBattleInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.WinterCampStageInfo battle_info = 3;</code>
-       * @return The battleInfo.
-       */
-      public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo getBattleInfo() {
-        if (battleInfoBuilder_ == null) {
-          return battleInfo_ == null ? emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance() : battleInfo_;
-        } else {
-          return battleInfoBuilder_.getMessage();
+      private com.google.protobuf.Internal.IntList nLJPALKLBMN_ = emptyIntList();
+      private void ensureNLJPALKLBMNIsMutable() {
+        if (!nLJPALKLBMN_.isModifiable()) {
+          nLJPALKLBMN_ = makeMutableCopy(nLJPALKLBMN_);
         }
+        bitField0_ |= 0x00000010;
       }
       /**
-       * <code>.WinterCampStageInfo battle_info = 3;</code>
-       */
-      public Builder setBattleInfo(emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo value) {
-        if (battleInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          battleInfo_ = value;
-        } else {
-          battleInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.WinterCampStageInfo battle_info = 3;</code>
-       */
-      public Builder setBattleInfo(
-          emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder builderForValue) {
-        if (battleInfoBuilder_ == null) {
-          battleInfo_ = builderForValue.build();
-        } else {
-          battleInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.WinterCampStageInfo battle_info = 3;</code>
-       */
-      public Builder mergeBattleInfo(emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo value) {
-        if (battleInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            battleInfo_ != null &&
-            battleInfo_ != emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance()) {
-            getBattleInfoBuilder().mergeFrom(value);
-          } else {
-            battleInfo_ = value;
-          }
-        } else {
-          battleInfoBuilder_.mergeFrom(value);
-        }
-        if (battleInfo_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.WinterCampStageInfo battle_info = 3;</code>
-       */
-      public Builder clearBattleInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        battleInfo_ = null;
-        if (battleInfoBuilder_ != null) {
-          battleInfoBuilder_.dispose();
-          battleInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.WinterCampStageInfo battle_info = 3;</code>
-       */
-      public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder getBattleInfoBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetBattleInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.WinterCampStageInfo battle_info = 3;</code>
-       */
-      public emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder getBattleInfoOrBuilder() {
-        if (battleInfoBuilder_ != null) {
-          return battleInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return battleInfo_ == null ?
-              emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.getDefaultInstance() : battleInfo_;
-        }
-      }
-      /**
-       * <code>.WinterCampStageInfo battle_info = 3;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder> 
-          internalGetBattleInfoFieldBuilder() {
-        if (battleInfoBuilder_ == null) {
-          battleInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfo.Builder, emu.grasscutter.net.proto.WinterCampStageInfoOuterClass.WinterCampStageInfoOrBuilder>(
-                  getBattleInfo(),
-                  getParentForChildren(),
-                  isClean());
-          battleInfo_ = null;
-        }
-        return battleInfoBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList lFFBHOJNFDO_ = emptyIntList();
-      private void ensureLFFBHOJNFDOIsMutable() {
-        if (!lFFBHOJNFDO_.isModifiable()) {
-          lFFBHOJNFDO_ = makeMutableCopy(lFFBHOJNFDO_);
-        }
-        bitField0_ |= 0x00000008;
-      }
-      /**
-       * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
-       * @return A list containing the lFFBHOJNFDO.
+       * <code>repeated uint32 NLJPALKLBMN = 5;</code>
+       * @return A list containing the nLJPALKLBMN.
        */
       public java.util.List<java.lang.Integer>
-          getLFFBHOJNFDOList() {
-        lFFBHOJNFDO_.makeImmutable();
-        return lFFBHOJNFDO_;
+          getNLJPALKLBMNList() {
+        nLJPALKLBMN_.makeImmutable();
+        return nLJPALKLBMN_;
       }
       /**
-       * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
-       * @return The count of lFFBHOJNFDO.
+       * <code>repeated uint32 NLJPALKLBMN = 5;</code>
+       * @return The count of nLJPALKLBMN.
        */
-      public int getLFFBHOJNFDOCount() {
-        return lFFBHOJNFDO_.size();
+      public int getNLJPALKLBMNCount() {
+        return nLJPALKLBMN_.size();
       }
       /**
-       * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
+       * <code>repeated uint32 NLJPALKLBMN = 5;</code>
        * @param index The index of the element to return.
-       * @return The lFFBHOJNFDO at the given index.
+       * @return The nLJPALKLBMN at the given index.
        */
-      public int getLFFBHOJNFDO(int index) {
-        return lFFBHOJNFDO_.getInt(index);
+      public int getNLJPALKLBMN(int index) {
+        return nLJPALKLBMN_.getInt(index);
       }
       /**
-       * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
+       * <code>repeated uint32 NLJPALKLBMN = 5;</code>
        * @param index The index to set the value at.
-       * @param value The lFFBHOJNFDO to set.
+       * @param value The nLJPALKLBMN to set.
        * @return This builder for chaining.
        */
-      public Builder setLFFBHOJNFDO(
+      public Builder setNLJPALKLBMN(
           int index, int value) {
 
-        ensureLFFBHOJNFDOIsMutable();
-        lFFBHOJNFDO_.setInt(index, value);
-        bitField0_ |= 0x00000008;
+        ensureNLJPALKLBMNIsMutable();
+        nLJPALKLBMN_.setInt(index, value);
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
-       * @param value The lFFBHOJNFDO to add.
+       * <code>repeated uint32 NLJPALKLBMN = 5;</code>
+       * @param value The nLJPALKLBMN to add.
        * @return This builder for chaining.
        */
-      public Builder addLFFBHOJNFDO(int value) {
+      public Builder addNLJPALKLBMN(int value) {
 
-        ensureLFFBHOJNFDOIsMutable();
-        lFFBHOJNFDO_.addInt(value);
-        bitField0_ |= 0x00000008;
+        ensureNLJPALKLBMNIsMutable();
+        nLJPALKLBMN_.addInt(value);
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
-       * @param values The lFFBHOJNFDO to add.
+       * <code>repeated uint32 NLJPALKLBMN = 5;</code>
+       * @param values The nLJPALKLBMN to add.
        * @return This builder for chaining.
        */
-      public Builder addAllLFFBHOJNFDO(
+      public Builder addAllNLJPALKLBMN(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureLFFBHOJNFDOIsMutable();
+        ensureNLJPALKLBMNIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, lFFBHOJNFDO_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LFFBHOJNFDO = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLFFBHOJNFDO() {
-        lFFBHOJNFDO_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList pGGALHOEMKP_ = emptyIntList();
-      private void ensurePGGALHOEMKPIsMutable() {
-        if (!pGGALHOEMKP_.isModifiable()) {
-          pGGALHOEMKP_ = makeMutableCopy(pGGALHOEMKP_);
-        }
-        bitField0_ |= 0x00000010;
-      }
-      /**
-       * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-       * @return A list containing the pGGALHOEMKP.
-       */
-      public java.util.List<java.lang.Integer>
-          getPGGALHOEMKPList() {
-        pGGALHOEMKP_.makeImmutable();
-        return pGGALHOEMKP_;
-      }
-      /**
-       * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-       * @return The count of pGGALHOEMKP.
-       */
-      public int getPGGALHOEMKPCount() {
-        return pGGALHOEMKP_.size();
-      }
-      /**
-       * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The pGGALHOEMKP at the given index.
-       */
-      public int getPGGALHOEMKP(int index) {
-        return pGGALHOEMKP_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The pGGALHOEMKP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPGGALHOEMKP(
-          int index, int value) {
-
-        ensurePGGALHOEMKPIsMutable();
-        pGGALHOEMKP_.setInt(index, value);
+            values, nLJPALKLBMN_);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-       * @param value The pGGALHOEMKP to add.
+       * <code>repeated uint32 NLJPALKLBMN = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder addPGGALHOEMKP(int value) {
-
-        ensurePGGALHOEMKPIsMutable();
-        pGGALHOEMKP_.addInt(value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-       * @param values The pGGALHOEMKP to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllPGGALHOEMKP(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensurePGGALHOEMKPIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, pGGALHOEMKP_);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 PGGALHOEMKP = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPGGALHOEMKP() {
-        pGGALHOEMKP_ = emptyIntList();
+      public Builder clearNLJPALKLBMN() {
+        nLJPALKLBMN_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList kLMHMAKMDMM_ = emptyIntList();
+      private void ensureKLMHMAKMDMMIsMutable() {
+        if (!kLMHMAKMDMM_.isModifiable()) {
+          kLMHMAKMDMM_ = makeMutableCopy(kLMHMAKMDMM_);
+        }
+        bitField0_ |= 0x00000020;
+      }
+      /**
+       * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+       * @return A list containing the kLMHMAKMDMM.
+       */
+      public java.util.List<java.lang.Integer>
+          getKLMHMAKMDMMList() {
+        kLMHMAKMDMM_.makeImmutable();
+        return kLMHMAKMDMM_;
+      }
+      /**
+       * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+       * @return The count of kLMHMAKMDMM.
+       */
+      public int getKLMHMAKMDMMCount() {
+        return kLMHMAKMDMM_.size();
+      }
+      /**
+       * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+       * @param index The index of the element to return.
+       * @return The kLMHMAKMDMM at the given index.
+       */
+      public int getKLMHMAKMDMM(int index) {
+        return kLMHMAKMDMM_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+       * @param index The index to set the value at.
+       * @param value The kLMHMAKMDMM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKLMHMAKMDMM(
+          int index, int value) {
+
+        ensureKLMHMAKMDMMIsMutable();
+        kLMHMAKMDMM_.setInt(index, value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+       * @param value The kLMHMAKMDMM to add.
+       * @return This builder for chaining.
+       */
+      public Builder addKLMHMAKMDMM(int value) {
+
+        ensureKLMHMAKMDMMIsMutable();
+        kLMHMAKMDMM_.addInt(value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+       * @param values The kLMHMAKMDMM to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllKLMHMAKMDMM(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureKLMHMAKMDMMIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, kLMHMAKMDMM_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KLMHMAKMDMM = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKLMHMAKMDMM() {
+        kLMHMAKMDMM_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000020);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList cBADHEACHFL_ = emptyIntList();
+      private void ensureCBADHEACHFLIsMutable() {
+        if (!cBADHEACHFL_.isModifiable()) {
+          cBADHEACHFL_ = makeMutableCopy(cBADHEACHFL_);
+        }
+        bitField0_ |= 0x00000040;
+      }
+      /**
+       * <code>repeated uint32 CBADHEACHFL = 7;</code>
+       * @return A list containing the cBADHEACHFL.
+       */
+      public java.util.List<java.lang.Integer>
+          getCBADHEACHFLList() {
+        cBADHEACHFL_.makeImmutable();
+        return cBADHEACHFL_;
+      }
+      /**
+       * <code>repeated uint32 CBADHEACHFL = 7;</code>
+       * @return The count of cBADHEACHFL.
+       */
+      public int getCBADHEACHFLCount() {
+        return cBADHEACHFL_.size();
+      }
+      /**
+       * <code>repeated uint32 CBADHEACHFL = 7;</code>
+       * @param index The index of the element to return.
+       * @return The cBADHEACHFL at the given index.
+       */
+      public int getCBADHEACHFL(int index) {
+        return cBADHEACHFL_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 CBADHEACHFL = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The cBADHEACHFL to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCBADHEACHFL(
+          int index, int value) {
+
+        ensureCBADHEACHFLIsMutable();
+        cBADHEACHFL_.setInt(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 CBADHEACHFL = 7;</code>
+       * @param value The cBADHEACHFL to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCBADHEACHFL(int value) {
+
+        ensureCBADHEACHFLIsMutable();
+        cBADHEACHFL_.addInt(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 CBADHEACHFL = 7;</code>
+       * @param values The cBADHEACHFL to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllCBADHEACHFL(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureCBADHEACHFLIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, cBADHEACHFL_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 CBADHEACHFL = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCBADHEACHFL() {
+        cBADHEACHFL_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000040);
         onChanged();
         return this;
       }
@@ -1800,9 +1916,9 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> usedItemList_ =
         java.util.Collections.emptyList();
       private void ensureUsedItemListIsMutable() {
-        if (!((bitField0_ & 0x00000020) != 0)) {
+        if (!((bitField0_ & 0x00000080) != 0)) {
           usedItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(usedItemList_);
-          bitField0_ |= 0x00000020;
+          bitField0_ |= 0x00000080;
          }
       }
 
@@ -1946,7 +2062,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
       public Builder clearUsedItemList() {
         if (usedItemListBuilder_ == null) {
           usedItemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000020);
+          bitField0_ = (bitField0_ & ~0x00000080);
           onChanged();
         } else {
           usedItemListBuilder_.clear();
@@ -2023,128 +2139,12 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
           usedItemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   usedItemList_,
-                  ((bitField0_ & 0x00000020) != 0),
+                  ((bitField0_ & 0x00000080) != 0),
                   getParentForChildren(),
                   isClean());
           usedItemList_ = null;
         }
         return usedItemListBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList cNLIGPFPPDC_ = emptyIntList();
-      private void ensureCNLIGPFPPDCIsMutable() {
-        if (!cNLIGPFPPDC_.isModifiable()) {
-          cNLIGPFPPDC_ = makeMutableCopy(cNLIGPFPPDC_);
-        }
-        bitField0_ |= 0x00000040;
-      }
-      /**
-       * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-       * @return A list containing the cNLIGPFPPDC.
-       */
-      public java.util.List<java.lang.Integer>
-          getCNLIGPFPPDCList() {
-        cNLIGPFPPDC_.makeImmutable();
-        return cNLIGPFPPDC_;
-      }
-      /**
-       * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-       * @return The count of cNLIGPFPPDC.
-       */
-      public int getCNLIGPFPPDCCount() {
-        return cNLIGPFPPDC_.size();
-      }
-      /**
-       * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-       * @param index The index of the element to return.
-       * @return The cNLIGPFPPDC at the given index.
-       */
-      public int getCNLIGPFPPDC(int index) {
-        return cNLIGPFPPDC_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-       * @param index The index to set the value at.
-       * @param value The cNLIGPFPPDC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCNLIGPFPPDC(
-          int index, int value) {
-
-        ensureCNLIGPFPPDCIsMutable();
-        cNLIGPFPPDC_.setInt(index, value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-       * @param value The cNLIGPFPPDC to add.
-       * @return This builder for chaining.
-       */
-      public Builder addCNLIGPFPPDC(int value) {
-
-        ensureCNLIGPFPPDCIsMutable();
-        cNLIGPFPPDC_.addInt(value);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-       * @param values The cNLIGPFPPDC to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllCNLIGPFPPDC(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureCNLIGPFPPDCIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, cNLIGPFPPDC_);
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 CNLIGPFPPDC = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCNLIGPFPPDC() {
-        cNLIGPFPPDC_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000040);
-        onChanged();
-        return this;
-      }
-
-      private boolean isContentClosed_ ;
-      /**
-       * <code>bool is_content_closed = 1;</code>
-       * @return The isContentClosed.
-       */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
-      }
-      /**
-       * <code>bool is_content_closed = 1;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_content_closed = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        isContentClosed_ = false;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:WinterCampActivityDetailInfo)
@@ -2214,16 +2214,16 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"WinterCampActivityDetailInfo.proto\032\017It" +
       "emParam.proto\032\035WinterCampRaceStageInfo.p" +
-      "roto\032\031WinterCampStageInfo.proto\"\253\002\n\034Wint" +
-      "erCampActivityDetailInfo\022*\n\014explore_info" +
-      "\030\002 \001(\0132\024.WinterCampStageInfo\0220\n\016race_inf" +
-      "o_list\030\004 \003(\0132\030.WinterCampRaceStageInfo\022)" +
-      "\n\013battle_info\030\003 \001(\0132\024.WinterCampStageInf" +
-      "o\022\025\n\013LFFBHOJNFDO\030\240\234\001 \003(\r\022\025\n\013PGGALHOEMKP\030" +
-      "\241\234\001 \003(\r\022\"\n\016used_item_list\030\010 \003(\0132\n.ItemPa" +
-      "ram\022\025\n\013CNLIGPFPPDC\030\242\234\001 \003(\r\022\031\n\021is_content" +
-      "_closed\030\001 \001(\010B\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "roto\032\031WinterCampStageInfo.proto\"\245\002\n\034Wint" +
+      "erCampActivityDetailInfo\022\031\n\021is_content_c" +
+      "losed\030\001 \001(\010\022*\n\014explore_info\030\002 \001(\0132\024.Wint" +
+      "erCampStageInfo\022)\n\013battle_info\030\003 \001(\0132\024.W" +
+      "interCampStageInfo\0220\n\016race_info_list\030\004 \003" +
+      "(\0132\030.WinterCampRaceStageInfo\022\023\n\013NLJPALKL" +
+      "BMN\030\005 \003(\r\022\023\n\013KLMHMAKMDMM\030\006 \003(\r\022\023\n\013CBADHE" +
+      "ACHFL\030\007 \003(\r\022\"\n\016used_item_list\030\010 \003(\0132\n.It" +
+      "emParamB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2237,7 +2237,7 @@ public final class WinterCampActivityDetailInfoOuterClass extends com.google.pro
     internal_static_WinterCampActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_WinterCampActivityDetailInfo_descriptor,
-        new java.lang.String[] { "ExploreInfo", "RaceInfoList", "BattleInfo", "LFFBHOJNFDO", "PGGALHOEMKP", "UsedItemList", "CNLIGPFPPDC", "IsContentClosed", });
+        new java.lang.String[] { "IsContentClosed", "ExploreInfo", "BattleInfo", "RaceInfoList", "NLJPALKLBMN", "KLMHMAKMDMM", "CBADHEACHFL", "UsedItemList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
     emu.grasscutter.net.proto.WinterCampRaceStageInfoOuterClass.getDescriptor();

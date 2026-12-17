@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "IHPAJHCDDIF.proto";
+import "HBBGBFKLJEO.proto";
 
 message _MultiSyncInfo {
-  repeated IHPAJHCDDIF KBMGLOPGOHF = 20000;
+  repeated HBBGBFKLJEO ELGONCMEGDA = 2;
 }

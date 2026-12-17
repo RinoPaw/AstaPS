@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGEndReason.proto";
+
+message GCGMsgGameOver {
+  uint32 win_controller_id = 3;
+  GCGEndReason end_reason = 11;
+}

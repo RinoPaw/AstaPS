@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_GamblingChessSettlePreviewInfo.proto";
+
+// CmdId: 27181
+message GamblingChessSettlePreviewRsp {
+  repeated _GamblingChessSettlePreviewInfo _settle_list = 6;
+  uint32 stage_id = 9;
+  int32 retcode = 13;
+}

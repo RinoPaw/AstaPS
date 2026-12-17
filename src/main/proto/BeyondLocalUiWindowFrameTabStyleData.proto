@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalUiWindowFrameTabStyleData {
+  int32 design_style_type = 501;
+  int32 GFIJIDLFBDI = 502;
+  uint32 MOBDFNMJCKD = 503;
+}

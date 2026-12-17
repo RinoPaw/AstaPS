@@ -1,9 +1,10 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LunaRiteV2DetailInfoOuterClass";
 
-import "FAFBABHOIJO.proto";
+import "AEMHEHEEHKE.proto";
 
 message _LunaRiteV2DetailInfo {
-  FAFBABHOIJO IAIIEDFOGOA = 20000;
+  AEMHEHEEHKE GAMCOMJJFMH = 11;
 }

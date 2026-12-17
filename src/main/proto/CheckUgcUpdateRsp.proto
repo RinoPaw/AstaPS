@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "UgcType.proto";
 
+// CmdId: 25565
 message CheckUgcUpdateRsp {
-  repeated uint64 update_ugc_guid_list = 13;
-  int32 retcode = 12;
-  UgcType ugc_type = 7;
+  int32 retcode = 4;
+  repeated uint64 update_ugc_guid_list = 7;
+  UgcType ugc_type = 12;
 }

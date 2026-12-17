@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 2602
+message TakeReunionFirstGiftRewardRsp {
+  int32 reward_id = 3;
+  int32 retcode = 13;
+}

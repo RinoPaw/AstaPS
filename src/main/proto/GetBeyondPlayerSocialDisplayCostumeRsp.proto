@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondPlayerSocialDisplayCostumeInfo.proto";
+
+// CmdId: 6264
+message GetBeyondPlayerSocialDisplayCostumeRsp {
+  int32 retcode = 3;
+  BeyondPlayerSocialDisplayCostumeInfo social_display_costume_info = 6;
+  uint32 target_uid = 8;
+}

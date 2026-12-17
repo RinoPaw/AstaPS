@@ -31,93 +31,22 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated int32 int_param_list = 18;</code>
-     * @return A list containing the intParamList.
+     * <code>uint32 id = 1;</code>
+     * @return The id.
      */
-    java.util.List<java.lang.Integer> getIntParamListList();
-    /**
-     * <code>repeated int32 int_param_list = 18;</code>
-     * @return The count of intParamList.
-     */
-    int getIntParamListCount();
-    /**
-     * <code>repeated int32 int_param_list = 18;</code>
-     * @param index The index of the element to return.
-     * @return The intParamList at the given index.
-     */
-    int getIntParamList(int index);
+    int getId();
 
     /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+     * <code>uint32 index = 2;</code>
+     * @return The index.
      */
-    java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> 
-        getInfoListList();
-    /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-     */
-    emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo getInfoList(int index);
-    /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-     */
-    int getInfoListCount();
-    /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> 
-        getInfoListOrBuilderList();
-    /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-     */
-    emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder getInfoListOrBuilder(
-        int index);
+    int getIndex();
 
     /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
+     * <code>bool is_active = 3;</code>
+     * @return The isActive.
      */
-    java.util.List<emu.grasscutter.net.proto.Vector2Int._Vector2Int> 
-        getDLDMILGJGGEList();
-    /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-     */
-    emu.grasscutter.net.proto.Vector2Int._Vector2Int getDLDMILGJGGE(int index);
-    /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-     */
-    int getDLDMILGJGGECount();
-    /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.Vector2Int._Vector2IntOrBuilder> 
-        getDLDMILGJGGEOrBuilderList();
-    /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-     */
-    emu.grasscutter.net.proto.Vector2Int._Vector2IntOrBuilder getDLDMILGJGGEOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> 
-        getModifierListList();
-    /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
-     */
-    emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier getModifierList(int index);
-    /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
-     */
-    int getModifierListCount();
-    /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifierOrBuilder> 
-        getModifierListOrBuilderList();
-    /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
-     */
-    emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifierOrBuilder getModifierListOrBuilder(
-        int index);
+    boolean getIsActive();
 
     /**
      * <code>.BreakoutVector2 pos = 4;</code>
@@ -150,16 +79,10 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getMoveDirOrBuilder();
 
     /**
-     * <code>uint32 speed_increase_count = 15;</code>
-     * @return The speedIncreaseCount.
+     * <code>int32 speed = 6;</code>
+     * @return The speed.
      */
-    int getSpeedIncreaseCount();
-
-    /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
-     */
-    int getId();
+    int getSpeed();
 
     /**
      * <code>uint32 init_peer_id = 7;</code>
@@ -174,16 +97,40 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     int getState();
 
     /**
+     * <code>uint32 element_type = 9;</code>
+     * @return The elementType.
+     */
+    int getElementType();
+
+    /**
      * <code>uint32 element_reaction_buff = 10;</code>
      * @return The elementReactionBuff.
      */
     int getElementReactionBuff();
 
     /**
-     * <code>bool is_active = 3;</code>
-     * @return The isActive.
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
      */
-    boolean getIsActive();
+    java.util.List<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> 
+        getModifierListList();
+    /**
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier getModifierList(int index);
+    /**
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
+     */
+    int getModifierListCount();
+    /**
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifierOrBuilder> 
+        getModifierListOrBuilderList();
+    /**
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifierOrBuilder getModifierListOrBuilder(
+        int index);
 
     /**
      * <code>int32 total_rotation = 12;</code>
@@ -192,22 +139,28 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     int getTotalRotation();
 
     /**
-     * <code>int32 speed = 6;</code>
-     * @return The speed.
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
      */
-    int getSpeed();
-
+    java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> 
+        getInfoListList();
     /**
-     * <code>uint32 index = 2;</code>
-     * @return The index.
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
      */
-    int getIndex();
-
+    emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo getInfoList(int index);
     /**
-     * <code>uint32 element_type = 9;</code>
-     * @return The elementType.
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
      */
-    int getElementType();
+    int getInfoListCount();
+    /**
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> 
+        getInfoListOrBuilderList();
+    /**
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+     */
+    emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder getInfoListOrBuilder(
+        int index);
 
     /**
      * <code>uint32 last_hit_peer_id = 14;</code>
@@ -216,10 +169,57 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     int getLastHitPeerId();
 
     /**
+     * <code>uint32 speed_increase_count = 15;</code>
+     * @return The speedIncreaseCount.
+     */
+    int getSpeedIncreaseCount();
+
+    /**
      * <code>int32 offset = 16;</code>
      * @return The offset.
      */
     int getOffset();
+
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> 
+        getPHNIPOOLLKHList();
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int getPHNIPOOLLKH(int index);
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    int getPHNIPOOLLKHCount();
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder> 
+        getPHNIPOOLLKHOrBuilderList();
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder getPHNIPOOLLKHOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated int32 int_param_list = 18;</code>
+     * @return A list containing the intParamList.
+     */
+    java.util.List<java.lang.Integer> getIntParamListList();
+    /**
+     * <code>repeated int32 int_param_list = 18;</code>
+     * @return The count of intParamList.
+     */
+    int getIntParamListCount();
+    /**
+     * <code>repeated int32 int_param_list = 18;</code>
+     * @param index The index of the element to return.
+     * @return The intParamList at the given index.
+     */
+    int getIntParamList(int index);
   }
   /**
    * Protobuf type {@code BreakoutPhysicalObject}
@@ -243,10 +243,10 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       super(builder);
     }
     private BreakoutPhysicalObject() {
-      intParamList_ = emptyIntList();
-      infoList_ = java.util.Collections.emptyList();
-      dLDMILGJGGE_ = java.util.Collections.emptyList();
       modifierList_ = java.util.Collections.emptyList();
+      infoList_ = java.util.Collections.emptyList();
+      pHNIPOOLLKH_ = java.util.Collections.emptyList();
+      intParamList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -268,157 +268,37 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int INT_PARAM_LIST_FIELD_NUMBER = 18;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList intParamList_ =
-        emptyIntList();
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
     /**
-     * <code>repeated int32 int_param_list = 18;</code>
-     * @return A list containing the intParamList.
+     * <code>uint32 id = 1;</code>
+     * @return The id.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getIntParamListList() {
-      return intParamList_;
-    }
-    /**
-     * <code>repeated int32 int_param_list = 18;</code>
-     * @return The count of intParamList.
-     */
-    public int getIntParamListCount() {
-      return intParamList_.size();
-    }
-    /**
-     * <code>repeated int32 int_param_list = 18;</code>
-     * @param index The index of the element to return.
-     * @return The intParamList at the given index.
-     */
-    public int getIntParamList(int index) {
-      return intParamList_.getInt(index);
-    }
-    private int intParamListMemoizedSerializedSize = -1;
-
-    public static final int INFO_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> infoList_;
-    /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> getInfoListList() {
-      return infoList_;
-    }
-    /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> 
-        getInfoListOrBuilderList() {
-      return infoList_;
-    }
-    /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-     */
-    @java.lang.Override
-    public int getInfoListCount() {
-      return infoList_.size();
-    }
-    /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo getInfoList(int index) {
-      return infoList_.get(index);
-    }
-    /**
-     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder getInfoListOrBuilder(
-        int index) {
-      return infoList_.get(index);
+    public int getId() {
+      return id_;
     }
 
-    public static final int DLDMILGJGGE_FIELD_NUMBER = 17;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.Vector2Int._Vector2Int> dLDMILGJGGE_;
+    public static final int INDEX_FIELD_NUMBER = 2;
+    private int index_ = 0;
     /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
+     * <code>uint32 index = 2;</code>
+     * @return The index.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.Vector2Int._Vector2Int> getDLDMILGJGGEList() {
-      return dLDMILGJGGE_;
-    }
-    /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.Vector2Int._Vector2IntOrBuilder> 
-        getDLDMILGJGGEOrBuilderList() {
-      return dLDMILGJGGE_;
-    }
-    /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-     */
-    @java.lang.Override
-    public int getDLDMILGJGGECount() {
-      return dLDMILGJGGE_.size();
-    }
-    /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Vector2Int._Vector2Int getDLDMILGJGGE(int index) {
-      return dLDMILGJGGE_.get(index);
-    }
-    /**
-     * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.Vector2Int._Vector2IntOrBuilder getDLDMILGJGGEOrBuilder(
-        int index) {
-      return dLDMILGJGGE_.get(index);
+    public int getIndex() {
+      return index_;
     }
 
-    public static final int MODIFIER_LIST_FIELD_NUMBER = 11;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> modifierList_;
+    public static final int IS_ACTIVE_FIELD_NUMBER = 3;
+    private boolean isActive_ = false;
     /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
+     * <code>bool is_active = 3;</code>
+     * @return The isActive.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> getModifierListList() {
-      return modifierList_;
-    }
-    /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifierOrBuilder> 
-        getModifierListOrBuilderList() {
-      return modifierList_;
-    }
-    /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
-     */
-    @java.lang.Override
-    public int getModifierListCount() {
-      return modifierList_.size();
-    }
-    /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier getModifierList(int index) {
-      return modifierList_.get(index);
-    }
-    /**
-     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifierOrBuilder getModifierListOrBuilder(
-        int index) {
-      return modifierList_.get(index);
+    public boolean getIsActive() {
+      return isActive_;
     }
 
     public static final int POS_FIELD_NUMBER = 4;
@@ -473,26 +353,15 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       return moveDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : moveDir_;
     }
 
-    public static final int SPEED_INCREASE_COUNT_FIELD_NUMBER = 15;
-    private int speedIncreaseCount_ = 0;
+    public static final int SPEED_FIELD_NUMBER = 6;
+    private int speed_ = 0;
     /**
-     * <code>uint32 speed_increase_count = 15;</code>
-     * @return The speedIncreaseCount.
+     * <code>int32 speed = 6;</code>
+     * @return The speed.
      */
     @java.lang.Override
-    public int getSpeedIncreaseCount() {
-      return speedIncreaseCount_;
-    }
-
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
-    /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
-     */
-    @java.lang.Override
-    public int getId() {
-      return id_;
+    public int getSpeed() {
+      return speed_;
     }
 
     public static final int INIT_PEER_ID_FIELD_NUMBER = 7;
@@ -517,6 +386,17 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       return state_;
     }
 
+    public static final int ELEMENT_TYPE_FIELD_NUMBER = 9;
+    private int elementType_ = 0;
+    /**
+     * <code>uint32 element_type = 9;</code>
+     * @return The elementType.
+     */
+    @java.lang.Override
+    public int getElementType() {
+      return elementType_;
+    }
+
     public static final int ELEMENT_REACTION_BUFF_FIELD_NUMBER = 10;
     private int elementReactionBuff_ = 0;
     /**
@@ -528,15 +408,45 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       return elementReactionBuff_;
     }
 
-    public static final int IS_ACTIVE_FIELD_NUMBER = 3;
-    private boolean isActive_ = false;
+    public static final int MODIFIER_LIST_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> modifierList_;
     /**
-     * <code>bool is_active = 3;</code>
-     * @return The isActive.
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
      */
     @java.lang.Override
-    public boolean getIsActive() {
-      return isActive_;
+    public java.util.List<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> getModifierListList() {
+      return modifierList_;
+    }
+    /**
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifierOrBuilder> 
+        getModifierListOrBuilderList() {
+      return modifierList_;
+    }
+    /**
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
+     */
+    @java.lang.Override
+    public int getModifierListCount() {
+      return modifierList_.size();
+    }
+    /**
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier getModifierList(int index) {
+      return modifierList_.get(index);
+    }
+    /**
+     * <code>repeated .BreakoutPhysicalObjectModifier modifier_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifierOrBuilder getModifierListOrBuilder(
+        int index) {
+      return modifierList_.get(index);
     }
 
     public static final int TOTAL_ROTATION_FIELD_NUMBER = 12;
@@ -550,37 +460,45 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       return totalRotation_;
     }
 
-    public static final int SPEED_FIELD_NUMBER = 6;
-    private int speed_ = 0;
+    public static final int INFO_LIST_FIELD_NUMBER = 13;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> infoList_;
     /**
-     * <code>int32 speed = 6;</code>
-     * @return The speed.
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
      */
     @java.lang.Override
-    public int getSpeed() {
-      return speed_;
+    public java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> getInfoListList() {
+      return infoList_;
     }
-
-    public static final int INDEX_FIELD_NUMBER = 2;
-    private int index_ = 0;
     /**
-     * <code>uint32 index = 2;</code>
-     * @return The index.
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
      */
     @java.lang.Override
-    public int getIndex() {
-      return index_;
+    public java.util.List<? extends emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> 
+        getInfoListOrBuilderList() {
+      return infoList_;
     }
-
-    public static final int ELEMENT_TYPE_FIELD_NUMBER = 9;
-    private int elementType_ = 0;
     /**
-     * <code>uint32 element_type = 9;</code>
-     * @return The elementType.
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
      */
     @java.lang.Override
-    public int getElementType() {
-      return elementType_;
+    public int getInfoListCount() {
+      return infoList_.size();
+    }
+    /**
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo getInfoList(int index) {
+      return infoList_.get(index);
+    }
+    /**
+     * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder getInfoListOrBuilder(
+        int index) {
+      return infoList_.get(index);
     }
 
     public static final int LAST_HIT_PEER_ID_FIELD_NUMBER = 14;
@@ -594,6 +512,17 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       return lastHitPeerId_;
     }
 
+    public static final int SPEED_INCREASE_COUNT_FIELD_NUMBER = 15;
+    private int speedIncreaseCount_ = 0;
+    /**
+     * <code>uint32 speed_increase_count = 15;</code>
+     * @return The speedIncreaseCount.
+     */
+    @java.lang.Override
+    public int getSpeedIncreaseCount() {
+      return speedIncreaseCount_;
+    }
+
     public static final int OFFSET_FIELD_NUMBER = 16;
     private int offset_ = 0;
     /**
@@ -604,6 +533,77 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
     public int getOffset() {
       return offset_;
     }
+
+    public static final int PHNIPOOLLKH_FIELD_NUMBER = 17;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> pHNIPOOLLKH_;
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> getPHNIPOOLLKHList() {
+      return pHNIPOOLLKH_;
+    }
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder> 
+        getPHNIPOOLLKHOrBuilderList() {
+      return pHNIPOOLLKH_;
+    }
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    @java.lang.Override
+    public int getPHNIPOOLLKHCount() {
+      return pHNIPOOLLKH_.size();
+    }
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int getPHNIPOOLLKH(int index) {
+      return pHNIPOOLLKH_.get(index);
+    }
+    /**
+     * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder getPHNIPOOLLKHOrBuilder(
+        int index) {
+      return pHNIPOOLLKH_.get(index);
+    }
+
+    public static final int INT_PARAM_LIST_FIELD_NUMBER = 18;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList intParamList_ =
+        emptyIntList();
+    /**
+     * <code>repeated int32 int_param_list = 18;</code>
+     * @return A list containing the intParamList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getIntParamListList() {
+      return intParamList_;
+    }
+    /**
+     * <code>repeated int32 int_param_list = 18;</code>
+     * @return The count of intParamList.
+     */
+    public int getIntParamListCount() {
+      return intParamList_.size();
+    }
+    /**
+     * <code>repeated int32 int_param_list = 18;</code>
+     * @param index The index of the element to return.
+     * @return The intParamList at the given index.
+     */
+    public int getIntParamList(int index) {
+      return intParamList_.getInt(index);
+    }
+    private int intParamListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -668,8 +668,8 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       if (offset_ != 0) {
         output.writeInt32(16, offset_);
       }
-      for (int i = 0; i < dLDMILGJGGE_.size(); i++) {
-        output.writeMessage(17, dLDMILGJGGE_.get(i));
+      for (int i = 0; i < pHNIPOOLLKH_.size(); i++) {
+        output.writeMessage(17, pHNIPOOLLKH_.get(i));
       }
       if (getIntParamListList().size() > 0) {
         output.writeUInt32NoTag(146);
@@ -758,10 +758,10 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       }
 
           {
-            final int count = dLDMILGJGGE_.size();
+            final int count = pHNIPOOLLKH_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(dLDMILGJGGE_.get(i));
+                .computeMessageSizeNoTag(pHNIPOOLLKH_.get(i));
             }
             size += 2 * count;
           }
@@ -803,14 +803,12 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.BreakoutPhysicalObjectOuterClass.BreakoutPhysicalObject other = (emu.grasscutter.net.proto.BreakoutPhysicalObjectOuterClass.BreakoutPhysicalObject) obj;
 
-      if (!getIntParamListList()
-          .equals(other.getIntParamListList())) return false;
-      if (!getInfoListList()
-          .equals(other.getInfoListList())) return false;
-      if (!getDLDMILGJGGEList()
-          .equals(other.getDLDMILGJGGEList())) return false;
-      if (!getModifierListList()
-          .equals(other.getModifierListList())) return false;
+      if (getId()
+          != other.getId()) return false;
+      if (getIndex()
+          != other.getIndex()) return false;
+      if (getIsActive()
+          != other.getIsActive()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
@@ -821,30 +819,32 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
         if (!getMoveDir()
             .equals(other.getMoveDir())) return false;
       }
-      if (getSpeedIncreaseCount()
-          != other.getSpeedIncreaseCount()) return false;
-      if (getId()
-          != other.getId()) return false;
+      if (getSpeed()
+          != other.getSpeed()) return false;
       if (getInitPeerId()
           != other.getInitPeerId()) return false;
       if (getState()
           != other.getState()) return false;
-      if (getElementReactionBuff()
-          != other.getElementReactionBuff()) return false;
-      if (getIsActive()
-          != other.getIsActive()) return false;
-      if (getTotalRotation()
-          != other.getTotalRotation()) return false;
-      if (getSpeed()
-          != other.getSpeed()) return false;
-      if (getIndex()
-          != other.getIndex()) return false;
       if (getElementType()
           != other.getElementType()) return false;
+      if (getElementReactionBuff()
+          != other.getElementReactionBuff()) return false;
+      if (!getModifierListList()
+          .equals(other.getModifierListList())) return false;
+      if (getTotalRotation()
+          != other.getTotalRotation()) return false;
+      if (!getInfoListList()
+          .equals(other.getInfoListList())) return false;
       if (getLastHitPeerId()
           != other.getLastHitPeerId()) return false;
+      if (getSpeedIncreaseCount()
+          != other.getSpeedIncreaseCount()) return false;
       if (getOffset()
           != other.getOffset()) return false;
+      if (!getPHNIPOOLLKHList()
+          .equals(other.getPHNIPOOLLKHList())) return false;
+      if (!getIntParamListList()
+          .equals(other.getIntParamListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -856,22 +856,13 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getIntParamListCount() > 0) {
-        hash = (37 * hash) + INT_PARAM_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getIntParamListList().hashCode();
-      }
-      if (getInfoListCount() > 0) {
-        hash = (37 * hash) + INFO_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getInfoListList().hashCode();
-      }
-      if (getDLDMILGJGGECount() > 0) {
-        hash = (37 * hash) + DLDMILGJGGE_FIELD_NUMBER;
-        hash = (53 * hash) + getDLDMILGJGGEList().hashCode();
-      }
-      if (getModifierListCount() > 0) {
-        hash = (37 * hash) + MODIFIER_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getModifierListList().hashCode();
-      }
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getIndex();
+      hash = (37 * hash) + IS_ACTIVE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsActive());
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
@@ -880,31 +871,40 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
         hash = (37 * hash) + MOVE_DIR_FIELD_NUMBER;
         hash = (53 * hash) + getMoveDir().hashCode();
       }
-      hash = (37 * hash) + SPEED_INCREASE_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getSpeedIncreaseCount();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
+      hash = (37 * hash) + SPEED_FIELD_NUMBER;
+      hash = (53 * hash) + getSpeed();
       hash = (37 * hash) + INIT_PEER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getInitPeerId();
       hash = (37 * hash) + STATE_FIELD_NUMBER;
       hash = (53 * hash) + getState();
-      hash = (37 * hash) + ELEMENT_REACTION_BUFF_FIELD_NUMBER;
-      hash = (53 * hash) + getElementReactionBuff();
-      hash = (37 * hash) + IS_ACTIVE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsActive());
-      hash = (37 * hash) + TOTAL_ROTATION_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalRotation();
-      hash = (37 * hash) + SPEED_FIELD_NUMBER;
-      hash = (53 * hash) + getSpeed();
-      hash = (37 * hash) + INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getIndex();
       hash = (37 * hash) + ELEMENT_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getElementType();
+      hash = (37 * hash) + ELEMENT_REACTION_BUFF_FIELD_NUMBER;
+      hash = (53 * hash) + getElementReactionBuff();
+      if (getModifierListCount() > 0) {
+        hash = (37 * hash) + MODIFIER_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getModifierListList().hashCode();
+      }
+      hash = (37 * hash) + TOTAL_ROTATION_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalRotation();
+      if (getInfoListCount() > 0) {
+        hash = (37 * hash) + INFO_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getInfoListList().hashCode();
+      }
       hash = (37 * hash) + LAST_HIT_PEER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLastHitPeerId();
+      hash = (37 * hash) + SPEED_INCREASE_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getSpeedIncreaseCount();
       hash = (37 * hash) + OFFSET_FIELD_NUMBER;
       hash = (53 * hash) + getOffset();
+      if (getPHNIPOOLLKHCount() > 0) {
+        hash = (37 * hash) + PHNIPOOLLKH_FIELD_NUMBER;
+        hash = (53 * hash) + getPHNIPOOLLKHList().hashCode();
+      }
+      if (getIntParamListCount() > 0) {
+        hash = (37 * hash) + INT_PARAM_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getIntParamListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1035,39 +1035,20 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetInfoListFieldBuilder();
-          internalGetDLDMILGJGGEFieldBuilder();
-          internalGetModifierListFieldBuilder();
           internalGetPosFieldBuilder();
           internalGetMoveDirFieldBuilder();
+          internalGetModifierListFieldBuilder();
+          internalGetInfoListFieldBuilder();
+          internalGetPHNIPOOLLKHFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        intParamList_ = emptyIntList();
-        if (infoListBuilder_ == null) {
-          infoList_ = java.util.Collections.emptyList();
-        } else {
-          infoList_ = null;
-          infoListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        if (dLDMILGJGGEBuilder_ == null) {
-          dLDMILGJGGE_ = java.util.Collections.emptyList();
-        } else {
-          dLDMILGJGGE_ = null;
-          dLDMILGJGGEBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        if (modifierListBuilder_ == null) {
-          modifierList_ = java.util.Collections.emptyList();
-        } else {
-          modifierList_ = null;
-          modifierListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000008);
+        id_ = 0;
+        index_ = 0;
+        isActive_ = false;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -1078,18 +1059,37 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
           moveDirBuilder_.dispose();
           moveDirBuilder_ = null;
         }
-        speedIncreaseCount_ = 0;
-        id_ = 0;
+        speed_ = 0;
         initPeerId_ = 0;
         state_ = 0;
-        elementReactionBuff_ = 0;
-        isActive_ = false;
-        totalRotation_ = 0;
-        speed_ = 0;
-        index_ = 0;
         elementType_ = 0;
+        elementReactionBuff_ = 0;
+        if (modifierListBuilder_ == null) {
+          modifierList_ = java.util.Collections.emptyList();
+        } else {
+          modifierList_ = null;
+          modifierListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000400);
+        totalRotation_ = 0;
+        if (infoListBuilder_ == null) {
+          infoList_ = java.util.Collections.emptyList();
+        } else {
+          infoList_ = null;
+          infoListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00001000);
         lastHitPeerId_ = 0;
+        speedIncreaseCount_ = 0;
         offset_ = 0;
+        if (pHNIPOOLLKHBuilder_ == null) {
+          pHNIPOOLLKH_ = java.util.Collections.emptyList();
+        } else {
+          pHNIPOOLLKH_ = null;
+          pHNIPOOLLKHBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00010000);
+        intParamList_ = emptyIntList();
         return this;
       }
 
@@ -1123,89 +1123,89 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BreakoutPhysicalObjectOuterClass.BreakoutPhysicalObject result) {
+        if (modifierListBuilder_ == null) {
+          if (((bitField0_ & 0x00000400) != 0)) {
+            modifierList_ = java.util.Collections.unmodifiableList(modifierList_);
+            bitField0_ = (bitField0_ & ~0x00000400);
+          }
+          result.modifierList_ = modifierList_;
+        } else {
+          result.modifierList_ = modifierListBuilder_.build();
+        }
         if (infoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00001000) != 0)) {
             infoList_ = java.util.Collections.unmodifiableList(infoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00001000);
           }
           result.infoList_ = infoList_;
         } else {
           result.infoList_ = infoListBuilder_.build();
         }
-        if (dLDMILGJGGEBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
-            dLDMILGJGGE_ = java.util.Collections.unmodifiableList(dLDMILGJGGE_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+        if (pHNIPOOLLKHBuilder_ == null) {
+          if (((bitField0_ & 0x00010000) != 0)) {
+            pHNIPOOLLKH_ = java.util.Collections.unmodifiableList(pHNIPOOLLKH_);
+            bitField0_ = (bitField0_ & ~0x00010000);
           }
-          result.dLDMILGJGGE_ = dLDMILGJGGE_;
+          result.pHNIPOOLLKH_ = pHNIPOOLLKH_;
         } else {
-          result.dLDMILGJGGE_ = dLDMILGJGGEBuilder_.build();
-        }
-        if (modifierListBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0)) {
-            modifierList_ = java.util.Collections.unmodifiableList(modifierList_);
-            bitField0_ = (bitField0_ & ~0x00000008);
-          }
-          result.modifierList_ = modifierList_;
-        } else {
-          result.modifierList_ = modifierListBuilder_.build();
+          result.pHNIPOOLLKH_ = pHNIPOOLLKHBuilder_.build();
         }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.BreakoutPhysicalObjectOuterClass.BreakoutPhysicalObject result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          intParamList_.makeImmutable();
-          result.intParamList_ = intParamList_;
+          result.id_ = id_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.index_ = index_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isActive_ = isActive_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.moveDir_ = moveDirBuilder_ == null
               ? moveDir_
               : moveDirBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.speed_ = speed_;
+        }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.speedIncreaseCount_ = speedIncreaseCount_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.id_ = id_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.initPeerId_ = initPeerId_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.state_ = state_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.elementType_ = elementType_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.elementReactionBuff_ = elementReactionBuff_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.isActive_ = isActive_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
           result.totalRotation_ = totalRotation_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.speed_ = speed_;
-        }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.index_ = index_;
-        }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.elementType_ = elementType_;
-        }
-        if (((from_bitField0_ & 0x00010000) != 0)) {
           result.lastHitPeerId_ = lastHitPeerId_;
         }
-        if (((from_bitField0_ & 0x00020000) != 0)) {
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.speedIncreaseCount_ = speedIncreaseCount_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
           result.offset_ = offset_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          intParamList_.makeImmutable();
+          result.intParamList_ = intParamList_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1222,74 +1222,41 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BreakoutPhysicalObjectOuterClass.BreakoutPhysicalObject other) {
         if (other == emu.grasscutter.net.proto.BreakoutPhysicalObjectOuterClass.BreakoutPhysicalObject.getDefaultInstance()) return this;
-        if (!other.intParamList_.isEmpty()) {
-          if (intParamList_.isEmpty()) {
-            intParamList_ = other.intParamList_;
-            intParamList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureIntParamListIsMutable();
-            intParamList_.addAll(other.intParamList_);
-          }
-          onChanged();
+        if (other.getId() != 0) {
+          setId(other.getId());
         }
-        if (infoListBuilder_ == null) {
-          if (!other.infoList_.isEmpty()) {
-            if (infoList_.isEmpty()) {
-              infoList_ = other.infoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-            } else {
-              ensureInfoListIsMutable();
-              infoList_.addAll(other.infoList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.infoList_.isEmpty()) {
-            if (infoListBuilder_.isEmpty()) {
-              infoListBuilder_.dispose();
-              infoListBuilder_ = null;
-              infoList_ = other.infoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-              infoListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetInfoListFieldBuilder() : null;
-            } else {
-              infoListBuilder_.addAllMessages(other.infoList_);
-            }
-          }
+        if (other.getIndex() != 0) {
+          setIndex(other.getIndex());
         }
-        if (dLDMILGJGGEBuilder_ == null) {
-          if (!other.dLDMILGJGGE_.isEmpty()) {
-            if (dLDMILGJGGE_.isEmpty()) {
-              dLDMILGJGGE_ = other.dLDMILGJGGE_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-            } else {
-              ensureDLDMILGJGGEIsMutable();
-              dLDMILGJGGE_.addAll(other.dLDMILGJGGE_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.dLDMILGJGGE_.isEmpty()) {
-            if (dLDMILGJGGEBuilder_.isEmpty()) {
-              dLDMILGJGGEBuilder_.dispose();
-              dLDMILGJGGEBuilder_ = null;
-              dLDMILGJGGE_ = other.dLDMILGJGGE_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-              dLDMILGJGGEBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetDLDMILGJGGEFieldBuilder() : null;
-            } else {
-              dLDMILGJGGEBuilder_.addAllMessages(other.dLDMILGJGGE_);
-            }
-          }
+        if (other.getIsActive() != false) {
+          setIsActive(other.getIsActive());
+        }
+        if (other.hasPos()) {
+          mergePos(other.getPos());
+        }
+        if (other.hasMoveDir()) {
+          mergeMoveDir(other.getMoveDir());
+        }
+        if (other.getSpeed() != 0) {
+          setSpeed(other.getSpeed());
+        }
+        if (other.getInitPeerId() != 0) {
+          setInitPeerId(other.getInitPeerId());
+        }
+        if (other.getState() != 0) {
+          setState(other.getState());
+        }
+        if (other.getElementType() != 0) {
+          setElementType(other.getElementType());
+        }
+        if (other.getElementReactionBuff() != 0) {
+          setElementReactionBuff(other.getElementReactionBuff());
         }
         if (modifierListBuilder_ == null) {
           if (!other.modifierList_.isEmpty()) {
             if (modifierList_.isEmpty()) {
               modifierList_ = other.modifierList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000400);
             } else {
               ensureModifierListIsMutable();
               modifierList_.addAll(other.modifierList_);
@@ -1302,7 +1269,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
               modifierListBuilder_.dispose();
               modifierListBuilder_ = null;
               modifierList_ = other.modifierList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000400);
               modifierListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetModifierListFieldBuilder() : null;
@@ -1311,47 +1278,80 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
             }
           }
         }
-        if (other.hasPos()) {
-          mergePos(other.getPos());
-        }
-        if (other.hasMoveDir()) {
-          mergeMoveDir(other.getMoveDir());
-        }
-        if (other.getSpeedIncreaseCount() != 0) {
-          setSpeedIncreaseCount(other.getSpeedIncreaseCount());
-        }
-        if (other.getId() != 0) {
-          setId(other.getId());
-        }
-        if (other.getInitPeerId() != 0) {
-          setInitPeerId(other.getInitPeerId());
-        }
-        if (other.getState() != 0) {
-          setState(other.getState());
-        }
-        if (other.getElementReactionBuff() != 0) {
-          setElementReactionBuff(other.getElementReactionBuff());
-        }
-        if (other.getIsActive() != false) {
-          setIsActive(other.getIsActive());
-        }
         if (other.getTotalRotation() != 0) {
           setTotalRotation(other.getTotalRotation());
         }
-        if (other.getSpeed() != 0) {
-          setSpeed(other.getSpeed());
-        }
-        if (other.getIndex() != 0) {
-          setIndex(other.getIndex());
-        }
-        if (other.getElementType() != 0) {
-          setElementType(other.getElementType());
+        if (infoListBuilder_ == null) {
+          if (!other.infoList_.isEmpty()) {
+            if (infoList_.isEmpty()) {
+              infoList_ = other.infoList_;
+              bitField0_ = (bitField0_ & ~0x00001000);
+            } else {
+              ensureInfoListIsMutable();
+              infoList_.addAll(other.infoList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.infoList_.isEmpty()) {
+            if (infoListBuilder_.isEmpty()) {
+              infoListBuilder_.dispose();
+              infoListBuilder_ = null;
+              infoList_ = other.infoList_;
+              bitField0_ = (bitField0_ & ~0x00001000);
+              infoListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetInfoListFieldBuilder() : null;
+            } else {
+              infoListBuilder_.addAllMessages(other.infoList_);
+            }
+          }
         }
         if (other.getLastHitPeerId() != 0) {
           setLastHitPeerId(other.getLastHitPeerId());
         }
+        if (other.getSpeedIncreaseCount() != 0) {
+          setSpeedIncreaseCount(other.getSpeedIncreaseCount());
+        }
         if (other.getOffset() != 0) {
           setOffset(other.getOffset());
+        }
+        if (pHNIPOOLLKHBuilder_ == null) {
+          if (!other.pHNIPOOLLKH_.isEmpty()) {
+            if (pHNIPOOLLKH_.isEmpty()) {
+              pHNIPOOLLKH_ = other.pHNIPOOLLKH_;
+              bitField0_ = (bitField0_ & ~0x00010000);
+            } else {
+              ensurePHNIPOOLLKHIsMutable();
+              pHNIPOOLLKH_.addAll(other.pHNIPOOLLKH_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.pHNIPOOLLKH_.isEmpty()) {
+            if (pHNIPOOLLKHBuilder_.isEmpty()) {
+              pHNIPOOLLKHBuilder_.dispose();
+              pHNIPOOLLKHBuilder_ = null;
+              pHNIPOOLLKH_ = other.pHNIPOOLLKH_;
+              bitField0_ = (bitField0_ & ~0x00010000);
+              pHNIPOOLLKHBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetPHNIPOOLLKHFieldBuilder() : null;
+            } else {
+              pHNIPOOLLKHBuilder_.addAllMessages(other.pHNIPOOLLKH_);
+            }
+          }
+        }
+        if (!other.intParamList_.isEmpty()) {
+          if (intParamList_.isEmpty()) {
+            intParamList_ = other.intParamList_;
+            intParamList_.makeImmutable();
+            bitField0_ |= 0x00020000;
+          } else {
+            ensureIntParamListIsMutable();
+            intParamList_.addAll(other.intParamList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1379,56 +1379,56 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 index_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isActive_ = input.readBool();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
                 input.readMessage(
                     internalGetMoveDirFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               case 48: {
                 speed_ = input.readInt32();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
                 initPeerId_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
                 state_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 64
               case 72: {
                 elementType_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 72
               case 80: {
                 elementReactionBuff_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 90: {
@@ -1446,7 +1446,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
               } // case 90
               case 96: {
                 totalRotation_ = input.readInt32();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 96
               case 106: {
@@ -1464,29 +1464,29 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
               } // case 106
               case 112: {
                 lastHitPeerId_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 112
               case 120: {
                 speedIncreaseCount_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 120
               case 128: {
                 offset_ = input.readInt32();
-                bitField0_ |= 0x00020000;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 128
               case 138: {
-                emu.grasscutter.net.proto.Vector2Int._Vector2Int m =
+                emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.Vector2Int._Vector2Int.parser(),
+                        emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.parser(),
                         extensionRegistry);
-                if (dLDMILGJGGEBuilder_ == null) {
-                  ensureDLDMILGJGGEIsMutable();
-                  dLDMILGJGGE_.add(m);
+                if (pHNIPOOLLKHBuilder_ == null) {
+                  ensurePHNIPOOLLKHIsMutable();
+                  pHNIPOOLLKH_.add(m);
                 } else {
-                  dLDMILGJGGEBuilder_.addMessage(m);
+                  pHNIPOOLLKHBuilder_.addMessage(m);
                 }
                 break;
               } // case 138
@@ -1523,564 +1523,506 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList intParamList_ = emptyIntList();
-      private void ensureIntParamListIsMutable() {
-        if (!intParamList_.isModifiable()) {
-          intParamList_ = makeMutableCopy(intParamList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int id_ ;
       /**
-       * <code>repeated int32 int_param_list = 18;</code>
-       * @return A list containing the intParamList.
+       * <code>uint32 id = 1;</code>
+       * @return The id.
        */
-      public java.util.List<java.lang.Integer>
-          getIntParamListList() {
-        intParamList_.makeImmutable();
-        return intParamList_;
+      @java.lang.Override
+      public int getId() {
+        return id_;
       }
       /**
-       * <code>repeated int32 int_param_list = 18;</code>
-       * @return The count of intParamList.
-       */
-      public int getIntParamListCount() {
-        return intParamList_.size();
-      }
-      /**
-       * <code>repeated int32 int_param_list = 18;</code>
-       * @param index The index of the element to return.
-       * @return The intParamList at the given index.
-       */
-      public int getIntParamList(int index) {
-        return intParamList_.getInt(index);
-      }
-      /**
-       * <code>repeated int32 int_param_list = 18;</code>
-       * @param index The index to set the value at.
-       * @param value The intParamList to set.
+       * <code>uint32 id = 1;</code>
+       * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setIntParamList(
-          int index, int value) {
+      public Builder setId(int value) {
 
-        ensureIntParamListIsMutable();
-        intParamList_.setInt(index, value);
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated int32 int_param_list = 18;</code>
-       * @param value The intParamList to add.
+       * <code>uint32 id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addIntParamList(int value) {
-
-        ensureIntParamListIsMutable();
-        intParamList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 int_param_list = 18;</code>
-       * @param values The intParamList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllIntParamList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureIntParamListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, intParamList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated int32 int_param_list = 18;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIntParamList() {
-        intParamList_ = emptyIntList();
+      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        id_ = 0;
         onChanged();
         return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> infoList_ =
-        java.util.Collections.emptyList();
-      private void ensureInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          infoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo>(infoList_);
-          bitField0_ |= 0x00000002;
-         }
+      private int index_ ;
+      /**
+       * <code>uint32 index = 2;</code>
+       * @return The index.
+       */
+      @java.lang.Override
+      public int getIndex() {
+        return index_;
+      }
+      /**
+       * <code>uint32 index = 2;</code>
+       * @param value The index to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIndex(int value) {
+
+        index_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 index = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIndex() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        index_ = 0;
+        onChanged();
+        return this;
       }
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> infoListBuilder_;
+      private boolean isActive_ ;
+      /**
+       * <code>bool is_active = 3;</code>
+       * @return The isActive.
+       */
+      @java.lang.Override
+      public boolean getIsActive() {
+        return isActive_;
+      }
+      /**
+       * <code>bool is_active = 3;</code>
+       * @param value The isActive to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsActive(boolean value) {
 
+        isActive_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
       /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       * <code>bool is_active = 3;</code>
+       * @return This builder for chaining.
        */
-      public java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> getInfoListList() {
-        if (infoListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(infoList_);
+      public Builder clearIsActive() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isActive_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 pos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> posBuilder_;
+      /**
+       * <code>.BreakoutVector2 pos = 4;</code>
+       * @return Whether the pos field is set.
+       */
+      public boolean hasPos() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <code>.BreakoutVector2 pos = 4;</code>
+       * @return The pos.
+       */
+      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getPos() {
+        if (posBuilder_ == null) {
+          return pos_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : pos_;
         } else {
-          return infoListBuilder_.getMessageList();
+          return posBuilder_.getMessage();
         }
       }
       /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       * <code>.BreakoutVector2 pos = 4;</code>
        */
-      public int getInfoListCount() {
-        if (infoListBuilder_ == null) {
-          return infoList_.size();
-        } else {
-          return infoListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo getInfoList(int index) {
-        if (infoListBuilder_ == null) {
-          return infoList_.get(index);
-        } else {
-          return infoListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public Builder setInfoList(
-          int index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo value) {
-        if (infoListBuilder_ == null) {
+      public Builder setPos(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
+        if (posBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureInfoListIsMutable();
-          infoList_.set(index, value);
-          onChanged();
+          pos_ = value;
         } else {
-          infoListBuilder_.setMessage(index, value);
+          posBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BreakoutVector2 pos = 4;</code>
+       */
+      public Builder setPos(
+          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder builderForValue) {
+        if (posBuilder_ == null) {
+          pos_ = builderForValue.build();
+        } else {
+          posBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BreakoutVector2 pos = 4;</code>
+       */
+      public Builder mergePos(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
+        if (posBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            pos_ != null &&
+            pos_ != emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance()) {
+            getPosBuilder().mergeFrom(value);
+          } else {
+            pos_ = value;
+          }
+        } else {
+          posBuilder_.mergeFrom(value);
+        }
+        if (pos_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
         }
         return this;
       }
       /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       * <code>.BreakoutVector2 pos = 4;</code>
        */
-      public Builder setInfoList(
-          int index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder builderForValue) {
-        if (infoListBuilder_ == null) {
-          ensureInfoListIsMutable();
-          infoList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          infoListBuilder_.setMessage(index, builderForValue.build());
+      public Builder clearPos() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        pos_ = null;
+        if (posBuilder_ != null) {
+          posBuilder_.dispose();
+          posBuilder_ = null;
         }
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       * <code>.BreakoutVector2 pos = 4;</code>
        */
-      public Builder addInfoList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo value) {
-        if (infoListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureInfoListIsMutable();
-          infoList_.add(value);
-          onChanged();
+      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder getPosBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BreakoutVector2 pos = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getPosOrBuilder() {
+        if (posBuilder_ != null) {
+          return posBuilder_.getMessageOrBuilder();
         } else {
-          infoListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public Builder addInfoList(
-          int index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo value) {
-        if (infoListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureInfoListIsMutable();
-          infoList_.add(index, value);
-          onChanged();
-        } else {
-          infoListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public Builder addInfoList(
-          emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder builderForValue) {
-        if (infoListBuilder_ == null) {
-          ensureInfoListIsMutable();
-          infoList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          infoListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public Builder addInfoList(
-          int index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder builderForValue) {
-        if (infoListBuilder_ == null) {
-          ensureInfoListIsMutable();
-          infoList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          infoListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public Builder addAllInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> values) {
-        if (infoListBuilder_ == null) {
-          ensureInfoListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, infoList_);
-          onChanged();
-        } else {
-          infoListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public Builder clearInfoList() {
-        if (infoListBuilder_ == null) {
-          infoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-        } else {
-          infoListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public Builder removeInfoList(int index) {
-        if (infoListBuilder_ == null) {
-          ensureInfoListIsMutable();
-          infoList_.remove(index);
-          onChanged();
-        } else {
-          infoListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder getInfoListBuilder(
-          int index) {
-        return internalGetInfoListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder getInfoListOrBuilder(
-          int index) {
-        if (infoListBuilder_ == null) {
-          return infoList_.get(index);  } else {
-          return infoListBuilder_.getMessageOrBuilder(index);
+          return pos_ == null ?
+              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : pos_;
         }
       }
       /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       * <code>.BreakoutVector2 pos = 4;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> 
-           getInfoListOrBuilderList() {
-        if (infoListBuilder_ != null) {
-          return infoListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(infoList_);
-        }
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder addInfoListBuilder() {
-        return internalGetInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder addInfoListBuilder(
-          int index) {
-        return internalGetInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder> 
-           getInfoListBuilderList() {
-        return internalGetInfoListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> 
-          internalGetInfoListFieldBuilder() {
-        if (infoListBuilder_ == null) {
-          infoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder>(
-                  infoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> 
+          internalGetPosFieldBuilder() {
+        if (posBuilder_ == null) {
+          posBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder>(
+                  getPos(),
                   getParentForChildren(),
                   isClean());
-          infoList_ = null;
+          pos_ = null;
         }
-        return infoListBuilder_;
+        return posBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.Vector2Int._Vector2Int> dLDMILGJGGE_ =
-        java.util.Collections.emptyList();
-      private void ensureDLDMILGJGGEIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          dLDMILGJGGE_ = new java.util.ArrayList<emu.grasscutter.net.proto.Vector2Int._Vector2Int>(dLDMILGJGGE_);
-          bitField0_ |= 0x00000004;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.Vector2Int._Vector2Int, emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder, emu.grasscutter.net.proto.Vector2Int._Vector2IntOrBuilder> dLDMILGJGGEBuilder_;
-
+      private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 moveDir_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> moveDirBuilder_;
       /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
+       * <code>.BreakoutVector2 move_dir = 5;</code>
+       * @return Whether the moveDir field is set.
        */
-      public java.util.List<emu.grasscutter.net.proto.Vector2Int._Vector2Int> getDLDMILGJGGEList() {
-        if (dLDMILGJGGEBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(dLDMILGJGGE_);
+      public boolean hasMoveDir() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <code>.BreakoutVector2 move_dir = 5;</code>
+       * @return The moveDir.
+       */
+      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getMoveDir() {
+        if (moveDirBuilder_ == null) {
+          return moveDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : moveDir_;
         } else {
-          return dLDMILGJGGEBuilder_.getMessageList();
+          return moveDirBuilder_.getMessage();
         }
       }
       /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
+       * <code>.BreakoutVector2 move_dir = 5;</code>
        */
-      public int getDLDMILGJGGECount() {
-        if (dLDMILGJGGEBuilder_ == null) {
-          return dLDMILGJGGE_.size();
-        } else {
-          return dLDMILGJGGEBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public emu.grasscutter.net.proto.Vector2Int._Vector2Int getDLDMILGJGGE(int index) {
-        if (dLDMILGJGGEBuilder_ == null) {
-          return dLDMILGJGGE_.get(index);
-        } else {
-          return dLDMILGJGGEBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public Builder setDLDMILGJGGE(
-          int index, emu.grasscutter.net.proto.Vector2Int._Vector2Int value) {
-        if (dLDMILGJGGEBuilder_ == null) {
+      public Builder setMoveDir(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
+        if (moveDirBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureDLDMILGJGGEIsMutable();
-          dLDMILGJGGE_.set(index, value);
-          onChanged();
+          moveDir_ = value;
         } else {
-          dLDMILGJGGEBuilder_.setMessage(index, value);
+          moveDirBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BreakoutVector2 move_dir = 5;</code>
+       */
+      public Builder setMoveDir(
+          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder builderForValue) {
+        if (moveDirBuilder_ == null) {
+          moveDir_ = builderForValue.build();
+        } else {
+          moveDirBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BreakoutVector2 move_dir = 5;</code>
+       */
+      public Builder mergeMoveDir(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
+        if (moveDirBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            moveDir_ != null &&
+            moveDir_ != emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance()) {
+            getMoveDirBuilder().mergeFrom(value);
+          } else {
+            moveDir_ = value;
+          }
+        } else {
+          moveDirBuilder_.mergeFrom(value);
+        }
+        if (moveDir_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
         }
         return this;
       }
       /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
+       * <code>.BreakoutVector2 move_dir = 5;</code>
        */
-      public Builder setDLDMILGJGGE(
-          int index, emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder builderForValue) {
-        if (dLDMILGJGGEBuilder_ == null) {
-          ensureDLDMILGJGGEIsMutable();
-          dLDMILGJGGE_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          dLDMILGJGGEBuilder_.setMessage(index, builderForValue.build());
+      public Builder clearMoveDir() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        moveDir_ = null;
+        if (moveDirBuilder_ != null) {
+          moveDirBuilder_.dispose();
+          moveDirBuilder_ = null;
         }
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
+       * <code>.BreakoutVector2 move_dir = 5;</code>
        */
-      public Builder addDLDMILGJGGE(emu.grasscutter.net.proto.Vector2Int._Vector2Int value) {
-        if (dLDMILGJGGEBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureDLDMILGJGGEIsMutable();
-          dLDMILGJGGE_.add(value);
-          onChanged();
+      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder getMoveDirBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetMoveDirFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BreakoutVector2 move_dir = 5;</code>
+       */
+      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getMoveDirOrBuilder() {
+        if (moveDirBuilder_ != null) {
+          return moveDirBuilder_.getMessageOrBuilder();
         } else {
-          dLDMILGJGGEBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public Builder addDLDMILGJGGE(
-          int index, emu.grasscutter.net.proto.Vector2Int._Vector2Int value) {
-        if (dLDMILGJGGEBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureDLDMILGJGGEIsMutable();
-          dLDMILGJGGE_.add(index, value);
-          onChanged();
-        } else {
-          dLDMILGJGGEBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public Builder addDLDMILGJGGE(
-          emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder builderForValue) {
-        if (dLDMILGJGGEBuilder_ == null) {
-          ensureDLDMILGJGGEIsMutable();
-          dLDMILGJGGE_.add(builderForValue.build());
-          onChanged();
-        } else {
-          dLDMILGJGGEBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public Builder addDLDMILGJGGE(
-          int index, emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder builderForValue) {
-        if (dLDMILGJGGEBuilder_ == null) {
-          ensureDLDMILGJGGEIsMutable();
-          dLDMILGJGGE_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          dLDMILGJGGEBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public Builder addAllDLDMILGJGGE(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.Vector2Int._Vector2Int> values) {
-        if (dLDMILGJGGEBuilder_ == null) {
-          ensureDLDMILGJGGEIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, dLDMILGJGGE_);
-          onChanged();
-        } else {
-          dLDMILGJGGEBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public Builder clearDLDMILGJGGE() {
-        if (dLDMILGJGGEBuilder_ == null) {
-          dLDMILGJGGE_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-        } else {
-          dLDMILGJGGEBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public Builder removeDLDMILGJGGE(int index) {
-        if (dLDMILGJGGEBuilder_ == null) {
-          ensureDLDMILGJGGEIsMutable();
-          dLDMILGJGGE_.remove(index);
-          onChanged();
-        } else {
-          dLDMILGJGGEBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder getDLDMILGJGGEBuilder(
-          int index) {
-        return internalGetDLDMILGJGGEFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public emu.grasscutter.net.proto.Vector2Int._Vector2IntOrBuilder getDLDMILGJGGEOrBuilder(
-          int index) {
-        if (dLDMILGJGGEBuilder_ == null) {
-          return dLDMILGJGGE_.get(index);  } else {
-          return dLDMILGJGGEBuilder_.getMessageOrBuilder(index);
+          return moveDir_ == null ?
+              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : moveDir_;
         }
       }
       /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
+       * <code>.BreakoutVector2 move_dir = 5;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.Vector2Int._Vector2IntOrBuilder> 
-           getDLDMILGJGGEOrBuilderList() {
-        if (dLDMILGJGGEBuilder_ != null) {
-          return dLDMILGJGGEBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(dLDMILGJGGE_);
-        }
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder addDLDMILGJGGEBuilder() {
-        return internalGetDLDMILGJGGEFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.Vector2Int._Vector2Int.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder addDLDMILGJGGEBuilder(
-          int index) {
-        return internalGetDLDMILGJGGEFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.Vector2Int._Vector2Int.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._Vector2Int DLDMILGJGGE = 17;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder> 
-           getDLDMILGJGGEBuilderList() {
-        return internalGetDLDMILGJGGEFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.Vector2Int._Vector2Int, emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder, emu.grasscutter.net.proto.Vector2Int._Vector2IntOrBuilder> 
-          internalGetDLDMILGJGGEFieldBuilder() {
-        if (dLDMILGJGGEBuilder_ == null) {
-          dLDMILGJGGEBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.Vector2Int._Vector2Int, emu.grasscutter.net.proto.Vector2Int._Vector2Int.Builder, emu.grasscutter.net.proto.Vector2Int._Vector2IntOrBuilder>(
-                  dLDMILGJGGE_,
-                  ((bitField0_ & 0x00000004) != 0),
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> 
+          internalGetMoveDirFieldBuilder() {
+        if (moveDirBuilder_ == null) {
+          moveDirBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder>(
+                  getMoveDir(),
                   getParentForChildren(),
                   isClean());
-          dLDMILGJGGE_ = null;
+          moveDir_ = null;
         }
-        return dLDMILGJGGEBuilder_;
+        return moveDirBuilder_;
+      }
+
+      private int speed_ ;
+      /**
+       * <code>int32 speed = 6;</code>
+       * @return The speed.
+       */
+      @java.lang.Override
+      public int getSpeed() {
+        return speed_;
+      }
+      /**
+       * <code>int32 speed = 6;</code>
+       * @param value The speed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSpeed(int value) {
+
+        speed_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 speed = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSpeed() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        speed_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int initPeerId_ ;
+      /**
+       * <code>uint32 init_peer_id = 7;</code>
+       * @return The initPeerId.
+       */
+      @java.lang.Override
+      public int getInitPeerId() {
+        return initPeerId_;
+      }
+      /**
+       * <code>uint32 init_peer_id = 7;</code>
+       * @param value The initPeerId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInitPeerId(int value) {
+
+        initPeerId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 init_peer_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInitPeerId() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        initPeerId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int state_ ;
+      /**
+       * <code>uint32 state = 8;</code>
+       * @return The state.
+       */
+      @java.lang.Override
+      public int getState() {
+        return state_;
+      }
+      /**
+       * <code>uint32 state = 8;</code>
+       * @param value The state to set.
+       * @return This builder for chaining.
+       */
+      public Builder setState(int value) {
+
+        state_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 state = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearState() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        state_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int elementType_ ;
+      /**
+       * <code>uint32 element_type = 9;</code>
+       * @return The elementType.
+       */
+      @java.lang.Override
+      public int getElementType() {
+        return elementType_;
+      }
+      /**
+       * <code>uint32 element_type = 9;</code>
+       * @param value The elementType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setElementType(int value) {
+
+        elementType_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 element_type = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearElementType() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        elementType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int elementReactionBuff_ ;
+      /**
+       * <code>uint32 element_reaction_buff = 10;</code>
+       * @return The elementReactionBuff.
+       */
+      @java.lang.Override
+      public int getElementReactionBuff() {
+        return elementReactionBuff_;
+      }
+      /**
+       * <code>uint32 element_reaction_buff = 10;</code>
+       * @param value The elementReactionBuff to set.
+       * @return This builder for chaining.
+       */
+      public Builder setElementReactionBuff(int value) {
+
+        elementReactionBuff_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 element_reaction_buff = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearElementReactionBuff() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        elementReactionBuff_ = 0;
+        onChanged();
+        return this;
       }
 
       private java.util.List<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier> modifierList_ =
         java.util.Collections.emptyList();
       private void ensureModifierListIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
+        if (!((bitField0_ & 0x00000400) != 0)) {
           modifierList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier>(modifierList_);
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000400;
          }
       }
 
@@ -2224,7 +2166,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       public Builder clearModifierList() {
         if (modifierListBuilder_ == null) {
           modifierList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000400);
           onChanged();
         } else {
           modifierListBuilder_.clear();
@@ -2301,442 +2243,12 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
           modifierListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier, emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifier.Builder, emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.BreakoutPhysicalObjectModifierOrBuilder>(
                   modifierList_,
-                  ((bitField0_ & 0x00000008) != 0),
+                  ((bitField0_ & 0x00000400) != 0),
                   getParentForChildren(),
                   isClean());
           modifierList_ = null;
         }
         return modifierListBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 pos_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> posBuilder_;
-      /**
-       * <code>.BreakoutVector2 pos = 4;</code>
-       * @return Whether the pos field is set.
-       */
-      public boolean hasPos() {
-        return ((bitField0_ & 0x00000010) != 0);
-      }
-      /**
-       * <code>.BreakoutVector2 pos = 4;</code>
-       * @return The pos.
-       */
-      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getPos() {
-        if (posBuilder_ == null) {
-          return pos_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : pos_;
-        } else {
-          return posBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.BreakoutVector2 pos = 4;</code>
-       */
-      public Builder setPos(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
-        if (posBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          pos_ = value;
-        } else {
-          posBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 pos = 4;</code>
-       */
-      public Builder setPos(
-          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder builderForValue) {
-        if (posBuilder_ == null) {
-          pos_ = builderForValue.build();
-        } else {
-          posBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 pos = 4;</code>
-       */
-      public Builder mergePos(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
-        if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
-            pos_ != null &&
-            pos_ != emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance()) {
-            getPosBuilder().mergeFrom(value);
-          } else {
-            pos_ = value;
-          }
-        } else {
-          posBuilder_.mergeFrom(value);
-        }
-        if (pos_ != null) {
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 pos = 4;</code>
-       */
-      public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        pos_ = null;
-        if (posBuilder_ != null) {
-          posBuilder_.dispose();
-          posBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 pos = 4;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder getPosBuilder() {
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return internalGetPosFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.BreakoutVector2 pos = 4;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getPosOrBuilder() {
-        if (posBuilder_ != null) {
-          return posBuilder_.getMessageOrBuilder();
-        } else {
-          return pos_ == null ?
-              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : pos_;
-        }
-      }
-      /**
-       * <code>.BreakoutVector2 pos = 4;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> 
-          internalGetPosFieldBuilder() {
-        if (posBuilder_ == null) {
-          posBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder>(
-                  getPos(),
-                  getParentForChildren(),
-                  isClean());
-          pos_ = null;
-        }
-        return posBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 moveDir_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> moveDirBuilder_;
-      /**
-       * <code>.BreakoutVector2 move_dir = 5;</code>
-       * @return Whether the moveDir field is set.
-       */
-      public boolean hasMoveDir() {
-        return ((bitField0_ & 0x00000020) != 0);
-      }
-      /**
-       * <code>.BreakoutVector2 move_dir = 5;</code>
-       * @return The moveDir.
-       */
-      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 getMoveDir() {
-        if (moveDirBuilder_ == null) {
-          return moveDir_ == null ? emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : moveDir_;
-        } else {
-          return moveDirBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.BreakoutVector2 move_dir = 5;</code>
-       */
-      public Builder setMoveDir(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
-        if (moveDirBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          moveDir_ = value;
-        } else {
-          moveDirBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 move_dir = 5;</code>
-       */
-      public Builder setMoveDir(
-          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder builderForValue) {
-        if (moveDirBuilder_ == null) {
-          moveDir_ = builderForValue.build();
-        } else {
-          moveDirBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 move_dir = 5;</code>
-       */
-      public Builder mergeMoveDir(emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2 value) {
-        if (moveDirBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
-            moveDir_ != null &&
-            moveDir_ != emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance()) {
-            getMoveDirBuilder().mergeFrom(value);
-          } else {
-            moveDir_ = value;
-          }
-        } else {
-          moveDirBuilder_.mergeFrom(value);
-        }
-        if (moveDir_ != null) {
-          bitField0_ |= 0x00000020;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 move_dir = 5;</code>
-       */
-      public Builder clearMoveDir() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        moveDir_ = null;
-        if (moveDirBuilder_ != null) {
-          moveDirBuilder_.dispose();
-          moveDirBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.BreakoutVector2 move_dir = 5;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder getMoveDirBuilder() {
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return internalGetMoveDirFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.BreakoutVector2 move_dir = 5;</code>
-       */
-      public emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder getMoveDirOrBuilder() {
-        if (moveDirBuilder_ != null) {
-          return moveDirBuilder_.getMessageOrBuilder();
-        } else {
-          return moveDir_ == null ?
-              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.getDefaultInstance() : moveDir_;
-        }
-      }
-      /**
-       * <code>.BreakoutVector2 move_dir = 5;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder> 
-          internalGetMoveDirFieldBuilder() {
-        if (moveDirBuilder_ == null) {
-          moveDirBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2.Builder, emu.grasscutter.net.proto.BreakoutVector2OuterClass.BreakoutVector2OrBuilder>(
-                  getMoveDir(),
-                  getParentForChildren(),
-                  isClean());
-          moveDir_ = null;
-        }
-        return moveDirBuilder_;
-      }
-
-      private int speedIncreaseCount_ ;
-      /**
-       * <code>uint32 speed_increase_count = 15;</code>
-       * @return The speedIncreaseCount.
-       */
-      @java.lang.Override
-      public int getSpeedIncreaseCount() {
-        return speedIncreaseCount_;
-      }
-      /**
-       * <code>uint32 speed_increase_count = 15;</code>
-       * @param value The speedIncreaseCount to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSpeedIncreaseCount(int value) {
-
-        speedIncreaseCount_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 speed_increase_count = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSpeedIncreaseCount() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        speedIncreaseCount_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int id_ ;
-      /**
-       * <code>uint32 id = 1;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <code>uint32 id = 1;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        id_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int initPeerId_ ;
-      /**
-       * <code>uint32 init_peer_id = 7;</code>
-       * @return The initPeerId.
-       */
-      @java.lang.Override
-      public int getInitPeerId() {
-        return initPeerId_;
-      }
-      /**
-       * <code>uint32 init_peer_id = 7;</code>
-       * @param value The initPeerId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInitPeerId(int value) {
-
-        initPeerId_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 init_peer_id = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInitPeerId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        initPeerId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int state_ ;
-      /**
-       * <code>uint32 state = 8;</code>
-       * @return The state.
-       */
-      @java.lang.Override
-      public int getState() {
-        return state_;
-      }
-      /**
-       * <code>uint32 state = 8;</code>
-       * @param value The state to set.
-       * @return This builder for chaining.
-       */
-      public Builder setState(int value) {
-
-        state_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 state = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearState() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        state_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int elementReactionBuff_ ;
-      /**
-       * <code>uint32 element_reaction_buff = 10;</code>
-       * @return The elementReactionBuff.
-       */
-      @java.lang.Override
-      public int getElementReactionBuff() {
-        return elementReactionBuff_;
-      }
-      /**
-       * <code>uint32 element_reaction_buff = 10;</code>
-       * @param value The elementReactionBuff to set.
-       * @return This builder for chaining.
-       */
-      public Builder setElementReactionBuff(int value) {
-
-        elementReactionBuff_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 element_reaction_buff = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearElementReactionBuff() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        elementReactionBuff_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isActive_ ;
-      /**
-       * <code>bool is_active = 3;</code>
-       * @return The isActive.
-       */
-      @java.lang.Override
-      public boolean getIsActive() {
-        return isActive_;
-      }
-      /**
-       * <code>bool is_active = 3;</code>
-       * @param value The isActive to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsActive(boolean value) {
-
-        isActive_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_active = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsActive() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        isActive_ = false;
-        onChanged();
-        return this;
       }
 
       private int totalRotation_ ;
@@ -2756,7 +2268,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       public Builder setTotalRotation(int value) {
 
         totalRotation_ = value;
-        bitField0_ |= 0x00001000;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -2765,106 +2277,244 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearTotalRotation() {
-        bitField0_ = (bitField0_ & ~0x00001000);
+        bitField0_ = (bitField0_ & ~0x00000800);
         totalRotation_ = 0;
         onChanged();
         return this;
       }
 
-      private int speed_ ;
-      /**
-       * <code>int32 speed = 6;</code>
-       * @return The speed.
-       */
-      @java.lang.Override
-      public int getSpeed() {
-        return speed_;
-      }
-      /**
-       * <code>int32 speed = 6;</code>
-       * @param value The speed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSpeed(int value) {
-
-        speed_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 speed = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSpeed() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        speed_ = 0;
-        onChanged();
-        return this;
+      private java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> infoList_ =
+        java.util.Collections.emptyList();
+      private void ensureInfoListIsMutable() {
+        if (!((bitField0_ & 0x00001000) != 0)) {
+          infoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo>(infoList_);
+          bitField0_ |= 0x00001000;
+         }
       }
 
-      private int index_ ;
-      /**
-       * <code>uint32 index = 2;</code>
-       * @return The index.
-       */
-      @java.lang.Override
-      public int getIndex() {
-        return index_;
-      }
-      /**
-       * <code>uint32 index = 2;</code>
-       * @param value The index to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIndex(int value) {
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> infoListBuilder_;
 
-        index_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> getInfoListList() {
+        if (infoListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(infoList_);
+        } else {
+          return infoListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public int getInfoListCount() {
+        if (infoListBuilder_ == null) {
+          return infoList_.size();
+        } else {
+          return infoListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo getInfoList(int index) {
+        if (infoListBuilder_ == null) {
+          return infoList_.get(index);
+        } else {
+          return infoListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public Builder setInfoList(
+          int index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo value) {
+        if (infoListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureInfoListIsMutable();
+          infoList_.set(index, value);
+          onChanged();
+        } else {
+          infoListBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>uint32 index = 2;</code>
-       * @return This builder for chaining.
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
        */
-      public Builder clearIndex() {
-        bitField0_ = (bitField0_ & ~0x00004000);
-        index_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int elementType_ ;
-      /**
-       * <code>uint32 element_type = 9;</code>
-       * @return The elementType.
-       */
-      @java.lang.Override
-      public int getElementType() {
-        return elementType_;
-      }
-      /**
-       * <code>uint32 element_type = 9;</code>
-       * @param value The elementType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setElementType(int value) {
-
-        elementType_ = value;
-        bitField0_ |= 0x00008000;
-        onChanged();
+      public Builder setInfoList(
+          int index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder builderForValue) {
+        if (infoListBuilder_ == null) {
+          ensureInfoListIsMutable();
+          infoList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          infoListBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
       }
       /**
-       * <code>uint32 element_type = 9;</code>
-       * @return This builder for chaining.
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
        */
-      public Builder clearElementType() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        elementType_ = 0;
-        onChanged();
+      public Builder addInfoList(emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo value) {
+        if (infoListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureInfoListIsMutable();
+          infoList_.add(value);
+          onChanged();
+        } else {
+          infoListBuilder_.addMessage(value);
+        }
         return this;
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public Builder addInfoList(
+          int index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo value) {
+        if (infoListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureInfoListIsMutable();
+          infoList_.add(index, value);
+          onChanged();
+        } else {
+          infoListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public Builder addInfoList(
+          emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder builderForValue) {
+        if (infoListBuilder_ == null) {
+          ensureInfoListIsMutable();
+          infoList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          infoListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public Builder addInfoList(
+          int index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder builderForValue) {
+        if (infoListBuilder_ == null) {
+          ensureInfoListIsMutable();
+          infoList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          infoListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public Builder addAllInfoList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo> values) {
+        if (infoListBuilder_ == null) {
+          ensureInfoListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, infoList_);
+          onChanged();
+        } else {
+          infoListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public Builder clearInfoList() {
+        if (infoListBuilder_ == null) {
+          infoList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00001000);
+          onChanged();
+        } else {
+          infoListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public Builder removeInfoList(int index) {
+        if (infoListBuilder_ == null) {
+          ensureInfoListIsMutable();
+          infoList_.remove(index);
+          onChanged();
+        } else {
+          infoListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder getInfoListBuilder(
+          int index) {
+        return internalGetInfoListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder getInfoListOrBuilder(
+          int index) {
+        if (infoListBuilder_ == null) {
+          return infoList_.get(index);  } else {
+          return infoListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> 
+           getInfoListOrBuilderList() {
+        if (infoListBuilder_ != null) {
+          return infoListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(infoList_);
+        }
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder addInfoListBuilder() {
+        return internalGetInfoListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder addInfoListBuilder(
+          int index) {
+        return internalGetInfoListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .BreakoutBrickInfo info_list = 13;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder> 
+           getInfoListBuilderList() {
+        return internalGetInfoListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder> 
+          internalGetInfoListFieldBuilder() {
+        if (infoListBuilder_ == null) {
+          infoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfo.Builder, emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.BreakoutBrickInfoOrBuilder>(
+                  infoList_,
+                  ((bitField0_ & 0x00001000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          infoList_ = null;
+        }
+        return infoListBuilder_;
       }
 
       private int lastHitPeerId_ ;
@@ -2884,7 +2534,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       public Builder setLastHitPeerId(int value) {
 
         lastHitPeerId_ = value;
-        bitField0_ |= 0x00010000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -2893,8 +2543,40 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearLastHitPeerId() {
-        bitField0_ = (bitField0_ & ~0x00010000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         lastHitPeerId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int speedIncreaseCount_ ;
+      /**
+       * <code>uint32 speed_increase_count = 15;</code>
+       * @return The speedIncreaseCount.
+       */
+      @java.lang.Override
+      public int getSpeedIncreaseCount() {
+        return speedIncreaseCount_;
+      }
+      /**
+       * <code>uint32 speed_increase_count = 15;</code>
+       * @param value The speedIncreaseCount to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSpeedIncreaseCount(int value) {
+
+        speedIncreaseCount_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 speed_increase_count = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSpeedIncreaseCount() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        speedIncreaseCount_ = 0;
         onChanged();
         return this;
       }
@@ -2916,7 +2598,7 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       public Builder setOffset(int value) {
 
         offset_ = value;
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
@@ -2925,8 +2607,326 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearOffset() {
-        bitField0_ = (bitField0_ & ~0x00020000);
+        bitField0_ = (bitField0_ & ~0x00008000);
         offset_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> pHNIPOOLLKH_ =
+        java.util.Collections.emptyList();
+      private void ensurePHNIPOOLLKHIsMutable() {
+        if (!((bitField0_ & 0x00010000) != 0)) {
+          pHNIPOOLLKH_ = new java.util.ArrayList<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int>(pHNIPOOLLKH_);
+          bitField0_ |= 0x00010000;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder> pHNIPOOLLKHBuilder_;
+
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> getPHNIPOOLLKHList() {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(pHNIPOOLLKH_);
+        } else {
+          return pHNIPOOLLKHBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public int getPHNIPOOLLKHCount() {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          return pHNIPOOLLKH_.size();
+        } else {
+          return pHNIPOOLLKHBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int getPHNIPOOLLKH(int index) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          return pHNIPOOLLKH_.get(index);
+        } else {
+          return pHNIPOOLLKHBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public Builder setPHNIPOOLLKH(
+          int index, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int value) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensurePHNIPOOLLKHIsMutable();
+          pHNIPOOLLKH_.set(index, value);
+          onChanged();
+        } else {
+          pHNIPOOLLKHBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public Builder setPHNIPOOLLKH(
+          int index, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder builderForValue) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          ensurePHNIPOOLLKHIsMutable();
+          pHNIPOOLLKH_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          pHNIPOOLLKHBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public Builder addPHNIPOOLLKH(emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int value) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensurePHNIPOOLLKHIsMutable();
+          pHNIPOOLLKH_.add(value);
+          onChanged();
+        } else {
+          pHNIPOOLLKHBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public Builder addPHNIPOOLLKH(
+          int index, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int value) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensurePHNIPOOLLKHIsMutable();
+          pHNIPOOLLKH_.add(index, value);
+          onChanged();
+        } else {
+          pHNIPOOLLKHBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public Builder addPHNIPOOLLKH(
+          emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder builderForValue) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          ensurePHNIPOOLLKHIsMutable();
+          pHNIPOOLLKH_.add(builderForValue.build());
+          onChanged();
+        } else {
+          pHNIPOOLLKHBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public Builder addPHNIPOOLLKH(
+          int index, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder builderForValue) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          ensurePHNIPOOLLKHIsMutable();
+          pHNIPOOLLKH_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          pHNIPOOLLKHBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public Builder addAllPHNIPOOLLKH(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int> values) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          ensurePHNIPOOLLKHIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, pHNIPOOLLKH_);
+          onChanged();
+        } else {
+          pHNIPOOLLKHBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public Builder clearPHNIPOOLLKH() {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          pHNIPOOLLKH_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00010000);
+          onChanged();
+        } else {
+          pHNIPOOLLKHBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public Builder removePHNIPOOLLKH(int index) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          ensurePHNIPOOLLKHIsMutable();
+          pHNIPOOLLKH_.remove(index);
+          onChanged();
+        } else {
+          pHNIPOOLLKHBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder getPHNIPOOLLKHBuilder(
+          int index) {
+        return internalGetPHNIPOOLLKHFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder getPHNIPOOLLKHOrBuilder(
+          int index) {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          return pHNIPOOLLKH_.get(index);  } else {
+          return pHNIPOOLLKHBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder> 
+           getPHNIPOOLLKHOrBuilderList() {
+        if (pHNIPOOLLKHBuilder_ != null) {
+          return pHNIPOOLLKHBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(pHNIPOOLLKH_);
+        }
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder addPHNIPOOLLKHBuilder() {
+        return internalGetPHNIPOOLLKHFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder addPHNIPOOLLKHBuilder(
+          int index) {
+        return internalGetPHNIPOOLLKHFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._Vector2Int PHNIPOOLLKH = 17;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder> 
+           getPHNIPOOLLKHBuilderList() {
+        return internalGetPHNIPOOLLKHFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder> 
+          internalGetPHNIPOOLLKHFieldBuilder() {
+        if (pHNIPOOLLKHBuilder_ == null) {
+          pHNIPOOLLKHBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2Int.Builder, emu.grasscutter.net.proto._Vector2IntOuterClass._Vector2IntOrBuilder>(
+                  pHNIPOOLLKH_,
+                  ((bitField0_ & 0x00010000) != 0),
+                  getParentForChildren(),
+                  isClean());
+          pHNIPOOLLKH_ = null;
+        }
+        return pHNIPOOLLKHBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList intParamList_ = emptyIntList();
+      private void ensureIntParamListIsMutable() {
+        if (!intParamList_.isModifiable()) {
+          intParamList_ = makeMutableCopy(intParamList_);
+        }
+        bitField0_ |= 0x00020000;
+      }
+      /**
+       * <code>repeated int32 int_param_list = 18;</code>
+       * @return A list containing the intParamList.
+       */
+      public java.util.List<java.lang.Integer>
+          getIntParamListList() {
+        intParamList_.makeImmutable();
+        return intParamList_;
+      }
+      /**
+       * <code>repeated int32 int_param_list = 18;</code>
+       * @return The count of intParamList.
+       */
+      public int getIntParamListCount() {
+        return intParamList_.size();
+      }
+      /**
+       * <code>repeated int32 int_param_list = 18;</code>
+       * @param index The index of the element to return.
+       * @return The intParamList at the given index.
+       */
+      public int getIntParamList(int index) {
+        return intParamList_.getInt(index);
+      }
+      /**
+       * <code>repeated int32 int_param_list = 18;</code>
+       * @param index The index to set the value at.
+       * @param value The intParamList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIntParamList(
+          int index, int value) {
+
+        ensureIntParamListIsMutable();
+        intParamList_.setInt(index, value);
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 int_param_list = 18;</code>
+       * @param value The intParamList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addIntParamList(int value) {
+
+        ensureIntParamListIsMutable();
+        intParamList_.addInt(value);
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 int_param_list = 18;</code>
+       * @param values The intParamList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllIntParamList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureIntParamListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, intParamList_);
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated int32 int_param_list = 18;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIntParamList() {
+        intParamList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00020000);
         onChanged();
         return this;
       }
@@ -3000,18 +3000,18 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
       "BrickInfo.proto\032$BreakoutPhysicalObjectM" +
       "odifier.proto\032\025BreakoutVector2.proto\032\021_V" +
       "ector2Int.proto\"\354\003\n\026BreakoutPhysicalObje" +
-      "ct\022\026\n\016int_param_list\030\022 \003(\005\022%\n\tinfo_list\030" +
-      "\r \003(\0132\022.BreakoutBrickInfo\022!\n\013DLDMILGJGGE" +
-      "\030\021 \003(\0132\014._Vector2Int\0226\n\rmodifier_list\030\013 " +
-      "\003(\0132\037.BreakoutPhysicalObjectModifier\022\035\n\003" +
-      "pos\030\004 \001(\0132\020.BreakoutVector2\022\"\n\010move_dir\030" +
-      "\005 \001(\0132\020.BreakoutVector2\022\034\n\024speed_increas" +
-      "e_count\030\017 \001(\r\022\n\n\002id\030\001 \001(\r\022\024\n\014init_peer_i" +
-      "d\030\007 \001(\r\022\r\n\005state\030\010 \001(\r\022\035\n\025element_reacti" +
-      "on_buff\030\n \001(\r\022\021\n\tis_active\030\003 \001(\010\022\026\n\016tota" +
-      "l_rotation\030\014 \001(\005\022\r\n\005speed\030\006 \001(\005\022\r\n\005index" +
-      "\030\002 \001(\r\022\024\n\014element_type\030\t \001(\r\022\030\n\020last_hit" +
-      "_peer_id\030\016 \001(\r\022\016\n\006offset\030\020 \001(\005B\033\n\031emu.gr" +
+      "ct\022\n\n\002id\030\001 \001(\r\022\r\n\005index\030\002 \001(\r\022\021\n\tis_acti" +
+      "ve\030\003 \001(\010\022\035\n\003pos\030\004 \001(\0132\020.BreakoutVector2\022" +
+      "\"\n\010move_dir\030\005 \001(\0132\020.BreakoutVector2\022\r\n\005s" +
+      "peed\030\006 \001(\005\022\024\n\014init_peer_id\030\007 \001(\r\022\r\n\005stat" +
+      "e\030\010 \001(\r\022\024\n\014element_type\030\t \001(\r\022\035\n\025element" +
+      "_reaction_buff\030\n \001(\r\0226\n\rmodifier_list\030\013 " +
+      "\003(\0132\037.BreakoutPhysicalObjectModifier\022\026\n\016" +
+      "total_rotation\030\014 \001(\005\022%\n\tinfo_list\030\r \003(\0132" +
+      "\022.BreakoutBrickInfo\022\030\n\020last_hit_peer_id\030" +
+      "\016 \001(\r\022\034\n\024speed_increase_count\030\017 \001(\r\022\016\n\006o" +
+      "ffset\030\020 \001(\005\022!\n\013PHNIPOOLLKH\030\021 \003(\0132\014._Vect" +
+      "or2Int\022\026\n\016int_param_list\030\022 \003(\005B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -3020,19 +3020,19 @@ public final class BreakoutPhysicalObjectOuterClass extends com.google.protobuf.
           emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.BreakoutVector2OuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.Vector2Int.getDescriptor(),
+          emu.grasscutter.net.proto._Vector2IntOuterClass.getDescriptor(),
         });
     internal_static_BreakoutPhysicalObject_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_BreakoutPhysicalObject_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BreakoutPhysicalObject_descriptor,
-        new java.lang.String[] { "IntParamList", "InfoList", "DLDMILGJGGE", "ModifierList", "Pos", "MoveDir", "SpeedIncreaseCount", "Id", "InitPeerId", "State", "ElementReactionBuff", "IsActive", "TotalRotation", "Speed", "Index", "ElementType", "LastHitPeerId", "Offset", });
+        new java.lang.String[] { "Id", "Index", "IsActive", "Pos", "MoveDir", "Speed", "InitPeerId", "State", "ElementType", "ElementReactionBuff", "ModifierList", "TotalRotation", "InfoList", "LastHitPeerId", "SpeedIncreaseCount", "Offset", "PHNIPOOLLKH", "IntParamList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BreakoutBrickInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.BreakoutPhysicalObjectModifierOuterClass.getDescriptor();
     emu.grasscutter.net.proto.BreakoutVector2OuterClass.getDescriptor();
-    emu.grasscutter.net.proto.Vector2Int.getDescriptor();
+    emu.grasscutter.net.proto._Vector2IntOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

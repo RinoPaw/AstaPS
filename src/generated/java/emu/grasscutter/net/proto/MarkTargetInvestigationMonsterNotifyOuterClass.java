@@ -31,51 +31,55 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
-     * @return Whether the gHPPPJJLDJN field is set.
+     * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
+     * @return Whether the investigationMonsterConfig field is set.
      */
-    boolean hasGHPPPJJLDJN();
+    boolean hasInvestigationMonsterConfig();
     /**
-     * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
-     * @return The gHPPPJJLDJN.
+     * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
+     * @return The investigationMonsterConfig.
      */
-    emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig getGHPPPJJLDJN();
+    emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig getInvestigationMonsterConfig();
     /**
-     * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
+     * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
      */
-    emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder getGHPPPJJLDJNOrBuilder();
+    emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder getInvestigationMonsterConfigOrBuilder();
 
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> 
         getConfigListList();
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig getConfigList(int index);
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     int getConfigListCount();
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder> 
         getConfigListOrBuilderList();
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder getConfigListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 investigation_monster_id = 2;</code>
+     * <code>uint32 investigation_monster_id = 13;</code>
      * @return The investigationMonsterId.
      */
     int getInvestigationMonsterId();
   }
   /**
+   * <pre>
+   * CmdId: 9642
+   * </pre>
+   *
    * Protobuf type {@code MarkTargetInvestigationMonsterNotify}
    */
   public static final class MarkTargetInvestigationMonsterNotify extends
@@ -119,44 +123,44 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
     }
 
     private int bitField0_;
-    public static final int GHPPPJJLDJN_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig gHPPPJJLDJN_;
+    public static final int INVESTIGATION_MONSTER_CONFIG_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig investigationMonsterConfig_;
     /**
-     * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
-     * @return Whether the gHPPPJJLDJN field is set.
+     * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
+     * @return Whether the investigationMonsterConfig field is set.
      */
     @java.lang.Override
-    public boolean hasGHPPPJJLDJN() {
+    public boolean hasInvestigationMonsterConfig() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
-     * @return The gHPPPJJLDJN.
+     * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
+     * @return The investigationMonsterConfig.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig getGHPPPJJLDJN() {
-      return gHPPPJJLDJN_ == null ? emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance() : gHPPPJJLDJN_;
+    public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig getInvestigationMonsterConfig() {
+      return investigationMonsterConfig_ == null ? emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance() : investigationMonsterConfig_;
     }
     /**
-     * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
+     * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder getGHPPPJJLDJNOrBuilder() {
-      return gHPPPJJLDJN_ == null ? emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance() : gHPPPJJLDJN_;
+    public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder getInvestigationMonsterConfigOrBuilder() {
+      return investigationMonsterConfig_ == null ? emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance() : investigationMonsterConfig_;
     }
 
-    public static final int _CONFIG_LIST_FIELD_NUMBER = 4;
+    public static final int _CONFIG_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> ConfigList_;
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> getConfigListList() {
       return ConfigList_;
     }
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder> 
@@ -164,21 +168,21 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       return ConfigList_;
     }
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     @java.lang.Override
     public int getConfigListCount() {
       return ConfigList_.size();
     }
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig getConfigList(int index) {
       return ConfigList_.get(index);
     }
     /**
-     * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+     * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder getConfigListOrBuilder(
@@ -186,10 +190,10 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       return ConfigList_.get(index);
     }
 
-    public static final int INVESTIGATION_MONSTER_ID_FIELD_NUMBER = 2;
+    public static final int INVESTIGATION_MONSTER_ID_FIELD_NUMBER = 13;
     private int investigationMonsterId_ = 0;
     /**
-     * <code>uint32 investigation_monster_id = 2;</code>
+     * <code>uint32 investigation_monster_id = 13;</code>
      * @return The investigationMonsterId.
      */
     @java.lang.Override
@@ -211,22 +215,22 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (investigationMonsterId_ != 0) {
-        output.writeUInt32(2, investigationMonsterId_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(2, getInvestigationMonsterConfig());
       }
       for (int i = 0; i < ConfigList_.size(); i++) {
-        output.writeMessage(4, ConfigList_.get(i));
+        output.writeMessage(5, ConfigList_.get(i));
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getGHPPPJJLDJN());
+      if (investigationMonsterId_ != 0) {
+        output.writeUInt32(13, investigationMonsterId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (investigationMonsterId_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, investigationMonsterId_);
+          .computeMessageSize(2, getInvestigationMonsterConfig());
       }
 
           {
@@ -237,9 +241,9 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
             }
             size += 1 * count;
           }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (investigationMonsterId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getGHPPPJJLDJN());
+          .computeUInt32Size(13, investigationMonsterId_);
       }
       return size;
     }
@@ -265,10 +269,10 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       }
       emu.grasscutter.net.proto.MarkTargetInvestigationMonsterNotifyOuterClass.MarkTargetInvestigationMonsterNotify other = (emu.grasscutter.net.proto.MarkTargetInvestigationMonsterNotifyOuterClass.MarkTargetInvestigationMonsterNotify) obj;
 
-      if (hasGHPPPJJLDJN() != other.hasGHPPPJJLDJN()) return false;
-      if (hasGHPPPJJLDJN()) {
-        if (!getGHPPPJJLDJN()
-            .equals(other.getGHPPPJJLDJN())) return false;
+      if (hasInvestigationMonsterConfig() != other.hasInvestigationMonsterConfig()) return false;
+      if (hasInvestigationMonsterConfig()) {
+        if (!getInvestigationMonsterConfig()
+            .equals(other.getInvestigationMonsterConfig())) return false;
       }
       if (!getConfigListList()
           .equals(other.getConfigListList())) return false;
@@ -285,9 +289,9 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasGHPPPJJLDJN()) {
-        hash = (37 * hash) + GHPPPJJLDJN_FIELD_NUMBER;
-        hash = (53 * hash) + getGHPPPJJLDJN().hashCode();
+      if (hasInvestigationMonsterConfig()) {
+        hash = (37 * hash) + INVESTIGATION_MONSTER_CONFIG_FIELD_NUMBER;
+        hash = (53 * hash) + getInvestigationMonsterConfig().hashCode();
       }
       if (getConfigListCount() > 0) {
         hash = (37 * hash) + _CONFIG_LIST_FIELD_NUMBER;
@@ -393,6 +397,10 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9642
+     * </pre>
+     *
      * Protobuf type {@code MarkTargetInvestigationMonsterNotify}
      */
     public static final class Builder extends
@@ -425,7 +433,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetGHPPPJJLDJNFieldBuilder();
+          internalGetInvestigationMonsterConfigFieldBuilder();
           internalGetConfigListFieldBuilder();
         }
       }
@@ -433,10 +441,10 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gHPPPJJLDJN_ = null;
-        if (gHPPPJJLDJNBuilder_ != null) {
-          gHPPPJJLDJNBuilder_.dispose();
-          gHPPPJJLDJNBuilder_ = null;
+        investigationMonsterConfig_ = null;
+        if (investigationMonsterConfigBuilder_ != null) {
+          investigationMonsterConfigBuilder_.dispose();
+          investigationMonsterConfigBuilder_ = null;
         }
         if (ConfigListBuilder_ == null) {
           ConfigList_ = java.util.Collections.emptyList();
@@ -494,9 +502,9 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.gHPPPJJLDJN_ = gHPPPJJLDJNBuilder_ == null
-              ? gHPPPJJLDJN_
-              : gHPPPJJLDJNBuilder_.build();
+          result.investigationMonsterConfig_ = investigationMonsterConfigBuilder_ == null
+              ? investigationMonsterConfig_
+              : investigationMonsterConfigBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -517,8 +525,8 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MarkTargetInvestigationMonsterNotifyOuterClass.MarkTargetInvestigationMonsterNotify other) {
         if (other == emu.grasscutter.net.proto.MarkTargetInvestigationMonsterNotifyOuterClass.MarkTargetInvestigationMonsterNotify.getDefaultInstance()) return this;
-        if (other.hasGHPPPJJLDJN()) {
-          mergeGHPPPJJLDJN(other.getGHPPPJJLDJN());
+        if (other.hasInvestigationMonsterConfig()) {
+          mergeInvestigationMonsterConfig(other.getInvestigationMonsterConfig());
         }
         if (ConfigListBuilder_ == null) {
           if (!other.ConfigList_.isEmpty()) {
@@ -573,12 +581,14 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
               case 0:
                 done = true;
                 break;
-              case 16: {
-                investigationMonsterId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              case 18: {
+                input.readMessage(
+                    internalGetInvestigationMonsterConfigFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 34: {
+              } // case 18
+              case 42: {
                 emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig m =
                     input.readMessage(
                         emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.parser(),
@@ -590,14 +600,12 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
                   ConfigListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
-              case 160002: {
-                input.readMessage(
-                    internalGetGHPPPJJLDJNFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
+              } // case 42
+              case 104: {
+                investigationMonsterId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 160002
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -615,123 +623,123 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig gHPPPJJLDJN_;
+      private emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig investigationMonsterConfig_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder> gHPPPJJLDJNBuilder_;
+          emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder> investigationMonsterConfigBuilder_;
       /**
-       * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
-       * @return Whether the gHPPPJJLDJN field is set.
+       * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
+       * @return Whether the investigationMonsterConfig field is set.
        */
-      public boolean hasGHPPPJJLDJN() {
+      public boolean hasInvestigationMonsterConfig() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
-       * @return The gHPPPJJLDJN.
+       * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
+       * @return The investigationMonsterConfig.
        */
-      public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig getGHPPPJJLDJN() {
-        if (gHPPPJJLDJNBuilder_ == null) {
-          return gHPPPJJLDJN_ == null ? emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance() : gHPPPJJLDJN_;
+      public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig getInvestigationMonsterConfig() {
+        if (investigationMonsterConfigBuilder_ == null) {
+          return investigationMonsterConfig_ == null ? emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance() : investigationMonsterConfig_;
         } else {
-          return gHPPPJJLDJNBuilder_.getMessage();
+          return investigationMonsterConfigBuilder_.getMessage();
         }
       }
       /**
-       * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
+       * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
        */
-      public Builder setGHPPPJJLDJN(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig value) {
-        if (gHPPPJJLDJNBuilder_ == null) {
+      public Builder setInvestigationMonsterConfig(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig value) {
+        if (investigationMonsterConfigBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          gHPPPJJLDJN_ = value;
+          investigationMonsterConfig_ = value;
         } else {
-          gHPPPJJLDJNBuilder_.setMessage(value);
+          investigationMonsterConfigBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
+       * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
        */
-      public Builder setGHPPPJJLDJN(
+      public Builder setInvestigationMonsterConfig(
           emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder builderForValue) {
-        if (gHPPPJJLDJNBuilder_ == null) {
-          gHPPPJJLDJN_ = builderForValue.build();
+        if (investigationMonsterConfigBuilder_ == null) {
+          investigationMonsterConfig_ = builderForValue.build();
         } else {
-          gHPPPJJLDJNBuilder_.setMessage(builderForValue.build());
+          investigationMonsterConfigBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
+       * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
        */
-      public Builder mergeGHPPPJJLDJN(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig value) {
-        if (gHPPPJJLDJNBuilder_ == null) {
+      public Builder mergeInvestigationMonsterConfig(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig value) {
+        if (investigationMonsterConfigBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            gHPPPJJLDJN_ != null &&
-            gHPPPJJLDJN_ != emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance()) {
-            getGHPPPJJLDJNBuilder().mergeFrom(value);
+            investigationMonsterConfig_ != null &&
+            investigationMonsterConfig_ != emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance()) {
+            getInvestigationMonsterConfigBuilder().mergeFrom(value);
           } else {
-            gHPPPJJLDJN_ = value;
+            investigationMonsterConfig_ = value;
           }
         } else {
-          gHPPPJJLDJNBuilder_.mergeFrom(value);
+          investigationMonsterConfigBuilder_.mergeFrom(value);
         }
-        if (gHPPPJJLDJN_ != null) {
+        if (investigationMonsterConfig_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
+       * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
        */
-      public Builder clearGHPPPJJLDJN() {
+      public Builder clearInvestigationMonsterConfig() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        gHPPPJJLDJN_ = null;
-        if (gHPPPJJLDJNBuilder_ != null) {
-          gHPPPJJLDJNBuilder_.dispose();
-          gHPPPJJLDJNBuilder_ = null;
+        investigationMonsterConfig_ = null;
+        if (investigationMonsterConfigBuilder_ != null) {
+          investigationMonsterConfigBuilder_.dispose();
+          investigationMonsterConfigBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
+       * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
        */
-      public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder getGHPPPJJLDJNBuilder() {
+      public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder getInvestigationMonsterConfigBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetGHPPPJJLDJNFieldBuilder().getBuilder();
+        return internalGetInvestigationMonsterConfigFieldBuilder().getBuilder();
       }
       /**
-       * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
+       * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
        */
-      public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder getGHPPPJJLDJNOrBuilder() {
-        if (gHPPPJJLDJNBuilder_ != null) {
-          return gHPPPJJLDJNBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder getInvestigationMonsterConfigOrBuilder() {
+        if (investigationMonsterConfigBuilder_ != null) {
+          return investigationMonsterConfigBuilder_.getMessageOrBuilder();
         } else {
-          return gHPPPJJLDJN_ == null ?
-              emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance() : gHPPPJJLDJN_;
+          return investigationMonsterConfig_ == null ?
+              emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance() : investigationMonsterConfig_;
         }
       }
       /**
-       * <code>._InvestigationMonsterConfig GHPPPJJLDJN = 20000;</code>
+       * <code>._InvestigationMonsterConfig investigation_monster_config = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder> 
-          internalGetGHPPPJJLDJNFieldBuilder() {
-        if (gHPPPJJLDJNBuilder_ == null) {
-          gHPPPJJLDJNBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+          internalGetInvestigationMonsterConfigFieldBuilder() {
+        if (investigationMonsterConfigBuilder_ == null) {
+          investigationMonsterConfigBuilder_ = new com.google.protobuf.SingleFieldBuilder<
               emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder>(
-                  getGHPPPJJLDJN(),
+                  getInvestigationMonsterConfig(),
                   getParentForChildren(),
                   isClean());
-          gHPPPJJLDJN_ = null;
+          investigationMonsterConfig_ = null;
         }
-        return gHPPPJJLDJNBuilder_;
+        return investigationMonsterConfigBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> ConfigList_ =
@@ -747,7 +755,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
           emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder> ConfigListBuilder_;
 
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> getConfigListList() {
         if (ConfigListBuilder_ == null) {
@@ -757,7 +765,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public int getConfigListCount() {
         if (ConfigListBuilder_ == null) {
@@ -767,7 +775,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig getConfigList(int index) {
         if (ConfigListBuilder_ == null) {
@@ -777,7 +785,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public Builder setConfigList(
           int index, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig value) {
@@ -792,7 +800,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public Builder setConfigList(
           int index, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder builderForValue) {
@@ -806,7 +814,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public Builder addConfigList(emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig value) {
         if (ConfigListBuilder_ == null) {
@@ -820,7 +828,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public Builder addConfigList(
           int index, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig value) {
@@ -835,7 +843,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public Builder addConfigList(
           emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder builderForValue) {
@@ -849,7 +857,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public Builder addConfigList(
           int index, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder builderForValue) {
@@ -863,7 +871,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public Builder addAllConfigList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig> values) {
@@ -878,7 +886,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public Builder clearConfigList() {
         if (ConfigListBuilder_ == null) {
@@ -891,7 +899,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public Builder removeConfigList(int index) {
         if (ConfigListBuilder_ == null) {
@@ -904,14 +912,14 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder getConfigListBuilder(
           int index) {
         return internalGetConfigListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder getConfigListOrBuilder(
           int index) {
@@ -921,7 +929,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfigOrBuilder> 
            getConfigListOrBuilderList() {
@@ -932,14 +940,14 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         }
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder addConfigListBuilder() {
         return internalGetConfigListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance());
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder addConfigListBuilder(
           int index) {
@@ -947,7 +955,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
             index, emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.getDefaultInstance());
       }
       /**
-       * <code>repeated ._InvestigationMonsterConfig _config_list = 4;</code>
+       * <code>repeated ._InvestigationMonsterConfig _config_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterConfig._InvestigationMonsterConfig.Builder> 
            getConfigListBuilderList() {
@@ -970,7 +978,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
 
       private int investigationMonsterId_ ;
       /**
-       * <code>uint32 investigation_monster_id = 2;</code>
+       * <code>uint32 investigation_monster_id = 13;</code>
        * @return The investigationMonsterId.
        */
       @java.lang.Override
@@ -978,7 +986,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return investigationMonsterId_;
       }
       /**
-       * <code>uint32 investigation_monster_id = 2;</code>
+       * <code>uint32 investigation_monster_id = 13;</code>
        * @param value The investigationMonsterId to set.
        * @return This builder for chaining.
        */
@@ -990,7 +998,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
         return this;
       }
       /**
-       * <code>uint32 investigation_monster_id = 2;</code>
+       * <code>uint32 investigation_monster_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearInvestigationMonsterId() {
@@ -1067,12 +1075,12 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
     java.lang.String[] descriptorData = {
       "\n*MarkTargetInvestigationMonsterNotify.p" +
       "roto\032!_InvestigationMonsterConfig.proto\"" +
-      "\261\001\n$MarkTargetInvestigationMonsterNotify" +
-      "\0223\n\013GHPPPJJLDJN\030\240\234\001 \001(\0132\034._Investigation" +
-      "MonsterConfig\0222\n\014_config_list\030\004 \003(\0132\034._I" +
-      "nvestigationMonsterConfig\022 \n\030investigati" +
-      "on_monster_id\030\002 \001(\rB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "\300\001\n$MarkTargetInvestigationMonsterNotify" +
+      "\022B\n\034investigation_monster_config\030\002 \001(\0132\034" +
+      "._InvestigationMonsterConfig\0222\n\014_config_" +
+      "list\030\005 \003(\0132\034._InvestigationMonsterConfig" +
+      "\022 \n\030investigation_monster_id\030\r \001(\rB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1084,7 +1092,7 @@ public final class MarkTargetInvestigationMonsterNotifyOuterClass extends com.go
     internal_static_MarkTargetInvestigationMonsterNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MarkTargetInvestigationMonsterNotify_descriptor,
-        new java.lang.String[] { "GHPPPJJLDJN", "ConfigList", "InvestigationMonsterId", });
+        new java.lang.String[] { "InvestigationMonsterConfig", "ConfigList", "InvestigationMonsterId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.InvestigationMonsterConfig.getDescriptor();
   }

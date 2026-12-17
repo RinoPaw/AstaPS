@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message GachaActivityPercentNotify {
+  uint32 FPCHNPJPMLO = 1;
+  uint32 FOAPPIHKPBG = 2;
+  uint32 ADFHPLLCCEN = 3;
+  map<uint32, uint32> target_num_map = 4;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KEICNMJCLDC.proto";
+import "ThemeParkSimEmployeeState.proto";
+
+message FAHMBNEJIMM {
+  KEICNMJCLDC PICNFOKAHOK = 2;
+  uint32 level = 3;
+  uint32 KNJALGAADFP = 8;
+  ThemeParkSimEmployeeState state = 13;
+  uint32 max_level = 14;
+}

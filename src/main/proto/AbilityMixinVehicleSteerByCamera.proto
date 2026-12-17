@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message AbilityMixinVehicleSteerByCamera {
+  Vector target_pos = 3;
+  uint32 ref_id = 9;
+  Vector ref_pos = 11;
+  uint32 layer = 14;
+  Vector target_dir = 15;
+}

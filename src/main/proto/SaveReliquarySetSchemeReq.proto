@@ -1,9 +1,11 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
 import "ReliquaryLockScheme.proto";
 
+// CmdId: 28064
 message SaveReliquarySetSchemeReq {
-  uint32 reliquary_set_id = 2;
-  ReliquaryLockScheme scheme = 15;
+  ReliquaryLockScheme scheme = 4;
+  uint32 reliquary_set_id = 5;
 }

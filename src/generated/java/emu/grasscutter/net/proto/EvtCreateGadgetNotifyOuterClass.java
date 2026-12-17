@@ -31,162 +31,10 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AbilityString ability_name = 1496;</code>
-     * @return Whether the abilityName field is set.
-     */
-    boolean hasAbilityName();
-    /**
-     * <code>.AbilityString ability_name = 1496;</code>
-     * @return The abilityName.
-     */
-    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityName();
-    /**
-     * <code>.AbilityString ability_name = 1496;</code>
-     */
-    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder();
-
-    /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-     * @return A list containing the targetLockPointIndexList.
-     */
-    java.util.List<java.lang.Integer> getTargetLockPointIndexListList();
-    /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-     * @return The count of targetLockPointIndexList.
-     */
-    int getTargetLockPointIndexListCount();
-    /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-     * @param index The index of the element to return.
-     * @return The targetLockPointIndexList at the given index.
-     */
-    int getTargetLockPointIndexList(int index);
-
-    /**
-     * <code>.Vector init_pos = 12;</code>
-     * @return Whether the initPos field is set.
-     */
-    boolean hasInitPos();
-    /**
-     * <code>.Vector init_pos = 12;</code>
-     * @return The initPos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getInitPos();
-    /**
-     * <code>.Vector init_pos = 12;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder();
-
-    /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-     * @return Whether the bHJNCGINIJB field is set.
-     */
-    boolean hasBHJNCGINIJB();
-    /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-     * @return The bHJNCGINIJB.
-     */
-    emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE getBHJNCGINIJB();
-    /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-     */
-    emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder getBHJNCGINIJBOrBuilder();
-
-    /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
-     * @return A list containing the targetEntityIdList.
-     */
-    java.util.List<java.lang.Integer> getTargetEntityIdListList();
-    /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
-     * @return The count of targetEntityIdList.
-     */
-    int getTargetEntityIdListCount();
-    /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
-     * @param index The index of the element to return.
-     * @return The targetEntityIdList at the given index.
-     */
-    int getTargetEntityIdList(int index);
-
-    /**
-     * <code>.Vector init_euler_angles = 10;</code>
-     * @return Whether the initEulerAngles field is set.
-     */
-    boolean hasInitEulerAngles();
-    /**
-     * <code>.Vector init_euler_angles = 10;</code>
-     * @return The initEulerAngles.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getInitEulerAngles();
-    /**
-     * <code>.Vector init_euler_angles = 10;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitEulerAnglesOrBuilder();
-
-    /**
-     * <code>uint64 guid = 15;</code>
+     * <code>uint64 guid = 1;</code>
      * @return The guid.
      */
     long getGuid();
-
-    /**
-     * <code>.ForwardType forward_type = 4;</code>
-     * @return The enum numeric value on the wire for forwardType.
-     */
-    int getForwardTypeValue();
-    /**
-     * <code>.ForwardType forward_type = 4;</code>
-     * @return The forwardType.
-     */
-    emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
-
-    /**
-     * <code>int32 local_id = 1480;</code>
-     * @return The localId.
-     */
-    int getLocalId();
-
-    /**
-     * <code>uint32 init_pose_id = 1255;</code>
-     * @return The initPoseId.
-     */
-    int getInitPoseId();
-
-    /**
-     * <code>uint32 born_slot_index = 762;</code>
-     * @return The bornSlotIndex.
-     */
-    int getBornSlotIndex();
-
-    /**
-     * <code>uint32 KMDOFBPMGAI = 2028;</code>
-     * @return The kMDOFBPMGAI.
-     */
-    int getKMDOFBPMGAI();
-
-    /**
-     * <code>uint32 room_id = 1;</code>
-     * @return The roomId.
-     */
-    int getRoomId();
-
-    /**
-     * <code>uint32 camp_type = 5;</code>
-     * @return The campType.
-     */
-    int getCampType();
-
-    /**
-     * <code>._LifeByOwnerType _life_by_owner_type = 126;</code>
-     * @return The enum numeric value on the wire for lifeByOwnerType.
-     */
-    int getLifeByOwnerTypeValue();
-    /**
-     * <code>._LifeByOwnerType _life_by_owner_type = 126;</code>
-     * @return The lifeByOwnerType.
-     */
-    emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType getLifeByOwnerType();
 
     /**
      * <code>uint32 owner_entity_id = 2;</code>
@@ -195,22 +43,78 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
     int getOwnerEntityId();
 
     /**
-     * <code>uint32 AAMABJDMIFN = 20002;</code>
-     * @return The aAMABJDMIFN.
+     * <code>uint32 MBHHAMJFGBH = 3;</code>
+     * @return The mBHHAMJFGBH.
      */
-    int getAAMABJDMIFN();
+    int getMBHHAMJFGBH();
 
     /**
-     * <code>uint32 config_id = 9;</code>
-     * @return The configId.
+     * <code>uint32 camp_id = 4;</code>
+     * @return The campId.
      */
-    int getConfigId();
+    int getCampId();
 
     /**
-     * <code>uint32 prop_owner_entity_id = 3;</code>
+     * <code>.ForwardType forward_type = 5;</code>
+     * @return The enum numeric value on the wire for forwardType.
+     */
+    int getForwardTypeValue();
+    /**
+     * <code>.ForwardType forward_type = 5;</code>
+     * @return The forwardType.
+     */
+    emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
+
+    /**
+     * <code>uint32 camp_type = 6;</code>
+     * @return The campType.
+     */
+    int getCampType();
+
+    /**
+     * <code>uint32 prop_owner_entity_id = 7;</code>
      * @return The propOwnerEntityId.
      */
     int getPropOwnerEntityId();
+
+    /**
+     * <code>bool ODAFPJGONBO = 8;</code>
+     * @return The oDAFPJGONBO.
+     */
+    boolean getODAFPJGONBO();
+
+    /**
+     * <code>.Vector init_pos = 9;</code>
+     * @return Whether the initPos field is set.
+     */
+    boolean hasInitPos();
+    /**
+     * <code>.Vector init_pos = 9;</code>
+     * @return The initPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getInitPos();
+    /**
+     * <code>.Vector init_pos = 9;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder();
+
+    /**
+     * <code>uint32 room_id = 10;</code>
+     * @return The roomId.
+     */
+    int getRoomId();
+
+    /**
+     * <code>uint32 entity_id = 11;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
+
+    /**
+     * <code>uint32 config_id = 12;</code>
+     * @return The configId.
+     */
+    int getConfigId();
 
     /**
      * <code>uint32 target_entity_id = 13;</code>
@@ -219,48 +123,148 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
     int getTargetEntityId();
 
     /**
-     * <code>uint32 LDAODDFLPGB = 1945;</code>
-     * @return The lDAODDFLPGB.
+     * <code>bool AFEMKCDLBNL = 14;</code>
+     * @return The aFEMKCDLBNL.
      */
-    int getLDAODDFLPGB();
+    boolean getAFEMKCDLBNL();
 
     /**
-     * <code>bool NHNFGNMNDDE = 20004;</code>
-     * @return The nHNFGNMNDDE.
+     * <code>.Vector init_euler_angles = 15;</code>
+     * @return Whether the initEulerAngles field is set.
      */
-    boolean getNHNFGNMNDDE();
+    boolean hasInitEulerAngles();
+    /**
+     * <code>.Vector init_euler_angles = 15;</code>
+     * @return The initEulerAngles.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getInitEulerAngles();
+    /**
+     * <code>.Vector init_euler_angles = 15;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitEulerAnglesOrBuilder();
 
     /**
-     * <code>bool LMLMALLLGBB = 20005;</code>
-     * @return The lMLMALLLGBB.
+     * <code>int32 local_id = 217;</code>
+     * @return The localId.
      */
-    boolean getLMLMALLLGBB();
+    int getLocalId();
 
     /**
-     * <code>bool is_peer_id_from_player = 914;</code>
+     * <code>uint32 JLOHONCHFPK = 473;</code>
+     * @return The jLOHONCHFPK.
+     */
+    int getJLOHONCHFPK();
+
+    /**
+     * <code>._LifeByOwnerType _life_by_owner_type = 511;</code>
+     * @return The enum numeric value on the wire for lifeByOwnerType.
+     */
+    int getLifeByOwnerTypeValue();
+    /**
+     * <code>._LifeByOwnerType _life_by_owner_type = 511;</code>
+     * @return The lifeByOwnerType.
+     */
+    emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType getLifeByOwnerType();
+
+    /**
+     * <code>.AbilityString ability_name = 639;</code>
+     * @return Whether the abilityName field is set.
+     */
+    boolean hasAbilityName();
+    /**
+     * <code>.AbilityString ability_name = 639;</code>
+     * @return The abilityName.
+     */
+    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityName();
+    /**
+     * <code>.AbilityString ability_name = 639;</code>
+     */
+    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder();
+
+    /**
+     * <code>uint32 init_pose_id = 747;</code>
+     * @return The initPoseId.
+     */
+    int getInitPoseId();
+
+    /**
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
+     * @return A list containing the targetEntityIdList.
+     */
+    java.util.List<java.lang.Integer> getTargetEntityIdListList();
+    /**
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
+     * @return The count of targetEntityIdList.
+     */
+    int getTargetEntityIdListCount();
+    /**
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
+     * @param index The index of the element to return.
+     * @return The targetEntityIdList at the given index.
+     */
+    int getTargetEntityIdList(int index);
+
+    /**
+     * <code>bool is_peer_id_from_player = 1721;</code>
      * @return The isPeerIdFromPlayer.
      */
     boolean getIsPeerIdFromPlayer();
 
     /**
-     * <code>bool PBLACGNNCDF = 20006;</code>
-     * @return The pBLACGNNCDF.
+     * <code>uint32 born_slot_index = 1722;</code>
+     * @return The bornSlotIndex.
      */
-    boolean getPBLACGNNCDF();
+    int getBornSlotIndex();
 
     /**
-     * <code>uint32 camp_id = 14;</code>
-     * @return The campId.
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+     * @return Whether the kEOPOJGMBGI field is set.
      */
-    int getCampId();
+    boolean hasKEOPOJGMBGI();
+    /**
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+     * @return The kEOPOJGMBGI.
+     */
+    emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK getKEOPOJGMBGI();
+    /**
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+     */
+    emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder getKEOPOJGMBGIOrBuilder();
 
     /**
-     * <code>uint32 entity_id = 7;</code>
-     * @return The entityId.
+     * <code>bool BNKGPGNLFGC = 1765;</code>
+     * @return The bNKGPGNLFGC.
      */
-    int getEntityId();
+    boolean getBNKGPGNLFGC();
+
+    /**
+     * <code>uint32 FMMIFHBNPCF = 1815;</code>
+     * @return The fMMIFHBNPCF.
+     */
+    int getFMMIFHBNPCF();
+
+    /**
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+     * @return A list containing the targetLockPointIndexList.
+     */
+    java.util.List<java.lang.Integer> getTargetLockPointIndexListList();
+    /**
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+     * @return The count of targetLockPointIndexList.
+     */
+    int getTargetLockPointIndexListCount();
+    /**
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+     * @param index The index of the element to return.
+     * @return The targetLockPointIndexList at the given index.
+     */
+    int getTargetLockPointIndexList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 20129
+   * </pre>
+   *
    * Protobuf type {@code EvtCreateGadgetNotify}
    */
   public static final class EvtCreateGadgetNotify extends
@@ -282,10 +286,10 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private EvtCreateGadgetNotify() {
-      targetLockPointIndexList_ = emptyIntList();
-      targetEntityIdList_ = emptyIntList();
       forwardType_ = 0;
       LifeByOwnerType_ = 0;
+      targetEntityIdList_ = emptyIntList();
+      targetLockPointIndexList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -307,281 +311,15 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
-    public static final int ABILITY_NAME_FIELD_NUMBER = 1496;
-    private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString abilityName_;
-    /**
-     * <code>.AbilityString ability_name = 1496;</code>
-     * @return Whether the abilityName field is set.
-     */
-    @java.lang.Override
-    public boolean hasAbilityName() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.AbilityString ability_name = 1496;</code>
-     * @return The abilityName.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityName() {
-      return abilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
-    }
-    /**
-     * <code>.AbilityString ability_name = 1496;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder() {
-      return abilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
-    }
-
-    public static final int TARGET_LOCK_POINT_INDEX_LIST_FIELD_NUMBER = 763;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList targetLockPointIndexList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-     * @return A list containing the targetLockPointIndexList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getTargetLockPointIndexListList() {
-      return targetLockPointIndexList_;
-    }
-    /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-     * @return The count of targetLockPointIndexList.
-     */
-    public int getTargetLockPointIndexListCount() {
-      return targetLockPointIndexList_.size();
-    }
-    /**
-     * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-     * @param index The index of the element to return.
-     * @return The targetLockPointIndexList at the given index.
-     */
-    public int getTargetLockPointIndexList(int index) {
-      return targetLockPointIndexList_.getInt(index);
-    }
-    private int targetLockPointIndexListMemoizedSerializedSize = -1;
-
-    public static final int INIT_POS_FIELD_NUMBER = 12;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector initPos_;
-    /**
-     * <code>.Vector init_pos = 12;</code>
-     * @return Whether the initPos field is set.
-     */
-    @java.lang.Override
-    public boolean hasInitPos() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.Vector init_pos = 12;</code>
-     * @return The initPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitPos() {
-      return initPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
-    }
-    /**
-     * <code>.Vector init_pos = 12;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder() {
-      return initPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
-    }
-
-    public static final int BHJNCGINIJB_FIELD_NUMBER = 2006;
-    private emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE bHJNCGINIJB_;
-    /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-     * @return Whether the bHJNCGINIJB field is set.
-     */
-    @java.lang.Override
-    public boolean hasBHJNCGINIJB() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-     * @return The bHJNCGINIJB.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE getBHJNCGINIJB() {
-      return bHJNCGINIJB_ == null ? emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance() : bHJNCGINIJB_;
-    }
-    /**
-     * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder getBHJNCGINIJBOrBuilder() {
-      return bHJNCGINIJB_ == null ? emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance() : bHJNCGINIJB_;
-    }
-
-    public static final int TARGET_ENTITY_ID_LIST_FIELD_NUMBER = 768;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList targetEntityIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
-     * @return A list containing the targetEntityIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getTargetEntityIdListList() {
-      return targetEntityIdList_;
-    }
-    /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
-     * @return The count of targetEntityIdList.
-     */
-    public int getTargetEntityIdListCount() {
-      return targetEntityIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 target_entity_id_list = 768;</code>
-     * @param index The index of the element to return.
-     * @return The targetEntityIdList at the given index.
-     */
-    public int getTargetEntityIdList(int index) {
-      return targetEntityIdList_.getInt(index);
-    }
-    private int targetEntityIdListMemoizedSerializedSize = -1;
-
-    public static final int INIT_EULER_ANGLES_FIELD_NUMBER = 10;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector initEulerAngles_;
-    /**
-     * <code>.Vector init_euler_angles = 10;</code>
-     * @return Whether the initEulerAngles field is set.
-     */
-    @java.lang.Override
-    public boolean hasInitEulerAngles() {
-      return ((bitField0_ & 0x00000008) != 0);
-    }
-    /**
-     * <code>.Vector init_euler_angles = 10;</code>
-     * @return The initEulerAngles.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitEulerAngles() {
-      return initEulerAngles_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initEulerAngles_;
-    }
-    /**
-     * <code>.Vector init_euler_angles = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitEulerAnglesOrBuilder() {
-      return initEulerAngles_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initEulerAngles_;
-    }
-
-    public static final int GUID_FIELD_NUMBER = 15;
+    public static final int GUID_FIELD_NUMBER = 1;
     private long guid_ = 0L;
     /**
-     * <code>uint64 guid = 15;</code>
+     * <code>uint64 guid = 1;</code>
      * @return The guid.
      */
     @java.lang.Override
     public long getGuid() {
       return guid_;
-    }
-
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 4;
-    private int forwardType_ = 0;
-    /**
-     * <code>.ForwardType forward_type = 4;</code>
-     * @return The enum numeric value on the wire for forwardType.
-     */
-    @java.lang.Override public int getForwardTypeValue() {
-      return forwardType_;
-    }
-    /**
-     * <code>.ForwardType forward_type = 4;</code>
-     * @return The forwardType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
-      emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
-      return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
-    }
-
-    public static final int LOCAL_ID_FIELD_NUMBER = 1480;
-    private int localId_ = 0;
-    /**
-     * <code>int32 local_id = 1480;</code>
-     * @return The localId.
-     */
-    @java.lang.Override
-    public int getLocalId() {
-      return localId_;
-    }
-
-    public static final int INIT_POSE_ID_FIELD_NUMBER = 1255;
-    private int initPoseId_ = 0;
-    /**
-     * <code>uint32 init_pose_id = 1255;</code>
-     * @return The initPoseId.
-     */
-    @java.lang.Override
-    public int getInitPoseId() {
-      return initPoseId_;
-    }
-
-    public static final int BORN_SLOT_INDEX_FIELD_NUMBER = 762;
-    private int bornSlotIndex_ = 0;
-    /**
-     * <code>uint32 born_slot_index = 762;</code>
-     * @return The bornSlotIndex.
-     */
-    @java.lang.Override
-    public int getBornSlotIndex() {
-      return bornSlotIndex_;
-    }
-
-    public static final int KMDOFBPMGAI_FIELD_NUMBER = 2028;
-    private int kMDOFBPMGAI_ = 0;
-    /**
-     * <code>uint32 KMDOFBPMGAI = 2028;</code>
-     * @return The kMDOFBPMGAI.
-     */
-    @java.lang.Override
-    public int getKMDOFBPMGAI() {
-      return kMDOFBPMGAI_;
-    }
-
-    public static final int ROOM_ID_FIELD_NUMBER = 1;
-    private int roomId_ = 0;
-    /**
-     * <code>uint32 room_id = 1;</code>
-     * @return The roomId.
-     */
-    @java.lang.Override
-    public int getRoomId() {
-      return roomId_;
-    }
-
-    public static final int CAMP_TYPE_FIELD_NUMBER = 5;
-    private int campType_ = 0;
-    /**
-     * <code>uint32 camp_type = 5;</code>
-     * @return The campType.
-     */
-    @java.lang.Override
-    public int getCampType() {
-      return campType_;
-    }
-
-    public static final int _LIFE_BY_OWNER_TYPE_FIELD_NUMBER = 126;
-    private int LifeByOwnerType_ = 0;
-    /**
-     * <code>._LifeByOwnerType _life_by_owner_type = 126;</code>
-     * @return The enum numeric value on the wire for lifeByOwnerType.
-     */
-    @java.lang.Override public int getLifeByOwnerTypeValue() {
-      return LifeByOwnerType_;
-    }
-    /**
-     * <code>._LifeByOwnerType _life_by_owner_type = 126;</code>
-     * @return The lifeByOwnerType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType getLifeByOwnerType() {
-      emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType result = emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType.forNumber(LifeByOwnerType_);
-      return result == null ? emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType.UNRECOGNIZED : result;
     }
 
     public static final int OWNER_ENTITY_ID_FIELD_NUMBER = 2;
@@ -595,37 +333,136 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       return ownerEntityId_;
     }
 
-    public static final int AAMABJDMIFN_FIELD_NUMBER = 20002;
-    private int aAMABJDMIFN_ = 0;
+    public static final int MBHHAMJFGBH_FIELD_NUMBER = 3;
+    private int mBHHAMJFGBH_ = 0;
     /**
-     * <code>uint32 AAMABJDMIFN = 20002;</code>
-     * @return The aAMABJDMIFN.
+     * <code>uint32 MBHHAMJFGBH = 3;</code>
+     * @return The mBHHAMJFGBH.
      */
     @java.lang.Override
-    public int getAAMABJDMIFN() {
-      return aAMABJDMIFN_;
+    public int getMBHHAMJFGBH() {
+      return mBHHAMJFGBH_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 9;
-    private int configId_ = 0;
+    public static final int CAMP_ID_FIELD_NUMBER = 4;
+    private int campId_ = 0;
     /**
-     * <code>uint32 config_id = 9;</code>
-     * @return The configId.
+     * <code>uint32 camp_id = 4;</code>
+     * @return The campId.
      */
     @java.lang.Override
-    public int getConfigId() {
-      return configId_;
+    public int getCampId() {
+      return campId_;
     }
 
-    public static final int PROP_OWNER_ENTITY_ID_FIELD_NUMBER = 3;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 5;
+    private int forwardType_ = 0;
+    /**
+     * <code>.ForwardType forward_type = 5;</code>
+     * @return The enum numeric value on the wire for forwardType.
+     */
+    @java.lang.Override public int getForwardTypeValue() {
+      return forwardType_;
+    }
+    /**
+     * <code>.ForwardType forward_type = 5;</code>
+     * @return The forwardType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
+      emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
+      return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
+    }
+
+    public static final int CAMP_TYPE_FIELD_NUMBER = 6;
+    private int campType_ = 0;
+    /**
+     * <code>uint32 camp_type = 6;</code>
+     * @return The campType.
+     */
+    @java.lang.Override
+    public int getCampType() {
+      return campType_;
+    }
+
+    public static final int PROP_OWNER_ENTITY_ID_FIELD_NUMBER = 7;
     private int propOwnerEntityId_ = 0;
     /**
-     * <code>uint32 prop_owner_entity_id = 3;</code>
+     * <code>uint32 prop_owner_entity_id = 7;</code>
      * @return The propOwnerEntityId.
      */
     @java.lang.Override
     public int getPropOwnerEntityId() {
       return propOwnerEntityId_;
+    }
+
+    public static final int ODAFPJGONBO_FIELD_NUMBER = 8;
+    private boolean oDAFPJGONBO_ = false;
+    /**
+     * <code>bool ODAFPJGONBO = 8;</code>
+     * @return The oDAFPJGONBO.
+     */
+    @java.lang.Override
+    public boolean getODAFPJGONBO() {
+      return oDAFPJGONBO_;
+    }
+
+    public static final int INIT_POS_FIELD_NUMBER = 9;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector initPos_;
+    /**
+     * <code>.Vector init_pos = 9;</code>
+     * @return Whether the initPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasInitPos() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector init_pos = 9;</code>
+     * @return The initPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitPos() {
+      return initPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
+    }
+    /**
+     * <code>.Vector init_pos = 9;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder() {
+      return initPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
+    }
+
+    public static final int ROOM_ID_FIELD_NUMBER = 10;
+    private int roomId_ = 0;
+    /**
+     * <code>uint32 room_id = 10;</code>
+     * @return The roomId.
+     */
+    @java.lang.Override
+    public int getRoomId() {
+      return roomId_;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 11;
+    private int entityId_ = 0;
+    /**
+     * <code>uint32 entity_id = 11;</code>
+     * @return The entityId.
+     */
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
+    }
+
+    public static final int CONFIG_ID_FIELD_NUMBER = 12;
+    private int configId_ = 0;
+    /**
+     * <code>uint32 config_id = 12;</code>
+     * @return The configId.
+     */
+    @java.lang.Override
+    public int getConfigId() {
+      return configId_;
     }
 
     public static final int TARGET_ENTITY_ID_FIELD_NUMBER = 13;
@@ -639,43 +476,154 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       return targetEntityId_;
     }
 
-    public static final int LDAODDFLPGB_FIELD_NUMBER = 1945;
-    private int lDAODDFLPGB_ = 0;
+    public static final int AFEMKCDLBNL_FIELD_NUMBER = 14;
+    private boolean aFEMKCDLBNL_ = false;
     /**
-     * <code>uint32 LDAODDFLPGB = 1945;</code>
-     * @return The lDAODDFLPGB.
+     * <code>bool AFEMKCDLBNL = 14;</code>
+     * @return The aFEMKCDLBNL.
      */
     @java.lang.Override
-    public int getLDAODDFLPGB() {
-      return lDAODDFLPGB_;
+    public boolean getAFEMKCDLBNL() {
+      return aFEMKCDLBNL_;
     }
 
-    public static final int NHNFGNMNDDE_FIELD_NUMBER = 20004;
-    private boolean nHNFGNMNDDE_ = false;
+    public static final int INIT_EULER_ANGLES_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector initEulerAngles_;
     /**
-     * <code>bool NHNFGNMNDDE = 20004;</code>
-     * @return The nHNFGNMNDDE.
+     * <code>.Vector init_euler_angles = 15;</code>
+     * @return Whether the initEulerAngles field is set.
      */
     @java.lang.Override
-    public boolean getNHNFGNMNDDE() {
-      return nHNFGNMNDDE_;
+    public boolean hasInitEulerAngles() {
+      return ((bitField0_ & 0x00000002) != 0);
     }
-
-    public static final int LMLMALLLGBB_FIELD_NUMBER = 20005;
-    private boolean lMLMALLLGBB_ = false;
     /**
-     * <code>bool LMLMALLLGBB = 20005;</code>
-     * @return The lMLMALLLGBB.
+     * <code>.Vector init_euler_angles = 15;</code>
+     * @return The initEulerAngles.
      */
     @java.lang.Override
-    public boolean getLMLMALLLGBB() {
-      return lMLMALLLGBB_;
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitEulerAngles() {
+      return initEulerAngles_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initEulerAngles_;
+    }
+    /**
+     * <code>.Vector init_euler_angles = 15;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitEulerAnglesOrBuilder() {
+      return initEulerAngles_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initEulerAngles_;
     }
 
-    public static final int IS_PEER_ID_FROM_PLAYER_FIELD_NUMBER = 914;
+    public static final int LOCAL_ID_FIELD_NUMBER = 217;
+    private int localId_ = 0;
+    /**
+     * <code>int32 local_id = 217;</code>
+     * @return The localId.
+     */
+    @java.lang.Override
+    public int getLocalId() {
+      return localId_;
+    }
+
+    public static final int JLOHONCHFPK_FIELD_NUMBER = 473;
+    private int jLOHONCHFPK_ = 0;
+    /**
+     * <code>uint32 JLOHONCHFPK = 473;</code>
+     * @return The jLOHONCHFPK.
+     */
+    @java.lang.Override
+    public int getJLOHONCHFPK() {
+      return jLOHONCHFPK_;
+    }
+
+    public static final int _LIFE_BY_OWNER_TYPE_FIELD_NUMBER = 511;
+    private int LifeByOwnerType_ = 0;
+    /**
+     * <code>._LifeByOwnerType _life_by_owner_type = 511;</code>
+     * @return The enum numeric value on the wire for lifeByOwnerType.
+     */
+    @java.lang.Override public int getLifeByOwnerTypeValue() {
+      return LifeByOwnerType_;
+    }
+    /**
+     * <code>._LifeByOwnerType _life_by_owner_type = 511;</code>
+     * @return The lifeByOwnerType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType getLifeByOwnerType() {
+      emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType result = emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType.forNumber(LifeByOwnerType_);
+      return result == null ? emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType.UNRECOGNIZED : result;
+    }
+
+    public static final int ABILITY_NAME_FIELD_NUMBER = 639;
+    private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString abilityName_;
+    /**
+     * <code>.AbilityString ability_name = 639;</code>
+     * @return Whether the abilityName field is set.
+     */
+    @java.lang.Override
+    public boolean hasAbilityName() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>.AbilityString ability_name = 639;</code>
+     * @return The abilityName.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityName() {
+      return abilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
+    }
+    /**
+     * <code>.AbilityString ability_name = 639;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder() {
+      return abilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
+    }
+
+    public static final int INIT_POSE_ID_FIELD_NUMBER = 747;
+    private int initPoseId_ = 0;
+    /**
+     * <code>uint32 init_pose_id = 747;</code>
+     * @return The initPoseId.
+     */
+    @java.lang.Override
+    public int getInitPoseId() {
+      return initPoseId_;
+    }
+
+    public static final int TARGET_ENTITY_ID_LIST_FIELD_NUMBER = 1438;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList targetEntityIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
+     * @return A list containing the targetEntityIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getTargetEntityIdListList() {
+      return targetEntityIdList_;
+    }
+    /**
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
+     * @return The count of targetEntityIdList.
+     */
+    public int getTargetEntityIdListCount() {
+      return targetEntityIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 target_entity_id_list = 1438;</code>
+     * @param index The index of the element to return.
+     * @return The targetEntityIdList at the given index.
+     */
+    public int getTargetEntityIdList(int index) {
+      return targetEntityIdList_.getInt(index);
+    }
+    private int targetEntityIdListMemoizedSerializedSize = -1;
+
+    public static final int IS_PEER_ID_FROM_PLAYER_FIELD_NUMBER = 1721;
     private boolean isPeerIdFromPlayer_ = false;
     /**
-     * <code>bool is_peer_id_from_player = 914;</code>
+     * <code>bool is_peer_id_from_player = 1721;</code>
      * @return The isPeerIdFromPlayer.
      */
     @java.lang.Override
@@ -683,38 +631,94 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       return isPeerIdFromPlayer_;
     }
 
-    public static final int PBLACGNNCDF_FIELD_NUMBER = 20006;
-    private boolean pBLACGNNCDF_ = false;
+    public static final int BORN_SLOT_INDEX_FIELD_NUMBER = 1722;
+    private int bornSlotIndex_ = 0;
     /**
-     * <code>bool PBLACGNNCDF = 20006;</code>
-     * @return The pBLACGNNCDF.
+     * <code>uint32 born_slot_index = 1722;</code>
+     * @return The bornSlotIndex.
      */
     @java.lang.Override
-    public boolean getPBLACGNNCDF() {
-      return pBLACGNNCDF_;
+    public int getBornSlotIndex() {
+      return bornSlotIndex_;
     }
 
-    public static final int CAMP_ID_FIELD_NUMBER = 14;
-    private int campId_ = 0;
+    public static final int KEOPOJGMBGI_FIELD_NUMBER = 1747;
+    private emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK kEOPOJGMBGI_;
     /**
-     * <code>uint32 camp_id = 14;</code>
-     * @return The campId.
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+     * @return Whether the kEOPOJGMBGI field is set.
      */
     @java.lang.Override
-    public int getCampId() {
-      return campId_;
+    public boolean hasKEOPOJGMBGI() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+     * @return The kEOPOJGMBGI.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK getKEOPOJGMBGI() {
+      return kEOPOJGMBGI_ == null ? emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance() : kEOPOJGMBGI_;
+    }
+    /**
+     * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder getKEOPOJGMBGIOrBuilder() {
+      return kEOPOJGMBGI_ == null ? emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance() : kEOPOJGMBGI_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 7;
-    private int entityId_ = 0;
+    public static final int BNKGPGNLFGC_FIELD_NUMBER = 1765;
+    private boolean bNKGPGNLFGC_ = false;
     /**
-     * <code>uint32 entity_id = 7;</code>
-     * @return The entityId.
+     * <code>bool BNKGPGNLFGC = 1765;</code>
+     * @return The bNKGPGNLFGC.
      */
     @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
+    public boolean getBNKGPGNLFGC() {
+      return bNKGPGNLFGC_;
     }
+
+    public static final int FMMIFHBNPCF_FIELD_NUMBER = 1815;
+    private int fMMIFHBNPCF_ = 0;
+    /**
+     * <code>uint32 FMMIFHBNPCF = 1815;</code>
+     * @return The fMMIFHBNPCF.
+     */
+    @java.lang.Override
+    public int getFMMIFHBNPCF() {
+      return fMMIFHBNPCF_;
+    }
+
+    public static final int TARGET_LOCK_POINT_INDEX_LIST_FIELD_NUMBER = 1911;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList targetLockPointIndexList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+     * @return A list containing the targetLockPointIndexList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getTargetLockPointIndexListList() {
+      return targetLockPointIndexList_;
+    }
+    /**
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+     * @return The count of targetLockPointIndexList.
+     */
+    public int getTargetLockPointIndexListCount() {
+      return targetLockPointIndexList_.size();
+    }
+    /**
+     * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+     * @param index The index of the element to return.
+     * @return The targetLockPointIndexList at the given index.
+     */
+    public int getTargetLockPointIndexList(int index) {
+      return targetLockPointIndexList_.getInt(index);
+    }
+    private int targetLockPointIndexListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -731,168 +735,178 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (roomId_ != 0) {
-        output.writeUInt32(1, roomId_);
+      if (guid_ != 0L) {
+        output.writeUInt64(1, guid_);
       }
       if (ownerEntityId_ != 0) {
         output.writeUInt32(2, ownerEntityId_);
       }
-      if (propOwnerEntityId_ != 0) {
-        output.writeUInt32(3, propOwnerEntityId_);
+      if (mBHHAMJFGBH_ != 0) {
+        output.writeUInt32(3, mBHHAMJFGBH_);
+      }
+      if (campId_ != 0) {
+        output.writeUInt32(4, campId_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(4, forwardType_);
+        output.writeEnum(5, forwardType_);
       }
       if (campType_ != 0) {
-        output.writeUInt32(5, campType_);
+        output.writeUInt32(6, campType_);
+      }
+      if (propOwnerEntityId_ != 0) {
+        output.writeUInt32(7, propOwnerEntityId_);
+      }
+      if (oDAFPJGONBO_ != false) {
+        output.writeBool(8, oDAFPJGONBO_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(9, getInitPos());
+      }
+      if (roomId_ != 0) {
+        output.writeUInt32(10, roomId_);
       }
       if (entityId_ != 0) {
-        output.writeUInt32(7, entityId_);
+        output.writeUInt32(11, entityId_);
       }
       if (configId_ != 0) {
-        output.writeUInt32(9, configId_);
-      }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(10, getInitEulerAngles());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(12, getInitPos());
+        output.writeUInt32(12, configId_);
       }
       if (targetEntityId_ != 0) {
         output.writeUInt32(13, targetEntityId_);
       }
-      if (campId_ != 0) {
-        output.writeUInt32(14, campId_);
+      if (aFEMKCDLBNL_ != false) {
+        output.writeBool(14, aFEMKCDLBNL_);
       }
-      if (guid_ != 0L) {
-        output.writeUInt64(15, guid_);
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(15, getInitEulerAngles());
+      }
+      if (localId_ != 0) {
+        output.writeInt32(217, localId_);
+      }
+      if (jLOHONCHFPK_ != 0) {
+        output.writeUInt32(473, jLOHONCHFPK_);
       }
       if (LifeByOwnerType_ != emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType._LifeByOwnerType_LIFE_BY_OWNER_NONE.getNumber()) {
-        output.writeEnum(126, LifeByOwnerType_);
+        output.writeEnum(511, LifeByOwnerType_);
       }
-      if (bornSlotIndex_ != 0) {
-        output.writeUInt32(762, bornSlotIndex_);
+      if (((bitField0_ & 0x00000004) != 0)) {
+        output.writeMessage(639, getAbilityName());
       }
-      if (getTargetLockPointIndexListList().size() > 0) {
-        output.writeUInt32NoTag(6106);
-        output.writeUInt32NoTag(targetLockPointIndexListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < targetLockPointIndexList_.size(); i++) {
-        output.writeUInt32NoTag(targetLockPointIndexList_.getInt(i));
+      if (initPoseId_ != 0) {
+        output.writeUInt32(747, initPoseId_);
       }
       if (getTargetEntityIdListList().size() > 0) {
-        output.writeUInt32NoTag(6146);
+        output.writeUInt32NoTag(11506);
         output.writeUInt32NoTag(targetEntityIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < targetEntityIdList_.size(); i++) {
         output.writeUInt32NoTag(targetEntityIdList_.getInt(i));
       }
       if (isPeerIdFromPlayer_ != false) {
-        output.writeBool(914, isPeerIdFromPlayer_);
+        output.writeBool(1721, isPeerIdFromPlayer_);
       }
-      if (initPoseId_ != 0) {
-        output.writeUInt32(1255, initPoseId_);
+      if (bornSlotIndex_ != 0) {
+        output.writeUInt32(1722, bornSlotIndex_);
       }
-      if (localId_ != 0) {
-        output.writeInt32(1480, localId_);
+      if (((bitField0_ & 0x00000008) != 0)) {
+        output.writeMessage(1747, getKEOPOJGMBGI());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1496, getAbilityName());
+      if (bNKGPGNLFGC_ != false) {
+        output.writeBool(1765, bNKGPGNLFGC_);
       }
-      if (lDAODDFLPGB_ != 0) {
-        output.writeUInt32(1945, lDAODDFLPGB_);
+      if (fMMIFHBNPCF_ != 0) {
+        output.writeUInt32(1815, fMMIFHBNPCF_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(2006, getBHJNCGINIJB());
+      if (getTargetLockPointIndexListList().size() > 0) {
+        output.writeUInt32NoTag(15290);
+        output.writeUInt32NoTag(targetLockPointIndexListMemoizedSerializedSize);
       }
-      if (kMDOFBPMGAI_ != 0) {
-        output.writeUInt32(2028, kMDOFBPMGAI_);
-      }
-      if (aAMABJDMIFN_ != 0) {
-        output.writeUInt32(20002, aAMABJDMIFN_);
-      }
-      if (nHNFGNMNDDE_ != false) {
-        output.writeBool(20004, nHNFGNMNDDE_);
-      }
-      if (lMLMALLLGBB_ != false) {
-        output.writeBool(20005, lMLMALLLGBB_);
-      }
-      if (pBLACGNNCDF_ != false) {
-        output.writeBool(20006, pBLACGNNCDF_);
+      for (int i = 0; i < targetLockPointIndexList_.size(); i++) {
+        output.writeUInt32NoTag(targetLockPointIndexList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (roomId_ != 0) {
+      if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, roomId_);
+          .computeUInt64Size(1, guid_);
       }
       if (ownerEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, ownerEntityId_);
       }
-      if (propOwnerEntityId_ != 0) {
+      if (mBHHAMJFGBH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, propOwnerEntityId_);
+          .computeUInt32Size(3, mBHHAMJFGBH_);
+      }
+      if (campId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, campId_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(4, forwardType_);
+          .computeEnumSize(5, forwardType_);
       }
       if (campType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, campType_);
+          .computeUInt32Size(6, campType_);
+      }
+      if (propOwnerEntityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, propOwnerEntityId_);
+      }
+      if (oDAFPJGONBO_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, oDAFPJGONBO_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(9, getInitPos());
+      }
+      if (roomId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, roomId_);
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, entityId_);
+          .computeUInt32Size(11, entityId_);
       }
       if (configId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, configId_);
-      }
-      if (((bitField0_ & 0x00000008) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getInitEulerAngles());
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(12, getInitPos());
+          .computeUInt32Size(12, configId_);
       }
       if (targetEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(13, targetEntityId_);
       }
-      if (campId_ != 0) {
+      if (aFEMKCDLBNL_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, campId_);
+          .computeBoolSize(14, aFEMKCDLBNL_);
       }
-      if (guid_ != 0L) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(15, guid_);
+          .computeMessageSize(15, getInitEulerAngles());
+      }
+      if (localId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(217, localId_);
+      }
+      if (jLOHONCHFPK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(473, jLOHONCHFPK_);
       }
       if (LifeByOwnerType_ != emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType._LifeByOwnerType_LIFE_BY_OWNER_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(126, LifeByOwnerType_);
+          .computeEnumSize(511, LifeByOwnerType_);
       }
-      if (bornSlotIndex_ != 0) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(762, bornSlotIndex_);
+          .computeMessageSize(639, getAbilityName());
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < targetLockPointIndexList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(targetLockPointIndexList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getTargetLockPointIndexListList().isEmpty()) {
-          size += 2;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        targetLockPointIndexListMemoizedSerializedSize = dataSize;
+      if (initPoseId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(747, initPoseId_);
       }
       {
         int dataSize = 0;
@@ -910,47 +924,37 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       }
       if (isPeerIdFromPlayer_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(914, isPeerIdFromPlayer_);
+          .computeBoolSize(1721, isPeerIdFromPlayer_);
       }
-      if (initPoseId_ != 0) {
+      if (bornSlotIndex_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1255, initPoseId_);
+          .computeUInt32Size(1722, bornSlotIndex_);
       }
-      if (localId_ != 0) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1480, localId_);
+          .computeMessageSize(1747, getKEOPOJGMBGI());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (bNKGPGNLFGC_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1496, getAbilityName());
+          .computeBoolSize(1765, bNKGPGNLFGC_);
       }
-      if (lDAODDFLPGB_ != 0) {
+      if (fMMIFHBNPCF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1945, lDAODDFLPGB_);
+          .computeUInt32Size(1815, fMMIFHBNPCF_);
       }
-      if (((bitField0_ & 0x00000004) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2006, getBHJNCGINIJB());
-      }
-      if (kMDOFBPMGAI_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2028, kMDOFBPMGAI_);
-      }
-      if (aAMABJDMIFN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, aAMABJDMIFN_);
-      }
-      if (nHNFGNMNDDE_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20004, nHNFGNMNDDE_);
-      }
-      if (lMLMALLLGBB_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20005, lMLMALLLGBB_);
-      }
-      if (pBLACGNNCDF_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20006, pBLACGNNCDF_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < targetLockPointIndexList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(targetLockPointIndexList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getTargetLockPointIndexListList().isEmpty()) {
+          size += 2;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        targetLockPointIndexListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -976,70 +980,70 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.EvtCreateGadgetNotifyOuterClass.EvtCreateGadgetNotify other = (emu.grasscutter.net.proto.EvtCreateGadgetNotifyOuterClass.EvtCreateGadgetNotify) obj;
 
-      if (hasAbilityName() != other.hasAbilityName()) return false;
-      if (hasAbilityName()) {
-        if (!getAbilityName()
-            .equals(other.getAbilityName())) return false;
-      }
-      if (!getTargetLockPointIndexListList()
-          .equals(other.getTargetLockPointIndexListList())) return false;
+      if (getGuid()
+          != other.getGuid()) return false;
+      if (getOwnerEntityId()
+          != other.getOwnerEntityId()) return false;
+      if (getMBHHAMJFGBH()
+          != other.getMBHHAMJFGBH()) return false;
+      if (getCampId()
+          != other.getCampId()) return false;
+      if (forwardType_ != other.forwardType_) return false;
+      if (getCampType()
+          != other.getCampType()) return false;
+      if (getPropOwnerEntityId()
+          != other.getPropOwnerEntityId()) return false;
+      if (getODAFPJGONBO()
+          != other.getODAFPJGONBO()) return false;
       if (hasInitPos() != other.hasInitPos()) return false;
       if (hasInitPos()) {
         if (!getInitPos()
             .equals(other.getInitPos())) return false;
       }
-      if (hasBHJNCGINIJB() != other.hasBHJNCGINIJB()) return false;
-      if (hasBHJNCGINIJB()) {
-        if (!getBHJNCGINIJB()
-            .equals(other.getBHJNCGINIJB())) return false;
-      }
-      if (!getTargetEntityIdListList()
-          .equals(other.getTargetEntityIdListList())) return false;
+      if (getRoomId()
+          != other.getRoomId()) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
+      if (getConfigId()
+          != other.getConfigId()) return false;
+      if (getTargetEntityId()
+          != other.getTargetEntityId()) return false;
+      if (getAFEMKCDLBNL()
+          != other.getAFEMKCDLBNL()) return false;
       if (hasInitEulerAngles() != other.hasInitEulerAngles()) return false;
       if (hasInitEulerAngles()) {
         if (!getInitEulerAngles()
             .equals(other.getInitEulerAngles())) return false;
       }
-      if (getGuid()
-          != other.getGuid()) return false;
-      if (forwardType_ != other.forwardType_) return false;
       if (getLocalId()
           != other.getLocalId()) return false;
+      if (getJLOHONCHFPK()
+          != other.getJLOHONCHFPK()) return false;
+      if (LifeByOwnerType_ != other.LifeByOwnerType_) return false;
+      if (hasAbilityName() != other.hasAbilityName()) return false;
+      if (hasAbilityName()) {
+        if (!getAbilityName()
+            .equals(other.getAbilityName())) return false;
+      }
       if (getInitPoseId()
           != other.getInitPoseId()) return false;
-      if (getBornSlotIndex()
-          != other.getBornSlotIndex()) return false;
-      if (getKMDOFBPMGAI()
-          != other.getKMDOFBPMGAI()) return false;
-      if (getRoomId()
-          != other.getRoomId()) return false;
-      if (getCampType()
-          != other.getCampType()) return false;
-      if (LifeByOwnerType_ != other.LifeByOwnerType_) return false;
-      if (getOwnerEntityId()
-          != other.getOwnerEntityId()) return false;
-      if (getAAMABJDMIFN()
-          != other.getAAMABJDMIFN()) return false;
-      if (getConfigId()
-          != other.getConfigId()) return false;
-      if (getPropOwnerEntityId()
-          != other.getPropOwnerEntityId()) return false;
-      if (getTargetEntityId()
-          != other.getTargetEntityId()) return false;
-      if (getLDAODDFLPGB()
-          != other.getLDAODDFLPGB()) return false;
-      if (getNHNFGNMNDDE()
-          != other.getNHNFGNMNDDE()) return false;
-      if (getLMLMALLLGBB()
-          != other.getLMLMALLLGBB()) return false;
+      if (!getTargetEntityIdListList()
+          .equals(other.getTargetEntityIdListList())) return false;
       if (getIsPeerIdFromPlayer()
           != other.getIsPeerIdFromPlayer()) return false;
-      if (getPBLACGNNCDF()
-          != other.getPBLACGNNCDF()) return false;
-      if (getCampId()
-          != other.getCampId()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
+      if (getBornSlotIndex()
+          != other.getBornSlotIndex()) return false;
+      if (hasKEOPOJGMBGI() != other.hasKEOPOJGMBGI()) return false;
+      if (hasKEOPOJGMBGI()) {
+        if (!getKEOPOJGMBGI()
+            .equals(other.getKEOPOJGMBGI())) return false;
+      }
+      if (getBNKGPGNLFGC()
+          != other.getBNKGPGNLFGC()) return false;
+      if (getFMMIFHBNPCF()
+          != other.getFMMIFHBNPCF()) return false;
+      if (!getTargetLockPointIndexListList()
+          .equals(other.getTargetLockPointIndexListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1051,77 +1055,77 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasAbilityName()) {
-        hash = (37 * hash) + ABILITY_NAME_FIELD_NUMBER;
-        hash = (53 * hash) + getAbilityName().hashCode();
-      }
-      if (getTargetLockPointIndexListCount() > 0) {
-        hash = (37 * hash) + TARGET_LOCK_POINT_INDEX_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTargetLockPointIndexListList().hashCode();
-      }
+      hash = (37 * hash) + GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getGuid());
+      hash = (37 * hash) + OWNER_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOwnerEntityId();
+      hash = (37 * hash) + MBHHAMJFGBH_FIELD_NUMBER;
+      hash = (53 * hash) + getMBHHAMJFGBH();
+      hash = (37 * hash) + CAMP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCampId();
+      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + forwardType_;
+      hash = (37 * hash) + CAMP_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getCampType();
+      hash = (37 * hash) + PROP_OWNER_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPropOwnerEntityId();
+      hash = (37 * hash) + ODAFPJGONBO_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getODAFPJGONBO());
       if (hasInitPos()) {
         hash = (37 * hash) + INIT_POS_FIELD_NUMBER;
         hash = (53 * hash) + getInitPos().hashCode();
       }
-      if (hasBHJNCGINIJB()) {
-        hash = (37 * hash) + BHJNCGINIJB_FIELD_NUMBER;
-        hash = (53 * hash) + getBHJNCGINIJB().hashCode();
-      }
-      if (getTargetEntityIdListCount() > 0) {
-        hash = (37 * hash) + TARGET_ENTITY_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTargetEntityIdListList().hashCode();
-      }
+      hash = (37 * hash) + ROOM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getRoomId();
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
+      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigId();
+      hash = (37 * hash) + TARGET_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetEntityId();
+      hash = (37 * hash) + AFEMKCDLBNL_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getAFEMKCDLBNL());
       if (hasInitEulerAngles()) {
         hash = (37 * hash) + INIT_EULER_ANGLES_FIELD_NUMBER;
         hash = (53 * hash) + getInitEulerAngles().hashCode();
       }
-      hash = (37 * hash) + GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getGuid());
-      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + forwardType_;
       hash = (37 * hash) + LOCAL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLocalId();
-      hash = (37 * hash) + INIT_POSE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getInitPoseId();
-      hash = (37 * hash) + BORN_SLOT_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getBornSlotIndex();
-      hash = (37 * hash) + KMDOFBPMGAI_FIELD_NUMBER;
-      hash = (53 * hash) + getKMDOFBPMGAI();
-      hash = (37 * hash) + ROOM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRoomId();
-      hash = (37 * hash) + CAMP_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getCampType();
+      hash = (37 * hash) + JLOHONCHFPK_FIELD_NUMBER;
+      hash = (53 * hash) + getJLOHONCHFPK();
       hash = (37 * hash) + _LIFE_BY_OWNER_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + LifeByOwnerType_;
-      hash = (37 * hash) + OWNER_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getOwnerEntityId();
-      hash = (37 * hash) + AAMABJDMIFN_FIELD_NUMBER;
-      hash = (53 * hash) + getAAMABJDMIFN();
-      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getConfigId();
-      hash = (37 * hash) + PROP_OWNER_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPropOwnerEntityId();
-      hash = (37 * hash) + TARGET_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetEntityId();
-      hash = (37 * hash) + LDAODDFLPGB_FIELD_NUMBER;
-      hash = (53 * hash) + getLDAODDFLPGB();
-      hash = (37 * hash) + NHNFGNMNDDE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getNHNFGNMNDDE());
-      hash = (37 * hash) + LMLMALLLGBB_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLMLMALLLGBB());
+      if (hasAbilityName()) {
+        hash = (37 * hash) + ABILITY_NAME_FIELD_NUMBER;
+        hash = (53 * hash) + getAbilityName().hashCode();
+      }
+      hash = (37 * hash) + INIT_POSE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getInitPoseId();
+      if (getTargetEntityIdListCount() > 0) {
+        hash = (37 * hash) + TARGET_ENTITY_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTargetEntityIdListList().hashCode();
+      }
       hash = (37 * hash) + IS_PEER_ID_FROM_PLAYER_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsPeerIdFromPlayer());
-      hash = (37 * hash) + PBLACGNNCDF_FIELD_NUMBER;
+      hash = (37 * hash) + BORN_SLOT_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getBornSlotIndex();
+      if (hasKEOPOJGMBGI()) {
+        hash = (37 * hash) + KEOPOJGMBGI_FIELD_NUMBER;
+        hash = (53 * hash) + getKEOPOJGMBGI().hashCode();
+      }
+      hash = (37 * hash) + BNKGPGNLFGC_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getPBLACGNNCDF());
-      hash = (37 * hash) + CAMP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCampId();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
+          getBNKGPGNLFGC());
+      hash = (37 * hash) + FMMIFHBNPCF_FIELD_NUMBER;
+      hash = (53 * hash) + getFMMIFHBNPCF();
+      if (getTargetLockPointIndexListCount() > 0) {
+        hash = (37 * hash) + TARGET_LOCK_POINT_INDEX_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTargetLockPointIndexListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1220,6 +1224,10 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20129
+     * </pre>
+     *
      * Protobuf type {@code EvtCreateGadgetNotify}
      */
     public static final class Builder extends
@@ -1252,59 +1260,59 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetAbilityNameFieldBuilder();
           internalGetInitPosFieldBuilder();
-          internalGetBHJNCGINIJBFieldBuilder();
           internalGetInitEulerAnglesFieldBuilder();
+          internalGetAbilityNameFieldBuilder();
+          internalGetKEOPOJGMBGIFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        abilityName_ = null;
-        if (abilityNameBuilder_ != null) {
-          abilityNameBuilder_.dispose();
-          abilityNameBuilder_ = null;
-        }
-        targetLockPointIndexList_ = emptyIntList();
+        guid_ = 0L;
+        ownerEntityId_ = 0;
+        mBHHAMJFGBH_ = 0;
+        campId_ = 0;
+        forwardType_ = 0;
+        campType_ = 0;
+        propOwnerEntityId_ = 0;
+        oDAFPJGONBO_ = false;
         initPos_ = null;
         if (initPosBuilder_ != null) {
           initPosBuilder_.dispose();
           initPosBuilder_ = null;
         }
-        bHJNCGINIJB_ = null;
-        if (bHJNCGINIJBBuilder_ != null) {
-          bHJNCGINIJBBuilder_.dispose();
-          bHJNCGINIJBBuilder_ = null;
-        }
-        targetEntityIdList_ = emptyIntList();
+        roomId_ = 0;
+        entityId_ = 0;
+        configId_ = 0;
+        targetEntityId_ = 0;
+        aFEMKCDLBNL_ = false;
         initEulerAngles_ = null;
         if (initEulerAnglesBuilder_ != null) {
           initEulerAnglesBuilder_.dispose();
           initEulerAnglesBuilder_ = null;
         }
-        guid_ = 0L;
-        forwardType_ = 0;
         localId_ = 0;
-        initPoseId_ = 0;
-        bornSlotIndex_ = 0;
-        kMDOFBPMGAI_ = 0;
-        roomId_ = 0;
-        campType_ = 0;
+        jLOHONCHFPK_ = 0;
         LifeByOwnerType_ = 0;
-        ownerEntityId_ = 0;
-        aAMABJDMIFN_ = 0;
-        configId_ = 0;
-        propOwnerEntityId_ = 0;
-        targetEntityId_ = 0;
-        lDAODDFLPGB_ = 0;
-        nHNFGNMNDDE_ = false;
-        lMLMALLLGBB_ = false;
+        abilityName_ = null;
+        if (abilityNameBuilder_ != null) {
+          abilityNameBuilder_.dispose();
+          abilityNameBuilder_ = null;
+        }
+        initPoseId_ = 0;
+        targetEntityIdList_ = emptyIntList();
         isPeerIdFromPlayer_ = false;
-        pBLACGNNCDF_ = false;
-        campId_ = 0;
-        entityId_ = 0;
+        bornSlotIndex_ = 0;
+        kEOPOJGMBGI_ = null;
+        if (kEOPOJGMBGIBuilder_ != null) {
+          kEOPOJGMBGIBuilder_.dispose();
+          kEOPOJGMBGIBuilder_ = null;
+        }
+        bNKGPGNLFGC_ = false;
+        fMMIFHBNPCF_ = 0;
+        targetLockPointIndexList_ = emptyIntList();
         return this;
       }
 
@@ -1338,101 +1346,101 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
 
       private void buildPartial0(emu.grasscutter.net.proto.EvtCreateGadgetNotifyOuterClass.EvtCreateGadgetNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.abilityName_ = abilityNameBuilder_ == null
-              ? abilityName_
-              : abilityNameBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.guid_ = guid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          targetLockPointIndexList_.makeImmutable();
-          result.targetLockPointIndexList_ = targetLockPointIndexList_;
+          result.ownerEntityId_ = ownerEntityId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.mBHHAMJFGBH_ = mBHHAMJFGBH_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.campId_ = campId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.forwardType_ = forwardType_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.campType_ = campType_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.propOwnerEntityId_ = propOwnerEntityId_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.oDAFPJGONBO_ = oDAFPJGONBO_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.initPos_ = initPosBuilder_ == null
               ? initPos_
               : initPosBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.bHJNCGINIJB_ = bHJNCGINIJBBuilder_ == null
-              ? bHJNCGINIJB_
-              : bHJNCGINIJBBuilder_.build();
-          to_bitField0_ |= 0x00000004;
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.roomId_ = roomId_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          targetEntityIdList_.makeImmutable();
-          result.targetEntityIdList_ = targetEntityIdList_;
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          result.entityId_ = entityId_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.configId_ = configId_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.targetEntityId_ = targetEntityId_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.aFEMKCDLBNL_ = aFEMKCDLBNL_;
+        }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
           result.initEulerAngles_ = initEulerAnglesBuilder_ == null
               ? initEulerAngles_
               : initEulerAnglesBuilder_.build();
-          to_bitField0_ |= 0x00000008;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.guid_ = guid_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.forwardType_ = forwardType_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.localId_ = localId_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.initPoseId_ = initPoseId_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.bornSlotIndex_ = bornSlotIndex_;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.kMDOFBPMGAI_ = kMDOFBPMGAI_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.roomId_ = roomId_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.campType_ = campType_;
-        }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.LifeByOwnerType_ = LifeByOwnerType_;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.ownerEntityId_ = ownerEntityId_;
+          result.localId_ = localId_;
         }
         if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.aAMABJDMIFN_ = aAMABJDMIFN_;
+          result.jLOHONCHFPK_ = jLOHONCHFPK_;
         }
         if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.configId_ = configId_;
+          result.LifeByOwnerType_ = LifeByOwnerType_;
         }
         if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.propOwnerEntityId_ = propOwnerEntityId_;
+          result.abilityName_ = abilityNameBuilder_ == null
+              ? abilityName_
+              : abilityNameBuilder_.build();
+          to_bitField0_ |= 0x00000004;
         }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.targetEntityId_ = targetEntityId_;
+          result.initPoseId_ = initPoseId_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.lDAODDFLPGB_ = lDAODDFLPGB_;
+          targetEntityIdList_.makeImmutable();
+          result.targetEntityIdList_ = targetEntityIdList_;
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
-          result.nHNFGNMNDDE_ = nHNFGNMNDDE_;
-        }
-        if (((from_bitField0_ & 0x00400000) != 0)) {
-          result.lMLMALLLGBB_ = lMLMALLLGBB_;
-        }
-        if (((from_bitField0_ & 0x00800000) != 0)) {
           result.isPeerIdFromPlayer_ = isPeerIdFromPlayer_;
         }
+        if (((from_bitField0_ & 0x00400000) != 0)) {
+          result.bornSlotIndex_ = bornSlotIndex_;
+        }
+        if (((from_bitField0_ & 0x00800000) != 0)) {
+          result.kEOPOJGMBGI_ = kEOPOJGMBGIBuilder_ == null
+              ? kEOPOJGMBGI_
+              : kEOPOJGMBGIBuilder_.build();
+          to_bitField0_ |= 0x00000008;
+        }
         if (((from_bitField0_ & 0x01000000) != 0)) {
-          result.pBLACGNNCDF_ = pBLACGNNCDF_;
+          result.bNKGPGNLFGC_ = bNKGPGNLFGC_;
         }
         if (((from_bitField0_ & 0x02000000) != 0)) {
-          result.campId_ = campId_;
+          result.fMMIFHBNPCF_ = fMMIFHBNPCF_;
         }
         if (((from_bitField0_ & 0x04000000) != 0)) {
-          result.entityId_ = entityId_;
+          targetLockPointIndexList_.makeImmutable();
+          result.targetLockPointIndexList_ = targetLockPointIndexList_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1449,102 +1457,102 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EvtCreateGadgetNotifyOuterClass.EvtCreateGadgetNotify other) {
         if (other == emu.grasscutter.net.proto.EvtCreateGadgetNotifyOuterClass.EvtCreateGadgetNotify.getDefaultInstance()) return this;
-        if (other.hasAbilityName()) {
-          mergeAbilityName(other.getAbilityName());
+        if (other.getGuid() != 0L) {
+          setGuid(other.getGuid());
         }
-        if (!other.targetLockPointIndexList_.isEmpty()) {
-          if (targetLockPointIndexList_.isEmpty()) {
-            targetLockPointIndexList_ = other.targetLockPointIndexList_;
-            targetLockPointIndexList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureTargetLockPointIndexListIsMutable();
-            targetLockPointIndexList_.addAll(other.targetLockPointIndexList_);
-          }
-          onChanged();
+        if (other.getOwnerEntityId() != 0) {
+          setOwnerEntityId(other.getOwnerEntityId());
+        }
+        if (other.getMBHHAMJFGBH() != 0) {
+          setMBHHAMJFGBH(other.getMBHHAMJFGBH());
+        }
+        if (other.getCampId() != 0) {
+          setCampId(other.getCampId());
+        }
+        if (other.forwardType_ != 0) {
+          setForwardTypeValue(other.getForwardTypeValue());
+        }
+        if (other.getCampType() != 0) {
+          setCampType(other.getCampType());
+        }
+        if (other.getPropOwnerEntityId() != 0) {
+          setPropOwnerEntityId(other.getPropOwnerEntityId());
+        }
+        if (other.getODAFPJGONBO() != false) {
+          setODAFPJGONBO(other.getODAFPJGONBO());
         }
         if (other.hasInitPos()) {
           mergeInitPos(other.getInitPos());
         }
-        if (other.hasBHJNCGINIJB()) {
-          mergeBHJNCGINIJB(other.getBHJNCGINIJB());
+        if (other.getRoomId() != 0) {
+          setRoomId(other.getRoomId());
+        }
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
+        if (other.getConfigId() != 0) {
+          setConfigId(other.getConfigId());
+        }
+        if (other.getTargetEntityId() != 0) {
+          setTargetEntityId(other.getTargetEntityId());
+        }
+        if (other.getAFEMKCDLBNL() != false) {
+          setAFEMKCDLBNL(other.getAFEMKCDLBNL());
+        }
+        if (other.hasInitEulerAngles()) {
+          mergeInitEulerAngles(other.getInitEulerAngles());
+        }
+        if (other.getLocalId() != 0) {
+          setLocalId(other.getLocalId());
+        }
+        if (other.getJLOHONCHFPK() != 0) {
+          setJLOHONCHFPK(other.getJLOHONCHFPK());
+        }
+        if (other.LifeByOwnerType_ != 0) {
+          setLifeByOwnerTypeValue(other.getLifeByOwnerTypeValue());
+        }
+        if (other.hasAbilityName()) {
+          mergeAbilityName(other.getAbilityName());
+        }
+        if (other.getInitPoseId() != 0) {
+          setInitPoseId(other.getInitPoseId());
         }
         if (!other.targetEntityIdList_.isEmpty()) {
           if (targetEntityIdList_.isEmpty()) {
             targetEntityIdList_ = other.targetEntityIdList_;
             targetEntityIdList_.makeImmutable();
-            bitField0_ |= 0x00000010;
+            bitField0_ |= 0x00100000;
           } else {
             ensureTargetEntityIdListIsMutable();
             targetEntityIdList_.addAll(other.targetEntityIdList_);
           }
           onChanged();
         }
-        if (other.hasInitEulerAngles()) {
-          mergeInitEulerAngles(other.getInitEulerAngles());
-        }
-        if (other.getGuid() != 0L) {
-          setGuid(other.getGuid());
-        }
-        if (other.forwardType_ != 0) {
-          setForwardTypeValue(other.getForwardTypeValue());
-        }
-        if (other.getLocalId() != 0) {
-          setLocalId(other.getLocalId());
-        }
-        if (other.getInitPoseId() != 0) {
-          setInitPoseId(other.getInitPoseId());
+        if (other.getIsPeerIdFromPlayer() != false) {
+          setIsPeerIdFromPlayer(other.getIsPeerIdFromPlayer());
         }
         if (other.getBornSlotIndex() != 0) {
           setBornSlotIndex(other.getBornSlotIndex());
         }
-        if (other.getKMDOFBPMGAI() != 0) {
-          setKMDOFBPMGAI(other.getKMDOFBPMGAI());
+        if (other.hasKEOPOJGMBGI()) {
+          mergeKEOPOJGMBGI(other.getKEOPOJGMBGI());
         }
-        if (other.getRoomId() != 0) {
-          setRoomId(other.getRoomId());
+        if (other.getBNKGPGNLFGC() != false) {
+          setBNKGPGNLFGC(other.getBNKGPGNLFGC());
         }
-        if (other.getCampType() != 0) {
-          setCampType(other.getCampType());
+        if (other.getFMMIFHBNPCF() != 0) {
+          setFMMIFHBNPCF(other.getFMMIFHBNPCF());
         }
-        if (other.LifeByOwnerType_ != 0) {
-          setLifeByOwnerTypeValue(other.getLifeByOwnerTypeValue());
-        }
-        if (other.getOwnerEntityId() != 0) {
-          setOwnerEntityId(other.getOwnerEntityId());
-        }
-        if (other.getAAMABJDMIFN() != 0) {
-          setAAMABJDMIFN(other.getAAMABJDMIFN());
-        }
-        if (other.getConfigId() != 0) {
-          setConfigId(other.getConfigId());
-        }
-        if (other.getPropOwnerEntityId() != 0) {
-          setPropOwnerEntityId(other.getPropOwnerEntityId());
-        }
-        if (other.getTargetEntityId() != 0) {
-          setTargetEntityId(other.getTargetEntityId());
-        }
-        if (other.getLDAODDFLPGB() != 0) {
-          setLDAODDFLPGB(other.getLDAODDFLPGB());
-        }
-        if (other.getNHNFGNMNDDE() != false) {
-          setNHNFGNMNDDE(other.getNHNFGNMNDDE());
-        }
-        if (other.getLMLMALLLGBB() != false) {
-          setLMLMALLLGBB(other.getLMLMALLLGBB());
-        }
-        if (other.getIsPeerIdFromPlayer() != false) {
-          setIsPeerIdFromPlayer(other.getIsPeerIdFromPlayer());
-        }
-        if (other.getPBLACGNNCDF() != false) {
-          setPBLACGNNCDF(other.getPBLACGNNCDF());
-        }
-        if (other.getCampId() != 0) {
-          setCampId(other.getCampId());
-        }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
+        if (!other.targetLockPointIndexList_.isEmpty()) {
+          if (targetLockPointIndexList_.isEmpty()) {
+            targetLockPointIndexList_ = other.targetLockPointIndexList_;
+            targetLockPointIndexList_.makeImmutable();
+            bitField0_ |= 0x04000000;
+          } else {
+            ensureTargetLockPointIndexListIsMutable();
+            targetLockPointIndexList_.addAll(other.targetLockPointIndexList_);
+          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1571,102 +1579,118 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
                 done = true;
                 break;
               case 8: {
-                roomId_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
+                guid_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 ownerEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                propOwnerEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00040000;
+                mBHHAMJFGBH_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
-                forwardType_ = input.readEnum();
-                bitField0_ |= 0x00000080;
+                campId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
-                campType_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
+                forwardType_ = input.readEnum();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
-              case 56: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x04000000;
-                break;
-              } // case 56
-              case 72: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00020000;
-                break;
-              } // case 72
-              case 82: {
-                input.readMessage(
-                    internalGetInitEulerAnglesFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              case 48: {
+                campType_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 82
-              case 98: {
+              } // case 48
+              case 56: {
+                propOwnerEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
+              case 64: {
+                oDAFPJGONBO_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              case 74: {
                 input.readMessage(
                     internalGetInitPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000100;
                 break;
-              } // case 98
+              } // case 74
+              case 80: {
+                roomId_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
+              case 88: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
+                break;
+              } // case 88
+              case 96: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000800;
+                break;
+              } // case 96
               case 104: {
                 targetEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00080000;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 104
               case 112: {
-                campId_ = input.readUInt32();
-                bitField0_ |= 0x02000000;
+                aFEMKCDLBNL_ = input.readBool();
+                bitField0_ |= 0x00002000;
                 break;
               } // case 112
-              case 120: {
-                guid_ = input.readUInt64();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 120
-              case 1008: {
-                LifeByOwnerType_ = input.readEnum();
+              case 122: {
+                input.readMessage(
+                    internalGetInitEulerAnglesFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00004000;
                 break;
-              } // case 1008
-              case 6096: {
-                bornSlotIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+              } // case 122
+              case 1736: {
+                localId_ = input.readInt32();
+                bitField0_ |= 0x00008000;
                 break;
-              } // case 6096
-              case 6104: {
-                int v = input.readUInt32();
-                ensureTargetLockPointIndexListIsMutable();
-                targetLockPointIndexList_.addInt(v);
+              } // case 1736
+              case 3784: {
+                jLOHONCHFPK_ = input.readUInt32();
+                bitField0_ |= 0x00010000;
                 break;
-              } // case 6104
-              case 6106: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureTargetLockPointIndexListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  targetLockPointIndexList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
+              } // case 3784
+              case 4088: {
+                LifeByOwnerType_ = input.readEnum();
+                bitField0_ |= 0x00020000;
                 break;
-              } // case 6106
-              case 6144: {
+              } // case 4088
+              case 5114: {
+                input.readMessage(
+                    internalGetAbilityNameFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00040000;
+                break;
+              } // case 5114
+              case 5976: {
+                initPoseId_ = input.readUInt32();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 5976
+              case 11504: {
                 int v = input.readUInt32();
                 ensureTargetEntityIdListIsMutable();
                 targetEntityIdList_.addInt(v);
                 break;
-              } // case 6144
-              case 6146: {
+              } // case 11504
+              case 11506: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureTargetEntityIdListIsMutable();
@@ -1675,66 +1699,50 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 6146
-              case 7312: {
+              } // case 11506
+              case 13768: {
                 isPeerIdFromPlayer_ = input.readBool();
-                bitField0_ |= 0x00800000;
-                break;
-              } // case 7312
-              case 10040: {
-                initPoseId_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 10040
-              case 11840: {
-                localId_ = input.readInt32();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 11840
-              case 11970: {
-                input.readMessage(
-                    internalGetAbilityNameFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 11970
-              case 15560: {
-                lDAODDFLPGB_ = input.readUInt32();
-                bitField0_ |= 0x00100000;
-                break;
-              } // case 15560
-              case 16050: {
-                input.readMessage(
-                    internalGetBHJNCGINIJBFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16050
-              case 16224: {
-                kMDOFBPMGAI_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 16224
-              case 160016: {
-                aAMABJDMIFN_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 160016
-              case 160032: {
-                nHNFGNMNDDE_ = input.readBool();
                 bitField0_ |= 0x00200000;
                 break;
-              } // case 160032
-              case 160040: {
-                lMLMALLLGBB_ = input.readBool();
+              } // case 13768
+              case 13776: {
+                bornSlotIndex_ = input.readUInt32();
                 bitField0_ |= 0x00400000;
                 break;
-              } // case 160040
-              case 160048: {
-                pBLACGNNCDF_ = input.readBool();
+              } // case 13776
+              case 13978: {
+                input.readMessage(
+                    internalGetKEOPOJGMBGIFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 13978
+              case 14120: {
+                bNKGPGNLFGC_ = input.readBool();
                 bitField0_ |= 0x01000000;
                 break;
-              } // case 160048
+              } // case 14120
+              case 14520: {
+                fMMIFHBNPCF_ = input.readUInt32();
+                bitField0_ |= 0x02000000;
+                break;
+              } // case 14520
+              case 15288: {
+                int v = input.readUInt32();
+                ensureTargetLockPointIndexListIsMutable();
+                targetLockPointIndexList_.addInt(v);
+                break;
+              } // case 15288
+              case 15290: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureTargetLockPointIndexListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  targetLockPointIndexList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 15290
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1752,653 +1760,9 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString abilityName_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> abilityNameBuilder_;
-      /**
-       * <code>.AbilityString ability_name = 1496;</code>
-       * @return Whether the abilityName field is set.
-       */
-      public boolean hasAbilityName() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>.AbilityString ability_name = 1496;</code>
-       * @return The abilityName.
-       */
-      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityName() {
-        if (abilityNameBuilder_ == null) {
-          return abilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
-        } else {
-          return abilityNameBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.AbilityString ability_name = 1496;</code>
-       */
-      public Builder setAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
-        if (abilityNameBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          abilityName_ = value;
-        } else {
-          abilityNameBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilityString ability_name = 1496;</code>
-       */
-      public Builder setAbilityName(
-          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
-        if (abilityNameBuilder_ == null) {
-          abilityName_ = builderForValue.build();
-        } else {
-          abilityNameBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilityString ability_name = 1496;</code>
-       */
-      public Builder mergeAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
-        if (abilityNameBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            abilityName_ != null &&
-            abilityName_ != emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance()) {
-            getAbilityNameBuilder().mergeFrom(value);
-          } else {
-            abilityName_ = value;
-          }
-        } else {
-          abilityNameBuilder_.mergeFrom(value);
-        }
-        if (abilityName_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.AbilityString ability_name = 1496;</code>
-       */
-      public Builder clearAbilityName() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        abilityName_ = null;
-        if (abilityNameBuilder_ != null) {
-          abilityNameBuilder_.dispose();
-          abilityNameBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilityString ability_name = 1496;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getAbilityNameBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetAbilityNameFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.AbilityString ability_name = 1496;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder() {
-        if (abilityNameBuilder_ != null) {
-          return abilityNameBuilder_.getMessageOrBuilder();
-        } else {
-          return abilityName_ == null ?
-              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
-        }
-      }
-      /**
-       * <code>.AbilityString ability_name = 1496;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
-          internalGetAbilityNameFieldBuilder() {
-        if (abilityNameBuilder_ == null) {
-          abilityNameBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder>(
-                  getAbilityName(),
-                  getParentForChildren(),
-                  isClean());
-          abilityName_ = null;
-        }
-        return abilityNameBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList targetLockPointIndexList_ = emptyIntList();
-      private void ensureTargetLockPointIndexListIsMutable() {
-        if (!targetLockPointIndexList_.isModifiable()) {
-          targetLockPointIndexList_ = makeMutableCopy(targetLockPointIndexList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-       * @return A list containing the targetLockPointIndexList.
-       */
-      public java.util.List<java.lang.Integer>
-          getTargetLockPointIndexListList() {
-        targetLockPointIndexList_.makeImmutable();
-        return targetLockPointIndexList_;
-      }
-      /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-       * @return The count of targetLockPointIndexList.
-       */
-      public int getTargetLockPointIndexListCount() {
-        return targetLockPointIndexList_.size();
-      }
-      /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-       * @param index The index of the element to return.
-       * @return The targetLockPointIndexList at the given index.
-       */
-      public int getTargetLockPointIndexList(int index) {
-        return targetLockPointIndexList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-       * @param index The index to set the value at.
-       * @param value The targetLockPointIndexList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetLockPointIndexList(
-          int index, int value) {
-
-        ensureTargetLockPointIndexListIsMutable();
-        targetLockPointIndexList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-       * @param value The targetLockPointIndexList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addTargetLockPointIndexList(int value) {
-
-        ensureTargetLockPointIndexListIsMutable();
-        targetLockPointIndexList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-       * @param values The targetLockPointIndexList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllTargetLockPointIndexList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureTargetLockPointIndexListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, targetLockPointIndexList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 target_lock_point_index_list = 763;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetLockPointIndexList() {
-        targetLockPointIndexList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector initPos_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> initPosBuilder_;
-      /**
-       * <code>.Vector init_pos = 12;</code>
-       * @return Whether the initPos field is set.
-       */
-      public boolean hasInitPos() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.Vector init_pos = 12;</code>
-       * @return The initPos.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitPos() {
-        if (initPosBuilder_ == null) {
-          return initPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
-        } else {
-          return initPosBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector init_pos = 12;</code>
-       */
-      public Builder setInitPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (initPosBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          initPos_ = value;
-        } else {
-          initPosBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector init_pos = 12;</code>
-       */
-      public Builder setInitPos(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (initPosBuilder_ == null) {
-          initPos_ = builderForValue.build();
-        } else {
-          initPosBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector init_pos = 12;</code>
-       */
-      public Builder mergeInitPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (initPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            initPos_ != null &&
-            initPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getInitPosBuilder().mergeFrom(value);
-          } else {
-            initPos_ = value;
-          }
-        } else {
-          initPosBuilder_.mergeFrom(value);
-        }
-        if (initPos_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector init_pos = 12;</code>
-       */
-      public Builder clearInitPos() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        initPos_ = null;
-        if (initPosBuilder_ != null) {
-          initPosBuilder_.dispose();
-          initPosBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector init_pos = 12;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getInitPosBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetInitPosFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector init_pos = 12;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder() {
-        if (initPosBuilder_ != null) {
-          return initPosBuilder_.getMessageOrBuilder();
-        } else {
-          return initPos_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
-        }
-      }
-      /**
-       * <code>.Vector init_pos = 12;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetInitPosFieldBuilder() {
-        if (initPosBuilder_ == null) {
-          initPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getInitPos(),
-                  getParentForChildren(),
-                  isClean());
-          initPos_ = null;
-        }
-        return initPosBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE bHJNCGINIJB_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder> bHJNCGINIJBBuilder_;
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-       * @return Whether the bHJNCGINIJB field is set.
-       */
-      public boolean hasBHJNCGINIJB() {
-        return ((bitField0_ & 0x00000008) != 0);
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-       * @return The bHJNCGINIJB.
-       */
-      public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE getBHJNCGINIJB() {
-        if (bHJNCGINIJBBuilder_ == null) {
-          return bHJNCGINIJB_ == null ? emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance() : bHJNCGINIJB_;
-        } else {
-          return bHJNCGINIJBBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-       */
-      public Builder setBHJNCGINIJB(emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE value) {
-        if (bHJNCGINIJBBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          bHJNCGINIJB_ = value;
-        } else {
-          bHJNCGINIJBBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-       */
-      public Builder setBHJNCGINIJB(
-          emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder builderForValue) {
-        if (bHJNCGINIJBBuilder_ == null) {
-          bHJNCGINIJB_ = builderForValue.build();
-        } else {
-          bHJNCGINIJBBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-       */
-      public Builder mergeBHJNCGINIJB(emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE value) {
-        if (bHJNCGINIJBBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            bHJNCGINIJB_ != null &&
-            bHJNCGINIJB_ != emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance()) {
-            getBHJNCGINIJBBuilder().mergeFrom(value);
-          } else {
-            bHJNCGINIJB_ = value;
-          }
-        } else {
-          bHJNCGINIJBBuilder_.mergeFrom(value);
-        }
-        if (bHJNCGINIJB_ != null) {
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-       */
-      public Builder clearBHJNCGINIJB() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        bHJNCGINIJB_ = null;
-        if (bHJNCGINIJBBuilder_ != null) {
-          bHJNCGINIJBBuilder_.dispose();
-          bHJNCGINIJBBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-       */
-      public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder getBHJNCGINIJBBuilder() {
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return internalGetBHJNCGINIJBFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-       */
-      public emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder getBHJNCGINIJBOrBuilder() {
-        if (bHJNCGINIJBBuilder_ != null) {
-          return bHJNCGINIJBBuilder_.getMessageOrBuilder();
-        } else {
-          return bHJNCGINIJB_ == null ?
-              emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.getDefaultInstance() : bHJNCGINIJB_;
-        }
-      }
-      /**
-       * <code>.CEAFBJOBFJE BHJNCGINIJB = 2006;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder> 
-          internalGetBHJNCGINIJBFieldBuilder() {
-        if (bHJNCGINIJBBuilder_ == null) {
-          bHJNCGINIJBBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJE.Builder, emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.CEAFBJOBFJEOrBuilder>(
-                  getBHJNCGINIJB(),
-                  getParentForChildren(),
-                  isClean());
-          bHJNCGINIJB_ = null;
-        }
-        return bHJNCGINIJBBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList targetEntityIdList_ = emptyIntList();
-      private void ensureTargetEntityIdListIsMutable() {
-        if (!targetEntityIdList_.isModifiable()) {
-          targetEntityIdList_ = makeMutableCopy(targetEntityIdList_);
-        }
-        bitField0_ |= 0x00000010;
-      }
-      /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
-       * @return A list containing the targetEntityIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getTargetEntityIdListList() {
-        targetEntityIdList_.makeImmutable();
-        return targetEntityIdList_;
-      }
-      /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
-       * @return The count of targetEntityIdList.
-       */
-      public int getTargetEntityIdListCount() {
-        return targetEntityIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
-       * @param index The index of the element to return.
-       * @return The targetEntityIdList at the given index.
-       */
-      public int getTargetEntityIdList(int index) {
-        return targetEntityIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
-       * @param index The index to set the value at.
-       * @param value The targetEntityIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetEntityIdList(
-          int index, int value) {
-
-        ensureTargetEntityIdListIsMutable();
-        targetEntityIdList_.setInt(index, value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
-       * @param value The targetEntityIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addTargetEntityIdList(int value) {
-
-        ensureTargetEntityIdListIsMutable();
-        targetEntityIdList_.addInt(value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
-       * @param values The targetEntityIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllTargetEntityIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureTargetEntityIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, targetEntityIdList_);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 target_entity_id_list = 768;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetEntityIdList() {
-        targetEntityIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector initEulerAngles_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> initEulerAnglesBuilder_;
-      /**
-       * <code>.Vector init_euler_angles = 10;</code>
-       * @return Whether the initEulerAngles field is set.
-       */
-      public boolean hasInitEulerAngles() {
-        return ((bitField0_ & 0x00000020) != 0);
-      }
-      /**
-       * <code>.Vector init_euler_angles = 10;</code>
-       * @return The initEulerAngles.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitEulerAngles() {
-        if (initEulerAnglesBuilder_ == null) {
-          return initEulerAngles_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initEulerAngles_;
-        } else {
-          return initEulerAnglesBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector init_euler_angles = 10;</code>
-       */
-      public Builder setInitEulerAngles(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (initEulerAnglesBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          initEulerAngles_ = value;
-        } else {
-          initEulerAnglesBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector init_euler_angles = 10;</code>
-       */
-      public Builder setInitEulerAngles(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (initEulerAnglesBuilder_ == null) {
-          initEulerAngles_ = builderForValue.build();
-        } else {
-          initEulerAnglesBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector init_euler_angles = 10;</code>
-       */
-      public Builder mergeInitEulerAngles(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (initEulerAnglesBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
-            initEulerAngles_ != null &&
-            initEulerAngles_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getInitEulerAnglesBuilder().mergeFrom(value);
-          } else {
-            initEulerAngles_ = value;
-          }
-        } else {
-          initEulerAnglesBuilder_.mergeFrom(value);
-        }
-        if (initEulerAngles_ != null) {
-          bitField0_ |= 0x00000020;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector init_euler_angles = 10;</code>
-       */
-      public Builder clearInitEulerAngles() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        initEulerAngles_ = null;
-        if (initEulerAnglesBuilder_ != null) {
-          initEulerAnglesBuilder_.dispose();
-          initEulerAnglesBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector init_euler_angles = 10;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getInitEulerAnglesBuilder() {
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return internalGetInitEulerAnglesFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector init_euler_angles = 10;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitEulerAnglesOrBuilder() {
-        if (initEulerAnglesBuilder_ != null) {
-          return initEulerAnglesBuilder_.getMessageOrBuilder();
-        } else {
-          return initEulerAngles_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initEulerAngles_;
-        }
-      }
-      /**
-       * <code>.Vector init_euler_angles = 10;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetInitEulerAnglesFieldBuilder() {
-        if (initEulerAnglesBuilder_ == null) {
-          initEulerAnglesBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getInitEulerAngles(),
-                  getParentForChildren(),
-                  isClean());
-          initEulerAngles_ = null;
-        }
-        return initEulerAnglesBuilder_;
-      }
-
       private long guid_ ;
       /**
-       * <code>uint64 guid = 15;</code>
+       * <code>uint64 guid = 1;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -2406,320 +1770,24 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
         return guid_;
       }
       /**
-       * <code>uint64 guid = 15;</code>
+       * <code>uint64 guid = 1;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
       public Builder setGuid(long value) {
 
         guid_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 guid = 15;</code>
+       * <code>uint64 guid = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000001);
         guid_ = 0L;
-        onChanged();
-        return this;
-      }
-
-      private int forwardType_ = 0;
-      /**
-       * <code>.ForwardType forward_type = 4;</code>
-       * @return The enum numeric value on the wire for forwardType.
-       */
-      @java.lang.Override public int getForwardTypeValue() {
-        return forwardType_;
-      }
-      /**
-       * <code>.ForwardType forward_type = 4;</code>
-       * @param value The enum numeric value on the wire for forwardType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setForwardTypeValue(int value) {
-        forwardType_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ForwardType forward_type = 4;</code>
-       * @return The forwardType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
-        emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
-        return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.ForwardType forward_type = 4;</code>
-       * @param value The forwardType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000080;
-        forwardType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ForwardType forward_type = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearForwardType() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        forwardType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int localId_ ;
-      /**
-       * <code>int32 local_id = 1480;</code>
-       * @return The localId.
-       */
-      @java.lang.Override
-      public int getLocalId() {
-        return localId_;
-      }
-      /**
-       * <code>int32 local_id = 1480;</code>
-       * @param value The localId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLocalId(int value) {
-
-        localId_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 local_id = 1480;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLocalId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        localId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int initPoseId_ ;
-      /**
-       * <code>uint32 init_pose_id = 1255;</code>
-       * @return The initPoseId.
-       */
-      @java.lang.Override
-      public int getInitPoseId() {
-        return initPoseId_;
-      }
-      /**
-       * <code>uint32 init_pose_id = 1255;</code>
-       * @param value The initPoseId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInitPoseId(int value) {
-
-        initPoseId_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 init_pose_id = 1255;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInitPoseId() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        initPoseId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int bornSlotIndex_ ;
-      /**
-       * <code>uint32 born_slot_index = 762;</code>
-       * @return The bornSlotIndex.
-       */
-      @java.lang.Override
-      public int getBornSlotIndex() {
-        return bornSlotIndex_;
-      }
-      /**
-       * <code>uint32 born_slot_index = 762;</code>
-       * @param value The bornSlotIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBornSlotIndex(int value) {
-
-        bornSlotIndex_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 born_slot_index = 762;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBornSlotIndex() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        bornSlotIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int kMDOFBPMGAI_ ;
-      /**
-       * <code>uint32 KMDOFBPMGAI = 2028;</code>
-       * @return The kMDOFBPMGAI.
-       */
-      @java.lang.Override
-      public int getKMDOFBPMGAI() {
-        return kMDOFBPMGAI_;
-      }
-      /**
-       * <code>uint32 KMDOFBPMGAI = 2028;</code>
-       * @param value The kMDOFBPMGAI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKMDOFBPMGAI(int value) {
-
-        kMDOFBPMGAI_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 KMDOFBPMGAI = 2028;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKMDOFBPMGAI() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        kMDOFBPMGAI_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int roomId_ ;
-      /**
-       * <code>uint32 room_id = 1;</code>
-       * @return The roomId.
-       */
-      @java.lang.Override
-      public int getRoomId() {
-        return roomId_;
-      }
-      /**
-       * <code>uint32 room_id = 1;</code>
-       * @param value The roomId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRoomId(int value) {
-
-        roomId_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 room_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRoomId() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        roomId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int campType_ ;
-      /**
-       * <code>uint32 camp_type = 5;</code>
-       * @return The campType.
-       */
-      @java.lang.Override
-      public int getCampType() {
-        return campType_;
-      }
-      /**
-       * <code>uint32 camp_type = 5;</code>
-       * @param value The campType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCampType(int value) {
-
-        campType_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 camp_type = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCampType() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        campType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int LifeByOwnerType_ = 0;
-      /**
-       * <code>._LifeByOwnerType _life_by_owner_type = 126;</code>
-       * @return The enum numeric value on the wire for lifeByOwnerType.
-       */
-      @java.lang.Override public int getLifeByOwnerTypeValue() {
-        return LifeByOwnerType_;
-      }
-      /**
-       * <code>._LifeByOwnerType _life_by_owner_type = 126;</code>
-       * @param value The enum numeric value on the wire for lifeByOwnerType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLifeByOwnerTypeValue(int value) {
-        LifeByOwnerType_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._LifeByOwnerType _life_by_owner_type = 126;</code>
-       * @return The lifeByOwnerType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType getLifeByOwnerType() {
-        emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType result = emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType.forNumber(LifeByOwnerType_);
-        return result == null ? emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>._LifeByOwnerType _life_by_owner_type = 126;</code>
-       * @param value The lifeByOwnerType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setLifeByOwnerType(emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00004000;
-        LifeByOwnerType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._LifeByOwnerType _life_by_owner_type = 126;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLifeByOwnerType() {
-        bitField0_ = (bitField0_ & ~0x00004000);
-        LifeByOwnerType_ = 0;
         onChanged();
         return this;
       }
@@ -2741,7 +1809,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       public Builder setOwnerEntityId(int value) {
 
         ownerEntityId_ = value;
-        bitField0_ |= 0x00008000;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -2750,79 +1818,163 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearOwnerEntityId() {
-        bitField0_ = (bitField0_ & ~0x00008000);
+        bitField0_ = (bitField0_ & ~0x00000002);
         ownerEntityId_ = 0;
         onChanged();
         return this;
       }
 
-      private int aAMABJDMIFN_ ;
+      private int mBHHAMJFGBH_ ;
       /**
-       * <code>uint32 AAMABJDMIFN = 20002;</code>
-       * @return The aAMABJDMIFN.
+       * <code>uint32 MBHHAMJFGBH = 3;</code>
+       * @return The mBHHAMJFGBH.
        */
       @java.lang.Override
-      public int getAAMABJDMIFN() {
-        return aAMABJDMIFN_;
+      public int getMBHHAMJFGBH() {
+        return mBHHAMJFGBH_;
       }
       /**
-       * <code>uint32 AAMABJDMIFN = 20002;</code>
-       * @param value The aAMABJDMIFN to set.
+       * <code>uint32 MBHHAMJFGBH = 3;</code>
+       * @param value The mBHHAMJFGBH to set.
        * @return This builder for chaining.
        */
-      public Builder setAAMABJDMIFN(int value) {
+      public Builder setMBHHAMJFGBH(int value) {
 
-        aAMABJDMIFN_ = value;
-        bitField0_ |= 0x00010000;
+        mBHHAMJFGBH_ = value;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 AAMABJDMIFN = 20002;</code>
+       * <code>uint32 MBHHAMJFGBH = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAAMABJDMIFN() {
-        bitField0_ = (bitField0_ & ~0x00010000);
-        aAMABJDMIFN_ = 0;
+      public Builder clearMBHHAMJFGBH() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        mBHHAMJFGBH_ = 0;
         onChanged();
         return this;
       }
 
-      private int configId_ ;
+      private int campId_ ;
       /**
-       * <code>uint32 config_id = 9;</code>
-       * @return The configId.
+       * <code>uint32 camp_id = 4;</code>
+       * @return The campId.
        */
       @java.lang.Override
-      public int getConfigId() {
-        return configId_;
+      public int getCampId() {
+        return campId_;
       }
       /**
-       * <code>uint32 config_id = 9;</code>
-       * @param value The configId to set.
+       * <code>uint32 camp_id = 4;</code>
+       * @param value The campId to set.
        * @return This builder for chaining.
        */
-      public Builder setConfigId(int value) {
+      public Builder setCampId(int value) {
 
-        configId_ = value;
-        bitField0_ |= 0x00020000;
+        campId_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 config_id = 9;</code>
+       * <code>uint32 camp_id = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearConfigId() {
-        bitField0_ = (bitField0_ & ~0x00020000);
-        configId_ = 0;
+      public Builder clearCampId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        campId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int forwardType_ = 0;
+      /**
+       * <code>.ForwardType forward_type = 5;</code>
+       * @return The enum numeric value on the wire for forwardType.
+       */
+      @java.lang.Override public int getForwardTypeValue() {
+        return forwardType_;
+      }
+      /**
+       * <code>.ForwardType forward_type = 5;</code>
+       * @param value The enum numeric value on the wire for forwardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setForwardTypeValue(int value) {
+        forwardType_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ForwardType forward_type = 5;</code>
+       * @return The forwardType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
+        emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
+        return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.ForwardType forward_type = 5;</code>
+       * @param value The forwardType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000010;
+        forwardType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ForwardType forward_type = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearForwardType() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        forwardType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int campType_ ;
+      /**
+       * <code>uint32 camp_type = 6;</code>
+       * @return The campType.
+       */
+      @java.lang.Override
+      public int getCampType() {
+        return campType_;
+      }
+      /**
+       * <code>uint32 camp_type = 6;</code>
+       * @param value The campType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCampType(int value) {
+
+        campType_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 camp_type = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCampType() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        campType_ = 0;
         onChanged();
         return this;
       }
 
       private int propOwnerEntityId_ ;
       /**
-       * <code>uint32 prop_owner_entity_id = 3;</code>
+       * <code>uint32 prop_owner_entity_id = 7;</code>
        * @return The propOwnerEntityId.
        */
       @java.lang.Override
@@ -2830,24 +1982,271 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
         return propOwnerEntityId_;
       }
       /**
-       * <code>uint32 prop_owner_entity_id = 3;</code>
+       * <code>uint32 prop_owner_entity_id = 7;</code>
        * @param value The propOwnerEntityId to set.
        * @return This builder for chaining.
        */
       public Builder setPropOwnerEntityId(int value) {
 
         propOwnerEntityId_ = value;
-        bitField0_ |= 0x00040000;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 prop_owner_entity_id = 3;</code>
+       * <code>uint32 prop_owner_entity_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearPropOwnerEntityId() {
-        bitField0_ = (bitField0_ & ~0x00040000);
+        bitField0_ = (bitField0_ & ~0x00000040);
         propOwnerEntityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean oDAFPJGONBO_ ;
+      /**
+       * <code>bool ODAFPJGONBO = 8;</code>
+       * @return The oDAFPJGONBO.
+       */
+      @java.lang.Override
+      public boolean getODAFPJGONBO() {
+        return oDAFPJGONBO_;
+      }
+      /**
+       * <code>bool ODAFPJGONBO = 8;</code>
+       * @param value The oDAFPJGONBO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setODAFPJGONBO(boolean value) {
+
+        oDAFPJGONBO_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool ODAFPJGONBO = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearODAFPJGONBO() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        oDAFPJGONBO_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector initPos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> initPosBuilder_;
+      /**
+       * <code>.Vector init_pos = 9;</code>
+       * @return Whether the initPos field is set.
+       */
+      public boolean hasInitPos() {
+        return ((bitField0_ & 0x00000100) != 0);
+      }
+      /**
+       * <code>.Vector init_pos = 9;</code>
+       * @return The initPos.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitPos() {
+        if (initPosBuilder_ == null) {
+          return initPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
+        } else {
+          return initPosBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector init_pos = 9;</code>
+       */
+      public Builder setInitPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (initPosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          initPos_ = value;
+        } else {
+          initPosBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector init_pos = 9;</code>
+       */
+      public Builder setInitPos(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (initPosBuilder_ == null) {
+          initPos_ = builderForValue.build();
+        } else {
+          initPosBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector init_pos = 9;</code>
+       */
+      public Builder mergeInitPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (initPosBuilder_ == null) {
+          if (((bitField0_ & 0x00000100) != 0) &&
+            initPos_ != null &&
+            initPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getInitPosBuilder().mergeFrom(value);
+          } else {
+            initPos_ = value;
+          }
+        } else {
+          initPosBuilder_.mergeFrom(value);
+        }
+        if (initPos_ != null) {
+          bitField0_ |= 0x00000100;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector init_pos = 9;</code>
+       */
+      public Builder clearInitPos() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        initPos_ = null;
+        if (initPosBuilder_ != null) {
+          initPosBuilder_.dispose();
+          initPosBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector init_pos = 9;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getInitPosBuilder() {
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return internalGetInitPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector init_pos = 9;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitPosOrBuilder() {
+        if (initPosBuilder_ != null) {
+          return initPosBuilder_.getMessageOrBuilder();
+        } else {
+          return initPos_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initPos_;
+        }
+      }
+      /**
+       * <code>.Vector init_pos = 9;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetInitPosFieldBuilder() {
+        if (initPosBuilder_ == null) {
+          initPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getInitPos(),
+                  getParentForChildren(),
+                  isClean());
+          initPos_ = null;
+        }
+        return initPosBuilder_;
+      }
+
+      private int roomId_ ;
+      /**
+       * <code>uint32 room_id = 10;</code>
+       * @return The roomId.
+       */
+      @java.lang.Override
+      public int getRoomId() {
+        return roomId_;
+      }
+      /**
+       * <code>uint32 room_id = 10;</code>
+       * @param value The roomId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRoomId(int value) {
+
+        roomId_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 room_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRoomId() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        roomId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 11;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 11;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int configId_ ;
+      /**
+       * <code>uint32 config_id = 12;</code>
+       * @return The configId.
+       */
+      @java.lang.Override
+      public int getConfigId() {
+        return configId_;
+      }
+      /**
+       * <code>uint32 config_id = 12;</code>
+       * @param value The configId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigId(int value) {
+
+        configId_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 config_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearConfigId() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        configId_ = 0;
         onChanged();
         return this;
       }
@@ -2869,7 +2268,7 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
       public Builder setTargetEntityId(int value) {
 
         targetEntityId_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -2878,111 +2277,517 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearTargetEntityId() {
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00001000);
         targetEntityId_ = 0;
         onChanged();
         return this;
       }
 
-      private int lDAODDFLPGB_ ;
+      private boolean aFEMKCDLBNL_ ;
       /**
-       * <code>uint32 LDAODDFLPGB = 1945;</code>
-       * @return The lDAODDFLPGB.
+       * <code>bool AFEMKCDLBNL = 14;</code>
+       * @return The aFEMKCDLBNL.
        */
       @java.lang.Override
-      public int getLDAODDFLPGB() {
-        return lDAODDFLPGB_;
+      public boolean getAFEMKCDLBNL() {
+        return aFEMKCDLBNL_;
       }
       /**
-       * <code>uint32 LDAODDFLPGB = 1945;</code>
-       * @param value The lDAODDFLPGB to set.
+       * <code>bool AFEMKCDLBNL = 14;</code>
+       * @param value The aFEMKCDLBNL to set.
        * @return This builder for chaining.
        */
-      public Builder setLDAODDFLPGB(int value) {
+      public Builder setAFEMKCDLBNL(boolean value) {
 
-        lDAODDFLPGB_ = value;
+        aFEMKCDLBNL_ = value;
+        bitField0_ |= 0x00002000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool AFEMKCDLBNL = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAFEMKCDLBNL() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        aFEMKCDLBNL_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector initEulerAngles_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> initEulerAnglesBuilder_;
+      /**
+       * <code>.Vector init_euler_angles = 15;</code>
+       * @return Whether the initEulerAngles field is set.
+       */
+      public boolean hasInitEulerAngles() {
+        return ((bitField0_ & 0x00004000) != 0);
+      }
+      /**
+       * <code>.Vector init_euler_angles = 15;</code>
+       * @return The initEulerAngles.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getInitEulerAngles() {
+        if (initEulerAnglesBuilder_ == null) {
+          return initEulerAngles_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initEulerAngles_;
+        } else {
+          return initEulerAnglesBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector init_euler_angles = 15;</code>
+       */
+      public Builder setInitEulerAngles(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (initEulerAnglesBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          initEulerAngles_ = value;
+        } else {
+          initEulerAnglesBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector init_euler_angles = 15;</code>
+       */
+      public Builder setInitEulerAngles(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (initEulerAnglesBuilder_ == null) {
+          initEulerAngles_ = builderForValue.build();
+        } else {
+          initEulerAnglesBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector init_euler_angles = 15;</code>
+       */
+      public Builder mergeInitEulerAngles(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (initEulerAnglesBuilder_ == null) {
+          if (((bitField0_ & 0x00004000) != 0) &&
+            initEulerAngles_ != null &&
+            initEulerAngles_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getInitEulerAnglesBuilder().mergeFrom(value);
+          } else {
+            initEulerAngles_ = value;
+          }
+        } else {
+          initEulerAnglesBuilder_.mergeFrom(value);
+        }
+        if (initEulerAngles_ != null) {
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector init_euler_angles = 15;</code>
+       */
+      public Builder clearInitEulerAngles() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        initEulerAngles_ = null;
+        if (initEulerAnglesBuilder_ != null) {
+          initEulerAnglesBuilder_.dispose();
+          initEulerAnglesBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector init_euler_angles = 15;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getInitEulerAnglesBuilder() {
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return internalGetInitEulerAnglesFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector init_euler_angles = 15;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getInitEulerAnglesOrBuilder() {
+        if (initEulerAnglesBuilder_ != null) {
+          return initEulerAnglesBuilder_.getMessageOrBuilder();
+        } else {
+          return initEulerAngles_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : initEulerAngles_;
+        }
+      }
+      /**
+       * <code>.Vector init_euler_angles = 15;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetInitEulerAnglesFieldBuilder() {
+        if (initEulerAnglesBuilder_ == null) {
+          initEulerAnglesBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getInitEulerAngles(),
+                  getParentForChildren(),
+                  isClean());
+          initEulerAngles_ = null;
+        }
+        return initEulerAnglesBuilder_;
+      }
+
+      private int localId_ ;
+      /**
+       * <code>int32 local_id = 217;</code>
+       * @return The localId.
+       */
+      @java.lang.Override
+      public int getLocalId() {
+        return localId_;
+      }
+      /**
+       * <code>int32 local_id = 217;</code>
+       * @param value The localId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLocalId(int value) {
+
+        localId_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 local_id = 217;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLocalId() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        localId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int jLOHONCHFPK_ ;
+      /**
+       * <code>uint32 JLOHONCHFPK = 473;</code>
+       * @return The jLOHONCHFPK.
+       */
+      @java.lang.Override
+      public int getJLOHONCHFPK() {
+        return jLOHONCHFPK_;
+      }
+      /**
+       * <code>uint32 JLOHONCHFPK = 473;</code>
+       * @param value The jLOHONCHFPK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJLOHONCHFPK(int value) {
+
+        jLOHONCHFPK_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JLOHONCHFPK = 473;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJLOHONCHFPK() {
+        bitField0_ = (bitField0_ & ~0x00010000);
+        jLOHONCHFPK_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int LifeByOwnerType_ = 0;
+      /**
+       * <code>._LifeByOwnerType _life_by_owner_type = 511;</code>
+       * @return The enum numeric value on the wire for lifeByOwnerType.
+       */
+      @java.lang.Override public int getLifeByOwnerTypeValue() {
+        return LifeByOwnerType_;
+      }
+      /**
+       * <code>._LifeByOwnerType _life_by_owner_type = 511;</code>
+       * @param value The enum numeric value on the wire for lifeByOwnerType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLifeByOwnerTypeValue(int value) {
+        LifeByOwnerType_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._LifeByOwnerType _life_by_owner_type = 511;</code>
+       * @return The lifeByOwnerType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType getLifeByOwnerType() {
+        emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType result = emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType.forNumber(LifeByOwnerType_);
+        return result == null ? emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>._LifeByOwnerType _life_by_owner_type = 511;</code>
+       * @param value The lifeByOwnerType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setLifeByOwnerType(emu.grasscutter.net.proto.LifeByOwnerType._LifeByOwnerType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00020000;
+        LifeByOwnerType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._LifeByOwnerType _life_by_owner_type = 511;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLifeByOwnerType() {
+        bitField0_ = (bitField0_ & ~0x00020000);
+        LifeByOwnerType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString abilityName_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> abilityNameBuilder_;
+      /**
+       * <code>.AbilityString ability_name = 639;</code>
+       * @return Whether the abilityName field is set.
+       */
+      public boolean hasAbilityName() {
+        return ((bitField0_ & 0x00040000) != 0);
+      }
+      /**
+       * <code>.AbilityString ability_name = 639;</code>
+       * @return The abilityName.
+       */
+      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getAbilityName() {
+        if (abilityNameBuilder_ == null) {
+          return abilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
+        } else {
+          return abilityNameBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.AbilityString ability_name = 639;</code>
+       */
+      public Builder setAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
+        if (abilityNameBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          abilityName_ = value;
+        } else {
+          abilityNameBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityString ability_name = 639;</code>
+       */
+      public Builder setAbilityName(
+          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
+        if (abilityNameBuilder_ == null) {
+          abilityName_ = builderForValue.build();
+        } else {
+          abilityNameBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityString ability_name = 639;</code>
+       */
+      public Builder mergeAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
+        if (abilityNameBuilder_ == null) {
+          if (((bitField0_ & 0x00040000) != 0) &&
+            abilityName_ != null &&
+            abilityName_ != emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance()) {
+            getAbilityNameBuilder().mergeFrom(value);
+          } else {
+            abilityName_ = value;
+          }
+        } else {
+          abilityNameBuilder_.mergeFrom(value);
+        }
+        if (abilityName_ != null) {
+          bitField0_ |= 0x00040000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.AbilityString ability_name = 639;</code>
+       */
+      public Builder clearAbilityName() {
+        bitField0_ = (bitField0_ & ~0x00040000);
+        abilityName_ = null;
+        if (abilityNameBuilder_ != null) {
+          abilityNameBuilder_.dispose();
+          abilityNameBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityString ability_name = 639;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getAbilityNameBuilder() {
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return internalGetAbilityNameFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.AbilityString ability_name = 639;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getAbilityNameOrBuilder() {
+        if (abilityNameBuilder_ != null) {
+          return abilityNameBuilder_.getMessageOrBuilder();
+        } else {
+          return abilityName_ == null ?
+              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : abilityName_;
+        }
+      }
+      /**
+       * <code>.AbilityString ability_name = 639;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
+          internalGetAbilityNameFieldBuilder() {
+        if (abilityNameBuilder_ == null) {
+          abilityNameBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder>(
+                  getAbilityName(),
+                  getParentForChildren(),
+                  isClean());
+          abilityName_ = null;
+        }
+        return abilityNameBuilder_;
+      }
+
+      private int initPoseId_ ;
+      /**
+       * <code>uint32 init_pose_id = 747;</code>
+       * @return The initPoseId.
+       */
+      @java.lang.Override
+      public int getInitPoseId() {
+        return initPoseId_;
+      }
+      /**
+       * <code>uint32 init_pose_id = 747;</code>
+       * @param value The initPoseId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInitPoseId(int value) {
+
+        initPoseId_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 init_pose_id = 747;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInitPoseId() {
+        bitField0_ = (bitField0_ & ~0x00080000);
+        initPoseId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList targetEntityIdList_ = emptyIntList();
+      private void ensureTargetEntityIdListIsMutable() {
+        if (!targetEntityIdList_.isModifiable()) {
+          targetEntityIdList_ = makeMutableCopy(targetEntityIdList_);
+        }
+        bitField0_ |= 0x00100000;
+      }
+      /**
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
+       * @return A list containing the targetEntityIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getTargetEntityIdListList() {
+        targetEntityIdList_.makeImmutable();
+        return targetEntityIdList_;
+      }
+      /**
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
+       * @return The count of targetEntityIdList.
+       */
+      public int getTargetEntityIdListCount() {
+        return targetEntityIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
+       * @param index The index of the element to return.
+       * @return The targetEntityIdList at the given index.
+       */
+      public int getTargetEntityIdList(int index) {
+        return targetEntityIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
+       * @param index The index to set the value at.
+       * @param value The targetEntityIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetEntityIdList(
+          int index, int value) {
+
+        ensureTargetEntityIdListIsMutable();
+        targetEntityIdList_.setInt(index, value);
         bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 LDAODDFLPGB = 1945;</code>
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
+       * @param value The targetEntityIdList to add.
        * @return This builder for chaining.
        */
-      public Builder clearLDAODDFLPGB() {
+      public Builder addTargetEntityIdList(int value) {
+
+        ensureTargetEntityIdListIsMutable();
+        targetEntityIdList_.addInt(value);
+        bitField0_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
+       * @param values The targetEntityIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllTargetEntityIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureTargetEntityIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, targetEntityIdList_);
+        bitField0_ |= 0x00100000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 target_entity_id_list = 1438;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetEntityIdList() {
+        targetEntityIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00100000);
-        lDAODDFLPGB_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean nHNFGNMNDDE_ ;
-      /**
-       * <code>bool NHNFGNMNDDE = 20004;</code>
-       * @return The nHNFGNMNDDE.
-       */
-      @java.lang.Override
-      public boolean getNHNFGNMNDDE() {
-        return nHNFGNMNDDE_;
-      }
-      /**
-       * <code>bool NHNFGNMNDDE = 20004;</code>
-       * @param value The nHNFGNMNDDE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNHNFGNMNDDE(boolean value) {
-
-        nHNFGNMNDDE_ = value;
-        bitField0_ |= 0x00200000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool NHNFGNMNDDE = 20004;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNHNFGNMNDDE() {
-        bitField0_ = (bitField0_ & ~0x00200000);
-        nHNFGNMNDDE_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean lMLMALLLGBB_ ;
-      /**
-       * <code>bool LMLMALLLGBB = 20005;</code>
-       * @return The lMLMALLLGBB.
-       */
-      @java.lang.Override
-      public boolean getLMLMALLLGBB() {
-        return lMLMALLLGBB_;
-      }
-      /**
-       * <code>bool LMLMALLLGBB = 20005;</code>
-       * @param value The lMLMALLLGBB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLMLMALLLGBB(boolean value) {
-
-        lMLMALLLGBB_ = value;
-        bitField0_ |= 0x00400000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool LMLMALLLGBB = 20005;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLMLMALLLGBB() {
-        bitField0_ = (bitField0_ & ~0x00400000);
-        lMLMALLLGBB_ = false;
         onChanged();
         return this;
       }
 
       private boolean isPeerIdFromPlayer_ ;
       /**
-       * <code>bool is_peer_id_from_player = 914;</code>
+       * <code>bool is_peer_id_from_player = 1721;</code>
        * @return The isPeerIdFromPlayer.
        */
       @java.lang.Override
@@ -2990,120 +2795,323 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
         return isPeerIdFromPlayer_;
       }
       /**
-       * <code>bool is_peer_id_from_player = 914;</code>
+       * <code>bool is_peer_id_from_player = 1721;</code>
        * @param value The isPeerIdFromPlayer to set.
        * @return This builder for chaining.
        */
       public Builder setIsPeerIdFromPlayer(boolean value) {
 
         isPeerIdFromPlayer_ = value;
-        bitField0_ |= 0x00800000;
+        bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_peer_id_from_player = 914;</code>
+       * <code>bool is_peer_id_from_player = 1721;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPeerIdFromPlayer() {
-        bitField0_ = (bitField0_ & ~0x00800000);
+        bitField0_ = (bitField0_ & ~0x00200000);
         isPeerIdFromPlayer_ = false;
         onChanged();
         return this;
       }
 
-      private boolean pBLACGNNCDF_ ;
+      private int bornSlotIndex_ ;
       /**
-       * <code>bool PBLACGNNCDF = 20006;</code>
-       * @return The pBLACGNNCDF.
+       * <code>uint32 born_slot_index = 1722;</code>
+       * @return The bornSlotIndex.
        */
       @java.lang.Override
-      public boolean getPBLACGNNCDF() {
-        return pBLACGNNCDF_;
+      public int getBornSlotIndex() {
+        return bornSlotIndex_;
       }
       /**
-       * <code>bool PBLACGNNCDF = 20006;</code>
-       * @param value The pBLACGNNCDF to set.
+       * <code>uint32 born_slot_index = 1722;</code>
+       * @param value The bornSlotIndex to set.
        * @return This builder for chaining.
        */
-      public Builder setPBLACGNNCDF(boolean value) {
+      public Builder setBornSlotIndex(int value) {
 
-        pBLACGNNCDF_ = value;
+        bornSlotIndex_ = value;
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 born_slot_index = 1722;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBornSlotIndex() {
+        bitField0_ = (bitField0_ & ~0x00400000);
+        bornSlotIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK kEOPOJGMBGI_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder> kEOPOJGMBGIBuilder_;
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+       * @return Whether the kEOPOJGMBGI field is set.
+       */
+      public boolean hasKEOPOJGMBGI() {
+        return ((bitField0_ & 0x00800000) != 0);
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+       * @return The kEOPOJGMBGI.
+       */
+      public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK getKEOPOJGMBGI() {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          return kEOPOJGMBGI_ == null ? emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance() : kEOPOJGMBGI_;
+        } else {
+          return kEOPOJGMBGIBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+       */
+      public Builder setKEOPOJGMBGI(emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK value) {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          kEOPOJGMBGI_ = value;
+        } else {
+          kEOPOJGMBGIBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+       */
+      public Builder setKEOPOJGMBGI(
+          emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder builderForValue) {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          kEOPOJGMBGI_ = builderForValue.build();
+        } else {
+          kEOPOJGMBGIBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+       */
+      public Builder mergeKEOPOJGMBGI(emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK value) {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          if (((bitField0_ & 0x00800000) != 0) &&
+            kEOPOJGMBGI_ != null &&
+            kEOPOJGMBGI_ != emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance()) {
+            getKEOPOJGMBGIBuilder().mergeFrom(value);
+          } else {
+            kEOPOJGMBGI_ = value;
+          }
+        } else {
+          kEOPOJGMBGIBuilder_.mergeFrom(value);
+        }
+        if (kEOPOJGMBGI_ != null) {
+          bitField0_ |= 0x00800000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+       */
+      public Builder clearKEOPOJGMBGI() {
+        bitField0_ = (bitField0_ & ~0x00800000);
+        kEOPOJGMBGI_ = null;
+        if (kEOPOJGMBGIBuilder_ != null) {
+          kEOPOJGMBGIBuilder_.dispose();
+          kEOPOJGMBGIBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+       */
+      public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder getKEOPOJGMBGIBuilder() {
+        bitField0_ |= 0x00800000;
+        onChanged();
+        return internalGetKEOPOJGMBGIFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+       */
+      public emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder getKEOPOJGMBGIOrBuilder() {
+        if (kEOPOJGMBGIBuilder_ != null) {
+          return kEOPOJGMBGIBuilder_.getMessageOrBuilder();
+        } else {
+          return kEOPOJGMBGI_ == null ?
+              emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.getDefaultInstance() : kEOPOJGMBGI_;
+        }
+      }
+      /**
+       * <code>.BJPDGOMLPGK KEOPOJGMBGI = 1747;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder> 
+          internalGetKEOPOJGMBGIFieldBuilder() {
+        if (kEOPOJGMBGIBuilder_ == null) {
+          kEOPOJGMBGIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGK.Builder, emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.BJPDGOMLPGKOrBuilder>(
+                  getKEOPOJGMBGI(),
+                  getParentForChildren(),
+                  isClean());
+          kEOPOJGMBGI_ = null;
+        }
+        return kEOPOJGMBGIBuilder_;
+      }
+
+      private boolean bNKGPGNLFGC_ ;
+      /**
+       * <code>bool BNKGPGNLFGC = 1765;</code>
+       * @return The bNKGPGNLFGC.
+       */
+      @java.lang.Override
+      public boolean getBNKGPGNLFGC() {
+        return bNKGPGNLFGC_;
+      }
+      /**
+       * <code>bool BNKGPGNLFGC = 1765;</code>
+       * @param value The bNKGPGNLFGC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBNKGPGNLFGC(boolean value) {
+
+        bNKGPGNLFGC_ = value;
         bitField0_ |= 0x01000000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool PBLACGNNCDF = 20006;</code>
+       * <code>bool BNKGPGNLFGC = 1765;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPBLACGNNCDF() {
+      public Builder clearBNKGPGNLFGC() {
         bitField0_ = (bitField0_ & ~0x01000000);
-        pBLACGNNCDF_ = false;
+        bNKGPGNLFGC_ = false;
         onChanged();
         return this;
       }
 
-      private int campId_ ;
+      private int fMMIFHBNPCF_ ;
       /**
-       * <code>uint32 camp_id = 14;</code>
-       * @return The campId.
+       * <code>uint32 FMMIFHBNPCF = 1815;</code>
+       * @return The fMMIFHBNPCF.
        */
       @java.lang.Override
-      public int getCampId() {
-        return campId_;
+      public int getFMMIFHBNPCF() {
+        return fMMIFHBNPCF_;
       }
       /**
-       * <code>uint32 camp_id = 14;</code>
-       * @param value The campId to set.
+       * <code>uint32 FMMIFHBNPCF = 1815;</code>
+       * @param value The fMMIFHBNPCF to set.
        * @return This builder for chaining.
        */
-      public Builder setCampId(int value) {
+      public Builder setFMMIFHBNPCF(int value) {
 
-        campId_ = value;
+        fMMIFHBNPCF_ = value;
         bitField0_ |= 0x02000000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 camp_id = 14;</code>
+       * <code>uint32 FMMIFHBNPCF = 1815;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCampId() {
+      public Builder clearFMMIFHBNPCF() {
         bitField0_ = (bitField0_ & ~0x02000000);
-        campId_ = 0;
+        fMMIFHBNPCF_ = 0;
         onChanged();
         return this;
       }
 
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 7;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
+      private com.google.protobuf.Internal.IntList targetLockPointIndexList_ = emptyIntList();
+      private void ensureTargetLockPointIndexListIsMutable() {
+        if (!targetLockPointIndexList_.isModifiable()) {
+          targetLockPointIndexList_ = makeMutableCopy(targetLockPointIndexList_);
+        }
+        bitField0_ |= 0x04000000;
       }
       /**
-       * <code>uint32 entity_id = 7;</code>
-       * @param value The entityId to set.
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+       * @return A list containing the targetLockPointIndexList.
+       */
+      public java.util.List<java.lang.Integer>
+          getTargetLockPointIndexListList() {
+        targetLockPointIndexList_.makeImmutable();
+        return targetLockPointIndexList_;
+      }
+      /**
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+       * @return The count of targetLockPointIndexList.
+       */
+      public int getTargetLockPointIndexListCount() {
+        return targetLockPointIndexList_.size();
+      }
+      /**
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+       * @param index The index of the element to return.
+       * @return The targetLockPointIndexList at the given index.
+       */
+      public int getTargetLockPointIndexList(int index) {
+        return targetLockPointIndexList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+       * @param index The index to set the value at.
+       * @param value The targetLockPointIndexList to set.
        * @return This builder for chaining.
        */
-      public Builder setEntityId(int value) {
+      public Builder setTargetLockPointIndexList(
+          int index, int value) {
 
-        entityId_ = value;
+        ensureTargetLockPointIndexListIsMutable();
+        targetLockPointIndexList_.setInt(index, value);
         bitField0_ |= 0x04000000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 entity_id = 7;</code>
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+       * @param value The targetLockPointIndexList to add.
        * @return This builder for chaining.
        */
-      public Builder clearEntityId() {
+      public Builder addTargetLockPointIndexList(int value) {
+
+        ensureTargetLockPointIndexListIsMutable();
+        targetLockPointIndexList_.addInt(value);
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+       * @param values The targetLockPointIndexList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllTargetLockPointIndexList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureTargetLockPointIndexListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, targetLockPointIndexList_);
+        bitField0_ |= 0x04000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 target_lock_point_index_list = 1911;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetLockPointIndexList() {
+        targetLockPointIndexList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x04000000);
-        entityId_ = 0;
         onChanged();
         return this;
       }
@@ -3174,34 +3182,34 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033EvtCreateGadgetNotify.proto\032\023AbilitySt" +
-      "ring.proto\032\021CEAFBJOBFJE.proto\032\021ForwardTy" +
+      "ring.proto\032\021BJPDGOMLPGK.proto\032\021ForwardTy" +
       "pe.proto\032\014Vector.proto\032\026_LifeByOwnerType" +
-      ".proto\"\343\005\n\025EvtCreateGadgetNotify\022%\n\014abil" +
-      "ity_name\030\330\013 \001(\0132\016.AbilityString\022%\n\034targe" +
-      "t_lock_point_index_list\030\373\005 \003(\r\022\031\n\010init_p" +
-      "os\030\014 \001(\0132\007.Vector\022\"\n\013BHJNCGINIJB\030\326\017 \001(\0132" +
-      "\014.CEAFBJOBFJE\022\036\n\025target_entity_id_list\030\200" +
-      "\006 \003(\r\022\"\n\021init_euler_angles\030\n \001(\0132\007.Vecto" +
-      "r\022\014\n\004guid\030\017 \001(\004\022\"\n\014forward_type\030\004 \001(\0162\014." +
-      "ForwardType\022\021\n\010local_id\030\310\013 \001(\005\022\025\n\014init_p" +
-      "ose_id\030\347\t \001(\r\022\030\n\017born_slot_index\030\372\005 \001(\r\022" +
-      "\024\n\013KMDOFBPMGAI\030\354\017 \001(\r\022\017\n\007room_id\030\001 \001(\r\022\021" +
-      "\n\tcamp_type\030\005 \001(\r\022.\n\023_life_by_owner_type" +
-      "\030~ \001(\0162\021._LifeByOwnerType\022\027\n\017owner_entit" +
-      "y_id\030\002 \001(\r\022\025\n\013AAMABJDMIFN\030\242\234\001 \001(\r\022\021\n\tcon" +
-      "fig_id\030\t \001(\r\022\034\n\024prop_owner_entity_id\030\003 \001" +
-      "(\r\022\030\n\020target_entity_id\030\r \001(\r\022\024\n\013LDAODDFL" +
-      "PGB\030\231\017 \001(\r\022\025\n\013NHNFGNMNDDE\030\244\234\001 \001(\010\022\025\n\013LML" +
-      "MALLLGBB\030\245\234\001 \001(\010\022\037\n\026is_peer_id_from_play" +
-      "er\030\222\007 \001(\010\022\025\n\013PBLACGNNCDF\030\246\234\001 \001(\010\022\017\n\007camp" +
-      "_id\030\016 \001(\r\022\021\n\tentity_id\030\007 \001(\rB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      ".proto\"\335\005\n\025EvtCreateGadgetNotify\022\014\n\004guid" +
+      "\030\001 \001(\004\022\027\n\017owner_entity_id\030\002 \001(\r\022\023\n\013MBHHA" +
+      "MJFGBH\030\003 \001(\r\022\017\n\007camp_id\030\004 \001(\r\022\"\n\014forward" +
+      "_type\030\005 \001(\0162\014.ForwardType\022\021\n\tcamp_type\030\006" +
+      " \001(\r\022\034\n\024prop_owner_entity_id\030\007 \001(\r\022\023\n\013OD" +
+      "AFPJGONBO\030\010 \001(\010\022\031\n\010init_pos\030\t \001(\0132\007.Vect" +
+      "or\022\017\n\007room_id\030\n \001(\r\022\021\n\tentity_id\030\013 \001(\r\022\021" +
+      "\n\tconfig_id\030\014 \001(\r\022\030\n\020target_entity_id\030\r " +
+      "\001(\r\022\023\n\013AFEMKCDLBNL\030\016 \001(\010\022\"\n\021init_euler_a" +
+      "ngles\030\017 \001(\0132\007.Vector\022\021\n\010local_id\030\331\001 \001(\005\022" +
+      "\024\n\013JLOHONCHFPK\030\331\003 \001(\r\022/\n\023_life_by_owner_" +
+      "type\030\377\003 \001(\0162\021._LifeByOwnerType\022%\n\014abilit" +
+      "y_name\030\377\004 \001(\0132\016.AbilityString\022\025\n\014init_po" +
+      "se_id\030\353\005 \001(\r\022\036\n\025target_entity_id_list\030\236\013" +
+      " \003(\r\022\037\n\026is_peer_id_from_player\030\271\r \001(\010\022\030\n" +
+      "\017born_slot_index\030\272\r \001(\r\022\"\n\013KEOPOJGMBGI\030\323" +
+      "\r \001(\0132\014.BJPDGOMLPGK\022\024\n\013BNKGPGNLFGC\030\345\r \001(" +
+      "\010\022\024\n\013FMMIFHBNPCF\030\227\016 \001(\r\022%\n\034target_lock_p" +
+      "oint_index_list\030\367\016 \003(\rB\033\n\031emu.grasscutte" +
+      "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           emu.grasscutter.net.proto.AbilityStringOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ForwardTypeOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.VectorOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.LifeByOwnerType.getDescriptor(),
@@ -3211,10 +3219,10 @@ public final class EvtCreateGadgetNotifyOuterClass extends com.google.protobuf.G
     internal_static_EvtCreateGadgetNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EvtCreateGadgetNotify_descriptor,
-        new java.lang.String[] { "AbilityName", "TargetLockPointIndexList", "InitPos", "BHJNCGINIJB", "TargetEntityIdList", "InitEulerAngles", "Guid", "ForwardType", "LocalId", "InitPoseId", "BornSlotIndex", "KMDOFBPMGAI", "RoomId", "CampType", "LifeByOwnerType", "OwnerEntityId", "AAMABJDMIFN", "ConfigId", "PropOwnerEntityId", "TargetEntityId", "LDAODDFLPGB", "NHNFGNMNDDE", "LMLMALLLGBB", "IsPeerIdFromPlayer", "PBLACGNNCDF", "CampId", "EntityId", });
+        new java.lang.String[] { "Guid", "OwnerEntityId", "MBHHAMJFGBH", "CampId", "ForwardType", "CampType", "PropOwnerEntityId", "ODAFPJGONBO", "InitPos", "RoomId", "EntityId", "ConfigId", "TargetEntityId", "AFEMKCDLBNL", "InitEulerAngles", "LocalId", "JLOHONCHFPK", "LifeByOwnerType", "AbilityName", "InitPoseId", "TargetEntityIdList", "IsPeerIdFromPlayer", "BornSlotIndex", "KEOPOJGMBGI", "BNKGPGNLFGC", "FMMIFHBNPCF", "TargetLockPointIndexList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityStringOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.CEAFBJOBFJEOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BJPDGOMLPGKOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ForwardTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
     emu.grasscutter.net.proto.LifeByOwnerType.getDescriptor();

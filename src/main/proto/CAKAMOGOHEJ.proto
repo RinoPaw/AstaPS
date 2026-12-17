@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message CAKAMOGOHEJ {
+  uint32 group_id = 1;
+  uint32 config_id = 2;
+  uint32 PHHIBADPPJM = 3;
+  uint32 LELFFLHJHAL = 4;
+  uint32 LNNPMKGCPPC = 5;
+}

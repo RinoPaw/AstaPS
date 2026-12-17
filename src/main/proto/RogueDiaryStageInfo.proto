@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "RogueDiaryDungeonRecord.proto";
 
 message RogueDiaryStageInfo {
-  RogueDiaryDungeonRecord best_record = 3;
   uint32 stage_id = 1;
   bool is_have_try = 2;
+  RogueDiaryDungeonRecord best_record = 3;
 }

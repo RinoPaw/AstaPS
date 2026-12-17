@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message DJLOIAKOMMK {
+  uint32 level_id = 1;
+  uint32 score = 2;
+  bool is_open = 3;
+  bool is_finish = 4;
+  repeated uint32 GDAHNEDFMPK = 5;
+  repeated uint32 PCEKCFMBHLM = 6;
+  repeated uint32 KMFPCGAOMIP = 7;
+  repeated uint32 LODHPFMPDBE = 8;
+}

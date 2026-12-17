@@ -31,18 +31,22 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 3;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 module_id = 1;</code>
+     * <code>uint32 module_id = 5;</code>
      * @return The moduleId.
      */
     int getModuleId();
+
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 26007
+   * </pre>
+   *
    * Protobuf type {@code HomeChooseModuleRsp}
    */
   public static final class HomeChooseModuleRsp extends
@@ -84,26 +88,26 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.HomeChooseModuleRspOuterClass.HomeChooseModuleRsp.class, emu.grasscutter.net.proto.HomeChooseModuleRspOuterClass.HomeChooseModuleRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 3;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int MODULE_ID_FIELD_NUMBER = 1;
+    public static final int MODULE_ID_FIELD_NUMBER = 5;
     private int moduleId_ = 0;
     /**
-     * <code>uint32 module_id = 1;</code>
+     * <code>uint32 module_id = 5;</code>
      * @return The moduleId.
      */
     @java.lang.Override
     public int getModuleId() {
       return moduleId_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 14;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 14;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (moduleId_ != 0) {
-        output.writeUInt32(1, moduleId_);
+        output.writeUInt32(5, moduleId_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
+        output.writeInt32(14, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (moduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, moduleId_);
+          .computeUInt32Size(5, moduleId_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
+          .computeInt32Size(14, retcode_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.HomeChooseModuleRspOuterClass.HomeChooseModuleRsp other = (emu.grasscutter.net.proto.HomeChooseModuleRspOuterClass.HomeChooseModuleRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getModuleId()
           != other.getModuleId()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + MODULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getModuleId();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26007
+     * </pre>
+     *
      * Protobuf type {@code HomeChooseModuleRsp}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         moduleId_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.HomeChooseModuleRspOuterClass.HomeChooseModuleRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.moduleId_ = moduleId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.moduleId_ = moduleId_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeChooseModuleRspOuterClass.HomeChooseModuleRsp other) {
         if (other == emu.grasscutter.net.proto.HomeChooseModuleRspOuterClass.HomeChooseModuleRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getModuleId() != 0) {
           setModuleId(other.getModuleId());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 40: {
                 moduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 24: {
-                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
+              } // case 40
+              case 112: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +432,9 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int moduleId_ ;
       /**
-       * <code>uint32 module_id = 1;</code>
+       * <code>uint32 module_id = 5;</code>
        * @return The moduleId.
        */
       @java.lang.Override
@@ -466,24 +442,56 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
         return moduleId_;
       }
       /**
-       * <code>uint32 module_id = 1;</code>
+       * <code>uint32 module_id = 5;</code>
        * @param value The moduleId to set.
        * @return This builder for chaining.
        */
       public Builder setModuleId(int value) {
 
         moduleId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 module_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearModuleId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        moduleId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 14;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 module_id = 1;</code>
+       * <code>int32 retcode = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearModuleId() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        moduleId_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +562,8 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031HomeChooseModuleRsp.proto\"9\n\023HomeChoos" +
-      "eModuleRsp\022\017\n\007retcode\030\003 \001(\005\022\021\n\tmodule_id" +
-      "\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "eModuleRsp\022\021\n\tmodule_id\030\005 \001(\r\022\017\n\007retcode" +
+      "\030\016 \001(\005B\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +575,7 @@ public final class HomeChooseModuleRspOuterClass extends com.google.protobuf.Gen
     internal_static_HomeChooseModuleRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeChooseModuleRsp_descriptor,
-        new java.lang.String[] { "Retcode", "ModuleId", });
+        new java.lang.String[] { "ModuleId", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_MonsterChessV2RoundSettleNotifyOuterClass";
+
+// CmdId: 4891
+message _MonsterChessV2RoundSettleNotify {
+  repeated uint32 _win_round_list = 1;
+  uint32 _infinite_win_num = 4;
+  bool is_win = 5;
+  uint32 _cur_round_num = 6;
+  bool _is_infinite = 12;
+  bool _is_enter_infinite = 15;
+}

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "SnezhnayaTrainState.proto";
+import "Vector.proto";
+
+// CmdId: 6819
+message SnezhnayaTrainMapInfoNotify {
+  uint32 dest_id = 3;
+  uint32 source_id = 5;
+  Vector pos = 7;
+  repeated uint32 passed_station_id_list = 8;
+  uint32 point_index = 12;
+  repeated uint32 station_id_list = 13;
+  SnezhnayaTrainState state = 14;
+  uint32 curve_id = 15;
+}

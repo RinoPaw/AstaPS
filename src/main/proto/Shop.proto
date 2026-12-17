@@ -1,9 +1,8 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "ShopOuterClass";
 
-import "OLFKDMCHEDP.proto";
+import "GFNHONKFMGI.proto";
 import "ShopCardProduct.proto";
 import "ShopConcertProduct.proto";
 import "ShopGoods.proto";
@@ -11,15 +10,15 @@ import "ShopMcoinProduct.proto";
 import "_ShopBeyondMcoinProduct.proto";
 
 message Shop {
-  uint32 next_refresh_time = 8;
-  OLFKDMCHEDP FAEEGIJKFJP = 6;
-  repeated ShopCardProduct card_product_list = 13;
-  uint32 city_reputation_level = 20001;
-  repeated _ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;
-  repeated ShopGoods goods_list = 4;
-  uint32 hogdkcckgap = 20002;
-  uint32 city_id = 5;
-  repeated ShopConcertProduct concert_product_list = 12;
-  repeated ShopMcoinProduct mcoin_product_list = 7;
-  uint32 shop_type = 15;
+  repeated ShopCardProduct card_product_list = 2;
+  uint32 next_refresh_time = 3;
+  uint32 city_id = 4;
+  repeated ShopConcertProduct concert_product_list = 5;
+  uint32 city_reputation_level = 7;
+  uint32 city_reputation_discount_level = 8;
+  uint32 shop_type = 10;
+  repeated ShopGoods goods_list = 11;
+  repeated _ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;
+  GFNHONKFMGI HAFGMEEEMMP = 13;
+  repeated ShopMcoinProduct mcoin_product_list = 14;
 }

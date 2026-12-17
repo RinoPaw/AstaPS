@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _MonsterChessDrawCard {
+  uint32 DNFGFEJPNDD = 3;
+  uint32 extra_level = 9;
+  uint32 _card_base_level = 11;
+  uint32 card_id = 12;
+  uint32 LFKBANOCHIA = 14;
+}

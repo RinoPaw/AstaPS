@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 21560
+message _BeyondHallChangeTagsRsp {
+  int32 retcode = 11;
+  repeated uint32 tag_list = 14;
+}

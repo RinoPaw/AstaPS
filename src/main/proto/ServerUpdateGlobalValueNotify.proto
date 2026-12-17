@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UpdateType.proto";
+
+// CmdId: 3844
+message ServerUpdateGlobalValueNotify {
+  uint32 entity_id = 5;
+  float value = 10;
+  float delta = 11;
+  uint32 key_hash = 14;
+  UpdateType update_type = 15;
+}

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _AquariumDivingEnterInfo {
+  bool _is_start_in_danger_phase = 6;
+  uint32 _use_weapon_id = 11;
+}

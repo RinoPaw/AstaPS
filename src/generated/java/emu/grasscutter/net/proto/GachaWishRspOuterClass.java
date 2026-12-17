@@ -31,42 +31,46 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 wish_item_id = 15;</code>
-     * @return The wishItemId.
-     */
-    int getWishItemId();
-
-    /**
-     * <code>uint32 gacha_schedule_id = 13;</code>
+     * <code>uint32 gacha_schedule_id = 4;</code>
      * @return The gachaScheduleId.
      */
     int getGachaScheduleId();
 
     /**
-     * <code>int32 retcode = 7;</code>
-     * @return The retcode.
+     * <code>uint32 wish_item_id = 9;</code>
+     * @return The wishItemId.
      */
-    int getRetcode();
+    int getWishItemId();
 
     /**
-     * <code>uint32 wish_progress = 1;</code>
-     * @return The wishProgress.
+     * <code>uint32 wish_max_progress = 10;</code>
+     * @return The wishMaxProgress.
      */
-    int getWishProgress();
+    int getWishMaxProgress();
 
     /**
-     * <code>uint32 gacha_type = 10;</code>
+     * <code>uint32 gacha_type = 12;</code>
      * @return The gachaType.
      */
     int getGachaType();
 
     /**
-     * <code>uint32 wish_max_progress = 6;</code>
-     * @return The wishMaxProgress.
+     * <code>int32 retcode = 13;</code>
+     * @return The retcode.
      */
-    int getWishMaxProgress();
+    int getRetcode();
+
+    /**
+     * <code>uint32 wish_progress = 14;</code>
+     * @return The wishProgress.
+     */
+    int getWishProgress();
   }
   /**
+   * <pre>
+   * CmdId: 7603
+   * </pre>
+   *
    * Protobuf type {@code GachaWishRsp}
    */
   public static final class GachaWishRsp extends
@@ -108,21 +112,10 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.GachaWishRspOuterClass.GachaWishRsp.class, emu.grasscutter.net.proto.GachaWishRspOuterClass.GachaWishRsp.Builder.class);
     }
 
-    public static final int WISH_ITEM_ID_FIELD_NUMBER = 15;
-    private int wishItemId_ = 0;
-    /**
-     * <code>uint32 wish_item_id = 15;</code>
-     * @return The wishItemId.
-     */
-    @java.lang.Override
-    public int getWishItemId() {
-      return wishItemId_;
-    }
-
-    public static final int GACHA_SCHEDULE_ID_FIELD_NUMBER = 13;
+    public static final int GACHA_SCHEDULE_ID_FIELD_NUMBER = 4;
     private int gachaScheduleId_ = 0;
     /**
-     * <code>uint32 gacha_schedule_id = 13;</code>
+     * <code>uint32 gacha_schedule_id = 4;</code>
      * @return The gachaScheduleId.
      */
     @java.lang.Override
@@ -130,32 +123,32 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       return gachaScheduleId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 7;
-    private int retcode_ = 0;
+    public static final int WISH_ITEM_ID_FIELD_NUMBER = 9;
+    private int wishItemId_ = 0;
     /**
-     * <code>int32 retcode = 7;</code>
-     * @return The retcode.
+     * <code>uint32 wish_item_id = 9;</code>
+     * @return The wishItemId.
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public int getWishItemId() {
+      return wishItemId_;
     }
 
-    public static final int WISH_PROGRESS_FIELD_NUMBER = 1;
-    private int wishProgress_ = 0;
+    public static final int WISH_MAX_PROGRESS_FIELD_NUMBER = 10;
+    private int wishMaxProgress_ = 0;
     /**
-     * <code>uint32 wish_progress = 1;</code>
-     * @return The wishProgress.
+     * <code>uint32 wish_max_progress = 10;</code>
+     * @return The wishMaxProgress.
      */
     @java.lang.Override
-    public int getWishProgress() {
-      return wishProgress_;
+    public int getWishMaxProgress() {
+      return wishMaxProgress_;
     }
 
-    public static final int GACHA_TYPE_FIELD_NUMBER = 10;
+    public static final int GACHA_TYPE_FIELD_NUMBER = 12;
     private int gachaType_ = 0;
     /**
-     * <code>uint32 gacha_type = 10;</code>
+     * <code>uint32 gacha_type = 12;</code>
      * @return The gachaType.
      */
     @java.lang.Override
@@ -163,15 +156,26 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       return gachaType_;
     }
 
-    public static final int WISH_MAX_PROGRESS_FIELD_NUMBER = 6;
-    private int wishMaxProgress_ = 0;
+    public static final int RETCODE_FIELD_NUMBER = 13;
+    private int retcode_ = 0;
     /**
-     * <code>uint32 wish_max_progress = 6;</code>
-     * @return The wishMaxProgress.
+     * <code>int32 retcode = 13;</code>
+     * @return The retcode.
      */
     @java.lang.Override
-    public int getWishMaxProgress() {
-      return wishMaxProgress_;
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int WISH_PROGRESS_FIELD_NUMBER = 14;
+    private int wishProgress_ = 0;
+    /**
+     * <code>uint32 wish_progress = 14;</code>
+     * @return The wishProgress.
+     */
+    @java.lang.Override
+    public int getWishProgress() {
+      return wishProgress_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,51 +192,51 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (wishProgress_ != 0) {
-        output.writeUInt32(1, wishProgress_);
-      }
-      if (wishMaxProgress_ != 0) {
-        output.writeUInt32(6, wishMaxProgress_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(7, retcode_);
-      }
-      if (gachaType_ != 0) {
-        output.writeUInt32(10, gachaType_);
-      }
       if (gachaScheduleId_ != 0) {
-        output.writeUInt32(13, gachaScheduleId_);
+        output.writeUInt32(4, gachaScheduleId_);
       }
       if (wishItemId_ != 0) {
-        output.writeUInt32(15, wishItemId_);
+        output.writeUInt32(9, wishItemId_);
+      }
+      if (wishMaxProgress_ != 0) {
+        output.writeUInt32(10, wishMaxProgress_);
+      }
+      if (gachaType_ != 0) {
+        output.writeUInt32(12, gachaType_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(13, retcode_);
+      }
+      if (wishProgress_ != 0) {
+        output.writeUInt32(14, wishProgress_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (wishProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, wishProgress_);
-      }
-      if (wishMaxProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, wishMaxProgress_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(7, retcode_);
-      }
-      if (gachaType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, gachaType_);
-      }
       if (gachaScheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, gachaScheduleId_);
+          .computeUInt32Size(4, gachaScheduleId_);
       }
       if (wishItemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, wishItemId_);
+          .computeUInt32Size(9, wishItemId_);
+      }
+      if (wishMaxProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, wishMaxProgress_);
+      }
+      if (gachaType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, gachaType_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(13, retcode_);
+      }
+      if (wishProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, wishProgress_);
       }
       return size;
     }
@@ -258,18 +262,18 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.GachaWishRspOuterClass.GachaWishRsp other = (emu.grasscutter.net.proto.GachaWishRspOuterClass.GachaWishRsp) obj;
 
-      if (getWishItemId()
-          != other.getWishItemId()) return false;
       if (getGachaScheduleId()
           != other.getGachaScheduleId()) return false;
+      if (getWishItemId()
+          != other.getWishItemId()) return false;
+      if (getWishMaxProgress()
+          != other.getWishMaxProgress()) return false;
+      if (getGachaType()
+          != other.getGachaType()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
       if (getWishProgress()
           != other.getWishProgress()) return false;
-      if (getGachaType()
-          != other.getGachaType()) return false;
-      if (getWishMaxProgress()
-          != other.getWishMaxProgress()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,18 +285,18 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + WISH_ITEM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getWishItemId();
       hash = (37 * hash) + GACHA_SCHEDULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGachaScheduleId();
+      hash = (37 * hash) + WISH_ITEM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getWishItemId();
+      hash = (37 * hash) + WISH_MAX_PROGRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getWishMaxProgress();
+      hash = (37 * hash) + GACHA_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getGachaType();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + WISH_PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getWishProgress();
-      hash = (37 * hash) + GACHA_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getGachaType();
-      hash = (37 * hash) + WISH_MAX_PROGRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getWishMaxProgress();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -391,6 +395,10 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7603
+     * </pre>
+     *
      * Protobuf type {@code GachaWishRsp}
      */
     public static final class Builder extends
@@ -424,12 +432,12 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        wishItemId_ = 0;
         gachaScheduleId_ = 0;
+        wishItemId_ = 0;
+        wishMaxProgress_ = 0;
+        gachaType_ = 0;
         retcode_ = 0;
         wishProgress_ = 0;
-        gachaType_ = 0;
-        wishMaxProgress_ = 0;
         return this;
       }
 
@@ -464,22 +472,22 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.GachaWishRspOuterClass.GachaWishRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.wishItemId_ = wishItemId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.gachaScheduleId_ = gachaScheduleId_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.wishItemId_ = wishItemId_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
+          result.wishMaxProgress_ = wishMaxProgress_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.wishProgress_ = wishProgress_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.gachaType_ = gachaType_;
         }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.retcode_ = retcode_;
+        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.wishMaxProgress_ = wishMaxProgress_;
+          result.wishProgress_ = wishProgress_;
         }
       }
 
@@ -495,23 +503,23 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GachaWishRspOuterClass.GachaWishRsp other) {
         if (other == emu.grasscutter.net.proto.GachaWishRspOuterClass.GachaWishRsp.getDefaultInstance()) return this;
+        if (other.getGachaScheduleId() != 0) {
+          setGachaScheduleId(other.getGachaScheduleId());
+        }
         if (other.getWishItemId() != 0) {
           setWishItemId(other.getWishItemId());
         }
-        if (other.getGachaScheduleId() != 0) {
-          setGachaScheduleId(other.getGachaScheduleId());
+        if (other.getWishMaxProgress() != 0) {
+          setWishMaxProgress(other.getWishMaxProgress());
+        }
+        if (other.getGachaType() != 0) {
+          setGachaType(other.getGachaType());
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
         if (other.getWishProgress() != 0) {
           setWishProgress(other.getWishProgress());
-        }
-        if (other.getGachaType() != 0) {
-          setGachaType(other.getGachaType());
-        }
-        if (other.getWishMaxProgress() != 0) {
-          setWishMaxProgress(other.getWishMaxProgress());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -537,36 +545,36 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 8: {
-                wishProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 48: {
-                wishMaxProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 48
-              case 56: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 56
-              case 80: {
-                gachaType_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 80
-              case 104: {
+              case 32: {
                 gachaScheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 104
-              case 120: {
-                wishItemId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 32
+              case 72: {
+                wishItemId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 80: {
+                wishMaxProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 80
+              case 96: {
+                gachaType_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 96
+              case 104: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 104
+              case 112: {
+                wishProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -584,41 +592,9 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private int wishItemId_ ;
-      /**
-       * <code>uint32 wish_item_id = 15;</code>
-       * @return The wishItemId.
-       */
-      @java.lang.Override
-      public int getWishItemId() {
-        return wishItemId_;
-      }
-      /**
-       * <code>uint32 wish_item_id = 15;</code>
-       * @param value The wishItemId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setWishItemId(int value) {
-
-        wishItemId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 wish_item_id = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWishItemId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        wishItemId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int gachaScheduleId_ ;
       /**
-       * <code>uint32 gacha_schedule_id = 13;</code>
+       * <code>uint32 gacha_schedule_id = 4;</code>
        * @return The gachaScheduleId.
        */
       @java.lang.Override
@@ -626,127 +602,63 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
         return gachaScheduleId_;
       }
       /**
-       * <code>uint32 gacha_schedule_id = 13;</code>
+       * <code>uint32 gacha_schedule_id = 4;</code>
        * @param value The gachaScheduleId to set.
        * @return This builder for chaining.
        */
       public Builder setGachaScheduleId(int value) {
 
         gachaScheduleId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 gacha_schedule_id = 13;</code>
+       * <code>uint32 gacha_schedule_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearGachaScheduleId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         gachaScheduleId_ = 0;
         onChanged();
         return this;
       }
 
-      private int retcode_ ;
+      private int wishItemId_ ;
       /**
-       * <code>int32 retcode = 7;</code>
-       * @return The retcode.
+       * <code>uint32 wish_item_id = 9;</code>
+       * @return The wishItemId.
        */
       @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      public int getWishItemId() {
+        return wishItemId_;
       }
       /**
-       * <code>int32 retcode = 7;</code>
-       * @param value The retcode to set.
+       * <code>uint32 wish_item_id = 9;</code>
+       * @param value The wishItemId to set.
        * @return This builder for chaining.
        */
-      public Builder setRetcode(int value) {
+      public Builder setWishItemId(int value) {
 
-        retcode_ = value;
-        bitField0_ |= 0x00000004;
+        wishItemId_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 7;</code>
+       * <code>uint32 wish_item_id = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int wishProgress_ ;
-      /**
-       * <code>uint32 wish_progress = 1;</code>
-       * @return The wishProgress.
-       */
-      @java.lang.Override
-      public int getWishProgress() {
-        return wishProgress_;
-      }
-      /**
-       * <code>uint32 wish_progress = 1;</code>
-       * @param value The wishProgress to set.
-       * @return This builder for chaining.
-       */
-      public Builder setWishProgress(int value) {
-
-        wishProgress_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 wish_progress = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWishProgress() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        wishProgress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gachaType_ ;
-      /**
-       * <code>uint32 gacha_type = 10;</code>
-       * @return The gachaType.
-       */
-      @java.lang.Override
-      public int getGachaType() {
-        return gachaType_;
-      }
-      /**
-       * <code>uint32 gacha_type = 10;</code>
-       * @param value The gachaType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGachaType(int value) {
-
-        gachaType_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 gacha_type = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGachaType() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        gachaType_ = 0;
+      public Builder clearWishItemId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        wishItemId_ = 0;
         onChanged();
         return this;
       }
 
       private int wishMaxProgress_ ;
       /**
-       * <code>uint32 wish_max_progress = 6;</code>
+       * <code>uint32 wish_max_progress = 10;</code>
        * @return The wishMaxProgress.
        */
       @java.lang.Override
@@ -754,24 +666,120 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
         return wishMaxProgress_;
       }
       /**
-       * <code>uint32 wish_max_progress = 6;</code>
+       * <code>uint32 wish_max_progress = 10;</code>
        * @param value The wishMaxProgress to set.
        * @return This builder for chaining.
        */
       public Builder setWishMaxProgress(int value) {
 
         wishMaxProgress_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 wish_max_progress = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWishMaxProgress() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        wishMaxProgress_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int gachaType_ ;
+      /**
+       * <code>uint32 gacha_type = 12;</code>
+       * @return The gachaType.
+       */
+      @java.lang.Override
+      public int getGachaType() {
+        return gachaType_;
+      }
+      /**
+       * <code>uint32 gacha_type = 12;</code>
+       * @param value The gachaType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGachaType(int value) {
+
+        gachaType_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 gacha_type = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGachaType() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        gachaType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 13;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 13;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int wishProgress_ ;
+      /**
+       * <code>uint32 wish_progress = 14;</code>
+       * @return The wishProgress.
+       */
+      @java.lang.Override
+      public int getWishProgress() {
+        return wishProgress_;
+      }
+      /**
+       * <code>uint32 wish_progress = 14;</code>
+       * @param value The wishProgress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWishProgress(int value) {
+
+        wishProgress_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 wish_max_progress = 6;</code>
+       * <code>uint32 wish_progress = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearWishMaxProgress() {
+      public Builder clearWishProgress() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        wishMaxProgress_ = 0;
+        wishProgress_ = 0;
         onChanged();
         return this;
       }
@@ -841,12 +849,12 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022GachaWishRsp.proto\"\226\001\n\014GachaWishRsp\022\024\n" +
-      "\014wish_item_id\030\017 \001(\r\022\031\n\021gacha_schedule_id" +
-      "\030\r \001(\r\022\017\n\007retcode\030\007 \001(\005\022\025\n\rwish_progress" +
-      "\030\001 \001(\r\022\022\n\ngacha_type\030\n \001(\r\022\031\n\021wish_max_p" +
-      "rogress\030\006 \001(\rB3\n\031emu.grasscutter.net.pro" +
-      "toB\026GachaWishRspOuterClassb\006proto3"
+      "\n\022GachaWishRsp.proto\"\226\001\n\014GachaWishRsp\022\031\n" +
+      "\021gacha_schedule_id\030\004 \001(\r\022\024\n\014wish_item_id" +
+      "\030\t \001(\r\022\031\n\021wish_max_progress\030\n \001(\r\022\022\n\ngac" +
+      "ha_type\030\014 \001(\r\022\017\n\007retcode\030\r \001(\005\022\025\n\rwish_p" +
+      "rogress\030\016 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -857,7 +865,7 @@ public final class GachaWishRspOuterClass extends com.google.protobuf.GeneratedF
     internal_static_GachaWishRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GachaWishRsp_descriptor,
-        new java.lang.String[] { "WishItemId", "GachaScheduleId", "Retcode", "WishProgress", "GachaType", "WishMaxProgress", });
+        new java.lang.String[] { "GachaScheduleId", "WishItemId", "WishMaxProgress", "GachaType", "Retcode", "WishProgress", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

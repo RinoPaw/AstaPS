@@ -123,8 +123,8 @@ final class EnergyParticleGenerationTest {
         if (itemId == 2017 || itemId == 2021) {
             var hex =
                     itemId == 2017
-                            ? "520f0dbf3224451588d97d431d9a1ad2c45a0515ae299943"
-                            : "520f0d5f3f2445152a6580431d451ad2c45a0515e21b8842";
+                            ? "320f0dbf3224451588d97d431d9a1ad2c43a0515ae299943"
+                            : "320f0d5f3f2445152a6580431d451ad2c43a0515e21b8842";
             bytes = com.google.protobuf.ByteString.copyFrom(java.util.HexFormat.of().parseHex(hex));
         }
         assertTrue(new ActionGenerateElemBall().execute(ability, action, bytes, owner));

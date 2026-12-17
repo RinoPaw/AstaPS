@@ -31,6 +31,12 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 group_id = 1;</code>
+     * @return The groupId.
+     */
+    int getGroupId();
+
+    /**
      * <code>.Vector pos = 2;</code>
      * @return Whether the pos field is set.
      */
@@ -50,12 +56,6 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
      * @return The gadgetId.
      */
     int getGadgetId();
-
-    /**
-     * <code>uint32 group_id = 1;</code>
-     * @return The groupId.
-     */
-    int getGroupId();
   }
   /**
    * Protobuf type {@code MichiaeMatsuriChallengePositionInfo}
@@ -100,6 +100,17 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
     }
 
     private int bitField0_;
+    public static final int GROUP_ID_FIELD_NUMBER = 1;
+    private int groupId_ = 0;
+    /**
+     * <code>uint32 group_id = 1;</code>
+     * @return The groupId.
+     */
+    @java.lang.Override
+    public int getGroupId() {
+      return groupId_;
+    }
+
     public static final int POS_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
@@ -135,17 +146,6 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
     @java.lang.Override
     public int getGadgetId() {
       return gadgetId_;
-    }
-
-    public static final int GROUP_ID_FIELD_NUMBER = 1;
-    private int groupId_ = 0;
-    /**
-     * <code>uint32 group_id = 1;</code>
-     * @return The groupId.
-     */
-    @java.lang.Override
-    public int getGroupId() {
-      return groupId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -211,6 +211,8 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
       }
       emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo other = (emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo) obj;
 
+      if (getGroupId()
+          != other.getGroupId()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
@@ -218,8 +220,6 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
       }
       if (getGadgetId()
           != other.getGadgetId()) return false;
-      if (getGroupId()
-          != other.getGroupId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,14 +231,14 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGroupId();
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
       hash = (37 * hash) + GADGET_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGadgetId();
-      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGroupId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -376,13 +376,13 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        groupId_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
         gadgetId_ = 0;
-        groupId_ = 0;
         return this;
       }
 
@@ -416,18 +416,18 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
 
       private void buildPartial0(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.groupId_ = groupId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gadgetId_ = gadgetId_;
-        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.groupId_ = groupId_;
+          result.gadgetId_ = gadgetId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -444,14 +444,14 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo other) {
         if (other == emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.getDefaultInstance()) return this;
+        if (other.getGroupId() != 0) {
+          setGroupId(other.getGroupId());
+        }
         if (other.hasPos()) {
           mergePos(other.getPos());
         }
         if (other.getGadgetId() != 0) {
           setGadgetId(other.getGadgetId());
-        }
-        if (other.getGroupId() != 0) {
-          setGroupId(other.getGroupId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -479,19 +479,19 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
                 break;
               case 8: {
                 groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
                 gadgetId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -511,6 +511,38 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
       }
       private int bitField0_;
 
+      private int groupId_ ;
+      /**
+       * <code>uint32 group_id = 1;</code>
+       * @return The groupId.
+       */
+      @java.lang.Override
+      public int getGroupId() {
+        return groupId_;
+      }
+      /**
+       * <code>uint32 group_id = 1;</code>
+       * @param value The groupId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGroupId(int value) {
+
+        groupId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 group_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGroupId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        groupId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
@@ -519,7 +551,7 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.Vector pos = 2;</code>
@@ -542,7 +574,7 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -556,7 +588,7 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -565,7 +597,7 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -576,7 +608,7 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -585,7 +617,7 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
        * <code>.Vector pos = 2;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -598,7 +630,7 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
        * <code>.Vector pos = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -647,7 +679,7 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
       public Builder setGadgetId(int value) {
 
         gadgetId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -656,40 +688,8 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
        * @return This builder for chaining.
        */
       public Builder clearGadgetId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        gadgetId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int groupId_ ;
-      /**
-       * <code>uint32 group_id = 1;</code>
-       * @return The groupId.
-       */
-      @java.lang.Override
-      public int getGroupId() {
-        return groupId_;
-      }
-      /**
-       * <code>uint32 group_id = 1;</code>
-       * @param value The groupId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGroupId(int value) {
-
-        groupId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 group_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGroupId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        groupId_ = 0;
+        gadgetId_ = 0;
         onChanged();
         return this;
       }
@@ -761,8 +761,8 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
     java.lang.String[] descriptorData = {
       "\n)MichiaeMatsuriChallengePositionInfo.pr" +
       "oto\032\014Vector.proto\"`\n#MichiaeMatsuriChall" +
-      "engePositionInfo\022\024\n\003pos\030\002 \001(\0132\007.Vector\022\021" +
-      "\n\tgadget_id\030\003 \001(\r\022\020\n\010group_id\030\001 \001(\rB\033\n\031e" +
+      "engePositionInfo\022\020\n\010group_id\030\001 \001(\r\022\024\n\003po" +
+      "s\030\002 \001(\0132\007.Vector\022\021\n\tgadget_id\030\003 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -775,7 +775,7 @@ public final class MichiaeMatsuriChallengePositionInfoOuterClass extends com.goo
     internal_static_MichiaeMatsuriChallengePositionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MichiaeMatsuriChallengePositionInfo_descriptor,
-        new java.lang.String[] { "Pos", "GadgetId", "GroupId", });
+        new java.lang.String[] { "GroupId", "Pos", "GadgetId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

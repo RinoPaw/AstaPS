@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiActiveControlData.proto";
+import "CHODIIBDJAD.proto";
+import "CPMNLNGLEBC.proto";
+import "HNHFPPCKHAJ.proto";
+
+message BeyondLocalUiActiveControlSetting {
+  message FunctionButtonArea {
+    bool EPJCBIDAHEG = 501;
+  }
+  message PlayerHp {
+    bool OHAFOMFHDOL = 501;
+    bool IDKCBDAEPIG = 502;
+  }
+  message SkillArea {
+    bool MGMCABAKLPC = 501;
+    bool DFCEBECMCJG = 502;
+    bool DAKCDJGJOJI = 503;
+    bool IJFLMJMCOMK = 504;
+    bool KEALBPIJION = 505;
+    bool HFAGDBHDOKK = 506;
+    bool DNMCAEBBBMO = 507;
+    bool IKCBKBGPPFM = 508;
+    bool DPHONMLGIJC = 509;
+    bool MFJKICEKMML = 510;
+    bool BLGAEFGMGHL = 511;
+    bool MKPIBPMNBLD = 512;
+  }
+  message TeamAndFaction {
+    bool NGLNOMAJLIH = 501;
+    bool EOBLLHIFEDK = 502;
+    bool FMGMKECEKGN = 503;
+    bool show_scroll_bar = 504;
+    int32 DHFJKPDOEAA = 505;
+  }
+  int32 POOHOICPPIH = 501;
+  bool CKHMBOGBIAP = 502;
+  oneof detail {
+    BeyondLocalUiActiveControlSetting.PlayerHp player_hp = 11;
+    BeyondLocalUiActiveControlSetting.SkillArea skill_area = 12;
+    BeyondLocalUiActiveControlSetting.TeamAndFaction team_and_faction = 13;
+    HNHFPPCKHAJ mini_map = 14;
+    CPMNLNGLEBC none_intrinsic_ui = 15;
+    CHODIIBDJAD basic_active_control = 16;
+    BeyondLocalUiActiveControlData client_ui = 17;
+    BeyondLocalUiActiveControlSetting.FunctionButtonArea function_button_area = 18;
+  }
+}

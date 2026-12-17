@@ -31,17 +31,21 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.FriendEnterHomeOption option = 9;</code>
+     * <code>.FriendEnterHomeOption option = 3;</code>
      * @return The enum numeric value on the wire for option.
      */
     int getOptionValue();
     /**
-     * <code>.FriendEnterHomeOption option = 9;</code>
+     * <code>.FriendEnterHomeOption option = 3;</code>
      * @return The option.
      */
     emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getOption();
   }
   /**
+   * <pre>
+   * CmdId: 23655
+   * </pre>
+   *
    * Protobuf type {@code SetFriendEnterHomeOptionReq}
    */
   public static final class SetFriendEnterHomeOptionReq extends
@@ -84,17 +88,17 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
               emu.grasscutter.net.proto.SetFriendEnterHomeOptionReqOuterClass.SetFriendEnterHomeOptionReq.class, emu.grasscutter.net.proto.SetFriendEnterHomeOptionReqOuterClass.SetFriendEnterHomeOptionReq.Builder.class);
     }
 
-    public static final int OPTION_FIELD_NUMBER = 9;
+    public static final int OPTION_FIELD_NUMBER = 3;
     private int option_ = 0;
     /**
-     * <code>.FriendEnterHomeOption option = 9;</code>
+     * <code>.FriendEnterHomeOption option = 3;</code>
      * @return The enum numeric value on the wire for option.
      */
     @java.lang.Override public int getOptionValue() {
       return option_;
     }
     /**
-     * <code>.FriendEnterHomeOption option = 9;</code>
+     * <code>.FriendEnterHomeOption option = 3;</code>
      * @return The option.
      */
     @java.lang.Override public emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption getOption() {
@@ -117,7 +121,7 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (option_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
-        output.writeEnum(9, option_);
+        output.writeEnum(3, option_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -125,7 +129,7 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
       int size = 0;
       if (option_ != emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.FriendEnterHomeOption_NEED_CONFIRM.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, option_);
+          .computeEnumSize(3, option_);
       }
       return size;
     }
@@ -263,6 +267,10 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23655
+     * </pre>
+     *
      * Protobuf type {@code SetFriendEnterHomeOptionReq}
      */
     public static final class Builder extends
@@ -374,11 +382,11 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
               case 0:
                 done = true;
                 break;
-              case 72: {
+              case 24: {
                 option_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -398,14 +406,14 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
 
       private int option_ = 0;
       /**
-       * <code>.FriendEnterHomeOption option = 9;</code>
+       * <code>.FriendEnterHomeOption option = 3;</code>
        * @return The enum numeric value on the wire for option.
        */
       @java.lang.Override public int getOptionValue() {
         return option_;
       }
       /**
-       * <code>.FriendEnterHomeOption option = 9;</code>
+       * <code>.FriendEnterHomeOption option = 3;</code>
        * @param value The enum numeric value on the wire for option to set.
        * @return This builder for chaining.
        */
@@ -416,7 +424,7 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.FriendEnterHomeOption option = 9;</code>
+       * <code>.FriendEnterHomeOption option = 3;</code>
        * @return The option.
        */
       @java.lang.Override
@@ -425,7 +433,7 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
         return result == null ? emu.grasscutter.net.proto.FriendEnterHomeOptionOuterClass.FriendEnterHomeOption.UNRECOGNIZED : result;
       }
       /**
-       * <code>.FriendEnterHomeOption option = 9;</code>
+       * <code>.FriendEnterHomeOption option = 3;</code>
        * @param value The option to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -438,7 +446,7 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
         return this;
       }
       /**
-       * <code>.FriendEnterHomeOption option = 9;</code>
+       * <code>.FriendEnterHomeOption option = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearOption() {
@@ -515,7 +523,7 @@ public final class SetFriendEnterHomeOptionReqOuterClass extends com.google.prot
     java.lang.String[] descriptorData = {
       "\n!SetFriendEnterHomeOptionReq.proto\032\033Fri" +
       "endEnterHomeOption.proto\"E\n\033SetFriendEnt" +
-      "erHomeOptionReq\022&\n\006option\030\t \001(\0162\026.Friend" +
+      "erHomeOptionReq\022&\n\006option\030\003 \001(\0162\026.Friend" +
       "EnterHomeOptionB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };

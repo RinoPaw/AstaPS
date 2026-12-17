@@ -31,13 +31,13 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 costume_id = 3;</code>
+     * <code>uint32 costume_id = 1;</code>
      * @return The costumeId.
      */
     int getCostumeId();
 
     /**
-     * <code>uint32 avatar_id = 4;</code>
+     * <code>uint32 avatar_id = 7;</code>
      * @return The avatarId.
      */
     int getAvatarId();
@@ -49,10 +49,6 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
     int getAvatarElementType();
   }
   /**
-   * <pre>
-   * Pinned author 7.2 reference; unresolved field names retained.
-   * </pre>
-   *
    * Protobuf type {@code _PrimitiveAvatarInfo}
    */
   public static final class _PrimitiveAvatarInfo extends
@@ -94,10 +90,10 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.class, emu.grasscutter.net.proto.PrimitiveAvatarInfo._PrimitiveAvatarInfo.Builder.class);
     }
 
-    public static final int COSTUME_ID_FIELD_NUMBER = 3;
+    public static final int COSTUME_ID_FIELD_NUMBER = 1;
     private int costumeId_ = 0;
     /**
-     * <code>uint32 costume_id = 3;</code>
+     * <code>uint32 costume_id = 1;</code>
      * @return The costumeId.
      */
     @java.lang.Override
@@ -105,10 +101,10 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
       return costumeId_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 4;
+    public static final int AVATAR_ID_FIELD_NUMBER = 7;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 4;</code>
+     * <code>uint32 avatar_id = 7;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -142,10 +138,10 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (costumeId_ != 0) {
-        output.writeUInt32(3, costumeId_);
+        output.writeUInt32(1, costumeId_);
       }
       if (avatarId_ != 0) {
-        output.writeUInt32(4, avatarId_);
+        output.writeUInt32(7, avatarId_);
       }
       if (AvatarElementType_ != 0) {
         output.writeUInt32(11, AvatarElementType_);
@@ -156,11 +152,11 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
       int size = 0;
       if (costumeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, costumeId_);
+          .computeUInt32Size(1, costumeId_);
       }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, avatarId_);
+          .computeUInt32Size(7, avatarId_);
       }
       if (AvatarElementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -311,10 +307,6 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
       return builder;
     }
     /**
-     * <pre>
-     * Pinned author 7.2 reference; unresolved field names retained.
-     * </pre>
-     *
      * Protobuf type {@code _PrimitiveAvatarInfo}
      */
     public static final class Builder extends
@@ -440,16 +432,16 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 8: {
                 costumeId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 32: {
+              } // case 8
+              case 56: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
+              } // case 56
               case 88: {
                 AvatarElementType_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
@@ -474,7 +466,7 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
 
       private int costumeId_ ;
       /**
-       * <code>uint32 costume_id = 3;</code>
+       * <code>uint32 costume_id = 1;</code>
        * @return The costumeId.
        */
       @java.lang.Override
@@ -482,7 +474,7 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
         return costumeId_;
       }
       /**
-       * <code>uint32 costume_id = 3;</code>
+       * <code>uint32 costume_id = 1;</code>
        * @param value The costumeId to set.
        * @return This builder for chaining.
        */
@@ -494,7 +486,7 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 costume_id = 3;</code>
+       * <code>uint32 costume_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCostumeId() {
@@ -506,7 +498,7 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 4;</code>
+       * <code>uint32 avatar_id = 7;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -514,7 +506,7 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 4;</code>
+       * <code>uint32 avatar_id = 7;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -526,7 +518,7 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 4;</code>
+       * <code>uint32 avatar_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -634,8 +626,8 @@ public final class PrimitiveAvatarInfo extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_PrimitiveAvatarInfo.proto\"[\n\024_Primiti" +
-      "veAvatarInfo\022\022\n\ncostume_id\030\003 \001(\r\022\021\n\tavat" +
-      "ar_id\030\004 \001(\r\022\034\n\024_avatar_element_type\030\013 \001(" +
+      "veAvatarInfo\022\022\n\ncostume_id\030\001 \001(\r\022\021\n\tavat" +
+      "ar_id\030\007 \001(\r\022\034\n\024_avatar_element_type\030\013 \001(" +
       "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

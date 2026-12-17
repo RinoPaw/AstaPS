@@ -31,18 +31,6 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string price_tier = 2;</code>
-     * @return The priceTier.
-     */
-    java.lang.String getPriceTier();
-    /**
-     * <code>string price_tier = 2;</code>
-     * @return The bytes for priceTier.
-     */
-    com.google.protobuf.ByteString
-        getPriceTierBytes();
-
-    /**
      * <code>string product_id = 1;</code>
      * @return The productId.
      */
@@ -53,6 +41,18 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
      */
     com.google.protobuf.ByteString
         getProductIdBytes();
+
+    /**
+     * <code>string price_tier = 2;</code>
+     * @return The priceTier.
+     */
+    java.lang.String getPriceTier();
+    /**
+     * <code>string price_tier = 2;</code>
+     * @return The bytes for priceTier.
+     */
+    com.google.protobuf.ByteString
+        getPriceTierBytes();
 
     /**
      * <code>uint32 mcoin_base = 3;</code>
@@ -67,6 +67,12 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
     int getMcoinNonFirst();
 
     /**
+     * <code>uint32 mcoin_first = 5;</code>
+     * @return The mcoinFirst.
+     */
+    int getMcoinFirst();
+
+    /**
      * <code>uint32 bought_num = 6;</code>
      * @return The boughtNum.
      */
@@ -77,12 +83,6 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
      * @return The isAudit.
      */
     boolean getIsAudit();
-
-    /**
-     * <code>uint32 mcoin_first = 5;</code>
-     * @return The mcoinFirst.
-     */
-    int getMcoinFirst();
   }
   /**
    * Protobuf type {@code ShopMcoinProduct}
@@ -106,8 +106,8 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private ShopMcoinProduct() {
-      priceTier_ = "";
       productId_ = "";
+      priceTier_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -126,45 +126,6 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       return emu.grasscutter.net.proto.ShopMcoinProductOuterClass.internal_static_ShopMcoinProduct_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.class, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder.class);
-    }
-
-    public static final int PRICE_TIER_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object priceTier_ = "";
-    /**
-     * <code>string price_tier = 2;</code>
-     * @return The priceTier.
-     */
-    @java.lang.Override
-    public java.lang.String getPriceTier() {
-      java.lang.Object ref = priceTier_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        priceTier_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string price_tier = 2;</code>
-     * @return The bytes for priceTier.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPriceTierBytes() {
-      java.lang.Object ref = priceTier_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        priceTier_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
     }
 
     public static final int PRODUCT_ID_FIELD_NUMBER = 1;
@@ -206,6 +167,45 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       }
     }
 
+    public static final int PRICE_TIER_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object priceTier_ = "";
+    /**
+     * <code>string price_tier = 2;</code>
+     * @return The priceTier.
+     */
+    @java.lang.Override
+    public java.lang.String getPriceTier() {
+      java.lang.Object ref = priceTier_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        priceTier_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string price_tier = 2;</code>
+     * @return The bytes for priceTier.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPriceTierBytes() {
+      java.lang.Object ref = priceTier_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        priceTier_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
     public static final int MCOIN_BASE_FIELD_NUMBER = 3;
     private int mcoinBase_ = 0;
     /**
@@ -228,6 +228,17 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       return mcoinNonFirst_;
     }
 
+    public static final int MCOIN_FIRST_FIELD_NUMBER = 5;
+    private int mcoinFirst_ = 0;
+    /**
+     * <code>uint32 mcoin_first = 5;</code>
+     * @return The mcoinFirst.
+     */
+    @java.lang.Override
+    public int getMcoinFirst() {
+      return mcoinFirst_;
+    }
+
     public static final int BOUGHT_NUM_FIELD_NUMBER = 6;
     private int boughtNum_ = 0;
     /**
@@ -248,17 +259,6 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public boolean getIsAudit() {
       return isAudit_;
-    }
-
-    public static final int MCOIN_FIRST_FIELD_NUMBER = 5;
-    private int mcoinFirst_ = 0;
-    /**
-     * <code>uint32 mcoin_first = 5;</code>
-     * @return The mcoinFirst.
-     */
-    @java.lang.Override
-    public int getMcoinFirst() {
-      return mcoinFirst_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -350,20 +350,20 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct other = (emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct) obj;
 
-      if (!getPriceTier()
-          .equals(other.getPriceTier())) return false;
       if (!getProductId()
           .equals(other.getProductId())) return false;
+      if (!getPriceTier()
+          .equals(other.getPriceTier())) return false;
       if (getMcoinBase()
           != other.getMcoinBase()) return false;
       if (getMcoinNonFirst()
           != other.getMcoinNonFirst()) return false;
+      if (getMcoinFirst()
+          != other.getMcoinFirst()) return false;
       if (getBoughtNum()
           != other.getBoughtNum()) return false;
       if (getIsAudit()
           != other.getIsAudit()) return false;
-      if (getMcoinFirst()
-          != other.getMcoinFirst()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -375,21 +375,21 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PRICE_TIER_FIELD_NUMBER;
-      hash = (53 * hash) + getPriceTier().hashCode();
       hash = (37 * hash) + PRODUCT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getProductId().hashCode();
+      hash = (37 * hash) + PRICE_TIER_FIELD_NUMBER;
+      hash = (53 * hash) + getPriceTier().hashCode();
       hash = (37 * hash) + MCOIN_BASE_FIELD_NUMBER;
       hash = (53 * hash) + getMcoinBase();
       hash = (37 * hash) + MCOIN_NON_FIRST_FIELD_NUMBER;
       hash = (53 * hash) + getMcoinNonFirst();
+      hash = (37 * hash) + MCOIN_FIRST_FIELD_NUMBER;
+      hash = (53 * hash) + getMcoinFirst();
       hash = (37 * hash) + BOUGHT_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getBoughtNum();
       hash = (37 * hash) + IS_AUDIT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsAudit());
-      hash = (37 * hash) + MCOIN_FIRST_FIELD_NUMBER;
-      hash = (53 * hash) + getMcoinFirst();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -521,13 +521,13 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        priceTier_ = "";
         productId_ = "";
+        priceTier_ = "";
         mcoinBase_ = 0;
         mcoinNonFirst_ = 0;
+        mcoinFirst_ = 0;
         boughtNum_ = 0;
         isAudit_ = false;
-        mcoinFirst_ = 0;
         return this;
       }
 
@@ -562,10 +562,10 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.priceTier_ = priceTier_;
+          result.productId_ = productId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.productId_ = productId_;
+          result.priceTier_ = priceTier_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.mcoinBase_ = mcoinBase_;
@@ -574,13 +574,13 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
           result.mcoinNonFirst_ = mcoinNonFirst_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.boughtNum_ = boughtNum_;
+          result.mcoinFirst_ = mcoinFirst_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.isAudit_ = isAudit_;
+          result.boughtNum_ = boughtNum_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.mcoinFirst_ = mcoinFirst_;
+          result.isAudit_ = isAudit_;
         }
       }
 
@@ -596,13 +596,13 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct other) {
         if (other == emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.getDefaultInstance()) return this;
-        if (!other.getPriceTier().isEmpty()) {
-          priceTier_ = other.priceTier_;
+        if (!other.getProductId().isEmpty()) {
+          productId_ = other.productId_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getProductId().isEmpty()) {
-          productId_ = other.productId_;
+        if (!other.getPriceTier().isEmpty()) {
+          priceTier_ = other.priceTier_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
@@ -612,14 +612,14 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
         if (other.getMcoinNonFirst() != 0) {
           setMcoinNonFirst(other.getMcoinNonFirst());
         }
+        if (other.getMcoinFirst() != 0) {
+          setMcoinFirst(other.getMcoinFirst());
+        }
         if (other.getBoughtNum() != 0) {
           setBoughtNum(other.getBoughtNum());
         }
         if (other.getIsAudit() != false) {
           setIsAudit(other.getIsAudit());
-        }
-        if (other.getMcoinFirst() != 0) {
-          setMcoinFirst(other.getMcoinFirst());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -647,12 +647,12 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
                 break;
               case 10: {
                 productId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
                 priceTier_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
@@ -667,17 +667,17 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
               } // case 32
               case 40: {
                 mcoinFirst_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 boughtNum_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
                 isAudit_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               default: {
@@ -696,78 +696,6 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
         return this;
       }
       private int bitField0_;
-
-      private java.lang.Object priceTier_ = "";
-      /**
-       * <code>string price_tier = 2;</code>
-       * @return The priceTier.
-       */
-      public java.lang.String getPriceTier() {
-        java.lang.Object ref = priceTier_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          priceTier_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @return The bytes for priceTier.
-       */
-      public com.google.protobuf.ByteString
-          getPriceTierBytes() {
-        java.lang.Object ref = priceTier_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          priceTier_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @param value The priceTier to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPriceTier(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        priceTier_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPriceTier() {
-        priceTier_ = getDefaultInstance().getPriceTier();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @param value The bytes for priceTier to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPriceTierBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        priceTier_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
 
       private java.lang.Object productId_ = "";
       /**
@@ -812,7 +740,7 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         productId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -822,7 +750,7 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
        */
       public Builder clearProductId() {
         productId_ = getDefaultInstance().getProductId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -836,6 +764,78 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         productId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object priceTier_ = "";
+      /**
+       * <code>string price_tier = 2;</code>
+       * @return The priceTier.
+       */
+      public java.lang.String getPriceTier() {
+        java.lang.Object ref = priceTier_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          priceTier_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @return The bytes for priceTier.
+       */
+      public com.google.protobuf.ByteString
+          getPriceTierBytes() {
+        java.lang.Object ref = priceTier_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          priceTier_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @param value The priceTier to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceTier(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        priceTier_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPriceTier() {
+        priceTier_ = getDefaultInstance().getPriceTier();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @param value The bytes for priceTier to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceTierBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        priceTier_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
@@ -905,6 +905,38 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
+      private int mcoinFirst_ ;
+      /**
+       * <code>uint32 mcoin_first = 5;</code>
+       * @return The mcoinFirst.
+       */
+      @java.lang.Override
+      public int getMcoinFirst() {
+        return mcoinFirst_;
+      }
+      /**
+       * <code>uint32 mcoin_first = 5;</code>
+       * @param value The mcoinFirst to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMcoinFirst(int value) {
+
+        mcoinFirst_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 mcoin_first = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMcoinFirst() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        mcoinFirst_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int boughtNum_ ;
       /**
        * <code>uint32 bought_num = 6;</code>
@@ -922,7 +954,7 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       public Builder setBoughtNum(int value) {
 
         boughtNum_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -931,7 +963,7 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearBoughtNum() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000020);
         boughtNum_ = 0;
         onChanged();
         return this;
@@ -954,7 +986,7 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
       public Builder setIsAudit(boolean value) {
 
         isAudit_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -963,40 +995,8 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearIsAudit() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        isAudit_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int mcoinFirst_ ;
-      /**
-       * <code>uint32 mcoin_first = 5;</code>
-       * @return The mcoinFirst.
-       */
-      @java.lang.Override
-      public int getMcoinFirst() {
-        return mcoinFirst_;
-      }
-      /**
-       * <code>uint32 mcoin_first = 5;</code>
-       * @param value The mcoinFirst to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMcoinFirst(int value) {
-
-        mcoinFirst_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 mcoin_first = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMcoinFirst() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        mcoinFirst_ = 0;
+        isAudit_ = false;
         onChanged();
         return this;
       }
@@ -1067,10 +1067,10 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026ShopMcoinProduct.proto\"\242\001\n\020ShopMcoinPr" +
-      "oduct\022\022\n\nprice_tier\030\002 \001(\t\022\022\n\nproduct_id\030" +
-      "\001 \001(\t\022\022\n\nmcoin_base\030\003 \001(\r\022\027\n\017mcoin_non_f" +
-      "irst\030\004 \001(\r\022\022\n\nbought_num\030\006 \001(\r\022\020\n\010is_aud" +
-      "it\030\007 \001(\010\022\023\n\013mcoin_first\030\005 \001(\rB\033\n\031emu.gra" +
+      "oduct\022\022\n\nproduct_id\030\001 \001(\t\022\022\n\nprice_tier\030" +
+      "\002 \001(\t\022\022\n\nmcoin_base\030\003 \001(\r\022\027\n\017mcoin_non_f" +
+      "irst\030\004 \001(\r\022\023\n\013mcoin_first\030\005 \001(\r\022\022\n\nbough" +
+      "t_num\030\006 \001(\r\022\020\n\010is_audit\030\007 \001(\010B\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1082,7 +1082,7 @@ public final class ShopMcoinProductOuterClass extends com.google.protobuf.Genera
     internal_static_ShopMcoinProduct_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ShopMcoinProduct_descriptor,
-        new java.lang.String[] { "PriceTier", "ProductId", "McoinBase", "McoinNonFirst", "BoughtNum", "IsAudit", "McoinFirst", });
+        new java.lang.String[] { "ProductId", "PriceTier", "McoinBase", "McoinNonFirst", "McoinFirst", "BoughtNum", "IsAudit", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

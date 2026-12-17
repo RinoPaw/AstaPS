@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondParamValueDictConst.proto";
+
+message MFDEHBGOCNL {
+  uint32 OBLKDMNALGN = 1;
+  uint32 LHADEIILFNN = 2;
+  uint32 OLJADBBDOKK = 3;
+  BeyondServerParamValue JFDHFFLMBBC = 4;
+}

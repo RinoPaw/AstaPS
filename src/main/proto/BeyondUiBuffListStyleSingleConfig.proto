@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiStyleStateConfig.proto";
+
+message BeyondUiBuffListStyleSingleConfig {
+  uint32 id = 1;
+  BeyondUiStyleStateConfig state = 3;
+}

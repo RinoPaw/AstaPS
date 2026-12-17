@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UgcMusicBriefInfo.proto";
+
+message UgcRecordMusicInfo {
+  bool _is_allow_import = 1;
+  repeated UgcMusicBriefInfo brief_info_list = 8;
+}

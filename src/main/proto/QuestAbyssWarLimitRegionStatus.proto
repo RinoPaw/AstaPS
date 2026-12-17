@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum QuestAbyssWarLimitRegionStatus {
+  QuestAbyssWarLimitRegionStatus_QUEST_ABYSS_WAR_LIMIT_REGION_STATUS_NONE = 0;
+  QuestAbyssWarLimitRegionStatus_QUEST_ABYSS_WAR_LIMIT_REGION_STATUS_CLOSE = 1;
+  QuestAbyssWarLimitRegionStatus_QUEST_ABYSS_WAR_LIMIT_REGION_STATUS_TO_BE_STARTED = 2;
+  QuestAbyssWarLimitRegionStatus_QUEST_ABYSS_WAR_LIMIT_REGION_STATUS_START = 3;
+  QuestAbyssWarLimitRegionStatus_QUEST_ABYSS_WAR_LIMIT_REGION_STATUS_TO_BE_CLOSED = 4;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalUiEffectData {
+  int32 effect_id = 501;
+  bool play_sound = 502;
+  int32 JGFCGHIJGJI = 503;
+}

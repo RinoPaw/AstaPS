@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message CustomDungeonSetting {
+  uint32 BJHHFOIPGNB = 1;
+  repeated uint32 open_room_list = 4;
+  uint32 life_num = 5;
+  uint32 IJMDDFNLIJD = 6;
+  uint32 NLAGOBBNFNC = 8;
+  bool is_forbid_skill = 9;
+  bool is_arrive_finish = 12;
+}

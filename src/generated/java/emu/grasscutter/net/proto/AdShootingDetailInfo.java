@@ -31,27 +31,27 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> 
+    java.util.List<emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry> 
         getLevelInfoListList();
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
-    emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH getLevelInfoList(int index);
+    emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry getLevelInfoList(int index);
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
-    emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder getLevelInfoListOrBuilder(
+    emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,1080 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.class, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> levelInfoList_;
+    public interface LevelInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_AdShootingDetailInfo.LevelInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>bool MLEPDMMGPFE = 3;</code>
+       * @return The mLEPDMMGPFE.
+       */
+      boolean getMLEPDMMGPFE();
+
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      java.util.List<emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM> 
+          getAFKNMAJHPKCList();
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM getAFKNMAJHPKC(int index);
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      int getAFKNMAJHPKCCount();
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      java.util.List<? extends emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKMOrBuilder> 
+          getAFKNMAJHPKCOrBuilderList();
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKMOrBuilder getAFKNMAJHPKCOrBuilder(
+          int index);
+
+      /**
+       * <code>uint32 level_id = 7;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+
+      /**
+       * <code>bool is_finish = 8;</code>
+       * @return The isFinish.
+       */
+      boolean getIsFinish();
+
+      /**
+       * <code>bool is_open = 14;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+    }
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * Protobuf type {@code _AdShootingDetailInfo.LevelInfoEntry}
+     */
+    public static final class LevelInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_AdShootingDetailInfo.LevelInfoEntry)
+        LevelInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelInfoEntry");
+      }
+      // Use LevelInfoEntry.newBuilder() to construct.
+      private LevelInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelInfoEntry() {
+        aFKNMAJHPKC_ = java.util.Collections.emptyList();
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.AdShootingDetailInfo.internal_static__AdShootingDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.AdShootingDetailInfo.internal_static__AdShootingDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.AdShootingDetailInfo.internal_static__AdShootingDetailInfo_LevelInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder.class);
+      }
+
+      public static final int MLEPDMMGPFE_FIELD_NUMBER = 3;
+      private boolean mLEPDMMGPFE_ = false;
+      /**
+       * <code>bool MLEPDMMGPFE = 3;</code>
+       * @return The mLEPDMMGPFE.
+       */
+      @java.lang.Override
+      public boolean getMLEPDMMGPFE() {
+        return mLEPDMMGPFE_;
+      }
+
+      public static final int AFKNMAJHPKC_FIELD_NUMBER = 6;
+      @SuppressWarnings("serial")
+      private java.util.List<emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM> aFKNMAJHPKC_;
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      @java.lang.Override
+      public java.util.List<emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM> getAFKNMAJHPKCList() {
+        return aFKNMAJHPKC_;
+      }
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      @java.lang.Override
+      public java.util.List<? extends emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKMOrBuilder> 
+          getAFKNMAJHPKCOrBuilderList() {
+        return aFKNMAJHPKC_;
+      }
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      @java.lang.Override
+      public int getAFKNMAJHPKCCount() {
+        return aFKNMAJHPKC_.size();
+      }
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM getAFKNMAJHPKC(int index) {
+        return aFKNMAJHPKC_.get(index);
+      }
+      /**
+       * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKMOrBuilder getAFKNMAJHPKCOrBuilder(
+          int index) {
+        return aFKNMAJHPKC_.get(index);
+      }
+
+      public static final int LEVEL_ID_FIELD_NUMBER = 7;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 7;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      public static final int IS_FINISH_FIELD_NUMBER = 8;
+      private boolean isFinish_ = false;
+      /**
+       * <code>bool is_finish = 8;</code>
+       * @return The isFinish.
+       */
+      @java.lang.Override
+      public boolean getIsFinish() {
+        return isFinish_;
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 14;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 14;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (mLEPDMMGPFE_ != false) {
+          output.writeBool(3, mLEPDMMGPFE_);
+        }
+        for (int i = 0; i < aFKNMAJHPKC_.size(); i++) {
+          output.writeMessage(6, aFKNMAJHPKC_.get(i));
+        }
+        if (levelId_ != 0) {
+          output.writeUInt32(7, levelId_);
+        }
+        if (isFinish_ != false) {
+          output.writeBool(8, isFinish_);
+        }
+        if (isOpen_ != false) {
+          output.writeBool(14, isOpen_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (mLEPDMMGPFE_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(3, mLEPDMMGPFE_);
+        }
+
+            {
+              final int count = aFKNMAJHPKC_.size();
+              for (int i = 0; i < count; i++) {
+                size += com.google.protobuf.CodedOutputStream
+                  .computeMessageSizeNoTag(aFKNMAJHPKC_.get(i));
+              }
+              size += 1 * count;
+            }
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(7, levelId_);
+        }
+        if (isFinish_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(8, isFinish_);
+        }
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(14, isOpen_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry other = (emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry) obj;
+
+        if (getMLEPDMMGPFE()
+            != other.getMLEPDMMGPFE()) return false;
+        if (!getAFKNMAJHPKCList()
+            .equals(other.getAFKNMAJHPKCList())) return false;
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (getIsFinish()
+            != other.getIsFinish()) return false;
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + MLEPDMMGPFE_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getMLEPDMMGPFE());
+        if (getAFKNMAJHPKCCount() > 0) {
+          hash = (37 * hash) + AFKNMAJHPKC_FIELD_NUMBER;
+          hash = (53 * hash) + getAFKNMAJHPKCList().hashCode();
+        }
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsFinish());
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _AdShootingDetailInfo.LevelInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_AdShootingDetailInfo.LevelInfoEntry)
+          emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.AdShootingDetailInfo.internal_static__AdShootingDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.AdShootingDetailInfo.internal_static__AdShootingDetailInfo_LevelInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          mLEPDMMGPFE_ = false;
+          if (aFKNMAJHPKCBuilder_ == null) {
+            aFKNMAJHPKC_ = java.util.Collections.emptyList();
+          } else {
+            aFKNMAJHPKC_ = null;
+            aFKNMAJHPKCBuilder_.clear();
+          }
+          bitField0_ = (bitField0_ & ~0x00000002);
+          levelId_ = 0;
+          isFinish_ = false;
+          isOpen_ = false;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.AdShootingDetailInfo.internal_static__AdShootingDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry build() {
+          emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry result = new emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry(this);
+          buildPartialRepeatedFields(result);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry result) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            if (((bitField0_ & 0x00000002) != 0)) {
+              aFKNMAJHPKC_ = java.util.Collections.unmodifiableList(aFKNMAJHPKC_);
+              bitField0_ = (bitField0_ & ~0x00000002);
+            }
+            result.aFKNMAJHPKC_ = aFKNMAJHPKC_;
+          } else {
+            result.aFKNMAJHPKC_ = aFKNMAJHPKCBuilder_.build();
+          }
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.mLEPDMMGPFE_ = mLEPDMMGPFE_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.levelId_ = levelId_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.isFinish_ = isFinish_;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.getDefaultInstance()) return this;
+          if (other.getMLEPDMMGPFE() != false) {
+            setMLEPDMMGPFE(other.getMLEPDMMGPFE());
+          }
+          if (aFKNMAJHPKCBuilder_ == null) {
+            if (!other.aFKNMAJHPKC_.isEmpty()) {
+              if (aFKNMAJHPKC_.isEmpty()) {
+                aFKNMAJHPKC_ = other.aFKNMAJHPKC_;
+                bitField0_ = (bitField0_ & ~0x00000002);
+              } else {
+                ensureAFKNMAJHPKCIsMutable();
+                aFKNMAJHPKC_.addAll(other.aFKNMAJHPKC_);
+              }
+              onChanged();
+            }
+          } else {
+            if (!other.aFKNMAJHPKC_.isEmpty()) {
+              if (aFKNMAJHPKCBuilder_.isEmpty()) {
+                aFKNMAJHPKCBuilder_.dispose();
+                aFKNMAJHPKCBuilder_ = null;
+                aFKNMAJHPKC_ = other.aFKNMAJHPKC_;
+                bitField0_ = (bitField0_ & ~0x00000002);
+                aFKNMAJHPKCBuilder_ = 
+                  com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                     internalGetAFKNMAJHPKCFieldBuilder() : null;
+              } else {
+                aFKNMAJHPKCBuilder_.addAllMessages(other.aFKNMAJHPKC_);
+              }
+            }
+          }
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          if (other.getIsFinish() != false) {
+            setIsFinish(other.getIsFinish());
+          }
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 24: {
+                  mLEPDMMGPFE_ = input.readBool();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 24
+                case 50: {
+                  emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM m =
+                      input.readMessage(
+                          emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.parser(),
+                          extensionRegistry);
+                  if (aFKNMAJHPKCBuilder_ == null) {
+                    ensureAFKNMAJHPKCIsMutable();
+                    aFKNMAJHPKC_.add(m);
+                  } else {
+                    aFKNMAJHPKCBuilder_.addMessage(m);
+                  }
+                  break;
+                } // case 50
+                case 56: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 56
+                case 64: {
+                  isFinish_ = input.readBool();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 64
+                case 112: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 112
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private boolean mLEPDMMGPFE_ ;
+        /**
+         * <code>bool MLEPDMMGPFE = 3;</code>
+         * @return The mLEPDMMGPFE.
+         */
+        @java.lang.Override
+        public boolean getMLEPDMMGPFE() {
+          return mLEPDMMGPFE_;
+        }
+        /**
+         * <code>bool MLEPDMMGPFE = 3;</code>
+         * @param value The mLEPDMMGPFE to set.
+         * @return This builder for chaining.
+         */
+        public Builder setMLEPDMMGPFE(boolean value) {
+
+          mLEPDMMGPFE_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool MLEPDMMGPFE = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearMLEPDMMGPFE() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          mLEPDMMGPFE_ = false;
+          onChanged();
+          return this;
+        }
+
+        private java.util.List<emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM> aFKNMAJHPKC_ =
+          java.util.Collections.emptyList();
+        private void ensureAFKNMAJHPKCIsMutable() {
+          if (!((bitField0_ & 0x00000002) != 0)) {
+            aFKNMAJHPKC_ = new java.util.ArrayList<emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM>(aFKNMAJHPKC_);
+            bitField0_ |= 0x00000002;
+           }
+        }
+
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKMOrBuilder> aFKNMAJHPKCBuilder_;
+
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM> getAFKNMAJHPKCList() {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            return java.util.Collections.unmodifiableList(aFKNMAJHPKC_);
+          } else {
+            return aFKNMAJHPKCBuilder_.getMessageList();
+          }
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public int getAFKNMAJHPKCCount() {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            return aFKNMAJHPKC_.size();
+          } else {
+            return aFKNMAJHPKCBuilder_.getCount();
+          }
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM getAFKNMAJHPKC(int index) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            return aFKNMAJHPKC_.get(index);
+          } else {
+            return aFKNMAJHPKCBuilder_.getMessage(index);
+          }
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public Builder setAFKNMAJHPKC(
+            int index, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM value) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureAFKNMAJHPKCIsMutable();
+            aFKNMAJHPKC_.set(index, value);
+            onChanged();
+          } else {
+            aFKNMAJHPKCBuilder_.setMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public Builder setAFKNMAJHPKC(
+            int index, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder builderForValue) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            ensureAFKNMAJHPKCIsMutable();
+            aFKNMAJHPKC_.set(index, builderForValue.build());
+            onChanged();
+          } else {
+            aFKNMAJHPKCBuilder_.setMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public Builder addAFKNMAJHPKC(emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM value) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureAFKNMAJHPKCIsMutable();
+            aFKNMAJHPKC_.add(value);
+            onChanged();
+          } else {
+            aFKNMAJHPKCBuilder_.addMessage(value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public Builder addAFKNMAJHPKC(
+            int index, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM value) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            ensureAFKNMAJHPKCIsMutable();
+            aFKNMAJHPKC_.add(index, value);
+            onChanged();
+          } else {
+            aFKNMAJHPKCBuilder_.addMessage(index, value);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public Builder addAFKNMAJHPKC(
+            emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder builderForValue) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            ensureAFKNMAJHPKCIsMutable();
+            aFKNMAJHPKC_.add(builderForValue.build());
+            onChanged();
+          } else {
+            aFKNMAJHPKCBuilder_.addMessage(builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public Builder addAFKNMAJHPKC(
+            int index, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder builderForValue) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            ensureAFKNMAJHPKCIsMutable();
+            aFKNMAJHPKC_.add(index, builderForValue.build());
+            onChanged();
+          } else {
+            aFKNMAJHPKCBuilder_.addMessage(index, builderForValue.build());
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public Builder addAllAFKNMAJHPKC(
+            java.lang.Iterable<? extends emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM> values) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            ensureAFKNMAJHPKCIsMutable();
+            com.google.protobuf.AbstractMessageLite.Builder.addAll(
+                values, aFKNMAJHPKC_);
+            onChanged();
+          } else {
+            aFKNMAJHPKCBuilder_.addAllMessages(values);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public Builder clearAFKNMAJHPKC() {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            aFKNMAJHPKC_ = java.util.Collections.emptyList();
+            bitField0_ = (bitField0_ & ~0x00000002);
+            onChanged();
+          } else {
+            aFKNMAJHPKCBuilder_.clear();
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public Builder removeAFKNMAJHPKC(int index) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            ensureAFKNMAJHPKCIsMutable();
+            aFKNMAJHPKC_.remove(index);
+            onChanged();
+          } else {
+            aFKNMAJHPKCBuilder_.remove(index);
+          }
+          return this;
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder getAFKNMAJHPKCBuilder(
+            int index) {
+          return internalGetAFKNMAJHPKCFieldBuilder().getBuilder(index);
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKMOrBuilder getAFKNMAJHPKCOrBuilder(
+            int index) {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            return aFKNMAJHPKC_.get(index);  } else {
+            return aFKNMAJHPKCBuilder_.getMessageOrBuilder(index);
+          }
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public java.util.List<? extends emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKMOrBuilder> 
+             getAFKNMAJHPKCOrBuilderList() {
+          if (aFKNMAJHPKCBuilder_ != null) {
+            return aFKNMAJHPKCBuilder_.getMessageOrBuilderList();
+          } else {
+            return java.util.Collections.unmodifiableList(aFKNMAJHPKC_);
+          }
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder addAFKNMAJHPKCBuilder() {
+          return internalGetAFKNMAJHPKCFieldBuilder().addBuilder(
+              emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder addAFKNMAJHPKCBuilder(
+            int index) {
+          return internalGetAFKNMAJHPKCFieldBuilder().addBuilder(
+              index, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.getDefaultInstance());
+        }
+        /**
+         * <code>repeated .HOIDBIHGPKM AFKNMAJHPKC = 6;</code>
+         */
+        public java.util.List<emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder> 
+             getAFKNMAJHPKCBuilderList() {
+          return internalGetAFKNMAJHPKCFieldBuilder().getBuilderList();
+        }
+        private com.google.protobuf.RepeatedFieldBuilder<
+            emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKMOrBuilder> 
+            internalGetAFKNMAJHPKCFieldBuilder() {
+          if (aFKNMAJHPKCBuilder_ == null) {
+            aFKNMAJHPKCBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+                emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKM.Builder, emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.HOIDBIHGPKMOrBuilder>(
+                    aFKNMAJHPKC_,
+                    ((bitField0_ & 0x00000002) != 0),
+                    getParentForChildren(),
+                    isClean());
+            aFKNMAJHPKC_ = null;
+          }
+          return aFKNMAJHPKCBuilder_;
+        }
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 7;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 7;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 7;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isFinish_ ;
+        /**
+         * <code>bool is_finish = 8;</code>
+         * @return The isFinish.
+         */
+        @java.lang.Override
+        public boolean getIsFinish() {
+          return isFinish_;
+        }
+        /**
+         * <code>bool is_finish = 8;</code>
+         * @param value The isFinish to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsFinish(boolean value) {
+
+          isFinish_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_finish = 8;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsFinish() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          isFinish_ = false;
+          onChanged();
+          return this;
+        }
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 14;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 14;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 14;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000010);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_AdShootingDetailInfo.LevelInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_AdShootingDetailInfo.LevelInfoEntry)
+      private static final emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelInfoEntry>() {
+        @java.lang.Override
+        public LevelInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry> levelInfoList_;
+    /**
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> getLevelInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH getLevelInfoList(int index) {
+    public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+     * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder getLevelInfoListOrBuilder(
+    public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
     }
@@ -153,7 +1190,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(3, levelInfoList_.get(i));
+        output.writeMessage(2, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,10 +1494,10 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 26: {
-                emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH m =
+              case 18: {
+                emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.parser(),
+                        emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.parser(),
                         extensionRegistry);
                 if (levelInfoListBuilder_ == null) {
                   ensureLevelInfoListIsMutable();
@@ -469,7 +1506,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
+              } // case 18
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,22 +1524,22 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> levelInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH>(levelInfoList_);
+          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry>(levelInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder> levelInfoListBuilder_;
+          emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> getLevelInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelInfoList_);
         } else {
@@ -510,7 +1547,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,9 +1557,9 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH getLevelInfoList(int index) {
+      public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);
         } else {
@@ -530,10 +1567,10 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH value) {
+          int index, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -545,10 +1582,10 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.set(index, builderForValue.build());
@@ -559,9 +1596,9 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public Builder addLevelInfoList(emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH value) {
+      public Builder addLevelInfoList(emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -573,10 +1610,10 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH value) {
+          int index, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -588,10 +1625,10 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(
-          emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder builderForValue) {
+          emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(builderForValue.build());
@@ -602,10 +1639,10 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(index, builderForValue.build());
@@ -616,10 +1653,10 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder addAllLevelInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry> values) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1668,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +1681,7 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,16 +1694,16 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder getLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder getLevelInfoListOrBuilder(
+      public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
           int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);  } else {
@@ -674,9 +1711,9 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder> 
            getLevelInfoListOrBuilderList() {
         if (levelInfoListBuilder_ != null) {
           return levelInfoListBuilder_.getMessageOrBuilderList();
@@ -685,33 +1722,33 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder addLevelInfoListBuilder() {
+      public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.getDefaultInstance());
+            emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder addLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.getDefaultInstance());
+            index, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .JDOHCNIHDEH level_info_list = 3;</code>
+       * <code>repeated ._AdShootingDetailInfo.LevelInfoEntry level_info_list = 2;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder> 
            getLevelInfoListBuilderList() {
         return internalGetLevelInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder> 
+          emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder> 
           internalGetLevelInfoListFieldBuilder() {
         if (levelInfoListBuilder_ == null) {
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEH.Builder, emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.JDOHCNIHDEHOrBuilder>(
+              emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.AdShootingDetailInfo._AdShootingDetailInfo.LevelInfoEntryOrBuilder>(
                   levelInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +1814,11 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__AdShootingDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__AdShootingDetailInfo_LevelInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__AdShootingDetailInfo_LevelInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,15 +1828,19 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_AdShootingDetailInfo.proto\032\021JDOHCNIHD" +
-      "EH.proto\">\n\025_AdShootingDetailInfo\022%\n\017lev" +
-      "el_info_list\030\003 \003(\0132\014.JDOHCNIHDEHB\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "\n\033_AdShootingDetailInfo.proto\032\021HOIDBIHGP" +
+      "KM.proto\"\327\001\n\025_AdShootingDetailInfo\022>\n\017le" +
+      "vel_info_list\030\002 \003(\0132%._AdShootingDetailI" +
+      "nfo.LevelInfoEntry\032~\n\016LevelInfoEntry\022\023\n\013" +
+      "MLEPDMMGPFE\030\003 \001(\010\022!\n\013AFKNMAJHPKC\030\006 \003(\0132\014" +
+      ".HOIDBIHGPKM\022\020\n\010level_id\030\007 \001(\r\022\021\n\tis_fin" +
+      "ish\030\010 \001(\010\022\017\n\007is_open\030\016 \001(\010B\033\n\031emu.grassc" +
+      "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.getDescriptor(),
         });
     internal_static__AdShootingDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -802,8 +1848,14 @@ public final class AdShootingDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AdShootingDetailInfo_descriptor,
         new java.lang.String[] { "LevelInfoList", });
+    internal_static__AdShootingDetailInfo_LevelInfoEntry_descriptor =
+      internal_static__AdShootingDetailInfo_descriptor.getNestedType(0);
+    internal_static__AdShootingDetailInfo_LevelInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__AdShootingDetailInfo_LevelInfoEntry_descriptor,
+        new java.lang.String[] { "MLEPDMMGPFE", "AFKNMAJHPKC", "LevelId", "IsFinish", "IsOpen", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.JDOHCNIHDEHOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.HOIDBIHGPKMOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

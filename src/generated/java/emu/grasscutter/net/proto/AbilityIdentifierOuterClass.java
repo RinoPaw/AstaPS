@@ -31,45 +31,45 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 1;</code>
-     * @return The enum numeric value on the wire for fPDAONBEBHK.
+     * <code>uint32 modifier_owner_id = 2;</code>
+     * @return The modifierOwnerId.
      */
-    int getFPDAONBEBHKValue();
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 1;</code>
-     * @return The fPDAONBEBHK.
-     */
-    emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM getFPDAONBEBHK();
+    int getModifierOwnerId();
 
     /**
-     * <code>int32 local_id = 8;</code>
-     * @return The localId.
+     * <code>.AbilityModifierType modifier_type = 4;</code>
+     * @return The enum numeric value on the wire for modifierType.
      */
-    int getLocalId();
+    int getModifierTypeValue();
+    /**
+     * <code>.AbilityModifierType modifier_type = 4;</code>
+     * @return The modifierType.
+     */
+    emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType getModifierType();
 
     /**
-     * <code>uint32 NBHCDKPBBOI = 20001;</code>
-     * @return The nBHCDKPBBOI.
+     * <code>uint32 ability_caster_id = 5;</code>
+     * @return The abilityCasterId.
      */
-    int getNBHCDKPBBOI();
+    int getAbilityCasterId();
 
     /**
-     * <code>uint32 DLLKGHINFBJ = 20002;</code>
-     * @return The dLLKGHINFBJ.
+     * <code>uint32 instanced_ability_id = 9;</code>
+     * @return The instancedAbilityId.
      */
-    int getDLLKGHINFBJ();
+    int getInstancedAbilityId();
 
     /**
-     * <code>uint32 instanced_modifier_id = 11;</code>
+     * <code>uint32 instanced_modifier_id = 12;</code>
      * @return The instancedModifierId.
      */
     int getInstancedModifierId();
 
     /**
-     * <code>uint32 instanced_ability_id = 7;</code>
-     * @return The instancedAbilityId.
+     * <code>int32 local_id = 15;</code>
+     * @return The localId.
      */
-    int getInstancedAbilityId();
+    int getLocalId();
   }
   /**
    * Protobuf type {@code AbilityIdentifier}
@@ -93,7 +93,7 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
       super(builder);
     }
     private AbilityIdentifier() {
-      fPDAONBEBHK_ = 0;
+      modifierType_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,61 +114,61 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.class, emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.Builder.class);
     }
 
-    public static final int FPDAONBEBHK_FIELD_NUMBER = 1;
-    private int fPDAONBEBHK_ = 0;
+    public static final int MODIFIER_OWNER_ID_FIELD_NUMBER = 2;
+    private int modifierOwnerId_ = 0;
     /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 1;</code>
-     * @return The enum numeric value on the wire for fPDAONBEBHK.
-     */
-    @java.lang.Override public int getFPDAONBEBHKValue() {
-      return fPDAONBEBHK_;
-    }
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 1;</code>
-     * @return The fPDAONBEBHK.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM getFPDAONBEBHK() {
-      emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM result = emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.forNumber(fPDAONBEBHK_);
-      return result == null ? emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.UNRECOGNIZED : result;
-    }
-
-    public static final int LOCAL_ID_FIELD_NUMBER = 8;
-    private int localId_ = 0;
-    /**
-     * <code>int32 local_id = 8;</code>
-     * @return The localId.
+     * <code>uint32 modifier_owner_id = 2;</code>
+     * @return The modifierOwnerId.
      */
     @java.lang.Override
-    public int getLocalId() {
-      return localId_;
+    public int getModifierOwnerId() {
+      return modifierOwnerId_;
     }
 
-    public static final int NBHCDKPBBOI_FIELD_NUMBER = 20001;
-    private int nBHCDKPBBOI_ = 0;
+    public static final int MODIFIER_TYPE_FIELD_NUMBER = 4;
+    private int modifierType_ = 0;
     /**
-     * <code>uint32 NBHCDKPBBOI = 20001;</code>
-     * @return The nBHCDKPBBOI.
+     * <code>.AbilityModifierType modifier_type = 4;</code>
+     * @return The enum numeric value on the wire for modifierType.
+     */
+    @java.lang.Override public int getModifierTypeValue() {
+      return modifierType_;
+    }
+    /**
+     * <code>.AbilityModifierType modifier_type = 4;</code>
+     * @return The modifierType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType getModifierType() {
+      emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType result = emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.forNumber(modifierType_);
+      return result == null ? emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.UNRECOGNIZED : result;
+    }
+
+    public static final int ABILITY_CASTER_ID_FIELD_NUMBER = 5;
+    private int abilityCasterId_ = 0;
+    /**
+     * <code>uint32 ability_caster_id = 5;</code>
+     * @return The abilityCasterId.
      */
     @java.lang.Override
-    public int getNBHCDKPBBOI() {
-      return nBHCDKPBBOI_;
+    public int getAbilityCasterId() {
+      return abilityCasterId_;
     }
 
-    public static final int DLLKGHINFBJ_FIELD_NUMBER = 20002;
-    private int dLLKGHINFBJ_ = 0;
+    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 9;
+    private int instancedAbilityId_ = 0;
     /**
-     * <code>uint32 DLLKGHINFBJ = 20002;</code>
-     * @return The dLLKGHINFBJ.
+     * <code>uint32 instanced_ability_id = 9;</code>
+     * @return The instancedAbilityId.
      */
     @java.lang.Override
-    public int getDLLKGHINFBJ() {
-      return dLLKGHINFBJ_;
+    public int getInstancedAbilityId() {
+      return instancedAbilityId_;
     }
 
-    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 11;
+    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 12;
     private int instancedModifierId_ = 0;
     /**
-     * <code>uint32 instanced_modifier_id = 11;</code>
+     * <code>uint32 instanced_modifier_id = 12;</code>
      * @return The instancedModifierId.
      */
     @java.lang.Override
@@ -176,15 +176,15 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
       return instancedModifierId_;
     }
 
-    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 7;
-    private int instancedAbilityId_ = 0;
+    public static final int LOCAL_ID_FIELD_NUMBER = 15;
+    private int localId_ = 0;
     /**
-     * <code>uint32 instanced_ability_id = 7;</code>
-     * @return The instancedAbilityId.
+     * <code>int32 local_id = 15;</code>
+     * @return The localId.
      */
     @java.lang.Override
-    public int getInstancedAbilityId() {
-      return instancedAbilityId_;
+    public int getLocalId() {
+      return localId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -201,51 +201,51 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (fPDAONBEBHK_ != emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.LJGEHMILKEM_NORMAL.getNumber()) {
-        output.writeEnum(1, fPDAONBEBHK_);
+      if (modifierOwnerId_ != 0) {
+        output.writeUInt32(2, modifierOwnerId_);
+      }
+      if (modifierType_ != emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.AbilityModifierType_NORMAL.getNumber()) {
+        output.writeEnum(4, modifierType_);
+      }
+      if (abilityCasterId_ != 0) {
+        output.writeUInt32(5, abilityCasterId_);
       }
       if (instancedAbilityId_ != 0) {
-        output.writeUInt32(7, instancedAbilityId_);
-      }
-      if (localId_ != 0) {
-        output.writeInt32(8, localId_);
+        output.writeUInt32(9, instancedAbilityId_);
       }
       if (instancedModifierId_ != 0) {
-        output.writeUInt32(11, instancedModifierId_);
+        output.writeUInt32(12, instancedModifierId_);
       }
-      if (nBHCDKPBBOI_ != 0) {
-        output.writeUInt32(20001, nBHCDKPBBOI_);
-      }
-      if (dLLKGHINFBJ_ != 0) {
-        output.writeUInt32(20002, dLLKGHINFBJ_);
+      if (localId_ != 0) {
+        output.writeInt32(15, localId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (fPDAONBEBHK_ != emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.LJGEHMILKEM_NORMAL.getNumber()) {
+      if (modifierOwnerId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, fPDAONBEBHK_);
+          .computeUInt32Size(2, modifierOwnerId_);
+      }
+      if (modifierType_ != emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.AbilityModifierType_NORMAL.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(4, modifierType_);
+      }
+      if (abilityCasterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, abilityCasterId_);
       }
       if (instancedAbilityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, instancedAbilityId_);
-      }
-      if (localId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, localId_);
+          .computeUInt32Size(9, instancedAbilityId_);
       }
       if (instancedModifierId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, instancedModifierId_);
+          .computeUInt32Size(12, instancedModifierId_);
       }
-      if (nBHCDKPBBOI_ != 0) {
+      if (localId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, nBHCDKPBBOI_);
-      }
-      if (dLLKGHINFBJ_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, dLLKGHINFBJ_);
+          .computeInt32Size(15, localId_);
       }
       return size;
     }
@@ -271,17 +271,17 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier other = (emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier) obj;
 
-      if (fPDAONBEBHK_ != other.fPDAONBEBHK_) return false;
-      if (getLocalId()
-          != other.getLocalId()) return false;
-      if (getNBHCDKPBBOI()
-          != other.getNBHCDKPBBOI()) return false;
-      if (getDLLKGHINFBJ()
-          != other.getDLLKGHINFBJ()) return false;
-      if (getInstancedModifierId()
-          != other.getInstancedModifierId()) return false;
+      if (getModifierOwnerId()
+          != other.getModifierOwnerId()) return false;
+      if (modifierType_ != other.modifierType_) return false;
+      if (getAbilityCasterId()
+          != other.getAbilityCasterId()) return false;
       if (getInstancedAbilityId()
           != other.getInstancedAbilityId()) return false;
+      if (getInstancedModifierId()
+          != other.getInstancedModifierId()) return false;
+      if (getLocalId()
+          != other.getLocalId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -293,18 +293,18 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FPDAONBEBHK_FIELD_NUMBER;
-      hash = (53 * hash) + fPDAONBEBHK_;
-      hash = (37 * hash) + LOCAL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLocalId();
-      hash = (37 * hash) + NBHCDKPBBOI_FIELD_NUMBER;
-      hash = (53 * hash) + getNBHCDKPBBOI();
-      hash = (37 * hash) + DLLKGHINFBJ_FIELD_NUMBER;
-      hash = (53 * hash) + getDLLKGHINFBJ();
-      hash = (37 * hash) + INSTANCED_MODIFIER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getInstancedModifierId();
+      hash = (37 * hash) + MODIFIER_OWNER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getModifierOwnerId();
+      hash = (37 * hash) + MODIFIER_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + modifierType_;
+      hash = (37 * hash) + ABILITY_CASTER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAbilityCasterId();
       hash = (37 * hash) + INSTANCED_ABILITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getInstancedAbilityId();
+      hash = (37 * hash) + INSTANCED_MODIFIER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getInstancedModifierId();
+      hash = (37 * hash) + LOCAL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLocalId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -436,12 +436,12 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fPDAONBEBHK_ = 0;
-        localId_ = 0;
-        nBHCDKPBBOI_ = 0;
-        dLLKGHINFBJ_ = 0;
-        instancedModifierId_ = 0;
+        modifierOwnerId_ = 0;
+        modifierType_ = 0;
+        abilityCasterId_ = 0;
         instancedAbilityId_ = 0;
+        instancedModifierId_ = 0;
+        localId_ = 0;
         return this;
       }
 
@@ -476,22 +476,22 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.fPDAONBEBHK_ = fPDAONBEBHK_;
+          result.modifierOwnerId_ = modifierOwnerId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.localId_ = localId_;
+          result.modifierType_ = modifierType_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.nBHCDKPBBOI_ = nBHCDKPBBOI_;
+          result.abilityCasterId_ = abilityCasterId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.dLLKGHINFBJ_ = dLLKGHINFBJ_;
+          result.instancedAbilityId_ = instancedAbilityId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.instancedModifierId_ = instancedModifierId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.instancedAbilityId_ = instancedAbilityId_;
+          result.localId_ = localId_;
         }
       }
 
@@ -507,23 +507,23 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier other) {
         if (other == emu.grasscutter.net.proto.AbilityIdentifierOuterClass.AbilityIdentifier.getDefaultInstance()) return this;
-        if (other.fPDAONBEBHK_ != 0) {
-          setFPDAONBEBHKValue(other.getFPDAONBEBHKValue());
+        if (other.getModifierOwnerId() != 0) {
+          setModifierOwnerId(other.getModifierOwnerId());
         }
-        if (other.getLocalId() != 0) {
-          setLocalId(other.getLocalId());
+        if (other.modifierType_ != 0) {
+          setModifierTypeValue(other.getModifierTypeValue());
         }
-        if (other.getNBHCDKPBBOI() != 0) {
-          setNBHCDKPBBOI(other.getNBHCDKPBBOI());
+        if (other.getAbilityCasterId() != 0) {
+          setAbilityCasterId(other.getAbilityCasterId());
         }
-        if (other.getDLLKGHINFBJ() != 0) {
-          setDLLKGHINFBJ(other.getDLLKGHINFBJ());
+        if (other.getInstancedAbilityId() != 0) {
+          setInstancedAbilityId(other.getInstancedAbilityId());
         }
         if (other.getInstancedModifierId() != 0) {
           setInstancedModifierId(other.getInstancedModifierId());
         }
-        if (other.getInstancedAbilityId() != 0) {
-          setInstancedAbilityId(other.getInstancedAbilityId());
+        if (other.getLocalId() != 0) {
+          setLocalId(other.getLocalId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -549,36 +549,36 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 8: {
-                fPDAONBEBHK_ = input.readEnum();
+              case 16: {
+                modifierOwnerId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 56: {
-                instancedAbilityId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 56
-              case 64: {
-                localId_ = input.readInt32();
+              } // case 16
+              case 32: {
+                modifierType_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 88: {
+              } // case 32
+              case 40: {
+                abilityCasterId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 72: {
+                instancedAbilityId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 96: {
                 instancedModifierId_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 88
-              case 160008: {
-                nBHCDKPBBOI_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              } // case 96
+              case 120: {
+                localId_ = input.readInt32();
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 160008
-              case 160016: {
-                dLLKGHINFBJ_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160016
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -596,157 +596,157 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int fPDAONBEBHK_ = 0;
+      private int modifierOwnerId_ ;
       /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 1;</code>
-       * @return The enum numeric value on the wire for fPDAONBEBHK.
-       */
-      @java.lang.Override public int getFPDAONBEBHKValue() {
-        return fPDAONBEBHK_;
-      }
-      /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 1;</code>
-       * @param value The enum numeric value on the wire for fPDAONBEBHK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFPDAONBEBHKValue(int value) {
-        fPDAONBEBHK_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 1;</code>
-       * @return The fPDAONBEBHK.
+       * <code>uint32 modifier_owner_id = 2;</code>
+       * @return The modifierOwnerId.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM getFPDAONBEBHK() {
-        emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM result = emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.forNumber(fPDAONBEBHK_);
-        return result == null ? emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.UNRECOGNIZED : result;
+      public int getModifierOwnerId() {
+        return modifierOwnerId_;
       }
       /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 1;</code>
-       * @param value The fPDAONBEBHK to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>uint32 modifier_owner_id = 2;</code>
+       * @param value The modifierOwnerId to set.
        * @return This builder for chaining.
        */
-      public Builder setFPDAONBEBHK(emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM value) {
-        java.util.Objects.requireNonNull(value);
+      public Builder setModifierOwnerId(int value) {
+
+        modifierOwnerId_ = value;
         bitField0_ |= 0x00000001;
-        fPDAONBEBHK_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 1;</code>
+       * <code>uint32 modifier_owner_id = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFPDAONBEBHK() {
+      public Builder clearModifierOwnerId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        fPDAONBEBHK_ = 0;
+        modifierOwnerId_ = 0;
         onChanged();
         return this;
       }
 
-      private int localId_ ;
+      private int modifierType_ = 0;
       /**
-       * <code>int32 local_id = 8;</code>
-       * @return The localId.
+       * <code>.AbilityModifierType modifier_type = 4;</code>
+       * @return The enum numeric value on the wire for modifierType.
        */
-      @java.lang.Override
-      public int getLocalId() {
-        return localId_;
+      @java.lang.Override public int getModifierTypeValue() {
+        return modifierType_;
       }
       /**
-       * <code>int32 local_id = 8;</code>
-       * @param value The localId to set.
+       * <code>.AbilityModifierType modifier_type = 4;</code>
+       * @param value The enum numeric value on the wire for modifierType to set.
        * @return This builder for chaining.
        */
-      public Builder setLocalId(int value) {
-
-        localId_ = value;
+      public Builder setModifierTypeValue(int value) {
+        modifierType_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 local_id = 8;</code>
+       * <code>.AbilityModifierType modifier_type = 4;</code>
+       * @return The modifierType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType getModifierType() {
+        emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType result = emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.forNumber(modifierType_);
+        return result == null ? emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.AbilityModifierType modifier_type = 4;</code>
+       * @param value The modifierType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearLocalId() {
+      public Builder setModifierType(emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        modifierType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityModifierType modifier_type = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearModifierType() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        localId_ = 0;
+        modifierType_ = 0;
         onChanged();
         return this;
       }
 
-      private int nBHCDKPBBOI_ ;
+      private int abilityCasterId_ ;
       /**
-       * <code>uint32 NBHCDKPBBOI = 20001;</code>
-       * @return The nBHCDKPBBOI.
+       * <code>uint32 ability_caster_id = 5;</code>
+       * @return The abilityCasterId.
        */
       @java.lang.Override
-      public int getNBHCDKPBBOI() {
-        return nBHCDKPBBOI_;
+      public int getAbilityCasterId() {
+        return abilityCasterId_;
       }
       /**
-       * <code>uint32 NBHCDKPBBOI = 20001;</code>
-       * @param value The nBHCDKPBBOI to set.
+       * <code>uint32 ability_caster_id = 5;</code>
+       * @param value The abilityCasterId to set.
        * @return This builder for chaining.
        */
-      public Builder setNBHCDKPBBOI(int value) {
+      public Builder setAbilityCasterId(int value) {
 
-        nBHCDKPBBOI_ = value;
+        abilityCasterId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 NBHCDKPBBOI = 20001;</code>
+       * <code>uint32 ability_caster_id = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNBHCDKPBBOI() {
+      public Builder clearAbilityCasterId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        nBHCDKPBBOI_ = 0;
+        abilityCasterId_ = 0;
         onChanged();
         return this;
       }
 
-      private int dLLKGHINFBJ_ ;
+      private int instancedAbilityId_ ;
       /**
-       * <code>uint32 DLLKGHINFBJ = 20002;</code>
-       * @return The dLLKGHINFBJ.
+       * <code>uint32 instanced_ability_id = 9;</code>
+       * @return The instancedAbilityId.
        */
       @java.lang.Override
-      public int getDLLKGHINFBJ() {
-        return dLLKGHINFBJ_;
+      public int getInstancedAbilityId() {
+        return instancedAbilityId_;
       }
       /**
-       * <code>uint32 DLLKGHINFBJ = 20002;</code>
-       * @param value The dLLKGHINFBJ to set.
+       * <code>uint32 instanced_ability_id = 9;</code>
+       * @param value The instancedAbilityId to set.
        * @return This builder for chaining.
        */
-      public Builder setDLLKGHINFBJ(int value) {
+      public Builder setInstancedAbilityId(int value) {
 
-        dLLKGHINFBJ_ = value;
+        instancedAbilityId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DLLKGHINFBJ = 20002;</code>
+       * <code>uint32 instanced_ability_id = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDLLKGHINFBJ() {
+      public Builder clearInstancedAbilityId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        dLLKGHINFBJ_ = 0;
+        instancedAbilityId_ = 0;
         onChanged();
         return this;
       }
 
       private int instancedModifierId_ ;
       /**
-       * <code>uint32 instanced_modifier_id = 11;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @return The instancedModifierId.
        */
       @java.lang.Override
@@ -754,7 +754,7 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
         return instancedModifierId_;
       }
       /**
-       * <code>uint32 instanced_modifier_id = 11;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @param value The instancedModifierId to set.
        * @return This builder for chaining.
        */
@@ -766,7 +766,7 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 instanced_modifier_id = 11;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearInstancedModifierId() {
@@ -776,34 +776,34 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
         return this;
       }
 
-      private int instancedAbilityId_ ;
+      private int localId_ ;
       /**
-       * <code>uint32 instanced_ability_id = 7;</code>
-       * @return The instancedAbilityId.
+       * <code>int32 local_id = 15;</code>
+       * @return The localId.
        */
       @java.lang.Override
-      public int getInstancedAbilityId() {
-        return instancedAbilityId_;
+      public int getLocalId() {
+        return localId_;
       }
       /**
-       * <code>uint32 instanced_ability_id = 7;</code>
-       * @param value The instancedAbilityId to set.
+       * <code>int32 local_id = 15;</code>
+       * @param value The localId to set.
        * @return This builder for chaining.
        */
-      public Builder setInstancedAbilityId(int value) {
+      public Builder setLocalId(int value) {
 
-        instancedAbilityId_ = value;
+        localId_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 instanced_ability_id = 7;</code>
+       * <code>int32 local_id = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearInstancedAbilityId() {
+      public Builder clearLocalId() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        instancedAbilityId_ = 0;
+        localId_ = 0;
         onChanged();
         return this;
       }
@@ -873,27 +873,28 @@ public final class AbilityIdentifierOuterClass extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027AbilityIdentifier.proto\032\021LJGEHMILKEM.p" +
-      "roto\"\263\001\n\021AbilityIdentifier\022!\n\013FPDAONBEBH" +
-      "K\030\001 \001(\0162\014.LJGEHMILKEM\022\020\n\010local_id\030\010 \001(\005\022" +
-      "\025\n\013NBHCDKPBBOI\030\241\234\001 \001(\r\022\025\n\013DLLKGHINFBJ\030\242\234" +
-      "\001 \001(\r\022\035\n\025instanced_modifier_id\030\013 \001(\r\022\034\n\024" +
-      "instanced_ability_id\030\007 \001(\rB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "\n\027AbilityIdentifier.proto\032\031AbilityModifi" +
+      "erType.proto\"\305\001\n\021AbilityIdentifier\022\031\n\021mo" +
+      "difier_owner_id\030\002 \001(\r\022+\n\rmodifier_type\030\004" +
+      " \001(\0162\024.AbilityModifierType\022\031\n\021ability_ca" +
+      "ster_id\030\005 \001(\r\022\034\n\024instanced_ability_id\030\t " +
+      "\001(\r\022\035\n\025instanced_modifier_id\030\014 \001(\r\022\020\n\010lo" +
+      "cal_id\030\017 \001(\005B\033\n\031emu.grasscutter.net.prot" +
+      "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.getDescriptor(),
         });
     internal_static_AbilityIdentifier_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_AbilityIdentifier_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AbilityIdentifier_descriptor,
-        new java.lang.String[] { "FPDAONBEBHK", "LocalId", "NBHCDKPBBOI", "DLLKGHINFBJ", "InstancedModifierId", "InstancedAbilityId", });
+        new java.lang.String[] { "ModifierOwnerId", "ModifierType", "AbilityCasterId", "InstancedAbilityId", "InstancedModifierId", "LocalId", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AdventurerStatueDriftBottleCardDetail.proto";
+
+// CmdId: 3395
+message _AdventurerStatueThrowDriftBottleReq {
+  _AdventurerStatueDriftBottleCardDetail _drift_bottle_card_detail = 1;
+  uint32 _drift_bottle_card_time = 10;
+}

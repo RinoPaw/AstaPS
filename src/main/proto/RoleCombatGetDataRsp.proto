@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatBattleData.proto";
+import "RoleCombatBriefData.proto";
+
+// CmdId: 3003
+message RoleCombatGetDataRsp {
+  RoleCombatBriefData _combat_detail = 1;
+  int32 retcode = 5;
+  RoleCombatBattleData _battle_data = 7;
+}

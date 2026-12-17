@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 22845
 message PlayerPropChangeNotify {
-  uint32 prop_type = 5;
-  uint32 prop_delta = 7;
+  uint32 prop_delta = 4;
+  uint32 prop_type = 12;
 }

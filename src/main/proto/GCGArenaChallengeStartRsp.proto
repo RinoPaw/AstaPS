@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGArenaInfo.proto";
+
+// CmdId: 6378
+message GCGArenaChallengeStartRsp {
+  GCGArenaInfo arena_info = 12;
+  int32 retcode = 13;
+}

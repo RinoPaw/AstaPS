@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message HomeExchangeWoodInfo {
+  uint32 MHGBBALLLOG = 4;
+  uint32 exchange_limit = 5;
+  fixed32 next_refresh_time = 10;
+  uint32 FJEFLFODENL = 12;
+}

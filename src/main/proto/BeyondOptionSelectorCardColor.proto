@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondOptionSelectorCardColor {
+  BeyondOptionSelectorCardColor_WHITE = 0;
+  BeyondOptionSelectorCardColor_GREEN = 1;
+  BeyondOptionSelectorCardColor_BLUE = 2;
+  BeyondOptionSelectorCardColor_PURPLE = 3;
+  BeyondOptionSelectorCardColor_ORANGE = 4;
+  BeyondOptionSelectorCardColor_GRAY = 5;
+  BeyondOptionSelectorCardColor_BROWN = 6;
+  BeyondOptionSelectorCardColor_BLACK = 7;
+  BeyondOptionSelectorCardColor_RED = 9;
+}

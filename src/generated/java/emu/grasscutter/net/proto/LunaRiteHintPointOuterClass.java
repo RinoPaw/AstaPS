@@ -31,6 +31,18 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 index = 1;</code>
+     * @return The index.
+     */
+    int getIndex();
+
+    /**
+     * <code>uint32 area_id = 2;</code>
+     * @return The areaId.
+     */
+    int getAreaId();
+
+    /**
      * <code>.Vector pos = 3;</code>
      * @return Whether the pos field is set.
      */
@@ -44,18 +56,6 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
      * <code>.Vector pos = 3;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
-
-    /**
-     * <code>uint32 index = 1;</code>
-     * @return The index.
-     */
-    int getIndex();
-
-    /**
-     * <code>uint32 area_id = 2;</code>
-     * @return The areaId.
-     */
-    int getAreaId();
 
     /**
      * <code>.LunaRiteHintPointType type = 4;</code>
@@ -112,6 +112,28 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
+    public static final int INDEX_FIELD_NUMBER = 1;
+    private int index_ = 0;
+    /**
+     * <code>uint32 index = 1;</code>
+     * @return The index.
+     */
+    @java.lang.Override
+    public int getIndex() {
+      return index_;
+    }
+
+    public static final int AREA_ID_FIELD_NUMBER = 2;
+    private int areaId_ = 0;
+    /**
+     * <code>uint32 area_id = 2;</code>
+     * @return The areaId.
+     */
+    @java.lang.Override
+    public int getAreaId() {
+      return areaId_;
+    }
+
     public static final int POS_FIELD_NUMBER = 3;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
@@ -136,28 +158,6 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-
-    public static final int INDEX_FIELD_NUMBER = 1;
-    private int index_ = 0;
-    /**
-     * <code>uint32 index = 1;</code>
-     * @return The index.
-     */
-    @java.lang.Override
-    public int getIndex() {
-      return index_;
-    }
-
-    public static final int AREA_ID_FIELD_NUMBER = 2;
-    private int areaId_ = 0;
-    /**
-     * <code>uint32 area_id = 2;</code>
-     * @return The areaId.
-     */
-    @java.lang.Override
-    public int getAreaId() {
-      return areaId_;
     }
 
     public static final int TYPE_FIELD_NUMBER = 4;
@@ -248,15 +248,15 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint other = (emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint) obj;
 
+      if (getIndex()
+          != other.getIndex()) return false;
+      if (getAreaId()
+          != other.getAreaId()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (getIndex()
-          != other.getIndex()) return false;
-      if (getAreaId()
-          != other.getAreaId()) return false;
       if (type_ != other.type_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -269,14 +269,14 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasPos()) {
-        hash = (37 * hash) + POS_FIELD_NUMBER;
-        hash = (53 * hash) + getPos().hashCode();
-      }
       hash = (37 * hash) + INDEX_FIELD_NUMBER;
       hash = (53 * hash) + getIndex();
       hash = (37 * hash) + AREA_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAreaId();
+      if (hasPos()) {
+        hash = (37 * hash) + POS_FIELD_NUMBER;
+        hash = (53 * hash) + getPos().hashCode();
+      }
       hash = (37 * hash) + TYPE_FIELD_NUMBER;
       hash = (53 * hash) + type_;
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -416,13 +416,13 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        index_ = 0;
+        areaId_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        index_ = 0;
-        areaId_ = 0;
         type_ = 0;
         return this;
       }
@@ -457,18 +457,18 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
 
       private void buildPartial0(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.index_ = index_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.areaId_ = areaId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.index_ = index_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.areaId_ = areaId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.type_ = type_;
@@ -488,14 +488,14 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint other) {
         if (other == emu.grasscutter.net.proto.LunaRiteHintPointOuterClass.LunaRiteHintPoint.getDefaultInstance()) return this;
-        if (other.hasPos()) {
-          mergePos(other.getPos());
-        }
         if (other.getIndex() != 0) {
           setIndex(other.getIndex());
         }
         if (other.getAreaId() != 0) {
           setAreaId(other.getAreaId());
+        }
+        if (other.hasPos()) {
+          mergePos(other.getPos());
         }
         if (other.type_ != 0) {
           setTypeValue(other.getTypeValue());
@@ -526,19 +526,19 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
                 break;
               case 8: {
                 index_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 areaId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 32: {
@@ -563,6 +563,70 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
+      private int index_ ;
+      /**
+       * <code>uint32 index = 1;</code>
+       * @return The index.
+       */
+      @java.lang.Override
+      public int getIndex() {
+        return index_;
+      }
+      /**
+       * <code>uint32 index = 1;</code>
+       * @param value The index to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIndex(int value) {
+
+        index_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 index = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIndex() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        index_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int areaId_ ;
+      /**
+       * <code>uint32 area_id = 2;</code>
+       * @return The areaId.
+       */
+      @java.lang.Override
+      public int getAreaId() {
+        return areaId_;
+      }
+      /**
+       * <code>uint32 area_id = 2;</code>
+       * @param value The areaId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAreaId(int value) {
+
+        areaId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 area_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAreaId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        areaId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
@@ -571,7 +635,7 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.Vector pos = 3;</code>
@@ -594,7 +658,7 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -608,7 +672,7 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -617,7 +681,7 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -628,7 +692,7 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -637,7 +701,7 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
        * <code>.Vector pos = 3;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -650,7 +714,7 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
        * <code>.Vector pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -680,70 +744,6 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
           pos_ = null;
         }
         return posBuilder_;
-      }
-
-      private int index_ ;
-      /**
-       * <code>uint32 index = 1;</code>
-       * @return The index.
-       */
-      @java.lang.Override
-      public int getIndex() {
-        return index_;
-      }
-      /**
-       * <code>uint32 index = 1;</code>
-       * @param value The index to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIndex(int value) {
-
-        index_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 index = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIndex() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        index_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int areaId_ ;
-      /**
-       * <code>uint32 area_id = 2;</code>
-       * @return The areaId.
-       */
-      @java.lang.Override
-      public int getAreaId() {
-        return areaId_;
-      }
-      /**
-       * <code>uint32 area_id = 2;</code>
-       * @param value The areaId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAreaId(int value) {
-
-        areaId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 area_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAreaId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        areaId_ = 0;
-        onChanged();
-        return this;
       }
 
       private int type_ = 0;
@@ -865,8 +865,8 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\027LunaRiteHintPoint.proto\032\033LunaRiteHintP" +
       "ointType.proto\032\014Vector.proto\"o\n\021LunaRite" +
-      "HintPoint\022\024\n\003pos\030\003 \001(\0132\007.Vector\022\r\n\005index" +
-      "\030\001 \001(\r\022\017\n\007area_id\030\002 \001(\r\022$\n\004type\030\004 \001(\0162\026." +
+      "HintPoint\022\r\n\005index\030\001 \001(\r\022\017\n\007area_id\030\002 \001(" +
+      "\r\022\024\n\003pos\030\003 \001(\0132\007.Vector\022$\n\004type\030\004 \001(\0162\026." +
       "LunaRiteHintPointTypeB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
@@ -881,7 +881,7 @@ public final class LunaRiteHintPointOuterClass extends com.google.protobuf.Gener
     internal_static_LunaRiteHintPoint_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LunaRiteHintPoint_descriptor,
-        new java.lang.String[] { "Pos", "Index", "AreaId", "Type", });
+        new java.lang.String[] { "Index", "AreaId", "Pos", "Type", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.LunaRiteHintPointTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();

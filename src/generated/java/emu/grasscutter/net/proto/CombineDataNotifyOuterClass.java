@@ -31,23 +31,27 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 combine_id_list = 11;</code>
+     * <code>repeated uint32 combine_id_list = 15;</code>
      * @return A list containing the combineIdList.
      */
     java.util.List<java.lang.Integer> getCombineIdListList();
     /**
-     * <code>repeated uint32 combine_id_list = 11;</code>
+     * <code>repeated uint32 combine_id_list = 15;</code>
      * @return The count of combineIdList.
      */
     int getCombineIdListCount();
     /**
-     * <code>repeated uint32 combine_id_list = 11;</code>
+     * <code>repeated uint32 combine_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The combineIdList at the given index.
      */
     int getCombineIdList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 2011
+   * </pre>
+   *
    * Protobuf type {@code CombineDataNotify}
    */
   public static final class CombineDataNotify extends
@@ -90,12 +94,12 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.CombineDataNotifyOuterClass.CombineDataNotify.class, emu.grasscutter.net.proto.CombineDataNotifyOuterClass.CombineDataNotify.Builder.class);
     }
 
-    public static final int COMBINE_ID_LIST_FIELD_NUMBER = 11;
+    public static final int COMBINE_ID_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList combineIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 combine_id_list = 11;</code>
+     * <code>repeated uint32 combine_id_list = 15;</code>
      * @return A list containing the combineIdList.
      */
     @java.lang.Override
@@ -104,14 +108,14 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
       return combineIdList_;
     }
     /**
-     * <code>repeated uint32 combine_id_list = 11;</code>
+     * <code>repeated uint32 combine_id_list = 15;</code>
      * @return The count of combineIdList.
      */
     public int getCombineIdListCount() {
       return combineIdList_.size();
     }
     /**
-     * <code>repeated uint32 combine_id_list = 11;</code>
+     * <code>repeated uint32 combine_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The combineIdList at the given index.
      */
@@ -136,7 +140,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
                         throws java.io.IOException {
       getSerializedSize();
       if (getCombineIdListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(combineIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < combineIdList_.size(); i++) {
@@ -299,6 +303,10 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2011
+     * </pre>
+     *
      * Protobuf type {@code CombineDataNotify}
      */
     public static final class Builder extends
@@ -419,13 +427,13 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 88: {
+              case 120: {
                 int v = input.readUInt32();
                 ensureCombineIdListIsMutable();
                 combineIdList_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 120
+              case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureCombineIdListIsMutable();
@@ -434,7 +442,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +468,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 combine_id_list = 11;</code>
+       * <code>repeated uint32 combine_id_list = 15;</code>
        * @return A list containing the combineIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +477,14 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
         return combineIdList_;
       }
       /**
-       * <code>repeated uint32 combine_id_list = 11;</code>
+       * <code>repeated uint32 combine_id_list = 15;</code>
        * @return The count of combineIdList.
        */
       public int getCombineIdListCount() {
         return combineIdList_.size();
       }
       /**
-       * <code>repeated uint32 combine_id_list = 11;</code>
+       * <code>repeated uint32 combine_id_list = 15;</code>
        * @param index The index of the element to return.
        * @return The combineIdList at the given index.
        */
@@ -484,7 +492,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
         return combineIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 combine_id_list = 11;</code>
+       * <code>repeated uint32 combine_id_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The combineIdList to set.
        * @return This builder for chaining.
@@ -499,7 +507,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 combine_id_list = 11;</code>
+       * <code>repeated uint32 combine_id_list = 15;</code>
        * @param value The combineIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +520,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 combine_id_list = 11;</code>
+       * <code>repeated uint32 combine_id_list = 15;</code>
        * @param values The combineIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated uint32 combine_id_list = 11;</code>
+       * <code>repeated uint32 combine_id_list = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearCombineIdList() {
@@ -602,7 +610,7 @@ public final class CombineDataNotifyOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027CombineDataNotify.proto\",\n\021CombineData" +
-      "Notify\022\027\n\017combine_id_list\030\013 \003(\rB\033\n\031emu.g" +
+      "Notify\022\027\n\017combine_id_list\030\017 \003(\rB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

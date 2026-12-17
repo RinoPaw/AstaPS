@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BEKADGHINBF.proto";
+import "FOCEOBEOJIC.proto";
+import "IGAFDFCBADN.proto";
+import "NLEBBGPNCCK.proto";
+
+message JMHNOKPGDGP {
+  bool is_started = 2;
+  FOCEOBEOJIC HMKOEDCEMAB = 4;
+  bool is_active = 5;
+  NLEBBGPNCCK HJOMPFHADND = 7;
+  uint32 animator_layer = 9;
+  IGAFDFCBADN GICGBNALIFI = 10;
+  BEKADGHINBF ability = 13;
+  uint32 type = 14;
+}

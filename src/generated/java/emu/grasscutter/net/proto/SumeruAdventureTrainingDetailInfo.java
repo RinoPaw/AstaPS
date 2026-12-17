@@ -31,10 +31,10 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 NCIGAJNBCHN = 20000;</code>
-     * @return The nCIGAJNBCHN.
+     * <code>uint32 NCFKMEEMODE = 7;</code>
+     * @return The nCFKMEEMODE.
      */
-    int getNCIGAJNBCHN();
+    int getNCFKMEEMODE();
   }
   /**
    * Protobuf type {@code _SumeruAdventureTrainingDetailInfo}
@@ -78,15 +78,15 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
               emu.grasscutter.net.proto.SumeruAdventureTrainingDetailInfo._SumeruAdventureTrainingDetailInfo.class, emu.grasscutter.net.proto.SumeruAdventureTrainingDetailInfo._SumeruAdventureTrainingDetailInfo.Builder.class);
     }
 
-    public static final int NCIGAJNBCHN_FIELD_NUMBER = 20000;
-    private int nCIGAJNBCHN_ = 0;
+    public static final int NCFKMEEMODE_FIELD_NUMBER = 7;
+    private int nCFKMEEMODE_ = 0;
     /**
-     * <code>uint32 NCIGAJNBCHN = 20000;</code>
-     * @return The nCIGAJNBCHN.
+     * <code>uint32 NCFKMEEMODE = 7;</code>
+     * @return The nCFKMEEMODE.
      */
     @java.lang.Override
-    public int getNCIGAJNBCHN() {
-      return nCIGAJNBCHN_;
+    public int getNCFKMEEMODE() {
+      return nCFKMEEMODE_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (nCIGAJNBCHN_ != 0) {
-        output.writeUInt32(20000, nCIGAJNBCHN_);
+      if (nCFKMEEMODE_ != 0) {
+        output.writeUInt32(7, nCFKMEEMODE_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (nCIGAJNBCHN_ != 0) {
+      if (nCFKMEEMODE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, nCIGAJNBCHN_);
+          .computeUInt32Size(7, nCFKMEEMODE_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
       }
       emu.grasscutter.net.proto.SumeruAdventureTrainingDetailInfo._SumeruAdventureTrainingDetailInfo other = (emu.grasscutter.net.proto.SumeruAdventureTrainingDetailInfo._SumeruAdventureTrainingDetailInfo) obj;
 
-      if (getNCIGAJNBCHN()
-          != other.getNCIGAJNBCHN()) return false;
+      if (getNCFKMEEMODE()
+          != other.getNCFKMEEMODE()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NCIGAJNBCHN_FIELD_NUMBER;
-      hash = (53 * hash) + getNCIGAJNBCHN();
+      hash = (37 * hash) + NCFKMEEMODE_FIELD_NUMBER;
+      hash = (53 * hash) + getNCFKMEEMODE();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nCIGAJNBCHN_ = 0;
+        nCFKMEEMODE_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.SumeruAdventureTrainingDetailInfo._SumeruAdventureTrainingDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nCIGAJNBCHN_ = nCIGAJNBCHN_;
+          result.nCFKMEEMODE_ = nCFKMEEMODE_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SumeruAdventureTrainingDetailInfo._SumeruAdventureTrainingDetailInfo other) {
         if (other == emu.grasscutter.net.proto.SumeruAdventureTrainingDetailInfo._SumeruAdventureTrainingDetailInfo.getDefaultInstance()) return this;
-        if (other.getNCIGAJNBCHN() != 0) {
-          setNCIGAJNBCHN(other.getNCIGAJNBCHN());
+        if (other.getNCFKMEEMODE() != 0) {
+          setNCFKMEEMODE(other.getNCFKMEEMODE());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                nCIGAJNBCHN_ = input.readUInt32();
+              case 56: {
+                nCFKMEEMODE_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
       }
       private int bitField0_;
 
-      private int nCIGAJNBCHN_ ;
+      private int nCFKMEEMODE_ ;
       /**
-       * <code>uint32 NCIGAJNBCHN = 20000;</code>
-       * @return The nCIGAJNBCHN.
+       * <code>uint32 NCFKMEEMODE = 7;</code>
+       * @return The nCFKMEEMODE.
        */
       @java.lang.Override
-      public int getNCIGAJNBCHN() {
-        return nCIGAJNBCHN_;
+      public int getNCFKMEEMODE() {
+        return nCFKMEEMODE_;
       }
       /**
-       * <code>uint32 NCIGAJNBCHN = 20000;</code>
-       * @param value The nCIGAJNBCHN to set.
+       * <code>uint32 NCFKMEEMODE = 7;</code>
+       * @param value The nCFKMEEMODE to set.
        * @return This builder for chaining.
        */
-      public Builder setNCIGAJNBCHN(int value) {
+      public Builder setNCFKMEEMODE(int value) {
 
-        nCIGAJNBCHN_ = value;
+        nCFKMEEMODE_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 NCIGAJNBCHN = 20000;</code>
+       * <code>uint32 NCFKMEEMODE = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNCIGAJNBCHN() {
+      public Builder clearNCFKMEEMODE() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        nCIGAJNBCHN_ = 0;
+        nCFKMEEMODE_ = 0;
         onChanged();
         return this;
       }
@@ -482,9 +482,9 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n(_SumeruAdventureTrainingDetailInfo.pro" +
-      "to\";\n\"_SumeruAdventureTrainingDetailInfo" +
-      "\022\025\n\013NCIGAJNBCHN\030\240\234\001 \001(\rB\033\n\031emu.grasscutt" +
-      "er.net.protob\006proto3"
+      "to\"9\n\"_SumeruAdventureTrainingDetailInfo" +
+      "\022\023\n\013NCFKMEEMODE\030\007 \001(\rB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -495,7 +495,7 @@ public final class SumeruAdventureTrainingDetailInfo extends com.google.protobuf
     internal_static__SumeruAdventureTrainingDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SumeruAdventureTrainingDetailInfo_descriptor,
-        new java.lang.String[] { "NCIGAJNBCHN", });
+        new java.lang.String[] { "NCFKMEEMODE", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

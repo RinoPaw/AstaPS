@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiVector2Data.proto";
+
+message BeyondLocalUiMsgQueueBaseData {
+  int32 NPGKIKHDHPF = 501;
+  int32 fill_direction = 502;
+  BeyondLocalUiVector2Data LHPFDGBKEDN = 503;
+  BeyondLocalUiVector2Data JKILCBLHOEH = 504;
+  BeyondLocalUiVector2Data NGJEPKPJLPJ = 505;
+  int32 horizontal_alignment = 506;
+  int32 vertical_alignment = 507;
+  int32 JDPGLMHNKAO = 508;
+  uint32 BPHHPMJAFFG = 509;
+  int32 CLCDGKFMEGC = 510;
+  bool ECCAPLNNNOF = 511;
+  float display_time = 512;
+  int32 HJKDHAEOGJK = 513;
+  BeyondLocalUiVector2Data EKHDEHDLBKE = 514;
+}

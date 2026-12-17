@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondShopBuyBackGoodConfig.proto";
+import "_BagShopInfo.proto";
+import "_CurrentPhase.proto";
+import "_CustomShopInfo.proto";
+
+message BeyondSceneShopInfo {
+  int32 CMKECIJHBCF = 1;
+  _CurrentPhase OKOMEFBDKGB = 2;
+  repeated _CurrentPhase EMFNKODHAKG = 3;
+  repeated BeyondShopBuyBackGoodConfig DBNCEKOLFFL = 4;
+  oneof detail {
+    _CustomShopInfo custom_shop_info = 11;
+    _BagShopInfo bag_shop_info = 12;
+  }
+}

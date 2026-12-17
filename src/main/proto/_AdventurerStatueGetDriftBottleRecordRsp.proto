@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AdventurerStatueDriftBottleCardDetail.proto";
+
+// CmdId: 23600
+message _AdventurerStatueGetDriftBottleRecordRsp {
+  int32 retcode = 1;
+  int32 BCJKJCHGCHE = 3;
+  repeated _AdventurerStatueDriftBottleCardDetail EJFOEKJCCLP = 4;
+  repeated _AdventurerStatueDriftBottleCardDetail DAOEOIKPPAJ = 9;
+}

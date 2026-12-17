@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EBeyondAssistantEditorRepairOnImportType.proto";
+import "_ConfigBeyondGuid.proto";
+
+message BeyondAssistantEditorImportRepairConfig {
+  uint32 config_id = 1;
+  string config_name = 2;
+  EBeyondAssistantEditorRepairOnImportType FOGHIEEGEIC = 3;
+  oneof detail {
+    _ConfigBeyondGuid config_beyond_guid = 100;
+  }
+}

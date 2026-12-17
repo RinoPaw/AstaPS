@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_CustomGalleryCountdownScoreBoard.proto";
+import "_CustomGalleryNormalScoreBoard.proto";
+import "_CustomGalleryScoreBoardType.proto";
+import "_CustomGalleryTimerScoreBoard.proto";
+
+message _CustomGalleryScoreBoardInfo {
+  repeated uint32 _progress_id_list = 2;
+  _CustomGalleryScoreBoardType type = 4;
+  uint32 _current_score = 6;
+  string name = 9;
+  uint32 target_score = 14;
+  oneof detail {
+    _CustomGalleryTimerScoreBoard timer = 40;
+    _CustomGalleryNormalScoreBoard normal = 1296;
+    _CustomGalleryCountdownScoreBoard countdown = 1955;
+  }
+}

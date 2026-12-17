@@ -31,26 +31,26 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool JGMLLFKLPDI = 7;</code>
-     * @return The jGMLLFKLPDI.
+     * <code>uint64 created_hall_guid = 1;</code>
+     * @return The createdHallGuid.
      */
-    boolean getJGMLLFKLPDI();
+    long getCreatedHallGuid();
 
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint64 created_hall_guid = 13;</code>
-     * @return The createdHallGuid.
+     * <code>bool HPBHIFJDONM = 6;</code>
+     * @return The hPBHIFJDONM.
      */
-    long getCreatedHallGuid();
+    boolean getHPBHIFJDONM();
   }
   /**
    * <pre>
-   * 7.2 NLGGDGMFBIF / 9131.
+   * CmdId: 5507
    * </pre>
    *
    * Protobuf type {@code _BeyondCreateHallRsp}
@@ -94,21 +94,21 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.BeyondCreateHallRsp._BeyondCreateHallRsp.class, emu.grasscutter.net.proto.BeyondCreateHallRsp._BeyondCreateHallRsp.Builder.class);
     }
 
-    public static final int JGMLLFKLPDI_FIELD_NUMBER = 7;
-    private boolean jGMLLFKLPDI_ = false;
+    public static final int CREATED_HALL_GUID_FIELD_NUMBER = 1;
+    private long createdHallGuid_ = 0L;
     /**
-     * <code>bool JGMLLFKLPDI = 7;</code>
-     * @return The jGMLLFKLPDI.
+     * <code>uint64 created_hall_guid = 1;</code>
+     * @return The createdHallGuid.
      */
     @java.lang.Override
-    public boolean getJGMLLFKLPDI() {
-      return jGMLLFKLPDI_;
+    public long getCreatedHallGuid() {
+      return createdHallGuid_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 8;
+    public static final int RETCODE_FIELD_NUMBER = 5;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 5;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -116,15 +116,15 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
       return retcode_;
     }
 
-    public static final int CREATED_HALL_GUID_FIELD_NUMBER = 13;
-    private long createdHallGuid_ = 0L;
+    public static final int HPBHIFJDONM_FIELD_NUMBER = 6;
+    private boolean hPBHIFJDONM_ = false;
     /**
-     * <code>uint64 created_hall_guid = 13;</code>
-     * @return The createdHallGuid.
+     * <code>bool HPBHIFJDONM = 6;</code>
+     * @return The hPBHIFJDONM.
      */
     @java.lang.Override
-    public long getCreatedHallGuid() {
-      return createdHallGuid_;
+    public boolean getHPBHIFJDONM() {
+      return hPBHIFJDONM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -141,30 +141,30 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (jGMLLFKLPDI_ != false) {
-        output.writeBool(7, jGMLLFKLPDI_);
+      if (createdHallGuid_ != 0L) {
+        output.writeUInt64(1, createdHallGuid_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
+        output.writeInt32(5, retcode_);
       }
-      if (createdHallGuid_ != 0L) {
-        output.writeUInt64(13, createdHallGuid_);
+      if (hPBHIFJDONM_ != false) {
+        output.writeBool(6, hPBHIFJDONM_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (jGMLLFKLPDI_ != false) {
+      if (createdHallGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, jGMLLFKLPDI_);
+          .computeUInt64Size(1, createdHallGuid_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
+          .computeInt32Size(5, retcode_);
       }
-      if (createdHallGuid_ != 0L) {
+      if (hPBHIFJDONM_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(13, createdHallGuid_);
+          .computeBoolSize(6, hPBHIFJDONM_);
       }
       return size;
     }
@@ -190,12 +190,12 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.BeyondCreateHallRsp._BeyondCreateHallRsp other = (emu.grasscutter.net.proto.BeyondCreateHallRsp._BeyondCreateHallRsp) obj;
 
-      if (getJGMLLFKLPDI()
-          != other.getJGMLLFKLPDI()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getCreatedHallGuid()
           != other.getCreatedHallGuid()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
+      if (getHPBHIFJDONM()
+          != other.getHPBHIFJDONM()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -207,14 +207,14 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + JGMLLFKLPDI_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJGMLLFKLPDI());
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + CREATED_HALL_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getCreatedHallGuid());
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + HPBHIFJDONM_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getHPBHIFJDONM());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -314,7 +314,7 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
     }
     /**
      * <pre>
-     * 7.2 NLGGDGMFBIF / 9131.
+     * CmdId: 5507
      * </pre>
      *
      * Protobuf type {@code _BeyondCreateHallRsp}
@@ -350,9 +350,9 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        jGMLLFKLPDI_ = false;
-        retcode_ = 0;
         createdHallGuid_ = 0L;
+        retcode_ = 0;
+        hPBHIFJDONM_ = false;
         return this;
       }
 
@@ -387,13 +387,13 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.BeyondCreateHallRsp._BeyondCreateHallRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.jGMLLFKLPDI_ = jGMLLFKLPDI_;
+          result.createdHallGuid_ = createdHallGuid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.createdHallGuid_ = createdHallGuid_;
+          result.hPBHIFJDONM_ = hPBHIFJDONM_;
         }
       }
 
@@ -409,14 +409,14 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondCreateHallRsp._BeyondCreateHallRsp other) {
         if (other == emu.grasscutter.net.proto.BeyondCreateHallRsp._BeyondCreateHallRsp.getDefaultInstance()) return this;
-        if (other.getJGMLLFKLPDI() != false) {
-          setJGMLLFKLPDI(other.getJGMLLFKLPDI());
+        if (other.getCreatedHallGuid() != 0L) {
+          setCreatedHallGuid(other.getCreatedHallGuid());
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
-        if (other.getCreatedHallGuid() != 0L) {
-          setCreatedHallGuid(other.getCreatedHallGuid());
+        if (other.getHPBHIFJDONM() != false) {
+          setHPBHIFJDONM(other.getHPBHIFJDONM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -442,21 +442,21 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 56: {
-                jGMLLFKLPDI_ = input.readBool();
+              case 8: {
+                createdHallGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 64: {
+              } // case 8
+              case 40: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 104: {
-                createdHallGuid_ = input.readUInt64();
+              } // case 40
+              case 48: {
+                hPBHIFJDONM_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -474,41 +474,41 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private boolean jGMLLFKLPDI_ ;
+      private long createdHallGuid_ ;
       /**
-       * <code>bool JGMLLFKLPDI = 7;</code>
-       * @return The jGMLLFKLPDI.
+       * <code>uint64 created_hall_guid = 1;</code>
+       * @return The createdHallGuid.
        */
       @java.lang.Override
-      public boolean getJGMLLFKLPDI() {
-        return jGMLLFKLPDI_;
+      public long getCreatedHallGuid() {
+        return createdHallGuid_;
       }
       /**
-       * <code>bool JGMLLFKLPDI = 7;</code>
-       * @param value The jGMLLFKLPDI to set.
+       * <code>uint64 created_hall_guid = 1;</code>
+       * @param value The createdHallGuid to set.
        * @return This builder for chaining.
        */
-      public Builder setJGMLLFKLPDI(boolean value) {
+      public Builder setCreatedHallGuid(long value) {
 
-        jGMLLFKLPDI_ = value;
+        createdHallGuid_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool JGMLLFKLPDI = 7;</code>
+       * <code>uint64 created_hall_guid = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJGMLLFKLPDI() {
+      public Builder clearCreatedHallGuid() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        jGMLLFKLPDI_ = false;
+        createdHallGuid_ = 0L;
         onChanged();
         return this;
       }
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 5;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -516,7 +516,7 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 5;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -528,7 +528,7 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -538,34 +538,34 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
         return this;
       }
 
-      private long createdHallGuid_ ;
+      private boolean hPBHIFJDONM_ ;
       /**
-       * <code>uint64 created_hall_guid = 13;</code>
-       * @return The createdHallGuid.
+       * <code>bool HPBHIFJDONM = 6;</code>
+       * @return The hPBHIFJDONM.
        */
       @java.lang.Override
-      public long getCreatedHallGuid() {
-        return createdHallGuid_;
+      public boolean getHPBHIFJDONM() {
+        return hPBHIFJDONM_;
       }
       /**
-       * <code>uint64 created_hall_guid = 13;</code>
-       * @param value The createdHallGuid to set.
+       * <code>bool HPBHIFJDONM = 6;</code>
+       * @param value The hPBHIFJDONM to set.
        * @return This builder for chaining.
        */
-      public Builder setCreatedHallGuid(long value) {
+      public Builder setHPBHIFJDONM(boolean value) {
 
-        createdHallGuid_ = value;
+        hPBHIFJDONM_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 created_hall_guid = 13;</code>
+       * <code>bool HPBHIFJDONM = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCreatedHallGuid() {
+      public Builder clearHPBHIFJDONM() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        createdHallGuid_ = 0L;
+        hPBHIFJDONM_ = false;
         onChanged();
         return this;
       }
@@ -636,8 +636,8 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_BeyondCreateHallRsp.proto\"W\n\024_BeyondC" +
-      "reateHallRsp\022\023\n\013JGMLLFKLPDI\030\007 \001(\010\022\017\n\007ret" +
-      "code\030\010 \001(\005\022\031\n\021created_hall_guid\030\r \001(\004B\033\n" +
+      "reateHallRsp\022\031\n\021created_hall_guid\030\001 \001(\004\022" +
+      "\017\n\007retcode\030\005 \001(\005\022\023\n\013HPBHIFJDONM\030\006 \001(\010B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -649,7 +649,7 @@ public final class BeyondCreateHallRsp extends com.google.protobuf.GeneratedFile
     internal_static__BeyondCreateHallRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondCreateHallRsp_descriptor,
-        new java.lang.String[] { "JGMLLFKLPDI", "Retcode", "CreatedHallGuid", });
+        new java.lang.String[] { "CreatedHallGuid", "Retcode", "HPBHIFJDONM", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

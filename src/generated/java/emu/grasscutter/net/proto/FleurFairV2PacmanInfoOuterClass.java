@@ -31,34 +31,10 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>bool AFCNPLJJANN = 1;</code>
+     * @return The aFCNPLJJANN.
      */
-    java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> 
-        getStageDataListList();
-    /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-     */
-    emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData getStageDataList(int index);
-    /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-     */
-    int getStageDataListCount();
-    /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder> 
-        getStageDataListOrBuilderList();
-    /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-     */
-    emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder getStageDataListOrBuilder(
-        int index);
-
-    /**
-     * <code>uint32 map_rotate_type = 2;</code>
-     * @return The mapRotateType.
-     */
-    int getMapRotateType();
+    boolean getAFCNPLJJANN();
   }
   /**
    * Protobuf type {@code FleurFairV2PacmanInfo}
@@ -82,7 +58,6 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private FleurFairV2PacmanInfo() {
-      stageDataList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,56 +78,15 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.class, emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.Builder.class);
     }
 
-    public static final int STAGE_DATA_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> stageDataList_;
+    public static final int AFCNPLJJANN_FIELD_NUMBER = 1;
+    private boolean aFCNPLJJANN_ = false;
     /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
+     * <code>bool AFCNPLJJANN = 1;</code>
+     * @return The aFCNPLJJANN.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> getStageDataListList() {
-      return stageDataList_;
-    }
-    /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder> 
-        getStageDataListOrBuilderList() {
-      return stageDataList_;
-    }
-    /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-     */
-    @java.lang.Override
-    public int getStageDataListCount() {
-      return stageDataList_.size();
-    }
-    /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData getStageDataList(int index) {
-      return stageDataList_.get(index);
-    }
-    /**
-     * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder getStageDataListOrBuilder(
-        int index) {
-      return stageDataList_.get(index);
-    }
-
-    public static final int MAP_ROTATE_TYPE_FIELD_NUMBER = 2;
-    private int mapRotateType_ = 0;
-    /**
-     * <code>uint32 map_rotate_type = 2;</code>
-     * @return The mapRotateType.
-     */
-    @java.lang.Override
-    public int getMapRotateType() {
-      return mapRotateType_;
+    public boolean getAFCNPLJJANN() {
+      return aFCNPLJJANN_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -169,29 +103,17 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (mapRotateType_ != 0) {
-        output.writeUInt32(2, mapRotateType_);
-      }
-      for (int i = 0; i < stageDataList_.size(); i++) {
-        output.writeMessage(13, stageDataList_.get(i));
+      if (aFCNPLJJANN_ != false) {
+        output.writeBool(1, aFCNPLJJANN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (mapRotateType_ != 0) {
+      if (aFCNPLJJANN_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, mapRotateType_);
+          .computeBoolSize(1, aFCNPLJJANN_);
       }
-
-          {
-            final int count = stageDataList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(stageDataList_.get(i));
-            }
-            size += 1 * count;
-          }
       return size;
     }
     @java.lang.Override
@@ -216,10 +138,8 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo other = (emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo) obj;
 
-      if (!getStageDataListList()
-          .equals(other.getStageDataListList())) return false;
-      if (getMapRotateType()
-          != other.getMapRotateType()) return false;
+      if (getAFCNPLJJANN()
+          != other.getAFCNPLJJANN()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +151,9 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getStageDataListCount() > 0) {
-        hash = (37 * hash) + STAGE_DATA_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getStageDataListList().hashCode();
-      }
-      hash = (37 * hash) + MAP_ROTATE_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getMapRotateType();
+      hash = (37 * hash) + AFCNPLJJANN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getAFCNPLJJANN());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,14 +285,7 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (stageDataListBuilder_ == null) {
-          stageDataList_ = java.util.Collections.emptyList();
-        } else {
-          stageDataList_ = null;
-          stageDataListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        mapRotateType_ = 0;
+        aFCNPLJJANN_ = false;
         return this;
       }
 
@@ -402,28 +312,15 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       @java.lang.Override
       public emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo buildPartial() {
         emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo result = new emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo(this);
-        buildPartialRepeatedFields(result);
         if (bitField0_ != 0) { buildPartial0(result); }
         onBuilt();
         return result;
       }
 
-      private void buildPartialRepeatedFields(emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo result) {
-        if (stageDataListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            stageDataList_ = java.util.Collections.unmodifiableList(stageDataList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.stageDataList_ = stageDataList_;
-        } else {
-          result.stageDataList_ = stageDataListBuilder_.build();
-        }
-      }
-
       private void buildPartial0(emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mapRotateType_ = mapRotateType_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.aFCNPLJJANN_ = aFCNPLJJANN_;
         }
       }
 
@@ -439,34 +336,8 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo other) {
         if (other == emu.grasscutter.net.proto.FleurFairV2PacmanInfoOuterClass.FleurFairV2PacmanInfo.getDefaultInstance()) return this;
-        if (stageDataListBuilder_ == null) {
-          if (!other.stageDataList_.isEmpty()) {
-            if (stageDataList_.isEmpty()) {
-              stageDataList_ = other.stageDataList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureStageDataListIsMutable();
-              stageDataList_.addAll(other.stageDataList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.stageDataList_.isEmpty()) {
-            if (stageDataListBuilder_.isEmpty()) {
-              stageDataListBuilder_.dispose();
-              stageDataListBuilder_ = null;
-              stageDataList_ = other.stageDataList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              stageDataListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetStageDataListFieldBuilder() : null;
-            } else {
-              stageDataListBuilder_.addAllMessages(other.stageDataList_);
-            }
-          }
-        }
-        if (other.getMapRotateType() != 0) {
-          setMapRotateType(other.getMapRotateType());
+        if (other.getAFCNPLJJANN() != false) {
+          setAFCNPLJJANN(other.getAFCNPLJJANN());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -492,24 +363,11 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 16: {
-                mapRotateType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+              case 8: {
+                aFCNPLJJANN_ = input.readBool();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 106: {
-                emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.parser(),
-                        extensionRegistry);
-                if (stageDataListBuilder_ == null) {
-                  ensureStageDataListIsMutable();
-                  stageDataList_.add(m);
-                } else {
-                  stageDataListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 106
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,268 +385,34 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> stageDataList_ =
-        java.util.Collections.emptyList();
-      private void ensureStageDataListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          stageDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData>(stageDataList_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder> stageDataListBuilder_;
-
+      private boolean aFCNPLJJANN_ ;
       /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> getStageDataListList() {
-        if (stageDataListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(stageDataList_);
-        } else {
-          return stageDataListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public int getStageDataListCount() {
-        if (stageDataListBuilder_ == null) {
-          return stageDataList_.size();
-        } else {
-          return stageDataListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData getStageDataList(int index) {
-        if (stageDataListBuilder_ == null) {
-          return stageDataList_.get(index);
-        } else {
-          return stageDataListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public Builder setStageDataList(
-          int index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData value) {
-        if (stageDataListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureStageDataListIsMutable();
-          stageDataList_.set(index, value);
-          onChanged();
-        } else {
-          stageDataListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public Builder setStageDataList(
-          int index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder builderForValue) {
-        if (stageDataListBuilder_ == null) {
-          ensureStageDataListIsMutable();
-          stageDataList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          stageDataListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public Builder addStageDataList(emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData value) {
-        if (stageDataListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureStageDataListIsMutable();
-          stageDataList_.add(value);
-          onChanged();
-        } else {
-          stageDataListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public Builder addStageDataList(
-          int index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData value) {
-        if (stageDataListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureStageDataListIsMutable();
-          stageDataList_.add(index, value);
-          onChanged();
-        } else {
-          stageDataListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public Builder addStageDataList(
-          emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder builderForValue) {
-        if (stageDataListBuilder_ == null) {
-          ensureStageDataListIsMutable();
-          stageDataList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          stageDataListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public Builder addStageDataList(
-          int index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder builderForValue) {
-        if (stageDataListBuilder_ == null) {
-          ensureStageDataListIsMutable();
-          stageDataList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          stageDataListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public Builder addAllStageDataList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData> values) {
-        if (stageDataListBuilder_ == null) {
-          ensureStageDataListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, stageDataList_);
-          onChanged();
-        } else {
-          stageDataListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public Builder clearStageDataList() {
-        if (stageDataListBuilder_ == null) {
-          stageDataList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          stageDataListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public Builder removeStageDataList(int index) {
-        if (stageDataListBuilder_ == null) {
-          ensureStageDataListIsMutable();
-          stageDataList_.remove(index);
-          onChanged();
-        } else {
-          stageDataListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder getStageDataListBuilder(
-          int index) {
-        return internalGetStageDataListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder getStageDataListOrBuilder(
-          int index) {
-        if (stageDataListBuilder_ == null) {
-          return stageDataList_.get(index);  } else {
-          return stageDataListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder> 
-           getStageDataListOrBuilderList() {
-        if (stageDataListBuilder_ != null) {
-          return stageDataListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(stageDataList_);
-        }
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder addStageDataListBuilder() {
-        return internalGetStageDataListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder addStageDataListBuilder(
-          int index) {
-        return internalGetStageDataListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .PacmanStageData stage_data_list = 13;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder> 
-           getStageDataListBuilderList() {
-        return internalGetStageDataListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder> 
-          internalGetStageDataListFieldBuilder() {
-        if (stageDataListBuilder_ == null) {
-          stageDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageData.Builder, emu.grasscutter.net.proto.PacmanStageDataOuterClass.PacmanStageDataOrBuilder>(
-                  stageDataList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          stageDataList_ = null;
-        }
-        return stageDataListBuilder_;
-      }
-
-      private int mapRotateType_ ;
-      /**
-       * <code>uint32 map_rotate_type = 2;</code>
-       * @return The mapRotateType.
+       * <code>bool AFCNPLJJANN = 1;</code>
+       * @return The aFCNPLJJANN.
        */
       @java.lang.Override
-      public int getMapRotateType() {
-        return mapRotateType_;
+      public boolean getAFCNPLJJANN() {
+        return aFCNPLJJANN_;
       }
       /**
-       * <code>uint32 map_rotate_type = 2;</code>
-       * @param value The mapRotateType to set.
+       * <code>bool AFCNPLJJANN = 1;</code>
+       * @param value The aFCNPLJJANN to set.
        * @return This builder for chaining.
        */
-      public Builder setMapRotateType(int value) {
+      public Builder setAFCNPLJJANN(boolean value) {
 
-        mapRotateType_ = value;
-        bitField0_ |= 0x00000002;
+        aFCNPLJJANN_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 map_rotate_type = 2;</code>
+       * <code>bool AFCNPLJJANN = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMapRotateType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        mapRotateType_ = 0;
+      public Builder clearAFCNPLJJANN() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        aFCNPLJJANN_ = false;
         onChanged();
         return this;
       }
@@ -858,25 +482,22 @@ public final class FleurFairV2PacmanInfoOuterClass extends com.google.protobuf.G
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033FleurFairV2PacmanInfo.proto\032\025PacmanSta" +
-      "geData.proto\"[\n\025FleurFairV2PacmanInfo\022)\n" +
-      "\017stage_data_list\030\r \003(\0132\020.PacmanStageData" +
-      "\022\027\n\017map_rotate_type\030\002 \001(\rB\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\n\033FleurFairV2PacmanInfo.proto\",\n\025FleurFa" +
+      "irV2PacmanInfo\022\023\n\013AFCNPLJJANN\030\001 \001(\010B<\n\031e" +
+      "mu.grasscutter.net.protoB\037FleurFairV2Pac" +
+      "manInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.PacmanStageDataOuterClass.getDescriptor(),
         });
     internal_static_FleurFairV2PacmanInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_FleurFairV2PacmanInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FleurFairV2PacmanInfo_descriptor,
-        new java.lang.String[] { "StageDataList", "MapRotateType", });
+        new java.lang.String[] { "AFCNPLJJANN", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.PacmanStageDataOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

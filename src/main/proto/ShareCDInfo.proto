@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "_ShareCD.proto";
 
 message ShareCDInfo {
-  repeated _ShareCD _share_cd_list = 12;
-  uint32 share_cd_id = 7;
+  uint32 share_cd_id = 2;
+  repeated _ShareCD _share_cd_list = 7;
 }

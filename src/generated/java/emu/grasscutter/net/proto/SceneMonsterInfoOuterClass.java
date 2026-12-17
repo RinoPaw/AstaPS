@@ -31,6 +31,54 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 monster_id = 1;</code>
+     * @return The monsterId.
+     */
+    int getMonsterId();
+
+    /**
+     * <code>uint32 group_id = 2;</code>
+     * @return The groupId.
+     */
+    int getGroupId();
+
+    /**
+     * <code>uint32 config_id = 3;</code>
+     * @return The configId.
+     */
+    int getConfigId();
+
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> 
+        getWeaponListList();
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getWeaponList(int index);
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    int getWeaponListCount();
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
+        getWeaponListOrBuilderList();
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponListOrBuilder(
+        int index);
+
+    /**
+     * <code>uint32 authority_peer_id = 5;</code>
+     * @return The authorityPeerId.
+     */
+    int getAuthorityPeerId();
+
+    /**
      * <code>repeated uint32 affix_list = 6;</code>
      * @return A list containing the affixList.
      */
@@ -46,6 +94,24 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
      * @return The affixList at the given index.
      */
     int getAffixList(int index);
+
+    /**
+     * <code>bool is_elite = 7;</code>
+     * @return The isElite.
+     */
+    boolean getIsElite();
+
+    /**
+     * <code>uint32 owner_entity_id = 8;</code>
+     * @return The ownerEntityId.
+     */
+    int getOwnerEntityId();
+
+    /**
+     * <code>uint32 summoned_tag = 9;</code>
+     * @return The summonedTag.
+     */
+    int getSummonedTag();
 
     /**
      * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
@@ -80,64 +146,10 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         int key);
 
     /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     * <code>uint32 pose_id = 11;</code>
+     * @return The poseId.
      */
-    java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> 
-        getWeaponListList();
-    /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getWeaponList(int index);
-    /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
-     */
-    int getWeaponListCount();
-    /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
-        getWeaponListOrBuilderList();
-    /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponListOrBuilder(
-        int index);
-
-    /**
-     * <code>uint32 config_id = 3;</code>
-     * @return The configId.
-     */
-    int getConfigId();
-
-    /**
-     * <code>uint32 owner_entity_id = 8;</code>
-     * @return The ownerEntityId.
-     */
-    int getOwnerEntityId();
-
-    /**
-     * <code>uint32 monster_id = 1;</code>
-     * @return The monsterId.
-     */
-    int getMonsterId();
-
-    /**
-     * <code>bool is_elite = 7;</code>
-     * @return The isElite.
-     */
-    boolean getIsElite();
-
-    /**
-     * <code>bool is_light = 22;</code>
-     * @return The isLight.
-     */
-    boolean getIsLight();
-
-    /**
-     * <code>uint32 authority_peer_id = 5;</code>
-     * @return The authorityPeerId.
-     */
-    int getAuthorityPeerId();
+    int getPoseId();
 
     /**
      * <code>.MonsterBornType born_type = 12;</code>
@@ -151,58 +163,10 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
     emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType getBornType();
 
     /**
-     * <code>uint32 attack_target_id = 17;</code>
-     * @return The attackTargetId.
-     */
-    int getAttackTargetId();
-
-    /**
-     * <code>uint32 special_name_id = 16;</code>
-     * @return The specialNameId.
-     */
-    int getSpecialNameId();
-
-    /**
-     * <code>uint32 init_pose_id = 21;</code>
-     * @return The initPoseId.
-     */
-    int getInitPoseId();
-
-    /**
-     * <code>uint32 summoned_tag = 9;</code>
-     * @return The summonedTag.
-     */
-    int getSummonedTag();
-
-    /**
-     * <code>uint32 level_route_id = 20;</code>
-     * @return The levelRouteId.
-     */
-    int getLevelRouteId();
-
-    /**
-     * <code>uint32 title_id = 15;</code>
-     * @return The titleId.
-     */
-    int getTitleId();
-
-    /**
-     * <code>uint32 ai_config_id = 19;</code>
-     * @return The aiConfigId.
-     */
-    int getAiConfigId();
-
-    /**
      * <code>uint32 block_id = 13;</code>
      * @return The blockId.
      */
     int getBlockId();
-
-    /**
-     * <code>uint32 pose_id = 11;</code>
-     * @return The poseId.
-     */
-    int getPoseId();
 
     /**
      * <code>uint32 mark_flag = 14;</code>
@@ -211,10 +175,46 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
     int getMarkFlag();
 
     /**
-     * <code>uint32 group_id = 2;</code>
-     * @return The groupId.
+     * <code>uint32 title_id = 15;</code>
+     * @return The titleId.
      */
-    int getGroupId();
+    int getTitleId();
+
+    /**
+     * <code>uint32 special_name_id = 16;</code>
+     * @return The specialNameId.
+     */
+    int getSpecialNameId();
+
+    /**
+     * <code>uint32 attack_target_id = 17;</code>
+     * @return The attackTargetId.
+     */
+    int getAttackTargetId();
+
+    /**
+     * <code>uint32 ai_config_id = 19;</code>
+     * @return The aiConfigId.
+     */
+    int getAiConfigId();
+
+    /**
+     * <code>uint32 level_route_id = 20;</code>
+     * @return The levelRouteId.
+     */
+    int getLevelRouteId();
+
+    /**
+     * <code>uint32 init_pose_id = 21;</code>
+     * @return The initPoseId.
+     */
+    int getInitPoseId();
+
+    /**
+     * <code>bool is_light = 22;</code>
+     * @return The isLight.
+     */
+    boolean getIsLight();
 
     /**
      * <code>.SceneFishInfo fish_info = 50;</code>
@@ -270,8 +270,8 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private SceneMonsterInfo() {
-      affixList_ = emptyIntList();
       weaponList_ = java.util.Collections.emptyList();
+      affixList_ = emptyIntList();
       bornType_ = 0;
     }
 
@@ -347,6 +347,91 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
           contentCase_);
     }
 
+    public static final int MONSTER_ID_FIELD_NUMBER = 1;
+    private int monsterId_ = 0;
+    /**
+     * <code>uint32 monster_id = 1;</code>
+     * @return The monsterId.
+     */
+    @java.lang.Override
+    public int getMonsterId() {
+      return monsterId_;
+    }
+
+    public static final int GROUP_ID_FIELD_NUMBER = 2;
+    private int groupId_ = 0;
+    /**
+     * <code>uint32 group_id = 2;</code>
+     * @return The groupId.
+     */
+    @java.lang.Override
+    public int getGroupId() {
+      return groupId_;
+    }
+
+    public static final int CONFIG_ID_FIELD_NUMBER = 3;
+    private int configId_ = 0;
+    /**
+     * <code>uint32 config_id = 3;</code>
+     * @return The configId.
+     */
+    @java.lang.Override
+    public int getConfigId() {
+      return configId_;
+    }
+
+    public static final int WEAPON_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_;
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getWeaponListList() {
+      return weaponList_;
+    }
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
+        getWeaponListOrBuilderList() {
+      return weaponList_;
+    }
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    @java.lang.Override
+    public int getWeaponListCount() {
+      return weaponList_.size();
+    }
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getWeaponList(int index) {
+      return weaponList_.get(index);
+    }
+    /**
+     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponListOrBuilder(
+        int index) {
+      return weaponList_.get(index);
+    }
+
+    public static final int AUTHORITY_PEER_ID_FIELD_NUMBER = 5;
+    private int authorityPeerId_ = 0;
+    /**
+     * <code>uint32 authority_peer_id = 5;</code>
+     * @return The authorityPeerId.
+     */
+    @java.lang.Override
+    public int getAuthorityPeerId() {
+      return authorityPeerId_;
+    }
+
     public static final int AFFIX_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList affixList_ =
@@ -376,6 +461,39 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       return affixList_.getInt(index);
     }
     private int affixListMemoizedSerializedSize = -1;
+
+    public static final int IS_ELITE_FIELD_NUMBER = 7;
+    private boolean isElite_ = false;
+    /**
+     * <code>bool is_elite = 7;</code>
+     * @return The isElite.
+     */
+    @java.lang.Override
+    public boolean getIsElite() {
+      return isElite_;
+    }
+
+    public static final int OWNER_ENTITY_ID_FIELD_NUMBER = 8;
+    private int ownerEntityId_ = 0;
+    /**
+     * <code>uint32 owner_entity_id = 8;</code>
+     * @return The ownerEntityId.
+     */
+    @java.lang.Override
+    public int getOwnerEntityId() {
+      return ownerEntityId_;
+    }
+
+    public static final int SUMMONED_TAG_FIELD_NUMBER = 9;
+    private int summonedTag_ = 0;
+    /**
+     * <code>uint32 summoned_tag = 9;</code>
+     * @return The summonedTag.
+     */
+    @java.lang.Override
+    public int getSummonedTag() {
+      return summonedTag_;
+    }
 
     public static final int SUMMON_TAG_MAP_FIELD_NUMBER = 10;
     private static final class SummonTagMapDefaultEntryHolder {
@@ -454,111 +572,15 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       return map.get(key);
     }
 
-    public static final int WEAPON_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_;
+    public static final int POSE_ID_FIELD_NUMBER = 11;
+    private int poseId_ = 0;
     /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
+     * <code>uint32 pose_id = 11;</code>
+     * @return The poseId.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getWeaponListList() {
-      return weaponList_;
-    }
-    /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
-        getWeaponListOrBuilderList() {
-      return weaponList_;
-    }
-    /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
-     */
-    @java.lang.Override
-    public int getWeaponListCount() {
-      return weaponList_.size();
-    }
-    /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getWeaponList(int index) {
-      return weaponList_.get(index);
-    }
-    /**
-     * <code>repeated .SceneWeaponInfo weapon_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponListOrBuilder(
-        int index) {
-      return weaponList_.get(index);
-    }
-
-    public static final int CONFIG_ID_FIELD_NUMBER = 3;
-    private int configId_ = 0;
-    /**
-     * <code>uint32 config_id = 3;</code>
-     * @return The configId.
-     */
-    @java.lang.Override
-    public int getConfigId() {
-      return configId_;
-    }
-
-    public static final int OWNER_ENTITY_ID_FIELD_NUMBER = 8;
-    private int ownerEntityId_ = 0;
-    /**
-     * <code>uint32 owner_entity_id = 8;</code>
-     * @return The ownerEntityId.
-     */
-    @java.lang.Override
-    public int getOwnerEntityId() {
-      return ownerEntityId_;
-    }
-
-    public static final int MONSTER_ID_FIELD_NUMBER = 1;
-    private int monsterId_ = 0;
-    /**
-     * <code>uint32 monster_id = 1;</code>
-     * @return The monsterId.
-     */
-    @java.lang.Override
-    public int getMonsterId() {
-      return monsterId_;
-    }
-
-    public static final int IS_ELITE_FIELD_NUMBER = 7;
-    private boolean isElite_ = false;
-    /**
-     * <code>bool is_elite = 7;</code>
-     * @return The isElite.
-     */
-    @java.lang.Override
-    public boolean getIsElite() {
-      return isElite_;
-    }
-
-    public static final int IS_LIGHT_FIELD_NUMBER = 22;
-    private boolean isLight_ = false;
-    /**
-     * <code>bool is_light = 22;</code>
-     * @return The isLight.
-     */
-    @java.lang.Override
-    public boolean getIsLight() {
-      return isLight_;
-    }
-
-    public static final int AUTHORITY_PEER_ID_FIELD_NUMBER = 5;
-    private int authorityPeerId_ = 0;
-    /**
-     * <code>uint32 authority_peer_id = 5;</code>
-     * @return The authorityPeerId.
-     */
-    @java.lang.Override
-    public int getAuthorityPeerId() {
-      return authorityPeerId_;
+    public int getPoseId() {
+      return poseId_;
     }
 
     public static final int BORN_TYPE_FIELD_NUMBER = 12;
@@ -579,83 +601,6 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       return result == null ? emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType.UNRECOGNIZED : result;
     }
 
-    public static final int ATTACK_TARGET_ID_FIELD_NUMBER = 17;
-    private int attackTargetId_ = 0;
-    /**
-     * <code>uint32 attack_target_id = 17;</code>
-     * @return The attackTargetId.
-     */
-    @java.lang.Override
-    public int getAttackTargetId() {
-      return attackTargetId_;
-    }
-
-    public static final int SPECIAL_NAME_ID_FIELD_NUMBER = 16;
-    private int specialNameId_ = 0;
-    /**
-     * <code>uint32 special_name_id = 16;</code>
-     * @return The specialNameId.
-     */
-    @java.lang.Override
-    public int getSpecialNameId() {
-      return specialNameId_;
-    }
-
-    public static final int INIT_POSE_ID_FIELD_NUMBER = 21;
-    private int initPoseId_ = 0;
-    /**
-     * <code>uint32 init_pose_id = 21;</code>
-     * @return The initPoseId.
-     */
-    @java.lang.Override
-    public int getInitPoseId() {
-      return initPoseId_;
-    }
-
-    public static final int SUMMONED_TAG_FIELD_NUMBER = 9;
-    private int summonedTag_ = 0;
-    /**
-     * <code>uint32 summoned_tag = 9;</code>
-     * @return The summonedTag.
-     */
-    @java.lang.Override
-    public int getSummonedTag() {
-      return summonedTag_;
-    }
-
-    public static final int LEVEL_ROUTE_ID_FIELD_NUMBER = 20;
-    private int levelRouteId_ = 0;
-    /**
-     * <code>uint32 level_route_id = 20;</code>
-     * @return The levelRouteId.
-     */
-    @java.lang.Override
-    public int getLevelRouteId() {
-      return levelRouteId_;
-    }
-
-    public static final int TITLE_ID_FIELD_NUMBER = 15;
-    private int titleId_ = 0;
-    /**
-     * <code>uint32 title_id = 15;</code>
-     * @return The titleId.
-     */
-    @java.lang.Override
-    public int getTitleId() {
-      return titleId_;
-    }
-
-    public static final int AI_CONFIG_ID_FIELD_NUMBER = 19;
-    private int aiConfigId_ = 0;
-    /**
-     * <code>uint32 ai_config_id = 19;</code>
-     * @return The aiConfigId.
-     */
-    @java.lang.Override
-    public int getAiConfigId() {
-      return aiConfigId_;
-    }
-
     public static final int BLOCK_ID_FIELD_NUMBER = 13;
     private int blockId_ = 0;
     /**
@@ -665,17 +610,6 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public int getBlockId() {
       return blockId_;
-    }
-
-    public static final int POSE_ID_FIELD_NUMBER = 11;
-    private int poseId_ = 0;
-    /**
-     * <code>uint32 pose_id = 11;</code>
-     * @return The poseId.
-     */
-    @java.lang.Override
-    public int getPoseId() {
-      return poseId_;
     }
 
     public static final int MARK_FLAG_FIELD_NUMBER = 14;
@@ -689,15 +623,81 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       return markFlag_;
     }
 
-    public static final int GROUP_ID_FIELD_NUMBER = 2;
-    private int groupId_ = 0;
+    public static final int TITLE_ID_FIELD_NUMBER = 15;
+    private int titleId_ = 0;
     /**
-     * <code>uint32 group_id = 2;</code>
-     * @return The groupId.
+     * <code>uint32 title_id = 15;</code>
+     * @return The titleId.
      */
     @java.lang.Override
-    public int getGroupId() {
-      return groupId_;
+    public int getTitleId() {
+      return titleId_;
+    }
+
+    public static final int SPECIAL_NAME_ID_FIELD_NUMBER = 16;
+    private int specialNameId_ = 0;
+    /**
+     * <code>uint32 special_name_id = 16;</code>
+     * @return The specialNameId.
+     */
+    @java.lang.Override
+    public int getSpecialNameId() {
+      return specialNameId_;
+    }
+
+    public static final int ATTACK_TARGET_ID_FIELD_NUMBER = 17;
+    private int attackTargetId_ = 0;
+    /**
+     * <code>uint32 attack_target_id = 17;</code>
+     * @return The attackTargetId.
+     */
+    @java.lang.Override
+    public int getAttackTargetId() {
+      return attackTargetId_;
+    }
+
+    public static final int AI_CONFIG_ID_FIELD_NUMBER = 19;
+    private int aiConfigId_ = 0;
+    /**
+     * <code>uint32 ai_config_id = 19;</code>
+     * @return The aiConfigId.
+     */
+    @java.lang.Override
+    public int getAiConfigId() {
+      return aiConfigId_;
+    }
+
+    public static final int LEVEL_ROUTE_ID_FIELD_NUMBER = 20;
+    private int levelRouteId_ = 0;
+    /**
+     * <code>uint32 level_route_id = 20;</code>
+     * @return The levelRouteId.
+     */
+    @java.lang.Override
+    public int getLevelRouteId() {
+      return levelRouteId_;
+    }
+
+    public static final int INIT_POSE_ID_FIELD_NUMBER = 21;
+    private int initPoseId_ = 0;
+    /**
+     * <code>uint32 init_pose_id = 21;</code>
+     * @return The initPoseId.
+     */
+    @java.lang.Override
+    public int getInitPoseId() {
+      return initPoseId_;
+    }
+
+    public static final int IS_LIGHT_FIELD_NUMBER = 22;
+    private boolean isLight_ = false;
+    /**
+     * <code>bool is_light = 22;</code>
+     * @return The isLight.
+     */
+    @java.lang.Override
+    public boolean getIsLight() {
+      return isLight_;
     }
 
     public static final int FISH_INFO_FIELD_NUMBER = 50;
@@ -994,47 +994,47 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.SceneMonsterInfoOuterClass.SceneMonsterInfo other = (emu.grasscutter.net.proto.SceneMonsterInfoOuterClass.SceneMonsterInfo) obj;
 
-      if (!getAffixListList()
-          .equals(other.getAffixListList())) return false;
-      if (!internalGetSummonTagMap().equals(
-          other.internalGetSummonTagMap())) return false;
-      if (!getWeaponListList()
-          .equals(other.getWeaponListList())) return false;
-      if (getConfigId()
-          != other.getConfigId()) return false;
-      if (getOwnerEntityId()
-          != other.getOwnerEntityId()) return false;
       if (getMonsterId()
           != other.getMonsterId()) return false;
-      if (getIsElite()
-          != other.getIsElite()) return false;
-      if (getIsLight()
-          != other.getIsLight()) return false;
-      if (getAuthorityPeerId()
-          != other.getAuthorityPeerId()) return false;
-      if (bornType_ != other.bornType_) return false;
-      if (getAttackTargetId()
-          != other.getAttackTargetId()) return false;
-      if (getSpecialNameId()
-          != other.getSpecialNameId()) return false;
-      if (getInitPoseId()
-          != other.getInitPoseId()) return false;
-      if (getSummonedTag()
-          != other.getSummonedTag()) return false;
-      if (getLevelRouteId()
-          != other.getLevelRouteId()) return false;
-      if (getTitleId()
-          != other.getTitleId()) return false;
-      if (getAiConfigId()
-          != other.getAiConfigId()) return false;
-      if (getBlockId()
-          != other.getBlockId()) return false;
-      if (getPoseId()
-          != other.getPoseId()) return false;
-      if (getMarkFlag()
-          != other.getMarkFlag()) return false;
       if (getGroupId()
           != other.getGroupId()) return false;
+      if (getConfigId()
+          != other.getConfigId()) return false;
+      if (!getWeaponListList()
+          .equals(other.getWeaponListList())) return false;
+      if (getAuthorityPeerId()
+          != other.getAuthorityPeerId()) return false;
+      if (!getAffixListList()
+          .equals(other.getAffixListList())) return false;
+      if (getIsElite()
+          != other.getIsElite()) return false;
+      if (getOwnerEntityId()
+          != other.getOwnerEntityId()) return false;
+      if (getSummonedTag()
+          != other.getSummonedTag()) return false;
+      if (!internalGetSummonTagMap().equals(
+          other.internalGetSummonTagMap())) return false;
+      if (getPoseId()
+          != other.getPoseId()) return false;
+      if (bornType_ != other.bornType_) return false;
+      if (getBlockId()
+          != other.getBlockId()) return false;
+      if (getMarkFlag()
+          != other.getMarkFlag()) return false;
+      if (getTitleId()
+          != other.getTitleId()) return false;
+      if (getSpecialNameId()
+          != other.getSpecialNameId()) return false;
+      if (getAttackTargetId()
+          != other.getAttackTargetId()) return false;
+      if (getAiConfigId()
+          != other.getAiConfigId()) return false;
+      if (getLevelRouteId()
+          != other.getLevelRouteId()) return false;
+      if (getInitPoseId()
+          != other.getInitPoseId()) return false;
+      if (getIsLight()
+          != other.getIsLight()) return false;
       if (!getContentCase().equals(other.getContentCase())) return false;
       switch (contentCase_) {
         case 50:
@@ -1059,56 +1059,56 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getAffixListCount() > 0) {
-        hash = (37 * hash) + AFFIX_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getAffixListList().hashCode();
-      }
-      if (!internalGetSummonTagMap().getMap().isEmpty()) {
-        hash = (37 * hash) + SUMMON_TAG_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetSummonTagMap().hashCode();
-      }
+      hash = (37 * hash) + MONSTER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMonsterId();
+      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getGroupId();
+      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigId();
       if (getWeaponListCount() > 0) {
         hash = (37 * hash) + WEAPON_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getWeaponListList().hashCode();
       }
-      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getConfigId();
-      hash = (37 * hash) + OWNER_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getOwnerEntityId();
-      hash = (37 * hash) + MONSTER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMonsterId();
+      hash = (37 * hash) + AUTHORITY_PEER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAuthorityPeerId();
+      if (getAffixListCount() > 0) {
+        hash = (37 * hash) + AFFIX_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getAffixListList().hashCode();
+      }
       hash = (37 * hash) + IS_ELITE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsElite());
+      hash = (37 * hash) + OWNER_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getOwnerEntityId();
+      hash = (37 * hash) + SUMMONED_TAG_FIELD_NUMBER;
+      hash = (53 * hash) + getSummonedTag();
+      if (!internalGetSummonTagMap().getMap().isEmpty()) {
+        hash = (37 * hash) + SUMMON_TAG_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetSummonTagMap().hashCode();
+      }
+      hash = (37 * hash) + POSE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPoseId();
+      hash = (37 * hash) + BORN_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + bornType_;
+      hash = (37 * hash) + BLOCK_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getBlockId();
+      hash = (37 * hash) + MARK_FLAG_FIELD_NUMBER;
+      hash = (53 * hash) + getMarkFlag();
+      hash = (37 * hash) + TITLE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTitleId();
+      hash = (37 * hash) + SPECIAL_NAME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSpecialNameId();
+      hash = (37 * hash) + ATTACK_TARGET_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAttackTargetId();
+      hash = (37 * hash) + AI_CONFIG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAiConfigId();
+      hash = (37 * hash) + LEVEL_ROUTE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelRouteId();
+      hash = (37 * hash) + INIT_POSE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getInitPoseId();
       hash = (37 * hash) + IS_LIGHT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsLight());
-      hash = (37 * hash) + AUTHORITY_PEER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAuthorityPeerId();
-      hash = (37 * hash) + BORN_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + bornType_;
-      hash = (37 * hash) + ATTACK_TARGET_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAttackTargetId();
-      hash = (37 * hash) + SPECIAL_NAME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSpecialNameId();
-      hash = (37 * hash) + INIT_POSE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getInitPoseId();
-      hash = (37 * hash) + SUMMONED_TAG_FIELD_NUMBER;
-      hash = (53 * hash) + getSummonedTag();
-      hash = (37 * hash) + LEVEL_ROUTE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelRouteId();
-      hash = (37 * hash) + TITLE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTitleId();
-      hash = (37 * hash) + AI_CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAiConfigId();
-      hash = (37 * hash) + BLOCK_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getBlockId();
-      hash = (37 * hash) + POSE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPoseId();
-      hash = (37 * hash) + MARK_FLAG_FIELD_NUMBER;
-      hash = (53 * hash) + getMarkFlag();
-      hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getGroupId();
       switch (contentCase_) {
         case 50:
           hash = (37 * hash) + FISH_INFO_FIELD_NUMBER;
@@ -1274,33 +1274,33 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        affixList_ = emptyIntList();
-        internalGetMutableSummonTagMap().clear();
+        monsterId_ = 0;
+        groupId_ = 0;
+        configId_ = 0;
         if (weaponListBuilder_ == null) {
           weaponList_ = java.util.Collections.emptyList();
         } else {
           weaponList_ = null;
           weaponListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        configId_ = 0;
-        ownerEntityId_ = 0;
-        monsterId_ = 0;
-        isElite_ = false;
-        isLight_ = false;
+        bitField0_ = (bitField0_ & ~0x00000008);
         authorityPeerId_ = 0;
-        bornType_ = 0;
-        attackTargetId_ = 0;
-        specialNameId_ = 0;
-        initPoseId_ = 0;
+        affixList_ = emptyIntList();
+        isElite_ = false;
+        ownerEntityId_ = 0;
         summonedTag_ = 0;
-        levelRouteId_ = 0;
-        titleId_ = 0;
-        aiConfigId_ = 0;
-        blockId_ = 0;
+        internalGetMutableSummonTagMap().clear();
         poseId_ = 0;
+        bornType_ = 0;
+        blockId_ = 0;
         markFlag_ = 0;
-        groupId_ = 0;
+        titleId_ = 0;
+        specialNameId_ = 0;
+        attackTargetId_ = 0;
+        aiConfigId_ = 0;
+        levelRouteId_ = 0;
+        initPoseId_ = 0;
+        isLight_ = false;
         if (fishInfoBuilder_ != null) {
           fishInfoBuilder_.clear();
         }
@@ -1344,9 +1344,9 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.SceneMonsterInfoOuterClass.SceneMonsterInfo result) {
         if (weaponListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             weaponList_ = java.util.Collections.unmodifiableList(weaponList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.weaponList_ = weaponList_;
         } else {
@@ -1357,66 +1357,66 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.SceneMonsterInfoOuterClass.SceneMonsterInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          affixList_.makeImmutable();
-          result.affixList_ = affixList_;
+          result.monsterId_ = monsterId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.summonTagMap_ = internalGetSummonTagMap();
-          result.summonTagMap_.makeImmutable();
+          result.groupId_ = groupId_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.configId_ = configId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.ownerEntityId_ = ownerEntityId_;
+          result.authorityPeerId_ = authorityPeerId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.monsterId_ = monsterId_;
+          affixList_.makeImmutable();
+          result.affixList_ = affixList_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.isElite_ = isElite_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isLight_ = isLight_;
+          result.ownerEntityId_ = ownerEntityId_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.authorityPeerId_ = authorityPeerId_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.bornType_ = bornType_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.attackTargetId_ = attackTargetId_;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.specialNameId_ = specialNameId_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.initPoseId_ = initPoseId_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.summonedTag_ = summonedTag_;
         }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.levelRouteId_ = levelRouteId_;
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.summonTagMap_ = internalGetSummonTagMap();
+          result.summonTagMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.titleId_ = titleId_;
-        }
-        if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.aiConfigId_ = aiConfigId_;
-        }
-        if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.blockId_ = blockId_;
-        }
-        if (((from_bitField0_ & 0x00040000) != 0)) {
+        if (((from_bitField0_ & 0x00000400) != 0)) {
           result.poseId_ = poseId_;
         }
-        if (((from_bitField0_ & 0x00080000) != 0)) {
+        if (((from_bitField0_ & 0x00000800) != 0)) {
+          result.bornType_ = bornType_;
+        }
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.blockId_ = blockId_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
           result.markFlag_ = markFlag_;
         }
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.titleId_ = titleId_;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
+          result.specialNameId_ = specialNameId_;
+        }
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.attackTargetId_ = attackTargetId_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
+          result.aiConfigId_ = aiConfigId_;
+        }
+        if (((from_bitField0_ & 0x00040000) != 0)) {
+          result.levelRouteId_ = levelRouteId_;
+        }
+        if (((from_bitField0_ & 0x00080000) != 0)) {
+          result.initPoseId_ = initPoseId_;
+        }
         if (((from_bitField0_ & 0x00100000) != 0)) {
-          result.groupId_ = groupId_;
+          result.isLight_ = isLight_;
         }
       }
 
@@ -1445,25 +1445,20 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SceneMonsterInfoOuterClass.SceneMonsterInfo other) {
         if (other == emu.grasscutter.net.proto.SceneMonsterInfoOuterClass.SceneMonsterInfo.getDefaultInstance()) return this;
-        if (!other.affixList_.isEmpty()) {
-          if (affixList_.isEmpty()) {
-            affixList_ = other.affixList_;
-            affixList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureAffixListIsMutable();
-            affixList_.addAll(other.affixList_);
-          }
-          onChanged();
+        if (other.getMonsterId() != 0) {
+          setMonsterId(other.getMonsterId());
         }
-        internalGetMutableSummonTagMap().mergeFrom(
-            other.internalGetSummonTagMap());
-        bitField0_ |= 0x00000002;
+        if (other.getGroupId() != 0) {
+          setGroupId(other.getGroupId());
+        }
+        if (other.getConfigId() != 0) {
+          setConfigId(other.getConfigId());
+        }
         if (weaponListBuilder_ == null) {
           if (!other.weaponList_.isEmpty()) {
             if (weaponList_.isEmpty()) {
               weaponList_ = other.weaponList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureWeaponListIsMutable();
               weaponList_.addAll(other.weaponList_);
@@ -1476,7 +1471,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
               weaponListBuilder_.dispose();
               weaponListBuilder_ = null;
               weaponList_ = other.weaponList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000008);
               weaponListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetWeaponListFieldBuilder() : null;
@@ -1485,59 +1480,64 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
             }
           }
         }
-        if (other.getConfigId() != 0) {
-          setConfigId(other.getConfigId());
+        if (other.getAuthorityPeerId() != 0) {
+          setAuthorityPeerId(other.getAuthorityPeerId());
         }
-        if (other.getOwnerEntityId() != 0) {
-          setOwnerEntityId(other.getOwnerEntityId());
-        }
-        if (other.getMonsterId() != 0) {
-          setMonsterId(other.getMonsterId());
+        if (!other.affixList_.isEmpty()) {
+          if (affixList_.isEmpty()) {
+            affixList_ = other.affixList_;
+            affixList_.makeImmutable();
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureAffixListIsMutable();
+            affixList_.addAll(other.affixList_);
+          }
+          onChanged();
         }
         if (other.getIsElite() != false) {
           setIsElite(other.getIsElite());
         }
-        if (other.getIsLight() != false) {
-          setIsLight(other.getIsLight());
-        }
-        if (other.getAuthorityPeerId() != 0) {
-          setAuthorityPeerId(other.getAuthorityPeerId());
-        }
-        if (other.bornType_ != 0) {
-          setBornTypeValue(other.getBornTypeValue());
-        }
-        if (other.getAttackTargetId() != 0) {
-          setAttackTargetId(other.getAttackTargetId());
-        }
-        if (other.getSpecialNameId() != 0) {
-          setSpecialNameId(other.getSpecialNameId());
-        }
-        if (other.getInitPoseId() != 0) {
-          setInitPoseId(other.getInitPoseId());
+        if (other.getOwnerEntityId() != 0) {
+          setOwnerEntityId(other.getOwnerEntityId());
         }
         if (other.getSummonedTag() != 0) {
           setSummonedTag(other.getSummonedTag());
         }
-        if (other.getLevelRouteId() != 0) {
-          setLevelRouteId(other.getLevelRouteId());
+        internalGetMutableSummonTagMap().mergeFrom(
+            other.internalGetSummonTagMap());
+        bitField0_ |= 0x00000200;
+        if (other.getPoseId() != 0) {
+          setPoseId(other.getPoseId());
         }
-        if (other.getTitleId() != 0) {
-          setTitleId(other.getTitleId());
-        }
-        if (other.getAiConfigId() != 0) {
-          setAiConfigId(other.getAiConfigId());
+        if (other.bornType_ != 0) {
+          setBornTypeValue(other.getBornTypeValue());
         }
         if (other.getBlockId() != 0) {
           setBlockId(other.getBlockId());
         }
-        if (other.getPoseId() != 0) {
-          setPoseId(other.getPoseId());
-        }
         if (other.getMarkFlag() != 0) {
           setMarkFlag(other.getMarkFlag());
         }
-        if (other.getGroupId() != 0) {
-          setGroupId(other.getGroupId());
+        if (other.getTitleId() != 0) {
+          setTitleId(other.getTitleId());
+        }
+        if (other.getSpecialNameId() != 0) {
+          setSpecialNameId(other.getSpecialNameId());
+        }
+        if (other.getAttackTargetId() != 0) {
+          setAttackTargetId(other.getAttackTargetId());
+        }
+        if (other.getAiConfigId() != 0) {
+          setAiConfigId(other.getAiConfigId());
+        }
+        if (other.getLevelRouteId() != 0) {
+          setLevelRouteId(other.getLevelRouteId());
+        }
+        if (other.getInitPoseId() != 0) {
+          setInitPoseId(other.getInitPoseId());
+        }
+        if (other.getIsLight() != false) {
+          setIsLight(other.getIsLight());
         }
         switch (other.getContentCase()) {
           case FISH_INFO: {
@@ -1578,17 +1578,17 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 monsterId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 groupId_ = input.readUInt32();
-                bitField0_ |= 0x00100000;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 configId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
@@ -1606,7 +1606,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
               } // case 34
               case 40: {
                 authorityPeerId_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
@@ -1632,12 +1632,12 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
               } // case 56
               case 64: {
                 ownerEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 64
               case 72: {
                 summonedTag_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 72
               case 82: {
@@ -1646,62 +1646,62 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
                     SummonTagMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableSummonTagMap().getMutableMap().put(
                     summonTagMap__.getKey(), summonTagMap__.getValue());
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 82
               case 88: {
                 poseId_ = input.readUInt32();
-                bitField0_ |= 0x00040000;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 88
               case 96: {
                 bornType_ = input.readEnum();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 96
               case 104: {
                 blockId_ = input.readUInt32();
-                bitField0_ |= 0x00020000;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 104
               case 112: {
                 markFlag_ = input.readUInt32();
-                bitField0_ |= 0x00080000;
+                bitField0_ |= 0x00002000;
                 break;
               } // case 112
               case 120: {
                 titleId_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
+                bitField0_ |= 0x00004000;
                 break;
               } // case 120
               case 128: {
                 specialNameId_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
+                bitField0_ |= 0x00008000;
                 break;
               } // case 128
               case 136: {
                 attackTargetId_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00010000;
                 break;
               } // case 136
               case 152: {
                 aiConfigId_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
+                bitField0_ |= 0x00020000;
                 break;
               } // case 152
               case 160: {
                 levelRouteId_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00040000;
                 break;
               } // case 160
               case 168: {
                 initPoseId_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00080000;
                 break;
               } // case 168
               case 176: {
                 isLight_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00100000;
                 break;
               } // case 176
               case 402: {
@@ -1750,221 +1750,108 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
 
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
-      private void ensureAffixListIsMutable() {
-        if (!affixList_.isModifiable()) {
-          affixList_ = makeMutableCopy(affixList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int monsterId_ ;
       /**
-       * <code>repeated uint32 affix_list = 6;</code>
-       * @return A list containing the affixList.
+       * <code>uint32 monster_id = 1;</code>
+       * @return The monsterId.
        */
-      public java.util.List<java.lang.Integer>
-          getAffixListList() {
-        affixList_.makeImmutable();
-        return affixList_;
+      @java.lang.Override
+      public int getMonsterId() {
+        return monsterId_;
       }
       /**
-       * <code>repeated uint32 affix_list = 6;</code>
-       * @return The count of affixList.
-       */
-      public int getAffixListCount() {
-        return affixList_.size();
-      }
-      /**
-       * <code>repeated uint32 affix_list = 6;</code>
-       * @param index The index of the element to return.
-       * @return The affixList at the given index.
-       */
-      public int getAffixList(int index) {
-        return affixList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 affix_list = 6;</code>
-       * @param index The index to set the value at.
-       * @param value The affixList to set.
+       * <code>uint32 monster_id = 1;</code>
+       * @param value The monsterId to set.
        * @return This builder for chaining.
        */
-      public Builder setAffixList(
-          int index, int value) {
+      public Builder setMonsterId(int value) {
 
-        ensureAffixListIsMutable();
-        affixList_.setInt(index, value);
+        monsterId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 affix_list = 6;</code>
-       * @param value The affixList to add.
+       * <code>uint32 monster_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addAffixList(int value) {
-
-        ensureAffixListIsMutable();
-        affixList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 affix_list = 6;</code>
-       * @param values The affixList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllAffixList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureAffixListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, affixList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 affix_list = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAffixList() {
-        affixList_ = emptyIntList();
+      public Builder clearMonsterId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        monsterId_ = 0;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> summonTagMap_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetSummonTagMap() {
-        if (summonTagMap_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              SummonTagMapDefaultEntryHolder.defaultEntry);
-        }
-        return summonTagMap_;
+      private int groupId_ ;
+      /**
+       * <code>uint32 group_id = 2;</code>
+       * @return The groupId.
+       */
+      @java.lang.Override
+      public int getGroupId() {
+        return groupId_;
       }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableSummonTagMap() {
-        if (summonTagMap_ == null) {
-          summonTagMap_ = com.google.protobuf.MapField.newMapField(
-              SummonTagMapDefaultEntryHolder.defaultEntry);
-        }
-        if (!summonTagMap_.isMutable()) {
-          summonTagMap_ = summonTagMap_.copy();
-        }
+      /**
+       * <code>uint32 group_id = 2;</code>
+       * @param value The groupId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGroupId(int value) {
+
+        groupId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
-        return summonTagMap_;
-      }
-      public int getSummonTagMapCount() {
-        return internalGetSummonTagMap().getMap().size();
+        return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
+       * <code>uint32 group_id = 2;</code>
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      public boolean containsSummonTagMap(
-          int key) {
-
-        return internalGetSummonTagMap().getMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getSummonTagMapMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getSummonTagMap() {
-        return getSummonTagMapMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getSummonTagMapMap() {
-        return internalGetSummonTagMap().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
-       */
-      @java.lang.Override
-      public int getSummonTagMapOrDefault(
-          int key,
-          int defaultValue) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetSummonTagMap().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
-       */
-      @java.lang.Override
-      public int getSummonTagMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetSummonTagMap().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearSummonTagMap() {
+      public Builder clearGroupId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        internalGetMutableSummonTagMap().getMutableMap()
-            .clear();
+        groupId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int configId_ ;
+      /**
+       * <code>uint32 config_id = 3;</code>
+       * @return The configId.
+       */
+      @java.lang.Override
+      public int getConfigId() {
+        return configId_;
+      }
+      /**
+       * <code>uint32 config_id = 3;</code>
+       * @param value The configId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigId(int value) {
+
+        configId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
+       * <code>uint32 config_id = 3;</code>
+       * @return This builder for chaining.
        */
-      public Builder removeSummonTagMap(
-          int key) {
-
-        internalGetMutableSummonTagMap().getMutableMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableSummonTagMap() {
-        bitField0_ |= 0x00000002;
-        return internalGetMutableSummonTagMap().getMutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
-       */
-      public Builder putSummonTagMap(
-          int key,
-          int value) {
-
-
-        internalGetMutableSummonTagMap().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000002;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
-       */
-      public Builder putAllSummonTagMap(
-          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableSummonTagMap().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000002;
+      public Builder clearConfigId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        configId_ = 0;
+        onChanged();
         return this;
       }
 
       private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
         java.util.Collections.emptyList();
       private void ensureWeaponListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           weaponList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo>(weaponList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -2108,7 +1995,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       public Builder clearWeaponList() {
         if (weaponListBuilder_ == null) {
           weaponList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           weaponListBuilder_.clear();
@@ -2185,7 +2072,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
           weaponListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder>(
                   weaponList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           weaponList_ = null;
@@ -2193,98 +2080,118 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         return weaponListBuilder_;
       }
 
-      private int configId_ ;
+      private int authorityPeerId_ ;
       /**
-       * <code>uint32 config_id = 3;</code>
-       * @return The configId.
+       * <code>uint32 authority_peer_id = 5;</code>
+       * @return The authorityPeerId.
        */
       @java.lang.Override
-      public int getConfigId() {
-        return configId_;
+      public int getAuthorityPeerId() {
+        return authorityPeerId_;
       }
       /**
-       * <code>uint32 config_id = 3;</code>
-       * @param value The configId to set.
+       * <code>uint32 authority_peer_id = 5;</code>
+       * @param value The authorityPeerId to set.
        * @return This builder for chaining.
        */
-      public Builder setConfigId(int value) {
+      public Builder setAuthorityPeerId(int value) {
 
-        configId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 config_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        configId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int ownerEntityId_ ;
-      /**
-       * <code>uint32 owner_entity_id = 8;</code>
-       * @return The ownerEntityId.
-       */
-      @java.lang.Override
-      public int getOwnerEntityId() {
-        return ownerEntityId_;
-      }
-      /**
-       * <code>uint32 owner_entity_id = 8;</code>
-       * @param value The ownerEntityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOwnerEntityId(int value) {
-
-        ownerEntityId_ = value;
+        authorityPeerId_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 owner_entity_id = 8;</code>
+       * <code>uint32 authority_peer_id = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOwnerEntityId() {
+      public Builder clearAuthorityPeerId() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        ownerEntityId_ = 0;
+        authorityPeerId_ = 0;
         onChanged();
         return this;
       }
 
-      private int monsterId_ ;
-      /**
-       * <code>uint32 monster_id = 1;</code>
-       * @return The monsterId.
-       */
-      @java.lang.Override
-      public int getMonsterId() {
-        return monsterId_;
+      private com.google.protobuf.Internal.IntList affixList_ = emptyIntList();
+      private void ensureAffixListIsMutable() {
+        if (!affixList_.isModifiable()) {
+          affixList_ = makeMutableCopy(affixList_);
+        }
+        bitField0_ |= 0x00000020;
       }
       /**
-       * <code>uint32 monster_id = 1;</code>
-       * @param value The monsterId to set.
+       * <code>repeated uint32 affix_list = 6;</code>
+       * @return A list containing the affixList.
+       */
+      public java.util.List<java.lang.Integer>
+          getAffixListList() {
+        affixList_.makeImmutable();
+        return affixList_;
+      }
+      /**
+       * <code>repeated uint32 affix_list = 6;</code>
+       * @return The count of affixList.
+       */
+      public int getAffixListCount() {
+        return affixList_.size();
+      }
+      /**
+       * <code>repeated uint32 affix_list = 6;</code>
+       * @param index The index of the element to return.
+       * @return The affixList at the given index.
+       */
+      public int getAffixList(int index) {
+        return affixList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 affix_list = 6;</code>
+       * @param index The index to set the value at.
+       * @param value The affixList to set.
        * @return This builder for chaining.
        */
-      public Builder setMonsterId(int value) {
+      public Builder setAffixList(
+          int index, int value) {
 
-        monsterId_ = value;
+        ensureAffixListIsMutable();
+        affixList_.setInt(index, value);
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 monster_id = 1;</code>
+       * <code>repeated uint32 affix_list = 6;</code>
+       * @param value The affixList to add.
        * @return This builder for chaining.
        */
-      public Builder clearMonsterId() {
+      public Builder addAffixList(int value) {
+
+        ensureAffixListIsMutable();
+        affixList_.addInt(value);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 affix_list = 6;</code>
+       * @param values The affixList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllAffixList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureAffixListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, affixList_);
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 affix_list = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAffixList() {
+        affixList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
-        monsterId_ = 0;
         onChanged();
         return this;
       }
@@ -2321,214 +2228,34 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private boolean isLight_ ;
+      private int ownerEntityId_ ;
       /**
-       * <code>bool is_light = 22;</code>
-       * @return The isLight.
+       * <code>uint32 owner_entity_id = 8;</code>
+       * @return The ownerEntityId.
        */
       @java.lang.Override
-      public boolean getIsLight() {
-        return isLight_;
+      public int getOwnerEntityId() {
+        return ownerEntityId_;
       }
       /**
-       * <code>bool is_light = 22;</code>
-       * @param value The isLight to set.
+       * <code>uint32 owner_entity_id = 8;</code>
+       * @param value The ownerEntityId to set.
        * @return This builder for chaining.
        */
-      public Builder setIsLight(boolean value) {
+      public Builder setOwnerEntityId(int value) {
 
-        isLight_ = value;
+        ownerEntityId_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_light = 22;</code>
+       * <code>uint32 owner_entity_id = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsLight() {
+      public Builder clearOwnerEntityId() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        isLight_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int authorityPeerId_ ;
-      /**
-       * <code>uint32 authority_peer_id = 5;</code>
-       * @return The authorityPeerId.
-       */
-      @java.lang.Override
-      public int getAuthorityPeerId() {
-        return authorityPeerId_;
-      }
-      /**
-       * <code>uint32 authority_peer_id = 5;</code>
-       * @param value The authorityPeerId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAuthorityPeerId(int value) {
-
-        authorityPeerId_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 authority_peer_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAuthorityPeerId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        authorityPeerId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int bornType_ = 0;
-      /**
-       * <code>.MonsterBornType born_type = 12;</code>
-       * @return The enum numeric value on the wire for bornType.
-       */
-      @java.lang.Override public int getBornTypeValue() {
-        return bornType_;
-      }
-      /**
-       * <code>.MonsterBornType born_type = 12;</code>
-       * @param value The enum numeric value on the wire for bornType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBornTypeValue(int value) {
-        bornType_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MonsterBornType born_type = 12;</code>
-       * @return The bornType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType getBornType() {
-        emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType result = emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType.forNumber(bornType_);
-        return result == null ? emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.MonsterBornType born_type = 12;</code>
-       * @param value The bornType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setBornType(emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000200;
-        bornType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MonsterBornType born_type = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBornType() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        bornType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int attackTargetId_ ;
-      /**
-       * <code>uint32 attack_target_id = 17;</code>
-       * @return The attackTargetId.
-       */
-      @java.lang.Override
-      public int getAttackTargetId() {
-        return attackTargetId_;
-      }
-      /**
-       * <code>uint32 attack_target_id = 17;</code>
-       * @param value The attackTargetId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAttackTargetId(int value) {
-
-        attackTargetId_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 attack_target_id = 17;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAttackTargetId() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        attackTargetId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int specialNameId_ ;
-      /**
-       * <code>uint32 special_name_id = 16;</code>
-       * @return The specialNameId.
-       */
-      @java.lang.Override
-      public int getSpecialNameId() {
-        return specialNameId_;
-      }
-      /**
-       * <code>uint32 special_name_id = 16;</code>
-       * @param value The specialNameId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSpecialNameId(int value) {
-
-        specialNameId_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 special_name_id = 16;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSpecialNameId() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        specialNameId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int initPoseId_ ;
-      /**
-       * <code>uint32 init_pose_id = 21;</code>
-       * @return The initPoseId.
-       */
-      @java.lang.Override
-      public int getInitPoseId() {
-        return initPoseId_;
-      }
-      /**
-       * <code>uint32 init_pose_id = 21;</code>
-       * @param value The initPoseId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setInitPoseId(int value) {
-
-        initPoseId_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 init_pose_id = 21;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInitPoseId() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        initPoseId_ = 0;
+        ownerEntityId_ = 0;
         onChanged();
         return this;
       }
@@ -2550,7 +2277,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       public Builder setSummonedTag(int value) {
 
         summonedTag_ = value;
-        bitField0_ |= 0x00002000;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
@@ -2559,104 +2286,217 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearSummonedTag() {
-        bitField0_ = (bitField0_ & ~0x00002000);
+        bitField0_ = (bitField0_ & ~0x00000100);
         summonedTag_ = 0;
         onChanged();
         return this;
       }
 
-      private int levelRouteId_ ;
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> summonTagMap_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetSummonTagMap() {
+        if (summonTagMap_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              SummonTagMapDefaultEntryHolder.defaultEntry);
+        }
+        return summonTagMap_;
+      }
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableSummonTagMap() {
+        if (summonTagMap_ == null) {
+          summonTagMap_ = com.google.protobuf.MapField.newMapField(
+              SummonTagMapDefaultEntryHolder.defaultEntry);
+        }
+        if (!summonTagMap_.isMutable()) {
+          summonTagMap_ = summonTagMap_.copy();
+        }
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return summonTagMap_;
+      }
+      public int getSummonTagMapCount() {
+        return internalGetSummonTagMap().getMap().size();
+      }
       /**
-       * <code>uint32 level_route_id = 20;</code>
-       * @return The levelRouteId.
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
        */
       @java.lang.Override
-      public int getLevelRouteId() {
-        return levelRouteId_;
-      }
-      /**
-       * <code>uint32 level_route_id = 20;</code>
-       * @param value The levelRouteId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelRouteId(int value) {
+      public boolean containsSummonTagMap(
+          int key) {
 
-        levelRouteId_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
-        return this;
+        return internalGetSummonTagMap().getMap().containsKey(key);
       }
       /**
-       * <code>uint32 level_route_id = 20;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelRouteId() {
-        bitField0_ = (bitField0_ & ~0x00004000);
-        levelRouteId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int titleId_ ;
-      /**
-       * <code>uint32 title_id = 15;</code>
-       * @return The titleId.
+       * Use {@link #getSummonTagMapMap()} instead.
        */
       @java.lang.Override
-      public int getTitleId() {
-        return titleId_;
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getSummonTagMap() {
+        return getSummonTagMapMap();
       }
       /**
-       * <code>uint32 title_id = 15;</code>
-       * @param value The titleId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTitleId(int value) {
-
-        titleId_ = value;
-        bitField0_ |= 0x00008000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 title_id = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTitleId() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        titleId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int aiConfigId_ ;
-      /**
-       * <code>uint32 ai_config_id = 19;</code>
-       * @return The aiConfigId.
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
        */
       @java.lang.Override
-      public int getAiConfigId() {
-        return aiConfigId_;
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getSummonTagMapMap() {
+        return internalGetSummonTagMap().getMap();
       }
       /**
-       * <code>uint32 ai_config_id = 19;</code>
-       * @param value The aiConfigId to set.
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
+       */
+      @java.lang.Override
+      public int getSummonTagMapOrDefault(
+          int key,
+          int defaultValue) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetSummonTagMap().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
+       */
+      @java.lang.Override
+      public int getSummonTagMapOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetSummonTagMap().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearSummonTagMap() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        internalGetMutableSummonTagMap().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
+       */
+      public Builder removeSummonTagMap(
+          int key) {
+
+        internalGetMutableSummonTagMap().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer>
+          getMutableSummonTagMap() {
+        bitField0_ |= 0x00000200;
+        return internalGetMutableSummonTagMap().getMutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
+       */
+      public Builder putSummonTagMap(
+          int key,
+          int value) {
+
+
+        internalGetMutableSummonTagMap().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000200;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; summon_tag_map = 10;</code>
+       */
+      public Builder putAllSummonTagMap(
+          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
+        internalGetMutableSummonTagMap().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000200;
+        return this;
+      }
+
+      private int poseId_ ;
+      /**
+       * <code>uint32 pose_id = 11;</code>
+       * @return The poseId.
+       */
+      @java.lang.Override
+      public int getPoseId() {
+        return poseId_;
+      }
+      /**
+       * <code>uint32 pose_id = 11;</code>
+       * @param value The poseId to set.
        * @return This builder for chaining.
        */
-      public Builder setAiConfigId(int value) {
+      public Builder setPoseId(int value) {
 
-        aiConfigId_ = value;
-        bitField0_ |= 0x00010000;
+        poseId_ = value;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 ai_config_id = 19;</code>
+       * <code>uint32 pose_id = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAiConfigId() {
-        bitField0_ = (bitField0_ & ~0x00010000);
-        aiConfigId_ = 0;
+      public Builder clearPoseId() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        poseId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int bornType_ = 0;
+      /**
+       * <code>.MonsterBornType born_type = 12;</code>
+       * @return The enum numeric value on the wire for bornType.
+       */
+      @java.lang.Override public int getBornTypeValue() {
+        return bornType_;
+      }
+      /**
+       * <code>.MonsterBornType born_type = 12;</code>
+       * @param value The enum numeric value on the wire for bornType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBornTypeValue(int value) {
+        bornType_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MonsterBornType born_type = 12;</code>
+       * @return The bornType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType getBornType() {
+        emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType result = emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType.forNumber(bornType_);
+        return result == null ? emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.MonsterBornType born_type = 12;</code>
+       * @param value The bornType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setBornType(emu.grasscutter.net.proto.MonsterBornTypeOuterClass.MonsterBornType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000800;
+        bornType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MonsterBornType born_type = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBornType() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        bornType_ = 0;
         onChanged();
         return this;
       }
@@ -2678,7 +2518,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       public Builder setBlockId(int value) {
 
         blockId_ = value;
-        bitField0_ |= 0x00020000;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
@@ -2687,40 +2527,8 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearBlockId() {
-        bitField0_ = (bitField0_ & ~0x00020000);
+        bitField0_ = (bitField0_ & ~0x00001000);
         blockId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int poseId_ ;
-      /**
-       * <code>uint32 pose_id = 11;</code>
-       * @return The poseId.
-       */
-      @java.lang.Override
-      public int getPoseId() {
-        return poseId_;
-      }
-      /**
-       * <code>uint32 pose_id = 11;</code>
-       * @param value The poseId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPoseId(int value) {
-
-        poseId_ = value;
-        bitField0_ |= 0x00040000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 pose_id = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPoseId() {
-        bitField0_ = (bitField0_ & ~0x00040000);
-        poseId_ = 0;
         onChanged();
         return this;
       }
@@ -2742,7 +2550,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       public Builder setMarkFlag(int value) {
 
         markFlag_ = value;
-        bitField0_ |= 0x00080000;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
@@ -2751,40 +2559,232 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearMarkFlag() {
-        bitField0_ = (bitField0_ & ~0x00080000);
+        bitField0_ = (bitField0_ & ~0x00002000);
         markFlag_ = 0;
         onChanged();
         return this;
       }
 
-      private int groupId_ ;
+      private int titleId_ ;
       /**
-       * <code>uint32 group_id = 2;</code>
-       * @return The groupId.
+       * <code>uint32 title_id = 15;</code>
+       * @return The titleId.
        */
       @java.lang.Override
-      public int getGroupId() {
-        return groupId_;
+      public int getTitleId() {
+        return titleId_;
       }
       /**
-       * <code>uint32 group_id = 2;</code>
-       * @param value The groupId to set.
+       * <code>uint32 title_id = 15;</code>
+       * @param value The titleId to set.
        * @return This builder for chaining.
        */
-      public Builder setGroupId(int value) {
+      public Builder setTitleId(int value) {
 
-        groupId_ = value;
+        titleId_ = value;
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 title_id = 15;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTitleId() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        titleId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int specialNameId_ ;
+      /**
+       * <code>uint32 special_name_id = 16;</code>
+       * @return The specialNameId.
+       */
+      @java.lang.Override
+      public int getSpecialNameId() {
+        return specialNameId_;
+      }
+      /**
+       * <code>uint32 special_name_id = 16;</code>
+       * @param value The specialNameId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSpecialNameId(int value) {
+
+        specialNameId_ = value;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 special_name_id = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSpecialNameId() {
+        bitField0_ = (bitField0_ & ~0x00008000);
+        specialNameId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int attackTargetId_ ;
+      /**
+       * <code>uint32 attack_target_id = 17;</code>
+       * @return The attackTargetId.
+       */
+      @java.lang.Override
+      public int getAttackTargetId() {
+        return attackTargetId_;
+      }
+      /**
+       * <code>uint32 attack_target_id = 17;</code>
+       * @param value The attackTargetId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAttackTargetId(int value) {
+
+        attackTargetId_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 attack_target_id = 17;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAttackTargetId() {
+        bitField0_ = (bitField0_ & ~0x00010000);
+        attackTargetId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int aiConfigId_ ;
+      /**
+       * <code>uint32 ai_config_id = 19;</code>
+       * @return The aiConfigId.
+       */
+      @java.lang.Override
+      public int getAiConfigId() {
+        return aiConfigId_;
+      }
+      /**
+       * <code>uint32 ai_config_id = 19;</code>
+       * @param value The aiConfigId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAiConfigId(int value) {
+
+        aiConfigId_ = value;
+        bitField0_ |= 0x00020000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 ai_config_id = 19;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAiConfigId() {
+        bitField0_ = (bitField0_ & ~0x00020000);
+        aiConfigId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int levelRouteId_ ;
+      /**
+       * <code>uint32 level_route_id = 20;</code>
+       * @return The levelRouteId.
+       */
+      @java.lang.Override
+      public int getLevelRouteId() {
+        return levelRouteId_;
+      }
+      /**
+       * <code>uint32 level_route_id = 20;</code>
+       * @param value The levelRouteId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelRouteId(int value) {
+
+        levelRouteId_ = value;
+        bitField0_ |= 0x00040000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_route_id = 20;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelRouteId() {
+        bitField0_ = (bitField0_ & ~0x00040000);
+        levelRouteId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int initPoseId_ ;
+      /**
+       * <code>uint32 init_pose_id = 21;</code>
+       * @return The initPoseId.
+       */
+      @java.lang.Override
+      public int getInitPoseId() {
+        return initPoseId_;
+      }
+      /**
+       * <code>uint32 init_pose_id = 21;</code>
+       * @param value The initPoseId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setInitPoseId(int value) {
+
+        initPoseId_ = value;
+        bitField0_ |= 0x00080000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 init_pose_id = 21;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInitPoseId() {
+        bitField0_ = (bitField0_ & ~0x00080000);
+        initPoseId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isLight_ ;
+      /**
+       * <code>bool is_light = 22;</code>
+       * @return The isLight.
+       */
+      @java.lang.Override
+      public boolean getIsLight() {
+        return isLight_;
+      }
+      /**
+       * <code>bool is_light = 22;</code>
+       * @param value The isLight to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsLight(boolean value) {
+
+        isLight_ = value;
         bitField0_ |= 0x00100000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 group_id = 2;</code>
+       * <code>bool is_light = 22;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGroupId() {
+      public Builder clearIsLight() {
         bitField0_ = (bitField0_ & ~0x00100000);
-        groupId_ = 0;
+        isLight_ = false;
         onChanged();
         return this;
       }
@@ -3142,20 +3142,20 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
       "\n\026SceneMonsterInfo.proto\032\026FishtankFishIn" +
       "fo.proto\032\025MonsterBornType.proto\032\023SceneFi" +
       "shInfo.proto\032\025SceneWeaponInfo.proto\"\253\005\n\020" +
-      "SceneMonsterInfo\022\022\n\naffix_list\030\006 \003(\r\022;\n\016" +
-      "summon_tag_map\030\n \003(\0132#.SceneMonsterInfo." +
-      "SummonTagMapEntry\022%\n\013weapon_list\030\004 \003(\0132\020" +
-      ".SceneWeaponInfo\022\021\n\tconfig_id\030\003 \001(\r\022\027\n\017o" +
-      "wner_entity_id\030\010 \001(\r\022\022\n\nmonster_id\030\001 \001(\r" +
-      "\022\020\n\010is_elite\030\007 \001(\010\022\020\n\010is_light\030\026 \001(\010\022\031\n\021" +
-      "authority_peer_id\030\005 \001(\r\022#\n\tborn_type\030\014 \001" +
-      "(\0162\020.MonsterBornType\022\030\n\020attack_target_id" +
-      "\030\021 \001(\r\022\027\n\017special_name_id\030\020 \001(\r\022\024\n\014init_" +
-      "pose_id\030\025 \001(\r\022\024\n\014summoned_tag\030\t \001(\r\022\026\n\016l" +
-      "evel_route_id\030\024 \001(\r\022\020\n\010title_id\030\017 \001(\r\022\024\n" +
-      "\014ai_config_id\030\023 \001(\r\022\020\n\010block_id\030\r \001(\r\022\017\n" +
-      "\007pose_id\030\013 \001(\r\022\021\n\tmark_flag\030\016 \001(\r\022\020\n\010gro" +
-      "up_id\030\002 \001(\r\022#\n\tfish_info\0302 \001(\0132\016.SceneFi" +
+      "SceneMonsterInfo\022\022\n\nmonster_id\030\001 \001(\r\022\020\n\010" +
+      "group_id\030\002 \001(\r\022\021\n\tconfig_id\030\003 \001(\r\022%\n\013wea" +
+      "pon_list\030\004 \003(\0132\020.SceneWeaponInfo\022\031\n\021auth" +
+      "ority_peer_id\030\005 \001(\r\022\022\n\naffix_list\030\006 \003(\r\022" +
+      "\020\n\010is_elite\030\007 \001(\010\022\027\n\017owner_entity_id\030\010 \001" +
+      "(\r\022\024\n\014summoned_tag\030\t \001(\r\022;\n\016summon_tag_m" +
+      "ap\030\n \003(\0132#.SceneMonsterInfo.SummonTagMap" +
+      "Entry\022\017\n\007pose_id\030\013 \001(\r\022#\n\tborn_type\030\014 \001(" +
+      "\0162\020.MonsterBornType\022\020\n\010block_id\030\r \001(\r\022\021\n" +
+      "\tmark_flag\030\016 \001(\r\022\020\n\010title_id\030\017 \001(\r\022\027\n\017sp" +
+      "ecial_name_id\030\020 \001(\r\022\030\n\020attack_target_id\030" +
+      "\021 \001(\r\022\024\n\014ai_config_id\030\023 \001(\r\022\026\n\016level_rou" +
+      "te_id\030\024 \001(\r\022\024\n\014init_pose_id\030\025 \001(\r\022\020\n\010is_" +
+      "light\030\026 \001(\010\022#\n\tfish_info\0302 \001(\0132\016.SceneFi" +
       "shInfoH\000\022/\n\022fishtank_fish_info\0303 \001(\0132\021.F" +
       "ishtankFishInfoH\000\0323\n\021SummonTagMapEntry\022\013" +
       "\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\t\n\007conten" +
@@ -3174,7 +3174,7 @@ public final class SceneMonsterInfoOuterClass extends com.google.protobuf.Genera
     internal_static_SceneMonsterInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneMonsterInfo_descriptor,
-        new java.lang.String[] { "AffixList", "SummonTagMap", "WeaponList", "ConfigId", "OwnerEntityId", "MonsterId", "IsElite", "IsLight", "AuthorityPeerId", "BornType", "AttackTargetId", "SpecialNameId", "InitPoseId", "SummonedTag", "LevelRouteId", "TitleId", "AiConfigId", "BlockId", "PoseId", "MarkFlag", "GroupId", "FishInfo", "FishtankFishInfo", "Content", });
+        new java.lang.String[] { "MonsterId", "GroupId", "ConfigId", "WeaponList", "AuthorityPeerId", "AffixList", "IsElite", "OwnerEntityId", "SummonedTag", "SummonTagMap", "PoseId", "BornType", "BlockId", "MarkFlag", "TitleId", "SpecialNameId", "AttackTargetId", "AiConfigId", "LevelRouteId", "InitPoseId", "IsLight", "FishInfo", "FishtankFishInfo", "Content", });
     internal_static_SceneMonsterInfo_SummonTagMapEntry_descriptor =
       internal_static_SceneMonsterInfo_descriptor.getNestedType(0);
     internal_static_SceneMonsterInfo_SummonTagMapEntry_fieldAccessorTable = new

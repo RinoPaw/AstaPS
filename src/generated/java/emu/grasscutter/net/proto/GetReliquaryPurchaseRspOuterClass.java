@@ -31,24 +31,28 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 schedule_id = 4;</code>
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>uint32 schedule_id = 12;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
 
     /**
-     * <code>uint32 config_id = 5;</code>
+     * <code>uint32 config_id = 14;</code>
      * @return The configId.
      */
     int getConfigId();
-
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 22767
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryPurchaseRsp}
    */
   public static final class GetReliquaryPurchaseRsp extends
@@ -90,10 +94,21 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GetReliquaryPurchaseRspOuterClass.GetReliquaryPurchaseRsp.class, emu.grasscutter.net.proto.GetReliquaryPurchaseRspOuterClass.GetReliquaryPurchaseRsp.Builder.class);
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 6;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 6;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 12;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 4;</code>
+     * <code>uint32 schedule_id = 12;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
@@ -101,26 +116,15 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
       return scheduleId_;
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 5;
+    public static final int CONFIG_ID_FIELD_NUMBER = 14;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 5;</code>
+     * <code>uint32 config_id = 14;</code>
      * @return The configId.
      */
     @java.lang.Override
     public int getConfigId() {
       return configId_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 11;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 11;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (retcode_ != 0) {
+        output.writeInt32(6, retcode_);
+      }
       if (scheduleId_ != 0) {
-        output.writeUInt32(4, scheduleId_);
+        output.writeUInt32(12, scheduleId_);
       }
       if (configId_ != 0) {
-        output.writeUInt32(5, configId_);
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(11, retcode_);
+        output.writeUInt32(14, configId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(6, retcode_);
+      }
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, scheduleId_);
+          .computeUInt32Size(12, scheduleId_);
       }
       if (configId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, configId_);
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, retcode_);
+          .computeUInt32Size(14, configId_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.GetReliquaryPurchaseRspOuterClass.GetReliquaryPurchaseRsp other = (emu.grasscutter.net.proto.GetReliquaryPurchaseRspOuterClass.GetReliquaryPurchaseRsp) obj;
 
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (getScheduleId()
           != other.getScheduleId()) return false;
       if (getConfigId()
           != other.getConfigId()) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +207,12 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getScheduleId();
       hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
       hash = (53 * hash) + getConfigId();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22767
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryPurchaseRsp}
      */
     public static final class Builder extends
@@ -340,9 +348,9 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         scheduleId_ = 0;
         configId_ = 0;
-        retcode_ = 0;
         return this;
       }
 
@@ -377,13 +385,13 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.GetReliquaryPurchaseRspOuterClass.GetReliquaryPurchaseRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.scheduleId_ = scheduleId_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.configId_ = configId_;
+          result.scheduleId_ = scheduleId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
+          result.configId_ = configId_;
         }
       }
 
@@ -399,14 +407,14 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetReliquaryPurchaseRspOuterClass.GetReliquaryPurchaseRsp other) {
         if (other == emu.grasscutter.net.proto.GetReliquaryPurchaseRspOuterClass.GetReliquaryPurchaseRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (other.getScheduleId() != 0) {
           setScheduleId(other.getScheduleId());
         }
         if (other.getConfigId() != 0) {
           setConfigId(other.getConfigId());
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +440,21 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 32: {
-                scheduleId_ = input.readUInt32();
+              case 48: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 40: {
-                configId_ = input.readUInt32();
+              } // case 48
+              case 96: {
+                scheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 40
-              case 88: {
-                retcode_ = input.readInt32();
+              } // case 96
+              case 112: {
+                configId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,73 +472,9 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private int scheduleId_ ;
-      /**
-       * <code>uint32 schedule_id = 4;</code>
-       * @return The scheduleId.
-       */
-      @java.lang.Override
-      public int getScheduleId() {
-        return scheduleId_;
-      }
-      /**
-       * <code>uint32 schedule_id = 4;</code>
-       * @param value The scheduleId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScheduleId(int value) {
-
-        scheduleId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 schedule_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScheduleId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        scheduleId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int configId_ ;
-      /**
-       * <code>uint32 config_id = 5;</code>
-       * @return The configId.
-       */
-      @java.lang.Override
-      public int getConfigId() {
-        return configId_;
-      }
-      /**
-       * <code>uint32 config_id = 5;</code>
-       * @param value The configId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setConfigId(int value) {
-
-        configId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 config_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        configId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 6;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,24 +482,88 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>int32 retcode = 6;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
       public Builder setRetcode(int value) {
 
         retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int scheduleId_ ;
+      /**
+       * <code>uint32 schedule_id = 12;</code>
+       * @return The scheduleId.
+       */
+      @java.lang.Override
+      public int getScheduleId() {
+        return scheduleId_;
+      }
+      /**
+       * <code>uint32 schedule_id = 12;</code>
+       * @param value The scheduleId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScheduleId(int value) {
+
+        scheduleId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 schedule_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScheduleId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        scheduleId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int configId_ ;
+      /**
+       * <code>uint32 config_id = 14;</code>
+       * @return The configId.
+       */
+      @java.lang.Override
+      public int getConfigId() {
+        return configId_;
+      }
+      /**
+       * <code>uint32 config_id = 14;</code>
+       * @param value The configId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigId(int value) {
+
+        configId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 11;</code>
+       * <code>uint32 config_id = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearConfigId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
+        configId_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +634,8 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035GetReliquaryPurchaseRsp.proto\"R\n\027GetRe" +
-      "liquaryPurchaseRsp\022\023\n\013schedule_id\030\004 \001(\r\022" +
-      "\021\n\tconfig_id\030\005 \001(\r\022\017\n\007retcode\030\013 \001(\005B\033\n\031e" +
+      "liquaryPurchaseRsp\022\017\n\007retcode\030\006 \001(\005\022\023\n\013s" +
+      "chedule_id\030\014 \001(\r\022\021\n\tconfig_id\030\016 \001(\rB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class GetReliquaryPurchaseRspOuterClass extends com.google.protobuf
     internal_static_GetReliquaryPurchaseRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetReliquaryPurchaseRsp_descriptor,
-        new java.lang.String[] { "ScheduleId", "ConfigId", "Retcode", });
+        new java.lang.String[] { "Retcode", "ScheduleId", "ConfigId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

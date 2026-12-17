@@ -37,16 +37,16 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
     int getLevelId();
 
     /**
-     * <code>uint32 min_finish_time = 3;</code>
-     * @return The minFinishTime.
-     */
-    int getMinFinishTime();
-
-    /**
      * <code>bool is_finish = 2;</code>
      * @return The isFinish.
      */
     boolean getIsFinish();
+
+    /**
+     * <code>uint32 min_finish_time = 3;</code>
+     * @return The minFinishTime.
+     */
+    int getMinFinishTime();
   }
   /**
    * Protobuf type {@code ElectroherculesBattleLevelInfo}
@@ -101,17 +101,6 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
       return levelId_;
     }
 
-    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 3;
-    private int minFinishTime_ = 0;
-    /**
-     * <code>uint32 min_finish_time = 3;</code>
-     * @return The minFinishTime.
-     */
-    @java.lang.Override
-    public int getMinFinishTime() {
-      return minFinishTime_;
-    }
-
     public static final int IS_FINISH_FIELD_NUMBER = 2;
     private boolean isFinish_ = false;
     /**
@@ -121,6 +110,17 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
     @java.lang.Override
     public boolean getIsFinish() {
       return isFinish_;
+    }
+
+    public static final int MIN_FINISH_TIME_FIELD_NUMBER = 3;
+    private int minFinishTime_ = 0;
+    /**
+     * <code>uint32 min_finish_time = 3;</code>
+     * @return The minFinishTime.
+     */
+    @java.lang.Override
+    public int getMinFinishTime() {
+      return minFinishTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,10 +188,10 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
 
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getMinFinishTime()
-          != other.getMinFinishTime()) return false;
       if (getIsFinish()
           != other.getIsFinish()) return false;
+      if (getMinFinishTime()
+          != other.getMinFinishTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,11 +205,11 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + MIN_FINISH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getMinFinishTime();
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinish());
+      hash = (37 * hash) + MIN_FINISH_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getMinFinishTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -342,8 +342,8 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
         super.clear();
         bitField0_ = 0;
         levelId_ = 0;
-        minFinishTime_ = 0;
         isFinish_ = false;
+        minFinishTime_ = 0;
         return this;
       }
 
@@ -381,10 +381,10 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
           result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.minFinishTime_ = minFinishTime_;
+          result.isFinish_ = isFinish_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isFinish_ = isFinish_;
+          result.minFinishTime_ = minFinishTime_;
         }
       }
 
@@ -403,11 +403,11 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (other.getMinFinishTime() != 0) {
-          setMinFinishTime(other.getMinFinishTime());
-        }
         if (other.getIsFinish() != false) {
           setIsFinish(other.getIsFinish());
+        }
+        if (other.getMinFinishTime() != 0) {
+          setMinFinishTime(other.getMinFinishTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -440,12 +440,12 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
               } // case 8
               case 16: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 minFinishTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -497,38 +497,6 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
         return this;
       }
 
-      private int minFinishTime_ ;
-      /**
-       * <code>uint32 min_finish_time = 3;</code>
-       * @return The minFinishTime.
-       */
-      @java.lang.Override
-      public int getMinFinishTime() {
-        return minFinishTime_;
-      }
-      /**
-       * <code>uint32 min_finish_time = 3;</code>
-       * @param value The minFinishTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMinFinishTime(int value) {
-
-        minFinishTime_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 min_finish_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMinFinishTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        minFinishTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean isFinish_ ;
       /**
        * <code>bool is_finish = 2;</code>
@@ -546,7 +514,7 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
       public Builder setIsFinish(boolean value) {
 
         isFinish_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +523,40 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isFinish_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int minFinishTime_ ;
+      /**
+       * <code>uint32 min_finish_time = 3;</code>
+       * @return The minFinishTime.
+       */
+      @java.lang.Override
+      public int getMinFinishTime() {
+        return minFinishTime_;
+      }
+      /**
+       * <code>uint32 min_finish_time = 3;</code>
+       * @param value The minFinishTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMinFinishTime(int value) {
+
+        minFinishTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 min_finish_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMinFinishTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        minFinishTime_ = 0;
         onChanged();
         return this;
       }
@@ -628,8 +628,8 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
     java.lang.String[] descriptorData = {
       "\n$ElectroherculesBattleLevelInfo.proto\"^" +
       "\n\036ElectroherculesBattleLevelInfo\022\020\n\010leve" +
-      "l_id\030\001 \001(\r\022\027\n\017min_finish_time\030\003 \001(\r\022\021\n\ti" +
-      "s_finish\030\002 \001(\010B\033\n\031emu.grasscutter.net.pr" +
+      "l_id\030\001 \001(\r\022\021\n\tis_finish\030\002 \001(\010\022\027\n\017min_fin" +
+      "ish_time\030\003 \001(\rB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -641,7 +641,7 @@ public final class ElectroherculesBattleLevelInfoOuterClass extends com.google.p
     internal_static_ElectroherculesBattleLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ElectroherculesBattleLevelInfo_descriptor,
-        new java.lang.String[] { "LevelId", "MinFinishTime", "IsFinish", });
+        new java.lang.String[] { "LevelId", "IsFinish", "MinFinishTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

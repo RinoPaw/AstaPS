@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BrickBreakerPlayerSetAvatarNotify {
+  uint32 uid = 1;
+  repeated uint32 avatar_id_list = 2;
+  repeated uint32 DDOABLKMEGM = 3;
+  repeated uint32 DAOEBJPMJCK = 4;
+}

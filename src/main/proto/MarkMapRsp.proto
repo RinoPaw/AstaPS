@@ -3,9 +3,9 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 import "MapMarkPoint.proto";
-import "Retcode.proto";
 
+// CmdId: 4283
 message MarkMapRsp {
-  repeated MapMarkPoint mark_list = 10;
-  int32 retcode = 5;
+  int32 retcode = 7;
+  repeated MapMarkPoint mark_list = 11;
 }

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25874
+message HomeSetBlueprintFriendOptionRsp {
+  bool is_copy_need_owner_approval = 5;
+  bool is_allow_friend_copy = 10;
+  int32 retcode = 14;
+}

@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "DBMABEGBDEN.proto";
+import "BeyondLocalChipAchievementTrialData.proto";
 
 message _AchievementData {
-  DBMABEGBDEN data = 1;
+  BeyondLocalChipAchievementTrialData data = 1;
 }

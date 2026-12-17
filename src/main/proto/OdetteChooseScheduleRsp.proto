@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5289
+message OdetteChooseScheduleRsp {
+  uint32 IOLAHIIBDNP = 5;
+  int32 retcode = 10;
+  uint32 HJOCHLNCJLJ = 12;
+  uint32 event_id = 15;
+}

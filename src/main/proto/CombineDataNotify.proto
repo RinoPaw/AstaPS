@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 2011
 message CombineDataNotify {
-  repeated uint32 combine_id_list = 11;
+  repeated uint32 combine_id_list = 15;
 }

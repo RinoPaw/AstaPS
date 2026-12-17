@@ -31,27 +31,27 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO> 
+    java.util.List<emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry> 
         getLevelInfoListList();
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO getLevelInfoList(int index);
+    emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry getLevelInfoList(int index);
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFOOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
-    emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFOOrBuilder getLevelInfoListOrBuilder(
+    emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,702 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.class, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.Builder.class);
     }
 
+    public interface LevelInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_CollectUnderwaterDetailInfo.LevelInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+
+      /**
+       * <code>bool is_level_open = 2;</code>
+       * @return The isLevelOpen.
+       */
+      boolean getIsLevelOpen();
+
+      /**
+       * <code>bool is_finished = 3;</code>
+       * @return The isFinished.
+       */
+      boolean getIsFinished();
+
+      /**
+       * <code>uint32 best_cost_time = 4;</code>
+       * @return The bestCostTime.
+       */
+      int getBestCostTime();
+    }
+    /**
+     * Protobuf type {@code _CollectUnderwaterDetailInfo.LevelInfoEntry}
+     */
+    public static final class LevelInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_CollectUnderwaterDetailInfo.LevelInfoEntry)
+        LevelInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelInfoEntry");
+      }
+      // Use LevelInfoEntry.newBuilder() to construct.
+      private LevelInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelInfoEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.CollectUnderwaterDetailInfo.internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.CollectUnderwaterDetailInfo.internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.CollectUnderwaterDetailInfo.internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder.class);
+      }
+
+      public static final int LEVEL_ID_FIELD_NUMBER = 1;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      public static final int IS_LEVEL_OPEN_FIELD_NUMBER = 2;
+      private boolean isLevelOpen_ = false;
+      /**
+       * <code>bool is_level_open = 2;</code>
+       * @return The isLevelOpen.
+       */
+      @java.lang.Override
+      public boolean getIsLevelOpen() {
+        return isLevelOpen_;
+      }
+
+      public static final int IS_FINISHED_FIELD_NUMBER = 3;
+      private boolean isFinished_ = false;
+      /**
+       * <code>bool is_finished = 3;</code>
+       * @return The isFinished.
+       */
+      @java.lang.Override
+      public boolean getIsFinished() {
+        return isFinished_;
+      }
+
+      public static final int BEST_COST_TIME_FIELD_NUMBER = 4;
+      private int bestCostTime_ = 0;
+      /**
+       * <code>uint32 best_cost_time = 4;</code>
+       * @return The bestCostTime.
+       */
+      @java.lang.Override
+      public int getBestCostTime() {
+        return bestCostTime_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (levelId_ != 0) {
+          output.writeUInt32(1, levelId_);
+        }
+        if (isLevelOpen_ != false) {
+          output.writeBool(2, isLevelOpen_);
+        }
+        if (isFinished_ != false) {
+          output.writeBool(3, isFinished_);
+        }
+        if (bestCostTime_ != 0) {
+          output.writeUInt32(4, bestCostTime_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, levelId_);
+        }
+        if (isLevelOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(2, isLevelOpen_);
+        }
+        if (isFinished_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(3, isFinished_);
+        }
+        if (bestCostTime_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(4, bestCostTime_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry other = (emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry) obj;
+
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (getIsLevelOpen()
+            != other.getIsLevelOpen()) return false;
+        if (getIsFinished()
+            != other.getIsFinished()) return false;
+        if (getBestCostTime()
+            != other.getBestCostTime()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (37 * hash) + IS_LEVEL_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsLevelOpen());
+        hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsFinished());
+        hash = (37 * hash) + BEST_COST_TIME_FIELD_NUMBER;
+        hash = (53 * hash) + getBestCostTime();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _CollectUnderwaterDetailInfo.LevelInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_CollectUnderwaterDetailInfo.LevelInfoEntry)
+          emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.CollectUnderwaterDetailInfo.internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.CollectUnderwaterDetailInfo.internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          levelId_ = 0;
+          isLevelOpen_ = false;
+          isFinished_ = false;
+          bestCostTime_ = 0;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.CollectUnderwaterDetailInfo.internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry build() {
+          emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry result = new emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.levelId_ = levelId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.isLevelOpen_ = isLevelOpen_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.isFinished_ = isFinished_;
+          }
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.bestCostTime_ = bestCostTime_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.getDefaultInstance()) return this;
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          if (other.getIsLevelOpen() != false) {
+            setIsLevelOpen(other.getIsLevelOpen());
+          }
+          if (other.getIsFinished() != false) {
+            setIsFinished(other.getIsFinished());
+          }
+          if (other.getBestCostTime() != 0) {
+            setBestCostTime(other.getBestCostTime());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  isLevelOpen_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  isFinished_ = input.readBool();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                case 32: {
+                  bestCostTime_ = input.readUInt32();
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 32
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isLevelOpen_ ;
+        /**
+         * <code>bool is_level_open = 2;</code>
+         * @return The isLevelOpen.
+         */
+        @java.lang.Override
+        public boolean getIsLevelOpen() {
+          return isLevelOpen_;
+        }
+        /**
+         * <code>bool is_level_open = 2;</code>
+         * @param value The isLevelOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsLevelOpen(boolean value) {
+
+          isLevelOpen_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_level_open = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsLevelOpen() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isLevelOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        private boolean isFinished_ ;
+        /**
+         * <code>bool is_finished = 3;</code>
+         * @return The isFinished.
+         */
+        @java.lang.Override
+        public boolean getIsFinished() {
+          return isFinished_;
+        }
+        /**
+         * <code>bool is_finished = 3;</code>
+         * @param value The isFinished to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsFinished(boolean value) {
+
+          isFinished_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_finished = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsFinished() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          isFinished_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int bestCostTime_ ;
+        /**
+         * <code>uint32 best_cost_time = 4;</code>
+         * @return The bestCostTime.
+         */
+        @java.lang.Override
+        public int getBestCostTime() {
+          return bestCostTime_;
+        }
+        /**
+         * <code>uint32 best_cost_time = 4;</code>
+         * @param value The bestCostTime to set.
+         * @return This builder for chaining.
+         */
+        public Builder setBestCostTime(int value) {
+
+          bestCostTime_ = value;
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 best_cost_time = 4;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearBestCostTime() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          bestCostTime_ = 0;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_CollectUnderwaterDetailInfo.LevelInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_CollectUnderwaterDetailInfo.LevelInfoEntry)
+      private static final emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelInfoEntry>() {
+        @java.lang.Override
+        public LevelInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO> levelInfoList_;
+    private java.util.List<emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry> levelInfoList_;
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO> getLevelInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFOOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO getLevelInfoList(int index) {
+    public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+     * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFOOrBuilder getLevelInfoListOrBuilder(
+    public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
     }
@@ -458,9 +1117,9 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO m =
+                emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.parser(),
+                        emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.parser(),
                         extensionRegistry);
                 if (levelInfoListBuilder_ == null) {
                   ensureLevelInfoListIsMutable();
@@ -487,22 +1146,22 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO> levelInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO>(levelInfoList_);
+          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry>(levelInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFOOrBuilder> levelInfoListBuilder_;
+          emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO> getLevelInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelInfoList_);
         } else {
@@ -510,7 +1169,7 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,9 +1179,9 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO getLevelInfoList(int index) {
+      public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);
         } else {
@@ -530,10 +1189,10 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO value) {
+          int index, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -545,10 +1204,10 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.set(index, builderForValue.build());
@@ -559,9 +1218,9 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public Builder addLevelInfoList(emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO value) {
+      public Builder addLevelInfoList(emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -573,10 +1232,10 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO value) {
+          int index, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -588,10 +1247,10 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder builderForValue) {
+          emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(builderForValue.build());
@@ -602,10 +1261,10 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(index, builderForValue.build());
@@ -616,10 +1275,10 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder addAllLevelInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry> values) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1290,7 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +1303,7 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,16 +1316,16 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder getLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFOOrBuilder getLevelInfoListOrBuilder(
+      public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
           int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);  } else {
@@ -674,9 +1333,9 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFOOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder> 
            getLevelInfoListOrBuilderList() {
         if (levelInfoListBuilder_ != null) {
           return levelInfoListBuilder_.getMessageOrBuilderList();
@@ -685,33 +1344,33 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder addLevelInfoListBuilder() {
+      public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.getDefaultInstance());
+            emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder addLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.getDefaultInstance());
+            index, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .FCCPEPDJEFO level_info_list = 1;</code>
+       * <code>repeated ._CollectUnderwaterDetailInfo.LevelInfoEntry level_info_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder> 
            getLevelInfoListBuilderList() {
         return internalGetLevelInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFOOrBuilder> 
+          emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder> 
           internalGetLevelInfoListFieldBuilder() {
         if (levelInfoListBuilder_ == null) {
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFO.Builder, emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.FCCPEPDJEFOOrBuilder>(
+              emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.CollectUnderwaterDetailInfo._CollectUnderwaterDetailInfo.LevelInfoEntryOrBuilder>(
                   levelInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +1436,11 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__CollectUnderwaterDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,16 +1450,18 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\"_CollectUnderwaterDetailInfo.proto\032\021FC" +
-      "CPEPDJEFO.proto\"E\n\034_CollectUnderwaterDet" +
-      "ailInfo\022%\n\017level_info_list\030\001 \003(\0132\014.FCCPE" +
-      "PDJEFOB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      "\n\"_CollectUnderwaterDetailInfo.proto\"\315\001\n" +
+      "\034_CollectUnderwaterDetailInfo\022E\n\017level_i" +
+      "nfo_list\030\001 \003(\0132,._CollectUnderwaterDetai" +
+      "lInfo.LevelInfoEntry\032f\n\016LevelInfoEntry\022\020" +
+      "\n\010level_id\030\001 \001(\r\022\025\n\ris_level_open\030\002 \001(\010\022" +
+      "\023\n\013is_finished\030\003 \001(\010\022\026\n\016best_cost_time\030\004" +
+      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.getDescriptor(),
         });
     internal_static__CollectUnderwaterDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -803,8 +1469,13 @@ public final class CollectUnderwaterDetailInfo extends com.google.protobuf.Gener
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__CollectUnderwaterDetailInfo_descriptor,
         new java.lang.String[] { "LevelInfoList", });
+    internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_descriptor =
+      internal_static__CollectUnderwaterDetailInfo_descriptor.getNestedType(0);
+    internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__CollectUnderwaterDetailInfo_LevelInfoEntry_descriptor,
+        new java.lang.String[] { "LevelId", "IsLevelOpen", "IsFinished", "BestCostTime", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.FCCPEPDJEFOOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

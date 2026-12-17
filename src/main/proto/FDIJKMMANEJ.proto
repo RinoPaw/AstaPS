@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MathQuaternion.proto";
+import "MichiaeMatsuriRemoveChestMarkNotify.proto";
+
+message FDIJKMMANEJ {
+  MichiaeMatsuriRemoveChestMarkNotify ONBCKKLJAPN = 1;
+  MathQuaternion OMGHECOHOJD = 2;
+}

@@ -31,63 +31,63 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 scene_tag_id_list = 11;</code>
+     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * @return Whether the mapLayerInfo field is set.
+     */
+    boolean hasMapLayerInfo();
+    /**
+     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * @return The mapLayerInfo.
+     */
+    emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo getMapLayerInfo();
+    /**
+     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     */
+    emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder();
+
+    /**
+     * <code>bool is_locked = 2;</code>
+     * @return The isLocked.
+     */
+    boolean getIsLocked();
+
+    /**
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @return A list containing the sceneTagIdList.
      */
     java.util.List<java.lang.Integer> getSceneTagIdListList();
     /**
-     * <code>repeated uint32 scene_tag_id_list = 11;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @return The count of sceneTagIdList.
      */
     int getSceneTagIdListCount();
     /**
-     * <code>repeated uint32 scene_tag_id_list = 11;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @param index The index of the element to return.
      * @return The sceneTagIdList at the given index.
      */
     int getSceneTagIdList(int index);
 
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-     * @return Whether the limitedRegionInfo field is set.
-     */
-    boolean hasLimitedRegionInfo();
-    /**
-     * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-     * @return The limitedRegionInfo.
-     */
-    emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo();
-    /**
-     * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-     */
-    emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder();
-
-    /**
-     * <code>._MapLayerInfo _map_layer_info = 9;</code>
-     * @return Whether the mapLayerInfo field is set.
-     */
-    boolean hasMapLayerInfo();
-    /**
-     * <code>._MapLayerInfo _map_layer_info = 9;</code>
-     * @return The mapLayerInfo.
-     */
-    emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo getMapLayerInfo();
-    /**
-     * <code>._MapLayerInfo _map_layer_info = 9;</code>
-     */
-    emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder();
-
-    /**
-     * <code>uint32 scene_id = 8;</code>
+     * <code>uint32 scene_id = 9;</code>
      * @return The sceneId.
      */
     int getSceneId();
 
     /**
-     * <code>bool is_locked = 7;</code>
-     * @return The isLocked.
+     * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+     * @return Whether the limitedRegionInfo field is set.
      */
-    boolean getIsLocked();
+    boolean hasLimitedRegionInfo();
+    /**
+     * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+     * @return The limitedRegionInfo.
+     */
+    emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo();
+    /**
+     * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+     */
+    emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder();
   }
   /**
    * Protobuf type {@code PlayerWorldSceneInfo}
@@ -133,12 +133,49 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
     }
 
     private int bitField0_;
-    public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 11;
+    public static final int _MAP_LAYER_INFO_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo MapLayerInfo_;
+    /**
+     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * @return Whether the mapLayerInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasMapLayerInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     * @return The mapLayerInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo getMapLayerInfo() {
+      return MapLayerInfo_ == null ? emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance() : MapLayerInfo_;
+    }
+    /**
+     * <code>._MapLayerInfo _map_layer_info = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder() {
+      return MapLayerInfo_ == null ? emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance() : MapLayerInfo_;
+    }
+
+    public static final int IS_LOCKED_FIELD_NUMBER = 2;
+    private boolean isLocked_ = false;
+    /**
+     * <code>bool is_locked = 2;</code>
+     * @return The isLocked.
+     */
+    @java.lang.Override
+    public boolean getIsLocked() {
+      return isLocked_;
+    }
+
+    public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList sceneTagIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 scene_tag_id_list = 11;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @return A list containing the sceneTagIdList.
      */
     @java.lang.Override
@@ -147,14 +184,14 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
       return sceneTagIdList_;
     }
     /**
-     * <code>repeated uint32 scene_tag_id_list = 11;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @return The count of sceneTagIdList.
      */
     public int getSceneTagIdListCount() {
       return sceneTagIdList_.size();
     }
     /**
-     * <code>repeated uint32 scene_tag_id_list = 11;</code>
+     * <code>repeated uint32 scene_tag_id_list = 3;</code>
      * @param index The index of the element to return.
      * @return The sceneTagIdList at the given index.
      */
@@ -163,62 +200,10 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
     }
     private int sceneTagIdListMemoizedSerializedSize = -1;
 
-    public static final int _LIMITED_REGION_INFO_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
-    /**
-     * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-     * @return Whether the limitedRegionInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasLimitedRegionInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-     * @return The limitedRegionInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo() {
-      return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
-    }
-    /**
-     * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
-      return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
-    }
-
-    public static final int _MAP_LAYER_INFO_FIELD_NUMBER = 9;
-    private emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo MapLayerInfo_;
-    /**
-     * <code>._MapLayerInfo _map_layer_info = 9;</code>
-     * @return Whether the mapLayerInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasMapLayerInfo() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>._MapLayerInfo _map_layer_info = 9;</code>
-     * @return The mapLayerInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo getMapLayerInfo() {
-      return MapLayerInfo_ == null ? emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance() : MapLayerInfo_;
-    }
-    /**
-     * <code>._MapLayerInfo _map_layer_info = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder() {
-      return MapLayerInfo_ == null ? emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance() : MapLayerInfo_;
-    }
-
-    public static final int SCENE_ID_FIELD_NUMBER = 8;
+    public static final int SCENE_ID_FIELD_NUMBER = 9;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 8;</code>
+     * <code>uint32 scene_id = 9;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -226,15 +211,30 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
       return sceneId_;
     }
 
-    public static final int IS_LOCKED_FIELD_NUMBER = 7;
-    private boolean isLocked_ = false;
+    public static final int _LIMITED_REGION_INFO_FIELD_NUMBER = 10;
+    private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
     /**
-     * <code>bool is_locked = 7;</code>
-     * @return The isLocked.
+     * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+     * @return Whether the limitedRegionInfo field is set.
      */
     @java.lang.Override
-    public boolean getIsLocked() {
-      return isLocked_;
+    public boolean hasLimitedRegionInfo() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+     * @return The limitedRegionInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo() {
+      return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+    }
+    /**
+     * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
+      return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -253,23 +253,23 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
                         throws java.io.IOException {
       getSerializedSize();
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(3, getLimitedRegionInfo());
+        output.writeMessage(1, getMapLayerInfo());
       }
       if (isLocked_ != false) {
-        output.writeBool(7, isLocked_);
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(8, sceneId_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(9, getMapLayerInfo());
+        output.writeBool(2, isLocked_);
       }
       if (getSceneTagIdListList().size() > 0) {
-        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(26);
         output.writeUInt32NoTag(sceneTagIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < sceneTagIdList_.size(); i++) {
         output.writeUInt32NoTag(sceneTagIdList_.getInt(i));
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(9, sceneId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(10, getLimitedRegionInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -277,19 +277,11 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(3, getLimitedRegionInfo());
+          .computeMessageSize(1, getMapLayerInfo());
       }
       if (isLocked_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, isLocked_);
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, sceneId_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getMapLayerInfo());
+          .computeBoolSize(2, isLocked_);
       }
       {
         int dataSize = 0;
@@ -304,6 +296,14 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
               .computeInt32SizeNoTag(dataSize);
         }
         sceneTagIdListMemoizedSerializedSize = dataSize;
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, sceneId_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(10, getLimitedRegionInfo());
       }
       return size;
     }
@@ -329,22 +329,22 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo other = (emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo) obj;
 
-      if (!getSceneTagIdListList()
-          .equals(other.getSceneTagIdListList())) return false;
-      if (hasLimitedRegionInfo() != other.hasLimitedRegionInfo()) return false;
-      if (hasLimitedRegionInfo()) {
-        if (!getLimitedRegionInfo()
-            .equals(other.getLimitedRegionInfo())) return false;
-      }
       if (hasMapLayerInfo() != other.hasMapLayerInfo()) return false;
       if (hasMapLayerInfo()) {
         if (!getMapLayerInfo()
             .equals(other.getMapLayerInfo())) return false;
       }
-      if (getSceneId()
-          != other.getSceneId()) return false;
       if (getIsLocked()
           != other.getIsLocked()) return false;
+      if (!getSceneTagIdListList()
+          .equals(other.getSceneTagIdListList())) return false;
+      if (getSceneId()
+          != other.getSceneId()) return false;
+      if (hasLimitedRegionInfo() != other.hasLimitedRegionInfo()) return false;
+      if (hasLimitedRegionInfo()) {
+        if (!getLimitedRegionInfo()
+            .equals(other.getLimitedRegionInfo())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -356,23 +356,23 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getSceneTagIdListCount() > 0) {
-        hash = (37 * hash) + SCENE_TAG_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getSceneTagIdListList().hashCode();
-      }
-      if (hasLimitedRegionInfo()) {
-        hash = (37 * hash) + _LIMITED_REGION_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getLimitedRegionInfo().hashCode();
-      }
       if (hasMapLayerInfo()) {
         hash = (37 * hash) + _MAP_LAYER_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getMapLayerInfo().hashCode();
       }
-      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSceneId();
       hash = (37 * hash) + IS_LOCKED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsLocked());
+      if (getSceneTagIdListCount() > 0) {
+        hash = (37 * hash) + SCENE_TAG_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getSceneTagIdListList().hashCode();
+      }
+      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSceneId();
+      if (hasLimitedRegionInfo()) {
+        hash = (37 * hash) + _LIMITED_REGION_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getLimitedRegionInfo().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -503,27 +503,27 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetLimitedRegionInfoFieldBuilder();
           internalGetMapLayerInfoFieldBuilder();
+          internalGetLimitedRegionInfoFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        sceneTagIdList_ = emptyIntList();
-        LimitedRegionInfo_ = null;
-        if (LimitedRegionInfoBuilder_ != null) {
-          LimitedRegionInfoBuilder_.dispose();
-          LimitedRegionInfoBuilder_ = null;
-        }
         MapLayerInfo_ = null;
         if (MapLayerInfoBuilder_ != null) {
           MapLayerInfoBuilder_.dispose();
           MapLayerInfoBuilder_ = null;
         }
-        sceneId_ = 0;
         isLocked_ = false;
+        sceneTagIdList_ = emptyIntList();
+        sceneId_ = 0;
+        LimitedRegionInfo_ = null;
+        if (LimitedRegionInfoBuilder_ != null) {
+          LimitedRegionInfoBuilder_.dispose();
+          LimitedRegionInfoBuilder_ = null;
+        }
         return this;
       }
 
@@ -557,28 +557,28 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
 
       private void buildPartial0(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          sceneTagIdList_.makeImmutable();
-          result.sceneTagIdList_ = sceneTagIdList_;
-        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.LimitedRegionInfo_ = LimitedRegionInfoBuilder_ == null
-              ? LimitedRegionInfo_
-              : LimitedRegionInfoBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.MapLayerInfo_ = MapLayerInfoBuilder_ == null
               ? MapLayerInfo_
               : MapLayerInfoBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isLocked_ = isLocked_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          sceneTagIdList_.makeImmutable();
+          result.sceneTagIdList_ = sceneTagIdList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.sceneId_ = sceneId_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isLocked_ = isLocked_;
+          result.LimitedRegionInfo_ = LimitedRegionInfoBuilder_ == null
+              ? LimitedRegionInfo_
+              : LimitedRegionInfoBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -595,28 +595,28 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo other) {
         if (other == emu.grasscutter.net.proto.PlayerWorldSceneInfoOuterClass.PlayerWorldSceneInfo.getDefaultInstance()) return this;
+        if (other.hasMapLayerInfo()) {
+          mergeMapLayerInfo(other.getMapLayerInfo());
+        }
+        if (other.getIsLocked() != false) {
+          setIsLocked(other.getIsLocked());
+        }
         if (!other.sceneTagIdList_.isEmpty()) {
           if (sceneTagIdList_.isEmpty()) {
             sceneTagIdList_ = other.sceneTagIdList_;
             sceneTagIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000004;
           } else {
             ensureSceneTagIdListIsMutable();
             sceneTagIdList_.addAll(other.sceneTagIdList_);
           }
           onChanged();
         }
-        if (other.hasLimitedRegionInfo()) {
-          mergeLimitedRegionInfo(other.getLimitedRegionInfo());
-        }
-        if (other.hasMapLayerInfo()) {
-          mergeMapLayerInfo(other.getMapLayerInfo());
-        }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
         }
-        if (other.getIsLocked() != false) {
-          setIsLocked(other.getIsLocked());
+        if (other.hasLimitedRegionInfo()) {
+          mergeLimitedRegionInfo(other.getLimitedRegionInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -642,37 +642,25 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 26: {
-                input.readMessage(
-                    internalGetLimitedRegionInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 26
-              case 56: {
-                isLocked_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 56
-              case 64: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
-              case 74: {
+              case 10: {
                 input.readMessage(
                     internalGetMapLayerInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 74
-              case 88: {
+              } // case 10
+              case 16: {
+                isLocked_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
                 int v = input.readUInt32();
                 ensureSceneTagIdListIsMutable();
                 sceneTagIdList_.addInt(v);
                 break;
-              } // case 88
-              case 90: {
+              } // case 24
+              case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureSceneTagIdListIsMutable();
@@ -681,7 +669,19 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
                 }
                 input.popLimit(limit);
                 break;
-              } // case 90
+              } // case 26
+              case 72: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 72
+              case 82: {
+                input.readMessage(
+                    internalGetLimitedRegionInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -699,221 +699,18 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList sceneTagIdList_ = emptyIntList();
-      private void ensureSceneTagIdListIsMutable() {
-        if (!sceneTagIdList_.isModifiable()) {
-          sceneTagIdList_ = makeMutableCopy(sceneTagIdList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 11;</code>
-       * @return A list containing the sceneTagIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getSceneTagIdListList() {
-        sceneTagIdList_.makeImmutable();
-        return sceneTagIdList_;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 11;</code>
-       * @return The count of sceneTagIdList.
-       */
-      public int getSceneTagIdListCount() {
-        return sceneTagIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 11;</code>
-       * @param index The index of the element to return.
-       * @return The sceneTagIdList at the given index.
-       */
-      public int getSceneTagIdList(int index) {
-        return sceneTagIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 11;</code>
-       * @param index The index to set the value at.
-       * @param value The sceneTagIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSceneTagIdList(
-          int index, int value) {
-
-        ensureSceneTagIdListIsMutable();
-        sceneTagIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 11;</code>
-       * @param value The sceneTagIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addSceneTagIdList(int value) {
-
-        ensureSceneTagIdListIsMutable();
-        sceneTagIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 11;</code>
-       * @param values The sceneTagIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllSceneTagIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureSceneTagIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, sceneTagIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSceneTagIdList() {
-        sceneTagIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder> LimitedRegionInfoBuilder_;
-      /**
-       * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-       * @return Whether the limitedRegionInfo field is set.
-       */
-      public boolean hasLimitedRegionInfo() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-       * @return The limitedRegionInfo.
-       */
-      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo() {
-        if (LimitedRegionInfoBuilder_ == null) {
-          return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
-        } else {
-          return LimitedRegionInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-       */
-      public Builder setLimitedRegionInfo(emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo value) {
-        if (LimitedRegionInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          LimitedRegionInfo_ = value;
-        } else {
-          LimitedRegionInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-       */
-      public Builder setLimitedRegionInfo(
-          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder builderForValue) {
-        if (LimitedRegionInfoBuilder_ == null) {
-          LimitedRegionInfo_ = builderForValue.build();
-        } else {
-          LimitedRegionInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-       */
-      public Builder mergeLimitedRegionInfo(emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo value) {
-        if (LimitedRegionInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            LimitedRegionInfo_ != null &&
-            LimitedRegionInfo_ != emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance()) {
-            getLimitedRegionInfoBuilder().mergeFrom(value);
-          } else {
-            LimitedRegionInfo_ = value;
-          }
-        } else {
-          LimitedRegionInfoBuilder_.mergeFrom(value);
-        }
-        if (LimitedRegionInfo_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-       */
-      public Builder clearLimitedRegionInfo() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        LimitedRegionInfo_ = null;
-        if (LimitedRegionInfoBuilder_ != null) {
-          LimitedRegionInfoBuilder_.dispose();
-          LimitedRegionInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-       */
-      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder getLimitedRegionInfoBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetLimitedRegionInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-       */
-      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
-        if (LimitedRegionInfoBuilder_ != null) {
-          return LimitedRegionInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return LimitedRegionInfo_ == null ?
-              emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
-        }
-      }
-      /**
-       * <code>._LimitedRegionInfo _limited_region_info = 3;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder> 
-          internalGetLimitedRegionInfoFieldBuilder() {
-        if (LimitedRegionInfoBuilder_ == null) {
-          LimitedRegionInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder>(
-                  getLimitedRegionInfo(),
-                  getParentForChildren(),
-                  isClean());
-          LimitedRegionInfo_ = null;
-        }
-        return LimitedRegionInfoBuilder_;
-      }
-
       private emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo MapLayerInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder> MapLayerInfoBuilder_;
       /**
-       * <code>._MapLayerInfo _map_layer_info = 9;</code>
+       * <code>._MapLayerInfo _map_layer_info = 1;</code>
        * @return Whether the mapLayerInfo field is set.
        */
       public boolean hasMapLayerInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 9;</code>
+       * <code>._MapLayerInfo _map_layer_info = 1;</code>
        * @return The mapLayerInfo.
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo getMapLayerInfo() {
@@ -924,7 +721,7 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 9;</code>
+       * <code>._MapLayerInfo _map_layer_info = 1;</code>
        */
       public Builder setMapLayerInfo(emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo value) {
         if (MapLayerInfoBuilder_ == null) {
@@ -933,12 +730,12 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         } else {
           MapLayerInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 9;</code>
+       * <code>._MapLayerInfo _map_layer_info = 1;</code>
        */
       public Builder setMapLayerInfo(
           emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder builderForValue) {
@@ -947,16 +744,16 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         } else {
           MapLayerInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 9;</code>
+       * <code>._MapLayerInfo _map_layer_info = 1;</code>
        */
       public Builder mergeMapLayerInfo(emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo value) {
         if (MapLayerInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             MapLayerInfo_ != null &&
             MapLayerInfo_ != emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance()) {
             getMapLayerInfoBuilder().mergeFrom(value);
@@ -967,16 +764,16 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
           MapLayerInfoBuilder_.mergeFrom(value);
         }
         if (MapLayerInfo_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 9;</code>
+       * <code>._MapLayerInfo _map_layer_info = 1;</code>
        */
       public Builder clearMapLayerInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         MapLayerInfo_ = null;
         if (MapLayerInfoBuilder_ != null) {
           MapLayerInfoBuilder_.dispose();
@@ -986,15 +783,15 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 9;</code>
+       * <code>._MapLayerInfo _map_layer_info = 1;</code>
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder getMapLayerInfoBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetMapLayerInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 9;</code>
+       * <code>._MapLayerInfo _map_layer_info = 1;</code>
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder() {
         if (MapLayerInfoBuilder_ != null) {
@@ -1005,7 +802,7 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 9;</code>
+       * <code>._MapLayerInfo _map_layer_info = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder> 
@@ -1021,9 +818,125 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         return MapLayerInfoBuilder_;
       }
 
+      private boolean isLocked_ ;
+      /**
+       * <code>bool is_locked = 2;</code>
+       * @return The isLocked.
+       */
+      @java.lang.Override
+      public boolean getIsLocked() {
+        return isLocked_;
+      }
+      /**
+       * <code>bool is_locked = 2;</code>
+       * @param value The isLocked to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsLocked(boolean value) {
+
+        isLocked_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_locked = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsLocked() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isLocked_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList sceneTagIdList_ = emptyIntList();
+      private void ensureSceneTagIdListIsMutable() {
+        if (!sceneTagIdList_.isModifiable()) {
+          sceneTagIdList_ = makeMutableCopy(sceneTagIdList_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
+       * @return A list containing the sceneTagIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getSceneTagIdListList() {
+        sceneTagIdList_.makeImmutable();
+        return sceneTagIdList_;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
+       * @return The count of sceneTagIdList.
+       */
+      public int getSceneTagIdListCount() {
+        return sceneTagIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The sceneTagIdList at the given index.
+       */
+      public int getSceneTagIdList(int index) {
+        return sceneTagIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The sceneTagIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSceneTagIdList(
+          int index, int value) {
+
+        ensureSceneTagIdListIsMutable();
+        sceneTagIdList_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
+       * @param value The sceneTagIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSceneTagIdList(int value) {
+
+        ensureSceneTagIdListIsMutable();
+        sceneTagIdList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
+       * @param values The sceneTagIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllSceneTagIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureSceneTagIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, sceneTagIdList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneTagIdList() {
+        sceneTagIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 8;</code>
+       * <code>uint32 scene_id = 9;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -1031,7 +944,7 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 8;</code>
+       * <code>uint32 scene_id = 9;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -1043,7 +956,7 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint32 scene_id = 8;</code>
+       * <code>uint32 scene_id = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -1053,36 +966,123 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private boolean isLocked_ ;
+      private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder> LimitedRegionInfoBuilder_;
       /**
-       * <code>bool is_locked = 7;</code>
-       * @return The isLocked.
+       * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+       * @return Whether the limitedRegionInfo field is set.
        */
-      @java.lang.Override
-      public boolean getIsLocked() {
-        return isLocked_;
+      public boolean hasLimitedRegionInfo() {
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>bool is_locked = 7;</code>
-       * @param value The isLocked to set.
-       * @return This builder for chaining.
+       * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+       * @return The limitedRegionInfo.
        */
-      public Builder setIsLocked(boolean value) {
-
-        isLocked_ = value;
+      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo() {
+        if (LimitedRegionInfoBuilder_ == null) {
+          return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+        } else {
+          return LimitedRegionInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+       */
+      public Builder setLimitedRegionInfo(emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo value) {
+        if (LimitedRegionInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          LimitedRegionInfo_ = value;
+        } else {
+          LimitedRegionInfoBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_locked = 7;</code>
-       * @return This builder for chaining.
+       * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
        */
-      public Builder clearIsLocked() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        isLocked_ = false;
+      public Builder setLimitedRegionInfo(
+          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder builderForValue) {
+        if (LimitedRegionInfoBuilder_ == null) {
+          LimitedRegionInfo_ = builderForValue.build();
+        } else {
+          LimitedRegionInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+       */
+      public Builder mergeLimitedRegionInfo(emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo value) {
+        if (LimitedRegionInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            LimitedRegionInfo_ != null &&
+            LimitedRegionInfo_ != emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance()) {
+            getLimitedRegionInfoBuilder().mergeFrom(value);
+          } else {
+            LimitedRegionInfo_ = value;
+          }
+        } else {
+          LimitedRegionInfoBuilder_.mergeFrom(value);
+        }
+        if (LimitedRegionInfo_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+       */
+      public Builder clearLimitedRegionInfo() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        LimitedRegionInfo_ = null;
+        if (LimitedRegionInfoBuilder_ != null) {
+          LimitedRegionInfoBuilder_.dispose();
+          LimitedRegionInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+       */
+      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder getLimitedRegionInfoBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetLimitedRegionInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+       */
+      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
+        if (LimitedRegionInfoBuilder_ != null) {
+          return LimitedRegionInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return LimitedRegionInfo_ == null ?
+              emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+        }
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 10;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder> 
+          internalGetLimitedRegionInfoFieldBuilder() {
+        if (LimitedRegionInfoBuilder_ == null) {
+          LimitedRegionInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder>(
+                  getLimitedRegionInfo(),
+                  getParentForChildren(),
+                  isClean());
+          LimitedRegionInfo_ = null;
+        }
+        return LimitedRegionInfoBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:PlayerWorldSceneInfo)
@@ -1152,11 +1152,11 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
     java.lang.String[] descriptorData = {
       "\n\032PlayerWorldSceneInfo.proto\032\030_LimitedRe" +
       "gionInfo.proto\032\023_MapLayerInfo.proto\"\262\001\n\024" +
-      "PlayerWorldSceneInfo\022\031\n\021scene_tag_id_lis" +
-      "t\030\013 \003(\r\0221\n\024_limited_region_info\030\003 \001(\0132\023." +
-      "_LimitedRegionInfo\022\'\n\017_map_layer_info\030\t " +
-      "\001(\0132\016._MapLayerInfo\022\020\n\010scene_id\030\010 \001(\r\022\021\n" +
-      "\tis_locked\030\007 \001(\010B\033\n\031emu.grasscutter.net." +
+      "PlayerWorldSceneInfo\022\'\n\017_map_layer_info\030" +
+      "\001 \001(\0132\016._MapLayerInfo\022\021\n\tis_locked\030\002 \001(\010" +
+      "\022\031\n\021scene_tag_id_list\030\003 \003(\r\022\020\n\010scene_id\030" +
+      "\t \001(\r\0221\n\024_limited_region_info\030\n \001(\0132\023._L" +
+      "imitedRegionInfoB\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1170,7 +1170,7 @@ public final class PlayerWorldSceneInfoOuterClass extends com.google.protobuf.Ge
     internal_static_PlayerWorldSceneInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerWorldSceneInfo_descriptor,
-        new java.lang.String[] { "SceneTagIdList", "LimitedRegionInfo", "MapLayerInfo", "SceneId", "IsLocked", });
+        new java.lang.String[] { "MapLayerInfo", "IsLocked", "SceneTagIdList", "SceneId", "LimitedRegionInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.LimitedRegionInfo.getDescriptor();
     emu.grasscutter.net.proto.MapLayerInfo.getDescriptor();

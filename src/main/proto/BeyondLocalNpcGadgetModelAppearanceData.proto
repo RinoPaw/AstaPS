@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalNpcGadgetModelAppearanceData {
+  int32 hair_color = 2;
+  int32 skin_color = 3;
+}

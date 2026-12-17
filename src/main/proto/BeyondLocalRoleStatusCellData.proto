@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalRoleStatusCellParamData.proto";
+
+message BeyondLocalRoleStatusCellData {
+  uint32 cell_id = 1;
+  repeated BeyondLocalRoleStatusCellParamData MDEHCHMGFMB = 2;
+}

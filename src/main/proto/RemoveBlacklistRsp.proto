@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6883
+message RemoveBlacklistRsp {
+  uint32 target_uid = 11;
+  int32 retcode = 14;
+}

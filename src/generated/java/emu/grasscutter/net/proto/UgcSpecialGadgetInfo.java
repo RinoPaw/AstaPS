@@ -31,12 +31,6 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 ugc_gadget_config_id = 3;</code>
-     * @return The ugcGadgetConfigId.
-     */
-    int getUgcGadgetConfigId();
-
-    /**
      * <code>uint32 group_id = 1;</code>
      * @return The groupId.
      */
@@ -47,6 +41,12 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
      * @return The guid.
      */
     int getGuid();
+
+    /**
+     * <code>uint32 APIPPPHLHOP = 3;</code>
+     * @return The aPIPPPHLHOP.
+     */
+    int getAPIPPPHLHOP();
   }
   /**
    * Protobuf type {@code _UgcSpecialGadgetInfo}
@@ -90,17 +90,6 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.UgcSpecialGadgetInfo._UgcSpecialGadgetInfo.class, emu.grasscutter.net.proto.UgcSpecialGadgetInfo._UgcSpecialGadgetInfo.Builder.class);
     }
 
-    public static final int UGC_GADGET_CONFIG_ID_FIELD_NUMBER = 3;
-    private int ugcGadgetConfigId_ = 0;
-    /**
-     * <code>uint32 ugc_gadget_config_id = 3;</code>
-     * @return The ugcGadgetConfigId.
-     */
-    @java.lang.Override
-    public int getUgcGadgetConfigId() {
-      return ugcGadgetConfigId_;
-    }
-
     public static final int GROUP_ID_FIELD_NUMBER = 1;
     private int groupId_ = 0;
     /**
@@ -123,6 +112,17 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       return guid_;
     }
 
+    public static final int APIPPPHLHOP_FIELD_NUMBER = 3;
+    private int aPIPPPHLHOP_ = 0;
+    /**
+     * <code>uint32 APIPPPHLHOP = 3;</code>
+     * @return The aPIPPPHLHOP.
+     */
+    @java.lang.Override
+    public int getAPIPPPHLHOP() {
+      return aPIPPPHLHOP_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -143,8 +143,8 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       if (guid_ != 0) {
         output.writeUInt32(2, guid_);
       }
-      if (ugcGadgetConfigId_ != 0) {
-        output.writeUInt32(3, ugcGadgetConfigId_);
+      if (aPIPPPHLHOP_ != 0) {
+        output.writeUInt32(3, aPIPPPHLHOP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -158,9 +158,9 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, guid_);
       }
-      if (ugcGadgetConfigId_ != 0) {
+      if (aPIPPPHLHOP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, ugcGadgetConfigId_);
+          .computeUInt32Size(3, aPIPPPHLHOP_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.UgcSpecialGadgetInfo._UgcSpecialGadgetInfo other = (emu.grasscutter.net.proto.UgcSpecialGadgetInfo._UgcSpecialGadgetInfo) obj;
 
-      if (getUgcGadgetConfigId()
-          != other.getUgcGadgetConfigId()) return false;
       if (getGroupId()
           != other.getGroupId()) return false;
       if (getGuid()
           != other.getGuid()) return false;
+      if (getAPIPPPHLHOP()
+          != other.getAPIPPPHLHOP()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + UGC_GADGET_CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getUgcGadgetConfigId();
       hash = (37 * hash) + GROUP_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGroupId();
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + getGuid();
+      hash = (37 * hash) + APIPPPHLHOP_FIELD_NUMBER;
+      hash = (53 * hash) + getAPIPPPHLHOP();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        ugcGadgetConfigId_ = 0;
         groupId_ = 0;
         guid_ = 0;
+        aPIPPPHLHOP_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.UgcSpecialGadgetInfo._UgcSpecialGadgetInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.ugcGadgetConfigId_ = ugcGadgetConfigId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.groupId_ = groupId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.guid_ = guid_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.aPIPPPHLHOP_ = aPIPPPHLHOP_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.UgcSpecialGadgetInfo._UgcSpecialGadgetInfo other) {
         if (other == emu.grasscutter.net.proto.UgcSpecialGadgetInfo._UgcSpecialGadgetInfo.getDefaultInstance()) return this;
-        if (other.getUgcGadgetConfigId() != 0) {
-          setUgcGadgetConfigId(other.getUgcGadgetConfigId());
-        }
         if (other.getGroupId() != 0) {
           setGroupId(other.getGroupId());
         }
         if (other.getGuid() != 0) {
           setGuid(other.getGuid());
+        }
+        if (other.getAPIPPPHLHOP() != 0) {
+          setAPIPPPHLHOP(other.getAPIPPPHLHOP());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,17 +434,17 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
                 break;
               case 8: {
                 groupId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 guid_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                ugcGadgetConfigId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                aPIPPPHLHOP_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -464,38 +464,6 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private int ugcGadgetConfigId_ ;
-      /**
-       * <code>uint32 ugc_gadget_config_id = 3;</code>
-       * @return The ugcGadgetConfigId.
-       */
-      @java.lang.Override
-      public int getUgcGadgetConfigId() {
-        return ugcGadgetConfigId_;
-      }
-      /**
-       * <code>uint32 ugc_gadget_config_id = 3;</code>
-       * @param value The ugcGadgetConfigId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUgcGadgetConfigId(int value) {
-
-        ugcGadgetConfigId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 ugc_gadget_config_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUgcGadgetConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        ugcGadgetConfigId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int groupId_ ;
       /**
        * <code>uint32 group_id = 1;</code>
@@ -513,7 +481,7 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       public Builder setGroupId(int value) {
 
         groupId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -522,7 +490,7 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearGroupId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         groupId_ = 0;
         onChanged();
         return this;
@@ -545,7 +513,7 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       public Builder setGuid(int value) {
 
         guid_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -554,8 +522,40 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         guid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int aPIPPPHLHOP_ ;
+      /**
+       * <code>uint32 APIPPPHLHOP = 3;</code>
+       * @return The aPIPPPHLHOP.
+       */
+      @java.lang.Override
+      public int getAPIPPPHLHOP() {
+        return aPIPPPHLHOP_;
+      }
+      /**
+       * <code>uint32 APIPPPHLHOP = 3;</code>
+       * @param value The aPIPPPHLHOP to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAPIPPPHLHOP(int value) {
+
+        aPIPPPHLHOP_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 APIPPPHLHOP = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAPIPPPHLHOP() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        aPIPPPHLHOP_ = 0;
         onChanged();
         return this;
       }
@@ -625,10 +625,10 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_UgcSpecialGadgetInfo.proto\"U\n\025_UgcSpe" +
-      "cialGadgetInfo\022\034\n\024ugc_gadget_config_id\030\003" +
-      " \001(\r\022\020\n\010group_id\030\001 \001(\r\022\014\n\004guid\030\002 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\033_UgcSpecialGadgetInfo.proto\"L\n\025_UgcSpe" +
+      "cialGadgetInfo\022\020\n\010group_id\030\001 \001(\r\022\014\n\004guid" +
+      "\030\002 \001(\r\022\023\n\013APIPPPHLHOP\030\003 \001(\rB\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -639,7 +639,7 @@ public final class UgcSpecialGadgetInfo extends com.google.protobuf.GeneratedFil
     internal_static__UgcSpecialGadgetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__UgcSpecialGadgetInfo_descriptor,
-        new java.lang.String[] { "UgcGadgetConfigId", "GroupId", "Guid", });
+        new java.lang.String[] { "GroupId", "Guid", "APIPPPHLHOP", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

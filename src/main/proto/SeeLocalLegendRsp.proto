@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26036
+message SeeLocalLegendRsp {
+  uint32 local_legend_id = 11;
+  int32 retcode = 12;
+}

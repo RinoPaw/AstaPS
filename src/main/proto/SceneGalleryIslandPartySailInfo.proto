@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GalleryStartSource.proto";
+import "IslandPartySailStage.proto";
+
+message SceneGalleryIslandPartySailInfo {
+  IslandPartySailStage stage = 1;
+  uint32 coin = 2;
+  GalleryStartSource start_source = 3;
+  uint32 HKJLFAGIDOI = 4;
+  uint32 CPOHBPIIDEE = 5;
+  uint32 FMGMEPPCDDF = 11;
+  uint32 LFOKNNJIEBO = 14;
+}

@@ -31,46 +31,46 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>float PFMMGCNBAGJ = 1;</code>
+     * @return The pFMMGCNBAGJ.
      */
-    java.util.List<emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED> 
-        getPEDAILGLAIFList();
+    float getPFMMGCNBAGJ();
+
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
      */
-    emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED getPEDAILGLAIF(int index);
+    java.util.List<emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval> 
+        getIntervalsList();
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
      */
-    int getPEDAILGLAIFCount();
+    emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval getIntervals(int index);
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMEDOrBuilder> 
-        getPEDAILGLAIFOrBuilderList();
+    int getIntervalsCount();
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
      */
-    emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMEDOrBuilder getPEDAILGLAIFOrBuilder(
+    java.util.List<? extends emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpIntervalOrBuilder> 
+        getIntervalsOrBuilderList();
+    /**
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
+     */
+    emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpIntervalOrBuilder getIntervalsOrBuilder(
         int index);
 
     /**
-     * <code>float GCNFBILIMAN = 20001;</code>
-     * @return The gCNFBILIMAN.
+     * <code>bool enable_charge = 3;</code>
+     * @return The enableCharge.
      */
-    float getGCNFBILIMAN();
+    boolean getEnableCharge();
 
     /**
-     * <code>float BCFFJHMCNJC = 20002;</code>
-     * @return The bCFFJHMCNJC.
+     * <code>float LPPIDMBLANH = 4;</code>
+     * @return The lPPIDMBLANH.
      */
-    float getBCFFJHMCNJC();
-
-    /**
-     * <code>bool OIMIDKCFJKC = 20003;</code>
-     * @return The oIMIDKCFJKC.
-     */
-    boolean getOIMIDKCFJKC();
+    float getLPPIDMBLANH();
   }
   /**
    * Protobuf type {@code _ComboJump}
@@ -94,7 +94,7 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _ComboJump() {
-      pEDAILGLAIF_ = java.util.Collections.emptyList();
+      intervals_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -115,78 +115,78 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.ComboJump._ComboJump.class, emu.grasscutter.net.proto.ComboJump._ComboJump.Builder.class);
     }
 
-    public static final int PEDAILGLAIF_FIELD_NUMBER = 2;
+    public static final int PFMMGCNBAGJ_FIELD_NUMBER = 1;
+    private float pFMMGCNBAGJ_ = 0F;
+    /**
+     * <code>float PFMMGCNBAGJ = 1;</code>
+     * @return The pFMMGCNBAGJ.
+     */
+    @java.lang.Override
+    public float getPFMMGCNBAGJ() {
+      return pFMMGCNBAGJ_;
+    }
+
+    public static final int INTERVALS_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED> pEDAILGLAIF_;
+    private java.util.List<emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval> intervals_;
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED> getPEDAILGLAIFList() {
-      return pEDAILGLAIF_;
+    public java.util.List<emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval> getIntervalsList() {
+      return intervals_;
     }
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMEDOrBuilder> 
-        getPEDAILGLAIFOrBuilderList() {
-      return pEDAILGLAIF_;
+    public java.util.List<? extends emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpIntervalOrBuilder> 
+        getIntervalsOrBuilderList() {
+      return intervals_;
     }
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
      */
     @java.lang.Override
-    public int getPEDAILGLAIFCount() {
-      return pEDAILGLAIF_.size();
+    public int getIntervalsCount() {
+      return intervals_.size();
     }
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED getPEDAILGLAIF(int index) {
-      return pEDAILGLAIF_.get(index);
+    public emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval getIntervals(int index) {
+      return intervals_.get(index);
     }
     /**
-     * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+     * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMEDOrBuilder getPEDAILGLAIFOrBuilder(
+    public emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpIntervalOrBuilder getIntervalsOrBuilder(
         int index) {
-      return pEDAILGLAIF_.get(index);
+      return intervals_.get(index);
     }
 
-    public static final int GCNFBILIMAN_FIELD_NUMBER = 20001;
-    private float gCNFBILIMAN_ = 0F;
+    public static final int ENABLE_CHARGE_FIELD_NUMBER = 3;
+    private boolean enableCharge_ = false;
     /**
-     * <code>float GCNFBILIMAN = 20001;</code>
-     * @return The gCNFBILIMAN.
+     * <code>bool enable_charge = 3;</code>
+     * @return The enableCharge.
      */
     @java.lang.Override
-    public float getGCNFBILIMAN() {
-      return gCNFBILIMAN_;
+    public boolean getEnableCharge() {
+      return enableCharge_;
     }
 
-    public static final int BCFFJHMCNJC_FIELD_NUMBER = 20002;
-    private float bCFFJHMCNJC_ = 0F;
+    public static final int LPPIDMBLANH_FIELD_NUMBER = 4;
+    private float lPPIDMBLANH_ = 0F;
     /**
-     * <code>float BCFFJHMCNJC = 20002;</code>
-     * @return The bCFFJHMCNJC.
+     * <code>float LPPIDMBLANH = 4;</code>
+     * @return The lPPIDMBLANH.
      */
     @java.lang.Override
-    public float getBCFFJHMCNJC() {
-      return bCFFJHMCNJC_;
-    }
-
-    public static final int OIMIDKCFJKC_FIELD_NUMBER = 20003;
-    private boolean oIMIDKCFJKC_ = false;
-    /**
-     * <code>bool OIMIDKCFJKC = 20003;</code>
-     * @return The oIMIDKCFJKC.
-     */
-    @java.lang.Override
-    public boolean getOIMIDKCFJKC() {
-      return oIMIDKCFJKC_;
+    public float getLPPIDMBLANH() {
+      return lPPIDMBLANH_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -203,42 +203,42 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < pEDAILGLAIF_.size(); i++) {
-        output.writeMessage(2, pEDAILGLAIF_.get(i));
+      if (java.lang.Float.floatToRawIntBits(pFMMGCNBAGJ_) != 0) {
+        output.writeFloat(1, pFMMGCNBAGJ_);
       }
-      if (java.lang.Float.floatToRawIntBits(gCNFBILIMAN_) != 0) {
-        output.writeFloat(20001, gCNFBILIMAN_);
+      for (int i = 0; i < intervals_.size(); i++) {
+        output.writeMessage(2, intervals_.get(i));
       }
-      if (java.lang.Float.floatToRawIntBits(bCFFJHMCNJC_) != 0) {
-        output.writeFloat(20002, bCFFJHMCNJC_);
+      if (enableCharge_ != false) {
+        output.writeBool(3, enableCharge_);
       }
-      if (oIMIDKCFJKC_ != false) {
-        output.writeBool(20003, oIMIDKCFJKC_);
+      if (java.lang.Float.floatToRawIntBits(lPPIDMBLANH_) != 0) {
+        output.writeFloat(4, lPPIDMBLANH_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (java.lang.Float.floatToRawIntBits(pFMMGCNBAGJ_) != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeFloatSize(1, pFMMGCNBAGJ_);
+      }
 
           {
-            final int count = pEDAILGLAIF_.size();
+            final int count = intervals_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(pEDAILGLAIF_.get(i));
+                .computeMessageSizeNoTag(intervals_.get(i));
             }
             size += 1 * count;
           }
-      if (java.lang.Float.floatToRawIntBits(gCNFBILIMAN_) != 0) {
+      if (enableCharge_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20001, gCNFBILIMAN_);
+          .computeBoolSize(3, enableCharge_);
       }
-      if (java.lang.Float.floatToRawIntBits(bCFFJHMCNJC_) != 0) {
+      if (java.lang.Float.floatToRawIntBits(lPPIDMBLANH_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20002, bCFFJHMCNJC_);
-      }
-      if (oIMIDKCFJKC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20003, oIMIDKCFJKC_);
+          .computeFloatSize(4, lPPIDMBLANH_);
       }
       return size;
     }
@@ -264,16 +264,16 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.ComboJump._ComboJump other = (emu.grasscutter.net.proto.ComboJump._ComboJump) obj;
 
-      if (!getPEDAILGLAIFList()
-          .equals(other.getPEDAILGLAIFList())) return false;
-      if (java.lang.Float.floatToIntBits(getGCNFBILIMAN())
+      if (java.lang.Float.floatToIntBits(getPFMMGCNBAGJ())
           != java.lang.Float.floatToIntBits(
-              other.getGCNFBILIMAN())) return false;
-      if (java.lang.Float.floatToIntBits(getBCFFJHMCNJC())
+              other.getPFMMGCNBAGJ())) return false;
+      if (!getIntervalsList()
+          .equals(other.getIntervalsList())) return false;
+      if (getEnableCharge()
+          != other.getEnableCharge()) return false;
+      if (java.lang.Float.floatToIntBits(getLPPIDMBLANH())
           != java.lang.Float.floatToIntBits(
-              other.getBCFFJHMCNJC())) return false;
-      if (getOIMIDKCFJKC()
-          != other.getOIMIDKCFJKC()) return false;
+              other.getLPPIDMBLANH())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -285,19 +285,19 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPEDAILGLAIFCount() > 0) {
-        hash = (37 * hash) + PEDAILGLAIF_FIELD_NUMBER;
-        hash = (53 * hash) + getPEDAILGLAIFList().hashCode();
+      hash = (37 * hash) + PFMMGCNBAGJ_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getPFMMGCNBAGJ());
+      if (getIntervalsCount() > 0) {
+        hash = (37 * hash) + INTERVALS_FIELD_NUMBER;
+        hash = (53 * hash) + getIntervalsList().hashCode();
       }
-      hash = (37 * hash) + GCNFBILIMAN_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getGCNFBILIMAN());
-      hash = (37 * hash) + BCFFJHMCNJC_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getBCFFJHMCNJC());
-      hash = (37 * hash) + OIMIDKCFJKC_FIELD_NUMBER;
+      hash = (37 * hash) + ENABLE_CHARGE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOIMIDKCFJKC());
+          getEnableCharge());
+      hash = (37 * hash) + LPPIDMBLANH_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getLPPIDMBLANH());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -429,16 +429,16 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (pEDAILGLAIFBuilder_ == null) {
-          pEDAILGLAIF_ = java.util.Collections.emptyList();
+        pFMMGCNBAGJ_ = 0F;
+        if (intervalsBuilder_ == null) {
+          intervals_ = java.util.Collections.emptyList();
         } else {
-          pEDAILGLAIF_ = null;
-          pEDAILGLAIFBuilder_.clear();
+          intervals_ = null;
+          intervalsBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        gCNFBILIMAN_ = 0F;
-        bCFFJHMCNJC_ = 0F;
-        oIMIDKCFJKC_ = false;
+        bitField0_ = (bitField0_ & ~0x00000002);
+        enableCharge_ = false;
+        lPPIDMBLANH_ = 0F;
         return this;
       }
 
@@ -472,27 +472,27 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ComboJump._ComboJump result) {
-        if (pEDAILGLAIFBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            pEDAILGLAIF_ = java.util.Collections.unmodifiableList(pEDAILGLAIF_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+        if (intervalsBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            intervals_ = java.util.Collections.unmodifiableList(intervals_);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
-          result.pEDAILGLAIF_ = pEDAILGLAIF_;
+          result.intervals_ = intervals_;
         } else {
-          result.pEDAILGLAIF_ = pEDAILGLAIFBuilder_.build();
+          result.intervals_ = intervalsBuilder_.build();
         }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.ComboJump._ComboJump result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gCNFBILIMAN_ = gCNFBILIMAN_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.pFMMGCNBAGJ_ = pFMMGCNBAGJ_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.bCFFJHMCNJC_ = bCFFJHMCNJC_;
+          result.enableCharge_ = enableCharge_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.oIMIDKCFJKC_ = oIMIDKCFJKC_;
+          result.lPPIDMBLANH_ = lPPIDMBLANH_;
         }
       }
 
@@ -508,40 +508,40 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ComboJump._ComboJump other) {
         if (other == emu.grasscutter.net.proto.ComboJump._ComboJump.getDefaultInstance()) return this;
-        if (pEDAILGLAIFBuilder_ == null) {
-          if (!other.pEDAILGLAIF_.isEmpty()) {
-            if (pEDAILGLAIF_.isEmpty()) {
-              pEDAILGLAIF_ = other.pEDAILGLAIF_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+        if (java.lang.Float.floatToRawIntBits(other.getPFMMGCNBAGJ()) != 0) {
+          setPFMMGCNBAGJ(other.getPFMMGCNBAGJ());
+        }
+        if (intervalsBuilder_ == null) {
+          if (!other.intervals_.isEmpty()) {
+            if (intervals_.isEmpty()) {
+              intervals_ = other.intervals_;
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
-              ensurePEDAILGLAIFIsMutable();
-              pEDAILGLAIF_.addAll(other.pEDAILGLAIF_);
+              ensureIntervalsIsMutable();
+              intervals_.addAll(other.intervals_);
             }
             onChanged();
           }
         } else {
-          if (!other.pEDAILGLAIF_.isEmpty()) {
-            if (pEDAILGLAIFBuilder_.isEmpty()) {
-              pEDAILGLAIFBuilder_.dispose();
-              pEDAILGLAIFBuilder_ = null;
-              pEDAILGLAIF_ = other.pEDAILGLAIF_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              pEDAILGLAIFBuilder_ = 
+          if (!other.intervals_.isEmpty()) {
+            if (intervalsBuilder_.isEmpty()) {
+              intervalsBuilder_.dispose();
+              intervalsBuilder_ = null;
+              intervals_ = other.intervals_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              intervalsBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetPEDAILGLAIFFieldBuilder() : null;
+                   internalGetIntervalsFieldBuilder() : null;
             } else {
-              pEDAILGLAIFBuilder_.addAllMessages(other.pEDAILGLAIF_);
+              intervalsBuilder_.addAllMessages(other.intervals_);
             }
           }
         }
-        if (java.lang.Float.floatToRawIntBits(other.getGCNFBILIMAN()) != 0) {
-          setGCNFBILIMAN(other.getGCNFBILIMAN());
+        if (other.getEnableCharge() != false) {
+          setEnableCharge(other.getEnableCharge());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getBCFFJHMCNJC()) != 0) {
-          setBCFFJHMCNJC(other.getBCFFJHMCNJC());
-        }
-        if (other.getOIMIDKCFJKC() != false) {
-          setOIMIDKCFJKC(other.getOIMIDKCFJKC());
+        if (java.lang.Float.floatToRawIntBits(other.getLPPIDMBLANH()) != 0) {
+          setLPPIDMBLANH(other.getLPPIDMBLANH());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -567,34 +567,34 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
+              case 13: {
+                pFMMGCNBAGJ_ = input.readFloat();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 13
               case 18: {
-                emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED m =
+                emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.parser(),
+                        emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.parser(),
                         extensionRegistry);
-                if (pEDAILGLAIFBuilder_ == null) {
-                  ensurePEDAILGLAIFIsMutable();
-                  pEDAILGLAIF_.add(m);
+                if (intervalsBuilder_ == null) {
+                  ensureIntervalsIsMutable();
+                  intervals_.add(m);
                 } else {
-                  pEDAILGLAIFBuilder_.addMessage(m);
+                  intervalsBuilder_.addMessage(m);
                 }
                 break;
               } // case 18
-              case 160013: {
-                gCNFBILIMAN_ = input.readFloat();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160013
-              case 160021: {
-                bCFFJHMCNJC_ = input.readFloat();
+              case 24: {
+                enableCharge_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160021
-              case 160024: {
-                oIMIDKCFJKC_ = input.readBool();
+              } // case 24
+              case 37: {
+                lPPIDMBLANH_ = input.readFloat();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160024
+              } // case 37
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -612,332 +612,332 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED> pEDAILGLAIF_ =
+      private float pFMMGCNBAGJ_ ;
+      /**
+       * <code>float PFMMGCNBAGJ = 1;</code>
+       * @return The pFMMGCNBAGJ.
+       */
+      @java.lang.Override
+      public float getPFMMGCNBAGJ() {
+        return pFMMGCNBAGJ_;
+      }
+      /**
+       * <code>float PFMMGCNBAGJ = 1;</code>
+       * @param value The pFMMGCNBAGJ to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPFMMGCNBAGJ(float value) {
+
+        pFMMGCNBAGJ_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float PFMMGCNBAGJ = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPFMMGCNBAGJ() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        pFMMGCNBAGJ_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval> intervals_ =
         java.util.Collections.emptyList();
-      private void ensurePEDAILGLAIFIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          pEDAILGLAIF_ = new java.util.ArrayList<emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED>(pEDAILGLAIF_);
-          bitField0_ |= 0x00000001;
+      private void ensureIntervalsIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          intervals_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval>(intervals_);
+          bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMEDOrBuilder> pEDAILGLAIFBuilder_;
+          emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpIntervalOrBuilder> intervalsBuilder_;
 
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED> getPEDAILGLAIFList() {
-        if (pEDAILGLAIFBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(pEDAILGLAIF_);
+      public java.util.List<emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval> getIntervalsList() {
+        if (intervalsBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(intervals_);
         } else {
-          return pEDAILGLAIFBuilder_.getMessageList();
+          return intervalsBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public int getPEDAILGLAIFCount() {
-        if (pEDAILGLAIFBuilder_ == null) {
-          return pEDAILGLAIF_.size();
+      public int getIntervalsCount() {
+        if (intervalsBuilder_ == null) {
+          return intervals_.size();
         } else {
-          return pEDAILGLAIFBuilder_.getCount();
+          return intervalsBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED getPEDAILGLAIF(int index) {
-        if (pEDAILGLAIFBuilder_ == null) {
-          return pEDAILGLAIF_.get(index);
+      public emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval getIntervals(int index) {
+        if (intervalsBuilder_ == null) {
+          return intervals_.get(index);
         } else {
-          return pEDAILGLAIFBuilder_.getMessage(index);
+          return intervalsBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public Builder setPEDAILGLAIF(
-          int index, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED value) {
-        if (pEDAILGLAIFBuilder_ == null) {
+      public Builder setIntervals(
+          int index, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval value) {
+        if (intervalsBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensurePEDAILGLAIFIsMutable();
-          pEDAILGLAIF_.set(index, value);
+          ensureIntervalsIsMutable();
+          intervals_.set(index, value);
           onChanged();
         } else {
-          pEDAILGLAIFBuilder_.setMessage(index, value);
+          intervalsBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public Builder setPEDAILGLAIF(
-          int index, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder builderForValue) {
-        if (pEDAILGLAIFBuilder_ == null) {
-          ensurePEDAILGLAIFIsMutable();
-          pEDAILGLAIF_.set(index, builderForValue.build());
+      public Builder setIntervals(
+          int index, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder builderForValue) {
+        if (intervalsBuilder_ == null) {
+          ensureIntervalsIsMutable();
+          intervals_.set(index, builderForValue.build());
           onChanged();
         } else {
-          pEDAILGLAIFBuilder_.setMessage(index, builderForValue.build());
+          intervalsBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public Builder addPEDAILGLAIF(emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED value) {
-        if (pEDAILGLAIFBuilder_ == null) {
+      public Builder addIntervals(emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval value) {
+        if (intervalsBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensurePEDAILGLAIFIsMutable();
-          pEDAILGLAIF_.add(value);
+          ensureIntervalsIsMutable();
+          intervals_.add(value);
           onChanged();
         } else {
-          pEDAILGLAIFBuilder_.addMessage(value);
+          intervalsBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public Builder addPEDAILGLAIF(
-          int index, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED value) {
-        if (pEDAILGLAIFBuilder_ == null) {
+      public Builder addIntervals(
+          int index, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval value) {
+        if (intervalsBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensurePEDAILGLAIFIsMutable();
-          pEDAILGLAIF_.add(index, value);
+          ensureIntervalsIsMutable();
+          intervals_.add(index, value);
           onChanged();
         } else {
-          pEDAILGLAIFBuilder_.addMessage(index, value);
+          intervalsBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public Builder addPEDAILGLAIF(
-          emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder builderForValue) {
-        if (pEDAILGLAIFBuilder_ == null) {
-          ensurePEDAILGLAIFIsMutable();
-          pEDAILGLAIF_.add(builderForValue.build());
+      public Builder addIntervals(
+          emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder builderForValue) {
+        if (intervalsBuilder_ == null) {
+          ensureIntervalsIsMutable();
+          intervals_.add(builderForValue.build());
           onChanged();
         } else {
-          pEDAILGLAIFBuilder_.addMessage(builderForValue.build());
+          intervalsBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public Builder addPEDAILGLAIF(
-          int index, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder builderForValue) {
-        if (pEDAILGLAIFBuilder_ == null) {
-          ensurePEDAILGLAIFIsMutable();
-          pEDAILGLAIF_.add(index, builderForValue.build());
+      public Builder addIntervals(
+          int index, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder builderForValue) {
+        if (intervalsBuilder_ == null) {
+          ensureIntervalsIsMutable();
+          intervals_.add(index, builderForValue.build());
           onChanged();
         } else {
-          pEDAILGLAIFBuilder_.addMessage(index, builderForValue.build());
+          intervalsBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public Builder addAllPEDAILGLAIF(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED> values) {
-        if (pEDAILGLAIFBuilder_ == null) {
-          ensurePEDAILGLAIFIsMutable();
+      public Builder addAllIntervals(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval> values) {
+        if (intervalsBuilder_ == null) {
+          ensureIntervalsIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, pEDAILGLAIF_);
+              values, intervals_);
           onChanged();
         } else {
-          pEDAILGLAIFBuilder_.addAllMessages(values);
+          intervalsBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public Builder clearPEDAILGLAIF() {
-        if (pEDAILGLAIFBuilder_ == null) {
-          pEDAILGLAIF_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+      public Builder clearIntervals() {
+        if (intervalsBuilder_ == null) {
+          intervals_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
-          pEDAILGLAIFBuilder_.clear();
+          intervalsBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public Builder removePEDAILGLAIF(int index) {
-        if (pEDAILGLAIFBuilder_ == null) {
-          ensurePEDAILGLAIFIsMutable();
-          pEDAILGLAIF_.remove(index);
+      public Builder removeIntervals(int index) {
+        if (intervalsBuilder_ == null) {
+          ensureIntervalsIsMutable();
+          intervals_.remove(index);
           onChanged();
         } else {
-          pEDAILGLAIFBuilder_.remove(index);
+          intervalsBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder getPEDAILGLAIFBuilder(
+      public emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder getIntervalsBuilder(
           int index) {
-        return internalGetPEDAILGLAIFFieldBuilder().getBuilder(index);
+        return internalGetIntervalsFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMEDOrBuilder getPEDAILGLAIFOrBuilder(
+      public emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpIntervalOrBuilder getIntervalsOrBuilder(
           int index) {
-        if (pEDAILGLAIFBuilder_ == null) {
-          return pEDAILGLAIF_.get(index);  } else {
-          return pEDAILGLAIFBuilder_.getMessageOrBuilder(index);
+        if (intervalsBuilder_ == null) {
+          return intervals_.get(index);  } else {
+          return intervalsBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMEDOrBuilder> 
-           getPEDAILGLAIFOrBuilderList() {
-        if (pEDAILGLAIFBuilder_ != null) {
-          return pEDAILGLAIFBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpIntervalOrBuilder> 
+           getIntervalsOrBuilderList() {
+        if (intervalsBuilder_ != null) {
+          return intervalsBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(pEDAILGLAIF_);
+          return java.util.Collections.unmodifiableList(intervals_);
         }
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder addPEDAILGLAIFBuilder() {
-        return internalGetPEDAILGLAIFFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.getDefaultInstance());
+      public emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder addIntervalsBuilder() {
+        return internalGetIntervalsFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.getDefaultInstance());
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder addPEDAILGLAIFBuilder(
+      public emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder addIntervalsBuilder(
           int index) {
-        return internalGetPEDAILGLAIFFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.getDefaultInstance());
+        return internalGetIntervalsFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.getDefaultInstance());
       }
       /**
-       * <code>repeated .LIEDMPJGMED PEDAILGLAIF = 2;</code>
+       * <code>repeated .BeyondSkillJumpInterval intervals = 2;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder> 
-           getPEDAILGLAIFBuilderList() {
-        return internalGetPEDAILGLAIFFieldBuilder().getBuilderList();
+      public java.util.List<emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder> 
+           getIntervalsBuilderList() {
+        return internalGetIntervalsFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMEDOrBuilder> 
-          internalGetPEDAILGLAIFFieldBuilder() {
-        if (pEDAILGLAIFBuilder_ == null) {
-          pEDAILGLAIFBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMED.Builder, emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.LIEDMPJGMEDOrBuilder>(
-                  pEDAILGLAIF_,
-                  ((bitField0_ & 0x00000001) != 0),
+          emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpIntervalOrBuilder> 
+          internalGetIntervalsFieldBuilder() {
+        if (intervalsBuilder_ == null) {
+          intervalsBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpInterval.Builder, emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.BeyondSkillJumpIntervalOrBuilder>(
+                  intervals_,
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
-          pEDAILGLAIF_ = null;
+          intervals_ = null;
         }
-        return pEDAILGLAIFBuilder_;
+        return intervalsBuilder_;
       }
 
-      private float gCNFBILIMAN_ ;
+      private boolean enableCharge_ ;
       /**
-       * <code>float GCNFBILIMAN = 20001;</code>
-       * @return The gCNFBILIMAN.
+       * <code>bool enable_charge = 3;</code>
+       * @return The enableCharge.
        */
       @java.lang.Override
-      public float getGCNFBILIMAN() {
-        return gCNFBILIMAN_;
+      public boolean getEnableCharge() {
+        return enableCharge_;
       }
       /**
-       * <code>float GCNFBILIMAN = 20001;</code>
-       * @param value The gCNFBILIMAN to set.
+       * <code>bool enable_charge = 3;</code>
+       * @param value The enableCharge to set.
        * @return This builder for chaining.
        */
-      public Builder setGCNFBILIMAN(float value) {
+      public Builder setEnableCharge(boolean value) {
 
-        gCNFBILIMAN_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float GCNFBILIMAN = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGCNFBILIMAN() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        gCNFBILIMAN_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private float bCFFJHMCNJC_ ;
-      /**
-       * <code>float BCFFJHMCNJC = 20002;</code>
-       * @return The bCFFJHMCNJC.
-       */
-      @java.lang.Override
-      public float getBCFFJHMCNJC() {
-        return bCFFJHMCNJC_;
-      }
-      /**
-       * <code>float BCFFJHMCNJC = 20002;</code>
-       * @param value The bCFFJHMCNJC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBCFFJHMCNJC(float value) {
-
-        bCFFJHMCNJC_ = value;
+        enableCharge_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>float BCFFJHMCNJC = 20002;</code>
+       * <code>bool enable_charge = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBCFFJHMCNJC() {
+      public Builder clearEnableCharge() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        bCFFJHMCNJC_ = 0F;
+        enableCharge_ = false;
         onChanged();
         return this;
       }
 
-      private boolean oIMIDKCFJKC_ ;
+      private float lPPIDMBLANH_ ;
       /**
-       * <code>bool OIMIDKCFJKC = 20003;</code>
-       * @return The oIMIDKCFJKC.
+       * <code>float LPPIDMBLANH = 4;</code>
+       * @return The lPPIDMBLANH.
        */
       @java.lang.Override
-      public boolean getOIMIDKCFJKC() {
-        return oIMIDKCFJKC_;
+      public float getLPPIDMBLANH() {
+        return lPPIDMBLANH_;
       }
       /**
-       * <code>bool OIMIDKCFJKC = 20003;</code>
-       * @param value The oIMIDKCFJKC to set.
+       * <code>float LPPIDMBLANH = 4;</code>
+       * @param value The lPPIDMBLANH to set.
        * @return This builder for chaining.
        */
-      public Builder setOIMIDKCFJKC(boolean value) {
+      public Builder setLPPIDMBLANH(float value) {
 
-        oIMIDKCFJKC_ = value;
+        lPPIDMBLANH_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool OIMIDKCFJKC = 20003;</code>
+       * <code>float LPPIDMBLANH = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOIMIDKCFJKC() {
+      public Builder clearLPPIDMBLANH() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        oIMIDKCFJKC_ = false;
+        lPPIDMBLANH_ = 0F;
         onChanged();
         return this;
       }
@@ -1007,25 +1007,26 @@ public final class ComboJump extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020_ComboJump.proto\032\021LIEDMPJGMED.proto\"t\n" +
-      "\n_ComboJump\022!\n\013PEDAILGLAIF\030\002 \003(\0132\014.LIEDM" +
-      "PJGMED\022\025\n\013GCNFBILIMAN\030\241\234\001 \001(\002\022\025\n\013BCFFJHM" +
-      "CNJC\030\242\234\001 \001(\002\022\025\n\013OIMIDKCFJKC\030\243\234\001 \001(\010B\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "\n\020_ComboJump.proto\032\035BeyondSkillJumpInter" +
+      "val.proto\"z\n\n_ComboJump\022\023\n\013PFMMGCNBAGJ\030\001" +
+      " \001(\002\022+\n\tintervals\030\002 \003(\0132\030.BeyondSkillJum" +
+      "pInterval\022\025\n\renable_charge\030\003 \001(\010\022\023\n\013LPPI" +
+      "DMBLANH\030\004 \001(\002B\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.getDescriptor(),
         });
     internal_static__ComboJump_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__ComboJump_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ComboJump_descriptor,
-        new java.lang.String[] { "PEDAILGLAIF", "GCNFBILIMAN", "BCFFJHMCNJC", "OIMIDKCFJKC", });
+        new java.lang.String[] { "PFMMGCNBAGJ", "Intervals", "EnableCharge", "LPPIDMBLANH", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.LIEDMPJGMEDOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondSkillJumpIntervalOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

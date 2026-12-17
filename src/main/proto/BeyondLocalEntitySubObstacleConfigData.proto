@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalBaseColliderData.proto";
+import "BeyondLocalObstacleColliderData.proto";
+
+message BeyondLocalEntitySubObstacleConfigData {
+  int32 index = 1;
+  bool is_active = 2;
+  repeated BeyondLocalBaseColliderData KBAODPEOMFP = 3;
+  repeated BeyondLocalObstacleColliderData obstacle_list = 502;
+}

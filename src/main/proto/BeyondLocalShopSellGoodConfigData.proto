@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalConfigReferenceData.proto";
+import "BeyondLocalStuffValueConfigData.proto";
+
+message BeyondLocalShopSellGoodConfigData {
+  BeyondLocalConfigReferenceData stuff_reference = 1;
+  uint32 tab_id = 2;
+  bool is_limit = 3;
+  uint32 limit_count = 4;
+  uint32 sort_priority = 5;
+  bool is_can_sell = 6;
+  repeated BeyondLocalStuffValueConfigData sell_price_list = 7;
+}

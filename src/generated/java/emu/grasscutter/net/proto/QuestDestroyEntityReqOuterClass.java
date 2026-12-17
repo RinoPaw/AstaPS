@@ -31,24 +31,28 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 scene_id = 9;</code>
-     * @return The sceneId.
-     */
-    int getSceneId();
-
-    /**
      * <code>uint32 entity_id = 3;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 quest_id = 15;</code>
+     * <code>uint32 quest_id = 6;</code>
      * @return The questId.
      */
     int getQuestId();
+
+    /**
+     * <code>uint32 scene_id = 11;</code>
+     * @return The sceneId.
+     */
+    int getSceneId();
   }
   /**
+   * <pre>
+   * CmdId: 23218
+   * </pre>
+   *
    * Protobuf type {@code QuestDestroyEntityReq}
    */
   public static final class QuestDestroyEntityReq extends
@@ -90,17 +94,6 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq.class, emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq.Builder.class);
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 9;
-    private int sceneId_ = 0;
-    /**
-     * <code>uint32 scene_id = 9;</code>
-     * @return The sceneId.
-     */
-    @java.lang.Override
-    public int getSceneId() {
-      return sceneId_;
-    }
-
     public static final int ENTITY_ID_FIELD_NUMBER = 3;
     private int entityId_ = 0;
     /**
@@ -112,15 +105,26 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       return entityId_;
     }
 
-    public static final int QUEST_ID_FIELD_NUMBER = 15;
+    public static final int QUEST_ID_FIELD_NUMBER = 6;
     private int questId_ = 0;
     /**
-     * <code>uint32 quest_id = 15;</code>
+     * <code>uint32 quest_id = 6;</code>
      * @return The questId.
      */
     @java.lang.Override
     public int getQuestId() {
       return questId_;
+    }
+
+    public static final int SCENE_ID_FIELD_NUMBER = 11;
+    private int sceneId_ = 0;
+    /**
+     * <code>uint32 scene_id = 11;</code>
+     * @return The sceneId.
+     */
+    @java.lang.Override
+    public int getSceneId() {
+      return sceneId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -140,11 +144,11 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       if (entityId_ != 0) {
         output.writeUInt32(3, entityId_);
       }
-      if (sceneId_ != 0) {
-        output.writeUInt32(9, sceneId_);
-      }
       if (questId_ != 0) {
-        output.writeUInt32(15, questId_);
+        output.writeUInt32(6, questId_);
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(11, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -154,13 +158,13 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, entityId_);
       }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, sceneId_);
-      }
       if (questId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, questId_);
+          .computeUInt32Size(6, questId_);
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, sceneId_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq other = (emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq) obj;
 
-      if (getSceneId()
-          != other.getSceneId()) return false;
       if (getEntityId()
           != other.getEntityId()) return false;
       if (getQuestId()
           != other.getQuestId()) return false;
+      if (getSceneId()
+          != other.getSceneId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +207,12 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSceneId();
       hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getEntityId();
       hash = (37 * hash) + QUEST_ID_FIELD_NUMBER;
       hash = (53 * hash) + getQuestId();
+      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSceneId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23218
+     * </pre>
+     *
      * Protobuf type {@code QuestDestroyEntityReq}
      */
     public static final class Builder extends
@@ -340,9 +348,9 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        sceneId_ = 0;
         entityId_ = 0;
         questId_ = 0;
+        sceneId_ = 0;
         return this;
       }
 
@@ -377,13 +385,13 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.sceneId_ = sceneId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.entityId_ = entityId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.questId_ = questId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.sceneId_ = sceneId_;
         }
       }
 
@@ -399,14 +407,14 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq other) {
         if (other == emu.grasscutter.net.proto.QuestDestroyEntityReqOuterClass.QuestDestroyEntityReq.getDefaultInstance()) return this;
-        if (other.getSceneId() != 0) {
-          setSceneId(other.getSceneId());
-        }
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
         }
         if (other.getQuestId() != 0) {
           setQuestId(other.getQuestId());
+        }
+        if (other.getSceneId() != 0) {
+          setSceneId(other.getSceneId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,19 +442,19 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
                 break;
               case 24: {
                 entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 72: {
-                sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
-              case 120: {
+              } // case 24
+              case 48: {
                 questId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
+              case 88: {
+                sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 120
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -463,38 +471,6 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
         return this;
       }
       private int bitField0_;
-
-      private int sceneId_ ;
-      /**
-       * <code>uint32 scene_id = 9;</code>
-       * @return The sceneId.
-       */
-      @java.lang.Override
-      public int getSceneId() {
-        return sceneId_;
-      }
-      /**
-       * <code>uint32 scene_id = 9;</code>
-       * @param value The sceneId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSceneId(int value) {
-
-        sceneId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 scene_id = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        sceneId_ = 0;
-        onChanged();
-        return this;
-      }
 
       private int entityId_ ;
       /**
@@ -513,7 +489,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
       public Builder setEntityId(int value) {
 
         entityId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -522,7 +498,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         entityId_ = 0;
         onChanged();
         return this;
@@ -530,7 +506,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
 
       private int questId_ ;
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @return The questId.
        */
       @java.lang.Override
@@ -538,24 +514,56 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
         return questId_;
       }
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 quest_id = 6;</code>
        * @param value The questId to set.
        * @return This builder for chaining.
        */
       public Builder setQuestId(int value) {
 
         questId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 quest_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQuestId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        questId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int sceneId_ ;
+      /**
+       * <code>uint32 scene_id = 11;</code>
+       * @return The sceneId.
+       */
+      @java.lang.Override
+      public int getSceneId() {
+        return sceneId_;
+      }
+      /**
+       * <code>uint32 scene_id = 11;</code>
+       * @param value The sceneId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSceneId(int value) {
+
+        sceneId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 quest_id = 15;</code>
+       * <code>uint32 scene_id = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearQuestId() {
+      public Builder clearSceneId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        questId_ = 0;
+        sceneId_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +634,8 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033QuestDestroyEntityReq.proto\"N\n\025QuestDe" +
-      "stroyEntityReq\022\020\n\010scene_id\030\t \001(\r\022\021\n\tenti" +
-      "ty_id\030\003 \001(\r\022\020\n\010quest_id\030\017 \001(\rB\033\n\031emu.gra" +
+      "stroyEntityReq\022\021\n\tentity_id\030\003 \001(\r\022\020\n\010que" +
+      "st_id\030\006 \001(\r\022\020\n\010scene_id\030\013 \001(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class QuestDestroyEntityReqOuterClass extends com.google.protobuf.G
     internal_static_QuestDestroyEntityReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_QuestDestroyEntityReq_descriptor,
-        new java.lang.String[] { "SceneId", "EntityId", "QuestId", });
+        new java.lang.String[] { "EntityId", "QuestId", "SceneId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

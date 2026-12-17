@@ -31,21 +31,21 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 HMOMLKPHKBC = 2;</code>
-     * @return The hMOMLKPHKBC.
+     * <code>.BeyondPlayerTag tag_type = 1;</code>
+     * @return The enum numeric value on the wire for tagType.
      */
-    int getHMOMLKPHKBC();
+    int getTagTypeValue();
+    /**
+     * <code>.BeyondPlayerTag tag_type = 1;</code>
+     * @return The tagType.
+     */
+    emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag getTagType();
 
     /**
-     * <code>._BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;</code>
-     * @return The enum numeric value on the wire for fOIOJJHDEGK.
+     * <code>uint32 tag_id = 2;</code>
+     * @return The tagId.
      */
-    int getFOIOJJHDEGKValue();
-    /**
-     * <code>._BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;</code>
-     * @return The fOIOJJHDEGK.
-     */
-    emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA getFOIOJJHDEGK();
+    int getTagId();
 
     /**
      * <code>uint64 _level_guid = 3;</code>
@@ -75,7 +75,7 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _BeyondProfileTag() {
-      fOIOJJHDEGK_ = 0;
+      tagType_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,150 +96,33 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.class, emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.Builder.class);
     }
 
+    public static final int TAG_TYPE_FIELD_NUMBER = 1;
+    private int tagType_ = 0;
     /**
-     * Protobuf enum {@code _BeyondProfileTag.IMPHJCFALOA}
+     * <code>.BeyondPlayerTag tag_type = 1;</code>
+     * @return The enum numeric value on the wire for tagType.
      */
-    public enum IMPHJCFALOA
-        implements com.google.protobuf.ProtocolMessageEnum {
-      /**
-       * <code>IMPHJCFALOA_BEYOND_PLAYER_TAG_NORMAL = 0;</code>
-       */
-      IMPHJCFALOA_BEYOND_PLAYER_TAG_NORMAL(0),
-      /**
-       * <code>IMPHJCFALOA_BEYOND_PLAYER_TAG_LEVEL = 1;</code>
-       */
-      IMPHJCFALOA_BEYOND_PLAYER_TAG_LEVEL(1),
-      UNRECOGNIZED(-1),
-      ;
-
-      static {
-        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-          /* major= */ 4,
-          /* minor= */ 36,
-          /* patch= */ 2,
-          /* suffix= */ "",
-          "IMPHJCFALOA");
-      }
-      /**
-       * <code>IMPHJCFALOA_BEYOND_PLAYER_TAG_NORMAL = 0;</code>
-       */
-      public static final int IMPHJCFALOA_BEYOND_PLAYER_TAG_NORMAL_VALUE = 0;
-      /**
-       * <code>IMPHJCFALOA_BEYOND_PLAYER_TAG_LEVEL = 1;</code>
-       */
-      public static final int IMPHJCFALOA_BEYOND_PLAYER_TAG_LEVEL_VALUE = 1;
-
-
-      public final int getNumber() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalArgumentException(
-              "Can't get the number of an unknown enum value.");
-        }
-        return value;
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static IMPHJCFALOA valueOf(int value) {
-        return forNumber(value);
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       */
-      public static IMPHJCFALOA forNumber(int value) {
-        switch (value) {
-          case 0: return IMPHJCFALOA_BEYOND_PLAYER_TAG_NORMAL;
-          case 1: return IMPHJCFALOA_BEYOND_PLAYER_TAG_LEVEL;
-          default: return null;
-        }
-      }
-
-      public static com.google.protobuf.Internal.EnumLiteMap<IMPHJCFALOA>
-          internalGetValueMap() {
-        return internalValueMap;
-      }
-      private static final com.google.protobuf.Internal.EnumLiteMap<
-          IMPHJCFALOA> internalValueMap =
-            new com.google.protobuf.Internal.EnumLiteMap<IMPHJCFALOA>() {
-              public IMPHJCFALOA findValueByNumber(int number) {
-                return IMPHJCFALOA.forNumber(number);
-              }
-            };
-
-      public final com.google.protobuf.Descriptors.EnumValueDescriptor
-          getValueDescriptor() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalStateException(
-              "Can't get the descriptor of an unrecognized enum value.");
-        }
-        return getDescriptor().getValue(ordinal());
-      }
-      public final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptorForType() {
-        return getDescriptor();
-      }
-      public static com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.getDescriptor().getEnumType(0);
-      }
-
-      private static final IMPHJCFALOA[] VALUES = values();
-
-      public static IMPHJCFALOA valueOf(
-          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-        if (desc.getType() != getDescriptor()) {
-          throw new java.lang.IllegalArgumentException(
-            "EnumValueDescriptor is not for this type.");
-        }
-        if (desc.getIndex() == -1) {
-          return UNRECOGNIZED;
-        }
-        return VALUES[desc.getIndex()];
-      }
-
-      private final int value;
-
-      private IMPHJCFALOA(int value) {
-        this.value = value;
-      }
-
-      // @@protoc_insertion_point(enum_scope:_BeyondProfileTag.IMPHJCFALOA)
+    @java.lang.Override public int getTagTypeValue() {
+      return tagType_;
+    }
+    /**
+     * <code>.BeyondPlayerTag tag_type = 1;</code>
+     * @return The tagType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag getTagType() {
+      emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag result = emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag.forNumber(tagType_);
+      return result == null ? emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag.UNRECOGNIZED : result;
     }
 
-    public static final int HMOMLKPHKBC_FIELD_NUMBER = 2;
-    private int hMOMLKPHKBC_ = 0;
+    public static final int TAG_ID_FIELD_NUMBER = 2;
+    private int tagId_ = 0;
     /**
-     * <code>uint32 HMOMLKPHKBC = 2;</code>
-     * @return The hMOMLKPHKBC.
+     * <code>uint32 tag_id = 2;</code>
+     * @return The tagId.
      */
     @java.lang.Override
-    public int getHMOMLKPHKBC() {
-      return hMOMLKPHKBC_;
-    }
-
-    public static final int FOIOJJHDEGK_FIELD_NUMBER = 1;
-    private int fOIOJJHDEGK_ = 0;
-    /**
-     * <code>._BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;</code>
-     * @return The enum numeric value on the wire for fOIOJJHDEGK.
-     */
-    @java.lang.Override public int getFOIOJJHDEGKValue() {
-      return fOIOJJHDEGK_;
-    }
-    /**
-     * <code>._BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;</code>
-     * @return The fOIOJJHDEGK.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA getFOIOJJHDEGK() {
-      emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA result = emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA.forNumber(fOIOJJHDEGK_);
-      return result == null ? emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA.UNRECOGNIZED : result;
+    public int getTagId() {
+      return tagId_;
     }
 
     public static final int _LEVEL_GUID_FIELD_NUMBER = 3;
@@ -267,11 +150,11 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (fOIOJJHDEGK_ != emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA.IMPHJCFALOA_BEYOND_PLAYER_TAG_NORMAL.getNumber()) {
-        output.writeEnum(1, fOIOJJHDEGK_);
+      if (tagType_ != emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag.BeyondPlayerTag_BEYOND_PLAYER_TAG_NORMAL.getNumber()) {
+        output.writeEnum(1, tagType_);
       }
-      if (hMOMLKPHKBC_ != 0) {
-        output.writeUInt32(2, hMOMLKPHKBC_);
+      if (tagId_ != 0) {
+        output.writeUInt32(2, tagId_);
       }
       if (LevelGuid_ != 0L) {
         output.writeUInt64(3, LevelGuid_);
@@ -280,13 +163,13 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (fOIOJJHDEGK_ != emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA.IMPHJCFALOA_BEYOND_PLAYER_TAG_NORMAL.getNumber()) {
+      if (tagType_ != emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag.BeyondPlayerTag_BEYOND_PLAYER_TAG_NORMAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, fOIOJJHDEGK_);
+          .computeEnumSize(1, tagType_);
       }
-      if (hMOMLKPHKBC_ != 0) {
+      if (tagId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, hMOMLKPHKBC_);
+          .computeUInt32Size(2, tagId_);
       }
       if (LevelGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
@@ -316,9 +199,9 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag other = (emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag) obj;
 
-      if (getHMOMLKPHKBC()
-          != other.getHMOMLKPHKBC()) return false;
-      if (fOIOJJHDEGK_ != other.fOIOJJHDEGK_) return false;
+      if (tagType_ != other.tagType_) return false;
+      if (getTagId()
+          != other.getTagId()) return false;
       if (getLevelGuid()
           != other.getLevelGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -332,10 +215,10 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + HMOMLKPHKBC_FIELD_NUMBER;
-      hash = (53 * hash) + getHMOMLKPHKBC();
-      hash = (37 * hash) + FOIOJJHDEGK_FIELD_NUMBER;
-      hash = (53 * hash) + fOIOJJHDEGK_;
+      hash = (37 * hash) + TAG_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + tagType_;
+      hash = (37 * hash) + TAG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTagId();
       hash = (37 * hash) + _LEVEL_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getLevelGuid());
@@ -470,8 +353,8 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hMOMLKPHKBC_ = 0;
-        fOIOJJHDEGK_ = 0;
+        tagType_ = 0;
+        tagId_ = 0;
         LevelGuid_ = 0L;
         return this;
       }
@@ -507,10 +390,10 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.hMOMLKPHKBC_ = hMOMLKPHKBC_;
+          result.tagType_ = tagType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.fOIOJJHDEGK_ = fOIOJJHDEGK_;
+          result.tagId_ = tagId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.LevelGuid_ = LevelGuid_;
@@ -529,11 +412,11 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag other) {
         if (other == emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.getDefaultInstance()) return this;
-        if (other.getHMOMLKPHKBC() != 0) {
-          setHMOMLKPHKBC(other.getHMOMLKPHKBC());
+        if (other.tagType_ != 0) {
+          setTagTypeValue(other.getTagTypeValue());
         }
-        if (other.fOIOJJHDEGK_ != 0) {
-          setFOIOJJHDEGKValue(other.getFOIOJJHDEGKValue());
+        if (other.getTagId() != 0) {
+          setTagId(other.getTagId());
         }
         if (other.getLevelGuid() != 0L) {
           setLevelGuid(other.getLevelGuid());
@@ -563,13 +446,13 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
                 done = true;
                 break;
               case 8: {
-                fOIOJJHDEGK_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+                tagType_ = input.readEnum();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                hMOMLKPHKBC_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                tagId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -594,86 +477,86 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int hMOMLKPHKBC_ ;
+      private int tagType_ = 0;
       /**
-       * <code>uint32 HMOMLKPHKBC = 2;</code>
-       * @return The hMOMLKPHKBC.
+       * <code>.BeyondPlayerTag tag_type = 1;</code>
+       * @return The enum numeric value on the wire for tagType.
        */
-      @java.lang.Override
-      public int getHMOMLKPHKBC() {
-        return hMOMLKPHKBC_;
+      @java.lang.Override public int getTagTypeValue() {
+        return tagType_;
       }
       /**
-       * <code>uint32 HMOMLKPHKBC = 2;</code>
-       * @param value The hMOMLKPHKBC to set.
+       * <code>.BeyondPlayerTag tag_type = 1;</code>
+       * @param value The enum numeric value on the wire for tagType to set.
        * @return This builder for chaining.
        */
-      public Builder setHMOMLKPHKBC(int value) {
-
-        hMOMLKPHKBC_ = value;
+      public Builder setTagTypeValue(int value) {
+        tagType_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 HMOMLKPHKBC = 2;</code>
+       * <code>.BeyondPlayerTag tag_type = 1;</code>
+       * @return The tagType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag getTagType() {
+        emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag result = emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag.forNumber(tagType_);
+        return result == null ? emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.BeyondPlayerTag tag_type = 1;</code>
+       * @param value The tagType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearHMOMLKPHKBC() {
+      public Builder setTagType(emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.BeyondPlayerTag value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        tagType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondPlayerTag tag_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTagType() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        hMOMLKPHKBC_ = 0;
+        tagType_ = 0;
         onChanged();
         return this;
       }
 
-      private int fOIOJJHDEGK_ = 0;
+      private int tagId_ ;
       /**
-       * <code>._BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;</code>
-       * @return The enum numeric value on the wire for fOIOJJHDEGK.
-       */
-      @java.lang.Override public int getFOIOJJHDEGKValue() {
-        return fOIOJJHDEGK_;
-      }
-      /**
-       * <code>._BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;</code>
-       * @param value The enum numeric value on the wire for fOIOJJHDEGK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFOIOJJHDEGKValue(int value) {
-        fOIOJJHDEGK_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;</code>
-       * @return The fOIOJJHDEGK.
+       * <code>uint32 tag_id = 2;</code>
+       * @return The tagId.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA getFOIOJJHDEGK() {
-        emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA result = emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA.forNumber(fOIOJJHDEGK_);
-        return result == null ? emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA.UNRECOGNIZED : result;
+      public int getTagId() {
+        return tagId_;
       }
       /**
-       * <code>._BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;</code>
-       * @param value The fOIOJJHDEGK to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>uint32 tag_id = 2;</code>
+       * @param value The tagId to set.
        * @return This builder for chaining.
        */
-      public Builder setFOIOJJHDEGK(emu.grasscutter.net.proto.BeyondProfileTag._BeyondProfileTag.IMPHJCFALOA value) {
-        java.util.Objects.requireNonNull(value);
+      public Builder setTagId(int value) {
+
+        tagId_ = value;
         bitField0_ |= 0x00000002;
-        fOIOJJHDEGK_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>._BeyondProfileTag.IMPHJCFALOA FOIOJJHDEGK = 1;</code>
+       * <code>uint32 tag_id = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFOIOJJHDEGK() {
+      public Builder clearTagId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        fOIOJJHDEGK_ = 0;
+        tagId_ = 0;
         onChanged();
         return this;
       }
@@ -775,25 +658,25 @@ public final class BeyondProfileTag extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027_BeyondProfileTag.proto\"\324\001\n\021_BeyondPro" +
-      "fileTag\022\023\n\013HMOMLKPHKBC\030\002 \001(\r\0223\n\013FOIOJJHD" +
-      "EGK\030\001 \001(\0162\036._BeyondProfileTag.IMPHJCFALO" +
-      "A\022\023\n\013_level_guid\030\003 \001(\004\"`\n\013IMPHJCFALOA\022(\n" +
-      "$IMPHJCFALOA_BEYOND_PLAYER_TAG_NORMAL\020\000\022" +
-      "\'\n#IMPHJCFALOA_BEYOND_PLAYER_TAG_LEVEL\020\001" +
-      "B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\027_BeyondProfileTag.proto\032\025BeyondPlayerT" +
+      "ag.proto\"\\\n\021_BeyondProfileTag\022\"\n\010tag_typ" +
+      "e\030\001 \001(\0162\020.BeyondPlayerTag\022\016\n\006tag_id\030\002 \001(" +
+      "\r\022\023\n\013_level_guid\030\003 \001(\004B\033\n\031emu.grasscutte" +
+      "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.getDescriptor(),
         });
     internal_static__BeyondProfileTag_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__BeyondProfileTag_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondProfileTag_descriptor,
-        new java.lang.String[] { "HMOMLKPHKBC", "FOIOJJHDEGK", "LevelGuid", });
+        new java.lang.String[] { "TagType", "TagId", "LevelGuid", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.BeyondPlayerTagOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

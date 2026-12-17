@@ -31,21 +31,25 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+     * <code>.FireworksReformData fireworks_reform_data = 8;</code>
      * @return Whether the fireworksReformData field is set.
      */
     boolean hasFireworksReformData();
     /**
-     * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+     * <code>.FireworksReformData fireworks_reform_data = 8;</code>
      * @return The fireworksReformData.
      */
     emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData getFireworksReformData();
     /**
-     * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+     * <code>.FireworksReformData fireworks_reform_data = 8;</code>
      */
     emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformDataOrBuilder getFireworksReformDataOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 21494
+   * </pre>
+   *
    * Protobuf type {@code ReformFireworksReq}
    */
   public static final class ReformFireworksReq extends
@@ -88,10 +92,10 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int FIREWORKS_REFORM_DATA_FIELD_NUMBER = 13;
+    public static final int FIREWORKS_REFORM_DATA_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData fireworksReformData_;
     /**
-     * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+     * <code>.FireworksReformData fireworks_reform_data = 8;</code>
      * @return Whether the fireworksReformData field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+     * <code>.FireworksReformData fireworks_reform_data = 8;</code>
      * @return The fireworksReformData.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
       return fireworksReformData_ == null ? emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.getDefaultInstance() : fireworksReformData_;
     }
     /**
-     * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+     * <code>.FireworksReformData fireworks_reform_data = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformDataOrBuilder getFireworksReformDataOrBuilder() {
@@ -129,7 +133,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(13, getFireworksReformData());
+        output.writeMessage(8, getFireworksReformData());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(13, getFireworksReformData());
+          .computeMessageSize(8, getFireworksReformData());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21494
+     * </pre>
+     *
      * Protobuf type {@code ReformFireworksReq}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 66: {
                 input.readMessage(
                     internalGetFireworksReformDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 106
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData, emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.Builder, emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformDataOrBuilder> fireworksReformDataBuilder_;
       /**
-       * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+       * <code>.FireworksReformData fireworks_reform_data = 8;</code>
        * @return Whether the fireworksReformData field is set.
        */
       public boolean hasFireworksReformData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+       * <code>.FireworksReformData fireworks_reform_data = 8;</code>
        * @return The fireworksReformData.
        */
       public emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData getFireworksReformData() {
@@ -453,7 +461,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+       * <code>.FireworksReformData fireworks_reform_data = 8;</code>
        */
       public Builder setFireworksReformData(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData value) {
         if (fireworksReformDataBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+       * <code>.FireworksReformData fireworks_reform_data = 8;</code>
        */
       public Builder setFireworksReformData(
           emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+       * <code>.FireworksReformData fireworks_reform_data = 8;</code>
        */
       public Builder mergeFireworksReformData(emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData value) {
         if (fireworksReformDataBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+       * <code>.FireworksReformData fireworks_reform_data = 8;</code>
        */
       public Builder clearFireworksReformData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+       * <code>.FireworksReformData fireworks_reform_data = 8;</code>
        */
       public emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.Builder getFireworksReformDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
         return internalGetFireworksReformDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+       * <code>.FireworksReformData fireworks_reform_data = 8;</code>
        */
       public emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformDataOrBuilder getFireworksReformDataOrBuilder() {
         if (fireworksReformDataBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.FireworksReformData fireworks_reform_data = 13;</code>
+       * <code>.FireworksReformData fireworks_reform_data = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData, emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformData.Builder, emu.grasscutter.net.proto.FireworksReformDataOuterClass.FireworksReformDataOrBuilder> 
@@ -617,7 +625,7 @@ public final class ReformFireworksReqOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030ReformFireworksReq.proto\032\031FireworksRef" +
       "ormData.proto\"I\n\022ReformFireworksReq\0223\n\025f" +
-      "ireworks_reform_data\030\r \001(\0132\024.FireworksRe" +
+      "ireworks_reform_data\030\010 \001(\0132\024.FireworksRe" +
       "formDataB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };

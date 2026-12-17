@@ -31,6 +31,12 @@ public final class VintageCampChallengeStageDataOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
      * <code>map&lt;uint32, .VintageCampChallengeLevelData&gt; camp_level_map = 2;</code>
      */
     int getCampLevelMapCount();
@@ -65,12 +71,6 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
         int key);
 
     /**
-     * <code>uint32 open_time = 6;</code>
-     * @return The openTime.
-     */
-    int getOpenTime();
-
-    /**
      * <code>bool is_open = 3;</code>
      * @return The isOpen.
      */
@@ -89,10 +89,10 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
     int getMaxFinishedLevel();
 
     /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
+     * <code>uint32 open_time = 6;</code>
+     * @return The openTime.
      */
-    int getStageId();
+    int getOpenTime();
   }
   /**
    * Protobuf type {@code VintageCampChallengeStageData}
@@ -146,6 +146,17 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
       return emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.internal_static_VintageCampChallengeStageData_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.class, emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.Builder.class);
+    }
+
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
     }
 
     public static final int CAMP_LEVEL_MAP_FIELD_NUMBER = 2;
@@ -227,17 +238,6 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
       return map.get(key);
     }
 
-    public static final int OPEN_TIME_FIELD_NUMBER = 6;
-    private int openTime_ = 0;
-    /**
-     * <code>uint32 open_time = 6;</code>
-     * @return The openTime.
-     */
-    @java.lang.Override
-    public int getOpenTime() {
-      return openTime_;
-    }
-
     public static final int IS_OPEN_FIELD_NUMBER = 3;
     private boolean isOpen_ = false;
     /**
@@ -271,15 +271,15 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
       return maxFinishedLevel_;
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
+    public static final int OPEN_TIME_FIELD_NUMBER = 6;
+    private int openTime_ = 0;
     /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
+     * <code>uint32 open_time = 6;</code>
+     * @return The openTime.
      */
     @java.lang.Override
-    public int getStageId() {
-      return stageId_;
+    public int getOpenTime() {
+      return openTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -375,18 +375,18 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
       }
       emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData other = (emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData) obj;
 
+      if (getStageId()
+          != other.getStageId()) return false;
       if (!internalGetCampLevelMap().equals(
           other.internalGetCampLevelMap())) return false;
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
       if (getIsFinish()
           != other.getIsFinish()) return false;
       if (getMaxFinishedLevel()
           != other.getMaxFinishedLevel()) return false;
-      if (getStageId()
-          != other.getStageId()) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -398,12 +398,12 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
       if (!internalGetCampLevelMap().getMap().isEmpty()) {
         hash = (37 * hash) + CAMP_LEVEL_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetCampLevelMap().hashCode();
       }
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
@@ -412,8 +412,8 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
           getIsFinish());
       hash = (37 * hash) + MAX_FINISHED_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getMaxFinishedLevel();
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -567,12 +567,12 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        stageId_ = 0;
         internalGetMutableCampLevelMap().clear();
-        openTime_ = 0;
         isOpen_ = false;
         isFinish_ = false;
         maxFinishedLevel_ = 0;
-        stageId_ = 0;
+        openTime_ = 0;
         return this;
       }
 
@@ -607,10 +607,10 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
       private void buildPartial0(emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.campLevelMap_ = internalGetCampLevelMap().build(CampLevelMapDefaultEntryHolder.defaultEntry);
+          result.stageId_ = stageId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.openTime_ = openTime_;
+          result.campLevelMap_ = internalGetCampLevelMap().build(CampLevelMapDefaultEntryHolder.defaultEntry);
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isOpen_ = isOpen_;
@@ -622,7 +622,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
           result.maxFinishedLevel_ = maxFinishedLevel_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.stageId_ = stageId_;
+          result.openTime_ = openTime_;
         }
       }
 
@@ -638,12 +638,12 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData other) {
         if (other == emu.grasscutter.net.proto.VintageCampChallengeStageDataOuterClass.VintageCampChallengeStageData.getDefaultInstance()) return this;
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
         internalGetMutableCampLevelMap().mergeFrom(
             other.internalGetCampLevelMap());
-        bitField0_ |= 0x00000001;
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
-        }
+        bitField0_ |= 0x00000002;
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
@@ -653,8 +653,8 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
         if (other.getMaxFinishedLevel() != 0) {
           setMaxFinishedLevel(other.getMaxFinishedLevel());
         }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -682,7 +682,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -691,7 +691,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
                     CampLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableCampLevelMap().ensureBuilderMap().put(
                     campLevelMap__.getKey(), campLevelMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
@@ -711,7 +711,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
               } // case 40
               case 48: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               default: {
@@ -730,6 +730,38 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
         return this;
       }
       private int bitField0_;
+
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
 
       private static final class CampLevelMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampChallengeLevelDataOrBuilder, emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampChallengeLevelData> {
         @java.lang.Override
@@ -759,7 +791,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
         if (campLevelMap_ == null) {
           campLevelMap_ = new com.google.protobuf.MapFieldBuilder<>(campLevelMapConverter);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return campLevelMap_;
       }
@@ -817,7 +849,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
         return campLevelMapConverter.build(map.get(key));
       }
       public Builder clearCampLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         internalGetMutableCampLevelMap().clear();
         return this;
       }
@@ -837,7 +869,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampChallengeLevelData>
           getMutableCampLevelMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return internalGetMutableCampLevelMap().ensureMessageMap();
       }
       /**
@@ -850,7 +882,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutableCampLevelMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
@@ -864,7 +896,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
         }
         internalGetMutableCampLevelMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
@@ -883,38 +915,6 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
           builderMap.put(key, entry);
         }
         return (emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampChallengeLevelData.Builder) entry;
-      }
-
-      private int openTime_ ;
-      /**
-       * <code>uint32 open_time = 6;</code>
-       * @return The openTime.
-       */
-      @java.lang.Override
-      public int getOpenTime() {
-        return openTime_;
-      }
-      /**
-       * <code>uint32 open_time = 6;</code>
-       * @param value The openTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOpenTime(int value) {
-
-        openTime_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 open_time = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        openTime_ = 0;
-        onChanged();
-        return this;
       }
 
       private boolean isOpen_ ;
@@ -1013,34 +1013,34 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
         return this;
       }
 
-      private int stageId_ ;
+      private int openTime_ ;
       /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
+       * <code>uint32 open_time = 6;</code>
+       * @return The openTime.
        */
       @java.lang.Override
-      public int getStageId() {
-        return stageId_;
+      public int getOpenTime() {
+        return openTime_;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
+       * <code>uint32 open_time = 6;</code>
+       * @param value The openTime to set.
        * @return This builder for chaining.
        */
-      public Builder setStageId(int value) {
+      public Builder setOpenTime(int value) {
 
-        stageId_ = value;
+        openTime_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 stage_id = 1;</code>
+       * <code>uint32 open_time = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStageId() {
+      public Builder clearOpenTime() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        stageId_ = 0;
+        openTime_ = 0;
         onChanged();
         return this;
       }
@@ -1117,11 +1117,11 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
     java.lang.String[] descriptorData = {
       "\n#VintageCampChallengeStageData.proto\032#V" +
       "intageCampChallengeLevelData.proto\"\243\002\n\035V" +
-      "intageCampChallengeStageData\022H\n\016camp_lev" +
-      "el_map\030\002 \003(\01320.VintageCampChallengeStage" +
-      "Data.CampLevelMapEntry\022\021\n\topen_time\030\006 \001(" +
-      "\r\022\017\n\007is_open\030\003 \001(\010\022\021\n\tis_finish\030\004 \001(\010\022\032\n" +
-      "\022max_finished_level\030\005 \001(\r\022\020\n\010stage_id\030\001 " +
+      "intageCampChallengeStageData\022\020\n\010stage_id" +
+      "\030\001 \001(\r\022H\n\016camp_level_map\030\002 \003(\01320.Vintage" +
+      "CampChallengeStageData.CampLevelMapEntry" +
+      "\022\017\n\007is_open\030\003 \001(\010\022\021\n\tis_finish\030\004 \001(\010\022\032\n\022" +
+      "max_finished_level\030\005 \001(\r\022\021\n\topen_time\030\006 " +
       "\001(\r\032S\n\021CampLevelMapEntry\022\013\n\003key\030\001 \001(\r\022-\n" +
       "\005value\030\002 \001(\0132\036.VintageCampChallengeLevel" +
       "Data:\0028\001B\033\n\031emu.grasscutter.net.protob\006p" +
@@ -1137,7 +1137,7 @@ emu.grasscutter.net.proto.VintageCampChallengeLevelDataOuterClass.VintageCampCha
     internal_static_VintageCampChallengeStageData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VintageCampChallengeStageData_descriptor,
-        new java.lang.String[] { "CampLevelMap", "OpenTime", "IsOpen", "IsFinish", "MaxFinishedLevel", "StageId", });
+        new java.lang.String[] { "StageId", "CampLevelMap", "IsOpen", "IsFinish", "MaxFinishedLevel", "OpenTime", });
     internal_static_VintageCampChallengeStageData_CampLevelMapEntry_descriptor =
       internal_static_VintageCampChallengeStageData_descriptor.getNestedType(0);
     internal_static_VintageCampChallengeStageData_CampLevelMapEntry_fieldAccessorTable = new

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message EvtMultiOverrideAnimInfo {
+  uint32 HFGKALKCPBP = 4;
+  uint32 entity_id = 12;
+}

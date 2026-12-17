@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 21472
 message GetFriendShowAvatarInfoReq {
-  uint32 uid = 13;
+  uint32 uid = 8;
 }

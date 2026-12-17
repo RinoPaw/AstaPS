@@ -31,21 +31,55 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
-     * @return A list containing the mAHOBLCJGOP.
+     * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
+     * @return A list containing the cEDIHDFNHJA.
      */
-    java.util.List<java.lang.Integer> getMAHOBLCJGOPList();
+    java.util.List<java.lang.Integer> getCEDIHDFNHJAList();
     /**
-     * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
-     * @return The count of mAHOBLCJGOP.
+     * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
+     * @return The count of cEDIHDFNHJA.
      */
-    int getMAHOBLCJGOPCount();
+    int getCEDIHDFNHJACount();
     /**
-     * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
+     * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
      * @param index The index of the element to return.
-     * @return The mAHOBLCJGOP at the given index.
+     * @return The cEDIHDFNHJA at the given index.
      */
-    int getMAHOBLCJGOP(int index);
+    int getCEDIHDFNHJA(int index);
+
+    /**
+     * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+     * @return A list containing the cNPGFJPAOOF.
+     */
+    java.util.List<java.lang.Integer> getCNPGFJPAOOFList();
+    /**
+     * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+     * @return The count of cNPGFJPAOOF.
+     */
+    int getCNPGFJPAOOFCount();
+    /**
+     * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+     * @param index The index of the element to return.
+     * @return The cNPGFJPAOOF at the given index.
+     */
+    int getCNPGFJPAOOF(int index);
+
+    /**
+     * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+     * @return A list containing the hDENGHFKHJG.
+     */
+    java.util.List<java.lang.Integer> getHDENGHFKHJGList();
+    /**
+     * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+     * @return The count of hDENGHFKHJG.
+     */
+    int getHDENGHFKHJGCount();
+    /**
+     * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+     * @param index The index of the element to return.
+     * @return The hDENGHFKHJG at the given index.
+     */
+    int getHDENGHFKHJG(int index);
 
     /**
      * <code>repeated .HideAndSeekMapInfo open_map_info_list = 4;</code>
@@ -72,55 +106,21 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
         int index);
 
     /**
-     * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-     * @return A list containing the eNKNJAAEBIO.
+     * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
+     * @return A list containing the lFPHNIFCNIE.
      */
-    java.util.List<java.lang.Integer> getENKNJAAEBIOList();
+    java.util.List<java.lang.Integer> getLFPHNIFCNIEList();
     /**
-     * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-     * @return The count of eNKNJAAEBIO.
+     * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
+     * @return The count of lFPHNIFCNIE.
      */
-    int getENKNJAAEBIOCount();
+    int getLFPHNIFCNIECount();
     /**
-     * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
+     * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
      * @param index The index of the element to return.
-     * @return The eNKNJAAEBIO at the given index.
+     * @return The lFPHNIFCNIE at the given index.
      */
-    int getENKNJAAEBIO(int index);
-
-    /**
-     * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-     * @return A list containing the gGFIPEHLFMA.
-     */
-    java.util.List<java.lang.Integer> getGGFIPEHLFMAList();
-    /**
-     * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-     * @return The count of gGFIPEHLFMA.
-     */
-    int getGGFIPEHLFMACount();
-    /**
-     * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-     * @param index The index of the element to return.
-     * @return The gGFIPEHLFMA at the given index.
-     */
-    int getGGFIPEHLFMA(int index);
-
-    /**
-     * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-     * @return A list containing the gAPPBPNNOAC.
-     */
-    java.util.List<java.lang.Integer> getGAPPBPNNOACList();
-    /**
-     * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-     * @return The count of gAPPBPNNOAC.
-     */
-    int getGAPPBPNNOACCount();
-    /**
-     * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-     * @param index The index of the element to return.
-     * @return The gAPPBPNNOAC at the given index.
-     */
-    int getGAPPBPNNOAC(int index);
+    int getLFPHNIFCNIE(int index);
   }
   /**
    * Protobuf type {@code HideAndSeekActivityDetailInfo}
@@ -144,11 +144,11 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       super(builder);
     }
     private HideAndSeekActivityDetailInfo() {
-      mAHOBLCJGOP_ = emptyIntList();
+      cEDIHDFNHJA_ = emptyIntList();
+      cNPGFJPAOOF_ = emptyIntList();
+      hDENGHFKHJG_ = emptyIntList();
       openMapInfoList_ = java.util.Collections.emptyList();
-      eNKNJAAEBIO_ = emptyIntList();
-      gGFIPEHLFMA_ = emptyIntList();
-      gAPPBPNNOAC_ = emptyIntList();
+      lFPHNIFCNIE_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -169,35 +169,95 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
               emu.grasscutter.net.proto.HideAndSeekActivityDetailInfoOuterClass.HideAndSeekActivityDetailInfo.class, emu.grasscutter.net.proto.HideAndSeekActivityDetailInfoOuterClass.HideAndSeekActivityDetailInfo.Builder.class);
     }
 
-    public static final int MAHOBLCJGOP_FIELD_NUMBER = 20000;
+    public static final int CEDIHDFNHJA_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mAHOBLCJGOP_ =
+    private com.google.protobuf.Internal.IntList cEDIHDFNHJA_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
-     * @return A list containing the mAHOBLCJGOP.
+     * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
+     * @return A list containing the cEDIHDFNHJA.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getMAHOBLCJGOPList() {
-      return mAHOBLCJGOP_;
+        getCEDIHDFNHJAList() {
+      return cEDIHDFNHJA_;
     }
     /**
-     * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
-     * @return The count of mAHOBLCJGOP.
+     * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
+     * @return The count of cEDIHDFNHJA.
      */
-    public int getMAHOBLCJGOPCount() {
-      return mAHOBLCJGOP_.size();
+    public int getCEDIHDFNHJACount() {
+      return cEDIHDFNHJA_.size();
     }
     /**
-     * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
+     * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
      * @param index The index of the element to return.
-     * @return The mAHOBLCJGOP at the given index.
+     * @return The cEDIHDFNHJA at the given index.
      */
-    public int getMAHOBLCJGOP(int index) {
-      return mAHOBLCJGOP_.getInt(index);
+    public int getCEDIHDFNHJA(int index) {
+      return cEDIHDFNHJA_.getInt(index);
     }
-    private int mAHOBLCJGOPMemoizedSerializedSize = -1;
+    private int cEDIHDFNHJAMemoizedSerializedSize = -1;
+
+    public static final int CNPGFJPAOOF_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList cNPGFJPAOOF_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+     * @return A list containing the cNPGFJPAOOF.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getCNPGFJPAOOFList() {
+      return cNPGFJPAOOF_;
+    }
+    /**
+     * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+     * @return The count of cNPGFJPAOOF.
+     */
+    public int getCNPGFJPAOOFCount() {
+      return cNPGFJPAOOF_.size();
+    }
+    /**
+     * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+     * @param index The index of the element to return.
+     * @return The cNPGFJPAOOF at the given index.
+     */
+    public int getCNPGFJPAOOF(int index) {
+      return cNPGFJPAOOF_.getInt(index);
+    }
+    private int cNPGFJPAOOFMemoizedSerializedSize = -1;
+
+    public static final int HDENGHFKHJG_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList hDENGHFKHJG_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+     * @return A list containing the hDENGHFKHJG.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getHDENGHFKHJGList() {
+      return hDENGHFKHJG_;
+    }
+    /**
+     * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+     * @return The count of hDENGHFKHJG.
+     */
+    public int getHDENGHFKHJGCount() {
+      return hDENGHFKHJG_.size();
+    }
+    /**
+     * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+     * @param index The index of the element to return.
+     * @return The hDENGHFKHJG at the given index.
+     */
+    public int getHDENGHFKHJG(int index) {
+      return hDENGHFKHJG_.getInt(index);
+    }
+    private int hDENGHFKHJGMemoizedSerializedSize = -1;
 
     public static final int OPEN_MAP_INFO_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
@@ -240,95 +300,35 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       return openMapInfoList_.get(index);
     }
 
-    public static final int ENKNJAAEBIO_FIELD_NUMBER = 20001;
+    public static final int LFPHNIFCNIE_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList eNKNJAAEBIO_ =
+    private com.google.protobuf.Internal.IntList lFPHNIFCNIE_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-     * @return A list containing the eNKNJAAEBIO.
+     * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
+     * @return A list containing the lFPHNIFCNIE.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getENKNJAAEBIOList() {
-      return eNKNJAAEBIO_;
+        getLFPHNIFCNIEList() {
+      return lFPHNIFCNIE_;
     }
     /**
-     * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-     * @return The count of eNKNJAAEBIO.
+     * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
+     * @return The count of lFPHNIFCNIE.
      */
-    public int getENKNJAAEBIOCount() {
-      return eNKNJAAEBIO_.size();
+    public int getLFPHNIFCNIECount() {
+      return lFPHNIFCNIE_.size();
     }
     /**
-     * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
+     * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
      * @param index The index of the element to return.
-     * @return The eNKNJAAEBIO at the given index.
+     * @return The lFPHNIFCNIE at the given index.
      */
-    public int getENKNJAAEBIO(int index) {
-      return eNKNJAAEBIO_.getInt(index);
+    public int getLFPHNIFCNIE(int index) {
+      return lFPHNIFCNIE_.getInt(index);
     }
-    private int eNKNJAAEBIOMemoizedSerializedSize = -1;
-
-    public static final int GGFIPEHLFMA_FIELD_NUMBER = 20002;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gGFIPEHLFMA_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-     * @return A list containing the gGFIPEHLFMA.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getGGFIPEHLFMAList() {
-      return gGFIPEHLFMA_;
-    }
-    /**
-     * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-     * @return The count of gGFIPEHLFMA.
-     */
-    public int getGGFIPEHLFMACount() {
-      return gGFIPEHLFMA_.size();
-    }
-    /**
-     * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-     * @param index The index of the element to return.
-     * @return The gGFIPEHLFMA at the given index.
-     */
-    public int getGGFIPEHLFMA(int index) {
-      return gGFIPEHLFMA_.getInt(index);
-    }
-    private int gGFIPEHLFMAMemoizedSerializedSize = -1;
-
-    public static final int GAPPBPNNOAC_FIELD_NUMBER = 20003;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList gAPPBPNNOAC_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-     * @return A list containing the gAPPBPNNOAC.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getGAPPBPNNOACList() {
-      return gAPPBPNNOAC_;
-    }
-    /**
-     * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-     * @return The count of gAPPBPNNOAC.
-     */
-    public int getGAPPBPNNOACCount() {
-      return gAPPBPNNOAC_.size();
-    }
-    /**
-     * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-     * @param index The index of the element to return.
-     * @return The gAPPBPNNOAC at the given index.
-     */
-    public int getGAPPBPNNOAC(int index) {
-      return gAPPBPNNOAC_.getInt(index);
-    }
-    private int gAPPBPNNOACMemoizedSerializedSize = -1;
+    private int lFPHNIFCNIEMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -345,41 +345,83 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getCEDIHDFNHJAList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(cEDIHDFNHJAMemoizedSerializedSize);
+      }
+      for (int i = 0; i < cEDIHDFNHJA_.size(); i++) {
+        output.writeUInt32NoTag(cEDIHDFNHJA_.getInt(i));
+      }
+      if (getCNPGFJPAOOFList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(cNPGFJPAOOFMemoizedSerializedSize);
+      }
+      for (int i = 0; i < cNPGFJPAOOF_.size(); i++) {
+        output.writeUInt32NoTag(cNPGFJPAOOF_.getInt(i));
+      }
+      if (getHDENGHFKHJGList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(hDENGHFKHJGMemoizedSerializedSize);
+      }
+      for (int i = 0; i < hDENGHFKHJG_.size(); i++) {
+        output.writeUInt32NoTag(hDENGHFKHJG_.getInt(i));
+      }
       for (int i = 0; i < openMapInfoList_.size(); i++) {
         output.writeMessage(4, openMapInfoList_.get(i));
       }
-      if (getMAHOBLCJGOPList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(mAHOBLCJGOPMemoizedSerializedSize);
+      if (getLFPHNIFCNIEList().size() > 0) {
+        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(lFPHNIFCNIEMemoizedSerializedSize);
       }
-      for (int i = 0; i < mAHOBLCJGOP_.size(); i++) {
-        output.writeUInt32NoTag(mAHOBLCJGOP_.getInt(i));
-      }
-      if (getENKNJAAEBIOList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(eNKNJAAEBIOMemoizedSerializedSize);
-      }
-      for (int i = 0; i < eNKNJAAEBIO_.size(); i++) {
-        output.writeUInt32NoTag(eNKNJAAEBIO_.getInt(i));
-      }
-      if (getGGFIPEHLFMAList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(gGFIPEHLFMAMemoizedSerializedSize);
-      }
-      for (int i = 0; i < gGFIPEHLFMA_.size(); i++) {
-        output.writeUInt32NoTag(gGFIPEHLFMA_.getInt(i));
-      }
-      if (getGAPPBPNNOACList().size() > 0) {
-        output.writeUInt32NoTag(160026);
-        output.writeUInt32NoTag(gAPPBPNNOACMemoizedSerializedSize);
-      }
-      for (int i = 0; i < gAPPBPNNOAC_.size(); i++) {
-        output.writeUInt32NoTag(gAPPBPNNOAC_.getInt(i));
+      for (int i = 0; i < lFPHNIFCNIE_.size(); i++) {
+        output.writeUInt32NoTag(lFPHNIFCNIE_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < cEDIHDFNHJA_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(cEDIHDFNHJA_.getInt(i));
+        }
+        size += dataSize;
+        if (!getCEDIHDFNHJAList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        cEDIHDFNHJAMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < cNPGFJPAOOF_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(cNPGFJPAOOF_.getInt(i));
+        }
+        size += dataSize;
+        if (!getCNPGFJPAOOFList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        cNPGFJPAOOFMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < hDENGHFKHJG_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(hDENGHFKHJG_.getInt(i));
+        }
+        size += dataSize;
+        if (!getHDENGHFKHJGList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        hDENGHFKHJGMemoizedSerializedSize = dataSize;
+      }
 
           {
             final int count = openMapInfoList_.size();
@@ -391,59 +433,17 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
           }
       {
         int dataSize = 0;
-        for (int i = 0; i < mAHOBLCJGOP_.size(); i++) {
+        for (int i = 0; i < lFPHNIFCNIE_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mAHOBLCJGOP_.getInt(i));
+            .computeUInt32SizeNoTag(lFPHNIFCNIE_.getInt(i));
         }
         size += dataSize;
-        if (!getMAHOBLCJGOPList().isEmpty()) {
-          size += 3;
+        if (!getLFPHNIFCNIEList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        mAHOBLCJGOPMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < eNKNJAAEBIO_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(eNKNJAAEBIO_.getInt(i));
-        }
-        size += dataSize;
-        if (!getENKNJAAEBIOList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        eNKNJAAEBIOMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < gGFIPEHLFMA_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(gGFIPEHLFMA_.getInt(i));
-        }
-        size += dataSize;
-        if (!getGGFIPEHLFMAList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        gGFIPEHLFMAMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < gAPPBPNNOAC_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(gAPPBPNNOAC_.getInt(i));
-        }
-        size += dataSize;
-        if (!getGAPPBPNNOACList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        gAPPBPNNOACMemoizedSerializedSize = dataSize;
+        lFPHNIFCNIEMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -469,16 +469,16 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.HideAndSeekActivityDetailInfoOuterClass.HideAndSeekActivityDetailInfo other = (emu.grasscutter.net.proto.HideAndSeekActivityDetailInfoOuterClass.HideAndSeekActivityDetailInfo) obj;
 
-      if (!getMAHOBLCJGOPList()
-          .equals(other.getMAHOBLCJGOPList())) return false;
+      if (!getCEDIHDFNHJAList()
+          .equals(other.getCEDIHDFNHJAList())) return false;
+      if (!getCNPGFJPAOOFList()
+          .equals(other.getCNPGFJPAOOFList())) return false;
+      if (!getHDENGHFKHJGList()
+          .equals(other.getHDENGHFKHJGList())) return false;
       if (!getOpenMapInfoListList()
           .equals(other.getOpenMapInfoListList())) return false;
-      if (!getENKNJAAEBIOList()
-          .equals(other.getENKNJAAEBIOList())) return false;
-      if (!getGGFIPEHLFMAList()
-          .equals(other.getGGFIPEHLFMAList())) return false;
-      if (!getGAPPBPNNOACList()
-          .equals(other.getGAPPBPNNOACList())) return false;
+      if (!getLFPHNIFCNIEList()
+          .equals(other.getLFPHNIFCNIEList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -490,25 +490,25 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getMAHOBLCJGOPCount() > 0) {
-        hash = (37 * hash) + MAHOBLCJGOP_FIELD_NUMBER;
-        hash = (53 * hash) + getMAHOBLCJGOPList().hashCode();
+      if (getCEDIHDFNHJACount() > 0) {
+        hash = (37 * hash) + CEDIHDFNHJA_FIELD_NUMBER;
+        hash = (53 * hash) + getCEDIHDFNHJAList().hashCode();
+      }
+      if (getCNPGFJPAOOFCount() > 0) {
+        hash = (37 * hash) + CNPGFJPAOOF_FIELD_NUMBER;
+        hash = (53 * hash) + getCNPGFJPAOOFList().hashCode();
+      }
+      if (getHDENGHFKHJGCount() > 0) {
+        hash = (37 * hash) + HDENGHFKHJG_FIELD_NUMBER;
+        hash = (53 * hash) + getHDENGHFKHJGList().hashCode();
       }
       if (getOpenMapInfoListCount() > 0) {
         hash = (37 * hash) + OPEN_MAP_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOpenMapInfoListList().hashCode();
       }
-      if (getENKNJAAEBIOCount() > 0) {
-        hash = (37 * hash) + ENKNJAAEBIO_FIELD_NUMBER;
-        hash = (53 * hash) + getENKNJAAEBIOList().hashCode();
-      }
-      if (getGGFIPEHLFMACount() > 0) {
-        hash = (37 * hash) + GGFIPEHLFMA_FIELD_NUMBER;
-        hash = (53 * hash) + getGGFIPEHLFMAList().hashCode();
-      }
-      if (getGAPPBPNNOACCount() > 0) {
-        hash = (37 * hash) + GAPPBPNNOAC_FIELD_NUMBER;
-        hash = (53 * hash) + getGAPPBPNNOACList().hashCode();
+      if (getLFPHNIFCNIECount() > 0) {
+        hash = (37 * hash) + LFPHNIFCNIE_FIELD_NUMBER;
+        hash = (53 * hash) + getLFPHNIFCNIEList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -641,17 +641,17 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        mAHOBLCJGOP_ = emptyIntList();
+        cEDIHDFNHJA_ = emptyIntList();
+        cNPGFJPAOOF_ = emptyIntList();
+        hDENGHFKHJG_ = emptyIntList();
         if (openMapInfoListBuilder_ == null) {
           openMapInfoList_ = java.util.Collections.emptyList();
         } else {
           openMapInfoList_ = null;
           openMapInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        eNKNJAAEBIO_ = emptyIntList();
-        gGFIPEHLFMA_ = emptyIntList();
-        gAPPBPNNOAC_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        lFPHNIFCNIE_ = emptyIntList();
         return this;
       }
 
@@ -686,9 +686,9 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.HideAndSeekActivityDetailInfoOuterClass.HideAndSeekActivityDetailInfo result) {
         if (openMapInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             openMapInfoList_ = java.util.Collections.unmodifiableList(openMapInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.openMapInfoList_ = openMapInfoList_;
         } else {
@@ -699,20 +699,20 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.HideAndSeekActivityDetailInfoOuterClass.HideAndSeekActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          mAHOBLCJGOP_.makeImmutable();
-          result.mAHOBLCJGOP_ = mAHOBLCJGOP_;
+          cEDIHDFNHJA_.makeImmutable();
+          result.cEDIHDFNHJA_ = cEDIHDFNHJA_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          cNPGFJPAOOF_.makeImmutable();
+          result.cNPGFJPAOOF_ = cNPGFJPAOOF_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          eNKNJAAEBIO_.makeImmutable();
-          result.eNKNJAAEBIO_ = eNKNJAAEBIO_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          gGFIPEHLFMA_.makeImmutable();
-          result.gGFIPEHLFMA_ = gGFIPEHLFMA_;
+          hDENGHFKHJG_.makeImmutable();
+          result.hDENGHFKHJG_ = hDENGHFKHJG_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          gAPPBPNNOAC_.makeImmutable();
-          result.gAPPBPNNOAC_ = gAPPBPNNOAC_;
+          lFPHNIFCNIE_.makeImmutable();
+          result.lFPHNIFCNIE_ = lFPHNIFCNIE_;
         }
       }
 
@@ -728,14 +728,36 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HideAndSeekActivityDetailInfoOuterClass.HideAndSeekActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.HideAndSeekActivityDetailInfoOuterClass.HideAndSeekActivityDetailInfo.getDefaultInstance()) return this;
-        if (!other.mAHOBLCJGOP_.isEmpty()) {
-          if (mAHOBLCJGOP_.isEmpty()) {
-            mAHOBLCJGOP_ = other.mAHOBLCJGOP_;
-            mAHOBLCJGOP_.makeImmutable();
+        if (!other.cEDIHDFNHJA_.isEmpty()) {
+          if (cEDIHDFNHJA_.isEmpty()) {
+            cEDIHDFNHJA_ = other.cEDIHDFNHJA_;
+            cEDIHDFNHJA_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureMAHOBLCJGOPIsMutable();
-            mAHOBLCJGOP_.addAll(other.mAHOBLCJGOP_);
+            ensureCEDIHDFNHJAIsMutable();
+            cEDIHDFNHJA_.addAll(other.cEDIHDFNHJA_);
+          }
+          onChanged();
+        }
+        if (!other.cNPGFJPAOOF_.isEmpty()) {
+          if (cNPGFJPAOOF_.isEmpty()) {
+            cNPGFJPAOOF_ = other.cNPGFJPAOOF_;
+            cNPGFJPAOOF_.makeImmutable();
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureCNPGFJPAOOFIsMutable();
+            cNPGFJPAOOF_.addAll(other.cNPGFJPAOOF_);
+          }
+          onChanged();
+        }
+        if (!other.hDENGHFKHJG_.isEmpty()) {
+          if (hDENGHFKHJG_.isEmpty()) {
+            hDENGHFKHJG_ = other.hDENGHFKHJG_;
+            hDENGHFKHJG_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureHDENGHFKHJGIsMutable();
+            hDENGHFKHJG_.addAll(other.hDENGHFKHJG_);
           }
           onChanged();
         }
@@ -743,7 +765,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
           if (!other.openMapInfoList_.isEmpty()) {
             if (openMapInfoList_.isEmpty()) {
               openMapInfoList_ = other.openMapInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureOpenMapInfoListIsMutable();
               openMapInfoList_.addAll(other.openMapInfoList_);
@@ -756,7 +778,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
               openMapInfoListBuilder_.dispose();
               openMapInfoListBuilder_ = null;
               openMapInfoList_ = other.openMapInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000008);
               openMapInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetOpenMapInfoListFieldBuilder() : null;
@@ -765,36 +787,14 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
             }
           }
         }
-        if (!other.eNKNJAAEBIO_.isEmpty()) {
-          if (eNKNJAAEBIO_.isEmpty()) {
-            eNKNJAAEBIO_ = other.eNKNJAAEBIO_;
-            eNKNJAAEBIO_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureENKNJAAEBIOIsMutable();
-            eNKNJAAEBIO_.addAll(other.eNKNJAAEBIO_);
-          }
-          onChanged();
-        }
-        if (!other.gGFIPEHLFMA_.isEmpty()) {
-          if (gGFIPEHLFMA_.isEmpty()) {
-            gGFIPEHLFMA_ = other.gGFIPEHLFMA_;
-            gGFIPEHLFMA_.makeImmutable();
-            bitField0_ |= 0x00000008;
-          } else {
-            ensureGGFIPEHLFMAIsMutable();
-            gGFIPEHLFMA_.addAll(other.gGFIPEHLFMA_);
-          }
-          onChanged();
-        }
-        if (!other.gAPPBPNNOAC_.isEmpty()) {
-          if (gAPPBPNNOAC_.isEmpty()) {
-            gAPPBPNNOAC_ = other.gAPPBPNNOAC_;
-            gAPPBPNNOAC_.makeImmutable();
+        if (!other.lFPHNIFCNIE_.isEmpty()) {
+          if (lFPHNIFCNIE_.isEmpty()) {
+            lFPHNIFCNIE_ = other.lFPHNIFCNIE_;
+            lFPHNIFCNIE_.makeImmutable();
             bitField0_ |= 0x00000010;
           } else {
-            ensureGAPPBPNNOACIsMutable();
-            gAPPBPNNOAC_.addAll(other.gAPPBPNNOAC_);
+            ensureLFPHNIFCNIEIsMutable();
+            lFPHNIFCNIE_.addAll(other.lFPHNIFCNIE_);
           }
           onChanged();
         }
@@ -822,6 +822,54 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
+              case 8: {
+                int v = input.readUInt32();
+                ensureCEDIHDFNHJAIsMutable();
+                cEDIHDFNHJA_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureCEDIHDFNHJAIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  cEDIHDFNHJA_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
+              case 16: {
+                int v = input.readUInt32();
+                ensureCNPGFJPAOOFIsMutable();
+                cNPGFJPAOOF_.addInt(v);
+                break;
+              } // case 16
+              case 18: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureCNPGFJPAOOFIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  cNPGFJPAOOF_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 18
+              case 24: {
+                int v = input.readUInt32();
+                ensureHDENGHFKHJGIsMutable();
+                hDENGHFKHJG_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureHDENGHFKHJGIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  hDENGHFKHJG_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
               case 34: {
                 emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo m =
                     input.readMessage(
@@ -835,70 +883,22 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
                 }
                 break;
               } // case 34
-              case 160000: {
+              case 40: {
                 int v = input.readUInt32();
-                ensureMAHOBLCJGOPIsMutable();
-                mAHOBLCJGOP_.addInt(v);
+                ensureLFPHNIFCNIEIsMutable();
+                lFPHNIFCNIE_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 40
+              case 42: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureMAHOBLCJGOPIsMutable();
+                ensureLFPHNIFCNIEIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  mAHOBLCJGOP_.addInt(input.readUInt32());
+                  lFPHNIFCNIE_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureENKNJAAEBIOIsMutable();
-                eNKNJAAEBIO_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureENKNJAAEBIOIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  eNKNJAAEBIO_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
-              case 160016: {
-                int v = input.readUInt32();
-                ensureGGFIPEHLFMAIsMutable();
-                gGFIPEHLFMA_.addInt(v);
-                break;
-              } // case 160016
-              case 160018: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureGGFIPEHLFMAIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  gGFIPEHLFMA_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160018
-              case 160024: {
-                int v = input.readUInt32();
-                ensureGAPPBPNNOACIsMutable();
-                gAPPBPNNOAC_.addInt(v);
-                break;
-              } // case 160024
-              case 160026: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureGAPPBPNNOACIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  gAPPBPNNOAC_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160026
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -916,86 +916,254 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList mAHOBLCJGOP_ = emptyIntList();
-      private void ensureMAHOBLCJGOPIsMutable() {
-        if (!mAHOBLCJGOP_.isModifiable()) {
-          mAHOBLCJGOP_ = makeMutableCopy(mAHOBLCJGOP_);
+      private com.google.protobuf.Internal.IntList cEDIHDFNHJA_ = emptyIntList();
+      private void ensureCEDIHDFNHJAIsMutable() {
+        if (!cEDIHDFNHJA_.isModifiable()) {
+          cEDIHDFNHJA_ = makeMutableCopy(cEDIHDFNHJA_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
-       * @return A list containing the mAHOBLCJGOP.
+       * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
+       * @return A list containing the cEDIHDFNHJA.
        */
       public java.util.List<java.lang.Integer>
-          getMAHOBLCJGOPList() {
-        mAHOBLCJGOP_.makeImmutable();
-        return mAHOBLCJGOP_;
+          getCEDIHDFNHJAList() {
+        cEDIHDFNHJA_.makeImmutable();
+        return cEDIHDFNHJA_;
       }
       /**
-       * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
-       * @return The count of mAHOBLCJGOP.
+       * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
+       * @return The count of cEDIHDFNHJA.
        */
-      public int getMAHOBLCJGOPCount() {
-        return mAHOBLCJGOP_.size();
+      public int getCEDIHDFNHJACount() {
+        return cEDIHDFNHJA_.size();
       }
       /**
-       * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
+       * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
        * @param index The index of the element to return.
-       * @return The mAHOBLCJGOP at the given index.
+       * @return The cEDIHDFNHJA at the given index.
        */
-      public int getMAHOBLCJGOP(int index) {
-        return mAHOBLCJGOP_.getInt(index);
+      public int getCEDIHDFNHJA(int index) {
+        return cEDIHDFNHJA_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
+       * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
        * @param index The index to set the value at.
-       * @param value The mAHOBLCJGOP to set.
+       * @param value The cEDIHDFNHJA to set.
        * @return This builder for chaining.
        */
-      public Builder setMAHOBLCJGOP(
+      public Builder setCEDIHDFNHJA(
           int index, int value) {
 
-        ensureMAHOBLCJGOPIsMutable();
-        mAHOBLCJGOP_.setInt(index, value);
+        ensureCEDIHDFNHJAIsMutable();
+        cEDIHDFNHJA_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
-       * @param value The mAHOBLCJGOP to add.
+       * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
+       * @param value The cEDIHDFNHJA to add.
        * @return This builder for chaining.
        */
-      public Builder addMAHOBLCJGOP(int value) {
+      public Builder addCEDIHDFNHJA(int value) {
 
-        ensureMAHOBLCJGOPIsMutable();
-        mAHOBLCJGOP_.addInt(value);
+        ensureCEDIHDFNHJAIsMutable();
+        cEDIHDFNHJA_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
-       * @param values The mAHOBLCJGOP to add.
+       * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
+       * @param values The cEDIHDFNHJA to add.
        * @return This builder for chaining.
        */
-      public Builder addAllMAHOBLCJGOP(
+      public Builder addAllCEDIHDFNHJA(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMAHOBLCJGOPIsMutable();
+        ensureCEDIHDFNHJAIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mAHOBLCJGOP_);
+            values, cEDIHDFNHJA_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MAHOBLCJGOP = 20000;</code>
+       * <code>repeated uint32 CEDIHDFNHJA = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMAHOBLCJGOP() {
-        mAHOBLCJGOP_ = emptyIntList();
+      public Builder clearCEDIHDFNHJA() {
+        cEDIHDFNHJA_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList cNPGFJPAOOF_ = emptyIntList();
+      private void ensureCNPGFJPAOOFIsMutable() {
+        if (!cNPGFJPAOOF_.isModifiable()) {
+          cNPGFJPAOOF_ = makeMutableCopy(cNPGFJPAOOF_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+       * @return A list containing the cNPGFJPAOOF.
+       */
+      public java.util.List<java.lang.Integer>
+          getCNPGFJPAOOFList() {
+        cNPGFJPAOOF_.makeImmutable();
+        return cNPGFJPAOOF_;
+      }
+      /**
+       * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+       * @return The count of cNPGFJPAOOF.
+       */
+      public int getCNPGFJPAOOFCount() {
+        return cNPGFJPAOOF_.size();
+      }
+      /**
+       * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+       * @param index The index of the element to return.
+       * @return The cNPGFJPAOOF at the given index.
+       */
+      public int getCNPGFJPAOOF(int index) {
+        return cNPGFJPAOOF_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The cNPGFJPAOOF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCNPGFJPAOOF(
+          int index, int value) {
+
+        ensureCNPGFJPAOOFIsMutable();
+        cNPGFJPAOOF_.setInt(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+       * @param value The cNPGFJPAOOF to add.
+       * @return This builder for chaining.
+       */
+      public Builder addCNPGFJPAOOF(int value) {
+
+        ensureCNPGFJPAOOFIsMutable();
+        cNPGFJPAOOF_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+       * @param values The cNPGFJPAOOF to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllCNPGFJPAOOF(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureCNPGFJPAOOFIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, cNPGFJPAOOF_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 CNPGFJPAOOF = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCNPGFJPAOOF() {
+        cNPGFJPAOOF_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList hDENGHFKHJG_ = emptyIntList();
+      private void ensureHDENGHFKHJGIsMutable() {
+        if (!hDENGHFKHJG_.isModifiable()) {
+          hDENGHFKHJG_ = makeMutableCopy(hDENGHFKHJG_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+       * @return A list containing the hDENGHFKHJG.
+       */
+      public java.util.List<java.lang.Integer>
+          getHDENGHFKHJGList() {
+        hDENGHFKHJG_.makeImmutable();
+        return hDENGHFKHJG_;
+      }
+      /**
+       * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+       * @return The count of hDENGHFKHJG.
+       */
+      public int getHDENGHFKHJGCount() {
+        return hDENGHFKHJG_.size();
+      }
+      /**
+       * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+       * @param index The index of the element to return.
+       * @return The hDENGHFKHJG at the given index.
+       */
+      public int getHDENGHFKHJG(int index) {
+        return hDENGHFKHJG_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The hDENGHFKHJG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHDENGHFKHJG(
+          int index, int value) {
+
+        ensureHDENGHFKHJGIsMutable();
+        hDENGHFKHJG_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+       * @param value The hDENGHFKHJG to add.
+       * @return This builder for chaining.
+       */
+      public Builder addHDENGHFKHJG(int value) {
+
+        ensureHDENGHFKHJGIsMutable();
+        hDENGHFKHJG_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+       * @param values The hDENGHFKHJG to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllHDENGHFKHJG(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureHDENGHFKHJGIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, hDENGHFKHJG_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 HDENGHFKHJG = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHDENGHFKHJG() {
+        hDENGHFKHJG_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -1003,9 +1171,9 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       private java.util.List<emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo> openMapInfoList_ =
         java.util.Collections.emptyList();
       private void ensureOpenMapInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           openMapInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo>(openMapInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -1149,7 +1317,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
       public Builder clearOpenMapInfoList() {
         if (openMapInfoListBuilder_ == null) {
           openMapInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           openMapInfoListBuilder_.clear();
@@ -1226,7 +1394,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
           openMapInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo, emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfo.Builder, emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.HideAndSeekMapInfoOrBuilder>(
                   openMapInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           openMapInfoList_ = null;
@@ -1234,253 +1402,85 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
         return openMapInfoListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList eNKNJAAEBIO_ = emptyIntList();
-      private void ensureENKNJAAEBIOIsMutable() {
-        if (!eNKNJAAEBIO_.isModifiable()) {
-          eNKNJAAEBIO_ = makeMutableCopy(eNKNJAAEBIO_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-       * @return A list containing the eNKNJAAEBIO.
-       */
-      public java.util.List<java.lang.Integer>
-          getENKNJAAEBIOList() {
-        eNKNJAAEBIO_.makeImmutable();
-        return eNKNJAAEBIO_;
-      }
-      /**
-       * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-       * @return The count of eNKNJAAEBIO.
-       */
-      public int getENKNJAAEBIOCount() {
-        return eNKNJAAEBIO_.size();
-      }
-      /**
-       * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The eNKNJAAEBIO at the given index.
-       */
-      public int getENKNJAAEBIO(int index) {
-        return eNKNJAAEBIO_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The eNKNJAAEBIO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setENKNJAAEBIO(
-          int index, int value) {
-
-        ensureENKNJAAEBIOIsMutable();
-        eNKNJAAEBIO_.setInt(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-       * @param value The eNKNJAAEBIO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addENKNJAAEBIO(int value) {
-
-        ensureENKNJAAEBIOIsMutable();
-        eNKNJAAEBIO_.addInt(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-       * @param values The eNKNJAAEBIO to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllENKNJAAEBIO(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureENKNJAAEBIOIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, eNKNJAAEBIO_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 ENKNJAAEBIO = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearENKNJAAEBIO() {
-        eNKNJAAEBIO_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList gGFIPEHLFMA_ = emptyIntList();
-      private void ensureGGFIPEHLFMAIsMutable() {
-        if (!gGFIPEHLFMA_.isModifiable()) {
-          gGFIPEHLFMA_ = makeMutableCopy(gGFIPEHLFMA_);
-        }
-        bitField0_ |= 0x00000008;
-      }
-      /**
-       * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-       * @return A list containing the gGFIPEHLFMA.
-       */
-      public java.util.List<java.lang.Integer>
-          getGGFIPEHLFMAList() {
-        gGFIPEHLFMA_.makeImmutable();
-        return gGFIPEHLFMA_;
-      }
-      /**
-       * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-       * @return The count of gGFIPEHLFMA.
-       */
-      public int getGGFIPEHLFMACount() {
-        return gGFIPEHLFMA_.size();
-      }
-      /**
-       * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-       * @param index The index of the element to return.
-       * @return The gGFIPEHLFMA at the given index.
-       */
-      public int getGGFIPEHLFMA(int index) {
-        return gGFIPEHLFMA_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-       * @param index The index to set the value at.
-       * @param value The gGFIPEHLFMA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGGFIPEHLFMA(
-          int index, int value) {
-
-        ensureGGFIPEHLFMAIsMutable();
-        gGFIPEHLFMA_.setInt(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-       * @param value The gGFIPEHLFMA to add.
-       * @return This builder for chaining.
-       */
-      public Builder addGGFIPEHLFMA(int value) {
-
-        ensureGGFIPEHLFMAIsMutable();
-        gGFIPEHLFMA_.addInt(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-       * @param values The gGFIPEHLFMA to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllGGFIPEHLFMA(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureGGFIPEHLFMAIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, gGFIPEHLFMA_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 GGFIPEHLFMA = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGGFIPEHLFMA() {
-        gGFIPEHLFMA_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList gAPPBPNNOAC_ = emptyIntList();
-      private void ensureGAPPBPNNOACIsMutable() {
-        if (!gAPPBPNNOAC_.isModifiable()) {
-          gAPPBPNNOAC_ = makeMutableCopy(gAPPBPNNOAC_);
+      private com.google.protobuf.Internal.IntList lFPHNIFCNIE_ = emptyIntList();
+      private void ensureLFPHNIFCNIEIsMutable() {
+        if (!lFPHNIFCNIE_.isModifiable()) {
+          lFPHNIFCNIE_ = makeMutableCopy(lFPHNIFCNIE_);
         }
         bitField0_ |= 0x00000010;
       }
       /**
-       * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-       * @return A list containing the gAPPBPNNOAC.
+       * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
+       * @return A list containing the lFPHNIFCNIE.
        */
       public java.util.List<java.lang.Integer>
-          getGAPPBPNNOACList() {
-        gAPPBPNNOAC_.makeImmutable();
-        return gAPPBPNNOAC_;
+          getLFPHNIFCNIEList() {
+        lFPHNIFCNIE_.makeImmutable();
+        return lFPHNIFCNIE_;
       }
       /**
-       * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-       * @return The count of gAPPBPNNOAC.
+       * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
+       * @return The count of lFPHNIFCNIE.
        */
-      public int getGAPPBPNNOACCount() {
-        return gAPPBPNNOAC_.size();
+      public int getLFPHNIFCNIECount() {
+        return lFPHNIFCNIE_.size();
       }
       /**
-       * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
+       * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
        * @param index The index of the element to return.
-       * @return The gAPPBPNNOAC at the given index.
+       * @return The lFPHNIFCNIE at the given index.
        */
-      public int getGAPPBPNNOAC(int index) {
-        return gAPPBPNNOAC_.getInt(index);
+      public int getLFPHNIFCNIE(int index) {
+        return lFPHNIFCNIE_.getInt(index);
       }
       /**
-       * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
+       * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
        * @param index The index to set the value at.
-       * @param value The gAPPBPNNOAC to set.
+       * @param value The lFPHNIFCNIE to set.
        * @return This builder for chaining.
        */
-      public Builder setGAPPBPNNOAC(
+      public Builder setLFPHNIFCNIE(
           int index, int value) {
 
-        ensureGAPPBPNNOACIsMutable();
-        gAPPBPNNOAC_.setInt(index, value);
+        ensureLFPHNIFCNIEIsMutable();
+        lFPHNIFCNIE_.setInt(index, value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-       * @param value The gAPPBPNNOAC to add.
+       * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
+       * @param value The lFPHNIFCNIE to add.
        * @return This builder for chaining.
        */
-      public Builder addGAPPBPNNOAC(int value) {
+      public Builder addLFPHNIFCNIE(int value) {
 
-        ensureGAPPBPNNOACIsMutable();
-        gAPPBPNNOAC_.addInt(value);
+        ensureLFPHNIFCNIEIsMutable();
+        lFPHNIFCNIE_.addInt(value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
-       * @param values The gAPPBPNNOAC to add.
+       * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
+       * @param values The lFPHNIFCNIE to add.
        * @return This builder for chaining.
        */
-      public Builder addAllGAPPBPNNOAC(
+      public Builder addAllLFPHNIFCNIE(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureGAPPBPNNOACIsMutable();
+        ensureLFPHNIFCNIEIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, gAPPBPNNOAC_);
+            values, lFPHNIFCNIE_);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 GAPPBPNNOAC = 20003;</code>
+       * <code>repeated uint32 LFPHNIFCNIE = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGAPPBPNNOAC() {
-        gAPPBPNNOAC_ = emptyIntList();
+      public Builder clearLFPHNIFCNIE() {
+        lFPHNIFCNIE_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
         onChanged();
         return this;
@@ -1552,12 +1552,12 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n#HideAndSeekActivityDetailInfo.proto\032\030H" +
-      "ideAndSeekMapInfo.proto\"\254\001\n\035HideAndSeekA" +
-      "ctivityDetailInfo\022\025\n\013MAHOBLCJGOP\030\240\234\001 \003(\r" +
+      "ideAndSeekMapInfo.proto\"\244\001\n\035HideAndSeekA" +
+      "ctivityDetailInfo\022\023\n\013CEDIHDFNHJA\030\001 \003(\r\022\023" +
+      "\n\013CNPGFJPAOOF\030\002 \003(\r\022\023\n\013HDENGHFKHJG\030\003 \003(\r" +
       "\022/\n\022open_map_info_list\030\004 \003(\0132\023.HideAndSe" +
-      "ekMapInfo\022\025\n\013ENKNJAAEBIO\030\241\234\001 \003(\r\022\025\n\013GGFI" +
-      "PEHLFMA\030\242\234\001 \003(\r\022\025\n\013GAPPBPNNOAC\030\243\234\001 \003(\rB\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "ekMapInfo\022\023\n\013LFPHNIFCNIE\030\005 \003(\rB\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1569,7 +1569,7 @@ public final class HideAndSeekActivityDetailInfoOuterClass extends com.google.pr
     internal_static_HideAndSeekActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HideAndSeekActivityDetailInfo_descriptor,
-        new java.lang.String[] { "MAHOBLCJGOP", "OpenMapInfoList", "ENKNJAAEBIO", "GGFIPEHLFMA", "GAPPBPNNOAC", });
+        new java.lang.String[] { "CEDIHDFNHJA", "CNPGFJPAOOF", "HDENGHFKHJG", "OpenMapInfoList", "LFPHNIFCNIE", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.HideAndSeekMapInfoOuterClass.getDescriptor();
   }

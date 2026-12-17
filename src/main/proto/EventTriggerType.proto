@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum EventTriggerType {
+  EventTriggerType_EVENT_TRIGGER_NONE = 0;
+  EventTriggerType_EVENT_TRIGGER_ENTER_FORCE = 1;
+}

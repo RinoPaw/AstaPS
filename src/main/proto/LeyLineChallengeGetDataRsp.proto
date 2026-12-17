@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeData.proto";
+
+// CmdId: 77
+message LeyLineChallengeGetDataRsp {
+  LeyLineChallengeData data = 5;
+  int32 retcode = 11;
+}

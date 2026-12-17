@@ -55,7 +55,7 @@ final class ProtoCommandTest {
         assertDoesNotThrow(() -> command.parseArgs("blacklist", "remove", "123", "124"));
         assertDoesNotThrow(() -> command.parseArgs("whitelist", "clear"));
         assertDoesNotThrow(() -> command.parseArgs("blacklist", "clear"));
-        assertDoesNotThrow(() -> command.parseArgs("info", "2060"));
+        assertDoesNotThrow(() -> command.parseArgs("info", "21180"));
     }
 
     @Test
@@ -70,7 +70,7 @@ final class ProtoCommandTest {
             command.execute("field", "ForgeQueueData", "unfinish_count", "5");
             assertTrue(
                     emu.grasscutter.net.packet.ProtoFieldNumberOverrides.listFieldNumbers()
-                            .contains("ForgeQueueData.unfinish_count: 15 -> 5"));
+                            .contains("ForgeQueueData.unfinish_count: 14 -> 5"));
 
             command.execute("field", "ForgeQueueData", "unfinish_count", "reset");
             assertTrue(
@@ -150,15 +150,15 @@ final class ProtoCommandTest {
 
     @Test
     void protoInfoFormatsKnownOpcodeAndMessageNames() {
-        String byOpcode = ProtoCommand.formatProtoInfo("2060");
-        assertTrue(byOpcode.contains("Opcode: 2060"));
+        String byOpcode = ProtoCommand.formatProtoInfo("21180");
+        assertTrue(byOpcode.contains("Opcode: 21180"));
         assertTrue(byOpcode.contains("Name: EvtBulletDeactiveNotify"));
         assertTrue(
                 byOpcode.contains(
                         "message EvtBulletDeactiveNotify {\n"
-                                + "  Vector disappear_pos = 1;\n"
-                                + "  uint32 entity_id = 5;\n"
-                                + "  ForwardType forward_type = 9;\n}"));
+                                + "  ForwardType forward_type = 9;\n"
+                                + "  Vector disappear_pos = 13;\n"
+                                + "  uint32 entity_id = 15;\n}"));
 
         String byMessageName = ProtoCommand.formatProtoInfo("ForgeQueueData");
         assertTrue(byMessageName.contains("Opcode: UNKNOWN"));
@@ -166,9 +166,12 @@ final class ProtoCommandTest {
         assertTrue(
                 byMessageName.contains(
                         "message ForgeQueueData {\n"
-                                + "  uint32 next_finish_timestamp = 14;\n"
-                                + "  uint32 finish_count = 3;\n"
-                                + "  uint32 unfinish_count = 15;"));
+                                + "  uint32 avatar_id = 4;\n"
+                                + "  uint32 queue_id = 7;\n"
+                                + "  uint32 next_finish_timestamp = 9;\n"
+                                + "  uint32 total_finish_timestamp = 10;\n"
+                                + "  uint32 finish_count = 13;\n"
+                                + "  uint32 unfinish_count = 14;"));
     }
 
     @Test

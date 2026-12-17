@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+
+message _BeyondAddRoleStatusMpActionConfig {
+  BeyondConfigReferenceConfig LOPDKCOOOAD = 1;
+  float AAMFKLGAIHK = 2;
+  int32 IEBOJAMCMKE = 3;
+}

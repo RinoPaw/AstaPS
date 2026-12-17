@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeSceneArrangementInfo.proto";
+
+// CmdId: 26011
+message HomePreviewBlueprintRsp {
+  string share_code = 2;
+  int32 retcode = 4;
+  HomeSceneArrangementInfo scene_arrangement_info = 12;
+}

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActivityAvatarInfo.proto";
+
+message NGEMJGAAILD {
+  bool FLOLJGEGNFK = 6;
+  uint32 difficulty = 7;
+  repeated _ActivityAvatarInfo avatar_info_list = 12;
+  uint32 CGNBMPBNMJN = 15;
+}

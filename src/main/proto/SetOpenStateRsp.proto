@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 24216
 message SetOpenStateRsp {
-  uint32 key = 6;
-  int32 retcode = 1;
-  uint32 value = 11;
+  uint32 key = 2;
+  uint32 value = 7;
+  int32 retcode = 13;
 }

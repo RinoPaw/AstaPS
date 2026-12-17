@@ -31,47 +31,6 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> 
-        getChestPosListList();
-    /**
-     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo getChestPosList(int index);
-    /**
-     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-     */
-    int getChestPosListCount();
-    /**
-     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder> 
-        getChestPosListOrBuilderList();
-    /**
-     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder getChestPosListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-     * @return A list containing the unlockedCrystalSkillList.
-     */
-    java.util.List<java.lang.Integer> getUnlockedCrystalSkillListList();
-    /**
-     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-     * @return The count of unlockedCrystalSkillList.
-     */
-    int getUnlockedCrystalSkillListCount();
-    /**
-     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The unlockedCrystalSkillList at the given index.
-     */
-    int getUnlockedCrystalSkillList(int index);
-
-    /**
      * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> 
@@ -93,6 +52,53 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
      * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
      */
     emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStageOrBuilder getStageListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+     * @return A list containing the unlockedCrystalSkillList.
+     */
+    java.util.List<java.lang.Integer> getUnlockedCrystalSkillListList();
+    /**
+     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+     * @return The count of unlockedCrystalSkillList.
+     */
+    int getUnlockedCrystalSkillListCount();
+    /**
+     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+     * @param index The index of the element to return.
+     * @return The unlockedCrystalSkillList at the given index.
+     */
+    int getUnlockedCrystalSkillList(int index);
+
+    /**
+     * <code>uint32 gain_crystal_exp = 3;</code>
+     * @return The gainCrystalExp.
+     */
+    int getGainCrystalExp();
+
+    /**
+     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> 
+        getChestPosListList();
+    /**
+     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo getChestPosList(int index);
+    /**
+     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+     */
+    int getChestPosListCount();
+    /**
+     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder> 
+        getChestPosListOrBuilderList();
+    /**
+     * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+     */
+    emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder getChestPosListOrBuilder(
         int index);
 
     /**
@@ -118,12 +124,6 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
      */
     emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfoOrBuilder getChallengePosListOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 gain_crystal_exp = 3;</code>
-     * @return The gainCrystalExp.
-     */
-    int getGainCrystalExp();
   }
   /**
    * Protobuf type {@code MichiaeMatsuriActivityDetailInfo}
@@ -147,9 +147,9 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       super(builder);
     }
     private MichiaeMatsuriActivityDetailInfo() {
-      chestPosList_ = java.util.Collections.emptyList();
-      unlockedCrystalSkillList_ = emptyIntList();
       stageList_ = java.util.Collections.emptyList();
+      unlockedCrystalSkillList_ = emptyIntList();
+      chestPosList_ = java.util.Collections.emptyList();
       challengePosList_ = java.util.Collections.emptyList();
     }
 
@@ -169,6 +169,88 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       return emu.grasscutter.net.proto.MichiaeMatsuriActivityDetailInfoOuterClass.internal_static_MichiaeMatsuriActivityDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.MichiaeMatsuriActivityDetailInfoOuterClass.MichiaeMatsuriActivityDetailInfo.class, emu.grasscutter.net.proto.MichiaeMatsuriActivityDetailInfoOuterClass.MichiaeMatsuriActivityDetailInfo.Builder.class);
+    }
+
+    public static final int STAGE_LIST_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> stageList_;
+    /**
+     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> getStageListList() {
+      return stageList_;
+    }
+    /**
+     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStageOrBuilder> 
+        getStageListOrBuilderList() {
+      return stageList_;
+    }
+    /**
+     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
+     */
+    @java.lang.Override
+    public int getStageListCount() {
+      return stageList_.size();
+    }
+    /**
+     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage getStageList(int index) {
+      return stageList_.get(index);
+    }
+    /**
+     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStageOrBuilder getStageListOrBuilder(
+        int index) {
+      return stageList_.get(index);
+    }
+
+    public static final int UNLOCKED_CRYSTAL_SKILL_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList unlockedCrystalSkillList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+     * @return A list containing the unlockedCrystalSkillList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getUnlockedCrystalSkillListList() {
+      return unlockedCrystalSkillList_;
+    }
+    /**
+     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+     * @return The count of unlockedCrystalSkillList.
+     */
+    public int getUnlockedCrystalSkillListCount() {
+      return unlockedCrystalSkillList_.size();
+    }
+    /**
+     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+     * @param index The index of the element to return.
+     * @return The unlockedCrystalSkillList at the given index.
+     */
+    public int getUnlockedCrystalSkillList(int index) {
+      return unlockedCrystalSkillList_.getInt(index);
+    }
+    private int unlockedCrystalSkillListMemoizedSerializedSize = -1;
+
+    public static final int GAIN_CRYSTAL_EXP_FIELD_NUMBER = 3;
+    private int gainCrystalExp_ = 0;
+    /**
+     * <code>uint32 gain_crystal_exp = 3;</code>
+     * @return The gainCrystalExp.
+     */
+    @java.lang.Override
+    public int getGainCrystalExp() {
+      return gainCrystalExp_;
     }
 
     public static final int CHEST_POS_LIST_FIELD_NUMBER = 4;
@@ -212,77 +294,6 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       return chestPosList_.get(index);
     }
 
-    public static final int UNLOCKED_CRYSTAL_SKILL_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList unlockedCrystalSkillList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-     * @return A list containing the unlockedCrystalSkillList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getUnlockedCrystalSkillListList() {
-      return unlockedCrystalSkillList_;
-    }
-    /**
-     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-     * @return The count of unlockedCrystalSkillList.
-     */
-    public int getUnlockedCrystalSkillListCount() {
-      return unlockedCrystalSkillList_.size();
-    }
-    /**
-     * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The unlockedCrystalSkillList at the given index.
-     */
-    public int getUnlockedCrystalSkillList(int index) {
-      return unlockedCrystalSkillList_.getInt(index);
-    }
-    private int unlockedCrystalSkillListMemoizedSerializedSize = -1;
-
-    public static final int STAGE_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> stageList_;
-    /**
-     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> getStageListList() {
-      return stageList_;
-    }
-    /**
-     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStageOrBuilder> 
-        getStageListOrBuilderList() {
-      return stageList_;
-    }
-    /**
-     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
-     */
-    @java.lang.Override
-    public int getStageListCount() {
-      return stageList_.size();
-    }
-    /**
-     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage getStageList(int index) {
-      return stageList_.get(index);
-    }
-    /**
-     * <code>repeated .MichiaeMatsuriStage stage_list = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStageOrBuilder getStageListOrBuilder(
-        int index) {
-      return stageList_.get(index);
-    }
-
     public static final int CHALLENGE_POS_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo> challengePosList_;
@@ -322,17 +333,6 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
     public emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfoOrBuilder getChallengePosListOrBuilder(
         int index) {
       return challengePosList_.get(index);
-    }
-
-    public static final int GAIN_CRYSTAL_EXP_FIELD_NUMBER = 3;
-    private int gainCrystalExp_ = 0;
-    /**
-     * <code>uint32 gain_crystal_exp = 3;</code>
-     * @return The gainCrystalExp.
-     */
-    @java.lang.Override
-    public int getGainCrystalExp() {
-      return gainCrystalExp_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -442,16 +442,16 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       }
       emu.grasscutter.net.proto.MichiaeMatsuriActivityDetailInfoOuterClass.MichiaeMatsuriActivityDetailInfo other = (emu.grasscutter.net.proto.MichiaeMatsuriActivityDetailInfoOuterClass.MichiaeMatsuriActivityDetailInfo) obj;
 
-      if (!getChestPosListList()
-          .equals(other.getChestPosListList())) return false;
-      if (!getUnlockedCrystalSkillListList()
-          .equals(other.getUnlockedCrystalSkillListList())) return false;
       if (!getStageListList()
           .equals(other.getStageListList())) return false;
-      if (!getChallengePosListList()
-          .equals(other.getChallengePosListList())) return false;
+      if (!getUnlockedCrystalSkillListList()
+          .equals(other.getUnlockedCrystalSkillListList())) return false;
       if (getGainCrystalExp()
           != other.getGainCrystalExp()) return false;
+      if (!getChestPosListList()
+          .equals(other.getChestPosListList())) return false;
+      if (!getChallengePosListList()
+          .equals(other.getChallengePosListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -463,24 +463,24 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getChestPosListCount() > 0) {
-        hash = (37 * hash) + CHEST_POS_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getChestPosListList().hashCode();
+      if (getStageListCount() > 0) {
+        hash = (37 * hash) + STAGE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getStageListList().hashCode();
       }
       if (getUnlockedCrystalSkillListCount() > 0) {
         hash = (37 * hash) + UNLOCKED_CRYSTAL_SKILL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getUnlockedCrystalSkillListList().hashCode();
       }
-      if (getStageListCount() > 0) {
-        hash = (37 * hash) + STAGE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getStageListList().hashCode();
+      hash = (37 * hash) + GAIN_CRYSTAL_EXP_FIELD_NUMBER;
+      hash = (53 * hash) + getGainCrystalExp();
+      if (getChestPosListCount() > 0) {
+        hash = (37 * hash) + CHEST_POS_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getChestPosListList().hashCode();
       }
       if (getChallengePosListCount() > 0) {
         hash = (37 * hash) + CHALLENGE_POS_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getChallengePosListList().hashCode();
       }
-      hash = (37 * hash) + GAIN_CRYSTAL_EXP_FIELD_NUMBER;
-      hash = (53 * hash) + getGainCrystalExp();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -612,29 +612,29 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (chestPosListBuilder_ == null) {
-          chestPosList_ = java.util.Collections.emptyList();
-        } else {
-          chestPosList_ = null;
-          chestPosListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        unlockedCrystalSkillList_ = emptyIntList();
         if (stageListBuilder_ == null) {
           stageList_ = java.util.Collections.emptyList();
         } else {
           stageList_ = null;
           stageListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
+        unlockedCrystalSkillList_ = emptyIntList();
+        gainCrystalExp_ = 0;
+        if (chestPosListBuilder_ == null) {
+          chestPosList_ = java.util.Collections.emptyList();
+        } else {
+          chestPosList_ = null;
+          chestPosListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
         if (challengePosListBuilder_ == null) {
           challengePosList_ = java.util.Collections.emptyList();
         } else {
           challengePosList_ = null;
           challengePosListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000008);
-        gainCrystalExp_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000010);
         return this;
       }
 
@@ -668,28 +668,28 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.MichiaeMatsuriActivityDetailInfoOuterClass.MichiaeMatsuriActivityDetailInfo result) {
-        if (chestPosListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            chestPosList_ = java.util.Collections.unmodifiableList(chestPosList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.chestPosList_ = chestPosList_;
-        } else {
-          result.chestPosList_ = chestPosListBuilder_.build();
-        }
         if (stageListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             stageList_ = java.util.Collections.unmodifiableList(stageList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.stageList_ = stageList_;
         } else {
           result.stageList_ = stageListBuilder_.build();
         }
-        if (challengePosListBuilder_ == null) {
+        if (chestPosListBuilder_ == null) {
           if (((bitField0_ & 0x00000008) != 0)) {
-            challengePosList_ = java.util.Collections.unmodifiableList(challengePosList_);
+            chestPosList_ = java.util.Collections.unmodifiableList(chestPosList_);
             bitField0_ = (bitField0_ & ~0x00000008);
+          }
+          result.chestPosList_ = chestPosList_;
+        } else {
+          result.chestPosList_ = chestPosListBuilder_.build();
+        }
+        if (challengePosListBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0)) {
+            challengePosList_ = java.util.Collections.unmodifiableList(challengePosList_);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.challengePosList_ = challengePosList_;
         } else {
@@ -703,7 +703,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           unlockedCrystalSkillList_.makeImmutable();
           result.unlockedCrystalSkillList_ = unlockedCrystalSkillList_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.gainCrystalExp_ = gainCrystalExp_;
         }
       }
@@ -720,29 +720,29 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MichiaeMatsuriActivityDetailInfoOuterClass.MichiaeMatsuriActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.MichiaeMatsuriActivityDetailInfoOuterClass.MichiaeMatsuriActivityDetailInfo.getDefaultInstance()) return this;
-        if (chestPosListBuilder_ == null) {
-          if (!other.chestPosList_.isEmpty()) {
-            if (chestPosList_.isEmpty()) {
-              chestPosList_ = other.chestPosList_;
+        if (stageListBuilder_ == null) {
+          if (!other.stageList_.isEmpty()) {
+            if (stageList_.isEmpty()) {
+              stageList_ = other.stageList_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureChestPosListIsMutable();
-              chestPosList_.addAll(other.chestPosList_);
+              ensureStageListIsMutable();
+              stageList_.addAll(other.stageList_);
             }
             onChanged();
           }
         } else {
-          if (!other.chestPosList_.isEmpty()) {
-            if (chestPosListBuilder_.isEmpty()) {
-              chestPosListBuilder_.dispose();
-              chestPosListBuilder_ = null;
-              chestPosList_ = other.chestPosList_;
+          if (!other.stageList_.isEmpty()) {
+            if (stageListBuilder_.isEmpty()) {
+              stageListBuilder_.dispose();
+              stageListBuilder_ = null;
+              stageList_ = other.stageList_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              chestPosListBuilder_ = 
+              stageListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetChestPosListFieldBuilder() : null;
+                   internalGetStageListFieldBuilder() : null;
             } else {
-              chestPosListBuilder_.addAllMessages(other.chestPosList_);
+              stageListBuilder_.addAllMessages(other.stageList_);
             }
           }
         }
@@ -757,29 +757,32 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           }
           onChanged();
         }
-        if (stageListBuilder_ == null) {
-          if (!other.stageList_.isEmpty()) {
-            if (stageList_.isEmpty()) {
-              stageList_ = other.stageList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+        if (other.getGainCrystalExp() != 0) {
+          setGainCrystalExp(other.getGainCrystalExp());
+        }
+        if (chestPosListBuilder_ == null) {
+          if (!other.chestPosList_.isEmpty()) {
+            if (chestPosList_.isEmpty()) {
+              chestPosList_ = other.chestPosList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
-              ensureStageListIsMutable();
-              stageList_.addAll(other.stageList_);
+              ensureChestPosListIsMutable();
+              chestPosList_.addAll(other.chestPosList_);
             }
             onChanged();
           }
         } else {
-          if (!other.stageList_.isEmpty()) {
-            if (stageListBuilder_.isEmpty()) {
-              stageListBuilder_.dispose();
-              stageListBuilder_ = null;
-              stageList_ = other.stageList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-              stageListBuilder_ = 
+          if (!other.chestPosList_.isEmpty()) {
+            if (chestPosListBuilder_.isEmpty()) {
+              chestPosListBuilder_.dispose();
+              chestPosListBuilder_ = null;
+              chestPosList_ = other.chestPosList_;
+              bitField0_ = (bitField0_ & ~0x00000008);
+              chestPosListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetStageListFieldBuilder() : null;
+                   internalGetChestPosListFieldBuilder() : null;
             } else {
-              stageListBuilder_.addAllMessages(other.stageList_);
+              chestPosListBuilder_.addAllMessages(other.chestPosList_);
             }
           }
         }
@@ -787,7 +790,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           if (!other.challengePosList_.isEmpty()) {
             if (challengePosList_.isEmpty()) {
               challengePosList_ = other.challengePosList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
               ensureChallengePosListIsMutable();
               challengePosList_.addAll(other.challengePosList_);
@@ -800,7 +803,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
               challengePosListBuilder_.dispose();
               challengePosListBuilder_ = null;
               challengePosList_ = other.challengePosList_;
-              bitField0_ = (bitField0_ & ~0x00000008);
+              bitField0_ = (bitField0_ & ~0x00000010);
               challengePosListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetChallengePosListFieldBuilder() : null;
@@ -808,9 +811,6 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
               challengePosListBuilder_.addAllMessages(other.challengePosList_);
             }
           }
-        }
-        if (other.getGainCrystalExp() != 0) {
-          setGainCrystalExp(other.getGainCrystalExp());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -867,7 +867,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
               } // case 18
               case 24: {
                 gainCrystalExp_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
@@ -913,330 +913,12 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> chestPosList_ =
-        java.util.Collections.emptyList();
-      private void ensureChestPosListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          chestPosList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo>(chestPosList_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder> chestPosListBuilder_;
-
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> getChestPosListList() {
-        if (chestPosListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(chestPosList_);
-        } else {
-          return chestPosListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public int getChestPosListCount() {
-        if (chestPosListBuilder_ == null) {
-          return chestPosList_.size();
-        } else {
-          return chestPosListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo getChestPosList(int index) {
-        if (chestPosListBuilder_ == null) {
-          return chestPosList_.get(index);
-        } else {
-          return chestPosListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public Builder setChestPosList(
-          int index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo value) {
-        if (chestPosListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureChestPosListIsMutable();
-          chestPosList_.set(index, value);
-          onChanged();
-        } else {
-          chestPosListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public Builder setChestPosList(
-          int index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder builderForValue) {
-        if (chestPosListBuilder_ == null) {
-          ensureChestPosListIsMutable();
-          chestPosList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          chestPosListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public Builder addChestPosList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo value) {
-        if (chestPosListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureChestPosListIsMutable();
-          chestPosList_.add(value);
-          onChanged();
-        } else {
-          chestPosListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public Builder addChestPosList(
-          int index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo value) {
-        if (chestPosListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureChestPosListIsMutable();
-          chestPosList_.add(index, value);
-          onChanged();
-        } else {
-          chestPosListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public Builder addChestPosList(
-          emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder builderForValue) {
-        if (chestPosListBuilder_ == null) {
-          ensureChestPosListIsMutable();
-          chestPosList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          chestPosListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public Builder addChestPosList(
-          int index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder builderForValue) {
-        if (chestPosListBuilder_ == null) {
-          ensureChestPosListIsMutable();
-          chestPosList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          chestPosListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public Builder addAllChestPosList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> values) {
-        if (chestPosListBuilder_ == null) {
-          ensureChestPosListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, chestPosList_);
-          onChanged();
-        } else {
-          chestPosListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public Builder clearChestPosList() {
-        if (chestPosListBuilder_ == null) {
-          chestPosList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          chestPosListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public Builder removeChestPosList(int index) {
-        if (chestPosListBuilder_ == null) {
-          ensureChestPosListIsMutable();
-          chestPosList_.remove(index);
-          onChanged();
-        } else {
-          chestPosListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder getChestPosListBuilder(
-          int index) {
-        return internalGetChestPosListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder getChestPosListOrBuilder(
-          int index) {
-        if (chestPosListBuilder_ == null) {
-          return chestPosList_.get(index);  } else {
-          return chestPosListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder> 
-           getChestPosListOrBuilderList() {
-        if (chestPosListBuilder_ != null) {
-          return chestPosListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(chestPosList_);
-        }
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder addChestPosListBuilder() {
-        return internalGetChestPosListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder addChestPosListBuilder(
-          int index) {
-        return internalGetChestPosListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder> 
-           getChestPosListBuilderList() {
-        return internalGetChestPosListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder> 
-          internalGetChestPosListFieldBuilder() {
-        if (chestPosListBuilder_ == null) {
-          chestPosListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder>(
-                  chestPosList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          chestPosList_ = null;
-        }
-        return chestPosListBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList unlockedCrystalSkillList_ = emptyIntList();
-      private void ensureUnlockedCrystalSkillListIsMutable() {
-        if (!unlockedCrystalSkillList_.isModifiable()) {
-          unlockedCrystalSkillList_ = makeMutableCopy(unlockedCrystalSkillList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-       * @return A list containing the unlockedCrystalSkillList.
-       */
-      public java.util.List<java.lang.Integer>
-          getUnlockedCrystalSkillListList() {
-        unlockedCrystalSkillList_.makeImmutable();
-        return unlockedCrystalSkillList_;
-      }
-      /**
-       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-       * @return The count of unlockedCrystalSkillList.
-       */
-      public int getUnlockedCrystalSkillListCount() {
-        return unlockedCrystalSkillList_.size();
-      }
-      /**
-       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-       * @param index The index of the element to return.
-       * @return The unlockedCrystalSkillList at the given index.
-       */
-      public int getUnlockedCrystalSkillList(int index) {
-        return unlockedCrystalSkillList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The unlockedCrystalSkillList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUnlockedCrystalSkillList(
-          int index, int value) {
-
-        ensureUnlockedCrystalSkillListIsMutable();
-        unlockedCrystalSkillList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-       * @param value The unlockedCrystalSkillList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addUnlockedCrystalSkillList(int value) {
-
-        ensureUnlockedCrystalSkillListIsMutable();
-        unlockedCrystalSkillList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-       * @param values The unlockedCrystalSkillList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllUnlockedCrystalSkillList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureUnlockedCrystalSkillListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, unlockedCrystalSkillList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUnlockedCrystalSkillList() {
-        unlockedCrystalSkillList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage> stageList_ =
         java.util.Collections.emptyList();
       private void ensureStageListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           stageList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage>(stageList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -1380,7 +1062,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       public Builder clearStageList() {
         if (stageListBuilder_ == null) {
           stageList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           stageListBuilder_.clear();
@@ -1457,7 +1139,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           stageListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage, emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStage.Builder, emu.grasscutter.net.proto.MichiaeMatsuriStageOuterClass.MichiaeMatsuriStageOrBuilder>(
                   stageList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           stageList_ = null;
@@ -1465,12 +1147,362 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
         return stageListBuilder_;
       }
 
+      private com.google.protobuf.Internal.IntList unlockedCrystalSkillList_ = emptyIntList();
+      private void ensureUnlockedCrystalSkillListIsMutable() {
+        if (!unlockedCrystalSkillList_.isModifiable()) {
+          unlockedCrystalSkillList_ = makeMutableCopy(unlockedCrystalSkillList_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+       * @return A list containing the unlockedCrystalSkillList.
+       */
+      public java.util.List<java.lang.Integer>
+          getUnlockedCrystalSkillListList() {
+        unlockedCrystalSkillList_.makeImmutable();
+        return unlockedCrystalSkillList_;
+      }
+      /**
+       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+       * @return The count of unlockedCrystalSkillList.
+       */
+      public int getUnlockedCrystalSkillListCount() {
+        return unlockedCrystalSkillList_.size();
+      }
+      /**
+       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+       * @param index The index of the element to return.
+       * @return The unlockedCrystalSkillList at the given index.
+       */
+      public int getUnlockedCrystalSkillList(int index) {
+        return unlockedCrystalSkillList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The unlockedCrystalSkillList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnlockedCrystalSkillList(
+          int index, int value) {
+
+        ensureUnlockedCrystalSkillListIsMutable();
+        unlockedCrystalSkillList_.setInt(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+       * @param value The unlockedCrystalSkillList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addUnlockedCrystalSkillList(int value) {
+
+        ensureUnlockedCrystalSkillListIsMutable();
+        unlockedCrystalSkillList_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+       * @param values The unlockedCrystalSkillList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUnlockedCrystalSkillList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureUnlockedCrystalSkillListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, unlockedCrystalSkillList_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 unlocked_crystal_skill_list = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnlockedCrystalSkillList() {
+        unlockedCrystalSkillList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
+      private int gainCrystalExp_ ;
+      /**
+       * <code>uint32 gain_crystal_exp = 3;</code>
+       * @return The gainCrystalExp.
+       */
+      @java.lang.Override
+      public int getGainCrystalExp() {
+        return gainCrystalExp_;
+      }
+      /**
+       * <code>uint32 gain_crystal_exp = 3;</code>
+       * @param value The gainCrystalExp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGainCrystalExp(int value) {
+
+        gainCrystalExp_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 gain_crystal_exp = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGainCrystalExp() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        gainCrystalExp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> chestPosList_ =
+        java.util.Collections.emptyList();
+      private void ensureChestPosListIsMutable() {
+        if (!((bitField0_ & 0x00000008) != 0)) {
+          chestPosList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo>(chestPosList_);
+          bitField0_ |= 0x00000008;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder> chestPosListBuilder_;
+
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> getChestPosListList() {
+        if (chestPosListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(chestPosList_);
+        } else {
+          return chestPosListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public int getChestPosListCount() {
+        if (chestPosListBuilder_ == null) {
+          return chestPosList_.size();
+        } else {
+          return chestPosListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo getChestPosList(int index) {
+        if (chestPosListBuilder_ == null) {
+          return chestPosList_.get(index);
+        } else {
+          return chestPosListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public Builder setChestPosList(
+          int index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo value) {
+        if (chestPosListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureChestPosListIsMutable();
+          chestPosList_.set(index, value);
+          onChanged();
+        } else {
+          chestPosListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public Builder setChestPosList(
+          int index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder builderForValue) {
+        if (chestPosListBuilder_ == null) {
+          ensureChestPosListIsMutable();
+          chestPosList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          chestPosListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public Builder addChestPosList(emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo value) {
+        if (chestPosListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureChestPosListIsMutable();
+          chestPosList_.add(value);
+          onChanged();
+        } else {
+          chestPosListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public Builder addChestPosList(
+          int index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo value) {
+        if (chestPosListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureChestPosListIsMutable();
+          chestPosList_.add(index, value);
+          onChanged();
+        } else {
+          chestPosListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public Builder addChestPosList(
+          emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder builderForValue) {
+        if (chestPosListBuilder_ == null) {
+          ensureChestPosListIsMutable();
+          chestPosList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          chestPosListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public Builder addChestPosList(
+          int index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder builderForValue) {
+        if (chestPosListBuilder_ == null) {
+          ensureChestPosListIsMutable();
+          chestPosList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          chestPosListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public Builder addAllChestPosList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo> values) {
+        if (chestPosListBuilder_ == null) {
+          ensureChestPosListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, chestPosList_);
+          onChanged();
+        } else {
+          chestPosListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public Builder clearChestPosList() {
+        if (chestPosListBuilder_ == null) {
+          chestPosList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000008);
+          onChanged();
+        } else {
+          chestPosListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public Builder removeChestPosList(int index) {
+        if (chestPosListBuilder_ == null) {
+          ensureChestPosListIsMutable();
+          chestPosList_.remove(index);
+          onChanged();
+        } else {
+          chestPosListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder getChestPosListBuilder(
+          int index) {
+        return internalGetChestPosListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder getChestPosListOrBuilder(
+          int index) {
+        if (chestPosListBuilder_ == null) {
+          return chestPosList_.get(index);  } else {
+          return chestPosListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder> 
+           getChestPosListOrBuilderList() {
+        if (chestPosListBuilder_ != null) {
+          return chestPosListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(chestPosList_);
+        }
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder addChestPosListBuilder() {
+        return internalGetChestPosListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder addChestPosListBuilder(
+          int index) {
+        return internalGetChestPosListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .MichiaeMatsuriChestPositionInfo chest_pos_list = 4;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder> 
+           getChestPosListBuilderList() {
+        return internalGetChestPosListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder> 
+          internalGetChestPosListFieldBuilder() {
+        if (chestPosListBuilder_ == null) {
+          chestPosListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfo.Builder, emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.MichiaeMatsuriChestPositionInfoOrBuilder>(
+                  chestPosList_,
+                  ((bitField0_ & 0x00000008) != 0),
+                  getParentForChildren(),
+                  isClean());
+          chestPosList_ = null;
+        }
+        return chestPosListBuilder_;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo> challengePosList_ =
         java.util.Collections.emptyList();
       private void ensureChallengePosListIsMutable() {
-        if (!((bitField0_ & 0x00000008) != 0)) {
+        if (!((bitField0_ & 0x00000010) != 0)) {
           challengePosList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo>(challengePosList_);
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000010;
          }
       }
 
@@ -1614,7 +1646,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       public Builder clearChallengePosList() {
         if (challengePosListBuilder_ == null) {
           challengePosList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000008);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
         } else {
           challengePosListBuilder_.clear();
@@ -1691,44 +1723,12 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
           challengePosListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo, emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfo.Builder, emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.MichiaeMatsuriChallengePositionInfoOrBuilder>(
                   challengePosList_,
-                  ((bitField0_ & 0x00000008) != 0),
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           challengePosList_ = null;
         }
         return challengePosListBuilder_;
-      }
-
-      private int gainCrystalExp_ ;
-      /**
-       * <code>uint32 gain_crystal_exp = 3;</code>
-       * @return The gainCrystalExp.
-       */
-      @java.lang.Override
-      public int getGainCrystalExp() {
-        return gainCrystalExp_;
-      }
-      /**
-       * <code>uint32 gain_crystal_exp = 3;</code>
-       * @param value The gainCrystalExp to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGainCrystalExp(int value) {
-
-        gainCrystalExp_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 gain_crystal_exp = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGainCrystalExp() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        gainCrystalExp_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:MichiaeMatsuriActivityDetailInfo)
@@ -1800,13 +1800,13 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
       "\032)MichiaeMatsuriChallengePositionInfo.pr" +
       "oto\032%MichiaeMatsuriChestPositionInfo.pro" +
       "to\032\031MichiaeMatsuriStage.proto\"\207\002\n Michia" +
-      "eMatsuriActivityDetailInfo\0228\n\016chest_pos_" +
-      "list\030\004 \003(\0132 .MichiaeMatsuriChestPosition" +
-      "Info\022#\n\033unlocked_crystal_skill_list\030\002 \003(" +
-      "\r\022(\n\nstage_list\030\001 \003(\0132\024.MichiaeMatsuriSt" +
-      "age\022@\n\022challenge_pos_list\030\005 \003(\0132$.Michia" +
-      "eMatsuriChallengePositionInfo\022\030\n\020gain_cr" +
-      "ystal_exp\030\003 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "eMatsuriActivityDetailInfo\022(\n\nstage_list" +
+      "\030\001 \003(\0132\024.MichiaeMatsuriStage\022#\n\033unlocked" +
+      "_crystal_skill_list\030\002 \003(\r\022\030\n\020gain_crysta" +
+      "l_exp\030\003 \001(\r\0228\n\016chest_pos_list\030\004 \003(\0132 .Mi" +
+      "chiaeMatsuriChestPositionInfo\022@\n\022challen" +
+      "ge_pos_list\030\005 \003(\0132$.MichiaeMatsuriChalle" +
+      "ngePositionInfoB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1821,7 +1821,7 @@ public final class MichiaeMatsuriActivityDetailInfoOuterClass extends com.google
     internal_static_MichiaeMatsuriActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MichiaeMatsuriActivityDetailInfo_descriptor,
-        new java.lang.String[] { "ChestPosList", "UnlockedCrystalSkillList", "StageList", "ChallengePosList", "GainCrystalExp", });
+        new java.lang.String[] { "StageList", "UnlockedCrystalSkillList", "GainCrystalExp", "ChestPosList", "ChallengePosList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MichiaeMatsuriChallengePositionInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MichiaeMatsuriChestPositionInfoOuterClass.getDescriptor();

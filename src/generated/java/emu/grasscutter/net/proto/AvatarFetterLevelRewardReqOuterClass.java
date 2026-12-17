@@ -31,18 +31,22 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 4;</code>
-     * @return The avatarGuid.
-     */
-    long getAvatarGuid();
-
-    /**
-     * <code>uint32 fetter_level = 1;</code>
+     * <code>uint32 fetter_level = 3;</code>
      * @return The fetterLevel.
      */
     int getFetterLevel();
+
+    /**
+     * <code>uint64 avatar_guid = 13;</code>
+     * @return The avatarGuid.
+     */
+    long getAvatarGuid();
   }
   /**
+   * <pre>
+   * CmdId: 25589
+   * </pre>
+   *
    * Protobuf type {@code AvatarFetterLevelRewardReq}
    */
   public static final class AvatarFetterLevelRewardReq extends
@@ -84,26 +88,26 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
               emu.grasscutter.net.proto.AvatarFetterLevelRewardReqOuterClass.AvatarFetterLevelRewardReq.class, emu.grasscutter.net.proto.AvatarFetterLevelRewardReqOuterClass.AvatarFetterLevelRewardReq.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 4;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 4;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
-
-    public static final int FETTER_LEVEL_FIELD_NUMBER = 1;
+    public static final int FETTER_LEVEL_FIELD_NUMBER = 3;
     private int fetterLevel_ = 0;
     /**
-     * <code>uint32 fetter_level = 1;</code>
+     * <code>uint32 fetter_level = 3;</code>
      * @return The fetterLevel.
      */
     @java.lang.Override
     public int getFetterLevel() {
       return fetterLevel_;
+    }
+
+    public static final int AVATAR_GUID_FIELD_NUMBER = 13;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 13;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (fetterLevel_ != 0) {
-        output.writeUInt32(1, fetterLevel_);
+        output.writeUInt32(3, fetterLevel_);
       }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(4, avatarGuid_);
+        output.writeUInt64(13, avatarGuid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
       int size = 0;
       if (fetterLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, fetterLevel_);
+          .computeUInt32Size(3, fetterLevel_);
       }
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(4, avatarGuid_);
+          .computeUInt64Size(13, avatarGuid_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.AvatarFetterLevelRewardReqOuterClass.AvatarFetterLevelRewardReq other = (emu.grasscutter.net.proto.AvatarFetterLevelRewardReqOuterClass.AvatarFetterLevelRewardReq) obj;
 
-      if (getAvatarGuid()
-          != other.getAvatarGuid()) return false;
       if (getFetterLevel()
           != other.getFetterLevel()) return false;
+      if (getAvatarGuid()
+          != other.getAvatarGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +181,11 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FETTER_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getFetterLevel();
       hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAvatarGuid());
-      hash = (37 * hash) + FETTER_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getFetterLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -280,6 +284,10 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25589
+     * </pre>
+     *
      * Protobuf type {@code AvatarFetterLevelRewardReq}
      */
     public static final class Builder extends
@@ -313,8 +321,8 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        avatarGuid_ = 0L;
         fetterLevel_ = 0;
+        avatarGuid_ = 0L;
         return this;
       }
 
@@ -349,10 +357,10 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.AvatarFetterLevelRewardReqOuterClass.AvatarFetterLevelRewardReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.avatarGuid_ = avatarGuid_;
+          result.fetterLevel_ = fetterLevel_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.fetterLevel_ = fetterLevel_;
+          result.avatarGuid_ = avatarGuid_;
         }
       }
 
@@ -368,11 +376,11 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarFetterLevelRewardReqOuterClass.AvatarFetterLevelRewardReq other) {
         if (other == emu.grasscutter.net.proto.AvatarFetterLevelRewardReqOuterClass.AvatarFetterLevelRewardReq.getDefaultInstance()) return this;
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
-        }
         if (other.getFetterLevel() != 0) {
           setFetterLevel(other.getFetterLevel());
+        }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -398,16 +406,16 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 24: {
                 fetterLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 32: {
-                avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
+              } // case 24
+              case 104: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -425,41 +433,9 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private long avatarGuid_ ;
-      /**
-       * <code>uint64 avatar_guid = 4;</code>
-       * @return The avatarGuid.
-       */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
-      }
-      /**
-       * <code>uint64 avatar_guid = 4;</code>
-       * @param value The avatarGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarGuid(long value) {
-
-        avatarGuid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 avatar_guid = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarGuid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        avatarGuid_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private int fetterLevel_ ;
       /**
-       * <code>uint32 fetter_level = 1;</code>
+       * <code>uint32 fetter_level = 3;</code>
        * @return The fetterLevel.
        */
       @java.lang.Override
@@ -467,24 +443,56 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
         return fetterLevel_;
       }
       /**
-       * <code>uint32 fetter_level = 1;</code>
+       * <code>uint32 fetter_level = 3;</code>
        * @param value The fetterLevel to set.
        * @return This builder for chaining.
        */
       public Builder setFetterLevel(int value) {
 
         fetterLevel_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 fetter_level = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFetterLevel() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        fetterLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long avatarGuid_ ;
+      /**
+       * <code>uint64 avatar_guid = 13;</code>
+       * @return The avatarGuid.
+       */
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
+      }
+      /**
+       * <code>uint64 avatar_guid = 13;</code>
+       * @param value The avatarGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarGuid(long value) {
+
+        avatarGuid_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 fetter_level = 1;</code>
+       * <code>uint64 avatar_guid = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFetterLevel() {
+      public Builder clearAvatarGuid() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        fetterLevel_ = 0;
+        avatarGuid_ = 0L;
         onChanged();
         return this;
       }
@@ -555,8 +563,8 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n AvatarFetterLevelRewardReq.proto\"G\n\032Av" +
-      "atarFetterLevelRewardReq\022\023\n\013avatar_guid\030" +
-      "\004 \001(\004\022\024\n\014fetter_level\030\001 \001(\rB\033\n\031emu.grass" +
+      "atarFetterLevelRewardReq\022\024\n\014fetter_level" +
+      "\030\003 \001(\r\022\023\n\013avatar_guid\030\r \001(\004B\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -568,7 +576,7 @@ public final class AvatarFetterLevelRewardReqOuterClass extends com.google.proto
     internal_static_AvatarFetterLevelRewardReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarFetterLevelRewardReq_descriptor,
-        new java.lang.String[] { "AvatarGuid", "FetterLevel", });
+        new java.lang.String[] { "FetterLevel", "AvatarGuid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

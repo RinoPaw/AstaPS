@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 24588
 message SceneKickPlayerRsp {
-  uint32 target_uid = 4;
-  int32 retcode = 7;
+  int32 retcode = 3;
+  uint32 target_uid = 11;
 }

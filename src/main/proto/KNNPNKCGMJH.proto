@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum KNNPNKCGMJH {
+  KNNPNKCGMJH_BEYOND_IN_LEVEL = 0;
+  KNNPNKCGMJH_BEYOND_PREFAB = 1;
+}

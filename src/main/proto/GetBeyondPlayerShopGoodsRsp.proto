@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ShopGoods.proto";
+
+// CmdId: 9179
+message GetBeyondPlayerShopGoodsRsp {
+  repeated ShopGoods MFNDFKCNNBH = 3;
+  int32 retcode = 9;
+  repeated ShopGoods KFEMCIPLEBL = 13;
+  uint32 player_uid = 14;
+}

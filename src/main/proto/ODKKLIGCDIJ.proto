@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message ODKKLIGCDIJ {
+  sfixed64 current_value = 6;
+  sfixed64 base_value = 9;
+  string name = 12;
+}

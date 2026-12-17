@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondArchiveInfo.proto";
+
+// CmdId: 9562
+message CraftingInitDataNotify {
+  repeated BeyondArchiveInfo MPLHBCPLPHJ = 7;
+}

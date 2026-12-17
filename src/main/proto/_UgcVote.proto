@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _UgcVote {
+  _UgcVote_UGC_VOTE_NONE = 0;
+  _UgcVote_UGC_VOTE_POSITIVE = 1;
+  _UgcVote_UGC_VOTE_NEUTRAL = 2;
+  _UgcVote_UGC_VOTE_NEGATIVE = 3;
+}

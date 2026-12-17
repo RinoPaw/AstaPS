@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 23230
+message PlayerGameTimeByLuaNotify {
+  uint32 uid = 2;
+  uint32 sim_speed = 5;
+  uint32 game_time = 6;
+}

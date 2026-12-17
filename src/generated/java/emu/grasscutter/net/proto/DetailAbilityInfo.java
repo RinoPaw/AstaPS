@@ -31,49 +31,49 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
-     * @return Whether the parentAbilityName field is set.
-     */
-    boolean hasParentAbilityName();
-    /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
-     * @return The parentAbilityName.
-     */
-    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getParentAbilityName();
-    /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
-     */
-    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder();
-
-    /**
-     * <code>uint32 instanced_ability_id = 1;</code>
-     * @return The instancedAbilityId.
-     */
-    int getInstancedAbilityId();
-
-    /**
-     * <code>int32 local_id = 14;</code>
-     * @return The localId.
-     */
-    int getLocalId();
-
-    /**
-     * <code>int32 modifier_local_id = 12;</code>
+     * <code>int32 modifier_local_id = 1;</code>
      * @return The modifierLocalId.
      */
     int getModifierLocalId();
 
     /**
-     * <code>uint32 caster_id = 8;</code>
+     * <code>.AbilityString parent_ability_name = 2;</code>
+     * @return Whether the parentAbilityName field is set.
+     */
+    boolean hasParentAbilityName();
+    /**
+     * <code>.AbilityString parent_ability_name = 2;</code>
+     * @return The parentAbilityName.
+     */
+    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getParentAbilityName();
+    /**
+     * <code>.AbilityString parent_ability_name = 2;</code>
+     */
+    emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder();
+
+    /**
+     * <code>uint32 instanced_ability_id = 3;</code>
+     * @return The instancedAbilityId.
+     */
+    int getInstancedAbilityId();
+
+    /**
+     * <code>uint32 caster_id = 7;</code>
      * @return The casterId.
      */
     int getCasterId();
 
     /**
-     * <code>uint32 instanced_modifier_id = 3;</code>
+     * <code>uint32 instanced_modifier_id = 12;</code>
      * @return The instancedModifierId.
      */
     int getInstancedModifierId();
+
+    /**
+     * <code>int32 local_id = 13;</code>
+     * @return The localId.
+     */
+    int getLocalId();
   }
   /**
    * Protobuf type {@code _DetailAbilityInfo}
@@ -118,58 +118,10 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int PARENT_ABILITY_NAME_FIELD_NUMBER = 9;
-    private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString parentAbilityName_;
-    /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
-     * @return Whether the parentAbilityName field is set.
-     */
-    @java.lang.Override
-    public boolean hasParentAbilityName() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
-     * @return The parentAbilityName.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getParentAbilityName() {
-      return parentAbilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityName_;
-    }
-    /**
-     * <code>.AbilityString parent_ability_name = 9;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder() {
-      return parentAbilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityName_;
-    }
-
-    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 1;
-    private int instancedAbilityId_ = 0;
-    /**
-     * <code>uint32 instanced_ability_id = 1;</code>
-     * @return The instancedAbilityId.
-     */
-    @java.lang.Override
-    public int getInstancedAbilityId() {
-      return instancedAbilityId_;
-    }
-
-    public static final int LOCAL_ID_FIELD_NUMBER = 14;
-    private int localId_ = 0;
-    /**
-     * <code>int32 local_id = 14;</code>
-     * @return The localId.
-     */
-    @java.lang.Override
-    public int getLocalId() {
-      return localId_;
-    }
-
-    public static final int MODIFIER_LOCAL_ID_FIELD_NUMBER = 12;
+    public static final int MODIFIER_LOCAL_ID_FIELD_NUMBER = 1;
     private int modifierLocalId_ = 0;
     /**
-     * <code>int32 modifier_local_id = 12;</code>
+     * <code>int32 modifier_local_id = 1;</code>
      * @return The modifierLocalId.
      */
     @java.lang.Override
@@ -177,10 +129,47 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
       return modifierLocalId_;
     }
 
-    public static final int CASTER_ID_FIELD_NUMBER = 8;
+    public static final int PARENT_ABILITY_NAME_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString parentAbilityName_;
+    /**
+     * <code>.AbilityString parent_ability_name = 2;</code>
+     * @return Whether the parentAbilityName field is set.
+     */
+    @java.lang.Override
+    public boolean hasParentAbilityName() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.AbilityString parent_ability_name = 2;</code>
+     * @return The parentAbilityName.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getParentAbilityName() {
+      return parentAbilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityName_;
+    }
+    /**
+     * <code>.AbilityString parent_ability_name = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder() {
+      return parentAbilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityName_;
+    }
+
+    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 3;
+    private int instancedAbilityId_ = 0;
+    /**
+     * <code>uint32 instanced_ability_id = 3;</code>
+     * @return The instancedAbilityId.
+     */
+    @java.lang.Override
+    public int getInstancedAbilityId() {
+      return instancedAbilityId_;
+    }
+
+    public static final int CASTER_ID_FIELD_NUMBER = 7;
     private int casterId_ = 0;
     /**
-     * <code>uint32 caster_id = 8;</code>
+     * <code>uint32 caster_id = 7;</code>
      * @return The casterId.
      */
     @java.lang.Override
@@ -188,15 +177,26 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
       return casterId_;
     }
 
-    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 3;
+    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 12;
     private int instancedModifierId_ = 0;
     /**
-     * <code>uint32 instanced_modifier_id = 3;</code>
+     * <code>uint32 instanced_modifier_id = 12;</code>
      * @return The instancedModifierId.
      */
     @java.lang.Override
     public int getInstancedModifierId() {
       return instancedModifierId_;
+    }
+
+    public static final int LOCAL_ID_FIELD_NUMBER = 13;
+    private int localId_ = 0;
+    /**
+     * <code>int32 local_id = 13;</code>
+     * @return The localId.
+     */
+    @java.lang.Override
+    public int getLocalId() {
+      return localId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -213,51 +213,51 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (instancedAbilityId_ != 0) {
-        output.writeUInt32(1, instancedAbilityId_);
-      }
-      if (instancedModifierId_ != 0) {
-        output.writeUInt32(3, instancedModifierId_);
-      }
-      if (casterId_ != 0) {
-        output.writeUInt32(8, casterId_);
+      if (modifierLocalId_ != 0) {
+        output.writeInt32(1, modifierLocalId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(9, getParentAbilityName());
+        output.writeMessage(2, getParentAbilityName());
       }
-      if (modifierLocalId_ != 0) {
-        output.writeInt32(12, modifierLocalId_);
+      if (instancedAbilityId_ != 0) {
+        output.writeUInt32(3, instancedAbilityId_);
+      }
+      if (casterId_ != 0) {
+        output.writeUInt32(7, casterId_);
+      }
+      if (instancedModifierId_ != 0) {
+        output.writeUInt32(12, instancedModifierId_);
       }
       if (localId_ != 0) {
-        output.writeInt32(14, localId_);
+        output.writeInt32(13, localId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (instancedAbilityId_ != 0) {
+      if (modifierLocalId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, instancedAbilityId_);
-      }
-      if (instancedModifierId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, instancedModifierId_);
-      }
-      if (casterId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, casterId_);
+          .computeInt32Size(1, modifierLocalId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getParentAbilityName());
+          .computeMessageSize(2, getParentAbilityName());
       }
-      if (modifierLocalId_ != 0) {
+      if (instancedAbilityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(12, modifierLocalId_);
+          .computeUInt32Size(3, instancedAbilityId_);
+      }
+      if (casterId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, casterId_);
+      }
+      if (instancedModifierId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, instancedModifierId_);
       }
       if (localId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, localId_);
+          .computeInt32Size(13, localId_);
       }
       return size;
     }
@@ -283,6 +283,8 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo other = (emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo) obj;
 
+      if (getModifierLocalId()
+          != other.getModifierLocalId()) return false;
       if (hasParentAbilityName() != other.hasParentAbilityName()) return false;
       if (hasParentAbilityName()) {
         if (!getParentAbilityName()
@@ -290,14 +292,12 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
       }
       if (getInstancedAbilityId()
           != other.getInstancedAbilityId()) return false;
-      if (getLocalId()
-          != other.getLocalId()) return false;
-      if (getModifierLocalId()
-          != other.getModifierLocalId()) return false;
       if (getCasterId()
           != other.getCasterId()) return false;
       if (getInstancedModifierId()
           != other.getInstancedModifierId()) return false;
+      if (getLocalId()
+          != other.getLocalId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -309,20 +309,20 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MODIFIER_LOCAL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getModifierLocalId();
       if (hasParentAbilityName()) {
         hash = (37 * hash) + PARENT_ABILITY_NAME_FIELD_NUMBER;
         hash = (53 * hash) + getParentAbilityName().hashCode();
       }
       hash = (37 * hash) + INSTANCED_ABILITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getInstancedAbilityId();
-      hash = (37 * hash) + LOCAL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLocalId();
-      hash = (37 * hash) + MODIFIER_LOCAL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getModifierLocalId();
       hash = (37 * hash) + CASTER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCasterId();
       hash = (37 * hash) + INSTANCED_MODIFIER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getInstancedModifierId();
+      hash = (37 * hash) + LOCAL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLocalId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -460,16 +460,16 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        modifierLocalId_ = 0;
         parentAbilityName_ = null;
         if (parentAbilityNameBuilder_ != null) {
           parentAbilityNameBuilder_.dispose();
           parentAbilityNameBuilder_ = null;
         }
         instancedAbilityId_ = 0;
-        localId_ = 0;
-        modifierLocalId_ = 0;
         casterId_ = 0;
         instancedModifierId_ = 0;
+        localId_ = 0;
         return this;
       }
 
@@ -503,27 +503,27 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
 
       private void buildPartial0(emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.modifierLocalId_ = modifierLocalId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.parentAbilityName_ = parentAbilityNameBuilder_ == null
               ? parentAbilityName_
               : parentAbilityNameBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.instancedAbilityId_ = instancedAbilityId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.localId_ = localId_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.modifierLocalId_ = modifierLocalId_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.casterId_ = casterId_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.instancedModifierId_ = instancedModifierId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.localId_ = localId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -540,23 +540,23 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo other) {
         if (other == emu.grasscutter.net.proto.DetailAbilityInfo._DetailAbilityInfo.getDefaultInstance()) return this;
+        if (other.getModifierLocalId() != 0) {
+          setModifierLocalId(other.getModifierLocalId());
+        }
         if (other.hasParentAbilityName()) {
           mergeParentAbilityName(other.getParentAbilityName());
         }
         if (other.getInstancedAbilityId() != 0) {
           setInstancedAbilityId(other.getInstancedAbilityId());
         }
-        if (other.getLocalId() != 0) {
-          setLocalId(other.getLocalId());
-        }
-        if (other.getModifierLocalId() != 0) {
-          setModifierLocalId(other.getModifierLocalId());
-        }
         if (other.getCasterId() != 0) {
           setCasterId(other.getCasterId());
         }
         if (other.getInstancedModifierId() != 0) {
           setInstancedModifierId(other.getInstancedModifierId());
+        }
+        if (other.getLocalId() != 0) {
+          setLocalId(other.getLocalId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -583,37 +583,37 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
                 done = true;
                 break;
               case 8: {
-                instancedAbilityId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                modifierLocalId_ = input.readInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 24: {
-                instancedModifierId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 24
-              case 64: {
-                casterId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 64
-              case 74: {
+              case 18: {
                 input.readMessage(
                     internalGetParentAbilityNameFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 74
-              case 96: {
-                modifierLocalId_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 96
-              case 112: {
-                localId_ = input.readInt32();
+              } // case 18
+              case 24: {
+                instancedAbilityId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 24
+              case 56: {
+                casterId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 56
+              case 96: {
+                instancedModifierId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
+              case 104: {
+                localId_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -631,18 +631,50 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
+      private int modifierLocalId_ ;
+      /**
+       * <code>int32 modifier_local_id = 1;</code>
+       * @return The modifierLocalId.
+       */
+      @java.lang.Override
+      public int getModifierLocalId() {
+        return modifierLocalId_;
+      }
+      /**
+       * <code>int32 modifier_local_id = 1;</code>
+       * @param value The modifierLocalId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setModifierLocalId(int value) {
+
+        modifierLocalId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 modifier_local_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearModifierLocalId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        modifierLocalId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString parentAbilityName_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> parentAbilityNameBuilder_;
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        * @return Whether the parentAbilityName field is set.
        */
       public boolean hasParentAbilityName() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        * @return The parentAbilityName.
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getParentAbilityName() {
@@ -653,7 +685,7 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public Builder setParentAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (parentAbilityNameBuilder_ == null) {
@@ -662,12 +694,12 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
         } else {
           parentAbilityNameBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public Builder setParentAbilityName(
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder builderForValue) {
@@ -676,16 +708,16 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
         } else {
           parentAbilityNameBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public Builder mergeParentAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (parentAbilityNameBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             parentAbilityName_ != null &&
             parentAbilityName_ != emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance()) {
             getParentAbilityNameBuilder().mergeFrom(value);
@@ -696,16 +728,16 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
           parentAbilityNameBuilder_.mergeFrom(value);
         }
         if (parentAbilityName_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public Builder clearParentAbilityName() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         parentAbilityName_ = null;
         if (parentAbilityNameBuilder_ != null) {
           parentAbilityNameBuilder_.dispose();
@@ -715,15 +747,15 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getParentAbilityNameBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetParentAbilityNameFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder() {
         if (parentAbilityNameBuilder_ != null) {
@@ -734,7 +766,7 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>.AbilityString parent_ability_name = 9;</code>
+       * <code>.AbilityString parent_ability_name = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder, emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder> 
@@ -752,7 +784,7 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
 
       private int instancedAbilityId_ ;
       /**
-       * <code>uint32 instanced_ability_id = 1;</code>
+       * <code>uint32 instanced_ability_id = 3;</code>
        * @return The instancedAbilityId.
        */
       @java.lang.Override
@@ -760,95 +792,31 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
         return instancedAbilityId_;
       }
       /**
-       * <code>uint32 instanced_ability_id = 1;</code>
+       * <code>uint32 instanced_ability_id = 3;</code>
        * @param value The instancedAbilityId to set.
        * @return This builder for chaining.
        */
       public Builder setInstancedAbilityId(int value) {
 
         instancedAbilityId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 instanced_ability_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearInstancedAbilityId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        instancedAbilityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int localId_ ;
-      /**
-       * <code>int32 local_id = 14;</code>
-       * @return The localId.
-       */
-      @java.lang.Override
-      public int getLocalId() {
-        return localId_;
-      }
-      /**
-       * <code>int32 local_id = 14;</code>
-       * @param value The localId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLocalId(int value) {
-
-        localId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 local_id = 14;</code>
+       * <code>uint32 instanced_ability_id = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLocalId() {
+      public Builder clearInstancedAbilityId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        localId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int modifierLocalId_ ;
-      /**
-       * <code>int32 modifier_local_id = 12;</code>
-       * @return The modifierLocalId.
-       */
-      @java.lang.Override
-      public int getModifierLocalId() {
-        return modifierLocalId_;
-      }
-      /**
-       * <code>int32 modifier_local_id = 12;</code>
-       * @param value The modifierLocalId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setModifierLocalId(int value) {
-
-        modifierLocalId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 modifier_local_id = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearModifierLocalId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        modifierLocalId_ = 0;
+        instancedAbilityId_ = 0;
         onChanged();
         return this;
       }
 
       private int casterId_ ;
       /**
-       * <code>uint32 caster_id = 8;</code>
+       * <code>uint32 caster_id = 7;</code>
        * @return The casterId.
        */
       @java.lang.Override
@@ -856,23 +824,23 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
         return casterId_;
       }
       /**
-       * <code>uint32 caster_id = 8;</code>
+       * <code>uint32 caster_id = 7;</code>
        * @param value The casterId to set.
        * @return This builder for chaining.
        */
       public Builder setCasterId(int value) {
 
         casterId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 caster_id = 8;</code>
+       * <code>uint32 caster_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearCasterId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         casterId_ = 0;
         onChanged();
         return this;
@@ -880,7 +848,7 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
 
       private int instancedModifierId_ ;
       /**
-       * <code>uint32 instanced_modifier_id = 3;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @return The instancedModifierId.
        */
       @java.lang.Override
@@ -888,24 +856,56 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
         return instancedModifierId_;
       }
       /**
-       * <code>uint32 instanced_modifier_id = 3;</code>
+       * <code>uint32 instanced_modifier_id = 12;</code>
        * @param value The instancedModifierId to set.
        * @return This builder for chaining.
        */
       public Builder setInstancedModifierId(int value) {
 
         instancedModifierId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 instanced_modifier_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearInstancedModifierId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        instancedModifierId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int localId_ ;
+      /**
+       * <code>int32 local_id = 13;</code>
+       * @return The localId.
+       */
+      @java.lang.Override
+      public int getLocalId() {
+        return localId_;
+      }
+      /**
+       * <code>int32 local_id = 13;</code>
+       * @param value The localId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLocalId(int value) {
+
+        localId_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 instanced_modifier_id = 3;</code>
+       * <code>int32 local_id = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearInstancedModifierId() {
+      public Builder clearLocalId() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        instancedModifierId_ = 0;
+        localId_ = 0;
         onChanged();
         return this;
       }
@@ -976,11 +976,11 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\030_DetailAbilityInfo.proto\032\023AbilityStrin" +
-      "g.proto\"\276\001\n\022_DetailAbilityInfo\022+\n\023parent" +
-      "_ability_name\030\t \001(\0132\016.AbilityString\022\034\n\024i" +
-      "nstanced_ability_id\030\001 \001(\r\022\020\n\010local_id\030\016 " +
-      "\001(\005\022\031\n\021modifier_local_id\030\014 \001(\005\022\021\n\tcaster" +
-      "_id\030\010 \001(\r\022\035\n\025instanced_modifier_id\030\003 \001(\r" +
+      "g.proto\"\276\001\n\022_DetailAbilityInfo\022\031\n\021modifi" +
+      "er_local_id\030\001 \001(\005\022+\n\023parent_ability_name" +
+      "\030\002 \001(\0132\016.AbilityString\022\034\n\024instanced_abil" +
+      "ity_id\030\003 \001(\r\022\021\n\tcaster_id\030\007 \001(\r\022\035\n\025insta" +
+      "nced_modifier_id\030\014 \001(\r\022\020\n\010local_id\030\r \001(\005" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -993,7 +993,7 @@ public final class DetailAbilityInfo extends com.google.protobuf.GeneratedFile {
     internal_static__DetailAbilityInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__DetailAbilityInfo_descriptor,
-        new java.lang.String[] { "ParentAbilityName", "InstancedAbilityId", "LocalId", "ModifierLocalId", "CasterId", "InstancedModifierId", });
+        new java.lang.String[] { "ModifierLocalId", "ParentAbilityName", "InstancedAbilityId", "CasterId", "InstancedModifierId", "LocalId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityStringOuterClass.getDescriptor();
   }

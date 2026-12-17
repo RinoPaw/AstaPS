@@ -31,6 +31,35 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 resin = 1;</code>
+     * @return The resin.
+     */
+    int getResin();
+
+    /**
+     * <code>uint32 dead_time = 2;</code>
+     * @return The deadTime.
+     */
+    int getDeadTime();
+
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @return A list containing the remainUidList.
+     */
+    java.util.List<java.lang.Integer> getRemainUidListList();
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @return The count of remainUidList.
+     */
+    int getRemainUidListCount();
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The remainUidList at the given index.
+     */
+    int getRemainUidList(int index);
+
+    /**
      * <code>repeated uint32 qualify_uid_list = 4;</code>
      * @return A list containing the qualifyUidList.
      */
@@ -61,35 +90,6 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
      * <code>.ItemParam item_param = 5;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder();
-
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @return A list containing the remainUidList.
-     */
-    java.util.List<java.lang.Integer> getRemainUidListList();
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @return The count of remainUidList.
-     */
-    int getRemainUidListCount();
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The remainUidList at the given index.
-     */
-    int getRemainUidList(int index);
-
-    /**
-     * <code>uint32 resin = 1;</code>
-     * @return The resin.
-     */
-    int getResin();
-
-    /**
-     * <code>uint32 dead_time = 2;</code>
-     * @return The deadTime.
-     */
-    int getDeadTime();
   }
   /**
    * Protobuf type {@code GadgetGeneralRewardInfo}
@@ -113,8 +113,8 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private GadgetGeneralRewardInfo() {
-      qualifyUidList_ = emptyIntList();
       remainUidList_ = emptyIntList();
+      qualifyUidList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -136,6 +136,58 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
     }
 
     private int bitField0_;
+    public static final int RESIN_FIELD_NUMBER = 1;
+    private int resin_ = 0;
+    /**
+     * <code>uint32 resin = 1;</code>
+     * @return The resin.
+     */
+    @java.lang.Override
+    public int getResin() {
+      return resin_;
+    }
+
+    public static final int DEAD_TIME_FIELD_NUMBER = 2;
+    private int deadTime_ = 0;
+    /**
+     * <code>uint32 dead_time = 2;</code>
+     * @return The deadTime.
+     */
+    @java.lang.Override
+    public int getDeadTime() {
+      return deadTime_;
+    }
+
+    public static final int REMAIN_UID_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList remainUidList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @return A list containing the remainUidList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getRemainUidListList() {
+      return remainUidList_;
+    }
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @return The count of remainUidList.
+     */
+    public int getRemainUidListCount() {
+      return remainUidList_.size();
+    }
+    /**
+     * <code>repeated uint32 remain_uid_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The remainUidList at the given index.
+     */
+    public int getRemainUidList(int index) {
+      return remainUidList_.getInt(index);
+    }
+    private int remainUidListMemoizedSerializedSize = -1;
+
     public static final int QUALIFY_UID_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList qualifyUidList_ =
@@ -190,58 +242,6 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder() {
       return itemParam_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : itemParam_;
-    }
-
-    public static final int REMAIN_UID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList remainUidList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @return A list containing the remainUidList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getRemainUidListList() {
-      return remainUidList_;
-    }
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @return The count of remainUidList.
-     */
-    public int getRemainUidListCount() {
-      return remainUidList_.size();
-    }
-    /**
-     * <code>repeated uint32 remain_uid_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The remainUidList at the given index.
-     */
-    public int getRemainUidList(int index) {
-      return remainUidList_.getInt(index);
-    }
-    private int remainUidListMemoizedSerializedSize = -1;
-
-    public static final int RESIN_FIELD_NUMBER = 1;
-    private int resin_ = 0;
-    /**
-     * <code>uint32 resin = 1;</code>
-     * @return The resin.
-     */
-    @java.lang.Override
-    public int getResin() {
-      return resin_;
-    }
-
-    public static final int DEAD_TIME_FIELD_NUMBER = 2;
-    private int deadTime_ = 0;
-    /**
-     * <code>uint32 dead_time = 2;</code>
-     * @return The deadTime.
-     */
-    @java.lang.Override
-    public int getDeadTime() {
-      return deadTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -350,6 +350,12 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.GadgetGeneralRewardInfoOuterClass.GadgetGeneralRewardInfo other = (emu.grasscutter.net.proto.GadgetGeneralRewardInfoOuterClass.GadgetGeneralRewardInfo) obj;
 
+      if (getResin()
+          != other.getResin()) return false;
+      if (getDeadTime()
+          != other.getDeadTime()) return false;
+      if (!getRemainUidListList()
+          .equals(other.getRemainUidListList())) return false;
       if (!getQualifyUidListList()
           .equals(other.getQualifyUidListList())) return false;
       if (hasItemParam() != other.hasItemParam()) return false;
@@ -357,12 +363,6 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
         if (!getItemParam()
             .equals(other.getItemParam())) return false;
       }
-      if (!getRemainUidListList()
-          .equals(other.getRemainUidListList())) return false;
-      if (getResin()
-          != other.getResin()) return false;
-      if (getDeadTime()
-          != other.getDeadTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -374,6 +374,14 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RESIN_FIELD_NUMBER;
+      hash = (53 * hash) + getResin();
+      hash = (37 * hash) + DEAD_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getDeadTime();
+      if (getRemainUidListCount() > 0) {
+        hash = (37 * hash) + REMAIN_UID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRemainUidListList().hashCode();
+      }
       if (getQualifyUidListCount() > 0) {
         hash = (37 * hash) + QUALIFY_UID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getQualifyUidListList().hashCode();
@@ -382,14 +390,6 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
         hash = (37 * hash) + ITEM_PARAM_FIELD_NUMBER;
         hash = (53 * hash) + getItemParam().hashCode();
       }
-      if (getRemainUidListCount() > 0) {
-        hash = (37 * hash) + REMAIN_UID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getRemainUidListList().hashCode();
-      }
-      hash = (37 * hash) + RESIN_FIELD_NUMBER;
-      hash = (53 * hash) + getResin();
-      hash = (37 * hash) + DEAD_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getDeadTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -527,15 +527,15 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        resin_ = 0;
+        deadTime_ = 0;
+        remainUidList_ = emptyIntList();
         qualifyUidList_ = emptyIntList();
         itemParam_ = null;
         if (itemParamBuilder_ != null) {
           itemParamBuilder_.dispose();
           itemParamBuilder_ = null;
         }
-        remainUidList_ = emptyIntList();
-        resin_ = 0;
-        deadTime_ = 0;
         return this;
       }
 
@@ -570,25 +570,25 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.GadgetGeneralRewardInfoOuterClass.GadgetGeneralRewardInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          qualifyUidList_.makeImmutable();
-          result.qualifyUidList_ = qualifyUidList_;
+          result.resin_ = resin_;
         }
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.itemParam_ = itemParamBuilder_ == null
-              ? itemParam_
-              : itemParamBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.deadTime_ = deadTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           remainUidList_.makeImmutable();
           result.remainUidList_ = remainUidList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.resin_ = resin_;
+          qualifyUidList_.makeImmutable();
+          result.qualifyUidList_ = qualifyUidList_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.deadTime_ = deadTime_;
+          result.itemParam_ = itemParamBuilder_ == null
+              ? itemParam_
+              : itemParamBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -605,19 +605,11 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GadgetGeneralRewardInfoOuterClass.GadgetGeneralRewardInfo other) {
         if (other == emu.grasscutter.net.proto.GadgetGeneralRewardInfoOuterClass.GadgetGeneralRewardInfo.getDefaultInstance()) return this;
-        if (!other.qualifyUidList_.isEmpty()) {
-          if (qualifyUidList_.isEmpty()) {
-            qualifyUidList_ = other.qualifyUidList_;
-            qualifyUidList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureQualifyUidListIsMutable();
-            qualifyUidList_.addAll(other.qualifyUidList_);
-          }
-          onChanged();
+        if (other.getResin() != 0) {
+          setResin(other.getResin());
         }
-        if (other.hasItemParam()) {
-          mergeItemParam(other.getItemParam());
+        if (other.getDeadTime() != 0) {
+          setDeadTime(other.getDeadTime());
         }
         if (!other.remainUidList_.isEmpty()) {
           if (remainUidList_.isEmpty()) {
@@ -630,11 +622,19 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
           }
           onChanged();
         }
-        if (other.getResin() != 0) {
-          setResin(other.getResin());
+        if (!other.qualifyUidList_.isEmpty()) {
+          if (qualifyUidList_.isEmpty()) {
+            qualifyUidList_ = other.qualifyUidList_;
+            qualifyUidList_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureQualifyUidListIsMutable();
+            qualifyUidList_.addAll(other.qualifyUidList_);
+          }
+          onChanged();
         }
-        if (other.getDeadTime() != 0) {
-          setDeadTime(other.getDeadTime());
+        if (other.hasItemParam()) {
+          mergeItemParam(other.getItemParam());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -662,12 +662,12 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 resin_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 deadTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -706,7 +706,7 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
                 input.readMessage(
                     internalGetItemParamFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
               default: {
@@ -726,207 +726,68 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList qualifyUidList_ = emptyIntList();
-      private void ensureQualifyUidListIsMutable() {
-        if (!qualifyUidList_.isModifiable()) {
-          qualifyUidList_ = makeMutableCopy(qualifyUidList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int resin_ ;
       /**
-       * <code>repeated uint32 qualify_uid_list = 4;</code>
-       * @return A list containing the qualifyUidList.
+       * <code>uint32 resin = 1;</code>
+       * @return The resin.
        */
-      public java.util.List<java.lang.Integer>
-          getQualifyUidListList() {
-        qualifyUidList_.makeImmutable();
-        return qualifyUidList_;
+      @java.lang.Override
+      public int getResin() {
+        return resin_;
       }
       /**
-       * <code>repeated uint32 qualify_uid_list = 4;</code>
-       * @return The count of qualifyUidList.
-       */
-      public int getQualifyUidListCount() {
-        return qualifyUidList_.size();
-      }
-      /**
-       * <code>repeated uint32 qualify_uid_list = 4;</code>
-       * @param index The index of the element to return.
-       * @return The qualifyUidList at the given index.
-       */
-      public int getQualifyUidList(int index) {
-        return qualifyUidList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 qualify_uid_list = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The qualifyUidList to set.
+       * <code>uint32 resin = 1;</code>
+       * @param value The resin to set.
        * @return This builder for chaining.
        */
-      public Builder setQualifyUidList(
-          int index, int value) {
+      public Builder setResin(int value) {
 
-        ensureQualifyUidListIsMutable();
-        qualifyUidList_.setInt(index, value);
+        resin_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 qualify_uid_list = 4;</code>
-       * @param value The qualifyUidList to add.
+       * <code>uint32 resin = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addQualifyUidList(int value) {
-
-        ensureQualifyUidListIsMutable();
-        qualifyUidList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 qualify_uid_list = 4;</code>
-       * @param values The qualifyUidList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllQualifyUidList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureQualifyUidListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, qualifyUidList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 qualify_uid_list = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearQualifyUidList() {
-        qualifyUidList_ = emptyIntList();
+      public Builder clearResin() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        resin_ = 0;
         onChanged();
         return this;
       }
 
-      private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam itemParam_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemParamBuilder_;
+      private int deadTime_ ;
       /**
-       * <code>.ItemParam item_param = 5;</code>
-       * @return Whether the itemParam field is set.
+       * <code>uint32 dead_time = 2;</code>
+       * @return The deadTime.
        */
-      public boolean hasItemParam() {
-        return ((bitField0_ & 0x00000002) != 0);
+      @java.lang.Override
+      public int getDeadTime() {
+        return deadTime_;
       }
       /**
-       * <code>.ItemParam item_param = 5;</code>
-       * @return The itemParam.
+       * <code>uint32 dead_time = 2;</code>
+       * @param value The deadTime to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParam() {
-        if (itemParamBuilder_ == null) {
-          return itemParam_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : itemParam_;
-        } else {
-          return itemParamBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.ItemParam item_param = 5;</code>
-       */
-      public Builder setItemParam(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (itemParamBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          itemParam_ = value;
-        } else {
-          itemParamBuilder_.setMessage(value);
-        }
+      public Builder setDeadTime(int value) {
+
+        deadTime_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.ItemParam item_param = 5;</code>
+       * <code>uint32 dead_time = 2;</code>
+       * @return This builder for chaining.
        */
-      public Builder setItemParam(
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
-        if (itemParamBuilder_ == null) {
-          itemParam_ = builderForValue.build();
-        } else {
-          itemParamBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ItemParam item_param = 5;</code>
-       */
-      public Builder mergeItemParam(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
-        if (itemParamBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            itemParam_ != null &&
-            itemParam_ != emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance()) {
-            getItemParamBuilder().mergeFrom(value);
-          } else {
-            itemParam_ = value;
-          }
-        } else {
-          itemParamBuilder_.mergeFrom(value);
-        }
-        if (itemParam_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.ItemParam item_param = 5;</code>
-       */
-      public Builder clearItemParam() {
+      public Builder clearDeadTime() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        itemParam_ = null;
-        if (itemParamBuilder_ != null) {
-          itemParamBuilder_.dispose();
-          itemParamBuilder_ = null;
-        }
+        deadTime_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.ItemParam item_param = 5;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemParamBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetItemParamFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.ItemParam item_param = 5;</code>
-       */
-      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder() {
-        if (itemParamBuilder_ != null) {
-          return itemParamBuilder_.getMessageOrBuilder();
-        } else {
-          return itemParam_ == null ?
-              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : itemParam_;
-        }
-      }
-      /**
-       * <code>.ItemParam item_param = 5;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-          internalGetItemParamFieldBuilder() {
-        if (itemParamBuilder_ == null) {
-          itemParamBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
-                  getItemParam(),
-                  getParentForChildren(),
-                  isClean());
-          itemParam_ = null;
-        }
-        return itemParamBuilder_;
       }
 
       private com.google.protobuf.Internal.IntList remainUidList_ = emptyIntList();
@@ -1013,68 +874,207 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private int resin_ ;
-      /**
-       * <code>uint32 resin = 1;</code>
-       * @return The resin.
-       */
-      @java.lang.Override
-      public int getResin() {
-        return resin_;
+      private com.google.protobuf.Internal.IntList qualifyUidList_ = emptyIntList();
+      private void ensureQualifyUidListIsMutable() {
+        if (!qualifyUidList_.isModifiable()) {
+          qualifyUidList_ = makeMutableCopy(qualifyUidList_);
+        }
+        bitField0_ |= 0x00000008;
       }
       /**
-       * <code>uint32 resin = 1;</code>
-       * @param value The resin to set.
+       * <code>repeated uint32 qualify_uid_list = 4;</code>
+       * @return A list containing the qualifyUidList.
+       */
+      public java.util.List<java.lang.Integer>
+          getQualifyUidListList() {
+        qualifyUidList_.makeImmutable();
+        return qualifyUidList_;
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 4;</code>
+       * @return The count of qualifyUidList.
+       */
+      public int getQualifyUidListCount() {
+        return qualifyUidList_.size();
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The qualifyUidList at the given index.
+       */
+      public int getQualifyUidList(int index) {
+        return qualifyUidList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The qualifyUidList to set.
        * @return This builder for chaining.
        */
-      public Builder setResin(int value) {
+      public Builder setQualifyUidList(
+          int index, int value) {
 
-        resin_ = value;
+        ensureQualifyUidListIsMutable();
+        qualifyUidList_.setInt(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 resin = 1;</code>
+       * <code>repeated uint32 qualify_uid_list = 4;</code>
+       * @param value The qualifyUidList to add.
        * @return This builder for chaining.
        */
-      public Builder clearResin() {
+      public Builder addQualifyUidList(int value) {
+
+        ensureQualifyUidListIsMutable();
+        qualifyUidList_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 4;</code>
+       * @param values The qualifyUidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllQualifyUidList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureQualifyUidListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, qualifyUidList_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 qualify_uid_list = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearQualifyUidList() {
+        qualifyUidList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
-        resin_ = 0;
         onChanged();
         return this;
       }
 
-      private int deadTime_ ;
+      private emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam itemParam_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemParamBuilder_;
       /**
-       * <code>uint32 dead_time = 2;</code>
-       * @return The deadTime.
+       * <code>.ItemParam item_param = 5;</code>
+       * @return Whether the itemParam field is set.
        */
-      @java.lang.Override
-      public int getDeadTime() {
-        return deadTime_;
+      public boolean hasItemParam() {
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>uint32 dead_time = 2;</code>
-       * @param value The deadTime to set.
-       * @return This builder for chaining.
+       * <code>.ItemParam item_param = 5;</code>
+       * @return The itemParam.
        */
-      public Builder setDeadTime(int value) {
-
-        deadTime_ = value;
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemParam() {
+        if (itemParamBuilder_ == null) {
+          return itemParam_ == null ? emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : itemParam_;
+        } else {
+          return itemParamBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.ItemParam item_param = 5;</code>
+       */
+      public Builder setItemParam(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (itemParamBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          itemParam_ = value;
+        } else {
+          itemParamBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 dead_time = 2;</code>
-       * @return This builder for chaining.
+       * <code>.ItemParam item_param = 5;</code>
        */
-      public Builder clearDeadTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        deadTime_ = 0;
+      public Builder setItemParam(
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
+        if (itemParamBuilder_ == null) {
+          itemParam_ = builderForValue.build();
+        } else {
+          itemParamBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.ItemParam item_param = 5;</code>
+       */
+      public Builder mergeItemParam(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
+        if (itemParamBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            itemParam_ != null &&
+            itemParam_ != emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance()) {
+            getItemParamBuilder().mergeFrom(value);
+          } else {
+            itemParam_ = value;
+          }
+        } else {
+          itemParamBuilder_.mergeFrom(value);
+        }
+        if (itemParam_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.ItemParam item_param = 5;</code>
+       */
+      public Builder clearItemParam() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        itemParam_ = null;
+        if (itemParamBuilder_ != null) {
+          itemParamBuilder_.dispose();
+          itemParamBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ItemParam item_param = 5;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemParamBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetItemParamFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.ItemParam item_param = 5;</code>
+       */
+      public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemParamOrBuilder() {
+        if (itemParamBuilder_ != null) {
+          return itemParamBuilder_.getMessageOrBuilder();
+        } else {
+          return itemParam_ == null ?
+              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance() : itemParam_;
+        }
+      }
+      /**
+       * <code>.ItemParam item_param = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+          internalGetItemParamFieldBuilder() {
+        if (itemParamBuilder_ == null) {
+          itemParamBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
+                  getItemParam(),
+                  getParentForChildren(),
+                  isClean());
+          itemParam_ = null;
+        }
+        return itemParamBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:GadgetGeneralRewardInfo)
@@ -1143,10 +1143,10 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035GadgetGeneralRewardInfo.proto\032\017ItemPar" +
-      "am.proto\"\216\001\n\027GadgetGeneralRewardInfo\022\030\n\020" +
-      "qualify_uid_list\030\004 \003(\r\022\036\n\nitem_param\030\005 \001" +
-      "(\0132\n.ItemParam\022\027\n\017remain_uid_list\030\003 \003(\r\022" +
-      "\r\n\005resin\030\001 \001(\r\022\021\n\tdead_time\030\002 \001(\rB\033\n\031emu" +
+      "am.proto\"\216\001\n\027GadgetGeneralRewardInfo\022\r\n\005" +
+      "resin\030\001 \001(\r\022\021\n\tdead_time\030\002 \001(\r\022\027\n\017remain" +
+      "_uid_list\030\003 \003(\r\022\030\n\020qualify_uid_list\030\004 \003(" +
+      "\r\022\036\n\nitem_param\030\005 \001(\0132\n.ItemParamB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1159,7 +1159,7 @@ public final class GadgetGeneralRewardInfoOuterClass extends com.google.protobuf
     internal_static_GadgetGeneralRewardInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GadgetGeneralRewardInfo_descriptor,
-        new java.lang.String[] { "QualifyUidList", "ItemParam", "RemainUidList", "Resin", "DeadTime", });
+        new java.lang.String[] { "Resin", "DeadTime", "RemainUidList", "QualifyUidList", "ItemParam", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

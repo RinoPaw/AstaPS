@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message WindFieldGalleryInfoNotify {
+  uint32 element_ball_num = 1;
+  uint32 coin_num = 2;
+  uint32 killed_monster_num = 3;
+  uint32 KEGMMEBNPEG = 4;
+  uint32 CJBEDIOCCNO = 5;
+  uint32 DEKMCFLGHOP = 6;
+  uint32 LCJOPJMFCFK = 7;
+  uint32 PKMAGKFGCOI = 8;
+}

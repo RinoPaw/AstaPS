@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum ShamanViewTargetState {
+  ShamanViewTargetState_STATE_NONE = 0;
+  ShamanViewTargetState_STATE_SCAN = 1;
+  ShamanViewTargetState_STATE_ACTION = 2;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "Mvm2PvpMatchRecordOuterClass";
+
+import "LGOMLGNMOBK.proto";
+
+message Mvm2PvpMatchRecord {
+  uint32 start_time = 2;
+  uint64 guid = 9;
+  uint32 finish_time = 11;
+  repeated uint32 winner_uid_list = 12;
+  repeated LGOMLGNMOBK PDNHBFMCDFE = 14;
+}

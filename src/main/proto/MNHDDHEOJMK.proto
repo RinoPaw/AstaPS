@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MGLJGDAFOMK.proto";
+
+message MNHDDHEOJMK {
+  repeated uint32 GAEFMCNJBIO = 4;
+  repeated MGLJGDAFOMK level_info_list = 15;
+}

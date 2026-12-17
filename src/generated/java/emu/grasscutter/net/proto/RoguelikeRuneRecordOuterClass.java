@@ -31,22 +31,22 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 rune_id = 20000;</code>
-     * @return The runeId.
+     * <code>uint32 JDNEACKABBN = 1;</code>
+     * @return The jDNEACKABBN.
      */
-    int getRuneId();
+    int getJDNEACKABBN();
 
     /**
-     * <code>uint32 KPHKIPBJFMO = 3;</code>
-     * @return The kPHKIPBJFMO.
+     * <code>uint32 GMDJIAHBBOP = 2;</code>
+     * @return The gMDJIAHBBOP.
      */
-    int getKPHKIPBJFMO();
+    int getGMDJIAHBBOP();
 
     /**
-     * <code>uint32 HAKBGHFECEJ = 20002;</code>
-     * @return The hAKBGHFECEJ.
+     * <code>uint32 MMEGKDLJDMP = 3;</code>
+     * @return The mMEGKDLJDMP.
      */
-    int getHAKBGHFECEJ();
+    int getMMEGKDLJDMP();
   }
   /**
    * Protobuf type {@code RoguelikeRuneRecord}
@@ -90,37 +90,37 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.class, emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.Builder.class);
     }
 
-    public static final int RUNE_ID_FIELD_NUMBER = 20000;
-    private int runeId_ = 0;
+    public static final int JDNEACKABBN_FIELD_NUMBER = 1;
+    private int jDNEACKABBN_ = 0;
     /**
-     * <code>uint32 rune_id = 20000;</code>
-     * @return The runeId.
+     * <code>uint32 JDNEACKABBN = 1;</code>
+     * @return The jDNEACKABBN.
      */
     @java.lang.Override
-    public int getRuneId() {
-      return runeId_;
+    public int getJDNEACKABBN() {
+      return jDNEACKABBN_;
     }
 
-    public static final int KPHKIPBJFMO_FIELD_NUMBER = 3;
-    private int kPHKIPBJFMO_ = 0;
+    public static final int GMDJIAHBBOP_FIELD_NUMBER = 2;
+    private int gMDJIAHBBOP_ = 0;
     /**
-     * <code>uint32 KPHKIPBJFMO = 3;</code>
-     * @return The kPHKIPBJFMO.
+     * <code>uint32 GMDJIAHBBOP = 2;</code>
+     * @return The gMDJIAHBBOP.
      */
     @java.lang.Override
-    public int getKPHKIPBJFMO() {
-      return kPHKIPBJFMO_;
+    public int getGMDJIAHBBOP() {
+      return gMDJIAHBBOP_;
     }
 
-    public static final int HAKBGHFECEJ_FIELD_NUMBER = 20002;
-    private int hAKBGHFECEJ_ = 0;
+    public static final int MMEGKDLJDMP_FIELD_NUMBER = 3;
+    private int mMEGKDLJDMP_ = 0;
     /**
-     * <code>uint32 HAKBGHFECEJ = 20002;</code>
-     * @return The hAKBGHFECEJ.
+     * <code>uint32 MMEGKDLJDMP = 3;</code>
+     * @return The mMEGKDLJDMP.
      */
     @java.lang.Override
-    public int getHAKBGHFECEJ() {
-      return hAKBGHFECEJ_;
+    public int getMMEGKDLJDMP() {
+      return mMEGKDLJDMP_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (kPHKIPBJFMO_ != 0) {
-        output.writeUInt32(3, kPHKIPBJFMO_);
+      if (jDNEACKABBN_ != 0) {
+        output.writeUInt32(1, jDNEACKABBN_);
       }
-      if (runeId_ != 0) {
-        output.writeUInt32(20000, runeId_);
+      if (gMDJIAHBBOP_ != 0) {
+        output.writeUInt32(2, gMDJIAHBBOP_);
       }
-      if (hAKBGHFECEJ_ != 0) {
-        output.writeUInt32(20002, hAKBGHFECEJ_);
+      if (mMEGKDLJDMP_ != 0) {
+        output.writeUInt32(3, mMEGKDLJDMP_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (kPHKIPBJFMO_ != 0) {
+      if (jDNEACKABBN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, kPHKIPBJFMO_);
+          .computeUInt32Size(1, jDNEACKABBN_);
       }
-      if (runeId_ != 0) {
+      if (gMDJIAHBBOP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, runeId_);
+          .computeUInt32Size(2, gMDJIAHBBOP_);
       }
-      if (hAKBGHFECEJ_ != 0) {
+      if (mMEGKDLJDMP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, hAKBGHFECEJ_);
+          .computeUInt32Size(3, mMEGKDLJDMP_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord other = (emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord) obj;
 
-      if (getRuneId()
-          != other.getRuneId()) return false;
-      if (getKPHKIPBJFMO()
-          != other.getKPHKIPBJFMO()) return false;
-      if (getHAKBGHFECEJ()
-          != other.getHAKBGHFECEJ()) return false;
+      if (getJDNEACKABBN()
+          != other.getJDNEACKABBN()) return false;
+      if (getGMDJIAHBBOP()
+          != other.getGMDJIAHBBOP()) return false;
+      if (getMMEGKDLJDMP()
+          != other.getMMEGKDLJDMP()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RUNE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getRuneId();
-      hash = (37 * hash) + KPHKIPBJFMO_FIELD_NUMBER;
-      hash = (53 * hash) + getKPHKIPBJFMO();
-      hash = (37 * hash) + HAKBGHFECEJ_FIELD_NUMBER;
-      hash = (53 * hash) + getHAKBGHFECEJ();
+      hash = (37 * hash) + JDNEACKABBN_FIELD_NUMBER;
+      hash = (53 * hash) + getJDNEACKABBN();
+      hash = (37 * hash) + GMDJIAHBBOP_FIELD_NUMBER;
+      hash = (53 * hash) + getGMDJIAHBBOP();
+      hash = (37 * hash) + MMEGKDLJDMP_FIELD_NUMBER;
+      hash = (53 * hash) + getMMEGKDLJDMP();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        runeId_ = 0;
-        kPHKIPBJFMO_ = 0;
-        hAKBGHFECEJ_ = 0;
+        jDNEACKABBN_ = 0;
+        gMDJIAHBBOP_ = 0;
+        mMEGKDLJDMP_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.runeId_ = runeId_;
+          result.jDNEACKABBN_ = jDNEACKABBN_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.kPHKIPBJFMO_ = kPHKIPBJFMO_;
+          result.gMDJIAHBBOP_ = gMDJIAHBBOP_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.hAKBGHFECEJ_ = hAKBGHFECEJ_;
+          result.mMEGKDLJDMP_ = mMEGKDLJDMP_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord other) {
         if (other == emu.grasscutter.net.proto.RoguelikeRuneRecordOuterClass.RoguelikeRuneRecord.getDefaultInstance()) return this;
-        if (other.getRuneId() != 0) {
-          setRuneId(other.getRuneId());
+        if (other.getJDNEACKABBN() != 0) {
+          setJDNEACKABBN(other.getJDNEACKABBN());
         }
-        if (other.getKPHKIPBJFMO() != 0) {
-          setKPHKIPBJFMO(other.getKPHKIPBJFMO());
+        if (other.getGMDJIAHBBOP() != 0) {
+          setGMDJIAHBBOP(other.getGMDJIAHBBOP());
         }
-        if (other.getHAKBGHFECEJ() != 0) {
-          setHAKBGHFECEJ(other.getHAKBGHFECEJ());
+        if (other.getMMEGKDLJDMP() != 0) {
+          setMMEGKDLJDMP(other.getMMEGKDLJDMP());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +432,21 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 24: {
-                kPHKIPBJFMO_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 160000: {
-                runeId_ = input.readUInt32();
+              case 8: {
+                jDNEACKABBN_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160016: {
-                hAKBGHFECEJ_ = input.readUInt32();
+              } // case 8
+              case 16: {
+                gMDJIAHBBOP_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
+              case 24: {
+                mMEGKDLJDMP_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,98 +464,98 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private int runeId_ ;
+      private int jDNEACKABBN_ ;
       /**
-       * <code>uint32 rune_id = 20000;</code>
-       * @return The runeId.
+       * <code>uint32 JDNEACKABBN = 1;</code>
+       * @return The jDNEACKABBN.
        */
       @java.lang.Override
-      public int getRuneId() {
-        return runeId_;
+      public int getJDNEACKABBN() {
+        return jDNEACKABBN_;
       }
       /**
-       * <code>uint32 rune_id = 20000;</code>
-       * @param value The runeId to set.
+       * <code>uint32 JDNEACKABBN = 1;</code>
+       * @param value The jDNEACKABBN to set.
        * @return This builder for chaining.
        */
-      public Builder setRuneId(int value) {
+      public Builder setJDNEACKABBN(int value) {
 
-        runeId_ = value;
+        jDNEACKABBN_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 rune_id = 20000;</code>
+       * <code>uint32 JDNEACKABBN = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRuneId() {
+      public Builder clearJDNEACKABBN() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        runeId_ = 0;
+        jDNEACKABBN_ = 0;
         onChanged();
         return this;
       }
 
-      private int kPHKIPBJFMO_ ;
+      private int gMDJIAHBBOP_ ;
       /**
-       * <code>uint32 KPHKIPBJFMO = 3;</code>
-       * @return The kPHKIPBJFMO.
+       * <code>uint32 GMDJIAHBBOP = 2;</code>
+       * @return The gMDJIAHBBOP.
        */
       @java.lang.Override
-      public int getKPHKIPBJFMO() {
-        return kPHKIPBJFMO_;
+      public int getGMDJIAHBBOP() {
+        return gMDJIAHBBOP_;
       }
       /**
-       * <code>uint32 KPHKIPBJFMO = 3;</code>
-       * @param value The kPHKIPBJFMO to set.
+       * <code>uint32 GMDJIAHBBOP = 2;</code>
+       * @param value The gMDJIAHBBOP to set.
        * @return This builder for chaining.
        */
-      public Builder setKPHKIPBJFMO(int value) {
+      public Builder setGMDJIAHBBOP(int value) {
 
-        kPHKIPBJFMO_ = value;
+        gMDJIAHBBOP_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KPHKIPBJFMO = 3;</code>
+       * <code>uint32 GMDJIAHBBOP = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKPHKIPBJFMO() {
+      public Builder clearGMDJIAHBBOP() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        kPHKIPBJFMO_ = 0;
+        gMDJIAHBBOP_ = 0;
         onChanged();
         return this;
       }
 
-      private int hAKBGHFECEJ_ ;
+      private int mMEGKDLJDMP_ ;
       /**
-       * <code>uint32 HAKBGHFECEJ = 20002;</code>
-       * @return The hAKBGHFECEJ.
+       * <code>uint32 MMEGKDLJDMP = 3;</code>
+       * @return The mMEGKDLJDMP.
        */
       @java.lang.Override
-      public int getHAKBGHFECEJ() {
-        return hAKBGHFECEJ_;
+      public int getMMEGKDLJDMP() {
+        return mMEGKDLJDMP_;
       }
       /**
-       * <code>uint32 HAKBGHFECEJ = 20002;</code>
-       * @param value The hAKBGHFECEJ to set.
+       * <code>uint32 MMEGKDLJDMP = 3;</code>
+       * @param value The mMEGKDLJDMP to set.
        * @return This builder for chaining.
        */
-      public Builder setHAKBGHFECEJ(int value) {
+      public Builder setMMEGKDLJDMP(int value) {
 
-        hAKBGHFECEJ_ = value;
+        mMEGKDLJDMP_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 HAKBGHFECEJ = 20002;</code>
+       * <code>uint32 MMEGKDLJDMP = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHAKBGHFECEJ() {
+      public Builder clearMMEGKDLJDMP() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        hAKBGHFECEJ_ = 0;
+        mMEGKDLJDMP_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031RoguelikeRuneRecord.proto\"T\n\023Roguelike" +
-      "RuneRecord\022\021\n\007rune_id\030\240\234\001 \001(\r\022\023\n\013KPHKIPB" +
-      "JFMO\030\003 \001(\r\022\025\n\013HAKBGHFECEJ\030\242\234\001 \001(\rB\033\n\031emu" +
+      "RuneRecord\022\023\n\013JDNEACKABBN\030\001 \001(\r\022\023\n\013GMDJI" +
+      "AHBBOP\030\002 \001(\r\022\023\n\013MMEGKDLJDMP\030\003 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class RoguelikeRuneRecordOuterClass extends com.google.protobuf.Gen
     internal_static_RoguelikeRuneRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RoguelikeRuneRecord_descriptor,
-        new java.lang.String[] { "RuneId", "KPHKIPBJFMO", "HAKBGHFECEJ", });
+        new java.lang.String[] { "JDNEACKABBN", "GMDJIAHBBOP", "MMEGKDLJDMP", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

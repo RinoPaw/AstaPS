@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CMHACLOJCFJ.proto";
+
+message HOGFPNPEBGP {
+  repeated CMHACLOJCFJ level_info_list = 1;
+}

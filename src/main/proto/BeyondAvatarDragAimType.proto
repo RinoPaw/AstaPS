@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondAvatarDragAimType {
+  BeyondAvatarDragAimType_NONE = 0;
+  BeyondAvatarDragAimType_LOCAL_POS = 1;
+  BeyondAvatarDragAimType_WORLD_POS = 2;
+  BeyondAvatarDragAimType_GADGET = 3;
+}

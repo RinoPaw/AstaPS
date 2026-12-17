@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondParamValueDictConst.proto";
+
+message BeyondChipCustomEntryTrialConfig {
+  uint32 entry_index = 1;
+  repeated BeyondServerParamValue struct_list = 2;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BJIAMNCDDIJ {
+  BJIAMNCDDIJ_NONE = 0;
+  BJIAMNCDDIJ_START = 1;
+  BJIAMNCDDIJ_PAUSED = 2;
+  BJIAMNCDDIJ_STOPPED = 3;
+}

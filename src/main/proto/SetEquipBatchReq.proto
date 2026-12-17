@@ -1,11 +1,13 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
 import "EquipBatchType.proto";
 
+// CmdId: 737
 message SetEquipBatchReq {
-  uint64 avatar_guid = 5;
-  uint32 MDENPALMBDC = 8;
-  EquipBatchType.Value equip_type = 11;
-  repeated uint64 equip_guid_list = 14;
+  repeated uint64 equip_guid_list = 1;
+  uint32 IEBFLBFMENP = 2;
+  EquipBatchType equip_type = 9;
+  uint64 avatar_guid = 10;
 }

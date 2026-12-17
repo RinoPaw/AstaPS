@@ -31,67 +31,67 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> 
-        getFurnitureListList();
-    /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData getFurnitureList(int index);
-    /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    int getFurnitureListCount();
-    /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> 
-        getFurnitureListOrBuilderList();
-    /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder getFurnitureListOrBuilder(
-        int index);
-
-    /**
-     * <code>.Vector teapot_spirit_pos = 20000;</code>
-     * @return Whether the teapotSpiritPos field is set.
-     */
-    boolean hasTeapotSpiritPos();
-    /**
-     * <code>.Vector teapot_spirit_pos = 20000;</code>
-     * @return The teapotSpiritPos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getTeapotSpiritPos();
-    /**
-     * <code>.Vector teapot_spirit_pos = 20000;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getTeapotSpiritPosOrBuilder();
-
-    /**
-     * <code>.Vector safe_point_pos = 20001;</code>
-     * @return Whether the safePointPos field is set.
-     */
-    boolean hasSafePointPos();
-    /**
-     * <code>.Vector safe_point_pos = 20001;</code>
-     * @return The safePointPos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getSafePointPos();
-    /**
-     * <code>.Vector safe_point_pos = 20001;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSafePointPosOrBuilder();
-
-    /**
-     * <code>uint32 module_id = 15;</code>
+     * <code>uint32 module_id = 1;</code>
      * @return The moduleId.
      */
     int getModuleId();
 
     /**
-     * <code>uint32 scene_id = 11;</code>
+     * <code>.Vector safe_point_pos = 3;</code>
+     * @return Whether the safePointPos field is set.
+     */
+    boolean hasSafePointPos();
+    /**
+     * <code>.Vector safe_point_pos = 3;</code>
+     * @return The safePointPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getSafePointPos();
+    /**
+     * <code>.Vector safe_point_pos = 3;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSafePointPosOrBuilder();
+
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> 
+        getFurnitureListList();
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData getFurnitureList(int index);
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    int getFurnitureListCount();
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> 
+        getFurnitureListOrBuilderList();
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder getFurnitureListOrBuilder(
+        int index);
+
+    /**
+     * <code>.Vector teapot_spirit_pos = 11;</code>
+     * @return Whether the teapotSpiritPos field is set.
+     */
+    boolean hasTeapotSpiritPos();
+    /**
+     * <code>.Vector teapot_spirit_pos = 11;</code>
+     * @return The teapotSpiritPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getTeapotSpiritPos();
+    /**
+     * <code>.Vector teapot_spirit_pos = 11;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getTeapotSpiritPosOrBuilder();
+
+    /**
+     * <code>uint32 scene_id = 15;</code>
      * @return The sceneId.
      */
     int getSceneId();
@@ -140,103 +140,10 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int FURNITURE_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> furnitureList_;
-    /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> getFurnitureListList() {
-      return furnitureList_;
-    }
-    /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> 
-        getFurnitureListOrBuilderList() {
-      return furnitureList_;
-    }
-    /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    @java.lang.Override
-    public int getFurnitureListCount() {
-      return furnitureList_.size();
-    }
-    /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData getFurnitureList(int index) {
-      return furnitureList_.get(index);
-    }
-    /**
-     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder getFurnitureListOrBuilder(
-        int index) {
-      return furnitureList_.get(index);
-    }
-
-    public static final int TEAPOT_SPIRIT_POS_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector teapotSpiritPos_;
-    /**
-     * <code>.Vector teapot_spirit_pos = 20000;</code>
-     * @return Whether the teapotSpiritPos field is set.
-     */
-    @java.lang.Override
-    public boolean hasTeapotSpiritPos() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.Vector teapot_spirit_pos = 20000;</code>
-     * @return The teapotSpiritPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getTeapotSpiritPos() {
-      return teapotSpiritPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : teapotSpiritPos_;
-    }
-    /**
-     * <code>.Vector teapot_spirit_pos = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getTeapotSpiritPosOrBuilder() {
-      return teapotSpiritPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : teapotSpiritPos_;
-    }
-
-    public static final int SAFE_POINT_POS_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector safePointPos_;
-    /**
-     * <code>.Vector safe_point_pos = 20001;</code>
-     * @return Whether the safePointPos field is set.
-     */
-    @java.lang.Override
-    public boolean hasSafePointPos() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.Vector safe_point_pos = 20001;</code>
-     * @return The safePointPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getSafePointPos() {
-      return safePointPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : safePointPos_;
-    }
-    /**
-     * <code>.Vector safe_point_pos = 20001;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSafePointPosOrBuilder() {
-      return safePointPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : safePointPos_;
-    }
-
-    public static final int MODULE_ID_FIELD_NUMBER = 15;
+    public static final int MODULE_ID_FIELD_NUMBER = 1;
     private int moduleId_ = 0;
     /**
-     * <code>uint32 module_id = 15;</code>
+     * <code>uint32 module_id = 1;</code>
      * @return The moduleId.
      */
     @java.lang.Override
@@ -244,10 +151,103 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
       return moduleId_;
     }
 
-    public static final int SCENE_ID_FIELD_NUMBER = 11;
+    public static final int SAFE_POINT_POS_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector safePointPos_;
+    /**
+     * <code>.Vector safe_point_pos = 3;</code>
+     * @return Whether the safePointPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasSafePointPos() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.Vector safe_point_pos = 3;</code>
+     * @return The safePointPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getSafePointPos() {
+      return safePointPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : safePointPos_;
+    }
+    /**
+     * <code>.Vector safe_point_pos = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSafePointPosOrBuilder() {
+      return safePointPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : safePointPos_;
+    }
+
+    public static final int FURNITURE_LIST_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> furnitureList_;
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> getFurnitureListList() {
+      return furnitureList_;
+    }
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> 
+        getFurnitureListOrBuilderList() {
+      return furnitureList_;
+    }
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    @java.lang.Override
+    public int getFurnitureListCount() {
+      return furnitureList_.size();
+    }
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData getFurnitureList(int index) {
+      return furnitureList_.get(index);
+    }
+    /**
+     * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder getFurnitureListOrBuilder(
+        int index) {
+      return furnitureList_.get(index);
+    }
+
+    public static final int TEAPOT_SPIRIT_POS_FIELD_NUMBER = 11;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector teapotSpiritPos_;
+    /**
+     * <code>.Vector teapot_spirit_pos = 11;</code>
+     * @return Whether the teapotSpiritPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasTeapotSpiritPos() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.Vector teapot_spirit_pos = 11;</code>
+     * @return The teapotSpiritPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getTeapotSpiritPos() {
+      return teapotSpiritPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : teapotSpiritPos_;
+    }
+    /**
+     * <code>.Vector teapot_spirit_pos = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getTeapotSpiritPosOrBuilder() {
+      return teapotSpiritPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : teapotSpiritPos_;
+    }
+
+    public static final int SCENE_ID_FIELD_NUMBER = 15;
     private int sceneId_ = 0;
     /**
-     * <code>uint32 scene_id = 11;</code>
+     * <code>uint32 scene_id = 15;</code>
      * @return The sceneId.
      */
     @java.lang.Override
@@ -269,25 +269,33 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < furnitureList_.size(); i++) {
-        output.writeMessage(4, furnitureList_.get(i));
-      }
-      if (sceneId_ != 0) {
-        output.writeUInt32(11, sceneId_);
-      }
       if (moduleId_ != 0) {
-        output.writeUInt32(15, moduleId_);
+        output.writeUInt32(1, moduleId_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getTeapotSpiritPos());
+        output.writeMessage(3, getSafePointPos());
+      }
+      for (int i = 0; i < furnitureList_.size(); i++) {
+        output.writeMessage(8, furnitureList_.get(i));
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20001, getSafePointPos());
+        output.writeMessage(11, getTeapotSpiritPos());
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(15, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (moduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, moduleId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(3, getSafePointPos());
+      }
 
           {
             final int count = furnitureList_.size();
@@ -297,21 +305,13 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
             }
             size += 1 * count;
           }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, sceneId_);
-      }
-      if (moduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, moduleId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getTeapotSpiritPos());
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getSafePointPos());
+          .computeMessageSize(11, getTeapotSpiritPos());
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, sceneId_);
       }
       return size;
     }
@@ -337,6 +337,13 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData other = (emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData) obj;
 
+      if (getModuleId()
+          != other.getModuleId()) return false;
+      if (hasSafePointPos() != other.hasSafePointPos()) return false;
+      if (hasSafePointPos()) {
+        if (!getSafePointPos()
+            .equals(other.getSafePointPos())) return false;
+      }
       if (!getFurnitureListList()
           .equals(other.getFurnitureListList())) return false;
       if (hasTeapotSpiritPos() != other.hasTeapotSpiritPos()) return false;
@@ -344,13 +351,6 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         if (!getTeapotSpiritPos()
             .equals(other.getTeapotSpiritPos())) return false;
       }
-      if (hasSafePointPos() != other.hasSafePointPos()) return false;
-      if (hasSafePointPos()) {
-        if (!getSafePointPos()
-            .equals(other.getSafePointPos())) return false;
-      }
-      if (getModuleId()
-          != other.getModuleId()) return false;
       if (getSceneId()
           != other.getSceneId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -364,6 +364,12 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MODULE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getModuleId();
+      if (hasSafePointPos()) {
+        hash = (37 * hash) + SAFE_POINT_POS_FIELD_NUMBER;
+        hash = (53 * hash) + getSafePointPos().hashCode();
+      }
       if (getFurnitureListCount() > 0) {
         hash = (37 * hash) + FURNITURE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getFurnitureListList().hashCode();
@@ -372,12 +378,6 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         hash = (37 * hash) + TEAPOT_SPIRIT_POS_FIELD_NUMBER;
         hash = (53 * hash) + getTeapotSpiritPos().hashCode();
       }
-      if (hasSafePointPos()) {
-        hash = (37 * hash) + SAFE_POINT_POS_FIELD_NUMBER;
-        hash = (53 * hash) + getSafePointPos().hashCode();
-      }
-      hash = (37 * hash) + MODULE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getModuleId();
       hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSceneId();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -510,33 +510,33 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
+          internalGetSafePointPosFieldBuilder();
           internalGetFurnitureListFieldBuilder();
           internalGetTeapotSpiritPosFieldBuilder();
-          internalGetSafePointPosFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        moduleId_ = 0;
+        safePointPos_ = null;
+        if (safePointPosBuilder_ != null) {
+          safePointPosBuilder_.dispose();
+          safePointPosBuilder_ = null;
+        }
         if (furnitureListBuilder_ == null) {
           furnitureList_ = java.util.Collections.emptyList();
         } else {
           furnitureList_ = null;
           furnitureListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         teapotSpiritPos_ = null;
         if (teapotSpiritPosBuilder_ != null) {
           teapotSpiritPosBuilder_.dispose();
           teapotSpiritPosBuilder_ = null;
         }
-        safePointPos_ = null;
-        if (safePointPosBuilder_ != null) {
-          safePointPosBuilder_.dispose();
-          safePointPosBuilder_ = null;
-        }
-        moduleId_ = 0;
         sceneId_ = 0;
         return this;
       }
@@ -572,9 +572,9 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData result) {
         if (furnitureListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             furnitureList_ = java.util.Collections.unmodifiableList(furnitureList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.furnitureList_ = furnitureList_;
         } else {
@@ -584,21 +584,21 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
 
       private void buildPartial0(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.moduleId_ = moduleId_;
+        }
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.teapotSpiritPos_ = teapotSpiritPosBuilder_ == null
-              ? teapotSpiritPos_
-              : teapotSpiritPosBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.safePointPos_ = safePointPosBuilder_ == null
               ? safePointPos_
               : safePointPosBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.moduleId_ = moduleId_;
+          result.teapotSpiritPos_ = teapotSpiritPosBuilder_ == null
+              ? teapotSpiritPos_
+              : teapotSpiritPosBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.sceneId_ = sceneId_;
@@ -618,11 +618,17 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData other) {
         if (other == emu.grasscutter.net.proto.HomeMarkPointSceneDataOuterClass.HomeMarkPointSceneData.getDefaultInstance()) return this;
+        if (other.getModuleId() != 0) {
+          setModuleId(other.getModuleId());
+        }
+        if (other.hasSafePointPos()) {
+          mergeSafePointPos(other.getSafePointPos());
+        }
         if (furnitureListBuilder_ == null) {
           if (!other.furnitureList_.isEmpty()) {
             if (furnitureList_.isEmpty()) {
               furnitureList_ = other.furnitureList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureFurnitureListIsMutable();
               furnitureList_.addAll(other.furnitureList_);
@@ -635,7 +641,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
               furnitureListBuilder_.dispose();
               furnitureListBuilder_ = null;
               furnitureList_ = other.furnitureList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               furnitureListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetFurnitureListFieldBuilder() : null;
@@ -646,12 +652,6 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         }
         if (other.hasTeapotSpiritPos()) {
           mergeTeapotSpiritPos(other.getTeapotSpiritPos());
-        }
-        if (other.hasSafePointPos()) {
-          mergeSafePointPos(other.getSafePointPos());
-        }
-        if (other.getModuleId() != 0) {
-          setModuleId(other.getModuleId());
         }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
@@ -680,7 +680,19 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 8: {
+                moduleId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 26: {
+                input.readMessage(
+                    internalGetSafePointPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 26
+              case 66: {
                 emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.parser(),
@@ -692,31 +704,19 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
                   furnitureListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
-              case 88: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 88
-              case 120: {
-                moduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 120
-              case 160002: {
+              } // case 66
+              case 90: {
                 input.readMessage(
                     internalGetTeapotSpiritPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 160002
-              case 160010: {
-                input.readMessage(
-                    internalGetSafePointPosFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
+              } // case 90
+              case 120: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 160010
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -734,371 +734,50 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> furnitureList_ =
-        java.util.Collections.emptyList();
-      private void ensureFurnitureListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          furnitureList_ = new java.util.ArrayList<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData>(furnitureList_);
-          bitField0_ |= 0x00000001;
-         }
+      private int moduleId_ ;
+      /**
+       * <code>uint32 module_id = 1;</code>
+       * @return The moduleId.
+       */
+      @java.lang.Override
+      public int getModuleId() {
+        return moduleId_;
       }
+      /**
+       * <code>uint32 module_id = 1;</code>
+       * @param value The moduleId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setModuleId(int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> furnitureListBuilder_;
-
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> getFurnitureListList() {
-        if (furnitureListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(furnitureList_);
-        } else {
-          return furnitureListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public int getFurnitureListCount() {
-        if (furnitureListBuilder_ == null) {
-          return furnitureList_.size();
-        } else {
-          return furnitureListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData getFurnitureList(int index) {
-        if (furnitureListBuilder_ == null) {
-          return furnitureList_.get(index);
-        } else {
-          return furnitureListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public Builder setFurnitureList(
-          int index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData value) {
-        if (furnitureListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureFurnitureListIsMutable();
-          furnitureList_.set(index, value);
-          onChanged();
-        } else {
-          furnitureListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public Builder setFurnitureList(
-          int index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder builderForValue) {
-        if (furnitureListBuilder_ == null) {
-          ensureFurnitureListIsMutable();
-          furnitureList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          furnitureListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public Builder addFurnitureList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData value) {
-        if (furnitureListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureFurnitureListIsMutable();
-          furnitureList_.add(value);
-          onChanged();
-        } else {
-          furnitureListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public Builder addFurnitureList(
-          int index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData value) {
-        if (furnitureListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureFurnitureListIsMutable();
-          furnitureList_.add(index, value);
-          onChanged();
-        } else {
-          furnitureListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public Builder addFurnitureList(
-          emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder builderForValue) {
-        if (furnitureListBuilder_ == null) {
-          ensureFurnitureListIsMutable();
-          furnitureList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          furnitureListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public Builder addFurnitureList(
-          int index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder builderForValue) {
-        if (furnitureListBuilder_ == null) {
-          ensureFurnitureListIsMutable();
-          furnitureList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          furnitureListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public Builder addAllFurnitureList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> values) {
-        if (furnitureListBuilder_ == null) {
-          ensureFurnitureListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, furnitureList_);
-          onChanged();
-        } else {
-          furnitureListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public Builder clearFurnitureList() {
-        if (furnitureListBuilder_ == null) {
-          furnitureList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          furnitureListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public Builder removeFurnitureList(int index) {
-        if (furnitureListBuilder_ == null) {
-          ensureFurnitureListIsMutable();
-          furnitureList_.remove(index);
-          onChanged();
-        } else {
-          furnitureListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder getFurnitureListBuilder(
-          int index) {
-        return internalGetFurnitureListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder getFurnitureListOrBuilder(
-          int index) {
-        if (furnitureListBuilder_ == null) {
-          return furnitureList_.get(index);  } else {
-          return furnitureListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> 
-           getFurnitureListOrBuilderList() {
-        if (furnitureListBuilder_ != null) {
-          return furnitureListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(furnitureList_);
-        }
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder addFurnitureListBuilder() {
-        return internalGetFurnitureListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder addFurnitureListBuilder(
-          int index) {
-        return internalGetFurnitureListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder> 
-           getFurnitureListBuilderList() {
-        return internalGetFurnitureListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> 
-          internalGetFurnitureListFieldBuilder() {
-        if (furnitureListBuilder_ == null) {
-          furnitureListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder>(
-                  furnitureList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          furnitureList_ = null;
-        }
-        return furnitureListBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector teapotSpiritPos_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> teapotSpiritPosBuilder_;
-      /**
-       * <code>.Vector teapot_spirit_pos = 20000;</code>
-       * @return Whether the teapotSpiritPos field is set.
-       */
-      public boolean hasTeapotSpiritPos() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.Vector teapot_spirit_pos = 20000;</code>
-       * @return The teapotSpiritPos.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getTeapotSpiritPos() {
-        if (teapotSpiritPosBuilder_ == null) {
-          return teapotSpiritPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : teapotSpiritPos_;
-        } else {
-          return teapotSpiritPosBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector teapot_spirit_pos = 20000;</code>
-       */
-      public Builder setTeapotSpiritPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (teapotSpiritPosBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          teapotSpiritPos_ = value;
-        } else {
-          teapotSpiritPosBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
+        moduleId_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector teapot_spirit_pos = 20000;</code>
+       * <code>uint32 module_id = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setTeapotSpiritPos(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (teapotSpiritPosBuilder_ == null) {
-          teapotSpiritPos_ = builderForValue.build();
-        } else {
-          teapotSpiritPosBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
+      public Builder clearModuleId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        moduleId_ = 0;
         onChanged();
         return this;
-      }
-      /**
-       * <code>.Vector teapot_spirit_pos = 20000;</code>
-       */
-      public Builder mergeTeapotSpiritPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (teapotSpiritPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            teapotSpiritPos_ != null &&
-            teapotSpiritPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getTeapotSpiritPosBuilder().mergeFrom(value);
-          } else {
-            teapotSpiritPos_ = value;
-          }
-        } else {
-          teapotSpiritPosBuilder_.mergeFrom(value);
-        }
-        if (teapotSpiritPos_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector teapot_spirit_pos = 20000;</code>
-       */
-      public Builder clearTeapotSpiritPos() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        teapotSpiritPos_ = null;
-        if (teapotSpiritPosBuilder_ != null) {
-          teapotSpiritPosBuilder_.dispose();
-          teapotSpiritPosBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector teapot_spirit_pos = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getTeapotSpiritPosBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetTeapotSpiritPosFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector teapot_spirit_pos = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getTeapotSpiritPosOrBuilder() {
-        if (teapotSpiritPosBuilder_ != null) {
-          return teapotSpiritPosBuilder_.getMessageOrBuilder();
-        } else {
-          return teapotSpiritPos_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : teapotSpiritPos_;
-        }
-      }
-      /**
-       * <code>.Vector teapot_spirit_pos = 20000;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetTeapotSpiritPosFieldBuilder() {
-        if (teapotSpiritPosBuilder_ == null) {
-          teapotSpiritPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getTeapotSpiritPos(),
-                  getParentForChildren(),
-                  isClean());
-          teapotSpiritPos_ = null;
-        }
-        return teapotSpiritPosBuilder_;
       }
 
       private emu.grasscutter.net.proto.VectorOuterClass.Vector safePointPos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> safePointPosBuilder_;
       /**
-       * <code>.Vector safe_point_pos = 20001;</code>
+       * <code>.Vector safe_point_pos = 3;</code>
        * @return Whether the safePointPos field is set.
        */
       public boolean hasSafePointPos() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector safe_point_pos = 20001;</code>
+       * <code>.Vector safe_point_pos = 3;</code>
        * @return The safePointPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getSafePointPos() {
@@ -1109,7 +788,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.Vector safe_point_pos = 20001;</code>
+       * <code>.Vector safe_point_pos = 3;</code>
        */
       public Builder setSafePointPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (safePointPosBuilder_ == null) {
@@ -1118,12 +797,12 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         } else {
           safePointPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector safe_point_pos = 20001;</code>
+       * <code>.Vector safe_point_pos = 3;</code>
        */
       public Builder setSafePointPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1132,16 +811,16 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         } else {
           safePointPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector safe_point_pos = 20001;</code>
+       * <code>.Vector safe_point_pos = 3;</code>
        */
       public Builder mergeSafePointPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (safePointPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             safePointPos_ != null &&
             safePointPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getSafePointPosBuilder().mergeFrom(value);
@@ -1152,16 +831,16 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
           safePointPosBuilder_.mergeFrom(value);
         }
         if (safePointPos_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector safe_point_pos = 20001;</code>
+       * <code>.Vector safe_point_pos = 3;</code>
        */
       public Builder clearSafePointPos() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         safePointPos_ = null;
         if (safePointPosBuilder_ != null) {
           safePointPosBuilder_.dispose();
@@ -1171,15 +850,15 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.Vector safe_point_pos = 20001;</code>
+       * <code>.Vector safe_point_pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getSafePointPosBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetSafePointPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector safe_point_pos = 20001;</code>
+       * <code>.Vector safe_point_pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getSafePointPosOrBuilder() {
         if (safePointPosBuilder_ != null) {
@@ -1190,7 +869,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.Vector safe_point_pos = 20001;</code>
+       * <code>.Vector safe_point_pos = 3;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1206,41 +885,362 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         return safePointPosBuilder_;
       }
 
-      private int moduleId_ ;
+      private java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> furnitureList_ =
+        java.util.Collections.emptyList();
+      private void ensureFurnitureListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          furnitureList_ = new java.util.ArrayList<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData>(furnitureList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> furnitureListBuilder_;
+
       /**
-       * <code>uint32 module_id = 15;</code>
-       * @return The moduleId.
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
        */
-      @java.lang.Override
-      public int getModuleId() {
-        return moduleId_;
+      public java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> getFurnitureListList() {
+        if (furnitureListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(furnitureList_);
+        } else {
+          return furnitureListBuilder_.getMessageList();
+        }
       }
       /**
-       * <code>uint32 module_id = 15;</code>
-       * @param value The moduleId to set.
-       * @return This builder for chaining.
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
        */
-      public Builder setModuleId(int value) {
+      public int getFurnitureListCount() {
+        if (furnitureListBuilder_ == null) {
+          return furnitureList_.size();
+        } else {
+          return furnitureListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData getFurnitureList(int index) {
+        if (furnitureListBuilder_ == null) {
+          return furnitureList_.get(index);
+        } else {
+          return furnitureListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public Builder setFurnitureList(
+          int index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData value) {
+        if (furnitureListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFurnitureListIsMutable();
+          furnitureList_.set(index, value);
+          onChanged();
+        } else {
+          furnitureListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public Builder setFurnitureList(
+          int index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder builderForValue) {
+        if (furnitureListBuilder_ == null) {
+          ensureFurnitureListIsMutable();
+          furnitureList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          furnitureListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public Builder addFurnitureList(emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData value) {
+        if (furnitureListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFurnitureListIsMutable();
+          furnitureList_.add(value);
+          onChanged();
+        } else {
+          furnitureListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public Builder addFurnitureList(
+          int index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData value) {
+        if (furnitureListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFurnitureListIsMutable();
+          furnitureList_.add(index, value);
+          onChanged();
+        } else {
+          furnitureListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public Builder addFurnitureList(
+          emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder builderForValue) {
+        if (furnitureListBuilder_ == null) {
+          ensureFurnitureListIsMutable();
+          furnitureList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          furnitureListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public Builder addFurnitureList(
+          int index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder builderForValue) {
+        if (furnitureListBuilder_ == null) {
+          ensureFurnitureListIsMutable();
+          furnitureList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          furnitureListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public Builder addAllFurnitureList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData> values) {
+        if (furnitureListBuilder_ == null) {
+          ensureFurnitureListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, furnitureList_);
+          onChanged();
+        } else {
+          furnitureListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public Builder clearFurnitureList() {
+        if (furnitureListBuilder_ == null) {
+          furnitureList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          furnitureListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public Builder removeFurnitureList(int index) {
+        if (furnitureListBuilder_ == null) {
+          ensureFurnitureListIsMutable();
+          furnitureList_.remove(index);
+          onChanged();
+        } else {
+          furnitureListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder getFurnitureListBuilder(
+          int index) {
+        return internalGetFurnitureListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder getFurnitureListOrBuilder(
+          int index) {
+        if (furnitureListBuilder_ == null) {
+          return furnitureList_.get(index);  } else {
+          return furnitureListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> 
+           getFurnitureListOrBuilderList() {
+        if (furnitureListBuilder_ != null) {
+          return furnitureListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(furnitureList_);
+        }
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder addFurnitureListBuilder() {
+        return internalGetFurnitureListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder addFurnitureListBuilder(
+          int index) {
+        return internalGetFurnitureListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .HomeMarkPointFurnitureData furniture_list = 8;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder> 
+           getFurnitureListBuilderList() {
+        return internalGetFurnitureListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder> 
+          internalGetFurnitureListFieldBuilder() {
+        if (furnitureListBuilder_ == null) {
+          furnitureListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureData.Builder, emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.HomeMarkPointFurnitureDataOrBuilder>(
+                  furnitureList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          furnitureList_ = null;
+        }
+        return furnitureListBuilder_;
+      }
 
-        moduleId_ = value;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector teapotSpiritPos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> teapotSpiritPosBuilder_;
+      /**
+       * <code>.Vector teapot_spirit_pos = 11;</code>
+       * @return Whether the teapotSpiritPos field is set.
+       */
+      public boolean hasTeapotSpiritPos() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <code>.Vector teapot_spirit_pos = 11;</code>
+       * @return The teapotSpiritPos.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getTeapotSpiritPos() {
+        if (teapotSpiritPosBuilder_ == null) {
+          return teapotSpiritPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : teapotSpiritPos_;
+        } else {
+          return teapotSpiritPosBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector teapot_spirit_pos = 11;</code>
+       */
+      public Builder setTeapotSpiritPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (teapotSpiritPosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          teapotSpiritPos_ = value;
+        } else {
+          teapotSpiritPosBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 module_id = 15;</code>
-       * @return This builder for chaining.
+       * <code>.Vector teapot_spirit_pos = 11;</code>
        */
-      public Builder clearModuleId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        moduleId_ = 0;
+      public Builder setTeapotSpiritPos(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (teapotSpiritPosBuilder_ == null) {
+          teapotSpiritPos_ = builderForValue.build();
+        } else {
+          teapotSpiritPosBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
+      }
+      /**
+       * <code>.Vector teapot_spirit_pos = 11;</code>
+       */
+      public Builder mergeTeapotSpiritPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (teapotSpiritPosBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            teapotSpiritPos_ != null &&
+            teapotSpiritPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getTeapotSpiritPosBuilder().mergeFrom(value);
+          } else {
+            teapotSpiritPos_ = value;
+          }
+        } else {
+          teapotSpiritPosBuilder_.mergeFrom(value);
+        }
+        if (teapotSpiritPos_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector teapot_spirit_pos = 11;</code>
+       */
+      public Builder clearTeapotSpiritPos() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        teapotSpiritPos_ = null;
+        if (teapotSpiritPosBuilder_ != null) {
+          teapotSpiritPosBuilder_.dispose();
+          teapotSpiritPosBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector teapot_spirit_pos = 11;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getTeapotSpiritPosBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetTeapotSpiritPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector teapot_spirit_pos = 11;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getTeapotSpiritPosOrBuilder() {
+        if (teapotSpiritPosBuilder_ != null) {
+          return teapotSpiritPosBuilder_.getMessageOrBuilder();
+        } else {
+          return teapotSpiritPos_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : teapotSpiritPos_;
+        }
+      }
+      /**
+       * <code>.Vector teapot_spirit_pos = 11;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetTeapotSpiritPosFieldBuilder() {
+        if (teapotSpiritPosBuilder_ == null) {
+          teapotSpiritPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getTeapotSpiritPos(),
+                  getParentForChildren(),
+                  isClean());
+          teapotSpiritPos_ = null;
+        }
+        return teapotSpiritPosBuilder_;
       }
 
       private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 11;</code>
+       * <code>uint32 scene_id = 15;</code>
        * @return The sceneId.
        */
       @java.lang.Override
@@ -1248,7 +1248,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         return sceneId_;
       }
       /**
-       * <code>uint32 scene_id = 11;</code>
+       * <code>uint32 scene_id = 15;</code>
        * @param value The sceneId to set.
        * @return This builder for chaining.
        */
@@ -1260,7 +1260,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 scene_id = 11;</code>
+       * <code>uint32 scene_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
@@ -1336,13 +1336,13 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034HomeMarkPointSceneData.proto\032 HomeMark" +
-      "PointFurnitureData.proto\032\014Vector.proto\"\273" +
-      "\001\n\026HomeMarkPointSceneData\0223\n\016furniture_l" +
-      "ist\030\004 \003(\0132\033.HomeMarkPointFurnitureData\022$" +
-      "\n\021teapot_spirit_pos\030\240\234\001 \001(\0132\007.Vector\022!\n\016" +
-      "safe_point_pos\030\241\234\001 \001(\0132\007.Vector\022\021\n\tmodul" +
-      "e_id\030\017 \001(\r\022\020\n\010scene_id\030\013 \001(\rB\033\n\031emu.gras" +
-      "scutter.net.protob\006proto3"
+      "PointFurnitureData.proto\032\014Vector.proto\"\267" +
+      "\001\n\026HomeMarkPointSceneData\022\021\n\tmodule_id\030\001" +
+      " \001(\r\022\037\n\016safe_point_pos\030\003 \001(\0132\007.Vector\0223\n" +
+      "\016furniture_list\030\010 \003(\0132\033.HomeMarkPointFur" +
+      "nitureData\022\"\n\021teapot_spirit_pos\030\013 \001(\0132\007." +
+      "Vector\022\020\n\010scene_id\030\017 \001(\rB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1355,7 +1355,7 @@ public final class HomeMarkPointSceneDataOuterClass extends com.google.protobuf.
     internal_static_HomeMarkPointSceneData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeMarkPointSceneData_descriptor,
-        new java.lang.String[] { "FurnitureList", "TeapotSpiritPos", "SafePointPos", "ModuleId", "SceneId", });
+        new java.lang.String[] { "ModuleId", "SafePointPos", "FurnitureList", "TeapotSpiritPos", "SceneId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.HomeMarkPointFurnitureDataOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();

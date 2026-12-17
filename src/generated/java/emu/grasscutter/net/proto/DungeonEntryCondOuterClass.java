@@ -31,7 +31,7 @@ public final class DungeonEntryCondOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 param1 = 3;</code>
+     * <code>uint32 param1 = 5;</code>
      * @return The param1.
      */
     int getParam1();
@@ -90,10 +90,10 @@ public final class DungeonEntryCondOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond.class, emu.grasscutter.net.proto.DungeonEntryCondOuterClass.DungeonEntryCond.Builder.class);
     }
 
-    public static final int PARAM1_FIELD_NUMBER = 3;
+    public static final int PARAM1_FIELD_NUMBER = 5;
     private int param1_ = 0;
     /**
-     * <code>uint32 param1 = 3;</code>
+     * <code>uint32 param1 = 5;</code>
      * @return The param1.
      */
     @java.lang.Override
@@ -134,7 +134,7 @@ public final class DungeonEntryCondOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (param1_ != 0) {
-        output.writeUInt32(3, param1_);
+        output.writeUInt32(5, param1_);
       }
       if (condReason_ != emu.grasscutter.net.proto.DungeonEntryBlockReasonOuterClass.DungeonEntryBlockReason.DungeonEntryBlockReason_DUNGEON_ENTRY_REASON_NONE.getNumber()) {
         output.writeEnum(10, condReason_);
@@ -145,7 +145,7 @@ public final class DungeonEntryCondOuterClass extends com.google.protobuf.Genera
       int size = 0;
       if (param1_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, param1_);
+          .computeUInt32Size(5, param1_);
       }
       if (condReason_ != emu.grasscutter.net.proto.DungeonEntryBlockReasonOuterClass.DungeonEntryBlockReason.DungeonEntryBlockReason_DUNGEON_ENTRY_REASON_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
@@ -409,11 +409,11 @@ public final class DungeonEntryCondOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 40: {
                 param1_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
+              } // case 40
               case 80: {
                 condReason_ = input.readEnum();
                 bitField0_ |= 0x00000002;
@@ -438,7 +438,7 @@ public final class DungeonEntryCondOuterClass extends com.google.protobuf.Genera
 
       private int param1_ ;
       /**
-       * <code>uint32 param1 = 3;</code>
+       * <code>uint32 param1 = 5;</code>
        * @return The param1.
        */
       @java.lang.Override
@@ -446,7 +446,7 @@ public final class DungeonEntryCondOuterClass extends com.google.protobuf.Genera
         return param1_;
       }
       /**
-       * <code>uint32 param1 = 3;</code>
+       * <code>uint32 param1 = 5;</code>
        * @param value The param1 to set.
        * @return This builder for chaining.
        */
@@ -458,7 +458,7 @@ public final class DungeonEntryCondOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 param1 = 3;</code>
+       * <code>uint32 param1 = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam1() {
@@ -587,7 +587,7 @@ public final class DungeonEntryCondOuterClass extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n\026DungeonEntryCond.proto\032\035DungeonEntryBl" +
       "ockReason.proto\"Q\n\020DungeonEntryCond\022\016\n\006p" +
-      "aram1\030\003 \001(\r\022-\n\013cond_reason\030\n \001(\0162\030.Dunge" +
+      "aram1\030\005 \001(\r\022-\n\013cond_reason\030\n \001(\0162\030.Dunge" +
       "onEntryBlockReasonB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };

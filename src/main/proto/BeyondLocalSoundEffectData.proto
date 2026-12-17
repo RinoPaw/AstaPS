@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondLocalSoundEffectData {
+  int32 index = 1;
+  int32 src_id = 2;
+  int32 volume = 3;
+  float playback_speed = 4;
+  bool loop = 5;
+  float loop_interval = 6;
+  bool is_3d = 7;
+  bool is_3d_preview = 8;
+  float range_radius = 9;
+  string attach_point = 10;
+  BeyondEnumType attenuation_type = 11;
+  BeyondVector3Config offset3_d = 12;
+  string name = 501;
+  uint32 FIILABONHDE = 502;
+}

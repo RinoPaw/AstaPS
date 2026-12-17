@@ -31,33 +31,37 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ShopGoods goods = 5;</code>
+     * <code>.ShopGoods goods = 1;</code>
      * @return Whether the goods field is set.
      */
     boolean hasGoods();
     /**
-     * <code>.ShopGoods goods = 5;</code>
+     * <code>.ShopGoods goods = 1;</code>
      * @return The goods.
      */
     emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoods();
     /**
-     * <code>.ShopGoods goods = 5;</code>
+     * <code>.ShopGoods goods = 1;</code>
      */
     emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsOrBuilder();
-
-    /**
-     * <code>uint32 shop_type = 12;</code>
-     * @return The shopType.
-     */
-    int getShopType();
 
     /**
      * <code>uint32 buy_count = 2;</code>
      * @return The buyCount.
      */
     int getBuyCount();
+
+    /**
+     * <code>uint32 shop_type = 4;</code>
+     * @return The shopType.
+     */
+    int getShopType();
   }
   /**
+   * <pre>
+   * CmdId: 23220
+   * </pre>
+   *
    * Protobuf type {@code BuyGoodsReq}
    */
   public static final class BuyGoodsReq extends
@@ -100,10 +104,10 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
     }
 
     private int bitField0_;
-    public static final int GOODS_FIELD_NUMBER = 5;
+    public static final int GOODS_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods goods_;
     /**
-     * <code>.ShopGoods goods = 5;</code>
+     * <code>.ShopGoods goods = 1;</code>
      * @return Whether the goods field is set.
      */
     @java.lang.Override
@@ -111,7 +115,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ShopGoods goods = 5;</code>
+     * <code>.ShopGoods goods = 1;</code>
      * @return The goods.
      */
     @java.lang.Override
@@ -119,22 +123,11 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
       return goods_ == null ? emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.getDefaultInstance() : goods_;
     }
     /**
-     * <code>.ShopGoods goods = 5;</code>
+     * <code>.ShopGoods goods = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsOrBuilder() {
       return goods_ == null ? emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.getDefaultInstance() : goods_;
-    }
-
-    public static final int SHOP_TYPE_FIELD_NUMBER = 12;
-    private int shopType_ = 0;
-    /**
-     * <code>uint32 shop_type = 12;</code>
-     * @return The shopType.
-     */
-    @java.lang.Override
-    public int getShopType() {
-      return shopType_;
     }
 
     public static final int BUY_COUNT_FIELD_NUMBER = 2;
@@ -146,6 +139,17 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public int getBuyCount() {
       return buyCount_;
+    }
+
+    public static final int SHOP_TYPE_FIELD_NUMBER = 4;
+    private int shopType_ = 0;
+    /**
+     * <code>uint32 shop_type = 4;</code>
+     * @return The shopType.
+     */
+    @java.lang.Override
+    public int getShopType() {
+      return shopType_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,30 +166,30 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(1, getGoods());
+      }
       if (buyCount_ != 0) {
         output.writeUInt32(2, buyCount_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(5, getGoods());
-      }
       if (shopType_ != 0) {
-        output.writeUInt32(12, shopType_);
+        output.writeUInt32(4, shopType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1, getGoods());
+      }
       if (buyCount_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, buyCount_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getGoods());
-      }
       if (shopType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, shopType_);
+          .computeUInt32Size(4, shopType_);
       }
       return size;
     }
@@ -216,10 +220,10 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         if (!getGoods()
             .equals(other.getGoods())) return false;
       }
-      if (getShopType()
-          != other.getShopType()) return false;
       if (getBuyCount()
           != other.getBuyCount()) return false;
+      if (getShopType()
+          != other.getShopType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -235,10 +239,10 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         hash = (37 * hash) + GOODS_FIELD_NUMBER;
         hash = (53 * hash) + getGoods().hashCode();
       }
-      hash = (37 * hash) + SHOP_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getShopType();
       hash = (37 * hash) + BUY_COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getBuyCount();
+      hash = (37 * hash) + SHOP_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getShopType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -337,6 +341,10 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23220
+     * </pre>
+     *
      * Protobuf type {@code BuyGoodsReq}
      */
     public static final class Builder extends
@@ -381,8 +389,8 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
           goodsBuilder_.dispose();
           goodsBuilder_ = null;
         }
-        shopType_ = 0;
         buyCount_ = 0;
+        shopType_ = 0;
         return this;
       }
 
@@ -424,10 +432,10 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.shopType_ = shopType_;
+          result.buyCount_ = buyCount_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.buyCount_ = buyCount_;
+          result.shopType_ = shopType_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -447,11 +455,11 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         if (other.hasGoods()) {
           mergeGoods(other.getGoods());
         }
-        if (other.getShopType() != 0) {
-          setShopType(other.getShopType());
-        }
         if (other.getBuyCount() != 0) {
           setBuyCount(other.getBuyCount());
+        }
+        if (other.getShopType() != 0) {
+          setShopType(other.getShopType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -477,23 +485,23 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 16: {
-                buyCount_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 16
-              case 42: {
+              case 10: {
                 input.readMessage(
                     internalGetGoodsFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 42
-              case 96: {
-                shopType_ = input.readUInt32();
+              } // case 10
+              case 16: {
+                buyCount_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 16
+              case 32: {
+                shopType_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -515,14 +523,14 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> goodsBuilder_;
       /**
-       * <code>.ShopGoods goods = 5;</code>
+       * <code>.ShopGoods goods = 1;</code>
        * @return Whether the goods field is set.
        */
       public boolean hasGoods() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ShopGoods goods = 5;</code>
+       * <code>.ShopGoods goods = 1;</code>
        * @return The goods.
        */
       public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoods() {
@@ -533,7 +541,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.ShopGoods goods = 5;</code>
+       * <code>.ShopGoods goods = 1;</code>
        */
       public Builder setGoods(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
         if (goodsBuilder_ == null) {
@@ -547,7 +555,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ShopGoods goods = 5;</code>
+       * <code>.ShopGoods goods = 1;</code>
        */
       public Builder setGoods(
           emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
@@ -561,7 +569,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ShopGoods goods = 5;</code>
+       * <code>.ShopGoods goods = 1;</code>
        */
       public Builder mergeGoods(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
         if (goodsBuilder_ == null) {
@@ -582,7 +590,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ShopGoods goods = 5;</code>
+       * <code>.ShopGoods goods = 1;</code>
        */
       public Builder clearGoods() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -595,7 +603,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         return this;
       }
       /**
-       * <code>.ShopGoods goods = 5;</code>
+       * <code>.ShopGoods goods = 1;</code>
        */
       public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder getGoodsBuilder() {
         bitField0_ |= 0x00000001;
@@ -603,7 +611,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         return internalGetGoodsFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ShopGoods goods = 5;</code>
+       * <code>.ShopGoods goods = 1;</code>
        */
       public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsOrBuilder() {
         if (goodsBuilder_ != null) {
@@ -614,7 +622,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
         }
       }
       /**
-       * <code>.ShopGoods goods = 5;</code>
+       * <code>.ShopGoods goods = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
@@ -628,38 +636,6 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
           goods_ = null;
         }
         return goodsBuilder_;
-      }
-
-      private int shopType_ ;
-      /**
-       * <code>uint32 shop_type = 12;</code>
-       * @return The shopType.
-       */
-      @java.lang.Override
-      public int getShopType() {
-        return shopType_;
-      }
-      /**
-       * <code>uint32 shop_type = 12;</code>
-       * @param value The shopType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setShopType(int value) {
-
-        shopType_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 shop_type = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearShopType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        shopType_ = 0;
-        onChanged();
-        return this;
       }
 
       private int buyCount_ ;
@@ -679,7 +655,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
       public Builder setBuyCount(int value) {
 
         buyCount_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -688,8 +664,40 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearBuyCount() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         buyCount_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int shopType_ ;
+      /**
+       * <code>uint32 shop_type = 4;</code>
+       * @return The shopType.
+       */
+      @java.lang.Override
+      public int getShopType() {
+        return shopType_;
+      }
+      /**
+       * <code>uint32 shop_type = 4;</code>
+       * @param value The shopType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setShopType(int value) {
+
+        shopType_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 shop_type = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearShopType() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        shopType_ = 0;
         onChanged();
         return this;
       }
@@ -760,8 +768,8 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\021BuyGoodsReq.proto\032\017ShopGoods.proto\"N\n\013" +
-      "BuyGoodsReq\022\031\n\005goods\030\005 \001(\0132\n.ShopGoods\022\021" +
-      "\n\tshop_type\030\014 \001(\r\022\021\n\tbuy_count\030\002 \001(\rB\033\n\031" +
+      "BuyGoodsReq\022\031\n\005goods\030\001 \001(\0132\n.ShopGoods\022\021" +
+      "\n\tbuy_count\030\002 \001(\r\022\021\n\tshop_type\030\004 \001(\rB\033\n\031" +
       "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -774,7 +782,7 @@ public final class BuyGoodsReqOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_BuyGoodsReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BuyGoodsReq_descriptor,
-        new java.lang.String[] { "Goods", "ShopType", "BuyCount", });
+        new java.lang.String[] { "Goods", "BuyCount", "ShopType", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ShopGoodsOuterClass.getDescriptor();
   }

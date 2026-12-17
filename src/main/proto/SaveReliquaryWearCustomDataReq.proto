@@ -1,8 +1,10 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
 import "ReliquaryWearCustomData.proto";
 
+// CmdId: 333
 message SaveReliquaryWearCustomDataReq {
-  ReliquaryWearCustomData custom_data = 1;
+  ReliquaryWearCustomData custom_data = 4;
 }

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondBlueprintReferenceConfig.proto";
+import "BeyondEntityReferenceConfig.proto";
+
+message TargetBpInfo {
+  BeyondBlueprintReferenceConfig FEPGEHDOBGA = 1;
+  uint32 GFBIFAOMKKE = 2;
+  uint32 CAOGNLCKOLL = 3;
+  BeyondEntityReferenceConfig CKAMIJPEPGH = 4;
+  uint32 OJKAACKBDEH = 5;
+}

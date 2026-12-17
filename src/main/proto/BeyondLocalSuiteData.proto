@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalSuiteData {
+  uint32 id = 1;
+  string name = 2;
+  bool active_on_init = 3;
+  repeated uint32 KEAONLIHEIG = 4;
+  repeated uint32 _monster_guid_list = 5;
+  repeated uint32 FLAMMNBGAFE = 6;
+  repeated uint32 OODFJMGLBII = 7;
+  bool HBMFEJLGJAP = 8;
+  string desc = 9;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondAssetGuid {
+  uint32 HINOIIGJACJ = 1;
+  uint32 APEDOABGGHG = 2;
+  uint32 FHNIBBHCCDD = 3;
+  uint32 LOGJNDNKDPG = 4;
+}

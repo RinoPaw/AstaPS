@@ -31,28 +31,10 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
      */
-    java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> 
-        getMonsterListList();
-    /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
-     */
-    emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster getMonsterList(int index);
-    /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
-     */
-    int getMonsterListCount();
-    /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> 
-        getMonsterListOrBuilderList();
-    /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
-     */
-    emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getMonsterListOrBuilder(
-        int index);
+    int getRetcode();
 
     /**
      * <code>bool is_for_mark = 9;</code>
@@ -61,12 +43,34 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
     boolean getIsForMark();
 
     /**
-     * <code>int32 retcode = 4;</code>
-     * @return The retcode.
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
      */
-    int getRetcode();
+    java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> 
+        getMonsterListList();
+    /**
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
+     */
+    emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster getMonsterList(int index);
+    /**
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
+     */
+    int getMonsterListCount();
+    /**
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> 
+        getMonsterListOrBuilderList();
+    /**
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
+     */
+    emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getMonsterListOrBuilder(
+        int index);
   }
   /**
+   * <pre>
+   * CmdId: 21741
+   * </pre>
+   *
    * Protobuf type {@code GetInvestigationMonsterRsp}
    */
   public static final class GetInvestigationMonsterRsp extends
@@ -109,45 +113,15 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
               emu.grasscutter.net.proto.GetInvestigationMonsterRspOuterClass.GetInvestigationMonsterRsp.class, emu.grasscutter.net.proto.GetInvestigationMonsterRspOuterClass.GetInvestigationMonsterRsp.Builder.class);
     }
 
-    public static final int MONSTER_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> monsterList_;
+    public static final int RETCODE_FIELD_NUMBER = 1;
+    private int retcode_ = 0;
     /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> getMonsterListList() {
-      return monsterList_;
-    }
-    /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> 
-        getMonsterListOrBuilderList() {
-      return monsterList_;
-    }
-    /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
-     */
-    @java.lang.Override
-    public int getMonsterListCount() {
-      return monsterList_.size();
-    }
-    /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster getMonsterList(int index) {
-      return monsterList_.get(index);
-    }
-    /**
-     * <code>repeated .InvestigationMonster monster_list = 5;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getMonsterListOrBuilder(
-        int index) {
-      return monsterList_.get(index);
+    public int getRetcode() {
+      return retcode_;
     }
 
     public static final int IS_FOR_MARK_FIELD_NUMBER = 9;
@@ -161,15 +135,45 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       return isForMark_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
-    private int retcode_ = 0;
+    public static final int MONSTER_LIST_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> monsterList_;
     /**
-     * <code>int32 retcode = 4;</code>
-     * @return The retcode.
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> getMonsterListList() {
+      return monsterList_;
+    }
+    /**
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> 
+        getMonsterListOrBuilderList() {
+      return monsterList_;
+    }
+    /**
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
+     */
+    @java.lang.Override
+    public int getMonsterListCount() {
+      return monsterList_.size();
+    }
+    /**
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster getMonsterList(int index) {
+      return monsterList_.get(index);
+    }
+    /**
+     * <code>repeated .InvestigationMonster monster_list = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getMonsterListOrBuilder(
+        int index) {
+      return monsterList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -187,13 +191,13 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
-      }
-      for (int i = 0; i < monsterList_.size(); i++) {
-        output.writeMessage(5, monsterList_.get(i));
+        output.writeInt32(1, retcode_);
       }
       if (isForMark_ != false) {
         output.writeBool(9, isForMark_);
+      }
+      for (int i = 0; i < monsterList_.size(); i++) {
+        output.writeMessage(12, monsterList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -201,7 +205,11 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
+          .computeInt32Size(1, retcode_);
+      }
+      if (isForMark_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, isForMark_);
       }
 
           {
@@ -212,10 +220,6 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
             }
             size += 1 * count;
           }
-      if (isForMark_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isForMark_);
-      }
       return size;
     }
     @java.lang.Override
@@ -240,12 +244,12 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.GetInvestigationMonsterRspOuterClass.GetInvestigationMonsterRsp other = (emu.grasscutter.net.proto.GetInvestigationMonsterRspOuterClass.GetInvestigationMonsterRsp) obj;
 
-      if (!getMonsterListList()
-          .equals(other.getMonsterListList())) return false;
-      if (getIsForMark()
-          != other.getIsForMark()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getIsForMark()
+          != other.getIsForMark()) return false;
+      if (!getMonsterListList()
+          .equals(other.getMonsterListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -257,15 +261,15 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + IS_FOR_MARK_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsForMark());
       if (getMonsterListCount() > 0) {
         hash = (37 * hash) + MONSTER_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getMonsterListList().hashCode();
       }
-      hash = (37 * hash) + IS_FOR_MARK_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsForMark());
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -364,6 +368,10 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21741
+     * </pre>
+     *
      * Protobuf type {@code GetInvestigationMonsterRsp}
      */
     public static final class Builder extends
@@ -397,15 +405,15 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
+        isForMark_ = false;
         if (monsterListBuilder_ == null) {
           monsterList_ = java.util.Collections.emptyList();
         } else {
           monsterList_ = null;
           monsterListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isForMark_ = false;
-        retcode_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -440,9 +448,9 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GetInvestigationMonsterRspOuterClass.GetInvestigationMonsterRsp result) {
         if (monsterListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             monsterList_ = java.util.Collections.unmodifiableList(monsterList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.monsterList_ = monsterList_;
         } else {
@@ -452,11 +460,11 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
 
       private void buildPartial0(emu.grasscutter.net.proto.GetInvestigationMonsterRspOuterClass.GetInvestigationMonsterRsp result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.retcode_ = retcode_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isForMark_ = isForMark_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
         }
       }
 
@@ -472,11 +480,17 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetInvestigationMonsterRspOuterClass.GetInvestigationMonsterRsp other) {
         if (other == emu.grasscutter.net.proto.GetInvestigationMonsterRspOuterClass.GetInvestigationMonsterRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
+        if (other.getIsForMark() != false) {
+          setIsForMark(other.getIsForMark());
+        }
         if (monsterListBuilder_ == null) {
           if (!other.monsterList_.isEmpty()) {
             if (monsterList_.isEmpty()) {
               monsterList_ = other.monsterList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureMonsterListIsMutable();
               monsterList_.addAll(other.monsterList_);
@@ -489,7 +503,7 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
               monsterListBuilder_.dispose();
               monsterListBuilder_ = null;
               monsterList_ = other.monsterList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               monsterListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetMonsterListFieldBuilder() : null;
@@ -497,12 +511,6 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
               monsterListBuilder_.addAllMessages(other.monsterList_);
             }
           }
-        }
-        if (other.getIsForMark() != false) {
-          setIsForMark(other.getIsForMark());
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -528,12 +536,17 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 8: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 42: {
+              } // case 8
+              case 72: {
+                isForMark_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 98: {
                 emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster m =
                     input.readMessage(
                         emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.parser(),
@@ -545,12 +558,7 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
                   monsterListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
-              case 72: {
-                isForMark_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 72
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -568,238 +576,36 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> monsterList_ =
-        java.util.Collections.emptyList();
-      private void ensureMonsterListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          monsterList_ = new java.util.ArrayList<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster>(monsterList_);
-          bitField0_ |= 0x00000001;
-         }
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
       }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> monsterListBuilder_;
-
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> getMonsterListList() {
-        if (monsterListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(monsterList_);
-        } else {
-          return monsterListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public int getMonsterListCount() {
-        if (monsterListBuilder_ == null) {
-          return monsterList_.size();
-        } else {
-          return monsterListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster getMonsterList(int index) {
-        if (monsterListBuilder_ == null) {
-          return monsterList_.get(index);
-        } else {
-          return monsterListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public Builder setMonsterList(
-          int index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster value) {
-        if (monsterListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMonsterListIsMutable();
-          monsterList_.set(index, value);
-          onChanged();
-        } else {
-          monsterListBuilder_.setMessage(index, value);
-        }
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
+       * <code>int32 retcode = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setMonsterList(
-          int index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder builderForValue) {
-        if (monsterListBuilder_ == null) {
-          ensureMonsterListIsMutable();
-          monsterList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          monsterListBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public Builder addMonsterList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster value) {
-        if (monsterListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMonsterListIsMutable();
-          monsterList_.add(value);
-          onChanged();
-        } else {
-          monsterListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public Builder addMonsterList(
-          int index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster value) {
-        if (monsterListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMonsterListIsMutable();
-          monsterList_.add(index, value);
-          onChanged();
-        } else {
-          monsterListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public Builder addMonsterList(
-          emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder builderForValue) {
-        if (monsterListBuilder_ == null) {
-          ensureMonsterListIsMutable();
-          monsterList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          monsterListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public Builder addMonsterList(
-          int index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder builderForValue) {
-        if (monsterListBuilder_ == null) {
-          ensureMonsterListIsMutable();
-          monsterList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          monsterListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public Builder addAllMonsterList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> values) {
-        if (monsterListBuilder_ == null) {
-          ensureMonsterListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, monsterList_);
-          onChanged();
-        } else {
-          monsterListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public Builder clearMonsterList() {
-        if (monsterListBuilder_ == null) {
-          monsterList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          monsterListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public Builder removeMonsterList(int index) {
-        if (monsterListBuilder_ == null) {
-          ensureMonsterListIsMutable();
-          monsterList_.remove(index);
-          onChanged();
-        } else {
-          monsterListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder getMonsterListBuilder(
-          int index) {
-        return internalGetMonsterListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getMonsterListOrBuilder(
-          int index) {
-        if (monsterListBuilder_ == null) {
-          return monsterList_.get(index);  } else {
-          return monsterListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> 
-           getMonsterListOrBuilderList() {
-        if (monsterListBuilder_ != null) {
-          return monsterListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(monsterList_);
-        }
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder addMonsterListBuilder() {
-        return internalGetMonsterListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder addMonsterListBuilder(
-          int index) {
-        return internalGetMonsterListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .InvestigationMonster monster_list = 5;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder> 
-           getMonsterListBuilderList() {
-        return internalGetMonsterListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> 
-          internalGetMonsterListFieldBuilder() {
-        if (monsterListBuilder_ == null) {
-          monsterListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder>(
-                  monsterList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          monsterList_ = null;
-        }
-        return monsterListBuilder_;
       }
 
       private boolean isForMark_ ;
@@ -834,36 +640,238 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
         return this;
       }
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 4;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      private java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> monsterList_ =
+        java.util.Collections.emptyList();
+      private void ensureMonsterListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          monsterList_ = new java.util.ArrayList<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster>(monsterList_);
+          bitField0_ |= 0x00000004;
+         }
       }
-      /**
-       * <code>int32 retcode = 4;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
 
-        retcode_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> monsterListBuilder_;
+
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> getMonsterListList() {
+        if (monsterListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(monsterList_);
+        } else {
+          return monsterListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public int getMonsterListCount() {
+        if (monsterListBuilder_ == null) {
+          return monsterList_.size();
+        } else {
+          return monsterListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster getMonsterList(int index) {
+        if (monsterListBuilder_ == null) {
+          return monsterList_.get(index);
+        } else {
+          return monsterListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public Builder setMonsterList(
+          int index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster value) {
+        if (monsterListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMonsterListIsMutable();
+          monsterList_.set(index, value);
+          onChanged();
+        } else {
+          monsterListBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>int32 retcode = 4;</code>
-       * @return This builder for chaining.
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
        */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
-        onChanged();
+      public Builder setMonsterList(
+          int index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder builderForValue) {
+        if (monsterListBuilder_ == null) {
+          ensureMonsterListIsMutable();
+          monsterList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          monsterListBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public Builder addMonsterList(emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster value) {
+        if (monsterListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMonsterListIsMutable();
+          monsterList_.add(value);
+          onChanged();
+        } else {
+          monsterListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public Builder addMonsterList(
+          int index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster value) {
+        if (monsterListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMonsterListIsMutable();
+          monsterList_.add(index, value);
+          onChanged();
+        } else {
+          monsterListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public Builder addMonsterList(
+          emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder builderForValue) {
+        if (monsterListBuilder_ == null) {
+          ensureMonsterListIsMutable();
+          monsterList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          monsterListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public Builder addMonsterList(
+          int index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder builderForValue) {
+        if (monsterListBuilder_ == null) {
+          ensureMonsterListIsMutable();
+          monsterList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          monsterListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public Builder addAllMonsterList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster> values) {
+        if (monsterListBuilder_ == null) {
+          ensureMonsterListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, monsterList_);
+          onChanged();
+        } else {
+          monsterListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public Builder clearMonsterList() {
+        if (monsterListBuilder_ == null) {
+          monsterList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          monsterListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public Builder removeMonsterList(int index) {
+        if (monsterListBuilder_ == null) {
+          ensureMonsterListIsMutable();
+          monsterList_.remove(index);
+          onChanged();
+        } else {
+          monsterListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder getMonsterListBuilder(
+          int index) {
+        return internalGetMonsterListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder getMonsterListOrBuilder(
+          int index) {
+        if (monsterListBuilder_ == null) {
+          return monsterList_.get(index);  } else {
+          return monsterListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> 
+           getMonsterListOrBuilderList() {
+        if (monsterListBuilder_ != null) {
+          return monsterListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(monsterList_);
+        }
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder addMonsterListBuilder() {
+        return internalGetMonsterListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder addMonsterListBuilder(
+          int index) {
+        return internalGetMonsterListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .InvestigationMonster monster_list = 12;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder> 
+           getMonsterListBuilderList() {
+        return internalGetMonsterListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder> 
+          internalGetMonsterListFieldBuilder() {
+        if (monsterListBuilder_ == null) {
+          monsterListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonster.Builder, emu.grasscutter.net.proto.InvestigationMonsterOuterClass.InvestigationMonsterOrBuilder>(
+                  monsterList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          monsterList_ = null;
+        }
+        return monsterListBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:GetInvestigationMonsterRsp)
@@ -933,9 +941,9 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n GetInvestigationMonsterRsp.proto\032\032Inve" +
       "stigationMonster.proto\"o\n\032GetInvestigati" +
-      "onMonsterRsp\022+\n\014monster_list\030\005 \003(\0132\025.Inv" +
-      "estigationMonster\022\023\n\013is_for_mark\030\t \001(\010\022\017" +
-      "\n\007retcode\030\004 \001(\005B\033\n\031emu.grasscutter.net.p" +
+      "onMonsterRsp\022\017\n\007retcode\030\001 \001(\005\022\023\n\013is_for_" +
+      "mark\030\t \001(\010\022+\n\014monster_list\030\014 \003(\0132\025.Inves" +
+      "tigationMonsterB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -948,7 +956,7 @@ public final class GetInvestigationMonsterRspOuterClass extends com.google.proto
     internal_static_GetInvestigationMonsterRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetInvestigationMonsterRsp_descriptor,
-        new java.lang.String[] { "MonsterList", "IsForMark", "Retcode", });
+        new java.lang.String[] { "Retcode", "IsForMark", "MonsterList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.InvestigationMonsterOuterClass.getDescriptor();
   }

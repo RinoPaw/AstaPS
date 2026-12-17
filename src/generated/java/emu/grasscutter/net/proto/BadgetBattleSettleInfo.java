@@ -31,21 +31,16 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-     * @return A list containing the lLDFKPKHFFB.
+     * <code>uint32 level_id = 2;</code>
+     * @return The levelId.
      */
-    java.util.List<java.lang.Integer> getLLDFKPKHFFBList();
+    int getLevelId();
+
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-     * @return The count of lLDFKPKHFFB.
+     * <code>uint32 score = 3;</code>
+     * @return The score.
      */
-    int getLLDFKPKHFFBCount();
-    /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The lLDFKPKHFFB at the given index.
-     */
-    int getLLDFKPKHFFB(int index);
+    int getScore();
 
     /**
      * <code>bool is_new_record = 7;</code>
@@ -54,22 +49,27 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 difficulty = 9;</code>
+     * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+     * @return A list containing the fFAMLJOIGKH.
+     */
+    java.util.List<java.lang.Integer> getFFAMLJOIGKHList();
+    /**
+     * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+     * @return The count of fFAMLJOIGKH.
+     */
+    int getFFAMLJOIGKHCount();
+    /**
+     * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+     * @param index The index of the element to return.
+     * @return The fFAMLJOIGKH at the given index.
+     */
+    int getFFAMLJOIGKH(int index);
+
+    /**
+     * <code>uint32 difficulty = 12;</code>
      * @return The difficulty.
      */
     int getDifficulty();
-
-    /**
-     * <code>uint32 score = 4;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>uint32 level_id = 12;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
   }
   /**
    * Protobuf type {@code _BadgetBattleSettleInfo}
@@ -93,7 +93,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       super(builder);
     }
     private _BadgetBattleSettleInfo() {
-      lLDFKPKHFFB_ = emptyIntList();
+      fFAMLJOIGKH_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,35 +114,27 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.BadgetBattleSettleInfo._BadgetBattleSettleInfo.class, emu.grasscutter.net.proto.BadgetBattleSettleInfo._BadgetBattleSettleInfo.Builder.class);
     }
 
-    public static final int LLDFKPKHFFB_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList lLDFKPKHFFB_ =
-        emptyIntList();
+    public static final int LEVEL_ID_FIELD_NUMBER = 2;
+    private int levelId_ = 0;
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-     * @return A list containing the lLDFKPKHFFB.
+     * <code>uint32 level_id = 2;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getLLDFKPKHFFBList() {
-      return lLDFKPKHFFB_;
+    public int getLevelId() {
+      return levelId_;
     }
+
+    public static final int SCORE_FIELD_NUMBER = 3;
+    private int score_ = 0;
     /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-     * @return The count of lLDFKPKHFFB.
+     * <code>uint32 score = 3;</code>
+     * @return The score.
      */
-    public int getLLDFKPKHFFBCount() {
-      return lLDFKPKHFFB_.size();
+    @java.lang.Override
+    public int getScore() {
+      return score_;
     }
-    /**
-     * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The lLDFKPKHFFB at the given index.
-     */
-    public int getLLDFKPKHFFB(int index) {
-      return lLDFKPKHFFB_.getInt(index);
-    }
-    private int lLDFKPKHFFBMemoizedSerializedSize = -1;
 
     public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
     private boolean isNewRecord_ = false;
@@ -155,37 +147,45 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       return isNewRecord_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 9;
+    public static final int FFAMLJOIGKH_FIELD_NUMBER = 9;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList fFAMLJOIGKH_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+     * @return A list containing the fFAMLJOIGKH.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getFFAMLJOIGKHList() {
+      return fFAMLJOIGKH_;
+    }
+    /**
+     * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+     * @return The count of fFAMLJOIGKH.
+     */
+    public int getFFAMLJOIGKHCount() {
+      return fFAMLJOIGKH_.size();
+    }
+    /**
+     * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+     * @param index The index of the element to return.
+     * @return The fFAMLJOIGKH at the given index.
+     */
+    public int getFFAMLJOIGKH(int index) {
+      return fFAMLJOIGKH_.getInt(index);
+    }
+    private int fFAMLJOIGKHMemoizedSerializedSize = -1;
+
+    public static final int DIFFICULTY_FIELD_NUMBER = 12;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 9;</code>
+     * <code>uint32 difficulty = 12;</code>
      * @return The difficulty.
      */
     @java.lang.Override
     public int getDifficulty() {
       return difficulty_;
-    }
-
-    public static final int SCORE_FIELD_NUMBER = 4;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 4;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 12;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 12;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -203,58 +203,58 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (levelId_ != 0) {
+        output.writeUInt32(2, levelId_);
+      }
       if (score_ != 0) {
-        output.writeUInt32(4, score_);
+        output.writeUInt32(3, score_);
       }
       if (isNewRecord_ != false) {
         output.writeBool(7, isNewRecord_);
       }
+      if (getFFAMLJOIGKHList().size() > 0) {
+        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(fFAMLJOIGKHMemoizedSerializedSize);
+      }
+      for (int i = 0; i < fFAMLJOIGKH_.size(); i++) {
+        output.writeUInt32NoTag(fFAMLJOIGKH_.getInt(i));
+      }
       if (difficulty_ != 0) {
-        output.writeUInt32(9, difficulty_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(12, levelId_);
-      }
-      if (getLLDFKPKHFFBList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(lLDFKPKHFFBMemoizedSerializedSize);
-      }
-      for (int i = 0; i < lLDFKPKHFFB_.size(); i++) {
-        output.writeUInt32NoTag(lLDFKPKHFFB_.getInt(i));
+        output.writeUInt32(12, difficulty_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, levelId_);
+      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, score_);
+          .computeUInt32Size(3, score_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(7, isNewRecord_);
       }
-      if (difficulty_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, difficulty_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, levelId_);
-      }
       {
         int dataSize = 0;
-        for (int i = 0; i < lLDFKPKHFFB_.size(); i++) {
+        for (int i = 0; i < fFAMLJOIGKH_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(lLDFKPKHFFB_.getInt(i));
+            .computeUInt32SizeNoTag(fFAMLJOIGKH_.getInt(i));
         }
         size += dataSize;
-        if (!getLLDFKPKHFFBList().isEmpty()) {
-          size += 3;
+        if (!getFFAMLJOIGKHList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        lLDFKPKHFFBMemoizedSerializedSize = dataSize;
+        fFAMLJOIGKHMemoizedSerializedSize = dataSize;
+      }
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, difficulty_);
       }
       return size;
     }
@@ -280,16 +280,16 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.BadgetBattleSettleInfo._BadgetBattleSettleInfo other = (emu.grasscutter.net.proto.BadgetBattleSettleInfo._BadgetBattleSettleInfo) obj;
 
-      if (!getLLDFKPKHFFBList()
-          .equals(other.getLLDFKPKHFFBList())) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
-      if (getDifficulty()
-          != other.getDifficulty()) return false;
-      if (getScore()
-          != other.getScore()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getScore()
+          != other.getScore()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (!getFFAMLJOIGKHList()
+          .equals(other.getFFAMLJOIGKHList())) return false;
+      if (getDifficulty()
+          != other.getDifficulty()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -301,19 +301,19 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getLLDFKPKHFFBCount() > 0) {
-        hash = (37 * hash) + LLDFKPKHFFB_FIELD_NUMBER;
-        hash = (53 * hash) + getLLDFKPKHFFBList().hashCode();
-      }
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
+      if (getFFAMLJOIGKHCount() > 0) {
+        hash = (37 * hash) + FFAMLJOIGKH_FIELD_NUMBER;
+        hash = (53 * hash) + getFFAMLJOIGKHList().hashCode();
+      }
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -445,11 +445,11 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        lLDFKPKHFFB_ = emptyIntList();
-        isNewRecord_ = false;
-        difficulty_ = 0;
-        score_ = 0;
         levelId_ = 0;
+        score_ = 0;
+        isNewRecord_ = false;
+        fFAMLJOIGKH_ = emptyIntList();
+        difficulty_ = 0;
         return this;
       }
 
@@ -484,20 +484,20 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.BadgetBattleSettleInfo._BadgetBattleSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          lLDFKPKHFFB_.makeImmutable();
-          result.lLDFKPKHFFB_ = lLDFKPKHFFB_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.difficulty_ = difficulty_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.score_ = score_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isNewRecord_ = isNewRecord_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          fFAMLJOIGKH_.makeImmutable();
+          result.fFAMLJOIGKH_ = fFAMLJOIGKH_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.levelId_ = levelId_;
+          result.difficulty_ = difficulty_;
         }
       }
 
@@ -513,28 +513,28 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BadgetBattleSettleInfo._BadgetBattleSettleInfo other) {
         if (other == emu.grasscutter.net.proto.BadgetBattleSettleInfo._BadgetBattleSettleInfo.getDefaultInstance()) return this;
-        if (!other.lLDFKPKHFFB_.isEmpty()) {
-          if (lLDFKPKHFFB_.isEmpty()) {
-            lLDFKPKHFFB_ = other.lLDFKPKHFFB_;
-            lLDFKPKHFFB_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureLLDFKPKHFFBIsMutable();
-            lLDFKPKHFFB_.addAll(other.lLDFKPKHFFB_);
-          }
-          onChanged();
-        }
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
-        }
-        if (other.getDifficulty() != 0) {
-          setDifficulty(other.getDifficulty());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (other.getScore() != 0) {
           setScore(other.getScore());
         }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
+        }
+        if (!other.fFAMLJOIGKH_.isEmpty()) {
+          if (fFAMLJOIGKH_.isEmpty()) {
+            fFAMLJOIGKH_ = other.fFAMLJOIGKH_;
+            fFAMLJOIGKH_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureFFAMLJOIGKHIsMutable();
+            fFAMLJOIGKH_.addAll(other.fFAMLJOIGKH_);
+          }
+          onChanged();
+        }
+        if (other.getDifficulty() != 0) {
+          setDifficulty(other.getDifficulty());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -560,42 +560,42 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 32: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+              case 16: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 32
+              } // case 16
+              case 24: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
               case 56: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 56
               case 72: {
-                difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                int v = input.readUInt32();
+                ensureFFAMLJOIGKHIsMutable();
+                fFAMLJOIGKH_.addInt(v);
                 break;
               } // case 72
-              case 96: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 96
-              case 160000: {
-                int v = input.readUInt32();
-                ensureLLDFKPKHFFBIsMutable();
-                lLDFKPKHFFB_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
+              case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureLLDFKPKHFFBIsMutable();
+                ensureFFAMLJOIGKHIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  lLDFKPKHFFB_.addInt(input.readUInt32());
+                  fFAMLJOIGKH_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 74
+              case 96: {
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -613,86 +613,66 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList lLDFKPKHFFB_ = emptyIntList();
-      private void ensureLLDFKPKHFFBIsMutable() {
-        if (!lLDFKPKHFFB_.isModifiable()) {
-          lLDFKPKHFFB_ = makeMutableCopy(lLDFKPKHFFB_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int levelId_ ;
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-       * @return A list containing the lLDFKPKHFFB.
+       * <code>uint32 level_id = 2;</code>
+       * @return The levelId.
        */
-      public java.util.List<java.lang.Integer>
-          getLLDFKPKHFFBList() {
-        lLDFKPKHFFB_.makeImmutable();
-        return lLDFKPKHFFB_;
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-       * @return The count of lLDFKPKHFFB.
-       */
-      public int getLLDFKPKHFFBCount() {
-        return lLDFKPKHFFB_.size();
-      }
-      /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The lLDFKPKHFFB at the given index.
-       */
-      public int getLLDFKPKHFFB(int index) {
-        return lLDFKPKHFFB_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The lLDFKPKHFFB to set.
+       * <code>uint32 level_id = 2;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setLLDFKPKHFFB(
-          int index, int value) {
+      public Builder setLevelId(int value) {
 
-        ensureLLDFKPKHFFBIsMutable();
-        lLDFKPKHFFB_.setInt(index, value);
+        levelId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-       * @param value The lLDFKPKHFFB to add.
+       * <code>uint32 level_id = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder addLLDFKPKHFFB(int value) {
-
-        ensureLLDFKPKHFFBIsMutable();
-        lLDFKPKHFFB_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-       * @param values The lLDFKPKHFFB to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllLLDFKPKHFFB(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureLLDFKPKHFFBIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, lLDFKPKHFFB_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 LLDFKPKHFFB = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLLDFKPKHFFB() {
-        lLDFKPKHFFB_ = emptyIntList();
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int score_ ;
+      /**
+       * <code>uint32 score = 3;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+      /**
+       * <code>uint32 score = 3;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(int value) {
+
+        score_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 score = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        score_ = 0;
         onChanged();
         return this;
       }
@@ -714,7 +694,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -723,15 +703,99 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList fFAMLJOIGKH_ = emptyIntList();
+      private void ensureFFAMLJOIGKHIsMutable() {
+        if (!fFAMLJOIGKH_.isModifiable()) {
+          fFAMLJOIGKH_ = makeMutableCopy(fFAMLJOIGKH_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+       * @return A list containing the fFAMLJOIGKH.
+       */
+      public java.util.List<java.lang.Integer>
+          getFFAMLJOIGKHList() {
+        fFAMLJOIGKH_.makeImmutable();
+        return fFAMLJOIGKH_;
+      }
+      /**
+       * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+       * @return The count of fFAMLJOIGKH.
+       */
+      public int getFFAMLJOIGKHCount() {
+        return fFAMLJOIGKH_.size();
+      }
+      /**
+       * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+       * @param index The index of the element to return.
+       * @return The fFAMLJOIGKH at the given index.
+       */
+      public int getFFAMLJOIGKH(int index) {
+        return fFAMLJOIGKH_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+       * @param index The index to set the value at.
+       * @param value The fFAMLJOIGKH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFFAMLJOIGKH(
+          int index, int value) {
+
+        ensureFFAMLJOIGKHIsMutable();
+        fFAMLJOIGKH_.setInt(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+       * @param value The fFAMLJOIGKH to add.
+       * @return This builder for chaining.
+       */
+      public Builder addFFAMLJOIGKH(int value) {
+
+        ensureFFAMLJOIGKHIsMutable();
+        fFAMLJOIGKH_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+       * @param values The fFAMLJOIGKH to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllFFAMLJOIGKH(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureFFAMLJOIGKHIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, fFAMLJOIGKH_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 FFAMLJOIGKH = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFFAMLJOIGKH() {
+        fFAMLJOIGKH_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
       }
 
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 9;</code>
+       * <code>uint32 difficulty = 12;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -739,88 +803,24 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 9;</code>
+       * <code>uint32 difficulty = 12;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
       public Builder setDifficulty(int value) {
 
         difficulty_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 difficulty = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDifficulty() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        difficulty_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int score_ ;
-      /**
-       * <code>uint32 score = 4;</code>
-       * @return The score.
-       */
-      @java.lang.Override
-      public int getScore() {
-        return score_;
-      }
-      /**
-       * <code>uint32 score = 4;</code>
-       * @param value The score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScore(int value) {
-
-        score_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 score = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        score_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 12;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 12;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>uint32 difficulty = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearDifficulty() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        levelId_ = 0;
+        difficulty_ = 0;
         onChanged();
         return this;
       }
@@ -890,11 +890,11 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_BadgetBattleSettleInfo.proto\"|\n\027_Badg" +
-      "etBattleSettleInfo\022\025\n\013LLDFKPKHFFB\030\240\234\001 \003(" +
-      "\r\022\025\n\ris_new_record\030\007 \001(\010\022\022\n\ndifficulty\030\t" +
-      " \001(\r\022\r\n\005score\030\004 \001(\r\022\020\n\010level_id\030\014 \001(\rB\033\n" +
-      "\031emu.grasscutter.net.protob\006proto3"
+      "\n\035_BadgetBattleSettleInfo.proto\"z\n\027_Badg" +
+      "etBattleSettleInfo\022\020\n\010level_id\030\002 \001(\r\022\r\n\005" +
+      "score\030\003 \001(\r\022\025\n\ris_new_record\030\007 \001(\010\022\023\n\013FF" +
+      "AMLJOIGKH\030\t \003(\r\022\022\n\ndifficulty\030\014 \001(\rB\033\n\031e" +
+      "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -905,7 +905,7 @@ public final class BadgetBattleSettleInfo extends com.google.protobuf.GeneratedF
     internal_static__BadgetBattleSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BadgetBattleSettleInfo_descriptor,
-        new java.lang.String[] { "LLDFKPKHFFB", "IsNewRecord", "Difficulty", "Score", "LevelId", });
+        new java.lang.String[] { "LevelId", "Score", "IsNewRecord", "FFAMLJOIGKH", "Difficulty", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

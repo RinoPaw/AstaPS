@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 23933
+message CraftingAvatarDataNotify {
+  repeated uint32 GFDHMHNAKFB = 2;
+  repeated uint32 GDIFHGEMKGP = 5;
+}

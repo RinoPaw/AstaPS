@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message BeyondLocalDummyAvatarData {
+  string dummy_avatar_name = 1;
+  int32 valid_layer = 2;
+  BeyondVector3Config pos = 3;
+  BeyondVector3Config rot = 4;
+}

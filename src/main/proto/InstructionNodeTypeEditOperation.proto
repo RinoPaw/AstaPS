@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InstructionNodeTypeEditAction.proto";
+import "_ModifyNodeType.proto";
+
+message InstructionNodeTypeEditOperation {
+  InstructionNodeTypeEditAction action_type = 1;
+  oneof detail {
+    _ModifyNodeType modify_node_type = 101;
+  }
+}

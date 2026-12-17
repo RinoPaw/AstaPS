@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message CANMDFCGKAA {
+  bool CMNGEMLGAIF = 1;
+  repeated int32 INJFAGDPDDM = 2;
+}

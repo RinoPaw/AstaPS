@@ -31,110 +31,114 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector focus_forward = 10;</code>
+     * <code>int32 LFONALCJMNF = 1;</code>
+     * @return The lFONALCJMNF.
+     */
+    int getLFONALCJMNF();
+
+    /**
+     * <code>bool KBPJGHLKJDI = 2;</code>
+     * @return The kBPJGHLKJDI.
+     */
+    boolean getKBPJGHLKJDI();
+
+    /**
+     * <code>bool use_focus_sticky = 3;</code>
+     * @return The useFocusSticky.
+     */
+    boolean getUseFocusSticky();
+
+    /**
+     * <code>bool GIFEGOHMNBE = 4;</code>
+     * @return The gIFEGOHMNBE.
+     */
+    boolean getGIFEGOHMNBE();
+
+    /**
+     * <code>bool use_gyro = 5;</code>
+     * @return The useGyro.
+     */
+    boolean getUseGyro();
+
+    /**
+     * <code>bool LCKBMGNGBHC = 6;</code>
+     * @return The lCKBMGNGBHC.
+     */
+    boolean getLCKBMGNGBHC();
+
+    /**
+     * <code>.Vector focus_forward = 7;</code>
      * @return Whether the focusForward field is set.
      */
     boolean hasFocusForward();
     /**
-     * <code>.Vector focus_forward = 10;</code>
+     * <code>.Vector focus_forward = 7;</code>
      * @return The focusForward.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getFocusForward();
     /**
-     * <code>.Vector focus_forward = 10;</code>
+     * <code>.Vector focus_forward = 7;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFocusForwardOrBuilder();
 
     /**
-     * <code>.ForwardType forward_type = 14;</code>
-     * @return The enum numeric value on the wire for forwardType.
+     * <code>bool disable_aim_layer = 8;</code>
+     * @return The disableAimLayer.
      */
-    int getForwardTypeValue();
-    /**
-     * <code>.ForwardType forward_type = 14;</code>
-     * @return The forwardType.
-     */
-    emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
+    boolean getDisableAimLayer();
 
     /**
-     * <code>bool MEBKKKCNDAK = 2;</code>
-     * @return The mEBKKKCNDAK.
+     * <code>bool FBEHAMGMKCG = 9;</code>
+     * @return The fBEHAMGMKCG.
      */
-    boolean getMEBKKKCNDAK();
+    boolean getFBEHAMGMKCG();
 
     /**
-     * <code>bool PNELCGBOIFM = 4;</code>
-     * @return The pNELCGBOIFM.
-     */
-    boolean getPNELCGBOIFM();
-
-    /**
-     * <code>bool KLNNOPGOMKN = 20002;</code>
-     * @return The kLNNOPGOMKN.
-     */
-    boolean getKLNNOPGOMKN();
-
-    /**
-     * <code>int32 IMMFFEBPCJM = 1;</code>
-     * @return The iMMFFEBPCJM.
-     */
-    int getIMMFFEBPCJM();
-
-    /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>bool CCDMIMGNCBM = 15;</code>
-     * @return The cCDMIMGNCBM.
+     * <code>bool JIPCEDGLCDJ = 11;</code>
+     * @return The jIPCEDGLCDJ.
      */
-    boolean getCCDMIMGNCBM();
+    boolean getJIPCEDGLCDJ();
 
     /**
-     * <code>bool JLNKDGGPICE = 20005;</code>
-     * @return The jLNKDGGPICE.
+     * <code>bool MIGHDECAAIJ = 12;</code>
+     * @return The mIGHDECAAIJ.
      */
-    boolean getJLNKDGGPICE();
+    boolean getMIGHDECAAIJ();
 
     /**
-     * <code>bool ADMFCLBHILF = 20006;</code>
-     * @return The aDMFCLBHILF.
+     * <code>.ForwardType forward_type = 13;</code>
+     * @return The enum numeric value on the wire for forwardType.
      */
-    boolean getADMFCLBHILF();
+    int getForwardTypeValue();
+    /**
+     * <code>.ForwardType forward_type = 13;</code>
+     * @return The forwardType.
+     */
+    emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
 
     /**
-     * <code>bool KHOIOJCHLNL = 5;</code>
-     * @return The kHOIOJCHLNL.
+     * <code>bool use_auto_focus = 14;</code>
+     * @return The useAutoFocus.
      */
-    boolean getKHOIOJCHLNL();
+    boolean getUseAutoFocus();
 
     /**
-     * <code>bool FDCDPKDKNAL = 7;</code>
-     * @return The fDCDPKDKNAL.
+     * <code>bool disable_anim = 15;</code>
+     * @return The disableAnim.
      */
-    boolean getFDCDPKDKNAL();
-
-    /**
-     * <code>bool HFFPEFBLBPC = 12;</code>
-     * @return The hFFPEFBLBPC.
-     */
-    boolean getHFFPEFBLBPC();
-
-    /**
-     * <code>bool JHJBHFINKDK = 11;</code>
-     * @return The jHJBHFINKDK.
-     */
-    boolean getJHJBHFINKDK();
-
-    /**
-     * <code>bool CFNHGMLGPHP = 13;</code>
-     * @return The cFNHGMLGPHP.
-     */
-    boolean getCFNHGMLGPHP();
+    boolean getDisableAnim();
   }
   /**
+   * <pre>
+   * CmdId: 1477
+   * </pre>
+   *
    * Protobuf type {@code EvtAvatarEnterFocusNotify}
    */
   public static final class EvtAvatarEnterFocusNotify extends
@@ -178,10 +182,76 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
     }
 
     private int bitField0_;
-    public static final int FOCUS_FORWARD_FIELD_NUMBER = 10;
+    public static final int LFONALCJMNF_FIELD_NUMBER = 1;
+    private int lFONALCJMNF_ = 0;
+    /**
+     * <code>int32 LFONALCJMNF = 1;</code>
+     * @return The lFONALCJMNF.
+     */
+    @java.lang.Override
+    public int getLFONALCJMNF() {
+      return lFONALCJMNF_;
+    }
+
+    public static final int KBPJGHLKJDI_FIELD_NUMBER = 2;
+    private boolean kBPJGHLKJDI_ = false;
+    /**
+     * <code>bool KBPJGHLKJDI = 2;</code>
+     * @return The kBPJGHLKJDI.
+     */
+    @java.lang.Override
+    public boolean getKBPJGHLKJDI() {
+      return kBPJGHLKJDI_;
+    }
+
+    public static final int USE_FOCUS_STICKY_FIELD_NUMBER = 3;
+    private boolean useFocusSticky_ = false;
+    /**
+     * <code>bool use_focus_sticky = 3;</code>
+     * @return The useFocusSticky.
+     */
+    @java.lang.Override
+    public boolean getUseFocusSticky() {
+      return useFocusSticky_;
+    }
+
+    public static final int GIFEGOHMNBE_FIELD_NUMBER = 4;
+    private boolean gIFEGOHMNBE_ = false;
+    /**
+     * <code>bool GIFEGOHMNBE = 4;</code>
+     * @return The gIFEGOHMNBE.
+     */
+    @java.lang.Override
+    public boolean getGIFEGOHMNBE() {
+      return gIFEGOHMNBE_;
+    }
+
+    public static final int USE_GYRO_FIELD_NUMBER = 5;
+    private boolean useGyro_ = false;
+    /**
+     * <code>bool use_gyro = 5;</code>
+     * @return The useGyro.
+     */
+    @java.lang.Override
+    public boolean getUseGyro() {
+      return useGyro_;
+    }
+
+    public static final int LCKBMGNGBHC_FIELD_NUMBER = 6;
+    private boolean lCKBMGNGBHC_ = false;
+    /**
+     * <code>bool LCKBMGNGBHC = 6;</code>
+     * @return The lCKBMGNGBHC.
+     */
+    @java.lang.Override
+    public boolean getLCKBMGNGBHC() {
+      return lCKBMGNGBHC_;
+    }
+
+    public static final int FOCUS_FORWARD_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector focusForward_;
     /**
-     * <code>.Vector focus_forward = 10;</code>
+     * <code>.Vector focus_forward = 7;</code>
      * @return Whether the focusForward field is set.
      */
     @java.lang.Override
@@ -189,7 +259,7 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector focus_forward = 10;</code>
+     * <code>.Vector focus_forward = 7;</code>
      * @return The focusForward.
      */
     @java.lang.Override
@@ -197,79 +267,39 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
       return focusForward_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : focusForward_;
     }
     /**
-     * <code>.Vector focus_forward = 10;</code>
+     * <code>.Vector focus_forward = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFocusForwardOrBuilder() {
       return focusForward_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : focusForward_;
     }
 
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 14;
-    private int forwardType_ = 0;
+    public static final int DISABLE_AIM_LAYER_FIELD_NUMBER = 8;
+    private boolean disableAimLayer_ = false;
     /**
-     * <code>.ForwardType forward_type = 14;</code>
-     * @return The enum numeric value on the wire for forwardType.
-     */
-    @java.lang.Override public int getForwardTypeValue() {
-      return forwardType_;
-    }
-    /**
-     * <code>.ForwardType forward_type = 14;</code>
-     * @return The forwardType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
-      emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
-      return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
-    }
-
-    public static final int MEBKKKCNDAK_FIELD_NUMBER = 2;
-    private boolean mEBKKKCNDAK_ = false;
-    /**
-     * <code>bool MEBKKKCNDAK = 2;</code>
-     * @return The mEBKKKCNDAK.
+     * <code>bool disable_aim_layer = 8;</code>
+     * @return The disableAimLayer.
      */
     @java.lang.Override
-    public boolean getMEBKKKCNDAK() {
-      return mEBKKKCNDAK_;
+    public boolean getDisableAimLayer() {
+      return disableAimLayer_;
     }
 
-    public static final int PNELCGBOIFM_FIELD_NUMBER = 4;
-    private boolean pNELCGBOIFM_ = false;
+    public static final int FBEHAMGMKCG_FIELD_NUMBER = 9;
+    private boolean fBEHAMGMKCG_ = false;
     /**
-     * <code>bool PNELCGBOIFM = 4;</code>
-     * @return The pNELCGBOIFM.
+     * <code>bool FBEHAMGMKCG = 9;</code>
+     * @return The fBEHAMGMKCG.
      */
     @java.lang.Override
-    public boolean getPNELCGBOIFM() {
-      return pNELCGBOIFM_;
+    public boolean getFBEHAMGMKCG() {
+      return fBEHAMGMKCG_;
     }
 
-    public static final int KLNNOPGOMKN_FIELD_NUMBER = 20002;
-    private boolean kLNNOPGOMKN_ = false;
-    /**
-     * <code>bool KLNNOPGOMKN = 20002;</code>
-     * @return The kLNNOPGOMKN.
-     */
-    @java.lang.Override
-    public boolean getKLNNOPGOMKN() {
-      return kLNNOPGOMKN_;
-    }
-
-    public static final int IMMFFEBPCJM_FIELD_NUMBER = 1;
-    private int iMMFFEBPCJM_ = 0;
-    /**
-     * <code>int32 IMMFFEBPCJM = 1;</code>
-     * @return The iMMFFEBPCJM.
-     */
-    @java.lang.Override
-    public int getIMMFFEBPCJM() {
-      return iMMFFEBPCJM_;
-    }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 3;
+    public static final int ENTITY_ID_FIELD_NUMBER = 10;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 3;</code>
+     * <code>uint32 entity_id = 10;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -277,92 +307,66 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
       return entityId_;
     }
 
-    public static final int CCDMIMGNCBM_FIELD_NUMBER = 15;
-    private boolean cCDMIMGNCBM_ = false;
+    public static final int JIPCEDGLCDJ_FIELD_NUMBER = 11;
+    private boolean jIPCEDGLCDJ_ = false;
     /**
-     * <code>bool CCDMIMGNCBM = 15;</code>
-     * @return The cCDMIMGNCBM.
+     * <code>bool JIPCEDGLCDJ = 11;</code>
+     * @return The jIPCEDGLCDJ.
      */
     @java.lang.Override
-    public boolean getCCDMIMGNCBM() {
-      return cCDMIMGNCBM_;
+    public boolean getJIPCEDGLCDJ() {
+      return jIPCEDGLCDJ_;
     }
 
-    public static final int JLNKDGGPICE_FIELD_NUMBER = 20005;
-    private boolean jLNKDGGPICE_ = false;
+    public static final int MIGHDECAAIJ_FIELD_NUMBER = 12;
+    private boolean mIGHDECAAIJ_ = false;
     /**
-     * <code>bool JLNKDGGPICE = 20005;</code>
-     * @return The jLNKDGGPICE.
+     * <code>bool MIGHDECAAIJ = 12;</code>
+     * @return The mIGHDECAAIJ.
      */
     @java.lang.Override
-    public boolean getJLNKDGGPICE() {
-      return jLNKDGGPICE_;
+    public boolean getMIGHDECAAIJ() {
+      return mIGHDECAAIJ_;
     }
 
-    public static final int ADMFCLBHILF_FIELD_NUMBER = 20006;
-    private boolean aDMFCLBHILF_ = false;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 13;
+    private int forwardType_ = 0;
     /**
-     * <code>bool ADMFCLBHILF = 20006;</code>
-     * @return The aDMFCLBHILF.
+     * <code>.ForwardType forward_type = 13;</code>
+     * @return The enum numeric value on the wire for forwardType.
      */
-    @java.lang.Override
-    public boolean getADMFCLBHILF() {
-      return aDMFCLBHILF_;
+    @java.lang.Override public int getForwardTypeValue() {
+      return forwardType_;
+    }
+    /**
+     * <code>.ForwardType forward_type = 13;</code>
+     * @return The forwardType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
+      emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
+      return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
     }
 
-    public static final int KHOIOJCHLNL_FIELD_NUMBER = 5;
-    private boolean kHOIOJCHLNL_ = false;
+    public static final int USE_AUTO_FOCUS_FIELD_NUMBER = 14;
+    private boolean useAutoFocus_ = false;
     /**
-     * <code>bool KHOIOJCHLNL = 5;</code>
-     * @return The kHOIOJCHLNL.
+     * <code>bool use_auto_focus = 14;</code>
+     * @return The useAutoFocus.
      */
     @java.lang.Override
-    public boolean getKHOIOJCHLNL() {
-      return kHOIOJCHLNL_;
+    public boolean getUseAutoFocus() {
+      return useAutoFocus_;
     }
 
-    public static final int FDCDPKDKNAL_FIELD_NUMBER = 7;
-    private boolean fDCDPKDKNAL_ = false;
+    public static final int DISABLE_ANIM_FIELD_NUMBER = 15;
+    private boolean disableAnim_ = false;
     /**
-     * <code>bool FDCDPKDKNAL = 7;</code>
-     * @return The fDCDPKDKNAL.
+     * <code>bool disable_anim = 15;</code>
+     * @return The disableAnim.
      */
     @java.lang.Override
-    public boolean getFDCDPKDKNAL() {
-      return fDCDPKDKNAL_;
-    }
-
-    public static final int HFFPEFBLBPC_FIELD_NUMBER = 12;
-    private boolean hFFPEFBLBPC_ = false;
-    /**
-     * <code>bool HFFPEFBLBPC = 12;</code>
-     * @return The hFFPEFBLBPC.
-     */
-    @java.lang.Override
-    public boolean getHFFPEFBLBPC() {
-      return hFFPEFBLBPC_;
-    }
-
-    public static final int JHJBHFINKDK_FIELD_NUMBER = 11;
-    private boolean jHJBHFINKDK_ = false;
-    /**
-     * <code>bool JHJBHFINKDK = 11;</code>
-     * @return The jHJBHFINKDK.
-     */
-    @java.lang.Override
-    public boolean getJHJBHFINKDK() {
-      return jHJBHFINKDK_;
-    }
-
-    public static final int CFNHGMLGPHP_FIELD_NUMBER = 13;
-    private boolean cFNHGMLGPHP_ = false;
-    /**
-     * <code>bool CFNHGMLGPHP = 13;</code>
-     * @return The cFNHGMLGPHP.
-     */
-    @java.lang.Override
-    public boolean getCFNHGMLGPHP() {
-      return cFNHGMLGPHP_;
+    public boolean getDisableAnim() {
+      return disableAnim_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -379,114 +383,114 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (iMMFFEBPCJM_ != 0) {
-        output.writeInt32(1, iMMFFEBPCJM_);
+      if (lFONALCJMNF_ != 0) {
+        output.writeInt32(1, lFONALCJMNF_);
       }
-      if (mEBKKKCNDAK_ != false) {
-        output.writeBool(2, mEBKKKCNDAK_);
+      if (kBPJGHLKJDI_ != false) {
+        output.writeBool(2, kBPJGHLKJDI_);
       }
-      if (entityId_ != 0) {
-        output.writeUInt32(3, entityId_);
+      if (useFocusSticky_ != false) {
+        output.writeBool(3, useFocusSticky_);
       }
-      if (pNELCGBOIFM_ != false) {
-        output.writeBool(4, pNELCGBOIFM_);
+      if (gIFEGOHMNBE_ != false) {
+        output.writeBool(4, gIFEGOHMNBE_);
       }
-      if (kHOIOJCHLNL_ != false) {
-        output.writeBool(5, kHOIOJCHLNL_);
+      if (useGyro_ != false) {
+        output.writeBool(5, useGyro_);
       }
-      if (fDCDPKDKNAL_ != false) {
-        output.writeBool(7, fDCDPKDKNAL_);
+      if (lCKBMGNGBHC_ != false) {
+        output.writeBool(6, lCKBMGNGBHC_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getFocusForward());
+        output.writeMessage(7, getFocusForward());
       }
-      if (jHJBHFINKDK_ != false) {
-        output.writeBool(11, jHJBHFINKDK_);
+      if (disableAimLayer_ != false) {
+        output.writeBool(8, disableAimLayer_);
       }
-      if (hFFPEFBLBPC_ != false) {
-        output.writeBool(12, hFFPEFBLBPC_);
+      if (fBEHAMGMKCG_ != false) {
+        output.writeBool(9, fBEHAMGMKCG_);
       }
-      if (cFNHGMLGPHP_ != false) {
-        output.writeBool(13, cFNHGMLGPHP_);
+      if (entityId_ != 0) {
+        output.writeUInt32(10, entityId_);
+      }
+      if (jIPCEDGLCDJ_ != false) {
+        output.writeBool(11, jIPCEDGLCDJ_);
+      }
+      if (mIGHDECAAIJ_ != false) {
+        output.writeBool(12, mIGHDECAAIJ_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(14, forwardType_);
+        output.writeEnum(13, forwardType_);
       }
-      if (cCDMIMGNCBM_ != false) {
-        output.writeBool(15, cCDMIMGNCBM_);
+      if (useAutoFocus_ != false) {
+        output.writeBool(14, useAutoFocus_);
       }
-      if (kLNNOPGOMKN_ != false) {
-        output.writeBool(20002, kLNNOPGOMKN_);
-      }
-      if (jLNKDGGPICE_ != false) {
-        output.writeBool(20005, jLNKDGGPICE_);
-      }
-      if (aDMFCLBHILF_ != false) {
-        output.writeBool(20006, aDMFCLBHILF_);
+      if (disableAnim_ != false) {
+        output.writeBool(15, disableAnim_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iMMFFEBPCJM_ != 0) {
+      if (lFONALCJMNF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, iMMFFEBPCJM_);
+          .computeInt32Size(1, lFONALCJMNF_);
       }
-      if (mEBKKKCNDAK_ != false) {
+      if (kBPJGHLKJDI_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, mEBKKKCNDAK_);
+          .computeBoolSize(2, kBPJGHLKJDI_);
       }
-      if (entityId_ != 0) {
+      if (useFocusSticky_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, entityId_);
+          .computeBoolSize(3, useFocusSticky_);
       }
-      if (pNELCGBOIFM_ != false) {
+      if (gIFEGOHMNBE_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, pNELCGBOIFM_);
+          .computeBoolSize(4, gIFEGOHMNBE_);
       }
-      if (kHOIOJCHLNL_ != false) {
+      if (useGyro_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, kHOIOJCHLNL_);
+          .computeBoolSize(5, useGyro_);
       }
-      if (fDCDPKDKNAL_ != false) {
+      if (lCKBMGNGBHC_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(7, fDCDPKDKNAL_);
+          .computeBoolSize(6, lCKBMGNGBHC_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getFocusForward());
+          .computeMessageSize(7, getFocusForward());
       }
-      if (jHJBHFINKDK_ != false) {
+      if (disableAimLayer_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(11, jHJBHFINKDK_);
+          .computeBoolSize(8, disableAimLayer_);
       }
-      if (hFFPEFBLBPC_ != false) {
+      if (fBEHAMGMKCG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, hFFPEFBLBPC_);
+          .computeBoolSize(9, fBEHAMGMKCG_);
       }
-      if (cFNHGMLGPHP_ != false) {
+      if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, cFNHGMLGPHP_);
+          .computeUInt32Size(10, entityId_);
+      }
+      if (jIPCEDGLCDJ_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, jIPCEDGLCDJ_);
+      }
+      if (mIGHDECAAIJ_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, mIGHDECAAIJ_);
       }
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(14, forwardType_);
+          .computeEnumSize(13, forwardType_);
       }
-      if (cCDMIMGNCBM_ != false) {
+      if (useAutoFocus_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(15, cCDMIMGNCBM_);
+          .computeBoolSize(14, useAutoFocus_);
       }
-      if (kLNNOPGOMKN_ != false) {
+      if (disableAnim_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, kLNNOPGOMKN_);
-      }
-      if (jLNKDGGPICE_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20005, jLNKDGGPICE_);
-      }
-      if (aDMFCLBHILF_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20006, aDMFCLBHILF_);
+          .computeBoolSize(15, disableAnim_);
       }
       return size;
     }
@@ -512,38 +516,38 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.EvtAvatarEnterFocusNotifyOuterClass.EvtAvatarEnterFocusNotify other = (emu.grasscutter.net.proto.EvtAvatarEnterFocusNotifyOuterClass.EvtAvatarEnterFocusNotify) obj;
 
+      if (getLFONALCJMNF()
+          != other.getLFONALCJMNF()) return false;
+      if (getKBPJGHLKJDI()
+          != other.getKBPJGHLKJDI()) return false;
+      if (getUseFocusSticky()
+          != other.getUseFocusSticky()) return false;
+      if (getGIFEGOHMNBE()
+          != other.getGIFEGOHMNBE()) return false;
+      if (getUseGyro()
+          != other.getUseGyro()) return false;
+      if (getLCKBMGNGBHC()
+          != other.getLCKBMGNGBHC()) return false;
       if (hasFocusForward() != other.hasFocusForward()) return false;
       if (hasFocusForward()) {
         if (!getFocusForward()
             .equals(other.getFocusForward())) return false;
       }
-      if (forwardType_ != other.forwardType_) return false;
-      if (getMEBKKKCNDAK()
-          != other.getMEBKKKCNDAK()) return false;
-      if (getPNELCGBOIFM()
-          != other.getPNELCGBOIFM()) return false;
-      if (getKLNNOPGOMKN()
-          != other.getKLNNOPGOMKN()) return false;
-      if (getIMMFFEBPCJM()
-          != other.getIMMFFEBPCJM()) return false;
+      if (getDisableAimLayer()
+          != other.getDisableAimLayer()) return false;
+      if (getFBEHAMGMKCG()
+          != other.getFBEHAMGMKCG()) return false;
       if (getEntityId()
           != other.getEntityId()) return false;
-      if (getCCDMIMGNCBM()
-          != other.getCCDMIMGNCBM()) return false;
-      if (getJLNKDGGPICE()
-          != other.getJLNKDGGPICE()) return false;
-      if (getADMFCLBHILF()
-          != other.getADMFCLBHILF()) return false;
-      if (getKHOIOJCHLNL()
-          != other.getKHOIOJCHLNL()) return false;
-      if (getFDCDPKDKNAL()
-          != other.getFDCDPKDKNAL()) return false;
-      if (getHFFPEFBLBPC()
-          != other.getHFFPEFBLBPC()) return false;
-      if (getJHJBHFINKDK()
-          != other.getJHJBHFINKDK()) return false;
-      if (getCFNHGMLGPHP()
-          != other.getCFNHGMLGPHP()) return false;
+      if (getJIPCEDGLCDJ()
+          != other.getJIPCEDGLCDJ()) return false;
+      if (getMIGHDECAAIJ()
+          != other.getMIGHDECAAIJ()) return false;
+      if (forwardType_ != other.forwardType_) return false;
+      if (getUseAutoFocus()
+          != other.getUseAutoFocus()) return false;
+      if (getDisableAnim()
+          != other.getDisableAnim()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -555,49 +559,49 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LFONALCJMNF_FIELD_NUMBER;
+      hash = (53 * hash) + getLFONALCJMNF();
+      hash = (37 * hash) + KBPJGHLKJDI_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getKBPJGHLKJDI());
+      hash = (37 * hash) + USE_FOCUS_STICKY_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getUseFocusSticky());
+      hash = (37 * hash) + GIFEGOHMNBE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getGIFEGOHMNBE());
+      hash = (37 * hash) + USE_GYRO_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getUseGyro());
+      hash = (37 * hash) + LCKBMGNGBHC_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getLCKBMGNGBHC());
       if (hasFocusForward()) {
         hash = (37 * hash) + FOCUS_FORWARD_FIELD_NUMBER;
         hash = (53 * hash) + getFocusForward().hashCode();
       }
-      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + forwardType_;
-      hash = (37 * hash) + MEBKKKCNDAK_FIELD_NUMBER;
+      hash = (37 * hash) + DISABLE_AIM_LAYER_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getMEBKKKCNDAK());
-      hash = (37 * hash) + PNELCGBOIFM_FIELD_NUMBER;
+          getDisableAimLayer());
+      hash = (37 * hash) + FBEHAMGMKCG_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getPNELCGBOIFM());
-      hash = (37 * hash) + KLNNOPGOMKN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getKLNNOPGOMKN());
-      hash = (37 * hash) + IMMFFEBPCJM_FIELD_NUMBER;
-      hash = (53 * hash) + getIMMFFEBPCJM();
+          getFBEHAMGMKCG());
       hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + CCDMIMGNCBM_FIELD_NUMBER;
+      hash = (37 * hash) + JIPCEDGLCDJ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCCDMIMGNCBM());
-      hash = (37 * hash) + JLNKDGGPICE_FIELD_NUMBER;
+          getJIPCEDGLCDJ());
+      hash = (37 * hash) + MIGHDECAAIJ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJLNKDGGPICE());
-      hash = (37 * hash) + ADMFCLBHILF_FIELD_NUMBER;
+          getMIGHDECAAIJ());
+      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + forwardType_;
+      hash = (37 * hash) + USE_AUTO_FOCUS_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getADMFCLBHILF());
-      hash = (37 * hash) + KHOIOJCHLNL_FIELD_NUMBER;
+          getUseAutoFocus());
+      hash = (37 * hash) + DISABLE_ANIM_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getKHOIOJCHLNL());
-      hash = (37 * hash) + FDCDPKDKNAL_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getFDCDPKDKNAL());
-      hash = (37 * hash) + HFFPEFBLBPC_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getHFFPEFBLBPC());
-      hash = (37 * hash) + JHJBHFINKDK_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getJHJBHFINKDK());
-      hash = (37 * hash) + CFNHGMLGPHP_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCFNHGMLGPHP());
+          getDisableAnim());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -696,6 +700,10 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1477
+     * </pre>
+     *
      * Protobuf type {@code EvtAvatarEnterFocusNotify}
      */
     public static final class Builder extends
@@ -735,25 +743,25 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        lFONALCJMNF_ = 0;
+        kBPJGHLKJDI_ = false;
+        useFocusSticky_ = false;
+        gIFEGOHMNBE_ = false;
+        useGyro_ = false;
+        lCKBMGNGBHC_ = false;
         focusForward_ = null;
         if (focusForwardBuilder_ != null) {
           focusForwardBuilder_.dispose();
           focusForwardBuilder_ = null;
         }
-        forwardType_ = 0;
-        mEBKKKCNDAK_ = false;
-        pNELCGBOIFM_ = false;
-        kLNNOPGOMKN_ = false;
-        iMMFFEBPCJM_ = 0;
+        disableAimLayer_ = false;
+        fBEHAMGMKCG_ = false;
         entityId_ = 0;
-        cCDMIMGNCBM_ = false;
-        jLNKDGGPICE_ = false;
-        aDMFCLBHILF_ = false;
-        kHOIOJCHLNL_ = false;
-        fDCDPKDKNAL_ = false;
-        hFFPEFBLBPC_ = false;
-        jHJBHFINKDK_ = false;
-        cFNHGMLGPHP_ = false;
+        jIPCEDGLCDJ_ = false;
+        mIGHDECAAIJ_ = false;
+        forwardType_ = 0;
+        useAutoFocus_ = false;
+        disableAnim_ = false;
         return this;
       }
 
@@ -787,54 +795,54 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
 
       private void buildPartial0(emu.grasscutter.net.proto.EvtAvatarEnterFocusNotifyOuterClass.EvtAvatarEnterFocusNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.lFONALCJMNF_ = lFONALCJMNF_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.kBPJGHLKJDI_ = kBPJGHLKJDI_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.useFocusSticky_ = useFocusSticky_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.gIFEGOHMNBE_ = gIFEGOHMNBE_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.useGyro_ = useGyro_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.lCKBMGNGBHC_ = lCKBMGNGBHC_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.focusForward_ = focusForwardBuilder_ == null
               ? focusForward_
               : focusForwardBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.forwardType_ = forwardType_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mEBKKKCNDAK_ = mEBKKKCNDAK_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.pNELCGBOIFM_ = pNELCGBOIFM_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.kLNNOPGOMKN_ = kLNNOPGOMKN_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.iMMFFEBPCJM_ = iMMFFEBPCJM_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.entityId_ = entityId_;
-        }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.cCDMIMGNCBM_ = cCDMIMGNCBM_;
+          result.disableAimLayer_ = disableAimLayer_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.jLNKDGGPICE_ = jLNKDGGPICE_;
+          result.fBEHAMGMKCG_ = fBEHAMGMKCG_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.aDMFCLBHILF_ = aDMFCLBHILF_;
+          result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.kHOIOJCHLNL_ = kHOIOJCHLNL_;
+          result.jIPCEDGLCDJ_ = jIPCEDGLCDJ_;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.fDCDPKDKNAL_ = fDCDPKDKNAL_;
+          result.mIGHDECAAIJ_ = mIGHDECAAIJ_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.hFFPEFBLBPC_ = hFFPEFBLBPC_;
+          result.forwardType_ = forwardType_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.jHJBHFINKDK_ = jHJBHFINKDK_;
+          result.useAutoFocus_ = useAutoFocus_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.cFNHGMLGPHP_ = cFNHGMLGPHP_;
+          result.disableAnim_ = disableAnim_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -851,50 +859,50 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EvtAvatarEnterFocusNotifyOuterClass.EvtAvatarEnterFocusNotify other) {
         if (other == emu.grasscutter.net.proto.EvtAvatarEnterFocusNotifyOuterClass.EvtAvatarEnterFocusNotify.getDefaultInstance()) return this;
+        if (other.getLFONALCJMNF() != 0) {
+          setLFONALCJMNF(other.getLFONALCJMNF());
+        }
+        if (other.getKBPJGHLKJDI() != false) {
+          setKBPJGHLKJDI(other.getKBPJGHLKJDI());
+        }
+        if (other.getUseFocusSticky() != false) {
+          setUseFocusSticky(other.getUseFocusSticky());
+        }
+        if (other.getGIFEGOHMNBE() != false) {
+          setGIFEGOHMNBE(other.getGIFEGOHMNBE());
+        }
+        if (other.getUseGyro() != false) {
+          setUseGyro(other.getUseGyro());
+        }
+        if (other.getLCKBMGNGBHC() != false) {
+          setLCKBMGNGBHC(other.getLCKBMGNGBHC());
+        }
         if (other.hasFocusForward()) {
           mergeFocusForward(other.getFocusForward());
         }
-        if (other.forwardType_ != 0) {
-          setForwardTypeValue(other.getForwardTypeValue());
+        if (other.getDisableAimLayer() != false) {
+          setDisableAimLayer(other.getDisableAimLayer());
         }
-        if (other.getMEBKKKCNDAK() != false) {
-          setMEBKKKCNDAK(other.getMEBKKKCNDAK());
-        }
-        if (other.getPNELCGBOIFM() != false) {
-          setPNELCGBOIFM(other.getPNELCGBOIFM());
-        }
-        if (other.getKLNNOPGOMKN() != false) {
-          setKLNNOPGOMKN(other.getKLNNOPGOMKN());
-        }
-        if (other.getIMMFFEBPCJM() != 0) {
-          setIMMFFEBPCJM(other.getIMMFFEBPCJM());
+        if (other.getFBEHAMGMKCG() != false) {
+          setFBEHAMGMKCG(other.getFBEHAMGMKCG());
         }
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
         }
-        if (other.getCCDMIMGNCBM() != false) {
-          setCCDMIMGNCBM(other.getCCDMIMGNCBM());
+        if (other.getJIPCEDGLCDJ() != false) {
+          setJIPCEDGLCDJ(other.getJIPCEDGLCDJ());
         }
-        if (other.getJLNKDGGPICE() != false) {
-          setJLNKDGGPICE(other.getJLNKDGGPICE());
+        if (other.getMIGHDECAAIJ() != false) {
+          setMIGHDECAAIJ(other.getMIGHDECAAIJ());
         }
-        if (other.getADMFCLBHILF() != false) {
-          setADMFCLBHILF(other.getADMFCLBHILF());
+        if (other.forwardType_ != 0) {
+          setForwardTypeValue(other.getForwardTypeValue());
         }
-        if (other.getKHOIOJCHLNL() != false) {
-          setKHOIOJCHLNL(other.getKHOIOJCHLNL());
+        if (other.getUseAutoFocus() != false) {
+          setUseAutoFocus(other.getUseAutoFocus());
         }
-        if (other.getFDCDPKDKNAL() != false) {
-          setFDCDPKDKNAL(other.getFDCDPKDKNAL());
-        }
-        if (other.getHFFPEFBLBPC() != false) {
-          setHFFPEFBLBPC(other.getHFFPEFBLBPC());
-        }
-        if (other.getJHJBHFINKDK() != false) {
-          setJHJBHFINKDK(other.getJHJBHFINKDK());
-        }
-        if (other.getCFNHGMLGPHP() != false) {
-          setCFNHGMLGPHP(other.getCFNHGMLGPHP());
+        if (other.getDisableAnim() != false) {
+          setDisableAnim(other.getDisableAnim());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -921,82 +929,82 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
                 done = true;
                 break;
               case 8: {
-                iMMFFEBPCJM_ = input.readInt32();
-                bitField0_ |= 0x00000020;
+                lFONALCJMNF_ = input.readInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                mEBKKKCNDAK_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                kBPJGHLKJDI_ = input.readBool();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                useFocusSticky_ = input.readBool();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
-                pNELCGBOIFM_ = input.readBool();
+                gIFEGOHMNBE_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
-                kHOIOJCHLNL_ = input.readBool();
-                bitField0_ |= 0x00000400;
+                useGyro_ = input.readBool();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
-              case 56: {
-                fDCDPKDKNAL_ = input.readBool();
-                bitField0_ |= 0x00000800;
+              case 48: {
+                lCKBMGNGBHC_ = input.readBool();
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 56
-              case 82: {
+              } // case 48
+              case 58: {
                 input.readMessage(
                     internalGetFocusForwardFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 82
+              } // case 58
+              case 64: {
+                disableAimLayer_ = input.readBool();
+                bitField0_ |= 0x00000080;
+                break;
+              } // case 64
+              case 72: {
+                fBEHAMGMKCG_ = input.readBool();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 72
+              case 80: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 80
               case 88: {
-                jHJBHFINKDK_ = input.readBool();
-                bitField0_ |= 0x00002000;
+                jIPCEDGLCDJ_ = input.readBool();
+                bitField0_ |= 0x00000400;
                 break;
               } // case 88
               case 96: {
-                hFFPEFBLBPC_ = input.readBool();
-                bitField0_ |= 0x00001000;
+                mIGHDECAAIJ_ = input.readBool();
+                bitField0_ |= 0x00000800;
                 break;
               } // case 96
               case 104: {
-                cFNHGMLGPHP_ = input.readBool();
-                bitField0_ |= 0x00004000;
+                forwardType_ = input.readEnum();
+                bitField0_ |= 0x00001000;
                 break;
               } // case 104
               case 112: {
-                forwardType_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+                useAutoFocus_ = input.readBool();
+                bitField0_ |= 0x00002000;
                 break;
               } // case 112
               case 120: {
-                cCDMIMGNCBM_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                disableAnim_ = input.readBool();
+                bitField0_ |= 0x00004000;
                 break;
               } // case 120
-              case 160016: {
-                kLNNOPGOMKN_ = input.readBool();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160016
-              case 160040: {
-                jLNKDGGPICE_ = input.readBool();
-                bitField0_ |= 0x00000100;
-                break;
-              } // case 160040
-              case 160048: {
-                aDMFCLBHILF_ = input.readBool();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 160048
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1014,18 +1022,210 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
       }
       private int bitField0_;
 
+      private int lFONALCJMNF_ ;
+      /**
+       * <code>int32 LFONALCJMNF = 1;</code>
+       * @return The lFONALCJMNF.
+       */
+      @java.lang.Override
+      public int getLFONALCJMNF() {
+        return lFONALCJMNF_;
+      }
+      /**
+       * <code>int32 LFONALCJMNF = 1;</code>
+       * @param value The lFONALCJMNF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLFONALCJMNF(int value) {
+
+        lFONALCJMNF_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 LFONALCJMNF = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLFONALCJMNF() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        lFONALCJMNF_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean kBPJGHLKJDI_ ;
+      /**
+       * <code>bool KBPJGHLKJDI = 2;</code>
+       * @return The kBPJGHLKJDI.
+       */
+      @java.lang.Override
+      public boolean getKBPJGHLKJDI() {
+        return kBPJGHLKJDI_;
+      }
+      /**
+       * <code>bool KBPJGHLKJDI = 2;</code>
+       * @param value The kBPJGHLKJDI to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKBPJGHLKJDI(boolean value) {
+
+        kBPJGHLKJDI_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool KBPJGHLKJDI = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKBPJGHLKJDI() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        kBPJGHLKJDI_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean useFocusSticky_ ;
+      /**
+       * <code>bool use_focus_sticky = 3;</code>
+       * @return The useFocusSticky.
+       */
+      @java.lang.Override
+      public boolean getUseFocusSticky() {
+        return useFocusSticky_;
+      }
+      /**
+       * <code>bool use_focus_sticky = 3;</code>
+       * @param value The useFocusSticky to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUseFocusSticky(boolean value) {
+
+        useFocusSticky_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool use_focus_sticky = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUseFocusSticky() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        useFocusSticky_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean gIFEGOHMNBE_ ;
+      /**
+       * <code>bool GIFEGOHMNBE = 4;</code>
+       * @return The gIFEGOHMNBE.
+       */
+      @java.lang.Override
+      public boolean getGIFEGOHMNBE() {
+        return gIFEGOHMNBE_;
+      }
+      /**
+       * <code>bool GIFEGOHMNBE = 4;</code>
+       * @param value The gIFEGOHMNBE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGIFEGOHMNBE(boolean value) {
+
+        gIFEGOHMNBE_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool GIFEGOHMNBE = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGIFEGOHMNBE() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        gIFEGOHMNBE_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean useGyro_ ;
+      /**
+       * <code>bool use_gyro = 5;</code>
+       * @return The useGyro.
+       */
+      @java.lang.Override
+      public boolean getUseGyro() {
+        return useGyro_;
+      }
+      /**
+       * <code>bool use_gyro = 5;</code>
+       * @param value The useGyro to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUseGyro(boolean value) {
+
+        useGyro_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool use_gyro = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUseGyro() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        useGyro_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean lCKBMGNGBHC_ ;
+      /**
+       * <code>bool LCKBMGNGBHC = 6;</code>
+       * @return The lCKBMGNGBHC.
+       */
+      @java.lang.Override
+      public boolean getLCKBMGNGBHC() {
+        return lCKBMGNGBHC_;
+      }
+      /**
+       * <code>bool LCKBMGNGBHC = 6;</code>
+       * @param value The lCKBMGNGBHC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLCKBMGNGBHC(boolean value) {
+
+        lCKBMGNGBHC_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool LCKBMGNGBHC = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLCKBMGNGBHC() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        lCKBMGNGBHC_ = false;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector focusForward_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> focusForwardBuilder_;
       /**
-       * <code>.Vector focus_forward = 10;</code>
+       * <code>.Vector focus_forward = 7;</code>
        * @return Whether the focusForward field is set.
        */
       public boolean hasFocusForward() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000040) != 0);
       }
       /**
-       * <code>.Vector focus_forward = 10;</code>
+       * <code>.Vector focus_forward = 7;</code>
        * @return The focusForward.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getFocusForward() {
@@ -1036,7 +1236,7 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.Vector focus_forward = 10;</code>
+       * <code>.Vector focus_forward = 7;</code>
        */
       public Builder setFocusForward(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (focusForwardBuilder_ == null) {
@@ -1045,12 +1245,12 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
         } else {
           focusForwardBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector focus_forward = 10;</code>
+       * <code>.Vector focus_forward = 7;</code>
        */
       public Builder setFocusForward(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -1059,16 +1259,16 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
         } else {
           focusForwardBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector focus_forward = 10;</code>
+       * <code>.Vector focus_forward = 7;</code>
        */
       public Builder mergeFocusForward(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (focusForwardBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000040) != 0) &&
             focusForward_ != null &&
             focusForward_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getFocusForwardBuilder().mergeFrom(value);
@@ -1079,16 +1279,16 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
           focusForwardBuilder_.mergeFrom(value);
         }
         if (focusForward_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000040;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector focus_forward = 10;</code>
+       * <code>.Vector focus_forward = 7;</code>
        */
       public Builder clearFocusForward() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000040);
         focusForward_ = null;
         if (focusForwardBuilder_ != null) {
           focusForwardBuilder_.dispose();
@@ -1098,15 +1298,15 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.Vector focus_forward = 10;</code>
+       * <code>.Vector focus_forward = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getFocusForwardBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000040;
         onChanged();
         return internalGetFocusForwardFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector focus_forward = 10;</code>
+       * <code>.Vector focus_forward = 7;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getFocusForwardOrBuilder() {
         if (focusForwardBuilder_ != null) {
@@ -1117,7 +1317,7 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.Vector focus_forward = 10;</code>
+       * <code>.Vector focus_forward = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -1133,27 +1333,187 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
         return focusForwardBuilder_;
       }
 
+      private boolean disableAimLayer_ ;
+      /**
+       * <code>bool disable_aim_layer = 8;</code>
+       * @return The disableAimLayer.
+       */
+      @java.lang.Override
+      public boolean getDisableAimLayer() {
+        return disableAimLayer_;
+      }
+      /**
+       * <code>bool disable_aim_layer = 8;</code>
+       * @param value The disableAimLayer to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDisableAimLayer(boolean value) {
+
+        disableAimLayer_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool disable_aim_layer = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDisableAimLayer() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        disableAimLayer_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean fBEHAMGMKCG_ ;
+      /**
+       * <code>bool FBEHAMGMKCG = 9;</code>
+       * @return The fBEHAMGMKCG.
+       */
+      @java.lang.Override
+      public boolean getFBEHAMGMKCG() {
+        return fBEHAMGMKCG_;
+      }
+      /**
+       * <code>bool FBEHAMGMKCG = 9;</code>
+       * @param value The fBEHAMGMKCG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFBEHAMGMKCG(boolean value) {
+
+        fBEHAMGMKCG_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool FBEHAMGMKCG = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFBEHAMGMKCG() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        fBEHAMGMKCG_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 10;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 10;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean jIPCEDGLCDJ_ ;
+      /**
+       * <code>bool JIPCEDGLCDJ = 11;</code>
+       * @return The jIPCEDGLCDJ.
+       */
+      @java.lang.Override
+      public boolean getJIPCEDGLCDJ() {
+        return jIPCEDGLCDJ_;
+      }
+      /**
+       * <code>bool JIPCEDGLCDJ = 11;</code>
+       * @param value The jIPCEDGLCDJ to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJIPCEDGLCDJ(boolean value) {
+
+        jIPCEDGLCDJ_ = value;
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool JIPCEDGLCDJ = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJIPCEDGLCDJ() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        jIPCEDGLCDJ_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean mIGHDECAAIJ_ ;
+      /**
+       * <code>bool MIGHDECAAIJ = 12;</code>
+       * @return The mIGHDECAAIJ.
+       */
+      @java.lang.Override
+      public boolean getMIGHDECAAIJ() {
+        return mIGHDECAAIJ_;
+      }
+      /**
+       * <code>bool MIGHDECAAIJ = 12;</code>
+       * @param value The mIGHDECAAIJ to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMIGHDECAAIJ(boolean value) {
+
+        mIGHDECAAIJ_ = value;
+        bitField0_ |= 0x00000800;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool MIGHDECAAIJ = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMIGHDECAAIJ() {
+        bitField0_ = (bitField0_ & ~0x00000800);
+        mIGHDECAAIJ_ = false;
+        onChanged();
+        return this;
+      }
+
       private int forwardType_ = 0;
       /**
-       * <code>.ForwardType forward_type = 14;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @return The enum numeric value on the wire for forwardType.
        */
       @java.lang.Override public int getForwardTypeValue() {
         return forwardType_;
       }
       /**
-       * <code>.ForwardType forward_type = 14;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @param value The enum numeric value on the wire for forwardType to set.
        * @return This builder for chaining.
        */
       public Builder setForwardTypeValue(int value) {
         forwardType_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 14;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @return The forwardType.
        */
       @java.lang.Override
@@ -1162,441 +1522,89 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
         return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.ForwardType forward_type = 14;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @param value The forwardType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
       public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00001000;
         forwardType_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.ForwardType forward_type = 14;</code>
+       * <code>.ForwardType forward_type = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearForwardType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00001000);
         forwardType_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean mEBKKKCNDAK_ ;
+      private boolean useAutoFocus_ ;
       /**
-       * <code>bool MEBKKKCNDAK = 2;</code>
-       * @return The mEBKKKCNDAK.
+       * <code>bool use_auto_focus = 14;</code>
+       * @return The useAutoFocus.
        */
       @java.lang.Override
-      public boolean getMEBKKKCNDAK() {
-        return mEBKKKCNDAK_;
+      public boolean getUseAutoFocus() {
+        return useAutoFocus_;
       }
       /**
-       * <code>bool MEBKKKCNDAK = 2;</code>
-       * @param value The mEBKKKCNDAK to set.
+       * <code>bool use_auto_focus = 14;</code>
+       * @param value The useAutoFocus to set.
        * @return This builder for chaining.
        */
-      public Builder setMEBKKKCNDAK(boolean value) {
+      public Builder setUseAutoFocus(boolean value) {
 
-        mEBKKKCNDAK_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool MEBKKKCNDAK = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMEBKKKCNDAK() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        mEBKKKCNDAK_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean pNELCGBOIFM_ ;
-      /**
-       * <code>bool PNELCGBOIFM = 4;</code>
-       * @return The pNELCGBOIFM.
-       */
-      @java.lang.Override
-      public boolean getPNELCGBOIFM() {
-        return pNELCGBOIFM_;
-      }
-      /**
-       * <code>bool PNELCGBOIFM = 4;</code>
-       * @param value The pNELCGBOIFM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPNELCGBOIFM(boolean value) {
-
-        pNELCGBOIFM_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool PNELCGBOIFM = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPNELCGBOIFM() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        pNELCGBOIFM_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean kLNNOPGOMKN_ ;
-      /**
-       * <code>bool KLNNOPGOMKN = 20002;</code>
-       * @return The kLNNOPGOMKN.
-       */
-      @java.lang.Override
-      public boolean getKLNNOPGOMKN() {
-        return kLNNOPGOMKN_;
-      }
-      /**
-       * <code>bool KLNNOPGOMKN = 20002;</code>
-       * @param value The kLNNOPGOMKN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKLNNOPGOMKN(boolean value) {
-
-        kLNNOPGOMKN_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool KLNNOPGOMKN = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKLNNOPGOMKN() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        kLNNOPGOMKN_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int iMMFFEBPCJM_ ;
-      /**
-       * <code>int32 IMMFFEBPCJM = 1;</code>
-       * @return The iMMFFEBPCJM.
-       */
-      @java.lang.Override
-      public int getIMMFFEBPCJM() {
-        return iMMFFEBPCJM_;
-      }
-      /**
-       * <code>int32 IMMFFEBPCJM = 1;</code>
-       * @param value The iMMFFEBPCJM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIMMFFEBPCJM(int value) {
-
-        iMMFFEBPCJM_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 IMMFFEBPCJM = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIMMFFEBPCJM() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        iMMFFEBPCJM_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 3;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 3;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean cCDMIMGNCBM_ ;
-      /**
-       * <code>bool CCDMIMGNCBM = 15;</code>
-       * @return The cCDMIMGNCBM.
-       */
-      @java.lang.Override
-      public boolean getCCDMIMGNCBM() {
-        return cCDMIMGNCBM_;
-      }
-      /**
-       * <code>bool CCDMIMGNCBM = 15;</code>
-       * @param value The cCDMIMGNCBM to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCCDMIMGNCBM(boolean value) {
-
-        cCDMIMGNCBM_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool CCDMIMGNCBM = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCCDMIMGNCBM() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        cCDMIMGNCBM_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean jLNKDGGPICE_ ;
-      /**
-       * <code>bool JLNKDGGPICE = 20005;</code>
-       * @return The jLNKDGGPICE.
-       */
-      @java.lang.Override
-      public boolean getJLNKDGGPICE() {
-        return jLNKDGGPICE_;
-      }
-      /**
-       * <code>bool JLNKDGGPICE = 20005;</code>
-       * @param value The jLNKDGGPICE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJLNKDGGPICE(boolean value) {
-
-        jLNKDGGPICE_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool JLNKDGGPICE = 20005;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearJLNKDGGPICE() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        jLNKDGGPICE_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean aDMFCLBHILF_ ;
-      /**
-       * <code>bool ADMFCLBHILF = 20006;</code>
-       * @return The aDMFCLBHILF.
-       */
-      @java.lang.Override
-      public boolean getADMFCLBHILF() {
-        return aDMFCLBHILF_;
-      }
-      /**
-       * <code>bool ADMFCLBHILF = 20006;</code>
-       * @param value The aDMFCLBHILF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setADMFCLBHILF(boolean value) {
-
-        aDMFCLBHILF_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool ADMFCLBHILF = 20006;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearADMFCLBHILF() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        aDMFCLBHILF_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean kHOIOJCHLNL_ ;
-      /**
-       * <code>bool KHOIOJCHLNL = 5;</code>
-       * @return The kHOIOJCHLNL.
-       */
-      @java.lang.Override
-      public boolean getKHOIOJCHLNL() {
-        return kHOIOJCHLNL_;
-      }
-      /**
-       * <code>bool KHOIOJCHLNL = 5;</code>
-       * @param value The kHOIOJCHLNL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKHOIOJCHLNL(boolean value) {
-
-        kHOIOJCHLNL_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool KHOIOJCHLNL = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKHOIOJCHLNL() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        kHOIOJCHLNL_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean fDCDPKDKNAL_ ;
-      /**
-       * <code>bool FDCDPKDKNAL = 7;</code>
-       * @return The fDCDPKDKNAL.
-       */
-      @java.lang.Override
-      public boolean getFDCDPKDKNAL() {
-        return fDCDPKDKNAL_;
-      }
-      /**
-       * <code>bool FDCDPKDKNAL = 7;</code>
-       * @param value The fDCDPKDKNAL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFDCDPKDKNAL(boolean value) {
-
-        fDCDPKDKNAL_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool FDCDPKDKNAL = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFDCDPKDKNAL() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        fDCDPKDKNAL_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean hFFPEFBLBPC_ ;
-      /**
-       * <code>bool HFFPEFBLBPC = 12;</code>
-       * @return The hFFPEFBLBPC.
-       */
-      @java.lang.Override
-      public boolean getHFFPEFBLBPC() {
-        return hFFPEFBLBPC_;
-      }
-      /**
-       * <code>bool HFFPEFBLBPC = 12;</code>
-       * @param value The hFFPEFBLBPC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHFFPEFBLBPC(boolean value) {
-
-        hFFPEFBLBPC_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool HFFPEFBLBPC = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHFFPEFBLBPC() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        hFFPEFBLBPC_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean jHJBHFINKDK_ ;
-      /**
-       * <code>bool JHJBHFINKDK = 11;</code>
-       * @return The jHJBHFINKDK.
-       */
-      @java.lang.Override
-      public boolean getJHJBHFINKDK() {
-        return jHJBHFINKDK_;
-      }
-      /**
-       * <code>bool JHJBHFINKDK = 11;</code>
-       * @param value The jHJBHFINKDK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJHJBHFINKDK(boolean value) {
-
-        jHJBHFINKDK_ = value;
+        useAutoFocus_ = value;
         bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool JHJBHFINKDK = 11;</code>
+       * <code>bool use_auto_focus = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJHJBHFINKDK() {
+      public Builder clearUseAutoFocus() {
         bitField0_ = (bitField0_ & ~0x00002000);
-        jHJBHFINKDK_ = false;
+        useAutoFocus_ = false;
         onChanged();
         return this;
       }
 
-      private boolean cFNHGMLGPHP_ ;
+      private boolean disableAnim_ ;
       /**
-       * <code>bool CFNHGMLGPHP = 13;</code>
-       * @return The cFNHGMLGPHP.
+       * <code>bool disable_anim = 15;</code>
+       * @return The disableAnim.
        */
       @java.lang.Override
-      public boolean getCFNHGMLGPHP() {
-        return cFNHGMLGPHP_;
+      public boolean getDisableAnim() {
+        return disableAnim_;
       }
       /**
-       * <code>bool CFNHGMLGPHP = 13;</code>
-       * @param value The cFNHGMLGPHP to set.
+       * <code>bool disable_anim = 15;</code>
+       * @param value The disableAnim to set.
        * @return This builder for chaining.
        */
-      public Builder setCFNHGMLGPHP(boolean value) {
+      public Builder setDisableAnim(boolean value) {
 
-        cFNHGMLGPHP_ = value;
+        disableAnim_ = value;
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool CFNHGMLGPHP = 13;</code>
+       * <code>bool disable_anim = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCFNHGMLGPHP() {
+      public Builder clearDisableAnim() {
         bitField0_ = (bitField0_ & ~0x00004000);
-        cFNHGMLGPHP_ = false;
+        disableAnim_ = false;
         onChanged();
         return this;
       }
@@ -1667,17 +1675,18 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037EvtAvatarEnterFocusNotify.proto\032\021Forwa" +
-      "rdType.proto\032\014Vector.proto\"\364\002\n\031EvtAvatar" +
-      "EnterFocusNotify\022\036\n\rfocus_forward\030\n \001(\0132" +
-      "\007.Vector\022\"\n\014forward_type\030\016 \001(\0162\014.Forward" +
-      "Type\022\023\n\013MEBKKKCNDAK\030\002 \001(\010\022\023\n\013PNELCGBOIFM" +
-      "\030\004 \001(\010\022\025\n\013KLNNOPGOMKN\030\242\234\001 \001(\010\022\023\n\013IMMFFEB" +
-      "PCJM\030\001 \001(\005\022\021\n\tentity_id\030\003 \001(\r\022\023\n\013CCDMIMG" +
-      "NCBM\030\017 \001(\010\022\025\n\013JLNKDGGPICE\030\245\234\001 \001(\010\022\025\n\013ADM" +
-      "FCLBHILF\030\246\234\001 \001(\010\022\023\n\013KHOIOJCHLNL\030\005 \001(\010\022\023\n" +
-      "\013FDCDPKDKNAL\030\007 \001(\010\022\023\n\013HFFPEFBLBPC\030\014 \001(\010\022" +
-      "\023\n\013JHJBHFINKDK\030\013 \001(\010\022\023\n\013CFNHGMLGPHP\030\r \001(" +
-      "\010B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "rdType.proto\032\014Vector.proto\"\372\002\n\031EvtAvatar" +
+      "EnterFocusNotify\022\023\n\013LFONALCJMNF\030\001 \001(\005\022\023\n" +
+      "\013KBPJGHLKJDI\030\002 \001(\010\022\030\n\020use_focus_sticky\030\003" +
+      " \001(\010\022\023\n\013GIFEGOHMNBE\030\004 \001(\010\022\020\n\010use_gyro\030\005 " +
+      "\001(\010\022\023\n\013LCKBMGNGBHC\030\006 \001(\010\022\036\n\rfocus_forwar" +
+      "d\030\007 \001(\0132\007.Vector\022\031\n\021disable_aim_layer\030\010 " +
+      "\001(\010\022\023\n\013FBEHAMGMKCG\030\t \001(\010\022\021\n\tentity_id\030\n " +
+      "\001(\r\022\023\n\013JIPCEDGLCDJ\030\013 \001(\010\022\023\n\013MIGHDECAAIJ\030" +
+      "\014 \001(\010\022\"\n\014forward_type\030\r \001(\0162\014.ForwardTyp" +
+      "e\022\026\n\016use_auto_focus\030\016 \001(\010\022\024\n\014disable_ani" +
+      "m\030\017 \001(\010B\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1690,7 +1699,7 @@ public final class EvtAvatarEnterFocusNotifyOuterClass extends com.google.protob
     internal_static_EvtAvatarEnterFocusNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EvtAvatarEnterFocusNotify_descriptor,
-        new java.lang.String[] { "FocusForward", "ForwardType", "MEBKKKCNDAK", "PNELCGBOIFM", "KLNNOPGOMKN", "IMMFFEBPCJM", "EntityId", "CCDMIMGNCBM", "JLNKDGGPICE", "ADMFCLBHILF", "KHOIOJCHLNL", "FDCDPKDKNAL", "HFFPEFBLBPC", "JHJBHFINKDK", "CFNHGMLGPHP", });
+        new java.lang.String[] { "LFONALCJMNF", "KBPJGHLKJDI", "UseFocusSticky", "GIFEGOHMNBE", "UseGyro", "LCKBMGNGBHC", "FocusForward", "DisableAimLayer", "FBEHAMGMKCG", "EntityId", "JIPCEDGLCDJ", "MIGHDECAAIJ", "ForwardType", "UseAutoFocus", "DisableAnim", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ForwardTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();

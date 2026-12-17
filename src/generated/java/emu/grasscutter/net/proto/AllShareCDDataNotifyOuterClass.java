@@ -31,11 +31,11 @@ public final class AllShareCDDataNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
      */
     int getShareCdInfoMapCount();
     /**
-     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
      */
     boolean containsShareCdInfoMap(
         int key);
@@ -46,12 +46,12 @@ public final class AllShareCDDataNotifyOuterClass extends com.google.protobuf.Ge
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo>
     getShareCdInfoMap();
     /**
-     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
      */
     java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo>
     getShareCdInfoMapMap();
     /**
-     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
      */
     /* nullable */
 emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo getShareCdInfoMapOrDefault(
@@ -59,18 +59,22 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo getShareCdInfoMapOrD
         /* nullable */
 emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue);
     /**
-     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
      */
     emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo getShareCdInfoMapOrThrow(
         int key);
 
     /**
-     * <code>bool is_all = 8;</code>
+     * <code>bool is_all = 3;</code>
      * @return The isAll.
      */
     boolean getIsAll();
   }
   /**
+   * <pre>
+   * CmdId: 25871
+   * </pre>
+   *
    * Protobuf type {@code AllShareCDDataNotify}
    */
   public static final class AllShareCDDataNotify extends
@@ -109,7 +113,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue);
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 1:
+        case 2:
           return internalGetShareCdInfoMap();
         default:
           throw new RuntimeException(
@@ -124,7 +128,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue);
               emu.grasscutter.net.proto.AllShareCDDataNotifyOuterClass.AllShareCDDataNotify.class, emu.grasscutter.net.proto.AllShareCDDataNotifyOuterClass.AllShareCDDataNotify.Builder.class);
     }
 
-    public static final int SHARE_CD_INFO_MAP_FIELD_NUMBER = 1;
+    public static final int SHARE_CD_INFO_MAP_FIELD_NUMBER = 2;
     private static final class ShareCdInfoMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo> defaultEntry =
@@ -151,7 +155,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue);
       return internalGetShareCdInfoMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
      */
     @java.lang.Override
     public boolean containsShareCdInfoMap(
@@ -168,14 +172,14 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue);
       return getShareCdInfoMapMap();
     }
     /**
-     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo> getShareCdInfoMapMap() {
       return internalGetShareCdInfoMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
      */
     @java.lang.Override
     public /* nullable */
@@ -189,7 +193,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+     * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo getShareCdInfoMapOrThrow(
@@ -203,10 +207,10 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
       return map.get(key);
     }
 
-    public static final int IS_ALL_FIELD_NUMBER = 8;
+    public static final int IS_ALL_FIELD_NUMBER = 3;
     private boolean isAll_ = false;
     /**
-     * <code>bool is_all = 8;</code>
+     * <code>bool is_all = 3;</code>
      * @return The isAll.
      */
     @java.lang.Override
@@ -233,9 +237,9 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
           output,
           internalGetShareCdInfoMap(),
           ShareCdInfoMapDefaultEntryHolder.defaultEntry,
-          1);
+          2);
       if (isAll_ != false) {
-        output.writeBool(8, isAll_);
+        output.writeBool(3, isAll_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -249,11 +253,11 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(1, shareCdInfoMap__);
+            .computeMessageSize(2, shareCdInfoMap__);
       }
       if (isAll_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, isAll_);
+          .computeBoolSize(3, isAll_);
       }
       return size;
     }
@@ -399,6 +403,10 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25871
+     * </pre>
+     *
      * Protobuf type {@code AllShareCDDataNotify}
      */
     public static final class Builder extends
@@ -414,7 +422,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 1:
+          case 2:
             return internalGetShareCdInfoMap();
           default:
             throw new RuntimeException(
@@ -425,7 +433,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 1:
+          case 2:
             return internalGetMutableShareCdInfoMap();
           default:
             throw new RuntimeException(
@@ -539,7 +547,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 18: {
                 com.google.protobuf.MapEntry<java.lang.Integer, emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo>
                 shareCdInfoMap__ = input.readMessage(
                     ShareCdInfoMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -547,12 +555,12 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
                     shareCdInfoMap__.getKey(), shareCdInfoMap__.getValue());
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 10
-              case 64: {
+              } // case 18
+              case 24: {
                 isAll_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -606,7 +614,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
         return internalGetShareCdInfoMap().ensureBuilderMap().size();
       }
       /**
-       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
        */
       @java.lang.Override
       public boolean containsShareCdInfoMap(
@@ -623,14 +631,14 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
         return getShareCdInfoMapMap();
       }
       /**
-       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo> getShareCdInfoMapMap() {
         return internalGetShareCdInfoMap().getImmutableMap();
       }
       /**
-       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
        */
       @java.lang.Override
       public /* nullable */
@@ -643,7 +651,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
         return map.containsKey(key) ? shareCdInfoMapConverter.build(map.get(key)) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo getShareCdInfoMapOrThrow(
@@ -661,7 +669,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
        */
       public Builder removeShareCdInfoMap(
           int key) {
@@ -680,7 +688,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
         return internalGetMutableShareCdInfoMap().ensureMessageMap();
       }
       /**
-       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
        */
       public Builder putShareCdInfoMap(
           int key,
@@ -693,7 +701,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
        */
       public Builder putAllShareCdInfoMap(
           java.util.Map<java.lang.Integer, emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo> values) {
@@ -707,7 +715,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
         return this;
       }
       /**
-       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 1;</code>
+       * <code>map&lt;uint32, .ShareCDInfo&gt; share_cd_info_map = 2;</code>
        */
       public emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo.Builder putShareCdInfoMapBuilderIfAbsent(
           int key) {
@@ -726,7 +734,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
 
       private boolean isAll_ ;
       /**
-       * <code>bool is_all = 8;</code>
+       * <code>bool is_all = 3;</code>
        * @return The isAll.
        */
       @java.lang.Override
@@ -734,7 +742,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
         return isAll_;
       }
       /**
-       * <code>bool is_all = 8;</code>
+       * <code>bool is_all = 3;</code>
        * @param value The isAll to set.
        * @return This builder for chaining.
        */
@@ -746,7 +754,7 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
         return this;
       }
       /**
-       * <code>bool is_all = 8;</code>
+       * <code>bool is_all = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAll() {
@@ -828,8 +836,8 @@ emu.grasscutter.net.proto.ShareCDInfoOuterClass.ShareCDInfo defaultValue) {
     java.lang.String[] descriptorData = {
       "\n\032AllShareCDDataNotify.proto\032\021ShareCDInf" +
       "o.proto\"\261\001\n\024AllShareCDDataNotify\022D\n\021shar" +
-      "e_cd_info_map\030\001 \003(\0132).AllShareCDDataNoti" +
-      "fy.ShareCdInfoMapEntry\022\016\n\006is_all\030\010 \001(\010\032C" +
+      "e_cd_info_map\030\002 \003(\0132).AllShareCDDataNoti" +
+      "fy.ShareCdInfoMapEntry\022\016\n\006is_all\030\003 \001(\010\032C" +
       "\n\023ShareCdInfoMapEntry\022\013\n\003key\030\001 \001(\r\022\033\n\005va" +
       "lue\030\002 \001(\0132\014.ShareCDInfo:\0028\001B\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"

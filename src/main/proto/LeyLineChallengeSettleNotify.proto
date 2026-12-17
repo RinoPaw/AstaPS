@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeAvatarRecord.proto";
+import "LeyLineChallengeRecord.proto";
+
+// CmdId: 28080
+message LeyLineChallengeSettleNotify {
+  bool KKLJHPMEEBC = 1;
+  repeated uint32 AGKEPBENHPA = 2;
+  bool NAMCGBMFGAO = 3;
+  bool is_new_record = 4;
+  uint32 difficulty = 6;
+  bool is_succ = 7;
+  repeated LeyLineChallengeAvatarRecord avatar_record_list = 8;
+  LeyLineChallengeRecord current_record = 9;
+  uint32 cur_round_num = 12;
+  repeated LeyLineChallengeRecord record_list = 13;
+  bool HKILMCBBGCG = 14;
+  bool BPJOJBGHHBF = 15;
+}

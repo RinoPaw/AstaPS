@@ -31,6 +31,12 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int32 name_id = 1;</code>
+     * @return The nameId.
+     */
+    int getNameId();
+
+    /**
      * <code>.AnimatorParameterValueInfo animator_para = 2;</code>
      * @return Whether the animatorPara field is set.
      */
@@ -44,12 +50,6 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
      * <code>.AnimatorParameterValueInfo animator_para = 2;</code>
      */
     emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfoOrBuilder getAnimatorParaOrBuilder();
-
-    /**
-     * <code>int32 name_id = 1;</code>
-     * @return The nameId.
-     */
-    int getNameId();
   }
   /**
    * Protobuf type {@code AnimatorParameterValueInfoPair}
@@ -94,6 +94,17 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
     }
 
     private int bitField0_;
+    public static final int NAME_ID_FIELD_NUMBER = 1;
+    private int nameId_ = 0;
+    /**
+     * <code>int32 name_id = 1;</code>
+     * @return The nameId.
+     */
+    @java.lang.Override
+    public int getNameId() {
+      return nameId_;
+    }
+
     public static final int ANIMATOR_PARA_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo animatorPara_;
     /**
@@ -118,17 +129,6 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
     @java.lang.Override
     public emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfoOrBuilder getAnimatorParaOrBuilder() {
       return animatorPara_ == null ? emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.getDefaultInstance() : animatorPara_;
-    }
-
-    public static final int NAME_ID_FIELD_NUMBER = 1;
-    private int nameId_ = 0;
-    /**
-     * <code>int32 name_id = 1;</code>
-     * @return The nameId.
-     */
-    @java.lang.Override
-    public int getNameId() {
-      return nameId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -187,13 +187,13 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
       }
       emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair other = (emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair) obj;
 
+      if (getNameId()
+          != other.getNameId()) return false;
       if (hasAnimatorPara() != other.hasAnimatorPara()) return false;
       if (hasAnimatorPara()) {
         if (!getAnimatorPara()
             .equals(other.getAnimatorPara())) return false;
       }
-      if (getNameId()
-          != other.getNameId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + NAME_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getNameId();
       if (hasAnimatorPara()) {
         hash = (37 * hash) + ANIMATOR_PARA_FIELD_NUMBER;
         hash = (53 * hash) + getAnimatorPara().hashCode();
       }
-      hash = (37 * hash) + NAME_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getNameId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -348,12 +348,12 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        nameId_ = 0;
         animatorPara_ = null;
         if (animatorParaBuilder_ != null) {
           animatorParaBuilder_.dispose();
           animatorParaBuilder_ = null;
         }
-        nameId_ = 0;
         return this;
       }
 
@@ -387,15 +387,15 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
 
       private void buildPartial0(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.nameId_ = nameId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.animatorPara_ = animatorParaBuilder_ == null
               ? animatorPara_
               : animatorParaBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.nameId_ = nameId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +412,11 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair other) {
         if (other == emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.getDefaultInstance()) return this;
-        if (other.hasAnimatorPara()) {
-          mergeAnimatorPara(other.getAnimatorPara());
-        }
         if (other.getNameId() != 0) {
           setNameId(other.getNameId());
+        }
+        if (other.hasAnimatorPara()) {
+          mergeAnimatorPara(other.getAnimatorPara());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -444,14 +444,14 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
                 break;
               case 8: {
                 nameId_ = input.readInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetAnimatorParaFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               default: {
@@ -471,6 +471,38 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
       }
       private int bitField0_;
 
+      private int nameId_ ;
+      /**
+       * <code>int32 name_id = 1;</code>
+       * @return The nameId.
+       */
+      @java.lang.Override
+      public int getNameId() {
+        return nameId_;
+      }
+      /**
+       * <code>int32 name_id = 1;</code>
+       * @param value The nameId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNameId(int value) {
+
+        nameId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 name_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNameId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        nameId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo animatorPara_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo, emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.Builder, emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfoOrBuilder> animatorParaBuilder_;
@@ -479,7 +511,7 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
        * @return Whether the animatorPara field is set.
        */
       public boolean hasAnimatorPara() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.AnimatorParameterValueInfo animator_para = 2;</code>
@@ -502,7 +534,7 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
         } else {
           animatorParaBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -516,7 +548,7 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
         } else {
           animatorParaBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -525,7 +557,7 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
        */
       public Builder mergeAnimatorPara(emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo value) {
         if (animatorParaBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             animatorPara_ != null &&
             animatorPara_ != emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.getDefaultInstance()) {
             getAnimatorParaBuilder().mergeFrom(value);
@@ -536,7 +568,7 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
           animatorParaBuilder_.mergeFrom(value);
         }
         if (animatorPara_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -545,7 +577,7 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
        * <code>.AnimatorParameterValueInfo animator_para = 2;</code>
        */
       public Builder clearAnimatorPara() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         animatorPara_ = null;
         if (animatorParaBuilder_ != null) {
           animatorParaBuilder_.dispose();
@@ -558,7 +590,7 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
        * <code>.AnimatorParameterValueInfo animator_para = 2;</code>
        */
       public emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.AnimatorParameterValueInfo.Builder getAnimatorParaBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetAnimatorParaFieldBuilder().getBuilder();
       }
@@ -588,38 +620,6 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
           animatorPara_ = null;
         }
         return animatorParaBuilder_;
-      }
-
-      private int nameId_ ;
-      /**
-       * <code>int32 name_id = 1;</code>
-       * @return The nameId.
-       */
-      @java.lang.Override
-      public int getNameId() {
-        return nameId_;
-      }
-      /**
-       * <code>int32 name_id = 1;</code>
-       * @param value The nameId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNameId(int value) {
-
-        nameId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 name_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNameId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        nameId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:AnimatorParameterValueInfoPair)
@@ -689,9 +689,9 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
     java.lang.String[] descriptorData = {
       "\n$AnimatorParameterValueInfoPair.proto\032 " +
       "AnimatorParameterValueInfo.proto\"e\n\036Anim" +
-      "atorParameterValueInfoPair\0222\n\ranimator_p" +
-      "ara\030\002 \001(\0132\033.AnimatorParameterValueInfo\022\017" +
-      "\n\007name_id\030\001 \001(\005B\033\n\031emu.grasscutter.net.p" +
+      "atorParameterValueInfoPair\022\017\n\007name_id\030\001 " +
+      "\001(\005\0222\n\ranimator_para\030\002 \001(\0132\033.AnimatorPar" +
+      "ameterValueInfoB\033\n\031emu.grasscutter.net.p" +
       "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -704,7 +704,7 @@ public final class AnimatorParameterValueInfoPairOuterClass extends com.google.p
     internal_static_AnimatorParameterValueInfoPair_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AnimatorParameterValueInfoPair_descriptor,
-        new java.lang.String[] { "AnimatorPara", "NameId", });
+        new java.lang.String[] { "NameId", "AnimatorPara", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AnimatorParameterValueInfoOuterClass.getDescriptor();
   }

@@ -31,13 +31,13 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 key = 6;</code>
+     * <code>uint64 key = 4;</code>
      * @return The key.
      */
     long getKey();
 
     /**
-     * <code>uint32 value = 10;</code>
+     * <code>uint32 value = 15;</code>
      * @return The value.
      */
     int getValue();
@@ -84,10 +84,10 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.class, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder.class);
     }
 
-    public static final int KEY_FIELD_NUMBER = 6;
+    public static final int KEY_FIELD_NUMBER = 4;
     private long key_ = 0L;
     /**
-     * <code>uint64 key = 6;</code>
+     * <code>uint64 key = 4;</code>
      * @return The key.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
       return key_;
     }
 
-    public static final int VALUE_FIELD_NUMBER = 10;
+    public static final int VALUE_FIELD_NUMBER = 15;
     private int value_ = 0;
     /**
-     * <code>uint32 value = 10;</code>
+     * <code>uint32 value = 15;</code>
      * @return The value.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (key_ != 0L) {
-        output.writeUInt64(6, key_);
+        output.writeUInt64(4, key_);
       }
       if (value_ != 0) {
-        output.writeUInt32(10, value_);
+        output.writeUInt32(15, value_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (key_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(6, key_);
+          .computeUInt64Size(4, key_);
       }
       if (value_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, value_);
+          .computeUInt32Size(15, value_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 32: {
                 key_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 80: {
+              } // case 32
+              case 120: {
                 value_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
 
       private long key_ ;
       /**
-       * <code>uint64 key = 6;</code>
+       * <code>uint64 key = 4;</code>
        * @return The key.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
         return key_;
       }
       /**
-       * <code>uint64 key = 6;</code>
+       * <code>uint64 key = 4;</code>
        * @param value The key to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint64 key = 6;</code>
+       * <code>uint64 key = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearKey() {
@@ -459,7 +459,7 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
 
       private int value_ ;
       /**
-       * <code>uint32 value = 10;</code>
+       * <code>uint32 value = 15;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
         return value_;
       }
       /**
-       * <code>uint32 value = 10;</code>
+       * <code>uint32 value = 15;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 value = 10;</code>
+       * <code>uint32 value = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -555,7 +555,7 @@ public final class ShortVideoVoteRecord extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\033_ShortVideoVoteRecord.proto\"3\n\025_ShortV" +
-      "ideoVoteRecord\022\013\n\003key\030\006 \001(\004\022\r\n\005value\030\n \001" +
+      "ideoVoteRecord\022\013\n\003key\030\004 \001(\004\022\r\n\005value\030\017 \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

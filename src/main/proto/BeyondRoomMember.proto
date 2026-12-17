@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondRoomMember {
+  BeyondRoomMember_BEYOND_ROOM_MEMBER_NONE = 0;
+  BeyondRoomMember_BEYOND_ROOM_MEMBER_READY = 1;
+}

@@ -2,9 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 1957
 message _ShowLoadingScreenNotify {
-  float OCPDAMPEMIA = 1;
-  float duration = 5;
-  uint32 _template_loading_id = 14;
-  float OCPLMKIMGDI = 8;
+  uint32 _template_loading_id = 3;
+  float duration = 12;
 }

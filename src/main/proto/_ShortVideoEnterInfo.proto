@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_ActivityAvatarInfo.proto";
+
+message _ShortVideoEnterInfo {
+  repeated string _replay_config_name_list = 1;
+  repeated _ActivityAvatarInfo avatar_list = 3;
+  repeated uint32 avatar_id_list = 6;
+  bool _is_restart = 15;
+}

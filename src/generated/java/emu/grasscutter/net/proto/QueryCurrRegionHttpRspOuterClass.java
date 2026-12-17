@@ -31,6 +31,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
      * <code>string msg = 2;</code>
      * @return The msg.
      */
@@ -41,24 +47,6 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
      */
     com.google.protobuf.ByteString
         getMsgBytes();
-
-    /**
-     * <code>bytes client_region_custom_config_encrypted = 13;</code>
-     * @return The clientRegionCustomConfigEncrypted.
-     */
-    com.google.protobuf.ByteString getClientRegionCustomConfigEncrypted();
-
-    /**
-     * <code>string _connect_gate_ticket = 14;</code>
-     * @return The connectGateTicket.
-     */
-    java.lang.String getConnectGateTicket();
-    /**
-     * <code>string _connect_gate_ticket = 14;</code>
-     * @return The bytes for connectGateTicket.
-     */
-    com.google.protobuf.ByteString
-        getConnectGateTicketBytes();
 
     /**
      * <code>.RegionInfo region_info = 3;</code>
@@ -88,10 +76,22 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
     com.google.protobuf.ByteString getRegionCustomConfigEncrypted();
 
     /**
-     * <code>int32 retcode = 1;</code>
-     * @return The retcode.
+     * <code>bytes client_region_custom_config_encrypted = 13;</code>
+     * @return The clientRegionCustomConfigEncrypted.
      */
-    int getRetcode();
+    com.google.protobuf.ByteString getClientRegionCustomConfigEncrypted();
+
+    /**
+     * <code>string _connect_gate_ticket = 14;</code>
+     * @return The connectGateTicket.
+     */
+    java.lang.String getConnectGateTicket();
+    /**
+     * <code>string _connect_gate_ticket = 14;</code>
+     * @return The bytes for connectGateTicket.
+     */
+    com.google.protobuf.ByteString
+        getConnectGateTicketBytes();
 
     /**
      * <code>.ForceUpdateInfo force_udpate = 4;</code>
@@ -148,10 +148,10 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
     }
     private QueryCurrRegionHttpRsp() {
       msg_ = "";
-      clientRegionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
-      ConnectGateTicket_ = "";
       clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
       regionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
+      clientRegionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
+      ConnectGateTicket_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -215,6 +215,17 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
           detailCase_);
     }
 
+    public static final int RETCODE_FIELD_NUMBER = 1;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 1;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
     public static final int MSG_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private volatile java.lang.Object msg_ = "";
@@ -248,56 +259,6 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
         msg_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int CLIENT_REGION_CUSTOM_CONFIG_ENCRYPTED_FIELD_NUMBER = 13;
-    private com.google.protobuf.ByteString clientRegionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
-    /**
-     * <code>bytes client_region_custom_config_encrypted = 13;</code>
-     * @return The clientRegionCustomConfigEncrypted.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString getClientRegionCustomConfigEncrypted() {
-      return clientRegionCustomConfigEncrypted_;
-    }
-
-    public static final int _CONNECT_GATE_TICKET_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object ConnectGateTicket_ = "";
-    /**
-     * <code>string _connect_gate_ticket = 14;</code>
-     * @return The connectGateTicket.
-     */
-    @java.lang.Override
-    public java.lang.String getConnectGateTicket() {
-      java.lang.Object ref = ConnectGateTicket_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        ConnectGateTicket_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string _connect_gate_ticket = 14;</code>
-     * @return The bytes for connectGateTicket.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getConnectGateTicketBytes() {
-      java.lang.Object ref = ConnectGateTicket_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        ConnectGateTicket_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
@@ -352,15 +313,54 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       return regionCustomConfigEncrypted_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
-    private int retcode_ = 0;
+    public static final int CLIENT_REGION_CUSTOM_CONFIG_ENCRYPTED_FIELD_NUMBER = 13;
+    private com.google.protobuf.ByteString clientRegionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>int32 retcode = 1;</code>
-     * @return The retcode.
+     * <code>bytes client_region_custom_config_encrypted = 13;</code>
+     * @return The clientRegionCustomConfigEncrypted.
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public com.google.protobuf.ByteString getClientRegionCustomConfigEncrypted() {
+      return clientRegionCustomConfigEncrypted_;
+    }
+
+    public static final int _CONNECT_GATE_TICKET_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object ConnectGateTicket_ = "";
+    /**
+     * <code>string _connect_gate_ticket = 14;</code>
+     * @return The connectGateTicket.
+     */
+    @java.lang.Override
+    public java.lang.String getConnectGateTicket() {
+      java.lang.Object ref = ConnectGateTicket_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        ConnectGateTicket_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string _connect_gate_ticket = 14;</code>
+     * @return The bytes for connectGateTicket.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getConnectGateTicketBytes() {
+      java.lang.Object ref = ConnectGateTicket_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        ConnectGateTicket_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
     }
 
     public static final int FORCE_UDPATE_FIELD_NUMBER = 4;
@@ -528,12 +528,10 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.QueryCurrRegionHttpRspOuterClass.QueryCurrRegionHttpRsp other = (emu.grasscutter.net.proto.QueryCurrRegionHttpRspOuterClass.QueryCurrRegionHttpRsp) obj;
 
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getMsg()
           .equals(other.getMsg())) return false;
-      if (!getClientRegionCustomConfigEncrypted()
-          .equals(other.getClientRegionCustomConfigEncrypted())) return false;
-      if (!getConnectGateTicket()
-          .equals(other.getConnectGateTicket())) return false;
       if (hasRegionInfo() != other.hasRegionInfo()) return false;
       if (hasRegionInfo()) {
         if (!getRegionInfo()
@@ -543,8 +541,10 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
           .equals(other.getClientSecretKey())) return false;
       if (!getRegionCustomConfigEncrypted()
           .equals(other.getRegionCustomConfigEncrypted())) return false;
-      if (getRetcode()
-          != other.getRetcode()) return false;
+      if (!getClientRegionCustomConfigEncrypted()
+          .equals(other.getClientRegionCustomConfigEncrypted())) return false;
+      if (!getConnectGateTicket()
+          .equals(other.getConnectGateTicket())) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
         case 4:
@@ -569,12 +569,10 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + MSG_FIELD_NUMBER;
       hash = (53 * hash) + getMsg().hashCode();
-      hash = (37 * hash) + CLIENT_REGION_CUSTOM_CONFIG_ENCRYPTED_FIELD_NUMBER;
-      hash = (53 * hash) + getClientRegionCustomConfigEncrypted().hashCode();
-      hash = (37 * hash) + _CONNECT_GATE_TICKET_FIELD_NUMBER;
-      hash = (53 * hash) + getConnectGateTicket().hashCode();
       if (hasRegionInfo()) {
         hash = (37 * hash) + REGION_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getRegionInfo().hashCode();
@@ -583,8 +581,10 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       hash = (53 * hash) + getClientSecretKey().hashCode();
       hash = (37 * hash) + REGION_CUSTOM_CONFIG_ENCRYPTED_FIELD_NUMBER;
       hash = (53 * hash) + getRegionCustomConfigEncrypted().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + CLIENT_REGION_CUSTOM_CONFIG_ENCRYPTED_FIELD_NUMBER;
+      hash = (53 * hash) + getClientRegionCustomConfigEncrypted().hashCode();
+      hash = (37 * hash) + _CONNECT_GATE_TICKET_FIELD_NUMBER;
+      hash = (53 * hash) + getConnectGateTicket().hashCode();
       switch (detailCase_) {
         case 4:
           hash = (37 * hash) + FORCE_UDPATE_FIELD_NUMBER;
@@ -734,9 +734,8 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         msg_ = "";
-        clientRegionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
-        ConnectGateTicket_ = "";
         regionInfo_ = null;
         if (regionInfoBuilder_ != null) {
           regionInfoBuilder_.dispose();
@@ -744,7 +743,8 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         }
         clientSecretKey_ = com.google.protobuf.ByteString.EMPTY;
         regionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
-        retcode_ = 0;
+        clientRegionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
+        ConnectGateTicket_ = "";
         if (forceUdpateBuilder_ != null) {
           forceUdpateBuilder_.clear();
         }
@@ -788,29 +788,29 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.QueryCurrRegionHttpRspOuterClass.QueryCurrRegionHttpRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.msg_ = msg_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.clientRegionCustomConfigEncrypted_ = clientRegionCustomConfigEncrypted_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.ConnectGateTicket_ = ConnectGateTicket_;
+          result.msg_ = msg_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.regionInfo_ = regionInfoBuilder_ == null
               ? regionInfo_
               : regionInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.clientSecretKey_ = clientSecretKey_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.regionCustomConfigEncrypted_ = regionCustomConfigEncrypted_;
         }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.clientRegionCustomConfigEncrypted_ = clientRegionCustomConfigEncrypted_;
+        }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.retcode_ = retcode_;
+          result.ConnectGateTicket_ = ConnectGateTicket_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -840,17 +840,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.QueryCurrRegionHttpRspOuterClass.QueryCurrRegionHttpRsp other) {
         if (other == emu.grasscutter.net.proto.QueryCurrRegionHttpRspOuterClass.QueryCurrRegionHttpRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (!other.getMsg().isEmpty()) {
           msg_ = other.msg_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        if (!other.getClientRegionCustomConfigEncrypted().isEmpty()) {
-          setClientRegionCustomConfigEncrypted(other.getClientRegionCustomConfigEncrypted());
-        }
-        if (!other.getConnectGateTicket().isEmpty()) {
-          ConnectGateTicket_ = other.ConnectGateTicket_;
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         if (other.hasRegionInfo()) {
@@ -862,8 +857,13 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         if (!other.getRegionCustomConfigEncrypted().isEmpty()) {
           setRegionCustomConfigEncrypted(other.getRegionCustomConfigEncrypted());
         }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (!other.getClientRegionCustomConfigEncrypted().isEmpty()) {
+          setClientRegionCustomConfigEncrypted(other.getClientRegionCustomConfigEncrypted());
+        }
+        if (!other.getConnectGateTicket().isEmpty()) {
+          ConnectGateTicket_ = other.ConnectGateTicket_;
+          bitField0_ |= 0x00000040;
+          onChanged();
         }
         switch (other.getDetailCase()) {
           case FORCE_UDPATE: {
@@ -904,19 +904,19 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 msg_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
                 input.readMessage(
                     internalGetRegionInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
@@ -935,22 +935,22 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
               } // case 42
               case 90: {
                 clientSecretKey_ = input.readBytes();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 90
               case 98: {
                 regionCustomConfigEncrypted_ = input.readBytes();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 98
               case 106: {
                 clientRegionCustomConfigEncrypted_ = input.readBytes();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 106
               case 114: {
                 ConnectGateTicket_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 114
               default: {
@@ -984,6 +984,38 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       }
 
       private int bitField0_;
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
 
       private java.lang.Object msg_ = "";
       /**
@@ -1028,7 +1060,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         msg_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1038,7 +1070,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
        */
       public Builder clearMsg() {
         msg_ = getDefaultInstance().getMsg();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -1052,111 +1084,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         msg_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.ByteString clientRegionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
-      /**
-       * <code>bytes client_region_custom_config_encrypted = 13;</code>
-       * @return The clientRegionCustomConfigEncrypted.
-       */
-      @java.lang.Override
-      public com.google.protobuf.ByteString getClientRegionCustomConfigEncrypted() {
-        return clientRegionCustomConfigEncrypted_;
-      }
-      /**
-       * <code>bytes client_region_custom_config_encrypted = 13;</code>
-       * @param value The clientRegionCustomConfigEncrypted to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClientRegionCustomConfigEncrypted(com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        clientRegionCustomConfigEncrypted_ = value;
         bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bytes client_region_custom_config_encrypted = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClientRegionCustomConfigEncrypted() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        clientRegionCustomConfigEncrypted_ = getDefaultInstance().getClientRegionCustomConfigEncrypted();
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object ConnectGateTicket_ = "";
-      /**
-       * <code>string _connect_gate_ticket = 14;</code>
-       * @return The connectGateTicket.
-       */
-      public java.lang.String getConnectGateTicket() {
-        java.lang.Object ref = ConnectGateTicket_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          ConnectGateTicket_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string _connect_gate_ticket = 14;</code>
-       * @return The bytes for connectGateTicket.
-       */
-      public com.google.protobuf.ByteString
-          getConnectGateTicketBytes() {
-        java.lang.Object ref = ConnectGateTicket_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          ConnectGateTicket_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string _connect_gate_ticket = 14;</code>
-       * @param value The connectGateTicket to set.
-       * @return This builder for chaining.
-       */
-      public Builder setConnectGateTicket(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        ConnectGateTicket_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _connect_gate_ticket = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearConnectGateTicket() {
-        ConnectGateTicket_ = getDefaultInstance().getConnectGateTicket();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string _connect_gate_ticket = 14;</code>
-       * @param value The bytes for connectGateTicket to set.
-       * @return This builder for chaining.
-       */
-      public Builder setConnectGateTicketBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        ConnectGateTicket_ = value;
-        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1169,7 +1097,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
        * @return Whether the regionInfo field is set.
        */
       public boolean hasRegionInfo() {
-        return ((bitField0_ & 0x00000008) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.RegionInfo region_info = 3;</code>
@@ -1192,7 +1120,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         } else {
           regionInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1206,7 +1134,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
         } else {
           regionInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1215,7 +1143,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
        */
       public Builder mergeRegionInfo(emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo value) {
         if (regionInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             regionInfo_ != null &&
             regionInfo_ != emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo.getDefaultInstance()) {
             getRegionInfoBuilder().mergeFrom(value);
@@ -1226,7 +1154,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
           regionInfoBuilder_.mergeFrom(value);
         }
         if (regionInfo_ != null) {
-          bitField0_ |= 0x00000008;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -1235,7 +1163,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
        * <code>.RegionInfo region_info = 3;</code>
        */
       public Builder clearRegionInfo() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         regionInfo_ = null;
         if (regionInfoBuilder_ != null) {
           regionInfoBuilder_.dispose();
@@ -1248,7 +1176,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
        * <code>.RegionInfo region_info = 3;</code>
        */
       public emu.grasscutter.net.proto.RegionInfoOuterClass.RegionInfo.Builder getRegionInfoBuilder() {
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetRegionInfoFieldBuilder().getBuilder();
       }
@@ -1297,7 +1225,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       public Builder setClientSecretKey(com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         clientSecretKey_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1306,7 +1234,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearClientSecretKey() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         clientSecretKey_ = getDefaultInstance().getClientSecretKey();
         onChanged();
         return this;
@@ -1329,7 +1257,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       public Builder setRegionCustomConfigEncrypted(com.google.protobuf.ByteString value) {
         java.util.Objects.requireNonNull(value);
         regionCustomConfigEncrypted_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1338,40 +1266,112 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearRegionCustomConfigEncrypted() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         regionCustomConfigEncrypted_ = getDefaultInstance().getRegionCustomConfigEncrypted();
         onChanged();
         return this;
       }
 
-      private int retcode_ ;
+      private com.google.protobuf.ByteString clientRegionCustomConfigEncrypted_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>int32 retcode = 1;</code>
-       * @return The retcode.
+       * <code>bytes client_region_custom_config_encrypted = 13;</code>
+       * @return The clientRegionCustomConfigEncrypted.
        */
       @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      public com.google.protobuf.ByteString getClientRegionCustomConfigEncrypted() {
+        return clientRegionCustomConfigEncrypted_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
-       * @param value The retcode to set.
+       * <code>bytes client_region_custom_config_encrypted = 13;</code>
+       * @param value The clientRegionCustomConfigEncrypted to set.
        * @return This builder for chaining.
        */
-      public Builder setRetcode(int value) {
+      public Builder setClientRegionCustomConfigEncrypted(com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        clientRegionCustomConfigEncrypted_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bytes client_region_custom_config_encrypted = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClientRegionCustomConfigEncrypted() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        clientRegionCustomConfigEncrypted_ = getDefaultInstance().getClientRegionCustomConfigEncrypted();
+        onChanged();
+        return this;
+      }
 
-        retcode_ = value;
+      private java.lang.Object ConnectGateTicket_ = "";
+      /**
+       * <code>string _connect_gate_ticket = 14;</code>
+       * @return The connectGateTicket.
+       */
+      public java.lang.String getConnectGateTicket() {
+        java.lang.Object ref = ConnectGateTicket_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          ConnectGateTicket_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string _connect_gate_ticket = 14;</code>
+       * @return The bytes for connectGateTicket.
+       */
+      public com.google.protobuf.ByteString
+          getConnectGateTicketBytes() {
+        java.lang.Object ref = ConnectGateTicket_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          ConnectGateTicket_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string _connect_gate_ticket = 14;</code>
+       * @param value The connectGateTicket to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConnectGateTicket(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        ConnectGateTicket_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>string _connect_gate_ticket = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearConnectGateTicket() {
+        ConnectGateTicket_ = getDefaultInstance().getConnectGateTicket();
         bitField0_ = (bitField0_ & ~0x00000040);
-        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _connect_gate_ticket = 14;</code>
+       * @param value The bytes for connectGateTicket to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConnectGateTicketBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        ConnectGateTicket_ = value;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1724,12 +1724,12 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
       "\n\034QueryCurrRegionHttpRsp.proto\032\025ForceUpd" +
       "ateInfo.proto\032\020RegionInfo.proto\032\024StopSer" +
       "verInfo.proto\"\304\002\n\026QueryCurrRegionHttpRsp" +
-      "\022\013\n\003msg\030\002 \001(\t\022-\n%client_region_custom_co" +
-      "nfig_encrypted\030\r \001(\014\022\034\n\024_connect_gate_ti" +
-      "cket\030\016 \001(\t\022 \n\013region_info\030\003 \001(\0132\013.Region" +
-      "Info\022\031\n\021client_secret_key\030\013 \001(\014\022&\n\036regio" +
-      "n_custom_config_encrypted\030\014 \001(\014\022\017\n\007retco" +
-      "de\030\001 \001(\005\022(\n\014force_udpate\030\004 \001(\0132\020.ForceUp" +
+      "\022\017\n\007retcode\030\001 \001(\005\022\013\n\003msg\030\002 \001(\t\022 \n\013region" +
+      "_info\030\003 \001(\0132\013.RegionInfo\022\031\n\021client_secre" +
+      "t_key\030\013 \001(\014\022&\n\036region_custom_config_encr" +
+      "ypted\030\014 \001(\014\022-\n%client_region_custom_conf" +
+      "ig_encrypted\030\r \001(\014\022\034\n\024_connect_gate_tick" +
+      "et\030\016 \001(\t\022(\n\014force_udpate\030\004 \001(\0132\020.ForceUp" +
       "dateInfoH\000\022&\n\013stop_server\030\005 \001(\0132\017.StopSe" +
       "rverInfoH\000B\010\n\006detailB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
@@ -1746,7 +1746,7 @@ public final class QueryCurrRegionHttpRspOuterClass extends com.google.protobuf.
     internal_static_QueryCurrRegionHttpRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_QueryCurrRegionHttpRsp_descriptor,
-        new java.lang.String[] { "Msg", "ClientRegionCustomConfigEncrypted", "ConnectGateTicket", "RegionInfo", "ClientSecretKey", "RegionCustomConfigEncrypted", "Retcode", "ForceUdpate", "StopServer", "Detail", });
+        new java.lang.String[] { "Retcode", "Msg", "RegionInfo", "ClientSecretKey", "RegionCustomConfigEncrypted", "ClientRegionCustomConfigEncrypted", "ConnectGateTicket", "ForceUdpate", "StopServer", "Detail", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ForceUpdateInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.RegionInfoOuterClass.getDescriptor();

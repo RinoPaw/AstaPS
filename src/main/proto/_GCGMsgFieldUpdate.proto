@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGCard.proto";
+import "GCGZone.proto";
+
+message _GCGMsgFieldUpdate {
+  GCGZone on_stage_zone = 1;
+  GCGZone character_zone = 4;
+  repeated GCGCard card_list = 7;
+  uint32 deck_card_num = 8;
+  uint32 controller_id = 10;
+  GCGZone hand_zone = 11;
+  GCGZone summon_zone = 12;
+  map<uint32, GCGZone> modify_zone_map = 13;
+  GCGZone assist_zone = 15;
+}

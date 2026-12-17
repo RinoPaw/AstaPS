@@ -31,136 +31,74 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 correct_hit = 7;</code>
-     * @return The correctHit.
+     * <code>uint32 key_audio_volume = 1;</code>
+     * @return The keyAudioVolume.
      */
-    int getCorrectHit();
+    int getKeyAudioVolume();
 
     /**
-     * <code>repeated uint32 OEAHADEGEOA = 327;</code>
-     * @return A list containing the oEAHADEGEOA.
+     * <code>repeated uint32 buried_point_note_list = 2;</code>
+     * @return A list containing the buriedPointNoteList.
      */
-    java.util.List<java.lang.Integer> getOEAHADEGEOAList();
+    java.util.List<java.lang.Integer> getBuriedPointNoteListList();
     /**
-     * <code>repeated uint32 OEAHADEGEOA = 327;</code>
-     * @return The count of oEAHADEGEOA.
+     * <code>repeated uint32 buried_point_note_list = 2;</code>
+     * @return The count of buriedPointNoteList.
      */
-    int getOEAHADEGEOACount();
+    int getBuriedPointNoteListCount();
     /**
-     * <code>repeated uint32 OEAHADEGEOA = 327;</code>
+     * <code>repeated uint32 buried_point_note_list = 2;</code>
      * @param index The index of the element to return.
-     * @return The oEAHADEGEOA at the given index.
+     * @return The buriedPointNoteList at the given index.
      */
-    int getOEAHADEGEOA(int index);
+    int getBuriedPointNoteList(int index);
 
     /**
-     * <code>uint64 ugc_guid = 1;</code>
-     * @return The ugcGuid.
+     * <code>repeated uint32 judgment_count_list = 4;</code>
+     * @return A list containing the judgmentCountList.
      */
-    long getUgcGuid();
-
+    java.util.List<java.lang.Integer> getJudgmentCountListList();
     /**
-     * <code>bool BPNLLFDJJOL = 1200;</code>
-     * @return The bPNLLFDJJOL.
+     * <code>repeated uint32 judgment_count_list = 4;</code>
+     * @return The count of judgmentCountList.
      */
-    boolean getBPNLLFDJJOL();
-
+    int getJudgmentCountListCount();
     /**
-     * <code>uint32 score = 8;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>uint32 MECALGKAKJK = 14;</code>
-     * @return The mECALGKAKJK.
-     */
-    int getMECALGKAKJK();
-
-    /**
-     * <code>uint32 max_combo = 2;</code>
-     * @return The maxCombo.
-     */
-    int getMaxCombo();
-
-    /**
-     * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-     * @return A list containing the kPPICEDHMPN.
-     */
-    java.util.List<java.lang.Integer> getKPPICEDHMPNList();
-    /**
-     * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-     * @return The count of kPPICEDHMPN.
-     */
-    int getKPPICEDHMPNCount();
-    /**
-     * <code>repeated uint32 KPPICEDHMPN = 5;</code>
+     * <code>repeated uint32 judgment_count_list = 4;</code>
      * @param index The index of the element to return.
-     * @return The kPPICEDHMPN at the given index.
+     * @return The judgmentCountList at the given index.
      */
-    int getKPPICEDHMPN(int index);
+    int getJudgmentCountList(int index);
 
     /**
-     * <code>float speed = 1628;</code>
+     * <code>bool has_set_drop_speed = 6;</code>
+     * @return The hasSetDropSpeed.
+     */
+    boolean getHasSetDropSpeed();
+
+    /**
+     * <code>bool has_set_beatmap_delay = 11;</code>
+     * @return The hasSetBeatmapDelay.
+     */
+    boolean getHasSetBeatmapDelay();
+
+    /**
+     * <code>uint32 beatmap_delay = 12;</code>
+     * @return The beatmapDelay.
+     */
+    int getBeatmapDelay();
+
+    /**
+     * <code>float speed = 15;</code>
      * @return The speed.
      */
     float getSpeed();
-
-    /**
-     * <code>uint32 KDAOEDCLEFG = 1749;</code>
-     * @return The kDAOEDCLEFG.
-     */
-    int getKDAOEDCLEFG();
-
-    /**
-     * <code>bool is_save_score = 6;</code>
-     * @return The isSaveScore.
-     */
-    boolean getIsSaveScore();
-
-    /**
-     * <code>bool MAMHOPGFOKD = 1198;</code>
-     * @return The mAMHOPGFOKD.
-     */
-    boolean getMAMHOPGFOKD();
-
-    /**
-     * <code>uint32 NMPPJPOJFDC = 4;</code>
-     * @return The nMPPJPOJFDC.
-     */
-    int getNMPPJPOJFDC();
-
-    /**
-     * <code>uint32 music_basic_id = 11;</code>
-     * @return The musicBasicId.
-     */
-    int getMusicBasicId();
-
-    /**
-     * <code>uint32 combo = 9;</code>
-     * @return The combo.
-     */
-    int getCombo();
-
-    /**
-     * <code>uint32 NGALDEAEBHG = 15;</code>
-     * @return The nGALDEAEBHG.
-     */
-    int getNGALDEAEBHG();
-
-    /**
-     * <code>uint32 FCFNKIDLDHJ = 938;</code>
-     * @return The fCFNKIDLDHJ.
-     */
-    int getFCFNKIDLDHJ();
-
-    /**
-     * <code>uint32 GDOMKIHOKCC = 747;</code>
-     * @return The gDOMKIHOKCC.
-     */
-    int getGDOMKIHOKCC();
   }
   /**
+   * <pre>
+   * CmdId: 9255
+   * </pre>
+   *
    * Protobuf type {@code MusicGameSettleReq}
    */
   public static final class MusicGameSettleReq extends
@@ -182,8 +120,8 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       super(builder);
     }
     private MusicGameSettleReq() {
-      oEAHADEGEOA_ = emptyIntList();
-      kPPICEDHMPN_ = emptyIntList();
+      buriedPointNoteList_ = emptyIntList();
+      judgmentCountList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -204,240 +142,119 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.MusicGameSettleReqOuterClass.MusicGameSettleReq.class, emu.grasscutter.net.proto.MusicGameSettleReqOuterClass.MusicGameSettleReq.Builder.class);
     }
 
-    public static final int CORRECT_HIT_FIELD_NUMBER = 7;
-    private int correctHit_ = 0;
+    public static final int KEY_AUDIO_VOLUME_FIELD_NUMBER = 1;
+    private int keyAudioVolume_ = 0;
     /**
-     * <code>uint32 correct_hit = 7;</code>
-     * @return The correctHit.
+     * <code>uint32 key_audio_volume = 1;</code>
+     * @return The keyAudioVolume.
      */
     @java.lang.Override
-    public int getCorrectHit() {
-      return correctHit_;
+    public int getKeyAudioVolume() {
+      return keyAudioVolume_;
     }
 
-    public static final int OEAHADEGEOA_FIELD_NUMBER = 327;
+    public static final int BURIED_POINT_NOTE_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oEAHADEGEOA_ =
+    private com.google.protobuf.Internal.IntList buriedPointNoteList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 OEAHADEGEOA = 327;</code>
-     * @return A list containing the oEAHADEGEOA.
+     * <code>repeated uint32 buried_point_note_list = 2;</code>
+     * @return A list containing the buriedPointNoteList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getOEAHADEGEOAList() {
-      return oEAHADEGEOA_;
+        getBuriedPointNoteListList() {
+      return buriedPointNoteList_;
     }
     /**
-     * <code>repeated uint32 OEAHADEGEOA = 327;</code>
-     * @return The count of oEAHADEGEOA.
+     * <code>repeated uint32 buried_point_note_list = 2;</code>
+     * @return The count of buriedPointNoteList.
      */
-    public int getOEAHADEGEOACount() {
-      return oEAHADEGEOA_.size();
+    public int getBuriedPointNoteListCount() {
+      return buriedPointNoteList_.size();
     }
     /**
-     * <code>repeated uint32 OEAHADEGEOA = 327;</code>
+     * <code>repeated uint32 buried_point_note_list = 2;</code>
      * @param index The index of the element to return.
-     * @return The oEAHADEGEOA at the given index.
+     * @return The buriedPointNoteList at the given index.
      */
-    public int getOEAHADEGEOA(int index) {
-      return oEAHADEGEOA_.getInt(index);
+    public int getBuriedPointNoteList(int index) {
+      return buriedPointNoteList_.getInt(index);
     }
-    private int oEAHADEGEOAMemoizedSerializedSize = -1;
+    private int buriedPointNoteListMemoizedSerializedSize = -1;
 
-    public static final int UGC_GUID_FIELD_NUMBER = 1;
-    private long ugcGuid_ = 0L;
-    /**
-     * <code>uint64 ugc_guid = 1;</code>
-     * @return The ugcGuid.
-     */
-    @java.lang.Override
-    public long getUgcGuid() {
-      return ugcGuid_;
-    }
-
-    public static final int BPNLLFDJJOL_FIELD_NUMBER = 1200;
-    private boolean bPNLLFDJJOL_ = false;
-    /**
-     * <code>bool BPNLLFDJJOL = 1200;</code>
-     * @return The bPNLLFDJJOL.
-     */
-    @java.lang.Override
-    public boolean getBPNLLFDJJOL() {
-      return bPNLLFDJJOL_;
-    }
-
-    public static final int SCORE_FIELD_NUMBER = 8;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 8;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int MECALGKAKJK_FIELD_NUMBER = 14;
-    private int mECALGKAKJK_ = 0;
-    /**
-     * <code>uint32 MECALGKAKJK = 14;</code>
-     * @return The mECALGKAKJK.
-     */
-    @java.lang.Override
-    public int getMECALGKAKJK() {
-      return mECALGKAKJK_;
-    }
-
-    public static final int MAX_COMBO_FIELD_NUMBER = 2;
-    private int maxCombo_ = 0;
-    /**
-     * <code>uint32 max_combo = 2;</code>
-     * @return The maxCombo.
-     */
-    @java.lang.Override
-    public int getMaxCombo() {
-      return maxCombo_;
-    }
-
-    public static final int KPPICEDHMPN_FIELD_NUMBER = 5;
+    public static final int JUDGMENT_COUNT_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kPPICEDHMPN_ =
+    private com.google.protobuf.Internal.IntList judgmentCountList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-     * @return A list containing the kPPICEDHMPN.
+     * <code>repeated uint32 judgment_count_list = 4;</code>
+     * @return A list containing the judgmentCountList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getKPPICEDHMPNList() {
-      return kPPICEDHMPN_;
+        getJudgmentCountListList() {
+      return judgmentCountList_;
     }
     /**
-     * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-     * @return The count of kPPICEDHMPN.
+     * <code>repeated uint32 judgment_count_list = 4;</code>
+     * @return The count of judgmentCountList.
      */
-    public int getKPPICEDHMPNCount() {
-      return kPPICEDHMPN_.size();
+    public int getJudgmentCountListCount() {
+      return judgmentCountList_.size();
     }
     /**
-     * <code>repeated uint32 KPPICEDHMPN = 5;</code>
+     * <code>repeated uint32 judgment_count_list = 4;</code>
      * @param index The index of the element to return.
-     * @return The kPPICEDHMPN at the given index.
+     * @return The judgmentCountList at the given index.
      */
-    public int getKPPICEDHMPN(int index) {
-      return kPPICEDHMPN_.getInt(index);
+    public int getJudgmentCountList(int index) {
+      return judgmentCountList_.getInt(index);
     }
-    private int kPPICEDHMPNMemoizedSerializedSize = -1;
+    private int judgmentCountListMemoizedSerializedSize = -1;
 
-    public static final int SPEED_FIELD_NUMBER = 1628;
+    public static final int HAS_SET_DROP_SPEED_FIELD_NUMBER = 6;
+    private boolean hasSetDropSpeed_ = false;
+    /**
+     * <code>bool has_set_drop_speed = 6;</code>
+     * @return The hasSetDropSpeed.
+     */
+    @java.lang.Override
+    public boolean getHasSetDropSpeed() {
+      return hasSetDropSpeed_;
+    }
+
+    public static final int HAS_SET_BEATMAP_DELAY_FIELD_NUMBER = 11;
+    private boolean hasSetBeatmapDelay_ = false;
+    /**
+     * <code>bool has_set_beatmap_delay = 11;</code>
+     * @return The hasSetBeatmapDelay.
+     */
+    @java.lang.Override
+    public boolean getHasSetBeatmapDelay() {
+      return hasSetBeatmapDelay_;
+    }
+
+    public static final int BEATMAP_DELAY_FIELD_NUMBER = 12;
+    private int beatmapDelay_ = 0;
+    /**
+     * <code>uint32 beatmap_delay = 12;</code>
+     * @return The beatmapDelay.
+     */
+    @java.lang.Override
+    public int getBeatmapDelay() {
+      return beatmapDelay_;
+    }
+
+    public static final int SPEED_FIELD_NUMBER = 15;
     private float speed_ = 0F;
     /**
-     * <code>float speed = 1628;</code>
+     * <code>float speed = 15;</code>
      * @return The speed.
      */
     @java.lang.Override
     public float getSpeed() {
       return speed_;
-    }
-
-    public static final int KDAOEDCLEFG_FIELD_NUMBER = 1749;
-    private int kDAOEDCLEFG_ = 0;
-    /**
-     * <code>uint32 KDAOEDCLEFG = 1749;</code>
-     * @return The kDAOEDCLEFG.
-     */
-    @java.lang.Override
-    public int getKDAOEDCLEFG() {
-      return kDAOEDCLEFG_;
-    }
-
-    public static final int IS_SAVE_SCORE_FIELD_NUMBER = 6;
-    private boolean isSaveScore_ = false;
-    /**
-     * <code>bool is_save_score = 6;</code>
-     * @return The isSaveScore.
-     */
-    @java.lang.Override
-    public boolean getIsSaveScore() {
-      return isSaveScore_;
-    }
-
-    public static final int MAMHOPGFOKD_FIELD_NUMBER = 1198;
-    private boolean mAMHOPGFOKD_ = false;
-    /**
-     * <code>bool MAMHOPGFOKD = 1198;</code>
-     * @return The mAMHOPGFOKD.
-     */
-    @java.lang.Override
-    public boolean getMAMHOPGFOKD() {
-      return mAMHOPGFOKD_;
-    }
-
-    public static final int NMPPJPOJFDC_FIELD_NUMBER = 4;
-    private int nMPPJPOJFDC_ = 0;
-    /**
-     * <code>uint32 NMPPJPOJFDC = 4;</code>
-     * @return The nMPPJPOJFDC.
-     */
-    @java.lang.Override
-    public int getNMPPJPOJFDC() {
-      return nMPPJPOJFDC_;
-    }
-
-    public static final int MUSIC_BASIC_ID_FIELD_NUMBER = 11;
-    private int musicBasicId_ = 0;
-    /**
-     * <code>uint32 music_basic_id = 11;</code>
-     * @return The musicBasicId.
-     */
-    @java.lang.Override
-    public int getMusicBasicId() {
-      return musicBasicId_;
-    }
-
-    public static final int COMBO_FIELD_NUMBER = 9;
-    private int combo_ = 0;
-    /**
-     * <code>uint32 combo = 9;</code>
-     * @return The combo.
-     */
-    @java.lang.Override
-    public int getCombo() {
-      return combo_;
-    }
-
-    public static final int NGALDEAEBHG_FIELD_NUMBER = 15;
-    private int nGALDEAEBHG_ = 0;
-    /**
-     * <code>uint32 NGALDEAEBHG = 15;</code>
-     * @return The nGALDEAEBHG.
-     */
-    @java.lang.Override
-    public int getNGALDEAEBHG() {
-      return nGALDEAEBHG_;
-    }
-
-    public static final int FCFNKIDLDHJ_FIELD_NUMBER = 938;
-    private int fCFNKIDLDHJ_ = 0;
-    /**
-     * <code>uint32 FCFNKIDLDHJ = 938;</code>
-     * @return The fCFNKIDLDHJ.
-     */
-    @java.lang.Override
-    public int getFCFNKIDLDHJ() {
-      return fCFNKIDLDHJ_;
-    }
-
-    public static final int GDOMKIHOKCC_FIELD_NUMBER = 747;
-    private int gDOMKIHOKCC_ = 0;
-    /**
-     * <code>uint32 GDOMKIHOKCC = 747;</code>
-     * @return The gDOMKIHOKCC.
-     */
-    @java.lang.Override
-    public int getGDOMKIHOKCC() {
-      return gDOMKIHOKCC_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -455,163 +272,86 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (ugcGuid_ != 0L) {
-        output.writeUInt64(1, ugcGuid_);
+      if (keyAudioVolume_ != 0) {
+        output.writeUInt32(1, keyAudioVolume_);
       }
-      if (maxCombo_ != 0) {
-        output.writeUInt32(2, maxCombo_);
+      if (getBuriedPointNoteListList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(buriedPointNoteListMemoizedSerializedSize);
       }
-      if (nMPPJPOJFDC_ != 0) {
-        output.writeUInt32(4, nMPPJPOJFDC_);
+      for (int i = 0; i < buriedPointNoteList_.size(); i++) {
+        output.writeUInt32NoTag(buriedPointNoteList_.getInt(i));
       }
-      if (getKPPICEDHMPNList().size() > 0) {
-        output.writeUInt32NoTag(42);
-        output.writeUInt32NoTag(kPPICEDHMPNMemoizedSerializedSize);
+      if (getJudgmentCountListList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(judgmentCountListMemoizedSerializedSize);
       }
-      for (int i = 0; i < kPPICEDHMPN_.size(); i++) {
-        output.writeUInt32NoTag(kPPICEDHMPN_.getInt(i));
+      for (int i = 0; i < judgmentCountList_.size(); i++) {
+        output.writeUInt32NoTag(judgmentCountList_.getInt(i));
       }
-      if (isSaveScore_ != false) {
-        output.writeBool(6, isSaveScore_);
+      if (hasSetDropSpeed_ != false) {
+        output.writeBool(6, hasSetDropSpeed_);
       }
-      if (correctHit_ != 0) {
-        output.writeUInt32(7, correctHit_);
+      if (hasSetBeatmapDelay_ != false) {
+        output.writeBool(11, hasSetBeatmapDelay_);
       }
-      if (score_ != 0) {
-        output.writeUInt32(8, score_);
-      }
-      if (combo_ != 0) {
-        output.writeUInt32(9, combo_);
-      }
-      if (musicBasicId_ != 0) {
-        output.writeUInt32(11, musicBasicId_);
-      }
-      if (mECALGKAKJK_ != 0) {
-        output.writeUInt32(14, mECALGKAKJK_);
-      }
-      if (nGALDEAEBHG_ != 0) {
-        output.writeUInt32(15, nGALDEAEBHG_);
-      }
-      if (getOEAHADEGEOAList().size() > 0) {
-        output.writeUInt32NoTag(2618);
-        output.writeUInt32NoTag(oEAHADEGEOAMemoizedSerializedSize);
-      }
-      for (int i = 0; i < oEAHADEGEOA_.size(); i++) {
-        output.writeUInt32NoTag(oEAHADEGEOA_.getInt(i));
-      }
-      if (gDOMKIHOKCC_ != 0) {
-        output.writeUInt32(747, gDOMKIHOKCC_);
-      }
-      if (fCFNKIDLDHJ_ != 0) {
-        output.writeUInt32(938, fCFNKIDLDHJ_);
-      }
-      if (mAMHOPGFOKD_ != false) {
-        output.writeBool(1198, mAMHOPGFOKD_);
-      }
-      if (bPNLLFDJJOL_ != false) {
-        output.writeBool(1200, bPNLLFDJJOL_);
+      if (beatmapDelay_ != 0) {
+        output.writeUInt32(12, beatmapDelay_);
       }
       if (java.lang.Float.floatToRawIntBits(speed_) != 0) {
-        output.writeFloat(1628, speed_);
-      }
-      if (kDAOEDCLEFG_ != 0) {
-        output.writeUInt32(1749, kDAOEDCLEFG_);
+        output.writeFloat(15, speed_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (ugcGuid_ != 0L) {
+      if (keyAudioVolume_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, ugcGuid_);
-      }
-      if (maxCombo_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, maxCombo_);
-      }
-      if (nMPPJPOJFDC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, nMPPJPOJFDC_);
+          .computeUInt32Size(1, keyAudioVolume_);
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < kPPICEDHMPN_.size(); i++) {
+        for (int i = 0; i < buriedPointNoteList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(kPPICEDHMPN_.getInt(i));
+            .computeUInt32SizeNoTag(buriedPointNoteList_.getInt(i));
         }
         size += dataSize;
-        if (!getKPPICEDHMPNList().isEmpty()) {
+        if (!getBuriedPointNoteListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        kPPICEDHMPNMemoizedSerializedSize = dataSize;
-      }
-      if (isSaveScore_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isSaveScore_);
-      }
-      if (correctHit_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, correctHit_);
-      }
-      if (score_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, score_);
-      }
-      if (combo_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, combo_);
-      }
-      if (musicBasicId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, musicBasicId_);
-      }
-      if (mECALGKAKJK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, mECALGKAKJK_);
-      }
-      if (nGALDEAEBHG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, nGALDEAEBHG_);
+        buriedPointNoteListMemoizedSerializedSize = dataSize;
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < oEAHADEGEOA_.size(); i++) {
+        for (int i = 0; i < judgmentCountList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(oEAHADEGEOA_.getInt(i));
+            .computeUInt32SizeNoTag(judgmentCountList_.getInt(i));
         }
         size += dataSize;
-        if (!getOEAHADEGEOAList().isEmpty()) {
-          size += 2;
+        if (!getJudgmentCountListList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        oEAHADEGEOAMemoizedSerializedSize = dataSize;
+        judgmentCountListMemoizedSerializedSize = dataSize;
       }
-      if (gDOMKIHOKCC_ != 0) {
+      if (hasSetDropSpeed_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(747, gDOMKIHOKCC_);
+          .computeBoolSize(6, hasSetDropSpeed_);
       }
-      if (fCFNKIDLDHJ_ != 0) {
+      if (hasSetBeatmapDelay_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(938, fCFNKIDLDHJ_);
+          .computeBoolSize(11, hasSetBeatmapDelay_);
       }
-      if (mAMHOPGFOKD_ != false) {
+      if (beatmapDelay_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1198, mAMHOPGFOKD_);
-      }
-      if (bPNLLFDJJOL_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1200, bPNLLFDJJOL_);
+          .computeUInt32Size(12, beatmapDelay_);
       }
       if (java.lang.Float.floatToRawIntBits(speed_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(1628, speed_);
-      }
-      if (kDAOEDCLEFG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1749, kDAOEDCLEFG_);
+          .computeFloatSize(15, speed_);
       }
       return size;
     }
@@ -637,43 +377,21 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.MusicGameSettleReqOuterClass.MusicGameSettleReq other = (emu.grasscutter.net.proto.MusicGameSettleReqOuterClass.MusicGameSettleReq) obj;
 
-      if (getCorrectHit()
-          != other.getCorrectHit()) return false;
-      if (!getOEAHADEGEOAList()
-          .equals(other.getOEAHADEGEOAList())) return false;
-      if (getUgcGuid()
-          != other.getUgcGuid()) return false;
-      if (getBPNLLFDJJOL()
-          != other.getBPNLLFDJJOL()) return false;
-      if (getScore()
-          != other.getScore()) return false;
-      if (getMECALGKAKJK()
-          != other.getMECALGKAKJK()) return false;
-      if (getMaxCombo()
-          != other.getMaxCombo()) return false;
-      if (!getKPPICEDHMPNList()
-          .equals(other.getKPPICEDHMPNList())) return false;
+      if (getKeyAudioVolume()
+          != other.getKeyAudioVolume()) return false;
+      if (!getBuriedPointNoteListList()
+          .equals(other.getBuriedPointNoteListList())) return false;
+      if (!getJudgmentCountListList()
+          .equals(other.getJudgmentCountListList())) return false;
+      if (getHasSetDropSpeed()
+          != other.getHasSetDropSpeed()) return false;
+      if (getHasSetBeatmapDelay()
+          != other.getHasSetBeatmapDelay()) return false;
+      if (getBeatmapDelay()
+          != other.getBeatmapDelay()) return false;
       if (java.lang.Float.floatToIntBits(getSpeed())
           != java.lang.Float.floatToIntBits(
               other.getSpeed())) return false;
-      if (getKDAOEDCLEFG()
-          != other.getKDAOEDCLEFG()) return false;
-      if (getIsSaveScore()
-          != other.getIsSaveScore()) return false;
-      if (getMAMHOPGFOKD()
-          != other.getMAMHOPGFOKD()) return false;
-      if (getNMPPJPOJFDC()
-          != other.getNMPPJPOJFDC()) return false;
-      if (getMusicBasicId()
-          != other.getMusicBasicId()) return false;
-      if (getCombo()
-          != other.getCombo()) return false;
-      if (getNGALDEAEBHG()
-          != other.getNGALDEAEBHG()) return false;
-      if (getFCFNKIDLDHJ()
-          != other.getFCFNKIDLDHJ()) return false;
-      if (getGDOMKIHOKCC()
-          != other.getGDOMKIHOKCC()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -685,51 +403,27 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CORRECT_HIT_FIELD_NUMBER;
-      hash = (53 * hash) + getCorrectHit();
-      if (getOEAHADEGEOACount() > 0) {
-        hash = (37 * hash) + OEAHADEGEOA_FIELD_NUMBER;
-        hash = (53 * hash) + getOEAHADEGEOAList().hashCode();
+      hash = (37 * hash) + KEY_AUDIO_VOLUME_FIELD_NUMBER;
+      hash = (53 * hash) + getKeyAudioVolume();
+      if (getBuriedPointNoteListCount() > 0) {
+        hash = (37 * hash) + BURIED_POINT_NOTE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getBuriedPointNoteListList().hashCode();
       }
-      hash = (37 * hash) + UGC_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getUgcGuid());
-      hash = (37 * hash) + BPNLLFDJJOL_FIELD_NUMBER;
+      if (getJudgmentCountListCount() > 0) {
+        hash = (37 * hash) + JUDGMENT_COUNT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getJudgmentCountListList().hashCode();
+      }
+      hash = (37 * hash) + HAS_SET_DROP_SPEED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getBPNLLFDJJOL());
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
-      hash = (37 * hash) + MECALGKAKJK_FIELD_NUMBER;
-      hash = (53 * hash) + getMECALGKAKJK();
-      hash = (37 * hash) + MAX_COMBO_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxCombo();
-      if (getKPPICEDHMPNCount() > 0) {
-        hash = (37 * hash) + KPPICEDHMPN_FIELD_NUMBER;
-        hash = (53 * hash) + getKPPICEDHMPNList().hashCode();
-      }
+          getHasSetDropSpeed());
+      hash = (37 * hash) + HAS_SET_BEATMAP_DELAY_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getHasSetBeatmapDelay());
+      hash = (37 * hash) + BEATMAP_DELAY_FIELD_NUMBER;
+      hash = (53 * hash) + getBeatmapDelay();
       hash = (37 * hash) + SPEED_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getSpeed());
-      hash = (37 * hash) + KDAOEDCLEFG_FIELD_NUMBER;
-      hash = (53 * hash) + getKDAOEDCLEFG();
-      hash = (37 * hash) + IS_SAVE_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsSaveScore());
-      hash = (37 * hash) + MAMHOPGFOKD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getMAMHOPGFOKD());
-      hash = (37 * hash) + NMPPJPOJFDC_FIELD_NUMBER;
-      hash = (53 * hash) + getNMPPJPOJFDC();
-      hash = (37 * hash) + MUSIC_BASIC_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMusicBasicId();
-      hash = (37 * hash) + COMBO_FIELD_NUMBER;
-      hash = (53 * hash) + getCombo();
-      hash = (37 * hash) + NGALDEAEBHG_FIELD_NUMBER;
-      hash = (53 * hash) + getNGALDEAEBHG();
-      hash = (37 * hash) + FCFNKIDLDHJ_FIELD_NUMBER;
-      hash = (53 * hash) + getFCFNKIDLDHJ();
-      hash = (37 * hash) + GDOMKIHOKCC_FIELD_NUMBER;
-      hash = (53 * hash) + getGDOMKIHOKCC();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -828,6 +522,10 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9255
+     * </pre>
+     *
      * Protobuf type {@code MusicGameSettleReq}
      */
     public static final class Builder extends
@@ -861,24 +559,13 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        correctHit_ = 0;
-        oEAHADEGEOA_ = emptyIntList();
-        ugcGuid_ = 0L;
-        bPNLLFDJJOL_ = false;
-        score_ = 0;
-        mECALGKAKJK_ = 0;
-        maxCombo_ = 0;
-        kPPICEDHMPN_ = emptyIntList();
+        keyAudioVolume_ = 0;
+        buriedPointNoteList_ = emptyIntList();
+        judgmentCountList_ = emptyIntList();
+        hasSetDropSpeed_ = false;
+        hasSetBeatmapDelay_ = false;
+        beatmapDelay_ = 0;
         speed_ = 0F;
-        kDAOEDCLEFG_ = 0;
-        isSaveScore_ = false;
-        mAMHOPGFOKD_ = false;
-        nMPPJPOJFDC_ = 0;
-        musicBasicId_ = 0;
-        combo_ = 0;
-        nGALDEAEBHG_ = 0;
-        fCFNKIDLDHJ_ = 0;
-        gDOMKIHOKCC_ = 0;
         return this;
       }
 
@@ -913,60 +600,27 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.MusicGameSettleReqOuterClass.MusicGameSettleReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.correctHit_ = correctHit_;
+          result.keyAudioVolume_ = keyAudioVolume_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          oEAHADEGEOA_.makeImmutable();
-          result.oEAHADEGEOA_ = oEAHADEGEOA_;
+          buriedPointNoteList_.makeImmutable();
+          result.buriedPointNoteList_ = buriedPointNoteList_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.ugcGuid_ = ugcGuid_;
+          judgmentCountList_.makeImmutable();
+          result.judgmentCountList_ = judgmentCountList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.bPNLLFDJJOL_ = bPNLLFDJJOL_;
+          result.hasSetDropSpeed_ = hasSetDropSpeed_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.score_ = score_;
+          result.hasSetBeatmapDelay_ = hasSetBeatmapDelay_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.mECALGKAKJK_ = mECALGKAKJK_;
+          result.beatmapDelay_ = beatmapDelay_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.maxCombo_ = maxCombo_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          kPPICEDHMPN_.makeImmutable();
-          result.kPPICEDHMPN_ = kPPICEDHMPN_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.speed_ = speed_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.kDAOEDCLEFG_ = kDAOEDCLEFG_;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.isSaveScore_ = isSaveScore_;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.mAMHOPGFOKD_ = mAMHOPGFOKD_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.nMPPJPOJFDC_ = nMPPJPOJFDC_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.musicBasicId_ = musicBasicId_;
-        }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.combo_ = combo_;
-        }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.nGALDEAEBHG_ = nGALDEAEBHG_;
-        }
-        if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.fCFNKIDLDHJ_ = fCFNKIDLDHJ_;
-        }
-        if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.gDOMKIHOKCC_ = gDOMKIHOKCC_;
         }
       }
 
@@ -982,75 +636,42 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MusicGameSettleReqOuterClass.MusicGameSettleReq other) {
         if (other == emu.grasscutter.net.proto.MusicGameSettleReqOuterClass.MusicGameSettleReq.getDefaultInstance()) return this;
-        if (other.getCorrectHit() != 0) {
-          setCorrectHit(other.getCorrectHit());
+        if (other.getKeyAudioVolume() != 0) {
+          setKeyAudioVolume(other.getKeyAudioVolume());
         }
-        if (!other.oEAHADEGEOA_.isEmpty()) {
-          if (oEAHADEGEOA_.isEmpty()) {
-            oEAHADEGEOA_ = other.oEAHADEGEOA_;
-            oEAHADEGEOA_.makeImmutable();
+        if (!other.buriedPointNoteList_.isEmpty()) {
+          if (buriedPointNoteList_.isEmpty()) {
+            buriedPointNoteList_ = other.buriedPointNoteList_;
+            buriedPointNoteList_.makeImmutable();
             bitField0_ |= 0x00000002;
           } else {
-            ensureOEAHADEGEOAIsMutable();
-            oEAHADEGEOA_.addAll(other.oEAHADEGEOA_);
+            ensureBuriedPointNoteListIsMutable();
+            buriedPointNoteList_.addAll(other.buriedPointNoteList_);
           }
           onChanged();
         }
-        if (other.getUgcGuid() != 0L) {
-          setUgcGuid(other.getUgcGuid());
-        }
-        if (other.getBPNLLFDJJOL() != false) {
-          setBPNLLFDJJOL(other.getBPNLLFDJJOL());
-        }
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
-        }
-        if (other.getMECALGKAKJK() != 0) {
-          setMECALGKAKJK(other.getMECALGKAKJK());
-        }
-        if (other.getMaxCombo() != 0) {
-          setMaxCombo(other.getMaxCombo());
-        }
-        if (!other.kPPICEDHMPN_.isEmpty()) {
-          if (kPPICEDHMPN_.isEmpty()) {
-            kPPICEDHMPN_ = other.kPPICEDHMPN_;
-            kPPICEDHMPN_.makeImmutable();
-            bitField0_ |= 0x00000080;
+        if (!other.judgmentCountList_.isEmpty()) {
+          if (judgmentCountList_.isEmpty()) {
+            judgmentCountList_ = other.judgmentCountList_;
+            judgmentCountList_.makeImmutable();
+            bitField0_ |= 0x00000004;
           } else {
-            ensureKPPICEDHMPNIsMutable();
-            kPPICEDHMPN_.addAll(other.kPPICEDHMPN_);
+            ensureJudgmentCountListIsMutable();
+            judgmentCountList_.addAll(other.judgmentCountList_);
           }
           onChanged();
+        }
+        if (other.getHasSetDropSpeed() != false) {
+          setHasSetDropSpeed(other.getHasSetDropSpeed());
+        }
+        if (other.getHasSetBeatmapDelay() != false) {
+          setHasSetBeatmapDelay(other.getHasSetBeatmapDelay());
+        }
+        if (other.getBeatmapDelay() != 0) {
+          setBeatmapDelay(other.getBeatmapDelay());
         }
         if (java.lang.Float.floatToRawIntBits(other.getSpeed()) != 0) {
           setSpeed(other.getSpeed());
-        }
-        if (other.getKDAOEDCLEFG() != 0) {
-          setKDAOEDCLEFG(other.getKDAOEDCLEFG());
-        }
-        if (other.getIsSaveScore() != false) {
-          setIsSaveScore(other.getIsSaveScore());
-        }
-        if (other.getMAMHOPGFOKD() != false) {
-          setMAMHOPGFOKD(other.getMAMHOPGFOKD());
-        }
-        if (other.getNMPPJPOJFDC() != 0) {
-          setNMPPJPOJFDC(other.getNMPPJPOJFDC());
-        }
-        if (other.getMusicBasicId() != 0) {
-          setMusicBasicId(other.getMusicBasicId());
-        }
-        if (other.getCombo() != 0) {
-          setCombo(other.getCombo());
-        }
-        if (other.getNGALDEAEBHG() != 0) {
-          setNGALDEAEBHG(other.getNGALDEAEBHG());
-        }
-        if (other.getFCFNKIDLDHJ() != 0) {
-          setFCFNKIDLDHJ(other.getFCFNKIDLDHJ());
-        }
-        if (other.getGDOMKIHOKCC() != 0) {
-          setGDOMKIHOKCC(other.getGDOMKIHOKCC());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1077,117 +698,62 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
                 done = true;
                 break;
               case 8: {
-                ugcGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000004;
+                keyAudioVolume_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                maxCombo_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                int v = input.readUInt32();
+                ensureBuriedPointNoteListIsMutable();
+                buriedPointNoteList_.addInt(v);
                 break;
               } // case 16
+              case 18: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureBuriedPointNoteListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  buriedPointNoteList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 18
               case 32: {
-                nMPPJPOJFDC_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
+                int v = input.readUInt32();
+                ensureJudgmentCountListIsMutable();
+                judgmentCountList_.addInt(v);
                 break;
               } // case 32
-              case 40: {
-                int v = input.readUInt32();
-                ensureKPPICEDHMPNIsMutable();
-                kPPICEDHMPN_.addInt(v);
-                break;
-              } // case 40
-              case 42: {
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureKPPICEDHMPNIsMutable();
+                ensureJudgmentCountListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  kPPICEDHMPN_.addInt(input.readUInt32());
+                  judgmentCountList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
+              } // case 34
               case 48: {
-                isSaveScore_ = input.readBool();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 48
-              case 56: {
-                correctHit_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 56
-              case 64: {
-                score_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 64
-              case 72: {
-                combo_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
-                break;
-              } // case 72
-              case 88: {
-                musicBasicId_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
-                break;
-              } // case 88
-              case 112: {
-                mECALGKAKJK_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 112
-              case 120: {
-                nGALDEAEBHG_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
-                break;
-              } // case 120
-              case 2616: {
-                int v = input.readUInt32();
-                ensureOEAHADEGEOAIsMutable();
-                oEAHADEGEOA_.addInt(v);
-                break;
-              } // case 2616
-              case 2618: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureOEAHADEGEOAIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  oEAHADEGEOA_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 2618
-              case 5976: {
-                gDOMKIHOKCC_ = input.readUInt32();
-                bitField0_ |= 0x00020000;
-                break;
-              } // case 5976
-              case 7504: {
-                fCFNKIDLDHJ_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 7504
-              case 9584: {
-                mAMHOPGFOKD_ = input.readBool();
-                bitField0_ |= 0x00000800;
-                break;
-              } // case 9584
-              case 9600: {
-                bPNLLFDJJOL_ = input.readBool();
+                hasSetDropSpeed_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 9600
-              case 13029: {
+              } // case 48
+              case 88: {
+                hasSetBeatmapDelay_ = input.readBool();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 88
+              case 96: {
+                beatmapDelay_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 96
+              case 125: {
                 speed_ = input.readFloat();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000040;
                 break;
-              } // case 13029
-              case 13992: {
-                kDAOEDCLEFG_ = input.readUInt32();
-                bitField0_ |= 0x00000200;
-                break;
-              } // case 13992
+              } // case 125
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1205,369 +771,305 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private int correctHit_ ;
+      private int keyAudioVolume_ ;
       /**
-       * <code>uint32 correct_hit = 7;</code>
-       * @return The correctHit.
+       * <code>uint32 key_audio_volume = 1;</code>
+       * @return The keyAudioVolume.
        */
       @java.lang.Override
-      public int getCorrectHit() {
-        return correctHit_;
+      public int getKeyAudioVolume() {
+        return keyAudioVolume_;
       }
       /**
-       * <code>uint32 correct_hit = 7;</code>
-       * @param value The correctHit to set.
+       * <code>uint32 key_audio_volume = 1;</code>
+       * @param value The keyAudioVolume to set.
        * @return This builder for chaining.
        */
-      public Builder setCorrectHit(int value) {
+      public Builder setKeyAudioVolume(int value) {
 
-        correctHit_ = value;
+        keyAudioVolume_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 correct_hit = 7;</code>
+       * <code>uint32 key_audio_volume = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCorrectHit() {
+      public Builder clearKeyAudioVolume() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        correctHit_ = 0;
+        keyAudioVolume_ = 0;
         onChanged();
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList oEAHADEGEOA_ = emptyIntList();
-      private void ensureOEAHADEGEOAIsMutable() {
-        if (!oEAHADEGEOA_.isModifiable()) {
-          oEAHADEGEOA_ = makeMutableCopy(oEAHADEGEOA_);
+      private com.google.protobuf.Internal.IntList buriedPointNoteList_ = emptyIntList();
+      private void ensureBuriedPointNoteListIsMutable() {
+        if (!buriedPointNoteList_.isModifiable()) {
+          buriedPointNoteList_ = makeMutableCopy(buriedPointNoteList_);
         }
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 OEAHADEGEOA = 327;</code>
-       * @return A list containing the oEAHADEGEOA.
+       * <code>repeated uint32 buried_point_note_list = 2;</code>
+       * @return A list containing the buriedPointNoteList.
        */
       public java.util.List<java.lang.Integer>
-          getOEAHADEGEOAList() {
-        oEAHADEGEOA_.makeImmutable();
-        return oEAHADEGEOA_;
+          getBuriedPointNoteListList() {
+        buriedPointNoteList_.makeImmutable();
+        return buriedPointNoteList_;
       }
       /**
-       * <code>repeated uint32 OEAHADEGEOA = 327;</code>
-       * @return The count of oEAHADEGEOA.
+       * <code>repeated uint32 buried_point_note_list = 2;</code>
+       * @return The count of buriedPointNoteList.
        */
-      public int getOEAHADEGEOACount() {
-        return oEAHADEGEOA_.size();
+      public int getBuriedPointNoteListCount() {
+        return buriedPointNoteList_.size();
       }
       /**
-       * <code>repeated uint32 OEAHADEGEOA = 327;</code>
+       * <code>repeated uint32 buried_point_note_list = 2;</code>
        * @param index The index of the element to return.
-       * @return The oEAHADEGEOA at the given index.
+       * @return The buriedPointNoteList at the given index.
        */
-      public int getOEAHADEGEOA(int index) {
-        return oEAHADEGEOA_.getInt(index);
+      public int getBuriedPointNoteList(int index) {
+        return buriedPointNoteList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 OEAHADEGEOA = 327;</code>
+       * <code>repeated uint32 buried_point_note_list = 2;</code>
        * @param index The index to set the value at.
-       * @param value The oEAHADEGEOA to set.
+       * @param value The buriedPointNoteList to set.
        * @return This builder for chaining.
        */
-      public Builder setOEAHADEGEOA(
+      public Builder setBuriedPointNoteList(
           int index, int value) {
 
-        ensureOEAHADEGEOAIsMutable();
-        oEAHADEGEOA_.setInt(index, value);
+        ensureBuriedPointNoteListIsMutable();
+        buriedPointNoteList_.setInt(index, value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 OEAHADEGEOA = 327;</code>
-       * @param value The oEAHADEGEOA to add.
+       * <code>repeated uint32 buried_point_note_list = 2;</code>
+       * @param value The buriedPointNoteList to add.
        * @return This builder for chaining.
        */
-      public Builder addOEAHADEGEOA(int value) {
+      public Builder addBuriedPointNoteList(int value) {
 
-        ensureOEAHADEGEOAIsMutable();
-        oEAHADEGEOA_.addInt(value);
+        ensureBuriedPointNoteListIsMutable();
+        buriedPointNoteList_.addInt(value);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 OEAHADEGEOA = 327;</code>
-       * @param values The oEAHADEGEOA to add.
+       * <code>repeated uint32 buried_point_note_list = 2;</code>
+       * @param values The buriedPointNoteList to add.
        * @return This builder for chaining.
        */
-      public Builder addAllOEAHADEGEOA(
+      public Builder addAllBuriedPointNoteList(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureOEAHADEGEOAIsMutable();
+        ensureBuriedPointNoteListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, oEAHADEGEOA_);
+            values, buriedPointNoteList_);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 OEAHADEGEOA = 327;</code>
+       * <code>repeated uint32 buried_point_note_list = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOEAHADEGEOA() {
-        oEAHADEGEOA_ = emptyIntList();
+      public Builder clearBuriedPointNoteList() {
+        buriedPointNoteList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private long ugcGuid_ ;
-      /**
-       * <code>uint64 ugc_guid = 1;</code>
-       * @return The ugcGuid.
-       */
-      @java.lang.Override
-      public long getUgcGuid() {
-        return ugcGuid_;
+      private com.google.protobuf.Internal.IntList judgmentCountList_ = emptyIntList();
+      private void ensureJudgmentCountListIsMutable() {
+        if (!judgmentCountList_.isModifiable()) {
+          judgmentCountList_ = makeMutableCopy(judgmentCountList_);
+        }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>uint64 ugc_guid = 1;</code>
-       * @param value The ugcGuid to set.
+       * <code>repeated uint32 judgment_count_list = 4;</code>
+       * @return A list containing the judgmentCountList.
+       */
+      public java.util.List<java.lang.Integer>
+          getJudgmentCountListList() {
+        judgmentCountList_.makeImmutable();
+        return judgmentCountList_;
+      }
+      /**
+       * <code>repeated uint32 judgment_count_list = 4;</code>
+       * @return The count of judgmentCountList.
+       */
+      public int getJudgmentCountListCount() {
+        return judgmentCountList_.size();
+      }
+      /**
+       * <code>repeated uint32 judgment_count_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The judgmentCountList at the given index.
+       */
+      public int getJudgmentCountList(int index) {
+        return judgmentCountList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 judgment_count_list = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The judgmentCountList to set.
        * @return This builder for chaining.
        */
-      public Builder setUgcGuid(long value) {
+      public Builder setJudgmentCountList(
+          int index, int value) {
 
-        ugcGuid_ = value;
+        ensureJudgmentCountListIsMutable();
+        judgmentCountList_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 ugc_guid = 1;</code>
+       * <code>repeated uint32 judgment_count_list = 4;</code>
+       * @param value The judgmentCountList to add.
        * @return This builder for chaining.
        */
-      public Builder clearUgcGuid() {
+      public Builder addJudgmentCountList(int value) {
+
+        ensureJudgmentCountListIsMutable();
+        judgmentCountList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 judgment_count_list = 4;</code>
+       * @param values The judgmentCountList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllJudgmentCountList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureJudgmentCountListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, judgmentCountList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 judgment_count_list = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJudgmentCountList() {
+        judgmentCountList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        ugcGuid_ = 0L;
         onChanged();
         return this;
       }
 
-      private boolean bPNLLFDJJOL_ ;
+      private boolean hasSetDropSpeed_ ;
       /**
-       * <code>bool BPNLLFDJJOL = 1200;</code>
-       * @return The bPNLLFDJJOL.
+       * <code>bool has_set_drop_speed = 6;</code>
+       * @return The hasSetDropSpeed.
        */
       @java.lang.Override
-      public boolean getBPNLLFDJJOL() {
-        return bPNLLFDJJOL_;
+      public boolean getHasSetDropSpeed() {
+        return hasSetDropSpeed_;
       }
       /**
-       * <code>bool BPNLLFDJJOL = 1200;</code>
-       * @param value The bPNLLFDJJOL to set.
+       * <code>bool has_set_drop_speed = 6;</code>
+       * @param value The hasSetDropSpeed to set.
        * @return This builder for chaining.
        */
-      public Builder setBPNLLFDJJOL(boolean value) {
+      public Builder setHasSetDropSpeed(boolean value) {
 
-        bPNLLFDJJOL_ = value;
+        hasSetDropSpeed_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool BPNLLFDJJOL = 1200;</code>
+       * <code>bool has_set_drop_speed = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBPNLLFDJJOL() {
+      public Builder clearHasSetDropSpeed() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        bPNLLFDJJOL_ = false;
+        hasSetDropSpeed_ = false;
         onChanged();
         return this;
       }
 
-      private int score_ ;
+      private boolean hasSetBeatmapDelay_ ;
       /**
-       * <code>uint32 score = 8;</code>
-       * @return The score.
+       * <code>bool has_set_beatmap_delay = 11;</code>
+       * @return The hasSetBeatmapDelay.
        */
       @java.lang.Override
-      public int getScore() {
-        return score_;
+      public boolean getHasSetBeatmapDelay() {
+        return hasSetBeatmapDelay_;
       }
       /**
-       * <code>uint32 score = 8;</code>
-       * @param value The score to set.
+       * <code>bool has_set_beatmap_delay = 11;</code>
+       * @param value The hasSetBeatmapDelay to set.
        * @return This builder for chaining.
        */
-      public Builder setScore(int value) {
+      public Builder setHasSetBeatmapDelay(boolean value) {
 
-        score_ = value;
+        hasSetBeatmapDelay_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 score = 8;</code>
+       * <code>bool has_set_beatmap_delay = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearScore() {
+      public Builder clearHasSetBeatmapDelay() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        score_ = 0;
+        hasSetBeatmapDelay_ = false;
         onChanged();
         return this;
       }
 
-      private int mECALGKAKJK_ ;
+      private int beatmapDelay_ ;
       /**
-       * <code>uint32 MECALGKAKJK = 14;</code>
-       * @return The mECALGKAKJK.
+       * <code>uint32 beatmap_delay = 12;</code>
+       * @return The beatmapDelay.
        */
       @java.lang.Override
-      public int getMECALGKAKJK() {
-        return mECALGKAKJK_;
+      public int getBeatmapDelay() {
+        return beatmapDelay_;
       }
       /**
-       * <code>uint32 MECALGKAKJK = 14;</code>
-       * @param value The mECALGKAKJK to set.
+       * <code>uint32 beatmap_delay = 12;</code>
+       * @param value The beatmapDelay to set.
        * @return This builder for chaining.
        */
-      public Builder setMECALGKAKJK(int value) {
+      public Builder setBeatmapDelay(int value) {
 
-        mECALGKAKJK_ = value;
+        beatmapDelay_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MECALGKAKJK = 14;</code>
+       * <code>uint32 beatmap_delay = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMECALGKAKJK() {
+      public Builder clearBeatmapDelay() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        mECALGKAKJK_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int maxCombo_ ;
-      /**
-       * <code>uint32 max_combo = 2;</code>
-       * @return The maxCombo.
-       */
-      @java.lang.Override
-      public int getMaxCombo() {
-        return maxCombo_;
-      }
-      /**
-       * <code>uint32 max_combo = 2;</code>
-       * @param value The maxCombo to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxCombo(int value) {
-
-        maxCombo_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 max_combo = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaxCombo() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        maxCombo_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList kPPICEDHMPN_ = emptyIntList();
-      private void ensureKPPICEDHMPNIsMutable() {
-        if (!kPPICEDHMPN_.isModifiable()) {
-          kPPICEDHMPN_ = makeMutableCopy(kPPICEDHMPN_);
-        }
-        bitField0_ |= 0x00000080;
-      }
-      /**
-       * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-       * @return A list containing the kPPICEDHMPN.
-       */
-      public java.util.List<java.lang.Integer>
-          getKPPICEDHMPNList() {
-        kPPICEDHMPN_.makeImmutable();
-        return kPPICEDHMPN_;
-      }
-      /**
-       * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-       * @return The count of kPPICEDHMPN.
-       */
-      public int getKPPICEDHMPNCount() {
-        return kPPICEDHMPN_.size();
-      }
-      /**
-       * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-       * @param index The index of the element to return.
-       * @return The kPPICEDHMPN at the given index.
-       */
-      public int getKPPICEDHMPN(int index) {
-        return kPPICEDHMPN_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-       * @param index The index to set the value at.
-       * @param value The kPPICEDHMPN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKPPICEDHMPN(
-          int index, int value) {
-
-        ensureKPPICEDHMPNIsMutable();
-        kPPICEDHMPN_.setInt(index, value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-       * @param value The kPPICEDHMPN to add.
-       * @return This builder for chaining.
-       */
-      public Builder addKPPICEDHMPN(int value) {
-
-        ensureKPPICEDHMPNIsMutable();
-        kPPICEDHMPN_.addInt(value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-       * @param values The kPPICEDHMPN to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllKPPICEDHMPN(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureKPPICEDHMPNIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, kPPICEDHMPN_);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 KPPICEDHMPN = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKPPICEDHMPN() {
-        kPPICEDHMPN_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000080);
+        beatmapDelay_ = 0;
         onChanged();
         return this;
       }
 
       private float speed_ ;
       /**
-       * <code>float speed = 1628;</code>
+       * <code>float speed = 15;</code>
        * @return The speed.
        */
       @java.lang.Override
@@ -1575,312 +1077,24 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
         return speed_;
       }
       /**
-       * <code>float speed = 1628;</code>
+       * <code>float speed = 15;</code>
        * @param value The speed to set.
        * @return This builder for chaining.
        */
       public Builder setSpeed(float value) {
 
         speed_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>float speed = 1628;</code>
+       * <code>float speed = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearSpeed() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000040);
         speed_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private int kDAOEDCLEFG_ ;
-      /**
-       * <code>uint32 KDAOEDCLEFG = 1749;</code>
-       * @return The kDAOEDCLEFG.
-       */
-      @java.lang.Override
-      public int getKDAOEDCLEFG() {
-        return kDAOEDCLEFG_;
-      }
-      /**
-       * <code>uint32 KDAOEDCLEFG = 1749;</code>
-       * @param value The kDAOEDCLEFG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKDAOEDCLEFG(int value) {
-
-        kDAOEDCLEFG_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 KDAOEDCLEFG = 1749;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKDAOEDCLEFG() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        kDAOEDCLEFG_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isSaveScore_ ;
-      /**
-       * <code>bool is_save_score = 6;</code>
-       * @return The isSaveScore.
-       */
-      @java.lang.Override
-      public boolean getIsSaveScore() {
-        return isSaveScore_;
-      }
-      /**
-       * <code>bool is_save_score = 6;</code>
-       * @param value The isSaveScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsSaveScore(boolean value) {
-
-        isSaveScore_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_save_score = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsSaveScore() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        isSaveScore_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean mAMHOPGFOKD_ ;
-      /**
-       * <code>bool MAMHOPGFOKD = 1198;</code>
-       * @return The mAMHOPGFOKD.
-       */
-      @java.lang.Override
-      public boolean getMAMHOPGFOKD() {
-        return mAMHOPGFOKD_;
-      }
-      /**
-       * <code>bool MAMHOPGFOKD = 1198;</code>
-       * @param value The mAMHOPGFOKD to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMAMHOPGFOKD(boolean value) {
-
-        mAMHOPGFOKD_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool MAMHOPGFOKD = 1198;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMAMHOPGFOKD() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        mAMHOPGFOKD_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int nMPPJPOJFDC_ ;
-      /**
-       * <code>uint32 NMPPJPOJFDC = 4;</code>
-       * @return The nMPPJPOJFDC.
-       */
-      @java.lang.Override
-      public int getNMPPJPOJFDC() {
-        return nMPPJPOJFDC_;
-      }
-      /**
-       * <code>uint32 NMPPJPOJFDC = 4;</code>
-       * @param value The nMPPJPOJFDC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNMPPJPOJFDC(int value) {
-
-        nMPPJPOJFDC_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NMPPJPOJFDC = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNMPPJPOJFDC() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        nMPPJPOJFDC_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int musicBasicId_ ;
-      /**
-       * <code>uint32 music_basic_id = 11;</code>
-       * @return The musicBasicId.
-       */
-      @java.lang.Override
-      public int getMusicBasicId() {
-        return musicBasicId_;
-      }
-      /**
-       * <code>uint32 music_basic_id = 11;</code>
-       * @param value The musicBasicId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMusicBasicId(int value) {
-
-        musicBasicId_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 music_basic_id = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMusicBasicId() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        musicBasicId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int combo_ ;
-      /**
-       * <code>uint32 combo = 9;</code>
-       * @return The combo.
-       */
-      @java.lang.Override
-      public int getCombo() {
-        return combo_;
-      }
-      /**
-       * <code>uint32 combo = 9;</code>
-       * @param value The combo to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCombo(int value) {
-
-        combo_ = value;
-        bitField0_ |= 0x00004000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 combo = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCombo() {
-        bitField0_ = (bitField0_ & ~0x00004000);
-        combo_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int nGALDEAEBHG_ ;
-      /**
-       * <code>uint32 NGALDEAEBHG = 15;</code>
-       * @return The nGALDEAEBHG.
-       */
-      @java.lang.Override
-      public int getNGALDEAEBHG() {
-        return nGALDEAEBHG_;
-      }
-      /**
-       * <code>uint32 NGALDEAEBHG = 15;</code>
-       * @param value The nGALDEAEBHG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNGALDEAEBHG(int value) {
-
-        nGALDEAEBHG_ = value;
-        bitField0_ |= 0x00008000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 NGALDEAEBHG = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNGALDEAEBHG() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        nGALDEAEBHG_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int fCFNKIDLDHJ_ ;
-      /**
-       * <code>uint32 FCFNKIDLDHJ = 938;</code>
-       * @return The fCFNKIDLDHJ.
-       */
-      @java.lang.Override
-      public int getFCFNKIDLDHJ() {
-        return fCFNKIDLDHJ_;
-      }
-      /**
-       * <code>uint32 FCFNKIDLDHJ = 938;</code>
-       * @param value The fCFNKIDLDHJ to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFCFNKIDLDHJ(int value) {
-
-        fCFNKIDLDHJ_ = value;
-        bitField0_ |= 0x00010000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 FCFNKIDLDHJ = 938;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFCFNKIDLDHJ() {
-        bitField0_ = (bitField0_ & ~0x00010000);
-        fCFNKIDLDHJ_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gDOMKIHOKCC_ ;
-      /**
-       * <code>uint32 GDOMKIHOKCC = 747;</code>
-       * @return The gDOMKIHOKCC.
-       */
-      @java.lang.Override
-      public int getGDOMKIHOKCC() {
-        return gDOMKIHOKCC_;
-      }
-      /**
-       * <code>uint32 GDOMKIHOKCC = 747;</code>
-       * @param value The gDOMKIHOKCC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGDOMKIHOKCC(int value) {
-
-        gDOMKIHOKCC_ = value;
-        bitField0_ |= 0x00020000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 GDOMKIHOKCC = 747;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGDOMKIHOKCC() {
-        bitField0_ = (bitField0_ & ~0x00020000);
-        gDOMKIHOKCC_ = 0;
         onChanged();
         return this;
       }
@@ -1950,18 +1164,13 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\030MusicGameSettleReq.proto\"\203\003\n\022MusicGame" +
-      "SettleReq\022\023\n\013correct_hit\030\007 \001(\r\022\024\n\013OEAHAD" +
-      "EGEOA\030\307\002 \003(\r\022\020\n\010ugc_guid\030\001 \001(\004\022\024\n\013BPNLLF" +
-      "DJJOL\030\260\t \001(\010\022\r\n\005score\030\010 \001(\r\022\023\n\013MECALGKAK" +
-      "JK\030\016 \001(\r\022\021\n\tmax_combo\030\002 \001(\r\022\023\n\013KPPICEDHM" +
-      "PN\030\005 \003(\r\022\016\n\005speed\030\334\014 \001(\002\022\024\n\013KDAOEDCLEFG\030" +
-      "\325\r \001(\r\022\025\n\ris_save_score\030\006 \001(\010\022\024\n\013MAMHOPG" +
-      "FOKD\030\256\t \001(\010\022\023\n\013NMPPJPOJFDC\030\004 \001(\r\022\026\n\016musi" +
-      "c_basic_id\030\013 \001(\r\022\r\n\005combo\030\t \001(\r\022\023\n\013NGALD" +
-      "EAEBHG\030\017 \001(\r\022\024\n\013FCFNKIDLDHJ\030\252\007 \001(\r\022\024\n\013GD" +
-      "OMKIHOKCC\030\353\005 \001(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "\n\030MusicGameSettleReq.proto\"\314\001\n\022MusicGame" +
+      "SettleReq\022\030\n\020key_audio_volume\030\001 \001(\r\022\036\n\026b" +
+      "uried_point_note_list\030\002 \003(\r\022\033\n\023judgment_" +
+      "count_list\030\004 \003(\r\022\032\n\022has_set_drop_speed\030\006" +
+      " \001(\010\022\035\n\025has_set_beatmap_delay\030\013 \001(\010\022\025\n\rb" +
+      "eatmap_delay\030\014 \001(\r\022\r\n\005speed\030\017 \001(\002B\033\n\031emu" +
+      ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1972,7 +1181,7 @@ public final class MusicGameSettleReqOuterClass extends com.google.protobuf.Gene
     internal_static_MusicGameSettleReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MusicGameSettleReq_descriptor,
-        new java.lang.String[] { "CorrectHit", "OEAHADEGEOA", "UgcGuid", "BPNLLFDJJOL", "Score", "MECALGKAKJK", "MaxCombo", "KPPICEDHMPN", "Speed", "KDAOEDCLEFG", "IsSaveScore", "MAMHOPGFOKD", "NMPPJPOJFDC", "MusicBasicId", "Combo", "NGALDEAEBHG", "FCFNKIDLDHJ", "GDOMKIHOKCC", });
+        new java.lang.String[] { "KeyAudioVolume", "BuriedPointNoteList", "JudgmentCountList", "HasSetDropSpeed", "HasSetBeatmapDelay", "BeatmapDelay", "Speed", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

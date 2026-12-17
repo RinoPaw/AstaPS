@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGSkillHpChangeType.proto";
+
+message GCGSkillPreviewHpInfo {
+  GCGSkillHpChangeType change_type = 4;
+  bool ABEHGFIFECN = 7;
+  uint32 hp_change_value = 9;
+}

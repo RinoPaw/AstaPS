@@ -1,0 +1,32 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatAvatarBrief.proto";
+import "RoleCombatAvatarPosition.proto";
+import "RoleCombatAvatarUse.proto";
+import "RoleCombatCardPool.proto";
+import "RoleCombatFinishedLevelInfo.proto";
+import "RoleCombatLevelInfo.proto";
+import "RoleCombatStagePhase.proto";
+import "Uint32Pair.proto";
+
+message RoleCombatBattleData {
+  repeated RoleCombatAvatarBrief reserve_avatar_list = 1;
+  uint32 _cur_round_num = 2;
+  repeated RoleCombatAvatarPosition avatar_position_list = 3;
+  repeated RoleCombatFinishedLevelInfo finished_level_list = 4;
+  repeated uint32 passed_round_list = 5;
+  RoleCombatStagePhase _stage_phase = 6;
+  repeated Uint32Pair build_group_list = 7;
+  uint32 level_id = 8;
+  uint32 coin_num = 9;
+  uint32 finished_round_num = 10;
+  RoleCombatLevelInfo level_info = 11;
+  repeated RoleCombatAvatarUse avatar_use_list = 12;
+  repeated uint64 avatar_guid_list = 13;
+  uint32 remaining_avatar_refresh_count = 14;
+  RoleCombatCardPool card_pool = 15;
+  uint32 overall_build_level = 1217;
+  bool NBKPIIFNLDK = 1691;
+}

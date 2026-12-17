@@ -125,8 +125,6 @@ public class GameSession implements GameSessionManager.KcpChannel {
         send(basePacket);
     }
 
-    private static final java.util.Set<Integer> MUTED_LOG_OPCODES = java.util.Set.of(2497);
-
     public void send(BasePacket packet) {
 
         // The last word on cutscenes. The two places that build one already check this, so nothing
@@ -140,12 +138,12 @@ public class GameSession implements GameSessionManager.KcpChannel {
         }
 
         if (packet.getOpcode() <= 0) {
-            // A non-positive opcode is a message 7.1 has no known CmdId for. Named once per packet
+            // A non-positive opcode is a message with no current binding. Named once per packet
             // class, at debug: there are dozens of them and none is actionable in normal play.
             if (missingCmdIdReported.add(packet.getClass().getSimpleName())) {
                 Grasscutter.getLogger()
                         .debug(
-                                "{} has no 7.1 CmdId, so it is not being sent.",
+                                "{} has no current CmdId, so it is not being sent.",
                                 packet.getClass().getSimpleName());
             }
             return;
@@ -290,9 +288,13 @@ public class GameSession implements GameSessionManager.KcpChannel {
                     }
                     return; // Bad packet
                 }
-                int opcode = packet.readShort();
-                int headerLength = packet.readShort();
+                // CmdIds above 32767 are valid, including Beyond activity requests.
+                int opcode = packet.readUnsignedShort();
+                int headerLength = packet.readUnsignedShort();
                 int payloadLength = packet.readInt();
+                if (payloadLength < 0 || payloadLength > packet.readableBytes() - headerLength - 2) {
+                    return;
+                }
                 byte[] header = new byte[headerLength];
                 byte[] payload = new byte[payloadLength];
 

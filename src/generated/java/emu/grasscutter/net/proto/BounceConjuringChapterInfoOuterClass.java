@@ -37,16 +37,16 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
     int getChapterId();
 
     /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
-     */
-    int getOpenTime();
-
-    /**
      * <code>uint32 best_score = 2;</code>
      * @return The bestScore.
      */
     int getBestScore();
+
+    /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    int getOpenTime();
   }
   /**
    * Protobuf type {@code BounceConjuringChapterInfo}
@@ -101,17 +101,6 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
       return chapterId_;
     }
 
-    public static final int OPEN_TIME_FIELD_NUMBER = 3;
-    private int openTime_ = 0;
-    /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
-     */
-    @java.lang.Override
-    public int getOpenTime() {
-      return openTime_;
-    }
-
     public static final int BEST_SCORE_FIELD_NUMBER = 2;
     private int bestScore_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
     @java.lang.Override
     public int getBestScore() {
       return bestScore_;
+    }
+
+    public static final int OPEN_TIME_FIELD_NUMBER = 3;
+    private int openTime_ = 0;
+    /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    @java.lang.Override
+    public int getOpenTime() {
+      return openTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,10 +188,10 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
 
       if (getChapterId()
           != other.getChapterId()) return false;
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (getBestScore()
           != other.getBestScore()) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,10 +205,10 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + CHAPTER_ID_FIELD_NUMBER;
       hash = (53 * hash) + getChapterId();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getBestScore();
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,8 +341,8 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         chapterId_ = 0;
-        openTime_ = 0;
         bestScore_ = 0;
+        openTime_ = 0;
         return this;
       }
 
@@ -380,10 +380,10 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
           result.chapterId_ = chapterId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.openTime_ = openTime_;
+          result.bestScore_ = bestScore_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.bestScore_ = bestScore_;
+          result.openTime_ = openTime_;
         }
       }
 
@@ -402,11 +402,11 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
         if (other.getChapterId() != 0) {
           setChapterId(other.getChapterId());
         }
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
-        }
         if (other.getBestScore() != 0) {
           setBestScore(other.getBestScore());
+        }
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -439,12 +439,12 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
               } // case 8
               case 16: {
                 bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -496,38 +496,6 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
         return this;
       }
 
-      private int openTime_ ;
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @return The openTime.
-       */
-      @java.lang.Override
-      public int getOpenTime() {
-        return openTime_;
-      }
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @param value The openTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOpenTime(int value) {
-
-        openTime_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        openTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int bestScore_ ;
       /**
        * <code>uint32 best_score = 2;</code>
@@ -545,7 +513,7 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
       public Builder setBestScore(int value) {
 
         bestScore_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -554,8 +522,40 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearBestScore() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         bestScore_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int openTime_ ;
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return The openTime.
+       */
+      @java.lang.Override
+      public int getOpenTime() {
+        return openTime_;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @param value The openTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOpenTime(int value) {
+
+        openTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOpenTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        openTime_ = 0;
         onChanged();
         return this;
       }
@@ -627,7 +627,7 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n BounceConjuringChapterInfo.proto\"W\n\032Bo" +
       "unceConjuringChapterInfo\022\022\n\nchapter_id\030\001" +
-      " \001(\r\022\021\n\topen_time\030\003 \001(\r\022\022\n\nbest_score\030\002 " +
+      " \001(\r\022\022\n\nbest_score\030\002 \001(\r\022\021\n\topen_time\030\003 " +
       "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +639,7 @@ public final class BounceConjuringChapterInfoOuterClass extends com.google.proto
     internal_static_BounceConjuringChapterInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BounceConjuringChapterInfo_descriptor,
-        new java.lang.String[] { "ChapterId", "OpenTime", "BestScore", });
+        new java.lang.String[] { "ChapterId", "BestScore", "OpenTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 8470
 message _GetShopBatchReq {
-  repeated uint32 shop_type_list = 12;
+  repeated uint32 shop_type_list = 11;
 }

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalDutyGrowConfigData {
+  float HJGFJLNDJBE = 1;
+  float OKHLCMLNDFL = 2;
+  float CJGEKDNOILH = 3;
+  uint32 GIIFFCILAIL = 4;
+  float max_stamina = 5;
+  uint32 CHJBKDCCILL = 501;
+}

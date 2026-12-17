@@ -1,0 +1,3587 @@
+{
+  "disabled": {
+    "AvatarChangeElementTypeRsp": 0,
+    "BeyondLeaveHallRsp": 0,
+    "CheckUgcStateReq": 0,
+    "CheckUgcStateRsp": 0,
+    "ClientAbilitiesInitFinishCombineRsp1": 0,
+    "ClientAbilitiesInitFinishCombineRsp2": 0,
+    "CombineReqUnionCmd": 0,
+    "EntityAiKillSelfNotify": 0,
+    "ExecuteGroupTriggerRsp": 0,
+    "GetAllH5ActivityInfoReq": 0,
+    "GetFriendShowNameCardInfoReq": 0,
+    "GetHeadFrameDataReq": 0,
+    "GetPlayerHomeCompInfoReq": 0,
+    "HomeAvatarSummonEventRsp": 0,
+    "HomeAvatarSummonFinishRsp": 0,
+    "HomeGetBasicInfoReq": 0,
+    "HomeGetOnlineStatusReq": 0,
+    "HomeSceneInitFinishRsp": 0,
+    "HomeSceneJumpRsp": 0,
+    "HomeTransferRsp": 0,
+    "InteractDailyDungeonInfoNotify": 0,
+    "LaunchFireworksRsp": 0,
+    "MusicGameStartRsp": 0,
+    "NONE": 0,
+    "PlayerEnterChildMapLayerNotify": 0,
+    "PlayerEnterMapLayerNotify": 0,
+    "PlayerForceExitReq": 0,
+    "PlayerForceExitRsp": 0,
+    "ReformFireworksRsp": 0,
+    "SceneEntityDrownRsp": 0,
+    "SetFriendEnterHomeOptionRsp": 0,
+    "SetPlayerPropRsp": 0,
+    "TeamHexenzirkelChangeNotify": -1015,
+    "Unk": 0,
+    "UnlockMapLayerGroupReq": -1016,
+    "UnlockMapLayerGroupRsp": -1017,
+    "WatcherChangeNotify": 0,
+    "WorldPlayerReviveRsp": 0,
+    "_AvatarEscoffierSkillCookReq": 0
+  },
+  "enum_values": {
+    "ANECKIDICPF": {
+      "V50": "_DetailVersionType_V_50",
+      "V57": "_DetailVersionType_V_57"
+    },
+    "BGFBMPACAML": {
+      "Ps4": "PlatformType_PS_4",
+      "Ps5": "PlatformType_PS_5"
+    },
+    "BMJCMFJFJHF": {
+      "LanV5CardGame": "UgcType_LAN_V_5_CARD_GAME"
+    },
+    "CAFDFMNAJDO": {
+      "LifeByOwnerV2": "_LifeByOwnerType_LIFE_BY_OWNER_V_2",
+      "LifeByOwnerV3": "_LifeByOwnerType_LIFE_BY_OWNER_V_3"
+    },
+    "CFFCCNHCIOJ": {
+      "ClientPlayGreatFestivalV2SheetRestoreType": "_ClientPlayType_CLIENT_PLAY_GREAT_FESTIVAL_V_2_SHEET_RESTORE_TYPE",
+      "ClientPlayLanV4PushBoxType": "_ClientPlayType_CLIENT_PLAY_LAN_V_4_PUSH_BOX_TYPE",
+      "ClientPlayLanV5CardNpcLevelType": "_ClientPlayType_CLIENT_PLAY_LAN_V_5_CARD_NPC_LEVEL_TYPE",
+      "ClientPlayLanV5CardType": "_ClientPlayType_CLIENT_PLAY_LAN_V_5_CARD_TYPE",
+      "ClientPlayLanV6Danmaku": "_ClientPlayType_CLIENT_PLAY_LAN_V_6_DANMAKU",
+      "ClientPlayPaintingRepairV2": "_ClientPlayType_CLIENT_PLAY_PAINTING_REPAIR_V_2"
+    },
+    "EODHJJHLLIJ": {
+      "GenericsPinDict": "InstructionPinTagKind_GENERICS_PIN_DICT_KIND"
+    },
+    "HNKEJOLNPNL": {
+      "BlockPolygon": "REASON_BLOCK_POLYGON",
+      "None": "REASON_NONE",
+      "Remove": "REASON_REMOVE"
+    },
+    "JPLCLLDNNFM": {
+      "AutoReplace": "ICE_CREATURE_AUTO_REPLACE_AUTO_REPLACE",
+      "None": "ICE_CREATURE_AUTO_REPLACE_NONE",
+      "NotAutoReplace": "ICE_CREATURE_AUTO_REPLACE_NOT_AUTO_REPLACE"
+    },
+    "NODJMPHCNKG": {
+      "ChangeHpAddEffigyChallengeV5": "ChangHpReason_CHANGE_HP_ADD_EFFIGY_CHALLENGE_V_5"
+    },
+    "OBJCNNICPDA": {
+      "None": "SNEZHNAYA_TRAIN_STATE_NONE",
+      "Running": "SNEZHNAYA_TRAIN_STATE_RUNNING",
+      "Stopped": "SNEZHNAYA_TRAIN_STATE_STOPPED"
+    },
+    "OFIKAKGKIMF": {
+      "AreaLimit": "ICE_CREATURE_LIMIT_TYPE_AREA_LIMIT",
+      "CostLimit": "ICE_CREATURE_LIMIT_TYPE_COST_LIMIT",
+      "None": "ICE_CREATURE_LIMIT_TYPE_NONE"
+    }
+  },
+  "explicit_outer": [
+    "_TakeAllForgeOutputReq",
+    "_TakeAllForgeOutputRsp"
+  ],
+  "fields": {
+    "AAKCJCABNEO": "payload",
+    "ABEKIEEPHAP": "emoji_id",
+    "ABOGDHMBPMD": "persistent_furniture_list",
+    "ACBAOCKHPDH": "unfinish_count",
+    "ACGPKJLALEP": "initial_level",
+    "ACIJJGEPCIB": "data_index",
+    "AFGNHNJBALA": "ammunition_type",
+    "AGGBFMGFPOB": "archive_state",
+    "AGKEGOPBGEF": "is_area_locked",
+    "AHPEOCKBOJB": "dungeon_confirm_text",
+    "AIPMGCDGPOB": "beyond_client_back_url",
+    "AKCJMLNGNBC": "center_system_text",
+    "ALIMBMBCLKG": "beyond_download_url",
+    "ALIOEEHBBGB": "profile_frame_id",
+    "AMIGNDMFLCM": "teapot_spirit_pos",
+    "AMJBNPOBGHB": "cook_count",
+    "ANCGELCJAMJ": "dungeon_entry_config_id",
+    "AOKKFPAPOLD": "reliquary_set_id",
+    "APIBDMOAOLB": "relative_path",
+    "APKBNEAJOMG": "display_level_id",
+    "ArenaChallengeV5DetailInfo": "arena_challenge_v_5_detail_info",
+    "BAGAFOMEFGL": "detail_info",
+    "BBEEOOPAIAO": "block_place_pos_list",
+    "BBFMJEBHBAD": "category_name",
+    "BBGLNMMHEKK": "build_detail",
+    "BBLLKNIPHFJ": "city_reputation_level",
+    "BCEIFIALOPI": "element_reliquary_set",
+    "BCOMEPIEHAP": "buy_limit",
+    "BCPGCMEIPJI": "attribute_card_collection",
+    "BEHCNDEKPNE": "name_card_list",
+    "BGMOPKANAGC": "is_gcg_pve_mode_open",
+    "BHJCINBPKBP": "type",
+    "BJABFDPJFEL": "music_game_info",
+    "BKHPBLKIAEK": "count_down_freq",
+    "BLGBBBEHNFP": "archive_info",
+    "BMMEFMBCIJA": "forge_id",
+    "BMNOEKHEAON": "is_capturing_radiance",
+    "BNKGPAMLKIM": "source",
+    "BNONJJDMGMA": "received_reward",
+    "BODHBOJNECL": "talent_type",
+    "BOKCPKKBBBG": "auto_replace",
+    "BOLEDCNOFMA": "required_append_prop_list",
+    "BPJOMEMDEPB": "owned_costume_list",
+    "BlessingV2Info": "blessing_v_2_info",
+    "CAHMJEKKBBK": "local_archive_guid",
+    "CAHPJOGAIJC": "entity",
+    "CAJPMEDGDLH": "unlocked_profile_frame_list",
+    "CALPBHIAJPG": "source_team_id",
+    "CBLAONCHCNB": "is_viewed",
+    "CCAMFMKHPOJ": "is_lock",
+    "CCEPHBPMFLI": "expected_price",
+    "CDBJKLCAFGI": "beyond_client_front_url",
+    "CEFJINMEBKA": "paid_platform_flags",
+    "CGLBKGBGKAE": "way_point_id",
+    "CHHINCCFNJA": "current_ammunition",
+    "CJDFPPMDAIP": "gateserver_ipv6_ip",
+    "CKEDHHKDAAI": "gacha_record_url_oversea",
+    "CKKPLNACKGH": "active_way_point_list",
+    "CLMFIFOKALP": "result",
+    "CNCHOIKOLFB": "is_selected",
+    "CPNLAEMFJFL": "delta",
+    "DAAFCOMBEKK": "_dungeon_difficulty_type",
+    "DAJJBLHNKEF": "center_system_frequency",
+    "DAKNMBLBLCF": "expire_cond_list",
+    "DCHBFPLHNKC": "beyond_client_feedback_url",
+    "DCHEGLHBEJJ": "begin_sequence",
+    "DDNEDIHKHDD": "make_info",
+    "DDNNOGNEEGA": "total_random_item_list",
+    "DEBDEINCADD": "type",
+    "DEHDBFEGOIN": "dlc_name",
+    "DGIEIEIECAF": "store_limit",
+    "DHPCODGADMF": "scalar_value_entries",
+    "DJOKOOAKJNH": "value",
+    "DKDAGMHDPCD": "ice_creature_gadget_info",
+    "DKOFPBMMEMF": "brief",
+    "DPNMDEDKCBD": "total_page_count",
+    "DPOGKFBIPBH": "gadget_id",
+    "EAHLFGNOIJI": "buried_point_note_list",
+    "EBMAKICNMAI": "item_count_limit",
+    "EBNFAOPOMKP": "layout",
+    "EFKHPEAECEN": "is_gacha_item_new",
+    "EFOCPIJELDN": "current_ammunition",
+    "EFOKHDDBPLI": "from_sequence",
+    "EGMNAIMLHEL": "level_config",
+    "EHOPAENCOHD": "unknown_list",
+    "EIGLHEFHFCO": "page_index",
+    "EINAMMMAPEE": "weapon_count_limit",
+    "EJABPBBEBBC": "operation_result",
+    "EJDHPBIPBDF": "effect_info",
+    "ELDAHFEBGJB": "template_id_list",
+    "ELJIGLKNGHB": "wait_count",
+    "ELLDPFIPBJA": "hall_info",
+    "ELLIAHLNADK": "task_id",
+    "ELLJEFKCLKF": "beyond_profile_picture_url",
+    "EMKICKLIDEK": "is_custom_profile_picture",
+    "EPBBJMKJMAD": "output_count",
+    "EPOKFBLOJAD": "element_reliquary_list",
+    "EffigyChallengeV2SettleInfo": "effigy_challenge_v_2_settle_info",
+    "EffigyChallengeV4Info": "effigy_challenge_v_4_info",
+    "EffigyChallengeV5DetailInfo": "effigy_challenge_v_5_detail_info",
+    "EffigyChallengeV5SettleInfo": "effigy_challenge_v_5_settle_info",
+    "ElectroherculesBattleV3DetailInfo": "electrohercules_battle_v_3_detail_info",
+    "ElementReliquaryRequest": "ElementReliquaryRequest",
+    "ElementReliquaryResponse": "ElementReliquaryResponse",
+    "ElementReliquarySetRequest": "ElementReliquarySetRequest",
+    "ElementReliquarySetResponse": "ElementReliquarySetResponse",
+    "ElementWeaponRequest": "ElementWeaponRequest",
+    "ElementWeaponResponse": "ElementWeaponResponse",
+    "FAFMNNGGINP": "_is_show_constellation_num",
+    "FEHMIEHGLGC": "template_list",
+    "FFLOABDHJBI": "costume_post_id",
+    "FGBPAEPAJEC": "investigation_monster_config",
+    "FHLNELMGKCJ": "purchase_count",
+    "FIMNENKJFKP": "rtt",
+    "FKFGEIMLFDC": "template_list",
+    "FKLKDLAAMPF": "custom_profile_picture_index",
+    "FMCLKNHNPHE": "furniture_count_limit",
+    "FMGEDJAHKLB": "template_list",
+    "FMMPOPGBALF": "extra_level",
+    "FOEFEPJJBGO": "storage",
+    "FPAGNFBMEMJ": "reliquary_filter_state_map",
+    "FleurFairV2Info": "fleur_fair_v_2_info",
+    "FungusFighterV2SettleInfo": "fungus_fighter_v_2_settle_info",
+    "FungusFighterV3SettleInfo": "fungus_fighter_v_3_settle_info",
+    "GBIHNLFPJEM": "max_boss_chest_num",
+    "GBLAOKKJNLN": "param",
+    "GCBBJFILCBA": "trial_data_list",
+    "GCGNJKLIIJD": "return_item_list",
+    "GCHFOJKFLPG": "is_skip_training",
+    "GCILKMFBBAC": "remain_exp",
+    "GDFPFGEJPKF": "info",
+    "GDLDDDFADGK": "is_enter_room_scene",
+    "GEIOCOFIGEF": "scene_level",
+    "GFACCKHNGKM": "is_in_duel",
+    "GGFBIEOCEID": "city_reputation_discount_level",
+    "GGJAOKEOGKA": "moon_phase_type",
+    "GIDPLEPOFAC": "target_level",
+    "GIMOOAIHLDD": "mcoin",
+    "GJOKFMDPONJ": "deploy_furniture_list",
+    "GOELFIKFKKB": "show_type",
+    "GPOPLEAPBME": "end_time_ms",
+    "GreatFestivalV2DetailInfo": "great_festival_v_2_detail_info",
+    "HCEBOPMPGLP": "slot_id",
+    "HCFBDPFPJFD": "transfer_effect_id",
+    "HCICHPCIAEG": "description",
+    "HDCFGJHJNCB": "born_pos",
+    "HDODIEPOGBE": "drawing_id",
+    "HFDGJKJANIA": "src_thread_index",
+    "HGLGPBLDMIN": "is_avatar_owned",
+    "HGOJGDODLIL": "owned_trace_effect_list",
+    "HGPBCHAOIHJ": "access",
+    "HHMNLNGNIGF": "_total_fashion_value",
+    "HINEIDNKFNF": "is_entered_combat",
+    "HJFLMIOGNJL": "action",
+    "HKCFCDMLEBO": "resin_cost_count",
+    "HLOCACPGPMN": "detail",
+    "HMOANPEMEDD": "avatar_ability_info",
+    "HOLJIANEMBI": "moon_phase_level",
+    "HPDMADDHHMP": "talent_index",
+    "HPLDCEFJAPE": "backup_avatar_team_id",
+    "HideAndSeekV4DetailInfo": "hide_and_seek_v_4_detail_info",
+    "IAJBBGOKHGO": "battle_pass_id",
+    "IBBEBMELKKF": "custom_map_list",
+    "IEAHJLHCJMM": "reference_point_list",
+    "IFHOLAFBIEO": "slot",
+    "IFHPJMBAPMC": "store_value",
+    "IFOKFFNHOOF": "reliquary_list",
+    "IGAKCCCOPKO": "dungeon_id_list",
+    "IGJPKBIEBMC": "preview_id",
+    "IIJGOJDGLCI": "message",
+    "IIMJHGMJADD": "filter_settings",
+    "IJGCNEDBNFN": "is_can_take_reward",
+    "IJPEGEFLCJH": "block_overgrow_sub_hurt",
+    "IKNKMIGIIKH": "op",
+    "ILMCCPHNEIF": "escenario_info",
+    "IMBFGMJKHEH": "avatar_info",
+    "IMBFNKOPPJE": "res_id",
+    "IMIHOEICDGB": "mark_type",
+    "IMOKMHNNBLN": "creator_profile_picture",
+    "IOBDKBDBNAD": "count_down_text",
+    "IOEJPIPJIOP": "valid_tower_record_num",
+    "IOOAOLFLBCO": "qte_quality",
+    "IPDDFJAJCOI": "passed_dungeon",
+    "JADCEKHPPGK": "placement",
+    "JALLBGKOKDA": "gacha_prob_url",
+    "JBCPEJNBNPC": "use_alter_tilemap_collider_mesh",
+    "JCDFFCHJDGE": "target_module_id",
+    "JCIBLCCFLBO": "script_list",
+    "JCLJCPHMBAO": "queue_id",
+    "JGFDCNAHNIG": "is_finished",
+    "JHBCABHLCGB": "is_open",
+    "JHPPOGHGIGN": "beyond_client_creator_feedback_url",
+    "JJHIGEJEGKJ": "fetter_exp",
+    "JKCLONJIKOO": "_is_transfer_to_main_house_point",
+    "JKMAIAOEMCL": "template_id",
+    "JMHMHPGIAOG": "is_respawning",
+    "JPALMHFAMNH": "id",
+    "JPHPHCNENFJ": "delete_info",
+    "JPJOGLPIPIO": "effect_result_list",
+    "JPNJGIJFABI": "exchange_limit",
+    "KACCCPCKMNM": "beyond_fileserver_url",
+    "KCEFMILKIBD": "use_independent_shield_calc",
+    "KCKIKIEOPJF": "finish_forward",
+    "KDFIONODONJ": "judgment_count_list",
+    "KDIHCCAEINN": "available_training_step_list",
+    "KDMHDBLFCNL": "slot_list",
+    "KELAMAKIBAE": "stuff_reference",
+    "KEOGCHBDPKP": "_last_refresh_time",
+    "KFIDHCMKIFO": "timestamp",
+    "KFPFLKLNCCB": "node_list",
+    "KHNLMELEJKC": "gv_value",
+    "KJABCIGKFAL": "expire_time",
+    "KKJDBJONKNO": "unlocked_gadget_id_list",
+    "KKLKDIGKANN": "free_mcoin",
+    "KLDIFPBJFOP": "avatar_list",
+    "KLNGKABGPNA": "top_bar",
+    "KLOPOOMDAAF": "created_hall_guid",
+    "KMABDBEAKLM": "global_value_list",
+    "KMBCCOMEOGF": "src_app_id",
+    "KMOALDLPJNA": "is_achievement_active",
+    "KNCFPNHIODA": "initial_promote_level",
+    "KNLNGGGFJDI": "is_wish_item_enabled",
+    "KNOCPDKJHBH": "lowest_price",
+    "KOLBPICHCHJ": "type_gadget_list",
+    "LBMBKIMFGJB": "accessory_id_list",
+    "LBNPKNGEEMG": "old_exp",
+    "LCKNMAFOAPN": "record",
+    "LDHJJODFEEM": "cur_promote_level",
+    "LEHNOHCAEEH": "is_copy_reward_preference_to_all_schedule",
+    "LELALOIIHHM": "weapon_ability_info",
+    "LFDCFDFFOHM": "edit_history",
+    "LFKNOPLHNLN": "is_flash_card",
+    "LGAMAMHFNLE": "disappear_pos",
+    "LHKBAIFEONN": "reliquary_set_id_list",
+    "LHOJEKDJPGH": "with_tactic_return_to_born_pos_info",
+    "LIEPKANCLBG": "passed_training_step_list",
+    "LIFMMGMGABJ": "equipped_avatar_guid_list",
+    "LJIFBPJMJPG": "disable_type",
+    "LLCLMPENPGI": "reliquary_type",
+    "LNANCJMNIOD": "is_bonus",
+    "LNBFDCOIDCE": "safe_point_pos",
+    "LNDILFOMHNP": "ammunition_list",
+    "LPHPNGEDLMP": "is_use_new",
+    "LanV5CardRecord": "lan_v_5_card_record",
+    "LanternRiteV4Info": "lantern_rite_v_4_info",
+    "LanternRiteV5DetailInfo": "lantern_rite_v_5_detail_info",
+    "LanternRiteV6BattleSettleInfo": "lantern_rite_v_6_battle_settle_info",
+    "LanternRiteV6Info": "lantern_rite_v_6_info",
+    "LanternRiteV6ParkourSettleInfo": "lantern_rite_v_6_parkour_settle_info",
+    "LunaRiteV2Info": "luna_rite_v_2_info",
+    "MBAGNBNAOII": "special_profile_picture_list",
+    "MBEJDEJNMJF": "replace_guid_list",
+    "MBIECJGCIGA": "extra_brief_list",
+    "MCEJJIBEFFJ": "output_time",
+    "MCMIOEINNOK": "slip_revive_point_id",
+    "MCOFOGLHDDL": "beyond_client_static_url",
+    "MDHHAFFIPLK": "boss_chest_num",
+    "MFLJDJMKFAL": "add_exp",
+    "MFOOBEAKJKL": "is_room_play_record",
+    "MHIMAFNDFBD": "main_prop_type",
+    "MHKPPHHHKGO": "ley_line_challenge_schedule_record_list",
+    "MHMDCMAOOPF": "gacha_record_url",
+    "MIGFFGJFGCH": "save_request_id",
+    "MKOHNCLEBMO": "ammunition_limit",
+    "MKOLJHKKKAI": "forge_count",
+    "MNJJAFKHNII": "scoin",
+    "MonsterChessV2DetailInfo": "monster_chess_v_2_detail_info",
+    "Mvm2DetailInfo": "mvm_2_detail_info",
+    "Mvm2PveSettleInfo": "mvm_2_pve_settle_info",
+    "Mvm2SimulateSettleInfo": "mvm_2_simulate_settle_info",
+    "NAELAJKDHCP": "sort_type",
+    "NBIOMCGIOHL": "source_style_index",
+    "NGHMJOFKGMP": "total_finish_timestamp",
+    "NGNFNDONILK": "next_finish_timestamp",
+    "NHBIHBODMIF": "exit_protect_time",
+    "NJAPCMPGPKC": "wood_count",
+    "NLDFHADEHPN": "beyond_community_url",
+    "NLLLBNDIIAN": "beatmap_delay",
+    "NOCEDJJNBGC": "content",
+    "NOIIONOBJEN": "gacha_prob_url_oversea",
+    "NPBEDJIAKOP": "reliquary_set",
+    "NPHPHPGHLOM": "route_index",
+    "NPPPPPNCLIK": "limit_type",
+    "OCIMADIOHEK": "scene_id_list",
+    "ODHEHHFMCFG": "material_count_limit",
+    "ODICKHCMNAK": "_finished_weekly_cook_num",
+    "ODKPHKJCLOO": "target_team_id",
+    "OECCMEEGIMH": "meet_cond_list",
+    "OFIMLFDMGGO": "equip_filter_list",
+    "OHHDAKJIGDG": "is_transfer_to_safe_point",
+    "OJJLMHDOHAG": "custom_scheme_list",
+    "OKBDAKDMJGB": "local_scale",
+    "OKBPCKFBHFL": "old_append_prop_list",
+    "OLEJALPCFEA": "is_proficient_player",
+    "OLFLPKCNDKI": "player_rtt_list",
+    "OLGDCKCJAKG": "old_promote_level",
+    "OMMNBAEBDJD": "total_return_item_list",
+    "ONNEEOHHHPP": "is_enter_world",
+    "ONPEACFMIIB": "optional_append_prop_list",
+    "OODFHJNCEDB": "default_scheme_list",
+    "OOPIMKHEDED": "dummy_point_config",
+    "OPIFKIAJLGF": "beyond_version_highlight_url",
+    "PAIAGMOOJLH": "is_in_mp_mode",
+    "PAOMCKJFDEG": "tier_id",
+    "PCHDPMNBLOH": "board_info",
+    "PDAIDMIDMOA": "home_coin",
+    "PDIHHJCHAMI": "is_publish",
+    "PDNECAOBANE": "murderer_entity_id",
+    "PEADLFOLBHF": "cur_week_points",
+    "PEAKEDABBOH": "day_reward_id",
+    "PHEFPMHHNFJ": "record_list",
+    "PHHKOIMJDBD": "main_affix_id",
+    "PIGHLCICILE": "cur_cycle_points",
+    "PIPGMILKAHD": "total_extra_item_list",
+    "PJCIIFIBPGC": "cur_append_prop_list",
+    "PLENBODIFDO": "output_item_list",
+    "PLKIONGIHDD": "play_info",
+    "PMMDLHCINFB": "task_list",
+    "PNCNPPDNHBO": "pre_goods_id_list",
+    "PNDFBIJGEIH": "dungeon_entry_id",
+    "PNFNBLJHGGM": "single_limit",
+    "PNLMEDFKCCE": "refresh_type",
+    "ReliquaryRequest": "ReliquaryRequest",
+    "ReliquaryResponse": "ReliquaryResponse",
+    "ReliquarySetRequest": "ReliquarySetRequest",
+    "ReliquarySetResponse": "ReliquarySetResponse",
+    "Saurus1V3SettleInfo": "saurus_1_v_3_settle_info",
+    "SeaLampV3Info": "sea_lamp_v_3_info",
+    "SkillRequest": "SkillRequest",
+    "SkillResponse": "SkillResponse",
+    "SummerTimeV2DungeonSettleInfo": "summer_time_v_2_dungeon_settle_info",
+    "SummerTimeV2Info": "summer_time_v_2_info",
+    "UgcV2Info": "ugc_v_2_info",
+    "WeaponRequest": "WeaponRequest",
+    "WeaponResponse": "WeaponResponse"
+  },
+  "local_files": [
+    "AvatarChangeElementTypeRsp",
+    "BeyondLeaveHallRsp",
+    "CheckUgcStateReq",
+    "CheckUgcStateRsp",
+    "EntityAiKillSelfNotify",
+    "ExecuteGroupTriggerRsp",
+    "GetFriendShowNameCardInfoReq",
+    "GrantReason",
+    "HomeAvatarSummonEventRsp",
+    "HomeAvatarSummonFinishRsp",
+    "HomeSceneJumpRsp",
+    "PropChangeDetailInfo",
+    "Reason",
+    "ReformFireworksRsp",
+    "Retcode",
+    "SceneEntityDrownRsp",
+    "SetPlayerPropRsp",
+    "SystemHintType",
+    "WatcherChangeNotify",
+    "WorldPlayerReviveRsp"
+  ],
+  "oneofs": {
+    "BDBIHCCNOPN": [
+      "param"
+    ],
+    "CBKJHHAKPFN": [
+      "para_val"
+    ],
+    "CFNHOIFGMIO": [
+      "brief"
+    ],
+    "CHADKOCJIBC": [
+      "record",
+      "brief"
+    ],
+    "CJFBBGDABLL": [
+      "reward_tag"
+    ],
+    "DCKLCAOPLOP": [
+      "source",
+      "info"
+    ],
+    "DGHCMMODEGD": [
+      "content"
+    ],
+    "DIAANEAFFHB": [
+      "avatar_info"
+    ],
+    "DKJKCPBOEFH": [
+      "param"
+    ],
+    "EBDDNEPNAEM": [
+      "delete_info"
+    ],
+    "EECNBNIKAEI": [
+      "move_params",
+      "rotate_params"
+    ],
+    "EFJDDAKDONB": [
+      "op_info"
+    ],
+    "EOCLOMCPDCB": [
+      "content"
+    ],
+    "FFFIBJLLGAE": [
+      "content"
+    ],
+    "FPKAFNLNOJF": [
+      "param"
+    ],
+    "GGNLLHDLNCN": [
+      "play_info"
+    ],
+    "GKBCHJPBHHG": [
+      "entity"
+    ],
+    "GMCDJHOCMKI": [
+      "record",
+      "brief"
+    ],
+    "HACNMAMOABP": [
+      "entity",
+      "entity_create_info"
+    ],
+    "HBBLCHPFLII": [
+      "check_shape"
+    ],
+    "HCGKMDOKGBP": [
+      "entity"
+    ],
+    "JGDEBHFIPMA": [
+      "challenge_detail"
+    ],
+    "LMMKEEGKDIP": [
+      "extra_card_data"
+    ],
+    "LONJFMEENLG": [
+      "value"
+    ],
+    "MFPAANKAFHF": [
+      "mention",
+      "content"
+    ],
+    "MIHIGFDBMLF": [
+      "entity"
+    ],
+    "PBOKJGNPBFM": [
+      "type"
+    ],
+    "PLEHLPJCMLL": [
+      "extra"
+    ]
+  },
+  "scoped": {
+    "AAAOHJLIHLK": {
+      "JCPALLBPKJP": "record_brief_info"
+    },
+    "AABCLGMEEFG": {
+      "CKKAKOMJHDD": "achievement_id",
+      "NOLGAEPHKLP": "rarity"
+    },
+    "AALFCNBKMEE": {
+      "JCHIONCJNMB": "affix_id"
+    },
+    "ABBIHCHAGGD": {
+      "BIPIOEHBEAK": "offset_rot",
+      "LNEAIGFMGKE": "offset_pos",
+      "OCNGAPLFOGO": "attach_point"
+    },
+    "ABDKLDLADBE": {
+      "DNMDDHFHNGP": "_rank_record_type"
+    },
+    "ABEAFLBJCKP": {
+      "DPEMKECBMNG": "_employee_id_list"
+    },
+    "ABIEFLCIGJC": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "GCGKPPDGCMD": "option_name",
+      "NNBCKPEFHGF": "text"
+    },
+    "ACALOFOAHPB": {
+      "FFNAEIOBDGL": "fov"
+    },
+    "ACLEGEMPONO": {
+      "DPGFMLEEEIG": "keep_time",
+      "NMACEPDPLLB": "force_dir",
+      "OPBCIPIDPIF": "attenuation_time"
+    },
+    "ADEIFPJNCEG": {
+      "DJHBHDJJOCH": "_effect_type"
+    },
+    "ADODEJPKOAO": {
+      "GKODGPDJDKC": "sub_collision_map_data_list"
+    },
+    "AEFFIHDMKOG": {
+      "FCKOHNNEGGA": "is_default_active",
+      "HJNKGJEOLDD": "config_reference",
+      "JCLHKKDGNCD": "mark_id"
+    },
+    "AEJFHBIANNG": {
+      "EKGMEDIOOII": "good_id"
+    },
+    "AEOBGAABPFH": {
+      "NCBOCKEOOAO": "_state_info_list"
+    },
+    "AFNOCNPDFGJ": {
+      "EPLPNNLHNGK": "max_energy_value"
+    },
+    "AHPDNONHIDN": {
+      "CIPBKFFMJLI": "elements",
+      "EBDFJBLFLGD": "editor_state",
+      "PIAHCDIFDGL": "duration_ms"
+    },
+    "AIAHOBMBODC": {
+      "GDGMEJNFMEB": "skill_card"
+    },
+    "AIDKGHALLBE": {
+      "BBEPGIAAONJ": "axis"
+    },
+    "AIEOHLAPAKI": {
+      "EAIEJGMEDEL": "_rank_record_key",
+      "ENEEHHCIPEO": "is_show_record"
+    },
+    "AIJOGPKDPAM": {
+      "FLEMGEHPNKC": "chess_guid"
+    },
+    "AIKCIJOPFCI": {
+      "NILHNLKHKKL": "skill_gcd"
+    },
+    "AJAFDNLDHGP": {
+      "KAJHGJHFNJN": "variable_mapping_list"
+    },
+    "AJJIDGHPFAB": {
+      "HJNKGJEOLDD": "config_reference"
+    },
+    "AJPMHNFCJIN": {
+      "CLDFPBMLEJC": "interact_count",
+      "JNBBFPLHEJG": "is_use_condense_resin"
+    },
+    "AKLKEBGLNHK": {
+      "NKCHKDJKEKG": "expression_info_list"
+    },
+    "AKPPLDBLPLE": {
+      "NNBCKPEFHGF": "description"
+    },
+    "ALLJFMOBBAB": {
+      "NCPJANDHNDC": "cur_tier_score"
+    },
+    "ALMHMPAIDJL": {
+      "HAMFMOHALNL": "is_star_target"
+    },
+    "AMIIJNNKIFI": {
+      "HPGDDHJLNDF": "name_in_editor"
+    },
+    "AMMBFHOBAME": {
+      "APFDMHFKOHO": "size",
+      "NFMHFDJAMEM": "icon_id",
+      "PALLDJNOAKH": "icon_type"
+    },
+    "ANGDJAJCEPL": {
+      "APFDMHFKOHO": "size",
+      "KOEIMABKPBO": "style",
+      "PHAFLLFKGDN": "color"
+    },
+    "AOAOFEBEJLG": {
+      "FFNAEIOBDGL": "fov",
+      "HHAMLHOIDPA": "exit_duration",
+      "PAPMHLBENFG": "blend_duration"
+    },
+    "AOBIECDPJKK": {
+      "PGEEBPMKCNI": "_puzzle_fighter_brick_tag_list"
+    },
+    "AOFLANCEOBN": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "FCKOHNNEGGA": "is_active",
+      "FFLBFKCEKNC": "valid_int_param_list"
+    },
+    "AOGCABADMML": {
+      "CBBOCIBKGKH": "is_play_default_sound_effect",
+      "GBJKMBNFCAI": "level"
+    },
+    "APANPMLBDFD": {
+      "IBIHBCKMKPC": "_curve_group_id"
+    },
+    "APEOEBNBHEL": {
+      "IKHBIFAMBMH": "star_level",
+      "PJDEMKHKLJF": "unit_id"
+    },
+    "APGFGMOFPFE": {
+      "FGLEABKGMAL": "dungeon_brief_list"
+    },
+    "APNMBLFGENO": {
+      "BCAOACGDNHB": "property_type",
+      "NHMLHHGHMCL": "target_runtime_id"
+    },
+    "BAJBOIMOEOF": {
+      "ABOBNOCLNFO": "costume_list",
+      "BFPMGLEFNMF": "suit_list",
+      "FCHMOCPNCBF": "material_map",
+      "FIHOOBHMACF": "drawing_list",
+      "HLJLPBIMIAI": "pose_list",
+      "KGACFOMMDPN": "transfer_effect_list",
+      "NFDHINDCBNC": "emoji_list"
+    },
+    "BBALJPGEKPB": {
+      "ELLELFCFLEP": "_aquarium_diving_task_id"
+    },
+    "BCDDFPDBLFD": {
+      "COPCMPEBKJE": "min_range_player"
+    },
+    "BCELOPCDNAG": {
+      "BDAINONCCJI": "is_duel_observable"
+    },
+    "BCJOPAOEEIG": {
+      "IKBMOIFJFEM": "sell_price_list"
+    },
+    "BCOHJDIDHHK": {
+      "PICLDDMPCEP": "slot_index"
+    },
+    "BDMJOLODBHN": {
+      "JCHIONCJNMB": "affix_id"
+    },
+    "BDNCIKMPBOI": {
+      "PMHEHOMNGDK": "param_type"
+    },
+    "BDNNEMAALAD": {
+      "KGCEIBCJFCP": "_win_count"
+    },
+    "BEAEGEGMJEJ": {
+      "BCDOFKDLLKG": "value_type"
+    },
+    "BFDLEGNIECL": {
+      "COHCPKEEMCK": "skill_cd"
+    },
+    "BFFDEOMLMJJ": {
+      "BCDOFKDLLKG": "value_type"
+    },
+    "BFJFOADECBI": {
+      "CGALNIPMKAP": "param_type"
+    },
+    "BGBGFIMNKAO": {
+      "HFGKALKCPBP": "extra_level_max_level"
+    },
+    "BGILKNGJJFF": {
+      "HFJFGHOAJIK": "tag_list"
+    },
+    "BGJMLJPAKJK": {
+      "NCFPGCJCDLB": "custom_name"
+    },
+    "BGNNLKOCLGO": {
+      "MPHKMICDHKD": "music_basic_id",
+      "NNBCKPEFHGF": "description"
+    },
+    "BGODLGCJJGE": {
+      "FGHOLOKNABN": "hit_effect_param",
+      "IBFLEJGBOAG": "attack_param",
+      "KNHLHKNPJON": "config_born_type",
+      "NNEAFEBGEHP": "angle_offset",
+      "OCNGAPLFOGO": "attach_point"
+    },
+    "BHEDOOMDGIP": {
+      "DPGFMLEEEIG": "keep_time",
+      "KNHKKFHHDBJ": "is_ignore_scene",
+      "OPBCIPIDPIF": "attenuation_time"
+    },
+    "BHHAJOHHNLN": {
+      "CGALNIPMKAP": "param_enum_type",
+      "CHOKAKCMEHG": "default_value",
+      "PMHEHOMNGDK": "param_type"
+    },
+    "BIJOEAFABLF": {
+      "CPMECBADPJN": "loading_page_config",
+      "HADJEOGAAON": "match_rule_config",
+      "HMKKCMIIJOG": "basic_config",
+      "ICGLHCDAANF": "settlement_config",
+      "KPAMHBMGOBJ": "faction_config",
+      "MPAFBBNECOB": "function_switch_config"
+    },
+    "BIKHOKBOGPH": {
+      "HCJLJONMPBF": "reach_event"
+    },
+    "BIOFDNOKFHH": {
+      "CMBNJMICLHP": "duration"
+    },
+    "BJOOLMNMKAD": {
+      "BBEPGIAAONJ": "axis"
+    },
+    "BKBBDFHKMEG": {
+      "EEKAAODLNNE": "text_map_key",
+      "EPGMEJMHMCP": "code"
+    },
+    "BKIHJFCAOOH": {
+      "NCMDLLPBLEJ": "local_scale"
+    },
+    "BNKBKAONPLM": {
+      "HMKKCMIIJOG": "basic_data"
+    },
+    "BNMHKLIHLCL": {
+      "MPHKMICDHKD": "music_basic_id"
+    },
+    "BOAJBHBMFDB": {
+      "GFBPKGPBNGO": "round_id"
+    },
+    "BOKBAFEOJMI": {
+      "HMLDAHELHAB": "move_type"
+    },
+    "BOOOGEPDEOO": {
+      "IGHBDNFEPHP": "wish_info"
+    },
+    "BPFKKPAEEPD": {
+      "COHCPKEEMCK": "skill_cd"
+    },
+    "CACIGICOFEA": {
+      "HAODAKAJMKM": "struct_id"
+    },
+    "CADIHGDGPGI": {
+      "BCDOFKDLLKG": "value_type",
+      "HFJFGHOAJIK": "tag_list"
+    },
+    "CAOLDDCFGNA": {
+      "ENEEHHCIPEO": "is_show_record"
+    },
+    "CAOPLHLEPCB": {
+      "IBNIJBLOACA": "is_static",
+      "NCFPGCJCDLB": "name",
+      "ODDANDNPEJB": "icon_id"
+    },
+    "CBOOPDMDHLM": {
+      "LMFCPIBCGKL": "owner_uid",
+      "NCJOAECIPLB": "description"
+    },
+    "CCBFOOOAOFK": {
+      "DCHILBIECAP": "cylinder_radius",
+      "EDLMDLGPBJM": "cylinder_height",
+      "NCMDLLPBLEJ": "scale",
+      "OFJJDDLIOFF": "lock_type"
+    },
+    "CDDLOBMAAHA": {
+      "AGOAJKPJONO": "component_data_list"
+    },
+    "CDLOFIHCHNM": {
+      "NCFPGCJCDLB": "custom_name"
+    },
+    "CDMIMDEELHP": {
+      "CCHOCGLCALD": "dungeon_entry_scene_point_id"
+    },
+    "CDOCJIGEFPP": {
+      "PMHEHOMNGDK": "param_type"
+    },
+    "CEOHMNIHCEJ": {
+      "HFEOPMBNFCC": "category",
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "CEPFNKDOFEF": {
+      "NCPJANDHNDC": "cur_tier_score"
+    },
+    "CFGFOFDBAIK": {
+      "AEHFMJKOBOB": "client_frogprint_reference"
+    },
+    "CFMJIAGKBBD": {
+      "KGCEIBCJFCP": "_win_count"
+    },
+    "CGCBBABEMCJ": {
+      "EBCBDGDABAJ": "signal_name"
+    },
+    "CGEMMJMCIDO": {
+      "IEEFHMJGGEM": "loop_interval",
+      "KMAJKBEBBDK": "attenuation_max_distance",
+      "LJPIABHLKCI": "is_loop",
+      "NNLFCKHIPCD": "volume",
+      "PIAHCDIFDGL": "duration_ms"
+    },
+    "CGHGFKIBLAO": {
+      "PHAFLLFKGDN": "color"
+    },
+    "CHADKOCJIBC": {
+      "LanV5CardBriefInfo": "lan_v_5_card_brief_info"
+    },
+    "CHEKEGKHFBL": {
+      "KOEIMABKPBO": "progress_style",
+      "PHAFLLFKGDN": "color"
+    },
+    "CHMCIFOAFOC": {
+      "HMLDAHELHAB": "move_type"
+    },
+    "CICDDCGIACH": {
+      "FEPGEHDOBGA": "blueprint_reference",
+      "HFEOPMBNFCC": "category",
+      "NOLGAEPHKLP": "rarity"
+    },
+    "CIEHLAJLHJJ": {
+      "NMACEPDPLLB": "force_dir"
+    },
+    "CJEIPOCMGAP": {
+      "FCKOHNNEGGA": "is_active"
+    },
+    "CJPHCCDIDAL": {
+      "APNIMNCAGML": "attach_point_list"
+    },
+    "CKEIJLJBDPM": {
+      "JKKLGPNNFND": "_ugcv2_runtime_pack"
+    },
+    "CLDPNDMCEGL": {
+      "DGDJFFBLMEK": "custom_value_key"
+    },
+    "CLHGDOJDEJB": {
+      "IBIHBCKMKPC": "curve_id"
+    },
+    "CMELDHMEHJH": {
+      "FCKOHNNEGGA": "is_active",
+      "MKAMOEIMKND": "id"
+    },
+    "CMJDAJFIMKL": {
+      "BNNFACGLONM": "max_dist",
+      "LGDIFPCIAJO": "min_dist"
+    },
+    "CMLDCBCGKBE": {
+      "DPEMKECBMNG": "_employee_id_list"
+    },
+    "CMLDLDNMKNP": {
+      "HMPGHDLKDPD": "ice_creature_gadget_info_list"
+    },
+    "CNAACHFKINO": {
+      "DGAJEHGFDMM": "property_list",
+      "PPJEOBPNBPN": "component_list"
+    },
+    "CNBFMNMJFNH": {
+      "GEJLPNFGHGE": "ranking_list_id",
+      "MPFLGDEIHDH": "priority"
+    },
+    "CNDMINAOCPO": {
+      "APKAJJJPOOE": "desc",
+      "BNPIOGHCLDH": "in_param_list",
+      "HFJFGHOAJIK": "tag_list",
+      "NKDKPFJGPKA": "out_param_list"
+    },
+    "CNFKKAJAMMH": {
+      "LPPNMODINJD": "radius",
+      "PHAFLLFKGDN": "color"
+    },
+    "CNPNPPLGPOC": {
+      "FNKNBJHPKDL": "min_adaptive_text_size"
+    },
+    "COBJENKLBFG": {
+      "COPCMPEBKJE": "min_range_player"
+    },
+    "COGJKJCPELH": {
+      "BCJKJCHGCHE": "client_param"
+    },
+    "COHKGMKPPOL": {
+      "GFLEBPMKNPO": "modifier_type",
+      "MHCNDBEIALK": "ability_caster_id"
+    },
+    "CONHGDIFJJO": {
+      "FNKNBJHPKDL": "min_adaptive_text_size"
+    },
+    "CPDHNJJKEAC": {
+      "BCDOFKDLLKG": "value_type"
+    },
+    "CPELJLNDKLM": {
+      "HFJFGHOAJIK": "tag_list"
+    },
+    "CPOALOLANLP": {
+      "AGOAJKPJONO": "edit_data"
+    },
+    "DAANGFOIMOE": {
+      "NKCHKDJKEKG": "expression_info_list"
+    },
+    "DBJOIPHAIMN": {
+      "IEEFHMJGGEM": "loop_interval",
+      "LJPIABHLKCI": "is_loop",
+      "MLIGJMEBDPH": "begin_time_ms",
+      "NNLFCKHIPCD": "volume"
+    },
+    "DCANCCMEMPK": {
+      "AEHFMJKOBOB": "client_frogprint_reference"
+    },
+    "DCBNHCPPGNF": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "DCMJOPOPCHC": {
+      "KBJHOFCFIJF": "global_config"
+    },
+    "DCMONMPELHE": {
+      "NNBCKPEFHGF": "bless_text"
+    },
+    "DDAOGCGAJAA": {
+      "JNPKMAJNBMK": "monster_template_id"
+    },
+    "DDLHNLGOCKD": {
+      "DGGPHCDOOKF": "beyond_profile_picture"
+    },
+    "DDNECKMECGI": {
+      "MGHIPCHMOHF": "prefab_id",
+      "PGLKBCEHBBA": "weight"
+    },
+    "DEAPKBOPOAM": {
+      "NCMDLLPBLEJ": "local_scale"
+    },
+    "DEEHGGCBJOJ": {
+      "LHKCLNEGCOK": "uid"
+    },
+    "DEFEMINBELL": {
+      "GKODGPDJDKC": "sub_collision_map_data_list"
+    },
+    "DELAAABCDND": {
+      "BAOLDMBNEFH": "voice_range",
+      "KEFPEIFDNME": "army_id"
+    },
+    "DFFFJMPLANE": {
+      "JLEIABFECND": "profile_picture_id"
+    },
+    "DFPCBKBNMDC": {
+      "DPGFMLEEEIG": "keep_time",
+      "KHANAAIIEAP": "dir_type",
+      "OPBCIPIDPIF": "attenuation_time"
+    },
+    "DGHGFPAGHLF": {
+      "LPDMJIDCBGO": "has_set_beatmap_delay",
+      "NNLFCKHIPCD": "key_audio_volume",
+      "OEFNJCIMGKN": "has_set_drop_speed"
+    },
+    "DGJAOEEDJEF": {
+      "FLEMGEHPNKC": "chess_guid"
+    },
+    "DGJJMDPGFKH": {
+      "DNMDDHFHNGP": "_rank_record_type"
+    },
+    "DGKKLKAOFGP": {
+      "ELLELFCFLEP": "task_id",
+      "GFBPKGPBNGO": "round_index",
+      "JPHMDAIMPJB": "phase",
+      "MBCIKHFHLNF": "player_round_info_list"
+    },
+    "DGNKEDLNBOP": {
+      "GFKFDAFMCKG": "video_key_2",
+      "HEKDOHEDJGD": "video_key_1"
+    },
+    "DHEPKGNFOAG": {
+      "COHCPKEEMCK": "skill_cd"
+    },
+    "DHFGCPCELIH": {
+      "CBBBNHKPLFB": "exposed",
+      "CHOKAKCMEHG": "default_value",
+      "PMHEHOMNGDK": "param_type"
+    },
+    "DHJKOOLKONB": {
+      "NCMDLLPBLEJ": "scale",
+      "PIAHCDIFDGL": "duration_ms"
+    },
+    "DHNNAEEGCMF": {
+      "JLEIABFECND": "profile_picture_id"
+    },
+    "DIHLBFINGKF": {
+      "CMBNJMICLHP": "damage_extra",
+      "POBONBNHEAI": "attack_type"
+    },
+    "DINIEFIEHHE": {
+      "NNBCKPEFHGF": "bless_text"
+    },
+    "DJKHLHDHOIE": {
+      "FGBHIBLNNLE": "rent_avatar_id_list"
+    },
+    "DJLOLJOGHHM": {
+      "LCIFEPLIOJD": "switch_by_time"
+    },
+    "DKCHDEKHHLI": {
+      "PBPCEGACPDM": "face_target"
+    },
+    "DKEMNHFPOFK": {
+      "MDIGKJJAEAB": "custom_value_list"
+    },
+    "DKOAPEKDPNN": {
+      "FJMGEJNEDJE": "_lan_v5_received_greeting_card_list"
+    },
+    "DKOKINDILIJ": {
+      "ELLELFCFLEP": "_dispatch_task_id"
+    },
+    "DKPLINDBCHA": {
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "DLKNJDIPFFD": {
+      "LPDMJIDCBGO": "has_set_beatmap_delay",
+      "NNLFCKHIPCD": "key_audio_volume",
+      "OEFNJCIMGKN": "has_set_drop_speed"
+    },
+    "DMHPAAJIHPF": {
+      "CBBBNHKPLFB": "exposed",
+      "CHOKAKCMEHG": "default_value",
+      "PMHEHOMNGDK": "param_type"
+    },
+    "DNAOGAIKBKO": {
+      "FEPGEHDOBGA": "blueprint_reference"
+    },
+    "DNLCOPCHHIG": {
+      "CIFHOGFGHAM": "satisfied_cond_list"
+    },
+    "DOCDDGLOHBI": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "DOCHONHHJIK": {
+      "NCMDLLPBLEJ": "scale",
+      "PIAHCDIFDGL": "duration_ms"
+    },
+    "DOHNLLIFCBK": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "DOIPJHNMPPH": {
+      "ECCLNCBPNBP": "value_type",
+      "HJHLMFBJKGC": "value_struct_id",
+      "PMOFHAGCOLI": "key_type"
+    },
+    "DOPOOBKONFN": {
+      "NPEJAEHPNOP": "icon_name"
+    },
+    "DPDKIHPJHGF": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "BLKKDNPDIJK": "follow_rot",
+      "CCBKJGIOGKC": "config_type",
+      "DGGILHJLMPN": "attach_point_slot",
+      "DHKDDLPHMEH": "follow_pos",
+      "EDJDEBBMFHM": "bias",
+      "HPGDDHJLNDF": "editor_name",
+      "IGIIMFMFLBN": "effect_ref",
+      "NCMDLLPBLEJ": "scale",
+      "NENHBMCHEBE": "play_sound",
+      "OCNGAPLFOGO": "attach_point"
+    },
+    "DPIOHGOHKBF": {
+      "HAODAKAJMKM": "struct_id"
+    },
+    "DPKLDMNIOBH": {
+      "LJPIABHLKCI": "is_loop"
+    },
+    "EAHGHMIPGNK": {
+      "KGCEIBCJFCP": "win_streak"
+    },
+    "EBPIBDJGBEP": {
+      "NNBCKPEFHGF": "bless_text"
+    },
+    "ECPPGKODKIA": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "EDGMFNDCCBP": {
+      "APFDMHFKOHO": "size",
+      "EDLMDLGPBJM": "height",
+      "OCNGAPLFOGO": "attach_point",
+      "POBONBNHEAI": "attack_type"
+    },
+    "EDKDIHOAEEN": {
+      "ILPOANHGIIO": "version"
+    },
+    "EDLMNNEJPOJ": {
+      "ENEEHHCIPEO": "is_show_record"
+    },
+    "EDOLIAAHMKK": {
+      "HAODAKAJMKM": "struct_id"
+    },
+    "EEBAEPPNHNK": {
+      "NCMDLLPBLEJ": "scale"
+    },
+    "EECGHOCHGLA": {
+      "BCJKJCHGCHE": "client_param"
+    },
+    "EFKCADICGNE": {
+      "DJIACKGPNIL": "aim_offset"
+    },
+    "EFLBABOGOAK": {
+      "FBICDANDIHH": "client_property_list",
+      "GBILBOGEJJD": "property_list",
+      "PPJEOBPNBPN": "component_list"
+    },
+    "EFOEIKFOEAN": {
+      "EAIEJGMEDEL": "_rank_record_key",
+      "LHKCLNEGCOK": "uid"
+    },
+    "EGFFHFCANCK": {
+      "APKAJJJPOOE": "desc"
+    },
+    "EGMLDKAAGEL": {
+      "BIPIOEHBEAK": "offset_rotation",
+      "LNEAIGFMGKE": "offset_position"
+    },
+    "EGPNKCOBACH": {
+      "HFEOPMBNFCC": "category",
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "EHAGMEEDGHP": {
+      "ADJABMDDEAF": "hall_guid"
+    },
+    "EHLAJDEKMNI": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "NNBCKPEFHGF": "text"
+    },
+    "EHMNENAEHDE": {
+      "PLOCHLNOJBK": "map_layer_id"
+    },
+    "EIKILLHLAEB": {
+      "HMIBFLLOMOK": "angular_speed"
+    },
+    "EINLPNKDJDI": {
+      "DJIACKGPNIL": "aim_offset"
+    },
+    "EJEHOKEBFJI": {
+      "IBIHBCKMKPC": "curve_id"
+    },
+    "EJGDCDIACLN": {
+      "EEKAAODLNNE": "text_map_key",
+      "EPGMEJMHMCP": "code"
+    },
+    "EKFFCOGPJAH": {
+      "LDJKFMMPGFO": "platinum_achievement_name"
+    },
+    "ELABLDMDKKM": {
+      "APMLCADGJAH": "max_charge_time",
+      "CHMDDEFJOPL": "is_prefer_charge_public"
+    },
+    "ELBMJLMHNPE": {
+      "EBDFJBLFLGD": "custom_data",
+      "JCPALLBPKJP": "brief_data"
+    },
+    "ELKMDPNHGFN": {
+      "OPLLEOOIKKP": "_avatar_quest_id"
+    },
+    "ELODODLNDME": {
+      "FEPGEHDOBGA": "blueprint_reference",
+      "HFEOPMBNFCC": "category",
+      "NOLGAEPHKLP": "rarity",
+      "ODDANDNPEJB": "icon_id"
+    },
+    "EMBKCGEFLJA": {
+      "HJOEJNENNBE": "position_offset"
+    },
+    "EMKFLKDKOGH": {
+      "CGALNIPMKAP": "param_enum_type"
+    },
+    "ENBKFKKPLOF": {
+      "NFMHFDJAMEM": "icon_config_id"
+    },
+    "EOBAFDKCCHE": {
+      "BCDOFKDLLKG": "value_type"
+    },
+    "EOJMHKLCDML": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "EONMLELJPOM": {
+      "HNCHAHOBKIL": "multiplier",
+      "KDNKNCKEEBI": "delta",
+      "LKOPHBFKJFF": "enmity_trace_type"
+    },
+    "EPJPCMGFAOI": {
+      "AMIGFMHIDKP": "effect_id",
+      "NENHBMCHEBE": "is_play_default_sound_effect"
+    },
+    "EPNCLMEIGFG": {
+      "EJFAEGJNJLF": "_auto_chess_settle_piece_list"
+    },
+    "FBBNONHHBIC": {
+      "DPGFMLEEEIG": "keep_time",
+      "FJGOMPHEOPK": "end_when_arrival",
+      "OPBCIPIDPIF": "attenuation_time"
+    },
+    "FBDODOLCPOE": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "FBGEBIOFHHP": {
+      "HIGNOMNKNNP": "gcg_game_brief_data"
+    },
+    "FBIMMLOCMGP": {
+      "JBNCMPJEBHE": "pair_list"
+    },
+    "FBJOMHKNLPE": {
+      "NPEJAEHPNOP": "icon_name"
+    },
+    "FBLPPDLNODH": {
+      "GFOBKGBAOMK": "_puzzle_fighter_counter_list"
+    },
+    "FBOOBODMFNE": {
+      "EBCBDGDABAJ": "signal_name"
+    },
+    "FDKGHDEACGD": {
+      "DOFEAJMBADA": "name"
+    },
+    "FDMNBEOHOIM": {
+      "BCAOACGDNHB": "property_type",
+      "DGDJFFBLMEK": "custom_value_key"
+    },
+    "FEEODGMGMHD": {
+      "CGALNIPMKAP": "param_enum_type"
+    },
+    "FEFHPBGJAHI": {
+      "JLEIABFECND": "profile_picture_id"
+    },
+    "FFDEIHMJIIB": {
+      "HMIBFLLOMOK": "angular_speed"
+    },
+    "FGAIKHOOLHI": {
+      "MJPOGCHLMGA": "target_uid"
+    },
+    "FGIKEFLDBEJ": {
+      "ODDANDNPEJB": "icon_id"
+    },
+    "FHFEJOGKHID": {
+      "FEPGEHDOBGA": "blueprint_reference"
+    },
+    "FHGNEAAFPMD": {
+      "AMIGFMHIDKP": "effect_id",
+      "NENHBMCHEBE": "is_play_default_sound_effect"
+    },
+    "FHHNPIJPABD": {
+      "CKKAKOMJHDD": "achievement_id"
+    },
+    "FIGMCJGGAOE": {
+      "COHCPKEEMCK": "skill_cd"
+    },
+    "FJDBNPMCJAI": {
+      "KPHDGJODBEN": "default_mover_mgr_config_map_data_list"
+    },
+    "FKHMIAHJHEM": {
+      "ACCGJELGJIC": "settle_reason_type",
+      "HOBKHGAHIOK": "_settle_affix_list",
+      "JDNIGPLAHED": "_base_score"
+    },
+    "FNJEPLGNCCB": {
+      "NCMDLLPBLEJ": "scale",
+      "PIAHCDIFDGL": "duration_ms"
+    },
+    "FNLEEBDOPDF": {
+      "IBIHBCKMKPC": "_curve_group_id"
+    },
+    "FNNPNBCJDOE": {
+      "ILMEIBHADGK": "option_list"
+    },
+    "FOLPAIODLOP": {
+      "BBEPGIAAONJ": "axis"
+    },
+    "FPHIBBJNGMI": {
+      "IALBJJPGPDB": "angle",
+      "LJHDLIGIMOA": "length"
+    },
+    "FPNLMDNCLJP": {
+      "APDFKELJGEM": "ammunition_list"
+    },
+    "GAAJCHFNMPH": {
+      "APFDMHFKOHO": "size",
+      "DCHILBIECAP": "cylinder_radius",
+      "EDLMDLGPBJM": "cylinder_height"
+    },
+    "GAEDJGMFINM": {
+      "AGOAJKPJONO": "edit_data"
+    },
+    "GAIHJMCJIDO": {
+      "FLEMGEHPNKC": "chess_guid"
+    },
+    "GAPPGCPIIEM": {
+      "AGOAJKPJONO": "component_data_list"
+    },
+    "GBGJHMCPPLN": {
+      "CKKAKOMJHDD": "achievement_id",
+      "EBMNPHHPGLF": "achievement_name",
+      "NOLGAEPHKLP": "rarity"
+    },
+    "GBIBFOLCGKB": {
+      "MPFLGDEIHDH": "priority"
+    },
+    "GBIHGNKHKKA": {
+      "NNBCKPEFHGF": "description"
+    },
+    "GBPKJKNCNGA": {
+      "OHOIDPHFHEE": "max_stamina"
+    },
+    "GDNPPBGNENJ": {
+      "DJIACKGPNIL": "aim_offset"
+    },
+    "GEEELNNKHLE": {
+      "MCIHCECDKIK": "climbable",
+      "OGBGOFEBNKC": "collision_name"
+    },
+    "GFAMEHHDOLL": {
+      "HMLDAHELHAB": "move_type"
+    },
+    "GFLFHCEIEDC": {
+      "ILPOANHGIIO": "version"
+    },
+    "GFPAEPKDLAC": {
+      "GFKJJNHNFAC": "trigger_type",
+      "IPDOLNNFALE": "check_hit_layer_type",
+      "PPDODNLMGHI": "target_type"
+    },
+    "GHAKKLEALKH": {
+      "DGMNPCJFMJB": "switch_time"
+    },
+    "GIHMACNFGFN": {
+      "LJANDMBKAOI": "request_type"
+    },
+    "GIMCKCHGFCM": {
+      "CLHDKJDOKKO": "priority_append_prop_type_list",
+      "PHMHEEDPKEP": "sub_priority_append_prop_type_list"
+    },
+    "GINBGIPDJDI": {
+      "ELLELFCFLEP": "_aquarium_diving_task_id"
+    },
+    "GJAEDPHIJFH": {
+      "LPPNMODINJD": "light_range",
+      "PHAFLLFKGDN": "color"
+    },
+    "GJJDOMFFOFL": {
+      "ENEEHHCIPEO": "is_show_record"
+    },
+    "GKIPOGBDLJP": {
+      "OBEKOBKGAMJ": "model_id"
+    },
+    "GKKHKJDDNFH": {
+      "BIPIOEHBEAK": "offset_rot",
+      "LNEAIGFMGKE": "offset_pos"
+    },
+    "GKLAHFKNJBP": {
+      "APFDMHFKOHO": "size",
+      "KOEIMABKPBO": "style",
+      "PHAFLLFKGDN": "color"
+    },
+    "GKOHGCKIPJP": {
+      "LJPIABHLKCI": "is_loop"
+    },
+    "GLDEGMMOACF": {
+      "CGALNIPMKAP": "param_enum_type",
+      "CHOKAKCMEHG": "default_value",
+      "PMHEHOMNGDK": "param_type"
+    },
+    "GLNKMNJLEOG": {
+      "CKKAKOMJHDD": "achievement_id"
+    },
+    "GMCDJHOCMKI": {
+      "LanV5CardBriefInfo": "lan_v_5_card_brief_info"
+    },
+    "GMEJCHLGNHI": {
+      "KAJKIDGCDCA": "weapon_skin_id"
+    },
+    "GNANHCAGCIE": {
+      "ODDANDNPEJB": "icon_id"
+    },
+    "GNEGHMJGIEP": {
+      "FLEMGEHPNKC": "chess_guid"
+    },
+    "GNKGFDHKKEK": {
+      "DAOHBHMFAFG": "_item_count"
+    },
+    "GOCEKDMOFAM": {
+      "LAGOFPOBLMO": "_char_master_key_info_list"
+    },
+    "GOJEHBBBJLC": {
+      "GFBPKGPBNGO": "round_id"
+    },
+    "HACMFAMIJEO": {
+      "HCEGEPEHOBI": "base_info_edit_data"
+    },
+    "HAMGALHKKBK": {
+      "DBNGKKFFHBJ": "stuff_type",
+      "ODDANDNPEJB": "icon_id"
+    },
+    "HBAMHPOLMDE": {
+      "ODDANDNPEJB": "icon_id"
+    },
+    "HCALOOFILCO": {
+      "LMHKMJLHMCE": "star_level",
+      "PCADGEBDCKM": "key_count"
+    },
+    "HCECFBDMPCE": {
+      "KLOEIJKKBFG": "trigger_name"
+    },
+    "HCEKLOCPFKI": {
+      "KFGDNAHAPCA": "_settle_close_time"
+    },
+    "HCOECPFMFFF": {
+      "KAJHGJHFNJN": "variable_mapping_list"
+    },
+    "HDCIKHOHEIK": {
+      "HAMFMOHALNL": "is_star_obtained"
+    },
+    "HDDGHKKEIPJ": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "HDEIAEDNNOA": {
+      "MCIHCECDKIK": "climbable"
+    },
+    "HDJAHBGCAJI": {
+      "BJAKJDDMJLM": "dlc_id"
+    },
+    "HDMENFDOIJA": {
+      "FBICDANDIHH": "client_property_list",
+      "GBILBOGEJJD": "property_list"
+    },
+    "HEGECMJMKPG": {
+      "DPGFMLEEEIG": "keep_time",
+      "NMACEPDPLLB": "force_dir",
+      "OPBCIPIDPIF": "attenuation_time"
+    },
+    "HEHAFHEBLBD": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "HELJFAPBMAM": {
+      "NFMHFDJAMEM": "icon_config_id"
+    },
+    "HGNBFEGMEDG": {
+      "ACKFMEFEIIG": "_item_count_list"
+    },
+    "HHHLGCKNHOJ": {
+      "AMIGFMHIDKP": "effect_id",
+      "NCMDLLPBLEJ": "scale"
+    },
+    "HIOJNDCCFPN": {
+      "LJPIABHLKCI": "is_loop"
+    },
+    "HJIHOJDDPCJ": {
+      "PMHEHOMNGDK": "param_type"
+    },
+    "HKODDHADDDJ": {
+      "GFBPKGPBNGO": "round_id"
+    },
+    "HLEPKEOLMPN": {
+      "FEPGEHDOBGA": "blueprint_reference"
+    },
+    "HLNNCBPEEFD": {
+      "AMIGFMHIDKP": "effect_id",
+      "NCMDLLPBLEJ": "scale"
+    },
+    "HLOACJGLLEP": {
+      "KCMBFHFMMDC": "cd_upper_range",
+      "KPLJCECCNPC": "is_enable"
+    },
+    "HMEKOIIKKOL": {
+      "HFEOPMBNFCC": "category",
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "HMIICIOBIGF": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "DGDJBEAAILL": "billboard_list",
+      "FFLBFKCEKNC": "valid_int_param_list",
+      "MGHIPCHMOHF": "prefab_id",
+      "MPFLGDEIHDH": "priority",
+      "OCNGAPLFOGO": "attach_point"
+    },
+    "HNDLGFHIHAC": {
+      "ODDANDNPEJB": "icon_id"
+    },
+    "HNLCKFNKNPM": {
+      "BIPIOEHBEAK": "offset_rotation",
+      "LNEAIGFMGKE": "offset_position"
+    },
+    "HOGHPCAIPNE": {
+      "MPHKMICDHKD": "music_basic_id"
+    },
+    "HOHILABGBAE": {
+      "HMLDAHELHAB": "move_type"
+    },
+    "HOHNFHABACI": {
+      "ILPOANHGIIO": "version"
+    },
+    "HOJCJBAGKAA": {
+      "DGMNPCJFMJB": "time_s"
+    },
+    "HOLDFGBEDLN": {
+      "PINFACBEOOH": "is_switch_by_time"
+    },
+    "HPKAGIKMJKM": {
+      "MCIHCECDKIK": "climbable"
+    },
+    "IAOHNGCOBBP": {
+      "IEAIILKGBPC": "cur_round_num"
+    },
+    "IAOHPFOPDFK": {
+      "EEKAAODLNNE": "text_map_key",
+      "EPGMEJMHMCP": "code"
+    },
+    "IAPBNJCCPCH": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "IAPFLCFNEBA": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "IBCGOJCPKPI": {
+      "APFDMHFKOHO": "size",
+      "DCHILBIECAP": "cylinder_radius",
+      "EDLMDLGPBJM": "cylinder_height"
+    },
+    "IBFHLNEPMMF": {
+      "MPHKMICDHKD": "music_basic_id"
+    },
+    "IBMMIJBJEML": {
+      "PICLDDMPCEP": "slot_index"
+    },
+    "ICDMLLOHKFN": {
+      "BJAKJDDMJLM": "dlc_id"
+    },
+    "ICKEBMJOPJD": {
+      "IALBJJPGPDB": "angle",
+      "LJHDLIGIMOA": "length"
+    },
+    "IDBPOJKOHBP": {
+      "BCAOACGDNHB": "property_type",
+      "DGDJFFBLMEK": "custom_value_key"
+    },
+    "IDIGBOILCGO": {
+      "FBICDANDIHH": "client_property_list",
+      "GBILBOGEJJD": "property_list",
+      "MGHIPCHMOHF": "prefab_id",
+      "OFAHNIGJGIH": "original_prefab_id",
+      "PPJEOBPNBPN": "component_list"
+    },
+    "IEJMPCDHOEO": {
+      "LPPNMODINJD": "radius",
+      "PHAFLLFKGDN": "color"
+    },
+    "IEOIGFJIEFJ": {
+      "GIDDGGBHMPM": "start_time_ms"
+    },
+    "IFECABBEDHF": {
+      "LMJEKHEJJEB": "gift_data"
+    },
+    "IFHKPCOMFAB": {
+      "CHOKAKCMEHG": "default_value",
+      "PMHEHOMNGDK": "param_type"
+    },
+    "IFIGMAPIJMD": {
+      "GBJKMBNFCAI": "level",
+      "NENHBMCHEBE": "is_play_default_sound_effect"
+    },
+    "IGAAKEPNCFL": {
+      "FCKOHNNEGGA": "is_default_active"
+    },
+    "IGCCJLKDOCH": {
+      "FCKOHNNEGGA": "is_default_active",
+      "HJNKGJEOLDD": "config_reference",
+      "JCLHKKDGNCD": "mark_id"
+    },
+    "IGDJKGCEAAJ": {
+      "HJOEJNENNBE": "position_offset"
+    },
+    "IGDLFAMENHF": {
+      "FEPGEHDOBGA": "blueprint_reference",
+      "HFEOPMBNFCC": "category",
+      "NOLGAEPHKLP": "rarity",
+      "ODDANDNPEJB": "icon_id"
+    },
+    "IGJJKAAACBL": {
+      "AGOAJKPJONO": "edit_data"
+    },
+    "IGOGDPEMMBB": {
+      "BHAHDOHFKNC": "pickup_colliders_list"
+    },
+    "IHIFPEOPLEH": {
+      "MCIHCECDKIK": "climbable"
+    },
+    "IIAOKIMOONG": {
+      "FLEMGEHPNKC": "chess_guid"
+    },
+    "IIBFMPMMFDF": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "IIFDPDENOLC": {
+      "CIPBKFFMJLI": "elements",
+      "EBDFJBLFLGD": "custom_data",
+      "PIAHCDIFDGL": "duration_ms"
+    },
+    "IINMIOCLIKL": {
+      "BJAKJDDMJLM": "dlc_id"
+    },
+    "IKBGEDBIEJL": {
+      "DGKMHDLHCBB": "gm_uid",
+      "HNGMOHHPDHO": "reg_platform"
+    },
+    "IKDFJOGKPOI": {
+      "PINFACBEOOH": "is_switch_by_time_editor"
+    },
+    "IKFAADKJLPE": {
+      "DLAHABKAOGJ": "scale_ratio"
+    },
+    "IKKCJBNFMOH": {
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "ILACGFHEKPE": {
+      "PINFACBEOOH": "is_switch_by_time"
+    },
+    "ILJEHIDBEFK": {
+      "JCHIONCJNMB": "affix_id"
+    },
+    "IMDPIPIHIJL": {
+      "CIAHGJCGKHN": "is_starting",
+      "FungusFighterV2Info": "fungus_fighter_v_2_info",
+      "FungusFighterV3Info": "fungus_fighter_v_3_info",
+      "TreasureHuntV4Info": "treasure_hunt_v_4_info"
+    },
+    "IMPCMDFOKLF": {
+      "GFBPKGPBNGO": "round_id"
+    },
+    "INBIPDAIHBF": {
+      "ODDANDNPEJB": "icon_id"
+    },
+    "INCLHFDJHNE": {
+      "CEOBBPIHNOF": "absolute_route_id"
+    },
+    "INDNKEBAHJL": {
+      "FEPGEHDOBGA": "blueprint_reference",
+      "ODDANDNPEJB": "icon_id"
+    },
+    "INIJHOBAKAB": {
+      "HFEOPMBNFCC": "category",
+      "MHCIHCMILAI": "blueprint_id"
+    },
+    "INKJPCHFALJ": {
+      "HFEOPMBNFCC": "category",
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "INLLFBNPDLD": {
+      "ELLELFCFLEP": "_aquarium_diving_task_id"
+    },
+    "INOCHJIDHCJ": {
+      "MNFEHBAMIIA": "visible"
+    },
+    "IOGDHDBLPCI": {
+      "DJIACKGPNIL": "aim_offset"
+    },
+    "IOKPGABOEOA": {
+      "CGALNIPMKAP": "param_enum_type"
+    },
+    "IPKOHOBFBNL": {
+      "DOFEAJMBADA": "name"
+    },
+    "IPPKLKLHJFC": {
+      "LPPNMODINJD": "light_range",
+      "PHAFLLFKGDN": "color"
+    },
+    "IPPNENHPGBG": {
+      "IKBMOIFJFEM": "sell_price_list"
+    },
+    "JAMLIDKBNIN": {
+      "IGELMFODCPM": "dir_type_ui",
+      "KHANAAIIEAP": "dir_type",
+      "NMACEPDPLLB": "force_dir"
+    },
+    "JBAJGIFKFHP": {
+      "KNHLHKNPJON": "config_born_type",
+      "MGHIPCHMOHF": "prefab_id",
+      "NNEAFEBGEHP": "angle_offset"
+    },
+    "JBHLJDGDJJO": {
+      "DGMNPCJFMJB": "switch_time"
+    },
+    "JDFAJEBDAKC": {
+      "DPGFMLEEEIG": "keep_time",
+      "FJGOMPHEOPK": "end_when_arrival",
+      "OPBCIPIDPIF": "attenuation_time"
+    },
+    "JDMDFGMEFJH": {
+      "FCKOHNNEGGA": "is_active",
+      "FHANOAEFEKB": "comp_type"
+    },
+    "JDPLIMNCFKH": {
+      "BJAKJDDMJLM": "dlc_id"
+    },
+    "JDPMACKGOIP": {
+      "PHAFLLFKGDN": "color"
+    },
+    "JEELACJMBJM": {
+      "ELLELFCFLEP": "_dispatch_task_id"
+    },
+    "JEGPAAMJLKI": {
+      "PMHEHOMNGDK": "param_type"
+    },
+    "JFIBFNOKBKB": {
+      "OHAEABNKNFO": "edit_string"
+    },
+    "JFNGEFMHKPB": {
+      "FBICDANDIHH": "client_property_list",
+      "GBILBOGEJJD": "property_list"
+    },
+    "JGADJFHCGAP": {
+      "EAIEJGMEDEL": "_rank_record_key"
+    },
+    "JGBFLPLADGL": {
+      "GNOCEKGJJCK": "collider"
+    },
+    "JGCIEAJJOJP": {
+      "PLKFBKKECDD": "_friend_rank_group_list"
+    },
+    "JGCNAOPALGD": {
+      "PMHEHOMNGDK": "param_type"
+    },
+    "JGDDCDFDHPD": {
+      "CHOKAKCMEHG": "default_value",
+      "PMHEHOMNGDK": "param_type"
+    },
+    "JGPBNAHCFEP": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "LJPIABHLKCI": "loop",
+      "MGHIPCHMOHF": "prefab_id",
+      "OCNGAPLFOGO": "attach_point"
+    },
+    "JHAEHOIBECP": {
+      "AMEGFJLGLKK": "player_round_info"
+    },
+    "JHIANBIBBBK": {
+      "EEKAAODLNNE": "text_map_key",
+      "EPGMEJMHMCP": "code"
+    },
+    "JHIKKBMKBIN": {
+      "MLMNBIFHBHM": "no_miss",
+      "NNLFCKHIPCD": "key_audio_volume"
+    },
+    "JIIKHBIGMEN": {
+      "OBEKOBKGAMJ": "model_id"
+    },
+    "JKAPCGNEJGL": {
+      "MGHIPCHMOHF": "prefab_id",
+      "PGLKBCEHBBA": "weight"
+    },
+    "JKCJKLGHAMP": {
+      "OHOCFLHPLKF": "reliquary_id_list"
+    },
+    "JKIGIBEMNNN": {
+      "KAJKIDGCDCA": "weapon_skin_id"
+    },
+    "JKOEMGKMAMA": {
+      "NCMDLLPBLEJ": "scale"
+    },
+    "JKOLJBHBCNA": {
+      "EPGMEJMHMCP": "share_code"
+    },
+    "JLCGIAEDLOG": {
+      "GFBPKGPBNGO": "round_id"
+    },
+    "JLFHKFPHPOE": {
+      "IGMHLMODDDL": "custom_asset_pack_md5",
+      "ILPOANHGIIO": "version",
+      "JCPALLBPKJP": "archive_brief"
+    },
+    "JLGKMJEDFNP": {
+      "DJIACKGPNIL": "aim_offset"
+    },
+    "JLPIFOPLBEE": {
+      "KGCEIBCJFCP": "_win_count"
+    },
+    "JMLAGIHLFJD": {
+      "NANMCOKCNIM": "comment"
+    },
+    "JMPGNMKDNPF": {
+      "EBDFJBLFLGD": "custom_data",
+      "PICLDDMPCEP": "slot_index"
+    },
+    "JNHIKNGBFAE": {
+      "ELLELFCFLEP": "_aquarium_diving_task_id"
+    },
+    "JODFOFGPOHL": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "DGGILHJLMPN": "attach_point_slot_id",
+      "EIJPBIFANPB": "talk_content_list",
+      "HJNKGJEOLDD": "config_reference",
+      "LJPIABHLKCI": "loop",
+      "MGHIPCHMOHF": "prefab_id",
+      "OCNGAPLFOGO": "attach_point"
+    },
+    "JPBDBFNDFDD": {
+      "KLOEIJKKBFG": "name"
+    },
+    "JPJFFOBCDLJ": {
+      "FNKNBJHPKDL": "min_adaptive_text_size"
+    },
+    "KAONMGENHOA": {
+      "ELLELFCFLEP": "_aquarium_diving_task_id"
+    },
+    "KBFICDKNPDJ": {
+      "KOEIMABKPBO": "progress_style"
+    },
+    "KBIIGJPAIEG": {
+      "PEPBJIKHAPJ": "byd_mcoin_cost"
+    },
+    "KCBPMHDDEAO": {
+      "FGLEABKGMAL": "friend_brief_list"
+    },
+    "KCCEGMJHIFD": {
+      "NNLFCKHIPCD": "ugc_guid"
+    },
+    "KCEMOAEAGFH": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "KCKOGCLDHFA": {
+      "MPHKMICDHKD": "music_basic_id"
+    },
+    "KEDPAFIDAII": {
+      "EKGMEDIOOII": "good_id",
+      "IKBMOIFJFEM": "sell_price_list"
+    },
+    "KEHMNIJCLFD": {
+      "HAODAKAJMKM": "struct_id",
+      "HFEOPMBNFCC": "category"
+    },
+    "KEKGDCLMLKC": {
+      "BCFKOJCNMDM": "buff_id",
+      "PFFDNCKNMJC": "stacking"
+    },
+    "KEKICOHNFJH": {
+      "OHOCFLHPLKF": "favorite_reliquary_id_list"
+    },
+    "KELFLFGEMKD": {
+      "BIPIOEHBEAK": "offset_rot",
+      "LNEAIGFMGKE": "offset_pos",
+      "OCNGAPLFOGO": "attach_point"
+    },
+    "KFBIINCADHK": {
+      "MAIGPNJOMIP": "source_list"
+    },
+    "KFEDDFLADOE": {
+      "BMMCMBENJIK": "_theme_park_sim_cost_info_list",
+      "KNJALGAADFP": "_employee_id"
+    },
+    "KFFELKIELHO": {
+      "NPEJAEHPNOP": "icon_name"
+    },
+    "KFPIBFOPKDM": {
+      "CMBNJMICLHP": "damage_extra",
+      "OCNGAPLFOGO": "attach_point",
+      "POBONBNHEAI": "attack_type"
+    },
+    "KGCNGECNMGJ": {
+      "JBNCMPJEBHE": "pair_list"
+    },
+    "KGGOJHBJCFN": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "KHFOJDNKJMA": {
+      "LCIFEPLIOJD": "is_switch_by_time",
+      "PINFACBEOOH": "is_switch_by_time_editor"
+    },
+    "KHIIKFPKKBD": {
+      "AGOAJKPJONO": "component_config_list"
+    },
+    "KHMMFPMINJA": {
+      "NKCHKDJKEKG": "expression_info_list"
+    },
+    "KIDCOPGHPPH": {
+      "KLOEIJKKBFG": "trigger_name"
+    },
+    "KIKLKAIILBA": {
+      "BIPIOEHBEAK": "offset_rot",
+      "BNNFACGLONM": "max_dist",
+      "LGDIFPCIAJO": "min_dist",
+      "LNEAIGFMGKE": "offset_pos",
+      "NCMDLLPBLEJ": "scale",
+      "NENHBMCHEBE": "is_play_default_sound_effect",
+      "PPDODNLMGHI": "target_type"
+    },
+    "KILFDAGCHND": {
+      "BCFKOJCNMDM": "buff_id"
+    },
+    "KIMDPHPKACP": {
+      "MHPJBHEFEMN": "friend_brief_list"
+    },
+    "KIMNCLOFIBL": {
+      "LKAMOBJLAJC": "group_index",
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "KINAHIMBBBD": {
+      "COHCPKEEMCK": "skill_cd"
+    },
+    "KIOBJNFNDGN": {
+      "GEJLPNFGHGE": "ranking_list_id",
+      "MPFLGDEIHDH": "priority"
+    },
+    "KIPBADOMGBO": {
+      "FCKOHNNEGGA": "is_active",
+      "MKAMOEIMKND": "id"
+    },
+    "KJLILDDOFAA": {
+      "HMLDAHELHAB": "move_type"
+    },
+    "KKDCKFJBJFM": {
+      "OGBGOFEBNKC": "collision_name"
+    },
+    "KKHGDOBAKEC": {
+      "BNIFEHFDCBE": "_gcg_batch_info"
+    },
+    "KKNOBHNIMIJ": {
+      "NNEAFEBGEHP": "angle_offset"
+    },
+    "KLAAKCGILNJ": {
+      "KOEIMABKPBO": "progress_style"
+    },
+    "KLGGLLJIIIO": {
+      "HNCHAHOBKIL": "multiplier",
+      "KDNKNCKEEBI": "delta",
+      "LKOPHBFKJFF": "enmity_trace_type"
+    },
+    "KLKHGBMCHBM": {
+      "DGIMPHHJAON": "score_rating",
+      "FCFLNPJJMJM": "_is_full_combo",
+      "KNGMJNNFOOE": "_miss_count"
+    },
+    "KLNLOCKMBAH": {
+      "IGHBDNFEPHP": "wish_info"
+    },
+    "KMEFPFAONGH": {
+      "HFEOPMBNFCC": "category",
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "KMHKNBMOLFN": {
+      "HFEOPMBNFCC": "category",
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "KMMBOENGEPP": {
+      "IGHBDNFEPHP": "wish_info"
+    },
+    "KMMLAPGIKKM": {
+      "AMIGFMHIDKP": "filter_type",
+      "NCMDLLPBLEJ": "scale",
+      "NENHBMCHEBE": "is_play_default_sound_effect"
+    },
+    "KMNEFDPJOLG": {
+      "FEPGEHDOBGA": "blueprint_reference"
+    },
+    "KNBDJPEAJHJ": {
+      "HMLDAHELHAB": "move_type"
+    },
+    "KNFDIOGPGLJ": {
+      "CONLHGMCNCD": "_dungeon_team_member_list"
+    },
+    "KNKCHNEGGFG": {
+      "MJPOGCHLMGA": "target_uid",
+      "MPHKMICDHKD": "source_uid"
+    },
+    "KOBEILLNMNJ": {
+      "MHFIIAGCOHD": "camera_template_id"
+    },
+    "KOCBCKMMGMM": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "KOCLCNMKMLC": {
+      "JIEKNBANKAO": "player_social_info"
+    },
+    "KODCDBJGGBC": {
+      "APFDMHFKOHO": "size"
+    },
+    "KOKJDDOLKHC": {
+      "POLIMOABDKN": "ammunition_config_id"
+    },
+    "KOKPEEHOLGO": {
+      "NNBCKPEFHGF": "bless_text"
+    },
+    "KONMACJKLMJ": {
+      "DJIACKGPNIL": "aim_offset"
+    },
+    "KPGLMBCICAJ": {
+      "PMHEHOMNGDK": "param_type"
+    },
+    "LALKMKMEOBI": {
+      "BJAKJDDMJLM": "dlc_id",
+      "MNPJGHKNJNM": "dlc_count"
+    },
+    "LBOPLDPJNNB": {
+      "CBBBNHKPLFB": "is_exposed",
+      "CHOKAKCMEHG": "default_value",
+      "PMHEHOMNGDK": "param_type"
+    },
+    "LCBCKMDGFIC": {
+      "CJNNDMGLIIJ": "_lan_v5_greeting_card_picture"
+    },
+    "LCCFKNBCOHF": {
+      "LHKCLNEGCOK": "uid"
+    },
+    "LCCGPCIBGDC": {
+      "APFDMHFKOHO": "size",
+      "NFMHFDJAMEM": "icon_id",
+      "PALLDJNOAKH": "icon_type"
+    },
+    "LDDHJAPEENI": {
+      "JJJEBJLINKP": "guide_name"
+    },
+    "LDFICANPPOL": {
+      "GBJKMBNFCAI": "level"
+    },
+    "LDJBNJIACJG": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "BLKKDNPDIJK": "follow_rot",
+      "DHKDDLPHMEH": "follow_pos",
+      "EDJDEBBMFHM": "bias",
+      "IGIIMFMFLBN": "effect_ref",
+      "NCMDLLPBLEJ": "scale",
+      "NENHBMCHEBE": "play_sound",
+      "OCNGAPLFOGO": "attach_point"
+    },
+    "LDLGOGHAMKG": {
+      "APFDMHFKOHO": "size",
+      "FNKNBJHPKDL": "min_adaptive_size",
+      "IPHOOMBGIBO": "adaptive_size"
+    },
+    "LDOPEKJJEKN": {
+      "EAIEJGMEDEL": "_rank_record_key",
+      "NKDABNLAMCC": "_friend_rank_record"
+    },
+    "LEJGGAHEADK": {
+      "NNEAFEBGEHP": "angle_offset"
+    },
+    "LFGFKOPECCC": {
+      "GGHJOPBGLPC": "suit_id"
+    },
+    "LFJPFAKFGKN": {
+      "DGMNPCJFMJB": "time_s"
+    },
+    "LFLDLHJDNDE": {
+      "PHAFLLFKGDN": "color"
+    },
+    "LFLNOEGEPNA": {
+      "FCKOHNNEGGA": "is_active"
+    },
+    "LFMKIMCNDLH": {
+      "APNIMNCAGML": "attach_point_list"
+    },
+    "LFODODAODND": {
+      "OHBNKKNKPNF": "sight_point_list"
+    },
+    "LFPKPMGHNMG": {
+      "FBICDANDIHH": "client_property_list",
+      "GBILBOGEJJD": "property_list"
+    },
+    "LGCIDGAAMMB": {
+      "CCHOCGLCALD": "point_id"
+    },
+    "LGJEDIOLJLJ": {
+      "FCKOHNNEGGA": "is_active"
+    },
+    "LGKGJFPDGEE": {
+      "ILPOANHGIIO": "version"
+    },
+    "LGLFPCHLLEG": {
+      "EBDFJBLFLGD": "custom_data",
+      "JCPALLBPKJP": "brief_data"
+    },
+    "LIAFHGPHBLE": {
+      "BCDOFKDLLKG": "value_type"
+    },
+    "LIEJOHFPKOP": {
+      "CMBNJMICLHP": "damage_extra",
+      "IDPMHGPFMIG": "attack_tag_list",
+      "POBONBNHEAI": "attack_type"
+    },
+    "LIIGBNJACOK": {
+      "FJLIGJANCBK": "_gcg_card_token_entry_list"
+    },
+    "LIJLDAAHFJE": {
+      "MJPOGCHLMGA": "target_uid"
+    },
+    "LJFBAPGJNAD": {
+      "HJOEJNENNBE": "position_offset"
+    },
+    "LKBMBNNMOOP": {
+      "PNKPGGNPMFO": "base_property_canvas_id"
+    },
+    "LKKJJDGEGBB": {
+      "KPLJCECCNPC": "is_enable"
+    },
+    "LKMJOAMINNK": {
+      "NCCPHFLDFNI": "wander_parameter"
+    },
+    "LLGMEGBAFKF": {
+      "GFPAGAIODCE": "threat_parameter",
+      "IPOOOFPOKOO": "territory_parameter",
+      "NEODGGIAKHJ": "sensing_parameter"
+    },
+    "LLLKJGGJMEB": {
+      "IEEFHMJGGEM": "loop_interval",
+      "KMAJKBEBBDK": "attenuation_max_distance",
+      "LJPIABHLKCI": "is_loop",
+      "NNLFCKHIPCD": "volume",
+      "PIAHCDIFDGL": "duration_ms"
+    },
+    "LMFLNNNPJKN": {
+      "HBAELHJDFKJ": "runtime_data_md5",
+      "IGMHLMODDDL": "custom_asset_pack_md5"
+    },
+    "LMLFJMAHEIB": {
+      "FNKNBJHPKDL": "min_adaptive_text_size"
+    },
+    "LMNMAHONEOM": {
+      "MPFLGDEIHDH": "priority"
+    },
+    "LNBNMAJPBFN": {
+      "FFLBFKCEKNC": "valid_int_param_list",
+      "OPLOGKOHADF": "filter_reference"
+    },
+    "LNHOFDIDHPP": {
+      "FAFKELGHKBE": "share_code"
+    },
+    "LNJIDLPDHBF": {
+      "KEFPEIFDNME": "faction_id"
+    },
+    "LNLDMGHENDL": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "LNLKDLKNBJF": {
+      "BJADPPHGIFD": "_counter"
+    },
+    "LOEPGGNIGBH": {
+      "GKODGPDJDKC": "sub_collision_map_data_list"
+    },
+    "LOKENAMCDOF": {
+      "AFBAKJEDHCL": "name"
+    },
+    "LPHLKBGAAIH": {
+      "DGLMJJFKMCE": "icon_attach_point",
+      "HLCHIICPCGP": "effect_follow_path",
+      "ONCOMPCGBEA": "view_point",
+      "OPLOGKOHADF": "filter_reference"
+    },
+    "LPPPPBDBJAJ": {
+      "NPEJAEHPNOP": "icon_name"
+    },
+    "MAEMHJKCHGK": {
+      "GNOCEKGJJCK": "collider"
+    },
+    "MAJNANMKOFA": {
+      "EAIEJGMEDEL": "_rank_record_key",
+      "ENEEHHCIPEO": "is_show_record"
+    },
+    "MAMLHHOGHEJ": {
+      "FHANOAEFEKB": "comp_type"
+    },
+    "MAOGFBHKDDB": {
+      "BFNKJHBADIC": "creator_uid",
+      "OBKDJCBFIPJ": "xbox_gamertag",
+      "PLOCHLNOJBK": "map_layer_id"
+    },
+    "MBGCOABHPIN": {
+      "AHGFEDNBEEN": "monster_patrol_move_type"
+    },
+    "MBOCLAKPKHH": {
+      "BNNFACGLONM": "max_dist",
+      "LGDIFPCIAJO": "min_dist"
+    },
+    "MCDPNBDCIKB": {
+      "EBCBDGDABAJ": "signal_name"
+    },
+    "MCMLKGANHGK": {
+      "CEOBBPIHNOF": "absolute_route_id"
+    },
+    "MDBJCPKJCAG": {
+      "AOHNKDLPGMD": "ignore_ability_property",
+      "BNDJLJECKOM": "amount",
+      "DEIHCLPCDPD": "mute_effect"
+    },
+    "MDFCEABIJAP": {
+      "DLAHABKAOGJ": "scale_ratio"
+    },
+    "MDHCCMNBDEL": {
+      "HAODAKAJMKM": "struct_id"
+    },
+    "MDNIHODFBDE": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "MEDPLNNENMA": {
+      "KEFPEIFDNME": "faction_id"
+    },
+    "MEEJCDLBOOK": {
+      "CKKAKOMJHDD": "achievement_id"
+    },
+    "MFFCAJOFAPM": {
+      "ILPOANHGIIO": "version"
+    },
+    "MGEDBDPKMNO": {
+      "BCNHAIMLDGF": "aim_point_list"
+    },
+    "MGHLFEIADCC": {
+      "IEAIILKGBPC": "cur_round_num"
+    },
+    "MHAANCGJMMP": {
+      "AOHNKDLPGMD": "ignore_ability_property",
+      "BNDJLJECKOM": "amount",
+      "DEIHCLPCDPD": "mute_effect"
+    },
+    "MHBDOIKOLMH": {
+      "GFBPKGPBNGO": "round_id"
+    },
+    "MHFAJKEKFGG": {
+      "FEPGEHDOBGA": "blueprint_reference",
+      "FFLBFKCEKNC": "valid_int_param_list",
+      "ODDANDNPEJB": "icon_id"
+    },
+    "MHKDMGGHHML": {
+      "FHANOAEFEKB": "comp_type"
+    },
+    "MHOBAPIDLPK": {
+      "FGHOLOKNABN": "hit_effect_param",
+      "GFKJJNHNFAC": "trigger_type",
+      "IBFLEJGBOAG": "attack_param",
+      "IPDOLNNFALE": "check_hit_layer_type",
+      "KNHLHKNPJON": "config_born_type",
+      "NENHBMCHEBE": "is_play_default_sound_effect",
+      "NNEAFEBGEHP": "angle_offset",
+      "OCNGAPLFOGO": "attach_point",
+      "PGBEMLDKOMN": "attack_shape",
+      "PPDODNLMGHI": "target_type"
+    },
+    "MINNALHOEJC": {
+      "CGALNIPMKAP": "param_enum_type"
+    },
+    "MKBLJHAPJED": {
+      "HFEOPMBNFCC": "category",
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "MKCPEHKPDIP": {
+      "ADJABMDDEAF": "hall_guid"
+    },
+    "MKKPEBPLNPI": {
+      "BFINIICEGNC": "_abyss_war_open_state_list",
+      "IPJBOIBJDNC": "_abyss_war_state_list",
+      "MINPDJOEMAN": "_abyss_war_account_state_list"
+    },
+    "MLLOKDEBHAH": {
+      "APFDMHFKOHO": "size"
+    },
+    "MLPMEBKJELC": {
+      "GIDDGGBHMPM": "start_time_ms"
+    },
+    "MMLAOLMJEHD": {
+      "DGDJFFBLMEK": "custom_value_key"
+    },
+    "MMLMEMAGMIN": {
+      "HFEOPMBNFCC": "category",
+      "MHCIHCMILAI": "blueprint_id"
+    },
+    "MNABANDACFI": {
+      "MDIGKJJAEAB": "custom_value_list"
+    },
+    "MNHHEMPNFKD": {
+      "ILPOANHGIIO": "version"
+    },
+    "MNPLAPLOIDE": {
+      "NPEJAEHPNOP": "icon_name"
+    },
+    "MODMDCNNFGF": {
+      "KPLJCECCNPC": "is_enable",
+      "MDIGKJJAEAB": "custom_value_list",
+      "NCFPGCJCDLB": "custom_name"
+    },
+    "MOGBBNLELFM": {
+      "CKKAKOMJHDD": "achievement_id"
+    },
+    "NADOGNBHGNO": {
+      "HJOEJNENNBE": "position_offset"
+    },
+    "NAGLCPAPODI": {
+      "KAJHGJHFNJN": "variable_mapping_list"
+    },
+    "NBCOEFDGCBH": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "DGGILHJLMPN": "attach_point_slot_id",
+      "HJNKGJEOLDD": "config_reference",
+      "MGHIPCHMOHF": "prefab_id",
+      "MPFLGDEIHDH": "priority",
+      "OCNGAPLFOGO": "attach_point"
+    },
+    "NBFJKMMMCJP": {
+      "IBIHBCKMKPC": "curve_id"
+    },
+    "NCKJPBACNOF": {
+      "AIBDIFFDHCJ": "_gather_group_area_list"
+    },
+    "NCKKALEOEAF": {
+      "HMIBFLLOMOK": "angular_speed"
+    },
+    "NDCCONMKDPJ": {
+      "NCMDLLPBLEJ": "scale"
+    },
+    "NDFLEDENNBM": {
+      "BEPACLFEEBB": "playback_speed",
+      "HPGDDHJLNDF": "name",
+      "IEEFHMJGGEM": "loop_interval",
+      "JLJNBBEDDNP": "src_id",
+      "KMAJKBEBBDK": "range_radius",
+      "LJPIABHLKCI": "loop",
+      "NNLFCKHIPCD": "volume"
+    },
+    "NDNGECODOKI": {
+      "BCNHAIMLDGF": "aim_point_list"
+    },
+    "NEDHLPADBGP": {
+      "BAOLDMBNEFH": "voice_range",
+      "KEFPEIFDNME": "army_id"
+    },
+    "NEKMJEBGLHB": {
+      "BCDOFKDLLKG": "value_type"
+    },
+    "NFEOHGFBAMD": {
+      "KOEIMABKPBO": "progress_style",
+      "PHAFLLFKGDN": "color"
+    },
+    "NFHENNBPCDM": {
+      "JOAHNBGCCEC": "performance_type"
+    },
+    "NFIDLOPHAOP": {
+      "NCMDLLPBLEJ": "scale"
+    },
+    "NFKEIABNHKL": {
+      "DPGFMLEEEIG": "keep_time",
+      "IGELMFODCPM": "dir_type_ui",
+      "KHANAAIIEAP": "dir_type",
+      "OPBCIPIDPIF": "attenuation_time"
+    },
+    "NFLMKOHHGPL": {
+      "EBCBDGDABAJ": "signal_name"
+    },
+    "NGECBOPJPBP": {
+      "BJPJALPBOBI": "tps_mercenaries_battle_data_with_is_friend",
+      "CNBKPFKHDNK": "_rank_record_brief_list"
+    },
+    "NGKIJHOEEBH": {
+      "PPICAJLPPJG": "_holy_soil_info"
+    },
+    "NGPJCHNCNLB": {
+      "KOIADAOLOCF": "name"
+    },
+    "NHAIEOPOOEM": {
+      "MPHKMICDHKD": "music_basic_id"
+    },
+    "NHIBMFGCBFN": {
+      "EAIEJGMEDEL": "_rank_record_key"
+    },
+    "NHJLEBJHHKE": {
+      "BJAKJDDMJLM": "dlc_id"
+    },
+    "NHKMOLADGLG": {
+      "APFDMHFKOHO": "size"
+    },
+    "NHNHEJAMNHK": {
+      "NPEJAEHPNOP": "icon_name"
+    },
+    "NIJKAMAKIFA": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "NJDHACEMOBM": {
+      "LNHLAPGIEAM": "distance"
+    },
+    "NJNPFPCADBN": {
+      "EOJIEOKPPJH": "uint32_pair_list"
+    },
+    "NJOJKNHFCGE": {
+      "NNBCKPEFHGF": "bless_text"
+    },
+    "NKCDGJHAJHM": {
+      "KAJHGJHFNJN": "variable_mapping_list"
+    },
+    "NKCGMGLFLGH": {
+      "APKAJJJPOOE": "desc"
+    },
+    "NKCMEAOEANC": {
+      "MJJLJJJFLOI": "init_default_level"
+    },
+    "NKDCJHCIFAE": {
+      "AGOAJKPJONO": "edit_data"
+    },
+    "NLIAIHPFCBH": {
+      "DAAEONPIDNL": "_puzzle_fighter_block",
+      "DCAANLIOFKL": "_puzzle_fighter_counter_list",
+      "DPEJGGDEBBG": "_puzzle_fighter_block_list",
+      "EEGIPENCNFM": "_puzzle_fighter_skill_list",
+      "ICIBJIGAMFD": "_puzzle_fighter_timed_effect_list"
+    },
+    "NMIDODKELEE": {
+      "NCMDLLPBLEJ": "scale"
+    },
+    "NOCNMOJFJAB": {
+      "IPPLNFDNGDK": "card_list"
+    },
+    "NONGBKMJJMD": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "NOOEONGICEP": {
+      "EBDFJBLFLGD": "custom_data",
+      "GIDDGGBHMPM": "start_time_ms",
+      "PIAHCDIFDGL": "duration_ms",
+      "PICLDDMPCEP": "slot_index"
+    },
+    "NPADLCMCPMM": {
+      "BJAKJDDMJLM": "dlc_id",
+      "MNPJGHKNJNM": "dlc_count"
+    },
+    "NPHCEAGNADD": {
+      "HMPGHDLKDPD": "ice_creature_gadget_info_list"
+    },
+    "NPJDKPHGCMM": {
+      "APFDMHFKOHO": "size",
+      "FNKNBJHPKDL": "min_adaptive_size",
+      "IPHOOMBGIBO": "adaptive_size"
+    },
+    "OAONIIGMONA": {
+      "HMLDAHELHAB": "move_type"
+    },
+    "OBANPECGJIE": {
+      "KHANAAIIEAP": "dir_type",
+      "NMACEPDPLLB": "force_dir"
+    },
+    "OBPPCJJMCHO": {
+      "MNFEHBAMIIA": "visible"
+    },
+    "OCBOCONMFFI": {
+      "CBBBNHKPLFB": "is_exposed",
+      "CHOKAKCMEHG": "default_value",
+      "PMHEHOMNGDK": "param_type"
+    },
+    "OCDNKAGLHFG": {
+      "APFDMHFKOHO": "size"
+    },
+    "OCEGIPPHGCJ": {
+      "CHOKAKCMEHG": "default_value"
+    },
+    "OCIICKHFFPF": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "FCKOHNNEGGA": "is_default_active",
+      "FFLBFKCEKNC": "valid_int_param_list"
+    },
+    "ODMPJDLHPBG": {
+      "BJAKJDDMJLM": "dlc_id"
+    },
+    "ODMPPHDICCP": {
+      "NCMDLLPBLEJ": "scale",
+      "PIAHCDIFDGL": "duration_ms"
+    },
+    "OEAFMJGBFBF": {
+      "ACKFMEFEIIG": "_item_count_list"
+    },
+    "OEBFBABJCLG": {
+      "NCJOAECIPLB": "settings"
+    },
+    "OFCJHPNDPCO": {
+      "IEAIILKGBPC": "_cur_round_num"
+    },
+    "OFGMBIEPBKL": {
+      "DPGFMLEEEIG": "keep_time",
+      "KNHKKFHHDBJ": "is_ignore_scene",
+      "OPBCIPIDPIF": "attenuation_time"
+    },
+    "OGJAEAODAEM": {
+      "HAODAKAJMKM": "struct_id",
+      "HFEOPMBNFCC": "category"
+    },
+    "OGLMGOMIPAO": {
+      "NKJODNJBHLC": "hall_data"
+    },
+    "OHBOMHMDDAM": {
+      "AMIGFMHIDKP": "effect_id"
+    },
+    "OIAHFJAEJDM": {
+      "CFIEFBBOOMK": "hit_tree_info_list"
+    },
+    "OIBGFCHENMD": {
+      "OHBNKKNKPNF": "sight_point_list"
+    },
+    "OINJAFNKGFM": {
+      "APFDMHFKOHO": "size"
+    },
+    "OIPGGFMAPKI": {
+      "IEBBHAIIJID": "mark_new_type"
+    },
+    "OJAHILBGOJP": {
+      "NMACEPDPLLB": "force_dir"
+    },
+    "OJKHMPAOOKJ": {
+      "AFKDKGFCGIF": "_dungeon_player_order_list"
+    },
+    "OJLDECFIGLK": {
+      "GFBPKGPBNGO": "round_id"
+    },
+    "OJMFHIOPKKM": {
+      "IBIHBCKMKPC": "_curve_group_id"
+    },
+    "OKDNEOCECCP": {
+      "FCKOHNNEGGA": "is_default_active"
+    },
+    "OKNKEFGONDB": {
+      "BCDOFKDLLKG": "value_type",
+      "HFJFGHOAJIK": "tag_list"
+    },
+    "OLBNDCGEIAI": {
+      "NCMDLLPBLEJ": "scale"
+    },
+    "OLMKKFBNCPJ": {
+      "LMHKMJLHMCE": "star_level"
+    },
+    "OLPMNNFLDLM": {
+      "HAODAKAJMKM": "struct_id"
+    },
+    "OMJAIHJJDAN": {
+      "COHCPKEEMCK": "skill_cd"
+    },
+    "ONBHBNOHFDC": {
+      "PMBOPJPNGMK": "node_id"
+    },
+    "ONJJHIGOCMH": {
+      "ONENDPPOAMB": "init_route_id"
+    },
+    "OPJOFBLPNJK": {
+      "IKBMOIFJFEM": "sell_price_list"
+    },
+    "OPJPIEHFHNN": {
+      "ILPOANHGIIO": "version"
+    },
+    "OPKBHNLGANC": {
+      "IKBMOIFJFEM": "sell_price_list"
+    },
+    "OPPIPFEJINL": {
+      "NKDDBJBINAA": "value",
+      "OBLKDMNALGN": "pin_index"
+    },
+    "PBAJJFADKDE": {
+      "PMHEHOMNGDK": "param_type"
+    },
+    "PBMCNMKIPDL": {
+      "EBDFJBLFLGD": "custom_data",
+      "MEMADINADJB": "start",
+      "NHHBMDPPBIN": "end"
+    },
+    "PCIOIIMPKOF": {
+      "MPHKMICDHKD": "music_basic_id"
+    },
+    "PCKOPIGJDEF": {
+      "AGOAJKPJONO": "component_config_list"
+    },
+    "PDCJODKKIAD": {
+      "FCKOHNNEGGA": "is_active"
+    },
+    "PDCMFDAPOCD": {
+      "HAODAKAJMKM": "struct_id"
+    },
+    "PDKJAEJHMHF": {
+      "FFNAEIOBDGL": "fov"
+    },
+    "PEKLKNHCHNE": {
+      "KCMBFHFMMDC": "cd_upper_range",
+      "KPLJCECCNPC": "is_enable"
+    },
+    "PEOCHLHBBBB": {
+      "BEPACLFEEBB": "playback_speed",
+      "IEEFHMJGGEM": "loop_interval",
+      "JLJNBBEDDNP": "src_id",
+      "KMAJKBEBBDK": "range_radius",
+      "LJPIABHLKCI": "loop",
+      "NNLFCKHIPCD": "volume"
+    },
+    "PGABDFMFLBL": {
+      "KCDGEMNJKIF": "struct_ref_type"
+    },
+    "PGGGIHGGHMF": {
+      "HFEOPMBNFCC": "category",
+      "MGHIPCHMOHF": "prefab_id"
+    },
+    "PGKLMNMMFLK": {
+      "PMHEHOMNGDK": "param_type"
+    },
+    "PHEPCKBPKCI": {
+      "EBDFJBLFLGD": "custom_data"
+    },
+    "PHEPDBNGOLI": {
+      "ILPOANHGIIO": "version"
+    },
+    "PHFHPAGKPNL": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "FFLBFKCEKNC": "valid_int_param_list",
+      "GFKJJNHNFAC": "trigger_type"
+    },
+    "PINOIOBNEIE": {
+      "PFIDHIMKPNK": "_snezhnaya_book_update_list"
+    },
+    "PJBEHJOMDDK": {
+      "ODDANDNPEJB": "icon_id"
+    },
+    "PJDCECLLPAA": {
+      "ILMEIBHADGK": "filter_group_list"
+    },
+    "PJEPDLKOBCI": {
+      "KBJHOFCFIJF": "global_config"
+    },
+    "PJFFMABLBEN": {
+      "NELGLJDKION": "_is_favorite"
+    },
+    "PJHKCFIDCMO": {
+      "AGOAJKPJONO": "edit_data"
+    },
+    "PJJHOFOFMJN": {
+      "BCAOACGDNHB": "property_type",
+      "NHMLHHGHMCL": "target_runtime_id"
+    },
+    "PJOJFAFDILC": {
+      "GFKFDAFMCKG": "video_key_2",
+      "HEKDOHEDJGD": "video_key_1"
+    },
+    "PJONHGBNIPP": {
+      "KAJKIDGCDCA": "weapon_skin_id"
+    },
+    "PKGHEFAFJLG": {
+      "CGALNIPMKAP": "param_type"
+    },
+    "PKNLCMNKLMC": {
+      "POBONBNHEAI": "attack_type"
+    },
+    "PKOEDMELEMO": {
+      "DGLMJJFKMCE": "icon_attach_point",
+      "FCKOHNNEGGA": "is_default_active",
+      "FFLBFKCEKNC": "valid_int_param_list",
+      "HLCHIICPCGP": "effect_follow_path",
+      "ONCOMPCGBEA": "view_point",
+      "OPLOGKOHADF": "filter_reference"
+    },
+    "PLJNNPIENDH": {
+      "GEFGNJNPBDE": "_mod_id_list"
+    },
+    "PLMDHFCPPDD": {
+      "AMCGAMPIAPA": "_runtime_pack",
+      "DICPAODIPKD": "_shop_key"
+    },
+    "PNEAAMIBKDB": {
+      "HCJLJONMPBF": "reach_event"
+    },
+    "PNMOEEJCEEE": {
+      "FNEKNNONNCL": "is_auto_revive",
+      "JALDEAMGMBB": "is_limited_revive",
+      "KJAOGLLOMAK": "revive_hp_percent",
+      "MIGNOMJIECK": "no_hurt_die_sub_hp_percent",
+      "OODJOOFIOBF": "is_allow_revive",
+      "PHJOICBOIMD": "revive_time_s"
+    },
+    "PNNBOKHCDNF": {
+      "AEHFMJKOBOB": "client_frogprint_reference",
+      "EBAIOIAOFCF": "update_storage",
+      "FFLBFKCEKNC": "valid_int_param_list",
+      "GFKJJNHNFAC": "trigger_type"
+    },
+    "POCKGPFDGNL": {
+      "BBEPGIAAONJ": "axis"
+    },
+    "POKDCEOKHCF": {
+      "GKODGPDJDKC": "sub_collision_map_data_list"
+    },
+    "POMAPEJMKLE": {
+      "HMLDAHELHAB": "move_type"
+    },
+    "PPBKFOFNBHK": {
+      "GIDDGGBHMPM": "start_time_ms",
+      "PICLDDMPCEP": "slot_index"
+    },
+    "PPEKCCFKJPD": {
+      "CGDPDGIIDEI": "is_active",
+      "OOOENDFCHJA": "end_time"
+    },
+    "PPFHNDJIEEN": {
+      "IBIHBCKMKPC": "_curve_group_id"
+    },
+    "PPMBLKDPCPM": {
+      "GNOCEKGJJCK": "collider"
+    },
+    "PPNAPDGNBAE": {
+      "NPEJAEHPNOP": "icon_name"
+    }
+  },
+  "sha256": {
+    "nameTranslation.txt": "1e93041a740e999545e3fee851cbffebf32ace5b3542dbb32c9cae20e433644a",
+    "obfuscated.proto": "31f652f1c80bd20816404b3c6783eff2db659cc9cfb63a50af0a32b0b8a40fd7"
+  },
+  "types": {
+    "AAAHAPCAPLO": "IceCreatureLikeReq",
+    "AADKIGFPPIA": "MoveTeamRsp",
+    "AAEHBGKLENE": "BeyondServerComponentConfig.CameraComp",
+    "AAIDLFMOIAH": "BeyondLocalPropertyConfig.MultiModelAccessoryProperty",
+    "AALFCNBKMEE": "BeyondUiTextContentSegmentConfig.EquipAffixString",
+    "AAPIMNKFFML": "DeleteReliquaryWearCustomDataReq",
+    "AAPKADEDJHP": "BeyondLocalUiComponentData.ScoreBoard.FactionScore",
+    "ABBIHCHAGGD": "BeyondLocalComponentConfig.FollowMoveComp",
+    "ABDDGAADGCI": "_AbyssWarLevelInfo",
+    "ABDKLDLADBE": "_GlobalRankRecordUpdateRsp",
+    "ABEAFLBJCKP": "_ThemeParkSimFireEmployeeReq",
+    "ABFLKJHOIKD": "PrivateChatRsp",
+    "ACBFDFGOPBH": "BeyondServerComponentConfig.ShopComp",
+    "ACHMJHBCEIF": "TowerAllDataRsp._TowerSkipFloorState",
+    "ACLIFCKCGFK": "GetWorldMpInfoRsp",
+    "ACNMPCNFBCJ": "BeyondLocalComponentConfig.AvatarDisturberComp",
+    "ACPDDKPDDEI": "CoopChapter.State",
+    "ACPDMOHNNPB": "_LanV5GreetingCardGetStampValueRsp",
+    "ADEIFPJNCEG": "_PuzzleFighterTimedEffect",
+    "ADODEJPKOAO": "BeyondServerComponentConfig.PushColliderComp",
+    "AEIMDNCANFJ": "_TribalExpAddNotify",
+    "AEOBGAABPFH": "_HolySoilInfo",
+    "AFAMNOPEEOO": "BuyResinReq",
+    "AFIABDBKGJG": "BeyondLocalComponentConfig.TimerComp",
+    "AFOGJHBEADK": "InstructionNodeConfigFolderData.InfoNodeConfig",
+    "AGAMBGHEFLH": "BeyondUiComponentConfig.OptionSelector",
+    "AGDCALCJMDB": "ScenePlayerSoundNotify.PlaySoundType",
+    "AGDFFNGKPPI": "_UiStaticComp.TransformComp",
+    "AGIKEEGKGEA": "BeyondUiComponentConfig.BuffListValue",
+    "AGIOAIKNDLM": "BeyondLocalParamValue.BeyondParamValueUidList",
+    "AGLDDJDCFAI": "BeyondArchiveAsset.ConfigPrefab",
+    "AHAKBEMLAOD": "PlayerQuitFromHomeNotify.QuitReason",
+    "AHGDEHOLACB": "_PlayerApplyHomeCreateBlueprintResultNotify.Reason",
+    "AIEEGHDKBLH": "BeyondServerBulletMoveConfig.BeyondBulletMoveParabola",
+    "AIEOHLAPAKI": "_FriendRankPublicUpdateRsp",
+    "AIMJJIFOGFL": "_CharMasterStartChallengeReq",
+    "AJAFDNLDHGP": "BeyondLocalUiBuffListItemData.ValueEditData",
+    "AJGHENCEMDC": "BeyondServerParamValue.BeyondParamValueUidList",
+    "AJIJOHNPALM": "BeyondLocalComponentConfig.PopUpComp",
+    "AJKDOLBGDCM": "AbilityMixinAbsorbThrowGadget.PairOp",
+    "AKNLPNKCMHP": "PlayerGuestConfirmMatchRsp",
+    "AKPPLDBLPLE": "ChatInfo._BeyondTeamRecruitment",
+    "ALEIOMAIOGJ": "_AdShootingDetailInfo.LevelInfoEntry",
+    "ALJKFNCKCKL": "GetDailyDungeonEntryInfoReq",
+    "ALKCIDAMGBC": "BeyondArchiveAsset.PcgInstance",
+    "ALMLFKABMPE": "_GamblingChessFightBattleStartNotify",
+    "AMCGCBCGPJE": "_BulletHellDetailInfo.LevelInfoEntry",
+    "AMCPGHINFIA": "LeyLineChallengeRetryRsp",
+    "AMDNLNKHOAJ": "BeyondExportAsset.Prefab",
+    "AMGJPMJICLJ": "_LanV5ReceivedGreetingCard",
+    "AMHAOHOHDDJ": "BeyondUiComponentConfig.ScoreBoard",
+    "ANBEFHLKALD": "BeyondLeaveHallReq",
+    "ANDJJIINKEA": "BeyondUiComponentConfig.JoypadNavigationSetting",
+    "ANEBDKCPFPA": "_MonsterVsMonsterDetailInfo.LevelInfoEntry",
+    "ANECKIDICPF": "SocialDetail._DetailVersionType",
+    "ANECPGENPKP": "ShopCardProduct.ResinCard",
+    "ANGNELAEABH": "InstructionGraphNodeConfig.CardText",
+    "ANHIHFOPOBA": "BeyondLocalPropertyConfig.NativePushColliderProperty",
+    "ANIAEOALADC": "_TreasureHuntV4DetailInfo.LevelInfoEntry",
+    "ANNKOPNLFMO": "AvatarPromoteReq",
+    "AOBIECDPJKK": "_PuzzleFighterBlock",
+    "AOFCOENABHA": "PlayerApplyEnterHomeResultNotify.Reason",
+    "AOJGJOHNDDD": "AddSeenMonsterNotify",
+    "APFPFOHNFPN": "BeyondExportAsset.LevelConfig",
+    "APMHBOJCPBG": "BeyondLocalComponentConfig.ObstacleComp",
+    "APNMBLFGENO": "BeyondLocalUiTextContentSegmentData.PropertyString",
+    "APPKKGKEELF": "AvatarEquipmentEntry.Weapon",
+    "BAALIDDJCDC": "FurnitureMakeStartRsp",
+    "BAKLDIAJELN": "BeyondLocalUiBuffListItemData.BuffEditData",
+    "BCCDDDGNFMB": "_TakeAllForgeOutputReq",
+    "BCDLDELHNOF": "AbilityMetaMpAction.TriggerAttackEvent",
+    "BCGEBLAPCOP": "_HolySoilStateInfo",
+    "BCNECOMBOBP": "_LanV5GreetingCardSetCommunityCardLikedRsp",
+    "BCNHIFFOOIM": "_PuzzleFighterBlockList",
+    "BDIGDEIKHDA": "AvatarDelNotify",
+    "BDMJOLODBHN": "BeyondLocalUiTextContentSegmentData.EquipAffixString",
+    "BDPGDCFFPEB": "BeyondServerBulletMoveConfig.BeyondBulletMoveVector",
+    "BEIEGJILJGA": "ChatInfo.SystemHint",
+    "BFAKMAONGHE": "_AbilityUpdateResourceGlobalValue.UpdateType",
+    "BFHJHEODLOB": "BeyondArchiveAsset.EditObj",
+    "BFICLMMCBLE": "BeyondCustomSkillBehaviorConfig.AttachEffect",
+    "BFKFKCKGEDN": "BeyondArchiveAsset.Prefab",
+    "BFKKDDNEADP": "_RechargeDiskDetailInfo.LevelInfoEntry",
+    "BFNBHHADJLA": "_CeremonyDetailInfo.BattleInfo",
+    "BFPJMHPBAGL": "SceneOwnerGadgetChainLevelNotify",
+    "BGDBDIDFKPG": "_FilmfestBallGameAction._FilmfestBallGameActionType",
+    "BGGFKOHFKDI": "SetPlayerProfileFrameReq",
+    "BGNNLKOCLGO": "ChatInfo._BeyondRoomRecruitment",
+    "BHBOBFALMDO": "BeyondServerPropertyConfig.DefaultBornProperty",
+    "BHEEMCNKOJP": "BeyondServerComponentConfig.CombatInfoFilterComp",
+    "BHMGHKKAFFI": "_AvatarExtraLevelNotify",
+    "BIGJMPECENE": "BeyondLocalParamValue.BeyondParamValueCustomValueSnapshot",
+    "BILPABENHBI": "_GamblingChessFightBattleInfoNotify",
+    "BJOCKKMOAPE": "BeyondLocalParamValue.BeyondParamValueEnumList",
+    "BJPADEHGBLK": "_MusicGamePresentationType",
+    "BKBGIGOJHOI": "_FontaineGatherDetailInfo.StageInfoEntry",
+    "BKHCJNBFDPM": "BeyondLocalComponentConfig.MinimapMarkComp",
+    "BKIHJFCAOOH": "BeyondServerPropertyConfig.DeploymentProperty",
+    "BKMKFNFNOGM": "ServerBuffChangeNotify.ServerBuffChangeType",
+    "BLEIOBGALFC": "BeyondLocalComponentConfig.ShopComp",
+    "BLFLGPJGOGP": "HomeResourceTakeFetterExpRsp",
+    "BLGAOGOOKIE": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueConfigReferenceList",
+    "BLGLBLNAMHG": "BeyondUiWindowFrameVariableValueConfig.ValueInt",
+    "BLKNMLJHJGF": "WearTpsEquipReq",
+    "BLPFPGKIIOK": "BeyondHallAccessInfo",
+    "BMFJFKAOGLN": "BeyondDefaultCostumeDataNotify.BeyondDefaultCustumeInfo",
+    "BMIBALNEPMP": "BeyondLocalUiWindowFrameTabItemData.ValueEditData",
+    "BNCHBNGJOOL": "_DungeonPlayerOrder",
+    "BNMHKLIHLCL": "ChatInfo._BeyondRoomInvitation",
+    "BODCHMEKGJO": "PullRecentChatRsp",
+    "BOHJEBGOFDK": "BeyondUiActiveControlSetting.TeamAndFaction",
+    "BOIGFPELKHF": "BeyondLocalUiComponentData.OptionSelector",
+    "BOKEDFPILDK": "_QuickTimeCombatDetailInfo.StageInfoEntry",
+    "BONIPLOMCMI": "BeyondSceneComponentSnapshot.SoundEffectComp",
+    "BPAHKAFKPGD": "BeyondArchiveAsset.InstructionGraph",
+    "BPIBJPJJJGP": "BeyondUiComponentConfig.MsgQueueStyleList",
+    "BPNFJGDENNA": "BeyondUiComponentConfig.CreatorSubscribeButton",
+    "CALLEKILEPH": "BeyondLocalPropertyConfig.VisionParamProperty",
+    "CANLPPHILPJ": "HomeGetBlueprintSlotInfoReq",
+    "CAOLDDCFGNA": "SetActivitySocialPublicReq",
+    "CBMCFHFMOKF": "BeyondServerComponentConfig.HitboxComp",
+    "CBMEDMPJCDP": "BeyondLocalPropertyConfig.EntityTagProperty",
+    "CBOIJICDCOF": "BeyondLocalUiComponentData.LayoutApplyDutySetting",
+    "CBOOPDMDHLM": "BeyondHallInfo",
+    "CBPPHMIIPKJ": "GetStoreUgcInfoRsp.LanV5CardInfo",
+    "CCBKNOPCGAP": "BeyondUiWidgetComponentConfig.IntrinsicComp",
+    "CCFJEKFGLBN": "ForgeFormulaDataNotify",
+    "CCKPJJOPIAJ": "_GainBuffDetailInfo.LevelInfoEntry",
+    "CDGANNPDOLM": "BeyondServerComponentConfig.AvatarDisturberComp",
+    "CDHPBJEGAIP": "BeyondServerComponentConfig.NameplateComp",
+    "CDMIMDEELHP": "DungeonEntryToBeExploreNotify",
+    "CELKFGDCDCA": "PlatformStopRouteNotify",
+    "CENHKAFMLID": "TakeAchievementRewardReq",
+    "CEOHMNIHCEJ": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueEntityReference",
+    "CFDLKADLOGB": "PlatformChangeRouteNotify",
+    "CFOHKGJKALG": "_ActivityMultiCharacterDetailInfo.StageInfoEntry",
+    "CGHGFKIBLAO": "_FilmfestBallGameSnapShot.EntityEntry",
+    "CGLECCOBHJC": "BeyondLocalUiActiveControlSetting.TeamAndFaction",
+    "CGMOLBGNIED": "AbilityMixinRecordElementReactionInfo.UpdateType",
+    "CGPNBLFHNAC": "GetUgcBriefInfoReq",
+    "CHCJEOPEIOA": "BeyondUiComponentConfig.SpecialNumber",
+    "CHEKEGKHFBL": "BeyondUiComponentConfig.ProgressBar",
+    "CHIAOMDDHDI": "BeyondArchiveAsset.CustomMap",
+    "CHMEOJMLEAM": "DeleteReliquaryWearCustomDataRsp",
+    "CHMJGCLDAKN": "BeyondServerParamValue.BeyondParamValueEntityReferenceList",
+    "CIEGKDNKAAL": "BeyondSceneComponentSnapshot.LightGroupComp",
+    "CJHIDONJNLD": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueEntity",
+    "CJOELMNBDMK": "_SeekerDetectorMarkReq",
+    "CJPHCCDIDAL": "BeyondServerPropertyConfig.AttachPointProperty",
+    "CKABNMMKILG": "BeyondExportAsset.Tilemap",
+    "CKDACEJKKON": "ObstacleInfo.ShapeType",
+    "CKECEOAOEBD": "BeyondServerPropertyConfig.ModelColorMaterialProperty",
+    "CKEIJLJBDPM": "_UGCV2RuntimePackRefreshNotify",
+    "CKFLJKAAEOE": "_GCGServerSettingUpdateRsp",
+    "CKKKGHJHIHK": "BeyondServerComponentConfig.MinimapMarkComp",
+    "CLIHFGJBIFC": "IceCreatureBuildRsp",
+    "CMCJLMJGCAG": "_NatlanRaceDetailInfo.LevelInfoEntry",
+    "CMLDCBCGKBE": "_ThemeParkSimFireEmployeeRsp",
+    "CNEEENGKIGJ": "DungeonWayPointNotify",
+    "CNJGBFBLFHF": "BattlePassMission.MissionStatus",
+    "COEOHJBJGLI": "BeyondUiComponentConfig.TransformSetting",
+    "COGJKJCPELH": "BeyondLocalComponentConfig.VehicleComp",
+    "COMFBGNIDOP": "FleurFairV2PacmanInfo",
+    "CONHGDIFJJO": "BeyondLocalUiComponentData.TextFrame",
+    "COPAGOIKNEA": "BeyondOwnedDrawingInfo",
+    "CPBCKJIFKKC": "BeyondLocalComponentConfig.NameplateComp",
+    "CPBODLCODOE": "PlatformStartRouteNotify",
+    "CPMAGIIIBIC": "BeyondUiWidgetComponentConfig.ActiveControlComp",
+    "CPPNDMGOOAP": "BeyondOwnedEmojiInfo",
+    "DADCKFFKFMK": "_CharMasterLevelInfo",
+    "DAGBCGHFKCN": "BeyondLocalComponentConfig.BulletPatternComp",
+    "DALOIEKLJLE": "ToTheMoonQueryPathReq.OptionType",
+    "DAMFJNIEHJI": "BeyondSceneComponentSnapshot.PushColliderComp",
+    "DANGNADKHGC": "_LanV5GreetingCardSetCommunityCardLikedReq",
+    "DANKMFJHPEC": "BeyondHallTemplateRsp",
+    "DAPCEBLCJKC": "BeyondLocalComponentConfig.CombatComp",
+    "DBFNJHMPDGA": "BeyondExportAsset.PcgInstance",
+    "DBOFFHAGAKD": "BeyondUiComponentConfig.FactionSetting.PerFactionSetting",
+    "DCBNHCPPGNF": "BeyondLocalUiComponentData.EffectSetting",
+    "DCDHODACOAE": "SaveAvatarReliquaryFilterReq",
+    "DCFFNGCOBGO": "_MarionetteTeaTimeInfo",
+    "DDHABBEBKON": "_SeekerDetectorMarkRsp",
+    "DEAPKBOPOAM": "BeyondLocalPropertyConfig.DeploymentProperty",
+    "DEBHAKAFJFA": "_ArenaChallengeV5DetailInfo.LevelEntry",
+    "DEBHLLHIDNO": "GamblingChessDetailInfo",
+    "DEDPNJOHJOJ": "BeyondLocalUiComponentData.ScoreBoard",
+    "DEFEMINBELL": "BeyondLocalComponentConfig.CollisionComp",
+    "DFFFJMPLANE": "SetBeyondProfilePictureRsp",
+    "DGBGDFDIOJK": "CoopPoint.State",
+    "DGJJMDPGFKH": "_GlobalRankRecordUpdateReq",
+    "DGOAGFBPEKB": "LockedPersonallineData.LockReason",
+    "DHEPKGNFOAG": "BeyondLocalUiComponentData.ClassicModeSkillButtonSetting",
+    "DHGKGCIIHOP": "_WorldOwnerUidNotify",
+    "DHNNAEEGCMF": "SetBeyondProfilePictureReq",
+    "DIMHNGMNGGE": "TpsAmmunitionUpdateType",
+    "DIPAJOJIDLA": "BeyondLocalComponentConfig.WaterfallComp",
+    "DJKECOPPAAE": "DungeonSlipRevivePointActivateReq",
+    "DKCDKLFNDML": "_CooperateChallengeSettleInfo.SettleEntry",
+    "DKCIHIFJALM": "_SnezhnayaBookUpdate",
+    "DKEJKEJJJNE": "ReceivedTrialAvatarActivityRewardReq",
+    "DKEMNHFPOFK": "BeyondLocalComponentConfig.CustomValueComp",
+    "DKIKCDMLLLF": "BeyondLocalComponentConfig.LightGroupComp",
+    "DKOAPEKDPNN": "_LanV5GreetingCardGetReceivedCardBriefRsp",
+    "DKOFGFEBKDA": "GetPlayerAskFriendListReq",
+    "DKOKINDILIJ": "_TeyvatDispatchFinishTaskReq",
+    "DKPBPJHMEIP": "BeyondOwnedCostumeInfo",
+    "DLFEGLOBOKE": "_Event.OptionEntry",
+    "DLGLIPGFNGJ": "BeyondServerComponentConfig.MonsterAiComp",
+    "DLJFMOGCKDH": "BeyondUiComponentConfig.WindowFrameTabItemList",
+    "DMBDBHOHNNH": "BeyondUiComponentConfig.WindowFramePageMain",
+    "DMDABPFMPOG": "BeyondUiWindowFrameVariableValueConfig.ValueString",
+    "DMFCABGHOCL": "BeyondSceneComponentSnapshot.CustomValueComp",
+    "DMNLMOGDPML": "_PartySettleInfo",
+    "DNLCOPCHHIG": "GCGPickDetailReq",
+    "DOGMIEKAAJH": "TpsRegionalPlaySupplyInfoNotify",
+    "DOHNLLIFCBK": "BeyondUiComponentConfig.EffectSetting",
+    "DOIPJHNMPPH": "BeyondLocalParamValue.BeyondParamValueDictConst",
+    "DOJKGGINNHK": "BeyondLocalComponentConfig.CursorCollisionComp",
+    "DOPDGBKOPHM": "WorldPlayerReviveReq",
+    "DPEIIHHHKHO": "BeyondLocalComponentConfig.ClientTriggerComp",
+    "DPLMEPOHJNB": "NameCardListNotify",
+    "DPNBCPBKGIO": "GetFriendShowAvatarInfoReq",
+    "EADGPFDKHCO": "BeyondServerParamValue.BeyondParamValueArmyList",
+    "EAOMCGEBGDI": "BeyondLocalParamValue.BeyondParamValueEntityReference",
+    "EBFHHPDDDIL": "BeyondLocalUiComponentData.WindowFrameValue",
+    "EBLIHPCLPDN": "DelBackupAvatarTeamRsp",
+    "EBOGPHEGILE": "_DungeonTeamMember",
+    "EBOHAFNMEBF": "BeyondServerComponentConfig.WaterCubeComp",
+    "EBPADKIHGEG": "BeyondSceneComponentSnapshot.MonsterDisturberComp",
+    "ECDKOGHCDIL": "EnterMapLayerRsp",
+    "ECEHKNCPBEC": "BeyondLocalUiHierarchyComponentData.SyncTopoComp",
+    "EDJBOMJMPMO": "_PuzzleFighterSkillList",
+    "EDOLIAAHMKK": "BeyondLocalParamValue.BeyondParamValueStructConst",
+    "EDPAFGMNMMH": "_BallGameInfo.PlayerInfoEntry",
+    "EECGHOCHGLA": "BeyondServerComponentConfig.VehicleComp",
+    "EEIJMCPCKJG": "BeyondServerComponentConfig.CustomSkillComp",
+    "EEILLFALAJM": "BeyondUiComponentConfig.OptionSelectorUnknownItem",
+    "EEPJBLKKMJI": "BrickBreakerSettleNotify.SettleReason",
+    "EFOEIKFOEAN": "_GetFriendRankRecordReq",
+    "EFPIOHNJAPH": "BeyondLocalComponentConfig.RoleStatusComp",
+    "EGHCJCIPMII": "_GCGPveDetailInfo.LevelDataEntry",
+    "EHDIJFHMPNM": "_InvestigationMonsterReq",
+    "EHNPFNBJBNL": "LockedPersonallineData._QuestParam",
+    "EIKILLHLAEB": "BeyondLocalBulletMoveConfig.BeyondBulletMoveSurround",
+    "EJGDCDIACLN": "WebResourcePublishRsp.t62296",
+    "EJIEPPMLEPF": "BeyondLocalLevelObjectiveConfigData.RewardDlcMapDataEntry",
+    "EJPNCLMIIOH": "MaterialDeleteInfo.DelayWeekCountDownDelete",
+    "EKDNNDKKCHD": "UnlockTransPointRsp",
+    "EKMCBNMKNPN": "DungeonPlayerDieRsp",
+    "EKOKIFDFIIK": "PlayerChatRsp",
+    "EKPKGOEKEGH": "MusicGameBookSaveSettingsReq",
+    "EKPLBNJFAJA": "BeyondLocalComponentConfig.MonsterDisturberComp",
+    "ELADOLFKCMN": "BeyondServerBulletMoveConfig.BeyondBulletMoveFollow",
+    "ELCMIFNDPJM": "BeyondUiWindowFrameVariableValueConfig.ValueFloat",
+    "ELKMDPNHGFN": "ThemeParkSimAvatarQuestAcceptReq",
+    "ELPKHCMDDAO": "SceneKickPlayerReq",
+    "EMOGBHBOGAA": "_LanV6LanternGiftSource.Npc",
+    "ENADDMJOBPH": "BeyondLocalBulletMoveConfig.BeyondBulletMoveFollow",
+    "ENCOLNEBIPL": "LanV6LikeHintNotify.RecordEntry.Npc",
+    "ENFLECBAODB": "BeyondServerComponentConfig.DropStuffComp",
+    "ENKHJHIPDKN": "PlayerConfirmMatchReq",
+    "EONDLJHMAPO": "_DungeonQuickOpenReq",
+    "EOPEOMNHPDG": "GetReliquaryDustSelectReq",
+    "EPHLFBJKNGM": "BeyondServerComponentConfig.CursorCollisionComp",
+    "EPNCLMEIGFG": "_AutoChessInLevelFightSettleNotify",
+    "FABDGDKJAGD": "BeyondUiTextContentSegmentConfig.CustomValueString",
+    "FBDODOLCPOE": "BeyondUiComponentConfig.ScreenEffectSetting",
+    "FBFAHHKPFCM": "_ArenaChallengeV5DetailInfo.LevelInfoEntry",
+    "FBGEBIOFHHP": "_GCGGameSyncNotify",
+    "FBIMMLOCMGP": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueDict",
+    "FBLPJPEOIOL": "BeyondUiComponentConfig.LayoutApplyDutySetting",
+    "FBLPPDLNODH": "_PuzzleFighterCounterList",
+    "FBMDIFLHMME": "PlayerMatchAgreedResultNotify.Reason",
+    "FBNIDBAEFHA": "HomeSaveArrangementNoChangeReq",
+    "FCFHCCDCEDO": "BeyondServerPropertyConfig.UgcMonsterAiProperty",
+    "FCHIKOHCFIG": "BeyondServerComponentConfig.GadgetNpcComp",
+    "FDEMCNGPPGN": "_InstrumentalEnsembleEndResult",
+    "FDHBAJLIEAN": "ChatInfo._BeyondCostumeShareCode",
+    "FDJFDBEONCB": "BeyondServerComponentConfig.BornPointComp",
+    "FDLCINNKIPK": "EvtBulletDeactiveNotify",
+    "FEBILOGMLFL": "DelMailReq",
+    "FEFHPBGJAHI": "SetPlayerHeadImageReq",
+    "FFDEIHMJIIB": "BeyondCustomSkillStateCustomData.AvatarSteerByCamera",
+    "FGALCPCNFPD": "PlayerApplyEnterMpResultRsp",
+    "FGGIGCLBHCB": "ForgeStartReq",
+    "FGIANMIBLKM": "LeyLineChallengeSetTeamRsp",
+    "FGLKOHGOGHN": "BeyondUiActiveControlSetting.PlayerHp",
+    "FGOOKNMICIN": "QueryPathReq.OptionType",
+    "FHBKBCDPAEN": "HomeChangeModuleRsp",
+    "FHIJDEPPDAB": "BeyondArchiveAsset.AsyncMsgTemplate",
+    "FIGMCJGGAOE": "BeyondLocalUiComponentData.SkillButtonSetting",
+    "FIPKDCCBKKC": "BeyondLocalUiComponentData.WindowFramePageMain",
+    "FJAGNEDOPOP": "BeyondUiComponentConfig.EleGroup",
+    "FJDBNPMCJAI": "BeyondServerComponentConfig.MoveComp",
+    "FJFGOHCFLFE": "AvatarPromotionLevelReq",
+    "FJJAAGPOGBD": "BeyondCustomSkillBehaviorConfig.AvatarSteerByCamera",
+    "FKHJIFBDBHF": "_DungeonQuickOpenRsp",
+    "FKHMIAHJHEM": "_CooperateChallengeV2SettleNotify",
+    "FKPFMPMOOHF": "BeyondLocalComponentConfig.AttachPointComp",
+    "FLHBIPFOBOA": "AbilityMixinAbilityPluginMoveAbsorberGadget.UnpairOp",
+    "FMDAHLNNDNG": "CheckUgcUpdateReq",
+    "FNDCHAMJJIE": "_GCGServerSeqNotify",
+    "FNHBADAKDHF": "BeyondLocalUiComponentData.FactionSetting",
+    "FNHHLEBPPLK": "_GoalChallengeDetailInfo.StageInfoEntry",
+    "FNJJOCGGHKM": "BeyondLocalPropertyConfig.UgcMonsterAiProperty",
+    "FOALAMJIFGM": "ReadPrivateChatRsp",
+    "FOHJDDIAJBM": "BeyondLocalUiComponentData.FactionSetting.PerFactionSetting",
+    "FOLJLIBJCIF": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueUidList",
+    "FPAFJDEGPEA": "BeyondVehicleBasicParameterConfig.AttachPointMoveConfigList",
+    "FPMPJJENODM": "PlayerApplyEnterHomeResultRsp",
+    "FPNLMDNCLJP": "TpsAmmunitionChangeNotify",
+    "GAEDJGMFINM": "BeyondLocalUiComponentData.TransformSetting.EditTransform",
+    "GAIHJMCJIDO": "_AutoChessInLevelReminderShowRsp",
+    "GBIHGNKHKKA": "ChatInfo._BeyondLevelShare",
+    "GBKMAFFFAAD": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueUid",
+    "GBLOCJMLCNC": "BeyondSceneComponentSnapshot.HitboxComp",
+    "GBOJDJPKJMF": "HomeChangeModuleReq",
+    "GCFNAAJMHAE": "BeyondLocalBulletMoveConfig.BeyondBulletMoveParabola",
+    "GCINKEJOONN": "BeyondExportAsset.ConfigPrefab",
+    "GCKNLCPDLCI": "BeyondLocalPropertyConfig.BindParamProperty",
+    "GDJOKJLJLDD": "_PuzzleFighterRestartReq",
+    "GDLOKPJBIIM": "BeyondLocalUiComponentData.CustomToggleFeature",
+    "GEOHIHOAOEJ": "_BoltbugAbyssDetailInfo.LevelInfoEntry",
+    "GEPPBPIMPJF": "BeyondHallUnlockNotify",
+    "GFEAOMAGCCP": "BeyondHandbookTask",
+    "GFJFDLOBLHO": "BeyondLocalPropertyConfig.SoundEffectProperty",
+    "GGGPEPNAGFL": "BeyondServerComponentConfig.RoleStatusComp",
+    "GGIDIAKEKHO": "BeyondLocalComponentConfig.OptionComp",
+    "GHCCGHKOOLL": "BeyondExportAsset.DummyPoint",
+    "GHGCOHNMCOA": "_AquariumSellEditorDecoUpdateRsp",
+    "GIHOODIPOIA": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueArmy",
+    "GIIBOCONDFF": "WidgetDoBagRsp",
+    "GIMOJMJCFLJ": "BeyondLocalUiComponentData.OptionSeletorItem",
+    "GINBGIPDJDI": "_TeyvatDispatchLevelInfo.RecordEntry.TaskProgressEntry",
+    "GJEINJGKADD": "_AbyssWarOpenState",
+    "GJHLPAOCOMK": "BeyondExportAsset.AsyncMsgTemplate",
+    "GJIKLFLBMGC": "BeyondLocalParamValue.BeyondParamValueConfigReferenceList",
+    "GKDJOHANMEI": "GetAllUnlockNameCardRsp",
+    "GKIPOGBDLJP": "BeyondUiHierarchyComponentConfig.PersistComp",
+    "GKLGFMHPKBP": "BeyondArchiveAsset.DummyPoint",
+    "GKNDLKNBGJM": "BeyondServerParamValue.BeyondParamValueCustomValueSnapshot",
+    "GKOBHAPCEKB": "_FishingJoyInfo.PlayerInfoEntry",
+    "GLBGNIPJDOC": "CraftingAvatarDataNotify",
+    "GLCADDIBNIH": "HomeResourceTakeHomeCoinRsp",
+    "GLJNFMOAGNC": "BeyondServerPropertyConfig.MonsterDefinedStateProperty",
+    "GLPEJOKGMAJ": "BeyondSceneComponentSnapshot.EffectComp",
+    "GMAIPBGDADA": "BeyondServerComponentConfig.TimerComp",
+    "GMHLJBGNCOE": "Achievement.Status",
+    "GMICPEKGKMB": "LanV6LikeHintNotify.RecordEntry",
+    "GMINHNFEMAM": "_PhotoUnderseaDetailInfo.LevelInfoEntry",
+    "GMPGHOOLMEB": "ToTheMoonQueryPathRsp.PathStatusType",
+    "GMPKMPGHGAD": "BeyondServerComponentConfig.WaterfallComp",
+    "GNKGFDHKKEK": "_GatherGroupArea",
+    "GNLNLNOMKNH": "CreateGadgetInfo.Chest",
+    "GNOFEABPOJE": "BeyondLocalUiComponentData.BuffListValue",
+    "GOBBGJGGNPH": "BeyondLocalUiComponentData.CreatorSubscribeButton",
+    "GOCEKDMOFAM": "_CharMasterInfoUpdateNotify",
+    "GOFBGBNDJBF": "AddBackupAvatarTeamReq",
+    "GOFIBEAMDGN": "BeyondUiComponentConfig.ScoreBoard.FactionScore",
+    "GOOMBNPMPNI": "HomeEnterEditModeFinishReq",
+    "GOPFBLLFNBK": "ExecuteGadgetLuaRsp",
+    "GPCADOENLAD": "_StaminaFightDetailInfo.LevelInfoEntry",
+    "GPHAJHBHEOM": "BeyondExportAsset.Suite",
+    "GPOMFDHIGEM": "BeyondServerPropertyConfig.BindParamProperty",
+    "HAHPJDMLJPN": "DungeonSlipRevivePointActivateRsp",
+    "HAPPGOLDFOJ": "FunitureMakeMakeInfoChangeNotify",
+    "HBKOEGFDMKE": "ClientLockGameTimeNotify",
+    "HCAHAEPOJPH": "_WatergunDetailInfo.LevelInfoEntry",
+    "HCCCOAPDLDD": "_GCGPickFinishedNotify",
+    "HCDDBGNOAPH": "TakeAchievementGoalRewardRsp",
+    "HCEKLOCPFKI": "_PartySettleNotify",
+    "HCLPIJLBCEK": "BeyondUiComponentConfig.Mask",
+    "HCOECPFMFFF": "BeyondUiBuffListItemConfig.ValueEditData",
+    "HDDECFGBEGC": "_LanternRiteV5DetailInfo.Card.LevelInfoEntry",
+    "HDDGHKKEIPJ": "BeyondLocalUiComponentData.ScreenEffectSetting",
+    "HDEIAEDNNOA": "BeyondServerPropertyConfig.CollisionProperty",
+    "HDGGDJBODKN": "BeyondLocalParamValue.BeyondParamValueCategoryType",
+    "HFCHPDKGCHJ": "GetHomeLevelUpRewardReq",
+    "HFKMFHOMCFN": "BeyondLocalComponentConfig.CountDownComp",
+    "HFNPPIFIDIC": "SceneEntityUpdateNotify",
+    "HGFBBKNLNCE": "IceCreatureTypeGadget",
+    "HGLBILHEELC": "ToTheMoonObstacleInfo.ShapeType",
+    "HGNBFEGMEDG": "_UGCV2RuntimePack",
+    "HHBGDHBJIHK": "BeyondServerPropertyConfig.DefaultDefinedStateProperty",
+    "HIBMJPIEEPD": "BuyBattlePassLevelReq",
+    "HINBBHGBOPD": "AvatarEquipmentEntry.Reliquary",
+    "HIOJNDCCFPN": "BeyondLocalTimelineData.Tracks",
+    "HJKBBOAGOGI": "BeyondLocalUiComponentData.PopupWindow",
+    "HKMIGHFKADC": "DungeonWayPointActivateRsp",
+    "HLFECGOIIAE": "BeyondLocalPropertyConfig.BlueprintReferenceProperty",
+    "HLGAMFKDCPF": "BeyondLocalUiWindowFrameVariableValueData.ValueStringWithStructure",
+    "HLLMCAOBOIG": "_BannerReminderAppearedNotify",
+    "HLMIINLANKN": "BeyondUiComponentConfig.ScoreBoard.PlayerScore",
+    "HMEKOIIKKOL": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueConfigReference",
+    "HMPILLIHHMI": "BeyondServerParamValue.BeyondParamValueConfigReferenceList",
+    "HNAPFJEHJEC": "BeyondLocalUiComponentData.MsgQueueValue",
+    "HNKEJOLNPNL": "IceCreatureGadgetDisappearNotify.Reason",
+    "HNMKOHAEIBA": "ReliquaryEquipFilter",
+    "HOACCGECNKC": "_HideAndSeekV4PlayerChosenMapUpdateRsp",
+    "HOHEEGAEGDN": "_UiStaticComp.BasicInfoComp",
+    "HPAIADLFAEF": "InstructionParamTypeConfig.ConfigServerParamDictionary",
+    "HPDDKFMOKGE": "SeeMonsterRsp",
+    "HPDIONBCFEG": "BeyondServerPropertyConfig.CombatProperty",
+    "HPKAGIKMJKM": "BeyondLocalPropertyConfig.CollisionProperty",
+    "HPLNJJOHINB": "BeyondArchiveAsset.Suite",
+    "IAAEIEADDBK": "_FishBlasterDetailInfo.LevelInfoEntry",
+    "IAKBGHHGINF": "BeyondCustomSkillBehaviorConfig.AvatarLevitate",
+    "IAMFKGBHDCA": "GetReliquaryRecommendationRsp",
+    "IBAIOKPKMMH": "GetOnlinePlayerListReq",
+    "IBFFFFODAID": "_NatlanTourDetailInfo.ExploreInfo",
+    "IBFHLNEPMMF": "ChatInfo._HallInvitation",
+    "IBFJNCPEJIP": "BeyondSceneComponentSnapshot.ClientTriggerComp",
+    "IBMMIJBJEML": "BeyondLocalTimelineData.Slots",
+    "IBMODJODEBK": "PlayerApplyEnterHomeNotify",
+    "IBOCKNIEHLD": "_ToyBattleDetailInfo.CampInfo.LevelInfoEntry",
+    "ICBKNMLMPGC": "BeyondUiComponentConfig.CustomToggleStyle",
+    "ICKHMLPNIDH": "AvatarTraceEffectChangeNotify",
+    "ICOKJJLHDFG": "_TemplateLoadingIdNotify",
+    "IDBFAPFFLMG": "_CookGameDetailInfo.LevelInfoEntry",
+    "IDKCBCKOACO": "BeyondLocalUiWindowFrameVariableValueData.ValueFloatWithStructure",
+    "IEKAJJIMEHL": "_ActiveOrFinishedType",
+    "IEKDFLCJJKC": "BeyondHandbookDataNotify",
+    "IEKHEIKFCOJ": "_UiStaticComp.ActiveControlComp",
+    "IENDAJAMIGO": "PlayerRTTInfo",
+    "IENFFONHLBK": "WearTpsEquipRsp",
+    "IENJJACMPHO": "PersonalSceneJumpReq",
+    "IFACPEPNPJO": "RoutePoint.Action",
+    "IFMFIFCADHM": "_SeekerDetectorMarkPoint",
+    "IFOMJBICBNF": "BeyondServerComponentConfig.EquipStuffBagComp",
+    "IGCCJLKDOCH": "BeyondLocalMinimapMarkDataEntry",
+    "IGDDANHPJFM": "BeyondLocalUiComponentData.ItemSlotSetting",
+    "IGHKKNLHLMG": "BeyondUiHierarchyComponentConfig.PrototypeComp",
+    "IGJJKAAACBL": "BeyondUiComponentConfig.TransformSetting.EditTransform",
+    "IGOGDPEMMBB": "BeyondLocalComponentConfig.DropGatherComp",
+    "IGOOMJCNMKA": "BeyondLocalPropertyConfig.ModelColorMaterialProperty",
+    "IGPJNBENAJO": "HomeSceneJumpReq",
+    "IIDEJPGPGOH": "BeyondUiWidgetComponentConfig.TransformComp",
+    "IIIJMOHENCG": "BeyondLocalUiHierarchyComponentData.GroupComp",
+    "IIPAJCKCLPC": "SetPlayerHeadImageRsp",
+    "IJKJBJCHNAN": "BeyondServerComponentConfig.LightGroupComp",
+    "IKOCFAMHMMF": "GetAvatarReliquaryFilterRsp",
+    "ILEAGGDAJNJ": "SnezhnayaTrainCallNotify",
+    "ILJEHIDBEFK": "_CooperateChallengeV2SettleAffix",
+    "ILKAKLAFMGK": "BeyondLocalPropertyConfig.DefaultDefinedStateProperty",
+    "ILKKOMBJKHG": "_NatlanTourDetailInfo.ExploreInfo.LevelInfoEntry",
+    "ILLPHPFOOMG": "BeyondLocalComponentConfig.EnmityComp",
+    "IMDAMPIMJDF": "TakeMaterialDeleteReturnRsp",
+    "INENKBEBOMP": "CoopReward.State",
+    "INOCHJIDHCJ": "BeyondServerPropertyConfig.ModeVisibilityProperty",
+    "IOAPLIOEHHA": "DungeonShowReminderNotify",
+    "IOEGMLDOEIJ": "_CeremonyDetailInfo.BattleInfo.LevelInfoEntry",
+    "IOJEDOEELCJ": "TowerTeamSelectRsp",
+    "IOKKHEIFPKJ": "GCGCostReviseInfo.PlayCardCostEntry",
+    "IOMNJEDJNLF": "PlayerPreEnterMpNotify.State",
+    "IONAGJAOEDA": "BeyondHandbookTaskStatus",
+    "IPDLAEJJAKC": "BeyondSceneComponentSnapshot.MinimapMarkComp",
+    "IPKOHOBFBNL": "BeyondHallTemplateName",
+    "JACDBKDBJDL": "BeyondLocalComponentConfig.MoveComp",
+    "JACIEMFJGKD": "GetHomeLevelUpRewardRsp",
+    "JBBNJEFHHGA": "_MapMarkLevelInfo.RecordEntry",
+    "JBCNAFFECEB": "_UiStaticComp.IntrinsicComp",
+    "JBFDFIGBPJN": "BeyondUiComponentConfig.WindowFrameValue",
+    "JBHEOAPLPLD": "UnlockNameCardNotify",
+    "JCGCGHFOFFJ": "_PuzzleFighterSkillInfo",
+    "JDBEHIMMPGB": "AbilityMixinMixedMagnet.PairOp",
+    "JDONGOAOHJB": "BeyondServerPropertyConfig.ClientOptimizationParamProperty",
+    "JEELACJMBJM": "_TeyvatDispatchFinishTaskRsp",
+    "JEMIHMFFMJP": "IceCreatureSetTypeGadgetReq",
+    "JFEKNPECFED": "_TpsMercenariesRecordInfo.WeaponEntry",
+    "JFELNADACCK": "BeyondSceneComponentSnapshot.RoleStatusComp",
+    "JGADJFHCGAP": "_FriendRankRecordBrief",
+    "JGAICDAONNL": "PlayerApplyEnterHomeResultReq",
+    "JGBFLPLADGL": "BeyondServerComponentConfig.InteeComp",
+    "JGCIEAJJOJP": "_FriendRankRsp",
+    "JGEDDCDNGBD": "HomeSceneInitFinishReq",
+    "JGFPNHDAGEN": "BeyondExportAsset.ClientScript",
+    "JHAEHOIBECP": "_MusicGameBookMpSettleInfo",
+    "JHHPLNBOHMF": "_InstrumentalEnsemblePlayEndNotify",
+    "JHIANBIBBBK": "WebResourcePublishRsp.t82085",
+    "JHNKPBALNKP": "BeyondSceneComponentSnapshot.CollisionComp",
+    "JICEANDLBHF": "BeyondCustomSkillBehaviorConfig.ModifyCastSpeedRatio",
+    "JIIKHBIGMEN": "BeyondLocalUiHierarchyComponentData.PersistComp",
+    "JIINHLOBNHN": "BeyondLocalPropertyConfig.CombatProperty",
+    "JIMHJAEEHOK": "BeyondLocalUiComponentData.JoypadNavigationSetting",
+    "JIMLGHGOALK": "RedeemLegendaryKeyRsp",
+    "JINLOLKIFPJ": "BeyondServerComponentConfig.AttachPointComp",
+    "JKJPFDAOLJH": "BeyondLocalUiComponentData.TransformSetting",
+    "JKKCMBNJOFK": "BeyondLocalComponentConfig.GadgetNpcComp",
+    "JKMKIBBGDCG": "BeyondExportAsset.EditObj",
+    "JLDKDOPEOCM": "BeyondLocalUiComponentData.ScoreBoard.PlayerScore",
+    "JLGJFCEABEN": "_AbyssWarBriefReq",
+    "JLMIKGOBJIJ": "TowerSurrenderRsp",
+    "JLOPPGMLGCF": "PlayerGuestConfirmMatchReq",
+    "JMFHEKCKPIF": "_CharMasterPreviewTrialAvatarRsp",
+    "JMJNHFKMLOG": "BeyondExportAsset.CustomMap",
+    "JMLEELAGLJG": "PlayerApplyEnterMpResultReq",
+    "JMMFJOLJONJ": "BeyondExportAsset.Tag",
+    "JNKOGNKGCHI": "BeyondUiWidgetComponentConfig.BasicInfoComp",
+    "JOBJEDBBCCK": "_GetBeyondGachaInfoRsp.BeyondGachaInfoEntry",
+    "JOFMIFLOBEN": "RoleCombatGetRentalAvatarListRsp.RoleCombatRentalPeer",
+    "JPAPNGCOJHA": "_NatlanDragonPartySettleInfo.CardEntry",
+    "JPEDACLCJBI": "GetUgcRecordBriefInfoRsp.LanV5CardInfo",
+    "JPJEGPELCJI": "_BomberV3Info.PlayerInfoEntry",
+    "JPLCLLDNNFM": "IceCreatureAutoReplace",
+    "JPOLGPNLJPC": "_MusicGamePresentation",
+    "KACDPBMJKJE": "GetReliquaryRecommendationReq",
+    "KBBOOLJINLH": "BeyondLocalUiComponentData.SpecialNumber",
+    "KBMPNGIGGJJ": "BeyondServerPropertyConfig.EnmityProperty",
+    "KCBKLLDAOIH": "BeyondServerComponentConfig.EffectComp",
+    "KCGBPDLKGMI": "_BomberDodocoDetailInfo.LevelInfoEntry",
+    "KCKOGCLDHFA": "ChatInfo._BeyondTeamInvitation",
+    "KCMNODKBEMK": "TpsRegionalPlaySupplyInfo",
+    "KCNPNPFKNNL": "BeyondLocalUiComponentData.MsgQueueStyleList",
+    "KDCOOAPIICF": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueArmyList",
+    "KDFAMDHCOIM": "ReliquaryFilterSettings",
+    "KDHJCEACFKE": "BeyondLocalUiComponentData.Timer",
+    "KDMGAIBMHDP": "_AbyssWarState",
+    "KDMPKBIBNCB": "BeyondCustomSkillBehaviorConfig.AbilityDragForce",
+    "KELFLFGEMKD": "BeyondServerComponentConfig.FollowMoveComp",
+    "KEOPELGJJLE": "TakeAchievementRewardRsp",
+    "KFAFMICDGGN": "SceneGalleryInfoNotify",
+    "KFDIBFFNLMB": "_NatlanArenaDetailInfo.LevelInfoEntry",
+    "KFEDDFLADOE": "_ThemeParkSimEmployeeUpgradeCostRsp",
+    "KFMCGCEJPCE": "GetReliquarySetSchemeReq",
+    "KFPDAEABANP": "BeyondSceneComponentSnapshot.FollowMoveComp",
+    "KFPNOMPLLFL": "BeyondSceneComponentSnapshot.OptionComp",
+    "KGGFJCCGMFD": "SetNameCardReq",
+    "KHDDMMKKJJG": "BeyondUiComponentConfig.MsgQueueValue",
+    "KHGPKPPJDOI": "BeyondServerComponentConfig.MonsterPatrolComp",
+    "KHHJPIJKCLP": "BeyondLocalUiWindowFrameVariableValueData.ValueIntWithStructure",
+    "KHMMFPMINJA": "_MusicGameUgcUpdateClientSettingRsp",
+    "KIABCPFMKHL": "BeyondLocalArchiveConfigPrefabInstanceCollection.ConfigPrefabInstanceEntry",
+    "KIAPMCFFKNE": "_UGCV2ItemCount",
+    "KIDEACAMABM": "BeyondLocalComponentConfig.BulletMoveComp",
+    "KIMDPHPKACP": "GetPlayerBlacklistRsp",
+    "KJAJJDJECAG": "SaveAvatarReliquaryFilterRsp",
+    "KJHAHLDEOKK": "DeleteFriendReq",
+    "KKBMBBHDJDK": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueGuidList",
+    "KKBPBDKIKGJ": "_AcrobaticsBattleDetailInfo.StageInfoEntry",
+    "KKFPMHGIPND": "_LanternRiteV5DetailInfo.Card",
+    "KKHGDOBAKEC": "_GCGBatchInfoNotify",
+    "KLDLMLOHLBE": "GetCompoundDataReq",
+    "KLHHFPKBKII": "_TeyvatDispatchLevelInfo.RecordEntry",
+    "KLKAGIBBFKH": "BeyondArchiveAsset.Tilemap",
+    "KLKHGBMCHBM": "_MusicGamePlayerRoundInfo",
+    "KMCMNCCKMDN": "BeyondLocalUiComponentData.ImageSetting",
+    "KMJKPGHBKHK": "BeyondLocalUiComponentData.OptionSelectorItemLib",
+    "KMMBOENGEPP": "_BeyondDoGachaRsp",
+    "KMMLAPGIKKM": "BeyondCustomSkillStateCustomData.AttachEffect",
+    "KNFDIOGPGLJ": "_DungeonEnterTeamInfoNotify",
+    "KNGEFBLOAKG": "SceneAudioNotify._SceneAudioBusinessType",
+    "KNGOOBNKFDK": "InstructionNodeConfigSummaryData.InfoNodeConfig",
+    "KNJGAIJBHHM": "GetAllMailNotify",
+    "KNMMPJMGKHA": "BeyondHallSlot",
+    "KODCIDFJEDJ": "BeyondLocalUiComponentData.EleGroup",
+    "KOHLMGLHLPG": "_FriendRankReq",
+    "KOKJDDOLKHC": "TpsAmmunitionChangeNotifyEntry",
+    "KPEABIBHMMD": "LeyLineChallengeTerminateRsp",
+    "KPINNHFNPKN": "RoleCombatGetInviteFriendListRsp.RoleCombatInviteFriendInfo",
+    "KPOFEFPNDFN": "EvtAvatarExitFocusNotify",
+    "KPOLBEAFKLJ": "LanV6LikeHintNotify.RecordEntry.Player",
+    "LACDKCHBGCD": "FleurFairV2PhotoInfo.PhotoPosDataEntry",
+    "LAHLFNIPNLM": "PrivateChatReq._BeyondCostumeShareCode",
+    "LAMFDKLMDMA": "BeyondServerComponentConfig.MonsterDisturberComp",
+    "LBELJPGNONG": "ChatInfo._BeyondCollectionNewCaptain",
+    "LBOPINHJMEJ": "BeyondUiHierarchyComponentConfig.SyncTopoComp",
+    "LCBCKMDGFIC": "_LanV5GreetingCardGetReceivedCardDetailRsp",
+    "LCKKHEPGAGK": "BeyondUiActiveControlSetting.SkillArea",
+    "LDDHJAPEENI": "ShowClientGuideNotify",
+    "LDDJOEAIKKB": "_HomeExplosionRecord.RecordEntry",
+    "LDOPEKJJEKN": "_GetFriendRankRecordRsp",
+    "LEHMLFIKNMG": "SetBattlePassViewedRsp",
+    "LEJGGAHEADK": "BeyondCustomSkillStateCustomData.AbilityDragForce",
+    "LEODLBANBBI": "BeyondServerParamValue.BeyondParamValueEntityReference",
+    "LFFJANMCCGL": "DungeonRestartRsp",
+    "LFGFKOPECCC": "BeyondOwnedSuitInfo",
+    "LFIHIPCHCLK": "DelBackupAvatarTeamReq",
+    "LFMKIMCNDLH": "BeyondLocalPropertyConfig.AttachPointProperty",
+    "LGCIDGAAMMB": "GetDungeonEntryExploreConditionReq",
+    "LHBBFINCPFL": "_BeyondBattlePassMission._BeyondMissionStatus",
+    "LHICPPIDHCD": "BeyondExportAsset.CountDown",
+    "LHLBHAOKBMJ": "InstructionNodeBindingConfig.ConfigServerParamDictionary",
+    "LHLCHIIPGIM": "PrivateChatReq._BeyondLevelShare",
+    "LHNPPHLPGHC": "UnlockCoopChapterReq",
+    "LHPGMPJFHAO": "TpsWeaponAmmunitionInfo",
+    "LIIGBNJACOK": "_GCGBatchInfo",
+    "LJCNBGOPIGI": "BeyondLocalVehicleBasicParameterConfigData.AttachPointMoveConfigList",
+    "LJKHBNOBOLL": "_ThemeParkSimBuffChangeNotify",
+    "LJMCINFNKDE": "BeyondLocalUiActiveControlSetting.PlayerHp",
+    "LJNJNJOLHED": "QueryPathRsp.PathStatusType",
+    "LJOJFCGKHOJ": "StoreItemChangeNotify._ChangeReason",
+    "LKFODAAAFOC": "InvestigationTarget.State",
+    "LKGCJAJBLMG": "_CooperateChallengeV2ChangeDifficultyRsp",
+    "LKMGKHCBLDD": "BeyondLocalComponentConfig.BornPointComp",
+    "LKPICKFFAOJ": "BeyondServerParamValue.BeyondParamValueEnumList",
+    "LLBLIKLLJMK": "HomeResourceTakeHomeCoinReq",
+    "LLKOPDJJIAC": "_AutoChessFightReward",
+    "LLPJNKEJDMK": "BeyondMiniMapMarkConfigEntry",
+    "LMDOGILPEJN": "BeyondSceneComponentSnapshot.CombatInfoFilterComp",
+    "LMKDIMKHDJI": "ChatInfo._BeyondGachaGift",
+    "LMLFJMAHEIB": "BeyondUiComponentConfig.TextFrame",
+    "LNCBPHAKBKD": "BeyondLocalUiComponentData.Mask",
+    "LNCNCBPLLMC": "BeyondHallSceneLayout",
+    "LNGBAPFMBPE": "BeyondCustomAssetConfig.MapImage",
+    "LNIAJPGHHEF": "_CooperateChallengeInfo.LevelInfoEntry",
+    "LNJIDLPDHBF": "BeyondLocalPropertyConfig.ArmyProperty",
+    "LNLDMGHENDL": "MonsterChessBriefInfoRsp.CombatDetail",
+    "LNLKDLKNBJF": "_PuzzleFighterBrickTag",
+    "LOEPGGNIGBH": "BeyondLocalComponentConfig.PushColliderComp",
+    "LOJKNPMGEHL": "_AvatarEscoffierSkillCookDataNotify",
+    "LOKENAMCDOF": "BeyondHallDescription",
+    "LOPONDOOECI": "BeyondCustomSkillBehaviorConfig.PreTargeting",
+    "LPBCFJEHCIF": "BeyondHallSlotInfo",
+    "LPIHDDEOOFF": "GCGPlayCardCostInfo.TokenEntry",
+    "MACCJAEHKGF": "BeyondLocalComponentConfig.TalkComp",
+    "MAJNANMKOFA": "_FriendRankPublicUpdateReq",
+    "MAODGILFMOJ": "BeyondServerComponentConfig.DropGatherComp",
+    "MAOGFBHKDDB": "IceCreatureGadgetInfo",
+    "MBJKCPDEILM": "ExitTransPointRegionNotify",
+    "MCCOFKCKPCN": "HomeChooseModuleReq",
+    "MCDNOBLFMMA": "_CooperateChallengeV2ChangeDifficultyReq",
+    "MCIKEPHBAPC": "BeyondServerComponentConfig.EnmityComp",
+    "MCOAAKJCCEK": "_LanV4PartyLionInfo.PlayerInfoEntry",
+    "MEDPLNNENMA": "BeyondServerPropertyConfig.ArmyProperty",
+    "MEHHHOEMDBF": "_AutoTimeStopDetailInfo.LevelInfoEntry",
+    "MEMFDOFBCPM": "SetUgcMusicOptionReq",
+    "MFADMCIEFBA": "BeyondUiComponentConfig.BuffListStyle",
+    "MGAOMNFDEBJ": "BeyondLocalUiComponentData.MinimapSetting",
+    "MGBOFKBGMLG": "BeyondLocalComponentConfig.SoundEffectComp",
+    "MGMILLDBMOK": "SetPlayerProfileFrameRsp",
+    "MGMINLFPFBH": "BeyondLocalComponentConfig.CombatInfoFilterComp",
+    "MGOIEJEAHCF": "BeyondServerComponentConfig.BulletPatternComp",
+    "MIDFJFAPPPL": "BeyondLocalUiTextContentSegmentData.CustomValueString",
+    "MILLDLGBDPH": "TakeAchievementGoalRewardReq",
+    "MINKHHDHJGC": "SetCoopChapterViewedReq",
+    "MINMKLJPABK": "SetChatEmojiCollectionRsp",
+    "MJCAEACJACM": "BeyondServerPropertyConfig.BlueprintReferenceProperty",
+    "MJDJABCMIIC": "DungeonWayPointActivateReq",
+    "MKCNGAFIPAI": "BeyondHallSceneInfoNotify",
+    "MKIFCGDBIOK": "BeyondCustomSkillStateCustomData.PreTargeting",
+    "MKIKMHGICNB": "BeyondLocalComponentConfig.MonsterAiComp",
+    "MKKPEBPLNPI": "_AbyssWarInfoChangeNotify",
+    "MLHFPFFBMIL": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueGuid",
+    "MLLGMKOCDKI": "_BeyondBattlePassCurScheduleUpdateNotify",
+    "MLNJHNJEOHI": "_FungusFighterV3DetailInfo.LevelInfoEntry",
+    "MMAOPOKIAPJ": "_NatlanDragonPartyStageInfo.PlayerInfoEntry",
+    "MMCCPEOLMDE": "ReadPrivateChatReq",
+    "MMCDOHAFJAL": "BeyondUiComponentConfig.WindowFrameStyleList",
+    "MMDHDLIAKCG": "HomeGetArrangementInfoReq",
+    "MMDPKILHMEP": "_ShowLoadingScreenNotify",
+    "MMHONJPHDIA": "_QuestSceneryResumeRsp",
+    "MMLILLMDHCL": "BeyondServerComponentConfig.CombatComp",
+    "MNABANDACFI": "BeyondServerComponentConfig.CustomValueComp",
+    "MNFFCNGCGLO": "BuyBattlePassLevelRsp",
+    "MNKNECPHFHK": "BeyondServerComponentConfig.PopUpComp",
+    "MNLDJMIJEAP": "_LanV6LanternGiftSource.Player",
+    "MNMFCEDBDJA": "BeyondLocalPropertyConfig.ClientOptimizationParamProperty",
+    "MNNBAPOINNF": "BeyondLocalUiComponentData.WindowFrameStyleList",
+    "MOLCOEEHLMG": "PlayerApplyEnterMpResultNotify.Reason",
+    "MOLMDNOMAGK": "BeyondServerComponentConfig.TalkComp",
+    "MOMHECBABBH": "AbilityMetaUpdateMoonOvergrowValue._UpdateType",
+    "MPEOIEGNOFC": "BeyondLocalUiActiveControlSetting.SkillArea",
+    "MPGEHOJGPKJ": "ProfilePictureUnlockNotify",
+    "MPPLHIJPBNM": "BeyondLocalUiWindowFrameVariableValueData.ValueFloat",
+    "NABLOILADMA": "GetMailItemReq",
+    "NACOMPPBMKE": "_LanV5GreetingCardGetReceivedCardBriefReq",
+    "NAGLCPAPODI": "BeyondLocalUiMsgQueueItemData.ValueEditData",
+    "NANOCOEBCPG": "BeyondLocalUiComponentData.SkillSetting",
+    "NBDCEGKOAAJ": "GetParentQuestVideoKeyReq",
+    "NBOJIIBJDEE": "BeyondLocalPropertyConfig.MonsterDefinedStateProperty",
+    "NBPOIFHOPGD": "BeyondOwnedPoseInfo",
+    "NCEOCNJJMAG": "_GCGCharacterCardNotify",
+    "NCIPFNMPMIP": "_SeekerDetectorReq",
+    "NCKJPBACNOF": "_TrackGatherGroupRefreshNotify",
+    "NCKKALEOEAF": "BeyondServerBulletMoveConfig.BeyondBulletMoveSurround",
+    "NCPPFOKPOLK": "GetFurnitureCurModuleArrangeCountReq",
+    "NDIPNPKDNNM": "BeyondUiHierarchyComponentConfig.InstanceComp",
+    "NDJEGEHNOLG": "BeyondLocalComponentConfig.DropStuffComp",
+    "NEAAOHDMMAG": "BeyondServerComponentConfig.ObstacleComp",
+    "NEADFJHOIIE": "WeaponUpgradeReq",
+    "NECMACFEIEI": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueVector3List",
+    "NEDMPLHAMOC": "ExclusiveRuleNotify",
+    "NEPBDCAJEGM": "BeyondUiComponentConfig.ImageSetting",
+    "NFDOFCEOMCG": "PlayerLogoutReq.Reason",
+    "NFGEOOEODDN": "BeyondServerPropertyConfig.VisionParamProperty",
+    "NFHLAKHCEMP": "InvestigationMonster.LockState",
+    "NGECBOPJPBP": "_FriendRankGroup",
+    "NGFMNOCLCFE": "BeyondLocalUiHierarchyComponentData.InstanceComp",
+    "NGGAKJPOPII": "ReliquaryFilterStateNotify",
+    "NGKIJHOEEBH": "_HolySoilInfoChangeNotify",
+    "NGNOBKNCCKE": "BeyondLocalUiActiveControlSetting.FunctionButtonArea",
+    "NGPJCHNCNLB": "BeyondHallSettings",
+    "NHIBMFGCBFN": "_FriendRankRecord",
+    "NHMMOACPKCL": "BeyondLocalUiWindowFrameVariableValueData.ValueInt",
+    "NIAOPBBCFBO": "_QuestCheckRollRsp",
+    "NJEDDEAJLAJ": "BeyondLocalUiHierarchyComponentData.PrototypeComp",
+    "NJFMEEDCNNI": "MoveTeamReq",
+    "NJNPFPCADBN": "_GCGCardTokenEntry",
+    "NKACNOBGIMB": "MainCoop.Status",
+    "NKCDGJHAJHM": "BeyondUiMsgQueueItemConfig.ValueEditData",
+    "NKDCJHCIFAE": "BeyondUiComponentConfig.TransformSetting.EditTransform.EditData",
+    "NKDHIFNJDOH": "_CollectUnderwaterDetailInfo.LevelInfoEntry",
+    "NKGJFPFKCMC": "IceCreatureGadgetDetail",
+    "NLCHAHBLEOL": "BeyondBattleShopEventNode.Shop",
+    "NLIAIHPFCBH": "_PuzzleFighterPlayerInfo",
+    "NMPNEJKLDEA": "BeyondLocalPropertyConfig.EnmityProperty",
+    "NNJBLMOHJJI": "ChatInfo._BeyondTeamApplication",
+    "NNKPEDHDJMP": "BeyondUiComponentConfig.SkillSetting",
+    "NNOGHAMBAPB": "CancelCoopTaskReq",
+    "NOCNMOJFJAB": "_LanV5GreetingCardPicture",
+    "NOHHFPJFLGH": "UnfreezeGroupLimitNotify",
+    "NPDMGLGLNHM": "BeyondServerParamValue.BeyondParamValueConfigReference",
+    "NPKDAPCFHEF": "BeyondClientFrogprintTemplateParamValue.BeyondClientFrogprintParamValueEntityList",
+    "OAGFNANIFDE": "_AquariumDetectFishRsp",
+    "OAHHFNFHFMM": "_PuzzleFighterCounter",
+    "OBCDDJFCMOJ": "_MarionetteTeaTimeInfoUpdateNotify",
+    "OBJBCFBCHKE": "Investigation.State",
+    "OBPPCJJMCHO": "BeyondLocalPropertyConfig.ModeVisibilityProperty",
+    "OCCBANMFGIJ": "BeyondUiWindowFrameVariableValueConfig.ValueIntWithStructure",
+    "OCFOCECDNDP": "_ElectroherculesBattleV3DetailInfo.LevelInfoEntry",
+    "OCGLBAKOLHN": "BeyondLocalUiComponentData.CustomToggleStyle",
+    "OCHMLMMLKME": "_ToyBattleDetailInfo.CampInfo",
+    "OCLCMOJIJJM": "MaterialDeleteInfo.CountDownDelete",
+    "OCNEEIOIKDK": "_AttachShootHelperBydEffectEntry",
+    "ODFPDAIHBEC": "_TowerChallengeDetailInfo.LevelInfoEntry",
+    "ODMNEMBMHKC": "BeyondLocalUiWindowFrameVariableValueData.ValueString",
+    "OEAFMJGBFBF": "_UGCV2ItemAddNotify",
+    "OEBFBABJCLG": "BeyondHallPlacement",
+    "OECOKDKNHHC": "EndCameraSceneLookNotify",
+    "OEGDEPPGADH": "BeyondUiComponentConfig.MinimapSetting",
+    "OEHFFFJEADM": "BeyondServerPropertyConfig.DefaultTierConfigProperty",
+    "OENJKEJCCPO": "BeyondUiWindowFrameVariableValueConfig.ValueStringWithStructure",
+    "OFCLAOFKBAI": "BeyondServerComponentConfig.BulletMoveComp",
+    "OFGEKPFJILM": "BeyondLocalPropertyConfig.DefaultBornProperty",
+    "OFIKAKGKIMF": "IceCreatureLimitType",
+    "OFMNKIAPEKO": "_AlchemySimDetailInfo.BasicInfo",
+    "OGHGNADBDMD": "BreakoutAction.BreakoutActionType",
+    "OGJPMCLFDIF": "_PuzzleFighterPlayerInfoUpdateNotify",
+    "OGLMGOMIPAO": "BeyondHallDataNotify",
+    "OHACEEECEKL": "AbilityMixinSingleMagnet.UnpairOp",
+    "OHFLKPGOPGN": "BeyondUiComponentConfig.ItemSlotSetting",
+    "OHNHDIINEGI": "BeyondUiComponentConfig.PopupWindow",
+    "OIAELIFCMJL": "BeyondUiWindowFrameTabItemConfig.BaseEditData",
+    "OIAHFJAEJDM": "WidgetQuickHitTreeReq",
+    "OICNOGLKOAA": "ForgeGetQueueDataReq",
+    "OIDJNLMHEHE": "BeyondTimelineAssetConfig.CustomData",
+    "OIJPIDAPNAA": "_InvestigationMonsterRsp",
+    "OINLIDLPFAH": "WorldPlayerRTTNotify",
+    "OIPGGFMAPKI": "MarkNewNotify",
+    "OJAEGDBCNJP": "BeyondUiActiveControlSetting.FunctionButtonArea",
+    "OJBJJNJGHGA": "AbilityMixinMixedMagnet.UnpairOp",
+    "OJKHMPAOOKJ": "_DungeonPlayerOrderChangeNotify",
+    "OKEDJPCBMJG": "SaveReliquaryWearCustomDataRsp",
+    "OLGDHJKEIOB": "GetAvatarReliquaryFilterReq",
+    "OLLBBMCKCPE": "BeyondUiWindowFrameTabItemConfig.ValueEditData",
+    "OLPMNNFLDLM": "BeyondLocalParamValue.BeyondParamValueStructListConst",
+    "OMAABOHPBJH": "BeyondArchiveAsset.Tag",
+    "OMINLAGAGIM": "HomeResourceTakeFetterExpReq",
+    "OMJAIHJJDAN": "BeyondUiComponentConfig.ClassicModeSkillButtonSetting",
+    "OMJPGKBAMJC": "BeyondServerComponentConfig.SoundEffectComp",
+    "ONAKJIJCFAF": "BeyondLocalComponentConfig.CustomSkillComp",
+    "ONPNAIJLPCO": "BeyondSceneComponentSnapshot.TimerComp",
+    "OOFLHJJGMCI": "MaterialDeleteInfo.DateTimeDelete",
+    "OOKKPABFPNN": "_PuzzleFighterRestartRsp",
+    "OPEILGHIIIN": "TakeBattlePassMissionPointReq",
+    "OPFKMLFGIAO": "BeyondLocalComponentConfig.WaterCubeComp",
+    "OPIODIEMFOD": "BeyondLocalComponentConfig.EffectComp",
+    "OPJPAPMJHDE": "HideAndSeekSettleNotify.SettleReason",
+    "OPPHOFJNNGE": "OtherPlayerEnterHomeNotify.Reason",
+    "PBDKHPNKMNA": "_DiversityBattleSocialBrief.TeamEntry",
+    "PBJCANABDKN": "_MonsterChessV2CardSelectReq",
+    "PBPKJAHHCPM": "BeyondServerComponentConfig.ClientTriggerComp",
+    "PCKOGJMCGAL": "BeyondLocalComponentConfig.HitboxComp",
+    "PCOGACLAHFO": "_BeyondBattlePassAllDataNotify",
+    "PDGAEJDMHCF": "EnterTransPointRegionNotify",
+    "PDLNJOIIICJ": "HomeBlockPlaceInfo",
+    "PEIIMJDKNDB": "BeyondLocalComponentConfig.EquipStuffBagComp",
+    "PELNBGJEAOF": "BeyondServerComponentConfig.StuffBagComp",
+    "PFDBIEJAOKF": "_PhotoUnderseaDetailInfo.ObjectInfoEntry",
+    "PFFEPDIJEGK": "BeyondArchiveAsset.ClientScript",
+    "PFJBIEEMGON": "BeyondUiComponentConfig.OptionSeletorItem",
+    "PFMCEGCLHMM": "BeyondLocalUiWindowFrameTabItemData.BaseEditData",
+    "PGGCHIKEEGG": "MarkMapReq.Operation",
+    "PGHJCMMLCLH": "ReliquaryFilterStateSaveNotify",
+    "PGINBDBDPNK": "BeyondServerComponentConfig.CountDownComp",
+    "PGKCKAPPOAO": "BeyondServerPropertyConfig.SoundEffectProperty",
+    "PGPJDDJNEDK": "PlayerQuitFromMpNotify.QuitReason",
+    "PHEPCKBPKCI": "BeyondLocalTimelineData.BranchEvent",
+    "PHFHPAGKPNL": "BeyondServerComponentConfig.HitDetectionComp",
+    "PHFMEFIGGGE": "BeyondLocalParamValue.BeyondParamValueEntityReferenceList",
+    "PHIELMAGKFM": "_BeyondPlayerQuitFromHallNotify.QuitReason",
+    "PHLCNNHDPFF": "BeyondCustomSkillStateCustomData.AvatarLevitate",
+    "PHOAELJPICD": "BeyondLocalComponentConfig.ScanEntityComp",
+    "PICKGOKAEJC": "BeyondUiComponentConfig.MsgQueueItemList",
+    "PIIGHFLCOBL": "BeyondServerPropertyConfig.NativePushColliderProperty",
+    "PIJKOLKIAEM": "BeyondUiComponentConfig.CustomToggleFeature",
+    "PILMDKCFIPL": "BeyondArchiveAsset.CountDown",
+    "PINOIOBNEIE": "_SnezhnayaBookDataUpdateNotify",
+    "PJFFMABLBEN": "_LanV5GreetingCardSetReceivedCardFavoriteReq",
+    "PJHKCFIDCMO": "BeyondLocalUiComponentData.TransformSetting.EditTransform.EditData",
+    "PJHNACCHIJJ": "BeyondUiBuffListItemConfig.BuffEditData",
+    "PJJHOFOFMJN": "BeyondUiTextContentSegmentConfig.PropertyString",
+    "PJLGGJLFEMH": "BeyondSceneComponentSnapshot.CameraComp",
+    "PKDPGAELHOJ": "BeyondOwnedTransferEffectInfo",
+    "PLEEKEIDOIG": "BeyondServerComponentConfig.ScanEntityComp",
+    "PLGDKMADMIL": "BeyondLocalParamValue.BeyondParamValueArmyList",
+    "PLGLECPLJIM": "_SettleReasonType",
+    "PLJNNPIENDH": "_MusicGameBookMpEndNotify",
+    "PLLJGCACNNL": "LeyLineChallengeSetRoundTeamRsp",
+    "PLMDHFCPPDD": "_UGCV2ShopItemRefreshNotify",
+    "PMMLGPBKOPC": "BeyondLocalBulletMoveConfig.BeyondBulletMoveVector",
+    "PMNFJCMIPCJ": "BeyondUiComponentConfig.FactionSetting",
+    "PNAFMHBHFBC": "ChatInfo._HallRecruitingInvitation",
+    "PNDMDHDIBOK": "_CharMasterKeyInfo",
+    "PNNBOKHCDNF": "BeyondLocalComponentConfig.HitDetectionComp",
+    "PNONALFCMNL": "TakeFurnitureMakeReq",
+    "POEKMLPABKE": "BeyondLocalUiComponentData.BuffListStyle",
+    "POKDCEOKHCF": "BeyondServerComponentConfig.CollisionComp",
+    "PONLBNIMJMM": "_FeatureBlockSocialInfoUpdateReq",
+    "PPBAMMAFDBB": "BeyondLocalComponentConfig.StuffBagComp",
+    "PPEKCCFKJPD": "_LeyLineChallengeDetailInfo",
+    "PPFPEANHIMO": "_HideAndSeekV4PlayerChosenMapUpdateReq",
+    "PPMBLKDPCPM": "BeyondLocalComponentConfig.InteeComp",
+    "PPPGPIBEFOK": "WindSeedType1Notify"
+  }
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum TilemapWaterTileType {
+  TilemapWaterTileType_TILEMAP_WATER_TILE_TYPE_NONE = 0;
+  TilemapWaterTileType_TILEMAP_WATER_TILE_TYPE_LOW = 1;
+  TilemapWaterTileType_TILEMAP_WATER_TILE_TYPE_HEIGHT = 2;
+}

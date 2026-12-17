@@ -31,30 +31,34 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> 
         getReliquaryFilterStateMapList();
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getReliquaryFilterStateMap(int index);
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     int getReliquaryFilterStateMapCount();
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
         getReliquaryFilterStateMapOrBuilderList();
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getReliquaryFilterStateMapOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 8956
+   * </pre>
+   *
    * Protobuf type {@code ReliquaryFilterStateSaveNotify}
    */
   public static final class ReliquaryFilterStateSaveNotify extends
@@ -97,18 +101,18 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
               emu.grasscutter.net.proto.ReliquaryFilterStateSaveNotifyOuterClass.ReliquaryFilterStateSaveNotify.class, emu.grasscutter.net.proto.ReliquaryFilterStateSaveNotifyOuterClass.ReliquaryFilterStateSaveNotify.Builder.class);
     }
 
-    public static final int RELIQUARY_FILTER_STATE_MAP_FIELD_NUMBER = 4;
+    public static final int RELIQUARY_FILTER_STATE_MAP_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> reliquaryFilterStateMap_;
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getReliquaryFilterStateMapList() {
       return reliquaryFilterStateMap_;
     }
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -116,21 +120,21 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
       return reliquaryFilterStateMap_;
     }
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     @java.lang.Override
     public int getReliquaryFilterStateMapCount() {
       return reliquaryFilterStateMap_.size();
     }
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getReliquaryFilterStateMap(int index) {
       return reliquaryFilterStateMap_.get(index);
     }
     /**
-     * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+     * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getReliquaryFilterStateMapOrBuilder(
@@ -153,7 +157,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < reliquaryFilterStateMap_.size(); i++) {
-        output.writeMessage(4, reliquaryFilterStateMap_.get(i));
+        output.writeMessage(13, reliquaryFilterStateMap_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8956
+     * </pre>
+     *
      * Protobuf type {@code ReliquaryFilterStateSaveNotify}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 106: {
                 emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair m =
                     input.readMessage(
                         emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.parser(),
@@ -469,7 +477,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
                   reliquaryFilterStateMapBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> reliquaryFilterStateMapBuilder_;
 
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> getReliquaryFilterStateMapList() {
         if (reliquaryFilterStateMapBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public int getReliquaryFilterStateMapCount() {
         if (reliquaryFilterStateMapBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getReliquaryFilterStateMap(int index) {
         if (reliquaryFilterStateMapBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public Builder setReliquaryFilterStateMap(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -545,7 +553,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public Builder setReliquaryFilterStateMap(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public Builder addReliquaryFilterStateMap(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (reliquaryFilterStateMapBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public Builder addReliquaryFilterStateMap(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
@@ -588,7 +596,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public Builder addReliquaryFilterStateMap(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public Builder addReliquaryFilterStateMap(
           int index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public Builder addAllReliquaryFilterStateMap(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair> values) {
@@ -631,7 +639,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public Builder clearReliquaryFilterStateMap() {
         if (reliquaryFilterStateMapBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public Builder removeReliquaryFilterStateMap(int index) {
         if (reliquaryFilterStateMapBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         return this;
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getReliquaryFilterStateMapBuilder(
           int index) {
         return internalGetReliquaryFilterStateMapFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getReliquaryFilterStateMapOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
            getReliquaryFilterStateMapOrBuilderList() {
@@ -685,14 +693,14 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
         }
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addReliquaryFilterStateMapBuilder() {
         return internalGetReliquaryFilterStateMapFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder addReliquaryFilterStateMapBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
             index, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance());
       }
       /**
-       * <code>repeated .Uint32Pair reliquary_filter_state_map = 4;</code>
+       * <code>repeated .Uint32Pair reliquary_filter_state_map = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder> 
            getReliquaryFilterStateMapBuilderList() {
@@ -789,7 +797,7 @@ public final class ReliquaryFilterStateSaveNotifyOuterClass extends com.google.p
       "\n$ReliquaryFilterStateSaveNotify.proto\032\020" +
       "Uint32Pair.proto\"Q\n\036ReliquaryFilterState" +
       "SaveNotify\022/\n\032reliquary_filter_state_map" +
-      "\030\004 \003(\0132\013.Uint32PairB\033\n\031emu.grasscutter.n" +
+      "\030\r \003(\0132\013.Uint32PairB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

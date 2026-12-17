@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondDungeonRoomListSource.proto";
+
+// CmdId: 24135
+message GetUgcDungeonRoomListReq {
+  BeyondDungeonRoomListSource list_source = 6;
+  string share_code = 11;
+}

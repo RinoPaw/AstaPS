@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message FBHLMGAILPJ {
+  int32 variable_type = 501;
+  string name = 502;
+  uint32 variable_id = 503;
+}

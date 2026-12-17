@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6072
+message GCGPickDetailRsp {
+  int32 retcode = 3;
+  repeated uint32 CIFHOGFGHAM = 10;
+}

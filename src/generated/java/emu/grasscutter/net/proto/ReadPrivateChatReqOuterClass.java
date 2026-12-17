@@ -31,12 +31,16 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_uid = 1;</code>
+     * <code>uint32 target_uid = 11;</code>
      * @return The targetUid.
      */
     int getTargetUid();
   }
   /**
+   * <pre>
+   * CmdId: 5257
+   * </pre>
+   *
    * Protobuf type {@code ReadPrivateChatReq}
    */
   public static final class ReadPrivateChatReq extends
@@ -78,10 +82,10 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.ReadPrivateChatReqOuterClass.ReadPrivateChatReq.class, emu.grasscutter.net.proto.ReadPrivateChatReqOuterClass.ReadPrivateChatReq.Builder.class);
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 1;
+    public static final int TARGET_UID_FIELD_NUMBER = 11;
     private int targetUid_ = 0;
     /**
-     * <code>uint32 target_uid = 1;</code>
+     * <code>uint32 target_uid = 11;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (targetUid_ != 0) {
-        output.writeUInt32(1, targetUid_);
+        output.writeUInt32(11, targetUid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (targetUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, targetUid_);
+          .computeUInt32Size(11, targetUid_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5257
+     * </pre>
+     *
      * Protobuf type {@code ReadPrivateChatReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 88: {
                 targetUid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 1;</code>
+       * <code>uint32 target_uid = 11;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 1;</code>
+       * <code>uint32 target_uid = 11;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 target_uid = 1;</code>
+       * <code>uint32 target_uid = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -482,7 +490,7 @@ public final class ReadPrivateChatReqOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030ReadPrivateChatReq.proto\"(\n\022ReadPrivat" +
-      "eChatReq\022\022\n\ntarget_uid\030\001 \001(\rB\033\n\031emu.gras" +
+      "eChatReq\022\022\n\ntarget_uid\030\013 \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

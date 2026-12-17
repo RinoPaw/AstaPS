@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message NAHPFLPEMGO {
+  float CBIDIJNBKNG = 1;
+  uint32 value = 2;
+  bool LHNFPNMJIEB = 5;
+  uint32 id = 6;
+  uint32 HJOFODHKCIB = 10;
+  float MLJIGDHEPGL = 11;
+  float rot = 13;
+  float MEAAENCKCDO = 15;
+}

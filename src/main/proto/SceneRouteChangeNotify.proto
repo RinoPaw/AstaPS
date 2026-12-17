@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "SceneRouteChangeInfo.proto";
+
+// CmdId: 2160
+message SceneRouteChangeNotify {
+  repeated SceneRouteChangeInfo route_list = 1;
+  uint32 scene_id = 3;
+  uint32 scene_time = 6;
+}

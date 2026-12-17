@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message EJFGONGAJBA {
+  uint32 level_id = 1;
+  uint32 min_finish_time = 2;
+}

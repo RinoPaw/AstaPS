@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "SalvageChallengeInfo.proto";
 
 message SalvageStageInfo {
-  repeated SalvageChallengeInfo challenge_info_list = 3;
   uint32 stage_id = 1;
   bool is_open = 2;
+  repeated SalvageChallengeInfo challenge_info_list = 3;
 }

@@ -31,24 +31,28 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 2;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>fixed64 guid = 13;</code>
-     * @return The guid.
-     */
-    long getGuid();
-
-    /**
-     * <code>uint32 like_num = 9;</code>
+     * <code>uint32 like_num = 6;</code>
      * @return The likeNum.
      */
     int getLikeNum();
+
+    /**
+     * <code>fixed64 guid = 8;</code>
+     * @return The guid.
+     */
+    long getGuid();
   }
   /**
+   * <pre>
+   * CmdId: 4170
+   * </pre>
+   *
    * Protobuf type {@code IceCreatureLikeRsp}
    */
   public static final class IceCreatureLikeRsp extends
@@ -90,10 +94,10 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.IceCreatureLikeRspOuterClass.IceCreatureLikeRsp.class, emu.grasscutter.net.proto.IceCreatureLikeRspOuterClass.IceCreatureLikeRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 8;
+    public static final int RETCODE_FIELD_NUMBER = 2;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 8;</code>
+     * <code>int32 retcode = 2;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -101,26 +105,26 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
       return retcode_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 13;
-    private long guid_ = 0L;
-    /**
-     * <code>fixed64 guid = 13;</code>
-     * @return The guid.
-     */
-    @java.lang.Override
-    public long getGuid() {
-      return guid_;
-    }
-
-    public static final int LIKE_NUM_FIELD_NUMBER = 9;
+    public static final int LIKE_NUM_FIELD_NUMBER = 6;
     private int likeNum_ = 0;
     /**
-     * <code>uint32 like_num = 9;</code>
+     * <code>uint32 like_num = 6;</code>
      * @return The likeNum.
      */
     @java.lang.Override
     public int getLikeNum() {
       return likeNum_;
+    }
+
+    public static final int GUID_FIELD_NUMBER = 8;
+    private long guid_ = 0L;
+    /**
+     * <code>fixed64 guid = 8;</code>
+     * @return The guid.
+     */
+    @java.lang.Override
+    public long getGuid() {
+      return guid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,13 +142,13 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(8, retcode_);
+        output.writeInt32(2, retcode_);
       }
       if (likeNum_ != 0) {
-        output.writeUInt32(9, likeNum_);
+        output.writeUInt32(6, likeNum_);
       }
       if (guid_ != 0L) {
-        output.writeFixed64(13, guid_);
+        output.writeFixed64(8, guid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +156,15 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(8, retcode_);
+          .computeInt32Size(2, retcode_);
       }
       if (likeNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, likeNum_);
+          .computeUInt32Size(6, likeNum_);
       }
       if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFixed64Size(13, guid_);
+          .computeFixed64Size(8, guid_);
       }
       return size;
     }
@@ -188,10 +192,10 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
 
       if (getRetcode()
           != other.getRetcode()) return false;
-      if (getGuid()
-          != other.getGuid()) return false;
       if (getLikeNum()
           != other.getLikeNum()) return false;
+      if (getGuid()
+          != other.getGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,11 +209,11 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + LIKE_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getLikeNum();
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getGuid());
-      hash = (37 * hash) + LIKE_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getLikeNum();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -308,6 +312,10 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4170
+     * </pre>
+     *
      * Protobuf type {@code IceCreatureLikeRsp}
      */
     public static final class Builder extends
@@ -342,8 +350,8 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        guid_ = 0L;
         likeNum_ = 0;
+        guid_ = 0L;
         return this;
       }
 
@@ -381,10 +389,10 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
           result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.guid_ = guid_;
+          result.likeNum_ = likeNum_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.likeNum_ = likeNum_;
+          result.guid_ = guid_;
         }
       }
 
@@ -403,11 +411,11 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
-        if (other.getGuid() != 0L) {
-          setGuid(other.getGuid());
-        }
         if (other.getLikeNum() != 0) {
           setLikeNum(other.getLikeNum());
+        }
+        if (other.getGuid() != 0L) {
+          setGuid(other.getGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,21 +441,21 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 64: {
+              case 16: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 64
-              case 72: {
+              } // case 16
+              case 48: {
                 likeNum_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 72
-              case 105: {
-                guid_ = input.readFixed64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 105
+              } // case 48
+              case 65: {
+                guid_ = input.readFixed64();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 65
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -467,7 +475,7 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 2;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -475,7 +483,7 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 2;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -487,7 +495,7 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>int32 retcode = 8;</code>
+       * <code>int32 retcode = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -497,41 +505,9 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private long guid_ ;
-      /**
-       * <code>fixed64 guid = 13;</code>
-       * @return The guid.
-       */
-      @java.lang.Override
-      public long getGuid() {
-        return guid_;
-      }
-      /**
-       * <code>fixed64 guid = 13;</code>
-       * @param value The guid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGuid(long value) {
-
-        guid_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>fixed64 guid = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        guid_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private int likeNum_ ;
       /**
-       * <code>uint32 like_num = 9;</code>
+       * <code>uint32 like_num = 6;</code>
        * @return The likeNum.
        */
       @java.lang.Override
@@ -539,24 +515,56 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
         return likeNum_;
       }
       /**
-       * <code>uint32 like_num = 9;</code>
+       * <code>uint32 like_num = 6;</code>
        * @param value The likeNum to set.
        * @return This builder for chaining.
        */
       public Builder setLikeNum(int value) {
 
         likeNum_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 like_num = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLikeNum() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        likeNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long guid_ ;
+      /**
+       * <code>fixed64 guid = 8;</code>
+       * @return The guid.
+       */
+      @java.lang.Override
+      public long getGuid() {
+        return guid_;
+      }
+      /**
+       * <code>fixed64 guid = 8;</code>
+       * @param value The guid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGuid(long value) {
+
+        guid_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 like_num = 9;</code>
+       * <code>fixed64 guid = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLikeNum() {
+      public Builder clearGuid() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        likeNum_ = 0;
+        guid_ = 0L;
         onChanged();
         return this;
       }
@@ -627,8 +635,8 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030IceCreatureLikeRsp.proto\"E\n\022IceCreatur" +
-      "eLikeRsp\022\017\n\007retcode\030\010 \001(\005\022\014\n\004guid\030\r \001(\006\022" +
-      "\020\n\010like_num\030\t \001(\rB\033\n\031emu.grasscutter.net" +
+      "eLikeRsp\022\017\n\007retcode\030\002 \001(\005\022\020\n\010like_num\030\006 " +
+      "\001(\r\022\014\n\004guid\030\010 \001(\006B\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class IceCreatureLikeRspOuterClass extends com.google.protobuf.Gene
     internal_static_IceCreatureLikeRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IceCreatureLikeRsp_descriptor,
-        new java.lang.String[] { "Retcode", "Guid", "LikeNum", });
+        new java.lang.String[] { "Retcode", "LikeNum", "Guid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

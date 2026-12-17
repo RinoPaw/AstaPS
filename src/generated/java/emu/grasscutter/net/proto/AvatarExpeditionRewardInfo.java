@@ -31,67 +31,67 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ItemParam item_list = 14;</code>
+     * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+     * @return Whether the basicInfo field is set.
+     */
+    boolean hasBasicInfo();
+    /**
+     * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+     * @return The basicInfo.
+     */
+    emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo getBasicInfo();
+    /**
+     * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+     */
+    emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder getBasicInfoOrBuilder();
+
+    /**
+     * <code>repeated .ItemParam item_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemListList();
     /**
-     * <code>repeated .ItemParam item_list = 14;</code>
+     * <code>repeated .ItemParam item_list = 8;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
     /**
-     * <code>repeated .ItemParam item_list = 14;</code>
+     * <code>repeated .ItemParam item_list = 8;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemParam item_list = 14;</code>
+     * <code>repeated .ItemParam item_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_list = 14;</code>
+     * <code>repeated .ItemParam item_list = 8;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getExtraItemListList();
     /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getExtraItemList(int index);
     /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
      */
     int getExtraItemListCount();
     /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getExtraItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getExtraItemListOrBuilder(
         int index);
-
-    /**
-     * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-     * @return Whether the basicInfo field is set.
-     */
-    boolean hasBasicInfo();
-    /**
-     * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-     * @return The basicInfo.
-     */
-    emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo getBasicInfo();
-    /**
-     * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-     */
-    emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder getBasicInfoOrBuilder();
   }
   /**
    * Protobuf type {@code _AvatarExpeditionRewardInfo}
@@ -138,92 +138,10 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
-    public static final int ITEM_LIST_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
-    /**
-     * <code>repeated .ItemParam item_list = 14;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
-      return itemList_;
-    }
-    /**
-     * <code>repeated .ItemParam item_list = 14;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getItemListOrBuilderList() {
-      return itemList_;
-    }
-    /**
-     * <code>repeated .ItemParam item_list = 14;</code>
-     */
-    @java.lang.Override
-    public int getItemListCount() {
-      return itemList_.size();
-    }
-    /**
-     * <code>repeated .ItemParam item_list = 14;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
-      return itemList_.get(index);
-    }
-    /**
-     * <code>repeated .ItemParam item_list = 14;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
-        int index) {
-      return itemList_.get(index);
-    }
-
-    public static final int EXTRA_ITEM_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> extraItemList_;
-    /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getExtraItemListList() {
-      return extraItemList_;
-    }
-    /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
-        getExtraItemListOrBuilderList() {
-      return extraItemList_;
-    }
-    /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
-     */
-    @java.lang.Override
-    public int getExtraItemListCount() {
-      return extraItemList_.size();
-    }
-    /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getExtraItemList(int index) {
-      return extraItemList_.get(index);
-    }
-    /**
-     * <code>repeated .ItemParam extra_item_list = 15;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getExtraItemListOrBuilder(
-        int index) {
-      return extraItemList_.get(index);
-    }
-
-    public static final int BASIC_INFO_FIELD_NUMBER = 2;
+    public static final int BASIC_INFO_FIELD_NUMBER = 5;
     private emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo basicInfo_;
     /**
-     * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
+     * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
      * @return Whether the basicInfo field is set.
      */
     @java.lang.Override
@@ -231,7 +149,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
+     * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
      * @return The basicInfo.
      */
     @java.lang.Override
@@ -239,11 +157,93 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       return basicInfo_ == null ? emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance() : basicInfo_;
     }
     /**
-     * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
+     * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder getBasicInfoOrBuilder() {
       return basicInfo_ == null ? emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance() : basicInfo_;
+    }
+
+    public static final int ITEM_LIST_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
+    /**
+     * <code>repeated .ItemParam item_list = 8;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
+      return itemList_;
+    }
+    /**
+     * <code>repeated .ItemParam item_list = 8;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getItemListOrBuilderList() {
+      return itemList_;
+    }
+    /**
+     * <code>repeated .ItemParam item_list = 8;</code>
+     */
+    @java.lang.Override
+    public int getItemListCount() {
+      return itemList_.size();
+    }
+    /**
+     * <code>repeated .ItemParam item_list = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
+      return itemList_.get(index);
+    }
+    /**
+     * <code>repeated .ItemParam item_list = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
+        int index) {
+      return itemList_.get(index);
+    }
+
+    public static final int EXTRA_ITEM_LIST_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> extraItemList_;
+    /**
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getExtraItemListList() {
+      return extraItemList_;
+    }
+    /**
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
+        getExtraItemListOrBuilderList() {
+      return extraItemList_;
+    }
+    /**
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
+     */
+    @java.lang.Override
+    public int getExtraItemListCount() {
+      return extraItemList_.size();
+    }
+    /**
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getExtraItemList(int index) {
+      return extraItemList_.get(index);
+    }
+    /**
+     * <code>repeated .ItemParam extra_item_list = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getExtraItemListOrBuilder(
+        int index) {
+      return extraItemList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -261,13 +261,13 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getBasicInfo());
+        output.writeMessage(5, getBasicInfo());
       }
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(14, itemList_.get(i));
+        output.writeMessage(8, itemList_.get(i));
       }
       for (int i = 0; i < extraItemList_.size(); i++) {
-        output.writeMessage(15, extraItemList_.get(i));
+        output.writeMessage(14, extraItemList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -275,7 +275,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getBasicInfo());
+          .computeMessageSize(5, getBasicInfo());
       }
 
           {
@@ -319,15 +319,15 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo other = (emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo) obj;
 
-      if (!getItemListList()
-          .equals(other.getItemListList())) return false;
-      if (!getExtraItemListList()
-          .equals(other.getExtraItemListList())) return false;
       if (hasBasicInfo() != other.hasBasicInfo()) return false;
       if (hasBasicInfo()) {
         if (!getBasicInfo()
             .equals(other.getBasicInfo())) return false;
       }
+      if (!getItemListList()
+          .equals(other.getItemListList())) return false;
+      if (!getExtraItemListList()
+          .equals(other.getExtraItemListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -339,6 +339,10 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasBasicInfo()) {
+        hash = (37 * hash) + BASIC_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getBasicInfo().hashCode();
+      }
       if (getItemListCount() > 0) {
         hash = (37 * hash) + ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemListList().hashCode();
@@ -346,10 +350,6 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       if (getExtraItemListCount() > 0) {
         hash = (37 * hash) + EXTRA_ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getExtraItemListList().hashCode();
-      }
-      if (hasBasicInfo()) {
-        hash = (37 * hash) + BASIC_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getBasicInfo().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -481,34 +481,34 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
+          internalGetBasicInfoFieldBuilder();
           internalGetItemListFieldBuilder();
           internalGetExtraItemListFieldBuilder();
-          internalGetBasicInfoFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        basicInfo_ = null;
+        if (basicInfoBuilder_ != null) {
+          basicInfoBuilder_.dispose();
+          basicInfoBuilder_ = null;
+        }
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         if (extraItemListBuilder_ == null) {
           extraItemList_ = java.util.Collections.emptyList();
         } else {
           extraItemList_ = null;
           extraItemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        basicInfo_ = null;
-        if (basicInfoBuilder_ != null) {
-          basicInfoBuilder_.dispose();
-          basicInfoBuilder_ = null;
-        }
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -543,18 +543,18 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo result) {
         if (itemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             itemList_ = java.util.Collections.unmodifiableList(itemList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.itemList_ = itemList_;
         } else {
           result.itemList_ = itemListBuilder_.build();
         }
         if (extraItemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             extraItemList_ = java.util.Collections.unmodifiableList(extraItemList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.extraItemList_ = extraItemList_;
         } else {
@@ -565,7 +565,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo result) {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.basicInfo_ = basicInfoBuilder_ == null
               ? basicInfo_
               : basicInfoBuilder_.build();
@@ -586,11 +586,14 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo other) {
         if (other == emu.grasscutter.net.proto.AvatarExpeditionRewardInfo._AvatarExpeditionRewardInfo.getDefaultInstance()) return this;
+        if (other.hasBasicInfo()) {
+          mergeBasicInfo(other.getBasicInfo());
+        }
         if (itemListBuilder_ == null) {
           if (!other.itemList_.isEmpty()) {
             if (itemList_.isEmpty()) {
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureItemListIsMutable();
               itemList_.addAll(other.itemList_);
@@ -603,7 +606,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
               itemListBuilder_.dispose();
               itemListBuilder_ = null;
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               itemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetItemListFieldBuilder() : null;
@@ -616,7 +619,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
           if (!other.extraItemList_.isEmpty()) {
             if (extraItemList_.isEmpty()) {
               extraItemList_ = other.extraItemList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureExtraItemListIsMutable();
               extraItemList_.addAll(other.extraItemList_);
@@ -629,7 +632,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
               extraItemListBuilder_.dispose();
               extraItemListBuilder_ = null;
               extraItemList_ = other.extraItemList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               extraItemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetExtraItemListFieldBuilder() : null;
@@ -637,9 +640,6 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
               extraItemListBuilder_.addAllMessages(other.extraItemList_);
             }
           }
-        }
-        if (other.hasBasicInfo()) {
-          mergeBasicInfo(other.getBasicInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -665,14 +665,14 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 42: {
                 input.readMessage(
                     internalGetBasicInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 18
-              case 114: {
+              } // case 42
+              case 66: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -684,8 +684,8 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
-              case 122: {
+              } // case 66
+              case 114: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -697,7 +697,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
                   extraItemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -715,12 +715,131 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
+      private emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo basicInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder> basicInfoBuilder_;
+      /**
+       * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+       * @return Whether the basicInfo field is set.
+       */
+      public boolean hasBasicInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+       * @return The basicInfo.
+       */
+      public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo getBasicInfo() {
+        if (basicInfoBuilder_ == null) {
+          return basicInfo_ == null ? emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance() : basicInfo_;
+        } else {
+          return basicInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+       */
+      public Builder setBasicInfo(emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo value) {
+        if (basicInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          basicInfo_ = value;
+        } else {
+          basicInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+       */
+      public Builder setBasicInfo(
+          emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder builderForValue) {
+        if (basicInfoBuilder_ == null) {
+          basicInfo_ = builderForValue.build();
+        } else {
+          basicInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+       */
+      public Builder mergeBasicInfo(emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo value) {
+        if (basicInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            basicInfo_ != null &&
+            basicInfo_ != emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance()) {
+            getBasicInfoBuilder().mergeFrom(value);
+          } else {
+            basicInfo_ = value;
+          }
+        } else {
+          basicInfoBuilder_.mergeFrom(value);
+        }
+        if (basicInfo_ != null) {
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+       */
+      public Builder clearBasicInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        basicInfo_ = null;
+        if (basicInfoBuilder_ != null) {
+          basicInfoBuilder_.dispose();
+          basicInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+       */
+      public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder getBasicInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return internalGetBasicInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+       */
+      public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder getBasicInfoOrBuilder() {
+        if (basicInfoBuilder_ != null) {
+          return basicInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return basicInfo_ == null ?
+              emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance() : basicInfo_;
+        }
+      }
+      /**
+       * <code>._AvatarExpeditionBasicInfo basic_info = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder> 
+          internalGetBasicInfoFieldBuilder() {
+        if (basicInfoBuilder_ == null) {
+          basicInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder>(
+                  getBasicInfo(),
+                  getParentForChildren(),
+                  isClean());
+          basicInfo_ = null;
+        }
+        return basicInfoBuilder_;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
         java.util.Collections.emptyList();
       private void ensureItemListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           itemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(itemList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -728,7 +847,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -738,7 +857,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -748,7 +867,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -758,7 +877,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -773,7 +892,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -787,7 +906,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -801,7 +920,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -816,7 +935,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -830,7 +949,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -844,7 +963,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -859,12 +978,12 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           itemListBuilder_.clear();
@@ -872,7 +991,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -885,14 +1004,14 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -902,7 +1021,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -913,14 +1032,14 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -928,7 +1047,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 14;</code>
+       * <code>repeated .ItemParam item_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -941,7 +1060,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
           itemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   itemList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           itemList_ = null;
@@ -952,9 +1071,9 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> extraItemList_ =
         java.util.Collections.emptyList();
       private void ensureExtraItemListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           extraItemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(extraItemList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -962,7 +1081,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> extraItemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getExtraItemListList() {
         if (extraItemListBuilder_ == null) {
@@ -972,7 +1091,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public int getExtraItemListCount() {
         if (extraItemListBuilder_ == null) {
@@ -982,7 +1101,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getExtraItemList(int index) {
         if (extraItemListBuilder_ == null) {
@@ -992,7 +1111,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public Builder setExtraItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -1007,7 +1126,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public Builder setExtraItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1021,7 +1140,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public Builder addExtraItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (extraItemListBuilder_ == null) {
@@ -1035,7 +1154,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public Builder addExtraItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -1050,7 +1169,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public Builder addExtraItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1064,7 +1183,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public Builder addExtraItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -1078,7 +1197,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public Builder addAllExtraItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -1093,12 +1212,12 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public Builder clearExtraItemList() {
         if (extraItemListBuilder_ == null) {
           extraItemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           extraItemListBuilder_.clear();
@@ -1106,7 +1225,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public Builder removeExtraItemList(int index) {
         if (extraItemListBuilder_ == null) {
@@ -1119,14 +1238,14 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getExtraItemListBuilder(
           int index) {
         return internalGetExtraItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getExtraItemListOrBuilder(
           int index) {
@@ -1136,7 +1255,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getExtraItemListOrBuilderList() {
@@ -1147,14 +1266,14 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addExtraItemListBuilder() {
         return internalGetExtraItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addExtraItemListBuilder(
           int index) {
@@ -1162,7 +1281,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam extra_item_list = 15;</code>
+       * <code>repeated .ItemParam extra_item_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getExtraItemListBuilderList() {
@@ -1175,131 +1294,12 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
           extraItemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   extraItemList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           extraItemList_ = null;
         }
         return extraItemListBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo basicInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder> basicInfoBuilder_;
-      /**
-       * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-       * @return Whether the basicInfo field is set.
-       */
-      public boolean hasBasicInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-       * @return The basicInfo.
-       */
-      public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo getBasicInfo() {
-        if (basicInfoBuilder_ == null) {
-          return basicInfo_ == null ? emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance() : basicInfo_;
-        } else {
-          return basicInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-       */
-      public Builder setBasicInfo(emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo value) {
-        if (basicInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          basicInfo_ = value;
-        } else {
-          basicInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-       */
-      public Builder setBasicInfo(
-          emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder builderForValue) {
-        if (basicInfoBuilder_ == null) {
-          basicInfo_ = builderForValue.build();
-        } else {
-          basicInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-       */
-      public Builder mergeBasicInfo(emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo value) {
-        if (basicInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            basicInfo_ != null &&
-            basicInfo_ != emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance()) {
-            getBasicInfoBuilder().mergeFrom(value);
-          } else {
-            basicInfo_ = value;
-          }
-        } else {
-          basicInfoBuilder_.mergeFrom(value);
-        }
-        if (basicInfo_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-       */
-      public Builder clearBasicInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        basicInfo_ = null;
-        if (basicInfoBuilder_ != null) {
-          basicInfoBuilder_.dispose();
-          basicInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-       */
-      public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder getBasicInfoBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetBasicInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-       */
-      public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder getBasicInfoOrBuilder() {
-        if (basicInfoBuilder_ != null) {
-          return basicInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return basicInfo_ == null ?
-              emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance() : basicInfo_;
-        }
-      }
-      /**
-       * <code>._AvatarExpeditionBasicInfo basic_info = 2;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder> 
-          internalGetBasicInfoFieldBuilder() {
-        if (basicInfoBuilder_ == null) {
-          basicInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder>(
-                  getBasicInfo(),
-                  getParentForChildren(),
-                  isClean());
-          basicInfo_ = null;
-        }
-        return basicInfoBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_AvatarExpeditionRewardInfo)
@@ -1369,10 +1369,10 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_AvatarExpeditionRewardInfo.proto\032\017Ite" +
       "mParam.proto\032 _AvatarExpeditionBasicInfo" +
-      ".proto\"\222\001\n\033_AvatarExpeditionRewardInfo\022\035" +
-      "\n\titem_list\030\016 \003(\0132\n.ItemParam\022#\n\017extra_i" +
-      "tem_list\030\017 \003(\0132\n.ItemParam\022/\n\nbasic_info" +
-      "\030\002 \001(\0132\033._AvatarExpeditionBasicInfoB\033\n\031e" +
+      ".proto\"\222\001\n\033_AvatarExpeditionRewardInfo\022/" +
+      "\n\nbasic_info\030\005 \001(\0132\033._AvatarExpeditionBa" +
+      "sicInfo\022\035\n\titem_list\030\010 \003(\0132\n.ItemParam\022#" +
+      "\n\017extra_item_list\030\016 \003(\0132\n.ItemParamB\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1386,7 +1386,7 @@ public final class AvatarExpeditionRewardInfo extends com.google.protobuf.Genera
     internal_static__AvatarExpeditionRewardInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AvatarExpeditionRewardInfo_descriptor,
-        new java.lang.String[] { "ItemList", "ExtraItemList", "BasicInfo", });
+        new java.lang.String[] { "BasicInfo", "ItemList", "ExtraItemList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AvatarExpeditionBasicInfo.getDescriptor();

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReliquaryFilterSettings.proto";
+
+// CmdId: 8727
+message SaveAvatarReliquaryFilterReq {
+  ReliquaryFilterSettings filter_settings = 2;
+}

@@ -8,10 +8,10 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.*;
 import emu.grasscutter.game.systems.ReliquaryState.*;
 import emu.grasscutter.net.packet.*;
-import emu.grasscutter.net.proto.BDIEPNMGNIBOuterClass.BDIEPNMGNIB;
-import emu.grasscutter.net.proto.BMPEMFOICKAOuterClass.BMPEMFOICKA;
+import emu.grasscutter.net.proto.SaveAvatarReliquaryFilterRspOuterClass.SaveAvatarReliquaryFilterRsp;
+import emu.grasscutter.net.proto.GetAvatarReliquaryFilterRspOuterClass.GetAvatarReliquaryFilterRsp;
 import emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq;
-import emu.grasscutter.net.proto.GKEDIBFPBOPOuterClass.GKEDIBFPBOP;
+import emu.grasscutter.net.proto.ReliquaryFilterSettingsOuterClass.ReliquaryFilterSettings;
 import emu.grasscutter.net.proto.GetGameplayRecommendationReqOuterClass.GetGameplayRecommendationReq;
 import emu.grasscutter.net.proto.GetGameplayRecommendationRspOuterClass.GetGameplayRecommendationRsp;
 import emu.grasscutter.net.proto.GetReliquaryDustReqOuterClass.GetReliquaryDustReq;
@@ -29,10 +29,10 @@ import emu.grasscutter.net.proto.GetReliquaryTransferRspOuterClass.GetReliquaryT
 import emu.grasscutter.net.proto.GetReliquaryWearCustomDataReqOuterClass.GetReliquaryWearCustomDataReq;
 import emu.grasscutter.net.proto.GetReliquaryWearCustomDataRspOuterClass.GetReliquaryWearCustomDataRsp;
 import emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam;
-import emu.grasscutter.net.proto.JAEFNNHIAPCOuterClass.JAEFNNHIAPC;
-import emu.grasscutter.net.proto.JDPEKGBJFDAOuterClass.JDPEKGBJFDA;
-import emu.grasscutter.net.proto.ONKDGOGEBIKOuterClass.ONKDGOGEBIK;
-import emu.grasscutter.net.proto.PBPOECKENDBOuterClass.PBPOECKENDB;
+import emu.grasscutter.net.proto.GetReliquaryRecommendationRspOuterClass.GetReliquaryRecommendationRsp;
+import emu.grasscutter.net.proto.SaveAvatarReliquaryFilterReqOuterClass.SaveAvatarReliquaryFilterReq;
+import emu.grasscutter.net.proto.GetAvatarReliquaryFilterReqOuterClass.GetAvatarReliquaryFilterReq;
+import emu.grasscutter.net.proto.GetReliquaryRecommendationReqOuterClass.GetReliquaryRecommendationReq;
 import emu.grasscutter.net.proto.ReliquaryFilterStateNotifyOuterClass.ReliquaryFilterStateNotify;
 import emu.grasscutter.net.proto.ReliquaryFilterStateSaveNotifyOuterClass.ReliquaryFilterStateSaveNotify;
 import emu.grasscutter.net.proto.ReliquaryReforgeDataNotifyOuterClass.ReliquaryReforgeDataNotify;
@@ -71,9 +71,9 @@ public final class ReliquarySystem {
         PacketOpcodes.SaveReliquaryWearCustomDataReq,
         PacketOpcodes.DeleteReliquaryWearCustomDataReq,
         PacketOpcodes.ReliquaryFilterStateSaveNotify,
-        PacketOpcodes.ONKDGOGEBIK,
-        PacketOpcodes.PBPOECKENDB,
-        PacketOpcodes.JDPEKGBJFDA,
+        PacketOpcodes.GetAvatarReliquaryFilterReq,
+        PacketOpcodes.GetReliquaryRecommendationReq,
+        PacketOpcodes.SaveAvatarReliquaryFilterReq,
         PacketOpcodes.GetGameplayRecommendationReq,
         PacketOpcodes.GetReliquaryDustReq,
         PacketOpcodes.GetReliquaryDustSelectReq,
@@ -143,9 +143,9 @@ public final class ReliquarySystem {
                         deleteWear(DeleteReliquaryWearCustomDataReq.parseFrom(data));
                 case PacketOpcodes.ReliquaryFilterStateSaveNotify ->
                         filter(ReliquaryFilterStateSaveNotify.parseFrom(data));
-                case PacketOpcodes.ONKDGOGEBIK -> avatarFilters(ONKDGOGEBIK.parseFrom(data));
-                case PacketOpcodes.PBPOECKENDB -> recommendation(PBPOECKENDB.parseFrom(data));
-                case PacketOpcodes.JDPEKGBJFDA -> saveAvatarFilter(JDPEKGBJFDA.parseFrom(data));
+                case PacketOpcodes.GetAvatarReliquaryFilterReq -> avatarFilters(GetAvatarReliquaryFilterReq.parseFrom(data));
+                case PacketOpcodes.GetReliquaryRecommendationReq -> recommendation(GetReliquaryRecommendationReq.parseFrom(data));
+                case PacketOpcodes.SaveAvatarReliquaryFilterReq -> saveAvatarFilter(SaveAvatarReliquaryFilterReq.parseFrom(data));
                 case PacketOpcodes.GetGameplayRecommendationReq ->
                         gameplay(GetGameplayRecommendationReq.parseFrom(data));
                 default -> throw new IllegalArgumentException("未注册的圣遗物协议");
@@ -183,9 +183,9 @@ public final class ReliquarySystem {
                             GetReliquaryWearCustomDataRsp.newBuilder();
                     case PacketOpcodes.SaveReliquaryWearCustomDataReq ->
                             SaveReliquaryWearCustomDataRsp.newBuilder();
-                    case PacketOpcodes.ONKDGOGEBIK -> BMPEMFOICKA.newBuilder();
-                    case PacketOpcodes.PBPOECKENDB -> JAEFNNHIAPC.newBuilder();
-                    case PacketOpcodes.JDPEKGBJFDA -> BDIEPNMGNIB.newBuilder();
+                    case PacketOpcodes.GetAvatarReliquaryFilterReq -> GetAvatarReliquaryFilterRsp.newBuilder();
+                    case PacketOpcodes.GetReliquaryRecommendationReq -> GetReliquaryRecommendationRsp.newBuilder();
+                    case PacketOpcodes.SaveAvatarReliquaryFilterReq -> SaveAvatarReliquaryFilterRsp.newBuilder();
                     case PacketOpcodes.GetGameplayRecommendationReq ->
                             GetGameplayRecommendationRsp.newBuilder();
                     default -> null;
@@ -222,9 +222,9 @@ public final class ReliquarySystem {
                             PacketOpcodes.GetReliquaryWearCustomDataRsp;
                     case PacketOpcodes.SaveReliquaryWearCustomDataReq ->
                             PacketOpcodes.SaveReliquaryWearCustomDataRsp;
-                    case PacketOpcodes.ONKDGOGEBIK -> PacketOpcodes.BMPEMFOICKA;
-                    case PacketOpcodes.PBPOECKENDB -> PacketOpcodes.JAEFNNHIAPC;
-                    case PacketOpcodes.JDPEKGBJFDA -> PacketOpcodes.BDIEPNMGNIB;
+                    case PacketOpcodes.GetAvatarReliquaryFilterReq -> PacketOpcodes.GetAvatarReliquaryFilterRsp;
+                    case PacketOpcodes.GetReliquaryRecommendationReq -> PacketOpcodes.GetReliquaryRecommendationRsp;
+                    case PacketOpcodes.SaveAvatarReliquaryFilterReq -> PacketOpcodes.SaveAvatarReliquaryFilterRsp;
                     case PacketOpcodes.GetGameplayRecommendationReq ->
                             PacketOpcodes.GetGameplayRecommendationRsp;
                     default -> 0;
@@ -667,8 +667,8 @@ public final class ReliquarySystem {
                                     .contains(pair.getValue()));
         var all = new HashSet<Integer>();
         allowed.mainProps.values().forEach(all::addAll);
-        validateProps(v.getMainPropTypeListList(), all);
-        validateProps(v.getAppendPropTypeListList(), allowed.appendProps);
+        validateProps(v.getPriorityAppendPropTypeListList(), all);
+        validateProps(v.getSubPriorityAppendPropTypeListList(), allowed.appendProps);
         state().wear
                 .put(key(v.getAvatarId(), v.getAvatarElementType(), v.getIndex()), Wear.from(v));
         save();
@@ -701,44 +701,44 @@ public final class ReliquarySystem {
         send(PacketOpcodes.ReliquaryFilterStateNotify, rsp.build());
     }
 
-    private void recommendation(PBPOECKENDB req) {
+    private void recommendation(GetReliquaryRecommendationReq req) {
         send(
-                PacketOpcodes.JAEFNNHIAPC,
-                JAEFNNHIAPC
+                PacketOpcodes.GetReliquaryRecommendationRsp,
+                GetReliquaryRecommendationRsp
                         .newBuilder()
                         .setAvatarId(req.getAvatarId())
                         .setElementType(req.getElementType())
                         .build());
     }
 
-    private void avatarFilters(ONKDGOGEBIK req) {
+    private void avatarFilters(GetAvatarReliquaryFilterReq req) {
         require(req.getAvatarIdListCount() <= 1024);
-        var rsp = BMPEMFOICKA.newBuilder();
+        var rsp = GetAvatarReliquaryFilterRsp.newBuilder();
         for (int id : new LinkedHashSet<>(req.getAvatarIdListList())) {
             require(player.getAvatars().getAvatarById(id) != null);
             var stored = state().avatarFilters.get(id);
             rsp.addParamList(
                     stored == null
-                            ? GKEDIBFPBOP.newBuilder().setAvatarId(id).build()
+                            ? ReliquaryFilterSettings.newBuilder().setAvatarId(id).build()
                             : stored.proto());
         }
-        send(PacketOpcodes.BMPEMFOICKA, rsp.build());
+        send(PacketOpcodes.GetAvatarReliquaryFilterRsp, rsp.build());
     }
 
-    private void saveAvatarFilter(JDPEKGBJFDA req) {
-        require(req.hasODHLHLFNLGD());
-        var data = req.getODHLHLFNLGD();
+    private void saveAvatarFilter(SaveAvatarReliquaryFilterReq req) {
+        require(req.hasFilterSettings());
+        var data = req.getFilterSettings();
         require(
                 player.getAvatars().getAvatarById(data.getAvatarId()) != null
-                        && data.getBJNFCNLFMFDCount() <= 1024
-                        && data.getKAGPLLAFPIECount() <= 5);
-        for (int id : data.getBJNFCNLFMFDList())
+                        && data.getReliquarySetIdListCount() <= 1024
+                        && data.getEquipFilterListCount() <= 5);
+        for (int id : data.getReliquarySetIdListList())
             require(GameData.getReliquarySetDataMap().containsKey(id));
         var copy = new AvatarFilter();
         copy.avatarId = data.getAvatarId();
-        copy.sets = new ArrayList<>(data.getBJNFCNLFMFDList());
+        copy.sets = new ArrayList<>(data.getReliquarySetIdListList());
         var slots = new HashSet<Integer>();
-        for (var slot : data.getKAGPLLAFPIEList()) {
+        for (var slot : data.getEquipFilterListList()) {
             require(
                     slot.getEquipType() >= 1
                             && slot.getEquipType() <= 5
@@ -746,7 +746,7 @@ public final class ReliquarySystem {
             require(slot.getAffixListCount() <= 64);
             var row = new FilterSlot();
             row.equipType = slot.getEquipType();
-            row.INLHDNOJOMN = slot.getINLHDNOJOMN();
+            row.INLHDNOJOMN = slot.getMainAffixId();
             row.affixes = new ArrayList<>(slot.getAffixListList());
             copy.slots.add(row);
         }
@@ -754,7 +754,7 @@ public final class ReliquarySystem {
             state().avatarFilters.remove(copy.avatarId);
         else state().avatarFilters.put(copy.avatarId, copy);
         save();
-        send(PacketOpcodes.BDIEPNMGNIB, BDIEPNMGNIB.getDefaultInstance());
+        send(PacketOpcodes.SaveAvatarReliquaryFilterRsp, SaveAvatarReliquaryFilterRsp.getDefaultInstance());
     }
 
     private void gameplay(GetGameplayRecommendationReq req) {

@@ -6,8 +6,8 @@ import "LunaRiteHintPointType.proto";
 import "Vector.proto";
 
 message LunaRiteHintPoint {
-  Vector pos = 3;
   uint32 index = 1;
   uint32 area_id = 2;
+  Vector pos = 3;
   LunaRiteHintPointType type = 4;
 }

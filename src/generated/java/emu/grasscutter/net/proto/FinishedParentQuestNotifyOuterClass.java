@@ -31,30 +31,34 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> 
         getParentQuestListList();
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest getParentQuestList(int index);
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     int getParentQuestListCount();
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuestOrBuilder> 
         getParentQuestListOrBuilderList();
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuestOrBuilder getParentQuestListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 26811
+   * </pre>
+   *
    * Protobuf type {@code FinishedParentQuestNotify}
    */
   public static final class FinishedParentQuestNotify extends
@@ -97,18 +101,18 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
               emu.grasscutter.net.proto.FinishedParentQuestNotifyOuterClass.FinishedParentQuestNotify.class, emu.grasscutter.net.proto.FinishedParentQuestNotifyOuterClass.FinishedParentQuestNotify.Builder.class);
     }
 
-    public static final int PARENT_QUEST_LIST_FIELD_NUMBER = 9;
+    public static final int PARENT_QUEST_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> parentQuestList_;
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> getParentQuestListList() {
       return parentQuestList_;
     }
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuestOrBuilder> 
@@ -116,21 +120,21 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
       return parentQuestList_;
     }
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     @java.lang.Override
     public int getParentQuestListCount() {
       return parentQuestList_.size();
     }
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest getParentQuestList(int index) {
       return parentQuestList_.get(index);
     }
     /**
-     * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+     * <code>repeated .ParentQuest parent_quest_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuestOrBuilder getParentQuestListOrBuilder(
@@ -153,7 +157,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < parentQuestList_.size(); i++) {
-        output.writeMessage(9, parentQuestList_.get(i));
+        output.writeMessage(13, parentQuestList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26811
+     * </pre>
+     *
      * Protobuf type {@code FinishedParentQuestNotify}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 74: {
+              case 106: {
                 emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.parser(),
@@ -469,7 +477,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
                   parentQuestListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 74
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
           emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest, emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.Builder, emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuestOrBuilder> parentQuestListBuilder_;
 
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> getParentQuestListList() {
         if (parentQuestListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public int getParentQuestListCount() {
         if (parentQuestListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest getParentQuestList(int index) {
         if (parentQuestListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public Builder setParentQuestList(
           int index, emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest value) {
@@ -545,7 +553,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public Builder setParentQuestList(
           int index, emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public Builder addParentQuestList(emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest value) {
         if (parentQuestListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public Builder addParentQuestList(
           int index, emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest value) {
@@ -588,7 +596,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public Builder addParentQuestList(
           emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public Builder addParentQuestList(
           int index, emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public Builder addAllParentQuestList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest> values) {
@@ -631,7 +639,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public Builder clearParentQuestList() {
         if (parentQuestListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public Builder removeParentQuestList(int index) {
         if (parentQuestListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.Builder getParentQuestListBuilder(
           int index) {
         return internalGetParentQuestListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuestOrBuilder getParentQuestListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuestOrBuilder> 
            getParentQuestListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.Builder addParentQuestListBuilder() {
         return internalGetParentQuestListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.getDefaultInstance());
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.Builder addParentQuestListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.getDefaultInstance());
       }
       /**
-       * <code>repeated .ParentQuest parent_quest_list = 9;</code>
+       * <code>repeated .ParentQuest parent_quest_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ParentQuestOuterClass.ParentQuest.Builder> 
            getParentQuestListBuilderList() {
@@ -788,7 +796,7 @@ public final class FinishedParentQuestNotifyOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037FinishedParentQuestNotify.proto\032\021Paren" +
       "tQuest.proto\"D\n\031FinishedParentQuestNotif" +
-      "y\022\'\n\021parent_quest_list\030\t \003(\0132\014.ParentQue" +
+      "y\022\'\n\021parent_quest_list\030\r \003(\0132\014.ParentQue" +
       "stB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

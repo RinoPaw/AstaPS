@@ -1,0 +1,197 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AAMGMLOHGCF.proto";
+import "AANNGLDLPNM.proto";
+import "ABJJBJAHPNI.proto";
+import "AHNOMBHKCGN.proto";
+import "AJEFCBPADLG.proto";
+import "AKEAGFFMFHC.proto";
+import "BBMDMPMBFGE.proto";
+import "BFMKFDOAGHB.proto";
+import "BGILOGFDGKB.proto";
+import "BGODIKIFNIJ.proto";
+import "BIBALEMPFIG.proto";
+import "BJCLLJHONBO.proto";
+import "BeyondLocalUiComponentData.proto";
+import "CEICDHNJPDK.proto";
+import "CEIKEPEMMKK.proto";
+import "CFFLGPNFMAL.proto";
+import "CGEMCMPNJIC.proto";
+import "CIHECFCGDDM.proto";
+import "CLEBHDOEEPJ.proto";
+import "ClassicModeSkillButtonComp.proto";
+import "DFNKCBPODPO.proto";
+import "EBFELMEKPEH.proto";
+import "ECFKNAIEPIF.proto";
+import "ECNGJMINOPL.proto";
+import "EHGBGFJFHIE.proto";
+import "EHLOLMIELDP.proto";
+import "EIBIHHCIJFB.proto";
+import "ENHBNPOMPGO.proto";
+import "EPHCKBMECJI.proto";
+import "FHFABNIBFIO.proto";
+import "FHNICNJGBKB.proto";
+import "FJPMLFONIAI.proto";
+import "FNDCGJFPHLN.proto";
+import "GABMKPKGGNC.proto";
+import "GAJGPBPNAGO.proto";
+import "GANBAGMPPMI.proto";
+import "GGKMENIEBFB.proto";
+import "GGLNFIJKEIL.proto";
+import "GNBPGOGNJLL.proto";
+import "HAIDOHKIJFF.proto";
+import "HGEGBLLMINL.proto";
+import "HGIPMPOCBHH.proto";
+import "IFFJOMMCBOO.proto";
+import "IJNDIMJAJAA.proto";
+import "ILMGBLOCEGJ.proto";
+import "ILPOFCFJBCB.proto";
+import "IOIOLHFBHHN.proto";
+import "IOJDHEJLBKA.proto";
+import "IOLBBEBEIPF.proto";
+import "JDNKKPJDDPG.proto";
+import "JGDDPHIEILD.proto";
+import "JJEIFOKCMHG.proto";
+import "KAAPCJPDAJB.proto";
+import "KBEINMJEOJK.proto";
+import "KDAHHPMFEMF.proto";
+import "KEFFGMIPLLA.proto";
+import "KKCPLFEPLCB.proto";
+import "KNGFGJDNMHH.proto";
+import "LDMJGPMIKIM.proto";
+import "LFCIOHPHLGL.proto";
+import "LIMNCJHMJCD.proto";
+import "LJHDDLPEIJB.proto";
+import "LNAEJJICCBN.proto";
+import "LNNDGGOFCIA.proto";
+import "LPCABIEEEJP.proto";
+import "MFGKMAFCPPA.proto";
+import "MKMANHIEBEH.proto";
+import "MLIKDHGJALL.proto";
+import "MLPGIBBDKND.proto";
+import "MMCBOMMKHHK.proto";
+import "NKICELKGKGC.proto";
+import "NLPBPAEGGOL.proto";
+import "NOHJAELENNP.proto";
+import "NPLKHKFPBLH.proto";
+import "OAGOMNCNAFM.proto";
+import "ONGMHNAAOBG.proto";
+import "ONJELKMEKKI.proto";
+import "OptionSelectorItemComp.proto";
+import "PAKCKCMOFPI.proto";
+import "PIIEDBJDENB.proto";
+import "PIOJNMBEABN.proto";
+import "PKIGBCNLEIO.proto";
+import "TextFrameComp.proto";
+
+message _UiStaticComp {
+  message ActiveControlComp {
+    int32 POOHOICPPIH = 501;
+    oneof detail {
+      IOJDHEJLBKA player_hp = 11;
+      PKIGBCNLEIO skill_area = 12;
+      ECNGJMINOPL team_and_faction = 13;
+      EHGBGFJFHIE mini_map = 14;
+      GAJGPBPNAGO none_intrinsic_ui = 15;
+      NPLKHKFPBLH basic_active_control = 16;
+      KKCPLFEPLCB client_ui = 17;
+      BGILOGFDGKB function_button_area = 18;
+    }
+  }
+  message BasicInfoComp {
+    string node_name = 501;
+  }
+  message IntrinsicComp {
+    int32 EMILMKJAMDL = 501;
+  }
+  message TransformComp {
+    int32 LEABHNCCEOG = 501;
+    oneof detail {
+      ILMGBLOCEGJ read_transform_comp = 11;
+      AAMGMLOHGCF edit_transform_comp = 12;
+    }
+  }
+  int32 GNALLHDKEMM = 501;
+  int32 EKIEKHDPBNH = 502;
+  repeated BeyondLocalUiComponentData component_data_list = 503;
+  oneof detail {
+    _UiStaticComp.TransformComp transform_comp = 11;
+    _UiStaticComp.BasicInfoComp basic_info_comp = 12;
+    _UiStaticComp.IntrinsicComp intrinsic_comp = 13;
+    _UiStaticComp.ActiveControlComp active_control_comp = 14;
+    FJPMLFONIAI skill_setting_comp = 15;
+    MKMANHIEBEH faction_setting_comp = 16;
+    EIBIHHCIJFB skill_button_comp = 17;
+    LFCIOHPHLGL popup_window_comp = 18;
+    TextFrameComp text_frame_comp = 19;
+    MLPGIBBDKND progress_bar_comp = 20;
+    LNAEJJICCBN timer_comp = 21;
+    KDAHHPMFEMF score_board_comp = 22;
+    IOIOLHFBHHN option_selector_comp = 23;
+    OptionSelectorItemComp option_selector_item_comp = 24;
+    JGDDPHIEILD option_selector_unkown_item_comp = 25;
+    FHNICNJGBKB option_selector_item_lib_comp = 26;
+    GGKMENIEBFB minimap_setting_comp = 27;
+    ONGMHNAAOBG item_slot_comp = 28;
+    ClassicModeSkillButtonComp classic_mode_skill_button_comp = 29;
+    KEFFGMIPLLA joypad_navigation_comp = 30;
+    AKEAGFFMFHC image_comp = 31;
+    JJEIFOKCMHG effect_comp = 32;
+    KNGFGJDNMHH window_frame_outer_comp = 33;
+    CEICDHNJPDK window_frame_value_comp = 34;
+    ECFKNAIEPIF window_frame_back_ground_comp = 35;
+    MFGKMAFCPPA window_frame_container_main_comp = 36;
+    LNNDGGOFCIA window_frame_container_single_comp = 37;
+    CGEMCMPNJIC text_sprite_frame_comp = 38;
+    LPCABIEEEJP window_frame_tab_base_comp = 39;
+    MMCBOMMKHHK window_frame_tab_item_list_comp = 40;
+    KAAPCJPDAJB window_frame_tab_interact_comp = 41;
+    GABMKPKGGNC window_frame_tab_style_comp = 42;
+    EBFELMEKPEH custom_button_style_comp = 43;
+    ENHBNPOMPGO custom_button_feature_comp = 44;
+    AHNOMBHKCGN graphic_cast_region_comp = 45;
+    CFFLGPNFMAL mask_comp = 46;
+    CEIKEPEMMKK window_frame_tab_style_list_comp = 47;
+    MLIKDHGJALL screen_effect_comp = 48;
+    EPHCKBMECJI window_frame_drag_list_base_comp = 49;
+    GGLNFIJKEIL custom_toggle_style_comp = 50;
+    JDNKKPJDDPG custom_toggle_feature_comp = 51;
+    AANNGLDLPNM window_frame_container_close_button_comp = 52;
+    GANBAGMPPMI window_frame_special_list_listener_comp = 53;
+    BJCLLJHONBO window_frame_special_container_visibility_comp = 54;
+    FNDCGJFPHLN window_frame_special_widget_visibility_comp = 55;
+    HGIPMPOCBHH window_frame_drag_text_frame_comp = 56;
+    BBMDMPMBFGE progress_bar_style_comp = 57;
+    PIOJNMBEABN progress_bar_feature_comp = 58;
+    HGEGBLLMINL window_frame_toggle_container_visibility_comp = 59;
+    FHFABNIBFIO window_frame_toggle_widget_visibility_comp = 60;
+    OAGOMNCNAFM special_number_comp = 61;
+    CIHECFCGDDM buff_list_comp = 62;
+    BGODIKIFNIJ msg_queue_base_comp = 63;
+    ILPOFCFJBCB msg_queue_style_list_comp = 64;
+    GNBPGOGNJLL msg_queue_value_comp = 65;
+    NLPBPAEGGOL msg_queue_item_list_comp = 66;
+    CLEBHDOEEPJ buff_list_style_comp = 67;
+    LDMJGPMIKIM buff_list_layout_comp = 68;
+    DFNKCBPODPO buff_list_value_comp = 69;
+    ONJELKMEKKI buff_list_item_list_comp = 70;
+    PAKCKCMOFPI creator_subscribe_comp = 71;
+    BIBALEMPFIG client_uiroot_comp = 72;
+    IFFJOMMCBOO client_uinode_comp = 73;
+    HAIDOHKIJFF client_uitext_comp = 74;
+    LJHDDLPEIJB client_uievent_handler_comp = 75;
+    IOLBBEBEIPF client_uiprototype_reference_comp = 76;
+    IJNDIMJAJAA client_uijoypad_nav_comp = 77;
+    BFMKFDOAGHB client_uipanel_comp = 78;
+    ABJJBJAHPNI client_uigrid_scroller_comp = 79;
+    NOHJAELENNP client_uiencapsulated_button_comp = 80;
+    LIMNCJHMJCD client_uidrag_text_comp = 81;
+    KBEINMJEOJK client_uibutton_hint_comp = 82;
+    PIIEDBJDENB client_uiimage_comp = 83;
+    NKICELKGKGC client_uimask_comp = 84;
+    EHLOLMIELDP client_uieffect_comp = 85;
+    AJEFCBPADLG client_uiscreen_effect_comp = 86;
+  }
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message IslandPartyRaftInfoNotify {
+  uint32 OJJPONGLNBJ = 1;
+  uint32 AKFNJLLCCML = 2;
+  uint32 point_id = 3;
+  uint32 coin = 4;
+}

@@ -31,10 +31,10 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 ILDGIBDFIBD = 1;</code>
-     * @return The iLDGIBDFIBD.
+     * <code>uint32 FDEDDKDABOA = 1;</code>
+     * @return The fDEDDKDABOA.
      */
-    int getILDGIBDFIBD();
+    int getFDEDDKDABOA();
   }
   /**
    * Protobuf type {@code ScanEntityComp}
@@ -78,15 +78,15 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.class, emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.Builder.class);
     }
 
-    public static final int ILDGIBDFIBD_FIELD_NUMBER = 1;
-    private int iLDGIBDFIBD_ = 0;
+    public static final int FDEDDKDABOA_FIELD_NUMBER = 1;
+    private int fDEDDKDABOA_ = 0;
     /**
-     * <code>uint32 ILDGIBDFIBD = 1;</code>
-     * @return The iLDGIBDFIBD.
+     * <code>uint32 FDEDDKDABOA = 1;</code>
+     * @return The fDEDDKDABOA.
      */
     @java.lang.Override
-    public int getILDGIBDFIBD() {
-      return iLDGIBDFIBD_;
+    public int getFDEDDKDABOA() {
+      return fDEDDKDABOA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (iLDGIBDFIBD_ != 0) {
-        output.writeUInt32(1, iLDGIBDFIBD_);
+      if (fDEDDKDABOA_ != 0) {
+        output.writeUInt32(1, fDEDDKDABOA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iLDGIBDFIBD_ != 0) {
+      if (fDEDDKDABOA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, iLDGIBDFIBD_);
+          .computeUInt32Size(1, fDEDDKDABOA_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp other = (emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp) obj;
 
-      if (getILDGIBDFIBD()
-          != other.getILDGIBDFIBD()) return false;
+      if (getFDEDDKDABOA()
+          != other.getFDEDDKDABOA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ILDGIBDFIBD_FIELD_NUMBER;
-      hash = (53 * hash) + getILDGIBDFIBD();
+      hash = (37 * hash) + FDEDDKDABOA_FIELD_NUMBER;
+      hash = (53 * hash) + getFDEDDKDABOA();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iLDGIBDFIBD_ = 0;
+        fDEDDKDABOA_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.iLDGIBDFIBD_ = iLDGIBDFIBD_;
+          result.fDEDDKDABOA_ = fDEDDKDABOA_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp other) {
         if (other == emu.grasscutter.net.proto.ScanEntityCompOuterClass.ScanEntityComp.getDefaultInstance()) return this;
-        if (other.getILDGIBDFIBD() != 0) {
-          setILDGIBDFIBD(other.getILDGIBDFIBD());
+        if (other.getFDEDDKDABOA() != 0) {
+          setFDEDDKDABOA(other.getFDEDDKDABOA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -363,7 +363,7 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
                 done = true;
                 break;
               case 8: {
-                iLDGIBDFIBD_ = input.readUInt32();
+                fDEDDKDABOA_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
@@ -384,34 +384,34 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private int iLDGIBDFIBD_ ;
+      private int fDEDDKDABOA_ ;
       /**
-       * <code>uint32 ILDGIBDFIBD = 1;</code>
-       * @return The iLDGIBDFIBD.
+       * <code>uint32 FDEDDKDABOA = 1;</code>
+       * @return The fDEDDKDABOA.
        */
       @java.lang.Override
-      public int getILDGIBDFIBD() {
-        return iLDGIBDFIBD_;
+      public int getFDEDDKDABOA() {
+        return fDEDDKDABOA_;
       }
       /**
-       * <code>uint32 ILDGIBDFIBD = 1;</code>
-       * @param value The iLDGIBDFIBD to set.
+       * <code>uint32 FDEDDKDABOA = 1;</code>
+       * @param value The fDEDDKDABOA to set.
        * @return This builder for chaining.
        */
-      public Builder setILDGIBDFIBD(int value) {
+      public Builder setFDEDDKDABOA(int value) {
 
-        iLDGIBDFIBD_ = value;
+        fDEDDKDABOA_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 ILDGIBDFIBD = 1;</code>
+       * <code>uint32 FDEDDKDABOA = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearILDGIBDFIBD() {
+      public Builder clearFDEDDKDABOA() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        iLDGIBDFIBD_ = 0;
+        fDEDDKDABOA_ = 0;
         onChanged();
         return this;
       }
@@ -482,7 +482,7 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024ScanEntityComp.proto\"%\n\016ScanEntityComp" +
-      "\022\023\n\013ILDGIBDFIBD\030\001 \001(\rB\033\n\031emu.grasscutter" +
+      "\022\023\n\013FDEDDKDABOA\030\001 \001(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -494,7 +494,7 @@ public final class ScanEntityCompOuterClass extends com.google.protobuf.Generate
     internal_static_ScanEntityComp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ScanEntityComp_descriptor,
-        new java.lang.String[] { "ILDGIBDFIBD", });
+        new java.lang.String[] { "FDEDDKDABOA", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

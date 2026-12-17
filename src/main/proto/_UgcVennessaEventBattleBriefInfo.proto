@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+message _UgcVennessaEventBattleBriefInfo {
+  uint32 GNCMNJLHNLJ = 8;
+  uint32 LKIBHMKOHND = 11;
+  uint32 level_id = 13;
+  repeated Uint32Pair HCAEJHFJAOK = 14;
+}

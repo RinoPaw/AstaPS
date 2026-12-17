@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "IHDPPHMNAGJ.proto";
+import "IKGFAMIGMIL.proto";
+import "KEICNMJCLDC.proto";
+
+message DPFDAOMNNAM {
+  bool POJHLHGBKMG = 1;
+  uint32 level = 3;
+  bool ALEMONLCGFG = 9;
+  repeated IKGFAMIGMIL EJFHHEGIHLF = 10;
+  KEICNMJCLDC HFCDONPDMCE = 11;
+  uint32 HGIGDIMEHPE = 12;
+  repeated IHDPPHMNAGJ HLKKDKLKENE = 13;
+}

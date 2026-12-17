@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message WindFieldGalleryChallengeInfoNotify {
+  bool is_start = 1;
+  bool is_success = 2;
+  uint32 KEGMMEBNPEG = 3;
+  uint32 CJBEDIOCCNO = 4;
+  uint32 DEKMCFLGHOP = 5;
+  uint32 LCJOPJMFCFK = 6;
+  uint32 PKMAGKFGCOI = 7;
+}

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_SceneGalleryFungusFighterV3InfoOuterClass";
+
+import "KLHBFEEAAJF.proto";
+
+message _SceneGalleryFungusFighterV3Info {
+  uint32 EOIMHBOMGLO = 1;
+  uint32 KIIHHEELFCE = 2;
+  repeated KLHBFEEAAJF KGFEPBOEOFF = 3;
+  float NOFGGHELNLH = 4;
+  uint64 NMFIIILPEIN = 5;
+  string transaction = 6;
+  uint32 PKAGCPCEEPD = 7;
+  uint32 EOFOKNMABLN = 8;
+  uint32 HFHKLAMNBEG = 9;
+}

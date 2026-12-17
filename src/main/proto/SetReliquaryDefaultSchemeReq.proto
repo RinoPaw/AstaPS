@@ -1,8 +1,9 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-
+// CmdId: 27611
 message SetReliquaryDefaultSchemeReq {
-  bool is_open = 1;
-  uint32 reliquary_set_id = 7;
+  uint32 reliquary_set_id = 9;
+  bool is_open = 14;
 }

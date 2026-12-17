@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message EvtRushMoveInfo {
+  Vector pos = 3;
+  int32 state_name_hash = 5;
+  Vector HGGCCGCFNHM = 7;
+  Vector velocity = 10;
+  float time_range = 11;
+  int32 face_angle_compact = 12;
+  Vector JFCJFNFPOOF = 14;
+  uint32 entity_id = 15;
+}

@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _MonsterChessPveLevelInfo {
+  repeated uint32 unit_id_list = 1;
+  uint32 difficulty_id = 2;
+  uint32 cur_round = 3;
+  uint32 last_completed_sub_stage_index = 5;
+  repeated uint32 rank_special_unit_id_list = 6;
+  repeated uint32 special_unit_id_list = 8;
+  repeated uint32 rank_unit_id_list = 10;
+  uint32 player_win_count = 11;
+  bool can_resume = 14;
+  uint32 rank_win_streak = 15;
+}

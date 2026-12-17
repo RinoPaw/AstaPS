@@ -1,10 +1,11 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_Mvm2PveSettleInfoOuterClass";
 
 message _Mvm2PveSettleInfo {
-  uint32 use_time = 7;
+  uint32 progress = 3;
   bool is_new_record = 6;
-  uint32 level_id = 15;
-  uint32 progress = 2;
+  uint32 use_time = 8;
+  uint32 level_id = 9;
 }

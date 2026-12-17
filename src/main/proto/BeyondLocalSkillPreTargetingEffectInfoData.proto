@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalSkillPreTargetingEffectContainerData.proto";
+import "BeyondLocalSkillPreTargetingMaxRangeEffectData.proto";
+
+message BeyondLocalSkillPreTargetingEffectInfoData {
+  BeyondLocalSkillPreTargetingMaxRangeEffectData max_range_effect = 501;
+  BeyondLocalSkillPreTargetingEffectContainerData effect_container = 502;
+}

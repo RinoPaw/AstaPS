@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_HuntingV2FailNotifyOuterClass";
+
+import "_HuntingV2FailReason.proto";
+
+// CmdId: 4269
+message _HuntingV2FailNotify {
+  uint32 monster_config_id = 1;
+  uint32 _hunting_region_id = 2;
+  _HuntingV2FailReason reason = 12;
+}

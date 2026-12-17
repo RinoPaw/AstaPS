@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message GCGMsgWaitingListChange {
+  uint32 controller_id = 1;
+  uint32 cur_index = 4;
+}

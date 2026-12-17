@@ -31,16 +31,16 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 param = 2;</code>
-     * @return The param.
-     */
-    int getParam();
-
-    /**
      * <code>uint32 object_id = 1;</code>
      * @return The objectId.
      */
     int getObjectId();
+
+    /**
+     * <code>uint32 param = 2;</code>
+     * @return The param.
+     */
+    int getParam();
 
     /**
      * <code>uint32 finish_time = 3;</code>
@@ -90,17 +90,6 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
               emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.class, emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.Builder.class);
     }
 
-    public static final int PARAM_FIELD_NUMBER = 2;
-    private int param_ = 0;
-    /**
-     * <code>uint32 param = 2;</code>
-     * @return The param.
-     */
-    @java.lang.Override
-    public int getParam() {
-      return param_;
-    }
-
     public static final int OBJECT_ID_FIELD_NUMBER = 1;
     private int objectId_ = 0;
     /**
@@ -110,6 +99,17 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
     @java.lang.Override
     public int getObjectId() {
       return objectId_;
+    }
+
+    public static final int PARAM_FIELD_NUMBER = 2;
+    private int param_ = 0;
+    /**
+     * <code>uint32 param = 2;</code>
+     * @return The param.
+     */
+    @java.lang.Override
+    public int getParam() {
+      return param_;
     }
 
     public static final int FINISH_TIME_FIELD_NUMBER = 3;
@@ -186,10 +186,10 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
       }
       emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo other = (emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo) obj;
 
-      if (getParam()
-          != other.getParam()) return false;
       if (getObjectId()
           != other.getObjectId()) return false;
+      if (getParam()
+          != other.getParam()) return false;
       if (getFinishTime()
           != other.getFinishTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +203,10 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PARAM_FIELD_NUMBER;
-      hash = (53 * hash) + getParam();
       hash = (37 * hash) + OBJECT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getObjectId();
+      hash = (37 * hash) + PARAM_FIELD_NUMBER;
+      hash = (53 * hash) + getParam();
       hash = (37 * hash) + FINISH_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getFinishTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -340,8 +340,8 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        param_ = 0;
         objectId_ = 0;
+        param_ = 0;
         finishTime_ = 0;
         return this;
       }
@@ -377,10 +377,10 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
       private void buildPartial0(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.param_ = param_;
+          result.objectId_ = objectId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.objectId_ = objectId_;
+          result.param_ = param_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.finishTime_ = finishTime_;
@@ -399,11 +399,11 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo other) {
         if (other == emu.grasscutter.net.proto.GravenInnocencePhotoObjectInfoOuterClass.GravenInnocencePhotoObjectInfo.getDefaultInstance()) return this;
-        if (other.getParam() != 0) {
-          setParam(other.getParam());
-        }
         if (other.getObjectId() != 0) {
           setObjectId(other.getObjectId());
+        }
+        if (other.getParam() != 0) {
+          setParam(other.getParam());
         }
         if (other.getFinishTime() != 0) {
           setFinishTime(other.getFinishTime());
@@ -434,12 +434,12 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
                 break;
               case 8: {
                 objectId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 param_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -464,38 +464,6 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
       }
       private int bitField0_;
 
-      private int param_ ;
-      /**
-       * <code>uint32 param = 2;</code>
-       * @return The param.
-       */
-      @java.lang.Override
-      public int getParam() {
-        return param_;
-      }
-      /**
-       * <code>uint32 param = 2;</code>
-       * @param value The param to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParam(int value) {
-
-        param_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 param = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParam() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        param_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int objectId_ ;
       /**
        * <code>uint32 object_id = 1;</code>
@@ -513,7 +481,7 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
       public Builder setObjectId(int value) {
 
         objectId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -522,8 +490,40 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
        * @return This builder for chaining.
        */
       public Builder clearObjectId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         objectId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int param_ ;
+      /**
+       * <code>uint32 param = 2;</code>
+       * @return The param.
+       */
+      @java.lang.Override
+      public int getParam() {
+        return param_;
+      }
+      /**
+       * <code>uint32 param = 2;</code>
+       * @param value The param to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParam(int value) {
+
+        param_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 param = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParam() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        param_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +626,8 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
   static {
     java.lang.String[] descriptorData = {
       "\n$GravenInnocencePhotoObjectInfo.proto\"W" +
-      "\n\036GravenInnocencePhotoObjectInfo\022\r\n\005para" +
-      "m\030\002 \001(\r\022\021\n\tobject_id\030\001 \001(\r\022\023\n\013finish_tim" +
+      "\n\036GravenInnocencePhotoObjectInfo\022\021\n\tobje" +
+      "ct_id\030\001 \001(\r\022\r\n\005param\030\002 \001(\r\022\023\n\013finish_tim" +
       "e\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
@@ -640,7 +640,7 @@ public final class GravenInnocencePhotoObjectInfoOuterClass extends com.google.p
     internal_static_GravenInnocencePhotoObjectInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GravenInnocencePhotoObjectInfo_descriptor,
-        new java.lang.String[] { "Param", "ObjectId", "FinishTime", });
+        new java.lang.String[] { "ObjectId", "Param", "FinishTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

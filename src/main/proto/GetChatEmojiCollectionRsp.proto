@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ChatEmojiCollectionData.proto";
 
+// CmdId: 27789
 message GetChatEmojiCollectionRsp {
-  ChatEmojiCollectionData chat_emoji_collection_data = 14;
-  int32 retcode = 2;
+  int32 retcode = 3;
+  ChatEmojiCollectionData chat_emoji_collection_data = 7;
 }

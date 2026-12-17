@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondDungeonInfo {
+  uint64 dungeon_guid = 1;
+  uint32 version = 2;
+  bool MINIHJILNDL = 3;
+}

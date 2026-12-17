@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondSeasonPhase.proto";
+
+// CmdId: 1553
+message _BeyondSeasonNotify {
+  _BeyondSeasonPhase _season_phase = 1;
+  uint32 NCAJGIKMKKI = 5;
+  uint32 JOEOBGFLGNJ = 7;
+  uint32 JAHMMIBPDGF = 14;
+}

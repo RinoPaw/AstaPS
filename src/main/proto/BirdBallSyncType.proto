@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BirdBallSyncType {
+  BirdBallSyncType_NONE = 0;
+  BirdBallSyncType_SNAP_SHOT = 1;
+  BirdBallSyncType_INIT = 2;
+  BirdBallSyncType_BALL_SCORE = 3;
+  BirdBallSyncType_SHOOT = 4;
+  BirdBallSyncType_EFFECT = 5;
+}

@@ -2,10 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "HKGHMIFOALH.proto";
-import "PIPGMGPIKIP.proto";
+import "CBOBMGPNCOH.proto";
+import "EIDDECKMGDJ.proto";
 
 message _CatcafeDetailInfo {
-  repeated HKGHMIFOALH FIOPDPIHANO = 20000;
-  repeated PIPGMGPIKIP EBPDFPJCIGE = 20001;
+  repeated CBOBMGPNCOH MEFNLPBBKKH = 6;
+  repeated EIDDECKMGDJ CAPJPLAFFME = 13;
 }

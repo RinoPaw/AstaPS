@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CNOGDPCKPGM.proto";
+
+// CmdId: 1455
+message GCGPickRoundInfoUpdateNotify {
+  CNOGDPCKPGM HOBBKNOFBMA = 6;
+}

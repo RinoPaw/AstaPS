@@ -31,75 +31,66 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+     * <code>uint32 id = 1;</code>
+     * @return The id.
      */
-    int getTempVarMapCount();
+    int getId();
+
     /**
-     * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+     * <code>.MainCoop.Status status = 3;</code>
+     * @return The enum numeric value on the wire for status.
      */
-    boolean containsTempVarMap(
+    int getStatusValue();
+    /**
+     * <code>.MainCoop.Status status = 3;</code>
+     * @return The status.
+     */
+    emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status getStatus();
+
+    /**
+     * <code>uint32 self_confidence = 8;</code>
+     * @return The selfConfidence.
+     */
+    int getSelfConfidence();
+
+    /**
+     * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
+     */
+    int getMEOOHLFJNAACount();
+    /**
+     * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
+     */
+    boolean containsMEOOHLFJNAA(
         int key);
     /**
-     * Use {@link #getTempVarMapMap()} instead.
+     * Use {@link #getMEOOHLFJNAAMap()} instead.
      */
     @java.lang.Deprecated
     java.util.Map<java.lang.Integer, java.lang.Integer>
-    getTempVarMap();
+    getMEOOHLFJNAA();
     /**
-     * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+     * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
-    getTempVarMapMap();
+    getMEOOHLFJNAAMap();
     /**
-     * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+     * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
      */
-    int getTempVarMapOrDefault(
+    int getMEOOHLFJNAAOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+     * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
      */
-    int getTempVarMapOrThrow(
+    int getMEOOHLFJNAAOrThrow(
         int key);
 
     /**
-     * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
-     */
-    int getNormalVarMapCount();
-    /**
-     * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
-     */
-    boolean containsNormalVarMap(
-        int key);
-    /**
-     * Use {@link #getNormalVarMapMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getNormalVarMap();
-    /**
-     * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getNormalVarMapMap();
-    /**
-     * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
-     */
-    int getNormalVarMapOrDefault(
-        int key,
-        int defaultValue);
-    /**
-     * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
-     */
-    int getNormalVarMapOrThrow(
-        int key);
-
-    /**
-     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
      */
     int getSeenEndingMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
      */
     boolean containsSeenEndingMap(
         int key);
@@ -110,61 +101,70 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSeenEndingMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSeenEndingMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
      */
     int getSeenEndingMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
      */
     int getSeenEndingMapOrThrow(
         int key);
 
     /**
-     * <code>repeated uint32 save_point_id_list = 1;</code>
+     * <code>repeated uint32 save_point_id_list = 14;</code>
      * @return A list containing the savePointIdList.
      */
     java.util.List<java.lang.Integer> getSavePointIdListList();
     /**
-     * <code>repeated uint32 save_point_id_list = 1;</code>
+     * <code>repeated uint32 save_point_id_list = 14;</code>
      * @return The count of savePointIdList.
      */
     int getSavePointIdListCount();
     /**
-     * <code>repeated uint32 save_point_id_list = 1;</code>
+     * <code>repeated uint32 save_point_id_list = 14;</code>
      * @param index The index of the element to return.
      * @return The savePointIdList at the given index.
      */
     int getSavePointIdList(int index);
 
     /**
-     * <code>uint32 self_confidence = 4;</code>
-     * @return The selfConfidence.
+     * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
      */
-    int getSelfConfidence();
-
+    int getIBDNJDLLCKDCount();
     /**
-     * <code>uint32 id = 9;</code>
-     * @return The id.
+     * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
      */
-    int getId();
-
+    boolean containsIBDNJDLLCKD(
+        int key);
     /**
-     * <code>.MainCoop.Status status = 13;</code>
-     * @return The enum numeric value on the wire for status.
+     * Use {@link #getIBDNJDLLCKDMap()} instead.
      */
-    int getStatusValue();
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getIBDNJDLLCKD();
     /**
-     * <code>.MainCoop.Status status = 13;</code>
-     * @return The status.
+     * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
      */
-    emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status getStatus();
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getIBDNJDLLCKDMap();
+    /**
+     * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
+     */
+    int getIBDNJDLLCKDOrDefault(
+        int key,
+        int defaultValue);
+    /**
+     * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
+     */
+    int getIBDNJDLLCKDOrThrow(
+        int key);
   }
   /**
    * Protobuf type {@code MainCoop}
@@ -188,8 +188,8 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       super(builder);
     }
     private MainCoop() {
-      savePointIdList_ = emptyIntList();
       status_ = 0;
+      savePointIdList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -207,12 +207,12 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 20000:
-          return internalGetTempVarMap();
-        case 20001:
-          return internalGetNormalVarMap();
-        case 8:
+        case 12:
+          return internalGetMEOOHLFJNAA();
+        case 13:
           return internalGetSeenEndingMap();
+        case 15:
+          return internalGetIBDNJDLLCKD();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -352,13 +352,53 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       // @@protoc_insertion_point(enum_scope:MainCoop.Status)
     }
 
-    public static final int TEMP_VAR_MAP_FIELD_NUMBER = 20000;
-    private static final class TempVarMapDefaultEntryHolder {
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
+    /**
+     * <code>uint32 id = 1;</code>
+     * @return The id.
+     */
+    @java.lang.Override
+    public int getId() {
+      return id_;
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 3;
+    private int status_ = 0;
+    /**
+     * <code>.MainCoop.Status status = 3;</code>
+     * @return The enum numeric value on the wire for status.
+     */
+    @java.lang.Override public int getStatusValue() {
+      return status_;
+    }
+    /**
+     * <code>.MainCoop.Status status = 3;</code>
+     * @return The status.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status getStatus() {
+      emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status result = emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.forNumber(status_);
+      return result == null ? emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.UNRECOGNIZED : result;
+    }
+
+    public static final int SELF_CONFIDENCE_FIELD_NUMBER = 8;
+    private int selfConfidence_ = 0;
+    /**
+     * <code>uint32 self_confidence = 8;</code>
+     * @return The selfConfidence.
+     */
+    @java.lang.Override
+    public int getSelfConfidence() {
+      return selfConfidence_;
+    }
+
+    public static final int MEOOHLFJNAA_FIELD_NUMBER = 12;
+    private static final class MEOOHLFJNAADefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
               com.google.protobuf.MapEntry
               .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.MainCoopOuterClass.internal_static_MainCoop_TempVarMapEntry_descriptor, 
+                  emu.grasscutter.net.proto.MainCoopOuterClass.internal_static_MainCoop_MEOOHLFJNAAEntry_descriptor, 
                   com.google.protobuf.WireFormat.FieldType.UINT32,
                   0,
                   com.google.protobuf.WireFormat.FieldType.INT32,
@@ -366,147 +406,70 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
     }
     @SuppressWarnings("serial")
     private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> tempVarMap_;
+        java.lang.Integer, java.lang.Integer> mEOOHLFJNAA_;
     private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetTempVarMap() {
-      if (tempVarMap_ == null) {
+    internalGetMEOOHLFJNAA() {
+      if (mEOOHLFJNAA_ == null) {
         return com.google.protobuf.MapField.emptyMapField(
-            TempVarMapDefaultEntryHolder.defaultEntry);
+            MEOOHLFJNAADefaultEntryHolder.defaultEntry);
       }
-      return tempVarMap_;
+      return mEOOHLFJNAA_;
     }
-    public int getTempVarMapCount() {
-      return internalGetTempVarMap().getMap().size();
+    public int getMEOOHLFJNAACount() {
+      return internalGetMEOOHLFJNAA().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+     * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
      */
     @java.lang.Override
-    public boolean containsTempVarMap(
+    public boolean containsMEOOHLFJNAA(
         int key) {
 
-      return internalGetTempVarMap().getMap().containsKey(key);
+      return internalGetMEOOHLFJNAA().getMap().containsKey(key);
     }
     /**
-     * Use {@link #getTempVarMapMap()} instead.
+     * Use {@link #getMEOOHLFJNAAMap()} instead.
      */
     @java.lang.Override
     @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getTempVarMap() {
-      return getTempVarMapMap();
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getMEOOHLFJNAA() {
+      return getMEOOHLFJNAAMap();
     }
     /**
-     * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+     * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
      */
     @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getTempVarMapMap() {
-      return internalGetTempVarMap().getMap();
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getMEOOHLFJNAAMap() {
+      return internalGetMEOOHLFJNAA().getMap();
     }
     /**
-     * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+     * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
      */
     @java.lang.Override
-    public int getTempVarMapOrDefault(
+    public int getMEOOHLFJNAAOrDefault(
         int key,
         int defaultValue) {
 
       java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetTempVarMap().getMap();
+          internalGetMEOOHLFJNAA().getMap();
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+     * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
      */
     @java.lang.Override
-    public int getTempVarMapOrThrow(
+    public int getMEOOHLFJNAAOrThrow(
         int key) {
 
       java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetTempVarMap().getMap();
+          internalGetMEOOHLFJNAA().getMap();
       if (!map.containsKey(key)) {
         throw new java.lang.IllegalArgumentException();
       }
       return map.get(key);
     }
 
-    public static final int NORMAL_VAR_MAP_FIELD_NUMBER = 20001;
-    private static final class NormalVarMapDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, java.lang.Integer> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.MainCoopOuterClass.internal_static_MainCoop_NormalVarMapEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.INT32,
-                  0);
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> normalVarMap_;
-    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetNormalVarMap() {
-      if (normalVarMap_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            NormalVarMapDefaultEntryHolder.defaultEntry);
-      }
-      return normalVarMap_;
-    }
-    public int getNormalVarMapCount() {
-      return internalGetNormalVarMap().getMap().size();
-    }
-    /**
-     * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
-     */
-    @java.lang.Override
-    public boolean containsNormalVarMap(
-        int key) {
-
-      return internalGetNormalVarMap().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getNormalVarMapMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getNormalVarMap() {
-      return getNormalVarMapMap();
-    }
-    /**
-     * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getNormalVarMapMap() {
-      return internalGetNormalVarMap().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
-     */
-    @java.lang.Override
-    public int getNormalVarMapOrDefault(
-        int key,
-        int defaultValue) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetNormalVarMap().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
-     */
-    @java.lang.Override
-    public int getNormalVarMapOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetNormalVarMap().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
-    }
-
-    public static final int SEEN_ENDING_MAP_FIELD_NUMBER = 8;
+    public static final int SEEN_ENDING_MAP_FIELD_NUMBER = 13;
     private static final class SeenEndingMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -533,7 +496,7 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       return internalGetSeenEndingMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
      */
     @java.lang.Override
     public boolean containsSeenEndingMap(
@@ -550,14 +513,14 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       return getSeenEndingMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getSeenEndingMapMap() {
       return internalGetSeenEndingMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
      */
     @java.lang.Override
     public int getSeenEndingMapOrDefault(
@@ -569,7 +532,7 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+     * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
      */
     @java.lang.Override
     public int getSeenEndingMapOrThrow(
@@ -583,12 +546,12 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       return map.get(key);
     }
 
-    public static final int SAVE_POINT_ID_LIST_FIELD_NUMBER = 1;
+    public static final int SAVE_POINT_ID_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList savePointIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 save_point_id_list = 1;</code>
+     * <code>repeated uint32 save_point_id_list = 14;</code>
      * @return A list containing the savePointIdList.
      */
     @java.lang.Override
@@ -597,14 +560,14 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       return savePointIdList_;
     }
     /**
-     * <code>repeated uint32 save_point_id_list = 1;</code>
+     * <code>repeated uint32 save_point_id_list = 14;</code>
      * @return The count of savePointIdList.
      */
     public int getSavePointIdListCount() {
       return savePointIdList_.size();
     }
     /**
-     * <code>repeated uint32 save_point_id_list = 1;</code>
+     * <code>repeated uint32 save_point_id_list = 14;</code>
      * @param index The index of the element to return.
      * @return The savePointIdList at the given index.
      */
@@ -613,44 +576,81 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
     }
     private int savePointIdListMemoizedSerializedSize = -1;
 
-    public static final int SELF_CONFIDENCE_FIELD_NUMBER = 4;
-    private int selfConfidence_ = 0;
+    public static final int IBDNJDLLCKD_FIELD_NUMBER = 15;
+    private static final class IBDNJDLLCKDDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, java.lang.Integer> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
+                  emu.grasscutter.net.proto.MainCoopOuterClass.internal_static_MainCoop_IBDNJDLLCKDEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.INT32,
+                  0);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, java.lang.Integer> iBDNJDLLCKD_;
+    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+    internalGetIBDNJDLLCKD() {
+      if (iBDNJDLLCKD_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            IBDNJDLLCKDDefaultEntryHolder.defaultEntry);
+      }
+      return iBDNJDLLCKD_;
+    }
+    public int getIBDNJDLLCKDCount() {
+      return internalGetIBDNJDLLCKD().getMap().size();
+    }
     /**
-     * <code>uint32 self_confidence = 4;</code>
-     * @return The selfConfidence.
+     * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
      */
     @java.lang.Override
-    public int getSelfConfidence() {
-      return selfConfidence_;
-    }
+    public boolean containsIBDNJDLLCKD(
+        int key) {
 
-    public static final int ID_FIELD_NUMBER = 9;
-    private int id_ = 0;
+      return internalGetIBDNJDLLCKD().getMap().containsKey(key);
+    }
     /**
-     * <code>uint32 id = 9;</code>
-     * @return The id.
+     * Use {@link #getIBDNJDLLCKDMap()} instead.
      */
     @java.lang.Override
-    public int getId() {
-      return id_;
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getIBDNJDLLCKD() {
+      return getIBDNJDLLCKDMap();
     }
+    /**
+     * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getIBDNJDLLCKDMap() {
+      return internalGetIBDNJDLLCKD().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
+     */
+    @java.lang.Override
+    public int getIBDNJDLLCKDOrDefault(
+        int key,
+        int defaultValue) {
 
-    public static final int STATUS_FIELD_NUMBER = 13;
-    private int status_ = 0;
-    /**
-     * <code>.MainCoop.Status status = 13;</code>
-     * @return The enum numeric value on the wire for status.
-     */
-    @java.lang.Override public int getStatusValue() {
-      return status_;
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetIBDNJDLLCKD().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>.MainCoop.Status status = 13;</code>
-     * @return The status.
+     * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
      */
-    @java.lang.Override public emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status getStatus() {
-      emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status result = emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.forNumber(status_);
-      return result == null ? emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.UNRECOGNIZED : result;
+    @java.lang.Override
+    public int getIBDNJDLLCKDOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetIBDNJDLLCKD().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -668,44 +668,76 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getSavePointIdListList().size() > 0) {
-        output.writeUInt32NoTag(10);
-        output.writeUInt32NoTag(savePointIdListMemoizedSerializedSize);
+      if (id_ != 0) {
+        output.writeUInt32(1, id_);
       }
-      for (int i = 0; i < savePointIdList_.size(); i++) {
-        output.writeUInt32NoTag(savePointIdList_.getInt(i));
+      if (status_ != emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.Status_INVALID.getNumber()) {
+        output.writeEnum(3, status_);
       }
       if (selfConfidence_ != 0) {
-        output.writeUInt32(4, selfConfidence_);
+        output.writeUInt32(8, selfConfidence_);
       }
+      com.google.protobuf.GeneratedMessage
+        .serializeIntegerMapTo(
+          output,
+          internalGetMEOOHLFJNAA(),
+          MEOOHLFJNAADefaultEntryHolder.defaultEntry,
+          12);
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetSeenEndingMap(),
           SeenEndingMapDefaultEntryHolder.defaultEntry,
-          8);
-      if (id_ != 0) {
-        output.writeUInt32(9, id_);
+          13);
+      if (getSavePointIdListList().size() > 0) {
+        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(savePointIdListMemoizedSerializedSize);
       }
-      if (status_ != emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.Status_INVALID.getNumber()) {
-        output.writeEnum(13, status_);
+      for (int i = 0; i < savePointIdList_.size(); i++) {
+        output.writeUInt32NoTag(savePointIdList_.getInt(i));
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
-          internalGetTempVarMap(),
-          TempVarMapDefaultEntryHolder.defaultEntry,
-          20000);
-      com.google.protobuf.GeneratedMessage
-        .serializeIntegerMapTo(
-          output,
-          internalGetNormalVarMap(),
-          NormalVarMapDefaultEntryHolder.defaultEntry,
-          20001);
+          internalGetIBDNJDLLCKD(),
+          IBDNJDLLCKDDefaultEntryHolder.defaultEntry,
+          15);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (id_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, id_);
+      }
+      if (status_ != emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.Status_INVALID.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(3, status_);
+      }
+      if (selfConfidence_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, selfConfidence_);
+      }
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetMEOOHLFJNAA().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        mEOOHLFJNAA__ = MEOOHLFJNAADefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(12, mEOOHLFJNAA__);
+      }
+      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
+           : internalGetSeenEndingMap().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+        seenEndingMap__ = SeenEndingMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(13, seenEndingMap__);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < savePointIdList_.size(); i++) {
@@ -720,47 +752,15 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         }
         savePointIdListMemoizedSerializedSize = dataSize;
       }
-      if (selfConfidence_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, selfConfidence_);
-      }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetSeenEndingMap().getMap().entrySet()) {
+           : internalGetIBDNJDLLCKD().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        seenEndingMap__ = SeenEndingMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+        iBDNJDLLCKD__ = IBDNJDLLCKDDefaultEntryHolder.defaultEntry.newBuilderForType()
             .setKey(entry.getKey())
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(8, seenEndingMap__);
-      }
-      if (id_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, id_);
-      }
-      if (status_ != emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.Status_INVALID.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(13, status_);
-      }
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetTempVarMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        tempVarMap__ = TempVarMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20000, tempVarMap__);
-      }
-      for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetNormalVarMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        normalVarMap__ = NormalVarMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20001, normalVarMap__);
+            .computeMessageSize(15, iBDNJDLLCKD__);
       }
       return size;
     }
@@ -786,19 +786,19 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       }
       emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop other = (emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop) obj;
 
-      if (!internalGetTempVarMap().equals(
-          other.internalGetTempVarMap())) return false;
-      if (!internalGetNormalVarMap().equals(
-          other.internalGetNormalVarMap())) return false;
+      if (getId()
+          != other.getId()) return false;
+      if (status_ != other.status_) return false;
+      if (getSelfConfidence()
+          != other.getSelfConfidence()) return false;
+      if (!internalGetMEOOHLFJNAA().equals(
+          other.internalGetMEOOHLFJNAA())) return false;
       if (!internalGetSeenEndingMap().equals(
           other.internalGetSeenEndingMap())) return false;
       if (!getSavePointIdListList()
           .equals(other.getSavePointIdListList())) return false;
-      if (getSelfConfidence()
-          != other.getSelfConfidence()) return false;
-      if (getId()
-          != other.getId()) return false;
-      if (status_ != other.status_) return false;
+      if (!internalGetIBDNJDLLCKD().equals(
+          other.internalGetIBDNJDLLCKD())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -810,13 +810,15 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetTempVarMap().getMap().isEmpty()) {
-        hash = (37 * hash) + TEMP_VAR_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetTempVarMap().hashCode();
-      }
-      if (!internalGetNormalVarMap().getMap().isEmpty()) {
-        hash = (37 * hash) + NORMAL_VAR_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetNormalVarMap().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + status_;
+      hash = (37 * hash) + SELF_CONFIDENCE_FIELD_NUMBER;
+      hash = (53 * hash) + getSelfConfidence();
+      if (!internalGetMEOOHLFJNAA().getMap().isEmpty()) {
+        hash = (37 * hash) + MEOOHLFJNAA_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetMEOOHLFJNAA().hashCode();
       }
       if (!internalGetSeenEndingMap().getMap().isEmpty()) {
         hash = (37 * hash) + SEEN_ENDING_MAP_FIELD_NUMBER;
@@ -826,12 +828,10 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         hash = (37 * hash) + SAVE_POINT_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSavePointIdListList().hashCode();
       }
-      hash = (37 * hash) + SELF_CONFIDENCE_FIELD_NUMBER;
-      hash = (53 * hash) + getSelfConfidence();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + status_;
+      if (!internalGetIBDNJDLLCKD().getMap().isEmpty()) {
+        hash = (37 * hash) + IBDNJDLLCKD_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetIBDNJDLLCKD().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -945,12 +945,12 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
-            return internalGetTempVarMap();
-          case 20001:
-            return internalGetNormalVarMap();
-          case 8:
+          case 12:
+            return internalGetMEOOHLFJNAA();
+          case 13:
             return internalGetSeenEndingMap();
+          case 15:
+            return internalGetIBDNJDLLCKD();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -960,12 +960,12 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
-            return internalGetMutableTempVarMap();
-          case 20001:
-            return internalGetMutableNormalVarMap();
-          case 8:
+          case 12:
+            return internalGetMutableMEOOHLFJNAA();
+          case 13:
             return internalGetMutableSeenEndingMap();
+          case 15:
+            return internalGetMutableIBDNJDLLCKD();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -993,13 +993,13 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableTempVarMap().clear();
-        internalGetMutableNormalVarMap().clear();
-        internalGetMutableSeenEndingMap().clear();
-        savePointIdList_ = emptyIntList();
-        selfConfidence_ = 0;
         id_ = 0;
         status_ = 0;
+        selfConfidence_ = 0;
+        internalGetMutableMEOOHLFJNAA().clear();
+        internalGetMutableSeenEndingMap().clear();
+        savePointIdList_ = emptyIntList();
+        internalGetMutableIBDNJDLLCKD().clear();
         return this;
       }
 
@@ -1034,29 +1034,29 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       private void buildPartial0(emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.tempVarMap_ = internalGetTempVarMap();
-          result.tempVarMap_.makeImmutable();
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.normalVarMap_ = internalGetNormalVarMap();
-          result.normalVarMap_.makeImmutable();
+          result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.selfConfidence_ = selfConfidence_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.mEOOHLFJNAA_ = internalGetMEOOHLFJNAA();
+          result.mEOOHLFJNAA_.makeImmutable();
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.seenEndingMap_ = internalGetSeenEndingMap();
           result.seenEndingMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           savePointIdList_.makeImmutable();
           result.savePointIdList_ = savePointIdList_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.selfConfidence_ = selfConfidence_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.id_ = id_;
-        }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.status_ = status_;
+          result.iBDNJDLLCKD_ = internalGetIBDNJDLLCKD();
+          result.iBDNJDLLCKD_.makeImmutable();
         }
       }
 
@@ -1072,35 +1072,35 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop other) {
         if (other == emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.getDefaultInstance()) return this;
-        internalGetMutableTempVarMap().mergeFrom(
-            other.internalGetTempVarMap());
-        bitField0_ |= 0x00000001;
-        internalGetMutableNormalVarMap().mergeFrom(
-            other.internalGetNormalVarMap());
-        bitField0_ |= 0x00000002;
-        internalGetMutableSeenEndingMap().mergeFrom(
-            other.internalGetSeenEndingMap());
-        bitField0_ |= 0x00000004;
-        if (!other.savePointIdList_.isEmpty()) {
-          if (savePointIdList_.isEmpty()) {
-            savePointIdList_ = other.savePointIdList_;
-            savePointIdList_.makeImmutable();
-            bitField0_ |= 0x00000008;
-          } else {
-            ensureSavePointIdListIsMutable();
-            savePointIdList_.addAll(other.savePointIdList_);
-          }
-          onChanged();
-        }
-        if (other.getSelfConfidence() != 0) {
-          setSelfConfidence(other.getSelfConfidence());
-        }
         if (other.getId() != 0) {
           setId(other.getId());
         }
         if (other.status_ != 0) {
           setStatusValue(other.getStatusValue());
         }
+        if (other.getSelfConfidence() != 0) {
+          setSelfConfidence(other.getSelfConfidence());
+        }
+        internalGetMutableMEOOHLFJNAA().mergeFrom(
+            other.internalGetMEOOHLFJNAA());
+        bitField0_ |= 0x00000008;
+        internalGetMutableSeenEndingMap().mergeFrom(
+            other.internalGetSeenEndingMap());
+        bitField0_ |= 0x00000010;
+        if (!other.savePointIdList_.isEmpty()) {
+          if (savePointIdList_.isEmpty()) {
+            savePointIdList_ = other.savePointIdList_;
+            savePointIdList_.makeImmutable();
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureSavePointIdListIsMutable();
+            savePointIdList_.addAll(other.savePointIdList_);
+          }
+          onChanged();
+        }
+        internalGetMutableIBDNJDLLCKD().mergeFrom(
+            other.internalGetIBDNJDLLCKD());
+        bitField0_ |= 0x00000040;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -1126,12 +1126,45 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
                 done = true;
                 break;
               case 8: {
+                id_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 24: {
+                status_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 24
+              case 64: {
+                selfConfidence_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
+              case 98: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                mEOOHLFJNAA__ = input.readMessage(
+                    MEOOHLFJNAADefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableMEOOHLFJNAA().getMutableMap().put(
+                    mEOOHLFJNAA__.getKey(), mEOOHLFJNAA__.getValue());
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 98
+              case 106: {
+                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
+                seenEndingMap__ = input.readMessage(
+                    SeenEndingMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableSeenEndingMap().getMutableMap().put(
+                    seenEndingMap__.getKey(), seenEndingMap__.getValue());
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 106
+              case 112: {
                 int v = input.readUInt32();
                 ensureSavePointIdListIsMutable();
                 savePointIdList_.addInt(v);
                 break;
-              } // case 8
-              case 10: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureSavePointIdListIsMutable();
@@ -1140,49 +1173,16 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
                 }
                 input.popLimit(limit);
                 break;
-              } // case 10
-              case 32: {
-                selfConfidence_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 32
-              case 66: {
+              } // case 114
+              case 122: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                seenEndingMap__ = input.readMessage(
-                    SeenEndingMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableSeenEndingMap().getMutableMap().put(
-                    seenEndingMap__.getKey(), seenEndingMap__.getValue());
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 66
-              case 72: {
-                id_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 72
-              case 104: {
-                status_ = input.readEnum();
+                iBDNJDLLCKD__ = input.readMessage(
+                    IBDNJDLLCKDDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableIBDNJDLLCKD().getMutableMap().put(
+                    iBDNJDLLCKD__.getKey(), iBDNJDLLCKD__.getValue());
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 104
-              case 160002: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                tempVarMap__ = input.readMessage(
-                    TempVarMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableTempVarMap().getMutableMap().put(
-                    tempVarMap__.getKey(), tempVarMap__.getValue());
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160002
-              case 160010: {
-                com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                normalVarMap__ = input.readMessage(
-                    NormalVarMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableNormalVarMap().getMutableMap().put(
-                    normalVarMap__.getKey(), normalVarMap__.getValue());
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160010
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1200,220 +1200,211 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> tempVarMap_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetTempVarMap() {
-        if (tempVarMap_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              TempVarMapDefaultEntryHolder.defaultEntry);
-        }
-        return tempVarMap_;
+      private int id_ ;
+      /**
+       * <code>uint32 id = 1;</code>
+       * @return The id.
+       */
+      @java.lang.Override
+      public int getId() {
+        return id_;
       }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableTempVarMap() {
-        if (tempVarMap_ == null) {
-          tempVarMap_ = com.google.protobuf.MapField.newMapField(
-              TempVarMapDefaultEntryHolder.defaultEntry);
-        }
-        if (!tempVarMap_.isMutable()) {
-          tempVarMap_ = tempVarMap_.copy();
-        }
+      /**
+       * <code>uint32 id = 1;</code>
+       * @param value The id to set.
+       * @return This builder for chaining.
+       */
+      public Builder setId(int value) {
+
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
-        return tempVarMap_;
-      }
-      public int getTempVarMapCount() {
-        return internalGetTempVarMap().getMap().size();
+        return this;
       }
       /**
-       * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+       * <code>uint32 id = 1;</code>
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      public boolean containsTempVarMap(
-          int key) {
-
-        return internalGetTempVarMap().getMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getTempVarMapMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getTempVarMap() {
-        return getTempVarMapMap();
-      }
-      /**
-       * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getTempVarMapMap() {
-        return internalGetTempVarMap().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
-       */
-      @java.lang.Override
-      public int getTempVarMapOrDefault(
-          int key,
-          int defaultValue) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetTempVarMap().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
-       */
-      @java.lang.Override
-      public int getTempVarMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetTempVarMap().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearTempVarMap() {
+      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        internalGetMutableTempVarMap().getMutableMap()
-            .clear();
+        id_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int status_ = 0;
+      /**
+       * <code>.MainCoop.Status status = 3;</code>
+       * @return The enum numeric value on the wire for status.
+       */
+      @java.lang.Override public int getStatusValue() {
+        return status_;
+      }
+      /**
+       * <code>.MainCoop.Status status = 3;</code>
+       * @param value The enum numeric value on the wire for status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatusValue(int value) {
+        status_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
         return this;
       }
       /**
-       * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+       * <code>.MainCoop.Status status = 3;</code>
+       * @return The status.
        */
-      public Builder removeTempVarMap(
-          int key) {
-
-        internalGetMutableTempVarMap().getMutableMap()
-            .remove(key);
+      @java.lang.Override
+      public emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status getStatus() {
+        emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status result = emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.forNumber(status_);
+        return result == null ? emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.MainCoop.Status status = 3;</code>
+       * @param value The status to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        status_ = value.getNumber();
+        onChanged();
         return this;
       }
       /**
-       * Use alternate mutation accessors instead.
+       * <code>.MainCoop.Status status = 3;</code>
+       * @return This builder for chaining.
        */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableTempVarMap() {
-        bitField0_ |= 0x00000001;
-        return internalGetMutableTempVarMap().getMutableMap();
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        status_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int selfConfidence_ ;
+      /**
+       * <code>uint32 self_confidence = 8;</code>
+       * @return The selfConfidence.
+       */
+      @java.lang.Override
+      public int getSelfConfidence() {
+        return selfConfidence_;
       }
       /**
-       * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+       * <code>uint32 self_confidence = 8;</code>
+       * @param value The selfConfidence to set.
+       * @return This builder for chaining.
        */
-      public Builder putTempVarMap(
-          int key,
-          int value) {
+      public Builder setSelfConfidence(int value) {
 
-
-        internalGetMutableTempVarMap().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000001;
+        selfConfidence_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
         return this;
       }
       /**
-       * <code>map&lt;uint32, int32&gt; temp_var_map = 20000;</code>
+       * <code>uint32 self_confidence = 8;</code>
+       * @return This builder for chaining.
        */
-      public Builder putAllTempVarMap(
-          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableTempVarMap().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000001;
+      public Builder clearSelfConfidence() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        selfConfidence_ = 0;
+        onChanged();
         return this;
       }
 
       private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> normalVarMap_;
+          java.lang.Integer, java.lang.Integer> mEOOHLFJNAA_;
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetNormalVarMap() {
-        if (normalVarMap_ == null) {
+          internalGetMEOOHLFJNAA() {
+        if (mEOOHLFJNAA_ == null) {
           return com.google.protobuf.MapField.emptyMapField(
-              NormalVarMapDefaultEntryHolder.defaultEntry);
+              MEOOHLFJNAADefaultEntryHolder.defaultEntry);
         }
-        return normalVarMap_;
+        return mEOOHLFJNAA_;
       }
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableNormalVarMap() {
-        if (normalVarMap_ == null) {
-          normalVarMap_ = com.google.protobuf.MapField.newMapField(
-              NormalVarMapDefaultEntryHolder.defaultEntry);
+          internalGetMutableMEOOHLFJNAA() {
+        if (mEOOHLFJNAA_ == null) {
+          mEOOHLFJNAA_ = com.google.protobuf.MapField.newMapField(
+              MEOOHLFJNAADefaultEntryHolder.defaultEntry);
         }
-        if (!normalVarMap_.isMutable()) {
-          normalVarMap_ = normalVarMap_.copy();
+        if (!mEOOHLFJNAA_.isMutable()) {
+          mEOOHLFJNAA_ = mEOOHLFJNAA_.copy();
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
-        return normalVarMap_;
+        return mEOOHLFJNAA_;
       }
-      public int getNormalVarMapCount() {
-        return internalGetNormalVarMap().getMap().size();
+      public int getMEOOHLFJNAACount() {
+        return internalGetMEOOHLFJNAA().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
+       * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
        */
       @java.lang.Override
-      public boolean containsNormalVarMap(
+      public boolean containsMEOOHLFJNAA(
           int key) {
 
-        return internalGetNormalVarMap().getMap().containsKey(key);
+        return internalGetMEOOHLFJNAA().getMap().containsKey(key);
       }
       /**
-       * Use {@link #getNormalVarMapMap()} instead.
+       * Use {@link #getMEOOHLFJNAAMap()} instead.
        */
       @java.lang.Override
       @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getNormalVarMap() {
-        return getNormalVarMapMap();
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getMEOOHLFJNAA() {
+        return getMEOOHLFJNAAMap();
       }
       /**
-       * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
+       * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
        */
       @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getNormalVarMapMap() {
-        return internalGetNormalVarMap().getMap();
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getMEOOHLFJNAAMap() {
+        return internalGetMEOOHLFJNAA().getMap();
       }
       /**
-       * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
+       * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
        */
       @java.lang.Override
-      public int getNormalVarMapOrDefault(
+      public int getMEOOHLFJNAAOrDefault(
           int key,
           int defaultValue) {
 
         java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetNormalVarMap().getMap();
+            internalGetMEOOHLFJNAA().getMap();
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
+       * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
        */
       @java.lang.Override
-      public int getNormalVarMapOrThrow(
+      public int getMEOOHLFJNAAOrThrow(
           int key) {
 
         java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetNormalVarMap().getMap();
+            internalGetMEOOHLFJNAA().getMap();
         if (!map.containsKey(key)) {
           throw new java.lang.IllegalArgumentException();
         }
         return map.get(key);
       }
-      public Builder clearNormalVarMap() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        internalGetMutableNormalVarMap().getMutableMap()
+      public Builder clearMEOOHLFJNAA() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        internalGetMutableMEOOHLFJNAA().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
+       * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
        */
-      public Builder removeNormalVarMap(
+      public Builder removeMEOOHLFJNAA(
           int key) {
 
-        internalGetMutableNormalVarMap().getMutableMap()
+        internalGetMutableMEOOHLFJNAA().getMutableMap()
             .remove(key);
         return this;
       }
@@ -1422,31 +1413,31 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
        */
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableNormalVarMap() {
-        bitField0_ |= 0x00000002;
-        return internalGetMutableNormalVarMap().getMutableMap();
+          getMutableMEOOHLFJNAA() {
+        bitField0_ |= 0x00000008;
+        return internalGetMutableMEOOHLFJNAA().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
+       * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
        */
-      public Builder putNormalVarMap(
+      public Builder putMEOOHLFJNAA(
           int key,
           int value) {
 
 
-        internalGetMutableNormalVarMap().getMutableMap()
+        internalGetMutableMEOOHLFJNAA().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
-       * <code>map&lt;uint32, int32&gt; normal_var_map = 20001;</code>
+       * <code>map&lt;uint32, int32&gt; MEOOHLFJNAA = 12;</code>
        */
-      public Builder putAllNormalVarMap(
+      public Builder putAllMEOOHLFJNAA(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableNormalVarMap().getMutableMap()
+        internalGetMutableMEOOHLFJNAA().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         return this;
       }
 
@@ -1469,7 +1460,7 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         if (!seenEndingMap_.isMutable()) {
           seenEndingMap_ = seenEndingMap_.copy();
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return seenEndingMap_;
       }
@@ -1477,7 +1468,7 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         return internalGetSeenEndingMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
        */
       @java.lang.Override
       public boolean containsSeenEndingMap(
@@ -1494,14 +1485,14 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         return getSeenEndingMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getSeenEndingMapMap() {
         return internalGetSeenEndingMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
        */
       @java.lang.Override
       public int getSeenEndingMapOrDefault(
@@ -1513,7 +1504,7 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
        */
       @java.lang.Override
       public int getSeenEndingMapOrThrow(
@@ -1527,13 +1518,13 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         return map.get(key);
       }
       public Builder clearSeenEndingMap() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         internalGetMutableSeenEndingMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
        */
       public Builder removeSeenEndingMap(
           int key) {
@@ -1548,11 +1539,11 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableSeenEndingMap() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         return internalGetMutableSeenEndingMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
        */
       public Builder putSeenEndingMap(
           int key,
@@ -1561,17 +1552,17 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
 
         internalGetMutableSeenEndingMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 8;</code>
+       * <code>map&lt;uint32, uint32&gt; seen_ending_map = 13;</code>
        */
       public Builder putAllSeenEndingMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableSeenEndingMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         return this;
       }
 
@@ -1580,10 +1571,10 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         if (!savePointIdList_.isModifiable()) {
           savePointIdList_ = makeMutableCopy(savePointIdList_);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000020;
       }
       /**
-       * <code>repeated uint32 save_point_id_list = 1;</code>
+       * <code>repeated uint32 save_point_id_list = 14;</code>
        * @return A list containing the savePointIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -1592,14 +1583,14 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         return savePointIdList_;
       }
       /**
-       * <code>repeated uint32 save_point_id_list = 1;</code>
+       * <code>repeated uint32 save_point_id_list = 14;</code>
        * @return The count of savePointIdList.
        */
       public int getSavePointIdListCount() {
         return savePointIdList_.size();
       }
       /**
-       * <code>repeated uint32 save_point_id_list = 1;</code>
+       * <code>repeated uint32 save_point_id_list = 14;</code>
        * @param index The index of the element to return.
        * @return The savePointIdList at the given index.
        */
@@ -1607,7 +1598,7 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         return savePointIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 save_point_id_list = 1;</code>
+       * <code>repeated uint32 save_point_id_list = 14;</code>
        * @param index The index to set the value at.
        * @param value The savePointIdList to set.
        * @return This builder for chaining.
@@ -1617,12 +1608,12 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
 
         ensureSavePointIdListIsMutable();
         savePointIdList_.setInt(index, value);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 save_point_id_list = 1;</code>
+       * <code>repeated uint32 save_point_id_list = 14;</code>
        * @param value The savePointIdList to add.
        * @return This builder for chaining.
        */
@@ -1630,12 +1621,12 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
 
         ensureSavePointIdListIsMutable();
         savePointIdList_.addInt(value);
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 save_point_id_list = 1;</code>
+       * <code>repeated uint32 save_point_id_list = 14;</code>
        * @param values The savePointIdList to add.
        * @return This builder for chaining.
        */
@@ -1644,134 +1635,143 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
         ensureSavePointIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, savePointIdList_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 save_point_id_list = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSavePointIdList() {
-        savePointIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-
-      private int selfConfidence_ ;
-      /**
-       * <code>uint32 self_confidence = 4;</code>
-       * @return The selfConfidence.
-       */
-      @java.lang.Override
-      public int getSelfConfidence() {
-        return selfConfidence_;
-      }
-      /**
-       * <code>uint32 self_confidence = 4;</code>
-       * @param value The selfConfidence to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSelfConfidence(int value) {
-
-        selfConfidence_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 self_confidence = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSelfConfidence() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        selfConfidence_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int id_ ;
-      /**
-       * <code>uint32 id = 9;</code>
-       * @return The id.
-       */
-      @java.lang.Override
-      public int getId() {
-        return id_;
-      }
-      /**
-       * <code>uint32 id = 9;</code>
-       * @param value The id to set.
-       * @return This builder for chaining.
-       */
-      public Builder setId(int value) {
-
-        id_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 id = 9;</code>
+       * <code>repeated uint32 save_point_id_list = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder clearSavePointIdList() {
+        savePointIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000020);
-        id_ = 0;
         onChanged();
         return this;
       }
 
-      private int status_ = 0;
-      /**
-       * <code>.MainCoop.Status status = 13;</code>
-       * @return The enum numeric value on the wire for status.
-       */
-      @java.lang.Override public int getStatusValue() {
-        return status_;
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> iBDNJDLLCKD_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetIBDNJDLLCKD() {
+        if (iBDNJDLLCKD_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              IBDNJDLLCKDDefaultEntryHolder.defaultEntry);
+        }
+        return iBDNJDLLCKD_;
       }
-      /**
-       * <code>.MainCoop.Status status = 13;</code>
-       * @param value The enum numeric value on the wire for status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatusValue(int value) {
-        status_ = value;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableIBDNJDLLCKD() {
+        if (iBDNJDLLCKD_ == null) {
+          iBDNJDLLCKD_ = com.google.protobuf.MapField.newMapField(
+              IBDNJDLLCKDDefaultEntryHolder.defaultEntry);
+        }
+        if (!iBDNJDLLCKD_.isMutable()) {
+          iBDNJDLLCKD_ = iBDNJDLLCKD_.copy();
+        }
         bitField0_ |= 0x00000040;
         onChanged();
-        return this;
+        return iBDNJDLLCKD_;
+      }
+      public int getIBDNJDLLCKDCount() {
+        return internalGetIBDNJDLLCKD().getMap().size();
       }
       /**
-       * <code>.MainCoop.Status status = 13;</code>
-       * @return The status.
+       * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status getStatus() {
-        emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status result = emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.forNumber(status_);
-        return result == null ? emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status.UNRECOGNIZED : result;
+      public boolean containsIBDNJDLLCKD(
+          int key) {
+
+        return internalGetIBDNJDLLCKD().getMap().containsKey(key);
       }
       /**
-       * <code>.MainCoop.Status status = 13;</code>
-       * @param value The status to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
+       * Use {@link #getIBDNJDLLCKDMap()} instead.
        */
-      public Builder setStatus(emu.grasscutter.net.proto.MainCoopOuterClass.MainCoop.Status value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000040;
-        status_ = value.getNumber();
-        onChanged();
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getIBDNJDLLCKD() {
+        return getIBDNJDLLCKDMap();
+      }
+      /**
+       * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getIBDNJDLLCKDMap() {
+        return internalGetIBDNJDLLCKD().getMap();
+      }
+      /**
+       * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
+       */
+      @java.lang.Override
+      public int getIBDNJDLLCKDOrDefault(
+          int key,
+          int defaultValue) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetIBDNJDLLCKD().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
+       */
+      @java.lang.Override
+      public int getIBDNJDLLCKDOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetIBDNJDLLCKD().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearIBDNJDLLCKD() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        internalGetMutableIBDNJDLLCKD().getMutableMap()
+            .clear();
         return this;
       }
       /**
-       * <code>.MainCoop.Status status = 13;</code>
-       * @return This builder for chaining.
+       * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
        */
-      public Builder clearStatus() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        status_ = 0;
-        onChanged();
+      public Builder removeIBDNJDLLCKD(
+          int key) {
+
+        internalGetMutableIBDNJDLLCKD().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer>
+          getMutableIBDNJDLLCKD() {
+        bitField0_ |= 0x00000040;
+        return internalGetMutableIBDNJDLLCKD().getMutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
+       */
+      public Builder putIBDNJDLLCKD(
+          int key,
+          int value) {
+
+
+        internalGetMutableIBDNJDLLCKD().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000040;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, int32&gt; IBDNJDLLCKD = 15;</code>
+       */
+      public Builder putAllIBDNJDLLCKD(
+          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
+        internalGetMutableIBDNJDLLCKD().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000040;
         return this;
       }
 
@@ -1832,20 +1832,20 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_MainCoop_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_MainCoop_TempVarMapEntry_descriptor;
+    internal_static_MainCoop_MEOOHLFJNAAEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_MainCoop_TempVarMapEntry_fieldAccessorTable;
-  private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_MainCoop_NormalVarMapEntry_descriptor;
-  private static final 
-    com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_MainCoop_NormalVarMapEntry_fieldAccessorTable;
+      internal_static_MainCoop_MEOOHLFJNAAEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
     internal_static_MainCoop_SeenEndingMapEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_MainCoop_SeenEndingMapEntry_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_MainCoop_IBDNJDLLCKDEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_MainCoop_IBDNJDLLCKDEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1855,20 +1855,20 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\016MainCoop.proto\"\363\003\n\010MainCoop\0221\n\014temp_va" +
-      "r_map\030\240\234\001 \003(\0132\031.MainCoop.TempVarMapEntry" +
-      "\0225\n\016normal_var_map\030\241\234\001 \003(\0132\033.MainCoop.No" +
-      "rmalVarMapEntry\0225\n\017seen_ending_map\030\010 \003(\013" +
-      "2\034.MainCoop.SeenEndingMapEntry\022\032\n\022save_p" +
-      "oint_id_list\030\001 \003(\r\022\027\n\017self_confidence\030\004 " +
-      "\001(\r\022\n\n\002id\030\t \001(\r\022 \n\006status\030\r \001(\0162\020.MainCo" +
-      "op.Status\0321\n\017TempVarMapEntry\022\013\n\003key\030\001 \001(" +
-      "\r\022\r\n\005value\030\002 \001(\005:\0028\001\0323\n\021NormalVarMapEntr" +
-      "y\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\005:\0028\001\0324\n\022See" +
-      "nEndingMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 " +
-      "\001(\r:\0028\001\"E\n\006Status\022\022\n\016Status_INVALID\020\000\022\022\n" +
-      "\016Status_RUNNING\020\001\022\023\n\017Status_FINISHED\020\002B\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\016MainCoop.proto\"\353\003\n\010MainCoop\022\n\n\002id\030\001 \001(" +
+      "\r\022 \n\006status\030\003 \001(\0162\020.MainCoop.Status\022\027\n\017s" +
+      "elf_confidence\030\010 \001(\r\022/\n\013MEOOHLFJNAA\030\014 \003(" +
+      "\0132\032.MainCoop.MEOOHLFJNAAEntry\0225\n\017seen_en" +
+      "ding_map\030\r \003(\0132\034.MainCoop.SeenEndingMapE" +
+      "ntry\022\032\n\022save_point_id_list\030\016 \003(\r\022/\n\013IBDN" +
+      "JDLLCKD\030\017 \003(\0132\032.MainCoop.IBDNJDLLCKDEntr" +
+      "y\0322\n\020MEOOHLFJNAAEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005va" +
+      "lue\030\002 \001(\005:\0028\001\0324\n\022SeenEndingMapEntry\022\013\n\003k" +
+      "ey\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\0322\n\020IBDNJDLLC" +
+      "KDEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\005:\0028\001\"" +
+      "E\n\006Status\022\022\n\016Status_INVALID\020\000\022\022\n\016Status_" +
+      "RUNNING\020\001\022\023\n\017Status_FINISHED\020\002B\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1879,24 +1879,24 @@ public final class MainCoopOuterClass extends com.google.protobuf.GeneratedFile 
     internal_static_MainCoop_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MainCoop_descriptor,
-        new java.lang.String[] { "TempVarMap", "NormalVarMap", "SeenEndingMap", "SavePointIdList", "SelfConfidence", "Id", "Status", });
-    internal_static_MainCoop_TempVarMapEntry_descriptor =
+        new java.lang.String[] { "Id", "Status", "SelfConfidence", "MEOOHLFJNAA", "SeenEndingMap", "SavePointIdList", "IBDNJDLLCKD", });
+    internal_static_MainCoop_MEOOHLFJNAAEntry_descriptor =
       internal_static_MainCoop_descriptor.getNestedType(0);
-    internal_static_MainCoop_TempVarMapEntry_fieldAccessorTable = new
+    internal_static_MainCoop_MEOOHLFJNAAEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_MainCoop_TempVarMapEntry_descriptor,
-        new java.lang.String[] { "Key", "Value", });
-    internal_static_MainCoop_NormalVarMapEntry_descriptor =
-      internal_static_MainCoop_descriptor.getNestedType(1);
-    internal_static_MainCoop_NormalVarMapEntry_fieldAccessorTable = new
-      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_MainCoop_NormalVarMapEntry_descriptor,
+        internal_static_MainCoop_MEOOHLFJNAAEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     internal_static_MainCoop_SeenEndingMapEntry_descriptor =
-      internal_static_MainCoop_descriptor.getNestedType(2);
+      internal_static_MainCoop_descriptor.getNestedType(1);
     internal_static_MainCoop_SeenEndingMapEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MainCoop_SeenEndingMapEntry_descriptor,
+        new java.lang.String[] { "Key", "Value", });
+    internal_static_MainCoop_IBDNJDLLCKDEntry_descriptor =
+      internal_static_MainCoop_descriptor.getNestedType(2);
+    internal_static_MainCoop_IBDNJDLLCKDEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_MainCoop_IBDNJDLLCKDEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
   }

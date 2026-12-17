@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "_InvestigationMonsterConfig.proto";
 
+// CmdId: 9642
 message MarkTargetInvestigationMonsterNotify {
-  _InvestigationMonsterConfig GHPPPJJLDJN = 20000;
-  repeated _InvestigationMonsterConfig _config_list = 4;
-  uint32 investigation_monster_id = 2;
+  _InvestigationMonsterConfig investigation_monster_config = 2;
+  repeated _InvestigationMonsterConfig _config_list = 5;
+  uint32 investigation_monster_id = 13;
 }

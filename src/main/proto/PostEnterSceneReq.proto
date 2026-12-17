@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 21559
 message PostEnterSceneReq {
-  double total_tick_time = 1;
-  uint32 enter_scene_token = 6;
+  uint32 enter_scene_token = 1;
+  double total_tick_time = 6;
 }

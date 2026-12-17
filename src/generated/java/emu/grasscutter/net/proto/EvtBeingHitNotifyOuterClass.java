@@ -31,32 +31,36 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
-     * @return Whether the beingHitInfo field is set.
-     */
-    boolean hasBeingHitInfo();
-    /**
-     * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
-     * @return The beingHitInfo.
-     */
-    emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo getBeingHitInfo();
-    /**
-     * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
-     */
-    emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfoOrBuilder getBeingHitInfoOrBuilder();
-
-    /**
-     * <code>.ForwardType forward_type = 1;</code>
+     * <code>.ForwardType forward_type = 10;</code>
      * @return The enum numeric value on the wire for forwardType.
      */
     int getForwardTypeValue();
     /**
-     * <code>.ForwardType forward_type = 1;</code>
+     * <code>.ForwardType forward_type = 10;</code>
      * @return The forwardType.
      */
     emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType();
+
+    /**
+     * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
+     * @return Whether the beingHitInfo field is set.
+     */
+    boolean hasBeingHitInfo();
+    /**
+     * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
+     * @return The beingHitInfo.
+     */
+    emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo getBeingHitInfo();
+    /**
+     * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
+     */
+    emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfoOrBuilder getBeingHitInfoOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 5545
+   * </pre>
+   *
    * Protobuf type {@code EvtBeingHitNotify}
    */
   public static final class EvtBeingHitNotify extends
@@ -100,10 +104,28 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int BEING_HIT_INFO_FIELD_NUMBER = 11;
+    public static final int FORWARD_TYPE_FIELD_NUMBER = 10;
+    private int forwardType_ = 0;
+    /**
+     * <code>.ForwardType forward_type = 10;</code>
+     * @return The enum numeric value on the wire for forwardType.
+     */
+    @java.lang.Override public int getForwardTypeValue() {
+      return forwardType_;
+    }
+    /**
+     * <code>.ForwardType forward_type = 10;</code>
+     * @return The forwardType.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
+      emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
+      return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
+    }
+
+    public static final int BEING_HIT_INFO_FIELD_NUMBER = 15;
     private emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo beingHitInfo_;
     /**
-     * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+     * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
      * @return Whether the beingHitInfo field is set.
      */
     @java.lang.Override
@@ -111,7 +133,7 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+     * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
      * @return The beingHitInfo.
      */
     @java.lang.Override
@@ -119,29 +141,11 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
       return beingHitInfo_ == null ? emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.getDefaultInstance() : beingHitInfo_;
     }
     /**
-     * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+     * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfoOrBuilder getBeingHitInfoOrBuilder() {
       return beingHitInfo_ == null ? emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.getDefaultInstance() : beingHitInfo_;
-    }
-
-    public static final int FORWARD_TYPE_FIELD_NUMBER = 1;
-    private int forwardType_ = 0;
-    /**
-     * <code>.ForwardType forward_type = 1;</code>
-     * @return The enum numeric value on the wire for forwardType.
-     */
-    @java.lang.Override public int getForwardTypeValue() {
-      return forwardType_;
-    }
-    /**
-     * <code>.ForwardType forward_type = 1;</code>
-     * @return The forwardType.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
-      emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
-      return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -159,10 +163,10 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
-        output.writeEnum(1, forwardType_);
+        output.writeEnum(10, forwardType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getBeingHitInfo());
+        output.writeMessage(15, getBeingHitInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -170,11 +174,11 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (forwardType_ != emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.ForwardType_FORWARD_LOCAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, forwardType_);
+          .computeEnumSize(10, forwardType_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getBeingHitInfo());
+          .computeMessageSize(15, getBeingHitInfo());
       }
       return size;
     }
@@ -200,12 +204,12 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.EvtBeingHitNotifyOuterClass.EvtBeingHitNotify other = (emu.grasscutter.net.proto.EvtBeingHitNotifyOuterClass.EvtBeingHitNotify) obj;
 
+      if (forwardType_ != other.forwardType_) return false;
       if (hasBeingHitInfo() != other.hasBeingHitInfo()) return false;
       if (hasBeingHitInfo()) {
         if (!getBeingHitInfo()
             .equals(other.getBeingHitInfo())) return false;
       }
-      if (forwardType_ != other.forwardType_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -217,12 +221,12 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + forwardType_;
       if (hasBeingHitInfo()) {
         hash = (37 * hash) + BEING_HIT_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getBeingHitInfo().hashCode();
       }
-      hash = (37 * hash) + FORWARD_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + forwardType_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -321,6 +325,10 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5545
+     * </pre>
+     *
      * Protobuf type {@code EvtBeingHitNotify}
      */
     public static final class Builder extends
@@ -360,12 +368,12 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        forwardType_ = 0;
         beingHitInfo_ = null;
         if (beingHitInfoBuilder_ != null) {
           beingHitInfoBuilder_.dispose();
           beingHitInfoBuilder_ = null;
         }
-        forwardType_ = 0;
         return this;
       }
 
@@ -399,15 +407,15 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
 
       private void buildPartial0(emu.grasscutter.net.proto.EvtBeingHitNotifyOuterClass.EvtBeingHitNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.forwardType_ = forwardType_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.beingHitInfo_ = beingHitInfoBuilder_ == null
               ? beingHitInfo_
               : beingHitInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.forwardType_ = forwardType_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -424,11 +432,11 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EvtBeingHitNotifyOuterClass.EvtBeingHitNotify other) {
         if (other == emu.grasscutter.net.proto.EvtBeingHitNotifyOuterClass.EvtBeingHitNotify.getDefaultInstance()) return this;
-        if (other.hasBeingHitInfo()) {
-          mergeBeingHitInfo(other.getBeingHitInfo());
-        }
         if (other.forwardType_ != 0) {
           setForwardTypeValue(other.getForwardTypeValue());
+        }
+        if (other.hasBeingHitInfo()) {
+          mergeBeingHitInfo(other.getBeingHitInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -454,18 +462,18 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 80: {
                 forwardType_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 90: {
+              } // case 80
+              case 122: {
                 input.readMessage(
                     internalGetBeingHitInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 90
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -483,18 +491,70 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
+      private int forwardType_ = 0;
+      /**
+       * <code>.ForwardType forward_type = 10;</code>
+       * @return The enum numeric value on the wire for forwardType.
+       */
+      @java.lang.Override public int getForwardTypeValue() {
+        return forwardType_;
+      }
+      /**
+       * <code>.ForwardType forward_type = 10;</code>
+       * @param value The enum numeric value on the wire for forwardType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setForwardTypeValue(int value) {
+        forwardType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ForwardType forward_type = 10;</code>
+       * @return The forwardType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
+        emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
+        return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.ForwardType forward_type = 10;</code>
+       * @param value The forwardType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        forwardType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ForwardType forward_type = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearForwardType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        forwardType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo beingHitInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo, emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.Builder, emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfoOrBuilder> beingHitInfoBuilder_;
       /**
-       * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+       * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
        * @return Whether the beingHitInfo field is set.
        */
       public boolean hasBeingHitInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+       * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
        * @return The beingHitInfo.
        */
       public emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo getBeingHitInfo() {
@@ -505,7 +565,7 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+       * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
        */
       public Builder setBeingHitInfo(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo value) {
         if (beingHitInfoBuilder_ == null) {
@@ -514,12 +574,12 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
         } else {
           beingHitInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+       * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
        */
       public Builder setBeingHitInfo(
           emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.Builder builderForValue) {
@@ -528,16 +588,16 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
         } else {
           beingHitInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+       * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
        */
       public Builder mergeBeingHitInfo(emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo value) {
         if (beingHitInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             beingHitInfo_ != null &&
             beingHitInfo_ != emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.getDefaultInstance()) {
             getBeingHitInfoBuilder().mergeFrom(value);
@@ -548,16 +608,16 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
           beingHitInfoBuilder_.mergeFrom(value);
         }
         if (beingHitInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+       * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
        */
       public Builder clearBeingHitInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         beingHitInfo_ = null;
         if (beingHitInfoBuilder_ != null) {
           beingHitInfoBuilder_.dispose();
@@ -567,15 +627,15 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+       * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
        */
       public emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.Builder getBeingHitInfoBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetBeingHitInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+       * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
        */
       public emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfoOrBuilder getBeingHitInfoOrBuilder() {
         if (beingHitInfoBuilder_ != null) {
@@ -586,7 +646,7 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>.EvtBeingHitInfo being_hit_info = 11;</code>
+       * <code>.EvtBeingHitInfo being_hit_info = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo, emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfo.Builder, emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.EvtBeingHitInfoOrBuilder> 
@@ -600,58 +660,6 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
           beingHitInfo_ = null;
         }
         return beingHitInfoBuilder_;
-      }
-
-      private int forwardType_ = 0;
-      /**
-       * <code>.ForwardType forward_type = 1;</code>
-       * @return The enum numeric value on the wire for forwardType.
-       */
-      @java.lang.Override public int getForwardTypeValue() {
-        return forwardType_;
-      }
-      /**
-       * <code>.ForwardType forward_type = 1;</code>
-       * @param value The enum numeric value on the wire for forwardType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setForwardTypeValue(int value) {
-        forwardType_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ForwardType forward_type = 1;</code>
-       * @return The forwardType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType getForwardType() {
-        emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType result = emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.forNumber(forwardType_);
-        return result == null ? emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.ForwardType forward_type = 1;</code>
-       * @param value The forwardType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setForwardType(emu.grasscutter.net.proto.ForwardTypeOuterClass.ForwardType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        forwardType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ForwardType forward_type = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearForwardType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        forwardType_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:EvtBeingHitNotify)
@@ -721,9 +729,9 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
     java.lang.String[] descriptorData = {
       "\n\027EvtBeingHitNotify.proto\032\025EvtBeingHitIn" +
       "fo.proto\032\021ForwardType.proto\"a\n\021EvtBeingH" +
-      "itNotify\022(\n\016being_hit_info\030\013 \001(\0132\020.EvtBe" +
-      "ingHitInfo\022\"\n\014forward_type\030\001 \001(\0162\014.Forwa" +
-      "rdTypeB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "itNotify\022\"\n\014forward_type\030\n \001(\0162\014.Forward" +
+      "Type\022(\n\016being_hit_info\030\017 \001(\0132\020.EvtBeingH" +
+      "itInfoB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -737,7 +745,7 @@ public final class EvtBeingHitNotifyOuterClass extends com.google.protobuf.Gener
     internal_static_EvtBeingHitNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EvtBeingHitNotify_descriptor,
-        new java.lang.String[] { "BeingHitInfo", "ForwardType", });
+        new java.lang.String[] { "ForwardType", "BeingHitInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.EvtBeingHitInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ForwardTypeOuterClass.getDescriptor();

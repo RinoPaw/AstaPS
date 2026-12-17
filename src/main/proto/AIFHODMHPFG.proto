@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum AIFHODMHPFG {
+  AIFHODMHPFG_MUTE = 0;
+  AIFHODMHPFG_LEAST_DURATION = 1;
+  AIFHODMHPFG_LEAST_REFRESH_TIME = 2;
+  AIFHODMHPFG_FIRST_SLOT = 3;
+}

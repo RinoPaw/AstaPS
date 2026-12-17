@@ -21,7 +21,7 @@ public class HandlerGetDungeonEntryExploreConditionReq extends PacketHandler {
         var player = session.getPlayer();
         if (entry == null
                 || entry.getSceneId() != req.getSceneId()
-                || entry.getDungeonEntryId() != req.getDungeonEntryScenePointId()) {
+                || entry.getDungeonEntryId() != req.getPointId()) {
             session.send(
                     new PacketGetDungeonEntryExploreConditionRsp(
                             Retcode.RET_DUNGEON_ENTER_FAIL, null, 0));
@@ -57,7 +57,7 @@ public class HandlerGetDungeonEntryExploreConditionReq extends PacketHandler {
         }
         session.send(
                 new PacketDungeonEntryToBeExploreNotify(
-                        req.getDungeonEntryScenePointId(),
+                        req.getPointId(),
                         req.getSceneId(),
                         req.getDungeonEntryConfigId()));
     }

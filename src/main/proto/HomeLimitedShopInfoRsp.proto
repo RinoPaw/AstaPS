@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeLimitedShopInfo.proto";
+
+// CmdId: 22879
+message HomeLimitedShopInfoRsp {
+  int32 retcode = 11;
+  HomeLimitedShopInfo shop_info = 14;
+}

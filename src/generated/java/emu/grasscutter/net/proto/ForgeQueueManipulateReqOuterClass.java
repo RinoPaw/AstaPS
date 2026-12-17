@@ -31,6 +31,12 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 forge_queue_id = 9;</code>
+     * @return The forgeQueueId.
+     */
+    int getForgeQueueId();
+
+    /**
      * <code>.ForgeQueueManipulateType manipulate_type = 15;</code>
      * @return The enum numeric value on the wire for manipulateType.
      */
@@ -40,14 +46,12 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
      * @return The manipulateType.
      */
     emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType getManipulateType();
-
-    /**
-     * <code>uint32 forge_queue_id = 12;</code>
-     * @return The forgeQueueId.
-     */
-    int getForgeQueueId();
   }
   /**
+   * <pre>
+   * CmdId: 6981
+   * </pre>
+   *
    * Protobuf type {@code ForgeQueueManipulateReq}
    */
   public static final class ForgeQueueManipulateReq extends
@@ -90,6 +94,17 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.ForgeQueueManipulateReqOuterClass.ForgeQueueManipulateReq.class, emu.grasscutter.net.proto.ForgeQueueManipulateReqOuterClass.ForgeQueueManipulateReq.Builder.class);
     }
 
+    public static final int FORGE_QUEUE_ID_FIELD_NUMBER = 9;
+    private int forgeQueueId_ = 0;
+    /**
+     * <code>uint32 forge_queue_id = 9;</code>
+     * @return The forgeQueueId.
+     */
+    @java.lang.Override
+    public int getForgeQueueId() {
+      return forgeQueueId_;
+    }
+
     public static final int MANIPULATE_TYPE_FIELD_NUMBER = 15;
     private int manipulateType_ = 0;
     /**
@@ -108,17 +123,6 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       return result == null ? emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.UNRECOGNIZED : result;
     }
 
-    public static final int FORGE_QUEUE_ID_FIELD_NUMBER = 12;
-    private int forgeQueueId_ = 0;
-    /**
-     * <code>uint32 forge_queue_id = 12;</code>
-     * @return The forgeQueueId.
-     */
-    @java.lang.Override
-    public int getForgeQueueId() {
-      return forgeQueueId_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -134,7 +138,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (forgeQueueId_ != 0) {
-        output.writeUInt32(12, forgeQueueId_);
+        output.writeUInt32(9, forgeQueueId_);
       }
       if (manipulateType_ != emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT.getNumber()) {
         output.writeEnum(15, manipulateType_);
@@ -145,7 +149,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       int size = 0;
       if (forgeQueueId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, forgeQueueId_);
+          .computeUInt32Size(9, forgeQueueId_);
       }
       if (manipulateType_ != emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType.ForgeQueueManipulateType_RECEIVE_OUTPUT.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
@@ -175,9 +179,9 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.ForgeQueueManipulateReqOuterClass.ForgeQueueManipulateReq other = (emu.grasscutter.net.proto.ForgeQueueManipulateReqOuterClass.ForgeQueueManipulateReq) obj;
 
-      if (manipulateType_ != other.manipulateType_) return false;
       if (getForgeQueueId()
           != other.getForgeQueueId()) return false;
+      if (manipulateType_ != other.manipulateType_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -189,10 +193,10 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MANIPULATE_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + manipulateType_;
       hash = (37 * hash) + FORGE_QUEUE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getForgeQueueId();
+      hash = (37 * hash) + MANIPULATE_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + manipulateType_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -291,6 +295,10 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6981
+     * </pre>
+     *
      * Protobuf type {@code ForgeQueueManipulateReq}
      */
     public static final class Builder extends
@@ -324,8 +332,8 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        manipulateType_ = 0;
         forgeQueueId_ = 0;
+        manipulateType_ = 0;
         return this;
       }
 
@@ -360,10 +368,10 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.ForgeQueueManipulateReqOuterClass.ForgeQueueManipulateReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.manipulateType_ = manipulateType_;
+          result.forgeQueueId_ = forgeQueueId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.forgeQueueId_ = forgeQueueId_;
+          result.manipulateType_ = manipulateType_;
         }
       }
 
@@ -379,11 +387,11 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ForgeQueueManipulateReqOuterClass.ForgeQueueManipulateReq other) {
         if (other == emu.grasscutter.net.proto.ForgeQueueManipulateReqOuterClass.ForgeQueueManipulateReq.getDefaultInstance()) return this;
-        if (other.manipulateType_ != 0) {
-          setManipulateTypeValue(other.getManipulateTypeValue());
-        }
         if (other.getForgeQueueId() != 0) {
           setForgeQueueId(other.getForgeQueueId());
+        }
+        if (other.manipulateType_ != 0) {
+          setManipulateTypeValue(other.getManipulateTypeValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -409,14 +417,14 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 72: {
                 forgeQueueId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 72
               case 120: {
                 manipulateType_ = input.readEnum();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 120
               default: {
@@ -436,6 +444,38 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
+      private int forgeQueueId_ ;
+      /**
+       * <code>uint32 forge_queue_id = 9;</code>
+       * @return The forgeQueueId.
+       */
+      @java.lang.Override
+      public int getForgeQueueId() {
+        return forgeQueueId_;
+      }
+      /**
+       * <code>uint32 forge_queue_id = 9;</code>
+       * @param value The forgeQueueId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setForgeQueueId(int value) {
+
+        forgeQueueId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 forge_queue_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearForgeQueueId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        forgeQueueId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int manipulateType_ = 0;
       /**
        * <code>.ForgeQueueManipulateType manipulate_type = 15;</code>
@@ -451,7 +491,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
        */
       public Builder setManipulateTypeValue(int value) {
         manipulateType_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -472,7 +512,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
        */
       public Builder setManipulateType(emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.ForgeQueueManipulateType value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         manipulateType_ = value.getNumber();
         onChanged();
         return this;
@@ -482,40 +522,8 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearManipulateType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        manipulateType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int forgeQueueId_ ;
-      /**
-       * <code>uint32 forge_queue_id = 12;</code>
-       * @return The forgeQueueId.
-       */
-      @java.lang.Override
-      public int getForgeQueueId() {
-        return forgeQueueId_;
-      }
-      /**
-       * <code>uint32 forge_queue_id = 12;</code>
-       * @param value The forgeQueueId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setForgeQueueId(int value) {
-
-        forgeQueueId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 forge_queue_id = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearForgeQueueId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        forgeQueueId_ = 0;
+        manipulateType_ = 0;
         onChanged();
         return this;
       }
@@ -587,9 +595,9 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
     java.lang.String[] descriptorData = {
       "\n\035ForgeQueueManipulateReq.proto\032\036ForgeQu" +
       "eueManipulateType.proto\"e\n\027ForgeQueueMan" +
-      "ipulateReq\0222\n\017manipulate_type\030\017 \001(\0162\031.Fo" +
-      "rgeQueueManipulateType\022\026\n\016forge_queue_id" +
-      "\030\014 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "ipulateReq\022\026\n\016forge_queue_id\030\t \001(\r\0222\n\017ma" +
+      "nipulate_type\030\017 \001(\0162\031.ForgeQueueManipula" +
+      "teTypeB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -602,7 +610,7 @@ public final class ForgeQueueManipulateReqOuterClass extends com.google.protobuf
     internal_static_ForgeQueueManipulateReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ForgeQueueManipulateReq_descriptor,
-        new java.lang.String[] { "ManipulateType", "ForgeQueueId", });
+        new java.lang.String[] { "ForgeQueueId", "ManipulateType", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ForgeQueueManipulateTypeOuterClass.getDescriptor();
   }

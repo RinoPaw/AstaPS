@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 23147
 message TakePlayerLevelRewardRsp {
-  int32 retcode = 12;
-  uint32 reward_id = 2;
-  uint32 level = 8;
+  uint32 level = 11;
+  uint32 reward_id = 13;
+  int32 retcode = 15;
 }

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _GCGArenaSettle {
+  uint32 LNLEPLMAAOF = 7;
+  uint32 GBEEIAALGGD = 11;
+}

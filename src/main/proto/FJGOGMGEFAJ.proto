@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalFuncSwitchConfigData.proto";
+import "BeyondLocalLevelConfigBasicData.proto";
+import "BeyondLocalLevelConfigFactionData.proto";
+import "BeyondLocalLevelConfigLoadingPageData.proto";
+import "BeyondLocalLevelConfigSettlementData.proto";
+import "BeyondLocalLevelMatchRuleData.proto";
+import "BeyondLocalLevelRespawnPointListData.proto";
+import "BeyondLocalLevelSpawnPointListData.proto";
+
+message FJGOGMGEFAJ {
+  BeyondLocalLevelConfigBasicData HMKKCMIIJOG = 1;
+  BeyondLocalLevelConfigFactionData KPAMHBMGOBJ = 2;
+  BeyondLocalLevelSpawnPointListData AEPJPKDLKJD = 3;
+  BeyondLocalLevelRespawnPointListData GBKPBLDOGLN = 4;
+  BeyondLocalLevelMatchRuleData HADJEOGAAON = 5;
+  BeyondLocalLevelConfigLoadingPageData CPMECBADPJN = 6;
+  BeyondLocalLevelConfigSettlementData ICGLHCDAANF = 7;
+  BeyondLocalFuncSwitchConfigData MPAFBBNECOB = 8;
+}

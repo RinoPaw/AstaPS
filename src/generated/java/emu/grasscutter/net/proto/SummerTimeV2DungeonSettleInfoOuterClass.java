@@ -31,12 +31,6 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_success = 4;</code>
-     * @return The isSuccess.
-     */
-    boolean getIsSuccess();
-
-    /**
      * <code>uint32 taken_reward_count = 2;</code>
      * @return The takenRewardCount.
      */
@@ -47,6 +41,12 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
      * @return The curDungeonRewardLimit.
      */
     int getCurDungeonRewardLimit();
+
+    /**
+     * <code>bool is_success = 4;</code>
+     * @return The isSuccess.
+     */
+    boolean getIsSuccess();
   }
   /**
    * Protobuf type {@code SummerTimeV2DungeonSettleInfo}
@@ -90,17 +90,6 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
               emu.grasscutter.net.proto.SummerTimeV2DungeonSettleInfoOuterClass.SummerTimeV2DungeonSettleInfo.class, emu.grasscutter.net.proto.SummerTimeV2DungeonSettleInfoOuterClass.SummerTimeV2DungeonSettleInfo.Builder.class);
     }
 
-    public static final int IS_SUCCESS_FIELD_NUMBER = 4;
-    private boolean isSuccess_ = false;
-    /**
-     * <code>bool is_success = 4;</code>
-     * @return The isSuccess.
-     */
-    @java.lang.Override
-    public boolean getIsSuccess() {
-      return isSuccess_;
-    }
-
     public static final int TAKEN_REWARD_COUNT_FIELD_NUMBER = 2;
     private int takenRewardCount_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
     @java.lang.Override
     public int getCurDungeonRewardLimit() {
       return curDungeonRewardLimit_;
+    }
+
+    public static final int IS_SUCCESS_FIELD_NUMBER = 4;
+    private boolean isSuccess_ = false;
+    /**
+     * <code>bool is_success = 4;</code>
+     * @return The isSuccess.
+     */
+    @java.lang.Override
+    public boolean getIsSuccess() {
+      return isSuccess_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.SummerTimeV2DungeonSettleInfoOuterClass.SummerTimeV2DungeonSettleInfo other = (emu.grasscutter.net.proto.SummerTimeV2DungeonSettleInfoOuterClass.SummerTimeV2DungeonSettleInfo) obj;
 
-      if (getIsSuccess()
-          != other.getIsSuccess()) return false;
       if (getTakenRewardCount()
           != other.getTakenRewardCount()) return false;
       if (getCurDungeonRewardLimit()
           != other.getCurDungeonRewardLimit()) return false;
+      if (getIsSuccess()
+          != other.getIsSuccess()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IS_SUCCESS_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsSuccess());
       hash = (37 * hash) + TAKEN_REWARD_COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getTakenRewardCount();
       hash = (37 * hash) + CUR_DUNGEON_REWARD_LIMIT_FIELD_NUMBER;
       hash = (53 * hash) + getCurDungeonRewardLimit();
+      hash = (37 * hash) + IS_SUCCESS_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsSuccess());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isSuccess_ = false;
         takenRewardCount_ = 0;
         curDungeonRewardLimit_ = 0;
+        isSuccess_ = false;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.SummerTimeV2DungeonSettleInfoOuterClass.SummerTimeV2DungeonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isSuccess_ = isSuccess_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.takenRewardCount_ = takenRewardCount_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.curDungeonRewardLimit_ = curDungeonRewardLimit_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isSuccess_ = isSuccess_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SummerTimeV2DungeonSettleInfoOuterClass.SummerTimeV2DungeonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.SummerTimeV2DungeonSettleInfoOuterClass.SummerTimeV2DungeonSettleInfo.getDefaultInstance()) return this;
-        if (other.getIsSuccess() != false) {
-          setIsSuccess(other.getIsSuccess());
-        }
         if (other.getTakenRewardCount() != 0) {
           setTakenRewardCount(other.getTakenRewardCount());
         }
         if (other.getCurDungeonRewardLimit() != 0) {
           setCurDungeonRewardLimit(other.getCurDungeonRewardLimit());
+        }
+        if (other.getIsSuccess() != false) {
+          setIsSuccess(other.getIsSuccess());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,17 +435,17 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
                 break;
               case 16: {
                 takenRewardCount_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 16
               case 24: {
                 curDungeonRewardLimit_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 24
               case 32: {
                 isSuccess_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 32
               default: {
@@ -465,38 +465,6 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private boolean isSuccess_ ;
-      /**
-       * <code>bool is_success = 4;</code>
-       * @return The isSuccess.
-       */
-      @java.lang.Override
-      public boolean getIsSuccess() {
-        return isSuccess_;
-      }
-      /**
-       * <code>bool is_success = 4;</code>
-       * @param value The isSuccess to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsSuccess(boolean value) {
-
-        isSuccess_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_success = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsSuccess() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isSuccess_ = false;
-        onChanged();
-        return this;
-      }
-
       private int takenRewardCount_ ;
       /**
        * <code>uint32 taken_reward_count = 2;</code>
@@ -514,7 +482,7 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
       public Builder setTakenRewardCount(int value) {
 
         takenRewardCount_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,7 +491,7 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearTakenRewardCount() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         takenRewardCount_ = 0;
         onChanged();
         return this;
@@ -546,7 +514,7 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
       public Builder setCurDungeonRewardLimit(int value) {
 
         curDungeonRewardLimit_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +523,40 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearCurDungeonRewardLimit() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         curDungeonRewardLimit_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isSuccess_ ;
+      /**
+       * <code>bool is_success = 4;</code>
+       * @return The isSuccess.
+       */
+      @java.lang.Override
+      public boolean getIsSuccess() {
+        return isSuccess_;
+      }
+      /**
+       * <code>bool is_success = 4;</code>
+       * @param value The isSuccess to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsSuccess(boolean value) {
+
+        isSuccess_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_success = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsSuccess() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isSuccess_ = false;
         onChanged();
         return this;
       }
@@ -627,10 +627,11 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n#SummerTimeV2DungeonSettleInfo.proto\"q\n" +
-      "\035SummerTimeV2DungeonSettleInfo\022\022\n\nis_suc" +
-      "cess\030\004 \001(\010\022\032\n\022taken_reward_count\030\002 \001(\r\022 " +
-      "\n\030cur_dungeon_reward_limit\030\003 \001(\rB\033\n\031emu." +
-      "grasscutter.net.protob\006proto3"
+      "\035SummerTimeV2DungeonSettleInfo\022\032\n\022taken_" +
+      "reward_count\030\002 \001(\r\022 \n\030cur_dungeon_reward" +
+      "_limit\030\003 \001(\r\022\022\n\nis_success\030\004 \001(\010BD\n\031emu." +
+      "grasscutter.net.protoB\'SummerTimeV2Dunge" +
+      "onSettleInfoOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +642,7 @@ public final class SummerTimeV2DungeonSettleInfoOuterClass extends com.google.pr
     internal_static_SummerTimeV2DungeonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SummerTimeV2DungeonSettleInfo_descriptor,
-        new java.lang.String[] { "IsSuccess", "TakenRewardCount", "CurDungeonRewardLimit", });
+        new java.lang.String[] { "TakenRewardCount", "CurDungeonRewardLimit", "IsSuccess", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

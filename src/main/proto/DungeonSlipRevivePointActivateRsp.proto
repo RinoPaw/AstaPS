@@ -2,9 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "Retcode.proto";
-
+// CmdId: 3606
 message DungeonSlipRevivePointActivateRsp {
+  int32 retcode = 7;
   uint32 slip_revive_point_id = 9;
-  int32 retcode = 14;
 }

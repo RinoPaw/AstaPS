@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "EffigyChallengeV2EnterDungeonReqOuterClass";
+
+message EffigyChallengeV2EnterDungeonReq {
+  uint32 level_id = 1;
+  uint32 challenge_mode_difficulty = 2;
+  uint32 challenge_mode_skill_no = 3;
+}

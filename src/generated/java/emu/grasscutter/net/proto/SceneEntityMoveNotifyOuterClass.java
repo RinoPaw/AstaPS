@@ -31,54 +31,58 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.MotionInfo motion_info = 11;</code>
-     * @return Whether the motionInfo field is set.
-     */
-    boolean hasMotionInfo();
-    /**
-     * <code>.MotionInfo motion_info = 11;</code>
-     * @return The motionInfo.
-     */
-    emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo getMotionInfo();
-    /**
-     * <code>.MotionInfo motion_info = 11;</code>
-     */
-    emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder getMotionInfoOrBuilder();
-
-    /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
-     * @return Whether the interpolateMoveInfo field is set.
-     */
-    boolean hasInterpolateMoveInfo();
-    /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
-     * @return The interpolateMoveInfo.
-     */
-    emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo getInterpolateMoveInfo();
-    /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
-     */
-    emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder getInterpolateMoveInfoOrBuilder();
-
-    /**
-     * <code>uint32 scene_time = 1;</code>
-     * @return The sceneTime.
-     */
-    int getSceneTime();
-
-    /**
-     * <code>uint32 reliable_seq = 2;</code>
+     * <code>uint32 reliable_seq = 7;</code>
      * @return The reliableSeq.
      */
     int getReliableSeq();
 
     /**
-     * <code>uint32 entity_id = 15;</code>
+     * <code>uint32 scene_time = 8;</code>
+     * @return The sceneTime.
+     */
+    int getSceneTime();
+
+    /**
+     * <code>uint32 entity_id = 12;</code>
      * @return The entityId.
      */
     int getEntityId();
+
+    /**
+     * <code>.MotionInfo motion_info = 14;</code>
+     * @return Whether the motionInfo field is set.
+     */
+    boolean hasMotionInfo();
+    /**
+     * <code>.MotionInfo motion_info = 14;</code>
+     * @return The motionInfo.
+     */
+    emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo getMotionInfo();
+    /**
+     * <code>.MotionInfo motion_info = 14;</code>
+     */
+    emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder getMotionInfoOrBuilder();
+
+    /**
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
+     * @return Whether the interpolateMoveInfo field is set.
+     */
+    boolean hasInterpolateMoveInfo();
+    /**
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
+     * @return The interpolateMoveInfo.
+     */
+    emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo getInterpolateMoveInfo();
+    /**
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
+     */
+    emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder getInterpolateMoveInfoOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 25664
+   * </pre>
+   *
    * Protobuf type {@code SceneEntityMoveNotify}
    */
   public static final class SceneEntityMoveNotify extends
@@ -121,73 +125,10 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
     }
 
     private int bitField0_;
-    public static final int MOTION_INFO_FIELD_NUMBER = 11;
-    private emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo motionInfo_;
-    /**
-     * <code>.MotionInfo motion_info = 11;</code>
-     * @return Whether the motionInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasMotionInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.MotionInfo motion_info = 11;</code>
-     * @return The motionInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo getMotionInfo() {
-      return motionInfo_ == null ? emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.getDefaultInstance() : motionInfo_;
-    }
-    /**
-     * <code>.MotionInfo motion_info = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder getMotionInfoOrBuilder() {
-      return motionInfo_ == null ? emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.getDefaultInstance() : motionInfo_;
-    }
-
-    public static final int _INTERPOLATE_MOVE_INFO_FIELD_NUMBER = 8;
-    private emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo InterpolateMoveInfo_;
-    /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
-     * @return Whether the interpolateMoveInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasInterpolateMoveInfo() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
-     * @return The interpolateMoveInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo getInterpolateMoveInfo() {
-      return InterpolateMoveInfo_ == null ? emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.getDefaultInstance() : InterpolateMoveInfo_;
-    }
-    /**
-     * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder getInterpolateMoveInfoOrBuilder() {
-      return InterpolateMoveInfo_ == null ? emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.getDefaultInstance() : InterpolateMoveInfo_;
-    }
-
-    public static final int SCENE_TIME_FIELD_NUMBER = 1;
-    private int sceneTime_ = 0;
-    /**
-     * <code>uint32 scene_time = 1;</code>
-     * @return The sceneTime.
-     */
-    @java.lang.Override
-    public int getSceneTime() {
-      return sceneTime_;
-    }
-
-    public static final int RELIABLE_SEQ_FIELD_NUMBER = 2;
+    public static final int RELIABLE_SEQ_FIELD_NUMBER = 7;
     private int reliableSeq_ = 0;
     /**
-     * <code>uint32 reliable_seq = 2;</code>
+     * <code>uint32 reliable_seq = 7;</code>
      * @return The reliableSeq.
      */
     @java.lang.Override
@@ -195,15 +136,78 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
       return reliableSeq_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 15;
+    public static final int SCENE_TIME_FIELD_NUMBER = 8;
+    private int sceneTime_ = 0;
+    /**
+     * <code>uint32 scene_time = 8;</code>
+     * @return The sceneTime.
+     */
+    @java.lang.Override
+    public int getSceneTime() {
+      return sceneTime_;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 12;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 15;</code>
+     * <code>uint32 entity_id = 12;</code>
      * @return The entityId.
      */
     @java.lang.Override
     public int getEntityId() {
       return entityId_;
+    }
+
+    public static final int MOTION_INFO_FIELD_NUMBER = 14;
+    private emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo motionInfo_;
+    /**
+     * <code>.MotionInfo motion_info = 14;</code>
+     * @return Whether the motionInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasMotionInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.MotionInfo motion_info = 14;</code>
+     * @return The motionInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo getMotionInfo() {
+      return motionInfo_ == null ? emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.getDefaultInstance() : motionInfo_;
+    }
+    /**
+     * <code>.MotionInfo motion_info = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder getMotionInfoOrBuilder() {
+      return motionInfo_ == null ? emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.getDefaultInstance() : motionInfo_;
+    }
+
+    public static final int _INTERPOLATE_MOVE_INFO_FIELD_NUMBER = 15;
+    private emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo InterpolateMoveInfo_;
+    /**
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
+     * @return Whether the interpolateMoveInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasInterpolateMoveInfo() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
+     * @return The interpolateMoveInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo getInterpolateMoveInfo() {
+      return InterpolateMoveInfo_ == null ? emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.getDefaultInstance() : InterpolateMoveInfo_;
+    }
+    /**
+     * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder getInterpolateMoveInfoOrBuilder() {
+      return InterpolateMoveInfo_ == null ? emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.getDefaultInstance() : InterpolateMoveInfo_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -220,44 +224,44 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (sceneTime_ != 0) {
-        output.writeUInt32(1, sceneTime_);
-      }
       if (reliableSeq_ != 0) {
-        output.writeUInt32(2, reliableSeq_);
+        output.writeUInt32(7, reliableSeq_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(8, getInterpolateMoveInfo());
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getMotionInfo());
+      if (sceneTime_ != 0) {
+        output.writeUInt32(8, sceneTime_);
       }
       if (entityId_ != 0) {
-        output.writeUInt32(15, entityId_);
+        output.writeUInt32(12, entityId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(14, getMotionInfo());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(15, getInterpolateMoveInfo());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (sceneTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, sceneTime_);
-      }
       if (reliableSeq_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, reliableSeq_);
+          .computeUInt32Size(7, reliableSeq_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (sceneTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getInterpolateMoveInfo());
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getMotionInfo());
+          .computeUInt32Size(8, sceneTime_);
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, entityId_);
+          .computeUInt32Size(12, entityId_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(14, getMotionInfo());
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(15, getInterpolateMoveInfo());
       }
       return size;
     }
@@ -283,6 +287,12 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.SceneEntityMoveNotifyOuterClass.SceneEntityMoveNotify other = (emu.grasscutter.net.proto.SceneEntityMoveNotifyOuterClass.SceneEntityMoveNotify) obj;
 
+      if (getReliableSeq()
+          != other.getReliableSeq()) return false;
+      if (getSceneTime()
+          != other.getSceneTime()) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
       if (hasMotionInfo() != other.hasMotionInfo()) return false;
       if (hasMotionInfo()) {
         if (!getMotionInfo()
@@ -293,12 +303,6 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         if (!getInterpolateMoveInfo()
             .equals(other.getInterpolateMoveInfo())) return false;
       }
-      if (getSceneTime()
-          != other.getSceneTime()) return false;
-      if (getReliableSeq()
-          != other.getReliableSeq()) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -310,6 +314,12 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RELIABLE_SEQ_FIELD_NUMBER;
+      hash = (53 * hash) + getReliableSeq();
+      hash = (37 * hash) + SCENE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getSceneTime();
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
       if (hasMotionInfo()) {
         hash = (37 * hash) + MOTION_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getMotionInfo().hashCode();
@@ -318,12 +328,6 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         hash = (37 * hash) + _INTERPOLATE_MOVE_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getInterpolateMoveInfo().hashCode();
       }
-      hash = (37 * hash) + SCENE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getSceneTime();
-      hash = (37 * hash) + RELIABLE_SEQ_FIELD_NUMBER;
-      hash = (53 * hash) + getReliableSeq();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -422,6 +426,10 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25664
+     * </pre>
+     *
      * Protobuf type {@code SceneEntityMoveNotify}
      */
     public static final class Builder extends
@@ -462,6 +470,9 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        reliableSeq_ = 0;
+        sceneTime_ = 0;
+        entityId_ = 0;
         motionInfo_ = null;
         if (motionInfoBuilder_ != null) {
           motionInfoBuilder_.dispose();
@@ -472,9 +483,6 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
           InterpolateMoveInfoBuilder_.dispose();
           InterpolateMoveInfoBuilder_ = null;
         }
-        sceneTime_ = 0;
-        reliableSeq_ = 0;
-        entityId_ = 0;
         return this;
       }
 
@@ -508,27 +516,27 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
 
       private void buildPartial0(emu.grasscutter.net.proto.SceneEntityMoveNotifyOuterClass.SceneEntityMoveNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.reliableSeq_ = reliableSeq_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.sceneTime_ = sceneTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.entityId_ = entityId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.motionInfo_ = motionInfoBuilder_ == null
               ? motionInfo_
               : motionInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.InterpolateMoveInfo_ = InterpolateMoveInfoBuilder_ == null
               ? InterpolateMoveInfo_
               : InterpolateMoveInfoBuilder_.build();
           to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.sceneTime_ = sceneTime_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.reliableSeq_ = reliableSeq_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.entityId_ = entityId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -545,20 +553,20 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SceneEntityMoveNotifyOuterClass.SceneEntityMoveNotify other) {
         if (other == emu.grasscutter.net.proto.SceneEntityMoveNotifyOuterClass.SceneEntityMoveNotify.getDefaultInstance()) return this;
+        if (other.getReliableSeq() != 0) {
+          setReliableSeq(other.getReliableSeq());
+        }
+        if (other.getSceneTime() != 0) {
+          setSceneTime(other.getSceneTime());
+        }
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
         if (other.hasMotionInfo()) {
           mergeMotionInfo(other.getMotionInfo());
         }
         if (other.hasInterpolateMoveInfo()) {
           mergeInterpolateMoveInfo(other.getInterpolateMoveInfo());
-        }
-        if (other.getSceneTime() != 0) {
-          setSceneTime(other.getSceneTime());
-        }
-        if (other.getReliableSeq() != 0) {
-          setReliableSeq(other.getReliableSeq());
-        }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -584,35 +592,35 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 8: {
-                sceneTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 8
-              case 16: {
+              case 56: {
                 reliableSeq_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 66: {
-                input.readMessage(
-                    internalGetInterpolateMoveInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 56
+              case 64: {
+                sceneTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 66
-              case 90: {
+              } // case 64
+              case 96: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
+              case 114: {
                 input.readMessage(
                     internalGetMotionInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
-              } // case 90
-              case 120: {
-                entityId_ = input.readUInt32();
+              } // case 114
+              case 122: {
+                input.readMessage(
+                    internalGetInterpolateMoveInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 120
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -630,18 +638,114 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private int reliableSeq_ ;
+      /**
+       * <code>uint32 reliable_seq = 7;</code>
+       * @return The reliableSeq.
+       */
+      @java.lang.Override
+      public int getReliableSeq() {
+        return reliableSeq_;
+      }
+      /**
+       * <code>uint32 reliable_seq = 7;</code>
+       * @param value The reliableSeq to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReliableSeq(int value) {
+
+        reliableSeq_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reliable_seq = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReliableSeq() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        reliableSeq_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int sceneTime_ ;
+      /**
+       * <code>uint32 scene_time = 8;</code>
+       * @return The sceneTime.
+       */
+      @java.lang.Override
+      public int getSceneTime() {
+        return sceneTime_;
+      }
+      /**
+       * <code>uint32 scene_time = 8;</code>
+       * @param value The sceneTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSceneTime(int value) {
+
+        sceneTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 scene_time = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        sceneTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 12;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 12;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo motionInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder> motionInfoBuilder_;
       /**
-       * <code>.MotionInfo motion_info = 11;</code>
+       * <code>.MotionInfo motion_info = 14;</code>
        * @return Whether the motionInfo field is set.
        */
       public boolean hasMotionInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
-       * <code>.MotionInfo motion_info = 11;</code>
+       * <code>.MotionInfo motion_info = 14;</code>
        * @return The motionInfo.
        */
       public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo getMotionInfo() {
@@ -652,7 +756,7 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.MotionInfo motion_info = 11;</code>
+       * <code>.MotionInfo motion_info = 14;</code>
        */
       public Builder setMotionInfo(emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo value) {
         if (motionInfoBuilder_ == null) {
@@ -661,12 +765,12 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         } else {
           motionInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.MotionInfo motion_info = 11;</code>
+       * <code>.MotionInfo motion_info = 14;</code>
        */
       public Builder setMotionInfo(
           emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder builderForValue) {
@@ -675,16 +779,16 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         } else {
           motionInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>.MotionInfo motion_info = 11;</code>
+       * <code>.MotionInfo motion_info = 14;</code>
        */
       public Builder mergeMotionInfo(emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo value) {
         if (motionInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             motionInfo_ != null &&
             motionInfo_ != emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.getDefaultInstance()) {
             getMotionInfoBuilder().mergeFrom(value);
@@ -695,16 +799,16 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
           motionInfoBuilder_.mergeFrom(value);
         }
         if (motionInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.MotionInfo motion_info = 11;</code>
+       * <code>.MotionInfo motion_info = 14;</code>
        */
       public Builder clearMotionInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         motionInfo_ = null;
         if (motionInfoBuilder_ != null) {
           motionInfoBuilder_.dispose();
@@ -714,15 +818,15 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.MotionInfo motion_info = 11;</code>
+       * <code>.MotionInfo motion_info = 14;</code>
        */
       public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder getMotionInfoBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetMotionInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MotionInfo motion_info = 11;</code>
+       * <code>.MotionInfo motion_info = 14;</code>
        */
       public emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder getMotionInfoOrBuilder() {
         if (motionInfoBuilder_ != null) {
@@ -733,7 +837,7 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>.MotionInfo motion_info = 11;</code>
+       * <code>.MotionInfo motion_info = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfo.Builder, emu.grasscutter.net.proto.MotionInfoOuterClass.MotionInfoOrBuilder> 
@@ -753,14 +857,14 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo, emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.Builder, emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder> InterpolateMoveInfoBuilder_;
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
        * @return Whether the interpolateMoveInfo field is set.
        */
       public boolean hasInterpolateMoveInfo() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
        * @return The interpolateMoveInfo.
        */
       public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo getInterpolateMoveInfo() {
@@ -771,7 +875,7 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
        */
       public Builder setInterpolateMoveInfo(emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo value) {
         if (InterpolateMoveInfoBuilder_ == null) {
@@ -780,12 +884,12 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         } else {
           InterpolateMoveInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
        */
       public Builder setInterpolateMoveInfo(
           emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.Builder builderForValue) {
@@ -794,16 +898,16 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         } else {
           InterpolateMoveInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
        */
       public Builder mergeInterpolateMoveInfo(emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo value) {
         if (InterpolateMoveInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000010) != 0) &&
             InterpolateMoveInfo_ != null &&
             InterpolateMoveInfo_ != emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.getDefaultInstance()) {
             getInterpolateMoveInfoBuilder().mergeFrom(value);
@@ -814,16 +918,16 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
           InterpolateMoveInfoBuilder_.mergeFrom(value);
         }
         if (InterpolateMoveInfo_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
        */
       public Builder clearInterpolateMoveInfo() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000010);
         InterpolateMoveInfo_ = null;
         if (InterpolateMoveInfoBuilder_ != null) {
           InterpolateMoveInfoBuilder_.dispose();
@@ -833,15 +937,15 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
        */
       public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.Builder getInterpolateMoveInfoBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000010;
         onChanged();
         return internalGetInterpolateMoveInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
        */
       public emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder getInterpolateMoveInfoOrBuilder() {
         if (InterpolateMoveInfoBuilder_ != null) {
@@ -852,7 +956,7 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>._InterpolateMoveInfo _interpolate_move_info = 8;</code>
+       * <code>._InterpolateMoveInfo _interpolate_move_info = 15;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo, emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfo.Builder, emu.grasscutter.net.proto.InterpolateMoveInfo._InterpolateMoveInfoOrBuilder> 
@@ -866,102 +970,6 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
           InterpolateMoveInfo_ = null;
         }
         return InterpolateMoveInfoBuilder_;
-      }
-
-      private int sceneTime_ ;
-      /**
-       * <code>uint32 scene_time = 1;</code>
-       * @return The sceneTime.
-       */
-      @java.lang.Override
-      public int getSceneTime() {
-        return sceneTime_;
-      }
-      /**
-       * <code>uint32 scene_time = 1;</code>
-       * @param value The sceneTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSceneTime(int value) {
-
-        sceneTime_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 scene_time = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSceneTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        sceneTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int reliableSeq_ ;
-      /**
-       * <code>uint32 reliable_seq = 2;</code>
-       * @return The reliableSeq.
-       */
-      @java.lang.Override
-      public int getReliableSeq() {
-        return reliableSeq_;
-      }
-      /**
-       * <code>uint32 reliable_seq = 2;</code>
-       * @param value The reliableSeq to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReliableSeq(int value) {
-
-        reliableSeq_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 reliable_seq = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReliableSeq() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        reliableSeq_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 15;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 15;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        entityId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:SceneEntityMoveNotify)
@@ -1031,11 +1039,11 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033SceneEntityMoveNotify.proto\032\020MotionInf" +
       "o.proto\032\032_InterpolateMoveInfo.proto\"\255\001\n\025" +
-      "SceneEntityMoveNotify\022 \n\013motion_info\030\013 \001" +
-      "(\0132\013.MotionInfo\0225\n\026_interpolate_move_inf" +
-      "o\030\010 \001(\0132\025._InterpolateMoveInfo\022\022\n\nscene_" +
-      "time\030\001 \001(\r\022\024\n\014reliable_seq\030\002 \001(\r\022\021\n\tenti" +
-      "ty_id\030\017 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "SceneEntityMoveNotify\022\024\n\014reliable_seq\030\007 " +
+      "\001(\r\022\022\n\nscene_time\030\010 \001(\r\022\021\n\tentity_id\030\014 \001" +
+      "(\r\022 \n\013motion_info\030\016 \001(\0132\013.MotionInfo\0225\n\026" +
+      "_interpolate_move_info\030\017 \001(\0132\025._Interpol" +
+      "ateMoveInfoB\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1049,7 +1057,7 @@ public final class SceneEntityMoveNotifyOuterClass extends com.google.protobuf.G
     internal_static_SceneEntityMoveNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneEntityMoveNotify_descriptor,
-        new java.lang.String[] { "MotionInfo", "InterpolateMoveInfo", "SceneTime", "ReliableSeq", "EntityId", });
+        new java.lang.String[] { "ReliableSeq", "SceneTime", "EntityId", "MotionInfo", "InterpolateMoveInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MotionInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.InterpolateMoveInfo.getDescriptor();

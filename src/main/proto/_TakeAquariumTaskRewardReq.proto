@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25409
+message _TakeAquariumTaskRewardReq {
+  uint32 _aquarium_diving_task_id = 3;
+}

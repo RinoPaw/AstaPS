@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 1472
 message HomeAvatarAllFinishRewardNotify {
-  repeated uint32 event_id_list = 1;
+  repeated uint32 event_id_list = 7;
 }

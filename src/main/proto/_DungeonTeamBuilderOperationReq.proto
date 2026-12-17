@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_DungeonTeamBuilderOperation.proto";
+
+// CmdId: 28698
+message _DungeonTeamBuilderOperationReq {
+  _DungeonTeamBuilderOperation _dungeon_team_builder_op = 14;
+}

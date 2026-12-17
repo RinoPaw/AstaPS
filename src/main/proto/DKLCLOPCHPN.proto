@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ADJNGOOFKGJ.proto";
+import "KNNPNKCGMJH.proto";
+
+message DKLCLOPCHPN {
+  uint32 guid = 1;
+  string NCFPGCJCDLB = 2;
+  ADJNGOOFKGJ HKCMKAOIEMN = 3;
+  KNNPNKCGMJH GGCPEGBDKLE = 4;
+  bool OGKMAPMLKPF = 5;
+  uint64 PLDGPODPFPJ = 6;
+  uint32 checksum = 7;
+  uint32 entity_type = 8;
+  string NPEJAEHPNOP = 9;
+  bool IBNIJBLOACA = 10;
+  uint32 EKGLLHJCPHA = 11;
+  uint32 FNGBOAPBLPJ = 12;
+}

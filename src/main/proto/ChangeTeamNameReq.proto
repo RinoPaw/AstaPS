@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 1300
 message ChangeTeamNameReq {
-  string team_name = 8;
-  int32 team_id = 2;
+  string team_name = 3;
+  int32 team_id = 10;
 }

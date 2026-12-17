@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AAMJNGKOICE {
+  bool is_finished = 1;
+  bool is_open = 8;
+  uint32 max_score = 9;
+  uint32 level_id = 15;
+}

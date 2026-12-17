@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalTimelineAssetEffectTrackData.proto";
+import "BeyondLocalTimelineAssetNormalTrackData.proto";
+
+message BeyondLocalTimelineAssetTrackDetailData {
+  int32 HEEIBJEEENP = 1;
+  oneof detail {
+    BeyondLocalTimelineAssetNormalTrackData normal_track = 11;
+    BeyondLocalTimelineAssetEffectTrackData effect_track = 12;
+  }
+}

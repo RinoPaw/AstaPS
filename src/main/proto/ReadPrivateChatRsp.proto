@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 29344
 message ReadPrivateChatRsp {
-  int32 retcode = 13;
+  int32 retcode = 14;
 }

@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message IJAHBPBKCEC {
+  bool is_limit = 8;
+  uint32 KMJEDMBMGIJ = 13;
+}

@@ -1,8 +1,9 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-
+// CmdId: 28859
 message GetReliquaryDustSelectReq {
-  bool is_use_new = 4;
-  uint64 guid = 8;
+  bool is_use_new = 8;
+  uint64 guid = 12;
 }

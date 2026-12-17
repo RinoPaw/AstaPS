@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message AvatarRenameInfo {
-  string avatar_name = 9;
-  uint32 avatar_id = 5;
+  uint32 avatar_id = 8;
+  string avatar_name = 10;
 }

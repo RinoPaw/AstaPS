@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 8638
 message GroupUnloadNotify {
-  repeated uint32 group_list = 7;
+  repeated uint32 group_list = 15;
 }

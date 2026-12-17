@@ -31,6 +31,10 @@ public final class _TakeAllForgeOutputReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
   }
   /**
+   * <pre>
+   * CmdId: 25423
+   * </pre>
+   *
    * Protobuf type {@code _TakeAllForgeOutputReq}
    */
   public static final class _TakeAllForgeOutputReq extends
@@ -218,6 +222,10 @@ public final class _TakeAllForgeOutputReqOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25423
+     * </pre>
+     *
      * Protobuf type {@code _TakeAllForgeOutputReq}
      */
     public static final class Builder extends

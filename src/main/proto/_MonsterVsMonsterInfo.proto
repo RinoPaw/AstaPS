@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AMKMPOPMKPG.proto";
+import "NDCEMOCILAE.proto";
+
+message _MonsterVsMonsterInfo {
+  AMKMPOPMKPG LCEDOEAMEFM = 1;
+  NDCEMOCILAE MPHKNJIKJLP = 2;
+  uint32 _round_num = 3;
+  uint32 BCDCLAMOOPF = 4;
+  uint32 INAPKPKENKN = 5;
+}

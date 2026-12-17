@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EFFHGMAFHIB.proto";
+
+message CFMJIAGKBBD {
+  uint32 AHKNNHBJPFM = 1;
+  repeated uint32 BBFOGPLIBID = 2;
+  repeated EFFHGMAFHIB level_info_list = 4;
+  uint32 DFDIHHJHJMG = 9;
+  uint32 _win_count = 14;
+}

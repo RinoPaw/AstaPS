@@ -31,6 +31,17 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>.FoundationStatus status = 1;</code>
+     * @return The enum numeric value on the wire for status.
+     */
+    int getStatusValue();
+    /**
+     * <code>.FoundationStatus status = 1;</code>
+     * @return The status.
+     */
+    emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus getStatus();
+
+    /**
      * <code>repeated uint32 uid_list = 2;</code>
      * @return A list containing the uidList.
      */
@@ -46,17 +57,6 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
      * @return The uidList at the given index.
      */
     int getUidList(int index);
-
-    /**
-     * <code>.FoundationStatus status = 1;</code>
-     * @return The enum numeric value on the wire for status.
-     */
-    int getStatusValue();
-    /**
-     * <code>.FoundationStatus status = 1;</code>
-     * @return The status.
-     */
-    emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus getStatus();
 
     /**
      * <code>uint32 current_building_id = 3;</code>
@@ -92,8 +92,8 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
       super(builder);
     }
     private FoundationInfo() {
-      uidList_ = emptyIntList();
       status_ = 0;
+      uidList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -112,6 +112,24 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
       return emu.grasscutter.net.proto.FoundationInfoOuterClass.internal_static_FoundationInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.FoundationInfoOuterClass.FoundationInfo.class, emu.grasscutter.net.proto.FoundationInfoOuterClass.FoundationInfo.Builder.class);
+    }
+
+    public static final int STATUS_FIELD_NUMBER = 1;
+    private int status_ = 0;
+    /**
+     * <code>.FoundationStatus status = 1;</code>
+     * @return The enum numeric value on the wire for status.
+     */
+    @java.lang.Override public int getStatusValue() {
+      return status_;
+    }
+    /**
+     * <code>.FoundationStatus status = 1;</code>
+     * @return The status.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus getStatus() {
+      emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus result = emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus.forNumber(status_);
+      return result == null ? emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus.UNRECOGNIZED : result;
     }
 
     public static final int UID_LIST_FIELD_NUMBER = 2;
@@ -143,24 +161,6 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
       return uidList_.getInt(index);
     }
     private int uidListMemoizedSerializedSize = -1;
-
-    public static final int STATUS_FIELD_NUMBER = 1;
-    private int status_ = 0;
-    /**
-     * <code>.FoundationStatus status = 1;</code>
-     * @return The enum numeric value on the wire for status.
-     */
-    @java.lang.Override public int getStatusValue() {
-      return status_;
-    }
-    /**
-     * <code>.FoundationStatus status = 1;</code>
-     * @return The status.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus getStatus() {
-      emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus result = emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus.forNumber(status_);
-      return result == null ? emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus.UNRECOGNIZED : result;
-    }
 
     public static final int CURRENT_BUILDING_ID_FIELD_NUMBER = 3;
     private int currentBuildingId_ = 0;
@@ -269,9 +269,9 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.FoundationInfoOuterClass.FoundationInfo other = (emu.grasscutter.net.proto.FoundationInfoOuterClass.FoundationInfo) obj;
 
+      if (status_ != other.status_) return false;
       if (!getUidListList()
           .equals(other.getUidListList())) return false;
-      if (status_ != other.status_) return false;
       if (getCurrentBuildingId()
           != other.getCurrentBuildingId()) return false;
       if (getLockedByUid()
@@ -287,12 +287,12 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STATUS_FIELD_NUMBER;
+      hash = (53 * hash) + status_;
       if (getUidListCount() > 0) {
         hash = (37 * hash) + UID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getUidListList().hashCode();
       }
-      hash = (37 * hash) + STATUS_FIELD_NUMBER;
-      hash = (53 * hash) + status_;
       hash = (37 * hash) + CURRENT_BUILDING_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCurrentBuildingId();
       hash = (37 * hash) + LOCKED_BY_UID_FIELD_NUMBER;
@@ -428,8 +428,8 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        uidList_ = emptyIntList();
         status_ = 0;
+        uidList_ = emptyIntList();
         currentBuildingId_ = 0;
         lockedByUid_ = 0;
         return this;
@@ -466,11 +466,11 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.FoundationInfoOuterClass.FoundationInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          uidList_.makeImmutable();
-          result.uidList_ = uidList_;
+          result.status_ = status_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.status_ = status_;
+          uidList_.makeImmutable();
+          result.uidList_ = uidList_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.currentBuildingId_ = currentBuildingId_;
@@ -492,19 +492,19 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FoundationInfoOuterClass.FoundationInfo other) {
         if (other == emu.grasscutter.net.proto.FoundationInfoOuterClass.FoundationInfo.getDefaultInstance()) return this;
+        if (other.status_ != 0) {
+          setStatusValue(other.getStatusValue());
+        }
         if (!other.uidList_.isEmpty()) {
           if (uidList_.isEmpty()) {
             uidList_ = other.uidList_;
             uidList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureUidListIsMutable();
             uidList_.addAll(other.uidList_);
           }
           onChanged();
-        }
-        if (other.status_ != 0) {
-          setStatusValue(other.getStatusValue());
         }
         if (other.getCurrentBuildingId() != 0) {
           setCurrentBuildingId(other.getCurrentBuildingId());
@@ -538,7 +538,7 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
                 break;
               case 8: {
                 status_ = input.readEnum();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -584,12 +584,64 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
+      private int status_ = 0;
+      /**
+       * <code>.FoundationStatus status = 1;</code>
+       * @return The enum numeric value on the wire for status.
+       */
+      @java.lang.Override public int getStatusValue() {
+        return status_;
+      }
+      /**
+       * <code>.FoundationStatus status = 1;</code>
+       * @param value The enum numeric value on the wire for status to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStatusValue(int value) {
+        status_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.FoundationStatus status = 1;</code>
+       * @return The status.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus getStatus() {
+        emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus result = emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus.forNumber(status_);
+        return result == null ? emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.FoundationStatus status = 1;</code>
+       * @param value The status to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setStatus(emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        status_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.FoundationStatus status = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStatus() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        status_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList uidList_ = emptyIntList();
       private void ensureUidListIsMutable() {
         if (!uidList_.isModifiable()) {
           uidList_ = makeMutableCopy(uidList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
        * <code>repeated uint32 uid_list = 2;</code>
@@ -626,7 +678,7 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
 
         ensureUidListIsMutable();
         uidList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -639,7 +691,7 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
 
         ensureUidListIsMutable();
         uidList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -653,7 +705,7 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
         ensureUidListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, uidList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -663,59 +715,7 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
        */
       public Builder clearUidList() {
         uidList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int status_ = 0;
-      /**
-       * <code>.FoundationStatus status = 1;</code>
-       * @return The enum numeric value on the wire for status.
-       */
-      @java.lang.Override public int getStatusValue() {
-        return status_;
-      }
-      /**
-       * <code>.FoundationStatus status = 1;</code>
-       * @param value The enum numeric value on the wire for status to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStatusValue(int value) {
-        status_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.FoundationStatus status = 1;</code>
-       * @return The status.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus getStatus() {
-        emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus result = emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus.forNumber(status_);
-        return result == null ? emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.FoundationStatus status = 1;</code>
-       * @param value The status to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setStatus(emu.grasscutter.net.proto.FoundationStatusOuterClass.FoundationStatus value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        status_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.FoundationStatus status = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStatus() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        status_ = 0;
         onChanged();
         return this;
       }
@@ -850,8 +850,8 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024FoundationInfo.proto\032\026FoundationStatus" +
-      ".proto\"y\n\016FoundationInfo\022\020\n\010uid_list\030\002 \003" +
-      "(\r\022!\n\006status\030\001 \001(\0162\021.FoundationStatus\022\033\n" +
+      ".proto\"y\n\016FoundationInfo\022!\n\006status\030\001 \001(\016" +
+      "2\021.FoundationStatus\022\020\n\010uid_list\030\002 \003(\r\022\033\n" +
       "\023current_building_id\030\003 \001(\r\022\025\n\rlocked_by_" +
       "uid\030\004 \001(\rB\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
@@ -866,7 +866,7 @@ public final class FoundationInfoOuterClass extends com.google.protobuf.Generate
     internal_static_FoundationInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FoundationInfo_descriptor,
-        new java.lang.String[] { "UidList", "Status", "CurrentBuildingId", "LockedByUid", });
+        new java.lang.String[] { "Status", "UidList", "CurrentBuildingId", "LockedByUid", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.FoundationStatusOuterClass.getDescriptor();
   }

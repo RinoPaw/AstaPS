@@ -1,0 +1,28 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondMoverConfigType.proto";
+import "EIOADNHKGIL.proto";
+import "PEBCBFJNEIK.proto";
+import "_FixedMoverInfo.proto";
+import "_RotateMoverInfo.proto";
+import "_RouteMoverInfo.proto";
+import "_VectorMoverInfo.proto";
+
+message BeyondMoverRuntimeInfo {
+  BeyondMoverConfigType ALJIDCOBJLL = 1;
+  string name = 2;
+  uint64 KEPGIPDEDLD = 3;
+  uint64 start_scene_time_ms = 4;
+  uint64 PIAHCDIFDGL = 5;
+  uint64 GHLHBPHEHPL = 6;
+  PEBCBFJNEIK GGFNBNELMFC = 7;
+  EIOADNHKGIL BAFIAKGGOPI = 8;
+  oneof detail {
+    _VectorMoverInfo vector_mover_info = 11;
+    _RotateMoverInfo rotate_mover_info = 12;
+    _RouteMoverInfo route_mover_info = 13;
+    _FixedMoverInfo fixed_mover_info = 14;
+  }
+}

@@ -31,6 +31,27 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 mail_id = 1;</code>
+     * @return The mailId.
+     */
+    int getMailId();
+
+    /**
+     * <code>.MailTextContent mail_text_content = 4;</code>
+     * @return Whether the mailTextContent field is set.
+     */
+    boolean hasMailTextContent();
+    /**
+     * <code>.MailTextContent mail_text_content = 4;</code>
+     * @return The mailTextContent.
+     */
+    emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent getMailTextContent();
+    /**
+     * <code>.MailTextContent mail_text_content = 4;</code>
+     */
+    emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder getMailTextContentOrBuilder();
+
+    /**
      * <code>repeated .MailItem item_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MailItemOuterClass.MailItem> 
@@ -53,6 +74,42 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
      */
     emu.grasscutter.net.proto.MailItemOuterClass.MailItemOrBuilder getItemListOrBuilder(
         int index);
+
+    /**
+     * <code>uint32 send_time = 8;</code>
+     * @return The sendTime.
+     */
+    int getSendTime();
+
+    /**
+     * <code>uint32 expire_time = 9;</code>
+     * @return The expireTime.
+     */
+    int getExpireTime();
+
+    /**
+     * <code>uint32 importance = 10;</code>
+     * @return The importance.
+     */
+    int getImportance();
+
+    /**
+     * <code>bool is_read = 11;</code>
+     * @return The isRead.
+     */
+    boolean getIsRead();
+
+    /**
+     * <code>bool is_attachment_got = 12;</code>
+     * @return The isAttachmentGot.
+     */
+    boolean getIsAttachmentGot();
+
+    /**
+     * <code>uint32 config_id = 13;</code>
+     * @return The configId.
+     */
+    int getConfigId();
 
     /**
      * <code>repeated string argument_list = 14;</code>
@@ -80,33 +137,6 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
         getArgumentListBytes(int index);
 
     /**
-     * <code>.MailTextContent mail_text_content = 4;</code>
-     * @return Whether the mailTextContent field is set.
-     */
-    boolean hasMailTextContent();
-    /**
-     * <code>.MailTextContent mail_text_content = 4;</code>
-     * @return The mailTextContent.
-     */
-    emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent getMailTextContent();
-    /**
-     * <code>.MailTextContent mail_text_content = 4;</code>
-     */
-    emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder getMailTextContentOrBuilder();
-
-    /**
-     * <code>uint32 config_id = 13;</code>
-     * @return The configId.
-     */
-    int getConfigId();
-
-    /**
-     * <code>uint32 send_time = 8;</code>
-     * @return The sendTime.
-     */
-    int getSendTime();
-
-    /**
      * <code>.MailCollectState collect_state = 15;</code>
      * @return The enum numeric value on the wire for collectState.
      */
@@ -116,36 +146,6 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
      * @return The collectState.
      */
     emu.grasscutter.net.proto.MailCollectStateOuterClass.MailCollectState getCollectState();
-
-    /**
-     * <code>uint32 importance = 10;</code>
-     * @return The importance.
-     */
-    int getImportance();
-
-    /**
-     * <code>uint32 mail_id = 1;</code>
-     * @return The mailId.
-     */
-    int getMailId();
-
-    /**
-     * <code>uint32 expire_time = 9;</code>
-     * @return The expireTime.
-     */
-    int getExpireTime();
-
-    /**
-     * <code>bool is_attachment_got = 12;</code>
-     * @return The isAttachmentGot.
-     */
-    boolean getIsAttachmentGot();
-
-    /**
-     * <code>bool is_read = 11;</code>
-     * @return The isRead.
-     */
-    boolean getIsRead();
   }
   /**
    * Protobuf type {@code MailData}
@@ -194,6 +194,43 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
+    public static final int MAIL_ID_FIELD_NUMBER = 1;
+    private int mailId_ = 0;
+    /**
+     * <code>uint32 mail_id = 1;</code>
+     * @return The mailId.
+     */
+    @java.lang.Override
+    public int getMailId() {
+      return mailId_;
+    }
+
+    public static final int MAIL_TEXT_CONTENT_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent mailTextContent_;
+    /**
+     * <code>.MailTextContent mail_text_content = 4;</code>
+     * @return Whether the mailTextContent field is set.
+     */
+    @java.lang.Override
+    public boolean hasMailTextContent() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.MailTextContent mail_text_content = 4;</code>
+     * @return The mailTextContent.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent getMailTextContent() {
+      return mailTextContent_ == null ? emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance() : mailTextContent_;
+    }
+    /**
+     * <code>.MailTextContent mail_text_content = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder getMailTextContentOrBuilder() {
+      return mailTextContent_ == null ? emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance() : mailTextContent_;
+    }
+
     public static final int ITEM_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MailItemOuterClass.MailItem> itemList_;
@@ -235,6 +272,72 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       return itemList_.get(index);
     }
 
+    public static final int SEND_TIME_FIELD_NUMBER = 8;
+    private int sendTime_ = 0;
+    /**
+     * <code>uint32 send_time = 8;</code>
+     * @return The sendTime.
+     */
+    @java.lang.Override
+    public int getSendTime() {
+      return sendTime_;
+    }
+
+    public static final int EXPIRE_TIME_FIELD_NUMBER = 9;
+    private int expireTime_ = 0;
+    /**
+     * <code>uint32 expire_time = 9;</code>
+     * @return The expireTime.
+     */
+    @java.lang.Override
+    public int getExpireTime() {
+      return expireTime_;
+    }
+
+    public static final int IMPORTANCE_FIELD_NUMBER = 10;
+    private int importance_ = 0;
+    /**
+     * <code>uint32 importance = 10;</code>
+     * @return The importance.
+     */
+    @java.lang.Override
+    public int getImportance() {
+      return importance_;
+    }
+
+    public static final int IS_READ_FIELD_NUMBER = 11;
+    private boolean isRead_ = false;
+    /**
+     * <code>bool is_read = 11;</code>
+     * @return The isRead.
+     */
+    @java.lang.Override
+    public boolean getIsRead() {
+      return isRead_;
+    }
+
+    public static final int IS_ATTACHMENT_GOT_FIELD_NUMBER = 12;
+    private boolean isAttachmentGot_ = false;
+    /**
+     * <code>bool is_attachment_got = 12;</code>
+     * @return The isAttachmentGot.
+     */
+    @java.lang.Override
+    public boolean getIsAttachmentGot() {
+      return isAttachmentGot_;
+    }
+
+    public static final int CONFIG_ID_FIELD_NUMBER = 13;
+    private int configId_ = 0;
+    /**
+     * <code>uint32 config_id = 13;</code>
+     * @return The configId.
+     */
+    @java.lang.Override
+    public int getConfigId() {
+      return configId_;
+    }
+
     public static final int ARGUMENT_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private com.google.protobuf.LazyStringArrayList argumentList_ =
@@ -272,54 +375,6 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       return argumentList_.getByteString(index);
     }
 
-    public static final int MAIL_TEXT_CONTENT_FIELD_NUMBER = 4;
-    private emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent mailTextContent_;
-    /**
-     * <code>.MailTextContent mail_text_content = 4;</code>
-     * @return Whether the mailTextContent field is set.
-     */
-    @java.lang.Override
-    public boolean hasMailTextContent() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.MailTextContent mail_text_content = 4;</code>
-     * @return The mailTextContent.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent getMailTextContent() {
-      return mailTextContent_ == null ? emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance() : mailTextContent_;
-    }
-    /**
-     * <code>.MailTextContent mail_text_content = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder getMailTextContentOrBuilder() {
-      return mailTextContent_ == null ? emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance() : mailTextContent_;
-    }
-
-    public static final int CONFIG_ID_FIELD_NUMBER = 13;
-    private int configId_ = 0;
-    /**
-     * <code>uint32 config_id = 13;</code>
-     * @return The configId.
-     */
-    @java.lang.Override
-    public int getConfigId() {
-      return configId_;
-    }
-
-    public static final int SEND_TIME_FIELD_NUMBER = 8;
-    private int sendTime_ = 0;
-    /**
-     * <code>uint32 send_time = 8;</code>
-     * @return The sendTime.
-     */
-    @java.lang.Override
-    public int getSendTime() {
-      return sendTime_;
-    }
-
     public static final int COLLECT_STATE_FIELD_NUMBER = 15;
     private int collectState_ = 0;
     /**
@@ -336,61 +391,6 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
     @java.lang.Override public emu.grasscutter.net.proto.MailCollectStateOuterClass.MailCollectState getCollectState() {
       emu.grasscutter.net.proto.MailCollectStateOuterClass.MailCollectState result = emu.grasscutter.net.proto.MailCollectStateOuterClass.MailCollectState.forNumber(collectState_);
       return result == null ? emu.grasscutter.net.proto.MailCollectStateOuterClass.MailCollectState.UNRECOGNIZED : result;
-    }
-
-    public static final int IMPORTANCE_FIELD_NUMBER = 10;
-    private int importance_ = 0;
-    /**
-     * <code>uint32 importance = 10;</code>
-     * @return The importance.
-     */
-    @java.lang.Override
-    public int getImportance() {
-      return importance_;
-    }
-
-    public static final int MAIL_ID_FIELD_NUMBER = 1;
-    private int mailId_ = 0;
-    /**
-     * <code>uint32 mail_id = 1;</code>
-     * @return The mailId.
-     */
-    @java.lang.Override
-    public int getMailId() {
-      return mailId_;
-    }
-
-    public static final int EXPIRE_TIME_FIELD_NUMBER = 9;
-    private int expireTime_ = 0;
-    /**
-     * <code>uint32 expire_time = 9;</code>
-     * @return The expireTime.
-     */
-    @java.lang.Override
-    public int getExpireTime() {
-      return expireTime_;
-    }
-
-    public static final int IS_ATTACHMENT_GOT_FIELD_NUMBER = 12;
-    private boolean isAttachmentGot_ = false;
-    /**
-     * <code>bool is_attachment_got = 12;</code>
-     * @return The isAttachmentGot.
-     */
-    @java.lang.Override
-    public boolean getIsAttachmentGot() {
-      return isAttachmentGot_;
-    }
-
-    public static final int IS_READ_FIELD_NUMBER = 11;
-    private boolean isRead_ = false;
-    /**
-     * <code>bool is_read = 11;</code>
-     * @return The isRead.
-     */
-    @java.lang.Override
-    public boolean getIsRead() {
-      return isRead_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -521,30 +521,30 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       }
       emu.grasscutter.net.proto.MailDataOuterClass.MailData other = (emu.grasscutter.net.proto.MailDataOuterClass.MailData) obj;
 
-      if (!getItemListList()
-          .equals(other.getItemListList())) return false;
-      if (!getArgumentListList()
-          .equals(other.getArgumentListList())) return false;
+      if (getMailId()
+          != other.getMailId()) return false;
       if (hasMailTextContent() != other.hasMailTextContent()) return false;
       if (hasMailTextContent()) {
         if (!getMailTextContent()
             .equals(other.getMailTextContent())) return false;
       }
-      if (getConfigId()
-          != other.getConfigId()) return false;
+      if (!getItemListList()
+          .equals(other.getItemListList())) return false;
       if (getSendTime()
           != other.getSendTime()) return false;
-      if (collectState_ != other.collectState_) return false;
-      if (getImportance()
-          != other.getImportance()) return false;
-      if (getMailId()
-          != other.getMailId()) return false;
       if (getExpireTime()
           != other.getExpireTime()) return false;
-      if (getIsAttachmentGot()
-          != other.getIsAttachmentGot()) return false;
+      if (getImportance()
+          != other.getImportance()) return false;
       if (getIsRead()
           != other.getIsRead()) return false;
+      if (getIsAttachmentGot()
+          != other.getIsAttachmentGot()) return false;
+      if (getConfigId()
+          != other.getConfigId()) return false;
+      if (!getArgumentListList()
+          .equals(other.getArgumentListList())) return false;
+      if (collectState_ != other.collectState_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -556,36 +556,36 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getItemListCount() > 0) {
-        hash = (37 * hash) + ITEM_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getItemListList().hashCode();
-      }
-      if (getArgumentListCount() > 0) {
-        hash = (37 * hash) + ARGUMENT_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getArgumentListList().hashCode();
-      }
+      hash = (37 * hash) + MAIL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMailId();
       if (hasMailTextContent()) {
         hash = (37 * hash) + MAIL_TEXT_CONTENT_FIELD_NUMBER;
         hash = (53 * hash) + getMailTextContent().hashCode();
       }
-      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getConfigId();
+      if (getItemListCount() > 0) {
+        hash = (37 * hash) + ITEM_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getItemListList().hashCode();
+      }
       hash = (37 * hash) + SEND_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getSendTime();
-      hash = (37 * hash) + COLLECT_STATE_FIELD_NUMBER;
-      hash = (53 * hash) + collectState_;
-      hash = (37 * hash) + IMPORTANCE_FIELD_NUMBER;
-      hash = (53 * hash) + getImportance();
-      hash = (37 * hash) + MAIL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMailId();
       hash = (37 * hash) + EXPIRE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getExpireTime();
-      hash = (37 * hash) + IS_ATTACHMENT_GOT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsAttachmentGot());
+      hash = (37 * hash) + IMPORTANCE_FIELD_NUMBER;
+      hash = (53 * hash) + getImportance();
       hash = (37 * hash) + IS_READ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsRead());
+      hash = (37 * hash) + IS_ATTACHMENT_GOT_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAttachmentGot());
+      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigId();
+      if (getArgumentListCount() > 0) {
+        hash = (37 * hash) + ARGUMENT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getArgumentListList().hashCode();
+      }
+      hash = (37 * hash) + COLLECT_STATE_FIELD_NUMBER;
+      hash = (53 * hash) + collectState_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -716,36 +716,36 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetItemListFieldBuilder();
           internalGetMailTextContentFieldBuilder();
+          internalGetItemListFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        mailId_ = 0;
+        mailTextContent_ = null;
+        if (mailTextContentBuilder_ != null) {
+          mailTextContentBuilder_.dispose();
+          mailTextContentBuilder_ = null;
+        }
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
+        sendTime_ = 0;
+        expireTime_ = 0;
+        importance_ = 0;
+        isRead_ = false;
+        isAttachmentGot_ = false;
+        configId_ = 0;
         argumentList_ =
             com.google.protobuf.LazyStringArrayList.emptyList();
-        mailTextContent_ = null;
-        if (mailTextContentBuilder_ != null) {
-          mailTextContentBuilder_.dispose();
-          mailTextContentBuilder_ = null;
-        }
-        configId_ = 0;
-        sendTime_ = 0;
         collectState_ = 0;
-        importance_ = 0;
-        mailId_ = 0;
-        expireTime_ = 0;
-        isAttachmentGot_ = false;
-        isRead_ = false;
         return this;
       }
 
@@ -780,9 +780,9 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.MailDataOuterClass.MailData result) {
         if (itemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             itemList_ = java.util.Collections.unmodifiableList(itemList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.itemList_ = itemList_;
         } else {
@@ -792,40 +792,40 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
 
       private void buildPartial0(emu.grasscutter.net.proto.MailDataOuterClass.MailData result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          argumentList_.makeImmutable();
-          result.argumentList_ = argumentList_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.mailId_ = mailId_;
         }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.mailTextContent_ = mailTextContentBuilder_ == null
               ? mailTextContent_
               : mailTextContentBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.configId_ = configId_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.sendTime_ = sendTime_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.collectState_ = collectState_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.importance_ = importance_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.mailId_ = mailId_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.expireTime_ = expireTime_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.importance_ = importance_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.isRead_ = isRead_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.isAttachmentGot_ = isAttachmentGot_;
         }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.configId_ = configId_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          argumentList_.makeImmutable();
+          result.argumentList_ = argumentList_;
+        }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.isRead_ = isRead_;
+          result.collectState_ = collectState_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -842,11 +842,17 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MailDataOuterClass.MailData other) {
         if (other == emu.grasscutter.net.proto.MailDataOuterClass.MailData.getDefaultInstance()) return this;
+        if (other.getMailId() != 0) {
+          setMailId(other.getMailId());
+        }
+        if (other.hasMailTextContent()) {
+          mergeMailTextContent(other.getMailTextContent());
+        }
         if (itemListBuilder_ == null) {
           if (!other.itemList_.isEmpty()) {
             if (itemList_.isEmpty()) {
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureItemListIsMutable();
               itemList_.addAll(other.itemList_);
@@ -859,7 +865,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
               itemListBuilder_.dispose();
               itemListBuilder_ = null;
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               itemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetItemListFieldBuilder() : null;
@@ -868,42 +874,36 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
             }
           }
         }
+        if (other.getSendTime() != 0) {
+          setSendTime(other.getSendTime());
+        }
+        if (other.getExpireTime() != 0) {
+          setExpireTime(other.getExpireTime());
+        }
+        if (other.getImportance() != 0) {
+          setImportance(other.getImportance());
+        }
+        if (other.getIsRead() != false) {
+          setIsRead(other.getIsRead());
+        }
+        if (other.getIsAttachmentGot() != false) {
+          setIsAttachmentGot(other.getIsAttachmentGot());
+        }
+        if (other.getConfigId() != 0) {
+          setConfigId(other.getConfigId());
+        }
         if (!other.argumentList_.isEmpty()) {
           if (argumentList_.isEmpty()) {
             argumentList_ = other.argumentList_;
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000200;
           } else {
             ensureArgumentListIsMutable();
             argumentList_.addAll(other.argumentList_);
           }
           onChanged();
         }
-        if (other.hasMailTextContent()) {
-          mergeMailTextContent(other.getMailTextContent());
-        }
-        if (other.getConfigId() != 0) {
-          setConfigId(other.getConfigId());
-        }
-        if (other.getSendTime() != 0) {
-          setSendTime(other.getSendTime());
-        }
         if (other.collectState_ != 0) {
           setCollectStateValue(other.getCollectStateValue());
-        }
-        if (other.getImportance() != 0) {
-          setImportance(other.getImportance());
-        }
-        if (other.getMailId() != 0) {
-          setMailId(other.getMailId());
-        }
-        if (other.getExpireTime() != 0) {
-          setExpireTime(other.getExpireTime());
-        }
-        if (other.getIsAttachmentGot() != false) {
-          setIsAttachmentGot(other.getIsAttachmentGot());
-        }
-        if (other.getIsRead() != false) {
-          setIsRead(other.getIsRead());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -931,14 +931,14 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
                 break;
               case 8: {
                 mailId_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 34: {
                 input.readMessage(
                     internalGetMailTextContentFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 34
               case 58: {
@@ -956,32 +956,32 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
               } // case 58
               case 64: {
                 sendTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 64
               case 72: {
                 expireTime_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 72
               case 80: {
                 importance_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 80
               case 88: {
                 isRead_ = input.readBool();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 88
               case 96: {
                 isAttachmentGot_ = input.readBool();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 96
               case 104: {
                 configId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 104
               case 114: {
@@ -991,7 +991,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
               } // case 114
               case 120: {
                 collectState_ = input.readEnum();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 120
               default: {
@@ -1011,12 +1011,163 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       }
       private int bitField0_;
 
+      private int mailId_ ;
+      /**
+       * <code>uint32 mail_id = 1;</code>
+       * @return The mailId.
+       */
+      @java.lang.Override
+      public int getMailId() {
+        return mailId_;
+      }
+      /**
+       * <code>uint32 mail_id = 1;</code>
+       * @param value The mailId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMailId(int value) {
+
+        mailId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 mail_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMailId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        mailId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent mailTextContent_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder> mailTextContentBuilder_;
+      /**
+       * <code>.MailTextContent mail_text_content = 4;</code>
+       * @return Whether the mailTextContent field is set.
+       */
+      public boolean hasMailTextContent() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <code>.MailTextContent mail_text_content = 4;</code>
+       * @return The mailTextContent.
+       */
+      public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent getMailTextContent() {
+        if (mailTextContentBuilder_ == null) {
+          return mailTextContent_ == null ? emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance() : mailTextContent_;
+        } else {
+          return mailTextContentBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.MailTextContent mail_text_content = 4;</code>
+       */
+      public Builder setMailTextContent(emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent value) {
+        if (mailTextContentBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          mailTextContent_ = value;
+        } else {
+          mailTextContentBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MailTextContent mail_text_content = 4;</code>
+       */
+      public Builder setMailTextContent(
+          emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder builderForValue) {
+        if (mailTextContentBuilder_ == null) {
+          mailTextContent_ = builderForValue.build();
+        } else {
+          mailTextContentBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MailTextContent mail_text_content = 4;</code>
+       */
+      public Builder mergeMailTextContent(emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent value) {
+        if (mailTextContentBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            mailTextContent_ != null &&
+            mailTextContent_ != emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance()) {
+            getMailTextContentBuilder().mergeFrom(value);
+          } else {
+            mailTextContent_ = value;
+          }
+        } else {
+          mailTextContentBuilder_.mergeFrom(value);
+        }
+        if (mailTextContent_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.MailTextContent mail_text_content = 4;</code>
+       */
+      public Builder clearMailTextContent() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        mailTextContent_ = null;
+        if (mailTextContentBuilder_ != null) {
+          mailTextContentBuilder_.dispose();
+          mailTextContentBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.MailTextContent mail_text_content = 4;</code>
+       */
+      public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder getMailTextContentBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return internalGetMailTextContentFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.MailTextContent mail_text_content = 4;</code>
+       */
+      public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder getMailTextContentOrBuilder() {
+        if (mailTextContentBuilder_ != null) {
+          return mailTextContentBuilder_.getMessageOrBuilder();
+        } else {
+          return mailTextContent_ == null ?
+              emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance() : mailTextContent_;
+        }
+      }
+      /**
+       * <code>.MailTextContent mail_text_content = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder> 
+          internalGetMailTextContentFieldBuilder() {
+        if (mailTextContentBuilder_ == null) {
+          mailTextContentBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder>(
+                  getMailTextContent(),
+                  getParentForChildren(),
+                  isClean());
+          mailTextContent_ = null;
+        }
+        return mailTextContentBuilder_;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.MailItemOuterClass.MailItem> itemList_ =
         java.util.Collections.emptyList();
       private void ensureItemListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           itemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MailItemOuterClass.MailItem>(itemList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -1160,7 +1311,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           itemListBuilder_.clear();
@@ -1237,12 +1388,204 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
           itemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.MailItemOuterClass.MailItem, emu.grasscutter.net.proto.MailItemOuterClass.MailItem.Builder, emu.grasscutter.net.proto.MailItemOuterClass.MailItemOrBuilder>(
                   itemList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           itemList_ = null;
         }
         return itemListBuilder_;
+      }
+
+      private int sendTime_ ;
+      /**
+       * <code>uint32 send_time = 8;</code>
+       * @return The sendTime.
+       */
+      @java.lang.Override
+      public int getSendTime() {
+        return sendTime_;
+      }
+      /**
+       * <code>uint32 send_time = 8;</code>
+       * @param value The sendTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSendTime(int value) {
+
+        sendTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 send_time = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSendTime() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        sendTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int expireTime_ ;
+      /**
+       * <code>uint32 expire_time = 9;</code>
+       * @return The expireTime.
+       */
+      @java.lang.Override
+      public int getExpireTime() {
+        return expireTime_;
+      }
+      /**
+       * <code>uint32 expire_time = 9;</code>
+       * @param value The expireTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpireTime(int value) {
+
+        expireTime_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 expire_time = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpireTime() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        expireTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int importance_ ;
+      /**
+       * <code>uint32 importance = 10;</code>
+       * @return The importance.
+       */
+      @java.lang.Override
+      public int getImportance() {
+        return importance_;
+      }
+      /**
+       * <code>uint32 importance = 10;</code>
+       * @param value The importance to set.
+       * @return This builder for chaining.
+       */
+      public Builder setImportance(int value) {
+
+        importance_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 importance = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearImportance() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        importance_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isRead_ ;
+      /**
+       * <code>bool is_read = 11;</code>
+       * @return The isRead.
+       */
+      @java.lang.Override
+      public boolean getIsRead() {
+        return isRead_;
+      }
+      /**
+       * <code>bool is_read = 11;</code>
+       * @param value The isRead to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsRead(boolean value) {
+
+        isRead_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_read = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsRead() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        isRead_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isAttachmentGot_ ;
+      /**
+       * <code>bool is_attachment_got = 12;</code>
+       * @return The isAttachmentGot.
+       */
+      @java.lang.Override
+      public boolean getIsAttachmentGot() {
+        return isAttachmentGot_;
+      }
+      /**
+       * <code>bool is_attachment_got = 12;</code>
+       * @param value The isAttachmentGot to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAttachmentGot(boolean value) {
+
+        isAttachmentGot_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_attachment_got = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAttachmentGot() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        isAttachmentGot_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int configId_ ;
+      /**
+       * <code>uint32 config_id = 13;</code>
+       * @return The configId.
+       */
+      @java.lang.Override
+      public int getConfigId() {
+        return configId_;
+      }
+      /**
+       * <code>uint32 config_id = 13;</code>
+       * @param value The configId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setConfigId(int value) {
+
+        configId_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 config_id = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearConfigId() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        configId_ = 0;
+        onChanged();
+        return this;
       }
 
       private com.google.protobuf.LazyStringArrayList argumentList_ =
@@ -1251,7 +1594,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
         if (!argumentList_.isModifiable()) {
           argumentList_ = new com.google.protobuf.LazyStringArrayList(argumentList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000200;
       }
       /**
        * <code>repeated string argument_list = 14;</code>
@@ -1297,7 +1640,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
         java.util.Objects.requireNonNull(value);
         ensureArgumentListIsMutable();
         argumentList_.set(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1311,7 +1654,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
         java.util.Objects.requireNonNull(value);
         ensureArgumentListIsMutable();
         argumentList_.add(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1325,7 +1668,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
         ensureArgumentListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, argumentList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1336,7 +1679,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
       public Builder clearArgumentList() {
         argumentList_ =
           com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000002);;
+        bitField0_ = (bitField0_ & ~0x00000200);;
         onChanged();
         return this;
       }
@@ -1351,190 +1694,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
         checkByteStringIsUtf8(value);
         ensureArgumentListIsMutable();
         argumentList_.add(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent mailTextContent_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder> mailTextContentBuilder_;
-      /**
-       * <code>.MailTextContent mail_text_content = 4;</code>
-       * @return Whether the mailTextContent field is set.
-       */
-      public boolean hasMailTextContent() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.MailTextContent mail_text_content = 4;</code>
-       * @return The mailTextContent.
-       */
-      public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent getMailTextContent() {
-        if (mailTextContentBuilder_ == null) {
-          return mailTextContent_ == null ? emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance() : mailTextContent_;
-        } else {
-          return mailTextContentBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.MailTextContent mail_text_content = 4;</code>
-       */
-      public Builder setMailTextContent(emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent value) {
-        if (mailTextContentBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          mailTextContent_ = value;
-        } else {
-          mailTextContentBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MailTextContent mail_text_content = 4;</code>
-       */
-      public Builder setMailTextContent(
-          emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder builderForValue) {
-        if (mailTextContentBuilder_ == null) {
-          mailTextContent_ = builderForValue.build();
-        } else {
-          mailTextContentBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MailTextContent mail_text_content = 4;</code>
-       */
-      public Builder mergeMailTextContent(emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent value) {
-        if (mailTextContentBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            mailTextContent_ != null &&
-            mailTextContent_ != emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance()) {
-            getMailTextContentBuilder().mergeFrom(value);
-          } else {
-            mailTextContent_ = value;
-          }
-        } else {
-          mailTextContentBuilder_.mergeFrom(value);
-        }
-        if (mailTextContent_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.MailTextContent mail_text_content = 4;</code>
-       */
-      public Builder clearMailTextContent() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        mailTextContent_ = null;
-        if (mailTextContentBuilder_ != null) {
-          mailTextContentBuilder_.dispose();
-          mailTextContentBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MailTextContent mail_text_content = 4;</code>
-       */
-      public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder getMailTextContentBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetMailTextContentFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.MailTextContent mail_text_content = 4;</code>
-       */
-      public emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder getMailTextContentOrBuilder() {
-        if (mailTextContentBuilder_ != null) {
-          return mailTextContentBuilder_.getMessageOrBuilder();
-        } else {
-          return mailTextContent_ == null ?
-              emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.getDefaultInstance() : mailTextContent_;
-        }
-      }
-      /**
-       * <code>.MailTextContent mail_text_content = 4;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder> 
-          internalGetMailTextContentFieldBuilder() {
-        if (mailTextContentBuilder_ == null) {
-          mailTextContentBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContent.Builder, emu.grasscutter.net.proto.MailTextContentOuterClass.MailTextContentOrBuilder>(
-                  getMailTextContent(),
-                  getParentForChildren(),
-                  isClean());
-          mailTextContent_ = null;
-        }
-        return mailTextContentBuilder_;
-      }
-
-      private int configId_ ;
-      /**
-       * <code>uint32 config_id = 13;</code>
-       * @return The configId.
-       */
-      @java.lang.Override
-      public int getConfigId() {
-        return configId_;
-      }
-      /**
-       * <code>uint32 config_id = 13;</code>
-       * @param value The configId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setConfigId(int value) {
-
-        configId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 config_id = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        configId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int sendTime_ ;
-      /**
-       * <code>uint32 send_time = 8;</code>
-       * @return The sendTime.
-       */
-      @java.lang.Override
-      public int getSendTime() {
-        return sendTime_;
-      }
-      /**
-       * <code>uint32 send_time = 8;</code>
-       * @param value The sendTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSendTime(int value) {
-
-        sendTime_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 send_time = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSendTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        sendTime_ = 0;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
@@ -1554,7 +1714,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder setCollectStateValue(int value) {
         collectState_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
@@ -1575,7 +1735,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
        */
       public Builder setCollectState(emu.grasscutter.net.proto.MailCollectStateOuterClass.MailCollectState value) {
         java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000400;
         collectState_ = value.getNumber();
         onChanged();
         return this;
@@ -1585,168 +1745,8 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
        * @return This builder for chaining.
        */
       public Builder clearCollectState() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        collectState_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int importance_ ;
-      /**
-       * <code>uint32 importance = 10;</code>
-       * @return The importance.
-       */
-      @java.lang.Override
-      public int getImportance() {
-        return importance_;
-      }
-      /**
-       * <code>uint32 importance = 10;</code>
-       * @param value The importance to set.
-       * @return This builder for chaining.
-       */
-      public Builder setImportance(int value) {
-
-        importance_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 importance = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearImportance() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        importance_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int mailId_ ;
-      /**
-       * <code>uint32 mail_id = 1;</code>
-       * @return The mailId.
-       */
-      @java.lang.Override
-      public int getMailId() {
-        return mailId_;
-      }
-      /**
-       * <code>uint32 mail_id = 1;</code>
-       * @param value The mailId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMailId(int value) {
-
-        mailId_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 mail_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMailId() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        mailId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int expireTime_ ;
-      /**
-       * <code>uint32 expire_time = 9;</code>
-       * @return The expireTime.
-       */
-      @java.lang.Override
-      public int getExpireTime() {
-        return expireTime_;
-      }
-      /**
-       * <code>uint32 expire_time = 9;</code>
-       * @param value The expireTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExpireTime(int value) {
-
-        expireTime_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 expire_time = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearExpireTime() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        expireTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isAttachmentGot_ ;
-      /**
-       * <code>bool is_attachment_got = 12;</code>
-       * @return The isAttachmentGot.
-       */
-      @java.lang.Override
-      public boolean getIsAttachmentGot() {
-        return isAttachmentGot_;
-      }
-      /**
-       * <code>bool is_attachment_got = 12;</code>
-       * @param value The isAttachmentGot to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsAttachmentGot(boolean value) {
-
-        isAttachmentGot_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_attachment_got = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsAttachmentGot() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        isAttachmentGot_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isRead_ ;
-      /**
-       * <code>bool is_read = 11;</code>
-       * @return The isRead.
-       */
-      @java.lang.Override
-      public boolean getIsRead() {
-        return isRead_;
-      }
-      /**
-       * <code>bool is_read = 11;</code>
-       * @param value The isRead to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsRead(boolean value) {
-
-        isRead_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_read = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsRead() {
         bitField0_ = (bitField0_ & ~0x00000400);
-        isRead_ = false;
+        collectState_ = 0;
         onChanged();
         return this;
       }
@@ -1818,14 +1818,14 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
     java.lang.String[] descriptorData = {
       "\n\016MailData.proto\032\026MailCollectState.proto" +
       "\032\016MailItem.proto\032\025MailTextContent.proto\"" +
-      "\242\002\n\010MailData\022\034\n\titem_list\030\007 \003(\0132\t.MailIt" +
-      "em\022\025\n\rargument_list\030\016 \003(\t\022+\n\021mail_text_c" +
-      "ontent\030\004 \001(\0132\020.MailTextContent\022\021\n\tconfig" +
-      "_id\030\r \001(\r\022\021\n\tsend_time\030\010 \001(\r\022(\n\rcollect_" +
-      "state\030\017 \001(\0162\021.MailCollectState\022\022\n\nimport" +
-      "ance\030\n \001(\r\022\017\n\007mail_id\030\001 \001(\r\022\023\n\013expire_ti" +
-      "me\030\t \001(\r\022\031\n\021is_attachment_got\030\014 \001(\010\022\017\n\007i" +
-      "s_read\030\013 \001(\010B\033\n\031emu.grasscutter.net.prot" +
+      "\242\002\n\010MailData\022\017\n\007mail_id\030\001 \001(\r\022+\n\021mail_te" +
+      "xt_content\030\004 \001(\0132\020.MailTextContent\022\034\n\tit" +
+      "em_list\030\007 \003(\0132\t.MailItem\022\021\n\tsend_time\030\010 " +
+      "\001(\r\022\023\n\013expire_time\030\t \001(\r\022\022\n\nimportance\030\n" +
+      " \001(\r\022\017\n\007is_read\030\013 \001(\010\022\031\n\021is_attachment_g" +
+      "ot\030\014 \001(\010\022\021\n\tconfig_id\030\r \001(\r\022\025\n\rargument_" +
+      "list\030\016 \003(\t\022(\n\rcollect_state\030\017 \001(\0162\021.Mail" +
+      "CollectStateB\033\n\031emu.grasscutter.net.prot" +
       "ob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1840,7 +1840,7 @@ public final class MailDataOuterClass extends com.google.protobuf.GeneratedFile 
     internal_static_MailData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MailData_descriptor,
-        new java.lang.String[] { "ItemList", "ArgumentList", "MailTextContent", "ConfigId", "SendTime", "CollectState", "Importance", "MailId", "ExpireTime", "IsAttachmentGot", "IsRead", });
+        new java.lang.String[] { "MailId", "MailTextContent", "ItemList", "SendTime", "ExpireTime", "Importance", "IsRead", "IsAttachmentGot", "ConfigId", "ArgumentList", "CollectState", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.MailCollectStateOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MailItemOuterClass.getDescriptor();

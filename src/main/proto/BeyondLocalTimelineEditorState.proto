@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTimelineAssetCustomData_Effect__Local.proto";
+
+message BeyondLocalTimelineEditorState {
+  int32 HEEIBJEEENP = 1;
+  float viewport_start = 501;
+  float viewport_end = 502;
+  float cursor_norm_pos = 503;
+  bool show_gizmo = 504;
+  bool is_collapsed = 505;
+  oneof detail {
+    BeyondTimelineAssetCustomData_Effect__Local effect = 11;
+  }
+}

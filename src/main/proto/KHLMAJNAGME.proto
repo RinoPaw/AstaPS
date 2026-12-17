@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GLAKEMCCKJN.proto";
+import "HBEKNBKHPAJ.proto";
+import "NMLDKBNFBMC.proto";
+import "SendBeyondArchiveUploadFinishReq.proto";
+
+message KHLMAJNAGME {
+  repeated NMLDKBNFBMC EPPMABIGGDG = 4;
+  GLAKEMCCKJN DNAEPFPJOPC = 5;
+  bool EIKHPENMPGD = 8;
+  bool NICKIHGIIOE = 10;
+  SendBeyondArchiveUploadFinishReq brief = 13;
+  HBEKNBKHPAJ OPIKLDGJGDN = 14;
+}

@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Vector.proto";
 
+// CmdId: 8782
 message HitTreeNotify {
-  Vector drop_pos = 4;
-  Vector tree_pos = 5;
-  uint32 tree_type = 8;
+  uint32 tree_type = 1;
+  Vector drop_pos = 8;
+  Vector tree_pos = 13;
 }

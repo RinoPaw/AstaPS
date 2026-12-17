@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 22555
 message SceneForceUnlockNotify {
-  repeated uint32 force_id_list = 15;
-  bool is_add = 14;
+  repeated uint32 force_id_list = 3;
+  bool is_add = 4;
 }

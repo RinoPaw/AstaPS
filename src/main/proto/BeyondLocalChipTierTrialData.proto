@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalChipTierTrialData {
+  uint32 cur_tier_score = 1;
+  uint32 PLFOKIKBLII = 2;
+  uint32 LHJEJKJHGIC = 3;
+  uint32 consecutive_escape_num = 4;
+  string chip_name = 501;
+  uint32 cur_state = 502;
+  bool NNLBLHHPKPG = 503;
+  uint32 MEGPAKJPBJE = 504;
+  uint32 PINMHBIFKAC = 505;
+  bool HOJCGONLOPB = 506;
+}

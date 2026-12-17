@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22793
+message OdetteSubmitEventReq {
+  uint32 event_id = 3;
+  uint32 GCHNJDOFGEB = 11;
+}

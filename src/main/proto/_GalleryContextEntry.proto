@@ -3,5 +3,5 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _GalleryContextEntry {
-  map<string, string> GHONGHOHFCC = 20000;
+  map<string, string> param_map = 2;
 }

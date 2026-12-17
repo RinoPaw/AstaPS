@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25513
+message PlayerGeneralMatchConfirmNotify {
+  bool is_agree = 3;
+  uint32 uid = 4;
+  uint32 match_id = 9;
+}

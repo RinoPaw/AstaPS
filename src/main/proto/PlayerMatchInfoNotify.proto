@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "KKOEPODBEIO.proto";
+import "MatchType.proto";
+
+// CmdId: 2040
+message PlayerMatchInfoNotify {
+  uint32 match_id = 1;
+  repeated uint32 match_param_list = 2;
+  uint32 dungeon_id = 4;
+  uint32 estimate_match_cost_time = 6;
+  MatchType match_type = 7;
+  uint32 match_begin_time = 11;
+  uint32 mp_play_id = 12;
+  uint32 host_uid = 13;
+  KKOEPODBEIO BLGFLAHKLEC = 1082;
+}

@@ -1,11 +1,20 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_ArenaChallengeV5DetailInfoOuterClass";
 
-import "DPEEOGGEECK.proto";
-import "MLLGCECGGME.proto";
+import "IrodoriMasterGallerySettleInfo.proto";
 
 message _ArenaChallengeV5DetailInfo {
-  repeated DPEEOGGEECK level_list = 14;
-  repeated MLLGCECGGME level_info_list = 15;
+  message LevelEntry {
+    uint32 difficult = 2;
+    uint32 NFJOGBENLOH = 4;
+  }
+  message LevelInfoEntry {
+    bool is_open = 4;
+    repeated IrodoriMasterGallerySettleInfo JJAOBIPIKOJ = 6;
+    uint32 NFJOGBENLOH = 8;
+  }
+  repeated _ArenaChallengeV5DetailInfo.LevelEntry level_list = 11;
+  repeated _ArenaChallengeV5DetailInfo.LevelInfoEntry level_info_list = 12;
 }

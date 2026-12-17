@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24322
+message UgcNotify {
+  bool KBNKLCOIDDK = 2;
+  bool IPHPHDOOCIK = 3;
+  bool NABEAPPIGGI = 5;
+  bool IOAANNDHAKM = 7;
+  bool CMFAKKIEBHJ = 10;
+  bool CPJIGGPJNAN = 11;
+  bool is_ugc_feature_closed = 14;
+}

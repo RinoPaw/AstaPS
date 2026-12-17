@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ECDOHCJFEEG.proto";
+import "LGNLCGNCPPP.proto";
+
+message EntityEscenarioInfo {
+  uint32 BFIIKAIKGFG = 1;
+  uint32 section_id = 2;
+  map<uint32, ECDOHCJFEEG> BGPOABIFIDN = 3;
+  map<uint32, LGNLCGNCPPP> ANMMJCNDLFJ = 4;
+}

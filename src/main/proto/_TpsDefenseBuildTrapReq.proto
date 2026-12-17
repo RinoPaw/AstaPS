@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+// CmdId: 26520
+message _TpsDefenseBuildTrapReq {
+  uint32 _trap_id = 2;
+  Vector rot = 3;
+  uint32 _grid_index = 9;
+}

@@ -55,16 +55,16 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
         int index);
 
     /**
-     * <code>uint32 IGHPCKKBJHK = 20000;</code>
-     * @return The iGHPCKKBJHK.
+     * <code>uint32 ODBJAGAKILB = 2;</code>
+     * @return The oDBJAGAKILB.
      */
-    int getIGHPCKKBJHK();
+    int getODBJAGAKILB();
 
     /**
-     * <code>uint32 OIIKKGLKPAE = 20001;</code>
-     * @return The oIIKKGLKPAE.
+     * <code>uint32 LGFCBEBHLOP = 3;</code>
+     * @return The lGFCBEBHLOP.
      */
-    int getOIIKKGLKPAE();
+    int getLGFCBEBHLOP();
   }
   /**
    * Protobuf type {@code SpiceActivityDetailInfo}
@@ -150,26 +150,26 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
       return spiceStageDataList_.get(index);
     }
 
-    public static final int IGHPCKKBJHK_FIELD_NUMBER = 20000;
-    private int iGHPCKKBJHK_ = 0;
+    public static final int ODBJAGAKILB_FIELD_NUMBER = 2;
+    private int oDBJAGAKILB_ = 0;
     /**
-     * <code>uint32 IGHPCKKBJHK = 20000;</code>
-     * @return The iGHPCKKBJHK.
+     * <code>uint32 ODBJAGAKILB = 2;</code>
+     * @return The oDBJAGAKILB.
      */
     @java.lang.Override
-    public int getIGHPCKKBJHK() {
-      return iGHPCKKBJHK_;
+    public int getODBJAGAKILB() {
+      return oDBJAGAKILB_;
     }
 
-    public static final int OIIKKGLKPAE_FIELD_NUMBER = 20001;
-    private int oIIKKGLKPAE_ = 0;
+    public static final int LGFCBEBHLOP_FIELD_NUMBER = 3;
+    private int lGFCBEBHLOP_ = 0;
     /**
-     * <code>uint32 OIIKKGLKPAE = 20001;</code>
-     * @return The oIIKKGLKPAE.
+     * <code>uint32 LGFCBEBHLOP = 3;</code>
+     * @return The lGFCBEBHLOP.
      */
     @java.lang.Override
-    public int getOIIKKGLKPAE() {
-      return oIIKKGLKPAE_;
+    public int getLGFCBEBHLOP() {
+      return lGFCBEBHLOP_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -189,11 +189,11 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
       for (int i = 0; i < spiceStageDataList_.size(); i++) {
         output.writeMessage(1, spiceStageDataList_.get(i));
       }
-      if (iGHPCKKBJHK_ != 0) {
-        output.writeUInt32(20000, iGHPCKKBJHK_);
+      if (oDBJAGAKILB_ != 0) {
+        output.writeUInt32(2, oDBJAGAKILB_);
       }
-      if (oIIKKGLKPAE_ != 0) {
-        output.writeUInt32(20001, oIIKKGLKPAE_);
+      if (lGFCBEBHLOP_ != 0) {
+        output.writeUInt32(3, lGFCBEBHLOP_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -208,13 +208,13 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
-      if (iGHPCKKBJHK_ != 0) {
+      if (oDBJAGAKILB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, iGHPCKKBJHK_);
+          .computeUInt32Size(2, oDBJAGAKILB_);
       }
-      if (oIIKKGLKPAE_ != 0) {
+      if (lGFCBEBHLOP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, oIIKKGLKPAE_);
+          .computeUInt32Size(3, lGFCBEBHLOP_);
       }
       return size;
     }
@@ -242,10 +242,10 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
 
       if (!getSpiceStageDataListList()
           .equals(other.getSpiceStageDataListList())) return false;
-      if (getIGHPCKKBJHK()
-          != other.getIGHPCKKBJHK()) return false;
-      if (getOIIKKGLKPAE()
-          != other.getOIIKKGLKPAE()) return false;
+      if (getODBJAGAKILB()
+          != other.getODBJAGAKILB()) return false;
+      if (getLGFCBEBHLOP()
+          != other.getLGFCBEBHLOP()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -261,10 +261,10 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
         hash = (37 * hash) + SPICE_STAGE_DATA_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSpiceStageDataListList().hashCode();
       }
-      hash = (37 * hash) + IGHPCKKBJHK_FIELD_NUMBER;
-      hash = (53 * hash) + getIGHPCKKBJHK();
-      hash = (37 * hash) + OIIKKGLKPAE_FIELD_NUMBER;
-      hash = (53 * hash) + getOIIKKGLKPAE();
+      hash = (37 * hash) + ODBJAGAKILB_FIELD_NUMBER;
+      hash = (53 * hash) + getODBJAGAKILB();
+      hash = (37 * hash) + LGFCBEBHLOP_FIELD_NUMBER;
+      hash = (53 * hash) + getLGFCBEBHLOP();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -403,8 +403,8 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
           spiceStageDataListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
-        iGHPCKKBJHK_ = 0;
-        oIIKKGLKPAE_ = 0;
+        oDBJAGAKILB_ = 0;
+        lGFCBEBHLOP_ = 0;
         return this;
       }
 
@@ -452,10 +452,10 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.SpiceActivityDetailInfoOuterClass.SpiceActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.iGHPCKKBJHK_ = iGHPCKKBJHK_;
+          result.oDBJAGAKILB_ = oDBJAGAKILB_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.oIIKKGLKPAE_ = oIIKKGLKPAE_;
+          result.lGFCBEBHLOP_ = lGFCBEBHLOP_;
         }
       }
 
@@ -497,11 +497,11 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
             }
           }
         }
-        if (other.getIGHPCKKBJHK() != 0) {
-          setIGHPCKKBJHK(other.getIGHPCKKBJHK());
+        if (other.getODBJAGAKILB() != 0) {
+          setODBJAGAKILB(other.getODBJAGAKILB());
         }
-        if (other.getOIIKKGLKPAE() != 0) {
-          setOIIKKGLKPAE(other.getOIIKKGLKPAE());
+        if (other.getLGFCBEBHLOP() != 0) {
+          setLGFCBEBHLOP(other.getLGFCBEBHLOP());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -540,16 +540,16 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
                 }
                 break;
               } // case 10
-              case 160000: {
-                iGHPCKKBJHK_ = input.readUInt32();
+              case 16: {
+                oDBJAGAKILB_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
-              case 160008: {
-                oIIKKGLKPAE_ = input.readUInt32();
+              } // case 16
+              case 24: {
+                lGFCBEBHLOP_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -801,66 +801,66 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
         return spiceStageDataListBuilder_;
       }
 
-      private int iGHPCKKBJHK_ ;
+      private int oDBJAGAKILB_ ;
       /**
-       * <code>uint32 IGHPCKKBJHK = 20000;</code>
-       * @return The iGHPCKKBJHK.
+       * <code>uint32 ODBJAGAKILB = 2;</code>
+       * @return The oDBJAGAKILB.
        */
       @java.lang.Override
-      public int getIGHPCKKBJHK() {
-        return iGHPCKKBJHK_;
+      public int getODBJAGAKILB() {
+        return oDBJAGAKILB_;
       }
       /**
-       * <code>uint32 IGHPCKKBJHK = 20000;</code>
-       * @param value The iGHPCKKBJHK to set.
+       * <code>uint32 ODBJAGAKILB = 2;</code>
+       * @param value The oDBJAGAKILB to set.
        * @return This builder for chaining.
        */
-      public Builder setIGHPCKKBJHK(int value) {
+      public Builder setODBJAGAKILB(int value) {
 
-        iGHPCKKBJHK_ = value;
+        oDBJAGAKILB_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 IGHPCKKBJHK = 20000;</code>
+       * <code>uint32 ODBJAGAKILB = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIGHPCKKBJHK() {
+      public Builder clearODBJAGAKILB() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        iGHPCKKBJHK_ = 0;
+        oDBJAGAKILB_ = 0;
         onChanged();
         return this;
       }
 
-      private int oIIKKGLKPAE_ ;
+      private int lGFCBEBHLOP_ ;
       /**
-       * <code>uint32 OIIKKGLKPAE = 20001;</code>
-       * @return The oIIKKGLKPAE.
+       * <code>uint32 LGFCBEBHLOP = 3;</code>
+       * @return The lGFCBEBHLOP.
        */
       @java.lang.Override
-      public int getOIIKKGLKPAE() {
-        return oIIKKGLKPAE_;
+      public int getLGFCBEBHLOP() {
+        return lGFCBEBHLOP_;
       }
       /**
-       * <code>uint32 OIIKKGLKPAE = 20001;</code>
-       * @param value The oIIKKGLKPAE to set.
+       * <code>uint32 LGFCBEBHLOP = 3;</code>
+       * @param value The lGFCBEBHLOP to set.
        * @return This builder for chaining.
        */
-      public Builder setOIIKKGLKPAE(int value) {
+      public Builder setLGFCBEBHLOP(int value) {
 
-        oIIKKGLKPAE_ = value;
+        lGFCBEBHLOP_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 OIIKKGLKPAE = 20001;</code>
+       * <code>uint32 LGFCBEBHLOP = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOIIKKGLKPAE() {
+      public Builder clearLGFCBEBHLOP() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        oIIKKGLKPAE_ = 0;
+        lGFCBEBHLOP_ = 0;
         onChanged();
         return this;
       }
@@ -931,11 +931,11 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035SpiceActivityDetailInfo.proto\032\024SpiceSt" +
-      "ageData.proto\"w\n\027SpiceActivityDetailInfo" +
+      "ageData.proto\"s\n\027SpiceActivityDetailInfo" +
       "\022.\n\025spice_stage_data_list\030\001 \003(\0132\017.SpiceS" +
-      "tageData\022\025\n\013IGHPCKKBJHK\030\240\234\001 \001(\r\022\025\n\013OIIKK" +
-      "GLKPAE\030\241\234\001 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "tageData\022\023\n\013ODBJAGAKILB\030\002 \001(\r\022\023\n\013LGFCBEB" +
+      "HLOP\030\003 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -947,7 +947,7 @@ public final class SpiceActivityDetailInfoOuterClass extends com.google.protobuf
     internal_static_SpiceActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SpiceActivityDetailInfo_descriptor,
-        new java.lang.String[] { "SpiceStageDataList", "IGHPCKKBJHK", "OIIKKGLKPAE", });
+        new java.lang.String[] { "SpiceStageDataList", "ODBJAGAKILB", "LGFCBEBHLOP", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.SpiceStageDataOuterClass.getDescriptor();
   }

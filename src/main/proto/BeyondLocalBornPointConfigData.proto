@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalBornPointConfigData {
+  int32 id = 1;
+  int32 point_id = 2;
+  string spawn_point_name = 501;
+  repeated uint32 KJIBDPMFIAB = 502;
+}

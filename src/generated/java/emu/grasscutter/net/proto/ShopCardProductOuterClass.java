@@ -31,18 +31,6 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string price_tier = 2;</code>
-     * @return The priceTier.
-     */
-    java.lang.String getPriceTier();
-    /**
-     * <code>string price_tier = 2;</code>
-     * @return The bytes for priceTier.
-     */
-    com.google.protobuf.ByteString
-        getPriceTierBytes();
-
-    /**
      * <code>string product_id = 1;</code>
      * @return The productId.
      */
@@ -55,16 +43,28 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         getProductIdBytes();
 
     /**
+     * <code>string price_tier = 2;</code>
+     * @return The priceTier.
+     */
+    java.lang.String getPriceTier();
+    /**
+     * <code>string price_tier = 2;</code>
+     * @return The bytes for priceTier.
+     */
+    com.google.protobuf.ByteString
+        getPriceTierBytes();
+
+    /**
+     * <code>uint32 mcoin_base = 3;</code>
+     * @return The mcoinBase.
+     */
+    int getMcoinBase();
+
+    /**
      * <code>uint32 hcoin_per_day = 4;</code>
      * @return The hcoinPerDay.
      */
     int getHcoinPerDay();
-
-    /**
-     * <code>uint32 remain_reward_days = 6;</code>
-     * @return The remainRewardDays.
-     */
-    int getRemainRewardDays();
 
     /**
      * <code>uint32 days = 5;</code>
@@ -73,10 +73,10 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
     int getDays();
 
     /**
-     * <code>uint32 mcoin_base = 3;</code>
-     * @return The mcoinBase.
+     * <code>uint32 remain_reward_days = 6;</code>
+     * @return The remainRewardDays.
      */
-    int getMcoinBase();
+    int getRemainRewardDays();
 
     /**
      * <code>uint32 card_product_type = 7;</code>
@@ -123,8 +123,8 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private ShopCardProduct() {
-      priceTier_ = "";
       productId_ = "";
+      priceTier_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -1304,45 +1304,6 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
           extraCardDataCase_);
     }
 
-    public static final int PRICE_TIER_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object priceTier_ = "";
-    /**
-     * <code>string price_tier = 2;</code>
-     * @return The priceTier.
-     */
-    @java.lang.Override
-    public java.lang.String getPriceTier() {
-      java.lang.Object ref = priceTier_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        priceTier_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string price_tier = 2;</code>
-     * @return The bytes for priceTier.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getPriceTierBytes() {
-      java.lang.Object ref = priceTier_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        priceTier_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     public static final int PRODUCT_ID_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private volatile java.lang.Object productId_ = "";
@@ -1382,6 +1343,56 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       }
     }
 
+    public static final int PRICE_TIER_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object priceTier_ = "";
+    /**
+     * <code>string price_tier = 2;</code>
+     * @return The priceTier.
+     */
+    @java.lang.Override
+    public java.lang.String getPriceTier() {
+      java.lang.Object ref = priceTier_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        priceTier_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string price_tier = 2;</code>
+     * @return The bytes for priceTier.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getPriceTierBytes() {
+      java.lang.Object ref = priceTier_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        priceTier_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int MCOIN_BASE_FIELD_NUMBER = 3;
+    private int mcoinBase_ = 0;
+    /**
+     * <code>uint32 mcoin_base = 3;</code>
+     * @return The mcoinBase.
+     */
+    @java.lang.Override
+    public int getMcoinBase() {
+      return mcoinBase_;
+    }
+
     public static final int HCOIN_PER_DAY_FIELD_NUMBER = 4;
     private int hcoinPerDay_ = 0;
     /**
@@ -1391,17 +1402,6 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public int getHcoinPerDay() {
       return hcoinPerDay_;
-    }
-
-    public static final int REMAIN_REWARD_DAYS_FIELD_NUMBER = 6;
-    private int remainRewardDays_ = 0;
-    /**
-     * <code>uint32 remain_reward_days = 6;</code>
-     * @return The remainRewardDays.
-     */
-    @java.lang.Override
-    public int getRemainRewardDays() {
-      return remainRewardDays_;
     }
 
     public static final int DAYS_FIELD_NUMBER = 5;
@@ -1415,15 +1415,15 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       return days_;
     }
 
-    public static final int MCOIN_BASE_FIELD_NUMBER = 3;
-    private int mcoinBase_ = 0;
+    public static final int REMAIN_REWARD_DAYS_FIELD_NUMBER = 6;
+    private int remainRewardDays_ = 0;
     /**
-     * <code>uint32 mcoin_base = 3;</code>
-     * @return The mcoinBase.
+     * <code>uint32 remain_reward_days = 6;</code>
+     * @return The remainRewardDays.
      */
     @java.lang.Override
-    public int getMcoinBase() {
-      return mcoinBase_;
+    public int getRemainRewardDays() {
+      return remainRewardDays_;
     }
 
     public static final int CARD_PRODUCT_TYPE_FIELD_NUMBER = 7;
@@ -1564,18 +1564,18 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct other = (emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct) obj;
 
-      if (!getPriceTier()
-          .equals(other.getPriceTier())) return false;
       if (!getProductId()
           .equals(other.getProductId())) return false;
-      if (getHcoinPerDay()
-          != other.getHcoinPerDay()) return false;
-      if (getRemainRewardDays()
-          != other.getRemainRewardDays()) return false;
-      if (getDays()
-          != other.getDays()) return false;
+      if (!getPriceTier()
+          .equals(other.getPriceTier())) return false;
       if (getMcoinBase()
           != other.getMcoinBase()) return false;
+      if (getHcoinPerDay()
+          != other.getHcoinPerDay()) return false;
+      if (getDays()
+          != other.getDays()) return false;
+      if (getRemainRewardDays()
+          != other.getRemainRewardDays()) return false;
       if (getCardProductType()
           != other.getCardProductType()) return false;
       if (!getExtraCardDataCase().equals(other.getExtraCardDataCase())) return false;
@@ -1598,18 +1598,18 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PRICE_TIER_FIELD_NUMBER;
-      hash = (53 * hash) + getPriceTier().hashCode();
       hash = (37 * hash) + PRODUCT_ID_FIELD_NUMBER;
       hash = (53 * hash) + getProductId().hashCode();
-      hash = (37 * hash) + HCOIN_PER_DAY_FIELD_NUMBER;
-      hash = (53 * hash) + getHcoinPerDay();
-      hash = (37 * hash) + REMAIN_REWARD_DAYS_FIELD_NUMBER;
-      hash = (53 * hash) + getRemainRewardDays();
-      hash = (37 * hash) + DAYS_FIELD_NUMBER;
-      hash = (53 * hash) + getDays();
+      hash = (37 * hash) + PRICE_TIER_FIELD_NUMBER;
+      hash = (53 * hash) + getPriceTier().hashCode();
       hash = (37 * hash) + MCOIN_BASE_FIELD_NUMBER;
       hash = (53 * hash) + getMcoinBase();
+      hash = (37 * hash) + HCOIN_PER_DAY_FIELD_NUMBER;
+      hash = (53 * hash) + getHcoinPerDay();
+      hash = (37 * hash) + DAYS_FIELD_NUMBER;
+      hash = (53 * hash) + getDays();
+      hash = (37 * hash) + REMAIN_REWARD_DAYS_FIELD_NUMBER;
+      hash = (53 * hash) + getRemainRewardDays();
       hash = (37 * hash) + CARD_PRODUCT_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getCardProductType();
       switch (extraCardDataCase_) {
@@ -1751,12 +1751,12 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        priceTier_ = "";
         productId_ = "";
-        hcoinPerDay_ = 0;
-        remainRewardDays_ = 0;
-        days_ = 0;
+        priceTier_ = "";
         mcoinBase_ = 0;
+        hcoinPerDay_ = 0;
+        days_ = 0;
+        remainRewardDays_ = 0;
         cardProductType_ = 0;
         if (resinCardBuilder_ != null) {
           resinCardBuilder_.clear();
@@ -1798,22 +1798,22 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.priceTier_ = priceTier_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.productId_ = productId_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.priceTier_ = priceTier_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.hcoinPerDay_ = hcoinPerDay_;
+          result.mcoinBase_ = mcoinBase_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.remainRewardDays_ = remainRewardDays_;
+          result.hcoinPerDay_ = hcoinPerDay_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
           result.days_ = days_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.mcoinBase_ = mcoinBase_;
+          result.remainRewardDays_ = remainRewardDays_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
           result.cardProductType_ = cardProductType_;
@@ -1841,27 +1841,27 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct other) {
         if (other == emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.getDefaultInstance()) return this;
-        if (!other.getPriceTier().isEmpty()) {
-          priceTier_ = other.priceTier_;
+        if (!other.getProductId().isEmpty()) {
+          productId_ = other.productId_;
           bitField0_ |= 0x00000001;
           onChanged();
         }
-        if (!other.getProductId().isEmpty()) {
-          productId_ = other.productId_;
+        if (!other.getPriceTier().isEmpty()) {
+          priceTier_ = other.priceTier_;
           bitField0_ |= 0x00000002;
           onChanged();
+        }
+        if (other.getMcoinBase() != 0) {
+          setMcoinBase(other.getMcoinBase());
         }
         if (other.getHcoinPerDay() != 0) {
           setHcoinPerDay(other.getHcoinPerDay());
         }
-        if (other.getRemainRewardDays() != 0) {
-          setRemainRewardDays(other.getRemainRewardDays());
-        }
         if (other.getDays() != 0) {
           setDays(other.getDays());
         }
-        if (other.getMcoinBase() != 0) {
-          setMcoinBase(other.getMcoinBase());
+        if (other.getRemainRewardDays() != 0) {
+          setRemainRewardDays(other.getRemainRewardDays());
         }
         if (other.getCardProductType() != 0) {
           setCardProductType(other.getCardProductType());
@@ -1901,22 +1901,22 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
                 break;
               case 10: {
                 productId_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
                 priceTier_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 24: {
                 mcoinBase_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 hcoinPerDay_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
@@ -1926,7 +1926,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
               } // case 40
               case 48: {
                 remainRewardDays_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
@@ -1973,78 +1973,6 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
 
       private int bitField0_;
 
-      private java.lang.Object priceTier_ = "";
-      /**
-       * <code>string price_tier = 2;</code>
-       * @return The priceTier.
-       */
-      public java.lang.String getPriceTier() {
-        java.lang.Object ref = priceTier_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          priceTier_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @return The bytes for priceTier.
-       */
-      public com.google.protobuf.ByteString
-          getPriceTierBytes() {
-        java.lang.Object ref = priceTier_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          priceTier_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @param value The priceTier to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPriceTier(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        priceTier_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPriceTier() {
-        priceTier_ = getDefaultInstance().getPriceTier();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string price_tier = 2;</code>
-       * @param value The bytes for priceTier to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPriceTierBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        priceTier_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
       private java.lang.Object productId_ = "";
       /**
        * <code>string product_id = 1;</code>
@@ -2088,7 +2016,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         productId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -2098,7 +2026,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
        */
       public Builder clearProductId() {
         productId_ = getDefaultInstance().getProductId();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -2112,7 +2040,111 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         productId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object priceTier_ = "";
+      /**
+       * <code>string price_tier = 2;</code>
+       * @return The priceTier.
+       */
+      public java.lang.String getPriceTier() {
+        java.lang.Object ref = priceTier_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          priceTier_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @return The bytes for priceTier.
+       */
+      public com.google.protobuf.ByteString
+          getPriceTierBytes() {
+        java.lang.Object ref = priceTier_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          priceTier_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @param value The priceTier to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceTier(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        priceTier_ = value;
         bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPriceTier() {
+        priceTier_ = getDefaultInstance().getPriceTier();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string price_tier = 2;</code>
+       * @param value The bytes for priceTier to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPriceTierBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        priceTier_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private int mcoinBase_ ;
+      /**
+       * <code>uint32 mcoin_base = 3;</code>
+       * @return The mcoinBase.
+       */
+      @java.lang.Override
+      public int getMcoinBase() {
+        return mcoinBase_;
+      }
+      /**
+       * <code>uint32 mcoin_base = 3;</code>
+       * @param value The mcoinBase to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMcoinBase(int value) {
+
+        mcoinBase_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 mcoin_base = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMcoinBase() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        mcoinBase_ = 0;
         onChanged();
         return this;
       }
@@ -2134,7 +2166,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
       public Builder setHcoinPerDay(int value) {
 
         hcoinPerDay_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -2143,40 +2175,8 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearHcoinPerDay() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        hcoinPerDay_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int remainRewardDays_ ;
-      /**
-       * <code>uint32 remain_reward_days = 6;</code>
-       * @return The remainRewardDays.
-       */
-      @java.lang.Override
-      public int getRemainRewardDays() {
-        return remainRewardDays_;
-      }
-      /**
-       * <code>uint32 remain_reward_days = 6;</code>
-       * @param value The remainRewardDays to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRemainRewardDays(int value) {
-
-        remainRewardDays_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 remain_reward_days = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRemainRewardDays() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        remainRewardDays_ = 0;
+        hcoinPerDay_ = 0;
         onChanged();
         return this;
       }
@@ -2213,34 +2213,34 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private int mcoinBase_ ;
+      private int remainRewardDays_ ;
       /**
-       * <code>uint32 mcoin_base = 3;</code>
-       * @return The mcoinBase.
+       * <code>uint32 remain_reward_days = 6;</code>
+       * @return The remainRewardDays.
        */
       @java.lang.Override
-      public int getMcoinBase() {
-        return mcoinBase_;
+      public int getRemainRewardDays() {
+        return remainRewardDays_;
       }
       /**
-       * <code>uint32 mcoin_base = 3;</code>
-       * @param value The mcoinBase to set.
+       * <code>uint32 remain_reward_days = 6;</code>
+       * @param value The remainRewardDays to set.
        * @return This builder for chaining.
        */
-      public Builder setMcoinBase(int value) {
+      public Builder setRemainRewardDays(int value) {
 
-        mcoinBase_ = value;
+        remainRewardDays_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 mcoin_base = 3;</code>
+       * <code>uint32 remain_reward_days = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMcoinBase() {
+      public Builder clearRemainRewardDays() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        mcoinBase_ = 0;
+        remainRewardDays_ = 0;
         onChanged();
         return this;
       }
@@ -2488,10 +2488,10 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025ShopCardProduct.proto\032\017ItemParam.proto" +
-      "\"\306\002\n\017ShopCardProduct\022\022\n\nprice_tier\030\002 \001(\t" +
-      "\022\022\n\nproduct_id\030\001 \001(\t\022\025\n\rhcoin_per_day\030\004 " +
-      "\001(\r\022\032\n\022remain_reward_days\030\006 \001(\r\022\014\n\004days\030" +
-      "\005 \001(\r\022\022\n\nmcoin_base\030\003 \001(\r\022\031\n\021card_produc" +
+      "\"\306\002\n\017ShopCardProduct\022\022\n\nproduct_id\030\001 \001(\t" +
+      "\022\022\n\nprice_tier\030\002 \001(\t\022\022\n\nmcoin_base\030\003 \001(\r" +
+      "\022\025\n\rhcoin_per_day\030\004 \001(\r\022\014\n\004days\030\005 \001(\r\022\032\n" +
+      "\022remain_reward_days\030\006 \001(\r\022\031\n\021card_produc" +
       "t_type\030\007 \001(\r\0220\n\nresin_card\030e \001(\0132\032.ShopC" +
       "ardProduct.ResinCardH\000\032V\n\tResinCard\022\"\n\016b" +
       "ase_item_list\030\001 \003(\0132\n.ItemParam\022%\n\021per_d" +
@@ -2509,7 +2509,7 @@ public final class ShopCardProductOuterClass extends com.google.protobuf.Generat
     internal_static_ShopCardProduct_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ShopCardProduct_descriptor,
-        new java.lang.String[] { "PriceTier", "ProductId", "HcoinPerDay", "RemainRewardDays", "Days", "McoinBase", "CardProductType", "ResinCard", "ExtraCardData", });
+        new java.lang.String[] { "ProductId", "PriceTier", "McoinBase", "HcoinPerDay", "Days", "RemainRewardDays", "CardProductType", "ResinCard", "ExtraCardData", });
     internal_static_ShopCardProduct_ResinCard_descriptor =
       internal_static_ShopCardProduct_descriptor.getNestedType(0);
     internal_static_ShopCardProduct_ResinCard_fieldAccessorTable = new

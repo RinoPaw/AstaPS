@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum SnezhnayaTrainState {
+  SNEZHNAYA_TRAIN_STATE_NONE = 0;
+  SNEZHNAYA_TRAIN_STATE_RUNNING = 1;
+  SNEZHNAYA_TRAIN_STATE_STOPPED = 2;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondCustomMapMapZoomConfig {
+  float init_scale = 1;
+  float min_scale = 2;
+  float max_scale = 3;
+}

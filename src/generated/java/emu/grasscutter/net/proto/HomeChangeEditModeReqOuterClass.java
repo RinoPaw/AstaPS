@@ -31,12 +31,16 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_enter_edit_mode = 12;</code>
+     * <code>bool is_enter_edit_mode = 11;</code>
      * @return The isEnterEditMode.
      */
     boolean getIsEnterEditMode();
   }
   /**
+   * <pre>
+   * CmdId: 26645
+   * </pre>
+   *
    * Protobuf type {@code HomeChangeEditModeReq}
    */
   public static final class HomeChangeEditModeReq extends
@@ -78,10 +82,10 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.HomeChangeEditModeReqOuterClass.HomeChangeEditModeReq.class, emu.grasscutter.net.proto.HomeChangeEditModeReqOuterClass.HomeChangeEditModeReq.Builder.class);
     }
 
-    public static final int IS_ENTER_EDIT_MODE_FIELD_NUMBER = 12;
+    public static final int IS_ENTER_EDIT_MODE_FIELD_NUMBER = 11;
     private boolean isEnterEditMode_ = false;
     /**
-     * <code>bool is_enter_edit_mode = 12;</code>
+     * <code>bool is_enter_edit_mode = 11;</code>
      * @return The isEnterEditMode.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isEnterEditMode_ != false) {
-        output.writeBool(12, isEnterEditMode_);
+        output.writeBool(11, isEnterEditMode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
       int size = 0;
       if (isEnterEditMode_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isEnterEditMode_);
+          .computeBoolSize(11, isEnterEditMode_);
       }
       return size;
     }
@@ -252,6 +256,10 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26645
+     * </pre>
+     *
      * Protobuf type {@code HomeChangeEditModeReq}
      */
     public static final class Builder extends
@@ -363,11 +371,11 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 88: {
                 isEnterEditMode_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +395,7 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
 
       private boolean isEnterEditMode_ ;
       /**
-       * <code>bool is_enter_edit_mode = 12;</code>
+       * <code>bool is_enter_edit_mode = 11;</code>
        * @return The isEnterEditMode.
        */
       @java.lang.Override
@@ -395,7 +403,7 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
         return isEnterEditMode_;
       }
       /**
-       * <code>bool is_enter_edit_mode = 12;</code>
+       * <code>bool is_enter_edit_mode = 11;</code>
        * @param value The isEnterEditMode to set.
        * @return This builder for chaining.
        */
@@ -407,7 +415,7 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool is_enter_edit_mode = 12;</code>
+       * <code>bool is_enter_edit_mode = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsEnterEditMode() {
@@ -483,7 +491,7 @@ public final class HomeChangeEditModeReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033HomeChangeEditModeReq.proto\"3\n\025HomeCha" +
-      "ngeEditModeReq\022\032\n\022is_enter_edit_mode\030\014 \001" +
+      "ngeEditModeReq\022\032\n\022is_enter_edit_mode\030\013 \001" +
       "(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

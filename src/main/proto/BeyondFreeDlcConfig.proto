@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondDlcActiveConfig.proto";
+import "BeyondDlcProgressRequirementType.proto";
+import "BeyondDlcRewardType.proto";
+import "_BeyondDlcItemQuality.proto";
+
+message BeyondFreeDlcConfig {
+  uint32 dlc_id = 1;
+  BeyondDlcRewardType DAGIHBCEGED = 3;
+  _BeyondDlcItemQuality LJNPACEPKGI = 4;
+  bool MMONDFDFAFF = 6;
+  bool DHKGENOHGHE = 7;
+  uint32 LBKNKNJIHFI = 8;
+  BeyondDlcProgressRequirementType CKLPEKIFFOE = 9;
+  repeated uint32 DHNMMJOJIIB = 10;
+  BeyondDlcActiveConfig active_config = 11;
+  uint32 IEOHCDHHJPP = 12;
+  uint32 OGHMFCEOJGD = 13;
+}

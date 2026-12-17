@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalConfigReferenceData.proto";
+
+message BeyondLocalOptionData {
+  int32 index = 1;
+  string text = 2;
+  bool is_active = 3;
+  uint32 icon = 4;
+  uint32 CIJOMFFHBOI = 5;
+  BeyondLocalConfigReferenceData client_frogprint_reference = 6;
+  string option_name = 7;
+  repeated int32 FFLBFKCEKNC = 8;
+  string option_title_name = 503;
+  int32 filter_type = 504;
+}

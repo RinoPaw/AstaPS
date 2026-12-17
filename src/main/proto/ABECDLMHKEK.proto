@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_CurrentPhase.proto";
+
+message ABECDLMHKEK {
+  int32 NNOALLOENBG = 1;
+  _CurrentPhase GEFJFBCKAJJ = 2;
+  int32 slot_id = 3;
+  uint32 pass_cd_time = 4;
+  repeated uint32 full_cd_time_list = 5;
+  int32 JOIGONEHIBK = 6;
+  uint32 NFAGBKLONFJ = 7;
+}

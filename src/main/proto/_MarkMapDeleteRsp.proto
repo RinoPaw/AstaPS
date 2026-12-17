@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MapMarkPoint.proto";
+
+// CmdId: 7069
+message _MarkMapDeleteRsp {
+  int32 retcode = 8;
+  repeated MapMarkPoint mark_list = 10;
+}

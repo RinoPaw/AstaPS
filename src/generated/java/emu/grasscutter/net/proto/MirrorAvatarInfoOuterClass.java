@@ -31,16 +31,16 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 LEEHFFLICIK = 2;</code>
-     * @return The lEEHFFLICIK.
-     */
-    long getLEEHFFLICIK();
-
-    /**
      * <code>uint32 copy_from_avatar_type = 1;</code>
      * @return The copyFromAvatarType.
      */
     int getCopyFromAvatarType();
+
+    /**
+     * <code>uint64 OOOENDFCHJA = 2;</code>
+     * @return The oOOENDFCHJA.
+     */
+    long getOOOENDFCHJA();
   }
   /**
    * Protobuf type {@code MirrorAvatarInfo}
@@ -84,17 +84,6 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.MirrorAvatarInfoOuterClass.MirrorAvatarInfo.class, emu.grasscutter.net.proto.MirrorAvatarInfoOuterClass.MirrorAvatarInfo.Builder.class);
     }
 
-    public static final int LEEHFFLICIK_FIELD_NUMBER = 2;
-    private long lEEHFFLICIK_ = 0L;
-    /**
-     * <code>uint64 LEEHFFLICIK = 2;</code>
-     * @return The lEEHFFLICIK.
-     */
-    @java.lang.Override
-    public long getLEEHFFLICIK() {
-      return lEEHFFLICIK_;
-    }
-
     public static final int COPY_FROM_AVATAR_TYPE_FIELD_NUMBER = 1;
     private int copyFromAvatarType_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public int getCopyFromAvatarType() {
       return copyFromAvatarType_;
+    }
+
+    public static final int OOOENDFCHJA_FIELD_NUMBER = 2;
+    private long oOOENDFCHJA_ = 0L;
+    /**
+     * <code>uint64 OOOENDFCHJA = 2;</code>
+     * @return The oOOENDFCHJA.
+     */
+    @java.lang.Override
+    public long getOOOENDFCHJA() {
+      return oOOENDFCHJA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -123,8 +123,8 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
       if (copyFromAvatarType_ != 0) {
         output.writeUInt32(1, copyFromAvatarType_);
       }
-      if (lEEHFFLICIK_ != 0L) {
-        output.writeUInt64(2, lEEHFFLICIK_);
+      if (oOOENDFCHJA_ != 0L) {
+        output.writeUInt64(2, oOOENDFCHJA_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -134,9 +134,9 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, copyFromAvatarType_);
       }
-      if (lEEHFFLICIK_ != 0L) {
+      if (oOOENDFCHJA_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(2, lEEHFFLICIK_);
+          .computeUInt64Size(2, oOOENDFCHJA_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.MirrorAvatarInfoOuterClass.MirrorAvatarInfo other = (emu.grasscutter.net.proto.MirrorAvatarInfoOuterClass.MirrorAvatarInfo) obj;
 
-      if (getLEEHFFLICIK()
-          != other.getLEEHFFLICIK()) return false;
       if (getCopyFromAvatarType()
           != other.getCopyFromAvatarType()) return false;
+      if (getOOOENDFCHJA()
+          != other.getOOOENDFCHJA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +177,11 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LEEHFFLICIK_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getLEEHFFLICIK());
       hash = (37 * hash) + COPY_FROM_AVATAR_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getCopyFromAvatarType();
+      hash = (37 * hash) + OOOENDFCHJA_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getOOOENDFCHJA());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,8 +313,8 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        lEEHFFLICIK_ = 0L;
         copyFromAvatarType_ = 0;
+        oOOENDFCHJA_ = 0L;
         return this;
       }
 
@@ -349,10 +349,10 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.MirrorAvatarInfoOuterClass.MirrorAvatarInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.lEEHFFLICIK_ = lEEHFFLICIK_;
+          result.copyFromAvatarType_ = copyFromAvatarType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.copyFromAvatarType_ = copyFromAvatarType_;
+          result.oOOENDFCHJA_ = oOOENDFCHJA_;
         }
       }
 
@@ -368,11 +368,11 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MirrorAvatarInfoOuterClass.MirrorAvatarInfo other) {
         if (other == emu.grasscutter.net.proto.MirrorAvatarInfoOuterClass.MirrorAvatarInfo.getDefaultInstance()) return this;
-        if (other.getLEEHFFLICIK() != 0L) {
-          setLEEHFFLICIK(other.getLEEHFFLICIK());
-        }
         if (other.getCopyFromAvatarType() != 0) {
           setCopyFromAvatarType(other.getCopyFromAvatarType());
+        }
+        if (other.getOOOENDFCHJA() != 0L) {
+          setOOOENDFCHJA(other.getOOOENDFCHJA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -400,12 +400,12 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 copyFromAvatarType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                lEEHFFLICIK_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
+                oOOENDFCHJA_ = input.readUInt64();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -425,38 +425,6 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private long lEEHFFLICIK_ ;
-      /**
-       * <code>uint64 LEEHFFLICIK = 2;</code>
-       * @return The lEEHFFLICIK.
-       */
-      @java.lang.Override
-      public long getLEEHFFLICIK() {
-        return lEEHFFLICIK_;
-      }
-      /**
-       * <code>uint64 LEEHFFLICIK = 2;</code>
-       * @param value The lEEHFFLICIK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLEEHFFLICIK(long value) {
-
-        lEEHFFLICIK_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 LEEHFFLICIK = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLEEHFFLICIK() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        lEEHFFLICIK_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private int copyFromAvatarType_ ;
       /**
        * <code>uint32 copy_from_avatar_type = 1;</code>
@@ -474,7 +442,7 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
       public Builder setCopyFromAvatarType(int value) {
 
         copyFromAvatarType_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -483,8 +451,40 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearCopyFromAvatarType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         copyFromAvatarType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long oOOENDFCHJA_ ;
+      /**
+       * <code>uint64 OOOENDFCHJA = 2;</code>
+       * @return The oOOENDFCHJA.
+       */
+      @java.lang.Override
+      public long getOOOENDFCHJA() {
+        return oOOENDFCHJA_;
+      }
+      /**
+       * <code>uint64 OOOENDFCHJA = 2;</code>
+       * @param value The oOOENDFCHJA to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOOOENDFCHJA(long value) {
+
+        oOOENDFCHJA_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 OOOENDFCHJA = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOOOENDFCHJA() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        oOOENDFCHJA_ = 0L;
         onChanged();
         return this;
       }
@@ -555,8 +555,8 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026MirrorAvatarInfo.proto\"F\n\020MirrorAvatar" +
-      "Info\022\023\n\013LEEHFFLICIK\030\002 \001(\004\022\035\n\025copy_from_a" +
-      "vatar_type\030\001 \001(\rB\033\n\031emu.grasscutter.net." +
+      "Info\022\035\n\025copy_from_avatar_type\030\001 \001(\r\022\023\n\013O" +
+      "OOENDFCHJA\030\002 \001(\004B\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -568,7 +568,7 @@ public final class MirrorAvatarInfoOuterClass extends com.google.protobuf.Genera
     internal_static_MirrorAvatarInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MirrorAvatarInfo_descriptor,
-        new java.lang.String[] { "LEEHFFLICIK", "CopyFromAvatarType", });
+        new java.lang.String[] { "CopyFromAvatarType", "OOOENDFCHJA", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

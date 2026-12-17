@@ -31,35 +31,39 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 id = 10;</code>
+     * <code>uint32 weapon_max_promote_level = 4;</code>
+     * @return The weaponMaxPromoteLevel.
+     */
+    int getWeaponMaxPromoteLevel();
+
+    /**
+     * <code>uint32 id = 5;</code>
      * @return The id.
      */
     int getId();
 
     /**
-     * <code>bool OBEHJKBNDJG = 20000;</code>
-     * @return The oBEHJKBNDJG.
-     */
-    boolean getOBEHJKBNDJG();
-
-    /**
-     * <code>.CodexType type = 9;</code>
+     * <code>.CodexType type = 6;</code>
      * @return The enum numeric value on the wire for type.
      */
     int getTypeValue();
     /**
-     * <code>.CodexType type = 9;</code>
+     * <code>.CodexType type = 6;</code>
      * @return The type.
      */
     emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType();
 
     /**
-     * <code>uint32 weapon_max_promote_level = 6;</code>
-     * @return The weaponMaxPromoteLevel.
+     * <code>bool IJPBCILBKAA = 9;</code>
+     * @return The iJPBCILBKAA.
      */
-    int getWeaponMaxPromoteLevel();
+    boolean getIJPBCILBKAA();
   }
   /**
+   * <pre>
+   * CmdId: 28769
+   * </pre>
+   *
    * Protobuf type {@code CodexDataUpdateNotify}
    */
   public static final class CodexDataUpdateNotify extends
@@ -102,10 +106,21 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.CodexDataUpdateNotifyOuterClass.CodexDataUpdateNotify.class, emu.grasscutter.net.proto.CodexDataUpdateNotifyOuterClass.CodexDataUpdateNotify.Builder.class);
     }
 
-    public static final int ID_FIELD_NUMBER = 10;
+    public static final int WEAPON_MAX_PROMOTE_LEVEL_FIELD_NUMBER = 4;
+    private int weaponMaxPromoteLevel_ = 0;
+    /**
+     * <code>uint32 weapon_max_promote_level = 4;</code>
+     * @return The weaponMaxPromoteLevel.
+     */
+    @java.lang.Override
+    public int getWeaponMaxPromoteLevel() {
+      return weaponMaxPromoteLevel_;
+    }
+
+    public static final int ID_FIELD_NUMBER = 5;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 10;</code>
+     * <code>uint32 id = 5;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -113,28 +128,17 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       return id_;
     }
 
-    public static final int OBEHJKBNDJG_FIELD_NUMBER = 20000;
-    private boolean oBEHJKBNDJG_ = false;
-    /**
-     * <code>bool OBEHJKBNDJG = 20000;</code>
-     * @return The oBEHJKBNDJG.
-     */
-    @java.lang.Override
-    public boolean getOBEHJKBNDJG() {
-      return oBEHJKBNDJG_;
-    }
-
-    public static final int TYPE_FIELD_NUMBER = 9;
+    public static final int TYPE_FIELD_NUMBER = 6;
     private int type_ = 0;
     /**
-     * <code>.CodexType type = 9;</code>
+     * <code>.CodexType type = 6;</code>
      * @return The enum numeric value on the wire for type.
      */
     @java.lang.Override public int getTypeValue() {
       return type_;
     }
     /**
-     * <code>.CodexType type = 9;</code>
+     * <code>.CodexType type = 6;</code>
      * @return The type.
      */
     @java.lang.Override public emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType getType() {
@@ -142,15 +146,15 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       return result == null ? emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.UNRECOGNIZED : result;
     }
 
-    public static final int WEAPON_MAX_PROMOTE_LEVEL_FIELD_NUMBER = 6;
-    private int weaponMaxPromoteLevel_ = 0;
+    public static final int IJPBCILBKAA_FIELD_NUMBER = 9;
+    private boolean iJPBCILBKAA_ = false;
     /**
-     * <code>uint32 weapon_max_promote_level = 6;</code>
-     * @return The weaponMaxPromoteLevel.
+     * <code>bool IJPBCILBKAA = 9;</code>
+     * @return The iJPBCILBKAA.
      */
     @java.lang.Override
-    public int getWeaponMaxPromoteLevel() {
-      return weaponMaxPromoteLevel_;
+    public boolean getIJPBCILBKAA() {
+      return iJPBCILBKAA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -168,16 +172,16 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (weaponMaxPromoteLevel_ != 0) {
-        output.writeUInt32(6, weaponMaxPromoteLevel_);
-      }
-      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
-        output.writeEnum(9, type_);
+        output.writeUInt32(4, weaponMaxPromoteLevel_);
       }
       if (id_ != 0) {
-        output.writeUInt32(10, id_);
+        output.writeUInt32(5, id_);
       }
-      if (oBEHJKBNDJG_ != false) {
-        output.writeBool(20000, oBEHJKBNDJG_);
+      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
+        output.writeEnum(6, type_);
+      }
+      if (iJPBCILBKAA_ != false) {
+        output.writeBool(9, iJPBCILBKAA_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -185,19 +189,19 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       int size = 0;
       if (weaponMaxPromoteLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, weaponMaxPromoteLevel_);
-      }
-      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, type_);
+          .computeUInt32Size(4, weaponMaxPromoteLevel_);
       }
       if (id_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, id_);
+          .computeUInt32Size(5, id_);
       }
-      if (oBEHJKBNDJG_ != false) {
+      if (type_ != emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.CodexType_CODEX_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, oBEHJKBNDJG_);
+          .computeEnumSize(6, type_);
+      }
+      if (iJPBCILBKAA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, iJPBCILBKAA_);
       }
       return size;
     }
@@ -223,13 +227,13 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.CodexDataUpdateNotifyOuterClass.CodexDataUpdateNotify other = (emu.grasscutter.net.proto.CodexDataUpdateNotifyOuterClass.CodexDataUpdateNotify) obj;
 
-      if (getId()
-          != other.getId()) return false;
-      if (getOBEHJKBNDJG()
-          != other.getOBEHJKBNDJG()) return false;
-      if (type_ != other.type_) return false;
       if (getWeaponMaxPromoteLevel()
           != other.getWeaponMaxPromoteLevel()) return false;
+      if (getId()
+          != other.getId()) return false;
+      if (type_ != other.type_) return false;
+      if (getIJPBCILBKAA()
+          != other.getIJPBCILBKAA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -241,15 +245,15 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
-      hash = (37 * hash) + OBEHJKBNDJG_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOBEHJKBNDJG());
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + type_;
       hash = (37 * hash) + WEAPON_MAX_PROMOTE_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getWeaponMaxPromoteLevel();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + type_;
+      hash = (37 * hash) + IJPBCILBKAA_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIJPBCILBKAA());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -348,6 +352,10 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28769
+     * </pre>
+     *
      * Protobuf type {@code CodexDataUpdateNotify}
      */
     public static final class Builder extends
@@ -381,10 +389,10 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        id_ = 0;
-        oBEHJKBNDJG_ = false;
-        type_ = 0;
         weaponMaxPromoteLevel_ = 0;
+        id_ = 0;
+        type_ = 0;
+        iJPBCILBKAA_ = false;
         return this;
       }
 
@@ -419,16 +427,16 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.CodexDataUpdateNotifyOuterClass.CodexDataUpdateNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.id_ = id_;
+          result.weaponMaxPromoteLevel_ = weaponMaxPromoteLevel_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.oBEHJKBNDJG_ = oBEHJKBNDJG_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.type_ = type_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.weaponMaxPromoteLevel_ = weaponMaxPromoteLevel_;
+          result.iJPBCILBKAA_ = iJPBCILBKAA_;
         }
       }
 
@@ -444,17 +452,17 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CodexDataUpdateNotifyOuterClass.CodexDataUpdateNotify other) {
         if (other == emu.grasscutter.net.proto.CodexDataUpdateNotifyOuterClass.CodexDataUpdateNotify.getDefaultInstance()) return this;
+        if (other.getWeaponMaxPromoteLevel() != 0) {
+          setWeaponMaxPromoteLevel(other.getWeaponMaxPromoteLevel());
+        }
         if (other.getId() != 0) {
           setId(other.getId());
-        }
-        if (other.getOBEHJKBNDJG() != false) {
-          setOBEHJKBNDJG(other.getOBEHJKBNDJG());
         }
         if (other.type_ != 0) {
           setTypeValue(other.getTypeValue());
         }
-        if (other.getWeaponMaxPromoteLevel() != 0) {
-          setWeaponMaxPromoteLevel(other.getWeaponMaxPromoteLevel());
+        if (other.getIJPBCILBKAA() != false) {
+          setIJPBCILBKAA(other.getIJPBCILBKAA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -480,26 +488,26 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 32: {
                 weaponMaxPromoteLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 72: {
+              } // case 32
+              case 40: {
+                id_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 48: {
                 type_ = input.readEnum();
                 bitField0_ |= 0x00000004;
                 break;
+              } // case 48
+              case 72: {
+                iJPBCILBKAA_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
               } // case 72
-              case 80: {
-                id_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 80
-              case 160000: {
-                oBEHJKBNDJG_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -517,9 +525,41 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private int weaponMaxPromoteLevel_ ;
+      /**
+       * <code>uint32 weapon_max_promote_level = 4;</code>
+       * @return The weaponMaxPromoteLevel.
+       */
+      @java.lang.Override
+      public int getWeaponMaxPromoteLevel() {
+        return weaponMaxPromoteLevel_;
+      }
+      /**
+       * <code>uint32 weapon_max_promote_level = 4;</code>
+       * @param value The weaponMaxPromoteLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWeaponMaxPromoteLevel(int value) {
+
+        weaponMaxPromoteLevel_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 weapon_max_promote_level = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWeaponMaxPromoteLevel() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        weaponMaxPromoteLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int id_ ;
       /**
-       * <code>uint32 id = 10;</code>
+       * <code>uint32 id = 5;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -527,70 +567,38 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
         return id_;
       }
       /**
-       * <code>uint32 id = 10;</code>
+       * <code>uint32 id = 5;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
       public Builder setId(int value) {
 
         id_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 id = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        id_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean oBEHJKBNDJG_ ;
-      /**
-       * <code>bool OBEHJKBNDJG = 20000;</code>
-       * @return The oBEHJKBNDJG.
-       */
-      @java.lang.Override
-      public boolean getOBEHJKBNDJG() {
-        return oBEHJKBNDJG_;
-      }
-      /**
-       * <code>bool OBEHJKBNDJG = 20000;</code>
-       * @param value The oBEHJKBNDJG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOBEHJKBNDJG(boolean value) {
-
-        oBEHJKBNDJG_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool OBEHJKBNDJG = 20000;</code>
+       * <code>uint32 id = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOBEHJKBNDJG() {
+      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        oBEHJKBNDJG_ = false;
+        id_ = 0;
         onChanged();
         return this;
       }
 
       private int type_ = 0;
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @return The enum numeric value on the wire for type.
        */
       @java.lang.Override public int getTypeValue() {
         return type_;
       }
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @param value The enum numeric value on the wire for type to set.
        * @return This builder for chaining.
        */
@@ -601,7 +609,7 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -610,7 +618,7 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
         return result == null ? emu.grasscutter.net.proto.CodexTypeOuterClass.CodexType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @param value The type to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -623,7 +631,7 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>.CodexType type = 9;</code>
+       * <code>.CodexType type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -633,34 +641,34 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private int weaponMaxPromoteLevel_ ;
+      private boolean iJPBCILBKAA_ ;
       /**
-       * <code>uint32 weapon_max_promote_level = 6;</code>
-       * @return The weaponMaxPromoteLevel.
+       * <code>bool IJPBCILBKAA = 9;</code>
+       * @return The iJPBCILBKAA.
        */
       @java.lang.Override
-      public int getWeaponMaxPromoteLevel() {
-        return weaponMaxPromoteLevel_;
+      public boolean getIJPBCILBKAA() {
+        return iJPBCILBKAA_;
       }
       /**
-       * <code>uint32 weapon_max_promote_level = 6;</code>
-       * @param value The weaponMaxPromoteLevel to set.
+       * <code>bool IJPBCILBKAA = 9;</code>
+       * @param value The iJPBCILBKAA to set.
        * @return This builder for chaining.
        */
-      public Builder setWeaponMaxPromoteLevel(int value) {
+      public Builder setIJPBCILBKAA(boolean value) {
 
-        weaponMaxPromoteLevel_ = value;
+        iJPBCILBKAA_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 weapon_max_promote_level = 6;</code>
+       * <code>bool IJPBCILBKAA = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearWeaponMaxPromoteLevel() {
+      public Builder clearIJPBCILBKAA() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        weaponMaxPromoteLevel_ = 0;
+        iJPBCILBKAA_ = false;
         onChanged();
         return this;
       }
@@ -731,11 +739,11 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033CodexDataUpdateNotify.proto\032\017CodexType" +
-      ".proto\"v\n\025CodexDataUpdateNotify\022\n\n\002id\030\n " +
-      "\001(\r\022\025\n\013OBEHJKBNDJG\030\240\234\001 \001(\010\022\030\n\004type\030\t \001(\016" +
-      "2\n.CodexType\022 \n\030weapon_max_promote_level" +
-      "\030\006 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
-      "to3"
+      ".proto\"t\n\025CodexDataUpdateNotify\022 \n\030weapo" +
+      "n_max_promote_level\030\004 \001(\r\022\n\n\002id\030\005 \001(\r\022\030\n" +
+      "\004type\030\006 \001(\0162\n.CodexType\022\023\n\013IJPBCILBKAA\030\t" +
+      " \001(\010B\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -747,7 +755,7 @@ public final class CodexDataUpdateNotifyOuterClass extends com.google.protobuf.G
     internal_static_CodexDataUpdateNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CodexDataUpdateNotify_descriptor,
-        new java.lang.String[] { "Id", "OBEHJKBNDJG", "Type", "WeaponMaxPromoteLevel", });
+        new java.lang.String[] { "WeaponMaxPromoteLevel", "Id", "Type", "IJPBCILBKAA", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.CodexTypeOuterClass.getDescriptor();
   }

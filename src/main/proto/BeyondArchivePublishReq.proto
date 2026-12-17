@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 22470
+message BeyondArchivePublishReq {
+  bool is_publish = 6;
+  uint64 guid = 11;
+  uint32 version = 15;
+}

@@ -1,8 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message KFGKNLHHMPM {
-  repeated uint32 EJBMKHMEMFF = 2;
-  int32 index = 1;
-}

@@ -31,18 +31,22 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 recipe_id = 13;</code>
+     * <code>uint32 recipe_id = 11;</code>
      * @return The recipeId.
      */
     int getRecipeId();
 
     /**
-     * <code>uint32 assist_avatar = 15;</code>
+     * <code>uint32 assist_avatar = 13;</code>
      * @return The assistAvatar.
      */
     int getAssistAvatar();
   }
   /**
+   * <pre>
+   * CmdId: 22608
+   * </pre>
+   *
    * Protobuf type {@code PlayerCookArgsReq}
    */
   public static final class PlayerCookArgsReq extends
@@ -84,10 +88,10 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.PlayerCookArgsReqOuterClass.PlayerCookArgsReq.class, emu.grasscutter.net.proto.PlayerCookArgsReqOuterClass.PlayerCookArgsReq.Builder.class);
     }
 
-    public static final int RECIPE_ID_FIELD_NUMBER = 13;
+    public static final int RECIPE_ID_FIELD_NUMBER = 11;
     private int recipeId_ = 0;
     /**
-     * <code>uint32 recipe_id = 13;</code>
+     * <code>uint32 recipe_id = 11;</code>
      * @return The recipeId.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
       return recipeId_;
     }
 
-    public static final int ASSIST_AVATAR_FIELD_NUMBER = 15;
+    public static final int ASSIST_AVATAR_FIELD_NUMBER = 13;
     private int assistAvatar_ = 0;
     /**
-     * <code>uint32 assist_avatar = 15;</code>
+     * <code>uint32 assist_avatar = 13;</code>
      * @return The assistAvatar.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (recipeId_ != 0) {
-        output.writeUInt32(13, recipeId_);
+        output.writeUInt32(11, recipeId_);
       }
       if (assistAvatar_ != 0) {
-        output.writeUInt32(15, assistAvatar_);
+        output.writeUInt32(13, assistAvatar_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (recipeId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, recipeId_);
+          .computeUInt32Size(11, recipeId_);
       }
       if (assistAvatar_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, assistAvatar_);
+          .computeUInt32Size(13, assistAvatar_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22608
+     * </pre>
+     *
      * Protobuf type {@code PlayerCookArgsReq}
      */
     public static final class Builder extends
@@ -397,16 +405,16 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 104: {
+              case 88: {
                 recipeId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
-              case 120: {
+              } // case 88
+              case 104: {
                 assistAvatar_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 120
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +434,7 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
 
       private int recipeId_ ;
       /**
-       * <code>uint32 recipe_id = 13;</code>
+       * <code>uint32 recipe_id = 11;</code>
        * @return The recipeId.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
         return recipeId_;
       }
       /**
-       * <code>uint32 recipe_id = 13;</code>
+       * <code>uint32 recipe_id = 11;</code>
        * @param value The recipeId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 recipe_id = 13;</code>
+       * <code>uint32 recipe_id = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearRecipeId() {
@@ -458,7 +466,7 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
 
       private int assistAvatar_ ;
       /**
-       * <code>uint32 assist_avatar = 15;</code>
+       * <code>uint32 assist_avatar = 13;</code>
        * @return The assistAvatar.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
         return assistAvatar_;
       }
       /**
-       * <code>uint32 assist_avatar = 15;</code>
+       * <code>uint32 assist_avatar = 13;</code>
        * @param value The assistAvatar to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 assist_avatar = 15;</code>
+       * <code>uint32 assist_avatar = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearAssistAvatar() {
@@ -554,8 +562,8 @@ public final class PlayerCookArgsReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027PlayerCookArgsReq.proto\"=\n\021PlayerCookA" +
-      "rgsReq\022\021\n\trecipe_id\030\r \001(\r\022\025\n\rassist_avat" +
-      "ar\030\017 \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
+      "rgsReq\022\021\n\trecipe_id\030\013 \001(\r\022\025\n\rassist_avat" +
+      "ar\030\r \001(\rB\033\n\031emu.grasscutter.net.protob\006p" +
       "roto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

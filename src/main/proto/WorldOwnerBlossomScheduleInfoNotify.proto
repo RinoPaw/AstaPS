@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BlossomScheduleInfo.proto";
+
+// CmdId: 8752
+message WorldOwnerBlossomScheduleInfoNotify {
+  BlossomScheduleInfo schedule_info = 3;
+}

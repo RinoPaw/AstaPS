@@ -31,23 +31,6 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-     * @return A list containing the emojiSetIdList.
-     */
-    java.util.List<java.lang.Integer> getEmojiSetIdListList();
-    /**
-     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-     * @return The count of emojiSetIdList.
-     */
-    int getEmojiSetIdListCount();
-    /**
-     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The emojiSetIdList at the given index.
-     */
-    int getEmojiSetIdList(int index);
-
-    /**
      * <code>repeated uint32 emoji_id_list = 1;</code>
      * @return A list containing the emojiIdList.
      */
@@ -63,6 +46,23 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
      * @return The emojiIdList at the given index.
      */
     int getEmojiIdList(int index);
+
+    /**
+     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+     * @return A list containing the emojiSetIdList.
+     */
+    java.util.List<java.lang.Integer> getEmojiSetIdListList();
+    /**
+     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+     * @return The count of emojiSetIdList.
+     */
+    int getEmojiSetIdListCount();
+    /**
+     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+     * @param index The index of the element to return.
+     * @return The emojiSetIdList at the given index.
+     */
+    int getEmojiSetIdList(int index);
   }
   /**
    * Protobuf type {@code ChatEmojiCollectionData}
@@ -86,8 +86,8 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       super(builder);
     }
     private ChatEmojiCollectionData() {
-      EmojiSetIdList_ = emptyIntList();
       emojiIdList_ = emptyIntList();
+      EmojiSetIdList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -107,36 +107,6 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData.class, emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData.Builder.class);
     }
-
-    public static final int _EMOJI_SET_ID_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList EmojiSetIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-     * @return A list containing the emojiSetIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getEmojiSetIdListList() {
-      return EmojiSetIdList_;
-    }
-    /**
-     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-     * @return The count of emojiSetIdList.
-     */
-    public int getEmojiSetIdListCount() {
-      return EmojiSetIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The emojiSetIdList at the given index.
-     */
-    public int getEmojiSetIdList(int index) {
-      return EmojiSetIdList_.getInt(index);
-    }
-    private int EmojiSetIdListMemoizedSerializedSize = -1;
 
     public static final int EMOJI_ID_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
@@ -167,6 +137,36 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       return emojiIdList_.getInt(index);
     }
     private int emojiIdListMemoizedSerializedSize = -1;
+
+    public static final int _EMOJI_SET_ID_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList EmojiSetIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+     * @return A list containing the emojiSetIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getEmojiSetIdListList() {
+      return EmojiSetIdList_;
+    }
+    /**
+     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+     * @return The count of emojiSetIdList.
+     */
+    public int getEmojiSetIdListCount() {
+      return EmojiSetIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+     * @param index The index of the element to return.
+     * @return The emojiSetIdList at the given index.
+     */
+    public int getEmojiSetIdList(int index) {
+      return EmojiSetIdList_.getInt(index);
+    }
+    private int EmojiSetIdListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -253,10 +253,10 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData other = (emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData) obj;
 
-      if (!getEmojiSetIdListList()
-          .equals(other.getEmojiSetIdListList())) return false;
       if (!getEmojiIdListList()
           .equals(other.getEmojiIdListList())) return false;
+      if (!getEmojiSetIdListList()
+          .equals(other.getEmojiSetIdListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -268,13 +268,13 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getEmojiSetIdListCount() > 0) {
-        hash = (37 * hash) + _EMOJI_SET_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getEmojiSetIdListList().hashCode();
-      }
       if (getEmojiIdListCount() > 0) {
         hash = (37 * hash) + EMOJI_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getEmojiIdListList().hashCode();
+      }
+      if (getEmojiSetIdListCount() > 0) {
+        hash = (37 * hash) + _EMOJI_SET_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getEmojiSetIdListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -407,8 +407,8 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        EmojiSetIdList_ = emptyIntList();
         emojiIdList_ = emptyIntList();
+        EmojiSetIdList_ = emptyIntList();
         return this;
       }
 
@@ -443,12 +443,12 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          EmojiSetIdList_.makeImmutable();
-          result.EmojiSetIdList_ = EmojiSetIdList_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           emojiIdList_.makeImmutable();
           result.emojiIdList_ = emojiIdList_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          EmojiSetIdList_.makeImmutable();
+          result.EmojiSetIdList_ = EmojiSetIdList_;
         }
       }
 
@@ -464,25 +464,25 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData other) {
         if (other == emu.grasscutter.net.proto.ChatEmojiCollectionDataOuterClass.ChatEmojiCollectionData.getDefaultInstance()) return this;
-        if (!other.EmojiSetIdList_.isEmpty()) {
-          if (EmojiSetIdList_.isEmpty()) {
-            EmojiSetIdList_ = other.EmojiSetIdList_;
-            EmojiSetIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureEmojiSetIdListIsMutable();
-            EmojiSetIdList_.addAll(other.EmojiSetIdList_);
-          }
-          onChanged();
-        }
         if (!other.emojiIdList_.isEmpty()) {
           if (emojiIdList_.isEmpty()) {
             emojiIdList_ = other.emojiIdList_;
             emojiIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000001;
           } else {
             ensureEmojiIdListIsMutable();
             emojiIdList_.addAll(other.emojiIdList_);
+          }
+          onChanged();
+        }
+        if (!other.EmojiSetIdList_.isEmpty()) {
+          if (EmojiSetIdList_.isEmpty()) {
+            EmojiSetIdList_ = other.EmojiSetIdList_;
+            EmojiSetIdList_.makeImmutable();
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureEmojiSetIdListIsMutable();
+            EmojiSetIdList_.addAll(other.EmojiSetIdList_);
           }
           onChanged();
         }
@@ -559,96 +559,12 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList EmojiSetIdList_ = emptyIntList();
-      private void ensureEmojiSetIdListIsMutable() {
-        if (!EmojiSetIdList_.isModifiable()) {
-          EmojiSetIdList_ = makeMutableCopy(EmojiSetIdList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-       * @return A list containing the emojiSetIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getEmojiSetIdListList() {
-        EmojiSetIdList_.makeImmutable();
-        return EmojiSetIdList_;
-      }
-      /**
-       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-       * @return The count of emojiSetIdList.
-       */
-      public int getEmojiSetIdListCount() {
-        return EmojiSetIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-       * @param index The index of the element to return.
-       * @return The emojiSetIdList at the given index.
-       */
-      public int getEmojiSetIdList(int index) {
-        return EmojiSetIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The emojiSetIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEmojiSetIdList(
-          int index, int value) {
-
-        ensureEmojiSetIdListIsMutable();
-        EmojiSetIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-       * @param value The emojiSetIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addEmojiSetIdList(int value) {
-
-        ensureEmojiSetIdListIsMutable();
-        EmojiSetIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-       * @param values The emojiSetIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllEmojiSetIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureEmojiSetIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, EmojiSetIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEmojiSetIdList() {
-        EmojiSetIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
       private com.google.protobuf.Internal.IntList emojiIdList_ = emptyIntList();
       private void ensureEmojiIdListIsMutable() {
         if (!emojiIdList_.isModifiable()) {
           emojiIdList_ = makeMutableCopy(emojiIdList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
       }
       /**
        * <code>repeated uint32 emoji_id_list = 1;</code>
@@ -685,7 +601,7 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
 
         ensureEmojiIdListIsMutable();
         emojiIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -698,7 +614,7 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
 
         ensureEmojiIdListIsMutable();
         emojiIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -712,7 +628,7 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
         ensureEmojiIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, emojiIdList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -722,6 +638,90 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
        */
       public Builder clearEmojiIdList() {
         emojiIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList EmojiSetIdList_ = emptyIntList();
+      private void ensureEmojiSetIdListIsMutable() {
+        if (!EmojiSetIdList_.isModifiable()) {
+          EmojiSetIdList_ = makeMutableCopy(EmojiSetIdList_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+       * @return A list containing the emojiSetIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getEmojiSetIdListList() {
+        EmojiSetIdList_.makeImmutable();
+        return EmojiSetIdList_;
+      }
+      /**
+       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+       * @return The count of emojiSetIdList.
+       */
+      public int getEmojiSetIdListCount() {
+        return EmojiSetIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+       * @param index The index of the element to return.
+       * @return The emojiSetIdList at the given index.
+       */
+      public int getEmojiSetIdList(int index) {
+        return EmojiSetIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The emojiSetIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEmojiSetIdList(
+          int index, int value) {
+
+        ensureEmojiSetIdListIsMutable();
+        EmojiSetIdList_.setInt(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+       * @param value The emojiSetIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addEmojiSetIdList(int value) {
+
+        ensureEmojiSetIdListIsMutable();
+        EmojiSetIdList_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+       * @param values The emojiSetIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllEmojiSetIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureEmojiSetIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, EmojiSetIdList_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _emoji_set_id_list = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEmojiSetIdList() {
+        EmojiSetIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
@@ -793,8 +793,8 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035ChatEmojiCollectionData.proto\"L\n\027ChatE" +
-      "mojiCollectionData\022\032\n\022_emoji_set_id_list" +
-      "\030\002 \003(\r\022\025\n\remoji_id_list\030\001 \003(\rB\033\n\031emu.gra" +
+      "mojiCollectionData\022\025\n\remoji_id_list\030\001 \003(" +
+      "\r\022\032\n\022_emoji_set_id_list\030\002 \003(\rB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -806,7 +806,7 @@ public final class ChatEmojiCollectionDataOuterClass extends com.google.protobuf
     internal_static_ChatEmojiCollectionData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChatEmojiCollectionData_descriptor,
-        new java.lang.String[] { "EmojiSetIdList", "EmojiIdList", });
+        new java.lang.String[] { "EmojiIdList", "EmojiSetIdList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

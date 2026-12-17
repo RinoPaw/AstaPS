@@ -31,30 +31,34 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> 
         getGivingRecordListList();
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord getGivingRecordList(int index);
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     int getGivingRecordListCount();
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecordOrBuilder> 
         getGivingRecordListOrBuilderList();
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecordOrBuilder getGivingRecordListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 20994
+   * </pre>
+   *
    * Protobuf type {@code GivingRecordNotify}
    */
   public static final class GivingRecordNotify extends
@@ -97,18 +101,18 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.GivingRecordNotifyOuterClass.GivingRecordNotify.class, emu.grasscutter.net.proto.GivingRecordNotifyOuterClass.GivingRecordNotify.Builder.class);
     }
 
-    public static final int GIVING_RECORD_LIST_FIELD_NUMBER = 3;
+    public static final int GIVING_RECORD_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> givingRecordList_;
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> getGivingRecordListList() {
       return givingRecordList_;
     }
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecordOrBuilder> 
@@ -116,21 +120,21 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
       return givingRecordList_;
     }
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     @java.lang.Override
     public int getGivingRecordListCount() {
       return givingRecordList_.size();
     }
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord getGivingRecordList(int index) {
       return givingRecordList_.get(index);
     }
     /**
-     * <code>repeated .GivingRecord giving_record_list = 3;</code>
+     * <code>repeated .GivingRecord giving_record_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecordOrBuilder getGivingRecordListOrBuilder(
@@ -153,7 +157,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < givingRecordList_.size(); i++) {
-        output.writeMessage(3, givingRecordList_.get(i));
+        output.writeMessage(15, givingRecordList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20994
+     * </pre>
+     *
      * Protobuf type {@code GivingRecordNotify}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 26: {
+              case 122: {
                 emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord m =
                     input.readMessage(
                         emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.parser(),
@@ -469,7 +477,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
                   givingRecordListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 26
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord, emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.Builder, emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecordOrBuilder> givingRecordListBuilder_;
 
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> getGivingRecordListList() {
         if (givingRecordListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public int getGivingRecordListCount() {
         if (givingRecordListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord getGivingRecordList(int index) {
         if (givingRecordListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public Builder setGivingRecordList(
           int index, emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord value) {
@@ -545,7 +553,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public Builder setGivingRecordList(
           int index, emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public Builder addGivingRecordList(emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord value) {
         if (givingRecordListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public Builder addGivingRecordList(
           int index, emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord value) {
@@ -588,7 +596,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public Builder addGivingRecordList(
           emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public Builder addGivingRecordList(
           int index, emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public Builder addAllGivingRecordList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord> values) {
@@ -631,7 +639,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public Builder clearGivingRecordList() {
         if (givingRecordListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public Builder removeGivingRecordList(int index) {
         if (givingRecordListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.Builder getGivingRecordListBuilder(
           int index) {
         return internalGetGivingRecordListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecordOrBuilder getGivingRecordListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecordOrBuilder> 
            getGivingRecordListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.Builder addGivingRecordListBuilder() {
         return internalGetGivingRecordListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.getDefaultInstance());
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.Builder addGivingRecordListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.getDefaultInstance());
       }
       /**
-       * <code>repeated .GivingRecord giving_record_list = 3;</code>
+       * <code>repeated .GivingRecord giving_record_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.GivingRecordOuterClass.GivingRecord.Builder> 
            getGivingRecordListBuilderList() {
@@ -788,7 +796,7 @@ public final class GivingRecordNotifyOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030GivingRecordNotify.proto\032\022GivingRecord" +
       ".proto\"?\n\022GivingRecordNotify\022)\n\022giving_r" +
-      "ecord_list\030\003 \003(\0132\r.GivingRecordB\033\n\031emu.g" +
+      "ecord_list\030\017 \003(\0132\r.GivingRecordB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

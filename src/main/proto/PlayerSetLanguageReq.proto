@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 20398
+message PlayerSetLanguageReq {
+  uint32 language_type = 10;
+}

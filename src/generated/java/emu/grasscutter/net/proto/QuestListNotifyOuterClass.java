@@ -55,6 +55,10 @@ public final class QuestListNotifyOuterClass extends com.google.protobuf.Generat
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 5424
+   * </pre>
+   *
    * Protobuf type {@code QuestListNotify}
    */
   public static final class QuestListNotify extends
@@ -307,6 +311,10 @@ public final class QuestListNotifyOuterClass extends com.google.protobuf.Generat
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5424
+     * </pre>
+     *
      * Protobuf type {@code QuestListNotify}
      */
     public static final class Builder extends

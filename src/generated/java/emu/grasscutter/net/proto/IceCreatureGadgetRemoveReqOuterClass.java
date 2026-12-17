@@ -31,35 +31,39 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 entity_id_list = 14;</code>
+     * <code>repeated uint32 entity_id_list = 2;</code>
      * @return A list containing the entityIdList.
      */
     java.util.List<java.lang.Integer> getEntityIdListList();
     /**
-     * <code>repeated uint32 entity_id_list = 14;</code>
+     * <code>repeated uint32 entity_id_list = 2;</code>
      * @return The count of entityIdList.
      */
     int getEntityIdListCount();
     /**
-     * <code>repeated uint32 entity_id_list = 14;</code>
+     * <code>repeated uint32 entity_id_list = 2;</code>
      * @param index The index of the element to return.
      * @return The entityIdList at the given index.
      */
     int getEntityIdList(int index);
 
     /**
+     * <code>bool PJLLKEJMNNB = 4;</code>
+     * @return The pJLLKEJMNNB.
+     */
+    boolean getPJLLKEJMNNB();
+
+    /**
      * <code>uint32 scene_id = 12;</code>
      * @return The sceneId.
      */
     int getSceneId();
-
-    /**
-     * <code>bool unk_15 = 20000;</code>
-     * @return The unk15.
-     */
-    boolean getUnk15();
   }
   /**
+   * <pre>
+   * CmdId: 8221
+   * </pre>
+   *
    * Protobuf type {@code IceCreatureGadgetRemoveReq}
    */
   public static final class IceCreatureGadgetRemoveReq extends
@@ -102,12 +106,12 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
               emu.grasscutter.net.proto.IceCreatureGadgetRemoveReqOuterClass.IceCreatureGadgetRemoveReq.class, emu.grasscutter.net.proto.IceCreatureGadgetRemoveReqOuterClass.IceCreatureGadgetRemoveReq.Builder.class);
     }
 
-    public static final int ENTITY_ID_LIST_FIELD_NUMBER = 14;
+    public static final int ENTITY_ID_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList entityIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 entity_id_list = 14;</code>
+     * <code>repeated uint32 entity_id_list = 2;</code>
      * @return A list containing the entityIdList.
      */
     @java.lang.Override
@@ -116,14 +120,14 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       return entityIdList_;
     }
     /**
-     * <code>repeated uint32 entity_id_list = 14;</code>
+     * <code>repeated uint32 entity_id_list = 2;</code>
      * @return The count of entityIdList.
      */
     public int getEntityIdListCount() {
       return entityIdList_.size();
     }
     /**
-     * <code>repeated uint32 entity_id_list = 14;</code>
+     * <code>repeated uint32 entity_id_list = 2;</code>
      * @param index The index of the element to return.
      * @return The entityIdList at the given index.
      */
@@ -131,6 +135,17 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       return entityIdList_.getInt(index);
     }
     private int entityIdListMemoizedSerializedSize = -1;
+
+    public static final int PJLLKEJMNNB_FIELD_NUMBER = 4;
+    private boolean pJLLKEJMNNB_ = false;
+    /**
+     * <code>bool PJLLKEJMNNB = 4;</code>
+     * @return The pJLLKEJMNNB.
+     */
+    @java.lang.Override
+    public boolean getPJLLKEJMNNB() {
+      return pJLLKEJMNNB_;
+    }
 
     public static final int SCENE_ID_FIELD_NUMBER = 12;
     private int sceneId_ = 0;
@@ -141,17 +156,6 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
     @java.lang.Override
     public int getSceneId() {
       return sceneId_;
-    }
-
-    public static final int UNK_15_FIELD_NUMBER = 20000;
-    private boolean unk15_ = false;
-    /**
-     * <code>bool unk_15 = 20000;</code>
-     * @return The unk15.
-     */
-    @java.lang.Override
-    public boolean getUnk15() {
-      return unk15_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -169,27 +173,23 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (sceneId_ != 0) {
-        output.writeUInt32(12, sceneId_);
-      }
       if (getEntityIdListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(18);
         output.writeUInt32NoTag(entityIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < entityIdList_.size(); i++) {
         output.writeUInt32NoTag(entityIdList_.getInt(i));
       }
-      if (unk15_ != false) {
-        output.writeBool(20000, unk15_);
+      if (pJLLKEJMNNB_ != false) {
+        output.writeBool(4, pJLLKEJMNNB_);
+      }
+      if (sceneId_ != 0) {
+        output.writeUInt32(12, sceneId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, sceneId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < entityIdList_.size(); i++) {
@@ -204,9 +204,13 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         }
         entityIdListMemoizedSerializedSize = dataSize;
       }
-      if (unk15_ != false) {
+      if (pJLLKEJMNNB_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, unk15_);
+          .computeBoolSize(4, pJLLKEJMNNB_);
+      }
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, sceneId_);
       }
       return size;
     }
@@ -234,10 +238,10 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
 
       if (!getEntityIdListList()
           .equals(other.getEntityIdListList())) return false;
+      if (getPJLLKEJMNNB()
+          != other.getPJLLKEJMNNB()) return false;
       if (getSceneId()
           != other.getSceneId()) return false;
-      if (getUnk15()
-          != other.getUnk15()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -253,11 +257,11 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         hash = (37 * hash) + ENTITY_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getEntityIdListList().hashCode();
       }
+      hash = (37 * hash) + PJLLKEJMNNB_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getPJLLKEJMNNB());
       hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSceneId();
-      hash = (37 * hash) + UNK_15_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getUnk15());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -356,6 +360,10 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8221
+     * </pre>
+     *
      * Protobuf type {@code IceCreatureGadgetRemoveReq}
      */
     public static final class Builder extends
@@ -390,8 +398,8 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         super.clear();
         bitField0_ = 0;
         entityIdList_ = emptyIntList();
+        pJLLKEJMNNB_ = false;
         sceneId_ = 0;
-        unk15_ = false;
         return this;
       }
 
@@ -430,10 +438,10 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
           result.entityIdList_ = entityIdList_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.sceneId_ = sceneId_;
+          result.pJLLKEJMNNB_ = pJLLKEJMNNB_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.unk15_ = unk15_;
+          result.sceneId_ = sceneId_;
         }
       }
 
@@ -460,11 +468,11 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
           }
           onChanged();
         }
+        if (other.getPJLLKEJMNNB() != false) {
+          setPJLLKEJMNNB(other.getPJLLKEJMNNB());
+        }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
-        }
-        if (other.getUnk15() != false) {
-          setUnk15(other.getUnk15());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -490,18 +498,13 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 96: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 96
-              case 112: {
+              case 16: {
                 int v = input.readUInt32();
                 ensureEntityIdListIsMutable();
                 entityIdList_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 16
+              case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEntityIdListIsMutable();
@@ -510,12 +513,17 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
-              case 160000: {
-                unk15_ = input.readBool();
+              } // case 18
+              case 32: {
+                pJLLKEJMNNB_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 96: {
+                sceneId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -541,7 +549,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 14;</code>
+       * <code>repeated uint32 entity_id_list = 2;</code>
        * @return A list containing the entityIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -550,14 +558,14 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         return entityIdList_;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 14;</code>
+       * <code>repeated uint32 entity_id_list = 2;</code>
        * @return The count of entityIdList.
        */
       public int getEntityIdListCount() {
         return entityIdList_.size();
       }
       /**
-       * <code>repeated uint32 entity_id_list = 14;</code>
+       * <code>repeated uint32 entity_id_list = 2;</code>
        * @param index The index of the element to return.
        * @return The entityIdList at the given index.
        */
@@ -565,7 +573,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         return entityIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 entity_id_list = 14;</code>
+       * <code>repeated uint32 entity_id_list = 2;</code>
        * @param index The index to set the value at.
        * @param value The entityIdList to set.
        * @return This builder for chaining.
@@ -580,7 +588,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 14;</code>
+       * <code>repeated uint32 entity_id_list = 2;</code>
        * @param value The entityIdList to add.
        * @return This builder for chaining.
        */
@@ -593,7 +601,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 14;</code>
+       * <code>repeated uint32 entity_id_list = 2;</code>
        * @param values The entityIdList to add.
        * @return This builder for chaining.
        */
@@ -607,12 +615,44 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>repeated uint32 entity_id_list = 14;</code>
+       * <code>repeated uint32 entity_id_list = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityIdList() {
         entityIdList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+
+      private boolean pJLLKEJMNNB_ ;
+      /**
+       * <code>bool PJLLKEJMNNB = 4;</code>
+       * @return The pJLLKEJMNNB.
+       */
+      @java.lang.Override
+      public boolean getPJLLKEJMNNB() {
+        return pJLLKEJMNNB_;
+      }
+      /**
+       * <code>bool PJLLKEJMNNB = 4;</code>
+       * @param value The pJLLKEJMNNB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPJLLKEJMNNB(boolean value) {
+
+        pJLLKEJMNNB_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool PJLLKEJMNNB = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPJLLKEJMNNB() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pJLLKEJMNNB_ = false;
         onChanged();
         return this;
       }
@@ -634,7 +674,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       public Builder setSceneId(int value) {
 
         sceneId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -643,40 +683,8 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        sceneId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean unk15_ ;
-      /**
-       * <code>bool unk_15 = 20000;</code>
-       * @return The unk15.
-       */
-      @java.lang.Override
-      public boolean getUnk15() {
-        return unk15_;
-      }
-      /**
-       * <code>bool unk_15 = 20000;</code>
-       * @param value The unk15 to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUnk15(boolean value) {
-
-        unk15_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool unk_15 = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUnk15() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        unk15_ = false;
+        sceneId_ = 0;
         onChanged();
         return this;
       }
@@ -746,11 +754,11 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n IceCreatureGadgetRemoveReq.proto\"X\n\032Ic" +
+      "\n IceCreatureGadgetRemoveReq.proto\"[\n\032Ic" +
       "eCreatureGadgetRemoveReq\022\026\n\016entity_id_li" +
-      "st\030\016 \003(\r\022\020\n\010scene_id\030\014 \001(\r\022\020\n\006unk_15\030\240\234\001" +
-      " \001(\010B\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "st\030\002 \003(\r\022\023\n\013PJLLKEJMNNB\030\004 \001(\010\022\020\n\010scene_i" +
+      "d\030\014 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -761,7 +769,7 @@ public final class IceCreatureGadgetRemoveReqOuterClass extends com.google.proto
     internal_static_IceCreatureGadgetRemoveReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_IceCreatureGadgetRemoveReq_descriptor,
-        new java.lang.String[] { "EntityIdList", "SceneId", "Unk15", });
+        new java.lang.String[] { "EntityIdList", "PJLLKEJMNNB", "SceneId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

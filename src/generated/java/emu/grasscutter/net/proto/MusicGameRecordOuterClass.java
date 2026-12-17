@@ -31,10 +31,10 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_unlock = 3;</code>
-     * @return The isUnlock.
+     * <code>uint32 max_score = 1;</code>
+     * @return The maxScore.
      */
-    boolean getIsUnlock();
+    int getMaxScore();
 
     /**
      * <code>uint32 max_combo = 2;</code>
@@ -43,10 +43,10 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
     int getMaxCombo();
 
     /**
-     * <code>uint32 max_score = 1;</code>
-     * @return The maxScore.
+     * <code>bool is_unlock = 3;</code>
+     * @return The isUnlock.
      */
-    int getMaxScore();
+    boolean getIsUnlock();
   }
   /**
    * Protobuf type {@code MusicGameRecord}
@@ -90,15 +90,15 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord.class, emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord.Builder.class);
     }
 
-    public static final int IS_UNLOCK_FIELD_NUMBER = 3;
-    private boolean isUnlock_ = false;
+    public static final int MAX_SCORE_FIELD_NUMBER = 1;
+    private int maxScore_ = 0;
     /**
-     * <code>bool is_unlock = 3;</code>
-     * @return The isUnlock.
+     * <code>uint32 max_score = 1;</code>
+     * @return The maxScore.
      */
     @java.lang.Override
-    public boolean getIsUnlock() {
-      return isUnlock_;
+    public int getMaxScore() {
+      return maxScore_;
     }
 
     public static final int MAX_COMBO_FIELD_NUMBER = 2;
@@ -112,15 +112,15 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
       return maxCombo_;
     }
 
-    public static final int MAX_SCORE_FIELD_NUMBER = 1;
-    private int maxScore_ = 0;
+    public static final int IS_UNLOCK_FIELD_NUMBER = 3;
+    private boolean isUnlock_ = false;
     /**
-     * <code>uint32 max_score = 1;</code>
-     * @return The maxScore.
+     * <code>bool is_unlock = 3;</code>
+     * @return The isUnlock.
      */
     @java.lang.Override
-    public int getMaxScore() {
-      return maxScore_;
+    public boolean getIsUnlock() {
+      return isUnlock_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord other = (emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord) obj;
 
-      if (getIsUnlock()
-          != other.getIsUnlock()) return false;
-      if (getMaxCombo()
-          != other.getMaxCombo()) return false;
       if (getMaxScore()
           != other.getMaxScore()) return false;
+      if (getMaxCombo()
+          != other.getMaxCombo()) return false;
+      if (getIsUnlock()
+          != other.getIsUnlock()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxScore();
+      hash = (37 * hash) + MAX_COMBO_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxCombo();
       hash = (37 * hash) + IS_UNLOCK_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsUnlock());
-      hash = (37 * hash) + MAX_COMBO_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxCombo();
-      hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isUnlock_ = false;
-        maxCombo_ = 0;
         maxScore_ = 0;
+        maxCombo_ = 0;
+        isUnlock_ = false;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isUnlock_ = isUnlock_;
+          result.maxScore_ = maxScore_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.maxCombo_ = maxCombo_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.maxScore_ = maxScore_;
+          result.isUnlock_ = isUnlock_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord other) {
         if (other == emu.grasscutter.net.proto.MusicGameRecordOuterClass.MusicGameRecord.getDefaultInstance()) return this;
-        if (other.getIsUnlock() != false) {
-          setIsUnlock(other.getIsUnlock());
+        if (other.getMaxScore() != 0) {
+          setMaxScore(other.getMaxScore());
         }
         if (other.getMaxCombo() != 0) {
           setMaxCombo(other.getMaxCombo());
         }
-        if (other.getMaxScore() != 0) {
-          setMaxScore(other.getMaxScore());
+        if (other.getIsUnlock() != false) {
+          setIsUnlock(other.getIsUnlock());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,7 +435,7 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
                 break;
               case 8: {
                 maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -445,7 +445,7 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
               } // case 16
               case 24: {
                 isUnlock_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,34 +465,34 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private boolean isUnlock_ ;
+      private int maxScore_ ;
       /**
-       * <code>bool is_unlock = 3;</code>
-       * @return The isUnlock.
+       * <code>uint32 max_score = 1;</code>
+       * @return The maxScore.
        */
       @java.lang.Override
-      public boolean getIsUnlock() {
-        return isUnlock_;
+      public int getMaxScore() {
+        return maxScore_;
       }
       /**
-       * <code>bool is_unlock = 3;</code>
-       * @param value The isUnlock to set.
+       * <code>uint32 max_score = 1;</code>
+       * @param value The maxScore to set.
        * @return This builder for chaining.
        */
-      public Builder setIsUnlock(boolean value) {
+      public Builder setMaxScore(int value) {
 
-        isUnlock_ = value;
+        maxScore_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_unlock = 3;</code>
+       * <code>uint32 max_score = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsUnlock() {
+      public Builder clearMaxScore() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        isUnlock_ = false;
+        maxScore_ = 0;
         onChanged();
         return this;
       }
@@ -529,34 +529,34 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private int maxScore_ ;
+      private boolean isUnlock_ ;
       /**
-       * <code>uint32 max_score = 1;</code>
-       * @return The maxScore.
+       * <code>bool is_unlock = 3;</code>
+       * @return The isUnlock.
        */
       @java.lang.Override
-      public int getMaxScore() {
-        return maxScore_;
+      public boolean getIsUnlock() {
+        return isUnlock_;
       }
       /**
-       * <code>uint32 max_score = 1;</code>
-       * @param value The maxScore to set.
+       * <code>bool is_unlock = 3;</code>
+       * @param value The isUnlock to set.
        * @return This builder for chaining.
        */
-      public Builder setMaxScore(int value) {
+      public Builder setIsUnlock(boolean value) {
 
-        maxScore_ = value;
+        isUnlock_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 max_score = 1;</code>
+       * <code>bool is_unlock = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMaxScore() {
+      public Builder clearIsUnlock() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        maxScore_ = 0;
+        isUnlock_ = false;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025MusicGameRecord.proto\"J\n\017MusicGameReco" +
-      "rd\022\021\n\tis_unlock\030\003 \001(\010\022\021\n\tmax_combo\030\002 \001(\r" +
-      "\022\021\n\tmax_score\030\001 \001(\rB\033\n\031emu.grasscutter.n" +
+      "rd\022\021\n\tmax_score\030\001 \001(\r\022\021\n\tmax_combo\030\002 \001(\r" +
+      "\022\021\n\tis_unlock\030\003 \001(\010B\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class MusicGameRecordOuterClass extends com.google.protobuf.Generat
     internal_static_MusicGameRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_MusicGameRecord_descriptor,
-        new java.lang.String[] { "IsUnlock", "MaxCombo", "MaxScore", });
+        new java.lang.String[] { "MaxScore", "MaxCombo", "IsUnlock", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

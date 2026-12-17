@@ -31,48 +31,52 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string source_name = 10;</code>
+     * <code>int32 param3 = 2;</code>
+     * @return The param3.
+     */
+    int getParam3();
+
+    /**
+     * <code>uint32 target_entity_id = 3;</code>
+     * @return The targetEntityId.
+     */
+    int getTargetEntityId();
+
+    /**
+     * <code>string source_name = 7;</code>
      * @return The sourceName.
      */
     java.lang.String getSourceName();
     /**
-     * <code>string source_name = 10;</code>
+     * <code>string source_name = 7;</code>
      * @return The bytes for sourceName.
      */
     com.google.protobuf.ByteString
         getSourceNameBytes();
 
     /**
-     * <code>int32 param1 = 11;</code>
-     * @return The param1.
-     */
-    int getParam1();
-
-    /**
-     * <code>uint32 source_entity_id = 4;</code>
+     * <code>uint32 source_entity_id = 8;</code>
      * @return The sourceEntityId.
      */
     int getSourceEntityId();
 
     /**
-     * <code>int32 param2 = 1;</code>
+     * <code>int32 param2 = 10;</code>
      * @return The param2.
      */
     int getParam2();
 
     /**
-     * <code>uint32 target_entity_id = 2;</code>
-     * @return The targetEntityId.
+     * <code>int32 param1 = 14;</code>
+     * @return The param1.
      */
-    int getTargetEntityId();
-
-    /**
-     * <code>int32 param3 = 3;</code>
-     * @return The param3.
-     */
-    int getParam3();
+    int getParam1();
   }
   /**
+   * <pre>
+   * CmdId: 837
+   * </pre>
+   *
    * Protobuf type {@code ExecuteGroupTriggerReq}
    */
   public static final class ExecuteGroupTriggerReq extends
@@ -115,11 +119,33 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.ExecuteGroupTriggerReqOuterClass.ExecuteGroupTriggerReq.class, emu.grasscutter.net.proto.ExecuteGroupTriggerReqOuterClass.ExecuteGroupTriggerReq.Builder.class);
     }
 
-    public static final int SOURCE_NAME_FIELD_NUMBER = 10;
+    public static final int PARAM3_FIELD_NUMBER = 2;
+    private int param3_ = 0;
+    /**
+     * <code>int32 param3 = 2;</code>
+     * @return The param3.
+     */
+    @java.lang.Override
+    public int getParam3() {
+      return param3_;
+    }
+
+    public static final int TARGET_ENTITY_ID_FIELD_NUMBER = 3;
+    private int targetEntityId_ = 0;
+    /**
+     * <code>uint32 target_entity_id = 3;</code>
+     * @return The targetEntityId.
+     */
+    @java.lang.Override
+    public int getTargetEntityId() {
+      return targetEntityId_;
+    }
+
+    public static final int SOURCE_NAME_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private volatile java.lang.Object sourceName_ = "";
     /**
-     * <code>string source_name = 10;</code>
+     * <code>string source_name = 7;</code>
      * @return The sourceName.
      */
     @java.lang.Override
@@ -136,7 +162,7 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       }
     }
     /**
-     * <code>string source_name = 10;</code>
+     * <code>string source_name = 7;</code>
      * @return The bytes for sourceName.
      */
     @java.lang.Override
@@ -154,21 +180,10 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       }
     }
 
-    public static final int PARAM1_FIELD_NUMBER = 11;
-    private int param1_ = 0;
-    /**
-     * <code>int32 param1 = 11;</code>
-     * @return The param1.
-     */
-    @java.lang.Override
-    public int getParam1() {
-      return param1_;
-    }
-
-    public static final int SOURCE_ENTITY_ID_FIELD_NUMBER = 4;
+    public static final int SOURCE_ENTITY_ID_FIELD_NUMBER = 8;
     private int sourceEntityId_ = 0;
     /**
-     * <code>uint32 source_entity_id = 4;</code>
+     * <code>uint32 source_entity_id = 8;</code>
      * @return The sourceEntityId.
      */
     @java.lang.Override
@@ -176,10 +191,10 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       return sourceEntityId_;
     }
 
-    public static final int PARAM2_FIELD_NUMBER = 1;
+    public static final int PARAM2_FIELD_NUMBER = 10;
     private int param2_ = 0;
     /**
-     * <code>int32 param2 = 1;</code>
+     * <code>int32 param2 = 10;</code>
      * @return The param2.
      */
     @java.lang.Override
@@ -187,26 +202,15 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       return param2_;
     }
 
-    public static final int TARGET_ENTITY_ID_FIELD_NUMBER = 2;
-    private int targetEntityId_ = 0;
+    public static final int PARAM1_FIELD_NUMBER = 14;
+    private int param1_ = 0;
     /**
-     * <code>uint32 target_entity_id = 2;</code>
-     * @return The targetEntityId.
+     * <code>int32 param1 = 14;</code>
+     * @return The param1.
      */
     @java.lang.Override
-    public int getTargetEntityId() {
-      return targetEntityId_;
-    }
-
-    public static final int PARAM3_FIELD_NUMBER = 3;
-    private int param3_ = 0;
-    /**
-     * <code>int32 param3 = 3;</code>
-     * @return The param3.
-     */
-    @java.lang.Override
-    public int getParam3() {
-      return param3_;
+    public int getParam1() {
+      return param1_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -223,50 +227,50 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (param2_ != 0) {
-        output.writeInt32(1, param2_);
+      if (param3_ != 0) {
+        output.writeInt32(2, param3_);
       }
       if (targetEntityId_ != 0) {
-        output.writeUInt32(2, targetEntityId_);
-      }
-      if (param3_ != 0) {
-        output.writeInt32(3, param3_);
-      }
-      if (sourceEntityId_ != 0) {
-        output.writeUInt32(4, sourceEntityId_);
+        output.writeUInt32(3, targetEntityId_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sourceName_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 10, sourceName_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 7, sourceName_);
+      }
+      if (sourceEntityId_ != 0) {
+        output.writeUInt32(8, sourceEntityId_);
+      }
+      if (param2_ != 0) {
+        output.writeInt32(10, param2_);
       }
       if (param1_ != 0) {
-        output.writeInt32(11, param1_);
+        output.writeInt32(14, param1_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (param2_ != 0) {
+      if (param3_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, param2_);
+          .computeInt32Size(2, param3_);
       }
       if (targetEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, targetEntityId_);
+          .computeUInt32Size(3, targetEntityId_);
       }
-      if (param3_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, param3_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sourceName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(7, sourceName_);
       }
       if (sourceEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, sourceEntityId_);
+          .computeUInt32Size(8, sourceEntityId_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sourceName_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(10, sourceName_);
+      if (param2_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(10, param2_);
       }
       if (param1_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, param1_);
+          .computeInt32Size(14, param1_);
       }
       return size;
     }
@@ -292,18 +296,18 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.ExecuteGroupTriggerReqOuterClass.ExecuteGroupTriggerReq other = (emu.grasscutter.net.proto.ExecuteGroupTriggerReqOuterClass.ExecuteGroupTriggerReq) obj;
 
+      if (getParam3()
+          != other.getParam3()) return false;
+      if (getTargetEntityId()
+          != other.getTargetEntityId()) return false;
       if (!getSourceName()
           .equals(other.getSourceName())) return false;
-      if (getParam1()
-          != other.getParam1()) return false;
       if (getSourceEntityId()
           != other.getSourceEntityId()) return false;
       if (getParam2()
           != other.getParam2()) return false;
-      if (getTargetEntityId()
-          != other.getTargetEntityId()) return false;
-      if (getParam3()
-          != other.getParam3()) return false;
+      if (getParam1()
+          != other.getParam1()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -315,18 +319,18 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + PARAM3_FIELD_NUMBER;
+      hash = (53 * hash) + getParam3();
+      hash = (37 * hash) + TARGET_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetEntityId();
       hash = (37 * hash) + SOURCE_NAME_FIELD_NUMBER;
       hash = (53 * hash) + getSourceName().hashCode();
-      hash = (37 * hash) + PARAM1_FIELD_NUMBER;
-      hash = (53 * hash) + getParam1();
       hash = (37 * hash) + SOURCE_ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSourceEntityId();
       hash = (37 * hash) + PARAM2_FIELD_NUMBER;
       hash = (53 * hash) + getParam2();
-      hash = (37 * hash) + TARGET_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetEntityId();
-      hash = (37 * hash) + PARAM3_FIELD_NUMBER;
-      hash = (53 * hash) + getParam3();
+      hash = (37 * hash) + PARAM1_FIELD_NUMBER;
+      hash = (53 * hash) + getParam1();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -425,6 +429,10 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 837
+     * </pre>
+     *
      * Protobuf type {@code ExecuteGroupTriggerReq}
      */
     public static final class Builder extends
@@ -458,12 +466,12 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        param3_ = 0;
+        targetEntityId_ = 0;
         sourceName_ = "";
-        param1_ = 0;
         sourceEntityId_ = 0;
         param2_ = 0;
-        targetEntityId_ = 0;
-        param3_ = 0;
+        param1_ = 0;
         return this;
       }
 
@@ -498,22 +506,22 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.ExecuteGroupTriggerReqOuterClass.ExecuteGroupTriggerReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.sourceName_ = sourceName_;
+          result.param3_ = param3_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.param1_ = param1_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.sourceEntityId_ = sourceEntityId_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.param2_ = param2_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.targetEntityId_ = targetEntityId_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.sourceName_ = sourceName_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.sourceEntityId_ = sourceEntityId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.param2_ = param2_;
+        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.param3_ = param3_;
+          result.param1_ = param1_;
         }
       }
 
@@ -529,13 +537,16 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ExecuteGroupTriggerReqOuterClass.ExecuteGroupTriggerReq other) {
         if (other == emu.grasscutter.net.proto.ExecuteGroupTriggerReqOuterClass.ExecuteGroupTriggerReq.getDefaultInstance()) return this;
+        if (other.getParam3() != 0) {
+          setParam3(other.getParam3());
+        }
+        if (other.getTargetEntityId() != 0) {
+          setTargetEntityId(other.getTargetEntityId());
+        }
         if (!other.getSourceName().isEmpty()) {
           sourceName_ = other.sourceName_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
-        }
-        if (other.getParam1() != 0) {
-          setParam1(other.getParam1());
         }
         if (other.getSourceEntityId() != 0) {
           setSourceEntityId(other.getSourceEntityId());
@@ -543,11 +554,8 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
         if (other.getParam2() != 0) {
           setParam2(other.getParam2());
         }
-        if (other.getTargetEntityId() != 0) {
-          setTargetEntityId(other.getTargetEntityId());
-        }
-        if (other.getParam3() != 0) {
-          setParam3(other.getParam3());
+        if (other.getParam1() != 0) {
+          setParam1(other.getParam1());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -573,36 +581,36 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 8: {
-                param2_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
               case 16: {
-                targetEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                param3_ = input.readInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 16
               case 24: {
-                param3_ = input.readInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 24
-              case 32: {
-                sourceEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 82: {
-                sourceName_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 82
-              case 88: {
-                param1_ = input.readInt32();
+                targetEntityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
+              } // case 24
+              case 58: {
+                sourceName_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 58
+              case 64: {
+                sourceEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 64
+              case 80: {
+                param2_ = input.readInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 80
+              case 112: {
+                param1_ = input.readInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -620,9 +628,73 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
+      private int param3_ ;
+      /**
+       * <code>int32 param3 = 2;</code>
+       * @return The param3.
+       */
+      @java.lang.Override
+      public int getParam3() {
+        return param3_;
+      }
+      /**
+       * <code>int32 param3 = 2;</code>
+       * @param value The param3 to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParam3(int value) {
+
+        param3_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 param3 = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearParam3() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        param3_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int targetEntityId_ ;
+      /**
+       * <code>uint32 target_entity_id = 3;</code>
+       * @return The targetEntityId.
+       */
+      @java.lang.Override
+      public int getTargetEntityId() {
+        return targetEntityId_;
+      }
+      /**
+       * <code>uint32 target_entity_id = 3;</code>
+       * @param value The targetEntityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetEntityId(int value) {
+
+        targetEntityId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 target_entity_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        targetEntityId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.lang.Object sourceName_ = "";
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 7;</code>
        * @return The sourceName.
        */
       public java.lang.String getSourceName() {
@@ -638,7 +710,7 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 7;</code>
        * @return The bytes for sourceName.
        */
       public com.google.protobuf.ByteString
@@ -655,7 +727,7 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 7;</code>
        * @param value The sourceName to set.
        * @return This builder for chaining.
        */
@@ -663,22 +735,22 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         sourceName_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceName() {
         sourceName_ = getDefaultInstance().getSourceName();
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
       /**
-       * <code>string source_name = 10;</code>
+       * <code>string source_name = 7;</code>
        * @param value The bytes for sourceName to set.
        * @return This builder for chaining.
        */
@@ -687,46 +759,14 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         sourceName_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private int param1_ ;
-      /**
-       * <code>int32 param1 = 11;</code>
-       * @return The param1.
-       */
-      @java.lang.Override
-      public int getParam1() {
-        return param1_;
-      }
-      /**
-       * <code>int32 param1 = 11;</code>
-       * @param value The param1 to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParam1(int value) {
-
-        param1_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 param1 = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParam1() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        param1_ = 0;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
 
       private int sourceEntityId_ ;
       /**
-       * <code>uint32 source_entity_id = 4;</code>
+       * <code>uint32 source_entity_id = 8;</code>
        * @return The sourceEntityId.
        */
       @java.lang.Override
@@ -734,23 +774,23 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
         return sourceEntityId_;
       }
       /**
-       * <code>uint32 source_entity_id = 4;</code>
+       * <code>uint32 source_entity_id = 8;</code>
        * @param value The sourceEntityId to set.
        * @return This builder for chaining.
        */
       public Builder setSourceEntityId(int value) {
 
         sourceEntityId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 source_entity_id = 4;</code>
+       * <code>uint32 source_entity_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         sourceEntityId_ = 0;
         onChanged();
         return this;
@@ -758,7 +798,7 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
 
       private int param2_ ;
       /**
-       * <code>int32 param2 = 1;</code>
+       * <code>int32 param2 = 10;</code>
        * @return The param2.
        */
       @java.lang.Override
@@ -766,88 +806,56 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
         return param2_;
       }
       /**
-       * <code>int32 param2 = 1;</code>
+       * <code>int32 param2 = 10;</code>
        * @param value The param2 to set.
        * @return This builder for chaining.
        */
       public Builder setParam2(int value) {
 
         param2_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 param2 = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParam2() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        param2_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int targetEntityId_ ;
-      /**
-       * <code>uint32 target_entity_id = 2;</code>
-       * @return The targetEntityId.
-       */
-      @java.lang.Override
-      public int getTargetEntityId() {
-        return targetEntityId_;
-      }
-      /**
-       * <code>uint32 target_entity_id = 2;</code>
-       * @param value The targetEntityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetEntityId(int value) {
-
-        targetEntityId_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 target_entity_id = 2;</code>
+       * <code>int32 param2 = 10;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTargetEntityId() {
+      public Builder clearParam2() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        targetEntityId_ = 0;
+        param2_ = 0;
         onChanged();
         return this;
       }
 
-      private int param3_ ;
+      private int param1_ ;
       /**
-       * <code>int32 param3 = 3;</code>
-       * @return The param3.
+       * <code>int32 param1 = 14;</code>
+       * @return The param1.
        */
       @java.lang.Override
-      public int getParam3() {
-        return param3_;
+      public int getParam1() {
+        return param1_;
       }
       /**
-       * <code>int32 param3 = 3;</code>
-       * @param value The param3 to set.
+       * <code>int32 param1 = 14;</code>
+       * @param value The param1 to set.
        * @return This builder for chaining.
        */
-      public Builder setParam3(int value) {
+      public Builder setParam1(int value) {
 
-        param3_ = value;
+        param1_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 param3 = 3;</code>
+       * <code>int32 param1 = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearParam3() {
+      public Builder clearParam1() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        param3_ = 0;
+        param1_ = 0;
         onChanged();
         return this;
       }
@@ -918,10 +926,10 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034ExecuteGroupTriggerReq.proto\"\221\001\n\026Execu" +
-      "teGroupTriggerReq\022\023\n\013source_name\030\n \001(\t\022\016" +
-      "\n\006param1\030\013 \001(\005\022\030\n\020source_entity_id\030\004 \001(\r" +
-      "\022\016\n\006param2\030\001 \001(\005\022\030\n\020target_entity_id\030\002 \001" +
-      "(\r\022\016\n\006param3\030\003 \001(\005B\033\n\031emu.grasscutter.ne" +
+      "teGroupTriggerReq\022\016\n\006param3\030\002 \001(\005\022\030\n\020tar" +
+      "get_entity_id\030\003 \001(\r\022\023\n\013source_name\030\007 \001(\t" +
+      "\022\030\n\020source_entity_id\030\010 \001(\r\022\016\n\006param2\030\n \001" +
+      "(\005\022\016\n\006param1\030\016 \001(\005B\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -933,7 +941,7 @@ public final class ExecuteGroupTriggerReqOuterClass extends com.google.protobuf.
     internal_static_ExecuteGroupTriggerReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ExecuteGroupTriggerReq_descriptor,
-        new java.lang.String[] { "SourceName", "Param1", "SourceEntityId", "Param2", "TargetEntityId", "Param3", });
+        new java.lang.String[] { "Param3", "TargetEntityId", "SourceName", "SourceEntityId", "Param2", "Param1", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiStyleStateData.proto";
+
+message BeyondLocalUiMsgQueueStyleSingleData {
+  BeyondLocalUiStyleStateData default_state = 501;
+  uint32 id = 505;
+  string name = 506;
+}

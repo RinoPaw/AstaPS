@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum GCGDiceSideType {
+  GCGDiceSideType_GCG_DICE_SIDE_INVALID = 0;
+  GCGDiceSideType_GCG_DICE_SIDE_CRYO = 1;
+  GCGDiceSideType_GCG_DICE_SIDE_HYDRO = 2;
+  GCGDiceSideType_GCG_DICE_SIDE_PYRO = 3;
+  GCGDiceSideType_GCG_DICE_SIDE_ELECTRO = 4;
+  GCGDiceSideType_GCG_DICE_SIDE_GEO = 5;
+  GCGDiceSideType_GCG_DICE_SIDE_DENDRO = 6;
+  GCGDiceSideType_GCG_DICE_SIDE_ANEMO = 7;
+  GCGDiceSideType_GCG_DICE_SIDE_PAIMON = 8;
+}

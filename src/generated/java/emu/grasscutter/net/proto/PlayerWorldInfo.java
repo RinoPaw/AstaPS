@@ -31,16 +31,16 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 point_id = 2;</code>
-     * @return The pointId.
-     */
-    int getPointId();
-
-    /**
      * <code>uint32 scene_id = 1;</code>
      * @return The sceneId.
      */
     int getSceneId();
+
+    /**
+     * <code>uint32 point_id = 2;</code>
+     * @return The pointId.
+     */
+    int getPointId();
   }
   /**
    * Protobuf type {@code _PlayerWorldInfo}
@@ -84,17 +84,6 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PlayerWorldInfo._PlayerWorldInfo.class, emu.grasscutter.net.proto.PlayerWorldInfo._PlayerWorldInfo.Builder.class);
     }
 
-    public static final int POINT_ID_FIELD_NUMBER = 2;
-    private int pointId_ = 0;
-    /**
-     * <code>uint32 point_id = 2;</code>
-     * @return The pointId.
-     */
-    @java.lang.Override
-    public int getPointId() {
-      return pointId_;
-    }
-
     public static final int SCENE_ID_FIELD_NUMBER = 1;
     private int sceneId_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public int getSceneId() {
       return sceneId_;
+    }
+
+    public static final int POINT_ID_FIELD_NUMBER = 2;
+    private int pointId_ = 0;
+    /**
+     * <code>uint32 point_id = 2;</code>
+     * @return The pointId.
+     */
+    @java.lang.Override
+    public int getPointId() {
+      return pointId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.PlayerWorldInfo._PlayerWorldInfo other = (emu.grasscutter.net.proto.PlayerWorldInfo._PlayerWorldInfo) obj;
 
-      if (getPointId()
-          != other.getPointId()) return false;
       if (getSceneId()
           != other.getSceneId()) return false;
+      if (getPointId()
+          != other.getPointId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + POINT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPointId();
       hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSceneId();
+      hash = (37 * hash) + POINT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPointId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pointId_ = 0;
         sceneId_ = 0;
+        pointId_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.PlayerWorldInfo._PlayerWorldInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.pointId_ = pointId_;
+          result.sceneId_ = sceneId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.sceneId_ = sceneId_;
+          result.pointId_ = pointId_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerWorldInfo._PlayerWorldInfo other) {
         if (other == emu.grasscutter.net.proto.PlayerWorldInfo._PlayerWorldInfo.getDefaultInstance()) return this;
-        if (other.getPointId() != 0) {
-          setPointId(other.getPointId());
-        }
         if (other.getSceneId() != 0) {
           setSceneId(other.getSceneId());
+        }
+        if (other.getPointId() != 0) {
+          setPointId(other.getPointId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
                 break;
               case 8: {
                 sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 pointId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int pointId_ ;
-      /**
-       * <code>uint32 point_id = 2;</code>
-       * @return The pointId.
-       */
-      @java.lang.Override
-      public int getPointId() {
-        return pointId_;
-      }
-      /**
-       * <code>uint32 point_id = 2;</code>
-       * @param value The pointId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPointId(int value) {
-
-        pointId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 point_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPointId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        pointId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int sceneId_ ;
       /**
        * <code>uint32 scene_id = 1;</code>
@@ -473,7 +441,7 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
       public Builder setSceneId(int value) {
 
         sceneId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         sceneId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int pointId_ ;
+      /**
+       * <code>uint32 point_id = 2;</code>
+       * @return The pointId.
+       */
+      @java.lang.Override
+      public int getPointId() {
+        return pointId_;
+      }
+      /**
+       * <code>uint32 point_id = 2;</code>
+       * @param value The pointId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPointId(int value) {
+
+        pointId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 point_id = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPointId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pointId_ = 0;
         onChanged();
         return this;
       }
@@ -554,7 +554,7 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\026_PlayerWorldInfo.proto\"6\n\020_PlayerWorld" +
-      "Info\022\020\n\010point_id\030\002 \001(\r\022\020\n\010scene_id\030\001 \001(\r" +
+      "Info\022\020\n\010scene_id\030\001 \001(\r\022\020\n\010point_id\030\002 \001(\r" +
       "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -566,7 +566,7 @@ public final class PlayerWorldInfo extends com.google.protobuf.GeneratedFile {
     internal_static__PlayerWorldInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PlayerWorldInfo_descriptor,
-        new java.lang.String[] { "PointId", "SceneId", });
+        new java.lang.String[] { "SceneId", "PointId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

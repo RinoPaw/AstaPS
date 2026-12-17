@@ -31,13 +31,13 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 count = 2;</code>
+     * <code>uint32 count = 1;</code>
      * @return The count.
      */
     int getCount();
 
     /**
-     * <code>uint64 guid = 12;</code>
+     * <code>uint64 guid = 7;</code>
      * @return The guid.
      */
     long getGuid();
@@ -84,10 +84,10 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.class, emu.grasscutter.net.proto.MaterilaInfoOuterClass.MaterilaInfo.Builder.class);
     }
 
-    public static final int COUNT_FIELD_NUMBER = 2;
+    public static final int COUNT_FIELD_NUMBER = 1;
     private int count_ = 0;
     /**
-     * <code>uint32 count = 2;</code>
+     * <code>uint32 count = 1;</code>
      * @return The count.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
       return count_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 12;
+    public static final int GUID_FIELD_NUMBER = 7;
     private long guid_ = 0L;
     /**
-     * <code>uint64 guid = 12;</code>
+     * <code>uint64 guid = 7;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (count_ != 0) {
-        output.writeUInt32(2, count_);
+        output.writeUInt32(1, count_);
       }
       if (guid_ != 0L) {
-        output.writeUInt64(12, guid_);
+        output.writeUInt64(7, guid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
       int size = 0;
       if (count_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, count_);
+          .computeUInt32Size(1, count_);
       }
       if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(12, guid_);
+          .computeUInt64Size(7, guid_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
                 count_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 96: {
+              } // case 8
+              case 56: {
                 guid_ = input.readUInt64();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
 
       private int count_ ;
       /**
-       * <code>uint32 count = 2;</code>
+       * <code>uint32 count = 1;</code>
        * @return The count.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
         return count_;
       }
       /**
-       * <code>uint32 count = 2;</code>
+       * <code>uint32 count = 1;</code>
        * @param value The count to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 count = 2;</code>
+       * <code>uint32 count = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearCount() {
@@ -459,7 +459,7 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
 
       private long guid_ ;
       /**
-       * <code>uint64 guid = 12;</code>
+       * <code>uint64 guid = 7;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
         return guid_;
       }
       /**
-       * <code>uint64 guid = 12;</code>
+       * <code>uint64 guid = 7;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint64 guid = 12;</code>
+       * <code>uint64 guid = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -555,7 +555,7 @@ public final class MaterilaInfoOuterClass extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\022MaterilaInfo.proto\"+\n\014MaterilaInfo\022\r\n\005" +
-      "count\030\002 \001(\r\022\014\n\004guid\030\014 \001(\004B\033\n\031emu.grasscu" +
+      "count\030\001 \001(\r\022\014\n\004guid\030\007 \001(\004B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,15 +1,28 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanV6LanternGiftSourceOuterClass";
 
-import "EDLMACJNHGP.proto";
-import "FIEHCAPFKFI.proto";
+import "ProfilePicture.proto";
 
 message _LanV6LanternGiftSource {
-  fixed32 BNBMJMEHPLJ = 20000;
-  fixed32 timestamp = 9;
+  message Npc {
+    uint32 npc_id = 2;
+  }
+  message Player {
+    ProfilePicture profile_picture = 1;
+    string _creator_online_id = 2;
+    fixed64 EIMKLAOFJPD = 4;
+    string nickname = 6;
+    uint32 uid = 8;
+    string psn_id = 11;
+    string _xbox_gamertag = 13;
+    string _xuid = 14;
+  }
+  fixed32 PNOCHEKJJEC = 14;
+  fixed32 timestamp = 15;
   oneof detail {
-    EDLMACJNHGP player = 550;
-    FIEHCAPFKFI npc = 173;
+    _LanV6LanternGiftSource.Npc npc = 1271;
+    _LanV6LanternGiftSource.Player player = 1741;
   }
 }

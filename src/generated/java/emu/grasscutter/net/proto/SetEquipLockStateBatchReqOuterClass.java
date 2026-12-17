@@ -31,29 +31,33 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_locked = 3;</code>
+     * <code>bool is_locked = 8;</code>
      * @return The isLocked.
      */
     boolean getIsLocked();
 
     /**
-     * <code>repeated uint64 equip_guid_list = 6;</code>
+     * <code>repeated uint64 equip_guid_list = 11;</code>
      * @return A list containing the equipGuidList.
      */
     java.util.List<java.lang.Long> getEquipGuidListList();
     /**
-     * <code>repeated uint64 equip_guid_list = 6;</code>
+     * <code>repeated uint64 equip_guid_list = 11;</code>
      * @return The count of equipGuidList.
      */
     int getEquipGuidListCount();
     /**
-     * <code>repeated uint64 equip_guid_list = 6;</code>
+     * <code>repeated uint64 equip_guid_list = 11;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
     long getEquipGuidList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 29390
+   * </pre>
+   *
    * Protobuf type {@code SetEquipLockStateBatchReq}
    */
   public static final class SetEquipLockStateBatchReq extends
@@ -96,10 +100,10 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
               emu.grasscutter.net.proto.SetEquipLockStateBatchReqOuterClass.SetEquipLockStateBatchReq.class, emu.grasscutter.net.proto.SetEquipLockStateBatchReqOuterClass.SetEquipLockStateBatchReq.Builder.class);
     }
 
-    public static final int IS_LOCKED_FIELD_NUMBER = 3;
+    public static final int IS_LOCKED_FIELD_NUMBER = 8;
     private boolean isLocked_ = false;
     /**
-     * <code>bool is_locked = 3;</code>
+     * <code>bool is_locked = 8;</code>
      * @return The isLocked.
      */
     @java.lang.Override
@@ -107,12 +111,12 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
       return isLocked_;
     }
 
-    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 6;
+    public static final int EQUIP_GUID_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList equipGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 equip_guid_list = 6;</code>
+     * <code>repeated uint64 equip_guid_list = 11;</code>
      * @return A list containing the equipGuidList.
      */
     @java.lang.Override
@@ -121,14 +125,14 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
       return equipGuidList_;
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 6;</code>
+     * <code>repeated uint64 equip_guid_list = 11;</code>
      * @return The count of equipGuidList.
      */
     public int getEquipGuidListCount() {
       return equipGuidList_.size();
     }
     /**
-     * <code>repeated uint64 equip_guid_list = 6;</code>
+     * <code>repeated uint64 equip_guid_list = 11;</code>
      * @param index The index of the element to return.
      * @return The equipGuidList at the given index.
      */
@@ -153,10 +157,10 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
                         throws java.io.IOException {
       getSerializedSize();
       if (isLocked_ != false) {
-        output.writeBool(3, isLocked_);
+        output.writeBool(8, isLocked_);
       }
       if (getEquipGuidListList().size() > 0) {
-        output.writeUInt32NoTag(50);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(equipGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < equipGuidList_.size(); i++) {
@@ -168,7 +172,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
       int size = 0;
       if (isLocked_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isLocked_);
+          .computeBoolSize(8, isLocked_);
       }
       {
         int dataSize = 0;
@@ -328,6 +332,10 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29390
+     * </pre>
+     *
      * Protobuf type {@code SetEquipLockStateBatchReq}
      */
     public static final class Builder extends
@@ -455,18 +463,18 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 64: {
                 isLocked_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 48: {
+              } // case 64
+              case 88: {
                 long v = input.readUInt64();
                 ensureEquipGuidListIsMutable();
                 equipGuidList_.addLong(v);
                 break;
-              } // case 48
-              case 50: {
+              } // case 88
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureEquipGuidListIsMutable();
@@ -475,7 +483,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
                 }
                 input.popLimit(limit);
                 break;
-              } // case 50
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -495,7 +503,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
 
       private boolean isLocked_ ;
       /**
-       * <code>bool is_locked = 3;</code>
+       * <code>bool is_locked = 8;</code>
        * @return The isLocked.
        */
       @java.lang.Override
@@ -503,7 +511,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
         return isLocked_;
       }
       /**
-       * <code>bool is_locked = 3;</code>
+       * <code>bool is_locked = 8;</code>
        * @param value The isLocked to set.
        * @return This builder for chaining.
        */
@@ -515,7 +523,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>bool is_locked = 3;</code>
+       * <code>bool is_locked = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsLocked() {
@@ -533,7 +541,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 6;</code>
+       * <code>repeated uint64 equip_guid_list = 11;</code>
        * @return A list containing the equipGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -542,14 +550,14 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
         return equipGuidList_;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 6;</code>
+       * <code>repeated uint64 equip_guid_list = 11;</code>
        * @return The count of equipGuidList.
        */
       public int getEquipGuidListCount() {
         return equipGuidList_.size();
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 6;</code>
+       * <code>repeated uint64 equip_guid_list = 11;</code>
        * @param index The index of the element to return.
        * @return The equipGuidList at the given index.
        */
@@ -557,7 +565,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
         return equipGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 6;</code>
+       * <code>repeated uint64 equip_guid_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The equipGuidList to set.
        * @return This builder for chaining.
@@ -572,7 +580,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 6;</code>
+       * <code>repeated uint64 equip_guid_list = 11;</code>
        * @param value The equipGuidList to add.
        * @return This builder for chaining.
        */
@@ -585,7 +593,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 6;</code>
+       * <code>repeated uint64 equip_guid_list = 11;</code>
        * @param values The equipGuidList to add.
        * @return This builder for chaining.
        */
@@ -599,7 +607,7 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated uint64 equip_guid_list = 6;</code>
+       * <code>repeated uint64 equip_guid_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipGuidList() {
@@ -675,8 +683,8 @@ public final class SetEquipLockStateBatchReqOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037SetEquipLockStateBatchReq.proto\"G\n\031Set" +
-      "EquipLockStateBatchReq\022\021\n\tis_locked\030\003 \001(" +
-      "\010\022\027\n\017equip_guid_list\030\006 \003(\004B\033\n\031emu.grassc" +
+      "EquipLockStateBatchReq\022\021\n\tis_locked\030\010 \001(" +
+      "\010\022\027\n\017equip_guid_list\030\013 \003(\004B\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

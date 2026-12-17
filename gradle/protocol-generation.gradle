@@ -102,7 +102,7 @@ allprojects { currentProject ->
         }
 
         // Keep generated protocol classes in their own cacheable compilation task.
-        // Ordinary server code changes must not invalidate compilation of 7.2 protocol sources.
+        // Ordinary server code changes must not invalidate compilation of protocol sources.
         def protocolSources =
                 sourceSets.findByName('generatedProtocol') ?: sourceSets.create('generatedProtocol')
         protocolSources.java.srcDir(generatedProtocolJava)
@@ -139,7 +139,7 @@ allprojects { currentProject ->
         // the generated files a second time just to repeat the check.
         currentProject.tasks.register('lintGeneratedProtocolJava') { task ->
             task.group = 'verification'
-            task.description = 'Verify generated 7.2 protocol Java was compiled with strict javac lint.'
+            task.description = 'Verify generated protocol Java was compiled with strict javac lint.'
             task.dependsOn currentProject.tasks.named(protocolSources.compileJavaTaskName)
         }
 

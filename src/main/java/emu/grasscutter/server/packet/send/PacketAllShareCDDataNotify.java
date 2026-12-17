@@ -29,7 +29,7 @@ public class PacketAllShareCDDataNotify extends BasePacket {
             long[] pair = e.getValue();
             var shareCd =
                     _ShareCD.newBuilder()
-                            .setHABMJKBLIMA((int) pair[0]) // charge index
+                            .setIndex((int) pair[0]) // charge index
                             .setCdEndTime(pair[1]);
             notify.putShareCdInfoMap(
                     e.getKey(),

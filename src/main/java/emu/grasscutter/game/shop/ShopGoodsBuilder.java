@@ -43,7 +43,7 @@ public final class ShopGoodsBuilder {
                         .setEndTime(info.getEndTime())
                         .setMinLevel(info.getMinLevel())
                         .setMaxLevel(info.getMaxLevel())
-                        .setELPGDNACFOA(disableType)
+                        .setDisableType(disableType)
                         .setBoughtNum(bought)
                         .setNextRefreshTime(nextRefreshTime);
 
@@ -63,9 +63,9 @@ public final class ShopGoodsBuilder {
         addCurrencyCost(goods, 202, info.getScoin());
         addCurrencyCost(goods, 201, info.getHcoin());
         addCurrencyCost(goods, 203, info.getMcoin());
-        // pre_goods_id_list is unnamed (MEODDILKAAD) and unplaced in 7.1.
+        // pre_goods_id_list is unnamed (PreGoodsIdList) and unplaced in 7.1.
         if (info.getPreGoodsIdList() != null && !info.getPreGoodsIdList().isEmpty()) {
-            goods.addAllMEODDILKAAD(info.getPreGoodsIdList());
+            goods.addAllPreGoodsIdList(info.getPreGoodsIdList());
         }
 
         return goods;

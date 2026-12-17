@@ -31,38 +31,50 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 sacrifice_list = 20000;</code>
-     * @return A list containing the sacrificeList.
+     * <code>uint32 area_id = 1;</code>
+     * @return The areaId.
      */
-    java.util.List<java.lang.Integer> getSacrificeListList();
-    /**
-     * <code>repeated uint32 sacrifice_list = 20000;</code>
-     * @return The count of sacrificeList.
-     */
-    int getSacrificeListCount();
-    /**
-     * <code>repeated uint32 sacrifice_list = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The sacrificeList at the given index.
-     */
-    int getSacrificeList(int index);
+    int getAreaId();
 
     /**
-     * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-     * @return A list containing the sacrificeRewardList.
+     * <code>uint32 challenge_index = 2;</code>
+     * @return The challengeIndex.
      */
-    java.util.List<java.lang.Integer> getSacrificeRewardListList();
+    int getChallengeIndex();
+
     /**
-     * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-     * @return The count of sacrificeRewardList.
+     * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+     * @return A list containing the gIBOLAHANDB.
      */
-    int getSacrificeRewardListCount();
+    java.util.List<java.lang.Integer> getGIBOLAHANDBList();
     /**
-     * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
+     * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+     * @return The count of gIBOLAHANDB.
+     */
+    int getGIBOLAHANDBCount();
+    /**
+     * <code>repeated uint32 GIBOLAHANDB = 3;</code>
      * @param index The index of the element to return.
-     * @return The sacrificeRewardList at the given index.
+     * @return The gIBOLAHANDB at the given index.
      */
-    int getSacrificeRewardList(int index);
+    int getGIBOLAHANDB(int index);
+
+    /**
+     * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+     * @return A list containing the kOFBCJAHMFC.
+     */
+    java.util.List<java.lang.Integer> getKOFBCJAHMFCList();
+    /**
+     * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+     * @return The count of kOFBCJAHMFC.
+     */
+    int getKOFBCJAHMFCCount();
+    /**
+     * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+     * @param index The index of the element to return.
+     * @return The kOFBCJAHMFC at the given index.
+     */
+    int getKOFBCJAHMFC(int index);
 
     /**
      * <code>.LunaRiteHintStatusType hint_status = 5;</code>
@@ -74,18 +86,6 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
      * @return The hintStatus.
      */
     emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType getHintStatus();
-
-    /**
-     * <code>uint32 challenge_index = 2;</code>
-     * @return The challengeIndex.
-     */
-    int getChallengeIndex();
-
-    /**
-     * <code>uint32 area_id = 1;</code>
-     * @return The areaId.
-     */
-    int getAreaId();
   }
   /**
    * Protobuf type {@code LunaRiteAreaInfo}
@@ -109,8 +109,8 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private LunaRiteAreaInfo() {
-      sacrificeList_ = emptyIntList();
-      sacrificeRewardList_ = emptyIntList();
+      gIBOLAHANDB_ = emptyIntList();
+      kOFBCJAHMFC_ = emptyIntList();
       hintStatus_ = 0;
     }
 
@@ -132,65 +132,87 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.class, emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.Builder.class);
     }
 
-    public static final int SACRIFICE_LIST_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList sacrificeList_ =
-        emptyIntList();
+    public static final int AREA_ID_FIELD_NUMBER = 1;
+    private int areaId_ = 0;
     /**
-     * <code>repeated uint32 sacrifice_list = 20000;</code>
-     * @return A list containing the sacrificeList.
+     * <code>uint32 area_id = 1;</code>
+     * @return The areaId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getSacrificeListList() {
-      return sacrificeList_;
+    public int getAreaId() {
+      return areaId_;
     }
-    /**
-     * <code>repeated uint32 sacrifice_list = 20000;</code>
-     * @return The count of sacrificeList.
-     */
-    public int getSacrificeListCount() {
-      return sacrificeList_.size();
-    }
-    /**
-     * <code>repeated uint32 sacrifice_list = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The sacrificeList at the given index.
-     */
-    public int getSacrificeList(int index) {
-      return sacrificeList_.getInt(index);
-    }
-    private int sacrificeListMemoizedSerializedSize = -1;
 
-    public static final int SACRIFICE_REWARD_LIST_FIELD_NUMBER = 20001;
+    public static final int CHALLENGE_INDEX_FIELD_NUMBER = 2;
+    private int challengeIndex_ = 0;
+    /**
+     * <code>uint32 challenge_index = 2;</code>
+     * @return The challengeIndex.
+     */
+    @java.lang.Override
+    public int getChallengeIndex() {
+      return challengeIndex_;
+    }
+
+    public static final int GIBOLAHANDB_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList sacrificeRewardList_ =
+    private com.google.protobuf.Internal.IntList gIBOLAHANDB_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-     * @return A list containing the sacrificeRewardList.
+     * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+     * @return A list containing the gIBOLAHANDB.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getSacrificeRewardListList() {
-      return sacrificeRewardList_;
+        getGIBOLAHANDBList() {
+      return gIBOLAHANDB_;
     }
     /**
-     * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-     * @return The count of sacrificeRewardList.
+     * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+     * @return The count of gIBOLAHANDB.
      */
-    public int getSacrificeRewardListCount() {
-      return sacrificeRewardList_.size();
+    public int getGIBOLAHANDBCount() {
+      return gIBOLAHANDB_.size();
     }
     /**
-     * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
+     * <code>repeated uint32 GIBOLAHANDB = 3;</code>
      * @param index The index of the element to return.
-     * @return The sacrificeRewardList at the given index.
+     * @return The gIBOLAHANDB at the given index.
      */
-    public int getSacrificeRewardList(int index) {
-      return sacrificeRewardList_.getInt(index);
+    public int getGIBOLAHANDB(int index) {
+      return gIBOLAHANDB_.getInt(index);
     }
-    private int sacrificeRewardListMemoizedSerializedSize = -1;
+    private int gIBOLAHANDBMemoizedSerializedSize = -1;
+
+    public static final int KOFBCJAHMFC_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList kOFBCJAHMFC_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+     * @return A list containing the kOFBCJAHMFC.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getKOFBCJAHMFCList() {
+      return kOFBCJAHMFC_;
+    }
+    /**
+     * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+     * @return The count of kOFBCJAHMFC.
+     */
+    public int getKOFBCJAHMFCCount() {
+      return kOFBCJAHMFC_.size();
+    }
+    /**
+     * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+     * @param index The index of the element to return.
+     * @return The kOFBCJAHMFC at the given index.
+     */
+    public int getKOFBCJAHMFC(int index) {
+      return kOFBCJAHMFC_.getInt(index);
+    }
+    private int kOFBCJAHMFCMemoizedSerializedSize = -1;
 
     public static final int HINT_STATUS_FIELD_NUMBER = 5;
     private int hintStatus_ = 0;
@@ -208,28 +230,6 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override public emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType getHintStatus() {
       emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType result = emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType.forNumber(hintStatus_);
       return result == null ? emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType.UNRECOGNIZED : result;
-    }
-
-    public static final int CHALLENGE_INDEX_FIELD_NUMBER = 2;
-    private int challengeIndex_ = 0;
-    /**
-     * <code>uint32 challenge_index = 2;</code>
-     * @return The challengeIndex.
-     */
-    @java.lang.Override
-    public int getChallengeIndex() {
-      return challengeIndex_;
-    }
-
-    public static final int AREA_ID_FIELD_NUMBER = 1;
-    private int areaId_ = 0;
-    /**
-     * <code>uint32 area_id = 1;</code>
-     * @return The areaId.
-     */
-    @java.lang.Override
-    public int getAreaId() {
-      return areaId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -253,22 +253,22 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       if (challengeIndex_ != 0) {
         output.writeUInt32(2, challengeIndex_);
       }
+      if (getGIBOLAHANDBList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(gIBOLAHANDBMemoizedSerializedSize);
+      }
+      for (int i = 0; i < gIBOLAHANDB_.size(); i++) {
+        output.writeUInt32NoTag(gIBOLAHANDB_.getInt(i));
+      }
+      if (getKOFBCJAHMFCList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(kOFBCJAHMFCMemoizedSerializedSize);
+      }
+      for (int i = 0; i < kOFBCJAHMFC_.size(); i++) {
+        output.writeUInt32NoTag(kOFBCJAHMFC_.getInt(i));
+      }
       if (hintStatus_ != emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType.LunaRiteHintStatusType_LUNA_RITE_HINT_STATUS_DEFAULT.getNumber()) {
         output.writeEnum(5, hintStatus_);
-      }
-      if (getSacrificeListList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(sacrificeListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < sacrificeList_.size(); i++) {
-        output.writeUInt32NoTag(sacrificeList_.getInt(i));
-      }
-      if (getSacrificeRewardListList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(sacrificeRewardListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < sacrificeRewardList_.size(); i++) {
-        output.writeUInt32NoTag(sacrificeRewardList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -282,37 +282,37 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, challengeIndex_);
       }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < gIBOLAHANDB_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(gIBOLAHANDB_.getInt(i));
+        }
+        size += dataSize;
+        if (!getGIBOLAHANDBList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        gIBOLAHANDBMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < kOFBCJAHMFC_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(kOFBCJAHMFC_.getInt(i));
+        }
+        size += dataSize;
+        if (!getKOFBCJAHMFCList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        kOFBCJAHMFCMemoizedSerializedSize = dataSize;
+      }
       if (hintStatus_ != emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType.LunaRiteHintStatusType_LUNA_RITE_HINT_STATUS_DEFAULT.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(5, hintStatus_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < sacrificeList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(sacrificeList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getSacrificeListList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        sacrificeListMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < sacrificeRewardList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(sacrificeRewardList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getSacrificeRewardListList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        sacrificeRewardListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -338,15 +338,15 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo other = (emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo) obj;
 
-      if (!getSacrificeListList()
-          .equals(other.getSacrificeListList())) return false;
-      if (!getSacrificeRewardListList()
-          .equals(other.getSacrificeRewardListList())) return false;
-      if (hintStatus_ != other.hintStatus_) return false;
-      if (getChallengeIndex()
-          != other.getChallengeIndex()) return false;
       if (getAreaId()
           != other.getAreaId()) return false;
+      if (getChallengeIndex()
+          != other.getChallengeIndex()) return false;
+      if (!getGIBOLAHANDBList()
+          .equals(other.getGIBOLAHANDBList())) return false;
+      if (!getKOFBCJAHMFCList()
+          .equals(other.getKOFBCJAHMFCList())) return false;
+      if (hintStatus_ != other.hintStatus_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -358,20 +358,20 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getSacrificeListCount() > 0) {
-        hash = (37 * hash) + SACRIFICE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getSacrificeListList().hashCode();
+      hash = (37 * hash) + AREA_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getAreaId();
+      hash = (37 * hash) + CHALLENGE_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getChallengeIndex();
+      if (getGIBOLAHANDBCount() > 0) {
+        hash = (37 * hash) + GIBOLAHANDB_FIELD_NUMBER;
+        hash = (53 * hash) + getGIBOLAHANDBList().hashCode();
       }
-      if (getSacrificeRewardListCount() > 0) {
-        hash = (37 * hash) + SACRIFICE_REWARD_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getSacrificeRewardListList().hashCode();
+      if (getKOFBCJAHMFCCount() > 0) {
+        hash = (37 * hash) + KOFBCJAHMFC_FIELD_NUMBER;
+        hash = (53 * hash) + getKOFBCJAHMFCList().hashCode();
       }
       hash = (37 * hash) + HINT_STATUS_FIELD_NUMBER;
       hash = (53 * hash) + hintStatus_;
-      hash = (37 * hash) + CHALLENGE_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getChallengeIndex();
-      hash = (37 * hash) + AREA_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getAreaId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -503,11 +503,11 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        sacrificeList_ = emptyIntList();
-        sacrificeRewardList_ = emptyIntList();
-        hintStatus_ = 0;
-        challengeIndex_ = 0;
         areaId_ = 0;
+        challengeIndex_ = 0;
+        gIBOLAHANDB_ = emptyIntList();
+        kOFBCJAHMFC_ = emptyIntList();
+        hintStatus_ = 0;
         return this;
       }
 
@@ -542,21 +542,21 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          sacrificeList_.makeImmutable();
-          result.sacrificeList_ = sacrificeList_;
+          result.areaId_ = areaId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          sacrificeRewardList_.makeImmutable();
-          result.sacrificeRewardList_ = sacrificeRewardList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.hintStatus_ = hintStatus_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.challengeIndex_ = challengeIndex_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          gIBOLAHANDB_.makeImmutable();
+          result.gIBOLAHANDB_ = gIBOLAHANDB_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          kOFBCJAHMFC_.makeImmutable();
+          result.kOFBCJAHMFC_ = kOFBCJAHMFC_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.areaId_ = areaId_;
+          result.hintStatus_ = hintStatus_;
         }
       }
 
@@ -572,36 +572,36 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo other) {
         if (other == emu.grasscutter.net.proto.LunaRiteAreaInfoOuterClass.LunaRiteAreaInfo.getDefaultInstance()) return this;
-        if (!other.sacrificeList_.isEmpty()) {
-          if (sacrificeList_.isEmpty()) {
-            sacrificeList_ = other.sacrificeList_;
-            sacrificeList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+        if (other.getAreaId() != 0) {
+          setAreaId(other.getAreaId());
+        }
+        if (other.getChallengeIndex() != 0) {
+          setChallengeIndex(other.getChallengeIndex());
+        }
+        if (!other.gIBOLAHANDB_.isEmpty()) {
+          if (gIBOLAHANDB_.isEmpty()) {
+            gIBOLAHANDB_ = other.gIBOLAHANDB_;
+            gIBOLAHANDB_.makeImmutable();
+            bitField0_ |= 0x00000004;
           } else {
-            ensureSacrificeListIsMutable();
-            sacrificeList_.addAll(other.sacrificeList_);
+            ensureGIBOLAHANDBIsMutable();
+            gIBOLAHANDB_.addAll(other.gIBOLAHANDB_);
           }
           onChanged();
         }
-        if (!other.sacrificeRewardList_.isEmpty()) {
-          if (sacrificeRewardList_.isEmpty()) {
-            sacrificeRewardList_ = other.sacrificeRewardList_;
-            sacrificeRewardList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+        if (!other.kOFBCJAHMFC_.isEmpty()) {
+          if (kOFBCJAHMFC_.isEmpty()) {
+            kOFBCJAHMFC_ = other.kOFBCJAHMFC_;
+            kOFBCJAHMFC_.makeImmutable();
+            bitField0_ |= 0x00000008;
           } else {
-            ensureSacrificeRewardListIsMutable();
-            sacrificeRewardList_.addAll(other.sacrificeRewardList_);
+            ensureKOFBCJAHMFCIsMutable();
+            kOFBCJAHMFC_.addAll(other.kOFBCJAHMFC_);
           }
           onChanged();
         }
         if (other.hintStatus_ != 0) {
           setHintStatusValue(other.getHintStatusValue());
-        }
-        if (other.getChallengeIndex() != 0) {
-          setChallengeIndex(other.getChallengeIndex());
-        }
-        if (other.getAreaId() != 0) {
-          setAreaId(other.getAreaId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -629,51 +629,51 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 areaId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 challengeIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 24: {
+                int v = input.readUInt32();
+                ensureGIBOLAHANDBIsMutable();
+                gIBOLAHANDB_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureGIBOLAHANDBIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  gIBOLAHANDB_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 32: {
+                int v = input.readUInt32();
+                ensureKOFBCJAHMFCIsMutable();
+                kOFBCJAHMFC_.addInt(v);
+                break;
+              } // case 32
+              case 34: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureKOFBCJAHMFCIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  kOFBCJAHMFC_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 34
               case 40: {
                 hintStatus_ = input.readEnum();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
-              case 160000: {
-                int v = input.readUInt32();
-                ensureSacrificeListIsMutable();
-                sacrificeList_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureSacrificeListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  sacrificeList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureSacrificeRewardListIsMutable();
-                sacrificeRewardList_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureSacrificeRewardListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  sacrificeRewardList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -691,222 +691,34 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList sacrificeList_ = emptyIntList();
-      private void ensureSacrificeListIsMutable() {
-        if (!sacrificeList_.isModifiable()) {
-          sacrificeList_ = makeMutableCopy(sacrificeList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int areaId_ ;
       /**
-       * <code>repeated uint32 sacrifice_list = 20000;</code>
-       * @return A list containing the sacrificeList.
-       */
-      public java.util.List<java.lang.Integer>
-          getSacrificeListList() {
-        sacrificeList_.makeImmutable();
-        return sacrificeList_;
-      }
-      /**
-       * <code>repeated uint32 sacrifice_list = 20000;</code>
-       * @return The count of sacrificeList.
-       */
-      public int getSacrificeListCount() {
-        return sacrificeList_.size();
-      }
-      /**
-       * <code>repeated uint32 sacrifice_list = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The sacrificeList at the given index.
-       */
-      public int getSacrificeList(int index) {
-        return sacrificeList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 sacrifice_list = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The sacrificeList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSacrificeList(
-          int index, int value) {
-
-        ensureSacrificeListIsMutable();
-        sacrificeList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 sacrifice_list = 20000;</code>
-       * @param value The sacrificeList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addSacrificeList(int value) {
-
-        ensureSacrificeListIsMutable();
-        sacrificeList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 sacrifice_list = 20000;</code>
-       * @param values The sacrificeList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllSacrificeList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureSacrificeListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, sacrificeList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 sacrifice_list = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSacrificeList() {
-        sacrificeList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList sacrificeRewardList_ = emptyIntList();
-      private void ensureSacrificeRewardListIsMutable() {
-        if (!sacrificeRewardList_.isModifiable()) {
-          sacrificeRewardList_ = makeMutableCopy(sacrificeRewardList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-       * @return A list containing the sacrificeRewardList.
-       */
-      public java.util.List<java.lang.Integer>
-          getSacrificeRewardListList() {
-        sacrificeRewardList_.makeImmutable();
-        return sacrificeRewardList_;
-      }
-      /**
-       * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-       * @return The count of sacrificeRewardList.
-       */
-      public int getSacrificeRewardListCount() {
-        return sacrificeRewardList_.size();
-      }
-      /**
-       * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The sacrificeRewardList at the given index.
-       */
-      public int getSacrificeRewardList(int index) {
-        return sacrificeRewardList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The sacrificeRewardList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSacrificeRewardList(
-          int index, int value) {
-
-        ensureSacrificeRewardListIsMutable();
-        sacrificeRewardList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-       * @param value The sacrificeRewardList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addSacrificeRewardList(int value) {
-
-        ensureSacrificeRewardListIsMutable();
-        sacrificeRewardList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-       * @param values The sacrificeRewardList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllSacrificeRewardList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureSacrificeRewardListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, sacrificeRewardList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 sacrifice_reward_list = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSacrificeRewardList() {
-        sacrificeRewardList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int hintStatus_ = 0;
-      /**
-       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
-       * @return The enum numeric value on the wire for hintStatus.
-       */
-      @java.lang.Override public int getHintStatusValue() {
-        return hintStatus_;
-      }
-      /**
-       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
-       * @param value The enum numeric value on the wire for hintStatus to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHintStatusValue(int value) {
-        hintStatus_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
-       * @return The hintStatus.
+       * <code>uint32 area_id = 1;</code>
+       * @return The areaId.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType getHintStatus() {
-        emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType result = emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType.forNumber(hintStatus_);
-        return result == null ? emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType.UNRECOGNIZED : result;
+      public int getAreaId() {
+        return areaId_;
       }
       /**
-       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
-       * @param value The hintStatus to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>uint32 area_id = 1;</code>
+       * @param value The areaId to set.
        * @return This builder for chaining.
        */
-      public Builder setHintStatus(emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
-        hintStatus_ = value.getNumber();
+      public Builder setAreaId(int value) {
+
+        areaId_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
+       * <code>uint32 area_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHintStatus() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        hintStatus_ = 0;
+      public Builder clearAreaId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        areaId_ = 0;
         onChanged();
         return this;
       }
@@ -928,7 +740,7 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
       public Builder setChallengeIndex(int value) {
 
         challengeIndex_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -937,40 +749,228 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearChallengeIndex() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000002);
         challengeIndex_ = 0;
         onChanged();
         return this;
       }
 
-      private int areaId_ ;
-      /**
-       * <code>uint32 area_id = 1;</code>
-       * @return The areaId.
-       */
-      @java.lang.Override
-      public int getAreaId() {
-        return areaId_;
+      private com.google.protobuf.Internal.IntList gIBOLAHANDB_ = emptyIntList();
+      private void ensureGIBOLAHANDBIsMutable() {
+        if (!gIBOLAHANDB_.isModifiable()) {
+          gIBOLAHANDB_ = makeMutableCopy(gIBOLAHANDB_);
+        }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>uint32 area_id = 1;</code>
-       * @param value The areaId to set.
+       * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+       * @return A list containing the gIBOLAHANDB.
+       */
+      public java.util.List<java.lang.Integer>
+          getGIBOLAHANDBList() {
+        gIBOLAHANDB_.makeImmutable();
+        return gIBOLAHANDB_;
+      }
+      /**
+       * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+       * @return The count of gIBOLAHANDB.
+       */
+      public int getGIBOLAHANDBCount() {
+        return gIBOLAHANDB_.size();
+      }
+      /**
+       * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+       * @param index The index of the element to return.
+       * @return The gIBOLAHANDB at the given index.
+       */
+      public int getGIBOLAHANDB(int index) {
+        return gIBOLAHANDB_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The gIBOLAHANDB to set.
        * @return This builder for chaining.
        */
-      public Builder setAreaId(int value) {
+      public Builder setGIBOLAHANDB(
+          int index, int value) {
 
-        areaId_ = value;
+        ensureGIBOLAHANDBIsMutable();
+        gIBOLAHANDB_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+       * @param value The gIBOLAHANDB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addGIBOLAHANDB(int value) {
+
+        ensureGIBOLAHANDBIsMutable();
+        gIBOLAHANDB_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+       * @param values The gIBOLAHANDB to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllGIBOLAHANDB(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureGIBOLAHANDBIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, gIBOLAHANDB_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 GIBOLAHANDB = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGIBOLAHANDB() {
+        gIBOLAHANDB_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList kOFBCJAHMFC_ = emptyIntList();
+      private void ensureKOFBCJAHMFCIsMutable() {
+        if (!kOFBCJAHMFC_.isModifiable()) {
+          kOFBCJAHMFC_ = makeMutableCopy(kOFBCJAHMFC_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+       * @return A list containing the kOFBCJAHMFC.
+       */
+      public java.util.List<java.lang.Integer>
+          getKOFBCJAHMFCList() {
+        kOFBCJAHMFC_.makeImmutable();
+        return kOFBCJAHMFC_;
+      }
+      /**
+       * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+       * @return The count of kOFBCJAHMFC.
+       */
+      public int getKOFBCJAHMFCCount() {
+        return kOFBCJAHMFC_.size();
+      }
+      /**
+       * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+       * @param index The index of the element to return.
+       * @return The kOFBCJAHMFC at the given index.
+       */
+      public int getKOFBCJAHMFC(int index) {
+        return kOFBCJAHMFC_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The kOFBCJAHMFC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKOFBCJAHMFC(
+          int index, int value) {
+
+        ensureKOFBCJAHMFCIsMutable();
+        kOFBCJAHMFC_.setInt(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+       * @param value The kOFBCJAHMFC to add.
+       * @return This builder for chaining.
+       */
+      public Builder addKOFBCJAHMFC(int value) {
+
+        ensureKOFBCJAHMFCIsMutable();
+        kOFBCJAHMFC_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+       * @param values The kOFBCJAHMFC to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllKOFBCJAHMFC(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureKOFBCJAHMFCIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, kOFBCJAHMFC_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 KOFBCJAHMFC = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearKOFBCJAHMFC() {
+        kOFBCJAHMFC_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+
+      private int hintStatus_ = 0;
+      /**
+       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
+       * @return The enum numeric value on the wire for hintStatus.
+       */
+      @java.lang.Override public int getHintStatusValue() {
+        return hintStatus_;
+      }
+      /**
+       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
+       * @param value The enum numeric value on the wire for hintStatus to set.
+       * @return This builder for chaining.
+       */
+      public Builder setHintStatusValue(int value) {
+        hintStatus_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 area_id = 1;</code>
+       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
+       * @return The hintStatus.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType getHintStatus() {
+        emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType result = emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType.forNumber(hintStatus_);
+        return result == null ? emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
+       * @param value The hintStatus to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearAreaId() {
+      public Builder setHintStatus(emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.LunaRiteHintStatusType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000010;
+        hintStatus_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.LunaRiteHintStatusType hint_status = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearHintStatus() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        areaId_ = 0;
+        hintStatus_ = 0;
         onChanged();
         return this;
       }
@@ -1041,12 +1041,12 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026LunaRiteAreaInfo.proto\032\034LunaRiteHintSt" +
-      "atusType.proto\"\245\001\n\020LunaRiteAreaInfo\022\030\n\016s" +
-      "acrifice_list\030\240\234\001 \003(\r\022\037\n\025sacrifice_rewar" +
-      "d_list\030\241\234\001 \003(\r\022,\n\013hint_status\030\005 \001(\0162\027.Lu" +
-      "naRiteHintStatusType\022\027\n\017challenge_index\030" +
-      "\002 \001(\r\022\017\n\007area_id\030\001 \001(\rB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "atusType.proto\"\224\001\n\020LunaRiteAreaInfo\022\017\n\007a" +
+      "rea_id\030\001 \001(\r\022\027\n\017challenge_index\030\002 \001(\r\022\023\n" +
+      "\013GIBOLAHANDB\030\003 \003(\r\022\023\n\013KOFBCJAHMFC\030\004 \003(\r\022" +
+      ",\n\013hint_status\030\005 \001(\0162\027.LunaRiteHintStatu" +
+      "sTypeB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1058,7 +1058,7 @@ public final class LunaRiteAreaInfoOuterClass extends com.google.protobuf.Genera
     internal_static_LunaRiteAreaInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LunaRiteAreaInfo_descriptor,
-        new java.lang.String[] { "SacrificeList", "SacrificeRewardList", "HintStatus", "ChallengeIndex", "AreaId", });
+        new java.lang.String[] { "AreaId", "ChallengeIndex", "GIBOLAHANDB", "KOFBCJAHMFC", "HintStatus", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.LunaRiteHintStatusTypeOuterClass.getDescriptor();
   }

@@ -31,6 +31,12 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 pool_id = 1;</code>
+     * @return The poolId.
+     */
+    int getPoolId();
+
+    /**
      * <code>repeated .FungusTrainingMonsterPreviewDetail monster_preview_detail_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.FungusTrainingMonsterPreviewDetail> 
@@ -53,12 +59,6 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
      */
     emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.FungusTrainingMonsterPreviewDetailOrBuilder getMonsterPreviewDetailListOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 pool_id = 1;</code>
-     * @return The poolId.
-     */
-    int getPoolId();
   }
   /**
    * Protobuf type {@code FungusTrainingPoolPreviewDetail}
@@ -103,6 +103,17 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
               emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.class, emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.Builder.class);
     }
 
+    public static final int POOL_ID_FIELD_NUMBER = 1;
+    private int poolId_ = 0;
+    /**
+     * <code>uint32 pool_id = 1;</code>
+     * @return The poolId.
+     */
+    @java.lang.Override
+    public int getPoolId() {
+      return poolId_;
+    }
+
     public static final int MONSTER_PREVIEW_DETAIL_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.FungusTrainingMonsterPreviewDetail> monsterPreviewDetailList_;
@@ -142,17 +153,6 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
     public emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.FungusTrainingMonsterPreviewDetailOrBuilder getMonsterPreviewDetailListOrBuilder(
         int index) {
       return monsterPreviewDetailList_.get(index);
-    }
-
-    public static final int POOL_ID_FIELD_NUMBER = 1;
-    private int poolId_ = 0;
-    /**
-     * <code>uint32 pool_id = 1;</code>
-     * @return The poolId.
-     */
-    @java.lang.Override
-    public int getPoolId() {
-      return poolId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -216,10 +216,10 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
       }
       emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail other = (emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail) obj;
 
-      if (!getMonsterPreviewDetailListList()
-          .equals(other.getMonsterPreviewDetailListList())) return false;
       if (getPoolId()
           != other.getPoolId()) return false;
+      if (!getMonsterPreviewDetailListList()
+          .equals(other.getMonsterPreviewDetailListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +231,12 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + POOL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPoolId();
       if (getMonsterPreviewDetailListCount() > 0) {
         hash = (37 * hash) + MONSTER_PREVIEW_DETAIL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getMonsterPreviewDetailListList().hashCode();
       }
-      hash = (37 * hash) + POOL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPoolId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,14 +368,14 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        poolId_ = 0;
         if (monsterPreviewDetailListBuilder_ == null) {
           monsterPreviewDetailList_ = java.util.Collections.emptyList();
         } else {
           monsterPreviewDetailList_ = null;
           monsterPreviewDetailListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        poolId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -410,9 +410,9 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail result) {
         if (monsterPreviewDetailListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             monsterPreviewDetailList_ = java.util.Collections.unmodifiableList(monsterPreviewDetailList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.monsterPreviewDetailList_ = monsterPreviewDetailList_;
         } else {
@@ -422,7 +422,7 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
 
       private void buildPartial0(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.poolId_ = poolId_;
         }
       }
@@ -439,11 +439,14 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail other) {
         if (other == emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.getDefaultInstance()) return this;
+        if (other.getPoolId() != 0) {
+          setPoolId(other.getPoolId());
+        }
         if (monsterPreviewDetailListBuilder_ == null) {
           if (!other.monsterPreviewDetailList_.isEmpty()) {
             if (monsterPreviewDetailList_.isEmpty()) {
               monsterPreviewDetailList_ = other.monsterPreviewDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureMonsterPreviewDetailListIsMutable();
               monsterPreviewDetailList_.addAll(other.monsterPreviewDetailList_);
@@ -456,7 +459,7 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
               monsterPreviewDetailListBuilder_.dispose();
               monsterPreviewDetailListBuilder_ = null;
               monsterPreviewDetailList_ = other.monsterPreviewDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               monsterPreviewDetailListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetMonsterPreviewDetailListFieldBuilder() : null;
@@ -464,9 +467,6 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
               monsterPreviewDetailListBuilder_.addAllMessages(other.monsterPreviewDetailList_);
             }
           }
-        }
-        if (other.getPoolId() != 0) {
-          setPoolId(other.getPoolId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -494,7 +494,7 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
                 break;
               case 8: {
                 poolId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -527,12 +527,44 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
       }
       private int bitField0_;
 
+      private int poolId_ ;
+      /**
+       * <code>uint32 pool_id = 1;</code>
+       * @return The poolId.
+       */
+      @java.lang.Override
+      public int getPoolId() {
+        return poolId_;
+      }
+      /**
+       * <code>uint32 pool_id = 1;</code>
+       * @param value The poolId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPoolId(int value) {
+
+        poolId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 pool_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPoolId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        poolId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.FungusTrainingMonsterPreviewDetail> monsterPreviewDetailList_ =
         java.util.Collections.emptyList();
       private void ensureMonsterPreviewDetailListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           monsterPreviewDetailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.FungusTrainingMonsterPreviewDetail>(monsterPreviewDetailList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -676,7 +708,7 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
       public Builder clearMonsterPreviewDetailList() {
         if (monsterPreviewDetailListBuilder_ == null) {
           monsterPreviewDetailList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           monsterPreviewDetailListBuilder_.clear();
@@ -753,44 +785,12 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
           monsterPreviewDetailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.FungusTrainingMonsterPreviewDetail, emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.FungusTrainingMonsterPreviewDetail.Builder, emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.FungusTrainingMonsterPreviewDetailOrBuilder>(
                   monsterPreviewDetailList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           monsterPreviewDetailList_ = null;
         }
         return monsterPreviewDetailListBuilder_;
-      }
-
-      private int poolId_ ;
-      /**
-       * <code>uint32 pool_id = 1;</code>
-       * @return The poolId.
-       */
-      @java.lang.Override
-      public int getPoolId() {
-        return poolId_;
-      }
-      /**
-       * <code>uint32 pool_id = 1;</code>
-       * @param value The poolId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPoolId(int value) {
-
-        poolId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 pool_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPoolId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        poolId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:FungusTrainingPoolPreviewDetail)
@@ -860,10 +860,10 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
     java.lang.String[] descriptorData = {
       "\n%FungusTrainingPoolPreviewDetail.proto\032" +
       "(FungusTrainingMonsterPreviewDetail.prot" +
-      "o\"|\n\037FungusTrainingPoolPreviewDetail\022H\n\033" +
-      "monster_preview_detail_list\030\002 \003(\0132#.Fung" +
-      "usTrainingMonsterPreviewDetail\022\017\n\007pool_i" +
-      "d\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "o\"|\n\037FungusTrainingPoolPreviewDetail\022\017\n\007" +
+      "pool_id\030\001 \001(\r\022H\n\033monster_preview_detail_" +
+      "list\030\002 \003(\0132#.FungusTrainingMonsterPrevie" +
+      "wDetailB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -876,7 +876,7 @@ public final class FungusTrainingPoolPreviewDetailOuterClass extends com.google.
     internal_static_FungusTrainingPoolPreviewDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FungusTrainingPoolPreviewDetail_descriptor,
-        new java.lang.String[] { "MonsterPreviewDetailList", "PoolId", });
+        new java.lang.String[] { "PoolId", "MonsterPreviewDetailList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.FungusTrainingMonsterPreviewDetailOuterClass.getDescriptor();
   }

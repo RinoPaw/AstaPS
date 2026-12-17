@@ -2,11 +2,12 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "VisionType.proto";
 import "SceneEntityInfo.proto";
+import "VisionType.proto";
 
+// CmdId: 22935
 message SceneEntityUpdateNotify {
-  uint32 param = 2;
-  repeated SceneEntityInfo entity_list = 7;
-  VisionType appear_type = 15;
+  repeated SceneEntityInfo entity_list = 3;
+  VisionType appear_type = 7;
+  uint32 param = 14;
 }

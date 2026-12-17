@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29411
+message _MusicGameBookStartRsp {
+  uint64 ugc_guid = 4;
+  uint32 _beatmap_id = 8;
+  int32 retcode = 9;
+}

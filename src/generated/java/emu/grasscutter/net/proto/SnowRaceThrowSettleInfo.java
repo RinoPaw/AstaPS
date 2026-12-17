@@ -31,28 +31,28 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 use_time = 7;</code>
-     * @return The useTime.
-     */
-    int getUseTime();
-
-    /**
-     * <code>bool is_new_record = 3;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
-
-    /**
-     * <code>uint32 score = 6;</code>
+     * <code>uint32 score = 2;</code>
      * @return The score.
      */
     int getScore();
 
     /**
-     * <code>uint32 level_id = 12;</code>
+     * <code>uint32 use_time = 3;</code>
+     * @return The useTime.
+     */
+    int getUseTime();
+
+    /**
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     int getLevelId();
+
+    /**
+     * <code>bool is_new_record = 11;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
   }
   /**
    * Protobuf type {@code _SnowRaceThrowSettleInfo}
@@ -96,32 +96,10 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.SnowRaceThrowSettleInfo._SnowRaceThrowSettleInfo.class, emu.grasscutter.net.proto.SnowRaceThrowSettleInfo._SnowRaceThrowSettleInfo.Builder.class);
     }
 
-    public static final int USE_TIME_FIELD_NUMBER = 7;
-    private int useTime_ = 0;
-    /**
-     * <code>uint32 use_time = 7;</code>
-     * @return The useTime.
-     */
-    @java.lang.Override
-    public int getUseTime() {
-      return useTime_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 3;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 3;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
-    }
-
-    public static final int SCORE_FIELD_NUMBER = 6;
+    public static final int SCORE_FIELD_NUMBER = 2;
     private int score_ = 0;
     /**
-     * <code>uint32 score = 6;</code>
+     * <code>uint32 score = 2;</code>
      * @return The score.
      */
     @java.lang.Override
@@ -129,15 +107,37 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
       return score_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 12;
+    public static final int USE_TIME_FIELD_NUMBER = 3;
+    private int useTime_ = 0;
+    /**
+     * <code>uint32 use_time = 3;</code>
+     * @return The useTime.
+     */
+    @java.lang.Override
+    public int getUseTime() {
+      return useTime_;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 7;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 12;</code>
+     * <code>uint32 level_id = 7;</code>
      * @return The levelId.
      */
     @java.lang.Override
     public int getLevelId() {
       return levelId_;
+    }
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 11;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 11;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +154,37 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (isNewRecord_ != false) {
-        output.writeBool(3, isNewRecord_);
-      }
       if (score_ != 0) {
-        output.writeUInt32(6, score_);
+        output.writeUInt32(2, score_);
       }
       if (useTime_ != 0) {
-        output.writeUInt32(7, useTime_);
+        output.writeUInt32(3, useTime_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(12, levelId_);
+        output.writeUInt32(7, levelId_);
+      }
+      if (isNewRecord_ != false) {
+        output.writeBool(11, isNewRecord_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (isNewRecord_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(3, isNewRecord_);
-      }
       if (score_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, score_);
+          .computeUInt32Size(2, score_);
       }
       if (useTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, useTime_);
+          .computeUInt32Size(3, useTime_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, levelId_);
+          .computeUInt32Size(7, levelId_);
+      }
+      if (isNewRecord_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, isNewRecord_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.SnowRaceThrowSettleInfo._SnowRaceThrowSettleInfo other = (emu.grasscutter.net.proto.SnowRaceThrowSettleInfo._SnowRaceThrowSettleInfo) obj;
 
-      if (getUseTime()
-          != other.getUseTime()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (getScore()
           != other.getScore()) return false;
+      if (getUseTime()
+          != other.getUseTime()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +229,15 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
       hash = (37 * hash) + USE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getUseTime();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,10 +369,10 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        useTime_ = 0;
-        isNewRecord_ = false;
         score_ = 0;
+        useTime_ = 0;
         levelId_ = 0;
+        isNewRecord_ = false;
         return this;
       }
 
@@ -407,16 +407,16 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.SnowRaceThrowSettleInfo._SnowRaceThrowSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.useTime_ = useTime_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.score_ = score_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.useTime_ = useTime_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.levelId_ = levelId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.isNewRecord_ = isNewRecord_;
         }
       }
 
@@ -432,17 +432,17 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SnowRaceThrowSettleInfo._SnowRaceThrowSettleInfo other) {
         if (other == emu.grasscutter.net.proto.SnowRaceThrowSettleInfo._SnowRaceThrowSettleInfo.getDefaultInstance()) return this;
-        if (other.getUseTime() != 0) {
-          setUseTime(other.getUseTime());
-        }
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
-        }
         if (other.getScore() != 0) {
           setScore(other.getScore());
         }
+        if (other.getUseTime() != 0) {
+          setUseTime(other.getUseTime());
+        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
+        }
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,26 +468,26 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
+              case 16: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
               case 24: {
-                isNewRecord_ = input.readBool();
+                useTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 24
-              case 48: {
-                score_ = input.readUInt32();
+              case 56: {
+                levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 48
-              case 56: {
-                useTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
               } // case 56
-              case 96: {
-                levelId_ = input.readUInt32();
+              case 88: {
+                isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 96
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,73 +505,9 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private int useTime_ ;
-      /**
-       * <code>uint32 use_time = 7;</code>
-       * @return The useTime.
-       */
-      @java.lang.Override
-      public int getUseTime() {
-        return useTime_;
-      }
-      /**
-       * <code>uint32 use_time = 7;</code>
-       * @param value The useTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUseTime(int value) {
-
-        useTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 use_time = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUseTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        useTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 3;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 3;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
       private int score_ ;
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 2;</code>
        * @return The score.
        */
       @java.lang.Override
@@ -579,31 +515,63 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
         return score_;
       }
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 2;</code>
        * @param value The score to set.
        * @return This builder for chaining.
        */
       public Builder setScore(int value) {
 
         score_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 score = 6;</code>
+       * <code>uint32 score = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         score_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int useTime_ ;
+      /**
+       * <code>uint32 use_time = 3;</code>
+       * @return The useTime.
+       */
+      @java.lang.Override
+      public int getUseTime() {
+        return useTime_;
+      }
+      /**
+       * <code>uint32 use_time = 3;</code>
+       * @param value The useTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUseTime(int value) {
+
+        useTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 use_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUseTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        useTime_ = 0;
         onChanged();
         return this;
       }
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>uint32 level_id = 7;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -611,24 +579,56 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>uint32 level_id = 7;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
       public Builder setLevelId(int value) {
 
         levelId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 11;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 11;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 12;</code>
+       * <code>bool is_new_record = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearIsNewRecord() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        levelId_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -699,9 +699,9 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\036_SnowRaceThrowSettleInfo.proto\"d\n\030_Sno" +
-      "wRaceThrowSettleInfo\022\020\n\010use_time\030\007 \001(\r\022\025" +
-      "\n\ris_new_record\030\003 \001(\010\022\r\n\005score\030\006 \001(\r\022\020\n\010" +
-      "level_id\030\014 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "wRaceThrowSettleInfo\022\r\n\005score\030\002 \001(\r\022\020\n\010u" +
+      "se_time\030\003 \001(\r\022\020\n\010level_id\030\007 \001(\r\022\025\n\ris_ne" +
+      "w_record\030\013 \001(\010B\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +713,7 @@ public final class SnowRaceThrowSettleInfo extends com.google.protobuf.Generated
     internal_static__SnowRaceThrowSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SnowRaceThrowSettleInfo_descriptor,
-        new java.lang.String[] { "UseTime", "IsNewRecord", "Score", "LevelId", });
+        new java.lang.String[] { "Score", "UseTime", "LevelId", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

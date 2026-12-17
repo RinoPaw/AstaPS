@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AGGPLGEJKDD {
+  uint32 cost_item_id = 3;
+  uint32 ODCKCKCJAPG = 7;
+  uint32 _beyond_item_parent_type = 8;
+  uint32 cost_item_num = 14;
+}

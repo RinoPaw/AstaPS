@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _RogueBallBall {
+  uint32 _ball_id = 1;
+  uint32 level = 9;
+}

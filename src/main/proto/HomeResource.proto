@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message HomeResource {
+  fixed32 next_refresh_time = 2;
   uint32 store_limit = 7;
-  fixed32 next_refresh_time = 15;
-  uint32 store_value = 1;
+  uint32 store_value = 11;
 }

@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondCustomSkillStateCustomData.proto";
+
+message PBMCNMKIPDL {
+  uint32 FGIFHIPMBIP = 1;
+  uint32 config_id = 2;
+  uint32 MKMPGKGOJCK = 3;
+  uint32 NEADMHCJFPD = 4;
+  float start = 5;
+  float end = 6;
+  BeyondCustomSkillStateCustomData custom_data = 21;
+}

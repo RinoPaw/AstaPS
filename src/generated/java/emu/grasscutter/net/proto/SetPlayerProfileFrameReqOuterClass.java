@@ -31,14 +31,14 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 profile_frame_id = 2;</code>
+     * <code>uint32 profile_frame_id = 7;</code>
      * @return The profileFrameId.
      */
     int getProfileFrameId();
   }
   /**
    * <pre>
-   * 7.2 NBACHCMCPLE.
+   * CmdId: 9867
    * </pre>
    *
    * Protobuf type {@code SetPlayerProfileFrameReq}
@@ -82,10 +82,10 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.SetPlayerProfileFrameReqOuterClass.SetPlayerProfileFrameReq.class, emu.grasscutter.net.proto.SetPlayerProfileFrameReqOuterClass.SetPlayerProfileFrameReq.Builder.class);
     }
 
-    public static final int PROFILE_FRAME_ID_FIELD_NUMBER = 2;
+    public static final int PROFILE_FRAME_ID_FIELD_NUMBER = 7;
     private int profileFrameId_ = 0;
     /**
-     * <code>uint32 profile_frame_id = 2;</code>
+     * <code>uint32 profile_frame_id = 7;</code>
      * @return The profileFrameId.
      */
     @java.lang.Override
@@ -108,7 +108,7 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (profileFrameId_ != 0) {
-        output.writeUInt32(2, profileFrameId_);
+        output.writeUInt32(7, profileFrameId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -116,7 +116,7 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
       int size = 0;
       if (profileFrameId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, profileFrameId_);
+          .computeUInt32Size(7, profileFrameId_);
       }
       return size;
     }
@@ -256,7 +256,7 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
     }
     /**
      * <pre>
-     * 7.2 NBACHCMCPLE.
+     * CmdId: 9867
      * </pre>
      *
      * Protobuf type {@code SetPlayerProfileFrameReq}
@@ -370,11 +370,11 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 56: {
                 profileFrameId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -394,7 +394,7 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
 
       private int profileFrameId_ ;
       /**
-       * <code>uint32 profile_frame_id = 2;</code>
+       * <code>uint32 profile_frame_id = 7;</code>
        * @return The profileFrameId.
        */
       @java.lang.Override
@@ -402,7 +402,7 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
         return profileFrameId_;
       }
       /**
-       * <code>uint32 profile_frame_id = 2;</code>
+       * <code>uint32 profile_frame_id = 7;</code>
        * @param value The profileFrameId to set.
        * @return This builder for chaining.
        */
@@ -414,7 +414,7 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 profile_frame_id = 2;</code>
+       * <code>uint32 profile_frame_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearProfileFrameId() {
@@ -491,7 +491,7 @@ public final class SetPlayerProfileFrameReqOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036SetPlayerProfileFrameReq.proto\"4\n\030SetP" +
       "layerProfileFrameReq\022\030\n\020profile_frame_id" +
-      "\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

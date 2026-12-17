@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondEquipStuffAffixValueType {
+  BeyondEquipStuffAffixValueType_FIX = 0;
+  BeyondEquipStuffAffixValueType_RANDOM = 1;
+}

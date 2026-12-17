@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 27048
 message HomeChangeModuleRsp {
-  uint32 target_module_id = 11;
-  int32 retcode = 6;
+  uint32 target_module_id = 9;
+  int32 retcode = 12;
 }

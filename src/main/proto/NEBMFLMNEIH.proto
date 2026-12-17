@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message NEBMFLMNEIH {
+  uint32 level_id = 1;
+  bool is_open = 2;
+  bool is_finish = 3;
+  uint32 max_score = 4;
+  uint32 use_time = 5;
+  repeated uint32 monster_id_list = 6;
+  repeated uint64 avatar_guid_list = 7;
+  repeated uint32 _elite_monster_id_list = 8;
+}

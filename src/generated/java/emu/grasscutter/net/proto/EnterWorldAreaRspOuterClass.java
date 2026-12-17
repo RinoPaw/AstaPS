@@ -31,24 +31,28 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 area_type = 5;</code>
-     * @return The areaType.
-     */
-    int getAreaType();
-
-    /**
-     * <code>uint32 area_id = 12;</code>
+     * <code>uint32 area_id = 3;</code>
      * @return The areaId.
      */
     int getAreaId();
 
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     int getRetcode();
+
+    /**
+     * <code>uint32 area_type = 12;</code>
+     * @return The areaType.
+     */
+    int getAreaType();
   }
   /**
+   * <pre>
+   * CmdId: 20808
+   * </pre>
+   *
    * Protobuf type {@code EnterWorldAreaRsp}
    */
   public static final class EnterWorldAreaRsp extends
@@ -90,21 +94,10 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.EnterWorldAreaRspOuterClass.EnterWorldAreaRsp.class, emu.grasscutter.net.proto.EnterWorldAreaRspOuterClass.EnterWorldAreaRsp.Builder.class);
     }
 
-    public static final int AREA_TYPE_FIELD_NUMBER = 5;
-    private int areaType_ = 0;
-    /**
-     * <code>uint32 area_type = 5;</code>
-     * @return The areaType.
-     */
-    @java.lang.Override
-    public int getAreaType() {
-      return areaType_;
-    }
-
-    public static final int AREA_ID_FIELD_NUMBER = 12;
+    public static final int AREA_ID_FIELD_NUMBER = 3;
     private int areaId_ = 0;
     /**
-     * <code>uint32 area_id = 12;</code>
+     * <code>uint32 area_id = 3;</code>
      * @return The areaId.
      */
     @java.lang.Override
@@ -112,15 +105,26 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
       return areaId_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 3;
+    public static final int RETCODE_FIELD_NUMBER = 7;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 3;</code>
+     * <code>int32 retcode = 7;</code>
      * @return The retcode.
      */
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
+    }
+
+    public static final int AREA_TYPE_FIELD_NUMBER = 12;
+    private int areaType_ = 0;
+    /**
+     * <code>uint32 area_type = 12;</code>
+     * @return The areaType.
+     */
+    @java.lang.Override
+    public int getAreaType() {
+      return areaType_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (areaId_ != 0) {
+        output.writeUInt32(3, areaId_);
+      }
       if (retcode_ != 0) {
-        output.writeInt32(3, retcode_);
+        output.writeInt32(7, retcode_);
       }
       if (areaType_ != 0) {
-        output.writeUInt32(5, areaType_);
-      }
-      if (areaId_ != 0) {
-        output.writeUInt32(12, areaId_);
+        output.writeUInt32(12, areaType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (areaId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, areaId_);
+      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(3, retcode_);
+          .computeInt32Size(7, retcode_);
       }
       if (areaType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, areaType_);
-      }
-      if (areaId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, areaId_);
+          .computeUInt32Size(12, areaType_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.EnterWorldAreaRspOuterClass.EnterWorldAreaRsp other = (emu.grasscutter.net.proto.EnterWorldAreaRspOuterClass.EnterWorldAreaRsp) obj;
 
-      if (getAreaType()
-          != other.getAreaType()) return false;
       if (getAreaId()
           != other.getAreaId()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getAreaType()
+          != other.getAreaType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +207,12 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + AREA_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getAreaType();
       hash = (37 * hash) + AREA_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAreaId();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + AREA_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getAreaType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20808
+     * </pre>
+     *
      * Protobuf type {@code EnterWorldAreaRsp}
      */
     public static final class Builder extends
@@ -340,9 +348,9 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        areaType_ = 0;
         areaId_ = 0;
         retcode_ = 0;
+        areaType_ = 0;
         return this;
       }
 
@@ -377,13 +385,13 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.EnterWorldAreaRspOuterClass.EnterWorldAreaRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.areaType_ = areaType_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.areaId_ = areaId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.retcode_ = retcode_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.areaType_ = areaType_;
         }
       }
 
@@ -399,14 +407,14 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EnterWorldAreaRspOuterClass.EnterWorldAreaRsp other) {
         if (other == emu.grasscutter.net.proto.EnterWorldAreaRspOuterClass.EnterWorldAreaRsp.getDefaultInstance()) return this;
-        if (other.getAreaType() != 0) {
-          setAreaType(other.getAreaType());
-        }
         if (other.getAreaId() != 0) {
           setAreaId(other.getAreaId());
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (other.getAreaType() != 0) {
+          setAreaType(other.getAreaType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,18 +441,18 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
                 done = true;
                 break;
               case 24: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 40: {
-                areaType_ = input.readUInt32();
+                areaId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 96: {
-                areaId_ = input.readUInt32();
+              } // case 24
+              case 56: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 96: {
+                areaType_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 96
               default: {
@@ -464,41 +472,9 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int areaType_ ;
-      /**
-       * <code>uint32 area_type = 5;</code>
-       * @return The areaType.
-       */
-      @java.lang.Override
-      public int getAreaType() {
-        return areaType_;
-      }
-      /**
-       * <code>uint32 area_type = 5;</code>
-       * @param value The areaType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAreaType(int value) {
-
-        areaType_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 area_type = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAreaType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        areaType_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int areaId_ ;
       /**
-       * <code>uint32 area_id = 12;</code>
+       * <code>uint32 area_id = 3;</code>
        * @return The areaId.
        */
       @java.lang.Override
@@ -506,23 +482,23 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
         return areaId_;
       }
       /**
-       * <code>uint32 area_id = 12;</code>
+       * <code>uint32 area_id = 3;</code>
        * @param value The areaId to set.
        * @return This builder for chaining.
        */
       public Builder setAreaId(int value) {
 
         areaId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 area_id = 12;</code>
+       * <code>uint32 area_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAreaId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         areaId_ = 0;
         onChanged();
         return this;
@@ -530,7 +506,7 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 7;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -538,24 +514,56 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>int32 retcode = 7;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
       public Builder setRetcode(int value) {
 
         retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int areaType_ ;
+      /**
+       * <code>uint32 area_type = 12;</code>
+       * @return The areaType.
+       */
+      @java.lang.Override
+      public int getAreaType() {
+        return areaType_;
+      }
+      /**
+       * <code>uint32 area_type = 12;</code>
+       * @param value The areaType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAreaType(int value) {
+
+        areaType_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 3;</code>
+       * <code>uint32 area_type = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearAreaType() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
+        areaType_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +634,8 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027EnterWorldAreaRsp.proto\"H\n\021EnterWorldA" +
-      "reaRsp\022\021\n\tarea_type\030\005 \001(\r\022\017\n\007area_id\030\014 \001" +
-      "(\r\022\017\n\007retcode\030\003 \001(\005B\033\n\031emu.grasscutter.n" +
+      "reaRsp\022\017\n\007area_id\030\003 \001(\r\022\017\n\007retcode\030\007 \001(\005" +
+      "\022\021\n\tarea_type\030\014 \001(\rB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class EnterWorldAreaRspOuterClass extends com.google.protobuf.Gener
     internal_static_EnterWorldAreaRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EnterWorldAreaRsp_descriptor,
-        new java.lang.String[] { "AreaType", "AreaId", "Retcode", });
+        new java.lang.String[] { "AreaId", "Retcode", "AreaType", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

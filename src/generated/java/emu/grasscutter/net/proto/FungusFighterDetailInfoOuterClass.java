@@ -31,79 +31,62 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-     * @return A list containing the cLAIGDOBHKL.
+     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
      */
-    java.util.List<java.lang.Integer> getCLAIGDOBHKLList();
+    java.util.List<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail> 
+        getFungusDetailListList();
     /**
-     * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-     * @return The count of cLAIGDOBHKL.
+     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
      */
-    int getCLAIGDOBHKLCount();
+    emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail getFungusDetailList(int index);
     /**
-     * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The cLAIGDOBHKL at the given index.
+     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
      */
-    int getCLAIGDOBHKL(int index);
-
+    int getFungusDetailListCount();
     /**
-     * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-     * @return A list containing the oBINCBHLGCD.
+     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
      */
-    java.util.List<java.lang.Integer> getOBINCBHLGCDList();
+    java.util.List<? extends emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder> 
+        getFungusDetailListOrBuilderList();
     /**
-     * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-     * @return The count of oBINCBHLGCD.
+     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
      */
-    int getOBINCBHLGCDCount();
-    /**
-     * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The oBINCBHLGCD at the given index.
-     */
-    int getOBINCBHLGCD(int index);
-
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> 
-        getTrainingDungeonDetailListList();
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail getTrainingDungeonDetailList(int index);
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    int getTrainingDungeonDetailListCount();
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> 
-        getTrainingDungeonDetailListOrBuilderList();
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder getTrainingDungeonDetailListOrBuilder(
+    emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder getFungusDetailListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
-     * @return A list containing the kPNKIKPCPPM.
+     * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
+     * @return A list containing the nFCINMCGJNJ.
      */
-    java.util.List<java.lang.Integer> getKPNKIKPCPPMList();
+    java.util.List<java.lang.Integer> getNFCINMCGJNJList();
     /**
-     * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
-     * @return The count of kPNKIKPCPPM.
+     * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
+     * @return The count of nFCINMCGJNJ.
      */
-    int getKPNKIKPCPPMCount();
+    int getNFCINMCGJNJCount();
     /**
-     * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
+     * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
      * @param index The index of the element to return.
-     * @return The kPNKIKPCPPM at the given index.
+     * @return The nFCINMCGJNJ at the given index.
      */
-    int getKPNKIKPCPPM(int index);
+    int getNFCINMCGJNJ(int index);
+
+    /**
+     * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+     * @return A list containing the gPJIOPOMABF.
+     */
+    java.util.List<java.lang.Integer> getGPJIOPOMABFList();
+    /**
+     * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+     * @return The count of gPJIOPOMABF.
+     */
+    int getGPJIOPOMABFCount();
+    /**
+     * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+     * @param index The index of the element to return.
+     * @return The gPJIOPOMABF at the given index.
+     */
+    int getGPJIOPOMABF(int index);
 
     /**
      * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
@@ -127,6 +110,30 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
      * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
      */
     emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetailOrBuilder getPlotStageDetailListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> 
+        getTrainingDungeonDetailListList();
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail getTrainingDungeonDetailList(int index);
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    int getTrainingDungeonDetailListCount();
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> 
+        getTrainingDungeonDetailListOrBuilderList();
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder getTrainingDungeonDetailListOrBuilder(
         int index);
 
     /**
@@ -154,28 +161,21 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
         int index);
 
     /**
-     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+     * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+     * @return A list containing the mNAOLKDCEIP.
      */
-    java.util.List<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail> 
-        getFungusDetailListList();
+    java.util.List<java.lang.Integer> getMNAOLKDCEIPList();
     /**
-     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+     * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+     * @return The count of mNAOLKDCEIP.
      */
-    emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail getFungusDetailList(int index);
+    int getMNAOLKDCEIPCount();
     /**
-     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+     * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+     * @param index The index of the element to return.
+     * @return The mNAOLKDCEIP at the given index.
      */
-    int getFungusDetailListCount();
-    /**
-     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder> 
-        getFungusDetailListOrBuilderList();
-    /**
-     * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-     */
-    emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder getFungusDetailListOrBuilder(
-        int index);
+    int getMNAOLKDCEIP(int index);
   }
   /**
    * Protobuf type {@code FungusFighterDetailInfo}
@@ -199,13 +199,13 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private FungusFighterDetailInfo() {
-      cLAIGDOBHKL_ = emptyIntList();
-      oBINCBHLGCD_ = emptyIntList();
-      trainingDungeonDetailList_ = java.util.Collections.emptyList();
-      kPNKIKPCPPM_ = emptyIntList();
-      plotStageDetailList_ = java.util.Collections.emptyList();
-      trainingDungeonProgressDetailList_ = java.util.Collections.emptyList();
       fungusDetailList_ = java.util.Collections.emptyList();
+      nFCINMCGJNJ_ = emptyIntList();
+      gPJIOPOMABF_ = emptyIntList();
+      plotStageDetailList_ = java.util.Collections.emptyList();
+      trainingDungeonDetailList_ = java.util.Collections.emptyList();
+      trainingDungeonProgressDetailList_ = java.util.Collections.emptyList();
+      mNAOLKDCEIP_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -224,219 +224,6 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       return emu.grasscutter.net.proto.FungusFighterDetailInfoOuterClass.internal_static_FungusFighterDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.FungusFighterDetailInfoOuterClass.FungusFighterDetailInfo.class, emu.grasscutter.net.proto.FungusFighterDetailInfoOuterClass.FungusFighterDetailInfo.Builder.class);
-    }
-
-    public static final int CLAIGDOBHKL_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList cLAIGDOBHKL_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-     * @return A list containing the cLAIGDOBHKL.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getCLAIGDOBHKLList() {
-      return cLAIGDOBHKL_;
-    }
-    /**
-     * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-     * @return The count of cLAIGDOBHKL.
-     */
-    public int getCLAIGDOBHKLCount() {
-      return cLAIGDOBHKL_.size();
-    }
-    /**
-     * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The cLAIGDOBHKL at the given index.
-     */
-    public int getCLAIGDOBHKL(int index) {
-      return cLAIGDOBHKL_.getInt(index);
-    }
-    private int cLAIGDOBHKLMemoizedSerializedSize = -1;
-
-    public static final int OBINCBHLGCD_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList oBINCBHLGCD_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-     * @return A list containing the oBINCBHLGCD.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getOBINCBHLGCDList() {
-      return oBINCBHLGCD_;
-    }
-    /**
-     * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-     * @return The count of oBINCBHLGCD.
-     */
-    public int getOBINCBHLGCDCount() {
-      return oBINCBHLGCD_.size();
-    }
-    /**
-     * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The oBINCBHLGCD at the given index.
-     */
-    public int getOBINCBHLGCD(int index) {
-      return oBINCBHLGCD_.getInt(index);
-    }
-    private int oBINCBHLGCDMemoizedSerializedSize = -1;
-
-    public static final int TRAINING_DUNGEON_DETAIL_LIST_FIELD_NUMBER = 6;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> trainingDungeonDetailList_;
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> getTrainingDungeonDetailListList() {
-      return trainingDungeonDetailList_;
-    }
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> 
-        getTrainingDungeonDetailListOrBuilderList() {
-      return trainingDungeonDetailList_;
-    }
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    @java.lang.Override
-    public int getTrainingDungeonDetailListCount() {
-      return trainingDungeonDetailList_.size();
-    }
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail getTrainingDungeonDetailList(int index) {
-      return trainingDungeonDetailList_.get(index);
-    }
-    /**
-     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder getTrainingDungeonDetailListOrBuilder(
-        int index) {
-      return trainingDungeonDetailList_.get(index);
-    }
-
-    public static final int KPNKIKPCPPM_FIELD_NUMBER = 20002;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kPNKIKPCPPM_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
-     * @return A list containing the kPNKIKPCPPM.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getKPNKIKPCPPMList() {
-      return kPNKIKPCPPM_;
-    }
-    /**
-     * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
-     * @return The count of kPNKIKPCPPM.
-     */
-    public int getKPNKIKPCPPMCount() {
-      return kPNKIKPCPPM_.size();
-    }
-    /**
-     * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
-     * @param index The index of the element to return.
-     * @return The kPNKIKPCPPM at the given index.
-     */
-    public int getKPNKIKPCPPM(int index) {
-      return kPNKIKPCPPM_.getInt(index);
-    }
-    private int kPNKIKPCPPMMemoizedSerializedSize = -1;
-
-    public static final int PLOT_STAGE_DETAIL_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail> plotStageDetailList_;
-    /**
-     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail> getPlotStageDetailListList() {
-      return plotStageDetailList_;
-    }
-    /**
-     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetailOrBuilder> 
-        getPlotStageDetailListOrBuilderList() {
-      return plotStageDetailList_;
-    }
-    /**
-     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
-     */
-    @java.lang.Override
-    public int getPlotStageDetailListCount() {
-      return plotStageDetailList_.size();
-    }
-    /**
-     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail getPlotStageDetailList(int index) {
-      return plotStageDetailList_.get(index);
-    }
-    /**
-     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetailOrBuilder getPlotStageDetailListOrBuilder(
-        int index) {
-      return plotStageDetailList_.get(index);
-    }
-
-    public static final int TRAINING_DUNGEON_PROGRESS_DETAIL_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail> trainingDungeonProgressDetailList_;
-    /**
-     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail> getTrainingDungeonProgressDetailListList() {
-      return trainingDungeonProgressDetailList_;
-    }
-    /**
-     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetailOrBuilder> 
-        getTrainingDungeonProgressDetailListOrBuilderList() {
-      return trainingDungeonProgressDetailList_;
-    }
-    /**
-     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
-     */
-    @java.lang.Override
-    public int getTrainingDungeonProgressDetailListCount() {
-      return trainingDungeonProgressDetailList_.size();
-    }
-    /**
-     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail getTrainingDungeonProgressDetailList(int index) {
-      return trainingDungeonProgressDetailList_.get(index);
-    }
-    /**
-     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetailOrBuilder getTrainingDungeonProgressDetailListOrBuilder(
-        int index) {
-      return trainingDungeonProgressDetailList_.get(index);
     }
 
     public static final int FUNGUS_DETAIL_LIST_FIELD_NUMBER = 1;
@@ -480,6 +267,219 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       return fungusDetailList_.get(index);
     }
 
+    public static final int NFCINMCGJNJ_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList nFCINMCGJNJ_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
+     * @return A list containing the nFCINMCGJNJ.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getNFCINMCGJNJList() {
+      return nFCINMCGJNJ_;
+    }
+    /**
+     * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
+     * @return The count of nFCINMCGJNJ.
+     */
+    public int getNFCINMCGJNJCount() {
+      return nFCINMCGJNJ_.size();
+    }
+    /**
+     * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
+     * @param index The index of the element to return.
+     * @return The nFCINMCGJNJ at the given index.
+     */
+    public int getNFCINMCGJNJ(int index) {
+      return nFCINMCGJNJ_.getInt(index);
+    }
+    private int nFCINMCGJNJMemoizedSerializedSize = -1;
+
+    public static final int GPJIOPOMABF_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList gPJIOPOMABF_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+     * @return A list containing the gPJIOPOMABF.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getGPJIOPOMABFList() {
+      return gPJIOPOMABF_;
+    }
+    /**
+     * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+     * @return The count of gPJIOPOMABF.
+     */
+    public int getGPJIOPOMABFCount() {
+      return gPJIOPOMABF_.size();
+    }
+    /**
+     * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+     * @param index The index of the element to return.
+     * @return The gPJIOPOMABF at the given index.
+     */
+    public int getGPJIOPOMABF(int index) {
+      return gPJIOPOMABF_.getInt(index);
+    }
+    private int gPJIOPOMABFMemoizedSerializedSize = -1;
+
+    public static final int PLOT_STAGE_DETAIL_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail> plotStageDetailList_;
+    /**
+     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail> getPlotStageDetailListList() {
+      return plotStageDetailList_;
+    }
+    /**
+     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetailOrBuilder> 
+        getPlotStageDetailListOrBuilderList() {
+      return plotStageDetailList_;
+    }
+    /**
+     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
+     */
+    @java.lang.Override
+    public int getPlotStageDetailListCount() {
+      return plotStageDetailList_.size();
+    }
+    /**
+     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail getPlotStageDetailList(int index) {
+      return plotStageDetailList_.get(index);
+    }
+    /**
+     * <code>repeated .FungusPlotStageDetail plot_stage_detail_list = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetailOrBuilder getPlotStageDetailListOrBuilder(
+        int index) {
+      return plotStageDetailList_.get(index);
+    }
+
+    public static final int TRAINING_DUNGEON_DETAIL_LIST_FIELD_NUMBER = 6;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> trainingDungeonDetailList_;
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> getTrainingDungeonDetailListList() {
+      return trainingDungeonDetailList_;
+    }
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> 
+        getTrainingDungeonDetailListOrBuilderList() {
+      return trainingDungeonDetailList_;
+    }
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    @java.lang.Override
+    public int getTrainingDungeonDetailListCount() {
+      return trainingDungeonDetailList_.size();
+    }
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail getTrainingDungeonDetailList(int index) {
+      return trainingDungeonDetailList_.get(index);
+    }
+    /**
+     * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder getTrainingDungeonDetailListOrBuilder(
+        int index) {
+      return trainingDungeonDetailList_.get(index);
+    }
+
+    public static final int TRAINING_DUNGEON_PROGRESS_DETAIL_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail> trainingDungeonProgressDetailList_;
+    /**
+     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail> getTrainingDungeonProgressDetailListList() {
+      return trainingDungeonProgressDetailList_;
+    }
+    /**
+     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetailOrBuilder> 
+        getTrainingDungeonProgressDetailListOrBuilderList() {
+      return trainingDungeonProgressDetailList_;
+    }
+    /**
+     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
+     */
+    @java.lang.Override
+    public int getTrainingDungeonProgressDetailListCount() {
+      return trainingDungeonProgressDetailList_.size();
+    }
+    /**
+     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail getTrainingDungeonProgressDetailList(int index) {
+      return trainingDungeonProgressDetailList_.get(index);
+    }
+    /**
+     * <code>repeated .FungusTrainingProgressDetail training_dungeon_progress_detail_list = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetailOrBuilder getTrainingDungeonProgressDetailListOrBuilder(
+        int index) {
+      return trainingDungeonProgressDetailList_.get(index);
+    }
+
+    public static final int MNAOLKDCEIP_FIELD_NUMBER = 8;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList mNAOLKDCEIP_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+     * @return A list containing the mNAOLKDCEIP.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getMNAOLKDCEIPList() {
+      return mNAOLKDCEIP_;
+    }
+    /**
+     * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+     * @return The count of mNAOLKDCEIP.
+     */
+    public int getMNAOLKDCEIPCount() {
+      return mNAOLKDCEIP_.size();
+    }
+    /**
+     * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+     * @param index The index of the element to return.
+     * @return The mNAOLKDCEIP at the given index.
+     */
+    public int getMNAOLKDCEIP(int index) {
+      return mNAOLKDCEIP_.getInt(index);
+    }
+    private int mNAOLKDCEIPMemoizedSerializedSize = -1;
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -498,6 +498,20 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       for (int i = 0; i < fungusDetailList_.size(); i++) {
         output.writeMessage(1, fungusDetailList_.get(i));
       }
+      if (getNFCINMCGJNJList().size() > 0) {
+        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(nFCINMCGJNJMemoizedSerializedSize);
+      }
+      for (int i = 0; i < nFCINMCGJNJ_.size(); i++) {
+        output.writeUInt32NoTag(nFCINMCGJNJ_.getInt(i));
+      }
+      if (getGPJIOPOMABFList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(gPJIOPOMABFMemoizedSerializedSize);
+      }
+      for (int i = 0; i < gPJIOPOMABF_.size(); i++) {
+        output.writeUInt32NoTag(gPJIOPOMABF_.getInt(i));
+      }
       for (int i = 0; i < plotStageDetailList_.size(); i++) {
         output.writeMessage(4, plotStageDetailList_.get(i));
       }
@@ -507,26 +521,12 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       for (int i = 0; i < trainingDungeonProgressDetailList_.size(); i++) {
         output.writeMessage(7, trainingDungeonProgressDetailList_.get(i));
       }
-      if (getCLAIGDOBHKLList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(cLAIGDOBHKLMemoizedSerializedSize);
+      if (getMNAOLKDCEIPList().size() > 0) {
+        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(mNAOLKDCEIPMemoizedSerializedSize);
       }
-      for (int i = 0; i < cLAIGDOBHKL_.size(); i++) {
-        output.writeUInt32NoTag(cLAIGDOBHKL_.getInt(i));
-      }
-      if (getOBINCBHLGCDList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(oBINCBHLGCDMemoizedSerializedSize);
-      }
-      for (int i = 0; i < oBINCBHLGCD_.size(); i++) {
-        output.writeUInt32NoTag(oBINCBHLGCD_.getInt(i));
-      }
-      if (getKPNKIKPCPPMList().size() > 0) {
-        output.writeUInt32NoTag(160018);
-        output.writeUInt32NoTag(kPNKIKPCPPMMemoizedSerializedSize);
-      }
-      for (int i = 0; i < kPNKIKPCPPM_.size(); i++) {
-        output.writeUInt32NoTag(kPNKIKPCPPM_.getInt(i));
+      for (int i = 0; i < mNAOLKDCEIP_.size(); i++) {
+        output.writeUInt32NoTag(mNAOLKDCEIP_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -541,6 +541,34 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < nFCINMCGJNJ_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(nFCINMCGJNJ_.getInt(i));
+        }
+        size += dataSize;
+        if (!getNFCINMCGJNJList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        nFCINMCGJNJMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < gPJIOPOMABF_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(gPJIOPOMABF_.getInt(i));
+        }
+        size += dataSize;
+        if (!getGPJIOPOMABFList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        gPJIOPOMABFMemoizedSerializedSize = dataSize;
+      }
 
           {
             final int count = plotStageDetailList_.size();
@@ -570,45 +598,17 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
           }
       {
         int dataSize = 0;
-        for (int i = 0; i < cLAIGDOBHKL_.size(); i++) {
+        for (int i = 0; i < mNAOLKDCEIP_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(cLAIGDOBHKL_.getInt(i));
+            .computeUInt32SizeNoTag(mNAOLKDCEIP_.getInt(i));
         }
         size += dataSize;
-        if (!getCLAIGDOBHKLList().isEmpty()) {
-          size += 3;
+        if (!getMNAOLKDCEIPList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        cLAIGDOBHKLMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < oBINCBHLGCD_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(oBINCBHLGCD_.getInt(i));
-        }
-        size += dataSize;
-        if (!getOBINCBHLGCDList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        oBINCBHLGCDMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < kPNKIKPCPPM_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(kPNKIKPCPPM_.getInt(i));
-        }
-        size += dataSize;
-        if (!getKPNKIKPCPPMList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        kPNKIKPCPPMMemoizedSerializedSize = dataSize;
+        mNAOLKDCEIPMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -634,20 +634,20 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.FungusFighterDetailInfoOuterClass.FungusFighterDetailInfo other = (emu.grasscutter.net.proto.FungusFighterDetailInfoOuterClass.FungusFighterDetailInfo) obj;
 
-      if (!getCLAIGDOBHKLList()
-          .equals(other.getCLAIGDOBHKLList())) return false;
-      if (!getOBINCBHLGCDList()
-          .equals(other.getOBINCBHLGCDList())) return false;
-      if (!getTrainingDungeonDetailListList()
-          .equals(other.getTrainingDungeonDetailListList())) return false;
-      if (!getKPNKIKPCPPMList()
-          .equals(other.getKPNKIKPCPPMList())) return false;
-      if (!getPlotStageDetailListList()
-          .equals(other.getPlotStageDetailListList())) return false;
-      if (!getTrainingDungeonProgressDetailListList()
-          .equals(other.getTrainingDungeonProgressDetailListList())) return false;
       if (!getFungusDetailListList()
           .equals(other.getFungusDetailListList())) return false;
+      if (!getNFCINMCGJNJList()
+          .equals(other.getNFCINMCGJNJList())) return false;
+      if (!getGPJIOPOMABFList()
+          .equals(other.getGPJIOPOMABFList())) return false;
+      if (!getPlotStageDetailListList()
+          .equals(other.getPlotStageDetailListList())) return false;
+      if (!getTrainingDungeonDetailListList()
+          .equals(other.getTrainingDungeonDetailListList())) return false;
+      if (!getTrainingDungeonProgressDetailListList()
+          .equals(other.getTrainingDungeonProgressDetailListList())) return false;
+      if (!getMNAOLKDCEIPList()
+          .equals(other.getMNAOLKDCEIPList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -659,33 +659,33 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getCLAIGDOBHKLCount() > 0) {
-        hash = (37 * hash) + CLAIGDOBHKL_FIELD_NUMBER;
-        hash = (53 * hash) + getCLAIGDOBHKLList().hashCode();
+      if (getFungusDetailListCount() > 0) {
+        hash = (37 * hash) + FUNGUS_DETAIL_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getFungusDetailListList().hashCode();
       }
-      if (getOBINCBHLGCDCount() > 0) {
-        hash = (37 * hash) + OBINCBHLGCD_FIELD_NUMBER;
-        hash = (53 * hash) + getOBINCBHLGCDList().hashCode();
+      if (getNFCINMCGJNJCount() > 0) {
+        hash = (37 * hash) + NFCINMCGJNJ_FIELD_NUMBER;
+        hash = (53 * hash) + getNFCINMCGJNJList().hashCode();
       }
-      if (getTrainingDungeonDetailListCount() > 0) {
-        hash = (37 * hash) + TRAINING_DUNGEON_DETAIL_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTrainingDungeonDetailListList().hashCode();
-      }
-      if (getKPNKIKPCPPMCount() > 0) {
-        hash = (37 * hash) + KPNKIKPCPPM_FIELD_NUMBER;
-        hash = (53 * hash) + getKPNKIKPCPPMList().hashCode();
+      if (getGPJIOPOMABFCount() > 0) {
+        hash = (37 * hash) + GPJIOPOMABF_FIELD_NUMBER;
+        hash = (53 * hash) + getGPJIOPOMABFList().hashCode();
       }
       if (getPlotStageDetailListCount() > 0) {
         hash = (37 * hash) + PLOT_STAGE_DETAIL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getPlotStageDetailListList().hashCode();
       }
+      if (getTrainingDungeonDetailListCount() > 0) {
+        hash = (37 * hash) + TRAINING_DUNGEON_DETAIL_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTrainingDungeonDetailListList().hashCode();
+      }
       if (getTrainingDungeonProgressDetailListCount() > 0) {
         hash = (37 * hash) + TRAINING_DUNGEON_PROGRESS_DETAIL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getTrainingDungeonProgressDetailListList().hashCode();
       }
-      if (getFungusDetailListCount() > 0) {
-        hash = (37 * hash) + FUNGUS_DETAIL_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getFungusDetailListList().hashCode();
+      if (getMNAOLKDCEIPCount() > 0) {
+        hash = (37 * hash) + MNAOLKDCEIP_FIELD_NUMBER;
+        hash = (53 * hash) + getMNAOLKDCEIPList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -818,21 +818,27 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cLAIGDOBHKL_ = emptyIntList();
-        oBINCBHLGCD_ = emptyIntList();
-        if (trainingDungeonDetailListBuilder_ == null) {
-          trainingDungeonDetailList_ = java.util.Collections.emptyList();
+        if (fungusDetailListBuilder_ == null) {
+          fungusDetailList_ = java.util.Collections.emptyList();
         } else {
-          trainingDungeonDetailList_ = null;
-          trainingDungeonDetailListBuilder_.clear();
+          fungusDetailList_ = null;
+          fungusDetailListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        kPNKIKPCPPM_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
+        nFCINMCGJNJ_ = emptyIntList();
+        gPJIOPOMABF_ = emptyIntList();
         if (plotStageDetailListBuilder_ == null) {
           plotStageDetailList_ = java.util.Collections.emptyList();
         } else {
           plotStageDetailList_ = null;
           plotStageDetailListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        if (trainingDungeonDetailListBuilder_ == null) {
+          trainingDungeonDetailList_ = java.util.Collections.emptyList();
+        } else {
+          trainingDungeonDetailList_ = null;
+          trainingDungeonDetailListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000010);
         if (trainingDungeonProgressDetailListBuilder_ == null) {
@@ -842,13 +848,7 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
           trainingDungeonProgressDetailListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000020);
-        if (fungusDetailListBuilder_ == null) {
-          fungusDetailList_ = java.util.Collections.emptyList();
-        } else {
-          fungusDetailList_ = null;
-          fungusDetailListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000040);
+        mNAOLKDCEIP_ = emptyIntList();
         return this;
       }
 
@@ -882,23 +882,32 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.FungusFighterDetailInfoOuterClass.FungusFighterDetailInfo result) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
-            trainingDungeonDetailList_ = java.util.Collections.unmodifiableList(trainingDungeonDetailList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+        if (fungusDetailListBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0)) {
+            fungusDetailList_ = java.util.Collections.unmodifiableList(fungusDetailList_);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.trainingDungeonDetailList_ = trainingDungeonDetailList_;
+          result.fungusDetailList_ = fungusDetailList_;
         } else {
-          result.trainingDungeonDetailList_ = trainingDungeonDetailListBuilder_.build();
+          result.fungusDetailList_ = fungusDetailListBuilder_.build();
         }
         if (plotStageDetailListBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             plotStageDetailList_ = java.util.Collections.unmodifiableList(plotStageDetailList_);
-            bitField0_ = (bitField0_ & ~0x00000010);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.plotStageDetailList_ = plotStageDetailList_;
         } else {
           result.plotStageDetailList_ = plotStageDetailListBuilder_.build();
+        }
+        if (trainingDungeonDetailListBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0)) {
+            trainingDungeonDetailList_ = java.util.Collections.unmodifiableList(trainingDungeonDetailList_);
+            bitField0_ = (bitField0_ & ~0x00000010);
+          }
+          result.trainingDungeonDetailList_ = trainingDungeonDetailList_;
+        } else {
+          result.trainingDungeonDetailList_ = trainingDungeonDetailListBuilder_.build();
         }
         if (trainingDungeonProgressDetailListBuilder_ == null) {
           if (((bitField0_ & 0x00000020) != 0)) {
@@ -909,30 +918,21 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
         } else {
           result.trainingDungeonProgressDetailList_ = trainingDungeonProgressDetailListBuilder_.build();
         }
-        if (fungusDetailListBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0)) {
-            fungusDetailList_ = java.util.Collections.unmodifiableList(fungusDetailList_);
-            bitField0_ = (bitField0_ & ~0x00000040);
-          }
-          result.fungusDetailList_ = fungusDetailList_;
-        } else {
-          result.fungusDetailList_ = fungusDetailListBuilder_.build();
-        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.FungusFighterDetailInfoOuterClass.FungusFighterDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          cLAIGDOBHKL_.makeImmutable();
-          result.cLAIGDOBHKL_ = cLAIGDOBHKL_;
-        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          oBINCBHLGCD_.makeImmutable();
-          result.oBINCBHLGCD_ = oBINCBHLGCD_;
+          nFCINMCGJNJ_.makeImmutable();
+          result.nFCINMCGJNJ_ = nFCINMCGJNJ_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          kPNKIKPCPPM_.makeImmutable();
-          result.kPNKIKPCPPM_ = kPNKIKPCPPM_;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          gPJIOPOMABF_.makeImmutable();
+          result.gPJIOPOMABF_ = gPJIOPOMABF_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          mNAOLKDCEIP_.makeImmutable();
+          result.mNAOLKDCEIP_ = mNAOLKDCEIP_;
         }
       }
 
@@ -948,62 +948,51 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FungusFighterDetailInfoOuterClass.FungusFighterDetailInfo other) {
         if (other == emu.grasscutter.net.proto.FungusFighterDetailInfoOuterClass.FungusFighterDetailInfo.getDefaultInstance()) return this;
-        if (!other.cLAIGDOBHKL_.isEmpty()) {
-          if (cLAIGDOBHKL_.isEmpty()) {
-            cLAIGDOBHKL_ = other.cLAIGDOBHKL_;
-            cLAIGDOBHKL_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureCLAIGDOBHKLIsMutable();
-            cLAIGDOBHKL_.addAll(other.cLAIGDOBHKL_);
-          }
-          onChanged();
-        }
-        if (!other.oBINCBHLGCD_.isEmpty()) {
-          if (oBINCBHLGCD_.isEmpty()) {
-            oBINCBHLGCD_ = other.oBINCBHLGCD_;
-            oBINCBHLGCD_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureOBINCBHLGCDIsMutable();
-            oBINCBHLGCD_.addAll(other.oBINCBHLGCD_);
-          }
-          onChanged();
-        }
-        if (trainingDungeonDetailListBuilder_ == null) {
-          if (!other.trainingDungeonDetailList_.isEmpty()) {
-            if (trainingDungeonDetailList_.isEmpty()) {
-              trainingDungeonDetailList_ = other.trainingDungeonDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+        if (fungusDetailListBuilder_ == null) {
+          if (!other.fungusDetailList_.isEmpty()) {
+            if (fungusDetailList_.isEmpty()) {
+              fungusDetailList_ = other.fungusDetailList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureTrainingDungeonDetailListIsMutable();
-              trainingDungeonDetailList_.addAll(other.trainingDungeonDetailList_);
+              ensureFungusDetailListIsMutable();
+              fungusDetailList_.addAll(other.fungusDetailList_);
             }
             onChanged();
           }
         } else {
-          if (!other.trainingDungeonDetailList_.isEmpty()) {
-            if (trainingDungeonDetailListBuilder_.isEmpty()) {
-              trainingDungeonDetailListBuilder_.dispose();
-              trainingDungeonDetailListBuilder_ = null;
-              trainingDungeonDetailList_ = other.trainingDungeonDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
-              trainingDungeonDetailListBuilder_ = 
+          if (!other.fungusDetailList_.isEmpty()) {
+            if (fungusDetailListBuilder_.isEmpty()) {
+              fungusDetailListBuilder_.dispose();
+              fungusDetailListBuilder_ = null;
+              fungusDetailList_ = other.fungusDetailList_;
+              bitField0_ = (bitField0_ & ~0x00000001);
+              fungusDetailListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetTrainingDungeonDetailListFieldBuilder() : null;
+                   internalGetFungusDetailListFieldBuilder() : null;
             } else {
-              trainingDungeonDetailListBuilder_.addAllMessages(other.trainingDungeonDetailList_);
+              fungusDetailListBuilder_.addAllMessages(other.fungusDetailList_);
             }
           }
         }
-        if (!other.kPNKIKPCPPM_.isEmpty()) {
-          if (kPNKIKPCPPM_.isEmpty()) {
-            kPNKIKPCPPM_ = other.kPNKIKPCPPM_;
-            kPNKIKPCPPM_.makeImmutable();
-            bitField0_ |= 0x00000008;
+        if (!other.nFCINMCGJNJ_.isEmpty()) {
+          if (nFCINMCGJNJ_.isEmpty()) {
+            nFCINMCGJNJ_ = other.nFCINMCGJNJ_;
+            nFCINMCGJNJ_.makeImmutable();
+            bitField0_ |= 0x00000002;
           } else {
-            ensureKPNKIKPCPPMIsMutable();
-            kPNKIKPCPPM_.addAll(other.kPNKIKPCPPM_);
+            ensureNFCINMCGJNJIsMutable();
+            nFCINMCGJNJ_.addAll(other.nFCINMCGJNJ_);
+          }
+          onChanged();
+        }
+        if (!other.gPJIOPOMABF_.isEmpty()) {
+          if (gPJIOPOMABF_.isEmpty()) {
+            gPJIOPOMABF_ = other.gPJIOPOMABF_;
+            gPJIOPOMABF_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureGPJIOPOMABFIsMutable();
+            gPJIOPOMABF_.addAll(other.gPJIOPOMABF_);
           }
           onChanged();
         }
@@ -1011,7 +1000,7 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
           if (!other.plotStageDetailList_.isEmpty()) {
             if (plotStageDetailList_.isEmpty()) {
               plotStageDetailList_ = other.plotStageDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensurePlotStageDetailListIsMutable();
               plotStageDetailList_.addAll(other.plotStageDetailList_);
@@ -1024,12 +1013,38 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
               plotStageDetailListBuilder_.dispose();
               plotStageDetailListBuilder_ = null;
               plotStageDetailList_ = other.plotStageDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
+              bitField0_ = (bitField0_ & ~0x00000008);
               plotStageDetailListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetPlotStageDetailListFieldBuilder() : null;
             } else {
               plotStageDetailListBuilder_.addAllMessages(other.plotStageDetailList_);
+            }
+          }
+        }
+        if (trainingDungeonDetailListBuilder_ == null) {
+          if (!other.trainingDungeonDetailList_.isEmpty()) {
+            if (trainingDungeonDetailList_.isEmpty()) {
+              trainingDungeonDetailList_ = other.trainingDungeonDetailList_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+            } else {
+              ensureTrainingDungeonDetailListIsMutable();
+              trainingDungeonDetailList_.addAll(other.trainingDungeonDetailList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.trainingDungeonDetailList_.isEmpty()) {
+            if (trainingDungeonDetailListBuilder_.isEmpty()) {
+              trainingDungeonDetailListBuilder_.dispose();
+              trainingDungeonDetailListBuilder_ = null;
+              trainingDungeonDetailList_ = other.trainingDungeonDetailList_;
+              bitField0_ = (bitField0_ & ~0x00000010);
+              trainingDungeonDetailListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetTrainingDungeonDetailListFieldBuilder() : null;
+            } else {
+              trainingDungeonDetailListBuilder_.addAllMessages(other.trainingDungeonDetailList_);
             }
           }
         }
@@ -1059,31 +1074,16 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
             }
           }
         }
-        if (fungusDetailListBuilder_ == null) {
-          if (!other.fungusDetailList_.isEmpty()) {
-            if (fungusDetailList_.isEmpty()) {
-              fungusDetailList_ = other.fungusDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
-            } else {
-              ensureFungusDetailListIsMutable();
-              fungusDetailList_.addAll(other.fungusDetailList_);
-            }
-            onChanged();
+        if (!other.mNAOLKDCEIP_.isEmpty()) {
+          if (mNAOLKDCEIP_.isEmpty()) {
+            mNAOLKDCEIP_ = other.mNAOLKDCEIP_;
+            mNAOLKDCEIP_.makeImmutable();
+            bitField0_ |= 0x00000040;
+          } else {
+            ensureMNAOLKDCEIPIsMutable();
+            mNAOLKDCEIP_.addAll(other.mNAOLKDCEIP_);
           }
-        } else {
-          if (!other.fungusDetailList_.isEmpty()) {
-            if (fungusDetailListBuilder_.isEmpty()) {
-              fungusDetailListBuilder_.dispose();
-              fungusDetailListBuilder_ = null;
-              fungusDetailList_ = other.fungusDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000040);
-              fungusDetailListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetFungusDetailListFieldBuilder() : null;
-            } else {
-              fungusDetailListBuilder_.addAllMessages(other.fungusDetailList_);
-            }
-          }
+          onChanged();
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1122,6 +1122,38 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
                 }
                 break;
               } // case 10
+              case 16: {
+                int v = input.readUInt32();
+                ensureNFCINMCGJNJIsMutable();
+                nFCINMCGJNJ_.addInt(v);
+                break;
+              } // case 16
+              case 18: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureNFCINMCGJNJIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  nFCINMCGJNJ_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 18
+              case 24: {
+                int v = input.readUInt32();
+                ensureGPJIOPOMABFIsMutable();
+                gPJIOPOMABF_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureGPJIOPOMABFIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  gPJIOPOMABF_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
               case 34: {
                 emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail m =
                     input.readMessage(
@@ -1161,54 +1193,22 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
                 }
                 break;
               } // case 58
-              case 160000: {
+              case 64: {
                 int v = input.readUInt32();
-                ensureCLAIGDOBHKLIsMutable();
-                cLAIGDOBHKL_.addInt(v);
+                ensureMNAOLKDCEIPIsMutable();
+                mNAOLKDCEIP_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureCLAIGDOBHKLIsMutable();
+                ensureMNAOLKDCEIPIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  cLAIGDOBHKL_.addInt(input.readUInt32());
+                  mNAOLKDCEIP_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureOBINCBHLGCDIsMutable();
-                oBINCBHLGCD_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureOBINCBHLGCDIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  oBINCBHLGCD_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
-              case 160016: {
-                int v = input.readUInt32();
-                ensureKPNKIKPCPPMIsMutable();
-                kPNKIKPCPPM_.addInt(v);
-                break;
-              } // case 160016
-              case 160018: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureKPNKIKPCPPMIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  kPNKIKPCPPM_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160018
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1226,488 +1226,404 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList cLAIGDOBHKL_ = emptyIntList();
-      private void ensureCLAIGDOBHKLIsMutable() {
-        if (!cLAIGDOBHKL_.isModifiable()) {
-          cLAIGDOBHKL_ = makeMutableCopy(cLAIGDOBHKL_);
+      private java.util.List<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail> fungusDetailList_ =
+        java.util.Collections.emptyList();
+      private void ensureFungusDetailListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          fungusDetailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail>(fungusDetailList_);
+          bitField0_ |= 0x00000001;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder> fungusDetailListBuilder_;
+
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail> getFungusDetailListList() {
+        if (fungusDetailListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(fungusDetailList_);
+        } else {
+          return fungusDetailListBuilder_.getMessageList();
         }
-        bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-       * @return A list containing the cLAIGDOBHKL.
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public int getFungusDetailListCount() {
+        if (fungusDetailListBuilder_ == null) {
+          return fungusDetailList_.size();
+        } else {
+          return fungusDetailListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail getFungusDetailList(int index) {
+        if (fungusDetailListBuilder_ == null) {
+          return fungusDetailList_.get(index);
+        } else {
+          return fungusDetailListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public Builder setFungusDetailList(
+          int index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail value) {
+        if (fungusDetailListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFungusDetailListIsMutable();
+          fungusDetailList_.set(index, value);
+          onChanged();
+        } else {
+          fungusDetailListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public Builder setFungusDetailList(
+          int index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder builderForValue) {
+        if (fungusDetailListBuilder_ == null) {
+          ensureFungusDetailListIsMutable();
+          fungusDetailList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          fungusDetailListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public Builder addFungusDetailList(emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail value) {
+        if (fungusDetailListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFungusDetailListIsMutable();
+          fungusDetailList_.add(value);
+          onChanged();
+        } else {
+          fungusDetailListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public Builder addFungusDetailList(
+          int index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail value) {
+        if (fungusDetailListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFungusDetailListIsMutable();
+          fungusDetailList_.add(index, value);
+          onChanged();
+        } else {
+          fungusDetailListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public Builder addFungusDetailList(
+          emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder builderForValue) {
+        if (fungusDetailListBuilder_ == null) {
+          ensureFungusDetailListIsMutable();
+          fungusDetailList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          fungusDetailListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public Builder addFungusDetailList(
+          int index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder builderForValue) {
+        if (fungusDetailListBuilder_ == null) {
+          ensureFungusDetailListIsMutable();
+          fungusDetailList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          fungusDetailListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public Builder addAllFungusDetailList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail> values) {
+        if (fungusDetailListBuilder_ == null) {
+          ensureFungusDetailListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, fungusDetailList_);
+          onChanged();
+        } else {
+          fungusDetailListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public Builder clearFungusDetailList() {
+        if (fungusDetailListBuilder_ == null) {
+          fungusDetailList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          fungusDetailListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public Builder removeFungusDetailList(int index) {
+        if (fungusDetailListBuilder_ == null) {
+          ensureFungusDetailListIsMutable();
+          fungusDetailList_.remove(index);
+          onChanged();
+        } else {
+          fungusDetailListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder getFungusDetailListBuilder(
+          int index) {
+        return internalGetFungusDetailListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder getFungusDetailListOrBuilder(
+          int index) {
+        if (fungusDetailListBuilder_ == null) {
+          return fungusDetailList_.get(index);  } else {
+          return fungusDetailListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder> 
+           getFungusDetailListOrBuilderList() {
+        if (fungusDetailListBuilder_ != null) {
+          return fungusDetailListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(fungusDetailList_);
+        }
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder addFungusDetailListBuilder() {
+        return internalGetFungusDetailListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder addFungusDetailListBuilder(
+          int index) {
+        return internalGetFungusDetailListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder> 
+           getFungusDetailListBuilderList() {
+        return internalGetFungusDetailListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder> 
+          internalGetFungusDetailListFieldBuilder() {
+        if (fungusDetailListBuilder_ == null) {
+          fungusDetailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder>(
+                  fungusDetailList_,
+                  ((bitField0_ & 0x00000001) != 0),
+                  getParentForChildren(),
+                  isClean());
+          fungusDetailList_ = null;
+        }
+        return fungusDetailListBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList nFCINMCGJNJ_ = emptyIntList();
+      private void ensureNFCINMCGJNJIsMutable() {
+        if (!nFCINMCGJNJ_.isModifiable()) {
+          nFCINMCGJNJ_ = makeMutableCopy(nFCINMCGJNJ_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
+       * @return A list containing the nFCINMCGJNJ.
        */
       public java.util.List<java.lang.Integer>
-          getCLAIGDOBHKLList() {
-        cLAIGDOBHKL_.makeImmutable();
-        return cLAIGDOBHKL_;
+          getNFCINMCGJNJList() {
+        nFCINMCGJNJ_.makeImmutable();
+        return nFCINMCGJNJ_;
       }
       /**
-       * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-       * @return The count of cLAIGDOBHKL.
+       * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
+       * @return The count of nFCINMCGJNJ.
        */
-      public int getCLAIGDOBHKLCount() {
-        return cLAIGDOBHKL_.size();
+      public int getNFCINMCGJNJCount() {
+        return nFCINMCGJNJ_.size();
       }
       /**
-       * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
+       * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
        * @param index The index of the element to return.
-       * @return The cLAIGDOBHKL at the given index.
+       * @return The nFCINMCGJNJ at the given index.
        */
-      public int getCLAIGDOBHKL(int index) {
-        return cLAIGDOBHKL_.getInt(index);
+      public int getNFCINMCGJNJ(int index) {
+        return nFCINMCGJNJ_.getInt(index);
       }
       /**
-       * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
+       * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
        * @param index The index to set the value at.
-       * @param value The cLAIGDOBHKL to set.
+       * @param value The nFCINMCGJNJ to set.
        * @return This builder for chaining.
        */
-      public Builder setCLAIGDOBHKL(
+      public Builder setNFCINMCGJNJ(
           int index, int value) {
 
-        ensureCLAIGDOBHKLIsMutable();
-        cLAIGDOBHKL_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        ensureNFCINMCGJNJIsMutable();
+        nFCINMCGJNJ_.setInt(index, value);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-       * @param value The cLAIGDOBHKL to add.
+       * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
+       * @param value The nFCINMCGJNJ to add.
        * @return This builder for chaining.
        */
-      public Builder addCLAIGDOBHKL(int value) {
+      public Builder addNFCINMCGJNJ(int value) {
 
-        ensureCLAIGDOBHKLIsMutable();
-        cLAIGDOBHKL_.addInt(value);
-        bitField0_ |= 0x00000001;
+        ensureNFCINMCGJNJIsMutable();
+        nFCINMCGJNJ_.addInt(value);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-       * @param values The cLAIGDOBHKL to add.
+       * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
+       * @param values The nFCINMCGJNJ to add.
        * @return This builder for chaining.
        */
-      public Builder addAllCLAIGDOBHKL(
+      public Builder addAllNFCINMCGJNJ(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureCLAIGDOBHKLIsMutable();
+        ensureNFCINMCGJNJIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, cLAIGDOBHKL_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 CLAIGDOBHKL = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCLAIGDOBHKL() {
-        cLAIGDOBHKL_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList oBINCBHLGCD_ = emptyIntList();
-      private void ensureOBINCBHLGCDIsMutable() {
-        if (!oBINCBHLGCD_.isModifiable()) {
-          oBINCBHLGCD_ = makeMutableCopy(oBINCBHLGCD_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-       * @return A list containing the oBINCBHLGCD.
-       */
-      public java.util.List<java.lang.Integer>
-          getOBINCBHLGCDList() {
-        oBINCBHLGCD_.makeImmutable();
-        return oBINCBHLGCD_;
-      }
-      /**
-       * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-       * @return The count of oBINCBHLGCD.
-       */
-      public int getOBINCBHLGCDCount() {
-        return oBINCBHLGCD_.size();
-      }
-      /**
-       * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The oBINCBHLGCD at the given index.
-       */
-      public int getOBINCBHLGCD(int index) {
-        return oBINCBHLGCD_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The oBINCBHLGCD to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOBINCBHLGCD(
-          int index, int value) {
-
-        ensureOBINCBHLGCDIsMutable();
-        oBINCBHLGCD_.setInt(index, value);
+            values, nFCINMCGJNJ_);
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-       * @param value The oBINCBHLGCD to add.
+       * <code>repeated uint32 NFCINMCGJNJ = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder addOBINCBHLGCD(int value) {
-
-        ensureOBINCBHLGCDIsMutable();
-        oBINCBHLGCD_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-       * @param values The oBINCBHLGCD to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllOBINCBHLGCD(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureOBINCBHLGCDIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, oBINCBHLGCD_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 OBINCBHLGCD = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOBINCBHLGCD() {
-        oBINCBHLGCD_ = emptyIntList();
+      public Builder clearNFCINMCGJNJ() {
+        nFCINMCGJNJ_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> trainingDungeonDetailList_ =
-        java.util.Collections.emptyList();
-      private void ensureTrainingDungeonDetailListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          trainingDungeonDetailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail>(trainingDungeonDetailList_);
-          bitField0_ |= 0x00000004;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> trainingDungeonDetailListBuilder_;
-
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> getTrainingDungeonDetailListList() {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(trainingDungeonDetailList_);
-        } else {
-          return trainingDungeonDetailListBuilder_.getMessageList();
+      private com.google.protobuf.Internal.IntList gPJIOPOMABF_ = emptyIntList();
+      private void ensureGPJIOPOMABFIsMutable() {
+        if (!gPJIOPOMABF_.isModifiable()) {
+          gPJIOPOMABF_ = makeMutableCopy(gPJIOPOMABF_);
         }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public int getTrainingDungeonDetailListCount() {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          return trainingDungeonDetailList_.size();
-        } else {
-          return trainingDungeonDetailListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail getTrainingDungeonDetailList(int index) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          return trainingDungeonDetailList_.get(index);
-        } else {
-          return trainingDungeonDetailListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public Builder setTrainingDungeonDetailList(
-          int index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail value) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureTrainingDungeonDetailListIsMutable();
-          trainingDungeonDetailList_.set(index, value);
-          onChanged();
-        } else {
-          trainingDungeonDetailListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public Builder setTrainingDungeonDetailList(
-          int index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder builderForValue) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          ensureTrainingDungeonDetailListIsMutable();
-          trainingDungeonDetailList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          trainingDungeonDetailListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public Builder addTrainingDungeonDetailList(emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail value) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureTrainingDungeonDetailListIsMutable();
-          trainingDungeonDetailList_.add(value);
-          onChanged();
-        } else {
-          trainingDungeonDetailListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public Builder addTrainingDungeonDetailList(
-          int index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail value) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureTrainingDungeonDetailListIsMutable();
-          trainingDungeonDetailList_.add(index, value);
-          onChanged();
-        } else {
-          trainingDungeonDetailListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public Builder addTrainingDungeonDetailList(
-          emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder builderForValue) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          ensureTrainingDungeonDetailListIsMutable();
-          trainingDungeonDetailList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          trainingDungeonDetailListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public Builder addTrainingDungeonDetailList(
-          int index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder builderForValue) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          ensureTrainingDungeonDetailListIsMutable();
-          trainingDungeonDetailList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          trainingDungeonDetailListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public Builder addAllTrainingDungeonDetailList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> values) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          ensureTrainingDungeonDetailListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, trainingDungeonDetailList_);
-          onChanged();
-        } else {
-          trainingDungeonDetailListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public Builder clearTrainingDungeonDetailList() {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          trainingDungeonDetailList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-        } else {
-          trainingDungeonDetailListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public Builder removeTrainingDungeonDetailList(int index) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          ensureTrainingDungeonDetailListIsMutable();
-          trainingDungeonDetailList_.remove(index);
-          onChanged();
-        } else {
-          trainingDungeonDetailListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder getTrainingDungeonDetailListBuilder(
-          int index) {
-        return internalGetTrainingDungeonDetailListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder getTrainingDungeonDetailListOrBuilder(
-          int index) {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          return trainingDungeonDetailList_.get(index);  } else {
-          return trainingDungeonDetailListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> 
-           getTrainingDungeonDetailListOrBuilderList() {
-        if (trainingDungeonDetailListBuilder_ != null) {
-          return trainingDungeonDetailListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(trainingDungeonDetailList_);
-        }
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder addTrainingDungeonDetailListBuilder() {
-        return internalGetTrainingDungeonDetailListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder addTrainingDungeonDetailListBuilder(
-          int index) {
-        return internalGetTrainingDungeonDetailListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder> 
-           getTrainingDungeonDetailListBuilderList() {
-        return internalGetTrainingDungeonDetailListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> 
-          internalGetTrainingDungeonDetailListFieldBuilder() {
-        if (trainingDungeonDetailListBuilder_ == null) {
-          trainingDungeonDetailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder>(
-                  trainingDungeonDetailList_,
-                  ((bitField0_ & 0x00000004) != 0),
-                  getParentForChildren(),
-                  isClean());
-          trainingDungeonDetailList_ = null;
-        }
-        return trainingDungeonDetailListBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList kPNKIKPCPPM_ = emptyIntList();
-      private void ensureKPNKIKPCPPMIsMutable() {
-        if (!kPNKIKPCPPM_.isModifiable()) {
-          kPNKIKPCPPM_ = makeMutableCopy(kPNKIKPCPPM_);
-        }
-        bitField0_ |= 0x00000008;
-      }
-      /**
-       * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
-       * @return A list containing the kPNKIKPCPPM.
+       * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+       * @return A list containing the gPJIOPOMABF.
        */
       public java.util.List<java.lang.Integer>
-          getKPNKIKPCPPMList() {
-        kPNKIKPCPPM_.makeImmutable();
-        return kPNKIKPCPPM_;
+          getGPJIOPOMABFList() {
+        gPJIOPOMABF_.makeImmutable();
+        return gPJIOPOMABF_;
       }
       /**
-       * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
-       * @return The count of kPNKIKPCPPM.
+       * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+       * @return The count of gPJIOPOMABF.
        */
-      public int getKPNKIKPCPPMCount() {
-        return kPNKIKPCPPM_.size();
+      public int getGPJIOPOMABFCount() {
+        return gPJIOPOMABF_.size();
       }
       /**
-       * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
+       * <code>repeated uint32 GPJIOPOMABF = 3;</code>
        * @param index The index of the element to return.
-       * @return The kPNKIKPCPPM at the given index.
+       * @return The gPJIOPOMABF at the given index.
        */
-      public int getKPNKIKPCPPM(int index) {
-        return kPNKIKPCPPM_.getInt(index);
+      public int getGPJIOPOMABF(int index) {
+        return gPJIOPOMABF_.getInt(index);
       }
       /**
-       * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
+       * <code>repeated uint32 GPJIOPOMABF = 3;</code>
        * @param index The index to set the value at.
-       * @param value The kPNKIKPCPPM to set.
+       * @param value The gPJIOPOMABF to set.
        * @return This builder for chaining.
        */
-      public Builder setKPNKIKPCPPM(
+      public Builder setGPJIOPOMABF(
           int index, int value) {
 
-        ensureKPNKIKPCPPMIsMutable();
-        kPNKIKPCPPM_.setInt(index, value);
-        bitField0_ |= 0x00000008;
+        ensureGPJIOPOMABFIsMutable();
+        gPJIOPOMABF_.setInt(index, value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
-       * @param value The kPNKIKPCPPM to add.
+       * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+       * @param value The gPJIOPOMABF to add.
        * @return This builder for chaining.
        */
-      public Builder addKPNKIKPCPPM(int value) {
+      public Builder addGPJIOPOMABF(int value) {
 
-        ensureKPNKIKPCPPMIsMutable();
-        kPNKIKPCPPM_.addInt(value);
-        bitField0_ |= 0x00000008;
+        ensureGPJIOPOMABFIsMutable();
+        gPJIOPOMABF_.addInt(value);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
-       * @param values The kPNKIKPCPPM to add.
+       * <code>repeated uint32 GPJIOPOMABF = 3;</code>
+       * @param values The gPJIOPOMABF to add.
        * @return This builder for chaining.
        */
-      public Builder addAllKPNKIKPCPPM(
+      public Builder addAllGPJIOPOMABF(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureKPNKIKPCPPMIsMutable();
+        ensureGPJIOPOMABFIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, kPNKIKPCPPM_);
-        bitField0_ |= 0x00000008;
+            values, gPJIOPOMABF_);
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 KPNKIKPCPPM = 20002;</code>
+       * <code>repeated uint32 GPJIOPOMABF = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKPNKIKPCPPM() {
-        kPNKIKPCPPM_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
+      public Builder clearGPJIOPOMABF() {
+        gPJIOPOMABF_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -1715,9 +1631,9 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       private java.util.List<emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail> plotStageDetailList_ =
         java.util.Collections.emptyList();
       private void ensurePlotStageDetailListIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           plotStageDetailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail>(plotStageDetailList_);
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -1861,7 +1777,7 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       public Builder clearPlotStageDetailList() {
         if (plotStageDetailListBuilder_ == null) {
           plotStageDetailList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           plotStageDetailListBuilder_.clear();
@@ -1938,12 +1854,246 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
           plotStageDetailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail, emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetail.Builder, emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.FungusPlotStageDetailOrBuilder>(
                   plotStageDetailList_,
-                  ((bitField0_ & 0x00000010) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           plotStageDetailList_ = null;
         }
         return plotStageDetailListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> trainingDungeonDetailList_ =
+        java.util.Collections.emptyList();
+      private void ensureTrainingDungeonDetailListIsMutable() {
+        if (!((bitField0_ & 0x00000010) != 0)) {
+          trainingDungeonDetailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail>(trainingDungeonDetailList_);
+          bitField0_ |= 0x00000010;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> trainingDungeonDetailListBuilder_;
+
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> getTrainingDungeonDetailListList() {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(trainingDungeonDetailList_);
+        } else {
+          return trainingDungeonDetailListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public int getTrainingDungeonDetailListCount() {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          return trainingDungeonDetailList_.size();
+        } else {
+          return trainingDungeonDetailListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail getTrainingDungeonDetailList(int index) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          return trainingDungeonDetailList_.get(index);
+        } else {
+          return trainingDungeonDetailListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public Builder setTrainingDungeonDetailList(
+          int index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail value) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTrainingDungeonDetailListIsMutable();
+          trainingDungeonDetailList_.set(index, value);
+          onChanged();
+        } else {
+          trainingDungeonDetailListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public Builder setTrainingDungeonDetailList(
+          int index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder builderForValue) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          ensureTrainingDungeonDetailListIsMutable();
+          trainingDungeonDetailList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          trainingDungeonDetailListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public Builder addTrainingDungeonDetailList(emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail value) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTrainingDungeonDetailListIsMutable();
+          trainingDungeonDetailList_.add(value);
+          onChanged();
+        } else {
+          trainingDungeonDetailListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public Builder addTrainingDungeonDetailList(
+          int index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail value) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureTrainingDungeonDetailListIsMutable();
+          trainingDungeonDetailList_.add(index, value);
+          onChanged();
+        } else {
+          trainingDungeonDetailListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public Builder addTrainingDungeonDetailList(
+          emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder builderForValue) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          ensureTrainingDungeonDetailListIsMutable();
+          trainingDungeonDetailList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          trainingDungeonDetailListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public Builder addTrainingDungeonDetailList(
+          int index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder builderForValue) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          ensureTrainingDungeonDetailListIsMutable();
+          trainingDungeonDetailList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          trainingDungeonDetailListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public Builder addAllTrainingDungeonDetailList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail> values) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          ensureTrainingDungeonDetailListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, trainingDungeonDetailList_);
+          onChanged();
+        } else {
+          trainingDungeonDetailListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public Builder clearTrainingDungeonDetailList() {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          trainingDungeonDetailList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000010);
+          onChanged();
+        } else {
+          trainingDungeonDetailListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public Builder removeTrainingDungeonDetailList(int index) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          ensureTrainingDungeonDetailListIsMutable();
+          trainingDungeonDetailList_.remove(index);
+          onChanged();
+        } else {
+          trainingDungeonDetailListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder getTrainingDungeonDetailListBuilder(
+          int index) {
+        return internalGetTrainingDungeonDetailListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder getTrainingDungeonDetailListOrBuilder(
+          int index) {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          return trainingDungeonDetailList_.get(index);  } else {
+          return trainingDungeonDetailListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> 
+           getTrainingDungeonDetailListOrBuilderList() {
+        if (trainingDungeonDetailListBuilder_ != null) {
+          return trainingDungeonDetailListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(trainingDungeonDetailList_);
+        }
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder addTrainingDungeonDetailListBuilder() {
+        return internalGetTrainingDungeonDetailListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder addTrainingDungeonDetailListBuilder(
+          int index) {
+        return internalGetTrainingDungeonDetailListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .FungusTrainingDungeonDetail training_dungeon_detail_list = 6;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder> 
+           getTrainingDungeonDetailListBuilderList() {
+        return internalGetTrainingDungeonDetailListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder> 
+          internalGetTrainingDungeonDetailListFieldBuilder() {
+        if (trainingDungeonDetailListBuilder_ == null) {
+          trainingDungeonDetailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetailOrBuilder>(
+                  trainingDungeonDetailList_,
+                  ((bitField0_ & 0x00000010) != 0),
+                  getParentForChildren(),
+                  isClean());
+          trainingDungeonDetailList_ = null;
+        }
+        return trainingDungeonDetailListBuilder_;
       }
 
       private java.util.List<emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail> trainingDungeonProgressDetailList_ =
@@ -2180,238 +2330,88 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
         return trainingDungeonProgressDetailListBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail> fungusDetailList_ =
-        java.util.Collections.emptyList();
-      private void ensureFungusDetailListIsMutable() {
-        if (!((bitField0_ & 0x00000040) != 0)) {
-          fungusDetailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail>(fungusDetailList_);
-          bitField0_ |= 0x00000040;
-         }
+      private com.google.protobuf.Internal.IntList mNAOLKDCEIP_ = emptyIntList();
+      private void ensureMNAOLKDCEIPIsMutable() {
+        if (!mNAOLKDCEIP_.isModifiable()) {
+          mNAOLKDCEIP_ = makeMutableCopy(mNAOLKDCEIP_);
+        }
+        bitField0_ |= 0x00000040;
       }
+      /**
+       * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+       * @return A list containing the mNAOLKDCEIP.
+       */
+      public java.util.List<java.lang.Integer>
+          getMNAOLKDCEIPList() {
+        mNAOLKDCEIP_.makeImmutable();
+        return mNAOLKDCEIP_;
+      }
+      /**
+       * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+       * @return The count of mNAOLKDCEIP.
+       */
+      public int getMNAOLKDCEIPCount() {
+        return mNAOLKDCEIP_.size();
+      }
+      /**
+       * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+       * @param index The index of the element to return.
+       * @return The mNAOLKDCEIP at the given index.
+       */
+      public int getMNAOLKDCEIP(int index) {
+        return mNAOLKDCEIP_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+       * @param index The index to set the value at.
+       * @param value The mNAOLKDCEIP to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMNAOLKDCEIP(
+          int index, int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder> fungusDetailListBuilder_;
+        ensureMNAOLKDCEIPIsMutable();
+        mNAOLKDCEIP_.setInt(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+       * @param value The mNAOLKDCEIP to add.
+       * @return This builder for chaining.
+       */
+      public Builder addMNAOLKDCEIP(int value) {
 
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail> getFungusDetailListList() {
-        if (fungusDetailListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(fungusDetailList_);
-        } else {
-          return fungusDetailListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public int getFungusDetailListCount() {
-        if (fungusDetailListBuilder_ == null) {
-          return fungusDetailList_.size();
-        } else {
-          return fungusDetailListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail getFungusDetailList(int index) {
-        if (fungusDetailListBuilder_ == null) {
-          return fungusDetailList_.get(index);
-        } else {
-          return fungusDetailListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public Builder setFungusDetailList(
-          int index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail value) {
-        if (fungusDetailListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureFungusDetailListIsMutable();
-          fungusDetailList_.set(index, value);
-          onChanged();
-        } else {
-          fungusDetailListBuilder_.setMessage(index, value);
-        }
+        ensureMNAOLKDCEIPIsMutable();
+        mNAOLKDCEIP_.addInt(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+       * @param values The mNAOLKDCEIP to add.
+       * @return This builder for chaining.
        */
-      public Builder setFungusDetailList(
-          int index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder builderForValue) {
-        if (fungusDetailListBuilder_ == null) {
-          ensureFungusDetailListIsMutable();
-          fungusDetailList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          fungusDetailListBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder addAllMNAOLKDCEIP(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureMNAOLKDCEIPIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, mNAOLKDCEIP_);
+        bitField0_ |= 0x00000040;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
+       * <code>repeated uint32 MNAOLKDCEIP = 8;</code>
+       * @return This builder for chaining.
        */
-      public Builder addFungusDetailList(emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail value) {
-        if (fungusDetailListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureFungusDetailListIsMutable();
-          fungusDetailList_.add(value);
-          onChanged();
-        } else {
-          fungusDetailListBuilder_.addMessage(value);
-        }
+      public Builder clearMNAOLKDCEIP() {
+        mNAOLKDCEIP_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public Builder addFungusDetailList(
-          int index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail value) {
-        if (fungusDetailListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureFungusDetailListIsMutable();
-          fungusDetailList_.add(index, value);
-          onChanged();
-        } else {
-          fungusDetailListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public Builder addFungusDetailList(
-          emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder builderForValue) {
-        if (fungusDetailListBuilder_ == null) {
-          ensureFungusDetailListIsMutable();
-          fungusDetailList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          fungusDetailListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public Builder addFungusDetailList(
-          int index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder builderForValue) {
-        if (fungusDetailListBuilder_ == null) {
-          ensureFungusDetailListIsMutable();
-          fungusDetailList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          fungusDetailListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public Builder addAllFungusDetailList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail> values) {
-        if (fungusDetailListBuilder_ == null) {
-          ensureFungusDetailListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, fungusDetailList_);
-          onChanged();
-        } else {
-          fungusDetailListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public Builder clearFungusDetailList() {
-        if (fungusDetailListBuilder_ == null) {
-          fungusDetailList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000040);
-          onChanged();
-        } else {
-          fungusDetailListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public Builder removeFungusDetailList(int index) {
-        if (fungusDetailListBuilder_ == null) {
-          ensureFungusDetailListIsMutable();
-          fungusDetailList_.remove(index);
-          onChanged();
-        } else {
-          fungusDetailListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder getFungusDetailListBuilder(
-          int index) {
-        return internalGetFungusDetailListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder getFungusDetailListOrBuilder(
-          int index) {
-        if (fungusDetailListBuilder_ == null) {
-          return fungusDetailList_.get(index);  } else {
-          return fungusDetailListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder> 
-           getFungusDetailListOrBuilderList() {
-        if (fungusDetailListBuilder_ != null) {
-          return fungusDetailListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(fungusDetailList_);
-        }
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder addFungusDetailListBuilder() {
-        return internalGetFungusDetailListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder addFungusDetailListBuilder(
-          int index) {
-        return internalGetFungusDetailListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .FungusDetail fungus_detail_list = 1;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder> 
-           getFungusDetailListBuilderList() {
-        return internalGetFungusDetailListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder> 
-          internalGetFungusDetailListFieldBuilder() {
-        if (fungusDetailListBuilder_ == null) {
-          fungusDetailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetail.Builder, emu.grasscutter.net.proto.FungusDetailOuterClass.FungusDetailOrBuilder>(
-                  fungusDetailList_,
-                  ((bitField0_ & 0x00000040) != 0),
-                  getParentForChildren(),
-                  isClean());
-          fungusDetailList_ = null;
-        }
-        return fungusDetailListBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:FungusFighterDetailInfo)
@@ -2482,17 +2482,17 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
       "\n\035FungusFighterDetailInfo.proto\032\022FungusD" +
       "etail.proto\032\033FungusPlotStageDetail.proto" +
       "\032!FungusTrainingDungeonDetail.proto\032\"Fun" +
-      "gusTrainingProgressDetail.proto\"\323\002\n\027Fung" +
-      "usFighterDetailInfo\022\025\n\013CLAIGDOBHKL\030\240\234\001 \003" +
-      "(\r\022\025\n\013OBINCBHLGCD\030\241\234\001 \003(\r\022B\n\034training_du" +
-      "ngeon_detail_list\030\006 \003(\0132\034.FungusTraining" +
-      "DungeonDetail\022\025\n\013KPNKIKPCPPM\030\242\234\001 \003(\r\0226\n\026" +
-      "plot_stage_detail_list\030\004 \003(\0132\026.FungusPlo" +
-      "tStageDetail\022L\n%training_dungeon_progres" +
-      "s_detail_list\030\007 \003(\0132\035.FungusTrainingProg" +
-      "ressDetail\022)\n\022fungus_detail_list\030\001 \003(\0132\r" +
-      ".FungusDetailB\033\n\031emu.grasscutter.net.pro" +
-      "tob\006proto3"
+      "gusTrainingProgressDetail.proto\"\315\002\n\027Fung" +
+      "usFighterDetailInfo\022)\n\022fungus_detail_lis" +
+      "t\030\001 \003(\0132\r.FungusDetail\022\023\n\013NFCINMCGJNJ\030\002 " +
+      "\003(\r\022\023\n\013GPJIOPOMABF\030\003 \003(\r\0226\n\026plot_stage_d" +
+      "etail_list\030\004 \003(\0132\026.FungusPlotStageDetail" +
+      "\022B\n\034training_dungeon_detail_list\030\006 \003(\0132\034" +
+      ".FungusTrainingDungeonDetail\022L\n%training" +
+      "_dungeon_progress_detail_list\030\007 \003(\0132\035.Fu" +
+      "ngusTrainingProgressDetail\022\023\n\013MNAOLKDCEI" +
+      "P\030\010 \003(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2507,7 +2507,7 @@ public final class FungusFighterDetailInfoOuterClass extends com.google.protobuf
     internal_static_FungusFighterDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FungusFighterDetailInfo_descriptor,
-        new java.lang.String[] { "CLAIGDOBHKL", "OBINCBHLGCD", "TrainingDungeonDetailList", "KPNKIKPCPPM", "PlotStageDetailList", "TrainingDungeonProgressDetailList", "FungusDetailList", });
+        new java.lang.String[] { "FungusDetailList", "NFCINMCGJNJ", "GPJIOPOMABF", "PlotStageDetailList", "TrainingDungeonDetailList", "TrainingDungeonProgressDetailList", "MNAOLKDCEIP", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.FungusDetailOuterClass.getDescriptor();
     emu.grasscutter.net.proto.FungusPlotStageDetailOuterClass.getDescriptor();

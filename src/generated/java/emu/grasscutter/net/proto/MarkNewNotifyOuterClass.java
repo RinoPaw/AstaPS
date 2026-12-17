@@ -31,29 +31,33 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 id_list = 14;</code>
+     * <code>repeated uint32 id_list = 10;</code>
      * @return A list containing the idList.
      */
     java.util.List<java.lang.Integer> getIdListList();
     /**
-     * <code>repeated uint32 id_list = 14;</code>
+     * <code>repeated uint32 id_list = 10;</code>
      * @return The count of idList.
      */
     int getIdListCount();
     /**
-     * <code>repeated uint32 id_list = 14;</code>
+     * <code>repeated uint32 id_list = 10;</code>
      * @param index The index of the element to return.
      * @return The idList at the given index.
      */
     int getIdList(int index);
 
     /**
-     * <code>uint32 mark_new_type = 7;</code>
+     * <code>uint32 mark_new_type = 13;</code>
      * @return The markNewType.
      */
     int getMarkNewType();
   }
   /**
+   * <pre>
+   * CmdId: 1234
+   * </pre>
+   *
    * Protobuf type {@code MarkNewNotify}
    */
   public static final class MarkNewNotify extends
@@ -96,12 +100,12 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.MarkNewNotifyOuterClass.MarkNewNotify.class, emu.grasscutter.net.proto.MarkNewNotifyOuterClass.MarkNewNotify.Builder.class);
     }
 
-    public static final int ID_LIST_FIELD_NUMBER = 14;
+    public static final int ID_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList idList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 id_list = 14;</code>
+     * <code>repeated uint32 id_list = 10;</code>
      * @return A list containing the idList.
      */
     @java.lang.Override
@@ -110,14 +114,14 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
       return idList_;
     }
     /**
-     * <code>repeated uint32 id_list = 14;</code>
+     * <code>repeated uint32 id_list = 10;</code>
      * @return The count of idList.
      */
     public int getIdListCount() {
       return idList_.size();
     }
     /**
-     * <code>repeated uint32 id_list = 14;</code>
+     * <code>repeated uint32 id_list = 10;</code>
      * @param index The index of the element to return.
      * @return The idList at the given index.
      */
@@ -126,10 +130,10 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
     }
     private int idListMemoizedSerializedSize = -1;
 
-    public static final int MARK_NEW_TYPE_FIELD_NUMBER = 7;
+    public static final int MARK_NEW_TYPE_FIELD_NUMBER = 13;
     private int markNewType_ = 0;
     /**
-     * <code>uint32 mark_new_type = 7;</code>
+     * <code>uint32 mark_new_type = 13;</code>
      * @return The markNewType.
      */
     @java.lang.Override
@@ -152,24 +156,20 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (markNewType_ != 0) {
-        output.writeUInt32(7, markNewType_);
-      }
       if (getIdListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(82);
         output.writeUInt32NoTag(idListMemoizedSerializedSize);
       }
       for (int i = 0; i < idList_.size(); i++) {
         output.writeUInt32NoTag(idList_.getInt(i));
       }
+      if (markNewType_ != 0) {
+        output.writeUInt32(13, markNewType_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (markNewType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, markNewType_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < idList_.size(); i++) {
@@ -183,6 +183,10 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
               .computeInt32SizeNoTag(dataSize);
         }
         idListMemoizedSerializedSize = dataSize;
+      }
+      if (markNewType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, markNewType_);
       }
       return size;
     }
@@ -327,6 +331,10 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1234
+     * </pre>
+     *
      * Protobuf type {@code MarkNewNotify}
      */
     public static final class Builder extends
@@ -454,18 +462,13 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 56: {
-                markNewType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 112: {
+              case 80: {
                 int v = input.readUInt32();
                 ensureIdListIsMutable();
                 idList_.addInt(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 80
+              case 82: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureIdListIsMutable();
@@ -474,7 +477,12 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
+              } // case 82
+              case 104: {
+                markNewType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 id_list = 14;</code>
+       * <code>repeated uint32 id_list = 10;</code>
        * @return A list containing the idList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +517,14 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
         return idList_;
       }
       /**
-       * <code>repeated uint32 id_list = 14;</code>
+       * <code>repeated uint32 id_list = 10;</code>
        * @return The count of idList.
        */
       public int getIdListCount() {
         return idList_.size();
       }
       /**
-       * <code>repeated uint32 id_list = 14;</code>
+       * <code>repeated uint32 id_list = 10;</code>
        * @param index The index of the element to return.
        * @return The idList at the given index.
        */
@@ -524,7 +532,7 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
         return idList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 id_list = 14;</code>
+       * <code>repeated uint32 id_list = 10;</code>
        * @param index The index to set the value at.
        * @param value The idList to set.
        * @return This builder for chaining.
@@ -539,7 +547,7 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated uint32 id_list = 14;</code>
+       * <code>repeated uint32 id_list = 10;</code>
        * @param value The idList to add.
        * @return This builder for chaining.
        */
@@ -552,7 +560,7 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated uint32 id_list = 14;</code>
+       * <code>repeated uint32 id_list = 10;</code>
        * @param values The idList to add.
        * @return This builder for chaining.
        */
@@ -566,7 +574,7 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>repeated uint32 id_list = 14;</code>
+       * <code>repeated uint32 id_list = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearIdList() {
@@ -578,7 +586,7 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
 
       private int markNewType_ ;
       /**
-       * <code>uint32 mark_new_type = 7;</code>
+       * <code>uint32 mark_new_type = 13;</code>
        * @return The markNewType.
        */
       @java.lang.Override
@@ -586,7 +594,7 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
         return markNewType_;
       }
       /**
-       * <code>uint32 mark_new_type = 7;</code>
+       * <code>uint32 mark_new_type = 13;</code>
        * @param value The markNewType to set.
        * @return This builder for chaining.
        */
@@ -598,7 +606,7 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>uint32 mark_new_type = 7;</code>
+       * <code>uint32 mark_new_type = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearMarkNewType() {
@@ -674,7 +682,7 @@ public final class MarkNewNotifyOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023MarkNewNotify.proto\"7\n\rMarkNewNotify\022\017" +
-      "\n\007id_list\030\016 \003(\r\022\025\n\rmark_new_type\030\007 \001(\rB\033" +
+      "\n\007id_list\030\n \003(\r\022\025\n\rmark_new_type\030\r \001(\rB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

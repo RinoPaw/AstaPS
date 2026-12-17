@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ENHEBDCIDEM.proto";
+
+// CmdId: 3968
+message AutoChessInLevelStartChallengeRsp {
+  uint32 start_time = 3;
+  uint32 target_id = 4;
+  uint32 end_time = 5;
+  int32 retcode = 9;
+  repeated ENHEBDCIDEM PALFOCBDJMB = 10;
+}

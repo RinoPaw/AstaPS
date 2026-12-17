@@ -7,4 +7,5 @@ enum UgcType {
   UgcType_MUSIC_GAME = 1;
   UgcType_LAN_V_5_CARD_GAME = 2;
   UgcType_SHORT_VIDEO = 3;
+  UgcType_VENNESSA_EVENT_BATTLE = 4;
 }

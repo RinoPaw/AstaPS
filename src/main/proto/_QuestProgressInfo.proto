@@ -3,7 +3,7 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _QuestProgressInfo {
-  uint32 param = 14;
-  uint32 content_type = 8;
-  uint32 add_progress = 6;
+  uint32 add_progress = 3;
+  uint32 param = 8;
+  uint32 content_type = 14;
 }

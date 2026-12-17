@@ -31,12 +31,16 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_paused = 12;</code>
+     * <code>bool is_paused = 9;</code>
      * @return The isPaused.
      */
     boolean getIsPaused();
   }
   /**
+   * <pre>
+   * CmdId: 830
+   * </pre>
+   *
    * Protobuf type {@code PlayerSetPauseReq}
    */
   public static final class PlayerSetPauseReq extends
@@ -78,10 +82,10 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.PlayerSetPauseReqOuterClass.PlayerSetPauseReq.class, emu.grasscutter.net.proto.PlayerSetPauseReqOuterClass.PlayerSetPauseReq.Builder.class);
     }
 
-    public static final int IS_PAUSED_FIELD_NUMBER = 12;
+    public static final int IS_PAUSED_FIELD_NUMBER = 9;
     private boolean isPaused_ = false;
     /**
-     * <code>bool is_paused = 12;</code>
+     * <code>bool is_paused = 9;</code>
      * @return The isPaused.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isPaused_ != false) {
-        output.writeBool(12, isPaused_);
+        output.writeBool(9, isPaused_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (isPaused_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, isPaused_);
+          .computeBoolSize(9, isPaused_);
       }
       return size;
     }
@@ -252,6 +256,10 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 830
+     * </pre>
+     *
      * Protobuf type {@code PlayerSetPauseReq}
      */
     public static final class Builder extends
@@ -363,11 +371,11 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 72: {
                 isPaused_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +395,7 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
 
       private boolean isPaused_ ;
       /**
-       * <code>bool is_paused = 12;</code>
+       * <code>bool is_paused = 9;</code>
        * @return The isPaused.
        */
       @java.lang.Override
@@ -395,7 +403,7 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
         return isPaused_;
       }
       /**
-       * <code>bool is_paused = 12;</code>
+       * <code>bool is_paused = 9;</code>
        * @param value The isPaused to set.
        * @return This builder for chaining.
        */
@@ -407,7 +415,7 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>bool is_paused = 12;</code>
+       * <code>bool is_paused = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsPaused() {
@@ -483,7 +491,7 @@ public final class PlayerSetPauseReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027PlayerSetPauseReq.proto\"&\n\021PlayerSetPa" +
-      "useReq\022\021\n\tis_paused\030\014 \001(\010B\033\n\031emu.grasscu" +
+      "useReq\022\021\n\tis_paused\030\t \001(\010B\033\n\031emu.grasscu" +
       "tter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

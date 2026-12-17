@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_QuestEventArchiveState.proto";
+
+message _QuestEventArchive {
+  _QuestEventArchiveState state = 3;
+  uint32 _quest_event_archive_id = 14;
+}

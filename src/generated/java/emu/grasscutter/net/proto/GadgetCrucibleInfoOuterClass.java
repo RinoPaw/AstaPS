@@ -31,16 +31,16 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 prepare_end_time = 2;</code>
-     * @return The prepareEndTime.
-     */
-    int getPrepareEndTime();
-
-    /**
      * <code>uint32 mp_play_id = 1;</code>
      * @return The mpPlayId.
      */
     int getMpPlayId();
+
+    /**
+     * <code>uint32 prepare_end_time = 2;</code>
+     * @return The prepareEndTime.
+     */
+    int getPrepareEndTime();
   }
   /**
    * Protobuf type {@code GadgetCrucibleInfo}
@@ -84,17 +84,6 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.GadgetCrucibleInfoOuterClass.GadgetCrucibleInfo.class, emu.grasscutter.net.proto.GadgetCrucibleInfoOuterClass.GadgetCrucibleInfo.Builder.class);
     }
 
-    public static final int PREPARE_END_TIME_FIELD_NUMBER = 2;
-    private int prepareEndTime_ = 0;
-    /**
-     * <code>uint32 prepare_end_time = 2;</code>
-     * @return The prepareEndTime.
-     */
-    @java.lang.Override
-    public int getPrepareEndTime() {
-      return prepareEndTime_;
-    }
-
     public static final int MP_PLAY_ID_FIELD_NUMBER = 1;
     private int mpPlayId_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public int getMpPlayId() {
       return mpPlayId_;
+    }
+
+    public static final int PREPARE_END_TIME_FIELD_NUMBER = 2;
+    private int prepareEndTime_ = 0;
+    /**
+     * <code>uint32 prepare_end_time = 2;</code>
+     * @return The prepareEndTime.
+     */
+    @java.lang.Override
+    public int getPrepareEndTime() {
+      return prepareEndTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.GadgetCrucibleInfoOuterClass.GadgetCrucibleInfo other = (emu.grasscutter.net.proto.GadgetCrucibleInfoOuterClass.GadgetCrucibleInfo) obj;
 
-      if (getPrepareEndTime()
-          != other.getPrepareEndTime()) return false;
       if (getMpPlayId()
           != other.getMpPlayId()) return false;
+      if (getPrepareEndTime()
+          != other.getPrepareEndTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PREPARE_END_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getPrepareEndTime();
       hash = (37 * hash) + MP_PLAY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getMpPlayId();
+      hash = (37 * hash) + PREPARE_END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getPrepareEndTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        prepareEndTime_ = 0;
         mpPlayId_ = 0;
+        prepareEndTime_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
       private void buildPartial0(emu.grasscutter.net.proto.GadgetCrucibleInfoOuterClass.GadgetCrucibleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.prepareEndTime_ = prepareEndTime_;
+          result.mpPlayId_ = mpPlayId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mpPlayId_ = mpPlayId_;
+          result.prepareEndTime_ = prepareEndTime_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GadgetCrucibleInfoOuterClass.GadgetCrucibleInfo other) {
         if (other == emu.grasscutter.net.proto.GadgetCrucibleInfoOuterClass.GadgetCrucibleInfo.getDefaultInstance()) return this;
-        if (other.getPrepareEndTime() != 0) {
-          setPrepareEndTime(other.getPrepareEndTime());
-        }
         if (other.getMpPlayId() != 0) {
           setMpPlayId(other.getMpPlayId());
+        }
+        if (other.getPrepareEndTime() != 0) {
+          setPrepareEndTime(other.getPrepareEndTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 mpPlayId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 prepareEndTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
-      private int prepareEndTime_ ;
-      /**
-       * <code>uint32 prepare_end_time = 2;</code>
-       * @return The prepareEndTime.
-       */
-      @java.lang.Override
-      public int getPrepareEndTime() {
-        return prepareEndTime_;
-      }
-      /**
-       * <code>uint32 prepare_end_time = 2;</code>
-       * @param value The prepareEndTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPrepareEndTime(int value) {
-
-        prepareEndTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 prepare_end_time = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPrepareEndTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        prepareEndTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int mpPlayId_ ;
       /**
        * <code>uint32 mp_play_id = 1;</code>
@@ -473,7 +441,7 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
       public Builder setMpPlayId(int value) {
 
         mpPlayId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
        * @return This builder for chaining.
        */
       public Builder clearMpPlayId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         mpPlayId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int prepareEndTime_ ;
+      /**
+       * <code>uint32 prepare_end_time = 2;</code>
+       * @return The prepareEndTime.
+       */
+      @java.lang.Override
+      public int getPrepareEndTime() {
+        return prepareEndTime_;
+      }
+      /**
+       * <code>uint32 prepare_end_time = 2;</code>
+       * @param value The prepareEndTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrepareEndTime(int value) {
+
+        prepareEndTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 prepare_end_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrepareEndTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        prepareEndTime_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030GadgetCrucibleInfo.proto\"B\n\022GadgetCruc" +
-      "ibleInfo\022\030\n\020prepare_end_time\030\002 \001(\r\022\022\n\nmp" +
-      "_play_id\030\001 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "ibleInfo\022\022\n\nmp_play_id\030\001 \001(\r\022\030\n\020prepare_" +
+      "end_time\030\002 \001(\rB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class GadgetCrucibleInfoOuterClass extends com.google.protobuf.Gene
     internal_static_GadgetCrucibleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GadgetCrucibleInfo_descriptor,
-        new java.lang.String[] { "PrepareEndTime", "MpPlayId", });
+        new java.lang.String[] { "MpPlayId", "PrepareEndTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

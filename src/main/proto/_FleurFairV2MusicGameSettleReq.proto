@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_FleurFairV2MusicGameSettleReqOuterClass";
+
+message _FleurFairV2MusicGameSettleReq {
+  uint32 music_basic_id = 1;
+  uint64 ugc_guid = 2;
+  bool is_finished = 3;
+  uint32 score = 4;
+  uint32 restart_times = 11;
+  uint32 DGIMPHHJAON = 12;
+  uint32 DKAJCENIFCD = 13;
+  repeated uint32 buried_point_note_list = 14;
+  uint32 max_combo = 15;
+  uint32 no_miss = 16;
+  repeated uint32 judgment_count_list = 17;
+  uint32 key_audio_volume = 18;
+  bool LPDMJIDCBGO = 19;
+  uint32 beatmap_delay = 20;
+  bool OEFNJCIMGKN = 21;
+  float speed = 22;
+}

@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AJNIOEOHFLJ.proto";
+import "MathQuaternion.proto";
+import "Vector.proto";
+import "Vector3Int.proto";
+
+message ObstacleInfo {
+  enum ShapeType {
+    ShapeType_OBSTACLE_SHAPE_CAPSULE = 0;
+    ShapeType_OBSTACLE_SHAPE_BOX = 1;
+  }
+  MathQuaternion rotation = 1;
+  Vector3Int extents = 3;
+  ObstacleInfo.ShapeType shape = 5;
+  int32 obstacle_id = 10;
+  Vector center = 13;
+  AJNIOEOHFLJ NOIMEEMBFBK = 15;
+}

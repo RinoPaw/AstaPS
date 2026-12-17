@@ -31,10 +31,25 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 watcher_id = 1;</code>
-     * @return The watcherId.
+     * <code>uint32 cur_progress = 5;</code>
+     * @return The curProgress.
      */
-    int getWatcherId();
+    int getCurProgress();
+
+    /**
+     * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+     * @return Whether the watcherInfo field is set.
+     */
+    boolean hasWatcherInfo();
+    /**
+     * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+     * @return The watcherInfo.
+     */
+    emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH getWatcherInfo();
+    /**
+     * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+     */
+    emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEHOrBuilder getWatcherInfoOrBuilder();
 
     /**
      * <code>bool is_taken_reward = 9;</code>
@@ -43,16 +58,16 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
     boolean getIsTakenReward();
 
     /**
-     * <code>uint32 total_progress = 2;</code>
+     * <code>uint32 watcher_id = 14;</code>
+     * @return The watcherId.
+     */
+    int getWatcherId();
+
+    /**
+     * <code>uint32 total_progress = 15;</code>
      * @return The totalProgress.
      */
     int getTotalProgress();
-
-    /**
-     * <code>uint32 cur_progress = 14;</code>
-     * @return The curProgress.
-     */
-    int getCurProgress();
   }
   /**
    * Protobuf type {@code ActivityWatcherInfo}
@@ -96,15 +111,42 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.class, emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.Builder.class);
     }
 
-    public static final int WATCHER_ID_FIELD_NUMBER = 1;
-    private int watcherId_ = 0;
+    private int bitField0_;
+    public static final int CUR_PROGRESS_FIELD_NUMBER = 5;
+    private int curProgress_ = 0;
     /**
-     * <code>uint32 watcher_id = 1;</code>
-     * @return The watcherId.
+     * <code>uint32 cur_progress = 5;</code>
+     * @return The curProgress.
      */
     @java.lang.Override
-    public int getWatcherId() {
-      return watcherId_;
+    public int getCurProgress() {
+      return curProgress_;
+    }
+
+    public static final int WATCHER_INFO_FIELD_NUMBER = 6;
+    private emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH watcherInfo_;
+    /**
+     * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+     * @return Whether the watcherInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasWatcherInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+     * @return The watcherInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH getWatcherInfo() {
+      return watcherInfo_ == null ? emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.getDefaultInstance() : watcherInfo_;
+    }
+    /**
+     * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEHOrBuilder getWatcherInfoOrBuilder() {
+      return watcherInfo_ == null ? emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.getDefaultInstance() : watcherInfo_;
     }
 
     public static final int IS_TAKEN_REWARD_FIELD_NUMBER = 9;
@@ -118,26 +160,26 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       return isTakenReward_;
     }
 
-    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 2;
+    public static final int WATCHER_ID_FIELD_NUMBER = 14;
+    private int watcherId_ = 0;
+    /**
+     * <code>uint32 watcher_id = 14;</code>
+     * @return The watcherId.
+     */
+    @java.lang.Override
+    public int getWatcherId() {
+      return watcherId_;
+    }
+
+    public static final int TOTAL_PROGRESS_FIELD_NUMBER = 15;
     private int totalProgress_ = 0;
     /**
-     * <code>uint32 total_progress = 2;</code>
+     * <code>uint32 total_progress = 15;</code>
      * @return The totalProgress.
      */
     @java.lang.Override
     public int getTotalProgress() {
       return totalProgress_;
-    }
-
-    public static final int CUR_PROGRESS_FIELD_NUMBER = 14;
-    private int curProgress_ = 0;
-    /**
-     * <code>uint32 cur_progress = 14;</code>
-     * @return The curProgress.
-     */
-    @java.lang.Override
-    public int getCurProgress() {
-      return curProgress_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +196,44 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (watcherId_ != 0) {
-        output.writeUInt32(1, watcherId_);
+      if (curProgress_ != 0) {
+        output.writeUInt32(5, curProgress_);
       }
-      if (totalProgress_ != 0) {
-        output.writeUInt32(2, totalProgress_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(6, getWatcherInfo());
       }
       if (isTakenReward_ != false) {
         output.writeBool(9, isTakenReward_);
       }
-      if (curProgress_ != 0) {
-        output.writeUInt32(14, curProgress_);
+      if (watcherId_ != 0) {
+        output.writeUInt32(14, watcherId_);
+      }
+      if (totalProgress_ != 0) {
+        output.writeUInt32(15, totalProgress_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (watcherId_ != 0) {
+      if (curProgress_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, watcherId_);
+          .computeUInt32Size(5, curProgress_);
       }
-      if (totalProgress_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, totalProgress_);
+          .computeMessageSize(6, getWatcherInfo());
       }
       if (isTakenReward_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(9, isTakenReward_);
       }
-      if (curProgress_ != 0) {
+      if (watcherId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, curProgress_);
+          .computeUInt32Size(14, watcherId_);
+      }
+      if (totalProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, totalProgress_);
       }
       return size;
     }
@@ -210,14 +259,19 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo other = (emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo) obj;
 
-      if (getWatcherId()
-          != other.getWatcherId()) return false;
-      if (getIsTakenReward()
-          != other.getIsTakenReward()) return false;
-      if (getTotalProgress()
-          != other.getTotalProgress()) return false;
       if (getCurProgress()
           != other.getCurProgress()) return false;
+      if (hasWatcherInfo() != other.hasWatcherInfo()) return false;
+      if (hasWatcherInfo()) {
+        if (!getWatcherInfo()
+            .equals(other.getWatcherInfo())) return false;
+      }
+      if (getIsTakenReward()
+          != other.getIsTakenReward()) return false;
+      if (getWatcherId()
+          != other.getWatcherId()) return false;
+      if (getTotalProgress()
+          != other.getTotalProgress()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +283,19 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + WATCHER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getWatcherId();
+      hash = (37 * hash) + CUR_PROGRESS_FIELD_NUMBER;
+      hash = (53 * hash) + getCurProgress();
+      if (hasWatcherInfo()) {
+        hash = (37 * hash) + WATCHER_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getWatcherInfo().hashCode();
+      }
       hash = (37 * hash) + IS_TAKEN_REWARD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsTakenReward());
+      hash = (37 * hash) + WATCHER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getWatcherId();
       hash = (37 * hash) + TOTAL_PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getTotalProgress();
-      hash = (37 * hash) + CUR_PROGRESS_FIELD_NUMBER;
-      hash = (53 * hash) + getCurProgress();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -357,22 +415,33 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
 
       // Construct using emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.newBuilder()
       private Builder() {
-
+        maybeForceBuilderInitialization();
       }
 
       private Builder(
           com.google.protobuf.GeneratedMessage.BuilderParent parent) {
         super(parent);
-
+        maybeForceBuilderInitialization();
+      }
+      private void maybeForceBuilderInitialization() {
+        if (com.google.protobuf.GeneratedMessage
+                .alwaysUseFieldBuilders) {
+          internalGetWatcherInfoFieldBuilder();
+        }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        watcherId_ = 0;
-        isTakenReward_ = false;
-        totalProgress_ = 0;
         curProgress_ = 0;
+        watcherInfo_ = null;
+        if (watcherInfoBuilder_ != null) {
+          watcherInfoBuilder_.dispose();
+          watcherInfoBuilder_ = null;
+        }
+        isTakenReward_ = false;
+        watcherId_ = 0;
+        totalProgress_ = 0;
         return this;
       }
 
@@ -407,17 +476,25 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.watcherId_ = watcherId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isTakenReward_ = isTakenReward_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.totalProgress_ = totalProgress_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.curProgress_ = curProgress_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.watcherInfo_ = watcherInfoBuilder_ == null
+              ? watcherInfo_
+              : watcherInfoBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isTakenReward_ = isTakenReward_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.watcherId_ = watcherId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.totalProgress_ = totalProgress_;
+        }
+        result.bitField0_ |= to_bitField0_;
       }
 
       @java.lang.Override
@@ -432,17 +509,20 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo other) {
         if (other == emu.grasscutter.net.proto.ActivityWatcherInfoOuterClass.ActivityWatcherInfo.getDefaultInstance()) return this;
-        if (other.getWatcherId() != 0) {
-          setWatcherId(other.getWatcherId());
+        if (other.getCurProgress() != 0) {
+          setCurProgress(other.getCurProgress());
+        }
+        if (other.hasWatcherInfo()) {
+          mergeWatcherInfo(other.getWatcherInfo());
         }
         if (other.getIsTakenReward() != false) {
           setIsTakenReward(other.getIsTakenReward());
         }
+        if (other.getWatcherId() != 0) {
+          setWatcherId(other.getWatcherId());
+        }
         if (other.getTotalProgress() != 0) {
           setTotalProgress(other.getTotalProgress());
-        }
-        if (other.getCurProgress() != 0) {
-          setCurProgress(other.getCurProgress());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,26 +548,33 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 8: {
-                watcherId_ = input.readUInt32();
+              case 40: {
+                curProgress_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 16: {
-                totalProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              } // case 40
+              case 50: {
+                input.readMessage(
+                    internalGetWatcherInfoFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 50
               case 72: {
                 isTakenReward_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 72
               case 112: {
-                curProgress_ = input.readUInt32();
+                watcherId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
               } // case 112
+              case 120: {
+                totalProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,36 +592,155 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private int watcherId_ ;
+      private int curProgress_ ;
       /**
-       * <code>uint32 watcher_id = 1;</code>
-       * @return The watcherId.
+       * <code>uint32 cur_progress = 5;</code>
+       * @return The curProgress.
        */
       @java.lang.Override
-      public int getWatcherId() {
-        return watcherId_;
+      public int getCurProgress() {
+        return curProgress_;
       }
       /**
-       * <code>uint32 watcher_id = 1;</code>
-       * @param value The watcherId to set.
+       * <code>uint32 cur_progress = 5;</code>
+       * @param value The curProgress to set.
        * @return This builder for chaining.
        */
-      public Builder setWatcherId(int value) {
+      public Builder setCurProgress(int value) {
 
-        watcherId_ = value;
+        curProgress_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 watcher_id = 1;</code>
+       * <code>uint32 cur_progress = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearWatcherId() {
+      public Builder clearCurProgress() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        watcherId_ = 0;
+        curProgress_ = 0;
         onChanged();
         return this;
+      }
+
+      private emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH watcherInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH, emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.Builder, emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEHOrBuilder> watcherInfoBuilder_;
+      /**
+       * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+       * @return Whether the watcherInfo field is set.
+       */
+      public boolean hasWatcherInfo() {
+        return ((bitField0_ & 0x00000002) != 0);
+      }
+      /**
+       * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+       * @return The watcherInfo.
+       */
+      public emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH getWatcherInfo() {
+        if (watcherInfoBuilder_ == null) {
+          return watcherInfo_ == null ? emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.getDefaultInstance() : watcherInfo_;
+        } else {
+          return watcherInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+       */
+      public Builder setWatcherInfo(emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH value) {
+        if (watcherInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          watcherInfo_ = value;
+        } else {
+          watcherInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+       */
+      public Builder setWatcherInfo(
+          emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.Builder builderForValue) {
+        if (watcherInfoBuilder_ == null) {
+          watcherInfo_ = builderForValue.build();
+        } else {
+          watcherInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+       */
+      public Builder mergeWatcherInfo(emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH value) {
+        if (watcherInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            watcherInfo_ != null &&
+            watcherInfo_ != emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.getDefaultInstance()) {
+            getWatcherInfoBuilder().mergeFrom(value);
+          } else {
+            watcherInfo_ = value;
+          }
+        } else {
+          watcherInfoBuilder_.mergeFrom(value);
+        }
+        if (watcherInfo_ != null) {
+          bitField0_ |= 0x00000002;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+       */
+      public Builder clearWatcherInfo() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        watcherInfo_ = null;
+        if (watcherInfoBuilder_ != null) {
+          watcherInfoBuilder_.dispose();
+          watcherInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+       */
+      public emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.Builder getWatcherInfoBuilder() {
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return internalGetWatcherInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+       */
+      public emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEHOrBuilder getWatcherInfoOrBuilder() {
+        if (watcherInfoBuilder_ != null) {
+          return watcherInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return watcherInfo_ == null ?
+              emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.getDefaultInstance() : watcherInfo_;
+        }
+      }
+      /**
+       * <code>.KFLHNCAAFEH watcher_info = 6;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH, emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.Builder, emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEHOrBuilder> 
+          internalGetWatcherInfoFieldBuilder() {
+        if (watcherInfoBuilder_ == null) {
+          watcherInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH, emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEH.Builder, emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.KFLHNCAAFEHOrBuilder>(
+                  getWatcherInfo(),
+                  getParentForChildren(),
+                  isClean());
+          watcherInfo_ = null;
+        }
+        return watcherInfoBuilder_;
       }
 
       private boolean isTakenReward_ ;
@@ -554,7 +760,7 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       public Builder setIsTakenReward(boolean value) {
 
         isTakenReward_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -563,15 +769,47 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearIsTakenReward() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         isTakenReward_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int watcherId_ ;
+      /**
+       * <code>uint32 watcher_id = 14;</code>
+       * @return The watcherId.
+       */
+      @java.lang.Override
+      public int getWatcherId() {
+        return watcherId_;
+      }
+      /**
+       * <code>uint32 watcher_id = 14;</code>
+       * @param value The watcherId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWatcherId(int value) {
+
+        watcherId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 watcher_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWatcherId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        watcherId_ = 0;
         onChanged();
         return this;
       }
 
       private int totalProgress_ ;
       /**
-       * <code>uint32 total_progress = 2;</code>
+       * <code>uint32 total_progress = 15;</code>
        * @return The totalProgress.
        */
       @java.lang.Override
@@ -579,56 +817,24 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
         return totalProgress_;
       }
       /**
-       * <code>uint32 total_progress = 2;</code>
+       * <code>uint32 total_progress = 15;</code>
        * @param value The totalProgress to set.
        * @return This builder for chaining.
        */
       public Builder setTotalProgress(int value) {
 
         totalProgress_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 total_progress = 2;</code>
+       * <code>uint32 total_progress = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearTotalProgress() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000010);
         totalProgress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int curProgress_ ;
-      /**
-       * <code>uint32 cur_progress = 14;</code>
-       * @return The curProgress.
-       */
-      @java.lang.Override
-      public int getCurProgress() {
-        return curProgress_;
-      }
-      /**
-       * <code>uint32 cur_progress = 14;</code>
-       * @param value The curProgress to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurProgress(int value) {
-
-        curProgress_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cur_progress = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCurProgress() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        curProgress_ = 0;
         onChanged();
         return this;
       }
@@ -698,23 +904,26 @@ public final class ActivityWatcherInfoOuterClass extends com.google.protobuf.Gen
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\031ActivityWatcherInfo.proto\"p\n\023ActivityW" +
-      "atcherInfo\022\022\n\nwatcher_id\030\001 \001(\r\022\027\n\017is_tak" +
-      "en_reward\030\t \001(\010\022\026\n\016total_progress\030\002 \001(\r\022" +
-      "\024\n\014cur_progress\030\016 \001(\rB\033\n\031emu.grasscutter" +
-      ".net.protob\006proto3"
+      "\n\031ActivityWatcherInfo.proto\032\021KFLHNCAAFEH" +
+      ".proto\"\224\001\n\023ActivityWatcherInfo\022\024\n\014cur_pr" +
+      "ogress\030\005 \001(\r\022\"\n\014watcher_info\030\006 \001(\0132\014.KFL" +
+      "HNCAAFEH\022\027\n\017is_taken_reward\030\t \001(\010\022\022\n\nwat" +
+      "cher_id\030\016 \001(\r\022\026\n\016total_progress\030\017 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.getDescriptor(),
         });
     internal_static_ActivityWatcherInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_ActivityWatcherInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ActivityWatcherInfo_descriptor,
-        new java.lang.String[] { "WatcherId", "IsTakenReward", "TotalProgress", "CurProgress", });
+        new java.lang.String[] { "CurProgress", "WatcherInfo", "IsTakenReward", "WatcherId", "TotalProgress", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.KFLHNCAAFEHOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

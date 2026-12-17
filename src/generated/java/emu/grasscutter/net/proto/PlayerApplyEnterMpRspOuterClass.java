@@ -31,24 +31,28 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 param = 7;</code>
-     * @return The param.
-     */
-    int getParam();
-
-    /**
-     * <code>uint32 target_uid = 11;</code>
+     * <code>uint32 target_uid = 4;</code>
      * @return The targetUid.
      */
     int getTargetUid();
+
+    /**
+     * <code>uint32 param = 14;</code>
+     * @return The param.
+     */
+    int getParam();
   }
   /**
+   * <pre>
+   * CmdId: 9359
+   * </pre>
+   *
    * Protobuf type {@code PlayerApplyEnterMpRsp}
    */
   public static final class PlayerApplyEnterMpRsp extends
@@ -90,10 +94,10 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.PlayerApplyEnterMpRspOuterClass.PlayerApplyEnterMpRsp.class, emu.grasscutter.net.proto.PlayerApplyEnterMpRspOuterClass.PlayerApplyEnterMpRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 10;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -101,26 +105,26 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
       return retcode_;
     }
 
-    public static final int PARAM_FIELD_NUMBER = 7;
-    private int param_ = 0;
-    /**
-     * <code>uint32 param = 7;</code>
-     * @return The param.
-     */
-    @java.lang.Override
-    public int getParam() {
-      return param_;
-    }
-
-    public static final int TARGET_UID_FIELD_NUMBER = 11;
+    public static final int TARGET_UID_FIELD_NUMBER = 4;
     private int targetUid_ = 0;
     /**
-     * <code>uint32 target_uid = 11;</code>
+     * <code>uint32 target_uid = 4;</code>
      * @return The targetUid.
      */
     @java.lang.Override
     public int getTargetUid() {
       return targetUid_;
+    }
+
+    public static final int PARAM_FIELD_NUMBER = 14;
+    private int param_ = 0;
+    /**
+     * <code>uint32 param = 14;</code>
+     * @return The param.
+     */
+    @java.lang.Override
+    public int getParam() {
+      return param_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (param_ != 0) {
-        output.writeUInt32(7, param_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(10, retcode_);
+        output.writeInt32(1, retcode_);
       }
       if (targetUid_ != 0) {
-        output.writeUInt32(11, targetUid_);
+        output.writeUInt32(4, targetUid_);
+      }
+      if (param_ != 0) {
+        output.writeUInt32(14, param_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (param_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, param_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(10, retcode_);
+          .computeInt32Size(1, retcode_);
       }
       if (targetUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, targetUid_);
+          .computeUInt32Size(4, targetUid_);
+      }
+      if (param_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, param_);
       }
       return size;
     }
@@ -188,10 +192,10 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
 
       if (getRetcode()
           != other.getRetcode()) return false;
-      if (getParam()
-          != other.getParam()) return false;
       if (getTargetUid()
           != other.getTargetUid()) return false;
+      if (getParam()
+          != other.getParam()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,10 +209,10 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + PARAM_FIELD_NUMBER;
-      hash = (53 * hash) + getParam();
       hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
       hash = (53 * hash) + getTargetUid();
+      hash = (37 * hash) + PARAM_FIELD_NUMBER;
+      hash = (53 * hash) + getParam();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -307,6 +311,10 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9359
+     * </pre>
+     *
      * Protobuf type {@code PlayerApplyEnterMpRsp}
      */
     public static final class Builder extends
@@ -341,8 +349,8 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         retcode_ = 0;
-        param_ = 0;
         targetUid_ = 0;
+        param_ = 0;
         return this;
       }
 
@@ -380,10 +388,10 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
           result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.param_ = param_;
+          result.targetUid_ = targetUid_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.targetUid_ = targetUid_;
+          result.param_ = param_;
         }
       }
 
@@ -402,11 +410,11 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
         }
-        if (other.getParam() != 0) {
-          setParam(other.getParam());
-        }
         if (other.getTargetUid() != 0) {
           setTargetUid(other.getTargetUid());
+        }
+        if (other.getParam() != 0) {
+          setParam(other.getParam());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +440,21 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 56: {
-                param_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 80: {
+              case 8: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
-              case 88: {
+              } // case 8
+              case 32: {
                 targetUid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 112: {
+                param_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,7 +474,7 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -474,7 +482,7 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -486,7 +494,7 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>int32 retcode = 10;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -496,41 +504,9 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private int param_ ;
-      /**
-       * <code>uint32 param = 7;</code>
-       * @return The param.
-       */
-      @java.lang.Override
-      public int getParam() {
-        return param_;
-      }
-      /**
-       * <code>uint32 param = 7;</code>
-       * @param value The param to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParam(int value) {
-
-        param_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 param = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParam() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        param_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 11;</code>
+       * <code>uint32 target_uid = 4;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -538,24 +514,56 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 11;</code>
+       * <code>uint32 target_uid = 4;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
       public Builder setTargetUid(int value) {
 
         targetUid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 target_uid = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetUid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        targetUid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int param_ ;
+      /**
+       * <code>uint32 param = 14;</code>
+       * @return The param.
+       */
+      @java.lang.Override
+      public int getParam() {
+        return param_;
+      }
+      /**
+       * <code>uint32 param = 14;</code>
+       * @param value The param to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParam(int value) {
+
+        param_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 target_uid = 11;</code>
+       * <code>uint32 param = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTargetUid() {
+      public Builder clearParam() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        targetUid_ = 0;
+        param_ = 0;
         onChanged();
         return this;
       }
@@ -626,8 +634,8 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033PlayerApplyEnterMpRsp.proto\"K\n\025PlayerA" +
-      "pplyEnterMpRsp\022\017\n\007retcode\030\n \001(\005\022\r\n\005param" +
-      "\030\007 \001(\r\022\022\n\ntarget_uid\030\013 \001(\rB\033\n\031emu.grassc" +
+      "pplyEnterMpRsp\022\017\n\007retcode\030\001 \001(\005\022\022\n\ntarge" +
+      "t_uid\030\004 \001(\r\022\r\n\005param\030\016 \001(\rB\033\n\031emu.grassc" +
       "utter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -639,7 +647,7 @@ public final class PlayerApplyEnterMpRspOuterClass extends com.google.protobuf.G
     internal_static_PlayerApplyEnterMpRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerApplyEnterMpRsp_descriptor,
-        new java.lang.String[] { "Retcode", "Param", "TargetUid", });
+        new java.lang.String[] { "Retcode", "TargetUid", "Param", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

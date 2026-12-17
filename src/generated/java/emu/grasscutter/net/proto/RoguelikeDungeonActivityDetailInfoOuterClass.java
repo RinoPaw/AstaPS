@@ -31,45 +31,21 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .RogueStageInfo stage_list = 3;</code>
+     * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
+     * @return A list containing the gJLJPIKHCJA.
      */
-    java.util.List<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo> 
-        getStageListList();
+    java.util.List<java.lang.Integer> getGJLJPIKHCJAList();
     /**
-     * <code>repeated .RogueStageInfo stage_list = 3;</code>
+     * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
+     * @return The count of gJLJPIKHCJA.
      */
-    emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo getStageList(int index);
+    int getGJLJPIKHCJACount();
     /**
-     * <code>repeated .RogueStageInfo stage_list = 3;</code>
-     */
-    int getStageListCount();
-    /**
-     * <code>repeated .RogueStageInfo stage_list = 3;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder> 
-        getStageListOrBuilderList();
-    /**
-     * <code>repeated .RogueStageInfo stage_list = 3;</code>
-     */
-    emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder getStageListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated uint32 rune_list = 20000;</code>
-     * @return A list containing the runeList.
-     */
-    java.util.List<java.lang.Integer> getRuneListList();
-    /**
-     * <code>repeated uint32 rune_list = 20000;</code>
-     * @return The count of runeList.
-     */
-    int getRuneListCount();
-    /**
-     * <code>repeated uint32 rune_list = 20000;</code>
+     * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
      * @param index The index of the element to return.
-     * @return The runeList at the given index.
+     * @return The gJLJPIKHCJA at the given index.
      */
-    int getRuneList(int index);
+    int getGJLJPIKHCJA(int index);
 
     /**
      * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
@@ -96,33 +72,57 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
         int index);
 
     /**
-     * <code>repeated uint32 equipped_rune_list = 20001;</code>
-     * @return A list containing the equippedRuneList.
+     * <code>repeated .RogueStageInfo stage_list = 3;</code>
      */
-    java.util.List<java.lang.Integer> getEquippedRuneListList();
+    java.util.List<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo> 
+        getStageListList();
     /**
-     * <code>repeated uint32 equipped_rune_list = 20001;</code>
-     * @return The count of equippedRuneList.
+     * <code>repeated .RogueStageInfo stage_list = 3;</code>
      */
-    int getEquippedRuneListCount();
+    emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo getStageList(int index);
     /**
-     * <code>repeated uint32 equipped_rune_list = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The equippedRuneList at the given index.
+     * <code>repeated .RogueStageInfo stage_list = 3;</code>
      */
-    int getEquippedRuneList(int index);
+    int getStageListCount();
+    /**
+     * <code>repeated .RogueStageInfo stage_list = 3;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder> 
+        getStageListOrBuilderList();
+    /**
+     * <code>repeated .RogueStageInfo stage_list = 3;</code>
+     */
+    emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder getStageListOrBuilder(
+        int index);
 
     /**
-     * <code>uint32 content_close_time = 6;</code>
-     * @return The contentCloseTime.
+     * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
+     * @return A list containing the bIOBBPFNKBJ.
      */
-    int getContentCloseTime();
+    java.util.List<java.lang.Integer> getBIOBBPFNKBJList();
+    /**
+     * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
+     * @return The count of bIOBBPFNKBJ.
+     */
+    int getBIOBBPFNKBJCount();
+    /**
+     * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
+     * @param index The index of the element to return.
+     * @return The bIOBBPFNKBJ at the given index.
+     */
+    int getBIOBBPFNKBJ(int index);
 
     /**
      * <code>bool is_content_closed = 5;</code>
      * @return The isContentClosed.
      */
     boolean getIsContentClosed();
+
+    /**
+     * <code>uint32 content_close_time = 6;</code>
+     * @return The contentCloseTime.
+     */
+    int getContentCloseTime();
   }
   /**
    * Protobuf type {@code RoguelikeDungeonActivityDetailInfo}
@@ -146,10 +146,10 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       super(builder);
     }
     private RoguelikeDungeonActivityDetailInfo() {
-      stageList_ = java.util.Collections.emptyList();
-      runeList_ = emptyIntList();
+      gJLJPIKHCJA_ = emptyIntList();
       shikigamiList_ = java.util.Collections.emptyList();
-      equippedRuneList_ = emptyIntList();
+      stageList_ = java.util.Collections.emptyList();
+      bIOBBPFNKBJ_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -168,6 +168,77 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       return emu.grasscutter.net.proto.RoguelikeDungeonActivityDetailInfoOuterClass.internal_static_RoguelikeDungeonActivityDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.RoguelikeDungeonActivityDetailInfoOuterClass.RoguelikeDungeonActivityDetailInfo.class, emu.grasscutter.net.proto.RoguelikeDungeonActivityDetailInfoOuterClass.RoguelikeDungeonActivityDetailInfo.Builder.class);
+    }
+
+    public static final int GJLJPIKHCJA_FIELD_NUMBER = 1;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList gJLJPIKHCJA_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
+     * @return A list containing the gJLJPIKHCJA.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getGJLJPIKHCJAList() {
+      return gJLJPIKHCJA_;
+    }
+    /**
+     * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
+     * @return The count of gJLJPIKHCJA.
+     */
+    public int getGJLJPIKHCJACount() {
+      return gJLJPIKHCJA_.size();
+    }
+    /**
+     * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
+     * @param index The index of the element to return.
+     * @return The gJLJPIKHCJA at the given index.
+     */
+    public int getGJLJPIKHCJA(int index) {
+      return gJLJPIKHCJA_.getInt(index);
+    }
+    private int gJLJPIKHCJAMemoizedSerializedSize = -1;
+
+    public static final int SHIKIGAMI_LIST_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord> shikigamiList_;
+    /**
+     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord> getShikigamiListList() {
+      return shikigamiList_;
+    }
+    /**
+     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecordOrBuilder> 
+        getShikigamiListOrBuilderList() {
+      return shikigamiList_;
+    }
+    /**
+     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
+     */
+    @java.lang.Override
+    public int getShikigamiListCount() {
+      return shikigamiList_.size();
+    }
+    /**
+     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord getShikigamiList(int index) {
+      return shikigamiList_.get(index);
+    }
+    /**
+     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecordOrBuilder getShikigamiListOrBuilder(
+        int index) {
+      return shikigamiList_.get(index);
     }
 
     public static final int STAGE_LIST_FIELD_NUMBER = 3;
@@ -211,117 +282,35 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       return stageList_.get(index);
     }
 
-    public static final int RUNE_LIST_FIELD_NUMBER = 20000;
+    public static final int BIOBBPFNKBJ_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList runeList_ =
+    private com.google.protobuf.Internal.IntList bIOBBPFNKBJ_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 rune_list = 20000;</code>
-     * @return A list containing the runeList.
+     * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
+     * @return A list containing the bIOBBPFNKBJ.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getRuneListList() {
-      return runeList_;
+        getBIOBBPFNKBJList() {
+      return bIOBBPFNKBJ_;
     }
     /**
-     * <code>repeated uint32 rune_list = 20000;</code>
-     * @return The count of runeList.
+     * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
+     * @return The count of bIOBBPFNKBJ.
      */
-    public int getRuneListCount() {
-      return runeList_.size();
+    public int getBIOBBPFNKBJCount() {
+      return bIOBBPFNKBJ_.size();
     }
     /**
-     * <code>repeated uint32 rune_list = 20000;</code>
+     * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
      * @param index The index of the element to return.
-     * @return The runeList at the given index.
+     * @return The bIOBBPFNKBJ at the given index.
      */
-    public int getRuneList(int index) {
-      return runeList_.getInt(index);
+    public int getBIOBBPFNKBJ(int index) {
+      return bIOBBPFNKBJ_.getInt(index);
     }
-    private int runeListMemoizedSerializedSize = -1;
-
-    public static final int SHIKIGAMI_LIST_FIELD_NUMBER = 2;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord> shikigamiList_;
-    /**
-     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord> getShikigamiListList() {
-      return shikigamiList_;
-    }
-    /**
-     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecordOrBuilder> 
-        getShikigamiListOrBuilderList() {
-      return shikigamiList_;
-    }
-    /**
-     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
-     */
-    @java.lang.Override
-    public int getShikigamiListCount() {
-      return shikigamiList_.size();
-    }
-    /**
-     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord getShikigamiList(int index) {
-      return shikigamiList_.get(index);
-    }
-    /**
-     * <code>repeated .RoguelikeShikigamiRecord shikigami_list = 2;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecordOrBuilder getShikigamiListOrBuilder(
-        int index) {
-      return shikigamiList_.get(index);
-    }
-
-    public static final int EQUIPPED_RUNE_LIST_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList equippedRuneList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 equipped_rune_list = 20001;</code>
-     * @return A list containing the equippedRuneList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getEquippedRuneListList() {
-      return equippedRuneList_;
-    }
-    /**
-     * <code>repeated uint32 equipped_rune_list = 20001;</code>
-     * @return The count of equippedRuneList.
-     */
-    public int getEquippedRuneListCount() {
-      return equippedRuneList_.size();
-    }
-    /**
-     * <code>repeated uint32 equipped_rune_list = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The equippedRuneList at the given index.
-     */
-    public int getEquippedRuneList(int index) {
-      return equippedRuneList_.getInt(index);
-    }
-    private int equippedRuneListMemoizedSerializedSize = -1;
-
-    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 6;
-    private int contentCloseTime_ = 0;
-    /**
-     * <code>uint32 content_close_time = 6;</code>
-     * @return The contentCloseTime.
-     */
-    @java.lang.Override
-    public int getContentCloseTime() {
-      return contentCloseTime_;
-    }
+    private int bIOBBPFNKBJMemoizedSerializedSize = -1;
 
     public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 5;
     private boolean isContentClosed_ = false;
@@ -332,6 +321,17 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
     @java.lang.Override
     public boolean getIsContentClosed() {
       return isContentClosed_;
+    }
+
+    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 6;
+    private int contentCloseTime_ = 0;
+    /**
+     * <code>uint32 content_close_time = 6;</code>
+     * @return The contentCloseTime.
+     */
+    @java.lang.Override
+    public int getContentCloseTime() {
+      return contentCloseTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -349,11 +349,25 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (getGJLJPIKHCJAList().size() > 0) {
+        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(gJLJPIKHCJAMemoizedSerializedSize);
+      }
+      for (int i = 0; i < gJLJPIKHCJA_.size(); i++) {
+        output.writeUInt32NoTag(gJLJPIKHCJA_.getInt(i));
+      }
       for (int i = 0; i < shikigamiList_.size(); i++) {
         output.writeMessage(2, shikigamiList_.get(i));
       }
       for (int i = 0; i < stageList_.size(); i++) {
         output.writeMessage(3, stageList_.get(i));
+      }
+      if (getBIOBBPFNKBJList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(bIOBBPFNKBJMemoizedSerializedSize);
+      }
+      for (int i = 0; i < bIOBBPFNKBJ_.size(); i++) {
+        output.writeUInt32NoTag(bIOBBPFNKBJ_.getInt(i));
       }
       if (isContentClosed_ != false) {
         output.writeBool(5, isContentClosed_);
@@ -361,24 +375,24 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       if (contentCloseTime_ != 0) {
         output.writeUInt32(6, contentCloseTime_);
       }
-      if (getRuneListList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(runeListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < runeList_.size(); i++) {
-        output.writeUInt32NoTag(runeList_.getInt(i));
-      }
-      if (getEquippedRuneListList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(equippedRuneListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < equippedRuneList_.size(); i++) {
-        output.writeUInt32NoTag(equippedRuneList_.getInt(i));
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      {
+        int dataSize = 0;
+        for (int i = 0; i < gJLJPIKHCJA_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(gJLJPIKHCJA_.getInt(i));
+        }
+        size += dataSize;
+        if (!getGJLJPIKHCJAList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        gJLJPIKHCJAMemoizedSerializedSize = dataSize;
+      }
 
           {
             final int count = shikigamiList_.size();
@@ -397,6 +411,20 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
             }
             size += 1 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < bIOBBPFNKBJ_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(bIOBBPFNKBJ_.getInt(i));
+        }
+        size += dataSize;
+        if (!getBIOBBPFNKBJList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        bIOBBPFNKBJMemoizedSerializedSize = dataSize;
+      }
       if (isContentClosed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(5, isContentClosed_);
@@ -404,34 +432,6 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       if (contentCloseTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, contentCloseTime_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < runeList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(runeList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getRuneListList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        runeListMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < equippedRuneList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(equippedRuneList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getEquippedRuneListList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        equippedRuneListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -457,18 +457,18 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       }
       emu.grasscutter.net.proto.RoguelikeDungeonActivityDetailInfoOuterClass.RoguelikeDungeonActivityDetailInfo other = (emu.grasscutter.net.proto.RoguelikeDungeonActivityDetailInfoOuterClass.RoguelikeDungeonActivityDetailInfo) obj;
 
-      if (!getStageListList()
-          .equals(other.getStageListList())) return false;
-      if (!getRuneListList()
-          .equals(other.getRuneListList())) return false;
+      if (!getGJLJPIKHCJAList()
+          .equals(other.getGJLJPIKHCJAList())) return false;
       if (!getShikigamiListList()
           .equals(other.getShikigamiListList())) return false;
-      if (!getEquippedRuneListList()
-          .equals(other.getEquippedRuneListList())) return false;
-      if (getContentCloseTime()
-          != other.getContentCloseTime()) return false;
+      if (!getStageListList()
+          .equals(other.getStageListList())) return false;
+      if (!getBIOBBPFNKBJList()
+          .equals(other.getBIOBBPFNKBJList())) return false;
       if (getIsContentClosed()
           != other.getIsContentClosed()) return false;
+      if (getContentCloseTime()
+          != other.getContentCloseTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -480,27 +480,27 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getStageListCount() > 0) {
-        hash = (37 * hash) + STAGE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getStageListList().hashCode();
-      }
-      if (getRuneListCount() > 0) {
-        hash = (37 * hash) + RUNE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getRuneListList().hashCode();
+      if (getGJLJPIKHCJACount() > 0) {
+        hash = (37 * hash) + GJLJPIKHCJA_FIELD_NUMBER;
+        hash = (53 * hash) + getGJLJPIKHCJAList().hashCode();
       }
       if (getShikigamiListCount() > 0) {
         hash = (37 * hash) + SHIKIGAMI_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getShikigamiListList().hashCode();
       }
-      if (getEquippedRuneListCount() > 0) {
-        hash = (37 * hash) + EQUIPPED_RUNE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getEquippedRuneListList().hashCode();
+      if (getStageListCount() > 0) {
+        hash = (37 * hash) + STAGE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getStageListList().hashCode();
       }
-      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentCloseTime();
+      if (getBIOBBPFNKBJCount() > 0) {
+        hash = (37 * hash) + BIOBBPFNKBJ_FIELD_NUMBER;
+        hash = (53 * hash) + getBIOBBPFNKBJList().hashCode();
+      }
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
+      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getContentCloseTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -632,24 +632,24 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (stageListBuilder_ == null) {
-          stageList_ = java.util.Collections.emptyList();
-        } else {
-          stageList_ = null;
-          stageListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        runeList_ = emptyIntList();
+        gJLJPIKHCJA_ = emptyIntList();
         if (shikigamiListBuilder_ == null) {
           shikigamiList_ = java.util.Collections.emptyList();
         } else {
           shikigamiList_ = null;
           shikigamiListBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000002);
+        if (stageListBuilder_ == null) {
+          stageList_ = java.util.Collections.emptyList();
+        } else {
+          stageList_ = null;
+          stageListBuilder_.clear();
+        }
         bitField0_ = (bitField0_ & ~0x00000004);
-        equippedRuneList_ = emptyIntList();
-        contentCloseTime_ = 0;
+        bIOBBPFNKBJ_ = emptyIntList();
         isContentClosed_ = false;
+        contentCloseTime_ = 0;
         return this;
       }
 
@@ -683,41 +683,41 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.RoguelikeDungeonActivityDetailInfoOuterClass.RoguelikeDungeonActivityDetailInfo result) {
-        if (stageListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            stageList_ = java.util.Collections.unmodifiableList(stageList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.stageList_ = stageList_;
-        } else {
-          result.stageList_ = stageListBuilder_.build();
-        }
         if (shikigamiListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             shikigamiList_ = java.util.Collections.unmodifiableList(shikigamiList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.shikigamiList_ = shikigamiList_;
         } else {
           result.shikigamiList_ = shikigamiListBuilder_.build();
         }
+        if (stageListBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0)) {
+            stageList_ = java.util.Collections.unmodifiableList(stageList_);
+            bitField0_ = (bitField0_ & ~0x00000004);
+          }
+          result.stageList_ = stageList_;
+        } else {
+          result.stageList_ = stageListBuilder_.build();
+        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.RoguelikeDungeonActivityDetailInfoOuterClass.RoguelikeDungeonActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          runeList_.makeImmutable();
-          result.runeList_ = runeList_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          gJLJPIKHCJA_.makeImmutable();
+          result.gJLJPIKHCJA_ = gJLJPIKHCJA_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          equippedRuneList_.makeImmutable();
-          result.equippedRuneList_ = equippedRuneList_;
+          bIOBBPFNKBJ_.makeImmutable();
+          result.bIOBBPFNKBJ_ = bIOBBPFNKBJ_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.contentCloseTime_ = contentCloseTime_;
+          result.isContentClosed_ = isContentClosed_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          result.contentCloseTime_ = contentCloseTime_;
         }
       }
 
@@ -733,40 +733,14 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RoguelikeDungeonActivityDetailInfoOuterClass.RoguelikeDungeonActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.RoguelikeDungeonActivityDetailInfoOuterClass.RoguelikeDungeonActivityDetailInfo.getDefaultInstance()) return this;
-        if (stageListBuilder_ == null) {
-          if (!other.stageList_.isEmpty()) {
-            if (stageList_.isEmpty()) {
-              stageList_ = other.stageList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureStageListIsMutable();
-              stageList_.addAll(other.stageList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.stageList_.isEmpty()) {
-            if (stageListBuilder_.isEmpty()) {
-              stageListBuilder_.dispose();
-              stageListBuilder_ = null;
-              stageList_ = other.stageList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              stageListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetStageListFieldBuilder() : null;
-            } else {
-              stageListBuilder_.addAllMessages(other.stageList_);
-            }
-          }
-        }
-        if (!other.runeList_.isEmpty()) {
-          if (runeList_.isEmpty()) {
-            runeList_ = other.runeList_;
-            runeList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+        if (!other.gJLJPIKHCJA_.isEmpty()) {
+          if (gJLJPIKHCJA_.isEmpty()) {
+            gJLJPIKHCJA_ = other.gJLJPIKHCJA_;
+            gJLJPIKHCJA_.makeImmutable();
+            bitField0_ |= 0x00000001;
           } else {
-            ensureRuneListIsMutable();
-            runeList_.addAll(other.runeList_);
+            ensureGJLJPIKHCJAIsMutable();
+            gJLJPIKHCJA_.addAll(other.gJLJPIKHCJA_);
           }
           onChanged();
         }
@@ -774,7 +748,7 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
           if (!other.shikigamiList_.isEmpty()) {
             if (shikigamiList_.isEmpty()) {
               shikigamiList_ = other.shikigamiList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureShikigamiListIsMutable();
               shikigamiList_.addAll(other.shikigamiList_);
@@ -787,7 +761,7 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
               shikigamiListBuilder_.dispose();
               shikigamiListBuilder_ = null;
               shikigamiList_ = other.shikigamiList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000002);
               shikigamiListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetShikigamiListFieldBuilder() : null;
@@ -796,22 +770,48 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
             }
           }
         }
-        if (!other.equippedRuneList_.isEmpty()) {
-          if (equippedRuneList_.isEmpty()) {
-            equippedRuneList_ = other.equippedRuneList_;
-            equippedRuneList_.makeImmutable();
+        if (stageListBuilder_ == null) {
+          if (!other.stageList_.isEmpty()) {
+            if (stageList_.isEmpty()) {
+              stageList_ = other.stageList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+            } else {
+              ensureStageListIsMutable();
+              stageList_.addAll(other.stageList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.stageList_.isEmpty()) {
+            if (stageListBuilder_.isEmpty()) {
+              stageListBuilder_.dispose();
+              stageListBuilder_ = null;
+              stageList_ = other.stageList_;
+              bitField0_ = (bitField0_ & ~0x00000004);
+              stageListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetStageListFieldBuilder() : null;
+            } else {
+              stageListBuilder_.addAllMessages(other.stageList_);
+            }
+          }
+        }
+        if (!other.bIOBBPFNKBJ_.isEmpty()) {
+          if (bIOBBPFNKBJ_.isEmpty()) {
+            bIOBBPFNKBJ_ = other.bIOBBPFNKBJ_;
+            bIOBBPFNKBJ_.makeImmutable();
             bitField0_ |= 0x00000008;
           } else {
-            ensureEquippedRuneListIsMutable();
-            equippedRuneList_.addAll(other.equippedRuneList_);
+            ensureBIOBBPFNKBJIsMutable();
+            bIOBBPFNKBJ_.addAll(other.bIOBBPFNKBJ_);
           }
           onChanged();
         }
-        if (other.getContentCloseTime() != 0) {
-          setContentCloseTime(other.getContentCloseTime());
-        }
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
+        }
+        if (other.getContentCloseTime() != 0) {
+          setContentCloseTime(other.getContentCloseTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -837,6 +837,22 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
               case 0:
                 done = true;
                 break;
+              case 8: {
+                int v = input.readUInt32();
+                ensureGJLJPIKHCJAIsMutable();
+                gJLJPIKHCJA_.addInt(v);
+                break;
+              } // case 8
+              case 10: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureGJLJPIKHCJAIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  gJLJPIKHCJA_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 10
               case 18: {
                 emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord m =
                     input.readMessage(
@@ -863,48 +879,32 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
                 }
                 break;
               } // case 26
+              case 32: {
+                int v = input.readUInt32();
+                ensureBIOBBPFNKBJIsMutable();
+                bIOBBPFNKBJ_.addInt(v);
+                break;
+              } // case 32
+              case 34: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureBIOBBPFNKBJIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  bIOBBPFNKBJ_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 34
               case 40: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 contentCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
-              case 160000: {
-                int v = input.readUInt32();
-                ensureRuneListIsMutable();
-                runeList_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureRuneListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  runeList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureEquippedRuneListIsMutable();
-                equippedRuneList_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureEquippedRuneListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  equippedRuneList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -922,320 +922,86 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo> stageList_ =
-        java.util.Collections.emptyList();
-      private void ensureStageListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          stageList_ = new java.util.ArrayList<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo>(stageList_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder> stageListBuilder_;
-
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo> getStageListList() {
-        if (stageListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(stageList_);
-        } else {
-          return stageListBuilder_.getMessageList();
+      private com.google.protobuf.Internal.IntList gJLJPIKHCJA_ = emptyIntList();
+      private void ensureGJLJPIKHCJAIsMutable() {
+        if (!gJLJPIKHCJA_.isModifiable()) {
+          gJLJPIKHCJA_ = makeMutableCopy(gJLJPIKHCJA_);
         }
+        bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public int getStageListCount() {
-        if (stageListBuilder_ == null) {
-          return stageList_.size();
-        } else {
-          return stageListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo getStageList(int index) {
-        if (stageListBuilder_ == null) {
-          return stageList_.get(index);
-        } else {
-          return stageListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public Builder setStageList(
-          int index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo value) {
-        if (stageListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureStageListIsMutable();
-          stageList_.set(index, value);
-          onChanged();
-        } else {
-          stageListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public Builder setStageList(
-          int index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder builderForValue) {
-        if (stageListBuilder_ == null) {
-          ensureStageListIsMutable();
-          stageList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          stageListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public Builder addStageList(emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo value) {
-        if (stageListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureStageListIsMutable();
-          stageList_.add(value);
-          onChanged();
-        } else {
-          stageListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public Builder addStageList(
-          int index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo value) {
-        if (stageListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureStageListIsMutable();
-          stageList_.add(index, value);
-          onChanged();
-        } else {
-          stageListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public Builder addStageList(
-          emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder builderForValue) {
-        if (stageListBuilder_ == null) {
-          ensureStageListIsMutable();
-          stageList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          stageListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public Builder addStageList(
-          int index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder builderForValue) {
-        if (stageListBuilder_ == null) {
-          ensureStageListIsMutable();
-          stageList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          stageListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public Builder addAllStageList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo> values) {
-        if (stageListBuilder_ == null) {
-          ensureStageListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, stageList_);
-          onChanged();
-        } else {
-          stageListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public Builder clearStageList() {
-        if (stageListBuilder_ == null) {
-          stageList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          stageListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public Builder removeStageList(int index) {
-        if (stageListBuilder_ == null) {
-          ensureStageListIsMutable();
-          stageList_.remove(index);
-          onChanged();
-        } else {
-          stageListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder getStageListBuilder(
-          int index) {
-        return internalGetStageListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder getStageListOrBuilder(
-          int index) {
-        if (stageListBuilder_ == null) {
-          return stageList_.get(index);  } else {
-          return stageListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder> 
-           getStageListOrBuilderList() {
-        if (stageListBuilder_ != null) {
-          return stageListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(stageList_);
-        }
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder addStageListBuilder() {
-        return internalGetStageListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder addStageListBuilder(
-          int index) {
-        return internalGetStageListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .RogueStageInfo stage_list = 3;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder> 
-           getStageListBuilderList() {
-        return internalGetStageListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder> 
-          internalGetStageListFieldBuilder() {
-        if (stageListBuilder_ == null) {
-          stageListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder>(
-                  stageList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          stageList_ = null;
-        }
-        return stageListBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList runeList_ = emptyIntList();
-      private void ensureRuneListIsMutable() {
-        if (!runeList_.isModifiable()) {
-          runeList_ = makeMutableCopy(runeList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 rune_list = 20000;</code>
-       * @return A list containing the runeList.
+       * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
+       * @return A list containing the gJLJPIKHCJA.
        */
       public java.util.List<java.lang.Integer>
-          getRuneListList() {
-        runeList_.makeImmutable();
-        return runeList_;
+          getGJLJPIKHCJAList() {
+        gJLJPIKHCJA_.makeImmutable();
+        return gJLJPIKHCJA_;
       }
       /**
-       * <code>repeated uint32 rune_list = 20000;</code>
-       * @return The count of runeList.
+       * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
+       * @return The count of gJLJPIKHCJA.
        */
-      public int getRuneListCount() {
-        return runeList_.size();
+      public int getGJLJPIKHCJACount() {
+        return gJLJPIKHCJA_.size();
       }
       /**
-       * <code>repeated uint32 rune_list = 20000;</code>
+       * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
        * @param index The index of the element to return.
-       * @return The runeList at the given index.
+       * @return The gJLJPIKHCJA at the given index.
        */
-      public int getRuneList(int index) {
-        return runeList_.getInt(index);
+      public int getGJLJPIKHCJA(int index) {
+        return gJLJPIKHCJA_.getInt(index);
       }
       /**
-       * <code>repeated uint32 rune_list = 20000;</code>
+       * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
        * @param index The index to set the value at.
-       * @param value The runeList to set.
+       * @param value The gJLJPIKHCJA to set.
        * @return This builder for chaining.
        */
-      public Builder setRuneList(
+      public Builder setGJLJPIKHCJA(
           int index, int value) {
 
-        ensureRuneListIsMutable();
-        runeList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        ensureGJLJPIKHCJAIsMutable();
+        gJLJPIKHCJA_.setInt(index, value);
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 rune_list = 20000;</code>
-       * @param value The runeList to add.
+       * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
+       * @param value The gJLJPIKHCJA to add.
        * @return This builder for chaining.
        */
-      public Builder addRuneList(int value) {
+      public Builder addGJLJPIKHCJA(int value) {
 
-        ensureRuneListIsMutable();
-        runeList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        ensureGJLJPIKHCJAIsMutable();
+        gJLJPIKHCJA_.addInt(value);
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 rune_list = 20000;</code>
-       * @param values The runeList to add.
+       * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
+       * @param values The gJLJPIKHCJA to add.
        * @return This builder for chaining.
        */
-      public Builder addAllRuneList(
+      public Builder addAllGJLJPIKHCJA(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureRuneListIsMutable();
+        ensureGJLJPIKHCJAIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, runeList_);
-        bitField0_ |= 0x00000002;
+            values, gJLJPIKHCJA_);
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 rune_list = 20000;</code>
+       * <code>repeated uint32 GJLJPIKHCJA = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRuneList() {
-        runeList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+      public Builder clearGJLJPIKHCJA() {
+        gJLJPIKHCJA_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
@@ -1243,9 +1009,9 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       private java.util.List<emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord> shikigamiList_ =
         java.util.Collections.emptyList();
       private void ensureShikigamiListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           shikigamiList_ = new java.util.ArrayList<emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord>(shikigamiList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -1389,7 +1155,7 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       public Builder clearShikigamiList() {
         if (shikigamiListBuilder_ == null) {
           shikigamiList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           shikigamiListBuilder_.clear();
@@ -1466,7 +1232,7 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
           shikigamiListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord, emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord.Builder, emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecordOrBuilder>(
                   shikigamiList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           shikigamiList_ = null;
@@ -1474,118 +1240,320 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
         return shikigamiListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList equippedRuneList_ = emptyIntList();
-      private void ensureEquippedRuneListIsMutable() {
-        if (!equippedRuneList_.isModifiable()) {
-          equippedRuneList_ = makeMutableCopy(equippedRuneList_);
+      private java.util.List<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo> stageList_ =
+        java.util.Collections.emptyList();
+      private void ensureStageListIsMutable() {
+        if (!((bitField0_ & 0x00000004) != 0)) {
+          stageList_ = new java.util.ArrayList<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo>(stageList_);
+          bitField0_ |= 0x00000004;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder> stageListBuilder_;
+
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo> getStageListList() {
+        if (stageListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(stageList_);
+        } else {
+          return stageListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public int getStageListCount() {
+        if (stageListBuilder_ == null) {
+          return stageList_.size();
+        } else {
+          return stageListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo getStageList(int index) {
+        if (stageListBuilder_ == null) {
+          return stageList_.get(index);
+        } else {
+          return stageListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public Builder setStageList(
+          int index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo value) {
+        if (stageListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureStageListIsMutable();
+          stageList_.set(index, value);
+          onChanged();
+        } else {
+          stageListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public Builder setStageList(
+          int index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder builderForValue) {
+        if (stageListBuilder_ == null) {
+          ensureStageListIsMutable();
+          stageList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          stageListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public Builder addStageList(emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo value) {
+        if (stageListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureStageListIsMutable();
+          stageList_.add(value);
+          onChanged();
+        } else {
+          stageListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public Builder addStageList(
+          int index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo value) {
+        if (stageListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureStageListIsMutable();
+          stageList_.add(index, value);
+          onChanged();
+        } else {
+          stageListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public Builder addStageList(
+          emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder builderForValue) {
+        if (stageListBuilder_ == null) {
+          ensureStageListIsMutable();
+          stageList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          stageListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public Builder addStageList(
+          int index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder builderForValue) {
+        if (stageListBuilder_ == null) {
+          ensureStageListIsMutable();
+          stageList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          stageListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public Builder addAllStageList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo> values) {
+        if (stageListBuilder_ == null) {
+          ensureStageListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, stageList_);
+          onChanged();
+        } else {
+          stageListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public Builder clearStageList() {
+        if (stageListBuilder_ == null) {
+          stageList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000004);
+          onChanged();
+        } else {
+          stageListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public Builder removeStageList(int index) {
+        if (stageListBuilder_ == null) {
+          ensureStageListIsMutable();
+          stageList_.remove(index);
+          onChanged();
+        } else {
+          stageListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder getStageListBuilder(
+          int index) {
+        return internalGetStageListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder getStageListOrBuilder(
+          int index) {
+        if (stageListBuilder_ == null) {
+          return stageList_.get(index);  } else {
+          return stageListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder> 
+           getStageListOrBuilderList() {
+        if (stageListBuilder_ != null) {
+          return stageListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(stageList_);
+        }
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder addStageListBuilder() {
+        return internalGetStageListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder addStageListBuilder(
+          int index) {
+        return internalGetStageListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .RogueStageInfo stage_list = 3;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder> 
+           getStageListBuilderList() {
+        return internalGetStageListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder> 
+          internalGetStageListFieldBuilder() {
+        if (stageListBuilder_ == null) {
+          stageListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfo.Builder, emu.grasscutter.net.proto.RogueStageInfoOuterClass.RogueStageInfoOrBuilder>(
+                  stageList_,
+                  ((bitField0_ & 0x00000004) != 0),
+                  getParentForChildren(),
+                  isClean());
+          stageList_ = null;
+        }
+        return stageListBuilder_;
+      }
+
+      private com.google.protobuf.Internal.IntList bIOBBPFNKBJ_ = emptyIntList();
+      private void ensureBIOBBPFNKBJIsMutable() {
+        if (!bIOBBPFNKBJ_.isModifiable()) {
+          bIOBBPFNKBJ_ = makeMutableCopy(bIOBBPFNKBJ_);
         }
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 equipped_rune_list = 20001;</code>
-       * @return A list containing the equippedRuneList.
+       * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
+       * @return A list containing the bIOBBPFNKBJ.
        */
       public java.util.List<java.lang.Integer>
-          getEquippedRuneListList() {
-        equippedRuneList_.makeImmutable();
-        return equippedRuneList_;
+          getBIOBBPFNKBJList() {
+        bIOBBPFNKBJ_.makeImmutable();
+        return bIOBBPFNKBJ_;
       }
       /**
-       * <code>repeated uint32 equipped_rune_list = 20001;</code>
-       * @return The count of equippedRuneList.
+       * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
+       * @return The count of bIOBBPFNKBJ.
        */
-      public int getEquippedRuneListCount() {
-        return equippedRuneList_.size();
+      public int getBIOBBPFNKBJCount() {
+        return bIOBBPFNKBJ_.size();
       }
       /**
-       * <code>repeated uint32 equipped_rune_list = 20001;</code>
+       * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
        * @param index The index of the element to return.
-       * @return The equippedRuneList at the given index.
+       * @return The bIOBBPFNKBJ at the given index.
        */
-      public int getEquippedRuneList(int index) {
-        return equippedRuneList_.getInt(index);
+      public int getBIOBBPFNKBJ(int index) {
+        return bIOBBPFNKBJ_.getInt(index);
       }
       /**
-       * <code>repeated uint32 equipped_rune_list = 20001;</code>
+       * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
        * @param index The index to set the value at.
-       * @param value The equippedRuneList to set.
+       * @param value The bIOBBPFNKBJ to set.
        * @return This builder for chaining.
        */
-      public Builder setEquippedRuneList(
+      public Builder setBIOBBPFNKBJ(
           int index, int value) {
 
-        ensureEquippedRuneListIsMutable();
-        equippedRuneList_.setInt(index, value);
+        ensureBIOBBPFNKBJIsMutable();
+        bIOBBPFNKBJ_.setInt(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 equipped_rune_list = 20001;</code>
-       * @param value The equippedRuneList to add.
+       * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
+       * @param value The bIOBBPFNKBJ to add.
        * @return This builder for chaining.
        */
-      public Builder addEquippedRuneList(int value) {
+      public Builder addBIOBBPFNKBJ(int value) {
 
-        ensureEquippedRuneListIsMutable();
-        equippedRuneList_.addInt(value);
+        ensureBIOBBPFNKBJIsMutable();
+        bIOBBPFNKBJ_.addInt(value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 equipped_rune_list = 20001;</code>
-       * @param values The equippedRuneList to add.
+       * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
+       * @param values The bIOBBPFNKBJ to add.
        * @return This builder for chaining.
        */
-      public Builder addAllEquippedRuneList(
+      public Builder addAllBIOBBPFNKBJ(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureEquippedRuneListIsMutable();
+        ensureBIOBBPFNKBJIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, equippedRuneList_);
+            values, bIOBBPFNKBJ_);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 equipped_rune_list = 20001;</code>
+       * <code>repeated uint32 BIOBBPFNKBJ = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEquippedRuneList() {
-        equippedRuneList_ = emptyIntList();
+      public Builder clearBIOBBPFNKBJ() {
+        bIOBBPFNKBJ_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-
-      private int contentCloseTime_ ;
-      /**
-       * <code>uint32 content_close_time = 6;</code>
-       * @return The contentCloseTime.
-       */
-      @java.lang.Override
-      public int getContentCloseTime() {
-        return contentCloseTime_;
-      }
-      /**
-       * <code>uint32 content_close_time = 6;</code>
-       * @param value The contentCloseTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setContentCloseTime(int value) {
-
-        contentCloseTime_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 content_close_time = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearContentCloseTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        contentCloseTime_ = 0;
         onChanged();
         return this;
       }
@@ -1607,7 +1575,7 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
       public Builder setIsContentClosed(boolean value) {
 
         isContentClosed_ = value;
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -1616,8 +1584,40 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000020);
+        bitField0_ = (bitField0_ & ~0x00000010);
         isContentClosed_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int contentCloseTime_ ;
+      /**
+       * <code>uint32 content_close_time = 6;</code>
+       * @return The contentCloseTime.
+       */
+      @java.lang.Override
+      public int getContentCloseTime() {
+        return contentCloseTime_;
+      }
+      /**
+       * <code>uint32 content_close_time = 6;</code>
+       * @param value The contentCloseTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentCloseTime(int value) {
+
+        contentCloseTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 content_close_time = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContentCloseTime() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        contentCloseTime_ = 0;
         onChanged();
         return this;
       }
@@ -1689,14 +1689,13 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
     java.lang.String[] descriptorData = {
       "\n(RoguelikeDungeonActivityDetailInfo.pro" +
       "to\032\024RogueStageInfo.proto\032\036RoguelikeShiki" +
-      "gamiRecord.proto\"\346\001\n\"RoguelikeDungeonAct" +
-      "ivityDetailInfo\022#\n\nstage_list\030\003 \003(\0132\017.Ro" +
-      "gueStageInfo\022\023\n\trune_list\030\240\234\001 \003(\r\0221\n\016shi" +
-      "kigami_list\030\002 \003(\0132\031.RoguelikeShikigamiRe" +
-      "cord\022\034\n\022equipped_rune_list\030\241\234\001 \003(\r\022\032\n\022co" +
-      "ntent_close_time\030\006 \001(\r\022\031\n\021is_content_clo" +
-      "sed\030\005 \001(\010B\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "gamiRecord.proto\"\335\001\n\"RoguelikeDungeonAct" +
+      "ivityDetailInfo\022\023\n\013GJLJPIKHCJA\030\001 \003(\r\0221\n\016" +
+      "shikigami_list\030\002 \003(\0132\031.RoguelikeShikigam" +
+      "iRecord\022#\n\nstage_list\030\003 \003(\0132\017.RogueStage" +
+      "Info\022\023\n\013BIOBBPFNKBJ\030\004 \003(\r\022\031\n\021is_content_" +
+      "closed\030\005 \001(\010\022\032\n\022content_close_time\030\006 \001(\r" +
+      "B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1709,7 +1708,7 @@ public final class RoguelikeDungeonActivityDetailInfoOuterClass extends com.goog
     internal_static_RoguelikeDungeonActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RoguelikeDungeonActivityDetailInfo_descriptor,
-        new java.lang.String[] { "StageList", "RuneList", "ShikigamiList", "EquippedRuneList", "ContentCloseTime", "IsContentClosed", });
+        new java.lang.String[] { "GJLJPIKHCJA", "ShikigamiList", "StageList", "BIOBBPFNKBJ", "IsContentClosed", "ContentCloseTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.RogueStageInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.getDescriptor();

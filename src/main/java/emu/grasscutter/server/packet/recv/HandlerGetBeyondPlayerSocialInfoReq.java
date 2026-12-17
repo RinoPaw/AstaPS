@@ -7,7 +7,7 @@ import emu.grasscutter.net.proto.GetBeyondPlayerSocialInfoRsp._GetBeyondPlayerSo
 import emu.grasscutter.net.proto.PacketHeadOuterClass.PacketHead;
 import emu.grasscutter.server.game.GameSession;
 
-@Opcodes(PacketOpcodes.GetBeyondPlayerSocialInfoReq)
+@Opcodes(PacketOpcodes._GetBeyondPlayerSocialInfoReq)
 public class HandlerGetBeyondPlayerSocialInfoReq extends PacketHandler {
 
     @Override
@@ -20,7 +20,7 @@ public class HandlerGetBeyondPlayerSocialInfoReq extends PacketHandler {
             if (player == null) result.addInvalidPlayerUidList(uid);
             else result.addBeyondPlayerSocialInfoList(BeyondPlayerProfiles.social(player));
         }
-        var packet = new BasePacket(PacketOpcodes.GetBeyondPlayerSocialInfoRsp, sequence);
+        var packet = new BasePacket(PacketOpcodes._GetBeyondPlayerSocialInfoRsp, sequence);
         packet.setData(result);
         session.send(packet);
     }

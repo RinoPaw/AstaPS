@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalLocalBulletDestroyActionData {
+  repeated string on_life_over_action_name_list = 1;
+}

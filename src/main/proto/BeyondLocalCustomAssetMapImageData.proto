@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalCustomAssetMapImageData {
+  string image_bytes = 1;
+  string image_name = 2;
+  int32 JBEGPPMIFDO = 3;
+  int32 IHEJOJGFEGM = 4;
+  uint32 HDIAJJLEOBG = 5;
+}

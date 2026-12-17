@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "EffigyChallengeV5LevelInfoOuterClass";
+
+import "PCFCEPCDAFK.proto";
+import "ShowAvatarInfo.proto";
+
+message EffigyChallengeV5LevelInfo {
+  bool PLJIFLAGHDL = 2;
+  uint32 level_id = 3;
+  repeated uint32 DEAJFBAAHNB = 4;
+  repeated ShowAvatarInfo show_avatar_info_list = 5;
+  bool is_open = 7;
+  uint32 JGBMKCPLMBK = 8;
+  uint32 cost_time = 10;
+  repeated uint32 MALMHGCCJLL = 11;
+  bool is_finish = 12;
+  repeated PCFCEPCDAFK EPJPNPAEBDH = 13;
+  uint32 BJDPDLCHLDF = 14;
+  uint32 IKHBIFAMBMH = 15;
+}

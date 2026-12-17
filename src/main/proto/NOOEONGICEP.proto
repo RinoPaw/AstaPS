@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondCustomSkillStateCustomData.proto";
+
+message NOOEONGICEP {
+  int32 slot_index = 1;
+  string track_name = 2;
+  float start_time_ms = 3;
+  float duration_ms = 4;
+  uint32 config_id = 5;
+  uint32 FGIFHIPMBIP = 6;
+  uint32 MKMPGKGOJCK = 7;
+  uint32 NEADMHCJFPD = 8;
+  BeyondCustomSkillStateCustomData custom_data = 21;
+}

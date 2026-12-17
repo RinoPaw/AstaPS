@@ -31,33 +31,29 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 _beyond_item_parent_type = 4;</code>
+     * <code>uint32 _beyond_item_parent_type = 13;</code>
      * @return The beyondItemParentType.
      */
     int getBeyondItemParentType();
 
     /**
-     * <code>repeated uint32 item_id_list = 13;</code>
+     * <code>repeated uint32 item_id_list = 15;</code>
      * @return A list containing the itemIdList.
      */
     java.util.List<java.lang.Integer> getItemIdListList();
     /**
-     * <code>repeated uint32 item_id_list = 13;</code>
+     * <code>repeated uint32 item_id_list = 15;</code>
      * @return The count of itemIdList.
      */
     int getItemIdListCount();
     /**
-     * <code>repeated uint32 item_id_list = 13;</code>
+     * <code>repeated uint32 item_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The itemIdList at the given index.
      */
     int getItemIdList(int index);
   }
   /**
-   * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
-   * </pre>
-   *
    * Protobuf type {@code _BeyondGachaUpInfo}
    */
   public static final class _BeyondGachaUpInfo extends
@@ -100,10 +96,10 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.class, emu.grasscutter.net.proto.BeyondGachaUpInfo._BeyondGachaUpInfo.Builder.class);
     }
 
-    public static final int _BEYOND_ITEM_PARENT_TYPE_FIELD_NUMBER = 4;
+    public static final int _BEYOND_ITEM_PARENT_TYPE_FIELD_NUMBER = 13;
     private int BeyondItemParentType_ = 0;
     /**
-     * <code>uint32 _beyond_item_parent_type = 4;</code>
+     * <code>uint32 _beyond_item_parent_type = 13;</code>
      * @return The beyondItemParentType.
      */
     @java.lang.Override
@@ -111,12 +107,12 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
       return BeyondItemParentType_;
     }
 
-    public static final int ITEM_ID_LIST_FIELD_NUMBER = 13;
+    public static final int ITEM_ID_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList itemIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 item_id_list = 13;</code>
+     * <code>repeated uint32 item_id_list = 15;</code>
      * @return A list containing the itemIdList.
      */
     @java.lang.Override
@@ -125,14 +121,14 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
       return itemIdList_;
     }
     /**
-     * <code>repeated uint32 item_id_list = 13;</code>
+     * <code>repeated uint32 item_id_list = 15;</code>
      * @return The count of itemIdList.
      */
     public int getItemIdListCount() {
       return itemIdList_.size();
     }
     /**
-     * <code>repeated uint32 item_id_list = 13;</code>
+     * <code>repeated uint32 item_id_list = 15;</code>
      * @param index The index of the element to return.
      * @return The itemIdList at the given index.
      */
@@ -157,10 +153,10 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
                         throws java.io.IOException {
       getSerializedSize();
       if (BeyondItemParentType_ != 0) {
-        output.writeUInt32(4, BeyondItemParentType_);
+        output.writeUInt32(13, BeyondItemParentType_);
       }
       if (getItemIdListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(122);
         output.writeUInt32NoTag(itemIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < itemIdList_.size(); i++) {
@@ -172,7 +168,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       if (BeyondItemParentType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, BeyondItemParentType_);
+          .computeUInt32Size(13, BeyondItemParentType_);
       }
       {
         int dataSize = 0;
@@ -331,10 +327,6 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
       return builder;
     }
     /**
-     * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
-     * </pre>
-     *
      * Protobuf type {@code _BeyondGachaUpInfo}
      */
     public static final class Builder extends
@@ -462,18 +454,18 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 104: {
                 BeyondItemParentType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 104: {
+              } // case 104
+              case 120: {
                 int v = input.readUInt32();
                 ensureItemIdListIsMutable();
                 itemIdList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 120
+              case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureItemIdListIsMutable();
@@ -482,7 +474,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -502,7 +494,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
 
       private int BeyondItemParentType_ ;
       /**
-       * <code>uint32 _beyond_item_parent_type = 4;</code>
+       * <code>uint32 _beyond_item_parent_type = 13;</code>
        * @return The beyondItemParentType.
        */
       @java.lang.Override
@@ -510,7 +502,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
         return BeyondItemParentType_;
       }
       /**
-       * <code>uint32 _beyond_item_parent_type = 4;</code>
+       * <code>uint32 _beyond_item_parent_type = 13;</code>
        * @param value The beyondItemParentType to set.
        * @return This builder for chaining.
        */
@@ -522,7 +514,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>uint32 _beyond_item_parent_type = 4;</code>
+       * <code>uint32 _beyond_item_parent_type = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearBeyondItemParentType() {
@@ -540,7 +532,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
         bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 item_id_list = 13;</code>
+       * <code>repeated uint32 item_id_list = 15;</code>
        * @return A list containing the itemIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -549,14 +541,14 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
         return itemIdList_;
       }
       /**
-       * <code>repeated uint32 item_id_list = 13;</code>
+       * <code>repeated uint32 item_id_list = 15;</code>
        * @return The count of itemIdList.
        */
       public int getItemIdListCount() {
         return itemIdList_.size();
       }
       /**
-       * <code>repeated uint32 item_id_list = 13;</code>
+       * <code>repeated uint32 item_id_list = 15;</code>
        * @param index The index of the element to return.
        * @return The itemIdList at the given index.
        */
@@ -564,7 +556,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
         return itemIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 item_id_list = 13;</code>
+       * <code>repeated uint32 item_id_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The itemIdList to set.
        * @return This builder for chaining.
@@ -579,7 +571,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated uint32 item_id_list = 13;</code>
+       * <code>repeated uint32 item_id_list = 15;</code>
        * @param value The itemIdList to add.
        * @return This builder for chaining.
        */
@@ -592,7 +584,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated uint32 item_id_list = 13;</code>
+       * <code>repeated uint32 item_id_list = 15;</code>
        * @param values The itemIdList to add.
        * @return This builder for chaining.
        */
@@ -606,7 +598,7 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated uint32 item_id_list = 13;</code>
+       * <code>repeated uint32 item_id_list = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemIdList() {
@@ -682,8 +674,8 @@ public final class BeyondGachaUpInfo extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\030_BeyondGachaUpInfo.proto\"L\n\022_BeyondGac" +
-      "haUpInfo\022 \n\030_beyond_item_parent_type\030\004 \001" +
-      "(\r\022\024\n\014item_id_list\030\r \003(\rB\033\n\031emu.grasscut" +
+      "haUpInfo\022 \n\030_beyond_item_parent_type\030\r \001" +
+      "(\r\022\024\n\014item_id_list\030\017 \003(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

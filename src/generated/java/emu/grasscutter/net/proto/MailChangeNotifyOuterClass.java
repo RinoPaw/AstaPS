@@ -48,54 +48,58 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
     int getDelMailIdList(int index);
 
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> 
         getChangeMailListList();
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     emu.grasscutter.net.proto.MailDataOuterClass.MailData getChangeMailList(int index);
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     int getChangeMailListCount();
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
         getChangeMailListOrBuilderList();
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getChangeMailListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> 
         getMailListList();
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     emu.grasscutter.net.proto.MailDataOuterClass.MailData getMailList(int index);
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     int getMailListCount();
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
         getMailListOrBuilderList();
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getMailListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 8908
+   * </pre>
+   *
    * Protobuf type {@code MailChangeNotify}
    */
   public static final class MailChangeNotify extends
@@ -170,18 +174,18 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
     }
     private int delMailIdListMemoizedSerializedSize = -1;
 
-    public static final int _CHANGE_MAIL_LIST_FIELD_NUMBER = 1;
+    public static final int _CHANGE_MAIL_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> ChangeMailList_;
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> getChangeMailListList() {
       return ChangeMailList_;
     }
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
@@ -189,21 +193,21 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
       return ChangeMailList_;
     }
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     @java.lang.Override
     public int getChangeMailListCount() {
       return ChangeMailList_.size();
     }
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MailDataOuterClass.MailData getChangeMailList(int index) {
       return ChangeMailList_.get(index);
     }
     /**
-     * <code>repeated .MailData _change_mail_list = 1;</code>
+     * <code>repeated .MailData _change_mail_list = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getChangeMailListOrBuilder(
@@ -211,18 +215,18 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
       return ChangeMailList_.get(index);
     }
 
-    public static final int MAIL_LIST_FIELD_NUMBER = 14;
+    public static final int MAIL_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> mailList_;
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> getMailListList() {
       return mailList_;
     }
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
@@ -230,21 +234,21 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
       return mailList_;
     }
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     @java.lang.Override
     public int getMailListCount() {
       return mailList_.size();
     }
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MailDataOuterClass.MailData getMailList(int index) {
       return mailList_.get(index);
     }
     /**
-     * <code>repeated .MailData mail_list = 14;</code>
+     * <code>repeated .MailData mail_list = 15;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getMailListOrBuilder(
@@ -267,9 +271,6 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      for (int i = 0; i < ChangeMailList_.size(); i++) {
-        output.writeMessage(1, ChangeMailList_.get(i));
-      }
       if (getDelMailIdListList().size() > 0) {
         output.writeUInt32NoTag(42);
         output.writeUInt32NoTag(delMailIdListMemoizedSerializedSize);
@@ -277,22 +278,16 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
       for (int i = 0; i < delMailIdList_.size(); i++) {
         output.writeUInt32NoTag(delMailIdList_.getInt(i));
       }
+      for (int i = 0; i < ChangeMailList_.size(); i++) {
+        output.writeMessage(13, ChangeMailList_.get(i));
+      }
       for (int i = 0; i < mailList_.size(); i++) {
-        output.writeMessage(14, mailList_.get(i));
+        output.writeMessage(15, mailList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-
-          {
-            final int count = ChangeMailList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(ChangeMailList_.get(i));
-            }
-            size += 1 * count;
-          }
       {
         int dataSize = 0;
         for (int i = 0; i < delMailIdList_.size(); i++) {
@@ -307,6 +302,15 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
         delMailIdListMemoizedSerializedSize = dataSize;
       }
+
+          {
+            final int count = ChangeMailList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(ChangeMailList_.get(i));
+            }
+            size += 1 * count;
+          }
 
           {
             final int count = mailList_.size();
@@ -467,6 +471,10 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8908
+     * </pre>
+     *
      * Protobuf type {@code MailChangeNotify}
      */
     public static final class Builder extends
@@ -675,19 +683,6 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 10: {
-                emu.grasscutter.net.proto.MailDataOuterClass.MailData m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.MailDataOuterClass.MailData.parser(),
-                        extensionRegistry);
-                if (ChangeMailListBuilder_ == null) {
-                  ensureChangeMailListIsMutable();
-                  ChangeMailList_.add(m);
-                } else {
-                  ChangeMailListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 10
               case 40: {
                 int v = input.readUInt32();
                 ensureDelMailIdListIsMutable();
@@ -704,7 +699,20 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
                 input.popLimit(limit);
                 break;
               } // case 42
-              case 114: {
+              case 106: {
+                emu.grasscutter.net.proto.MailDataOuterClass.MailData m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.MailDataOuterClass.MailData.parser(),
+                        extensionRegistry);
+                if (ChangeMailListBuilder_ == null) {
+                  ensureChangeMailListIsMutable();
+                  ChangeMailList_.add(m);
+                } else {
+                  ChangeMailListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 106
+              case 122: {
                 emu.grasscutter.net.proto.MailDataOuterClass.MailData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.MailDataOuterClass.MailData.parser(),
@@ -716,7 +724,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
                   mailListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 122
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -831,7 +839,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.MailDataOuterClass.MailData, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder, emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> ChangeMailListBuilder_;
 
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> getChangeMailListList() {
         if (ChangeMailListBuilder_ == null) {
@@ -841,7 +849,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public int getChangeMailListCount() {
         if (ChangeMailListBuilder_ == null) {
@@ -851,7 +859,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailData getChangeMailList(int index) {
         if (ChangeMailListBuilder_ == null) {
@@ -861,7 +869,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public Builder setChangeMailList(
           int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
@@ -876,7 +884,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public Builder setChangeMailList(
           int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
@@ -890,7 +898,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public Builder addChangeMailList(emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
         if (ChangeMailListBuilder_ == null) {
@@ -904,7 +912,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public Builder addChangeMailList(
           int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
@@ -919,7 +927,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public Builder addChangeMailList(
           emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
@@ -933,7 +941,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public Builder addChangeMailList(
           int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
@@ -947,7 +955,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public Builder addAllChangeMailList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailData> values) {
@@ -962,7 +970,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public Builder clearChangeMailList() {
         if (ChangeMailListBuilder_ == null) {
@@ -975,7 +983,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public Builder removeChangeMailList(int index) {
         if (ChangeMailListBuilder_ == null) {
@@ -988,14 +996,14 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder getChangeMailListBuilder(
           int index) {
         return internalGetChangeMailListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getChangeMailListOrBuilder(
           int index) {
@@ -1005,7 +1013,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
            getChangeMailListOrBuilderList() {
@@ -1016,14 +1024,14 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder addChangeMailListBuilder() {
         return internalGetChangeMailListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MailDataOuterClass.MailData.getDefaultInstance());
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder addChangeMailListBuilder(
           int index) {
@@ -1031,7 +1039,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.getDefaultInstance());
       }
       /**
-       * <code>repeated .MailData _change_mail_list = 1;</code>
+       * <code>repeated .MailData _change_mail_list = 13;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder> 
            getChangeMailListBuilderList() {
@@ -1065,7 +1073,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.MailDataOuterClass.MailData, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder, emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> mailListBuilder_;
 
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData> getMailListList() {
         if (mailListBuilder_ == null) {
@@ -1075,7 +1083,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public int getMailListCount() {
         if (mailListBuilder_ == null) {
@@ -1085,7 +1093,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailData getMailList(int index) {
         if (mailListBuilder_ == null) {
@@ -1095,7 +1103,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public Builder setMailList(
           int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
@@ -1110,7 +1118,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public Builder setMailList(
           int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
@@ -1124,7 +1132,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public Builder addMailList(emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
         if (mailListBuilder_ == null) {
@@ -1138,7 +1146,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public Builder addMailList(
           int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData value) {
@@ -1153,7 +1161,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public Builder addMailList(
           emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
@@ -1167,7 +1175,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public Builder addMailList(
           int index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder builderForValue) {
@@ -1181,7 +1189,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public Builder addAllMailList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailData> values) {
@@ -1196,7 +1204,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public Builder clearMailList() {
         if (mailListBuilder_ == null) {
@@ -1209,7 +1217,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public Builder removeMailList(int index) {
         if (mailListBuilder_ == null) {
@@ -1222,14 +1230,14 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder getMailListBuilder(
           int index) {
         return internalGetMailListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder getMailListOrBuilder(
           int index) {
@@ -1239,7 +1247,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.MailDataOuterClass.MailDataOrBuilder> 
            getMailListOrBuilderList() {
@@ -1250,14 +1258,14 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder addMailListBuilder() {
         return internalGetMailListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.MailDataOuterClass.MailData.getDefaultInstance());
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder addMailListBuilder(
           int index) {
@@ -1265,7 +1273,7 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.MailDataOuterClass.MailData.getDefaultInstance());
       }
       /**
-       * <code>repeated .MailData mail_list = 14;</code>
+       * <code>repeated .MailData mail_list = 15;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.MailDataOuterClass.MailData.Builder> 
            getMailListBuilderList() {
@@ -1353,8 +1361,8 @@ public final class MailChangeNotifyOuterClass extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n\026MailChangeNotify.proto\032\016MailData.proto" +
       "\"p\n\020MailChangeNotify\022\030\n\020del_mail_id_list" +
-      "\030\005 \003(\r\022$\n\021_change_mail_list\030\001 \003(\0132\t.Mail" +
-      "Data\022\034\n\tmail_list\030\016 \003(\0132\t.MailDataB\033\n\031em" +
+      "\030\005 \003(\r\022$\n\021_change_mail_list\030\r \003(\0132\t.Mail" +
+      "Data\022\034\n\tmail_list\030\017 \003(\0132\t.MailDataB\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

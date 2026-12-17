@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 7851
+message _AquariumSellEditorDecoUpdateRsp {
+  bool is_add = 3;
+  uint32 item_id = 10;
+  uint32 pos_id = 12;
+  int32 retcode = 13;
+}

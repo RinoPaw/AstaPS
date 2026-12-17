@@ -31,30 +31,34 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     java.util.List<emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo> 
         getProgressInfoListList();
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo getProgressInfoList(int index);
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     int getProgressInfoListCount();
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfoOrBuilder> 
         getProgressInfoListOrBuilderList();
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfoOrBuilder getProgressInfoListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 27561
+   * </pre>
+   *
    * Protobuf type {@code _AddQuestContentProgressBatchReq}
    */
   public static final class _AddQuestContentProgressBatchReq extends
@@ -97,18 +101,18 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
               emu.grasscutter.net.proto.AddQuestContentProgressBatchReq._AddQuestContentProgressBatchReq.class, emu.grasscutter.net.proto.AddQuestContentProgressBatchReq._AddQuestContentProgressBatchReq.Builder.class);
     }
 
-    public static final int PROGRESS_INFO_LIST_FIELD_NUMBER = 4;
+    public static final int PROGRESS_INFO_LIST_FIELD_NUMBER = 10;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo> progressInfoList_;
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo> getProgressInfoListList() {
       return progressInfoList_;
     }
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfoOrBuilder> 
@@ -116,21 +120,21 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
       return progressInfoList_;
     }
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     @java.lang.Override
     public int getProgressInfoListCount() {
       return progressInfoList_.size();
     }
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo getProgressInfoList(int index) {
       return progressInfoList_.get(index);
     }
     /**
-     * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+     * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfoOrBuilder getProgressInfoListOrBuilder(
@@ -153,7 +157,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < progressInfoList_.size(); i++) {
-        output.writeMessage(4, progressInfoList_.get(i));
+        output.writeMessage(10, progressInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27561
+     * </pre>
+     *
      * Protobuf type {@code _AddQuestContentProgressBatchReq}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 82: {
                 emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.parser(),
@@ -469,7 +477,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
                   progressInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 34
+              } // case 82
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
           emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo, emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder, emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfoOrBuilder> progressInfoListBuilder_;
 
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo> getProgressInfoListList() {
         if (progressInfoListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public int getProgressInfoListCount() {
         if (progressInfoListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo getProgressInfoList(int index) {
         if (progressInfoListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public Builder setProgressInfoList(
           int index, emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo value) {
@@ -545,7 +553,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public Builder setProgressInfoList(
           int index, emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public Builder addProgressInfoList(emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo value) {
         if (progressInfoListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public Builder addProgressInfoList(
           int index, emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo value) {
@@ -588,7 +596,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public Builder addProgressInfoList(
           emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public Builder addProgressInfoList(
           int index, emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public Builder addAllProgressInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo> values) {
@@ -631,7 +639,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public Builder clearProgressInfoList() {
         if (progressInfoListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public Builder removeProgressInfoList(int index) {
         if (progressInfoListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder getProgressInfoListBuilder(
           int index) {
         return internalGetProgressInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfoOrBuilder getProgressInfoListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfoOrBuilder> 
            getProgressInfoListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder addProgressInfoListBuilder() {
         return internalGetProgressInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder addProgressInfoListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._QuestProgressInfo progress_info_list = 4;</code>
+       * <code>repeated ._QuestProgressInfo progress_info_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.QuestProgressInfo._QuestProgressInfo.Builder> 
            getProgressInfoListBuilderList() {
@@ -789,7 +797,7 @@ public final class AddQuestContentProgressBatchReq extends com.google.protobuf.G
       "\n&_AddQuestContentProgressBatchReq.proto" +
       "\032\030_QuestProgressInfo.proto\"S\n _AddQuestC" +
       "ontentProgressBatchReq\022/\n\022progress_info_" +
-      "list\030\004 \003(\0132\023._QuestProgressInfoB\033\n\031emu.g" +
+      "list\030\n \003(\0132\023._QuestProgressInfoB\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

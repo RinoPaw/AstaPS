@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "MatchReason.proto";
+import "MatchType.proto";
+
+// CmdId: 69
+message PlayerMatchStopNotify {
+  MatchReason reason = 7;
+  uint32 host_uid = 11;
+  MatchType match_type = 15;
+}

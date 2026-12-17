@@ -31,12 +31,6 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 element_type = 4;</code>
-     * @return The elementType.
-     */
-    int getElementType();
-
-    /**
      * <code>repeated ._GameplayRecommendationWeaponUseData weapon_list = 6;</code>
      */
     java.util.List<emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData> 
@@ -59,6 +53,12 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
      */
     emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseDataOrBuilder getWeaponListOrBuilder(
         int index);
+
+    /**
+     * <code>uint32 element_type = 8;</code>
+     * @return The elementType.
+     */
+    int getElementType();
   }
   /**
    * Protobuf type {@code _GameplayRecommendationElementWeaponResponse}
@@ -103,17 +103,6 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
               emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.class, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.Builder.class);
     }
 
-    public static final int ELEMENT_TYPE_FIELD_NUMBER = 4;
-    private int elementType_ = 0;
-    /**
-     * <code>uint32 element_type = 4;</code>
-     * @return The elementType.
-     */
-    @java.lang.Override
-    public int getElementType() {
-      return elementType_;
-    }
-
     public static final int WEAPON_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData> weaponList_;
@@ -155,6 +144,17 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
       return weaponList_.get(index);
     }
 
+    public static final int ELEMENT_TYPE_FIELD_NUMBER = 8;
+    private int elementType_ = 0;
+    /**
+     * <code>uint32 element_type = 8;</code>
+     * @return The elementType.
+     */
+    @java.lang.Override
+    public int getElementType() {
+      return elementType_;
+    }
+
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -169,20 +169,16 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (elementType_ != 0) {
-        output.writeUInt32(4, elementType_);
-      }
       for (int i = 0; i < weaponList_.size(); i++) {
         output.writeMessage(6, weaponList_.get(i));
+      }
+      if (elementType_ != 0) {
+        output.writeUInt32(8, elementType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (elementType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, elementType_);
-      }
 
           {
             final int count = weaponList_.size();
@@ -192,6 +188,10 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
             }
             size += 1 * count;
           }
+      if (elementType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, elementType_);
+      }
       return size;
     }
     @java.lang.Override
@@ -216,10 +216,10 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
       }
       emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse other = (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse) obj;
 
-      if (getElementType()
-          != other.getElementType()) return false;
       if (!getWeaponListList()
           .equals(other.getWeaponListList())) return false;
+      if (getElementType()
+          != other.getElementType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +231,12 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + ELEMENT_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getElementType();
       if (getWeaponListCount() > 0) {
         hash = (37 * hash) + WEAPON_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getWeaponListList().hashCode();
       }
+      hash = (37 * hash) + ELEMENT_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getElementType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,14 +368,14 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        elementType_ = 0;
         if (weaponListBuilder_ == null) {
           weaponList_ = java.util.Collections.emptyList();
         } else {
           weaponList_ = null;
           weaponListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
+        elementType_ = 0;
         return this;
       }
 
@@ -410,9 +410,9 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse result) {
         if (weaponListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             weaponList_ = java.util.Collections.unmodifiableList(weaponList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.weaponList_ = weaponList_;
         } else {
@@ -422,7 +422,7 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
 
       private void buildPartial0(emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.elementType_ = elementType_;
         }
       }
@@ -439,14 +439,11 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse other) {
         if (other == emu.grasscutter.net.proto.GameplayRecommendationElementWeaponResponse._GameplayRecommendationElementWeaponResponse.getDefaultInstance()) return this;
-        if (other.getElementType() != 0) {
-          setElementType(other.getElementType());
-        }
         if (weaponListBuilder_ == null) {
           if (!other.weaponList_.isEmpty()) {
             if (weaponList_.isEmpty()) {
               weaponList_ = other.weaponList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureWeaponListIsMutable();
               weaponList_.addAll(other.weaponList_);
@@ -459,7 +456,7 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
               weaponListBuilder_.dispose();
               weaponListBuilder_ = null;
               weaponList_ = other.weaponList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               weaponListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetWeaponListFieldBuilder() : null;
@@ -467,6 +464,9 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
               weaponListBuilder_.addAllMessages(other.weaponList_);
             }
           }
+        }
+        if (other.getElementType() != 0) {
+          setElementType(other.getElementType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -492,11 +492,6 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
               case 0:
                 done = true;
                 break;
-              case 32: {
-                elementType_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 32
               case 50: {
                 emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData m =
                     input.readMessage(
@@ -510,6 +505,11 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
                 }
                 break;
               } // case 50
+              case 64: {
+                elementType_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,44 +527,12 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
       }
       private int bitField0_;
 
-      private int elementType_ ;
-      /**
-       * <code>uint32 element_type = 4;</code>
-       * @return The elementType.
-       */
-      @java.lang.Override
-      public int getElementType() {
-        return elementType_;
-      }
-      /**
-       * <code>uint32 element_type = 4;</code>
-       * @param value The elementType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setElementType(int value) {
-
-        elementType_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 element_type = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearElementType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        elementType_ = 0;
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData> weaponList_ =
         java.util.Collections.emptyList();
       private void ensureWeaponListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           weaponList_ = new java.util.ArrayList<emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData>(weaponList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -708,7 +676,7 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
       public Builder clearWeaponList() {
         if (weaponListBuilder_ == null) {
           weaponList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           weaponListBuilder_.clear();
@@ -785,12 +753,44 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
           weaponListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseData.Builder, emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData._GameplayRecommendationWeaponUseDataOrBuilder>(
                   weaponList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           weaponList_ = null;
         }
         return weaponListBuilder_;
+      }
+
+      private int elementType_ ;
+      /**
+       * <code>uint32 element_type = 8;</code>
+       * @return The elementType.
+       */
+      @java.lang.Override
+      public int getElementType() {
+        return elementType_;
+      }
+      /**
+       * <code>uint32 element_type = 8;</code>
+       * @param value The elementType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setElementType(int value) {
+
+        elementType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 element_type = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearElementType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        elementType_ = 0;
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:_GameplayRecommendationElementWeaponResponse)
@@ -861,9 +861,9 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
       "\n2_GameplayRecommendationElementWeaponRe" +
       "sponse.proto\032*_GameplayRecommendationWea" +
       "ponUseData.proto\"\200\001\n,_GameplayRecommenda" +
-      "tionElementWeaponResponse\022\024\n\014element_typ" +
-      "e\030\004 \001(\r\022:\n\013weapon_list\030\006 \003(\0132%._Gameplay" +
-      "RecommendationWeaponUseDataB\033\n\031emu.grass" +
+      "tionElementWeaponResponse\022:\n\013weapon_list" +
+      "\030\006 \003(\0132%._GameplayRecommendationWeaponUs" +
+      "eData\022\024\n\014element_type\030\010 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -876,7 +876,7 @@ public final class GameplayRecommendationElementWeaponResponse extends com.googl
     internal_static__GameplayRecommendationElementWeaponResponse_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__GameplayRecommendationElementWeaponResponse_descriptor,
-        new java.lang.String[] { "ElementType", "WeaponList", });
+        new java.lang.String[] { "WeaponList", "ElementType", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GameplayRecommendationWeaponUseData.getDescriptor();
   }

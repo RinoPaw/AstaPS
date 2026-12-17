@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanV5GreetingCardPictureOuterClass";
+
+import "NAHPFLPEMGO.proto";
+
+message _LanV5GreetingCardPicture {
+  repeated NAHPFLPEMGO card_list = 7;
+  uint32 pic_id = 13;
+}

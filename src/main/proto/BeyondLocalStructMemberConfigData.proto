@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalParamTypeData.proto";
+import "BeyondLocalParamValue.proto";
+import "BeyondParamEnumType.proto";
+
+message BeyondLocalStructMemberConfigData {
+  BeyondLocalParamTypeData param_type = 1;
+  bool DKNAEKDPMAH = 2;
+  BeyondLocalParamValue default_value = 3;
+  uint32 PBKKIPMNOFN = 4;
+  string member_name = 5;
+  string key = 501;
+  BeyondParamEnumType param_enum_type = 502;
+  uint32 id = 503;
+}

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalBaseColliderData.proto";
+
+message BeyondLocalSubCollisionData {
+  int32 id = 1;
+  bool is_active = 2;
+  bool climbable = 3;
+  repeated BeyondLocalBaseColliderData collider_list = 4;
+  bool JPOACODOHEB = 5;
+  string collision_name = 502;
+}

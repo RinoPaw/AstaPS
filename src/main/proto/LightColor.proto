@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum LightColor {
+  LightColor_LIGHT_COLOR_WHITE = 0;
+  LightColor_LIGHT_COLOR_GREEN = 1;
+  LightColor_LIGHT_COLOR_BLUE = 2;
+  LightColor_LIGHT_COLOR_ORANGE = 3;
+  LightColor_LIGHT_COLOR_RED = 4;
+}

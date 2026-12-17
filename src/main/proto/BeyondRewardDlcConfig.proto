@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondDlcRewardType.proto";
+import "_BeyondDlcItemQuality.proto";
+
+message BeyondRewardDlcConfig {
+  uint32 dlc_id = 1;
+  uint32 IEOHCDHHJPP = 2;
+  uint32 OGHMFCEOJGD = 3;
+  BeyondDlcRewardType DAGIHBCEGED = 4;
+  _BeyondDlcItemQuality LJNPACEPKGI = 5;
+}

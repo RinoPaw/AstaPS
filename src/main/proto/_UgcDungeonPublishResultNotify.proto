@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 24637
+message _UgcDungeonPublishResultNotify {
+  uint32 result = 7;
+  bool _is_pass_audit = 14;
+  uint64 guid = 15;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_BeyondChatChannelInfo.proto";
+
+// CmdId: 20481
+message _BeyondChatChannelDataNotify {
+  repeated _BeyondChatChannelInfo _beyond_channel_info_list = 2;
+}

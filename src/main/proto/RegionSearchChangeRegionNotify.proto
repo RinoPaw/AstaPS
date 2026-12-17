@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RegionEvent.proto";
+
+// CmdId: 29278
+message RegionSearchChangeRegionNotify {
+  RegionEvent event = 6;
+  uint32 region_id = 11;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 1658
+message IceCreatureGadgetUnlockNotify {
+  repeated uint32 OILLOKAPPBE = 5;
+  repeated uint32 unlocked_gadget_id_list = 12;
+}

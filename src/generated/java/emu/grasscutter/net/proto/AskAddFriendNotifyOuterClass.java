@@ -31,27 +31,31 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.FriendBrief target_friend_brief = 11;</code>
+     * <code>.FriendBrief target_friend_brief = 1;</code>
      * @return Whether the targetFriendBrief field is set.
      */
     boolean hasTargetFriendBrief();
     /**
-     * <code>.FriendBrief target_friend_brief = 11;</code>
+     * <code>.FriendBrief target_friend_brief = 1;</code>
      * @return The targetFriendBrief.
      */
     emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief getTargetFriendBrief();
     /**
-     * <code>.FriendBrief target_friend_brief = 11;</code>
+     * <code>.FriendBrief target_friend_brief = 1;</code>
      */
     emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder getTargetFriendBriefOrBuilder();
 
     /**
-     * <code>uint32 target_uid = 2;</code>
+     * <code>uint32 target_uid = 11;</code>
      * @return The targetUid.
      */
     int getTargetUid();
   }
   /**
+   * <pre>
+   * CmdId: 6836
+   * </pre>
+   *
    * Protobuf type {@code AskAddFriendNotify}
    */
   public static final class AskAddFriendNotify extends
@@ -94,10 +98,10 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
     }
 
     private int bitField0_;
-    public static final int TARGET_FRIEND_BRIEF_FIELD_NUMBER = 11;
+    public static final int TARGET_FRIEND_BRIEF_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief targetFriendBrief_;
     /**
-     * <code>.FriendBrief target_friend_brief = 11;</code>
+     * <code>.FriendBrief target_friend_brief = 1;</code>
      * @return Whether the targetFriendBrief field is set.
      */
     @java.lang.Override
@@ -105,7 +109,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.FriendBrief target_friend_brief = 11;</code>
+     * <code>.FriendBrief target_friend_brief = 1;</code>
      * @return The targetFriendBrief.
      */
     @java.lang.Override
@@ -113,17 +117,17 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
       return targetFriendBrief_ == null ? emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.getDefaultInstance() : targetFriendBrief_;
     }
     /**
-     * <code>.FriendBrief target_friend_brief = 11;</code>
+     * <code>.FriendBrief target_friend_brief = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder getTargetFriendBriefOrBuilder() {
       return targetFriendBrief_ == null ? emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.getDefaultInstance() : targetFriendBrief_;
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 2;
+    public static final int TARGET_UID_FIELD_NUMBER = 11;
     private int targetUid_ = 0;
     /**
-     * <code>uint32 target_uid = 2;</code>
+     * <code>uint32 target_uid = 11;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -145,23 +149,23 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (targetUid_ != 0) {
-        output.writeUInt32(2, targetUid_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(11, getTargetFriendBrief());
+        output.writeMessage(1, getTargetFriendBrief());
+      }
+      if (targetUid_ != 0) {
+        output.writeUInt32(11, targetUid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (targetUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, targetUid_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getTargetFriendBrief());
+          .computeMessageSize(1, getTargetFriendBrief());
+      }
+      if (targetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, targetUid_);
       }
       return size;
     }
@@ -309,6 +313,10 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6836
+     * </pre>
+     *
      * Protobuf type {@code AskAddFriendNotify}
      */
     public static final class Builder extends
@@ -442,18 +450,18 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
-                targetUid_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 90: {
+              case 10: {
                 input.readMessage(
                     internalGetTargetFriendBriefFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 90
+              } // case 10
+              case 88: {
+                targetUid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -475,14 +483,14 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder> targetFriendBriefBuilder_;
       /**
-       * <code>.FriendBrief target_friend_brief = 11;</code>
+       * <code>.FriendBrief target_friend_brief = 1;</code>
        * @return Whether the targetFriendBrief field is set.
        */
       public boolean hasTargetFriendBrief() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.FriendBrief target_friend_brief = 11;</code>
+       * <code>.FriendBrief target_friend_brief = 1;</code>
        * @return The targetFriendBrief.
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief getTargetFriendBrief() {
@@ -493,7 +501,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.FriendBrief target_friend_brief = 11;</code>
+       * <code>.FriendBrief target_friend_brief = 1;</code>
        */
       public Builder setTargetFriendBrief(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief value) {
         if (targetFriendBriefBuilder_ == null) {
@@ -507,7 +515,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FriendBrief target_friend_brief = 11;</code>
+       * <code>.FriendBrief target_friend_brief = 1;</code>
        */
       public Builder setTargetFriendBrief(
           emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder builderForValue) {
@@ -521,7 +529,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FriendBrief target_friend_brief = 11;</code>
+       * <code>.FriendBrief target_friend_brief = 1;</code>
        */
       public Builder mergeTargetFriendBrief(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief value) {
         if (targetFriendBriefBuilder_ == null) {
@@ -542,7 +550,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FriendBrief target_friend_brief = 11;</code>
+       * <code>.FriendBrief target_friend_brief = 1;</code>
        */
       public Builder clearTargetFriendBrief() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -555,7 +563,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.FriendBrief target_friend_brief = 11;</code>
+       * <code>.FriendBrief target_friend_brief = 1;</code>
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder getTargetFriendBriefBuilder() {
         bitField0_ |= 0x00000001;
@@ -563,7 +571,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
         return internalGetTargetFriendBriefFieldBuilder().getBuilder();
       }
       /**
-       * <code>.FriendBrief target_friend_brief = 11;</code>
+       * <code>.FriendBrief target_friend_brief = 1;</code>
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder getTargetFriendBriefOrBuilder() {
         if (targetFriendBriefBuilder_ != null) {
@@ -574,7 +582,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>.FriendBrief target_friend_brief = 11;</code>
+       * <code>.FriendBrief target_friend_brief = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder> 
@@ -592,7 +600,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 2;</code>
+       * <code>uint32 target_uid = 11;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -600,7 +608,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 2;</code>
+       * <code>uint32 target_uid = 11;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -612,7 +620,7 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 target_uid = 2;</code>
+       * <code>uint32 target_uid = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -689,8 +697,8 @@ public final class AskAddFriendNotifyOuterClass extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n\030AskAddFriendNotify.proto\032\021FriendBrief." +
       "proto\"S\n\022AskAddFriendNotify\022)\n\023target_fr" +
-      "iend_brief\030\013 \001(\0132\014.FriendBrief\022\022\n\ntarget" +
-      "_uid\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "iend_brief\030\001 \001(\0132\014.FriendBrief\022\022\n\ntarget" +
+      "_uid\030\013 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanV5GreetingCardSetCommunityCardLikedRspOuterClass";
+
+import "UgcType.proto";
+
+// CmdId: 3525
+message _LanV5GreetingCardSetCommunityCardLikedRsp {
+  uint64 ugc_guid = 2;
+  UgcType ugc_type = 3;
+  bool FBIPIOFOENC = 5;
+  int32 retcode = 11;
+}

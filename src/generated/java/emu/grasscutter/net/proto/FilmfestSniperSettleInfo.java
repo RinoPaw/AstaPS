@@ -37,16 +37,16 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
     int getLevelId();
 
     /**
-     * <code>float CJFPPKKJLMK = 3;</code>
-     * @return The cJFPPKKJLMK.
+     * <code>uint32 DCMMILPPDOF = 2;</code>
+     * @return The dCMMILPPDOF.
      */
-    float getCJFPPKKJLMK();
+    int getDCMMILPPDOF();
 
     /**
-     * <code>uint32 PAGGBIOEHOO = 2;</code>
-     * @return The pAGGBIOEHOO.
+     * <code>float KIOENIMKFJM = 3;</code>
+     * @return The kIOENIMKFJM.
      */
-    int getPAGGBIOEHOO();
+    float getKIOENIMKFJM();
   }
   /**
    * Protobuf type {@code _FilmfestSniperSettleInfo}
@@ -101,26 +101,26 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
       return levelId_;
     }
 
-    public static final int CJFPPKKJLMK_FIELD_NUMBER = 3;
-    private float cJFPPKKJLMK_ = 0F;
+    public static final int DCMMILPPDOF_FIELD_NUMBER = 2;
+    private int dCMMILPPDOF_ = 0;
     /**
-     * <code>float CJFPPKKJLMK = 3;</code>
-     * @return The cJFPPKKJLMK.
+     * <code>uint32 DCMMILPPDOF = 2;</code>
+     * @return The dCMMILPPDOF.
      */
     @java.lang.Override
-    public float getCJFPPKKJLMK() {
-      return cJFPPKKJLMK_;
+    public int getDCMMILPPDOF() {
+      return dCMMILPPDOF_;
     }
 
-    public static final int PAGGBIOEHOO_FIELD_NUMBER = 2;
-    private int pAGGBIOEHOO_ = 0;
+    public static final int KIOENIMKFJM_FIELD_NUMBER = 3;
+    private float kIOENIMKFJM_ = 0F;
     /**
-     * <code>uint32 PAGGBIOEHOO = 2;</code>
-     * @return The pAGGBIOEHOO.
+     * <code>float KIOENIMKFJM = 3;</code>
+     * @return The kIOENIMKFJM.
      */
     @java.lang.Override
-    public int getPAGGBIOEHOO() {
-      return pAGGBIOEHOO_;
+    public float getKIOENIMKFJM() {
+      return kIOENIMKFJM_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -140,11 +140,11 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
       if (levelId_ != 0) {
         output.writeUInt32(1, levelId_);
       }
-      if (pAGGBIOEHOO_ != 0) {
-        output.writeUInt32(2, pAGGBIOEHOO_);
+      if (dCMMILPPDOF_ != 0) {
+        output.writeUInt32(2, dCMMILPPDOF_);
       }
-      if (java.lang.Float.floatToRawIntBits(cJFPPKKJLMK_) != 0) {
-        output.writeFloat(3, cJFPPKKJLMK_);
+      if (java.lang.Float.floatToRawIntBits(kIOENIMKFJM_) != 0) {
+        output.writeFloat(3, kIOENIMKFJM_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -154,13 +154,13 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, levelId_);
       }
-      if (pAGGBIOEHOO_ != 0) {
+      if (dCMMILPPDOF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, pAGGBIOEHOO_);
+          .computeUInt32Size(2, dCMMILPPDOF_);
       }
-      if (java.lang.Float.floatToRawIntBits(cJFPPKKJLMK_) != 0) {
+      if (java.lang.Float.floatToRawIntBits(kIOENIMKFJM_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(3, cJFPPKKJLMK_);
+          .computeFloatSize(3, kIOENIMKFJM_);
       }
       return size;
     }
@@ -188,11 +188,11 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
 
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (java.lang.Float.floatToIntBits(getCJFPPKKJLMK())
+      if (getDCMMILPPDOF()
+          != other.getDCMMILPPDOF()) return false;
+      if (java.lang.Float.floatToIntBits(getKIOENIMKFJM())
           != java.lang.Float.floatToIntBits(
-              other.getCJFPPKKJLMK())) return false;
-      if (getPAGGBIOEHOO()
-          != other.getPAGGBIOEHOO()) return false;
+              other.getKIOENIMKFJM())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -206,11 +206,11 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + CJFPPKKJLMK_FIELD_NUMBER;
+      hash = (37 * hash) + DCMMILPPDOF_FIELD_NUMBER;
+      hash = (53 * hash) + getDCMMILPPDOF();
+      hash = (37 * hash) + KIOENIMKFJM_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getCJFPPKKJLMK());
-      hash = (37 * hash) + PAGGBIOEHOO_FIELD_NUMBER;
-      hash = (53 * hash) + getPAGGBIOEHOO();
+          getKIOENIMKFJM());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -343,8 +343,8 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
         super.clear();
         bitField0_ = 0;
         levelId_ = 0;
-        cJFPPKKJLMK_ = 0F;
-        pAGGBIOEHOO_ = 0;
+        dCMMILPPDOF_ = 0;
+        kIOENIMKFJM_ = 0F;
         return this;
       }
 
@@ -382,10 +382,10 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
           result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.cJFPPKKJLMK_ = cJFPPKKJLMK_;
+          result.dCMMILPPDOF_ = dCMMILPPDOF_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.pAGGBIOEHOO_ = pAGGBIOEHOO_;
+          result.kIOENIMKFJM_ = kIOENIMKFJM_;
         }
       }
 
@@ -404,11 +404,11 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getCJFPPKKJLMK()) != 0) {
-          setCJFPPKKJLMK(other.getCJFPPKKJLMK());
+        if (other.getDCMMILPPDOF() != 0) {
+          setDCMMILPPDOF(other.getDCMMILPPDOF());
         }
-        if (other.getPAGGBIOEHOO() != 0) {
-          setPAGGBIOEHOO(other.getPAGGBIOEHOO());
+        if (java.lang.Float.floatToRawIntBits(other.getKIOENIMKFJM()) != 0) {
+          setKIOENIMKFJM(other.getKIOENIMKFJM());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -440,13 +440,13 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
                 break;
               } // case 8
               case 16: {
-                pAGGBIOEHOO_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                dCMMILPPDOF_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 29: {
-                cJFPPKKJLMK_ = input.readFloat();
-                bitField0_ |= 0x00000002;
+                kIOENIMKFJM_ = input.readFloat();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 29
               default: {
@@ -498,66 +498,66 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
         return this;
       }
 
-      private float cJFPPKKJLMK_ ;
+      private int dCMMILPPDOF_ ;
       /**
-       * <code>float CJFPPKKJLMK = 3;</code>
-       * @return The cJFPPKKJLMK.
+       * <code>uint32 DCMMILPPDOF = 2;</code>
+       * @return The dCMMILPPDOF.
        */
       @java.lang.Override
-      public float getCJFPPKKJLMK() {
-        return cJFPPKKJLMK_;
+      public int getDCMMILPPDOF() {
+        return dCMMILPPDOF_;
       }
       /**
-       * <code>float CJFPPKKJLMK = 3;</code>
-       * @param value The cJFPPKKJLMK to set.
+       * <code>uint32 DCMMILPPDOF = 2;</code>
+       * @param value The dCMMILPPDOF to set.
        * @return This builder for chaining.
        */
-      public Builder setCJFPPKKJLMK(float value) {
+      public Builder setDCMMILPPDOF(int value) {
 
-        cJFPPKKJLMK_ = value;
+        dCMMILPPDOF_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>float CJFPPKKJLMK = 3;</code>
+       * <code>uint32 DCMMILPPDOF = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCJFPPKKJLMK() {
+      public Builder clearDCMMILPPDOF() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        cJFPPKKJLMK_ = 0F;
+        dCMMILPPDOF_ = 0;
         onChanged();
         return this;
       }
 
-      private int pAGGBIOEHOO_ ;
+      private float kIOENIMKFJM_ ;
       /**
-       * <code>uint32 PAGGBIOEHOO = 2;</code>
-       * @return The pAGGBIOEHOO.
+       * <code>float KIOENIMKFJM = 3;</code>
+       * @return The kIOENIMKFJM.
        */
       @java.lang.Override
-      public int getPAGGBIOEHOO() {
-        return pAGGBIOEHOO_;
+      public float getKIOENIMKFJM() {
+        return kIOENIMKFJM_;
       }
       /**
-       * <code>uint32 PAGGBIOEHOO = 2;</code>
-       * @param value The pAGGBIOEHOO to set.
+       * <code>float KIOENIMKFJM = 3;</code>
+       * @param value The kIOENIMKFJM to set.
        * @return This builder for chaining.
        */
-      public Builder setPAGGBIOEHOO(int value) {
+      public Builder setKIOENIMKFJM(float value) {
 
-        pAGGBIOEHOO_ = value;
+        kIOENIMKFJM_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PAGGBIOEHOO = 2;</code>
+       * <code>float KIOENIMKFJM = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPAGGBIOEHOO() {
+      public Builder clearKIOENIMKFJM() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        pAGGBIOEHOO_ = 0;
+        kIOENIMKFJM_ = 0F;
         onChanged();
         return this;
       }
@@ -629,8 +629,8 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
     java.lang.String[] descriptorData = {
       "\n\037_FilmfestSniperSettleInfo.proto\"W\n\031_Fi" +
       "lmfestSniperSettleInfo\022\020\n\010level_id\030\001 \001(\r" +
-      "\022\023\n\013CJFPPKKJLMK\030\003 \001(\002\022\023\n\013PAGGBIOEHOO\030\002 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\022\023\n\013DCMMILPPDOF\030\002 \001(\r\022\023\n\013KIOENIMKFJM\030\003 \001" +
+      "(\002B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +641,7 @@ public final class FilmfestSniperSettleInfo extends com.google.protobuf.Generate
     internal_static__FilmfestSniperSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__FilmfestSniperSettleInfo_descriptor,
-        new java.lang.String[] { "LevelId", "CJFPPKKJLMK", "PAGGBIOEHOO", });
+        new java.lang.String[] { "LevelId", "DCMMILPPDOF", "KIOENIMKFJM", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

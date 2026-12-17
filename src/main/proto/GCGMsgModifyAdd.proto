@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGReason.proto";
+
+message GCGMsgModifyAdd {
+  uint32 controller_id = 3;
+  uint32 pos = 4;
+  repeated uint32 card_guid_list = 6;
+  GCGReason reason = 9;
+  uint32 owner_card_guid = 15;
+}

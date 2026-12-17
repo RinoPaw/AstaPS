@@ -31,19 +31,16 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.ModifierDurability modifier_durability = 11;</code>
-     * @return Whether the modifierDurability field is set.
+     * <code>int32 modifier_local_id = 1;</code>
+     * @return The modifierLocalId.
      */
-    boolean hasModifierDurability();
+    int getModifierLocalId();
+
     /**
-     * <code>.ModifierDurability modifier_durability = 11;</code>
-     * @return The modifierDurability.
+     * <code>uint32 parent_ability_entity_id = 2;</code>
+     * @return The parentAbilityEntityId.
      */
-    emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability getModifierDurability();
-    /**
-     * <code>.ModifierDurability modifier_durability = 11;</code>
-     */
-    emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder getModifierDurabilityOrBuilder();
+    int getParentAbilityEntityId();
 
     /**
      * <code>.AbilityString parent_ability_name = 3;</code>
@@ -61,21 +58,6 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder();
 
     /**
-     * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-     * @return Whether the attachedInstancedModifier field is set.
-     */
-    boolean hasAttachedInstancedModifier();
-    /**
-     * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-     * @return The attachedInstancedModifier.
-     */
-    emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier getAttachedInstancedModifier();
-    /**
-     * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-     */
-    emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder getAttachedInstancedModifierOrBuilder();
-
-    /**
      * <code>.AbilityString parent_ability_override = 4;</code>
      * @return Whether the parentAbilityOverride field is set.
      */
@@ -91,45 +73,10 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
     emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityOverrideOrBuilder();
 
     /**
-     * <code>uint32 IEHGPFCDEMH = 15;</code>
-     * @return The iEHGPFCDEMH.
+     * <code>uint32 instanced_ability_id = 5;</code>
+     * @return The instancedAbilityId.
      */
-    int getIEHGPFCDEMH();
-
-    /**
-     * <code>uint32 parent_ability_entity_id = 2;</code>
-     * @return The parentAbilityEntityId.
-     */
-    int getParentAbilityEntityId();
-
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 16;</code>
-     * @return The enum numeric value on the wire for fPDAONBEBHK.
-     */
-    int getFPDAONBEBHKValue();
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 16;</code>
-     * @return The fPDAONBEBHK.
-     */
-    emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM getFPDAONBEBHK();
-
-    /**
-     * <code>bool is_serverbuff_modifier = 14;</code>
-     * @return The isServerbuffModifier.
-     */
-    boolean getIsServerbuffModifier();
-
-    /**
-     * <code>bool is_attached_parent_ability = 10;</code>
-     * @return The isAttachedParentAbility.
-     */
-    boolean getIsAttachedParentAbility();
-
-    /**
-     * <code>float exist_duration = 7;</code>
-     * @return The existDuration.
-     */
-    float getExistDuration();
+    int getInstancedAbilityId();
 
     /**
      * <code>uint32 instanced_modifier_id = 6;</code>
@@ -138,10 +85,25 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
     int getInstancedModifierId();
 
     /**
-     * <code>uint32 sbuff_uid = 12;</code>
-     * @return The sbuffUid.
+     * <code>float exist_duration = 7;</code>
+     * @return The existDuration.
      */
-    int getSbuffUid();
+    float getExistDuration();
+
+    /**
+     * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+     * @return Whether the attachedInstancedModifier field is set.
+     */
+    boolean hasAttachedInstancedModifier();
+    /**
+     * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+     * @return The attachedInstancedModifier.
+     */
+    emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier getAttachedInstancedModifier();
+    /**
+     * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+     */
+    emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder getAttachedInstancedModifierOrBuilder();
 
     /**
      * <code>uint32 apply_entity_id = 9;</code>
@@ -150,16 +112,54 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
     int getApplyEntityId();
 
     /**
-     * <code>uint32 instanced_ability_id = 5;</code>
-     * @return The instancedAbilityId.
+     * <code>bool is_attached_parent_ability = 10;</code>
+     * @return The isAttachedParentAbility.
      */
-    int getInstancedAbilityId();
+    boolean getIsAttachedParentAbility();
 
     /**
-     * <code>int32 modifier_local_id = 1;</code>
-     * @return The modifierLocalId.
+     * <code>.ModifierDurability modifier_durability = 11;</code>
+     * @return Whether the modifierDurability field is set.
      */
-    int getModifierLocalId();
+    boolean hasModifierDurability();
+    /**
+     * <code>.ModifierDurability modifier_durability = 11;</code>
+     * @return The modifierDurability.
+     */
+    emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability getModifierDurability();
+    /**
+     * <code>.ModifierDurability modifier_durability = 11;</code>
+     */
+    emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder getModifierDurabilityOrBuilder();
+
+    /**
+     * <code>uint32 sbuff_uid = 12;</code>
+     * @return The sbuffUid.
+     */
+    int getSbuffUid();
+
+    /**
+     * <code>bool is_serverbuff_modifier = 14;</code>
+     * @return The isServerbuffModifier.
+     */
+    boolean getIsServerbuffModifier();
+
+    /**
+     * <code>uint32 OMNNPNIOIHN = 15;</code>
+     * @return The oMNNPNIOIHN.
+     */
+    int getOMNNPNIOIHN();
+
+    /**
+     * <code>.AbilityModifierType GFLEBPMKNPO = 16;</code>
+     * @return The enum numeric value on the wire for gFLEBPMKNPO.
+     */
+    int getGFLEBPMKNPOValue();
+    /**
+     * <code>.AbilityModifierType GFLEBPMKNPO = 16;</code>
+     * @return The gFLEBPMKNPO.
+     */
+    emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType getGFLEBPMKNPO();
   }
   /**
    * Protobuf type {@code AbilityAppliedModifier}
@@ -183,7 +183,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       super(builder);
     }
     private AbilityAppliedModifier() {
-      fPDAONBEBHK_ = 0;
+      gFLEBPMKNPO_ = 0;
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -205,30 +205,26 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int MODIFIER_DURABILITY_FIELD_NUMBER = 11;
-    private emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability modifierDurability_;
+    public static final int MODIFIER_LOCAL_ID_FIELD_NUMBER = 1;
+    private int modifierLocalId_ = 0;
     /**
-     * <code>.ModifierDurability modifier_durability = 11;</code>
-     * @return Whether the modifierDurability field is set.
+     * <code>int32 modifier_local_id = 1;</code>
+     * @return The modifierLocalId.
      */
     @java.lang.Override
-    public boolean hasModifierDurability() {
-      return ((bitField0_ & 0x00000001) != 0);
+    public int getModifierLocalId() {
+      return modifierLocalId_;
     }
+
+    public static final int PARENT_ABILITY_ENTITY_ID_FIELD_NUMBER = 2;
+    private int parentAbilityEntityId_ = 0;
     /**
-     * <code>.ModifierDurability modifier_durability = 11;</code>
-     * @return The modifierDurability.
+     * <code>uint32 parent_ability_entity_id = 2;</code>
+     * @return The parentAbilityEntityId.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability getModifierDurability() {
-      return modifierDurability_ == null ? emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance() : modifierDurability_;
-    }
-    /**
-     * <code>.ModifierDurability modifier_durability = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder getModifierDurabilityOrBuilder() {
-      return modifierDurability_ == null ? emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance() : modifierDurability_;
+    public int getParentAbilityEntityId() {
+      return parentAbilityEntityId_;
     }
 
     public static final int PARENT_ABILITY_NAME_FIELD_NUMBER = 3;
@@ -239,7 +235,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
      */
     @java.lang.Override
     public boolean hasParentAbilityName() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <code>.AbilityString parent_ability_name = 3;</code>
@@ -255,6 +251,65 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
     @java.lang.Override
     public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityNameOrBuilder() {
       return parentAbilityName_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityName_;
+    }
+
+    public static final int PARENT_ABILITY_OVERRIDE_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString parentAbilityOverride_;
+    /**
+     * <code>.AbilityString parent_ability_override = 4;</code>
+     * @return Whether the parentAbilityOverride field is set.
+     */
+    @java.lang.Override
+    public boolean hasParentAbilityOverride() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>.AbilityString parent_ability_override = 4;</code>
+     * @return The parentAbilityOverride.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getParentAbilityOverride() {
+      return parentAbilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityOverride_;
+    }
+    /**
+     * <code>.AbilityString parent_ability_override = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityOverrideOrBuilder() {
+      return parentAbilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityOverride_;
+    }
+
+    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 5;
+    private int instancedAbilityId_ = 0;
+    /**
+     * <code>uint32 instanced_ability_id = 5;</code>
+     * @return The instancedAbilityId.
+     */
+    @java.lang.Override
+    public int getInstancedAbilityId() {
+      return instancedAbilityId_;
+    }
+
+    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 6;
+    private int instancedModifierId_ = 0;
+    /**
+     * <code>uint32 instanced_modifier_id = 6;</code>
+     * @return The instancedModifierId.
+     */
+    @java.lang.Override
+    public int getInstancedModifierId() {
+      return instancedModifierId_;
+    }
+
+    public static final int EXIST_DURATION_FIELD_NUMBER = 7;
+    private float existDuration_ = 0F;
+    /**
+     * <code>float exist_duration = 7;</code>
+     * @return The existDuration.
+     */
+    @java.lang.Override
+    public float getExistDuration() {
+      return existDuration_;
     }
 
     public static final int ATTACHED_INSTANCED_MODIFIER_FIELD_NUMBER = 8;
@@ -283,81 +338,15 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       return attachedInstancedModifier_ == null ? emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.getDefaultInstance() : attachedInstancedModifier_;
     }
 
-    public static final int PARENT_ABILITY_OVERRIDE_FIELD_NUMBER = 4;
-    private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString parentAbilityOverride_;
+    public static final int APPLY_ENTITY_ID_FIELD_NUMBER = 9;
+    private int applyEntityId_ = 0;
     /**
-     * <code>.AbilityString parent_ability_override = 4;</code>
-     * @return Whether the parentAbilityOverride field is set.
+     * <code>uint32 apply_entity_id = 9;</code>
+     * @return The applyEntityId.
      */
     @java.lang.Override
-    public boolean hasParentAbilityOverride() {
-      return ((bitField0_ & 0x00000008) != 0);
-    }
-    /**
-     * <code>.AbilityString parent_ability_override = 4;</code>
-     * @return The parentAbilityOverride.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString getParentAbilityOverride() {
-      return parentAbilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityOverride_;
-    }
-    /**
-     * <code>.AbilityString parent_ability_override = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityStringOrBuilder getParentAbilityOverrideOrBuilder() {
-      return parentAbilityOverride_ == null ? emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance() : parentAbilityOverride_;
-    }
-
-    public static final int IEHGPFCDEMH_FIELD_NUMBER = 15;
-    private int iEHGPFCDEMH_ = 0;
-    /**
-     * <code>uint32 IEHGPFCDEMH = 15;</code>
-     * @return The iEHGPFCDEMH.
-     */
-    @java.lang.Override
-    public int getIEHGPFCDEMH() {
-      return iEHGPFCDEMH_;
-    }
-
-    public static final int PARENT_ABILITY_ENTITY_ID_FIELD_NUMBER = 2;
-    private int parentAbilityEntityId_ = 0;
-    /**
-     * <code>uint32 parent_ability_entity_id = 2;</code>
-     * @return The parentAbilityEntityId.
-     */
-    @java.lang.Override
-    public int getParentAbilityEntityId() {
-      return parentAbilityEntityId_;
-    }
-
-    public static final int FPDAONBEBHK_FIELD_NUMBER = 16;
-    private int fPDAONBEBHK_ = 0;
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 16;</code>
-     * @return The enum numeric value on the wire for fPDAONBEBHK.
-     */
-    @java.lang.Override public int getFPDAONBEBHKValue() {
-      return fPDAONBEBHK_;
-    }
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 16;</code>
-     * @return The fPDAONBEBHK.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM getFPDAONBEBHK() {
-      emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM result = emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.forNumber(fPDAONBEBHK_);
-      return result == null ? emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.UNRECOGNIZED : result;
-    }
-
-    public static final int IS_SERVERBUFF_MODIFIER_FIELD_NUMBER = 14;
-    private boolean isServerbuffModifier_ = false;
-    /**
-     * <code>bool is_serverbuff_modifier = 14;</code>
-     * @return The isServerbuffModifier.
-     */
-    @java.lang.Override
-    public boolean getIsServerbuffModifier() {
-      return isServerbuffModifier_;
+    public int getApplyEntityId() {
+      return applyEntityId_;
     }
 
     public static final int IS_ATTACHED_PARENT_ABILITY_FIELD_NUMBER = 10;
@@ -371,26 +360,30 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       return isAttachedParentAbility_;
     }
 
-    public static final int EXIST_DURATION_FIELD_NUMBER = 7;
-    private float existDuration_ = 0F;
+    public static final int MODIFIER_DURABILITY_FIELD_NUMBER = 11;
+    private emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability modifierDurability_;
     /**
-     * <code>float exist_duration = 7;</code>
-     * @return The existDuration.
+     * <code>.ModifierDurability modifier_durability = 11;</code>
+     * @return Whether the modifierDurability field is set.
      */
     @java.lang.Override
-    public float getExistDuration() {
-      return existDuration_;
+    public boolean hasModifierDurability() {
+      return ((bitField0_ & 0x00000008) != 0);
     }
-
-    public static final int INSTANCED_MODIFIER_ID_FIELD_NUMBER = 6;
-    private int instancedModifierId_ = 0;
     /**
-     * <code>uint32 instanced_modifier_id = 6;</code>
-     * @return The instancedModifierId.
+     * <code>.ModifierDurability modifier_durability = 11;</code>
+     * @return The modifierDurability.
      */
     @java.lang.Override
-    public int getInstancedModifierId() {
-      return instancedModifierId_;
+    public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability getModifierDurability() {
+      return modifierDurability_ == null ? emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance() : modifierDurability_;
+    }
+    /**
+     * <code>.ModifierDurability modifier_durability = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder getModifierDurabilityOrBuilder() {
+      return modifierDurability_ == null ? emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance() : modifierDurability_;
     }
 
     public static final int SBUFF_UID_FIELD_NUMBER = 12;
@@ -404,37 +397,44 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       return sbuffUid_;
     }
 
-    public static final int APPLY_ENTITY_ID_FIELD_NUMBER = 9;
-    private int applyEntityId_ = 0;
+    public static final int IS_SERVERBUFF_MODIFIER_FIELD_NUMBER = 14;
+    private boolean isServerbuffModifier_ = false;
     /**
-     * <code>uint32 apply_entity_id = 9;</code>
-     * @return The applyEntityId.
+     * <code>bool is_serverbuff_modifier = 14;</code>
+     * @return The isServerbuffModifier.
      */
     @java.lang.Override
-    public int getApplyEntityId() {
-      return applyEntityId_;
+    public boolean getIsServerbuffModifier() {
+      return isServerbuffModifier_;
     }
 
-    public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 5;
-    private int instancedAbilityId_ = 0;
+    public static final int OMNNPNIOIHN_FIELD_NUMBER = 15;
+    private int oMNNPNIOIHN_ = 0;
     /**
-     * <code>uint32 instanced_ability_id = 5;</code>
-     * @return The instancedAbilityId.
+     * <code>uint32 OMNNPNIOIHN = 15;</code>
+     * @return The oMNNPNIOIHN.
      */
     @java.lang.Override
-    public int getInstancedAbilityId() {
-      return instancedAbilityId_;
+    public int getOMNNPNIOIHN() {
+      return oMNNPNIOIHN_;
     }
 
-    public static final int MODIFIER_LOCAL_ID_FIELD_NUMBER = 1;
-    private int modifierLocalId_ = 0;
+    public static final int GFLEBPMKNPO_FIELD_NUMBER = 16;
+    private int gFLEBPMKNPO_ = 0;
     /**
-     * <code>int32 modifier_local_id = 1;</code>
-     * @return The modifierLocalId.
+     * <code>.AbilityModifierType GFLEBPMKNPO = 16;</code>
+     * @return The enum numeric value on the wire for gFLEBPMKNPO.
      */
-    @java.lang.Override
-    public int getModifierLocalId() {
-      return modifierLocalId_;
+    @java.lang.Override public int getGFLEBPMKNPOValue() {
+      return gFLEBPMKNPO_;
+    }
+    /**
+     * <code>.AbilityModifierType GFLEBPMKNPO = 16;</code>
+     * @return The gFLEBPMKNPO.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType getGFLEBPMKNPO() {
+      emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType result = emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.forNumber(gFLEBPMKNPO_);
+      return result == null ? emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -457,10 +457,10 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       if (parentAbilityEntityId_ != 0) {
         output.writeUInt32(2, parentAbilityEntityId_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(3, getParentAbilityName());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(4, getParentAbilityOverride());
       }
       if (instancedAbilityId_ != 0) {
@@ -481,7 +481,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       if (isAttachedParentAbility_ != false) {
         output.writeBool(10, isAttachedParentAbility_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         output.writeMessage(11, getModifierDurability());
       }
       if (sbuffUid_ != 0) {
@@ -490,11 +490,11 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       if (isServerbuffModifier_ != false) {
         output.writeBool(14, isServerbuffModifier_);
       }
-      if (iEHGPFCDEMH_ != 0) {
-        output.writeUInt32(15, iEHGPFCDEMH_);
+      if (oMNNPNIOIHN_ != 0) {
+        output.writeUInt32(15, oMNNPNIOIHN_);
       }
-      if (fPDAONBEBHK_ != emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.LJGEHMILKEM_NORMAL.getNumber()) {
-        output.writeEnum(16, fPDAONBEBHK_);
+      if (gFLEBPMKNPO_ != emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.AbilityModifierType_NORMAL.getNumber()) {
+        output.writeEnum(16, gFLEBPMKNPO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -508,11 +508,11 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(2, parentAbilityEntityId_);
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getParentAbilityName());
       }
-      if (((bitField0_ & 0x00000008) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(4, getParentAbilityOverride());
       }
@@ -540,7 +540,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(10, isAttachedParentAbility_);
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(11, getModifierDurability());
       }
@@ -552,13 +552,13 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(14, isServerbuffModifier_);
       }
-      if (iEHGPFCDEMH_ != 0) {
+      if (oMNNPNIOIHN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, iEHGPFCDEMH_);
+          .computeUInt32Size(15, oMNNPNIOIHN_);
       }
-      if (fPDAONBEBHK_ != emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.LJGEHMILKEM_NORMAL.getNumber()) {
+      if (gFLEBPMKNPO_ != emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.AbilityModifierType_NORMAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(16, fPDAONBEBHK_);
+          .computeEnumSize(16, gFLEBPMKNPO_);
       }
       return size;
     }
@@ -584,48 +584,48 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier other = (emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier) obj;
 
-      if (hasModifierDurability() != other.hasModifierDurability()) return false;
-      if (hasModifierDurability()) {
-        if (!getModifierDurability()
-            .equals(other.getModifierDurability())) return false;
-      }
+      if (getModifierLocalId()
+          != other.getModifierLocalId()) return false;
+      if (getParentAbilityEntityId()
+          != other.getParentAbilityEntityId()) return false;
       if (hasParentAbilityName() != other.hasParentAbilityName()) return false;
       if (hasParentAbilityName()) {
         if (!getParentAbilityName()
             .equals(other.getParentAbilityName())) return false;
-      }
-      if (hasAttachedInstancedModifier() != other.hasAttachedInstancedModifier()) return false;
-      if (hasAttachedInstancedModifier()) {
-        if (!getAttachedInstancedModifier()
-            .equals(other.getAttachedInstancedModifier())) return false;
       }
       if (hasParentAbilityOverride() != other.hasParentAbilityOverride()) return false;
       if (hasParentAbilityOverride()) {
         if (!getParentAbilityOverride()
             .equals(other.getParentAbilityOverride())) return false;
       }
-      if (getIEHGPFCDEMH()
-          != other.getIEHGPFCDEMH()) return false;
-      if (getParentAbilityEntityId()
-          != other.getParentAbilityEntityId()) return false;
-      if (fPDAONBEBHK_ != other.fPDAONBEBHK_) return false;
-      if (getIsServerbuffModifier()
-          != other.getIsServerbuffModifier()) return false;
-      if (getIsAttachedParentAbility()
-          != other.getIsAttachedParentAbility()) return false;
+      if (getInstancedAbilityId()
+          != other.getInstancedAbilityId()) return false;
+      if (getInstancedModifierId()
+          != other.getInstancedModifierId()) return false;
       if (java.lang.Float.floatToIntBits(getExistDuration())
           != java.lang.Float.floatToIntBits(
               other.getExistDuration())) return false;
-      if (getInstancedModifierId()
-          != other.getInstancedModifierId()) return false;
-      if (getSbuffUid()
-          != other.getSbuffUid()) return false;
+      if (hasAttachedInstancedModifier() != other.hasAttachedInstancedModifier()) return false;
+      if (hasAttachedInstancedModifier()) {
+        if (!getAttachedInstancedModifier()
+            .equals(other.getAttachedInstancedModifier())) return false;
+      }
       if (getApplyEntityId()
           != other.getApplyEntityId()) return false;
-      if (getInstancedAbilityId()
-          != other.getInstancedAbilityId()) return false;
-      if (getModifierLocalId()
-          != other.getModifierLocalId()) return false;
+      if (getIsAttachedParentAbility()
+          != other.getIsAttachedParentAbility()) return false;
+      if (hasModifierDurability() != other.hasModifierDurability()) return false;
+      if (hasModifierDurability()) {
+        if (!getModifierDurability()
+            .equals(other.getModifierDurability())) return false;
+      }
+      if (getSbuffUid()
+          != other.getSbuffUid()) return false;
+      if (getIsServerbuffModifier()
+          != other.getIsServerbuffModifier()) return false;
+      if (getOMNNPNIOIHN()
+          != other.getOMNNPNIOIHN()) return false;
+      if (gFLEBPMKNPO_ != other.gFLEBPMKNPO_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -637,47 +637,47 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasModifierDurability()) {
-        hash = (37 * hash) + MODIFIER_DURABILITY_FIELD_NUMBER;
-        hash = (53 * hash) + getModifierDurability().hashCode();
-      }
+      hash = (37 * hash) + MODIFIER_LOCAL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getModifierLocalId();
+      hash = (37 * hash) + PARENT_ABILITY_ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getParentAbilityEntityId();
       if (hasParentAbilityName()) {
         hash = (37 * hash) + PARENT_ABILITY_NAME_FIELD_NUMBER;
         hash = (53 * hash) + getParentAbilityName().hashCode();
-      }
-      if (hasAttachedInstancedModifier()) {
-        hash = (37 * hash) + ATTACHED_INSTANCED_MODIFIER_FIELD_NUMBER;
-        hash = (53 * hash) + getAttachedInstancedModifier().hashCode();
       }
       if (hasParentAbilityOverride()) {
         hash = (37 * hash) + PARENT_ABILITY_OVERRIDE_FIELD_NUMBER;
         hash = (53 * hash) + getParentAbilityOverride().hashCode();
       }
-      hash = (37 * hash) + IEHGPFCDEMH_FIELD_NUMBER;
-      hash = (53 * hash) + getIEHGPFCDEMH();
-      hash = (37 * hash) + PARENT_ABILITY_ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getParentAbilityEntityId();
-      hash = (37 * hash) + FPDAONBEBHK_FIELD_NUMBER;
-      hash = (53 * hash) + fPDAONBEBHK_;
-      hash = (37 * hash) + IS_SERVERBUFF_MODIFIER_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsServerbuffModifier());
-      hash = (37 * hash) + IS_ATTACHED_PARENT_ABILITY_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsAttachedParentAbility());
+      hash = (37 * hash) + INSTANCED_ABILITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getInstancedAbilityId();
+      hash = (37 * hash) + INSTANCED_MODIFIER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getInstancedModifierId();
       hash = (37 * hash) + EXIST_DURATION_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getExistDuration());
-      hash = (37 * hash) + INSTANCED_MODIFIER_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getInstancedModifierId();
-      hash = (37 * hash) + SBUFF_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getSbuffUid();
+      if (hasAttachedInstancedModifier()) {
+        hash = (37 * hash) + ATTACHED_INSTANCED_MODIFIER_FIELD_NUMBER;
+        hash = (53 * hash) + getAttachedInstancedModifier().hashCode();
+      }
       hash = (37 * hash) + APPLY_ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getApplyEntityId();
-      hash = (37 * hash) + INSTANCED_ABILITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getInstancedAbilityId();
-      hash = (37 * hash) + MODIFIER_LOCAL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getModifierLocalId();
+      hash = (37 * hash) + IS_ATTACHED_PARENT_ABILITY_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsAttachedParentAbility());
+      if (hasModifierDurability()) {
+        hash = (37 * hash) + MODIFIER_DURABILITY_FIELD_NUMBER;
+        hash = (53 * hash) + getModifierDurability().hashCode();
+      }
+      hash = (37 * hash) + SBUFF_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getSbuffUid();
+      hash = (37 * hash) + IS_SERVERBUFF_MODIFIER_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsServerbuffModifier());
+      hash = (37 * hash) + OMNNPNIOIHN_FIELD_NUMBER;
+      hash = (53 * hash) + getOMNNPNIOIHN();
+      hash = (37 * hash) + GFLEBPMKNPO_FIELD_NUMBER;
+      hash = (53 * hash) + gFLEBPMKNPO_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -808,47 +808,47 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetModifierDurabilityFieldBuilder();
           internalGetParentAbilityNameFieldBuilder();
-          internalGetAttachedInstancedModifierFieldBuilder();
           internalGetParentAbilityOverrideFieldBuilder();
+          internalGetAttachedInstancedModifierFieldBuilder();
+          internalGetModifierDurabilityFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        modifierDurability_ = null;
-        if (modifierDurabilityBuilder_ != null) {
-          modifierDurabilityBuilder_.dispose();
-          modifierDurabilityBuilder_ = null;
-        }
+        modifierLocalId_ = 0;
+        parentAbilityEntityId_ = 0;
         parentAbilityName_ = null;
         if (parentAbilityNameBuilder_ != null) {
           parentAbilityNameBuilder_.dispose();
           parentAbilityNameBuilder_ = null;
-        }
-        attachedInstancedModifier_ = null;
-        if (attachedInstancedModifierBuilder_ != null) {
-          attachedInstancedModifierBuilder_.dispose();
-          attachedInstancedModifierBuilder_ = null;
         }
         parentAbilityOverride_ = null;
         if (parentAbilityOverrideBuilder_ != null) {
           parentAbilityOverrideBuilder_.dispose();
           parentAbilityOverrideBuilder_ = null;
         }
-        iEHGPFCDEMH_ = 0;
-        parentAbilityEntityId_ = 0;
-        fPDAONBEBHK_ = 0;
-        isServerbuffModifier_ = false;
-        isAttachedParentAbility_ = false;
-        existDuration_ = 0F;
-        instancedModifierId_ = 0;
-        sbuffUid_ = 0;
-        applyEntityId_ = 0;
         instancedAbilityId_ = 0;
-        modifierLocalId_ = 0;
+        instancedModifierId_ = 0;
+        existDuration_ = 0F;
+        attachedInstancedModifier_ = null;
+        if (attachedInstancedModifierBuilder_ != null) {
+          attachedInstancedModifierBuilder_.dispose();
+          attachedInstancedModifierBuilder_ = null;
+        }
+        applyEntityId_ = 0;
+        isAttachedParentAbility_ = false;
+        modifierDurability_ = null;
+        if (modifierDurabilityBuilder_ != null) {
+          modifierDurabilityBuilder_.dispose();
+          modifierDurabilityBuilder_ = null;
+        }
+        sbuffUid_ = 0;
+        isServerbuffModifier_ = false;
+        oMNNPNIOIHN_ = 0;
+        gFLEBPMKNPO_ = 0;
         return this;
       }
 
@@ -882,63 +882,63 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
 
       private void buildPartial0(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.modifierDurability_ = modifierDurabilityBuilder_ == null
-              ? modifierDurability_
-              : modifierDurabilityBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.modifierLocalId_ = modifierLocalId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.parentAbilityEntityId_ = parentAbilityEntityId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.parentAbilityName_ = parentAbilityNameBuilder_ == null
               ? parentAbilityName_
               : parentAbilityNameBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.attachedInstancedModifier_ = attachedInstancedModifierBuilder_ == null
-              ? attachedInstancedModifier_
-              : attachedInstancedModifierBuilder_.build();
-          to_bitField0_ |= 0x00000004;
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.parentAbilityOverride_ = parentAbilityOverrideBuilder_ == null
               ? parentAbilityOverride_
               : parentAbilityOverrideBuilder_.build();
-          to_bitField0_ |= 0x00000008;
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.iEHGPFCDEMH_ = iEHGPFCDEMH_;
+          result.instancedAbilityId_ = instancedAbilityId_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.parentAbilityEntityId_ = parentAbilityEntityId_;
+          result.instancedModifierId_ = instancedModifierId_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.fPDAONBEBHK_ = fPDAONBEBHK_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isServerbuffModifier_ = isServerbuffModifier_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.isAttachedParentAbility_ = isAttachedParentAbility_;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
           result.existDuration_ = existDuration_;
         }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.attachedInstancedModifier_ = attachedInstancedModifierBuilder_ == null
+              ? attachedInstancedModifier_
+              : attachedInstancedModifierBuilder_.build();
+          to_bitField0_ |= 0x00000004;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.applyEntityId_ = applyEntityId_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.isAttachedParentAbility_ = isAttachedParentAbility_;
+        }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.instancedModifierId_ = instancedModifierId_;
+          result.modifierDurability_ = modifierDurabilityBuilder_ == null
+              ? modifierDurability_
+              : modifierDurabilityBuilder_.build();
+          to_bitField0_ |= 0x00000008;
         }
         if (((from_bitField0_ & 0x00000800) != 0)) {
           result.sbuffUid_ = sbuffUid_;
         }
         if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.applyEntityId_ = applyEntityId_;
+          result.isServerbuffModifier_ = isServerbuffModifier_;
         }
         if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.instancedAbilityId_ = instancedAbilityId_;
+          result.oMNNPNIOIHN_ = oMNNPNIOIHN_;
         }
         if (((from_bitField0_ & 0x00004000) != 0)) {
-          result.modifierLocalId_ = modifierLocalId_;
+          result.gFLEBPMKNPO_ = gFLEBPMKNPO_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -955,50 +955,50 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier other) {
         if (other == emu.grasscutter.net.proto.AbilityAppliedModifierOuterClass.AbilityAppliedModifier.getDefaultInstance()) return this;
-        if (other.hasModifierDurability()) {
-          mergeModifierDurability(other.getModifierDurability());
-        }
-        if (other.hasParentAbilityName()) {
-          mergeParentAbilityName(other.getParentAbilityName());
-        }
-        if (other.hasAttachedInstancedModifier()) {
-          mergeAttachedInstancedModifier(other.getAttachedInstancedModifier());
-        }
-        if (other.hasParentAbilityOverride()) {
-          mergeParentAbilityOverride(other.getParentAbilityOverride());
-        }
-        if (other.getIEHGPFCDEMH() != 0) {
-          setIEHGPFCDEMH(other.getIEHGPFCDEMH());
+        if (other.getModifierLocalId() != 0) {
+          setModifierLocalId(other.getModifierLocalId());
         }
         if (other.getParentAbilityEntityId() != 0) {
           setParentAbilityEntityId(other.getParentAbilityEntityId());
         }
-        if (other.fPDAONBEBHK_ != 0) {
-          setFPDAONBEBHKValue(other.getFPDAONBEBHKValue());
+        if (other.hasParentAbilityName()) {
+          mergeParentAbilityName(other.getParentAbilityName());
         }
-        if (other.getIsServerbuffModifier() != false) {
-          setIsServerbuffModifier(other.getIsServerbuffModifier());
-        }
-        if (other.getIsAttachedParentAbility() != false) {
-          setIsAttachedParentAbility(other.getIsAttachedParentAbility());
-        }
-        if (java.lang.Float.floatToRawIntBits(other.getExistDuration()) != 0) {
-          setExistDuration(other.getExistDuration());
-        }
-        if (other.getInstancedModifierId() != 0) {
-          setInstancedModifierId(other.getInstancedModifierId());
-        }
-        if (other.getSbuffUid() != 0) {
-          setSbuffUid(other.getSbuffUid());
-        }
-        if (other.getApplyEntityId() != 0) {
-          setApplyEntityId(other.getApplyEntityId());
+        if (other.hasParentAbilityOverride()) {
+          mergeParentAbilityOverride(other.getParentAbilityOverride());
         }
         if (other.getInstancedAbilityId() != 0) {
           setInstancedAbilityId(other.getInstancedAbilityId());
         }
-        if (other.getModifierLocalId() != 0) {
-          setModifierLocalId(other.getModifierLocalId());
+        if (other.getInstancedModifierId() != 0) {
+          setInstancedModifierId(other.getInstancedModifierId());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getExistDuration()) != 0) {
+          setExistDuration(other.getExistDuration());
+        }
+        if (other.hasAttachedInstancedModifier()) {
+          mergeAttachedInstancedModifier(other.getAttachedInstancedModifier());
+        }
+        if (other.getApplyEntityId() != 0) {
+          setApplyEntityId(other.getApplyEntityId());
+        }
+        if (other.getIsAttachedParentAbility() != false) {
+          setIsAttachedParentAbility(other.getIsAttachedParentAbility());
+        }
+        if (other.hasModifierDurability()) {
+          mergeModifierDurability(other.getModifierDurability());
+        }
+        if (other.getSbuffUid() != 0) {
+          setSbuffUid(other.getSbuffUid());
+        }
+        if (other.getIsServerbuffModifier() != false) {
+          setIsServerbuffModifier(other.getIsServerbuffModifier());
+        }
+        if (other.getOMNNPNIOIHN() != 0) {
+          setOMNNPNIOIHN(other.getOMNNPNIOIHN());
+        }
+        if (other.gFLEBPMKNPO_ != 0) {
+          setGFLEBPMKNPOValue(other.getGFLEBPMKNPOValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1026,19 +1026,19 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
                 break;
               case 8: {
                 modifierLocalId_ = input.readInt32();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 parentAbilityEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
                 input.readMessage(
                     internalGetParentAbilityNameFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
@@ -1050,41 +1050,41 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
               } // case 34
               case 40: {
                 instancedAbilityId_ = input.readUInt32();
-                bitField0_ |= 0x00002000;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
                 instancedModifierId_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 61: {
                 existDuration_ = input.readFloat();
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 61
               case 66: {
                 input.readMessage(
                     internalGetAttachedInstancedModifierFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 66
               case 72: {
                 applyEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 72
               case 80: {
                 isAttachedParentAbility_ = input.readBool();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000200;
                 break;
               } // case 80
               case 90: {
                 input.readMessage(
                     internalGetModifierDurabilityFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000400;
                 break;
               } // case 90
               case 96: {
@@ -1094,17 +1094,17 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
               } // case 96
               case 112: {
                 isServerbuffModifier_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00001000;
                 break;
               } // case 112
               case 120: {
-                iEHGPFCDEMH_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                oMNNPNIOIHN_ = input.readUInt32();
+                bitField0_ |= 0x00002000;
                 break;
               } // case 120
               case 128: {
-                fPDAONBEBHK_ = input.readEnum();
-                bitField0_ |= 0x00000040;
+                gFLEBPMKNPO_ = input.readEnum();
+                bitField0_ |= 0x00004000;
                 break;
               } // case 128
               default: {
@@ -1124,123 +1124,68 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability modifierDurability_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder> modifierDurabilityBuilder_;
+      private int modifierLocalId_ ;
       /**
-       * <code>.ModifierDurability modifier_durability = 11;</code>
-       * @return Whether the modifierDurability field is set.
+       * <code>int32 modifier_local_id = 1;</code>
+       * @return The modifierLocalId.
        */
-      public boolean hasModifierDurability() {
-        return ((bitField0_ & 0x00000001) != 0);
+      @java.lang.Override
+      public int getModifierLocalId() {
+        return modifierLocalId_;
       }
       /**
-       * <code>.ModifierDurability modifier_durability = 11;</code>
-       * @return The modifierDurability.
+       * <code>int32 modifier_local_id = 1;</code>
+       * @param value The modifierLocalId to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability getModifierDurability() {
-        if (modifierDurabilityBuilder_ == null) {
-          return modifierDurability_ == null ? emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance() : modifierDurability_;
-        } else {
-          return modifierDurabilityBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.ModifierDurability modifier_durability = 11;</code>
-       */
-      public Builder setModifierDurability(emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability value) {
-        if (modifierDurabilityBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          modifierDurability_ = value;
-        } else {
-          modifierDurabilityBuilder_.setMessage(value);
-        }
+      public Builder setModifierLocalId(int value) {
+
+        modifierLocalId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.ModifierDurability modifier_durability = 11;</code>
+       * <code>int32 modifier_local_id = 1;</code>
+       * @return This builder for chaining.
        */
-      public Builder setModifierDurability(
-          emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder builderForValue) {
-        if (modifierDurabilityBuilder_ == null) {
-          modifierDurability_ = builderForValue.build();
-        } else {
-          modifierDurabilityBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.ModifierDurability modifier_durability = 11;</code>
-       */
-      public Builder mergeModifierDurability(emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability value) {
-        if (modifierDurabilityBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            modifierDurability_ != null &&
-            modifierDurability_ != emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance()) {
-            getModifierDurabilityBuilder().mergeFrom(value);
-          } else {
-            modifierDurability_ = value;
-          }
-        } else {
-          modifierDurabilityBuilder_.mergeFrom(value);
-        }
-        if (modifierDurability_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.ModifierDurability modifier_durability = 11;</code>
-       */
-      public Builder clearModifierDurability() {
+      public Builder clearModifierLocalId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        modifierDurability_ = null;
-        if (modifierDurabilityBuilder_ != null) {
-          modifierDurabilityBuilder_.dispose();
-          modifierDurabilityBuilder_ = null;
-        }
+        modifierLocalId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int parentAbilityEntityId_ ;
+      /**
+       * <code>uint32 parent_ability_entity_id = 2;</code>
+       * @return The parentAbilityEntityId.
+       */
+      @java.lang.Override
+      public int getParentAbilityEntityId() {
+        return parentAbilityEntityId_;
+      }
+      /**
+       * <code>uint32 parent_ability_entity_id = 2;</code>
+       * @param value The parentAbilityEntityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setParentAbilityEntityId(int value) {
+
+        parentAbilityEntityId_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.ModifierDurability modifier_durability = 11;</code>
+       * <code>uint32 parent_ability_entity_id = 2;</code>
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder getModifierDurabilityBuilder() {
-        bitField0_ |= 0x00000001;
+      public Builder clearParentAbilityEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        parentAbilityEntityId_ = 0;
         onChanged();
-        return internalGetModifierDurabilityFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.ModifierDurability modifier_durability = 11;</code>
-       */
-      public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder getModifierDurabilityOrBuilder() {
-        if (modifierDurabilityBuilder_ != null) {
-          return modifierDurabilityBuilder_.getMessageOrBuilder();
-        } else {
-          return modifierDurability_ == null ?
-              emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance() : modifierDurability_;
-        }
-      }
-      /**
-       * <code>.ModifierDurability modifier_durability = 11;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder> 
-          internalGetModifierDurabilityFieldBuilder() {
-        if (modifierDurabilityBuilder_ == null) {
-          modifierDurabilityBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder>(
-                  getModifierDurability(),
-                  getParentForChildren(),
-                  isClean());
-          modifierDurability_ = null;
-        }
-        return modifierDurabilityBuilder_;
+        return this;
       }
 
       private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString parentAbilityName_;
@@ -1251,7 +1196,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
        * @return Whether the parentAbilityName field is set.
        */
       public boolean hasParentAbilityName() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.AbilityString parent_ability_name = 3;</code>
@@ -1274,7 +1219,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
         } else {
           parentAbilityNameBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1288,7 +1233,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
         } else {
           parentAbilityNameBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1297,7 +1242,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
        */
       public Builder mergeParentAbilityName(emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString value) {
         if (parentAbilityNameBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             parentAbilityName_ != null &&
             parentAbilityName_ != emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.getDefaultInstance()) {
             getParentAbilityNameBuilder().mergeFrom(value);
@@ -1308,7 +1253,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
           parentAbilityNameBuilder_.mergeFrom(value);
         }
         if (parentAbilityName_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -1317,7 +1262,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
        * <code>.AbilityString parent_ability_name = 3;</code>
        */
       public Builder clearParentAbilityName() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         parentAbilityName_ = null;
         if (parentAbilityNameBuilder_ != null) {
           parentAbilityNameBuilder_.dispose();
@@ -1330,7 +1275,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
        * <code>.AbilityString parent_ability_name = 3;</code>
        */
       public emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString.Builder getParentAbilityNameBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetParentAbilityNameFieldBuilder().getBuilder();
       }
@@ -1360,125 +1305,6 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
           parentAbilityName_ = null;
         }
         return parentAbilityNameBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier attachedInstancedModifier_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder> attachedInstancedModifierBuilder_;
-      /**
-       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-       * @return Whether the attachedInstancedModifier field is set.
-       */
-      public boolean hasAttachedInstancedModifier() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-       * @return The attachedInstancedModifier.
-       */
-      public emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier getAttachedInstancedModifier() {
-        if (attachedInstancedModifierBuilder_ == null) {
-          return attachedInstancedModifier_ == null ? emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.getDefaultInstance() : attachedInstancedModifier_;
-        } else {
-          return attachedInstancedModifierBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-       */
-      public Builder setAttachedInstancedModifier(emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier value) {
-        if (attachedInstancedModifierBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          attachedInstancedModifier_ = value;
-        } else {
-          attachedInstancedModifierBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-       */
-      public Builder setAttachedInstancedModifier(
-          emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder builderForValue) {
-        if (attachedInstancedModifierBuilder_ == null) {
-          attachedInstancedModifier_ = builderForValue.build();
-        } else {
-          attachedInstancedModifierBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-       */
-      public Builder mergeAttachedInstancedModifier(emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier value) {
-        if (attachedInstancedModifierBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            attachedInstancedModifier_ != null &&
-            attachedInstancedModifier_ != emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.getDefaultInstance()) {
-            getAttachedInstancedModifierBuilder().mergeFrom(value);
-          } else {
-            attachedInstancedModifier_ = value;
-          }
-        } else {
-          attachedInstancedModifierBuilder_.mergeFrom(value);
-        }
-        if (attachedInstancedModifier_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-       */
-      public Builder clearAttachedInstancedModifier() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        attachedInstancedModifier_ = null;
-        if (attachedInstancedModifierBuilder_ != null) {
-          attachedInstancedModifierBuilder_.dispose();
-          attachedInstancedModifierBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder getAttachedInstancedModifierBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetAttachedInstancedModifierFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-       */
-      public emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder getAttachedInstancedModifierOrBuilder() {
-        if (attachedInstancedModifierBuilder_ != null) {
-          return attachedInstancedModifierBuilder_.getMessageOrBuilder();
-        } else {
-          return attachedInstancedModifier_ == null ?
-              emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.getDefaultInstance() : attachedInstancedModifier_;
-        }
-      }
-      /**
-       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder> 
-          internalGetAttachedInstancedModifierFieldBuilder() {
-        if (attachedInstancedModifierBuilder_ == null) {
-          attachedInstancedModifierBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder>(
-                  getAttachedInstancedModifier(),
-                  getParentForChildren(),
-                  isClean());
-          attachedInstancedModifier_ = null;
-        }
-        return attachedInstancedModifierBuilder_;
       }
 
       private emu.grasscutter.net.proto.AbilityStringOuterClass.AbilityString parentAbilityOverride_;
@@ -1600,214 +1426,34 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
         return parentAbilityOverrideBuilder_;
       }
 
-      private int iEHGPFCDEMH_ ;
+      private int instancedAbilityId_ ;
       /**
-       * <code>uint32 IEHGPFCDEMH = 15;</code>
-       * @return The iEHGPFCDEMH.
+       * <code>uint32 instanced_ability_id = 5;</code>
+       * @return The instancedAbilityId.
        */
       @java.lang.Override
-      public int getIEHGPFCDEMH() {
-        return iEHGPFCDEMH_;
+      public int getInstancedAbilityId() {
+        return instancedAbilityId_;
       }
       /**
-       * <code>uint32 IEHGPFCDEMH = 15;</code>
-       * @param value The iEHGPFCDEMH to set.
+       * <code>uint32 instanced_ability_id = 5;</code>
+       * @param value The instancedAbilityId to set.
        * @return This builder for chaining.
        */
-      public Builder setIEHGPFCDEMH(int value) {
+      public Builder setInstancedAbilityId(int value) {
 
-        iEHGPFCDEMH_ = value;
+        instancedAbilityId_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 IEHGPFCDEMH = 15;</code>
+       * <code>uint32 instanced_ability_id = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIEHGPFCDEMH() {
+      public Builder clearInstancedAbilityId() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        iEHGPFCDEMH_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int parentAbilityEntityId_ ;
-      /**
-       * <code>uint32 parent_ability_entity_id = 2;</code>
-       * @return The parentAbilityEntityId.
-       */
-      @java.lang.Override
-      public int getParentAbilityEntityId() {
-        return parentAbilityEntityId_;
-      }
-      /**
-       * <code>uint32 parent_ability_entity_id = 2;</code>
-       * @param value The parentAbilityEntityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setParentAbilityEntityId(int value) {
-
-        parentAbilityEntityId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 parent_ability_entity_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearParentAbilityEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        parentAbilityEntityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int fPDAONBEBHK_ = 0;
-      /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 16;</code>
-       * @return The enum numeric value on the wire for fPDAONBEBHK.
-       */
-      @java.lang.Override public int getFPDAONBEBHKValue() {
-        return fPDAONBEBHK_;
-      }
-      /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 16;</code>
-       * @param value The enum numeric value on the wire for fPDAONBEBHK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFPDAONBEBHKValue(int value) {
-        fPDAONBEBHK_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 16;</code>
-       * @return The fPDAONBEBHK.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM getFPDAONBEBHK() {
-        emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM result = emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.forNumber(fPDAONBEBHK_);
-        return result == null ? emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 16;</code>
-       * @param value The fPDAONBEBHK to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setFPDAONBEBHK(emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000040;
-        fPDAONBEBHK_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 16;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFPDAONBEBHK() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        fPDAONBEBHK_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isServerbuffModifier_ ;
-      /**
-       * <code>bool is_serverbuff_modifier = 14;</code>
-       * @return The isServerbuffModifier.
-       */
-      @java.lang.Override
-      public boolean getIsServerbuffModifier() {
-        return isServerbuffModifier_;
-      }
-      /**
-       * <code>bool is_serverbuff_modifier = 14;</code>
-       * @param value The isServerbuffModifier to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsServerbuffModifier(boolean value) {
-
-        isServerbuffModifier_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_serverbuff_modifier = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsServerbuffModifier() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        isServerbuffModifier_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isAttachedParentAbility_ ;
-      /**
-       * <code>bool is_attached_parent_ability = 10;</code>
-       * @return The isAttachedParentAbility.
-       */
-      @java.lang.Override
-      public boolean getIsAttachedParentAbility() {
-        return isAttachedParentAbility_;
-      }
-      /**
-       * <code>bool is_attached_parent_ability = 10;</code>
-       * @param value The isAttachedParentAbility to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsAttachedParentAbility(boolean value) {
-
-        isAttachedParentAbility_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_attached_parent_ability = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsAttachedParentAbility() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        isAttachedParentAbility_ = false;
-        onChanged();
-        return this;
-      }
-
-      private float existDuration_ ;
-      /**
-       * <code>float exist_duration = 7;</code>
-       * @return The existDuration.
-       */
-      @java.lang.Override
-      public float getExistDuration() {
-        return existDuration_;
-      }
-      /**
-       * <code>float exist_duration = 7;</code>
-       * @param value The existDuration to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExistDuration(float value) {
-
-        existDuration_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float exist_duration = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearExistDuration() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        existDuration_ = 0F;
+        instancedAbilityId_ = 0;
         onChanged();
         return this;
       }
@@ -1829,7 +1475,7 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
       public Builder setInstancedModifierId(int value) {
 
         instancedModifierId_ = value;
-        bitField0_ |= 0x00000400;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -1838,10 +1484,344 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
        * @return This builder for chaining.
        */
       public Builder clearInstancedModifierId() {
-        bitField0_ = (bitField0_ & ~0x00000400);
+        bitField0_ = (bitField0_ & ~0x00000020);
         instancedModifierId_ = 0;
         onChanged();
         return this;
+      }
+
+      private float existDuration_ ;
+      /**
+       * <code>float exist_duration = 7;</code>
+       * @return The existDuration.
+       */
+      @java.lang.Override
+      public float getExistDuration() {
+        return existDuration_;
+      }
+      /**
+       * <code>float exist_duration = 7;</code>
+       * @param value The existDuration to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExistDuration(float value) {
+
+        existDuration_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float exist_duration = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExistDuration() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        existDuration_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier attachedInstancedModifier_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder> attachedInstancedModifierBuilder_;
+      /**
+       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+       * @return Whether the attachedInstancedModifier field is set.
+       */
+      public boolean hasAttachedInstancedModifier() {
+        return ((bitField0_ & 0x00000080) != 0);
+      }
+      /**
+       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+       * @return The attachedInstancedModifier.
+       */
+      public emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier getAttachedInstancedModifier() {
+        if (attachedInstancedModifierBuilder_ == null) {
+          return attachedInstancedModifier_ == null ? emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.getDefaultInstance() : attachedInstancedModifier_;
+        } else {
+          return attachedInstancedModifierBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+       */
+      public Builder setAttachedInstancedModifier(emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier value) {
+        if (attachedInstancedModifierBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          attachedInstancedModifier_ = value;
+        } else {
+          attachedInstancedModifierBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+       */
+      public Builder setAttachedInstancedModifier(
+          emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder builderForValue) {
+        if (attachedInstancedModifierBuilder_ == null) {
+          attachedInstancedModifier_ = builderForValue.build();
+        } else {
+          attachedInstancedModifierBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+       */
+      public Builder mergeAttachedInstancedModifier(emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier value) {
+        if (attachedInstancedModifierBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0) &&
+            attachedInstancedModifier_ != null &&
+            attachedInstancedModifier_ != emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.getDefaultInstance()) {
+            getAttachedInstancedModifierBuilder().mergeFrom(value);
+          } else {
+            attachedInstancedModifier_ = value;
+          }
+        } else {
+          attachedInstancedModifierBuilder_.mergeFrom(value);
+        }
+        if (attachedInstancedModifier_ != null) {
+          bitField0_ |= 0x00000080;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+       */
+      public Builder clearAttachedInstancedModifier() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        attachedInstancedModifier_ = null;
+        if (attachedInstancedModifierBuilder_ != null) {
+          attachedInstancedModifierBuilder_.dispose();
+          attachedInstancedModifierBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder getAttachedInstancedModifierBuilder() {
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return internalGetAttachedInstancedModifierFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+       */
+      public emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder getAttachedInstancedModifierOrBuilder() {
+        if (attachedInstancedModifierBuilder_ != null) {
+          return attachedInstancedModifierBuilder_.getMessageOrBuilder();
+        } else {
+          return attachedInstancedModifier_ == null ?
+              emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.getDefaultInstance() : attachedInstancedModifier_;
+        }
+      }
+      /**
+       * <code>.AbilityAttachedModifier attached_instanced_modifier = 8;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder> 
+          internalGetAttachedInstancedModifierFieldBuilder() {
+        if (attachedInstancedModifierBuilder_ == null) {
+          attachedInstancedModifierBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifier.Builder, emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.AbilityAttachedModifierOrBuilder>(
+                  getAttachedInstancedModifier(),
+                  getParentForChildren(),
+                  isClean());
+          attachedInstancedModifier_ = null;
+        }
+        return attachedInstancedModifierBuilder_;
+      }
+
+      private int applyEntityId_ ;
+      /**
+       * <code>uint32 apply_entity_id = 9;</code>
+       * @return The applyEntityId.
+       */
+      @java.lang.Override
+      public int getApplyEntityId() {
+        return applyEntityId_;
+      }
+      /**
+       * <code>uint32 apply_entity_id = 9;</code>
+       * @param value The applyEntityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setApplyEntityId(int value) {
+
+        applyEntityId_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 apply_entity_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearApplyEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        applyEntityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isAttachedParentAbility_ ;
+      /**
+       * <code>bool is_attached_parent_ability = 10;</code>
+       * @return The isAttachedParentAbility.
+       */
+      @java.lang.Override
+      public boolean getIsAttachedParentAbility() {
+        return isAttachedParentAbility_;
+      }
+      /**
+       * <code>bool is_attached_parent_ability = 10;</code>
+       * @param value The isAttachedParentAbility to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsAttachedParentAbility(boolean value) {
+
+        isAttachedParentAbility_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_attached_parent_ability = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsAttachedParentAbility() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        isAttachedParentAbility_ = false;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability modifierDurability_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder> modifierDurabilityBuilder_;
+      /**
+       * <code>.ModifierDurability modifier_durability = 11;</code>
+       * @return Whether the modifierDurability field is set.
+       */
+      public boolean hasModifierDurability() {
+        return ((bitField0_ & 0x00000400) != 0);
+      }
+      /**
+       * <code>.ModifierDurability modifier_durability = 11;</code>
+       * @return The modifierDurability.
+       */
+      public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability getModifierDurability() {
+        if (modifierDurabilityBuilder_ == null) {
+          return modifierDurability_ == null ? emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance() : modifierDurability_;
+        } else {
+          return modifierDurabilityBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.ModifierDurability modifier_durability = 11;</code>
+       */
+      public Builder setModifierDurability(emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability value) {
+        if (modifierDurabilityBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          modifierDurability_ = value;
+        } else {
+          modifierDurabilityBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ModifierDurability modifier_durability = 11;</code>
+       */
+      public Builder setModifierDurability(
+          emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder builderForValue) {
+        if (modifierDurabilityBuilder_ == null) {
+          modifierDurability_ = builderForValue.build();
+        } else {
+          modifierDurabilityBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ModifierDurability modifier_durability = 11;</code>
+       */
+      public Builder mergeModifierDurability(emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability value) {
+        if (modifierDurabilityBuilder_ == null) {
+          if (((bitField0_ & 0x00000400) != 0) &&
+            modifierDurability_ != null &&
+            modifierDurability_ != emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance()) {
+            getModifierDurabilityBuilder().mergeFrom(value);
+          } else {
+            modifierDurability_ = value;
+          }
+        } else {
+          modifierDurabilityBuilder_.mergeFrom(value);
+        }
+        if (modifierDurability_ != null) {
+          bitField0_ |= 0x00000400;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.ModifierDurability modifier_durability = 11;</code>
+       */
+      public Builder clearModifierDurability() {
+        bitField0_ = (bitField0_ & ~0x00000400);
+        modifierDurability_ = null;
+        if (modifierDurabilityBuilder_ != null) {
+          modifierDurabilityBuilder_.dispose();
+          modifierDurabilityBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.ModifierDurability modifier_durability = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder getModifierDurabilityBuilder() {
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return internalGetModifierDurabilityFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.ModifierDurability modifier_durability = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder getModifierDurabilityOrBuilder() {
+        if (modifierDurabilityBuilder_ != null) {
+          return modifierDurabilityBuilder_.getMessageOrBuilder();
+        } else {
+          return modifierDurability_ == null ?
+              emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.getDefaultInstance() : modifierDurability_;
+        }
+      }
+      /**
+       * <code>.ModifierDurability modifier_durability = 11;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder> 
+          internalGetModifierDurabilityFieldBuilder() {
+        if (modifierDurabilityBuilder_ == null) {
+          modifierDurabilityBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurability.Builder, emu.grasscutter.net.proto.ModifierDurabilityOuterClass.ModifierDurabilityOrBuilder>(
+                  getModifierDurability(),
+                  getParentForChildren(),
+                  isClean());
+          modifierDurability_ = null;
+        }
+        return modifierDurabilityBuilder_;
       }
 
       private int sbuffUid_ ;
@@ -1876,98 +1856,118 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private int applyEntityId_ ;
+      private boolean isServerbuffModifier_ ;
       /**
-       * <code>uint32 apply_entity_id = 9;</code>
-       * @return The applyEntityId.
+       * <code>bool is_serverbuff_modifier = 14;</code>
+       * @return The isServerbuffModifier.
        */
       @java.lang.Override
-      public int getApplyEntityId() {
-        return applyEntityId_;
+      public boolean getIsServerbuffModifier() {
+        return isServerbuffModifier_;
       }
       /**
-       * <code>uint32 apply_entity_id = 9;</code>
-       * @param value The applyEntityId to set.
+       * <code>bool is_serverbuff_modifier = 14;</code>
+       * @param value The isServerbuffModifier to set.
        * @return This builder for chaining.
        */
-      public Builder setApplyEntityId(int value) {
+      public Builder setIsServerbuffModifier(boolean value) {
 
-        applyEntityId_ = value;
+        isServerbuffModifier_ = value;
         bitField0_ |= 0x00001000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 apply_entity_id = 9;</code>
+       * <code>bool is_serverbuff_modifier = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearApplyEntityId() {
+      public Builder clearIsServerbuffModifier() {
         bitField0_ = (bitField0_ & ~0x00001000);
-        applyEntityId_ = 0;
+        isServerbuffModifier_ = false;
         onChanged();
         return this;
       }
 
-      private int instancedAbilityId_ ;
+      private int oMNNPNIOIHN_ ;
       /**
-       * <code>uint32 instanced_ability_id = 5;</code>
-       * @return The instancedAbilityId.
+       * <code>uint32 OMNNPNIOIHN = 15;</code>
+       * @return The oMNNPNIOIHN.
        */
       @java.lang.Override
-      public int getInstancedAbilityId() {
-        return instancedAbilityId_;
+      public int getOMNNPNIOIHN() {
+        return oMNNPNIOIHN_;
       }
       /**
-       * <code>uint32 instanced_ability_id = 5;</code>
-       * @param value The instancedAbilityId to set.
+       * <code>uint32 OMNNPNIOIHN = 15;</code>
+       * @param value The oMNNPNIOIHN to set.
        * @return This builder for chaining.
        */
-      public Builder setInstancedAbilityId(int value) {
+      public Builder setOMNNPNIOIHN(int value) {
 
-        instancedAbilityId_ = value;
+        oMNNPNIOIHN_ = value;
         bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 instanced_ability_id = 5;</code>
+       * <code>uint32 OMNNPNIOIHN = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearInstancedAbilityId() {
+      public Builder clearOMNNPNIOIHN() {
         bitField0_ = (bitField0_ & ~0x00002000);
-        instancedAbilityId_ = 0;
+        oMNNPNIOIHN_ = 0;
         onChanged();
         return this;
       }
 
-      private int modifierLocalId_ ;
+      private int gFLEBPMKNPO_ = 0;
       /**
-       * <code>int32 modifier_local_id = 1;</code>
-       * @return The modifierLocalId.
+       * <code>.AbilityModifierType GFLEBPMKNPO = 16;</code>
+       * @return The enum numeric value on the wire for gFLEBPMKNPO.
        */
-      @java.lang.Override
-      public int getModifierLocalId() {
-        return modifierLocalId_;
+      @java.lang.Override public int getGFLEBPMKNPOValue() {
+        return gFLEBPMKNPO_;
       }
       /**
-       * <code>int32 modifier_local_id = 1;</code>
-       * @param value The modifierLocalId to set.
+       * <code>.AbilityModifierType GFLEBPMKNPO = 16;</code>
+       * @param value The enum numeric value on the wire for gFLEBPMKNPO to set.
        * @return This builder for chaining.
        */
-      public Builder setModifierLocalId(int value) {
-
-        modifierLocalId_ = value;
+      public Builder setGFLEBPMKNPOValue(int value) {
+        gFLEBPMKNPO_ = value;
         bitField0_ |= 0x00004000;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 modifier_local_id = 1;</code>
+       * <code>.AbilityModifierType GFLEBPMKNPO = 16;</code>
+       * @return The gFLEBPMKNPO.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType getGFLEBPMKNPO() {
+        emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType result = emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.forNumber(gFLEBPMKNPO_);
+        return result == null ? emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.AbilityModifierType GFLEBPMKNPO = 16;</code>
+       * @param value The gFLEBPMKNPO to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearModifierLocalId() {
+      public Builder setGFLEBPMKNPO(emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00004000;
+        gFLEBPMKNPO_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityModifierType GFLEBPMKNPO = 16;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGFLEBPMKNPO() {
         bitField0_ = (bitField0_ & ~0x00004000);
-        modifierLocalId_ = 0;
+        gFLEBPMKNPO_ = 0;
         onChanged();
         return this;
       }
@@ -2038,30 +2038,31 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034AbilityAppliedModifier.proto\032\035AbilityA" +
-      "ttachedModifier.proto\032\023AbilityString.pro" +
-      "to\032\021LJGEHMILKEM.proto\032\030ModifierDurabilit" +
-      "y.proto\"\241\004\n\026AbilityAppliedModifier\0220\n\023mo" +
-      "difier_durability\030\013 \001(\0132\023.ModifierDurabi" +
-      "lity\022+\n\023parent_ability_name\030\003 \001(\0132\016.Abil" +
-      "ityString\022=\n\033attached_instanced_modifier" +
-      "\030\010 \001(\0132\030.AbilityAttachedModifier\022/\n\027pare" +
-      "nt_ability_override\030\004 \001(\0132\016.AbilityStrin" +
-      "g\022\023\n\013IEHGPFCDEMH\030\017 \001(\r\022 \n\030parent_ability" +
-      "_entity_id\030\002 \001(\r\022!\n\013FPDAONBEBHK\030\020 \001(\0162\014." +
-      "LJGEHMILKEM\022\036\n\026is_serverbuff_modifier\030\016 " +
-      "\001(\010\022\"\n\032is_attached_parent_ability\030\n \001(\010\022" +
-      "\026\n\016exist_duration\030\007 \001(\002\022\035\n\025instanced_mod" +
-      "ifier_id\030\006 \001(\r\022\021\n\tsbuff_uid\030\014 \001(\r\022\027\n\017app" +
-      "ly_entity_id\030\t \001(\r\022\034\n\024instanced_ability_" +
-      "id\030\005 \001(\r\022\031\n\021modifier_local_id\030\001 \001(\005B\033\n\031e" +
-      "mu.grasscutter.net.protob\006proto3"
+      "ttachedModifier.proto\032\031AbilityModifierTy" +
+      "pe.proto\032\023AbilityString.proto\032\030ModifierD" +
+      "urability.proto\"\251\004\n\026AbilityAppliedModifi" +
+      "er\022\031\n\021modifier_local_id\030\001 \001(\005\022 \n\030parent_" +
+      "ability_entity_id\030\002 \001(\r\022+\n\023parent_abilit" +
+      "y_name\030\003 \001(\0132\016.AbilityString\022/\n\027parent_a" +
+      "bility_override\030\004 \001(\0132\016.AbilityString\022\034\n" +
+      "\024instanced_ability_id\030\005 \001(\r\022\035\n\025instanced" +
+      "_modifier_id\030\006 \001(\r\022\026\n\016exist_duration\030\007 \001" +
+      "(\002\022=\n\033attached_instanced_modifier\030\010 \001(\0132" +
+      "\030.AbilityAttachedModifier\022\027\n\017apply_entit" +
+      "y_id\030\t \001(\r\022\"\n\032is_attached_parent_ability" +
+      "\030\n \001(\010\0220\n\023modifier_durability\030\013 \001(\0132\023.Mo" +
+      "difierDurability\022\021\n\tsbuff_uid\030\014 \001(\r\022\036\n\026i" +
+      "s_serverbuff_modifier\030\016 \001(\010\022\023\n\013OMNNPNIOI" +
+      "HN\030\017 \001(\r\022)\n\013GFLEBPMKNPO\030\020 \001(\0162\024.AbilityM" +
+      "odifierTypeB\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
           emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.AbilityStringOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ModifierDurabilityOuterClass.getDescriptor(),
         });
     internal_static_AbilityAppliedModifier_descriptor =
@@ -2069,11 +2070,11 @@ public final class AbilityAppliedModifierOuterClass extends com.google.protobuf.
     internal_static_AbilityAppliedModifier_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AbilityAppliedModifier_descriptor,
-        new java.lang.String[] { "ModifierDurability", "ParentAbilityName", "AttachedInstancedModifier", "ParentAbilityOverride", "IEHGPFCDEMH", "ParentAbilityEntityId", "FPDAONBEBHK", "IsServerbuffModifier", "IsAttachedParentAbility", "ExistDuration", "InstancedModifierId", "SbuffUid", "ApplyEntityId", "InstancedAbilityId", "ModifierLocalId", });
+        new java.lang.String[] { "ModifierLocalId", "ParentAbilityEntityId", "ParentAbilityName", "ParentAbilityOverride", "InstancedAbilityId", "InstancedModifierId", "ExistDuration", "AttachedInstancedModifier", "ApplyEntityId", "IsAttachedParentAbility", "ModifierDurability", "SbuffUid", "IsServerbuffModifier", "OMNNPNIOIHN", "GFLEBPMKNPO", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilityAttachedModifierOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AbilityStringOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ModifierDurabilityOuterClass.getDescriptor();
   }
 

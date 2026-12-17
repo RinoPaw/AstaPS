@@ -31,125 +31,129 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 type = 6;</code>
+     * <code>uint32 type = 4;</code>
      * @return The type.
      */
     int getType();
 
     /**
-     * <code>uint32 avatar_id = 11;</code>
+     * <code>uint32 avatar_id = 7;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-     * @return Whether the elementReliquaryRequest field is set.
-     */
-    boolean hasElementReliquaryRequest();
-    /**
-     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-     * @return The elementReliquaryRequest.
-     */
-    emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest getElementReliquaryRequest();
-    /**
-     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-     */
-    emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder getElementReliquaryRequestOrBuilder();
-
-    /**
-     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-     * @return Whether the reliquarySetRequest field is set.
-     */
-    boolean hasReliquarySetRequest();
-    /**
-     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-     * @return The reliquarySetRequest.
-     */
-    emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest getReliquarySetRequest();
-    /**
-     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-     */
-    emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder getReliquarySetRequestOrBuilder();
-
-    /**
-     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
      * @return Whether the elementWeaponRequest field is set.
      */
     boolean hasElementWeaponRequest();
     /**
-     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
      * @return The elementWeaponRequest.
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest getElementWeaponRequest();
     /**
-     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequestOrBuilder getElementWeaponRequestOrBuilder();
 
     /**
-     * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-     * @return Whether the skillRequest field is set.
-     */
-    boolean hasSkillRequest();
-    /**
-     * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-     * @return The skillRequest.
-     */
-    emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest getSkillRequest();
-    /**
-     * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-     */
-    emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder getSkillRequestOrBuilder();
-
-    /**
-     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-     * @return Whether the reliquaryRequest field is set.
-     */
-    boolean hasReliquaryRequest();
-    /**
-     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-     * @return The reliquaryRequest.
-     */
-    emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest getReliquaryRequest();
-    /**
-     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-     */
-    emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder getReliquaryRequestOrBuilder();
-
-    /**
-     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
      * @return Whether the weaponRequest field is set.
      */
     boolean hasWeaponRequest();
     /**
-     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
      * @return The weaponRequest.
      */
     emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest getWeaponRequest();
     /**
-     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequestOrBuilder getWeaponRequestOrBuilder();
 
     /**
-     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+     * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+     * @return Whether the skillRequest field is set.
+     */
+    boolean hasSkillRequest();
+    /**
+     * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+     * @return The skillRequest.
+     */
+    emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest getSkillRequest();
+    /**
+     * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+     */
+    emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder getSkillRequestOrBuilder();
+
+    /**
+     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+     * @return Whether the reliquarySetRequest field is set.
+     */
+    boolean hasReliquarySetRequest();
+    /**
+     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+     * @return The reliquarySetRequest.
+     */
+    emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest getReliquarySetRequest();
+    /**
+     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+     */
+    emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder getReliquarySetRequestOrBuilder();
+
+    /**
+     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
      * @return Whether the elementReliquarySetRequest field is set.
      */
     boolean hasElementReliquarySetRequest();
     /**
-     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
      * @return The elementReliquarySetRequest.
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest getElementReliquarySetRequest();
     /**
-     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
      */
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequestOrBuilder getElementReliquarySetRequestOrBuilder();
+
+    /**
+     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+     * @return Whether the reliquaryRequest field is set.
+     */
+    boolean hasReliquaryRequest();
+    /**
+     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+     * @return The reliquaryRequest.
+     */
+    emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest getReliquaryRequest();
+    /**
+     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+     */
+    emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder getReliquaryRequestOrBuilder();
+
+    /**
+     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+     * @return Whether the elementReliquaryRequest field is set.
+     */
+    boolean hasElementReliquaryRequest();
+    /**
+     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+     * @return The elementReliquaryRequest.
+     */
+    emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest getElementReliquaryRequest();
+    /**
+     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+     */
+    emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder getElementReliquaryRequestOrBuilder();
 
     emu.grasscutter.net.proto.GetGameplayRecommendationReqOuterClass.GetGameplayRecommendationReq.DetailCase getDetailCase();
   }
   /**
+   * <pre>
+   * CmdId: 20404
+   * </pre>
+   *
    * Protobuf type {@code GetGameplayRecommendationReq}
    */
   public static final class GetGameplayRecommendationReq extends
@@ -197,13 +201,13 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
     public enum DetailCase
         implements com.google.protobuf.Internal.EnumLite,
             com.google.protobuf.AbstractMessage.InternalOneOfEnum {
-      ELEMENTRELIQUARYREQUEST(776),
-      RELIQUARYSETREQUEST(802),
-      ELEMENTWEAPONREQUEST(989),
-      SKILLREQUEST(1304),
-      RELIQUARYREQUEST(1529),
-      WEAPONREQUEST(1901),
-      ELEMENTRELIQUARYSETREQUEST(1929),
+      ELEMENTWEAPONREQUEST(237),
+      WEAPONREQUEST(404),
+      SKILLREQUEST(481),
+      RELIQUARYSETREQUEST(705),
+      ELEMENTRELIQUARYSETREQUEST(752),
+      RELIQUARYREQUEST(967),
+      ELEMENTRELIQUARYREQUEST(1350),
       DETAIL_NOT_SET(0);
       private final int value;
       private DetailCase(int value) {
@@ -221,13 +225,13 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
 
       public static DetailCase forNumber(int value) {
         switch (value) {
-          case 776: return ELEMENTRELIQUARYREQUEST;
-          case 802: return RELIQUARYSETREQUEST;
-          case 989: return ELEMENTWEAPONREQUEST;
-          case 1304: return SKILLREQUEST;
-          case 1529: return RELIQUARYREQUEST;
-          case 1901: return WEAPONREQUEST;
-          case 1929: return ELEMENTRELIQUARYSETREQUEST;
+          case 237: return ELEMENTWEAPONREQUEST;
+          case 404: return WEAPONREQUEST;
+          case 481: return SKILLREQUEST;
+          case 705: return RELIQUARYSETREQUEST;
+          case 752: return ELEMENTRELIQUARYSETREQUEST;
+          case 967: return RELIQUARYREQUEST;
+          case 1350: return ELEMENTRELIQUARYREQUEST;
           case 0: return DETAIL_NOT_SET;
           default: return null;
         }
@@ -243,10 +247,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
           detailCase_);
     }
 
-    public static final int TYPE_FIELD_NUMBER = 6;
+    public static final int TYPE_FIELD_NUMBER = 4;
     private int type_ = 0;
     /**
-     * <code>uint32 type = 6;</code>
+     * <code>uint32 type = 4;</code>
      * @return The type.
      */
     @java.lang.Override
@@ -254,10 +258,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
       return type_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 11;
+    public static final int AVATAR_ID_FIELD_NUMBER = 7;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 11;</code>
+     * <code>uint32 avatar_id = 7;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -265,221 +269,221 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
       return avatarId_;
     }
 
-    public static final int ELEMENTRELIQUARYREQUEST_FIELD_NUMBER = 776;
+    public static final int ELEMENTWEAPONREQUEST_FIELD_NUMBER = 237;
     /**
-     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-     * @return Whether the elementReliquaryRequest field is set.
-     */
-    @java.lang.Override
-    public boolean hasElementReliquaryRequest() {
-      return detailCase_ == 776;
-    }
-    /**
-     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-     * @return The elementReliquaryRequest.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest getElementReliquaryRequest() {
-      if (detailCase_ == 776) {
-         return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_;
-      }
-      return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
-    }
-    /**
-     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder getElementReliquaryRequestOrBuilder() {
-      if (detailCase_ == 776) {
-         return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_;
-      }
-      return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
-    }
-
-    public static final int RELIQUARYSETREQUEST_FIELD_NUMBER = 802;
-    /**
-     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-     * @return Whether the reliquarySetRequest field is set.
-     */
-    @java.lang.Override
-    public boolean hasReliquarySetRequest() {
-      return detailCase_ == 802;
-    }
-    /**
-     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-     * @return The reliquarySetRequest.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest getReliquarySetRequest() {
-      if (detailCase_ == 802) {
-         return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_;
-      }
-      return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
-    }
-    /**
-     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder getReliquarySetRequestOrBuilder() {
-      if (detailCase_ == 802) {
-         return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_;
-      }
-      return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
-    }
-
-    public static final int ELEMENTWEAPONREQUEST_FIELD_NUMBER = 989;
-    /**
-     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
      * @return Whether the elementWeaponRequest field is set.
      */
     @java.lang.Override
     public boolean hasElementWeaponRequest() {
-      return detailCase_ == 989;
+      return detailCase_ == 237;
     }
     /**
-     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
      * @return The elementWeaponRequest.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest getElementWeaponRequest() {
-      if (detailCase_ == 989) {
+      if (detailCase_ == 237) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.getDefaultInstance();
     }
     /**
-     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+     * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequestOrBuilder getElementWeaponRequestOrBuilder() {
-      if (detailCase_ == 989) {
+      if (detailCase_ == 237) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.getDefaultInstance();
     }
 
-    public static final int SKILLREQUEST_FIELD_NUMBER = 1304;
+    public static final int WEAPONREQUEST_FIELD_NUMBER = 404;
     /**
-     * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-     * @return Whether the skillRequest field is set.
-     */
-    @java.lang.Override
-    public boolean hasSkillRequest() {
-      return detailCase_ == 1304;
-    }
-    /**
-     * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-     * @return The skillRequest.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest getSkillRequest() {
-      if (detailCase_ == 1304) {
-         return (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_;
-      }
-      return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
-    }
-    /**
-     * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder getSkillRequestOrBuilder() {
-      if (detailCase_ == 1304) {
-         return (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_;
-      }
-      return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
-    }
-
-    public static final int RELIQUARYREQUEST_FIELD_NUMBER = 1529;
-    /**
-     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-     * @return Whether the reliquaryRequest field is set.
-     */
-    @java.lang.Override
-    public boolean hasReliquaryRequest() {
-      return detailCase_ == 1529;
-    }
-    /**
-     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-     * @return The reliquaryRequest.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest getReliquaryRequest() {
-      if (detailCase_ == 1529) {
-         return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_;
-      }
-      return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
-    }
-    /**
-     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder getReliquaryRequestOrBuilder() {
-      if (detailCase_ == 1529) {
-         return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_;
-      }
-      return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
-    }
-
-    public static final int WEAPONREQUEST_FIELD_NUMBER = 1901;
-    /**
-     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
      * @return Whether the weaponRequest field is set.
      */
     @java.lang.Override
     public boolean hasWeaponRequest() {
-      return detailCase_ == 1901;
+      return detailCase_ == 404;
     }
     /**
-     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
      * @return The weaponRequest.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest getWeaponRequest() {
-      if (detailCase_ == 1901) {
+      if (detailCase_ == 404) {
          return (emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.getDefaultInstance();
     }
     /**
-     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+     * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequestOrBuilder getWeaponRequestOrBuilder() {
-      if (detailCase_ == 1901) {
+      if (detailCase_ == 404) {
          return (emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.getDefaultInstance();
     }
 
-    public static final int ELEMENTRELIQUARYSETREQUEST_FIELD_NUMBER = 1929;
+    public static final int SKILLREQUEST_FIELD_NUMBER = 481;
     /**
-     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+     * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+     * @return Whether the skillRequest field is set.
+     */
+    @java.lang.Override
+    public boolean hasSkillRequest() {
+      return detailCase_ == 481;
+    }
+    /**
+     * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+     * @return The skillRequest.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest getSkillRequest() {
+      if (detailCase_ == 481) {
+         return (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_;
+      }
+      return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
+    }
+    /**
+     * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder getSkillRequestOrBuilder() {
+      if (detailCase_ == 481) {
+         return (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_;
+      }
+      return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
+    }
+
+    public static final int RELIQUARYSETREQUEST_FIELD_NUMBER = 705;
+    /**
+     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+     * @return Whether the reliquarySetRequest field is set.
+     */
+    @java.lang.Override
+    public boolean hasReliquarySetRequest() {
+      return detailCase_ == 705;
+    }
+    /**
+     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+     * @return The reliquarySetRequest.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest getReliquarySetRequest() {
+      if (detailCase_ == 705) {
+         return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_;
+      }
+      return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
+    }
+    /**
+     * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder getReliquarySetRequestOrBuilder() {
+      if (detailCase_ == 705) {
+         return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_;
+      }
+      return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
+    }
+
+    public static final int ELEMENTRELIQUARYSETREQUEST_FIELD_NUMBER = 752;
+    /**
+     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
      * @return Whether the elementReliquarySetRequest field is set.
      */
     @java.lang.Override
     public boolean hasElementReliquarySetRequest() {
-      return detailCase_ == 1929;
+      return detailCase_ == 752;
     }
     /**
-     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
      * @return The elementReliquarySetRequest.
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest getElementReliquarySetRequest() {
-      if (detailCase_ == 1929) {
+      if (detailCase_ == 752) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.getDefaultInstance();
     }
     /**
-     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+     * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequestOrBuilder getElementReliquarySetRequestOrBuilder() {
-      if (detailCase_ == 1929) {
+      if (detailCase_ == 752) {
          return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest) detail_;
       }
       return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.getDefaultInstance();
+    }
+
+    public static final int RELIQUARYREQUEST_FIELD_NUMBER = 967;
+    /**
+     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+     * @return Whether the reliquaryRequest field is set.
+     */
+    @java.lang.Override
+    public boolean hasReliquaryRequest() {
+      return detailCase_ == 967;
+    }
+    /**
+     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+     * @return The reliquaryRequest.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest getReliquaryRequest() {
+      if (detailCase_ == 967) {
+         return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_;
+      }
+      return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
+    }
+    /**
+     * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder getReliquaryRequestOrBuilder() {
+      if (detailCase_ == 967) {
+         return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_;
+      }
+      return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
+    }
+
+    public static final int ELEMENTRELIQUARYREQUEST_FIELD_NUMBER = 1350;
+    /**
+     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+     * @return Whether the elementReliquaryRequest field is set.
+     */
+    @java.lang.Override
+    public boolean hasElementReliquaryRequest() {
+      return detailCase_ == 1350;
+    }
+    /**
+     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+     * @return The elementReliquaryRequest.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest getElementReliquaryRequest() {
+      if (detailCase_ == 1350) {
+         return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_;
+      }
+      return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
+    }
+    /**
+     * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder getElementReliquaryRequestOrBuilder() {
+      if (detailCase_ == 1350) {
+         return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_;
+      }
+      return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
     }
 
     private byte memoizedIsInitialized = -1;
@@ -497,31 +501,31 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (type_ != 0) {
-        output.writeUInt32(6, type_);
+        output.writeUInt32(4, type_);
       }
       if (avatarId_ != 0) {
-        output.writeUInt32(11, avatarId_);
+        output.writeUInt32(7, avatarId_);
       }
-      if (detailCase_ == 776) {
-        output.writeMessage(776, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_);
+      if (detailCase_ == 237) {
+        output.writeMessage(237, (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest) detail_);
       }
-      if (detailCase_ == 802) {
-        output.writeMessage(802, (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_);
+      if (detailCase_ == 404) {
+        output.writeMessage(404, (emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest) detail_);
       }
-      if (detailCase_ == 989) {
-        output.writeMessage(989, (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest) detail_);
+      if (detailCase_ == 481) {
+        output.writeMessage(481, (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_);
       }
-      if (detailCase_ == 1304) {
-        output.writeMessage(1304, (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_);
+      if (detailCase_ == 705) {
+        output.writeMessage(705, (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_);
       }
-      if (detailCase_ == 1529) {
-        output.writeMessage(1529, (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_);
+      if (detailCase_ == 752) {
+        output.writeMessage(752, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest) detail_);
       }
-      if (detailCase_ == 1901) {
-        output.writeMessage(1901, (emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest) detail_);
+      if (detailCase_ == 967) {
+        output.writeMessage(967, (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_);
       }
-      if (detailCase_ == 1929) {
-        output.writeMessage(1929, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest) detail_);
+      if (detailCase_ == 1350) {
+        output.writeMessage(1350, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -529,39 +533,39 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
       int size = 0;
       if (type_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, type_);
+          .computeUInt32Size(4, type_);
       }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, avatarId_);
+          .computeUInt32Size(7, avatarId_);
       }
-      if (detailCase_ == 776) {
+      if (detailCase_ == 237) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(776, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_);
+          .computeMessageSize(237, (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest) detail_);
       }
-      if (detailCase_ == 802) {
+      if (detailCase_ == 404) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(802, (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_);
+          .computeMessageSize(404, (emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest) detail_);
       }
-      if (detailCase_ == 989) {
+      if (detailCase_ == 481) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(989, (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest) detail_);
+          .computeMessageSize(481, (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_);
       }
-      if (detailCase_ == 1304) {
+      if (detailCase_ == 705) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1304, (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_);
+          .computeMessageSize(705, (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_);
       }
-      if (detailCase_ == 1529) {
+      if (detailCase_ == 752) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1529, (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_);
+          .computeMessageSize(752, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest) detail_);
       }
-      if (detailCase_ == 1901) {
+      if (detailCase_ == 967) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1901, (emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest) detail_);
+          .computeMessageSize(967, (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_);
       }
-      if (detailCase_ == 1929) {
+      if (detailCase_ == 1350) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1929, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest) detail_);
+          .computeMessageSize(1350, (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_);
       }
       return size;
     }
@@ -593,33 +597,33 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
           != other.getAvatarId()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
-        case 776:
-          if (!getElementReliquaryRequest()
-              .equals(other.getElementReliquaryRequest())) return false;
-          break;
-        case 802:
-          if (!getReliquarySetRequest()
-              .equals(other.getReliquarySetRequest())) return false;
-          break;
-        case 989:
+        case 237:
           if (!getElementWeaponRequest()
               .equals(other.getElementWeaponRequest())) return false;
           break;
-        case 1304:
-          if (!getSkillRequest()
-              .equals(other.getSkillRequest())) return false;
-          break;
-        case 1529:
-          if (!getReliquaryRequest()
-              .equals(other.getReliquaryRequest())) return false;
-          break;
-        case 1901:
+        case 404:
           if (!getWeaponRequest()
               .equals(other.getWeaponRequest())) return false;
           break;
-        case 1929:
+        case 481:
+          if (!getSkillRequest()
+              .equals(other.getSkillRequest())) return false;
+          break;
+        case 705:
+          if (!getReliquarySetRequest()
+              .equals(other.getReliquarySetRequest())) return false;
+          break;
+        case 752:
           if (!getElementReliquarySetRequest()
               .equals(other.getElementReliquarySetRequest())) return false;
+          break;
+        case 967:
+          if (!getReliquaryRequest()
+              .equals(other.getReliquaryRequest())) return false;
+          break;
+        case 1350:
+          if (!getElementReliquaryRequest()
+              .equals(other.getElementReliquaryRequest())) return false;
           break;
         case 0:
         default:
@@ -640,33 +644,33 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
       switch (detailCase_) {
-        case 776:
-          hash = (37 * hash) + ELEMENTRELIQUARYREQUEST_FIELD_NUMBER;
-          hash = (53 * hash) + getElementReliquaryRequest().hashCode();
-          break;
-        case 802:
-          hash = (37 * hash) + RELIQUARYSETREQUEST_FIELD_NUMBER;
-          hash = (53 * hash) + getReliquarySetRequest().hashCode();
-          break;
-        case 989:
+        case 237:
           hash = (37 * hash) + ELEMENTWEAPONREQUEST_FIELD_NUMBER;
           hash = (53 * hash) + getElementWeaponRequest().hashCode();
           break;
-        case 1304:
-          hash = (37 * hash) + SKILLREQUEST_FIELD_NUMBER;
-          hash = (53 * hash) + getSkillRequest().hashCode();
-          break;
-        case 1529:
-          hash = (37 * hash) + RELIQUARYREQUEST_FIELD_NUMBER;
-          hash = (53 * hash) + getReliquaryRequest().hashCode();
-          break;
-        case 1901:
+        case 404:
           hash = (37 * hash) + WEAPONREQUEST_FIELD_NUMBER;
           hash = (53 * hash) + getWeaponRequest().hashCode();
           break;
-        case 1929:
+        case 481:
+          hash = (37 * hash) + SKILLREQUEST_FIELD_NUMBER;
+          hash = (53 * hash) + getSkillRequest().hashCode();
+          break;
+        case 705:
+          hash = (37 * hash) + RELIQUARYSETREQUEST_FIELD_NUMBER;
+          hash = (53 * hash) + getReliquarySetRequest().hashCode();
+          break;
+        case 752:
           hash = (37 * hash) + ELEMENTRELIQUARYSETREQUEST_FIELD_NUMBER;
           hash = (53 * hash) + getElementReliquarySetRequest().hashCode();
+          break;
+        case 967:
+          hash = (37 * hash) + RELIQUARYREQUEST_FIELD_NUMBER;
+          hash = (53 * hash) + getReliquaryRequest().hashCode();
+          break;
+        case 1350:
+          hash = (37 * hash) + ELEMENTRELIQUARYREQUEST_FIELD_NUMBER;
+          hash = (53 * hash) + getElementReliquaryRequest().hashCode();
           break;
         case 0:
         default:
@@ -769,6 +773,10 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20404
+     * </pre>
+     *
      * Protobuf type {@code GetGameplayRecommendationReq}
      */
     public static final class Builder extends
@@ -804,26 +812,26 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         bitField0_ = 0;
         type_ = 0;
         avatarId_ = 0;
-        if (elementReliquaryRequestBuilder_ != null) {
-          elementReliquaryRequestBuilder_.clear();
-        }
-        if (reliquarySetRequestBuilder_ != null) {
-          reliquarySetRequestBuilder_.clear();
-        }
         if (elementWeaponRequestBuilder_ != null) {
           elementWeaponRequestBuilder_.clear();
-        }
-        if (skillRequestBuilder_ != null) {
-          skillRequestBuilder_.clear();
-        }
-        if (reliquaryRequestBuilder_ != null) {
-          reliquaryRequestBuilder_.clear();
         }
         if (weaponRequestBuilder_ != null) {
           weaponRequestBuilder_.clear();
         }
+        if (skillRequestBuilder_ != null) {
+          skillRequestBuilder_.clear();
+        }
+        if (reliquarySetRequestBuilder_ != null) {
+          reliquarySetRequestBuilder_.clear();
+        }
         if (elementReliquarySetRequestBuilder_ != null) {
           elementReliquarySetRequestBuilder_.clear();
+        }
+        if (reliquaryRequestBuilder_ != null) {
+          reliquaryRequestBuilder_.clear();
+        }
+        if (elementReliquaryRequestBuilder_ != null) {
+          elementReliquaryRequestBuilder_.clear();
         }
         detailCase_ = 0;
         detail_ = null;
@@ -872,33 +880,33 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
       private void buildPartialOneofs(emu.grasscutter.net.proto.GetGameplayRecommendationReqOuterClass.GetGameplayRecommendationReq result) {
         result.detailCase_ = detailCase_;
         result.detail_ = this.detail_;
-        if (detailCase_ == 776 &&
-            elementReliquaryRequestBuilder_ != null) {
-          result.detail_ = elementReliquaryRequestBuilder_.build();
-        }
-        if (detailCase_ == 802 &&
-            reliquarySetRequestBuilder_ != null) {
-          result.detail_ = reliquarySetRequestBuilder_.build();
-        }
-        if (detailCase_ == 989 &&
+        if (detailCase_ == 237 &&
             elementWeaponRequestBuilder_ != null) {
           result.detail_ = elementWeaponRequestBuilder_.build();
         }
-        if (detailCase_ == 1304 &&
-            skillRequestBuilder_ != null) {
-          result.detail_ = skillRequestBuilder_.build();
-        }
-        if (detailCase_ == 1529 &&
-            reliquaryRequestBuilder_ != null) {
-          result.detail_ = reliquaryRequestBuilder_.build();
-        }
-        if (detailCase_ == 1901 &&
+        if (detailCase_ == 404 &&
             weaponRequestBuilder_ != null) {
           result.detail_ = weaponRequestBuilder_.build();
         }
-        if (detailCase_ == 1929 &&
+        if (detailCase_ == 481 &&
+            skillRequestBuilder_ != null) {
+          result.detail_ = skillRequestBuilder_.build();
+        }
+        if (detailCase_ == 705 &&
+            reliquarySetRequestBuilder_ != null) {
+          result.detail_ = reliquarySetRequestBuilder_.build();
+        }
+        if (detailCase_ == 752 &&
             elementReliquarySetRequestBuilder_ != null) {
           result.detail_ = elementReliquarySetRequestBuilder_.build();
+        }
+        if (detailCase_ == 967 &&
+            reliquaryRequestBuilder_ != null) {
+          result.detail_ = reliquaryRequestBuilder_.build();
+        }
+        if (detailCase_ == 1350 &&
+            elementReliquaryRequestBuilder_ != null) {
+          result.detail_ = elementReliquaryRequestBuilder_.build();
         }
       }
 
@@ -921,32 +929,32 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
           setAvatarId(other.getAvatarId());
         }
         switch (other.getDetailCase()) {
-          case ELEMENTRELIQUARYREQUEST: {
-            mergeElementReliquaryRequest(other.getElementReliquaryRequest());
-            break;
-          }
-          case RELIQUARYSETREQUEST: {
-            mergeReliquarySetRequest(other.getReliquarySetRequest());
-            break;
-          }
           case ELEMENTWEAPONREQUEST: {
             mergeElementWeaponRequest(other.getElementWeaponRequest());
-            break;
-          }
-          case SKILLREQUEST: {
-            mergeSkillRequest(other.getSkillRequest());
-            break;
-          }
-          case RELIQUARYREQUEST: {
-            mergeReliquaryRequest(other.getReliquaryRequest());
             break;
           }
           case WEAPONREQUEST: {
             mergeWeaponRequest(other.getWeaponRequest());
             break;
           }
+          case SKILLREQUEST: {
+            mergeSkillRequest(other.getSkillRequest());
+            break;
+          }
+          case RELIQUARYSETREQUEST: {
+            mergeReliquarySetRequest(other.getReliquarySetRequest());
+            break;
+          }
           case ELEMENTRELIQUARYSETREQUEST: {
             mergeElementReliquarySetRequest(other.getElementReliquarySetRequest());
+            break;
+          }
+          case RELIQUARYREQUEST: {
+            mergeReliquaryRequest(other.getReliquaryRequest());
+            break;
+          }
+          case ELEMENTRELIQUARYREQUEST: {
+            mergeElementReliquaryRequest(other.getElementReliquaryRequest());
             break;
           }
           case DETAIL_NOT_SET: {
@@ -977,65 +985,65 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 32: {
                 type_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 88: {
+              } // case 32
+              case 56: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
-              case 6210: {
-                input.readMessage(
-                    internalGetElementReliquaryRequestFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 776;
-                break;
-              } // case 6210
-              case 6418: {
-                input.readMessage(
-                    internalGetReliquarySetRequestFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 802;
-                break;
-              } // case 6418
-              case 7914: {
+              } // case 56
+              case 1898: {
                 input.readMessage(
                     internalGetElementWeaponRequestFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 989;
+                detailCase_ = 237;
                 break;
-              } // case 7914
-              case 10434: {
-                input.readMessage(
-                    internalGetSkillRequestFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 1304;
-                break;
-              } // case 10434
-              case 12234: {
-                input.readMessage(
-                    internalGetReliquaryRequestFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                detailCase_ = 1529;
-                break;
-              } // case 12234
-              case 15210: {
+              } // case 1898
+              case 3234: {
                 input.readMessage(
                     internalGetWeaponRequestFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 1901;
+                detailCase_ = 404;
                 break;
-              } // case 15210
-              case 15434: {
+              } // case 3234
+              case 3850: {
+                input.readMessage(
+                    internalGetSkillRequestFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 481;
+                break;
+              } // case 3850
+              case 5642: {
+                input.readMessage(
+                    internalGetReliquarySetRequestFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 705;
+                break;
+              } // case 5642
+              case 6018: {
                 input.readMessage(
                     internalGetElementReliquarySetRequestFieldBuilder().getBuilder(),
                     extensionRegistry);
-                detailCase_ = 1929;
+                detailCase_ = 752;
                 break;
-              } // case 15434
+              } // case 6018
+              case 7738: {
+                input.readMessage(
+                    internalGetReliquaryRequestFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 967;
+                break;
+              } // case 7738
+              case 10802: {
+                input.readMessage(
+                    internalGetElementReliquaryRequestFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                detailCase_ = 1350;
+                break;
+              } // case 10802
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1070,7 +1078,7 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
 
       private int type_ ;
       /**
-       * <code>uint32 type = 6;</code>
+       * <code>uint32 type = 4;</code>
        * @return The type.
        */
       @java.lang.Override
@@ -1078,7 +1086,7 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         return type_;
       }
       /**
-       * <code>uint32 type = 6;</code>
+       * <code>uint32 type = 4;</code>
        * @param value The type to set.
        * @return This builder for chaining.
        */
@@ -1090,7 +1098,7 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>uint32 type = 6;</code>
+       * <code>uint32 type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearType() {
@@ -1102,7 +1110,7 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 11;</code>
+       * <code>uint32 avatar_id = 7;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -1110,7 +1118,7 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 11;</code>
+       * <code>uint32 avatar_id = 7;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -1122,7 +1130,7 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 11;</code>
+       * <code>uint32 avatar_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -1133,315 +1141,35 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder> elementReliquaryRequestBuilder_;
-      /**
-       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-       * @return Whether the elementReliquaryRequest field is set.
-       */
-      @java.lang.Override
-      public boolean hasElementReliquaryRequest() {
-        return detailCase_ == 776;
-      }
-      /**
-       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-       * @return The elementReliquaryRequest.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest getElementReliquaryRequest() {
-        if (elementReliquaryRequestBuilder_ == null) {
-          if (detailCase_ == 776) {
-            return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_;
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
-        } else {
-          if (detailCase_ == 776) {
-            return elementReliquaryRequestBuilder_.getMessage();
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-       */
-      public Builder setElementReliquaryRequest(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest value) {
-        if (elementReliquaryRequestBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          detail_ = value;
-          onChanged();
-        } else {
-          elementReliquaryRequestBuilder_.setMessage(value);
-        }
-        detailCase_ = 776;
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-       */
-      public Builder setElementReliquaryRequest(
-          emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder builderForValue) {
-        if (elementReliquaryRequestBuilder_ == null) {
-          detail_ = builderForValue.build();
-          onChanged();
-        } else {
-          elementReliquaryRequestBuilder_.setMessage(builderForValue.build());
-        }
-        detailCase_ = 776;
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-       */
-      public Builder mergeElementReliquaryRequest(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest value) {
-        if (elementReliquaryRequestBuilder_ == null) {
-          if (detailCase_ == 776 &&
-              detail_ != emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_)
-                .mergeFrom(value).buildPartial();
-          } else {
-            detail_ = value;
-          }
-          onChanged();
-        } else {
-          if (detailCase_ == 776) {
-            elementReliquaryRequestBuilder_.mergeFrom(value);
-          } else {
-            elementReliquaryRequestBuilder_.setMessage(value);
-          }
-        }
-        detailCase_ = 776;
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-       */
-      public Builder clearElementReliquaryRequest() {
-        if (elementReliquaryRequestBuilder_ == null) {
-          if (detailCase_ == 776) {
-            detailCase_ = 0;
-            detail_ = null;
-            onChanged();
-          }
-        } else {
-          if (detailCase_ == 776) {
-            detailCase_ = 0;
-            detail_ = null;
-          }
-          elementReliquaryRequestBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-       */
-      public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder getElementReliquaryRequestBuilder() {
-        return internalGetElementReliquaryRequestFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder getElementReliquaryRequestOrBuilder() {
-        if ((detailCase_ == 776) && (elementReliquaryRequestBuilder_ != null)) {
-          return elementReliquaryRequestBuilder_.getMessageOrBuilder();
-        } else {
-          if (detailCase_ == 776) {
-            return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_;
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 776;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder> 
-          internalGetElementReliquaryRequestFieldBuilder() {
-        if (elementReliquaryRequestBuilder_ == null) {
-          if (!(detailCase_ == 776)) {
-            detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
-          }
-          elementReliquaryRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder>(
-                  (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_,
-                  getParentForChildren(),
-                  isClean());
-          detail_ = null;
-        }
-        detailCase_ = 776;
-        onChanged();
-        return elementReliquaryRequestBuilder_;
-      }
-
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder> reliquarySetRequestBuilder_;
-      /**
-       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-       * @return Whether the reliquarySetRequest field is set.
-       */
-      @java.lang.Override
-      public boolean hasReliquarySetRequest() {
-        return detailCase_ == 802;
-      }
-      /**
-       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-       * @return The reliquarySetRequest.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest getReliquarySetRequest() {
-        if (reliquarySetRequestBuilder_ == null) {
-          if (detailCase_ == 802) {
-            return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_;
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
-        } else {
-          if (detailCase_ == 802) {
-            return reliquarySetRequestBuilder_.getMessage();
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-       */
-      public Builder setReliquarySetRequest(emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest value) {
-        if (reliquarySetRequestBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          detail_ = value;
-          onChanged();
-        } else {
-          reliquarySetRequestBuilder_.setMessage(value);
-        }
-        detailCase_ = 802;
-        return this;
-      }
-      /**
-       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-       */
-      public Builder setReliquarySetRequest(
-          emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder builderForValue) {
-        if (reliquarySetRequestBuilder_ == null) {
-          detail_ = builderForValue.build();
-          onChanged();
-        } else {
-          reliquarySetRequestBuilder_.setMessage(builderForValue.build());
-        }
-        detailCase_ = 802;
-        return this;
-      }
-      /**
-       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-       */
-      public Builder mergeReliquarySetRequest(emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest value) {
-        if (reliquarySetRequestBuilder_ == null) {
-          if (detailCase_ == 802 &&
-              detail_ != emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_)
-                .mergeFrom(value).buildPartial();
-          } else {
-            detail_ = value;
-          }
-          onChanged();
-        } else {
-          if (detailCase_ == 802) {
-            reliquarySetRequestBuilder_.mergeFrom(value);
-          } else {
-            reliquarySetRequestBuilder_.setMessage(value);
-          }
-        }
-        detailCase_ = 802;
-        return this;
-      }
-      /**
-       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-       */
-      public Builder clearReliquarySetRequest() {
-        if (reliquarySetRequestBuilder_ == null) {
-          if (detailCase_ == 802) {
-            detailCase_ = 0;
-            detail_ = null;
-            onChanged();
-          }
-        } else {
-          if (detailCase_ == 802) {
-            detailCase_ = 0;
-            detail_ = null;
-          }
-          reliquarySetRequestBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-       */
-      public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder getReliquarySetRequestBuilder() {
-        return internalGetReliquarySetRequestFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder getReliquarySetRequestOrBuilder() {
-        if ((detailCase_ == 802) && (reliquarySetRequestBuilder_ != null)) {
-          return reliquarySetRequestBuilder_.getMessageOrBuilder();
-        } else {
-          if (detailCase_ == 802) {
-            return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_;
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 802;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder> 
-          internalGetReliquarySetRequestFieldBuilder() {
-        if (reliquarySetRequestBuilder_ == null) {
-          if (!(detailCase_ == 802)) {
-            detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
-          }
-          reliquarySetRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder>(
-                  (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_,
-                  getParentForChildren(),
-                  isClean());
-          detail_ = null;
-        }
-        detailCase_ = 802;
-        onChanged();
-        return reliquarySetRequestBuilder_;
-      }
-
-      private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequestOrBuilder> elementWeaponRequestBuilder_;
       /**
-       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
        * @return Whether the elementWeaponRequest field is set.
        */
       @java.lang.Override
       public boolean hasElementWeaponRequest() {
-        return detailCase_ == 989;
+        return detailCase_ == 237;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
        * @return The elementWeaponRequest.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest getElementWeaponRequest() {
         if (elementWeaponRequestBuilder_ == null) {
-          if (detailCase_ == 989) {
+          if (detailCase_ == 237) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.getDefaultInstance();
         } else {
-          if (detailCase_ == 989) {
+          if (detailCase_ == 237) {
             return elementWeaponRequestBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
        */
       public Builder setElementWeaponRequest(emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest value) {
         if (elementWeaponRequestBuilder_ == null) {
@@ -1451,11 +1179,11 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         } else {
           elementWeaponRequestBuilder_.setMessage(value);
         }
-        detailCase_ = 989;
+        detailCase_ = 237;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
        */
       public Builder setElementWeaponRequest(
           emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.Builder builderForValue) {
@@ -1465,15 +1193,15 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         } else {
           elementWeaponRequestBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 989;
+        detailCase_ = 237;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
        */
       public Builder mergeElementWeaponRequest(emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest value) {
         if (elementWeaponRequestBuilder_ == null) {
-          if (detailCase_ == 989 &&
+          if (detailCase_ == 237 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1482,27 +1210,27 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 989) {
+          if (detailCase_ == 237) {
             elementWeaponRequestBuilder_.mergeFrom(value);
           } else {
             elementWeaponRequestBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 989;
+        detailCase_ = 237;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
        */
       public Builder clearElementWeaponRequest() {
         if (elementWeaponRequestBuilder_ == null) {
-          if (detailCase_ == 989) {
+          if (detailCase_ == 237) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 989) {
+          if (detailCase_ == 237) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1511,33 +1239,33 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.Builder getElementWeaponRequestBuilder() {
         return internalGetElementWeaponRequestFieldBuilder().getBuilder();
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequestOrBuilder getElementWeaponRequestOrBuilder() {
-        if ((detailCase_ == 989) && (elementWeaponRequestBuilder_ != null)) {
+        if ((detailCase_ == 237) && (elementWeaponRequestBuilder_ != null)) {
           return elementWeaponRequestBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 989) {
+          if (detailCase_ == 237) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 989;</code>
+       * <code>._GameplayRecommendationElementWeaponRequest ElementWeaponRequest = 237;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequestOrBuilder> 
           internalGetElementWeaponRequestFieldBuilder() {
         if (elementWeaponRequestBuilder_ == null) {
-          if (!(detailCase_ == 989)) {
+          if (!(detailCase_ == 237)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementWeaponRequest._GameplayRecommendationElementWeaponRequest.getDefaultInstance();
           }
           elementWeaponRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1547,321 +1275,41 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 989;
+        detailCase_ = 237;
         onChanged();
         return elementWeaponRequestBuilder_;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder> skillRequestBuilder_;
-      /**
-       * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-       * @return Whether the skillRequest field is set.
-       */
-      @java.lang.Override
-      public boolean hasSkillRequest() {
-        return detailCase_ == 1304;
-      }
-      /**
-       * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-       * @return The skillRequest.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest getSkillRequest() {
-        if (skillRequestBuilder_ == null) {
-          if (detailCase_ == 1304) {
-            return (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_;
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
-        } else {
-          if (detailCase_ == 1304) {
-            return skillRequestBuilder_.getMessage();
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-       */
-      public Builder setSkillRequest(emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest value) {
-        if (skillRequestBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          detail_ = value;
-          onChanged();
-        } else {
-          skillRequestBuilder_.setMessage(value);
-        }
-        detailCase_ = 1304;
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-       */
-      public Builder setSkillRequest(
-          emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder builderForValue) {
-        if (skillRequestBuilder_ == null) {
-          detail_ = builderForValue.build();
-          onChanged();
-        } else {
-          skillRequestBuilder_.setMessage(builderForValue.build());
-        }
-        detailCase_ = 1304;
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-       */
-      public Builder mergeSkillRequest(emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest value) {
-        if (skillRequestBuilder_ == null) {
-          if (detailCase_ == 1304 &&
-              detail_ != emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_)
-                .mergeFrom(value).buildPartial();
-          } else {
-            detail_ = value;
-          }
-          onChanged();
-        } else {
-          if (detailCase_ == 1304) {
-            skillRequestBuilder_.mergeFrom(value);
-          } else {
-            skillRequestBuilder_.setMessage(value);
-          }
-        }
-        detailCase_ = 1304;
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-       */
-      public Builder clearSkillRequest() {
-        if (skillRequestBuilder_ == null) {
-          if (detailCase_ == 1304) {
-            detailCase_ = 0;
-            detail_ = null;
-            onChanged();
-          }
-        } else {
-          if (detailCase_ == 1304) {
-            detailCase_ = 0;
-            detail_ = null;
-          }
-          skillRequestBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-       */
-      public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder getSkillRequestBuilder() {
-        return internalGetSkillRequestFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder getSkillRequestOrBuilder() {
-        if ((detailCase_ == 1304) && (skillRequestBuilder_ != null)) {
-          return skillRequestBuilder_.getMessageOrBuilder();
-        } else {
-          if (detailCase_ == 1304) {
-            return (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_;
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.GameplayRecommendationSkillRequest SkillRequest = 1304;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder> 
-          internalGetSkillRequestFieldBuilder() {
-        if (skillRequestBuilder_ == null) {
-          if (!(detailCase_ == 1304)) {
-            detail_ = emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
-          }
-          skillRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder>(
-                  (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_,
-                  getParentForChildren(),
-                  isClean());
-          detail_ = null;
-        }
-        detailCase_ = 1304;
-        onChanged();
-        return skillRequestBuilder_;
-      }
-
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder> reliquaryRequestBuilder_;
-      /**
-       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-       * @return Whether the reliquaryRequest field is set.
-       */
-      @java.lang.Override
-      public boolean hasReliquaryRequest() {
-        return detailCase_ == 1529;
-      }
-      /**
-       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-       * @return The reliquaryRequest.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest getReliquaryRequest() {
-        if (reliquaryRequestBuilder_ == null) {
-          if (detailCase_ == 1529) {
-            return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_;
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
-        } else {
-          if (detailCase_ == 1529) {
-            return reliquaryRequestBuilder_.getMessage();
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-       */
-      public Builder setReliquaryRequest(emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest value) {
-        if (reliquaryRequestBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          detail_ = value;
-          onChanged();
-        } else {
-          reliquaryRequestBuilder_.setMessage(value);
-        }
-        detailCase_ = 1529;
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-       */
-      public Builder setReliquaryRequest(
-          emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder builderForValue) {
-        if (reliquaryRequestBuilder_ == null) {
-          detail_ = builderForValue.build();
-          onChanged();
-        } else {
-          reliquaryRequestBuilder_.setMessage(builderForValue.build());
-        }
-        detailCase_ = 1529;
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-       */
-      public Builder mergeReliquaryRequest(emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest value) {
-        if (reliquaryRequestBuilder_ == null) {
-          if (detailCase_ == 1529 &&
-              detail_ != emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance()) {
-            detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_)
-                .mergeFrom(value).buildPartial();
-          } else {
-            detail_ = value;
-          }
-          onChanged();
-        } else {
-          if (detailCase_ == 1529) {
-            reliquaryRequestBuilder_.mergeFrom(value);
-          } else {
-            reliquaryRequestBuilder_.setMessage(value);
-          }
-        }
-        detailCase_ = 1529;
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-       */
-      public Builder clearReliquaryRequest() {
-        if (reliquaryRequestBuilder_ == null) {
-          if (detailCase_ == 1529) {
-            detailCase_ = 0;
-            detail_ = null;
-            onChanged();
-          }
-        } else {
-          if (detailCase_ == 1529) {
-            detailCase_ = 0;
-            detail_ = null;
-          }
-          reliquaryRequestBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-       */
-      public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder getReliquaryRequestBuilder() {
-        return internalGetReliquaryRequestFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder getReliquaryRequestOrBuilder() {
-        if ((detailCase_ == 1529) && (reliquaryRequestBuilder_ != null)) {
-          return reliquaryRequestBuilder_.getMessageOrBuilder();
-        } else {
-          if (detailCase_ == 1529) {
-            return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_;
-          }
-          return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
-        }
-      }
-      /**
-       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 1529;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder> 
-          internalGetReliquaryRequestFieldBuilder() {
-        if (reliquaryRequestBuilder_ == null) {
-          if (!(detailCase_ == 1529)) {
-            detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
-          }
-          reliquaryRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder>(
-                  (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_,
-                  getParentForChildren(),
-                  isClean());
-          detail_ = null;
-        }
-        detailCase_ = 1529;
-        onChanged();
-        return reliquaryRequestBuilder_;
-      }
-
-      private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest, emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequestOrBuilder> weaponRequestBuilder_;
       /**
-       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
        * @return Whether the weaponRequest field is set.
        */
       @java.lang.Override
       public boolean hasWeaponRequest() {
-        return detailCase_ == 1901;
+        return detailCase_ == 404;
       }
       /**
-       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
        * @return The weaponRequest.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest getWeaponRequest() {
         if (weaponRequestBuilder_ == null) {
-          if (detailCase_ == 1901) {
+          if (detailCase_ == 404) {
             return (emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.getDefaultInstance();
         } else {
-          if (detailCase_ == 1901) {
+          if (detailCase_ == 404) {
             return weaponRequestBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
        */
       public Builder setWeaponRequest(emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest value) {
         if (weaponRequestBuilder_ == null) {
@@ -1871,11 +1319,11 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         } else {
           weaponRequestBuilder_.setMessage(value);
         }
-        detailCase_ = 1901;
+        detailCase_ = 404;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
        */
       public Builder setWeaponRequest(
           emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.Builder builderForValue) {
@@ -1885,15 +1333,15 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         } else {
           weaponRequestBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1901;
+        detailCase_ = 404;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
        */
       public Builder mergeWeaponRequest(emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest value) {
         if (weaponRequestBuilder_ == null) {
-          if (detailCase_ == 1901 &&
+          if (detailCase_ == 404 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest) detail_)
                 .mergeFrom(value).buildPartial();
@@ -1902,27 +1350,27 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 1901) {
+          if (detailCase_ == 404) {
             weaponRequestBuilder_.mergeFrom(value);
           } else {
             weaponRequestBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 1901;
+        detailCase_ = 404;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
        */
       public Builder clearWeaponRequest() {
         if (weaponRequestBuilder_ == null) {
-          if (detailCase_ == 1901) {
+          if (detailCase_ == 404) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1901) {
+          if (detailCase_ == 404) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -1931,33 +1379,33 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.Builder getWeaponRequestBuilder() {
         return internalGetWeaponRequestFieldBuilder().getBuilder();
       }
       /**
-       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequestOrBuilder getWeaponRequestOrBuilder() {
-        if ((detailCase_ == 1901) && (weaponRequestBuilder_ != null)) {
+        if ((detailCase_ == 404) && (weaponRequestBuilder_ != null)) {
           return weaponRequestBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1901) {
+          if (detailCase_ == 404) {
             return (emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 1901;</code>
+       * <code>._GameplayRecommendationWeaponRequest WeaponRequest = 404;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest, emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequestOrBuilder> 
           internalGetWeaponRequestFieldBuilder() {
         if (weaponRequestBuilder_ == null) {
-          if (!(detailCase_ == 1901)) {
+          if (!(detailCase_ == 404)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationWeaponRequest._GameplayRecommendationWeaponRequest.getDefaultInstance();
           }
           weaponRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -1967,41 +1415,321 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1901;
+        detailCase_ = 404;
         onChanged();
         return weaponRequestBuilder_;
       }
 
       private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder> skillRequestBuilder_;
+      /**
+       * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+       * @return Whether the skillRequest field is set.
+       */
+      @java.lang.Override
+      public boolean hasSkillRequest() {
+        return detailCase_ == 481;
+      }
+      /**
+       * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+       * @return The skillRequest.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest getSkillRequest() {
+        if (skillRequestBuilder_ == null) {
+          if (detailCase_ == 481) {
+            return (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_;
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
+        } else {
+          if (detailCase_ == 481) {
+            return skillRequestBuilder_.getMessage();
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+       */
+      public Builder setSkillRequest(emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest value) {
+        if (skillRequestBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          detail_ = value;
+          onChanged();
+        } else {
+          skillRequestBuilder_.setMessage(value);
+        }
+        detailCase_ = 481;
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+       */
+      public Builder setSkillRequest(
+          emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder builderForValue) {
+        if (skillRequestBuilder_ == null) {
+          detail_ = builderForValue.build();
+          onChanged();
+        } else {
+          skillRequestBuilder_.setMessage(builderForValue.build());
+        }
+        detailCase_ = 481;
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+       */
+      public Builder mergeSkillRequest(emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest value) {
+        if (skillRequestBuilder_ == null) {
+          if (detailCase_ == 481 &&
+              detail_ != emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            detail_ = value;
+          }
+          onChanged();
+        } else {
+          if (detailCase_ == 481) {
+            skillRequestBuilder_.mergeFrom(value);
+          } else {
+            skillRequestBuilder_.setMessage(value);
+          }
+        }
+        detailCase_ = 481;
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+       */
+      public Builder clearSkillRequest() {
+        if (skillRequestBuilder_ == null) {
+          if (detailCase_ == 481) {
+            detailCase_ = 0;
+            detail_ = null;
+            onChanged();
+          }
+        } else {
+          if (detailCase_ == 481) {
+            detailCase_ = 0;
+            detail_ = null;
+          }
+          skillRequestBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+       */
+      public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder getSkillRequestBuilder() {
+        return internalGetSkillRequestFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder getSkillRequestOrBuilder() {
+        if ((detailCase_ == 481) && (skillRequestBuilder_ != null)) {
+          return skillRequestBuilder_.getMessageOrBuilder();
+        } else {
+          if (detailCase_ == 481) {
+            return (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_;
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.GameplayRecommendationSkillRequest SkillRequest = 481;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder> 
+          internalGetSkillRequestFieldBuilder() {
+        if (skillRequestBuilder_ == null) {
+          if (!(detailCase_ == 481)) {
+            detail_ = emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.getDefaultInstance();
+          }
+          skillRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequestOrBuilder>(
+                  (emu.grasscutter.net.proto.GameplayRecommendationSkillRequestOuterClass.GameplayRecommendationSkillRequest) detail_,
+                  getParentForChildren(),
+                  isClean());
+          detail_ = null;
+        }
+        detailCase_ = 481;
+        onChanged();
+        return skillRequestBuilder_;
+      }
+
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder> reliquarySetRequestBuilder_;
+      /**
+       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+       * @return Whether the reliquarySetRequest field is set.
+       */
+      @java.lang.Override
+      public boolean hasReliquarySetRequest() {
+        return detailCase_ == 705;
+      }
+      /**
+       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+       * @return The reliquarySetRequest.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest getReliquarySetRequest() {
+        if (reliquarySetRequestBuilder_ == null) {
+          if (detailCase_ == 705) {
+            return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_;
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
+        } else {
+          if (detailCase_ == 705) {
+            return reliquarySetRequestBuilder_.getMessage();
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+       */
+      public Builder setReliquarySetRequest(emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest value) {
+        if (reliquarySetRequestBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          detail_ = value;
+          onChanged();
+        } else {
+          reliquarySetRequestBuilder_.setMessage(value);
+        }
+        detailCase_ = 705;
+        return this;
+      }
+      /**
+       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+       */
+      public Builder setReliquarySetRequest(
+          emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder builderForValue) {
+        if (reliquarySetRequestBuilder_ == null) {
+          detail_ = builderForValue.build();
+          onChanged();
+        } else {
+          reliquarySetRequestBuilder_.setMessage(builderForValue.build());
+        }
+        detailCase_ = 705;
+        return this;
+      }
+      /**
+       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+       */
+      public Builder mergeReliquarySetRequest(emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest value) {
+        if (reliquarySetRequestBuilder_ == null) {
+          if (detailCase_ == 705 &&
+              detail_ != emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            detail_ = value;
+          }
+          onChanged();
+        } else {
+          if (detailCase_ == 705) {
+            reliquarySetRequestBuilder_.mergeFrom(value);
+          } else {
+            reliquarySetRequestBuilder_.setMessage(value);
+          }
+        }
+        detailCase_ = 705;
+        return this;
+      }
+      /**
+       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+       */
+      public Builder clearReliquarySetRequest() {
+        if (reliquarySetRequestBuilder_ == null) {
+          if (detailCase_ == 705) {
+            detailCase_ = 0;
+            detail_ = null;
+            onChanged();
+          }
+        } else {
+          if (detailCase_ == 705) {
+            detailCase_ = 0;
+            detail_ = null;
+          }
+          reliquarySetRequestBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+       */
+      public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder getReliquarySetRequestBuilder() {
+        return internalGetReliquarySetRequestFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder getReliquarySetRequestOrBuilder() {
+        if ((detailCase_ == 705) && (reliquarySetRequestBuilder_ != null)) {
+          return reliquarySetRequestBuilder_.getMessageOrBuilder();
+        } else {
+          if (detailCase_ == 705) {
+            return (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_;
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>._GameplayRecommendationReliquarySetRequest ReliquarySetRequest = 705;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder> 
+          internalGetReliquarySetRequestFieldBuilder() {
+        if (reliquarySetRequestBuilder_ == null) {
+          if (!(detailCase_ == 705)) {
+            detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.getDefaultInstance();
+          }
+          reliquarySetRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequestOrBuilder>(
+                  (emu.grasscutter.net.proto.GameplayRecommendationReliquarySetRequest._GameplayRecommendationReliquarySetRequest) detail_,
+                  getParentForChildren(),
+                  isClean());
+          detail_ = null;
+        }
+        detailCase_ = 705;
+        onChanged();
+        return reliquarySetRequestBuilder_;
+      }
+
+      private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequestOrBuilder> elementReliquarySetRequestBuilder_;
       /**
-       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
        * @return Whether the elementReliquarySetRequest field is set.
        */
       @java.lang.Override
       public boolean hasElementReliquarySetRequest() {
-        return detailCase_ == 1929;
+        return detailCase_ == 752;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
        * @return The elementReliquarySetRequest.
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest getElementReliquarySetRequest() {
         if (elementReliquarySetRequestBuilder_ == null) {
-          if (detailCase_ == 1929) {
+          if (detailCase_ == 752) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.getDefaultInstance();
         } else {
-          if (detailCase_ == 1929) {
+          if (detailCase_ == 752) {
             return elementReliquarySetRequestBuilder_.getMessage();
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
        */
       public Builder setElementReliquarySetRequest(emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest value) {
         if (elementReliquarySetRequestBuilder_ == null) {
@@ -2011,11 +1739,11 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         } else {
           elementReliquarySetRequestBuilder_.setMessage(value);
         }
-        detailCase_ = 1929;
+        detailCase_ = 752;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
        */
       public Builder setElementReliquarySetRequest(
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.Builder builderForValue) {
@@ -2025,15 +1753,15 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         } else {
           elementReliquarySetRequestBuilder_.setMessage(builderForValue.build());
         }
-        detailCase_ = 1929;
+        detailCase_ = 752;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
        */
       public Builder mergeElementReliquarySetRequest(emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest value) {
         if (elementReliquarySetRequestBuilder_ == null) {
-          if (detailCase_ == 1929 &&
+          if (detailCase_ == 752 &&
               detail_ != emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.getDefaultInstance()) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest) detail_)
                 .mergeFrom(value).buildPartial();
@@ -2042,27 +1770,27 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
           }
           onChanged();
         } else {
-          if (detailCase_ == 1929) {
+          if (detailCase_ == 752) {
             elementReliquarySetRequestBuilder_.mergeFrom(value);
           } else {
             elementReliquarySetRequestBuilder_.setMessage(value);
           }
         }
-        detailCase_ = 1929;
+        detailCase_ = 752;
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
        */
       public Builder clearElementReliquarySetRequest() {
         if (elementReliquarySetRequestBuilder_ == null) {
-          if (detailCase_ == 1929) {
+          if (detailCase_ == 752) {
             detailCase_ = 0;
             detail_ = null;
             onChanged();
           }
         } else {
-          if (detailCase_ == 1929) {
+          if (detailCase_ == 752) {
             detailCase_ = 0;
             detail_ = null;
           }
@@ -2071,33 +1799,33 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
         return this;
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
        */
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.Builder getElementReliquarySetRequestBuilder() {
         return internalGetElementReliquarySetRequestFieldBuilder().getBuilder();
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
        */
       @java.lang.Override
       public emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequestOrBuilder getElementReliquarySetRequestOrBuilder() {
-        if ((detailCase_ == 1929) && (elementReliquarySetRequestBuilder_ != null)) {
+        if ((detailCase_ == 752) && (elementReliquarySetRequestBuilder_ != null)) {
           return elementReliquarySetRequestBuilder_.getMessageOrBuilder();
         } else {
-          if (detailCase_ == 1929) {
+          if (detailCase_ == 752) {
             return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest) detail_;
           }
           return emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.getDefaultInstance();
         }
       }
       /**
-       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 1929;</code>
+       * <code>._GameplayRecommendationElementReliquarySetRequest ElementReliquarySetRequest = 752;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequestOrBuilder> 
           internalGetElementReliquarySetRequestFieldBuilder() {
         if (elementReliquarySetRequestBuilder_ == null) {
-          if (!(detailCase_ == 1929)) {
+          if (!(detailCase_ == 752)) {
             detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquarySetRequest._GameplayRecommendationElementReliquarySetRequest.getDefaultInstance();
           }
           elementReliquarySetRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
@@ -2107,9 +1835,289 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
                   isClean());
           detail_ = null;
         }
-        detailCase_ = 1929;
+        detailCase_ = 752;
         onChanged();
         return elementReliquarySetRequestBuilder_;
+      }
+
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder> reliquaryRequestBuilder_;
+      /**
+       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+       * @return Whether the reliquaryRequest field is set.
+       */
+      @java.lang.Override
+      public boolean hasReliquaryRequest() {
+        return detailCase_ == 967;
+      }
+      /**
+       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+       * @return The reliquaryRequest.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest getReliquaryRequest() {
+        if (reliquaryRequestBuilder_ == null) {
+          if (detailCase_ == 967) {
+            return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_;
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
+        } else {
+          if (detailCase_ == 967) {
+            return reliquaryRequestBuilder_.getMessage();
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+       */
+      public Builder setReliquaryRequest(emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest value) {
+        if (reliquaryRequestBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          detail_ = value;
+          onChanged();
+        } else {
+          reliquaryRequestBuilder_.setMessage(value);
+        }
+        detailCase_ = 967;
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+       */
+      public Builder setReliquaryRequest(
+          emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder builderForValue) {
+        if (reliquaryRequestBuilder_ == null) {
+          detail_ = builderForValue.build();
+          onChanged();
+        } else {
+          reliquaryRequestBuilder_.setMessage(builderForValue.build());
+        }
+        detailCase_ = 967;
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+       */
+      public Builder mergeReliquaryRequest(emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest value) {
+        if (reliquaryRequestBuilder_ == null) {
+          if (detailCase_ == 967 &&
+              detail_ != emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            detail_ = value;
+          }
+          onChanged();
+        } else {
+          if (detailCase_ == 967) {
+            reliquaryRequestBuilder_.mergeFrom(value);
+          } else {
+            reliquaryRequestBuilder_.setMessage(value);
+          }
+        }
+        detailCase_ = 967;
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+       */
+      public Builder clearReliquaryRequest() {
+        if (reliquaryRequestBuilder_ == null) {
+          if (detailCase_ == 967) {
+            detailCase_ = 0;
+            detail_ = null;
+            onChanged();
+          }
+        } else {
+          if (detailCase_ == 967) {
+            detailCase_ = 0;
+            detail_ = null;
+          }
+          reliquaryRequestBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+       */
+      public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder getReliquaryRequestBuilder() {
+        return internalGetReliquaryRequestFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder getReliquaryRequestOrBuilder() {
+        if ((detailCase_ == 967) && (reliquaryRequestBuilder_ != null)) {
+          return reliquaryRequestBuilder_.getMessageOrBuilder();
+        } else {
+          if (detailCase_ == 967) {
+            return (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_;
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.GameplayRecommendationReliquaryRequest ReliquaryRequest = 967;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder> 
+          internalGetReliquaryRequestFieldBuilder() {
+        if (reliquaryRequestBuilder_ == null) {
+          if (!(detailCase_ == 967)) {
+            detail_ = emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.getDefaultInstance();
+          }
+          reliquaryRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequestOrBuilder>(
+                  (emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.GameplayRecommendationReliquaryRequest) detail_,
+                  getParentForChildren(),
+                  isClean());
+          detail_ = null;
+        }
+        detailCase_ = 967;
+        onChanged();
+        return reliquaryRequestBuilder_;
+      }
+
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder> elementReliquaryRequestBuilder_;
+      /**
+       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+       * @return Whether the elementReliquaryRequest field is set.
+       */
+      @java.lang.Override
+      public boolean hasElementReliquaryRequest() {
+        return detailCase_ == 1350;
+      }
+      /**
+       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+       * @return The elementReliquaryRequest.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest getElementReliquaryRequest() {
+        if (elementReliquaryRequestBuilder_ == null) {
+          if (detailCase_ == 1350) {
+            return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_;
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
+        } else {
+          if (detailCase_ == 1350) {
+            return elementReliquaryRequestBuilder_.getMessage();
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+       */
+      public Builder setElementReliquaryRequest(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest value) {
+        if (elementReliquaryRequestBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          detail_ = value;
+          onChanged();
+        } else {
+          elementReliquaryRequestBuilder_.setMessage(value);
+        }
+        detailCase_ = 1350;
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+       */
+      public Builder setElementReliquaryRequest(
+          emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder builderForValue) {
+        if (elementReliquaryRequestBuilder_ == null) {
+          detail_ = builderForValue.build();
+          onChanged();
+        } else {
+          elementReliquaryRequestBuilder_.setMessage(builderForValue.build());
+        }
+        detailCase_ = 1350;
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+       */
+      public Builder mergeElementReliquaryRequest(emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest value) {
+        if (elementReliquaryRequestBuilder_ == null) {
+          if (detailCase_ == 1350 &&
+              detail_ != emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance()) {
+            detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.newBuilder((emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_)
+                .mergeFrom(value).buildPartial();
+          } else {
+            detail_ = value;
+          }
+          onChanged();
+        } else {
+          if (detailCase_ == 1350) {
+            elementReliquaryRequestBuilder_.mergeFrom(value);
+          } else {
+            elementReliquaryRequestBuilder_.setMessage(value);
+          }
+        }
+        detailCase_ = 1350;
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+       */
+      public Builder clearElementReliquaryRequest() {
+        if (elementReliquaryRequestBuilder_ == null) {
+          if (detailCase_ == 1350) {
+            detailCase_ = 0;
+            detail_ = null;
+            onChanged();
+          }
+        } else {
+          if (detailCase_ == 1350) {
+            detailCase_ = 0;
+            detail_ = null;
+          }
+          elementReliquaryRequestBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+       */
+      public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder getElementReliquaryRequestBuilder() {
+        return internalGetElementReliquaryRequestFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder getElementReliquaryRequestOrBuilder() {
+        if ((detailCase_ == 1350) && (elementReliquaryRequestBuilder_ != null)) {
+          return elementReliquaryRequestBuilder_.getMessageOrBuilder();
+        } else {
+          if (detailCase_ == 1350) {
+            return (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_;
+          }
+          return emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
+        }
+      }
+      /**
+       * <code>.GameplayRecommendationElementReliquaryRequest ElementReliquaryRequest = 1350;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder> 
+          internalGetElementReliquaryRequestFieldBuilder() {
+        if (elementReliquaryRequestBuilder_ == null) {
+          if (!(detailCase_ == 1350)) {
+            detail_ = emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.getDefaultInstance();
+          }
+          elementReliquaryRequestBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequestOrBuilder>(
+                  (emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest) detail_,
+                  getParentForChildren(),
+                  isClean());
+          detail_ = null;
+        }
+        detailCase_ = 1350;
+        onChanged();
+        return elementReliquaryRequestBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:GetGameplayRecommendationReq)
@@ -2187,21 +2195,21 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
       "proto\0320_GameplayRecommendationReliquaryS" +
       "etRequest.proto\032*_GameplayRecommendation" +
       "WeaponRequest.proto\"\331\004\n\034GetGameplayRecom" +
-      "mendationReq\022\014\n\004type\030\006 \001(\r\022\021\n\tavatar_id\030" +
-      "\013 \001(\r\022R\n\027ElementReliquaryRequest\030\210\006 \001(\0132" +
-      "..GameplayRecommendationElementReliquary" +
-      "RequestH\000\022K\n\023ReliquarySetRequest\030\242\006 \001(\0132" +
-      "+._GameplayRecommendationReliquarySetReq" +
-      "uestH\000\022M\n\024ElementWeaponRequest\030\335\007 \001(\0132,." +
-      "_GameplayRecommendationElementWeaponRequ" +
-      "estH\000\022<\n\014SkillRequest\030\230\n \001(\0132#.GameplayR" +
-      "ecommendationSkillRequestH\000\022D\n\020Reliquary" +
-      "Request\030\371\013 \001(\0132\'.GameplayRecommendationR" +
-      "eliquaryRequestH\000\022?\n\rWeaponRequest\030\355\016 \001(" +
-      "\0132%._GameplayRecommendationWeaponRequest" +
-      "H\000\022Y\n\032ElementReliquarySetRequest\030\211\017 \001(\0132" +
-      "2._GameplayRecommendationElementReliquar" +
-      "ySetRequestH\000B\010\n\006detailB\033\n\031emu.grasscutt" +
+      "mendationReq\022\014\n\004type\030\004 \001(\r\022\021\n\tavatar_id\030" +
+      "\007 \001(\r\022M\n\024ElementWeaponRequest\030\355\001 \001(\0132,._" +
+      "GameplayRecommendationElementWeaponReque" +
+      "stH\000\022?\n\rWeaponRequest\030\224\003 \001(\0132%._Gameplay" +
+      "RecommendationWeaponRequestH\000\022<\n\014SkillRe" +
+      "quest\030\341\003 \001(\0132#.GameplayRecommendationSki" +
+      "llRequestH\000\022K\n\023ReliquarySetRequest\030\301\005 \001(" +
+      "\0132+._GameplayRecommendationReliquarySetR" +
+      "equestH\000\022Y\n\032ElementReliquarySetRequest\030\360" +
+      "\005 \001(\01322._GameplayRecommendationElementRe" +
+      "liquarySetRequestH\000\022D\n\020ReliquaryRequest\030" +
+      "\307\007 \001(\0132\'.GameplayRecommendationReliquary" +
+      "RequestH\000\022R\n\027ElementReliquaryRequest\030\306\n " +
+      "\001(\0132..GameplayRecommendationElementReliq" +
+      "uaryRequestH\000B\010\n\006detailB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -2220,7 +2228,7 @@ public final class GetGameplayRecommendationReqOuterClass extends com.google.pro
     internal_static_GetGameplayRecommendationReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetGameplayRecommendationReq_descriptor,
-        new java.lang.String[] { "Type", "AvatarId", "ElementReliquaryRequest", "ReliquarySetRequest", "ElementWeaponRequest", "SkillRequest", "ReliquaryRequest", "WeaponRequest", "ElementReliquarySetRequest", "Detail", });
+        new java.lang.String[] { "Type", "AvatarId", "ElementWeaponRequest", "WeaponRequest", "SkillRequest", "ReliquarySetRequest", "ElementReliquarySetRequest", "ReliquaryRequest", "ElementReliquaryRequest", "Detail", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.getDescriptor();
     emu.grasscutter.net.proto.GameplayRecommendationReliquaryRequestOuterClass.getDescriptor();

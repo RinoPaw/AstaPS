@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondOneDlcTrialConfig.proto";
+
+message BeyondChipDlcTrialConfig {
+  repeated BeyondOneDlcTrialConfig MFMOOBKABEM = 1;
+}

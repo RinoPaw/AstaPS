@@ -1,11 +1,11 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "ClientSetGameTimeRspOuterClass";
 
+// CmdId: 28350
 message ClientSetGameTimeRsp {
-  repeated uint32 game_time_locked_quest_list = 5;
+  int32 retcode = 1;
   uint32 game_time = 4;
-  uint32 client_game_time = 15;
-  int32 retcode = 8;
+  repeated uint32 game_time_locked_quest_list = 6;
+  uint32 client_game_time = 7;
 }

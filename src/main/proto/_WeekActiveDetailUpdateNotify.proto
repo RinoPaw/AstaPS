@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 9084
+message _WeekActiveDetailUpdateNotify {
+  uint32 FEANFLPHFDB = 1;
+  uint32 LLNIDMEJCCJ = 5;
+  repeated uint32 _completed_day_list = 8;
+  repeated bool NDNAJNKOAPI = 10;
+}

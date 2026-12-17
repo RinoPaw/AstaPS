@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 5486
+message BeyondReplyTeamInvitationReq {
+  bool is_agree = 3;
+  uint64 LGOFMKEPANA = 7;
+  bool JABEKCNBPLI = 9;
+}

@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReunionWatcherInfo.proto";
+import "Uint32Pair.proto";
+
+message DOOJBAKMEKD {
+  repeated Uint32Pair CIPINKNDKBB = 2;
+  repeated uint32 FLLHPOLMLHJ = 3;
+  uint32 PDJKBLIFNLG = 5;
+  repeated ReunionWatcherInfo CKNIMAAJLNH = 6;
+  repeated Uint32Pair DADODHNBHGH = 8;
+  uint32 cur_score = 9;
+  bool is_activated = 11;
+  uint32 BBNPMPNJFIC = 14;
+}

@@ -1,0 +1,7 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message SceneGallerySalvagePreventInfo {
+  uint32 monster_count = 1;
+}

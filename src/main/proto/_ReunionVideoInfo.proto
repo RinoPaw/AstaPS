@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _ReunionVideoInfo {
+  bool _is_video_reward_taken = 3;
+  repeated uint32 IJNDMAMMMFC = 5;
+  string HEKDOHEDJGD = 7;
+  uint32 HGNOANDFKNH = 8;
+  string GFKFDAFMCKG = 12;
+}

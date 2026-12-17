@@ -31,19 +31,27 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
-     * @return Whether the filmfestBallGameSnapShot field is set.
+     * <code>uint32 local_id = 3;</code>
+     * @return The localId.
      */
-    boolean hasFilmfestBallGameSnapShot();
+    int getLocalId();
+
     /**
-     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
-     * @return The filmfestBallGameSnapShot.
+     * <code>repeated uint32 data_list = 4;</code>
+     * @return A list containing the dataList.
      */
-    emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot getFilmfestBallGameSnapShot();
+    java.util.List<java.lang.Integer> getDataListList();
     /**
-     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+     * <code>repeated uint32 data_list = 4;</code>
+     * @return The count of dataList.
      */
-    emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder getFilmfestBallGameSnapShotOrBuilder();
+    int getDataListCount();
+    /**
+     * <code>repeated uint32 data_list = 4;</code>
+     * @param index The index of the element to return.
+     * @return The dataList at the given index.
+     */
+    int getDataList(int index);
 
     /**
      * <code>repeated .MassivePropSyncInfo massive_prop_list = 6;</code>
@@ -85,70 +93,62 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
     emu.grasscutter.net.proto.BreakoutSnapShotOuterClass.BreakoutSnapShotOrBuilder getBreakoutSnapShotOrBuilder();
 
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
-     * @return Whether the iCHAPPFECHA field is set.
+     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+     * @return Whether the filmfestBallGameSnapShot field is set.
      */
-    boolean hasICHAPPFECHA();
+    boolean hasFilmfestBallGameSnapShot();
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
-     * @return The iCHAPPFECHA.
+     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+     * @return The filmfestBallGameSnapShot.
      */
-    emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo getICHAPPFECHA();
+    emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot getFilmfestBallGameSnapShot();
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
      */
-    emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder getICHAPPFECHAOrBuilder();
+    emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder getFilmfestBallGameSnapShotOrBuilder();
 
     /**
-     * <code>repeated float BEGNLOGJPIF = 11;</code>
-     * @return A list containing the bEGNLOGJPIF.
+     * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
+     * @return Whether the aDJJFCGAMPO field is set.
      */
-    java.util.List<java.lang.Float> getBEGNLOGJPIFList();
+    boolean hasADJJFCGAMPO();
     /**
-     * <code>repeated float BEGNLOGJPIF = 11;</code>
-     * @return The count of bEGNLOGJPIF.
+     * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
+     * @return The aDJJFCGAMPO.
      */
-    int getBEGNLOGJPIFCount();
+    emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN getADJJFCGAMPO();
     /**
-     * <code>repeated float BEGNLOGJPIF = 11;</code>
+     * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
+     */
+    emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDNOrBuilder getADJJFCGAMPOOrBuilder();
+
+    /**
+     * <code>.AbilityModifierType GFLEBPMKNPO = 10;</code>
+     * @return The enum numeric value on the wire for gFLEBPMKNPO.
+     */
+    int getGFLEBPMKNPOValue();
+    /**
+     * <code>.AbilityModifierType GFLEBPMKNPO = 10;</code>
+     * @return The gFLEBPMKNPO.
+     */
+    emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType getGFLEBPMKNPO();
+
+    /**
+     * <code>repeated float LONCAPACFOO = 11;</code>
+     * @return A list containing the lONCAPACFOO.
+     */
+    java.util.List<java.lang.Float> getLONCAPACFOOList();
+    /**
+     * <code>repeated float LONCAPACFOO = 11;</code>
+     * @return The count of lONCAPACFOO.
+     */
+    int getLONCAPACFOOCount();
+    /**
+     * <code>repeated float LONCAPACFOO = 11;</code>
      * @param index The index of the element to return.
-     * @return The bEGNLOGJPIF at the given index.
+     * @return The lONCAPACFOO at the given index.
      */
-    float getBEGNLOGJPIF(int index);
-
-    /**
-     * <code>repeated uint32 data_list = 4;</code>
-     * @return A list containing the dataList.
-     */
-    java.util.List<java.lang.Integer> getDataListList();
-    /**
-     * <code>repeated uint32 data_list = 4;</code>
-     * @return The count of dataList.
-     */
-    int getDataListCount();
-    /**
-     * <code>repeated uint32 data_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The dataList at the given index.
-     */
-    int getDataList(int index);
-
-    /**
-     * <code>uint32 local_id = 3;</code>
-     * @return The localId.
-     */
-    int getLocalId();
-
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 10;</code>
-     * @return The enum numeric value on the wire for fPDAONBEBHK.
-     */
-    int getFPDAONBEBHKValue();
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 10;</code>
-     * @return The fPDAONBEBHK.
-     */
-    emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM getFPDAONBEBHK();
+    float getLONCAPACFOO(int index);
 
     /**
      * <code>uint32 instanced_ability_id = 1;</code>
@@ -213,10 +213,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       super(builder);
     }
     private AbilityMixinRecoverInfo() {
-      massivePropList_ = java.util.Collections.emptyList();
-      bEGNLOGJPIF_ = emptyFloatList();
       dataList_ = emptyIntList();
-      fPDAONBEBHK_ = 0;
+      massivePropList_ = java.util.Collections.emptyList();
+      gFLEBPMKNPO_ = 0;
+      lONCAPACFOO_ = emptyFloatList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -320,31 +320,46 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
           infoCase_);
     }
 
-    public static final int _FILMFEST_BALL_GAME_SNAP_SHOT_FIELD_NUMBER = 8;
-    private emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot FilmfestBallGameSnapShot_;
+    public static final int LOCAL_ID_FIELD_NUMBER = 3;
+    private int localId_ = 0;
     /**
-     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
-     * @return Whether the filmfestBallGameSnapShot field is set.
+     * <code>uint32 local_id = 3;</code>
+     * @return The localId.
      */
     @java.lang.Override
-    public boolean hasFilmfestBallGameSnapShot() {
-      return ((bitField0_ & 0x00000001) != 0);
+    public int getLocalId() {
+      return localId_;
     }
+
+    public static final int DATA_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList dataList_ =
+        emptyIntList();
     /**
-     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
-     * @return The filmfestBallGameSnapShot.
+     * <code>repeated uint32 data_list = 4;</code>
+     * @return A list containing the dataList.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot getFilmfestBallGameSnapShot() {
-      return FilmfestBallGameSnapShot_ == null ? emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance() : FilmfestBallGameSnapShot_;
+    public java.util.List<java.lang.Integer>
+        getDataListList() {
+      return dataList_;
     }
     /**
-     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+     * <code>repeated uint32 data_list = 4;</code>
+     * @return The count of dataList.
      */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder getFilmfestBallGameSnapShotOrBuilder() {
-      return FilmfestBallGameSnapShot_ == null ? emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance() : FilmfestBallGameSnapShot_;
+    public int getDataListCount() {
+      return dataList_.size();
     }
+    /**
+     * <code>repeated uint32 data_list = 4;</code>
+     * @param index The index of the element to return.
+     * @return The dataList at the given index.
+     */
+    public int getDataList(int index) {
+      return dataList_.getInt(index);
+    }
+    private int dataListMemoizedSerializedSize = -1;
 
     public static final int MASSIVE_PROP_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
@@ -395,7 +410,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
      */
     @java.lang.Override
     public boolean hasBreakoutSnapShot() {
-      return ((bitField0_ & 0x00000002) != 0);
+      return ((bitField0_ & 0x00000001) != 0);
     }
     /**
      * <code>.BreakoutSnapShot breakout_snap_shot = 7;</code>
@@ -413,120 +428,105 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       return breakoutSnapShot_ == null ? emu.grasscutter.net.proto.BreakoutSnapShotOuterClass.BreakoutSnapShot.getDefaultInstance() : breakoutSnapShot_;
     }
 
-    public static final int ICHAPPFECHA_FIELD_NUMBER = 9;
-    private emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo iCHAPPFECHA_;
+    public static final int _FILMFEST_BALL_GAME_SNAP_SHOT_FIELD_NUMBER = 8;
+    private emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot FilmfestBallGameSnapShot_;
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
-     * @return Whether the iCHAPPFECHA field is set.
+     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+     * @return Whether the filmfestBallGameSnapShot field is set.
      */
     @java.lang.Override
-    public boolean hasICHAPPFECHA() {
+    public boolean hasFilmfestBallGameSnapShot() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+     * @return The filmfestBallGameSnapShot.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot getFilmfestBallGameSnapShot() {
+      return FilmfestBallGameSnapShot_ == null ? emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance() : FilmfestBallGameSnapShot_;
+    }
+    /**
+     * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder getFilmfestBallGameSnapShotOrBuilder() {
+      return FilmfestBallGameSnapShot_ == null ? emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance() : FilmfestBallGameSnapShot_;
+    }
+
+    public static final int ADJJFCGAMPO_FIELD_NUMBER = 9;
+    private emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN aDJJFCGAMPO_;
+    /**
+     * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
+     * @return Whether the aDJJFCGAMPO field is set.
+     */
+    @java.lang.Override
+    public boolean hasADJJFCGAMPO() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
-     * @return The iCHAPPFECHA.
+     * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
+     * @return The aDJJFCGAMPO.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo getICHAPPFECHA() {
-      return iCHAPPFECHA_ == null ? emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.getDefaultInstance() : iCHAPPFECHA_;
+    public emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN getADJJFCGAMPO() {
+      return aDJJFCGAMPO_ == null ? emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.getDefaultInstance() : aDJJFCGAMPO_;
     }
     /**
-     * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+     * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder getICHAPPFECHAOrBuilder() {
-      return iCHAPPFECHA_ == null ? emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.getDefaultInstance() : iCHAPPFECHA_;
+    public emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDNOrBuilder getADJJFCGAMPOOrBuilder() {
+      return aDJJFCGAMPO_ == null ? emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.getDefaultInstance() : aDJJFCGAMPO_;
     }
 
-    public static final int BEGNLOGJPIF_FIELD_NUMBER = 11;
+    public static final int GFLEBPMKNPO_FIELD_NUMBER = 10;
+    private int gFLEBPMKNPO_ = 0;
+    /**
+     * <code>.AbilityModifierType GFLEBPMKNPO = 10;</code>
+     * @return The enum numeric value on the wire for gFLEBPMKNPO.
+     */
+    @java.lang.Override public int getGFLEBPMKNPOValue() {
+      return gFLEBPMKNPO_;
+    }
+    /**
+     * <code>.AbilityModifierType GFLEBPMKNPO = 10;</code>
+     * @return The gFLEBPMKNPO.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType getGFLEBPMKNPO() {
+      emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType result = emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.forNumber(gFLEBPMKNPO_);
+      return result == null ? emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.UNRECOGNIZED : result;
+    }
+
+    public static final int LONCAPACFOO_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.FloatList bEGNLOGJPIF_ =
+    private com.google.protobuf.Internal.FloatList lONCAPACFOO_ =
         emptyFloatList();
     /**
-     * <code>repeated float BEGNLOGJPIF = 11;</code>
-     * @return A list containing the bEGNLOGJPIF.
+     * <code>repeated float LONCAPACFOO = 11;</code>
+     * @return A list containing the lONCAPACFOO.
      */
     @java.lang.Override
     public java.util.List<java.lang.Float>
-        getBEGNLOGJPIFList() {
-      return bEGNLOGJPIF_;
+        getLONCAPACFOOList() {
+      return lONCAPACFOO_;
     }
     /**
-     * <code>repeated float BEGNLOGJPIF = 11;</code>
-     * @return The count of bEGNLOGJPIF.
+     * <code>repeated float LONCAPACFOO = 11;</code>
+     * @return The count of lONCAPACFOO.
      */
-    public int getBEGNLOGJPIFCount() {
-      return bEGNLOGJPIF_.size();
+    public int getLONCAPACFOOCount() {
+      return lONCAPACFOO_.size();
     }
     /**
-     * <code>repeated float BEGNLOGJPIF = 11;</code>
+     * <code>repeated float LONCAPACFOO = 11;</code>
      * @param index The index of the element to return.
-     * @return The bEGNLOGJPIF at the given index.
+     * @return The lONCAPACFOO at the given index.
      */
-    public float getBEGNLOGJPIF(int index) {
-      return bEGNLOGJPIF_.getFloat(index);
+    public float getLONCAPACFOO(int index) {
+      return lONCAPACFOO_.getFloat(index);
     }
-    private int bEGNLOGJPIFMemoizedSerializedSize = -1;
-
-    public static final int DATA_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dataList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 data_list = 4;</code>
-     * @return A list containing the dataList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getDataListList() {
-      return dataList_;
-    }
-    /**
-     * <code>repeated uint32 data_list = 4;</code>
-     * @return The count of dataList.
-     */
-    public int getDataListCount() {
-      return dataList_.size();
-    }
-    /**
-     * <code>repeated uint32 data_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The dataList at the given index.
-     */
-    public int getDataList(int index) {
-      return dataList_.getInt(index);
-    }
-    private int dataListMemoizedSerializedSize = -1;
-
-    public static final int LOCAL_ID_FIELD_NUMBER = 3;
-    private int localId_ = 0;
-    /**
-     * <code>uint32 local_id = 3;</code>
-     * @return The localId.
-     */
-    @java.lang.Override
-    public int getLocalId() {
-      return localId_;
-    }
-
-    public static final int FPDAONBEBHK_FIELD_NUMBER = 10;
-    private int fPDAONBEBHK_ = 0;
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 10;</code>
-     * @return The enum numeric value on the wire for fPDAONBEBHK.
-     */
-    @java.lang.Override public int getFPDAONBEBHKValue() {
-      return fPDAONBEBHK_;
-    }
-    /**
-     * <code>.LJGEHMILKEM FPDAONBEBHK = 10;</code>
-     * @return The fPDAONBEBHK.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM getFPDAONBEBHK() {
-      emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM result = emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.forNumber(fPDAONBEBHK_);
-      return result == null ? emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.UNRECOGNIZED : result;
-    }
+    private int lONCAPACFOOMemoizedSerializedSize = -1;
 
     public static final int INSTANCED_ABILITY_ID_FIELD_NUMBER = 1;
     /**
@@ -637,24 +637,24 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       for (int i = 0; i < massivePropList_.size(); i++) {
         output.writeMessage(6, massivePropList_.get(i));
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(7, getBreakoutSnapShot());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(8, getFilmfestBallGameSnapShot());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(9, getICHAPPFECHA());
+        output.writeMessage(9, getADJJFCGAMPO());
       }
-      if (fPDAONBEBHK_ != emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.LJGEHMILKEM_NORMAL.getNumber()) {
-        output.writeEnum(10, fPDAONBEBHK_);
+      if (gFLEBPMKNPO_ != emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.AbilityModifierType_NORMAL.getNumber()) {
+        output.writeEnum(10, gFLEBPMKNPO_);
       }
-      if (getBEGNLOGJPIFList().size() > 0) {
+      if (getLONCAPACFOOList().size() > 0) {
         output.writeUInt32NoTag(90);
-        output.writeUInt32NoTag(bEGNLOGJPIFMemoizedSerializedSize);
+        output.writeUInt32NoTag(lONCAPACFOOMemoizedSerializedSize);
       }
-      for (int i = 0; i < bEGNLOGJPIF_.size(); i++) {
-        output.writeFloatNoTag(bEGNLOGJPIF_.getFloat(i));
+      for (int i = 0; i < lONCAPACFOO_.size(); i++) {
+        output.writeFloatNoTag(lONCAPACFOO_.getFloat(i));
       }
       if (infoCase_ == 100) {
         output.writeMessage(100, (emu.grasscutter.net.proto.DrawPlayInfo._DrawPlayInfo) info_);
@@ -700,32 +700,32 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(7, getBreakoutSnapShot());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(8, getFilmfestBallGameSnapShot());
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(9, getICHAPPFECHA());
+          .computeMessageSize(9, getADJJFCGAMPO());
       }
-      if (fPDAONBEBHK_ != emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.LJGEHMILKEM_NORMAL.getNumber()) {
+      if (gFLEBPMKNPO_ != emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.AbilityModifierType_NORMAL.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(10, fPDAONBEBHK_);
+          .computeEnumSize(10, gFLEBPMKNPO_);
       }
       {
         int dataSize = 0;
-        dataSize = 4 * getBEGNLOGJPIFList().size();
+        dataSize = 4 * getLONCAPACFOOList().size();
         size += dataSize;
-        if (!getBEGNLOGJPIFList().isEmpty()) {
+        if (!getLONCAPACFOOList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        bEGNLOGJPIFMemoizedSerializedSize = dataSize;
+        lONCAPACFOOMemoizedSerializedSize = dataSize;
       }
       if (infoCase_ == 100) {
         size += com.google.protobuf.CodedOutputStream
@@ -755,11 +755,10 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo other = (emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo) obj;
 
-      if (hasFilmfestBallGameSnapShot() != other.hasFilmfestBallGameSnapShot()) return false;
-      if (hasFilmfestBallGameSnapShot()) {
-        if (!getFilmfestBallGameSnapShot()
-            .equals(other.getFilmfestBallGameSnapShot())) return false;
-      }
+      if (getLocalId()
+          != other.getLocalId()) return false;
+      if (!getDataListList()
+          .equals(other.getDataListList())) return false;
       if (!getMassivePropListList()
           .equals(other.getMassivePropListList())) return false;
       if (hasBreakoutSnapShot() != other.hasBreakoutSnapShot()) return false;
@@ -767,18 +766,19 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         if (!getBreakoutSnapShot()
             .equals(other.getBreakoutSnapShot())) return false;
       }
-      if (hasICHAPPFECHA() != other.hasICHAPPFECHA()) return false;
-      if (hasICHAPPFECHA()) {
-        if (!getICHAPPFECHA()
-            .equals(other.getICHAPPFECHA())) return false;
+      if (hasFilmfestBallGameSnapShot() != other.hasFilmfestBallGameSnapShot()) return false;
+      if (hasFilmfestBallGameSnapShot()) {
+        if (!getFilmfestBallGameSnapShot()
+            .equals(other.getFilmfestBallGameSnapShot())) return false;
       }
-      if (!getBEGNLOGJPIFList()
-          .equals(other.getBEGNLOGJPIFList())) return false;
-      if (!getDataListList()
-          .equals(other.getDataListList())) return false;
-      if (getLocalId()
-          != other.getLocalId()) return false;
-      if (fPDAONBEBHK_ != other.fPDAONBEBHK_) return false;
+      if (hasADJJFCGAMPO() != other.hasADJJFCGAMPO()) return false;
+      if (hasADJJFCGAMPO()) {
+        if (!getADJJFCGAMPO()
+            .equals(other.getADJJFCGAMPO())) return false;
+      }
+      if (gFLEBPMKNPO_ != other.gFLEBPMKNPO_) return false;
+      if (!getLONCAPACFOOList()
+          .equals(other.getLONCAPACFOOList())) return false;
       if (!getSourceCase().equals(other.getSourceCase())) return false;
       switch (sourceCase_) {
         case 1:
@@ -812,9 +812,11 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasFilmfestBallGameSnapShot()) {
-        hash = (37 * hash) + _FILMFEST_BALL_GAME_SNAP_SHOT_FIELD_NUMBER;
-        hash = (53 * hash) + getFilmfestBallGameSnapShot().hashCode();
+      hash = (37 * hash) + LOCAL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLocalId();
+      if (getDataListCount() > 0) {
+        hash = (37 * hash) + DATA_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getDataListList().hashCode();
       }
       if (getMassivePropListCount() > 0) {
         hash = (37 * hash) + MASSIVE_PROP_LIST_FIELD_NUMBER;
@@ -824,22 +826,20 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         hash = (37 * hash) + BREAKOUT_SNAP_SHOT_FIELD_NUMBER;
         hash = (53 * hash) + getBreakoutSnapShot().hashCode();
       }
-      if (hasICHAPPFECHA()) {
-        hash = (37 * hash) + ICHAPPFECHA_FIELD_NUMBER;
-        hash = (53 * hash) + getICHAPPFECHA().hashCode();
+      if (hasFilmfestBallGameSnapShot()) {
+        hash = (37 * hash) + _FILMFEST_BALL_GAME_SNAP_SHOT_FIELD_NUMBER;
+        hash = (53 * hash) + getFilmfestBallGameSnapShot().hashCode();
       }
-      if (getBEGNLOGJPIFCount() > 0) {
-        hash = (37 * hash) + BEGNLOGJPIF_FIELD_NUMBER;
-        hash = (53 * hash) + getBEGNLOGJPIFList().hashCode();
+      if (hasADJJFCGAMPO()) {
+        hash = (37 * hash) + ADJJFCGAMPO_FIELD_NUMBER;
+        hash = (53 * hash) + getADJJFCGAMPO().hashCode();
       }
-      if (getDataListCount() > 0) {
-        hash = (37 * hash) + DATA_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getDataListList().hashCode();
+      hash = (37 * hash) + GFLEBPMKNPO_FIELD_NUMBER;
+      hash = (53 * hash) + gFLEBPMKNPO_;
+      if (getLONCAPACFOOCount() > 0) {
+        hash = (37 * hash) + LONCAPACFOO_FIELD_NUMBER;
+        hash = (53 * hash) + getLONCAPACFOOList().hashCode();
       }
-      hash = (37 * hash) + LOCAL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLocalId();
-      hash = (37 * hash) + FPDAONBEBHK_FIELD_NUMBER;
-      hash = (53 * hash) + fPDAONBEBHK_;
       switch (sourceCase_) {
         case 1:
           hash = (37 * hash) + INSTANCED_ABILITY_ID_FIELD_NUMBER;
@@ -990,42 +990,42 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetFilmfestBallGameSnapShotFieldBuilder();
           internalGetMassivePropListFieldBuilder();
           internalGetBreakoutSnapShotFieldBuilder();
-          internalGetICHAPPFECHAFieldBuilder();
+          internalGetFilmfestBallGameSnapShotFieldBuilder();
+          internalGetADJJFCGAMPOFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        FilmfestBallGameSnapShot_ = null;
-        if (FilmfestBallGameSnapShotBuilder_ != null) {
-          FilmfestBallGameSnapShotBuilder_.dispose();
-          FilmfestBallGameSnapShotBuilder_ = null;
-        }
+        localId_ = 0;
+        dataList_ = emptyIntList();
         if (massivePropListBuilder_ == null) {
           massivePropList_ = java.util.Collections.emptyList();
         } else {
           massivePropList_ = null;
           massivePropListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         breakoutSnapShot_ = null;
         if (breakoutSnapShotBuilder_ != null) {
           breakoutSnapShotBuilder_.dispose();
           breakoutSnapShotBuilder_ = null;
         }
-        iCHAPPFECHA_ = null;
-        if (iCHAPPFECHABuilder_ != null) {
-          iCHAPPFECHABuilder_.dispose();
-          iCHAPPFECHABuilder_ = null;
+        FilmfestBallGameSnapShot_ = null;
+        if (FilmfestBallGameSnapShotBuilder_ != null) {
+          FilmfestBallGameSnapShotBuilder_.dispose();
+          FilmfestBallGameSnapShotBuilder_ = null;
         }
-        bEGNLOGJPIF_ = emptyFloatList();
-        dataList_ = emptyIntList();
-        localId_ = 0;
-        fPDAONBEBHK_ = 0;
+        aDJJFCGAMPO_ = null;
+        if (aDJJFCGAMPOBuilder_ != null) {
+          aDJJFCGAMPOBuilder_.dispose();
+          aDJJFCGAMPOBuilder_ = null;
+        }
+        gFLEBPMKNPO_ = 0;
+        lONCAPACFOO_ = emptyFloatList();
         if (drawPlayInfoBuilder_ != null) {
           drawPlayInfoBuilder_.clear();
         }
@@ -1068,9 +1068,9 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo result) {
         if (massivePropListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             massivePropList_ = java.util.Collections.unmodifiableList(massivePropList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.massivePropList_ = massivePropList_;
         } else {
@@ -1080,38 +1080,38 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
 
       private void buildPartial0(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.FilmfestBallGameSnapShot_ = FilmfestBallGameSnapShotBuilder_ == null
-              ? FilmfestBallGameSnapShot_
-              : FilmfestBallGameSnapShotBuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.localId_ = localId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.breakoutSnapShot_ = breakoutSnapShotBuilder_ == null
-              ? breakoutSnapShot_
-              : breakoutSnapShotBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.iCHAPPFECHA_ = iCHAPPFECHABuilder_ == null
-              ? iCHAPPFECHA_
-              : iCHAPPFECHABuilder_.build();
-          to_bitField0_ |= 0x00000004;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          bEGNLOGJPIF_.makeImmutable();
-          result.bEGNLOGJPIF_ = bEGNLOGJPIF_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           dataList_.makeImmutable();
           result.dataList_ = dataList_;
         }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.breakoutSnapShot_ = breakoutSnapShotBuilder_ == null
+              ? breakoutSnapShot_
+              : breakoutSnapShotBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.FilmfestBallGameSnapShot_ = FilmfestBallGameSnapShotBuilder_ == null
+              ? FilmfestBallGameSnapShot_
+              : FilmfestBallGameSnapShotBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.aDJJFCGAMPO_ = aDJJFCGAMPOBuilder_ == null
+              ? aDJJFCGAMPO_
+              : aDJJFCGAMPOBuilder_.build();
+          to_bitField0_ |= 0x00000004;
+        }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.localId_ = localId_;
+          result.gFLEBPMKNPO_ = gFLEBPMKNPO_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.fPDAONBEBHK_ = fPDAONBEBHK_;
+          lONCAPACFOO_.makeImmutable();
+          result.lONCAPACFOO_ = lONCAPACFOO_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1139,14 +1139,25 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo other) {
         if (other == emu.grasscutter.net.proto.AbilityMixinRecoverInfoOuterClass.AbilityMixinRecoverInfo.getDefaultInstance()) return this;
-        if (other.hasFilmfestBallGameSnapShot()) {
-          mergeFilmfestBallGameSnapShot(other.getFilmfestBallGameSnapShot());
+        if (other.getLocalId() != 0) {
+          setLocalId(other.getLocalId());
+        }
+        if (!other.dataList_.isEmpty()) {
+          if (dataList_.isEmpty()) {
+            dataList_ = other.dataList_;
+            dataList_.makeImmutable();
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureDataListIsMutable();
+            dataList_.addAll(other.dataList_);
+          }
+          onChanged();
         }
         if (massivePropListBuilder_ == null) {
           if (!other.massivePropList_.isEmpty()) {
             if (massivePropList_.isEmpty()) {
               massivePropList_ = other.massivePropList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureMassivePropListIsMutable();
               massivePropList_.addAll(other.massivePropList_);
@@ -1159,7 +1170,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
               massivePropListBuilder_.dispose();
               massivePropListBuilder_ = null;
               massivePropList_ = other.massivePropList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               massivePropListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetMassivePropListFieldBuilder() : null;
@@ -1171,36 +1182,25 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         if (other.hasBreakoutSnapShot()) {
           mergeBreakoutSnapShot(other.getBreakoutSnapShot());
         }
-        if (other.hasICHAPPFECHA()) {
-          mergeICHAPPFECHA(other.getICHAPPFECHA());
+        if (other.hasFilmfestBallGameSnapShot()) {
+          mergeFilmfestBallGameSnapShot(other.getFilmfestBallGameSnapShot());
         }
-        if (!other.bEGNLOGJPIF_.isEmpty()) {
-          if (bEGNLOGJPIF_.isEmpty()) {
-            bEGNLOGJPIF_ = other.bEGNLOGJPIF_;
-            bEGNLOGJPIF_.makeImmutable();
-            bitField0_ |= 0x00000010;
+        if (other.hasADJJFCGAMPO()) {
+          mergeADJJFCGAMPO(other.getADJJFCGAMPO());
+        }
+        if (other.gFLEBPMKNPO_ != 0) {
+          setGFLEBPMKNPOValue(other.getGFLEBPMKNPOValue());
+        }
+        if (!other.lONCAPACFOO_.isEmpty()) {
+          if (lONCAPACFOO_.isEmpty()) {
+            lONCAPACFOO_ = other.lONCAPACFOO_;
+            lONCAPACFOO_.makeImmutable();
+            bitField0_ |= 0x00000080;
           } else {
-            ensureBEGNLOGJPIFIsMutable();
-            bEGNLOGJPIF_.addAll(other.bEGNLOGJPIF_);
+            ensureLONCAPACFOOIsMutable();
+            lONCAPACFOO_.addAll(other.lONCAPACFOO_);
           }
           onChanged();
-        }
-        if (!other.dataList_.isEmpty()) {
-          if (dataList_.isEmpty()) {
-            dataList_ = other.dataList_;
-            dataList_.makeImmutable();
-            bitField0_ |= 0x00000020;
-          } else {
-            ensureDataListIsMutable();
-            dataList_.addAll(other.dataList_);
-          }
-          onChanged();
-        }
-        if (other.getLocalId() != 0) {
-          setLocalId(other.getLocalId());
-        }
-        if (other.fPDAONBEBHK_ != 0) {
-          setFPDAONBEBHKValue(other.getFPDAONBEBHKValue());
         }
         switch (other.getSourceCase()) {
           case INSTANCED_ABILITY_ID: {
@@ -1260,7 +1260,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
               } // case 16
               case 24: {
                 localId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 24
               case 32: {
@@ -1296,41 +1296,41 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
                 input.readMessage(
                     internalGetBreakoutSnapShotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 58
               case 66: {
                 input.readMessage(
                     internalGetFilmfestBallGameSnapShotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 66
               case 74: {
                 input.readMessage(
-                    internalGetICHAPPFECHAFieldBuilder().getBuilder(),
+                    internalGetADJJFCGAMPOFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 74
               case 80: {
-                fPDAONBEBHK_ = input.readEnum();
-                bitField0_ |= 0x00000080;
+                gFLEBPMKNPO_ = input.readEnum();
+                bitField0_ |= 0x00000040;
                 break;
               } // case 80
               case 93: {
                 float v = input.readFloat();
-                ensureBEGNLOGJPIFIsMutable();
-                bEGNLOGJPIF_.addFloat(v);
+                ensureLONCAPACFOOIsMutable();
+                lONCAPACFOO_.addFloat(v);
                 break;
               } // case 93
               case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 int alloc = length > 4096 ? 4096 : length;
-                ensureBEGNLOGJPIFIsMutable(alloc / 4);
+                ensureLONCAPACFOOIsMutable(alloc / 4);
                 while (input.getBytesUntilLimit() > 0) {
-                  bEGNLOGJPIF_.addFloat(input.readFloat());
+                  lONCAPACFOO_.addFloat(input.readFloat());
                 }
                 input.popLimit(limit);
                 break;
@@ -1389,131 +1389,128 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
 
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot FilmfestBallGameSnapShot_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder> FilmfestBallGameSnapShotBuilder_;
+      private int localId_ ;
       /**
-       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
-       * @return Whether the filmfestBallGameSnapShot field is set.
+       * <code>uint32 local_id = 3;</code>
+       * @return The localId.
        */
-      public boolean hasFilmfestBallGameSnapShot() {
-        return ((bitField0_ & 0x00000001) != 0);
+      @java.lang.Override
+      public int getLocalId() {
+        return localId_;
       }
       /**
-       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
-       * @return The filmfestBallGameSnapShot.
+       * <code>uint32 local_id = 3;</code>
+       * @param value The localId to set.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot getFilmfestBallGameSnapShot() {
-        if (FilmfestBallGameSnapShotBuilder_ == null) {
-          return FilmfestBallGameSnapShot_ == null ? emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance() : FilmfestBallGameSnapShot_;
-        } else {
-          return FilmfestBallGameSnapShotBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
-       */
-      public Builder setFilmfestBallGameSnapShot(emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot value) {
-        if (FilmfestBallGameSnapShotBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          FilmfestBallGameSnapShot_ = value;
-        } else {
-          FilmfestBallGameSnapShotBuilder_.setMessage(value);
-        }
+      public Builder setLocalId(int value) {
+
+        localId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+       * <code>uint32 local_id = 3;</code>
+       * @return This builder for chaining.
        */
-      public Builder setFilmfestBallGameSnapShot(
-          emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder builderForValue) {
-        if (FilmfestBallGameSnapShotBuilder_ == null) {
-          FilmfestBallGameSnapShot_ = builderForValue.build();
-        } else {
-          FilmfestBallGameSnapShotBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
-       */
-      public Builder mergeFilmfestBallGameSnapShot(emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot value) {
-        if (FilmfestBallGameSnapShotBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            FilmfestBallGameSnapShot_ != null &&
-            FilmfestBallGameSnapShot_ != emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance()) {
-            getFilmfestBallGameSnapShotBuilder().mergeFrom(value);
-          } else {
-            FilmfestBallGameSnapShot_ = value;
-          }
-        } else {
-          FilmfestBallGameSnapShotBuilder_.mergeFrom(value);
-        }
-        if (FilmfestBallGameSnapShot_ != null) {
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
-       */
-      public Builder clearFilmfestBallGameSnapShot() {
+      public Builder clearLocalId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        FilmfestBallGameSnapShot_ = null;
-        if (FilmfestBallGameSnapShotBuilder_ != null) {
-          FilmfestBallGameSnapShotBuilder_.dispose();
-          FilmfestBallGameSnapShotBuilder_ = null;
+        localId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList dataList_ = emptyIntList();
+      private void ensureDataListIsMutable() {
+        if (!dataList_.isModifiable()) {
+          dataList_ = makeMutableCopy(dataList_);
         }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 data_list = 4;</code>
+       * @return A list containing the dataList.
+       */
+      public java.util.List<java.lang.Integer>
+          getDataListList() {
+        dataList_.makeImmutable();
+        return dataList_;
+      }
+      /**
+       * <code>repeated uint32 data_list = 4;</code>
+       * @return The count of dataList.
+       */
+      public int getDataListCount() {
+        return dataList_.size();
+      }
+      /**
+       * <code>repeated uint32 data_list = 4;</code>
+       * @param index The index of the element to return.
+       * @return The dataList at the given index.
+       */
+      public int getDataList(int index) {
+        return dataList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 data_list = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The dataList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDataList(
+          int index, int value) {
+
+        ensureDataListIsMutable();
+        dataList_.setInt(index, value);
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+       * <code>repeated uint32 data_list = 4;</code>
+       * @param value The dataList to add.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder getFilmfestBallGameSnapShotBuilder() {
-        bitField0_ |= 0x00000001;
+      public Builder addDataList(int value) {
+
+        ensureDataListIsMutable();
+        dataList_.addInt(value);
+        bitField0_ |= 0x00000002;
         onChanged();
-        return internalGetFilmfestBallGameSnapShotFieldBuilder().getBuilder();
+        return this;
       }
       /**
-       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+       * <code>repeated uint32 data_list = 4;</code>
+       * @param values The dataList to add.
+       * @return This builder for chaining.
        */
-      public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder getFilmfestBallGameSnapShotOrBuilder() {
-        if (FilmfestBallGameSnapShotBuilder_ != null) {
-          return FilmfestBallGameSnapShotBuilder_.getMessageOrBuilder();
-        } else {
-          return FilmfestBallGameSnapShot_ == null ?
-              emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance() : FilmfestBallGameSnapShot_;
-        }
+      public Builder addAllDataList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureDataListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, dataList_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
       }
       /**
-       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+       * <code>repeated uint32 data_list = 4;</code>
+       * @return This builder for chaining.
        */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder> 
-          internalGetFilmfestBallGameSnapShotFieldBuilder() {
-        if (FilmfestBallGameSnapShotBuilder_ == null) {
-          FilmfestBallGameSnapShotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder>(
-                  getFilmfestBallGameSnapShot(),
-                  getParentForChildren(),
-                  isClean());
-          FilmfestBallGameSnapShot_ = null;
-        }
-        return FilmfestBallGameSnapShotBuilder_;
+      public Builder clearDataList() {
+        dataList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
       }
 
       private java.util.List<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo> massivePropList_ =
         java.util.Collections.emptyList();
       private void ensureMassivePropListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           massivePropList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo>(massivePropList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -1657,7 +1654,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       public Builder clearMassivePropList() {
         if (massivePropListBuilder_ == null) {
           massivePropList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           massivePropListBuilder_.clear();
@@ -1734,7 +1731,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
           massivePropListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo, emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfo.Builder, emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.MassivePropSyncInfoOrBuilder>(
                   massivePropList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           massivePropList_ = null;
@@ -1750,7 +1747,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
        * @return Whether the breakoutSnapShot field is set.
        */
       public boolean hasBreakoutSnapShot() {
-        return ((bitField0_ & 0x00000004) != 0);
+        return ((bitField0_ & 0x00000008) != 0);
       }
       /**
        * <code>.BreakoutSnapShot breakout_snap_shot = 7;</code>
@@ -1773,7 +1770,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         } else {
           breakoutSnapShotBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1787,7 +1784,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         } else {
           breakoutSnapShotBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1796,7 +1793,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
        */
       public Builder mergeBreakoutSnapShot(emu.grasscutter.net.proto.BreakoutSnapShotOuterClass.BreakoutSnapShot value) {
         if (breakoutSnapShotBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
+          if (((bitField0_ & 0x00000008) != 0) &&
             breakoutSnapShot_ != null &&
             breakoutSnapShot_ != emu.grasscutter.net.proto.BreakoutSnapShotOuterClass.BreakoutSnapShot.getDefaultInstance()) {
             getBreakoutSnapShotBuilder().mergeFrom(value);
@@ -1807,7 +1804,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
           breakoutSnapShotBuilder_.mergeFrom(value);
         }
         if (breakoutSnapShot_ != null) {
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000008;
           onChanged();
         }
         return this;
@@ -1816,7 +1813,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
        * <code>.BreakoutSnapShot breakout_snap_shot = 7;</code>
        */
       public Builder clearBreakoutSnapShot() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000008);
         breakoutSnapShot_ = null;
         if (breakoutSnapShotBuilder_ != null) {
           breakoutSnapShotBuilder_.dispose();
@@ -1829,7 +1826,7 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
        * <code>.BreakoutSnapShot breakout_snap_shot = 7;</code>
        */
       public emu.grasscutter.net.proto.BreakoutSnapShotOuterClass.BreakoutSnapShot.Builder getBreakoutSnapShotBuilder() {
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return internalGetBreakoutSnapShotFieldBuilder().getBuilder();
       }
@@ -1861,379 +1858,382 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
         return breakoutSnapShotBuilder_;
       }
 
-      private emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo iCHAPPFECHA_;
+      private emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot FilmfestBallGameSnapShot_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.Builder, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder> iCHAPPFECHABuilder_;
+          emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder> FilmfestBallGameSnapShotBuilder_;
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
-       * @return Whether the iCHAPPFECHA field is set.
+       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+       * @return Whether the filmfestBallGameSnapShot field is set.
        */
-      public boolean hasICHAPPFECHA() {
-        return ((bitField0_ & 0x00000008) != 0);
+      public boolean hasFilmfestBallGameSnapShot() {
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
-       * @return The iCHAPPFECHA.
+       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
+       * @return The filmfestBallGameSnapShot.
        */
-      public emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo getICHAPPFECHA() {
-        if (iCHAPPFECHABuilder_ == null) {
-          return iCHAPPFECHA_ == null ? emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.getDefaultInstance() : iCHAPPFECHA_;
+      public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot getFilmfestBallGameSnapShot() {
+        if (FilmfestBallGameSnapShotBuilder_ == null) {
+          return FilmfestBallGameSnapShot_ == null ? emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance() : FilmfestBallGameSnapShot_;
         } else {
-          return iCHAPPFECHABuilder_.getMessage();
+          return FilmfestBallGameSnapShotBuilder_.getMessage();
         }
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
        */
-      public Builder setICHAPPFECHA(emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo value) {
-        if (iCHAPPFECHABuilder_ == null) {
+      public Builder setFilmfestBallGameSnapShot(emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot value) {
+        if (FilmfestBallGameSnapShotBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          iCHAPPFECHA_ = value;
+          FilmfestBallGameSnapShot_ = value;
         } else {
-          iCHAPPFECHABuilder_.setMessage(value);
+          FilmfestBallGameSnapShotBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
        */
-      public Builder setICHAPPFECHA(
-          emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.Builder builderForValue) {
-        if (iCHAPPFECHABuilder_ == null) {
-          iCHAPPFECHA_ = builderForValue.build();
+      public Builder setFilmfestBallGameSnapShot(
+          emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder builderForValue) {
+        if (FilmfestBallGameSnapShotBuilder_ == null) {
+          FilmfestBallGameSnapShot_ = builderForValue.build();
         } else {
-          iCHAPPFECHABuilder_.setMessage(builderForValue.build());
+          FilmfestBallGameSnapShotBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
        */
-      public Builder mergeICHAPPFECHA(emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo value) {
-        if (iCHAPPFECHABuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            iCHAPPFECHA_ != null &&
-            iCHAPPFECHA_ != emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.getDefaultInstance()) {
-            getICHAPPFECHABuilder().mergeFrom(value);
+      public Builder mergeFilmfestBallGameSnapShot(emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot value) {
+        if (FilmfestBallGameSnapShotBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            FilmfestBallGameSnapShot_ != null &&
+            FilmfestBallGameSnapShot_ != emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance()) {
+            getFilmfestBallGameSnapShotBuilder().mergeFrom(value);
           } else {
-            iCHAPPFECHA_ = value;
+            FilmfestBallGameSnapShot_ = value;
           }
         } else {
-          iCHAPPFECHABuilder_.mergeFrom(value);
+          FilmfestBallGameSnapShotBuilder_.mergeFrom(value);
         }
-        if (iCHAPPFECHA_ != null) {
-          bitField0_ |= 0x00000008;
+        if (FilmfestBallGameSnapShot_ != null) {
+          bitField0_ |= 0x00000010;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
        */
-      public Builder clearICHAPPFECHA() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        iCHAPPFECHA_ = null;
-        if (iCHAPPFECHABuilder_ != null) {
-          iCHAPPFECHABuilder_.dispose();
-          iCHAPPFECHABuilder_ = null;
+      public Builder clearFilmfestBallGameSnapShot() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        FilmfestBallGameSnapShot_ = null;
+        if (FilmfestBallGameSnapShotBuilder_ != null) {
+          FilmfestBallGameSnapShotBuilder_.dispose();
+          FilmfestBallGameSnapShotBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
        */
-      public emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.Builder getICHAPPFECHABuilder() {
-        bitField0_ |= 0x00000008;
+      public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder getFilmfestBallGameSnapShotBuilder() {
+        bitField0_ |= 0x00000010;
         onChanged();
-        return internalGetICHAPPFECHAFieldBuilder().getBuilder();
+        return internalGetFilmfestBallGameSnapShotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
        */
-      public emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder getICHAPPFECHAOrBuilder() {
-        if (iCHAPPFECHABuilder_ != null) {
-          return iCHAPPFECHABuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder getFilmfestBallGameSnapShotOrBuilder() {
+        if (FilmfestBallGameSnapShotBuilder_ != null) {
+          return FilmfestBallGameSnapShotBuilder_.getMessageOrBuilder();
         } else {
-          return iCHAPPFECHA_ == null ?
-              emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.getDefaultInstance() : iCHAPPFECHA_;
+          return FilmfestBallGameSnapShot_ == null ?
+              emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.getDefaultInstance() : FilmfestBallGameSnapShot_;
         }
       }
       /**
-       * <code>.MixinRecoverDrawPlayInfo ICHAPPFECHA = 9;</code>
+       * <code>._FilmfestBallGameSnapShot _filmfest_ball_game_snap_shot = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.Builder, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder> 
-          internalGetICHAPPFECHAFieldBuilder() {
-        if (iCHAPPFECHABuilder_ == null) {
-          iCHAPPFECHABuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfo.Builder, emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.MixinRecoverDrawPlayInfoOrBuilder>(
-                  getICHAPPFECHA(),
+          emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder> 
+          internalGetFilmfestBallGameSnapShotFieldBuilder() {
+        if (FilmfestBallGameSnapShotBuilder_ == null) {
+          FilmfestBallGameSnapShotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShot.Builder, emu.grasscutter.net.proto.FilmfestBallGameSnapShot._FilmfestBallGameSnapShotOrBuilder>(
+                  getFilmfestBallGameSnapShot(),
                   getParentForChildren(),
                   isClean());
-          iCHAPPFECHA_ = null;
+          FilmfestBallGameSnapShot_ = null;
         }
-        return iCHAPPFECHABuilder_;
+        return FilmfestBallGameSnapShotBuilder_;
       }
 
-      private com.google.protobuf.Internal.FloatList bEGNLOGJPIF_ = emptyFloatList();
-      private void ensureBEGNLOGJPIFIsMutable() {
-        if (!bEGNLOGJPIF_.isModifiable()) {
-          bEGNLOGJPIF_ = makeMutableCopy(bEGNLOGJPIF_);
+      private emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN aDJJFCGAMPO_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN, emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.Builder, emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDNOrBuilder> aDJJFCGAMPOBuilder_;
+      /**
+       * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
+       * @return Whether the aDJJFCGAMPO field is set.
+       */
+      public boolean hasADJJFCGAMPO() {
+        return ((bitField0_ & 0x00000020) != 0);
+      }
+      /**
+       * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
+       * @return The aDJJFCGAMPO.
+       */
+      public emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN getADJJFCGAMPO() {
+        if (aDJJFCGAMPOBuilder_ == null) {
+          return aDJJFCGAMPO_ == null ? emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.getDefaultInstance() : aDJJFCGAMPO_;
+        } else {
+          return aDJJFCGAMPOBuilder_.getMessage();
         }
-        bitField0_ |= 0x00000010;
-      }
-      private void ensureBEGNLOGJPIFIsMutable(int capacity) {
-        if (!bEGNLOGJPIF_.isModifiable()) {
-          bEGNLOGJPIF_ = makeMutableCopy(bEGNLOGJPIF_, capacity);
-        }
-        bitField0_ |= 0x00000010;
       }
       /**
-       * <code>repeated float BEGNLOGJPIF = 11;</code>
-       * @return A list containing the bEGNLOGJPIF.
+       * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
        */
-      public java.util.List<java.lang.Float>
-          getBEGNLOGJPIFList() {
-        bEGNLOGJPIF_.makeImmutable();
-        return bEGNLOGJPIF_;
-      }
-      /**
-       * <code>repeated float BEGNLOGJPIF = 11;</code>
-       * @return The count of bEGNLOGJPIF.
-       */
-      public int getBEGNLOGJPIFCount() {
-        return bEGNLOGJPIF_.size();
-      }
-      /**
-       * <code>repeated float BEGNLOGJPIF = 11;</code>
-       * @param index The index of the element to return.
-       * @return The bEGNLOGJPIF at the given index.
-       */
-      public float getBEGNLOGJPIF(int index) {
-        return bEGNLOGJPIF_.getFloat(index);
-      }
-      /**
-       * <code>repeated float BEGNLOGJPIF = 11;</code>
-       * @param index The index to set the value at.
-       * @param value The bEGNLOGJPIF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBEGNLOGJPIF(
-          int index, float value) {
-
-        ensureBEGNLOGJPIFIsMutable();
-        bEGNLOGJPIF_.setFloat(index, value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated float BEGNLOGJPIF = 11;</code>
-       * @param value The bEGNLOGJPIF to add.
-       * @return This builder for chaining.
-       */
-      public Builder addBEGNLOGJPIF(float value) {
-
-        ensureBEGNLOGJPIFIsMutable();
-        bEGNLOGJPIF_.addFloat(value);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated float BEGNLOGJPIF = 11;</code>
-       * @param values The bEGNLOGJPIF to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllBEGNLOGJPIF(
-          java.lang.Iterable<? extends java.lang.Float> values) {
-        ensureBEGNLOGJPIFIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, bEGNLOGJPIF_);
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated float BEGNLOGJPIF = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBEGNLOGJPIF() {
-        bEGNLOGJPIF_ = emptyFloatList();
-        bitField0_ = (bitField0_ & ~0x00000010);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList dataList_ = emptyIntList();
-      private void ensureDataListIsMutable() {
-        if (!dataList_.isModifiable()) {
-          dataList_ = makeMutableCopy(dataList_);
+      public Builder setADJJFCGAMPO(emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN value) {
+        if (aDJJFCGAMPOBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          aDJJFCGAMPO_ = value;
+        } else {
+          aDJJFCGAMPOBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
-       * @return A list containing the dataList.
+       * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
        */
-      public java.util.List<java.lang.Integer>
-          getDataListList() {
-        dataList_.makeImmutable();
-        return dataList_;
-      }
-      /**
-       * <code>repeated uint32 data_list = 4;</code>
-       * @return The count of dataList.
-       */
-      public int getDataListCount() {
-        return dataList_.size();
-      }
-      /**
-       * <code>repeated uint32 data_list = 4;</code>
-       * @param index The index of the element to return.
-       * @return The dataList at the given index.
-       */
-      public int getDataList(int index) {
-        return dataList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 data_list = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The dataList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDataList(
-          int index, int value) {
-
-        ensureDataListIsMutable();
-        dataList_.setInt(index, value);
+      public Builder setADJJFCGAMPO(
+          emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.Builder builderForValue) {
+        if (aDJJFCGAMPOBuilder_ == null) {
+          aDJJFCGAMPO_ = builderForValue.build();
+        } else {
+          aDJJFCGAMPOBuilder_.setMessage(builderForValue.build());
+        }
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
-       * @param value The dataList to add.
-       * @return This builder for chaining.
+       * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
        */
-      public Builder addDataList(int value) {
-
-        ensureDataListIsMutable();
-        dataList_.addInt(value);
-        bitField0_ |= 0x00000020;
-        onChanged();
+      public Builder mergeADJJFCGAMPO(emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN value) {
+        if (aDJJFCGAMPOBuilder_ == null) {
+          if (((bitField0_ & 0x00000020) != 0) &&
+            aDJJFCGAMPO_ != null &&
+            aDJJFCGAMPO_ != emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.getDefaultInstance()) {
+            getADJJFCGAMPOBuilder().mergeFrom(value);
+          } else {
+            aDJJFCGAMPO_ = value;
+          }
+        } else {
+          aDJJFCGAMPOBuilder_.mergeFrom(value);
+        }
+        if (aDJJFCGAMPO_ != null) {
+          bitField0_ |= 0x00000020;
+          onChanged();
+        }
         return this;
       }
       /**
-       * <code>repeated uint32 data_list = 4;</code>
-       * @param values The dataList to add.
-       * @return This builder for chaining.
+       * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
        */
-      public Builder addAllDataList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureDataListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, dataList_);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 data_list = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDataList() {
-        dataList_ = emptyIntList();
+      public Builder clearADJJFCGAMPO() {
         bitField0_ = (bitField0_ & ~0x00000020);
+        aDJJFCGAMPO_ = null;
+        if (aDJJFCGAMPOBuilder_ != null) {
+          aDJJFCGAMPOBuilder_.dispose();
+          aDJJFCGAMPOBuilder_ = null;
+        }
         onChanged();
         return this;
       }
-
-      private int localId_ ;
       /**
-       * <code>uint32 local_id = 3;</code>
-       * @return The localId.
+       * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
        */
-      @java.lang.Override
-      public int getLocalId() {
-        return localId_;
+      public emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.Builder getADJJFCGAMPOBuilder() {
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return internalGetADJJFCGAMPOFieldBuilder().getBuilder();
       }
       /**
-       * <code>uint32 local_id = 3;</code>
-       * @param value The localId to set.
+       * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
+       */
+      public emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDNOrBuilder getADJJFCGAMPOOrBuilder() {
+        if (aDJJFCGAMPOBuilder_ != null) {
+          return aDJJFCGAMPOBuilder_.getMessageOrBuilder();
+        } else {
+          return aDJJFCGAMPO_ == null ?
+              emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.getDefaultInstance() : aDJJFCGAMPO_;
+        }
+      }
+      /**
+       * <code>.FDOKBLHIKDN ADJJFCGAMPO = 9;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN, emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.Builder, emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDNOrBuilder> 
+          internalGetADJJFCGAMPOFieldBuilder() {
+        if (aDJJFCGAMPOBuilder_ == null) {
+          aDJJFCGAMPOBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN, emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDN.Builder, emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.FDOKBLHIKDNOrBuilder>(
+                  getADJJFCGAMPO(),
+                  getParentForChildren(),
+                  isClean());
+          aDJJFCGAMPO_ = null;
+        }
+        return aDJJFCGAMPOBuilder_;
+      }
+
+      private int gFLEBPMKNPO_ = 0;
+      /**
+       * <code>.AbilityModifierType GFLEBPMKNPO = 10;</code>
+       * @return The enum numeric value on the wire for gFLEBPMKNPO.
+       */
+      @java.lang.Override public int getGFLEBPMKNPOValue() {
+        return gFLEBPMKNPO_;
+      }
+      /**
+       * <code>.AbilityModifierType GFLEBPMKNPO = 10;</code>
+       * @param value The enum numeric value on the wire for gFLEBPMKNPO to set.
        * @return This builder for chaining.
        */
-      public Builder setLocalId(int value) {
-
-        localId_ = value;
+      public Builder setGFLEBPMKNPOValue(int value) {
+        gFLEBPMKNPO_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 local_id = 3;</code>
+       * <code>.AbilityModifierType GFLEBPMKNPO = 10;</code>
+       * @return The gFLEBPMKNPO.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType getGFLEBPMKNPO() {
+        emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType result = emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.forNumber(gFLEBPMKNPO_);
+        return result == null ? emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.AbilityModifierType GFLEBPMKNPO = 10;</code>
+       * @param value The gFLEBPMKNPO to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearLocalId() {
+      public Builder setGFLEBPMKNPO(emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.AbilityModifierType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000040;
+        gFLEBPMKNPO_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilityModifierType GFLEBPMKNPO = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGFLEBPMKNPO() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        localId_ = 0;
+        gFLEBPMKNPO_ = 0;
         onChanged();
         return this;
       }
 
-      private int fPDAONBEBHK_ = 0;
-      /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 10;</code>
-       * @return The enum numeric value on the wire for fPDAONBEBHK.
-       */
-      @java.lang.Override public int getFPDAONBEBHKValue() {
-        return fPDAONBEBHK_;
+      private com.google.protobuf.Internal.FloatList lONCAPACFOO_ = emptyFloatList();
+      private void ensureLONCAPACFOOIsMutable() {
+        if (!lONCAPACFOO_.isModifiable()) {
+          lONCAPACFOO_ = makeMutableCopy(lONCAPACFOO_);
+        }
+        bitField0_ |= 0x00000080;
+      }
+      private void ensureLONCAPACFOOIsMutable(int capacity) {
+        if (!lONCAPACFOO_.isModifiable()) {
+          lONCAPACFOO_ = makeMutableCopy(lONCAPACFOO_, capacity);
+        }
+        bitField0_ |= 0x00000080;
       }
       /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 10;</code>
-       * @param value The enum numeric value on the wire for fPDAONBEBHK to set.
+       * <code>repeated float LONCAPACFOO = 11;</code>
+       * @return A list containing the lONCAPACFOO.
+       */
+      public java.util.List<java.lang.Float>
+          getLONCAPACFOOList() {
+        lONCAPACFOO_.makeImmutable();
+        return lONCAPACFOO_;
+      }
+      /**
+       * <code>repeated float LONCAPACFOO = 11;</code>
+       * @return The count of lONCAPACFOO.
+       */
+      public int getLONCAPACFOOCount() {
+        return lONCAPACFOO_.size();
+      }
+      /**
+       * <code>repeated float LONCAPACFOO = 11;</code>
+       * @param index The index of the element to return.
+       * @return The lONCAPACFOO at the given index.
+       */
+      public float getLONCAPACFOO(int index) {
+        return lONCAPACFOO_.getFloat(index);
+      }
+      /**
+       * <code>repeated float LONCAPACFOO = 11;</code>
+       * @param index The index to set the value at.
+       * @param value The lONCAPACFOO to set.
        * @return This builder for chaining.
        */
-      public Builder setFPDAONBEBHKValue(int value) {
-        fPDAONBEBHK_ = value;
+      public Builder setLONCAPACFOO(
+          int index, float value) {
+
+        ensureLONCAPACFOOIsMutable();
+        lONCAPACFOO_.setFloat(index, value);
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 10;</code>
-       * @return The fPDAONBEBHK.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM getFPDAONBEBHK() {
-        emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM result = emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.forNumber(fPDAONBEBHK_);
-        return result == null ? emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 10;</code>
-       * @param value The fPDAONBEBHK to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * <code>repeated float LONCAPACFOO = 11;</code>
+       * @param value The lONCAPACFOO to add.
        * @return This builder for chaining.
        */
-      public Builder setFPDAONBEBHK(emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.LJGEHMILKEM value) {
-        java.util.Objects.requireNonNull(value);
+      public Builder addLONCAPACFOO(float value) {
+
+        ensureLONCAPACFOOIsMutable();
+        lONCAPACFOO_.addFloat(value);
         bitField0_ |= 0x00000080;
-        fPDAONBEBHK_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.LJGEHMILKEM FPDAONBEBHK = 10;</code>
+       * <code>repeated float LONCAPACFOO = 11;</code>
+       * @param values The lONCAPACFOO to add.
        * @return This builder for chaining.
        */
-      public Builder clearFPDAONBEBHK() {
+      public Builder addAllLONCAPACFOO(
+          java.lang.Iterable<? extends java.lang.Float> values) {
+        ensureLONCAPACFOOIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, lONCAPACFOO_);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated float LONCAPACFOO = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLONCAPACFOO() {
+        lONCAPACFOO_ = emptyFloatList();
         bitField0_ = (bitField0_ & ~0x00000080);
-        fPDAONBEBHK_ = 0;
         onChanged();
         return this;
       }
@@ -2527,32 +2527,31 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035AbilityMixinRecoverInfo.proto\032\026Breakou" +
-      "tSnapShot.proto\032\021LJGEHMILKEM.proto\032\031Mass" +
-      "ivePropSyncInfo.proto\032\036MixinRecoverDrawP" +
-      "layInfo.proto\032\023_DrawPlayInfo.proto\032\037_Fil" +
-      "mfestBallGameSnapShot.proto\"\306\003\n\027AbilityM" +
-      "ixinRecoverInfo\022A\n\035_filmfest_ball_game_s" +
-      "nap_shot\030\010 \001(\0132\032._FilmfestBallGameSnapSh" +
-      "ot\022/\n\021massive_prop_list\030\006 \003(\0132\024.MassiveP" +
-      "ropSyncInfo\022-\n\022breakout_snap_shot\030\007 \001(\0132" +
-      "\021.BreakoutSnapShot\022.\n\013ICHAPPFECHA\030\t \001(\0132" +
-      "\031.MixinRecoverDrawPlayInfo\022\023\n\013BEGNLOGJPI" +
-      "F\030\013 \003(\002\022\021\n\tdata_list\030\004 \003(\r\022\020\n\010local_id\030\003" +
-      " \001(\r\022!\n\013FPDAONBEBHK\030\n \001(\0162\014.LJGEHMILKEM\022" +
-      "\036\n\024instanced_ability_id\030\001 \001(\rH\000\022\037\n\025insta" +
-      "nced_modifier_id\030\002 \001(\rH\000\022(\n\016draw_play_in" +
-      "fo\030d \001(\0132\016._DrawPlayInfoH\001B\010\n\006sourceB\006\n\004" +
-      "infoB\033\n\031emu.grasscutter.net.protob\006proto" +
-      "3"
+      "\n\035AbilityMixinRecoverInfo.proto\032\031Ability" +
+      "ModifierType.proto\032\026BreakoutSnapShot.pro" +
+      "to\032\021FDOKBLHIKDN.proto\032\031MassivePropSyncIn" +
+      "fo.proto\032\023_DrawPlayInfo.proto\032\037_Filmfest" +
+      "BallGameSnapShot.proto\"\301\003\n\027AbilityMixinR" +
+      "ecoverInfo\022\020\n\010local_id\030\003 \001(\r\022\021\n\tdata_lis" +
+      "t\030\004 \003(\r\022/\n\021massive_prop_list\030\006 \003(\0132\024.Mas" +
+      "sivePropSyncInfo\022-\n\022breakout_snap_shot\030\007" +
+      " \001(\0132\021.BreakoutSnapShot\022A\n\035_filmfest_bal" +
+      "l_game_snap_shot\030\010 \001(\0132\032._FilmfestBallGa" +
+      "meSnapShot\022!\n\013ADJJFCGAMPO\030\t \001(\0132\014.FDOKBL" +
+      "HIKDN\022)\n\013GFLEBPMKNPO\030\n \001(\0162\024.AbilityModi" +
+      "fierType\022\023\n\013LONCAPACFOO\030\013 \003(\002\022\036\n\024instanc" +
+      "ed_ability_id\030\001 \001(\rH\000\022\037\n\025instanced_modif" +
+      "ier_id\030\002 \001(\rH\000\022(\n\016draw_play_info\030d \001(\0132\016" +
+      "._DrawPlayInfoH\001B\010\n\006sourceB\006\n\004infoB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.BreakoutSnapShotOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.DrawPlayInfo.getDescriptor(),
           emu.grasscutter.net.proto.FilmfestBallGameSnapShot.getDescriptor(),
         });
@@ -2561,12 +2560,12 @@ public final class AbilityMixinRecoverInfoOuterClass extends com.google.protobuf
     internal_static_AbilityMixinRecoverInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AbilityMixinRecoverInfo_descriptor,
-        new java.lang.String[] { "FilmfestBallGameSnapShot", "MassivePropList", "BreakoutSnapShot", "ICHAPPFECHA", "BEGNLOGJPIF", "DataList", "LocalId", "FPDAONBEBHK", "InstancedAbilityId", "InstancedModifierId", "DrawPlayInfo", "Source", "Info", });
+        new java.lang.String[] { "LocalId", "DataList", "MassivePropList", "BreakoutSnapShot", "FilmfestBallGameSnapShot", "ADJJFCGAMPO", "GFLEBPMKNPO", "LONCAPACFOO", "InstancedAbilityId", "InstancedModifierId", "DrawPlayInfo", "Source", "Info", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.AbilityModifierTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.BreakoutSnapShotOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.LJGEHMILKEMOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.FDOKBLHIKDNOuterClass.getDescriptor();
     emu.grasscutter.net.proto.MassivePropSyncInfoOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.MixinRecoverDrawPlayInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.DrawPlayInfo.getDescriptor();
     emu.grasscutter.net.proto.FilmfestBallGameSnapShot.getDescriptor();
   }

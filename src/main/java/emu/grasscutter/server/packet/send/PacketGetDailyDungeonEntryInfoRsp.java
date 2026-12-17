@@ -15,12 +15,7 @@ import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.List;
 
-/**
- * Adventurer Handbook → Domains.
- *
- * <p>7.0 was encoded by hand in two candidate layouts because the generated 7.0 class was
- * unreliable; the 7.1 classes carry the same fields by name, so there is one layout again.
- */
+/** Domain list for the Adventurer Handbook. */
 public class PacketGetDailyDungeonEntryInfoRsp extends BasePacket {
 
     public PacketGetDailyDungeonEntryInfoRsp(Integer sceneID) {
@@ -99,15 +94,15 @@ public class PacketGetDailyDungeonEntryInfoRsp extends BasePacket {
                         && player.getPlayerProgress().getCompletedDungeons().contains(recommend);
 
         return DailyDungeonEntryInfo.newBuilder()
-                .setEDEOIILGGJC(true)
+                .setIsOpen(true)
                 .setIsQuickOpen(unlocked)
                 .setRecommendDungeonId(recommend)
                 .setRecommendDungeonEntryInfo(
                         DungeonEntryInfo.newBuilder().setDungeonId(recommend).setIsPassed(passed))
-                .setAKNPDDFHEKO(true)
+                .setOONKFEGJOMM(true)
                 .setDungeonEntryId(data.getDungeonEntryId())
                 .setDungeonEntryConfigId(data.getId())
-                .addAllODDLACNLJOF(ordered)
+                .addAllDungeonIdList(ordered)
                 .build();
     }
 

@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "MCBKGPEICPJ.proto";
+import "CGLMLOGABPG.proto";
 
 message EquipStuffBagComp {
-  repeated MCBKGPEICPJ PEHHNBNKCCN = 1;
+  repeated CGLMLOGABPG DIBLLGGLIOP = 1;
 }

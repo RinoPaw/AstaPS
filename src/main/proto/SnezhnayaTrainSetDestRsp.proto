@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "VineManRunPlatformCurveGroup.proto";
+
+// CmdId: 4128
+message SnezhnayaTrainSetDestRsp {
+  uint32 dest_id = 1;
+  repeated VineManRunPlatformCurveGroup curve_group_list = 9;
+  uint32 ban_tips_id = 11;
+  int32 retcode = 12;
+  uint32 source_id = 13;
+  repeated uint32 station_id_list = 15;
+}

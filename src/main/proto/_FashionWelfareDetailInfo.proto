@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _FashionWelfareDetailInfo {
+  uint32 GKKGJJGNHNJ = 1;
+  uint32 JGGENICFIKD = 7;
+  uint32 IDFHHLAIIJJ = 8;
+  uint32 HCPIDALPJDI = 10;
+  bool _is_points_claimed_today = 11;
+  repeated uint32 JMLPINNBNGC = 15;
+}

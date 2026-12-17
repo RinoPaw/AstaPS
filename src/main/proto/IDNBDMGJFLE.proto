@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ItemParam.proto";
+
+message IDNBDMGJFLE {
+  uint32 GKOKBIKDHFC = 9;
+  repeated ItemParam POMBKLKJACA = 12;
+  uint32 GAGEDIIEPDI = 13;
+}

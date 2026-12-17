@@ -31,17 +31,17 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated double detail_param_list = 5;</code>
+     * <code>repeated double detail_param_list = 11;</code>
      * @return A list containing the detailParamList.
      */
     java.util.List<java.lang.Double> getDetailParamListList();
     /**
-     * <code>repeated double detail_param_list = 5;</code>
+     * <code>repeated double detail_param_list = 11;</code>
      * @return The count of detailParamList.
      */
     int getDetailParamListCount();
     /**
-     * <code>repeated double detail_param_list = 5;</code>
+     * <code>repeated double detail_param_list = 11;</code>
      * @param index The index of the element to return.
      * @return The detailParamList at the given index.
      */
@@ -90,12 +90,12 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.class, emu.grasscutter.net.proto.CutSceneExtraParamOuterClass.CutSceneExtraParam.Builder.class);
     }
 
-    public static final int DETAIL_PARAM_LIST_FIELD_NUMBER = 5;
+    public static final int DETAIL_PARAM_LIST_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.DoubleList detailParamList_ =
         emptyDoubleList();
     /**
-     * <code>repeated double detail_param_list = 5;</code>
+     * <code>repeated double detail_param_list = 11;</code>
      * @return A list containing the detailParamList.
      */
     @java.lang.Override
@@ -104,14 +104,14 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
       return detailParamList_;
     }
     /**
-     * <code>repeated double detail_param_list = 5;</code>
+     * <code>repeated double detail_param_list = 11;</code>
      * @return The count of detailParamList.
      */
     public int getDetailParamListCount() {
       return detailParamList_.size();
     }
     /**
-     * <code>repeated double detail_param_list = 5;</code>
+     * <code>repeated double detail_param_list = 11;</code>
      * @param index The index of the element to return.
      * @return The detailParamList at the given index.
      */
@@ -136,7 +136,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
                         throws java.io.IOException {
       getSerializedSize();
       if (getDetailParamListList().size() > 0) {
-        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(detailParamListMemoizedSerializedSize);
       }
       for (int i = 0; i < detailParamList_.size(); i++) {
@@ -416,13 +416,13 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 41: {
+              case 89: {
                 double v = input.readDouble();
                 ensureDetailParamListIsMutable();
                 detailParamList_.addDouble(v);
                 break;
-              } // case 41
-              case 42: {
+              } // case 89
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 int alloc = length > 4096 ? 4096 : length;
@@ -432,7 +432,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
                 }
                 input.popLimit(limit);
                 break;
-              } // case 42
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,7 +464,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated double detail_param_list = 5;</code>
+       * <code>repeated double detail_param_list = 11;</code>
        * @return A list containing the detailParamList.
        */
       public java.util.List<java.lang.Double>
@@ -473,14 +473,14 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
         return detailParamList_;
       }
       /**
-       * <code>repeated double detail_param_list = 5;</code>
+       * <code>repeated double detail_param_list = 11;</code>
        * @return The count of detailParamList.
        */
       public int getDetailParamListCount() {
         return detailParamList_.size();
       }
       /**
-       * <code>repeated double detail_param_list = 5;</code>
+       * <code>repeated double detail_param_list = 11;</code>
        * @param index The index of the element to return.
        * @return The detailParamList at the given index.
        */
@@ -488,7 +488,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
         return detailParamList_.getDouble(index);
       }
       /**
-       * <code>repeated double detail_param_list = 5;</code>
+       * <code>repeated double detail_param_list = 11;</code>
        * @param index The index to set the value at.
        * @param value The detailParamList to set.
        * @return This builder for chaining.
@@ -503,7 +503,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated double detail_param_list = 5;</code>
+       * <code>repeated double detail_param_list = 11;</code>
        * @param value The detailParamList to add.
        * @return This builder for chaining.
        */
@@ -516,7 +516,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated double detail_param_list = 5;</code>
+       * <code>repeated double detail_param_list = 11;</code>
        * @param values The detailParamList to add.
        * @return This builder for chaining.
        */
@@ -530,7 +530,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated double detail_param_list = 5;</code>
+       * <code>repeated double detail_param_list = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearDetailParamList() {
@@ -606,7 +606,7 @@ public final class CutSceneExtraParamOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030CutSceneExtraParam.proto\"/\n\022CutSceneEx" +
-      "traParam\022\031\n\021detail_param_list\030\005 \003(\001B\033\n\031e" +
+      "traParam\022\031\n\021detail_param_list\030\013 \003(\001B\033\n\031e" +
       "mu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

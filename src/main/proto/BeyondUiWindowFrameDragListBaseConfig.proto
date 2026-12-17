@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiVector2Config.proto";
+
+message BeyondUiWindowFrameDragListBaseConfig {
+  int32 style = 1;
+  BeyondUiVector2Config item_size = 2;
+  BeyondUiVector2Config GBNGMNDILBH = 3;
+  bool auto_pivot = 4;
+  bool center_content = 5;
+  BeyondUiVector2Config JKILCBLHOEH = 6;
+  BeyondUiVector2Config NGJEPKPJLPJ = 7;
+  uint32 line_count = 8;
+  int32 JDPGLMHNKAO = 9;
+}

@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "MMPPAHOHHBJ.proto";
+import "GameProcess.proto";
 
 message _MinloadGameserver {
-  MMPPAHOHHBJ BEOALGIPDPJ = 20000;
+  GameProcess BKNFDAIOKOL = 1;
 }

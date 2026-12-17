@@ -31,18 +31,22 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 compound_id = 14;</code>
-     * @return The compoundId.
-     */
-    int getCompoundId();
-
-    /**
      * <code>uint32 count = 8;</code>
      * @return The count.
      */
     int getCount();
+
+    /**
+     * <code>uint32 compound_id = 14;</code>
+     * @return The compoundId.
+     */
+    int getCompoundId();
   }
   /**
+   * <pre>
+   * CmdId: 27715
+   * </pre>
+   *
    * Protobuf type {@code PlayerCompoundMaterialReq}
    */
   public static final class PlayerCompoundMaterialReq extends
@@ -84,17 +88,6 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
               emu.grasscutter.net.proto.PlayerCompoundMaterialReqOuterClass.PlayerCompoundMaterialReq.class, emu.grasscutter.net.proto.PlayerCompoundMaterialReqOuterClass.PlayerCompoundMaterialReq.Builder.class);
     }
 
-    public static final int COMPOUND_ID_FIELD_NUMBER = 14;
-    private int compoundId_ = 0;
-    /**
-     * <code>uint32 compound_id = 14;</code>
-     * @return The compoundId.
-     */
-    @java.lang.Override
-    public int getCompoundId() {
-      return compoundId_;
-    }
-
     public static final int COUNT_FIELD_NUMBER = 8;
     private int count_ = 0;
     /**
@@ -104,6 +97,17 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
     @java.lang.Override
     public int getCount() {
       return count_;
+    }
+
+    public static final int COMPOUND_ID_FIELD_NUMBER = 14;
+    private int compoundId_ = 0;
+    /**
+     * <code>uint32 compound_id = 14;</code>
+     * @return The compoundId.
+     */
+    @java.lang.Override
+    public int getCompoundId() {
+      return compoundId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +166,10 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.PlayerCompoundMaterialReqOuterClass.PlayerCompoundMaterialReq other = (emu.grasscutter.net.proto.PlayerCompoundMaterialReqOuterClass.PlayerCompoundMaterialReq) obj;
 
-      if (getCompoundId()
-          != other.getCompoundId()) return false;
       if (getCount()
           != other.getCount()) return false;
+      if (getCompoundId()
+          != other.getCompoundId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COMPOUND_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCompoundId();
       hash = (37 * hash) + COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getCount();
+      hash = (37 * hash) + COMPOUND_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCompoundId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27715
+     * </pre>
+     *
      * Protobuf type {@code PlayerCompoundMaterialReq}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        compoundId_ = 0;
         count_ = 0;
+        compoundId_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
       private void buildPartial0(emu.grasscutter.net.proto.PlayerCompoundMaterialReqOuterClass.PlayerCompoundMaterialReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.compoundId_ = compoundId_;
+          result.count_ = count_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.count_ = count_;
+          result.compoundId_ = compoundId_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerCompoundMaterialReqOuterClass.PlayerCompoundMaterialReq other) {
         if (other == emu.grasscutter.net.proto.PlayerCompoundMaterialReqOuterClass.PlayerCompoundMaterialReq.getDefaultInstance()) return this;
-        if (other.getCompoundId() != 0) {
-          setCompoundId(other.getCompoundId());
-        }
         if (other.getCount() != 0) {
           setCount(other.getCount());
+        }
+        if (other.getCompoundId() != 0) {
+          setCompoundId(other.getCompoundId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +407,12 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
                 break;
               case 64: {
                 count_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 64
               case 112: {
                 compoundId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 112
               default: {
@@ -424,38 +432,6 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private int compoundId_ ;
-      /**
-       * <code>uint32 compound_id = 14;</code>
-       * @return The compoundId.
-       */
-      @java.lang.Override
-      public int getCompoundId() {
-        return compoundId_;
-      }
-      /**
-       * <code>uint32 compound_id = 14;</code>
-       * @param value The compoundId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCompoundId(int value) {
-
-        compoundId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 compound_id = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCompoundId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        compoundId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int count_ ;
       /**
        * <code>uint32 count = 8;</code>
@@ -473,7 +449,7 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
       public Builder setCount(int value) {
 
         count_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +458,40 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearCount() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         count_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int compoundId_ ;
+      /**
+       * <code>uint32 compound_id = 14;</code>
+       * @return The compoundId.
+       */
+      @java.lang.Override
+      public int getCompoundId() {
+        return compoundId_;
+      }
+      /**
+       * <code>uint32 compound_id = 14;</code>
+       * @param value The compoundId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCompoundId(int value) {
+
+        compoundId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 compound_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCompoundId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        compoundId_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +562,8 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037PlayerCompoundMaterialReq.proto\"?\n\031Pla" +
-      "yerCompoundMaterialReq\022\023\n\013compound_id\030\016 " +
-      "\001(\r\022\r\n\005count\030\010 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "yerCompoundMaterialReq\022\r\n\005count\030\010 \001(\r\022\023\n" +
+      "\013compound_id\030\016 \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +575,7 @@ public final class PlayerCompoundMaterialReqOuterClass extends com.google.protob
     internal_static_PlayerCompoundMaterialReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerCompoundMaterialReq_descriptor,
-        new java.lang.String[] { "CompoundId", "Count", });
+        new java.lang.String[] { "Count", "CompoundId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

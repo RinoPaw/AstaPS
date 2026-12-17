@@ -31,22 +31,22 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 difficulty_id = 7;</code>
+     * <code>uint32 difficulty_id = 1;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>bool LBCGNOOJDIC = 2;</code>
-     * @return The lBCGNOOJDIC.
+     * <code>bool CGDPDGIIDEI = 7;</code>
+     * @return The cGDPDGIIDEI.
      */
-    boolean getLBCGNOOJDIC();
+    boolean getCGDPDGIIDEI();
 
     /**
-     * <code>bool MNGLBAEBKDA = 20001;</code>
-     * @return The mNGLBAEBKDA.
+     * <code>bool DINDIOIFHPA = 9;</code>
+     * @return The dINDIOIFHPA.
      */
-    boolean getMNGLBAEBKDA();
+    boolean getDINDIOIFHPA();
   }
   /**
    * Protobuf type {@code _CooperateChallengeDetailInfo}
@@ -90,10 +90,10 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.CooperateChallengeDetailInfo._CooperateChallengeDetailInfo.class, emu.grasscutter.net.proto.CooperateChallengeDetailInfo._CooperateChallengeDetailInfo.Builder.class);
     }
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 7;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 1;
     private int difficultyId_ = 0;
     /**
-     * <code>uint32 difficulty_id = 7;</code>
+     * <code>uint32 difficulty_id = 1;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -101,26 +101,26 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
       return difficultyId_;
     }
 
-    public static final int LBCGNOOJDIC_FIELD_NUMBER = 2;
-    private boolean lBCGNOOJDIC_ = false;
+    public static final int CGDPDGIIDEI_FIELD_NUMBER = 7;
+    private boolean cGDPDGIIDEI_ = false;
     /**
-     * <code>bool LBCGNOOJDIC = 2;</code>
-     * @return The lBCGNOOJDIC.
+     * <code>bool CGDPDGIIDEI = 7;</code>
+     * @return The cGDPDGIIDEI.
      */
     @java.lang.Override
-    public boolean getLBCGNOOJDIC() {
-      return lBCGNOOJDIC_;
+    public boolean getCGDPDGIIDEI() {
+      return cGDPDGIIDEI_;
     }
 
-    public static final int MNGLBAEBKDA_FIELD_NUMBER = 20001;
-    private boolean mNGLBAEBKDA_ = false;
+    public static final int DINDIOIFHPA_FIELD_NUMBER = 9;
+    private boolean dINDIOIFHPA_ = false;
     /**
-     * <code>bool MNGLBAEBKDA = 20001;</code>
-     * @return The mNGLBAEBKDA.
+     * <code>bool DINDIOIFHPA = 9;</code>
+     * @return The dINDIOIFHPA.
      */
     @java.lang.Override
-    public boolean getMNGLBAEBKDA() {
-      return mNGLBAEBKDA_;
+    public boolean getDINDIOIFHPA() {
+      return dINDIOIFHPA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (lBCGNOOJDIC_ != false) {
-        output.writeBool(2, lBCGNOOJDIC_);
-      }
       if (difficultyId_ != 0) {
-        output.writeUInt32(7, difficultyId_);
+        output.writeUInt32(1, difficultyId_);
       }
-      if (mNGLBAEBKDA_ != false) {
-        output.writeBool(20001, mNGLBAEBKDA_);
+      if (cGDPDGIIDEI_ != false) {
+        output.writeBool(7, cGDPDGIIDEI_);
+      }
+      if (dINDIOIFHPA_ != false) {
+        output.writeBool(9, dINDIOIFHPA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lBCGNOOJDIC_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, lBCGNOOJDIC_);
-      }
       if (difficultyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, difficultyId_);
+          .computeUInt32Size(1, difficultyId_);
       }
-      if (mNGLBAEBKDA_ != false) {
+      if (cGDPDGIIDEI_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, mNGLBAEBKDA_);
+          .computeBoolSize(7, cGDPDGIIDEI_);
+      }
+      if (dINDIOIFHPA_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, dINDIOIFHPA_);
       }
       return size;
     }
@@ -188,10 +188,10 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
 
       if (getDifficultyId()
           != other.getDifficultyId()) return false;
-      if (getLBCGNOOJDIC()
-          != other.getLBCGNOOJDIC()) return false;
-      if (getMNGLBAEBKDA()
-          != other.getMNGLBAEBKDA()) return false;
+      if (getCGDPDGIIDEI()
+          != other.getCGDPDGIIDEI()) return false;
+      if (getDINDIOIFHPA()
+          != other.getDINDIOIFHPA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + DIFFICULTY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDifficultyId();
-      hash = (37 * hash) + LBCGNOOJDIC_FIELD_NUMBER;
+      hash = (37 * hash) + CGDPDGIIDEI_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLBCGNOOJDIC());
-      hash = (37 * hash) + MNGLBAEBKDA_FIELD_NUMBER;
+          getCGDPDGIIDEI());
+      hash = (37 * hash) + DINDIOIFHPA_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getMNGLBAEBKDA());
+          getDINDIOIFHPA());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -343,8 +343,8 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         difficultyId_ = 0;
-        lBCGNOOJDIC_ = false;
-        mNGLBAEBKDA_ = false;
+        cGDPDGIIDEI_ = false;
+        dINDIOIFHPA_ = false;
         return this;
       }
 
@@ -382,10 +382,10 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
           result.difficultyId_ = difficultyId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lBCGNOOJDIC_ = lBCGNOOJDIC_;
+          result.cGDPDGIIDEI_ = cGDPDGIIDEI_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mNGLBAEBKDA_ = mNGLBAEBKDA_;
+          result.dINDIOIFHPA_ = dINDIOIFHPA_;
         }
       }
 
@@ -404,11 +404,11 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         if (other.getDifficultyId() != 0) {
           setDifficultyId(other.getDifficultyId());
         }
-        if (other.getLBCGNOOJDIC() != false) {
-          setLBCGNOOJDIC(other.getLBCGNOOJDIC());
+        if (other.getCGDPDGIIDEI() != false) {
+          setCGDPDGIIDEI(other.getCGDPDGIIDEI());
         }
-        if (other.getMNGLBAEBKDA() != false) {
-          setMNGLBAEBKDA(other.getMNGLBAEBKDA());
+        if (other.getDINDIOIFHPA() != false) {
+          setDINDIOIFHPA(other.getDINDIOIFHPA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,21 +434,21 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
-                lBCGNOOJDIC_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 56: {
+              case 8: {
                 difficultyId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
+              } // case 8
+              case 56: {
+                cGDPDGIIDEI_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
               } // case 56
-              case 160008: {
-                mNGLBAEBKDA_ = input.readBool();
+              case 72: {
+                dINDIOIFHPA_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 7;</code>
+       * <code>uint32 difficulty_id = 1;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 7;</code>
+       * <code>uint32 difficulty_id = 1;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 7;</code>
+       * <code>uint32 difficulty_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -498,66 +498,66 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
         return this;
       }
 
-      private boolean lBCGNOOJDIC_ ;
+      private boolean cGDPDGIIDEI_ ;
       /**
-       * <code>bool LBCGNOOJDIC = 2;</code>
-       * @return The lBCGNOOJDIC.
+       * <code>bool CGDPDGIIDEI = 7;</code>
+       * @return The cGDPDGIIDEI.
        */
       @java.lang.Override
-      public boolean getLBCGNOOJDIC() {
-        return lBCGNOOJDIC_;
+      public boolean getCGDPDGIIDEI() {
+        return cGDPDGIIDEI_;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 2;</code>
-       * @param value The lBCGNOOJDIC to set.
+       * <code>bool CGDPDGIIDEI = 7;</code>
+       * @param value The cGDPDGIIDEI to set.
        * @return This builder for chaining.
        */
-      public Builder setLBCGNOOJDIC(boolean value) {
+      public Builder setCGDPDGIIDEI(boolean value) {
 
-        lBCGNOOJDIC_ = value;
+        cGDPDGIIDEI_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 2;</code>
+       * <code>bool CGDPDGIIDEI = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLBCGNOOJDIC() {
+      public Builder clearCGDPDGIIDEI() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        lBCGNOOJDIC_ = false;
+        cGDPDGIIDEI_ = false;
         onChanged();
         return this;
       }
 
-      private boolean mNGLBAEBKDA_ ;
+      private boolean dINDIOIFHPA_ ;
       /**
-       * <code>bool MNGLBAEBKDA = 20001;</code>
-       * @return The mNGLBAEBKDA.
+       * <code>bool DINDIOIFHPA = 9;</code>
+       * @return The dINDIOIFHPA.
        */
       @java.lang.Override
-      public boolean getMNGLBAEBKDA() {
-        return mNGLBAEBKDA_;
+      public boolean getDINDIOIFHPA() {
+        return dINDIOIFHPA_;
       }
       /**
-       * <code>bool MNGLBAEBKDA = 20001;</code>
-       * @param value The mNGLBAEBKDA to set.
+       * <code>bool DINDIOIFHPA = 9;</code>
+       * @param value The dINDIOIFHPA to set.
        * @return This builder for chaining.
        */
-      public Builder setMNGLBAEBKDA(boolean value) {
+      public Builder setDINDIOIFHPA(boolean value) {
 
-        mNGLBAEBKDA_ = value;
+        dINDIOIFHPA_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>bool MNGLBAEBKDA = 20001;</code>
+       * <code>bool DINDIOIFHPA = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMNGLBAEBKDA() {
+      public Builder clearDINDIOIFHPA() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        mNGLBAEBKDA_ = false;
+        dINDIOIFHPA_ = false;
         onChanged();
         return this;
       }
@@ -627,11 +627,11 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n#_CooperateChallengeDetailInfo.proto\"b\n" +
+      "\n#_CooperateChallengeDetailInfo.proto\"`\n" +
       "\035_CooperateChallengeDetailInfo\022\025\n\rdiffic" +
-      "ulty_id\030\007 \001(\r\022\023\n\013LBCGNOOJDIC\030\002 \001(\010\022\025\n\013MN" +
-      "GLBAEBKDA\030\241\234\001 \001(\010B\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "ulty_id\030\001 \001(\r\022\023\n\013CGDPDGIIDEI\030\007 \001(\010\022\023\n\013DI" +
+      "NDIOIFHPA\030\t \001(\010B\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -642,7 +642,7 @@ public final class CooperateChallengeDetailInfo extends com.google.protobuf.Gene
     internal_static__CooperateChallengeDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__CooperateChallengeDetailInfo_descriptor,
-        new java.lang.String[] { "DifficultyId", "LBCGNOOJDIC", "MNGLBAEBKDA", });
+        new java.lang.String[] { "DifficultyId", "CGDPDGIIDEI", "DINDIOIFHPA", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

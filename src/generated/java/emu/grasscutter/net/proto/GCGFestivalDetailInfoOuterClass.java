@@ -31,7 +31,7 @@ public final class GCGFestivalDetailInfoOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_gcg_festival_mode_open = 14;</code>
+     * <code>bool is_gcg_festival_mode_open = 11;</code>
      * @return The isGcgFestivalModeOpen.
      */
     boolean getIsGcgFestivalModeOpen();
@@ -78,10 +78,10 @@ public final class GCGFestivalDetailInfoOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.GCGFestivalDetailInfoOuterClass.GCGFestivalDetailInfo.class, emu.grasscutter.net.proto.GCGFestivalDetailInfoOuterClass.GCGFestivalDetailInfo.Builder.class);
     }
 
-    public static final int IS_GCG_FESTIVAL_MODE_OPEN_FIELD_NUMBER = 14;
+    public static final int IS_GCG_FESTIVAL_MODE_OPEN_FIELD_NUMBER = 11;
     private boolean isGcgFestivalModeOpen_ = false;
     /**
-     * <code>bool is_gcg_festival_mode_open = 14;</code>
+     * <code>bool is_gcg_festival_mode_open = 11;</code>
      * @return The isGcgFestivalModeOpen.
      */
     @java.lang.Override
@@ -104,7 +104,7 @@ public final class GCGFestivalDetailInfoOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isGcgFestivalModeOpen_ != false) {
-        output.writeBool(14, isGcgFestivalModeOpen_);
+        output.writeBool(11, isGcgFestivalModeOpen_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +112,7 @@ public final class GCGFestivalDetailInfoOuterClass extends com.google.protobuf.G
       int size = 0;
       if (isGcgFestivalModeOpen_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(14, isGcgFestivalModeOpen_);
+          .computeBoolSize(11, isGcgFestivalModeOpen_);
       }
       return size;
     }
@@ -363,11 +363,11 @@ public final class GCGFestivalDetailInfoOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 112: {
+              case 88: {
                 isGcgFestivalModeOpen_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 88
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -387,7 +387,7 @@ public final class GCGFestivalDetailInfoOuterClass extends com.google.protobuf.G
 
       private boolean isGcgFestivalModeOpen_ ;
       /**
-       * <code>bool is_gcg_festival_mode_open = 14;</code>
+       * <code>bool is_gcg_festival_mode_open = 11;</code>
        * @return The isGcgFestivalModeOpen.
        */
       @java.lang.Override
@@ -395,7 +395,7 @@ public final class GCGFestivalDetailInfoOuterClass extends com.google.protobuf.G
         return isGcgFestivalModeOpen_;
       }
       /**
-       * <code>bool is_gcg_festival_mode_open = 14;</code>
+       * <code>bool is_gcg_festival_mode_open = 11;</code>
        * @param value The isGcgFestivalModeOpen to set.
        * @return This builder for chaining.
        */
@@ -407,7 +407,7 @@ public final class GCGFestivalDetailInfoOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>bool is_gcg_festival_mode_open = 14;</code>
+       * <code>bool is_gcg_festival_mode_open = 11;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsGcgFestivalModeOpen() {
@@ -484,7 +484,7 @@ public final class GCGFestivalDetailInfoOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033GCGFestivalDetailInfo.proto\":\n\025GCGFest" +
       "ivalDetailInfo\022!\n\031is_gcg_festival_mode_o" +
-      "pen\030\016 \001(\010B\033\n\031emu.grasscutter.net.protob\006" +
+      "pen\030\013 \001(\010B\033\n\031emu.grasscutter.net.protob\006" +
       "proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

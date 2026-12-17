@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "EMMIEIAAMJM.proto";
+import "FIIABDEAJNL.proto";
 
 message _SubSwitchComp {
-  repeated EMMIEIAAMJM GFIDKBINAGH = 20000;
+  repeated FIIABDEAJNL LBFOJBMMGMI = 1;
 }

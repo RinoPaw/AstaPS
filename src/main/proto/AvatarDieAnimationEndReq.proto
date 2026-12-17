@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Vector.proto";
 
+// CmdId: 2527
 message AvatarDieAnimationEndReq {
-  Vector reborn_pos = 10;
-  uint64 die_guid = 6;
-  uint32 skill_id = 14;
+  uint32 skill_id = 8;
+  uint64 die_guid = 12;
+  Vector reborn_pos = 13;
 }

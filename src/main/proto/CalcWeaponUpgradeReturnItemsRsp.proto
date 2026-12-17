@@ -4,8 +4,9 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ItemParam.proto";
 
+// CmdId: 593
 message CalcWeaponUpgradeReturnItemsRsp {
-  repeated ItemParam item_param_list = 2;
-  uint64 target_weapon_guid = 5;
+  uint64 target_weapon_guid = 3;
+  repeated ItemParam item_param_list = 4;
   int32 retcode = 14;
 }

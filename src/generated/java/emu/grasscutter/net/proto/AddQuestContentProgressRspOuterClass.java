@@ -31,18 +31,22 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 9;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 content_type = 3;</code>
+     * <code>uint32 content_type = 2;</code>
      * @return The contentType.
      */
     int getContentType();
+
+    /**
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 3146
+   * </pre>
+   *
    * Protobuf type {@code AddQuestContentProgressRsp}
    */
   public static final class AddQuestContentProgressRsp extends
@@ -84,26 +88,26 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
               emu.grasscutter.net.proto.AddQuestContentProgressRspOuterClass.AddQuestContentProgressRsp.class, emu.grasscutter.net.proto.AddQuestContentProgressRspOuterClass.AddQuestContentProgressRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 9;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 9;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int CONTENT_TYPE_FIELD_NUMBER = 3;
+    public static final int CONTENT_TYPE_FIELD_NUMBER = 2;
     private int contentType_ = 0;
     /**
-     * <code>uint32 content_type = 3;</code>
+     * <code>uint32 content_type = 2;</code>
      * @return The contentType.
      */
     @java.lang.Override
     public int getContentType() {
       return contentType_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 3;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 3;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (contentType_ != 0) {
-        output.writeUInt32(3, contentType_);
+        output.writeUInt32(2, contentType_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(9, retcode_);
+        output.writeInt32(3, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
       int size = 0;
       if (contentType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, contentType_);
+          .computeUInt32Size(2, contentType_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(9, retcode_);
+          .computeInt32Size(3, retcode_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.AddQuestContentProgressRspOuterClass.AddQuestContentProgressRsp other = (emu.grasscutter.net.proto.AddQuestContentProgressRspOuterClass.AddQuestContentProgressRsp) obj;
 
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getContentType()
           != other.getContentType()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + CONTENT_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getContentType();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3146
+     * </pre>
+     *
      * Protobuf type {@code AddQuestContentProgressRsp}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        retcode_ = 0;
         contentType_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.AddQuestContentProgressRspOuterClass.AddQuestContentProgressRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.retcode_ = retcode_;
+          result.contentType_ = contentType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.contentType_ = contentType_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AddQuestContentProgressRspOuterClass.AddQuestContentProgressRsp other) {
         if (other == emu.grasscutter.net.proto.AddQuestContentProgressRspOuterClass.AddQuestContentProgressRsp.getDefaultInstance()) return this;
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
-        }
         if (other.getContentType() != 0) {
           setContentType(other.getContentType());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 16: {
                 contentType_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 24: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 24
-              case 72: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +432,9 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
       }
       private int bitField0_;
 
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 9;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 9;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int contentType_ ;
       /**
-       * <code>uint32 content_type = 3;</code>
+       * <code>uint32 content_type = 2;</code>
        * @return The contentType.
        */
       @java.lang.Override
@@ -466,24 +442,56 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
         return contentType_;
       }
       /**
-       * <code>uint32 content_type = 3;</code>
+       * <code>uint32 content_type = 2;</code>
        * @param value The contentType to set.
        * @return This builder for chaining.
        */
       public Builder setContentType(int value) {
 
         contentType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 content_type = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContentType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        contentType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 3;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 content_type = 3;</code>
+       * <code>int32 retcode = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearContentType() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        contentType_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +562,8 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n AddQuestContentProgressRsp.proto\"C\n\032Ad" +
-      "dQuestContentProgressRsp\022\017\n\007retcode\030\t \001(" +
-      "\005\022\024\n\014content_type\030\003 \001(\rB\033\n\031emu.grasscutt" +
+      "dQuestContentProgressRsp\022\024\n\014content_type" +
+      "\030\002 \001(\r\022\017\n\007retcode\030\003 \001(\005B\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +575,7 @@ public final class AddQuestContentProgressRspOuterClass extends com.google.proto
     internal_static_AddQuestContentProgressRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AddQuestContentProgressRsp_descriptor,
-        new java.lang.String[] { "Retcode", "ContentType", });
+        new java.lang.String[] { "ContentType", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

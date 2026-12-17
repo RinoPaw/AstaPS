@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeBlueprintSearchInfo.proto";
+
+// CmdId: 28357
+message HomeSearchBlueprintRsp {
+  HomeBlueprintSearchInfo search_info = 9;
+  int32 retcode = 11;
+}

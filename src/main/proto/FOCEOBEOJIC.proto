@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message FOCEOBEOJIC {
+  repeated uint32 PKPOANGEFHC = 3;
+  uint32 GPKGFADLOMA = 4;
+}

@@ -1,7 +1,7 @@
 package emu.grasscutter.game.beyond;
 
 import emu.grasscutter.Grasscutter;
-import emu.grasscutter.net.proto.BeyondGachaInfo._BeyondGachaInfo;
+import emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp.BeyondGachaInfoEntry;
 import emu.grasscutter.net.proto.BeyondGachaTypeStateOuterClass.BeyondGachaTypeState;
 import emu.grasscutter.net.proto.GetBeyondGachaInfoRsp._GetBeyondGachaInfoRsp;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
@@ -15,12 +15,12 @@ public final class BeyondGachaCatalog {
 
     public static final int STANDARD = 1000;
     public static final int COSTUME = 2000;
-    public static final int VERIFY_CODE = 7201;
+    public static final int VERIFY_CODE = 7301;
 
     private static final class Banners {
-        static final List<_BeyondGachaInfo> DATA = load();
+        static final List<BeyondGachaInfoEntry> DATA = load();
 
-        private static List<_BeyondGachaInfo> load() {
+        private static List<BeyondGachaInfoEntry> load() {
             try {
                 var base =
                         BeyondItemCatalog.table("BeyondGachaBaseExcelConfigData.json")
@@ -28,7 +28,7 @@ public final class BeyondGachaCatalog {
                                 .getAsJsonObject();
                 int standardTicket = base.getAsJsonArray("GFMFCKMNALG").get(0).getAsInt();
                 int costumeTicket = base.getAsJsonArray("GEAMDNNJHEK").get(0).getAsInt();
-                var result = new ArrayList<_BeyondGachaInfo>();
+                var result = new ArrayList<BeyondGachaInfoEntry>();
                 for (var element :
                         BeyondItemCatalog.table("BeyondGachaPreviewExcelConfigData.json")) {
                     var row = element.getAsJsonObject();
@@ -41,18 +41,18 @@ public final class BeyondGachaCatalog {
                                             .suits()
                                             .containsKey(row.get("suitId").getAsInt()))) continue;
                     result.add(
-                            _BeyondGachaInfo.newBuilder()
+                            BeyondGachaInfoEntry.newBuilder()
                                     .setScheduleId(previewId)
                                     .setBeyondGachaType(standard ? STANDARD : COSTUME)
-                                    // Native JDCCOKNJJLD looks this field up in the preview table.
-                                    .setNPGMIFEJBGC(previewId)
+                                    // Use the preview table key for the client banner.
+                                    .setPreviewId(previewId)
                                     .setBeginTime(1577836800)
                                     .setEndTime(Integer.MAX_VALUE)
                                     .setCostItemId(standard ? standardTicket : costumeTicket)
-                                    .setMPAKKMCJCFM(1)
+                                    .setCostItemNum(1)
                                     .build());
                 }
-                result.sort(java.util.Comparator.comparingInt(_BeyondGachaInfo::getScheduleId));
+                result.sort(java.util.Comparator.comparingInt(BeyondGachaInfoEntry::getScheduleId));
                 return List.copyOf(result);
             } catch (IOException | RuntimeException error) {
                 Grasscutter.getLogger().error("Cannot load Beyond banner previews", error);
@@ -61,7 +61,7 @@ public final class BeyondGachaCatalog {
         }
     }
 
-    public static List<_BeyondGachaInfo> banners() {
+    public static List<BeyondGachaInfoEntry> banners() {
         return Banners.DATA;
     }
 

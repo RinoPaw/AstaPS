@@ -31,22 +31,10 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_level_open = 3;</code>
-     * @return The isLevelOpen.
-     */
-    boolean getIsLevelOpen();
-
-    /**
      * <code>uint32 level_id = 1;</code>
      * @return The levelId.
      */
     int getLevelId();
-
-    /**
-     * <code>uint32 EFFLFFBKDAC = 20000;</code>
-     * @return The eFFLFFBKDAC.
-     */
-    int getEFFLFFBKDAC();
 
     /**
      * <code>uint32 best_cost_time = 2;</code>
@@ -55,16 +43,28 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
     int getBestCostTime();
 
     /**
-     * <code>uint32 AAAJFEBICMG = 20001;</code>
-     * @return The aAAJFEBICMG.
+     * <code>bool is_level_open = 3;</code>
+     * @return The isLevelOpen.
      */
-    int getAAAJFEBICMG();
+    boolean getIsLevelOpen();
 
     /**
-     * <code>uint32 GGADAHHNPNB = 20002;</code>
-     * @return The gGADAHHNPNB.
+     * <code>uint32 PKDFCGIHDAM = 4;</code>
+     * @return The pKDFCGIHDAM.
      */
-    int getGGADAHHNPNB();
+    int getPKDFCGIHDAM();
+
+    /**
+     * <code>uint32 BNELIKKMPHF = 5;</code>
+     * @return The bNELIKKMPHF.
+     */
+    int getBNELIKKMPHF();
+
+    /**
+     * <code>uint32 NFGOCNGMILE = 6;</code>
+     * @return The nFGOCNGMILE.
+     */
+    int getNFGOCNGMILE();
   }
   /**
    * Protobuf type {@code EffigyChallengeV2LevelData}
@@ -108,17 +108,6 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
               emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.class, emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.Builder.class);
     }
 
-    public static final int IS_LEVEL_OPEN_FIELD_NUMBER = 3;
-    private boolean isLevelOpen_ = false;
-    /**
-     * <code>bool is_level_open = 3;</code>
-     * @return The isLevelOpen.
-     */
-    @java.lang.Override
-    public boolean getIsLevelOpen() {
-      return isLevelOpen_;
-    }
-
     public static final int LEVEL_ID_FIELD_NUMBER = 1;
     private int levelId_ = 0;
     /**
@@ -128,17 +117,6 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
     @java.lang.Override
     public int getLevelId() {
       return levelId_;
-    }
-
-    public static final int EFFLFFBKDAC_FIELD_NUMBER = 20000;
-    private int eFFLFFBKDAC_ = 0;
-    /**
-     * <code>uint32 EFFLFFBKDAC = 20000;</code>
-     * @return The eFFLFFBKDAC.
-     */
-    @java.lang.Override
-    public int getEFFLFFBKDAC() {
-      return eFFLFFBKDAC_;
     }
 
     public static final int BEST_COST_TIME_FIELD_NUMBER = 2;
@@ -152,26 +130,48 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       return bestCostTime_;
     }
 
-    public static final int AAAJFEBICMG_FIELD_NUMBER = 20001;
-    private int aAAJFEBICMG_ = 0;
+    public static final int IS_LEVEL_OPEN_FIELD_NUMBER = 3;
+    private boolean isLevelOpen_ = false;
     /**
-     * <code>uint32 AAAJFEBICMG = 20001;</code>
-     * @return The aAAJFEBICMG.
+     * <code>bool is_level_open = 3;</code>
+     * @return The isLevelOpen.
      */
     @java.lang.Override
-    public int getAAAJFEBICMG() {
-      return aAAJFEBICMG_;
+    public boolean getIsLevelOpen() {
+      return isLevelOpen_;
     }
 
-    public static final int GGADAHHNPNB_FIELD_NUMBER = 20002;
-    private int gGADAHHNPNB_ = 0;
+    public static final int PKDFCGIHDAM_FIELD_NUMBER = 4;
+    private int pKDFCGIHDAM_ = 0;
     /**
-     * <code>uint32 GGADAHHNPNB = 20002;</code>
-     * @return The gGADAHHNPNB.
+     * <code>uint32 PKDFCGIHDAM = 4;</code>
+     * @return The pKDFCGIHDAM.
      */
     @java.lang.Override
-    public int getGGADAHHNPNB() {
-      return gGADAHHNPNB_;
+    public int getPKDFCGIHDAM() {
+      return pKDFCGIHDAM_;
+    }
+
+    public static final int BNELIKKMPHF_FIELD_NUMBER = 5;
+    private int bNELIKKMPHF_ = 0;
+    /**
+     * <code>uint32 BNELIKKMPHF = 5;</code>
+     * @return The bNELIKKMPHF.
+     */
+    @java.lang.Override
+    public int getBNELIKKMPHF() {
+      return bNELIKKMPHF_;
+    }
+
+    public static final int NFGOCNGMILE_FIELD_NUMBER = 6;
+    private int nFGOCNGMILE_ = 0;
+    /**
+     * <code>uint32 NFGOCNGMILE = 6;</code>
+     * @return The nFGOCNGMILE.
+     */
+    @java.lang.Override
+    public int getNFGOCNGMILE() {
+      return nFGOCNGMILE_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -197,14 +197,14 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       if (isLevelOpen_ != false) {
         output.writeBool(3, isLevelOpen_);
       }
-      if (eFFLFFBKDAC_ != 0) {
-        output.writeUInt32(20000, eFFLFFBKDAC_);
+      if (pKDFCGIHDAM_ != 0) {
+        output.writeUInt32(4, pKDFCGIHDAM_);
       }
-      if (aAAJFEBICMG_ != 0) {
-        output.writeUInt32(20001, aAAJFEBICMG_);
+      if (bNELIKKMPHF_ != 0) {
+        output.writeUInt32(5, bNELIKKMPHF_);
       }
-      if (gGADAHHNPNB_ != 0) {
-        output.writeUInt32(20002, gGADAHHNPNB_);
+      if (nFGOCNGMILE_ != 0) {
+        output.writeUInt32(6, nFGOCNGMILE_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -222,17 +222,17 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isLevelOpen_);
       }
-      if (eFFLFFBKDAC_ != 0) {
+      if (pKDFCGIHDAM_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, eFFLFFBKDAC_);
+          .computeUInt32Size(4, pKDFCGIHDAM_);
       }
-      if (aAAJFEBICMG_ != 0) {
+      if (bNELIKKMPHF_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, aAAJFEBICMG_);
+          .computeUInt32Size(5, bNELIKKMPHF_);
       }
-      if (gGADAHHNPNB_ != 0) {
+      if (nFGOCNGMILE_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, gGADAHHNPNB_);
+          .computeUInt32Size(6, nFGOCNGMILE_);
       }
       return size;
     }
@@ -258,18 +258,18 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData other = (emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData) obj;
 
-      if (getIsLevelOpen()
-          != other.getIsLevelOpen()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getEFFLFFBKDAC()
-          != other.getEFFLFFBKDAC()) return false;
       if (getBestCostTime()
           != other.getBestCostTime()) return false;
-      if (getAAAJFEBICMG()
-          != other.getAAAJFEBICMG()) return false;
-      if (getGGADAHHNPNB()
-          != other.getGGADAHHNPNB()) return false;
+      if (getIsLevelOpen()
+          != other.getIsLevelOpen()) return false;
+      if (getPKDFCGIHDAM()
+          != other.getPKDFCGIHDAM()) return false;
+      if (getBNELIKKMPHF()
+          != other.getBNELIKKMPHF()) return false;
+      if (getNFGOCNGMILE()
+          != other.getNFGOCNGMILE()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,19 +281,19 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + BEST_COST_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getBestCostTime();
       hash = (37 * hash) + IS_LEVEL_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsLevelOpen());
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + EFFLFFBKDAC_FIELD_NUMBER;
-      hash = (53 * hash) + getEFFLFFBKDAC();
-      hash = (37 * hash) + BEST_COST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getBestCostTime();
-      hash = (37 * hash) + AAAJFEBICMG_FIELD_NUMBER;
-      hash = (53 * hash) + getAAAJFEBICMG();
-      hash = (37 * hash) + GGADAHHNPNB_FIELD_NUMBER;
-      hash = (53 * hash) + getGGADAHHNPNB();
+      hash = (37 * hash) + PKDFCGIHDAM_FIELD_NUMBER;
+      hash = (53 * hash) + getPKDFCGIHDAM();
+      hash = (37 * hash) + BNELIKKMPHF_FIELD_NUMBER;
+      hash = (53 * hash) + getBNELIKKMPHF();
+      hash = (37 * hash) + NFGOCNGMILE_FIELD_NUMBER;
+      hash = (53 * hash) + getNFGOCNGMILE();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -425,12 +425,12 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isLevelOpen_ = false;
         levelId_ = 0;
-        eFFLFFBKDAC_ = 0;
         bestCostTime_ = 0;
-        aAAJFEBICMG_ = 0;
-        gGADAHHNPNB_ = 0;
+        isLevelOpen_ = false;
+        pKDFCGIHDAM_ = 0;
+        bNELIKKMPHF_ = 0;
+        nFGOCNGMILE_ = 0;
         return this;
       }
 
@@ -465,22 +465,22 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isLevelOpen_ = isLevelOpen_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.levelId_ = levelId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.eFFLFFBKDAC_ = eFFLFFBKDAC_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.bestCostTime_ = bestCostTime_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isLevelOpen_ = isLevelOpen_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.pKDFCGIHDAM_ = pKDFCGIHDAM_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.aAAJFEBICMG_ = aAAJFEBICMG_;
+          result.bNELIKKMPHF_ = bNELIKKMPHF_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.gGADAHHNPNB_ = gGADAHHNPNB_;
+          result.nFGOCNGMILE_ = nFGOCNGMILE_;
         }
       }
 
@@ -496,23 +496,23 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData other) {
         if (other == emu.grasscutter.net.proto.EffigyChallengeV2LevelDataOuterClass.EffigyChallengeV2LevelData.getDefaultInstance()) return this;
-        if (other.getIsLevelOpen() != false) {
-          setIsLevelOpen(other.getIsLevelOpen());
-        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
-        }
-        if (other.getEFFLFFBKDAC() != 0) {
-          setEFFLFFBKDAC(other.getEFFLFFBKDAC());
         }
         if (other.getBestCostTime() != 0) {
           setBestCostTime(other.getBestCostTime());
         }
-        if (other.getAAAJFEBICMG() != 0) {
-          setAAAJFEBICMG(other.getAAAJFEBICMG());
+        if (other.getIsLevelOpen() != false) {
+          setIsLevelOpen(other.getIsLevelOpen());
         }
-        if (other.getGGADAHHNPNB() != 0) {
-          setGGADAHHNPNB(other.getGGADAHHNPNB());
+        if (other.getPKDFCGIHDAM() != 0) {
+          setPKDFCGIHDAM(other.getPKDFCGIHDAM());
+        }
+        if (other.getBNELIKKMPHF() != 0) {
+          setBNELIKKMPHF(other.getBNELIKKMPHF());
+        }
+        if (other.getNFGOCNGMILE() != 0) {
+          setNFGOCNGMILE(other.getNFGOCNGMILE());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -540,34 +540,34 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 bestCostTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isLevelOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 24
-              case 160000: {
-                eFFLFFBKDAC_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
-              case 160008: {
-                aAAJFEBICMG_ = input.readUInt32();
+              } // case 24
+              case 32: {
+                pKDFCGIHDAM_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                bNELIKKMPHF_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160008
-              case 160016: {
-                gGADAHHNPNB_ = input.readUInt32();
+              } // case 40
+              case 48: {
+                nFGOCNGMILE_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160016
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -584,38 +584,6 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
         return this;
       }
       private int bitField0_;
-
-      private boolean isLevelOpen_ ;
-      /**
-       * <code>bool is_level_open = 3;</code>
-       * @return The isLevelOpen.
-       */
-      @java.lang.Override
-      public boolean getIsLevelOpen() {
-        return isLevelOpen_;
-      }
-      /**
-       * <code>bool is_level_open = 3;</code>
-       * @param value The isLevelOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsLevelOpen(boolean value) {
-
-        isLevelOpen_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_level_open = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsLevelOpen() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isLevelOpen_ = false;
-        onChanged();
-        return this;
-      }
 
       private int levelId_ ;
       /**
@@ -634,7 +602,7 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -643,40 +611,8 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int eFFLFFBKDAC_ ;
-      /**
-       * <code>uint32 EFFLFFBKDAC = 20000;</code>
-       * @return The eFFLFFBKDAC.
-       */
-      @java.lang.Override
-      public int getEFFLFFBKDAC() {
-        return eFFLFFBKDAC_;
-      }
-      /**
-       * <code>uint32 EFFLFFBKDAC = 20000;</code>
-       * @param value The eFFLFFBKDAC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEFFLFFBKDAC(int value) {
-
-        eFFLFFBKDAC_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 EFFLFFBKDAC = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEFFLFFBKDAC() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        eFFLFFBKDAC_ = 0;
         onChanged();
         return this;
       }
@@ -698,7 +634,7 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       public Builder setBestCostTime(int value) {
 
         bestCostTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -707,72 +643,136 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearBestCostTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000002);
         bestCostTime_ = 0;
         onChanged();
         return this;
       }
 
-      private int aAAJFEBICMG_ ;
+      private boolean isLevelOpen_ ;
       /**
-       * <code>uint32 AAAJFEBICMG = 20001;</code>
-       * @return The aAAJFEBICMG.
+       * <code>bool is_level_open = 3;</code>
+       * @return The isLevelOpen.
        */
       @java.lang.Override
-      public int getAAAJFEBICMG() {
-        return aAAJFEBICMG_;
+      public boolean getIsLevelOpen() {
+        return isLevelOpen_;
       }
       /**
-       * <code>uint32 AAAJFEBICMG = 20001;</code>
-       * @param value The aAAJFEBICMG to set.
+       * <code>bool is_level_open = 3;</code>
+       * @param value The isLevelOpen to set.
        * @return This builder for chaining.
        */
-      public Builder setAAAJFEBICMG(int value) {
+      public Builder setIsLevelOpen(boolean value) {
 
-        aAAJFEBICMG_ = value;
+        isLevelOpen_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_level_open = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsLevelOpen() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isLevelOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int pKDFCGIHDAM_ ;
+      /**
+       * <code>uint32 PKDFCGIHDAM = 4;</code>
+       * @return The pKDFCGIHDAM.
+       */
+      @java.lang.Override
+      public int getPKDFCGIHDAM() {
+        return pKDFCGIHDAM_;
+      }
+      /**
+       * <code>uint32 PKDFCGIHDAM = 4;</code>
+       * @param value The pKDFCGIHDAM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPKDFCGIHDAM(int value) {
+
+        pKDFCGIHDAM_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 PKDFCGIHDAM = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPKDFCGIHDAM() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        pKDFCGIHDAM_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int bNELIKKMPHF_ ;
+      /**
+       * <code>uint32 BNELIKKMPHF = 5;</code>
+       * @return The bNELIKKMPHF.
+       */
+      @java.lang.Override
+      public int getBNELIKKMPHF() {
+        return bNELIKKMPHF_;
+      }
+      /**
+       * <code>uint32 BNELIKKMPHF = 5;</code>
+       * @param value The bNELIKKMPHF to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBNELIKKMPHF(int value) {
+
+        bNELIKKMPHF_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 AAAJFEBICMG = 20001;</code>
+       * <code>uint32 BNELIKKMPHF = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAAAJFEBICMG() {
+      public Builder clearBNELIKKMPHF() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        aAAJFEBICMG_ = 0;
+        bNELIKKMPHF_ = 0;
         onChanged();
         return this;
       }
 
-      private int gGADAHHNPNB_ ;
+      private int nFGOCNGMILE_ ;
       /**
-       * <code>uint32 GGADAHHNPNB = 20002;</code>
-       * @return The gGADAHHNPNB.
+       * <code>uint32 NFGOCNGMILE = 6;</code>
+       * @return The nFGOCNGMILE.
        */
       @java.lang.Override
-      public int getGGADAHHNPNB() {
-        return gGADAHHNPNB_;
+      public int getNFGOCNGMILE() {
+        return nFGOCNGMILE_;
       }
       /**
-       * <code>uint32 GGADAHHNPNB = 20002;</code>
-       * @param value The gGADAHHNPNB to set.
+       * <code>uint32 NFGOCNGMILE = 6;</code>
+       * @param value The nFGOCNGMILE to set.
        * @return This builder for chaining.
        */
-      public Builder setGGADAHHNPNB(int value) {
+      public Builder setNFGOCNGMILE(int value) {
 
-        gGADAHHNPNB_ = value;
+        nFGOCNGMILE_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 GGADAHHNPNB = 20002;</code>
+       * <code>uint32 NFGOCNGMILE = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGGADAHHNPNB() {
+      public Builder clearNFGOCNGMILE() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        gGADAHHNPNB_ = 0;
+        nFGOCNGMILE_ = 0;
         onChanged();
         return this;
       }
@@ -842,12 +842,13 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n EffigyChallengeV2LevelData.proto\"\242\001\n\032E" +
-      "ffigyChallengeV2LevelData\022\025\n\ris_level_op" +
-      "en\030\003 \001(\010\022\020\n\010level_id\030\001 \001(\r\022\025\n\013EFFLFFBKDA" +
-      "C\030\240\234\001 \001(\r\022\026\n\016best_cost_time\030\002 \001(\r\022\025\n\013AAA" +
-      "JFEBICMG\030\241\234\001 \001(\r\022\025\n\013GGADAHHNPNB\030\242\234\001 \001(\rB" +
-      "\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n EffigyChallengeV2LevelData.proto\"\234\001\n\032E" +
+      "ffigyChallengeV2LevelData\022\020\n\010level_id\030\001 " +
+      "\001(\r\022\026\n\016best_cost_time\030\002 \001(\r\022\025\n\ris_level_" +
+      "open\030\003 \001(\010\022\023\n\013PKDFCGIHDAM\030\004 \001(\r\022\023\n\013BNELI" +
+      "KKMPHF\030\005 \001(\r\022\023\n\013NFGOCNGMILE\030\006 \001(\rBA\n\031emu" +
+      ".grasscutter.net.protoB$EffigyChallengeV" +
+      "2LevelDataOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -858,7 +859,7 @@ public final class EffigyChallengeV2LevelDataOuterClass extends com.google.proto
     internal_static_EffigyChallengeV2LevelData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EffigyChallengeV2LevelData_descriptor,
-        new java.lang.String[] { "IsLevelOpen", "LevelId", "EFFLFFBKDAC", "BestCostTime", "AAAJFEBICMG", "GGADAHHNPNB", });
+        new java.lang.String[] { "LevelId", "BestCostTime", "IsLevelOpen", "PKDFCGIHDAM", "BNELIKKMPHF", "NFGOCNGMILE", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

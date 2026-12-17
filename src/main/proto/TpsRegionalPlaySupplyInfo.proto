@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message TpsRegionalPlaySupplyInfo {
+  uint32 item_id = 7;
+  uint32 CKPBKILCNOJ = 10;
+}

@@ -31,16 +31,16 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level = 2;</code>
-     * @return The level.
-     */
-    int getLevel();
-
-    /**
      * <code>uint32 id = 1;</code>
      * @return The id.
      */
     int getId();
+
+    /**
+     * <code>uint32 level = 2;</code>
+     * @return The level.
+     */
+    int getLevel();
   }
   /**
    * Protobuf type {@code RoguelikeShikigamiRecord}
@@ -84,17 +84,6 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord.class, emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord.Builder.class);
     }
 
-    public static final int LEVEL_FIELD_NUMBER = 2;
-    private int level_ = 0;
-    /**
-     * <code>uint32 level = 2;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      return level_;
-    }
-
     public static final int ID_FIELD_NUMBER = 1;
     private int id_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
     @java.lang.Override
     public int getId() {
       return id_;
+    }
+
+    public static final int LEVEL_FIELD_NUMBER = 2;
+    private int level_ = 0;
+    /**
+     * <code>uint32 level = 2;</code>
+     * @return The level.
+     */
+    @java.lang.Override
+    public int getLevel() {
+      return level_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord other = (emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord) obj;
 
-      if (getLevel()
-          != other.getLevel()) return false;
       if (getId()
           != other.getId()) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
       hash = (37 * hash) + ID_FIELD_NUMBER;
       hash = (53 * hash) + getId();
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        level_ = 0;
         id_ = 0;
+        level_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
       private void buildPartial0(emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.level_ = level_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.id_ = id_;
+          result.level_ = level_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord other) {
         if (other == emu.grasscutter.net.proto.RoguelikeShikigamiRecordOuterClass.RoguelikeShikigamiRecord.getDefaultInstance()) return this;
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
-        }
         if (other.getId() != 0) {
           setId(other.getId());
+        }
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
                 break;
               case 8: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 level_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private int level_ ;
-      /**
-       * <code>uint32 level = 2;</code>
-       * @return The level.
-       */
-      @java.lang.Override
-      public int getLevel() {
-        return level_;
-      }
-      /**
-       * <code>uint32 level = 2;</code>
-       * @param value The level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevel(int value) {
-
-        level_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevel() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        level_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int id_ ;
       /**
        * <code>uint32 id = 1;</code>
@@ -473,7 +441,7 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
       public Builder setId(int value) {
 
         id_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
        * @return This builder for chaining.
        */
       public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         id_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int level_ ;
+      /**
+       * <code>uint32 level = 2;</code>
+       * @return The level.
+       */
+      @java.lang.Override
+      public int getLevel() {
+        return level_;
+      }
+      /**
+       * <code>uint32 level = 2;</code>
+       * @param value The level to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevel(int value) {
+
+        level_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevel() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        level_ = 0;
         onChanged();
         return this;
       }
@@ -554,8 +554,8 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036RoguelikeShikigamiRecord.proto\"5\n\030Rogu" +
-      "elikeShikigamiRecord\022\r\n\005level\030\002 \001(\r\022\n\n\002i" +
-      "d\030\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "elikeShikigamiRecord\022\n\n\002id\030\001 \001(\r\022\r\n\005leve" +
+      "l\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class RoguelikeShikigamiRecordOuterClass extends com.google.protobu
     internal_static_RoguelikeShikigamiRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RoguelikeShikigamiRecord_descriptor,
-        new java.lang.String[] { "Level", "Id", });
+        new java.lang.String[] { "Id", "Level", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -331,8 +331,6 @@ public class BattlePassManager extends BasePlayerDataManager {
 
     //
     public BattlePassSchedule getScheduleProto() {
-        // LunaGC/0be043a path: schedule 6700 + reward plans. The old inline 2700 proto had no
-        // reward-plan options, so the client showed an empty track and a ~3000-day timer.
         return SafeBattlePassSchedule.build(this);
     }
 

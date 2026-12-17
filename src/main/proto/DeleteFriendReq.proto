@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 6520
 message DeleteFriendReq {
-  uint32 target_uid = 11;
+  uint32 target_uid = 7;
 }

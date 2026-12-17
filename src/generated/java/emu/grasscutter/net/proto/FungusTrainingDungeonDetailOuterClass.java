@@ -31,12 +31,6 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 best_score = 3;</code>
-     * @return The bestScore.
-     */
-    int getBestScore();
-
-    /**
      * <code>uint32 dungeon_id = 1;</code>
      * @return The dungeonId.
      */
@@ -47,6 +41,12 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
      * @return The isOpen.
      */
     boolean getIsOpen();
+
+    /**
+     * <code>uint32 best_score = 3;</code>
+     * @return The bestScore.
+     */
+    int getBestScore();
   }
   /**
    * Protobuf type {@code FungusTrainingDungeonDetail}
@@ -90,17 +90,6 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
               emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.class, emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.Builder.class);
     }
 
-    public static final int BEST_SCORE_FIELD_NUMBER = 3;
-    private int bestScore_ = 0;
-    /**
-     * <code>uint32 best_score = 3;</code>
-     * @return The bestScore.
-     */
-    @java.lang.Override
-    public int getBestScore() {
-      return bestScore_;
-    }
-
     public static final int DUNGEON_ID_FIELD_NUMBER = 1;
     private int dungeonId_ = 0;
     /**
@@ -121,6 +110,17 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
     @java.lang.Override
     public boolean getIsOpen() {
       return isOpen_;
+    }
+
+    public static final int BEST_SCORE_FIELD_NUMBER = 3;
+    private int bestScore_ = 0;
+    /**
+     * <code>uint32 best_score = 3;</code>
+     * @return The bestScore.
+     */
+    @java.lang.Override
+    public int getBestScore() {
+      return bestScore_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
       }
       emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail other = (emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail) obj;
 
-      if (getBestScore()
-          != other.getBestScore()) return false;
       if (getDungeonId()
           != other.getDungeonId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (getBestScore()
+          != other.getBestScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getBestScore();
       hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDungeonId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getBestScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bestScore_ = 0;
         dungeonId_ = 0;
         isOpen_ = false;
+        bestScore_ = 0;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
       private void buildPartial0(emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bestScore_ = bestScore_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.dungeonId_ = dungeonId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.bestScore_ = bestScore_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail other) {
         if (other == emu.grasscutter.net.proto.FungusTrainingDungeonDetailOuterClass.FungusTrainingDungeonDetail.getDefaultInstance()) return this;
-        if (other.getBestScore() != 0) {
-          setBestScore(other.getBestScore());
-        }
         if (other.getDungeonId() != 0) {
           setDungeonId(other.getDungeonId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
+        }
+        if (other.getBestScore() != 0) {
+          setBestScore(other.getBestScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,17 +435,17 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
                 break;
               case 8: {
                 dungeonId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 bestScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,38 +465,6 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
       }
       private int bitField0_;
 
-      private int bestScore_ ;
-      /**
-       * <code>uint32 best_score = 3;</code>
-       * @return The bestScore.
-       */
-      @java.lang.Override
-      public int getBestScore() {
-        return bestScore_;
-      }
-      /**
-       * <code>uint32 best_score = 3;</code>
-       * @param value The bestScore to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBestScore(int value) {
-
-        bestScore_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 best_score = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBestScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        bestScore_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int dungeonId_ ;
       /**
        * <code>uint32 dungeon_id = 1;</code>
@@ -514,7 +482,7 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
       public Builder setDungeonId(int value) {
 
         dungeonId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,7 +491,7 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearDungeonId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         dungeonId_ = 0;
         onChanged();
         return this;
@@ -546,7 +514,7 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -555,8 +523,40 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int bestScore_ ;
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @return The bestScore.
+       */
+      @java.lang.Override
+      public int getBestScore() {
+        return bestScore_;
+      }
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @param value The bestScore to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBestScore(int value) {
+
+        bestScore_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 best_score = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBestScore() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        bestScore_ = 0;
         onChanged();
         return this;
       }
@@ -627,9 +627,9 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
   static {
     java.lang.String[] descriptorData = {
       "\n!FungusTrainingDungeonDetail.proto\"V\n\033F" +
-      "ungusTrainingDungeonDetail\022\022\n\nbest_score" +
-      "\030\003 \001(\r\022\022\n\ndungeon_id\030\001 \001(\r\022\017\n\007is_open\030\002 " +
-      "\001(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "ungusTrainingDungeonDetail\022\022\n\ndungeon_id" +
+      "\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\022\n\nbest_score\030\003 " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -640,7 +640,7 @@ public final class FungusTrainingDungeonDetailOuterClass extends com.google.prot
     internal_static_FungusTrainingDungeonDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FungusTrainingDungeonDetail_descriptor,
-        new java.lang.String[] { "BestScore", "DungeonId", "IsOpen", });
+        new java.lang.String[] { "DungeonId", "IsOpen", "BestScore", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

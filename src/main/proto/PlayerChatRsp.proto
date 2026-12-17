@@ -2,9 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "Retcode.proto";
-
+// CmdId: 1856
 message PlayerChatRsp {
-  uint32 chat_forbidden_endtime = 7;
-  int32 retcode = 6;
+  int32 retcode = 12;
+  uint32 chat_forbidden_endtime = 13;
 }

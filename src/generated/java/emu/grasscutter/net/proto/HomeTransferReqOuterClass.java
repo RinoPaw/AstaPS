@@ -31,24 +31,28 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool _is_transfer_to_main_house_point = 2;</code>
+     * <code>uint32 guid = 7;</code>
+     * @return The guid.
+     */
+    int getGuid();
+
+    /**
+     * <code>bool _is_transfer_to_main_house_point = 8;</code>
      * @return The isTransferToMainHousePoint.
      */
     boolean getIsTransferToMainHousePoint();
 
     /**
-     * <code>bool is_transfer_to_safe_point = 9;</code>
+     * <code>bool is_transfer_to_safe_point = 14;</code>
      * @return The isTransferToSafePoint.
      */
     boolean getIsTransferToSafePoint();
-
-    /**
-     * <code>uint32 guid = 11;</code>
-     * @return The guid.
-     */
-    int getGuid();
   }
   /**
+   * <pre>
+   * CmdId: 3587
+   * </pre>
+   *
    * Protobuf type {@code HomeTransferReq}
    */
   public static final class HomeTransferReq extends
@@ -90,10 +94,21 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.HomeTransferReqOuterClass.HomeTransferReq.class, emu.grasscutter.net.proto.HomeTransferReqOuterClass.HomeTransferReq.Builder.class);
     }
 
-    public static final int _IS_TRANSFER_TO_MAIN_HOUSE_POINT_FIELD_NUMBER = 2;
+    public static final int GUID_FIELD_NUMBER = 7;
+    private int guid_ = 0;
+    /**
+     * <code>uint32 guid = 7;</code>
+     * @return The guid.
+     */
+    @java.lang.Override
+    public int getGuid() {
+      return guid_;
+    }
+
+    public static final int _IS_TRANSFER_TO_MAIN_HOUSE_POINT_FIELD_NUMBER = 8;
     private boolean IsTransferToMainHousePoint_ = false;
     /**
-     * <code>bool _is_transfer_to_main_house_point = 2;</code>
+     * <code>bool _is_transfer_to_main_house_point = 8;</code>
      * @return The isTransferToMainHousePoint.
      */
     @java.lang.Override
@@ -101,26 +116,15 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
       return IsTransferToMainHousePoint_;
     }
 
-    public static final int IS_TRANSFER_TO_SAFE_POINT_FIELD_NUMBER = 9;
+    public static final int IS_TRANSFER_TO_SAFE_POINT_FIELD_NUMBER = 14;
     private boolean isTransferToSafePoint_ = false;
     /**
-     * <code>bool is_transfer_to_safe_point = 9;</code>
+     * <code>bool is_transfer_to_safe_point = 14;</code>
      * @return The isTransferToSafePoint.
      */
     @java.lang.Override
     public boolean getIsTransferToSafePoint() {
       return isTransferToSafePoint_;
-    }
-
-    public static final int GUID_FIELD_NUMBER = 11;
-    private int guid_ = 0;
-    /**
-     * <code>uint32 guid = 11;</code>
-     * @return The guid.
-     */
-    @java.lang.Override
-    public int getGuid() {
-      return guid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (guid_ != 0) {
+        output.writeUInt32(7, guid_);
+      }
       if (IsTransferToMainHousePoint_ != false) {
-        output.writeBool(2, IsTransferToMainHousePoint_);
+        output.writeBool(8, IsTransferToMainHousePoint_);
       }
       if (isTransferToSafePoint_ != false) {
-        output.writeBool(9, isTransferToSafePoint_);
-      }
-      if (guid_ != 0) {
-        output.writeUInt32(11, guid_);
+        output.writeBool(14, isTransferToSafePoint_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (guid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, guid_);
+      }
       if (IsTransferToMainHousePoint_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, IsTransferToMainHousePoint_);
+          .computeBoolSize(8, IsTransferToMainHousePoint_);
       }
       if (isTransferToSafePoint_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isTransferToSafePoint_);
-      }
-      if (guid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, guid_);
+          .computeBoolSize(14, isTransferToSafePoint_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.HomeTransferReqOuterClass.HomeTransferReq other = (emu.grasscutter.net.proto.HomeTransferReqOuterClass.HomeTransferReq) obj;
 
+      if (getGuid()
+          != other.getGuid()) return false;
       if (getIsTransferToMainHousePoint()
           != other.getIsTransferToMainHousePoint()) return false;
       if (getIsTransferToSafePoint()
           != other.getIsTransferToSafePoint()) return false;
-      if (getGuid()
-          != other.getGuid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,14 +207,14 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + GUID_FIELD_NUMBER;
+      hash = (53 * hash) + getGuid();
       hash = (37 * hash) + _IS_TRANSFER_TO_MAIN_HOUSE_POINT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsTransferToMainHousePoint());
       hash = (37 * hash) + IS_TRANSFER_TO_SAFE_POINT_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsTransferToSafePoint());
-      hash = (37 * hash) + GUID_FIELD_NUMBER;
-      hash = (53 * hash) + getGuid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -309,6 +313,10 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3587
+     * </pre>
+     *
      * Protobuf type {@code HomeTransferReq}
      */
     public static final class Builder extends
@@ -342,9 +350,9 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        guid_ = 0;
         IsTransferToMainHousePoint_ = false;
         isTransferToSafePoint_ = false;
-        guid_ = 0;
         return this;
       }
 
@@ -379,13 +387,13 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.HomeTransferReqOuterClass.HomeTransferReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.IsTransferToMainHousePoint_ = IsTransferToMainHousePoint_;
+          result.guid_ = guid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isTransferToSafePoint_ = isTransferToSafePoint_;
+          result.IsTransferToMainHousePoint_ = IsTransferToMainHousePoint_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.guid_ = guid_;
+          result.isTransferToSafePoint_ = isTransferToSafePoint_;
         }
       }
 
@@ -401,14 +409,14 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HomeTransferReqOuterClass.HomeTransferReq other) {
         if (other == emu.grasscutter.net.proto.HomeTransferReqOuterClass.HomeTransferReq.getDefaultInstance()) return this;
+        if (other.getGuid() != 0) {
+          setGuid(other.getGuid());
+        }
         if (other.getIsTransferToMainHousePoint() != false) {
           setIsTransferToMainHousePoint(other.getIsTransferToMainHousePoint());
         }
         if (other.getIsTransferToSafePoint() != false) {
           setIsTransferToSafePoint(other.getIsTransferToSafePoint());
-        }
-        if (other.getGuid() != 0) {
-          setGuid(other.getGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,21 +442,21 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 16: {
-                IsTransferToMainHousePoint_ = input.readBool();
+              case 56: {
+                guid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 72: {
-                isTransferToSafePoint_ = input.readBool();
+              } // case 56
+              case 64: {
+                IsTransferToMainHousePoint_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 88: {
-                guid_ = input.readUInt32();
+              } // case 64
+              case 112: {
+                isTransferToSafePoint_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,73 +474,9 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private boolean IsTransferToMainHousePoint_ ;
-      /**
-       * <code>bool _is_transfer_to_main_house_point = 2;</code>
-       * @return The isTransferToMainHousePoint.
-       */
-      @java.lang.Override
-      public boolean getIsTransferToMainHousePoint() {
-        return IsTransferToMainHousePoint_;
-      }
-      /**
-       * <code>bool _is_transfer_to_main_house_point = 2;</code>
-       * @param value The isTransferToMainHousePoint to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsTransferToMainHousePoint(boolean value) {
-
-        IsTransferToMainHousePoint_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool _is_transfer_to_main_house_point = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsTransferToMainHousePoint() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        IsTransferToMainHousePoint_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isTransferToSafePoint_ ;
-      /**
-       * <code>bool is_transfer_to_safe_point = 9;</code>
-       * @return The isTransferToSafePoint.
-       */
-      @java.lang.Override
-      public boolean getIsTransferToSafePoint() {
-        return isTransferToSafePoint_;
-      }
-      /**
-       * <code>bool is_transfer_to_safe_point = 9;</code>
-       * @param value The isTransferToSafePoint to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsTransferToSafePoint(boolean value) {
-
-        isTransferToSafePoint_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_transfer_to_safe_point = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsTransferToSafePoint() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isTransferToSafePoint_ = false;
-        onChanged();
-        return this;
-      }
-
       private int guid_ ;
       /**
-       * <code>uint32 guid = 11;</code>
+       * <code>uint32 guid = 7;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -540,24 +484,88 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
         return guid_;
       }
       /**
-       * <code>uint32 guid = 11;</code>
+       * <code>uint32 guid = 7;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
       public Builder setGuid(int value) {
 
         guid_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 guid = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGuid() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        guid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean IsTransferToMainHousePoint_ ;
+      /**
+       * <code>bool _is_transfer_to_main_house_point = 8;</code>
+       * @return The isTransferToMainHousePoint.
+       */
+      @java.lang.Override
+      public boolean getIsTransferToMainHousePoint() {
+        return IsTransferToMainHousePoint_;
+      }
+      /**
+       * <code>bool _is_transfer_to_main_house_point = 8;</code>
+       * @param value The isTransferToMainHousePoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsTransferToMainHousePoint(boolean value) {
+
+        IsTransferToMainHousePoint_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool _is_transfer_to_main_house_point = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsTransferToMainHousePoint() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        IsTransferToMainHousePoint_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isTransferToSafePoint_ ;
+      /**
+       * <code>bool is_transfer_to_safe_point = 14;</code>
+       * @return The isTransferToSafePoint.
+       */
+      @java.lang.Override
+      public boolean getIsTransferToSafePoint() {
+        return isTransferToSafePoint_;
+      }
+      /**
+       * <code>bool is_transfer_to_safe_point = 14;</code>
+       * @param value The isTransferToSafePoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsTransferToSafePoint(boolean value) {
+
+        isTransferToSafePoint_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 guid = 11;</code>
+       * <code>bool is_transfer_to_safe_point = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGuid() {
+      public Builder clearIsTransferToSafePoint() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        guid_ = 0;
+        isTransferToSafePoint_ = false;
         onChanged();
         return this;
       }
@@ -628,9 +636,9 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025HomeTransferReq.proto\"l\n\017HomeTransferR" +
-      "eq\022(\n _is_transfer_to_main_house_point\030\002" +
-      " \001(\010\022!\n\031is_transfer_to_safe_point\030\t \001(\010\022" +
-      "\014\n\004guid\030\013 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "eq\022\014\n\004guid\030\007 \001(\r\022(\n _is_transfer_to_main" +
+      "_house_point\030\010 \001(\010\022!\n\031is_transfer_to_saf" +
+      "e_point\030\016 \001(\010B\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -642,7 +650,7 @@ public final class HomeTransferReqOuterClass extends com.google.protobuf.Generat
     internal_static_HomeTransferReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HomeTransferReq_descriptor,
-        new java.lang.String[] { "IsTransferToMainHousePoint", "IsTransferToSafePoint", "Guid", });
+        new java.lang.String[] { "Guid", "IsTransferToMainHousePoint", "IsTransferToSafePoint", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,70 +31,70 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string BOMAJDALJLC = 20000;</code>
-     * @return The bOMAJDALJLC.
+     * <code>uint32 steer_type = 1;</code>
+     * @return The steerType.
      */
-    java.lang.String getBOMAJDALJLC();
+    int getSteerType();
+
     /**
-     * <code>string BOMAJDALJLC = 20000;</code>
-     * @return The bytes for bOMAJDALJLC.
+     * <code>string mount_point = 2;</code>
+     * @return The mountPoint.
+     */
+    java.lang.String getMountPoint();
+    /**
+     * <code>string mount_point = 2;</code>
+     * @return The bytes for mountPoint.
      */
     com.google.protobuf.ByteString
-        getBOMAJDALJLCBytes();
+        getMountPointBytes();
 
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-     * @return Whether the nNPNDCFIAMA field is set.
+     * <code>string custom_value_name = 3;</code>
+     * @return The customValueName.
      */
-    boolean hasNNPNDCFIAMA();
+    java.lang.String getCustomValueName();
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-     * @return The nNPNDCFIAMA.
-     */
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNNPNDCFIAMA();
-    /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-     */
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNNPNDCFIAMAOrBuilder();
-
-    /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-     * @return Whether the nGLCFKKJGFJ field is set.
-     */
-    boolean hasNGLCFKKJGFJ();
-    /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-     * @return The nGLCFKKJGFJ.
-     */
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNGLCFKKJGFJ();
-    /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-     */
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNGLCFKKJGFJOrBuilder();
-
-    /**
-     * <code>string LFCLEIDLEFP = 20003;</code>
-     * @return The lFCLEIDLEFP.
-     */
-    java.lang.String getLFCLEIDLEFP();
-    /**
-     * <code>string LFCLEIDLEFP = 20003;</code>
-     * @return The bytes for lFCLEIDLEFP.
+     * <code>string custom_value_name = 3;</code>
+     * @return The bytes for customValueName.
      */
     com.google.protobuf.ByteString
-        getLFCLEIDLEFPBytes();
+        getCustomValueNameBytes();
 
     /**
-     * <code>uint32 JAKFOIPNDLA = 20004;</code>
-     * @return The jAKFOIPNDLA.
+     * <code>.BeyondVector3Config offset_pos = 4;</code>
+     * @return Whether the offsetPos field is set.
      */
-    int getJAKFOIPNDLA();
+    boolean hasOffsetPos();
+    /**
+     * <code>.BeyondVector3Config offset_pos = 4;</code>
+     * @return The offsetPos.
+     */
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetPos();
+    /**
+     * <code>.BeyondVector3Config offset_pos = 4;</code>
+     */
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetPosOrBuilder();
 
     /**
-     * <code>float DIKFIFNKELO = 20005;</code>
-     * @return The dIKFIFNKELO.
+     * <code>.BeyondVector3Config offset_rot = 5;</code>
+     * @return Whether the offsetRot field is set.
      */
-    float getDIKFIFNKELO();
+    boolean hasOffsetRot();
+    /**
+     * <code>.BeyondVector3Config offset_rot = 5;</code>
+     * @return The offsetRot.
+     */
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetRot();
+    /**
+     * <code>.BeyondVector3Config offset_rot = 5;</code>
+     */
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetRotOrBuilder();
+
+    /**
+     * <code>float angular_velocity = 6;</code>
+     * @return The angularVelocity.
+     */
+    float getAngularVelocity();
   }
   /**
    * Protobuf type {@code _MonsterSteer}
@@ -118,8 +118,8 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _MonsterSteer() {
-      bOMAJDALJLC_ = "";
-      lFCLEIDLEFP_ = "";
+      mountPoint_ = "";
+      customValueName_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -141,156 +141,156 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int BOMAJDALJLC_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object bOMAJDALJLC_ = "";
+    public static final int STEER_TYPE_FIELD_NUMBER = 1;
+    private int steerType_ = 0;
     /**
-     * <code>string BOMAJDALJLC = 20000;</code>
-     * @return The bOMAJDALJLC.
+     * <code>uint32 steer_type = 1;</code>
+     * @return The steerType.
      */
     @java.lang.Override
-    public java.lang.String getBOMAJDALJLC() {
-      java.lang.Object ref = bOMAJDALJLC_;
+    public int getSteerType() {
+      return steerType_;
+    }
+
+    public static final int MOUNT_POINT_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object mountPoint_ = "";
+    /**
+     * <code>string mount_point = 2;</code>
+     * @return The mountPoint.
+     */
+    @java.lang.Override
+    public java.lang.String getMountPoint() {
+      java.lang.Object ref = mountPoint_;
       if (ref instanceof java.lang.String) {
         return (java.lang.String) ref;
       } else {
         com.google.protobuf.ByteString bs = 
             (com.google.protobuf.ByteString) ref;
         java.lang.String s = bs.toStringUtf8();
-        bOMAJDALJLC_ = s;
+        mountPoint_ = s;
         return s;
       }
     }
     /**
-     * <code>string BOMAJDALJLC = 20000;</code>
-     * @return The bytes for bOMAJDALJLC.
+     * <code>string mount_point = 2;</code>
+     * @return The bytes for mountPoint.
      */
     @java.lang.Override
     public com.google.protobuf.ByteString
-        getBOMAJDALJLCBytes() {
-      java.lang.Object ref = bOMAJDALJLC_;
+        getMountPointBytes() {
+      java.lang.Object ref = mountPoint_;
       if (ref instanceof java.lang.String) {
         com.google.protobuf.ByteString b = 
             com.google.protobuf.ByteString.copyFromUtf8(
                 (java.lang.String) ref);
-        bOMAJDALJLC_ = b;
+        mountPoint_ = b;
         return b;
       } else {
         return (com.google.protobuf.ByteString) ref;
       }
     }
 
-    public static final int NNPNDCFIAMA_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM nNPNDCFIAMA_;
+    public static final int CUSTOM_VALUE_NAME_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object customValueName_ = "";
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-     * @return Whether the nNPNDCFIAMA field is set.
+     * <code>string custom_value_name = 3;</code>
+     * @return The customValueName.
      */
     @java.lang.Override
-    public boolean hasNNPNDCFIAMA() {
+    public java.lang.String getCustomValueName() {
+      java.lang.Object ref = customValueName_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        customValueName_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string custom_value_name = 3;</code>
+     * @return The bytes for customValueName.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getCustomValueNameBytes() {
+      java.lang.Object ref = customValueName_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        customValueName_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int OFFSET_POS_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config offsetPos_;
+    /**
+     * <code>.BeyondVector3Config offset_pos = 4;</code>
+     * @return Whether the offsetPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasOffsetPos() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-     * @return The nNPNDCFIAMA.
+     * <code>.BeyondVector3Config offset_pos = 4;</code>
+     * @return The offsetPos.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNNPNDCFIAMA() {
-      return nNPNDCFIAMA_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nNPNDCFIAMA_;
+    public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetPos() {
+      return offsetPos_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetPos_;
     }
     /**
-     * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
+     * <code>.BeyondVector3Config offset_pos = 4;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNNPNDCFIAMAOrBuilder() {
-      return nNPNDCFIAMA_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nNPNDCFIAMA_;
+    public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetPosOrBuilder() {
+      return offsetPos_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetPos_;
     }
 
-    public static final int NGLCFKKJGFJ_FIELD_NUMBER = 20002;
-    private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM nGLCFKKJGFJ_;
+    public static final int OFFSET_ROT_FIELD_NUMBER = 5;
+    private emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config offsetRot_;
     /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-     * @return Whether the nGLCFKKJGFJ field is set.
+     * <code>.BeyondVector3Config offset_rot = 5;</code>
+     * @return Whether the offsetRot field is set.
      */
     @java.lang.Override
-    public boolean hasNGLCFKKJGFJ() {
+    public boolean hasOffsetRot() {
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-     * @return The nGLCFKKJGFJ.
+     * <code>.BeyondVector3Config offset_rot = 5;</code>
+     * @return The offsetRot.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNGLCFKKJGFJ() {
-      return nGLCFKKJGFJ_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nGLCFKKJGFJ_;
+    public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetRot() {
+      return offsetRot_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetRot_;
     }
     /**
-     * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
+     * <code>.BeyondVector3Config offset_rot = 5;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNGLCFKKJGFJOrBuilder() {
-      return nGLCFKKJGFJ_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nGLCFKKJGFJ_;
-    }
-
-    public static final int LFCLEIDLEFP_FIELD_NUMBER = 20003;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object lFCLEIDLEFP_ = "";
-    /**
-     * <code>string LFCLEIDLEFP = 20003;</code>
-     * @return The lFCLEIDLEFP.
-     */
-    @java.lang.Override
-    public java.lang.String getLFCLEIDLEFP() {
-      java.lang.Object ref = lFCLEIDLEFP_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        lFCLEIDLEFP_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string LFCLEIDLEFP = 20003;</code>
-     * @return The bytes for lFCLEIDLEFP.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLFCLEIDLEFPBytes() {
-      java.lang.Object ref = lFCLEIDLEFP_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        lFCLEIDLEFP_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
+    public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetRotOrBuilder() {
+      return offsetRot_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetRot_;
     }
 
-    public static final int JAKFOIPNDLA_FIELD_NUMBER = 20004;
-    private int jAKFOIPNDLA_ = 0;
+    public static final int ANGULAR_VELOCITY_FIELD_NUMBER = 6;
+    private float angularVelocity_ = 0F;
     /**
-     * <code>uint32 JAKFOIPNDLA = 20004;</code>
-     * @return The jAKFOIPNDLA.
+     * <code>float angular_velocity = 6;</code>
+     * @return The angularVelocity.
      */
     @java.lang.Override
-    public int getJAKFOIPNDLA() {
-      return jAKFOIPNDLA_;
-    }
-
-    public static final int DIKFIFNKELO_FIELD_NUMBER = 20005;
-    private float dIKFIFNKELO_ = 0F;
-    /**
-     * <code>float DIKFIFNKELO = 20005;</code>
-     * @return The dIKFIFNKELO.
-     */
-    @java.lang.Override
-    public float getDIKFIFNKELO() {
-      return dIKFIFNKELO_;
+    public float getAngularVelocity() {
+      return angularVelocity_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -307,49 +307,49 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bOMAJDALJLC_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 20000, bOMAJDALJLC_);
+      if (steerType_ != 0) {
+        output.writeUInt32(1, steerType_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(mountPoint_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 2, mountPoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(customValueName_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, customValueName_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20001, getNNPNDCFIAMA());
+        output.writeMessage(4, getOffsetPos());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(20002, getNGLCFKKJGFJ());
+        output.writeMessage(5, getOffsetRot());
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lFCLEIDLEFP_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 20003, lFCLEIDLEFP_);
-      }
-      if (jAKFOIPNDLA_ != 0) {
-        output.writeUInt32(20004, jAKFOIPNDLA_);
-      }
-      if (java.lang.Float.floatToRawIntBits(dIKFIFNKELO_) != 0) {
-        output.writeFloat(20005, dIKFIFNKELO_);
+      if (java.lang.Float.floatToRawIntBits(angularVelocity_) != 0) {
+        output.writeFloat(6, angularVelocity_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(bOMAJDALJLC_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(20000, bOMAJDALJLC_);
+      if (steerType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, steerType_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(mountPoint_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(2, mountPoint_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(customValueName_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, customValueName_);
       }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getNNPNDCFIAMA());
+          .computeMessageSize(4, getOffsetPos());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20002, getNGLCFKKJGFJ());
+          .computeMessageSize(5, getOffsetRot());
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lFCLEIDLEFP_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(20003, lFCLEIDLEFP_);
-      }
-      if (jAKFOIPNDLA_ != 0) {
+      if (java.lang.Float.floatToRawIntBits(angularVelocity_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, jAKFOIPNDLA_);
-      }
-      if (java.lang.Float.floatToRawIntBits(dIKFIFNKELO_) != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(20005, dIKFIFNKELO_);
+          .computeFloatSize(6, angularVelocity_);
       }
       return size;
     }
@@ -375,25 +375,25 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.MonsterSteer._MonsterSteer other = (emu.grasscutter.net.proto.MonsterSteer._MonsterSteer) obj;
 
-      if (!getBOMAJDALJLC()
-          .equals(other.getBOMAJDALJLC())) return false;
-      if (hasNNPNDCFIAMA() != other.hasNNPNDCFIAMA()) return false;
-      if (hasNNPNDCFIAMA()) {
-        if (!getNNPNDCFIAMA()
-            .equals(other.getNNPNDCFIAMA())) return false;
+      if (getSteerType()
+          != other.getSteerType()) return false;
+      if (!getMountPoint()
+          .equals(other.getMountPoint())) return false;
+      if (!getCustomValueName()
+          .equals(other.getCustomValueName())) return false;
+      if (hasOffsetPos() != other.hasOffsetPos()) return false;
+      if (hasOffsetPos()) {
+        if (!getOffsetPos()
+            .equals(other.getOffsetPos())) return false;
       }
-      if (hasNGLCFKKJGFJ() != other.hasNGLCFKKJGFJ()) return false;
-      if (hasNGLCFKKJGFJ()) {
-        if (!getNGLCFKKJGFJ()
-            .equals(other.getNGLCFKKJGFJ())) return false;
+      if (hasOffsetRot() != other.hasOffsetRot()) return false;
+      if (hasOffsetRot()) {
+        if (!getOffsetRot()
+            .equals(other.getOffsetRot())) return false;
       }
-      if (!getLFCLEIDLEFP()
-          .equals(other.getLFCLEIDLEFP())) return false;
-      if (getJAKFOIPNDLA()
-          != other.getJAKFOIPNDLA()) return false;
-      if (java.lang.Float.floatToIntBits(getDIKFIFNKELO())
+      if (java.lang.Float.floatToIntBits(getAngularVelocity())
           != java.lang.Float.floatToIntBits(
-              other.getDIKFIFNKELO())) return false;
+              other.getAngularVelocity())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -405,23 +405,23 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BOMAJDALJLC_FIELD_NUMBER;
-      hash = (53 * hash) + getBOMAJDALJLC().hashCode();
-      if (hasNNPNDCFIAMA()) {
-        hash = (37 * hash) + NNPNDCFIAMA_FIELD_NUMBER;
-        hash = (53 * hash) + getNNPNDCFIAMA().hashCode();
+      hash = (37 * hash) + STEER_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getSteerType();
+      hash = (37 * hash) + MOUNT_POINT_FIELD_NUMBER;
+      hash = (53 * hash) + getMountPoint().hashCode();
+      hash = (37 * hash) + CUSTOM_VALUE_NAME_FIELD_NUMBER;
+      hash = (53 * hash) + getCustomValueName().hashCode();
+      if (hasOffsetPos()) {
+        hash = (37 * hash) + OFFSET_POS_FIELD_NUMBER;
+        hash = (53 * hash) + getOffsetPos().hashCode();
       }
-      if (hasNGLCFKKJGFJ()) {
-        hash = (37 * hash) + NGLCFKKJGFJ_FIELD_NUMBER;
-        hash = (53 * hash) + getNGLCFKKJGFJ().hashCode();
+      if (hasOffsetRot()) {
+        hash = (37 * hash) + OFFSET_ROT_FIELD_NUMBER;
+        hash = (53 * hash) + getOffsetRot().hashCode();
       }
-      hash = (37 * hash) + LFCLEIDLEFP_FIELD_NUMBER;
-      hash = (53 * hash) + getLFCLEIDLEFP().hashCode();
-      hash = (37 * hash) + JAKFOIPNDLA_FIELD_NUMBER;
-      hash = (53 * hash) + getJAKFOIPNDLA();
-      hash = (37 * hash) + DIKFIFNKELO_FIELD_NUMBER;
+      hash = (37 * hash) + ANGULAR_VELOCITY_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getDIKFIFNKELO());
+          getAngularVelocity());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -552,28 +552,28 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetNNPNDCFIAMAFieldBuilder();
-          internalGetNGLCFKKJGFJFieldBuilder();
+          internalGetOffsetPosFieldBuilder();
+          internalGetOffsetRotFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bOMAJDALJLC_ = "";
-        nNPNDCFIAMA_ = null;
-        if (nNPNDCFIAMABuilder_ != null) {
-          nNPNDCFIAMABuilder_.dispose();
-          nNPNDCFIAMABuilder_ = null;
+        steerType_ = 0;
+        mountPoint_ = "";
+        customValueName_ = "";
+        offsetPos_ = null;
+        if (offsetPosBuilder_ != null) {
+          offsetPosBuilder_.dispose();
+          offsetPosBuilder_ = null;
         }
-        nGLCFKKJGFJ_ = null;
-        if (nGLCFKKJGFJBuilder_ != null) {
-          nGLCFKKJGFJBuilder_.dispose();
-          nGLCFKKJGFJBuilder_ = null;
+        offsetRot_ = null;
+        if (offsetRotBuilder_ != null) {
+          offsetRotBuilder_.dispose();
+          offsetRotBuilder_ = null;
         }
-        lFCLEIDLEFP_ = "";
-        jAKFOIPNDLA_ = 0;
-        dIKFIFNKELO_ = 0F;
+        angularVelocity_ = 0F;
         return this;
       }
 
@@ -608,29 +608,29 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.MonsterSteer._MonsterSteer result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bOMAJDALJLC_ = bOMAJDALJLC_;
+          result.steerType_ = steerType_;
         }
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.nNPNDCFIAMA_ = nNPNDCFIAMABuilder_ == null
-              ? nNPNDCFIAMA_
-              : nNPNDCFIAMABuilder_.build();
-          to_bitField0_ |= 0x00000001;
+          result.mountPoint_ = mountPoint_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.nGLCFKKJGFJ_ = nGLCFKKJGFJBuilder_ == null
-              ? nGLCFKKJGFJ_
-              : nGLCFKKJGFJBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          result.customValueName_ = customValueName_;
         }
+        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.lFCLEIDLEFP_ = lFCLEIDLEFP_;
+          result.offsetPos_ = offsetPosBuilder_ == null
+              ? offsetPos_
+              : offsetPosBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.jAKFOIPNDLA_ = jAKFOIPNDLA_;
+          result.offsetRot_ = offsetRotBuilder_ == null
+              ? offsetRot_
+              : offsetRotBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.dIKFIFNKELO_ = dIKFIFNKELO_;
+          result.angularVelocity_ = angularVelocity_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -647,27 +647,27 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.MonsterSteer._MonsterSteer other) {
         if (other == emu.grasscutter.net.proto.MonsterSteer._MonsterSteer.getDefaultInstance()) return this;
-        if (!other.getBOMAJDALJLC().isEmpty()) {
-          bOMAJDALJLC_ = other.bOMAJDALJLC_;
-          bitField0_ |= 0x00000001;
+        if (other.getSteerType() != 0) {
+          setSteerType(other.getSteerType());
+        }
+        if (!other.getMountPoint().isEmpty()) {
+          mountPoint_ = other.mountPoint_;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
-        if (other.hasNNPNDCFIAMA()) {
-          mergeNNPNDCFIAMA(other.getNNPNDCFIAMA());
-        }
-        if (other.hasNGLCFKKJGFJ()) {
-          mergeNGLCFKKJGFJ(other.getNGLCFKKJGFJ());
-        }
-        if (!other.getLFCLEIDLEFP().isEmpty()) {
-          lFCLEIDLEFP_ = other.lFCLEIDLEFP_;
-          bitField0_ |= 0x00000008;
+        if (!other.getCustomValueName().isEmpty()) {
+          customValueName_ = other.customValueName_;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
-        if (other.getJAKFOIPNDLA() != 0) {
-          setJAKFOIPNDLA(other.getJAKFOIPNDLA());
+        if (other.hasOffsetPos()) {
+          mergeOffsetPos(other.getOffsetPos());
         }
-        if (java.lang.Float.floatToRawIntBits(other.getDIKFIFNKELO()) != 0) {
-          setDIKFIFNKELO(other.getDIKFIFNKELO());
+        if (other.hasOffsetRot()) {
+          mergeOffsetRot(other.getOffsetRot());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getAngularVelocity()) != 0) {
+          setAngularVelocity(other.getAngularVelocity());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -693,40 +693,40 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160002: {
-                bOMAJDALJLC_ = input.readStringRequireUtf8();
+              case 8: {
+                steerType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
-              case 160010: {
-                input.readMessage(
-                    internalGetNNPNDCFIAMAFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 8
+              case 18: {
+                mountPoint_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160010
-              case 160018: {
-                input.readMessage(
-                    internalGetNGLCFKKJGFJFieldBuilder().getBuilder(),
-                    extensionRegistry);
+              } // case 18
+              case 26: {
+                customValueName_ = input.readStringRequireUtf8();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160018
-              case 160026: {
-                lFCLEIDLEFP_ = input.readStringRequireUtf8();
+              } // case 26
+              case 34: {
+                input.readMessage(
+                    internalGetOffsetPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160026
-              case 160032: {
-                jAKFOIPNDLA_ = input.readUInt32();
+              } // case 34
+              case 42: {
+                input.readMessage(
+                    internalGetOffsetRotFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160032
-              case 160045: {
-                dIKFIFNKELO_ = input.readFloat();
+              } // case 42
+              case 53: {
+                angularVelocity_ = input.readFloat();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160045
+              } // case 53
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -744,448 +744,448 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private java.lang.Object bOMAJDALJLC_ = "";
+      private int steerType_ ;
       /**
-       * <code>string BOMAJDALJLC = 20000;</code>
-       * @return The bOMAJDALJLC.
-       */
-      public java.lang.String getBOMAJDALJLC() {
-        java.lang.Object ref = bOMAJDALJLC_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          bOMAJDALJLC_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string BOMAJDALJLC = 20000;</code>
-       * @return The bytes for bOMAJDALJLC.
-       */
-      public com.google.protobuf.ByteString
-          getBOMAJDALJLCBytes() {
-        java.lang.Object ref = bOMAJDALJLC_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          bOMAJDALJLC_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string BOMAJDALJLC = 20000;</code>
-       * @param value The bOMAJDALJLC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBOMAJDALJLC(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        bOMAJDALJLC_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string BOMAJDALJLC = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBOMAJDALJLC() {
-        bOMAJDALJLC_ = getDefaultInstance().getBOMAJDALJLC();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string BOMAJDALJLC = 20000;</code>
-       * @param value The bytes for bOMAJDALJLC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBOMAJDALJLCBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        bOMAJDALJLC_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM nNPNDCFIAMA_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> nNPNDCFIAMABuilder_;
-      /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-       * @return Whether the nNPNDCFIAMA field is set.
-       */
-      public boolean hasNNPNDCFIAMA() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-       * @return The nNPNDCFIAMA.
-       */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNNPNDCFIAMA() {
-        if (nNPNDCFIAMABuilder_ == null) {
-          return nNPNDCFIAMA_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nNPNDCFIAMA_;
-        } else {
-          return nNPNDCFIAMABuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-       */
-      public Builder setNNPNDCFIAMA(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
-        if (nNPNDCFIAMABuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          nNPNDCFIAMA_ = value;
-        } else {
-          nNPNDCFIAMABuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-       */
-      public Builder setNNPNDCFIAMA(
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder builderForValue) {
-        if (nNPNDCFIAMABuilder_ == null) {
-          nNPNDCFIAMA_ = builderForValue.build();
-        } else {
-          nNPNDCFIAMABuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-       */
-      public Builder mergeNNPNDCFIAMA(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
-        if (nNPNDCFIAMABuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            nNPNDCFIAMA_ != null &&
-            nNPNDCFIAMA_ != emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance()) {
-            getNNPNDCFIAMABuilder().mergeFrom(value);
-          } else {
-            nNPNDCFIAMA_ = value;
-          }
-        } else {
-          nNPNDCFIAMABuilder_.mergeFrom(value);
-        }
-        if (nNPNDCFIAMA_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-       */
-      public Builder clearNNPNDCFIAMA() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        nNPNDCFIAMA_ = null;
-        if (nNPNDCFIAMABuilder_ != null) {
-          nNPNDCFIAMABuilder_.dispose();
-          nNPNDCFIAMABuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder getNNPNDCFIAMABuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetNNPNDCFIAMAFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNNPNDCFIAMAOrBuilder() {
-        if (nNPNDCFIAMABuilder_ != null) {
-          return nNPNDCFIAMABuilder_.getMessageOrBuilder();
-        } else {
-          return nNPNDCFIAMA_ == null ?
-              emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nNPNDCFIAMA_;
-        }
-      }
-      /**
-       * <code>.HHEDHCFPEKM NNPNDCFIAMA = 20001;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> 
-          internalGetNNPNDCFIAMAFieldBuilder() {
-        if (nNPNDCFIAMABuilder_ == null) {
-          nNPNDCFIAMABuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder>(
-                  getNNPNDCFIAMA(),
-                  getParentForChildren(),
-                  isClean());
-          nNPNDCFIAMA_ = null;
-        }
-        return nNPNDCFIAMABuilder_;
-      }
-
-      private emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM nGLCFKKJGFJ_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> nGLCFKKJGFJBuilder_;
-      /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-       * @return Whether the nGLCFKKJGFJ field is set.
-       */
-      public boolean hasNGLCFKKJGFJ() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-       * @return The nGLCFKKJGFJ.
-       */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM getNGLCFKKJGFJ() {
-        if (nGLCFKKJGFJBuilder_ == null) {
-          return nGLCFKKJGFJ_ == null ? emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nGLCFKKJGFJ_;
-        } else {
-          return nGLCFKKJGFJBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-       */
-      public Builder setNGLCFKKJGFJ(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
-        if (nGLCFKKJGFJBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          nGLCFKKJGFJ_ = value;
-        } else {
-          nGLCFKKJGFJBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-       */
-      public Builder setNGLCFKKJGFJ(
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder builderForValue) {
-        if (nGLCFKKJGFJBuilder_ == null) {
-          nGLCFKKJGFJ_ = builderForValue.build();
-        } else {
-          nGLCFKKJGFJBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-       */
-      public Builder mergeNGLCFKKJGFJ(emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM value) {
-        if (nGLCFKKJGFJBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            nGLCFKKJGFJ_ != null &&
-            nGLCFKKJGFJ_ != emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance()) {
-            getNGLCFKKJGFJBuilder().mergeFrom(value);
-          } else {
-            nGLCFKKJGFJ_ = value;
-          }
-        } else {
-          nGLCFKKJGFJBuilder_.mergeFrom(value);
-        }
-        if (nGLCFKKJGFJ_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-       */
-      public Builder clearNGLCFKKJGFJ() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        nGLCFKKJGFJ_ = null;
-        if (nGLCFKKJGFJBuilder_ != null) {
-          nGLCFKKJGFJBuilder_.dispose();
-          nGLCFKKJGFJBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-       */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder getNGLCFKKJGFJBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetNGLCFKKJGFJFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-       */
-      public emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder getNGLCFKKJGFJOrBuilder() {
-        if (nGLCFKKJGFJBuilder_ != null) {
-          return nGLCFKKJGFJBuilder_.getMessageOrBuilder();
-        } else {
-          return nGLCFKKJGFJ_ == null ?
-              emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.getDefaultInstance() : nGLCFKKJGFJ_;
-        }
-      }
-      /**
-       * <code>.HHEDHCFPEKM NGLCFKKJGFJ = 20002;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder> 
-          internalGetNGLCFKKJGFJFieldBuilder() {
-        if (nGLCFKKJGFJBuilder_ == null) {
-          nGLCFKKJGFJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKM.Builder, emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.HHEDHCFPEKMOrBuilder>(
-                  getNGLCFKKJGFJ(),
-                  getParentForChildren(),
-                  isClean());
-          nGLCFKKJGFJ_ = null;
-        }
-        return nGLCFKKJGFJBuilder_;
-      }
-
-      private java.lang.Object lFCLEIDLEFP_ = "";
-      /**
-       * <code>string LFCLEIDLEFP = 20003;</code>
-       * @return The lFCLEIDLEFP.
-       */
-      public java.lang.String getLFCLEIDLEFP() {
-        java.lang.Object ref = lFCLEIDLEFP_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          lFCLEIDLEFP_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string LFCLEIDLEFP = 20003;</code>
-       * @return The bytes for lFCLEIDLEFP.
-       */
-      public com.google.protobuf.ByteString
-          getLFCLEIDLEFPBytes() {
-        java.lang.Object ref = lFCLEIDLEFP_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          lFCLEIDLEFP_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string LFCLEIDLEFP = 20003;</code>
-       * @param value The lFCLEIDLEFP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLFCLEIDLEFP(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        lFCLEIDLEFP_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string LFCLEIDLEFP = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLFCLEIDLEFP() {
-        lFCLEIDLEFP_ = getDefaultInstance().getLFCLEIDLEFP();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string LFCLEIDLEFP = 20003;</code>
-       * @param value The bytes for lFCLEIDLEFP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLFCLEIDLEFPBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        lFCLEIDLEFP_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-
-      private int jAKFOIPNDLA_ ;
-      /**
-       * <code>uint32 JAKFOIPNDLA = 20004;</code>
-       * @return The jAKFOIPNDLA.
+       * <code>uint32 steer_type = 1;</code>
+       * @return The steerType.
        */
       @java.lang.Override
-      public int getJAKFOIPNDLA() {
-        return jAKFOIPNDLA_;
+      public int getSteerType() {
+        return steerType_;
       }
       /**
-       * <code>uint32 JAKFOIPNDLA = 20004;</code>
-       * @param value The jAKFOIPNDLA to set.
+       * <code>uint32 steer_type = 1;</code>
+       * @param value The steerType to set.
        * @return This builder for chaining.
        */
-      public Builder setJAKFOIPNDLA(int value) {
+      public Builder setSteerType(int value) {
 
-        jAKFOIPNDLA_ = value;
+        steerType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 steer_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSteerType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        steerType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object mountPoint_ = "";
+      /**
+       * <code>string mount_point = 2;</code>
+       * @return The mountPoint.
+       */
+      public java.lang.String getMountPoint() {
+        java.lang.Object ref = mountPoint_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          mountPoint_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string mount_point = 2;</code>
+       * @return The bytes for mountPoint.
+       */
+      public com.google.protobuf.ByteString
+          getMountPointBytes() {
+        java.lang.Object ref = mountPoint_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          mountPoint_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string mount_point = 2;</code>
+       * @param value The mountPoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMountPoint(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        mountPoint_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mount_point = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMountPoint() {
+        mountPoint_ = getDefaultInstance().getMountPoint();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string mount_point = 2;</code>
+       * @param value The bytes for mountPoint to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMountPointBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        mountPoint_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object customValueName_ = "";
+      /**
+       * <code>string custom_value_name = 3;</code>
+       * @return The customValueName.
+       */
+      public java.lang.String getCustomValueName() {
+        java.lang.Object ref = customValueName_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          customValueName_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string custom_value_name = 3;</code>
+       * @return The bytes for customValueName.
+       */
+      public com.google.protobuf.ByteString
+          getCustomValueNameBytes() {
+        java.lang.Object ref = customValueName_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          customValueName_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string custom_value_name = 3;</code>
+       * @param value The customValueName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCustomValueName(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        customValueName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string custom_value_name = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCustomValueName() {
+        customValueName_ = getDefaultInstance().getCustomValueName();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string custom_value_name = 3;</code>
+       * @param value The bytes for customValueName to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCustomValueNameBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        customValueName_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config offsetPos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder> offsetPosBuilder_;
+      /**
+       * <code>.BeyondVector3Config offset_pos = 4;</code>
+       * @return Whether the offsetPos field is set.
+       */
+      public boolean hasOffsetPos() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <code>.BeyondVector3Config offset_pos = 4;</code>
+       * @return The offsetPos.
+       */
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetPos() {
+        if (offsetPosBuilder_ == null) {
+          return offsetPos_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetPos_;
+        } else {
+          return offsetPosBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.BeyondVector3Config offset_pos = 4;</code>
+       */
+      public Builder setOffsetPos(emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config value) {
+        if (offsetPosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          offsetPos_ = value;
+        } else {
+          offsetPosBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondVector3Config offset_pos = 4;</code>
+       */
+      public Builder setOffsetPos(
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder builderForValue) {
+        if (offsetPosBuilder_ == null) {
+          offsetPos_ = builderForValue.build();
+        } else {
+          offsetPosBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondVector3Config offset_pos = 4;</code>
+       */
+      public Builder mergeOffsetPos(emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config value) {
+        if (offsetPosBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            offsetPos_ != null &&
+            offsetPos_ != emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance()) {
+            getOffsetPosBuilder().mergeFrom(value);
+          } else {
+            offsetPos_ = value;
+          }
+        } else {
+          offsetPosBuilder_.mergeFrom(value);
+        }
+        if (offsetPos_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.BeyondVector3Config offset_pos = 4;</code>
+       */
+      public Builder clearOffsetPos() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        offsetPos_ = null;
+        if (offsetPosBuilder_ != null) {
+          offsetPosBuilder_.dispose();
+          offsetPosBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondVector3Config offset_pos = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder getOffsetPosBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetOffsetPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BeyondVector3Config offset_pos = 4;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetPosOrBuilder() {
+        if (offsetPosBuilder_ != null) {
+          return offsetPosBuilder_.getMessageOrBuilder();
+        } else {
+          return offsetPos_ == null ?
+              emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetPos_;
+        }
+      }
+      /**
+       * <code>.BeyondVector3Config offset_pos = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder> 
+          internalGetOffsetPosFieldBuilder() {
+        if (offsetPosBuilder_ == null) {
+          offsetPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder>(
+                  getOffsetPos(),
+                  getParentForChildren(),
+                  isClean());
+          offsetPos_ = null;
+        }
+        return offsetPosBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config offsetRot_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder> offsetRotBuilder_;
+      /**
+       * <code>.BeyondVector3Config offset_rot = 5;</code>
+       * @return Whether the offsetRot field is set.
+       */
+      public boolean hasOffsetRot() {
+        return ((bitField0_ & 0x00000010) != 0);
+      }
+      /**
+       * <code>.BeyondVector3Config offset_rot = 5;</code>
+       * @return The offsetRot.
+       */
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config getOffsetRot() {
+        if (offsetRotBuilder_ == null) {
+          return offsetRot_ == null ? emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetRot_;
+        } else {
+          return offsetRotBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.BeyondVector3Config offset_rot = 5;</code>
+       */
+      public Builder setOffsetRot(emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config value) {
+        if (offsetRotBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          offsetRot_ = value;
+        } else {
+          offsetRotBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JAKFOIPNDLA = 20004;</code>
-       * @return This builder for chaining.
+       * <code>.BeyondVector3Config offset_rot = 5;</code>
        */
-      public Builder clearJAKFOIPNDLA() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        jAKFOIPNDLA_ = 0;
+      public Builder setOffsetRot(
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder builderForValue) {
+        if (offsetRotBuilder_ == null) {
+          offsetRot_ = builderForValue.build();
+        } else {
+          offsetRotBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
-
-      private float dIKFIFNKELO_ ;
       /**
-       * <code>float DIKFIFNKELO = 20005;</code>
-       * @return The dIKFIFNKELO.
+       * <code>.BeyondVector3Config offset_rot = 5;</code>
        */
-      @java.lang.Override
-      public float getDIKFIFNKELO() {
-        return dIKFIFNKELO_;
+      public Builder mergeOffsetRot(emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config value) {
+        if (offsetRotBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            offsetRot_ != null &&
+            offsetRot_ != emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance()) {
+            getOffsetRotBuilder().mergeFrom(value);
+          } else {
+            offsetRot_ = value;
+          }
+        } else {
+          offsetRotBuilder_.mergeFrom(value);
+        }
+        if (offsetRot_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>float DIKFIFNKELO = 20005;</code>
-       * @param value The dIKFIFNKELO to set.
+       * <code>.BeyondVector3Config offset_rot = 5;</code>
+       */
+      public Builder clearOffsetRot() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        offsetRot_ = null;
+        if (offsetRotBuilder_ != null) {
+          offsetRotBuilder_.dispose();
+          offsetRotBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.BeyondVector3Config offset_rot = 5;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder getOffsetRotBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetOffsetRotFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.BeyondVector3Config offset_rot = 5;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder getOffsetRotOrBuilder() {
+        if (offsetRotBuilder_ != null) {
+          return offsetRotBuilder_.getMessageOrBuilder();
+        } else {
+          return offsetRot_ == null ?
+              emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.getDefaultInstance() : offsetRot_;
+        }
+      }
+      /**
+       * <code>.BeyondVector3Config offset_rot = 5;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder> 
+          internalGetOffsetRotFieldBuilder() {
+        if (offsetRotBuilder_ == null) {
+          offsetRotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3Config.Builder, emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.BeyondVector3ConfigOrBuilder>(
+                  getOffsetRot(),
+                  getParentForChildren(),
+                  isClean());
+          offsetRot_ = null;
+        }
+        return offsetRotBuilder_;
+      }
+
+      private float angularVelocity_ ;
+      /**
+       * <code>float angular_velocity = 6;</code>
+       * @return The angularVelocity.
+       */
+      @java.lang.Override
+      public float getAngularVelocity() {
+        return angularVelocity_;
+      }
+      /**
+       * <code>float angular_velocity = 6;</code>
+       * @param value The angularVelocity to set.
        * @return This builder for chaining.
        */
-      public Builder setDIKFIFNKELO(float value) {
+      public Builder setAngularVelocity(float value) {
 
-        dIKFIFNKELO_ = value;
+        angularVelocity_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>float DIKFIFNKELO = 20005;</code>
+       * <code>float angular_velocity = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDIKFIFNKELO() {
+      public Builder clearAngularVelocity() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        dIKFIFNKELO_ = 0F;
+        angularVelocity_ = 0F;
         onChanged();
         return this;
       }
@@ -1255,27 +1255,28 @@ public final class MonsterSteer extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023_MonsterSteer.proto\032\021HHEDHCFPEKM.proto" +
-      "\"\265\001\n\r_MonsterSteer\022\025\n\013BOMAJDALJLC\030\240\234\001 \001(" +
-      "\t\022#\n\013NNPNDCFIAMA\030\241\234\001 \001(\0132\014.HHEDHCFPEKM\022#" +
-      "\n\013NGLCFKKJGFJ\030\242\234\001 \001(\0132\014.HHEDHCFPEKM\022\025\n\013L" +
-      "FCLEIDLEFP\030\243\234\001 \001(\t\022\025\n\013JAKFOIPNDLA\030\244\234\001 \001(" +
-      "\r\022\025\n\013DIKFIFNKELO\030\245\234\001 \001(\002B\033\n\031emu.grasscut" +
-      "ter.net.protob\006proto3"
+      "\n\023_MonsterSteer.proto\032\031BeyondVector3Conf" +
+      "ig.proto\"\301\001\n\r_MonsterSteer\022\022\n\nsteer_type" +
+      "\030\001 \001(\r\022\023\n\013mount_point\030\002 \001(\t\022\031\n\021custom_va" +
+      "lue_name\030\003 \001(\t\022(\n\noffset_pos\030\004 \001(\0132\024.Bey" +
+      "ondVector3Config\022(\n\noffset_rot\030\005 \001(\0132\024.B" +
+      "eyondVector3Config\022\030\n\020angular_velocity\030\006" +
+      " \001(\002B\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.getDescriptor(),
         });
     internal_static__MonsterSteer_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__MonsterSteer_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__MonsterSteer_descriptor,
-        new java.lang.String[] { "BOMAJDALJLC", "NNPNDCFIAMA", "NGLCFKKJGFJ", "LFCLEIDLEFP", "JAKFOIPNDLA", "DIKFIFNKELO", });
+        new java.lang.String[] { "SteerType", "MountPoint", "CustomValueName", "OffsetPos", "OffsetRot", "AngularVelocity", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.HHEDHCFPEKMOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondVector3ConfigOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

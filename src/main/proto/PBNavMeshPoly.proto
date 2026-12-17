@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "EdgeType.proto";
+
+message PBNavMeshPoly {
+  int32 area = 8;
+  repeated EdgeType edge_types = 10;
+  repeated int32 vects = 14;
+}

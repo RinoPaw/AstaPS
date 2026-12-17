@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalChipDlcTrialData.proto";
+
+message _DlcData {
+  BeyondLocalChipDlcTrialData data = 1;
+}

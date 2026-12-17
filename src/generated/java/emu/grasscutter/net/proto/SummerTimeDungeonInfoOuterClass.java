@@ -37,28 +37,28 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
     int getDungeonId();
 
     /**
-     * <code>uint32 COBMNHEKLJN = 20000;</code>
-     * @return The cOBMNHEKLJN.
+     * <code>uint32 JAJHPHLHGIB = 2;</code>
+     * @return The jAJHPHLHGIB.
      */
-    int getCOBMNHEKLJN();
+    int getJAJHPHLHGIB();
 
     /**
-     * <code>uint32 DDPIBNHIGFB = 20001;</code>
-     * @return The dDPIBNHIGFB.
+     * <code>uint32 LCGPIDBMBLJ = 3;</code>
+     * @return The lCGPIDBMBLJ.
      */
-    int getDDPIBNHIGFB();
+    int getLCGPIDBMBLJ();
 
     /**
-     * <code>uint32 ABPEECMBMLJ = 20002;</code>
-     * @return The aBPEECMBMLJ.
+     * <code>uint32 PAABILCNIIO = 4;</code>
+     * @return The pAABILCNIIO.
      */
-    int getABPEECMBMLJ();
+    int getPAABILCNIIO();
 
     /**
-     * <code>uint32 BPILIIIJIJL = 20003;</code>
-     * @return The bPILIIIJIJL.
+     * <code>uint32 JJHHJBENIPK = 5;</code>
+     * @return The jJHHJBENIPK.
      */
-    int getBPILIIIJIJL();
+    int getJJHHJBENIPK();
   }
   /**
    * Protobuf type {@code SummerTimeDungeonInfo}
@@ -113,48 +113,48 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
       return dungeonId_;
     }
 
-    public static final int COBMNHEKLJN_FIELD_NUMBER = 20000;
-    private int cOBMNHEKLJN_ = 0;
+    public static final int JAJHPHLHGIB_FIELD_NUMBER = 2;
+    private int jAJHPHLHGIB_ = 0;
     /**
-     * <code>uint32 COBMNHEKLJN = 20000;</code>
-     * @return The cOBMNHEKLJN.
+     * <code>uint32 JAJHPHLHGIB = 2;</code>
+     * @return The jAJHPHLHGIB.
      */
     @java.lang.Override
-    public int getCOBMNHEKLJN() {
-      return cOBMNHEKLJN_;
+    public int getJAJHPHLHGIB() {
+      return jAJHPHLHGIB_;
     }
 
-    public static final int DDPIBNHIGFB_FIELD_NUMBER = 20001;
-    private int dDPIBNHIGFB_ = 0;
+    public static final int LCGPIDBMBLJ_FIELD_NUMBER = 3;
+    private int lCGPIDBMBLJ_ = 0;
     /**
-     * <code>uint32 DDPIBNHIGFB = 20001;</code>
-     * @return The dDPIBNHIGFB.
+     * <code>uint32 LCGPIDBMBLJ = 3;</code>
+     * @return The lCGPIDBMBLJ.
      */
     @java.lang.Override
-    public int getDDPIBNHIGFB() {
-      return dDPIBNHIGFB_;
+    public int getLCGPIDBMBLJ() {
+      return lCGPIDBMBLJ_;
     }
 
-    public static final int ABPEECMBMLJ_FIELD_NUMBER = 20002;
-    private int aBPEECMBMLJ_ = 0;
+    public static final int PAABILCNIIO_FIELD_NUMBER = 4;
+    private int pAABILCNIIO_ = 0;
     /**
-     * <code>uint32 ABPEECMBMLJ = 20002;</code>
-     * @return The aBPEECMBMLJ.
+     * <code>uint32 PAABILCNIIO = 4;</code>
+     * @return The pAABILCNIIO.
      */
     @java.lang.Override
-    public int getABPEECMBMLJ() {
-      return aBPEECMBMLJ_;
+    public int getPAABILCNIIO() {
+      return pAABILCNIIO_;
     }
 
-    public static final int BPILIIIJIJL_FIELD_NUMBER = 20003;
-    private int bPILIIIJIJL_ = 0;
+    public static final int JJHHJBENIPK_FIELD_NUMBER = 5;
+    private int jJHHJBENIPK_ = 0;
     /**
-     * <code>uint32 BPILIIIJIJL = 20003;</code>
-     * @return The bPILIIIJIJL.
+     * <code>uint32 JJHHJBENIPK = 5;</code>
+     * @return The jJHHJBENIPK.
      */
     @java.lang.Override
-    public int getBPILIIIJIJL() {
-      return bPILIIIJIJL_;
+    public int getJJHHJBENIPK() {
+      return jJHHJBENIPK_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -174,17 +174,17 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
       if (dungeonId_ != 0) {
         output.writeUInt32(1, dungeonId_);
       }
-      if (cOBMNHEKLJN_ != 0) {
-        output.writeUInt32(20000, cOBMNHEKLJN_);
+      if (jAJHPHLHGIB_ != 0) {
+        output.writeUInt32(2, jAJHPHLHGIB_);
       }
-      if (dDPIBNHIGFB_ != 0) {
-        output.writeUInt32(20001, dDPIBNHIGFB_);
+      if (lCGPIDBMBLJ_ != 0) {
+        output.writeUInt32(3, lCGPIDBMBLJ_);
       }
-      if (aBPEECMBMLJ_ != 0) {
-        output.writeUInt32(20002, aBPEECMBMLJ_);
+      if (pAABILCNIIO_ != 0) {
+        output.writeUInt32(4, pAABILCNIIO_);
       }
-      if (bPILIIIJIJL_ != 0) {
-        output.writeUInt32(20003, bPILIIIJIJL_);
+      if (jJHHJBENIPK_ != 0) {
+        output.writeUInt32(5, jJHHJBENIPK_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -194,21 +194,21 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, dungeonId_);
       }
-      if (cOBMNHEKLJN_ != 0) {
+      if (jAJHPHLHGIB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, cOBMNHEKLJN_);
+          .computeUInt32Size(2, jAJHPHLHGIB_);
       }
-      if (dDPIBNHIGFB_ != 0) {
+      if (lCGPIDBMBLJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, dDPIBNHIGFB_);
+          .computeUInt32Size(3, lCGPIDBMBLJ_);
       }
-      if (aBPEECMBMLJ_ != 0) {
+      if (pAABILCNIIO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, aBPEECMBMLJ_);
+          .computeUInt32Size(4, pAABILCNIIO_);
       }
-      if (bPILIIIJIJL_ != 0) {
+      if (jJHHJBENIPK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, bPILIIIJIJL_);
+          .computeUInt32Size(5, jJHHJBENIPK_);
       }
       return size;
     }
@@ -236,14 +236,14 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
 
       if (getDungeonId()
           != other.getDungeonId()) return false;
-      if (getCOBMNHEKLJN()
-          != other.getCOBMNHEKLJN()) return false;
-      if (getDDPIBNHIGFB()
-          != other.getDDPIBNHIGFB()) return false;
-      if (getABPEECMBMLJ()
-          != other.getABPEECMBMLJ()) return false;
-      if (getBPILIIIJIJL()
-          != other.getBPILIIIJIJL()) return false;
+      if (getJAJHPHLHGIB()
+          != other.getJAJHPHLHGIB()) return false;
+      if (getLCGPIDBMBLJ()
+          != other.getLCGPIDBMBLJ()) return false;
+      if (getPAABILCNIIO()
+          != other.getPAABILCNIIO()) return false;
+      if (getJJHHJBENIPK()
+          != other.getJJHHJBENIPK()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -257,14 +257,14 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
       hash = (53 * hash) + getDungeonId();
-      hash = (37 * hash) + COBMNHEKLJN_FIELD_NUMBER;
-      hash = (53 * hash) + getCOBMNHEKLJN();
-      hash = (37 * hash) + DDPIBNHIGFB_FIELD_NUMBER;
-      hash = (53 * hash) + getDDPIBNHIGFB();
-      hash = (37 * hash) + ABPEECMBMLJ_FIELD_NUMBER;
-      hash = (53 * hash) + getABPEECMBMLJ();
-      hash = (37 * hash) + BPILIIIJIJL_FIELD_NUMBER;
-      hash = (53 * hash) + getBPILIIIJIJL();
+      hash = (37 * hash) + JAJHPHLHGIB_FIELD_NUMBER;
+      hash = (53 * hash) + getJAJHPHLHGIB();
+      hash = (37 * hash) + LCGPIDBMBLJ_FIELD_NUMBER;
+      hash = (53 * hash) + getLCGPIDBMBLJ();
+      hash = (37 * hash) + PAABILCNIIO_FIELD_NUMBER;
+      hash = (53 * hash) + getPAABILCNIIO();
+      hash = (37 * hash) + JJHHJBENIPK_FIELD_NUMBER;
+      hash = (53 * hash) + getJJHHJBENIPK();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -397,10 +397,10 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
         super.clear();
         bitField0_ = 0;
         dungeonId_ = 0;
-        cOBMNHEKLJN_ = 0;
-        dDPIBNHIGFB_ = 0;
-        aBPEECMBMLJ_ = 0;
-        bPILIIIJIJL_ = 0;
+        jAJHPHLHGIB_ = 0;
+        lCGPIDBMBLJ_ = 0;
+        pAABILCNIIO_ = 0;
+        jJHHJBENIPK_ = 0;
         return this;
       }
 
@@ -438,16 +438,16 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
           result.dungeonId_ = dungeonId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.cOBMNHEKLJN_ = cOBMNHEKLJN_;
+          result.jAJHPHLHGIB_ = jAJHPHLHGIB_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.dDPIBNHIGFB_ = dDPIBNHIGFB_;
+          result.lCGPIDBMBLJ_ = lCGPIDBMBLJ_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.aBPEECMBMLJ_ = aBPEECMBMLJ_;
+          result.pAABILCNIIO_ = pAABILCNIIO_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.bPILIIIJIJL_ = bPILIIIJIJL_;
+          result.jJHHJBENIPK_ = jJHHJBENIPK_;
         }
       }
 
@@ -466,17 +466,17 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
         if (other.getDungeonId() != 0) {
           setDungeonId(other.getDungeonId());
         }
-        if (other.getCOBMNHEKLJN() != 0) {
-          setCOBMNHEKLJN(other.getCOBMNHEKLJN());
+        if (other.getJAJHPHLHGIB() != 0) {
+          setJAJHPHLHGIB(other.getJAJHPHLHGIB());
         }
-        if (other.getDDPIBNHIGFB() != 0) {
-          setDDPIBNHIGFB(other.getDDPIBNHIGFB());
+        if (other.getLCGPIDBMBLJ() != 0) {
+          setLCGPIDBMBLJ(other.getLCGPIDBMBLJ());
         }
-        if (other.getABPEECMBMLJ() != 0) {
-          setABPEECMBMLJ(other.getABPEECMBMLJ());
+        if (other.getPAABILCNIIO() != 0) {
+          setPAABILCNIIO(other.getPAABILCNIIO());
         }
-        if (other.getBPILIIIJIJL() != 0) {
-          setBPILIIIJIJL(other.getBPILIIIJIJL());
+        if (other.getJJHHJBENIPK() != 0) {
+          setJJHHJBENIPK(other.getJJHHJBENIPK());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -507,26 +507,26 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
                 bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 160000: {
-                cOBMNHEKLJN_ = input.readUInt32();
+              case 16: {
+                jAJHPHLHGIB_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
-              case 160008: {
-                dDPIBNHIGFB_ = input.readUInt32();
+              } // case 16
+              case 24: {
+                lCGPIDBMBLJ_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
-              case 160016: {
-                aBPEECMBMLJ_ = input.readUInt32();
+              } // case 24
+              case 32: {
+                pAABILCNIIO_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160016
-              case 160024: {
-                bPILIIIJIJL_ = input.readUInt32();
+              } // case 32
+              case 40: {
+                jJHHJBENIPK_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160024
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -576,130 +576,130 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private int cOBMNHEKLJN_ ;
+      private int jAJHPHLHGIB_ ;
       /**
-       * <code>uint32 COBMNHEKLJN = 20000;</code>
-       * @return The cOBMNHEKLJN.
+       * <code>uint32 JAJHPHLHGIB = 2;</code>
+       * @return The jAJHPHLHGIB.
        */
       @java.lang.Override
-      public int getCOBMNHEKLJN() {
-        return cOBMNHEKLJN_;
+      public int getJAJHPHLHGIB() {
+        return jAJHPHLHGIB_;
       }
       /**
-       * <code>uint32 COBMNHEKLJN = 20000;</code>
-       * @param value The cOBMNHEKLJN to set.
+       * <code>uint32 JAJHPHLHGIB = 2;</code>
+       * @param value The jAJHPHLHGIB to set.
        * @return This builder for chaining.
        */
-      public Builder setCOBMNHEKLJN(int value) {
+      public Builder setJAJHPHLHGIB(int value) {
 
-        cOBMNHEKLJN_ = value;
+        jAJHPHLHGIB_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 COBMNHEKLJN = 20000;</code>
+       * <code>uint32 JAJHPHLHGIB = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCOBMNHEKLJN() {
+      public Builder clearJAJHPHLHGIB() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        cOBMNHEKLJN_ = 0;
+        jAJHPHLHGIB_ = 0;
         onChanged();
         return this;
       }
 
-      private int dDPIBNHIGFB_ ;
+      private int lCGPIDBMBLJ_ ;
       /**
-       * <code>uint32 DDPIBNHIGFB = 20001;</code>
-       * @return The dDPIBNHIGFB.
+       * <code>uint32 LCGPIDBMBLJ = 3;</code>
+       * @return The lCGPIDBMBLJ.
        */
       @java.lang.Override
-      public int getDDPIBNHIGFB() {
-        return dDPIBNHIGFB_;
+      public int getLCGPIDBMBLJ() {
+        return lCGPIDBMBLJ_;
       }
       /**
-       * <code>uint32 DDPIBNHIGFB = 20001;</code>
-       * @param value The dDPIBNHIGFB to set.
+       * <code>uint32 LCGPIDBMBLJ = 3;</code>
+       * @param value The lCGPIDBMBLJ to set.
        * @return This builder for chaining.
        */
-      public Builder setDDPIBNHIGFB(int value) {
+      public Builder setLCGPIDBMBLJ(int value) {
 
-        dDPIBNHIGFB_ = value;
+        lCGPIDBMBLJ_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 DDPIBNHIGFB = 20001;</code>
+       * <code>uint32 LCGPIDBMBLJ = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDDPIBNHIGFB() {
+      public Builder clearLCGPIDBMBLJ() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        dDPIBNHIGFB_ = 0;
+        lCGPIDBMBLJ_ = 0;
         onChanged();
         return this;
       }
 
-      private int aBPEECMBMLJ_ ;
+      private int pAABILCNIIO_ ;
       /**
-       * <code>uint32 ABPEECMBMLJ = 20002;</code>
-       * @return The aBPEECMBMLJ.
+       * <code>uint32 PAABILCNIIO = 4;</code>
+       * @return The pAABILCNIIO.
        */
       @java.lang.Override
-      public int getABPEECMBMLJ() {
-        return aBPEECMBMLJ_;
+      public int getPAABILCNIIO() {
+        return pAABILCNIIO_;
       }
       /**
-       * <code>uint32 ABPEECMBMLJ = 20002;</code>
-       * @param value The aBPEECMBMLJ to set.
+       * <code>uint32 PAABILCNIIO = 4;</code>
+       * @param value The pAABILCNIIO to set.
        * @return This builder for chaining.
        */
-      public Builder setABPEECMBMLJ(int value) {
+      public Builder setPAABILCNIIO(int value) {
 
-        aBPEECMBMLJ_ = value;
+        pAABILCNIIO_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 ABPEECMBMLJ = 20002;</code>
+       * <code>uint32 PAABILCNIIO = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearABPEECMBMLJ() {
+      public Builder clearPAABILCNIIO() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        aBPEECMBMLJ_ = 0;
+        pAABILCNIIO_ = 0;
         onChanged();
         return this;
       }
 
-      private int bPILIIIJIJL_ ;
+      private int jJHHJBENIPK_ ;
       /**
-       * <code>uint32 BPILIIIJIJL = 20003;</code>
-       * @return The bPILIIIJIJL.
+       * <code>uint32 JJHHJBENIPK = 5;</code>
+       * @return The jJHHJBENIPK.
        */
       @java.lang.Override
-      public int getBPILIIIJIJL() {
-        return bPILIIIJIJL_;
+      public int getJJHHJBENIPK() {
+        return jJHHJBENIPK_;
       }
       /**
-       * <code>uint32 BPILIIIJIJL = 20003;</code>
-       * @param value The bPILIIIJIJL to set.
+       * <code>uint32 JJHHJBENIPK = 5;</code>
+       * @param value The jJHHJBENIPK to set.
        * @return This builder for chaining.
        */
-      public Builder setBPILIIIJIJL(int value) {
+      public Builder setJJHHJBENIPK(int value) {
 
-        bPILIIIJIJL_ = value;
+        jJHHJBENIPK_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 BPILIIIJIJL = 20003;</code>
+       * <code>uint32 JJHHJBENIPK = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBPILIIIJIJL() {
+      public Builder clearJJHHJBENIPK() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        bPILIIIJIJL_ = 0;
+        jJHHJBENIPK_ = 0;
         onChanged();
         return this;
       }
@@ -769,12 +769,11 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033SummerTimeDungeonInfo.proto\"\207\001\n\025Summer" +
-      "TimeDungeonInfo\022\022\n\ndungeon_id\030\001 \001(\r\022\025\n\013C" +
-      "OBMNHEKLJN\030\240\234\001 \001(\r\022\025\n\013DDPIBNHIGFB\030\241\234\001 \001(" +
-      "\r\022\025\n\013ABPEECMBMLJ\030\242\234\001 \001(\r\022\025\n\013BPILIIIJIJL\030" +
-      "\243\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "\n\033SummerTimeDungeonInfo.proto\"\177\n\025SummerT" +
+      "imeDungeonInfo\022\022\n\ndungeon_id\030\001 \001(\r\022\023\n\013JA" +
+      "JHPHLHGIB\030\002 \001(\r\022\023\n\013LCGPIDBMBLJ\030\003 \001(\r\022\023\n\013" +
+      "PAABILCNIIO\030\004 \001(\r\022\023\n\013JJHHJBENIPK\030\005 \001(\rB\033" +
+      "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -785,7 +784,7 @@ public final class SummerTimeDungeonInfoOuterClass extends com.google.protobuf.G
     internal_static_SummerTimeDungeonInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SummerTimeDungeonInfo_descriptor,
-        new java.lang.String[] { "DungeonId", "COBMNHEKLJN", "DDPIBNHIGFB", "ABPEECMBMLJ", "BPILIIIJIJL", });
+        new java.lang.String[] { "DungeonId", "JAJHPHLHGIB", "LCGPIDBMBLJ", "PAABILCNIIO", "JJHHJBENIPK", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

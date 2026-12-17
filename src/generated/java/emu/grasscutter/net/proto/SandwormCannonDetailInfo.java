@@ -31,27 +31,27 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData> 
-        getSandwormCannonInfoList();
+    java.util.List<emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF> 
+        getJMFGNPHDEGDList();
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
-    emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData getSandwormCannonInfo(int index);
+    emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF getJMFGNPHDEGD(int index);
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
-    int getSandwormCannonInfoCount();
+    int getJMFGNPHDEGDCount();
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelDataOrBuilder> 
-        getSandwormCannonInfoOrBuilderList();
+    java.util.List<? extends emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPFOrBuilder> 
+        getJMFGNPHDEGDOrBuilderList();
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
-    emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelDataOrBuilder getSandwormCannonInfoOrBuilder(
+    emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPFOrBuilder getJMFGNPHDEGDOrBuilder(
         int index);
   }
   /**
@@ -76,7 +76,7 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
       super(builder);
     }
     private _SandwormCannonDetailInfo() {
-      sandwormCannonInfo_ = java.util.Collections.emptyList();
+      jMFGNPHDEGD_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -97,45 +97,45 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.SandwormCannonDetailInfo._SandwormCannonDetailInfo.class, emu.grasscutter.net.proto.SandwormCannonDetailInfo._SandwormCannonDetailInfo.Builder.class);
     }
 
-    public static final int SANDWORM_CANNON_INFO_FIELD_NUMBER = 20000;
+    public static final int JMFGNPHDEGD_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData> sandwormCannonInfo_;
+    private java.util.List<emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF> jMFGNPHDEGD_;
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData> getSandwormCannonInfoList() {
-      return sandwormCannonInfo_;
+    public java.util.List<emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF> getJMFGNPHDEGDList() {
+      return jMFGNPHDEGD_;
     }
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelDataOrBuilder> 
-        getSandwormCannonInfoOrBuilderList() {
-      return sandwormCannonInfo_;
+    public java.util.List<? extends emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPFOrBuilder> 
+        getJMFGNPHDEGDOrBuilderList() {
+      return jMFGNPHDEGD_;
     }
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
     @java.lang.Override
-    public int getSandwormCannonInfoCount() {
-      return sandwormCannonInfo_.size();
+    public int getJMFGNPHDEGDCount() {
+      return jMFGNPHDEGD_.size();
     }
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData getSandwormCannonInfo(int index) {
-      return sandwormCannonInfo_.get(index);
+    public emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF getJMFGNPHDEGD(int index) {
+      return jMFGNPHDEGD_.get(index);
     }
     /**
-     * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+     * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelDataOrBuilder getSandwormCannonInfoOrBuilder(
+    public emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPFOrBuilder getJMFGNPHDEGDOrBuilder(
         int index) {
-      return sandwormCannonInfo_.get(index);
+      return jMFGNPHDEGD_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -152,8 +152,8 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < sandwormCannonInfo_.size(); i++) {
-        output.writeMessage(20000, sandwormCannonInfo_.get(i));
+      for (int i = 0; i < jMFGNPHDEGD_.size(); i++) {
+        output.writeMessage(14, jMFGNPHDEGD_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -161,12 +161,12 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
       int size = 0;
 
           {
-            final int count = sandwormCannonInfo_.size();
+            final int count = jMFGNPHDEGD_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(sandwormCannonInfo_.get(i));
+                .computeMessageSizeNoTag(jMFGNPHDEGD_.get(i));
             }
-            size += 3 * count;
+            size += 1 * count;
           }
       return size;
     }
@@ -192,8 +192,8 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.SandwormCannonDetailInfo._SandwormCannonDetailInfo other = (emu.grasscutter.net.proto.SandwormCannonDetailInfo._SandwormCannonDetailInfo) obj;
 
-      if (!getSandwormCannonInfoList()
-          .equals(other.getSandwormCannonInfoList())) return false;
+      if (!getJMFGNPHDEGDList()
+          .equals(other.getJMFGNPHDEGDList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,9 +205,9 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getSandwormCannonInfoCount() > 0) {
-        hash = (37 * hash) + SANDWORM_CANNON_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getSandwormCannonInfoList().hashCode();
+      if (getJMFGNPHDEGDCount() > 0) {
+        hash = (37 * hash) + JMFGNPHDEGD_FIELD_NUMBER;
+        hash = (53 * hash) + getJMFGNPHDEGDList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -340,11 +340,11 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (sandwormCannonInfoBuilder_ == null) {
-          sandwormCannonInfo_ = java.util.Collections.emptyList();
+        if (jMFGNPHDEGDBuilder_ == null) {
+          jMFGNPHDEGD_ = java.util.Collections.emptyList();
         } else {
-          sandwormCannonInfo_ = null;
-          sandwormCannonInfoBuilder_.clear();
+          jMFGNPHDEGD_ = null;
+          jMFGNPHDEGDBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
         return this;
@@ -380,14 +380,14 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.SandwormCannonDetailInfo._SandwormCannonDetailInfo result) {
-        if (sandwormCannonInfoBuilder_ == null) {
+        if (jMFGNPHDEGDBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0)) {
-            sandwormCannonInfo_ = java.util.Collections.unmodifiableList(sandwormCannonInfo_);
+            jMFGNPHDEGD_ = java.util.Collections.unmodifiableList(jMFGNPHDEGD_);
             bitField0_ = (bitField0_ & ~0x00000001);
           }
-          result.sandwormCannonInfo_ = sandwormCannonInfo_;
+          result.jMFGNPHDEGD_ = jMFGNPHDEGD_;
         } else {
-          result.sandwormCannonInfo_ = sandwormCannonInfoBuilder_.build();
+          result.jMFGNPHDEGD_ = jMFGNPHDEGDBuilder_.build();
         }
       }
 
@@ -407,29 +407,29 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SandwormCannonDetailInfo._SandwormCannonDetailInfo other) {
         if (other == emu.grasscutter.net.proto.SandwormCannonDetailInfo._SandwormCannonDetailInfo.getDefaultInstance()) return this;
-        if (sandwormCannonInfoBuilder_ == null) {
-          if (!other.sandwormCannonInfo_.isEmpty()) {
-            if (sandwormCannonInfo_.isEmpty()) {
-              sandwormCannonInfo_ = other.sandwormCannonInfo_;
+        if (jMFGNPHDEGDBuilder_ == null) {
+          if (!other.jMFGNPHDEGD_.isEmpty()) {
+            if (jMFGNPHDEGD_.isEmpty()) {
+              jMFGNPHDEGD_ = other.jMFGNPHDEGD_;
               bitField0_ = (bitField0_ & ~0x00000001);
             } else {
-              ensureSandwormCannonInfoIsMutable();
-              sandwormCannonInfo_.addAll(other.sandwormCannonInfo_);
+              ensureJMFGNPHDEGDIsMutable();
+              jMFGNPHDEGD_.addAll(other.jMFGNPHDEGD_);
             }
             onChanged();
           }
         } else {
-          if (!other.sandwormCannonInfo_.isEmpty()) {
-            if (sandwormCannonInfoBuilder_.isEmpty()) {
-              sandwormCannonInfoBuilder_.dispose();
-              sandwormCannonInfoBuilder_ = null;
-              sandwormCannonInfo_ = other.sandwormCannonInfo_;
+          if (!other.jMFGNPHDEGD_.isEmpty()) {
+            if (jMFGNPHDEGDBuilder_.isEmpty()) {
+              jMFGNPHDEGDBuilder_.dispose();
+              jMFGNPHDEGDBuilder_ = null;
+              jMFGNPHDEGD_ = other.jMFGNPHDEGD_;
               bitField0_ = (bitField0_ & ~0x00000001);
-              sandwormCannonInfoBuilder_ = 
+              jMFGNPHDEGDBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetSandwormCannonInfoFieldBuilder() : null;
+                   internalGetJMFGNPHDEGDFieldBuilder() : null;
             } else {
-              sandwormCannonInfoBuilder_.addAllMessages(other.sandwormCannonInfo_);
+              jMFGNPHDEGDBuilder_.addAllMessages(other.jMFGNPHDEGD_);
             }
           }
         }
@@ -457,19 +457,19 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 160002: {
-                emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData m =
+              case 114: {
+                emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.parser(),
+                        emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.parser(),
                         extensionRegistry);
-                if (sandwormCannonInfoBuilder_ == null) {
-                  ensureSandwormCannonInfoIsMutable();
-                  sandwormCannonInfo_.add(m);
+                if (jMFGNPHDEGDBuilder_ == null) {
+                  ensureJMFGNPHDEGDIsMutable();
+                  jMFGNPHDEGD_.add(m);
                 } else {
-                  sandwormCannonInfoBuilder_.addMessage(m);
+                  jMFGNPHDEGDBuilder_.addMessage(m);
                 }
                 break;
-              } // case 160002
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,238 +487,238 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData> sandwormCannonInfo_ =
+      private java.util.List<emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF> jMFGNPHDEGD_ =
         java.util.Collections.emptyList();
-      private void ensureSandwormCannonInfoIsMutable() {
+      private void ensureJMFGNPHDEGDIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          sandwormCannonInfo_ = new java.util.ArrayList<emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData>(sandwormCannonInfo_);
+          jMFGNPHDEGD_ = new java.util.ArrayList<emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF>(jMFGNPHDEGD_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelDataOrBuilder> sandwormCannonInfoBuilder_;
+          emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPFOrBuilder> jMFGNPHDEGDBuilder_;
 
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData> getSandwormCannonInfoList() {
-        if (sandwormCannonInfoBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(sandwormCannonInfo_);
+      public java.util.List<emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF> getJMFGNPHDEGDList() {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(jMFGNPHDEGD_);
         } else {
-          return sandwormCannonInfoBuilder_.getMessageList();
+          return jMFGNPHDEGDBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public int getSandwormCannonInfoCount() {
-        if (sandwormCannonInfoBuilder_ == null) {
-          return sandwormCannonInfo_.size();
+      public int getJMFGNPHDEGDCount() {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          return jMFGNPHDEGD_.size();
         } else {
-          return sandwormCannonInfoBuilder_.getCount();
+          return jMFGNPHDEGDBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData getSandwormCannonInfo(int index) {
-        if (sandwormCannonInfoBuilder_ == null) {
-          return sandwormCannonInfo_.get(index);
+      public emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF getJMFGNPHDEGD(int index) {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          return jMFGNPHDEGD_.get(index);
         } else {
-          return sandwormCannonInfoBuilder_.getMessage(index);
+          return jMFGNPHDEGDBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public Builder setSandwormCannonInfo(
-          int index, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData value) {
-        if (sandwormCannonInfoBuilder_ == null) {
+      public Builder setJMFGNPHDEGD(
+          int index, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF value) {
+        if (jMFGNPHDEGDBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureSandwormCannonInfoIsMutable();
-          sandwormCannonInfo_.set(index, value);
+          ensureJMFGNPHDEGDIsMutable();
+          jMFGNPHDEGD_.set(index, value);
           onChanged();
         } else {
-          sandwormCannonInfoBuilder_.setMessage(index, value);
+          jMFGNPHDEGDBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public Builder setSandwormCannonInfo(
-          int index, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder builderForValue) {
-        if (sandwormCannonInfoBuilder_ == null) {
-          ensureSandwormCannonInfoIsMutable();
-          sandwormCannonInfo_.set(index, builderForValue.build());
+      public Builder setJMFGNPHDEGD(
+          int index, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder builderForValue) {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          ensureJMFGNPHDEGDIsMutable();
+          jMFGNPHDEGD_.set(index, builderForValue.build());
           onChanged();
         } else {
-          sandwormCannonInfoBuilder_.setMessage(index, builderForValue.build());
+          jMFGNPHDEGDBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public Builder addSandwormCannonInfo(emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData value) {
-        if (sandwormCannonInfoBuilder_ == null) {
+      public Builder addJMFGNPHDEGD(emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF value) {
+        if (jMFGNPHDEGDBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureSandwormCannonInfoIsMutable();
-          sandwormCannonInfo_.add(value);
+          ensureJMFGNPHDEGDIsMutable();
+          jMFGNPHDEGD_.add(value);
           onChanged();
         } else {
-          sandwormCannonInfoBuilder_.addMessage(value);
+          jMFGNPHDEGDBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public Builder addSandwormCannonInfo(
-          int index, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData value) {
-        if (sandwormCannonInfoBuilder_ == null) {
+      public Builder addJMFGNPHDEGD(
+          int index, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF value) {
+        if (jMFGNPHDEGDBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureSandwormCannonInfoIsMutable();
-          sandwormCannonInfo_.add(index, value);
+          ensureJMFGNPHDEGDIsMutable();
+          jMFGNPHDEGD_.add(index, value);
           onChanged();
         } else {
-          sandwormCannonInfoBuilder_.addMessage(index, value);
+          jMFGNPHDEGDBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public Builder addSandwormCannonInfo(
-          emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder builderForValue) {
-        if (sandwormCannonInfoBuilder_ == null) {
-          ensureSandwormCannonInfoIsMutable();
-          sandwormCannonInfo_.add(builderForValue.build());
+      public Builder addJMFGNPHDEGD(
+          emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder builderForValue) {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          ensureJMFGNPHDEGDIsMutable();
+          jMFGNPHDEGD_.add(builderForValue.build());
           onChanged();
         } else {
-          sandwormCannonInfoBuilder_.addMessage(builderForValue.build());
+          jMFGNPHDEGDBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public Builder addSandwormCannonInfo(
-          int index, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder builderForValue) {
-        if (sandwormCannonInfoBuilder_ == null) {
-          ensureSandwormCannonInfoIsMutable();
-          sandwormCannonInfo_.add(index, builderForValue.build());
+      public Builder addJMFGNPHDEGD(
+          int index, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder builderForValue) {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          ensureJMFGNPHDEGDIsMutable();
+          jMFGNPHDEGD_.add(index, builderForValue.build());
           onChanged();
         } else {
-          sandwormCannonInfoBuilder_.addMessage(index, builderForValue.build());
+          jMFGNPHDEGDBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public Builder addAllSandwormCannonInfo(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData> values) {
-        if (sandwormCannonInfoBuilder_ == null) {
-          ensureSandwormCannonInfoIsMutable();
+      public Builder addAllJMFGNPHDEGD(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF> values) {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          ensureJMFGNPHDEGDIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, sandwormCannonInfo_);
+              values, jMFGNPHDEGD_);
           onChanged();
         } else {
-          sandwormCannonInfoBuilder_.addAllMessages(values);
+          jMFGNPHDEGDBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public Builder clearSandwormCannonInfo() {
-        if (sandwormCannonInfoBuilder_ == null) {
-          sandwormCannonInfo_ = java.util.Collections.emptyList();
+      public Builder clearJMFGNPHDEGD() {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          jMFGNPHDEGD_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
-          sandwormCannonInfoBuilder_.clear();
+          jMFGNPHDEGDBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public Builder removeSandwormCannonInfo(int index) {
-        if (sandwormCannonInfoBuilder_ == null) {
-          ensureSandwormCannonInfoIsMutable();
-          sandwormCannonInfo_.remove(index);
+      public Builder removeJMFGNPHDEGD(int index) {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          ensureJMFGNPHDEGDIsMutable();
+          jMFGNPHDEGD_.remove(index);
           onChanged();
         } else {
-          sandwormCannonInfoBuilder_.remove(index);
+          jMFGNPHDEGDBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder getSandwormCannonInfoBuilder(
+      public emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder getJMFGNPHDEGDBuilder(
           int index) {
-        return internalGetSandwormCannonInfoFieldBuilder().getBuilder(index);
+        return internalGetJMFGNPHDEGDFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelDataOrBuilder getSandwormCannonInfoOrBuilder(
+      public emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPFOrBuilder getJMFGNPHDEGDOrBuilder(
           int index) {
-        if (sandwormCannonInfoBuilder_ == null) {
-          return sandwormCannonInfo_.get(index);  } else {
-          return sandwormCannonInfoBuilder_.getMessageOrBuilder(index);
+        if (jMFGNPHDEGDBuilder_ == null) {
+          return jMFGNPHDEGD_.get(index);  } else {
+          return jMFGNPHDEGDBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelDataOrBuilder> 
-           getSandwormCannonInfoOrBuilderList() {
-        if (sandwormCannonInfoBuilder_ != null) {
-          return sandwormCannonInfoBuilder_.getMessageOrBuilderList();
+      public java.util.List<? extends emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPFOrBuilder> 
+           getJMFGNPHDEGDOrBuilderList() {
+        if (jMFGNPHDEGDBuilder_ != null) {
+          return jMFGNPHDEGDBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(sandwormCannonInfo_);
+          return java.util.Collections.unmodifiableList(jMFGNPHDEGD_);
         }
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder addSandwormCannonInfoBuilder() {
-        return internalGetSandwormCannonInfoFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.getDefaultInstance());
+      public emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder addJMFGNPHDEGDBuilder() {
+        return internalGetJMFGNPHDEGDFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.getDefaultInstance());
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder addSandwormCannonInfoBuilder(
+      public emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder addJMFGNPHDEGDBuilder(
           int index) {
-        return internalGetSandwormCannonInfoFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.getDefaultInstance());
+        return internalGetJMFGNPHDEGDFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.getDefaultInstance());
       }
       /**
-       * <code>repeated .SandwormCannonLevelData sandworm_cannon_info = 20000;</code>
+       * <code>repeated .INNLOCJCOPF JMFGNPHDEGD = 14;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder> 
-           getSandwormCannonInfoBuilderList() {
-        return internalGetSandwormCannonInfoFieldBuilder().getBuilderList();
+      public java.util.List<emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder> 
+           getJMFGNPHDEGDBuilderList() {
+        return internalGetJMFGNPHDEGDFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelDataOrBuilder> 
-          internalGetSandwormCannonInfoFieldBuilder() {
-        if (sandwormCannonInfoBuilder_ == null) {
-          sandwormCannonInfoBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelData.Builder, emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.SandwormCannonLevelDataOrBuilder>(
-                  sandwormCannonInfo_,
+          emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPFOrBuilder> 
+          internalGetJMFGNPHDEGDFieldBuilder() {
+        if (jMFGNPHDEGDBuilder_ == null) {
+          jMFGNPHDEGDBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPF.Builder, emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.INNLOCJCOPFOrBuilder>(
+                  jMFGNPHDEGD_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          sandwormCannonInfo_ = null;
+          jMFGNPHDEGD_ = null;
         }
-        return sandwormCannonInfoBuilder_;
+        return jMFGNPHDEGDBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_SandwormCannonDetailInfo)
@@ -786,25 +786,24 @@ public final class SandwormCannonDetailInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_SandwormCannonDetailInfo.proto\032\035Sandw" +
-      "ormCannonLevelData.proto\"U\n\031_SandwormCan" +
-      "nonDetailInfo\0228\n\024sandworm_cannon_info\030\240\234" +
-      "\001 \003(\0132\030.SandwormCannonLevelDataB\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\037_SandwormCannonDetailInfo.proto\032\021INNLO" +
+      "CJCOPF.proto\">\n\031_SandwormCannonDetailInf" +
+      "o\022!\n\013JMFGNPHDEGD\030\016 \003(\0132\014.INNLOCJCOPFB\033\n\031" +
+      "emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.getDescriptor(),
         });
     internal_static__SandwormCannonDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
     internal_static__SandwormCannonDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SandwormCannonDetailInfo_descriptor,
-        new java.lang.String[] { "SandwormCannonInfo", });
+        new java.lang.String[] { "JMFGNPHDEGD", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.SandwormCannonLevelDataOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.INNLOCJCOPFOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

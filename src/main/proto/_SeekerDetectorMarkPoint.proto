@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message _SeekerDetectorMarkPoint {
+  uint32 group_id = 1;
+  uint32 mark_type = 2;
+  uint32 _mark_map_layer_id = 3;
+  bool MCACNEGBDEM = 4;
+  uint32 _mark_scene_id = 9;
+  uint32 config_id = 12;
+  Vector _mark_pos = 15;
+}

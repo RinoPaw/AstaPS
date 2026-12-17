@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "AKKOOHMLJMA.proto";
+import "InstructionNodeConfigFolderData.proto";
+
+message NDNMGMFECIH {
+  AKKOOHMLJMA KFKFKJNEEAH = 1;
+  InstructionNodeConfigFolderData data = 2;
+}

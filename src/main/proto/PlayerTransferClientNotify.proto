@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PlayerTransferReason.proto";
+
+// CmdId: 3661
+message PlayerTransferClientNotify {
+  PlayerTransferReason transfer_reason = 9;
+}

@@ -1,0 +1,44 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_AquariumSellSettleInfo.proto";
+import "_BirdBallClientSettleInfo.proto";
+import "_CatcafeSettleInfo.proto";
+import "_CeremonyDoodleSettleInfo.proto";
+import "_ClientPlayType.proto";
+import "_CookGameSettleInfo.proto";
+import "_DreamSwitchingSettleInfo.proto";
+import "_FairyTalesFlyppyHatSettleInfo.proto";
+import "_FloatToySettleInfo.proto";
+import "_FruitPickSettleInfo.proto";
+import "_GreatFestivalV2SheetRestoreSettleInfo.proto";
+import "_HolidayResortAdventureSettleInfo.proto";
+import "_LanternRiteV6DanmakuSettleInfo.proto";
+import "_LoliJumpSettleInfo.proto";
+import "_NatlanDrillCollectSettleInfo.proto";
+
+// CmdId: 7345
+message _ActivityClientPlayFinishReq {
+  bool _is_interrupt = 4;
+  _ClientPlayType _client_play_type = 8;
+  uint32 cost_time = 9;
+  uint32 activity_id = 13;
+  uint32 level_id = 14;
+  oneof detail {
+    _FloatToySettleInfo float_toy_info = 331;
+    _DreamSwitchingSettleInfo dream_switching_info = 418;
+    _CeremonyDoodleSettleInfo ceremony_doodle_info = 656;
+    _LanternRiteV6DanmakuSettleInfo lantern_rite_v6_danmaku_info = 661;
+    _FairyTalesFlyppyHatSettleInfo fairy_tales_flyppy_hat_info = 696;
+    _LoliJumpSettleInfo loli_jump_info = 909;
+    _CatcafeSettleInfo catcafe_info = 949;
+    _CookGameSettleInfo cook_game_info = 1338;
+    _GreatFestivalV2SheetRestoreSettleInfo great_festival_v2_sheet_restore_info = 1381;
+    _HolidayResortAdventureSettleInfo holiday_resort_adventure_info = 1578;
+    _AquariumSellSettleInfo aquarium_sell_info = 1681;
+    _NatlanDrillCollectSettleInfo natlan_drill_collect_info = 1830;
+    _FruitPickSettleInfo fruit_pick_info = 1970;
+    _BirdBallClientSettleInfo bird_ball_client_info = 2002;
+  }
+}

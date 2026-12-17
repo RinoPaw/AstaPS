@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25610
+message BeyondDefaultCostumeDataNotify {
+  message BeyondDefaultCustumeInfo {
+    repeated uint32 OEJGFKJMIAJ = 4;
+    repeated uint32 AKFHCAFAPLJ = 5;
+    repeated uint32 GINCMJOOECF = 8;
+    repeated uint32 PBLGIOGIJII = 10;
+  }
+  BeyondDefaultCostumeDataNotify.BeyondDefaultCustumeInfo beyond_default_custume_info = 10;
+}

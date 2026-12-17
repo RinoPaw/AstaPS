@@ -31,27 +31,27 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData> 
+    java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> 
         getPhotoPosDataListList();
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
-    emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData getPhotoPosDataList(int index);
+    emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry getPhotoPosDataList(int index);
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
     int getPhotoPosDataListCount();
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosDataOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder> 
         getPhotoPosDataListOrBuilderList();
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
-    emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosDataOrBuilder getPhotoPosDataListOrBuilder(
+    emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder getPhotoPosDataListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,908 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.class, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.Builder.class);
     }
 
+    public interface PhotoPosDataEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:FleurFairV2PhotoInfo.PhotoPosDataEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 pos_id = 1;</code>
+       * @return The posId.
+       */
+      int getPosId();
+
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return The openTime.
+       */
+      int getOpenTime();
+
+      /**
+       * <code>.Vector center = 4;</code>
+       * @return Whether the center field is set.
+       */
+      boolean hasCenter();
+      /**
+       * <code>.Vector center = 4;</code>
+       * @return The center.
+       */
+      emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter();
+      /**
+       * <code>.Vector center = 4;</code>
+       */
+      emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder();
+
+      /**
+       * <code>bool is_view = 5;</code>
+       * @return The isView.
+       */
+      boolean getIsView();
+    }
+    /**
+     * Protobuf type {@code FleurFairV2PhotoInfo.PhotoPosDataEntry}
+     */
+    public static final class PhotoPosDataEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:FleurFairV2PhotoInfo.PhotoPosDataEntry)
+        PhotoPosDataEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "PhotoPosDataEntry");
+      }
+      // Use PhotoPosDataEntry.newBuilder() to construct.
+      private PhotoPosDataEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private PhotoPosDataEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder.class);
+      }
+
+      private int bitField0_;
+      public static final int POS_ID_FIELD_NUMBER = 1;
+      private int posId_ = 0;
+      /**
+       * <code>uint32 pos_id = 1;</code>
+       * @return The posId.
+       */
+      @java.lang.Override
+      public int getPosId() {
+        return posId_;
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 2;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      public static final int OPEN_TIME_FIELD_NUMBER = 3;
+      private int openTime_ = 0;
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return The openTime.
+       */
+      @java.lang.Override
+      public int getOpenTime() {
+        return openTime_;
+      }
+
+      public static final int CENTER_FIELD_NUMBER = 4;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector center_;
+      /**
+       * <code>.Vector center = 4;</code>
+       * @return Whether the center field is set.
+       */
+      @java.lang.Override
+      public boolean hasCenter() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.Vector center = 4;</code>
+       * @return The center.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter() {
+        return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
+      }
+      /**
+       * <code>.Vector center = 4;</code>
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
+        return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
+      }
+
+      public static final int IS_VIEW_FIELD_NUMBER = 5;
+      private boolean isView_ = false;
+      /**
+       * <code>bool is_view = 5;</code>
+       * @return The isView.
+       */
+      @java.lang.Override
+      public boolean getIsView() {
+        return isView_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (posId_ != 0) {
+          output.writeUInt32(1, posId_);
+        }
+        if (isOpen_ != false) {
+          output.writeBool(2, isOpen_);
+        }
+        if (openTime_ != 0) {
+          output.writeUInt32(3, openTime_);
+        }
+        if (((bitField0_ & 0x00000001) != 0)) {
+          output.writeMessage(4, getCenter());
+        }
+        if (isView_ != false) {
+          output.writeBool(5, isView_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (posId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(1, posId_);
+        }
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(2, isOpen_);
+        }
+        if (openTime_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(3, openTime_);
+        }
+        if (((bitField0_ & 0x00000001) != 0)) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(4, getCenter());
+        }
+        if (isView_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(5, isView_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry other = (emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry) obj;
+
+        if (getPosId()
+            != other.getPosId()) return false;
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (getOpenTime()
+            != other.getOpenTime()) return false;
+        if (hasCenter() != other.hasCenter()) return false;
+        if (hasCenter()) {
+          if (!getCenter()
+              .equals(other.getCenter())) return false;
+        }
+        if (getIsView()
+            != other.getIsView()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + POS_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getPosId();
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+        hash = (53 * hash) + getOpenTime();
+        if (hasCenter()) {
+          hash = (37 * hash) + CENTER_FIELD_NUMBER;
+          hash = (53 * hash) + getCenter().hashCode();
+        }
+        hash = (37 * hash) + IS_VIEW_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsView());
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code FleurFairV2PhotoInfo.PhotoPosDataEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:FleurFairV2PhotoInfo.PhotoPosDataEntry)
+          emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.class, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.newBuilder()
+        private Builder() {
+          maybeForceBuilderInitialization();
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+          maybeForceBuilderInitialization();
+        }
+        private void maybeForceBuilderInitialization() {
+          if (com.google.protobuf.GeneratedMessage
+                  .alwaysUseFieldBuilders) {
+            internalGetCenterFieldBuilder();
+          }
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          posId_ = 0;
+          isOpen_ = false;
+          openTime_ = 0;
+          center_ = null;
+          if (centerBuilder_ != null) {
+            centerBuilder_.dispose();
+            centerBuilder_ = null;
+          }
+          isView_ = false;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry build() {
+          emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry buildPartial() {
+          emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry result = new emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.posId_ = posId_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.openTime_ = openTime_;
+          }
+          int to_bitField0_ = 0;
+          if (((from_bitField0_ & 0x00000008) != 0)) {
+            result.center_ = centerBuilder_ == null
+                ? center_
+                : centerBuilder_.build();
+            to_bitField0_ |= 0x00000001;
+          }
+          if (((from_bitField0_ & 0x00000010) != 0)) {
+            result.isView_ = isView_;
+          }
+          result.bitField0_ |= to_bitField0_;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry other) {
+          if (other == emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.getDefaultInstance()) return this;
+          if (other.getPosId() != 0) {
+            setPosId(other.getPosId());
+          }
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          if (other.getOpenTime() != 0) {
+            setOpenTime(other.getOpenTime());
+          }
+          if (other.hasCenter()) {
+            mergeCenter(other.getCenter());
+          }
+          if (other.getIsView() != false) {
+            setIsView(other.getIsView());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 8: {
+                  posId_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 8
+                case 16: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 16
+                case 24: {
+                  openTime_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 24
+                case 34: {
+                  input.readMessage(
+                      internalGetCenterFieldBuilder().getBuilder(),
+                      extensionRegistry);
+                  bitField0_ |= 0x00000008;
+                  break;
+                } // case 34
+                case 40: {
+                  isView_ = input.readBool();
+                  bitField0_ |= 0x00000010;
+                  break;
+                } // case 40
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int posId_ ;
+        /**
+         * <code>uint32 pos_id = 1;</code>
+         * @return The posId.
+         */
+        @java.lang.Override
+        public int getPosId() {
+          return posId_;
+        }
+        /**
+         * <code>uint32 pos_id = 1;</code>
+         * @param value The posId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setPosId(int value) {
+
+          posId_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 pos_id = 1;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearPosId() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          posId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 2;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int openTime_ ;
+        /**
+         * <code>uint32 open_time = 3;</code>
+         * @return The openTime.
+         */
+        @java.lang.Override
+        public int getOpenTime() {
+          return openTime_;
+        }
+        /**
+         * <code>uint32 open_time = 3;</code>
+         * @param value The openTime to set.
+         * @return This builder for chaining.
+         */
+        public Builder setOpenTime(int value) {
+
+          openTime_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 open_time = 3;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearOpenTime() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          openTime_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private emu.grasscutter.net.proto.VectorOuterClass.Vector center_;
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> centerBuilder_;
+        /**
+         * <code>.Vector center = 4;</code>
+         * @return Whether the center field is set.
+         */
+        public boolean hasCenter() {
+          return ((bitField0_ & 0x00000008) != 0);
+        }
+        /**
+         * <code>.Vector center = 4;</code>
+         * @return The center.
+         */
+        public emu.grasscutter.net.proto.VectorOuterClass.Vector getCenter() {
+          if (centerBuilder_ == null) {
+            return center_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
+          } else {
+            return centerBuilder_.getMessage();
+          }
+        }
+        /**
+         * <code>.Vector center = 4;</code>
+         */
+        public Builder setCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+          if (centerBuilder_ == null) {
+            java.util.Objects.requireNonNull(value);
+            center_ = value;
+          } else {
+            centerBuilder_.setMessage(value);
+          }
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.Vector center = 4;</code>
+         */
+        public Builder setCenter(
+            emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+          if (centerBuilder_ == null) {
+            center_ = builderForValue.build();
+          } else {
+            centerBuilder_.setMessage(builderForValue.build());
+          }
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.Vector center = 4;</code>
+         */
+        public Builder mergeCenter(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+          if (centerBuilder_ == null) {
+            if (((bitField0_ & 0x00000008) != 0) &&
+              center_ != null &&
+              center_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+              getCenterBuilder().mergeFrom(value);
+            } else {
+              center_ = value;
+            }
+          } else {
+            centerBuilder_.mergeFrom(value);
+          }
+          if (center_ != null) {
+            bitField0_ |= 0x00000008;
+            onChanged();
+          }
+          return this;
+        }
+        /**
+         * <code>.Vector center = 4;</code>
+         */
+        public Builder clearCenter() {
+          bitField0_ = (bitField0_ & ~0x00000008);
+          center_ = null;
+          if (centerBuilder_ != null) {
+            centerBuilder_.dispose();
+            centerBuilder_ = null;
+          }
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>.Vector center = 4;</code>
+         */
+        public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getCenterBuilder() {
+          bitField0_ |= 0x00000008;
+          onChanged();
+          return internalGetCenterFieldBuilder().getBuilder();
+        }
+        /**
+         * <code>.Vector center = 4;</code>
+         */
+        public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getCenterOrBuilder() {
+          if (centerBuilder_ != null) {
+            return centerBuilder_.getMessageOrBuilder();
+          } else {
+            return center_ == null ?
+                emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : center_;
+          }
+        }
+        /**
+         * <code>.Vector center = 4;</code>
+         */
+        private com.google.protobuf.SingleFieldBuilder<
+            emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+            internalGetCenterFieldBuilder() {
+          if (centerBuilder_ == null) {
+            centerBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+                emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                    getCenter(),
+                    getParentForChildren(),
+                    isClean());
+            center_ = null;
+          }
+          return centerBuilder_;
+        }
+
+        private boolean isView_ ;
+        /**
+         * <code>bool is_view = 5;</code>
+         * @return The isView.
+         */
+        @java.lang.Override
+        public boolean getIsView() {
+          return isView_;
+        }
+        /**
+         * <code>bool is_view = 5;</code>
+         * @param value The isView to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsView(boolean value) {
+
+          isView_ = value;
+          bitField0_ |= 0x00000010;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_view = 5;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsView() {
+          bitField0_ = (bitField0_ & ~0x00000010);
+          isView_ = false;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:FleurFairV2PhotoInfo.PhotoPosDataEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:FleurFairV2PhotoInfo.PhotoPosDataEntry)
+      private static final emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry();
+      }
+
+      public static emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<PhotoPosDataEntry>
+          PARSER = new com.google.protobuf.AbstractParser<PhotoPosDataEntry>() {
+        @java.lang.Override
+        public PhotoPosDataEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<PhotoPosDataEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<PhotoPosDataEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
     public static final int PHOTO_POS_DATA_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData> photoPosDataList_;
+    private java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> photoPosDataList_;
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData> getPhotoPosDataListList() {
+    public java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> getPhotoPosDataListList() {
       return photoPosDataList_;
     }
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosDataOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder> 
         getPhotoPosDataListOrBuilderList() {
       return photoPosDataList_;
     }
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
     @java.lang.Override
     public int getPhotoPosDataListCount() {
       return photoPosDataList_.size();
     }
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData getPhotoPosDataList(int index) {
+    public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry getPhotoPosDataList(int index) {
       return photoPosDataList_.get(index);
     }
     /**
-     * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+     * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosDataOrBuilder getPhotoPosDataListOrBuilder(
+    public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder getPhotoPosDataListOrBuilder(
         int index) {
       return photoPosDataList_.get(index);
     }
@@ -458,9 +1323,9 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
                 done = true;
                 break;
               case 10: {
-                emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData m =
+                emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.parser(),
+                        emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.parser(),
                         extensionRegistry);
                 if (photoPosDataListBuilder_ == null) {
                   ensurePhotoPosDataListIsMutable();
@@ -487,22 +1352,22 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData> photoPosDataList_ =
+      private java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> photoPosDataList_ =
         java.util.Collections.emptyList();
       private void ensurePhotoPosDataListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          photoPosDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData>(photoPosDataList_);
+          photoPosDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry>(photoPosDataList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosDataOrBuilder> photoPosDataListBuilder_;
+          emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder> photoPosDataListBuilder_;
 
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData> getPhotoPosDataListList() {
+      public java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> getPhotoPosDataListList() {
         if (photoPosDataListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(photoPosDataList_);
         } else {
@@ -510,7 +1375,7 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
       public int getPhotoPosDataListCount() {
         if (photoPosDataListBuilder_ == null) {
@@ -520,9 +1385,9 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData getPhotoPosDataList(int index) {
+      public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry getPhotoPosDataList(int index) {
         if (photoPosDataListBuilder_ == null) {
           return photoPosDataList_.get(index);
         } else {
@@ -530,10 +1395,10 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
       public Builder setPhotoPosDataList(
-          int index, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData value) {
+          int index, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry value) {
         if (photoPosDataListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensurePhotoPosDataListIsMutable();
@@ -545,10 +1410,10 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
       public Builder setPhotoPosDataList(
-          int index, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder builderForValue) {
         if (photoPosDataListBuilder_ == null) {
           ensurePhotoPosDataListIsMutable();
           photoPosDataList_.set(index, builderForValue.build());
@@ -559,9 +1424,9 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
-      public Builder addPhotoPosDataList(emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData value) {
+      public Builder addPhotoPosDataList(emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry value) {
         if (photoPosDataListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensurePhotoPosDataListIsMutable();
@@ -573,10 +1438,10 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
       public Builder addPhotoPosDataList(
-          int index, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData value) {
+          int index, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry value) {
         if (photoPosDataListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensurePhotoPosDataListIsMutable();
@@ -588,10 +1453,10 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
       public Builder addPhotoPosDataList(
-          emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder builderForValue) {
+          emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder builderForValue) {
         if (photoPosDataListBuilder_ == null) {
           ensurePhotoPosDataListIsMutable();
           photoPosDataList_.add(builderForValue.build());
@@ -602,10 +1467,10 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
       public Builder addPhotoPosDataList(
-          int index, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder builderForValue) {
         if (photoPosDataListBuilder_ == null) {
           ensurePhotoPosDataListIsMutable();
           photoPosDataList_.add(index, builderForValue.build());
@@ -616,10 +1481,10 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
       public Builder addAllPhotoPosDataList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry> values) {
         if (photoPosDataListBuilder_ == null) {
           ensurePhotoPosDataListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1496,7 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
       public Builder clearPhotoPosDataList() {
         if (photoPosDataListBuilder_ == null) {
@@ -644,7 +1509,7 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
       public Builder removePhotoPosDataList(int index) {
         if (photoPosDataListBuilder_ == null) {
@@ -657,16 +1522,16 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder getPhotoPosDataListBuilder(
+      public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder getPhotoPosDataListBuilder(
           int index) {
         return internalGetPhotoPosDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosDataOrBuilder getPhotoPosDataListOrBuilder(
+      public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder getPhotoPosDataListOrBuilder(
           int index) {
         if (photoPosDataListBuilder_ == null) {
           return photoPosDataList_.get(index);  } else {
@@ -674,9 +1539,9 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosDataOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder> 
            getPhotoPosDataListOrBuilderList() {
         if (photoPosDataListBuilder_ != null) {
           return photoPosDataListBuilder_.getMessageOrBuilderList();
@@ -685,33 +1550,33 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
         }
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder addPhotoPosDataListBuilder() {
+      public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder addPhotoPosDataListBuilder() {
         return internalGetPhotoPosDataListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.getDefaultInstance());
+            emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
-      public emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder addPhotoPosDataListBuilder(
+      public emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder addPhotoPosDataListBuilder(
           int index) {
         return internalGetPhotoPosDataListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.getDefaultInstance());
+            index, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .FleurFairV2PhotoPosData photo_pos_data_list = 1;</code>
+       * <code>repeated .FleurFairV2PhotoInfo.PhotoPosDataEntry photo_pos_data_list = 1;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder> 
            getPhotoPosDataListBuilderList() {
         return internalGetPhotoPosDataListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosDataOrBuilder> 
+          emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder> 
           internalGetPhotoPosDataListFieldBuilder() {
         if (photoPosDataListBuilder_ == null) {
           photoPosDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosData.Builder, emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.FleurFairV2PhotoPosDataOrBuilder>(
+              emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntry.Builder, emu.grasscutter.net.proto.FleurFairV2PhotoInfoOuterClass.FleurFairV2PhotoInfo.PhotoPosDataEntryOrBuilder>(
                   photoPosDataList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +1642,11 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_FleurFairV2PhotoInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,16 +1656,20 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032FleurFairV2PhotoInfo.proto\032\035FleurFairV" +
-      "2PhotoPosData.proto\"M\n\024FleurFairV2PhotoI" +
-      "nfo\0225\n\023photo_pos_data_list\030\001 \003(\0132\030.Fleur" +
-      "FairV2PhotoPosDataB\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "\n\032FleurFairV2PhotoInfo.proto\032\014Vector.pro" +
+      "to\"\317\001\n\024FleurFairV2PhotoInfo\022D\n\023photo_pos" +
+      "_data_list\030\001 \003(\0132\'.FleurFairV2PhotoInfo." +
+      "PhotoPosDataEntry\032q\n\021PhotoPosDataEntry\022\016" +
+      "\n\006pos_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\021\n\topen_" +
+      "time\030\003 \001(\r\022\027\n\006center\030\004 \001(\0132\007.Vector\022\017\n\007i" +
+      "s_view\030\005 \001(\010B;\n\031emu.grasscutter.net.prot" +
+      "oB\036FleurFairV2PhotoInfoOuterClassb\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.VectorOuterClass.getDescriptor(),
         });
     internal_static_FleurFairV2PhotoInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -803,8 +1677,14 @@ public final class FleurFairV2PhotoInfoOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FleurFairV2PhotoInfo_descriptor,
         new java.lang.String[] { "PhotoPosDataList", });
+    internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_descriptor =
+      internal_static_FleurFairV2PhotoInfo_descriptor.getNestedType(0);
+    internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static_FleurFairV2PhotoInfo_PhotoPosDataEntry_descriptor,
+        new java.lang.String[] { "PosId", "IsOpen", "OpenTime", "Center", "IsView", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.FleurFairV2PhotoPosDataOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

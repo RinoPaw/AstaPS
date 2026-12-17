@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+
+message BeyondEntityNameplateConfig {
+  int32 nameplate_id = 1;
+  int32 MKMMKIGKFHF = 2;
+  bool is_active = 3;
+  BeyondConfigReferenceConfig OHJPOFMNFBK = 4;
+}

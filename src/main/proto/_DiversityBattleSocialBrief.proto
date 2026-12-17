@@ -2,10 +2,13 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "JHJLAHGFBEN.proto";
+import "FOAHEFHHIHN.proto";
 
 message _DiversityBattleSocialBrief {
-  repeated JHJLAHGFBEN team_list = 2;
-  uint32 difficulty_id = 13;
-  uint32 score = 9;
+  message TeamEntry {
+    repeated FOAHEFHHIHN CGKMPBLDLJG = 6;
+  }
+  uint32 difficulty_id = 10;
+  repeated _DiversityBattleSocialBrief.TeamEntry team_list = 14;
+  uint32 score = 15;
 }

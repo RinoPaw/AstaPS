@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HNPKAEBENKC.proto";
+
+message BeyondTypedGuid {
+  HNPKAEBENKC GDCCPOEDNPH = 1;
+  HNPKAEBENKC LBOIINIBNJF = 2;
+  HNPKAEBENKC MAFJLIKMPEM = 3;
+  HNPKAEBENKC PAMELOOACKE = 4;
+  uint32 id = 5;
+}

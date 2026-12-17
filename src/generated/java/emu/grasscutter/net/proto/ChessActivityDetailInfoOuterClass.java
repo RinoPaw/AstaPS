@@ -31,6 +31,36 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 level = 1;</code>
+     * @return The level.
+     */
+    int getLevel();
+
+    /**
+     * <code>uint32 exp = 2;</code>
+     * @return The exp.
+     */
+    int getExp();
+
+    /**
+     * <code>bool is_teach_dungeon_finished = 3;</code>
+     * @return The isTeachDungeonFinished.
+     */
+    boolean getIsTeachDungeonFinished();
+
+    /**
+     * <code>uint32 LHJGGCEAHGP = 4;</code>
+     * @return The lHJGGCEAHGP.
+     */
+    int getLHJGGCEAHGP();
+
+    /**
+     * <code>uint32 FGKHNDJEJHB = 5;</code>
+     * @return The fGKHNDJEJHB.
+     */
+    int getFGKHNDJEJHB();
+
+    /**
      * <code>repeated uint32 finished_map_id_list = 6;</code>
      * @return A list containing the finishedMapIdList.
      */
@@ -48,52 +78,22 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
     int getFinishedMapIdList(int index);
 
     /**
-     * <code>uint32 MMJCFABPFPE = 20000;</code>
-     * @return The mMJCFABPFPE.
+     * <code>uint32 KCBOMFMBFIK = 7;</code>
+     * @return The kCBOMFMBFIK.
      */
-    int getMMJCFABPFPE();
-
-    /**
-     * <code>uint32 level = 1;</code>
-     * @return The level.
-     */
-    int getLevel();
-
-    /**
-     * <code>uint32 MNMFHCLBLMH = 20001;</code>
-     * @return The mNMFHCLBLMH.
-     */
-    int getMNMFHCLBLMH();
-
-    /**
-     * <code>uint32 AIHKOHFLHLC = 20002;</code>
-     * @return The aIHKOHFLHLC.
-     */
-    int getAIHKOHFLHLC();
-
-    /**
-     * <code>uint32 exp = 2;</code>
-     * @return The exp.
-     */
-    int getExp();
-
-    /**
-     * <code>bool is_teach_dungeon_finished = 3;</code>
-     * @return The isTeachDungeonFinished.
-     */
-    boolean getIsTeachDungeonFinished();
-
-    /**
-     * <code>bool is_content_closed = 9;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
+    int getKCBOMFMBFIK();
 
     /**
      * <code>uint32 content_close_time = 8;</code>
      * @return The contentCloseTime.
      */
     int getContentCloseTime();
+
+    /**
+     * <code>bool is_content_closed = 9;</code>
+     * @return The isContentClosed.
+     */
+    boolean getIsContentClosed();
   }
   /**
    * Protobuf type {@code ChessActivityDetailInfo}
@@ -138,6 +138,61 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.ChessActivityDetailInfoOuterClass.ChessActivityDetailInfo.class, emu.grasscutter.net.proto.ChessActivityDetailInfoOuterClass.ChessActivityDetailInfo.Builder.class);
     }
 
+    public static final int LEVEL_FIELD_NUMBER = 1;
+    private int level_ = 0;
+    /**
+     * <code>uint32 level = 1;</code>
+     * @return The level.
+     */
+    @java.lang.Override
+    public int getLevel() {
+      return level_;
+    }
+
+    public static final int EXP_FIELD_NUMBER = 2;
+    private int exp_ = 0;
+    /**
+     * <code>uint32 exp = 2;</code>
+     * @return The exp.
+     */
+    @java.lang.Override
+    public int getExp() {
+      return exp_;
+    }
+
+    public static final int IS_TEACH_DUNGEON_FINISHED_FIELD_NUMBER = 3;
+    private boolean isTeachDungeonFinished_ = false;
+    /**
+     * <code>bool is_teach_dungeon_finished = 3;</code>
+     * @return The isTeachDungeonFinished.
+     */
+    @java.lang.Override
+    public boolean getIsTeachDungeonFinished() {
+      return isTeachDungeonFinished_;
+    }
+
+    public static final int LHJGGCEAHGP_FIELD_NUMBER = 4;
+    private int lHJGGCEAHGP_ = 0;
+    /**
+     * <code>uint32 LHJGGCEAHGP = 4;</code>
+     * @return The lHJGGCEAHGP.
+     */
+    @java.lang.Override
+    public int getLHJGGCEAHGP() {
+      return lHJGGCEAHGP_;
+    }
+
+    public static final int FGKHNDJEJHB_FIELD_NUMBER = 5;
+    private int fGKHNDJEJHB_ = 0;
+    /**
+     * <code>uint32 FGKHNDJEJHB = 5;</code>
+     * @return The fGKHNDJEJHB.
+     */
+    @java.lang.Override
+    public int getFGKHNDJEJHB() {
+      return fGKHNDJEJHB_;
+    }
+
     public static final int FINISHED_MAP_ID_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList finishedMapIdList_ =
@@ -168,81 +223,15 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
     }
     private int finishedMapIdListMemoizedSerializedSize = -1;
 
-    public static final int MMJCFABPFPE_FIELD_NUMBER = 20000;
-    private int mMJCFABPFPE_ = 0;
+    public static final int KCBOMFMBFIK_FIELD_NUMBER = 7;
+    private int kCBOMFMBFIK_ = 0;
     /**
-     * <code>uint32 MMJCFABPFPE = 20000;</code>
-     * @return The mMJCFABPFPE.
+     * <code>uint32 KCBOMFMBFIK = 7;</code>
+     * @return The kCBOMFMBFIK.
      */
     @java.lang.Override
-    public int getMMJCFABPFPE() {
-      return mMJCFABPFPE_;
-    }
-
-    public static final int LEVEL_FIELD_NUMBER = 1;
-    private int level_ = 0;
-    /**
-     * <code>uint32 level = 1;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      return level_;
-    }
-
-    public static final int MNMFHCLBLMH_FIELD_NUMBER = 20001;
-    private int mNMFHCLBLMH_ = 0;
-    /**
-     * <code>uint32 MNMFHCLBLMH = 20001;</code>
-     * @return The mNMFHCLBLMH.
-     */
-    @java.lang.Override
-    public int getMNMFHCLBLMH() {
-      return mNMFHCLBLMH_;
-    }
-
-    public static final int AIHKOHFLHLC_FIELD_NUMBER = 20002;
-    private int aIHKOHFLHLC_ = 0;
-    /**
-     * <code>uint32 AIHKOHFLHLC = 20002;</code>
-     * @return The aIHKOHFLHLC.
-     */
-    @java.lang.Override
-    public int getAIHKOHFLHLC() {
-      return aIHKOHFLHLC_;
-    }
-
-    public static final int EXP_FIELD_NUMBER = 2;
-    private int exp_ = 0;
-    /**
-     * <code>uint32 exp = 2;</code>
-     * @return The exp.
-     */
-    @java.lang.Override
-    public int getExp() {
-      return exp_;
-    }
-
-    public static final int IS_TEACH_DUNGEON_FINISHED_FIELD_NUMBER = 3;
-    private boolean isTeachDungeonFinished_ = false;
-    /**
-     * <code>bool is_teach_dungeon_finished = 3;</code>
-     * @return The isTeachDungeonFinished.
-     */
-    @java.lang.Override
-    public boolean getIsTeachDungeonFinished() {
-      return isTeachDungeonFinished_;
-    }
-
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 9;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 9;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
+    public int getKCBOMFMBFIK() {
+      return kCBOMFMBFIK_;
     }
 
     public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 8;
@@ -254,6 +243,17 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
     @java.lang.Override
     public int getContentCloseTime() {
       return contentCloseTime_;
+    }
+
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 9;
+    private boolean isContentClosed_ = false;
+    /**
+     * <code>bool is_content_closed = 9;</code>
+     * @return The isContentClosed.
+     */
+    @java.lang.Override
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -280,6 +280,12 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       if (isTeachDungeonFinished_ != false) {
         output.writeBool(3, isTeachDungeonFinished_);
       }
+      if (lHJGGCEAHGP_ != 0) {
+        output.writeUInt32(4, lHJGGCEAHGP_);
+      }
+      if (fGKHNDJEJHB_ != 0) {
+        output.writeUInt32(5, fGKHNDJEJHB_);
+      }
       if (getFinishedMapIdListList().size() > 0) {
         output.writeUInt32NoTag(50);
         output.writeUInt32NoTag(finishedMapIdListMemoizedSerializedSize);
@@ -287,20 +293,14 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       for (int i = 0; i < finishedMapIdList_.size(); i++) {
         output.writeUInt32NoTag(finishedMapIdList_.getInt(i));
       }
+      if (kCBOMFMBFIK_ != 0) {
+        output.writeUInt32(7, kCBOMFMBFIK_);
+      }
       if (contentCloseTime_ != 0) {
         output.writeUInt32(8, contentCloseTime_);
       }
       if (isContentClosed_ != false) {
         output.writeBool(9, isContentClosed_);
-      }
-      if (mMJCFABPFPE_ != 0) {
-        output.writeUInt32(20000, mMJCFABPFPE_);
-      }
-      if (mNMFHCLBLMH_ != 0) {
-        output.writeUInt32(20001, mNMFHCLBLMH_);
-      }
-      if (aIHKOHFLHLC_ != 0) {
-        output.writeUInt32(20002, aIHKOHFLHLC_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -318,6 +318,14 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(3, isTeachDungeonFinished_);
       }
+      if (lHJGGCEAHGP_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, lHJGGCEAHGP_);
+      }
+      if (fGKHNDJEJHB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, fGKHNDJEJHB_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < finishedMapIdList_.size(); i++) {
@@ -332,6 +340,10 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
         }
         finishedMapIdListMemoizedSerializedSize = dataSize;
       }
+      if (kCBOMFMBFIK_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, kCBOMFMBFIK_);
+      }
       if (contentCloseTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, contentCloseTime_);
@@ -339,18 +351,6 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       if (isContentClosed_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(9, isContentClosed_);
-      }
-      if (mMJCFABPFPE_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, mMJCFABPFPE_);
-      }
-      if (mNMFHCLBLMH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, mNMFHCLBLMH_);
-      }
-      if (aIHKOHFLHLC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, aIHKOHFLHLC_);
       }
       return size;
     }
@@ -376,24 +376,24 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.ChessActivityDetailInfoOuterClass.ChessActivityDetailInfo other = (emu.grasscutter.net.proto.ChessActivityDetailInfoOuterClass.ChessActivityDetailInfo) obj;
 
-      if (!getFinishedMapIdListList()
-          .equals(other.getFinishedMapIdListList())) return false;
-      if (getMMJCFABPFPE()
-          != other.getMMJCFABPFPE()) return false;
       if (getLevel()
           != other.getLevel()) return false;
-      if (getMNMFHCLBLMH()
-          != other.getMNMFHCLBLMH()) return false;
-      if (getAIHKOHFLHLC()
-          != other.getAIHKOHFLHLC()) return false;
       if (getExp()
           != other.getExp()) return false;
       if (getIsTeachDungeonFinished()
           != other.getIsTeachDungeonFinished()) return false;
-      if (getIsContentClosed()
-          != other.getIsContentClosed()) return false;
+      if (getLHJGGCEAHGP()
+          != other.getLHJGGCEAHGP()) return false;
+      if (getFGKHNDJEJHB()
+          != other.getFGKHNDJEJHB()) return false;
+      if (!getFinishedMapIdListList()
+          .equals(other.getFinishedMapIdListList())) return false;
+      if (getKCBOMFMBFIK()
+          != other.getKCBOMFMBFIK()) return false;
       if (getContentCloseTime()
           != other.getContentCloseTime()) return false;
+      if (getIsContentClosed()
+          != other.getIsContentClosed()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -405,28 +405,28 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getFinishedMapIdListCount() > 0) {
-        hash = (37 * hash) + FINISHED_MAP_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getFinishedMapIdListList().hashCode();
-      }
-      hash = (37 * hash) + MMJCFABPFPE_FIELD_NUMBER;
-      hash = (53 * hash) + getMMJCFABPFPE();
       hash = (37 * hash) + LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getLevel();
-      hash = (37 * hash) + MNMFHCLBLMH_FIELD_NUMBER;
-      hash = (53 * hash) + getMNMFHCLBLMH();
-      hash = (37 * hash) + AIHKOHFLHLC_FIELD_NUMBER;
-      hash = (53 * hash) + getAIHKOHFLHLC();
       hash = (37 * hash) + EXP_FIELD_NUMBER;
       hash = (53 * hash) + getExp();
       hash = (37 * hash) + IS_TEACH_DUNGEON_FINISHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsTeachDungeonFinished());
+      hash = (37 * hash) + LHJGGCEAHGP_FIELD_NUMBER;
+      hash = (53 * hash) + getLHJGGCEAHGP();
+      hash = (37 * hash) + FGKHNDJEJHB_FIELD_NUMBER;
+      hash = (53 * hash) + getFGKHNDJEJHB();
+      if (getFinishedMapIdListCount() > 0) {
+        hash = (37 * hash) + FINISHED_MAP_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getFinishedMapIdListList().hashCode();
+      }
+      hash = (37 * hash) + KCBOMFMBFIK_FIELD_NUMBER;
+      hash = (53 * hash) + getKCBOMFMBFIK();
+      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getContentCloseTime();
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
-      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentCloseTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -558,15 +558,15 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        finishedMapIdList_ = emptyIntList();
-        mMJCFABPFPE_ = 0;
         level_ = 0;
-        mNMFHCLBLMH_ = 0;
-        aIHKOHFLHLC_ = 0;
         exp_ = 0;
         isTeachDungeonFinished_ = false;
-        isContentClosed_ = false;
+        lHJGGCEAHGP_ = 0;
+        fGKHNDJEJHB_ = 0;
+        finishedMapIdList_ = emptyIntList();
+        kCBOMFMBFIK_ = 0;
         contentCloseTime_ = 0;
+        isContentClosed_ = false;
         return this;
       }
 
@@ -601,32 +601,32 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.ChessActivityDetailInfoOuterClass.ChessActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.level_ = level_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.exp_ = exp_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.isTeachDungeonFinished_ = isTeachDungeonFinished_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.lHJGGCEAHGP_ = lHJGGCEAHGP_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.fGKHNDJEJHB_ = fGKHNDJEJHB_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
           finishedMapIdList_.makeImmutable();
           result.finishedMapIdList_ = finishedMapIdList_;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mMJCFABPFPE_ = mMJCFABPFPE_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.level_ = level_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.mNMFHCLBLMH_ = mNMFHCLBLMH_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.aIHKOHFLHLC_ = aIHKOHFLHLC_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.exp_ = exp_;
-        }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.isTeachDungeonFinished_ = isTeachDungeonFinished_;
+          result.kCBOMFMBFIK_ = kCBOMFMBFIK_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
+          result.contentCloseTime_ = contentCloseTime_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.contentCloseTime_ = contentCloseTime_;
+          result.isContentClosed_ = isContentClosed_;
         }
       }
 
@@ -642,28 +642,8 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChessActivityDetailInfoOuterClass.ChessActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.ChessActivityDetailInfoOuterClass.ChessActivityDetailInfo.getDefaultInstance()) return this;
-        if (!other.finishedMapIdList_.isEmpty()) {
-          if (finishedMapIdList_.isEmpty()) {
-            finishedMapIdList_ = other.finishedMapIdList_;
-            finishedMapIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureFinishedMapIdListIsMutable();
-            finishedMapIdList_.addAll(other.finishedMapIdList_);
-          }
-          onChanged();
-        }
-        if (other.getMMJCFABPFPE() != 0) {
-          setMMJCFABPFPE(other.getMMJCFABPFPE());
-        }
         if (other.getLevel() != 0) {
           setLevel(other.getLevel());
-        }
-        if (other.getMNMFHCLBLMH() != 0) {
-          setMNMFHCLBLMH(other.getMNMFHCLBLMH());
-        }
-        if (other.getAIHKOHFLHLC() != 0) {
-          setAIHKOHFLHLC(other.getAIHKOHFLHLC());
         }
         if (other.getExp() != 0) {
           setExp(other.getExp());
@@ -671,11 +651,31 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
         if (other.getIsTeachDungeonFinished() != false) {
           setIsTeachDungeonFinished(other.getIsTeachDungeonFinished());
         }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
+        if (other.getLHJGGCEAHGP() != 0) {
+          setLHJGGCEAHGP(other.getLHJGGCEAHGP());
+        }
+        if (other.getFGKHNDJEJHB() != 0) {
+          setFGKHNDJEJHB(other.getFGKHNDJEJHB());
+        }
+        if (!other.finishedMapIdList_.isEmpty()) {
+          if (finishedMapIdList_.isEmpty()) {
+            finishedMapIdList_ = other.finishedMapIdList_;
+            finishedMapIdList_.makeImmutable();
+            bitField0_ |= 0x00000020;
+          } else {
+            ensureFinishedMapIdListIsMutable();
+            finishedMapIdList_.addAll(other.finishedMapIdList_);
+          }
+          onChanged();
+        }
+        if (other.getKCBOMFMBFIK() != 0) {
+          setKCBOMFMBFIK(other.getKCBOMFMBFIK());
         }
         if (other.getContentCloseTime() != 0) {
           setContentCloseTime(other.getContentCloseTime());
+        }
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -703,19 +703,29 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 level_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 exp_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isTeachDungeonFinished_ = input.readBool();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
+              case 32: {
+                lHJGGCEAHGP_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
+              case 40: {
+                fGKHNDJEJHB_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 40
               case 48: {
                 int v = input.readUInt32();
                 ensureFinishedMapIdListIsMutable();
@@ -732,31 +742,21 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
                 input.popLimit(limit);
                 break;
               } // case 50
+              case 56: {
+                kCBOMFMBFIK_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 56
               case 64: {
                 contentCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 64
               case 72: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 72
-              case 160000: {
-                mMJCFABPFPE_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
-              case 160008: {
-                mNMFHCLBLMH_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160008
-              case 160016: {
-                aIHKOHFLHLC_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -774,12 +774,172 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
+      private int level_ ;
+      /**
+       * <code>uint32 level = 1;</code>
+       * @return The level.
+       */
+      @java.lang.Override
+      public int getLevel() {
+        return level_;
+      }
+      /**
+       * <code>uint32 level = 1;</code>
+       * @param value The level to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevel(int value) {
+
+        level_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevel() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        level_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int exp_ ;
+      /**
+       * <code>uint32 exp = 2;</code>
+       * @return The exp.
+       */
+      @java.lang.Override
+      public int getExp() {
+        return exp_;
+      }
+      /**
+       * <code>uint32 exp = 2;</code>
+       * @param value The exp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExp(int value) {
+
+        exp_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 exp = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExp() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        exp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isTeachDungeonFinished_ ;
+      /**
+       * <code>bool is_teach_dungeon_finished = 3;</code>
+       * @return The isTeachDungeonFinished.
+       */
+      @java.lang.Override
+      public boolean getIsTeachDungeonFinished() {
+        return isTeachDungeonFinished_;
+      }
+      /**
+       * <code>bool is_teach_dungeon_finished = 3;</code>
+       * @param value The isTeachDungeonFinished to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsTeachDungeonFinished(boolean value) {
+
+        isTeachDungeonFinished_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_teach_dungeon_finished = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsTeachDungeonFinished() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        isTeachDungeonFinished_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int lHJGGCEAHGP_ ;
+      /**
+       * <code>uint32 LHJGGCEAHGP = 4;</code>
+       * @return The lHJGGCEAHGP.
+       */
+      @java.lang.Override
+      public int getLHJGGCEAHGP() {
+        return lHJGGCEAHGP_;
+      }
+      /**
+       * <code>uint32 LHJGGCEAHGP = 4;</code>
+       * @param value The lHJGGCEAHGP to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLHJGGCEAHGP(int value) {
+
+        lHJGGCEAHGP_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 LHJGGCEAHGP = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLHJGGCEAHGP() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        lHJGGCEAHGP_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int fGKHNDJEJHB_ ;
+      /**
+       * <code>uint32 FGKHNDJEJHB = 5;</code>
+       * @return The fGKHNDJEJHB.
+       */
+      @java.lang.Override
+      public int getFGKHNDJEJHB() {
+        return fGKHNDJEJHB_;
+      }
+      /**
+       * <code>uint32 FGKHNDJEJHB = 5;</code>
+       * @param value The fGKHNDJEJHB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFGKHNDJEJHB(int value) {
+
+        fGKHNDJEJHB_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 FGKHNDJEJHB = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFGKHNDJEJHB() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        fGKHNDJEJHB_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList finishedMapIdList_ = emptyIntList();
       private void ensureFinishedMapIdListIsMutable() {
         if (!finishedMapIdList_.isModifiable()) {
           finishedMapIdList_ = makeMutableCopy(finishedMapIdList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000020;
       }
       /**
        * <code>repeated uint32 finished_map_id_list = 6;</code>
@@ -816,7 +976,7 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
 
         ensureFinishedMapIdListIsMutable();
         finishedMapIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -829,7 +989,7 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
 
         ensureFinishedMapIdListIsMutable();
         finishedMapIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -843,7 +1003,7 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
         ensureFinishedMapIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, finishedMapIdList_);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -853,231 +1013,39 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
        */
       public Builder clearFinishedMapIdList() {
         finishedMapIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int mMJCFABPFPE_ ;
-      /**
-       * <code>uint32 MMJCFABPFPE = 20000;</code>
-       * @return The mMJCFABPFPE.
-       */
-      @java.lang.Override
-      public int getMMJCFABPFPE() {
-        return mMJCFABPFPE_;
-      }
-      /**
-       * <code>uint32 MMJCFABPFPE = 20000;</code>
-       * @param value The mMJCFABPFPE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMMJCFABPFPE(int value) {
-
-        mMJCFABPFPE_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 MMJCFABPFPE = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMMJCFABPFPE() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        mMJCFABPFPE_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int level_ ;
-      /**
-       * <code>uint32 level = 1;</code>
-       * @return The level.
-       */
-      @java.lang.Override
-      public int getLevel() {
-        return level_;
-      }
-      /**
-       * <code>uint32 level = 1;</code>
-       * @param value The level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevel(int value) {
-
-        level_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevel() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        level_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int mNMFHCLBLMH_ ;
-      /**
-       * <code>uint32 MNMFHCLBLMH = 20001;</code>
-       * @return The mNMFHCLBLMH.
-       */
-      @java.lang.Override
-      public int getMNMFHCLBLMH() {
-        return mNMFHCLBLMH_;
-      }
-      /**
-       * <code>uint32 MNMFHCLBLMH = 20001;</code>
-       * @param value The mNMFHCLBLMH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMNMFHCLBLMH(int value) {
-
-        mNMFHCLBLMH_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 MNMFHCLBLMH = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMNMFHCLBLMH() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        mNMFHCLBLMH_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int aIHKOHFLHLC_ ;
-      /**
-       * <code>uint32 AIHKOHFLHLC = 20002;</code>
-       * @return The aIHKOHFLHLC.
-       */
-      @java.lang.Override
-      public int getAIHKOHFLHLC() {
-        return aIHKOHFLHLC_;
-      }
-      /**
-       * <code>uint32 AIHKOHFLHLC = 20002;</code>
-       * @param value The aIHKOHFLHLC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAIHKOHFLHLC(int value) {
-
-        aIHKOHFLHLC_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 AIHKOHFLHLC = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAIHKOHFLHLC() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        aIHKOHFLHLC_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int exp_ ;
-      /**
-       * <code>uint32 exp = 2;</code>
-       * @return The exp.
-       */
-      @java.lang.Override
-      public int getExp() {
-        return exp_;
-      }
-      /**
-       * <code>uint32 exp = 2;</code>
-       * @param value The exp to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExp(int value) {
-
-        exp_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 exp = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearExp() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        exp_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean isTeachDungeonFinished_ ;
+      private int kCBOMFMBFIK_ ;
       /**
-       * <code>bool is_teach_dungeon_finished = 3;</code>
-       * @return The isTeachDungeonFinished.
+       * <code>uint32 KCBOMFMBFIK = 7;</code>
+       * @return The kCBOMFMBFIK.
        */
       @java.lang.Override
-      public boolean getIsTeachDungeonFinished() {
-        return isTeachDungeonFinished_;
+      public int getKCBOMFMBFIK() {
+        return kCBOMFMBFIK_;
       }
       /**
-       * <code>bool is_teach_dungeon_finished = 3;</code>
-       * @param value The isTeachDungeonFinished to set.
+       * <code>uint32 KCBOMFMBFIK = 7;</code>
+       * @param value The kCBOMFMBFIK to set.
        * @return This builder for chaining.
        */
-      public Builder setIsTeachDungeonFinished(boolean value) {
+      public Builder setKCBOMFMBFIK(int value) {
 
-        isTeachDungeonFinished_ = value;
+        kCBOMFMBFIK_ = value;
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_teach_dungeon_finished = 3;</code>
+       * <code>uint32 KCBOMFMBFIK = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsTeachDungeonFinished() {
+      public Builder clearKCBOMFMBFIK() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        isTeachDungeonFinished_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isContentClosed_ ;
-      /**
-       * <code>bool is_content_closed = 9;</code>
-       * @return The isContentClosed.
-       */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
-      }
-      /**
-       * <code>bool is_content_closed = 9;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_content_closed = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        isContentClosed_ = false;
+        kCBOMFMBFIK_ = 0;
         onChanged();
         return this;
       }
@@ -1099,7 +1067,7 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       public Builder setContentCloseTime(int value) {
 
         contentCloseTime_ = value;
-        bitField0_ |= 0x00000100;
+        bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
@@ -1108,8 +1076,40 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
        * @return This builder for chaining.
        */
       public Builder clearContentCloseTime() {
-        bitField0_ = (bitField0_ & ~0x00000100);
+        bitField0_ = (bitField0_ & ~0x00000080);
         contentCloseTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isContentClosed_ ;
+      /**
+       * <code>bool is_content_closed = 9;</code>
+       * @return The isContentClosed.
+       */
+      @java.lang.Override
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
+      }
+      /**
+       * <code>bool is_content_closed = 9;</code>
+       * @param value The isContentClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsContentClosed(boolean value) {
+
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_content_closed = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        isContentClosed_ = false;
         onChanged();
         return this;
       }
@@ -1179,14 +1179,14 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035ChessActivityDetailInfo.proto\"\362\001\n\027Ches" +
-      "sActivityDetailInfo\022\034\n\024finished_map_id_l" +
-      "ist\030\006 \003(\r\022\025\n\013MMJCFABPFPE\030\240\234\001 \001(\r\022\r\n\005leve" +
-      "l\030\001 \001(\r\022\025\n\013MNMFHCLBLMH\030\241\234\001 \001(\r\022\025\n\013AIHKOH" +
-      "FLHLC\030\242\234\001 \001(\r\022\013\n\003exp\030\002 \001(\r\022!\n\031is_teach_d" +
-      "ungeon_finished\030\003 \001(\010\022\031\n\021is_content_clos" +
-      "ed\030\t \001(\010\022\032\n\022content_close_time\030\010 \001(\rB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\035ChessActivityDetailInfo.proto\"\354\001\n\027Ches" +
+      "sActivityDetailInfo\022\r\n\005level\030\001 \001(\r\022\013\n\003ex" +
+      "p\030\002 \001(\r\022!\n\031is_teach_dungeon_finished\030\003 \001" +
+      "(\010\022\023\n\013LHJGGCEAHGP\030\004 \001(\r\022\023\n\013FGKHNDJEJHB\030\005" +
+      " \001(\r\022\034\n\024finished_map_id_list\030\006 \003(\r\022\023\n\013KC" +
+      "BOMFMBFIK\030\007 \001(\r\022\032\n\022content_close_time\030\010 " +
+      "\001(\r\022\031\n\021is_content_closed\030\t \001(\010B\033\n\031emu.gr" +
+      "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1197,7 +1197,7 @@ public final class ChessActivityDetailInfoOuterClass extends com.google.protobuf
     internal_static_ChessActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChessActivityDetailInfo_descriptor,
-        new java.lang.String[] { "FinishedMapIdList", "MMJCFABPFPE", "Level", "MNMFHCLBLMH", "AIHKOHFLHLC", "Exp", "IsTeachDungeonFinished", "IsContentClosed", "ContentCloseTime", });
+        new java.lang.String[] { "Level", "Exp", "IsTeachDungeonFinished", "LHJGGCEAHGP", "FGKHNDJEJHB", "FinishedMapIdList", "KCBOMFMBFIK", "ContentCloseTime", "IsContentClosed", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

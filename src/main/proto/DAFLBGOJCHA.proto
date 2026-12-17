@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondMonsterPatrolRoutePointConfig.proto";
+
+message DAFLBGOJCHA {
+  int32 route_id = 1;
+  int32 CEOBBPIHNOF = 2;
+  BeyondEnumType AHGFEDNBEEN = 3;
+  bool LJFPEJNCHJG = 4;
+  bool DJEIJBMOJHG = 5;
+  repeated BeyondMonsterPatrolRoutePointConfig route_points = 7;
+}

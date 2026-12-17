@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+import "_SeekerDetectorKey.proto";
+
+message _SeekerDetectorMark {
+  uint32 _widget_seeker_id = 2;
+  uint32 _mark_map_layer_id = 3;
+  Vector _mark_pos = 5;
+  _SeekerDetectorKey key = 10;
+}

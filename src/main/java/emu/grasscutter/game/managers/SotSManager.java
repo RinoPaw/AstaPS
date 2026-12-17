@@ -160,14 +160,7 @@ public class SotSManager extends BasePlayerManager {
     }
 
     /**
-     * Distance-driven replacement for {@link #handleEnterTransPointRegionNotify()}.
-     *
-     * <p>7.1's CmdId for {@code EnterTransPointRegionNotify} is unknown in PacketOpcodes (the value
-     * there is a guess carried over from 7.0), so the client's own region notification never
-     * reaches this class and the auto-recover timer never starts: standing at a statue heals
-     * nothing and the client's 神像的恩泽 panel reads a spring volume of zero. Detecting proximity here
-     * gives the same behaviour without depending on that opcode, and it logs the measured distance
-     * so the radius below can be calibrated against the real one.
+     * Also detect a nearby statue when loading inside its region without crossing the boundary.
      */
     public void refreshNearbyStatueInteractions() {
         this.updateStatueProximity();

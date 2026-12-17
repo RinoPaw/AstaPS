@@ -4,8 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "ProfilePicture.proto";
 
+// CmdId: 26005
 message SetPlayerHeadImageRsp {
-  // CDLELGKBDMM: the client applies the full appearance and refreshes the portrait dialog.
-  ProfilePicture profile_picture = 6;
-  int32 retcode = 15;
+  ProfilePicture profile_picture = 1;
+  int32 retcode = 2;
 }

@@ -31,6 +31,24 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 level = 1;</code>
+     * @return The level.
+     */
+    int getLevel();
+
+    /**
+     * <code>uint32 exp = 2;</code>
+     * @return The exp.
+     */
+    int getExp();
+
+    /**
+     * <code>uint32 promote_level = 3;</code>
+     * @return The promoteLevel.
+     */
+    int getPromoteLevel();
+
+    /**
      * <code>map&lt;uint32, uint32&gt; affix_map = 4;</code>
      */
     int getAffixMapCount();
@@ -63,6 +81,12 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
         int key);
 
     /**
+     * <code>bool ELNPHNJMAGP = 5;</code>
+     * @return The eLNPHNJMAGP.
+     */
+    boolean getELNPHNJMAGP();
+
+    /**
      * <code>repeated uint32 _awaken_point_id_list = 6;</code>
      * @return A list containing the awakenPointIdList.
      */
@@ -78,30 +102,6 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
      * @return The awakenPointIdList at the given index.
      */
     int getAwakenPointIdList(int index);
-
-    /**
-     * <code>uint32 level = 1;</code>
-     * @return The level.
-     */
-    int getLevel();
-
-    /**
-     * <code>uint32 promote_level = 3;</code>
-     * @return The promoteLevel.
-     */
-    int getPromoteLevel();
-
-    /**
-     * <code>uint32 exp = 2;</code>
-     * @return The exp.
-     */
-    int getExp();
-
-    /**
-     * <code>bool OGKCBEGGBHF = 5;</code>
-     * @return The oGKCBEGGBHF.
-     */
-    boolean getOGKCBEGGBHF();
   }
   /**
    * Protobuf type {@code Weapon}
@@ -156,6 +156,39 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       return emu.grasscutter.net.proto.WeaponOuterClass.internal_static_Weapon_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.WeaponOuterClass.Weapon.class, emu.grasscutter.net.proto.WeaponOuterClass.Weapon.Builder.class);
+    }
+
+    public static final int LEVEL_FIELD_NUMBER = 1;
+    private int level_ = 0;
+    /**
+     * <code>uint32 level = 1;</code>
+     * @return The level.
+     */
+    @java.lang.Override
+    public int getLevel() {
+      return level_;
+    }
+
+    public static final int EXP_FIELD_NUMBER = 2;
+    private int exp_ = 0;
+    /**
+     * <code>uint32 exp = 2;</code>
+     * @return The exp.
+     */
+    @java.lang.Override
+    public int getExp() {
+      return exp_;
+    }
+
+    public static final int PROMOTE_LEVEL_FIELD_NUMBER = 3;
+    private int promoteLevel_ = 0;
+    /**
+     * <code>uint32 promote_level = 3;</code>
+     * @return The promoteLevel.
+     */
+    @java.lang.Override
+    public int getPromoteLevel() {
+      return promoteLevel_;
     }
 
     public static final int AFFIX_MAP_FIELD_NUMBER = 4;
@@ -235,6 +268,17 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       return map.get(key);
     }
 
+    public static final int ELNPHNJMAGP_FIELD_NUMBER = 5;
+    private boolean eLNPHNJMAGP_ = false;
+    /**
+     * <code>bool ELNPHNJMAGP = 5;</code>
+     * @return The eLNPHNJMAGP.
+     */
+    @java.lang.Override
+    public boolean getELNPHNJMAGP() {
+      return eLNPHNJMAGP_;
+    }
+
     public static final int _AWAKEN_POINT_ID_LIST_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList AwakenPointIdList_ =
@@ -264,50 +308,6 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       return AwakenPointIdList_.getInt(index);
     }
     private int AwakenPointIdListMemoizedSerializedSize = -1;
-
-    public static final int LEVEL_FIELD_NUMBER = 1;
-    private int level_ = 0;
-    /**
-     * <code>uint32 level = 1;</code>
-     * @return The level.
-     */
-    @java.lang.Override
-    public int getLevel() {
-      return level_;
-    }
-
-    public static final int PROMOTE_LEVEL_FIELD_NUMBER = 3;
-    private int promoteLevel_ = 0;
-    /**
-     * <code>uint32 promote_level = 3;</code>
-     * @return The promoteLevel.
-     */
-    @java.lang.Override
-    public int getPromoteLevel() {
-      return promoteLevel_;
-    }
-
-    public static final int EXP_FIELD_NUMBER = 2;
-    private int exp_ = 0;
-    /**
-     * <code>uint32 exp = 2;</code>
-     * @return The exp.
-     */
-    @java.lang.Override
-    public int getExp() {
-      return exp_;
-    }
-
-    public static final int OGKCBEGGBHF_FIELD_NUMBER = 5;
-    private boolean oGKCBEGGBHF_ = false;
-    /**
-     * <code>bool OGKCBEGGBHF = 5;</code>
-     * @return The oGKCBEGGBHF.
-     */
-    @java.lang.Override
-    public boolean getOGKCBEGGBHF() {
-      return oGKCBEGGBHF_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -339,8 +339,8 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
           internalGetAffixMap(),
           AffixMapDefaultEntryHolder.defaultEntry,
           4);
-      if (oGKCBEGGBHF_ != false) {
-        output.writeBool(5, oGKCBEGGBHF_);
+      if (eLNPHNJMAGP_ != false) {
+        output.writeBool(5, eLNPHNJMAGP_);
       }
       if (getAwakenPointIdListList().size() > 0) {
         output.writeUInt32NoTag(50);
@@ -375,9 +375,9 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(4, affixMap__);
       }
-      if (oGKCBEGGBHF_ != false) {
+      if (eLNPHNJMAGP_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(5, oGKCBEGGBHF_);
+          .computeBoolSize(5, eLNPHNJMAGP_);
       }
       {
         int dataSize = 0;
@@ -417,18 +417,18 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.WeaponOuterClass.Weapon other = (emu.grasscutter.net.proto.WeaponOuterClass.Weapon) obj;
 
-      if (!internalGetAffixMap().equals(
-          other.internalGetAffixMap())) return false;
-      if (!getAwakenPointIdListList()
-          .equals(other.getAwakenPointIdListList())) return false;
       if (getLevel()
           != other.getLevel()) return false;
-      if (getPromoteLevel()
-          != other.getPromoteLevel()) return false;
       if (getExp()
           != other.getExp()) return false;
-      if (getOGKCBEGGBHF()
-          != other.getOGKCBEGGBHF()) return false;
+      if (getPromoteLevel()
+          != other.getPromoteLevel()) return false;
+      if (!internalGetAffixMap().equals(
+          other.internalGetAffixMap())) return false;
+      if (getELNPHNJMAGP()
+          != other.getELNPHNJMAGP()) return false;
+      if (!getAwakenPointIdListList()
+          .equals(other.getAwakenPointIdListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -440,23 +440,23 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
+      hash = (37 * hash) + EXP_FIELD_NUMBER;
+      hash = (53 * hash) + getExp();
+      hash = (37 * hash) + PROMOTE_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getPromoteLevel();
       if (!internalGetAffixMap().getMap().isEmpty()) {
         hash = (37 * hash) + AFFIX_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetAffixMap().hashCode();
       }
+      hash = (37 * hash) + ELNPHNJMAGP_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getELNPHNJMAGP());
       if (getAwakenPointIdListCount() > 0) {
         hash = (37 * hash) + _AWAKEN_POINT_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAwakenPointIdListList().hashCode();
       }
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
-      hash = (37 * hash) + PROMOTE_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getPromoteLevel();
-      hash = (37 * hash) + EXP_FIELD_NUMBER;
-      hash = (53 * hash) + getExp();
-      hash = (37 * hash) + OGKCBEGGBHF_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOGKCBEGGBHF());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -610,12 +610,12 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableAffixMap().clear();
-        AwakenPointIdList_ = emptyIntList();
         level_ = 0;
-        promoteLevel_ = 0;
         exp_ = 0;
-        oGKCBEGGBHF_ = false;
+        promoteLevel_ = 0;
+        internalGetMutableAffixMap().clear();
+        eLNPHNJMAGP_ = false;
+        AwakenPointIdList_ = emptyIntList();
         return this;
       }
 
@@ -650,24 +650,24 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.WeaponOuterClass.Weapon result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.level_ = level_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.exp_ = exp_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.promoteLevel_ = promoteLevel_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.affixMap_ = internalGetAffixMap();
           result.affixMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          AwakenPointIdList_.makeImmutable();
-          result.AwakenPointIdList_ = AwakenPointIdList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.level_ = level_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.promoteLevel_ = promoteLevel_;
-        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.exp_ = exp_;
+          result.eLNPHNJMAGP_ = eLNPHNJMAGP_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.oGKCBEGGBHF_ = oGKCBEGGBHF_;
+          AwakenPointIdList_.makeImmutable();
+          result.AwakenPointIdList_ = AwakenPointIdList_;
         }
       }
 
@@ -683,31 +683,31 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.WeaponOuterClass.Weapon other) {
         if (other == emu.grasscutter.net.proto.WeaponOuterClass.Weapon.getDefaultInstance()) return this;
+        if (other.getLevel() != 0) {
+          setLevel(other.getLevel());
+        }
+        if (other.getExp() != 0) {
+          setExp(other.getExp());
+        }
+        if (other.getPromoteLevel() != 0) {
+          setPromoteLevel(other.getPromoteLevel());
+        }
         internalGetMutableAffixMap().mergeFrom(
             other.internalGetAffixMap());
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
+        if (other.getELNPHNJMAGP() != false) {
+          setELNPHNJMAGP(other.getELNPHNJMAGP());
+        }
         if (!other.AwakenPointIdList_.isEmpty()) {
           if (AwakenPointIdList_.isEmpty()) {
             AwakenPointIdList_ = other.AwakenPointIdList_;
             AwakenPointIdList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000020;
           } else {
             ensureAwakenPointIdListIsMutable();
             AwakenPointIdList_.addAll(other.AwakenPointIdList_);
           }
           onChanged();
-        }
-        if (other.getLevel() != 0) {
-          setLevel(other.getLevel());
-        }
-        if (other.getPromoteLevel() != 0) {
-          setPromoteLevel(other.getPromoteLevel());
-        }
-        if (other.getExp() != 0) {
-          setExp(other.getExp());
-        }
-        if (other.getOGKCBEGGBHF() != false) {
-          setOGKCBEGGBHF(other.getOGKCBEGGBHF());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -735,17 +735,17 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
                 break;
               case 8: {
                 level_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 exp_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 promoteLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 34: {
@@ -754,12 +754,12 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
                     AffixMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableAffixMap().getMutableMap().put(
                     affixMap__.getKey(), affixMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 40: {
-                oGKCBEGGBHF_ = input.readBool();
-                bitField0_ |= 0x00000020;
+                eLNPHNJMAGP_ = input.readBool();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
@@ -795,6 +795,102 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
+      private int level_ ;
+      /**
+       * <code>uint32 level = 1;</code>
+       * @return The level.
+       */
+      @java.lang.Override
+      public int getLevel() {
+        return level_;
+      }
+      /**
+       * <code>uint32 level = 1;</code>
+       * @param value The level to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevel(int value) {
+
+        level_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevel() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        level_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int exp_ ;
+      /**
+       * <code>uint32 exp = 2;</code>
+       * @return The exp.
+       */
+      @java.lang.Override
+      public int getExp() {
+        return exp_;
+      }
+      /**
+       * <code>uint32 exp = 2;</code>
+       * @param value The exp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExp(int value) {
+
+        exp_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 exp = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExp() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        exp_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int promoteLevel_ ;
+      /**
+       * <code>uint32 promote_level = 3;</code>
+       * @return The promoteLevel.
+       */
+      @java.lang.Override
+      public int getPromoteLevel() {
+        return promoteLevel_;
+      }
+      /**
+       * <code>uint32 promote_level = 3;</code>
+       * @param value The promoteLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPromoteLevel(int value) {
+
+        promoteLevel_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 promote_level = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPromoteLevel() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        promoteLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> affixMap_;
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
@@ -814,7 +910,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
         if (!affixMap_.isMutable()) {
           affixMap_ = affixMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         onChanged();
         return affixMap_;
       }
@@ -872,7 +968,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
         return map.get(key);
       }
       public Builder clearAffixMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000008);
         internalGetMutableAffixMap().getMutableMap()
             .clear();
         return this;
@@ -893,7 +989,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableAffixMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         return internalGetMutableAffixMap().getMutableMap();
       }
       /**
@@ -906,7 +1002,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
 
         internalGetMutableAffixMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
         return this;
       }
       /**
@@ -916,7 +1012,39 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableAffixMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000008;
+        return this;
+      }
+
+      private boolean eLNPHNJMAGP_ ;
+      /**
+       * <code>bool ELNPHNJMAGP = 5;</code>
+       * @return The eLNPHNJMAGP.
+       */
+      @java.lang.Override
+      public boolean getELNPHNJMAGP() {
+        return eLNPHNJMAGP_;
+      }
+      /**
+       * <code>bool ELNPHNJMAGP = 5;</code>
+       * @param value The eLNPHNJMAGP to set.
+       * @return This builder for chaining.
+       */
+      public Builder setELNPHNJMAGP(boolean value) {
+
+        eLNPHNJMAGP_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool ELNPHNJMAGP = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearELNPHNJMAGP() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        eLNPHNJMAGP_ = false;
+        onChanged();
         return this;
       }
 
@@ -925,7 +1053,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
         if (!AwakenPointIdList_.isModifiable()) {
           AwakenPointIdList_ = makeMutableCopy(AwakenPointIdList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
       }
       /**
        * <code>repeated uint32 _awaken_point_id_list = 6;</code>
@@ -962,7 +1090,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
 
         ensureAwakenPointIdListIsMutable();
         AwakenPointIdList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -975,7 +1103,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
 
         ensureAwakenPointIdListIsMutable();
         AwakenPointIdList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -989,7 +1117,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
         ensureAwakenPointIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, AwakenPointIdList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -999,135 +1127,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
        */
       public Builder clearAwakenPointIdList() {
         AwakenPointIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private int level_ ;
-      /**
-       * <code>uint32 level = 1;</code>
-       * @return The level.
-       */
-      @java.lang.Override
-      public int getLevel() {
-        return level_;
-      }
-      /**
-       * <code>uint32 level = 1;</code>
-       * @param value The level to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevel(int value) {
-
-        level_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevel() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        level_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int promoteLevel_ ;
-      /**
-       * <code>uint32 promote_level = 3;</code>
-       * @return The promoteLevel.
-       */
-      @java.lang.Override
-      public int getPromoteLevel() {
-        return promoteLevel_;
-      }
-      /**
-       * <code>uint32 promote_level = 3;</code>
-       * @param value The promoteLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPromoteLevel(int value) {
-
-        promoteLevel_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 promote_level = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPromoteLevel() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        promoteLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int exp_ ;
-      /**
-       * <code>uint32 exp = 2;</code>
-       * @return The exp.
-       */
-      @java.lang.Override
-      public int getExp() {
-        return exp_;
-      }
-      /**
-       * <code>uint32 exp = 2;</code>
-       * @param value The exp to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExp(int value) {
-
-        exp_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 exp = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearExp() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        exp_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean oGKCBEGGBHF_ ;
-      /**
-       * <code>bool OGKCBEGGBHF = 5;</code>
-       * @return The oGKCBEGGBHF.
-       */
-      @java.lang.Override
-      public boolean getOGKCBEGGBHF() {
-        return oGKCBEGGBHF_;
-      }
-      /**
-       * <code>bool OGKCBEGGBHF = 5;</code>
-       * @param value The oGKCBEGGBHF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOGKCBEGGBHF(boolean value) {
-
-        oGKCBEGGBHF_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool OGKCBEGGBHF = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOGKCBEGGBHF() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        oGKCBEGGBHF_ = false;
         onChanged();
         return this;
       }
@@ -1202,11 +1202,11 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\014Weapon.proto\"\312\001\n\006Weapon\022(\n\taffix_map\030\004" +
-      " \003(\0132\025.Weapon.AffixMapEntry\022\035\n\025_awaken_p" +
-      "oint_id_list\030\006 \003(\r\022\r\n\005level\030\001 \001(\r\022\025\n\rpro" +
-      "mote_level\030\003 \001(\r\022\013\n\003exp\030\002 \001(\r\022\023\n\013OGKCBEG" +
-      "GBHF\030\005 \001(\010\032/\n\rAffixMapEntry\022\013\n\003key\030\001 \001(\r" +
+      "\n\014Weapon.proto\"\312\001\n\006Weapon\022\r\n\005level\030\001 \001(\r" +
+      "\022\013\n\003exp\030\002 \001(\r\022\025\n\rpromote_level\030\003 \001(\r\022(\n\t" +
+      "affix_map\030\004 \003(\0132\025.Weapon.AffixMapEntry\022\023" +
+      "\n\013ELNPHNJMAGP\030\005 \001(\010\022\035\n\025_awaken_point_id_" +
+      "list\030\006 \003(\r\032/\n\rAffixMapEntry\022\013\n\003key\030\001 \001(\r" +
       "\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
@@ -1219,7 +1219,7 @@ public final class WeaponOuterClass extends com.google.protobuf.GeneratedFile {
     internal_static_Weapon_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Weapon_descriptor,
-        new java.lang.String[] { "AffixMap", "AwakenPointIdList", "Level", "PromoteLevel", "Exp", "OGKCBEGGBHF", });
+        new java.lang.String[] { "Level", "Exp", "PromoteLevel", "AffixMap", "ELNPHNJMAGP", "AwakenPointIdList", });
     internal_static_Weapon_AffixMapEntry_descriptor =
       internal_static_Weapon_descriptor.getNestedType(0);
     internal_static_Weapon_AffixMapEntry_fieldAccessorTable = new

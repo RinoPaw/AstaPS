@@ -31,27 +31,31 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 reliquary_set_id = 2;</code>
-     * @return The reliquarySetId.
-     */
-    int getReliquarySetId();
-
-    /**
-     * <code>.ReliquaryLockScheme scheme = 15;</code>
+     * <code>.ReliquaryLockScheme scheme = 4;</code>
      * @return Whether the scheme field is set.
      */
     boolean hasScheme();
     /**
-     * <code>.ReliquaryLockScheme scheme = 15;</code>
+     * <code>.ReliquaryLockScheme scheme = 4;</code>
      * @return The scheme.
      */
     emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getScheme();
     /**
-     * <code>.ReliquaryLockScheme scheme = 15;</code>
+     * <code>.ReliquaryLockScheme scheme = 4;</code>
      */
     emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getSchemeOrBuilder();
+
+    /**
+     * <code>uint32 reliquary_set_id = 5;</code>
+     * @return The reliquarySetId.
+     */
+    int getReliquarySetId();
   }
   /**
+   * <pre>
+   * CmdId: 28064
+   * </pre>
+   *
    * Protobuf type {@code SaveReliquarySetSchemeReq}
    */
   public static final class SaveReliquarySetSchemeReq extends
@@ -94,21 +98,10 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
     }
 
     private int bitField0_;
-    public static final int RELIQUARY_SET_ID_FIELD_NUMBER = 2;
-    private int reliquarySetId_ = 0;
-    /**
-     * <code>uint32 reliquary_set_id = 2;</code>
-     * @return The reliquarySetId.
-     */
-    @java.lang.Override
-    public int getReliquarySetId() {
-      return reliquarySetId_;
-    }
-
-    public static final int SCHEME_FIELD_NUMBER = 15;
+    public static final int SCHEME_FIELD_NUMBER = 4;
     private emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme scheme_;
     /**
-     * <code>.ReliquaryLockScheme scheme = 15;</code>
+     * <code>.ReliquaryLockScheme scheme = 4;</code>
      * @return Whether the scheme field is set.
      */
     @java.lang.Override
@@ -116,7 +109,7 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.ReliquaryLockScheme scheme = 15;</code>
+     * <code>.ReliquaryLockScheme scheme = 4;</code>
      * @return The scheme.
      */
     @java.lang.Override
@@ -124,11 +117,22 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
       return scheme_ == null ? emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.getDefaultInstance() : scheme_;
     }
     /**
-     * <code>.ReliquaryLockScheme scheme = 15;</code>
+     * <code>.ReliquaryLockScheme scheme = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getSchemeOrBuilder() {
       return scheme_ == null ? emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.getDefaultInstance() : scheme_;
+    }
+
+    public static final int RELIQUARY_SET_ID_FIELD_NUMBER = 5;
+    private int reliquarySetId_ = 0;
+    /**
+     * <code>uint32 reliquary_set_id = 5;</code>
+     * @return The reliquarySetId.
+     */
+    @java.lang.Override
+    public int getReliquarySetId() {
+      return reliquarySetId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -145,23 +149,23 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (reliquarySetId_ != 0) {
-        output.writeUInt32(2, reliquarySetId_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getScheme());
+        output.writeMessage(4, getScheme());
+      }
+      if (reliquarySetId_ != 0) {
+        output.writeUInt32(5, reliquarySetId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (reliquarySetId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, reliquarySetId_);
-      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getScheme());
+          .computeMessageSize(4, getScheme());
+      }
+      if (reliquarySetId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, reliquarySetId_);
       }
       return size;
     }
@@ -187,13 +191,13 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.SaveReliquarySetSchemeReqOuterClass.SaveReliquarySetSchemeReq other = (emu.grasscutter.net.proto.SaveReliquarySetSchemeReqOuterClass.SaveReliquarySetSchemeReq) obj;
 
-      if (getReliquarySetId()
-          != other.getReliquarySetId()) return false;
       if (hasScheme() != other.hasScheme()) return false;
       if (hasScheme()) {
         if (!getScheme()
             .equals(other.getScheme())) return false;
       }
+      if (getReliquarySetId()
+          != other.getReliquarySetId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +209,12 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + RELIQUARY_SET_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getReliquarySetId();
       if (hasScheme()) {
         hash = (37 * hash) + SCHEME_FIELD_NUMBER;
         hash = (53 * hash) + getScheme().hashCode();
       }
+      hash = (37 * hash) + RELIQUARY_SET_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getReliquarySetId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -309,6 +313,10 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28064
+     * </pre>
+     *
      * Protobuf type {@code SaveReliquarySetSchemeReq}
      */
     public static final class Builder extends
@@ -348,12 +356,12 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        reliquarySetId_ = 0;
         scheme_ = null;
         if (schemeBuilder_ != null) {
           schemeBuilder_.dispose();
           schemeBuilder_ = null;
         }
+        reliquarySetId_ = 0;
         return this;
       }
 
@@ -387,15 +395,15 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
 
       private void buildPartial0(emu.grasscutter.net.proto.SaveReliquarySetSchemeReqOuterClass.SaveReliquarySetSchemeReq result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.reliquarySetId_ = reliquarySetId_;
-        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.scheme_ = schemeBuilder_ == null
               ? scheme_
               : schemeBuilder_.build();
           to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.reliquarySetId_ = reliquarySetId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +420,11 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SaveReliquarySetSchemeReqOuterClass.SaveReliquarySetSchemeReq other) {
         if (other == emu.grasscutter.net.proto.SaveReliquarySetSchemeReqOuterClass.SaveReliquarySetSchemeReq.getDefaultInstance()) return this;
-        if (other.getReliquarySetId() != 0) {
-          setReliquarySetId(other.getReliquarySetId());
-        }
         if (other.hasScheme()) {
           mergeScheme(other.getScheme());
+        }
+        if (other.getReliquarySetId() != 0) {
+          setReliquarySetId(other.getReliquarySetId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -442,18 +450,18 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 16: {
-                reliquarySetId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 16
-              case 122: {
+              case 34: {
                 input.readMessage(
                     internalGetSchemeFieldBuilder().getBuilder(),
                     extensionRegistry);
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 34
+              case 40: {
+                reliquarySetId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 122
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -471,50 +479,18 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private int reliquarySetId_ ;
-      /**
-       * <code>uint32 reliquary_set_id = 2;</code>
-       * @return The reliquarySetId.
-       */
-      @java.lang.Override
-      public int getReliquarySetId() {
-        return reliquarySetId_;
-      }
-      /**
-       * <code>uint32 reliquary_set_id = 2;</code>
-       * @param value The reliquarySetId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReliquarySetId(int value) {
-
-        reliquarySetId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 reliquary_set_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReliquarySetId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        reliquarySetId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme scheme_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> schemeBuilder_;
       /**
-       * <code>.ReliquaryLockScheme scheme = 15;</code>
+       * <code>.ReliquaryLockScheme scheme = 4;</code>
        * @return Whether the scheme field is set.
        */
       public boolean hasScheme() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.ReliquaryLockScheme scheme = 15;</code>
+       * <code>.ReliquaryLockScheme scheme = 4;</code>
        * @return The scheme.
        */
       public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme getScheme() {
@@ -525,7 +501,7 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.ReliquaryLockScheme scheme = 15;</code>
+       * <code>.ReliquaryLockScheme scheme = 4;</code>
        */
       public Builder setScheme(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
         if (schemeBuilder_ == null) {
@@ -534,12 +510,12 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
         } else {
           schemeBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.ReliquaryLockScheme scheme = 15;</code>
+       * <code>.ReliquaryLockScheme scheme = 4;</code>
        */
       public Builder setScheme(
           emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder builderForValue) {
@@ -548,16 +524,16 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
         } else {
           schemeBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.ReliquaryLockScheme scheme = 15;</code>
+       * <code>.ReliquaryLockScheme scheme = 4;</code>
        */
       public Builder mergeScheme(emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme value) {
         if (schemeBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000001) != 0) &&
             scheme_ != null &&
             scheme_ != emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.getDefaultInstance()) {
             getSchemeBuilder().mergeFrom(value);
@@ -568,16 +544,16 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
           schemeBuilder_.mergeFrom(value);
         }
         if (scheme_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.ReliquaryLockScheme scheme = 15;</code>
+       * <code>.ReliquaryLockScheme scheme = 4;</code>
        */
       public Builder clearScheme() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         scheme_ = null;
         if (schemeBuilder_ != null) {
           schemeBuilder_.dispose();
@@ -587,15 +563,15 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>.ReliquaryLockScheme scheme = 15;</code>
+       * <code>.ReliquaryLockScheme scheme = 4;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder getSchemeBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return internalGetSchemeFieldBuilder().getBuilder();
       }
       /**
-       * <code>.ReliquaryLockScheme scheme = 15;</code>
+       * <code>.ReliquaryLockScheme scheme = 4;</code>
        */
       public emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder getSchemeOrBuilder() {
         if (schemeBuilder_ != null) {
@@ -606,7 +582,7 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>.ReliquaryLockScheme scheme = 15;</code>
+       * <code>.ReliquaryLockScheme scheme = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockScheme.Builder, emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.ReliquaryLockSchemeOrBuilder> 
@@ -620,6 +596,38 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
           scheme_ = null;
         }
         return schemeBuilder_;
+      }
+
+      private int reliquarySetId_ ;
+      /**
+       * <code>uint32 reliquary_set_id = 5;</code>
+       * @return The reliquarySetId.
+       */
+      @java.lang.Override
+      public int getReliquarySetId() {
+        return reliquarySetId_;
+      }
+      /**
+       * <code>uint32 reliquary_set_id = 5;</code>
+       * @param value The reliquarySetId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReliquarySetId(int value) {
+
+        reliquarySetId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 reliquary_set_id = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReliquarySetId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        reliquarySetId_ = 0;
+        onChanged();
+        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:SaveReliquarySetSchemeReq)
@@ -689,8 +697,8 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037SaveReliquarySetSchemeReq.proto\032\031Reliq" +
       "uaryLockScheme.proto\"[\n\031SaveReliquarySet" +
-      "SchemeReq\022\030\n\020reliquary_set_id\030\002 \001(\r\022$\n\006s" +
-      "cheme\030\017 \001(\0132\024.ReliquaryLockSchemeB\033\n\031emu" +
+      "SchemeReq\022$\n\006scheme\030\004 \001(\0132\024.ReliquaryLoc" +
+      "kScheme\022\030\n\020reliquary_set_id\030\005 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -703,7 +711,7 @@ public final class SaveReliquarySetSchemeReqOuterClass extends com.google.protob
     internal_static_SaveReliquarySetSchemeReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SaveReliquarySetSchemeReq_descriptor,
-        new java.lang.String[] { "ReliquarySetId", "Scheme", });
+        new java.lang.String[] { "Scheme", "ReliquarySetId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ReliquaryLockSchemeOuterClass.getDescriptor();
   }

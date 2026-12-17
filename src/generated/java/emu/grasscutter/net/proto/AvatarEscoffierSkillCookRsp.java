@@ -31,48 +31,52 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>int32 retcode = 2;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemListList();
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 _last_refresh_time = 20000;</code>
-     * @return The lastRefreshTime.
-     */
-    int getLastRefreshTime();
-
-    /**
-     * <code>uint32 _finished_weekly_cook_num = 20001;</code>
+     * <code>uint32 _finished_weekly_cook_num = 6;</code>
      * @return The finishedWeeklyCookNum.
      */
     int getFinishedWeeklyCookNum();
 
     /**
-     * <code>int32 retcode = 14;</code>
-     * @return The retcode.
+     * <code>uint32 _last_refresh_time = 13;</code>
+     * @return The lastRefreshTime.
      */
-    int getRetcode();
+    int getLastRefreshTime();
   }
   /**
+   * <pre>
+   * CmdId: 3698
+   * </pre>
+   *
    * Protobuf type {@code _AvatarEscoffierSkillCookRsp}
    */
   public static final class _AvatarEscoffierSkillCookRsp extends
@@ -115,18 +119,29 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.AvatarEscoffierSkillCookRsp._AvatarEscoffierSkillCookRsp.class, emu.grasscutter.net.proto.AvatarEscoffierSkillCookRsp._AvatarEscoffierSkillCookRsp.Builder.class);
     }
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 10;
+    public static final int RETCODE_FIELD_NUMBER = 2;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 2;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int ITEM_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -134,21 +149,21 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_list = 10;</code>
+     * <code>repeated .ItemParam item_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
@@ -156,21 +171,10 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
       return itemList_.get(index);
     }
 
-    public static final int _LAST_REFRESH_TIME_FIELD_NUMBER = 20000;
-    private int LastRefreshTime_ = 0;
-    /**
-     * <code>uint32 _last_refresh_time = 20000;</code>
-     * @return The lastRefreshTime.
-     */
-    @java.lang.Override
-    public int getLastRefreshTime() {
-      return LastRefreshTime_;
-    }
-
-    public static final int _FINISHED_WEEKLY_COOK_NUM_FIELD_NUMBER = 20001;
+    public static final int _FINISHED_WEEKLY_COOK_NUM_FIELD_NUMBER = 6;
     private int FinishedWeeklyCookNum_ = 0;
     /**
-     * <code>uint32 _finished_weekly_cook_num = 20001;</code>
+     * <code>uint32 _finished_weekly_cook_num = 6;</code>
      * @return The finishedWeeklyCookNum.
      */
     @java.lang.Override
@@ -178,15 +182,15 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
       return FinishedWeeklyCookNum_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
-    private int retcode_ = 0;
+    public static final int _LAST_REFRESH_TIME_FIELD_NUMBER = 13;
+    private int LastRefreshTime_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
-     * @return The retcode.
+     * <code>uint32 _last_refresh_time = 13;</code>
+     * @return The lastRefreshTime.
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public int getLastRefreshTime() {
+      return LastRefreshTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -203,22 +207,26 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(10, itemList_.get(i));
-      }
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(2, retcode_);
       }
-      if (LastRefreshTime_ != 0) {
-        output.writeUInt32(20000, LastRefreshTime_);
+      for (int i = 0; i < itemList_.size(); i++) {
+        output.writeMessage(4, itemList_.get(i));
       }
       if (FinishedWeeklyCookNum_ != 0) {
-        output.writeUInt32(20001, FinishedWeeklyCookNum_);
+        output.writeUInt32(6, FinishedWeeklyCookNum_);
+      }
+      if (LastRefreshTime_ != 0) {
+        output.writeUInt32(13, LastRefreshTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(2, retcode_);
+      }
 
           {
             final int count = itemList_.size();
@@ -228,17 +236,13 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
             }
             size += 1 * count;
           }
-      if (retcode_ != 0) {
+      if (FinishedWeeklyCookNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeUInt32Size(6, FinishedWeeklyCookNum_);
       }
       if (LastRefreshTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, LastRefreshTime_);
-      }
-      if (FinishedWeeklyCookNum_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, FinishedWeeklyCookNum_);
+          .computeUInt32Size(13, LastRefreshTime_);
       }
       return size;
     }
@@ -264,14 +268,14 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.AvatarEscoffierSkillCookRsp._AvatarEscoffierSkillCookRsp other = (emu.grasscutter.net.proto.AvatarEscoffierSkillCookRsp._AvatarEscoffierSkillCookRsp) obj;
 
-      if (!getItemListList()
-          .equals(other.getItemListList())) return false;
-      if (getLastRefreshTime()
-          != other.getLastRefreshTime()) return false;
-      if (getFinishedWeeklyCookNum()
-          != other.getFinishedWeeklyCookNum()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getItemListList()
+          .equals(other.getItemListList())) return false;
+      if (getFinishedWeeklyCookNum()
+          != other.getFinishedWeeklyCookNum()) return false;
+      if (getLastRefreshTime()
+          != other.getLastRefreshTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -283,16 +287,16 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getItemListCount() > 0) {
         hash = (37 * hash) + ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemListList().hashCode();
       }
-      hash = (37 * hash) + _LAST_REFRESH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getLastRefreshTime();
       hash = (37 * hash) + _FINISHED_WEEKLY_COOK_NUM_FIELD_NUMBER;
       hash = (53 * hash) + getFinishedWeeklyCookNum();
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + _LAST_REFRESH_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getLastRefreshTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -391,6 +395,10 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3698
+     * </pre>
+     *
      * Protobuf type {@code _AvatarEscoffierSkillCookRsp}
      */
     public static final class Builder extends
@@ -424,16 +432,16 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        retcode_ = 0;
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        LastRefreshTime_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         FinishedWeeklyCookNum_ = 0;
-        retcode_ = 0;
+        LastRefreshTime_ = 0;
         return this;
       }
 
@@ -468,9 +476,9 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AvatarEscoffierSkillCookRsp._AvatarEscoffierSkillCookRsp result) {
         if (itemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             itemList_ = java.util.Collections.unmodifiableList(itemList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.itemList_ = itemList_;
         } else {
@@ -480,14 +488,14 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
 
       private void buildPartial0(emu.grasscutter.net.proto.AvatarEscoffierSkillCookRsp._AvatarEscoffierSkillCookRsp result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.LastRefreshTime_ = LastRefreshTime_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.FinishedWeeklyCookNum_ = FinishedWeeklyCookNum_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.retcode_ = retcode_;
+          result.LastRefreshTime_ = LastRefreshTime_;
         }
       }
 
@@ -503,11 +511,14 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarEscoffierSkillCookRsp._AvatarEscoffierSkillCookRsp other) {
         if (other == emu.grasscutter.net.proto.AvatarEscoffierSkillCookRsp._AvatarEscoffierSkillCookRsp.getDefaultInstance()) return this;
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
+        }
         if (itemListBuilder_ == null) {
           if (!other.itemList_.isEmpty()) {
             if (itemList_.isEmpty()) {
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureItemListIsMutable();
               itemList_.addAll(other.itemList_);
@@ -520,7 +531,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
               itemListBuilder_.dispose();
               itemListBuilder_ = null;
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               itemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetItemListFieldBuilder() : null;
@@ -529,14 +540,11 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
             }
           }
         }
-        if (other.getLastRefreshTime() != 0) {
-          setLastRefreshTime(other.getLastRefreshTime());
-        }
         if (other.getFinishedWeeklyCookNum() != 0) {
           setFinishedWeeklyCookNum(other.getFinishedWeeklyCookNum());
         }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (other.getLastRefreshTime() != 0) {
+          setLastRefreshTime(other.getLastRefreshTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -562,7 +570,12 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 16: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 34: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -574,22 +587,17 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 82
-              case 112: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 112
-              case 160000: {
-                LastRefreshTime_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
-              case 160008: {
+              } // case 34
+              case 48: {
                 FinishedWeeklyCookNum_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 48
+              case 104: {
+                LastRefreshTime_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -607,12 +615,44 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
         java.util.Collections.emptyList();
       private void ensureItemListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           itemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(itemList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -620,7 +660,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -630,7 +670,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -640,7 +680,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -650,7 +690,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -665,7 +705,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -679,7 +719,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -693,7 +733,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -708,7 +748,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -722,7 +762,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -736,7 +776,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -751,12 +791,12 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           itemListBuilder_.clear();
@@ -764,7 +804,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -777,14 +817,14 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -794,7 +834,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -805,14 +845,14 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -820,7 +860,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 10;</code>
+       * <code>repeated .ItemParam item_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -833,7 +873,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
           itemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   itemList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           itemList_ = null;
@@ -841,41 +881,9 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return itemListBuilder_;
       }
 
-      private int LastRefreshTime_ ;
-      /**
-       * <code>uint32 _last_refresh_time = 20000;</code>
-       * @return The lastRefreshTime.
-       */
-      @java.lang.Override
-      public int getLastRefreshTime() {
-        return LastRefreshTime_;
-      }
-      /**
-       * <code>uint32 _last_refresh_time = 20000;</code>
-       * @param value The lastRefreshTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLastRefreshTime(int value) {
-
-        LastRefreshTime_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _last_refresh_time = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLastRefreshTime() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        LastRefreshTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int FinishedWeeklyCookNum_ ;
       /**
-       * <code>uint32 _finished_weekly_cook_num = 20001;</code>
+       * <code>uint32 _finished_weekly_cook_num = 6;</code>
        * @return The finishedWeeklyCookNum.
        */
       @java.lang.Override
@@ -883,7 +891,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return FinishedWeeklyCookNum_;
       }
       /**
-       * <code>uint32 _finished_weekly_cook_num = 20001;</code>
+       * <code>uint32 _finished_weekly_cook_num = 6;</code>
        * @param value The finishedWeeklyCookNum to set.
        * @return This builder for chaining.
        */
@@ -895,7 +903,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 _finished_weekly_cook_num = 20001;</code>
+       * <code>uint32 _finished_weekly_cook_num = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearFinishedWeeklyCookNum() {
@@ -905,34 +913,34 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
         return this;
       }
 
-      private int retcode_ ;
+      private int LastRefreshTime_ ;
       /**
-       * <code>int32 retcode = 14;</code>
-       * @return The retcode.
+       * <code>uint32 _last_refresh_time = 13;</code>
+       * @return The lastRefreshTime.
        */
       @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      public int getLastRefreshTime() {
+        return LastRefreshTime_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
-       * @param value The retcode to set.
+       * <code>uint32 _last_refresh_time = 13;</code>
+       * @param value The lastRefreshTime to set.
        * @return This builder for chaining.
        */
-      public Builder setRetcode(int value) {
+      public Builder setLastRefreshTime(int value) {
 
-        retcode_ = value;
+        LastRefreshTime_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>uint32 _last_refresh_time = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearLastRefreshTime() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        retcode_ = 0;
+        LastRefreshTime_ = 0;
         onChanged();
         return this;
       }
@@ -1003,11 +1011,11 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\"_AvatarEscoffierSkillCookRsp.proto\032\017It" +
-      "emParam.proto\"\221\001\n\034_AvatarEscoffierSkillC" +
-      "ookRsp\022\035\n\titem_list\030\n \003(\0132\n.ItemParam\022\034\n" +
-      "\022_last_refresh_time\030\240\234\001 \001(\r\022#\n\031_finished" +
-      "_weekly_cook_num\030\241\234\001 \001(\r\022\017\n\007retcode\030\016 \001(" +
-      "\005B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "emParam.proto\"\215\001\n\034_AvatarEscoffierSkillC" +
+      "ookRsp\022\017\n\007retcode\030\002 \001(\005\022\035\n\titem_list\030\004 \003" +
+      "(\0132\n.ItemParam\022!\n\031_finished_weekly_cook_" +
+      "num\030\006 \001(\r\022\032\n\022_last_refresh_time\030\r \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1019,7 +1027,7 @@ public final class AvatarEscoffierSkillCookRsp extends com.google.protobuf.Gener
     internal_static__AvatarEscoffierSkillCookRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__AvatarEscoffierSkillCookRsp_descriptor,
-        new java.lang.String[] { "ItemList", "LastRefreshTime", "FinishedWeeklyCookNum", "Retcode", });
+        new java.lang.String[] { "Retcode", "ItemList", "FinishedWeeklyCookNum", "LastRefreshTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

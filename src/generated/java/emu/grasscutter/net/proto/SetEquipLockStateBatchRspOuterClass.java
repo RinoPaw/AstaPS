@@ -31,18 +31,22 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_locked = 4;</code>
+     * <code>bool is_locked = 6;</code>
      * @return The isLocked.
      */
     boolean getIsLocked();
 
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 10;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 2084
+   * </pre>
+   *
    * Protobuf type {@code SetEquipLockStateBatchRsp}
    */
   public static final class SetEquipLockStateBatchRsp extends
@@ -84,10 +88,10 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
               emu.grasscutter.net.proto.SetEquipLockStateBatchRspOuterClass.SetEquipLockStateBatchRsp.class, emu.grasscutter.net.proto.SetEquipLockStateBatchRspOuterClass.SetEquipLockStateBatchRsp.Builder.class);
     }
 
-    public static final int IS_LOCKED_FIELD_NUMBER = 4;
+    public static final int IS_LOCKED_FIELD_NUMBER = 6;
     private boolean isLocked_ = false;
     /**
-     * <code>bool is_locked = 4;</code>
+     * <code>bool is_locked = 6;</code>
      * @return The isLocked.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
       return isLocked_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 10;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 10;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (isLocked_ != false) {
-        output.writeBool(4, isLocked_);
+        output.writeBool(6, isLocked_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(10, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
       int size = 0;
       if (isLocked_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(4, isLocked_);
+          .computeBoolSize(6, isLocked_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(10, retcode_);
       }
       return size;
     }
@@ -280,6 +284,10 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 2084
+     * </pre>
+     *
      * Protobuf type {@code SetEquipLockStateBatchRsp}
      */
     public static final class Builder extends
@@ -398,16 +406,16 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 32: {
+              case 48: {
                 isLocked_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 112: {
+              } // case 48
+              case 80: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +435,7 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
 
       private boolean isLocked_ ;
       /**
-       * <code>bool is_locked = 4;</code>
+       * <code>bool is_locked = 6;</code>
        * @return The isLocked.
        */
       @java.lang.Override
@@ -435,7 +443,7 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
         return isLocked_;
       }
       /**
-       * <code>bool is_locked = 4;</code>
+       * <code>bool is_locked = 6;</code>
        * @param value The isLocked to set.
        * @return This builder for chaining.
        */
@@ -447,7 +455,7 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>bool is_locked = 4;</code>
+       * <code>bool is_locked = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsLocked() {
@@ -459,7 +467,7 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 10;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -467,7 +475,7 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 10;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -479,7 +487,7 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -555,8 +563,8 @@ public final class SetEquipLockStateBatchRspOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037SetEquipLockStateBatchRsp.proto\"?\n\031Set" +
-      "EquipLockStateBatchRsp\022\021\n\tis_locked\030\004 \001(" +
-      "\010\022\017\n\007retcode\030\016 \001(\005B\033\n\031emu.grasscutter.ne" +
+      "EquipLockStateBatchRsp\022\021\n\tis_locked\030\006 \001(" +
+      "\010\022\017\n\007retcode\030\n \001(\005B\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

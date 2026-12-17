@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3615
+message BeyondChangeHallAvatarRsp {
+  int32 retcode = 4;
+  uint64 avatar_guid = 10;
+}

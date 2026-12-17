@@ -31,24 +31,28 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 index = 7;</code>
-     * @return The index.
-     */
-    int getIndex();
-
-    /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     int getAvatarId();
 
     /**
-     * <code>uint32 _avatar_element_type = 14;</code>
+     * <code>uint32 index = 3;</code>
+     * @return The index.
+     */
+    int getIndex();
+
+    /**
+     * <code>uint32 _avatar_element_type = 4;</code>
      * @return The avatarElementType.
      */
     int getAvatarElementType();
   }
   /**
+   * <pre>
+   * CmdId: 1496
+   * </pre>
+   *
    * Protobuf type {@code DeleteReliquaryWearCustomDataReq}
    */
   public static final class DeleteReliquaryWearCustomDataReq extends
@@ -90,21 +94,10 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
               emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq.class, emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq.Builder.class);
     }
 
-    public static final int INDEX_FIELD_NUMBER = 7;
-    private int index_ = 0;
-    /**
-     * <code>uint32 index = 7;</code>
-     * @return The index.
-     */
-    @java.lang.Override
-    public int getIndex() {
-      return index_;
-    }
-
-    public static final int AVATAR_ID_FIELD_NUMBER = 9;
+    public static final int AVATAR_ID_FIELD_NUMBER = 1;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 9;</code>
+     * <code>uint32 avatar_id = 1;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -112,10 +105,21 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
       return avatarId_;
     }
 
-    public static final int _AVATAR_ELEMENT_TYPE_FIELD_NUMBER = 14;
+    public static final int INDEX_FIELD_NUMBER = 3;
+    private int index_ = 0;
+    /**
+     * <code>uint32 index = 3;</code>
+     * @return The index.
+     */
+    @java.lang.Override
+    public int getIndex() {
+      return index_;
+    }
+
+    public static final int _AVATAR_ELEMENT_TYPE_FIELD_NUMBER = 4;
     private int AvatarElementType_ = 0;
     /**
-     * <code>uint32 _avatar_element_type = 14;</code>
+     * <code>uint32 _avatar_element_type = 4;</code>
      * @return The avatarElementType.
      */
     @java.lang.Override
@@ -137,30 +141,30 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (index_ != 0) {
-        output.writeUInt32(7, index_);
-      }
       if (avatarId_ != 0) {
-        output.writeUInt32(9, avatarId_);
+        output.writeUInt32(1, avatarId_);
+      }
+      if (index_ != 0) {
+        output.writeUInt32(3, index_);
       }
       if (AvatarElementType_ != 0) {
-        output.writeUInt32(14, AvatarElementType_);
+        output.writeUInt32(4, AvatarElementType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (index_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, index_);
-      }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, avatarId_);
+          .computeUInt32Size(1, avatarId_);
+      }
+      if (index_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, index_);
       }
       if (AvatarElementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, AvatarElementType_);
+          .computeUInt32Size(4, AvatarElementType_);
       }
       return size;
     }
@@ -186,10 +190,10 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
       }
       emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq other = (emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq) obj;
 
-      if (getIndex()
-          != other.getIndex()) return false;
       if (getAvatarId()
           != other.getAvatarId()) return false;
+      if (getIndex()
+          != other.getIndex()) return false;
       if (getAvatarElementType()
           != other.getAvatarElementType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +207,10 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getIndex();
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
+      hash = (37 * hash) + INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getIndex();
       hash = (37 * hash) + _AVATAR_ELEMENT_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarElementType();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -307,6 +311,10 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1496
+     * </pre>
+     *
      * Protobuf type {@code DeleteReliquaryWearCustomDataReq}
      */
     public static final class Builder extends
@@ -340,8 +348,8 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        index_ = 0;
         avatarId_ = 0;
+        index_ = 0;
         AvatarElementType_ = 0;
         return this;
       }
@@ -377,10 +385,10 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
       private void buildPartial0(emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.index_ = index_;
+          result.avatarId_ = avatarId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.avatarId_ = avatarId_;
+          result.index_ = index_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.AvatarElementType_ = AvatarElementType_;
@@ -399,11 +407,11 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq other) {
         if (other == emu.grasscutter.net.proto.DeleteReliquaryWearCustomDataReqOuterClass.DeleteReliquaryWearCustomDataReq.getDefaultInstance()) return this;
-        if (other.getIndex() != 0) {
-          setIndex(other.getIndex());
-        }
         if (other.getAvatarId() != 0) {
           setAvatarId(other.getAvatarId());
+        }
+        if (other.getIndex() != 0) {
+          setIndex(other.getIndex());
         }
         if (other.getAvatarElementType() != 0) {
           setAvatarElementType(other.getAvatarElementType());
@@ -432,21 +440,21 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
               case 0:
                 done = true;
                 break;
-              case 56: {
-                index_ = input.readUInt32();
+              case 8: {
+                avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 72: {
-                avatarId_ = input.readUInt32();
+              } // case 8
+              case 24: {
+                index_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 72
-              case 112: {
+              } // case 24
+              case 32: {
                 AvatarElementType_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 112
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,41 +472,9 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
       }
       private int bitField0_;
 
-      private int index_ ;
-      /**
-       * <code>uint32 index = 7;</code>
-       * @return The index.
-       */
-      @java.lang.Override
-      public int getIndex() {
-        return index_;
-      }
-      /**
-       * <code>uint32 index = 7;</code>
-       * @param value The index to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIndex(int value) {
-
-        index_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 index = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIndex() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        index_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -506,31 +482,63 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 avatar_id = 1;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
       public Builder setAvatarId(int value) {
 
         avatarId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 avatar_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int index_ ;
+      /**
+       * <code>uint32 index = 3;</code>
+       * @return The index.
+       */
+      @java.lang.Override
+      public int getIndex() {
+        return index_;
+      }
+      /**
+       * <code>uint32 index = 3;</code>
+       * @param value The index to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIndex(int value) {
+
+        index_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 9;</code>
+       * <code>uint32 index = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAvatarId() {
+      public Builder clearIndex() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        avatarId_ = 0;
+        index_ = 0;
         onChanged();
         return this;
       }
 
       private int AvatarElementType_ ;
       /**
-       * <code>uint32 _avatar_element_type = 14;</code>
+       * <code>uint32 _avatar_element_type = 4;</code>
        * @return The avatarElementType.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
         return AvatarElementType_;
       }
       /**
-       * <code>uint32 _avatar_element_type = 14;</code>
+       * <code>uint32 _avatar_element_type = 4;</code>
        * @param value The avatarElementType to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
         return this;
       }
       /**
-       * <code>uint32 _avatar_element_type = 14;</code>
+       * <code>uint32 _avatar_element_type = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarElementType() {
@@ -626,9 +634,9 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
   static {
     java.lang.String[] descriptorData = {
       "\n&DeleteReliquaryWearCustomDataReq.proto" +
-      "\"b\n DeleteReliquaryWearCustomDataReq\022\r\n\005" +
-      "index\030\007 \001(\r\022\021\n\tavatar_id\030\t \001(\r\022\034\n\024_avata" +
-      "r_element_type\030\016 \001(\rB\033\n\031emu.grasscutter." +
+      "\"b\n DeleteReliquaryWearCustomDataReq\022\021\n\t" +
+      "avatar_id\030\001 \001(\r\022\r\n\005index\030\003 \001(\r\022\034\n\024_avata" +
+      "r_element_type\030\004 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +648,7 @@ public final class DeleteReliquaryWearCustomDataReqOuterClass extends com.google
     internal_static_DeleteReliquaryWearCustomDataReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DeleteReliquaryWearCustomDataReq_descriptor,
-        new java.lang.String[] { "Index", "AvatarId", "AvatarElementType", });
+        new java.lang.String[] { "AvatarId", "Index", "AvatarElementType", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

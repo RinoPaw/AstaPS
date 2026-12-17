@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AreaNotify {
+  uint32 area_type = 4;
+  bytes area_code = 7;
+  uint32 area_id = 15;
+}

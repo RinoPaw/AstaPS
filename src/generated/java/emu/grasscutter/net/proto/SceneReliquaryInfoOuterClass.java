@@ -37,10 +37,10 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
     int getItemId();
 
     /**
-     * <code>uint32 promote_level = 4;</code>
-     * @return The promoteLevel.
+     * <code>uint64 guid = 2;</code>
+     * @return The guid.
      */
-    int getPromoteLevel();
+    long getGuid();
 
     /**
      * <code>uint32 level = 3;</code>
@@ -49,10 +49,10 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
     int getLevel();
 
     /**
-     * <code>uint64 guid = 2;</code>
-     * @return The guid.
+     * <code>uint32 promote_level = 4;</code>
+     * @return The promoteLevel.
      */
-    long getGuid();
+    int getPromoteLevel();
   }
   /**
    * Protobuf type {@code SceneReliquaryInfo}
@@ -107,15 +107,15 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
       return itemId_;
     }
 
-    public static final int PROMOTE_LEVEL_FIELD_NUMBER = 4;
-    private int promoteLevel_ = 0;
+    public static final int GUID_FIELD_NUMBER = 2;
+    private long guid_ = 0L;
     /**
-     * <code>uint32 promote_level = 4;</code>
-     * @return The promoteLevel.
+     * <code>uint64 guid = 2;</code>
+     * @return The guid.
      */
     @java.lang.Override
-    public int getPromoteLevel() {
-      return promoteLevel_;
+    public long getGuid() {
+      return guid_;
     }
 
     public static final int LEVEL_FIELD_NUMBER = 3;
@@ -129,15 +129,15 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
       return level_;
     }
 
-    public static final int GUID_FIELD_NUMBER = 2;
-    private long guid_ = 0L;
+    public static final int PROMOTE_LEVEL_FIELD_NUMBER = 4;
+    private int promoteLevel_ = 0;
     /**
-     * <code>uint64 guid = 2;</code>
-     * @return The guid.
+     * <code>uint32 promote_level = 4;</code>
+     * @return The promoteLevel.
      */
     @java.lang.Override
-    public long getGuid() {
-      return guid_;
+    public int getPromoteLevel() {
+      return promoteLevel_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -212,12 +212,12 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
 
       if (getItemId()
           != other.getItemId()) return false;
-      if (getPromoteLevel()
-          != other.getPromoteLevel()) return false;
-      if (getLevel()
-          != other.getLevel()) return false;
       if (getGuid()
           != other.getGuid()) return false;
+      if (getLevel()
+          != other.getLevel()) return false;
+      if (getPromoteLevel()
+          != other.getPromoteLevel()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,13 +231,13 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
       hash = (53 * hash) + getItemId();
-      hash = (37 * hash) + PROMOTE_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getPromoteLevel();
-      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getLevel();
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getGuid());
+      hash = (37 * hash) + LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getLevel();
+      hash = (37 * hash) + PROMOTE_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getPromoteLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,9 +370,9 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         itemId_ = 0;
-        promoteLevel_ = 0;
-        level_ = 0;
         guid_ = 0L;
+        level_ = 0;
+        promoteLevel_ = 0;
         return this;
       }
 
@@ -410,13 +410,13 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
           result.itemId_ = itemId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.promoteLevel_ = promoteLevel_;
+          result.guid_ = guid_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.level_ = level_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.guid_ = guid_;
+          result.promoteLevel_ = promoteLevel_;
         }
       }
 
@@ -435,14 +435,14 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
         if (other.getItemId() != 0) {
           setItemId(other.getItemId());
         }
-        if (other.getPromoteLevel() != 0) {
-          setPromoteLevel(other.getPromoteLevel());
+        if (other.getGuid() != 0L) {
+          setGuid(other.getGuid());
         }
         if (other.getLevel() != 0) {
           setLevel(other.getLevel());
         }
-        if (other.getGuid() != 0L) {
-          setGuid(other.getGuid());
+        if (other.getPromoteLevel() != 0) {
+          setPromoteLevel(other.getPromoteLevel());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -475,7 +475,7 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
               } // case 8
               case 16: {
                 guid_ = input.readUInt64();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -485,7 +485,7 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
               } // case 24
               case 32: {
                 promoteLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -537,34 +537,34 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private int promoteLevel_ ;
+      private long guid_ ;
       /**
-       * <code>uint32 promote_level = 4;</code>
-       * @return The promoteLevel.
+       * <code>uint64 guid = 2;</code>
+       * @return The guid.
        */
       @java.lang.Override
-      public int getPromoteLevel() {
-        return promoteLevel_;
+      public long getGuid() {
+        return guid_;
       }
       /**
-       * <code>uint32 promote_level = 4;</code>
-       * @param value The promoteLevel to set.
+       * <code>uint64 guid = 2;</code>
+       * @param value The guid to set.
        * @return This builder for chaining.
        */
-      public Builder setPromoteLevel(int value) {
+      public Builder setGuid(long value) {
 
-        promoteLevel_ = value;
+        guid_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 promote_level = 4;</code>
+       * <code>uint64 guid = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPromoteLevel() {
+      public Builder clearGuid() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        promoteLevel_ = 0;
+        guid_ = 0L;
         onChanged();
         return this;
       }
@@ -601,34 +601,34 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
         return this;
       }
 
-      private long guid_ ;
+      private int promoteLevel_ ;
       /**
-       * <code>uint64 guid = 2;</code>
-       * @return The guid.
+       * <code>uint32 promote_level = 4;</code>
+       * @return The promoteLevel.
        */
       @java.lang.Override
-      public long getGuid() {
-        return guid_;
+      public int getPromoteLevel() {
+        return promoteLevel_;
       }
       /**
-       * <code>uint64 guid = 2;</code>
-       * @param value The guid to set.
+       * <code>uint32 promote_level = 4;</code>
+       * @param value The promoteLevel to set.
        * @return This builder for chaining.
        */
-      public Builder setGuid(long value) {
+      public Builder setPromoteLevel(int value) {
 
-        guid_ = value;
+        promoteLevel_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 guid = 2;</code>
+       * <code>uint32 promote_level = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGuid() {
+      public Builder clearPromoteLevel() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        guid_ = 0L;
+        promoteLevel_ = 0;
         onChanged();
         return this;
       }
@@ -699,8 +699,8 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030SceneReliquaryInfo.proto\"Y\n\022SceneReliq" +
-      "uaryInfo\022\017\n\007item_id\030\001 \001(\r\022\025\n\rpromote_lev" +
-      "el\030\004 \001(\r\022\r\n\005level\030\003 \001(\r\022\014\n\004guid\030\002 \001(\004B\033\n" +
+      "uaryInfo\022\017\n\007item_id\030\001 \001(\r\022\014\n\004guid\030\002 \001(\004\022" +
+      "\r\n\005level\030\003 \001(\r\022\025\n\rpromote_level\030\004 \001(\rB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -712,7 +712,7 @@ public final class SceneReliquaryInfoOuterClass extends com.google.protobuf.Gene
     internal_static_SceneReliquaryInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneReliquaryInfo_descriptor,
-        new java.lang.String[] { "ItemId", "PromoteLevel", "Level", "Guid", });
+        new java.lang.String[] { "ItemId", "Guid", "Level", "PromoteLevel", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

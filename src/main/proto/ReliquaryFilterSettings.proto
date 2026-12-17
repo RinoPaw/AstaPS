@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ReliquaryEquipFilter.proto";
+
+message ReliquaryFilterSettings {
+  repeated ReliquaryEquipFilter equip_filter_list = 4;
+  uint32 avatar_id = 12;
+  repeated uint32 reliquary_set_id_list = 14;
+}

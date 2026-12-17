@@ -31,40 +31,40 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>fixed32 begin_time = 8;</code>
+     * <code>fixed32 accelerate_time = 2;</code>
+     * @return The accelerateTime.
+     */
+    int getAccelerateTime();
+
+    /**
+     * <code>uint32 avatar_id = 4;</code>
+     * @return The avatarId.
+     */
+    int getAvatarId();
+
+    /**
+     * <code>uint32 dur_time = 5;</code>
+     * @return The durTime.
+     */
+    int getDurTime();
+
+    /**
+     * <code>fixed32 begin_time = 11;</code>
      * @return The beginTime.
      */
     int getBeginTime();
 
     /**
-     * <code>fixed32 accelerate_time = 5;</code>
-     * @return The accelerateTime.
+     * <code>uint32 make_id = 12;</code>
+     * @return The makeId.
      */
-    int getAccelerateTime();
+    int getMakeId();
 
     /**
      * <code>uint32 index = 15;</code>
      * @return The index.
      */
     int getIndex();
-
-    /**
-     * <code>uint32 avatar_id = 3;</code>
-     * @return The avatarId.
-     */
-    int getAvatarId();
-
-    /**
-     * <code>uint32 dur_time = 7;</code>
-     * @return The durTime.
-     */
-    int getDurTime();
-
-    /**
-     * <code>uint32 make_id = 2;</code>
-     * @return The makeId.
-     */
-    int getMakeId();
   }
   /**
    * Protobuf type {@code FurnitureMakeData}
@@ -108,10 +108,43 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.class, emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.Builder.class);
     }
 
-    public static final int BEGIN_TIME_FIELD_NUMBER = 8;
+    public static final int ACCELERATE_TIME_FIELD_NUMBER = 2;
+    private int accelerateTime_ = 0;
+    /**
+     * <code>fixed32 accelerate_time = 2;</code>
+     * @return The accelerateTime.
+     */
+    @java.lang.Override
+    public int getAccelerateTime() {
+      return accelerateTime_;
+    }
+
+    public static final int AVATAR_ID_FIELD_NUMBER = 4;
+    private int avatarId_ = 0;
+    /**
+     * <code>uint32 avatar_id = 4;</code>
+     * @return The avatarId.
+     */
+    @java.lang.Override
+    public int getAvatarId() {
+      return avatarId_;
+    }
+
+    public static final int DUR_TIME_FIELD_NUMBER = 5;
+    private int durTime_ = 0;
+    /**
+     * <code>uint32 dur_time = 5;</code>
+     * @return The durTime.
+     */
+    @java.lang.Override
+    public int getDurTime() {
+      return durTime_;
+    }
+
+    public static final int BEGIN_TIME_FIELD_NUMBER = 11;
     private int beginTime_ = 0;
     /**
-     * <code>fixed32 begin_time = 8;</code>
+     * <code>fixed32 begin_time = 11;</code>
      * @return The beginTime.
      */
     @java.lang.Override
@@ -119,15 +152,15 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
       return beginTime_;
     }
 
-    public static final int ACCELERATE_TIME_FIELD_NUMBER = 5;
-    private int accelerateTime_ = 0;
+    public static final int MAKE_ID_FIELD_NUMBER = 12;
+    private int makeId_ = 0;
     /**
-     * <code>fixed32 accelerate_time = 5;</code>
-     * @return The accelerateTime.
+     * <code>uint32 make_id = 12;</code>
+     * @return The makeId.
      */
     @java.lang.Override
-    public int getAccelerateTime() {
-      return accelerateTime_;
+    public int getMakeId() {
+      return makeId_;
     }
 
     public static final int INDEX_FIELD_NUMBER = 15;
@@ -139,39 +172,6 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public int getIndex() {
       return index_;
-    }
-
-    public static final int AVATAR_ID_FIELD_NUMBER = 3;
-    private int avatarId_ = 0;
-    /**
-     * <code>uint32 avatar_id = 3;</code>
-     * @return The avatarId.
-     */
-    @java.lang.Override
-    public int getAvatarId() {
-      return avatarId_;
-    }
-
-    public static final int DUR_TIME_FIELD_NUMBER = 7;
-    private int durTime_ = 0;
-    /**
-     * <code>uint32 dur_time = 7;</code>
-     * @return The durTime.
-     */
-    @java.lang.Override
-    public int getDurTime() {
-      return durTime_;
-    }
-
-    public static final int MAKE_ID_FIELD_NUMBER = 2;
-    private int makeId_ = 0;
-    /**
-     * <code>uint32 make_id = 2;</code>
-     * @return The makeId.
-     */
-    @java.lang.Override
-    public int getMakeId() {
-      return makeId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,20 +188,20 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (makeId_ != 0) {
-        output.writeUInt32(2, makeId_);
+      if (accelerateTime_ != 0) {
+        output.writeFixed32(2, accelerateTime_);
       }
       if (avatarId_ != 0) {
-        output.writeUInt32(3, avatarId_);
-      }
-      if (accelerateTime_ != 0) {
-        output.writeFixed32(5, accelerateTime_);
+        output.writeUInt32(4, avatarId_);
       }
       if (durTime_ != 0) {
-        output.writeUInt32(7, durTime_);
+        output.writeUInt32(5, durTime_);
       }
       if (beginTime_ != 0) {
-        output.writeFixed32(8, beginTime_);
+        output.writeFixed32(11, beginTime_);
+      }
+      if (makeId_ != 0) {
+        output.writeUInt32(12, makeId_);
       }
       if (index_ != 0) {
         output.writeUInt32(15, index_);
@@ -210,25 +210,25 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (makeId_ != 0) {
+      if (accelerateTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, makeId_);
+          .computeFixed32Size(2, accelerateTime_);
       }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, avatarId_);
-      }
-      if (accelerateTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(5, accelerateTime_);
+          .computeUInt32Size(4, avatarId_);
       }
       if (durTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, durTime_);
+          .computeUInt32Size(5, durTime_);
       }
       if (beginTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFixed32Size(8, beginTime_);
+          .computeFixed32Size(11, beginTime_);
+      }
+      if (makeId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, makeId_);
       }
       if (index_ != 0) {
         size += com.google.protobuf.CodedOutputStream
@@ -258,18 +258,18 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData other = (emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData) obj;
 
-      if (getBeginTime()
-          != other.getBeginTime()) return false;
       if (getAccelerateTime()
           != other.getAccelerateTime()) return false;
-      if (getIndex()
-          != other.getIndex()) return false;
       if (getAvatarId()
           != other.getAvatarId()) return false;
       if (getDurTime()
           != other.getDurTime()) return false;
+      if (getBeginTime()
+          != other.getBeginTime()) return false;
       if (getMakeId()
           != other.getMakeId()) return false;
+      if (getIndex()
+          != other.getIndex()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,18 +281,18 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getBeginTime();
       hash = (37 * hash) + ACCELERATE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getAccelerateTime();
-      hash = (37 * hash) + INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getIndex();
       hash = (37 * hash) + AVATAR_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAvatarId();
       hash = (37 * hash) + DUR_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getDurTime();
+      hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getBeginTime();
       hash = (37 * hash) + MAKE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getMakeId();
+      hash = (37 * hash) + INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -424,12 +424,12 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        beginTime_ = 0;
         accelerateTime_ = 0;
-        index_ = 0;
         avatarId_ = 0;
         durTime_ = 0;
+        beginTime_ = 0;
         makeId_ = 0;
+        index_ = 0;
         return this;
       }
 
@@ -464,22 +464,22 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.beginTime_ = beginTime_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.accelerateTime_ = accelerateTime_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.index_ = index_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.avatarId_ = avatarId_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.durTime_ = durTime_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.beginTime_ = beginTime_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.makeId_ = makeId_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.index_ = index_;
         }
       }
 
@@ -495,14 +495,8 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData other) {
         if (other == emu.grasscutter.net.proto.FurnitureMakeDataOuterClass.FurnitureMakeData.getDefaultInstance()) return this;
-        if (other.getBeginTime() != 0) {
-          setBeginTime(other.getBeginTime());
-        }
         if (other.getAccelerateTime() != 0) {
           setAccelerateTime(other.getAccelerateTime());
-        }
-        if (other.getIndex() != 0) {
-          setIndex(other.getIndex());
         }
         if (other.getAvatarId() != 0) {
           setAvatarId(other.getAvatarId());
@@ -510,8 +504,14 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
         if (other.getDurTime() != 0) {
           setDurTime(other.getDurTime());
         }
+        if (other.getBeginTime() != 0) {
+          setBeginTime(other.getBeginTime());
+        }
         if (other.getMakeId() != 0) {
           setMakeId(other.getMakeId());
+        }
+        if (other.getIndex() != 0) {
+          setIndex(other.getIndex());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -537,34 +537,34 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 16: {
-                makeId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 16
-              case 24: {
-                avatarId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 24
-              case 45: {
+              case 21: {
                 accelerateTime_ = input.readFixed32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 45
-              case 56: {
-                durTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 56
-              case 69: {
-                beginTime_ = input.readFixed32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 69
+              } // case 21
+              case 32: {
+                avatarId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 40: {
+                durTime_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 40
+              case 93: {
+                beginTime_ = input.readFixed32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 93
+              case 96: {
+                makeId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 96
               case 120: {
                 index_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000020;
                 break;
               } // case 120
               default: {
@@ -584,41 +584,9 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int beginTime_ ;
-      /**
-       * <code>fixed32 begin_time = 8;</code>
-       * @return The beginTime.
-       */
-      @java.lang.Override
-      public int getBeginTime() {
-        return beginTime_;
-      }
-      /**
-       * <code>fixed32 begin_time = 8;</code>
-       * @param value The beginTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBeginTime(int value) {
-
-        beginTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>fixed32 begin_time = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBeginTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        beginTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int accelerateTime_ ;
       /**
-       * <code>fixed32 accelerate_time = 5;</code>
+       * <code>fixed32 accelerate_time = 2;</code>
        * @return The accelerateTime.
        */
       @java.lang.Override
@@ -626,24 +594,152 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
         return accelerateTime_;
       }
       /**
-       * <code>fixed32 accelerate_time = 5;</code>
+       * <code>fixed32 accelerate_time = 2;</code>
        * @param value The accelerateTime to set.
        * @return This builder for chaining.
        */
       public Builder setAccelerateTime(int value) {
 
         accelerateTime_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>fixed32 accelerate_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAccelerateTime() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        accelerateTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int avatarId_ ;
+      /**
+       * <code>uint32 avatar_id = 4;</code>
+       * @return The avatarId.
+       */
+      @java.lang.Override
+      public int getAvatarId() {
+        return avatarId_;
+      }
+      /**
+       * <code>uint32 avatar_id = 4;</code>
+       * @param value The avatarId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarId(int value) {
+
+        avatarId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>fixed32 accelerate_time = 5;</code>
+       * <code>uint32 avatar_id = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAccelerateTime() {
+      public Builder clearAvatarId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        accelerateTime_ = 0;
+        avatarId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int durTime_ ;
+      /**
+       * <code>uint32 dur_time = 5;</code>
+       * @return The durTime.
+       */
+      @java.lang.Override
+      public int getDurTime() {
+        return durTime_;
+      }
+      /**
+       * <code>uint32 dur_time = 5;</code>
+       * @param value The durTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDurTime(int value) {
+
+        durTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 dur_time = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDurTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        durTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int beginTime_ ;
+      /**
+       * <code>fixed32 begin_time = 11;</code>
+       * @return The beginTime.
+       */
+      @java.lang.Override
+      public int getBeginTime() {
+        return beginTime_;
+      }
+      /**
+       * <code>fixed32 begin_time = 11;</code>
+       * @param value The beginTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBeginTime(int value) {
+
+        beginTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>fixed32 begin_time = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBeginTime() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        beginTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int makeId_ ;
+      /**
+       * <code>uint32 make_id = 12;</code>
+       * @return The makeId.
+       */
+      @java.lang.Override
+      public int getMakeId() {
+        return makeId_;
+      }
+      /**
+       * <code>uint32 make_id = 12;</code>
+       * @param value The makeId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMakeId(int value) {
+
+        makeId_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 make_id = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMakeId() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        makeId_ = 0;
         onChanged();
         return this;
       }
@@ -665,7 +761,7 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
       public Builder setIndex(int value) {
 
         index_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
@@ -674,104 +770,8 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearIndex() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        index_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int avatarId_ ;
-      /**
-       * <code>uint32 avatar_id = 3;</code>
-       * @return The avatarId.
-       */
-      @java.lang.Override
-      public int getAvatarId() {
-        return avatarId_;
-      }
-      /**
-       * <code>uint32 avatar_id = 3;</code>
-       * @param value The avatarId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarId(int value) {
-
-        avatarId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 avatar_id = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAvatarId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        avatarId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int durTime_ ;
-      /**
-       * <code>uint32 dur_time = 7;</code>
-       * @return The durTime.
-       */
-      @java.lang.Override
-      public int getDurTime() {
-        return durTime_;
-      }
-      /**
-       * <code>uint32 dur_time = 7;</code>
-       * @param value The durTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDurTime(int value) {
-
-        durTime_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 dur_time = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDurTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        durTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int makeId_ ;
-      /**
-       * <code>uint32 make_id = 2;</code>
-       * @return The makeId.
-       */
-      @java.lang.Override
-      public int getMakeId() {
-        return makeId_;
-      }
-      /**
-       * <code>uint32 make_id = 2;</code>
-       * @param value The makeId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMakeId(int value) {
-
-        makeId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 make_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMakeId() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        makeId_ = 0;
+        index_ = 0;
         onChanged();
         return this;
       }
@@ -842,9 +842,9 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027FurnitureMakeData.proto\"\205\001\n\021FurnitureM" +
-      "akeData\022\022\n\nbegin_time\030\010 \001(\007\022\027\n\017accelerat" +
-      "e_time\030\005 \001(\007\022\r\n\005index\030\017 \001(\r\022\021\n\tavatar_id" +
-      "\030\003 \001(\r\022\020\n\010dur_time\030\007 \001(\r\022\017\n\007make_id\030\002 \001(" +
+      "akeData\022\027\n\017accelerate_time\030\002 \001(\007\022\021\n\tavat" +
+      "ar_id\030\004 \001(\r\022\020\n\010dur_time\030\005 \001(\r\022\022\n\nbegin_t" +
+      "ime\030\013 \001(\007\022\017\n\007make_id\030\014 \001(\r\022\r\n\005index\030\017 \001(" +
       "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -856,7 +856,7 @@ public final class FurnitureMakeDataOuterClass extends com.google.protobuf.Gener
     internal_static_FurnitureMakeData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FurnitureMakeData_descriptor,
-        new java.lang.String[] { "BeginTime", "AccelerateTime", "Index", "AvatarId", "DurTime", "MakeId", });
+        new java.lang.String[] { "AccelerateTime", "AvatarId", "DurTime", "BeginTime", "MakeId", "Index", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

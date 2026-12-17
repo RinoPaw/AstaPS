@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiTextContentData.proto";
+import "BeyondLocalVector2Data.proto";
+
+message BeyondLocalNameplateTextFrameData {
+  string name = 501;
+  int32 font_size = 502;
+  BeyondLocalVector2Data size = 503;
+  BeyondLocalUiTextContentData content = 504;
+  BeyondLocalVector2Data offset = 505;
+  int32 bg_color = 506;
+  int32 horizontal_alignment = 507;
+  int32 vertical_alignment = 508;
+  bool adaptive_size = 509;
+  int32 min_adaptive_size = 510;
+}

@@ -31,16 +31,16 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 end_time = 2;</code>
-     * @return The endTime.
-     */
-    int getEndTime();
-
-    /**
      * <code>uint32 feature_type = 1;</code>
      * @return The featureType.
      */
     int getFeatureType();
+
+    /**
+     * <code>uint32 end_time = 2;</code>
+     * @return The endTime.
+     */
+    int getEndTime();
   }
   /**
    * Protobuf type {@code FeatureBlockInfo}
@@ -84,17 +84,6 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.class, emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.Builder.class);
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 2;
-    private int endTime_ = 0;
-    /**
-     * <code>uint32 end_time = 2;</code>
-     * @return The endTime.
-     */
-    @java.lang.Override
-    public int getEndTime() {
-      return endTime_;
-    }
-
     public static final int FEATURE_TYPE_FIELD_NUMBER = 1;
     private int featureType_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public int getFeatureType() {
       return featureType_;
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 2;
+    private int endTime_ = 0;
+    /**
+     * <code>uint32 end_time = 2;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public int getEndTime() {
+      return endTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo other = (emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo) obj;
 
-      if (getEndTime()
-          != other.getEndTime()) return false;
       if (getFeatureType()
           != other.getFeatureType()) return false;
+      if (getEndTime()
+          != other.getEndTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getEndTime();
       hash = (37 * hash) + FEATURE_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getFeatureType();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        endTime_ = 0;
         featureType_ = 0;
+        endTime_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.endTime_ = endTime_;
+          result.featureType_ = featureType_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.featureType_ = featureType_;
+          result.endTime_ = endTime_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo other) {
         if (other == emu.grasscutter.net.proto.FeatureBlockInfoOuterClass.FeatureBlockInfo.getDefaultInstance()) return this;
-        if (other.getEndTime() != 0) {
-          setEndTime(other.getEndTime());
-        }
         if (other.getFeatureType() != 0) {
           setFeatureType(other.getFeatureType());
+        }
+        if (other.getEndTime() != 0) {
+          setEndTime(other.getEndTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,12 +399,12 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 featureType_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 endTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -424,38 +424,6 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private int endTime_ ;
-      /**
-       * <code>uint32 end_time = 2;</code>
-       * @return The endTime.
-       */
-      @java.lang.Override
-      public int getEndTime() {
-        return endTime_;
-      }
-      /**
-       * <code>uint32 end_time = 2;</code>
-       * @param value The endTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEndTime(int value) {
-
-        endTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 end_time = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEndTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        endTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int featureType_ ;
       /**
        * <code>uint32 feature_type = 1;</code>
@@ -473,7 +441,7 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
       public Builder setFeatureType(int value) {
 
         featureType_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +450,40 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
        * @return This builder for chaining.
        */
       public Builder clearFeatureType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         featureType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int endTime_ ;
+      /**
+       * <code>uint32 end_time = 2;</code>
+       * @return The endTime.
+       */
+      @java.lang.Override
+      public int getEndTime() {
+        return endTime_;
+      }
+      /**
+       * <code>uint32 end_time = 2;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(int value) {
+
+        endTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 end_time = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEndTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        endTime_ = 0;
         onChanged();
         return this;
       }
@@ -554,7 +554,7 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026FeatureBlockInfo.proto\":\n\020FeatureBlock" +
-      "Info\022\020\n\010end_time\030\002 \001(\r\022\024\n\014feature_type\030\001" +
+      "Info\022\024\n\014feature_type\030\001 \001(\r\022\020\n\010end_time\030\002" +
       " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
       "3"
     };
@@ -567,7 +567,7 @@ public final class FeatureBlockInfoOuterClass extends com.google.protobuf.Genera
     internal_static_FeatureBlockInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FeatureBlockInfo_descriptor,
-        new java.lang.String[] { "EndTime", "FeatureType", });
+        new java.lang.String[] { "FeatureType", "EndTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

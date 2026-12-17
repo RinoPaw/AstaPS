@@ -5,5 +5,5 @@ option java_package = "emu.grasscutter.net.proto";
 import "_SlimeCannonLevelInfo.proto";
 
 message _SlimeCannonDetailInfo {
-  repeated _SlimeCannonLevelInfo level_info_list = 5;
+  repeated _SlimeCannonLevelInfo level_info_list = 12;
 }

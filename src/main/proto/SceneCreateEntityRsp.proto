@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CreateEntityInfo.proto";
+
+// CmdId: 23623
+message SceneCreateEntityRsp {
+  CreateEntityInfo entity = 2;
+  uint32 entity_id = 7;
+  int32 retcode = 11;
+}

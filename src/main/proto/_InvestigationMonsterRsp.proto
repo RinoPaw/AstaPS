@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 6974
+message _InvestigationMonsterRsp {
+  bool GHNCAOAEDON = 5;
+  int32 retcode = 9;
+  uint32 investigation_monster_id = 13;
+  string client_params = 15;
+}

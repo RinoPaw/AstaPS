@@ -3,6 +3,6 @@ syntax = "proto3";
 option java_package = "emu.grasscutter.net.proto";
 
 message _RankedMatchTrainLevelInfo {
-  uint32 GPOGMDICIBO = 20000;
-  uint32 FDNLFLGDJBJ = 4;
+  uint32 LDFAMDGOIEA = 6;
+  uint32 PGCDAJMHNJH = 13;
 }

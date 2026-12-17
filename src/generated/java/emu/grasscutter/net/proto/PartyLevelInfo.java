@@ -31,10 +31,10 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 IDHJILJEKIN = 20000;</code>
-     * @return The iDHJILJEKIN.
+     * <code>uint32 JDLGAKDLNID = 13;</code>
+     * @return The jDLGAKDLNID.
      */
-    int getIDHJILJEKIN();
+    int getJDLGAKDLNID();
   }
   /**
    * Protobuf type {@code _PartyLevelInfo}
@@ -78,15 +78,15 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.class, emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.Builder.class);
     }
 
-    public static final int IDHJILJEKIN_FIELD_NUMBER = 20000;
-    private int iDHJILJEKIN_ = 0;
+    public static final int JDLGAKDLNID_FIELD_NUMBER = 13;
+    private int jDLGAKDLNID_ = 0;
     /**
-     * <code>uint32 IDHJILJEKIN = 20000;</code>
-     * @return The iDHJILJEKIN.
+     * <code>uint32 JDLGAKDLNID = 13;</code>
+     * @return The jDLGAKDLNID.
      */
     @java.lang.Override
-    public int getIDHJILJEKIN() {
-      return iDHJILJEKIN_;
+    public int getJDLGAKDLNID() {
+      return jDLGAKDLNID_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (iDHJILJEKIN_ != 0) {
-        output.writeUInt32(20000, iDHJILJEKIN_);
+      if (jDLGAKDLNID_ != 0) {
+        output.writeUInt32(13, jDLGAKDLNID_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (iDHJILJEKIN_ != 0) {
+      if (jDLGAKDLNID_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, iDHJILJEKIN_);
+          .computeUInt32Size(13, jDLGAKDLNID_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo other = (emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo) obj;
 
-      if (getIDHJILJEKIN()
-          != other.getIDHJILJEKIN()) return false;
+      if (getJDLGAKDLNID()
+          != other.getJDLGAKDLNID()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + IDHJILJEKIN_FIELD_NUMBER;
-      hash = (53 * hash) + getIDHJILJEKIN();
+      hash = (37 * hash) + JDLGAKDLNID_FIELD_NUMBER;
+      hash = (53 * hash) + getJDLGAKDLNID();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        iDHJILJEKIN_ = 0;
+        jDLGAKDLNID_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.iDHJILJEKIN_ = iDHJILJEKIN_;
+          result.jDLGAKDLNID_ = jDLGAKDLNID_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo other) {
         if (other == emu.grasscutter.net.proto.PartyLevelInfo._PartyLevelInfo.getDefaultInstance()) return this;
-        if (other.getIDHJILJEKIN() != 0) {
-          setIDHJILJEKIN(other.getIDHJILJEKIN());
+        if (other.getJDLGAKDLNID() != 0) {
+          setJDLGAKDLNID(other.getJDLGAKDLNID());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                iDHJILJEKIN_ = input.readUInt32();
+              case 104: {
+                jDLGAKDLNID_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int iDHJILJEKIN_ ;
+      private int jDLGAKDLNID_ ;
       /**
-       * <code>uint32 IDHJILJEKIN = 20000;</code>
-       * @return The iDHJILJEKIN.
+       * <code>uint32 JDLGAKDLNID = 13;</code>
+       * @return The jDLGAKDLNID.
        */
       @java.lang.Override
-      public int getIDHJILJEKIN() {
-        return iDHJILJEKIN_;
+      public int getJDLGAKDLNID() {
+        return jDLGAKDLNID_;
       }
       /**
-       * <code>uint32 IDHJILJEKIN = 20000;</code>
-       * @param value The iDHJILJEKIN to set.
+       * <code>uint32 JDLGAKDLNID = 13;</code>
+       * @param value The jDLGAKDLNID to set.
        * @return This builder for chaining.
        */
-      public Builder setIDHJILJEKIN(int value) {
+      public Builder setJDLGAKDLNID(int value) {
 
-        iDHJILJEKIN_ = value;
+        jDLGAKDLNID_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 IDHJILJEKIN = 20000;</code>
+       * <code>uint32 JDLGAKDLNID = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIDHJILJEKIN() {
+      public Builder clearJDLGAKDLNID() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        iDHJILJEKIN_ = 0;
+        jDLGAKDLNID_ = 0;
         onChanged();
         return this;
       }
@@ -481,9 +481,9 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\025_PartyLevelInfo.proto\"(\n\017_PartyLevelIn" +
-      "fo\022\025\n\013IDHJILJEKIN\030\240\234\001 \001(\rB\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\n\025_PartyLevelInfo.proto\"&\n\017_PartyLevelIn" +
+      "fo\022\023\n\013JDLGAKDLNID\030\r \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -494,7 +494,7 @@ public final class PartyLevelInfo extends com.google.protobuf.GeneratedFile {
     internal_static__PartyLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PartyLevelInfo_descriptor,
-        new java.lang.String[] { "IDHJILJEKIN", });
+        new java.lang.String[] { "JDLGAKDLNID", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

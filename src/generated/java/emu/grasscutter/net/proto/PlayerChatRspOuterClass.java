@@ -31,18 +31,22 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 chat_forbidden_endtime = 7;</code>
-     * @return The chatForbiddenEndtime.
-     */
-    int getChatForbiddenEndtime();
-
-    /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     int getRetcode();
+
+    /**
+     * <code>uint32 chat_forbidden_endtime = 13;</code>
+     * @return The chatForbiddenEndtime.
+     */
+    int getChatForbiddenEndtime();
   }
   /**
+   * <pre>
+   * CmdId: 1856
+   * </pre>
+   *
    * Protobuf type {@code PlayerChatRsp}
    */
   public static final class PlayerChatRsp extends
@@ -84,26 +88,26 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
               emu.grasscutter.net.proto.PlayerChatRspOuterClass.PlayerChatRsp.class, emu.grasscutter.net.proto.PlayerChatRspOuterClass.PlayerChatRsp.Builder.class);
     }
 
-    public static final int CHAT_FORBIDDEN_ENDTIME_FIELD_NUMBER = 7;
-    private int chatForbiddenEndtime_ = 0;
-    /**
-     * <code>uint32 chat_forbidden_endtime = 7;</code>
-     * @return The chatForbiddenEndtime.
-     */
-    @java.lang.Override
-    public int getChatForbiddenEndtime() {
-      return chatForbiddenEndtime_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 6;
+    public static final int RETCODE_FIELD_NUMBER = 12;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 6;</code>
+     * <code>int32 retcode = 12;</code>
      * @return The retcode.
      */
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
+    }
+
+    public static final int CHAT_FORBIDDEN_ENDTIME_FIELD_NUMBER = 13;
+    private int chatForbiddenEndtime_ = 0;
+    /**
+     * <code>uint32 chat_forbidden_endtime = 13;</code>
+     * @return The chatForbiddenEndtime.
+     */
+    @java.lang.Override
+    public int getChatForbiddenEndtime() {
+      return chatForbiddenEndtime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -121,10 +125,10 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
+        output.writeInt32(12, retcode_);
       }
       if (chatForbiddenEndtime_ != 0) {
-        output.writeUInt32(7, chatForbiddenEndtime_);
+        output.writeUInt32(13, chatForbiddenEndtime_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       int size = 0;
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
+          .computeInt32Size(12, retcode_);
       }
       if (chatForbiddenEndtime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, chatForbiddenEndtime_);
+          .computeUInt32Size(13, chatForbiddenEndtime_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.PlayerChatRspOuterClass.PlayerChatRsp other = (emu.grasscutter.net.proto.PlayerChatRspOuterClass.PlayerChatRsp) obj;
 
-      if (getChatForbiddenEndtime()
-          != other.getChatForbiddenEndtime()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getChatForbiddenEndtime()
+          != other.getChatForbiddenEndtime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CHAT_FORBIDDEN_ENDTIME_FIELD_NUMBER;
-      hash = (53 * hash) + getChatForbiddenEndtime();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + CHAT_FORBIDDEN_ENDTIME_FIELD_NUMBER;
+      hash = (53 * hash) + getChatForbiddenEndtime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 1856
+     * </pre>
+     *
      * Protobuf type {@code PlayerChatRsp}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        chatForbiddenEndtime_ = 0;
         retcode_ = 0;
+        chatForbiddenEndtime_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.PlayerChatRspOuterClass.PlayerChatRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.chatForbiddenEndtime_ = chatForbiddenEndtime_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
+          result.chatForbiddenEndtime_ = chatForbiddenEndtime_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerChatRspOuterClass.PlayerChatRsp other) {
         if (other == emu.grasscutter.net.proto.PlayerChatRspOuterClass.PlayerChatRsp.getDefaultInstance()) return this;
-        if (other.getChatForbiddenEndtime() != 0) {
-          setChatForbiddenEndtime(other.getChatForbiddenEndtime());
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (other.getChatForbiddenEndtime() != 0) {
+          setChatForbiddenEndtime(other.getChatForbiddenEndtime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 96: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 56: {
-                chatForbiddenEndtime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
+              } // case 96
+              case 104: {
+                chatForbiddenEndtime_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +432,9 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private int chatForbiddenEndtime_ ;
-      /**
-       * <code>uint32 chat_forbidden_endtime = 7;</code>
-       * @return The chatForbiddenEndtime.
-       */
-      @java.lang.Override
-      public int getChatForbiddenEndtime() {
-        return chatForbiddenEndtime_;
-      }
-      /**
-       * <code>uint32 chat_forbidden_endtime = 7;</code>
-       * @param value The chatForbiddenEndtime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setChatForbiddenEndtime(int value) {
-
-        chatForbiddenEndtime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 chat_forbidden_endtime = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearChatForbiddenEndtime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        chatForbiddenEndtime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 12;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -466,24 +442,56 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>int32 retcode = 12;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
       public Builder setRetcode(int value) {
 
         retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int chatForbiddenEndtime_ ;
+      /**
+       * <code>uint32 chat_forbidden_endtime = 13;</code>
+       * @return The chatForbiddenEndtime.
+       */
+      @java.lang.Override
+      public int getChatForbiddenEndtime() {
+        return chatForbiddenEndtime_;
+      }
+      /**
+       * <code>uint32 chat_forbidden_endtime = 13;</code>
+       * @param value The chatForbiddenEndtime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setChatForbiddenEndtime(int value) {
+
+        chatForbiddenEndtime_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 6;</code>
+       * <code>uint32 chat_forbidden_endtime = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearChatForbiddenEndtime() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
+        chatForbiddenEndtime_ = 0;
         onChanged();
         return this;
       }
@@ -553,24 +561,22 @@ public final class PlayerChatRspOuterClass extends com.google.protobuf.Generated
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\023PlayerChatRsp.proto\032\rRetcode.proto\"@\n\r" +
-      "PlayerChatRsp\022\036\n\026chat_forbidden_endtime\030" +
-      "\007 \001(\r\022\017\n\007retcode\030\006 \001(\005B\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "\n\023PlayerChatRsp.proto\"@\n\rPlayerChatRsp\022\017" +
+      "\n\007retcode\030\014 \001(\005\022\036\n\026chat_forbidden_endtim" +
+      "e\030\r \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor(),
         });
     internal_static_PlayerChatRsp_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_PlayerChatRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerChatRsp_descriptor,
-        new java.lang.String[] { "ChatForbiddenEndtime", "Retcode", });
+        new java.lang.String[] { "Retcode", "ChatForbiddenEndtime", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

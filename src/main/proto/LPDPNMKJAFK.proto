@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LEHFAPOOKDJ.proto";
+import "LFAKMHNAMAN.proto";
+import "LNFAAKMEJEG.proto";
+import "_CurrentPhase.proto";
+
+message LPDPNMKJAFK {
+  _CurrentPhase HNGKCGHMEBA = 1;
+  repeated LNFAAKMEJEG KNDKIFADFLP = 2;
+  repeated LEHFAPOOKDJ DBCPANLFBEK = 3;
+  repeated LFAKMHNAMAN HIKNMNNIANG = 4;
+  uint32 PDOFIAKDJGK = 5;
+}

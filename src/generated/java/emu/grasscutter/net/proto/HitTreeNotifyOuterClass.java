@@ -31,42 +31,46 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Vector drop_pos = 4;</code>
+     * <code>uint32 tree_type = 1;</code>
+     * @return The treeType.
+     */
+    int getTreeType();
+
+    /**
+     * <code>.Vector drop_pos = 8;</code>
      * @return Whether the dropPos field is set.
      */
     boolean hasDropPos();
     /**
-     * <code>.Vector drop_pos = 4;</code>
+     * <code>.Vector drop_pos = 8;</code>
      * @return The dropPos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getDropPos();
     /**
-     * <code>.Vector drop_pos = 4;</code>
+     * <code>.Vector drop_pos = 8;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDropPosOrBuilder();
 
     /**
-     * <code>.Vector tree_pos = 5;</code>
+     * <code>.Vector tree_pos = 13;</code>
      * @return Whether the treePos field is set.
      */
     boolean hasTreePos();
     /**
-     * <code>.Vector tree_pos = 5;</code>
+     * <code>.Vector tree_pos = 13;</code>
      * @return The treePos.
      */
     emu.grasscutter.net.proto.VectorOuterClass.Vector getTreePos();
     /**
-     * <code>.Vector tree_pos = 5;</code>
+     * <code>.Vector tree_pos = 13;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getTreePosOrBuilder();
-
-    /**
-     * <code>uint32 tree_type = 8;</code>
-     * @return The treeType.
-     */
-    int getTreeType();
   }
   /**
+   * <pre>
+   * CmdId: 8782
+   * </pre>
+   *
    * Protobuf type {@code HitTreeNotify}
    */
   public static final class HitTreeNotify extends
@@ -109,10 +113,21 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
     }
 
     private int bitField0_;
-    public static final int DROP_POS_FIELD_NUMBER = 4;
+    public static final int TREE_TYPE_FIELD_NUMBER = 1;
+    private int treeType_ = 0;
+    /**
+     * <code>uint32 tree_type = 1;</code>
+     * @return The treeType.
+     */
+    @java.lang.Override
+    public int getTreeType() {
+      return treeType_;
+    }
+
+    public static final int DROP_POS_FIELD_NUMBER = 8;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector dropPos_;
     /**
-     * <code>.Vector drop_pos = 4;</code>
+     * <code>.Vector drop_pos = 8;</code>
      * @return Whether the dropPos field is set.
      */
     @java.lang.Override
@@ -120,7 +135,7 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Vector drop_pos = 4;</code>
+     * <code>.Vector drop_pos = 8;</code>
      * @return The dropPos.
      */
     @java.lang.Override
@@ -128,17 +143,17 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       return dropPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : dropPos_;
     }
     /**
-     * <code>.Vector drop_pos = 4;</code>
+     * <code>.Vector drop_pos = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDropPosOrBuilder() {
       return dropPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : dropPos_;
     }
 
-    public static final int TREE_POS_FIELD_NUMBER = 5;
+    public static final int TREE_POS_FIELD_NUMBER = 13;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector treePos_;
     /**
-     * <code>.Vector tree_pos = 5;</code>
+     * <code>.Vector tree_pos = 13;</code>
      * @return Whether the treePos field is set.
      */
     @java.lang.Override
@@ -146,7 +161,7 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       return ((bitField0_ & 0x00000002) != 0);
     }
     /**
-     * <code>.Vector tree_pos = 5;</code>
+     * <code>.Vector tree_pos = 13;</code>
      * @return The treePos.
      */
     @java.lang.Override
@@ -154,22 +169,11 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       return treePos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : treePos_;
     }
     /**
-     * <code>.Vector tree_pos = 5;</code>
+     * <code>.Vector tree_pos = 13;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getTreePosOrBuilder() {
       return treePos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : treePos_;
-    }
-
-    public static final int TREE_TYPE_FIELD_NUMBER = 8;
-    private int treeType_ = 0;
-    /**
-     * <code>uint32 tree_type = 8;</code>
-     * @return The treeType.
-     */
-    @java.lang.Override
-    public int getTreeType() {
-      return treeType_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,30 +190,30 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (treeType_ != 0) {
+        output.writeUInt32(1, treeType_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getDropPos());
+        output.writeMessage(8, getDropPos());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(5, getTreePos());
-      }
-      if (treeType_ != 0) {
-        output.writeUInt32(8, treeType_);
+        output.writeMessage(13, getTreePos());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (treeType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, treeType_);
+      }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getDropPos());
+          .computeMessageSize(8, getDropPos());
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(5, getTreePos());
-      }
-      if (treeType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, treeType_);
+          .computeMessageSize(13, getTreePos());
       }
       return size;
     }
@@ -235,6 +239,8 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.HitTreeNotifyOuterClass.HitTreeNotify other = (emu.grasscutter.net.proto.HitTreeNotifyOuterClass.HitTreeNotify) obj;
 
+      if (getTreeType()
+          != other.getTreeType()) return false;
       if (hasDropPos() != other.hasDropPos()) return false;
       if (hasDropPos()) {
         if (!getDropPos()
@@ -245,8 +251,6 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         if (!getTreePos()
             .equals(other.getTreePos())) return false;
       }
-      if (getTreeType()
-          != other.getTreeType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -258,6 +262,8 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + TREE_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getTreeType();
       if (hasDropPos()) {
         hash = (37 * hash) + DROP_POS_FIELD_NUMBER;
         hash = (53 * hash) + getDropPos().hashCode();
@@ -266,8 +272,6 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         hash = (37 * hash) + TREE_POS_FIELD_NUMBER;
         hash = (53 * hash) + getTreePos().hashCode();
       }
-      hash = (37 * hash) + TREE_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getTreeType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -366,6 +370,10 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8782
+     * </pre>
+     *
      * Protobuf type {@code HitTreeNotify}
      */
     public static final class Builder extends
@@ -406,6 +414,7 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        treeType_ = 0;
         dropPos_ = null;
         if (dropPosBuilder_ != null) {
           dropPosBuilder_.dispose();
@@ -416,7 +425,6 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
           treePosBuilder_.dispose();
           treePosBuilder_ = null;
         }
-        treeType_ = 0;
         return this;
       }
 
@@ -450,21 +458,21 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
 
       private void buildPartial0(emu.grasscutter.net.proto.HitTreeNotifyOuterClass.HitTreeNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.treeType_ = treeType_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.dropPos_ = dropPosBuilder_ == null
               ? dropPos_
               : dropPosBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.treePos_ = treePosBuilder_ == null
               ? treePos_
               : treePosBuilder_.build();
           to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.treeType_ = treeType_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -481,14 +489,14 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.HitTreeNotifyOuterClass.HitTreeNotify other) {
         if (other == emu.grasscutter.net.proto.HitTreeNotifyOuterClass.HitTreeNotify.getDefaultInstance()) return this;
+        if (other.getTreeType() != 0) {
+          setTreeType(other.getTreeType());
+        }
         if (other.hasDropPos()) {
           mergeDropPos(other.getDropPos());
         }
         if (other.hasTreePos()) {
           mergeTreePos(other.getTreePos());
-        }
-        if (other.getTreeType() != 0) {
-          setTreeType(other.getTreeType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -514,25 +522,25 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 8: {
+                treeType_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 66: {
                 input.readMessage(
                     internalGetDropPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 34
-              case 42: {
+              } // case 66
+              case 106: {
                 input.readMessage(
                     internalGetTreePosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 42
-              case 64: {
-                treeType_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 64
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -550,18 +558,50 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
+      private int treeType_ ;
+      /**
+       * <code>uint32 tree_type = 1;</code>
+       * @return The treeType.
+       */
+      @java.lang.Override
+      public int getTreeType() {
+        return treeType_;
+      }
+      /**
+       * <code>uint32 tree_type = 1;</code>
+       * @param value The treeType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTreeType(int value) {
+
+        treeType_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 tree_type = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTreeType() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        treeType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector dropPos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> dropPosBuilder_;
       /**
-       * <code>.Vector drop_pos = 4;</code>
+       * <code>.Vector drop_pos = 8;</code>
        * @return Whether the dropPos field is set.
        */
       public boolean hasDropPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.Vector drop_pos = 4;</code>
+       * <code>.Vector drop_pos = 8;</code>
        * @return The dropPos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getDropPos() {
@@ -572,7 +612,7 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>.Vector drop_pos = 4;</code>
+       * <code>.Vector drop_pos = 8;</code>
        */
       public Builder setDropPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (dropPosBuilder_ == null) {
@@ -581,12 +621,12 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         } else {
           dropPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector drop_pos = 4;</code>
+       * <code>.Vector drop_pos = 8;</code>
        */
       public Builder setDropPos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -595,16 +635,16 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         } else {
           dropPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector drop_pos = 4;</code>
+       * <code>.Vector drop_pos = 8;</code>
        */
       public Builder mergeDropPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (dropPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             dropPos_ != null &&
             dropPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getDropPosBuilder().mergeFrom(value);
@@ -615,16 +655,16 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
           dropPosBuilder_.mergeFrom(value);
         }
         if (dropPos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector drop_pos = 4;</code>
+       * <code>.Vector drop_pos = 8;</code>
        */
       public Builder clearDropPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         dropPos_ = null;
         if (dropPosBuilder_ != null) {
           dropPosBuilder_.dispose();
@@ -634,15 +674,15 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.Vector drop_pos = 4;</code>
+       * <code>.Vector drop_pos = 8;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getDropPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetDropPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector drop_pos = 4;</code>
+       * <code>.Vector drop_pos = 8;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getDropPosOrBuilder() {
         if (dropPosBuilder_ != null) {
@@ -653,7 +693,7 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>.Vector drop_pos = 4;</code>
+       * <code>.Vector drop_pos = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -673,14 +713,14 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> treePosBuilder_;
       /**
-       * <code>.Vector tree_pos = 5;</code>
+       * <code>.Vector tree_pos = 13;</code>
        * @return Whether the treePos field is set.
        */
       public boolean hasTreePos() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
-       * <code>.Vector tree_pos = 5;</code>
+       * <code>.Vector tree_pos = 13;</code>
        * @return The treePos.
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector getTreePos() {
@@ -691,7 +731,7 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>.Vector tree_pos = 5;</code>
+       * <code>.Vector tree_pos = 13;</code>
        */
       public Builder setTreePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (treePosBuilder_ == null) {
@@ -700,12 +740,12 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         } else {
           treePosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector tree_pos = 5;</code>
+       * <code>.Vector tree_pos = 13;</code>
        */
       public Builder setTreePos(
           emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
@@ -714,16 +754,16 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         } else {
           treePosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>.Vector tree_pos = 5;</code>
+       * <code>.Vector tree_pos = 13;</code>
        */
       public Builder mergeTreePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (treePosBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             treePos_ != null &&
             treePos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getTreePosBuilder().mergeFrom(value);
@@ -734,16 +774,16 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
           treePosBuilder_.mergeFrom(value);
         }
         if (treePos_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.Vector tree_pos = 5;</code>
+       * <code>.Vector tree_pos = 13;</code>
        */
       public Builder clearTreePos() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         treePos_ = null;
         if (treePosBuilder_ != null) {
           treePosBuilder_.dispose();
@@ -753,15 +793,15 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         return this;
       }
       /**
-       * <code>.Vector tree_pos = 5;</code>
+       * <code>.Vector tree_pos = 13;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getTreePosBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetTreePosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Vector tree_pos = 5;</code>
+       * <code>.Vector tree_pos = 13;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getTreePosOrBuilder() {
         if (treePosBuilder_ != null) {
@@ -772,7 +812,7 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
         }
       }
       /**
-       * <code>.Vector tree_pos = 5;</code>
+       * <code>.Vector tree_pos = 13;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
@@ -786,38 +826,6 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
           treePos_ = null;
         }
         return treePosBuilder_;
-      }
-
-      private int treeType_ ;
-      /**
-       * <code>uint32 tree_type = 8;</code>
-       * @return The treeType.
-       */
-      @java.lang.Override
-      public int getTreeType() {
-        return treeType_;
-      }
-      /**
-       * <code>uint32 tree_type = 8;</code>
-       * @param value The treeType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTreeType(int value) {
-
-        treeType_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 tree_type = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTreeType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        treeType_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:HitTreeNotify)
@@ -886,9 +894,9 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\023HitTreeNotify.proto\032\014Vector.proto\"X\n\rH" +
-      "itTreeNotify\022\031\n\010drop_pos\030\004 \001(\0132\007.Vector\022" +
-      "\031\n\010tree_pos\030\005 \001(\0132\007.Vector\022\021\n\ttree_type\030" +
-      "\010 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "itTreeNotify\022\021\n\ttree_type\030\001 \001(\r\022\031\n\010drop_" +
+      "pos\030\010 \001(\0132\007.Vector\022\031\n\010tree_pos\030\r \001(\0132\007.V" +
+      "ectorB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -901,7 +909,7 @@ public final class HitTreeNotifyOuterClass extends com.google.protobuf.Generated
     internal_static_HitTreeNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_HitTreeNotify_descriptor,
-        new java.lang.String[] { "DropPos", "TreePos", "TreeType", });
+        new java.lang.String[] { "TreeType", "DropPos", "TreePos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

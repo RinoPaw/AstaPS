@@ -31,7 +31,7 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 config_id = 1;</code>
+     * <code>uint32 config_id = 3;</code>
      * @return The configId.
      */
     int getConfigId();
@@ -54,24 +54,28 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
     int getAppendPropTypeList(int index);
 
     /**
-     * <code>uint32 main_prop_type = 8;</code>
-     * @return The mainPropType.
-     */
-    int getMainPropType();
-
-    /**
-     * <code>uint32 reliquary_type = 11;</code>
+     * <code>uint32 reliquary_type = 12;</code>
      * @return The reliquaryType.
      */
     int getReliquaryType();
 
     /**
-     * <code>uint32 schedule_id = 13;</code>
+     * <code>uint32 schedule_id = 14;</code>
      * @return The scheduleId.
      */
     int getScheduleId();
+
+    /**
+     * <code>uint32 main_prop_type = 15;</code>
+     * @return The mainPropType.
+     */
+    int getMainPropType();
   }
   /**
+   * <pre>
+   * CmdId: 23804
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryPurchaseReq}
    */
   public static final class GetReliquaryPurchaseReq extends
@@ -114,10 +118,10 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GetReliquaryPurchaseReqOuterClass.GetReliquaryPurchaseReq.class, emu.grasscutter.net.proto.GetReliquaryPurchaseReqOuterClass.GetReliquaryPurchaseReq.Builder.class);
     }
 
-    public static final int CONFIG_ID_FIELD_NUMBER = 1;
+    public static final int CONFIG_ID_FIELD_NUMBER = 3;
     private int configId_ = 0;
     /**
-     * <code>uint32 config_id = 1;</code>
+     * <code>uint32 config_id = 3;</code>
      * @return The configId.
      */
     @java.lang.Override
@@ -155,21 +159,10 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
     }
     private int appendPropTypeListMemoizedSerializedSize = -1;
 
-    public static final int MAIN_PROP_TYPE_FIELD_NUMBER = 8;
-    private int mainPropType_ = 0;
-    /**
-     * <code>uint32 main_prop_type = 8;</code>
-     * @return The mainPropType.
-     */
-    @java.lang.Override
-    public int getMainPropType() {
-      return mainPropType_;
-    }
-
-    public static final int RELIQUARY_TYPE_FIELD_NUMBER = 11;
+    public static final int RELIQUARY_TYPE_FIELD_NUMBER = 12;
     private int reliquaryType_ = 0;
     /**
-     * <code>uint32 reliquary_type = 11;</code>
+     * <code>uint32 reliquary_type = 12;</code>
      * @return The reliquaryType.
      */
     @java.lang.Override
@@ -177,15 +170,26 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
       return reliquaryType_;
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 13;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 14;
     private int scheduleId_ = 0;
     /**
-     * <code>uint32 schedule_id = 13;</code>
+     * <code>uint32 schedule_id = 14;</code>
      * @return The scheduleId.
      */
     @java.lang.Override
     public int getScheduleId() {
       return scheduleId_;
+    }
+
+    public static final int MAIN_PROP_TYPE_FIELD_NUMBER = 15;
+    private int mainPropType_ = 0;
+    /**
+     * <code>uint32 main_prop_type = 15;</code>
+     * @return The mainPropType.
+     */
+    @java.lang.Override
+    public int getMainPropType() {
+      return mainPropType_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -204,7 +208,7 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
                         throws java.io.IOException {
       getSerializedSize();
       if (configId_ != 0) {
-        output.writeUInt32(1, configId_);
+        output.writeUInt32(3, configId_);
       }
       if (getAppendPropTypeListList().size() > 0) {
         output.writeUInt32NoTag(34);
@@ -213,14 +217,14 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
       for (int i = 0; i < appendPropTypeList_.size(); i++) {
         output.writeUInt32NoTag(appendPropTypeList_.getInt(i));
       }
-      if (mainPropType_ != 0) {
-        output.writeUInt32(8, mainPropType_);
-      }
       if (reliquaryType_ != 0) {
-        output.writeUInt32(11, reliquaryType_);
+        output.writeUInt32(12, reliquaryType_);
       }
       if (scheduleId_ != 0) {
-        output.writeUInt32(13, scheduleId_);
+        output.writeUInt32(14, scheduleId_);
+      }
+      if (mainPropType_ != 0) {
+        output.writeUInt32(15, mainPropType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -228,7 +232,7 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
       int size = 0;
       if (configId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, configId_);
+          .computeUInt32Size(3, configId_);
       }
       {
         int dataSize = 0;
@@ -244,17 +248,17 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
         }
         appendPropTypeListMemoizedSerializedSize = dataSize;
       }
-      if (mainPropType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, mainPropType_);
-      }
       if (reliquaryType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, reliquaryType_);
+          .computeUInt32Size(12, reliquaryType_);
       }
       if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, scheduleId_);
+          .computeUInt32Size(14, scheduleId_);
+      }
+      if (mainPropType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(15, mainPropType_);
       }
       return size;
     }
@@ -284,12 +288,12 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
           != other.getConfigId()) return false;
       if (!getAppendPropTypeListList()
           .equals(other.getAppendPropTypeListList())) return false;
-      if (getMainPropType()
-          != other.getMainPropType()) return false;
       if (getReliquaryType()
           != other.getReliquaryType()) return false;
       if (getScheduleId()
           != other.getScheduleId()) return false;
+      if (getMainPropType()
+          != other.getMainPropType()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -307,12 +311,12 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
         hash = (37 * hash) + APPEND_PROP_TYPE_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAppendPropTypeListList().hashCode();
       }
-      hash = (37 * hash) + MAIN_PROP_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getMainPropType();
       hash = (37 * hash) + RELIQUARY_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getReliquaryType();
       hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getScheduleId();
+      hash = (37 * hash) + MAIN_PROP_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getMainPropType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -411,6 +415,10 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23804
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryPurchaseReq}
      */
     public static final class Builder extends
@@ -446,9 +454,9 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
         bitField0_ = 0;
         configId_ = 0;
         appendPropTypeList_ = emptyIntList();
-        mainPropType_ = 0;
         reliquaryType_ = 0;
         scheduleId_ = 0;
+        mainPropType_ = 0;
         return this;
       }
 
@@ -490,13 +498,13 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
           result.appendPropTypeList_ = appendPropTypeList_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mainPropType_ = mainPropType_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.reliquaryType_ = reliquaryType_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.scheduleId_ = scheduleId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.mainPropType_ = mainPropType_;
         }
       }
 
@@ -526,14 +534,14 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
           }
           onChanged();
         }
-        if (other.getMainPropType() != 0) {
-          setMainPropType(other.getMainPropType());
-        }
         if (other.getReliquaryType() != 0) {
           setReliquaryType(other.getReliquaryType());
         }
         if (other.getScheduleId() != 0) {
           setScheduleId(other.getScheduleId());
+        }
+        if (other.getMainPropType() != 0) {
+          setMainPropType(other.getMainPropType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -559,11 +567,11 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 24: {
                 configId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
+              } // case 24
               case 32: {
                 int v = input.readUInt32();
                 ensureAppendPropTypeListIsMutable();
@@ -580,21 +588,21 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
                 input.popLimit(limit);
                 break;
               } // case 34
-              case 64: {
-                mainPropType_ = input.readUInt32();
+              case 96: {
+                reliquaryType_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 64
-              case 88: {
-                reliquaryType_ = input.readUInt32();
+              } // case 96
+              case 112: {
+                scheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 88
-              case 104: {
-                scheduleId_ = input.readUInt32();
+              } // case 112
+              case 120: {
+                mainPropType_ = input.readUInt32();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 104
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -614,7 +622,7 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
 
       private int configId_ ;
       /**
-       * <code>uint32 config_id = 1;</code>
+       * <code>uint32 config_id = 3;</code>
        * @return The configId.
        */
       @java.lang.Override
@@ -622,7 +630,7 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
         return configId_;
       }
       /**
-       * <code>uint32 config_id = 1;</code>
+       * <code>uint32 config_id = 3;</code>
        * @param value The configId to set.
        * @return This builder for chaining.
        */
@@ -634,7 +642,7 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>uint32 config_id = 1;</code>
+       * <code>uint32 config_id = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearConfigId() {
@@ -728,41 +736,9 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
         return this;
       }
 
-      private int mainPropType_ ;
-      /**
-       * <code>uint32 main_prop_type = 8;</code>
-       * @return The mainPropType.
-       */
-      @java.lang.Override
-      public int getMainPropType() {
-        return mainPropType_;
-      }
-      /**
-       * <code>uint32 main_prop_type = 8;</code>
-       * @param value The mainPropType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMainPropType(int value) {
-
-        mainPropType_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 main_prop_type = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMainPropType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        mainPropType_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int reliquaryType_ ;
       /**
-       * <code>uint32 reliquary_type = 11;</code>
+       * <code>uint32 reliquary_type = 12;</code>
        * @return The reliquaryType.
        */
       @java.lang.Override
@@ -770,23 +746,23 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
         return reliquaryType_;
       }
       /**
-       * <code>uint32 reliquary_type = 11;</code>
+       * <code>uint32 reliquary_type = 12;</code>
        * @param value The reliquaryType to set.
        * @return This builder for chaining.
        */
       public Builder setReliquaryType(int value) {
 
         reliquaryType_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 reliquary_type = 11;</code>
+       * <code>uint32 reliquary_type = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearReliquaryType() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         reliquaryType_ = 0;
         onChanged();
         return this;
@@ -794,7 +770,7 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
 
       private int scheduleId_ ;
       /**
-       * <code>uint32 schedule_id = 13;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @return The scheduleId.
        */
       @java.lang.Override
@@ -802,24 +778,56 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
         return scheduleId_;
       }
       /**
-       * <code>uint32 schedule_id = 13;</code>
+       * <code>uint32 schedule_id = 14;</code>
        * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
       public Builder setScheduleId(int value) {
 
         scheduleId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 schedule_id = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScheduleId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        scheduleId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int mainPropType_ ;
+      /**
+       * <code>uint32 main_prop_type = 15;</code>
+       * @return The mainPropType.
+       */
+      @java.lang.Override
+      public int getMainPropType() {
+        return mainPropType_;
+      }
+      /**
+       * <code>uint32 main_prop_type = 15;</code>
+       * @param value The mainPropType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMainPropType(int value) {
+
+        mainPropType_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 schedule_id = 13;</code>
+       * <code>uint32 main_prop_type = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearScheduleId() {
+      public Builder clearMainPropType() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        scheduleId_ = 0;
+        mainPropType_ = 0;
         onChanged();
         return this;
       }
@@ -890,10 +898,10 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035GetReliquaryPurchaseReq.proto\"\220\001\n\027GetR" +
-      "eliquaryPurchaseReq\022\021\n\tconfig_id\030\001 \001(\r\022\035" +
-      "\n\025append_prop_type_list\030\004 \003(\r\022\026\n\016main_pr" +
-      "op_type\030\010 \001(\r\022\026\n\016reliquary_type\030\013 \001(\r\022\023\n" +
-      "\013schedule_id\030\r \001(\rB\033\n\031emu.grasscutter.ne" +
+      "eliquaryPurchaseReq\022\021\n\tconfig_id\030\003 \001(\r\022\035" +
+      "\n\025append_prop_type_list\030\004 \003(\r\022\026\n\016reliqua" +
+      "ry_type\030\014 \001(\r\022\023\n\013schedule_id\030\016 \001(\r\022\026\n\016ma" +
+      "in_prop_type\030\017 \001(\rB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -905,7 +913,7 @@ public final class GetReliquaryPurchaseReqOuterClass extends com.google.protobuf
     internal_static_GetReliquaryPurchaseReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetReliquaryPurchaseReq_descriptor,
-        new java.lang.String[] { "ConfigId", "AppendPropTypeList", "MainPropType", "ReliquaryType", "ScheduleId", });
+        new java.lang.String[] { "ConfigId", "AppendPropTypeList", "ReliquaryType", "ScheduleId", "MainPropType", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

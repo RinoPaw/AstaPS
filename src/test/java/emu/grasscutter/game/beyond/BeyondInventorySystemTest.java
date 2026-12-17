@@ -11,7 +11,7 @@ import emu.grasscutter.game.avatar.Avatar;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.BeyondCostumePieceInfo._BeyondCostumePieceInfo;
-import emu.grasscutter.net.proto.PLAMDHLIDCCOuterClass.PLAMDHLIDCC;
+import emu.grasscutter.net.proto.BeyondCostumeInfoNotifyOuterClass.BeyondCostumeInfoNotify;
 import emu.grasscutter.net.proto.RetcodeOuterClass.Retcode;
 import java.util.ArrayList;
 import java.util.List;
@@ -22,7 +22,7 @@ import org.junit.jupiter.api.extension.ExtendWith;
 @ExtendWith(ServerResourceFixture.class)
 final class BeyondInventorySystemTest {
     @Test
-    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
+    @Tag("integration") // Requires the external resource pack.
     void giveBeyondUnlocksResourcesAndSendsTheIndependentInventoryWithoutChangingTeyvatAppearance()
             throws Exception {
         var player = new RecordingPlayer();
@@ -45,25 +45,25 @@ final class BeyondInventorySystemTest {
         assertTrue(state.getPoses().keySet().containsAll(List.of(611001, 621001)));
         assertTrue(state.getEmojis().containsKey(1001));
         assertTrue(state.getTransferEffects().containsKey(1001));
-        assertEquals(11, state.getHallThemes().size());
+        assertEquals(12, state.getHallThemes().size());
         assertEquals(7, state.getMaterials().get(233));
         assertEquals(7, state.getMaterials().get(250001));
         assertFalse(
                 state.getMaterials().containsKey(260001)); // Used-on-gain clothes become ownership.
         var packet =
                 player.packets.stream()
-                        .filter(p -> p.getOpcode() == 6288)
+                        .filter(p -> p.getOpcode() == 1976)
                         .findFirst()
                         .orElseThrow();
-        var snapshot = PLAMDHLIDCC.parseFrom(packet.getData());
-        assertEquals(7, snapshot.getNFDNIEOLBOEOrThrow(233));
+        var snapshot = BeyondCostumeInfoNotify.parseFrom(packet.getData());
+        assertEquals(7, snapshot.getMaterialMapOrThrow(233));
         assertTrue(
-                snapshot.getGGLPFPHKDLFList().stream().anyMatch(c -> c.getCostumeId() == 260001));
-        assertTrue(snapshot.getAHKINKOGLJNList().stream().anyMatch(p -> p.getPoseId() == 611001));
-        assertTrue(player.packets.stream().anyMatch(p -> p.getOpcode() == 26451));
-        // Native inventory currency map is field 9, key 1 / value 2 in each entry.
+                snapshot.getCostumeListList().stream().anyMatch(c -> c.getCostumeId() == 260001));
+        assertTrue(snapshot.getPoseListList().stream().anyMatch(p -> p.getPoseId() == 611001));
+        assertTrue(player.packets.stream().anyMatch(p -> p.getOpcode() == 22067));
+        // Native inventory currency map is field 11, key 1 / value 2 in each entry.
         var wire = CodedInputStream.newInstance(packet.getData());
-        for (int tag; (tag = wire.readTag()) != 74; ) {
+        for (int tag; (tag = wire.readTag()) != 90; ) {
             assertNotEquals(0, tag);
             wire.skipField(tag);
         }
@@ -75,7 +75,7 @@ final class BeyondInventorySystemTest {
     }
 
     @Test
-    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
+    @Tag("integration") // Requires the external resource pack.
     void repeatGrantsKeepFirstAcquisitionTimesAndClampStacksWithoutOverflow() {
         var player = new RecordingPlayer();
         var first = BeyondInventorySystem.grantAll(player, Integer.MAX_VALUE);
@@ -98,7 +98,7 @@ final class BeyondInventorySystemTest {
     }
 
     @Test
-    @Tag("integration") // Audits the external 7.2 resource pack, not the empty startup fixture.
+    @Tag("integration") // Requires the external resource pack.
     void grantedCostumeCanBeSavedWhileAnUnownedOrOtherBodyCostumeIsRejected() {
         var player = new RecordingPlayer();
         var avatar =

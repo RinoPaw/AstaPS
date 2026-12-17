@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 7271
+message GCGDSChangeCurDeckRsp {
+  int32 retcode = 9;
+  uint32 deck_id = 14;
+}

@@ -2,10 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-// 7.2 CKMJCGBJBPE, CmdID 9768. Cache order differs from wire field order.
+// CmdId: 1029
 message GetParentQuestVideoKeyRsp {
-  string video_key_2 = 3; // MGKAKJNCIEI
-  string video_key_1 = 4; // IGLPPIEKGMH
-  uint32 parent_quest_id = 5;
-  int32 retcode = 14;
+  int32 retcode = 6;
+  uint32 parent_quest_id = 7;
+  string video_key_1 = 12;
+  string video_key_2 = 15;
 }

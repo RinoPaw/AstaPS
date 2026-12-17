@@ -9,7 +9,7 @@ import "_SelectionInfo.proto";
 message _Battle {
   oneof detail {
     _SelectionInfo selection_info = 3;
-    _PrepareInfo prepare_info = 10;
-    _ArtifactSelectInfo artifact_select_info = 8;
+    _PrepareInfo prepare_info = 4;
+    _ArtifactSelectInfo artifact_select_info = 13;
   }
 }

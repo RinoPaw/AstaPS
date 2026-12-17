@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ChatChannelInfo.proto";
+import "_ChatChannelPlayerInfo.proto";
+
+// CmdId: 3458
+message ChatChannelUpdateNotify {
+  bool is_create = 3;
+  ChatChannelInfo channel_info = 5;
+  uint32 channel_id = 6;
+  _ChatChannelPlayerInfo _channel_player_info = 12;
+}

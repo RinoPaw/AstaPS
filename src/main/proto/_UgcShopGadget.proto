@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcGadgetItemInfo.proto";
+
+message _UgcShopGadget {
+  repeated _UgcGadgetItemInfo _shop_item_info_list = 5;
+  uint32 _random_item_num = 15;
+}

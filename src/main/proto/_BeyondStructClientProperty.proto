@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalStructConfigData.proto";
+
+message _BeyondStructClientProperty {
+  BeyondLocalStructConfigData AGOAJKPJONO = 1;
+  BeyondLocalStructConfigData NOLKFCBOLJE = 2;
+}

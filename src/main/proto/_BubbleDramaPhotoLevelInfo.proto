@@ -2,8 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "LDFIMPJCMDI.proto";
+import "JCFJIHDCAHM.proto";
 
 message _BubbleDramaPhotoLevelInfo {
-  repeated LDFIMPJCMDI target_list = 20000;
+  repeated JCFJIHDCAHM JNOEJBAAIEF = 3;
 }

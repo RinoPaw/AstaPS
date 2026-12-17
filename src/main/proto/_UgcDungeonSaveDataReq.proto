@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_UgcDungeonRoom.proto";
+import "_UgcDungeonSetting.proto";
+
+// CmdId: 20625
+message _UgcDungeonSaveDataReq {
+  bool BNEBKJLADKM = 5;
+  bool PPPADJOMEOE = 7;
+  _UgcDungeonSetting _dungeon_setting = 8;
+  uint64 guid = 9;
+  repeated _UgcDungeonRoom room_list = 12;
+}

@@ -31,12 +31,16 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 reminder_id = 15;</code>
+     * <code>uint32 reminder_id = 8;</code>
      * @return The reminderId.
      */
     int getReminderId();
   }
   /**
+   * <pre>
+   * CmdId: 28754
+   * </pre>
+   *
    * Protobuf type {@code DungeonShowReminderNotify}
    */
   public static final class DungeonShowReminderNotify extends
@@ -78,10 +82,10 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
               emu.grasscutter.net.proto.DungeonShowReminderNotifyOuterClass.DungeonShowReminderNotify.class, emu.grasscutter.net.proto.DungeonShowReminderNotifyOuterClass.DungeonShowReminderNotify.Builder.class);
     }
 
-    public static final int REMINDER_ID_FIELD_NUMBER = 15;
+    public static final int REMINDER_ID_FIELD_NUMBER = 8;
     private int reminderId_ = 0;
     /**
-     * <code>uint32 reminder_id = 15;</code>
+     * <code>uint32 reminder_id = 8;</code>
      * @return The reminderId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (reminderId_ != 0) {
-        output.writeUInt32(15, reminderId_);
+        output.writeUInt32(8, reminderId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
       int size = 0;
       if (reminderId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, reminderId_);
+          .computeUInt32Size(8, reminderId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28754
+     * </pre>
+     *
      * Protobuf type {@code DungeonShowReminderNotify}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 120: {
+              case 64: {
                 reminderId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 120
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
 
       private int reminderId_ ;
       /**
-       * <code>uint32 reminder_id = 15;</code>
+       * <code>uint32 reminder_id = 8;</code>
        * @return The reminderId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
         return reminderId_;
       }
       /**
-       * <code>uint32 reminder_id = 15;</code>
+       * <code>uint32 reminder_id = 8;</code>
        * @param value The reminderId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>uint32 reminder_id = 15;</code>
+       * <code>uint32 reminder_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearReminderId() {
@@ -482,7 +490,7 @@ public final class DungeonShowReminderNotifyOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037DungeonShowReminderNotify.proto\"0\n\031Dun" +
-      "geonShowReminderNotify\022\023\n\013reminder_id\030\017 " +
+      "geonShowReminderNotify\022\023\n\013reminder_id\030\010 " +
       "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

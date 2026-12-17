@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "HomeLimitedShopGoods.proto";
+
+// CmdId: 1617
+message HomeLimitedShopBuyGoodsRsp {
+  int32 retcode = 1;
+  uint32 buy_count = 2;
+  HomeLimitedShopGoods goods = 11;
+  repeated HomeLimitedShopGoods goods_list = 12;
+}

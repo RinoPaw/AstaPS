@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalTimelineAssetClipDetailData.proto";
+
+message BeyondLocalTimelineAssetClipData {
+  float start_time_ms = 1;
+  uint32 config_id = 2;
+  BeyondLocalTimelineAssetClipDetailData data = 3;
+}

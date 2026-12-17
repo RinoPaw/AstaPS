@@ -17,7 +17,7 @@ import java.util.HexFormat;
 import org.junit.jupiter.api.AfterEach;
 import org.junit.jupiter.api.Test;
 
-/** Verified 7.2 EnterTransPointRegionNotify layout and Natlan waypoint/statue phlogiston refill (#112). */
+/** Verified 7.3 EnterTransPointRegionNotify layout and Natlan waypoint/statue phlogiston refill (#112). */
 final class PhlogistonTransPointReplenishTest {
     private static final int SCENE_TEYVAT = 3;
     private static final int NATLAN_WAYPOINT = 59121;
@@ -32,9 +32,9 @@ final class PhlogistonTransPointReplenishTest {
     }
 
     @Test
-    void enterTransPointRegionNotifyUsesVerifiedSevenTwoFields() throws Exception {
+    void enterTransPointRegionNotifyUsesVerifiedSevenThreeFields() throws Exception {
         // point_id = 42 on field 3 (18 2a), scene_id = 3 on field 4 (20 03).
-        var notify = EnterTransPointRegionNotify.parseFrom(HexFormat.of().parseHex("182a2003"));
+        var notify = EnterTransPointRegionNotify.parseFrom(HexFormat.of().parseHex("082a7003"));
         assertEquals(42, notify.getPointId());
         assertEquals(3, notify.getSceneId());
     }

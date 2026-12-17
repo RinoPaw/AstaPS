@@ -3,7 +3,6 @@
  *
  * Could not load the following classes:
  *  com.google.protobuf.ByteString
- *  com.google.protobuf.CodedInputStream
  *  emu.grasscutter.Grasscutter
  *  emu.grasscutter.data.binout.AbilityData
  *  emu.grasscutter.game.ability.Ability
@@ -20,7 +19,7 @@
 package emu.grasscutter.game.ability;
 
 import com.google.protobuf.ByteString;
-import com.google.protobuf.CodedInputStream;
+import com.google.protobuf.WireFormat;
 import emu.grasscutter.Grasscutter;
 import emu.grasscutter.data.binout.AbilityData;
 import emu.grasscutter.game.avatar.Avatar;
@@ -30,8 +29,10 @@ import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.props.FightProperty;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.AbilityInvokeEntryOuterClass;
+import emu.grasscutter.net.proto.AbilityMetaChangeNyxValueOuterClass.AbilityMetaChangeNyxValue;
 import emu.grasscutter.server.packet.send.PacketServerGlobalValueChangeNotify;
 import it.unimi.dsi.fastutil.objects.Object2FloatOpenHashMap;
+import java.io.IOException;
 import java.util.Map;
 
 public final class NyxHelper {
@@ -292,87 +293,50 @@ public final class NyxHelper {
         if (gameEntity == null) {
             return;
         }
-        float f = NyxHelper.getNyx(gameEntity);
-        float f2 = 0.0f;
-        if (gameEntity instanceof EntityAvatar) {
-            f2 =
-                    ((EntityAvatar) gameEntity)
-                            .getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY);
-        }
-        float f3 = f > f2 ? f : f2;
-        float f4 = Float.NaN;
+        float current = getNyx(gameEntity);
+        float special = gameEntity instanceof EntityAvatar avatar
+                ? avatar.getFightProperty(FightProperty.FIGHT_PROP_CUR_SPECIAL_ENERGY)
+                : 0f;
+        float base = Math.max(current, special);
+        float delta;
         try {
-            float[] fArray = NyxHelper.parseChangeNyxFloats(abilityInvokeEntry.getAbilityData());
-            float f5 = fArray[0];
-            float f6 = fArray[1];
-            if (f5 != 0.0f) {
-                f4 = NyxHelper.clampNyx(gameEntity, f5);
-            } else if (f6 != 0.0f) {
-                f4 = NyxHelper.clampNyx(gameEntity, f3 + f6);
-            }
-        } catch (Throwable throwable) {
-            Grasscutter.getLogger()
-                    .warn("ChangeNyxValue parse failed: {}", (Object) throwable.toString());
+            delta = readNyxDelta(abilityInvokeEntry.getAbilityData());
+        } catch (IOException error) {
+            Grasscutter.getLogger().warn("ChangeNyxValue parse failed: {}", error.toString());
             return;
         }
-        if (Float.isNaN(f4)) {
-            return;
-        }
-        NyxHelper.ensureSkirkNyxBounds(gameEntity);
-        if (NyxHelper.isSkirkEntity(gameEntity) && gameEntity instanceof EntityAvatar) {
-            SkirkCunningBridge.syncFromClient(player, (EntityAvatar) gameEntity, f4);
+        if (!Float.isFinite(delta) || delta == 0f) return;
+        float target = clampNyx(gameEntity, base + delta);
+        ensureSkirkNyxBounds(gameEntity);
+        if (isSkirkEntity(gameEntity) && gameEntity instanceof EntityAvatar avatar) {
+            SkirkCunningBridge.syncFromClient(player, avatar, target);
         } else {
-            NyxHelper.setNyxForInvoke(player, gameEntity, f4);
+            setNyxForInvoke(player, gameEntity, target);
         }
         Grasscutter.getLogger()
-                .info(
-                        "ChangeNyxValue entity="
-                                + abilityInvokeEntry.getEntityId()
-                                + " old="
-                                + f
-                                + " special="
-                                + f2
-                                + " base="
-                                + f3
-                                + " target="
-                                + f4);
+                .debug("ChangeNyxValue entity={} old={} special={} delta={} target={}",
+                        abilityInvokeEntry.getEntityId(), current, special, delta, target);
     }
 
-    private static float[] parseChangeNyxFloats(ByteString byteString) throws Exception {
-        float f = 0.0f;
-        float f2 = 0.0f;
-        if (byteString == null || byteString.isEmpty()) {
-            return new float[] {f, f2};
+    // Both values are signed deltas. An explicitly encoded effective delta of zero must
+    // take precedence over the requested amount, which a proto3 float getter cannot tell us.
+    static float readNyxDelta(ByteString bytes) throws IOException {
+        var input = bytes.newCodedInput();
+        float delta = 0f;
+        boolean effective = false;
+        for (int tag; (tag = input.readTag()) != 0; ) {
+            int field = WireFormat.getTagFieldNumber(tag);
+            if (WireFormat.getTagWireType(tag) == WireFormat.WIRETYPE_FIXED32
+                    && field == AbilityMetaChangeNyxValue.EFFECTIVE_DELTA_FIELD_NUMBER) {
+                delta = input.readFloat();
+                effective = true;
+            } else if (!effective && WireFormat.getTagWireType(tag) == WireFormat.WIRETYPE_FIXED32
+                    && field == AbilityMetaChangeNyxValue.CPABFKIPBGM_FIELD_NUMBER) {
+                delta = input.readFloat();
+            } else if (!input.skipField(tag)) {
+                throw new IOException("Unexpected end of group in ChangeNyxValue");
+            }
         }
-        CodedInputStream codedInputStream = byteString.newCodedInput();
-        while (!codedInputStream.isAtEnd()) {
-            int n = codedInputStream.readTag();
-            int n2 = n >>> 3;
-            int n3 = n & 7;
-            if (n3 == 5) {
-                float f3 = codedInputStream.readFloat();
-                if (n2 == 1) {
-                    f = f3;
-                    continue;
-                }
-                if (n2 != 2) continue;
-                f2 = f3;
-                continue;
-            }
-            if (n3 == 0) {
-                codedInputStream.readRawVarint64();
-                continue;
-            }
-            if (n3 == 1) {
-                codedInputStream.readRawLittleEndian64();
-                continue;
-            }
-            if (n3 == 2) {
-                codedInputStream.readBytes();
-                continue;
-            }
-            codedInputStream.skipField(n);
-        }
-        return new float[] {f, f2};
+        return delta;
     }
 }

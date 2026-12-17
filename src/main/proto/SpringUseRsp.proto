@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 23094
+message SpringUseRsp {
+  uint64 guid = 9;
+  int32 retcode = 10;
+}

@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 21108
 message UnlockTransPointRsp {
-  int32 retcode = 8;
+  int32 retcode = 14;
 }

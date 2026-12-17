@@ -31,22 +31,22 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 JDHBFLPNNFK = 13;</code>
-     * @return The jDHBFLPNNFK.
+     * <code>uint32 OMEBBGKAKNP = 2;</code>
+     * @return The oMEBBGKAKNP.
      */
-    int getJDHBFLPNNFK();
+    int getOMEBBGKAKNP();
 
     /**
-     * <code>uint32 LOGCPKHCCHA = 20001;</code>
-     * @return The lOGCPKHCCHA.
+     * <code>uint32 FAJEJGLCDDB = 9;</code>
+     * @return The fAJEJGLCDDB.
      */
-    int getLOGCPKHCCHA();
+    int getFAJEJGLCDDB();
 
     /**
-     * <code>uint32 NFIMEMMGEDE = 20002;</code>
-     * @return The nFIMEMMGEDE.
+     * <code>uint32 OPEDHMAOMME = 14;</code>
+     * @return The oPEDHMAOMME.
      */
-    int getNFIMEMMGEDE();
+    int getOPEDHMAOMME();
   }
   /**
    * Protobuf type {@code _RankedMatchDetailInfo}
@@ -90,37 +90,37 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.RankedMatchDetailInfo._RankedMatchDetailInfo.class, emu.grasscutter.net.proto.RankedMatchDetailInfo._RankedMatchDetailInfo.Builder.class);
     }
 
-    public static final int JDHBFLPNNFK_FIELD_NUMBER = 13;
-    private int jDHBFLPNNFK_ = 0;
+    public static final int OMEBBGKAKNP_FIELD_NUMBER = 2;
+    private int oMEBBGKAKNP_ = 0;
     /**
-     * <code>uint32 JDHBFLPNNFK = 13;</code>
-     * @return The jDHBFLPNNFK.
+     * <code>uint32 OMEBBGKAKNP = 2;</code>
+     * @return The oMEBBGKAKNP.
      */
     @java.lang.Override
-    public int getJDHBFLPNNFK() {
-      return jDHBFLPNNFK_;
+    public int getOMEBBGKAKNP() {
+      return oMEBBGKAKNP_;
     }
 
-    public static final int LOGCPKHCCHA_FIELD_NUMBER = 20001;
-    private int lOGCPKHCCHA_ = 0;
+    public static final int FAJEJGLCDDB_FIELD_NUMBER = 9;
+    private int fAJEJGLCDDB_ = 0;
     /**
-     * <code>uint32 LOGCPKHCCHA = 20001;</code>
-     * @return The lOGCPKHCCHA.
+     * <code>uint32 FAJEJGLCDDB = 9;</code>
+     * @return The fAJEJGLCDDB.
      */
     @java.lang.Override
-    public int getLOGCPKHCCHA() {
-      return lOGCPKHCCHA_;
+    public int getFAJEJGLCDDB() {
+      return fAJEJGLCDDB_;
     }
 
-    public static final int NFIMEMMGEDE_FIELD_NUMBER = 20002;
-    private int nFIMEMMGEDE_ = 0;
+    public static final int OPEDHMAOMME_FIELD_NUMBER = 14;
+    private int oPEDHMAOMME_ = 0;
     /**
-     * <code>uint32 NFIMEMMGEDE = 20002;</code>
-     * @return The nFIMEMMGEDE.
+     * <code>uint32 OPEDHMAOMME = 14;</code>
+     * @return The oPEDHMAOMME.
      */
     @java.lang.Override
-    public int getNFIMEMMGEDE() {
-      return nFIMEMMGEDE_;
+    public int getOPEDHMAOMME() {
+      return oPEDHMAOMME_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (jDHBFLPNNFK_ != 0) {
-        output.writeUInt32(13, jDHBFLPNNFK_);
+      if (oMEBBGKAKNP_ != 0) {
+        output.writeUInt32(2, oMEBBGKAKNP_);
       }
-      if (lOGCPKHCCHA_ != 0) {
-        output.writeUInt32(20001, lOGCPKHCCHA_);
+      if (fAJEJGLCDDB_ != 0) {
+        output.writeUInt32(9, fAJEJGLCDDB_);
       }
-      if (nFIMEMMGEDE_ != 0) {
-        output.writeUInt32(20002, nFIMEMMGEDE_);
+      if (oPEDHMAOMME_ != 0) {
+        output.writeUInt32(14, oPEDHMAOMME_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (jDHBFLPNNFK_ != 0) {
+      if (oMEBBGKAKNP_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, jDHBFLPNNFK_);
+          .computeUInt32Size(2, oMEBBGKAKNP_);
       }
-      if (lOGCPKHCCHA_ != 0) {
+      if (fAJEJGLCDDB_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, lOGCPKHCCHA_);
+          .computeUInt32Size(9, fAJEJGLCDDB_);
       }
-      if (nFIMEMMGEDE_ != 0) {
+      if (oPEDHMAOMME_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, nFIMEMMGEDE_);
+          .computeUInt32Size(14, oPEDHMAOMME_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.RankedMatchDetailInfo._RankedMatchDetailInfo other = (emu.grasscutter.net.proto.RankedMatchDetailInfo._RankedMatchDetailInfo) obj;
 
-      if (getJDHBFLPNNFK()
-          != other.getJDHBFLPNNFK()) return false;
-      if (getLOGCPKHCCHA()
-          != other.getLOGCPKHCCHA()) return false;
-      if (getNFIMEMMGEDE()
-          != other.getNFIMEMMGEDE()) return false;
+      if (getOMEBBGKAKNP()
+          != other.getOMEBBGKAKNP()) return false;
+      if (getFAJEJGLCDDB()
+          != other.getFAJEJGLCDDB()) return false;
+      if (getOPEDHMAOMME()
+          != other.getOPEDHMAOMME()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,12 +203,12 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + JDHBFLPNNFK_FIELD_NUMBER;
-      hash = (53 * hash) + getJDHBFLPNNFK();
-      hash = (37 * hash) + LOGCPKHCCHA_FIELD_NUMBER;
-      hash = (53 * hash) + getLOGCPKHCCHA();
-      hash = (37 * hash) + NFIMEMMGEDE_FIELD_NUMBER;
-      hash = (53 * hash) + getNFIMEMMGEDE();
+      hash = (37 * hash) + OMEBBGKAKNP_FIELD_NUMBER;
+      hash = (53 * hash) + getOMEBBGKAKNP();
+      hash = (37 * hash) + FAJEJGLCDDB_FIELD_NUMBER;
+      hash = (53 * hash) + getFAJEJGLCDDB();
+      hash = (37 * hash) + OPEDHMAOMME_FIELD_NUMBER;
+      hash = (53 * hash) + getOPEDHMAOMME();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -340,9 +340,9 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        jDHBFLPNNFK_ = 0;
-        lOGCPKHCCHA_ = 0;
-        nFIMEMMGEDE_ = 0;
+        oMEBBGKAKNP_ = 0;
+        fAJEJGLCDDB_ = 0;
+        oPEDHMAOMME_ = 0;
         return this;
       }
 
@@ -377,13 +377,13 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.RankedMatchDetailInfo._RankedMatchDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.jDHBFLPNNFK_ = jDHBFLPNNFK_;
+          result.oMEBBGKAKNP_ = oMEBBGKAKNP_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lOGCPKHCCHA_ = lOGCPKHCCHA_;
+          result.fAJEJGLCDDB_ = fAJEJGLCDDB_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.nFIMEMMGEDE_ = nFIMEMMGEDE_;
+          result.oPEDHMAOMME_ = oPEDHMAOMME_;
         }
       }
 
@@ -399,14 +399,14 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RankedMatchDetailInfo._RankedMatchDetailInfo other) {
         if (other == emu.grasscutter.net.proto.RankedMatchDetailInfo._RankedMatchDetailInfo.getDefaultInstance()) return this;
-        if (other.getJDHBFLPNNFK() != 0) {
-          setJDHBFLPNNFK(other.getJDHBFLPNNFK());
+        if (other.getOMEBBGKAKNP() != 0) {
+          setOMEBBGKAKNP(other.getOMEBBGKAKNP());
         }
-        if (other.getLOGCPKHCCHA() != 0) {
-          setLOGCPKHCCHA(other.getLOGCPKHCCHA());
+        if (other.getFAJEJGLCDDB() != 0) {
+          setFAJEJGLCDDB(other.getFAJEJGLCDDB());
         }
-        if (other.getNFIMEMMGEDE() != 0) {
-          setNFIMEMMGEDE(other.getNFIMEMMGEDE());
+        if (other.getOPEDHMAOMME() != 0) {
+          setOPEDHMAOMME(other.getOPEDHMAOMME());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -432,21 +432,21 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 104: {
-                jDHBFLPNNFK_ = input.readUInt32();
+              case 16: {
+                oMEBBGKAKNP_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 104
-              case 160008: {
-                lOGCPKHCCHA_ = input.readUInt32();
+              } // case 16
+              case 72: {
+                fAJEJGLCDDB_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
-              case 160016: {
-                nFIMEMMGEDE_ = input.readUInt32();
+              } // case 72
+              case 112: {
+                oPEDHMAOMME_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -464,98 +464,98 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private int jDHBFLPNNFK_ ;
+      private int oMEBBGKAKNP_ ;
       /**
-       * <code>uint32 JDHBFLPNNFK = 13;</code>
-       * @return The jDHBFLPNNFK.
+       * <code>uint32 OMEBBGKAKNP = 2;</code>
+       * @return The oMEBBGKAKNP.
        */
       @java.lang.Override
-      public int getJDHBFLPNNFK() {
-        return jDHBFLPNNFK_;
+      public int getOMEBBGKAKNP() {
+        return oMEBBGKAKNP_;
       }
       /**
-       * <code>uint32 JDHBFLPNNFK = 13;</code>
-       * @param value The jDHBFLPNNFK to set.
+       * <code>uint32 OMEBBGKAKNP = 2;</code>
+       * @param value The oMEBBGKAKNP to set.
        * @return This builder for chaining.
        */
-      public Builder setJDHBFLPNNFK(int value) {
+      public Builder setOMEBBGKAKNP(int value) {
 
-        jDHBFLPNNFK_ = value;
+        oMEBBGKAKNP_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JDHBFLPNNFK = 13;</code>
+       * <code>uint32 OMEBBGKAKNP = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJDHBFLPNNFK() {
+      public Builder clearOMEBBGKAKNP() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        jDHBFLPNNFK_ = 0;
+        oMEBBGKAKNP_ = 0;
         onChanged();
         return this;
       }
 
-      private int lOGCPKHCCHA_ ;
+      private int fAJEJGLCDDB_ ;
       /**
-       * <code>uint32 LOGCPKHCCHA = 20001;</code>
-       * @return The lOGCPKHCCHA.
+       * <code>uint32 FAJEJGLCDDB = 9;</code>
+       * @return The fAJEJGLCDDB.
        */
       @java.lang.Override
-      public int getLOGCPKHCCHA() {
-        return lOGCPKHCCHA_;
+      public int getFAJEJGLCDDB() {
+        return fAJEJGLCDDB_;
       }
       /**
-       * <code>uint32 LOGCPKHCCHA = 20001;</code>
-       * @param value The lOGCPKHCCHA to set.
+       * <code>uint32 FAJEJGLCDDB = 9;</code>
+       * @param value The fAJEJGLCDDB to set.
        * @return This builder for chaining.
        */
-      public Builder setLOGCPKHCCHA(int value) {
+      public Builder setFAJEJGLCDDB(int value) {
 
-        lOGCPKHCCHA_ = value;
+        fAJEJGLCDDB_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 LOGCPKHCCHA = 20001;</code>
+       * <code>uint32 FAJEJGLCDDB = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLOGCPKHCCHA() {
+      public Builder clearFAJEJGLCDDB() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        lOGCPKHCCHA_ = 0;
+        fAJEJGLCDDB_ = 0;
         onChanged();
         return this;
       }
 
-      private int nFIMEMMGEDE_ ;
+      private int oPEDHMAOMME_ ;
       /**
-       * <code>uint32 NFIMEMMGEDE = 20002;</code>
-       * @return The nFIMEMMGEDE.
+       * <code>uint32 OPEDHMAOMME = 14;</code>
+       * @return The oPEDHMAOMME.
        */
       @java.lang.Override
-      public int getNFIMEMMGEDE() {
-        return nFIMEMMGEDE_;
+      public int getOPEDHMAOMME() {
+        return oPEDHMAOMME_;
       }
       /**
-       * <code>uint32 NFIMEMMGEDE = 20002;</code>
-       * @param value The nFIMEMMGEDE to set.
+       * <code>uint32 OPEDHMAOMME = 14;</code>
+       * @param value The oPEDHMAOMME to set.
        * @return This builder for chaining.
        */
-      public Builder setNFIMEMMGEDE(int value) {
+      public Builder setOPEDHMAOMME(int value) {
 
-        nFIMEMMGEDE_ = value;
+        oPEDHMAOMME_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 NFIMEMMGEDE = 20002;</code>
+       * <code>uint32 OPEDHMAOMME = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearNFIMEMMGEDE() {
+      public Builder clearOPEDHMAOMME() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        nFIMEMMGEDE_ = 0;
+        oPEDHMAOMME_ = 0;
         onChanged();
         return this;
       }
@@ -625,10 +625,10 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_RankedMatchDetailInfo.proto\"[\n\026_Ranke" +
-      "dMatchDetailInfo\022\023\n\013JDHBFLPNNFK\030\r \001(\r\022\025\n" +
-      "\013LOGCPKHCCHA\030\241\234\001 \001(\r\022\025\n\013NFIMEMMGEDE\030\242\234\001 " +
-      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\034_RankedMatchDetailInfo.proto\"W\n\026_Ranke" +
+      "dMatchDetailInfo\022\023\n\013OMEBBGKAKNP\030\002 \001(\r\022\023\n" +
+      "\013FAJEJGLCDDB\030\t \001(\r\022\023\n\013OPEDHMAOMME\030\016 \001(\rB" +
+      "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -639,7 +639,7 @@ public final class RankedMatchDetailInfo extends com.google.protobuf.GeneratedFi
     internal_static__RankedMatchDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__RankedMatchDetailInfo_descriptor,
-        new java.lang.String[] { "JDHBFLPNNFK", "LOGCPKHCCHA", "NFIMEMMGEDE", });
+        new java.lang.String[] { "OMEBBGKAKNP", "FAJEJGLCDDB", "OPEDHMAOMME", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

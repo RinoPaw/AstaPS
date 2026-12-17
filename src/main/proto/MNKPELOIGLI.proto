@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "TilemapWaterTileType.proto";
+
+message MNKPELOIGLI {
+  uint32 height = 1;
+  int32 DCLBDMDKKFP = 2;
+  TilemapWaterTileType PLANJDEDOLK = 3;
+  int32 LLDICDPJLBF = 4;
+}

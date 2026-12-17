@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ENFFMKFJJMG.proto";
+
+message BeyondLocalUiContainerVisibilityEditData {
+  repeated ENFFMKFJJMG OBFJDKEIKNO = 501;
+  bool IPOIKLPBOMG = 502;
+}

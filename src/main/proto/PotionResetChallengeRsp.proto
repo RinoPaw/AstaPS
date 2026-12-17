@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PotionStageData.proto";
+
+message PotionResetChallengeRsp {
+  int32 retcode = 1;
+  PotionStageData stage_data = 2;
+}

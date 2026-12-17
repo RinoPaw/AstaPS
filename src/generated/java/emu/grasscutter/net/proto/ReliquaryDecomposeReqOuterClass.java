@@ -31,35 +31,39 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 guid_list = 2;</code>
-     * @return A list containing the guidList.
+     * <code>uint32 config_id = 4;</code>
+     * @return The configId.
      */
-    java.util.List<java.lang.Long> getGuidListList();
-    /**
-     * <code>repeated uint64 guid_list = 2;</code>
-     * @return The count of guidList.
-     */
-    int getGuidListCount();
-    /**
-     * <code>repeated uint64 guid_list = 2;</code>
-     * @param index The index of the element to return.
-     * @return The guidList at the given index.
-     */
-    long getGuidList(int index);
+    int getConfigId();
 
     /**
-     * <code>uint32 target_count = 11;</code>
+     * <code>uint32 target_count = 5;</code>
      * @return The targetCount.
      */
     int getTargetCount();
 
     /**
-     * <code>uint32 config_id = 14;</code>
-     * @return The configId.
+     * <code>repeated uint64 guid_list = 13;</code>
+     * @return A list containing the guidList.
      */
-    int getConfigId();
+    java.util.List<java.lang.Long> getGuidListList();
+    /**
+     * <code>repeated uint64 guid_list = 13;</code>
+     * @return The count of guidList.
+     */
+    int getGuidListCount();
+    /**
+     * <code>repeated uint64 guid_list = 13;</code>
+     * @param index The index of the element to return.
+     * @return The guidList at the given index.
+     */
+    long getGuidList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 26606
+   * </pre>
+   *
    * Protobuf type {@code ReliquaryDecomposeReq}
    */
   public static final class ReliquaryDecomposeReq extends
@@ -102,12 +106,34 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.ReliquaryDecomposeReqOuterClass.ReliquaryDecomposeReq.class, emu.grasscutter.net.proto.ReliquaryDecomposeReqOuterClass.ReliquaryDecomposeReq.Builder.class);
     }
 
-    public static final int GUID_LIST_FIELD_NUMBER = 2;
+    public static final int CONFIG_ID_FIELD_NUMBER = 4;
+    private int configId_ = 0;
+    /**
+     * <code>uint32 config_id = 4;</code>
+     * @return The configId.
+     */
+    @java.lang.Override
+    public int getConfigId() {
+      return configId_;
+    }
+
+    public static final int TARGET_COUNT_FIELD_NUMBER = 5;
+    private int targetCount_ = 0;
+    /**
+     * <code>uint32 target_count = 5;</code>
+     * @return The targetCount.
+     */
+    @java.lang.Override
+    public int getTargetCount() {
+      return targetCount_;
+    }
+
+    public static final int GUID_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList guidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 guid_list = 2;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return A list containing the guidList.
      */
     @java.lang.Override
@@ -116,14 +142,14 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
       return guidList_;
     }
     /**
-     * <code>repeated uint64 guid_list = 2;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @return The count of guidList.
      */
     public int getGuidListCount() {
       return guidList_.size();
     }
     /**
-     * <code>repeated uint64 guid_list = 2;</code>
+     * <code>repeated uint64 guid_list = 13;</code>
      * @param index The index of the element to return.
      * @return The guidList at the given index.
      */
@@ -131,28 +157,6 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
       return guidList_.getLong(index);
     }
     private int guidListMemoizedSerializedSize = -1;
-
-    public static final int TARGET_COUNT_FIELD_NUMBER = 11;
-    private int targetCount_ = 0;
-    /**
-     * <code>uint32 target_count = 11;</code>
-     * @return The targetCount.
-     */
-    @java.lang.Override
-    public int getTargetCount() {
-      return targetCount_;
-    }
-
-    public static final int CONFIG_ID_FIELD_NUMBER = 14;
-    private int configId_ = 0;
-    /**
-     * <code>uint32 config_id = 14;</code>
-     * @return The configId.
-     */
-    @java.lang.Override
-    public int getConfigId() {
-      return configId_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -169,23 +173,31 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (configId_ != 0) {
+        output.writeUInt32(4, configId_);
+      }
+      if (targetCount_ != 0) {
+        output.writeUInt32(5, targetCount_);
+      }
       if (getGuidListList().size() > 0) {
-        output.writeUInt32NoTag(18);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(guidListMemoizedSerializedSize);
       }
       for (int i = 0; i < guidList_.size(); i++) {
         output.writeUInt64NoTag(guidList_.getLong(i));
       }
-      if (targetCount_ != 0) {
-        output.writeUInt32(11, targetCount_);
-      }
-      if (configId_ != 0) {
-        output.writeUInt32(14, configId_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (configId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, configId_);
+      }
+      if (targetCount_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, targetCount_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < guidList_.size(); i++) {
@@ -199,14 +211,6 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
               .computeInt32SizeNoTag(dataSize);
         }
         guidListMemoizedSerializedSize = dataSize;
-      }
-      if (targetCount_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, targetCount_);
-      }
-      if (configId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(14, configId_);
       }
       return size;
     }
@@ -232,12 +236,12 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.ReliquaryDecomposeReqOuterClass.ReliquaryDecomposeReq other = (emu.grasscutter.net.proto.ReliquaryDecomposeReqOuterClass.ReliquaryDecomposeReq) obj;
 
-      if (!getGuidListList()
-          .equals(other.getGuidListList())) return false;
-      if (getTargetCount()
-          != other.getTargetCount()) return false;
       if (getConfigId()
           != other.getConfigId()) return false;
+      if (getTargetCount()
+          != other.getTargetCount()) return false;
+      if (!getGuidListList()
+          .equals(other.getGuidListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -249,14 +253,14 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getConfigId();
+      hash = (37 * hash) + TARGET_COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetCount();
       if (getGuidListCount() > 0) {
         hash = (37 * hash) + GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getGuidListList().hashCode();
       }
-      hash = (37 * hash) + TARGET_COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetCount();
-      hash = (37 * hash) + CONFIG_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getConfigId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -355,6 +359,10 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26606
+     * </pre>
+     *
      * Protobuf type {@code ReliquaryDecomposeReq}
      */
     public static final class Builder extends
@@ -388,9 +396,9 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        guidList_ = emptyLongList();
-        targetCount_ = 0;
         configId_ = 0;
+        targetCount_ = 0;
+        guidList_ = emptyLongList();
         return this;
       }
 
@@ -425,14 +433,14 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.ReliquaryDecomposeReqOuterClass.ReliquaryDecomposeReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          guidList_.makeImmutable();
-          result.guidList_ = guidList_;
+          result.configId_ = configId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.targetCount_ = targetCount_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.configId_ = configId_;
+          guidList_.makeImmutable();
+          result.guidList_ = guidList_;
         }
       }
 
@@ -448,22 +456,22 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ReliquaryDecomposeReqOuterClass.ReliquaryDecomposeReq other) {
         if (other == emu.grasscutter.net.proto.ReliquaryDecomposeReqOuterClass.ReliquaryDecomposeReq.getDefaultInstance()) return this;
+        if (other.getConfigId() != 0) {
+          setConfigId(other.getConfigId());
+        }
+        if (other.getTargetCount() != 0) {
+          setTargetCount(other.getTargetCount());
+        }
         if (!other.guidList_.isEmpty()) {
           if (guidList_.isEmpty()) {
             guidList_ = other.guidList_;
             guidList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000004;
           } else {
             ensureGuidListIsMutable();
             guidList_.addAll(other.guidList_);
           }
           onChanged();
-        }
-        if (other.getTargetCount() != 0) {
-          setTargetCount(other.getTargetCount());
-        }
-        if (other.getConfigId() != 0) {
-          setConfigId(other.getConfigId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -489,13 +497,23 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 32: {
+                configId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 32
+              case 40: {
+                targetCount_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 104: {
                 long v = input.readUInt64();
                 ensureGuidListIsMutable();
                 guidList_.addLong(v);
                 break;
-              } // case 16
-              case 18: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureGuidListIsMutable();
@@ -504,17 +522,7 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 18
-              case 88: {
-                targetCount_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
-              case 112: {
-                configId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 112
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -532,93 +540,41 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.LongList guidList_ = emptyLongList();
-      private void ensureGuidListIsMutable() {
-        if (!guidList_.isModifiable()) {
-          guidList_ = makeMutableCopy(guidList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int configId_ ;
       /**
-       * <code>repeated uint64 guid_list = 2;</code>
-       * @return A list containing the guidList.
+       * <code>uint32 config_id = 4;</code>
+       * @return The configId.
        */
-      public java.util.List<java.lang.Long>
-          getGuidListList() {
-        guidList_.makeImmutable();
-        return guidList_;
+      @java.lang.Override
+      public int getConfigId() {
+        return configId_;
       }
       /**
-       * <code>repeated uint64 guid_list = 2;</code>
-       * @return The count of guidList.
-       */
-      public int getGuidListCount() {
-        return guidList_.size();
-      }
-      /**
-       * <code>repeated uint64 guid_list = 2;</code>
-       * @param index The index of the element to return.
-       * @return The guidList at the given index.
-       */
-      public long getGuidList(int index) {
-        return guidList_.getLong(index);
-      }
-      /**
-       * <code>repeated uint64 guid_list = 2;</code>
-       * @param index The index to set the value at.
-       * @param value The guidList to set.
+       * <code>uint32 config_id = 4;</code>
+       * @param value The configId to set.
        * @return This builder for chaining.
        */
-      public Builder setGuidList(
-          int index, long value) {
+      public Builder setConfigId(int value) {
 
-        ensureGuidListIsMutable();
-        guidList_.setLong(index, value);
+        configId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 guid_list = 2;</code>
-       * @param value The guidList to add.
+       * <code>uint32 config_id = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder addGuidList(long value) {
-
-        ensureGuidListIsMutable();
-        guidList_.addLong(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 guid_list = 2;</code>
-       * @param values The guidList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllGuidList(
-          java.lang.Iterable<? extends java.lang.Long> values) {
-        ensureGuidListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, guidList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 guid_list = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGuidList() {
-        guidList_ = emptyLongList();
+      public Builder clearConfigId() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        configId_ = 0;
         onChanged();
         return this;
       }
 
       private int targetCount_ ;
       /**
-       * <code>uint32 target_count = 11;</code>
+       * <code>uint32 target_count = 5;</code>
        * @return The targetCount.
        */
       @java.lang.Override
@@ -626,7 +582,7 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
         return targetCount_;
       }
       /**
-       * <code>uint32 target_count = 11;</code>
+       * <code>uint32 target_count = 5;</code>
        * @param value The targetCount to set.
        * @return This builder for chaining.
        */
@@ -638,7 +594,7 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>uint32 target_count = 11;</code>
+       * <code>uint32 target_count = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetCount() {
@@ -648,34 +604,86 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
         return this;
       }
 
-      private int configId_ ;
-      /**
-       * <code>uint32 config_id = 14;</code>
-       * @return The configId.
-       */
-      @java.lang.Override
-      public int getConfigId() {
-        return configId_;
+      private com.google.protobuf.Internal.LongList guidList_ = emptyLongList();
+      private void ensureGuidListIsMutable() {
+        if (!guidList_.isModifiable()) {
+          guidList_ = makeMutableCopy(guidList_);
+        }
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>uint32 config_id = 14;</code>
-       * @param value The configId to set.
+       * <code>repeated uint64 guid_list = 13;</code>
+       * @return A list containing the guidList.
+       */
+      public java.util.List<java.lang.Long>
+          getGuidListList() {
+        guidList_.makeImmutable();
+        return guidList_;
+      }
+      /**
+       * <code>repeated uint64 guid_list = 13;</code>
+       * @return The count of guidList.
+       */
+      public int getGuidListCount() {
+        return guidList_.size();
+      }
+      /**
+       * <code>repeated uint64 guid_list = 13;</code>
+       * @param index The index of the element to return.
+       * @return The guidList at the given index.
+       */
+      public long getGuidList(int index) {
+        return guidList_.getLong(index);
+      }
+      /**
+       * <code>repeated uint64 guid_list = 13;</code>
+       * @param index The index to set the value at.
+       * @param value The guidList to set.
        * @return This builder for chaining.
        */
-      public Builder setConfigId(int value) {
+      public Builder setGuidList(
+          int index, long value) {
 
-        configId_ = value;
+        ensureGuidListIsMutable();
+        guidList_.setLong(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 config_id = 14;</code>
+       * <code>repeated uint64 guid_list = 13;</code>
+       * @param value The guidList to add.
        * @return This builder for chaining.
        */
-      public Builder clearConfigId() {
+      public Builder addGuidList(long value) {
+
+        ensureGuidListIsMutable();
+        guidList_.addLong(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 guid_list = 13;</code>
+       * @param values The guidList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllGuidList(
+          java.lang.Iterable<? extends java.lang.Long> values) {
+        ensureGuidListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, guidList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint64 guid_list = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGuidList() {
+        guidList_ = emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000004);
-        configId_ = 0;
         onChanged();
         return this;
       }
@@ -746,8 +754,8 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033ReliquaryDecomposeReq.proto\"S\n\025Reliqua" +
-      "ryDecomposeReq\022\021\n\tguid_list\030\002 \003(\004\022\024\n\014tar" +
-      "get_count\030\013 \001(\r\022\021\n\tconfig_id\030\016 \001(\rB\033\n\031em" +
+      "ryDecomposeReq\022\021\n\tconfig_id\030\004 \001(\r\022\024\n\014tar" +
+      "get_count\030\005 \001(\r\022\021\n\tguid_list\030\r \003(\004B\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -759,7 +767,7 @@ public final class ReliquaryDecomposeReqOuterClass extends com.google.protobuf.G
     internal_static_ReliquaryDecomposeReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ReliquaryDecomposeReq_descriptor,
-        new java.lang.String[] { "GuidList", "TargetCount", "ConfigId", });
+        new java.lang.String[] { "ConfigId", "TargetCount", "GuidList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

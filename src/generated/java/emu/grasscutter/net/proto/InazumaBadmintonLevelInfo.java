@@ -31,10 +31,10 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 FDNLFLGDJBJ = 9;</code>
-     * @return The fDNLFLGDJBJ.
+     * <code>uint32 LDFAMDGOIEA = 3;</code>
+     * @return The lDFAMDGOIEA.
      */
-    int getFDNLFLGDJBJ();
+    int getLDFAMDGOIEA();
   }
   /**
    * Protobuf type {@code _InazumaBadmintonLevelInfo}
@@ -78,15 +78,15 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.class, emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.Builder.class);
     }
 
-    public static final int FDNLFLGDJBJ_FIELD_NUMBER = 9;
-    private int fDNLFLGDJBJ_ = 0;
+    public static final int LDFAMDGOIEA_FIELD_NUMBER = 3;
+    private int lDFAMDGOIEA_ = 0;
     /**
-     * <code>uint32 FDNLFLGDJBJ = 9;</code>
-     * @return The fDNLFLGDJBJ.
+     * <code>uint32 LDFAMDGOIEA = 3;</code>
+     * @return The lDFAMDGOIEA.
      */
     @java.lang.Override
-    public int getFDNLFLGDJBJ() {
-      return fDNLFLGDJBJ_;
+    public int getLDFAMDGOIEA() {
+      return lDFAMDGOIEA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (fDNLFLGDJBJ_ != 0) {
-        output.writeUInt32(9, fDNLFLGDJBJ_);
+      if (lDFAMDGOIEA_ != 0) {
+        output.writeUInt32(3, lDFAMDGOIEA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (fDNLFLGDJBJ_ != 0) {
+      if (lDFAMDGOIEA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(9, fDNLFLGDJBJ_);
+          .computeUInt32Size(3, lDFAMDGOIEA_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo other = (emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo) obj;
 
-      if (getFDNLFLGDJBJ()
-          != other.getFDNLFLGDJBJ()) return false;
+      if (getLDFAMDGOIEA()
+          != other.getLDFAMDGOIEA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FDNLFLGDJBJ_FIELD_NUMBER;
-      hash = (53 * hash) + getFDNLFLGDJBJ();
+      hash = (37 * hash) + LDFAMDGOIEA_FIELD_NUMBER;
+      hash = (53 * hash) + getLDFAMDGOIEA();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fDNLFLGDJBJ_ = 0;
+        lDFAMDGOIEA_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.fDNLFLGDJBJ_ = fDNLFLGDJBJ_;
+          result.lDFAMDGOIEA_ = lDFAMDGOIEA_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo other) {
         if (other == emu.grasscutter.net.proto.InazumaBadmintonLevelInfo._InazumaBadmintonLevelInfo.getDefaultInstance()) return this;
-        if (other.getFDNLFLGDJBJ() != 0) {
-          setFDNLFLGDJBJ(other.getFDNLFLGDJBJ());
+        if (other.getLDFAMDGOIEA() != 0) {
+          setLDFAMDGOIEA(other.getLDFAMDGOIEA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 72: {
-                fDNLFLGDJBJ_ = input.readUInt32();
+              case 24: {
+                lDFAMDGOIEA_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 72
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private int fDNLFLGDJBJ_ ;
+      private int lDFAMDGOIEA_ ;
       /**
-       * <code>uint32 FDNLFLGDJBJ = 9;</code>
-       * @return The fDNLFLGDJBJ.
+       * <code>uint32 LDFAMDGOIEA = 3;</code>
+       * @return The lDFAMDGOIEA.
        */
       @java.lang.Override
-      public int getFDNLFLGDJBJ() {
-        return fDNLFLGDJBJ_;
+      public int getLDFAMDGOIEA() {
+        return lDFAMDGOIEA_;
       }
       /**
-       * <code>uint32 FDNLFLGDJBJ = 9;</code>
-       * @param value The fDNLFLGDJBJ to set.
+       * <code>uint32 LDFAMDGOIEA = 3;</code>
+       * @param value The lDFAMDGOIEA to set.
        * @return This builder for chaining.
        */
-      public Builder setFDNLFLGDJBJ(int value) {
+      public Builder setLDFAMDGOIEA(int value) {
 
-        fDNLFLGDJBJ_ = value;
+        lDFAMDGOIEA_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FDNLFLGDJBJ = 9;</code>
+       * <code>uint32 LDFAMDGOIEA = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFDNLFLGDJBJ() {
+      public Builder clearLDFAMDGOIEA() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        fDNLFLGDJBJ_ = 0;
+        lDFAMDGOIEA_ = 0;
         onChanged();
         return this;
       }
@@ -482,8 +482,8 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n _InazumaBadmintonLevelInfo.proto\"1\n\032_I" +
-      "nazumaBadmintonLevelInfo\022\023\n\013FDNLFLGDJBJ\030" +
-      "\t \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "nazumaBadmintonLevelInfo\022\023\n\013LDFAMDGOIEA\030" +
+      "\003 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -495,7 +495,7 @@ public final class InazumaBadmintonLevelInfo extends com.google.protobuf.Generat
     internal_static__InazumaBadmintonLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__InazumaBadmintonLevelInfo_descriptor,
-        new java.lang.String[] { "FDNLFLGDJBJ", });
+        new java.lang.String[] { "LDFAMDGOIEA", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

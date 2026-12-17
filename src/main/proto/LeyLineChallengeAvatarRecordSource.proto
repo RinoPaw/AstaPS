@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum LeyLineChallengeAvatarRecordSource {
+  LeyLineChallengeAvatarRecordSource_NONE = 0;
+  LeyLineChallengeAvatarRecordSource_MAX_DIFFICULTY = 1;
+  LeyLineChallengeAvatarRecordSource_MAX_DIFFICULTY_EXTRA = 2;
+}

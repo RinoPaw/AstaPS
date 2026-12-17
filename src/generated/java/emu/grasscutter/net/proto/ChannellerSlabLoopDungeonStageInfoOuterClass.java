@@ -31,23 +31,6 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 taken_reward_index_list = 3;</code>
-     * @return A list containing the takenRewardIndexList.
-     */
-    java.util.List<java.lang.Integer> getTakenRewardIndexListList();
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 3;</code>
-     * @return The count of takenRewardIndexList.
-     */
-    int getTakenRewardIndexListCount();
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The takenRewardIndexList at the given index.
-     */
-    int getTakenRewardIndexList(int index);
-
-    /**
      * <code>repeated .ChannellerSlabLoopDungeonInfo dungeon_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo> 
@@ -76,6 +59,23 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
      * @return The lastDifficultyId.
      */
     int getLastDifficultyId();
+
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 3;</code>
+     * @return A list containing the takenRewardIndexList.
+     */
+    java.util.List<java.lang.Integer> getTakenRewardIndexListList();
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 3;</code>
+     * @return The count of takenRewardIndexList.
+     */
+    int getTakenRewardIndexListCount();
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The takenRewardIndexList at the given index.
+     */
+    int getTakenRewardIndexList(int index);
 
     /**
      * <code>uint32 open_time = 4;</code>
@@ -111,8 +111,8 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       super(builder);
     }
     private ChannellerSlabLoopDungeonStageInfo() {
-      takenRewardIndexList_ = emptyIntList();
       dungeonInfoList_ = java.util.Collections.emptyList();
+      takenRewardIndexList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -132,36 +132,6 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.class, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.Builder.class);
     }
-
-    public static final int TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenRewardIndexList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 3;</code>
-     * @return A list containing the takenRewardIndexList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getTakenRewardIndexListList() {
-      return takenRewardIndexList_;
-    }
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 3;</code>
-     * @return The count of takenRewardIndexList.
-     */
-    public int getTakenRewardIndexListCount() {
-      return takenRewardIndexList_.size();
-    }
-    /**
-     * <code>repeated uint32 taken_reward_index_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The takenRewardIndexList at the given index.
-     */
-    public int getTakenRewardIndexList(int index) {
-      return takenRewardIndexList_.getInt(index);
-    }
-    private int takenRewardIndexListMemoizedSerializedSize = -1;
 
     public static final int DUNGEON_INFO_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
@@ -214,6 +184,36 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
     public int getLastDifficultyId() {
       return lastDifficultyId_;
     }
+
+    public static final int TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList takenRewardIndexList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 3;</code>
+     * @return A list containing the takenRewardIndexList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getTakenRewardIndexListList() {
+      return takenRewardIndexList_;
+    }
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 3;</code>
+     * @return The count of takenRewardIndexList.
+     */
+    public int getTakenRewardIndexListCount() {
+      return takenRewardIndexList_.size();
+    }
+    /**
+     * <code>repeated uint32 taken_reward_index_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The takenRewardIndexList at the given index.
+     */
+    public int getTakenRewardIndexList(int index) {
+      return takenRewardIndexList_.getInt(index);
+    }
+    private int takenRewardIndexListMemoizedSerializedSize = -1;
 
     public static final int OPEN_TIME_FIELD_NUMBER = 4;
     private int openTime_ = 0;
@@ -334,12 +334,12 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       }
       emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo other = (emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo) obj;
 
-      if (!getTakenRewardIndexListList()
-          .equals(other.getTakenRewardIndexListList())) return false;
       if (!getDungeonInfoListList()
           .equals(other.getDungeonInfoListList())) return false;
       if (getLastDifficultyId()
           != other.getLastDifficultyId()) return false;
+      if (!getTakenRewardIndexListList()
+          .equals(other.getTakenRewardIndexListList())) return false;
       if (getOpenTime()
           != other.getOpenTime()) return false;
       if (getIsOpen()
@@ -355,16 +355,16 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getTakenRewardIndexListCount() > 0) {
-        hash = (37 * hash) + TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTakenRewardIndexListList().hashCode();
-      }
       if (getDungeonInfoListCount() > 0) {
         hash = (37 * hash) + DUNGEON_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getDungeonInfoListList().hashCode();
       }
       hash = (37 * hash) + LAST_DIFFICULTY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLastDifficultyId();
+      if (getTakenRewardIndexListCount() > 0) {
+        hash = (37 * hash) + TAKEN_REWARD_INDEX_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTakenRewardIndexListList().hashCode();
+      }
       hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
@@ -501,15 +501,15 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        takenRewardIndexList_ = emptyIntList();
         if (dungeonInfoListBuilder_ == null) {
           dungeonInfoList_ = java.util.Collections.emptyList();
         } else {
           dungeonInfoList_ = null;
           dungeonInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         lastDifficultyId_ = 0;
+        takenRewardIndexList_ = emptyIntList();
         openTime_ = 0;
         isOpen_ = false;
         return this;
@@ -546,9 +546,9 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo result) {
         if (dungeonInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             dungeonInfoList_ = java.util.Collections.unmodifiableList(dungeonInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.dungeonInfoList_ = dungeonInfoList_;
         } else {
@@ -558,12 +558,12 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
 
       private void buildPartial0(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          takenRewardIndexList_.makeImmutable();
-          result.takenRewardIndexList_ = takenRewardIndexList_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.lastDifficultyId_ = lastDifficultyId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.lastDifficultyId_ = lastDifficultyId_;
+          takenRewardIndexList_.makeImmutable();
+          result.takenRewardIndexList_ = takenRewardIndexList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.openTime_ = openTime_;
@@ -585,22 +585,11 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo other) {
         if (other == emu.grasscutter.net.proto.ChannellerSlabLoopDungeonStageInfoOuterClass.ChannellerSlabLoopDungeonStageInfo.getDefaultInstance()) return this;
-        if (!other.takenRewardIndexList_.isEmpty()) {
-          if (takenRewardIndexList_.isEmpty()) {
-            takenRewardIndexList_ = other.takenRewardIndexList_;
-            takenRewardIndexList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureTakenRewardIndexListIsMutable();
-            takenRewardIndexList_.addAll(other.takenRewardIndexList_);
-          }
-          onChanged();
-        }
         if (dungeonInfoListBuilder_ == null) {
           if (!other.dungeonInfoList_.isEmpty()) {
             if (dungeonInfoList_.isEmpty()) {
               dungeonInfoList_ = other.dungeonInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureDungeonInfoListIsMutable();
               dungeonInfoList_.addAll(other.dungeonInfoList_);
@@ -613,7 +602,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
               dungeonInfoListBuilder_.dispose();
               dungeonInfoListBuilder_ = null;
               dungeonInfoList_ = other.dungeonInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               dungeonInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetDungeonInfoListFieldBuilder() : null;
@@ -624,6 +613,17 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
         }
         if (other.getLastDifficultyId() != 0) {
           setLastDifficultyId(other.getLastDifficultyId());
+        }
+        if (!other.takenRewardIndexList_.isEmpty()) {
+          if (takenRewardIndexList_.isEmpty()) {
+            takenRewardIndexList_ = other.takenRewardIndexList_;
+            takenRewardIndexList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureTakenRewardIndexListIsMutable();
+            takenRewardIndexList_.addAll(other.takenRewardIndexList_);
+          }
+          onChanged();
         }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
@@ -670,7 +670,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
               } // case 10
               case 16: {
                 lastDifficultyId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -716,96 +716,12 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList takenRewardIndexList_ = emptyIntList();
-      private void ensureTakenRewardIndexListIsMutable() {
-        if (!takenRewardIndexList_.isModifiable()) {
-          takenRewardIndexList_ = makeMutableCopy(takenRewardIndexList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 3;</code>
-       * @return A list containing the takenRewardIndexList.
-       */
-      public java.util.List<java.lang.Integer>
-          getTakenRewardIndexListList() {
-        takenRewardIndexList_.makeImmutable();
-        return takenRewardIndexList_;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 3;</code>
-       * @return The count of takenRewardIndexList.
-       */
-      public int getTakenRewardIndexListCount() {
-        return takenRewardIndexList_.size();
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 3;</code>
-       * @param index The index of the element to return.
-       * @return The takenRewardIndexList at the given index.
-       */
-      public int getTakenRewardIndexList(int index) {
-        return takenRewardIndexList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The takenRewardIndexList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTakenRewardIndexList(
-          int index, int value) {
-
-        ensureTakenRewardIndexListIsMutable();
-        takenRewardIndexList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 3;</code>
-       * @param value The takenRewardIndexList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addTakenRewardIndexList(int value) {
-
-        ensureTakenRewardIndexListIsMutable();
-        takenRewardIndexList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 3;</code>
-       * @param values The takenRewardIndexList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllTakenRewardIndexList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureTakenRewardIndexListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, takenRewardIndexList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_index_list = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTakenRewardIndexList() {
-        takenRewardIndexList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo> dungeonInfoList_ =
         java.util.Collections.emptyList();
       private void ensureDungeonInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           dungeonInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo>(dungeonInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -949,7 +865,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       public Builder clearDungeonInfoList() {
         if (dungeonInfoListBuilder_ == null) {
           dungeonInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           dungeonInfoListBuilder_.clear();
@@ -1026,7 +942,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
           dungeonInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfo.Builder, emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.ChannellerSlabLoopDungeonInfoOrBuilder>(
                   dungeonInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           dungeonInfoList_ = null;
@@ -1051,7 +967,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
       public Builder setLastDifficultyId(int value) {
 
         lastDifficultyId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1060,8 +976,92 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
        * @return This builder for chaining.
        */
       public Builder clearLastDifficultyId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         lastDifficultyId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList takenRewardIndexList_ = emptyIntList();
+      private void ensureTakenRewardIndexListIsMutable() {
+        if (!takenRewardIndexList_.isModifiable()) {
+          takenRewardIndexList_ = makeMutableCopy(takenRewardIndexList_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 3;</code>
+       * @return A list containing the takenRewardIndexList.
+       */
+      public java.util.List<java.lang.Integer>
+          getTakenRewardIndexListList() {
+        takenRewardIndexList_.makeImmutable();
+        return takenRewardIndexList_;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 3;</code>
+       * @return The count of takenRewardIndexList.
+       */
+      public int getTakenRewardIndexListCount() {
+        return takenRewardIndexList_.size();
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 3;</code>
+       * @param index The index of the element to return.
+       * @return The takenRewardIndexList at the given index.
+       */
+      public int getTakenRewardIndexList(int index) {
+        return takenRewardIndexList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The takenRewardIndexList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTakenRewardIndexList(
+          int index, int value) {
+
+        ensureTakenRewardIndexListIsMutable();
+        takenRewardIndexList_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 3;</code>
+       * @param value The takenRewardIndexList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addTakenRewardIndexList(int value) {
+
+        ensureTakenRewardIndexListIsMutable();
+        takenRewardIndexList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 3;</code>
+       * @param values The takenRewardIndexList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllTakenRewardIndexList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureTakenRewardIndexListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, takenRewardIndexList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 taken_reward_index_list = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTakenRewardIndexList() {
+        takenRewardIndexList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -1197,10 +1197,10 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
     java.lang.String[] descriptorData = {
       "\n(ChannellerSlabLoopDungeonStageInfo.pro" +
       "to\032#ChannellerSlabLoopDungeonInfo.proto\"" +
-      "\300\001\n\"ChannellerSlabLoopDungeonStageInfo\022\037" +
-      "\n\027taken_reward_index_list\030\003 \003(\r\0229\n\021dunge" +
-      "on_info_list\030\001 \003(\0132\036.ChannellerSlabLoopD" +
-      "ungeonInfo\022\032\n\022last_difficulty_id\030\002 \001(\r\022\021" +
+      "\300\001\n\"ChannellerSlabLoopDungeonStageInfo\0229" +
+      "\n\021dungeon_info_list\030\001 \003(\0132\036.ChannellerSl" +
+      "abLoopDungeonInfo\022\032\n\022last_difficulty_id\030" +
+      "\002 \001(\r\022\037\n\027taken_reward_index_list\030\003 \003(\r\022\021" +
       "\n\topen_time\030\004 \001(\r\022\017\n\007is_open\030\005 \001(\010B\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
@@ -1214,7 +1214,7 @@ public final class ChannellerSlabLoopDungeonStageInfoOuterClass extends com.goog
     internal_static_ChannellerSlabLoopDungeonStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ChannellerSlabLoopDungeonStageInfo_descriptor,
-        new java.lang.String[] { "TakenRewardIndexList", "DungeonInfoList", "LastDifficultyId", "OpenTime", "IsOpen", });
+        new java.lang.String[] { "DungeonInfoList", "LastDifficultyId", "TakenRewardIndexList", "OpenTime", "IsOpen", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ChannellerSlabLoopDungeonInfoOuterClass.getDescriptor();
   }

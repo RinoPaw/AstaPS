@@ -31,169 +31,169 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 next_refresh_time = 8;</code>
-     * @return The nextRefreshTime.
-     */
-    int getNextRefreshTime();
-
-    /**
-     * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-     * @return Whether the fAEEGIJKFJP field is set.
-     */
-    boolean hasFAEEGIJKFJP();
-    /**
-     * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-     * @return The fAEEGIJKFJP.
-     */
-    emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP getFAEEGIJKFJP();
-    /**
-     * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-     */
-    emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDPOrBuilder getFAEEGIJKFJPOrBuilder();
-
-    /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> 
         getCardProductListList();
     /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct getCardProductList(int index);
     /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     int getCardProductListCount();
     /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProductOrBuilder> 
         getCardProductListOrBuilderList();
     /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProductOrBuilder getCardProductListOrBuilder(
         int index);
 
     /**
-     * <code>uint32 city_reputation_level = 20001;</code>
-     * @return The cityReputationLevel.
+     * <code>uint32 next_refresh_time = 3;</code>
+     * @return The nextRefreshTime.
      */
-    int getCityReputationLevel();
+    int getNextRefreshTime();
 
     /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> 
-        getBeyondMcoinProductListList();
-    /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct getBeyondMcoinProductList(int index);
-    /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    int getBeyondMcoinProductListCount();
-    /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> 
-        getBeyondMcoinProductListOrBuilderList();
-    /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder getBeyondMcoinProductListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> 
-        getGoodsListList();
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoodsList(int index);
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    int getGoodsListCount();
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
-        getGoodsListOrBuilderList();
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsListOrBuilder(
-        int index);
-
-    /**
-     * <code>uint32 hogdkcckgap = 20002;</code>
-     * @return The hogdkcckgap.
-     */
-    int getHogdkcckgap();
-
-    /**
-     * <code>uint32 city_id = 5;</code>
+     * <code>uint32 city_id = 4;</code>
      * @return The cityId.
      */
     int getCityId();
 
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> 
         getConcertProductListList();
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct getConcertProductList(int index);
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     int getConcertProductListCount();
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProductOrBuilder> 
         getConcertProductListOrBuilderList();
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProductOrBuilder getConcertProductListOrBuilder(
         int index);
 
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>uint32 city_reputation_level = 7;</code>
+     * @return The cityReputationLevel.
+     */
+    int getCityReputationLevel();
+
+    /**
+     * <code>uint32 city_reputation_discount_level = 8;</code>
+     * @return The cityReputationDiscountLevel.
+     */
+    int getCityReputationDiscountLevel();
+
+    /**
+     * <code>uint32 shop_type = 10;</code>
+     * @return The shopType.
+     */
+    int getShopType();
+
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> 
+        getGoodsListList();
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoodsList(int index);
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    int getGoodsListCount();
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
+        getGoodsListOrBuilderList();
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> 
+        getBeyondMcoinProductListList();
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct getBeyondMcoinProductList(int index);
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    int getBeyondMcoinProductListCount();
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> 
+        getBeyondMcoinProductListOrBuilderList();
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder getBeyondMcoinProductListOrBuilder(
+        int index);
+
+    /**
+     * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+     * @return Whether the hAFGMEEEMMP field is set.
+     */
+    boolean hasHAFGMEEEMMP();
+    /**
+     * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+     * @return The hAFGMEEEMMP.
+     */
+    emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI getHAFGMEEEMMP();
+    /**
+     * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+     */
+    emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGIOrBuilder getHAFGMEEEMMPOrBuilder();
+
+    /**
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> 
         getMcoinProductListList();
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct getMcoinProductList(int index);
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     int getMcoinProductListCount();
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProductOrBuilder> 
         getMcoinProductListOrBuilderList();
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProductOrBuilder getMcoinProductListOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 shop_type = 15;</code>
-     * @return The shopType.
-     */
-    int getShopType();
   }
   /**
    * Protobuf type {@code Shop}
@@ -218,9 +218,9 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
     }
     private Shop() {
       cardProductList_ = java.util.Collections.emptyList();
-      BeyondMcoinProductList_ = java.util.Collections.emptyList();
-      goodsList_ = java.util.Collections.emptyList();
       concertProductList_ = java.util.Collections.emptyList();
+      goodsList_ = java.util.Collections.emptyList();
+      BeyondMcoinProductList_ = java.util.Collections.emptyList();
       mcoinProductList_ = java.util.Collections.emptyList();
     }
 
@@ -243,55 +243,18 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
-    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 8;
-    private int nextRefreshTime_ = 0;
-    /**
-     * <code>uint32 next_refresh_time = 8;</code>
-     * @return The nextRefreshTime.
-     */
-    @java.lang.Override
-    public int getNextRefreshTime() {
-      return nextRefreshTime_;
-    }
-
-    public static final int FAEEGIJKFJP_FIELD_NUMBER = 6;
-    private emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP fAEEGIJKFJP_;
-    /**
-     * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-     * @return Whether the fAEEGIJKFJP field is set.
-     */
-    @java.lang.Override
-    public boolean hasFAEEGIJKFJP() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-     * @return The fAEEGIJKFJP.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP getFAEEGIJKFJP() {
-      return fAEEGIJKFJP_ == null ? emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.getDefaultInstance() : fAEEGIJKFJP_;
-    }
-    /**
-     * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDPOrBuilder getFAEEGIJKFJPOrBuilder() {
-      return fAEEGIJKFJP_ == null ? emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.getDefaultInstance() : fAEEGIJKFJP_;
-    }
-
-    public static final int CARD_PRODUCT_LIST_FIELD_NUMBER = 13;
+    public static final int CARD_PRODUCT_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> cardProductList_;
     /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> getCardProductListList() {
       return cardProductList_;
     }
     /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProductOrBuilder> 
@@ -299,21 +262,21 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       return cardProductList_;
     }
     /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     @java.lang.Override
     public int getCardProductListCount() {
       return cardProductList_.size();
     }
     /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct getCardProductList(int index) {
       return cardProductList_.get(index);
     }
     /**
-     * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+     * <code>repeated .ShopCardProduct card_product_list = 2;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProductOrBuilder getCardProductListOrBuilder(
@@ -321,114 +284,21 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       return cardProductList_.get(index);
     }
 
-    public static final int CITY_REPUTATION_LEVEL_FIELD_NUMBER = 20001;
-    private int cityReputationLevel_ = 0;
+    public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 3;
+    private int nextRefreshTime_ = 0;
     /**
-     * <code>uint32 city_reputation_level = 20001;</code>
-     * @return The cityReputationLevel.
+     * <code>uint32 next_refresh_time = 3;</code>
+     * @return The nextRefreshTime.
      */
     @java.lang.Override
-    public int getCityReputationLevel() {
-      return cityReputationLevel_;
+    public int getNextRefreshTime() {
+      return nextRefreshTime_;
     }
 
-    public static final int _BEYOND_MCOIN_PRODUCT_LIST_FIELD_NUMBER = 10;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> BeyondMcoinProductList_;
-    /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> getBeyondMcoinProductListList() {
-      return BeyondMcoinProductList_;
-    }
-    /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> 
-        getBeyondMcoinProductListOrBuilderList() {
-      return BeyondMcoinProductList_;
-    }
-    /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    @java.lang.Override
-    public int getBeyondMcoinProductListCount() {
-      return BeyondMcoinProductList_.size();
-    }
-    /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct getBeyondMcoinProductList(int index) {
-      return BeyondMcoinProductList_.get(index);
-    }
-    /**
-     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder getBeyondMcoinProductListOrBuilder(
-        int index) {
-      return BeyondMcoinProductList_.get(index);
-    }
-
-    public static final int GOODS_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_;
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> getGoodsListList() {
-      return goodsList_;
-    }
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
-        getGoodsListOrBuilderList() {
-      return goodsList_;
-    }
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    @java.lang.Override
-    public int getGoodsListCount() {
-      return goodsList_.size();
-    }
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoodsList(int index) {
-      return goodsList_.get(index);
-    }
-    /**
-     * <code>repeated .ShopGoods goods_list = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsListOrBuilder(
-        int index) {
-      return goodsList_.get(index);
-    }
-
-    public static final int HOGDKCCKGAP_FIELD_NUMBER = 20002;
-    private int hogdkcckgap_ = 0;
-    /**
-     * <code>uint32 hogdkcckgap = 20002;</code>
-     * @return The hogdkcckgap.
-     */
-    @java.lang.Override
-    public int getHogdkcckgap() {
-      return hogdkcckgap_;
-    }
-
-    public static final int CITY_ID_FIELD_NUMBER = 5;
+    public static final int CITY_ID_FIELD_NUMBER = 4;
     private int cityId_ = 0;
     /**
-     * <code>uint32 city_id = 5;</code>
+     * <code>uint32 city_id = 4;</code>
      * @return The cityId.
      */
     @java.lang.Override
@@ -436,18 +306,18 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       return cityId_;
     }
 
-    public static final int CONCERT_PRODUCT_LIST_FIELD_NUMBER = 12;
+    public static final int CONCERT_PRODUCT_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> concertProductList_;
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> getConcertProductListList() {
       return concertProductList_;
     }
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProductOrBuilder> 
@@ -455,21 +325,21 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       return concertProductList_;
     }
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     @java.lang.Override
     public int getConcertProductListCount() {
       return concertProductList_.size();
     }
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct getConcertProductList(int index) {
       return concertProductList_.get(index);
     }
     /**
-     * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+     * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProductOrBuilder getConcertProductListOrBuilder(
@@ -477,18 +347,159 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       return concertProductList_.get(index);
     }
 
-    public static final int MCOIN_PRODUCT_LIST_FIELD_NUMBER = 7;
+    public static final int CITY_REPUTATION_LEVEL_FIELD_NUMBER = 7;
+    private int cityReputationLevel_ = 0;
+    /**
+     * <code>uint32 city_reputation_level = 7;</code>
+     * @return The cityReputationLevel.
+     */
+    @java.lang.Override
+    public int getCityReputationLevel() {
+      return cityReputationLevel_;
+    }
+
+    public static final int CITY_REPUTATION_DISCOUNT_LEVEL_FIELD_NUMBER = 8;
+    private int cityReputationDiscountLevel_ = 0;
+    /**
+     * <code>uint32 city_reputation_discount_level = 8;</code>
+     * @return The cityReputationDiscountLevel.
+     */
+    @java.lang.Override
+    public int getCityReputationDiscountLevel() {
+      return cityReputationDiscountLevel_;
+    }
+
+    public static final int SHOP_TYPE_FIELD_NUMBER = 10;
+    private int shopType_ = 0;
+    /**
+     * <code>uint32 shop_type = 10;</code>
+     * @return The shopType.
+     */
+    @java.lang.Override
+    public int getShopType() {
+      return shopType_;
+    }
+
+    public static final int GOODS_LIST_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_;
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> getGoodsListList() {
+      return goodsList_;
+    }
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
+        getGoodsListOrBuilderList() {
+      return goodsList_;
+    }
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    @java.lang.Override
+    public int getGoodsListCount() {
+      return goodsList_.size();
+    }
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoodsList(int index) {
+      return goodsList_.get(index);
+    }
+    /**
+     * <code>repeated .ShopGoods goods_list = 11;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsListOrBuilder(
+        int index) {
+      return goodsList_.get(index);
+    }
+
+    public static final int _BEYOND_MCOIN_PRODUCT_LIST_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> BeyondMcoinProductList_;
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> getBeyondMcoinProductListList() {
+      return BeyondMcoinProductList_;
+    }
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> 
+        getBeyondMcoinProductListOrBuilderList() {
+      return BeyondMcoinProductList_;
+    }
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    @java.lang.Override
+    public int getBeyondMcoinProductListCount() {
+      return BeyondMcoinProductList_.size();
+    }
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct getBeyondMcoinProductList(int index) {
+      return BeyondMcoinProductList_.get(index);
+    }
+    /**
+     * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder getBeyondMcoinProductListOrBuilder(
+        int index) {
+      return BeyondMcoinProductList_.get(index);
+    }
+
+    public static final int HAFGMEEEMMP_FIELD_NUMBER = 13;
+    private emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI hAFGMEEEMMP_;
+    /**
+     * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+     * @return Whether the hAFGMEEEMMP field is set.
+     */
+    @java.lang.Override
+    public boolean hasHAFGMEEEMMP() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+     * @return The hAFGMEEEMMP.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI getHAFGMEEEMMP() {
+      return hAFGMEEEMMP_ == null ? emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.getDefaultInstance() : hAFGMEEEMMP_;
+    }
+    /**
+     * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGIOrBuilder getHAFGMEEEMMPOrBuilder() {
+      return hAFGMEEEMMP_ == null ? emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.getDefaultInstance() : hAFGMEEEMMP_;
+    }
+
+    public static final int MCOIN_PRODUCT_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> mcoinProductList_;
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> getMcoinProductListList() {
       return mcoinProductList_;
     }
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProductOrBuilder> 
@@ -496,37 +507,26 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       return mcoinProductList_;
     }
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     @java.lang.Override
     public int getMcoinProductListCount() {
       return mcoinProductList_.size();
     }
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct getMcoinProductList(int index) {
       return mcoinProductList_.get(index);
     }
     /**
-     * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+     * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProductOrBuilder getMcoinProductListOrBuilder(
         int index) {
       return mcoinProductList_.get(index);
-    }
-
-    public static final int SHOP_TYPE_FIELD_NUMBER = 15;
-    private int shopType_ = 0;
-    /**
-     * <code>uint32 shop_type = 15;</code>
-     * @return The shopType.
-     */
-    @java.lang.Override
-    public int getShopType() {
-      return shopType_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -543,43 +543,81 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < goodsList_.size(); i++) {
-        output.writeMessage(4, goodsList_.get(i));
-      }
-      if (cityId_ != 0) {
-        output.writeUInt32(5, cityId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(6, getFAEEGIJKFJP());
-      }
-      for (int i = 0; i < mcoinProductList_.size(); i++) {
-        output.writeMessage(7, mcoinProductList_.get(i));
+      for (int i = 0; i < cardProductList_.size(); i++) {
+        output.writeMessage(2, cardProductList_.get(i));
       }
       if (nextRefreshTime_ != 0) {
-        output.writeUInt32(8, nextRefreshTime_);
+        output.writeUInt32(3, nextRefreshTime_);
       }
-      for (int i = 0; i < BeyondMcoinProductList_.size(); i++) {
-        output.writeMessage(10, BeyondMcoinProductList_.get(i));
+      if (cityId_ != 0) {
+        output.writeUInt32(4, cityId_);
       }
       for (int i = 0; i < concertProductList_.size(); i++) {
-        output.writeMessage(12, concertProductList_.get(i));
-      }
-      for (int i = 0; i < cardProductList_.size(); i++) {
-        output.writeMessage(13, cardProductList_.get(i));
-      }
-      if (shopType_ != 0) {
-        output.writeUInt32(15, shopType_);
+        output.writeMessage(5, concertProductList_.get(i));
       }
       if (cityReputationLevel_ != 0) {
-        output.writeUInt32(20001, cityReputationLevel_);
+        output.writeUInt32(7, cityReputationLevel_);
       }
-      if (hogdkcckgap_ != 0) {
-        output.writeUInt32(20002, hogdkcckgap_);
+      if (cityReputationDiscountLevel_ != 0) {
+        output.writeUInt32(8, cityReputationDiscountLevel_);
+      }
+      if (shopType_ != 0) {
+        output.writeUInt32(10, shopType_);
+      }
+      for (int i = 0; i < goodsList_.size(); i++) {
+        output.writeMessage(11, goodsList_.get(i));
+      }
+      for (int i = 0; i < BeyondMcoinProductList_.size(); i++) {
+        output.writeMessage(12, BeyondMcoinProductList_.get(i));
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(13, getHAFGMEEEMMP());
+      }
+      for (int i = 0; i < mcoinProductList_.size(); i++) {
+        output.writeMessage(14, mcoinProductList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+
+          {
+            final int count = cardProductList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(cardProductList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (nextRefreshTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, nextRefreshTime_);
+      }
+      if (cityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, cityId_);
+      }
+
+          {
+            final int count = concertProductList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(concertProductList_.get(i));
+            }
+            size += 1 * count;
+          }
+      if (cityReputationLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, cityReputationLevel_);
+      }
+      if (cityReputationDiscountLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, cityReputationDiscountLevel_);
+      }
+      if (shopType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, shopType_);
+      }
 
           {
             final int count = goodsList_.size();
@@ -589,13 +627,18 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
             }
             size += 1 * count;
           }
-      if (cityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, cityId_);
-      }
+
+          {
+            final int count = BeyondMcoinProductList_.size();
+            for (int i = 0; i < count; i++) {
+              size += com.google.protobuf.CodedOutputStream
+                .computeMessageSizeNoTag(BeyondMcoinProductList_.get(i));
+            }
+            size += 1 * count;
+          }
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(6, getFAEEGIJKFJP());
+          .computeMessageSize(13, getHAFGMEEEMMP());
       }
 
           {
@@ -606,49 +649,6 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
             }
             size += 1 * count;
           }
-      if (nextRefreshTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, nextRefreshTime_);
-      }
-
-          {
-            final int count = BeyondMcoinProductList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(BeyondMcoinProductList_.get(i));
-            }
-            size += 1 * count;
-          }
-
-          {
-            final int count = concertProductList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(concertProductList_.get(i));
-            }
-            size += 1 * count;
-          }
-
-          {
-            final int count = cardProductList_.size();
-            for (int i = 0; i < count; i++) {
-              size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(cardProductList_.get(i));
-            }
-            size += 1 * count;
-          }
-      if (shopType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, shopType_);
-      }
-      if (cityReputationLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, cityReputationLevel_);
-      }
-      if (hogdkcckgap_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, hogdkcckgap_);
-      }
       return size;
     }
     @java.lang.Override
@@ -673,31 +673,31 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.ShopOuterClass.Shop other = (emu.grasscutter.net.proto.ShopOuterClass.Shop) obj;
 
-      if (getNextRefreshTime()
-          != other.getNextRefreshTime()) return false;
-      if (hasFAEEGIJKFJP() != other.hasFAEEGIJKFJP()) return false;
-      if (hasFAEEGIJKFJP()) {
-        if (!getFAEEGIJKFJP()
-            .equals(other.getFAEEGIJKFJP())) return false;
-      }
       if (!getCardProductListList()
           .equals(other.getCardProductListList())) return false;
-      if (getCityReputationLevel()
-          != other.getCityReputationLevel()) return false;
-      if (!getBeyondMcoinProductListList()
-          .equals(other.getBeyondMcoinProductListList())) return false;
-      if (!getGoodsListList()
-          .equals(other.getGoodsListList())) return false;
-      if (getHogdkcckgap()
-          != other.getHogdkcckgap()) return false;
+      if (getNextRefreshTime()
+          != other.getNextRefreshTime()) return false;
       if (getCityId()
           != other.getCityId()) return false;
       if (!getConcertProductListList()
           .equals(other.getConcertProductListList())) return false;
-      if (!getMcoinProductListList()
-          .equals(other.getMcoinProductListList())) return false;
+      if (getCityReputationLevel()
+          != other.getCityReputationLevel()) return false;
+      if (getCityReputationDiscountLevel()
+          != other.getCityReputationDiscountLevel()) return false;
       if (getShopType()
           != other.getShopType()) return false;
+      if (!getGoodsListList()
+          .equals(other.getGoodsListList())) return false;
+      if (!getBeyondMcoinProductListList()
+          .equals(other.getBeyondMcoinProductListList())) return false;
+      if (hasHAFGMEEEMMP() != other.hasHAFGMEEEMMP()) return false;
+      if (hasHAFGMEEEMMP()) {
+        if (!getHAFGMEEEMMP()
+            .equals(other.getHAFGMEEEMMP())) return false;
+      }
+      if (!getMcoinProductListList()
+          .equals(other.getMcoinProductListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -709,40 +709,40 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + NEXT_REFRESH_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getNextRefreshTime();
-      if (hasFAEEGIJKFJP()) {
-        hash = (37 * hash) + FAEEGIJKFJP_FIELD_NUMBER;
-        hash = (53 * hash) + getFAEEGIJKFJP().hashCode();
-      }
       if (getCardProductListCount() > 0) {
         hash = (37 * hash) + CARD_PRODUCT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getCardProductListList().hashCode();
       }
-      hash = (37 * hash) + CITY_REPUTATION_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getCityReputationLevel();
-      if (getBeyondMcoinProductListCount() > 0) {
-        hash = (37 * hash) + _BEYOND_MCOIN_PRODUCT_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getBeyondMcoinProductListList().hashCode();
-      }
-      if (getGoodsListCount() > 0) {
-        hash = (37 * hash) + GOODS_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getGoodsListList().hashCode();
-      }
-      hash = (37 * hash) + HOGDKCCKGAP_FIELD_NUMBER;
-      hash = (53 * hash) + getHogdkcckgap();
+      hash = (37 * hash) + NEXT_REFRESH_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getNextRefreshTime();
       hash = (37 * hash) + CITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCityId();
       if (getConcertProductListCount() > 0) {
         hash = (37 * hash) + CONCERT_PRODUCT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getConcertProductListList().hashCode();
       }
+      hash = (37 * hash) + CITY_REPUTATION_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getCityReputationLevel();
+      hash = (37 * hash) + CITY_REPUTATION_DISCOUNT_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getCityReputationDiscountLevel();
+      hash = (37 * hash) + SHOP_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getShopType();
+      if (getGoodsListCount() > 0) {
+        hash = (37 * hash) + GOODS_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getGoodsListList().hashCode();
+      }
+      if (getBeyondMcoinProductListCount() > 0) {
+        hash = (37 * hash) + _BEYOND_MCOIN_PRODUCT_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getBeyondMcoinProductListList().hashCode();
+      }
+      if (hasHAFGMEEEMMP()) {
+        hash = (37 * hash) + HAFGMEEEMMP_FIELD_NUMBER;
+        hash = (53 * hash) + getHAFGMEEEMMP().hashCode();
+      }
       if (getMcoinProductListCount() > 0) {
         hash = (37 * hash) + MCOIN_PRODUCT_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getMcoinProductListList().hashCode();
       }
-      hash = (37 * hash) + SHOP_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getShopType();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -873,11 +873,11 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetFAEEGIJKFJPFieldBuilder();
           internalGetCardProductListFieldBuilder();
-          internalGetBeyondMcoinProductListFieldBuilder();
-          internalGetGoodsListFieldBuilder();
           internalGetConcertProductListFieldBuilder();
+          internalGetGoodsListFieldBuilder();
+          internalGetBeyondMcoinProductListFieldBuilder();
+          internalGetHAFGMEEEMMPFieldBuilder();
           internalGetMcoinProductListFieldBuilder();
         }
       }
@@ -885,35 +885,14 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        nextRefreshTime_ = 0;
-        fAEEGIJKFJP_ = null;
-        if (fAEEGIJKFJPBuilder_ != null) {
-          fAEEGIJKFJPBuilder_.dispose();
-          fAEEGIJKFJPBuilder_ = null;
-        }
         if (cardProductListBuilder_ == null) {
           cardProductList_ = java.util.Collections.emptyList();
         } else {
           cardProductList_ = null;
           cardProductListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        cityReputationLevel_ = 0;
-        if (BeyondMcoinProductListBuilder_ == null) {
-          BeyondMcoinProductList_ = java.util.Collections.emptyList();
-        } else {
-          BeyondMcoinProductList_ = null;
-          BeyondMcoinProductListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000010);
-        if (goodsListBuilder_ == null) {
-          goodsList_ = java.util.Collections.emptyList();
-        } else {
-          goodsList_ = null;
-          goodsListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000020);
-        hogdkcckgap_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000001);
+        nextRefreshTime_ = 0;
         cityId_ = 0;
         if (concertProductListBuilder_ == null) {
           concertProductList_ = java.util.Collections.emptyList();
@@ -921,15 +900,36 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           concertProductList_ = null;
           concertProductListBuilder_.clear();
         }
+        bitField0_ = (bitField0_ & ~0x00000008);
+        cityReputationLevel_ = 0;
+        cityReputationDiscountLevel_ = 0;
+        shopType_ = 0;
+        if (goodsListBuilder_ == null) {
+          goodsList_ = java.util.Collections.emptyList();
+        } else {
+          goodsList_ = null;
+          goodsListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000080);
+        if (BeyondMcoinProductListBuilder_ == null) {
+          BeyondMcoinProductList_ = java.util.Collections.emptyList();
+        } else {
+          BeyondMcoinProductList_ = null;
+          BeyondMcoinProductListBuilder_.clear();
+        }
         bitField0_ = (bitField0_ & ~0x00000100);
+        hAFGMEEEMMP_ = null;
+        if (hAFGMEEEMMPBuilder_ != null) {
+          hAFGMEEEMMPBuilder_.dispose();
+          hAFGMEEEMMPBuilder_ = null;
+        }
         if (mcoinProductListBuilder_ == null) {
           mcoinProductList_ = java.util.Collections.emptyList();
         } else {
           mcoinProductList_ = null;
           mcoinProductListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000200);
-        shopType_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000400);
         return this;
       }
 
@@ -964,45 +964,45 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ShopOuterClass.Shop result) {
         if (cardProductListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             cardProductList_ = java.util.Collections.unmodifiableList(cardProductList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.cardProductList_ = cardProductList_;
         } else {
           result.cardProductList_ = cardProductListBuilder_.build();
         }
-        if (BeyondMcoinProductListBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0)) {
-            BeyondMcoinProductList_ = java.util.Collections.unmodifiableList(BeyondMcoinProductList_);
-            bitField0_ = (bitField0_ & ~0x00000010);
-          }
-          result.BeyondMcoinProductList_ = BeyondMcoinProductList_;
-        } else {
-          result.BeyondMcoinProductList_ = BeyondMcoinProductListBuilder_.build();
-        }
-        if (goodsListBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0)) {
-            goodsList_ = java.util.Collections.unmodifiableList(goodsList_);
-            bitField0_ = (bitField0_ & ~0x00000020);
-          }
-          result.goodsList_ = goodsList_;
-        } else {
-          result.goodsList_ = goodsListBuilder_.build();
-        }
         if (concertProductListBuilder_ == null) {
-          if (((bitField0_ & 0x00000100) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             concertProductList_ = java.util.Collections.unmodifiableList(concertProductList_);
-            bitField0_ = (bitField0_ & ~0x00000100);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.concertProductList_ = concertProductList_;
         } else {
           result.concertProductList_ = concertProductListBuilder_.build();
         }
+        if (goodsListBuilder_ == null) {
+          if (((bitField0_ & 0x00000080) != 0)) {
+            goodsList_ = java.util.Collections.unmodifiableList(goodsList_);
+            bitField0_ = (bitField0_ & ~0x00000080);
+          }
+          result.goodsList_ = goodsList_;
+        } else {
+          result.goodsList_ = goodsListBuilder_.build();
+        }
+        if (BeyondMcoinProductListBuilder_ == null) {
+          if (((bitField0_ & 0x00000100) != 0)) {
+            BeyondMcoinProductList_ = java.util.Collections.unmodifiableList(BeyondMcoinProductList_);
+            bitField0_ = (bitField0_ & ~0x00000100);
+          }
+          result.BeyondMcoinProductList_ = BeyondMcoinProductList_;
+        } else {
+          result.BeyondMcoinProductList_ = BeyondMcoinProductListBuilder_.build();
+        }
         if (mcoinProductListBuilder_ == null) {
-          if (((bitField0_ & 0x00000200) != 0)) {
+          if (((bitField0_ & 0x00000400) != 0)) {
             mcoinProductList_ = java.util.Collections.unmodifiableList(mcoinProductList_);
-            bitField0_ = (bitField0_ & ~0x00000200);
+            bitField0_ = (bitField0_ & ~0x00000400);
           }
           result.mcoinProductList_ = mcoinProductList_;
         } else {
@@ -1012,27 +1012,27 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
 
       private void buildPartial0(emu.grasscutter.net.proto.ShopOuterClass.Shop result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.nextRefreshTime_ = nextRefreshTime_;
         }
-        int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.fAEEGIJKFJP_ = fAEEGIJKFJPBuilder_ == null
-              ? fAEEGIJKFJP_
-              : fAEEGIJKFJPBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.cityReputationLevel_ = cityReputationLevel_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.hogdkcckgap_ = hogdkcckgap_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.cityId_ = cityId_;
         }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.cityReputationLevel_ = cityReputationLevel_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.cityReputationDiscountLevel_ = cityReputationDiscountLevel_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
           result.shopType_ = shopType_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.hAFGMEEEMMP_ = hAFGMEEEMMPBuilder_ == null
+              ? hAFGMEEEMMP_
+              : hAFGMEEEMMPBuilder_.build();
+          to_bitField0_ |= 0x00000001;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1049,17 +1049,11 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShopOuterClass.Shop other) {
         if (other == emu.grasscutter.net.proto.ShopOuterClass.Shop.getDefaultInstance()) return this;
-        if (other.getNextRefreshTime() != 0) {
-          setNextRefreshTime(other.getNextRefreshTime());
-        }
-        if (other.hasFAEEGIJKFJP()) {
-          mergeFAEEGIJKFJP(other.getFAEEGIJKFJP());
-        }
         if (cardProductListBuilder_ == null) {
           if (!other.cardProductList_.isEmpty()) {
             if (cardProductList_.isEmpty()) {
               cardProductList_ = other.cardProductList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureCardProductListIsMutable();
               cardProductList_.addAll(other.cardProductList_);
@@ -1072,7 +1066,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
               cardProductListBuilder_.dispose();
               cardProductListBuilder_ = null;
               cardProductList_ = other.cardProductList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000001);
               cardProductListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetCardProductListFieldBuilder() : null;
@@ -1081,63 +1075,8 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
             }
           }
         }
-        if (other.getCityReputationLevel() != 0) {
-          setCityReputationLevel(other.getCityReputationLevel());
-        }
-        if (BeyondMcoinProductListBuilder_ == null) {
-          if (!other.BeyondMcoinProductList_.isEmpty()) {
-            if (BeyondMcoinProductList_.isEmpty()) {
-              BeyondMcoinProductList_ = other.BeyondMcoinProductList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
-            } else {
-              ensureBeyondMcoinProductListIsMutable();
-              BeyondMcoinProductList_.addAll(other.BeyondMcoinProductList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.BeyondMcoinProductList_.isEmpty()) {
-            if (BeyondMcoinProductListBuilder_.isEmpty()) {
-              BeyondMcoinProductListBuilder_.dispose();
-              BeyondMcoinProductListBuilder_ = null;
-              BeyondMcoinProductList_ = other.BeyondMcoinProductList_;
-              bitField0_ = (bitField0_ & ~0x00000010);
-              BeyondMcoinProductListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetBeyondMcoinProductListFieldBuilder() : null;
-            } else {
-              BeyondMcoinProductListBuilder_.addAllMessages(other.BeyondMcoinProductList_);
-            }
-          }
-        }
-        if (goodsListBuilder_ == null) {
-          if (!other.goodsList_.isEmpty()) {
-            if (goodsList_.isEmpty()) {
-              goodsList_ = other.goodsList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
-            } else {
-              ensureGoodsListIsMutable();
-              goodsList_.addAll(other.goodsList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.goodsList_.isEmpty()) {
-            if (goodsListBuilder_.isEmpty()) {
-              goodsListBuilder_.dispose();
-              goodsListBuilder_ = null;
-              goodsList_ = other.goodsList_;
-              bitField0_ = (bitField0_ & ~0x00000020);
-              goodsListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetGoodsListFieldBuilder() : null;
-            } else {
-              goodsListBuilder_.addAllMessages(other.goodsList_);
-            }
-          }
-        }
-        if (other.getHogdkcckgap() != 0) {
-          setHogdkcckgap(other.getHogdkcckgap());
+        if (other.getNextRefreshTime() != 0) {
+          setNextRefreshTime(other.getNextRefreshTime());
         }
         if (other.getCityId() != 0) {
           setCityId(other.getCityId());
@@ -1146,7 +1085,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           if (!other.concertProductList_.isEmpty()) {
             if (concertProductList_.isEmpty()) {
               concertProductList_ = other.concertProductList_;
-              bitField0_ = (bitField0_ & ~0x00000100);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensureConcertProductListIsMutable();
               concertProductList_.addAll(other.concertProductList_);
@@ -1159,7 +1098,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
               concertProductListBuilder_.dispose();
               concertProductListBuilder_ = null;
               concertProductList_ = other.concertProductList_;
-              bitField0_ = (bitField0_ & ~0x00000100);
+              bitField0_ = (bitField0_ & ~0x00000008);
               concertProductListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetConcertProductListFieldBuilder() : null;
@@ -1168,11 +1107,75 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
             }
           }
         }
+        if (other.getCityReputationLevel() != 0) {
+          setCityReputationLevel(other.getCityReputationLevel());
+        }
+        if (other.getCityReputationDiscountLevel() != 0) {
+          setCityReputationDiscountLevel(other.getCityReputationDiscountLevel());
+        }
+        if (other.getShopType() != 0) {
+          setShopType(other.getShopType());
+        }
+        if (goodsListBuilder_ == null) {
+          if (!other.goodsList_.isEmpty()) {
+            if (goodsList_.isEmpty()) {
+              goodsList_ = other.goodsList_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+            } else {
+              ensureGoodsListIsMutable();
+              goodsList_.addAll(other.goodsList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.goodsList_.isEmpty()) {
+            if (goodsListBuilder_.isEmpty()) {
+              goodsListBuilder_.dispose();
+              goodsListBuilder_ = null;
+              goodsList_ = other.goodsList_;
+              bitField0_ = (bitField0_ & ~0x00000080);
+              goodsListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetGoodsListFieldBuilder() : null;
+            } else {
+              goodsListBuilder_.addAllMessages(other.goodsList_);
+            }
+          }
+        }
+        if (BeyondMcoinProductListBuilder_ == null) {
+          if (!other.BeyondMcoinProductList_.isEmpty()) {
+            if (BeyondMcoinProductList_.isEmpty()) {
+              BeyondMcoinProductList_ = other.BeyondMcoinProductList_;
+              bitField0_ = (bitField0_ & ~0x00000100);
+            } else {
+              ensureBeyondMcoinProductListIsMutable();
+              BeyondMcoinProductList_.addAll(other.BeyondMcoinProductList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.BeyondMcoinProductList_.isEmpty()) {
+            if (BeyondMcoinProductListBuilder_.isEmpty()) {
+              BeyondMcoinProductListBuilder_.dispose();
+              BeyondMcoinProductListBuilder_ = null;
+              BeyondMcoinProductList_ = other.BeyondMcoinProductList_;
+              bitField0_ = (bitField0_ & ~0x00000100);
+              BeyondMcoinProductListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetBeyondMcoinProductListFieldBuilder() : null;
+            } else {
+              BeyondMcoinProductListBuilder_.addAllMessages(other.BeyondMcoinProductList_);
+            }
+          }
+        }
+        if (other.hasHAFGMEEEMMP()) {
+          mergeHAFGMEEEMMP(other.getHAFGMEEEMMP());
+        }
         if (mcoinProductListBuilder_ == null) {
           if (!other.mcoinProductList_.isEmpty()) {
             if (mcoinProductList_.isEmpty()) {
               mcoinProductList_ = other.mcoinProductList_;
-              bitField0_ = (bitField0_ & ~0x00000200);
+              bitField0_ = (bitField0_ & ~0x00000400);
             } else {
               ensureMcoinProductListIsMutable();
               mcoinProductList_.addAll(other.mcoinProductList_);
@@ -1185,7 +1188,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
               mcoinProductListBuilder_.dispose();
               mcoinProductListBuilder_ = null;
               mcoinProductList_ = other.mcoinProductList_;
-              bitField0_ = (bitField0_ & ~0x00000200);
+              bitField0_ = (bitField0_ & ~0x00000400);
               mcoinProductListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetMcoinProductListFieldBuilder() : null;
@@ -1193,9 +1196,6 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
               mcoinProductListBuilder_.addAllMessages(other.mcoinProductList_);
             }
           }
-        }
-        if (other.getShopType() != 0) {
-          setShopType(other.getShopType());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1221,76 +1221,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 34: {
-                emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.parser(),
-                        extensionRegistry);
-                if (goodsListBuilder_ == null) {
-                  ensureGoodsListIsMutable();
-                  goodsList_.add(m);
-                } else {
-                  goodsListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 34
-              case 40: {
-                cityId_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 40
-              case 50: {
-                input.readMessage(
-                    internalGetFAEEGIJKFJPFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 50
-              case 58: {
-                emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.parser(),
-                        extensionRegistry);
-                if (mcoinProductListBuilder_ == null) {
-                  ensureMcoinProductListIsMutable();
-                  mcoinProductList_.add(m);
-                } else {
-                  mcoinProductListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 58
-              case 64: {
-                nextRefreshTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 64
-              case 82: {
-                emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.parser(),
-                        extensionRegistry);
-                if (BeyondMcoinProductListBuilder_ == null) {
-                  ensureBeyondMcoinProductListIsMutable();
-                  BeyondMcoinProductList_.add(m);
-                } else {
-                  BeyondMcoinProductListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 82
-              case 98: {
-                emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct m =
-                    input.readMessage(
-                        emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.parser(),
-                        extensionRegistry);
-                if (concertProductListBuilder_ == null) {
-                  ensureConcertProductListIsMutable();
-                  concertProductList_.add(m);
-                } else {
-                  concertProductListBuilder_.addMessage(m);
-                }
-                break;
-              } // case 98
-              case 106: {
+              case 18: {
                 emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.parser(),
@@ -1302,22 +1233,91 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
                   cardProductListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
-              case 120: {
-                shopType_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+              } // case 18
+              case 24: {
+                nextRefreshTime_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 120
-              case 160008: {
+              } // case 24
+              case 32: {
+                cityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
+              case 42: {
+                emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.parser(),
+                        extensionRegistry);
+                if (concertProductListBuilder_ == null) {
+                  ensureConcertProductListIsMutable();
+                  concertProductList_.add(m);
+                } else {
+                  concertProductListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 42
+              case 56: {
                 cityReputationLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 160008
-              case 160016: {
-                hogdkcckgap_ = input.readUInt32();
+              } // case 56
+              case 64: {
+                cityReputationDiscountLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 64
+              case 80: {
+                shopType_ = input.readUInt32();
                 bitField0_ |= 0x00000040;
                 break;
-              } // case 160016
+              } // case 80
+              case 90: {
+                emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.parser(),
+                        extensionRegistry);
+                if (goodsListBuilder_ == null) {
+                  ensureGoodsListIsMutable();
+                  goodsList_.add(m);
+                } else {
+                  goodsListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 90
+              case 98: {
+                emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.parser(),
+                        extensionRegistry);
+                if (BeyondMcoinProductListBuilder_ == null) {
+                  ensureBeyondMcoinProductListIsMutable();
+                  BeyondMcoinProductList_.add(m);
+                } else {
+                  BeyondMcoinProductListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 98
+              case 106: {
+                input.readMessage(
+                    internalGetHAFGMEEEMMPFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 106
+              case 114: {
+                emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct m =
+                    input.readMessage(
+                        emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.parser(),
+                        extensionRegistry);
+                if (mcoinProductListBuilder_ == null) {
+                  ensureMcoinProductListIsMutable();
+                  mcoinProductList_.add(m);
+                } else {
+                  mcoinProductListBuilder_.addMessage(m);
+                }
+                break;
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1335,163 +1335,12 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private int nextRefreshTime_ ;
-      /**
-       * <code>uint32 next_refresh_time = 8;</code>
-       * @return The nextRefreshTime.
-       */
-      @java.lang.Override
-      public int getNextRefreshTime() {
-        return nextRefreshTime_;
-      }
-      /**
-       * <code>uint32 next_refresh_time = 8;</code>
-       * @param value The nextRefreshTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setNextRefreshTime(int value) {
-
-        nextRefreshTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 next_refresh_time = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearNextRefreshTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        nextRefreshTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP fAEEGIJKFJP_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP, emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.Builder, emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDPOrBuilder> fAEEGIJKFJPBuilder_;
-      /**
-       * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-       * @return Whether the fAEEGIJKFJP field is set.
-       */
-      public boolean hasFAEEGIJKFJP() {
-        return ((bitField0_ & 0x00000002) != 0);
-      }
-      /**
-       * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-       * @return The fAEEGIJKFJP.
-       */
-      public emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP getFAEEGIJKFJP() {
-        if (fAEEGIJKFJPBuilder_ == null) {
-          return fAEEGIJKFJP_ == null ? emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.getDefaultInstance() : fAEEGIJKFJP_;
-        } else {
-          return fAEEGIJKFJPBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-       */
-      public Builder setFAEEGIJKFJP(emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP value) {
-        if (fAEEGIJKFJPBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          fAEEGIJKFJP_ = value;
-        } else {
-          fAEEGIJKFJPBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-       */
-      public Builder setFAEEGIJKFJP(
-          emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.Builder builderForValue) {
-        if (fAEEGIJKFJPBuilder_ == null) {
-          fAEEGIJKFJP_ = builderForValue.build();
-        } else {
-          fAEEGIJKFJPBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-       */
-      public Builder mergeFAEEGIJKFJP(emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP value) {
-        if (fAEEGIJKFJPBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
-            fAEEGIJKFJP_ != null &&
-            fAEEGIJKFJP_ != emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.getDefaultInstance()) {
-            getFAEEGIJKFJPBuilder().mergeFrom(value);
-          } else {
-            fAEEGIJKFJP_ = value;
-          }
-        } else {
-          fAEEGIJKFJPBuilder_.mergeFrom(value);
-        }
-        if (fAEEGIJKFJP_ != null) {
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-       */
-      public Builder clearFAEEGIJKFJP() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        fAEEGIJKFJP_ = null;
-        if (fAEEGIJKFJPBuilder_ != null) {
-          fAEEGIJKFJPBuilder_.dispose();
-          fAEEGIJKFJPBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-       */
-      public emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.Builder getFAEEGIJKFJPBuilder() {
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return internalGetFAEEGIJKFJPFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-       */
-      public emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDPOrBuilder getFAEEGIJKFJPOrBuilder() {
-        if (fAEEGIJKFJPBuilder_ != null) {
-          return fAEEGIJKFJPBuilder_.getMessageOrBuilder();
-        } else {
-          return fAEEGIJKFJP_ == null ?
-              emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.getDefaultInstance() : fAEEGIJKFJP_;
-        }
-      }
-      /**
-       * <code>.OLFKDMCHEDP FAEEGIJKFJP = 6;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP, emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.Builder, emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDPOrBuilder> 
-          internalGetFAEEGIJKFJPFieldBuilder() {
-        if (fAEEGIJKFJPBuilder_ == null) {
-          fAEEGIJKFJPBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP, emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDP.Builder, emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.OLFKDMCHEDPOrBuilder>(
-                  getFAEEGIJKFJP(),
-                  getParentForChildren(),
-                  isClean());
-          fAEEGIJKFJP_ = null;
-        }
-        return fAEEGIJKFJPBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> cardProductList_ =
         java.util.Collections.emptyList();
       private void ensureCardProductListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           cardProductList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct>(cardProductList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -1499,7 +1348,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct, emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.Builder, emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProductOrBuilder> cardProductListBuilder_;
 
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> getCardProductListList() {
         if (cardProductListBuilder_ == null) {
@@ -1509,7 +1358,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public int getCardProductListCount() {
         if (cardProductListBuilder_ == null) {
@@ -1519,7 +1368,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct getCardProductList(int index) {
         if (cardProductListBuilder_ == null) {
@@ -1529,7 +1378,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public Builder setCardProductList(
           int index, emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct value) {
@@ -1544,7 +1393,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public Builder setCardProductList(
           int index, emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.Builder builderForValue) {
@@ -1558,7 +1407,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public Builder addCardProductList(emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct value) {
         if (cardProductListBuilder_ == null) {
@@ -1572,7 +1421,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public Builder addCardProductList(
           int index, emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct value) {
@@ -1587,7 +1436,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public Builder addCardProductList(
           emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.Builder builderForValue) {
@@ -1601,7 +1450,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public Builder addCardProductList(
           int index, emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.Builder builderForValue) {
@@ -1615,7 +1464,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public Builder addAllCardProductList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct> values) {
@@ -1630,12 +1479,12 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public Builder clearCardProductList() {
         if (cardProductListBuilder_ == null) {
           cardProductList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           cardProductListBuilder_.clear();
@@ -1643,7 +1492,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public Builder removeCardProductList(int index) {
         if (cardProductListBuilder_ == null) {
@@ -1656,14 +1505,14 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.Builder getCardProductListBuilder(
           int index) {
         return internalGetCardProductListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProductOrBuilder getCardProductListOrBuilder(
           int index) {
@@ -1673,7 +1522,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProductOrBuilder> 
            getCardProductListOrBuilderList() {
@@ -1684,14 +1533,14 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.Builder addCardProductListBuilder() {
         return internalGetCardProductListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.Builder addCardProductListBuilder(
           int index) {
@@ -1699,7 +1548,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShopCardProduct card_product_list = 13;</code>
+       * <code>repeated .ShopCardProduct card_product_list = 2;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.Builder> 
            getCardProductListBuilderList() {
@@ -1712,7 +1561,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           cardProductListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct, emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProduct.Builder, emu.grasscutter.net.proto.ShopCardProductOuterClass.ShopCardProductOrBuilder>(
                   cardProductList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           cardProductList_ = null;
@@ -1720,541 +1569,41 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return cardProductListBuilder_;
       }
 
-      private int cityReputationLevel_ ;
+      private int nextRefreshTime_ ;
       /**
-       * <code>uint32 city_reputation_level = 20001;</code>
-       * @return The cityReputationLevel.
+       * <code>uint32 next_refresh_time = 3;</code>
+       * @return The nextRefreshTime.
        */
       @java.lang.Override
-      public int getCityReputationLevel() {
-        return cityReputationLevel_;
+      public int getNextRefreshTime() {
+        return nextRefreshTime_;
       }
       /**
-       * <code>uint32 city_reputation_level = 20001;</code>
-       * @param value The cityReputationLevel to set.
+       * <code>uint32 next_refresh_time = 3;</code>
+       * @param value The nextRefreshTime to set.
        * @return This builder for chaining.
        */
-      public Builder setCityReputationLevel(int value) {
+      public Builder setNextRefreshTime(int value) {
 
-        cityReputationLevel_ = value;
-        bitField0_ |= 0x00000008;
+        nextRefreshTime_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 city_reputation_level = 20001;</code>
+       * <code>uint32 next_refresh_time = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCityReputationLevel() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        cityReputationLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> BeyondMcoinProductList_ =
-        java.util.Collections.emptyList();
-      private void ensureBeyondMcoinProductListIsMutable() {
-        if (!((bitField0_ & 0x00000010) != 0)) {
-          BeyondMcoinProductList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct>(BeyondMcoinProductList_);
-          bitField0_ |= 0x00000010;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> BeyondMcoinProductListBuilder_;
-
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> getBeyondMcoinProductListList() {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(BeyondMcoinProductList_);
-        } else {
-          return BeyondMcoinProductListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public int getBeyondMcoinProductListCount() {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          return BeyondMcoinProductList_.size();
-        } else {
-          return BeyondMcoinProductListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct getBeyondMcoinProductList(int index) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          return BeyondMcoinProductList_.get(index);
-        } else {
-          return BeyondMcoinProductListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public Builder setBeyondMcoinProductList(
-          int index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct value) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureBeyondMcoinProductListIsMutable();
-          BeyondMcoinProductList_.set(index, value);
-          onChanged();
-        } else {
-          BeyondMcoinProductListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public Builder setBeyondMcoinProductList(
-          int index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder builderForValue) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          ensureBeyondMcoinProductListIsMutable();
-          BeyondMcoinProductList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          BeyondMcoinProductListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public Builder addBeyondMcoinProductList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct value) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureBeyondMcoinProductListIsMutable();
-          BeyondMcoinProductList_.add(value);
-          onChanged();
-        } else {
-          BeyondMcoinProductListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public Builder addBeyondMcoinProductList(
-          int index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct value) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureBeyondMcoinProductListIsMutable();
-          BeyondMcoinProductList_.add(index, value);
-          onChanged();
-        } else {
-          BeyondMcoinProductListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public Builder addBeyondMcoinProductList(
-          emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder builderForValue) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          ensureBeyondMcoinProductListIsMutable();
-          BeyondMcoinProductList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          BeyondMcoinProductListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public Builder addBeyondMcoinProductList(
-          int index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder builderForValue) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          ensureBeyondMcoinProductListIsMutable();
-          BeyondMcoinProductList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          BeyondMcoinProductListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public Builder addAllBeyondMcoinProductList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> values) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          ensureBeyondMcoinProductListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, BeyondMcoinProductList_);
-          onChanged();
-        } else {
-          BeyondMcoinProductListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public Builder clearBeyondMcoinProductList() {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          BeyondMcoinProductList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000010);
-          onChanged();
-        } else {
-          BeyondMcoinProductListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public Builder removeBeyondMcoinProductList(int index) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          ensureBeyondMcoinProductListIsMutable();
-          BeyondMcoinProductList_.remove(index);
-          onChanged();
-        } else {
-          BeyondMcoinProductListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder getBeyondMcoinProductListBuilder(
-          int index) {
-        return internalGetBeyondMcoinProductListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder getBeyondMcoinProductListOrBuilder(
-          int index) {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          return BeyondMcoinProductList_.get(index);  } else {
-          return BeyondMcoinProductListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> 
-           getBeyondMcoinProductListOrBuilderList() {
-        if (BeyondMcoinProductListBuilder_ != null) {
-          return BeyondMcoinProductListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(BeyondMcoinProductList_);
-        }
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder addBeyondMcoinProductListBuilder() {
-        return internalGetBeyondMcoinProductListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder addBeyondMcoinProductListBuilder(
-          int index) {
-        return internalGetBeyondMcoinProductListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 10;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder> 
-           getBeyondMcoinProductListBuilderList() {
-        return internalGetBeyondMcoinProductListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> 
-          internalGetBeyondMcoinProductListFieldBuilder() {
-        if (BeyondMcoinProductListBuilder_ == null) {
-          BeyondMcoinProductListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder>(
-                  BeyondMcoinProductList_,
-                  ((bitField0_ & 0x00000010) != 0),
-                  getParentForChildren(),
-                  isClean());
-          BeyondMcoinProductList_ = null;
-        }
-        return BeyondMcoinProductListBuilder_;
-      }
-
-      private java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
-        java.util.Collections.emptyList();
-      private void ensureGoodsListIsMutable() {
-        if (!((bitField0_ & 0x00000020) != 0)) {
-          goodsList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods>(goodsList_);
-          bitField0_ |= 0x00000020;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> goodsListBuilder_;
-
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> getGoodsListList() {
-        if (goodsListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(goodsList_);
-        } else {
-          return goodsListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public int getGoodsListCount() {
-        if (goodsListBuilder_ == null) {
-          return goodsList_.size();
-        } else {
-          return goodsListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoodsList(int index) {
-        if (goodsListBuilder_ == null) {
-          return goodsList_.get(index);
-        } else {
-          return goodsListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public Builder setGoodsList(
-          int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
-        if (goodsListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureGoodsListIsMutable();
-          goodsList_.set(index, value);
-          onChanged();
-        } else {
-          goodsListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public Builder setGoodsList(
-          int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
-        if (goodsListBuilder_ == null) {
-          ensureGoodsListIsMutable();
-          goodsList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          goodsListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public Builder addGoodsList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
-        if (goodsListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureGoodsListIsMutable();
-          goodsList_.add(value);
-          onChanged();
-        } else {
-          goodsListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public Builder addGoodsList(
-          int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
-        if (goodsListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureGoodsListIsMutable();
-          goodsList_.add(index, value);
-          onChanged();
-        } else {
-          goodsListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public Builder addGoodsList(
-          emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
-        if (goodsListBuilder_ == null) {
-          ensureGoodsListIsMutable();
-          goodsList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          goodsListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public Builder addGoodsList(
-          int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
-        if (goodsListBuilder_ == null) {
-          ensureGoodsListIsMutable();
-          goodsList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          goodsListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public Builder addAllGoodsList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> values) {
-        if (goodsListBuilder_ == null) {
-          ensureGoodsListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, goodsList_);
-          onChanged();
-        } else {
-          goodsListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public Builder clearGoodsList() {
-        if (goodsListBuilder_ == null) {
-          goodsList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000020);
-          onChanged();
-        } else {
-          goodsListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public Builder removeGoodsList(int index) {
-        if (goodsListBuilder_ == null) {
-          ensureGoodsListIsMutable();
-          goodsList_.remove(index);
-          onChanged();
-        } else {
-          goodsListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder getGoodsListBuilder(
-          int index) {
-        return internalGetGoodsListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsListOrBuilder(
-          int index) {
-        if (goodsListBuilder_ == null) {
-          return goodsList_.get(index);  } else {
-          return goodsListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
-           getGoodsListOrBuilderList() {
-        if (goodsListBuilder_ != null) {
-          return goodsListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(goodsList_);
-        }
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder addGoodsListBuilder() {
-        return internalGetGoodsListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder addGoodsListBuilder(
-          int index) {
-        return internalGetGoodsListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .ShopGoods goods_list = 4;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder> 
-           getGoodsListBuilderList() {
-        return internalGetGoodsListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
-          internalGetGoodsListFieldBuilder() {
-        if (goodsListBuilder_ == null) {
-          goodsListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder>(
-                  goodsList_,
-                  ((bitField0_ & 0x00000020) != 0),
-                  getParentForChildren(),
-                  isClean());
-          goodsList_ = null;
-        }
-        return goodsListBuilder_;
-      }
-
-      private int hogdkcckgap_ ;
-      /**
-       * <code>uint32 hogdkcckgap = 20002;</code>
-       * @return The hogdkcckgap.
-       */
-      @java.lang.Override
-      public int getHogdkcckgap() {
-        return hogdkcckgap_;
-      }
-      /**
-       * <code>uint32 hogdkcckgap = 20002;</code>
-       * @param value The hogdkcckgap to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHogdkcckgap(int value) {
-
-        hogdkcckgap_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 hogdkcckgap = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHogdkcckgap() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        hogdkcckgap_ = 0;
+      public Builder clearNextRefreshTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        nextRefreshTime_ = 0;
         onChanged();
         return this;
       }
 
       private int cityId_ ;
       /**
-       * <code>uint32 city_id = 5;</code>
+       * <code>uint32 city_id = 4;</code>
        * @return The cityId.
        */
       @java.lang.Override
@@ -2262,23 +1611,23 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return cityId_;
       }
       /**
-       * <code>uint32 city_id = 5;</code>
+       * <code>uint32 city_id = 4;</code>
        * @param value The cityId to set.
        * @return This builder for chaining.
        */
       public Builder setCityId(int value) {
 
         cityId_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 city_id = 5;</code>
+       * <code>uint32 city_id = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearCityId() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000004);
         cityId_ = 0;
         onChanged();
         return this;
@@ -2287,9 +1636,9 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       private java.util.List<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> concertProductList_ =
         java.util.Collections.emptyList();
       private void ensureConcertProductListIsMutable() {
-        if (!((bitField0_ & 0x00000100) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           concertProductList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct>(concertProductList_);
-          bitField0_ |= 0x00000100;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -2297,7 +1646,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct, emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.Builder, emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProductOrBuilder> concertProductListBuilder_;
 
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> getConcertProductListList() {
         if (concertProductListBuilder_ == null) {
@@ -2307,7 +1656,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public int getConcertProductListCount() {
         if (concertProductListBuilder_ == null) {
@@ -2317,7 +1666,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct getConcertProductList(int index) {
         if (concertProductListBuilder_ == null) {
@@ -2327,7 +1676,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public Builder setConcertProductList(
           int index, emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct value) {
@@ -2342,7 +1691,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public Builder setConcertProductList(
           int index, emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.Builder builderForValue) {
@@ -2356,7 +1705,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public Builder addConcertProductList(emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct value) {
         if (concertProductListBuilder_ == null) {
@@ -2370,7 +1719,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public Builder addConcertProductList(
           int index, emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct value) {
@@ -2385,7 +1734,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public Builder addConcertProductList(
           emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.Builder builderForValue) {
@@ -2399,7 +1748,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public Builder addConcertProductList(
           int index, emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.Builder builderForValue) {
@@ -2413,7 +1762,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public Builder addAllConcertProductList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct> values) {
@@ -2428,12 +1777,12 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public Builder clearConcertProductList() {
         if (concertProductListBuilder_ == null) {
           concertProductList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000100);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           concertProductListBuilder_.clear();
@@ -2441,7 +1790,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public Builder removeConcertProductList(int index) {
         if (concertProductListBuilder_ == null) {
@@ -2454,14 +1803,14 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.Builder getConcertProductListBuilder(
           int index) {
         return internalGetConcertProductListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProductOrBuilder getConcertProductListOrBuilder(
           int index) {
@@ -2471,7 +1820,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProductOrBuilder> 
            getConcertProductListOrBuilderList() {
@@ -2482,14 +1831,14 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.Builder addConcertProductListBuilder() {
         return internalGetConcertProductListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.Builder addConcertProductListBuilder(
           int index) {
@@ -2497,7 +1846,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShopConcertProduct concert_product_list = 12;</code>
+       * <code>repeated .ShopConcertProduct concert_product_list = 5;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.Builder> 
            getConcertProductListBuilderList() {
@@ -2510,7 +1859,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           concertProductListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct, emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProduct.Builder, emu.grasscutter.net.proto.ShopConcertProductOuterClass.ShopConcertProductOrBuilder>(
                   concertProductList_,
-                  ((bitField0_ & 0x00000100) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           concertProductList_ = null;
@@ -2518,12 +1867,695 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return concertProductListBuilder_;
       }
 
+      private int cityReputationLevel_ ;
+      /**
+       * <code>uint32 city_reputation_level = 7;</code>
+       * @return The cityReputationLevel.
+       */
+      @java.lang.Override
+      public int getCityReputationLevel() {
+        return cityReputationLevel_;
+      }
+      /**
+       * <code>uint32 city_reputation_level = 7;</code>
+       * @param value The cityReputationLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityReputationLevel(int value) {
+
+        cityReputationLevel_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 city_reputation_level = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCityReputationLevel() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        cityReputationLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int cityReputationDiscountLevel_ ;
+      /**
+       * <code>uint32 city_reputation_discount_level = 8;</code>
+       * @return The cityReputationDiscountLevel.
+       */
+      @java.lang.Override
+      public int getCityReputationDiscountLevel() {
+        return cityReputationDiscountLevel_;
+      }
+      /**
+       * <code>uint32 city_reputation_discount_level = 8;</code>
+       * @param value The cityReputationDiscountLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCityReputationDiscountLevel(int value) {
+
+        cityReputationDiscountLevel_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 city_reputation_discount_level = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCityReputationDiscountLevel() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        cityReputationDiscountLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int shopType_ ;
+      /**
+       * <code>uint32 shop_type = 10;</code>
+       * @return The shopType.
+       */
+      @java.lang.Override
+      public int getShopType() {
+        return shopType_;
+      }
+      /**
+       * <code>uint32 shop_type = 10;</code>
+       * @param value The shopType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setShopType(int value) {
+
+        shopType_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 shop_type = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearShopType() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        shopType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> goodsList_ =
+        java.util.Collections.emptyList();
+      private void ensureGoodsListIsMutable() {
+        if (!((bitField0_ & 0x00000080) != 0)) {
+          goodsList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods>(goodsList_);
+          bitField0_ |= 0x00000080;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> goodsListBuilder_;
+
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> getGoodsListList() {
+        if (goodsListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(goodsList_);
+        } else {
+          return goodsListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public int getGoodsListCount() {
+        if (goodsListBuilder_ == null) {
+          return goodsList_.size();
+        } else {
+          return goodsListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods getGoodsList(int index) {
+        if (goodsListBuilder_ == null) {
+          return goodsList_.get(index);
+        } else {
+          return goodsListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public Builder setGoodsList(
+          int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
+        if (goodsListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureGoodsListIsMutable();
+          goodsList_.set(index, value);
+          onChanged();
+        } else {
+          goodsListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public Builder setGoodsList(
+          int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
+        if (goodsListBuilder_ == null) {
+          ensureGoodsListIsMutable();
+          goodsList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          goodsListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public Builder addGoodsList(emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
+        if (goodsListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureGoodsListIsMutable();
+          goodsList_.add(value);
+          onChanged();
+        } else {
+          goodsListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public Builder addGoodsList(
+          int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods value) {
+        if (goodsListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureGoodsListIsMutable();
+          goodsList_.add(index, value);
+          onChanged();
+        } else {
+          goodsListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public Builder addGoodsList(
+          emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
+        if (goodsListBuilder_ == null) {
+          ensureGoodsListIsMutable();
+          goodsList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          goodsListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public Builder addGoodsList(
+          int index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder builderForValue) {
+        if (goodsListBuilder_ == null) {
+          ensureGoodsListIsMutable();
+          goodsList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          goodsListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public Builder addAllGoodsList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods> values) {
+        if (goodsListBuilder_ == null) {
+          ensureGoodsListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, goodsList_);
+          onChanged();
+        } else {
+          goodsListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public Builder clearGoodsList() {
+        if (goodsListBuilder_ == null) {
+          goodsList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000080);
+          onChanged();
+        } else {
+          goodsListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public Builder removeGoodsList(int index) {
+        if (goodsListBuilder_ == null) {
+          ensureGoodsListIsMutable();
+          goodsList_.remove(index);
+          onChanged();
+        } else {
+          goodsListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder getGoodsListBuilder(
+          int index) {
+        return internalGetGoodsListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder getGoodsListOrBuilder(
+          int index) {
+        if (goodsListBuilder_ == null) {
+          return goodsList_.get(index);  } else {
+          return goodsListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
+           getGoodsListOrBuilderList() {
+        if (goodsListBuilder_ != null) {
+          return goodsListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(goodsList_);
+        }
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder addGoodsListBuilder() {
+        return internalGetGoodsListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder addGoodsListBuilder(
+          int index) {
+        return internalGetGoodsListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .ShopGoods goods_list = 11;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder> 
+           getGoodsListBuilderList() {
+        return internalGetGoodsListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder> 
+          internalGetGoodsListFieldBuilder() {
+        if (goodsListBuilder_ == null) {
+          goodsListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoods.Builder, emu.grasscutter.net.proto.ShopGoodsOuterClass.ShopGoodsOrBuilder>(
+                  goodsList_,
+                  ((bitField0_ & 0x00000080) != 0),
+                  getParentForChildren(),
+                  isClean());
+          goodsList_ = null;
+        }
+        return goodsListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> BeyondMcoinProductList_ =
+        java.util.Collections.emptyList();
+      private void ensureBeyondMcoinProductListIsMutable() {
+        if (!((bitField0_ & 0x00000100) != 0)) {
+          BeyondMcoinProductList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct>(BeyondMcoinProductList_);
+          bitField0_ |= 0x00000100;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> BeyondMcoinProductListBuilder_;
+
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> getBeyondMcoinProductListList() {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(BeyondMcoinProductList_);
+        } else {
+          return BeyondMcoinProductListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public int getBeyondMcoinProductListCount() {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          return BeyondMcoinProductList_.size();
+        } else {
+          return BeyondMcoinProductListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct getBeyondMcoinProductList(int index) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          return BeyondMcoinProductList_.get(index);
+        } else {
+          return BeyondMcoinProductListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public Builder setBeyondMcoinProductList(
+          int index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct value) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureBeyondMcoinProductListIsMutable();
+          BeyondMcoinProductList_.set(index, value);
+          onChanged();
+        } else {
+          BeyondMcoinProductListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public Builder setBeyondMcoinProductList(
+          int index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder builderForValue) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          ensureBeyondMcoinProductListIsMutable();
+          BeyondMcoinProductList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          BeyondMcoinProductListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public Builder addBeyondMcoinProductList(emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct value) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureBeyondMcoinProductListIsMutable();
+          BeyondMcoinProductList_.add(value);
+          onChanged();
+        } else {
+          BeyondMcoinProductListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public Builder addBeyondMcoinProductList(
+          int index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct value) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureBeyondMcoinProductListIsMutable();
+          BeyondMcoinProductList_.add(index, value);
+          onChanged();
+        } else {
+          BeyondMcoinProductListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public Builder addBeyondMcoinProductList(
+          emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder builderForValue) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          ensureBeyondMcoinProductListIsMutable();
+          BeyondMcoinProductList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          BeyondMcoinProductListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public Builder addBeyondMcoinProductList(
+          int index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder builderForValue) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          ensureBeyondMcoinProductListIsMutable();
+          BeyondMcoinProductList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          BeyondMcoinProductListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public Builder addAllBeyondMcoinProductList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct> values) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          ensureBeyondMcoinProductListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, BeyondMcoinProductList_);
+          onChanged();
+        } else {
+          BeyondMcoinProductListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public Builder clearBeyondMcoinProductList() {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          BeyondMcoinProductList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000100);
+          onChanged();
+        } else {
+          BeyondMcoinProductListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public Builder removeBeyondMcoinProductList(int index) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          ensureBeyondMcoinProductListIsMutable();
+          BeyondMcoinProductList_.remove(index);
+          onChanged();
+        } else {
+          BeyondMcoinProductListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder getBeyondMcoinProductListBuilder(
+          int index) {
+        return internalGetBeyondMcoinProductListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder getBeyondMcoinProductListOrBuilder(
+          int index) {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          return BeyondMcoinProductList_.get(index);  } else {
+          return BeyondMcoinProductListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> 
+           getBeyondMcoinProductListOrBuilderList() {
+        if (BeyondMcoinProductListBuilder_ != null) {
+          return BeyondMcoinProductListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(BeyondMcoinProductList_);
+        }
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder addBeyondMcoinProductListBuilder() {
+        return internalGetBeyondMcoinProductListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder addBeyondMcoinProductListBuilder(
+          int index) {
+        return internalGetBeyondMcoinProductListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._ShopBeyondMcoinProduct _beyond_mcoin_product_list = 12;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder> 
+           getBeyondMcoinProductListBuilderList() {
+        return internalGetBeyondMcoinProductListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder> 
+          internalGetBeyondMcoinProductListFieldBuilder() {
+        if (BeyondMcoinProductListBuilder_ == null) {
+          BeyondMcoinProductListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProduct.Builder, emu.grasscutter.net.proto.ShopBeyondMcoinProduct._ShopBeyondMcoinProductOrBuilder>(
+                  BeyondMcoinProductList_,
+                  ((bitField0_ & 0x00000100) != 0),
+                  getParentForChildren(),
+                  isClean());
+          BeyondMcoinProductList_ = null;
+        }
+        return BeyondMcoinProductListBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI hAFGMEEEMMP_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI, emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.Builder, emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGIOrBuilder> hAFGMEEEMMPBuilder_;
+      /**
+       * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+       * @return Whether the hAFGMEEEMMP field is set.
+       */
+      public boolean hasHAFGMEEEMMP() {
+        return ((bitField0_ & 0x00000200) != 0);
+      }
+      /**
+       * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+       * @return The hAFGMEEEMMP.
+       */
+      public emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI getHAFGMEEEMMP() {
+        if (hAFGMEEEMMPBuilder_ == null) {
+          return hAFGMEEEMMP_ == null ? emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.getDefaultInstance() : hAFGMEEEMMP_;
+        } else {
+          return hAFGMEEEMMPBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+       */
+      public Builder setHAFGMEEEMMP(emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI value) {
+        if (hAFGMEEEMMPBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          hAFGMEEEMMP_ = value;
+        } else {
+          hAFGMEEEMMPBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+       */
+      public Builder setHAFGMEEEMMP(
+          emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.Builder builderForValue) {
+        if (hAFGMEEEMMPBuilder_ == null) {
+          hAFGMEEEMMP_ = builderForValue.build();
+        } else {
+          hAFGMEEEMMPBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+       */
+      public Builder mergeHAFGMEEEMMP(emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI value) {
+        if (hAFGMEEEMMPBuilder_ == null) {
+          if (((bitField0_ & 0x00000200) != 0) &&
+            hAFGMEEEMMP_ != null &&
+            hAFGMEEEMMP_ != emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.getDefaultInstance()) {
+            getHAFGMEEEMMPBuilder().mergeFrom(value);
+          } else {
+            hAFGMEEEMMP_ = value;
+          }
+        } else {
+          hAFGMEEEMMPBuilder_.mergeFrom(value);
+        }
+        if (hAFGMEEEMMP_ != null) {
+          bitField0_ |= 0x00000200;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+       */
+      public Builder clearHAFGMEEEMMP() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        hAFGMEEEMMP_ = null;
+        if (hAFGMEEEMMPBuilder_ != null) {
+          hAFGMEEEMMPBuilder_.dispose();
+          hAFGMEEEMMPBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+       */
+      public emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.Builder getHAFGMEEEMMPBuilder() {
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return internalGetHAFGMEEEMMPFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+       */
+      public emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGIOrBuilder getHAFGMEEEMMPOrBuilder() {
+        if (hAFGMEEEMMPBuilder_ != null) {
+          return hAFGMEEEMMPBuilder_.getMessageOrBuilder();
+        } else {
+          return hAFGMEEEMMP_ == null ?
+              emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.getDefaultInstance() : hAFGMEEEMMP_;
+        }
+      }
+      /**
+       * <code>.GFNHONKFMGI HAFGMEEEMMP = 13;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI, emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.Builder, emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGIOrBuilder> 
+          internalGetHAFGMEEEMMPFieldBuilder() {
+        if (hAFGMEEEMMPBuilder_ == null) {
+          hAFGMEEEMMPBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI, emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGI.Builder, emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.GFNHONKFMGIOrBuilder>(
+                  getHAFGMEEEMMP(),
+                  getParentForChildren(),
+                  isClean());
+          hAFGMEEEMMP_ = null;
+        }
+        return hAFGMEEEMMPBuilder_;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> mcoinProductList_ =
         java.util.Collections.emptyList();
       private void ensureMcoinProductListIsMutable() {
-        if (!((bitField0_ & 0x00000200) != 0)) {
+        if (!((bitField0_ & 0x00000400) != 0)) {
           mcoinProductList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct>(mcoinProductList_);
-          bitField0_ |= 0x00000200;
+          bitField0_ |= 0x00000400;
          }
       }
 
@@ -2531,7 +2563,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProductOrBuilder> mcoinProductListBuilder_;
 
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> getMcoinProductListList() {
         if (mcoinProductListBuilder_ == null) {
@@ -2541,7 +2573,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public int getMcoinProductListCount() {
         if (mcoinProductListBuilder_ == null) {
@@ -2551,7 +2583,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct getMcoinProductList(int index) {
         if (mcoinProductListBuilder_ == null) {
@@ -2561,7 +2593,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public Builder setMcoinProductList(
           int index, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct value) {
@@ -2576,7 +2608,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public Builder setMcoinProductList(
           int index, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder builderForValue) {
@@ -2590,7 +2622,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public Builder addMcoinProductList(emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct value) {
         if (mcoinProductListBuilder_ == null) {
@@ -2604,7 +2636,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public Builder addMcoinProductList(
           int index, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct value) {
@@ -2619,7 +2651,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public Builder addMcoinProductList(
           emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder builderForValue) {
@@ -2633,7 +2665,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public Builder addMcoinProductList(
           int index, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder builderForValue) {
@@ -2647,7 +2679,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public Builder addAllMcoinProductList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct> values) {
@@ -2662,12 +2694,12 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public Builder clearMcoinProductList() {
         if (mcoinProductListBuilder_ == null) {
           mcoinProductList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000200);
+          bitField0_ = (bitField0_ & ~0x00000400);
           onChanged();
         } else {
           mcoinProductListBuilder_.clear();
@@ -2675,7 +2707,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public Builder removeMcoinProductList(int index) {
         if (mcoinProductListBuilder_ == null) {
@@ -2688,14 +2720,14 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         return this;
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder getMcoinProductListBuilder(
           int index) {
         return internalGetMcoinProductListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProductOrBuilder getMcoinProductListOrBuilder(
           int index) {
@@ -2705,7 +2737,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProductOrBuilder> 
            getMcoinProductListOrBuilderList() {
@@ -2716,14 +2748,14 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
         }
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder addMcoinProductListBuilder() {
         return internalGetMcoinProductListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder addMcoinProductListBuilder(
           int index) {
@@ -2731,7 +2763,7 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
             index, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.getDefaultInstance());
       }
       /**
-       * <code>repeated .ShopMcoinProduct mcoin_product_list = 7;</code>
+       * <code>repeated .ShopMcoinProduct mcoin_product_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder> 
            getMcoinProductListBuilderList() {
@@ -2744,44 +2776,12 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
           mcoinProductListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProduct.Builder, emu.grasscutter.net.proto.ShopMcoinProductOuterClass.ShopMcoinProductOrBuilder>(
                   mcoinProductList_,
-                  ((bitField0_ & 0x00000200) != 0),
+                  ((bitField0_ & 0x00000400) != 0),
                   getParentForChildren(),
                   isClean());
           mcoinProductList_ = null;
         }
         return mcoinProductListBuilder_;
-      }
-
-      private int shopType_ ;
-      /**
-       * <code>uint32 shop_type = 15;</code>
-       * @return The shopType.
-       */
-      @java.lang.Override
-      public int getShopType() {
-        return shopType_;
-      }
-      /**
-       * <code>uint32 shop_type = 15;</code>
-       * @param value The shopType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setShopType(int value) {
-
-        shopType_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 shop_type = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearShopType() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        shopType_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:Shop)
@@ -2849,27 +2849,27 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\nShop.proto\032\021OLFKDMCHEDP.proto\032\025ShopCar" +
+      "\n\nShop.proto\032\021GFNHONKFMGI.proto\032\025ShopCar" +
       "dProduct.proto\032\030ShopConcertProduct.proto" +
       "\032\017ShopGoods.proto\032\026ShopMcoinProduct.prot" +
-      "o\032\035_ShopBeyondMcoinProduct.proto\"\215\003\n\004Sho" +
-      "p\022\031\n\021next_refresh_time\030\010 \001(\r\022!\n\013FAEEGIJK" +
-      "FJP\030\006 \001(\0132\014.OLFKDMCHEDP\022+\n\021card_product_" +
-      "list\030\r \003(\0132\020.ShopCardProduct\022\037\n\025city_rep" +
-      "utation_level\030\241\234\001 \001(\r\022<\n\032_beyond_mcoin_p" +
-      "roduct_list\030\n \003(\0132\030._ShopBeyondMcoinProd" +
-      "uct\022\036\n\ngoods_list\030\004 \003(\0132\n.ShopGoods\022\025\n\013h" +
-      "ogdkcckgap\030\242\234\001 \001(\r\022\017\n\007city_id\030\005 \001(\r\0221\n\024c" +
-      "oncert_product_list\030\014 \003(\0132\023.ShopConcertP" +
-      "roduct\022-\n\022mcoin_product_list\030\007 \003(\0132\021.Sho" +
-      "pMcoinProduct\022\021\n\tshop_type\030\017 \001(\rB+\n\031emu." +
-      "grasscutter.net.protoB\016ShopOuterClassb\006p" +
-      "roto3"
+      "o\032\035_ShopBeyondMcoinProduct.proto\"\234\003\n\004Sho" +
+      "p\022+\n\021card_product_list\030\002 \003(\0132\020.ShopCardP" +
+      "roduct\022\031\n\021next_refresh_time\030\003 \001(\r\022\017\n\007cit" +
+      "y_id\030\004 \001(\r\0221\n\024concert_product_list\030\005 \003(\013" +
+      "2\023.ShopConcertProduct\022\035\n\025city_reputation" +
+      "_level\030\007 \001(\r\022&\n\036city_reputation_discount" +
+      "_level\030\010 \001(\r\022\021\n\tshop_type\030\n \001(\r\022\036\n\ngoods" +
+      "_list\030\013 \003(\0132\n.ShopGoods\022<\n\032_beyond_mcoin" +
+      "_product_list\030\014 \003(\0132\030._ShopBeyondMcoinPr" +
+      "oduct\022!\n\013HAFGMEEEMMP\030\r \001(\0132\014.GFNHONKFMGI" +
+      "\022-\n\022mcoin_product_list\030\016 \003(\0132\021.ShopMcoin" +
+      "ProductB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ShopCardProductOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ShopConcertProductOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.ShopGoodsOuterClass.getDescriptor(),
@@ -2881,9 +2881,9 @@ public final class ShopOuterClass extends com.google.protobuf.GeneratedFile {
     internal_static_Shop_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Shop_descriptor,
-        new java.lang.String[] { "NextRefreshTime", "FAEEGIJKFJP", "CardProductList", "CityReputationLevel", "BeyondMcoinProductList", "GoodsList", "Hogdkcckgap", "CityId", "ConcertProductList", "McoinProductList", "ShopType", });
+        new java.lang.String[] { "CardProductList", "NextRefreshTime", "CityId", "ConcertProductList", "CityReputationLevel", "CityReputationDiscountLevel", "ShopType", "GoodsList", "BeyondMcoinProductList", "HAFGMEEEMMP", "McoinProductList", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.OLFKDMCHEDPOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.GFNHONKFMGIOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ShopCardProductOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ShopConcertProductOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ShopGoodsOuterClass.getDescriptor();

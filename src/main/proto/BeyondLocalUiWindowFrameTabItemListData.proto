@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalUiWindowFrameTabItemData.proto";
+
+message BeyondLocalUiWindowFrameTabItemListData {
+  repeated BeyondLocalUiWindowFrameTabItemData item_list = 501;
+  int32 BHPKJNOIOKI = 502;
+}

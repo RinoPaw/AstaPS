@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "UgcType.proto";
+
+// CmdId: 27094
+message SetUgcMusicOptionReq {
+  UgcType ugc_type = 1;
+  bool _is_allow_import = 7;
+}

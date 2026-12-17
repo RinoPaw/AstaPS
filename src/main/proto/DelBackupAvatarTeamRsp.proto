@@ -2,9 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "Retcode.proto";
-
+// CmdId: 27149
 message DelBackupAvatarTeamRsp {
-  uint32 backup_avatar_team_id = 2;
-  int32 retcode = 14;
+  int32 retcode = 1;
+  uint32 backup_avatar_team_id = 7;
 }

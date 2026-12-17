@@ -31,34 +31,34 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.Uint32Pair pos = 8;</code>
+     * <code>.Uint32Pair pos = 1;</code>
      * @return Whether the pos field is set.
      */
     boolean hasPos();
     /**
-     * <code>.Uint32Pair pos = 8;</code>
+     * <code>.Uint32Pair pos = 1;</code>
      * @return The pos.
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getPos();
     /**
-     * <code>.Uint32Pair pos = 8;</code>
+     * <code>.Uint32Pair pos = 1;</code>
      */
     emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getPosOrBuilder();
 
     /**
-     * <code>uint32 item_id = 7;</code>
+     * <code>uint32 item_id = 5;</code>
      * @return The itemId.
      */
     int getItemId();
 
     /**
-     * <code>uint32 entity_id = 10;</code>
+     * <code>uint32 entity_id = 12;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 rot = 1;</code>
+     * <code>uint32 rot = 14;</code>
      * @return The rot.
      */
     int getRot();
@@ -106,10 +106,10 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
     }
 
     private int bitField0_;
-    public static final int POS_FIELD_NUMBER = 8;
+    public static final int POS_FIELD_NUMBER = 1;
     private emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair pos_;
     /**
-     * <code>.Uint32Pair pos = 8;</code>
+     * <code>.Uint32Pair pos = 1;</code>
      * @return Whether the pos field is set.
      */
     @java.lang.Override
@@ -117,7 +117,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.Uint32Pair pos = 8;</code>
+     * <code>.Uint32Pair pos = 1;</code>
      * @return The pos.
      */
     @java.lang.Override
@@ -125,17 +125,17 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
       return pos_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : pos_;
     }
     /**
-     * <code>.Uint32Pair pos = 8;</code>
+     * <code>.Uint32Pair pos = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.getDefaultInstance() : pos_;
     }
 
-    public static final int ITEM_ID_FIELD_NUMBER = 7;
+    public static final int ITEM_ID_FIELD_NUMBER = 5;
     private int itemId_ = 0;
     /**
-     * <code>uint32 item_id = 7;</code>
+     * <code>uint32 item_id = 5;</code>
      * @return The itemId.
      */
     @java.lang.Override
@@ -143,10 +143,10 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
       return itemId_;
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 10;
+    public static final int ENTITY_ID_FIELD_NUMBER = 12;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 10;</code>
+     * <code>uint32 entity_id = 12;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -154,10 +154,10 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
       return entityId_;
     }
 
-    public static final int ROT_FIELD_NUMBER = 1;
+    public static final int ROT_FIELD_NUMBER = 14;
     private int rot_ = 0;
     /**
-     * <code>uint32 rot = 1;</code>
+     * <code>uint32 rot = 14;</code>
      * @return The rot.
      */
     @java.lang.Override
@@ -179,37 +179,37 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (rot_ != 0) {
-        output.writeUInt32(1, rot_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(1, getPos());
       }
       if (itemId_ != 0) {
-        output.writeUInt32(7, itemId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(8, getPos());
+        output.writeUInt32(5, itemId_);
       }
       if (entityId_ != 0) {
-        output.writeUInt32(10, entityId_);
+        output.writeUInt32(12, entityId_);
+      }
+      if (rot_ != 0) {
+        output.writeUInt32(14, rot_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (rot_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, rot_);
+          .computeMessageSize(1, getPos());
       }
       if (itemId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, itemId_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(8, getPos());
+          .computeUInt32Size(5, itemId_);
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, entityId_);
+          .computeUInt32Size(12, entityId_);
+      }
+      if (rot_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, rot_);
       }
       return size;
     }
@@ -512,28 +512,28 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 8: {
-                rot_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 8
-              case 56: {
-                itemId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 56
-              case 66: {
+              case 10: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 66
-              case 80: {
+              } // case 10
+              case 40: {
+                itemId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
+              case 96: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
+              } // case 96
+              case 112: {
+                rot_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -555,14 +555,14 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> posBuilder_;
       /**
-       * <code>.Uint32Pair pos = 8;</code>
+       * <code>.Uint32Pair pos = 1;</code>
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.Uint32Pair pos = 8;</code>
+       * <code>.Uint32Pair pos = 1;</code>
        * @return The pos.
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair getPos() {
@@ -573,7 +573,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.Uint32Pair pos = 8;</code>
+       * <code>.Uint32Pair pos = 1;</code>
        */
       public Builder setPos(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (posBuilder_ == null) {
@@ -587,7 +587,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Uint32Pair pos = 8;</code>
+       * <code>.Uint32Pair pos = 1;</code>
        */
       public Builder setPos(
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder builderForValue) {
@@ -601,7 +601,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Uint32Pair pos = 8;</code>
+       * <code>.Uint32Pair pos = 1;</code>
        */
       public Builder mergePos(emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair value) {
         if (posBuilder_ == null) {
@@ -622,7 +622,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Uint32Pair pos = 8;</code>
+       * <code>.Uint32Pair pos = 1;</code>
        */
       public Builder clearPos() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -635,7 +635,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>.Uint32Pair pos = 8;</code>
+       * <code>.Uint32Pair pos = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder getPosBuilder() {
         bitField0_ |= 0x00000001;
@@ -643,7 +643,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>.Uint32Pair pos = 8;</code>
+       * <code>.Uint32Pair pos = 1;</code>
        */
       public emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder getPosOrBuilder() {
         if (posBuilder_ != null) {
@@ -654,7 +654,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         }
       }
       /**
-       * <code>.Uint32Pair pos = 8;</code>
+       * <code>.Uint32Pair pos = 1;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32Pair.Builder, emu.grasscutter.net.proto.Uint32PairOuterClass.Uint32PairOrBuilder> 
@@ -672,7 +672,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
 
       private int itemId_ ;
       /**
-       * <code>uint32 item_id = 7;</code>
+       * <code>uint32 item_id = 5;</code>
        * @return The itemId.
        */
       @java.lang.Override
@@ -680,7 +680,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return itemId_;
       }
       /**
-       * <code>uint32 item_id = 7;</code>
+       * <code>uint32 item_id = 5;</code>
        * @param value The itemId to set.
        * @return This builder for chaining.
        */
@@ -692,7 +692,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 item_id = 7;</code>
+       * <code>uint32 item_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearItemId() {
@@ -704,7 +704,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>uint32 entity_id = 12;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -712,7 +712,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>uint32 entity_id = 12;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -724,7 +724,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>uint32 entity_id = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -736,7 +736,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
 
       private int rot_ ;
       /**
-       * <code>uint32 rot = 1;</code>
+       * <code>uint32 rot = 14;</code>
        * @return The rot.
        */
       @java.lang.Override
@@ -744,7 +744,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return rot_;
       }
       /**
-       * <code>uint32 rot = 1;</code>
+       * <code>uint32 rot = 14;</code>
        * @param value The rot to set.
        * @return This builder for chaining.
        */
@@ -756,7 +756,7 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 rot = 1;</code>
+       * <code>uint32 rot = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearRot() {
@@ -832,9 +832,9 @@ public final class AquariumDivingItem extends com.google.protobuf.GeneratedFile 
   static {
     java.lang.String[] descriptorData = {
       "\n\031_AquariumDivingItem.proto\032\020Uint32Pair." +
-      "proto\"`\n\023_AquariumDivingItem\022\030\n\003pos\030\010 \001(" +
-      "\0132\013.Uint32Pair\022\017\n\007item_id\030\007 \001(\r\022\021\n\tentit" +
-      "y_id\030\n \001(\r\022\013\n\003rot\030\001 \001(\rB\033\n\031emu.grasscutt" +
+      "proto\"`\n\023_AquariumDivingItem\022\030\n\003pos\030\001 \001(" +
+      "\0132\013.Uint32Pair\022\017\n\007item_id\030\005 \001(\r\022\021\n\tentit" +
+      "y_id\030\014 \001(\r\022\013\n\003rot\030\016 \001(\rB\033\n\031emu.grasscutt" +
       "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

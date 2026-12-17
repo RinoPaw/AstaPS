@@ -97,8 +97,8 @@ public final class BargainRecord {
         return BargainSnapshot.newBuilder()
                 .setBargainId(this.getBargainId())
                 .setCurMood(this.getCurrentMood())
-                .setPGNJBNJCBLP(this.getExpectedPrice())
-                .setFLCAIJFGLNP(this.getLowestPrice())
+                .setExpectedPrice(this.getExpectedPrice())
+                .setLowestPrice(this.getLowestPrice())
                 .build();
     }
 }

@@ -1,9 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-import "MMMHJIEENHA.proto";
-
-message BNLFGDGHCJH {
-  repeated MMMHJIEENHA BGAALOOHLKC = 8;
-}

@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "ItemParam.proto";
 
 message GachaTransferItem {
-  ItemParam item = 10;
-  bool is_transfer_item_new = 15;
+  ItemParam item = 4;
+  bool is_transfer_item_new = 5;
 }

@@ -31,40 +31,40 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 word_id = 11;</code>
-     * @return The wordId.
+     * <code>bool DFFKOPOLLFG = 4;</code>
+     * @return The dFFKOPOLLFG.
      */
-    int getWordId();
+    boolean getDFFKOPOLLFG();
 
     /**
-     * <code>uint32 unlock_by_word_id = 2;</code>
+     * <code>uint32 unlock_by_word_id = 6;</code>
      * @return The unlockByWordId.
      */
     int getUnlockByWordId();
 
     /**
-     * <code>uint32 associate_word_id = 12;</code>
+     * <code>uint32 word_id = 7;</code>
+     * @return The wordId.
+     */
+    int getWordId();
+
+    /**
+     * <code>bool JLIHLGGIAFG = 11;</code>
+     * @return The jLIHLGGIAFG.
+     */
+    boolean getJLIHLGGIAFG();
+
+    /**
+     * <code>bool GFHJCKDIBEG = 12;</code>
+     * @return The gFHJCKDIBEG.
+     */
+    boolean getGFHJCKDIBEG();
+
+    /**
+     * <code>uint32 associate_word_id = 15;</code>
      * @return The associateWordId.
      */
     int getAssociateWordId();
-
-    /**
-     * <code>bool is_interpret = 20000;</code>
-     * @return The isInterpret.
-     */
-    boolean getIsInterpret();
-
-    /**
-     * <code>bool is_submit = 20001;</code>
-     * @return The isSubmit.
-     */
-    boolean getIsSubmit();
-
-    /**
-     * <code>bool is_associate = 20002;</code>
-     * @return The isAssociate.
-     */
-    boolean getIsAssociate();
   }
   /**
    * Protobuf type {@code InfernceWordInfo}
@@ -108,21 +108,21 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.class, emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.Builder.class);
     }
 
-    public static final int WORD_ID_FIELD_NUMBER = 11;
-    private int wordId_ = 0;
+    public static final int DFFKOPOLLFG_FIELD_NUMBER = 4;
+    private boolean dFFKOPOLLFG_ = false;
     /**
-     * <code>uint32 word_id = 11;</code>
-     * @return The wordId.
+     * <code>bool DFFKOPOLLFG = 4;</code>
+     * @return The dFFKOPOLLFG.
      */
     @java.lang.Override
-    public int getWordId() {
-      return wordId_;
+    public boolean getDFFKOPOLLFG() {
+      return dFFKOPOLLFG_;
     }
 
-    public static final int UNLOCK_BY_WORD_ID_FIELD_NUMBER = 2;
+    public static final int UNLOCK_BY_WORD_ID_FIELD_NUMBER = 6;
     private int unlockByWordId_ = 0;
     /**
-     * <code>uint32 unlock_by_word_id = 2;</code>
+     * <code>uint32 unlock_by_word_id = 6;</code>
      * @return The unlockByWordId.
      */
     @java.lang.Override
@@ -130,48 +130,48 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
       return unlockByWordId_;
     }
 
-    public static final int ASSOCIATE_WORD_ID_FIELD_NUMBER = 12;
+    public static final int WORD_ID_FIELD_NUMBER = 7;
+    private int wordId_ = 0;
+    /**
+     * <code>uint32 word_id = 7;</code>
+     * @return The wordId.
+     */
+    @java.lang.Override
+    public int getWordId() {
+      return wordId_;
+    }
+
+    public static final int JLIHLGGIAFG_FIELD_NUMBER = 11;
+    private boolean jLIHLGGIAFG_ = false;
+    /**
+     * <code>bool JLIHLGGIAFG = 11;</code>
+     * @return The jLIHLGGIAFG.
+     */
+    @java.lang.Override
+    public boolean getJLIHLGGIAFG() {
+      return jLIHLGGIAFG_;
+    }
+
+    public static final int GFHJCKDIBEG_FIELD_NUMBER = 12;
+    private boolean gFHJCKDIBEG_ = false;
+    /**
+     * <code>bool GFHJCKDIBEG = 12;</code>
+     * @return The gFHJCKDIBEG.
+     */
+    @java.lang.Override
+    public boolean getGFHJCKDIBEG() {
+      return gFHJCKDIBEG_;
+    }
+
+    public static final int ASSOCIATE_WORD_ID_FIELD_NUMBER = 15;
     private int associateWordId_ = 0;
     /**
-     * <code>uint32 associate_word_id = 12;</code>
+     * <code>uint32 associate_word_id = 15;</code>
      * @return The associateWordId.
      */
     @java.lang.Override
     public int getAssociateWordId() {
       return associateWordId_;
-    }
-
-    public static final int IS_INTERPRET_FIELD_NUMBER = 20000;
-    private boolean isInterpret_ = false;
-    /**
-     * <code>bool is_interpret = 20000;</code>
-     * @return The isInterpret.
-     */
-    @java.lang.Override
-    public boolean getIsInterpret() {
-      return isInterpret_;
-    }
-
-    public static final int IS_SUBMIT_FIELD_NUMBER = 20001;
-    private boolean isSubmit_ = false;
-    /**
-     * <code>bool is_submit = 20001;</code>
-     * @return The isSubmit.
-     */
-    @java.lang.Override
-    public boolean getIsSubmit() {
-      return isSubmit_;
-    }
-
-    public static final int IS_ASSOCIATE_FIELD_NUMBER = 20002;
-    private boolean isAssociate_ = false;
-    /**
-     * <code>bool is_associate = 20002;</code>
-     * @return The isAssociate.
-     */
-    @java.lang.Override
-    public boolean getIsAssociate() {
-      return isAssociate_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -188,51 +188,51 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (dFFKOPOLLFG_ != false) {
+        output.writeBool(4, dFFKOPOLLFG_);
+      }
       if (unlockByWordId_ != 0) {
-        output.writeUInt32(2, unlockByWordId_);
+        output.writeUInt32(6, unlockByWordId_);
       }
       if (wordId_ != 0) {
-        output.writeUInt32(11, wordId_);
+        output.writeUInt32(7, wordId_);
+      }
+      if (jLIHLGGIAFG_ != false) {
+        output.writeBool(11, jLIHLGGIAFG_);
+      }
+      if (gFHJCKDIBEG_ != false) {
+        output.writeBool(12, gFHJCKDIBEG_);
       }
       if (associateWordId_ != 0) {
-        output.writeUInt32(12, associateWordId_);
-      }
-      if (isInterpret_ != false) {
-        output.writeBool(20000, isInterpret_);
-      }
-      if (isSubmit_ != false) {
-        output.writeBool(20001, isSubmit_);
-      }
-      if (isAssociate_ != false) {
-        output.writeBool(20002, isAssociate_);
+        output.writeUInt32(15, associateWordId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (dFFKOPOLLFG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(4, dFFKOPOLLFG_);
+      }
       if (unlockByWordId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, unlockByWordId_);
+          .computeUInt32Size(6, unlockByWordId_);
       }
       if (wordId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, wordId_);
+          .computeUInt32Size(7, wordId_);
+      }
+      if (jLIHLGGIAFG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(11, jLIHLGGIAFG_);
+      }
+      if (gFHJCKDIBEG_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(12, gFHJCKDIBEG_);
       }
       if (associateWordId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, associateWordId_);
-      }
-      if (isInterpret_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, isInterpret_);
-      }
-      if (isSubmit_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, isSubmit_);
-      }
-      if (isAssociate_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, isAssociate_);
+          .computeUInt32Size(15, associateWordId_);
       }
       return size;
     }
@@ -258,18 +258,18 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo other = (emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo) obj;
 
-      if (getWordId()
-          != other.getWordId()) return false;
+      if (getDFFKOPOLLFG()
+          != other.getDFFKOPOLLFG()) return false;
       if (getUnlockByWordId()
           != other.getUnlockByWordId()) return false;
+      if (getWordId()
+          != other.getWordId()) return false;
+      if (getJLIHLGGIAFG()
+          != other.getJLIHLGGIAFG()) return false;
+      if (getGFHJCKDIBEG()
+          != other.getGFHJCKDIBEG()) return false;
       if (getAssociateWordId()
           != other.getAssociateWordId()) return false;
-      if (getIsInterpret()
-          != other.getIsInterpret()) return false;
-      if (getIsSubmit()
-          != other.getIsSubmit()) return false;
-      if (getIsAssociate()
-          != other.getIsAssociate()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -281,21 +281,21 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + WORD_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getWordId();
+      hash = (37 * hash) + DFFKOPOLLFG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getDFFKOPOLLFG());
       hash = (37 * hash) + UNLOCK_BY_WORD_ID_FIELD_NUMBER;
       hash = (53 * hash) + getUnlockByWordId();
+      hash = (37 * hash) + WORD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getWordId();
+      hash = (37 * hash) + JLIHLGGIAFG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getJLIHLGGIAFG());
+      hash = (37 * hash) + GFHJCKDIBEG_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getGFHJCKDIBEG());
       hash = (37 * hash) + ASSOCIATE_WORD_ID_FIELD_NUMBER;
       hash = (53 * hash) + getAssociateWordId();
-      hash = (37 * hash) + IS_INTERPRET_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsInterpret());
-      hash = (37 * hash) + IS_SUBMIT_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsSubmit());
-      hash = (37 * hash) + IS_ASSOCIATE_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsAssociate());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -427,12 +427,12 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        wordId_ = 0;
+        dFFKOPOLLFG_ = false;
         unlockByWordId_ = 0;
+        wordId_ = 0;
+        jLIHLGGIAFG_ = false;
+        gFHJCKDIBEG_ = false;
         associateWordId_ = 0;
-        isInterpret_ = false;
-        isSubmit_ = false;
-        isAssociate_ = false;
         return this;
       }
 
@@ -467,22 +467,22 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.wordId_ = wordId_;
+          result.dFFKOPOLLFG_ = dFFKOPOLLFG_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.unlockByWordId_ = unlockByWordId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.associateWordId_ = associateWordId_;
+          result.wordId_ = wordId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isInterpret_ = isInterpret_;
+          result.jLIHLGGIAFG_ = jLIHLGGIAFG_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.isSubmit_ = isSubmit_;
+          result.gFHJCKDIBEG_ = gFHJCKDIBEG_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.isAssociate_ = isAssociate_;
+          result.associateWordId_ = associateWordId_;
         }
       }
 
@@ -498,23 +498,23 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo other) {
         if (other == emu.grasscutter.net.proto.InfernceWordInfoOuterClass.InfernceWordInfo.getDefaultInstance()) return this;
-        if (other.getWordId() != 0) {
-          setWordId(other.getWordId());
+        if (other.getDFFKOPOLLFG() != false) {
+          setDFFKOPOLLFG(other.getDFFKOPOLLFG());
         }
         if (other.getUnlockByWordId() != 0) {
           setUnlockByWordId(other.getUnlockByWordId());
         }
+        if (other.getWordId() != 0) {
+          setWordId(other.getWordId());
+        }
+        if (other.getJLIHLGGIAFG() != false) {
+          setJLIHLGGIAFG(other.getJLIHLGGIAFG());
+        }
+        if (other.getGFHJCKDIBEG() != false) {
+          setGFHJCKDIBEG(other.getGFHJCKDIBEG());
+        }
         if (other.getAssociateWordId() != 0) {
           setAssociateWordId(other.getAssociateWordId());
-        }
-        if (other.getIsInterpret() != false) {
-          setIsInterpret(other.getIsInterpret());
-        }
-        if (other.getIsSubmit() != false) {
-          setIsSubmit(other.getIsSubmit());
-        }
-        if (other.getIsAssociate() != false) {
-          setIsAssociate(other.getIsAssociate());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -540,36 +540,36 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 32: {
+                dFFKOPOLLFG_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 32
+              case 48: {
                 unlockByWordId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 16
-              case 88: {
+              } // case 48
+              case 56: {
                 wordId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 56
+              case 88: {
+                jLIHLGGIAFG_ = input.readBool();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 88
               case 96: {
-                associateWordId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 96
-              case 160000: {
-                isInterpret_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 160000
-              case 160008: {
-                isSubmit_ = input.readBool();
+                gFHJCKDIBEG_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160008
-              case 160016: {
-                isAssociate_ = input.readBool();
+              } // case 96
+              case 120: {
+                associateWordId_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160016
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -587,41 +587,41 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private int wordId_ ;
+      private boolean dFFKOPOLLFG_ ;
       /**
-       * <code>uint32 word_id = 11;</code>
-       * @return The wordId.
+       * <code>bool DFFKOPOLLFG = 4;</code>
+       * @return The dFFKOPOLLFG.
        */
       @java.lang.Override
-      public int getWordId() {
-        return wordId_;
+      public boolean getDFFKOPOLLFG() {
+        return dFFKOPOLLFG_;
       }
       /**
-       * <code>uint32 word_id = 11;</code>
-       * @param value The wordId to set.
+       * <code>bool DFFKOPOLLFG = 4;</code>
+       * @param value The dFFKOPOLLFG to set.
        * @return This builder for chaining.
        */
-      public Builder setWordId(int value) {
+      public Builder setDFFKOPOLLFG(boolean value) {
 
-        wordId_ = value;
+        dFFKOPOLLFG_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 word_id = 11;</code>
+       * <code>bool DFFKOPOLLFG = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearWordId() {
+      public Builder clearDFFKOPOLLFG() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        wordId_ = 0;
+        dFFKOPOLLFG_ = false;
         onChanged();
         return this;
       }
 
       private int unlockByWordId_ ;
       /**
-       * <code>uint32 unlock_by_word_id = 2;</code>
+       * <code>uint32 unlock_by_word_id = 6;</code>
        * @return The unlockByWordId.
        */
       @java.lang.Override
@@ -629,7 +629,7 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
         return unlockByWordId_;
       }
       /**
-       * <code>uint32 unlock_by_word_id = 2;</code>
+       * <code>uint32 unlock_by_word_id = 6;</code>
        * @param value The unlockByWordId to set.
        * @return This builder for chaining.
        */
@@ -641,7 +641,7 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 unlock_by_word_id = 2;</code>
+       * <code>uint32 unlock_by_word_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearUnlockByWordId() {
@@ -651,9 +651,105 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
+      private int wordId_ ;
+      /**
+       * <code>uint32 word_id = 7;</code>
+       * @return The wordId.
+       */
+      @java.lang.Override
+      public int getWordId() {
+        return wordId_;
+      }
+      /**
+       * <code>uint32 word_id = 7;</code>
+       * @param value The wordId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWordId(int value) {
+
+        wordId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 word_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWordId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        wordId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean jLIHLGGIAFG_ ;
+      /**
+       * <code>bool JLIHLGGIAFG = 11;</code>
+       * @return The jLIHLGGIAFG.
+       */
+      @java.lang.Override
+      public boolean getJLIHLGGIAFG() {
+        return jLIHLGGIAFG_;
+      }
+      /**
+       * <code>bool JLIHLGGIAFG = 11;</code>
+       * @param value The jLIHLGGIAFG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJLIHLGGIAFG(boolean value) {
+
+        jLIHLGGIAFG_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool JLIHLGGIAFG = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJLIHLGGIAFG() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        jLIHLGGIAFG_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean gFHJCKDIBEG_ ;
+      /**
+       * <code>bool GFHJCKDIBEG = 12;</code>
+       * @return The gFHJCKDIBEG.
+       */
+      @java.lang.Override
+      public boolean getGFHJCKDIBEG() {
+        return gFHJCKDIBEG_;
+      }
+      /**
+       * <code>bool GFHJCKDIBEG = 12;</code>
+       * @param value The gFHJCKDIBEG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGFHJCKDIBEG(boolean value) {
+
+        gFHJCKDIBEG_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool GFHJCKDIBEG = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGFHJCKDIBEG() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        gFHJCKDIBEG_ = false;
+        onChanged();
+        return this;
+      }
+
       private int associateWordId_ ;
       /**
-       * <code>uint32 associate_word_id = 12;</code>
+       * <code>uint32 associate_word_id = 15;</code>
        * @return The associateWordId.
        */
       @java.lang.Override
@@ -661,120 +757,24 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
         return associateWordId_;
       }
       /**
-       * <code>uint32 associate_word_id = 12;</code>
+       * <code>uint32 associate_word_id = 15;</code>
        * @param value The associateWordId to set.
        * @return This builder for chaining.
        */
       public Builder setAssociateWordId(int value) {
 
         associateWordId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 associate_word_id = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAssociateWordId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        associateWordId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isInterpret_ ;
-      /**
-       * <code>bool is_interpret = 20000;</code>
-       * @return The isInterpret.
-       */
-      @java.lang.Override
-      public boolean getIsInterpret() {
-        return isInterpret_;
-      }
-      /**
-       * <code>bool is_interpret = 20000;</code>
-       * @param value The isInterpret to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsInterpret(boolean value) {
-
-        isInterpret_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_interpret = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsInterpret() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isInterpret_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isSubmit_ ;
-      /**
-       * <code>bool is_submit = 20001;</code>
-       * @return The isSubmit.
-       */
-      @java.lang.Override
-      public boolean getIsSubmit() {
-        return isSubmit_;
-      }
-      /**
-       * <code>bool is_submit = 20001;</code>
-       * @param value The isSubmit to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsSubmit(boolean value) {
-
-        isSubmit_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_submit = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsSubmit() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        isSubmit_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isAssociate_ ;
-      /**
-       * <code>bool is_associate = 20002;</code>
-       * @return The isAssociate.
-       */
-      @java.lang.Override
-      public boolean getIsAssociate() {
-        return isAssociate_;
-      }
-      /**
-       * <code>bool is_associate = 20002;</code>
-       * @param value The isAssociate to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsAssociate(boolean value) {
-
-        isAssociate_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_associate = 20002;</code>
+       * <code>uint32 associate_word_id = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsAssociate() {
+      public Builder clearAssociateWordId() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        isAssociate_ = false;
+        associateWordId_ = 0;
         onChanged();
         return this;
       }
@@ -844,12 +844,12 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\026InfernceWordInfo.proto\"\236\001\n\020InfernceWor" +
-      "dInfo\022\017\n\007word_id\030\013 \001(\r\022\031\n\021unlock_by_word" +
-      "_id\030\002 \001(\r\022\031\n\021associate_word_id\030\014 \001(\r\022\026\n\014" +
-      "is_interpret\030\240\234\001 \001(\010\022\023\n\tis_submit\030\241\234\001 \001(" +
-      "\010\022\026\n\014is_associate\030\242\234\001 \001(\010B\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\n\026InfernceWordInfo.proto\"\230\001\n\020InfernceWor" +
+      "dInfo\022\023\n\013DFFKOPOLLFG\030\004 \001(\010\022\031\n\021unlock_by_" +
+      "word_id\030\006 \001(\r\022\017\n\007word_id\030\007 \001(\r\022\023\n\013JLIHLG" +
+      "GIAFG\030\013 \001(\010\022\023\n\013GFHJCKDIBEG\030\014 \001(\010\022\031\n\021asso" +
+      "ciate_word_id\030\017 \001(\rB\033\n\031emu.grasscutter.n" +
+      "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -860,7 +860,7 @@ public final class InfernceWordInfoOuterClass extends com.google.protobuf.Genera
     internal_static_InfernceWordInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_InfernceWordInfo_descriptor,
-        new java.lang.String[] { "WordId", "UnlockByWordId", "AssociateWordId", "IsInterpret", "IsSubmit", "IsAssociate", });
+        new java.lang.String[] { "DFFKOPOLLFG", "UnlockByWordId", "WordId", "JLIHLGGIAFG", "GFHJCKDIBEG", "AssociateWordId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

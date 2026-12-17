@@ -1,0 +1,29 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondConfigReferenceConfig.proto";
+import "BeyondNameplateBillboardConfig.proto";
+import "BeyondNameplateIndicatorConfig.proto";
+import "BeyondVector2Config.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondNameplateConfig {
+  int32 index = 1;
+  bool is_active = 2;
+  string attach_point = 3;
+  BeyondConfigReferenceConfig client_frogprint_reference = 4;
+  float visible_radius = 5;
+  BeyondVector2Config indicator_offset = 6;
+  float indicator_max_radius = 7;
+  float indicator_min_radius = 8;
+  int32 priority = 9;
+  bool hide_indicator_on_billboard = 10;
+  repeated BeyondNameplateIndicatorConfig indicator_list = 11;
+  repeated BeyondNameplateBillboardConfig billboard_list = 12;
+  int32 prefab_id = 13;
+  bool enable_indicator = 14;
+  BeyondVector3Config JEMHDHGPIDL = 15;
+  repeated int32 valid_int_param_list = 16;
+  BeyondConfigReferenceConfig OLHFIEEJNLH = 17;
+}

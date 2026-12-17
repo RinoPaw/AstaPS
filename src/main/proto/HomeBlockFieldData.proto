@@ -6,9 +6,9 @@ import "HomeBlockSubFieldData.proto";
 import "Vector.proto";
 
 message HomeBlockFieldData {
-  Vector pos = 9;
-  repeated HomeBlockSubFieldData sub_field_list = 11;
-  Vector rot = 13;
+  repeated HomeBlockSubFieldData sub_field_list = 3;
+  Vector pos = 5;
+  Vector rot = 7;
+  uint32 furniture_id = 12;
   uint32 guid = 14;
-  uint32 furniture_id = 1;
 }

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message LGNNIKOAIKG {
+  float GLAHCGNBEOD = 5;
+  float MOEGNHNEIMO = 7;
+  float duration = 15;
+}

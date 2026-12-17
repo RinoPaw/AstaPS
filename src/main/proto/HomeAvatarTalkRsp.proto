@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "HomeAvatarTalkFinishInfo.proto";
 
+// CmdId: 21656
 message HomeAvatarTalkRsp {
-  HomeAvatarTalkFinishInfo avatar_talk_info = 14;
-  int32 retcode = 13;
+  int32 retcode = 3;
+  HomeAvatarTalkFinishInfo avatar_talk_info = 7;
 }

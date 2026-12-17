@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+// CmdId: 20292
+message BeyondRefreshSettleLikeCntNotify {
+  uint32 player_uid = 1;
+  repeated Uint32Pair GBABPHOCCAC = 4;
+  uint32 ENLGONMNIOG = 5;
+  uint32 GNBGHOANANA = 15;
+}

@@ -31,16 +31,16 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_finish = 2;</code>
-     * @return The isFinish.
-     */
-    boolean getIsFinish();
-
-    /**
      * <code>uint32 id = 1;</code>
      * @return The id.
      */
     int getId();
+
+    /**
+     * <code>bool is_finish = 2;</code>
+     * @return The isFinish.
+     */
+    boolean getIsFinish();
   }
   /**
    * Protobuf type {@code BartenderTaskInfo}
@@ -84,17 +84,6 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.class, emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.Builder.class);
     }
 
-    public static final int IS_FINISH_FIELD_NUMBER = 2;
-    private boolean isFinish_ = false;
-    /**
-     * <code>bool is_finish = 2;</code>
-     * @return The isFinish.
-     */
-    @java.lang.Override
-    public boolean getIsFinish() {
-      return isFinish_;
-    }
-
     public static final int ID_FIELD_NUMBER = 1;
     private int id_ = 0;
     /**
@@ -104,6 +93,17 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public int getId() {
       return id_;
+    }
+
+    public static final int IS_FINISH_FIELD_NUMBER = 2;
+    private boolean isFinish_ = false;
+    /**
+     * <code>bool is_finish = 2;</code>
+     * @return The isFinish.
+     */
+    @java.lang.Override
+    public boolean getIsFinish() {
+      return isFinish_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,10 +162,10 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo other = (emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo) obj;
 
-      if (getIsFinish()
-          != other.getIsFinish()) return false;
       if (getId()
           != other.getId()) return false;
+      if (getIsFinish()
+          != other.getIsFinish()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +177,11 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinish());
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,8 +313,8 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isFinish_ = false;
         id_ = 0;
+        isFinish_ = false;
         return this;
       }
 
@@ -349,10 +349,10 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isFinish_ = isFinish_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.id_ = id_;
+          result.isFinish_ = isFinish_;
         }
       }
 
@@ -368,11 +368,11 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo other) {
         if (other == emu.grasscutter.net.proto.BartenderTaskInfoOuterClass.BartenderTaskInfo.getDefaultInstance()) return this;
-        if (other.getIsFinish() != false) {
-          setIsFinish(other.getIsFinish());
-        }
         if (other.getId() != 0) {
           setId(other.getId());
+        }
+        if (other.getIsFinish() != false) {
+          setIsFinish(other.getIsFinish());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -400,12 +400,12 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
                 break;
               case 8: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -425,38 +425,6 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private boolean isFinish_ ;
-      /**
-       * <code>bool is_finish = 2;</code>
-       * @return The isFinish.
-       */
-      @java.lang.Override
-      public boolean getIsFinish() {
-        return isFinish_;
-      }
-      /**
-       * <code>bool is_finish = 2;</code>
-       * @param value The isFinish to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsFinish(boolean value) {
-
-        isFinish_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_finish = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsFinish() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isFinish_ = false;
-        onChanged();
-        return this;
-      }
-
       private int id_ ;
       /**
        * <code>uint32 id = 1;</code>
@@ -474,7 +442,7 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
       public Builder setId(int value) {
 
         id_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -483,8 +451,40 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
        * @return This builder for chaining.
        */
       public Builder clearId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         id_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isFinish_ ;
+      /**
+       * <code>bool is_finish = 2;</code>
+       * @return The isFinish.
+       */
+      @java.lang.Override
+      public boolean getIsFinish() {
+        return isFinish_;
+      }
+      /**
+       * <code>bool is_finish = 2;</code>
+       * @param value The isFinish to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFinish(boolean value) {
+
+        isFinish_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_finish = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsFinish() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isFinish_ = false;
         onChanged();
         return this;
       }
@@ -555,7 +555,7 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027BartenderTaskInfo.proto\"2\n\021BartenderTa" +
-      "skInfo\022\021\n\tis_finish\030\002 \001(\010\022\n\n\002id\030\001 \001(\rB\033\n" +
+      "skInfo\022\n\n\002id\030\001 \001(\r\022\021\n\tis_finish\030\002 \001(\010B\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -567,7 +567,7 @@ public final class BartenderTaskInfoOuterClass extends com.google.protobuf.Gener
     internal_static_BartenderTaskInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BartenderTaskInfo_descriptor,
-        new java.lang.String[] { "IsFinish", "Id", });
+        new java.lang.String[] { "Id", "IsFinish", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 21328
+message _QuestMutualContinueRsp {
+  bool PIFMHHOKONG = 2;
+  int32 retcode = 4;
+  repeated uint32 _continue_quest_id_list = 10;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27861
+message GCGArenaScheduleChangeNotify {
+  uint32 DLDADOGIIHJ = 5;
+  uint32 cur_schedule_id = 10;
+  bool MMFBDHJGHIB = 14;
+}

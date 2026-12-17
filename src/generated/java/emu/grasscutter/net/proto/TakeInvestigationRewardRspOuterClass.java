@@ -31,18 +31,22 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
 
     /**
-     * <code>uint32 id = 2;</code>
+     * <code>uint32 id = 5;</code>
      * @return The id.
      */
     int getId();
   }
   /**
+   * <pre>
+   * CmdId: 7075
+   * </pre>
+   *
    * Protobuf type {@code TakeInvestigationRewardRsp}
    */
   public static final class TakeInvestigationRewardRsp extends
@@ -84,10 +88,10 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
               emu.grasscutter.net.proto.TakeInvestigationRewardRspOuterClass.TakeInvestigationRewardRsp.class, emu.grasscutter.net.proto.TakeInvestigationRewardRspOuterClass.TakeInvestigationRewardRsp.Builder.class);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
       return retcode_;
     }
 
-    public static final int ID_FIELD_NUMBER = 2;
+    public static final int ID_FIELD_NUMBER = 5;
     private int id_ = 0;
     /**
-     * <code>uint32 id = 2;</code>
+     * <code>uint32 id = 5;</code>
      * @return The id.
      */
     @java.lang.Override
@@ -120,23 +124,23 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (id_ != 0) {
-        output.writeUInt32(2, id_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(1, retcode_);
+      }
+      if (id_ != 0) {
+        output.writeUInt32(5, id_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (id_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, id_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(1, retcode_);
+      }
+      if (id_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, id_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7075
+     * </pre>
+     *
      * Protobuf type {@code TakeInvestigationRewardRsp}
      */
     public static final class Builder extends
@@ -397,16 +405,16 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
               case 0:
                 done = true;
                 break;
-              case 16: {
-                id_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 112: {
+              case 8: {
                 retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 112
+              } // case 8
+              case 40: {
+                id_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +434,7 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -458,7 +466,7 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
 
       private int id_ ;
       /**
-       * <code>uint32 id = 2;</code>
+       * <code>uint32 id = 5;</code>
        * @return The id.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
         return id_;
       }
       /**
-       * <code>uint32 id = 2;</code>
+       * <code>uint32 id = 5;</code>
        * @param value The id to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
         return this;
       }
       /**
-       * <code>uint32 id = 2;</code>
+       * <code>uint32 id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearId() {
@@ -554,8 +562,8 @@ public final class TakeInvestigationRewardRspOuterClass extends com.google.proto
   static {
     java.lang.String[] descriptorData = {
       "\n TakeInvestigationRewardRsp.proto\"9\n\032Ta" +
-      "keInvestigationRewardRsp\022\017\n\007retcode\030\016 \001(" +
-      "\005\022\n\n\002id\030\002 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "keInvestigationRewardRsp\022\017\n\007retcode\030\001 \001(" +
+      "\005\022\n\n\002id\030\005 \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

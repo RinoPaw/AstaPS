@@ -48,7 +48,7 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
     int getSatisfiedCondList(int index);
 
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 13;</code>
      * @return The levelId.
      */
     int getLevelId();
@@ -126,10 +126,10 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
     }
     private int satisfiedCondListMemoizedSerializedSize = -1;
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 2;
+    public static final int LEVEL_ID_FIELD_NUMBER = 13;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 2;</code>
+     * <code>uint32 level_id = 13;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -152,9 +152,6 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (levelId_ != 0) {
-        output.writeUInt32(2, levelId_);
-      }
       if (getSatisfiedCondListList().size() > 0) {
         output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(satisfiedCondListMemoizedSerializedSize);
@@ -162,14 +159,13 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
       for (int i = 0; i < satisfiedCondList_.size(); i++) {
         output.writeUInt32NoTag(satisfiedCondList_.getInt(i));
       }
+      if (levelId_ != 0) {
+        output.writeUInt32(13, levelId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, levelId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < satisfiedCondList_.size(); i++) {
@@ -183,6 +179,10 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
               .computeInt32SizeNoTag(dataSize);
         }
         satisfiedCondListMemoizedSerializedSize = dataSize;
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, levelId_);
       }
       return size;
     }
@@ -454,11 +454,6 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 16: {
-                levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
               case 72: {
                 int v = input.readUInt32();
                 ensureSatisfiedCondListIsMutable();
@@ -475,6 +470,11 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
                 input.popLimit(limit);
                 break;
               } // case 74
+              case 104: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -578,7 +578,7 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 13;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 13;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 level_id = 2;</code>
+       * <code>uint32 level_id = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -675,7 +675,7 @@ public final class TowerLevelRecordOuterClass extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n\026TowerLevelRecord.proto\"A\n\020TowerLevelRe" +
       "cord\022\033\n\023satisfied_cond_list\030\t \003(\r\022\020\n\010lev" +
-      "el_id\030\002 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "el_id\030\r \001(\rB\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

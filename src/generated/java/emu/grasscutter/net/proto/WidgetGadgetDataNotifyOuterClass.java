@@ -31,21 +31,25 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+     * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
      * @return Whether the widgetGadgetData field is set.
      */
     boolean hasWidgetGadgetData();
     /**
-     * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+     * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
      * @return The widgetGadgetData.
      */
     emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData getWidgetGadgetData();
     /**
-     * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+     * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
      */
     emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetDataOrBuilder getWidgetGadgetDataOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 7933
+   * </pre>
+   *
    * Protobuf type {@code WidgetGadgetDataNotify}
    */
   public static final class WidgetGadgetDataNotify extends
@@ -88,10 +92,10 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int WIDGET_GADGET_DATA_FIELD_NUMBER = 4;
+    public static final int WIDGET_GADGET_DATA_FIELD_NUMBER = 14;
     private emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData widgetGadgetData_;
     /**
-     * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+     * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
      * @return Whether the widgetGadgetData field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+     * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
      * @return The widgetGadgetData.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
       return widgetGadgetData_ == null ? emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData.getDefaultInstance() : widgetGadgetData_;
     }
     /**
-     * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+     * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetDataOrBuilder getWidgetGadgetDataOrBuilder() {
@@ -129,7 +133,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getWidgetGadgetData());
+        output.writeMessage(14, getWidgetGadgetData());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getWidgetGadgetData());
+          .computeMessageSize(14, getWidgetGadgetData());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7933
+     * </pre>
+     *
      * Protobuf type {@code WidgetGadgetDataNotify}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 114: {
                 input.readMessage(
                     internalGetWidgetGadgetDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 34
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData, emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData.Builder, emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetDataOrBuilder> widgetGadgetDataBuilder_;
       /**
-       * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+       * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
        * @return Whether the widgetGadgetData field is set.
        */
       public boolean hasWidgetGadgetData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+       * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
        * @return The widgetGadgetData.
        */
       public emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData getWidgetGadgetData() {
@@ -453,7 +461,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+       * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
        */
       public Builder setWidgetGadgetData(emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData value) {
         if (widgetGadgetDataBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+       * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
        */
       public Builder setWidgetGadgetData(
           emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+       * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
        */
       public Builder mergeWidgetGadgetData(emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData value) {
         if (widgetGadgetDataBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+       * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
        */
       public Builder clearWidgetGadgetData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+       * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
        */
       public emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData.Builder getWidgetGadgetDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
         return internalGetWidgetGadgetDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+       * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
        */
       public emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetDataOrBuilder getWidgetGadgetDataOrBuilder() {
         if (widgetGadgetDataBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>.WidgetGadgetData widget_gadget_data = 4;</code>
+       * <code>.WidgetGadgetData widget_gadget_data = 14;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData, emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData.Builder, emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetDataOrBuilder> 
@@ -617,7 +625,7 @@ public final class WidgetGadgetDataNotifyOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034WidgetGadgetDataNotify.proto\032\026WidgetGa" +
       "dgetData.proto\"G\n\026WidgetGadgetDataNotify" +
-      "\022-\n\022widget_gadget_data\030\004 \001(\0132\021.WidgetGad" +
+      "\022-\n\022widget_gadget_data\030\016 \001(\0132\021.WidgetGad" +
       "getDataB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };

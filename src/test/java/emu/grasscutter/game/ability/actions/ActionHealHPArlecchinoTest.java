@@ -743,8 +743,8 @@ public final class ActionHealHPArlecchinoTest {
                             combat.getInvokeList(0).getCombatData());
             assertEquals(
                     "Test_Authored_Heal",
-                    wire.getField(2).getLengthDelimitedList().getFirst().toStringUtf8());
-            assertFalse(wire.hasField(20000), "The heal tag must use the 7.2 field number");
+                    wire.getField(10).getLengthDelimitedList().getFirst().toStringUtf8());
+            assertFalse(wire.hasField(20000), "The heal tag must use the 7.3 field number");
 
             recipient.packets.clear();
             assertTrue(execute(recipient, "Test_Heal", heal("Test_Authored_Heal", 1_000f)));

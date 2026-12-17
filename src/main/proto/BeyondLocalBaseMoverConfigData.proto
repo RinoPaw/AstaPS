@@ -1,0 +1,23 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalFixedPosRotMoverConfigData.proto";
+import "BeyondLocalRotateMoverConfigData.proto";
+import "BeyondLocalRotateToDirMoverConfigData.proto";
+import "BeyondLocalRouteData.proto";
+import "BeyondLocalRouteMoverConfigData.proto";
+import "BeyondLocalVectorMoverConfigData.proto";
+import "BeyondMoverConfigType.proto";
+
+message BeyondLocalBaseMoverConfigData {
+  BeyondMoverConfigType mover_config_type = 1;
+  BeyondLocalRouteData BIHGHKFEMCP = 502;
+  oneof detail {
+    BeyondLocalVectorMoverConfigData vector_mover_data = 11;
+    BeyondLocalRotateMoverConfigData rotate_mover_data = 12;
+    BeyondLocalRouteMoverConfigData route_mover_data = 13;
+    BeyondLocalRotateToDirMoverConfigData rotate_to_dir_mover_data = 14;
+    BeyondLocalFixedPosRotMoverConfigData fixed_pos_rot_mover_data = 15;
+  }
+}

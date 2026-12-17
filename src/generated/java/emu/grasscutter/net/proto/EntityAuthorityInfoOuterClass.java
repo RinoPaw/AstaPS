@@ -31,6 +31,21 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+     * @return Whether the abilityInfo field is set.
+     */
+    boolean hasAbilityInfo();
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+     * @return The abilityInfo.
+     */
+    emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo();
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+     */
+    emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder();
+
+    /**
      * <code>.EntityRendererChangedInfo renderer_changed_info = 2;</code>
      * @return Whether the rendererChangedInfo field is set.
      */
@@ -44,6 +59,36 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
      * <code>.EntityRendererChangedInfo renderer_changed_info = 2;</code>
      */
     emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfoOrBuilder getRendererChangedInfoOrBuilder();
+
+    /**
+     * <code>.SceneEntityAiInfo ai_info = 3;</code>
+     * @return Whether the aiInfo field is set.
+     */
+    boolean hasAiInfo();
+    /**
+     * <code>.SceneEntityAiInfo ai_info = 3;</code>
+     * @return The aiInfo.
+     */
+    emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo getAiInfo();
+    /**
+     * <code>.SceneEntityAiInfo ai_info = 3;</code>
+     */
+    emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder getAiInfoOrBuilder();
+
+    /**
+     * <code>.Vector born_pos = 4;</code>
+     * @return Whether the bornPos field is set.
+     */
+    boolean hasBornPos();
+    /**
+     * <code>.Vector born_pos = 4;</code>
+     * @return The bornPos.
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos();
+    /**
+     * <code>.Vector born_pos = 4;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder();
 
     /**
      * <code>repeated .AnimatorParameterValueInfoPair pose_para_list = 5;</code>
@@ -70,51 +115,6 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
         int index);
 
     /**
-     * <code>.Vector born_rot = 8;</code>
-     * @return Whether the bornRot field is set.
-     */
-    boolean hasBornRot();
-    /**
-     * <code>.Vector born_rot = 8;</code>
-     * @return The bornRot.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getBornRot();
-    /**
-     * <code>.Vector born_rot = 8;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder();
-
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-     * @return Whether the abilityInfo field is set.
-     */
-    boolean hasAbilityInfo();
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-     * @return The abilityInfo.
-     */
-    emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo();
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-     */
-    emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder();
-
-    /**
-     * <code>.Vector born_pos = 4;</code>
-     * @return Whether the bornPos field is set.
-     */
-    boolean hasBornPos();
-    /**
-     * <code>.Vector born_pos = 4;</code>
-     * @return The bornPos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos();
-    /**
-     * <code>.Vector born_pos = 4;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder();
-
-    /**
      * <code>.EntityClientExtraInfo client_extra_info = 6;</code>
      * @return Whether the clientExtraInfo field is set.
      */
@@ -130,34 +130,34 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
     emu.grasscutter.net.proto.EntityClientExtraInfoOuterClass.EntityClientExtraInfoOrBuilder getClientExtraInfoOrBuilder();
 
     /**
-     * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
-     * @return Whether the cCLKFDPOFML field is set.
+     * <code>.EntityEscenarioInfo escenario_info = 7;</code>
+     * @return Whether the escenarioInfo field is set.
      */
-    boolean hasCCLKFDPOFML();
+    boolean hasEscenarioInfo();
     /**
-     * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
-     * @return The cCLKFDPOFML.
+     * <code>.EntityEscenarioInfo escenario_info = 7;</code>
+     * @return The escenarioInfo.
      */
-    emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP getCCLKFDPOFML();
+    emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo getEscenarioInfo();
     /**
-     * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
+     * <code>.EntityEscenarioInfo escenario_info = 7;</code>
      */
-    emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLPOrBuilder getCCLKFDPOFMLOrBuilder();
+    emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfoOrBuilder getEscenarioInfoOrBuilder();
 
     /**
-     * <code>.SceneEntityAiInfo ai_info = 3;</code>
-     * @return Whether the aiInfo field is set.
+     * <code>.Vector born_rot = 8;</code>
+     * @return Whether the bornRot field is set.
      */
-    boolean hasAiInfo();
+    boolean hasBornRot();
     /**
-     * <code>.SceneEntityAiInfo ai_info = 3;</code>
-     * @return The aiInfo.
+     * <code>.Vector born_rot = 8;</code>
+     * @return The bornRot.
      */
-    emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo getAiInfo();
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getBornRot();
     /**
-     * <code>.SceneEntityAiInfo ai_info = 3;</code>
+     * <code>.Vector born_rot = 8;</code>
      */
-    emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder getAiInfoOrBuilder();
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder();
   }
   /**
    * Protobuf type {@code EntityAuthorityInfo}
@@ -203,6 +203,32 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
+    public static final int ABILITY_INFO_FIELD_NUMBER = 1;
+    private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo abilityInfo_;
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+     * @return Whether the abilityInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasAbilityInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+     * @return The abilityInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo() {
+      return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
+    }
+    /**
+     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder() {
+      return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
+    }
+
     public static final int RENDERER_CHANGED_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo rendererChangedInfo_;
     /**
@@ -211,7 +237,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
      */
     @java.lang.Override
     public boolean hasRendererChangedInfo() {
-      return ((bitField0_ & 0x00000001) != 0);
+      return ((bitField0_ & 0x00000002) != 0);
     }
     /**
      * <code>.EntityRendererChangedInfo renderer_changed_info = 2;</code>
@@ -227,6 +253,58 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfoOrBuilder getRendererChangedInfoOrBuilder() {
       return rendererChangedInfo_ == null ? emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo.getDefaultInstance() : rendererChangedInfo_;
+    }
+
+    public static final int AI_INFO_FIELD_NUMBER = 3;
+    private emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo aiInfo_;
+    /**
+     * <code>.SceneEntityAiInfo ai_info = 3;</code>
+     * @return Whether the aiInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasAiInfo() {
+      return ((bitField0_ & 0x00000004) != 0);
+    }
+    /**
+     * <code>.SceneEntityAiInfo ai_info = 3;</code>
+     * @return The aiInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo getAiInfo() {
+      return aiInfo_ == null ? emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance() : aiInfo_;
+    }
+    /**
+     * <code>.SceneEntityAiInfo ai_info = 3;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder getAiInfoOrBuilder() {
+      return aiInfo_ == null ? emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance() : aiInfo_;
+    }
+
+    public static final int BORN_POS_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector bornPos_;
+    /**
+     * <code>.Vector born_pos = 4;</code>
+     * @return Whether the bornPos field is set.
+     */
+    @java.lang.Override
+    public boolean hasBornPos() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <code>.Vector born_pos = 4;</code>
+     * @return The bornPos.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos() {
+      return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
+    }
+    /**
+     * <code>.Vector born_pos = 4;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
+      return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
     }
 
     public static final int POSE_PARA_LIST_FIELD_NUMBER = 5;
@@ -270,84 +348,6 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       return poseParaList_.get(index);
     }
 
-    public static final int BORN_ROT_FIELD_NUMBER = 8;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector bornRot_;
-    /**
-     * <code>.Vector born_rot = 8;</code>
-     * @return Whether the bornRot field is set.
-     */
-    @java.lang.Override
-    public boolean hasBornRot() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>.Vector born_rot = 8;</code>
-     * @return The bornRot.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornRot() {
-      return bornRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
-    }
-    /**
-     * <code>.Vector born_rot = 8;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder() {
-      return bornRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
-    }
-
-    public static final int ABILITY_INFO_FIELD_NUMBER = 1;
-    private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo abilityInfo_;
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-     * @return Whether the abilityInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasAbilityInfo() {
-      return ((bitField0_ & 0x00000004) != 0);
-    }
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-     * @return The abilityInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo() {
-      return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
-    }
-    /**
-     * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder() {
-      return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
-    }
-
-    public static final int BORN_POS_FIELD_NUMBER = 4;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector bornPos_;
-    /**
-     * <code>.Vector born_pos = 4;</code>
-     * @return Whether the bornPos field is set.
-     */
-    @java.lang.Override
-    public boolean hasBornPos() {
-      return ((bitField0_ & 0x00000008) != 0);
-    }
-    /**
-     * <code>.Vector born_pos = 4;</code>
-     * @return The bornPos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos() {
-      return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
-    }
-    /**
-     * <code>.Vector born_pos = 4;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
-      return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
-    }
-
     public static final int CLIENT_EXTRA_INFO_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.EntityClientExtraInfoOuterClass.EntityClientExtraInfo clientExtraInfo_;
     /**
@@ -374,56 +374,56 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       return clientExtraInfo_ == null ? emu.grasscutter.net.proto.EntityClientExtraInfoOuterClass.EntityClientExtraInfo.getDefaultInstance() : clientExtraInfo_;
     }
 
-    public static final int CCLKFDPOFML_FIELD_NUMBER = 7;
-    private emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP cCLKFDPOFML_;
+    public static final int ESCENARIO_INFO_FIELD_NUMBER = 7;
+    private emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo escenarioInfo_;
     /**
-     * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
-     * @return Whether the cCLKFDPOFML field is set.
+     * <code>.EntityEscenarioInfo escenario_info = 7;</code>
+     * @return Whether the escenarioInfo field is set.
      */
     @java.lang.Override
-    public boolean hasCCLKFDPOFML() {
+    public boolean hasEscenarioInfo() {
       return ((bitField0_ & 0x00000020) != 0);
     }
     /**
-     * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
-     * @return The cCLKFDPOFML.
+     * <code>.EntityEscenarioInfo escenario_info = 7;</code>
+     * @return The escenarioInfo.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP getCCLKFDPOFML() {
-      return cCLKFDPOFML_ == null ? emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.getDefaultInstance() : cCLKFDPOFML_;
+    public emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo getEscenarioInfo() {
+      return escenarioInfo_ == null ? emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.getDefaultInstance() : escenarioInfo_;
     }
     /**
-     * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
+     * <code>.EntityEscenarioInfo escenario_info = 7;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLPOrBuilder getCCLKFDPOFMLOrBuilder() {
-      return cCLKFDPOFML_ == null ? emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.getDefaultInstance() : cCLKFDPOFML_;
+    public emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfoOrBuilder getEscenarioInfoOrBuilder() {
+      return escenarioInfo_ == null ? emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.getDefaultInstance() : escenarioInfo_;
     }
 
-    public static final int AI_INFO_FIELD_NUMBER = 3;
-    private emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo aiInfo_;
+    public static final int BORN_ROT_FIELD_NUMBER = 8;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector bornRot_;
     /**
-     * <code>.SceneEntityAiInfo ai_info = 3;</code>
-     * @return Whether the aiInfo field is set.
+     * <code>.Vector born_rot = 8;</code>
+     * @return Whether the bornRot field is set.
      */
     @java.lang.Override
-    public boolean hasAiInfo() {
+    public boolean hasBornRot() {
       return ((bitField0_ & 0x00000040) != 0);
     }
     /**
-     * <code>.SceneEntityAiInfo ai_info = 3;</code>
-     * @return The aiInfo.
+     * <code>.Vector born_rot = 8;</code>
+     * @return The bornRot.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo getAiInfo() {
-      return aiInfo_ == null ? emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance() : aiInfo_;
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornRot() {
+      return bornRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
     }
     /**
-     * <code>.SceneEntityAiInfo ai_info = 3;</code>
+     * <code>.Vector born_rot = 8;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder getAiInfoOrBuilder() {
-      return aiInfo_ == null ? emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance() : aiInfo_;
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder() {
+      return bornRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -440,13 +440,13 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(1, getAbilityInfo());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(2, getRendererChangedInfo());
       }
-      if (((bitField0_ & 0x00000040) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         output.writeMessage(3, getAiInfo());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
@@ -459,24 +459,24 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
         output.writeMessage(6, getClientExtraInfo());
       }
       if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(7, getCCLKFDPOFML());
+        output.writeMessage(7, getEscenarioInfo());
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         output.writeMessage(8, getBornRot());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000004) != 0)) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getAbilityInfo());
       }
-      if (((bitField0_ & 0x00000001) != 0)) {
+      if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(2, getRendererChangedInfo());
       }
-      if (((bitField0_ & 0x00000040) != 0)) {
+      if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(3, getAiInfo());
       }
@@ -499,9 +499,9 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       }
       if (((bitField0_ & 0x00000020) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(7, getCCLKFDPOFML());
+          .computeMessageSize(7, getEscenarioInfo());
       }
-      if (((bitField0_ & 0x00000002) != 0)) {
+      if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(8, getBornRot());
       }
@@ -529,42 +529,42 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.EntityAuthorityInfoOuterClass.EntityAuthorityInfo other = (emu.grasscutter.net.proto.EntityAuthorityInfoOuterClass.EntityAuthorityInfo) obj;
 
+      if (hasAbilityInfo() != other.hasAbilityInfo()) return false;
+      if (hasAbilityInfo()) {
+        if (!getAbilityInfo()
+            .equals(other.getAbilityInfo())) return false;
+      }
       if (hasRendererChangedInfo() != other.hasRendererChangedInfo()) return false;
       if (hasRendererChangedInfo()) {
         if (!getRendererChangedInfo()
             .equals(other.getRendererChangedInfo())) return false;
       }
-      if (!getPoseParaListList()
-          .equals(other.getPoseParaListList())) return false;
-      if (hasBornRot() != other.hasBornRot()) return false;
-      if (hasBornRot()) {
-        if (!getBornRot()
-            .equals(other.getBornRot())) return false;
-      }
-      if (hasAbilityInfo() != other.hasAbilityInfo()) return false;
-      if (hasAbilityInfo()) {
-        if (!getAbilityInfo()
-            .equals(other.getAbilityInfo())) return false;
+      if (hasAiInfo() != other.hasAiInfo()) return false;
+      if (hasAiInfo()) {
+        if (!getAiInfo()
+            .equals(other.getAiInfo())) return false;
       }
       if (hasBornPos() != other.hasBornPos()) return false;
       if (hasBornPos()) {
         if (!getBornPos()
             .equals(other.getBornPos())) return false;
       }
+      if (!getPoseParaListList()
+          .equals(other.getPoseParaListList())) return false;
       if (hasClientExtraInfo() != other.hasClientExtraInfo()) return false;
       if (hasClientExtraInfo()) {
         if (!getClientExtraInfo()
             .equals(other.getClientExtraInfo())) return false;
       }
-      if (hasCCLKFDPOFML() != other.hasCCLKFDPOFML()) return false;
-      if (hasCCLKFDPOFML()) {
-        if (!getCCLKFDPOFML()
-            .equals(other.getCCLKFDPOFML())) return false;
+      if (hasEscenarioInfo() != other.hasEscenarioInfo()) return false;
+      if (hasEscenarioInfo()) {
+        if (!getEscenarioInfo()
+            .equals(other.getEscenarioInfo())) return false;
       }
-      if (hasAiInfo() != other.hasAiInfo()) return false;
-      if (hasAiInfo()) {
-        if (!getAiInfo()
-            .equals(other.getAiInfo())) return false;
+      if (hasBornRot() != other.hasBornRot()) return false;
+      if (hasBornRot()) {
+        if (!getBornRot()
+            .equals(other.getBornRot())) return false;
       }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
@@ -577,37 +577,37 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      if (hasAbilityInfo()) {
+        hash = (37 * hash) + ABILITY_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getAbilityInfo().hashCode();
+      }
       if (hasRendererChangedInfo()) {
         hash = (37 * hash) + RENDERER_CHANGED_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getRendererChangedInfo().hashCode();
       }
-      if (getPoseParaListCount() > 0) {
-        hash = (37 * hash) + POSE_PARA_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getPoseParaListList().hashCode();
-      }
-      if (hasBornRot()) {
-        hash = (37 * hash) + BORN_ROT_FIELD_NUMBER;
-        hash = (53 * hash) + getBornRot().hashCode();
-      }
-      if (hasAbilityInfo()) {
-        hash = (37 * hash) + ABILITY_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getAbilityInfo().hashCode();
+      if (hasAiInfo()) {
+        hash = (37 * hash) + AI_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getAiInfo().hashCode();
       }
       if (hasBornPos()) {
         hash = (37 * hash) + BORN_POS_FIELD_NUMBER;
         hash = (53 * hash) + getBornPos().hashCode();
       }
+      if (getPoseParaListCount() > 0) {
+        hash = (37 * hash) + POSE_PARA_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getPoseParaListList().hashCode();
+      }
       if (hasClientExtraInfo()) {
         hash = (37 * hash) + CLIENT_EXTRA_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getClientExtraInfo().hashCode();
       }
-      if (hasCCLKFDPOFML()) {
-        hash = (37 * hash) + CCLKFDPOFML_FIELD_NUMBER;
-        hash = (53 * hash) + getCCLKFDPOFML().hashCode();
+      if (hasEscenarioInfo()) {
+        hash = (37 * hash) + ESCENARIO_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getEscenarioInfo().hashCode();
       }
-      if (hasAiInfo()) {
-        hash = (37 * hash) + AI_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getAiInfo().hashCode();
+      if (hasBornRot()) {
+        hash = (37 * hash) + BORN_ROT_FIELD_NUMBER;
+        hash = (53 * hash) + getBornRot().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -739,24 +739,39 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetRendererChangedInfoFieldBuilder();
-          internalGetPoseParaListFieldBuilder();
-          internalGetBornRotFieldBuilder();
           internalGetAbilityInfoFieldBuilder();
-          internalGetBornPosFieldBuilder();
-          internalGetClientExtraInfoFieldBuilder();
-          internalGetCCLKFDPOFMLFieldBuilder();
+          internalGetRendererChangedInfoFieldBuilder();
           internalGetAiInfoFieldBuilder();
+          internalGetBornPosFieldBuilder();
+          internalGetPoseParaListFieldBuilder();
+          internalGetClientExtraInfoFieldBuilder();
+          internalGetEscenarioInfoFieldBuilder();
+          internalGetBornRotFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        abilityInfo_ = null;
+        if (abilityInfoBuilder_ != null) {
+          abilityInfoBuilder_.dispose();
+          abilityInfoBuilder_ = null;
+        }
         rendererChangedInfo_ = null;
         if (rendererChangedInfoBuilder_ != null) {
           rendererChangedInfoBuilder_.dispose();
           rendererChangedInfoBuilder_ = null;
+        }
+        aiInfo_ = null;
+        if (aiInfoBuilder_ != null) {
+          aiInfoBuilder_.dispose();
+          aiInfoBuilder_ = null;
+        }
+        bornPos_ = null;
+        if (bornPosBuilder_ != null) {
+          bornPosBuilder_.dispose();
+          bornPosBuilder_ = null;
         }
         if (poseParaListBuilder_ == null) {
           poseParaList_ = java.util.Collections.emptyList();
@@ -764,36 +779,21 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
           poseParaList_ = null;
           poseParaListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        bornRot_ = null;
-        if (bornRotBuilder_ != null) {
-          bornRotBuilder_.dispose();
-          bornRotBuilder_ = null;
-        }
-        abilityInfo_ = null;
-        if (abilityInfoBuilder_ != null) {
-          abilityInfoBuilder_.dispose();
-          abilityInfoBuilder_ = null;
-        }
-        bornPos_ = null;
-        if (bornPosBuilder_ != null) {
-          bornPosBuilder_.dispose();
-          bornPosBuilder_ = null;
-        }
+        bitField0_ = (bitField0_ & ~0x00000010);
         clientExtraInfo_ = null;
         if (clientExtraInfoBuilder_ != null) {
           clientExtraInfoBuilder_.dispose();
           clientExtraInfoBuilder_ = null;
         }
-        cCLKFDPOFML_ = null;
-        if (cCLKFDPOFMLBuilder_ != null) {
-          cCLKFDPOFMLBuilder_.dispose();
-          cCLKFDPOFMLBuilder_ = null;
+        escenarioInfo_ = null;
+        if (escenarioInfoBuilder_ != null) {
+          escenarioInfoBuilder_.dispose();
+          escenarioInfoBuilder_ = null;
         }
-        aiInfo_ = null;
-        if (aiInfoBuilder_ != null) {
-          aiInfoBuilder_.dispose();
-          aiInfoBuilder_ = null;
+        bornRot_ = null;
+        if (bornRotBuilder_ != null) {
+          bornRotBuilder_.dispose();
+          bornRotBuilder_ = null;
         }
         return this;
       }
@@ -829,9 +829,9 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.EntityAuthorityInfoOuterClass.EntityAuthorityInfo result) {
         if (poseParaListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000010) != 0)) {
             poseParaList_ = java.util.Collections.unmodifiableList(poseParaList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.poseParaList_ = poseParaList_;
         } else {
@@ -843,24 +843,24 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.rendererChangedInfo_ = rendererChangedInfoBuilder_ == null
-              ? rendererChangedInfo_
-              : rendererChangedInfoBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.bornRot_ = bornRotBuilder_ == null
-              ? bornRot_
-              : bornRotBuilder_.build();
-          to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.abilityInfo_ = abilityInfoBuilder_ == null
               ? abilityInfo_
               : abilityInfoBuilder_.build();
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.rendererChangedInfo_ = rendererChangedInfoBuilder_ == null
+              ? rendererChangedInfo_
+              : rendererChangedInfoBuilder_.build();
+          to_bitField0_ |= 0x00000002;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.aiInfo_ = aiInfoBuilder_ == null
+              ? aiInfo_
+              : aiInfoBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.bornPos_ = bornPosBuilder_ == null
               ? bornPos_
               : bornPosBuilder_.build();
@@ -873,15 +873,15 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
           to_bitField0_ |= 0x00000010;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.cCLKFDPOFML_ = cCLKFDPOFMLBuilder_ == null
-              ? cCLKFDPOFML_
-              : cCLKFDPOFMLBuilder_.build();
+          result.escenarioInfo_ = escenarioInfoBuilder_ == null
+              ? escenarioInfo_
+              : escenarioInfoBuilder_.build();
           to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.aiInfo_ = aiInfoBuilder_ == null
-              ? aiInfo_
-              : aiInfoBuilder_.build();
+          result.bornRot_ = bornRotBuilder_ == null
+              ? bornRot_
+              : bornRotBuilder_.build();
           to_bitField0_ |= 0x00000040;
         }
         result.bitField0_ |= to_bitField0_;
@@ -899,14 +899,23 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EntityAuthorityInfoOuterClass.EntityAuthorityInfo other) {
         if (other == emu.grasscutter.net.proto.EntityAuthorityInfoOuterClass.EntityAuthorityInfo.getDefaultInstance()) return this;
+        if (other.hasAbilityInfo()) {
+          mergeAbilityInfo(other.getAbilityInfo());
+        }
         if (other.hasRendererChangedInfo()) {
           mergeRendererChangedInfo(other.getRendererChangedInfo());
+        }
+        if (other.hasAiInfo()) {
+          mergeAiInfo(other.getAiInfo());
+        }
+        if (other.hasBornPos()) {
+          mergeBornPos(other.getBornPos());
         }
         if (poseParaListBuilder_ == null) {
           if (!other.poseParaList_.isEmpty()) {
             if (poseParaList_.isEmpty()) {
               poseParaList_ = other.poseParaList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
               ensurePoseParaListIsMutable();
               poseParaList_.addAll(other.poseParaList_);
@@ -919,7 +928,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
               poseParaListBuilder_.dispose();
               poseParaListBuilder_ = null;
               poseParaList_ = other.poseParaList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000010);
               poseParaListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetPoseParaListFieldBuilder() : null;
@@ -928,23 +937,14 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
             }
           }
         }
-        if (other.hasBornRot()) {
-          mergeBornRot(other.getBornRot());
-        }
-        if (other.hasAbilityInfo()) {
-          mergeAbilityInfo(other.getAbilityInfo());
-        }
-        if (other.hasBornPos()) {
-          mergeBornPos(other.getBornPos());
-        }
         if (other.hasClientExtraInfo()) {
           mergeClientExtraInfo(other.getClientExtraInfo());
         }
-        if (other.hasCCLKFDPOFML()) {
-          mergeCCLKFDPOFML(other.getCCLKFDPOFML());
+        if (other.hasEscenarioInfo()) {
+          mergeEscenarioInfo(other.getEscenarioInfo());
         }
-        if (other.hasAiInfo()) {
-          mergeAiInfo(other.getAiInfo());
+        if (other.hasBornRot()) {
+          mergeBornRot(other.getBornRot());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -974,28 +974,28 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
                 input.readMessage(
                     internalGetAbilityInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 10
               case 18: {
                 input.readMessage(
                     internalGetRendererChangedInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
                 input.readMessage(
                     internalGetAiInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
                 input.readMessage(
                     internalGetBornPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 42: {
@@ -1020,7 +1020,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
               } // case 50
               case 58: {
                 input.readMessage(
-                    internalGetCCLKFDPOFMLFieldBuilder().getBuilder(),
+                    internalGetEscenarioInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000040;
                 break;
@@ -1029,7 +1029,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
                 input.readMessage(
                     internalGetBornRotFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 66
               default: {
@@ -1049,6 +1049,125 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
+      private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo abilityInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> abilityInfoBuilder_;
+      /**
+       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+       * @return Whether the abilityInfo field is set.
+       */
+      public boolean hasAbilityInfo() {
+        return ((bitField0_ & 0x00000001) != 0);
+      }
+      /**
+       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+       * @return The abilityInfo.
+       */
+      public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo() {
+        if (abilityInfoBuilder_ == null) {
+          return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
+        } else {
+          return abilityInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+       */
+      public Builder setAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
+        if (abilityInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          abilityInfo_ = value;
+        } else {
+          abilityInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+       */
+      public Builder setAbilityInfo(
+          emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder builderForValue) {
+        if (abilityInfoBuilder_ == null) {
+          abilityInfo_ = builderForValue.build();
+        } else {
+          abilityInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+       */
+      public Builder mergeAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
+        if (abilityInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000001) != 0) &&
+            abilityInfo_ != null &&
+            abilityInfo_ != emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance()) {
+            getAbilityInfoBuilder().mergeFrom(value);
+          } else {
+            abilityInfo_ = value;
+          }
+        } else {
+          abilityInfoBuilder_.mergeFrom(value);
+        }
+        if (abilityInfo_ != null) {
+          bitField0_ |= 0x00000001;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+       */
+      public Builder clearAbilityInfo() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        abilityInfo_ = null;
+        if (abilityInfoBuilder_ != null) {
+          abilityInfoBuilder_.dispose();
+          abilityInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+       */
+      public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getAbilityInfoBuilder() {
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return internalGetAbilityInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+       */
+      public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder() {
+        if (abilityInfoBuilder_ != null) {
+          return abilityInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return abilityInfo_ == null ?
+              emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
+        }
+      }
+      /**
+       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> 
+          internalGetAbilityInfoFieldBuilder() {
+        if (abilityInfoBuilder_ == null) {
+          abilityInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder>(
+                  getAbilityInfo(),
+                  getParentForChildren(),
+                  isClean());
+          abilityInfo_ = null;
+        }
+        return abilityInfoBuilder_;
+      }
+
       private emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo rendererChangedInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo, emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo.Builder, emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfoOrBuilder> rendererChangedInfoBuilder_;
@@ -1057,7 +1176,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
        * @return Whether the rendererChangedInfo field is set.
        */
       public boolean hasRendererChangedInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.EntityRendererChangedInfo renderer_changed_info = 2;</code>
@@ -1080,7 +1199,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
         } else {
           rendererChangedInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1094,7 +1213,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
         } else {
           rendererChangedInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -1103,7 +1222,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
        */
       public Builder mergeRendererChangedInfo(emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo value) {
         if (rendererChangedInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             rendererChangedInfo_ != null &&
             rendererChangedInfo_ != emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo.getDefaultInstance()) {
             getRendererChangedInfoBuilder().mergeFrom(value);
@@ -1114,7 +1233,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
           rendererChangedInfoBuilder_.mergeFrom(value);
         }
         if (rendererChangedInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -1123,7 +1242,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
        * <code>.EntityRendererChangedInfo renderer_changed_info = 2;</code>
        */
       public Builder clearRendererChangedInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         rendererChangedInfo_ = null;
         if (rendererChangedInfoBuilder_ != null) {
           rendererChangedInfoBuilder_.dispose();
@@ -1136,7 +1255,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
        * <code>.EntityRendererChangedInfo renderer_changed_info = 2;</code>
        */
       public emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.EntityRendererChangedInfo.Builder getRendererChangedInfoBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetRendererChangedInfoFieldBuilder().getBuilder();
       }
@@ -1168,12 +1287,250 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
         return rendererChangedInfoBuilder_;
       }
 
+      private emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo aiInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder> aiInfoBuilder_;
+      /**
+       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       * @return Whether the aiInfo field is set.
+       */
+      public boolean hasAiInfo() {
+        return ((bitField0_ & 0x00000004) != 0);
+      }
+      /**
+       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       * @return The aiInfo.
+       */
+      public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo getAiInfo() {
+        if (aiInfoBuilder_ == null) {
+          return aiInfo_ == null ? emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance() : aiInfo_;
+        } else {
+          return aiInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       */
+      public Builder setAiInfo(emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo value) {
+        if (aiInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          aiInfo_ = value;
+        } else {
+          aiInfoBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       */
+      public Builder setAiInfo(
+          emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder builderForValue) {
+        if (aiInfoBuilder_ == null) {
+          aiInfo_ = builderForValue.build();
+        } else {
+          aiInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       */
+      public Builder mergeAiInfo(emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo value) {
+        if (aiInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00000004) != 0) &&
+            aiInfo_ != null &&
+            aiInfo_ != emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance()) {
+            getAiInfoBuilder().mergeFrom(value);
+          } else {
+            aiInfo_ = value;
+          }
+        } else {
+          aiInfoBuilder_.mergeFrom(value);
+        }
+        if (aiInfo_ != null) {
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       */
+      public Builder clearAiInfo() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        aiInfo_ = null;
+        if (aiInfoBuilder_ != null) {
+          aiInfoBuilder_.dispose();
+          aiInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       */
+      public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder getAiInfoBuilder() {
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return internalGetAiInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       */
+      public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder getAiInfoOrBuilder() {
+        if (aiInfoBuilder_ != null) {
+          return aiInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return aiInfo_ == null ?
+              emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance() : aiInfo_;
+        }
+      }
+      /**
+       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder> 
+          internalGetAiInfoFieldBuilder() {
+        if (aiInfoBuilder_ == null) {
+          aiInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder>(
+                  getAiInfo(),
+                  getParentForChildren(),
+                  isClean());
+          aiInfo_ = null;
+        }
+        return aiInfoBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector bornPos_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> bornPosBuilder_;
+      /**
+       * <code>.Vector born_pos = 4;</code>
+       * @return Whether the bornPos field is set.
+       */
+      public boolean hasBornPos() {
+        return ((bitField0_ & 0x00000008) != 0);
+      }
+      /**
+       * <code>.Vector born_pos = 4;</code>
+       * @return The bornPos.
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos() {
+        if (bornPosBuilder_ == null) {
+          return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
+        } else {
+          return bornPosBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector born_pos = 4;</code>
+       */
+      public Builder setBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (bornPosBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          bornPos_ = value;
+        } else {
+          bornPosBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector born_pos = 4;</code>
+       */
+      public Builder setBornPos(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (bornPosBuilder_ == null) {
+          bornPos_ = builderForValue.build();
+        } else {
+          bornPosBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector born_pos = 4;</code>
+       */
+      public Builder mergeBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (bornPosBuilder_ == null) {
+          if (((bitField0_ & 0x00000008) != 0) &&
+            bornPos_ != null &&
+            bornPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getBornPosBuilder().mergeFrom(value);
+          } else {
+            bornPos_ = value;
+          }
+        } else {
+          bornPosBuilder_.mergeFrom(value);
+        }
+        if (bornPos_ != null) {
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector born_pos = 4;</code>
+       */
+      public Builder clearBornPos() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        bornPos_ = null;
+        if (bornPosBuilder_ != null) {
+          bornPosBuilder_.dispose();
+          bornPosBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.Vector born_pos = 4;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getBornPosBuilder() {
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return internalGetBornPosFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.Vector born_pos = 4;</code>
+       */
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
+        if (bornPosBuilder_ != null) {
+          return bornPosBuilder_.getMessageOrBuilder();
+        } else {
+          return bornPos_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
+        }
+      }
+      /**
+       * <code>.Vector born_pos = 4;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetBornPosFieldBuilder() {
+        if (bornPosBuilder_ == null) {
+          bornPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getBornPos(),
+                  getParentForChildren(),
+                  isClean());
+          bornPos_ = null;
+        }
+        return bornPosBuilder_;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair> poseParaList_ =
         java.util.Collections.emptyList();
       private void ensurePoseParaListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000010) != 0)) {
           poseParaList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair>(poseParaList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000010;
          }
       }
 
@@ -1317,7 +1674,7 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       public Builder clearPoseParaList() {
         if (poseParaListBuilder_ == null) {
           poseParaList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
         } else {
           poseParaListBuilder_.clear();
@@ -1394,369 +1751,12 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
           poseParaListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair, emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPair.Builder, emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.AnimatorParameterValueInfoPairOrBuilder>(
                   poseParaList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           poseParaList_ = null;
         }
         return poseParaListBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector bornRot_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> bornRotBuilder_;
-      /**
-       * <code>.Vector born_rot = 8;</code>
-       * @return Whether the bornRot field is set.
-       */
-      public boolean hasBornRot() {
-        return ((bitField0_ & 0x00000004) != 0);
-      }
-      /**
-       * <code>.Vector born_rot = 8;</code>
-       * @return The bornRot.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornRot() {
-        if (bornRotBuilder_ == null) {
-          return bornRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
-        } else {
-          return bornRotBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector born_rot = 8;</code>
-       */
-      public Builder setBornRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (bornRotBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          bornRot_ = value;
-        } else {
-          bornRotBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector born_rot = 8;</code>
-       */
-      public Builder setBornRot(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (bornRotBuilder_ == null) {
-          bornRot_ = builderForValue.build();
-        } else {
-          bornRotBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector born_rot = 8;</code>
-       */
-      public Builder mergeBornRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (bornRotBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            bornRot_ != null &&
-            bornRot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getBornRotBuilder().mergeFrom(value);
-          } else {
-            bornRot_ = value;
-          }
-        } else {
-          bornRotBuilder_.mergeFrom(value);
-        }
-        if (bornRot_ != null) {
-          bitField0_ |= 0x00000004;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector born_rot = 8;</code>
-       */
-      public Builder clearBornRot() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        bornRot_ = null;
-        if (bornRotBuilder_ != null) {
-          bornRotBuilder_.dispose();
-          bornRotBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector born_rot = 8;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getBornRotBuilder() {
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return internalGetBornRotFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector born_rot = 8;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder() {
-        if (bornRotBuilder_ != null) {
-          return bornRotBuilder_.getMessageOrBuilder();
-        } else {
-          return bornRot_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
-        }
-      }
-      /**
-       * <code>.Vector born_rot = 8;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetBornRotFieldBuilder() {
-        if (bornRotBuilder_ == null) {
-          bornRotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getBornRot(),
-                  getParentForChildren(),
-                  isClean());
-          bornRot_ = null;
-        }
-        return bornRotBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo abilityInfo_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> abilityInfoBuilder_;
-      /**
-       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-       * @return Whether the abilityInfo field is set.
-       */
-      public boolean hasAbilityInfo() {
-        return ((bitField0_ & 0x00000008) != 0);
-      }
-      /**
-       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-       * @return The abilityInfo.
-       */
-      public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo getAbilityInfo() {
-        if (abilityInfoBuilder_ == null) {
-          return abilityInfo_ == null ? emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
-        } else {
-          return abilityInfoBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-       */
-      public Builder setAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
-        if (abilityInfoBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          abilityInfo_ = value;
-        } else {
-          abilityInfoBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-       */
-      public Builder setAbilityInfo(
-          emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder builderForValue) {
-        if (abilityInfoBuilder_ == null) {
-          abilityInfo_ = builderForValue.build();
-        } else {
-          abilityInfoBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-       */
-      public Builder mergeAbilityInfo(emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo value) {
-        if (abilityInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000008) != 0) &&
-            abilityInfo_ != null &&
-            abilityInfo_ != emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance()) {
-            getAbilityInfoBuilder().mergeFrom(value);
-          } else {
-            abilityInfo_ = value;
-          }
-        } else {
-          abilityInfoBuilder_.mergeFrom(value);
-        }
-        if (abilityInfo_ != null) {
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-       */
-      public Builder clearAbilityInfo() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        abilityInfo_ = null;
-        if (abilityInfoBuilder_ != null) {
-          abilityInfoBuilder_.dispose();
-          abilityInfoBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-       */
-      public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder getAbilityInfoBuilder() {
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return internalGetAbilityInfoFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-       */
-      public emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder getAbilityInfoOrBuilder() {
-        if (abilityInfoBuilder_ != null) {
-          return abilityInfoBuilder_.getMessageOrBuilder();
-        } else {
-          return abilityInfo_ == null ?
-              emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.getDefaultInstance() : abilityInfo_;
-        }
-      }
-      /**
-       * <code>.AbilitySyncStateInfo ability_info = 1;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder> 
-          internalGetAbilityInfoFieldBuilder() {
-        if (abilityInfoBuilder_ == null) {
-          abilityInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfo.Builder, emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.AbilitySyncStateInfoOrBuilder>(
-                  getAbilityInfo(),
-                  getParentForChildren(),
-                  isClean());
-          abilityInfo_ = null;
-        }
-        return abilityInfoBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector bornPos_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> bornPosBuilder_;
-      /**
-       * <code>.Vector born_pos = 4;</code>
-       * @return Whether the bornPos field is set.
-       */
-      public boolean hasBornPos() {
-        return ((bitField0_ & 0x00000010) != 0);
-      }
-      /**
-       * <code>.Vector born_pos = 4;</code>
-       * @return The bornPos.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornPos() {
-        if (bornPosBuilder_ == null) {
-          return bornPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
-        } else {
-          return bornPosBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector born_pos = 4;</code>
-       */
-      public Builder setBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (bornPosBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          bornPos_ = value;
-        } else {
-          bornPosBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector born_pos = 4;</code>
-       */
-      public Builder setBornPos(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (bornPosBuilder_ == null) {
-          bornPos_ = builderForValue.build();
-        } else {
-          bornPosBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector born_pos = 4;</code>
-       */
-      public Builder mergeBornPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (bornPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
-            bornPos_ != null &&
-            bornPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getBornPosBuilder().mergeFrom(value);
-          } else {
-            bornPos_ = value;
-          }
-        } else {
-          bornPosBuilder_.mergeFrom(value);
-        }
-        if (bornPos_ != null) {
-          bitField0_ |= 0x00000010;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector born_pos = 4;</code>
-       */
-      public Builder clearBornPos() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        bornPos_ = null;
-        if (bornPosBuilder_ != null) {
-          bornPosBuilder_.dispose();
-          bornPosBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector born_pos = 4;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getBornPosBuilder() {
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return internalGetBornPosFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector born_pos = 4;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornPosOrBuilder() {
-        if (bornPosBuilder_ != null) {
-          return bornPosBuilder_.getMessageOrBuilder();
-        } else {
-          return bornPos_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornPos_;
-        }
-      }
-      /**
-       * <code>.Vector born_pos = 4;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetBornPosFieldBuilder() {
-        if (bornPosBuilder_ == null) {
-          bornPosBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getBornPos(),
-                  getParentForChildren(),
-                  isClean());
-          bornPos_ = null;
-        }
-        return bornPosBuilder_;
       }
 
       private emu.grasscutter.net.proto.EntityClientExtraInfoOuterClass.EntityClientExtraInfo clientExtraInfo_;
@@ -1878,242 +1878,242 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
         return clientExtraInfoBuilder_;
       }
 
-      private emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP cCLKFDPOFML_;
+      private emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo escenarioInfo_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP, emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.Builder, emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLPOrBuilder> cCLKFDPOFMLBuilder_;
+          emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo, emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.Builder, emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfoOrBuilder> escenarioInfoBuilder_;
       /**
-       * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
-       * @return Whether the cCLKFDPOFML field is set.
+       * <code>.EntityEscenarioInfo escenario_info = 7;</code>
+       * @return Whether the escenarioInfo field is set.
        */
-      public boolean hasCCLKFDPOFML() {
+      public boolean hasEscenarioInfo() {
         return ((bitField0_ & 0x00000040) != 0);
       }
       /**
-       * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
-       * @return The cCLKFDPOFML.
+       * <code>.EntityEscenarioInfo escenario_info = 7;</code>
+       * @return The escenarioInfo.
        */
-      public emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP getCCLKFDPOFML() {
-        if (cCLKFDPOFMLBuilder_ == null) {
-          return cCLKFDPOFML_ == null ? emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.getDefaultInstance() : cCLKFDPOFML_;
+      public emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo getEscenarioInfo() {
+        if (escenarioInfoBuilder_ == null) {
+          return escenarioInfo_ == null ? emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.getDefaultInstance() : escenarioInfo_;
         } else {
-          return cCLKFDPOFMLBuilder_.getMessage();
+          return escenarioInfoBuilder_.getMessage();
         }
       }
       /**
-       * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
+       * <code>.EntityEscenarioInfo escenario_info = 7;</code>
        */
-      public Builder setCCLKFDPOFML(emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP value) {
-        if (cCLKFDPOFMLBuilder_ == null) {
+      public Builder setEscenarioInfo(emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo value) {
+        if (escenarioInfoBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          cCLKFDPOFML_ = value;
+          escenarioInfo_ = value;
         } else {
-          cCLKFDPOFMLBuilder_.setMessage(value);
+          escenarioInfoBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
+       * <code>.EntityEscenarioInfo escenario_info = 7;</code>
        */
-      public Builder setCCLKFDPOFML(
-          emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.Builder builderForValue) {
-        if (cCLKFDPOFMLBuilder_ == null) {
-          cCLKFDPOFML_ = builderForValue.build();
+      public Builder setEscenarioInfo(
+          emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.Builder builderForValue) {
+        if (escenarioInfoBuilder_ == null) {
+          escenarioInfo_ = builderForValue.build();
         } else {
-          cCLKFDPOFMLBuilder_.setMessage(builderForValue.build());
+          escenarioInfoBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
       /**
-       * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
+       * <code>.EntityEscenarioInfo escenario_info = 7;</code>
        */
-      public Builder mergeCCLKFDPOFML(emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP value) {
-        if (cCLKFDPOFMLBuilder_ == null) {
+      public Builder mergeEscenarioInfo(emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo value) {
+        if (escenarioInfoBuilder_ == null) {
           if (((bitField0_ & 0x00000040) != 0) &&
-            cCLKFDPOFML_ != null &&
-            cCLKFDPOFML_ != emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.getDefaultInstance()) {
-            getCCLKFDPOFMLBuilder().mergeFrom(value);
+            escenarioInfo_ != null &&
+            escenarioInfo_ != emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.getDefaultInstance()) {
+            getEscenarioInfoBuilder().mergeFrom(value);
           } else {
-            cCLKFDPOFML_ = value;
+            escenarioInfo_ = value;
           }
         } else {
-          cCLKFDPOFMLBuilder_.mergeFrom(value);
+          escenarioInfoBuilder_.mergeFrom(value);
         }
-        if (cCLKFDPOFML_ != null) {
+        if (escenarioInfo_ != null) {
           bitField0_ |= 0x00000040;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
+       * <code>.EntityEscenarioInfo escenario_info = 7;</code>
        */
-      public Builder clearCCLKFDPOFML() {
+      public Builder clearEscenarioInfo() {
         bitField0_ = (bitField0_ & ~0x00000040);
-        cCLKFDPOFML_ = null;
-        if (cCLKFDPOFMLBuilder_ != null) {
-          cCLKFDPOFMLBuilder_.dispose();
-          cCLKFDPOFMLBuilder_ = null;
+        escenarioInfo_ = null;
+        if (escenarioInfoBuilder_ != null) {
+          escenarioInfoBuilder_.dispose();
+          escenarioInfoBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
+       * <code>.EntityEscenarioInfo escenario_info = 7;</code>
        */
-      public emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.Builder getCCLKFDPOFMLBuilder() {
+      public emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.Builder getEscenarioInfoBuilder() {
         bitField0_ |= 0x00000040;
         onChanged();
-        return internalGetCCLKFDPOFMLFieldBuilder().getBuilder();
+        return internalGetEscenarioInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
+       * <code>.EntityEscenarioInfo escenario_info = 7;</code>
        */
-      public emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLPOrBuilder getCCLKFDPOFMLOrBuilder() {
-        if (cCLKFDPOFMLBuilder_ != null) {
-          return cCLKFDPOFMLBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfoOrBuilder getEscenarioInfoOrBuilder() {
+        if (escenarioInfoBuilder_ != null) {
+          return escenarioInfoBuilder_.getMessageOrBuilder();
         } else {
-          return cCLKFDPOFML_ == null ?
-              emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.getDefaultInstance() : cCLKFDPOFML_;
+          return escenarioInfo_ == null ?
+              emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.getDefaultInstance() : escenarioInfo_;
         }
       }
       /**
-       * <code>.GLHICJGJDLP CCLKFDPOFML = 7;</code>
+       * <code>.EntityEscenarioInfo escenario_info = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP, emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.Builder, emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLPOrBuilder> 
-          internalGetCCLKFDPOFMLFieldBuilder() {
-        if (cCLKFDPOFMLBuilder_ == null) {
-          cCLKFDPOFMLBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP, emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLP.Builder, emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.GLHICJGJDLPOrBuilder>(
-                  getCCLKFDPOFML(),
+          emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo, emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.Builder, emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfoOrBuilder> 
+          internalGetEscenarioInfoFieldBuilder() {
+        if (escenarioInfoBuilder_ == null) {
+          escenarioInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo, emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfo.Builder, emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.EntityEscenarioInfoOrBuilder>(
+                  getEscenarioInfo(),
                   getParentForChildren(),
                   isClean());
-          cCLKFDPOFML_ = null;
+          escenarioInfo_ = null;
         }
-        return cCLKFDPOFMLBuilder_;
+        return escenarioInfoBuilder_;
       }
 
-      private emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo aiInfo_;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector bornRot_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder> aiInfoBuilder_;
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> bornRotBuilder_;
       /**
-       * <code>.SceneEntityAiInfo ai_info = 3;</code>
-       * @return Whether the aiInfo field is set.
+       * <code>.Vector born_rot = 8;</code>
+       * @return Whether the bornRot field is set.
        */
-      public boolean hasAiInfo() {
+      public boolean hasBornRot() {
         return ((bitField0_ & 0x00000080) != 0);
       }
       /**
-       * <code>.SceneEntityAiInfo ai_info = 3;</code>
-       * @return The aiInfo.
+       * <code>.Vector born_rot = 8;</code>
+       * @return The bornRot.
        */
-      public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo getAiInfo() {
-        if (aiInfoBuilder_ == null) {
-          return aiInfo_ == null ? emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance() : aiInfo_;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getBornRot() {
+        if (bornRotBuilder_ == null) {
+          return bornRot_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
         } else {
-          return aiInfoBuilder_.getMessage();
+          return bornRotBuilder_.getMessage();
         }
       }
       /**
-       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       * <code>.Vector born_rot = 8;</code>
        */
-      public Builder setAiInfo(emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo value) {
-        if (aiInfoBuilder_ == null) {
+      public Builder setBornRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (bornRotBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          aiInfo_ = value;
+          bornRot_ = value;
         } else {
-          aiInfoBuilder_.setMessage(value);
+          bornRotBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       * <code>.Vector born_rot = 8;</code>
        */
-      public Builder setAiInfo(
-          emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder builderForValue) {
-        if (aiInfoBuilder_ == null) {
-          aiInfo_ = builderForValue.build();
+      public Builder setBornRot(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (bornRotBuilder_ == null) {
+          bornRot_ = builderForValue.build();
         } else {
-          aiInfoBuilder_.setMessage(builderForValue.build());
+          bornRotBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       * <code>.Vector born_rot = 8;</code>
        */
-      public Builder mergeAiInfo(emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo value) {
-        if (aiInfoBuilder_ == null) {
+      public Builder mergeBornRot(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (bornRotBuilder_ == null) {
           if (((bitField0_ & 0x00000080) != 0) &&
-            aiInfo_ != null &&
-            aiInfo_ != emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance()) {
-            getAiInfoBuilder().mergeFrom(value);
+            bornRot_ != null &&
+            bornRot_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getBornRotBuilder().mergeFrom(value);
           } else {
-            aiInfo_ = value;
+            bornRot_ = value;
           }
         } else {
-          aiInfoBuilder_.mergeFrom(value);
+          bornRotBuilder_.mergeFrom(value);
         }
-        if (aiInfo_ != null) {
+        if (bornRot_ != null) {
           bitField0_ |= 0x00000080;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       * <code>.Vector born_rot = 8;</code>
        */
-      public Builder clearAiInfo() {
+      public Builder clearBornRot() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        aiInfo_ = null;
-        if (aiInfoBuilder_ != null) {
-          aiInfoBuilder_.dispose();
-          aiInfoBuilder_ = null;
+        bornRot_ = null;
+        if (bornRotBuilder_ != null) {
+          bornRotBuilder_.dispose();
+          bornRotBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       * <code>.Vector born_rot = 8;</code>
        */
-      public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder getAiInfoBuilder() {
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getBornRotBuilder() {
         bitField0_ |= 0x00000080;
         onChanged();
-        return internalGetAiInfoFieldBuilder().getBuilder();
+        return internalGetBornRotFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       * <code>.Vector born_rot = 8;</code>
        */
-      public emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder getAiInfoOrBuilder() {
-        if (aiInfoBuilder_ != null) {
-          return aiInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getBornRotOrBuilder() {
+        if (bornRotBuilder_ != null) {
+          return bornRotBuilder_.getMessageOrBuilder();
         } else {
-          return aiInfo_ == null ?
-              emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.getDefaultInstance() : aiInfo_;
+          return bornRot_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : bornRot_;
         }
       }
       /**
-       * <code>.SceneEntityAiInfo ai_info = 3;</code>
+       * <code>.Vector born_rot = 8;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder> 
-          internalGetAiInfoFieldBuilder() {
-        if (aiInfoBuilder_ == null) {
-          aiInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfo.Builder, emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.SceneEntityAiInfoOrBuilder>(
-                  getAiInfo(),
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetBornRotFieldBuilder() {
+        if (bornRotBuilder_ == null) {
+          bornRotBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getBornRot(),
                   getParentForChildren(),
                   isClean());
-          aiInfo_ = null;
+          bornRot_ = null;
         }
-        return aiInfoBuilder_;
+        return bornRotBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:EntityAuthorityInfo)
@@ -2184,19 +2184,19 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
       "\n\031EntityAuthorityInfo.proto\032\032AbilitySync" +
       "StateInfo.proto\032$AnimatorParameterValueI" +
       "nfoPair.proto\032\033EntityClientExtraInfo.pro" +
-      "to\032\037EntityRendererChangedInfo.proto\032\021GLH" +
-      "ICJGJDLP.proto\032\027SceneEntityAiInfo.proto\032" +
-      "\014Vector.proto\"\347\002\n\023EntityAuthorityInfo\0229\n" +
-      "\025renderer_changed_info\030\002 \001(\0132\032.EntityRen" +
-      "dererChangedInfo\0227\n\016pose_para_list\030\005 \003(\013" +
-      "2\037.AnimatorParameterValueInfoPair\022\031\n\010bor" +
-      "n_rot\030\010 \001(\0132\007.Vector\022+\n\014ability_info\030\001 \001" +
-      "(\0132\025.AbilitySyncStateInfo\022\031\n\010born_pos\030\004 " +
-      "\001(\0132\007.Vector\0221\n\021client_extra_info\030\006 \001(\0132" +
-      "\026.EntityClientExtraInfo\022!\n\013CCLKFDPOFML\030\007" +
-      " \001(\0132\014.GLHICJGJDLP\022#\n\007ai_info\030\003 \001(\0132\022.Sc" +
-      "eneEntityAiInfoB\033\n\031emu.grasscutter.net.p" +
-      "rotob\006proto3"
+      "to\032\031EntityEscenarioInfo.proto\032\037EntityRen" +
+      "dererChangedInfo.proto\032\027SceneEntityAiInf" +
+      "o.proto\032\014Vector.proto\"\362\002\n\023EntityAuthorit" +
+      "yInfo\022+\n\014ability_info\030\001 \001(\0132\025.AbilitySyn" +
+      "cStateInfo\0229\n\025renderer_changed_info\030\002 \001(" +
+      "\0132\032.EntityRendererChangedInfo\022#\n\007ai_info" +
+      "\030\003 \001(\0132\022.SceneEntityAiInfo\022\031\n\010born_pos\030\004" +
+      " \001(\0132\007.Vector\0227\n\016pose_para_list\030\005 \003(\0132\037." +
+      "AnimatorParameterValueInfoPair\0221\n\021client" +
+      "_extra_info\030\006 \001(\0132\026.EntityClientExtraInf" +
+      "o\022,\n\016escenario_info\030\007 \001(\0132\024.EntityEscena" +
+      "rioInfo\022\031\n\010born_rot\030\010 \001(\0132\007.VectorB\033\n\031em" +
+      "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -2204,8 +2204,8 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
           emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.EntityClientExtraInfoOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.VectorOuterClass.getDescriptor(),
         });
@@ -2214,13 +2214,13 @@ public final class EntityAuthorityInfoOuterClass extends com.google.protobuf.Gen
     internal_static_EntityAuthorityInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EntityAuthorityInfo_descriptor,
-        new java.lang.String[] { "RendererChangedInfo", "PoseParaList", "BornRot", "AbilityInfo", "BornPos", "ClientExtraInfo", "CCLKFDPOFML", "AiInfo", });
+        new java.lang.String[] { "AbilityInfo", "RendererChangedInfo", "AiInfo", "BornPos", "PoseParaList", "ClientExtraInfo", "EscenarioInfo", "BornRot", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AbilitySyncStateInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.AnimatorParameterValueInfoPairOuterClass.getDescriptor();
     emu.grasscutter.net.proto.EntityClientExtraInfoOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.EntityEscenarioInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.EntityRendererChangedInfoOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.GLHICJGJDLPOuterClass.getDescriptor();
     emu.grasscutter.net.proto.SceneEntityAiInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

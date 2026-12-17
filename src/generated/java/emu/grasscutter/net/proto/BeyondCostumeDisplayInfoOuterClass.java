@@ -54,10 +54,6 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
     int getDisplayStyleIndexList(int index);
   }
   /**
-   * <pre>
-   * Pinned 7.2 reference; unresolved field names retained.
-   * </pre>
-   *
    * Protobuf type {@code BeyondCostumeDisplayInfo}
    */
   public static final class BeyondCostumeDisplayInfo extends
@@ -332,10 +328,6 @@ public final class BeyondCostumeDisplayInfoOuterClass extends com.google.protobu
       return builder;
     }
     /**
-     * <pre>
-     * Pinned 7.2 reference; unresolved field names retained.
-     * </pre>
-     *
      * Protobuf type {@code BeyondCostumeDisplayInfo}
      */
     public static final class Builder extends

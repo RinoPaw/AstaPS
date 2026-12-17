@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeTeam.proto";
+
+message _DiversityBattleEnterInfo {
+  bool _is_restart = 4;
+  uint32 ECKKDJJOIIG = 8;
+  uint32 difficulty_id = 12;
+  bool MJFOPMGMMBC = 14;
+  repeated LeyLineChallengeTeam team_list = 15;
+}

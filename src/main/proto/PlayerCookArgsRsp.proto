@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 814
 message PlayerCookArgsRsp {
-  float qte_range_ratio = 15;
-  int32 retcode = 3;
+  float qte_range_ratio = 5;
+  int32 retcode = 11;
 }

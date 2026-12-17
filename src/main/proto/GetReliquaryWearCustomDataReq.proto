@@ -1,8 +1,9 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-
+// CmdId: 25860
 message GetReliquaryWearCustomDataReq {
-  uint32 avatar_id = 5;
-  uint32 _avatar_element_type = 10;
+  uint32 avatar_id = 4;
+  uint32 _avatar_element_type = 15;
 }

@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum PuzzleFighterCounterType {
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_NONE = 0;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_SUB_HP_BY_ELIMINATE = 1;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_SUB_HP_BY_SKILL = 2;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_SUB_HP_BY_CLEAR_ALL = 3;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_BARRIER = 4;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_HEAL_HP_BY_SKILL = 5;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_ADD_BARRIER_TO_OPPO = 6;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_ADD_ENERGY = 7;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_HEAL_HP = 8;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_NORMAL_DAMAGE = 9;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_BURN_DAMAGE = 10;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_BRICK_QUEUE_CHANGE = 11;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_BARRIER_DEF = 12;
+  PuzzleFighterCounterType_PUZZLE_FIGHTER_COUNTER_PREVIEW_SUB_HP = 13;
+}

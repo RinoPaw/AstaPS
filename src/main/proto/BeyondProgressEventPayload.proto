@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "JKIHCCCFEIK.proto";
+import "NFDLBEKAFFB.proto";
+import "_NormalAchievement.proto";
+import "_PaidDlcUnlock.proto";
+import "_PlatinumAchievement.proto";
+import "_Rank.proto";
+import "_TierUp.proto";
+
+message BeyondProgressEventPayload {
+  JKIHCCCFEIK player_info = 1;
+  NFDLBEKAFFB KBDEDFAGADG = 2;
+  oneof detail {
+    _TierUp tier_up = 3;
+    _Rank rank = 4;
+    _NormalAchievement normal_achievement = 5;
+    _PlatinumAchievement platinum_achievement = 6;
+    bool is_collect = 7;
+    _PaidDlcUnlock paid_dlc_unlock = 8;
+  }
+}

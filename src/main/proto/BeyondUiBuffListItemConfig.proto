@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondUiBuffListItemBaseConfig.proto";
+import "BeyondUiBuffListItemBuffMappingConfig.proto";
+import "LIONJFINMPN.proto";
+
+message BeyondUiBuffListItemConfig {
+  message BuffEditData {
+    repeated BeyondUiBuffListItemBuffMappingConfig GBEGJPNMJBP = 1;
+  }
+  message ValueEditData {
+    repeated LIONJFINMPN variable_mapping_list = 1;
+  }
+  BeyondUiBuffListItemBaseConfig base_edit_data = 1;
+  BeyondUiBuffListItemConfig.ValueEditData value_edit_data = 2;
+  int32 item_id = 3;
+  BeyondUiBuffListItemConfig.BuffEditData buff_edit_data = 5;
+}

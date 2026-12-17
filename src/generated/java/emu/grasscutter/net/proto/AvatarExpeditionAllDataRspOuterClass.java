@@ -31,6 +31,12 @@ public final class AvatarExpeditionAllDataRspOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 expedition_count_limit = 7;</code>
+     * @return The expeditionCountLimit.
+     */
+    int getExpeditionCountLimit();
+
+    /**
      * <code>map&lt;uint64, .AvatarExpeditionInfo&gt; expedition_info_map = 8;</code>
      */
     int getExpeditionInfoMapCount();
@@ -65,35 +71,33 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         long key);
 
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @return A list containing the openExpeditionList.
      */
     java.util.List<java.lang.Integer> getOpenExpeditionListList();
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @return The count of openExpeditionList.
      */
     int getOpenExpeditionListCount();
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @param index The index of the element to return.
      * @return The openExpeditionList at the given index.
      */
     int getOpenExpeditionList(int index);
 
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     int getRetcode();
-
-    /**
-     * <code>uint32 expedition_count_limit = 7;</code>
-     * @return The expeditionCountLimit.
-     */
-    int getExpeditionCountLimit();
   }
   /**
+   * <pre>
+   * CmdId: 8076
+   * </pre>
+   *
    * Protobuf type {@code AvatarExpeditionAllDataRsp}
    */
   public static final class AvatarExpeditionAllDataRsp extends
@@ -146,6 +150,17 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       return emu.grasscutter.net.proto.AvatarExpeditionAllDataRspOuterClass.internal_static_AvatarExpeditionAllDataRsp_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.AvatarExpeditionAllDataRspOuterClass.AvatarExpeditionAllDataRsp.class, emu.grasscutter.net.proto.AvatarExpeditionAllDataRspOuterClass.AvatarExpeditionAllDataRsp.Builder.class);
+    }
+
+    public static final int EXPEDITION_COUNT_LIMIT_FIELD_NUMBER = 7;
+    private int expeditionCountLimit_ = 0;
+    /**
+     * <code>uint32 expedition_count_limit = 7;</code>
+     * @return The expeditionCountLimit.
+     */
+    @java.lang.Override
+    public int getExpeditionCountLimit() {
+      return expeditionCountLimit_;
     }
 
     public static final int EXPEDITION_INFO_MAP_FIELD_NUMBER = 8;
@@ -227,12 +242,12 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       return map.get(key);
     }
 
-    public static final int OPEN_EXPEDITION_LIST_FIELD_NUMBER = 6;
+    public static final int OPEN_EXPEDITION_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList openExpeditionList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @return A list containing the openExpeditionList.
      */
     @java.lang.Override
@@ -241,14 +256,14 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       return openExpeditionList_;
     }
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @return The count of openExpeditionList.
      */
     public int getOpenExpeditionListCount() {
       return openExpeditionList_.size();
     }
     /**
-     * <code>repeated uint32 open_expedition_list = 6;</code>
+     * <code>repeated uint32 open_expedition_list = 9;</code>
      * @param index The index of the element to return.
      * @return The openExpeditionList at the given index.
      */
@@ -257,26 +272,15 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     }
     private int openExpeditionListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 14;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 14;</code>
      * @return The retcode.
      */
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
-    }
-
-    public static final int EXPEDITION_COUNT_LIMIT_FIELD_NUMBER = 7;
-    private int expeditionCountLimit_ = 0;
-    /**
-     * <code>uint32 expedition_count_limit = 7;</code>
-     * @return The expeditionCountLimit.
-     */
-    @java.lang.Override
-    public int getExpeditionCountLimit() {
-      return expeditionCountLimit_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -294,16 +298,6 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
-      }
-      if (getOpenExpeditionListList().size() > 0) {
-        output.writeUInt32NoTag(50);
-        output.writeUInt32NoTag(openExpeditionListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < openExpeditionList_.size(); i++) {
-        output.writeUInt32NoTag(openExpeditionList_.getInt(i));
-      }
       if (expeditionCountLimit_ != 0) {
         output.writeUInt32(7, expeditionCountLimit_);
       }
@@ -313,13 +307,33 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
           internalGetExpeditionInfoMap(),
           ExpeditionInfoMapDefaultEntryHolder.defaultEntry,
           8);
+      if (getOpenExpeditionListList().size() > 0) {
+        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(openExpeditionListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < openExpeditionList_.size(); i++) {
+        output.writeUInt32NoTag(openExpeditionList_.getInt(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(14, retcode_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
+      if (expeditionCountLimit_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
+          .computeUInt32Size(7, expeditionCountLimit_);
+      }
+      for (java.util.Map.Entry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> entry
+           : internalGetExpeditionInfoMap().getMap().entrySet()) {
+        com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
+        expeditionInfoMap__ = ExpeditionInfoMapDefaultEntryHolder.defaultEntry.newBuilderForType()
+            .setKey(entry.getKey())
+            .setValue(entry.getValue())
+            .buildPartial();
+        size += com.google.protobuf.CodedOutputStream
+            .computeMessageSize(8, expeditionInfoMap__);
       }
       {
         int dataSize = 0;
@@ -335,19 +349,9 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         }
         openExpeditionListMemoizedSerializedSize = dataSize;
       }
-      if (expeditionCountLimit_ != 0) {
+      if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, expeditionCountLimit_);
-      }
-      for (java.util.Map.Entry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> entry
-           : internalGetExpeditionInfoMap().getMap().entrySet()) {
-        com.google.protobuf.MapEntry<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
-        expeditionInfoMap__ = ExpeditionInfoMapDefaultEntryHolder.defaultEntry.newBuilderForType()
-            .setKey(entry.getKey())
-            .setValue(entry.getValue())
-            .buildPartial();
-        size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(8, expeditionInfoMap__);
+          .computeInt32Size(14, retcode_);
       }
       return size;
     }
@@ -373,14 +377,14 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       }
       emu.grasscutter.net.proto.AvatarExpeditionAllDataRspOuterClass.AvatarExpeditionAllDataRsp other = (emu.grasscutter.net.proto.AvatarExpeditionAllDataRspOuterClass.AvatarExpeditionAllDataRsp) obj;
 
+      if (getExpeditionCountLimit()
+          != other.getExpeditionCountLimit()) return false;
       if (!internalGetExpeditionInfoMap().equals(
           other.internalGetExpeditionInfoMap())) return false;
       if (!getOpenExpeditionListList()
           .equals(other.getOpenExpeditionListList())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
-      if (getExpeditionCountLimit()
-          != other.getExpeditionCountLimit()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -392,6 +396,8 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + EXPEDITION_COUNT_LIMIT_FIELD_NUMBER;
+      hash = (53 * hash) + getExpeditionCountLimit();
       if (!internalGetExpeditionInfoMap().getMap().isEmpty()) {
         hash = (37 * hash) + EXPEDITION_INFO_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetExpeditionInfoMap().hashCode();
@@ -402,8 +408,6 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       }
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
-      hash = (37 * hash) + EXPEDITION_COUNT_LIMIT_FIELD_NUMBER;
-      hash = (53 * hash) + getExpeditionCountLimit();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -502,6 +506,10 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8076
+     * </pre>
+     *
      * Protobuf type {@code AvatarExpeditionAllDataRsp}
      */
     public static final class Builder extends
@@ -557,10 +565,10 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        expeditionCountLimit_ = 0;
         internalGetMutableExpeditionInfoMap().clear();
         openExpeditionList_ = emptyIntList();
         retcode_ = 0;
-        expeditionCountLimit_ = 0;
         return this;
       }
 
@@ -595,17 +603,17 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       private void buildPartial0(emu.grasscutter.net.proto.AvatarExpeditionAllDataRspOuterClass.AvatarExpeditionAllDataRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.expeditionInfoMap_ = internalGetExpeditionInfoMap().build(ExpeditionInfoMapDefaultEntryHolder.defaultEntry);
+          result.expeditionCountLimit_ = expeditionCountLimit_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.expeditionInfoMap_ = internalGetExpeditionInfoMap().build(ExpeditionInfoMapDefaultEntryHolder.defaultEntry);
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           openExpeditionList_.makeImmutable();
           result.openExpeditionList_ = openExpeditionList_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.retcode_ = retcode_;
-        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.expeditionCountLimit_ = expeditionCountLimit_;
+          result.retcode_ = retcode_;
         }
       }
 
@@ -621,14 +629,17 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarExpeditionAllDataRspOuterClass.AvatarExpeditionAllDataRsp other) {
         if (other == emu.grasscutter.net.proto.AvatarExpeditionAllDataRspOuterClass.AvatarExpeditionAllDataRsp.getDefaultInstance()) return this;
+        if (other.getExpeditionCountLimit() != 0) {
+          setExpeditionCountLimit(other.getExpeditionCountLimit());
+        }
         internalGetMutableExpeditionInfoMap().mergeFrom(
             other.internalGetExpeditionInfoMap());
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         if (!other.openExpeditionList_.isEmpty()) {
           if (openExpeditionList_.isEmpty()) {
             openExpeditionList_ = other.openExpeditionList_;
             openExpeditionList_.makeImmutable();
-            bitField0_ |= 0x00000002;
+            bitField0_ |= 0x00000004;
           } else {
             ensureOpenExpeditionListIsMutable();
             openExpeditionList_.addAll(other.openExpeditionList_);
@@ -637,9 +648,6 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
-        }
-        if (other.getExpeditionCountLimit() != 0) {
-          setExpeditionCountLimit(other.getExpeditionCountLimit());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -665,30 +673,9 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
               case 0:
                 done = true;
                 break;
-              case 32: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 48: {
-                int v = input.readUInt32();
-                ensureOpenExpeditionListIsMutable();
-                openExpeditionList_.addInt(v);
-                break;
-              } // case 48
-              case 50: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureOpenExpeditionListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  openExpeditionList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 50
               case 56: {
                 expeditionCountLimit_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 56
               case 66: {
@@ -697,9 +684,30 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
                     ExpeditionInfoMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableExpeditionInfoMap().ensureBuilderMap().put(
                     expeditionInfoMap__.getKey(), expeditionInfoMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 66
+              case 72: {
+                int v = input.readUInt32();
+                ensureOpenExpeditionListIsMutable();
+                openExpeditionList_.addInt(v);
+                break;
+              } // case 72
+              case 74: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureOpenExpeditionListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  openExpeditionList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 74
+              case 112: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -716,6 +724,38 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return this;
       }
       private int bitField0_;
+
+      private int expeditionCountLimit_ ;
+      /**
+       * <code>uint32 expedition_count_limit = 7;</code>
+       * @return The expeditionCountLimit.
+       */
+      @java.lang.Override
+      public int getExpeditionCountLimit() {
+        return expeditionCountLimit_;
+      }
+      /**
+       * <code>uint32 expedition_count_limit = 7;</code>
+       * @param value The expeditionCountLimit to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpeditionCountLimit(int value) {
+
+        expeditionCountLimit_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 expedition_count_limit = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearExpeditionCountLimit() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        expeditionCountLimit_ = 0;
+        onChanged();
+        return this;
+      }
 
       private static final class ExpeditionInfoMapConverter implements com.google.protobuf.MapFieldBuilder.Converter<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfoOrBuilder, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo> {
         @java.lang.Override
@@ -745,7 +785,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         if (expeditionInfoMap_ == null) {
           expeditionInfoMap_ = new com.google.protobuf.MapFieldBuilder<>(expeditionInfoMapConverter);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return expeditionInfoMap_;
       }
@@ -803,7 +843,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return expeditionInfoMapConverter.build(map.get(key));
       }
       public Builder clearExpeditionInfoMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         internalGetMutableExpeditionInfoMap().clear();
         return this;
       }
@@ -823,7 +863,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
       @java.lang.Deprecated
       public java.util.Map<java.lang.Long, emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo>
           getMutableExpeditionInfoMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return internalGetMutableExpeditionInfoMap().ensureMessageMap();
       }
       /**
@@ -836,7 +876,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         java.util.Objects.requireNonNull(value, "map value");
         internalGetMutableExpeditionInfoMap().ensureBuilderMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
@@ -850,7 +890,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         }
         internalGetMutableExpeditionInfoMap().ensureBuilderMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
@@ -876,10 +916,10 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         if (!openExpeditionList_.isModifiable()) {
           openExpeditionList_ = makeMutableCopy(openExpeditionList_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @return A list containing the openExpeditionList.
        */
       public java.util.List<java.lang.Integer>
@@ -888,14 +928,14 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return openExpeditionList_;
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @return The count of openExpeditionList.
        */
       public int getOpenExpeditionListCount() {
         return openExpeditionList_.size();
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @param index The index of the element to return.
        * @return The openExpeditionList at the given index.
        */
@@ -903,7 +943,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return openExpeditionList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The openExpeditionList to set.
        * @return This builder for chaining.
@@ -913,12 +953,12 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
 
         ensureOpenExpeditionListIsMutable();
         openExpeditionList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @param value The openExpeditionList to add.
        * @return This builder for chaining.
        */
@@ -926,12 +966,12 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
 
         ensureOpenExpeditionListIsMutable();
         openExpeditionList_.addInt(value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @param values The openExpeditionList to add.
        * @return This builder for chaining.
        */
@@ -940,24 +980,24 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         ensureOpenExpeditionListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, openExpeditionList_);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 open_expedition_list = 6;</code>
+       * <code>repeated uint32 open_expedition_list = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearOpenExpeditionList() {
         openExpeditionList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 14;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -965,56 +1005,24 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 14;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
       public Builder setRetcode(int value) {
 
         retcode_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        retcode_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int expeditionCountLimit_ ;
-      /**
-       * <code>uint32 expedition_count_limit = 7;</code>
-       * @return The expeditionCountLimit.
-       */
-      @java.lang.Override
-      public int getExpeditionCountLimit() {
-        return expeditionCountLimit_;
-      }
-      /**
-       * <code>uint32 expedition_count_limit = 7;</code>
-       * @param value The expeditionCountLimit to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExpeditionCountLimit(int value) {
-
-        expeditionCountLimit_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 expedition_count_limit = 7;</code>
+       * <code>int32 retcode = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearExpeditionCountLimit() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        expeditionCountLimit_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -1091,11 +1099,11 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     java.lang.String[] descriptorData = {
       "\n AvatarExpeditionAllDataRsp.proto\032\032Avat" +
       "arExpeditionInfo.proto\"\215\002\n\032AvatarExpedit" +
-      "ionAllDataRsp\022O\n\023expedition_info_map\030\010 \003" +
-      "(\01322.AvatarExpeditionAllDataRsp.Expediti" +
-      "onInfoMapEntry\022\034\n\024open_expedition_list\030\006" +
-      " \003(\r\022\017\n\007retcode\030\004 \001(\005\022\036\n\026expedition_coun" +
-      "t_limit\030\007 \001(\r\032O\n\026ExpeditionInfoMapEntry\022" +
+      "ionAllDataRsp\022\036\n\026expedition_count_limit\030" +
+      "\007 \001(\r\022O\n\023expedition_info_map\030\010 \003(\01322.Ava" +
+      "tarExpeditionAllDataRsp.ExpeditionInfoMa" +
+      "pEntry\022\034\n\024open_expedition_list\030\t \003(\r\022\017\n\007" +
+      "retcode\030\016 \001(\005\032O\n\026ExpeditionInfoMapEntry\022" +
       "\013\n\003key\030\001 \001(\004\022$\n\005value\030\002 \001(\0132\025.AvatarExpe" +
       "ditionInfo:\0028\001B\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
@@ -1110,7 +1118,7 @@ emu.grasscutter.net.proto.AvatarExpeditionInfoOuterClass.AvatarExpeditionInfo de
     internal_static_AvatarExpeditionAllDataRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarExpeditionAllDataRsp_descriptor,
-        new java.lang.String[] { "ExpeditionInfoMap", "OpenExpeditionList", "Retcode", "ExpeditionCountLimit", });
+        new java.lang.String[] { "ExpeditionCountLimit", "ExpeditionInfoMap", "OpenExpeditionList", "Retcode", });
     internal_static_AvatarExpeditionAllDataRsp_ExpeditionInfoMapEntry_descriptor =
       internal_static_AvatarExpeditionAllDataRsp_descriptor.getNestedType(0);
     internal_static_AvatarExpeditionAllDataRsp_ExpeditionInfoMapEntry_fieldAccessorTable = new

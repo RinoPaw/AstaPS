@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message HomeFurnitureCustomSuiteData {
-  Vector spawn_pos = 7;
-  repeated int32 included_furniture_index_list = 5;
-  uint32 guid = 3;
+  repeated int32 included_furniture_index_list = 2;
+  uint32 guid = 14;
+  Vector spawn_pos = 15;
 }

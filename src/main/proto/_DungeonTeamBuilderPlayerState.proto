@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum _DungeonTeamBuilderPlayerState {
+  _DungeonTeamBuilderPlayerState_IDLE = 0;
+  _DungeonTeamBuilderPlayerState_CHANGING_AVATAR = 1;
+  _DungeonTeamBuilderPlayerState_READY = 2;
+}

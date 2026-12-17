@@ -31,51 +31,51 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> 
-        getVoteRecordListList();
-    /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord getVoteRecordList(int index);
-    /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    int getVoteRecordListCount();
-    /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> 
-        getVoteRecordListOrBuilderList();
-    /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder getVoteRecordListOrBuilder(
-        int index);
-
-    /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData> 
         getLevelDataListList();
     /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData getLevelDataList(int index);
     /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     int getLevelDataListCount();
     /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelDataOrBuilder> 
         getLevelDataListOrBuilderList();
     /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelDataOrBuilder getLevelDataListOrBuilder(
+        int index);
+
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> 
+        getVoteRecordListList();
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord getVoteRecordList(int index);
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    int getVoteRecordListCount();
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> 
+        getVoteRecordListOrBuilderList();
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder getVoteRecordListOrBuilder(
         int index);
   }
   /**
@@ -100,8 +100,8 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private _ShortVideoDetailInfo() {
-      VoteRecordList_ = java.util.Collections.emptyList();
       levelDataList_ = java.util.Collections.emptyList();
+      VoteRecordList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -122,59 +122,18 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.ShortVideoDetailInfo._ShortVideoDetailInfo.class, emu.grasscutter.net.proto.ShortVideoDetailInfo._ShortVideoDetailInfo.Builder.class);
     }
 
-    public static final int _VOTE_RECORD_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> VoteRecordList_;
-    /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> getVoteRecordListList() {
-      return VoteRecordList_;
-    }
-    /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> 
-        getVoteRecordListOrBuilderList() {
-      return VoteRecordList_;
-    }
-    /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    @java.lang.Override
-    public int getVoteRecordListCount() {
-      return VoteRecordList_.size();
-    }
-    /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord getVoteRecordList(int index) {
-      return VoteRecordList_.get(index);
-    }
-    /**
-     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder getVoteRecordListOrBuilder(
-        int index) {
-      return VoteRecordList_.get(index);
-    }
-
-    public static final int LEVEL_DATA_LIST_FIELD_NUMBER = 8;
+    public static final int LEVEL_DATA_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData> levelDataList_;
     /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData> getLevelDataListList() {
       return levelDataList_;
     }
     /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelDataOrBuilder> 
@@ -182,26 +141,67 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
       return levelDataList_;
     }
     /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     @java.lang.Override
     public int getLevelDataListCount() {
       return levelDataList_.size();
     }
     /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData getLevelDataList(int index) {
       return levelDataList_.get(index);
     }
     /**
-     * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+     * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelDataOrBuilder getLevelDataListOrBuilder(
         int index) {
       return levelDataList_.get(index);
+    }
+
+    public static final int _VOTE_RECORD_LIST_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> VoteRecordList_;
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> getVoteRecordListList() {
+      return VoteRecordList_;
+    }
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> 
+        getVoteRecordListOrBuilderList() {
+      return VoteRecordList_;
+    }
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    @java.lang.Override
+    public int getVoteRecordListCount() {
+      return VoteRecordList_.size();
+    }
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord getVoteRecordList(int index) {
+      return VoteRecordList_.get(index);
+    }
+    /**
+     * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder getVoteRecordListOrBuilder(
+        int index) {
+      return VoteRecordList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -219,10 +219,10 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelDataList_.size(); i++) {
-        output.writeMessage(8, levelDataList_.get(i));
+        output.writeMessage(1, levelDataList_.get(i));
       }
       for (int i = 0; i < VoteRecordList_.size(); i++) {
-        output.writeMessage(15, VoteRecordList_.get(i));
+        output.writeMessage(5, VoteRecordList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -270,10 +270,10 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.ShortVideoDetailInfo._ShortVideoDetailInfo other = (emu.grasscutter.net.proto.ShortVideoDetailInfo._ShortVideoDetailInfo) obj;
 
-      if (!getVoteRecordListList()
-          .equals(other.getVoteRecordListList())) return false;
       if (!getLevelDataListList()
           .equals(other.getLevelDataListList())) return false;
+      if (!getVoteRecordListList()
+          .equals(other.getVoteRecordListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -285,13 +285,13 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getVoteRecordListCount() > 0) {
-        hash = (37 * hash) + _VOTE_RECORD_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getVoteRecordListList().hashCode();
-      }
       if (getLevelDataListCount() > 0) {
         hash = (37 * hash) + LEVEL_DATA_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getLevelDataListList().hashCode();
+      }
+      if (getVoteRecordListCount() > 0) {
+        hash = (37 * hash) + _VOTE_RECORD_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getVoteRecordListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -424,18 +424,18 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (VoteRecordListBuilder_ == null) {
-          VoteRecordList_ = java.util.Collections.emptyList();
-        } else {
-          VoteRecordList_ = null;
-          VoteRecordListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
         if (levelDataListBuilder_ == null) {
           levelDataList_ = java.util.Collections.emptyList();
         } else {
           levelDataList_ = null;
           levelDataListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000001);
+        if (VoteRecordListBuilder_ == null) {
+          VoteRecordList_ = java.util.Collections.emptyList();
+        } else {
+          VoteRecordList_ = null;
+          VoteRecordListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         return this;
@@ -471,23 +471,23 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.ShortVideoDetailInfo._ShortVideoDetailInfo result) {
-        if (VoteRecordListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            VoteRecordList_ = java.util.Collections.unmodifiableList(VoteRecordList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.VoteRecordList_ = VoteRecordList_;
-        } else {
-          result.VoteRecordList_ = VoteRecordListBuilder_.build();
-        }
         if (levelDataListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             levelDataList_ = java.util.Collections.unmodifiableList(levelDataList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.levelDataList_ = levelDataList_;
         } else {
           result.levelDataList_ = levelDataListBuilder_.build();
+        }
+        if (VoteRecordListBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0)) {
+            VoteRecordList_ = java.util.Collections.unmodifiableList(VoteRecordList_);
+            bitField0_ = (bitField0_ & ~0x00000002);
+          }
+          result.VoteRecordList_ = VoteRecordList_;
+        } else {
+          result.VoteRecordList_ = VoteRecordListBuilder_.build();
         }
       }
 
@@ -507,37 +507,11 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShortVideoDetailInfo._ShortVideoDetailInfo other) {
         if (other == emu.grasscutter.net.proto.ShortVideoDetailInfo._ShortVideoDetailInfo.getDefaultInstance()) return this;
-        if (VoteRecordListBuilder_ == null) {
-          if (!other.VoteRecordList_.isEmpty()) {
-            if (VoteRecordList_.isEmpty()) {
-              VoteRecordList_ = other.VoteRecordList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureVoteRecordListIsMutable();
-              VoteRecordList_.addAll(other.VoteRecordList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.VoteRecordList_.isEmpty()) {
-            if (VoteRecordListBuilder_.isEmpty()) {
-              VoteRecordListBuilder_.dispose();
-              VoteRecordListBuilder_ = null;
-              VoteRecordList_ = other.VoteRecordList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              VoteRecordListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetVoteRecordListFieldBuilder() : null;
-            } else {
-              VoteRecordListBuilder_.addAllMessages(other.VoteRecordList_);
-            }
-          }
-        }
         if (levelDataListBuilder_ == null) {
           if (!other.levelDataList_.isEmpty()) {
             if (levelDataList_.isEmpty()) {
               levelDataList_ = other.levelDataList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureLevelDataListIsMutable();
               levelDataList_.addAll(other.levelDataList_);
@@ -550,12 +524,38 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
               levelDataListBuilder_.dispose();
               levelDataListBuilder_ = null;
               levelDataList_ = other.levelDataList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               levelDataListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetLevelDataListFieldBuilder() : null;
             } else {
               levelDataListBuilder_.addAllMessages(other.levelDataList_);
+            }
+          }
+        }
+        if (VoteRecordListBuilder_ == null) {
+          if (!other.VoteRecordList_.isEmpty()) {
+            if (VoteRecordList_.isEmpty()) {
+              VoteRecordList_ = other.VoteRecordList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+            } else {
+              ensureVoteRecordListIsMutable();
+              VoteRecordList_.addAll(other.VoteRecordList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.VoteRecordList_.isEmpty()) {
+            if (VoteRecordListBuilder_.isEmpty()) {
+              VoteRecordListBuilder_.dispose();
+              VoteRecordListBuilder_ = null;
+              VoteRecordList_ = other.VoteRecordList_;
+              bitField0_ = (bitField0_ & ~0x00000002);
+              VoteRecordListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetVoteRecordListFieldBuilder() : null;
+            } else {
+              VoteRecordListBuilder_.addAllMessages(other.VoteRecordList_);
             }
           }
         }
@@ -583,7 +583,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 66: {
+              case 10: {
                 emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.parser(),
@@ -595,8 +595,8 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
                   levelDataListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
-              case 122: {
+              } // case 10
+              case 42: {
                 emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.parser(),
@@ -608,7 +608,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
                   VoteRecordListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 122
+              } // case 42
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -626,246 +626,12 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> VoteRecordList_ =
-        java.util.Collections.emptyList();
-      private void ensureVoteRecordListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          VoteRecordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord>(VoteRecordList_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> VoteRecordListBuilder_;
-
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> getVoteRecordListList() {
-        if (VoteRecordListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(VoteRecordList_);
-        } else {
-          return VoteRecordListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public int getVoteRecordListCount() {
-        if (VoteRecordListBuilder_ == null) {
-          return VoteRecordList_.size();
-        } else {
-          return VoteRecordListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord getVoteRecordList(int index) {
-        if (VoteRecordListBuilder_ == null) {
-          return VoteRecordList_.get(index);
-        } else {
-          return VoteRecordListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public Builder setVoteRecordList(
-          int index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord value) {
-        if (VoteRecordListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureVoteRecordListIsMutable();
-          VoteRecordList_.set(index, value);
-          onChanged();
-        } else {
-          VoteRecordListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public Builder setVoteRecordList(
-          int index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder builderForValue) {
-        if (VoteRecordListBuilder_ == null) {
-          ensureVoteRecordListIsMutable();
-          VoteRecordList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          VoteRecordListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public Builder addVoteRecordList(emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord value) {
-        if (VoteRecordListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureVoteRecordListIsMutable();
-          VoteRecordList_.add(value);
-          onChanged();
-        } else {
-          VoteRecordListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public Builder addVoteRecordList(
-          int index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord value) {
-        if (VoteRecordListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureVoteRecordListIsMutable();
-          VoteRecordList_.add(index, value);
-          onChanged();
-        } else {
-          VoteRecordListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public Builder addVoteRecordList(
-          emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder builderForValue) {
-        if (VoteRecordListBuilder_ == null) {
-          ensureVoteRecordListIsMutable();
-          VoteRecordList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          VoteRecordListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public Builder addVoteRecordList(
-          int index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder builderForValue) {
-        if (VoteRecordListBuilder_ == null) {
-          ensureVoteRecordListIsMutable();
-          VoteRecordList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          VoteRecordListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public Builder addAllVoteRecordList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> values) {
-        if (VoteRecordListBuilder_ == null) {
-          ensureVoteRecordListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, VoteRecordList_);
-          onChanged();
-        } else {
-          VoteRecordListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public Builder clearVoteRecordList() {
-        if (VoteRecordListBuilder_ == null) {
-          VoteRecordList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          VoteRecordListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public Builder removeVoteRecordList(int index) {
-        if (VoteRecordListBuilder_ == null) {
-          ensureVoteRecordListIsMutable();
-          VoteRecordList_.remove(index);
-          onChanged();
-        } else {
-          VoteRecordListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder getVoteRecordListBuilder(
-          int index) {
-        return internalGetVoteRecordListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder getVoteRecordListOrBuilder(
-          int index) {
-        if (VoteRecordListBuilder_ == null) {
-          return VoteRecordList_.get(index);  } else {
-          return VoteRecordListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> 
-           getVoteRecordListOrBuilderList() {
-        if (VoteRecordListBuilder_ != null) {
-          return VoteRecordListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(VoteRecordList_);
-        }
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder addVoteRecordListBuilder() {
-        return internalGetVoteRecordListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder addVoteRecordListBuilder(
-          int index) {
-        return internalGetVoteRecordListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 15;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder> 
-           getVoteRecordListBuilderList() {
-        return internalGetVoteRecordListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> 
-          internalGetVoteRecordListFieldBuilder() {
-        if (VoteRecordListBuilder_ == null) {
-          VoteRecordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder>(
-                  VoteRecordList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          VoteRecordList_ = null;
-        }
-        return VoteRecordListBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData> levelDataList_ =
         java.util.Collections.emptyList();
       private void ensureLevelDataListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           levelDataList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData>(levelDataList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -873,7 +639,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
           emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelDataOrBuilder> levelDataListBuilder_;
 
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData> getLevelDataListList() {
         if (levelDataListBuilder_ == null) {
@@ -883,7 +649,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public int getLevelDataListCount() {
         if (levelDataListBuilder_ == null) {
@@ -893,7 +659,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData getLevelDataList(int index) {
         if (levelDataListBuilder_ == null) {
@@ -903,7 +669,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public Builder setLevelDataList(
           int index, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData value) {
@@ -918,7 +684,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public Builder setLevelDataList(
           int index, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder builderForValue) {
@@ -932,7 +698,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public Builder addLevelDataList(emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData value) {
         if (levelDataListBuilder_ == null) {
@@ -946,7 +712,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public Builder addLevelDataList(
           int index, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData value) {
@@ -961,7 +727,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public Builder addLevelDataList(
           emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder builderForValue) {
@@ -975,7 +741,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public Builder addLevelDataList(
           int index, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder builderForValue) {
@@ -989,7 +755,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public Builder addAllLevelDataList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData> values) {
@@ -1004,12 +770,12 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public Builder clearLevelDataList() {
         if (levelDataListBuilder_ == null) {
           levelDataList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           levelDataListBuilder_.clear();
@@ -1017,7 +783,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public Builder removeLevelDataList(int index) {
         if (levelDataListBuilder_ == null) {
@@ -1030,14 +796,14 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder getLevelDataListBuilder(
           int index) {
         return internalGetLevelDataListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelDataOrBuilder getLevelDataListOrBuilder(
           int index) {
@@ -1047,7 +813,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelDataOrBuilder> 
            getLevelDataListOrBuilderList() {
@@ -1058,14 +824,14 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
         }
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder addLevelDataListBuilder() {
         return internalGetLevelDataListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder addLevelDataListBuilder(
           int index) {
@@ -1073,7 +839,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
             index, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ShortVideoLevelData level_data_list = 8;</code>
+       * <code>repeated ._ShortVideoLevelData level_data_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder> 
            getLevelDataListBuilderList() {
@@ -1086,12 +852,246 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
           levelDataListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelDataOrBuilder>(
                   levelDataList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           levelDataList_ = null;
         }
         return levelDataListBuilder_;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> VoteRecordList_ =
+        java.util.Collections.emptyList();
+      private void ensureVoteRecordListIsMutable() {
+        if (!((bitField0_ & 0x00000002) != 0)) {
+          VoteRecordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord>(VoteRecordList_);
+          bitField0_ |= 0x00000002;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> VoteRecordListBuilder_;
+
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> getVoteRecordListList() {
+        if (VoteRecordListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(VoteRecordList_);
+        } else {
+          return VoteRecordListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public int getVoteRecordListCount() {
+        if (VoteRecordListBuilder_ == null) {
+          return VoteRecordList_.size();
+        } else {
+          return VoteRecordListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord getVoteRecordList(int index) {
+        if (VoteRecordListBuilder_ == null) {
+          return VoteRecordList_.get(index);
+        } else {
+          return VoteRecordListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public Builder setVoteRecordList(
+          int index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord value) {
+        if (VoteRecordListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureVoteRecordListIsMutable();
+          VoteRecordList_.set(index, value);
+          onChanged();
+        } else {
+          VoteRecordListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public Builder setVoteRecordList(
+          int index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder builderForValue) {
+        if (VoteRecordListBuilder_ == null) {
+          ensureVoteRecordListIsMutable();
+          VoteRecordList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          VoteRecordListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public Builder addVoteRecordList(emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord value) {
+        if (VoteRecordListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureVoteRecordListIsMutable();
+          VoteRecordList_.add(value);
+          onChanged();
+        } else {
+          VoteRecordListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public Builder addVoteRecordList(
+          int index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord value) {
+        if (VoteRecordListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureVoteRecordListIsMutable();
+          VoteRecordList_.add(index, value);
+          onChanged();
+        } else {
+          VoteRecordListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public Builder addVoteRecordList(
+          emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder builderForValue) {
+        if (VoteRecordListBuilder_ == null) {
+          ensureVoteRecordListIsMutable();
+          VoteRecordList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          VoteRecordListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public Builder addVoteRecordList(
+          int index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder builderForValue) {
+        if (VoteRecordListBuilder_ == null) {
+          ensureVoteRecordListIsMutable();
+          VoteRecordList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          VoteRecordListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public Builder addAllVoteRecordList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord> values) {
+        if (VoteRecordListBuilder_ == null) {
+          ensureVoteRecordListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, VoteRecordList_);
+          onChanged();
+        } else {
+          VoteRecordListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public Builder clearVoteRecordList() {
+        if (VoteRecordListBuilder_ == null) {
+          VoteRecordList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000002);
+          onChanged();
+        } else {
+          VoteRecordListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public Builder removeVoteRecordList(int index) {
+        if (VoteRecordListBuilder_ == null) {
+          ensureVoteRecordListIsMutable();
+          VoteRecordList_.remove(index);
+          onChanged();
+        } else {
+          VoteRecordListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder getVoteRecordListBuilder(
+          int index) {
+        return internalGetVoteRecordListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder getVoteRecordListOrBuilder(
+          int index) {
+        if (VoteRecordListBuilder_ == null) {
+          return VoteRecordList_.get(index);  } else {
+          return VoteRecordListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> 
+           getVoteRecordListOrBuilderList() {
+        if (VoteRecordListBuilder_ != null) {
+          return VoteRecordListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(VoteRecordList_);
+        }
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder addVoteRecordListBuilder() {
+        return internalGetVoteRecordListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder addVoteRecordListBuilder(
+          int index) {
+        return internalGetVoteRecordListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._ShortVideoVoteRecord _vote_record_list = 5;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder> 
+           getVoteRecordListBuilderList() {
+        return internalGetVoteRecordListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder> 
+          internalGetVoteRecordListFieldBuilder() {
+        if (VoteRecordListBuilder_ == null) {
+          VoteRecordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecord.Builder, emu.grasscutter.net.proto.ShortVideoVoteRecord._ShortVideoVoteRecordOrBuilder>(
+                  VoteRecordList_,
+                  ((bitField0_ & 0x00000002) != 0),
+                  getParentForChildren(),
+                  isClean());
+          VoteRecordList_ = null;
+        }
+        return VoteRecordListBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_ShortVideoDetailInfo)
@@ -1161,10 +1161,10 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\033_ShortVideoDetailInfo.proto\032\032_ShortVid" +
       "eoLevelData.proto\032\033_ShortVideoVoteRecord" +
-      ".proto\"z\n\025_ShortVideoDetailInfo\0221\n\021_vote" +
-      "_record_list\030\017 \003(\0132\026._ShortVideoVoteReco" +
-      "rd\022.\n\017level_data_list\030\010 \003(\0132\025._ShortVide" +
-      "oLevelDataB\033\n\031emu.grasscutter.net.protob" +
+      ".proto\"z\n\025_ShortVideoDetailInfo\022.\n\017level" +
+      "_data_list\030\001 \003(\0132\025._ShortVideoLevelData\022" +
+      "1\n\021_vote_record_list\030\005 \003(\0132\026._ShortVideo" +
+      "VoteRecordB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1178,7 +1178,7 @@ public final class ShortVideoDetailInfo extends com.google.protobuf.GeneratedFil
     internal_static__ShortVideoDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ShortVideoDetailInfo_descriptor,
-        new java.lang.String[] { "VoteRecordList", "LevelDataList", });
+        new java.lang.String[] { "LevelDataList", "VoteRecordList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ShortVideoLevelData.getDescriptor();
     emu.grasscutter.net.proto.ShortVideoVoteRecord.getDescriptor();

@@ -31,6 +31,10 @@ public final class HomeSceneInitFinishReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
   }
   /**
+   * <pre>
+   * CmdId: 4701
+   * </pre>
+   *
    * Protobuf type {@code HomeSceneInitFinishReq}
    */
   public static final class HomeSceneInitFinishReq extends
@@ -218,6 +222,10 @@ public final class HomeSceneInitFinishReqOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4701
+     * </pre>
+     *
      * Protobuf type {@code HomeSceneInitFinishReq}
      */
     public static final class Builder extends

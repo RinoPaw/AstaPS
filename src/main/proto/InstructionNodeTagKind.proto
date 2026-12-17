@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum InstructionNodeTagKind {
+  InstructionNodeTagKind_NONE = 0;
+  InstructionNodeTagKind_BAN_DELETE = 1;
+  InstructionNodeTagKind_BAN_COPY = 2;
+  InstructionNodeTagKind_PIN_VISIBILITY_CONTROLLER = 3;
+  InstructionNodeTagKind_MP_ACTION_START_NODE = 6;
+  InstructionNodeTagKind_FUNCTION = 7;
+  InstructionNodeTagKind_DICT_CONFIG = 8;
+  InstructionNodeTagKind_PIN_VISIBILITY_CONTROLLER_V2 = 9;
+  InstructionNodeTagKind_HIDEN_FROM_USER = 10;
+  InstructionNodeTagKind_TEMPLATE_TYPE_COMPOUND = 1000;
+  InstructionNodeTagKind_TEMPLATE_TYPE_FIRE_SIGNAL = 1001;
+  InstructionNodeTagKind_TEMPLATE_TYPE_SIGNAL_EVENT = 1002;
+  InstructionNodeTagKind_TEMPLATE_TYPE_MAKE_STRUCT = 1003;
+  InstructionNodeTagKind_TEMPLATE_TYPE_BREAK_STRUCT = 1004;
+  InstructionNodeTagKind_TEMPLATE_TYPE_SET_STRUCT_MEMBER = 1005;
+  InstructionNodeTagKind_TEMPLATE_TYPE_TO_SCRIPT_FIRE_SIGNAL = 1006;
+}

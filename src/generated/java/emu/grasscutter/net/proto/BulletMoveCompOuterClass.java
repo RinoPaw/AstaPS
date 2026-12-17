@@ -31,16 +31,16 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 KCIGIFPLDEE = 2;</code>
-     * @return The kCIGIFPLDEE.
+     * <code>uint64 IKBGOEFIHLN = 1;</code>
+     * @return The iKBGOEFIHLN.
      */
-    int getKCIGIFPLDEE();
+    long getIKBGOEFIHLN();
 
     /**
-     * <code>uint64 OEHHALNPIMM = 1;</code>
-     * @return The oEHHALNPIMM.
+     * <code>uint32 OOIBKIFCNLA = 2;</code>
+     * @return The oOIBKIFCNLA.
      */
-    long getOEHHALNPIMM();
+    int getOOIBKIFCNLA();
   }
   /**
    * Protobuf type {@code BulletMoveComp}
@@ -84,26 +84,26 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.class, emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.Builder.class);
     }
 
-    public static final int KCIGIFPLDEE_FIELD_NUMBER = 2;
-    private int kCIGIFPLDEE_ = 0;
+    public static final int IKBGOEFIHLN_FIELD_NUMBER = 1;
+    private long iKBGOEFIHLN_ = 0L;
     /**
-     * <code>uint32 KCIGIFPLDEE = 2;</code>
-     * @return The kCIGIFPLDEE.
+     * <code>uint64 IKBGOEFIHLN = 1;</code>
+     * @return The iKBGOEFIHLN.
      */
     @java.lang.Override
-    public int getKCIGIFPLDEE() {
-      return kCIGIFPLDEE_;
+    public long getIKBGOEFIHLN() {
+      return iKBGOEFIHLN_;
     }
 
-    public static final int OEHHALNPIMM_FIELD_NUMBER = 1;
-    private long oEHHALNPIMM_ = 0L;
+    public static final int OOIBKIFCNLA_FIELD_NUMBER = 2;
+    private int oOIBKIFCNLA_ = 0;
     /**
-     * <code>uint64 OEHHALNPIMM = 1;</code>
-     * @return The oEHHALNPIMM.
+     * <code>uint32 OOIBKIFCNLA = 2;</code>
+     * @return The oOIBKIFCNLA.
      */
     @java.lang.Override
-    public long getOEHHALNPIMM() {
-      return oEHHALNPIMM_;
+    public int getOOIBKIFCNLA() {
+      return oOIBKIFCNLA_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (oEHHALNPIMM_ != 0L) {
-        output.writeUInt64(1, oEHHALNPIMM_);
+      if (iKBGOEFIHLN_ != 0L) {
+        output.writeUInt64(1, iKBGOEFIHLN_);
       }
-      if (kCIGIFPLDEE_ != 0) {
-        output.writeUInt32(2, kCIGIFPLDEE_);
+      if (oOIBKIFCNLA_ != 0) {
+        output.writeUInt32(2, oOIBKIFCNLA_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (oEHHALNPIMM_ != 0L) {
+      if (iKBGOEFIHLN_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(1, oEHHALNPIMM_);
+          .computeUInt64Size(1, iKBGOEFIHLN_);
       }
-      if (kCIGIFPLDEE_ != 0) {
+      if (oOIBKIFCNLA_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, kCIGIFPLDEE_);
+          .computeUInt32Size(2, oOIBKIFCNLA_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp other = (emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp) obj;
 
-      if (getKCIGIFPLDEE()
-          != other.getKCIGIFPLDEE()) return false;
-      if (getOEHHALNPIMM()
-          != other.getOEHHALNPIMM()) return false;
+      if (getIKBGOEFIHLN()
+          != other.getIKBGOEFIHLN()) return false;
+      if (getOOIBKIFCNLA()
+          != other.getOOIBKIFCNLA()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,11 +177,11 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + KCIGIFPLDEE_FIELD_NUMBER;
-      hash = (53 * hash) + getKCIGIFPLDEE();
-      hash = (37 * hash) + OEHHALNPIMM_FIELD_NUMBER;
+      hash = (37 * hash) + IKBGOEFIHLN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getOEHHALNPIMM());
+          getIKBGOEFIHLN());
+      hash = (37 * hash) + OOIBKIFCNLA_FIELD_NUMBER;
+      hash = (53 * hash) + getOOIBKIFCNLA();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -313,8 +313,8 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kCIGIFPLDEE_ = 0;
-        oEHHALNPIMM_ = 0L;
+        iKBGOEFIHLN_ = 0L;
+        oOIBKIFCNLA_ = 0;
         return this;
       }
 
@@ -349,10 +349,10 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.kCIGIFPLDEE_ = kCIGIFPLDEE_;
+          result.iKBGOEFIHLN_ = iKBGOEFIHLN_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.oEHHALNPIMM_ = oEHHALNPIMM_;
+          result.oOIBKIFCNLA_ = oOIBKIFCNLA_;
         }
       }
 
@@ -368,11 +368,11 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp other) {
         if (other == emu.grasscutter.net.proto.BulletMoveCompOuterClass.BulletMoveComp.getDefaultInstance()) return this;
-        if (other.getKCIGIFPLDEE() != 0) {
-          setKCIGIFPLDEE(other.getKCIGIFPLDEE());
+        if (other.getIKBGOEFIHLN() != 0L) {
+          setIKBGOEFIHLN(other.getIKBGOEFIHLN());
         }
-        if (other.getOEHHALNPIMM() != 0L) {
-          setOEHHALNPIMM(other.getOEHHALNPIMM());
+        if (other.getOOIBKIFCNLA() != 0) {
+          setOOIBKIFCNLA(other.getOOIBKIFCNLA());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -399,13 +399,13 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
                 done = true;
                 break;
               case 8: {
-                oEHHALNPIMM_ = input.readUInt64();
-                bitField0_ |= 0x00000002;
+                iKBGOEFIHLN_ = input.readUInt64();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                kCIGIFPLDEE_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                oOIBKIFCNLA_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               default: {
@@ -425,66 +425,66 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
-      private int kCIGIFPLDEE_ ;
+      private long iKBGOEFIHLN_ ;
       /**
-       * <code>uint32 KCIGIFPLDEE = 2;</code>
-       * @return The kCIGIFPLDEE.
+       * <code>uint64 IKBGOEFIHLN = 1;</code>
+       * @return The iKBGOEFIHLN.
        */
       @java.lang.Override
-      public int getKCIGIFPLDEE() {
-        return kCIGIFPLDEE_;
+      public long getIKBGOEFIHLN() {
+        return iKBGOEFIHLN_;
       }
       /**
-       * <code>uint32 KCIGIFPLDEE = 2;</code>
-       * @param value The kCIGIFPLDEE to set.
+       * <code>uint64 IKBGOEFIHLN = 1;</code>
+       * @param value The iKBGOEFIHLN to set.
        * @return This builder for chaining.
        */
-      public Builder setKCIGIFPLDEE(int value) {
+      public Builder setIKBGOEFIHLN(long value) {
 
-        kCIGIFPLDEE_ = value;
+        iKBGOEFIHLN_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KCIGIFPLDEE = 2;</code>
+       * <code>uint64 IKBGOEFIHLN = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKCIGIFPLDEE() {
+      public Builder clearIKBGOEFIHLN() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        kCIGIFPLDEE_ = 0;
+        iKBGOEFIHLN_ = 0L;
         onChanged();
         return this;
       }
 
-      private long oEHHALNPIMM_ ;
+      private int oOIBKIFCNLA_ ;
       /**
-       * <code>uint64 OEHHALNPIMM = 1;</code>
-       * @return The oEHHALNPIMM.
+       * <code>uint32 OOIBKIFCNLA = 2;</code>
+       * @return The oOIBKIFCNLA.
        */
       @java.lang.Override
-      public long getOEHHALNPIMM() {
-        return oEHHALNPIMM_;
+      public int getOOIBKIFCNLA() {
+        return oOIBKIFCNLA_;
       }
       /**
-       * <code>uint64 OEHHALNPIMM = 1;</code>
-       * @param value The oEHHALNPIMM to set.
+       * <code>uint32 OOIBKIFCNLA = 2;</code>
+       * @param value The oOIBKIFCNLA to set.
        * @return This builder for chaining.
        */
-      public Builder setOEHHALNPIMM(long value) {
+      public Builder setOOIBKIFCNLA(int value) {
 
-        oEHHALNPIMM_ = value;
+        oOIBKIFCNLA_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 OEHHALNPIMM = 1;</code>
+       * <code>uint32 OOIBKIFCNLA = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOEHHALNPIMM() {
+      public Builder clearOOIBKIFCNLA() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        oEHHALNPIMM_ = 0L;
+        oOIBKIFCNLA_ = 0;
         onChanged();
         return this;
       }
@@ -555,8 +555,8 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024BulletMoveComp.proto\":\n\016BulletMoveComp" +
-      "\022\023\n\013KCIGIFPLDEE\030\002 \001(\r\022\023\n\013OEHHALNPIMM\030\001 \001" +
-      "(\004B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\022\023\n\013IKBGOEFIHLN\030\001 \001(\004\022\023\n\013OOIBKIFCNLA\030\002 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -567,7 +567,7 @@ public final class BulletMoveCompOuterClass extends com.google.protobuf.Generate
     internal_static_BulletMoveComp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BulletMoveComp_descriptor,
-        new java.lang.String[] { "KCIGIFPLDEE", "OEHHALNPIMM", });
+        new java.lang.String[] { "IKBGOEFIHLN", "OOIBKIFCNLA", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

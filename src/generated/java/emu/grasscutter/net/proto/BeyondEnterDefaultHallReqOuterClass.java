@@ -32,7 +32,7 @@ public final class BeyondEnterDefaultHallReqOuterClass extends com.google.protob
   }
   /**
    * <pre>
-   * 7.2 IBIDJDGIPGK, CmdId 4639. Verified empty message.
+   * CmdId: 21802
    * </pre>
    *
    * Protobuf type {@code BeyondEnterDefaultHallReq}
@@ -223,7 +223,7 @@ public final class BeyondEnterDefaultHallReqOuterClass extends com.google.protob
     }
     /**
      * <pre>
-     * 7.2 IBIDJDGIPGK, CmdId 4639. Verified empty message.
+     * CmdId: 21802
      * </pre>
      *
      * Protobuf type {@code BeyondEnterDefaultHallReq}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message EvtFixedAvatarFlashMove {
+  uint32 entity_id = 9;
+  Vector target_pos = 10;
+  repeated int32 animator_state_id_list = 14;
+}

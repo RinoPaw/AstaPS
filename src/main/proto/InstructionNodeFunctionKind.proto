@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum InstructionNodeFunctionKind {
+  InstructionNodeFunctionKind_NONE = 0;
+  InstructionNodeFunctionKind_LEVEL_SETTLE = 1;
+  InstructionNodeFunctionKind_PLAY_SOUND_EFFECT = 2;
+  InstructionNodeFunctionKind_PLAY_MUSIC = 3;
+}

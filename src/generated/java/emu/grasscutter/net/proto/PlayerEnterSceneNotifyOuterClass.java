@@ -31,19 +31,95 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
-     * @return Whether the mirrorWorldSceneDetail field is set.
+     * <code>uint32 prev_scene_id = 1;</code>
+     * @return The prevSceneId.
      */
-    boolean hasMirrorWorldSceneDetail();
+    int getPrevSceneId();
+
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
-     * @return The mirrorWorldSceneDetail.
+     * <code>.Vector pos = 2;</code>
+     * @return Whether the pos field is set.
      */
-    emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail getMirrorWorldSceneDetail();
+    boolean hasPos();
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+     * <code>.Vector pos = 2;</code>
+     * @return The pos.
      */
-    emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder getMirrorWorldSceneDetailOrBuilder();
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
+    /**
+     * <code>.Vector pos = 2;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
+
+    /**
+     * <code>uint32 dungeon_id = 3;</code>
+     * @return The dungeonId.
+     */
+    int getDungeonId();
+
+    /**
+     * <code>uint32 scene_id = 4;</code>
+     * @return The sceneId.
+     */
+    int getSceneId();
+
+    /**
+     * <code>uint32 world_level = 5;</code>
+     * @return The worldLevel.
+     */
+    int getWorldLevel();
+
+    /**
+     * <code>uint32 target_uid = 6;</code>
+     * @return The targetUid.
+     */
+    int getTargetUid();
+
+    /**
+     * <code>bool is_first_login_enter_scene = 7;</code>
+     * @return The isFirstLoginEnterScene.
+     */
+    boolean getIsFirstLoginEnterScene();
+
+    /**
+     * <code>.EnterType type = 9;</code>
+     * @return The enum numeric value on the wire for type.
+     */
+    int getTypeValue();
+    /**
+     * <code>.EnterType type = 9;</code>
+     * @return The type.
+     */
+    emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType getType();
+
+    /**
+     * <code>uint32 enter_scene_token = 10;</code>
+     * @return The enterSceneToken.
+     */
+    int getEnterSceneToken();
+
+    /**
+     * <code>uint64 scene_begin_time = 13;</code>
+     * @return The sceneBeginTime.
+     */
+    long getSceneBeginTime();
+
+    /**
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
+     * @return A list containing the sceneTagIdList.
+     */
+    java.util.List<java.lang.Integer> getSceneTagIdListList();
+    /**
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
+     * @return The count of sceneTagIdList.
+     */
+    int getSceneTagIdListCount();
+    /**
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
+     * @param index The index of the element to return.
+     * @return The sceneTagIdList at the given index.
+     */
+    int getSceneTagIdList(int index);
 
     /**
      * <code>.Vector prev_pos = 15;</code>
@@ -61,226 +137,154 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPrevPosOrBuilder();
 
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
-     * @return Whether the limitedRegionInfo field is set.
+     * <code>uint32 create_player_uid = 73;</code>
+     * @return The createPlayerUid.
      */
-    boolean hasLimitedRegionInfo();
-    /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
-     * @return The limitedRegionInfo.
-     */
-    emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo();
-    /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
-     */
-    emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder();
+    int getCreatePlayerUid();
 
     /**
-     * <code>string scene_transaction = 293;</code>
+     * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
+     * @return Whether the dBGECOGFFPH field is set.
+     */
+    boolean hasDBGECOGFFPH();
+    /**
+     * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
+     * @return The dBGECOGFFPH.
+     */
+    emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC getDBGECOGFFPH();
+    /**
+     * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
+     */
+    emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKCOrBuilder getDBGECOGFFPHOrBuilder();
+
+    /**
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+     * @return Whether the mirrorWorldSceneDetail field is set.
+     */
+    boolean hasMirrorWorldSceneDetail();
+    /**
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+     * @return The mirrorWorldSceneDetail.
+     */
+    emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail getMirrorWorldSceneDetail();
+    /**
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+     */
+    emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder getMirrorWorldSceneDetailOrBuilder();
+
+    /**
+     * <code>string scene_transaction = 332;</code>
      * @return The sceneTransaction.
      */
     java.lang.String getSceneTransaction();
     /**
-     * <code>string scene_transaction = 293;</code>
+     * <code>string scene_transaction = 332;</code>
      * @return The bytes for sceneTransaction.
      */
     com.google.protobuf.ByteString
         getSceneTransactionBytes();
 
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>uint32 CJJHOECBLOD = 376;</code>
+     * @return The cJJHOECBLOD.
+     */
+    int getCJJHOECBLOD();
+
+    /**
+     * <code>._MapLayerInfo _map_layer_info = 601;</code>
      * @return Whether the mapLayerInfo field is set.
      */
     boolean hasMapLayerInfo();
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>._MapLayerInfo _map_layer_info = 601;</code>
      * @return The mapLayerInfo.
      */
     emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo getMapLayerInfo();
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>._MapLayerInfo _map_layer_info = 601;</code>
      */
     emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder();
 
     /**
-     * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-     * @return Whether the pCBFOAKLMKG field is set.
-     */
-    boolean hasPCBFOAKLMKG();
-    /**
-     * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-     * @return The pCBFOAKLMKG.
-     */
-    emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN getPCBFOAKLMKG();
-    /**
-     * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-     */
-    emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCNOrBuilder getPCBFOAKLMKGOrBuilder();
-
-    /**
-     * <code>.Vector pos = 14;</code>
-     * @return Whether the pos field is set.
-     */
-    boolean hasPos();
-    /**
-     * <code>.Vector pos = 14;</code>
-     * @return The pos.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getPos();
-    /**
-     * <code>.Vector pos = 14;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
-
-    /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
-     * @return A list containing the sceneTagIdList.
-     */
-    java.util.List<java.lang.Integer> getSceneTagIdListList();
-    /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
-     * @return The count of sceneTagIdList.
-     */
-    int getSceneTagIdListCount();
-    /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
-     * @param index The index of the element to return.
-     * @return The sceneTagIdList at the given index.
-     */
-    int getSceneTagIdList(int index);
-
-    /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
-     * @return Whether the aLLIIBMKFLN field is set.
-     */
-    boolean hasALLIIBMKFLN();
-    /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
-     * @return The aLLIIBMKFLN.
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.Vector getALLIIBMKFLN();
-    /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
-     */
-    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getALLIIBMKFLNOrBuilder();
-
-    /**
-     * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-     * @return Whether the hBCAHGNHINM field is set.
-     */
-    boolean hasHBCAHGNHINM();
-    /**
-     * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-     * @return The hBCAHGNHINM.
-     */
-    emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA getHBCAHGNHINM();
-    /**
-     * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-     */
-    emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHAOrBuilder getHBCAHGNHINMOrBuilder();
-
-    /**
-     * <code>uint32 prev_scene_id = 5;</code>
-     * @return The prevSceneId.
-     */
-    int getPrevSceneId();
-
-    /**
-     * <code>uint32 BGICEPHCGEO = 20003;</code>
-     * @return The bGICEPHCGEO.
-     */
-    int getBGICEPHCGEO();
-
-    /**
-     * <code>uint32 enter_scene_token = 10;</code>
-     * @return The enterSceneToken.
-     */
-    int getEnterSceneToken();
-
-    /**
-     * <code>uint32 create_player_uid = 957;</code>
-     * @return The createPlayerUid.
-     */
-    int getCreatePlayerUid();
-
-    /**
-     * <code>uint32 _template_loading_id = 2008;</code>
+     * <code>uint32 _template_loading_id = 848;</code>
      * @return The templateLoadingId.
      */
     int getTemplateLoadingId();
 
     /**
-     * <code>uint32 world_level = 2;</code>
-     * @return The worldLevel.
-     */
-    int getWorldLevel();
-
-    /**
-     * <code>uint32 world_type = 157;</code>
+     * <code>uint32 world_type = 894;</code>
      * @return The worldType.
      */
     int getWorldType();
 
     /**
-     * <code>uint32 target_uid = 11;</code>
-     * @return The targetUid.
-     */
-    int getTargetUid();
-
-    /**
-     * <code>bool FKICGIHNPOI = 12;</code>
-     * @return The fKICGIHNPOI.
-     */
-    boolean getFKICGIHNPOI();
-
-    /**
-     * <code>bool DGILMKBJBMH = 1345;</code>
-     * @return The dGILMKBJBMH.
-     */
-    boolean getDGILMKBJBMH();
-
-    /**
-     * <code>uint32 _dungeon_difficulty_type = 941;</code>
+     * <code>uint32 _dungeon_difficulty_type = 1524;</code>
      * @return The dungeonDifficultyType.
      */
     int getDungeonDifficultyType();
 
     /**
-     * <code>.EnterType type = 8;</code>
-     * @return The enum numeric value on the wire for type.
+     * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+     * @return Whether the jHKHLIHAKJJ field is set.
      */
-    int getTypeValue();
+    boolean hasJHKHLIHAKJJ();
     /**
-     * <code>.EnterType type = 8;</code>
-     * @return The type.
+     * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+     * @return The jHKHLIHAKJJ.
      */
-    emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType getType();
+    emu.grasscutter.net.proto.VectorOuterClass.Vector getJHKHLIHAKJJ();
+    /**
+     * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+     */
+    emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getJHKHLIHAKJJOrBuilder();
 
     /**
-     * <code>uint32 scene_id = 7;</code>
-     * @return The sceneId.
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+     * @return Whether the limitedRegionInfo field is set.
      */
-    int getSceneId();
+    boolean hasLimitedRegionInfo();
+    /**
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+     * @return The limitedRegionInfo.
+     */
+    emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo();
+    /**
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+     */
+    emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder();
 
     /**
-     * <code>uint32 dungeon_id = 1;</code>
-     * @return The dungeonId.
+     * <code>bool is_skip_ui = 1623;</code>
+     * @return The isSkipUi.
      */
-    int getDungeonId();
+    boolean getIsSkipUi();
 
     /**
-     * <code>uint32 enter_reason = 1583;</code>
+     * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+     * @return Whether the mIGLDCNCLJI field is set.
+     */
+    boolean hasMIGLDCNCLJI();
+    /**
+     * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+     * @return The mIGLDCNCLJI.
+     */
+    emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE getMIGLDCNCLJI();
+    /**
+     * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+     */
+    emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJEOrBuilder getMIGLDCNCLJIOrBuilder();
+
+    /**
+     * <code>uint32 enter_reason = 2039;</code>
      * @return The enterReason.
      */
     int getEnterReason();
-
-    /**
-     * <code>uint64 scene_begin_time = 6;</code>
-     * @return The sceneBeginTime.
-     */
-    long getSceneBeginTime();
   }
   /**
+   * <pre>
+   * CmdId: 28255
+   * </pre>
+   *
    * Protobuf type {@code PlayerEnterSceneNotify}
    */
   public static final class PlayerEnterSceneNotify extends
@@ -302,9 +306,9 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       super(builder);
     }
     private PlayerEnterSceneNotify() {
-      sceneTransaction_ = "";
-      sceneTagIdList_ = emptyIntList();
       type_ = 0;
+      sceneTagIdList_ = emptyIntList();
+      sceneTransaction_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -326,31 +330,167 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     }
 
     private int bitField0_;
-    public static final int _MIRROR_WORLD_SCENE_DETAIL_FIELD_NUMBER = 1723;
-    private emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail MirrorWorldSceneDetail_;
+    public static final int PREV_SCENE_ID_FIELD_NUMBER = 1;
+    private int prevSceneId_ = 0;
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
-     * @return Whether the mirrorWorldSceneDetail field is set.
+     * <code>uint32 prev_scene_id = 1;</code>
+     * @return The prevSceneId.
      */
     @java.lang.Override
-    public boolean hasMirrorWorldSceneDetail() {
+    public int getPrevSceneId() {
+      return prevSceneId_;
+    }
+
+    public static final int POS_FIELD_NUMBER = 2;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
+    /**
+     * <code>.Vector pos = 2;</code>
+     * @return Whether the pos field is set.
+     */
+    @java.lang.Override
+    public boolean hasPos() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
-     * @return The mirrorWorldSceneDetail.
+     * <code>.Vector pos = 2;</code>
+     * @return The pos.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail getMirrorWorldSceneDetail() {
-      return MirrorWorldSceneDetail_ == null ? emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance() : MirrorWorldSceneDetail_;
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
     /**
-     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+     * <code>.Vector pos = 2;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder getMirrorWorldSceneDetailOrBuilder() {
-      return MirrorWorldSceneDetail_ == null ? emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance() : MirrorWorldSceneDetail_;
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
+      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
     }
+
+    public static final int DUNGEON_ID_FIELD_NUMBER = 3;
+    private int dungeonId_ = 0;
+    /**
+     * <code>uint32 dungeon_id = 3;</code>
+     * @return The dungeonId.
+     */
+    @java.lang.Override
+    public int getDungeonId() {
+      return dungeonId_;
+    }
+
+    public static final int SCENE_ID_FIELD_NUMBER = 4;
+    private int sceneId_ = 0;
+    /**
+     * <code>uint32 scene_id = 4;</code>
+     * @return The sceneId.
+     */
+    @java.lang.Override
+    public int getSceneId() {
+      return sceneId_;
+    }
+
+    public static final int WORLD_LEVEL_FIELD_NUMBER = 5;
+    private int worldLevel_ = 0;
+    /**
+     * <code>uint32 world_level = 5;</code>
+     * @return The worldLevel.
+     */
+    @java.lang.Override
+    public int getWorldLevel() {
+      return worldLevel_;
+    }
+
+    public static final int TARGET_UID_FIELD_NUMBER = 6;
+    private int targetUid_ = 0;
+    /**
+     * <code>uint32 target_uid = 6;</code>
+     * @return The targetUid.
+     */
+    @java.lang.Override
+    public int getTargetUid() {
+      return targetUid_;
+    }
+
+    public static final int IS_FIRST_LOGIN_ENTER_SCENE_FIELD_NUMBER = 7;
+    private boolean isFirstLoginEnterScene_ = false;
+    /**
+     * <code>bool is_first_login_enter_scene = 7;</code>
+     * @return The isFirstLoginEnterScene.
+     */
+    @java.lang.Override
+    public boolean getIsFirstLoginEnterScene() {
+      return isFirstLoginEnterScene_;
+    }
+
+    public static final int TYPE_FIELD_NUMBER = 9;
+    private int type_ = 0;
+    /**
+     * <code>.EnterType type = 9;</code>
+     * @return The enum numeric value on the wire for type.
+     */
+    @java.lang.Override public int getTypeValue() {
+      return type_;
+    }
+    /**
+     * <code>.EnterType type = 9;</code>
+     * @return The type.
+     */
+    @java.lang.Override public emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType getType() {
+      emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType result = emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.forNumber(type_);
+      return result == null ? emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.UNRECOGNIZED : result;
+    }
+
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 10;
+    private int enterSceneToken_ = 0;
+    /**
+     * <code>uint32 enter_scene_token = 10;</code>
+     * @return The enterSceneToken.
+     */
+    @java.lang.Override
+    public int getEnterSceneToken() {
+      return enterSceneToken_;
+    }
+
+    public static final int SCENE_BEGIN_TIME_FIELD_NUMBER = 13;
+    private long sceneBeginTime_ = 0L;
+    /**
+     * <code>uint64 scene_begin_time = 13;</code>
+     * @return The sceneBeginTime.
+     */
+    @java.lang.Override
+    public long getSceneBeginTime() {
+      return sceneBeginTime_;
+    }
+
+    public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList sceneTagIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
+     * @return A list containing the sceneTagIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getSceneTagIdListList() {
+      return sceneTagIdList_;
+    }
+    /**
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
+     * @return The count of sceneTagIdList.
+     */
+    public int getSceneTagIdListCount() {
+      return sceneTagIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 scene_tag_id_list = 14;</code>
+     * @param index The index of the element to return.
+     * @return The sceneTagIdList at the given index.
+     */
+    public int getSceneTagIdList(int index) {
+      return sceneTagIdList_.getInt(index);
+    }
+    private int sceneTagIdListMemoizedSerializedSize = -1;
 
     public static final int PREV_POS_FIELD_NUMBER = 15;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector prevPos_;
@@ -378,37 +518,74 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       return prevPos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : prevPos_;
     }
 
-    public static final int _LIMITED_REGION_INFO_FIELD_NUMBER = 739;
-    private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
+    public static final int CREATE_PLAYER_UID_FIELD_NUMBER = 73;
+    private int createPlayerUid_ = 0;
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
-     * @return Whether the limitedRegionInfo field is set.
+     * <code>uint32 create_player_uid = 73;</code>
+     * @return The createPlayerUid.
      */
     @java.lang.Override
-    public boolean hasLimitedRegionInfo() {
+    public int getCreatePlayerUid() {
+      return createPlayerUid_;
+    }
+
+    public static final int DBGECOGFFPH_FIELD_NUMBER = 119;
+    private emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC dBGECOGFFPH_;
+    /**
+     * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
+     * @return Whether the dBGECOGFFPH field is set.
+     */
+    @java.lang.Override
+    public boolean hasDBGECOGFFPH() {
       return ((bitField0_ & 0x00000004) != 0);
     }
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
-     * @return The limitedRegionInfo.
+     * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
+     * @return The dBGECOGFFPH.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo() {
-      return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+    public emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC getDBGECOGFFPH() {
+      return dBGECOGFFPH_ == null ? emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.getDefaultInstance() : dBGECOGFFPH_;
     }
     /**
-     * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+     * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
-      return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+    public emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKCOrBuilder getDBGECOGFFPHOrBuilder() {
+      return dBGECOGFFPH_ == null ? emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.getDefaultInstance() : dBGECOGFFPH_;
     }
 
-    public static final int SCENE_TRANSACTION_FIELD_NUMBER = 293;
+    public static final int _MIRROR_WORLD_SCENE_DETAIL_FIELD_NUMBER = 160;
+    private emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail MirrorWorldSceneDetail_;
+    /**
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+     * @return Whether the mirrorWorldSceneDetail field is set.
+     */
+    @java.lang.Override
+    public boolean hasMirrorWorldSceneDetail() {
+      return ((bitField0_ & 0x00000008) != 0);
+    }
+    /**
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+     * @return The mirrorWorldSceneDetail.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail getMirrorWorldSceneDetail() {
+      return MirrorWorldSceneDetail_ == null ? emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance() : MirrorWorldSceneDetail_;
+    }
+    /**
+     * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder getMirrorWorldSceneDetailOrBuilder() {
+      return MirrorWorldSceneDetail_ == null ? emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance() : MirrorWorldSceneDetail_;
+    }
+
+    public static final int SCENE_TRANSACTION_FIELD_NUMBER = 332;
     @SuppressWarnings("serial")
     private volatile java.lang.Object sceneTransaction_ = "";
     /**
-     * <code>string scene_transaction = 293;</code>
+     * <code>string scene_transaction = 332;</code>
      * @return The sceneTransaction.
      */
     @java.lang.Override
@@ -425,7 +602,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       }
     }
     /**
-     * <code>string scene_transaction = 293;</code>
+     * <code>string scene_transaction = 332;</code>
      * @return The bytes for sceneTransaction.
      */
     @java.lang.Override
@@ -443,18 +620,29 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       }
     }
 
-    public static final int _MAP_LAYER_INFO_FIELD_NUMBER = 1964;
+    public static final int CJJHOECBLOD_FIELD_NUMBER = 376;
+    private int cJJHOECBLOD_ = 0;
+    /**
+     * <code>uint32 CJJHOECBLOD = 376;</code>
+     * @return The cJJHOECBLOD.
+     */
+    @java.lang.Override
+    public int getCJJHOECBLOD() {
+      return cJJHOECBLOD_;
+    }
+
+    public static final int _MAP_LAYER_INFO_FIELD_NUMBER = 601;
     private emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo MapLayerInfo_;
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>._MapLayerInfo _map_layer_info = 601;</code>
      * @return Whether the mapLayerInfo field is set.
      */
     @java.lang.Override
     public boolean hasMapLayerInfo() {
-      return ((bitField0_ & 0x00000008) != 0);
+      return ((bitField0_ & 0x00000010) != 0);
     }
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>._MapLayerInfo _map_layer_info = 601;</code>
      * @return The mapLayerInfo.
      */
     @java.lang.Override
@@ -462,195 +650,17 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       return MapLayerInfo_ == null ? emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance() : MapLayerInfo_;
     }
     /**
-     * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+     * <code>._MapLayerInfo _map_layer_info = 601;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder() {
       return MapLayerInfo_ == null ? emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance() : MapLayerInfo_;
     }
 
-    public static final int PCBFOAKLMKG_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN pCBFOAKLMKG_;
-    /**
-     * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-     * @return Whether the pCBFOAKLMKG field is set.
-     */
-    @java.lang.Override
-    public boolean hasPCBFOAKLMKG() {
-      return ((bitField0_ & 0x00000010) != 0);
-    }
-    /**
-     * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-     * @return The pCBFOAKLMKG.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN getPCBFOAKLMKG() {
-      return pCBFOAKLMKG_ == null ? emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.getDefaultInstance() : pCBFOAKLMKG_;
-    }
-    /**
-     * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCNOrBuilder getPCBFOAKLMKGOrBuilder() {
-      return pCBFOAKLMKG_ == null ? emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.getDefaultInstance() : pCBFOAKLMKG_;
-    }
-
-    public static final int POS_FIELD_NUMBER = 14;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
-    /**
-     * <code>.Vector pos = 14;</code>
-     * @return Whether the pos field is set.
-     */
-    @java.lang.Override
-    public boolean hasPos() {
-      return ((bitField0_ & 0x00000020) != 0);
-    }
-    /**
-     * <code>.Vector pos = 14;</code>
-     * @return The pos.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-    /**
-     * <code>.Vector pos = 14;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
-      return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-
-    public static final int SCENE_TAG_ID_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList sceneTagIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
-     * @return A list containing the sceneTagIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getSceneTagIdListList() {
-      return sceneTagIdList_;
-    }
-    /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
-     * @return The count of sceneTagIdList.
-     */
-    public int getSceneTagIdListCount() {
-      return sceneTagIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 scene_tag_id_list = 13;</code>
-     * @param index The index of the element to return.
-     * @return The sceneTagIdList at the given index.
-     */
-    public int getSceneTagIdList(int index) {
-      return sceneTagIdList_.getInt(index);
-    }
-    private int sceneTagIdListMemoizedSerializedSize = -1;
-
-    public static final int ALLIIBMKFLN_FIELD_NUMBER = 20001;
-    private emu.grasscutter.net.proto.VectorOuterClass.Vector aLLIIBMKFLN_;
-    /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
-     * @return Whether the aLLIIBMKFLN field is set.
-     */
-    @java.lang.Override
-    public boolean hasALLIIBMKFLN() {
-      return ((bitField0_ & 0x00000040) != 0);
-    }
-    /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
-     * @return The aLLIIBMKFLN.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.Vector getALLIIBMKFLN() {
-      return aLLIIBMKFLN_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : aLLIIBMKFLN_;
-    }
-    /**
-     * <code>.Vector ALLIIBMKFLN = 20001;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getALLIIBMKFLNOrBuilder() {
-      return aLLIIBMKFLN_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : aLLIIBMKFLN_;
-    }
-
-    public static final int HBCAHGNHINM_FIELD_NUMBER = 20002;
-    private emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA hBCAHGNHINM_;
-    /**
-     * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-     * @return Whether the hBCAHGNHINM field is set.
-     */
-    @java.lang.Override
-    public boolean hasHBCAHGNHINM() {
-      return ((bitField0_ & 0x00000080) != 0);
-    }
-    /**
-     * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-     * @return The hBCAHGNHINM.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA getHBCAHGNHINM() {
-      return hBCAHGNHINM_ == null ? emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.getDefaultInstance() : hBCAHGNHINM_;
-    }
-    /**
-     * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHAOrBuilder getHBCAHGNHINMOrBuilder() {
-      return hBCAHGNHINM_ == null ? emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.getDefaultInstance() : hBCAHGNHINM_;
-    }
-
-    public static final int PREV_SCENE_ID_FIELD_NUMBER = 5;
-    private int prevSceneId_ = 0;
-    /**
-     * <code>uint32 prev_scene_id = 5;</code>
-     * @return The prevSceneId.
-     */
-    @java.lang.Override
-    public int getPrevSceneId() {
-      return prevSceneId_;
-    }
-
-    public static final int BGICEPHCGEO_FIELD_NUMBER = 20003;
-    private int bGICEPHCGEO_ = 0;
-    /**
-     * <code>uint32 BGICEPHCGEO = 20003;</code>
-     * @return The bGICEPHCGEO.
-     */
-    @java.lang.Override
-    public int getBGICEPHCGEO() {
-      return bGICEPHCGEO_;
-    }
-
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 10;
-    private int enterSceneToken_ = 0;
-    /**
-     * <code>uint32 enter_scene_token = 10;</code>
-     * @return The enterSceneToken.
-     */
-    @java.lang.Override
-    public int getEnterSceneToken() {
-      return enterSceneToken_;
-    }
-
-    public static final int CREATE_PLAYER_UID_FIELD_NUMBER = 957;
-    private int createPlayerUid_ = 0;
-    /**
-     * <code>uint32 create_player_uid = 957;</code>
-     * @return The createPlayerUid.
-     */
-    @java.lang.Override
-    public int getCreatePlayerUid() {
-      return createPlayerUid_;
-    }
-
-    public static final int _TEMPLATE_LOADING_ID_FIELD_NUMBER = 2008;
+    public static final int _TEMPLATE_LOADING_ID_FIELD_NUMBER = 848;
     private int TemplateLoadingId_ = 0;
     /**
-     * <code>uint32 _template_loading_id = 2008;</code>
+     * <code>uint32 _template_loading_id = 848;</code>
      * @return The templateLoadingId.
      */
     @java.lang.Override
@@ -658,21 +668,10 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       return TemplateLoadingId_;
     }
 
-    public static final int WORLD_LEVEL_FIELD_NUMBER = 2;
-    private int worldLevel_ = 0;
-    /**
-     * <code>uint32 world_level = 2;</code>
-     * @return The worldLevel.
-     */
-    @java.lang.Override
-    public int getWorldLevel() {
-      return worldLevel_;
-    }
-
-    public static final int WORLD_TYPE_FIELD_NUMBER = 157;
+    public static final int WORLD_TYPE_FIELD_NUMBER = 894;
     private int worldType_ = 0;
     /**
-     * <code>uint32 world_type = 157;</code>
+     * <code>uint32 world_type = 894;</code>
      * @return The worldType.
      */
     @java.lang.Override
@@ -680,43 +679,10 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       return worldType_;
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 11;
-    private int targetUid_ = 0;
-    /**
-     * <code>uint32 target_uid = 11;</code>
-     * @return The targetUid.
-     */
-    @java.lang.Override
-    public int getTargetUid() {
-      return targetUid_;
-    }
-
-    public static final int FKICGIHNPOI_FIELD_NUMBER = 12;
-    private boolean fKICGIHNPOI_ = false;
-    /**
-     * <code>bool FKICGIHNPOI = 12;</code>
-     * @return The fKICGIHNPOI.
-     */
-    @java.lang.Override
-    public boolean getFKICGIHNPOI() {
-      return fKICGIHNPOI_;
-    }
-
-    public static final int DGILMKBJBMH_FIELD_NUMBER = 1345;
-    private boolean dGILMKBJBMH_ = false;
-    /**
-     * <code>bool DGILMKBJBMH = 1345;</code>
-     * @return The dGILMKBJBMH.
-     */
-    @java.lang.Override
-    public boolean getDGILMKBJBMH() {
-      return dGILMKBJBMH_;
-    }
-
-    public static final int _DUNGEON_DIFFICULTY_TYPE_FIELD_NUMBER = 941;
+    public static final int _DUNGEON_DIFFICULTY_TYPE_FIELD_NUMBER = 1524;
     private int DungeonDifficultyType_ = 0;
     /**
-     * <code>uint32 _dungeon_difficulty_type = 941;</code>
+     * <code>uint32 _dungeon_difficulty_type = 1524;</code>
      * @return The dungeonDifficultyType.
      */
     @java.lang.Override
@@ -724,66 +690,104 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       return DungeonDifficultyType_;
     }
 
-    public static final int TYPE_FIELD_NUMBER = 8;
-    private int type_ = 0;
+    public static final int JHKHLIHAKJJ_FIELD_NUMBER = 1563;
+    private emu.grasscutter.net.proto.VectorOuterClass.Vector jHKHLIHAKJJ_;
     /**
-     * <code>.EnterType type = 8;</code>
-     * @return The enum numeric value on the wire for type.
-     */
-    @java.lang.Override public int getTypeValue() {
-      return type_;
-    }
-    /**
-     * <code>.EnterType type = 8;</code>
-     * @return The type.
-     */
-    @java.lang.Override public emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType getType() {
-      emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType result = emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.forNumber(type_);
-      return result == null ? emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.UNRECOGNIZED : result;
-    }
-
-    public static final int SCENE_ID_FIELD_NUMBER = 7;
-    private int sceneId_ = 0;
-    /**
-     * <code>uint32 scene_id = 7;</code>
-     * @return The sceneId.
+     * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+     * @return Whether the jHKHLIHAKJJ field is set.
      */
     @java.lang.Override
-    public int getSceneId() {
-      return sceneId_;
+    public boolean hasJHKHLIHAKJJ() {
+      return ((bitField0_ & 0x00000020) != 0);
     }
-
-    public static final int DUNGEON_ID_FIELD_NUMBER = 1;
-    private int dungeonId_ = 0;
     /**
-     * <code>uint32 dungeon_id = 1;</code>
-     * @return The dungeonId.
+     * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+     * @return The jHKHLIHAKJJ.
      */
     @java.lang.Override
-    public int getDungeonId() {
-      return dungeonId_;
+    public emu.grasscutter.net.proto.VectorOuterClass.Vector getJHKHLIHAKJJ() {
+      return jHKHLIHAKJJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : jHKHLIHAKJJ_;
+    }
+    /**
+     * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getJHKHLIHAKJJOrBuilder() {
+      return jHKHLIHAKJJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : jHKHLIHAKJJ_;
     }
 
-    public static final int ENTER_REASON_FIELD_NUMBER = 1583;
+    public static final int _LIMITED_REGION_INFO_FIELD_NUMBER = 1606;
+    private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
+    /**
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+     * @return Whether the limitedRegionInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasLimitedRegionInfo() {
+      return ((bitField0_ & 0x00000040) != 0);
+    }
+    /**
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+     * @return The limitedRegionInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo() {
+      return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+    }
+    /**
+     * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
+      return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+    }
+
+    public static final int IS_SKIP_UI_FIELD_NUMBER = 1623;
+    private boolean isSkipUi_ = false;
+    /**
+     * <code>bool is_skip_ui = 1623;</code>
+     * @return The isSkipUi.
+     */
+    @java.lang.Override
+    public boolean getIsSkipUi() {
+      return isSkipUi_;
+    }
+
+    public static final int MIGLDCNCLJI_FIELD_NUMBER = 1897;
+    private emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE mIGLDCNCLJI_;
+    /**
+     * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+     * @return Whether the mIGLDCNCLJI field is set.
+     */
+    @java.lang.Override
+    public boolean hasMIGLDCNCLJI() {
+      return ((bitField0_ & 0x00000080) != 0);
+    }
+    /**
+     * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+     * @return The mIGLDCNCLJI.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE getMIGLDCNCLJI() {
+      return mIGLDCNCLJI_ == null ? emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.getDefaultInstance() : mIGLDCNCLJI_;
+    }
+    /**
+     * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJEOrBuilder getMIGLDCNCLJIOrBuilder() {
+      return mIGLDCNCLJI_ == null ? emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.getDefaultInstance() : mIGLDCNCLJI_;
+    }
+
+    public static final int ENTER_REASON_FIELD_NUMBER = 2039;
     private int enterReason_ = 0;
     /**
-     * <code>uint32 enter_reason = 1583;</code>
+     * <code>uint32 enter_reason = 2039;</code>
      * @return The enterReason.
      */
     @java.lang.Override
     public int getEnterReason() {
       return enterReason_;
-    }
-
-    public static final int SCENE_BEGIN_TIME_FIELD_NUMBER = 6;
-    private long sceneBeginTime_ = 0L;
-    /**
-     * <code>uint64 scene_begin_time = 6;</code>
-     * @return The sceneBeginTime.
-     */
-    @java.lang.Override
-    public long getSceneBeginTime() {
-      return sceneBeginTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -801,127 +805,131 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (dungeonId_ != 0) {
-        output.writeUInt32(1, dungeonId_);
-      }
-      if (worldLevel_ != 0) {
-        output.writeUInt32(2, worldLevel_);
-      }
       if (prevSceneId_ != 0) {
-        output.writeUInt32(5, prevSceneId_);
+        output.writeUInt32(1, prevSceneId_);
       }
-      if (sceneBeginTime_ != 0L) {
-        output.writeUInt64(6, sceneBeginTime_);
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(2, getPos());
+      }
+      if (dungeonId_ != 0) {
+        output.writeUInt32(3, dungeonId_);
       }
       if (sceneId_ != 0) {
-        output.writeUInt32(7, sceneId_);
+        output.writeUInt32(4, sceneId_);
+      }
+      if (worldLevel_ != 0) {
+        output.writeUInt32(5, worldLevel_);
+      }
+      if (targetUid_ != 0) {
+        output.writeUInt32(6, targetUid_);
+      }
+      if (isFirstLoginEnterScene_ != false) {
+        output.writeBool(7, isFirstLoginEnterScene_);
       }
       if (type_ != emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.EnterType_ENTER_NONE.getNumber()) {
-        output.writeEnum(8, type_);
+        output.writeEnum(9, type_);
       }
       if (enterSceneToken_ != 0) {
         output.writeUInt32(10, enterSceneToken_);
       }
-      if (targetUid_ != 0) {
-        output.writeUInt32(11, targetUid_);
-      }
-      if (fKICGIHNPOI_ != false) {
-        output.writeBool(12, fKICGIHNPOI_);
+      if (sceneBeginTime_ != 0L) {
+        output.writeUInt64(13, sceneBeginTime_);
       }
       if (getSceneTagIdListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(114);
         output.writeUInt32NoTag(sceneTagIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < sceneTagIdList_.size(); i++) {
         output.writeUInt32NoTag(sceneTagIdList_.getInt(i));
       }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        output.writeMessage(14, getPos());
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
         output.writeMessage(15, getPrevPos());
       }
-      if (worldType_ != 0) {
-        output.writeUInt32(157, worldType_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sceneTransaction_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 293, sceneTransaction_);
+      if (createPlayerUid_ != 0) {
+        output.writeUInt32(73, createPlayerUid_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
-        output.writeMessage(739, getLimitedRegionInfo());
-      }
-      if (DungeonDifficultyType_ != 0) {
-        output.writeUInt32(941, DungeonDifficultyType_);
-      }
-      if (createPlayerUid_ != 0) {
-        output.writeUInt32(957, createPlayerUid_);
-      }
-      if (dGILMKBJBMH_ != false) {
-        output.writeBool(1345, dGILMKBJBMH_);
-      }
-      if (enterReason_ != 0) {
-        output.writeUInt32(1583, enterReason_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(1723, getMirrorWorldSceneDetail());
+        output.writeMessage(119, getDBGECOGFFPH());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
-        output.writeMessage(1964, getMapLayerInfo());
+        output.writeMessage(160, getMirrorWorldSceneDetail());
       }
-      if (TemplateLoadingId_ != 0) {
-        output.writeUInt32(2008, TemplateLoadingId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sceneTransaction_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 332, sceneTransaction_);
+      }
+      if (cJJHOECBLOD_ != 0) {
+        output.writeUInt32(376, cJJHOECBLOD_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
-        output.writeMessage(20000, getPCBFOAKLMKG());
+        output.writeMessage(601, getMapLayerInfo());
+      }
+      if (TemplateLoadingId_ != 0) {
+        output.writeUInt32(848, TemplateLoadingId_);
+      }
+      if (worldType_ != 0) {
+        output.writeUInt32(894, worldType_);
+      }
+      if (DungeonDifficultyType_ != 0) {
+        output.writeUInt32(1524, DungeonDifficultyType_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        output.writeMessage(1563, getJHKHLIHAKJJ());
       }
       if (((bitField0_ & 0x00000040) != 0)) {
-        output.writeMessage(20001, getALLIIBMKFLN());
+        output.writeMessage(1606, getLimitedRegionInfo());
+      }
+      if (isSkipUi_ != false) {
+        output.writeBool(1623, isSkipUi_);
       }
       if (((bitField0_ & 0x00000080) != 0)) {
-        output.writeMessage(20002, getHBCAHGNHINM());
+        output.writeMessage(1897, getMIGLDCNCLJI());
       }
-      if (bGICEPHCGEO_ != 0) {
-        output.writeUInt32(20003, bGICEPHCGEO_);
+      if (enterReason_ != 0) {
+        output.writeUInt32(2039, enterReason_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (dungeonId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, dungeonId_);
-      }
-      if (worldLevel_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, worldLevel_);
-      }
       if (prevSceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, prevSceneId_);
+          .computeUInt32Size(1, prevSceneId_);
       }
-      if (sceneBeginTime_ != 0L) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(6, sceneBeginTime_);
+          .computeMessageSize(2, getPos());
+      }
+      if (dungeonId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, dungeonId_);
       }
       if (sceneId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, sceneId_);
+          .computeUInt32Size(4, sceneId_);
+      }
+      if (worldLevel_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(5, worldLevel_);
+      }
+      if (targetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, targetUid_);
+      }
+      if (isFirstLoginEnterScene_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(7, isFirstLoginEnterScene_);
       }
       if (type_ != emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.EnterType_ENTER_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(8, type_);
+          .computeEnumSize(9, type_);
       }
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(10, enterSceneToken_);
       }
-      if (targetUid_ != 0) {
+      if (sceneBeginTime_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, targetUid_);
-      }
-      if (fKICGIHNPOI_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(12, fKICGIHNPOI_);
+          .computeUInt64Size(13, sceneBeginTime_);
       }
       {
         int dataSize = 0;
@@ -937,68 +945,64 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         }
         sceneTagIdListMemoizedSerializedSize = dataSize;
       }
-      if (((bitField0_ & 0x00000020) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(14, getPos());
-      }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(15, getPrevPos());
       }
-      if (worldType_ != 0) {
+      if (createPlayerUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(157, worldType_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sceneTransaction_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(293, sceneTransaction_);
+          .computeUInt32Size(73, createPlayerUid_);
       }
       if (((bitField0_ & 0x00000004) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(739, getLimitedRegionInfo());
-      }
-      if (DungeonDifficultyType_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(941, DungeonDifficultyType_);
-      }
-      if (createPlayerUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(957, createPlayerUid_);
-      }
-      if (dGILMKBJBMH_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1345, dGILMKBJBMH_);
-      }
-      if (enterReason_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1583, enterReason_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1723, getMirrorWorldSceneDetail());
+          .computeMessageSize(119, getDBGECOGFFPH());
       }
       if (((bitField0_ & 0x00000008) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(1964, getMapLayerInfo());
+          .computeMessageSize(160, getMirrorWorldSceneDetail());
       }
-      if (TemplateLoadingId_ != 0) {
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(sceneTransaction_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(332, sceneTransaction_);
+      }
+      if (cJJHOECBLOD_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2008, TemplateLoadingId_);
+          .computeUInt32Size(376, cJJHOECBLOD_);
       }
       if (((bitField0_ & 0x00000010) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getPCBFOAKLMKG());
+          .computeMessageSize(601, getMapLayerInfo());
+      }
+      if (TemplateLoadingId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(848, TemplateLoadingId_);
+      }
+      if (worldType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(894, worldType_);
+      }
+      if (DungeonDifficultyType_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1524, DungeonDifficultyType_);
+      }
+      if (((bitField0_ & 0x00000020) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(1563, getJHKHLIHAKJJ());
       }
       if (((bitField0_ & 0x00000040) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20001, getALLIIBMKFLN());
+          .computeMessageSize(1606, getLimitedRegionInfo());
+      }
+      if (isSkipUi_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(1623, isSkipUi_);
       }
       if (((bitField0_ & 0x00000080) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20002, getHBCAHGNHINM());
+          .computeMessageSize(1897, getMIGLDCNCLJI());
       }
-      if (bGICEPHCGEO_ != 0) {
+      if (enterReason_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, bGICEPHCGEO_);
+          .computeUInt32Size(2039, enterReason_);
       }
       return size;
     }
@@ -1024,81 +1028,81 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.PlayerEnterSceneNotifyOuterClass.PlayerEnterSceneNotify other = (emu.grasscutter.net.proto.PlayerEnterSceneNotifyOuterClass.PlayerEnterSceneNotify) obj;
 
+      if (getPrevSceneId()
+          != other.getPrevSceneId()) return false;
+      if (hasPos() != other.hasPos()) return false;
+      if (hasPos()) {
+        if (!getPos()
+            .equals(other.getPos())) return false;
+      }
+      if (getDungeonId()
+          != other.getDungeonId()) return false;
+      if (getSceneId()
+          != other.getSceneId()) return false;
+      if (getWorldLevel()
+          != other.getWorldLevel()) return false;
+      if (getTargetUid()
+          != other.getTargetUid()) return false;
+      if (getIsFirstLoginEnterScene()
+          != other.getIsFirstLoginEnterScene()) return false;
+      if (type_ != other.type_) return false;
+      if (getEnterSceneToken()
+          != other.getEnterSceneToken()) return false;
+      if (getSceneBeginTime()
+          != other.getSceneBeginTime()) return false;
+      if (!getSceneTagIdListList()
+          .equals(other.getSceneTagIdListList())) return false;
+      if (hasPrevPos() != other.hasPrevPos()) return false;
+      if (hasPrevPos()) {
+        if (!getPrevPos()
+            .equals(other.getPrevPos())) return false;
+      }
+      if (getCreatePlayerUid()
+          != other.getCreatePlayerUid()) return false;
+      if (hasDBGECOGFFPH() != other.hasDBGECOGFFPH()) return false;
+      if (hasDBGECOGFFPH()) {
+        if (!getDBGECOGFFPH()
+            .equals(other.getDBGECOGFFPH())) return false;
+      }
       if (hasMirrorWorldSceneDetail() != other.hasMirrorWorldSceneDetail()) return false;
       if (hasMirrorWorldSceneDetail()) {
         if (!getMirrorWorldSceneDetail()
             .equals(other.getMirrorWorldSceneDetail())) return false;
       }
-      if (hasPrevPos() != other.hasPrevPos()) return false;
-      if (hasPrevPos()) {
-        if (!getPrevPos()
-            .equals(other.getPrevPos())) return false;
+      if (!getSceneTransaction()
+          .equals(other.getSceneTransaction())) return false;
+      if (getCJJHOECBLOD()
+          != other.getCJJHOECBLOD()) return false;
+      if (hasMapLayerInfo() != other.hasMapLayerInfo()) return false;
+      if (hasMapLayerInfo()) {
+        if (!getMapLayerInfo()
+            .equals(other.getMapLayerInfo())) return false;
+      }
+      if (getTemplateLoadingId()
+          != other.getTemplateLoadingId()) return false;
+      if (getWorldType()
+          != other.getWorldType()) return false;
+      if (getDungeonDifficultyType()
+          != other.getDungeonDifficultyType()) return false;
+      if (hasJHKHLIHAKJJ() != other.hasJHKHLIHAKJJ()) return false;
+      if (hasJHKHLIHAKJJ()) {
+        if (!getJHKHLIHAKJJ()
+            .equals(other.getJHKHLIHAKJJ())) return false;
       }
       if (hasLimitedRegionInfo() != other.hasLimitedRegionInfo()) return false;
       if (hasLimitedRegionInfo()) {
         if (!getLimitedRegionInfo()
             .equals(other.getLimitedRegionInfo())) return false;
       }
-      if (!getSceneTransaction()
-          .equals(other.getSceneTransaction())) return false;
-      if (hasMapLayerInfo() != other.hasMapLayerInfo()) return false;
-      if (hasMapLayerInfo()) {
-        if (!getMapLayerInfo()
-            .equals(other.getMapLayerInfo())) return false;
+      if (getIsSkipUi()
+          != other.getIsSkipUi()) return false;
+      if (hasMIGLDCNCLJI() != other.hasMIGLDCNCLJI()) return false;
+      if (hasMIGLDCNCLJI()) {
+        if (!getMIGLDCNCLJI()
+            .equals(other.getMIGLDCNCLJI())) return false;
       }
-      if (hasPCBFOAKLMKG() != other.hasPCBFOAKLMKG()) return false;
-      if (hasPCBFOAKLMKG()) {
-        if (!getPCBFOAKLMKG()
-            .equals(other.getPCBFOAKLMKG())) return false;
-      }
-      if (hasPos() != other.hasPos()) return false;
-      if (hasPos()) {
-        if (!getPos()
-            .equals(other.getPos())) return false;
-      }
-      if (!getSceneTagIdListList()
-          .equals(other.getSceneTagIdListList())) return false;
-      if (hasALLIIBMKFLN() != other.hasALLIIBMKFLN()) return false;
-      if (hasALLIIBMKFLN()) {
-        if (!getALLIIBMKFLN()
-            .equals(other.getALLIIBMKFLN())) return false;
-      }
-      if (hasHBCAHGNHINM() != other.hasHBCAHGNHINM()) return false;
-      if (hasHBCAHGNHINM()) {
-        if (!getHBCAHGNHINM()
-            .equals(other.getHBCAHGNHINM())) return false;
-      }
-      if (getPrevSceneId()
-          != other.getPrevSceneId()) return false;
-      if (getBGICEPHCGEO()
-          != other.getBGICEPHCGEO()) return false;
-      if (getEnterSceneToken()
-          != other.getEnterSceneToken()) return false;
-      if (getCreatePlayerUid()
-          != other.getCreatePlayerUid()) return false;
-      if (getTemplateLoadingId()
-          != other.getTemplateLoadingId()) return false;
-      if (getWorldLevel()
-          != other.getWorldLevel()) return false;
-      if (getWorldType()
-          != other.getWorldType()) return false;
-      if (getTargetUid()
-          != other.getTargetUid()) return false;
-      if (getFKICGIHNPOI()
-          != other.getFKICGIHNPOI()) return false;
-      if (getDGILMKBJBMH()
-          != other.getDGILMKBJBMH()) return false;
-      if (getDungeonDifficultyType()
-          != other.getDungeonDifficultyType()) return false;
-      if (type_ != other.type_) return false;
-      if (getSceneId()
-          != other.getSceneId()) return false;
-      if (getDungeonId()
-          != other.getDungeonId()) return false;
       if (getEnterReason()
           != other.getEnterReason()) return false;
-      if (getSceneBeginTime()
-          != other.getSceneBeginTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -1110,79 +1114,79 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasMirrorWorldSceneDetail()) {
-        hash = (37 * hash) + _MIRROR_WORLD_SCENE_DETAIL_FIELD_NUMBER;
-        hash = (53 * hash) + getMirrorWorldSceneDetail().hashCode();
+      hash = (37 * hash) + PREV_SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getPrevSceneId();
+      if (hasPos()) {
+        hash = (37 * hash) + POS_FIELD_NUMBER;
+        hash = (53 * hash) + getPos().hashCode();
+      }
+      hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDungeonId();
+      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSceneId();
+      hash = (37 * hash) + WORLD_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getWorldLevel();
+      hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetUid();
+      hash = (37 * hash) + IS_FIRST_LOGIN_ENTER_SCENE_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsFirstLoginEnterScene());
+      hash = (37 * hash) + TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + type_;
+      hash = (37 * hash) + ENTER_SCENE_TOKEN_FIELD_NUMBER;
+      hash = (53 * hash) + getEnterSceneToken();
+      hash = (37 * hash) + SCENE_BEGIN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getSceneBeginTime());
+      if (getSceneTagIdListCount() > 0) {
+        hash = (37 * hash) + SCENE_TAG_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getSceneTagIdListList().hashCode();
       }
       if (hasPrevPos()) {
         hash = (37 * hash) + PREV_POS_FIELD_NUMBER;
         hash = (53 * hash) + getPrevPos().hashCode();
       }
-      if (hasLimitedRegionInfo()) {
-        hash = (37 * hash) + _LIMITED_REGION_INFO_FIELD_NUMBER;
-        hash = (53 * hash) + getLimitedRegionInfo().hashCode();
+      hash = (37 * hash) + CREATE_PLAYER_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getCreatePlayerUid();
+      if (hasDBGECOGFFPH()) {
+        hash = (37 * hash) + DBGECOGFFPH_FIELD_NUMBER;
+        hash = (53 * hash) + getDBGECOGFFPH().hashCode();
+      }
+      if (hasMirrorWorldSceneDetail()) {
+        hash = (37 * hash) + _MIRROR_WORLD_SCENE_DETAIL_FIELD_NUMBER;
+        hash = (53 * hash) + getMirrorWorldSceneDetail().hashCode();
       }
       hash = (37 * hash) + SCENE_TRANSACTION_FIELD_NUMBER;
       hash = (53 * hash) + getSceneTransaction().hashCode();
+      hash = (37 * hash) + CJJHOECBLOD_FIELD_NUMBER;
+      hash = (53 * hash) + getCJJHOECBLOD();
       if (hasMapLayerInfo()) {
         hash = (37 * hash) + _MAP_LAYER_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getMapLayerInfo().hashCode();
       }
-      if (hasPCBFOAKLMKG()) {
-        hash = (37 * hash) + PCBFOAKLMKG_FIELD_NUMBER;
-        hash = (53 * hash) + getPCBFOAKLMKG().hashCode();
-      }
-      if (hasPos()) {
-        hash = (37 * hash) + POS_FIELD_NUMBER;
-        hash = (53 * hash) + getPos().hashCode();
-      }
-      if (getSceneTagIdListCount() > 0) {
-        hash = (37 * hash) + SCENE_TAG_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getSceneTagIdListList().hashCode();
-      }
-      if (hasALLIIBMKFLN()) {
-        hash = (37 * hash) + ALLIIBMKFLN_FIELD_NUMBER;
-        hash = (53 * hash) + getALLIIBMKFLN().hashCode();
-      }
-      if (hasHBCAHGNHINM()) {
-        hash = (37 * hash) + HBCAHGNHINM_FIELD_NUMBER;
-        hash = (53 * hash) + getHBCAHGNHINM().hashCode();
-      }
-      hash = (37 * hash) + PREV_SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getPrevSceneId();
-      hash = (37 * hash) + BGICEPHCGEO_FIELD_NUMBER;
-      hash = (53 * hash) + getBGICEPHCGEO();
-      hash = (37 * hash) + ENTER_SCENE_TOKEN_FIELD_NUMBER;
-      hash = (53 * hash) + getEnterSceneToken();
-      hash = (37 * hash) + CREATE_PLAYER_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getCreatePlayerUid();
       hash = (37 * hash) + _TEMPLATE_LOADING_ID_FIELD_NUMBER;
       hash = (53 * hash) + getTemplateLoadingId();
-      hash = (37 * hash) + WORLD_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getWorldLevel();
       hash = (37 * hash) + WORLD_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getWorldType();
-      hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetUid();
-      hash = (37 * hash) + FKICGIHNPOI_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getFKICGIHNPOI());
-      hash = (37 * hash) + DGILMKBJBMH_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getDGILMKBJBMH());
       hash = (37 * hash) + _DUNGEON_DIFFICULTY_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getDungeonDifficultyType();
-      hash = (37 * hash) + TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + type_;
-      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSceneId();
-      hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDungeonId();
+      if (hasJHKHLIHAKJJ()) {
+        hash = (37 * hash) + JHKHLIHAKJJ_FIELD_NUMBER;
+        hash = (53 * hash) + getJHKHLIHAKJJ().hashCode();
+      }
+      if (hasLimitedRegionInfo()) {
+        hash = (37 * hash) + _LIMITED_REGION_INFO_FIELD_NUMBER;
+        hash = (53 * hash) + getLimitedRegionInfo().hashCode();
+      }
+      hash = (37 * hash) + IS_SKIP_UI_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsSkipUi());
+      if (hasMIGLDCNCLJI()) {
+        hash = (37 * hash) + MIGLDCNCLJI_FIELD_NUMBER;
+        hash = (53 * hash) + getMIGLDCNCLJI().hashCode();
+      }
       hash = (37 * hash) + ENTER_REASON_FIELD_NUMBER;
       hash = (53 * hash) + getEnterReason();
-      hash = (37 * hash) + SCENE_BEGIN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getSceneBeginTime());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -1281,6 +1285,10 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 28255
+     * </pre>
+     *
      * Protobuf type {@code PlayerEnterSceneNotify}
      */
     public static final class Builder extends
@@ -1313,78 +1321,78 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetMirrorWorldSceneDetailFieldBuilder();
-          internalGetPrevPosFieldBuilder();
-          internalGetLimitedRegionInfoFieldBuilder();
-          internalGetMapLayerInfoFieldBuilder();
-          internalGetPCBFOAKLMKGFieldBuilder();
           internalGetPosFieldBuilder();
-          internalGetALLIIBMKFLNFieldBuilder();
-          internalGetHBCAHGNHINMFieldBuilder();
+          internalGetPrevPosFieldBuilder();
+          internalGetDBGECOGFFPHFieldBuilder();
+          internalGetMirrorWorldSceneDetailFieldBuilder();
+          internalGetMapLayerInfoFieldBuilder();
+          internalGetJHKHLIHAKJJFieldBuilder();
+          internalGetLimitedRegionInfoFieldBuilder();
+          internalGetMIGLDCNCLJIFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        prevSceneId_ = 0;
+        pos_ = null;
+        if (posBuilder_ != null) {
+          posBuilder_.dispose();
+          posBuilder_ = null;
+        }
+        dungeonId_ = 0;
+        sceneId_ = 0;
+        worldLevel_ = 0;
+        targetUid_ = 0;
+        isFirstLoginEnterScene_ = false;
+        type_ = 0;
+        enterSceneToken_ = 0;
+        sceneBeginTime_ = 0L;
+        sceneTagIdList_ = emptyIntList();
+        prevPos_ = null;
+        if (prevPosBuilder_ != null) {
+          prevPosBuilder_.dispose();
+          prevPosBuilder_ = null;
+        }
+        createPlayerUid_ = 0;
+        dBGECOGFFPH_ = null;
+        if (dBGECOGFFPHBuilder_ != null) {
+          dBGECOGFFPHBuilder_.dispose();
+          dBGECOGFFPHBuilder_ = null;
+        }
         MirrorWorldSceneDetail_ = null;
         if (MirrorWorldSceneDetailBuilder_ != null) {
           MirrorWorldSceneDetailBuilder_.dispose();
           MirrorWorldSceneDetailBuilder_ = null;
         }
-        prevPos_ = null;
-        if (prevPosBuilder_ != null) {
-          prevPosBuilder_.dispose();
-          prevPosBuilder_ = null;
+        sceneTransaction_ = "";
+        cJJHOECBLOD_ = 0;
+        MapLayerInfo_ = null;
+        if (MapLayerInfoBuilder_ != null) {
+          MapLayerInfoBuilder_.dispose();
+          MapLayerInfoBuilder_ = null;
+        }
+        TemplateLoadingId_ = 0;
+        worldType_ = 0;
+        DungeonDifficultyType_ = 0;
+        jHKHLIHAKJJ_ = null;
+        if (jHKHLIHAKJJBuilder_ != null) {
+          jHKHLIHAKJJBuilder_.dispose();
+          jHKHLIHAKJJBuilder_ = null;
         }
         LimitedRegionInfo_ = null;
         if (LimitedRegionInfoBuilder_ != null) {
           LimitedRegionInfoBuilder_.dispose();
           LimitedRegionInfoBuilder_ = null;
         }
-        sceneTransaction_ = "";
-        MapLayerInfo_ = null;
-        if (MapLayerInfoBuilder_ != null) {
-          MapLayerInfoBuilder_.dispose();
-          MapLayerInfoBuilder_ = null;
+        isSkipUi_ = false;
+        mIGLDCNCLJI_ = null;
+        if (mIGLDCNCLJIBuilder_ != null) {
+          mIGLDCNCLJIBuilder_.dispose();
+          mIGLDCNCLJIBuilder_ = null;
         }
-        pCBFOAKLMKG_ = null;
-        if (pCBFOAKLMKGBuilder_ != null) {
-          pCBFOAKLMKGBuilder_.dispose();
-          pCBFOAKLMKGBuilder_ = null;
-        }
-        pos_ = null;
-        if (posBuilder_ != null) {
-          posBuilder_.dispose();
-          posBuilder_ = null;
-        }
-        sceneTagIdList_ = emptyIntList();
-        aLLIIBMKFLN_ = null;
-        if (aLLIIBMKFLNBuilder_ != null) {
-          aLLIIBMKFLNBuilder_.dispose();
-          aLLIIBMKFLNBuilder_ = null;
-        }
-        hBCAHGNHINM_ = null;
-        if (hBCAHGNHINMBuilder_ != null) {
-          hBCAHGNHINMBuilder_.dispose();
-          hBCAHGNHINMBuilder_ = null;
-        }
-        prevSceneId_ = 0;
-        bGICEPHCGEO_ = 0;
-        enterSceneToken_ = 0;
-        createPlayerUid_ = 0;
-        TemplateLoadingId_ = 0;
-        worldLevel_ = 0;
-        worldType_ = 0;
-        targetUid_ = 0;
-        fKICGIHNPOI_ = false;
-        dGILMKBJBMH_ = false;
-        DungeonDifficultyType_ = 0;
-        type_ = 0;
-        sceneId_ = 0;
-        dungeonId_ = 0;
         enterReason_ = 0;
-        sceneBeginTime_ = 0L;
         return this;
       }
 
@@ -1418,109 +1426,109 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
 
       private void buildPartial0(emu.grasscutter.net.proto.PlayerEnterSceneNotifyOuterClass.PlayerEnterSceneNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.MirrorWorldSceneDetail_ = MirrorWorldSceneDetailBuilder_ == null
-              ? MirrorWorldSceneDetail_
-              : MirrorWorldSceneDetailBuilder_.build();
+          result.prevSceneId_ = prevSceneId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.pos_ = posBuilder_ == null
+              ? pos_
+              : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.dungeonId_ = dungeonId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.sceneId_ = sceneId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.worldLevel_ = worldLevel_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.targetUid_ = targetUid_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.isFirstLoginEnterScene_ = isFirstLoginEnterScene_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          result.type_ = type_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
+          result.enterSceneToken_ = enterSceneToken_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          result.sceneBeginTime_ = sceneBeginTime_;
+        }
+        if (((from_bitField0_ & 0x00000400) != 0)) {
+          sceneTagIdList_.makeImmutable();
+          result.sceneTagIdList_ = sceneTagIdList_;
+        }
+        if (((from_bitField0_ & 0x00000800) != 0)) {
           result.prevPos_ = prevPosBuilder_ == null
               ? prevPos_
               : prevPosBuilder_.build();
           to_bitField0_ |= 0x00000002;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.LimitedRegionInfo_ = LimitedRegionInfoBuilder_ == null
-              ? LimitedRegionInfo_
-              : LimitedRegionInfoBuilder_.build();
+        if (((from_bitField0_ & 0x00001000) != 0)) {
+          result.createPlayerUid_ = createPlayerUid_;
+        }
+        if (((from_bitField0_ & 0x00002000) != 0)) {
+          result.dBGECOGFFPH_ = dBGECOGFFPHBuilder_ == null
+              ? dBGECOGFFPH_
+              : dBGECOGFFPHBuilder_.build();
           to_bitField0_ |= 0x00000004;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00004000) != 0)) {
+          result.MirrorWorldSceneDetail_ = MirrorWorldSceneDetailBuilder_ == null
+              ? MirrorWorldSceneDetail_
+              : MirrorWorldSceneDetailBuilder_.build();
+          to_bitField0_ |= 0x00000008;
+        }
+        if (((from_bitField0_ & 0x00008000) != 0)) {
           result.sceneTransaction_ = sceneTransaction_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00010000) != 0)) {
+          result.cJJHOECBLOD_ = cJJHOECBLOD_;
+        }
+        if (((from_bitField0_ & 0x00020000) != 0)) {
           result.MapLayerInfo_ = MapLayerInfoBuilder_ == null
               ? MapLayerInfo_
               : MapLayerInfoBuilder_.build();
-          to_bitField0_ |= 0x00000008;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.pCBFOAKLMKG_ = pCBFOAKLMKGBuilder_ == null
-              ? pCBFOAKLMKG_
-              : pCBFOAKLMKGBuilder_.build();
           to_bitField0_ |= 0x00000010;
         }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.pos_ = posBuilder_ == null
-              ? pos_
-              : posBuilder_.build();
-          to_bitField0_ |= 0x00000020;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          sceneTagIdList_.makeImmutable();
-          result.sceneTagIdList_ = sceneTagIdList_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.aLLIIBMKFLN_ = aLLIIBMKFLNBuilder_ == null
-              ? aLLIIBMKFLN_
-              : aLLIIBMKFLNBuilder_.build();
-          to_bitField0_ |= 0x00000040;
-        }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.hBCAHGNHINM_ = hBCAHGNHINMBuilder_ == null
-              ? hBCAHGNHINM_
-              : hBCAHGNHINMBuilder_.build();
-          to_bitField0_ |= 0x00000080;
-        }
-        if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.prevSceneId_ = prevSceneId_;
-        }
-        if (((from_bitField0_ & 0x00000800) != 0)) {
-          result.bGICEPHCGEO_ = bGICEPHCGEO_;
-        }
-        if (((from_bitField0_ & 0x00001000) != 0)) {
-          result.enterSceneToken_ = enterSceneToken_;
-        }
-        if (((from_bitField0_ & 0x00002000) != 0)) {
-          result.createPlayerUid_ = createPlayerUid_;
-        }
-        if (((from_bitField0_ & 0x00004000) != 0)) {
+        if (((from_bitField0_ & 0x00040000) != 0)) {
           result.TemplateLoadingId_ = TemplateLoadingId_;
         }
-        if (((from_bitField0_ & 0x00008000) != 0)) {
-          result.worldLevel_ = worldLevel_;
-        }
-        if (((from_bitField0_ & 0x00010000) != 0)) {
-          result.worldType_ = worldType_;
-        }
-        if (((from_bitField0_ & 0x00020000) != 0)) {
-          result.targetUid_ = targetUid_;
-        }
-        if (((from_bitField0_ & 0x00040000) != 0)) {
-          result.fKICGIHNPOI_ = fKICGIHNPOI_;
-        }
         if (((from_bitField0_ & 0x00080000) != 0)) {
-          result.dGILMKBJBMH_ = dGILMKBJBMH_;
+          result.worldType_ = worldType_;
         }
         if (((from_bitField0_ & 0x00100000) != 0)) {
           result.DungeonDifficultyType_ = DungeonDifficultyType_;
         }
         if (((from_bitField0_ & 0x00200000) != 0)) {
-          result.type_ = type_;
+          result.jHKHLIHAKJJ_ = jHKHLIHAKJJBuilder_ == null
+              ? jHKHLIHAKJJ_
+              : jHKHLIHAKJJBuilder_.build();
+          to_bitField0_ |= 0x00000020;
         }
         if (((from_bitField0_ & 0x00400000) != 0)) {
-          result.sceneId_ = sceneId_;
+          result.LimitedRegionInfo_ = LimitedRegionInfoBuilder_ == null
+              ? LimitedRegionInfo_
+              : LimitedRegionInfoBuilder_.build();
+          to_bitField0_ |= 0x00000040;
         }
         if (((from_bitField0_ & 0x00800000) != 0)) {
-          result.dungeonId_ = dungeonId_;
+          result.isSkipUi_ = isSkipUi_;
         }
         if (((from_bitField0_ & 0x01000000) != 0)) {
-          result.enterReason_ = enterReason_;
+          result.mIGLDCNCLJI_ = mIGLDCNCLJIBuilder_ == null
+              ? mIGLDCNCLJI_
+              : mIGLDCNCLJIBuilder_.build();
+          to_bitField0_ |= 0x00000080;
         }
         if (((from_bitField0_ & 0x02000000) != 0)) {
-          result.sceneBeginTime_ = sceneBeginTime_;
+          result.enterReason_ = enterReason_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -1537,93 +1545,93 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlayerEnterSceneNotifyOuterClass.PlayerEnterSceneNotify other) {
         if (other == emu.grasscutter.net.proto.PlayerEnterSceneNotifyOuterClass.PlayerEnterSceneNotify.getDefaultInstance()) return this;
-        if (other.hasMirrorWorldSceneDetail()) {
-          mergeMirrorWorldSceneDetail(other.getMirrorWorldSceneDetail());
-        }
-        if (other.hasPrevPos()) {
-          mergePrevPos(other.getPrevPos());
-        }
-        if (other.hasLimitedRegionInfo()) {
-          mergeLimitedRegionInfo(other.getLimitedRegionInfo());
-        }
-        if (!other.getSceneTransaction().isEmpty()) {
-          sceneTransaction_ = other.sceneTransaction_;
-          bitField0_ |= 0x00000008;
-          onChanged();
-        }
-        if (other.hasMapLayerInfo()) {
-          mergeMapLayerInfo(other.getMapLayerInfo());
-        }
-        if (other.hasPCBFOAKLMKG()) {
-          mergePCBFOAKLMKG(other.getPCBFOAKLMKG());
+        if (other.getPrevSceneId() != 0) {
+          setPrevSceneId(other.getPrevSceneId());
         }
         if (other.hasPos()) {
           mergePos(other.getPos());
+        }
+        if (other.getDungeonId() != 0) {
+          setDungeonId(other.getDungeonId());
+        }
+        if (other.getSceneId() != 0) {
+          setSceneId(other.getSceneId());
+        }
+        if (other.getWorldLevel() != 0) {
+          setWorldLevel(other.getWorldLevel());
+        }
+        if (other.getTargetUid() != 0) {
+          setTargetUid(other.getTargetUid());
+        }
+        if (other.getIsFirstLoginEnterScene() != false) {
+          setIsFirstLoginEnterScene(other.getIsFirstLoginEnterScene());
+        }
+        if (other.type_ != 0) {
+          setTypeValue(other.getTypeValue());
+        }
+        if (other.getEnterSceneToken() != 0) {
+          setEnterSceneToken(other.getEnterSceneToken());
+        }
+        if (other.getSceneBeginTime() != 0L) {
+          setSceneBeginTime(other.getSceneBeginTime());
         }
         if (!other.sceneTagIdList_.isEmpty()) {
           if (sceneTagIdList_.isEmpty()) {
             sceneTagIdList_ = other.sceneTagIdList_;
             sceneTagIdList_.makeImmutable();
-            bitField0_ |= 0x00000080;
+            bitField0_ |= 0x00000400;
           } else {
             ensureSceneTagIdListIsMutable();
             sceneTagIdList_.addAll(other.sceneTagIdList_);
           }
           onChanged();
         }
-        if (other.hasALLIIBMKFLN()) {
-          mergeALLIIBMKFLN(other.getALLIIBMKFLN());
-        }
-        if (other.hasHBCAHGNHINM()) {
-          mergeHBCAHGNHINM(other.getHBCAHGNHINM());
-        }
-        if (other.getPrevSceneId() != 0) {
-          setPrevSceneId(other.getPrevSceneId());
-        }
-        if (other.getBGICEPHCGEO() != 0) {
-          setBGICEPHCGEO(other.getBGICEPHCGEO());
-        }
-        if (other.getEnterSceneToken() != 0) {
-          setEnterSceneToken(other.getEnterSceneToken());
+        if (other.hasPrevPos()) {
+          mergePrevPos(other.getPrevPos());
         }
         if (other.getCreatePlayerUid() != 0) {
           setCreatePlayerUid(other.getCreatePlayerUid());
         }
+        if (other.hasDBGECOGFFPH()) {
+          mergeDBGECOGFFPH(other.getDBGECOGFFPH());
+        }
+        if (other.hasMirrorWorldSceneDetail()) {
+          mergeMirrorWorldSceneDetail(other.getMirrorWorldSceneDetail());
+        }
+        if (!other.getSceneTransaction().isEmpty()) {
+          sceneTransaction_ = other.sceneTransaction_;
+          bitField0_ |= 0x00008000;
+          onChanged();
+        }
+        if (other.getCJJHOECBLOD() != 0) {
+          setCJJHOECBLOD(other.getCJJHOECBLOD());
+        }
+        if (other.hasMapLayerInfo()) {
+          mergeMapLayerInfo(other.getMapLayerInfo());
+        }
         if (other.getTemplateLoadingId() != 0) {
           setTemplateLoadingId(other.getTemplateLoadingId());
-        }
-        if (other.getWorldLevel() != 0) {
-          setWorldLevel(other.getWorldLevel());
         }
         if (other.getWorldType() != 0) {
           setWorldType(other.getWorldType());
         }
-        if (other.getTargetUid() != 0) {
-          setTargetUid(other.getTargetUid());
-        }
-        if (other.getFKICGIHNPOI() != false) {
-          setFKICGIHNPOI(other.getFKICGIHNPOI());
-        }
-        if (other.getDGILMKBJBMH() != false) {
-          setDGILMKBJBMH(other.getDGILMKBJBMH());
-        }
         if (other.getDungeonDifficultyType() != 0) {
           setDungeonDifficultyType(other.getDungeonDifficultyType());
         }
-        if (other.type_ != 0) {
-          setTypeValue(other.getTypeValue());
+        if (other.hasJHKHLIHAKJJ()) {
+          mergeJHKHLIHAKJJ(other.getJHKHLIHAKJJ());
         }
-        if (other.getSceneId() != 0) {
-          setSceneId(other.getSceneId());
+        if (other.hasLimitedRegionInfo()) {
+          mergeLimitedRegionInfo(other.getLimitedRegionInfo());
         }
-        if (other.getDungeonId() != 0) {
-          setDungeonId(other.getDungeonId());
+        if (other.getIsSkipUi() != false) {
+          setIsSkipUi(other.getIsSkipUi());
+        }
+        if (other.hasMIGLDCNCLJI()) {
+          mergeMIGLDCNCLJI(other.getMIGLDCNCLJI());
         }
         if (other.getEnterReason() != 0) {
           setEnterReason(other.getEnterReason());
-        }
-        if (other.getSceneBeginTime() != 0L) {
-          setSceneBeginTime(other.getSceneBeginTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1650,57 +1658,64 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
                 done = true;
                 break;
               case 8: {
-                dungeonId_ = input.readUInt32();
-                bitField0_ |= 0x00800000;
+                prevSceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
-              case 16: {
-                worldLevel_ = input.readUInt32();
-                bitField0_ |= 0x00008000;
+              case 18: {
+                input.readMessage(
+                    internalGetPosFieldBuilder().getBuilder(),
+                    extensionRegistry);
+                bitField0_ |= 0x00000002;
                 break;
-              } // case 16
+              } // case 18
+              case 24: {
+                dungeonId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               case 40: {
-                prevSceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000400;
+                worldLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               case 48: {
-                sceneBeginTime_ = input.readUInt64();
-                bitField0_ |= 0x02000000;
+                targetUid_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 48
               case 56: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00400000;
+                isFirstLoginEnterScene_ = input.readBool();
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
-              case 64: {
+              case 72: {
                 type_ = input.readEnum();
-                bitField0_ |= 0x00200000;
+                bitField0_ |= 0x00000080;
                 break;
-              } // case 64
+              } // case 72
               case 80: {
                 enterSceneToken_ = input.readUInt32();
-                bitField0_ |= 0x00001000;
+                bitField0_ |= 0x00000100;
                 break;
               } // case 80
-              case 88: {
-                targetUid_ = input.readUInt32();
-                bitField0_ |= 0x00020000;
-                break;
-              } // case 88
-              case 96: {
-                fKICGIHNPOI_ = input.readBool();
-                bitField0_ |= 0x00040000;
-                break;
-              } // case 96
               case 104: {
+                sceneBeginTime_ = input.readUInt64();
+                bitField0_ |= 0x00000200;
+                break;
+              } // case 104
+              case 112: {
                 int v = input.readUInt32();
                 ensureSceneTagIdListIsMutable();
                 sceneTagIdList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 112
+              case 114: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureSceneTagIdListIsMutable();
@@ -1709,103 +1724,96 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
-              case 114: {
-                input.readMessage(
-                    internalGetPosFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000040;
-                break;
               } // case 114
               case 122: {
                 input.readMessage(
                     internalGetPrevPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000800;
                 break;
               } // case 122
-              case 1256: {
-                worldType_ = input.readUInt32();
-                bitField0_ |= 0x00010000;
-                break;
-              } // case 1256
-              case 2346: {
-                sceneTransaction_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 2346
-              case 5914: {
-                input.readMessage(
-                    internalGetLimitedRegionInfoFieldBuilder().getBuilder(),
-                    extensionRegistry);
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 5914
-              case 7528: {
-                DungeonDifficultyType_ = input.readUInt32();
-                bitField0_ |= 0x00100000;
-                break;
-              } // case 7528
-              case 7656: {
+              case 584: {
                 createPlayerUid_ = input.readUInt32();
+                bitField0_ |= 0x00001000;
+                break;
+              } // case 584
+              case 954: {
+                input.readMessage(
+                    internalGetDBGECOGFFPHFieldBuilder().getBuilder(),
+                    extensionRegistry);
                 bitField0_ |= 0x00002000;
                 break;
-              } // case 7656
-              case 10760: {
-                dGILMKBJBMH_ = input.readBool();
-                bitField0_ |= 0x00080000;
-                break;
-              } // case 10760
-              case 12664: {
-                enterReason_ = input.readUInt32();
-                bitField0_ |= 0x01000000;
-                break;
-              } // case 12664
-              case 13786: {
+              } // case 954
+              case 1282: {
                 input.readMessage(
                     internalGetMirrorWorldSceneDetailFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00004000;
                 break;
-              } // case 13786
-              case 15714: {
+              } // case 1282
+              case 2658: {
+                sceneTransaction_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00008000;
+                break;
+              } // case 2658
+              case 3008: {
+                cJJHOECBLOD_ = input.readUInt32();
+                bitField0_ |= 0x00010000;
+                break;
+              } // case 3008
+              case 4810: {
                 input.readMessage(
                     internalGetMapLayerInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00020000;
                 break;
-              } // case 15714
-              case 16064: {
+              } // case 4810
+              case 6784: {
                 TemplateLoadingId_ = input.readUInt32();
-                bitField0_ |= 0x00004000;
+                bitField0_ |= 0x00040000;
                 break;
-              } // case 16064
-              case 160002: {
+              } // case 6784
+              case 7152: {
+                worldType_ = input.readUInt32();
+                bitField0_ |= 0x00080000;
+                break;
+              } // case 7152
+              case 12192: {
+                DungeonDifficultyType_ = input.readUInt32();
+                bitField0_ |= 0x00100000;
+                break;
+              } // case 12192
+              case 12506: {
                 input.readMessage(
-                    internalGetPCBFOAKLMKGFieldBuilder().getBuilder(),
+                    internalGetJHKHLIHAKJJFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00200000;
                 break;
-              } // case 160002
-              case 160010: {
+              } // case 12506
+              case 12850: {
                 input.readMessage(
-                    internalGetALLIIBMKFLNFieldBuilder().getBuilder(),
+                    internalGetLimitedRegionInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00400000;
                 break;
-              } // case 160010
-              case 160018: {
+              } // case 12850
+              case 12984: {
+                isSkipUi_ = input.readBool();
+                bitField0_ |= 0x00800000;
+                break;
+              } // case 12984
+              case 15178: {
                 input.readMessage(
-                    internalGetHBCAHGNHINMFieldBuilder().getBuilder(),
+                    internalGetMIGLDCNCLJIFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000200;
+                bitField0_ |= 0x01000000;
                 break;
-              } // case 160018
-              case 160024: {
-                bGICEPHCGEO_ = input.readUInt32();
-                bitField0_ |= 0x00000800;
+              } // case 15178
+              case 16312: {
+                enterReason_ = input.readUInt32();
+                bitField0_ |= 0x02000000;
                 break;
-              } // case 160024
+              } // case 16312
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -1823,123 +1831,515 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail MirrorWorldSceneDetail_;
+      private int prevSceneId_ ;
+      /**
+       * <code>uint32 prev_scene_id = 1;</code>
+       * @return The prevSceneId.
+       */
+      @java.lang.Override
+      public int getPrevSceneId() {
+        return prevSceneId_;
+      }
+      /**
+       * <code>uint32 prev_scene_id = 1;</code>
+       * @param value The prevSceneId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPrevSceneId(int value) {
+
+        prevSceneId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 prev_scene_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPrevSceneId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        prevSceneId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder> MirrorWorldSceneDetailBuilder_;
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
-       * @return Whether the mirrorWorldSceneDetail field is set.
+       * <code>.Vector pos = 2;</code>
+       * @return Whether the pos field is set.
        */
-      public boolean hasMirrorWorldSceneDetail() {
-        return ((bitField0_ & 0x00000001) != 0);
+      public boolean hasPos() {
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
-       * @return The mirrorWorldSceneDetail.
+       * <code>.Vector pos = 2;</code>
+       * @return The pos.
        */
-      public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail getMirrorWorldSceneDetail() {
-        if (MirrorWorldSceneDetailBuilder_ == null) {
-          return MirrorWorldSceneDetail_ == null ? emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance() : MirrorWorldSceneDetail_;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
+        if (posBuilder_ == null) {
+          return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
         } else {
-          return MirrorWorldSceneDetailBuilder_.getMessage();
+          return posBuilder_.getMessage();
         }
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>.Vector pos = 2;</code>
        */
-      public Builder setMirrorWorldSceneDetail(emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail value) {
-        if (MirrorWorldSceneDetailBuilder_ == null) {
+      public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (posBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          MirrorWorldSceneDetail_ = value;
+          pos_ = value;
         } else {
-          MirrorWorldSceneDetailBuilder_.setMessage(value);
+          posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>.Vector pos = 2;</code>
        */
-      public Builder setMirrorWorldSceneDetail(
-          emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder builderForValue) {
-        if (MirrorWorldSceneDetailBuilder_ == null) {
-          MirrorWorldSceneDetail_ = builderForValue.build();
+      public Builder setPos(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (posBuilder_ == null) {
+          pos_ = builderForValue.build();
         } else {
-          MirrorWorldSceneDetailBuilder_.setMessage(builderForValue.build());
+          posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>.Vector pos = 2;</code>
        */
-      public Builder mergeMirrorWorldSceneDetail(emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail value) {
-        if (MirrorWorldSceneDetailBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            MirrorWorldSceneDetail_ != null &&
-            MirrorWorldSceneDetail_ != emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance()) {
-            getMirrorWorldSceneDetailBuilder().mergeFrom(value);
+      public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (posBuilder_ == null) {
+          if (((bitField0_ & 0x00000002) != 0) &&
+            pos_ != null &&
+            pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getPosBuilder().mergeFrom(value);
           } else {
-            MirrorWorldSceneDetail_ = value;
+            pos_ = value;
           }
         } else {
-          MirrorWorldSceneDetailBuilder_.mergeFrom(value);
+          posBuilder_.mergeFrom(value);
         }
-        if (MirrorWorldSceneDetail_ != null) {
-          bitField0_ |= 0x00000001;
+        if (pos_ != null) {
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>.Vector pos = 2;</code>
        */
-      public Builder clearMirrorWorldSceneDetail() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        MirrorWorldSceneDetail_ = null;
-        if (MirrorWorldSceneDetailBuilder_ != null) {
-          MirrorWorldSceneDetailBuilder_.dispose();
-          MirrorWorldSceneDetailBuilder_ = null;
+      public Builder clearPos() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        pos_ = null;
+        if (posBuilder_ != null) {
+          posBuilder_.dispose();
+          posBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>.Vector pos = 2;</code>
        */
-      public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder getMirrorWorldSceneDetailBuilder() {
-        bitField0_ |= 0x00000001;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
+        bitField0_ |= 0x00000002;
         onChanged();
-        return internalGetMirrorWorldSceneDetailFieldBuilder().getBuilder();
+        return internalGetPosFieldBuilder().getBuilder();
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>.Vector pos = 2;</code>
        */
-      public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder getMirrorWorldSceneDetailOrBuilder() {
-        if (MirrorWorldSceneDetailBuilder_ != null) {
-          return MirrorWorldSceneDetailBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
+        if (posBuilder_ != null) {
+          return posBuilder_.getMessageOrBuilder();
         } else {
-          return MirrorWorldSceneDetail_ == null ?
-              emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance() : MirrorWorldSceneDetail_;
+          return pos_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
         }
       }
       /**
-       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 1723;</code>
+       * <code>.Vector pos = 2;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder> 
-          internalGetMirrorWorldSceneDetailFieldBuilder() {
-        if (MirrorWorldSceneDetailBuilder_ == null) {
-          MirrorWorldSceneDetailBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder>(
-                  getMirrorWorldSceneDetail(),
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetPosFieldBuilder() {
+        if (posBuilder_ == null) {
+          posBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getPos(),
                   getParentForChildren(),
                   isClean());
-          MirrorWorldSceneDetail_ = null;
+          pos_ = null;
         }
-        return MirrorWorldSceneDetailBuilder_;
+        return posBuilder_;
+      }
+
+      private int dungeonId_ ;
+      /**
+       * <code>uint32 dungeon_id = 3;</code>
+       * @return The dungeonId.
+       */
+      @java.lang.Override
+      public int getDungeonId() {
+        return dungeonId_;
+      }
+      /**
+       * <code>uint32 dungeon_id = 3;</code>
+       * @param value The dungeonId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDungeonId(int value) {
+
+        dungeonId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 dungeon_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDungeonId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        dungeonId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int sceneId_ ;
+      /**
+       * <code>uint32 scene_id = 4;</code>
+       * @return The sceneId.
+       */
+      @java.lang.Override
+      public int getSceneId() {
+        return sceneId_;
+      }
+      /**
+       * <code>uint32 scene_id = 4;</code>
+       * @param value The sceneId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSceneId(int value) {
+
+        sceneId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 scene_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        sceneId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int worldLevel_ ;
+      /**
+       * <code>uint32 world_level = 5;</code>
+       * @return The worldLevel.
+       */
+      @java.lang.Override
+      public int getWorldLevel() {
+        return worldLevel_;
+      }
+      /**
+       * <code>uint32 world_level = 5;</code>
+       * @param value The worldLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setWorldLevel(int value) {
+
+        worldLevel_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 world_level = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearWorldLevel() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        worldLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int targetUid_ ;
+      /**
+       * <code>uint32 target_uid = 6;</code>
+       * @return The targetUid.
+       */
+      @java.lang.Override
+      public int getTargetUid() {
+        return targetUid_;
+      }
+      /**
+       * <code>uint32 target_uid = 6;</code>
+       * @param value The targetUid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetUid(int value) {
+
+        targetUid_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 target_uid = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetUid() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        targetUid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isFirstLoginEnterScene_ ;
+      /**
+       * <code>bool is_first_login_enter_scene = 7;</code>
+       * @return The isFirstLoginEnterScene.
+       */
+      @java.lang.Override
+      public boolean getIsFirstLoginEnterScene() {
+        return isFirstLoginEnterScene_;
+      }
+      /**
+       * <code>bool is_first_login_enter_scene = 7;</code>
+       * @param value The isFirstLoginEnterScene to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsFirstLoginEnterScene(boolean value) {
+
+        isFirstLoginEnterScene_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_first_login_enter_scene = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsFirstLoginEnterScene() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        isFirstLoginEnterScene_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int type_ = 0;
+      /**
+       * <code>.EnterType type = 9;</code>
+       * @return The enum numeric value on the wire for type.
+       */
+      @java.lang.Override public int getTypeValue() {
+        return type_;
+      }
+      /**
+       * <code>.EnterType type = 9;</code>
+       * @param value The enum numeric value on the wire for type to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTypeValue(int value) {
+        type_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.EnterType type = 9;</code>
+       * @return The type.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType getType() {
+        emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType result = emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.forNumber(type_);
+        return result == null ? emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.EnterType type = 9;</code>
+       * @param value The type to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setType(emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000080;
+        type_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.EnterType type = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearType() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        type_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int enterSceneToken_ ;
+      /**
+       * <code>uint32 enter_scene_token = 10;</code>
+       * @return The enterSceneToken.
+       */
+      @java.lang.Override
+      public int getEnterSceneToken() {
+        return enterSceneToken_;
+      }
+      /**
+       * <code>uint32 enter_scene_token = 10;</code>
+       * @param value The enterSceneToken to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEnterSceneToken(int value) {
+
+        enterSceneToken_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 enter_scene_token = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEnterSceneToken() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        enterSceneToken_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long sceneBeginTime_ ;
+      /**
+       * <code>uint64 scene_begin_time = 13;</code>
+       * @return The sceneBeginTime.
+       */
+      @java.lang.Override
+      public long getSceneBeginTime() {
+        return sceneBeginTime_;
+      }
+      /**
+       * <code>uint64 scene_begin_time = 13;</code>
+       * @param value The sceneBeginTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSceneBeginTime(long value) {
+
+        sceneBeginTime_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 scene_begin_time = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneBeginTime() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        sceneBeginTime_ = 0L;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList sceneTagIdList_ = emptyIntList();
+      private void ensureSceneTagIdListIsMutable() {
+        if (!sceneTagIdList_.isModifiable()) {
+          sceneTagIdList_ = makeMutableCopy(sceneTagIdList_);
+        }
+        bitField0_ |= 0x00000400;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
+       * @return A list containing the sceneTagIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getSceneTagIdListList() {
+        sceneTagIdList_.makeImmutable();
+        return sceneTagIdList_;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
+       * @return The count of sceneTagIdList.
+       */
+      public int getSceneTagIdListCount() {
+        return sceneTagIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
+       * @param index The index of the element to return.
+       * @return The sceneTagIdList at the given index.
+       */
+      public int getSceneTagIdList(int index) {
+        return sceneTagIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
+       * @param index The index to set the value at.
+       * @param value The sceneTagIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSceneTagIdList(
+          int index, int value) {
+
+        ensureSceneTagIdListIsMutable();
+        sceneTagIdList_.setInt(index, value);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
+       * @param value The sceneTagIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSceneTagIdList(int value) {
+
+        ensureSceneTagIdListIsMutable();
+        sceneTagIdList_.addInt(value);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
+       * @param values The sceneTagIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllSceneTagIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureSceneTagIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, sceneTagIdList_);
+        bitField0_ |= 0x00000400;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 scene_tag_id_list = 14;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneTagIdList() {
+        sceneTagIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000400);
+        onChanged();
+        return this;
       }
 
       private emu.grasscutter.net.proto.VectorOuterClass.Vector prevPos_;
@@ -1950,7 +2350,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * @return Whether the prevPos field is set.
        */
       public boolean hasPrevPos() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000800) != 0);
       }
       /**
        * <code>.Vector prev_pos = 15;</code>
@@ -1973,7 +2373,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           prevPosBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -1987,7 +2387,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           prevPosBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000800;
         onChanged();
         return this;
       }
@@ -1996,7 +2396,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        */
       public Builder mergePrevPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (prevPosBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000800) != 0) &&
             prevPos_ != null &&
             prevPos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPrevPosBuilder().mergeFrom(value);
@@ -2007,7 +2407,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           prevPosBuilder_.mergeFrom(value);
         }
         if (prevPos_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000800;
           onChanged();
         }
         return this;
@@ -2016,7 +2416,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.Vector prev_pos = 15;</code>
        */
       public Builder clearPrevPos() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000800);
         prevPos_ = null;
         if (prevPosBuilder_ != null) {
           prevPosBuilder_.dispose();
@@ -2029,7 +2429,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
        * <code>.Vector prev_pos = 15;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPrevPosBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000800;
         onChanged();
         return internalGetPrevPosFieldBuilder().getBuilder();
       }
@@ -2061,128 +2461,279 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return prevPosBuilder_;
       }
 
-      private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
+      private int createPlayerUid_ ;
+      /**
+       * <code>uint32 create_player_uid = 73;</code>
+       * @return The createPlayerUid.
+       */
+      @java.lang.Override
+      public int getCreatePlayerUid() {
+        return createPlayerUid_;
+      }
+      /**
+       * <code>uint32 create_player_uid = 73;</code>
+       * @param value The createPlayerUid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCreatePlayerUid(int value) {
+
+        createPlayerUid_ = value;
+        bitField0_ |= 0x00001000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 create_player_uid = 73;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCreatePlayerUid() {
+        bitField0_ = (bitField0_ & ~0x00001000);
+        createPlayerUid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC dBGECOGFFPH_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder> LimitedRegionInfoBuilder_;
+          emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC, emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.Builder, emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKCOrBuilder> dBGECOGFFPHBuilder_;
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
-       * @return Whether the limitedRegionInfo field is set.
+       * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
+       * @return Whether the dBGECOGFFPH field is set.
        */
-      public boolean hasLimitedRegionInfo() {
-        return ((bitField0_ & 0x00000004) != 0);
+      public boolean hasDBGECOGFFPH() {
+        return ((bitField0_ & 0x00002000) != 0);
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
-       * @return The limitedRegionInfo.
+       * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
+       * @return The dBGECOGFFPH.
        */
-      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo() {
-        if (LimitedRegionInfoBuilder_ == null) {
-          return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+      public emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC getDBGECOGFFPH() {
+        if (dBGECOGFFPHBuilder_ == null) {
+          return dBGECOGFFPH_ == null ? emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.getDefaultInstance() : dBGECOGFFPH_;
         } else {
-          return LimitedRegionInfoBuilder_.getMessage();
+          return dBGECOGFFPHBuilder_.getMessage();
         }
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
        */
-      public Builder setLimitedRegionInfo(emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo value) {
-        if (LimitedRegionInfoBuilder_ == null) {
+      public Builder setDBGECOGFFPH(emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC value) {
+        if (dBGECOGFFPHBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          LimitedRegionInfo_ = value;
+          dBGECOGFFPH_ = value;
         } else {
-          LimitedRegionInfoBuilder_.setMessage(value);
+          dBGECOGFFPHBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
        */
-      public Builder setLimitedRegionInfo(
-          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder builderForValue) {
-        if (LimitedRegionInfoBuilder_ == null) {
-          LimitedRegionInfo_ = builderForValue.build();
+      public Builder setDBGECOGFFPH(
+          emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.Builder builderForValue) {
+        if (dBGECOGFFPHBuilder_ == null) {
+          dBGECOGFFPH_ = builderForValue.build();
         } else {
-          LimitedRegionInfoBuilder_.setMessage(builderForValue.build());
+          dBGECOGFFPHBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00002000;
         onChanged();
         return this;
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
        */
-      public Builder mergeLimitedRegionInfo(emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo value) {
-        if (LimitedRegionInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0) &&
-            LimitedRegionInfo_ != null &&
-            LimitedRegionInfo_ != emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance()) {
-            getLimitedRegionInfoBuilder().mergeFrom(value);
+      public Builder mergeDBGECOGFFPH(emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC value) {
+        if (dBGECOGFFPHBuilder_ == null) {
+          if (((bitField0_ & 0x00002000) != 0) &&
+            dBGECOGFFPH_ != null &&
+            dBGECOGFFPH_ != emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.getDefaultInstance()) {
+            getDBGECOGFFPHBuilder().mergeFrom(value);
           } else {
-            LimitedRegionInfo_ = value;
+            dBGECOGFFPH_ = value;
           }
         } else {
-          LimitedRegionInfoBuilder_.mergeFrom(value);
+          dBGECOGFFPHBuilder_.mergeFrom(value);
         }
-        if (LimitedRegionInfo_ != null) {
-          bitField0_ |= 0x00000004;
+        if (dBGECOGFFPH_ != null) {
+          bitField0_ |= 0x00002000;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
        */
-      public Builder clearLimitedRegionInfo() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        LimitedRegionInfo_ = null;
-        if (LimitedRegionInfoBuilder_ != null) {
-          LimitedRegionInfoBuilder_.dispose();
-          LimitedRegionInfoBuilder_ = null;
+      public Builder clearDBGECOGFFPH() {
+        bitField0_ = (bitField0_ & ~0x00002000);
+        dBGECOGFFPH_ = null;
+        if (dBGECOGFFPHBuilder_ != null) {
+          dBGECOGFFPHBuilder_.dispose();
+          dBGECOGFFPHBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
        */
-      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder getLimitedRegionInfoBuilder() {
-        bitField0_ |= 0x00000004;
+      public emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.Builder getDBGECOGFFPHBuilder() {
+        bitField0_ |= 0x00002000;
         onChanged();
-        return internalGetLimitedRegionInfoFieldBuilder().getBuilder();
+        return internalGetDBGECOGFFPHFieldBuilder().getBuilder();
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
        */
-      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
-        if (LimitedRegionInfoBuilder_ != null) {
-          return LimitedRegionInfoBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKCOrBuilder getDBGECOGFFPHOrBuilder() {
+        if (dBGECOGFFPHBuilder_ != null) {
+          return dBGECOGFFPHBuilder_.getMessageOrBuilder();
         } else {
-          return LimitedRegionInfo_ == null ?
-              emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+          return dBGECOGFFPH_ == null ?
+              emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.getDefaultInstance() : dBGECOGFFPH_;
         }
       }
       /**
-       * <code>._LimitedRegionInfo _limited_region_info = 739;</code>
+       * <code>.JLEMAECKBKC DBGECOGFFPH = 119;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder> 
-          internalGetLimitedRegionInfoFieldBuilder() {
-        if (LimitedRegionInfoBuilder_ == null) {
-          LimitedRegionInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder>(
-                  getLimitedRegionInfo(),
+          emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC, emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.Builder, emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKCOrBuilder> 
+          internalGetDBGECOGFFPHFieldBuilder() {
+        if (dBGECOGFFPHBuilder_ == null) {
+          dBGECOGFFPHBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC, emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKC.Builder, emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.JLEMAECKBKCOrBuilder>(
+                  getDBGECOGFFPH(),
                   getParentForChildren(),
                   isClean());
-          LimitedRegionInfo_ = null;
+          dBGECOGFFPH_ = null;
         }
-        return LimitedRegionInfoBuilder_;
+        return dBGECOGFFPHBuilder_;
+      }
+
+      private emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail MirrorWorldSceneDetail_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder> MirrorWorldSceneDetailBuilder_;
+      /**
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+       * @return Whether the mirrorWorldSceneDetail field is set.
+       */
+      public boolean hasMirrorWorldSceneDetail() {
+        return ((bitField0_ & 0x00004000) != 0);
+      }
+      /**
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+       * @return The mirrorWorldSceneDetail.
+       */
+      public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail getMirrorWorldSceneDetail() {
+        if (MirrorWorldSceneDetailBuilder_ == null) {
+          return MirrorWorldSceneDetail_ == null ? emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance() : MirrorWorldSceneDetail_;
+        } else {
+          return MirrorWorldSceneDetailBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+       */
+      public Builder setMirrorWorldSceneDetail(emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail value) {
+        if (MirrorWorldSceneDetailBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          MirrorWorldSceneDetail_ = value;
+        } else {
+          MirrorWorldSceneDetailBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+       */
+      public Builder setMirrorWorldSceneDetail(
+          emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder builderForValue) {
+        if (MirrorWorldSceneDetailBuilder_ == null) {
+          MirrorWorldSceneDetail_ = builderForValue.build();
+        } else {
+          MirrorWorldSceneDetailBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+       */
+      public Builder mergeMirrorWorldSceneDetail(emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail value) {
+        if (MirrorWorldSceneDetailBuilder_ == null) {
+          if (((bitField0_ & 0x00004000) != 0) &&
+            MirrorWorldSceneDetail_ != null &&
+            MirrorWorldSceneDetail_ != emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance()) {
+            getMirrorWorldSceneDetailBuilder().mergeFrom(value);
+          } else {
+            MirrorWorldSceneDetail_ = value;
+          }
+        } else {
+          MirrorWorldSceneDetailBuilder_.mergeFrom(value);
+        }
+        if (MirrorWorldSceneDetail_ != null) {
+          bitField0_ |= 0x00004000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+       */
+      public Builder clearMirrorWorldSceneDetail() {
+        bitField0_ = (bitField0_ & ~0x00004000);
+        MirrorWorldSceneDetail_ = null;
+        if (MirrorWorldSceneDetailBuilder_ != null) {
+          MirrorWorldSceneDetailBuilder_.dispose();
+          MirrorWorldSceneDetailBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+       */
+      public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder getMirrorWorldSceneDetailBuilder() {
+        bitField0_ |= 0x00004000;
+        onChanged();
+        return internalGetMirrorWorldSceneDetailFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+       */
+      public emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder getMirrorWorldSceneDetailOrBuilder() {
+        if (MirrorWorldSceneDetailBuilder_ != null) {
+          return MirrorWorldSceneDetailBuilder_.getMessageOrBuilder();
+        } else {
+          return MirrorWorldSceneDetail_ == null ?
+              emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.getDefaultInstance() : MirrorWorldSceneDetail_;
+        }
+      }
+      /**
+       * <code>._MirrorWorldSceneDetail _mirror_world_scene_detail = 160;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder> 
+          internalGetMirrorWorldSceneDetailFieldBuilder() {
+        if (MirrorWorldSceneDetailBuilder_ == null) {
+          MirrorWorldSceneDetailBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetail.Builder, emu.grasscutter.net.proto.MirrorWorldSceneDetail._MirrorWorldSceneDetailOrBuilder>(
+                  getMirrorWorldSceneDetail(),
+                  getParentForChildren(),
+                  isClean());
+          MirrorWorldSceneDetail_ = null;
+        }
+        return MirrorWorldSceneDetailBuilder_;
       }
 
       private java.lang.Object sceneTransaction_ = "";
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @return The sceneTransaction.
        */
       public java.lang.String getSceneTransaction() {
@@ -2198,7 +2749,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @return The bytes for sceneTransaction.
        */
       public com.google.protobuf.ByteString
@@ -2215,7 +2766,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @param value The sceneTransaction to set.
        * @return This builder for chaining.
        */
@@ -2223,22 +2774,22 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           java.lang.String value) {
         java.util.Objects.requireNonNull(value);
         sceneTransaction_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00008000;
         onChanged();
         return this;
       }
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @return This builder for chaining.
        */
       public Builder clearSceneTransaction() {
         sceneTransaction_ = getDefaultInstance().getSceneTransaction();
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00008000);
         onChanged();
         return this;
       }
       /**
-       * <code>string scene_transaction = 293;</code>
+       * <code>string scene_transaction = 332;</code>
        * @param value The bytes for sceneTransaction to set.
        * @return This builder for chaining.
        */
@@ -2247,7 +2798,39 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         java.util.Objects.requireNonNull(value);
         checkByteStringIsUtf8(value);
         sceneTransaction_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00008000;
+        onChanged();
+        return this;
+      }
+
+      private int cJJHOECBLOD_ ;
+      /**
+       * <code>uint32 CJJHOECBLOD = 376;</code>
+       * @return The cJJHOECBLOD.
+       */
+      @java.lang.Override
+      public int getCJJHOECBLOD() {
+        return cJJHOECBLOD_;
+      }
+      /**
+       * <code>uint32 CJJHOECBLOD = 376;</code>
+       * @param value The cJJHOECBLOD to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCJJHOECBLOD(int value) {
+
+        cJJHOECBLOD_ = value;
+        bitField0_ |= 0x00010000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 CJJHOECBLOD = 376;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCJJHOECBLOD() {
+        bitField0_ = (bitField0_ & ~0x00010000);
+        cJJHOECBLOD_ = 0;
         onChanged();
         return this;
       }
@@ -2256,14 +2839,14 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder> MapLayerInfoBuilder_;
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>._MapLayerInfo _map_layer_info = 601;</code>
        * @return Whether the mapLayerInfo field is set.
        */
       public boolean hasMapLayerInfo() {
-        return ((bitField0_ & 0x00000010) != 0);
+        return ((bitField0_ & 0x00020000) != 0);
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>._MapLayerInfo _map_layer_info = 601;</code>
        * @return The mapLayerInfo.
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo getMapLayerInfo() {
@@ -2274,7 +2857,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>._MapLayerInfo _map_layer_info = 601;</code>
        */
       public Builder setMapLayerInfo(emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo value) {
         if (MapLayerInfoBuilder_ == null) {
@@ -2283,12 +2866,12 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           MapLayerInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>._MapLayerInfo _map_layer_info = 601;</code>
        */
       public Builder setMapLayerInfo(
           emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder builderForValue) {
@@ -2297,16 +2880,16 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         } else {
           MapLayerInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00020000;
         onChanged();
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>._MapLayerInfo _map_layer_info = 601;</code>
        */
       public Builder mergeMapLayerInfo(emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo value) {
         if (MapLayerInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000010) != 0) &&
+          if (((bitField0_ & 0x00020000) != 0) &&
             MapLayerInfo_ != null &&
             MapLayerInfo_ != emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.getDefaultInstance()) {
             getMapLayerInfoBuilder().mergeFrom(value);
@@ -2317,16 +2900,16 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
           MapLayerInfoBuilder_.mergeFrom(value);
         }
         if (MapLayerInfo_ != null) {
-          bitField0_ |= 0x00000010;
+          bitField0_ |= 0x00020000;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>._MapLayerInfo _map_layer_info = 601;</code>
        */
       public Builder clearMapLayerInfo() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00020000);
         MapLayerInfo_ = null;
         if (MapLayerInfoBuilder_ != null) {
           MapLayerInfoBuilder_.dispose();
@@ -2336,15 +2919,15 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>._MapLayerInfo _map_layer_info = 601;</code>
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder getMapLayerInfoBuilder() {
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00020000;
         onChanged();
         return internalGetMapLayerInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>._MapLayerInfo _map_layer_info = 601;</code>
        */
       public emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder getMapLayerInfoOrBuilder() {
         if (MapLayerInfoBuilder_ != null) {
@@ -2355,7 +2938,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         }
       }
       /**
-       * <code>._MapLayerInfo _map_layer_info = 1964;</code>
+       * <code>._MapLayerInfo _map_layer_info = 601;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfo.Builder, emu.grasscutter.net.proto.MapLayerInfo._MapLayerInfoOrBuilder> 
@@ -2371,697 +2954,9 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return MapLayerInfoBuilder_;
       }
 
-      private emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN pCBFOAKLMKG_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN, emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.Builder, emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCNOrBuilder> pCBFOAKLMKGBuilder_;
-      /**
-       * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-       * @return Whether the pCBFOAKLMKG field is set.
-       */
-      public boolean hasPCBFOAKLMKG() {
-        return ((bitField0_ & 0x00000020) != 0);
-      }
-      /**
-       * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-       * @return The pCBFOAKLMKG.
-       */
-      public emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN getPCBFOAKLMKG() {
-        if (pCBFOAKLMKGBuilder_ == null) {
-          return pCBFOAKLMKG_ == null ? emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.getDefaultInstance() : pCBFOAKLMKG_;
-        } else {
-          return pCBFOAKLMKGBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-       */
-      public Builder setPCBFOAKLMKG(emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN value) {
-        if (pCBFOAKLMKGBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          pCBFOAKLMKG_ = value;
-        } else {
-          pCBFOAKLMKGBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-       */
-      public Builder setPCBFOAKLMKG(
-          emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.Builder builderForValue) {
-        if (pCBFOAKLMKGBuilder_ == null) {
-          pCBFOAKLMKG_ = builderForValue.build();
-        } else {
-          pCBFOAKLMKGBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-       */
-      public Builder mergePCBFOAKLMKG(emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN value) {
-        if (pCBFOAKLMKGBuilder_ == null) {
-          if (((bitField0_ & 0x00000020) != 0) &&
-            pCBFOAKLMKG_ != null &&
-            pCBFOAKLMKG_ != emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.getDefaultInstance()) {
-            getPCBFOAKLMKGBuilder().mergeFrom(value);
-          } else {
-            pCBFOAKLMKG_ = value;
-          }
-        } else {
-          pCBFOAKLMKGBuilder_.mergeFrom(value);
-        }
-        if (pCBFOAKLMKG_ != null) {
-          bitField0_ |= 0x00000020;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-       */
-      public Builder clearPCBFOAKLMKG() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        pCBFOAKLMKG_ = null;
-        if (pCBFOAKLMKGBuilder_ != null) {
-          pCBFOAKLMKGBuilder_.dispose();
-          pCBFOAKLMKGBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.Builder getPCBFOAKLMKGBuilder() {
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return internalGetPCBFOAKLMKGFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-       */
-      public emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCNOrBuilder getPCBFOAKLMKGOrBuilder() {
-        if (pCBFOAKLMKGBuilder_ != null) {
-          return pCBFOAKLMKGBuilder_.getMessageOrBuilder();
-        } else {
-          return pCBFOAKLMKG_ == null ?
-              emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.getDefaultInstance() : pCBFOAKLMKG_;
-        }
-      }
-      /**
-       * <code>.PIJIEDJBGCN PCBFOAKLMKG = 20000;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN, emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.Builder, emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCNOrBuilder> 
-          internalGetPCBFOAKLMKGFieldBuilder() {
-        if (pCBFOAKLMKGBuilder_ == null) {
-          pCBFOAKLMKGBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN, emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCN.Builder, emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.PIJIEDJBGCNOrBuilder>(
-                  getPCBFOAKLMKG(),
-                  getParentForChildren(),
-                  isClean());
-          pCBFOAKLMKG_ = null;
-        }
-        return pCBFOAKLMKGBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
-      /**
-       * <code>.Vector pos = 14;</code>
-       * @return Whether the pos field is set.
-       */
-      public boolean hasPos() {
-        return ((bitField0_ & 0x00000040) != 0);
-      }
-      /**
-       * <code>.Vector pos = 14;</code>
-       * @return The pos.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getPos() {
-        if (posBuilder_ == null) {
-          return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-        } else {
-          return posBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector pos = 14;</code>
-       */
-      public Builder setPos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (posBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          pos_ = value;
-        } else {
-          posBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector pos = 14;</code>
-       */
-      public Builder setPos(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (posBuilder_ == null) {
-          pos_ = builderForValue.build();
-        } else {
-          posBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector pos = 14;</code>
-       */
-      public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000040) != 0) &&
-            pos_ != null &&
-            pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getPosBuilder().mergeFrom(value);
-          } else {
-            pos_ = value;
-          }
-        } else {
-          posBuilder_.mergeFrom(value);
-        }
-        if (pos_ != null) {
-          bitField0_ |= 0x00000040;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector pos = 14;</code>
-       */
-      public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        pos_ = null;
-        if (posBuilder_ != null) {
-          posBuilder_.dispose();
-          posBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector pos = 14;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return internalGetPosFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector pos = 14;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
-        if (posBuilder_ != null) {
-          return posBuilder_.getMessageOrBuilder();
-        } else {
-          return pos_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-        }
-      }
-      /**
-       * <code>.Vector pos = 14;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetPosFieldBuilder() {
-        if (posBuilder_ == null) {
-          posBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getPos(),
-                  getParentForChildren(),
-                  isClean());
-          pos_ = null;
-        }
-        return posBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList sceneTagIdList_ = emptyIntList();
-      private void ensureSceneTagIdListIsMutable() {
-        if (!sceneTagIdList_.isModifiable()) {
-          sceneTagIdList_ = makeMutableCopy(sceneTagIdList_);
-        }
-        bitField0_ |= 0x00000080;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
-       * @return A list containing the sceneTagIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getSceneTagIdListList() {
-        sceneTagIdList_.makeImmutable();
-        return sceneTagIdList_;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
-       * @return The count of sceneTagIdList.
-       */
-      public int getSceneTagIdListCount() {
-        return sceneTagIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
-       * @param index The index of the element to return.
-       * @return The sceneTagIdList at the given index.
-       */
-      public int getSceneTagIdList(int index) {
-        return sceneTagIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
-       * @param index The index to set the value at.
-       * @param value The sceneTagIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSceneTagIdList(
-          int index, int value) {
-
-        ensureSceneTagIdListIsMutable();
-        sceneTagIdList_.setInt(index, value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
-       * @param value The sceneTagIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addSceneTagIdList(int value) {
-
-        ensureSceneTagIdListIsMutable();
-        sceneTagIdList_.addInt(value);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
-       * @param values The sceneTagIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllSceneTagIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureSceneTagIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, sceneTagIdList_);
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 scene_tag_id_list = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSceneTagIdList() {
-        sceneTagIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000080);
-        onChanged();
-        return this;
-      }
-
-      private emu.grasscutter.net.proto.VectorOuterClass.Vector aLLIIBMKFLN_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> aLLIIBMKFLNBuilder_;
-      /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
-       * @return Whether the aLLIIBMKFLN field is set.
-       */
-      public boolean hasALLIIBMKFLN() {
-        return ((bitField0_ & 0x00000100) != 0);
-      }
-      /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
-       * @return The aLLIIBMKFLN.
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector getALLIIBMKFLN() {
-        if (aLLIIBMKFLNBuilder_ == null) {
-          return aLLIIBMKFLN_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : aLLIIBMKFLN_;
-        } else {
-          return aLLIIBMKFLNBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
-       */
-      public Builder setALLIIBMKFLN(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (aLLIIBMKFLNBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          aLLIIBMKFLN_ = value;
-        } else {
-          aLLIIBMKFLNBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
-       */
-      public Builder setALLIIBMKFLN(
-          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
-        if (aLLIIBMKFLNBuilder_ == null) {
-          aLLIIBMKFLN_ = builderForValue.build();
-        } else {
-          aLLIIBMKFLNBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
-       */
-      public Builder mergeALLIIBMKFLN(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
-        if (aLLIIBMKFLNBuilder_ == null) {
-          if (((bitField0_ & 0x00000100) != 0) &&
-            aLLIIBMKFLN_ != null &&
-            aLLIIBMKFLN_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
-            getALLIIBMKFLNBuilder().mergeFrom(value);
-          } else {
-            aLLIIBMKFLN_ = value;
-          }
-        } else {
-          aLLIIBMKFLNBuilder_.mergeFrom(value);
-        }
-        if (aLLIIBMKFLN_ != null) {
-          bitField0_ |= 0x00000100;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
-       */
-      public Builder clearALLIIBMKFLN() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        aLLIIBMKFLN_ = null;
-        if (aLLIIBMKFLNBuilder_ != null) {
-          aLLIIBMKFLNBuilder_.dispose();
-          aLLIIBMKFLNBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getALLIIBMKFLNBuilder() {
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return internalGetALLIIBMKFLNFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
-       */
-      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getALLIIBMKFLNOrBuilder() {
-        if (aLLIIBMKFLNBuilder_ != null) {
-          return aLLIIBMKFLNBuilder_.getMessageOrBuilder();
-        } else {
-          return aLLIIBMKFLN_ == null ?
-              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : aLLIIBMKFLN_;
-        }
-      }
-      /**
-       * <code>.Vector ALLIIBMKFLN = 20001;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
-          internalGetALLIIBMKFLNFieldBuilder() {
-        if (aLLIIBMKFLNBuilder_ == null) {
-          aLLIIBMKFLNBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
-                  getALLIIBMKFLN(),
-                  getParentForChildren(),
-                  isClean());
-          aLLIIBMKFLN_ = null;
-        }
-        return aLLIIBMKFLNBuilder_;
-      }
-
-      private emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA hBCAHGNHINM_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA, emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.Builder, emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHAOrBuilder> hBCAHGNHINMBuilder_;
-      /**
-       * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-       * @return Whether the hBCAHGNHINM field is set.
-       */
-      public boolean hasHBCAHGNHINM() {
-        return ((bitField0_ & 0x00000200) != 0);
-      }
-      /**
-       * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-       * @return The hBCAHGNHINM.
-       */
-      public emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA getHBCAHGNHINM() {
-        if (hBCAHGNHINMBuilder_ == null) {
-          return hBCAHGNHINM_ == null ? emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.getDefaultInstance() : hBCAHGNHINM_;
-        } else {
-          return hBCAHGNHINMBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-       */
-      public Builder setHBCAHGNHINM(emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA value) {
-        if (hBCAHGNHINMBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          hBCAHGNHINM_ = value;
-        } else {
-          hBCAHGNHINMBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-       */
-      public Builder setHBCAHGNHINM(
-          emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.Builder builderForValue) {
-        if (hBCAHGNHINMBuilder_ == null) {
-          hBCAHGNHINM_ = builderForValue.build();
-        } else {
-          hBCAHGNHINMBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-       */
-      public Builder mergeHBCAHGNHINM(emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA value) {
-        if (hBCAHGNHINMBuilder_ == null) {
-          if (((bitField0_ & 0x00000200) != 0) &&
-            hBCAHGNHINM_ != null &&
-            hBCAHGNHINM_ != emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.getDefaultInstance()) {
-            getHBCAHGNHINMBuilder().mergeFrom(value);
-          } else {
-            hBCAHGNHINM_ = value;
-          }
-        } else {
-          hBCAHGNHINMBuilder_.mergeFrom(value);
-        }
-        if (hBCAHGNHINM_ != null) {
-          bitField0_ |= 0x00000200;
-          onChanged();
-        }
-        return this;
-      }
-      /**
-       * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-       */
-      public Builder clearHBCAHGNHINM() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        hBCAHGNHINM_ = null;
-        if (hBCAHGNHINMBuilder_ != null) {
-          hBCAHGNHINMBuilder_.dispose();
-          hBCAHGNHINMBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-       */
-      public emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.Builder getHBCAHGNHINMBuilder() {
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return internalGetHBCAHGNHINMFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-       */
-      public emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHAOrBuilder getHBCAHGNHINMOrBuilder() {
-        if (hBCAHGNHINMBuilder_ != null) {
-          return hBCAHGNHINMBuilder_.getMessageOrBuilder();
-        } else {
-          return hBCAHGNHINM_ == null ?
-              emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.getDefaultInstance() : hBCAHGNHINM_;
-        }
-      }
-      /**
-       * <code>.MKCENPDADHA HBCAHGNHINM = 20002;</code>
-       */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA, emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.Builder, emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHAOrBuilder> 
-          internalGetHBCAHGNHINMFieldBuilder() {
-        if (hBCAHGNHINMBuilder_ == null) {
-          hBCAHGNHINMBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA, emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHA.Builder, emu.grasscutter.net.proto.MKCENPDADHAOuterClass.MKCENPDADHAOrBuilder>(
-                  getHBCAHGNHINM(),
-                  getParentForChildren(),
-                  isClean());
-          hBCAHGNHINM_ = null;
-        }
-        return hBCAHGNHINMBuilder_;
-      }
-
-      private int prevSceneId_ ;
-      /**
-       * <code>uint32 prev_scene_id = 5;</code>
-       * @return The prevSceneId.
-       */
-      @java.lang.Override
-      public int getPrevSceneId() {
-        return prevSceneId_;
-      }
-      /**
-       * <code>uint32 prev_scene_id = 5;</code>
-       * @param value The prevSceneId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setPrevSceneId(int value) {
-
-        prevSceneId_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 prev_scene_id = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearPrevSceneId() {
-        bitField0_ = (bitField0_ & ~0x00000400);
-        prevSceneId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int bGICEPHCGEO_ ;
-      /**
-       * <code>uint32 BGICEPHCGEO = 20003;</code>
-       * @return The bGICEPHCGEO.
-       */
-      @java.lang.Override
-      public int getBGICEPHCGEO() {
-        return bGICEPHCGEO_;
-      }
-      /**
-       * <code>uint32 BGICEPHCGEO = 20003;</code>
-       * @param value The bGICEPHCGEO to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBGICEPHCGEO(int value) {
-
-        bGICEPHCGEO_ = value;
-        bitField0_ |= 0x00000800;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 BGICEPHCGEO = 20003;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBGICEPHCGEO() {
-        bitField0_ = (bitField0_ & ~0x00000800);
-        bGICEPHCGEO_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int enterSceneToken_ ;
-      /**
-       * <code>uint32 enter_scene_token = 10;</code>
-       * @return The enterSceneToken.
-       */
-      @java.lang.Override
-      public int getEnterSceneToken() {
-        return enterSceneToken_;
-      }
-      /**
-       * <code>uint32 enter_scene_token = 10;</code>
-       * @param value The enterSceneToken to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEnterSceneToken(int value) {
-
-        enterSceneToken_ = value;
-        bitField0_ |= 0x00001000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 enter_scene_token = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEnterSceneToken() {
-        bitField0_ = (bitField0_ & ~0x00001000);
-        enterSceneToken_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int createPlayerUid_ ;
-      /**
-       * <code>uint32 create_player_uid = 957;</code>
-       * @return The createPlayerUid.
-       */
-      @java.lang.Override
-      public int getCreatePlayerUid() {
-        return createPlayerUid_;
-      }
-      /**
-       * <code>uint32 create_player_uid = 957;</code>
-       * @param value The createPlayerUid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCreatePlayerUid(int value) {
-
-        createPlayerUid_ = value;
-        bitField0_ |= 0x00002000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 create_player_uid = 957;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCreatePlayerUid() {
-        bitField0_ = (bitField0_ & ~0x00002000);
-        createPlayerUid_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int TemplateLoadingId_ ;
       /**
-       * <code>uint32 _template_loading_id = 2008;</code>
+       * <code>uint32 _template_loading_id = 848;</code>
        * @return The templateLoadingId.
        */
       @java.lang.Override
@@ -3069,63 +2964,31 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return TemplateLoadingId_;
       }
       /**
-       * <code>uint32 _template_loading_id = 2008;</code>
+       * <code>uint32 _template_loading_id = 848;</code>
        * @param value The templateLoadingId to set.
        * @return This builder for chaining.
        */
       public Builder setTemplateLoadingId(int value) {
 
         TemplateLoadingId_ = value;
-        bitField0_ |= 0x00004000;
+        bitField0_ |= 0x00040000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 _template_loading_id = 2008;</code>
+       * <code>uint32 _template_loading_id = 848;</code>
        * @return This builder for chaining.
        */
       public Builder clearTemplateLoadingId() {
-        bitField0_ = (bitField0_ & ~0x00004000);
+        bitField0_ = (bitField0_ & ~0x00040000);
         TemplateLoadingId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int worldLevel_ ;
-      /**
-       * <code>uint32 world_level = 2;</code>
-       * @return The worldLevel.
-       */
-      @java.lang.Override
-      public int getWorldLevel() {
-        return worldLevel_;
-      }
-      /**
-       * <code>uint32 world_level = 2;</code>
-       * @param value The worldLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setWorldLevel(int value) {
-
-        worldLevel_ = value;
-        bitField0_ |= 0x00008000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 world_level = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWorldLevel() {
-        bitField0_ = (bitField0_ & ~0x00008000);
-        worldLevel_ = 0;
         onChanged();
         return this;
       }
 
       private int worldType_ ;
       /**
-       * <code>uint32 world_type = 157;</code>
+       * <code>uint32 world_type = 894;</code>
        * @return The worldType.
        */
       @java.lang.Override
@@ -3133,127 +2996,31 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return worldType_;
       }
       /**
-       * <code>uint32 world_type = 157;</code>
+       * <code>uint32 world_type = 894;</code>
        * @param value The worldType to set.
        * @return This builder for chaining.
        */
       public Builder setWorldType(int value) {
 
         worldType_ = value;
-        bitField0_ |= 0x00010000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 world_type = 157;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearWorldType() {
-        bitField0_ = (bitField0_ & ~0x00010000);
-        worldType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int targetUid_ ;
-      /**
-       * <code>uint32 target_uid = 11;</code>
-       * @return The targetUid.
-       */
-      @java.lang.Override
-      public int getTargetUid() {
-        return targetUid_;
-      }
-      /**
-       * <code>uint32 target_uid = 11;</code>
-       * @param value The targetUid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetUid(int value) {
-
-        targetUid_ = value;
-        bitField0_ |= 0x00020000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 target_uid = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetUid() {
-        bitField0_ = (bitField0_ & ~0x00020000);
-        targetUid_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean fKICGIHNPOI_ ;
-      /**
-       * <code>bool FKICGIHNPOI = 12;</code>
-       * @return The fKICGIHNPOI.
-       */
-      @java.lang.Override
-      public boolean getFKICGIHNPOI() {
-        return fKICGIHNPOI_;
-      }
-      /**
-       * <code>bool FKICGIHNPOI = 12;</code>
-       * @param value The fKICGIHNPOI to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFKICGIHNPOI(boolean value) {
-
-        fKICGIHNPOI_ = value;
-        bitField0_ |= 0x00040000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool FKICGIHNPOI = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFKICGIHNPOI() {
-        bitField0_ = (bitField0_ & ~0x00040000);
-        fKICGIHNPOI_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean dGILMKBJBMH_ ;
-      /**
-       * <code>bool DGILMKBJBMH = 1345;</code>
-       * @return The dGILMKBJBMH.
-       */
-      @java.lang.Override
-      public boolean getDGILMKBJBMH() {
-        return dGILMKBJBMH_;
-      }
-      /**
-       * <code>bool DGILMKBJBMH = 1345;</code>
-       * @param value The dGILMKBJBMH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDGILMKBJBMH(boolean value) {
-
-        dGILMKBJBMH_ = value;
         bitField0_ |= 0x00080000;
         onChanged();
         return this;
       }
       /**
-       * <code>bool DGILMKBJBMH = 1345;</code>
+       * <code>uint32 world_type = 894;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDGILMKBJBMH() {
+      public Builder clearWorldType() {
         bitField0_ = (bitField0_ & ~0x00080000);
-        dGILMKBJBMH_ = false;
+        worldType_ = 0;
         onChanged();
         return this;
       }
 
       private int DungeonDifficultyType_ ;
       /**
-       * <code>uint32 _dungeon_difficulty_type = 941;</code>
+       * <code>uint32 _dungeon_difficulty_type = 1524;</code>
        * @return The dungeonDifficultyType.
        */
       @java.lang.Override
@@ -3261,7 +3028,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return DungeonDifficultyType_;
       }
       /**
-       * <code>uint32 _dungeon_difficulty_type = 941;</code>
+       * <code>uint32 _dungeon_difficulty_type = 1524;</code>
        * @param value The dungeonDifficultyType to set.
        * @return This builder for chaining.
        */
@@ -3273,7 +3040,7 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 _dungeon_difficulty_type = 941;</code>
+       * <code>uint32 _dungeon_difficulty_type = 1524;</code>
        * @return This builder for chaining.
        */
       public Builder clearDungeonDifficultyType() {
@@ -3283,125 +3050,398 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private int type_ = 0;
+      private emu.grasscutter.net.proto.VectorOuterClass.Vector jHKHLIHAKJJ_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> jHKHLIHAKJJBuilder_;
       /**
-       * <code>.EnterType type = 8;</code>
-       * @return The enum numeric value on the wire for type.
+       * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+       * @return Whether the jHKHLIHAKJJ field is set.
        */
-      @java.lang.Override public int getTypeValue() {
-        return type_;
+      public boolean hasJHKHLIHAKJJ() {
+        return ((bitField0_ & 0x00200000) != 0);
       }
       /**
-       * <code>.EnterType type = 8;</code>
-       * @param value The enum numeric value on the wire for type to set.
-       * @return This builder for chaining.
+       * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+       * @return The jHKHLIHAKJJ.
        */
-      public Builder setTypeValue(int value) {
-        type_ = value;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector getJHKHLIHAKJJ() {
+        if (jHKHLIHAKJJBuilder_ == null) {
+          return jHKHLIHAKJJ_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : jHKHLIHAKJJ_;
+        } else {
+          return jHKHLIHAKJJBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+       */
+      public Builder setJHKHLIHAKJJ(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (jHKHLIHAKJJBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          jHKHLIHAKJJ_ = value;
+        } else {
+          jHKHLIHAKJJBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00200000;
         onChanged();
         return this;
       }
       /**
-       * <code>.EnterType type = 8;</code>
-       * @return The type.
+       * <code>.Vector JHKHLIHAKJJ = 1563;</code>
        */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType getType() {
-        emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType result = emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.forNumber(type_);
-        return result == null ? emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.EnterType type = 8;</code>
-       * @param value The type to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setType(emu.grasscutter.net.proto.EnterTypeOuterClass.EnterType value) {
-        java.util.Objects.requireNonNull(value);
+      public Builder setJHKHLIHAKJJ(
+          emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder builderForValue) {
+        if (jHKHLIHAKJJBuilder_ == null) {
+          jHKHLIHAKJJ_ = builderForValue.build();
+        } else {
+          jHKHLIHAKJJBuilder_.setMessage(builderForValue.build());
+        }
         bitField0_ |= 0x00200000;
-        type_ = value.getNumber();
         onChanged();
         return this;
       }
       /**
-       * <code>.EnterType type = 8;</code>
-       * @return This builder for chaining.
+       * <code>.Vector JHKHLIHAKJJ = 1563;</code>
        */
-      public Builder clearType() {
+      public Builder mergeJHKHLIHAKJJ(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
+        if (jHKHLIHAKJJBuilder_ == null) {
+          if (((bitField0_ & 0x00200000) != 0) &&
+            jHKHLIHAKJJ_ != null &&
+            jHKHLIHAKJJ_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
+            getJHKHLIHAKJJBuilder().mergeFrom(value);
+          } else {
+            jHKHLIHAKJJ_ = value;
+          }
+        } else {
+          jHKHLIHAKJJBuilder_.mergeFrom(value);
+        }
+        if (jHKHLIHAKJJ_ != null) {
+          bitField0_ |= 0x00200000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+       */
+      public Builder clearJHKHLIHAKJJ() {
         bitField0_ = (bitField0_ & ~0x00200000);
-        type_ = 0;
+        jHKHLIHAKJJ_ = null;
+        if (jHKHLIHAKJJBuilder_ != null) {
+          jHKHLIHAKJJBuilder_.dispose();
+          jHKHLIHAKJJBuilder_ = null;
+        }
         onChanged();
         return this;
       }
-
-      private int sceneId_ ;
       /**
-       * <code>uint32 scene_id = 7;</code>
-       * @return The sceneId.
+       * <code>.Vector JHKHLIHAKJJ = 1563;</code>
        */
-      @java.lang.Override
-      public int getSceneId() {
-        return sceneId_;
+      public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getJHKHLIHAKJJBuilder() {
+        bitField0_ |= 0x00200000;
+        onChanged();
+        return internalGetJHKHLIHAKJJFieldBuilder().getBuilder();
       }
       /**
-       * <code>uint32 scene_id = 7;</code>
-       * @param value The sceneId to set.
-       * @return This builder for chaining.
+       * <code>.Vector JHKHLIHAKJJ = 1563;</code>
        */
-      public Builder setSceneId(int value) {
+      public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getJHKHLIHAKJJOrBuilder() {
+        if (jHKHLIHAKJJBuilder_ != null) {
+          return jHKHLIHAKJJBuilder_.getMessageOrBuilder();
+        } else {
+          return jHKHLIHAKJJ_ == null ?
+              emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : jHKHLIHAKJJ_;
+        }
+      }
+      /**
+       * <code>.Vector JHKHLIHAKJJ = 1563;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> 
+          internalGetJHKHLIHAKJJFieldBuilder() {
+        if (jHKHLIHAKJJBuilder_ == null) {
+          jHKHLIHAKJJBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder>(
+                  getJHKHLIHAKJJ(),
+                  getParentForChildren(),
+                  isClean());
+          jHKHLIHAKJJ_ = null;
+        }
+        return jHKHLIHAKJJBuilder_;
+      }
 
-        sceneId_ = value;
+      private emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo LimitedRegionInfo_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder> LimitedRegionInfoBuilder_;
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+       * @return Whether the limitedRegionInfo field is set.
+       */
+      public boolean hasLimitedRegionInfo() {
+        return ((bitField0_ & 0x00400000) != 0);
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+       * @return The limitedRegionInfo.
+       */
+      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo getLimitedRegionInfo() {
+        if (LimitedRegionInfoBuilder_ == null) {
+          return LimitedRegionInfo_ == null ? emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+        } else {
+          return LimitedRegionInfoBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+       */
+      public Builder setLimitedRegionInfo(emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo value) {
+        if (LimitedRegionInfoBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          LimitedRegionInfo_ = value;
+        } else {
+          LimitedRegionInfoBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 scene_id = 7;</code>
-       * @return This builder for chaining.
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
-      public Builder clearSceneId() {
-        bitField0_ = (bitField0_ & ~0x00400000);
-        sceneId_ = 0;
+      public Builder setLimitedRegionInfo(
+          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder builderForValue) {
+        if (LimitedRegionInfoBuilder_ == null) {
+          LimitedRegionInfo_ = builderForValue.build();
+        } else {
+          LimitedRegionInfoBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00400000;
         onChanged();
         return this;
       }
-
-      private int dungeonId_ ;
       /**
-       * <code>uint32 dungeon_id = 1;</code>
-       * @return The dungeonId.
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
        */
-      @java.lang.Override
-      public int getDungeonId() {
-        return dungeonId_;
+      public Builder mergeLimitedRegionInfo(emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo value) {
+        if (LimitedRegionInfoBuilder_ == null) {
+          if (((bitField0_ & 0x00400000) != 0) &&
+            LimitedRegionInfo_ != null &&
+            LimitedRegionInfo_ != emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance()) {
+            getLimitedRegionInfoBuilder().mergeFrom(value);
+          } else {
+            LimitedRegionInfo_ = value;
+          }
+        } else {
+          LimitedRegionInfoBuilder_.mergeFrom(value);
+        }
+        if (LimitedRegionInfo_ != null) {
+          bitField0_ |= 0x00400000;
+          onChanged();
+        }
+        return this;
       }
       /**
-       * <code>uint32 dungeon_id = 1;</code>
-       * @param value The dungeonId to set.
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+       */
+      public Builder clearLimitedRegionInfo() {
+        bitField0_ = (bitField0_ & ~0x00400000);
+        LimitedRegionInfo_ = null;
+        if (LimitedRegionInfoBuilder_ != null) {
+          LimitedRegionInfoBuilder_.dispose();
+          LimitedRegionInfoBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+       */
+      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder getLimitedRegionInfoBuilder() {
+        bitField0_ |= 0x00400000;
+        onChanged();
+        return internalGetLimitedRegionInfoFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+       */
+      public emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder getLimitedRegionInfoOrBuilder() {
+        if (LimitedRegionInfoBuilder_ != null) {
+          return LimitedRegionInfoBuilder_.getMessageOrBuilder();
+        } else {
+          return LimitedRegionInfo_ == null ?
+              emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.getDefaultInstance() : LimitedRegionInfo_;
+        }
+      }
+      /**
+       * <code>._LimitedRegionInfo _limited_region_info = 1606;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder> 
+          internalGetLimitedRegionInfoFieldBuilder() {
+        if (LimitedRegionInfoBuilder_ == null) {
+          LimitedRegionInfoBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfo.Builder, emu.grasscutter.net.proto.LimitedRegionInfo._LimitedRegionInfoOrBuilder>(
+                  getLimitedRegionInfo(),
+                  getParentForChildren(),
+                  isClean());
+          LimitedRegionInfo_ = null;
+        }
+        return LimitedRegionInfoBuilder_;
+      }
+
+      private boolean isSkipUi_ ;
+      /**
+       * <code>bool is_skip_ui = 1623;</code>
+       * @return The isSkipUi.
+       */
+      @java.lang.Override
+      public boolean getIsSkipUi() {
+        return isSkipUi_;
+      }
+      /**
+       * <code>bool is_skip_ui = 1623;</code>
+       * @param value The isSkipUi to set.
        * @return This builder for chaining.
        */
-      public Builder setDungeonId(int value) {
+      public Builder setIsSkipUi(boolean value) {
 
-        dungeonId_ = value;
+        isSkipUi_ = value;
         bitField0_ |= 0x00800000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 dungeon_id = 1;</code>
+       * <code>bool is_skip_ui = 1623;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDungeonId() {
+      public Builder clearIsSkipUi() {
         bitField0_ = (bitField0_ & ~0x00800000);
-        dungeonId_ = 0;
+        isSkipUi_ = false;
         onChanged();
         return this;
       }
 
+      private emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE mIGLDCNCLJI_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE, emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.Builder, emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJEOrBuilder> mIGLDCNCLJIBuilder_;
+      /**
+       * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+       * @return Whether the mIGLDCNCLJI field is set.
+       */
+      public boolean hasMIGLDCNCLJI() {
+        return ((bitField0_ & 0x01000000) != 0);
+      }
+      /**
+       * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+       * @return The mIGLDCNCLJI.
+       */
+      public emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE getMIGLDCNCLJI() {
+        if (mIGLDCNCLJIBuilder_ == null) {
+          return mIGLDCNCLJI_ == null ? emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.getDefaultInstance() : mIGLDCNCLJI_;
+        } else {
+          return mIGLDCNCLJIBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+       */
+      public Builder setMIGLDCNCLJI(emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE value) {
+        if (mIGLDCNCLJIBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          mIGLDCNCLJI_ = value;
+        } else {
+          mIGLDCNCLJIBuilder_.setMessage(value);
+        }
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+       */
+      public Builder setMIGLDCNCLJI(
+          emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.Builder builderForValue) {
+        if (mIGLDCNCLJIBuilder_ == null) {
+          mIGLDCNCLJI_ = builderForValue.build();
+        } else {
+          mIGLDCNCLJIBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+       */
+      public Builder mergeMIGLDCNCLJI(emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE value) {
+        if (mIGLDCNCLJIBuilder_ == null) {
+          if (((bitField0_ & 0x01000000) != 0) &&
+            mIGLDCNCLJI_ != null &&
+            mIGLDCNCLJI_ != emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.getDefaultInstance()) {
+            getMIGLDCNCLJIBuilder().mergeFrom(value);
+          } else {
+            mIGLDCNCLJI_ = value;
+          }
+        } else {
+          mIGLDCNCLJIBuilder_.mergeFrom(value);
+        }
+        if (mIGLDCNCLJI_ != null) {
+          bitField0_ |= 0x01000000;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+       */
+      public Builder clearMIGLDCNCLJI() {
+        bitField0_ = (bitField0_ & ~0x01000000);
+        mIGLDCNCLJI_ = null;
+        if (mIGLDCNCLJIBuilder_ != null) {
+          mIGLDCNCLJIBuilder_.dispose();
+          mIGLDCNCLJIBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+       */
+      public emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.Builder getMIGLDCNCLJIBuilder() {
+        bitField0_ |= 0x01000000;
+        onChanged();
+        return internalGetMIGLDCNCLJIFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+       */
+      public emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJEOrBuilder getMIGLDCNCLJIOrBuilder() {
+        if (mIGLDCNCLJIBuilder_ != null) {
+          return mIGLDCNCLJIBuilder_.getMessageOrBuilder();
+        } else {
+          return mIGLDCNCLJI_ == null ?
+              emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.getDefaultInstance() : mIGLDCNCLJI_;
+        }
+      }
+      /**
+       * <code>.DLMBCFMCIJE MIGLDCNCLJI = 1897;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE, emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.Builder, emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJEOrBuilder> 
+          internalGetMIGLDCNCLJIFieldBuilder() {
+        if (mIGLDCNCLJIBuilder_ == null) {
+          mIGLDCNCLJIBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE, emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJE.Builder, emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.DLMBCFMCIJEOrBuilder>(
+                  getMIGLDCNCLJI(),
+                  getParentForChildren(),
+                  isClean());
+          mIGLDCNCLJI_ = null;
+        }
+        return mIGLDCNCLJIBuilder_;
+      }
+
       private int enterReason_ ;
       /**
-       * <code>uint32 enter_reason = 1583;</code>
+       * <code>uint32 enter_reason = 2039;</code>
        * @return The enterReason.
        */
       @java.lang.Override
@@ -3409,56 +3449,24 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
         return enterReason_;
       }
       /**
-       * <code>uint32 enter_reason = 1583;</code>
+       * <code>uint32 enter_reason = 2039;</code>
        * @param value The enterReason to set.
        * @return This builder for chaining.
        */
       public Builder setEnterReason(int value) {
 
         enterReason_ = value;
-        bitField0_ |= 0x01000000;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 enter_reason = 1583;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEnterReason() {
-        bitField0_ = (bitField0_ & ~0x01000000);
-        enterReason_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private long sceneBeginTime_ ;
-      /**
-       * <code>uint64 scene_begin_time = 6;</code>
-       * @return The sceneBeginTime.
-       */
-      @java.lang.Override
-      public long getSceneBeginTime() {
-        return sceneBeginTime_;
-      }
-      /**
-       * <code>uint64 scene_begin_time = 6;</code>
-       * @param value The sceneBeginTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSceneBeginTime(long value) {
-
-        sceneBeginTime_ = value;
         bitField0_ |= 0x02000000;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 scene_begin_time = 6;</code>
+       * <code>uint32 enter_reason = 2039;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSceneBeginTime() {
+      public Builder clearEnterReason() {
         bitField0_ = (bitField0_ & ~0x02000000);
-        sceneBeginTime_ = 0L;
+        enterReason_ = 0;
         onChanged();
         return this;
       }
@@ -3528,38 +3536,39 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034PlayerEnterSceneNotify.proto\032\017EnterTyp" +
-      "e.proto\032\021MKCENPDADHA.proto\032\021PIJIEDJBGCN." +
+      "\n\034PlayerEnterSceneNotify.proto\032\021DLMBCFMC" +
+      "IJE.proto\032\017EnterType.proto\032\021JLEMAECKBKC." +
       "proto\032\014Vector.proto\032\030_LimitedRegionInfo." +
       "proto\032\023_MapLayerInfo.proto\032\035_MirrorWorld" +
-      "SceneDetail.proto\"\210\006\n\026PlayerEnterSceneNo" +
-      "tify\022=\n\032_mirror_world_scene_detail\030\273\r \001(" +
-      "\0132\030._MirrorWorldSceneDetail\022\031\n\010prev_pos\030" +
-      "\017 \001(\0132\007.Vector\0222\n\024_limited_region_info\030\343" +
-      "\005 \001(\0132\023._LimitedRegionInfo\022\032\n\021scene_tran" +
-      "saction\030\245\002 \001(\t\022(\n\017_map_layer_info\030\254\017 \001(\013" +
-      "2\016._MapLayerInfo\022#\n\013PCBFOAKLMKG\030\240\234\001 \001(\0132" +
-      "\014.PIJIEDJBGCN\022\024\n\003pos\030\016 \001(\0132\007.Vector\022\031\n\021s" +
-      "cene_tag_id_list\030\r \003(\r\022\036\n\013ALLIIBMKFLN\030\241\234" +
-      "\001 \001(\0132\007.Vector\022#\n\013HBCAHGNHINM\030\242\234\001 \001(\0132\014." +
-      "MKCENPDADHA\022\025\n\rprev_scene_id\030\005 \001(\r\022\025\n\013BG" +
-      "ICEPHCGEO\030\243\234\001 \001(\r\022\031\n\021enter_scene_token\030\n" +
-      " \001(\r\022\032\n\021create_player_uid\030\275\007 \001(\r\022\035\n\024_tem" +
-      "plate_loading_id\030\330\017 \001(\r\022\023\n\013world_level\030\002" +
-      " \001(\r\022\023\n\nworld_type\030\235\001 \001(\r\022\022\n\ntarget_uid\030" +
-      "\013 \001(\r\022\023\n\013FKICGIHNPOI\030\014 \001(\010\022\024\n\013DGILMKBJBM" +
-      "H\030\301\n \001(\010\022!\n\030_dungeon_difficulty_type\030\255\007 " +
-      "\001(\r\022\030\n\004type\030\010 \001(\0162\n.EnterType\022\020\n\010scene_i" +
-      "d\030\007 \001(\r\022\022\n\ndungeon_id\030\001 \001(\r\022\025\n\014enter_rea" +
-      "son\030\257\014 \001(\r\022\030\n\020scene_begin_time\030\006 \001(\004B\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "SceneDetail.proto\"\220\006\n\026PlayerEnterSceneNo" +
+      "tify\022\025\n\rprev_scene_id\030\001 \001(\r\022\024\n\003pos\030\002 \001(\013" +
+      "2\007.Vector\022\022\n\ndungeon_id\030\003 \001(\r\022\020\n\010scene_i" +
+      "d\030\004 \001(\r\022\023\n\013world_level\030\005 \001(\r\022\022\n\ntarget_u" +
+      "id\030\006 \001(\r\022\"\n\032is_first_login_enter_scene\030\007" +
+      " \001(\010\022\030\n\004type\030\t \001(\0162\n.EnterType\022\031\n\021enter_" +
+      "scene_token\030\n \001(\r\022\030\n\020scene_begin_time\030\r " +
+      "\001(\004\022\031\n\021scene_tag_id_list\030\016 \003(\r\022\031\n\010prev_p" +
+      "os\030\017 \001(\0132\007.Vector\022\031\n\021create_player_uid\030I" +
+      " \001(\r\022!\n\013DBGECOGFFPH\030w \001(\0132\014.JLEMAECKBKC\022" +
+      "=\n\032_mirror_world_scene_detail\030\240\001 \001(\0132\030._" +
+      "MirrorWorldSceneDetail\022\032\n\021scene_transact" +
+      "ion\030\314\002 \001(\t\022\024\n\013CJJHOECBLOD\030\370\002 \001(\r\022(\n\017_map" +
+      "_layer_info\030\331\004 \001(\0132\016._MapLayerInfo\022\035\n\024_t" +
+      "emplate_loading_id\030\320\006 \001(\r\022\023\n\nworld_type\030" +
+      "\376\006 \001(\r\022!\n\030_dungeon_difficulty_type\030\364\013 \001(" +
+      "\r\022\035\n\013JHKHLIHAKJJ\030\233\014 \001(\0132\007.Vector\0222\n\024_lim" +
+      "ited_region_info\030\306\014 \001(\0132\023._LimitedRegion" +
+      "Info\022\023\n\nis_skip_ui\030\327\014 \001(\010\022\"\n\013MIGLDCNCLJI" +
+      "\030\351\016 \001(\0132\014.DLMBCFMCIJE\022\025\n\014enter_reason\030\367\017" +
+      " \001(\rB\033\n\031emu.grasscutter.net.protob\006proto" +
+      "3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.EnterTypeOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.MKCENPDADHAOuterClass.getDescriptor(),
-          emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.VectorOuterClass.getDescriptor(),
           emu.grasscutter.net.proto.LimitedRegionInfo.getDescriptor(),
           emu.grasscutter.net.proto.MapLayerInfo.getDescriptor(),
@@ -3570,11 +3579,11 @@ public final class PlayerEnterSceneNotifyOuterClass extends com.google.protobuf.
     internal_static_PlayerEnterSceneNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlayerEnterSceneNotify_descriptor,
-        new java.lang.String[] { "MirrorWorldSceneDetail", "PrevPos", "LimitedRegionInfo", "SceneTransaction", "MapLayerInfo", "PCBFOAKLMKG", "Pos", "SceneTagIdList", "ALLIIBMKFLN", "HBCAHGNHINM", "PrevSceneId", "BGICEPHCGEO", "EnterSceneToken", "CreatePlayerUid", "TemplateLoadingId", "WorldLevel", "WorldType", "TargetUid", "FKICGIHNPOI", "DGILMKBJBMH", "DungeonDifficultyType", "Type", "SceneId", "DungeonId", "EnterReason", "SceneBeginTime", });
+        new java.lang.String[] { "PrevSceneId", "Pos", "DungeonId", "SceneId", "WorldLevel", "TargetUid", "IsFirstLoginEnterScene", "Type", "EnterSceneToken", "SceneBeginTime", "SceneTagIdList", "PrevPos", "CreatePlayerUid", "DBGECOGFFPH", "MirrorWorldSceneDetail", "SceneTransaction", "CJJHOECBLOD", "MapLayerInfo", "TemplateLoadingId", "WorldType", "DungeonDifficultyType", "JHKHLIHAKJJ", "LimitedRegionInfo", "IsSkipUi", "MIGLDCNCLJI", "EnterReason", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.DLMBCFMCIJEOuterClass.getDescriptor();
     emu.grasscutter.net.proto.EnterTypeOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.MKCENPDADHAOuterClass.getDescriptor();
-    emu.grasscutter.net.proto.PIJIEDJBGCNOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.JLEMAECKBKCOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
     emu.grasscutter.net.proto.LimitedRegionInfo.getDescriptor();
     emu.grasscutter.net.proto.MapLayerInfo.getDescriptor();

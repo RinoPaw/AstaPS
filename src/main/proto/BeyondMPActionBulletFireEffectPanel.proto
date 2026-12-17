@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondMPActionBulletFireEffectPanel {
+  int32 effect_id = 1;
+  BeyondVector3Config effect_offset = 2;
+  BeyondVector3Config effect_rotate = 3;
+  float scale = 4;
+  BeyondEnumType born_type = 5;
+  bool is_play_default_sound_effect = 6;
+}

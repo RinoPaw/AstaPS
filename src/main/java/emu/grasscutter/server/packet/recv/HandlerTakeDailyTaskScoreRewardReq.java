@@ -13,7 +13,7 @@ import java.util.List;
  *
  * <p>A successful automatic claim also needs a confirmation when the player presses the button.
  */
-@Opcodes(PacketOpcodes.TakeDailyTaskScoreRewardReq)
+@Opcodes(PacketOpcodes._TakeDailyTaskScoreRewardReq)
 public class HandlerTakeDailyTaskScoreRewardReq extends PacketHandler {
 
     @Override

@@ -31,33 +31,37 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.SocialDetail detail_data = 2;</code>
+     * <code>.SocialDetail detail_data = 6;</code>
      * @return Whether the detailData field is set.
      */
     boolean hasDetailData();
     /**
-     * <code>.SocialDetail detail_data = 2;</code>
+     * <code>.SocialDetail detail_data = 6;</code>
      * @return The detailData.
      */
     emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail getDetailData();
     /**
-     * <code>.SocialDetail detail_data = 2;</code>
+     * <code>.SocialDetail detail_data = 6;</code>
      */
     emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetailOrBuilder getDetailDataOrBuilder();
 
     /**
-     * <code>uint32 param = 12;</code>
+     * <code>uint32 param = 7;</code>
      * @return The param.
      */
     int getParam();
 
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 25603
+   * </pre>
+   *
    * Protobuf type {@code GetPlayerSocialDetailRsp}
    */
   public static final class GetPlayerSocialDetailRsp extends
@@ -100,10 +104,10 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
     }
 
     private int bitField0_;
-    public static final int DETAIL_DATA_FIELD_NUMBER = 2;
+    public static final int DETAIL_DATA_FIELD_NUMBER = 6;
     private emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail detailData_;
     /**
-     * <code>.SocialDetail detail_data = 2;</code>
+     * <code>.SocialDetail detail_data = 6;</code>
      * @return Whether the detailData field is set.
      */
     @java.lang.Override
@@ -111,7 +115,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.SocialDetail detail_data = 2;</code>
+     * <code>.SocialDetail detail_data = 6;</code>
      * @return The detailData.
      */
     @java.lang.Override
@@ -119,17 +123,17 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
       return detailData_ == null ? emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail.getDefaultInstance() : detailData_;
     }
     /**
-     * <code>.SocialDetail detail_data = 2;</code>
+     * <code>.SocialDetail detail_data = 6;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetailOrBuilder getDetailDataOrBuilder() {
       return detailData_ == null ? emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail.getDefaultInstance() : detailData_;
     }
 
-    public static final int PARAM_FIELD_NUMBER = 12;
+    public static final int PARAM_FIELD_NUMBER = 7;
     private int param_ = 0;
     /**
-     * <code>uint32 param = 12;</code>
+     * <code>uint32 param = 7;</code>
      * @return The param.
      */
     @java.lang.Override
@@ -137,10 +141,10 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
       return param_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 4;
+    public static final int RETCODE_FIELD_NUMBER = 15;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 4;</code>
+     * <code>int32 retcode = 15;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -163,13 +167,13 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(2, getDetailData());
-      }
-      if (retcode_ != 0) {
-        output.writeInt32(4, retcode_);
+        output.writeMessage(6, getDetailData());
       }
       if (param_ != 0) {
-        output.writeUInt32(12, param_);
+        output.writeUInt32(7, param_);
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(15, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -177,15 +181,15 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(2, getDetailData());
-      }
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(4, retcode_);
+          .computeMessageSize(6, getDetailData());
       }
       if (param_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, param_);
+          .computeUInt32Size(7, param_);
+      }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(15, retcode_);
       }
       return size;
     }
@@ -337,6 +341,10 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25603
+     * </pre>
+     *
      * Protobuf type {@code GetPlayerSocialDetailRsp}
      */
     public static final class Builder extends
@@ -477,23 +485,23 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 50: {
                 input.readMessage(
                     internalGetDetailDataFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 18
-              case 32: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 96: {
+              } // case 50
+              case 56: {
                 param_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 56
+              case 120: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -515,14 +523,14 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail, emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail.Builder, emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetailOrBuilder> detailDataBuilder_;
       /**
-       * <code>.SocialDetail detail_data = 2;</code>
+       * <code>.SocialDetail detail_data = 6;</code>
        * @return Whether the detailData field is set.
        */
       public boolean hasDetailData() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.SocialDetail detail_data = 2;</code>
+       * <code>.SocialDetail detail_data = 6;</code>
        * @return The detailData.
        */
       public emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail getDetailData() {
@@ -533,7 +541,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.SocialDetail detail_data = 2;</code>
+       * <code>.SocialDetail detail_data = 6;</code>
        */
       public Builder setDetailData(emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail value) {
         if (detailDataBuilder_ == null) {
@@ -547,7 +555,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.SocialDetail detail_data = 2;</code>
+       * <code>.SocialDetail detail_data = 6;</code>
        */
       public Builder setDetailData(
           emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail.Builder builderForValue) {
@@ -561,7 +569,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.SocialDetail detail_data = 2;</code>
+       * <code>.SocialDetail detail_data = 6;</code>
        */
       public Builder mergeDetailData(emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail value) {
         if (detailDataBuilder_ == null) {
@@ -582,7 +590,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.SocialDetail detail_data = 2;</code>
+       * <code>.SocialDetail detail_data = 6;</code>
        */
       public Builder clearDetailData() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -595,7 +603,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>.SocialDetail detail_data = 2;</code>
+       * <code>.SocialDetail detail_data = 6;</code>
        */
       public emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail.Builder getDetailDataBuilder() {
         bitField0_ |= 0x00000001;
@@ -603,7 +611,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         return internalGetDetailDataFieldBuilder().getBuilder();
       }
       /**
-       * <code>.SocialDetail detail_data = 2;</code>
+       * <code>.SocialDetail detail_data = 6;</code>
        */
       public emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetailOrBuilder getDetailDataOrBuilder() {
         if (detailDataBuilder_ != null) {
@@ -614,7 +622,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>.SocialDetail detail_data = 2;</code>
+       * <code>.SocialDetail detail_data = 6;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail, emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetail.Builder, emu.grasscutter.net.proto.SocialDetailOuterClass.SocialDetailOrBuilder> 
@@ -632,7 +640,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
 
       private int param_ ;
       /**
-       * <code>uint32 param = 12;</code>
+       * <code>uint32 param = 7;</code>
        * @return The param.
        */
       @java.lang.Override
@@ -640,7 +648,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         return param_;
       }
       /**
-       * <code>uint32 param = 12;</code>
+       * <code>uint32 param = 7;</code>
        * @param value The param to set.
        * @return This builder for chaining.
        */
@@ -652,7 +660,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>uint32 param = 12;</code>
+       * <code>uint32 param = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearParam() {
@@ -664,7 +672,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 15;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -672,7 +680,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 15;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -684,7 +692,7 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>int32 retcode = 4;</code>
+       * <code>int32 retcode = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -761,8 +769,8 @@ public final class GetPlayerSocialDetailRspOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036GetPlayerSocialDetailRsp.proto\032\022Social" +
       "Detail.proto\"^\n\030GetPlayerSocialDetailRsp" +
-      "\022\"\n\013detail_data\030\002 \001(\0132\r.SocialDetail\022\r\n\005" +
-      "param\030\014 \001(\r\022\017\n\007retcode\030\004 \001(\005B\033\n\031emu.gras" +
+      "\022\"\n\013detail_data\030\006 \001(\0132\r.SocialDetail\022\r\n\005" +
+      "param\030\007 \001(\r\022\017\n\007retcode\030\017 \001(\005B\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

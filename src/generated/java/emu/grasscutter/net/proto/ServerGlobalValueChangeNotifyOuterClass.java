@@ -31,24 +31,28 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 entity_id = 12;</code>
+     * <code>float value = 2;</code>
+     * @return The value.
+     */
+    float getValue();
+
+    /**
+     * <code>uint32 entity_id = 9;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 key_hash = 11;</code>
+     * <code>uint32 key_hash = 14;</code>
      * @return The keyHash.
      */
     int getKeyHash();
-
-    /**
-     * <code>float value = 8;</code>
-     * @return The value.
-     */
-    float getValue();
   }
   /**
+   * <pre>
+   * CmdId: 26035
+   * </pre>
+   *
    * Protobuf type {@code ServerGlobalValueChangeNotify}
    */
   public static final class ServerGlobalValueChangeNotify extends
@@ -90,10 +94,21 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
               emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify.class, emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify.Builder.class);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 12;
+    public static final int VALUE_FIELD_NUMBER = 2;
+    private float value_ = 0F;
+    /**
+     * <code>float value = 2;</code>
+     * @return The value.
+     */
+    @java.lang.Override
+    public float getValue() {
+      return value_;
+    }
+
+    public static final int ENTITY_ID_FIELD_NUMBER = 9;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 12;</code>
+     * <code>uint32 entity_id = 9;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -101,26 +116,15 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
       return entityId_;
     }
 
-    public static final int KEY_HASH_FIELD_NUMBER = 11;
+    public static final int KEY_HASH_FIELD_NUMBER = 14;
     private int keyHash_ = 0;
     /**
-     * <code>uint32 key_hash = 11;</code>
+     * <code>uint32 key_hash = 14;</code>
      * @return The keyHash.
      */
     @java.lang.Override
     public int getKeyHash() {
       return keyHash_;
-    }
-
-    public static final int VALUE_FIELD_NUMBER = 8;
-    private float value_ = 0F;
-    /**
-     * <code>float value = 8;</code>
-     * @return The value.
-     */
-    @java.lang.Override
-    public float getValue() {
-      return value_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,13 +142,13 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (java.lang.Float.floatToRawIntBits(value_) != 0) {
-        output.writeFloat(8, value_);
-      }
-      if (keyHash_ != 0) {
-        output.writeUInt32(11, keyHash_);
+        output.writeFloat(2, value_);
       }
       if (entityId_ != 0) {
-        output.writeUInt32(12, entityId_);
+        output.writeUInt32(9, entityId_);
+      }
+      if (keyHash_ != 0) {
+        output.writeUInt32(14, keyHash_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +156,15 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
       int size = 0;
       if (java.lang.Float.floatToRawIntBits(value_) != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeFloatSize(8, value_);
-      }
-      if (keyHash_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, keyHash_);
+          .computeFloatSize(2, value_);
       }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, entityId_);
+          .computeUInt32Size(9, entityId_);
+      }
+      if (keyHash_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, keyHash_);
       }
       return size;
     }
@@ -186,13 +190,13 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify other = (emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify) obj;
 
+      if (java.lang.Float.floatToIntBits(getValue())
+          != java.lang.Float.floatToIntBits(
+              other.getValue())) return false;
       if (getEntityId()
           != other.getEntityId()) return false;
       if (getKeyHash()
           != other.getKeyHash()) return false;
-      if (java.lang.Float.floatToIntBits(getValue())
-          != java.lang.Float.floatToIntBits(
-              other.getValue())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -204,13 +208,13 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + VALUE_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getValue());
       hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getEntityId();
       hash = (37 * hash) + KEY_HASH_FIELD_NUMBER;
       hash = (53 * hash) + getKeyHash();
-      hash = (37 * hash) + VALUE_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getValue());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -309,6 +313,10 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 26035
+     * </pre>
+     *
      * Protobuf type {@code ServerGlobalValueChangeNotify}
      */
     public static final class Builder extends
@@ -342,9 +350,9 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        value_ = 0F;
         entityId_ = 0;
         keyHash_ = 0;
-        value_ = 0F;
         return this;
       }
 
@@ -379,13 +387,13 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.entityId_ = entityId_;
+          result.value_ = value_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.keyHash_ = keyHash_;
+          result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.value_ = value_;
+          result.keyHash_ = keyHash_;
         }
       }
 
@@ -401,14 +409,14 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify other) {
         if (other == emu.grasscutter.net.proto.ServerGlobalValueChangeNotifyOuterClass.ServerGlobalValueChangeNotify.getDefaultInstance()) return this;
+        if (java.lang.Float.floatToRawIntBits(other.getValue()) != 0) {
+          setValue(other.getValue());
+        }
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
         }
         if (other.getKeyHash() != 0) {
           setKeyHash(other.getKeyHash());
-        }
-        if (java.lang.Float.floatToRawIntBits(other.getValue()) != 0) {
-          setValue(other.getValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,21 +442,21 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
               case 0:
                 done = true;
                 break;
-              case 69: {
+              case 21: {
                 value_ = input.readFloat();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 69
-              case 88: {
-                keyHash_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
-              case 96: {
-                entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 21
+              case 72: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 112: {
+                keyHash_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,73 +474,9 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 12;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 12;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int keyHash_ ;
-      /**
-       * <code>uint32 key_hash = 11;</code>
-       * @return The keyHash.
-       */
-      @java.lang.Override
-      public int getKeyHash() {
-        return keyHash_;
-      }
-      /**
-       * <code>uint32 key_hash = 11;</code>
-       * @param value The keyHash to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKeyHash(int value) {
-
-        keyHash_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 key_hash = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKeyHash() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        keyHash_ = 0;
-        onChanged();
-        return this;
-      }
-
       private float value_ ;
       /**
-       * <code>float value = 8;</code>
+       * <code>float value = 2;</code>
        * @return The value.
        */
       @java.lang.Override
@@ -540,24 +484,88 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
         return value_;
       }
       /**
-       * <code>float value = 8;</code>
+       * <code>float value = 2;</code>
        * @param value The value to set.
        * @return This builder for chaining.
        */
       public Builder setValue(float value) {
 
         value_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float value = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearValue() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        value_ = 0F;
+        onChanged();
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 9;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 9;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int keyHash_ ;
+      /**
+       * <code>uint32 key_hash = 14;</code>
+       * @return The keyHash.
+       */
+      @java.lang.Override
+      public int getKeyHash() {
+        return keyHash_;
+      }
+      /**
+       * <code>uint32 key_hash = 14;</code>
+       * @param value The keyHash to set.
+       * @return This builder for chaining.
+       */
+      public Builder setKeyHash(int value) {
+
+        keyHash_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>float value = 8;</code>
+       * <code>uint32 key_hash = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearValue() {
+      public Builder clearKeyHash() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        value_ = 0F;
+        keyHash_ = 0;
         onChanged();
         return this;
       }
@@ -628,9 +636,9 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
   static {
     java.lang.String[] descriptorData = {
       "\n#ServerGlobalValueChangeNotify.proto\"S\n" +
-      "\035ServerGlobalValueChangeNotify\022\021\n\tentity" +
-      "_id\030\014 \001(\r\022\020\n\010key_hash\030\013 \001(\r\022\r\n\005value\030\010 \001" +
-      "(\002B\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\035ServerGlobalValueChangeNotify\022\r\n\005value\030" +
+      "\002 \001(\002\022\021\n\tentity_id\030\t \001(\r\022\020\n\010key_hash\030\016 \001" +
+      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +649,7 @@ public final class ServerGlobalValueChangeNotifyOuterClass extends com.google.pr
     internal_static_ServerGlobalValueChangeNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ServerGlobalValueChangeNotify_descriptor,
-        new java.lang.String[] { "EntityId", "KeyHash", "Value", });
+        new java.lang.String[] { "Value", "EntityId", "KeyHash", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

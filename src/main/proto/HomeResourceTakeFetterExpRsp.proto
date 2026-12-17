@@ -1,11 +1,11 @@
-// 7.2 CmdId 3653
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
 import "HomeResource.proto";
 
+// CmdId: 9217
 message HomeResourceTakeFetterExpRsp {
-  HomeResource fetter_exp = 10;
-  int32 retcode = 3;
+  HomeResource fetter_exp = 1;
+  int32 retcode = 11;
 }

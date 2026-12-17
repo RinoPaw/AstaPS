@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 2976
+message FocusAvatarReq {
+  uint64 avatar_guid = 8;
+  bool is_focus = 15;
+}

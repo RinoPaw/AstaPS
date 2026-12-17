@@ -31,6 +31,52 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
+     * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+     * @return A list containing the aJDEOIMAFML.
+     */
+    java.util.List<java.lang.Integer> getAJDEOIMAFMLList();
+    /**
+     * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+     * @return The count of aJDEOIMAFML.
+     */
+    int getAJDEOIMAFMLCount();
+    /**
+     * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+     * @param index The index of the element to return.
+     * @return The aJDEOIMAFML at the given index.
+     */
+    int getAJDEOIMAFML(int index);
+
+    /**
+     * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+     * @return A list containing the pJPJHBCFACN.
+     */
+    java.util.List<java.lang.Integer> getPJPJHBCFACNList();
+    /**
+     * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+     * @return The count of pJPJHBCFACN.
+     */
+    int getPJPJHBCFACNCount();
+    /**
+     * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+     * @param index The index of the element to return.
+     * @return The pJPJHBCFACN at the given index.
+     */
+    int getPJPJHBCFACN(int index);
+
+    /**
      * <code>repeated .PotionLevelData level_list = 5;</code>
      */
     java.util.List<emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData> 
@@ -53,52 +99,6 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
      */
     emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelDataOrBuilder getLevelListOrBuilder(
         int index);
-
-    /**
-     * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-     * @return A list containing the hLFNHDFMEEL.
-     */
-    java.util.List<java.lang.Integer> getHLFNHDFMEELList();
-    /**
-     * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-     * @return The count of hLFNHDFMEEL.
-     */
-    int getHLFNHDFMEELCount();
-    /**
-     * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The hLFNHDFMEEL at the given index.
-     */
-    int getHLFNHDFMEEL(int index);
-
-    /**
-     * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-     * @return A list containing the mDEMNAHABEN.
-     */
-    java.util.List<java.lang.Integer> getMDEMNAHABENList();
-    /**
-     * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-     * @return The count of mDEMNAHABEN.
-     */
-    int getMDEMNAHABENCount();
-    /**
-     * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The mDEMNAHABEN at the given index.
-     */
-    int getMDEMNAHABEN(int index);
-
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
   }
   /**
    * Protobuf type {@code PotionStageData}
@@ -122,9 +122,9 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       super(builder);
     }
     private PotionStageData() {
+      aJDEOIMAFML_ = emptyIntList();
+      pJPJHBCFACN_ = emptyIntList();
       levelList_ = java.util.Collections.emptyList();
-      hLFNHDFMEEL_ = emptyIntList();
-      mDEMNAHABEN_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -144,6 +144,88 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.class, emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.Builder.class);
     }
+
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
+    public static final int AJDEOIMAFML_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList aJDEOIMAFML_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+     * @return A list containing the aJDEOIMAFML.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getAJDEOIMAFMLList() {
+      return aJDEOIMAFML_;
+    }
+    /**
+     * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+     * @return The count of aJDEOIMAFML.
+     */
+    public int getAJDEOIMAFMLCount() {
+      return aJDEOIMAFML_.size();
+    }
+    /**
+     * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+     * @param index The index of the element to return.
+     * @return The aJDEOIMAFML at the given index.
+     */
+    public int getAJDEOIMAFML(int index) {
+      return aJDEOIMAFML_.getInt(index);
+    }
+    private int aJDEOIMAFMLMemoizedSerializedSize = -1;
+
+    public static final int PJPJHBCFACN_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList pJPJHBCFACN_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+     * @return A list containing the pJPJHBCFACN.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getPJPJHBCFACNList() {
+      return pJPJHBCFACN_;
+    }
+    /**
+     * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+     * @return The count of pJPJHBCFACN.
+     */
+    public int getPJPJHBCFACNCount() {
+      return pJPJHBCFACN_.size();
+    }
+    /**
+     * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+     * @param index The index of the element to return.
+     * @return The pJPJHBCFACN at the given index.
+     */
+    public int getPJPJHBCFACN(int index) {
+      return pJPJHBCFACN_.getInt(index);
+    }
+    private int pJPJHBCFACNMemoizedSerializedSize = -1;
 
     public static final int LEVEL_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
@@ -186,88 +268,6 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       return levelList_.get(index);
     }
 
-    public static final int HLFNHDFMEEL_FIELD_NUMBER = 20000;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hLFNHDFMEEL_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-     * @return A list containing the hLFNHDFMEEL.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getHLFNHDFMEELList() {
-      return hLFNHDFMEEL_;
-    }
-    /**
-     * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-     * @return The count of hLFNHDFMEEL.
-     */
-    public int getHLFNHDFMEELCount() {
-      return hLFNHDFMEEL_.size();
-    }
-    /**
-     * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-     * @param index The index of the element to return.
-     * @return The hLFNHDFMEEL at the given index.
-     */
-    public int getHLFNHDFMEEL(int index) {
-      return hLFNHDFMEEL_.getInt(index);
-    }
-    private int hLFNHDFMEELMemoizedSerializedSize = -1;
-
-    public static final int MDEMNAHABEN_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mDEMNAHABEN_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-     * @return A list containing the mDEMNAHABEN.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getMDEMNAHABENList() {
-      return mDEMNAHABEN_;
-    }
-    /**
-     * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-     * @return The count of mDEMNAHABEN.
-     */
-    public int getMDEMNAHABENCount() {
-      return mDEMNAHABEN_.size();
-    }
-    /**
-     * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The mDEMNAHABEN at the given index.
-     */
-    public int getMDEMNAHABEN(int index) {
-      return mDEMNAHABEN_.getInt(index);
-    }
-    private int mDEMNAHABENMemoizedSerializedSize = -1;
-
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -289,22 +289,22 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       if (isOpen_ != false) {
         output.writeBool(2, isOpen_);
       }
+      if (getAJDEOIMAFMLList().size() > 0) {
+        output.writeUInt32NoTag(26);
+        output.writeUInt32NoTag(aJDEOIMAFMLMemoizedSerializedSize);
+      }
+      for (int i = 0; i < aJDEOIMAFML_.size(); i++) {
+        output.writeUInt32NoTag(aJDEOIMAFML_.getInt(i));
+      }
+      if (getPJPJHBCFACNList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(pJPJHBCFACNMemoizedSerializedSize);
+      }
+      for (int i = 0; i < pJPJHBCFACN_.size(); i++) {
+        output.writeUInt32NoTag(pJPJHBCFACN_.getInt(i));
+      }
       for (int i = 0; i < levelList_.size(); i++) {
         output.writeMessage(5, levelList_.get(i));
-      }
-      if (getHLFNHDFMEELList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(hLFNHDFMEELMemoizedSerializedSize);
-      }
-      for (int i = 0; i < hLFNHDFMEEL_.size(); i++) {
-        output.writeUInt32NoTag(hLFNHDFMEEL_.getInt(i));
-      }
-      if (getMDEMNAHABENList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(mDEMNAHABENMemoizedSerializedSize);
-      }
-      for (int i = 0; i < mDEMNAHABEN_.size(); i++) {
-        output.writeUInt32NoTag(mDEMNAHABEN_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -318,6 +318,34 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isOpen_);
       }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < aJDEOIMAFML_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(aJDEOIMAFML_.getInt(i));
+        }
+        size += dataSize;
+        if (!getAJDEOIMAFMLList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        aJDEOIMAFMLMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < pJPJHBCFACN_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(pJPJHBCFACN_.getInt(i));
+        }
+        size += dataSize;
+        if (!getPJPJHBCFACNList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        pJPJHBCFACNMemoizedSerializedSize = dataSize;
+      }
 
           {
             final int count = levelList_.size();
@@ -327,34 +355,6 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
             }
             size += 1 * count;
           }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < hLFNHDFMEEL_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(hLFNHDFMEEL_.getInt(i));
-        }
-        size += dataSize;
-        if (!getHLFNHDFMEELList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        hLFNHDFMEELMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < mDEMNAHABEN_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mDEMNAHABEN_.getInt(i));
-        }
-        size += dataSize;
-        if (!getMDEMNAHABENList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        mDEMNAHABENMemoizedSerializedSize = dataSize;
-      }
       return size;
     }
     @java.lang.Override
@@ -379,16 +379,16 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData other = (emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData) obj;
 
-      if (!getLevelListList()
-          .equals(other.getLevelListList())) return false;
-      if (!getHLFNHDFMEELList()
-          .equals(other.getHLFNHDFMEELList())) return false;
-      if (!getMDEMNAHABENList()
-          .equals(other.getMDEMNAHABENList())) return false;
-      if (getIsOpen()
-          != other.getIsOpen()) return false;
       if (getStageId()
           != other.getStageId()) return false;
+      if (getIsOpen()
+          != other.getIsOpen()) return false;
+      if (!getAJDEOIMAFMLList()
+          .equals(other.getAJDEOIMAFMLList())) return false;
+      if (!getPJPJHBCFACNList()
+          .equals(other.getPJPJHBCFACNList())) return false;
+      if (!getLevelListList()
+          .equals(other.getLevelListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -400,23 +400,23 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getStageId();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
+      if (getAJDEOIMAFMLCount() > 0) {
+        hash = (37 * hash) + AJDEOIMAFML_FIELD_NUMBER;
+        hash = (53 * hash) + getAJDEOIMAFMLList().hashCode();
+      }
+      if (getPJPJHBCFACNCount() > 0) {
+        hash = (37 * hash) + PJPJHBCFACN_FIELD_NUMBER;
+        hash = (53 * hash) + getPJPJHBCFACNList().hashCode();
+      }
       if (getLevelListCount() > 0) {
         hash = (37 * hash) + LEVEL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getLevelListList().hashCode();
       }
-      if (getHLFNHDFMEELCount() > 0) {
-        hash = (37 * hash) + HLFNHDFMEEL_FIELD_NUMBER;
-        hash = (53 * hash) + getHLFNHDFMEELList().hashCode();
-      }
-      if (getMDEMNAHABENCount() > 0) {
-        hash = (37 * hash) + MDEMNAHABEN_FIELD_NUMBER;
-        hash = (53 * hash) + getMDEMNAHABENList().hashCode();
-      }
-      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsOpen());
-      hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getStageId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -548,17 +548,17 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        stageId_ = 0;
+        isOpen_ = false;
+        aJDEOIMAFML_ = emptyIntList();
+        pJPJHBCFACN_ = emptyIntList();
         if (levelListBuilder_ == null) {
           levelList_ = java.util.Collections.emptyList();
         } else {
           levelList_ = null;
           levelListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        hLFNHDFMEEL_ = emptyIntList();
-        mDEMNAHABEN_ = emptyIntList();
-        isOpen_ = false;
-        stageId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000010);
         return this;
       }
 
@@ -593,9 +593,9 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData result) {
         if (levelListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000010) != 0)) {
             levelList_ = java.util.Collections.unmodifiableList(levelList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000010);
           }
           result.levelList_ = levelList_;
         } else {
@@ -605,19 +605,19 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
 
       private void buildPartial0(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.stageId_ = stageId_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          hLFNHDFMEEL_.makeImmutable();
-          result.hLFNHDFMEEL_ = hLFNHDFMEEL_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          mDEMNAHABEN_.makeImmutable();
-          result.mDEMNAHABEN_ = mDEMNAHABEN_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isOpen_ = isOpen_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.stageId_ = stageId_;
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          aJDEOIMAFML_.makeImmutable();
+          result.aJDEOIMAFML_ = aJDEOIMAFML_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          pJPJHBCFACN_.makeImmutable();
+          result.pJPJHBCFACN_ = pJPJHBCFACN_;
         }
       }
 
@@ -633,11 +633,39 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData other) {
         if (other == emu.grasscutter.net.proto.PotionStageDataOuterClass.PotionStageData.getDefaultInstance()) return this;
+        if (other.getStageId() != 0) {
+          setStageId(other.getStageId());
+        }
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
+        }
+        if (!other.aJDEOIMAFML_.isEmpty()) {
+          if (aJDEOIMAFML_.isEmpty()) {
+            aJDEOIMAFML_ = other.aJDEOIMAFML_;
+            aJDEOIMAFML_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureAJDEOIMAFMLIsMutable();
+            aJDEOIMAFML_.addAll(other.aJDEOIMAFML_);
+          }
+          onChanged();
+        }
+        if (!other.pJPJHBCFACN_.isEmpty()) {
+          if (pJPJHBCFACN_.isEmpty()) {
+            pJPJHBCFACN_ = other.pJPJHBCFACN_;
+            pJPJHBCFACN_.makeImmutable();
+            bitField0_ |= 0x00000008;
+          } else {
+            ensurePJPJHBCFACNIsMutable();
+            pJPJHBCFACN_.addAll(other.pJPJHBCFACN_);
+          }
+          onChanged();
+        }
         if (levelListBuilder_ == null) {
           if (!other.levelList_.isEmpty()) {
             if (levelList_.isEmpty()) {
               levelList_ = other.levelList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000010);
             } else {
               ensureLevelListIsMutable();
               levelList_.addAll(other.levelList_);
@@ -650,7 +678,7 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
               levelListBuilder_.dispose();
               levelListBuilder_ = null;
               levelList_ = other.levelList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000010);
               levelListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetLevelListFieldBuilder() : null;
@@ -658,34 +686,6 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
               levelListBuilder_.addAllMessages(other.levelList_);
             }
           }
-        }
-        if (!other.hLFNHDFMEEL_.isEmpty()) {
-          if (hLFNHDFMEEL_.isEmpty()) {
-            hLFNHDFMEEL_ = other.hLFNHDFMEEL_;
-            hLFNHDFMEEL_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureHLFNHDFMEELIsMutable();
-            hLFNHDFMEEL_.addAll(other.hLFNHDFMEEL_);
-          }
-          onChanged();
-        }
-        if (!other.mDEMNAHABEN_.isEmpty()) {
-          if (mDEMNAHABEN_.isEmpty()) {
-            mDEMNAHABEN_ = other.mDEMNAHABEN_;
-            mDEMNAHABEN_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureMDEMNAHABENIsMutable();
-            mDEMNAHABEN_.addAll(other.mDEMNAHABEN_);
-          }
-          onChanged();
-        }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
-        }
-        if (other.getStageId() != 0) {
-          setStageId(other.getStageId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -713,14 +713,46 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 24: {
+                int v = input.readUInt32();
+                ensureAJDEOIMAFMLIsMutable();
+                aJDEOIMAFML_.addInt(v);
+                break;
+              } // case 24
+              case 26: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureAJDEOIMAFMLIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  aJDEOIMAFML_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 26
+              case 32: {
+                int v = input.readUInt32();
+                ensurePJPJHBCFACNIsMutable();
+                pJPJHBCFACN_.addInt(v);
+                break;
+              } // case 32
+              case 34: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensurePJPJHBCFACNIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  pJPJHBCFACN_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 34
               case 42: {
                 emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData m =
                     input.readMessage(
@@ -734,38 +766,6 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
                 }
                 break;
               } // case 42
-              case 160000: {
-                int v = input.readUInt32();
-                ensureHLFNHDFMEELIsMutable();
-                hLFNHDFMEEL_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureHLFNHDFMEELIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  hLFNHDFMEEL_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureMDEMNAHABENIsMutable();
-                mDEMNAHABEN_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureMDEMNAHABENIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  mDEMNAHABEN_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -783,12 +783,244 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList aJDEOIMAFML_ = emptyIntList();
+      private void ensureAJDEOIMAFMLIsMutable() {
+        if (!aJDEOIMAFML_.isModifiable()) {
+          aJDEOIMAFML_ = makeMutableCopy(aJDEOIMAFML_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+       * @return A list containing the aJDEOIMAFML.
+       */
+      public java.util.List<java.lang.Integer>
+          getAJDEOIMAFMLList() {
+        aJDEOIMAFML_.makeImmutable();
+        return aJDEOIMAFML_;
+      }
+      /**
+       * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+       * @return The count of aJDEOIMAFML.
+       */
+      public int getAJDEOIMAFMLCount() {
+        return aJDEOIMAFML_.size();
+      }
+      /**
+       * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+       * @param index The index of the element to return.
+       * @return The aJDEOIMAFML at the given index.
+       */
+      public int getAJDEOIMAFML(int index) {
+        return aJDEOIMAFML_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The aJDEOIMAFML to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAJDEOIMAFML(
+          int index, int value) {
+
+        ensureAJDEOIMAFMLIsMutable();
+        aJDEOIMAFML_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+       * @param value The aJDEOIMAFML to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAJDEOIMAFML(int value) {
+
+        ensureAJDEOIMAFMLIsMutable();
+        aJDEOIMAFML_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+       * @param values The aJDEOIMAFML to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllAJDEOIMAFML(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureAJDEOIMAFMLIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, aJDEOIMAFML_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 AJDEOIMAFML = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAJDEOIMAFML() {
+        aJDEOIMAFML_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList pJPJHBCFACN_ = emptyIntList();
+      private void ensurePJPJHBCFACNIsMutable() {
+        if (!pJPJHBCFACN_.isModifiable()) {
+          pJPJHBCFACN_ = makeMutableCopy(pJPJHBCFACN_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+       * @return A list containing the pJPJHBCFACN.
+       */
+      public java.util.List<java.lang.Integer>
+          getPJPJHBCFACNList() {
+        pJPJHBCFACN_.makeImmutable();
+        return pJPJHBCFACN_;
+      }
+      /**
+       * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+       * @return The count of pJPJHBCFACN.
+       */
+      public int getPJPJHBCFACNCount() {
+        return pJPJHBCFACN_.size();
+      }
+      /**
+       * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+       * @param index The index of the element to return.
+       * @return The pJPJHBCFACN at the given index.
+       */
+      public int getPJPJHBCFACN(int index) {
+        return pJPJHBCFACN_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+       * @param index The index to set the value at.
+       * @param value The pJPJHBCFACN to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPJPJHBCFACN(
+          int index, int value) {
+
+        ensurePJPJHBCFACNIsMutable();
+        pJPJHBCFACN_.setInt(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+       * @param value The pJPJHBCFACN to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPJPJHBCFACN(int value) {
+
+        ensurePJPJHBCFACNIsMutable();
+        pJPJHBCFACN_.addInt(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+       * @param values The pJPJHBCFACN to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPJPJHBCFACN(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensurePJPJHBCFACNIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, pJPJHBCFACN_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PJPJHBCFACN = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPJPJHBCFACN() {
+        pJPJHBCFACN_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData> levelList_ =
         java.util.Collections.emptyList();
       private void ensureLevelListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000010) != 0)) {
           levelList_ = new java.util.ArrayList<emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData>(levelList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000010;
          }
       }
 
@@ -932,7 +1164,7 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
       public Builder clearLevelList() {
         if (levelListBuilder_ == null) {
           levelList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000010);
           onChanged();
         } else {
           levelListBuilder_.clear();
@@ -1009,244 +1241,12 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
           levelListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData, emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelData.Builder, emu.grasscutter.net.proto.PotionLevelDataOuterClass.PotionLevelDataOrBuilder>(
                   levelList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000010) != 0),
                   getParentForChildren(),
                   isClean());
           levelList_ = null;
         }
         return levelListBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList hLFNHDFMEEL_ = emptyIntList();
-      private void ensureHLFNHDFMEELIsMutable() {
-        if (!hLFNHDFMEEL_.isModifiable()) {
-          hLFNHDFMEEL_ = makeMutableCopy(hLFNHDFMEEL_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-       * @return A list containing the hLFNHDFMEEL.
-       */
-      public java.util.List<java.lang.Integer>
-          getHLFNHDFMEELList() {
-        hLFNHDFMEEL_.makeImmutable();
-        return hLFNHDFMEEL_;
-      }
-      /**
-       * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-       * @return The count of hLFNHDFMEEL.
-       */
-      public int getHLFNHDFMEELCount() {
-        return hLFNHDFMEEL_.size();
-      }
-      /**
-       * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-       * @param index The index of the element to return.
-       * @return The hLFNHDFMEEL at the given index.
-       */
-      public int getHLFNHDFMEEL(int index) {
-        return hLFNHDFMEEL_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-       * @param index The index to set the value at.
-       * @param value The hLFNHDFMEEL to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHLFNHDFMEEL(
-          int index, int value) {
-
-        ensureHLFNHDFMEELIsMutable();
-        hLFNHDFMEEL_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-       * @param value The hLFNHDFMEEL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addHLFNHDFMEEL(int value) {
-
-        ensureHLFNHDFMEELIsMutable();
-        hLFNHDFMEEL_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-       * @param values The hLFNHDFMEEL to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllHLFNHDFMEEL(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureHLFNHDFMEELIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, hLFNHDFMEEL_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HLFNHDFMEEL = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHLFNHDFMEEL() {
-        hLFNHDFMEEL_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList mDEMNAHABEN_ = emptyIntList();
-      private void ensureMDEMNAHABENIsMutable() {
-        if (!mDEMNAHABEN_.isModifiable()) {
-          mDEMNAHABEN_ = makeMutableCopy(mDEMNAHABEN_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-       * @return A list containing the mDEMNAHABEN.
-       */
-      public java.util.List<java.lang.Integer>
-          getMDEMNAHABENList() {
-        mDEMNAHABEN_.makeImmutable();
-        return mDEMNAHABEN_;
-      }
-      /**
-       * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-       * @return The count of mDEMNAHABEN.
-       */
-      public int getMDEMNAHABENCount() {
-        return mDEMNAHABEN_.size();
-      }
-      /**
-       * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The mDEMNAHABEN at the given index.
-       */
-      public int getMDEMNAHABEN(int index) {
-        return mDEMNAHABEN_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The mDEMNAHABEN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMDEMNAHABEN(
-          int index, int value) {
-
-        ensureMDEMNAHABENIsMutable();
-        mDEMNAHABEN_.setInt(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-       * @param value The mDEMNAHABEN to add.
-       * @return This builder for chaining.
-       */
-      public Builder addMDEMNAHABEN(int value) {
-
-        ensureMDEMNAHABENIsMutable();
-        mDEMNAHABEN_.addInt(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-       * @param values The mDEMNAHABEN to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllMDEMNAHABEN(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMDEMNAHABENIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mDEMNAHABEN_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 MDEMNAHABEN = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMDEMNAHABEN() {
-        mDEMNAHABEN_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        stageId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:PotionStageData)
@@ -1315,11 +1315,11 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025PotionStageData.proto\032\025PotionLevelData" +
-      ".proto\"\210\001\n\017PotionStageData\022$\n\nlevel_list" +
-      "\030\005 \003(\0132\020.PotionLevelData\022\025\n\013HLFNHDFMEEL\030" +
-      "\240\234\001 \003(\r\022\025\n\013MDEMNAHABEN\030\241\234\001 \003(\r\022\017\n\007is_ope" +
-      "n\030\002 \001(\010\022\020\n\010stage_id\030\001 \001(\rB\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      ".proto\"\204\001\n\017PotionStageData\022\020\n\010stage_id\030\001" +
+      " \001(\r\022\017\n\007is_open\030\002 \001(\010\022\023\n\013AJDEOIMAFML\030\003 \003" +
+      "(\r\022\023\n\013PJPJHBCFACN\030\004 \003(\r\022$\n\nlevel_list\030\005 " +
+      "\003(\0132\020.PotionLevelDataB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1331,7 +1331,7 @@ public final class PotionStageDataOuterClass extends com.google.protobuf.Generat
     internal_static_PotionStageData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PotionStageData_descriptor,
-        new java.lang.String[] { "LevelList", "HLFNHDFMEEL", "MDEMNAHABEN", "IsOpen", "StageId", });
+        new java.lang.String[] { "StageId", "IsOpen", "AJDEOIMAFML", "PJPJHBCFACN", "LevelList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.PotionLevelDataOuterClass.getDescriptor();
   }

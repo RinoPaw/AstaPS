@@ -31,24 +31,24 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+     * <code>repeated uint32 gadget_entity_id_list = 4;</code>
      * @return A list containing the gadgetEntityIdList.
      */
     java.util.List<java.lang.Integer> getGadgetEntityIdListList();
     /**
-     * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+     * <code>repeated uint32 gadget_entity_id_list = 4;</code>
      * @return The count of gadgetEntityIdList.
      */
     int getGadgetEntityIdListCount();
     /**
-     * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+     * <code>repeated uint32 gadget_entity_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The gadgetEntityIdList at the given index.
      */
     int getGadgetEntityIdList(int index);
 
     /**
-     * <code>uint32 gadget_id = 3;</code>
+     * <code>uint32 gadget_id = 6;</code>
      * @return The gadgetId.
      */
     int getGadgetId();
@@ -96,12 +96,12 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData.class, emu.grasscutter.net.proto.WidgetGadgetDataOuterClass.WidgetGadgetData.Builder.class);
     }
 
-    public static final int GADGET_ENTITY_ID_LIST_FIELD_NUMBER = 9;
+    public static final int GADGET_ENTITY_ID_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList gadgetEntityIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+     * <code>repeated uint32 gadget_entity_id_list = 4;</code>
      * @return A list containing the gadgetEntityIdList.
      */
     @java.lang.Override
@@ -110,14 +110,14 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
       return gadgetEntityIdList_;
     }
     /**
-     * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+     * <code>repeated uint32 gadget_entity_id_list = 4;</code>
      * @return The count of gadgetEntityIdList.
      */
     public int getGadgetEntityIdListCount() {
       return gadgetEntityIdList_.size();
     }
     /**
-     * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+     * <code>repeated uint32 gadget_entity_id_list = 4;</code>
      * @param index The index of the element to return.
      * @return The gadgetEntityIdList at the given index.
      */
@@ -126,10 +126,10 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
     }
     private int gadgetEntityIdListMemoizedSerializedSize = -1;
 
-    public static final int GADGET_ID_FIELD_NUMBER = 3;
+    public static final int GADGET_ID_FIELD_NUMBER = 6;
     private int gadgetId_ = 0;
     /**
-     * <code>uint32 gadget_id = 3;</code>
+     * <code>uint32 gadget_id = 6;</code>
      * @return The gadgetId.
      */
     @java.lang.Override
@@ -152,24 +152,20 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (gadgetId_ != 0) {
-        output.writeUInt32(3, gadgetId_);
-      }
       if (getGadgetEntityIdListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(34);
         output.writeUInt32NoTag(gadgetEntityIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < gadgetEntityIdList_.size(); i++) {
         output.writeUInt32NoTag(gadgetEntityIdList_.getInt(i));
       }
+      if (gadgetId_ != 0) {
+        output.writeUInt32(6, gadgetId_);
+      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (gadgetId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(3, gadgetId_);
-      }
       {
         int dataSize = 0;
         for (int i = 0; i < gadgetEntityIdList_.size(); i++) {
@@ -183,6 +179,10 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
               .computeInt32SizeNoTag(dataSize);
         }
         gadgetEntityIdListMemoizedSerializedSize = dataSize;
+      }
+      if (gadgetId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, gadgetId_);
       }
       return size;
     }
@@ -454,18 +454,13 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 24: {
-                gadgetId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 24
-              case 72: {
+              case 32: {
                 int v = input.readUInt32();
                 ensureGadgetEntityIdListIsMutable();
                 gadgetEntityIdList_.addInt(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureGadgetEntityIdListIsMutable();
@@ -474,7 +469,12 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
+              } // case 34
+              case 48: {
+                gadgetId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+       * <code>repeated uint32 gadget_entity_id_list = 4;</code>
        * @return A list containing the gadgetEntityIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +509,14 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
         return gadgetEntityIdList_;
       }
       /**
-       * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+       * <code>repeated uint32 gadget_entity_id_list = 4;</code>
        * @return The count of gadgetEntityIdList.
        */
       public int getGadgetEntityIdListCount() {
         return gadgetEntityIdList_.size();
       }
       /**
-       * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+       * <code>repeated uint32 gadget_entity_id_list = 4;</code>
        * @param index The index of the element to return.
        * @return The gadgetEntityIdList at the given index.
        */
@@ -524,7 +524,7 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
         return gadgetEntityIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+       * <code>repeated uint32 gadget_entity_id_list = 4;</code>
        * @param index The index to set the value at.
        * @param value The gadgetEntityIdList to set.
        * @return This builder for chaining.
@@ -539,7 +539,7 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+       * <code>repeated uint32 gadget_entity_id_list = 4;</code>
        * @param value The gadgetEntityIdList to add.
        * @return This builder for chaining.
        */
@@ -552,7 +552,7 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+       * <code>repeated uint32 gadget_entity_id_list = 4;</code>
        * @param values The gadgetEntityIdList to add.
        * @return This builder for chaining.
        */
@@ -566,7 +566,7 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated uint32 gadget_entity_id_list = 9;</code>
+       * <code>repeated uint32 gadget_entity_id_list = 4;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetEntityIdList() {
@@ -578,7 +578,7 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
 
       private int gadgetId_ ;
       /**
-       * <code>uint32 gadget_id = 3;</code>
+       * <code>uint32 gadget_id = 6;</code>
        * @return The gadgetId.
        */
       @java.lang.Override
@@ -586,7 +586,7 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
         return gadgetId_;
       }
       /**
-       * <code>uint32 gadget_id = 3;</code>
+       * <code>uint32 gadget_id = 6;</code>
        * @param value The gadgetId to set.
        * @return This builder for chaining.
        */
@@ -598,7 +598,7 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>uint32 gadget_id = 3;</code>
+       * <code>uint32 gadget_id = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearGadgetId() {
@@ -674,8 +674,8 @@ public final class WidgetGadgetDataOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026WidgetGadgetData.proto\"D\n\020WidgetGadget" +
-      "Data\022\035\n\025gadget_entity_id_list\030\t \003(\r\022\021\n\tg" +
-      "adget_id\030\003 \001(\rB\033\n\031emu.grasscutter.net.pr" +
+      "Data\022\035\n\025gadget_entity_id_list\030\004 \003(\r\022\021\n\tg" +
+      "adget_id\030\006 \001(\rB\033\n\031emu.grasscutter.net.pr" +
       "otob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

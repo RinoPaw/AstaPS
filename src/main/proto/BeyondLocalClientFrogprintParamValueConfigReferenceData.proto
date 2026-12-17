@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondReferenceCategory.proto";
+
+message BeyondLocalClientFrogprintParamValueConfigReferenceData {
+  BeyondReferenceCategory category = 1;
+  uint32 prefab_id = 2;
+}

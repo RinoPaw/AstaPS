@@ -31,15 +31,15 @@ public final class BeyondParamValueEnum extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.JEOKDCIGCFP value = 1;</code>
+     * <code>.BeyondEnumType value = 1;</code>
      * @return The enum numeric value on the wire for value.
      */
     int getValueValue();
     /**
-     * <code>.JEOKDCIGCFP value = 1;</code>
+     * <code>.BeyondEnumType value = 1;</code>
      * @return The value.
      */
-    emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getValue();
+    emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType getValue();
   }
   /**
    * Protobuf type {@code _BeyondParamValueEnum}
@@ -87,19 +87,19 @@ public final class BeyondParamValueEnum extends com.google.protobuf.GeneratedFil
     public static final int VALUE_FIELD_NUMBER = 1;
     private int value_ = 0;
     /**
-     * <code>.JEOKDCIGCFP value = 1;</code>
+     * <code>.BeyondEnumType value = 1;</code>
      * @return The enum numeric value on the wire for value.
      */
     @java.lang.Override public int getValueValue() {
       return value_;
     }
     /**
-     * <code>.JEOKDCIGCFP value = 1;</code>
+     * <code>.BeyondEnumType value = 1;</code>
      * @return The value.
      */
-    @java.lang.Override public emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getValue() {
-      emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP result = emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.forNumber(value_);
-      return result == null ? emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.UNRECOGNIZED : result;
+    @java.lang.Override public emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType getValue() {
+      emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType result = emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.forNumber(value_);
+      return result == null ? emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -116,14 +116,14 @@ public final class BeyondParamValueEnum extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (value_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
+      if (value_ != emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.BeyondEnumType_BEYOND_ENUM_NONE.getNumber()) {
         output.writeEnum(1, value_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (value_ != emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.JEOKDCIGCFP_BEYOND_ENUM_NONE.getNumber()) {
+      if (value_ != emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.BeyondEnumType_BEYOND_ENUM_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
           .computeEnumSize(1, value_);
       }
@@ -398,14 +398,14 @@ public final class BeyondParamValueEnum extends com.google.protobuf.GeneratedFil
 
       private int value_ = 0;
       /**
-       * <code>.JEOKDCIGCFP value = 1;</code>
+       * <code>.BeyondEnumType value = 1;</code>
        * @return The enum numeric value on the wire for value.
        */
       @java.lang.Override public int getValueValue() {
         return value_;
       }
       /**
-       * <code>.JEOKDCIGCFP value = 1;</code>
+       * <code>.BeyondEnumType value = 1;</code>
        * @param value The enum numeric value on the wire for value to set.
        * @return This builder for chaining.
        */
@@ -416,21 +416,21 @@ public final class BeyondParamValueEnum extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.JEOKDCIGCFP value = 1;</code>
+       * <code>.BeyondEnumType value = 1;</code>
        * @return The value.
        */
       @java.lang.Override
-      public emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP getValue() {
-        emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP result = emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.forNumber(value_);
-        return result == null ? emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP.UNRECOGNIZED : result;
+      public emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType getValue() {
+        emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType result = emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.forNumber(value_);
+        return result == null ? emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType.UNRECOGNIZED : result;
       }
       /**
-       * <code>.JEOKDCIGCFP value = 1;</code>
+       * <code>.BeyondEnumType value = 1;</code>
        * @param value The value to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder setValue(emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.JEOKDCIGCFP value) {
+      public Builder setValue(emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.BeyondEnumType value) {
         java.util.Objects.requireNonNull(value);
         bitField0_ |= 0x00000001;
         value_ = value.getNumber();
@@ -438,7 +438,7 @@ public final class BeyondParamValueEnum extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>.JEOKDCIGCFP value = 1;</code>
+       * <code>.BeyondEnumType value = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearValue() {
@@ -513,15 +513,15 @@ public final class BeyondParamValueEnum extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_BeyondParamValueEnum.proto\032\021JEOKDCIGC" +
-      "FP.proto\"4\n\025_BeyondParamValueEnum\022\033\n\005val" +
-      "ue\030\001 \001(\0162\014.JEOKDCIGCFPB\033\n\031emu.grasscutte" +
-      "r.net.protob\006proto3"
+      "\n\033_BeyondParamValueEnum.proto\032\024BeyondEnu" +
+      "mType.proto\"7\n\025_BeyondParamValueEnum\022\036\n\005" +
+      "value\030\001 \001(\0162\017.BeyondEnumTypeB\033\n\031emu.gras" +
+      "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.getDescriptor(),
         });
     internal_static__BeyondParamValueEnum_descriptor =
       getDescriptor().getMessageType(0);
@@ -530,7 +530,7 @@ public final class BeyondParamValueEnum extends com.google.protobuf.GeneratedFil
         internal_static__BeyondParamValueEnum_descriptor,
         new java.lang.String[] { "Value", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.JEOKDCIGCFPOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.BeyondEnumTypeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

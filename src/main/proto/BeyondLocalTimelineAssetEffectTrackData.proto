@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+import "BeyondLocalConfigReferenceData.proto";
+
+message BeyondLocalTimelineAssetEffectTrackData {
+  repeated BeyondEnumType IJKPKIKOHDM = 1;
+  uint32 filter_type = 2;
+  BeyondLocalConfigReferenceData filter = 3;
+  bool is_loop = 4;
+  uint32 n_loops = 5;
+  float loop_start_time_ms = 6;
+  float loop_period_ms = 7;
+  bool is_infinity_loop = 8;
+  string name = 501;
+  bool is_active = 502;
+  bool is_collapsed = 503;
+}

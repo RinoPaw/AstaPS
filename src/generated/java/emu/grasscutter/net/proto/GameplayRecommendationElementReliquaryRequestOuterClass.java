@@ -31,13 +31,13 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 element_type = 7;</code>
+     * <code>uint32 element_type = 3;</code>
      * @return The elementType.
      */
     int getElementType();
 
     /**
-     * <code>uint32 equip_type = 12;</code>
+     * <code>uint32 equip_type = 6;</code>
      * @return The equipType.
      */
     int getEquipType();
@@ -84,10 +84,10 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
               emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.class, emu.grasscutter.net.proto.GameplayRecommendationElementReliquaryRequestOuterClass.GameplayRecommendationElementReliquaryRequest.Builder.class);
     }
 
-    public static final int ELEMENT_TYPE_FIELD_NUMBER = 7;
+    public static final int ELEMENT_TYPE_FIELD_NUMBER = 3;
     private int elementType_ = 0;
     /**
-     * <code>uint32 element_type = 7;</code>
+     * <code>uint32 element_type = 3;</code>
      * @return The elementType.
      */
     @java.lang.Override
@@ -95,10 +95,10 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
       return elementType_;
     }
 
-    public static final int EQUIP_TYPE_FIELD_NUMBER = 12;
+    public static final int EQUIP_TYPE_FIELD_NUMBER = 6;
     private int equipType_ = 0;
     /**
-     * <code>uint32 equip_type = 12;</code>
+     * <code>uint32 equip_type = 6;</code>
      * @return The equipType.
      */
     @java.lang.Override
@@ -121,10 +121,10 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (elementType_ != 0) {
-        output.writeUInt32(7, elementType_);
+        output.writeUInt32(3, elementType_);
       }
       if (equipType_ != 0) {
-        output.writeUInt32(12, equipType_);
+        output.writeUInt32(6, equipType_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +132,11 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
       int size = 0;
       if (elementType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, elementType_);
+          .computeUInt32Size(3, elementType_);
       }
       if (equipType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, equipType_);
+          .computeUInt32Size(6, equipType_);
       }
       return size;
     }
@@ -397,16 +397,16 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
               case 0:
                 done = true;
                 break;
-              case 56: {
+              case 24: {
                 elementType_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
-              case 96: {
+              } // case 24
+              case 48: {
                 equipType_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +426,7 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
 
       private int elementType_ ;
       /**
-       * <code>uint32 element_type = 7;</code>
+       * <code>uint32 element_type = 3;</code>
        * @return The elementType.
        */
       @java.lang.Override
@@ -434,7 +434,7 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
         return elementType_;
       }
       /**
-       * <code>uint32 element_type = 7;</code>
+       * <code>uint32 element_type = 3;</code>
        * @param value The elementType to set.
        * @return This builder for chaining.
        */
@@ -446,7 +446,7 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
         return this;
       }
       /**
-       * <code>uint32 element_type = 7;</code>
+       * <code>uint32 element_type = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearElementType() {
@@ -458,7 +458,7 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
 
       private int equipType_ ;
       /**
-       * <code>uint32 equip_type = 12;</code>
+       * <code>uint32 equip_type = 6;</code>
        * @return The equipType.
        */
       @java.lang.Override
@@ -466,7 +466,7 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
         return equipType_;
       }
       /**
-       * <code>uint32 equip_type = 12;</code>
+       * <code>uint32 equip_type = 6;</code>
        * @param value The equipType to set.
        * @return This builder for chaining.
        */
@@ -478,7 +478,7 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
         return this;
       }
       /**
-       * <code>uint32 equip_type = 12;</code>
+       * <code>uint32 equip_type = 6;</code>
        * @return This builder for chaining.
        */
       public Builder clearEquipType() {
@@ -555,8 +555,8 @@ public final class GameplayRecommendationElementReliquaryRequestOuterClass exten
     java.lang.String[] descriptorData = {
       "\n3GameplayRecommendationElementReliquary" +
       "Request.proto\"Y\n-GameplayRecommendationE" +
-      "lementReliquaryRequest\022\024\n\014element_type\030\007" +
-      " \001(\r\022\022\n\nequip_type\030\014 \001(\rB\033\n\031emu.grasscut" +
+      "lementReliquaryRequest\022\024\n\014element_type\030\003" +
+      " \001(\r\022\022\n\nequip_type\030\006 \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

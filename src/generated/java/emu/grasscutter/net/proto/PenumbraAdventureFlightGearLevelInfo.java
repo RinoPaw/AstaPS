@@ -31,6 +31,12 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
+     */
+    int getLevelId();
+
+    /**
      * <code>uint32 max_score = 2;</code>
      * @return The maxScore.
      */
@@ -47,12 +53,6 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
      * @return The isOpen.
      */
     boolean getIsOpen();
-
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
   }
   /**
    * Protobuf type {@code _PenumbraAdventureFlightGearLevelInfo}
@@ -96,6 +96,17 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
               emu.grasscutter.net.proto.PenumbraAdventureFlightGearLevelInfo._PenumbraAdventureFlightGearLevelInfo.class, emu.grasscutter.net.proto.PenumbraAdventureFlightGearLevelInfo._PenumbraAdventureFlightGearLevelInfo.Builder.class);
     }
 
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
+    }
+
     public static final int MAX_SCORE_FIELD_NUMBER = 2;
     private int maxScore_ = 0;
     /**
@@ -127,17 +138,6 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
     @java.lang.Override
     public boolean getIsOpen() {
       return isOpen_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       }
       emu.grasscutter.net.proto.PenumbraAdventureFlightGearLevelInfo._PenumbraAdventureFlightGearLevelInfo other = (emu.grasscutter.net.proto.PenumbraAdventureFlightGearLevelInfo._PenumbraAdventureFlightGearLevelInfo) obj;
 
+      if (getLevelId()
+          != other.getLevelId()) return false;
       if (getMaxScore()
           != other.getMaxScore()) return false;
       if (getIsFinish()
           != other.getIsFinish()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
-      if (getLevelId()
-          != other.getLevelId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,6 +229,8 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getMaxScore();
       hash = (37 * hash) + IS_FINISH_FIELD_NUMBER;
@@ -237,8 +239,6 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -370,10 +370,10 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        levelId_ = 0;
         maxScore_ = 0;
         isFinish_ = false;
         isOpen_ = false;
-        levelId_ = 0;
         return this;
       }
 
@@ -408,16 +408,16 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.PenumbraAdventureFlightGearLevelInfo._PenumbraAdventureFlightGearLevelInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.maxScore_ = maxScore_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isFinish_ = isFinish_;
+          result.maxScore_ = maxScore_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isOpen_ = isOpen_;
+          result.isFinish_ = isFinish_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.levelId_ = levelId_;
+          result.isOpen_ = isOpen_;
         }
       }
 
@@ -433,6 +433,9 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PenumbraAdventureFlightGearLevelInfo._PenumbraAdventureFlightGearLevelInfo other) {
         if (other == emu.grasscutter.net.proto.PenumbraAdventureFlightGearLevelInfo._PenumbraAdventureFlightGearLevelInfo.getDefaultInstance()) return this;
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
+        }
         if (other.getMaxScore() != 0) {
           setMaxScore(other.getMaxScore());
         }
@@ -441,9 +444,6 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
-        }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -471,22 +471,22 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 isFinish_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -506,6 +506,38 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       }
       private int bitField0_;
 
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int maxScore_ ;
       /**
        * <code>uint32 max_score = 2;</code>
@@ -523,7 +555,7 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       public Builder setMaxScore(int value) {
 
         maxScore_ = value;
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -532,7 +564,7 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         maxScore_ = 0;
         onChanged();
         return this;
@@ -555,7 +587,7 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       public Builder setIsFinish(boolean value) {
 
         isFinish_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -564,7 +596,7 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearIsFinish() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         isFinish_ = false;
         onChanged();
         return this;
@@ -587,7 +619,7 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -596,40 +628,8 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isOpen_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        levelId_ = 0;
+        isOpen_ = false;
         onChanged();
         return this;
       }
@@ -701,8 +701,8 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n+_PenumbraAdventureFlightGearLevelInfo." +
       "proto\"p\n%_PenumbraAdventureFlightGearLev" +
-      "elInfo\022\021\n\tmax_score\030\002 \001(\r\022\021\n\tis_finish\030\003" +
-      " \001(\010\022\017\n\007is_open\030\004 \001(\010\022\020\n\010level_id\030\001 \001(\rB" +
+      "elInfo\022\020\n\010level_id\030\001 \001(\r\022\021\n\tmax_score\030\002 " +
+      "\001(\r\022\021\n\tis_finish\030\003 \001(\010\022\017\n\007is_open\030\004 \001(\010B" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -714,7 +714,7 @@ public final class PenumbraAdventureFlightGearLevelInfo extends com.google.proto
     internal_static__PenumbraAdventureFlightGearLevelInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__PenumbraAdventureFlightGearLevelInfo_descriptor,
-        new java.lang.String[] { "MaxScore", "IsFinish", "IsOpen", "LevelId", });
+        new java.lang.String[] { "LevelId", "MaxScore", "IsFinish", "IsOpen", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

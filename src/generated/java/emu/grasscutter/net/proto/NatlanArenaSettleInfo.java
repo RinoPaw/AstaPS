@@ -31,22 +31,22 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 difficulty = 13;</code>
+     * <code>uint32 BKFKNKHNJHH = 2;</code>
+     * @return The bKFKNKHNJHH.
+     */
+    int getBKFKNKHNJHH();
+
+    /**
+     * <code>uint32 ILKOGDNOEEO = 4;</code>
+     * @return The iLKOGDNOEEO.
+     */
+    int getILKOGDNOEEO();
+
+    /**
+     * <code>uint32 difficulty = 6;</code>
      * @return The difficulty.
      */
     int getDifficulty();
-
-    /**
-     * <code>uint32 level_id = 6;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
-
-    /**
-     * <code>uint32 EKLLGJEHJPA = 15;</code>
-     * @return The eKLLGJEHJPA.
-     */
-    int getEKLLGJEHJPA();
 
     /**
      * <code>bool is_new_record = 7;</code>
@@ -55,40 +55,40 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
     boolean getIsNewRecord();
 
     /**
-     * <code>bool DAGLJBFPHEK = 1;</code>
-     * @return The dAGLJBFPHEK.
+     * <code>uint32 KJJCCEDMBID = 8;</code>
+     * @return The kJJCCEDMBID.
      */
-    boolean getDAGLJBFPHEK();
+    int getKJJCCEDMBID();
 
     /**
-     * <code>bool LDMJHAPIDNA = 20002;</code>
-     * @return The lDMJHAPIDNA.
+     * <code>bool JFBPNOLFJGJ = 9;</code>
+     * @return The jFBPNOLFJGJ.
      */
-    boolean getLDMJHAPIDNA();
+    boolean getJFBPNOLFJGJ();
 
     /**
-     * <code>uint32 cost_time = 8;</code>
+     * <code>uint32 FFGEMOHIBFB = 12;</code>
+     * @return The fFGEMOHIBFB.
+     */
+    int getFFGEMOHIBFB();
+
+    /**
+     * <code>uint32 cost_time = 13;</code>
      * @return The costTime.
      */
     int getCostTime();
 
     /**
-     * <code>uint32 JGLPDDIMNAC = 20003;</code>
-     * @return The jGLPDDIMNAC.
+     * <code>bool IFPLPBLICEB = 14;</code>
+     * @return The iFPLPBLICEB.
      */
-    int getJGLPDDIMNAC();
+    boolean getIFPLPBLICEB();
 
     /**
-     * <code>uint32 MDFOCKGPHEN = 20004;</code>
-     * @return The mDFOCKGPHEN.
+     * <code>uint32 level_id = 15;</code>
+     * @return The levelId.
      */
-    int getMDFOCKGPHEN();
-
-    /**
-     * <code>uint32 BBHKPGDIDOP = 20005;</code>
-     * @return The bBHKPGDIDOP.
-     */
-    int getBBHKPGDIDOP();
+    int getLevelId();
   }
   /**
    * Protobuf type {@code _NatlanArenaSettleInfo}
@@ -132,37 +132,37 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.NatlanArenaSettleInfo._NatlanArenaSettleInfo.class, emu.grasscutter.net.proto.NatlanArenaSettleInfo._NatlanArenaSettleInfo.Builder.class);
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 13;
+    public static final int BKFKNKHNJHH_FIELD_NUMBER = 2;
+    private int bKFKNKHNJHH_ = 0;
+    /**
+     * <code>uint32 BKFKNKHNJHH = 2;</code>
+     * @return The bKFKNKHNJHH.
+     */
+    @java.lang.Override
+    public int getBKFKNKHNJHH() {
+      return bKFKNKHNJHH_;
+    }
+
+    public static final int ILKOGDNOEEO_FIELD_NUMBER = 4;
+    private int iLKOGDNOEEO_ = 0;
+    /**
+     * <code>uint32 ILKOGDNOEEO = 4;</code>
+     * @return The iLKOGDNOEEO.
+     */
+    @java.lang.Override
+    public int getILKOGDNOEEO() {
+      return iLKOGDNOEEO_;
+    }
+
+    public static final int DIFFICULTY_FIELD_NUMBER = 6;
     private int difficulty_ = 0;
     /**
-     * <code>uint32 difficulty = 13;</code>
+     * <code>uint32 difficulty = 6;</code>
      * @return The difficulty.
      */
     @java.lang.Override
     public int getDifficulty() {
       return difficulty_;
-    }
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 6;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 6;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
-    }
-
-    public static final int EKLLGJEHJPA_FIELD_NUMBER = 15;
-    private int eKLLGJEHJPA_ = 0;
-    /**
-     * <code>uint32 EKLLGJEHJPA = 15;</code>
-     * @return The eKLLGJEHJPA.
-     */
-    @java.lang.Override
-    public int getEKLLGJEHJPA() {
-      return eKLLGJEHJPA_;
     }
 
     public static final int IS_NEW_RECORD_FIELD_NUMBER = 7;
@@ -176,32 +176,43 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       return isNewRecord_;
     }
 
-    public static final int DAGLJBFPHEK_FIELD_NUMBER = 1;
-    private boolean dAGLJBFPHEK_ = false;
+    public static final int KJJCCEDMBID_FIELD_NUMBER = 8;
+    private int kJJCCEDMBID_ = 0;
     /**
-     * <code>bool DAGLJBFPHEK = 1;</code>
-     * @return The dAGLJBFPHEK.
+     * <code>uint32 KJJCCEDMBID = 8;</code>
+     * @return The kJJCCEDMBID.
      */
     @java.lang.Override
-    public boolean getDAGLJBFPHEK() {
-      return dAGLJBFPHEK_;
+    public int getKJJCCEDMBID() {
+      return kJJCCEDMBID_;
     }
 
-    public static final int LDMJHAPIDNA_FIELD_NUMBER = 20002;
-    private boolean lDMJHAPIDNA_ = false;
+    public static final int JFBPNOLFJGJ_FIELD_NUMBER = 9;
+    private boolean jFBPNOLFJGJ_ = false;
     /**
-     * <code>bool LDMJHAPIDNA = 20002;</code>
-     * @return The lDMJHAPIDNA.
+     * <code>bool JFBPNOLFJGJ = 9;</code>
+     * @return The jFBPNOLFJGJ.
      */
     @java.lang.Override
-    public boolean getLDMJHAPIDNA() {
-      return lDMJHAPIDNA_;
+    public boolean getJFBPNOLFJGJ() {
+      return jFBPNOLFJGJ_;
     }
 
-    public static final int COST_TIME_FIELD_NUMBER = 8;
+    public static final int FFGEMOHIBFB_FIELD_NUMBER = 12;
+    private int fFGEMOHIBFB_ = 0;
+    /**
+     * <code>uint32 FFGEMOHIBFB = 12;</code>
+     * @return The fFGEMOHIBFB.
+     */
+    @java.lang.Override
+    public int getFFGEMOHIBFB() {
+      return fFGEMOHIBFB_;
+    }
+
+    public static final int COST_TIME_FIELD_NUMBER = 13;
     private int costTime_ = 0;
     /**
-     * <code>uint32 cost_time = 8;</code>
+     * <code>uint32 cost_time = 13;</code>
      * @return The costTime.
      */
     @java.lang.Override
@@ -209,37 +220,26 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       return costTime_;
     }
 
-    public static final int JGLPDDIMNAC_FIELD_NUMBER = 20003;
-    private int jGLPDDIMNAC_ = 0;
+    public static final int IFPLPBLICEB_FIELD_NUMBER = 14;
+    private boolean iFPLPBLICEB_ = false;
     /**
-     * <code>uint32 JGLPDDIMNAC = 20003;</code>
-     * @return The jGLPDDIMNAC.
+     * <code>bool IFPLPBLICEB = 14;</code>
+     * @return The iFPLPBLICEB.
      */
     @java.lang.Override
-    public int getJGLPDDIMNAC() {
-      return jGLPDDIMNAC_;
+    public boolean getIFPLPBLICEB() {
+      return iFPLPBLICEB_;
     }
 
-    public static final int MDFOCKGPHEN_FIELD_NUMBER = 20004;
-    private int mDFOCKGPHEN_ = 0;
+    public static final int LEVEL_ID_FIELD_NUMBER = 15;
+    private int levelId_ = 0;
     /**
-     * <code>uint32 MDFOCKGPHEN = 20004;</code>
-     * @return The mDFOCKGPHEN.
+     * <code>uint32 level_id = 15;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public int getMDFOCKGPHEN() {
-      return mDFOCKGPHEN_;
-    }
-
-    public static final int BBHKPGDIDOP_FIELD_NUMBER = 20005;
-    private int bBHKPGDIDOP_ = 0;
-    /**
-     * <code>uint32 BBHKPGDIDOP = 20005;</code>
-     * @return The bBHKPGDIDOP.
-     */
-    @java.lang.Override
-    public int getBBHKPGDIDOP() {
-      return bBHKPGDIDOP_;
+    public int getLevelId() {
+      return levelId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -256,79 +256,79 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (dAGLJBFPHEK_ != false) {
-        output.writeBool(1, dAGLJBFPHEK_);
+      if (bKFKNKHNJHH_ != 0) {
+        output.writeUInt32(2, bKFKNKHNJHH_);
       }
-      if (levelId_ != 0) {
-        output.writeUInt32(6, levelId_);
+      if (iLKOGDNOEEO_ != 0) {
+        output.writeUInt32(4, iLKOGDNOEEO_);
+      }
+      if (difficulty_ != 0) {
+        output.writeUInt32(6, difficulty_);
       }
       if (isNewRecord_ != false) {
         output.writeBool(7, isNewRecord_);
       }
+      if (kJJCCEDMBID_ != 0) {
+        output.writeUInt32(8, kJJCCEDMBID_);
+      }
+      if (jFBPNOLFJGJ_ != false) {
+        output.writeBool(9, jFBPNOLFJGJ_);
+      }
+      if (fFGEMOHIBFB_ != 0) {
+        output.writeUInt32(12, fFGEMOHIBFB_);
+      }
       if (costTime_ != 0) {
-        output.writeUInt32(8, costTime_);
+        output.writeUInt32(13, costTime_);
       }
-      if (difficulty_ != 0) {
-        output.writeUInt32(13, difficulty_);
+      if (iFPLPBLICEB_ != false) {
+        output.writeBool(14, iFPLPBLICEB_);
       }
-      if (eKLLGJEHJPA_ != 0) {
-        output.writeUInt32(15, eKLLGJEHJPA_);
-      }
-      if (lDMJHAPIDNA_ != false) {
-        output.writeBool(20002, lDMJHAPIDNA_);
-      }
-      if (jGLPDDIMNAC_ != 0) {
-        output.writeUInt32(20003, jGLPDDIMNAC_);
-      }
-      if (mDFOCKGPHEN_ != 0) {
-        output.writeUInt32(20004, mDFOCKGPHEN_);
-      }
-      if (bBHKPGDIDOP_ != 0) {
-        output.writeUInt32(20005, bBHKPGDIDOP_);
+      if (levelId_ != 0) {
+        output.writeUInt32(15, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (dAGLJBFPHEK_ != false) {
+      if (bKFKNKHNJHH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(1, dAGLJBFPHEK_);
+          .computeUInt32Size(2, bKFKNKHNJHH_);
       }
-      if (levelId_ != 0) {
+      if (iLKOGDNOEEO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, levelId_);
+          .computeUInt32Size(4, iLKOGDNOEEO_);
+      }
+      if (difficulty_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, difficulty_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(7, isNewRecord_);
       }
+      if (kJJCCEDMBID_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(8, kJJCCEDMBID_);
+      }
+      if (jFBPNOLFJGJ_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(9, jFBPNOLFJGJ_);
+      }
+      if (fFGEMOHIBFB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, fFGEMOHIBFB_);
+      }
       if (costTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, costTime_);
+          .computeUInt32Size(13, costTime_);
       }
-      if (difficulty_ != 0) {
+      if (iFPLPBLICEB_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, difficulty_);
+          .computeBoolSize(14, iFPLPBLICEB_);
       }
-      if (eKLLGJEHJPA_ != 0) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, eKLLGJEHJPA_);
-      }
-      if (lDMJHAPIDNA_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, lDMJHAPIDNA_);
-      }
-      if (jGLPDDIMNAC_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20003, jGLPDDIMNAC_);
-      }
-      if (mDFOCKGPHEN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20004, mDFOCKGPHEN_);
-      }
-      if (bBHKPGDIDOP_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20005, bBHKPGDIDOP_);
+          .computeUInt32Size(15, levelId_);
       }
       return size;
     }
@@ -354,26 +354,26 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.NatlanArenaSettleInfo._NatlanArenaSettleInfo other = (emu.grasscutter.net.proto.NatlanArenaSettleInfo._NatlanArenaSettleInfo) obj;
 
+      if (getBKFKNKHNJHH()
+          != other.getBKFKNKHNJHH()) return false;
+      if (getILKOGDNOEEO()
+          != other.getILKOGDNOEEO()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
-      if (getLevelId()
-          != other.getLevelId()) return false;
-      if (getEKLLGJEHJPA()
-          != other.getEKLLGJEHJPA()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
-      if (getDAGLJBFPHEK()
-          != other.getDAGLJBFPHEK()) return false;
-      if (getLDMJHAPIDNA()
-          != other.getLDMJHAPIDNA()) return false;
+      if (getKJJCCEDMBID()
+          != other.getKJJCCEDMBID()) return false;
+      if (getJFBPNOLFJGJ()
+          != other.getJFBPNOLFJGJ()) return false;
+      if (getFFGEMOHIBFB()
+          != other.getFFGEMOHIBFB()) return false;
       if (getCostTime()
           != other.getCostTime()) return false;
-      if (getJGLPDDIMNAC()
-          != other.getJGLPDDIMNAC()) return false;
-      if (getMDFOCKGPHEN()
-          != other.getMDFOCKGPHEN()) return false;
-      if (getBBHKPGDIDOP()
-          != other.getBBHKPGDIDOP()) return false;
+      if (getIFPLPBLICEB()
+          != other.getIFPLPBLICEB()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -385,29 +385,29 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + BKFKNKHNJHH_FIELD_NUMBER;
+      hash = (53 * hash) + getBKFKNKHNJHH();
+      hash = (37 * hash) + ILKOGDNOEEO_FIELD_NUMBER;
+      hash = (53 * hash) + getILKOGDNOEEO();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + EKLLGJEHJPA_FIELD_NUMBER;
-      hash = (53 * hash) + getEKLLGJEHJPA();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + DAGLJBFPHEK_FIELD_NUMBER;
+      hash = (37 * hash) + KJJCCEDMBID_FIELD_NUMBER;
+      hash = (53 * hash) + getKJJCCEDMBID();
+      hash = (37 * hash) + JFBPNOLFJGJ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getDAGLJBFPHEK());
-      hash = (37 * hash) + LDMJHAPIDNA_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLDMJHAPIDNA());
+          getJFBPNOLFJGJ());
+      hash = (37 * hash) + FFGEMOHIBFB_FIELD_NUMBER;
+      hash = (53 * hash) + getFFGEMOHIBFB();
       hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getCostTime();
-      hash = (37 * hash) + JGLPDDIMNAC_FIELD_NUMBER;
-      hash = (53 * hash) + getJGLPDDIMNAC();
-      hash = (37 * hash) + MDFOCKGPHEN_FIELD_NUMBER;
-      hash = (53 * hash) + getMDFOCKGPHEN();
-      hash = (37 * hash) + BBHKPGDIDOP_FIELD_NUMBER;
-      hash = (53 * hash) + getBBHKPGDIDOP();
+      hash = (37 * hash) + IFPLPBLICEB_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIFPLPBLICEB());
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -539,16 +539,16 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        bKFKNKHNJHH_ = 0;
+        iLKOGDNOEEO_ = 0;
         difficulty_ = 0;
-        levelId_ = 0;
-        eKLLGJEHJPA_ = 0;
         isNewRecord_ = false;
-        dAGLJBFPHEK_ = false;
-        lDMJHAPIDNA_ = false;
+        kJJCCEDMBID_ = 0;
+        jFBPNOLFJGJ_ = false;
+        fFGEMOHIBFB_ = 0;
         costTime_ = 0;
-        jGLPDDIMNAC_ = 0;
-        mDFOCKGPHEN_ = 0;
-        bBHKPGDIDOP_ = 0;
+        iFPLPBLICEB_ = false;
+        levelId_ = 0;
         return this;
       }
 
@@ -583,34 +583,34 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.NatlanArenaSettleInfo._NatlanArenaSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.difficulty_ = difficulty_;
+          result.bKFKNKHNJHH_ = bKFKNKHNJHH_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.levelId_ = levelId_;
+          result.iLKOGDNOEEO_ = iLKOGDNOEEO_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.eKLLGJEHJPA_ = eKLLGJEHJPA_;
+          result.difficulty_ = difficulty_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.dAGLJBFPHEK_ = dAGLJBFPHEK_;
+          result.kJJCCEDMBID_ = kJJCCEDMBID_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.lDMJHAPIDNA_ = lDMJHAPIDNA_;
+          result.jFBPNOLFJGJ_ = jFBPNOLFJGJ_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.costTime_ = costTime_;
+          result.fFGEMOHIBFB_ = fFGEMOHIBFB_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.jGLPDDIMNAC_ = jGLPDDIMNAC_;
+          result.costTime_ = costTime_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.mDFOCKGPHEN_ = mDFOCKGPHEN_;
+          result.iFPLPBLICEB_ = iFPLPBLICEB_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.bBHKPGDIDOP_ = bBHKPGDIDOP_;
+          result.levelId_ = levelId_;
         }
       }
 
@@ -626,35 +626,35 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.NatlanArenaSettleInfo._NatlanArenaSettleInfo other) {
         if (other == emu.grasscutter.net.proto.NatlanArenaSettleInfo._NatlanArenaSettleInfo.getDefaultInstance()) return this;
+        if (other.getBKFKNKHNJHH() != 0) {
+          setBKFKNKHNJHH(other.getBKFKNKHNJHH());
+        }
+        if (other.getILKOGDNOEEO() != 0) {
+          setILKOGDNOEEO(other.getILKOGDNOEEO());
+        }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
-        }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
-        }
-        if (other.getEKLLGJEHJPA() != 0) {
-          setEKLLGJEHJPA(other.getEKLLGJEHJPA());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getDAGLJBFPHEK() != false) {
-          setDAGLJBFPHEK(other.getDAGLJBFPHEK());
+        if (other.getKJJCCEDMBID() != 0) {
+          setKJJCCEDMBID(other.getKJJCCEDMBID());
         }
-        if (other.getLDMJHAPIDNA() != false) {
-          setLDMJHAPIDNA(other.getLDMJHAPIDNA());
+        if (other.getJFBPNOLFJGJ() != false) {
+          setJFBPNOLFJGJ(other.getJFBPNOLFJGJ());
+        }
+        if (other.getFFGEMOHIBFB() != 0) {
+          setFFGEMOHIBFB(other.getFFGEMOHIBFB());
         }
         if (other.getCostTime() != 0) {
           setCostTime(other.getCostTime());
         }
-        if (other.getJGLPDDIMNAC() != 0) {
-          setJGLPDDIMNAC(other.getJGLPDDIMNAC());
+        if (other.getIFPLPBLICEB() != false) {
+          setIFPLPBLICEB(other.getIFPLPBLICEB());
         }
-        if (other.getMDFOCKGPHEN() != 0) {
-          setMDFOCKGPHEN(other.getMDFOCKGPHEN());
-        }
-        if (other.getBBHKPGDIDOP() != 0) {
-          setBBHKPGDIDOP(other.getBBHKPGDIDOP());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -680,14 +680,19 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 8: {
-                dAGLJBFPHEK_ = input.readBool();
-                bitField0_ |= 0x00000010;
+              case 16: {
+                bKFKNKHNJHH_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 48: {
-                levelId_ = input.readUInt32();
+              } // case 16
+              case 32: {
+                iLKOGDNOEEO_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 48: {
+                difficulty_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 48
               case 56: {
@@ -696,40 +701,35 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
                 break;
               } // case 56
               case 64: {
-                costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                kJJCCEDMBID_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 64
-              case 104: {
-                difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 104
-              case 120: {
-                eKLLGJEHJPA_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 120
-              case 160016: {
-                lDMJHAPIDNA_ = input.readBool();
+              case 72: {
+                jFBPNOLFJGJ_ = input.readBool();
                 bitField0_ |= 0x00000020;
                 break;
-              } // case 160016
-              case 160024: {
-                jGLPDDIMNAC_ = input.readUInt32();
+              } // case 72
+              case 96: {
+                fFGEMOHIBFB_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 96
+              case 104: {
+                costTime_ = input.readUInt32();
                 bitField0_ |= 0x00000080;
                 break;
-              } // case 160024
-              case 160032: {
-                mDFOCKGPHEN_ = input.readUInt32();
+              } // case 104
+              case 112: {
+                iFPLPBLICEB_ = input.readBool();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160032
-              case 160040: {
-                bBHKPGDIDOP_ = input.readUInt32();
+              } // case 112
+              case 120: {
+                levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000200;
                 break;
-              } // case 160040
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -747,9 +747,73 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
+      private int bKFKNKHNJHH_ ;
+      /**
+       * <code>uint32 BKFKNKHNJHH = 2;</code>
+       * @return The bKFKNKHNJHH.
+       */
+      @java.lang.Override
+      public int getBKFKNKHNJHH() {
+        return bKFKNKHNJHH_;
+      }
+      /**
+       * <code>uint32 BKFKNKHNJHH = 2;</code>
+       * @param value The bKFKNKHNJHH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBKFKNKHNJHH(int value) {
+
+        bKFKNKHNJHH_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 BKFKNKHNJHH = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBKFKNKHNJHH() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        bKFKNKHNJHH_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int iLKOGDNOEEO_ ;
+      /**
+       * <code>uint32 ILKOGDNOEEO = 4;</code>
+       * @return The iLKOGDNOEEO.
+       */
+      @java.lang.Override
+      public int getILKOGDNOEEO() {
+        return iLKOGDNOEEO_;
+      }
+      /**
+       * <code>uint32 ILKOGDNOEEO = 4;</code>
+       * @param value The iLKOGDNOEEO to set.
+       * @return This builder for chaining.
+       */
+      public Builder setILKOGDNOEEO(int value) {
+
+        iLKOGDNOEEO_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 ILKOGDNOEEO = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearILKOGDNOEEO() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        iLKOGDNOEEO_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int difficulty_ ;
       /**
-       * <code>uint32 difficulty = 13;</code>
+       * <code>uint32 difficulty = 6;</code>
        * @return The difficulty.
        */
       @java.lang.Override
@@ -757,88 +821,24 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
         return difficulty_;
       }
       /**
-       * <code>uint32 difficulty = 13;</code>
+       * <code>uint32 difficulty = 6;</code>
        * @param value The difficulty to set.
        * @return This builder for chaining.
        */
       public Builder setDifficulty(int value) {
 
         difficulty_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 difficulty = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDifficulty() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        difficulty_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 6;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 6;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int eKLLGJEHJPA_ ;
-      /**
-       * <code>uint32 EKLLGJEHJPA = 15;</code>
-       * @return The eKLLGJEHJPA.
-       */
-      @java.lang.Override
-      public int getEKLLGJEHJPA() {
-        return eKLLGJEHJPA_;
-      }
-      /**
-       * <code>uint32 EKLLGJEHJPA = 15;</code>
-       * @param value The eKLLGJEHJPA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEKLLGJEHJPA(int value) {
-
-        eKLLGJEHJPA_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 EKLLGJEHJPA = 15;</code>
+       * <code>uint32 difficulty = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEKLLGJEHJPA() {
+      public Builder clearDifficulty() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        eKLLGJEHJPA_ = 0;
+        difficulty_ = 0;
         onChanged();
         return this;
       }
@@ -875,73 +875,105 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
         return this;
       }
 
-      private boolean dAGLJBFPHEK_ ;
+      private int kJJCCEDMBID_ ;
       /**
-       * <code>bool DAGLJBFPHEK = 1;</code>
-       * @return The dAGLJBFPHEK.
+       * <code>uint32 KJJCCEDMBID = 8;</code>
+       * @return The kJJCCEDMBID.
        */
       @java.lang.Override
-      public boolean getDAGLJBFPHEK() {
-        return dAGLJBFPHEK_;
+      public int getKJJCCEDMBID() {
+        return kJJCCEDMBID_;
       }
       /**
-       * <code>bool DAGLJBFPHEK = 1;</code>
-       * @param value The dAGLJBFPHEK to set.
+       * <code>uint32 KJJCCEDMBID = 8;</code>
+       * @param value The kJJCCEDMBID to set.
        * @return This builder for chaining.
        */
-      public Builder setDAGLJBFPHEK(boolean value) {
+      public Builder setKJJCCEDMBID(int value) {
 
-        dAGLJBFPHEK_ = value;
+        kJJCCEDMBID_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool DAGLJBFPHEK = 1;</code>
+       * <code>uint32 KJJCCEDMBID = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDAGLJBFPHEK() {
+      public Builder clearKJJCCEDMBID() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        dAGLJBFPHEK_ = false;
+        kJJCCEDMBID_ = 0;
         onChanged();
         return this;
       }
 
-      private boolean lDMJHAPIDNA_ ;
+      private boolean jFBPNOLFJGJ_ ;
       /**
-       * <code>bool LDMJHAPIDNA = 20002;</code>
-       * @return The lDMJHAPIDNA.
+       * <code>bool JFBPNOLFJGJ = 9;</code>
+       * @return The jFBPNOLFJGJ.
        */
       @java.lang.Override
-      public boolean getLDMJHAPIDNA() {
-        return lDMJHAPIDNA_;
+      public boolean getJFBPNOLFJGJ() {
+        return jFBPNOLFJGJ_;
       }
       /**
-       * <code>bool LDMJHAPIDNA = 20002;</code>
-       * @param value The lDMJHAPIDNA to set.
+       * <code>bool JFBPNOLFJGJ = 9;</code>
+       * @param value The jFBPNOLFJGJ to set.
        * @return This builder for chaining.
        */
-      public Builder setLDMJHAPIDNA(boolean value) {
+      public Builder setJFBPNOLFJGJ(boolean value) {
 
-        lDMJHAPIDNA_ = value;
+        jFBPNOLFJGJ_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>bool LDMJHAPIDNA = 20002;</code>
+       * <code>bool JFBPNOLFJGJ = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLDMJHAPIDNA() {
+      public Builder clearJFBPNOLFJGJ() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        lDMJHAPIDNA_ = false;
+        jFBPNOLFJGJ_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int fFGEMOHIBFB_ ;
+      /**
+       * <code>uint32 FFGEMOHIBFB = 12;</code>
+       * @return The fFGEMOHIBFB.
+       */
+      @java.lang.Override
+      public int getFFGEMOHIBFB() {
+        return fFGEMOHIBFB_;
+      }
+      /**
+       * <code>uint32 FFGEMOHIBFB = 12;</code>
+       * @param value The fFGEMOHIBFB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFFGEMOHIBFB(int value) {
+
+        fFGEMOHIBFB_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 FFGEMOHIBFB = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFFGEMOHIBFB() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        fFGEMOHIBFB_ = 0;
         onChanged();
         return this;
       }
 
       private int costTime_ ;
       /**
-       * <code>uint32 cost_time = 8;</code>
+       * <code>uint32 cost_time = 13;</code>
        * @return The costTime.
        */
       @java.lang.Override
@@ -949,120 +981,88 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
         return costTime_;
       }
       /**
-       * <code>uint32 cost_time = 8;</code>
+       * <code>uint32 cost_time = 13;</code>
        * @param value The costTime to set.
        * @return This builder for chaining.
        */
       public Builder setCostTime(int value) {
 
         costTime_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cost_time = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCostTime() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        costTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int jGLPDDIMNAC_ ;
-      /**
-       * <code>uint32 JGLPDDIMNAC = 20003;</code>
-       * @return The jGLPDDIMNAC.
-       */
-      @java.lang.Override
-      public int getJGLPDDIMNAC() {
-        return jGLPDDIMNAC_;
-      }
-      /**
-       * <code>uint32 JGLPDDIMNAC = 20003;</code>
-       * @param value The jGLPDDIMNAC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setJGLPDDIMNAC(int value) {
-
-        jGLPDDIMNAC_ = value;
         bitField0_ |= 0x00000080;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 JGLPDDIMNAC = 20003;</code>
+       * <code>uint32 cost_time = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearJGLPDDIMNAC() {
+      public Builder clearCostTime() {
         bitField0_ = (bitField0_ & ~0x00000080);
-        jGLPDDIMNAC_ = 0;
+        costTime_ = 0;
         onChanged();
         return this;
       }
 
-      private int mDFOCKGPHEN_ ;
+      private boolean iFPLPBLICEB_ ;
       /**
-       * <code>uint32 MDFOCKGPHEN = 20004;</code>
-       * @return The mDFOCKGPHEN.
+       * <code>bool IFPLPBLICEB = 14;</code>
+       * @return The iFPLPBLICEB.
        */
       @java.lang.Override
-      public int getMDFOCKGPHEN() {
-        return mDFOCKGPHEN_;
+      public boolean getIFPLPBLICEB() {
+        return iFPLPBLICEB_;
       }
       /**
-       * <code>uint32 MDFOCKGPHEN = 20004;</code>
-       * @param value The mDFOCKGPHEN to set.
+       * <code>bool IFPLPBLICEB = 14;</code>
+       * @param value The iFPLPBLICEB to set.
        * @return This builder for chaining.
        */
-      public Builder setMDFOCKGPHEN(int value) {
+      public Builder setIFPLPBLICEB(boolean value) {
 
-        mDFOCKGPHEN_ = value;
+        iFPLPBLICEB_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MDFOCKGPHEN = 20004;</code>
+       * <code>bool IFPLPBLICEB = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMDFOCKGPHEN() {
+      public Builder clearIFPLPBLICEB() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        mDFOCKGPHEN_ = 0;
+        iFPLPBLICEB_ = false;
         onChanged();
         return this;
       }
 
-      private int bBHKPGDIDOP_ ;
+      private int levelId_ ;
       /**
-       * <code>uint32 BBHKPGDIDOP = 20005;</code>
-       * @return The bBHKPGDIDOP.
+       * <code>uint32 level_id = 15;</code>
+       * @return The levelId.
        */
       @java.lang.Override
-      public int getBBHKPGDIDOP() {
-        return bBHKPGDIDOP_;
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>uint32 BBHKPGDIDOP = 20005;</code>
-       * @param value The bBHKPGDIDOP to set.
+       * <code>uint32 level_id = 15;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setBBHKPGDIDOP(int value) {
+      public Builder setLevelId(int value) {
 
-        bBHKPGDIDOP_ = value;
+        levelId_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 BBHKPGDIDOP = 20005;</code>
+       * <code>uint32 level_id = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBBHKPGDIDOP() {
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000200);
-        bBHKPGDIDOP_ = 0;
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -1132,14 +1132,14 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034_NatlanArenaSettleInfo.proto\"\356\001\n\026_Natl" +
-      "anArenaSettleInfo\022\022\n\ndifficulty\030\r \001(\r\022\020\n" +
-      "\010level_id\030\006 \001(\r\022\023\n\013EKLLGJEHJPA\030\017 \001(\r\022\025\n\r" +
-      "is_new_record\030\007 \001(\010\022\023\n\013DAGLJBFPHEK\030\001 \001(\010" +
-      "\022\025\n\013LDMJHAPIDNA\030\242\234\001 \001(\010\022\021\n\tcost_time\030\010 \001" +
-      "(\r\022\025\n\013JGLPDDIMNAC\030\243\234\001 \001(\r\022\025\n\013MDFOCKGPHEN" +
-      "\030\244\234\001 \001(\r\022\025\n\013BBHKPGDIDOP\030\245\234\001 \001(\rB\033\n\031emu.g" +
-      "rasscutter.net.protob\006proto3"
+      "\n\034_NatlanArenaSettleInfo.proto\"\346\001\n\026_Natl" +
+      "anArenaSettleInfo\022\023\n\013BKFKNKHNJHH\030\002 \001(\r\022\023" +
+      "\n\013ILKOGDNOEEO\030\004 \001(\r\022\022\n\ndifficulty\030\006 \001(\r\022" +
+      "\025\n\ris_new_record\030\007 \001(\010\022\023\n\013KJJCCEDMBID\030\010 " +
+      "\001(\r\022\023\n\013JFBPNOLFJGJ\030\t \001(\010\022\023\n\013FFGEMOHIBFB\030" +
+      "\014 \001(\r\022\021\n\tcost_time\030\r \001(\r\022\023\n\013IFPLPBLICEB\030" +
+      "\016 \001(\010\022\020\n\010level_id\030\017 \001(\rB\033\n\031emu.grasscutt" +
+      "er.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1150,7 +1150,7 @@ public final class NatlanArenaSettleInfo extends com.google.protobuf.GeneratedFi
     internal_static__NatlanArenaSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__NatlanArenaSettleInfo_descriptor,
-        new java.lang.String[] { "Difficulty", "LevelId", "EKLLGJEHJPA", "IsNewRecord", "DAGLJBFPHEK", "LDMJHAPIDNA", "CostTime", "JGLPDDIMNAC", "MDFOCKGPHEN", "BBHKPGDIDOP", });
+        new java.lang.String[] { "BKFKNKHNJHH", "ILKOGDNOEEO", "Difficulty", "IsNewRecord", "KJJCCEDMBID", "JFBPNOLFJGJ", "FFGEMOHIBFB", "CostTime", "IFPLPBLICEB", "LevelId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

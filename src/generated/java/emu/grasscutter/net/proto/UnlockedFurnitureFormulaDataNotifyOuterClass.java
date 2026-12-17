@@ -31,29 +31,33 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 furniture_id_list = 1;</code>
+     * <code>repeated uint32 furniture_id_list = 7;</code>
      * @return A list containing the furnitureIdList.
      */
     java.util.List<java.lang.Integer> getFurnitureIdListList();
     /**
-     * <code>repeated uint32 furniture_id_list = 1;</code>
+     * <code>repeated uint32 furniture_id_list = 7;</code>
      * @return The count of furnitureIdList.
      */
     int getFurnitureIdListCount();
     /**
-     * <code>repeated uint32 furniture_id_list = 1;</code>
+     * <code>repeated uint32 furniture_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The furnitureIdList at the given index.
      */
     int getFurnitureIdList(int index);
 
     /**
-     * <code>bool is_all = 13;</code>
+     * <code>bool is_all = 8;</code>
      * @return The isAll.
      */
     boolean getIsAll();
   }
   /**
+   * <pre>
+   * CmdId: 6586
+   * </pre>
+   *
    * Protobuf type {@code UnlockedFurnitureFormulaDataNotify}
    */
   public static final class UnlockedFurnitureFormulaDataNotify extends
@@ -96,12 +100,12 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
               emu.grasscutter.net.proto.UnlockedFurnitureFormulaDataNotifyOuterClass.UnlockedFurnitureFormulaDataNotify.class, emu.grasscutter.net.proto.UnlockedFurnitureFormulaDataNotifyOuterClass.UnlockedFurnitureFormulaDataNotify.Builder.class);
     }
 
-    public static final int FURNITURE_ID_LIST_FIELD_NUMBER = 1;
+    public static final int FURNITURE_ID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList furnitureIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 furniture_id_list = 1;</code>
+     * <code>repeated uint32 furniture_id_list = 7;</code>
      * @return A list containing the furnitureIdList.
      */
     @java.lang.Override
@@ -110,14 +114,14 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
       return furnitureIdList_;
     }
     /**
-     * <code>repeated uint32 furniture_id_list = 1;</code>
+     * <code>repeated uint32 furniture_id_list = 7;</code>
      * @return The count of furnitureIdList.
      */
     public int getFurnitureIdListCount() {
       return furnitureIdList_.size();
     }
     /**
-     * <code>repeated uint32 furniture_id_list = 1;</code>
+     * <code>repeated uint32 furniture_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The furnitureIdList at the given index.
      */
@@ -126,10 +130,10 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
     }
     private int furnitureIdListMemoizedSerializedSize = -1;
 
-    public static final int IS_ALL_FIELD_NUMBER = 13;
+    public static final int IS_ALL_FIELD_NUMBER = 8;
     private boolean isAll_ = false;
     /**
-     * <code>bool is_all = 13;</code>
+     * <code>bool is_all = 8;</code>
      * @return The isAll.
      */
     @java.lang.Override
@@ -153,14 +157,14 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
                         throws java.io.IOException {
       getSerializedSize();
       if (getFurnitureIdListList().size() > 0) {
-        output.writeUInt32NoTag(10);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(furnitureIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < furnitureIdList_.size(); i++) {
         output.writeUInt32NoTag(furnitureIdList_.getInt(i));
       }
       if (isAll_ != false) {
-        output.writeBool(13, isAll_);
+        output.writeBool(8, isAll_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -182,7 +186,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
       }
       if (isAll_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(13, isAll_);
+          .computeBoolSize(8, isAll_);
       }
       return size;
     }
@@ -328,6 +332,10 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6586
+     * </pre>
+     *
      * Protobuf type {@code UnlockedFurnitureFormulaDataNotify}
      */
     public static final class Builder extends
@@ -455,13 +463,13 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 56: {
                 int v = input.readUInt32();
                 ensureFurnitureIdListIsMutable();
                 furnitureIdList_.addInt(v);
                 break;
-              } // case 8
-              case 10: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureFurnitureIdListIsMutable();
@@ -470,12 +478,12 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
                 }
                 input.popLimit(limit);
                 break;
-              } // case 10
-              case 104: {
+              } // case 58
+              case 64: {
                 isAll_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 104
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -501,7 +509,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 furniture_id_list = 1;</code>
+       * <code>repeated uint32 furniture_id_list = 7;</code>
        * @return A list containing the furnitureIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -510,14 +518,14 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
         return furnitureIdList_;
       }
       /**
-       * <code>repeated uint32 furniture_id_list = 1;</code>
+       * <code>repeated uint32 furniture_id_list = 7;</code>
        * @return The count of furnitureIdList.
        */
       public int getFurnitureIdListCount() {
         return furnitureIdList_.size();
       }
       /**
-       * <code>repeated uint32 furniture_id_list = 1;</code>
+       * <code>repeated uint32 furniture_id_list = 7;</code>
        * @param index The index of the element to return.
        * @return The furnitureIdList at the given index.
        */
@@ -525,7 +533,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
         return furnitureIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 furniture_id_list = 1;</code>
+       * <code>repeated uint32 furniture_id_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The furnitureIdList to set.
        * @return This builder for chaining.
@@ -540,7 +548,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
         return this;
       }
       /**
-       * <code>repeated uint32 furniture_id_list = 1;</code>
+       * <code>repeated uint32 furniture_id_list = 7;</code>
        * @param value The furnitureIdList to add.
        * @return This builder for chaining.
        */
@@ -553,7 +561,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
         return this;
       }
       /**
-       * <code>repeated uint32 furniture_id_list = 1;</code>
+       * <code>repeated uint32 furniture_id_list = 7;</code>
        * @param values The furnitureIdList to add.
        * @return This builder for chaining.
        */
@@ -567,7 +575,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
         return this;
       }
       /**
-       * <code>repeated uint32 furniture_id_list = 1;</code>
+       * <code>repeated uint32 furniture_id_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearFurnitureIdList() {
@@ -579,7 +587,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
 
       private boolean isAll_ ;
       /**
-       * <code>bool is_all = 13;</code>
+       * <code>bool is_all = 8;</code>
        * @return The isAll.
        */
       @java.lang.Override
@@ -587,7 +595,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
         return isAll_;
       }
       /**
-       * <code>bool is_all = 13;</code>
+       * <code>bool is_all = 8;</code>
        * @param value The isAll to set.
        * @return This builder for chaining.
        */
@@ -599,7 +607,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
         return this;
       }
       /**
-       * <code>bool is_all = 13;</code>
+       * <code>bool is_all = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsAll() {
@@ -676,7 +684,7 @@ public final class UnlockedFurnitureFormulaDataNotifyOuterClass extends com.goog
     java.lang.String[] descriptorData = {
       "\n(UnlockedFurnitureFormulaDataNotify.pro" +
       "to\"O\n\"UnlockedFurnitureFormulaDataNotify" +
-      "\022\031\n\021furniture_id_list\030\001 \003(\r\022\016\n\006is_all\030\r " +
+      "\022\031\n\021furniture_id_list\030\007 \003(\r\022\016\n\006is_all\030\010 " +
       "\001(\010B\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

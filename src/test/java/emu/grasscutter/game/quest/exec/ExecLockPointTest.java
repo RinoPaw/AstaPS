@@ -102,23 +102,23 @@ final class ExecLockPointTest {
     @Test
     void nativePointNotificationFixturesKeepUnlockLockAndVisibilitySeparate() {
         assertEquals(
-                "2204bf06c0074803",
+                "1204bf06c0075803",
                 HexFormat.of()
                         .formatHex(
                                 new PacketScenePointUnlockNotify(3, List.of(831, 960)).getData()));
         assertEquals(
-                "48035204bf06c007",
+                "58037a04bf06c007",
                 HexFormat.of()
                         .formatHex(
                                 PacketScenePointUnlockNotify.lock(3, List.of(831, 960)).getData()));
         assertEquals(
-                "1204bf06c0074803",
+                "0a04bf06c0075803",
                 HexFormat.of()
                         .formatHex(
                                 PacketScenePointUnlockNotify.visibility(3, List.of(831, 960), false)
                                         .getData()));
         assertEquals(
-                "3a04bf06c0074803",
+                "2204bf06c0075803",
                 HexFormat.of()
                         .formatHex(
                                 PacketScenePointUnlockNotify.visibility(3, List.of(831, 960), true)
@@ -184,7 +184,7 @@ final class ExecLockPointTest {
     void savedMapPointWireFieldsMatchTheClientSchema() throws Exception {
         var snapshot =
                 GetScenePointRsp.parseFrom(
-                        HexFormat.of().parseHex("2202bf06302a4a02c00768037202bf06"));
+                        HexFormat.of().parseHex("1a02bf062202bf063a02c007682a7003"));
         assertEquals(List.of(831), snapshot.getHidePointListList());
         assertEquals(List.of(960), snapshot.getUnhidePointListList());
         assertEquals(List.of(831), snapshot.getLockedPointListList());

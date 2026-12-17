@@ -31,16 +31,16 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 end_time = 11;</code>
-     * @return The endTime.
-     */
-    int getEndTime();
-
-    /**
-     * <code>uint32 start_time = 12;</code>
+     * <code>uint32 start_time = 4;</code>
      * @return The startTime.
      */
     int getStartTime();
+
+    /**
+     * <code>uint32 end_time = 6;</code>
+     * @return The endTime.
+     */
+    int getEndTime();
   }
   /**
    * Protobuf type {@code UgcMusicNote}
@@ -84,26 +84,26 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.UgcMusicNoteOuterClass.UgcMusicNote.class, emu.grasscutter.net.proto.UgcMusicNoteOuterClass.UgcMusicNote.Builder.class);
     }
 
-    public static final int END_TIME_FIELD_NUMBER = 11;
-    private int endTime_ = 0;
-    /**
-     * <code>uint32 end_time = 11;</code>
-     * @return The endTime.
-     */
-    @java.lang.Override
-    public int getEndTime() {
-      return endTime_;
-    }
-
-    public static final int START_TIME_FIELD_NUMBER = 12;
+    public static final int START_TIME_FIELD_NUMBER = 4;
     private int startTime_ = 0;
     /**
-     * <code>uint32 start_time = 12;</code>
+     * <code>uint32 start_time = 4;</code>
      * @return The startTime.
      */
     @java.lang.Override
     public int getStartTime() {
       return startTime_;
+    }
+
+    public static final int END_TIME_FIELD_NUMBER = 6;
+    private int endTime_ = 0;
+    /**
+     * <code>uint32 end_time = 6;</code>
+     * @return The endTime.
+     */
+    @java.lang.Override
+    public int getEndTime() {
+      return endTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +120,23 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (endTime_ != 0) {
-        output.writeUInt32(11, endTime_);
-      }
       if (startTime_ != 0) {
-        output.writeUInt32(12, startTime_);
+        output.writeUInt32(4, startTime_);
+      }
+      if (endTime_ != 0) {
+        output.writeUInt32(6, endTime_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (endTime_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, endTime_);
-      }
       if (startTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, startTime_);
+          .computeUInt32Size(4, startTime_);
+      }
+      if (endTime_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, endTime_);
       }
       return size;
     }
@@ -162,10 +162,10 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.UgcMusicNoteOuterClass.UgcMusicNote other = (emu.grasscutter.net.proto.UgcMusicNoteOuterClass.UgcMusicNote) obj;
 
-      if (getEndTime()
-          != other.getEndTime()) return false;
       if (getStartTime()
           != other.getStartTime()) return false;
+      if (getEndTime()
+          != other.getEndTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +177,10 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getEndTime();
       hash = (37 * hash) + START_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getStartTime();
+      hash = (37 * hash) + END_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getEndTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -312,8 +312,8 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        endTime_ = 0;
         startTime_ = 0;
+        endTime_ = 0;
         return this;
       }
 
@@ -348,10 +348,10 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.UgcMusicNoteOuterClass.UgcMusicNote result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.endTime_ = endTime_;
+          result.startTime_ = startTime_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.startTime_ = startTime_;
+          result.endTime_ = endTime_;
         }
       }
 
@@ -367,11 +367,11 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.UgcMusicNoteOuterClass.UgcMusicNote other) {
         if (other == emu.grasscutter.net.proto.UgcMusicNoteOuterClass.UgcMusicNote.getDefaultInstance()) return this;
-        if (other.getEndTime() != 0) {
-          setEndTime(other.getEndTime());
-        }
         if (other.getStartTime() != 0) {
           setStartTime(other.getStartTime());
+        }
+        if (other.getEndTime() != 0) {
+          setEndTime(other.getEndTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +397,16 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 88: {
-                endTime_ = input.readUInt32();
+              case 32: {
+                startTime_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 88
-              case 96: {
-                startTime_ = input.readUInt32();
+              } // case 32
+              case 48: {
+                endTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 96
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +424,9 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private int endTime_ ;
-      /**
-       * <code>uint32 end_time = 11;</code>
-       * @return The endTime.
-       */
-      @java.lang.Override
-      public int getEndTime() {
-        return endTime_;
-      }
-      /**
-       * <code>uint32 end_time = 11;</code>
-       * @param value The endTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEndTime(int value) {
-
-        endTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 end_time = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEndTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        endTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int startTime_ ;
       /**
-       * <code>uint32 start_time = 12;</code>
+       * <code>uint32 start_time = 4;</code>
        * @return The startTime.
        */
       @java.lang.Override
@@ -466,24 +434,56 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
         return startTime_;
       }
       /**
-       * <code>uint32 start_time = 12;</code>
+       * <code>uint32 start_time = 4;</code>
        * @param value The startTime to set.
        * @return This builder for chaining.
        */
       public Builder setStartTime(int value) {
 
         startTime_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 start_time = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStartTime() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        startTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int endTime_ ;
+      /**
+       * <code>uint32 end_time = 6;</code>
+       * @return The endTime.
+       */
+      @java.lang.Override
+      public int getEndTime() {
+        return endTime_;
+      }
+      /**
+       * <code>uint32 end_time = 6;</code>
+       * @param value The endTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEndTime(int value) {
+
+        endTime_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 start_time = 12;</code>
+       * <code>uint32 end_time = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearStartTime() {
+      public Builder clearEndTime() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        startTime_ = 0;
+        endTime_ = 0;
         onChanged();
         return this;
       }
@@ -553,8 +553,8 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\022UgcMusicNote.proto\"4\n\014UgcMusicNote\022\020\n\010" +
-      "end_time\030\013 \001(\r\022\022\n\nstart_time\030\014 \001(\rB\033\n\031em" +
+      "\n\022UgcMusicNote.proto\"4\n\014UgcMusicNote\022\022\n\n" +
+      "start_time\030\004 \001(\r\022\020\n\010end_time\030\006 \001(\rB\033\n\031em" +
       "u.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -566,7 +566,7 @@ public final class UgcMusicNoteOuterClass extends com.google.protobuf.GeneratedF
     internal_static_UgcMusicNote_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_UgcMusicNote_descriptor,
-        new java.lang.String[] { "EndTime", "StartTime", });
+        new java.lang.String[] { "StartTime", "EndTime", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

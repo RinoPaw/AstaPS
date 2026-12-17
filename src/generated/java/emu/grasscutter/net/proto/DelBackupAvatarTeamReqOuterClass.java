@@ -31,12 +31,16 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 backup_avatar_team_id = 5;</code>
+     * <code>uint32 backup_avatar_team_id = 7;</code>
      * @return The backupAvatarTeamId.
      */
     int getBackupAvatarTeamId();
   }
   /**
+   * <pre>
+   * CmdId: 994
+   * </pre>
+   *
    * Protobuf type {@code DelBackupAvatarTeamReq}
    */
   public static final class DelBackupAvatarTeamReq extends
@@ -78,10 +82,10 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.DelBackupAvatarTeamReqOuterClass.DelBackupAvatarTeamReq.class, emu.grasscutter.net.proto.DelBackupAvatarTeamReqOuterClass.DelBackupAvatarTeamReq.Builder.class);
     }
 
-    public static final int BACKUP_AVATAR_TEAM_ID_FIELD_NUMBER = 5;
+    public static final int BACKUP_AVATAR_TEAM_ID_FIELD_NUMBER = 7;
     private int backupAvatarTeamId_ = 0;
     /**
-     * <code>uint32 backup_avatar_team_id = 5;</code>
+     * <code>uint32 backup_avatar_team_id = 7;</code>
      * @return The backupAvatarTeamId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (backupAvatarTeamId_ != 0) {
-        output.writeUInt32(5, backupAvatarTeamId_);
+        output.writeUInt32(7, backupAvatarTeamId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
       int size = 0;
       if (backupAvatarTeamId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, backupAvatarTeamId_);
+          .computeUInt32Size(7, backupAvatarTeamId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 994
+     * </pre>
+     *
      * Protobuf type {@code DelBackupAvatarTeamReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 56: {
                 backupAvatarTeamId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
 
       private int backupAvatarTeamId_ ;
       /**
-       * <code>uint32 backup_avatar_team_id = 5;</code>
+       * <code>uint32 backup_avatar_team_id = 7;</code>
        * @return The backupAvatarTeamId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
         return backupAvatarTeamId_;
       }
       /**
-       * <code>uint32 backup_avatar_team_id = 5;</code>
+       * <code>uint32 backup_avatar_team_id = 7;</code>
        * @param value The backupAvatarTeamId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 backup_avatar_team_id = 5;</code>
+       * <code>uint32 backup_avatar_team_id = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearBackupAvatarTeamId() {
@@ -483,7 +491,7 @@ public final class DelBackupAvatarTeamReqOuterClass extends com.google.protobuf.
     java.lang.String[] descriptorData = {
       "\n\034DelBackupAvatarTeamReq.proto\"7\n\026DelBac" +
       "kupAvatarTeamReq\022\035\n\025backup_avatar_team_i" +
-      "d\030\005 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "d\030\007 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

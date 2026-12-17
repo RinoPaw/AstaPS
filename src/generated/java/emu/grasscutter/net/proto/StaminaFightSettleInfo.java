@@ -31,10 +31,10 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_new_record = 4;</code>
-     * @return The isNewRecord.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
-    boolean getIsNewRecord();
+    int getLevelId();
 
     /**
      * <code>uint32 difficulty = 2;</code>
@@ -43,16 +43,16 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
     int getDifficulty();
 
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
-
-    /**
      * <code>uint32 cost_time = 3;</code>
      * @return The costTime.
      */
     int getCostTime();
+
+    /**
+     * <code>bool is_new_record = 4;</code>
+     * @return The isNewRecord.
+     */
+    boolean getIsNewRecord();
   }
   /**
    * Protobuf type {@code _StaminaFightSettleInfo}
@@ -96,15 +96,15 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.StaminaFightSettleInfo._StaminaFightSettleInfo.class, emu.grasscutter.net.proto.StaminaFightSettleInfo._StaminaFightSettleInfo.Builder.class);
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
-    private boolean isNewRecord_ = false;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
     /**
-     * <code>bool is_new_record = 4;</code>
-     * @return The isNewRecord.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
+    public int getLevelId() {
+      return levelId_;
     }
 
     public static final int DIFFICULTY_FIELD_NUMBER = 2;
@@ -118,17 +118,6 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
       return difficulty_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
-    }
-
     public static final int COST_TIME_FIELD_NUMBER = 3;
     private int costTime_ = 0;
     /**
@@ -138,6 +127,17 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public int getCostTime() {
       return costTime_;
+    }
+
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
+    private boolean isNewRecord_ = false;
+    /**
+     * <code>bool is_new_record = 4;</code>
+     * @return The isNewRecord.
+     */
+    @java.lang.Override
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
       }
       emu.grasscutter.net.proto.StaminaFightSettleInfo._StaminaFightSettleInfo other = (emu.grasscutter.net.proto.StaminaFightSettleInfo._StaminaFightSettleInfo) obj;
 
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
-      if (getDifficulty()
-          != other.getDifficulty()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getDifficulty()
+          != other.getDifficulty()) return false;
       if (getCostTime()
           != other.getCostTime()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +229,15 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficulty();
+      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCostTime();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficulty();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCostTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,10 +369,10 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isNewRecord_ = false;
-        difficulty_ = 0;
         levelId_ = 0;
+        difficulty_ = 0;
         costTime_ = 0;
+        isNewRecord_ = false;
         return this;
       }
 
@@ -407,16 +407,16 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
       private void buildPartial0(emu.grasscutter.net.proto.StaminaFightSettleInfo._StaminaFightSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.difficulty_ = difficulty_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.levelId_ = levelId_;
+          result.costTime_ = costTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.costTime_ = costTime_;
+          result.isNewRecord_ = isNewRecord_;
         }
       }
 
@@ -432,17 +432,17 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
 
       public Builder mergeFrom(emu.grasscutter.net.proto.StaminaFightSettleInfo._StaminaFightSettleInfo other) {
         if (other == emu.grasscutter.net.proto.StaminaFightSettleInfo._StaminaFightSettleInfo.getDefaultInstance()) return this;
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
         }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
-        }
         if (other.getCostTime() != 0) {
           setCostTime(other.getCostTime());
+        }
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -470,7 +470,7 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -480,12 +480,12 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
               } // case 16
               case 24: {
                 costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -505,34 +505,34 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private boolean isNewRecord_ ;
+      private int levelId_ ;
       /**
-       * <code>bool is_new_record = 4;</code>
-       * @return The isNewRecord.
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
        */
       @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
-       * @param value The isNewRecord to set.
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setIsNewRecord(boolean value) {
+      public Builder setLevelId(int value) {
 
-        isNewRecord_ = value;
+        levelId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_new_record = 4;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsNewRecord() {
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        isNewRecord_ = false;
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -569,38 +569,6 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
         return this;
       }
 
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int costTime_ ;
       /**
        * <code>uint32 cost_time = 3;</code>
@@ -618,7 +586,7 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
       public Builder setCostTime(int value) {
 
         costTime_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -627,8 +595,40 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
        * @return This builder for chaining.
        */
       public Builder clearCostTime() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         costTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 4;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 4;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -699,9 +699,9 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
   static {
     java.lang.String[] descriptorData = {
       "\n\035_StaminaFightSettleInfo.proto\"i\n\027_Stam" +
-      "inaFightSettleInfo\022\025\n\ris_new_record\030\004 \001(" +
-      "\010\022\022\n\ndifficulty\030\002 \001(\r\022\020\n\010level_id\030\001 \001(\r\022" +
-      "\021\n\tcost_time\030\003 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "inaFightSettleInfo\022\020\n\010level_id\030\001 \001(\r\022\022\n\n" +
+      "difficulty\030\002 \001(\r\022\021\n\tcost_time\030\003 \001(\r\022\025\n\ri" +
+      "s_new_record\030\004 \001(\010B\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +713,7 @@ public final class StaminaFightSettleInfo extends com.google.protobuf.GeneratedF
     internal_static__StaminaFightSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__StaminaFightSettleInfo_descriptor,
-        new java.lang.String[] { "IsNewRecord", "Difficulty", "LevelId", "CostTime", });
+        new java.lang.String[] { "LevelId", "Difficulty", "CostTime", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

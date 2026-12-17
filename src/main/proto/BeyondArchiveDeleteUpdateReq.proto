@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 9477
+message BeyondArchiveDeleteUpdateReq {
+  uint64 guid = 5;
+  uint32 ILPOANHGIIO = 6;
+}

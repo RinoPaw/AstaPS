@@ -1,7 +1,0 @@
-syntax = "proto3";
-
-option java_package = "emu.grasscutter.net.proto";
-
-message JourneyPickInfo {
-  repeated uint32 invited_id_list = 3;
-}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondBattleShopEventNode.proto";
+
+message OHHKDIDLAGI {
+  uint32 route_id = 3;
+  repeated BeyondBattleShopEventNode node_list = 14;
+}

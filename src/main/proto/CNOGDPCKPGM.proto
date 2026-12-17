@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LGFGPANDPCL.proto";
+
+message CNOGDPCKPGM {
+  uint32 EKGGGMJLOAO = 2;
+  repeated uint32 CIFHOGFGHAM = 3;
+  fixed32 expire_time = 4;
+  uint32 DLLCJDKPKMF = 11;
+  uint32 round = 12;
+  repeated LGFGPANDPCL BCLOGLMGIGD = 15;
+}

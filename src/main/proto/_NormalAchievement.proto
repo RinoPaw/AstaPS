@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _NormalAchievement {
+  int32 CKKAKOMJHDD = 1;
+  string EBMNPHHPGLF = 2;
+  int32 ALJLHFMHDBA = 3;
+  uint32 NOLGAEPHKLP = 7;
+  bool is_hidden = 11;
+}

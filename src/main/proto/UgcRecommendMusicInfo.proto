@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_MusicBriefInfo.proto";
+
+message UgcRecommendMusicInfo {
+  repeated _MusicBriefInfo KEIFLILGHJC = 11;
+  repeated _MusicBriefInfo MKMFFKGANFK = 13;
+}

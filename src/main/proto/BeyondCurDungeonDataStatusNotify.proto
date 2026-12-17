@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondDungeonInfo.proto";
+import "HJHOGHNMEKM.proto";
+
+// CmdId: 20643
+message BeyondCurDungeonDataStatusNotify {
+  repeated uint32 OCMCOFDKCKM = 1;
+  bool is_trial = 2;
+  string OGPJKJDIAHN = 5;
+  string runtime_data_md5 = 6;
+  BeyondDungeonInfo dungeon_info = 7;
+  string custom_asset_pack_md5 = 8;
+  repeated HJHOGHNMEKM LAJKPPKKALI = 11;
+}

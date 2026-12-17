@@ -31,6 +31,12 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 camp_id = 1;</code>
+     * @return The campId.
+     */
+    int getCampId();
+
+    /**
      * <code>.Vector pos = 2;</code>
      * @return Whether the pos field is set.
      */
@@ -44,12 +50,6 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
      * <code>.Vector pos = 2;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
-
-    /**
-     * <code>uint32 camp_id = 1;</code>
-     * @return The campId.
-     */
-    int getCampId();
   }
   /**
    * Protobuf type {@code AsterMidCampInfo}
@@ -94,6 +94,17 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
     }
 
     private int bitField0_;
+    public static final int CAMP_ID_FIELD_NUMBER = 1;
+    private int campId_ = 0;
+    /**
+     * <code>uint32 camp_id = 1;</code>
+     * @return The campId.
+     */
+    @java.lang.Override
+    public int getCampId() {
+      return campId_;
+    }
+
     public static final int POS_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
     /**
@@ -118,17 +129,6 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-
-    public static final int CAMP_ID_FIELD_NUMBER = 1;
-    private int campId_ = 0;
-    /**
-     * <code>uint32 camp_id = 1;</code>
-     * @return The campId.
-     */
-    @java.lang.Override
-    public int getCampId() {
-      return campId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -187,13 +187,13 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo other = (emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo) obj;
 
+      if (getCampId()
+          != other.getCampId()) return false;
       if (hasPos() != other.hasPos()) return false;
       if (hasPos()) {
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (getCampId()
-          != other.getCampId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CAMP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCampId();
       if (hasPos()) {
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
-      hash = (37 * hash) + CAMP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCampId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -348,12 +348,12 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        campId_ = 0;
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        campId_ = 0;
         return this;
       }
 
@@ -387,15 +387,15 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.campId_ = campId_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.campId_ = campId_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +412,11 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo other) {
         if (other == emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.getDefaultInstance()) return this;
-        if (other.hasPos()) {
-          mergePos(other.getPos());
-        }
         if (other.getCampId() != 0) {
           setCampId(other.getCampId());
+        }
+        if (other.hasPos()) {
+          mergePos(other.getPos());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -444,14 +444,14 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 campId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               default: {
@@ -471,6 +471,38 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
+      private int campId_ ;
+      /**
+       * <code>uint32 camp_id = 1;</code>
+       * @return The campId.
+       */
+      @java.lang.Override
+      public int getCampId() {
+        return campId_;
+      }
+      /**
+       * <code>uint32 camp_id = 1;</code>
+       * @param value The campId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCampId(int value) {
+
+        campId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 camp_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCampId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        campId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.VectorOuterClass.Vector pos_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.VectorOuterClass.Vector, emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder, emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder> posBuilder_;
@@ -479,7 +511,7 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>.Vector pos = 2;</code>
@@ -502,7 +534,7 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -516,7 +548,7 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -525,7 +557,7 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -536,7 +568,7 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -545,7 +577,7 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
        * <code>.Vector pos = 2;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -558,7 +590,7 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
        * <code>.Vector pos = 2;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -588,38 +620,6 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
           pos_ = null;
         }
         return posBuilder_;
-      }
-
-      private int campId_ ;
-      /**
-       * <code>uint32 camp_id = 1;</code>
-       * @return The campId.
-       */
-      @java.lang.Override
-      public int getCampId() {
-        return campId_;
-      }
-      /**
-       * <code>uint32 camp_id = 1;</code>
-       * @param value The campId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCampId(int value) {
-
-        campId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 camp_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCampId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        campId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:AsterMidCampInfo)
@@ -688,8 +688,8 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026AsterMidCampInfo.proto\032\014Vector.proto\"9" +
-      "\n\020AsterMidCampInfo\022\024\n\003pos\030\002 \001(\0132\007.Vector" +
-      "\022\017\n\007camp_id\030\001 \001(\rB\033\n\031emu.grasscutter.net" +
+      "\n\020AsterMidCampInfo\022\017\n\007camp_id\030\001 \001(\r\022\024\n\003p" +
+      "os\030\002 \001(\0132\007.VectorB\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -702,7 +702,7 @@ public final class AsterMidCampInfoOuterClass extends com.google.protobuf.Genera
     internal_static_AsterMidCampInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AsterMidCampInfo_descriptor,
-        new java.lang.String[] { "Pos", "CampId", });
+        new java.lang.String[] { "CampId", "Pos", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();
   }

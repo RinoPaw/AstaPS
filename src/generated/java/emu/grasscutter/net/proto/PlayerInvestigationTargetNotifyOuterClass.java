@@ -31,30 +31,34 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> 
         getInvestigationTargetListList();
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget getInvestigationTargetList(int index);
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     int getInvestigationTargetListCount();
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTargetOrBuilder> 
         getInvestigationTargetListOrBuilderList();
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTargetOrBuilder getInvestigationTargetListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 22057
+   * </pre>
+   *
    * Protobuf type {@code PlayerInvestigationTargetNotify}
    */
   public static final class PlayerInvestigationTargetNotify extends
@@ -97,18 +101,18 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
               emu.grasscutter.net.proto.PlayerInvestigationTargetNotifyOuterClass.PlayerInvestigationTargetNotify.class, emu.grasscutter.net.proto.PlayerInvestigationTargetNotifyOuterClass.PlayerInvestigationTargetNotify.Builder.class);
     }
 
-    public static final int INVESTIGATION_TARGET_LIST_FIELD_NUMBER = 8;
+    public static final int INVESTIGATION_TARGET_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> investigationTargetList_;
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> getInvestigationTargetListList() {
       return investigationTargetList_;
     }
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTargetOrBuilder> 
@@ -116,21 +120,21 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
       return investigationTargetList_;
     }
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     @java.lang.Override
     public int getInvestigationTargetListCount() {
       return investigationTargetList_.size();
     }
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget getInvestigationTargetList(int index) {
       return investigationTargetList_.get(index);
     }
     /**
-     * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+     * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTargetOrBuilder getInvestigationTargetListOrBuilder(
@@ -153,7 +157,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < investigationTargetList_.size(); i++) {
-        output.writeMessage(8, investigationTargetList_.get(i));
+        output.writeMessage(9, investigationTargetList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22057
+     * </pre>
+     *
      * Protobuf type {@code PlayerInvestigationTargetNotify}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
               case 0:
                 done = true;
                 break;
-              case 66: {
+              case 74: {
                 emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget m =
                     input.readMessage(
                         emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.parser(),
@@ -469,7 +477,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
                   investigationTargetListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 66
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
           emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget, emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.Builder, emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTargetOrBuilder> investigationTargetListBuilder_;
 
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> getInvestigationTargetListList() {
         if (investigationTargetListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         }
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public int getInvestigationTargetListCount() {
         if (investigationTargetListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         }
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget getInvestigationTargetList(int index) {
         if (investigationTargetListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         }
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public Builder setInvestigationTargetList(
           int index, emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget value) {
@@ -545,7 +553,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public Builder setInvestigationTargetList(
           int index, emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public Builder addInvestigationTargetList(emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget value) {
         if (investigationTargetListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public Builder addInvestigationTargetList(
           int index, emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget value) {
@@ -588,7 +596,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public Builder addInvestigationTargetList(
           emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public Builder addInvestigationTargetList(
           int index, emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public Builder addAllInvestigationTargetList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget> values) {
@@ -631,7 +639,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public Builder clearInvestigationTargetList() {
         if (investigationTargetListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public Builder removeInvestigationTargetList(int index) {
         if (investigationTargetListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         return this;
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.Builder getInvestigationTargetListBuilder(
           int index) {
         return internalGetInvestigationTargetListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTargetOrBuilder getInvestigationTargetListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         }
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTargetOrBuilder> 
            getInvestigationTargetListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
         }
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.Builder addInvestigationTargetListBuilder() {
         return internalGetInvestigationTargetListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.getDefaultInstance());
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.Builder addInvestigationTargetListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
             index, emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.getDefaultInstance());
       }
       /**
-       * <code>repeated .InvestigationTarget investigation_target_list = 8;</code>
+       * <code>repeated .InvestigationTarget investigation_target_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.InvestigationTargetOuterClass.InvestigationTarget.Builder> 
            getInvestigationTargetListBuilderList() {
@@ -789,7 +797,7 @@ public final class PlayerInvestigationTargetNotifyOuterClass extends com.google.
       "\n%PlayerInvestigationTargetNotify.proto\032" +
       "\031InvestigationTarget.proto\"Z\n\037PlayerInve" +
       "stigationTargetNotify\0227\n\031investigation_t" +
-      "arget_list\030\010 \003(\0132\024.InvestigationTargetB\033" +
+      "arget_list\030\t \003(\0132\024.InvestigationTargetB\033" +
       "\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

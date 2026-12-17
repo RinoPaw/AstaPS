@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_LanV5GreetingCardGetReceivedCardDetailRspOuterClass";
+
+import "_LanV5GreetingCardPicture.proto";
+
+// CmdId: 28735
+message _LanV5GreetingCardGetReceivedCardDetailRsp {
+  int32 retcode = 13;
+  uint32 pic_id = 14;
+  _LanV5GreetingCardPicture _lan_v5_greeting_card_picture = 15;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum AIHJCLPBEBC {
+  AIHJCLPBEBC_NONE = 0;
+  AIHJCLPBEBC_FINISH = 1;
+  AIHJCLPBEBC_PRE_START = 2;
+  AIHJCLPBEBC_START = 3;
+}

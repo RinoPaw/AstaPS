@@ -5,8 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "Item.proto";
 import "StoreType.proto";
 
+// CmdId: 28546
 message PlayerStoreNotify {
-  repeated Item item_list = 2;
-  StoreType store_type = 14;
-  uint32 weight_limit = 8;
+  StoreType store_type = 2;
+  uint32 weight_limit = 10;
+  repeated Item item_list = 14;
 }

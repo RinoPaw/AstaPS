@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LGIGENBEAGG.proto";
+import "OFLKMCDNAGK.proto";
+
+message JKFENMEALHB {
+  uint32 IGJBKABKAAK = 3;
+  LGIGENBEAGG DAIMKDAAHDI = 7;
+  OFLKMCDNAGK NANMCOKCNIM = 11;
+  uint32 round = 12;
+  uint32 FGINABGDEEI = 13;
+}

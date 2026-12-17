@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondAbsoluteRoutePointConfig.proto";
+
+message BeyondAbsoluteRouteConfig {
+  int32 absolute_route_id = 1;
+  repeated BeyondAbsoluteRoutePointConfig absolute_point_list = 3;
+}

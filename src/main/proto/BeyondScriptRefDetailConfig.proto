@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondClientScriptVariableConfig.proto";
+import "BeyondScriptReferenceConfig.proto";
+
+message BeyondScriptRefDetailConfig {
+  BeyondScriptReferenceConfig script_reference = 1;
+  repeated BeyondClientScriptVariableConfig NDFMJBBAGOG = 3;
+}

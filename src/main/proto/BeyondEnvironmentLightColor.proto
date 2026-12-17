@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondEnvironmentLightColor {
+  BeyondEnvironmentLightColor_BEYOND_ENVIRONMENT_LIGHT_COLOR_DEFAULT = 0;
+  BeyondEnvironmentLightColor_BEYOND_ENVIRONMENT_LIGHT_COLOR_WHITE = 1;
+  BeyondEnvironmentLightColor_BEYOND_ENVIRONMENT_LIGHT_COLOR_GREEN = 2;
+  BeyondEnvironmentLightColor_BEYOND_ENVIRONMENT_LIGHT_COLOR_BLUE = 3;
+  BeyondEnvironmentLightColor_BEYOND_ENVIRONMENT_LIGHT_COLOR_ORANGE = 4;
+  BeyondEnvironmentLightColor_BEYOND_ENVIRONMENT_LIGHT_COLOR_RED = 5;
+}

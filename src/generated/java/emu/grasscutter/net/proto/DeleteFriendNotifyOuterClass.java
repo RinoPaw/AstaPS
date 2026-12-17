@@ -31,12 +31,16 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 9;</code>
      * @return The targetUid.
      */
     int getTargetUid();
   }
   /**
+   * <pre>
+   * CmdId: 424
+   * </pre>
+   *
    * Protobuf type {@code DeleteFriendNotify}
    */
   public static final class DeleteFriendNotify extends
@@ -78,10 +82,10 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.DeleteFriendNotifyOuterClass.DeleteFriendNotify.class, emu.grasscutter.net.proto.DeleteFriendNotifyOuterClass.DeleteFriendNotify.Builder.class);
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 6;
+    public static final int TARGET_UID_FIELD_NUMBER = 9;
     private int targetUid_ = 0;
     /**
-     * <code>uint32 target_uid = 6;</code>
+     * <code>uint32 target_uid = 9;</code>
      * @return The targetUid.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (targetUid_ != 0) {
-        output.writeUInt32(6, targetUid_);
+        output.writeUInt32(9, targetUid_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
       int size = 0;
       if (targetUid_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, targetUid_);
+          .computeUInt32Size(9, targetUid_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 424
+     * </pre>
+     *
      * Protobuf type {@code DeleteFriendNotify}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 72: {
                 targetUid_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
 
       private int targetUid_ ;
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 9;</code>
        * @return The targetUid.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
         return targetUid_;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 9;</code>
        * @param value The targetUid to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>uint32 target_uid = 6;</code>
+       * <code>uint32 target_uid = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearTargetUid() {
@@ -482,7 +490,7 @@ public final class DeleteFriendNotifyOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030DeleteFriendNotify.proto\"(\n\022DeleteFrie" +
-      "ndNotify\022\022\n\ntarget_uid\030\006 \001(\rB\033\n\031emu.gras" +
+      "ndNotify\022\022\n\ntarget_uid\030\t \001(\rB\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

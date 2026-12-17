@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FPCDKKBFIKD.proto";
+import "TargetBpInfo.proto";
+import "WindowRuntimeInfo.proto";
+
+message BeyondPerformanceLimitContext {
+  FPCDKKBFIKD KHLABOPCEHO = 1;
+  uint64 GCLPCNKBIFF = 2;
+  uint64 BOHFIFFHODO = 3;
+  uint32 KPOHMHPFIGO = 4;
+  oneof detail {
+    TargetBpInfo target_bp_info = 11;
+    WindowRuntimeInfo window_runtime_info = 12;
+  }
+}

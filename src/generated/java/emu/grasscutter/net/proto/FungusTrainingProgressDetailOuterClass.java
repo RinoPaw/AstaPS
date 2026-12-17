@@ -31,6 +31,18 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 dungeon_id = 1;</code>
+     * @return The dungeonId.
+     */
+    int getDungeonId();
+
+    /**
+     * <code>uint32 cur_round = 2;</code>
+     * @return The curRound.
+     */
+    int getCurRound();
+
+    /**
      * <code>repeated .FungusFighterMonsterDetail monster_detail_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail> 
@@ -55,21 +67,44 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
         int index);
 
     /**
-     * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
-     * @return A list containing the bJKNGIJCKOE.
+     * <code>repeated uint32 MPLMENKDOGM = 4;</code>
+     * @return A list containing the mPLMENKDOGM.
      */
-    java.util.List<java.lang.Integer> getBJKNGIJCKOEList();
+    java.util.List<java.lang.Integer> getMPLMENKDOGMList();
     /**
-     * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
-     * @return The count of bJKNGIJCKOE.
+     * <code>repeated uint32 MPLMENKDOGM = 4;</code>
+     * @return The count of mPLMENKDOGM.
      */
-    int getBJKNGIJCKOECount();
+    int getMPLMENKDOGMCount();
     /**
-     * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
+     * <code>repeated uint32 MPLMENKDOGM = 4;</code>
      * @param index The index of the element to return.
-     * @return The bJKNGIJCKOE at the given index.
+     * @return The mPLMENKDOGM at the given index.
      */
-    int getBJKNGIJCKOE(int index);
+    int getMPLMENKDOGM(int index);
+
+    /**
+     * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+     * @return A list containing the pHOGOGHEJPK.
+     */
+    java.util.List<java.lang.Integer> getPHOGOGHEJPKList();
+    /**
+     * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+     * @return The count of pHOGOGHEJPK.
+     */
+    int getPHOGOGHEJPKCount();
+    /**
+     * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+     * @param index The index of the element to return.
+     * @return The pHOGOGHEJPK at the given index.
+     */
+    int getPHOGOGHEJPK(int index);
+
+    /**
+     * <code>uint32 total_used_time = 6;</code>
+     * @return The totalUsedTime.
+     */
+    int getTotalUsedTime();
 
     /**
      * <code>repeated .FungusTrainingPoolPreviewDetail monster_pool_preview_list = 7;</code>
@@ -94,41 +129,6 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
      */
     emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetailOrBuilder getMonsterPoolPreviewListOrBuilder(
         int index);
-
-    /**
-     * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-     * @return A list containing the hLMGKMNFOOF.
-     */
-    java.util.List<java.lang.Integer> getHLMGKMNFOOFList();
-    /**
-     * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-     * @return The count of hLMGKMNFOOF.
-     */
-    int getHLMGKMNFOOFCount();
-    /**
-     * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The hLMGKMNFOOF at the given index.
-     */
-    int getHLMGKMNFOOF(int index);
-
-    /**
-     * <code>uint32 cur_round = 2;</code>
-     * @return The curRound.
-     */
-    int getCurRound();
-
-    /**
-     * <code>uint32 total_used_time = 6;</code>
-     * @return The totalUsedTime.
-     */
-    int getTotalUsedTime();
-
-    /**
-     * <code>uint32 dungeon_id = 1;</code>
-     * @return The dungeonId.
-     */
-    int getDungeonId();
   }
   /**
    * Protobuf type {@code FungusTrainingProgressDetail}
@@ -153,9 +153,9 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
     }
     private FungusTrainingProgressDetail() {
       monsterDetailList_ = java.util.Collections.emptyList();
-      bJKNGIJCKOE_ = emptyIntList();
+      mPLMENKDOGM_ = emptyIntList();
+      pHOGOGHEJPK_ = emptyIntList();
       monsterPoolPreviewList_ = java.util.Collections.emptyList();
-      hLMGKMNFOOF_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -174,6 +174,28 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       return emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.internal_static_FungusTrainingProgressDetail_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail.class, emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail.Builder.class);
+    }
+
+    public static final int DUNGEON_ID_FIELD_NUMBER = 1;
+    private int dungeonId_ = 0;
+    /**
+     * <code>uint32 dungeon_id = 1;</code>
+     * @return The dungeonId.
+     */
+    @java.lang.Override
+    public int getDungeonId() {
+      return dungeonId_;
+    }
+
+    public static final int CUR_ROUND_FIELD_NUMBER = 2;
+    private int curRound_ = 0;
+    /**
+     * <code>uint32 cur_round = 2;</code>
+     * @return The curRound.
+     */
+    @java.lang.Override
+    public int getCurRound() {
+      return curRound_;
     }
 
     public static final int MONSTER_DETAIL_LIST_FIELD_NUMBER = 3;
@@ -217,35 +239,76 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       return monsterDetailList_.get(index);
     }
 
-    public static final int BJKNGIJCKOE_FIELD_NUMBER = 20000;
+    public static final int MPLMENKDOGM_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList bJKNGIJCKOE_ =
+    private com.google.protobuf.Internal.IntList mPLMENKDOGM_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
-     * @return A list containing the bJKNGIJCKOE.
+     * <code>repeated uint32 MPLMENKDOGM = 4;</code>
+     * @return A list containing the mPLMENKDOGM.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getBJKNGIJCKOEList() {
-      return bJKNGIJCKOE_;
+        getMPLMENKDOGMList() {
+      return mPLMENKDOGM_;
     }
     /**
-     * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
-     * @return The count of bJKNGIJCKOE.
+     * <code>repeated uint32 MPLMENKDOGM = 4;</code>
+     * @return The count of mPLMENKDOGM.
      */
-    public int getBJKNGIJCKOECount() {
-      return bJKNGIJCKOE_.size();
+    public int getMPLMENKDOGMCount() {
+      return mPLMENKDOGM_.size();
     }
     /**
-     * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
+     * <code>repeated uint32 MPLMENKDOGM = 4;</code>
      * @param index The index of the element to return.
-     * @return The bJKNGIJCKOE at the given index.
+     * @return The mPLMENKDOGM at the given index.
      */
-    public int getBJKNGIJCKOE(int index) {
-      return bJKNGIJCKOE_.getInt(index);
+    public int getMPLMENKDOGM(int index) {
+      return mPLMENKDOGM_.getInt(index);
     }
-    private int bJKNGIJCKOEMemoizedSerializedSize = -1;
+    private int mPLMENKDOGMMemoizedSerializedSize = -1;
+
+    public static final int PHOGOGHEJPK_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList pHOGOGHEJPK_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+     * @return A list containing the pHOGOGHEJPK.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getPHOGOGHEJPKList() {
+      return pHOGOGHEJPK_;
+    }
+    /**
+     * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+     * @return The count of pHOGOGHEJPK.
+     */
+    public int getPHOGOGHEJPKCount() {
+      return pHOGOGHEJPK_.size();
+    }
+    /**
+     * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+     * @param index The index of the element to return.
+     * @return The pHOGOGHEJPK at the given index.
+     */
+    public int getPHOGOGHEJPK(int index) {
+      return pHOGOGHEJPK_.getInt(index);
+    }
+    private int pHOGOGHEJPKMemoizedSerializedSize = -1;
+
+    public static final int TOTAL_USED_TIME_FIELD_NUMBER = 6;
+    private int totalUsedTime_ = 0;
+    /**
+     * <code>uint32 total_used_time = 6;</code>
+     * @return The totalUsedTime.
+     */
+    @java.lang.Override
+    public int getTotalUsedTime() {
+      return totalUsedTime_;
+    }
 
     public static final int MONSTER_POOL_PREVIEW_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
@@ -288,69 +351,6 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       return monsterPoolPreviewList_.get(index);
     }
 
-    public static final int HLMGKMNFOOF_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hLMGKMNFOOF_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-     * @return A list containing the hLMGKMNFOOF.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getHLMGKMNFOOFList() {
-      return hLMGKMNFOOF_;
-    }
-    /**
-     * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-     * @return The count of hLMGKMNFOOF.
-     */
-    public int getHLMGKMNFOOFCount() {
-      return hLMGKMNFOOF_.size();
-    }
-    /**
-     * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The hLMGKMNFOOF at the given index.
-     */
-    public int getHLMGKMNFOOF(int index) {
-      return hLMGKMNFOOF_.getInt(index);
-    }
-    private int hLMGKMNFOOFMemoizedSerializedSize = -1;
-
-    public static final int CUR_ROUND_FIELD_NUMBER = 2;
-    private int curRound_ = 0;
-    /**
-     * <code>uint32 cur_round = 2;</code>
-     * @return The curRound.
-     */
-    @java.lang.Override
-    public int getCurRound() {
-      return curRound_;
-    }
-
-    public static final int TOTAL_USED_TIME_FIELD_NUMBER = 6;
-    private int totalUsedTime_ = 0;
-    /**
-     * <code>uint32 total_used_time = 6;</code>
-     * @return The totalUsedTime.
-     */
-    @java.lang.Override
-    public int getTotalUsedTime() {
-      return totalUsedTime_;
-    }
-
-    public static final int DUNGEON_ID_FIELD_NUMBER = 1;
-    private int dungeonId_ = 0;
-    /**
-     * <code>uint32 dungeon_id = 1;</code>
-     * @return The dungeonId.
-     */
-    @java.lang.Override
-    public int getDungeonId() {
-      return dungeonId_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -375,25 +375,25 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       for (int i = 0; i < monsterDetailList_.size(); i++) {
         output.writeMessage(3, monsterDetailList_.get(i));
       }
+      if (getMPLMENKDOGMList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(mPLMENKDOGMMemoizedSerializedSize);
+      }
+      for (int i = 0; i < mPLMENKDOGM_.size(); i++) {
+        output.writeUInt32NoTag(mPLMENKDOGM_.getInt(i));
+      }
+      if (getPHOGOGHEJPKList().size() > 0) {
+        output.writeUInt32NoTag(42);
+        output.writeUInt32NoTag(pHOGOGHEJPKMemoizedSerializedSize);
+      }
+      for (int i = 0; i < pHOGOGHEJPK_.size(); i++) {
+        output.writeUInt32NoTag(pHOGOGHEJPK_.getInt(i));
+      }
       if (totalUsedTime_ != 0) {
         output.writeUInt32(6, totalUsedTime_);
       }
       for (int i = 0; i < monsterPoolPreviewList_.size(); i++) {
         output.writeMessage(7, monsterPoolPreviewList_.get(i));
-      }
-      if (getBJKNGIJCKOEList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(bJKNGIJCKOEMemoizedSerializedSize);
-      }
-      for (int i = 0; i < bJKNGIJCKOE_.size(); i++) {
-        output.writeUInt32NoTag(bJKNGIJCKOE_.getInt(i));
-      }
-      if (getHLMGKMNFOOFList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(hLMGKMNFOOFMemoizedSerializedSize);
-      }
-      for (int i = 0; i < hLMGKMNFOOF_.size(); i++) {
-        output.writeUInt32NoTag(hLMGKMNFOOF_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -416,6 +416,34 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
             }
             size += 1 * count;
           }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < mPLMENKDOGM_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(mPLMENKDOGM_.getInt(i));
+        }
+        size += dataSize;
+        if (!getMPLMENKDOGMList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        mPLMENKDOGMMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < pHOGOGHEJPK_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(pHOGOGHEJPK_.getInt(i));
+        }
+        size += dataSize;
+        if (!getPHOGOGHEJPKList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        pHOGOGHEJPKMemoizedSerializedSize = dataSize;
+      }
       if (totalUsedTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(6, totalUsedTime_);
@@ -429,34 +457,6 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
             }
             size += 1 * count;
           }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < bJKNGIJCKOE_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(bJKNGIJCKOE_.getInt(i));
-        }
-        size += dataSize;
-        if (!getBJKNGIJCKOEList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        bJKNGIJCKOEMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < hLMGKMNFOOF_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(hLMGKMNFOOF_.getInt(i));
-        }
-        size += dataSize;
-        if (!getHLMGKMNFOOFList().isEmpty()) {
-          size += 3;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        hLMGKMNFOOFMemoizedSerializedSize = dataSize;
-      }
       return size;
     }
     @java.lang.Override
@@ -481,20 +481,20 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail other = (emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail) obj;
 
-      if (!getMonsterDetailListList()
-          .equals(other.getMonsterDetailListList())) return false;
-      if (!getBJKNGIJCKOEList()
-          .equals(other.getBJKNGIJCKOEList())) return false;
-      if (!getMonsterPoolPreviewListList()
-          .equals(other.getMonsterPoolPreviewListList())) return false;
-      if (!getHLMGKMNFOOFList()
-          .equals(other.getHLMGKMNFOOFList())) return false;
-      if (getCurRound()
-          != other.getCurRound()) return false;
-      if (getTotalUsedTime()
-          != other.getTotalUsedTime()) return false;
       if (getDungeonId()
           != other.getDungeonId()) return false;
+      if (getCurRound()
+          != other.getCurRound()) return false;
+      if (!getMonsterDetailListList()
+          .equals(other.getMonsterDetailListList())) return false;
+      if (!getMPLMENKDOGMList()
+          .equals(other.getMPLMENKDOGMList())) return false;
+      if (!getPHOGOGHEJPKList()
+          .equals(other.getPHOGOGHEJPKList())) return false;
+      if (getTotalUsedTime()
+          != other.getTotalUsedTime()) return false;
+      if (!getMonsterPoolPreviewListList()
+          .equals(other.getMonsterPoolPreviewListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -506,28 +506,28 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDungeonId();
+      hash = (37 * hash) + CUR_ROUND_FIELD_NUMBER;
+      hash = (53 * hash) + getCurRound();
       if (getMonsterDetailListCount() > 0) {
         hash = (37 * hash) + MONSTER_DETAIL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getMonsterDetailListList().hashCode();
       }
-      if (getBJKNGIJCKOECount() > 0) {
-        hash = (37 * hash) + BJKNGIJCKOE_FIELD_NUMBER;
-        hash = (53 * hash) + getBJKNGIJCKOEList().hashCode();
+      if (getMPLMENKDOGMCount() > 0) {
+        hash = (37 * hash) + MPLMENKDOGM_FIELD_NUMBER;
+        hash = (53 * hash) + getMPLMENKDOGMList().hashCode();
       }
+      if (getPHOGOGHEJPKCount() > 0) {
+        hash = (37 * hash) + PHOGOGHEJPK_FIELD_NUMBER;
+        hash = (53 * hash) + getPHOGOGHEJPKList().hashCode();
+      }
+      hash = (37 * hash) + TOTAL_USED_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getTotalUsedTime();
       if (getMonsterPoolPreviewListCount() > 0) {
         hash = (37 * hash) + MONSTER_POOL_PREVIEW_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getMonsterPoolPreviewListList().hashCode();
       }
-      if (getHLMGKMNFOOFCount() > 0) {
-        hash = (37 * hash) + HLMGKMNFOOF_FIELD_NUMBER;
-        hash = (53 * hash) + getHLMGKMNFOOFList().hashCode();
-      }
-      hash = (37 * hash) + CUR_ROUND_FIELD_NUMBER;
-      hash = (53 * hash) + getCurRound();
-      hash = (37 * hash) + TOTAL_USED_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getTotalUsedTime();
-      hash = (37 * hash) + DUNGEON_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDungeonId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -659,25 +659,25 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        dungeonId_ = 0;
+        curRound_ = 0;
         if (monsterDetailListBuilder_ == null) {
           monsterDetailList_ = java.util.Collections.emptyList();
         } else {
           monsterDetailList_ = null;
           monsterDetailListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        bJKNGIJCKOE_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        mPLMENKDOGM_ = emptyIntList();
+        pHOGOGHEJPK_ = emptyIntList();
+        totalUsedTime_ = 0;
         if (monsterPoolPreviewListBuilder_ == null) {
           monsterPoolPreviewList_ = java.util.Collections.emptyList();
         } else {
           monsterPoolPreviewList_ = null;
           monsterPoolPreviewListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        hLMGKMNFOOF_ = emptyIntList();
-        curRound_ = 0;
-        totalUsedTime_ = 0;
-        dungeonId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000040);
         return this;
       }
 
@@ -712,18 +712,18 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail result) {
         if (monsterDetailListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             monsterDetailList_ = java.util.Collections.unmodifiableList(monsterDetailList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.monsterDetailList_ = monsterDetailList_;
         } else {
           result.monsterDetailList_ = monsterDetailListBuilder_.build();
         }
         if (monsterPoolPreviewListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000040) != 0)) {
             monsterPoolPreviewList_ = java.util.Collections.unmodifiableList(monsterPoolPreviewList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000040);
           }
           result.monsterPoolPreviewList_ = monsterPoolPreviewList_;
         } else {
@@ -733,22 +733,22 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
 
       private void buildPartial0(emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.dungeonId_ = dungeonId_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          bJKNGIJCKOE_.makeImmutable();
-          result.bJKNGIJCKOE_ = bJKNGIJCKOE_;
+          result.curRound_ = curRound_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          hLMGKMNFOOF_.makeImmutable();
-          result.hLMGKMNFOOF_ = hLMGKMNFOOF_;
+          mPLMENKDOGM_.makeImmutable();
+          result.mPLMENKDOGM_ = mPLMENKDOGM_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.curRound_ = curRound_;
+          pHOGOGHEJPK_.makeImmutable();
+          result.pHOGOGHEJPK_ = pHOGOGHEJPK_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.totalUsedTime_ = totalUsedTime_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.dungeonId_ = dungeonId_;
         }
       }
 
@@ -764,11 +764,17 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail other) {
         if (other == emu.grasscutter.net.proto.FungusTrainingProgressDetailOuterClass.FungusTrainingProgressDetail.getDefaultInstance()) return this;
+        if (other.getDungeonId() != 0) {
+          setDungeonId(other.getDungeonId());
+        }
+        if (other.getCurRound() != 0) {
+          setCurRound(other.getCurRound());
+        }
         if (monsterDetailListBuilder_ == null) {
           if (!other.monsterDetailList_.isEmpty()) {
             if (monsterDetailList_.isEmpty()) {
               monsterDetailList_ = other.monsterDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureMonsterDetailListIsMutable();
               monsterDetailList_.addAll(other.monsterDetailList_);
@@ -781,7 +787,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
               monsterDetailListBuilder_.dispose();
               monsterDetailListBuilder_ = null;
               monsterDetailList_ = other.monsterDetailList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               monsterDetailListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetMonsterDetailListFieldBuilder() : null;
@@ -790,22 +796,36 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
             }
           }
         }
-        if (!other.bJKNGIJCKOE_.isEmpty()) {
-          if (bJKNGIJCKOE_.isEmpty()) {
-            bJKNGIJCKOE_ = other.bJKNGIJCKOE_;
-            bJKNGIJCKOE_.makeImmutable();
-            bitField0_ |= 0x00000002;
+        if (!other.mPLMENKDOGM_.isEmpty()) {
+          if (mPLMENKDOGM_.isEmpty()) {
+            mPLMENKDOGM_ = other.mPLMENKDOGM_;
+            mPLMENKDOGM_.makeImmutable();
+            bitField0_ |= 0x00000008;
           } else {
-            ensureBJKNGIJCKOEIsMutable();
-            bJKNGIJCKOE_.addAll(other.bJKNGIJCKOE_);
+            ensureMPLMENKDOGMIsMutable();
+            mPLMENKDOGM_.addAll(other.mPLMENKDOGM_);
           }
           onChanged();
+        }
+        if (!other.pHOGOGHEJPK_.isEmpty()) {
+          if (pHOGOGHEJPK_.isEmpty()) {
+            pHOGOGHEJPK_ = other.pHOGOGHEJPK_;
+            pHOGOGHEJPK_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensurePHOGOGHEJPKIsMutable();
+            pHOGOGHEJPK_.addAll(other.pHOGOGHEJPK_);
+          }
+          onChanged();
+        }
+        if (other.getTotalUsedTime() != 0) {
+          setTotalUsedTime(other.getTotalUsedTime());
         }
         if (monsterPoolPreviewListBuilder_ == null) {
           if (!other.monsterPoolPreviewList_.isEmpty()) {
             if (monsterPoolPreviewList_.isEmpty()) {
               monsterPoolPreviewList_ = other.monsterPoolPreviewList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000040);
             } else {
               ensureMonsterPoolPreviewListIsMutable();
               monsterPoolPreviewList_.addAll(other.monsterPoolPreviewList_);
@@ -818,7 +838,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
               monsterPoolPreviewListBuilder_.dispose();
               monsterPoolPreviewListBuilder_ = null;
               monsterPoolPreviewList_ = other.monsterPoolPreviewList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000040);
               monsterPoolPreviewListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetMonsterPoolPreviewListFieldBuilder() : null;
@@ -826,26 +846,6 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
               monsterPoolPreviewListBuilder_.addAllMessages(other.monsterPoolPreviewList_);
             }
           }
-        }
-        if (!other.hLMGKMNFOOF_.isEmpty()) {
-          if (hLMGKMNFOOF_.isEmpty()) {
-            hLMGKMNFOOF_ = other.hLMGKMNFOOF_;
-            hLMGKMNFOOF_.makeImmutable();
-            bitField0_ |= 0x00000008;
-          } else {
-            ensureHLMGKMNFOOFIsMutable();
-            hLMGKMNFOOF_.addAll(other.hLMGKMNFOOF_);
-          }
-          onChanged();
-        }
-        if (other.getCurRound() != 0) {
-          setCurRound(other.getCurRound());
-        }
-        if (other.getTotalUsedTime() != 0) {
-          setTotalUsedTime(other.getTotalUsedTime());
-        }
-        if (other.getDungeonId() != 0) {
-          setDungeonId(other.getDungeonId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -873,12 +873,12 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
                 break;
               case 8: {
                 dungeonId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 curRound_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
@@ -894,6 +894,38 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
                 }
                 break;
               } // case 26
+              case 32: {
+                int v = input.readUInt32();
+                ensureMPLMENKDOGMIsMutable();
+                mPLMENKDOGM_.addInt(v);
+                break;
+              } // case 32
+              case 34: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureMPLMENKDOGMIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  mPLMENKDOGM_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 34
+              case 40: {
+                int v = input.readUInt32();
+                ensurePHOGOGHEJPKIsMutable();
+                pHOGOGHEJPK_.addInt(v);
+                break;
+              } // case 40
+              case 42: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensurePHOGOGHEJPKIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  pHOGOGHEJPK_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 42
               case 48: {
                 totalUsedTime_ = input.readUInt32();
                 bitField0_ |= 0x00000020;
@@ -912,38 +944,6 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
                 }
                 break;
               } // case 58
-              case 160000: {
-                int v = input.readUInt32();
-                ensureBJKNGIJCKOEIsMutable();
-                bJKNGIJCKOE_.addInt(v);
-                break;
-              } // case 160000
-              case 160002: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureBJKNGIJCKOEIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  bJKNGIJCKOE_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160002
-              case 160008: {
-                int v = input.readUInt32();
-                ensureHLMGKMNFOOFIsMutable();
-                hLMGKMNFOOF_.addInt(v);
-                break;
-              } // case 160008
-              case 160010: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureHLMGKMNFOOFIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  hLMGKMNFOOF_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 160010
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -961,12 +961,76 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       }
       private int bitField0_;
 
+      private int dungeonId_ ;
+      /**
+       * <code>uint32 dungeon_id = 1;</code>
+       * @return The dungeonId.
+       */
+      @java.lang.Override
+      public int getDungeonId() {
+        return dungeonId_;
+      }
+      /**
+       * <code>uint32 dungeon_id = 1;</code>
+       * @param value The dungeonId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDungeonId(int value) {
+
+        dungeonId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 dungeon_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDungeonId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        dungeonId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int curRound_ ;
+      /**
+       * <code>uint32 cur_round = 2;</code>
+       * @return The curRound.
+       */
+      @java.lang.Override
+      public int getCurRound() {
+        return curRound_;
+      }
+      /**
+       * <code>uint32 cur_round = 2;</code>
+       * @param value The curRound to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurRound(int value) {
+
+        curRound_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cur_round = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurRound() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        curRound_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail> monsterDetailList_ =
         java.util.Collections.emptyList();
       private void ensureMonsterDetailListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           monsterDetailList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail>(monsterDetailList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -1110,7 +1174,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       public Builder clearMonsterDetailList() {
         if (monsterDetailListBuilder_ == null) {
           monsterDetailList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           monsterDetailListBuilder_.clear();
@@ -1187,7 +1251,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
           monsterDetailListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail, emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetail.Builder, emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.FungusFighterMonsterDetailOrBuilder>(
                   monsterDetailList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           monsterDetailList_ = null;
@@ -1195,86 +1259,202 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
         return monsterDetailListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList bJKNGIJCKOE_ = emptyIntList();
-      private void ensureBJKNGIJCKOEIsMutable() {
-        if (!bJKNGIJCKOE_.isModifiable()) {
-          bJKNGIJCKOE_ = makeMutableCopy(bJKNGIJCKOE_);
+      private com.google.protobuf.Internal.IntList mPLMENKDOGM_ = emptyIntList();
+      private void ensureMPLMENKDOGMIsMutable() {
+        if (!mPLMENKDOGM_.isModifiable()) {
+          mPLMENKDOGM_ = makeMutableCopy(mPLMENKDOGM_);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
-       * @return A list containing the bJKNGIJCKOE.
+       * <code>repeated uint32 MPLMENKDOGM = 4;</code>
+       * @return A list containing the mPLMENKDOGM.
        */
       public java.util.List<java.lang.Integer>
-          getBJKNGIJCKOEList() {
-        bJKNGIJCKOE_.makeImmutable();
-        return bJKNGIJCKOE_;
+          getMPLMENKDOGMList() {
+        mPLMENKDOGM_.makeImmutable();
+        return mPLMENKDOGM_;
       }
       /**
-       * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
-       * @return The count of bJKNGIJCKOE.
+       * <code>repeated uint32 MPLMENKDOGM = 4;</code>
+       * @return The count of mPLMENKDOGM.
        */
-      public int getBJKNGIJCKOECount() {
-        return bJKNGIJCKOE_.size();
+      public int getMPLMENKDOGMCount() {
+        return mPLMENKDOGM_.size();
       }
       /**
-       * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
+       * <code>repeated uint32 MPLMENKDOGM = 4;</code>
        * @param index The index of the element to return.
-       * @return The bJKNGIJCKOE at the given index.
+       * @return The mPLMENKDOGM at the given index.
        */
-      public int getBJKNGIJCKOE(int index) {
-        return bJKNGIJCKOE_.getInt(index);
+      public int getMPLMENKDOGM(int index) {
+        return mPLMENKDOGM_.getInt(index);
       }
       /**
-       * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
+       * <code>repeated uint32 MPLMENKDOGM = 4;</code>
        * @param index The index to set the value at.
-       * @param value The bJKNGIJCKOE to set.
+       * @param value The mPLMENKDOGM to set.
        * @return This builder for chaining.
        */
-      public Builder setBJKNGIJCKOE(
+      public Builder setMPLMENKDOGM(
           int index, int value) {
 
-        ensureBJKNGIJCKOEIsMutable();
-        bJKNGIJCKOE_.setInt(index, value);
-        bitField0_ |= 0x00000002;
+        ensureMPLMENKDOGMIsMutable();
+        mPLMENKDOGM_.setInt(index, value);
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
-       * @param value The bJKNGIJCKOE to add.
+       * <code>repeated uint32 MPLMENKDOGM = 4;</code>
+       * @param value The mPLMENKDOGM to add.
        * @return This builder for chaining.
        */
-      public Builder addBJKNGIJCKOE(int value) {
+      public Builder addMPLMENKDOGM(int value) {
 
-        ensureBJKNGIJCKOEIsMutable();
-        bJKNGIJCKOE_.addInt(value);
-        bitField0_ |= 0x00000002;
+        ensureMPLMENKDOGMIsMutable();
+        mPLMENKDOGM_.addInt(value);
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
-       * @param values The bJKNGIJCKOE to add.
+       * <code>repeated uint32 MPLMENKDOGM = 4;</code>
+       * @param values The mPLMENKDOGM to add.
        * @return This builder for chaining.
        */
-      public Builder addAllBJKNGIJCKOE(
+      public Builder addAllMPLMENKDOGM(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureBJKNGIJCKOEIsMutable();
+        ensureMPLMENKDOGMIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, bJKNGIJCKOE_);
-        bitField0_ |= 0x00000002;
+            values, mPLMENKDOGM_);
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 BJKNGIJCKOE = 20000;</code>
+       * <code>repeated uint32 MPLMENKDOGM = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBJKNGIJCKOE() {
-        bJKNGIJCKOE_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
+      public Builder clearMPLMENKDOGM() {
+        mPLMENKDOGM_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000008);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList pHOGOGHEJPK_ = emptyIntList();
+      private void ensurePHOGOGHEJPKIsMutable() {
+        if (!pHOGOGHEJPK_.isModifiable()) {
+          pHOGOGHEJPK_ = makeMutableCopy(pHOGOGHEJPK_);
+        }
+        bitField0_ |= 0x00000010;
+      }
+      /**
+       * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+       * @return A list containing the pHOGOGHEJPK.
+       */
+      public java.util.List<java.lang.Integer>
+          getPHOGOGHEJPKList() {
+        pHOGOGHEJPK_.makeImmutable();
+        return pHOGOGHEJPK_;
+      }
+      /**
+       * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+       * @return The count of pHOGOGHEJPK.
+       */
+      public int getPHOGOGHEJPKCount() {
+        return pHOGOGHEJPK_.size();
+      }
+      /**
+       * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+       * @param index The index of the element to return.
+       * @return The pHOGOGHEJPK at the given index.
+       */
+      public int getPHOGOGHEJPK(int index) {
+        return pHOGOGHEJPK_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+       * @param index The index to set the value at.
+       * @param value The pHOGOGHEJPK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPHOGOGHEJPK(
+          int index, int value) {
+
+        ensurePHOGOGHEJPKIsMutable();
+        pHOGOGHEJPK_.setInt(index, value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+       * @param value The pHOGOGHEJPK to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPHOGOGHEJPK(int value) {
+
+        ensurePHOGOGHEJPKIsMutable();
+        pHOGOGHEJPK_.addInt(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+       * @param values The pHOGOGHEJPK to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPHOGOGHEJPK(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensurePHOGOGHEJPKIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, pHOGOGHEJPK_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PHOGOGHEJPK = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPHOGOGHEJPK() {
+        pHOGOGHEJPK_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+
+      private int totalUsedTime_ ;
+      /**
+       * <code>uint32 total_used_time = 6;</code>
+       * @return The totalUsedTime.
+       */
+      @java.lang.Override
+      public int getTotalUsedTime() {
+        return totalUsedTime_;
+      }
+      /**
+       * <code>uint32 total_used_time = 6;</code>
+       * @param value The totalUsedTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTotalUsedTime(int value) {
+
+        totalUsedTime_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 total_used_time = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTotalUsedTime() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        totalUsedTime_ = 0;
         onChanged();
         return this;
       }
@@ -1282,9 +1462,9 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       private java.util.List<emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail> monsterPoolPreviewList_ =
         java.util.Collections.emptyList();
       private void ensureMonsterPoolPreviewListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000040) != 0)) {
           monsterPoolPreviewList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail>(monsterPoolPreviewList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000040;
          }
       }
 
@@ -1428,7 +1608,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
       public Builder clearMonsterPoolPreviewList() {
         if (monsterPoolPreviewListBuilder_ == null) {
           monsterPoolPreviewList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000040);
           onChanged();
         } else {
           monsterPoolPreviewListBuilder_.clear();
@@ -1505,192 +1685,12 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
           monsterPoolPreviewListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail, emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetail.Builder, emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.FungusTrainingPoolPreviewDetailOrBuilder>(
                   monsterPoolPreviewList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000040) != 0),
                   getParentForChildren(),
                   isClean());
           monsterPoolPreviewList_ = null;
         }
         return monsterPoolPreviewListBuilder_;
-      }
-
-      private com.google.protobuf.Internal.IntList hLMGKMNFOOF_ = emptyIntList();
-      private void ensureHLMGKMNFOOFIsMutable() {
-        if (!hLMGKMNFOOF_.isModifiable()) {
-          hLMGKMNFOOF_ = makeMutableCopy(hLMGKMNFOOF_);
-        }
-        bitField0_ |= 0x00000008;
-      }
-      /**
-       * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-       * @return A list containing the hLMGKMNFOOF.
-       */
-      public java.util.List<java.lang.Integer>
-          getHLMGKMNFOOFList() {
-        hLMGKMNFOOF_.makeImmutable();
-        return hLMGKMNFOOF_;
-      }
-      /**
-       * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-       * @return The count of hLMGKMNFOOF.
-       */
-      public int getHLMGKMNFOOFCount() {
-        return hLMGKMNFOOF_.size();
-      }
-      /**
-       * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-       * @param index The index of the element to return.
-       * @return The hLMGKMNFOOF at the given index.
-       */
-      public int getHLMGKMNFOOF(int index) {
-        return hLMGKMNFOOF_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-       * @param index The index to set the value at.
-       * @param value The hLMGKMNFOOF to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHLMGKMNFOOF(
-          int index, int value) {
-
-        ensureHLMGKMNFOOFIsMutable();
-        hLMGKMNFOOF_.setInt(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-       * @param value The hLMGKMNFOOF to add.
-       * @return This builder for chaining.
-       */
-      public Builder addHLMGKMNFOOF(int value) {
-
-        ensureHLMGKMNFOOFIsMutable();
-        hLMGKMNFOOF_.addInt(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-       * @param values The hLMGKMNFOOF to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllHLMGKMNFOOF(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureHLMGKMNFOOFIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, hLMGKMNFOOF_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 HLMGKMNFOOF = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHLMGKMNFOOF() {
-        hLMGKMNFOOF_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
-        onChanged();
-        return this;
-      }
-
-      private int curRound_ ;
-      /**
-       * <code>uint32 cur_round = 2;</code>
-       * @return The curRound.
-       */
-      @java.lang.Override
-      public int getCurRound() {
-        return curRound_;
-      }
-      /**
-       * <code>uint32 cur_round = 2;</code>
-       * @param value The curRound to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurRound(int value) {
-
-        curRound_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cur_round = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCurRound() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        curRound_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int totalUsedTime_ ;
-      /**
-       * <code>uint32 total_used_time = 6;</code>
-       * @return The totalUsedTime.
-       */
-      @java.lang.Override
-      public int getTotalUsedTime() {
-        return totalUsedTime_;
-      }
-      /**
-       * <code>uint32 total_used_time = 6;</code>
-       * @param value The totalUsedTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTotalUsedTime(int value) {
-
-        totalUsedTime_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 total_used_time = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTotalUsedTime() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        totalUsedTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int dungeonId_ ;
-      /**
-       * <code>uint32 dungeon_id = 1;</code>
-       * @return The dungeonId.
-       */
-      @java.lang.Override
-      public int getDungeonId() {
-        return dungeonId_;
-      }
-      /**
-       * <code>uint32 dungeon_id = 1;</code>
-       * @param value The dungeonId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDungeonId(int value) {
-
-        dungeonId_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 dungeon_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDungeonId() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        dungeonId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:FungusTrainingProgressDetail)
@@ -1760,15 +1760,15 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
     java.lang.String[] descriptorData = {
       "\n\"FungusTrainingProgressDetail.proto\032 Fu" +
       "ngusFighterMonsterDetail.proto\032%FungusTr" +
-      "ainingPoolPreviewDetail.proto\"\213\002\n\034Fungus" +
-      "TrainingProgressDetail\0228\n\023monster_detail" +
-      "_list\030\003 \003(\0132\033.FungusFighterMonsterDetail" +
-      "\022\025\n\013BJKNGIJCKOE\030\240\234\001 \003(\r\022C\n\031monster_pool_" +
-      "preview_list\030\007 \003(\0132 .FungusTrainingPoolP" +
-      "reviewDetail\022\025\n\013HLMGKMNFOOF\030\241\234\001 \003(\r\022\021\n\tc" +
-      "ur_round\030\002 \001(\r\022\027\n\017total_used_time\030\006 \001(\r\022" +
-      "\022\n\ndungeon_id\030\001 \001(\rB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "ainingPoolPreviewDetail.proto\"\207\002\n\034Fungus" +
+      "TrainingProgressDetail\022\022\n\ndungeon_id\030\001 \001" +
+      "(\r\022\021\n\tcur_round\030\002 \001(\r\0228\n\023monster_detail_" +
+      "list\030\003 \003(\0132\033.FungusFighterMonsterDetail\022" +
+      "\023\n\013MPLMENKDOGM\030\004 \003(\r\022\023\n\013PHOGOGHEJPK\030\005 \003(" +
+      "\r\022\027\n\017total_used_time\030\006 \001(\r\022C\n\031monster_po" +
+      "ol_preview_list\030\007 \003(\0132 .FungusTrainingPo" +
+      "olPreviewDetailB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1781,7 +1781,7 @@ public final class FungusTrainingProgressDetailOuterClass extends com.google.pro
     internal_static_FungusTrainingProgressDetail_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FungusTrainingProgressDetail_descriptor,
-        new java.lang.String[] { "MonsterDetailList", "BJKNGIJCKOE", "MonsterPoolPreviewList", "HLMGKMNFOOF", "CurRound", "TotalUsedTime", "DungeonId", });
+        new java.lang.String[] { "DungeonId", "CurRound", "MonsterDetailList", "MPLMENKDOGM", "PHOGOGHEJPK", "TotalUsedTime", "MonsterPoolPreviewList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.FungusFighterMonsterDetailOuterClass.getDescriptor();
     emu.grasscutter.net.proto.FungusTrainingPoolPreviewDetailOuterClass.getDescriptor();

@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message EvtCombatForceSetPosInfo {
+  uint32 JGBPFADJELO = 2;
+  uint32 entity_id = 6;
+  Vector target_pos = 9;
+  uint32 PLCDMLBGLFA = 13;
+}

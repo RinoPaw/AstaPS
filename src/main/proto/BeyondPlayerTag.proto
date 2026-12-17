@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondPlayerTag {
+  BeyondPlayerTag_BEYOND_PLAYER_TAG_NORMAL = 0;
+  BeyondPlayerTag_BEYOND_PLAYER_TAG_LEVEL = 1;
+}

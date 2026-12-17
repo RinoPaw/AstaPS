@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_VennessaEventUndercoverPlayerInfo.proto";
+import "_VennessaEventUndercoverRoundInfo.proto";
+
+message _VennessaEventUndercoverInfo {
+  uint32 level_id = 1;
+  repeated _VennessaEventUndercoverRoundInfo record_list = 3;
+  repeated uint32 uid_list = 6;
+  uint32 cur_round = 7;
+  uint32 max_round = 8;
+  repeated _VennessaEventUndercoverPlayerInfo CMBLCCNAGGP = 9;
+  repeated _VennessaEventUndercoverPlayerInfo IEKPMGMMBNB = 11;
+  uint32 display_level_id = 13;
+}

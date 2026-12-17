@@ -31,6 +31,12 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 cost_time = 1;</code>
+     * @return The costTime.
+     */
+    int getCostTime();
+
+    /**
      * <code>repeated .CrucibleBattleUidInfo uid_info_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo> 
@@ -68,12 +74,6 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
      * <code>.Vector pos = 3;</code>
      */
     emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder();
-
-    /**
-     * <code>uint32 cost_time = 1;</code>
-     * @return The costTime.
-     */
-    int getCostTime();
 
     /**
      * <code>uint32 battle_world_level = 4;</code>
@@ -125,6 +125,17 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
     }
 
     private int bitField0_;
+    public static final int COST_TIME_FIELD_NUMBER = 1;
+    private int costTime_ = 0;
+    /**
+     * <code>uint32 cost_time = 1;</code>
+     * @return The costTime.
+     */
+    @java.lang.Override
+    public int getCostTime() {
+      return costTime_;
+    }
+
     public static final int UID_INFO_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo> uidInfoList_;
@@ -190,17 +201,6 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
     @java.lang.Override
     public emu.grasscutter.net.proto.VectorOuterClass.VectorOrBuilder getPosOrBuilder() {
       return pos_ == null ? emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance() : pos_;
-    }
-
-    public static final int COST_TIME_FIELD_NUMBER = 1;
-    private int costTime_ = 0;
-    /**
-     * <code>uint32 cost_time = 1;</code>
-     * @return The costTime.
-     */
-    @java.lang.Override
-    public int getCostTime() {
-      return costTime_;
     }
 
     public static final int BATTLE_WORLD_LEVEL_FIELD_NUMBER = 4;
@@ -289,6 +289,8 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.CrucibleActivityDetailInfoOuterClass.CrucibleActivityDetailInfo other = (emu.grasscutter.net.proto.CrucibleActivityDetailInfoOuterClass.CrucibleActivityDetailInfo) obj;
 
+      if (getCostTime()
+          != other.getCostTime()) return false;
       if (!getUidInfoListList()
           .equals(other.getUidInfoListList())) return false;
       if (hasPos() != other.hasPos()) return false;
@@ -296,8 +298,6 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
         if (!getPos()
             .equals(other.getPos())) return false;
       }
-      if (getCostTime()
-          != other.getCostTime()) return false;
       if (getBattleWorldLevel()
           != other.getBattleWorldLevel()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -311,6 +311,8 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCostTime();
       if (getUidInfoListCount() > 0) {
         hash = (37 * hash) + UID_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getUidInfoListList().hashCode();
@@ -319,8 +321,6 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
         hash = (37 * hash) + POS_FIELD_NUMBER;
         hash = (53 * hash) + getPos().hashCode();
       }
-      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCostTime();
       hash = (37 * hash) + BATTLE_WORLD_LEVEL_FIELD_NUMBER;
       hash = (53 * hash) + getBattleWorldLevel();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -461,19 +461,19 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        costTime_ = 0;
         if (uidInfoListBuilder_ == null) {
           uidInfoList_ = java.util.Collections.emptyList();
         } else {
           uidInfoList_ = null;
           uidInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
           posBuilder_ = null;
         }
-        costTime_ = 0;
         battleWorldLevel_ = 0;
         return this;
       }
@@ -509,9 +509,9 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.CrucibleActivityDetailInfoOuterClass.CrucibleActivityDetailInfo result) {
         if (uidInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             uidInfoList_ = java.util.Collections.unmodifiableList(uidInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.uidInfoList_ = uidInfoList_;
         } else {
@@ -521,15 +521,15 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
 
       private void buildPartial0(emu.grasscutter.net.proto.CrucibleActivityDetailInfoOuterClass.CrucibleActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.costTime_ = costTime_;
+        }
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.pos_ = posBuilder_ == null
               ? pos_
               : posBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.costTime_ = costTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.battleWorldLevel_ = battleWorldLevel_;
@@ -549,11 +549,14 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.CrucibleActivityDetailInfoOuterClass.CrucibleActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.CrucibleActivityDetailInfoOuterClass.CrucibleActivityDetailInfo.getDefaultInstance()) return this;
+        if (other.getCostTime() != 0) {
+          setCostTime(other.getCostTime());
+        }
         if (uidInfoListBuilder_ == null) {
           if (!other.uidInfoList_.isEmpty()) {
             if (uidInfoList_.isEmpty()) {
               uidInfoList_ = other.uidInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureUidInfoListIsMutable();
               uidInfoList_.addAll(other.uidInfoList_);
@@ -566,7 +569,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
               uidInfoListBuilder_.dispose();
               uidInfoListBuilder_ = null;
               uidInfoList_ = other.uidInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               uidInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetUidInfoListFieldBuilder() : null;
@@ -577,9 +580,6 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
         }
         if (other.hasPos()) {
           mergePos(other.getPos());
-        }
-        if (other.getCostTime() != 0) {
-          setCostTime(other.getCostTime());
         }
         if (other.getBattleWorldLevel() != 0) {
           setBattleWorldLevel(other.getBattleWorldLevel());
@@ -610,7 +610,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
                 break;
               case 8: {
                 costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -630,7 +630,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
                 input.readMessage(
                     internalGetPosFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 32: {
@@ -655,12 +655,44 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
       }
       private int bitField0_;
 
+      private int costTime_ ;
+      /**
+       * <code>uint32 cost_time = 1;</code>
+       * @return The costTime.
+       */
+      @java.lang.Override
+      public int getCostTime() {
+        return costTime_;
+      }
+      /**
+       * <code>uint32 cost_time = 1;</code>
+       * @param value The costTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCostTime(int value) {
+
+        costTime_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cost_time = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostTime() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        costTime_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo> uidInfoList_ =
         java.util.Collections.emptyList();
       private void ensureUidInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           uidInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo>(uidInfoList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -804,7 +836,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
       public Builder clearUidInfoList() {
         if (uidInfoListBuilder_ == null) {
           uidInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           uidInfoListBuilder_.clear();
@@ -881,7 +913,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
           uidInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo, emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfo.Builder, emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.CrucibleBattleUidInfoOrBuilder>(
                   uidInfoList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           uidInfoList_ = null;
@@ -897,7 +929,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
        * @return Whether the pos field is set.
        */
       public boolean hasPos() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>.Vector pos = 3;</code>
@@ -920,7 +952,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
         } else {
           posBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -934,7 +966,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
         } else {
           posBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -943,7 +975,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
        */
       public Builder mergePos(emu.grasscutter.net.proto.VectorOuterClass.Vector value) {
         if (posBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             pos_ != null &&
             pos_ != emu.grasscutter.net.proto.VectorOuterClass.Vector.getDefaultInstance()) {
             getPosBuilder().mergeFrom(value);
@@ -954,7 +986,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
           posBuilder_.mergeFrom(value);
         }
         if (pos_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -963,7 +995,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
        * <code>.Vector pos = 3;</code>
        */
       public Builder clearPos() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         pos_ = null;
         if (posBuilder_ != null) {
           posBuilder_.dispose();
@@ -976,7 +1008,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
        * <code>.Vector pos = 3;</code>
        */
       public emu.grasscutter.net.proto.VectorOuterClass.Vector.Builder getPosBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetPosFieldBuilder().getBuilder();
       }
@@ -1006,38 +1038,6 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
           pos_ = null;
         }
         return posBuilder_;
-      }
-
-      private int costTime_ ;
-      /**
-       * <code>uint32 cost_time = 1;</code>
-       * @return The costTime.
-       */
-      @java.lang.Override
-      public int getCostTime() {
-        return costTime_;
-      }
-      /**
-       * <code>uint32 cost_time = 1;</code>
-       * @param value The costTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCostTime(int value) {
-
-        costTime_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cost_time = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCostTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        costTime_ = 0;
-        onChanged();
-        return this;
       }
 
       private int battleWorldLevel_ ;
@@ -1139,9 +1139,9 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
     java.lang.String[] descriptorData = {
       "\n CrucibleActivityDetailInfo.proto\032\033Cruc" +
       "ibleBattleUidInfo.proto\032\014Vector.proto\"\220\001" +
-      "\n\032CrucibleActivityDetailInfo\022-\n\ruid_info" +
-      "_list\030\002 \003(\0132\026.CrucibleBattleUidInfo\022\024\n\003p" +
-      "os\030\003 \001(\0132\007.Vector\022\021\n\tcost_time\030\001 \001(\r\022\032\n\022" +
+      "\n\032CrucibleActivityDetailInfo\022\021\n\tcost_tim" +
+      "e\030\001 \001(\r\022-\n\ruid_info_list\030\002 \003(\0132\026.Crucibl" +
+      "eBattleUidInfo\022\024\n\003pos\030\003 \001(\0132\007.Vector\022\032\n\022" +
       "battle_world_level\030\004 \001(\rB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
@@ -1156,7 +1156,7 @@ public final class CrucibleActivityDetailInfoOuterClass extends com.google.proto
     internal_static_CrucibleActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_CrucibleActivityDetailInfo_descriptor,
-        new java.lang.String[] { "UidInfoList", "Pos", "CostTime", "BattleWorldLevel", });
+        new java.lang.String[] { "CostTime", "UidInfoList", "Pos", "BattleWorldLevel", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.CrucibleBattleUidInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.VectorOuterClass.getDescriptor();

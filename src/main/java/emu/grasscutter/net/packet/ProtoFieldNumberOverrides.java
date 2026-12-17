@@ -13,7 +13,6 @@ import java.util.concurrent.ConcurrentHashMap;
 
 /** Applies runtime protobuf field-number overrides at packet boundaries. */
 public final class ProtoFieldNumberOverrides {
-    private static final String PROTO_PACKAGE = "emu.grasscutter.net.proto.";
     private static final int MAX_FIELD_NUMBER = 536870911;
     private static final int MAX_RECURSION_DEPTH = 64;
 
@@ -32,14 +31,13 @@ public final class ProtoFieldNumberOverrides {
         if (sourceName.endsWith(".proto")) {
             sourceName = sourceName.substring(0, sourceName.length() - ".proto".length());
         }
-        String className = PROTO_PACKAGE + sourceName + "OuterClass";
         var fileDescriptor =
                 FILE_DESCRIPTOR_CACHE
                         .computeIfAbsent(
-                                className,
-                                ignored -> {
+                                sourceName,
+                                name -> {
                                     try {
-                                        Class<?> outerClass = Class.forName(className);
+                                        Class<?> outerClass = PacketOpcodesUtils.loadProtocolClass(name, false);
                                         var loadedDescriptor =
                                                 (Descriptors.FileDescriptor)
                                                         outerClass

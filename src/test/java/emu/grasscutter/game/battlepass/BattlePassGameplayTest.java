@@ -16,6 +16,7 @@ import emu.grasscutter.game.props.PlayerProperty;
 import emu.grasscutter.game.props.WatcherTriggerType;
 import emu.grasscutter.net.packet.BasePacket;
 import emu.grasscutter.net.proto.BattlePassAllDataNotifyOuterClass.BattlePassAllDataNotify;
+import emu.grasscutter.net.proto.BeyondBattlePassAllDataNotify._BeyondBattlePassAllDataNotify;
 import emu.grasscutter.server.packet.send.PacketBattlePassAllDataNotify;
 import emu.grasscutter.utils.JsonUtils;
 import java.time.OffsetDateTime;
@@ -29,8 +30,8 @@ class BattlePassGameplayTest {
     @Test
     void configuredScheduleMissionIsShownAndCanEarnPoints() throws Exception {
         var definitions = GameData.getBattlePassMissionDataMap();
-        var current = seasonMission(40011, 6700);
-        var previous = seasonMission(49998, 2701);
+        var current = seasonMission(40011, 7300);
+        var previous = seasonMission(49998, 6700);
         var originalCurrent = definitions.put(current.getId(), current);
         var originalPrevious = definitions.put(previous.getId(), previous);
         try {
@@ -86,11 +87,33 @@ class BattlePassGameplayTest {
         assertEquals(mondayReset - 1, before.getEndTime());
         assertEquals(mondayReset, after.getBeginTime());
         assertEquals(mondayReset + 7 * 24 * 3600 - 1, after.getEndTime());
-        assertEquals(
-                SafeBattlePassSchedule.END_TIME,
-                SafeBattlePassSchedule.build(null, SafeBattlePassSchedule.END_TIME + 1L)
-                        .getCurCycle()
-                        .getEndTime());
+    }
+
+    @Test
+    void bothPassesUseTheResourceScheduleAndSixCompleteGameWeeks() throws Exception {
+        long reset = OffsetDateTime.parse("2026-12-14T04:00:00+08:00").toEpochSecond();
+        long end = reset + 42L * 24 * 3600 - 1;
+        var first = SafeBattlePassSchedule.build(null, reset);
+        var last = SafeBattlePassSchedule.build(null, end);
+        var next = SafeBattlePassSchedule.build(null, end + 1);
+        assertEquals(7300, first.getScheduleId());
+        assertEquals(reset, first.getBeginTime());
+        assertEquals(end, first.getEndTime());
+        assertEquals(1, first.getCurCycle().getCycleIdx());
+        assertEquals(6, last.getCurCycle().getCycleIdx());
+        assertEquals(end, last.getCurCycle().getEndTime());
+        assertEquals(end + 1, next.getBeginTime());
+        assertEquals(1, next.getCurCycle().getCycleIdx());
+        assertEquals(7300, BattlePassCompatHelper.buildSchedule(null).getScheduleId());
+
+        var beyond =
+                _BeyondBattlePassAllDataNotify.parseFrom(
+                        BeyondBattlePassWireEncoder.encodeAllDataNotify(null));
+        assertEquals(7300, beyond.getBattlePassId());
+        assertEquals(7300, beyond.getCurSchedule().getBattlePassId());
+        assertEquals(7300, beyond.getCurSchedule().getScheduleId());
+        assertEquals(42 * 24 * 3600,
+                beyond.getCurSchedule().getEndTime() - beyond.getCurSchedule().getBeginTime() + 1);
     }
 
     @Test

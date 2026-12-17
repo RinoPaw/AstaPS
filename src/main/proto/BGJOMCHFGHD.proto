@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "NEBMFLMNEIH.proto";
+
+message BGJOMCHFGHD {
+  repeated NEBMFLMNEIH COFMOLGIAGI = 1;
+}

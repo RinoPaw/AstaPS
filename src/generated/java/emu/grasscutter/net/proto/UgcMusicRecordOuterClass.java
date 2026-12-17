@@ -31,34 +31,34 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>uint32 music_id = 4;</code>
+     * @return The musicId.
+     */
+    int getMusicId();
+
+    /**
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     java.util.List<emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack> 
         getMusicTrackListList();
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack getMusicTrackList(int index);
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     int getMusicTrackListCount();
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrackOrBuilder> 
         getMusicTrackListOrBuilderList();
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrackOrBuilder getMusicTrackListOrBuilder(
         int index);
-
-    /**
-     * <code>uint32 music_id = 15;</code>
-     * @return The musicId.
-     */
-    int getMusicId();
   }
   /**
    * Protobuf type {@code UgcMusicRecord}
@@ -103,18 +103,29 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.class, emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.Builder.class);
     }
 
-    public static final int MUSIC_TRACK_LIST_FIELD_NUMBER = 13;
+    public static final int MUSIC_ID_FIELD_NUMBER = 4;
+    private int musicId_ = 0;
+    /**
+     * <code>uint32 music_id = 4;</code>
+     * @return The musicId.
+     */
+    @java.lang.Override
+    public int getMusicId() {
+      return musicId_;
+    }
+
+    public static final int MUSIC_TRACK_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack> musicTrackList_;
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack> getMusicTrackListList() {
       return musicTrackList_;
     }
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrackOrBuilder> 
@@ -122,37 +133,26 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
       return musicTrackList_;
     }
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     @java.lang.Override
     public int getMusicTrackListCount() {
       return musicTrackList_.size();
     }
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack getMusicTrackList(int index) {
       return musicTrackList_.get(index);
     }
     /**
-     * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+     * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrackOrBuilder getMusicTrackListOrBuilder(
         int index) {
       return musicTrackList_.get(index);
-    }
-
-    public static final int MUSIC_ID_FIELD_NUMBER = 15;
-    private int musicId_ = 0;
-    /**
-     * <code>uint32 music_id = 15;</code>
-     * @return The musicId.
-     */
-    @java.lang.Override
-    public int getMusicId() {
-      return musicId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -169,16 +169,20 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < musicTrackList_.size(); i++) {
-        output.writeMessage(13, musicTrackList_.get(i));
-      }
       if (musicId_ != 0) {
-        output.writeUInt32(15, musicId_);
+        output.writeUInt32(4, musicId_);
+      }
+      for (int i = 0; i < musicTrackList_.size(); i++) {
+        output.writeMessage(9, musicTrackList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (musicId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, musicId_);
+      }
 
           {
             final int count = musicTrackList_.size();
@@ -188,10 +192,6 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
             }
             size += 1 * count;
           }
-      if (musicId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, musicId_);
-      }
       return size;
     }
     @java.lang.Override
@@ -216,10 +216,10 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord other = (emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord) obj;
 
-      if (!getMusicTrackListList()
-          .equals(other.getMusicTrackListList())) return false;
       if (getMusicId()
           != other.getMusicId()) return false;
+      if (!getMusicTrackListList()
+          .equals(other.getMusicTrackListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,12 +231,12 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + MUSIC_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getMusicId();
       if (getMusicTrackListCount() > 0) {
         hash = (37 * hash) + MUSIC_TRACK_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getMusicTrackListList().hashCode();
       }
-      hash = (37 * hash) + MUSIC_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getMusicId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,14 +368,14 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        musicId_ = 0;
         if (musicTrackListBuilder_ == null) {
           musicTrackList_ = java.util.Collections.emptyList();
         } else {
           musicTrackList_ = null;
           musicTrackListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        musicId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000002);
         return this;
       }
 
@@ -410,9 +410,9 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord result) {
         if (musicTrackListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             musicTrackList_ = java.util.Collections.unmodifiableList(musicTrackList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.musicTrackList_ = musicTrackList_;
         } else {
@@ -422,7 +422,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
 
       private void buildPartial0(emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.musicId_ = musicId_;
         }
       }
@@ -439,11 +439,14 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord other) {
         if (other == emu.grasscutter.net.proto.UgcMusicRecordOuterClass.UgcMusicRecord.getDefaultInstance()) return this;
+        if (other.getMusicId() != 0) {
+          setMusicId(other.getMusicId());
+        }
         if (musicTrackListBuilder_ == null) {
           if (!other.musicTrackList_.isEmpty()) {
             if (musicTrackList_.isEmpty()) {
               musicTrackList_ = other.musicTrackList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureMusicTrackListIsMutable();
               musicTrackList_.addAll(other.musicTrackList_);
@@ -456,7 +459,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
               musicTrackListBuilder_.dispose();
               musicTrackListBuilder_ = null;
               musicTrackList_ = other.musicTrackList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               musicTrackListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetMusicTrackListFieldBuilder() : null;
@@ -464,9 +467,6 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
               musicTrackListBuilder_.addAllMessages(other.musicTrackList_);
             }
           }
-        }
-        if (other.getMusicId() != 0) {
-          setMusicId(other.getMusicId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -492,7 +492,12 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 106: {
+              case 32: {
+                musicId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 32
+              case 74: {
                 emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack m =
                     input.readMessage(
                         emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.parser(),
@@ -504,12 +509,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
                   musicTrackListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 106
-              case 120: {
-                musicId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 120
+              } // case 74
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -527,12 +527,44 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
       }
       private int bitField0_;
 
+      private int musicId_ ;
+      /**
+       * <code>uint32 music_id = 4;</code>
+       * @return The musicId.
+       */
+      @java.lang.Override
+      public int getMusicId() {
+        return musicId_;
+      }
+      /**
+       * <code>uint32 music_id = 4;</code>
+       * @param value The musicId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMusicId(int value) {
+
+        musicId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 music_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMusicId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        musicId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack> musicTrackList_ =
         java.util.Collections.emptyList();
       private void ensureMusicTrackListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           musicTrackList_ = new java.util.ArrayList<emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack>(musicTrackList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -540,7 +572,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
           emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack, emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.Builder, emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrackOrBuilder> musicTrackListBuilder_;
 
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack> getMusicTrackListList() {
         if (musicTrackListBuilder_ == null) {
@@ -550,7 +582,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public int getMusicTrackListCount() {
         if (musicTrackListBuilder_ == null) {
@@ -560,7 +592,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack getMusicTrackList(int index) {
         if (musicTrackListBuilder_ == null) {
@@ -570,7 +602,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public Builder setMusicTrackList(
           int index, emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack value) {
@@ -585,7 +617,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public Builder setMusicTrackList(
           int index, emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.Builder builderForValue) {
@@ -599,7 +631,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public Builder addMusicTrackList(emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack value) {
         if (musicTrackListBuilder_ == null) {
@@ -613,7 +645,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public Builder addMusicTrackList(
           int index, emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack value) {
@@ -628,7 +660,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public Builder addMusicTrackList(
           emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.Builder builderForValue) {
@@ -642,7 +674,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public Builder addMusicTrackList(
           int index, emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.Builder builderForValue) {
@@ -656,7 +688,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public Builder addAllMusicTrackList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack> values) {
@@ -671,12 +703,12 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public Builder clearMusicTrackList() {
         if (musicTrackListBuilder_ == null) {
           musicTrackList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           musicTrackListBuilder_.clear();
@@ -684,7 +716,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public Builder removeMusicTrackList(int index) {
         if (musicTrackListBuilder_ == null) {
@@ -697,14 +729,14 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.Builder getMusicTrackListBuilder(
           int index) {
         return internalGetMusicTrackListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrackOrBuilder getMusicTrackListOrBuilder(
           int index) {
@@ -714,7 +746,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrackOrBuilder> 
            getMusicTrackListOrBuilderList() {
@@ -725,14 +757,14 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
         }
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.Builder addMusicTrackListBuilder() {
         return internalGetMusicTrackListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.getDefaultInstance());
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.Builder addMusicTrackListBuilder(
           int index) {
@@ -740,7 +772,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
             index, emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.getDefaultInstance());
       }
       /**
-       * <code>repeated .UgcMusicTrack music_track_list = 13;</code>
+       * <code>repeated .UgcMusicTrack music_track_list = 9;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.Builder> 
            getMusicTrackListBuilderList() {
@@ -753,44 +785,12 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
           musicTrackListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack, emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrack.Builder, emu.grasscutter.net.proto.UgcMusicTrackOuterClass.UgcMusicTrackOrBuilder>(
                   musicTrackList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           musicTrackList_ = null;
         }
         return musicTrackListBuilder_;
-      }
-
-      private int musicId_ ;
-      /**
-       * <code>uint32 music_id = 15;</code>
-       * @return The musicId.
-       */
-      @java.lang.Override
-      public int getMusicId() {
-        return musicId_;
-      }
-      /**
-       * <code>uint32 music_id = 15;</code>
-       * @param value The musicId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMusicId(int value) {
-
-        musicId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 music_id = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMusicId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        musicId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:UgcMusicRecord)
@@ -859,9 +859,9 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024UgcMusicRecord.proto\032\023UgcMusicTrack.pr" +
-      "oto\"L\n\016UgcMusicRecord\022(\n\020music_track_lis" +
-      "t\030\r \003(\0132\016.UgcMusicTrack\022\020\n\010music_id\030\017 \001(" +
-      "\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "oto\"L\n\016UgcMusicRecord\022\020\n\010music_id\030\004 \001(\r\022" +
+      "(\n\020music_track_list\030\t \003(\0132\016.UgcMusicTrac" +
+      "kB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -873,7 +873,7 @@ public final class UgcMusicRecordOuterClass extends com.google.protobuf.Generate
     internal_static_UgcMusicRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_UgcMusicRecord_descriptor,
-        new java.lang.String[] { "MusicTrackList", "MusicId", });
+        new java.lang.String[] { "MusicId", "MusicTrackList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.UgcMusicTrackOuterClass.getDescriptor();
   }

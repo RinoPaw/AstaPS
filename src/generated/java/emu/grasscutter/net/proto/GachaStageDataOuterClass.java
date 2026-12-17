@@ -31,6 +31,18 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    int getStageId();
+
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
      * <code>map&lt;uint32, uint32&gt; target_num_map = 3;</code>
      */
     int getTargetNumMapCount();
@@ -61,18 +73,6 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
      */
     int getTargetNumMapOrThrow(
         int key);
-
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    int getStageId();
-
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
   }
   /**
    * Protobuf type {@code GachaStageData}
@@ -126,6 +126,28 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
       return emu.grasscutter.net.proto.GachaStageDataOuterClass.internal_static_GachaStageData_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.GachaStageDataOuterClass.GachaStageData.class, emu.grasscutter.net.proto.GachaStageDataOuterClass.GachaStageData.Builder.class);
+    }
+
+    public static final int STAGE_ID_FIELD_NUMBER = 1;
+    private int stageId_ = 0;
+    /**
+     * <code>uint32 stage_id = 1;</code>
+     * @return The stageId.
+     */
+    @java.lang.Override
+    public int getStageId() {
+      return stageId_;
+    }
+
+    public static final int IS_OPEN_FIELD_NUMBER = 2;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 2;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
     }
 
     public static final int TARGET_NUM_MAP_FIELD_NUMBER = 3;
@@ -205,28 +227,6 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
       return map.get(key);
     }
 
-    public static final int STAGE_ID_FIELD_NUMBER = 1;
-    private int stageId_ = 0;
-    /**
-     * <code>uint32 stage_id = 1;</code>
-     * @return The stageId.
-     */
-    @java.lang.Override
-    public int getStageId() {
-      return stageId_;
-    }
-
-    public static final int IS_OPEN_FIELD_NUMBER = 2;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 2;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -299,12 +299,12 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
       }
       emu.grasscutter.net.proto.GachaStageDataOuterClass.GachaStageData other = (emu.grasscutter.net.proto.GachaStageDataOuterClass.GachaStageData) obj;
 
-      if (!internalGetTargetNumMap().equals(
-          other.internalGetTargetNumMap())) return false;
       if (getStageId()
           != other.getStageId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (!internalGetTargetNumMap().equals(
+          other.internalGetTargetNumMap())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -316,15 +316,15 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetTargetNumMap().getMap().isEmpty()) {
-        hash = (37 * hash) + TARGET_NUM_MAP_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetTargetNumMap().hashCode();
-      }
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      if (!internalGetTargetNumMap().getMap().isEmpty()) {
+        hash = (37 * hash) + TARGET_NUM_MAP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetTargetNumMap().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -478,9 +478,9 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableTargetNumMap().clear();
         stageId_ = 0;
         isOpen_ = false;
+        internalGetMutableTargetNumMap().clear();
         return this;
       }
 
@@ -515,14 +515,14 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
       private void buildPartial0(emu.grasscutter.net.proto.GachaStageDataOuterClass.GachaStageData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.targetNumMap_ = internalGetTargetNumMap();
-          result.targetNumMap_.makeImmutable();
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.stageId_ = stageId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.targetNumMap_ = internalGetTargetNumMap();
+          result.targetNumMap_.makeImmutable();
         }
       }
 
@@ -538,15 +538,15 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GachaStageDataOuterClass.GachaStageData other) {
         if (other == emu.grasscutter.net.proto.GachaStageDataOuterClass.GachaStageData.getDefaultInstance()) return this;
-        internalGetMutableTargetNumMap().mergeFrom(
-            other.internalGetTargetNumMap());
-        bitField0_ |= 0x00000001;
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
         }
+        internalGetMutableTargetNumMap().mergeFrom(
+            other.internalGetTargetNumMap());
+        bitField0_ |= 0x00000004;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -573,12 +573,12 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
@@ -587,7 +587,7 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
                     TargetNumMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableTargetNumMap().getMutableMap().put(
                     targetNumMap__.getKey(), targetNumMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               default: {
@@ -606,6 +606,70 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
         return this;
       }
       private int bitField0_;
+
+      private int stageId_ ;
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return The stageId.
+       */
+      @java.lang.Override
+      public int getStageId() {
+        return stageId_;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @param value The stageId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStageId(int value) {
+
+        stageId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 stage_id = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStageId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        stageId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> targetNumMap_;
@@ -626,7 +690,7 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
         if (!targetNumMap_.isMutable()) {
           targetNumMap_ = targetNumMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         onChanged();
         return targetNumMap_;
       }
@@ -684,7 +748,7 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
         return map.get(key);
       }
       public Builder clearTargetNumMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000004);
         internalGetMutableTargetNumMap().getMutableMap()
             .clear();
         return this;
@@ -705,7 +769,7 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableTargetNumMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         return internalGetMutableTargetNumMap().getMutableMap();
       }
       /**
@@ -718,7 +782,7 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
 
         internalGetMutableTargetNumMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000004;
         return this;
       }
       /**
@@ -728,71 +792,7 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableTargetNumMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-
-      private int stageId_ ;
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return The stageId.
-       */
-      @java.lang.Override
-      public int getStageId() {
-        return stageId_;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @param value The stageId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStageId(int value) {
-
-        stageId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 stage_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        stageId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
         bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isOpen_ = false;
-        onChanged();
         return this;
       }
 
@@ -867,9 +867,9 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024GachaStageData.proto\"\243\001\n\016GachaStageDat" +
-      "a\0229\n\016target_num_map\030\003 \003(\0132!.GachaStageDa" +
-      "ta.TargetNumMapEntry\022\020\n\010stage_id\030\001 \001(\r\022\017" +
-      "\n\007is_open\030\002 \001(\010\0323\n\021TargetNumMapEntry\022\013\n\003" +
+      "a\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\0229\n\016" +
+      "target_num_map\030\003 \003(\0132!.GachaStageData.Ta" +
+      "rgetNumMapEntry\0323\n\021TargetNumMapEntry\022\013\n\003" +
       "key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.gras" +
       "scutter.net.protob\006proto3"
     };
@@ -882,7 +882,7 @@ public final class GachaStageDataOuterClass extends com.google.protobuf.Generate
     internal_static_GachaStageData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GachaStageData_descriptor,
-        new java.lang.String[] { "TargetNumMap", "StageId", "IsOpen", });
+        new java.lang.String[] { "StageId", "IsOpen", "TargetNumMap", });
     internal_static_GachaStageData_TargetNumMapEntry_descriptor =
       internal_static_GachaStageData_descriptor.getNestedType(0);
     internal_static_GachaStageData_TargetNumMapEntry_fieldAccessorTable = new

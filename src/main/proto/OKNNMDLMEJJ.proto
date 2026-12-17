@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondHallSlotInfo.proto";
+
+message OKNNMDLMEJJ {
+  uint32 OMAILECIMBF = 7;
+  BeyondHallSlotInfo basic_info = 12;
+}

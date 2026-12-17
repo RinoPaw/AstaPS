@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "ExhibitionDisplayInfo.proto";
+import "ProfilePicture.proto";
+
+message ScenePlayBattleSettlePlayerInfo {
+  uint32 uid = 1;
+  string nickname = 4;
+  string online_id = 5;
+  int64 param = 6;
+  uint32 statistic_id = 7;
+  ProfilePicture profile_picture = 10;
+  repeated ExhibitionDisplayInfo card_list = 13;
+  uint32 head_image = 15;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondMiniMapMarkIconConfig {
+  uint32 icon_config_id = 1;
+  int32 base_map = 2;
+  int32 base_map_frame_color = 3;
+}

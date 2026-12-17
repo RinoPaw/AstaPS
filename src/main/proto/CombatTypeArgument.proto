@@ -30,4 +30,5 @@ enum CombatTypeArgument {
   CombatTypeArgument_COMBAT_DIE_ANIMATOR_CHANGE = 25;
   CombatTypeArgument_COMBAT_AVATAR_TRANSFER_BY_SERVER = 26;
   CombatTypeArgument_COMBAT_MONSTER_DISTURBER_SYNC_INFO = 27;
+  CombatTypeArgument_COMBAT_MONSTER_THREAT_TEMPLATE = 28;
 }

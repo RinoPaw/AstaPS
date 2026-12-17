@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message Timer {
+  float warn_time = 2;
+  string timer_key = 3;
+  int32 timer_source = 4;
+}

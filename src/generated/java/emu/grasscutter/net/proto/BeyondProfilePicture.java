@@ -31,46 +31,46 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string GKJIHMFEMHG = 4;</code>
-     * @return The gKJIHMFEMHG.
-     */
-    java.lang.String getGKJIHMFEMHG();
-    /**
-     * <code>string GKJIHMFEMHG = 4;</code>
-     * @return The bytes for gKJIHMFEMHG.
-     */
-    com.google.protobuf.ByteString
-        getGKJIHMFEMHGBytes();
-
-    /**
-     * <code>string LPAKOLBCKNE = 3;</code>
-     * @return The lPAKOLBCKNE.
-     */
-    java.lang.String getLPAKOLBCKNE();
-    /**
-     * <code>string LPAKOLBCKNE = 3;</code>
-     * @return The bytes for lPAKOLBCKNE.
-     */
-    com.google.protobuf.ByteString
-        getLPAKOLBCKNEBytes();
-
-    /**
      * <code>uint32 _profile_picture_id = 1;</code>
      * @return The profilePictureId.
      */
     int getProfilePictureId();
 
     /**
-     * <code>uint32 MDMBIJIKELK = 5;</code>
-     * @return The mDMBIJIKELK.
+     * <code>bool is_custom_profile_picture = 2;</code>
+     * @return The isCustomProfilePicture.
      */
-    int getMDMBIJIKELK();
+    boolean getIsCustomProfilePicture();
 
     /**
-     * <code>bool OGAGBJGPONB = 2;</code>
-     * @return The oGAGBJGPONB.
+     * <code>string _normal_profile_picture_url = 3;</code>
+     * @return The normalProfilePictureUrl.
      */
-    boolean getOGAGBJGPONB();
+    java.lang.String getNormalProfilePictureUrl();
+    /**
+     * <code>string _normal_profile_picture_url = 3;</code>
+     * @return The bytes for normalProfilePictureUrl.
+     */
+    com.google.protobuf.ByteString
+        getNormalProfilePictureUrlBytes();
+
+    /**
+     * <code>string _small_profile_picture_url = 4;</code>
+     * @return The smallProfilePictureUrl.
+     */
+    java.lang.String getSmallProfilePictureUrl();
+    /**
+     * <code>string _small_profile_picture_url = 4;</code>
+     * @return The bytes for smallProfilePictureUrl.
+     */
+    com.google.protobuf.ByteString
+        getSmallProfilePictureUrlBytes();
+
+    /**
+     * <code>uint32 DDABPLPELKO = 5;</code>
+     * @return The dDABPLPELKO.
+     */
+    int getDDABPLPELKO();
   }
   /**
    * Protobuf type {@code _BeyondProfilePicture}
@@ -94,8 +94,8 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private _BeyondProfilePicture() {
-      gKJIHMFEMHG_ = "";
-      lPAKOLBCKNE_ = "";
+      NormalProfilePictureUrl_ = "";
+      SmallProfilePictureUrl_ = "";
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -116,84 +116,6 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.class, emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.Builder.class);
     }
 
-    public static final int GKJIHMFEMHG_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object gKJIHMFEMHG_ = "";
-    /**
-     * <code>string GKJIHMFEMHG = 4;</code>
-     * @return The gKJIHMFEMHG.
-     */
-    @java.lang.Override
-    public java.lang.String getGKJIHMFEMHG() {
-      java.lang.Object ref = gKJIHMFEMHG_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        gKJIHMFEMHG_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string GKJIHMFEMHG = 4;</code>
-     * @return The bytes for gKJIHMFEMHG.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getGKJIHMFEMHGBytes() {
-      java.lang.Object ref = gKJIHMFEMHG_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        gKJIHMFEMHG_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
-    public static final int LPAKOLBCKNE_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private volatile java.lang.Object lPAKOLBCKNE_ = "";
-    /**
-     * <code>string LPAKOLBCKNE = 3;</code>
-     * @return The lPAKOLBCKNE.
-     */
-    @java.lang.Override
-    public java.lang.String getLPAKOLBCKNE() {
-      java.lang.Object ref = lPAKOLBCKNE_;
-      if (ref instanceof java.lang.String) {
-        return (java.lang.String) ref;
-      } else {
-        com.google.protobuf.ByteString bs = 
-            (com.google.protobuf.ByteString) ref;
-        java.lang.String s = bs.toStringUtf8();
-        lPAKOLBCKNE_ = s;
-        return s;
-      }
-    }
-    /**
-     * <code>string LPAKOLBCKNE = 3;</code>
-     * @return The bytes for lPAKOLBCKNE.
-     */
-    @java.lang.Override
-    public com.google.protobuf.ByteString
-        getLPAKOLBCKNEBytes() {
-      java.lang.Object ref = lPAKOLBCKNE_;
-      if (ref instanceof java.lang.String) {
-        com.google.protobuf.ByteString b = 
-            com.google.protobuf.ByteString.copyFromUtf8(
-                (java.lang.String) ref);
-        lPAKOLBCKNE_ = b;
-        return b;
-      } else {
-        return (com.google.protobuf.ByteString) ref;
-      }
-    }
-
     public static final int _PROFILE_PICTURE_ID_FIELD_NUMBER = 1;
     private int ProfilePictureId_ = 0;
     /**
@@ -205,26 +127,104 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       return ProfilePictureId_;
     }
 
-    public static final int MDMBIJIKELK_FIELD_NUMBER = 5;
-    private int mDMBIJIKELK_ = 0;
+    public static final int IS_CUSTOM_PROFILE_PICTURE_FIELD_NUMBER = 2;
+    private boolean isCustomProfilePicture_ = false;
     /**
-     * <code>uint32 MDMBIJIKELK = 5;</code>
-     * @return The mDMBIJIKELK.
+     * <code>bool is_custom_profile_picture = 2;</code>
+     * @return The isCustomProfilePicture.
      */
     @java.lang.Override
-    public int getMDMBIJIKELK() {
-      return mDMBIJIKELK_;
+    public boolean getIsCustomProfilePicture() {
+      return isCustomProfilePicture_;
     }
 
-    public static final int OGAGBJGPONB_FIELD_NUMBER = 2;
-    private boolean oGAGBJGPONB_ = false;
+    public static final int _NORMAL_PROFILE_PICTURE_URL_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object NormalProfilePictureUrl_ = "";
     /**
-     * <code>bool OGAGBJGPONB = 2;</code>
-     * @return The oGAGBJGPONB.
+     * <code>string _normal_profile_picture_url = 3;</code>
+     * @return The normalProfilePictureUrl.
      */
     @java.lang.Override
-    public boolean getOGAGBJGPONB() {
-      return oGAGBJGPONB_;
+    public java.lang.String getNormalProfilePictureUrl() {
+      java.lang.Object ref = NormalProfilePictureUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        NormalProfilePictureUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string _normal_profile_picture_url = 3;</code>
+     * @return The bytes for normalProfilePictureUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getNormalProfilePictureUrlBytes() {
+      java.lang.Object ref = NormalProfilePictureUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        NormalProfilePictureUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int _SMALL_PROFILE_PICTURE_URL_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private volatile java.lang.Object SmallProfilePictureUrl_ = "";
+    /**
+     * <code>string _small_profile_picture_url = 4;</code>
+     * @return The smallProfilePictureUrl.
+     */
+    @java.lang.Override
+    public java.lang.String getSmallProfilePictureUrl() {
+      java.lang.Object ref = SmallProfilePictureUrl_;
+      if (ref instanceof java.lang.String) {
+        return (java.lang.String) ref;
+      } else {
+        com.google.protobuf.ByteString bs = 
+            (com.google.protobuf.ByteString) ref;
+        java.lang.String s = bs.toStringUtf8();
+        SmallProfilePictureUrl_ = s;
+        return s;
+      }
+    }
+    /**
+     * <code>string _small_profile_picture_url = 4;</code>
+     * @return The bytes for smallProfilePictureUrl.
+     */
+    @java.lang.Override
+    public com.google.protobuf.ByteString
+        getSmallProfilePictureUrlBytes() {
+      java.lang.Object ref = SmallProfilePictureUrl_;
+      if (ref instanceof java.lang.String) {
+        com.google.protobuf.ByteString b = 
+            com.google.protobuf.ByteString.copyFromUtf8(
+                (java.lang.String) ref);
+        SmallProfilePictureUrl_ = b;
+        return b;
+      } else {
+        return (com.google.protobuf.ByteString) ref;
+      }
+    }
+
+    public static final int DDABPLPELKO_FIELD_NUMBER = 5;
+    private int dDABPLPELKO_ = 0;
+    /**
+     * <code>uint32 DDABPLPELKO = 5;</code>
+     * @return The dDABPLPELKO.
+     */
+    @java.lang.Override
+    public int getDDABPLPELKO() {
+      return dDABPLPELKO_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -244,17 +244,17 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       if (ProfilePictureId_ != 0) {
         output.writeUInt32(1, ProfilePictureId_);
       }
-      if (oGAGBJGPONB_ != false) {
-        output.writeBool(2, oGAGBJGPONB_);
+      if (isCustomProfilePicture_ != false) {
+        output.writeBool(2, isCustomProfilePicture_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lPAKOLBCKNE_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 3, lPAKOLBCKNE_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(NormalProfilePictureUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, NormalProfilePictureUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gKJIHMFEMHG_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 4, gKJIHMFEMHG_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(SmallProfilePictureUrl_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 4, SmallProfilePictureUrl_);
       }
-      if (mDMBIJIKELK_ != 0) {
-        output.writeUInt32(5, mDMBIJIKELK_);
+      if (dDABPLPELKO_ != 0) {
+        output.writeUInt32(5, dDABPLPELKO_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -264,19 +264,19 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(1, ProfilePictureId_);
       }
-      if (oGAGBJGPONB_ != false) {
+      if (isCustomProfilePicture_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, oGAGBJGPONB_);
+          .computeBoolSize(2, isCustomProfilePicture_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(lPAKOLBCKNE_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, lPAKOLBCKNE_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(NormalProfilePictureUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, NormalProfilePictureUrl_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gKJIHMFEMHG_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, gKJIHMFEMHG_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(SmallProfilePictureUrl_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(4, SmallProfilePictureUrl_);
       }
-      if (mDMBIJIKELK_ != 0) {
+      if (dDABPLPELKO_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, mDMBIJIKELK_);
+          .computeUInt32Size(5, dDABPLPELKO_);
       }
       return size;
     }
@@ -302,16 +302,16 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture other = (emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture) obj;
 
-      if (!getGKJIHMFEMHG()
-          .equals(other.getGKJIHMFEMHG())) return false;
-      if (!getLPAKOLBCKNE()
-          .equals(other.getLPAKOLBCKNE())) return false;
       if (getProfilePictureId()
           != other.getProfilePictureId()) return false;
-      if (getMDMBIJIKELK()
-          != other.getMDMBIJIKELK()) return false;
-      if (getOGAGBJGPONB()
-          != other.getOGAGBJGPONB()) return false;
+      if (getIsCustomProfilePicture()
+          != other.getIsCustomProfilePicture()) return false;
+      if (!getNormalProfilePictureUrl()
+          .equals(other.getNormalProfilePictureUrl())) return false;
+      if (!getSmallProfilePictureUrl()
+          .equals(other.getSmallProfilePictureUrl())) return false;
+      if (getDDABPLPELKO()
+          != other.getDDABPLPELKO()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -323,17 +323,17 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + GKJIHMFEMHG_FIELD_NUMBER;
-      hash = (53 * hash) + getGKJIHMFEMHG().hashCode();
-      hash = (37 * hash) + LPAKOLBCKNE_FIELD_NUMBER;
-      hash = (53 * hash) + getLPAKOLBCKNE().hashCode();
       hash = (37 * hash) + _PROFILE_PICTURE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getProfilePictureId();
-      hash = (37 * hash) + MDMBIJIKELK_FIELD_NUMBER;
-      hash = (53 * hash) + getMDMBIJIKELK();
-      hash = (37 * hash) + OGAGBJGPONB_FIELD_NUMBER;
+      hash = (37 * hash) + IS_CUSTOM_PROFILE_PICTURE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getOGAGBJGPONB());
+          getIsCustomProfilePicture());
+      hash = (37 * hash) + _NORMAL_PROFILE_PICTURE_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getNormalProfilePictureUrl().hashCode();
+      hash = (37 * hash) + _SMALL_PROFILE_PICTURE_URL_FIELD_NUMBER;
+      hash = (53 * hash) + getSmallProfilePictureUrl().hashCode();
+      hash = (37 * hash) + DDABPLPELKO_FIELD_NUMBER;
+      hash = (53 * hash) + getDDABPLPELKO();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -465,11 +465,11 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        gKJIHMFEMHG_ = "";
-        lPAKOLBCKNE_ = "";
         ProfilePictureId_ = 0;
-        mDMBIJIKELK_ = 0;
-        oGAGBJGPONB_ = false;
+        isCustomProfilePicture_ = false;
+        NormalProfilePictureUrl_ = "";
+        SmallProfilePictureUrl_ = "";
+        dDABPLPELKO_ = 0;
         return this;
       }
 
@@ -504,19 +504,19 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.gKJIHMFEMHG_ = gKJIHMFEMHG_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lPAKOLBCKNE_ = lPAKOLBCKNE_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.ProfilePictureId_ = ProfilePictureId_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isCustomProfilePicture_ = isCustomProfilePicture_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.NormalProfilePictureUrl_ = NormalProfilePictureUrl_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.mDMBIJIKELK_ = mDMBIJIKELK_;
+          result.SmallProfilePictureUrl_ = SmallProfilePictureUrl_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.oGAGBJGPONB_ = oGAGBJGPONB_;
+          result.dDABPLPELKO_ = dDABPLPELKO_;
         }
       }
 
@@ -532,24 +532,24 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture other) {
         if (other == emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture.getDefaultInstance()) return this;
-        if (!other.getGKJIHMFEMHG().isEmpty()) {
-          gKJIHMFEMHG_ = other.gKJIHMFEMHG_;
-          bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        if (!other.getLPAKOLBCKNE().isEmpty()) {
-          lPAKOLBCKNE_ = other.lPAKOLBCKNE_;
-          bitField0_ |= 0x00000002;
-          onChanged();
-        }
         if (other.getProfilePictureId() != 0) {
           setProfilePictureId(other.getProfilePictureId());
         }
-        if (other.getMDMBIJIKELK() != 0) {
-          setMDMBIJIKELK(other.getMDMBIJIKELK());
+        if (other.getIsCustomProfilePicture() != false) {
+          setIsCustomProfilePicture(other.getIsCustomProfilePicture());
         }
-        if (other.getOGAGBJGPONB() != false) {
-          setOGAGBJGPONB(other.getOGAGBJGPONB());
+        if (!other.getNormalProfilePictureUrl().isEmpty()) {
+          NormalProfilePictureUrl_ = other.NormalProfilePictureUrl_;
+          bitField0_ |= 0x00000004;
+          onChanged();
+        }
+        if (!other.getSmallProfilePictureUrl().isEmpty()) {
+          SmallProfilePictureUrl_ = other.SmallProfilePictureUrl_;
+          bitField0_ |= 0x00000008;
+          onChanged();
+        }
+        if (other.getDDABPLPELKO() != 0) {
+          setDDABPLPELKO(other.getDDABPLPELKO());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -577,27 +577,27 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
                 break;
               case 8: {
                 ProfilePictureId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
-                oGAGBJGPONB_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                isCustomProfilePicture_ = input.readBool();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 26: {
-                lPAKOLBCKNE_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
+                NormalProfilePictureUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               case 34: {
-                gKJIHMFEMHG_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                SmallProfilePictureUrl_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000008;
                 break;
               } // case 34
               case 40: {
-                mDMBIJIKELK_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                dDABPLPELKO_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
               default: {
@@ -617,150 +617,6 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private java.lang.Object gKJIHMFEMHG_ = "";
-      /**
-       * <code>string GKJIHMFEMHG = 4;</code>
-       * @return The gKJIHMFEMHG.
-       */
-      public java.lang.String getGKJIHMFEMHG() {
-        java.lang.Object ref = gKJIHMFEMHG_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          gKJIHMFEMHG_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string GKJIHMFEMHG = 4;</code>
-       * @return The bytes for gKJIHMFEMHG.
-       */
-      public com.google.protobuf.ByteString
-          getGKJIHMFEMHGBytes() {
-        java.lang.Object ref = gKJIHMFEMHG_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          gKJIHMFEMHG_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string GKJIHMFEMHG = 4;</code>
-       * @param value The gKJIHMFEMHG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGKJIHMFEMHG(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        gKJIHMFEMHG_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string GKJIHMFEMHG = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGKJIHMFEMHG() {
-        gKJIHMFEMHG_ = getDefaultInstance().getGKJIHMFEMHG();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string GKJIHMFEMHG = 4;</code>
-       * @param value The bytes for gKJIHMFEMHG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGKJIHMFEMHGBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        gKJIHMFEMHG_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private java.lang.Object lPAKOLBCKNE_ = "";
-      /**
-       * <code>string LPAKOLBCKNE = 3;</code>
-       * @return The lPAKOLBCKNE.
-       */
-      public java.lang.String getLPAKOLBCKNE() {
-        java.lang.Object ref = lPAKOLBCKNE_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          lPAKOLBCKNE_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string LPAKOLBCKNE = 3;</code>
-       * @return The bytes for lPAKOLBCKNE.
-       */
-      public com.google.protobuf.ByteString
-          getLPAKOLBCKNEBytes() {
-        java.lang.Object ref = lPAKOLBCKNE_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          lPAKOLBCKNE_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string LPAKOLBCKNE = 3;</code>
-       * @param value The lPAKOLBCKNE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLPAKOLBCKNE(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        lPAKOLBCKNE_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string LPAKOLBCKNE = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLPAKOLBCKNE() {
-        lPAKOLBCKNE_ = getDefaultInstance().getLPAKOLBCKNE();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string LPAKOLBCKNE = 3;</code>
-       * @param value The bytes for lPAKOLBCKNE to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLPAKOLBCKNEBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        lPAKOLBCKNE_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-
       private int ProfilePictureId_ ;
       /**
        * <code>uint32 _profile_picture_id = 1;</code>
@@ -778,7 +634,7 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       public Builder setProfilePictureId(int value) {
 
         ProfilePictureId_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -787,72 +643,216 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearProfilePictureId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
         ProfilePictureId_ = 0;
         onChanged();
         return this;
       }
 
-      private int mDMBIJIKELK_ ;
+      private boolean isCustomProfilePicture_ ;
       /**
-       * <code>uint32 MDMBIJIKELK = 5;</code>
-       * @return The mDMBIJIKELK.
+       * <code>bool is_custom_profile_picture = 2;</code>
+       * @return The isCustomProfilePicture.
        */
       @java.lang.Override
-      public int getMDMBIJIKELK() {
-        return mDMBIJIKELK_;
+      public boolean getIsCustomProfilePicture() {
+        return isCustomProfilePicture_;
       }
       /**
-       * <code>uint32 MDMBIJIKELK = 5;</code>
-       * @param value The mDMBIJIKELK to set.
+       * <code>bool is_custom_profile_picture = 2;</code>
+       * @param value The isCustomProfilePicture to set.
        * @return This builder for chaining.
        */
-      public Builder setMDMBIJIKELK(int value) {
+      public Builder setIsCustomProfilePicture(boolean value) {
 
-        mDMBIJIKELK_ = value;
+        isCustomProfilePicture_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_custom_profile_picture = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsCustomProfilePicture() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isCustomProfilePicture_ = false;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object NormalProfilePictureUrl_ = "";
+      /**
+       * <code>string _normal_profile_picture_url = 3;</code>
+       * @return The normalProfilePictureUrl.
+       */
+      public java.lang.String getNormalProfilePictureUrl() {
+        java.lang.Object ref = NormalProfilePictureUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          NormalProfilePictureUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string _normal_profile_picture_url = 3;</code>
+       * @return The bytes for normalProfilePictureUrl.
+       */
+      public com.google.protobuf.ByteString
+          getNormalProfilePictureUrlBytes() {
+        java.lang.Object ref = NormalProfilePictureUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          NormalProfilePictureUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string _normal_profile_picture_url = 3;</code>
+       * @param value The normalProfilePictureUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNormalProfilePictureUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        NormalProfilePictureUrl_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _normal_profile_picture_url = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearNormalProfilePictureUrl() {
+        NormalProfilePictureUrl_ = getDefaultInstance().getNormalProfilePictureUrl();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _normal_profile_picture_url = 3;</code>
+       * @param value The bytes for normalProfilePictureUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNormalProfilePictureUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        NormalProfilePictureUrl_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object SmallProfilePictureUrl_ = "";
+      /**
+       * <code>string _small_profile_picture_url = 4;</code>
+       * @return The smallProfilePictureUrl.
+       */
+      public java.lang.String getSmallProfilePictureUrl() {
+        java.lang.Object ref = SmallProfilePictureUrl_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          SmallProfilePictureUrl_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string _small_profile_picture_url = 4;</code>
+       * @return The bytes for smallProfilePictureUrl.
+       */
+      public com.google.protobuf.ByteString
+          getSmallProfilePictureUrlBytes() {
+        java.lang.Object ref = SmallProfilePictureUrl_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          SmallProfilePictureUrl_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string _small_profile_picture_url = 4;</code>
+       * @param value The smallProfilePictureUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSmallProfilePictureUrl(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        SmallProfilePictureUrl_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MDMBIJIKELK = 5;</code>
+       * <code>string _small_profile_picture_url = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMDMBIJIKELK() {
+      public Builder clearSmallProfilePictureUrl() {
+        SmallProfilePictureUrl_ = getDefaultInstance().getSmallProfilePictureUrl();
         bitField0_ = (bitField0_ & ~0x00000008);
-        mDMBIJIKELK_ = 0;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string _small_profile_picture_url = 4;</code>
+       * @param value The bytes for smallProfilePictureUrl to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSmallProfilePictureUrlBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        SmallProfilePictureUrl_ = value;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
 
-      private boolean oGAGBJGPONB_ ;
+      private int dDABPLPELKO_ ;
       /**
-       * <code>bool OGAGBJGPONB = 2;</code>
-       * @return The oGAGBJGPONB.
+       * <code>uint32 DDABPLPELKO = 5;</code>
+       * @return The dDABPLPELKO.
        */
       @java.lang.Override
-      public boolean getOGAGBJGPONB() {
-        return oGAGBJGPONB_;
+      public int getDDABPLPELKO() {
+        return dDABPLPELKO_;
       }
       /**
-       * <code>bool OGAGBJGPONB = 2;</code>
-       * @param value The oGAGBJGPONB to set.
+       * <code>uint32 DDABPLPELKO = 5;</code>
+       * @param value The dDABPLPELKO to set.
        * @return This builder for chaining.
        */
-      public Builder setOGAGBJGPONB(boolean value) {
+      public Builder setDDABPLPELKO(int value) {
 
-        oGAGBJGPONB_ = value;
+        dDABPLPELKO_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool OGAGBJGPONB = 2;</code>
+       * <code>uint32 DDABPLPELKO = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearOGAGBJGPONB() {
+      public Builder clearDDABPLPELKO() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        oGAGBJGPONB_ = false;
+        dDABPLPELKO_ = 0;
         onChanged();
         return this;
       }
@@ -922,12 +922,13 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_BeyondProfilePicture.proto\"\210\001\n\025_Beyon" +
-      "dProfilePicture\022\023\n\013GKJIHMFEMHG\030\004 \001(\t\022\023\n\013" +
-      "LPAKOLBCKNE\030\003 \001(\t\022\033\n\023_profile_picture_id" +
-      "\030\001 \001(\r\022\023\n\013MDMBIJIKELK\030\005 \001(\r\022\023\n\013OGAGBJGPO" +
-      "NB\030\002 \001(\010B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\033_BeyondProfilePicture.proto\"\265\001\n\025_Beyon" +
+      "dProfilePicture\022\033\n\023_profile_picture_id\030\001" +
+      " \001(\r\022!\n\031is_custom_profile_picture\030\002 \001(\010\022" +
+      "#\n\033_normal_profile_picture_url\030\003 \001(\t\022\"\n\032" +
+      "_small_profile_picture_url\030\004 \001(\t\022\023\n\013DDAB" +
+      "PLPELKO\030\005 \001(\rB\033\n\031emu.grasscutter.net.pro" +
+      "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -938,7 +939,7 @@ public final class BeyondProfilePicture extends com.google.protobuf.GeneratedFil
     internal_static__BeyondProfilePicture_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondProfilePicture_descriptor,
-        new java.lang.String[] { "GKJIHMFEMHG", "LPAKOLBCKNE", "ProfilePictureId", "MDMBIJIKELK", "OGAGBJGPONB", });
+        new java.lang.String[] { "ProfilePictureId", "IsCustomProfilePicture", "NormalProfilePictureUrl", "SmallProfilePictureUrl", "DDABPLPELKO", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

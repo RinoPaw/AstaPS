@@ -5,9 +5,10 @@ option java_package = "emu.grasscutter.net.proto";
 import "AvatarExpeditionInfo.proto";
 import "_AvatarExpeditionBasicInfo.proto";
 
+// CmdId: 1503
 message AvatarExpeditionStartRsp {
-  repeated _AvatarExpeditionBasicInfo _expedition_basic_info_list = 10;
-  repeated int32 ILBIKNLHAKE = 12;
-  map<uint64, AvatarExpeditionInfo> expedition_info_map = 8;
-  int32 retcode = 3;
+  repeated _AvatarExpeditionBasicInfo _expedition_basic_info_list = 1;
+  int32 retcode = 6;
+  repeated int32 IABPBPIDDGN = 12;
+  map<uint64, AvatarExpeditionInfo> expedition_info_map = 13;
 }

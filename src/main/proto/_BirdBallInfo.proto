@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BirdBallPlayerInfo.proto";
+import "EBDNAFBMJBB.proto";
+
+message _BirdBallInfo {
+  uint32 _cur_round_num = 1;
+  uint32 JKDELNELOIH = 2;
+  uint32 GCPKLKHHDMP = 3;
+  repeated uint32 player_uid_list = 4;
+  uint32 NNBNCPEJMAA = 5;
+  EBDNAFBMJBB snapshot = 6;
+  uint64 JFGODJGEJAI = 7;
+  EBDNAFBMJBB MBOGBGKNBPI = 8;
+  repeated BirdBallPlayerInfo player_info_list = 9;
+  uint32 match_id = 10;
+}

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FriendBrief.proto";
+import "RoleCombatRentalAvatarBrief.proto";
+import "RoleCombatRentalReason.proto";
+
+// CmdId: 29615
+message RoleCombatGetRentalAvatarListRsp {
+  message RoleCombatRentalPeer {
+    FriendBrief _friend_brief = 4;
+    repeated RoleCombatRentalAvatarBrief show_avatar_info_list = 7;
+    RoleCombatRentalReason reason = 11;
+  }
+  int32 retcode = 5;
+  repeated RoleCombatGetRentalAvatarListRsp.RoleCombatRentalPeer peer_list = 7;
+}

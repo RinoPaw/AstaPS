@@ -31,18 +31,18 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 5;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>._ClientPlayType _client_play_type = 2;</code>
+     * <code>._ClientPlayType _client_play_type = 13;</code>
      * @return The enum numeric value on the wire for clientPlayType.
      */
     int getClientPlayTypeValue();
     /**
-     * <code>._ClientPlayType _client_play_type = 2;</code>
+     * <code>._ClientPlayType _client_play_type = 13;</code>
      * @return The clientPlayType.
      */
     emu.grasscutter.net.proto.ClientPlayType._ClientPlayType getClientPlayType();
@@ -90,10 +90,10 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.ClientPlayCurLevelInfo._ClientPlayCurLevelInfo.class, emu.grasscutter.net.proto.ClientPlayCurLevelInfo._ClientPlayCurLevelInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 6;
+    public static final int LEVEL_ID_FIELD_NUMBER = 5;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 6;</code>
+     * <code>uint32 level_id = 5;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -101,17 +101,17 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
       return levelId_;
     }
 
-    public static final int _CLIENT_PLAY_TYPE_FIELD_NUMBER = 2;
+    public static final int _CLIENT_PLAY_TYPE_FIELD_NUMBER = 13;
     private int ClientPlayType_ = 0;
     /**
-     * <code>._ClientPlayType _client_play_type = 2;</code>
+     * <code>._ClientPlayType _client_play_type = 13;</code>
      * @return The enum numeric value on the wire for clientPlayType.
      */
     @java.lang.Override public int getClientPlayTypeValue() {
       return ClientPlayType_;
     }
     /**
-     * <code>._ClientPlayType _client_play_type = 2;</code>
+     * <code>._ClientPlayType _client_play_type = 13;</code>
      * @return The clientPlayType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.ClientPlayType._ClientPlayType getClientPlayType() {
@@ -133,23 +133,23 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (ClientPlayType_ != emu.grasscutter.net.proto.ClientPlayType._ClientPlayType._ClientPlayType_CLIENT_PLAY_NONE_TYPE.getNumber()) {
-        output.writeEnum(2, ClientPlayType_);
-      }
       if (levelId_ != 0) {
-        output.writeUInt32(6, levelId_);
+        output.writeUInt32(5, levelId_);
+      }
+      if (ClientPlayType_ != emu.grasscutter.net.proto.ClientPlayType._ClientPlayType._ClientPlayType_CLIENT_PLAY_NONE_TYPE.getNumber()) {
+        output.writeEnum(13, ClientPlayType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (ClientPlayType_ != emu.grasscutter.net.proto.ClientPlayType._ClientPlayType._ClientPlayType_CLIENT_PLAY_NONE_TYPE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, ClientPlayType_);
-      }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, levelId_);
+          .computeUInt32Size(5, levelId_);
+      }
+      if (ClientPlayType_ != emu.grasscutter.net.proto.ClientPlayType._ClientPlayType._ClientPlayType_CLIENT_PLAY_NONE_TYPE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(13, ClientPlayType_);
       }
       return size;
     }
@@ -409,16 +409,16 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 16: {
-                ClientPlayType_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 48: {
+              case 40: {
                 levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 48
+              } // case 40
+              case 104: {
+                ClientPlayType_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -438,7 +438,7 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
 
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 5;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -446,7 +446,7 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 5;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
@@ -458,7 +458,7 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>uint32 level_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearLevelId() {
@@ -470,14 +470,14 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
 
       private int ClientPlayType_ = 0;
       /**
-       * <code>._ClientPlayType _client_play_type = 2;</code>
+       * <code>._ClientPlayType _client_play_type = 13;</code>
        * @return The enum numeric value on the wire for clientPlayType.
        */
       @java.lang.Override public int getClientPlayTypeValue() {
         return ClientPlayType_;
       }
       /**
-       * <code>._ClientPlayType _client_play_type = 2;</code>
+       * <code>._ClientPlayType _client_play_type = 13;</code>
        * @param value The enum numeric value on the wire for clientPlayType to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._ClientPlayType _client_play_type = 2;</code>
+       * <code>._ClientPlayType _client_play_type = 13;</code>
        * @return The clientPlayType.
        */
       @java.lang.Override
@@ -497,7 +497,7 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
         return result == null ? emu.grasscutter.net.proto.ClientPlayType._ClientPlayType.UNRECOGNIZED : result;
       }
       /**
-       * <code>._ClientPlayType _client_play_type = 2;</code>
+       * <code>._ClientPlayType _client_play_type = 13;</code>
        * @param value The clientPlayType to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -510,7 +510,7 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>._ClientPlayType _client_play_type = 2;</code>
+       * <code>._ClientPlayType _client_play_type = 13;</code>
        * @return This builder for chaining.
        */
       public Builder clearClientPlayType() {
@@ -587,8 +587,8 @@ public final class ClientPlayCurLevelInfo extends com.google.protobuf.GeneratedF
     java.lang.String[] descriptorData = {
       "\n\035_ClientPlayCurLevelInfo.proto\032\025_Client" +
       "PlayType.proto\"X\n\027_ClientPlayCurLevelInf" +
-      "o\022\020\n\010level_id\030\006 \001(\r\022+\n\021_client_play_type" +
-      "\030\002 \001(\0162\020._ClientPlayTypeB\033\n\031emu.grasscut" +
+      "o\022\020\n\010level_id\030\005 \001(\r\022+\n\021_client_play_type" +
+      "\030\r \001(\0162\020._ClientPlayTypeB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

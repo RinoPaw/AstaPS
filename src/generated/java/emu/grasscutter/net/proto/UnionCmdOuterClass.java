@@ -31,13 +31,13 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bytes body = 14;</code>
+     * <code>bytes body = 1;</code>
      * @return The body.
      */
     com.google.protobuf.ByteString getBody();
 
     /**
-     * <code>uint32 message_id = 2;</code>
+     * <code>uint32 message_id = 10;</code>
      * @return The messageId.
      */
     int getMessageId();
@@ -85,10 +85,10 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
               emu.grasscutter.net.proto.UnionCmdOuterClass.UnionCmd.class, emu.grasscutter.net.proto.UnionCmdOuterClass.UnionCmd.Builder.class);
     }
 
-    public static final int BODY_FIELD_NUMBER = 14;
+    public static final int BODY_FIELD_NUMBER = 1;
     private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
     /**
-     * <code>bytes body = 14;</code>
+     * <code>bytes body = 1;</code>
      * @return The body.
      */
     @java.lang.Override
@@ -96,10 +96,10 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
       return body_;
     }
 
-    public static final int MESSAGE_ID_FIELD_NUMBER = 2;
+    public static final int MESSAGE_ID_FIELD_NUMBER = 10;
     private int messageId_ = 0;
     /**
-     * <code>uint32 message_id = 2;</code>
+     * <code>uint32 message_id = 10;</code>
      * @return The messageId.
      */
     @java.lang.Override
@@ -121,23 +121,23 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (messageId_ != 0) {
-        output.writeUInt32(2, messageId_);
-      }
       if (!body_.isEmpty()) {
-        output.writeBytes(14, body_);
+        output.writeBytes(1, body_);
+      }
+      if (messageId_ != 0) {
+        output.writeUInt32(10, messageId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (messageId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, messageId_);
-      }
       if (!body_.isEmpty()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBytesSize(14, body_);
+          .computeBytesSize(1, body_);
+      }
+      if (messageId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, messageId_);
       }
       return size;
     }
@@ -398,16 +398,16 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
               case 0:
                 done = true;
                 break;
-              case 16: {
-                messageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 16
-              case 114: {
+              case 10: {
                 body_ = input.readBytes();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 114
+              } // case 10
+              case 80: {
+                messageId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -427,7 +427,7 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
 
       private com.google.protobuf.ByteString body_ = com.google.protobuf.ByteString.EMPTY;
       /**
-       * <code>bytes body = 14;</code>
+       * <code>bytes body = 1;</code>
        * @return The body.
        */
       @java.lang.Override
@@ -435,7 +435,7 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
         return body_;
       }
       /**
-       * <code>bytes body = 14;</code>
+       * <code>bytes body = 1;</code>
        * @param value The body to set.
        * @return This builder for chaining.
        */
@@ -447,7 +447,7 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>bytes body = 14;</code>
+       * <code>bytes body = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearBody() {
@@ -459,7 +459,7 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
 
       private int messageId_ ;
       /**
-       * <code>uint32 message_id = 2;</code>
+       * <code>uint32 message_id = 10;</code>
        * @return The messageId.
        */
       @java.lang.Override
@@ -467,7 +467,7 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
         return messageId_;
       }
       /**
-       * <code>uint32 message_id = 2;</code>
+       * <code>uint32 message_id = 10;</code>
        * @param value The messageId to set.
        * @return This builder for chaining.
        */
@@ -479,7 +479,7 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
         return this;
       }
       /**
-       * <code>uint32 message_id = 2;</code>
+       * <code>uint32 message_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearMessageId() {
@@ -554,8 +554,8 @@ public final class UnionCmdOuterClass extends com.google.protobuf.GeneratedFile 
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\016UnionCmd.proto\",\n\010UnionCmd\022\014\n\004body\030\016 \001" +
-      "(\014\022\022\n\nmessage_id\030\002 \001(\rB\033\n\031emu.grasscutte" +
+      "\n\016UnionCmd.proto\",\n\010UnionCmd\022\014\n\004body\030\001 \001" +
+      "(\014\022\022\n\nmessage_id\030\n \001(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

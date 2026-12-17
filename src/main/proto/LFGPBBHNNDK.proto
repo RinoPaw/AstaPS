@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum LFGPBBHNNDK {
+  LFGPBBHNNDK_NONE = 0;
+  LFGPBBHNNDK_LEAVE = 1;
+  LFGPBBHNNDK_PENDING = 2;
+  LFGPBBHNNDK_IDLE = 3;
+}

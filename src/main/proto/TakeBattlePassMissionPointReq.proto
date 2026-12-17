@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28389
 message TakeBattlePassMissionPointReq {
-  repeated uint32 mission_id_list = 15;
+  repeated uint32 mission_id_list = 10;
 }

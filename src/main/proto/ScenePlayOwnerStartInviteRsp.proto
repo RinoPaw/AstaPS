@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29450
+message ScenePlayOwnerStartInviteRsp {
+  int32 retcode = 2;
+  bool is_skip_match = 8;
+  uint32 play_id = 11;
+}

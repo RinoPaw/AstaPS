@@ -31,16 +31,16 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 max_combo = 2;</code>
-     * @return The maxCombo.
-     */
-    int getMaxCombo();
-
-    /**
      * <code>uint32 max_score = 1;</code>
      * @return The maxScore.
      */
     int getMaxScore();
+
+    /**
+     * <code>uint32 max_combo = 2;</code>
+     * @return The maxCombo.
+     */
+    int getMaxCombo();
 
     /**
      * <code>bool is_unlock = 3;</code>
@@ -90,17 +90,6 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.FleurFairMusicRecordOuterClass.FleurFairMusicRecord.class, emu.grasscutter.net.proto.FleurFairMusicRecordOuterClass.FleurFairMusicRecord.Builder.class);
     }
 
-    public static final int MAX_COMBO_FIELD_NUMBER = 2;
-    private int maxCombo_ = 0;
-    /**
-     * <code>uint32 max_combo = 2;</code>
-     * @return The maxCombo.
-     */
-    @java.lang.Override
-    public int getMaxCombo() {
-      return maxCombo_;
-    }
-
     public static final int MAX_SCORE_FIELD_NUMBER = 1;
     private int maxScore_ = 0;
     /**
@@ -110,6 +99,17 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
     @java.lang.Override
     public int getMaxScore() {
       return maxScore_;
+    }
+
+    public static final int MAX_COMBO_FIELD_NUMBER = 2;
+    private int maxCombo_ = 0;
+    /**
+     * <code>uint32 max_combo = 2;</code>
+     * @return The maxCombo.
+     */
+    @java.lang.Override
+    public int getMaxCombo() {
+      return maxCombo_;
     }
 
     public static final int IS_UNLOCK_FIELD_NUMBER = 3;
@@ -186,10 +186,10 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
       }
       emu.grasscutter.net.proto.FleurFairMusicRecordOuterClass.FleurFairMusicRecord other = (emu.grasscutter.net.proto.FleurFairMusicRecordOuterClass.FleurFairMusicRecord) obj;
 
-      if (getMaxCombo()
-          != other.getMaxCombo()) return false;
       if (getMaxScore()
           != other.getMaxScore()) return false;
+      if (getMaxCombo()
+          != other.getMaxCombo()) return false;
       if (getIsUnlock()
           != other.getIsUnlock()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -203,10 +203,10 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + MAX_COMBO_FIELD_NUMBER;
-      hash = (53 * hash) + getMaxCombo();
       hash = (37 * hash) + MAX_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getMaxScore();
+      hash = (37 * hash) + MAX_COMBO_FIELD_NUMBER;
+      hash = (53 * hash) + getMaxCombo();
       hash = (37 * hash) + IS_UNLOCK_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsUnlock());
@@ -341,8 +341,8 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        maxCombo_ = 0;
         maxScore_ = 0;
+        maxCombo_ = 0;
         isUnlock_ = false;
         return this;
       }
@@ -378,10 +378,10 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
       private void buildPartial0(emu.grasscutter.net.proto.FleurFairMusicRecordOuterClass.FleurFairMusicRecord result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.maxCombo_ = maxCombo_;
+          result.maxScore_ = maxScore_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.maxScore_ = maxScore_;
+          result.maxCombo_ = maxCombo_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isUnlock_ = isUnlock_;
@@ -400,11 +400,11 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FleurFairMusicRecordOuterClass.FleurFairMusicRecord other) {
         if (other == emu.grasscutter.net.proto.FleurFairMusicRecordOuterClass.FleurFairMusicRecord.getDefaultInstance()) return this;
-        if (other.getMaxCombo() != 0) {
-          setMaxCombo(other.getMaxCombo());
-        }
         if (other.getMaxScore() != 0) {
           setMaxScore(other.getMaxScore());
+        }
+        if (other.getMaxCombo() != 0) {
+          setMaxCombo(other.getMaxCombo());
         }
         if (other.getIsUnlock() != false) {
           setIsUnlock(other.getIsUnlock());
@@ -435,12 +435,12 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
                 break;
               case 8: {
                 maxScore_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 maxCombo_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -465,38 +465,6 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
       }
       private int bitField0_;
 
-      private int maxCombo_ ;
-      /**
-       * <code>uint32 max_combo = 2;</code>
-       * @return The maxCombo.
-       */
-      @java.lang.Override
-      public int getMaxCombo() {
-        return maxCombo_;
-      }
-      /**
-       * <code>uint32 max_combo = 2;</code>
-       * @param value The maxCombo to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMaxCombo(int value) {
-
-        maxCombo_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 max_combo = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMaxCombo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        maxCombo_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int maxScore_ ;
       /**
        * <code>uint32 max_score = 1;</code>
@@ -514,7 +482,7 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
       public Builder setMaxScore(int value) {
 
         maxScore_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -523,8 +491,40 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
        * @return This builder for chaining.
        */
       public Builder clearMaxScore() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         maxScore_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int maxCombo_ ;
+      /**
+       * <code>uint32 max_combo = 2;</code>
+       * @return The maxCombo.
+       */
+      @java.lang.Override
+      public int getMaxCombo() {
+        return maxCombo_;
+      }
+      /**
+       * <code>uint32 max_combo = 2;</code>
+       * @param value The maxCombo to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMaxCombo(int value) {
+
+        maxCombo_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 max_combo = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMaxCombo() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        maxCombo_ = 0;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032FleurFairMusicRecord.proto\"O\n\024FleurFai" +
-      "rMusicRecord\022\021\n\tmax_combo\030\002 \001(\r\022\021\n\tmax_s" +
-      "core\030\001 \001(\r\022\021\n\tis_unlock\030\003 \001(\010B\033\n\031emu.gra" +
+      "rMusicRecord\022\021\n\tmax_score\030\001 \001(\r\022\021\n\tmax_c" +
+      "ombo\030\002 \001(\r\022\021\n\tis_unlock\030\003 \001(\010B\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class FleurFairMusicRecordOuterClass extends com.google.protobuf.Ge
     internal_static_FleurFairMusicRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FleurFairMusicRecord_descriptor,
-        new java.lang.String[] { "MaxCombo", "MaxScore", "IsUnlock", });
+        new java.lang.String[] { "MaxScore", "MaxCombo", "IsUnlock", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

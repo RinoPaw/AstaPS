@@ -2,28 +2,42 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "INKBFLJAEJP.proto";
-import "LKILCHLHHLL.proto";
+import "FilmfestBallGamePlayerInfo.proto";
 import "_FilmfestBallGameAction.proto";
 import "_FilmfestBallGameSyncCreateConnect.proto";
+import "_Vector2Int.proto";
 
 message _FilmfestBallGameSnapShot {
-  repeated INKBFLJAEJP player_info_list = 8;
-  repeated _FilmfestBallGameAction action_list = 4;
-  repeated LKILCHLHHLL entity_list = 3;
-  repeated uint32 id_index_list = 6;
-  _FilmfestBallGameSyncCreateConnect JKKCIDJMDFG = 10;
+  message EntityEntry {
+    uint32 id = 1;
+    _Vector2Int pos = 2;
+    int32 rotation = 3;
+    _Vector2Int HGHGPAIHEKD = 4;
+    uint32 LLKHPLBFBKE = 5;
+    repeated uint32 MGFLEDNGIIP = 6;
+    repeated _Vector2Int PHNIPOOLLKH = 7;
+    repeated int32 int_param_list = 9;
+    uint32 GKNJHCJGEBC = 11;
+    uint32 config_id = 12;
+    uint32 color = 13;
+    int32 GMMJHLGBFEI = 14;
+  }
   uint64 client_game_time = 1;
-  int32 GIFKGKALNLN = 12;
-  uint32 stage_index = 17;
-  uint32 FPDAOCDFDBD = 16;
-  int32 raw_client_game_time = 7;
-  uint32 BPELMIOKONI = 13;
-  int32 ODBIBEOODJI = 11;
-  int32 wave_index = 9;
-  uint32 KPBOJGIHHKJ = 14;
   uint64 server_game_time = 2;
-  int32 CHNDKFKCHDL = 18;
-  uint32 FDEKNDHGJDC = 15;
+  repeated _FilmfestBallGameSnapShot.EntityEntry entity_list = 3;
+  repeated _FilmfestBallGameAction action_list = 4;
   bool is_finish = 5;
+  repeated uint32 id_index_list = 6;
+  int32 raw_client_game_time = 7;
+  repeated FilmfestBallGamePlayerInfo player_info_list = 8;
+  int32 wave_index = 9;
+  _FilmfestBallGameSyncCreateConnect DKAPBKNEGNB = 10;
+  int32 APJPLGMHJFC = 11;
+  int32 GEBGJDIMACJ = 12;
+  uint32 PMMLFABJEEJ = 13;
+  uint32 MMFILJDBINL = 14;
+  uint32 OHGGMMHHPNM = 15;
+  uint32 JDMPIKGKGLJ = 16;
+  uint32 stage_index = 17;
+  int32 FFEHELDHAMB = 18;
 }

@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 28992
 message AvatarExpeditionGetRewardReq {
-  bool _is_claim_all = 4;
-  uint64 avatar_guid = 14;
+  uint64 avatar_guid = 12;
+  bool _is_claim_all = 15;
 }

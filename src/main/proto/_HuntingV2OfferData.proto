@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_HuntingV2OfferDataOuterClass";
+
+import "HuntingOfferState.proto";
+
+message _HuntingV2OfferData {
+  uint32 _hunting_monster_group_id = 5;
+  uint32 _hunting_region_id = 8;
+  uint32 _tribal_reputation_id = 10;
+  HuntingOfferState state = 12;
+  uint32 _hunting_reward_id = 15;
+}

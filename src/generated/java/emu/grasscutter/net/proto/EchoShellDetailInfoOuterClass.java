@@ -31,21 +31,38 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 FHIALFGIKKC = 2;</code>
-     * @return A list containing the fHIALFGIKKC.
+     * <code>repeated uint32 taken_reward_list = 1;</code>
+     * @return A list containing the takenRewardList.
      */
-    java.util.List<java.lang.Integer> getFHIALFGIKKCList();
+    java.util.List<java.lang.Integer> getTakenRewardListList();
     /**
-     * <code>repeated uint32 FHIALFGIKKC = 2;</code>
-     * @return The count of fHIALFGIKKC.
+     * <code>repeated uint32 taken_reward_list = 1;</code>
+     * @return The count of takenRewardList.
      */
-    int getFHIALFGIKKCCount();
+    int getTakenRewardListCount();
     /**
-     * <code>repeated uint32 FHIALFGIKKC = 2;</code>
+     * <code>repeated uint32 taken_reward_list = 1;</code>
      * @param index The index of the element to return.
-     * @return The fHIALFGIKKC at the given index.
+     * @return The takenRewardList at the given index.
      */
-    int getFHIALFGIKKC(int index);
+    int getTakenRewardList(int index);
+
+    /**
+     * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+     * @return A list containing the bKGMDOHOJHE.
+     */
+    java.util.List<java.lang.Integer> getBKGMDOHOJHEList();
+    /**
+     * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+     * @return The count of bKGMDOHOJHE.
+     */
+    int getBKGMDOHOJHECount();
+    /**
+     * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+     * @param index The index of the element to return.
+     * @return The bKGMDOHOJHE at the given index.
+     */
+    int getBKGMDOHOJHE(int index);
 
     /**
      * <code>repeated .SummerTimeDungeonInfo summer_time_dungeon_list = 3;</code>
@@ -72,38 +89,21 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         int index);
 
     /**
-     * <code>repeated uint32 taken_reward_list = 1;</code>
-     * @return A list containing the takenRewardList.
+     * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
+     * @return A list containing the dGKNADNOPJJ.
      */
-    java.util.List<java.lang.Integer> getTakenRewardListList();
+    java.util.List<java.lang.Integer> getDGKNADNOPJJList();
     /**
-     * <code>repeated uint32 taken_reward_list = 1;</code>
-     * @return The count of takenRewardList.
+     * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
+     * @return The count of dGKNADNOPJJ.
      */
-    int getTakenRewardListCount();
+    int getDGKNADNOPJJCount();
     /**
-     * <code>repeated uint32 taken_reward_list = 1;</code>
+     * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
      * @param index The index of the element to return.
-     * @return The takenRewardList at the given index.
+     * @return The dGKNADNOPJJ at the given index.
      */
-    int getTakenRewardList(int index);
-
-    /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-     * @return A list containing the mBGIBFEEOLH.
-     */
-    java.util.List<java.lang.Integer> getMBGIBFEEOLHList();
-    /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-     * @return The count of mBGIBFEEOLH.
-     */
-    int getMBGIBFEEOLHCount();
-    /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The mBGIBFEEOLH at the given index.
-     */
-    int getMBGIBFEEOLH(int index);
+    int getDGKNADNOPJJ(int index);
   }
   /**
    * Protobuf type {@code EchoShellDetailInfo}
@@ -127,10 +127,10 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       super(builder);
     }
     private EchoShellDetailInfo() {
-      fHIALFGIKKC_ = emptyIntList();
-      summerTimeDungeonList_ = java.util.Collections.emptyList();
       takenRewardList_ = emptyIntList();
-      mBGIBFEEOLH_ = emptyIntList();
+      bKGMDOHOJHE_ = emptyIntList();
+      summerTimeDungeonList_ = java.util.Collections.emptyList();
+      dGKNADNOPJJ_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -151,35 +151,65 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.EchoShellDetailInfoOuterClass.EchoShellDetailInfo.class, emu.grasscutter.net.proto.EchoShellDetailInfoOuterClass.EchoShellDetailInfo.Builder.class);
     }
 
-    public static final int FHIALFGIKKC_FIELD_NUMBER = 2;
+    public static final int TAKEN_REWARD_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList fHIALFGIKKC_ =
+    private com.google.protobuf.Internal.IntList takenRewardList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 FHIALFGIKKC = 2;</code>
-     * @return A list containing the fHIALFGIKKC.
+     * <code>repeated uint32 taken_reward_list = 1;</code>
+     * @return A list containing the takenRewardList.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getFHIALFGIKKCList() {
-      return fHIALFGIKKC_;
+        getTakenRewardListList() {
+      return takenRewardList_;
     }
     /**
-     * <code>repeated uint32 FHIALFGIKKC = 2;</code>
-     * @return The count of fHIALFGIKKC.
+     * <code>repeated uint32 taken_reward_list = 1;</code>
+     * @return The count of takenRewardList.
      */
-    public int getFHIALFGIKKCCount() {
-      return fHIALFGIKKC_.size();
+    public int getTakenRewardListCount() {
+      return takenRewardList_.size();
     }
     /**
-     * <code>repeated uint32 FHIALFGIKKC = 2;</code>
+     * <code>repeated uint32 taken_reward_list = 1;</code>
      * @param index The index of the element to return.
-     * @return The fHIALFGIKKC at the given index.
+     * @return The takenRewardList at the given index.
      */
-    public int getFHIALFGIKKC(int index) {
-      return fHIALFGIKKC_.getInt(index);
+    public int getTakenRewardList(int index) {
+      return takenRewardList_.getInt(index);
     }
-    private int fHIALFGIKKCMemoizedSerializedSize = -1;
+    private int takenRewardListMemoizedSerializedSize = -1;
+
+    public static final int BKGMDOHOJHE_FIELD_NUMBER = 2;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList bKGMDOHOJHE_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+     * @return A list containing the bKGMDOHOJHE.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getBKGMDOHOJHEList() {
+      return bKGMDOHOJHE_;
+    }
+    /**
+     * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+     * @return The count of bKGMDOHOJHE.
+     */
+    public int getBKGMDOHOJHECount() {
+      return bKGMDOHOJHE_.size();
+    }
+    /**
+     * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+     * @param index The index of the element to return.
+     * @return The bKGMDOHOJHE at the given index.
+     */
+    public int getBKGMDOHOJHE(int index) {
+      return bKGMDOHOJHE_.getInt(index);
+    }
+    private int bKGMDOHOJHEMemoizedSerializedSize = -1;
 
     public static final int SUMMER_TIME_DUNGEON_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
@@ -222,65 +252,35 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       return summerTimeDungeonList_.get(index);
     }
 
-    public static final int TAKEN_REWARD_LIST_FIELD_NUMBER = 1;
+    public static final int DGKNADNOPJJ_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList takenRewardList_ =
+    private com.google.protobuf.Internal.IntList dGKNADNOPJJ_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 taken_reward_list = 1;</code>
-     * @return A list containing the takenRewardList.
+     * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
+     * @return A list containing the dGKNADNOPJJ.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getTakenRewardListList() {
-      return takenRewardList_;
+        getDGKNADNOPJJList() {
+      return dGKNADNOPJJ_;
     }
     /**
-     * <code>repeated uint32 taken_reward_list = 1;</code>
-     * @return The count of takenRewardList.
+     * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
+     * @return The count of dGKNADNOPJJ.
      */
-    public int getTakenRewardListCount() {
-      return takenRewardList_.size();
+    public int getDGKNADNOPJJCount() {
+      return dGKNADNOPJJ_.size();
     }
     /**
-     * <code>repeated uint32 taken_reward_list = 1;</code>
+     * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
      * @param index The index of the element to return.
-     * @return The takenRewardList at the given index.
+     * @return The dGKNADNOPJJ at the given index.
      */
-    public int getTakenRewardList(int index) {
-      return takenRewardList_.getInt(index);
+    public int getDGKNADNOPJJ(int index) {
+      return dGKNADNOPJJ_.getInt(index);
     }
-    private int takenRewardListMemoizedSerializedSize = -1;
-
-    public static final int MBGIBFEEOLH_FIELD_NUMBER = 20001;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList mBGIBFEEOLH_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-     * @return A list containing the mBGIBFEEOLH.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getMBGIBFEEOLHList() {
-      return mBGIBFEEOLH_;
-    }
-    /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-     * @return The count of mBGIBFEEOLH.
-     */
-    public int getMBGIBFEEOLHCount() {
-      return mBGIBFEEOLH_.size();
-    }
-    /**
-     * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-     * @param index The index of the element to return.
-     * @return The mBGIBFEEOLH at the given index.
-     */
-    public int getMBGIBFEEOLH(int index) {
-      return mBGIBFEEOLH_.getInt(index);
-    }
-    private int mBGIBFEEOLHMemoizedSerializedSize = -1;
+    private int dGKNADNOPJJMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -304,22 +304,22 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       for (int i = 0; i < takenRewardList_.size(); i++) {
         output.writeUInt32NoTag(takenRewardList_.getInt(i));
       }
-      if (getFHIALFGIKKCList().size() > 0) {
+      if (getBKGMDOHOJHEList().size() > 0) {
         output.writeUInt32NoTag(18);
-        output.writeUInt32NoTag(fHIALFGIKKCMemoizedSerializedSize);
+        output.writeUInt32NoTag(bKGMDOHOJHEMemoizedSerializedSize);
       }
-      for (int i = 0; i < fHIALFGIKKC_.size(); i++) {
-        output.writeUInt32NoTag(fHIALFGIKKC_.getInt(i));
+      for (int i = 0; i < bKGMDOHOJHE_.size(); i++) {
+        output.writeUInt32NoTag(bKGMDOHOJHE_.getInt(i));
       }
       for (int i = 0; i < summerTimeDungeonList_.size(); i++) {
         output.writeMessage(3, summerTimeDungeonList_.get(i));
       }
-      if (getMBGIBFEEOLHList().size() > 0) {
-        output.writeUInt32NoTag(160010);
-        output.writeUInt32NoTag(mBGIBFEEOLHMemoizedSerializedSize);
+      if (getDGKNADNOPJJList().size() > 0) {
+        output.writeUInt32NoTag(34);
+        output.writeUInt32NoTag(dGKNADNOPJJMemoizedSerializedSize);
       }
-      for (int i = 0; i < mBGIBFEEOLH_.size(); i++) {
-        output.writeUInt32NoTag(mBGIBFEEOLH_.getInt(i));
+      for (int i = 0; i < dGKNADNOPJJ_.size(); i++) {
+        output.writeUInt32NoTag(dGKNADNOPJJ_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -341,17 +341,17 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < fHIALFGIKKC_.size(); i++) {
+        for (int i = 0; i < bKGMDOHOJHE_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(fHIALFGIKKC_.getInt(i));
+            .computeUInt32SizeNoTag(bKGMDOHOJHE_.getInt(i));
         }
         size += dataSize;
-        if (!getFHIALFGIKKCList().isEmpty()) {
+        if (!getBKGMDOHOJHEList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        fHIALFGIKKCMemoizedSerializedSize = dataSize;
+        bKGMDOHOJHEMemoizedSerializedSize = dataSize;
       }
 
           {
@@ -364,17 +364,17 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
           }
       {
         int dataSize = 0;
-        for (int i = 0; i < mBGIBFEEOLH_.size(); i++) {
+        for (int i = 0; i < dGKNADNOPJJ_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(mBGIBFEEOLH_.getInt(i));
+            .computeUInt32SizeNoTag(dGKNADNOPJJ_.getInt(i));
         }
         size += dataSize;
-        if (!getMBGIBFEEOLHList().isEmpty()) {
-          size += 3;
+        if (!getDGKNADNOPJJList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        mBGIBFEEOLHMemoizedSerializedSize = dataSize;
+        dGKNADNOPJJMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -400,14 +400,14 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.EchoShellDetailInfoOuterClass.EchoShellDetailInfo other = (emu.grasscutter.net.proto.EchoShellDetailInfoOuterClass.EchoShellDetailInfo) obj;
 
-      if (!getFHIALFGIKKCList()
-          .equals(other.getFHIALFGIKKCList())) return false;
-      if (!getSummerTimeDungeonListList()
-          .equals(other.getSummerTimeDungeonListList())) return false;
       if (!getTakenRewardListList()
           .equals(other.getTakenRewardListList())) return false;
-      if (!getMBGIBFEEOLHList()
-          .equals(other.getMBGIBFEEOLHList())) return false;
+      if (!getBKGMDOHOJHEList()
+          .equals(other.getBKGMDOHOJHEList())) return false;
+      if (!getSummerTimeDungeonListList()
+          .equals(other.getSummerTimeDungeonListList())) return false;
+      if (!getDGKNADNOPJJList()
+          .equals(other.getDGKNADNOPJJList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -419,21 +419,21 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getFHIALFGIKKCCount() > 0) {
-        hash = (37 * hash) + FHIALFGIKKC_FIELD_NUMBER;
-        hash = (53 * hash) + getFHIALFGIKKCList().hashCode();
+      if (getTakenRewardListCount() > 0) {
+        hash = (37 * hash) + TAKEN_REWARD_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTakenRewardListList().hashCode();
+      }
+      if (getBKGMDOHOJHECount() > 0) {
+        hash = (37 * hash) + BKGMDOHOJHE_FIELD_NUMBER;
+        hash = (53 * hash) + getBKGMDOHOJHEList().hashCode();
       }
       if (getSummerTimeDungeonListCount() > 0) {
         hash = (37 * hash) + SUMMER_TIME_DUNGEON_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getSummerTimeDungeonListList().hashCode();
       }
-      if (getTakenRewardListCount() > 0) {
-        hash = (37 * hash) + TAKEN_REWARD_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTakenRewardListList().hashCode();
-      }
-      if (getMBGIBFEEOLHCount() > 0) {
-        hash = (37 * hash) + MBGIBFEEOLH_FIELD_NUMBER;
-        hash = (53 * hash) + getMBGIBFEEOLHList().hashCode();
+      if (getDGKNADNOPJJCount() > 0) {
+        hash = (37 * hash) + DGKNADNOPJJ_FIELD_NUMBER;
+        hash = (53 * hash) + getDGKNADNOPJJList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -566,16 +566,16 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fHIALFGIKKC_ = emptyIntList();
+        takenRewardList_ = emptyIntList();
+        bKGMDOHOJHE_ = emptyIntList();
         if (summerTimeDungeonListBuilder_ == null) {
           summerTimeDungeonList_ = java.util.Collections.emptyList();
         } else {
           summerTimeDungeonList_ = null;
           summerTimeDungeonListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        takenRewardList_ = emptyIntList();
-        mBGIBFEEOLH_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        dGKNADNOPJJ_ = emptyIntList();
         return this;
       }
 
@@ -610,9 +610,9 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.EchoShellDetailInfoOuterClass.EchoShellDetailInfo result) {
         if (summerTimeDungeonListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             summerTimeDungeonList_ = java.util.Collections.unmodifiableList(summerTimeDungeonList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.summerTimeDungeonList_ = summerTimeDungeonList_;
         } else {
@@ -623,16 +623,16 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.EchoShellDetailInfoOuterClass.EchoShellDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          fHIALFGIKKC_.makeImmutable();
-          result.fHIALFGIKKC_ = fHIALFGIKKC_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           takenRewardList_.makeImmutable();
           result.takenRewardList_ = takenRewardList_;
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          bKGMDOHOJHE_.makeImmutable();
+          result.bKGMDOHOJHE_ = bKGMDOHOJHE_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          mBGIBFEEOLH_.makeImmutable();
-          result.mBGIBFEEOLH_ = mBGIBFEEOLH_;
+          dGKNADNOPJJ_.makeImmutable();
+          result.dGKNADNOPJJ_ = dGKNADNOPJJ_;
         }
       }
 
@@ -648,14 +648,25 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EchoShellDetailInfoOuterClass.EchoShellDetailInfo other) {
         if (other == emu.grasscutter.net.proto.EchoShellDetailInfoOuterClass.EchoShellDetailInfo.getDefaultInstance()) return this;
-        if (!other.fHIALFGIKKC_.isEmpty()) {
-          if (fHIALFGIKKC_.isEmpty()) {
-            fHIALFGIKKC_ = other.fHIALFGIKKC_;
-            fHIALFGIKKC_.makeImmutable();
+        if (!other.takenRewardList_.isEmpty()) {
+          if (takenRewardList_.isEmpty()) {
+            takenRewardList_ = other.takenRewardList_;
+            takenRewardList_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureFHIALFGIKKCIsMutable();
-            fHIALFGIKKC_.addAll(other.fHIALFGIKKC_);
+            ensureTakenRewardListIsMutable();
+            takenRewardList_.addAll(other.takenRewardList_);
+          }
+          onChanged();
+        }
+        if (!other.bKGMDOHOJHE_.isEmpty()) {
+          if (bKGMDOHOJHE_.isEmpty()) {
+            bKGMDOHOJHE_ = other.bKGMDOHOJHE_;
+            bKGMDOHOJHE_.makeImmutable();
+            bitField0_ |= 0x00000002;
+          } else {
+            ensureBKGMDOHOJHEIsMutable();
+            bKGMDOHOJHE_.addAll(other.bKGMDOHOJHE_);
           }
           onChanged();
         }
@@ -663,7 +674,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
           if (!other.summerTimeDungeonList_.isEmpty()) {
             if (summerTimeDungeonList_.isEmpty()) {
               summerTimeDungeonList_ = other.summerTimeDungeonList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureSummerTimeDungeonListIsMutable();
               summerTimeDungeonList_.addAll(other.summerTimeDungeonList_);
@@ -676,7 +687,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
               summerTimeDungeonListBuilder_.dispose();
               summerTimeDungeonListBuilder_ = null;
               summerTimeDungeonList_ = other.summerTimeDungeonList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000004);
               summerTimeDungeonListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetSummerTimeDungeonListFieldBuilder() : null;
@@ -685,25 +696,14 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
             }
           }
         }
-        if (!other.takenRewardList_.isEmpty()) {
-          if (takenRewardList_.isEmpty()) {
-            takenRewardList_ = other.takenRewardList_;
-            takenRewardList_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureTakenRewardListIsMutable();
-            takenRewardList_.addAll(other.takenRewardList_);
-          }
-          onChanged();
-        }
-        if (!other.mBGIBFEEOLH_.isEmpty()) {
-          if (mBGIBFEEOLH_.isEmpty()) {
-            mBGIBFEEOLH_ = other.mBGIBFEEOLH_;
-            mBGIBFEEOLH_.makeImmutable();
+        if (!other.dGKNADNOPJJ_.isEmpty()) {
+          if (dGKNADNOPJJ_.isEmpty()) {
+            dGKNADNOPJJ_ = other.dGKNADNOPJJ_;
+            dGKNADNOPJJ_.makeImmutable();
             bitField0_ |= 0x00000008;
           } else {
-            ensureMBGIBFEEOLHIsMutable();
-            mBGIBFEEOLH_.addAll(other.mBGIBFEEOLH_);
+            ensureDGKNADNOPJJIsMutable();
+            dGKNADNOPJJ_.addAll(other.dGKNADNOPJJ_);
           }
           onChanged();
         }
@@ -749,16 +749,16 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
               } // case 10
               case 16: {
                 int v = input.readUInt32();
-                ensureFHIALFGIKKCIsMutable();
-                fHIALFGIKKC_.addInt(v);
+                ensureBKGMDOHOJHEIsMutable();
+                bKGMDOHOJHE_.addInt(v);
                 break;
               } // case 16
               case 18: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureFHIALFGIKKCIsMutable();
+                ensureBKGMDOHOJHEIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  fHIALFGIKKC_.addInt(input.readUInt32());
+                  bKGMDOHOJHE_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -776,22 +776,22 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
                 }
                 break;
               } // case 26
-              case 160008: {
+              case 32: {
                 int v = input.readUInt32();
-                ensureMBGIBFEEOLHIsMutable();
-                mBGIBFEEOLH_.addInt(v);
+                ensureDGKNADNOPJJIsMutable();
+                dGKNADNOPJJ_.addInt(v);
                 break;
-              } // case 160008
-              case 160010: {
+              } // case 32
+              case 34: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureMBGIBFEEOLHIsMutable();
+                ensureDGKNADNOPJJIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  mBGIBFEEOLH_.addInt(input.readUInt32());
+                  dGKNADNOPJJ_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160010
+              } // case 34
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -809,86 +809,170 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList fHIALFGIKKC_ = emptyIntList();
-      private void ensureFHIALFGIKKCIsMutable() {
-        if (!fHIALFGIKKC_.isModifiable()) {
-          fHIALFGIKKC_ = makeMutableCopy(fHIALFGIKKC_);
+      private com.google.protobuf.Internal.IntList takenRewardList_ = emptyIntList();
+      private void ensureTakenRewardListIsMutable() {
+        if (!takenRewardList_.isModifiable()) {
+          takenRewardList_ = makeMutableCopy(takenRewardList_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 FHIALFGIKKC = 2;</code>
-       * @return A list containing the fHIALFGIKKC.
+       * <code>repeated uint32 taken_reward_list = 1;</code>
+       * @return A list containing the takenRewardList.
        */
       public java.util.List<java.lang.Integer>
-          getFHIALFGIKKCList() {
-        fHIALFGIKKC_.makeImmutable();
-        return fHIALFGIKKC_;
+          getTakenRewardListList() {
+        takenRewardList_.makeImmutable();
+        return takenRewardList_;
       }
       /**
-       * <code>repeated uint32 FHIALFGIKKC = 2;</code>
-       * @return The count of fHIALFGIKKC.
+       * <code>repeated uint32 taken_reward_list = 1;</code>
+       * @return The count of takenRewardList.
        */
-      public int getFHIALFGIKKCCount() {
-        return fHIALFGIKKC_.size();
+      public int getTakenRewardListCount() {
+        return takenRewardList_.size();
       }
       /**
-       * <code>repeated uint32 FHIALFGIKKC = 2;</code>
+       * <code>repeated uint32 taken_reward_list = 1;</code>
        * @param index The index of the element to return.
-       * @return The fHIALFGIKKC at the given index.
+       * @return The takenRewardList at the given index.
        */
-      public int getFHIALFGIKKC(int index) {
-        return fHIALFGIKKC_.getInt(index);
+      public int getTakenRewardList(int index) {
+        return takenRewardList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 FHIALFGIKKC = 2;</code>
+       * <code>repeated uint32 taken_reward_list = 1;</code>
        * @param index The index to set the value at.
-       * @param value The fHIALFGIKKC to set.
+       * @param value The takenRewardList to set.
        * @return This builder for chaining.
        */
-      public Builder setFHIALFGIKKC(
+      public Builder setTakenRewardList(
           int index, int value) {
 
-        ensureFHIALFGIKKCIsMutable();
-        fHIALFGIKKC_.setInt(index, value);
+        ensureTakenRewardListIsMutable();
+        takenRewardList_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 FHIALFGIKKC = 2;</code>
-       * @param value The fHIALFGIKKC to add.
+       * <code>repeated uint32 taken_reward_list = 1;</code>
+       * @param value The takenRewardList to add.
        * @return This builder for chaining.
        */
-      public Builder addFHIALFGIKKC(int value) {
+      public Builder addTakenRewardList(int value) {
 
-        ensureFHIALFGIKKCIsMutable();
-        fHIALFGIKKC_.addInt(value);
+        ensureTakenRewardListIsMutable();
+        takenRewardList_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 FHIALFGIKKC = 2;</code>
-       * @param values The fHIALFGIKKC to add.
+       * <code>repeated uint32 taken_reward_list = 1;</code>
+       * @param values The takenRewardList to add.
        * @return This builder for chaining.
        */
-      public Builder addAllFHIALFGIKKC(
+      public Builder addAllTakenRewardList(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureFHIALFGIKKCIsMutable();
+        ensureTakenRewardListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, fHIALFGIKKC_);
+            values, takenRewardList_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 FHIALFGIKKC = 2;</code>
+       * <code>repeated uint32 taken_reward_list = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFHIALFGIKKC() {
-        fHIALFGIKKC_ = emptyIntList();
+      public Builder clearTakenRewardList() {
+        takenRewardList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList bKGMDOHOJHE_ = emptyIntList();
+      private void ensureBKGMDOHOJHEIsMutable() {
+        if (!bKGMDOHOJHE_.isModifiable()) {
+          bKGMDOHOJHE_ = makeMutableCopy(bKGMDOHOJHE_);
+        }
+        bitField0_ |= 0x00000002;
+      }
+      /**
+       * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+       * @return A list containing the bKGMDOHOJHE.
+       */
+      public java.util.List<java.lang.Integer>
+          getBKGMDOHOJHEList() {
+        bKGMDOHOJHE_.makeImmutable();
+        return bKGMDOHOJHE_;
+      }
+      /**
+       * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+       * @return The count of bKGMDOHOJHE.
+       */
+      public int getBKGMDOHOJHECount() {
+        return bKGMDOHOJHE_.size();
+      }
+      /**
+       * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+       * @param index The index of the element to return.
+       * @return The bKGMDOHOJHE at the given index.
+       */
+      public int getBKGMDOHOJHE(int index) {
+        return bKGMDOHOJHE_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+       * @param index The index to set the value at.
+       * @param value The bKGMDOHOJHE to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBKGMDOHOJHE(
+          int index, int value) {
+
+        ensureBKGMDOHOJHEIsMutable();
+        bKGMDOHOJHE_.setInt(index, value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+       * @param value The bKGMDOHOJHE to add.
+       * @return This builder for chaining.
+       */
+      public Builder addBKGMDOHOJHE(int value) {
+
+        ensureBKGMDOHOJHEIsMutable();
+        bKGMDOHOJHE_.addInt(value);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+       * @param values The bKGMDOHOJHE to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllBKGMDOHOJHE(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureBKGMDOHOJHEIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, bKGMDOHOJHE_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 BKGMDOHOJHE = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearBKGMDOHOJHE() {
+        bKGMDOHOJHE_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
         onChanged();
         return this;
       }
@@ -896,9 +980,9 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       private java.util.List<emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo> summerTimeDungeonList_ =
         java.util.Collections.emptyList();
       private void ensureSummerTimeDungeonListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           summerTimeDungeonList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo>(summerTimeDungeonList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -1042,7 +1126,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
       public Builder clearSummerTimeDungeonList() {
         if (summerTimeDungeonListBuilder_ == null) {
           summerTimeDungeonList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           summerTimeDungeonListBuilder_.clear();
@@ -1119,7 +1203,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
           summerTimeDungeonListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo, emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfo.Builder, emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.SummerTimeDungeonInfoOrBuilder>(
                   summerTimeDungeonList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           summerTimeDungeonList_ = null;
@@ -1127,169 +1211,85 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
         return summerTimeDungeonListBuilder_;
       }
 
-      private com.google.protobuf.Internal.IntList takenRewardList_ = emptyIntList();
-      private void ensureTakenRewardListIsMutable() {
-        if (!takenRewardList_.isModifiable()) {
-          takenRewardList_ = makeMutableCopy(takenRewardList_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_list = 1;</code>
-       * @return A list containing the takenRewardList.
-       */
-      public java.util.List<java.lang.Integer>
-          getTakenRewardListList() {
-        takenRewardList_.makeImmutable();
-        return takenRewardList_;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_list = 1;</code>
-       * @return The count of takenRewardList.
-       */
-      public int getTakenRewardListCount() {
-        return takenRewardList_.size();
-      }
-      /**
-       * <code>repeated uint32 taken_reward_list = 1;</code>
-       * @param index The index of the element to return.
-       * @return The takenRewardList at the given index.
-       */
-      public int getTakenRewardList(int index) {
-        return takenRewardList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 taken_reward_list = 1;</code>
-       * @param index The index to set the value at.
-       * @param value The takenRewardList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTakenRewardList(
-          int index, int value) {
-
-        ensureTakenRewardListIsMutable();
-        takenRewardList_.setInt(index, value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_list = 1;</code>
-       * @param value The takenRewardList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addTakenRewardList(int value) {
-
-        ensureTakenRewardListIsMutable();
-        takenRewardList_.addInt(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_list = 1;</code>
-       * @param values The takenRewardList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllTakenRewardList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureTakenRewardListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, takenRewardList_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 taken_reward_list = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTakenRewardList() {
-        takenRewardList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList mBGIBFEEOLH_ = emptyIntList();
-      private void ensureMBGIBFEEOLHIsMutable() {
-        if (!mBGIBFEEOLH_.isModifiable()) {
-          mBGIBFEEOLH_ = makeMutableCopy(mBGIBFEEOLH_);
+      private com.google.protobuf.Internal.IntList dGKNADNOPJJ_ = emptyIntList();
+      private void ensureDGKNADNOPJJIsMutable() {
+        if (!dGKNADNOPJJ_.isModifiable()) {
+          dGKNADNOPJJ_ = makeMutableCopy(dGKNADNOPJJ_);
         }
         bitField0_ |= 0x00000008;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-       * @return A list containing the mBGIBFEEOLH.
+       * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
+       * @return A list containing the dGKNADNOPJJ.
        */
       public java.util.List<java.lang.Integer>
-          getMBGIBFEEOLHList() {
-        mBGIBFEEOLH_.makeImmutable();
-        return mBGIBFEEOLH_;
+          getDGKNADNOPJJList() {
+        dGKNADNOPJJ_.makeImmutable();
+        return dGKNADNOPJJ_;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-       * @return The count of mBGIBFEEOLH.
+       * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
+       * @return The count of dGKNADNOPJJ.
        */
-      public int getMBGIBFEEOLHCount() {
-        return mBGIBFEEOLH_.size();
+      public int getDGKNADNOPJJCount() {
+        return dGKNADNOPJJ_.size();
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
        * @param index The index of the element to return.
-       * @return The mBGIBFEEOLH at the given index.
+       * @return The dGKNADNOPJJ at the given index.
        */
-      public int getMBGIBFEEOLH(int index) {
-        return mBGIBFEEOLH_.getInt(index);
+      public int getDGKNADNOPJJ(int index) {
+        return dGKNADNOPJJ_.getInt(index);
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
        * @param index The index to set the value at.
-       * @param value The mBGIBFEEOLH to set.
+       * @param value The dGKNADNOPJJ to set.
        * @return This builder for chaining.
        */
-      public Builder setMBGIBFEEOLH(
+      public Builder setDGKNADNOPJJ(
           int index, int value) {
 
-        ensureMBGIBFEEOLHIsMutable();
-        mBGIBFEEOLH_.setInt(index, value);
+        ensureDGKNADNOPJJIsMutable();
+        dGKNADNOPJJ_.setInt(index, value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-       * @param value The mBGIBFEEOLH to add.
+       * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
+       * @param value The dGKNADNOPJJ to add.
        * @return This builder for chaining.
        */
-      public Builder addMBGIBFEEOLH(int value) {
+      public Builder addDGKNADNOPJJ(int value) {
 
-        ensureMBGIBFEEOLHIsMutable();
-        mBGIBFEEOLH_.addInt(value);
+        ensureDGKNADNOPJJIsMutable();
+        dGKNADNOPJJ_.addInt(value);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
-       * @param values The mBGIBFEEOLH to add.
+       * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
+       * @param values The dGKNADNOPJJ to add.
        * @return This builder for chaining.
        */
-      public Builder addAllMBGIBFEEOLH(
+      public Builder addAllDGKNADNOPJJ(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureMBGIBFEEOLHIsMutable();
+        ensureDGKNADNOPJJIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, mBGIBFEEOLH_);
+            values, dGKNADNOPJJ_);
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 MBGIBFEEOLH = 20001;</code>
+       * <code>repeated uint32 DGKNADNOPJJ = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMBGIBFEEOLH() {
-        mBGIBFEEOLH_ = emptyIntList();
+      public Builder clearDGKNADNOPJJ() {
+        dGKNADNOPJJ_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000008);
         onChanged();
         return this;
@@ -1361,12 +1361,12 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031EchoShellDetailInfo.proto\032\033SummerTimeD" +
-      "ungeonInfo.proto\"\226\001\n\023EchoShellDetailInfo" +
-      "\022\023\n\013FHIALFGIKKC\030\002 \003(\r\0228\n\030summer_time_dun" +
-      "geon_list\030\003 \003(\0132\026.SummerTimeDungeonInfo\022" +
-      "\031\n\021taken_reward_list\030\001 \003(\r\022\025\n\013MBGIBFEEOL" +
-      "H\030\241\234\001 \003(\rB\033\n\031emu.grasscutter.net.protob\006" +
-      "proto3"
+      "ungeonInfo.proto\"\224\001\n\023EchoShellDetailInfo" +
+      "\022\031\n\021taken_reward_list\030\001 \003(\r\022\023\n\013BKGMDOHOJ" +
+      "HE\030\002 \003(\r\0228\n\030summer_time_dungeon_list\030\003 \003" +
+      "(\0132\026.SummerTimeDungeonInfo\022\023\n\013DGKNADNOPJ" +
+      "J\030\004 \003(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
+      "oto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1378,7 +1378,7 @@ public final class EchoShellDetailInfoOuterClass extends com.google.protobuf.Gen
     internal_static_EchoShellDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EchoShellDetailInfo_descriptor,
-        new java.lang.String[] { "FHIALFGIKKC", "SummerTimeDungeonList", "TakenRewardList", "MBGIBFEEOLH", });
+        new java.lang.String[] { "TakenRewardList", "BKGMDOHOJHE", "SummerTimeDungeonList", "DGKNADNOPJJ", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.SummerTimeDungeonInfoOuterClass.getDescriptor();
   }

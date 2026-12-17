@@ -31,52 +31,56 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .Item item_list = 1;</code>
+     * <code>.StoreItemChangeNotify._ChangeReason reason = 7;</code>
+     * @return The enum numeric value on the wire for reason.
      */
-    java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> 
-        getItemListList();
+    int getReasonValue();
     /**
-     * <code>repeated .Item item_list = 1;</code>
+     * <code>.StoreItemChangeNotify._ChangeReason reason = 7;</code>
+     * @return The reason.
      */
-    emu.grasscutter.net.proto.ItemOuterClass.Item getItemList(int index);
-    /**
-     * <code>repeated .Item item_list = 1;</code>
-     */
-    int getItemListCount();
-    /**
-     * <code>repeated .Item item_list = 1;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
-        getItemListOrBuilderList();
-    /**
-     * <code>repeated .Item item_list = 1;</code>
-     */
-    emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemListOrBuilder(
-        int index);
+    emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason getReason();
 
     /**
-     * <code>.StoreType store_type = 8;</code>
+     * <code>.StoreType store_type = 13;</code>
      * @return The enum numeric value on the wire for storeType.
      */
     int getStoreTypeValue();
     /**
-     * <code>.StoreType store_type = 8;</code>
+     * <code>.StoreType store_type = 13;</code>
      * @return The storeType.
      */
     emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType();
 
     /**
-     * <code>.StoreItemChangeNotify._ChangeReason reason = 3;</code>
-     * @return The enum numeric value on the wire for reason.
+     * <code>repeated .Item item_list = 14;</code>
      */
-    int getReasonValue();
+    java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> 
+        getItemListList();
     /**
-     * <code>.StoreItemChangeNotify._ChangeReason reason = 3;</code>
-     * @return The reason.
+     * <code>repeated .Item item_list = 14;</code>
      */
-    emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason getReason();
+    emu.grasscutter.net.proto.ItemOuterClass.Item getItemList(int index);
+    /**
+     * <code>repeated .Item item_list = 14;</code>
+     */
+    int getItemListCount();
+    /**
+     * <code>repeated .Item item_list = 14;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
+        getItemListOrBuilderList();
+    /**
+     * <code>repeated .Item item_list = 14;</code>
+     */
+    emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemListOrBuilder(
+        int index);
   }
   /**
+   * <pre>
+   * CmdId: 21789
+   * </pre>
+   *
    * Protobuf type {@code StoreItemChangeNotify}
    */
   public static final class StoreItemChangeNotify extends
@@ -98,9 +102,9 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private StoreItemChangeNotify() {
-      itemList_ = java.util.Collections.emptyList();
-      storeType_ = 0;
       reason_ = 0;
+      storeType_ = 0;
+      itemList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -238,58 +242,35 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
       // @@protoc_insertion_point(enum_scope:StoreItemChangeNotify._ChangeReason)
     }
 
-    public static final int ITEM_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> itemList_;
+    public static final int REASON_FIELD_NUMBER = 7;
+    private int reason_ = 0;
     /**
-     * <code>repeated .Item item_list = 1;</code>
+     * <code>.StoreItemChangeNotify._ChangeReason reason = 7;</code>
+     * @return The enum numeric value on the wire for reason.
      */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> getItemListList() {
-      return itemList_;
+    @java.lang.Override public int getReasonValue() {
+      return reason_;
     }
     /**
-     * <code>repeated .Item item_list = 1;</code>
+     * <code>.StoreItemChangeNotify._ChangeReason reason = 7;</code>
+     * @return The reason.
      */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
-        getItemListOrBuilderList() {
-      return itemList_;
-    }
-    /**
-     * <code>repeated .Item item_list = 1;</code>
-     */
-    @java.lang.Override
-    public int getItemListCount() {
-      return itemList_.size();
-    }
-    /**
-     * <code>repeated .Item item_list = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemOuterClass.Item getItemList(int index) {
-      return itemList_.get(index);
-    }
-    /**
-     * <code>repeated .Item item_list = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemListOrBuilder(
-        int index) {
-      return itemList_.get(index);
+    @java.lang.Override public emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason getReason() {
+      emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason result = emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason.forNumber(reason_);
+      return result == null ? emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason.UNRECOGNIZED : result;
     }
 
-    public static final int STORE_TYPE_FIELD_NUMBER = 8;
+    public static final int STORE_TYPE_FIELD_NUMBER = 13;
     private int storeType_ = 0;
     /**
-     * <code>.StoreType store_type = 8;</code>
+     * <code>.StoreType store_type = 13;</code>
      * @return The enum numeric value on the wire for storeType.
      */
     @java.lang.Override public int getStoreTypeValue() {
       return storeType_;
     }
     /**
-     * <code>.StoreType store_type = 8;</code>
+     * <code>.StoreType store_type = 13;</code>
      * @return The storeType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType() {
@@ -297,22 +278,45 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
       return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
     }
 
-    public static final int REASON_FIELD_NUMBER = 3;
-    private int reason_ = 0;
+    public static final int ITEM_LIST_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> itemList_;
     /**
-     * <code>.StoreItemChangeNotify._ChangeReason reason = 3;</code>
-     * @return The enum numeric value on the wire for reason.
+     * <code>repeated .Item item_list = 14;</code>
      */
-    @java.lang.Override public int getReasonValue() {
-      return reason_;
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> getItemListList() {
+      return itemList_;
     }
     /**
-     * <code>.StoreItemChangeNotify._ChangeReason reason = 3;</code>
-     * @return The reason.
+     * <code>repeated .Item item_list = 14;</code>
      */
-    @java.lang.Override public emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason getReason() {
-      emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason result = emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason.forNumber(reason_);
-      return result == null ? emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason.UNRECOGNIZED : result;
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
+        getItemListOrBuilderList() {
+      return itemList_;
+    }
+    /**
+     * <code>repeated .Item item_list = 14;</code>
+     */
+    @java.lang.Override
+    public int getItemListCount() {
+      return itemList_.size();
+    }
+    /**
+     * <code>repeated .Item item_list = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemOuterClass.Item getItemList(int index) {
+      return itemList_.get(index);
+    }
+    /**
+     * <code>repeated .Item item_list = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemListOrBuilder(
+        int index) {
+      return itemList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -329,19 +333,27 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(1, itemList_.get(i));
-      }
       if (reason_ != emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason._ChangeReason_OTHERS.getNumber()) {
-        output.writeEnum(3, reason_);
+        output.writeEnum(7, reason_);
       }
       if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
-        output.writeEnum(8, storeType_);
+        output.writeEnum(13, storeType_);
+      }
+      for (int i = 0; i < itemList_.size(); i++) {
+        output.writeMessage(14, itemList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (reason_ != emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason._ChangeReason_OTHERS.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(7, reason_);
+      }
+      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(13, storeType_);
+      }
 
           {
             final int count = itemList_.size();
@@ -351,14 +363,6 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
             }
             size += 1 * count;
           }
-      if (reason_ != emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason._ChangeReason_OTHERS.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(3, reason_);
-      }
-      if (storeType_ != emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.StoreType_STORE_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(8, storeType_);
-      }
       return size;
     }
     @java.lang.Override
@@ -383,10 +387,10 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify other = (emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify) obj;
 
+      if (reason_ != other.reason_) return false;
+      if (storeType_ != other.storeType_) return false;
       if (!getItemListList()
           .equals(other.getItemListList())) return false;
-      if (storeType_ != other.storeType_) return false;
-      if (reason_ != other.reason_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -398,14 +402,14 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + REASON_FIELD_NUMBER;
+      hash = (53 * hash) + reason_;
+      hash = (37 * hash) + STORE_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + storeType_;
       if (getItemListCount() > 0) {
         hash = (37 * hash) + ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemListList().hashCode();
       }
-      hash = (37 * hash) + STORE_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + storeType_;
-      hash = (37 * hash) + REASON_FIELD_NUMBER;
-      hash = (53 * hash) + reason_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -504,6 +508,10 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21789
+     * </pre>
+     *
      * Protobuf type {@code StoreItemChangeNotify}
      */
     public static final class Builder extends
@@ -537,15 +545,15 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        reason_ = 0;
+        storeType_ = 0;
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        storeType_ = 0;
-        reason_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000004);
         return this;
       }
 
@@ -580,9 +588,9 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify result) {
         if (itemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000004) != 0)) {
             itemList_ = java.util.Collections.unmodifiableList(itemList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000004);
           }
           result.itemList_ = itemList_;
         } else {
@@ -592,11 +600,11 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
 
       private void buildPartial0(emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.reason_ = reason_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.storeType_ = storeType_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.reason_ = reason_;
         }
       }
 
@@ -612,11 +620,17 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify other) {
         if (other == emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify.getDefaultInstance()) return this;
+        if (other.reason_ != 0) {
+          setReasonValue(other.getReasonValue());
+        }
+        if (other.storeType_ != 0) {
+          setStoreTypeValue(other.getStoreTypeValue());
+        }
         if (itemListBuilder_ == null) {
           if (!other.itemList_.isEmpty()) {
             if (itemList_.isEmpty()) {
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
             } else {
               ensureItemListIsMutable();
               itemList_.addAll(other.itemList_);
@@ -629,7 +643,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
               itemListBuilder_.dispose();
               itemListBuilder_ = null;
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000004);
               itemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetItemListFieldBuilder() : null;
@@ -637,12 +651,6 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
               itemListBuilder_.addAllMessages(other.itemList_);
             }
           }
-        }
-        if (other.storeType_ != 0) {
-          setStoreTypeValue(other.getStoreTypeValue());
-        }
-        if (other.reason_ != 0) {
-          setReasonValue(other.getReasonValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -668,7 +676,17 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 56: {
+                reason_ = input.readEnum();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 56
+              case 104: {
+                storeType_ = input.readEnum();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 104
+              case 114: {
                 emu.grasscutter.net.proto.ItemOuterClass.Item m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemOuterClass.Item.parser(),
@@ -680,17 +698,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 24: {
-                reason_ = input.readEnum();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 24
-              case 64: {
-                storeType_ = input.readEnum();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 64
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -708,12 +716,116 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private int reason_ = 0;
+      /**
+       * <code>.StoreItemChangeNotify._ChangeReason reason = 7;</code>
+       * @return The enum numeric value on the wire for reason.
+       */
+      @java.lang.Override public int getReasonValue() {
+        return reason_;
+      }
+      /**
+       * <code>.StoreItemChangeNotify._ChangeReason reason = 7;</code>
+       * @param value The enum numeric value on the wire for reason to set.
+       * @return This builder for chaining.
+       */
+      public Builder setReasonValue(int value) {
+        reason_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.StoreItemChangeNotify._ChangeReason reason = 7;</code>
+       * @return The reason.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason getReason() {
+        emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason result = emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason.forNumber(reason_);
+        return result == null ? emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.StoreItemChangeNotify._ChangeReason reason = 7;</code>
+       * @param value The reason to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setReason(emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000001;
+        reason_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.StoreItemChangeNotify._ChangeReason reason = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearReason() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        reason_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int storeType_ = 0;
+      /**
+       * <code>.StoreType store_type = 13;</code>
+       * @return The enum numeric value on the wire for storeType.
+       */
+      @java.lang.Override public int getStoreTypeValue() {
+        return storeType_;
+      }
+      /**
+       * <code>.StoreType store_type = 13;</code>
+       * @param value The enum numeric value on the wire for storeType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreTypeValue(int value) {
+        storeType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.StoreType store_type = 13;</code>
+       * @return The storeType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType() {
+        emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType result = emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.forNumber(storeType_);
+        return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.StoreType store_type = 13;</code>
+       * @param value The storeType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setStoreType(emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        storeType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.StoreType store_type = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearStoreType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        storeType_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> itemList_ =
         java.util.Collections.emptyList();
       private void ensureItemListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000004) != 0)) {
           itemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemOuterClass.Item>(itemList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
          }
       }
 
@@ -721,7 +833,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -731,7 +843,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -741,7 +853,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -751,7 +863,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemOuterClass.Item value) {
@@ -766,7 +878,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
@@ -780,7 +892,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemOuterClass.Item value) {
         if (itemListBuilder_ == null) {
@@ -794,7 +906,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemOuterClass.Item value) {
@@ -809,7 +921,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
@@ -823,7 +935,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder builderForValue) {
@@ -837,7 +949,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemOuterClass.Item> values) {
@@ -852,12 +964,12 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000004);
           onChanged();
         } else {
           itemListBuilder_.clear();
@@ -865,7 +977,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -878,14 +990,14 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemListOrBuilder(
           int index) {
@@ -895,7 +1007,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder> 
            getItemListOrBuilderList() {
@@ -906,14 +1018,14 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance());
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public emu.grasscutter.net.proto.ItemOuterClass.Item.Builder addItemListBuilder(
           int index) {
@@ -921,7 +1033,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance());
       }
       /**
-       * <code>repeated .Item item_list = 1;</code>
+       * <code>repeated .Item item_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemOuterClass.Item.Builder> 
            getItemListBuilderList() {
@@ -934,116 +1046,12 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
           itemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemOuterClass.Item, emu.grasscutter.net.proto.ItemOuterClass.Item.Builder, emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder>(
                   itemList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000004) != 0),
                   getParentForChildren(),
                   isClean());
           itemList_ = null;
         }
         return itemListBuilder_;
-      }
-
-      private int storeType_ = 0;
-      /**
-       * <code>.StoreType store_type = 8;</code>
-       * @return The enum numeric value on the wire for storeType.
-       */
-      @java.lang.Override public int getStoreTypeValue() {
-        return storeType_;
-      }
-      /**
-       * <code>.StoreType store_type = 8;</code>
-       * @param value The enum numeric value on the wire for storeType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setStoreTypeValue(int value) {
-        storeType_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.StoreType store_type = 8;</code>
-       * @return The storeType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType getStoreType() {
-        emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType result = emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.forNumber(storeType_);
-        return result == null ? emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.StoreType store_type = 8;</code>
-       * @param value The storeType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setStoreType(emu.grasscutter.net.proto.StoreTypeOuterClass.StoreType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000002;
-        storeType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.StoreType store_type = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearStoreType() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        storeType_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int reason_ = 0;
-      /**
-       * <code>.StoreItemChangeNotify._ChangeReason reason = 3;</code>
-       * @return The enum numeric value on the wire for reason.
-       */
-      @java.lang.Override public int getReasonValue() {
-        return reason_;
-      }
-      /**
-       * <code>.StoreItemChangeNotify._ChangeReason reason = 3;</code>
-       * @param value The enum numeric value on the wire for reason to set.
-       * @return This builder for chaining.
-       */
-      public Builder setReasonValue(int value) {
-        reason_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.StoreItemChangeNotify._ChangeReason reason = 3;</code>
-       * @return The reason.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason getReason() {
-        emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason result = emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason.forNumber(reason_);
-        return result == null ? emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.StoreItemChangeNotify._ChangeReason reason = 3;</code>
-       * @param value The reason to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setReason(emu.grasscutter.net.proto.StoreItemChangeNotifyOuterClass.StoreItemChangeNotify._ChangeReason value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000004;
-        reason_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.StoreItemChangeNotify._ChangeReason reason = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearReason() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        reason_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:StoreItemChangeNotify)
@@ -1113,9 +1121,9 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
     java.lang.String[] descriptorData = {
       "\n\033StoreItemChangeNotify.proto\032\nItem.prot" +
       "o\032\017StoreType.proto\"\322\001\n\025StoreItemChangeNo" +
-      "tify\022\030\n\titem_list\030\001 \003(\0132\005.Item\022\036\n\nstore_" +
-      "type\030\010 \001(\0162\n.StoreType\0224\n\006reason\030\003 \001(\0162$" +
-      ".StoreItemChangeNotify._ChangeReason\"I\n\r" +
+      "tify\0224\n\006reason\030\007 \001(\0162$.StoreItemChangeNo" +
+      "tify._ChangeReason\022\036\n\nstore_type\030\r \001(\0162\n" +
+      ".StoreType\022\030\n\titem_list\030\016 \003(\0132\005.Item\"I\n\r" +
       "_ChangeReason\022\030\n\024_ChangeReason_OTHERS\020\000\022" +
       "\036\n\032_ChangeReason_LOCK_OR_STAR\020\001B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
@@ -1131,7 +1139,7 @@ public final class StoreItemChangeNotifyOuterClass extends com.google.protobuf.G
     internal_static_StoreItemChangeNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_StoreItemChangeNotify_descriptor,
-        new java.lang.String[] { "ItemList", "StoreType", "Reason", });
+        new java.lang.String[] { "Reason", "StoreType", "ItemList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemOuterClass.getDescriptor();
     emu.grasscutter.net.proto.StoreTypeOuterClass.getDescriptor();

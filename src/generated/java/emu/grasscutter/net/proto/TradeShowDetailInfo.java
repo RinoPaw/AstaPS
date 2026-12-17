@@ -31,10 +31,10 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 CEDBOCOCINO = 7;</code>
-     * @return The cEDBOCOCINO.
+     * <code>uint32 HPLOAHKHANN = 3;</code>
+     * @return The hPLOAHKHANN.
      */
-    int getCEDBOCOCINO();
+    int getHPLOAHKHANN();
   }
   /**
    * Protobuf type {@code _TradeShowDetailInfo}
@@ -78,15 +78,15 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.TradeShowDetailInfo._TradeShowDetailInfo.class, emu.grasscutter.net.proto.TradeShowDetailInfo._TradeShowDetailInfo.Builder.class);
     }
 
-    public static final int CEDBOCOCINO_FIELD_NUMBER = 7;
-    private int cEDBOCOCINO_ = 0;
+    public static final int HPLOAHKHANN_FIELD_NUMBER = 3;
+    private int hPLOAHKHANN_ = 0;
     /**
-     * <code>uint32 CEDBOCOCINO = 7;</code>
-     * @return The cEDBOCOCINO.
+     * <code>uint32 HPLOAHKHANN = 3;</code>
+     * @return The hPLOAHKHANN.
      */
     @java.lang.Override
-    public int getCEDBOCOCINO() {
-      return cEDBOCOCINO_;
+    public int getHPLOAHKHANN() {
+      return hPLOAHKHANN_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (cEDBOCOCINO_ != 0) {
-        output.writeUInt32(7, cEDBOCOCINO_);
+      if (hPLOAHKHANN_ != 0) {
+        output.writeUInt32(3, hPLOAHKHANN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (cEDBOCOCINO_ != 0) {
+      if (hPLOAHKHANN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, cEDBOCOCINO_);
+          .computeUInt32Size(3, hPLOAHKHANN_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.TradeShowDetailInfo._TradeShowDetailInfo other = (emu.grasscutter.net.proto.TradeShowDetailInfo._TradeShowDetailInfo) obj;
 
-      if (getCEDBOCOCINO()
-          != other.getCEDBOCOCINO()) return false;
+      if (getHPLOAHKHANN()
+          != other.getHPLOAHKHANN()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CEDBOCOCINO_FIELD_NUMBER;
-      hash = (53 * hash) + getCEDBOCOCINO();
+      hash = (37 * hash) + HPLOAHKHANN_FIELD_NUMBER;
+      hash = (53 * hash) + getHPLOAHKHANN();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cEDBOCOCINO_ = 0;
+        hPLOAHKHANN_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.TradeShowDetailInfo._TradeShowDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.cEDBOCOCINO_ = cEDBOCOCINO_;
+          result.hPLOAHKHANN_ = hPLOAHKHANN_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TradeShowDetailInfo._TradeShowDetailInfo other) {
         if (other == emu.grasscutter.net.proto.TradeShowDetailInfo._TradeShowDetailInfo.getDefaultInstance()) return this;
-        if (other.getCEDBOCOCINO() != 0) {
-          setCEDBOCOCINO(other.getCEDBOCOCINO());
+        if (other.getHPLOAHKHANN() != 0) {
+          setHPLOAHKHANN(other.getHPLOAHKHANN());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 56: {
-                cEDBOCOCINO_ = input.readUInt32();
+              case 24: {
+                hPLOAHKHANN_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 56
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private int cEDBOCOCINO_ ;
+      private int hPLOAHKHANN_ ;
       /**
-       * <code>uint32 CEDBOCOCINO = 7;</code>
-       * @return The cEDBOCOCINO.
+       * <code>uint32 HPLOAHKHANN = 3;</code>
+       * @return The hPLOAHKHANN.
        */
       @java.lang.Override
-      public int getCEDBOCOCINO() {
-        return cEDBOCOCINO_;
+      public int getHPLOAHKHANN() {
+        return hPLOAHKHANN_;
       }
       /**
-       * <code>uint32 CEDBOCOCINO = 7;</code>
-       * @param value The cEDBOCOCINO to set.
+       * <code>uint32 HPLOAHKHANN = 3;</code>
+       * @param value The hPLOAHKHANN to set.
        * @return This builder for chaining.
        */
-      public Builder setCEDBOCOCINO(int value) {
+      public Builder setHPLOAHKHANN(int value) {
 
-        cEDBOCOCINO_ = value;
+        hPLOAHKHANN_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 CEDBOCOCINO = 7;</code>
+       * <code>uint32 HPLOAHKHANN = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCEDBOCOCINO() {
+      public Builder clearHPLOAHKHANN() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        cEDBOCOCINO_ = 0;
+        hPLOAHKHANN_ = 0;
         onChanged();
         return this;
       }
@@ -482,7 +482,7 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_TradeShowDetailInfo.proto\"+\n\024_TradeSh" +
-      "owDetailInfo\022\023\n\013CEDBOCOCINO\030\007 \001(\rB\033\n\031emu" +
+      "owDetailInfo\022\023\n\013HPLOAHKHANN\030\003 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -494,7 +494,7 @@ public final class TradeShowDetailInfo extends com.google.protobuf.GeneratedFile
     internal_static__TradeShowDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TradeShowDetailInfo_descriptor,
-        new java.lang.String[] { "CEDBOCOCINO", });
+        new java.lang.String[] { "HPLOAHKHANN", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

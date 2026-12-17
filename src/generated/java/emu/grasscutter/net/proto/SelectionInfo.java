@@ -31,21 +31,21 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
-     * @return A list containing the hJLDJCLCFKH.
+     * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
+     * @return A list containing the lGIAJCCHNMM.
      */
-    java.util.List<java.lang.Integer> getHJLDJCLCFKHList();
+    java.util.List<java.lang.Integer> getLGIAJCCHNMMList();
     /**
-     * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
-     * @return The count of hJLDJCLCFKH.
+     * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
+     * @return The count of lGIAJCCHNMM.
      */
-    int getHJLDJCLCFKHCount();
+    int getLGIAJCCHNMMCount();
     /**
-     * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
+     * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
      * @param index The index of the element to return.
-     * @return The hJLDJCLCFKH at the given index.
+     * @return The lGIAJCCHNMM at the given index.
      */
-    int getHJLDJCLCFKH(int index);
+    int getLGIAJCCHNMM(int index);
   }
   /**
    * Protobuf type {@code _SelectionInfo}
@@ -69,7 +69,7 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
       super(builder);
     }
     private _SelectionInfo() {
-      hJLDJCLCFKH_ = emptyIntList();
+      lGIAJCCHNMM_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -90,35 +90,35 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
               emu.grasscutter.net.proto.SelectionInfo._SelectionInfo.class, emu.grasscutter.net.proto.SelectionInfo._SelectionInfo.Builder.class);
     }
 
-    public static final int HJLDJCLCFKH_FIELD_NUMBER = 20000;
+    public static final int LGIAJCCHNMM_FIELD_NUMBER = 11;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList hJLDJCLCFKH_ =
+    private com.google.protobuf.Internal.IntList lGIAJCCHNMM_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
-     * @return A list containing the hJLDJCLCFKH.
+     * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
+     * @return A list containing the lGIAJCCHNMM.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getHJLDJCLCFKHList() {
-      return hJLDJCLCFKH_;
+        getLGIAJCCHNMMList() {
+      return lGIAJCCHNMM_;
     }
     /**
-     * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
-     * @return The count of hJLDJCLCFKH.
+     * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
+     * @return The count of lGIAJCCHNMM.
      */
-    public int getHJLDJCLCFKHCount() {
-      return hJLDJCLCFKH_.size();
+    public int getLGIAJCCHNMMCount() {
+      return lGIAJCCHNMM_.size();
     }
     /**
-     * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
+     * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
      * @param index The index of the element to return.
-     * @return The hJLDJCLCFKH at the given index.
+     * @return The lGIAJCCHNMM at the given index.
      */
-    public int getHJLDJCLCFKH(int index) {
-      return hJLDJCLCFKH_.getInt(index);
+    public int getLGIAJCCHNMM(int index) {
+      return lGIAJCCHNMM_.getInt(index);
     }
-    private int hJLDJCLCFKHMemoizedSerializedSize = -1;
+    private int lGIAJCCHNMMMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -135,12 +135,12 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (getHJLDJCLCFKHList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(hJLDJCLCFKHMemoizedSerializedSize);
+      if (getLGIAJCCHNMMList().size() > 0) {
+        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(lGIAJCCHNMMMemoizedSerializedSize);
       }
-      for (int i = 0; i < hJLDJCLCFKH_.size(); i++) {
-        output.writeUInt32NoTag(hJLDJCLCFKH_.getInt(i));
+      for (int i = 0; i < lGIAJCCHNMM_.size(); i++) {
+        output.writeUInt32NoTag(lGIAJCCHNMM_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -148,17 +148,17 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
       int size = 0;
       {
         int dataSize = 0;
-        for (int i = 0; i < hJLDJCLCFKH_.size(); i++) {
+        for (int i = 0; i < lGIAJCCHNMM_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(hJLDJCLCFKH_.getInt(i));
+            .computeUInt32SizeNoTag(lGIAJCCHNMM_.getInt(i));
         }
         size += dataSize;
-        if (!getHJLDJCLCFKHList().isEmpty()) {
-          size += 3;
+        if (!getLGIAJCCHNMMList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        hJLDJCLCFKHMemoizedSerializedSize = dataSize;
+        lGIAJCCHNMMMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -184,8 +184,8 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.SelectionInfo._SelectionInfo other = (emu.grasscutter.net.proto.SelectionInfo._SelectionInfo) obj;
 
-      if (!getHJLDJCLCFKHList()
-          .equals(other.getHJLDJCLCFKHList())) return false;
+      if (!getLGIAJCCHNMMList()
+          .equals(other.getLGIAJCCHNMMList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -197,9 +197,9 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getHJLDJCLCFKHCount() > 0) {
-        hash = (37 * hash) + HJLDJCLCFKH_FIELD_NUMBER;
-        hash = (53 * hash) + getHJLDJCLCFKHList().hashCode();
+      if (getLGIAJCCHNMMCount() > 0) {
+        hash = (37 * hash) + LGIAJCCHNMM_FIELD_NUMBER;
+        hash = (53 * hash) + getLGIAJCCHNMMList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -332,7 +332,7 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hJLDJCLCFKH_ = emptyIntList();
+        lGIAJCCHNMM_ = emptyIntList();
         return this;
       }
 
@@ -367,8 +367,8 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.SelectionInfo._SelectionInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          hJLDJCLCFKH_.makeImmutable();
-          result.hJLDJCLCFKH_ = hJLDJCLCFKH_;
+          lGIAJCCHNMM_.makeImmutable();
+          result.lGIAJCCHNMM_ = lGIAJCCHNMM_;
         }
       }
 
@@ -384,14 +384,14 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SelectionInfo._SelectionInfo other) {
         if (other == emu.grasscutter.net.proto.SelectionInfo._SelectionInfo.getDefaultInstance()) return this;
-        if (!other.hJLDJCLCFKH_.isEmpty()) {
-          if (hJLDJCLCFKH_.isEmpty()) {
-            hJLDJCLCFKH_ = other.hJLDJCLCFKH_;
-            hJLDJCLCFKH_.makeImmutable();
+        if (!other.lGIAJCCHNMM_.isEmpty()) {
+          if (lGIAJCCHNMM_.isEmpty()) {
+            lGIAJCCHNMM_ = other.lGIAJCCHNMM_;
+            lGIAJCCHNMM_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureHJLDJCLCFKHIsMutable();
-            hJLDJCLCFKH_.addAll(other.hJLDJCLCFKH_);
+            ensureLGIAJCCHNMMIsMutable();
+            lGIAJCCHNMM_.addAll(other.lGIAJCCHNMM_);
           }
           onChanged();
         }
@@ -419,22 +419,22 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
               case 0:
                 done = true;
                 break;
-              case 160000: {
+              case 88: {
                 int v = input.readUInt32();
-                ensureHJLDJCLCFKHIsMutable();
-                hJLDJCLCFKH_.addInt(v);
+                ensureLGIAJCCHNMMIsMutable();
+                lGIAJCCHNMM_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 88
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureHJLDJCLCFKHIsMutable();
+                ensureLGIAJCCHNMMIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  hJLDJCLCFKH_.addInt(input.readUInt32());
+                  lGIAJCCHNMM_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -452,85 +452,85 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList hJLDJCLCFKH_ = emptyIntList();
-      private void ensureHJLDJCLCFKHIsMutable() {
-        if (!hJLDJCLCFKH_.isModifiable()) {
-          hJLDJCLCFKH_ = makeMutableCopy(hJLDJCLCFKH_);
+      private com.google.protobuf.Internal.IntList lGIAJCCHNMM_ = emptyIntList();
+      private void ensureLGIAJCCHNMMIsMutable() {
+        if (!lGIAJCCHNMM_.isModifiable()) {
+          lGIAJCCHNMM_ = makeMutableCopy(lGIAJCCHNMM_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
-       * @return A list containing the hJLDJCLCFKH.
+       * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
+       * @return A list containing the lGIAJCCHNMM.
        */
       public java.util.List<java.lang.Integer>
-          getHJLDJCLCFKHList() {
-        hJLDJCLCFKH_.makeImmutable();
-        return hJLDJCLCFKH_;
+          getLGIAJCCHNMMList() {
+        lGIAJCCHNMM_.makeImmutable();
+        return lGIAJCCHNMM_;
       }
       /**
-       * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
-       * @return The count of hJLDJCLCFKH.
+       * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
+       * @return The count of lGIAJCCHNMM.
        */
-      public int getHJLDJCLCFKHCount() {
-        return hJLDJCLCFKH_.size();
+      public int getLGIAJCCHNMMCount() {
+        return lGIAJCCHNMM_.size();
       }
       /**
-       * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
+       * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
        * @param index The index of the element to return.
-       * @return The hJLDJCLCFKH at the given index.
+       * @return The lGIAJCCHNMM at the given index.
        */
-      public int getHJLDJCLCFKH(int index) {
-        return hJLDJCLCFKH_.getInt(index);
+      public int getLGIAJCCHNMM(int index) {
+        return lGIAJCCHNMM_.getInt(index);
       }
       /**
-       * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
+       * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
        * @param index The index to set the value at.
-       * @param value The hJLDJCLCFKH to set.
+       * @param value The lGIAJCCHNMM to set.
        * @return This builder for chaining.
        */
-      public Builder setHJLDJCLCFKH(
+      public Builder setLGIAJCCHNMM(
           int index, int value) {
 
-        ensureHJLDJCLCFKHIsMutable();
-        hJLDJCLCFKH_.setInt(index, value);
+        ensureLGIAJCCHNMMIsMutable();
+        lGIAJCCHNMM_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
-       * @param value The hJLDJCLCFKH to add.
+       * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
+       * @param value The lGIAJCCHNMM to add.
        * @return This builder for chaining.
        */
-      public Builder addHJLDJCLCFKH(int value) {
+      public Builder addLGIAJCCHNMM(int value) {
 
-        ensureHJLDJCLCFKHIsMutable();
-        hJLDJCLCFKH_.addInt(value);
+        ensureLGIAJCCHNMMIsMutable();
+        lGIAJCCHNMM_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
-       * @param values The hJLDJCLCFKH to add.
+       * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
+       * @param values The lGIAJCCHNMM to add.
        * @return This builder for chaining.
        */
-      public Builder addAllHJLDJCLCFKH(
+      public Builder addAllLGIAJCCHNMM(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureHJLDJCLCFKHIsMutable();
+        ensureLGIAJCCHNMMIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, hJLDJCLCFKH_);
+            values, lGIAJCCHNMM_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 HJLDJCLCFKH = 20000;</code>
+       * <code>repeated uint32 LGIAJCCHNMM = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHJLDJCLCFKH() {
-        hJLDJCLCFKH_ = emptyIntList();
+      public Builder clearLGIAJCCHNMM() {
+        lGIAJCCHNMM_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
@@ -601,9 +601,9 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\024_SelectionInfo.proto\"\'\n\016_SelectionInfo" +
-      "\022\025\n\013HJLDJCLCFKH\030\240\234\001 \003(\rB\033\n\031emu.grasscutt" +
-      "er.net.protob\006proto3"
+      "\n\024_SelectionInfo.proto\"%\n\016_SelectionInfo" +
+      "\022\023\n\013LGIAJCCHNMM\030\013 \003(\rB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -614,7 +614,7 @@ public final class SelectionInfo extends com.google.protobuf.GeneratedFile {
     internal_static__SelectionInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SelectionInfo_descriptor,
-        new java.lang.String[] { "HJLDJCLCFKH", });
+        new java.lang.String[] { "LGIAJCCHNMM", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

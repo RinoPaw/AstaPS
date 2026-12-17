@@ -1,0 +1,20 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message BeyondSkillPreTargetingEffectItemConfig {
+  string effect_player_name = 1;
+  uint32 effect_id = 2;
+  bool GAMDGBDNFHM = 3;
+  int32 effect_mount_object_type = 4;
+  string effect_mount_point_name = 5;
+  int32 DBMOBBEBBNP = 6;
+  float scale = 7;
+  BeyondVector3Config effect_offset = 8;
+  BeyondVector3Config GILAGHINMIA = 9;
+  bool enable_outline = 10;
+  int32 LFBKMFHIPCC = 11;
+  uint32 outline_color = 12;
+}

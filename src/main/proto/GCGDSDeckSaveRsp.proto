@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 27949
+message GCGDSDeckSaveRsp {
+  uint32 deck_id = 6;
+  fixed32 create_time = 8;
+  bool is_valid = 9;
+  int32 retcode = 11;
+}

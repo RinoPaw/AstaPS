@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AvatarEquipmentEntry {
+  message Reliquary {
+    uint32 level = 1;
+    uint32 main_prop_id = 2;
+    repeated uint32 append_prop_id_list = 3;
+  }
+  message Weapon {
+    uint32 level = 1;
+    uint32 promote_level = 2;
+    map<uint32, uint32> affix_map = 3;
+    bool ELNPHNJMAGP = 4;
+  }
+  uint32 item_id = 1;
+  oneof detail {
+    AvatarEquipmentEntry.Reliquary reliquary = 11;
+    AvatarEquipmentEntry.Weapon weapon = 12;
+  }
+}

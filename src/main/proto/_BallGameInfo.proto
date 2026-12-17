@@ -1,0 +1,16 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PNFOGMOAABB.proto";
+
+message _BallGameInfo {
+  message PlayerInfoEntry {
+    uint32 uid = 1;
+    string nickname = 2;
+  }
+  uint32 match_id = 1;
+  uint32 level_id = 2;
+  repeated _BallGameInfo.PlayerInfoEntry player_info_list = 3;
+  repeated PNFOGMOAABB HPGJLPBPNIJ = 4;
+}

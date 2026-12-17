@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message OFLKMCDNAGK {
+  uint32 avatar_type = 3;
+  uint32 param = 12;
+  uint32 MBPPJAOMFEJ = 15;
+}

@@ -2,9 +2,9 @@ package emu.grasscutter.game.ability;
 
 import emu.grasscutter.net.packet.PacketOpcodes;
 
-/** Protocol ids for Escoffier's hold-E improvised cooking, from the 7.1 opcode table. */
+/** Protocol ids for Escoffier's hold-E improvised cooking. */
 public final class EscoffierSkillCookOpcodes {
-    /** Client asks for the dish once charging completes; empty payload. 7.1 CmdId unknown (0). */
+    /** Client asks for the dish once charging completes; empty payload. Unconfirmed requests remain disabled. */
     public static final int COOK_REQ = PacketOpcodes._AvatarEscoffierSkillCookReq;
 
     /** Dish result response. */

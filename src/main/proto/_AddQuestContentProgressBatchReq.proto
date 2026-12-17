@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "_QuestProgressInfo.proto";
 
+// CmdId: 27561
 message _AddQuestContentProgressBatchReq {
-  repeated _QuestProgressInfo progress_info_list = 4;
+  repeated _QuestProgressInfo progress_info_list = 10;
 }

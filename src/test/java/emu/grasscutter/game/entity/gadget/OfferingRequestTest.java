@@ -132,7 +132,7 @@ final class OfferingRequestTest {
 
     @Test
     void nativeSubmitPaysTheCompleteAffordableBatchOnce() throws Exception {
-        var reply = offer("1802");
+        var reply = offer("5802");
         assertEquals(0, reply.getRetcode());
         assertEquals(2, reply.getOfferingData().getOfferingId());
         assertEquals(2, reply.getOfferingData().getLevel());
@@ -145,7 +145,7 @@ final class OfferingRequestTest {
     }
 
     @ParameterizedTest
-    @ValueSource(strings = {"", "0802", "1a0102", "180280", "18ffffffff0f"})
+    @ValueSource(strings = {"", "0802", "5a0102", "580280", "58ffffffff0f"})
     void invalidOrLegacyFieldsCannotDefaultToSakuraOrSpendMaterials(String hex) throws Exception {
         assertNotEquals(0, offer(hex).getRetcode());
         assertEquals(60, player.inventory.getItemCountById(SIGIL));
@@ -157,7 +157,7 @@ final class OfferingRequestTest {
     @Test
     void rejectedPaymentNeverAdvancesOfferingProgress() throws Exception {
         player.inventory.rejectPayment = true;
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertEquals(60, player.inventory.getItemCountById(SIGIL));
         assertEquals(0, OfferingHelper.getLevel(player, 2));
         assertEquals(0, player.saves);
@@ -171,11 +171,11 @@ final class OfferingRequestTest {
                         + ",consumeItemConfigVec:[{id:304,count:25},{id:"
                         + SECOND
                         + ",count:1}]}]");
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertEquals(60, player.inventory.getItemCountById(SIGIL));
         assertEquals(0, player.inventory.payments);
         player.inventory.stock(SECOND, 1);
-        assertEquals(0, offer("1802").getRetcode());
+        assertEquals(0, offer("5802").getRetcode());
         assertEquals(35, player.inventory.getItemCountById(SIGIL));
         assertEquals(0, player.inventory.getItemCountById(SECOND));
         assertEquals(1, OfferingHelper.getLevel(player, 2));
@@ -191,7 +191,7 @@ final class OfferingRequestTest {
             })
     void malformedOrUnsupportedLevelsAreNotCharged(String row) throws Exception {
         config("[{offeringId:2,level:1,rewardId:" + REWARD + "," + row + "}]");
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertEquals(60, player.inventory.getItemCountById(SIGIL));
         assertEquals(0, OfferingHelper.getLevel(player, 2));
         assertEquals(0, player.inventory.payments);
@@ -200,7 +200,7 @@ final class OfferingRequestTest {
     @Test
     void aClosedOfferingDoesNotAcceptSubmission() throws Exception {
         player.getOpenStates().put(OfferingHelper.OPEN_STATE_ORAIONOKAMI, 0);
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertEquals(0, player.inventory.payments);
     }
 
@@ -211,7 +211,7 @@ final class OfferingRequestTest {
         player.setProperty(PlayerProperty.PROP_CUR_PERSIST_TPS_STAMINA, 12_500, false);
         player.setProperty(PlayerProperty.PROP_MAX_STAMINA, 24_000, false);
         player.setProperty(PlayerProperty.PROP_CUR_PERSIST_STAMINA, 18_000, false);
-        var reply = offer("1813");
+        var reply = offer("5813");
         assertEquals(0, reply.getRetcode());
         assertEquals(5, reply.getOfferingData().getLevel());
         assertEquals(40_000, player.getProperty(PlayerProperty.PROP_MAX_TPS_STAMINA));
@@ -231,7 +231,7 @@ final class OfferingRequestTest {
         assertEquals(40_000L, notified.get(10080));
         assertEquals(12_500L, notified.get(10081));
         assertEquals(35, player.inventory.getItemCountById(SIGIL));
-        assertNotEquals(0, offer("1813").getRetcode());
+        assertNotEquals(0, offer("5813").getRetcode());
         assertEquals(1, player.inventory.payments);
     }
 
@@ -275,7 +275,7 @@ final class OfferingRequestTest {
         player.setProperty(PlayerProperty.PROP_MAX_TPS_STAMINA, 20_000, false);
         player.setProperty(PlayerProperty.PROP_CUR_PERSIST_TPS_STAMINA, 12_500, false);
         player.inventory.rejectPayment = true;
-        assertNotEquals(0, offer("1813").getRetcode());
+        assertNotEquals(0, offer("5813").getRetcode());
         assertEquals(20_000, player.getProperty(PlayerProperty.PROP_MAX_TPS_STAMINA));
         assertEquals(12_500, player.getProperty(PlayerProperty.PROP_CUR_PERSIST_TPS_STAMINA));
         assertEquals(0, OfferingHelper.getLevel(player, 19));
@@ -291,17 +291,17 @@ final class OfferingRequestTest {
                         + "{actionType:'OFFERING_ACTION_SET_GADGET_CHAIN_LEVEL',param:'100011,2'}]}]");
         chains("[]");
         player.setProperty(PlayerProperty.PROP_MAX_TPS_STAMINA, 20_000, false);
-        assertNotEquals(0, offer("1813").getRetcode());
+        assertNotEquals(0, offer("5813").getRetcode());
         assertEquals(0, player.inventory.payments);
         assertEquals(20_000, player.getProperty(PlayerProperty.PROP_MAX_TPS_STAMINA));
         chains("[{chainId:100011,initLevel:1,maxLevel:10}]");
-        assertEquals(0, offer("1813").getRetcode());
+        assertEquals(0, offer("5813").getRetcode());
         assertEquals(24_000, player.getProperty(PlayerProperty.PROP_MAX_TPS_STAMINA));
         assertEquals(1, OfferingHelper.getLevel(player, 19));
         assertEquals(57, player.inventory.getItemCountById(SIGIL));
         var change =
                 player.sent.stream()
-                        .filter(packet -> packet.getOpcode() == 21874)
+                        .filter(packet -> packet.getOpcode() == 6092)
                         .findFirst()
                         .orElseThrow();
         assertEquals(
@@ -314,7 +314,7 @@ final class OfferingRequestTest {
     @ValueSource(strings = {"0", "-40", "201", "2147483647", "40,40", "abc"})
     void invalidTpsStaminaIncrementsAreNotCharged(String increment) throws Exception {
         config(tpsLevels(1, increment));
-        assertNotEquals(0, offer("1813").getRetcode());
+        assertNotEquals(0, offer("5813").getRetcode());
         assertEquals(0, player.inventory.payments);
         assertEquals(60, player.inventory.getItemCountById(SIGIL));
         assertEquals(0, OfferingHelper.getLevel(player, 19));
@@ -323,7 +323,7 @@ final class OfferingRequestTest {
     @Test
     void tpsOfferingStopsBeforeTheFirstTierExceedingItsLimit() throws Exception {
         config(tpsLevels(6, "40"));
-        assertEquals(0, offer("1813").getRetcode());
+        assertEquals(0, offer("5813").getRetcode());
         assertEquals(5, OfferingHelper.getLevel(player, 19));
         assertEquals(40_000, player.getProperty(PlayerProperty.PROP_MAX_TPS_STAMINA));
         assertEquals(35, player.inventory.getItemCountById(SIGIL));
@@ -346,10 +346,10 @@ final class OfferingRequestTest {
     void refusedRewardCanBeRetriedAndIncludesCurrencyFields() throws Exception {
         OfferingHelper.setLevel(player, 2, 1);
         player.inventory.rejectGrant = true;
-        assertNotEquals(0, reward("08025001").getRetcode());
+        assertNotEquals(0, reward("58027001").getRetcode());
         assertTrue(player.inventory.grants.isEmpty());
         player.inventory.rejectGrant = false;
-        var reply = reward("08025001");
+        var reply = reward("58027001");
         assertEquals(0, reply.getRetcode());
         assertEquals(1, reply.getTakeLevel());
         assertEquals(2, reply.getOfferingId());
@@ -359,7 +359,7 @@ final class OfferingRequestTest {
                         .map(item -> item.getItemId())
                         .collect(java.util.stream.Collectors.toSet()));
         assertEquals(2, player.inventory.grants.size());
-        assertNotEquals(0, reward("08025001").getRetcode());
+        assertNotEquals(0, reward("58027001").getRetcode());
         assertEquals(2, player.inventory.grants.size());
     }
 
@@ -367,13 +367,13 @@ final class OfferingRequestTest {
     void missingRewardConfigurationDoesNotConsumeTheClaim() throws Exception {
         OfferingHelper.setLevel(player, 2, 1);
         var definition = GameData.getRewardDataMap().remove(REWARD);
-        assertNotEquals(0, reward("08025001").getRetcode());
+        assertNotEquals(0, reward("58027001").getRetcode());
         GameData.getRewardDataMap().put(REWARD, definition);
-        assertEquals(0, reward("08025001").getRetcode());
+        assertEquals(0, reward("58027001").getRetcode());
     }
 
     @ParameterizedTest
-    @ValueSource(strings = {"", "0802", "5001", "0802500180"})
+    @ValueSource(strings = {"", "5802", "7001", "5802700180"})
     void incompleteClaimsNeverGuessAnOfferingOrLevel(String hex) throws Exception {
         OfferingHelper.setLevel(player, 2, 1);
         assertNotEquals(0, reward(hex).getRetcode());
@@ -383,7 +383,7 @@ final class OfferingRequestTest {
     @Test
     void twoConcurrentClaimsGrantOneReward() throws Exception {
         OfferingHelper.setLevel(player, 2, 1);
-        byte[] payload = HexFormat.of().parseHex("08025001");
+        byte[] payload = HexFormat.of().parseHex("58027001");
         var ready = new CountDownLatch(1);
         var pool = Executors.newFixedThreadPool(2);
         try {
@@ -410,22 +410,22 @@ final class OfferingRequestTest {
                         + REWARD
                         + ",isAutoTakeReward:true,consumeItemConfigVec:[{id:304,count:25}]}]");
         player.inventory.rejectGrant = true;
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertEquals(0, player.inventory.payments);
         assertEquals(0, OfferingHelper.getLevel(player, 2));
         player.inventory.rejectGrant = false;
         player.inventory.rejectPayment = true;
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertTrue(player.inventory.grants.isEmpty());
         assertEquals(0, OfferingHelper.getLevel(player, 2));
         player.inventory.rejectPayment = false;
-        var reply = offer("1802");
+        var reply = offer("5802");
         assertEquals(0, reply.getRetcode());
         assertEquals(35, player.inventory.getItemCountById(SIGIL));
         assertEquals(2, reply.getItemListCount());
         assertEquals(2, player.inventory.grants.size());
         assertEquals(List.of(1), reply.getOfferingData().getTakenLevelRewardListList());
-        assertNotEquals(0, reward("08025001").getRetcode());
+        assertNotEquals(0, reward("58027001").getRetcode());
         assertEquals(2, player.inventory.grants.size());
     }
 
@@ -436,7 +436,7 @@ final class OfferingRequestTest {
                         + REWARD
                         + ",isAutoTakeReward:true,consumeItemConfigVec:[{id:304,count:25}]}]");
         GameData.getRewardDataMap().remove(REWARD);
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertEquals(0, player.inventory.payments);
         assertEquals(0, OfferingHelper.getLevel(player, 2));
     }
@@ -456,11 +456,11 @@ final class OfferingRequestTest {
                         + action
                         + ",{actionType:'OFFERING_ACTION_SET_QUEST_GLOBAL_VAR',param:'7603901,1'}]}]");
         player.inventory.rejectGrant = true;
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertEquals(0, player.inventory.payments);
         assertFalse(player.getQuestGlobalVariables().containsKey(7603901));
         player.inventory.rejectGrant = false;
-        var reply = offer("1802");
+        var reply = offer("5802");
         assertEquals(0, reply.getRetcode());
         assertEquals(1, reply.getItemListCount());
         assertEquals(SECOND, reply.getItemList(0).getItemId());
@@ -479,7 +479,7 @@ final class OfferingRequestTest {
                         + "'}]}]");
         player.inventory.stock(SECOND, 1);
         player.inventory.rejectGrant = true;
-        assertEquals(0, offer("1802").getRetcode());
+        assertEquals(0, offer("5802").getRetcode());
         assertTrue(player.inventory.grants.isEmpty());
         assertEquals(1, player.inventory.getItemCountById(SECOND));
     }
@@ -490,12 +490,12 @@ final class OfferingRequestTest {
                 "[{offeringId:2,level:1,consumeItemConfigVec:[{id:304,count:25}],"
                         + "condVec:[{actionType:'OFFERING_ACTION_SET_GADGET_CHAIN_LEVEL',param:'100002,2'}]}]");
         chains("[]");
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertEquals(0, player.inventory.payments);
         config(
                 "[{offeringId:2,level:1,consumeItemConfigVec:[{id:304,count:25}],"
                         + "condVec:[{actionType:'OFFERING_ACTION_SET_QUEST_GLOBAL_VAR',param:'7603901'}]}]");
-        assertNotEquals(0, offer("1802").getRetcode());
+        assertNotEquals(0, offer("5802").getRetcode());
         assertEquals(0, player.inventory.payments);
     }
 
@@ -507,10 +507,10 @@ final class OfferingRequestTest {
                         + ",isAutoTakeReward:true,consumeItemConfigVec:[{id:304,count:25}],"
                         + "condVec:[{actionType:'OFFERING_ACTION_SET_GADGET_CHAIN_LEVEL',param:'100003,1'}]}]");
         chains("[{chainId:100003,maxLevel:10}]");
-        assertEquals(0, offer("1803").getRetcode());
+        assertEquals(0, offer("5803").getRetcode());
         var change =
                 player.sent.stream()
-                        .filter(packet -> packet.getOpcode() == 21874)
+                        .filter(packet -> packet.getOpcode() == 6092)
                         .findFirst()
                         .orElseThrow();
         assertEquals(
@@ -524,7 +524,7 @@ final class OfferingRequestTest {
         OfferingHelper.onPlayerLogin(player);
         var snapshot =
                 player.sent.stream()
-                        .filter(packet -> packet.getOpcode() == 26386)
+                        .filter(packet -> packet.getOpcode() == 8712)
                         .findFirst()
                         .orElseThrow();
         assertEquals(
@@ -547,7 +547,7 @@ final class OfferingRequestTest {
         guest.getQuestGlobalVariables().put(910002, 0);
         OfferingHelper.sendSceneOwnerChainLevels(guest, true);
         var packet = guest.sent.getFirst();
-        assertEquals(29077, packet.getOpcode());
+        assertEquals(29371, packet.getOpcode());
         var snapshot = SceneOwnerGadgetChainLevelNotify.parseFrom(packet.getData());
         assertTrue(snapshot.getIsEnterWorld());
         assertEquals(Map.of(100002, 2), snapshot.getGadgetChainLevelMapMap());
@@ -585,7 +585,7 @@ final class OfferingRequestTest {
                             + "condVec:[{actionType:'OFFERING_ACTION_NOTIFY_GROUP',param:'133317140'}]},"
                             + "{offeringId:6,level:2,isAutoTakeReward:true,consumeItemConfigVec:[{id:304,count:25}],"
                             + "condVec:[{actionType:'OFFERING_ACTION_NOTIFY_GROUP',param:'133317140'}]}]");
-            var reply = offer("1806");
+            var reply = offer("5806");
             assertEquals(0, reply.getRetcode());
             assertEquals(List.of(1, 2), events.stream().map(event -> event.param2).toList());
             assertTrue(
@@ -611,15 +611,15 @@ final class OfferingRequestTest {
 
     @Test
     void gadgetChainNotificationsUseTheNativeMapAndEntryTags() throws Exception {
-        var changeWire = HexFormat.of().parseHex("120608a28d061002");
+        var changeWire = HexFormat.of().parseHex("1a0608a28d061002");
         var change = GadgetChainLevelChangeNotify.parseFrom(changeWire);
         assertEquals(Map.of(100002, 2), change.getGadgetChainLevelMapMap());
         assertArrayEquals(changeWire, change.toByteArray());
-        var updateWire = HexFormat.of().parseHex("7a0608a28d061002");
+        var updateWire = HexFormat.of().parseHex("420608a28d061002");
         var update = GadgetChainLevelUpdateNotify.parseFrom(updateWire);
         assertEquals(Map.of(100002, 2), update.getGadgetChainLevelMapMap());
         assertArrayEquals(updateWire, update.toByteArray());
-        var ownerWire = HexFormat.of().parseHex("18015a0608a28d061002");
+        var ownerWire = HexFormat.of().parseHex("3a0608a28d0610026001");
         var owner = SceneOwnerGadgetChainLevelNotify.parseFrom(ownerWire);
         assertTrue(owner.getIsEnterWorld());
         assertEquals(Map.of(100002, 2), owner.getGadgetChainLevelMapMap());
@@ -628,14 +628,14 @@ final class OfferingRequestTest {
 
     @Test
     void nativeReplyAndNestedProgressFieldsRoundTrip() throws Exception {
-        var offeringWire = HexFormat.of().parseHex("10017208380258077a020102");
+        var offeringWire = HexFormat.of().parseHex("0a0810073802420201021001");
         var offering = PlayerOfferingRsp.parseFrom(offeringWire);
         assertEquals(1, offering.getRetcode());
         assertEquals(2, offering.getOfferingData().getOfferingId());
         assertEquals(7, offering.getOfferingData().getLevel());
         assertEquals(List.of(1, 2), offering.getOfferingData().getTakenLevelRewardListList());
         assertArrayEquals(offeringWire, offering.toByteArray());
-        var rewardWire = HexFormat.of().parseHex("2a04087b1001380158026001");
+        var rewardWire = HexFormat.of().parseHex("3204087b1001400248015801");
         var reward = TakeOfferingLevelRewardRsp.parseFrom(rewardWire);
         assertEquals(123, reward.getItemList(0).getItemId());
         assertEquals(1, reward.getTakeLevel());
@@ -647,7 +647,7 @@ final class OfferingRequestTest {
     @Test
     void unknownOpcodesAreNeverSniffedAsOfferingRequests() {
         assertFalse(OfferingHelper.tryHandleUnknownOfferingReq(player, 0, new byte[] {8, 2}));
-        assertFalse(OfferingHelper.tryHandleUnknownOfferingReq(player, 30000, new byte[] {24, 2}));
+        assertFalse(OfferingHelper.tryHandleUnknownOfferingReq(player, 30000, new byte[] {88, 2}));
         assertEquals(0, player.inventory.payments);
     }
 
@@ -655,9 +655,9 @@ final class OfferingRequestTest {
         player.sent.clear();
         byte[] header = new byte[] {8, 42};
         new GameServerPacketHandler(PacketHandler.class)
-                .handle(session, 148, header, HexFormat.of().parseHex(hex));
+                .handle(session, 29960, header, HexFormat.of().parseHex(hex));
         var packet =
-                player.sent.stream().filter(p -> p.getOpcode() == 20556).findFirst().orElseThrow();
+                player.sent.stream().filter(p -> p.getOpcode() == 21785).findFirst().orElseThrow();
         assertArrayEquals(header, packet.getHeader());
         return PlayerOfferingRsp.parseFrom(packet.getData());
     }
@@ -665,9 +665,9 @@ final class OfferingRequestTest {
     private TakeOfferingLevelRewardRsp reward(String hex) throws Exception {
         player.sent.clear();
         new GameServerPacketHandler(PacketHandler.class)
-                .handle(session, 26724, new byte[0], HexFormat.of().parseHex(hex));
+                .handle(session, 23189, new byte[0], HexFormat.of().parseHex(hex));
         var packet =
-                player.sent.stream().filter(p -> p.getOpcode() == 24799).findFirst().orElseThrow();
+                player.sent.stream().filter(p -> p.getOpcode() == 1955).findFirst().orElseThrow();
         return TakeOfferingLevelRewardRsp.parseFrom(packet.getData());
     }
 

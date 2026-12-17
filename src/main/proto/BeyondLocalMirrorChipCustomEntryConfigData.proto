@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalStructReferenceData.proto";
+
+message BeyondLocalMirrorChipCustomEntryConfigData {
+  uint32 entry_index = 1;
+  BeyondLocalStructReferenceData struct_reference = 2;
+  uint32 GCGPKGAKJKC = 3;
+  string CFGKCBBHKHB = 4;
+}

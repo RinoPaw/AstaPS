@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 25177
+message SalesmanTakeRewardRsp {
+  uint32 reward_id = 1;
+  int32 retcode = 5;
+  uint32 position = 12;
+  uint32 schedule_id = 13;
+}

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 3379
+message _GamblingChessVoteRsp {
+  int32 retcode = 2;
+  uint32 count = 3;
+  uint32 game_id = 5;
+  uint32 camp_id = 10;
+}

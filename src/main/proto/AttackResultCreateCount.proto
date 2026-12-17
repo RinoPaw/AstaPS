@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Uint32Pair.proto";
+
+message AttackResultCreateCount {
+  repeated Uint32Pair ENPGDICKPLM = 12;
+  repeated Uint32Pair LMFPNENOCGH = 14;
+}

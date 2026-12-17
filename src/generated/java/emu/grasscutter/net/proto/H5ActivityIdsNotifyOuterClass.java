@@ -31,6 +31,12 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 client_red_dot_timestamp = 2;</code>
+     * @return The clientRedDotTimestamp.
+     */
+    int getClientRedDotTimestamp();
+
+    /**
      * <code>map&lt;uint32, uint32&gt; h5_activity_map = 11;</code>
      */
     int getH5ActivityMapCount();
@@ -61,14 +67,12 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
      */
     int getH5ActivityMapOrThrow(
         int key);
-
-    /**
-     * <code>uint32 client_red_dot_timestamp = 2;</code>
-     * @return The clientRedDotTimestamp.
-     */
-    int getClientRedDotTimestamp();
   }
   /**
+   * <pre>
+   * CmdId: 9235
+   * </pre>
+   *
    * Protobuf type {@code H5ActivityIdsNotify}
    */
   public static final class H5ActivityIdsNotify extends
@@ -120,6 +124,17 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
       return emu.grasscutter.net.proto.H5ActivityIdsNotifyOuterClass.internal_static_H5ActivityIdsNotify_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.H5ActivityIdsNotifyOuterClass.H5ActivityIdsNotify.class, emu.grasscutter.net.proto.H5ActivityIdsNotifyOuterClass.H5ActivityIdsNotify.Builder.class);
+    }
+
+    public static final int CLIENT_RED_DOT_TIMESTAMP_FIELD_NUMBER = 2;
+    private int clientRedDotTimestamp_ = 0;
+    /**
+     * <code>uint32 client_red_dot_timestamp = 2;</code>
+     * @return The clientRedDotTimestamp.
+     */
+    @java.lang.Override
+    public int getClientRedDotTimestamp() {
+      return clientRedDotTimestamp_;
     }
 
     public static final int H5_ACTIVITY_MAP_FIELD_NUMBER = 11;
@@ -199,17 +214,6 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
       return map.get(key);
     }
 
-    public static final int CLIENT_RED_DOT_TIMESTAMP_FIELD_NUMBER = 2;
-    private int clientRedDotTimestamp_ = 0;
-    /**
-     * <code>uint32 client_red_dot_timestamp = 2;</code>
-     * @return The clientRedDotTimestamp.
-     */
-    @java.lang.Override
-    public int getClientRedDotTimestamp() {
-      return clientRedDotTimestamp_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -275,10 +279,10 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.H5ActivityIdsNotifyOuterClass.H5ActivityIdsNotify other = (emu.grasscutter.net.proto.H5ActivityIdsNotifyOuterClass.H5ActivityIdsNotify) obj;
 
-      if (!internalGetH5ActivityMap().equals(
-          other.internalGetH5ActivityMap())) return false;
       if (getClientRedDotTimestamp()
           != other.getClientRedDotTimestamp()) return false;
+      if (!internalGetH5ActivityMap().equals(
+          other.internalGetH5ActivityMap())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -290,12 +294,12 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + CLIENT_RED_DOT_TIMESTAMP_FIELD_NUMBER;
+      hash = (53 * hash) + getClientRedDotTimestamp();
       if (!internalGetH5ActivityMap().getMap().isEmpty()) {
         hash = (37 * hash) + H5_ACTIVITY_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetH5ActivityMap().hashCode();
       }
-      hash = (37 * hash) + CLIENT_RED_DOT_TIMESTAMP_FIELD_NUMBER;
-      hash = (53 * hash) + getClientRedDotTimestamp();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -394,6 +398,10 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 9235
+     * </pre>
+     *
      * Protobuf type {@code H5ActivityIdsNotify}
      */
     public static final class Builder extends
@@ -449,8 +457,8 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableH5ActivityMap().clear();
         clientRedDotTimestamp_ = 0;
+        internalGetMutableH5ActivityMap().clear();
         return this;
       }
 
@@ -485,11 +493,11 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.H5ActivityIdsNotifyOuterClass.H5ActivityIdsNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.h5ActivityMap_ = internalGetH5ActivityMap();
-          result.h5ActivityMap_.makeImmutable();
+          result.clientRedDotTimestamp_ = clientRedDotTimestamp_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.clientRedDotTimestamp_ = clientRedDotTimestamp_;
+          result.h5ActivityMap_ = internalGetH5ActivityMap();
+          result.h5ActivityMap_.makeImmutable();
         }
       }
 
@@ -505,12 +513,12 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.H5ActivityIdsNotifyOuterClass.H5ActivityIdsNotify other) {
         if (other == emu.grasscutter.net.proto.H5ActivityIdsNotifyOuterClass.H5ActivityIdsNotify.getDefaultInstance()) return this;
-        internalGetMutableH5ActivityMap().mergeFrom(
-            other.internalGetH5ActivityMap());
-        bitField0_ |= 0x00000001;
         if (other.getClientRedDotTimestamp() != 0) {
           setClientRedDotTimestamp(other.getClientRedDotTimestamp());
         }
+        internalGetMutableH5ActivityMap().mergeFrom(
+            other.internalGetH5ActivityMap());
+        bitField0_ |= 0x00000002;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -537,7 +545,7 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
                 break;
               case 16: {
                 clientRedDotTimestamp_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 16
               case 90: {
@@ -546,7 +554,7 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
                     H5ActivityMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableH5ActivityMap().getMutableMap().put(
                     h5ActivityMap__.getKey(), h5ActivityMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 90
               default: {
@@ -565,6 +573,38 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       private int bitField0_;
+
+      private int clientRedDotTimestamp_ ;
+      /**
+       * <code>uint32 client_red_dot_timestamp = 2;</code>
+       * @return The clientRedDotTimestamp.
+       */
+      @java.lang.Override
+      public int getClientRedDotTimestamp() {
+        return clientRedDotTimestamp_;
+      }
+      /**
+       * <code>uint32 client_red_dot_timestamp = 2;</code>
+       * @param value The clientRedDotTimestamp to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientRedDotTimestamp(int value) {
+
+        clientRedDotTimestamp_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 client_red_dot_timestamp = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClientRedDotTimestamp() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        clientRedDotTimestamp_ = 0;
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> h5ActivityMap_;
@@ -585,7 +625,7 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
         if (!h5ActivityMap_.isMutable()) {
           h5ActivityMap_ = h5ActivityMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return h5ActivityMap_;
       }
@@ -643,7 +683,7 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
         return map.get(key);
       }
       public Builder clearH5ActivityMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         internalGetMutableH5ActivityMap().getMutableMap()
             .clear();
         return this;
@@ -664,7 +704,7 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableH5ActivityMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return internalGetMutableH5ActivityMap().getMutableMap();
       }
       /**
@@ -677,7 +717,7 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
 
         internalGetMutableH5ActivityMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         return this;
       }
       /**
@@ -687,39 +727,7 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableH5ActivityMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-
-      private int clientRedDotTimestamp_ ;
-      /**
-       * <code>uint32 client_red_dot_timestamp = 2;</code>
-       * @return The clientRedDotTimestamp.
-       */
-      @java.lang.Override
-      public int getClientRedDotTimestamp() {
-        return clientRedDotTimestamp_;
-      }
-      /**
-       * <code>uint32 client_red_dot_timestamp = 2;</code>
-       * @param value The clientRedDotTimestamp to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClientRedDotTimestamp(int value) {
-
-        clientRedDotTimestamp_ = value;
         bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 client_red_dot_timestamp = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClientRedDotTimestamp() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        clientRedDotTimestamp_ = 0;
-        onChanged();
         return this;
       }
 
@@ -794,12 +802,12 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031H5ActivityIdsNotify.proto\"\257\001\n\023H5Activi" +
-      "tyIdsNotify\022@\n\017h5_activity_map\030\013 \003(\0132\'.H" +
-      "5ActivityIdsNotify.H5ActivityMapEntry\022 \n" +
-      "\030client_red_dot_timestamp\030\002 \001(\r\0324\n\022H5Act" +
+      "tyIdsNotify\022 \n\030client_red_dot_timestamp\030" +
+      "\002 \001(\r\022@\n\017h5_activity_map\030\013 \003(\0132\'.H5Activ" +
+      "ityIdsNotify.H5ActivityMapEntry\0324\n\022H5Act" +
       "ivityMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(" +
-      "\r:\0028\001B\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "\r:\0028\001B:\n\031emu.grasscutter.net.protoB\035H5Ac" +
+      "tivityIdsNotifyOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -810,7 +818,7 @@ public final class H5ActivityIdsNotifyOuterClass extends com.google.protobuf.Gen
     internal_static_H5ActivityIdsNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_H5ActivityIdsNotify_descriptor,
-        new java.lang.String[] { "H5ActivityMap", "ClientRedDotTimestamp", });
+        new java.lang.String[] { "ClientRedDotTimestamp", "H5ActivityMap", });
     internal_static_H5ActivityIdsNotify_H5ActivityMapEntry_descriptor =
       internal_static_H5ActivityIdsNotify_descriptor.getNestedType(0);
     internal_static_H5ActivityIdsNotify_H5ActivityMapEntry_fieldAccessorTable = new

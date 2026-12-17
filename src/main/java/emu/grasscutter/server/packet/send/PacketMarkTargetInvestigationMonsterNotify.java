@@ -15,9 +15,8 @@ public class PacketMarkTargetInvestigationMonsterNotify extends BasePacket {
         if (investigationMonster.getInvestigationMonsterDetailListCount() > 0) {
             var detail = investigationMonster.getInvestigationMonsterDetailList(0);
             if (detail.hasMonsterConfig()) {
-                // 7.0 sent the config in both of its config fields; 7.1 keeps a single and a list
-                // one.
-                notify.setGHPPPJJLDJN(detail.getMonsterConfig())
+                // Populate both the single config and the repeated list.
+                notify.setInvestigationMonsterConfig(detail.getMonsterConfig())
                         .addConfigList(detail.getMonsterConfig());
             }
         }

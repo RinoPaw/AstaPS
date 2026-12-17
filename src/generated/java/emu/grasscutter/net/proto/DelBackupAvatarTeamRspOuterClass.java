@@ -31,18 +31,22 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 backup_avatar_team_id = 2;</code>
-     * @return The backupAvatarTeamId.
-     */
-    int getBackupAvatarTeamId();
-
-    /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     int getRetcode();
+
+    /**
+     * <code>uint32 backup_avatar_team_id = 7;</code>
+     * @return The backupAvatarTeamId.
+     */
+    int getBackupAvatarTeamId();
   }
   /**
+   * <pre>
+   * CmdId: 27149
+   * </pre>
+   *
    * Protobuf type {@code DelBackupAvatarTeamRsp}
    */
   public static final class DelBackupAvatarTeamRsp extends
@@ -84,26 +88,26 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.DelBackupAvatarTeamRspOuterClass.DelBackupAvatarTeamRsp.class, emu.grasscutter.net.proto.DelBackupAvatarTeamRspOuterClass.DelBackupAvatarTeamRsp.Builder.class);
     }
 
-    public static final int BACKUP_AVATAR_TEAM_ID_FIELD_NUMBER = 2;
-    private int backupAvatarTeamId_ = 0;
-    /**
-     * <code>uint32 backup_avatar_team_id = 2;</code>
-     * @return The backupAvatarTeamId.
-     */
-    @java.lang.Override
-    public int getBackupAvatarTeamId() {
-      return backupAvatarTeamId_;
-    }
-
-    public static final int RETCODE_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 1;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 14;</code>
+     * <code>int32 retcode = 1;</code>
      * @return The retcode.
      */
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
+    }
+
+    public static final int BACKUP_AVATAR_TEAM_ID_FIELD_NUMBER = 7;
+    private int backupAvatarTeamId_ = 0;
+    /**
+     * <code>uint32 backup_avatar_team_id = 7;</code>
+     * @return The backupAvatarTeamId.
+     */
+    @java.lang.Override
+    public int getBackupAvatarTeamId() {
+      return backupAvatarTeamId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +124,23 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (backupAvatarTeamId_ != 0) {
-        output.writeUInt32(2, backupAvatarTeamId_);
-      }
       if (retcode_ != 0) {
-        output.writeInt32(14, retcode_);
+        output.writeInt32(1, retcode_);
+      }
+      if (backupAvatarTeamId_ != 0) {
+        output.writeUInt32(7, backupAvatarTeamId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (backupAvatarTeamId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, backupAvatarTeamId_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(14, retcode_);
+          .computeInt32Size(1, retcode_);
+      }
+      if (backupAvatarTeamId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, backupAvatarTeamId_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       }
       emu.grasscutter.net.proto.DelBackupAvatarTeamRspOuterClass.DelBackupAvatarTeamRsp other = (emu.grasscutter.net.proto.DelBackupAvatarTeamRspOuterClass.DelBackupAvatarTeamRsp) obj;
 
-      if (getBackupAvatarTeamId()
-          != other.getBackupAvatarTeamId()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getBackupAvatarTeamId()
+          != other.getBackupAvatarTeamId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BACKUP_AVATAR_TEAM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getBackupAvatarTeamId();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + BACKUP_AVATAR_TEAM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getBackupAvatarTeamId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27149
+     * </pre>
+     *
      * Protobuf type {@code DelBackupAvatarTeamRsp}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        backupAvatarTeamId_ = 0;
         retcode_ = 0;
+        backupAvatarTeamId_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       private void buildPartial0(emu.grasscutter.net.proto.DelBackupAvatarTeamRspOuterClass.DelBackupAvatarTeamRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.backupAvatarTeamId_ = backupAvatarTeamId_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
+          result.backupAvatarTeamId_ = backupAvatarTeamId_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DelBackupAvatarTeamRspOuterClass.DelBackupAvatarTeamRsp other) {
         if (other == emu.grasscutter.net.proto.DelBackupAvatarTeamRspOuterClass.DelBackupAvatarTeamRsp.getDefaultInstance()) return this;
-        if (other.getBackupAvatarTeamId() != 0) {
-          setBackupAvatarTeamId(other.getBackupAvatarTeamId());
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (other.getBackupAvatarTeamId() != 0) {
+          setBackupAvatarTeamId(other.getBackupAvatarTeamId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 16: {
-                backupAvatarTeamId_ = input.readUInt32();
+              case 8: {
+                retcode_ = input.readInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 112: {
-                retcode_ = input.readInt32();
+              } // case 8
+              case 56: {
+                backupAvatarTeamId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 112
+              } // case 56
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -424,41 +432,9 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       }
       private int bitField0_;
 
-      private int backupAvatarTeamId_ ;
-      /**
-       * <code>uint32 backup_avatar_team_id = 2;</code>
-       * @return The backupAvatarTeamId.
-       */
-      @java.lang.Override
-      public int getBackupAvatarTeamId() {
-        return backupAvatarTeamId_;
-      }
-      /**
-       * <code>uint32 backup_avatar_team_id = 2;</code>
-       * @param value The backupAvatarTeamId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setBackupAvatarTeamId(int value) {
-
-        backupAvatarTeamId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 backup_avatar_team_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBackupAvatarTeamId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        backupAvatarTeamId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 1;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -466,24 +442,56 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>int32 retcode = 1;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
       public Builder setRetcode(int value) {
 
         retcode_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int backupAvatarTeamId_ ;
+      /**
+       * <code>uint32 backup_avatar_team_id = 7;</code>
+       * @return The backupAvatarTeamId.
+       */
+      @java.lang.Override
+      public int getBackupAvatarTeamId() {
+        return backupAvatarTeamId_;
+      }
+      /**
+       * <code>uint32 backup_avatar_team_id = 7;</code>
+       * @param value The backupAvatarTeamId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBackupAvatarTeamId(int value) {
+
+        backupAvatarTeamId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 14;</code>
+       * <code>uint32 backup_avatar_team_id = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearBackupAvatarTeamId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
+        backupAvatarTeamId_ = 0;
         onChanged();
         return this;
       }
@@ -553,24 +561,22 @@ public final class DelBackupAvatarTeamRspOuterClass extends com.google.protobuf.
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\034DelBackupAvatarTeamRsp.proto\032\rRetcode." +
-      "proto\"H\n\026DelBackupAvatarTeamRsp\022\035\n\025backu" +
-      "p_avatar_team_id\030\002 \001(\r\022\017\n\007retcode\030\016 \001(\005B" +
-      "\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\034DelBackupAvatarTeamRsp.proto\"H\n\026DelBac" +
+      "kupAvatarTeamRsp\022\017\n\007retcode\030\001 \001(\005\022\035\n\025bac" +
+      "kup_avatar_team_id\030\007 \001(\rB\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor(),
         });
     internal_static_DelBackupAvatarTeamRsp_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_DelBackupAvatarTeamRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DelBackupAvatarTeamRsp_descriptor,
-        new java.lang.String[] { "BackupAvatarTeamId", "Retcode", });
+        new java.lang.String[] { "Retcode", "BackupAvatarTeamId", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.RetcodeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

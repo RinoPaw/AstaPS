@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 963
+message RoleCombatGetTrialAvatarReq {
+  bool is_init = 4;
+}

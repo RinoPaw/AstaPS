@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "InstructionParamValue.proto";
+import "_PinName.proto";
+
+message _StepModifyValue {
+  uint32 PMBOPJPNGMK = 1;
+  _PinName KABCDKIBNGL = 2;
+  InstructionParamValue value = 3;
+}

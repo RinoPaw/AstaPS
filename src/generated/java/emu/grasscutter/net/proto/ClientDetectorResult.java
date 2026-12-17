@@ -31,27 +31,27 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
-     * @return A list containing the dCGOIJMIJMG.
+     * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
+     * @return A list containing the pDJCCFPNPMC.
      */
-    java.util.List<java.lang.Integer> getDCGOIJMIJMGList();
+    java.util.List<java.lang.Integer> getPDJCCFPNPMCList();
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
-     * @return The count of dCGOIJMIJMG.
+     * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
+     * @return The count of pDJCCFPNPMC.
      */
-    int getDCGOIJMIJMGCount();
+    int getPDJCCFPNPMCCount();
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+     * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
      * @param index The index of the element to return.
-     * @return The dCGOIJMIJMG at the given index.
+     * @return The pDJCCFPNPMC at the given index.
      */
-    int getDCGOIJMIJMG(int index);
+    int getPDJCCFPNPMC(int index);
 
     /**
-     * <code>bool GJFFLCIHPIN = 6;</code>
-     * @return The gJFFLCIHPIN.
+     * <code>bool _is_nicole_skill = 14;</code>
+     * @return The isNicoleSkill.
      */
-    boolean getGJFFLCIHPIN();
+    boolean getIsNicoleSkill();
   }
   /**
    * Protobuf type {@code _ClientDetectorResult}
@@ -75,7 +75,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       super(builder);
     }
     private _ClientDetectorResult() {
-      dCGOIJMIJMG_ = emptyIntList();
+      pDJCCFPNPMC_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -96,45 +96,45 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.class, emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.Builder.class);
     }
 
-    public static final int DCGOIJMIJMG_FIELD_NUMBER = 20000;
+    public static final int PDJCCFPNPMC_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList dCGOIJMIJMG_ =
+    private com.google.protobuf.Internal.IntList pDJCCFPNPMC_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
-     * @return A list containing the dCGOIJMIJMG.
+     * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
+     * @return A list containing the pDJCCFPNPMC.
      */
     @java.lang.Override
     public java.util.List<java.lang.Integer>
-        getDCGOIJMIJMGList() {
-      return dCGOIJMIJMG_;
+        getPDJCCFPNPMCList() {
+      return pDJCCFPNPMC_;
     }
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
-     * @return The count of dCGOIJMIJMG.
+     * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
+     * @return The count of pDJCCFPNPMC.
      */
-    public int getDCGOIJMIJMGCount() {
-      return dCGOIJMIJMG_.size();
+    public int getPDJCCFPNPMCCount() {
+      return pDJCCFPNPMC_.size();
     }
     /**
-     * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+     * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
      * @param index The index of the element to return.
-     * @return The dCGOIJMIJMG at the given index.
+     * @return The pDJCCFPNPMC at the given index.
      */
-    public int getDCGOIJMIJMG(int index) {
-      return dCGOIJMIJMG_.getInt(index);
+    public int getPDJCCFPNPMC(int index) {
+      return pDJCCFPNPMC_.getInt(index);
     }
-    private int dCGOIJMIJMGMemoizedSerializedSize = -1;
+    private int pDJCCFPNPMCMemoizedSerializedSize = -1;
 
-    public static final int GJFFLCIHPIN_FIELD_NUMBER = 6;
-    private boolean gJFFLCIHPIN_ = false;
+    public static final int _IS_NICOLE_SKILL_FIELD_NUMBER = 14;
+    private boolean IsNicoleSkill_ = false;
     /**
-     * <code>bool GJFFLCIHPIN = 6;</code>
-     * @return The gJFFLCIHPIN.
+     * <code>bool _is_nicole_skill = 14;</code>
+     * @return The isNicoleSkill.
      */
     @java.lang.Override
-    public boolean getGJFFLCIHPIN() {
-      return gJFFLCIHPIN_;
+    public boolean getIsNicoleSkill() {
+      return IsNicoleSkill_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -152,37 +152,37 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (gJFFLCIHPIN_ != false) {
-        output.writeBool(6, gJFFLCIHPIN_);
+      if (getPDJCCFPNPMCList().size() > 0) {
+        output.writeUInt32NoTag(66);
+        output.writeUInt32NoTag(pDJCCFPNPMCMemoizedSerializedSize);
       }
-      if (getDCGOIJMIJMGList().size() > 0) {
-        output.writeUInt32NoTag(160002);
-        output.writeUInt32NoTag(dCGOIJMIJMGMemoizedSerializedSize);
+      for (int i = 0; i < pDJCCFPNPMC_.size(); i++) {
+        output.writeUInt32NoTag(pDJCCFPNPMC_.getInt(i));
       }
-      for (int i = 0; i < dCGOIJMIJMG_.size(); i++) {
-        output.writeUInt32NoTag(dCGOIJMIJMG_.getInt(i));
+      if (IsNicoleSkill_ != false) {
+        output.writeBool(14, IsNicoleSkill_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (gJFFLCIHPIN_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, gJFFLCIHPIN_);
-      }
       {
         int dataSize = 0;
-        for (int i = 0; i < dCGOIJMIJMG_.size(); i++) {
+        for (int i = 0; i < pDJCCFPNPMC_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(dCGOIJMIJMG_.getInt(i));
+            .computeUInt32SizeNoTag(pDJCCFPNPMC_.getInt(i));
         }
         size += dataSize;
-        if (!getDCGOIJMIJMGList().isEmpty()) {
-          size += 3;
+        if (!getPDJCCFPNPMCList().isEmpty()) {
+          size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        dCGOIJMIJMGMemoizedSerializedSize = dataSize;
+        pDJCCFPNPMCMemoizedSerializedSize = dataSize;
+      }
+      if (IsNicoleSkill_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(14, IsNicoleSkill_);
       }
       return size;
     }
@@ -208,10 +208,10 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult other = (emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult) obj;
 
-      if (!getDCGOIJMIJMGList()
-          .equals(other.getDCGOIJMIJMGList())) return false;
-      if (getGJFFLCIHPIN()
-          != other.getGJFFLCIHPIN()) return false;
+      if (!getPDJCCFPNPMCList()
+          .equals(other.getPDJCCFPNPMCList())) return false;
+      if (getIsNicoleSkill()
+          != other.getIsNicoleSkill()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,13 +223,13 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getDCGOIJMIJMGCount() > 0) {
-        hash = (37 * hash) + DCGOIJMIJMG_FIELD_NUMBER;
-        hash = (53 * hash) + getDCGOIJMIJMGList().hashCode();
+      if (getPDJCCFPNPMCCount() > 0) {
+        hash = (37 * hash) + PDJCCFPNPMC_FIELD_NUMBER;
+        hash = (53 * hash) + getPDJCCFPNPMCList().hashCode();
       }
-      hash = (37 * hash) + GJFFLCIHPIN_FIELD_NUMBER;
+      hash = (37 * hash) + _IS_NICOLE_SKILL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getGJFFLCIHPIN());
+          getIsNicoleSkill());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -361,8 +361,8 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        dCGOIJMIJMG_ = emptyIntList();
-        gJFFLCIHPIN_ = false;
+        pDJCCFPNPMC_ = emptyIntList();
+        IsNicoleSkill_ = false;
         return this;
       }
 
@@ -397,11 +397,11 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          dCGOIJMIJMG_.makeImmutable();
-          result.dCGOIJMIJMG_ = dCGOIJMIJMG_;
+          pDJCCFPNPMC_.makeImmutable();
+          result.pDJCCFPNPMC_ = pDJCCFPNPMC_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gJFFLCIHPIN_ = gJFFLCIHPIN_;
+          result.IsNicoleSkill_ = IsNicoleSkill_;
         }
       }
 
@@ -417,19 +417,19 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult other) {
         if (other == emu.grasscutter.net.proto.ClientDetectorResult._ClientDetectorResult.getDefaultInstance()) return this;
-        if (!other.dCGOIJMIJMG_.isEmpty()) {
-          if (dCGOIJMIJMG_.isEmpty()) {
-            dCGOIJMIJMG_ = other.dCGOIJMIJMG_;
-            dCGOIJMIJMG_.makeImmutable();
+        if (!other.pDJCCFPNPMC_.isEmpty()) {
+          if (pDJCCFPNPMC_.isEmpty()) {
+            pDJCCFPNPMC_ = other.pDJCCFPNPMC_;
+            pDJCCFPNPMC_.makeImmutable();
             bitField0_ |= 0x00000001;
           } else {
-            ensureDCGOIJMIJMGIsMutable();
-            dCGOIJMIJMG_.addAll(other.dCGOIJMIJMG_);
+            ensurePDJCCFPNPMCIsMutable();
+            pDJCCFPNPMC_.addAll(other.pDJCCFPNPMC_);
           }
           onChanged();
         }
-        if (other.getGJFFLCIHPIN() != false) {
-          setGJFFLCIHPIN(other.getGJFFLCIHPIN());
+        if (other.getIsNicoleSkill() != false) {
+          setIsNicoleSkill(other.getIsNicoleSkill());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -455,27 +455,27 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 48: {
-                gJFFLCIHPIN_ = input.readBool();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 160000: {
+              case 64: {
                 int v = input.readUInt32();
-                ensureDCGOIJMIJMGIsMutable();
-                dCGOIJMIJMG_.addInt(v);
+                ensurePDJCCFPNPMCIsMutable();
+                pDJCCFPNPMC_.addInt(v);
                 break;
-              } // case 160000
-              case 160002: {
+              } // case 64
+              case 66: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureDCGOIJMIJMGIsMutable();
+                ensurePDJCCFPNPMCIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  dCGOIJMIJMG_.addInt(input.readUInt32());
+                  pDJCCFPNPMC_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
-              } // case 160002
+              } // case 66
+              case 112: {
+                IsNicoleSkill_ = input.readBool();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -493,118 +493,118 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList dCGOIJMIJMG_ = emptyIntList();
-      private void ensureDCGOIJMIJMGIsMutable() {
-        if (!dCGOIJMIJMG_.isModifiable()) {
-          dCGOIJMIJMG_ = makeMutableCopy(dCGOIJMIJMG_);
+      private com.google.protobuf.Internal.IntList pDJCCFPNPMC_ = emptyIntList();
+      private void ensurePDJCCFPNPMCIsMutable() {
+        if (!pDJCCFPNPMC_.isModifiable()) {
+          pDJCCFPNPMC_ = makeMutableCopy(pDJCCFPNPMC_);
         }
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
-       * @return A list containing the dCGOIJMIJMG.
+       * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
+       * @return A list containing the pDJCCFPNPMC.
        */
       public java.util.List<java.lang.Integer>
-          getDCGOIJMIJMGList() {
-        dCGOIJMIJMG_.makeImmutable();
-        return dCGOIJMIJMG_;
+          getPDJCCFPNPMCList() {
+        pDJCCFPNPMC_.makeImmutable();
+        return pDJCCFPNPMC_;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
-       * @return The count of dCGOIJMIJMG.
+       * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
+       * @return The count of pDJCCFPNPMC.
        */
-      public int getDCGOIJMIJMGCount() {
-        return dCGOIJMIJMG_.size();
+      public int getPDJCCFPNPMCCount() {
+        return pDJCCFPNPMC_.size();
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
        * @param index The index of the element to return.
-       * @return The dCGOIJMIJMG at the given index.
+       * @return The pDJCCFPNPMC at the given index.
        */
-      public int getDCGOIJMIJMG(int index) {
-        return dCGOIJMIJMG_.getInt(index);
+      public int getPDJCCFPNPMC(int index) {
+        return pDJCCFPNPMC_.getInt(index);
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
        * @param index The index to set the value at.
-       * @param value The dCGOIJMIJMG to set.
+       * @param value The pDJCCFPNPMC to set.
        * @return This builder for chaining.
        */
-      public Builder setDCGOIJMIJMG(
+      public Builder setPDJCCFPNPMC(
           int index, int value) {
 
-        ensureDCGOIJMIJMGIsMutable();
-        dCGOIJMIJMG_.setInt(index, value);
+        ensurePDJCCFPNPMCIsMutable();
+        pDJCCFPNPMC_.setInt(index, value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
-       * @param value The dCGOIJMIJMG to add.
+       * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
+       * @param value The pDJCCFPNPMC to add.
        * @return This builder for chaining.
        */
-      public Builder addDCGOIJMIJMG(int value) {
+      public Builder addPDJCCFPNPMC(int value) {
 
-        ensureDCGOIJMIJMGIsMutable();
-        dCGOIJMIJMG_.addInt(value);
+        ensurePDJCCFPNPMCIsMutable();
+        pDJCCFPNPMC_.addInt(value);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
-       * @param values The dCGOIJMIJMG to add.
+       * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
+       * @param values The pDJCCFPNPMC to add.
        * @return This builder for chaining.
        */
-      public Builder addAllDCGOIJMIJMG(
+      public Builder addAllPDJCCFPNPMC(
           java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureDCGOIJMIJMGIsMutable();
+        ensurePDJCCFPNPMCIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, dCGOIJMIJMG_);
+            values, pDJCCFPNPMC_);
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 DCGOIJMIJMG = 20000;</code>
+       * <code>repeated uint32 PDJCCFPNPMC = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDCGOIJMIJMG() {
-        dCGOIJMIJMG_ = emptyIntList();
+      public Builder clearPDJCCFPNPMC() {
+        pDJCCFPNPMC_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000001);
         onChanged();
         return this;
       }
 
-      private boolean gJFFLCIHPIN_ ;
+      private boolean IsNicoleSkill_ ;
       /**
-       * <code>bool GJFFLCIHPIN = 6;</code>
-       * @return The gJFFLCIHPIN.
+       * <code>bool _is_nicole_skill = 14;</code>
+       * @return The isNicoleSkill.
        */
       @java.lang.Override
-      public boolean getGJFFLCIHPIN() {
-        return gJFFLCIHPIN_;
+      public boolean getIsNicoleSkill() {
+        return IsNicoleSkill_;
       }
       /**
-       * <code>bool GJFFLCIHPIN = 6;</code>
-       * @param value The gJFFLCIHPIN to set.
+       * <code>bool _is_nicole_skill = 14;</code>
+       * @param value The isNicoleSkill to set.
        * @return This builder for chaining.
        */
-      public Builder setGJFFLCIHPIN(boolean value) {
+      public Builder setIsNicoleSkill(boolean value) {
 
-        gJFFLCIHPIN_ = value;
+        IsNicoleSkill_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool GJFFLCIHPIN = 6;</code>
+       * <code>bool _is_nicole_skill = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGJFFLCIHPIN() {
+      public Builder clearIsNicoleSkill() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        gJFFLCIHPIN_ = false;
+        IsNicoleSkill_ = false;
         onChanged();
         return this;
       }
@@ -674,10 +674,10 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_ClientDetectorResult.proto\"C\n\025_Client" +
-      "DetectorResult\022\025\n\013DCGOIJMIJMG\030\240\234\001 \003(\r\022\023\n" +
-      "\013GJFFLCIHPIN\030\006 \001(\010B\033\n\031emu.grasscutter.ne" +
-      "t.protob\006proto3"
+      "\n\033_ClientDetectorResult.proto\"F\n\025_Client" +
+      "DetectorResult\022\023\n\013PDJCCFPNPMC\030\010 \003(\r\022\030\n\020_" +
+      "is_nicole_skill\030\016 \001(\010B\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -688,7 +688,7 @@ public final class ClientDetectorResult extends com.google.protobuf.GeneratedFil
     internal_static__ClientDetectorResult_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ClientDetectorResult_descriptor,
-        new java.lang.String[] { "DCGOIJMIJMG", "GJFFLCIHPIN", });
+        new java.lang.String[] { "PDJCCFPNPMC", "IsNicoleSkill", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

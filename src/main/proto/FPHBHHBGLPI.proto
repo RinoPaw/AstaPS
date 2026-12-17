@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "CIEHBPNBAJN.proto";
+
+message FPHBHHBGLPI {
+  repeated CIEHBPNBAJN PEEACMJPHDO = 1;
+  int64 HHMFBNHGGCE = 2;
+  bool IBIGCBCPMJP = 3;
+  bool JJNGIBNIFAI = 4;
+}

@@ -31,72 +31,76 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-     * @return Whether the curSchedule field is set.
-     */
-    boolean hasCurSchedule();
-    /**
-     * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-     * @return The curSchedule.
-     */
-    emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule getCurSchedule();
-    /**
-     * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-     */
-    emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder getCurScheduleOrBuilder();
-
-    /**
-     * <code>._BeyondBattlePassProduct product_info = 11;</code>
-     * @return Whether the productInfo field is set.
-     */
-    boolean hasProductInfo();
-    /**
-     * <code>._BeyondBattlePassProduct product_info = 11;</code>
-     * @return The productInfo.
-     */
-    emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct getProductInfo();
-    /**
-     * <code>._BeyondBattlePassProduct product_info = 11;</code>
-     */
-    emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProductOrBuilder getProductInfoOrBuilder();
-
-    /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission> 
         getMissionListList();
     /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission getMissionList(int index);
     /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     int getMissionListCount();
     /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder> 
         getMissionListOrBuilderList();
     /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder getMissionListOrBuilder(
         int index);
 
     /**
-     * <code>bool _have_cur_beyond_schedule = 8;</code>
+     * <code>._BeyondBattlePassProduct product_info = 10;</code>
+     * @return Whether the productInfo field is set.
+     */
+    boolean hasProductInfo();
+    /**
+     * <code>._BeyondBattlePassProduct product_info = 10;</code>
+     * @return The productInfo.
+     */
+    emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct getProductInfo();
+    /**
+     * <code>._BeyondBattlePassProduct product_info = 10;</code>
+     */
+    emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProductOrBuilder getProductInfoOrBuilder();
+
+    /**
+     * <code>uint32 battle_pass_id = 11;</code>
+     * @return The battlePassId.
+     */
+    int getBattlePassId();
+
+    /**
+     * <code>bool _have_cur_beyond_schedule = 12;</code>
      * @return The haveCurBeyondSchedule.
      */
     boolean getHaveCurBeyondSchedule();
 
     /**
-     * <code>uint32 GOKJFDPPOHF = 6;</code>
-     * @return The gOKJFDPPOHF.
+     * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+     * @return Whether the curSchedule field is set.
      */
-    int getGOKJFDPPOHF();
+    boolean hasCurSchedule();
+    /**
+     * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+     * @return The curSchedule.
+     */
+    emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule getCurSchedule();
+    /**
+     * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+     */
+    emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder getCurScheduleOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 29787
+   * </pre>
+   *
    * Protobuf type {@code _BeyondBattlePassAllDataNotify}
    */
   public static final class _BeyondBattlePassAllDataNotify extends
@@ -140,70 +144,18 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int CUR_SCHEDULE_FIELD_NUMBER = 15;
-    private emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule curSchedule_;
-    /**
-     * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-     * @return Whether the curSchedule field is set.
-     */
-    @java.lang.Override
-    public boolean hasCurSchedule() {
-      return ((bitField0_ & 0x00000001) != 0);
-    }
-    /**
-     * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-     * @return The curSchedule.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule getCurSchedule() {
-      return curSchedule_ == null ? emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance() : curSchedule_;
-    }
-    /**
-     * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder getCurScheduleOrBuilder() {
-      return curSchedule_ == null ? emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance() : curSchedule_;
-    }
-
-    public static final int PRODUCT_INFO_FIELD_NUMBER = 11;
-    private emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct productInfo_;
-    /**
-     * <code>._BeyondBattlePassProduct product_info = 11;</code>
-     * @return Whether the productInfo field is set.
-     */
-    @java.lang.Override
-    public boolean hasProductInfo() {
-      return ((bitField0_ & 0x00000002) != 0);
-    }
-    /**
-     * <code>._BeyondBattlePassProduct product_info = 11;</code>
-     * @return The productInfo.
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct getProductInfo() {
-      return productInfo_ == null ? emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.getDefaultInstance() : productInfo_;
-    }
-    /**
-     * <code>._BeyondBattlePassProduct product_info = 11;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProductOrBuilder getProductInfoOrBuilder() {
-      return productInfo_ == null ? emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.getDefaultInstance() : productInfo_;
-    }
-
-    public static final int MISSION_LIST_FIELD_NUMBER = 2;
+    public static final int MISSION_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission> missionList_;
     /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission> getMissionListList() {
       return missionList_;
     }
     /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder> 
@@ -211,21 +163,21 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       return missionList_;
     }
     /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     @java.lang.Override
     public int getMissionListCount() {
       return missionList_.size();
     }
     /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission getMissionList(int index) {
       return missionList_.get(index);
     }
     /**
-     * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+     * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder getMissionListOrBuilder(
@@ -233,10 +185,47 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       return missionList_.get(index);
     }
 
-    public static final int _HAVE_CUR_BEYOND_SCHEDULE_FIELD_NUMBER = 8;
+    public static final int PRODUCT_INFO_FIELD_NUMBER = 10;
+    private emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct productInfo_;
+    /**
+     * <code>._BeyondBattlePassProduct product_info = 10;</code>
+     * @return Whether the productInfo field is set.
+     */
+    @java.lang.Override
+    public boolean hasProductInfo() {
+      return ((bitField0_ & 0x00000001) != 0);
+    }
+    /**
+     * <code>._BeyondBattlePassProduct product_info = 10;</code>
+     * @return The productInfo.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct getProductInfo() {
+      return productInfo_ == null ? emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.getDefaultInstance() : productInfo_;
+    }
+    /**
+     * <code>._BeyondBattlePassProduct product_info = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProductOrBuilder getProductInfoOrBuilder() {
+      return productInfo_ == null ? emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.getDefaultInstance() : productInfo_;
+    }
+
+    public static final int BATTLE_PASS_ID_FIELD_NUMBER = 11;
+    private int battlePassId_ = 0;
+    /**
+     * <code>uint32 battle_pass_id = 11;</code>
+     * @return The battlePassId.
+     */
+    @java.lang.Override
+    public int getBattlePassId() {
+      return battlePassId_;
+    }
+
+    public static final int _HAVE_CUR_BEYOND_SCHEDULE_FIELD_NUMBER = 12;
     private boolean HaveCurBeyondSchedule_ = false;
     /**
-     * <code>bool _have_cur_beyond_schedule = 8;</code>
+     * <code>bool _have_cur_beyond_schedule = 12;</code>
      * @return The haveCurBeyondSchedule.
      */
     @java.lang.Override
@@ -244,15 +233,30 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       return HaveCurBeyondSchedule_;
     }
 
-    public static final int GOKJFDPPOHF_FIELD_NUMBER = 6;
-    private int gOKJFDPPOHF_ = 0;
+    public static final int CUR_SCHEDULE_FIELD_NUMBER = 14;
+    private emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule curSchedule_;
     /**
-     * <code>uint32 GOKJFDPPOHF = 6;</code>
-     * @return The gOKJFDPPOHF.
+     * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+     * @return Whether the curSchedule field is set.
      */
     @java.lang.Override
-    public int getGOKJFDPPOHF() {
-      return gOKJFDPPOHF_;
+    public boolean hasCurSchedule() {
+      return ((bitField0_ & 0x00000002) != 0);
+    }
+    /**
+     * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+     * @return The curSchedule.
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule getCurSchedule() {
+      return curSchedule_ == null ? emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance() : curSchedule_;
+    }
+    /**
+     * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder getCurScheduleOrBuilder() {
+      return curSchedule_ == null ? emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance() : curSchedule_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -270,19 +274,19 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < missionList_.size(); i++) {
-        output.writeMessage(2, missionList_.get(i));
-      }
-      if (gOKJFDPPOHF_ != 0) {
-        output.writeUInt32(6, gOKJFDPPOHF_);
-      }
-      if (HaveCurBeyondSchedule_ != false) {
-        output.writeBool(8, HaveCurBeyondSchedule_);
-      }
-      if (((bitField0_ & 0x00000002) != 0)) {
-        output.writeMessage(11, getProductInfo());
+        output.writeMessage(7, missionList_.get(i));
       }
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(15, getCurSchedule());
+        output.writeMessage(10, getProductInfo());
+      }
+      if (battlePassId_ != 0) {
+        output.writeUInt32(11, battlePassId_);
+      }
+      if (HaveCurBeyondSchedule_ != false) {
+        output.writeBool(12, HaveCurBeyondSchedule_);
+      }
+      if (((bitField0_ & 0x00000002) != 0)) {
+        output.writeMessage(14, getCurSchedule());
       }
       getUnknownFields().writeTo(output);
     }
@@ -297,21 +301,21 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
             }
             size += 1 * count;
           }
-      if (gOKJFDPPOHF_ != 0) {
+      if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, gOKJFDPPOHF_);
+          .computeMessageSize(10, getProductInfo());
+      }
+      if (battlePassId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, battlePassId_);
       }
       if (HaveCurBeyondSchedule_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(8, HaveCurBeyondSchedule_);
+          .computeBoolSize(12, HaveCurBeyondSchedule_);
       }
       if (((bitField0_ & 0x00000002) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(11, getProductInfo());
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(15, getCurSchedule());
+          .computeMessageSize(14, getCurSchedule());
       }
       return size;
     }
@@ -337,22 +341,22 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.BeyondBattlePassAllDataNotify._BeyondBattlePassAllDataNotify other = (emu.grasscutter.net.proto.BeyondBattlePassAllDataNotify._BeyondBattlePassAllDataNotify) obj;
 
-      if (hasCurSchedule() != other.hasCurSchedule()) return false;
-      if (hasCurSchedule()) {
-        if (!getCurSchedule()
-            .equals(other.getCurSchedule())) return false;
-      }
+      if (!getMissionListList()
+          .equals(other.getMissionListList())) return false;
       if (hasProductInfo() != other.hasProductInfo()) return false;
       if (hasProductInfo()) {
         if (!getProductInfo()
             .equals(other.getProductInfo())) return false;
       }
-      if (!getMissionListList()
-          .equals(other.getMissionListList())) return false;
+      if (getBattlePassId()
+          != other.getBattlePassId()) return false;
       if (getHaveCurBeyondSchedule()
           != other.getHaveCurBeyondSchedule()) return false;
-      if (getGOKJFDPPOHF()
-          != other.getGOKJFDPPOHF()) return false;
+      if (hasCurSchedule() != other.hasCurSchedule()) return false;
+      if (hasCurSchedule()) {
+        if (!getCurSchedule()
+            .equals(other.getCurSchedule())) return false;
+      }
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -364,23 +368,23 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasCurSchedule()) {
-        hash = (37 * hash) + CUR_SCHEDULE_FIELD_NUMBER;
-        hash = (53 * hash) + getCurSchedule().hashCode();
+      if (getMissionListCount() > 0) {
+        hash = (37 * hash) + MISSION_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getMissionListList().hashCode();
       }
       if (hasProductInfo()) {
         hash = (37 * hash) + PRODUCT_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getProductInfo().hashCode();
       }
-      if (getMissionListCount() > 0) {
-        hash = (37 * hash) + MISSION_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getMissionListList().hashCode();
-      }
+      hash = (37 * hash) + BATTLE_PASS_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getBattlePassId();
       hash = (37 * hash) + _HAVE_CUR_BEYOND_SCHEDULE_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getHaveCurBeyondSchedule());
-      hash = (37 * hash) + GOKJFDPPOHF_FIELD_NUMBER;
-      hash = (53 * hash) + getGOKJFDPPOHF();
+      if (hasCurSchedule()) {
+        hash = (37 * hash) + CUR_SCHEDULE_FIELD_NUMBER;
+        hash = (53 * hash) + getCurSchedule().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -479,6 +483,10 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29787
+     * </pre>
+     *
      * Protobuf type {@code _BeyondBattlePassAllDataNotify}
      */
     public static final class Builder extends
@@ -511,34 +519,34 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetCurScheduleFieldBuilder();
-          internalGetProductInfoFieldBuilder();
           internalGetMissionListFieldBuilder();
+          internalGetProductInfoFieldBuilder();
+          internalGetCurScheduleFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        curSchedule_ = null;
-        if (curScheduleBuilder_ != null) {
-          curScheduleBuilder_.dispose();
-          curScheduleBuilder_ = null;
-        }
-        productInfo_ = null;
-        if (productInfoBuilder_ != null) {
-          productInfoBuilder_.dispose();
-          productInfoBuilder_ = null;
-        }
         if (missionListBuilder_ == null) {
           missionList_ = java.util.Collections.emptyList();
         } else {
           missionList_ = null;
           missionListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000001);
+        productInfo_ = null;
+        if (productInfoBuilder_ != null) {
+          productInfoBuilder_.dispose();
+          productInfoBuilder_ = null;
+        }
+        battlePassId_ = 0;
         HaveCurBeyondSchedule_ = false;
-        gOKJFDPPOHF_ = 0;
+        curSchedule_ = null;
+        if (curScheduleBuilder_ != null) {
+          curScheduleBuilder_.dispose();
+          curScheduleBuilder_ = null;
+        }
         return this;
       }
 
@@ -573,9 +581,9 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.BeyondBattlePassAllDataNotify._BeyondBattlePassAllDataNotify result) {
         if (missionListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             missionList_ = java.util.Collections.unmodifiableList(missionList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.missionList_ = missionList_;
         } else {
@@ -586,23 +594,23 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.BeyondBattlePassAllDataNotify._BeyondBattlePassAllDataNotify result) {
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.curSchedule_ = curScheduleBuilder_ == null
-              ? curSchedule_
-              : curScheduleBuilder_.build();
-          to_bitField0_ |= 0x00000001;
-        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.productInfo_ = productInfoBuilder_ == null
               ? productInfo_
               : productInfoBuilder_.build();
-          to_bitField0_ |= 0x00000002;
+          to_bitField0_ |= 0x00000001;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.battlePassId_ = battlePassId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.HaveCurBeyondSchedule_ = HaveCurBeyondSchedule_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.gOKJFDPPOHF_ = gOKJFDPPOHF_;
+          result.curSchedule_ = curScheduleBuilder_ == null
+              ? curSchedule_
+              : curScheduleBuilder_.build();
+          to_bitField0_ |= 0x00000002;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -619,17 +627,11 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondBattlePassAllDataNotify._BeyondBattlePassAllDataNotify other) {
         if (other == emu.grasscutter.net.proto.BeyondBattlePassAllDataNotify._BeyondBattlePassAllDataNotify.getDefaultInstance()) return this;
-        if (other.hasCurSchedule()) {
-          mergeCurSchedule(other.getCurSchedule());
-        }
-        if (other.hasProductInfo()) {
-          mergeProductInfo(other.getProductInfo());
-        }
         if (missionListBuilder_ == null) {
           if (!other.missionList_.isEmpty()) {
             if (missionList_.isEmpty()) {
               missionList_ = other.missionList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureMissionListIsMutable();
               missionList_.addAll(other.missionList_);
@@ -642,7 +644,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
               missionListBuilder_.dispose();
               missionListBuilder_ = null;
               missionList_ = other.missionList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000001);
               missionListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetMissionListFieldBuilder() : null;
@@ -651,11 +653,17 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
             }
           }
         }
+        if (other.hasProductInfo()) {
+          mergeProductInfo(other.getProductInfo());
+        }
+        if (other.getBattlePassId() != 0) {
+          setBattlePassId(other.getBattlePassId());
+        }
         if (other.getHaveCurBeyondSchedule() != false) {
           setHaveCurBeyondSchedule(other.getHaveCurBeyondSchedule());
         }
-        if (other.getGOKJFDPPOHF() != 0) {
-          setGOKJFDPPOHF(other.getGOKJFDPPOHF());
+        if (other.hasCurSchedule()) {
+          mergeCurSchedule(other.getCurSchedule());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -681,7 +689,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 58: {
                 emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.parser(),
@@ -693,31 +701,31 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
                   missionListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 18
-              case 48: {
-                gOKJFDPPOHF_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 48
-              case 64: {
-                HaveCurBeyondSchedule_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 64
-              case 90: {
+              } // case 58
+              case 82: {
                 input.readMessage(
                     internalGetProductInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 90
-              case 122: {
+              } // case 82
+              case 88: {
+                battlePassId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 88
+              case 96: {
+                HaveCurBeyondSchedule_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 96
+              case 114: {
                 input.readMessage(
                     internalGetCurScheduleFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 122
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -735,137 +743,252 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule curSchedule_;
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder> curScheduleBuilder_;
-      /**
-       * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-       * @return Whether the curSchedule field is set.
-       */
-      public boolean hasCurSchedule() {
-        return ((bitField0_ & 0x00000001) != 0);
-      }
-      /**
-       * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-       * @return The curSchedule.
-       */
-      public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule getCurSchedule() {
-        if (curScheduleBuilder_ == null) {
-          return curSchedule_ == null ? emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance() : curSchedule_;
-        } else {
-          return curScheduleBuilder_.getMessage();
-        }
-      }
-      /**
-       * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-       */
-      public Builder setCurSchedule(emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule value) {
-        if (curScheduleBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          curSchedule_ = value;
-        } else {
-          curScheduleBuilder_.setMessage(value);
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-       */
-      public Builder setCurSchedule(
-          emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder builderForValue) {
-        if (curScheduleBuilder_ == null) {
-          curSchedule_ = builderForValue.build();
-        } else {
-          curScheduleBuilder_.setMessage(builderForValue.build());
-        }
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-       */
-      public Builder mergeCurSchedule(emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule value) {
-        if (curScheduleBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
-            curSchedule_ != null &&
-            curSchedule_ != emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance()) {
-            getCurScheduleBuilder().mergeFrom(value);
-          } else {
-            curSchedule_ = value;
-          }
-        } else {
-          curScheduleBuilder_.mergeFrom(value);
-        }
-        if (curSchedule_ != null) {
+      private java.util.List<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission> missionList_ =
+        java.util.Collections.emptyList();
+      private void ensureMissionListIsMutable() {
+        if (!((bitField0_ & 0x00000001) != 0)) {
+          missionList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission>(missionList_);
           bitField0_ |= 0x00000001;
-          onChanged();
-        }
-        return this;
+         }
       }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder> missionListBuilder_;
+
       /**
-       * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
        */
-      public Builder clearCurSchedule() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        curSchedule_ = null;
-        if (curScheduleBuilder_ != null) {
-          curScheduleBuilder_.dispose();
-          curScheduleBuilder_ = null;
-        }
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder getCurScheduleBuilder() {
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return internalGetCurScheduleFieldBuilder().getBuilder();
-      }
-      /**
-       * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder getCurScheduleOrBuilder() {
-        if (curScheduleBuilder_ != null) {
-          return curScheduleBuilder_.getMessageOrBuilder();
+      public java.util.List<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission> getMissionListList() {
+        if (missionListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(missionList_);
         } else {
-          return curSchedule_ == null ?
-              emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance() : curSchedule_;
+          return missionListBuilder_.getMessageList();
         }
       }
       /**
-       * <code>._BeyondBattlePassSchedule cur_schedule = 15;</code>
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
        */
-      private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder> 
-          internalGetCurScheduleFieldBuilder() {
-        if (curScheduleBuilder_ == null) {
-          curScheduleBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder>(
-                  getCurSchedule(),
+      public int getMissionListCount() {
+        if (missionListBuilder_ == null) {
+          return missionList_.size();
+        } else {
+          return missionListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission getMissionList(int index) {
+        if (missionListBuilder_ == null) {
+          return missionList_.get(index);
+        } else {
+          return missionListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public Builder setMissionList(
+          int index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission value) {
+        if (missionListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMissionListIsMutable();
+          missionList_.set(index, value);
+          onChanged();
+        } else {
+          missionListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public Builder setMissionList(
+          int index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder builderForValue) {
+        if (missionListBuilder_ == null) {
+          ensureMissionListIsMutable();
+          missionList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          missionListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public Builder addMissionList(emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission value) {
+        if (missionListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMissionListIsMutable();
+          missionList_.add(value);
+          onChanged();
+        } else {
+          missionListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public Builder addMissionList(
+          int index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission value) {
+        if (missionListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureMissionListIsMutable();
+          missionList_.add(index, value);
+          onChanged();
+        } else {
+          missionListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public Builder addMissionList(
+          emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder builderForValue) {
+        if (missionListBuilder_ == null) {
+          ensureMissionListIsMutable();
+          missionList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          missionListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public Builder addMissionList(
+          int index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder builderForValue) {
+        if (missionListBuilder_ == null) {
+          ensureMissionListIsMutable();
+          missionList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          missionListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public Builder addAllMissionList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission> values) {
+        if (missionListBuilder_ == null) {
+          ensureMissionListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, missionList_);
+          onChanged();
+        } else {
+          missionListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public Builder clearMissionList() {
+        if (missionListBuilder_ == null) {
+          missionList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000001);
+          onChanged();
+        } else {
+          missionListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public Builder removeMissionList(int index) {
+        if (missionListBuilder_ == null) {
+          ensureMissionListIsMutable();
+          missionList_.remove(index);
+          onChanged();
+        } else {
+          missionListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder getMissionListBuilder(
+          int index) {
+        return internalGetMissionListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder getMissionListOrBuilder(
+          int index) {
+        if (missionListBuilder_ == null) {
+          return missionList_.get(index);  } else {
+          return missionListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder> 
+           getMissionListOrBuilderList() {
+        if (missionListBuilder_ != null) {
+          return missionListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(missionList_);
+        }
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder addMissionListBuilder() {
+        return internalGetMissionListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder addMissionListBuilder(
+          int index) {
+        return internalGetMissionListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.getDefaultInstance());
+      }
+      /**
+       * <code>repeated ._BeyondBattlePassMission mission_list = 7;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder> 
+           getMissionListBuilderList() {
+        return internalGetMissionListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder> 
+          internalGetMissionListFieldBuilder() {
+        if (missionListBuilder_ == null) {
+          missionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder>(
+                  missionList_,
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
-          curSchedule_ = null;
+          missionList_ = null;
         }
-        return curScheduleBuilder_;
+        return missionListBuilder_;
       }
 
       private emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct productInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct, emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.Builder, emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProductOrBuilder> productInfoBuilder_;
       /**
-       * <code>._BeyondBattlePassProduct product_info = 11;</code>
+       * <code>._BeyondBattlePassProduct product_info = 10;</code>
        * @return Whether the productInfo field is set.
        */
       public boolean hasProductInfo() {
         return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>._BeyondBattlePassProduct product_info = 11;</code>
+       * <code>._BeyondBattlePassProduct product_info = 10;</code>
        * @return The productInfo.
        */
       public emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct getProductInfo() {
@@ -876,7 +999,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>._BeyondBattlePassProduct product_info = 11;</code>
+       * <code>._BeyondBattlePassProduct product_info = 10;</code>
        */
       public Builder setProductInfo(emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct value) {
         if (productInfoBuilder_ == null) {
@@ -890,7 +1013,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>._BeyondBattlePassProduct product_info = 11;</code>
+       * <code>._BeyondBattlePassProduct product_info = 10;</code>
        */
       public Builder setProductInfo(
           emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.Builder builderForValue) {
@@ -904,7 +1027,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>._BeyondBattlePassProduct product_info = 11;</code>
+       * <code>._BeyondBattlePassProduct product_info = 10;</code>
        */
       public Builder mergeProductInfo(emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct value) {
         if (productInfoBuilder_ == null) {
@@ -925,7 +1048,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>._BeyondBattlePassProduct product_info = 11;</code>
+       * <code>._BeyondBattlePassProduct product_info = 10;</code>
        */
       public Builder clearProductInfo() {
         bitField0_ = (bitField0_ & ~0x00000002);
@@ -938,7 +1061,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>._BeyondBattlePassProduct product_info = 11;</code>
+       * <code>._BeyondBattlePassProduct product_info = 10;</code>
        */
       public emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.Builder getProductInfoBuilder() {
         bitField0_ |= 0x00000002;
@@ -946,7 +1069,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         return internalGetProductInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>._BeyondBattlePassProduct product_info = 11;</code>
+       * <code>._BeyondBattlePassProduct product_info = 10;</code>
        */
       public emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProductOrBuilder getProductInfoOrBuilder() {
         if (productInfoBuilder_ != null) {
@@ -957,7 +1080,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>._BeyondBattlePassProduct product_info = 11;</code>
+       * <code>._BeyondBattlePassProduct product_info = 10;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct, emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProduct.Builder, emu.grasscutter.net.proto.BeyondBattlePassProduct._BeyondBattlePassProductOrBuilder> 
@@ -973,243 +1096,41 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         return productInfoBuilder_;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission> missionList_ =
-        java.util.Collections.emptyList();
-      private void ensureMissionListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
-          missionList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission>(missionList_);
-          bitField0_ |= 0x00000004;
-         }
+      private int battlePassId_ ;
+      /**
+       * <code>uint32 battle_pass_id = 11;</code>
+       * @return The battlePassId.
+       */
+      @java.lang.Override
+      public int getBattlePassId() {
+        return battlePassId_;
       }
+      /**
+       * <code>uint32 battle_pass_id = 11;</code>
+       * @param value The battlePassId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setBattlePassId(int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder> missionListBuilder_;
-
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission> getMissionListList() {
-        if (missionListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(missionList_);
-        } else {
-          return missionListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public int getMissionListCount() {
-        if (missionListBuilder_ == null) {
-          return missionList_.size();
-        } else {
-          return missionListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission getMissionList(int index) {
-        if (missionListBuilder_ == null) {
-          return missionList_.get(index);
-        } else {
-          return missionListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public Builder setMissionList(
-          int index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission value) {
-        if (missionListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMissionListIsMutable();
-          missionList_.set(index, value);
-          onChanged();
-        } else {
-          missionListBuilder_.setMessage(index, value);
-        }
+        battlePassId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
+       * <code>uint32 battle_pass_id = 11;</code>
+       * @return This builder for chaining.
        */
-      public Builder setMissionList(
-          int index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder builderForValue) {
-        if (missionListBuilder_ == null) {
-          ensureMissionListIsMutable();
-          missionList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          missionListBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder clearBattlePassId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        battlePassId_ = 0;
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public Builder addMissionList(emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission value) {
-        if (missionListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMissionListIsMutable();
-          missionList_.add(value);
-          onChanged();
-        } else {
-          missionListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public Builder addMissionList(
-          int index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission value) {
-        if (missionListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureMissionListIsMutable();
-          missionList_.add(index, value);
-          onChanged();
-        } else {
-          missionListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public Builder addMissionList(
-          emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder builderForValue) {
-        if (missionListBuilder_ == null) {
-          ensureMissionListIsMutable();
-          missionList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          missionListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public Builder addMissionList(
-          int index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder builderForValue) {
-        if (missionListBuilder_ == null) {
-          ensureMissionListIsMutable();
-          missionList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          missionListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public Builder addAllMissionList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission> values) {
-        if (missionListBuilder_ == null) {
-          ensureMissionListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, missionList_);
-          onChanged();
-        } else {
-          missionListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public Builder clearMissionList() {
-        if (missionListBuilder_ == null) {
-          missionList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
-          onChanged();
-        } else {
-          missionListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public Builder removeMissionList(int index) {
-        if (missionListBuilder_ == null) {
-          ensureMissionListIsMutable();
-          missionList_.remove(index);
-          onChanged();
-        } else {
-          missionListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder getMissionListBuilder(
-          int index) {
-        return internalGetMissionListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder getMissionListOrBuilder(
-          int index) {
-        if (missionListBuilder_ == null) {
-          return missionList_.get(index);  } else {
-          return missionListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder> 
-           getMissionListOrBuilderList() {
-        if (missionListBuilder_ != null) {
-          return missionListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(missionList_);
-        }
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder addMissionListBuilder() {
-        return internalGetMissionListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder addMissionListBuilder(
-          int index) {
-        return internalGetMissionListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.getDefaultInstance());
-      }
-      /**
-       * <code>repeated ._BeyondBattlePassMission mission_list = 2;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder> 
-           getMissionListBuilderList() {
-        return internalGetMissionListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder> 
-          internalGetMissionListFieldBuilder() {
-        if (missionListBuilder_ == null) {
-          missionListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMission.Builder, emu.grasscutter.net.proto.BeyondBattlePassMission._BeyondBattlePassMissionOrBuilder>(
-                  missionList_,
-                  ((bitField0_ & 0x00000004) != 0),
-                  getParentForChildren(),
-                  isClean());
-          missionList_ = null;
-        }
-        return missionListBuilder_;
       }
 
       private boolean HaveCurBeyondSchedule_ ;
       /**
-       * <code>bool _have_cur_beyond_schedule = 8;</code>
+       * <code>bool _have_cur_beyond_schedule = 12;</code>
        * @return The haveCurBeyondSchedule.
        */
       @java.lang.Override
@@ -1217,7 +1138,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         return HaveCurBeyondSchedule_;
       }
       /**
-       * <code>bool _have_cur_beyond_schedule = 8;</code>
+       * <code>bool _have_cur_beyond_schedule = 12;</code>
        * @param value The haveCurBeyondSchedule to set.
        * @return This builder for chaining.
        */
@@ -1229,7 +1150,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>bool _have_cur_beyond_schedule = 8;</code>
+       * <code>bool _have_cur_beyond_schedule = 12;</code>
        * @return This builder for chaining.
        */
       public Builder clearHaveCurBeyondSchedule() {
@@ -1239,36 +1160,123 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
         return this;
       }
 
-      private int gOKJFDPPOHF_ ;
+      private emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule curSchedule_;
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder> curScheduleBuilder_;
       /**
-       * <code>uint32 GOKJFDPPOHF = 6;</code>
-       * @return The gOKJFDPPOHF.
+       * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+       * @return Whether the curSchedule field is set.
        */
-      @java.lang.Override
-      public int getGOKJFDPPOHF() {
-        return gOKJFDPPOHF_;
+      public boolean hasCurSchedule() {
+        return ((bitField0_ & 0x00000010) != 0);
       }
       /**
-       * <code>uint32 GOKJFDPPOHF = 6;</code>
-       * @param value The gOKJFDPPOHF to set.
-       * @return This builder for chaining.
+       * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+       * @return The curSchedule.
        */
-      public Builder setGOKJFDPPOHF(int value) {
-
-        gOKJFDPPOHF_ = value;
+      public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule getCurSchedule() {
+        if (curScheduleBuilder_ == null) {
+          return curSchedule_ == null ? emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance() : curSchedule_;
+        } else {
+          return curScheduleBuilder_.getMessage();
+        }
+      }
+      /**
+       * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+       */
+      public Builder setCurSchedule(emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule value) {
+        if (curScheduleBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          curSchedule_ = value;
+        } else {
+          curScheduleBuilder_.setMessage(value);
+        }
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 GOKJFDPPOHF = 6;</code>
-       * @return This builder for chaining.
+       * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
        */
-      public Builder clearGOKJFDPPOHF() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        gOKJFDPPOHF_ = 0;
+      public Builder setCurSchedule(
+          emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder builderForValue) {
+        if (curScheduleBuilder_ == null) {
+          curSchedule_ = builderForValue.build();
+        } else {
+          curScheduleBuilder_.setMessage(builderForValue.build());
+        }
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
+      }
+      /**
+       * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+       */
+      public Builder mergeCurSchedule(emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule value) {
+        if (curScheduleBuilder_ == null) {
+          if (((bitField0_ & 0x00000010) != 0) &&
+            curSchedule_ != null &&
+            curSchedule_ != emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance()) {
+            getCurScheduleBuilder().mergeFrom(value);
+          } else {
+            curSchedule_ = value;
+          }
+        } else {
+          curScheduleBuilder_.mergeFrom(value);
+        }
+        if (curSchedule_ != null) {
+          bitField0_ |= 0x00000010;
+          onChanged();
+        }
+        return this;
+      }
+      /**
+       * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+       */
+      public Builder clearCurSchedule() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        curSchedule_ = null;
+        if (curScheduleBuilder_ != null) {
+          curScheduleBuilder_.dispose();
+          curScheduleBuilder_ = null;
+        }
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder getCurScheduleBuilder() {
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return internalGetCurScheduleFieldBuilder().getBuilder();
+      }
+      /**
+       * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+       */
+      public emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder getCurScheduleOrBuilder() {
+        if (curScheduleBuilder_ != null) {
+          return curScheduleBuilder_.getMessageOrBuilder();
+        } else {
+          return curSchedule_ == null ?
+              emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.getDefaultInstance() : curSchedule_;
+        }
+      }
+      /**
+       * <code>._BeyondBattlePassSchedule cur_schedule = 14;</code>
+       */
+      private com.google.protobuf.SingleFieldBuilder<
+          emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder> 
+          internalGetCurScheduleFieldBuilder() {
+        if (curScheduleBuilder_ == null) {
+          curScheduleBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassSchedule.Builder, emu.grasscutter.net.proto.BeyondBattlePassSchedule._BeyondBattlePassScheduleOrBuilder>(
+                  getCurSchedule(),
+                  getParentForChildren(),
+                  isClean());
+          curSchedule_ = null;
+        }
+        return curScheduleBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:_BeyondBattlePassAllDataNotify)
@@ -1339,14 +1347,14 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
       "\n$_BeyondBattlePassAllDataNotify.proto\032\036" +
       "_BeyondBattlePassMission.proto\032\036_BeyondB" +
       "attlePassProduct.proto\032\037_BeyondBattlePas" +
-      "sSchedule.proto\"\354\001\n\036_BeyondBattlePassAll" +
-      "DataNotify\0220\n\014cur_schedule\030\017 \001(\0132\032._Beyo" +
-      "ndBattlePassSchedule\022/\n\014product_info\030\013 \001" +
-      "(\0132\031._BeyondBattlePassProduct\022/\n\014mission" +
-      "_list\030\002 \003(\0132\031._BeyondBattlePassMission\022!" +
-      "\n\031_have_cur_beyond_schedule\030\010 \001(\010\022\023\n\013GOK" +
-      "JFDPPOHF\030\006 \001(\rB\033\n\031emu.grasscutter.net.pr" +
-      "otob\006proto3"
+      "sSchedule.proto\"\357\001\n\036_BeyondBattlePassAll" +
+      "DataNotify\022/\n\014mission_list\030\007 \003(\0132\031._Beyo" +
+      "ndBattlePassMission\022/\n\014product_info\030\n \001(" +
+      "\0132\031._BeyondBattlePassProduct\022\026\n\016battle_p" +
+      "ass_id\030\013 \001(\r\022!\n\031_have_cur_beyond_schedul" +
+      "e\030\014 \001(\010\0220\n\014cur_schedule\030\016 \001(\0132\032._BeyondB" +
+      "attlePassScheduleB\033\n\031emu.grasscutter.net" +
+      ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1360,7 +1368,7 @@ public final class BeyondBattlePassAllDataNotify extends com.google.protobuf.Gen
     internal_static__BeyondBattlePassAllDataNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondBattlePassAllDataNotify_descriptor,
-        new java.lang.String[] { "CurSchedule", "ProductInfo", "MissionList", "HaveCurBeyondSchedule", "GOKJFDPPOHF", });
+        new java.lang.String[] { "MissionList", "ProductInfo", "BattlePassId", "HaveCurBeyondSchedule", "CurSchedule", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BeyondBattlePassMission.getDescriptor();
     emu.grasscutter.net.proto.BeyondBattlePassProduct.getDescriptor();

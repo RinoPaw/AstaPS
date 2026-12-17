@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengePlayer.proto";
+import "LeyLineChallengeRecord.proto";
+
+message LeyLineChallengeScheduleRecord {
+  repeated LeyLineChallengePlayer player_info_list = 5;
+  fixed64 timestamp = 9;
+  uint32 difficulty = 10;
+  repeated LeyLineChallengeRecord record_list = 11;
+  bool JDEHGLKABGC = 12;
+  uint32 schedule_id = 14;
+}

@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message DeshretObeliskChestInfo {
+  Vector pos = 5;
+  uint32 scene_id = 7;
+  uint32 config_id = 8;
+  uint32 _map_layer_id = 12;
+  uint32 group_id = 15;
+}

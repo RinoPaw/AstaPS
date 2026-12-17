@@ -31,36 +31,40 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 avatar_guid = 3;</code>
+     * <code>uint64 avatar_guid = 5;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
 
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> 
-        getTpsWeaponListList();
+        getWeaponListList();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
-    emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index);
+    emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getWeaponList(int index);
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
-    int getTpsWeaponListCount();
+    int getWeaponListCount();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
-        getTpsWeaponListOrBuilderList();
+        getWeaponListOrBuilderList();
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
-    emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
+    emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 3267
+   * </pre>
+   *
    * Protobuf type {@code TpsEquipChangeNotify}
    */
   public static final class TpsEquipChangeNotify extends
@@ -82,7 +86,7 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
       super(builder);
     }
     private TpsEquipChangeNotify() {
-      tpsWeaponList_ = java.util.Collections.emptyList();
+      weaponList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -103,10 +107,10 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
               emu.grasscutter.net.proto.TpsEquipChangeNotifyOuterClass.TpsEquipChangeNotify.class, emu.grasscutter.net.proto.TpsEquipChangeNotifyOuterClass.TpsEquipChangeNotify.Builder.class);
     }
 
-    public static final int AVATAR_GUID_FIELD_NUMBER = 3;
+    public static final int AVATAR_GUID_FIELD_NUMBER = 5;
     private long avatarGuid_ = 0L;
     /**
-     * <code>uint64 avatar_guid = 3;</code>
+     * <code>uint64 avatar_guid = 5;</code>
      * @return The avatarGuid.
      */
     @java.lang.Override
@@ -114,45 +118,45 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
       return avatarGuid_;
     }
 
-    public static final int TPS_WEAPON_LIST_FIELD_NUMBER = 7;
+    public static final int WEAPON_LIST_FIELD_NUMBER = 14;
     @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> tpsWeaponList_;
+    private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_;
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getTpsWeaponListList() {
-      return tpsWeaponList_;
+    public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getWeaponListList() {
+      return weaponList_;
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
-        getTpsWeaponListOrBuilderList() {
-      return tpsWeaponList_;
+        getWeaponListOrBuilderList() {
+      return weaponList_;
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
     @java.lang.Override
-    public int getTpsWeaponListCount() {
-      return tpsWeaponList_.size();
+    public int getWeaponListCount() {
+      return weaponList_.size();
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index) {
-      return tpsWeaponList_.get(index);
+    public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getWeaponList(int index) {
+      return weaponList_.get(index);
     }
     /**
-     * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+     * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
+    public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponListOrBuilder(
         int index) {
-      return tpsWeaponList_.get(index);
+      return weaponList_.get(index);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -170,10 +174,10 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(3, avatarGuid_);
+        output.writeUInt64(5, avatarGuid_);
       }
-      for (int i = 0; i < tpsWeaponList_.size(); i++) {
-        output.writeMessage(7, tpsWeaponList_.get(i));
+      for (int i = 0; i < weaponList_.size(); i++) {
+        output.writeMessage(14, weaponList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -181,14 +185,14 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
       int size = 0;
       if (avatarGuid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(3, avatarGuid_);
+          .computeUInt64Size(5, avatarGuid_);
       }
 
           {
-            final int count = tpsWeaponList_.size();
+            final int count = weaponList_.size();
             for (int i = 0; i < count; i++) {
               size += com.google.protobuf.CodedOutputStream
-                .computeMessageSizeNoTag(tpsWeaponList_.get(i));
+                .computeMessageSizeNoTag(weaponList_.get(i));
             }
             size += 1 * count;
           }
@@ -218,8 +222,8 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
 
       if (getAvatarGuid()
           != other.getAvatarGuid()) return false;
-      if (!getTpsWeaponListList()
-          .equals(other.getTpsWeaponListList())) return false;
+      if (!getWeaponListList()
+          .equals(other.getWeaponListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -234,9 +238,9 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
       hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getAvatarGuid());
-      if (getTpsWeaponListCount() > 0) {
-        hash = (37 * hash) + TPS_WEAPON_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTpsWeaponListList().hashCode();
+      if (getWeaponListCount() > 0) {
+        hash = (37 * hash) + WEAPON_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getWeaponListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -336,6 +340,10 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 3267
+     * </pre>
+     *
      * Protobuf type {@code TpsEquipChangeNotify}
      */
     public static final class Builder extends
@@ -370,11 +378,11 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
         super.clear();
         bitField0_ = 0;
         avatarGuid_ = 0L;
-        if (tpsWeaponListBuilder_ == null) {
-          tpsWeaponList_ = java.util.Collections.emptyList();
+        if (weaponListBuilder_ == null) {
+          weaponList_ = java.util.Collections.emptyList();
         } else {
-          tpsWeaponList_ = null;
-          tpsWeaponListBuilder_.clear();
+          weaponList_ = null;
+          weaponListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000002);
         return this;
@@ -410,14 +418,14 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.TpsEquipChangeNotifyOuterClass.TpsEquipChangeNotify result) {
-        if (tpsWeaponListBuilder_ == null) {
+        if (weaponListBuilder_ == null) {
           if (((bitField0_ & 0x00000002) != 0)) {
-            tpsWeaponList_ = java.util.Collections.unmodifiableList(tpsWeaponList_);
+            weaponList_ = java.util.Collections.unmodifiableList(weaponList_);
             bitField0_ = (bitField0_ & ~0x00000002);
           }
-          result.tpsWeaponList_ = tpsWeaponList_;
+          result.weaponList_ = weaponList_;
         } else {
-          result.tpsWeaponList_ = tpsWeaponListBuilder_.build();
+          result.weaponList_ = weaponListBuilder_.build();
         }
       }
 
@@ -443,29 +451,29 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
         if (other.getAvatarGuid() != 0L) {
           setAvatarGuid(other.getAvatarGuid());
         }
-        if (tpsWeaponListBuilder_ == null) {
-          if (!other.tpsWeaponList_.isEmpty()) {
-            if (tpsWeaponList_.isEmpty()) {
-              tpsWeaponList_ = other.tpsWeaponList_;
+        if (weaponListBuilder_ == null) {
+          if (!other.weaponList_.isEmpty()) {
+            if (weaponList_.isEmpty()) {
+              weaponList_ = other.weaponList_;
               bitField0_ = (bitField0_ & ~0x00000002);
             } else {
-              ensureTpsWeaponListIsMutable();
-              tpsWeaponList_.addAll(other.tpsWeaponList_);
+              ensureWeaponListIsMutable();
+              weaponList_.addAll(other.weaponList_);
             }
             onChanged();
           }
         } else {
-          if (!other.tpsWeaponList_.isEmpty()) {
-            if (tpsWeaponListBuilder_.isEmpty()) {
-              tpsWeaponListBuilder_.dispose();
-              tpsWeaponListBuilder_ = null;
-              tpsWeaponList_ = other.tpsWeaponList_;
+          if (!other.weaponList_.isEmpty()) {
+            if (weaponListBuilder_.isEmpty()) {
+              weaponListBuilder_.dispose();
+              weaponListBuilder_ = null;
+              weaponList_ = other.weaponList_;
               bitField0_ = (bitField0_ & ~0x00000002);
-              tpsWeaponListBuilder_ = 
+              weaponListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetTpsWeaponListFieldBuilder() : null;
+                   internalGetWeaponListFieldBuilder() : null;
             } else {
-              tpsWeaponListBuilder_.addAllMessages(other.tpsWeaponList_);
+              weaponListBuilder_.addAllMessages(other.weaponList_);
             }
           }
         }
@@ -493,24 +501,24 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
               case 0:
                 done = true;
                 break;
-              case 24: {
+              case 40: {
                 avatarGuid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 24
-              case 58: {
+              } // case 40
+              case 114: {
                 emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.parser(),
                         extensionRegistry);
-                if (tpsWeaponListBuilder_ == null) {
-                  ensureTpsWeaponListIsMutable();
-                  tpsWeaponList_.add(m);
+                if (weaponListBuilder_ == null) {
+                  ensureWeaponListIsMutable();
+                  weaponList_.add(m);
                 } else {
-                  tpsWeaponListBuilder_.addMessage(m);
+                  weaponListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -530,7 +538,7 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
 
       private long avatarGuid_ ;
       /**
-       * <code>uint64 avatar_guid = 3;</code>
+       * <code>uint64 avatar_guid = 5;</code>
        * @return The avatarGuid.
        */
       @java.lang.Override
@@ -538,7 +546,7 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
         return avatarGuid_;
       }
       /**
-       * <code>uint64 avatar_guid = 3;</code>
+       * <code>uint64 avatar_guid = 5;</code>
        * @param value The avatarGuid to set.
        * @return This builder for chaining.
        */
@@ -550,7 +558,7 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 3;</code>
+       * <code>uint64 avatar_guid = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarGuid() {
@@ -560,238 +568,238 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
         return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> tpsWeaponList_ =
+      private java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> weaponList_ =
         java.util.Collections.emptyList();
-      private void ensureTpsWeaponListIsMutable() {
+      private void ensureWeaponListIsMutable() {
         if (!((bitField0_ & 0x00000002) != 0)) {
-          tpsWeaponList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo>(tpsWeaponList_);
+          weaponList_ = new java.util.ArrayList<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo>(weaponList_);
           bitField0_ |= 0x00000002;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> tpsWeaponListBuilder_;
+          emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> weaponListBuilder_;
 
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getTpsWeaponListList() {
-        if (tpsWeaponListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(tpsWeaponList_);
+      public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> getWeaponListList() {
+        if (weaponListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(weaponList_);
         } else {
-          return tpsWeaponListBuilder_.getMessageList();
+          return weaponListBuilder_.getMessageList();
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public int getTpsWeaponListCount() {
-        if (tpsWeaponListBuilder_ == null) {
-          return tpsWeaponList_.size();
+      public int getWeaponListCount() {
+        if (weaponListBuilder_ == null) {
+          return weaponList_.size();
         } else {
-          return tpsWeaponListBuilder_.getCount();
+          return weaponListBuilder_.getCount();
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getTpsWeaponList(int index) {
-        if (tpsWeaponListBuilder_ == null) {
-          return tpsWeaponList_.get(index);
+      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo getWeaponList(int index) {
+        if (weaponListBuilder_ == null) {
+          return weaponList_.get(index);
         } else {
-          return tpsWeaponListBuilder_.getMessage(index);
+          return weaponListBuilder_.getMessage(index);
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public Builder setTpsWeaponList(
+      public Builder setWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
-        if (tpsWeaponListBuilder_ == null) {
+        if (weaponListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureTpsWeaponListIsMutable();
-          tpsWeaponList_.set(index, value);
+          ensureWeaponListIsMutable();
+          weaponList_.set(index, value);
           onChanged();
         } else {
-          tpsWeaponListBuilder_.setMessage(index, value);
+          weaponListBuilder_.setMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public Builder setTpsWeaponList(
+      public Builder setWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
-        if (tpsWeaponListBuilder_ == null) {
-          ensureTpsWeaponListIsMutable();
-          tpsWeaponList_.set(index, builderForValue.build());
+        if (weaponListBuilder_ == null) {
+          ensureWeaponListIsMutable();
+          weaponList_.set(index, builderForValue.build());
           onChanged();
         } else {
-          tpsWeaponListBuilder_.setMessage(index, builderForValue.build());
+          weaponListBuilder_.setMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public Builder addTpsWeaponList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
-        if (tpsWeaponListBuilder_ == null) {
+      public Builder addWeaponList(emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
+        if (weaponListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureTpsWeaponListIsMutable();
-          tpsWeaponList_.add(value);
+          ensureWeaponListIsMutable();
+          weaponList_.add(value);
           onChanged();
         } else {
-          tpsWeaponListBuilder_.addMessage(value);
+          weaponListBuilder_.addMessage(value);
         }
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public Builder addTpsWeaponList(
+      public Builder addWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo value) {
-        if (tpsWeaponListBuilder_ == null) {
+        if (weaponListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          ensureTpsWeaponListIsMutable();
-          tpsWeaponList_.add(index, value);
+          ensureWeaponListIsMutable();
+          weaponList_.add(index, value);
           onChanged();
         } else {
-          tpsWeaponListBuilder_.addMessage(index, value);
+          weaponListBuilder_.addMessage(index, value);
         }
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public Builder addTpsWeaponList(
+      public Builder addWeaponList(
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
-        if (tpsWeaponListBuilder_ == null) {
-          ensureTpsWeaponListIsMutable();
-          tpsWeaponList_.add(builderForValue.build());
+        if (weaponListBuilder_ == null) {
+          ensureWeaponListIsMutable();
+          weaponList_.add(builderForValue.build());
           onChanged();
         } else {
-          tpsWeaponListBuilder_.addMessage(builderForValue.build());
+          weaponListBuilder_.addMessage(builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public Builder addTpsWeaponList(
+      public Builder addWeaponList(
           int index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder builderForValue) {
-        if (tpsWeaponListBuilder_ == null) {
-          ensureTpsWeaponListIsMutable();
-          tpsWeaponList_.add(index, builderForValue.build());
+        if (weaponListBuilder_ == null) {
+          ensureWeaponListIsMutable();
+          weaponList_.add(index, builderForValue.build());
           onChanged();
         } else {
-          tpsWeaponListBuilder_.addMessage(index, builderForValue.build());
+          weaponListBuilder_.addMessage(index, builderForValue.build());
         }
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public Builder addAllTpsWeaponList(
+      public Builder addAllWeaponList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo> values) {
-        if (tpsWeaponListBuilder_ == null) {
-          ensureTpsWeaponListIsMutable();
+        if (weaponListBuilder_ == null) {
+          ensureWeaponListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, tpsWeaponList_);
+              values, weaponList_);
           onChanged();
         } else {
-          tpsWeaponListBuilder_.addAllMessages(values);
+          weaponListBuilder_.addAllMessages(values);
         }
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public Builder clearTpsWeaponList() {
-        if (tpsWeaponListBuilder_ == null) {
-          tpsWeaponList_ = java.util.Collections.emptyList();
+      public Builder clearWeaponList() {
+        if (weaponListBuilder_ == null) {
+          weaponList_ = java.util.Collections.emptyList();
           bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
-          tpsWeaponListBuilder_.clear();
+          weaponListBuilder_.clear();
         }
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public Builder removeTpsWeaponList(int index) {
-        if (tpsWeaponListBuilder_ == null) {
-          ensureTpsWeaponListIsMutable();
-          tpsWeaponList_.remove(index);
+      public Builder removeWeaponList(int index) {
+        if (weaponListBuilder_ == null) {
+          ensureWeaponListIsMutable();
+          weaponList_.remove(index);
           onChanged();
         } else {
-          tpsWeaponListBuilder_.remove(index);
+          weaponListBuilder_.remove(index);
         }
         return this;
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder getTpsWeaponListBuilder(
+      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder getWeaponListBuilder(
           int index) {
-        return internalGetTpsWeaponListFieldBuilder().getBuilder(index);
+        return internalGetWeaponListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getTpsWeaponListOrBuilder(
+      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder getWeaponListOrBuilder(
           int index) {
-        if (tpsWeaponListBuilder_ == null) {
-          return tpsWeaponList_.get(index);  } else {
-          return tpsWeaponListBuilder_.getMessageOrBuilder(index);
+        if (weaponListBuilder_ == null) {
+          return weaponList_.get(index);  } else {
+          return weaponListBuilder_.getMessageOrBuilder(index);
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
-           getTpsWeaponListOrBuilderList() {
-        if (tpsWeaponListBuilder_ != null) {
-          return tpsWeaponListBuilder_.getMessageOrBuilderList();
+           getWeaponListOrBuilderList() {
+        if (weaponListBuilder_ != null) {
+          return weaponListBuilder_.getMessageOrBuilderList();
         } else {
-          return java.util.Collections.unmodifiableList(tpsWeaponList_);
+          return java.util.Collections.unmodifiableList(weaponList_);
         }
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addTpsWeaponListBuilder() {
-        return internalGetTpsWeaponListFieldBuilder().addBuilder(
+      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addWeaponListBuilder() {
+        return internalGetWeaponListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addTpsWeaponListBuilder(
+      public emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder addWeaponListBuilder(
           int index) {
-        return internalGetTpsWeaponListFieldBuilder().addBuilder(
+        return internalGetWeaponListFieldBuilder().addBuilder(
             index, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated .SceneWeaponInfo tps_weapon_list = 7;</code>
+       * <code>repeated .SceneWeaponInfo weapon_list = 14;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder> 
-           getTpsWeaponListBuilderList() {
-        return internalGetTpsWeaponListFieldBuilder().getBuilderList();
+           getWeaponListBuilderList() {
+        return internalGetWeaponListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
           emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder> 
-          internalGetTpsWeaponListFieldBuilder() {
-        if (tpsWeaponListBuilder_ == null) {
-          tpsWeaponListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+          internalGetWeaponListFieldBuilder() {
+        if (weaponListBuilder_ == null) {
+          weaponListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfo.Builder, emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.SceneWeaponInfoOrBuilder>(
-                  tpsWeaponList_,
+                  weaponList_,
                   ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
-          tpsWeaponList_ = null;
+          weaponList_ = null;
         }
-        return tpsWeaponListBuilder_;
+        return weaponListBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:TpsEquipChangeNotify)
@@ -860,10 +868,10 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
   static {
     java.lang.String[] descriptorData = {
       "\n\032TpsEquipChangeNotify.proto\032\025SceneWeapo" +
-      "nInfo.proto\"V\n\024TpsEquipChangeNotify\022\023\n\013a" +
-      "vatar_guid\030\003 \001(\004\022)\n\017tps_weapon_list\030\007 \003(" +
-      "\0132\020.SceneWeaponInfoB\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "nInfo.proto\"R\n\024TpsEquipChangeNotify\022\023\n\013a" +
+      "vatar_guid\030\005 \001(\004\022%\n\013weapon_list\030\016 \003(\0132\020." +
+      "SceneWeaponInfoB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -875,7 +883,7 @@ public final class TpsEquipChangeNotifyOuterClass extends com.google.protobuf.Ge
     internal_static_TpsEquipChangeNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TpsEquipChangeNotify_descriptor,
-        new java.lang.String[] { "AvatarGuid", "TpsWeaponList", });
+        new java.lang.String[] { "AvatarGuid", "WeaponList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.SceneWeaponInfoOuterClass.getDescriptor();
   }

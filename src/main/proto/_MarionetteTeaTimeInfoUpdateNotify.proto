@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "_MarionetteTeaTimeInfo.proto";
+
+// CmdId: 2703
+message _MarionetteTeaTimeInfoUpdateNotify {
+  _MarionetteTeaTimeInfo info = 13;
+}

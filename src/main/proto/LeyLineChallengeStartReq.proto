@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "LeyLineChallengeTeam.proto";
+
+// CmdId: 24017
+message LeyLineChallengeStartReq {
+  repeated uint32 EAAGCMNMDEH = 1;
+  repeated uint32 avatar_id_list = 3;
+  bool KKKPLECMDAA = 14;
+  repeated LeyLineChallengeTeam team_list = 15;
+}

@@ -31,32 +31,32 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     java.util.List<emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo> 
         getBriefInfoListList();
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo getBriefInfoList(int index);
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     int getBriefInfoListCount();
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfoOrBuilder> 
         getBriefInfoListOrBuilderList();
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfoOrBuilder getBriefInfoListOrBuilder(
         int index);
   }
   /**
    * <pre>
-   * Pinned author 7.2 reference; unresolved field names retained.
+   * CmdId: 29864
    * </pre>
    *
    * Protobuf type {@code _BeyondGachaBriefInfoNotify}
@@ -101,18 +101,18 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.BeyondGachaBriefInfoNotify._BeyondGachaBriefInfoNotify.class, emu.grasscutter.net.proto.BeyondGachaBriefInfoNotify._BeyondGachaBriefInfoNotify.Builder.class);
     }
 
-    public static final int BRIEF_INFO_LIST_FIELD_NUMBER = 5;
+    public static final int BRIEF_INFO_LIST_FIELD_NUMBER = 12;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo> briefInfoList_;
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo> getBriefInfoListList() {
       return briefInfoList_;
     }
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfoOrBuilder> 
@@ -120,21 +120,21 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
       return briefInfoList_;
     }
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     @java.lang.Override
     public int getBriefInfoListCount() {
       return briefInfoList_.size();
     }
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo getBriefInfoList(int index) {
       return briefInfoList_.get(index);
     }
     /**
-     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+     * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfoOrBuilder getBriefInfoListOrBuilder(
@@ -157,7 +157,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < briefInfoList_.size(); i++) {
-        output.writeMessage(5, briefInfoList_.get(i));
+        output.writeMessage(12, briefInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -312,7 +312,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
     }
     /**
      * <pre>
-     * Pinned author 7.2 reference; unresolved field names retained.
+     * CmdId: 29864
      * </pre>
      *
      * Protobuf type {@code _BeyondGachaBriefInfoNotify}
@@ -465,7 +465,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 42: {
+              case 98: {
                 emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.parser(),
@@ -477,7 +477,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
                   briefInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 98
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -508,7 +508,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
           emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo, emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.Builder, emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfoOrBuilder> briefInfoListBuilder_;
 
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo> getBriefInfoListList() {
         if (briefInfoListBuilder_ == null) {
@@ -518,7 +518,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public int getBriefInfoListCount() {
         if (briefInfoListBuilder_ == null) {
@@ -528,7 +528,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo getBriefInfoList(int index) {
         if (briefInfoListBuilder_ == null) {
@@ -538,7 +538,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public Builder setBriefInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo value) {
@@ -553,7 +553,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public Builder setBriefInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.Builder builderForValue) {
@@ -567,7 +567,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public Builder addBriefInfoList(emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo value) {
         if (briefInfoListBuilder_ == null) {
@@ -581,7 +581,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public Builder addBriefInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo value) {
@@ -596,7 +596,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public Builder addBriefInfoList(
           emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.Builder builderForValue) {
@@ -610,7 +610,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public Builder addBriefInfoList(
           int index, emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.Builder builderForValue) {
@@ -624,7 +624,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public Builder addAllBriefInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo> values) {
@@ -639,7 +639,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public Builder clearBriefInfoList() {
         if (briefInfoListBuilder_ == null) {
@@ -652,7 +652,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public Builder removeBriefInfoList(int index) {
         if (briefInfoListBuilder_ == null) {
@@ -665,14 +665,14 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         return this;
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.Builder getBriefInfoListBuilder(
           int index) {
         return internalGetBriefInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfoOrBuilder getBriefInfoListOrBuilder(
           int index) {
@@ -682,7 +682,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfoOrBuilder> 
            getBriefInfoListOrBuilderList() {
@@ -693,14 +693,14 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
         }
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.Builder addBriefInfoListBuilder() {
         return internalGetBriefInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.Builder addBriefInfoListBuilder(
           int index) {
@@ -708,7 +708,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
             index, emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 5;</code>
+       * <code>repeated ._BeyondGachaBriefInfo brief_info_list = 12;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.BeyondGachaBriefInfo._BeyondGachaBriefInfo.Builder> 
            getBriefInfoListBuilderList() {
@@ -796,7 +796,7 @@ public final class BeyondGachaBriefInfoNotify extends com.google.protobuf.Genera
     java.lang.String[] descriptorData = {
       "\n!_BeyondGachaBriefInfoNotify.proto\032\033_Be" +
       "yondGachaBriefInfo.proto\"N\n\033_BeyondGacha" +
-      "BriefInfoNotify\022/\n\017brief_info_list\030\005 \003(\013" +
+      "BriefInfoNotify\022/\n\017brief_info_list\030\014 \003(\013" +
       "2\026._BeyondGachaBriefInfoB\033\n\031emu.grasscut" +
       "ter.net.protob\006proto3"
     };

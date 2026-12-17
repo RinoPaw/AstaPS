@@ -31,23 +31,6 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @return A list containing the kKBGBCAOLAP.
-     */
-    java.util.List<java.lang.Integer> getKKBGBCAOLAPList();
-    /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @return The count of kKBGBCAOLAP.
-     */
-    int getKKBGBCAOLAPCount();
-    /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @param index The index of the element to return.
-     * @return The kKBGBCAOLAP at the given index.
-     */
-    int getKKBGBCAOLAP(int index);
-
-    /**
      * <code>uint32 stage_id = 1;</code>
      * @return The stageId.
      */
@@ -58,6 +41,23 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
      * @return The difficulty.
      */
     int getDifficulty();
+
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @return A list containing the pFBHFINDFKL.
+     */
+    java.util.List<java.lang.Integer> getPFBHFINDFKLList();
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @return The count of pFBHFINDFKL.
+     */
+    int getPFBHFINDFKLCount();
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @param index The index of the element to return.
+     * @return The pFBHFINDFKL at the given index.
+     */
+    int getPFBHFINDFKL(int index);
 
     /**
      * <code>bool is_new_record = 4;</code>
@@ -87,7 +87,7 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       super(builder);
     }
     private _GoalChallengeSettleInfo() {
-      kKBGBCAOLAP_ = emptyIntList();
+      pFBHFINDFKL_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -107,36 +107,6 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.GoalChallengeSettleInfo._GoalChallengeSettleInfo.class, emu.grasscutter.net.proto.GoalChallengeSettleInfo._GoalChallengeSettleInfo.Builder.class);
     }
-
-    public static final int KKBGBCAOLAP_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList kKBGBCAOLAP_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @return A list containing the kKBGBCAOLAP.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getKKBGBCAOLAPList() {
-      return kKBGBCAOLAP_;
-    }
-    /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @return The count of kKBGBCAOLAP.
-     */
-    public int getKKBGBCAOLAPCount() {
-      return kKBGBCAOLAP_.size();
-    }
-    /**
-     * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-     * @param index The index of the element to return.
-     * @return The kKBGBCAOLAP at the given index.
-     */
-    public int getKKBGBCAOLAP(int index) {
-      return kKBGBCAOLAP_.getInt(index);
-    }
-    private int kKBGBCAOLAPMemoizedSerializedSize = -1;
 
     public static final int STAGE_ID_FIELD_NUMBER = 1;
     private int stageId_ = 0;
@@ -159,6 +129,36 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
     public int getDifficulty() {
       return difficulty_;
     }
+
+    public static final int PFBHFINDFKL_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList pFBHFINDFKL_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @return A list containing the pFBHFINDFKL.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getPFBHFINDFKLList() {
+      return pFBHFINDFKL_;
+    }
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @return The count of pFBHFINDFKL.
+     */
+    public int getPFBHFINDFKLCount() {
+      return pFBHFINDFKL_.size();
+    }
+    /**
+     * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+     * @param index The index of the element to return.
+     * @return The pFBHFINDFKL at the given index.
+     */
+    public int getPFBHFINDFKL(int index) {
+      return pFBHFINDFKL_.getInt(index);
+    }
+    private int pFBHFINDFKLMemoizedSerializedSize = -1;
 
     public static final int IS_NEW_RECORD_FIELD_NUMBER = 4;
     private boolean isNewRecord_ = false;
@@ -192,12 +192,12 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       if (difficulty_ != 0) {
         output.writeUInt32(2, difficulty_);
       }
-      if (getKKBGBCAOLAPList().size() > 0) {
+      if (getPFBHFINDFKLList().size() > 0) {
         output.writeUInt32NoTag(26);
-        output.writeUInt32NoTag(kKBGBCAOLAPMemoizedSerializedSize);
+        output.writeUInt32NoTag(pFBHFINDFKLMemoizedSerializedSize);
       }
-      for (int i = 0; i < kKBGBCAOLAP_.size(); i++) {
-        output.writeUInt32NoTag(kKBGBCAOLAP_.getInt(i));
+      for (int i = 0; i < pFBHFINDFKL_.size(); i++) {
+        output.writeUInt32NoTag(pFBHFINDFKL_.getInt(i));
       }
       if (isNewRecord_ != false) {
         output.writeBool(4, isNewRecord_);
@@ -216,17 +216,17 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       }
       {
         int dataSize = 0;
-        for (int i = 0; i < kKBGBCAOLAP_.size(); i++) {
+        for (int i = 0; i < pFBHFINDFKL_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(kKBGBCAOLAP_.getInt(i));
+            .computeUInt32SizeNoTag(pFBHFINDFKL_.getInt(i));
         }
         size += dataSize;
-        if (!getKKBGBCAOLAPList().isEmpty()) {
+        if (!getPFBHFINDFKLList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        kKBGBCAOLAPMemoizedSerializedSize = dataSize;
+        pFBHFINDFKLMemoizedSerializedSize = dataSize;
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
@@ -256,12 +256,12 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       }
       emu.grasscutter.net.proto.GoalChallengeSettleInfo._GoalChallengeSettleInfo other = (emu.grasscutter.net.proto.GoalChallengeSettleInfo._GoalChallengeSettleInfo) obj;
 
-      if (!getKKBGBCAOLAPList()
-          .equals(other.getKKBGBCAOLAPList())) return false;
       if (getStageId()
           != other.getStageId()) return false;
       if (getDifficulty()
           != other.getDifficulty()) return false;
+      if (!getPFBHFINDFKLList()
+          .equals(other.getPFBHFINDFKLList())) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -275,14 +275,14 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getKKBGBCAOLAPCount() > 0) {
-        hash = (37 * hash) + KKBGBCAOLAP_FIELD_NUMBER;
-        hash = (53 * hash) + getKKBGBCAOLAPList().hashCode();
-      }
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
       hash = (53 * hash) + getDifficulty();
+      if (getPFBHFINDFKLCount() > 0) {
+        hash = (37 * hash) + PFBHFINDFKL_FIELD_NUMBER;
+        hash = (53 * hash) + getPFBHFINDFKLList().hashCode();
+      }
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
@@ -417,9 +417,9 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        kKBGBCAOLAP_ = emptyIntList();
         stageId_ = 0;
         difficulty_ = 0;
+        pFBHFINDFKL_ = emptyIntList();
         isNewRecord_ = false;
         return this;
       }
@@ -455,14 +455,14 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       private void buildPartial0(emu.grasscutter.net.proto.GoalChallengeSettleInfo._GoalChallengeSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          kKBGBCAOLAP_.makeImmutable();
-          result.kKBGBCAOLAP_ = kKBGBCAOLAP_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.stageId_ = stageId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.difficulty_ = difficulty_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          pFBHFINDFKL_.makeImmutable();
+          result.pFBHFINDFKL_ = pFBHFINDFKL_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isNewRecord_ = isNewRecord_;
@@ -481,22 +481,22 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GoalChallengeSettleInfo._GoalChallengeSettleInfo other) {
         if (other == emu.grasscutter.net.proto.GoalChallengeSettleInfo._GoalChallengeSettleInfo.getDefaultInstance()) return this;
-        if (!other.kKBGBCAOLAP_.isEmpty()) {
-          if (kKBGBCAOLAP_.isEmpty()) {
-            kKBGBCAOLAP_ = other.kKBGBCAOLAP_;
-            kKBGBCAOLAP_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureKKBGBCAOLAPIsMutable();
-            kKBGBCAOLAP_.addAll(other.kKBGBCAOLAP_);
-          }
-          onChanged();
-        }
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
         if (other.getDifficulty() != 0) {
           setDifficulty(other.getDifficulty());
+        }
+        if (!other.pFBHFINDFKL_.isEmpty()) {
+          if (pFBHFINDFKL_.isEmpty()) {
+            pFBHFINDFKL_ = other.pFBHFINDFKL_;
+            pFBHFINDFKL_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensurePFBHFINDFKLIsMutable();
+            pFBHFINDFKL_.addAll(other.pFBHFINDFKL_);
+          }
+          onChanged();
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
@@ -527,26 +527,26 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 int v = input.readUInt32();
-                ensureKKBGBCAOLAPIsMutable();
-                kKBGBCAOLAP_.addInt(v);
+                ensurePFBHFINDFKLIsMutable();
+                pFBHFINDFKL_.addInt(v);
                 break;
               } // case 24
               case 26: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureKKBGBCAOLAPIsMutable();
+                ensurePFBHFINDFKLIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  kKBGBCAOLAP_.addInt(input.readUInt32());
+                  pFBHFINDFKL_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -573,90 +573,6 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList kKBGBCAOLAP_ = emptyIntList();
-      private void ensureKKBGBCAOLAPIsMutable() {
-        if (!kKBGBCAOLAP_.isModifiable()) {
-          kKBGBCAOLAP_ = makeMutableCopy(kKBGBCAOLAP_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @return A list containing the kKBGBCAOLAP.
-       */
-      public java.util.List<java.lang.Integer>
-          getKKBGBCAOLAPList() {
-        kKBGBCAOLAP_.makeImmutable();
-        return kKBGBCAOLAP_;
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @return The count of kKBGBCAOLAP.
-       */
-      public int getKKBGBCAOLAPCount() {
-        return kKBGBCAOLAP_.size();
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @param index The index of the element to return.
-       * @return The kKBGBCAOLAP at the given index.
-       */
-      public int getKKBGBCAOLAP(int index) {
-        return kKBGBCAOLAP_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @param index The index to set the value at.
-       * @param value The kKBGBCAOLAP to set.
-       * @return This builder for chaining.
-       */
-      public Builder setKKBGBCAOLAP(
-          int index, int value) {
-
-        ensureKKBGBCAOLAPIsMutable();
-        kKBGBCAOLAP_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @param value The kKBGBCAOLAP to add.
-       * @return This builder for chaining.
-       */
-      public Builder addKKBGBCAOLAP(int value) {
-
-        ensureKKBGBCAOLAPIsMutable();
-        kKBGBCAOLAP_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @param values The kKBGBCAOLAP to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllKKBGBCAOLAP(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureKKBGBCAOLAPIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, kKBGBCAOLAP_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 KKBGBCAOLAP = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearKKBGBCAOLAP() {
-        kKBGBCAOLAP_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
       private int stageId_ ;
       /**
        * <code>uint32 stage_id = 1;</code>
@@ -674,7 +590,7 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       public Builder setStageId(int value) {
 
         stageId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -683,7 +599,7 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         stageId_ = 0;
         onChanged();
         return this;
@@ -706,7 +622,7 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
       public Builder setDifficulty(int value) {
 
         difficulty_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -715,8 +631,92 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
        * @return This builder for chaining.
        */
       public Builder clearDifficulty() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         difficulty_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList pFBHFINDFKL_ = emptyIntList();
+      private void ensurePFBHFINDFKLIsMutable() {
+        if (!pFBHFINDFKL_.isModifiable()) {
+          pFBHFINDFKL_ = makeMutableCopy(pFBHFINDFKL_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @return A list containing the pFBHFINDFKL.
+       */
+      public java.util.List<java.lang.Integer>
+          getPFBHFINDFKLList() {
+        pFBHFINDFKL_.makeImmutable();
+        return pFBHFINDFKL_;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @return The count of pFBHFINDFKL.
+       */
+      public int getPFBHFINDFKLCount() {
+        return pFBHFINDFKL_.size();
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @param index The index of the element to return.
+       * @return The pFBHFINDFKL at the given index.
+       */
+      public int getPFBHFINDFKL(int index) {
+        return pFBHFINDFKL_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @param index The index to set the value at.
+       * @param value The pFBHFINDFKL to set.
+       * @return This builder for chaining.
+       */
+      public Builder setPFBHFINDFKL(
+          int index, int value) {
+
+        ensurePFBHFINDFKLIsMutable();
+        pFBHFINDFKL_.setInt(index, value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @param value The pFBHFINDFKL to add.
+       * @return This builder for chaining.
+       */
+      public Builder addPFBHFINDFKL(int value) {
+
+        ensurePFBHFINDFKLIsMutable();
+        pFBHFINDFKL_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @param values The pFBHFINDFKL to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllPFBHFINDFKL(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensurePFBHFINDFKLIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, pFBHFINDFKL_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 PFBHFINDFKL = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearPFBHFINDFKL() {
+        pFBHFINDFKL_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
       }
@@ -819,8 +819,8 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
   static {
     java.lang.String[] descriptorData = {
       "\n\036_GoalChallengeSettleInfo.proto\"l\n\030_Goa" +
-      "lChallengeSettleInfo\022\023\n\013KKBGBCAOLAP\030\003 \003(" +
-      "\r\022\020\n\010stage_id\030\001 \001(\r\022\022\n\ndifficulty\030\002 \001(\r\022" +
+      "lChallengeSettleInfo\022\020\n\010stage_id\030\001 \001(\r\022\022" +
+      "\n\ndifficulty\030\002 \001(\r\022\023\n\013PFBHFINDFKL\030\003 \003(\r\022" +
       "\025\n\ris_new_record\030\004 \001(\010B\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
@@ -833,7 +833,7 @@ public final class GoalChallengeSettleInfo extends com.google.protobuf.Generated
     internal_static__GoalChallengeSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__GoalChallengeSettleInfo_descriptor,
-        new java.lang.String[] { "KKBGBCAOLAP", "StageId", "Difficulty", "IsNewRecord", });
+        new java.lang.String[] { "StageId", "Difficulty", "PFBHFINDFKL", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

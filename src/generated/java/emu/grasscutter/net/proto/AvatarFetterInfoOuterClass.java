@@ -31,6 +31,52 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 exp_number = 1;</code>
+     * @return The expNumber.
+     */
+    int getExpNumber();
+
+    /**
+     * <code>uint32 exp_level = 2;</code>
+     * @return The expLevel.
+     */
+    int getExpLevel();
+
+    /**
+     * <code>repeated uint32 open_id_list = 3;</code>
+     * @return A list containing the openIdList.
+     */
+    java.util.List<java.lang.Integer> getOpenIdListList();
+    /**
+     * <code>repeated uint32 open_id_list = 3;</code>
+     * @return The count of openIdList.
+     */
+    int getOpenIdListCount();
+    /**
+     * <code>repeated uint32 open_id_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The openIdList at the given index.
+     */
+    int getOpenIdList(int index);
+
+    /**
+     * <code>repeated uint32 finish_id_list = 4;</code>
+     * @return A list containing the finishIdList.
+     */
+    java.util.List<java.lang.Integer> getFinishIdListList();
+    /**
+     * <code>repeated uint32 finish_id_list = 4;</code>
+     * @return The count of finishIdList.
+     */
+    int getFinishIdListCount();
+    /**
+     * <code>repeated uint32 finish_id_list = 4;</code>
+     * @param index The index of the element to return.
+     * @return The finishIdList at the given index.
+     */
+    int getFinishIdList(int index);
+
+    /**
      * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
      * @return A list containing the rewardedFetterLevelList.
      */
@@ -70,52 +116,6 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
      */
     emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder getFetterListOrBuilder(
         int index);
-
-    /**
-     * <code>repeated uint32 open_id_list = 3;</code>
-     * @return A list containing the openIdList.
-     */
-    java.util.List<java.lang.Integer> getOpenIdListList();
-    /**
-     * <code>repeated uint32 open_id_list = 3;</code>
-     * @return The count of openIdList.
-     */
-    int getOpenIdListCount();
-    /**
-     * <code>repeated uint32 open_id_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The openIdList at the given index.
-     */
-    int getOpenIdList(int index);
-
-    /**
-     * <code>repeated uint32 finish_id_list = 4;</code>
-     * @return A list containing the finishIdList.
-     */
-    java.util.List<java.lang.Integer> getFinishIdListList();
-    /**
-     * <code>repeated uint32 finish_id_list = 4;</code>
-     * @return The count of finishIdList.
-     */
-    int getFinishIdListCount();
-    /**
-     * <code>repeated uint32 finish_id_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The finishIdList at the given index.
-     */
-    int getFinishIdList(int index);
-
-    /**
-     * <code>uint32 exp_level = 2;</code>
-     * @return The expLevel.
-     */
-    int getExpLevel();
-
-    /**
-     * <code>uint32 exp_number = 1;</code>
-     * @return The expNumber.
-     */
-    int getExpNumber();
   }
   /**
    * Protobuf type {@code AvatarFetterInfo}
@@ -139,10 +139,10 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
       super(builder);
     }
     private AvatarFetterInfo() {
-      rewardedFetterLevelList_ = emptyIntList();
-      fetterList_ = java.util.Collections.emptyList();
       openIdList_ = emptyIntList();
       finishIdList_ = emptyIntList();
+      rewardedFetterLevelList_ = emptyIntList();
+      fetterList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -162,6 +162,88 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.class, emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.Builder.class);
     }
+
+    public static final int EXP_NUMBER_FIELD_NUMBER = 1;
+    private int expNumber_ = 0;
+    /**
+     * <code>uint32 exp_number = 1;</code>
+     * @return The expNumber.
+     */
+    @java.lang.Override
+    public int getExpNumber() {
+      return expNumber_;
+    }
+
+    public static final int EXP_LEVEL_FIELD_NUMBER = 2;
+    private int expLevel_ = 0;
+    /**
+     * <code>uint32 exp_level = 2;</code>
+     * @return The expLevel.
+     */
+    @java.lang.Override
+    public int getExpLevel() {
+      return expLevel_;
+    }
+
+    public static final int OPEN_ID_LIST_FIELD_NUMBER = 3;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList openIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 open_id_list = 3;</code>
+     * @return A list containing the openIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getOpenIdListList() {
+      return openIdList_;
+    }
+    /**
+     * <code>repeated uint32 open_id_list = 3;</code>
+     * @return The count of openIdList.
+     */
+    public int getOpenIdListCount() {
+      return openIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 open_id_list = 3;</code>
+     * @param index The index of the element to return.
+     * @return The openIdList at the given index.
+     */
+    public int getOpenIdList(int index) {
+      return openIdList_.getInt(index);
+    }
+    private int openIdListMemoizedSerializedSize = -1;
+
+    public static final int FINISH_ID_LIST_FIELD_NUMBER = 4;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList finishIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 finish_id_list = 4;</code>
+     * @return A list containing the finishIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getFinishIdListList() {
+      return finishIdList_;
+    }
+    /**
+     * <code>repeated uint32 finish_id_list = 4;</code>
+     * @return The count of finishIdList.
+     */
+    public int getFinishIdListCount() {
+      return finishIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 finish_id_list = 4;</code>
+     * @param index The index of the element to return.
+     * @return The finishIdList at the given index.
+     */
+    public int getFinishIdList(int index) {
+      return finishIdList_.getInt(index);
+    }
+    private int finishIdListMemoizedSerializedSize = -1;
 
     public static final int REWARDED_FETTER_LEVEL_LIST_FIELD_NUMBER = 5;
     @SuppressWarnings("serial")
@@ -232,88 +314,6 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
     public emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder getFetterListOrBuilder(
         int index) {
       return fetterList_.get(index);
-    }
-
-    public static final int OPEN_ID_LIST_FIELD_NUMBER = 3;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList openIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 open_id_list = 3;</code>
-     * @return A list containing the openIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getOpenIdListList() {
-      return openIdList_;
-    }
-    /**
-     * <code>repeated uint32 open_id_list = 3;</code>
-     * @return The count of openIdList.
-     */
-    public int getOpenIdListCount() {
-      return openIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 open_id_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The openIdList at the given index.
-     */
-    public int getOpenIdList(int index) {
-      return openIdList_.getInt(index);
-    }
-    private int openIdListMemoizedSerializedSize = -1;
-
-    public static final int FINISH_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList finishIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 finish_id_list = 4;</code>
-     * @return A list containing the finishIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getFinishIdListList() {
-      return finishIdList_;
-    }
-    /**
-     * <code>repeated uint32 finish_id_list = 4;</code>
-     * @return The count of finishIdList.
-     */
-    public int getFinishIdListCount() {
-      return finishIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 finish_id_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The finishIdList at the given index.
-     */
-    public int getFinishIdList(int index) {
-      return finishIdList_.getInt(index);
-    }
-    private int finishIdListMemoizedSerializedSize = -1;
-
-    public static final int EXP_LEVEL_FIELD_NUMBER = 2;
-    private int expLevel_ = 0;
-    /**
-     * <code>uint32 exp_level = 2;</code>
-     * @return The expLevel.
-     */
-    @java.lang.Override
-    public int getExpLevel() {
-      return expLevel_;
-    }
-
-    public static final int EXP_NUMBER_FIELD_NUMBER = 1;
-    private int expNumber_ = 0;
-    /**
-     * <code>uint32 exp_number = 1;</code>
-     * @return The expNumber.
-     */
-    @java.lang.Override
-    public int getExpNumber() {
-      return expNumber_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -448,18 +448,18 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo other = (emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo) obj;
 
-      if (!getRewardedFetterLevelListList()
-          .equals(other.getRewardedFetterLevelListList())) return false;
-      if (!getFetterListList()
-          .equals(other.getFetterListList())) return false;
+      if (getExpNumber()
+          != other.getExpNumber()) return false;
+      if (getExpLevel()
+          != other.getExpLevel()) return false;
       if (!getOpenIdListList()
           .equals(other.getOpenIdListList())) return false;
       if (!getFinishIdListList()
           .equals(other.getFinishIdListList())) return false;
-      if (getExpLevel()
-          != other.getExpLevel()) return false;
-      if (getExpNumber()
-          != other.getExpNumber()) return false;
+      if (!getRewardedFetterLevelListList()
+          .equals(other.getRewardedFetterLevelListList())) return false;
+      if (!getFetterListList()
+          .equals(other.getFetterListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -471,14 +471,10 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getRewardedFetterLevelListCount() > 0) {
-        hash = (37 * hash) + REWARDED_FETTER_LEVEL_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getRewardedFetterLevelListList().hashCode();
-      }
-      if (getFetterListCount() > 0) {
-        hash = (37 * hash) + FETTER_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getFetterListList().hashCode();
-      }
+      hash = (37 * hash) + EXP_NUMBER_FIELD_NUMBER;
+      hash = (53 * hash) + getExpNumber();
+      hash = (37 * hash) + EXP_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getExpLevel();
       if (getOpenIdListCount() > 0) {
         hash = (37 * hash) + OPEN_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getOpenIdListList().hashCode();
@@ -487,10 +483,14 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
         hash = (37 * hash) + FINISH_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getFinishIdListList().hashCode();
       }
-      hash = (37 * hash) + EXP_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getExpLevel();
-      hash = (37 * hash) + EXP_NUMBER_FIELD_NUMBER;
-      hash = (53 * hash) + getExpNumber();
+      if (getRewardedFetterLevelListCount() > 0) {
+        hash = (37 * hash) + REWARDED_FETTER_LEVEL_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getRewardedFetterLevelListList().hashCode();
+      }
+      if (getFetterListCount() > 0) {
+        hash = (37 * hash) + FETTER_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getFetterListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -622,6 +622,10 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        expNumber_ = 0;
+        expLevel_ = 0;
+        openIdList_ = emptyIntList();
+        finishIdList_ = emptyIntList();
         rewardedFetterLevelList_ = emptyIntList();
         if (fetterListBuilder_ == null) {
           fetterList_ = java.util.Collections.emptyList();
@@ -629,11 +633,7 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
           fetterList_ = null;
           fetterListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        openIdList_ = emptyIntList();
-        finishIdList_ = emptyIntList();
-        expLevel_ = 0;
-        expNumber_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000020);
         return this;
       }
 
@@ -668,9 +668,9 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo result) {
         if (fetterListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000020) != 0)) {
             fetterList_ = java.util.Collections.unmodifiableList(fetterList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000020);
           }
           result.fetterList_ = fetterList_;
         } else {
@@ -681,8 +681,10 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          rewardedFetterLevelList_.makeImmutable();
-          result.rewardedFetterLevelList_ = rewardedFetterLevelList_;
+          result.expNumber_ = expNumber_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.expLevel_ = expLevel_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           openIdList_.makeImmutable();
@@ -693,10 +695,8 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
           result.finishIdList_ = finishIdList_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.expLevel_ = expLevel_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.expNumber_ = expNumber_;
+          rewardedFetterLevelList_.makeImmutable();
+          result.rewardedFetterLevelList_ = rewardedFetterLevelList_;
         }
       }
 
@@ -712,42 +712,11 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo other) {
         if (other == emu.grasscutter.net.proto.AvatarFetterInfoOuterClass.AvatarFetterInfo.getDefaultInstance()) return this;
-        if (!other.rewardedFetterLevelList_.isEmpty()) {
-          if (rewardedFetterLevelList_.isEmpty()) {
-            rewardedFetterLevelList_ = other.rewardedFetterLevelList_;
-            rewardedFetterLevelList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureRewardedFetterLevelListIsMutable();
-            rewardedFetterLevelList_.addAll(other.rewardedFetterLevelList_);
-          }
-          onChanged();
+        if (other.getExpNumber() != 0) {
+          setExpNumber(other.getExpNumber());
         }
-        if (fetterListBuilder_ == null) {
-          if (!other.fetterList_.isEmpty()) {
-            if (fetterList_.isEmpty()) {
-              fetterList_ = other.fetterList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-            } else {
-              ensureFetterListIsMutable();
-              fetterList_.addAll(other.fetterList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.fetterList_.isEmpty()) {
-            if (fetterListBuilder_.isEmpty()) {
-              fetterListBuilder_.dispose();
-              fetterListBuilder_ = null;
-              fetterList_ = other.fetterList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
-              fetterListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetFetterListFieldBuilder() : null;
-            } else {
-              fetterListBuilder_.addAllMessages(other.fetterList_);
-            }
-          }
+        if (other.getExpLevel() != 0) {
+          setExpLevel(other.getExpLevel());
         }
         if (!other.openIdList_.isEmpty()) {
           if (openIdList_.isEmpty()) {
@@ -771,11 +740,42 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
           }
           onChanged();
         }
-        if (other.getExpLevel() != 0) {
-          setExpLevel(other.getExpLevel());
+        if (!other.rewardedFetterLevelList_.isEmpty()) {
+          if (rewardedFetterLevelList_.isEmpty()) {
+            rewardedFetterLevelList_ = other.rewardedFetterLevelList_;
+            rewardedFetterLevelList_.makeImmutable();
+            bitField0_ |= 0x00000010;
+          } else {
+            ensureRewardedFetterLevelListIsMutable();
+            rewardedFetterLevelList_.addAll(other.rewardedFetterLevelList_);
+          }
+          onChanged();
         }
-        if (other.getExpNumber() != 0) {
-          setExpNumber(other.getExpNumber());
+        if (fetterListBuilder_ == null) {
+          if (!other.fetterList_.isEmpty()) {
+            if (fetterList_.isEmpty()) {
+              fetterList_ = other.fetterList_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+            } else {
+              ensureFetterListIsMutable();
+              fetterList_.addAll(other.fetterList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.fetterList_.isEmpty()) {
+            if (fetterListBuilder_.isEmpty()) {
+              fetterListBuilder_.dispose();
+              fetterListBuilder_ = null;
+              fetterList_ = other.fetterList_;
+              bitField0_ = (bitField0_ & ~0x00000020);
+              fetterListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetFetterListFieldBuilder() : null;
+            } else {
+              fetterListBuilder_.addAllMessages(other.fetterList_);
+            }
+          }
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -803,12 +803,12 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
                 break;
               case 8: {
                 expNumber_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 expLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -889,322 +889,68 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList rewardedFetterLevelList_ = emptyIntList();
-      private void ensureRewardedFetterLevelListIsMutable() {
-        if (!rewardedFetterLevelList_.isModifiable()) {
-          rewardedFetterLevelList_ = makeMutableCopy(rewardedFetterLevelList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int expNumber_ ;
       /**
-       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
-       * @return A list containing the rewardedFetterLevelList.
+       * <code>uint32 exp_number = 1;</code>
+       * @return The expNumber.
        */
-      public java.util.List<java.lang.Integer>
-          getRewardedFetterLevelListList() {
-        rewardedFetterLevelList_.makeImmutable();
-        return rewardedFetterLevelList_;
+      @java.lang.Override
+      public int getExpNumber() {
+        return expNumber_;
       }
       /**
-       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
-       * @return The count of rewardedFetterLevelList.
-       */
-      public int getRewardedFetterLevelListCount() {
-        return rewardedFetterLevelList_.size();
-      }
-      /**
-       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
-       * @param index The index of the element to return.
-       * @return The rewardedFetterLevelList at the given index.
-       */
-      public int getRewardedFetterLevelList(int index) {
-        return rewardedFetterLevelList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
-       * @param index The index to set the value at.
-       * @param value The rewardedFetterLevelList to set.
+       * <code>uint32 exp_number = 1;</code>
+       * @param value The expNumber to set.
        * @return This builder for chaining.
        */
-      public Builder setRewardedFetterLevelList(
-          int index, int value) {
+      public Builder setExpNumber(int value) {
 
-        ensureRewardedFetterLevelListIsMutable();
-        rewardedFetterLevelList_.setInt(index, value);
+        expNumber_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
-       * @param value The rewardedFetterLevelList to add.
+       * <code>uint32 exp_number = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addRewardedFetterLevelList(int value) {
-
-        ensureRewardedFetterLevelListIsMutable();
-        rewardedFetterLevelList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
-       * @param values The rewardedFetterLevelList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllRewardedFetterLevelList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureRewardedFetterLevelListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, rewardedFetterLevelList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRewardedFetterLevelList() {
-        rewardedFetterLevelList_ = emptyIntList();
+      public Builder clearExpNumber() {
         bitField0_ = (bitField0_ & ~0x00000001);
+        expNumber_ = 0;
         onChanged();
         return this;
       }
 
-      private java.util.List<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> fetterList_ =
-        java.util.Collections.emptyList();
-      private void ensureFetterListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
-          fetterList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData>(fetterList_);
-          bitField0_ |= 0x00000002;
-         }
+      private int expLevel_ ;
+      /**
+       * <code>uint32 exp_level = 2;</code>
+       * @return The expLevel.
+       */
+      @java.lang.Override
+      public int getExpLevel() {
+        return expLevel_;
       }
+      /**
+       * <code>uint32 exp_level = 2;</code>
+       * @param value The expLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setExpLevel(int value) {
 
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FetterDataOuterClass.FetterData, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder, emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder> fetterListBuilder_;
-
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> getFetterListList() {
-        if (fetterListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(fetterList_);
-        } else {
-          return fetterListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public int getFetterListCount() {
-        if (fetterListBuilder_ == null) {
-          return fetterList_.size();
-        } else {
-          return fetterListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterData getFetterList(int index) {
-        if (fetterListBuilder_ == null) {
-          return fetterList_.get(index);
-        } else {
-          return fetterListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public Builder setFetterList(
-          int index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData value) {
-        if (fetterListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureFetterListIsMutable();
-          fetterList_.set(index, value);
-          onChanged();
-        } else {
-          fetterListBuilder_.setMessage(index, value);
-        }
+        expLevel_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
         return this;
       }
       /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
+       * <code>uint32 exp_level = 2;</code>
+       * @return This builder for chaining.
        */
-      public Builder setFetterList(
-          int index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder builderForValue) {
-        if (fetterListBuilder_ == null) {
-          ensureFetterListIsMutable();
-          fetterList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          fetterListBuilder_.setMessage(index, builderForValue.build());
-        }
+      public Builder clearExpLevel() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        expLevel_ = 0;
+        onChanged();
         return this;
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public Builder addFetterList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData value) {
-        if (fetterListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureFetterListIsMutable();
-          fetterList_.add(value);
-          onChanged();
-        } else {
-          fetterListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public Builder addFetterList(
-          int index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData value) {
-        if (fetterListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureFetterListIsMutable();
-          fetterList_.add(index, value);
-          onChanged();
-        } else {
-          fetterListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public Builder addFetterList(
-          emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder builderForValue) {
-        if (fetterListBuilder_ == null) {
-          ensureFetterListIsMutable();
-          fetterList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          fetterListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public Builder addFetterList(
-          int index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder builderForValue) {
-        if (fetterListBuilder_ == null) {
-          ensureFetterListIsMutable();
-          fetterList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          fetterListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public Builder addAllFetterList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> values) {
-        if (fetterListBuilder_ == null) {
-          ensureFetterListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, fetterList_);
-          onChanged();
-        } else {
-          fetterListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public Builder clearFetterList() {
-        if (fetterListBuilder_ == null) {
-          fetterList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
-          onChanged();
-        } else {
-          fetterListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public Builder removeFetterList(int index) {
-        if (fetterListBuilder_ == null) {
-          ensureFetterListIsMutable();
-          fetterList_.remove(index);
-          onChanged();
-        } else {
-          fetterListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder getFetterListBuilder(
-          int index) {
-        return internalGetFetterListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder getFetterListOrBuilder(
-          int index) {
-        if (fetterListBuilder_ == null) {
-          return fetterList_.get(index);  } else {
-          return fetterListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder> 
-           getFetterListOrBuilderList() {
-        if (fetterListBuilder_ != null) {
-          return fetterListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(fetterList_);
-        }
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder addFetterListBuilder() {
-        return internalGetFetterListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder addFetterListBuilder(
-          int index) {
-        return internalGetFetterListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .FetterData fetter_list = 6;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder> 
-           getFetterListBuilderList() {
-        return internalGetFetterListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.FetterDataOuterClass.FetterData, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder, emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder> 
-          internalGetFetterListFieldBuilder() {
-        if (fetterListBuilder_ == null) {
-          fetterListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.FetterDataOuterClass.FetterData, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder, emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder>(
-                  fetterList_,
-                  ((bitField0_ & 0x00000002) != 0),
-                  getParentForChildren(),
-                  isClean());
-          fetterList_ = null;
-        }
-        return fetterListBuilder_;
       }
 
       private com.google.protobuf.Internal.IntList openIdList_ = emptyIntList();
@@ -1375,68 +1121,322 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
         return this;
       }
 
-      private int expLevel_ ;
-      /**
-       * <code>uint32 exp_level = 2;</code>
-       * @return The expLevel.
-       */
-      @java.lang.Override
-      public int getExpLevel() {
-        return expLevel_;
+      private com.google.protobuf.Internal.IntList rewardedFetterLevelList_ = emptyIntList();
+      private void ensureRewardedFetterLevelListIsMutable() {
+        if (!rewardedFetterLevelList_.isModifiable()) {
+          rewardedFetterLevelList_ = makeMutableCopy(rewardedFetterLevelList_);
+        }
+        bitField0_ |= 0x00000010;
       }
       /**
-       * <code>uint32 exp_level = 2;</code>
-       * @param value The expLevel to set.
+       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
+       * @return A list containing the rewardedFetterLevelList.
+       */
+      public java.util.List<java.lang.Integer>
+          getRewardedFetterLevelListList() {
+        rewardedFetterLevelList_.makeImmutable();
+        return rewardedFetterLevelList_;
+      }
+      /**
+       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
+       * @return The count of rewardedFetterLevelList.
+       */
+      public int getRewardedFetterLevelListCount() {
+        return rewardedFetterLevelList_.size();
+      }
+      /**
+       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
+       * @param index The index of the element to return.
+       * @return The rewardedFetterLevelList at the given index.
+       */
+      public int getRewardedFetterLevelList(int index) {
+        return rewardedFetterLevelList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
+       * @param index The index to set the value at.
+       * @param value The rewardedFetterLevelList to set.
        * @return This builder for chaining.
        */
-      public Builder setExpLevel(int value) {
+      public Builder setRewardedFetterLevelList(
+          int index, int value) {
 
-        expLevel_ = value;
+        ensureRewardedFetterLevelListIsMutable();
+        rewardedFetterLevelList_.setInt(index, value);
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 exp_level = 2;</code>
+       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
+       * @param value The rewardedFetterLevelList to add.
        * @return This builder for chaining.
        */
-      public Builder clearExpLevel() {
+      public Builder addRewardedFetterLevelList(int value) {
+
+        ensureRewardedFetterLevelListIsMutable();
+        rewardedFetterLevelList_.addInt(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
+       * @param values The rewardedFetterLevelList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllRewardedFetterLevelList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureRewardedFetterLevelListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, rewardedFetterLevelList_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 rewarded_fetter_level_list = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRewardedFetterLevelList() {
+        rewardedFetterLevelList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000010);
-        expLevel_ = 0;
         onChanged();
         return this;
       }
 
-      private int expNumber_ ;
-      /**
-       * <code>uint32 exp_number = 1;</code>
-       * @return The expNumber.
-       */
-      @java.lang.Override
-      public int getExpNumber() {
-        return expNumber_;
+      private java.util.List<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> fetterList_ =
+        java.util.Collections.emptyList();
+      private void ensureFetterListIsMutable() {
+        if (!((bitField0_ & 0x00000020) != 0)) {
+          fetterList_ = new java.util.ArrayList<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData>(fetterList_);
+          bitField0_ |= 0x00000020;
+         }
       }
-      /**
-       * <code>uint32 exp_number = 1;</code>
-       * @param value The expNumber to set.
-       * @return This builder for chaining.
-       */
-      public Builder setExpNumber(int value) {
 
-        expNumber_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.FetterDataOuterClass.FetterData, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder, emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder> fetterListBuilder_;
+
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> getFetterListList() {
+        if (fetterListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(fetterList_);
+        } else {
+          return fetterListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public int getFetterListCount() {
+        if (fetterListBuilder_ == null) {
+          return fetterList_.size();
+        } else {
+          return fetterListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterData getFetterList(int index) {
+        if (fetterListBuilder_ == null) {
+          return fetterList_.get(index);
+        } else {
+          return fetterListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public Builder setFetterList(
+          int index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData value) {
+        if (fetterListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFetterListIsMutable();
+          fetterList_.set(index, value);
+          onChanged();
+        } else {
+          fetterListBuilder_.setMessage(index, value);
+        }
         return this;
       }
       /**
-       * <code>uint32 exp_number = 1;</code>
-       * @return This builder for chaining.
+       * <code>repeated .FetterData fetter_list = 6;</code>
        */
-      public Builder clearExpNumber() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        expNumber_ = 0;
-        onChanged();
+      public Builder setFetterList(
+          int index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder builderForValue) {
+        if (fetterListBuilder_ == null) {
+          ensureFetterListIsMutable();
+          fetterList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          fetterListBuilder_.setMessage(index, builderForValue.build());
+        }
         return this;
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public Builder addFetterList(emu.grasscutter.net.proto.FetterDataOuterClass.FetterData value) {
+        if (fetterListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFetterListIsMutable();
+          fetterList_.add(value);
+          onChanged();
+        } else {
+          fetterListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public Builder addFetterList(
+          int index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData value) {
+        if (fetterListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureFetterListIsMutable();
+          fetterList_.add(index, value);
+          onChanged();
+        } else {
+          fetterListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public Builder addFetterList(
+          emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder builderForValue) {
+        if (fetterListBuilder_ == null) {
+          ensureFetterListIsMutable();
+          fetterList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          fetterListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public Builder addFetterList(
+          int index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder builderForValue) {
+        if (fetterListBuilder_ == null) {
+          ensureFetterListIsMutable();
+          fetterList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          fetterListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public Builder addAllFetterList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.FetterDataOuterClass.FetterData> values) {
+        if (fetterListBuilder_ == null) {
+          ensureFetterListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, fetterList_);
+          onChanged();
+        } else {
+          fetterListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public Builder clearFetterList() {
+        if (fetterListBuilder_ == null) {
+          fetterList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000020);
+          onChanged();
+        } else {
+          fetterListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public Builder removeFetterList(int index) {
+        if (fetterListBuilder_ == null) {
+          ensureFetterListIsMutable();
+          fetterList_.remove(index);
+          onChanged();
+        } else {
+          fetterListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder getFetterListBuilder(
+          int index) {
+        return internalGetFetterListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder getFetterListOrBuilder(
+          int index) {
+        if (fetterListBuilder_ == null) {
+          return fetterList_.get(index);  } else {
+          return fetterListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder> 
+           getFetterListOrBuilderList() {
+        if (fetterListBuilder_ != null) {
+          return fetterListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(fetterList_);
+        }
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder addFetterListBuilder() {
+        return internalGetFetterListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder addFetterListBuilder(
+          int index) {
+        return internalGetFetterListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .FetterData fetter_list = 6;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder> 
+           getFetterListBuilderList() {
+        return internalGetFetterListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.FetterDataOuterClass.FetterData, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder, emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder> 
+          internalGetFetterListFieldBuilder() {
+        if (fetterListBuilder_ == null) {
+          fetterListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.FetterDataOuterClass.FetterData, emu.grasscutter.net.proto.FetterDataOuterClass.FetterData.Builder, emu.grasscutter.net.proto.FetterDataOuterClass.FetterDataOrBuilder>(
+                  fetterList_,
+                  ((bitField0_ & 0x00000020) != 0),
+                  getParentForChildren(),
+                  isClean());
+          fetterList_ = null;
+        }
+        return fetterListBuilder_;
       }
 
       // @@protoc_insertion_point(builder_scope:AvatarFetterInfo)
@@ -1505,11 +1505,11 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026AvatarFetterInfo.proto\032\020FetterData.pro" +
-      "to\"\255\001\n\020AvatarFetterInfo\022\"\n\032rewarded_fett" +
-      "er_level_list\030\005 \003(\r\022 \n\013fetter_list\030\006 \003(\013" +
-      "2\013.FetterData\022\024\n\014open_id_list\030\003 \003(\r\022\026\n\016f" +
-      "inish_id_list\030\004 \003(\r\022\021\n\texp_level\030\002 \001(\r\022\022" +
-      "\n\nexp_number\030\001 \001(\rB\033\n\031emu.grasscutter.ne" +
+      "to\"\255\001\n\020AvatarFetterInfo\022\022\n\nexp_number\030\001 " +
+      "\001(\r\022\021\n\texp_level\030\002 \001(\r\022\024\n\014open_id_list\030\003" +
+      " \003(\r\022\026\n\016finish_id_list\030\004 \003(\r\022\"\n\032rewarded" +
+      "_fetter_level_list\030\005 \003(\r\022 \n\013fetter_list\030" +
+      "\006 \003(\0132\013.FetterDataB\033\n\031emu.grasscutter.ne" +
       "t.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1522,7 +1522,7 @@ public final class AvatarFetterInfoOuterClass extends com.google.protobuf.Genera
     internal_static_AvatarFetterInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarFetterInfo_descriptor,
-        new java.lang.String[] { "RewardedFetterLevelList", "FetterList", "OpenIdList", "FinishIdList", "ExpLevel", "ExpNumber", });
+        new java.lang.String[] { "ExpNumber", "ExpLevel", "OpenIdList", "FinishIdList", "RewardedFetterLevelList", "FetterList", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.FetterDataOuterClass.getDescriptor();
   }

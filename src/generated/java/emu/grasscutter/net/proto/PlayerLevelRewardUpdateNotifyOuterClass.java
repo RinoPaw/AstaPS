@@ -48,6 +48,10 @@ public final class PlayerLevelRewardUpdateNotifyOuterClass extends com.google.pr
     int getLevelList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 20819
+   * </pre>
+   *
    * Protobuf type {@code PlayerLevelRewardUpdateNotify}
    */
   public static final class PlayerLevelRewardUpdateNotify extends
@@ -299,6 +303,10 @@ public final class PlayerLevelRewardUpdateNotifyOuterClass extends com.google.pr
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 20819
+     * </pre>
+     *
      * Protobuf type {@code PlayerLevelRewardUpdateNotify}
      */
     public static final class Builder extends

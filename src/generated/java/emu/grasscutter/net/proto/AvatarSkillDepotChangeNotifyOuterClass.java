@@ -31,28 +31,11 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-     * @return A list containing the unlockedSkillDepotIdList.
-     */
-    java.util.List<java.lang.Integer> getUnlockedSkillDepotIdListList();
-    /**
-     * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-     * @return The count of unlockedSkillDepotIdList.
-     */
-    int getUnlockedSkillDepotIdListCount();
-    /**
-     * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The unlockedSkillDepotIdList at the given index.
-     */
-    int getUnlockedSkillDepotIdList(int index);
-
-    /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
      */
     int getSkillLevelMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
      */
     boolean containsSkillLevelMap(
         int key);
@@ -63,62 +46,34 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSkillLevelMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getSkillLevelMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
      */
     int getSkillLevelMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
      */
     int getSkillLevelMapOrThrow(
         int key);
 
     /**
-     * <code>repeated uint32 talent_id_list = 13;</code>
-     * @return A list containing the talentIdList.
+     * <code>uint32 entity_id = 3;</code>
+     * @return The entityId.
      */
-    java.util.List<java.lang.Integer> getTalentIdListList();
-    /**
-     * <code>repeated uint32 talent_id_list = 13;</code>
-     * @return The count of talentIdList.
-     */
-    int getTalentIdListCount();
-    /**
-     * <code>repeated uint32 talent_id_list = 13;</code>
-     * @param index The index of the element to return.
-     * @return The talentIdList at the given index.
-     */
-    int getTalentIdList(int index);
+    int getEntityId();
 
     /**
-     * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-     * @return A list containing the specialProudSkillList.
-     */
-    java.util.List<java.lang.Integer> getSpecialProudSkillListList();
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-     * @return The count of specialProudSkillList.
-     */
-    int getSpecialProudSkillListCount();
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-     * @param index The index of the element to return.
-     * @return The specialProudSkillList at the given index.
-     */
-    int getSpecialProudSkillList(int index);
-
-    /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
      */
     int getProudSkillExtraLevelMapCount();
     /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
      */
     boolean containsProudSkillExtraLevelMap(
         int key);
@@ -129,64 +84,113 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getProudSkillExtraLevelMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
      */
     java.util.Map<java.lang.Integer, java.lang.Integer>
     getProudSkillExtraLevelMapMap();
     /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
      */
     int getProudSkillExtraLevelMapOrDefault(
         int key,
         int defaultValue);
     /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
      */
     int getProudSkillExtraLevelMapOrThrow(
         int key);
 
     /**
-     * <code>repeated uint32 proud_skill_list = 3;</code>
-     * @return A list containing the proudSkillList.
-     */
-    java.util.List<java.lang.Integer> getProudSkillListList();
-    /**
-     * <code>repeated uint32 proud_skill_list = 3;</code>
-     * @return The count of proudSkillList.
-     */
-    int getProudSkillListCount();
-    /**
-     * <code>repeated uint32 proud_skill_list = 3;</code>
-     * @param index The index of the element to return.
-     * @return The proudSkillList at the given index.
-     */
-    int getProudSkillList(int index);
-
-    /**
-     * <code>uint32 core_proud_skill_level = 12;</code>
-     * @return The coreProudSkillLevel.
-     */
-    int getCoreProudSkillLevel();
-
-    /**
-     * <code>uint32 entity_id = 10;</code>
-     * @return The entityId.
-     */
-    int getEntityId();
-
-    /**
-     * <code>uint32 skill_depot_id = 7;</code>
+     * <code>uint32 skill_depot_id = 6;</code>
      * @return The skillDepotId.
      */
     int getSkillDepotId();
 
     /**
-     * <code>uint64 avatar_guid = 14;</code>
+     * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+     * @return A list containing the specialProudSkillList.
+     */
+    java.util.List<java.lang.Integer> getSpecialProudSkillListList();
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+     * @return The count of specialProudSkillList.
+     */
+    int getSpecialProudSkillListCount();
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The specialProudSkillList at the given index.
+     */
+    int getSpecialProudSkillList(int index);
+
+    /**
+     * <code>uint32 core_proud_skill_level = 10;</code>
+     * @return The coreProudSkillLevel.
+     */
+    int getCoreProudSkillLevel();
+
+    /**
+     * <code>repeated uint32 talent_id_list = 11;</code>
+     * @return A list containing the talentIdList.
+     */
+    java.util.List<java.lang.Integer> getTalentIdListList();
+    /**
+     * <code>repeated uint32 talent_id_list = 11;</code>
+     * @return The count of talentIdList.
+     */
+    int getTalentIdListCount();
+    /**
+     * <code>repeated uint32 talent_id_list = 11;</code>
+     * @param index The index of the element to return.
+     * @return The talentIdList at the given index.
+     */
+    int getTalentIdList(int index);
+
+    /**
+     * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+     * @return A list containing the unlockedSkillDepotIdList.
+     */
+    java.util.List<java.lang.Integer> getUnlockedSkillDepotIdListList();
+    /**
+     * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+     * @return The count of unlockedSkillDepotIdList.
+     */
+    int getUnlockedSkillDepotIdListCount();
+    /**
+     * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+     * @param index The index of the element to return.
+     * @return The unlockedSkillDepotIdList at the given index.
+     */
+    int getUnlockedSkillDepotIdList(int index);
+
+    /**
+     * <code>uint64 avatar_guid = 13;</code>
      * @return The avatarGuid.
      */
     long getAvatarGuid();
+
+    /**
+     * <code>repeated uint32 proud_skill_list = 15;</code>
+     * @return A list containing the proudSkillList.
+     */
+    java.util.List<java.lang.Integer> getProudSkillListList();
+    /**
+     * <code>repeated uint32 proud_skill_list = 15;</code>
+     * @return The count of proudSkillList.
+     */
+    int getProudSkillListCount();
+    /**
+     * <code>repeated uint32 proud_skill_list = 15;</code>
+     * @param index The index of the element to return.
+     * @return The proudSkillList at the given index.
+     */
+    int getProudSkillList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 21759
+   * </pre>
+   *
    * Protobuf type {@code AvatarSkillDepotChangeNotify}
    */
   public static final class AvatarSkillDepotChangeNotify extends
@@ -208,9 +212,9 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       super(builder);
     }
     private AvatarSkillDepotChangeNotify() {
-      UnlockedSkillDepotIdList_ = emptyIntList();
-      talentIdList_ = emptyIntList();
       SpecialProudSkillList_ = emptyIntList();
+      talentIdList_ = emptyIntList();
+      UnlockedSkillDepotIdList_ = emptyIntList();
       proudSkillList_ = emptyIntList();
     }
 
@@ -229,9 +233,9 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 2:
+        case 1:
           return internalGetSkillLevelMap();
-        case 5:
+        case 4:
           return internalGetProudSkillExtraLevelMap();
         default:
           throw new RuntimeException(
@@ -246,37 +250,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
               emu.grasscutter.net.proto.AvatarSkillDepotChangeNotifyOuterClass.AvatarSkillDepotChangeNotify.class, emu.grasscutter.net.proto.AvatarSkillDepotChangeNotifyOuterClass.AvatarSkillDepotChangeNotify.Builder.class);
     }
 
-    public static final int _UNLOCKED_SKILL_DEPOT_ID_LIST_FIELD_NUMBER = 4;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList UnlockedSkillDepotIdList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-     * @return A list containing the unlockedSkillDepotIdList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getUnlockedSkillDepotIdListList() {
-      return UnlockedSkillDepotIdList_;
-    }
-    /**
-     * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-     * @return The count of unlockedSkillDepotIdList.
-     */
-    public int getUnlockedSkillDepotIdListCount() {
-      return UnlockedSkillDepotIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-     * @param index The index of the element to return.
-     * @return The unlockedSkillDepotIdList at the given index.
-     */
-    public int getUnlockedSkillDepotIdList(int index) {
-      return UnlockedSkillDepotIdList_.getInt(index);
-    }
-    private int UnlockedSkillDepotIdListMemoizedSerializedSize = -1;
-
-    public static final int SKILL_LEVEL_MAP_FIELD_NUMBER = 2;
+    public static final int SKILL_LEVEL_MAP_FIELD_NUMBER = 1;
     private static final class SkillLevelMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -303,7 +277,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return internalGetSkillLevelMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
      */
     @java.lang.Override
     public boolean containsSkillLevelMap(
@@ -320,14 +294,14 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return getSkillLevelMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMapMap() {
       return internalGetSkillLevelMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
      */
     @java.lang.Override
     public int getSkillLevelMapOrDefault(
@@ -339,7 +313,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+     * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
      */
     @java.lang.Override
     public int getSkillLevelMapOrThrow(
@@ -353,67 +327,18 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return map.get(key);
     }
 
-    public static final int TALENT_ID_LIST_FIELD_NUMBER = 13;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList talentIdList_ =
-        emptyIntList();
+    public static final int ENTITY_ID_FIELD_NUMBER = 3;
+    private int entityId_ = 0;
     /**
-     * <code>repeated uint32 talent_id_list = 13;</code>
-     * @return A list containing the talentIdList.
+     * <code>uint32 entity_id = 3;</code>
+     * @return The entityId.
      */
     @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getTalentIdListList() {
-      return talentIdList_;
+    public int getEntityId() {
+      return entityId_;
     }
-    /**
-     * <code>repeated uint32 talent_id_list = 13;</code>
-     * @return The count of talentIdList.
-     */
-    public int getTalentIdListCount() {
-      return talentIdList_.size();
-    }
-    /**
-     * <code>repeated uint32 talent_id_list = 13;</code>
-     * @param index The index of the element to return.
-     * @return The talentIdList at the given index.
-     */
-    public int getTalentIdList(int index) {
-      return talentIdList_.getInt(index);
-    }
-    private int talentIdListMemoizedSerializedSize = -1;
 
-    public static final int _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER = 15;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList SpecialProudSkillList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-     * @return A list containing the specialProudSkillList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getSpecialProudSkillListList() {
-      return SpecialProudSkillList_;
-    }
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-     * @return The count of specialProudSkillList.
-     */
-    public int getSpecialProudSkillListCount() {
-      return SpecialProudSkillList_.size();
-    }
-    /**
-     * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-     * @param index The index of the element to return.
-     * @return The specialProudSkillList at the given index.
-     */
-    public int getSpecialProudSkillList(int index) {
-      return SpecialProudSkillList_.getInt(index);
-    }
-    private int SpecialProudSkillListMemoizedSerializedSize = -1;
-
-    public static final int PROUD_SKILL_EXTRA_LEVEL_MAP_FIELD_NUMBER = 5;
+    public static final int PROUD_SKILL_EXTRA_LEVEL_MAP_FIELD_NUMBER = 4;
     private static final class ProudSkillExtraLevelMapDefaultEntryHolder {
       static final com.google.protobuf.MapEntry<
           java.lang.Integer, java.lang.Integer> defaultEntry =
@@ -440,7 +365,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return internalGetProudSkillExtraLevelMap().getMap().size();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
      */
     @java.lang.Override
     public boolean containsProudSkillExtraLevelMap(
@@ -457,14 +382,14 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return getProudSkillExtraLevelMapMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
      */
     @java.lang.Override
     public java.util.Map<java.lang.Integer, java.lang.Integer> getProudSkillExtraLevelMapMap() {
       return internalGetProudSkillExtraLevelMap().getMap();
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
      */
     @java.lang.Override
     public int getProudSkillExtraLevelMapOrDefault(
@@ -476,7 +401,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return map.containsKey(key) ? map.get(key) : defaultValue;
     }
     /**
-     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+     * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
      */
     @java.lang.Override
     public int getProudSkillExtraLevelMapOrThrow(
@@ -490,12 +415,135 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return map.get(key);
     }
 
-    public static final int PROUD_SKILL_LIST_FIELD_NUMBER = 3;
+    public static final int SKILL_DEPOT_ID_FIELD_NUMBER = 6;
+    private int skillDepotId_ = 0;
+    /**
+     * <code>uint32 skill_depot_id = 6;</code>
+     * @return The skillDepotId.
+     */
+    @java.lang.Override
+    public int getSkillDepotId() {
+      return skillDepotId_;
+    }
+
+    public static final int _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList SpecialProudSkillList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+     * @return A list containing the specialProudSkillList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getSpecialProudSkillListList() {
+      return SpecialProudSkillList_;
+    }
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+     * @return The count of specialProudSkillList.
+     */
+    public int getSpecialProudSkillListCount() {
+      return SpecialProudSkillList_.size();
+    }
+    /**
+     * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+     * @param index The index of the element to return.
+     * @return The specialProudSkillList at the given index.
+     */
+    public int getSpecialProudSkillList(int index) {
+      return SpecialProudSkillList_.getInt(index);
+    }
+    private int SpecialProudSkillListMemoizedSerializedSize = -1;
+
+    public static final int CORE_PROUD_SKILL_LEVEL_FIELD_NUMBER = 10;
+    private int coreProudSkillLevel_ = 0;
+    /**
+     * <code>uint32 core_proud_skill_level = 10;</code>
+     * @return The coreProudSkillLevel.
+     */
+    @java.lang.Override
+    public int getCoreProudSkillLevel() {
+      return coreProudSkillLevel_;
+    }
+
+    public static final int TALENT_ID_LIST_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList talentIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 talent_id_list = 11;</code>
+     * @return A list containing the talentIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getTalentIdListList() {
+      return talentIdList_;
+    }
+    /**
+     * <code>repeated uint32 talent_id_list = 11;</code>
+     * @return The count of talentIdList.
+     */
+    public int getTalentIdListCount() {
+      return talentIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 talent_id_list = 11;</code>
+     * @param index The index of the element to return.
+     * @return The talentIdList at the given index.
+     */
+    public int getTalentIdList(int index) {
+      return talentIdList_.getInt(index);
+    }
+    private int talentIdListMemoizedSerializedSize = -1;
+
+    public static final int _UNLOCKED_SKILL_DEPOT_ID_LIST_FIELD_NUMBER = 12;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList UnlockedSkillDepotIdList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+     * @return A list containing the unlockedSkillDepotIdList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getUnlockedSkillDepotIdListList() {
+      return UnlockedSkillDepotIdList_;
+    }
+    /**
+     * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+     * @return The count of unlockedSkillDepotIdList.
+     */
+    public int getUnlockedSkillDepotIdListCount() {
+      return UnlockedSkillDepotIdList_.size();
+    }
+    /**
+     * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+     * @param index The index of the element to return.
+     * @return The unlockedSkillDepotIdList at the given index.
+     */
+    public int getUnlockedSkillDepotIdList(int index) {
+      return UnlockedSkillDepotIdList_.getInt(index);
+    }
+    private int UnlockedSkillDepotIdListMemoizedSerializedSize = -1;
+
+    public static final int AVATAR_GUID_FIELD_NUMBER = 13;
+    private long avatarGuid_ = 0L;
+    /**
+     * <code>uint64 avatar_guid = 13;</code>
+     * @return The avatarGuid.
+     */
+    @java.lang.Override
+    public long getAvatarGuid() {
+      return avatarGuid_;
+    }
+
+    public static final int PROUD_SKILL_LIST_FIELD_NUMBER = 15;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList proudSkillList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 proud_skill_list = 3;</code>
+     * <code>repeated uint32 proud_skill_list = 15;</code>
      * @return A list containing the proudSkillList.
      */
     @java.lang.Override
@@ -504,14 +552,14 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return proudSkillList_;
     }
     /**
-     * <code>repeated uint32 proud_skill_list = 3;</code>
+     * <code>repeated uint32 proud_skill_list = 15;</code>
      * @return The count of proudSkillList.
      */
     public int getProudSkillListCount() {
       return proudSkillList_.size();
     }
     /**
-     * <code>repeated uint32 proud_skill_list = 3;</code>
+     * <code>repeated uint32 proud_skill_list = 15;</code>
      * @param index The index of the element to return.
      * @return The proudSkillList at the given index.
      */
@@ -519,50 +567,6 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return proudSkillList_.getInt(index);
     }
     private int proudSkillListMemoizedSerializedSize = -1;
-
-    public static final int CORE_PROUD_SKILL_LEVEL_FIELD_NUMBER = 12;
-    private int coreProudSkillLevel_ = 0;
-    /**
-     * <code>uint32 core_proud_skill_level = 12;</code>
-     * @return The coreProudSkillLevel.
-     */
-    @java.lang.Override
-    public int getCoreProudSkillLevel() {
-      return coreProudSkillLevel_;
-    }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 10;
-    private int entityId_ = 0;
-    /**
-     * <code>uint32 entity_id = 10;</code>
-     * @return The entityId.
-     */
-    @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
-    }
-
-    public static final int SKILL_DEPOT_ID_FIELD_NUMBER = 7;
-    private int skillDepotId_ = 0;
-    /**
-     * <code>uint32 skill_depot_id = 7;</code>
-     * @return The skillDepotId.
-     */
-    @java.lang.Override
-    public int getSkillDepotId() {
-      return skillDepotId_;
-    }
-
-    public static final int AVATAR_GUID_FIELD_NUMBER = 14;
-    private long avatarGuid_ = 0L;
-    /**
-     * <code>uint64 avatar_guid = 14;</code>
-     * @return The avatarGuid.
-     */
-    @java.lang.Override
-    public long getAvatarGuid() {
-      return avatarGuid_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -584,52 +588,52 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
           output,
           internalGetSkillLevelMap(),
           SkillLevelMapDefaultEntryHolder.defaultEntry,
-          2);
-      if (getProudSkillListList().size() > 0) {
-        output.writeUInt32NoTag(26);
-        output.writeUInt32NoTag(proudSkillListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < proudSkillList_.size(); i++) {
-        output.writeUInt32NoTag(proudSkillList_.getInt(i));
-      }
-      if (getUnlockedSkillDepotIdListList().size() > 0) {
-        output.writeUInt32NoTag(34);
-        output.writeUInt32NoTag(UnlockedSkillDepotIdListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < UnlockedSkillDepotIdList_.size(); i++) {
-        output.writeUInt32NoTag(UnlockedSkillDepotIdList_.getInt(i));
+          1);
+      if (entityId_ != 0) {
+        output.writeUInt32(3, entityId_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetProudSkillExtraLevelMap(),
           ProudSkillExtraLevelMapDefaultEntryHolder.defaultEntry,
-          5);
+          4);
       if (skillDepotId_ != 0) {
-        output.writeUInt32(7, skillDepotId_);
+        output.writeUInt32(6, skillDepotId_);
       }
-      if (entityId_ != 0) {
-        output.writeUInt32(10, entityId_);
+      if (getSpecialProudSkillListList().size() > 0) {
+        output.writeUInt32NoTag(58);
+        output.writeUInt32NoTag(SpecialProudSkillListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < SpecialProudSkillList_.size(); i++) {
+        output.writeUInt32NoTag(SpecialProudSkillList_.getInt(i));
       }
       if (coreProudSkillLevel_ != 0) {
-        output.writeUInt32(12, coreProudSkillLevel_);
+        output.writeUInt32(10, coreProudSkillLevel_);
       }
       if (getTalentIdListList().size() > 0) {
-        output.writeUInt32NoTag(106);
+        output.writeUInt32NoTag(90);
         output.writeUInt32NoTag(talentIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < talentIdList_.size(); i++) {
         output.writeUInt32NoTag(talentIdList_.getInt(i));
       }
+      if (getUnlockedSkillDepotIdListList().size() > 0) {
+        output.writeUInt32NoTag(98);
+        output.writeUInt32NoTag(UnlockedSkillDepotIdListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < UnlockedSkillDepotIdList_.size(); i++) {
+        output.writeUInt32NoTag(UnlockedSkillDepotIdList_.getInt(i));
+      }
       if (avatarGuid_ != 0L) {
-        output.writeUInt64(14, avatarGuid_);
+        output.writeUInt64(13, avatarGuid_);
       }
-      if (getSpecialProudSkillListList().size() > 0) {
+      if (getProudSkillListList().size() > 0) {
         output.writeUInt32NoTag(122);
-        output.writeUInt32NoTag(SpecialProudSkillListMemoizedSerializedSize);
+        output.writeUInt32NoTag(proudSkillListMemoizedSerializedSize);
       }
-      for (int i = 0; i < SpecialProudSkillList_.size(); i++) {
-        output.writeUInt32NoTag(SpecialProudSkillList_.getInt(i));
+      for (int i = 0; i < proudSkillList_.size(); i++) {
+        output.writeUInt32NoTag(proudSkillList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -643,35 +647,11 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(2, skillLevelMap__);
+            .computeMessageSize(1, skillLevelMap__);
       }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < proudSkillList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(proudSkillList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getProudSkillListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        proudSkillListMemoizedSerializedSize = dataSize;
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < UnlockedSkillDepotIdList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(UnlockedSkillDepotIdList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getUnlockedSkillDepotIdListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        UnlockedSkillDepotIdListMemoizedSerializedSize = dataSize;
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, entityId_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetProudSkillExtraLevelMap().getMap().entrySet()) {
@@ -681,19 +661,29 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(5, proudSkillExtraLevelMap__);
+            .computeMessageSize(4, proudSkillExtraLevelMap__);
       }
       if (skillDepotId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, skillDepotId_);
+          .computeUInt32Size(6, skillDepotId_);
       }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, entityId_);
+      {
+        int dataSize = 0;
+        for (int i = 0; i < SpecialProudSkillList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(SpecialProudSkillList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getSpecialProudSkillListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        SpecialProudSkillListMemoizedSerializedSize = dataSize;
       }
       if (coreProudSkillLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, coreProudSkillLevel_);
+          .computeUInt32Size(10, coreProudSkillLevel_);
       }
       {
         int dataSize = 0;
@@ -709,23 +699,37 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         }
         talentIdListMemoizedSerializedSize = dataSize;
       }
-      if (avatarGuid_ != 0L) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(14, avatarGuid_);
-      }
       {
         int dataSize = 0;
-        for (int i = 0; i < SpecialProudSkillList_.size(); i++) {
+        for (int i = 0; i < UnlockedSkillDepotIdList_.size(); i++) {
           dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(SpecialProudSkillList_.getInt(i));
+            .computeUInt32SizeNoTag(UnlockedSkillDepotIdList_.getInt(i));
         }
         size += dataSize;
-        if (!getSpecialProudSkillListList().isEmpty()) {
+        if (!getUnlockedSkillDepotIdListList().isEmpty()) {
           size += 1;
           size += com.google.protobuf.CodedOutputStream
               .computeInt32SizeNoTag(dataSize);
         }
-        SpecialProudSkillListMemoizedSerializedSize = dataSize;
+        UnlockedSkillDepotIdListMemoizedSerializedSize = dataSize;
+      }
+      if (avatarGuid_ != 0L) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt64Size(13, avatarGuid_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < proudSkillList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(proudSkillList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getProudSkillListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        proudSkillListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -751,26 +755,26 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       }
       emu.grasscutter.net.proto.AvatarSkillDepotChangeNotifyOuterClass.AvatarSkillDepotChangeNotify other = (emu.grasscutter.net.proto.AvatarSkillDepotChangeNotifyOuterClass.AvatarSkillDepotChangeNotify) obj;
 
-      if (!getUnlockedSkillDepotIdListList()
-          .equals(other.getUnlockedSkillDepotIdListList())) return false;
       if (!internalGetSkillLevelMap().equals(
           other.internalGetSkillLevelMap())) return false;
-      if (!getTalentIdListList()
-          .equals(other.getTalentIdListList())) return false;
-      if (!getSpecialProudSkillListList()
-          .equals(other.getSpecialProudSkillListList())) return false;
-      if (!internalGetProudSkillExtraLevelMap().equals(
-          other.internalGetProudSkillExtraLevelMap())) return false;
-      if (!getProudSkillListList()
-          .equals(other.getProudSkillListList())) return false;
-      if (getCoreProudSkillLevel()
-          != other.getCoreProudSkillLevel()) return false;
       if (getEntityId()
           != other.getEntityId()) return false;
+      if (!internalGetProudSkillExtraLevelMap().equals(
+          other.internalGetProudSkillExtraLevelMap())) return false;
       if (getSkillDepotId()
           != other.getSkillDepotId()) return false;
+      if (!getSpecialProudSkillListList()
+          .equals(other.getSpecialProudSkillListList())) return false;
+      if (getCoreProudSkillLevel()
+          != other.getCoreProudSkillLevel()) return false;
+      if (!getTalentIdListList()
+          .equals(other.getTalentIdListList())) return false;
+      if (!getUnlockedSkillDepotIdListList()
+          .equals(other.getUnlockedSkillDepotIdListList())) return false;
       if (getAvatarGuid()
           != other.getAvatarGuid()) return false;
+      if (!getProudSkillListList()
+          .equals(other.getProudSkillListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -782,39 +786,39 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getUnlockedSkillDepotIdListCount() > 0) {
-        hash = (37 * hash) + _UNLOCKED_SKILL_DEPOT_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getUnlockedSkillDepotIdListList().hashCode();
-      }
       if (!internalGetSkillLevelMap().getMap().isEmpty()) {
         hash = (37 * hash) + SKILL_LEVEL_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetSkillLevelMap().hashCode();
       }
-      if (getTalentIdListCount() > 0) {
-        hash = (37 * hash) + TALENT_ID_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getTalentIdListList().hashCode();
-      }
-      if (getSpecialProudSkillListCount() > 0) {
-        hash = (37 * hash) + _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getSpecialProudSkillListList().hashCode();
-      }
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
       if (!internalGetProudSkillExtraLevelMap().getMap().isEmpty()) {
         hash = (37 * hash) + PROUD_SKILL_EXTRA_LEVEL_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetProudSkillExtraLevelMap().hashCode();
       }
+      hash = (37 * hash) + SKILL_DEPOT_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSkillDepotId();
+      if (getSpecialProudSkillListCount() > 0) {
+        hash = (37 * hash) + _SPECIAL_PROUD_SKILL_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getSpecialProudSkillListList().hashCode();
+      }
+      hash = (37 * hash) + CORE_PROUD_SKILL_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getCoreProudSkillLevel();
+      if (getTalentIdListCount() > 0) {
+        hash = (37 * hash) + TALENT_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getTalentIdListList().hashCode();
+      }
+      if (getUnlockedSkillDepotIdListCount() > 0) {
+        hash = (37 * hash) + _UNLOCKED_SKILL_DEPOT_ID_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getUnlockedSkillDepotIdListList().hashCode();
+      }
+      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
+          getAvatarGuid());
       if (getProudSkillListCount() > 0) {
         hash = (37 * hash) + PROUD_SKILL_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getProudSkillListList().hashCode();
       }
-      hash = (37 * hash) + CORE_PROUD_SKILL_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getCoreProudSkillLevel();
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + SKILL_DEPOT_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSkillDepotId();
-      hash = (37 * hash) + AVATAR_GUID_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
-          getAvatarGuid());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -913,6 +917,10 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21759
+     * </pre>
+     *
      * Protobuf type {@code AvatarSkillDepotChangeNotify}
      */
     public static final class Builder extends
@@ -928,9 +936,9 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 2:
+          case 1:
             return internalGetSkillLevelMap();
-          case 5:
+          case 4:
             return internalGetProudSkillExtraLevelMap();
           default:
             throw new RuntimeException(
@@ -941,9 +949,9 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 2:
+          case 1:
             return internalGetMutableSkillLevelMap();
-          case 5:
+          case 4:
             return internalGetMutableProudSkillExtraLevelMap();
           default:
             throw new RuntimeException(
@@ -972,16 +980,16 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        UnlockedSkillDepotIdList_ = emptyIntList();
         internalGetMutableSkillLevelMap().clear();
-        talentIdList_ = emptyIntList();
-        SpecialProudSkillList_ = emptyIntList();
-        internalGetMutableProudSkillExtraLevelMap().clear();
-        proudSkillList_ = emptyIntList();
-        coreProudSkillLevel_ = 0;
         entityId_ = 0;
+        internalGetMutableProudSkillExtraLevelMap().clear();
         skillDepotId_ = 0;
+        SpecialProudSkillList_ = emptyIntList();
+        coreProudSkillLevel_ = 0;
+        talentIdList_ = emptyIntList();
+        UnlockedSkillDepotIdList_ = emptyIntList();
         avatarGuid_ = 0L;
+        proudSkillList_ = emptyIntList();
         return this;
       }
 
@@ -1016,40 +1024,40 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       private void buildPartial0(emu.grasscutter.net.proto.AvatarSkillDepotChangeNotifyOuterClass.AvatarSkillDepotChangeNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          UnlockedSkillDepotIdList_.makeImmutable();
-          result.UnlockedSkillDepotIdList_ = UnlockedSkillDepotIdList_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.skillLevelMap_ = internalGetSkillLevelMap();
           result.skillLevelMap_.makeImmutable();
         }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.entityId_ = entityId_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          talentIdList_.makeImmutable();
-          result.talentIdList_ = talentIdList_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          SpecialProudSkillList_.makeImmutable();
-          result.SpecialProudSkillList_ = SpecialProudSkillList_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.proudSkillExtraLevelMap_ = internalGetProudSkillExtraLevelMap();
           result.proudSkillExtraLevelMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          proudSkillList_.makeImmutable();
-          result.proudSkillList_ = proudSkillList_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.coreProudSkillLevel_ = coreProudSkillLevel_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.entityId_ = entityId_;
-        }
-        if (((from_bitField0_ & 0x00000100) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.skillDepotId_ = skillDepotId_;
         }
-        if (((from_bitField0_ & 0x00000200) != 0)) {
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          SpecialProudSkillList_.makeImmutable();
+          result.SpecialProudSkillList_ = SpecialProudSkillList_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.coreProudSkillLevel_ = coreProudSkillLevel_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          talentIdList_.makeImmutable();
+          result.talentIdList_ = talentIdList_;
+        }
+        if (((from_bitField0_ & 0x00000080) != 0)) {
+          UnlockedSkillDepotIdList_.makeImmutable();
+          result.UnlockedSkillDepotIdList_ = UnlockedSkillDepotIdList_;
+        }
+        if (((from_bitField0_ & 0x00000100) != 0)) {
           result.avatarGuid_ = avatarGuid_;
+        }
+        if (((from_bitField0_ & 0x00000200) != 0)) {
+          proudSkillList_.makeImmutable();
+          result.proudSkillList_ = proudSkillList_;
         }
       }
 
@@ -1065,67 +1073,67 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarSkillDepotChangeNotifyOuterClass.AvatarSkillDepotChangeNotify other) {
         if (other == emu.grasscutter.net.proto.AvatarSkillDepotChangeNotifyOuterClass.AvatarSkillDepotChangeNotify.getDefaultInstance()) return this;
-        if (!other.UnlockedSkillDepotIdList_.isEmpty()) {
-          if (UnlockedSkillDepotIdList_.isEmpty()) {
-            UnlockedSkillDepotIdList_ = other.UnlockedSkillDepotIdList_;
-            UnlockedSkillDepotIdList_.makeImmutable();
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureUnlockedSkillDepotIdListIsMutable();
-            UnlockedSkillDepotIdList_.addAll(other.UnlockedSkillDepotIdList_);
-          }
-          onChanged();
-        }
         internalGetMutableSkillLevelMap().mergeFrom(
             other.internalGetSkillLevelMap());
-        bitField0_ |= 0x00000002;
-        if (!other.talentIdList_.isEmpty()) {
-          if (talentIdList_.isEmpty()) {
-            talentIdList_ = other.talentIdList_;
-            talentIdList_.makeImmutable();
-            bitField0_ |= 0x00000004;
-          } else {
-            ensureTalentIdListIsMutable();
-            talentIdList_.addAll(other.talentIdList_);
-          }
-          onChanged();
+        bitField0_ |= 0x00000001;
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
+        internalGetMutableProudSkillExtraLevelMap().mergeFrom(
+            other.internalGetProudSkillExtraLevelMap());
+        bitField0_ |= 0x00000004;
+        if (other.getSkillDepotId() != 0) {
+          setSkillDepotId(other.getSkillDepotId());
         }
         if (!other.SpecialProudSkillList_.isEmpty()) {
           if (SpecialProudSkillList_.isEmpty()) {
             SpecialProudSkillList_ = other.SpecialProudSkillList_;
             SpecialProudSkillList_.makeImmutable();
-            bitField0_ |= 0x00000008;
+            bitField0_ |= 0x00000010;
           } else {
             ensureSpecialProudSkillListIsMutable();
             SpecialProudSkillList_.addAll(other.SpecialProudSkillList_);
           }
           onChanged();
         }
-        internalGetMutableProudSkillExtraLevelMap().mergeFrom(
-            other.internalGetProudSkillExtraLevelMap());
-        bitField0_ |= 0x00000010;
+        if (other.getCoreProudSkillLevel() != 0) {
+          setCoreProudSkillLevel(other.getCoreProudSkillLevel());
+        }
+        if (!other.talentIdList_.isEmpty()) {
+          if (talentIdList_.isEmpty()) {
+            talentIdList_ = other.talentIdList_;
+            talentIdList_.makeImmutable();
+            bitField0_ |= 0x00000040;
+          } else {
+            ensureTalentIdListIsMutable();
+            talentIdList_.addAll(other.talentIdList_);
+          }
+          onChanged();
+        }
+        if (!other.UnlockedSkillDepotIdList_.isEmpty()) {
+          if (UnlockedSkillDepotIdList_.isEmpty()) {
+            UnlockedSkillDepotIdList_ = other.UnlockedSkillDepotIdList_;
+            UnlockedSkillDepotIdList_.makeImmutable();
+            bitField0_ |= 0x00000080;
+          } else {
+            ensureUnlockedSkillDepotIdListIsMutable();
+            UnlockedSkillDepotIdList_.addAll(other.UnlockedSkillDepotIdList_);
+          }
+          onChanged();
+        }
+        if (other.getAvatarGuid() != 0L) {
+          setAvatarGuid(other.getAvatarGuid());
+        }
         if (!other.proudSkillList_.isEmpty()) {
           if (proudSkillList_.isEmpty()) {
             proudSkillList_ = other.proudSkillList_;
             proudSkillList_.makeImmutable();
-            bitField0_ |= 0x00000020;
+            bitField0_ |= 0x00000200;
           } else {
             ensureProudSkillListIsMutable();
             proudSkillList_.addAll(other.proudSkillList_);
           }
           onChanged();
-        }
-        if (other.getCoreProudSkillLevel() != 0) {
-          setCoreProudSkillLevel(other.getCoreProudSkillLevel());
-        }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
-        }
-        if (other.getSkillDepotId() != 0) {
-          setSkillDepotId(other.getSkillDepotId());
-        }
-        if (other.getAvatarGuid() != 0L) {
-          setAvatarGuid(other.getAvatarGuid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -1151,78 +1159,62 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
               case 0:
                 done = true;
                 break;
-              case 18: {
+              case 10: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 skillLevelMap__ = input.readMessage(
                     SkillLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableSkillLevelMap().getMutableMap().put(
                     skillLevelMap__.getKey(), skillLevelMap__.getValue());
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 10
+              case 24: {
+                entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 18
-              case 24: {
-                int v = input.readUInt32();
-                ensureProudSkillListIsMutable();
-                proudSkillList_.addInt(v);
-                break;
               } // case 24
-              case 26: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureProudSkillListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  proudSkillList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 26
-              case 32: {
-                int v = input.readUInt32();
-                ensureUnlockedSkillDepotIdListIsMutable();
-                UnlockedSkillDepotIdList_.addInt(v);
-                break;
-              } // case 32
               case 34: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureUnlockedSkillDepotIdListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  UnlockedSkillDepotIdList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 34
-              case 42: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 proudSkillExtraLevelMap__ = input.readMessage(
                     ProudSkillExtraLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutableProudSkillExtraLevelMap().getMutableMap().put(
                     proudSkillExtraLevelMap__.getKey(), proudSkillExtraLevelMap__.getValue());
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 42
-              case 56: {
+              } // case 34
+              case 48: {
                 skillDepotId_ = input.readUInt32();
-                bitField0_ |= 0x00000100;
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 48
+              case 56: {
+                int v = input.readUInt32();
+                ensureSpecialProudSkillListIsMutable();
+                SpecialProudSkillList_.addInt(v);
                 break;
               } // case 56
+              case 58: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureSpecialProudSkillListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  SpecialProudSkillList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 58
               case 80: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                coreProudSkillLevel_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
               } // case 80
-              case 96: {
-                coreProudSkillLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 96
-              case 104: {
+              case 88: {
                 int v = input.readUInt32();
                 ensureTalentIdListIsMutable();
                 talentIdList_.addInt(v);
                 break;
-              } // case 104
-              case 106: {
+              } // case 88
+              case 90: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureTalentIdListIsMutable();
@@ -1231,24 +1223,40 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
                 }
                 input.popLimit(limit);
                 break;
-              } // case 106
-              case 112: {
-                avatarGuid_ = input.readUInt64();
-                bitField0_ |= 0x00000200;
+              } // case 90
+              case 96: {
+                int v = input.readUInt32();
+                ensureUnlockedSkillDepotIdListIsMutable();
+                UnlockedSkillDepotIdList_.addInt(v);
                 break;
-              } // case 112
+              } // case 96
+              case 98: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureUnlockedSkillDepotIdListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  UnlockedSkillDepotIdList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 98
+              case 104: {
+                avatarGuid_ = input.readUInt64();
+                bitField0_ |= 0x00000100;
+                break;
+              } // case 104
               case 120: {
                 int v = input.readUInt32();
-                ensureSpecialProudSkillListIsMutable();
-                SpecialProudSkillList_.addInt(v);
+                ensureProudSkillListIsMutable();
+                proudSkillList_.addInt(v);
                 break;
               } // case 120
               case 122: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
-                ensureSpecialProudSkillListIsMutable();
+                ensureProudSkillListIsMutable();
                 while (input.getBytesUntilLimit() > 0) {
-                  SpecialProudSkillList_.addInt(input.readUInt32());
+                  proudSkillList_.addInt(input.readUInt32());
                 }
                 input.popLimit(limit);
                 break;
@@ -1270,90 +1278,6 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       }
       private int bitField0_;
 
-      private com.google.protobuf.Internal.IntList UnlockedSkillDepotIdList_ = emptyIntList();
-      private void ensureUnlockedSkillDepotIdListIsMutable() {
-        if (!UnlockedSkillDepotIdList_.isModifiable()) {
-          UnlockedSkillDepotIdList_ = makeMutableCopy(UnlockedSkillDepotIdList_);
-        }
-        bitField0_ |= 0x00000001;
-      }
-      /**
-       * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-       * @return A list containing the unlockedSkillDepotIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getUnlockedSkillDepotIdListList() {
-        UnlockedSkillDepotIdList_.makeImmutable();
-        return UnlockedSkillDepotIdList_;
-      }
-      /**
-       * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-       * @return The count of unlockedSkillDepotIdList.
-       */
-      public int getUnlockedSkillDepotIdListCount() {
-        return UnlockedSkillDepotIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-       * @param index The index of the element to return.
-       * @return The unlockedSkillDepotIdList at the given index.
-       */
-      public int getUnlockedSkillDepotIdList(int index) {
-        return UnlockedSkillDepotIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-       * @param index The index to set the value at.
-       * @param value The unlockedSkillDepotIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setUnlockedSkillDepotIdList(
-          int index, int value) {
-
-        ensureUnlockedSkillDepotIdListIsMutable();
-        UnlockedSkillDepotIdList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-       * @param value The unlockedSkillDepotIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addUnlockedSkillDepotIdList(int value) {
-
-        ensureUnlockedSkillDepotIdListIsMutable();
-        UnlockedSkillDepotIdList_.addInt(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-       * @param values The unlockedSkillDepotIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllUnlockedSkillDepotIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureUnlockedSkillDepotIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, UnlockedSkillDepotIdList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _unlocked_skill_depot_id_list = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearUnlockedSkillDepotIdList() {
-        UnlockedSkillDepotIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> skillLevelMap_;
       private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
@@ -1373,7 +1297,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         if (!skillLevelMap_.isMutable()) {
           skillLevelMap_ = skillLevelMap_.copy();
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return skillLevelMap_;
       }
@@ -1381,7 +1305,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return internalGetSkillLevelMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
        */
       @java.lang.Override
       public boolean containsSkillLevelMap(
@@ -1398,14 +1322,14 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return getSkillLevelMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getSkillLevelMapMap() {
         return internalGetSkillLevelMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
        */
       @java.lang.Override
       public int getSkillLevelMapOrDefault(
@@ -1417,7 +1341,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
        */
       @java.lang.Override
       public int getSkillLevelMapOrThrow(
@@ -1431,13 +1355,13 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return map.get(key);
       }
       public Builder clearSkillLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         internalGetMutableSkillLevelMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
        */
       public Builder removeSkillLevelMap(
           int key) {
@@ -1452,11 +1376,11 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableSkillLevelMap() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         return internalGetMutableSkillLevelMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
        */
       public Builder putSkillLevelMap(
           int key,
@@ -1465,184 +1389,48 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
 
         internalGetMutableSkillLevelMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; skill_level_map = 2;</code>
+       * <code>map&lt;uint32, uint32&gt; skill_level_map = 1;</code>
        */
       public Builder putAllSkillLevelMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableSkillLevelMap().getMutableMap()
             .putAll(values);
+        bitField0_ |= 0x00000001;
+        return this;
+      }
+
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 3;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 3;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
         bitField0_ |= 0x00000002;
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList talentIdList_ = emptyIntList();
-      private void ensureTalentIdListIsMutable() {
-        if (!talentIdList_.isModifiable()) {
-          talentIdList_ = makeMutableCopy(talentIdList_);
-        }
-        bitField0_ |= 0x00000004;
-      }
-      /**
-       * <code>repeated uint32 talent_id_list = 13;</code>
-       * @return A list containing the talentIdList.
-       */
-      public java.util.List<java.lang.Integer>
-          getTalentIdListList() {
-        talentIdList_.makeImmutable();
-        return talentIdList_;
-      }
-      /**
-       * <code>repeated uint32 talent_id_list = 13;</code>
-       * @return The count of talentIdList.
-       */
-      public int getTalentIdListCount() {
-        return talentIdList_.size();
-      }
-      /**
-       * <code>repeated uint32 talent_id_list = 13;</code>
-       * @param index The index of the element to return.
-       * @return The talentIdList at the given index.
-       */
-      public int getTalentIdList(int index) {
-        return talentIdList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 talent_id_list = 13;</code>
-       * @param index The index to set the value at.
-       * @param value The talentIdList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTalentIdList(
-          int index, int value) {
-
-        ensureTalentIdListIsMutable();
-        talentIdList_.setInt(index, value);
-        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 talent_id_list = 13;</code>
-       * @param value The talentIdList to add.
+       * <code>uint32 entity_id = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder addTalentIdList(int value) {
-
-        ensureTalentIdListIsMutable();
-        talentIdList_.addInt(value);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 talent_id_list = 13;</code>
-       * @param values The talentIdList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllTalentIdList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureTalentIdListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, talentIdList_);
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 talent_id_list = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTalentIdList() {
-        talentIdList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000004);
-        onChanged();
-        return this;
-      }
-
-      private com.google.protobuf.Internal.IntList SpecialProudSkillList_ = emptyIntList();
-      private void ensureSpecialProudSkillListIsMutable() {
-        if (!SpecialProudSkillList_.isModifiable()) {
-          SpecialProudSkillList_ = makeMutableCopy(SpecialProudSkillList_);
-        }
-        bitField0_ |= 0x00000008;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-       * @return A list containing the specialProudSkillList.
-       */
-      public java.util.List<java.lang.Integer>
-          getSpecialProudSkillListList() {
-        SpecialProudSkillList_.makeImmutable();
-        return SpecialProudSkillList_;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-       * @return The count of specialProudSkillList.
-       */
-      public int getSpecialProudSkillListCount() {
-        return SpecialProudSkillList_.size();
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-       * @param index The index of the element to return.
-       * @return The specialProudSkillList at the given index.
-       */
-      public int getSpecialProudSkillList(int index) {
-        return SpecialProudSkillList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-       * @param index The index to set the value at.
-       * @param value The specialProudSkillList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSpecialProudSkillList(
-          int index, int value) {
-
-        ensureSpecialProudSkillListIsMutable();
-        SpecialProudSkillList_.setInt(index, value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-       * @param value The specialProudSkillList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addSpecialProudSkillList(int value) {
-
-        ensureSpecialProudSkillListIsMutable();
-        SpecialProudSkillList_.addInt(value);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-       * @param values The specialProudSkillList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllSpecialProudSkillList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureSpecialProudSkillListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, SpecialProudSkillList_);
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 _special_proud_skill_list = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSpecialProudSkillList() {
-        SpecialProudSkillList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000008);
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        entityId_ = 0;
         onChanged();
         return this;
       }
@@ -1666,7 +1454,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         if (!proudSkillExtraLevelMap_.isMutable()) {
           proudSkillExtraLevelMap_ = proudSkillExtraLevelMap_.copy();
         }
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000004;
         onChanged();
         return proudSkillExtraLevelMap_;
       }
@@ -1674,7 +1462,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return internalGetProudSkillExtraLevelMap().getMap().size();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
        */
       @java.lang.Override
       public boolean containsProudSkillExtraLevelMap(
@@ -1691,14 +1479,14 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return getProudSkillExtraLevelMapMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
        */
       @java.lang.Override
       public java.util.Map<java.lang.Integer, java.lang.Integer> getProudSkillExtraLevelMapMap() {
         return internalGetProudSkillExtraLevelMap().getMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
        */
       @java.lang.Override
       public int getProudSkillExtraLevelMapOrDefault(
@@ -1710,7 +1498,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return map.containsKey(key) ? map.get(key) : defaultValue;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
        */
       @java.lang.Override
       public int getProudSkillExtraLevelMapOrThrow(
@@ -1724,13 +1512,13 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return map.get(key);
       }
       public Builder clearProudSkillExtraLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000004);
         internalGetMutableProudSkillExtraLevelMap().getMutableMap()
             .clear();
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
        */
       public Builder removeProudSkillExtraLevelMap(
           int key) {
@@ -1745,11 +1533,11 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutableProudSkillExtraLevelMap() {
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000004;
         return internalGetMutableProudSkillExtraLevelMap().getMutableMap();
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
        */
       public Builder putProudSkillExtraLevelMap(
           int key,
@@ -1758,17 +1546,365 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
 
         internalGetMutableProudSkillExtraLevelMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000004;
         return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 5;</code>
+       * <code>map&lt;uint32, uint32&gt; proud_skill_extra_level_map = 4;</code>
        */
       public Builder putAllProudSkillExtraLevelMap(
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutableProudSkillExtraLevelMap().getMutableMap()
             .putAll(values);
+        bitField0_ |= 0x00000004;
+        return this;
+      }
+
+      private int skillDepotId_ ;
+      /**
+       * <code>uint32 skill_depot_id = 6;</code>
+       * @return The skillDepotId.
+       */
+      @java.lang.Override
+      public int getSkillDepotId() {
+        return skillDepotId_;
+      }
+      /**
+       * <code>uint32 skill_depot_id = 6;</code>
+       * @param value The skillDepotId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSkillDepotId(int value) {
+
+        skillDepotId_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 skill_depot_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSkillDepotId() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        skillDepotId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList SpecialProudSkillList_ = emptyIntList();
+      private void ensureSpecialProudSkillListIsMutable() {
+        if (!SpecialProudSkillList_.isModifiable()) {
+          SpecialProudSkillList_ = makeMutableCopy(SpecialProudSkillList_);
+        }
         bitField0_ |= 0x00000010;
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+       * @return A list containing the specialProudSkillList.
+       */
+      public java.util.List<java.lang.Integer>
+          getSpecialProudSkillListList() {
+        SpecialProudSkillList_.makeImmutable();
+        return SpecialProudSkillList_;
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+       * @return The count of specialProudSkillList.
+       */
+      public int getSpecialProudSkillListCount() {
+        return SpecialProudSkillList_.size();
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+       * @param index The index of the element to return.
+       * @return The specialProudSkillList at the given index.
+       */
+      public int getSpecialProudSkillList(int index) {
+        return SpecialProudSkillList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+       * @param index The index to set the value at.
+       * @param value The specialProudSkillList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSpecialProudSkillList(
+          int index, int value) {
+
+        ensureSpecialProudSkillListIsMutable();
+        SpecialProudSkillList_.setInt(index, value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+       * @param value The specialProudSkillList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addSpecialProudSkillList(int value) {
+
+        ensureSpecialProudSkillListIsMutable();
+        SpecialProudSkillList_.addInt(value);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+       * @param values The specialProudSkillList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllSpecialProudSkillList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureSpecialProudSkillListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, SpecialProudSkillList_);
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _special_proud_skill_list = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSpecialProudSkillList() {
+        SpecialProudSkillList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000010);
+        onChanged();
+        return this;
+      }
+
+      private int coreProudSkillLevel_ ;
+      /**
+       * <code>uint32 core_proud_skill_level = 10;</code>
+       * @return The coreProudSkillLevel.
+       */
+      @java.lang.Override
+      public int getCoreProudSkillLevel() {
+        return coreProudSkillLevel_;
+      }
+      /**
+       * <code>uint32 core_proud_skill_level = 10;</code>
+       * @param value The coreProudSkillLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCoreProudSkillLevel(int value) {
+
+        coreProudSkillLevel_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 core_proud_skill_level = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCoreProudSkillLevel() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        coreProudSkillLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList talentIdList_ = emptyIntList();
+      private void ensureTalentIdListIsMutable() {
+        if (!talentIdList_.isModifiable()) {
+          talentIdList_ = makeMutableCopy(talentIdList_);
+        }
+        bitField0_ |= 0x00000040;
+      }
+      /**
+       * <code>repeated uint32 talent_id_list = 11;</code>
+       * @return A list containing the talentIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getTalentIdListList() {
+        talentIdList_.makeImmutable();
+        return talentIdList_;
+      }
+      /**
+       * <code>repeated uint32 talent_id_list = 11;</code>
+       * @return The count of talentIdList.
+       */
+      public int getTalentIdListCount() {
+        return talentIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 talent_id_list = 11;</code>
+       * @param index The index of the element to return.
+       * @return The talentIdList at the given index.
+       */
+      public int getTalentIdList(int index) {
+        return talentIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 talent_id_list = 11;</code>
+       * @param index The index to set the value at.
+       * @param value The talentIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTalentIdList(
+          int index, int value) {
+
+        ensureTalentIdListIsMutable();
+        talentIdList_.setInt(index, value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 talent_id_list = 11;</code>
+       * @param value The talentIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addTalentIdList(int value) {
+
+        ensureTalentIdListIsMutable();
+        talentIdList_.addInt(value);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 talent_id_list = 11;</code>
+       * @param values The talentIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllTalentIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureTalentIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, talentIdList_);
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 talent_id_list = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTalentIdList() {
+        talentIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000040);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList UnlockedSkillDepotIdList_ = emptyIntList();
+      private void ensureUnlockedSkillDepotIdListIsMutable() {
+        if (!UnlockedSkillDepotIdList_.isModifiable()) {
+          UnlockedSkillDepotIdList_ = makeMutableCopy(UnlockedSkillDepotIdList_);
+        }
+        bitField0_ |= 0x00000080;
+      }
+      /**
+       * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+       * @return A list containing the unlockedSkillDepotIdList.
+       */
+      public java.util.List<java.lang.Integer>
+          getUnlockedSkillDepotIdListList() {
+        UnlockedSkillDepotIdList_.makeImmutable();
+        return UnlockedSkillDepotIdList_;
+      }
+      /**
+       * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+       * @return The count of unlockedSkillDepotIdList.
+       */
+      public int getUnlockedSkillDepotIdListCount() {
+        return UnlockedSkillDepotIdList_.size();
+      }
+      /**
+       * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+       * @param index The index of the element to return.
+       * @return The unlockedSkillDepotIdList at the given index.
+       */
+      public int getUnlockedSkillDepotIdList(int index) {
+        return UnlockedSkillDepotIdList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+       * @param index The index to set the value at.
+       * @param value The unlockedSkillDepotIdList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setUnlockedSkillDepotIdList(
+          int index, int value) {
+
+        ensureUnlockedSkillDepotIdListIsMutable();
+        UnlockedSkillDepotIdList_.setInt(index, value);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+       * @param value The unlockedSkillDepotIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addUnlockedSkillDepotIdList(int value) {
+
+        ensureUnlockedSkillDepotIdListIsMutable();
+        UnlockedSkillDepotIdList_.addInt(value);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+       * @param values The unlockedSkillDepotIdList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllUnlockedSkillDepotIdList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureUnlockedSkillDepotIdListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, UnlockedSkillDepotIdList_);
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 _unlocked_skill_depot_id_list = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearUnlockedSkillDepotIdList() {
+        UnlockedSkillDepotIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000080);
+        onChanged();
+        return this;
+      }
+
+      private long avatarGuid_ ;
+      /**
+       * <code>uint64 avatar_guid = 13;</code>
+       * @return The avatarGuid.
+       */
+      @java.lang.Override
+      public long getAvatarGuid() {
+        return avatarGuid_;
+      }
+      /**
+       * <code>uint64 avatar_guid = 13;</code>
+       * @param value The avatarGuid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAvatarGuid(long value) {
+
+        avatarGuid_ = value;
+        bitField0_ |= 0x00000100;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 avatar_guid = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAvatarGuid() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        avatarGuid_ = 0L;
+        onChanged();
         return this;
       }
 
@@ -1777,10 +1913,10 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         if (!proudSkillList_.isModifiable()) {
           proudSkillList_ = makeMutableCopy(proudSkillList_);
         }
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000200;
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 3;</code>
+       * <code>repeated uint32 proud_skill_list = 15;</code>
        * @return A list containing the proudSkillList.
        */
       public java.util.List<java.lang.Integer>
@@ -1789,14 +1925,14 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return proudSkillList_;
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 3;</code>
+       * <code>repeated uint32 proud_skill_list = 15;</code>
        * @return The count of proudSkillList.
        */
       public int getProudSkillListCount() {
         return proudSkillList_.size();
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 3;</code>
+       * <code>repeated uint32 proud_skill_list = 15;</code>
        * @param index The index of the element to return.
        * @return The proudSkillList at the given index.
        */
@@ -1804,7 +1940,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         return proudSkillList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 3;</code>
+       * <code>repeated uint32 proud_skill_list = 15;</code>
        * @param index The index to set the value at.
        * @param value The proudSkillList to set.
        * @return This builder for chaining.
@@ -1814,12 +1950,12 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
 
         ensureProudSkillListIsMutable();
         proudSkillList_.setInt(index, value);
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 3;</code>
+       * <code>repeated uint32 proud_skill_list = 15;</code>
        * @param value The proudSkillList to add.
        * @return This builder for chaining.
        */
@@ -1827,12 +1963,12 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
 
         ensureProudSkillListIsMutable();
         proudSkillList_.addInt(value);
-        bitField0_ |= 0x00000020;
+        bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 proud_skill_list = 3;</code>
+       * <code>repeated uint32 proud_skill_list = 15;</code>
        * @param values The proudSkillList to add.
        * @return This builder for chaining.
        */
@@ -1841,145 +1977,17 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
         ensureProudSkillListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, proudSkillList_);
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 proud_skill_list = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearProudSkillList() {
-        proudSkillList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000020);
-        onChanged();
-        return this;
-      }
-
-      private int coreProudSkillLevel_ ;
-      /**
-       * <code>uint32 core_proud_skill_level = 12;</code>
-       * @return The coreProudSkillLevel.
-       */
-      @java.lang.Override
-      public int getCoreProudSkillLevel() {
-        return coreProudSkillLevel_;
-      }
-      /**
-       * <code>uint32 core_proud_skill_level = 12;</code>
-       * @param value The coreProudSkillLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCoreProudSkillLevel(int value) {
-
-        coreProudSkillLevel_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 core_proud_skill_level = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCoreProudSkillLevel() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        coreProudSkillLevel_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int entityId_ ;
-      /**
-       * <code>uint32 entity_id = 10;</code>
-       * @return The entityId.
-       */
-      @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
-      }
-      /**
-       * <code>uint32 entity_id = 10;</code>
-       * @param value The entityId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setEntityId(int value) {
-
-        entityId_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 entity_id = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        entityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int skillDepotId_ ;
-      /**
-       * <code>uint32 skill_depot_id = 7;</code>
-       * @return The skillDepotId.
-       */
-      @java.lang.Override
-      public int getSkillDepotId() {
-        return skillDepotId_;
-      }
-      /**
-       * <code>uint32 skill_depot_id = 7;</code>
-       * @param value The skillDepotId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSkillDepotId(int value) {
-
-        skillDepotId_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 skill_depot_id = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearSkillDepotId() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        skillDepotId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private long avatarGuid_ ;
-      /**
-       * <code>uint64 avatar_guid = 14;</code>
-       * @return The avatarGuid.
-       */
-      @java.lang.Override
-      public long getAvatarGuid() {
-        return avatarGuid_;
-      }
-      /**
-       * <code>uint64 avatar_guid = 14;</code>
-       * @param value The avatarGuid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAvatarGuid(long value) {
-
-        avatarGuid_ = value;
         bitField0_ |= 0x00000200;
         onChanged();
         return this;
       }
       /**
-       * <code>uint64 avatar_guid = 14;</code>
+       * <code>repeated uint32 proud_skill_list = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearAvatarGuid() {
+      public Builder clearProudSkillList() {
+        proudSkillList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000200);
-        avatarGuid_ = 0L;
         onChanged();
         return this;
       }
@@ -2060,17 +2068,17 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
   static {
     java.lang.String[] descriptorData = {
       "\n\"AvatarSkillDepotChangeNotify.proto\"\234\004\n" +
-      "\034AvatarSkillDepotChangeNotify\022%\n\035_unlock" +
-      "ed_skill_depot_id_list\030\004 \003(\r\022I\n\017skill_le" +
-      "vel_map\030\002 \003(\01320.AvatarSkillDepotChangeNo" +
-      "tify.SkillLevelMapEntry\022\026\n\016talent_id_lis" +
-      "t\030\r \003(\r\022!\n\031_special_proud_skill_list\030\017 \003" +
-      "(\r\022_\n\033proud_skill_extra_level_map\030\005 \003(\0132" +
-      ":.AvatarSkillDepotChangeNotify.ProudSkil" +
-      "lExtraLevelMapEntry\022\030\n\020proud_skill_list\030" +
-      "\003 \003(\r\022\036\n\026core_proud_skill_level\030\014 \001(\r\022\021\n" +
-      "\tentity_id\030\n \001(\r\022\026\n\016skill_depot_id\030\007 \001(\r" +
-      "\022\023\n\013avatar_guid\030\016 \001(\004\0324\n\022SkillLevelMapEn" +
+      "\034AvatarSkillDepotChangeNotify\022I\n\017skill_l" +
+      "evel_map\030\001 \003(\01320.AvatarSkillDepotChangeN" +
+      "otify.SkillLevelMapEntry\022\021\n\tentity_id\030\003 " +
+      "\001(\r\022_\n\033proud_skill_extra_level_map\030\004 \003(\013" +
+      "2:.AvatarSkillDepotChangeNotify.ProudSki" +
+      "llExtraLevelMapEntry\022\026\n\016skill_depot_id\030\006" +
+      " \001(\r\022!\n\031_special_proud_skill_list\030\007 \003(\r\022" +
+      "\036\n\026core_proud_skill_level\030\n \001(\r\022\026\n\016talen" +
+      "t_id_list\030\013 \003(\r\022%\n\035_unlocked_skill_depot" +
+      "_id_list\030\014 \003(\r\022\023\n\013avatar_guid\030\r \001(\004\022\030\n\020p" +
+      "roud_skill_list\030\017 \003(\r\0324\n\022SkillLevelMapEn" +
       "try\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001\032>\n\034P" +
       "roudSkillExtraLevelMapEntry\022\013\n\003key\030\001 \001(\r" +
       "\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.n" +
@@ -2085,7 +2093,7 @@ public final class AvatarSkillDepotChangeNotifyOuterClass extends com.google.pro
     internal_static_AvatarSkillDepotChangeNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarSkillDepotChangeNotify_descriptor,
-        new java.lang.String[] { "UnlockedSkillDepotIdList", "SkillLevelMap", "TalentIdList", "SpecialProudSkillList", "ProudSkillExtraLevelMap", "ProudSkillList", "CoreProudSkillLevel", "EntityId", "SkillDepotId", "AvatarGuid", });
+        new java.lang.String[] { "SkillLevelMap", "EntityId", "ProudSkillExtraLevelMap", "SkillDepotId", "SpecialProudSkillList", "CoreProudSkillLevel", "TalentIdList", "UnlockedSkillDepotIdList", "AvatarGuid", "ProudSkillList", });
     internal_static_AvatarSkillDepotChangeNotify_SkillLevelMapEntry_descriptor =
       internal_static_AvatarSkillDepotChangeNotify_descriptor.getNestedType(0);
     internal_static_AvatarSkillDepotChangeNotify_SkillLevelMapEntry_fieldAccessorTable = new

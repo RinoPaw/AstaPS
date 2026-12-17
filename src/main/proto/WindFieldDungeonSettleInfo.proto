@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "WindFieldDungeonFailReason.proto";
 
 message WindFieldDungeonSettleInfo {
-  repeated uint32 LFGENDKAIFE = 20000;
-  repeated uint32 NBCOMIAPKMP = 20001;
+  repeated uint32 DENMHFCLECD = 1;
+  repeated uint32 CJOCJGNEKGN = 2;
   WindFieldDungeonFailReason fail_reason = 3;
 }

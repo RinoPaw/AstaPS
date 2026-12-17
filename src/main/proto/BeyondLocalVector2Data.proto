@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "BeyondLocalVector2DataOuterClass";
+
+message BeyondLocalVector2Data {
+  float x = 501;
+  float y = 502;
+}

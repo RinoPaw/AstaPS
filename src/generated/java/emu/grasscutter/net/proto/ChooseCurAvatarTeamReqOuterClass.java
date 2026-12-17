@@ -31,12 +31,16 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 team_id = 12;</code>
+     * <code>uint32 team_id = 5;</code>
      * @return The teamId.
      */
     int getTeamId();
   }
   /**
+   * <pre>
+   * CmdId: 22396
+   * </pre>
+   *
    * Protobuf type {@code ChooseCurAvatarTeamReq}
    */
   public static final class ChooseCurAvatarTeamReq extends
@@ -78,10 +82,10 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.ChooseCurAvatarTeamReqOuterClass.ChooseCurAvatarTeamReq.class, emu.grasscutter.net.proto.ChooseCurAvatarTeamReqOuterClass.ChooseCurAvatarTeamReq.Builder.class);
     }
 
-    public static final int TEAM_ID_FIELD_NUMBER = 12;
+    public static final int TEAM_ID_FIELD_NUMBER = 5;
     private int teamId_ = 0;
     /**
-     * <code>uint32 team_id = 12;</code>
+     * <code>uint32 team_id = 5;</code>
      * @return The teamId.
      */
     @java.lang.Override
@@ -104,7 +108,7 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (teamId_ != 0) {
-        output.writeUInt32(12, teamId_);
+        output.writeUInt32(5, teamId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -112,7 +116,7 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
       int size = 0;
       if (teamId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, teamId_);
+          .computeUInt32Size(5, teamId_);
       }
       return size;
     }
@@ -251,6 +255,10 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22396
+     * </pre>
+     *
      * Protobuf type {@code ChooseCurAvatarTeamReq}
      */
     public static final class Builder extends
@@ -362,11 +370,11 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 96: {
+              case 40: {
                 teamId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 96
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -386,7 +394,7 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
 
       private int teamId_ ;
       /**
-       * <code>uint32 team_id = 12;</code>
+       * <code>uint32 team_id = 5;</code>
        * @return The teamId.
        */
       @java.lang.Override
@@ -394,7 +402,7 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
         return teamId_;
       }
       /**
-       * <code>uint32 team_id = 12;</code>
+       * <code>uint32 team_id = 5;</code>
        * @param value The teamId to set.
        * @return This builder for chaining.
        */
@@ -406,7 +414,7 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint32 team_id = 12;</code>
+       * <code>uint32 team_id = 5;</code>
        * @return This builder for chaining.
        */
       public Builder clearTeamId() {
@@ -482,7 +490,7 @@ public final class ChooseCurAvatarTeamReqOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034ChooseCurAvatarTeamReq.proto\")\n\026Choose" +
-      "CurAvatarTeamReq\022\017\n\007team_id\030\014 \001(\rB\033\n\031emu" +
+      "CurAvatarTeamReq\022\017\n\007team_id\030\005 \001(\rB\033\n\031emu" +
       ".grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

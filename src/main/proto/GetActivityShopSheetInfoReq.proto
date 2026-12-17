@@ -1,8 +1,8 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "GetActivityShopSheetInfoReqOuterClass";
 
+// CmdId: 29179
 message GetActivityShopSheetInfoReq {
   uint32 shop_type = 1;
 }

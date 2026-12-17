@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 2856
+message MpPlayInviteResultNotify {
+  uint32 mp_play_id = 9;
+  bool all_argee = 13;
+}

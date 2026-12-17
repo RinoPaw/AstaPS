@@ -31,22 +31,22 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 FBHFDJJIDBD = 20000;</code>
-     * @return The fBHFDJJIDBD.
+     * <code>bool _is_plan_locked = 8;</code>
+     * @return The isPlanLocked.
      */
-    int getFBHFDJJIDBD();
+    boolean getIsPlanLocked();
 
     /**
-     * <code>uint32 _battle_pass_plan = 11;</code>
+     * <code>uint32 tier_id = 9;</code>
+     * @return The tierId.
+     */
+    int getTierId();
+
+    /**
+     * <code>uint32 _battle_pass_plan = 15;</code>
      * @return The battlePassPlan.
      */
     int getBattlePassPlan();
-
-    /**
-     * <code>bool ENGHPDCKACD = 20001;</code>
-     * @return The eNGHPDCKACD.
-     */
-    boolean getENGHPDCKACD();
   }
   /**
    * Protobuf type {@code _BattlePassRewardPlanOption}
@@ -90,37 +90,37 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
               emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.class, emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.Builder.class);
     }
 
-    public static final int FBHFDJJIDBD_FIELD_NUMBER = 20000;
-    private int fBHFDJJIDBD_ = 0;
+    public static final int _IS_PLAN_LOCKED_FIELD_NUMBER = 8;
+    private boolean IsPlanLocked_ = false;
     /**
-     * <code>uint32 FBHFDJJIDBD = 20000;</code>
-     * @return The fBHFDJJIDBD.
+     * <code>bool _is_plan_locked = 8;</code>
+     * @return The isPlanLocked.
      */
     @java.lang.Override
-    public int getFBHFDJJIDBD() {
-      return fBHFDJJIDBD_;
+    public boolean getIsPlanLocked() {
+      return IsPlanLocked_;
     }
 
-    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 11;
+    public static final int TIER_ID_FIELD_NUMBER = 9;
+    private int tierId_ = 0;
+    /**
+     * <code>uint32 tier_id = 9;</code>
+     * @return The tierId.
+     */
+    @java.lang.Override
+    public int getTierId() {
+      return tierId_;
+    }
+
+    public static final int _BATTLE_PASS_PLAN_FIELD_NUMBER = 15;
     private int BattlePassPlan_ = 0;
     /**
-     * <code>uint32 _battle_pass_plan = 11;</code>
+     * <code>uint32 _battle_pass_plan = 15;</code>
      * @return The battlePassPlan.
      */
     @java.lang.Override
     public int getBattlePassPlan() {
       return BattlePassPlan_;
-    }
-
-    public static final int ENGHPDCKACD_FIELD_NUMBER = 20001;
-    private boolean eNGHPDCKACD_ = false;
-    /**
-     * <code>bool ENGHPDCKACD = 20001;</code>
-     * @return The eNGHPDCKACD.
-     */
-    @java.lang.Override
-    public boolean getENGHPDCKACD() {
-      return eNGHPDCKACD_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (IsPlanLocked_ != false) {
+        output.writeBool(8, IsPlanLocked_);
+      }
+      if (tierId_ != 0) {
+        output.writeUInt32(9, tierId_);
+      }
       if (BattlePassPlan_ != 0) {
-        output.writeUInt32(11, BattlePassPlan_);
-      }
-      if (fBHFDJJIDBD_ != 0) {
-        output.writeUInt32(20000, fBHFDJJIDBD_);
-      }
-      if (eNGHPDCKACD_ != false) {
-        output.writeBool(20001, eNGHPDCKACD_);
+        output.writeUInt32(15, BattlePassPlan_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (IsPlanLocked_ != false) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeBoolSize(8, IsPlanLocked_);
+      }
+      if (tierId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, tierId_);
+      }
       if (BattlePassPlan_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, BattlePassPlan_);
-      }
-      if (fBHFDJJIDBD_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, fBHFDJJIDBD_);
-      }
-      if (eNGHPDCKACD_ != false) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, eNGHPDCKACD_);
+          .computeUInt32Size(15, BattlePassPlan_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption other = (emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption) obj;
 
-      if (getFBHFDJJIDBD()
-          != other.getFBHFDJJIDBD()) return false;
+      if (getIsPlanLocked()
+          != other.getIsPlanLocked()) return false;
+      if (getTierId()
+          != other.getTierId()) return false;
       if (getBattlePassPlan()
           != other.getBattlePassPlan()) return false;
-      if (getENGHPDCKACD()
-          != other.getENGHPDCKACD()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FBHFDJJIDBD_FIELD_NUMBER;
-      hash = (53 * hash) + getFBHFDJJIDBD();
+      hash = (37 * hash) + _IS_PLAN_LOCKED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsPlanLocked());
+      hash = (37 * hash) + TIER_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTierId();
       hash = (37 * hash) + _BATTLE_PASS_PLAN_FIELD_NUMBER;
       hash = (53 * hash) + getBattlePassPlan();
-      hash = (37 * hash) + ENGHPDCKACD_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getENGHPDCKACD());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fBHFDJJIDBD_ = 0;
+        IsPlanLocked_ = false;
+        tierId_ = 0;
         BattlePassPlan_ = 0;
-        eNGHPDCKACD_ = false;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       private void buildPartial0(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.fBHFDJJIDBD_ = fBHFDJJIDBD_;
+          result.IsPlanLocked_ = IsPlanLocked_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.BattlePassPlan_ = BattlePassPlan_;
+          result.tierId_ = tierId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.eNGHPDCKACD_ = eNGHPDCKACD_;
+          result.BattlePassPlan_ = BattlePassPlan_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption other) {
         if (other == emu.grasscutter.net.proto.BattlePassRewardPlanOption._BattlePassRewardPlanOption.getDefaultInstance()) return this;
-        if (other.getFBHFDJJIDBD() != 0) {
-          setFBHFDJJIDBD(other.getFBHFDJJIDBD());
+        if (other.getIsPlanLocked() != false) {
+          setIsPlanLocked(other.getIsPlanLocked());
+        }
+        if (other.getTierId() != 0) {
+          setTierId(other.getTierId());
         }
         if (other.getBattlePassPlan() != 0) {
           setBattlePassPlan(other.getBattlePassPlan());
-        }
-        if (other.getENGHPDCKACD() != false) {
-          setENGHPDCKACD(other.getENGHPDCKACD());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,21 +433,21 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 88: {
-                BattlePassPlan_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 88
-              case 160000: {
-                fBHFDJJIDBD_ = input.readUInt32();
+              case 64: {
+                IsPlanLocked_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                eNGHPDCKACD_ = input.readBool();
+              } // case 64
+              case 72: {
+                tierId_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 72
+              case 120: {
+                BattlePassPlan_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -465,41 +465,73 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
-      private int fBHFDJJIDBD_ ;
+      private boolean IsPlanLocked_ ;
       /**
-       * <code>uint32 FBHFDJJIDBD = 20000;</code>
-       * @return The fBHFDJJIDBD.
+       * <code>bool _is_plan_locked = 8;</code>
+       * @return The isPlanLocked.
        */
       @java.lang.Override
-      public int getFBHFDJJIDBD() {
-        return fBHFDJJIDBD_;
+      public boolean getIsPlanLocked() {
+        return IsPlanLocked_;
       }
       /**
-       * <code>uint32 FBHFDJJIDBD = 20000;</code>
-       * @param value The fBHFDJJIDBD to set.
+       * <code>bool _is_plan_locked = 8;</code>
+       * @param value The isPlanLocked to set.
        * @return This builder for chaining.
        */
-      public Builder setFBHFDJJIDBD(int value) {
+      public Builder setIsPlanLocked(boolean value) {
 
-        fBHFDJJIDBD_ = value;
+        IsPlanLocked_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FBHFDJJIDBD = 20000;</code>
+       * <code>bool _is_plan_locked = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFBHFDJJIDBD() {
+      public Builder clearIsPlanLocked() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        fBHFDJJIDBD_ = 0;
+        IsPlanLocked_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int tierId_ ;
+      /**
+       * <code>uint32 tier_id = 9;</code>
+       * @return The tierId.
+       */
+      @java.lang.Override
+      public int getTierId() {
+        return tierId_;
+      }
+      /**
+       * <code>uint32 tier_id = 9;</code>
+       * @param value The tierId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTierId(int value) {
+
+        tierId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 tier_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTierId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        tierId_ = 0;
         onChanged();
         return this;
       }
 
       private int BattlePassPlan_ ;
       /**
-       * <code>uint32 _battle_pass_plan = 11;</code>
+       * <code>uint32 _battle_pass_plan = 15;</code>
        * @return The battlePassPlan.
        */
       @java.lang.Override
@@ -507,56 +539,24 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
         return BattlePassPlan_;
       }
       /**
-       * <code>uint32 _battle_pass_plan = 11;</code>
+       * <code>uint32 _battle_pass_plan = 15;</code>
        * @param value The battlePassPlan to set.
        * @return This builder for chaining.
        */
       public Builder setBattlePassPlan(int value) {
 
         BattlePassPlan_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _battle_pass_plan = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearBattlePassPlan() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        BattlePassPlan_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean eNGHPDCKACD_ ;
-      /**
-       * <code>bool ENGHPDCKACD = 20001;</code>
-       * @return The eNGHPDCKACD.
-       */
-      @java.lang.Override
-      public boolean getENGHPDCKACD() {
-        return eNGHPDCKACD_;
-      }
-      /**
-       * <code>bool ENGHPDCKACD = 20001;</code>
-       * @param value The eNGHPDCKACD to set.
-       * @return This builder for chaining.
-       */
-      public Builder setENGHPDCKACD(boolean value) {
-
-        eNGHPDCKACD_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>bool ENGHPDCKACD = 20001;</code>
+       * <code>uint32 _battle_pass_plan = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearENGHPDCKACD() {
+      public Builder clearBattlePassPlan() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        eNGHPDCKACD_ = false;
+        BattlePassPlan_ = 0;
         onChanged();
         return this;
       }
@@ -626,11 +626,11 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n!_BattlePassRewardPlanOption.proto\"f\n\033_" +
-      "BattlePassRewardPlanOption\022\025\n\013FBHFDJJIDB" +
-      "D\030\240\234\001 \001(\r\022\031\n\021_battle_pass_plan\030\013 \001(\r\022\025\n\013" +
-      "ENGHPDCKACD\030\241\234\001 \001(\010B\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "\n!_BattlePassRewardPlanOption.proto\"b\n\033_" +
+      "BattlePassRewardPlanOption\022\027\n\017_is_plan_l" +
+      "ocked\030\010 \001(\010\022\017\n\007tier_id\030\t \001(\r\022\031\n\021_battle_" +
+      "pass_plan\030\017 \001(\rB\033\n\031emu.grasscutter.net.p" +
+      "rotob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +641,7 @@ public final class BattlePassRewardPlanOption extends com.google.protobuf.Genera
     internal_static__BattlePassRewardPlanOption_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BattlePassRewardPlanOption_descriptor,
-        new java.lang.String[] { "FBHFDJJIDBD", "BattlePassPlan", "ENGHPDCKACD", });
+        new java.lang.String[] { "IsPlanLocked", "TierId", "BattlePassPlan", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

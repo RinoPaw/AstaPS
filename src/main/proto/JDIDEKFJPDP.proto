@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum JDIDEKFJPDP {
+  JDIDEKFJPDP_NONE = 0;
+  JDIDEKFJPDP_SERVER_PARAM = 1;
+  JDIDEKFJPDP_FROG = 2;
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "DFDGFNJBKOP.proto";
+
+message FBLKOAMNDKB {
+  repeated uint32 FCNIPEECJOF = 1;
+  repeated DFDGFNJBKOP NEGKAGHOFDG = 2;
+  uint32 KHBDONCNNPK = 3;
+  map<uint64, uint32> COHLECDJGAO = 4;
+  map<uint64, uint32> JMHBAEODMGP = 5;
+  uint32 MMODHBGPLHF = 6;
+  uint32 NLBOHOBLGJH = 7;
+  uint32 ECNEBKJKGIF = 8;
+  uint32 IBIHNOGBEFN = 9;
+  uint64 APMBNIIGFJG = 10;
+  uint64 HANNLFAACDC = 11;
+}

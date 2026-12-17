@@ -31,27 +31,27 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint64 _short_video_guid_list = 9;</code>
+     * <code>uint32 level_id = 8;</code>
+     * @return The levelId.
+     */
+    int getLevelId();
+
+    /**
+     * <code>repeated uint64 _short_video_guid_list = 13;</code>
      * @return A list containing the shortVideoGuidList.
      */
     java.util.List<java.lang.Long> getShortVideoGuidListList();
     /**
-     * <code>repeated uint64 _short_video_guid_list = 9;</code>
+     * <code>repeated uint64 _short_video_guid_list = 13;</code>
      * @return The count of shortVideoGuidList.
      */
     int getShortVideoGuidListCount();
     /**
-     * <code>repeated uint64 _short_video_guid_list = 9;</code>
+     * <code>repeated uint64 _short_video_guid_list = 13;</code>
      * @param index The index of the element to return.
      * @return The shortVideoGuidList at the given index.
      */
     long getShortVideoGuidList(int index);
-
-    /**
-     * <code>uint32 level_id = 6;</code>
-     * @return The levelId.
-     */
-    int getLevelId();
   }
   /**
    * Protobuf type {@code _ShortVideoLevelData}
@@ -96,12 +96,23 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.class, emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.Builder.class);
     }
 
-    public static final int _SHORT_VIDEO_GUID_LIST_FIELD_NUMBER = 9;
+    public static final int LEVEL_ID_FIELD_NUMBER = 8;
+    private int levelId_ = 0;
+    /**
+     * <code>uint32 level_id = 8;</code>
+     * @return The levelId.
+     */
+    @java.lang.Override
+    public int getLevelId() {
+      return levelId_;
+    }
+
+    public static final int _SHORT_VIDEO_GUID_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList ShortVideoGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 _short_video_guid_list = 9;</code>
+     * <code>repeated uint64 _short_video_guid_list = 13;</code>
      * @return A list containing the shortVideoGuidList.
      */
     @java.lang.Override
@@ -110,14 +121,14 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
       return ShortVideoGuidList_;
     }
     /**
-     * <code>repeated uint64 _short_video_guid_list = 9;</code>
+     * <code>repeated uint64 _short_video_guid_list = 13;</code>
      * @return The count of shortVideoGuidList.
      */
     public int getShortVideoGuidListCount() {
       return ShortVideoGuidList_.size();
     }
     /**
-     * <code>repeated uint64 _short_video_guid_list = 9;</code>
+     * <code>repeated uint64 _short_video_guid_list = 13;</code>
      * @param index The index of the element to return.
      * @return The shortVideoGuidList at the given index.
      */
@@ -125,17 +136,6 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
       return ShortVideoGuidList_.getLong(index);
     }
     private int ShortVideoGuidListMemoizedSerializedSize = -1;
-
-    public static final int LEVEL_ID_FIELD_NUMBER = 6;
-    private int levelId_ = 0;
-    /**
-     * <code>uint32 level_id = 6;</code>
-     * @return The levelId.
-     */
-    @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -153,10 +153,10 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
                         throws java.io.IOException {
       getSerializedSize();
       if (levelId_ != 0) {
-        output.writeUInt32(6, levelId_);
+        output.writeUInt32(8, levelId_);
       }
       if (getShortVideoGuidListList().size() > 0) {
-        output.writeUInt32NoTag(74);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(ShortVideoGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < ShortVideoGuidList_.size(); i++) {
@@ -168,7 +168,7 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
       int size = 0;
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, levelId_);
+          .computeUInt32Size(8, levelId_);
       }
       {
         int dataSize = 0;
@@ -208,10 +208,10 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData other = (emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData) obj;
 
-      if (!getShortVideoGuidListList()
-          .equals(other.getShortVideoGuidListList())) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (!getShortVideoGuidListList()
+          .equals(other.getShortVideoGuidListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,12 +223,12 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       if (getShortVideoGuidListCount() > 0) {
         hash = (37 * hash) + _SHORT_VIDEO_GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getShortVideoGuidListList().hashCode();
       }
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -360,8 +360,8 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        ShortVideoGuidList_ = emptyLongList();
         levelId_ = 0;
+        ShortVideoGuidList_ = emptyLongList();
         return this;
       }
 
@@ -396,11 +396,11 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          ShortVideoGuidList_.makeImmutable();
-          result.ShortVideoGuidList_ = ShortVideoGuidList_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.levelId_ = levelId_;
+          ShortVideoGuidList_.makeImmutable();
+          result.ShortVideoGuidList_ = ShortVideoGuidList_;
         }
       }
 
@@ -416,19 +416,19 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData other) {
         if (other == emu.grasscutter.net.proto.ShortVideoLevelData._ShortVideoLevelData.getDefaultInstance()) return this;
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
+        }
         if (!other.ShortVideoGuidList_.isEmpty()) {
           if (ShortVideoGuidList_.isEmpty()) {
             ShortVideoGuidList_ = other.ShortVideoGuidList_;
             ShortVideoGuidList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureShortVideoGuidListIsMutable();
             ShortVideoGuidList_.addAll(other.ShortVideoGuidList_);
           }
           onChanged();
-        }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -454,18 +454,18 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 48: {
+              case 64: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 48
-              case 72: {
+              } // case 64
+              case 104: {
                 long v = input.readUInt64();
                 ensureShortVideoGuidListIsMutable();
                 ShortVideoGuidList_.addLong(v);
                 break;
-              } // case 72
-              case 74: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureShortVideoGuidListIsMutable();
@@ -474,7 +474,7 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
                 }
                 input.popLimit(limit);
                 break;
-              } // case 74
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -492,15 +492,47 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 8;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 8;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.LongList ShortVideoGuidList_ = emptyLongList();
       private void ensureShortVideoGuidListIsMutable() {
         if (!ShortVideoGuidList_.isModifiable()) {
           ShortVideoGuidList_ = makeMutableCopy(ShortVideoGuidList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint64 _short_video_guid_list = 9;</code>
+       * <code>repeated uint64 _short_video_guid_list = 13;</code>
        * @return A list containing the shortVideoGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -509,14 +541,14 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
         return ShortVideoGuidList_;
       }
       /**
-       * <code>repeated uint64 _short_video_guid_list = 9;</code>
+       * <code>repeated uint64 _short_video_guid_list = 13;</code>
        * @return The count of shortVideoGuidList.
        */
       public int getShortVideoGuidListCount() {
         return ShortVideoGuidList_.size();
       }
       /**
-       * <code>repeated uint64 _short_video_guid_list = 9;</code>
+       * <code>repeated uint64 _short_video_guid_list = 13;</code>
        * @param index The index of the element to return.
        * @return The shortVideoGuidList at the given index.
        */
@@ -524,7 +556,7 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
         return ShortVideoGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 _short_video_guid_list = 9;</code>
+       * <code>repeated uint64 _short_video_guid_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The shortVideoGuidList to set.
        * @return This builder for chaining.
@@ -534,12 +566,12 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
 
         ensureShortVideoGuidListIsMutable();
         ShortVideoGuidList_.setLong(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 _short_video_guid_list = 9;</code>
+       * <code>repeated uint64 _short_video_guid_list = 13;</code>
        * @param value The shortVideoGuidList to add.
        * @return This builder for chaining.
        */
@@ -547,12 +579,12 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
 
         ensureShortVideoGuidListIsMutable();
         ShortVideoGuidList_.addLong(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint64 _short_video_guid_list = 9;</code>
+       * <code>repeated uint64 _short_video_guid_list = 13;</code>
        * @param values The shortVideoGuidList to add.
        * @return This builder for chaining.
        */
@@ -561,49 +593,17 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
         ensureShortVideoGuidListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, ShortVideoGuidList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint64 _short_video_guid_list = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearShortVideoGuidList() {
-        ShortVideoGuidList_ = emptyLongList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 6;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 6;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 6;</code>
+       * <code>repeated uint64 _short_video_guid_list = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearShortVideoGuidList() {
+        ShortVideoGuidList_ = emptyLongList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -674,8 +674,8 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
   static {
     java.lang.String[] descriptorData = {
       "\n\032_ShortVideoLevelData.proto\"H\n\024_ShortVi" +
-      "deoLevelData\022\036\n\026_short_video_guid_list\030\t" +
-      " \003(\004\022\020\n\010level_id\030\006 \001(\rB\033\n\031emu.grasscutte" +
+      "deoLevelData\022\020\n\010level_id\030\010 \001(\r\022\036\n\026_short" +
+      "_video_guid_list\030\r \003(\004B\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -687,7 +687,7 @@ public final class ShortVideoLevelData extends com.google.protobuf.GeneratedFile
     internal_static__ShortVideoLevelData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__ShortVideoLevelData_descriptor,
-        new java.lang.String[] { "ShortVideoGuidList", "LevelId", });
+        new java.lang.String[] { "LevelId", "ShortVideoGuidList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

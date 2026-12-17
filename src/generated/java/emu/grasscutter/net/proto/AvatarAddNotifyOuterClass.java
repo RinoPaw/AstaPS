@@ -31,27 +31,31 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.AvatarInfo avatar = 4;</code>
+     * <code>bool is_in_team = 5;</code>
+     * @return The isInTeam.
+     */
+    boolean getIsInTeam();
+
+    /**
+     * <code>.AvatarInfo avatar = 11;</code>
      * @return Whether the avatar field is set.
      */
     boolean hasAvatar();
     /**
-     * <code>.AvatarInfo avatar = 4;</code>
+     * <code>.AvatarInfo avatar = 11;</code>
      * @return The avatar.
      */
     emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo getAvatar();
     /**
-     * <code>.AvatarInfo avatar = 4;</code>
+     * <code>.AvatarInfo avatar = 11;</code>
      */
     emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getAvatarOrBuilder();
-
-    /**
-     * <code>bool is_in_team = 6;</code>
-     * @return The isInTeam.
-     */
-    boolean getIsInTeam();
   }
   /**
+   * <pre>
+   * CmdId: 6704
+   * </pre>
+   *
    * Protobuf type {@code AvatarAddNotify}
    */
   public static final class AvatarAddNotify extends
@@ -94,10 +98,21 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
     }
 
     private int bitField0_;
-    public static final int AVATAR_FIELD_NUMBER = 4;
+    public static final int IS_IN_TEAM_FIELD_NUMBER = 5;
+    private boolean isInTeam_ = false;
+    /**
+     * <code>bool is_in_team = 5;</code>
+     * @return The isInTeam.
+     */
+    @java.lang.Override
+    public boolean getIsInTeam() {
+      return isInTeam_;
+    }
+
+    public static final int AVATAR_FIELD_NUMBER = 11;
     private emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo avatar_;
     /**
-     * <code>.AvatarInfo avatar = 4;</code>
+     * <code>.AvatarInfo avatar = 11;</code>
      * @return Whether the avatar field is set.
      */
     @java.lang.Override
@@ -105,7 +120,7 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.AvatarInfo avatar = 4;</code>
+     * <code>.AvatarInfo avatar = 11;</code>
      * @return The avatar.
      */
     @java.lang.Override
@@ -113,22 +128,11 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
       return avatar_ == null ? emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.getDefaultInstance() : avatar_;
     }
     /**
-     * <code>.AvatarInfo avatar = 4;</code>
+     * <code>.AvatarInfo avatar = 11;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getAvatarOrBuilder() {
       return avatar_ == null ? emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.getDefaultInstance() : avatar_;
-    }
-
-    public static final int IS_IN_TEAM_FIELD_NUMBER = 6;
-    private boolean isInTeam_ = false;
-    /**
-     * <code>bool is_in_team = 6;</code>
-     * @return The isInTeam.
-     */
-    @java.lang.Override
-    public boolean getIsInTeam() {
-      return isInTeam_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -145,23 +149,23 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(4, getAvatar());
-      }
       if (isInTeam_ != false) {
-        output.writeBool(6, isInTeam_);
+        output.writeBool(5, isInTeam_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(11, getAvatar());
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(4, getAvatar());
-      }
       if (isInTeam_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(6, isInTeam_);
+          .computeBoolSize(5, isInTeam_);
+      }
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(11, getAvatar());
       }
       return size;
     }
@@ -187,13 +191,13 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.AvatarAddNotifyOuterClass.AvatarAddNotify other = (emu.grasscutter.net.proto.AvatarAddNotifyOuterClass.AvatarAddNotify) obj;
 
+      if (getIsInTeam()
+          != other.getIsInTeam()) return false;
       if (hasAvatar() != other.hasAvatar()) return false;
       if (hasAvatar()) {
         if (!getAvatar()
             .equals(other.getAvatar())) return false;
       }
-      if (getIsInTeam()
-          != other.getIsInTeam()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,13 +209,13 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_IN_TEAM_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsInTeam());
       if (hasAvatar()) {
         hash = (37 * hash) + AVATAR_FIELD_NUMBER;
         hash = (53 * hash) + getAvatar().hashCode();
       }
-      hash = (37 * hash) + IS_IN_TEAM_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsInTeam());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -310,6 +314,10 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 6704
+     * </pre>
+     *
      * Protobuf type {@code AvatarAddNotify}
      */
     public static final class Builder extends
@@ -349,12 +357,12 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isInTeam_ = false;
         avatar_ = null;
         if (avatarBuilder_ != null) {
           avatarBuilder_.dispose();
           avatarBuilder_ = null;
         }
-        isInTeam_ = false;
         return this;
       }
 
@@ -388,15 +396,15 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
 
       private void buildPartial0(emu.grasscutter.net.proto.AvatarAddNotifyOuterClass.AvatarAddNotify result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isInTeam_ = isInTeam_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.avatar_ = avatarBuilder_ == null
               ? avatar_
               : avatarBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.isInTeam_ = isInTeam_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -413,11 +421,11 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AvatarAddNotifyOuterClass.AvatarAddNotify other) {
         if (other == emu.grasscutter.net.proto.AvatarAddNotifyOuterClass.AvatarAddNotify.getDefaultInstance()) return this;
-        if (other.hasAvatar()) {
-          mergeAvatar(other.getAvatar());
-        }
         if (other.getIsInTeam() != false) {
           setIsInTeam(other.getIsInTeam());
+        }
+        if (other.hasAvatar()) {
+          mergeAvatar(other.getAvatar());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -443,18 +451,18 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 34: {
+              case 40: {
+                isInTeam_ = input.readBool();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 40
+              case 90: {
                 input.readMessage(
                     internalGetAvatarFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 34
-              case 48: {
-                isInTeam_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 48
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -472,18 +480,50 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
+      private boolean isInTeam_ ;
+      /**
+       * <code>bool is_in_team = 5;</code>
+       * @return The isInTeam.
+       */
+      @java.lang.Override
+      public boolean getIsInTeam() {
+        return isInTeam_;
+      }
+      /**
+       * <code>bool is_in_team = 5;</code>
+       * @param value The isInTeam to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsInTeam(boolean value) {
+
+        isInTeam_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_in_team = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsInTeam() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isInTeam_ = false;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo avatar_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder> avatarBuilder_;
       /**
-       * <code>.AvatarInfo avatar = 4;</code>
+       * <code>.AvatarInfo avatar = 11;</code>
        * @return Whether the avatar field is set.
        */
       public boolean hasAvatar() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
-       * <code>.AvatarInfo avatar = 4;</code>
+       * <code>.AvatarInfo avatar = 11;</code>
        * @return The avatar.
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo getAvatar() {
@@ -494,7 +534,7 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AvatarInfo avatar = 4;</code>
+       * <code>.AvatarInfo avatar = 11;</code>
        */
       public Builder setAvatar(emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo value) {
         if (avatarBuilder_ == null) {
@@ -503,12 +543,12 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
         } else {
           avatarBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar = 4;</code>
+       * <code>.AvatarInfo avatar = 11;</code>
        */
       public Builder setAvatar(
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder builderForValue) {
@@ -517,16 +557,16 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
         } else {
           avatarBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar = 4;</code>
+       * <code>.AvatarInfo avatar = 11;</code>
        */
       public Builder mergeAvatar(emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo value) {
         if (avatarBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             avatar_ != null &&
             avatar_ != emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.getDefaultInstance()) {
             getAvatarBuilder().mergeFrom(value);
@@ -537,16 +577,16 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
           avatarBuilder_.mergeFrom(value);
         }
         if (avatar_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar = 4;</code>
+       * <code>.AvatarInfo avatar = 11;</code>
        */
       public Builder clearAvatar() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         avatar_ = null;
         if (avatarBuilder_ != null) {
           avatarBuilder_.dispose();
@@ -556,15 +596,15 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>.AvatarInfo avatar = 4;</code>
+       * <code>.AvatarInfo avatar = 11;</code>
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder getAvatarBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetAvatarFieldBuilder().getBuilder();
       }
       /**
-       * <code>.AvatarInfo avatar = 4;</code>
+       * <code>.AvatarInfo avatar = 11;</code>
        */
       public emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder getAvatarOrBuilder() {
         if (avatarBuilder_ != null) {
@@ -575,7 +615,7 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
         }
       }
       /**
-       * <code>.AvatarInfo avatar = 4;</code>
+       * <code>.AvatarInfo avatar = 11;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfo.Builder, emu.grasscutter.net.proto.AvatarInfoOuterClass.AvatarInfoOrBuilder> 
@@ -589,38 +629,6 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
           avatar_ = null;
         }
         return avatarBuilder_;
-      }
-
-      private boolean isInTeam_ ;
-      /**
-       * <code>bool is_in_team = 6;</code>
-       * @return The isInTeam.
-       */
-      @java.lang.Override
-      public boolean getIsInTeam() {
-        return isInTeam_;
-      }
-      /**
-       * <code>bool is_in_team = 6;</code>
-       * @param value The isInTeam to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsInTeam(boolean value) {
-
-        isInTeam_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_in_team = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsInTeam() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isInTeam_ = false;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:AvatarAddNotify)
@@ -689,8 +697,8 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025AvatarAddNotify.proto\032\020AvatarInfo.prot" +
-      "o\"B\n\017AvatarAddNotify\022\033\n\006avatar\030\004 \001(\0132\013.A" +
-      "vatarInfo\022\022\n\nis_in_team\030\006 \001(\010B\033\n\031emu.gra" +
+      "o\"B\n\017AvatarAddNotify\022\022\n\nis_in_team\030\005 \001(\010" +
+      "\022\033\n\006avatar\030\013 \001(\0132\013.AvatarInfoB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -703,7 +711,7 @@ public final class AvatarAddNotifyOuterClass extends com.google.protobuf.Generat
     internal_static_AvatarAddNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AvatarAddNotify_descriptor,
-        new java.lang.String[] { "Avatar", "IsInTeam", });
+        new java.lang.String[] { "IsInTeam", "Avatar", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AvatarInfoOuterClass.getDescriptor();
   }

@@ -2,10 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "EMPEPKOOJHP.proto";
-import "JEDABPPFPPK.proto";
+import "AMGJJOPGEFN.proto";
+import "GKIAHMHEHMC.proto";
 
 message DropGatherComp {
-  EMPEPKOOJHP GLGMMOMNFJG = 2;
-  JEDABPPFPPK NBEAAGGCFHC = 1;
+  AMGJJOPGEFN GGLCALMBLMN = 1;
+  GKIAHMHEHMC NNCLOGGOHLG = 2;
 }

@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondRefuseRecvGiftInfo.proto";
+
+// CmdId: 23059
+message BeyondRefuseRecvGiftRsp {
+  int32 retcode = 6;
+  BeyondRefuseRecvGiftInfo refuse_recv_gift_info = 12;
+}

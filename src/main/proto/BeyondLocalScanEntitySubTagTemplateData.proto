@@ -1,0 +1,17 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalEffectorConfigData.proto";
+import "BeyondLocalScanEntitySubTagTemplateBasicData.proto";
+import "BeyondLocalScanEntitySubTagTemplateIconData.proto";
+import "BeyondLocalScanEntitySubTagTemplateViewData.proto";
+
+message BeyondLocalScanEntitySubTagTemplateData {
+  BeyondLocalScanEntitySubTagTemplateBasicData basic_data = 501;
+  BeyondLocalScanEntitySubTagTemplateIconData icon_data = 502;
+  BeyondLocalScanEntitySubTagTemplateViewData view_data = 503;
+  BeyondLocalEffectorConfigData selected_effect = 504;
+  BeyondLocalEffectorConfigData OBNDDHFDIBH = 505;
+  BeyondLocalEffectorConfigData JKJFMGNLBLM = 506;
+}

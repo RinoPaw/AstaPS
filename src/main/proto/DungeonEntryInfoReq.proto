@@ -4,9 +4,10 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Uint32Pair.proto";
 
+// CmdId: 282
 message DungeonEntryInfoReq {
-  repeated Uint32Pair scene_point_id_list = 8;
-  uint32 point_id = 9;
-  bool HGBKKNDDABP = 13;
-  uint32 scene_id = 10;
+  uint32 point_id = 3;
+  bool is_from_map = 10;
+  uint32 scene_id = 11;
+  repeated Uint32Pair scene_point_id_list = 13;
 }

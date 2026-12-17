@@ -31,6 +31,30 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_activated = 1;</code>
+     * @return The isActivated.
+     */
+    boolean getIsActivated();
+
+    /**
+     * <code>bool is_content_closed = 2;</code>
+     * @return The isContentClosed.
+     */
+    boolean getIsContentClosed();
+
+    /**
+     * <code>uint32 OIPGIBMAEHM = 3;</code>
+     * @return The oIPGIBMAEHM.
+     */
+    int getOIPGIBMAEHM();
+
+    /**
+     * <code>uint32 JOPFELKHEFC = 4;</code>
+     * @return The jOPFELKHEFC.
+     */
+    int getJOPFELKHEFC();
+
+    /**
      * <code>map&lt;uint32, uint32&gt; pic_num_map = 5;</code>
      */
     int getPicNumMapCount();
@@ -63,46 +87,22 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
         int key);
 
     /**
-     * <code>uint32 DKHOJDNIKGN = 20000;</code>
-     * @return The dKHOJDNIKGN.
+     * <code>uint32 PDNKDAKOFIN = 6;</code>
+     * @return The pDNKDAKOFIN.
      */
-    int getDKHOJDNIKGN();
-
-    /**
-     * <code>bool is_content_closed = 2;</code>
-     * @return The isContentClosed.
-     */
-    boolean getIsContentClosed();
-
-    /**
-     * <code>bool is_activated = 1;</code>
-     * @return The isActivated.
-     */
-    boolean getIsActivated();
-
-    /**
-     * <code>uint32 LLCFNEBDEJG = 20001;</code>
-     * @return The lLCFNEBDEJG.
-     */
-    int getLLCFNEBDEJG();
-
-    /**
-     * <code>uint32 content_close_time = 8;</code>
-     * @return The contentCloseTime.
-     */
-    int getContentCloseTime();
-
-    /**
-     * <code>uint32 HLGJOMHPMDA = 20002;</code>
-     * @return The hLGJOMHPMDA.
-     */
-    int getHLGJOMHPMDA();
+    int getPDNKDAKOFIN();
 
     /**
      * <code>uint32 next_refresh_time = 7;</code>
      * @return The nextRefreshTime.
      */
     int getNextRefreshTime();
+
+    /**
+     * <code>uint32 content_close_time = 8;</code>
+     * @return The contentCloseTime.
+     */
+    int getContentCloseTime();
   }
   /**
    * Protobuf type {@code BlessingActivityDetailInfo}
@@ -156,6 +156,50 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       return emu.grasscutter.net.proto.BlessingActivityDetailInfoOuterClass.internal_static_BlessingActivityDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.BlessingActivityDetailInfoOuterClass.BlessingActivityDetailInfo.class, emu.grasscutter.net.proto.BlessingActivityDetailInfoOuterClass.BlessingActivityDetailInfo.Builder.class);
+    }
+
+    public static final int IS_ACTIVATED_FIELD_NUMBER = 1;
+    private boolean isActivated_ = false;
+    /**
+     * <code>bool is_activated = 1;</code>
+     * @return The isActivated.
+     */
+    @java.lang.Override
+    public boolean getIsActivated() {
+      return isActivated_;
+    }
+
+    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 2;
+    private boolean isContentClosed_ = false;
+    /**
+     * <code>bool is_content_closed = 2;</code>
+     * @return The isContentClosed.
+     */
+    @java.lang.Override
+    public boolean getIsContentClosed() {
+      return isContentClosed_;
+    }
+
+    public static final int OIPGIBMAEHM_FIELD_NUMBER = 3;
+    private int oIPGIBMAEHM_ = 0;
+    /**
+     * <code>uint32 OIPGIBMAEHM = 3;</code>
+     * @return The oIPGIBMAEHM.
+     */
+    @java.lang.Override
+    public int getOIPGIBMAEHM() {
+      return oIPGIBMAEHM_;
+    }
+
+    public static final int JOPFELKHEFC_FIELD_NUMBER = 4;
+    private int jOPFELKHEFC_ = 0;
+    /**
+     * <code>uint32 JOPFELKHEFC = 4;</code>
+     * @return The jOPFELKHEFC.
+     */
+    @java.lang.Override
+    public int getJOPFELKHEFC() {
+      return jOPFELKHEFC_;
     }
 
     public static final int PIC_NUM_MAP_FIELD_NUMBER = 5;
@@ -235,70 +279,15 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       return map.get(key);
     }
 
-    public static final int DKHOJDNIKGN_FIELD_NUMBER = 20000;
-    private int dKHOJDNIKGN_ = 0;
+    public static final int PDNKDAKOFIN_FIELD_NUMBER = 6;
+    private int pDNKDAKOFIN_ = 0;
     /**
-     * <code>uint32 DKHOJDNIKGN = 20000;</code>
-     * @return The dKHOJDNIKGN.
+     * <code>uint32 PDNKDAKOFIN = 6;</code>
+     * @return The pDNKDAKOFIN.
      */
     @java.lang.Override
-    public int getDKHOJDNIKGN() {
-      return dKHOJDNIKGN_;
-    }
-
-    public static final int IS_CONTENT_CLOSED_FIELD_NUMBER = 2;
-    private boolean isContentClosed_ = false;
-    /**
-     * <code>bool is_content_closed = 2;</code>
-     * @return The isContentClosed.
-     */
-    @java.lang.Override
-    public boolean getIsContentClosed() {
-      return isContentClosed_;
-    }
-
-    public static final int IS_ACTIVATED_FIELD_NUMBER = 1;
-    private boolean isActivated_ = false;
-    /**
-     * <code>bool is_activated = 1;</code>
-     * @return The isActivated.
-     */
-    @java.lang.Override
-    public boolean getIsActivated() {
-      return isActivated_;
-    }
-
-    public static final int LLCFNEBDEJG_FIELD_NUMBER = 20001;
-    private int lLCFNEBDEJG_ = 0;
-    /**
-     * <code>uint32 LLCFNEBDEJG = 20001;</code>
-     * @return The lLCFNEBDEJG.
-     */
-    @java.lang.Override
-    public int getLLCFNEBDEJG() {
-      return lLCFNEBDEJG_;
-    }
-
-    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 8;
-    private int contentCloseTime_ = 0;
-    /**
-     * <code>uint32 content_close_time = 8;</code>
-     * @return The contentCloseTime.
-     */
-    @java.lang.Override
-    public int getContentCloseTime() {
-      return contentCloseTime_;
-    }
-
-    public static final int HLGJOMHPMDA_FIELD_NUMBER = 20002;
-    private int hLGJOMHPMDA_ = 0;
-    /**
-     * <code>uint32 HLGJOMHPMDA = 20002;</code>
-     * @return The hLGJOMHPMDA.
-     */
-    @java.lang.Override
-    public int getHLGJOMHPMDA() {
-      return hLGJOMHPMDA_;
+    public int getPDNKDAKOFIN() {
+      return pDNKDAKOFIN_;
     }
 
     public static final int NEXT_REFRESH_TIME_FIELD_NUMBER = 7;
@@ -310,6 +299,17 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
     @java.lang.Override
     public int getNextRefreshTime() {
       return nextRefreshTime_;
+    }
+
+    public static final int CONTENT_CLOSE_TIME_FIELD_NUMBER = 8;
+    private int contentCloseTime_ = 0;
+    /**
+     * <code>uint32 content_close_time = 8;</code>
+     * @return The contentCloseTime.
+     */
+    @java.lang.Override
+    public int getContentCloseTime() {
+      return contentCloseTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -332,26 +332,26 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       if (isContentClosed_ != false) {
         output.writeBool(2, isContentClosed_);
       }
+      if (oIPGIBMAEHM_ != 0) {
+        output.writeUInt32(3, oIPGIBMAEHM_);
+      }
+      if (jOPFELKHEFC_ != 0) {
+        output.writeUInt32(4, jOPFELKHEFC_);
+      }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetPicNumMap(),
           PicNumMapDefaultEntryHolder.defaultEntry,
           5);
+      if (pDNKDAKOFIN_ != 0) {
+        output.writeUInt32(6, pDNKDAKOFIN_);
+      }
       if (nextRefreshTime_ != 0) {
         output.writeUInt32(7, nextRefreshTime_);
       }
       if (contentCloseTime_ != 0) {
         output.writeUInt32(8, contentCloseTime_);
-      }
-      if (dKHOJDNIKGN_ != 0) {
-        output.writeUInt32(20000, dKHOJDNIKGN_);
-      }
-      if (lLCFNEBDEJG_ != 0) {
-        output.writeUInt32(20001, lLCFNEBDEJG_);
-      }
-      if (hLGJOMHPMDA_ != 0) {
-        output.writeUInt32(20002, hLGJOMHPMDA_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -365,6 +365,14 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(2, isContentClosed_);
       }
+      if (oIPGIBMAEHM_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(3, oIPGIBMAEHM_);
+      }
+      if (jOPFELKHEFC_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, jOPFELKHEFC_);
+      }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetPicNumMap().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
@@ -375,6 +383,10 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
         size += com.google.protobuf.CodedOutputStream
             .computeMessageSize(5, picNumMap__);
       }
+      if (pDNKDAKOFIN_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, pDNKDAKOFIN_);
+      }
       if (nextRefreshTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(7, nextRefreshTime_);
@@ -382,18 +394,6 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       if (contentCloseTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, contentCloseTime_);
-      }
-      if (dKHOJDNIKGN_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, dKHOJDNIKGN_);
-      }
-      if (lLCFNEBDEJG_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, lLCFNEBDEJG_);
-      }
-      if (hLGJOMHPMDA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, hLGJOMHPMDA_);
       }
       return size;
     }
@@ -419,22 +419,22 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       }
       emu.grasscutter.net.proto.BlessingActivityDetailInfoOuterClass.BlessingActivityDetailInfo other = (emu.grasscutter.net.proto.BlessingActivityDetailInfoOuterClass.BlessingActivityDetailInfo) obj;
 
-      if (!internalGetPicNumMap().equals(
-          other.internalGetPicNumMap())) return false;
-      if (getDKHOJDNIKGN()
-          != other.getDKHOJDNIKGN()) return false;
-      if (getIsContentClosed()
-          != other.getIsContentClosed()) return false;
       if (getIsActivated()
           != other.getIsActivated()) return false;
-      if (getLLCFNEBDEJG()
-          != other.getLLCFNEBDEJG()) return false;
-      if (getContentCloseTime()
-          != other.getContentCloseTime()) return false;
-      if (getHLGJOMHPMDA()
-          != other.getHLGJOMHPMDA()) return false;
+      if (getIsContentClosed()
+          != other.getIsContentClosed()) return false;
+      if (getOIPGIBMAEHM()
+          != other.getOIPGIBMAEHM()) return false;
+      if (getJOPFELKHEFC()
+          != other.getJOPFELKHEFC()) return false;
+      if (!internalGetPicNumMap().equals(
+          other.internalGetPicNumMap())) return false;
+      if (getPDNKDAKOFIN()
+          != other.getPDNKDAKOFIN()) return false;
       if (getNextRefreshTime()
           != other.getNextRefreshTime()) return false;
+      if (getContentCloseTime()
+          != other.getContentCloseTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -446,26 +446,26 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_ACTIVATED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsActivated());
+      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsContentClosed());
+      hash = (37 * hash) + OIPGIBMAEHM_FIELD_NUMBER;
+      hash = (53 * hash) + getOIPGIBMAEHM();
+      hash = (37 * hash) + JOPFELKHEFC_FIELD_NUMBER;
+      hash = (53 * hash) + getJOPFELKHEFC();
       if (!internalGetPicNumMap().getMap().isEmpty()) {
         hash = (37 * hash) + PIC_NUM_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetPicNumMap().hashCode();
       }
-      hash = (37 * hash) + DKHOJDNIKGN_FIELD_NUMBER;
-      hash = (53 * hash) + getDKHOJDNIKGN();
-      hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsContentClosed());
-      hash = (37 * hash) + IS_ACTIVATED_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsActivated());
-      hash = (37 * hash) + LLCFNEBDEJG_FIELD_NUMBER;
-      hash = (53 * hash) + getLLCFNEBDEJG();
-      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getContentCloseTime();
-      hash = (37 * hash) + HLGJOMHPMDA_FIELD_NUMBER;
-      hash = (53 * hash) + getHLGJOMHPMDA();
+      hash = (37 * hash) + PDNKDAKOFIN_FIELD_NUMBER;
+      hash = (53 * hash) + getPDNKDAKOFIN();
       hash = (37 * hash) + NEXT_REFRESH_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getNextRefreshTime();
+      hash = (37 * hash) + CONTENT_CLOSE_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getContentCloseTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -619,14 +619,14 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutablePicNumMap().clear();
-        dKHOJDNIKGN_ = 0;
-        isContentClosed_ = false;
         isActivated_ = false;
-        lLCFNEBDEJG_ = 0;
-        contentCloseTime_ = 0;
-        hLGJOMHPMDA_ = 0;
+        isContentClosed_ = false;
+        oIPGIBMAEHM_ = 0;
+        jOPFELKHEFC_ = 0;
+        internalGetMutablePicNumMap().clear();
+        pDNKDAKOFIN_ = 0;
         nextRefreshTime_ = 0;
+        contentCloseTime_ = 0;
         return this;
       }
 
@@ -661,29 +661,29 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       private void buildPartial0(emu.grasscutter.net.proto.BlessingActivityDetailInfoOuterClass.BlessingActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.isActivated_ = isActivated_;
+        }
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.isContentClosed_ = isContentClosed_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.oIPGIBMAEHM_ = oIPGIBMAEHM_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.jOPFELKHEFC_ = jOPFELKHEFC_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.picNumMap_ = internalGetPicNumMap();
           result.picNumMap_.makeImmutable();
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.dKHOJDNIKGN_ = dKHOJDNIKGN_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isContentClosed_ = isContentClosed_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isActivated_ = isActivated_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.lLCFNEBDEJG_ = lLCFNEBDEJG_;
-        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.contentCloseTime_ = contentCloseTime_;
+          result.pDNKDAKOFIN_ = pDNKDAKOFIN_;
         }
         if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.hLGJOMHPMDA_ = hLGJOMHPMDA_;
+          result.nextRefreshTime_ = nextRefreshTime_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
-          result.nextRefreshTime_ = nextRefreshTime_;
+          result.contentCloseTime_ = contentCloseTime_;
         }
       }
 
@@ -699,29 +699,29 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BlessingActivityDetailInfoOuterClass.BlessingActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.BlessingActivityDetailInfoOuterClass.BlessingActivityDetailInfo.getDefaultInstance()) return this;
-        internalGetMutablePicNumMap().mergeFrom(
-            other.internalGetPicNumMap());
-        bitField0_ |= 0x00000001;
-        if (other.getDKHOJDNIKGN() != 0) {
-          setDKHOJDNIKGN(other.getDKHOJDNIKGN());
+        if (other.getIsActivated() != false) {
+          setIsActivated(other.getIsActivated());
         }
         if (other.getIsContentClosed() != false) {
           setIsContentClosed(other.getIsContentClosed());
         }
-        if (other.getIsActivated() != false) {
-          setIsActivated(other.getIsActivated());
+        if (other.getOIPGIBMAEHM() != 0) {
+          setOIPGIBMAEHM(other.getOIPGIBMAEHM());
         }
-        if (other.getLLCFNEBDEJG() != 0) {
-          setLLCFNEBDEJG(other.getLLCFNEBDEJG());
+        if (other.getJOPFELKHEFC() != 0) {
+          setJOPFELKHEFC(other.getJOPFELKHEFC());
         }
-        if (other.getContentCloseTime() != 0) {
-          setContentCloseTime(other.getContentCloseTime());
-        }
-        if (other.getHLGJOMHPMDA() != 0) {
-          setHLGJOMHPMDA(other.getHLGJOMHPMDA());
+        internalGetMutablePicNumMap().mergeFrom(
+            other.internalGetPicNumMap());
+        bitField0_ |= 0x00000010;
+        if (other.getPDNKDAKOFIN() != 0) {
+          setPDNKDAKOFIN(other.getPDNKDAKOFIN());
         }
         if (other.getNextRefreshTime() != 0) {
           setNextRefreshTime(other.getNextRefreshTime());
+        }
+        if (other.getContentCloseTime() != 0) {
+          setContentCloseTime(other.getContentCloseTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -749,48 +749,48 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
                 break;
               case 8: {
                 isActivated_ = input.readBool();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isContentClosed_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
+              case 24: {
+                oIPGIBMAEHM_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 24
+              case 32: {
+                jOPFELKHEFC_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 32
               case 42: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 picNumMap__ = input.readMessage(
                     PicNumMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
                 internalGetMutablePicNumMap().getMutableMap().put(
                     picNumMap__.getKey(), picNumMap__.getValue());
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 42
+              case 48: {
+                pDNKDAKOFIN_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               case 56: {
                 nextRefreshTime_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
+                bitField0_ |= 0x00000040;
                 break;
               } // case 56
               case 64: {
                 contentCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000080;
                 break;
               } // case 64
-              case 160000: {
-                dKHOJDNIKGN_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 160000
-              case 160008: {
-                lLCFNEBDEJG_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 160008
-              case 160016: {
-                hLGJOMHPMDA_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 160016
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -807,6 +807,134 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
         return this;
       }
       private int bitField0_;
+
+      private boolean isActivated_ ;
+      /**
+       * <code>bool is_activated = 1;</code>
+       * @return The isActivated.
+       */
+      @java.lang.Override
+      public boolean getIsActivated() {
+        return isActivated_;
+      }
+      /**
+       * <code>bool is_activated = 1;</code>
+       * @param value The isActivated to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsActivated(boolean value) {
+
+        isActivated_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_activated = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsActivated() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isActivated_ = false;
+        onChanged();
+        return this;
+      }
+
+      private boolean isContentClosed_ ;
+      /**
+       * <code>bool is_content_closed = 2;</code>
+       * @return The isContentClosed.
+       */
+      @java.lang.Override
+      public boolean getIsContentClosed() {
+        return isContentClosed_;
+      }
+      /**
+       * <code>bool is_content_closed = 2;</code>
+       * @param value The isContentClosed to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsContentClosed(boolean value) {
+
+        isContentClosed_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_content_closed = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsContentClosed() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isContentClosed_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int oIPGIBMAEHM_ ;
+      /**
+       * <code>uint32 OIPGIBMAEHM = 3;</code>
+       * @return The oIPGIBMAEHM.
+       */
+      @java.lang.Override
+      public int getOIPGIBMAEHM() {
+        return oIPGIBMAEHM_;
+      }
+      /**
+       * <code>uint32 OIPGIBMAEHM = 3;</code>
+       * @param value The oIPGIBMAEHM to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOIPGIBMAEHM(int value) {
+
+        oIPGIBMAEHM_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 OIPGIBMAEHM = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOIPGIBMAEHM() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        oIPGIBMAEHM_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int jOPFELKHEFC_ ;
+      /**
+       * <code>uint32 JOPFELKHEFC = 4;</code>
+       * @return The jOPFELKHEFC.
+       */
+      @java.lang.Override
+      public int getJOPFELKHEFC() {
+        return jOPFELKHEFC_;
+      }
+      /**
+       * <code>uint32 JOPFELKHEFC = 4;</code>
+       * @param value The jOPFELKHEFC to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJOPFELKHEFC(int value) {
+
+        jOPFELKHEFC_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JOPFELKHEFC = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJOPFELKHEFC() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        jOPFELKHEFC_ = 0;
+        onChanged();
+        return this;
+      }
 
       private com.google.protobuf.MapField<
           java.lang.Integer, java.lang.Integer> picNumMap_;
@@ -827,7 +955,7 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
         if (!picNumMap_.isMutable()) {
           picNumMap_ = picNumMap_.copy();
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000010;
         onChanged();
         return picNumMap_;
       }
@@ -885,7 +1013,7 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
         return map.get(key);
       }
       public Builder clearPicNumMap() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000010);
         internalGetMutablePicNumMap().getMutableMap()
             .clear();
         return this;
@@ -906,7 +1034,7 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       @java.lang.Deprecated
       public java.util.Map<java.lang.Integer, java.lang.Integer>
           getMutablePicNumMap() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000010;
         return internalGetMutablePicNumMap().getMutableMap();
       }
       /**
@@ -919,7 +1047,7 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
 
         internalGetMutablePicNumMap().getMutableMap()
             .put(key, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000010;
         return this;
       }
       /**
@@ -929,198 +1057,38 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
           java.util.Map<java.lang.Integer, java.lang.Integer> values) {
         internalGetMutablePicNumMap().getMutableMap()
             .putAll(values);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-
-      private int dKHOJDNIKGN_ ;
-      /**
-       * <code>uint32 DKHOJDNIKGN = 20000;</code>
-       * @return The dKHOJDNIKGN.
-       */
-      @java.lang.Override
-      public int getDKHOJDNIKGN() {
-        return dKHOJDNIKGN_;
-      }
-      /**
-       * <code>uint32 DKHOJDNIKGN = 20000;</code>
-       * @param value The dKHOJDNIKGN to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDKHOJDNIKGN(int value) {
-
-        dKHOJDNIKGN_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 DKHOJDNIKGN = 20000;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDKHOJDNIKGN() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        dKHOJDNIKGN_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isContentClosed_ ;
-      /**
-       * <code>bool is_content_closed = 2;</code>
-       * @return The isContentClosed.
-       */
-      @java.lang.Override
-      public boolean getIsContentClosed() {
-        return isContentClosed_;
-      }
-      /**
-       * <code>bool is_content_closed = 2;</code>
-       * @param value The isContentClosed to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsContentClosed(boolean value) {
-
-        isContentClosed_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_content_closed = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsContentClosed() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isContentClosed_ = false;
-        onChanged();
-        return this;
-      }
-
-      private boolean isActivated_ ;
-      /**
-       * <code>bool is_activated = 1;</code>
-       * @return The isActivated.
-       */
-      @java.lang.Override
-      public boolean getIsActivated() {
-        return isActivated_;
-      }
-      /**
-       * <code>bool is_activated = 1;</code>
-       * @param value The isActivated to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsActivated(boolean value) {
-
-        isActivated_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_activated = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsActivated() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isActivated_ = false;
-        onChanged();
-        return this;
-      }
-
-      private int lLCFNEBDEJG_ ;
-      /**
-       * <code>uint32 LLCFNEBDEJG = 20001;</code>
-       * @return The lLCFNEBDEJG.
-       */
-      @java.lang.Override
-      public int getLLCFNEBDEJG() {
-        return lLCFNEBDEJG_;
-      }
-      /**
-       * <code>uint32 LLCFNEBDEJG = 20001;</code>
-       * @param value The lLCFNEBDEJG to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLLCFNEBDEJG(int value) {
-
-        lLCFNEBDEJG_ = value;
         bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 LLCFNEBDEJG = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLLCFNEBDEJG() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        lLCFNEBDEJG_ = 0;
-        onChanged();
         return this;
       }
 
-      private int contentCloseTime_ ;
+      private int pDNKDAKOFIN_ ;
       /**
-       * <code>uint32 content_close_time = 8;</code>
-       * @return The contentCloseTime.
+       * <code>uint32 PDNKDAKOFIN = 6;</code>
+       * @return The pDNKDAKOFIN.
        */
       @java.lang.Override
-      public int getContentCloseTime() {
-        return contentCloseTime_;
+      public int getPDNKDAKOFIN() {
+        return pDNKDAKOFIN_;
       }
       /**
-       * <code>uint32 content_close_time = 8;</code>
-       * @param value The contentCloseTime to set.
+       * <code>uint32 PDNKDAKOFIN = 6;</code>
+       * @param value The pDNKDAKOFIN to set.
        * @return This builder for chaining.
        */
-      public Builder setContentCloseTime(int value) {
+      public Builder setPDNKDAKOFIN(int value) {
 
-        contentCloseTime_ = value;
+        pDNKDAKOFIN_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 content_close_time = 8;</code>
+       * <code>uint32 PDNKDAKOFIN = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearContentCloseTime() {
+      public Builder clearPDNKDAKOFIN() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        contentCloseTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int hLGJOMHPMDA_ ;
-      /**
-       * <code>uint32 HLGJOMHPMDA = 20002;</code>
-       * @return The hLGJOMHPMDA.
-       */
-      @java.lang.Override
-      public int getHLGJOMHPMDA() {
-        return hLGJOMHPMDA_;
-      }
-      /**
-       * <code>uint32 HLGJOMHPMDA = 20002;</code>
-       * @param value The hLGJOMHPMDA to set.
-       * @return This builder for chaining.
-       */
-      public Builder setHLGJOMHPMDA(int value) {
-
-        hLGJOMHPMDA_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 HLGJOMHPMDA = 20002;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearHLGJOMHPMDA() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        hLGJOMHPMDA_ = 0;
+        pDNKDAKOFIN_ = 0;
         onChanged();
         return this;
       }
@@ -1142,7 +1110,7 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       public Builder setNextRefreshTime(int value) {
 
         nextRefreshTime_ = value;
-        bitField0_ |= 0x00000080;
+        bitField0_ |= 0x00000040;
         onChanged();
         return this;
       }
@@ -1151,8 +1119,40 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
        * @return This builder for chaining.
        */
       public Builder clearNextRefreshTime() {
-        bitField0_ = (bitField0_ & ~0x00000080);
+        bitField0_ = (bitField0_ & ~0x00000040);
         nextRefreshTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int contentCloseTime_ ;
+      /**
+       * <code>uint32 content_close_time = 8;</code>
+       * @return The contentCloseTime.
+       */
+      @java.lang.Override
+      public int getContentCloseTime() {
+        return contentCloseTime_;
+      }
+      /**
+       * <code>uint32 content_close_time = 8;</code>
+       * @param value The contentCloseTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setContentCloseTime(int value) {
+
+        contentCloseTime_ = value;
+        bitField0_ |= 0x00000080;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 content_close_time = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearContentCloseTime() {
+        bitField0_ = (bitField0_ & ~0x00000080);
+        contentCloseTime_ = 0;
         onChanged();
         return this;
       }
@@ -1227,16 +1227,16 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n BlessingActivityDetailInfo.proto\"\274\002\n\032B" +
-      "lessingActivityDetailInfo\022?\n\013pic_num_map" +
-      "\030\005 \003(\0132*.BlessingActivityDetailInfo.PicN" +
-      "umMapEntry\022\025\n\013DKHOJDNIKGN\030\240\234\001 \001(\r\022\031\n\021is_" +
-      "content_closed\030\002 \001(\010\022\024\n\014is_activated\030\001 \001" +
-      "(\010\022\025\n\013LLCFNEBDEJG\030\241\234\001 \001(\r\022\032\n\022content_clo" +
-      "se_time\030\010 \001(\r\022\025\n\013HLGJOMHPMDA\030\242\234\001 \001(\r\022\031\n\021" +
-      "next_refresh_time\030\007 \001(\r\0320\n\016PicNumMapEntr" +
-      "y\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu" +
-      ".grasscutter.net.protob\006proto3"
+      "\n BlessingActivityDetailInfo.proto\"\266\002\n\032B" +
+      "lessingActivityDetailInfo\022\024\n\014is_activate" +
+      "d\030\001 \001(\010\022\031\n\021is_content_closed\030\002 \001(\010\022\023\n\013OI" +
+      "PGIBMAEHM\030\003 \001(\r\022\023\n\013JOPFELKHEFC\030\004 \001(\r\022?\n\013" +
+      "pic_num_map\030\005 \003(\0132*.BlessingActivityDeta" +
+      "ilInfo.PicNumMapEntry\022\023\n\013PDNKDAKOFIN\030\006 \001" +
+      "(\r\022\031\n\021next_refresh_time\030\007 \001(\r\022\032\n\022content" +
+      "_close_time\030\010 \001(\r\0320\n\016PicNumMapEntry\022\013\n\003k" +
+      "ey\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grass" +
+      "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1247,7 +1247,7 @@ public final class BlessingActivityDetailInfoOuterClass extends com.google.proto
     internal_static_BlessingActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BlessingActivityDetailInfo_descriptor,
-        new java.lang.String[] { "PicNumMap", "DKHOJDNIKGN", "IsContentClosed", "IsActivated", "LLCFNEBDEJG", "ContentCloseTime", "HLGJOMHPMDA", "NextRefreshTime", });
+        new java.lang.String[] { "IsActivated", "IsContentClosed", "OIPGIBMAEHM", "JOPFELKHEFC", "PicNumMap", "PDNKDAKOFIN", "NextRefreshTime", "ContentCloseTime", });
     internal_static_BlessingActivityDetailInfo_PicNumMapEntry_descriptor =
       internal_static_BlessingActivityDetailInfo_descriptor.getNestedType(0);
     internal_static_BlessingActivityDetailInfo_PicNumMapEntry_fieldAccessorTable = new

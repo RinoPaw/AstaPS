@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondPartyMemberInfo.proto";
+import "_DungeonInfo.proto";
+import "_InitInfo.proto";
+import "_MemberLeaveInfo.proto";
+import "_NewConfigInfo.proto";
+
+message BeyondRoomChangePayload {
+  oneof detail {
+    BeyondPartyMemberInfo new_captain = 578;
+    _MemberLeaveInfo member_leave_info = 1101;
+    _DungeonInfo dungeon_info = 1129;
+    BeyondPartyMemberInfo new_member_info = 1192;
+    BeyondPartyMemberInfo new_member = 1344;
+    bool is_in_new_beyond_room = 1365;
+    _NewConfigInfo new_config_info = 1577;
+    _InitInfo init_info = 2040;
+  }
+}

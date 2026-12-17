@@ -4,7 +4,8 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "Shop.proto";
 
+// CmdId: 23700
 message _GetShopBatchRsp {
-  repeated Shop _shop_list = 10;
   int32 retcode = 2;
+  repeated Shop _shop_list = 5;
 }

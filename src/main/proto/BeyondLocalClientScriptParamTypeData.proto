@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondClientScriptExtendParam.proto";
+import "BeyondLocalClientFrogprintParamTypeData.proto";
+
+message BeyondLocalClientScriptParamTypeData {
+  BeyondClientScriptExtendParam param_type = 1;
+  BeyondLocalClientFrogprintParamTypeData JKIANBKJBCA = 2;
+}

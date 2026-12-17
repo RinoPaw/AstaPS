@@ -31,34 +31,34 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool BOIHOPPLALD = 20000;</code>
-     * @return The bOIHOPPLALD.
+     * <code>bool PNBIDFBDMIJ = 1;</code>
+     * @return The pNBIDFBDMIJ.
      */
-    boolean getBOIHOPPLALD();
+    boolean getPNBIDFBDMIJ();
 
     /**
-     * <code>bool GLKCHOEPIMG = 20001;</code>
-     * @return The gLKCHOEPIMG.
+     * <code>bool IPGOIPJNEDJ = 2;</code>
+     * @return The iPGOIPJNEDJ.
      */
-    boolean getGLKCHOEPIMG();
+    boolean getIPGOIPJNEDJ();
 
     /**
-     * <code>bool IEJPCJBKNKB = 20002;</code>
-     * @return The iEJPCJBKNKB.
+     * <code>bool ICBIDJADCIB = 3;</code>
+     * @return The iCBIDJADCIB.
      */
-    boolean getIEJPCJBKNKB();
+    boolean getICBIDJADCIB();
 
     /**
-     * <code>bool ANNOAJOENIO = 20003;</code>
-     * @return The aNNOAJOENIO.
+     * <code>bool KHPBOOJCKAI = 4;</code>
+     * @return The kHPBOOJCKAI.
      */
-    boolean getANNOAJOENIO();
+    boolean getKHPBOOJCKAI();
 
     /**
-     * <code>bool GFFLMACGCPO = 20004;</code>
-     * @return The gFFLMACGCPO.
+     * <code>bool BCPEEKNJBIH = 5;</code>
+     * @return The bCPEEKNJBIH.
      */
-    boolean getGFFLMACGCPO();
+    boolean getBCPEEKNJBIH();
   }
   /**
    * Protobuf type {@code _SpecialStateDoSkill}
@@ -102,59 +102,59 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
               emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.class, emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.Builder.class);
     }
 
-    public static final int BOIHOPPLALD_FIELD_NUMBER = 20000;
-    private boolean bOIHOPPLALD_ = false;
+    public static final int PNBIDFBDMIJ_FIELD_NUMBER = 1;
+    private boolean pNBIDFBDMIJ_ = false;
     /**
-     * <code>bool BOIHOPPLALD = 20000;</code>
-     * @return The bOIHOPPLALD.
+     * <code>bool PNBIDFBDMIJ = 1;</code>
+     * @return The pNBIDFBDMIJ.
      */
     @java.lang.Override
-    public boolean getBOIHOPPLALD() {
-      return bOIHOPPLALD_;
+    public boolean getPNBIDFBDMIJ() {
+      return pNBIDFBDMIJ_;
     }
 
-    public static final int GLKCHOEPIMG_FIELD_NUMBER = 20001;
-    private boolean gLKCHOEPIMG_ = false;
+    public static final int IPGOIPJNEDJ_FIELD_NUMBER = 2;
+    private boolean iPGOIPJNEDJ_ = false;
     /**
-     * <code>bool GLKCHOEPIMG = 20001;</code>
-     * @return The gLKCHOEPIMG.
+     * <code>bool IPGOIPJNEDJ = 2;</code>
+     * @return The iPGOIPJNEDJ.
      */
     @java.lang.Override
-    public boolean getGLKCHOEPIMG() {
-      return gLKCHOEPIMG_;
+    public boolean getIPGOIPJNEDJ() {
+      return iPGOIPJNEDJ_;
     }
 
-    public static final int IEJPCJBKNKB_FIELD_NUMBER = 20002;
-    private boolean iEJPCJBKNKB_ = false;
+    public static final int ICBIDJADCIB_FIELD_NUMBER = 3;
+    private boolean iCBIDJADCIB_ = false;
     /**
-     * <code>bool IEJPCJBKNKB = 20002;</code>
-     * @return The iEJPCJBKNKB.
+     * <code>bool ICBIDJADCIB = 3;</code>
+     * @return The iCBIDJADCIB.
      */
     @java.lang.Override
-    public boolean getIEJPCJBKNKB() {
-      return iEJPCJBKNKB_;
+    public boolean getICBIDJADCIB() {
+      return iCBIDJADCIB_;
     }
 
-    public static final int ANNOAJOENIO_FIELD_NUMBER = 20003;
-    private boolean aNNOAJOENIO_ = false;
+    public static final int KHPBOOJCKAI_FIELD_NUMBER = 4;
+    private boolean kHPBOOJCKAI_ = false;
     /**
-     * <code>bool ANNOAJOENIO = 20003;</code>
-     * @return The aNNOAJOENIO.
+     * <code>bool KHPBOOJCKAI = 4;</code>
+     * @return The kHPBOOJCKAI.
      */
     @java.lang.Override
-    public boolean getANNOAJOENIO() {
-      return aNNOAJOENIO_;
+    public boolean getKHPBOOJCKAI() {
+      return kHPBOOJCKAI_;
     }
 
-    public static final int GFFLMACGCPO_FIELD_NUMBER = 20004;
-    private boolean gFFLMACGCPO_ = false;
+    public static final int BCPEEKNJBIH_FIELD_NUMBER = 5;
+    private boolean bCPEEKNJBIH_ = false;
     /**
-     * <code>bool GFFLMACGCPO = 20004;</code>
-     * @return The gFFLMACGCPO.
+     * <code>bool BCPEEKNJBIH = 5;</code>
+     * @return The bCPEEKNJBIH.
      */
     @java.lang.Override
-    public boolean getGFFLMACGCPO() {
-      return gFFLMACGCPO_;
+    public boolean getBCPEEKNJBIH() {
+      return bCPEEKNJBIH_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -171,44 +171,44 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (bOIHOPPLALD_ != false) {
-        output.writeBool(20000, bOIHOPPLALD_);
+      if (pNBIDFBDMIJ_ != false) {
+        output.writeBool(1, pNBIDFBDMIJ_);
       }
-      if (gLKCHOEPIMG_ != false) {
-        output.writeBool(20001, gLKCHOEPIMG_);
+      if (iPGOIPJNEDJ_ != false) {
+        output.writeBool(2, iPGOIPJNEDJ_);
       }
-      if (iEJPCJBKNKB_ != false) {
-        output.writeBool(20002, iEJPCJBKNKB_);
+      if (iCBIDJADCIB_ != false) {
+        output.writeBool(3, iCBIDJADCIB_);
       }
-      if (aNNOAJOENIO_ != false) {
-        output.writeBool(20003, aNNOAJOENIO_);
+      if (kHPBOOJCKAI_ != false) {
+        output.writeBool(4, kHPBOOJCKAI_);
       }
-      if (gFFLMACGCPO_ != false) {
-        output.writeBool(20004, gFFLMACGCPO_);
+      if (bCPEEKNJBIH_ != false) {
+        output.writeBool(5, bCPEEKNJBIH_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (bOIHOPPLALD_ != false) {
+      if (pNBIDFBDMIJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, bOIHOPPLALD_);
+          .computeBoolSize(1, pNBIDFBDMIJ_);
       }
-      if (gLKCHOEPIMG_ != false) {
+      if (iPGOIPJNEDJ_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, gLKCHOEPIMG_);
+          .computeBoolSize(2, iPGOIPJNEDJ_);
       }
-      if (iEJPCJBKNKB_ != false) {
+      if (iCBIDJADCIB_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20002, iEJPCJBKNKB_);
+          .computeBoolSize(3, iCBIDJADCIB_);
       }
-      if (aNNOAJOENIO_ != false) {
+      if (kHPBOOJCKAI_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20003, aNNOAJOENIO_);
+          .computeBoolSize(4, kHPBOOJCKAI_);
       }
-      if (gFFLMACGCPO_ != false) {
+      if (bCPEEKNJBIH_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20004, gFFLMACGCPO_);
+          .computeBoolSize(5, bCPEEKNJBIH_);
       }
       return size;
     }
@@ -234,16 +234,16 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
       }
       emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill other = (emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill) obj;
 
-      if (getBOIHOPPLALD()
-          != other.getBOIHOPPLALD()) return false;
-      if (getGLKCHOEPIMG()
-          != other.getGLKCHOEPIMG()) return false;
-      if (getIEJPCJBKNKB()
-          != other.getIEJPCJBKNKB()) return false;
-      if (getANNOAJOENIO()
-          != other.getANNOAJOENIO()) return false;
-      if (getGFFLMACGCPO()
-          != other.getGFFLMACGCPO()) return false;
+      if (getPNBIDFBDMIJ()
+          != other.getPNBIDFBDMIJ()) return false;
+      if (getIPGOIPJNEDJ()
+          != other.getIPGOIPJNEDJ()) return false;
+      if (getICBIDJADCIB()
+          != other.getICBIDJADCIB()) return false;
+      if (getKHPBOOJCKAI()
+          != other.getKHPBOOJCKAI()) return false;
+      if (getBCPEEKNJBIH()
+          != other.getBCPEEKNJBIH()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,21 +255,21 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + BOIHOPPLALD_FIELD_NUMBER;
+      hash = (37 * hash) + PNBIDFBDMIJ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getBOIHOPPLALD());
-      hash = (37 * hash) + GLKCHOEPIMG_FIELD_NUMBER;
+          getPNBIDFBDMIJ());
+      hash = (37 * hash) + IPGOIPJNEDJ_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getGLKCHOEPIMG());
-      hash = (37 * hash) + IEJPCJBKNKB_FIELD_NUMBER;
+          getIPGOIPJNEDJ());
+      hash = (37 * hash) + ICBIDJADCIB_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIEJPCJBKNKB());
-      hash = (37 * hash) + ANNOAJOENIO_FIELD_NUMBER;
+          getICBIDJADCIB());
+      hash = (37 * hash) + KHPBOOJCKAI_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getANNOAJOENIO());
-      hash = (37 * hash) + GFFLMACGCPO_FIELD_NUMBER;
+          getKHPBOOJCKAI());
+      hash = (37 * hash) + BCPEEKNJBIH_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getGFFLMACGCPO());
+          getBCPEEKNJBIH());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -401,11 +401,11 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        bOIHOPPLALD_ = false;
-        gLKCHOEPIMG_ = false;
-        iEJPCJBKNKB_ = false;
-        aNNOAJOENIO_ = false;
-        gFFLMACGCPO_ = false;
+        pNBIDFBDMIJ_ = false;
+        iPGOIPJNEDJ_ = false;
+        iCBIDJADCIB_ = false;
+        kHPBOOJCKAI_ = false;
+        bCPEEKNJBIH_ = false;
         return this;
       }
 
@@ -440,19 +440,19 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
       private void buildPartial0(emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.bOIHOPPLALD_ = bOIHOPPLALD_;
+          result.pNBIDFBDMIJ_ = pNBIDFBDMIJ_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gLKCHOEPIMG_ = gLKCHOEPIMG_;
+          result.iPGOIPJNEDJ_ = iPGOIPJNEDJ_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.iEJPCJBKNKB_ = iEJPCJBKNKB_;
+          result.iCBIDJADCIB_ = iCBIDJADCIB_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.aNNOAJOENIO_ = aNNOAJOENIO_;
+          result.kHPBOOJCKAI_ = kHPBOOJCKAI_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.gFFLMACGCPO_ = gFFLMACGCPO_;
+          result.bCPEEKNJBIH_ = bCPEEKNJBIH_;
         }
       }
 
@@ -468,20 +468,20 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill other) {
         if (other == emu.grasscutter.net.proto.SpecialStateDoSkill._SpecialStateDoSkill.getDefaultInstance()) return this;
-        if (other.getBOIHOPPLALD() != false) {
-          setBOIHOPPLALD(other.getBOIHOPPLALD());
+        if (other.getPNBIDFBDMIJ() != false) {
+          setPNBIDFBDMIJ(other.getPNBIDFBDMIJ());
         }
-        if (other.getGLKCHOEPIMG() != false) {
-          setGLKCHOEPIMG(other.getGLKCHOEPIMG());
+        if (other.getIPGOIPJNEDJ() != false) {
+          setIPGOIPJNEDJ(other.getIPGOIPJNEDJ());
         }
-        if (other.getIEJPCJBKNKB() != false) {
-          setIEJPCJBKNKB(other.getIEJPCJBKNKB());
+        if (other.getICBIDJADCIB() != false) {
+          setICBIDJADCIB(other.getICBIDJADCIB());
         }
-        if (other.getANNOAJOENIO() != false) {
-          setANNOAJOENIO(other.getANNOAJOENIO());
+        if (other.getKHPBOOJCKAI() != false) {
+          setKHPBOOJCKAI(other.getKHPBOOJCKAI());
         }
-        if (other.getGFFLMACGCPO() != false) {
-          setGFFLMACGCPO(other.getGFFLMACGCPO());
+        if (other.getBCPEEKNJBIH() != false) {
+          setBCPEEKNJBIH(other.getBCPEEKNJBIH());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -507,31 +507,31 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                bOIHOPPLALD_ = input.readBool();
+              case 8: {
+                pNBIDFBDMIJ_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
-              case 160008: {
-                gLKCHOEPIMG_ = input.readBool();
+              } // case 8
+              case 16: {
+                iPGOIPJNEDJ_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160008
-              case 160016: {
-                iEJPCJBKNKB_ = input.readBool();
+              } // case 16
+              case 24: {
+                iCBIDJADCIB_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160016
-              case 160024: {
-                aNNOAJOENIO_ = input.readBool();
+              } // case 24
+              case 32: {
+                kHPBOOJCKAI_ = input.readBool();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160024
-              case 160032: {
-                gFFLMACGCPO_ = input.readBool();
+              } // case 32
+              case 40: {
+                bCPEEKNJBIH_ = input.readBool();
                 bitField0_ |= 0x00000010;
                 break;
-              } // case 160032
+              } // case 40
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -549,162 +549,162 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
       }
       private int bitField0_;
 
-      private boolean bOIHOPPLALD_ ;
+      private boolean pNBIDFBDMIJ_ ;
       /**
-       * <code>bool BOIHOPPLALD = 20000;</code>
-       * @return The bOIHOPPLALD.
+       * <code>bool PNBIDFBDMIJ = 1;</code>
+       * @return The pNBIDFBDMIJ.
        */
       @java.lang.Override
-      public boolean getBOIHOPPLALD() {
-        return bOIHOPPLALD_;
+      public boolean getPNBIDFBDMIJ() {
+        return pNBIDFBDMIJ_;
       }
       /**
-       * <code>bool BOIHOPPLALD = 20000;</code>
-       * @param value The bOIHOPPLALD to set.
+       * <code>bool PNBIDFBDMIJ = 1;</code>
+       * @param value The pNBIDFBDMIJ to set.
        * @return This builder for chaining.
        */
-      public Builder setBOIHOPPLALD(boolean value) {
+      public Builder setPNBIDFBDMIJ(boolean value) {
 
-        bOIHOPPLALD_ = value;
+        pNBIDFBDMIJ_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool BOIHOPPLALD = 20000;</code>
+       * <code>bool PNBIDFBDMIJ = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBOIHOPPLALD() {
+      public Builder clearPNBIDFBDMIJ() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        bOIHOPPLALD_ = false;
+        pNBIDFBDMIJ_ = false;
         onChanged();
         return this;
       }
 
-      private boolean gLKCHOEPIMG_ ;
+      private boolean iPGOIPJNEDJ_ ;
       /**
-       * <code>bool GLKCHOEPIMG = 20001;</code>
-       * @return The gLKCHOEPIMG.
+       * <code>bool IPGOIPJNEDJ = 2;</code>
+       * @return The iPGOIPJNEDJ.
        */
       @java.lang.Override
-      public boolean getGLKCHOEPIMG() {
-        return gLKCHOEPIMG_;
+      public boolean getIPGOIPJNEDJ() {
+        return iPGOIPJNEDJ_;
       }
       /**
-       * <code>bool GLKCHOEPIMG = 20001;</code>
-       * @param value The gLKCHOEPIMG to set.
+       * <code>bool IPGOIPJNEDJ = 2;</code>
+       * @param value The iPGOIPJNEDJ to set.
        * @return This builder for chaining.
        */
-      public Builder setGLKCHOEPIMG(boolean value) {
+      public Builder setIPGOIPJNEDJ(boolean value) {
 
-        gLKCHOEPIMG_ = value;
+        iPGOIPJNEDJ_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool GLKCHOEPIMG = 20001;</code>
+       * <code>bool IPGOIPJNEDJ = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGLKCHOEPIMG() {
+      public Builder clearIPGOIPJNEDJ() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        gLKCHOEPIMG_ = false;
+        iPGOIPJNEDJ_ = false;
         onChanged();
         return this;
       }
 
-      private boolean iEJPCJBKNKB_ ;
+      private boolean iCBIDJADCIB_ ;
       /**
-       * <code>bool IEJPCJBKNKB = 20002;</code>
-       * @return The iEJPCJBKNKB.
+       * <code>bool ICBIDJADCIB = 3;</code>
+       * @return The iCBIDJADCIB.
        */
       @java.lang.Override
-      public boolean getIEJPCJBKNKB() {
-        return iEJPCJBKNKB_;
+      public boolean getICBIDJADCIB() {
+        return iCBIDJADCIB_;
       }
       /**
-       * <code>bool IEJPCJBKNKB = 20002;</code>
-       * @param value The iEJPCJBKNKB to set.
+       * <code>bool ICBIDJADCIB = 3;</code>
+       * @param value The iCBIDJADCIB to set.
        * @return This builder for chaining.
        */
-      public Builder setIEJPCJBKNKB(boolean value) {
+      public Builder setICBIDJADCIB(boolean value) {
 
-        iEJPCJBKNKB_ = value;
+        iCBIDJADCIB_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>bool IEJPCJBKNKB = 20002;</code>
+       * <code>bool ICBIDJADCIB = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIEJPCJBKNKB() {
+      public Builder clearICBIDJADCIB() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        iEJPCJBKNKB_ = false;
+        iCBIDJADCIB_ = false;
         onChanged();
         return this;
       }
 
-      private boolean aNNOAJOENIO_ ;
+      private boolean kHPBOOJCKAI_ ;
       /**
-       * <code>bool ANNOAJOENIO = 20003;</code>
-       * @return The aNNOAJOENIO.
+       * <code>bool KHPBOOJCKAI = 4;</code>
+       * @return The kHPBOOJCKAI.
        */
       @java.lang.Override
-      public boolean getANNOAJOENIO() {
-        return aNNOAJOENIO_;
+      public boolean getKHPBOOJCKAI() {
+        return kHPBOOJCKAI_;
       }
       /**
-       * <code>bool ANNOAJOENIO = 20003;</code>
-       * @param value The aNNOAJOENIO to set.
+       * <code>bool KHPBOOJCKAI = 4;</code>
+       * @param value The kHPBOOJCKAI to set.
        * @return This builder for chaining.
        */
-      public Builder setANNOAJOENIO(boolean value) {
+      public Builder setKHPBOOJCKAI(boolean value) {
 
-        aNNOAJOENIO_ = value;
+        kHPBOOJCKAI_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool ANNOAJOENIO = 20003;</code>
+       * <code>bool KHPBOOJCKAI = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearANNOAJOENIO() {
+      public Builder clearKHPBOOJCKAI() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        aNNOAJOENIO_ = false;
+        kHPBOOJCKAI_ = false;
         onChanged();
         return this;
       }
 
-      private boolean gFFLMACGCPO_ ;
+      private boolean bCPEEKNJBIH_ ;
       /**
-       * <code>bool GFFLMACGCPO = 20004;</code>
-       * @return The gFFLMACGCPO.
+       * <code>bool BCPEEKNJBIH = 5;</code>
+       * @return The bCPEEKNJBIH.
        */
       @java.lang.Override
-      public boolean getGFFLMACGCPO() {
-        return gFFLMACGCPO_;
+      public boolean getBCPEEKNJBIH() {
+        return bCPEEKNJBIH_;
       }
       /**
-       * <code>bool GFFLMACGCPO = 20004;</code>
-       * @param value The gFFLMACGCPO to set.
+       * <code>bool BCPEEKNJBIH = 5;</code>
+       * @param value The bCPEEKNJBIH to set.
        * @return This builder for chaining.
        */
-      public Builder setGFFLMACGCPO(boolean value) {
+      public Builder setBCPEEKNJBIH(boolean value) {
 
-        gFFLMACGCPO_ = value;
+        bCPEEKNJBIH_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>bool GFFLMACGCPO = 20004;</code>
+       * <code>bool BCPEEKNJBIH = 5;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGFFLMACGCPO() {
+      public Builder clearBCPEEKNJBIH() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        gFFLMACGCPO_ = false;
+        bCPEEKNJBIH_ = false;
         onChanged();
         return this;
       }
@@ -774,12 +774,11 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\032_SpecialStateDoSkill.proto\"\211\001\n\024_Specia" +
-      "lStateDoSkill\022\025\n\013BOIHOPPLALD\030\240\234\001 \001(\010\022\025\n\013" +
-      "GLKCHOEPIMG\030\241\234\001 \001(\010\022\025\n\013IEJPCJBKNKB\030\242\234\001 \001" +
-      "(\010\022\025\n\013ANNOAJOENIO\030\243\234\001 \001(\010\022\025\n\013GFFLMACGCPO" +
-      "\030\244\234\001 \001(\010B\033\n\031emu.grasscutter.net.protob\006p" +
-      "roto3"
+      "\n\032_SpecialStateDoSkill.proto\"\177\n\024_Special" +
+      "StateDoSkill\022\023\n\013PNBIDFBDMIJ\030\001 \001(\010\022\023\n\013IPG" +
+      "OIPJNEDJ\030\002 \001(\010\022\023\n\013ICBIDJADCIB\030\003 \001(\010\022\023\n\013K" +
+      "HPBOOJCKAI\030\004 \001(\010\022\023\n\013BCPEEKNJBIH\030\005 \001(\010B\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -790,7 +789,7 @@ public final class SpecialStateDoSkill extends com.google.protobuf.GeneratedFile
     internal_static__SpecialStateDoSkill_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__SpecialStateDoSkill_descriptor,
-        new java.lang.String[] { "BOIHOPPLALD", "GLKCHOEPIMG", "IEJPCJBKNKB", "ANNOAJOENIO", "GFFLMACGCPO", });
+        new java.lang.String[] { "PNBIDFBDMIJ", "IPGOIPJNEDJ", "ICBIDJADCIB", "KHPBOOJCKAI", "BCPEEKNJBIH", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

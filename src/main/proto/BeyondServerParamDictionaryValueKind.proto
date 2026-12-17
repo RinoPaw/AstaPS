@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondServerParamDictionaryValueKind {
+  BeyondServerParamDictionaryValueKind_NONE = 0;
+  BeyondServerParamDictionaryValueKind_SERVER_PARAM = 1;
+  BeyondServerParamDictionaryValueKind_FROG_PARAM = 2;
+  BeyondServerParamDictionaryValueKind_GENERAL_VALUE_TYPE = 3;
+}

@@ -1,0 +1,19 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondEnumType.proto";
+
+message _BeyondHealHpMpActionConfig {
+  float BNDJLJECKOM = 1;
+  float ENMONHLIIHK = 2;
+  float ICELFNDJEPG = 3;
+  float HOAJOPPMIBJ = 4;
+  float PGJJHINBLCB = 5;
+  bool DEIHCLPCDPD = 6;
+  bool AOHNKDLPGMD = 7;
+  repeated string FNJMKLLGHBL = 8;
+  float CMAFKIHIPFE = 9;
+  BeyondEnumType LKOPHBFKJFF = 11;
+  int32 NINBEDKEJDJ = 12;
+}

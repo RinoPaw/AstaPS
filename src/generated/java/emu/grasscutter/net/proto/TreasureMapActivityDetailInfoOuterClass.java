@@ -31,30 +31,6 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> 
-        getBonusChallengeListList();
-    /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo getBonusChallengeList(int index);
-    /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    int getBonusChallengeListCount();
-    /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> 
-        getBonusChallengeListOrBuilderList();
-    /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder getBonusChallengeListOrBuilder(
-        int index);
-
-    /**
      * <code>repeated .TreasureMapRegionInfo region_info_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo> 
@@ -79,16 +55,10 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
         int index);
 
     /**
-     * <code>uint32 KDGCGILDGOH = 20000;</code>
-     * @return The kDGCGILDGOH.
+     * <code>uint32 GMCFPLGBIAE = 2;</code>
+     * @return The gMCFPLGBIAE.
      */
-    int getKDGCGILDGOH();
-
-    /**
-     * <code>uint32 min_open_player_level = 5;</code>
-     * @return The minOpenPlayerLevel.
-     */
-    int getMinOpenPlayerLevel();
+    int getGMCFPLGBIAE();
 
     /**
      * <code>uint32 treasure_close_time = 3;</code>
@@ -97,16 +67,46 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
     int getTreasureCloseTime();
 
     /**
-     * <code>uint32 FMCDPDEMHLH = 20001;</code>
-     * @return The fMCDPDEMHLH.
-     */
-    int getFMCDPDEMHLH();
-
-    /**
      * <code>uint32 preview_reward_id = 4;</code>
      * @return The previewRewardId.
      */
     int getPreviewRewardId();
+
+    /**
+     * <code>uint32 min_open_player_level = 5;</code>
+     * @return The minOpenPlayerLevel.
+     */
+    int getMinOpenPlayerLevel();
+
+    /**
+     * <code>uint32 IBKCKFILDPB = 6;</code>
+     * @return The iBKCKFILDPB.
+     */
+    int getIBKCKFILDPB();
+
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> 
+        getBonusChallengeListList();
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo getBonusChallengeList(int index);
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    int getBonusChallengeListCount();
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> 
+        getBonusChallengeListOrBuilderList();
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder getBonusChallengeListOrBuilder(
+        int index);
 
     /**
      * <code>bool is_mp_challenge_touched = 8;</code>
@@ -115,10 +115,10 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
     boolean getIsMpChallengeTouched();
 
     /**
-     * <code>uint32 PJBOPNEPNFA = 20002;</code>
-     * @return The pJBOPNEPNFA.
+     * <code>uint32 FDNKAHFLECK = 9;</code>
+     * @return The fDNKAHFLECK.
      */
-    int getPJBOPNEPNFA();
+    int getFDNKAHFLECK();
   }
   /**
    * Protobuf type {@code TreasureMapActivityDetailInfo}
@@ -142,8 +142,8 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       super(builder);
     }
     private TreasureMapActivityDetailInfo() {
-      bonusChallengeList_ = java.util.Collections.emptyList();
       regionInfoList_ = java.util.Collections.emptyList();
+      bonusChallengeList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -162,47 +162,6 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       return emu.grasscutter.net.proto.TreasureMapActivityDetailInfoOuterClass.internal_static_TreasureMapActivityDetailInfo_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.TreasureMapActivityDetailInfoOuterClass.TreasureMapActivityDetailInfo.class, emu.grasscutter.net.proto.TreasureMapActivityDetailInfoOuterClass.TreasureMapActivityDetailInfo.Builder.class);
-    }
-
-    public static final int BONUS_CHALLENGE_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> bonusChallengeList_;
-    /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> getBonusChallengeListList() {
-      return bonusChallengeList_;
-    }
-    /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> 
-        getBonusChallengeListOrBuilderList() {
-      return bonusChallengeList_;
-    }
-    /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    @java.lang.Override
-    public int getBonusChallengeListCount() {
-      return bonusChallengeList_.size();
-    }
-    /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo getBonusChallengeList(int index) {
-      return bonusChallengeList_.get(index);
-    }
-    /**
-     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder getBonusChallengeListOrBuilder(
-        int index) {
-      return bonusChallengeList_.get(index);
     }
 
     public static final int REGION_INFO_LIST_FIELD_NUMBER = 1;
@@ -246,26 +205,15 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       return regionInfoList_.get(index);
     }
 
-    public static final int KDGCGILDGOH_FIELD_NUMBER = 20000;
-    private int kDGCGILDGOH_ = 0;
+    public static final int GMCFPLGBIAE_FIELD_NUMBER = 2;
+    private int gMCFPLGBIAE_ = 0;
     /**
-     * <code>uint32 KDGCGILDGOH = 20000;</code>
-     * @return The kDGCGILDGOH.
+     * <code>uint32 GMCFPLGBIAE = 2;</code>
+     * @return The gMCFPLGBIAE.
      */
     @java.lang.Override
-    public int getKDGCGILDGOH() {
-      return kDGCGILDGOH_;
-    }
-
-    public static final int MIN_OPEN_PLAYER_LEVEL_FIELD_NUMBER = 5;
-    private int minOpenPlayerLevel_ = 0;
-    /**
-     * <code>uint32 min_open_player_level = 5;</code>
-     * @return The minOpenPlayerLevel.
-     */
-    @java.lang.Override
-    public int getMinOpenPlayerLevel() {
-      return minOpenPlayerLevel_;
+    public int getGMCFPLGBIAE() {
+      return gMCFPLGBIAE_;
     }
 
     public static final int TREASURE_CLOSE_TIME_FIELD_NUMBER = 3;
@@ -279,17 +227,6 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       return treasureCloseTime_;
     }
 
-    public static final int FMCDPDEMHLH_FIELD_NUMBER = 20001;
-    private int fMCDPDEMHLH_ = 0;
-    /**
-     * <code>uint32 FMCDPDEMHLH = 20001;</code>
-     * @return The fMCDPDEMHLH.
-     */
-    @java.lang.Override
-    public int getFMCDPDEMHLH() {
-      return fMCDPDEMHLH_;
-    }
-
     public static final int PREVIEW_REWARD_ID_FIELD_NUMBER = 4;
     private int previewRewardId_ = 0;
     /**
@@ -299,6 +236,69 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
     @java.lang.Override
     public int getPreviewRewardId() {
       return previewRewardId_;
+    }
+
+    public static final int MIN_OPEN_PLAYER_LEVEL_FIELD_NUMBER = 5;
+    private int minOpenPlayerLevel_ = 0;
+    /**
+     * <code>uint32 min_open_player_level = 5;</code>
+     * @return The minOpenPlayerLevel.
+     */
+    @java.lang.Override
+    public int getMinOpenPlayerLevel() {
+      return minOpenPlayerLevel_;
+    }
+
+    public static final int IBKCKFILDPB_FIELD_NUMBER = 6;
+    private int iBKCKFILDPB_ = 0;
+    /**
+     * <code>uint32 IBKCKFILDPB = 6;</code>
+     * @return The iBKCKFILDPB.
+     */
+    @java.lang.Override
+    public int getIBKCKFILDPB() {
+      return iBKCKFILDPB_;
+    }
+
+    public static final int BONUS_CHALLENGE_LIST_FIELD_NUMBER = 7;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> bonusChallengeList_;
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> getBonusChallengeListList() {
+      return bonusChallengeList_;
+    }
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> 
+        getBonusChallengeListOrBuilderList() {
+      return bonusChallengeList_;
+    }
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    @java.lang.Override
+    public int getBonusChallengeListCount() {
+      return bonusChallengeList_.size();
+    }
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo getBonusChallengeList(int index) {
+      return bonusChallengeList_.get(index);
+    }
+    /**
+     * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder getBonusChallengeListOrBuilder(
+        int index) {
+      return bonusChallengeList_.get(index);
     }
 
     public static final int IS_MP_CHALLENGE_TOUCHED_FIELD_NUMBER = 8;
@@ -312,15 +312,15 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       return isMpChallengeTouched_;
     }
 
-    public static final int PJBOPNEPNFA_FIELD_NUMBER = 20002;
-    private int pJBOPNEPNFA_ = 0;
+    public static final int FDNKAHFLECK_FIELD_NUMBER = 9;
+    private int fDNKAHFLECK_ = 0;
     /**
-     * <code>uint32 PJBOPNEPNFA = 20002;</code>
-     * @return The pJBOPNEPNFA.
+     * <code>uint32 FDNKAHFLECK = 9;</code>
+     * @return The fDNKAHFLECK.
      */
     @java.lang.Override
-    public int getPJBOPNEPNFA() {
-      return pJBOPNEPNFA_;
+    public int getFDNKAHFLECK() {
+      return fDNKAHFLECK_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -340,6 +340,9 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       for (int i = 0; i < regionInfoList_.size(); i++) {
         output.writeMessage(1, regionInfoList_.get(i));
       }
+      if (gMCFPLGBIAE_ != 0) {
+        output.writeUInt32(2, gMCFPLGBIAE_);
+      }
       if (treasureCloseTime_ != 0) {
         output.writeUInt32(3, treasureCloseTime_);
       }
@@ -349,20 +352,17 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       if (minOpenPlayerLevel_ != 0) {
         output.writeUInt32(5, minOpenPlayerLevel_);
       }
+      if (iBKCKFILDPB_ != 0) {
+        output.writeUInt32(6, iBKCKFILDPB_);
+      }
       for (int i = 0; i < bonusChallengeList_.size(); i++) {
         output.writeMessage(7, bonusChallengeList_.get(i));
       }
       if (isMpChallengeTouched_ != false) {
         output.writeBool(8, isMpChallengeTouched_);
       }
-      if (kDGCGILDGOH_ != 0) {
-        output.writeUInt32(20000, kDGCGILDGOH_);
-      }
-      if (fMCDPDEMHLH_ != 0) {
-        output.writeUInt32(20001, fMCDPDEMHLH_);
-      }
-      if (pJBOPNEPNFA_ != 0) {
-        output.writeUInt32(20002, pJBOPNEPNFA_);
+      if (fDNKAHFLECK_ != 0) {
+        output.writeUInt32(9, fDNKAHFLECK_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -377,6 +377,10 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
             }
             size += 1 * count;
           }
+      if (gMCFPLGBIAE_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(2, gMCFPLGBIAE_);
+      }
       if (treasureCloseTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(3, treasureCloseTime_);
@@ -388,6 +392,10 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       if (minOpenPlayerLevel_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, minOpenPlayerLevel_);
+      }
+      if (iBKCKFILDPB_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, iBKCKFILDPB_);
       }
 
           {
@@ -402,17 +410,9 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(8, isMpChallengeTouched_);
       }
-      if (kDGCGILDGOH_ != 0) {
+      if (fDNKAHFLECK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, kDGCGILDGOH_);
-      }
-      if (fMCDPDEMHLH_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, fMCDPDEMHLH_);
-      }
-      if (pJBOPNEPNFA_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20002, pJBOPNEPNFA_);
+          .computeUInt32Size(9, fDNKAHFLECK_);
       }
       return size;
     }
@@ -438,24 +438,24 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.TreasureMapActivityDetailInfoOuterClass.TreasureMapActivityDetailInfo other = (emu.grasscutter.net.proto.TreasureMapActivityDetailInfoOuterClass.TreasureMapActivityDetailInfo) obj;
 
-      if (!getBonusChallengeListList()
-          .equals(other.getBonusChallengeListList())) return false;
       if (!getRegionInfoListList()
           .equals(other.getRegionInfoListList())) return false;
-      if (getKDGCGILDGOH()
-          != other.getKDGCGILDGOH()) return false;
-      if (getMinOpenPlayerLevel()
-          != other.getMinOpenPlayerLevel()) return false;
+      if (getGMCFPLGBIAE()
+          != other.getGMCFPLGBIAE()) return false;
       if (getTreasureCloseTime()
           != other.getTreasureCloseTime()) return false;
-      if (getFMCDPDEMHLH()
-          != other.getFMCDPDEMHLH()) return false;
       if (getPreviewRewardId()
           != other.getPreviewRewardId()) return false;
+      if (getMinOpenPlayerLevel()
+          != other.getMinOpenPlayerLevel()) return false;
+      if (getIBKCKFILDPB()
+          != other.getIBKCKFILDPB()) return false;
+      if (!getBonusChallengeListList()
+          .equals(other.getBonusChallengeListList())) return false;
       if (getIsMpChallengeTouched()
           != other.getIsMpChallengeTouched()) return false;
-      if (getPJBOPNEPNFA()
-          != other.getPJBOPNEPNFA()) return false;
+      if (getFDNKAHFLECK()
+          != other.getFDNKAHFLECK()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -467,29 +467,29 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getBonusChallengeListCount() > 0) {
-        hash = (37 * hash) + BONUS_CHALLENGE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getBonusChallengeListList().hashCode();
-      }
       if (getRegionInfoListCount() > 0) {
         hash = (37 * hash) + REGION_INFO_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getRegionInfoListList().hashCode();
       }
-      hash = (37 * hash) + KDGCGILDGOH_FIELD_NUMBER;
-      hash = (53 * hash) + getKDGCGILDGOH();
-      hash = (37 * hash) + MIN_OPEN_PLAYER_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getMinOpenPlayerLevel();
+      hash = (37 * hash) + GMCFPLGBIAE_FIELD_NUMBER;
+      hash = (53 * hash) + getGMCFPLGBIAE();
       hash = (37 * hash) + TREASURE_CLOSE_TIME_FIELD_NUMBER;
       hash = (53 * hash) + getTreasureCloseTime();
-      hash = (37 * hash) + FMCDPDEMHLH_FIELD_NUMBER;
-      hash = (53 * hash) + getFMCDPDEMHLH();
       hash = (37 * hash) + PREVIEW_REWARD_ID_FIELD_NUMBER;
       hash = (53 * hash) + getPreviewRewardId();
+      hash = (37 * hash) + MIN_OPEN_PLAYER_LEVEL_FIELD_NUMBER;
+      hash = (53 * hash) + getMinOpenPlayerLevel();
+      hash = (37 * hash) + IBKCKFILDPB_FIELD_NUMBER;
+      hash = (53 * hash) + getIBKCKFILDPB();
+      if (getBonusChallengeListCount() > 0) {
+        hash = (37 * hash) + BONUS_CHALLENGE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getBonusChallengeListList().hashCode();
+      }
       hash = (37 * hash) + IS_MP_CHALLENGE_TOUCHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsMpChallengeTouched());
-      hash = (37 * hash) + PJBOPNEPNFA_FIELD_NUMBER;
-      hash = (53 * hash) + getPJBOPNEPNFA();
+      hash = (37 * hash) + FDNKAHFLECK_FIELD_NUMBER;
+      hash = (53 * hash) + getFDNKAHFLECK();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -621,27 +621,27 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        if (bonusChallengeListBuilder_ == null) {
-          bonusChallengeList_ = java.util.Collections.emptyList();
-        } else {
-          bonusChallengeList_ = null;
-          bonusChallengeListBuilder_.clear();
-        }
-        bitField0_ = (bitField0_ & ~0x00000001);
         if (regionInfoListBuilder_ == null) {
           regionInfoList_ = java.util.Collections.emptyList();
         } else {
           regionInfoList_ = null;
           regionInfoListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        kDGCGILDGOH_ = 0;
-        minOpenPlayerLevel_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000001);
+        gMCFPLGBIAE_ = 0;
         treasureCloseTime_ = 0;
-        fMCDPDEMHLH_ = 0;
         previewRewardId_ = 0;
+        minOpenPlayerLevel_ = 0;
+        iBKCKFILDPB_ = 0;
+        if (bonusChallengeListBuilder_ == null) {
+          bonusChallengeList_ = java.util.Collections.emptyList();
+        } else {
+          bonusChallengeList_ = null;
+          bonusChallengeListBuilder_.clear();
+        }
+        bitField0_ = (bitField0_ & ~0x00000040);
         isMpChallengeTouched_ = false;
-        pJBOPNEPNFA_ = 0;
+        fDNKAHFLECK_ = 0;
         return this;
       }
 
@@ -675,48 +675,48 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       }
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.TreasureMapActivityDetailInfoOuterClass.TreasureMapActivityDetailInfo result) {
-        if (bonusChallengeListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
-            bonusChallengeList_ = java.util.Collections.unmodifiableList(bonusChallengeList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
-          }
-          result.bonusChallengeList_ = bonusChallengeList_;
-        } else {
-          result.bonusChallengeList_ = bonusChallengeListBuilder_.build();
-        }
         if (regionInfoListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             regionInfoList_ = java.util.Collections.unmodifiableList(regionInfoList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.regionInfoList_ = regionInfoList_;
         } else {
           result.regionInfoList_ = regionInfoListBuilder_.build();
         }
+        if (bonusChallengeListBuilder_ == null) {
+          if (((bitField0_ & 0x00000040) != 0)) {
+            bonusChallengeList_ = java.util.Collections.unmodifiableList(bonusChallengeList_);
+            bitField0_ = (bitField0_ & ~0x00000040);
+          }
+          result.bonusChallengeList_ = bonusChallengeList_;
+        } else {
+          result.bonusChallengeList_ = bonusChallengeListBuilder_.build();
+        }
       }
 
       private void buildPartial0(emu.grasscutter.net.proto.TreasureMapActivityDetailInfoOuterClass.TreasureMapActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.gMCFPLGBIAE_ = gMCFPLGBIAE_;
+        }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.kDGCGILDGOH_ = kDGCGILDGOH_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.minOpenPlayerLevel_ = minOpenPlayerLevel_;
-        }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
           result.treasureCloseTime_ = treasureCloseTime_;
         }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.fMCDPDEMHLH_ = fMCDPDEMHLH_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.previewRewardId_ = previewRewardId_;
+        }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.minOpenPlayerLevel_ = minOpenPlayerLevel_;
+        }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.iBKCKFILDPB_ = iBKCKFILDPB_;
         }
         if (((from_bitField0_ & 0x00000080) != 0)) {
           result.isMpChallengeTouched_ = isMpChallengeTouched_;
         }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.pJBOPNEPNFA_ = pJBOPNEPNFA_;
+          result.fDNKAHFLECK_ = fDNKAHFLECK_;
         }
       }
 
@@ -732,37 +732,11 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TreasureMapActivityDetailInfoOuterClass.TreasureMapActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.TreasureMapActivityDetailInfoOuterClass.TreasureMapActivityDetailInfo.getDefaultInstance()) return this;
-        if (bonusChallengeListBuilder_ == null) {
-          if (!other.bonusChallengeList_.isEmpty()) {
-            if (bonusChallengeList_.isEmpty()) {
-              bonusChallengeList_ = other.bonusChallengeList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-            } else {
-              ensureBonusChallengeListIsMutable();
-              bonusChallengeList_.addAll(other.bonusChallengeList_);
-            }
-            onChanged();
-          }
-        } else {
-          if (!other.bonusChallengeList_.isEmpty()) {
-            if (bonusChallengeListBuilder_.isEmpty()) {
-              bonusChallengeListBuilder_.dispose();
-              bonusChallengeListBuilder_ = null;
-              bonusChallengeList_ = other.bonusChallengeList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
-              bonusChallengeListBuilder_ = 
-                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
-                   internalGetBonusChallengeListFieldBuilder() : null;
-            } else {
-              bonusChallengeListBuilder_.addAllMessages(other.bonusChallengeList_);
-            }
-          }
-        }
         if (regionInfoListBuilder_ == null) {
           if (!other.regionInfoList_.isEmpty()) {
             if (regionInfoList_.isEmpty()) {
               regionInfoList_ = other.regionInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureRegionInfoListIsMutable();
               regionInfoList_.addAll(other.regionInfoList_);
@@ -775,7 +749,7 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
               regionInfoListBuilder_.dispose();
               regionInfoListBuilder_ = null;
               regionInfoList_ = other.regionInfoList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               regionInfoListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetRegionInfoListFieldBuilder() : null;
@@ -784,26 +758,52 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
             }
           }
         }
-        if (other.getKDGCGILDGOH() != 0) {
-          setKDGCGILDGOH(other.getKDGCGILDGOH());
-        }
-        if (other.getMinOpenPlayerLevel() != 0) {
-          setMinOpenPlayerLevel(other.getMinOpenPlayerLevel());
+        if (other.getGMCFPLGBIAE() != 0) {
+          setGMCFPLGBIAE(other.getGMCFPLGBIAE());
         }
         if (other.getTreasureCloseTime() != 0) {
           setTreasureCloseTime(other.getTreasureCloseTime());
         }
-        if (other.getFMCDPDEMHLH() != 0) {
-          setFMCDPDEMHLH(other.getFMCDPDEMHLH());
-        }
         if (other.getPreviewRewardId() != 0) {
           setPreviewRewardId(other.getPreviewRewardId());
+        }
+        if (other.getMinOpenPlayerLevel() != 0) {
+          setMinOpenPlayerLevel(other.getMinOpenPlayerLevel());
+        }
+        if (other.getIBKCKFILDPB() != 0) {
+          setIBKCKFILDPB(other.getIBKCKFILDPB());
+        }
+        if (bonusChallengeListBuilder_ == null) {
+          if (!other.bonusChallengeList_.isEmpty()) {
+            if (bonusChallengeList_.isEmpty()) {
+              bonusChallengeList_ = other.bonusChallengeList_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+            } else {
+              ensureBonusChallengeListIsMutable();
+              bonusChallengeList_.addAll(other.bonusChallengeList_);
+            }
+            onChanged();
+          }
+        } else {
+          if (!other.bonusChallengeList_.isEmpty()) {
+            if (bonusChallengeListBuilder_.isEmpty()) {
+              bonusChallengeListBuilder_.dispose();
+              bonusChallengeListBuilder_ = null;
+              bonusChallengeList_ = other.bonusChallengeList_;
+              bitField0_ = (bitField0_ & ~0x00000040);
+              bonusChallengeListBuilder_ = 
+                com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
+                   internalGetBonusChallengeListFieldBuilder() : null;
+            } else {
+              bonusChallengeListBuilder_.addAllMessages(other.bonusChallengeList_);
+            }
+          }
         }
         if (other.getIsMpChallengeTouched() != false) {
           setIsMpChallengeTouched(other.getIsMpChallengeTouched());
         }
-        if (other.getPJBOPNEPNFA() != 0) {
-          setPJBOPNEPNFA(other.getPJBOPNEPNFA());
+        if (other.getFDNKAHFLECK() != 0) {
+          setFDNKAHFLECK(other.getFDNKAHFLECK());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -842,21 +842,31 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
                 }
                 break;
               } // case 10
+              case 16: {
+                gMCFPLGBIAE_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 16
               case 24: {
                 treasureCloseTime_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 previewRewardId_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 40: {
                 minOpenPlayerLevel_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 40
+              case 48: {
+                iBKCKFILDPB_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 48
               case 58: {
                 emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo m =
                     input.readMessage(
@@ -875,21 +885,11 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
                 bitField0_ |= 0x00000080;
                 break;
               } // case 64
-              case 160000: {
-                kDGCGILDGOH_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 160000
-              case 160008: {
-                fMCDPDEMHLH_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 160008
-              case 160016: {
-                pJBOPNEPNFA_ = input.readUInt32();
+              case 72: {
+                fDNKAHFLECK_ = input.readUInt32();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 160016
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -907,246 +907,12 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> bonusChallengeList_ =
-        java.util.Collections.emptyList();
-      private void ensureBonusChallengeListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
-          bonusChallengeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo>(bonusChallengeList_);
-          bitField0_ |= 0x00000001;
-         }
-      }
-
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> bonusChallengeListBuilder_;
-
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> getBonusChallengeListList() {
-        if (bonusChallengeListBuilder_ == null) {
-          return java.util.Collections.unmodifiableList(bonusChallengeList_);
-        } else {
-          return bonusChallengeListBuilder_.getMessageList();
-        }
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public int getBonusChallengeListCount() {
-        if (bonusChallengeListBuilder_ == null) {
-          return bonusChallengeList_.size();
-        } else {
-          return bonusChallengeListBuilder_.getCount();
-        }
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo getBonusChallengeList(int index) {
-        if (bonusChallengeListBuilder_ == null) {
-          return bonusChallengeList_.get(index);
-        } else {
-          return bonusChallengeListBuilder_.getMessage(index);
-        }
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public Builder setBonusChallengeList(
-          int index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo value) {
-        if (bonusChallengeListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureBonusChallengeListIsMutable();
-          bonusChallengeList_.set(index, value);
-          onChanged();
-        } else {
-          bonusChallengeListBuilder_.setMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public Builder setBonusChallengeList(
-          int index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder builderForValue) {
-        if (bonusChallengeListBuilder_ == null) {
-          ensureBonusChallengeListIsMutable();
-          bonusChallengeList_.set(index, builderForValue.build());
-          onChanged();
-        } else {
-          bonusChallengeListBuilder_.setMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public Builder addBonusChallengeList(emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo value) {
-        if (bonusChallengeListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureBonusChallengeListIsMutable();
-          bonusChallengeList_.add(value);
-          onChanged();
-        } else {
-          bonusChallengeListBuilder_.addMessage(value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public Builder addBonusChallengeList(
-          int index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo value) {
-        if (bonusChallengeListBuilder_ == null) {
-          java.util.Objects.requireNonNull(value);
-          ensureBonusChallengeListIsMutable();
-          bonusChallengeList_.add(index, value);
-          onChanged();
-        } else {
-          bonusChallengeListBuilder_.addMessage(index, value);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public Builder addBonusChallengeList(
-          emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder builderForValue) {
-        if (bonusChallengeListBuilder_ == null) {
-          ensureBonusChallengeListIsMutable();
-          bonusChallengeList_.add(builderForValue.build());
-          onChanged();
-        } else {
-          bonusChallengeListBuilder_.addMessage(builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public Builder addBonusChallengeList(
-          int index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder builderForValue) {
-        if (bonusChallengeListBuilder_ == null) {
-          ensureBonusChallengeListIsMutable();
-          bonusChallengeList_.add(index, builderForValue.build());
-          onChanged();
-        } else {
-          bonusChallengeListBuilder_.addMessage(index, builderForValue.build());
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public Builder addAllBonusChallengeList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> values) {
-        if (bonusChallengeListBuilder_ == null) {
-          ensureBonusChallengeListIsMutable();
-          com.google.protobuf.AbstractMessageLite.Builder.addAll(
-              values, bonusChallengeList_);
-          onChanged();
-        } else {
-          bonusChallengeListBuilder_.addAllMessages(values);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public Builder clearBonusChallengeList() {
-        if (bonusChallengeListBuilder_ == null) {
-          bonusChallengeList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
-          onChanged();
-        } else {
-          bonusChallengeListBuilder_.clear();
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public Builder removeBonusChallengeList(int index) {
-        if (bonusChallengeListBuilder_ == null) {
-          ensureBonusChallengeListIsMutable();
-          bonusChallengeList_.remove(index);
-          onChanged();
-        } else {
-          bonusChallengeListBuilder_.remove(index);
-        }
-        return this;
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder getBonusChallengeListBuilder(
-          int index) {
-        return internalGetBonusChallengeListFieldBuilder().getBuilder(index);
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder getBonusChallengeListOrBuilder(
-          int index) {
-        if (bonusChallengeListBuilder_ == null) {
-          return bonusChallengeList_.get(index);  } else {
-          return bonusChallengeListBuilder_.getMessageOrBuilder(index);
-        }
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public java.util.List<? extends emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> 
-           getBonusChallengeListOrBuilderList() {
-        if (bonusChallengeListBuilder_ != null) {
-          return bonusChallengeListBuilder_.getMessageOrBuilderList();
-        } else {
-          return java.util.Collections.unmodifiableList(bonusChallengeList_);
-        }
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder addBonusChallengeListBuilder() {
-        return internalGetBonusChallengeListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder addBonusChallengeListBuilder(
-          int index) {
-        return internalGetBonusChallengeListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.getDefaultInstance());
-      }
-      /**
-       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
-       */
-      public java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder> 
-           getBonusChallengeListBuilderList() {
-        return internalGetBonusChallengeListFieldBuilder().getBuilderList();
-      }
-      private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> 
-          internalGetBonusChallengeListFieldBuilder() {
-        if (bonusChallengeListBuilder_ == null) {
-          bonusChallengeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder>(
-                  bonusChallengeList_,
-                  ((bitField0_ & 0x00000001) != 0),
-                  getParentForChildren(),
-                  isClean());
-          bonusChallengeList_ = null;
-        }
-        return bonusChallengeListBuilder_;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo> regionInfoList_ =
         java.util.Collections.emptyList();
       private void ensureRegionInfoListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           regionInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo>(regionInfoList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -1290,7 +1056,7 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       public Builder clearRegionInfoList() {
         if (regionInfoListBuilder_ == null) {
           regionInfoList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           regionInfoListBuilder_.clear();
@@ -1367,7 +1133,7 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
           regionInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo, emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfo.Builder, emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.TreasureMapRegionInfoOrBuilder>(
                   regionInfoList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           regionInfoList_ = null;
@@ -1375,66 +1141,34 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
         return regionInfoListBuilder_;
       }
 
-      private int kDGCGILDGOH_ ;
+      private int gMCFPLGBIAE_ ;
       /**
-       * <code>uint32 KDGCGILDGOH = 20000;</code>
-       * @return The kDGCGILDGOH.
+       * <code>uint32 GMCFPLGBIAE = 2;</code>
+       * @return The gMCFPLGBIAE.
        */
       @java.lang.Override
-      public int getKDGCGILDGOH() {
-        return kDGCGILDGOH_;
+      public int getGMCFPLGBIAE() {
+        return gMCFPLGBIAE_;
       }
       /**
-       * <code>uint32 KDGCGILDGOH = 20000;</code>
-       * @param value The kDGCGILDGOH to set.
+       * <code>uint32 GMCFPLGBIAE = 2;</code>
+       * @param value The gMCFPLGBIAE to set.
        * @return This builder for chaining.
        */
-      public Builder setKDGCGILDGOH(int value) {
+      public Builder setGMCFPLGBIAE(int value) {
 
-        kDGCGILDGOH_ = value;
-        bitField0_ |= 0x00000004;
+        gMCFPLGBIAE_ = value;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 KDGCGILDGOH = 20000;</code>
+       * <code>uint32 GMCFPLGBIAE = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearKDGCGILDGOH() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        kDGCGILDGOH_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int minOpenPlayerLevel_ ;
-      /**
-       * <code>uint32 min_open_player_level = 5;</code>
-       * @return The minOpenPlayerLevel.
-       */
-      @java.lang.Override
-      public int getMinOpenPlayerLevel() {
-        return minOpenPlayerLevel_;
-      }
-      /**
-       * <code>uint32 min_open_player_level = 5;</code>
-       * @param value The minOpenPlayerLevel to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMinOpenPlayerLevel(int value) {
-
-        minOpenPlayerLevel_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 min_open_player_level = 5;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMinOpenPlayerLevel() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        minOpenPlayerLevel_ = 0;
+      public Builder clearGMCFPLGBIAE() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        gMCFPLGBIAE_ = 0;
         onChanged();
         return this;
       }
@@ -1456,7 +1190,7 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       public Builder setTreasureCloseTime(int value) {
 
         treasureCloseTime_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -1465,40 +1199,8 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearTreasureCloseTime() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000004);
         treasureCloseTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int fMCDPDEMHLH_ ;
-      /**
-       * <code>uint32 FMCDPDEMHLH = 20001;</code>
-       * @return The fMCDPDEMHLH.
-       */
-      @java.lang.Override
-      public int getFMCDPDEMHLH() {
-        return fMCDPDEMHLH_;
-      }
-      /**
-       * <code>uint32 FMCDPDEMHLH = 20001;</code>
-       * @param value The fMCDPDEMHLH to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFMCDPDEMHLH(int value) {
-
-        fMCDPDEMHLH_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 FMCDPDEMHLH = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFMCDPDEMHLH() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        fMCDPDEMHLH_ = 0;
         onChanged();
         return this;
       }
@@ -1520,7 +1222,7 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
       public Builder setPreviewRewardId(int value) {
 
         previewRewardId_ = value;
-        bitField0_ |= 0x00000040;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -1529,10 +1231,308 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
        * @return This builder for chaining.
        */
       public Builder clearPreviewRewardId() {
-        bitField0_ = (bitField0_ & ~0x00000040);
+        bitField0_ = (bitField0_ & ~0x00000008);
         previewRewardId_ = 0;
         onChanged();
         return this;
+      }
+
+      private int minOpenPlayerLevel_ ;
+      /**
+       * <code>uint32 min_open_player_level = 5;</code>
+       * @return The minOpenPlayerLevel.
+       */
+      @java.lang.Override
+      public int getMinOpenPlayerLevel() {
+        return minOpenPlayerLevel_;
+      }
+      /**
+       * <code>uint32 min_open_player_level = 5;</code>
+       * @param value The minOpenPlayerLevel to set.
+       * @return This builder for chaining.
+       */
+      public Builder setMinOpenPlayerLevel(int value) {
+
+        minOpenPlayerLevel_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 min_open_player_level = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearMinOpenPlayerLevel() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        minOpenPlayerLevel_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int iBKCKFILDPB_ ;
+      /**
+       * <code>uint32 IBKCKFILDPB = 6;</code>
+       * @return The iBKCKFILDPB.
+       */
+      @java.lang.Override
+      public int getIBKCKFILDPB() {
+        return iBKCKFILDPB_;
+      }
+      /**
+       * <code>uint32 IBKCKFILDPB = 6;</code>
+       * @param value The iBKCKFILDPB to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIBKCKFILDPB(int value) {
+
+        iBKCKFILDPB_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 IBKCKFILDPB = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIBKCKFILDPB() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        iBKCKFILDPB_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> bonusChallengeList_ =
+        java.util.Collections.emptyList();
+      private void ensureBonusChallengeListIsMutable() {
+        if (!((bitField0_ & 0x00000040) != 0)) {
+          bonusChallengeList_ = new java.util.ArrayList<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo>(bonusChallengeList_);
+          bitField0_ |= 0x00000040;
+         }
+      }
+
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> bonusChallengeListBuilder_;
+
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> getBonusChallengeListList() {
+        if (bonusChallengeListBuilder_ == null) {
+          return java.util.Collections.unmodifiableList(bonusChallengeList_);
+        } else {
+          return bonusChallengeListBuilder_.getMessageList();
+        }
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public int getBonusChallengeListCount() {
+        if (bonusChallengeListBuilder_ == null) {
+          return bonusChallengeList_.size();
+        } else {
+          return bonusChallengeListBuilder_.getCount();
+        }
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo getBonusChallengeList(int index) {
+        if (bonusChallengeListBuilder_ == null) {
+          return bonusChallengeList_.get(index);
+        } else {
+          return bonusChallengeListBuilder_.getMessage(index);
+        }
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public Builder setBonusChallengeList(
+          int index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo value) {
+        if (bonusChallengeListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureBonusChallengeListIsMutable();
+          bonusChallengeList_.set(index, value);
+          onChanged();
+        } else {
+          bonusChallengeListBuilder_.setMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public Builder setBonusChallengeList(
+          int index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder builderForValue) {
+        if (bonusChallengeListBuilder_ == null) {
+          ensureBonusChallengeListIsMutable();
+          bonusChallengeList_.set(index, builderForValue.build());
+          onChanged();
+        } else {
+          bonusChallengeListBuilder_.setMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public Builder addBonusChallengeList(emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo value) {
+        if (bonusChallengeListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureBonusChallengeListIsMutable();
+          bonusChallengeList_.add(value);
+          onChanged();
+        } else {
+          bonusChallengeListBuilder_.addMessage(value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public Builder addBonusChallengeList(
+          int index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo value) {
+        if (bonusChallengeListBuilder_ == null) {
+          java.util.Objects.requireNonNull(value);
+          ensureBonusChallengeListIsMutable();
+          bonusChallengeList_.add(index, value);
+          onChanged();
+        } else {
+          bonusChallengeListBuilder_.addMessage(index, value);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public Builder addBonusChallengeList(
+          emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder builderForValue) {
+        if (bonusChallengeListBuilder_ == null) {
+          ensureBonusChallengeListIsMutable();
+          bonusChallengeList_.add(builderForValue.build());
+          onChanged();
+        } else {
+          bonusChallengeListBuilder_.addMessage(builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public Builder addBonusChallengeList(
+          int index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder builderForValue) {
+        if (bonusChallengeListBuilder_ == null) {
+          ensureBonusChallengeListIsMutable();
+          bonusChallengeList_.add(index, builderForValue.build());
+          onChanged();
+        } else {
+          bonusChallengeListBuilder_.addMessage(index, builderForValue.build());
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public Builder addAllBonusChallengeList(
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo> values) {
+        if (bonusChallengeListBuilder_ == null) {
+          ensureBonusChallengeListIsMutable();
+          com.google.protobuf.AbstractMessageLite.Builder.addAll(
+              values, bonusChallengeList_);
+          onChanged();
+        } else {
+          bonusChallengeListBuilder_.addAllMessages(values);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public Builder clearBonusChallengeList() {
+        if (bonusChallengeListBuilder_ == null) {
+          bonusChallengeList_ = java.util.Collections.emptyList();
+          bitField0_ = (bitField0_ & ~0x00000040);
+          onChanged();
+        } else {
+          bonusChallengeListBuilder_.clear();
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public Builder removeBonusChallengeList(int index) {
+        if (bonusChallengeListBuilder_ == null) {
+          ensureBonusChallengeListIsMutable();
+          bonusChallengeList_.remove(index);
+          onChanged();
+        } else {
+          bonusChallengeListBuilder_.remove(index);
+        }
+        return this;
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder getBonusChallengeListBuilder(
+          int index) {
+        return internalGetBonusChallengeListFieldBuilder().getBuilder(index);
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder getBonusChallengeListOrBuilder(
+          int index) {
+        if (bonusChallengeListBuilder_ == null) {
+          return bonusChallengeList_.get(index);  } else {
+          return bonusChallengeListBuilder_.getMessageOrBuilder(index);
+        }
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public java.util.List<? extends emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> 
+           getBonusChallengeListOrBuilderList() {
+        if (bonusChallengeListBuilder_ != null) {
+          return bonusChallengeListBuilder_.getMessageOrBuilderList();
+        } else {
+          return java.util.Collections.unmodifiableList(bonusChallengeList_);
+        }
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder addBonusChallengeListBuilder() {
+        return internalGetBonusChallengeListFieldBuilder().addBuilder(
+            emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder addBonusChallengeListBuilder(
+          int index) {
+        return internalGetBonusChallengeListFieldBuilder().addBuilder(
+            index, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.getDefaultInstance());
+      }
+      /**
+       * <code>repeated .TreasureMapBonusChallengeInfo bonus_challenge_list = 7;</code>
+       */
+      public java.util.List<emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder> 
+           getBonusChallengeListBuilderList() {
+        return internalGetBonusChallengeListFieldBuilder().getBuilderList();
+      }
+      private com.google.protobuf.RepeatedFieldBuilder<
+          emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder> 
+          internalGetBonusChallengeListFieldBuilder() {
+        if (bonusChallengeListBuilder_ == null) {
+          bonusChallengeListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
+              emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfo.Builder, emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.TreasureMapBonusChallengeInfoOrBuilder>(
+                  bonusChallengeList_,
+                  ((bitField0_ & 0x00000040) != 0),
+                  getParentForChildren(),
+                  isClean());
+          bonusChallengeList_ = null;
+        }
+        return bonusChallengeListBuilder_;
       }
 
       private boolean isMpChallengeTouched_ ;
@@ -1567,34 +1567,34 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
 
-      private int pJBOPNEPNFA_ ;
+      private int fDNKAHFLECK_ ;
       /**
-       * <code>uint32 PJBOPNEPNFA = 20002;</code>
-       * @return The pJBOPNEPNFA.
+       * <code>uint32 FDNKAHFLECK = 9;</code>
+       * @return The fDNKAHFLECK.
        */
       @java.lang.Override
-      public int getPJBOPNEPNFA() {
-        return pJBOPNEPNFA_;
+      public int getFDNKAHFLECK() {
+        return fDNKAHFLECK_;
       }
       /**
-       * <code>uint32 PJBOPNEPNFA = 20002;</code>
-       * @param value The pJBOPNEPNFA to set.
+       * <code>uint32 FDNKAHFLECK = 9;</code>
+       * @param value The fDNKAHFLECK to set.
        * @return This builder for chaining.
        */
-      public Builder setPJBOPNEPNFA(int value) {
+      public Builder setFDNKAHFLECK(int value) {
 
-        pJBOPNEPNFA_ = value;
+        fDNKAHFLECK_ = value;
         bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PJBOPNEPNFA = 20002;</code>
+       * <code>uint32 FDNKAHFLECK = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPJBOPNEPNFA() {
+      public Builder clearFDNKAHFLECK() {
         bitField0_ = (bitField0_ & ~0x00000100);
-        pJBOPNEPNFA_ = 0;
+        fDNKAHFLECK_ = 0;
         onChanged();
         return this;
       }
@@ -1666,16 +1666,16 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
     java.lang.String[] descriptorData = {
       "\n#TreasureMapActivityDetailInfo.proto\032#T" +
       "reasureMapBonusChallengeInfo.proto\032\033Trea" +
-      "sureMapRegionInfo.proto\"\314\002\n\035TreasureMapA" +
-      "ctivityDetailInfo\022<\n\024bonus_challenge_lis" +
-      "t\030\007 \003(\0132\036.TreasureMapBonusChallengeInfo\022" +
-      "0\n\020region_info_list\030\001 \003(\0132\026.TreasureMapR" +
-      "egionInfo\022\025\n\013KDGCGILDGOH\030\240\234\001 \001(\r\022\035\n\025min_" +
-      "open_player_level\030\005 \001(\r\022\033\n\023treasure_clos" +
-      "e_time\030\003 \001(\r\022\025\n\013FMCDPDEMHLH\030\241\234\001 \001(\r\022\031\n\021p" +
-      "review_reward_id\030\004 \001(\r\022\037\n\027is_mp_challeng" +
-      "e_touched\030\010 \001(\010\022\025\n\013PJBOPNEPNFA\030\242\234\001 \001(\rB\033" +
-      "\n\031emu.grasscutter.net.protob\006proto3"
+      "sureMapRegionInfo.proto\"\306\002\n\035TreasureMapA" +
+      "ctivityDetailInfo\0220\n\020region_info_list\030\001 " +
+      "\003(\0132\026.TreasureMapRegionInfo\022\023\n\013GMCFPLGBI" +
+      "AE\030\002 \001(\r\022\033\n\023treasure_close_time\030\003 \001(\r\022\031\n" +
+      "\021preview_reward_id\030\004 \001(\r\022\035\n\025min_open_pla" +
+      "yer_level\030\005 \001(\r\022\023\n\013IBKCKFILDPB\030\006 \001(\r\022<\n\024" +
+      "bonus_challenge_list\030\007 \003(\0132\036.TreasureMap" +
+      "BonusChallengeInfo\022\037\n\027is_mp_challenge_to" +
+      "uched\030\010 \001(\010\022\023\n\013FDNKAHFLECK\030\t \001(\rB\033\n\031emu." +
+      "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1688,7 +1688,7 @@ public final class TreasureMapActivityDetailInfoOuterClass extends com.google.pr
     internal_static_TreasureMapActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TreasureMapActivityDetailInfo_descriptor,
-        new java.lang.String[] { "BonusChallengeList", "RegionInfoList", "KDGCGILDGOH", "MinOpenPlayerLevel", "TreasureCloseTime", "FMCDPDEMHLH", "PreviewRewardId", "IsMpChallengeTouched", "PJBOPNEPNFA", });
+        new java.lang.String[] { "RegionInfoList", "GMCFPLGBIAE", "TreasureCloseTime", "PreviewRewardId", "MinOpenPlayerLevel", "IBKCKFILDPB", "BonusChallengeList", "IsMpChallengeTouched", "FDNKAHFLECK", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.TreasureMapBonusChallengeInfoOuterClass.getDescriptor();
     emu.grasscutter.net.proto.TreasureMapRegionInfoOuterClass.getDescriptor();

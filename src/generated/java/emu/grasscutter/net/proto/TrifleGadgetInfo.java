@@ -46,10 +46,10 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
     emu.grasscutter.net.proto.ItemOuterClass.ItemOrBuilder getItemOrBuilder();
 
     /**
-     * <code>uint32 MICBGBIHOFE = 2;</code>
-     * @return The mICBGBIHOFE.
+     * <code>uint32 FOHAOBHKGNH = 2;</code>
+     * @return The fOHAOBHKGNH.
      */
-    int getMICBGBIHOFE();
+    int getFOHAOBHKGNH();
   }
   /**
    * Protobuf type {@code _TrifleGadgetInfo}
@@ -120,15 +120,15 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
       return item_ == null ? emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance() : item_;
     }
 
-    public static final int MICBGBIHOFE_FIELD_NUMBER = 2;
-    private int mICBGBIHOFE_ = 0;
+    public static final int FOHAOBHKGNH_FIELD_NUMBER = 2;
+    private int fOHAOBHKGNH_ = 0;
     /**
-     * <code>uint32 MICBGBIHOFE = 2;</code>
-     * @return The mICBGBIHOFE.
+     * <code>uint32 FOHAOBHKGNH = 2;</code>
+     * @return The fOHAOBHKGNH.
      */
     @java.lang.Override
-    public int getMICBGBIHOFE() {
-      return mICBGBIHOFE_;
+    public int getFOHAOBHKGNH() {
+      return fOHAOBHKGNH_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -148,8 +148,8 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
       if (((bitField0_ & 0x00000001) != 0)) {
         output.writeMessage(1, getItem());
       }
-      if (mICBGBIHOFE_ != 0) {
-        output.writeUInt32(2, mICBGBIHOFE_);
+      if (fOHAOBHKGNH_ != 0) {
+        output.writeUInt32(2, fOHAOBHKGNH_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -159,9 +159,9 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
         size += com.google.protobuf.CodedOutputStream
           .computeMessageSize(1, getItem());
       }
-      if (mICBGBIHOFE_ != 0) {
+      if (fOHAOBHKGNH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, mICBGBIHOFE_);
+          .computeUInt32Size(2, fOHAOBHKGNH_);
       }
       return size;
     }
@@ -192,8 +192,8 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
         if (!getItem()
             .equals(other.getItem())) return false;
       }
-      if (getMICBGBIHOFE()
-          != other.getMICBGBIHOFE()) return false;
+      if (getFOHAOBHKGNH()
+          != other.getFOHAOBHKGNH()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -209,8 +209,8 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
         hash = (37 * hash) + ITEM_FIELD_NUMBER;
         hash = (53 * hash) + getItem().hashCode();
       }
-      hash = (37 * hash) + MICBGBIHOFE_FIELD_NUMBER;
-      hash = (53 * hash) + getMICBGBIHOFE();
+      hash = (37 * hash) + FOHAOBHKGNH_FIELD_NUMBER;
+      hash = (53 * hash) + getFOHAOBHKGNH();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -353,7 +353,7 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
           itemBuilder_.dispose();
           itemBuilder_ = null;
         }
-        mICBGBIHOFE_ = 0;
+        fOHAOBHKGNH_ = 0;
         return this;
       }
 
@@ -395,7 +395,7 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.mICBGBIHOFE_ = mICBGBIHOFE_;
+          result.fOHAOBHKGNH_ = fOHAOBHKGNH_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -415,8 +415,8 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
         if (other.hasItem()) {
           mergeItem(other.getItem());
         }
-        if (other.getMICBGBIHOFE() != 0) {
-          setMICBGBIHOFE(other.getMICBGBIHOFE());
+        if (other.getFOHAOBHKGNH() != 0) {
+          setFOHAOBHKGNH(other.getFOHAOBHKGNH());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -450,7 +450,7 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
                 break;
               } // case 10
               case 16: {
-                mICBGBIHOFE_ = input.readUInt32();
+                fOHAOBHKGNH_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 16
@@ -590,34 +590,34 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
         return itemBuilder_;
       }
 
-      private int mICBGBIHOFE_ ;
+      private int fOHAOBHKGNH_ ;
       /**
-       * <code>uint32 MICBGBIHOFE = 2;</code>
-       * @return The mICBGBIHOFE.
+       * <code>uint32 FOHAOBHKGNH = 2;</code>
+       * @return The fOHAOBHKGNH.
        */
       @java.lang.Override
-      public int getMICBGBIHOFE() {
-        return mICBGBIHOFE_;
+      public int getFOHAOBHKGNH() {
+        return fOHAOBHKGNH_;
       }
       /**
-       * <code>uint32 MICBGBIHOFE = 2;</code>
-       * @param value The mICBGBIHOFE to set.
+       * <code>uint32 FOHAOBHKGNH = 2;</code>
+       * @param value The fOHAOBHKGNH to set.
        * @return This builder for chaining.
        */
-      public Builder setMICBGBIHOFE(int value) {
+      public Builder setFOHAOBHKGNH(int value) {
 
-        mICBGBIHOFE_ = value;
+        fOHAOBHKGNH_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 MICBGBIHOFE = 2;</code>
+       * <code>uint32 FOHAOBHKGNH = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMICBGBIHOFE() {
+      public Builder clearFOHAOBHKGNH() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        mICBGBIHOFE_ = 0;
+        fOHAOBHKGNH_ = 0;
         onChanged();
         return this;
       }
@@ -689,7 +689,7 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
     java.lang.String[] descriptorData = {
       "\n\027_TrifleGadgetInfo.proto\032\nItem.proto\"=\n" +
       "\021_TrifleGadgetInfo\022\023\n\004item\030\001 \001(\0132\005.Item\022" +
-      "\023\n\013MICBGBIHOFE\030\002 \001(\rB\033\n\031emu.grasscutter." +
+      "\023\n\013FOHAOBHKGNH\030\002 \001(\rB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -702,7 +702,7 @@ public final class TrifleGadgetInfo extends com.google.protobuf.GeneratedFile {
     internal_static__TrifleGadgetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__TrifleGadgetInfo_descriptor,
-        new java.lang.String[] { "Item", "MICBGBIHOFE", });
+        new java.lang.String[] { "Item", "FOHAOBHKGNH", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemOuterClass.getDescriptor();
   }

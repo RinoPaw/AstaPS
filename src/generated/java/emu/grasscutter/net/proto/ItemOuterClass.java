@@ -31,16 +31,16 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 guid = 2;</code>
-     * @return The guid.
-     */
-    long getGuid();
-
-    /**
      * <code>uint32 item_id = 1;</code>
      * @return The itemId.
      */
     int getItemId();
+
+    /**
+     * <code>uint64 guid = 2;</code>
+     * @return The guid.
+     */
+    long getGuid();
 
     /**
      * <code>.Material material = 5;</code>
@@ -226,17 +226,6 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
           detailCase_);
     }
 
-    public static final int GUID_FIELD_NUMBER = 2;
-    private long guid_ = 0L;
-    /**
-     * <code>uint64 guid = 2;</code>
-     * @return The guid.
-     */
-    @java.lang.Override
-    public long getGuid() {
-      return guid_;
-    }
-
     public static final int ITEM_ID_FIELD_NUMBER = 1;
     private int itemId_ = 0;
     /**
@@ -246,6 +235,17 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public int getItemId() {
       return itemId_;
+    }
+
+    public static final int GUID_FIELD_NUMBER = 2;
+    private long guid_ = 0L;
+    /**
+     * <code>uint64 guid = 2;</code>
+     * @return The guid.
+     */
+    @java.lang.Override
+    public long getGuid() {
+      return guid_;
     }
 
     public static final int MATERIAL_FIELD_NUMBER = 5;
@@ -532,10 +532,10 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.ItemOuterClass.Item other = (emu.grasscutter.net.proto.ItemOuterClass.Item) obj;
 
-      if (getGuid()
-          != other.getGuid()) return false;
       if (getItemId()
           != other.getItemId()) return false;
+      if (getGuid()
+          != other.getGuid()) return false;
       if (!getDetailCase().equals(other.getDetailCase())) return false;
       switch (detailCase_) {
         case 5:
@@ -576,11 +576,11 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getItemId();
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getGuid());
-      hash = (37 * hash) + ITEM_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getItemId();
       switch (detailCase_) {
         case 5:
           hash = (37 * hash) + MATERIAL_FIELD_NUMBER;
@@ -740,8 +740,8 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        guid_ = 0L;
         itemId_ = 0;
+        guid_ = 0L;
         if (materialBuilder_ != null) {
           materialBuilder_.clear();
         }
@@ -797,10 +797,10 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
       private void buildPartial0(emu.grasscutter.net.proto.ItemOuterClass.Item result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.guid_ = guid_;
+          result.itemId_ = itemId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.itemId_ = itemId_;
+          result.guid_ = guid_;
         }
       }
 
@@ -845,11 +845,11 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ItemOuterClass.Item other) {
         if (other == emu.grasscutter.net.proto.ItemOuterClass.Item.getDefaultInstance()) return this;
-        if (other.getGuid() != 0L) {
-          setGuid(other.getGuid());
-        }
         if (other.getItemId() != 0) {
           setItemId(other.getItemId());
+        }
+        if (other.getGuid() != 0L) {
+          setGuid(other.getGuid());
         }
         switch (other.getDetailCase()) {
           case MATERIAL: {
@@ -906,12 +906,12 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
                 break;
               case 8: {
                 itemId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 guid_ = input.readUInt64();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 42: {
@@ -988,38 +988,6 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
 
       private int bitField0_;
 
-      private long guid_ ;
-      /**
-       * <code>uint64 guid = 2;</code>
-       * @return The guid.
-       */
-      @java.lang.Override
-      public long getGuid() {
-        return guid_;
-      }
-      /**
-       * <code>uint64 guid = 2;</code>
-       * @param value The guid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGuid(long value) {
-
-        guid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint64 guid = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGuid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        guid_ = 0L;
-        onChanged();
-        return this;
-      }
-
       private int itemId_ ;
       /**
        * <code>uint32 item_id = 1;</code>
@@ -1037,7 +1005,7 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
       public Builder setItemId(int value) {
 
         itemId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -1046,8 +1014,40 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
        * @return This builder for chaining.
        */
       public Builder clearItemId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         itemId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private long guid_ ;
+      /**
+       * <code>uint64 guid = 2;</code>
+       * @return The guid.
+       */
+      @java.lang.Override
+      public long getGuid() {
+        return guid_;
+      }
+      /**
+       * <code>uint64 guid = 2;</code>
+       * @param value The guid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGuid(long value) {
+
+        guid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint64 guid = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGuid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        guid_ = 0L;
         onChanged();
         return this;
       }
@@ -1960,7 +1960,7 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
       "\n\nItem.proto\032\013Equip.proto\032\017Furniture.pro" +
       "to\032\016Material.proto\032\025_BeyondMaterial.prot" +
       "o\032\017_Facility.proto\032\020_TpsWeapon.proto\"\370\001\n" +
-      "\004Item\022\014\n\004guid\030\002 \001(\004\022\017\n\007item_id\030\001 \001(\r\022\035\n\010" +
+      "\004Item\022\017\n\007item_id\030\001 \001(\r\022\014\n\004guid\030\002 \001(\004\022\035\n\010" +
       "material\030\005 \001(\0132\t.MaterialH\000\022\027\n\005equip\030\006 \001" +
       "(\0132\006.EquipH\000\022\037\n\tfurniture\030\007 \001(\0132\n.Furnit" +
       "ureH\000\022+\n\017beyond_material\030\010 \001(\0132\020._Beyond" +
@@ -1984,7 +1984,7 @@ public final class ItemOuterClass extends com.google.protobuf.GeneratedFile {
     internal_static_Item_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_Item_descriptor,
-        new java.lang.String[] { "Guid", "ItemId", "Material", "Equip", "Furniture", "BeyondMaterial", "Facility", "TpsWeapon", "Detail", });
+        new java.lang.String[] { "ItemId", "Guid", "Material", "Equip", "Furniture", "BeyondMaterial", "Facility", "TpsWeapon", "Detail", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.EquipOuterClass.getDescriptor();
     emu.grasscutter.net.proto.FurnitureOuterClass.getDescriptor();

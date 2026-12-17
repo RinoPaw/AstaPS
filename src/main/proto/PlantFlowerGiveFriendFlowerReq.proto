@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message PlantFlowerGiveFriendFlowerReq {
+  uint32 schedule_id = 1;
+  uint32 uid = 2;
+  map<uint32, uint32> flower_num_map = 3;
+}

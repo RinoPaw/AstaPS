@@ -31,10 +31,10 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_finished = 3;</code>
-     * @return The isFinished.
+     * <code>uint32 id = 1;</code>
+     * @return The id.
      */
-    boolean getIsFinished();
+    int getId();
 
     /**
      * <code>uint32 open_time = 2;</code>
@@ -43,10 +43,10 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
     int getOpenTime();
 
     /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
+     * <code>bool is_finished = 3;</code>
+     * @return The isFinished.
      */
-    int getId();
+    boolean getIsFinished();
   }
   /**
    * Protobuf type {@code ExpeditionChallengeInfo}
@@ -90,15 +90,15 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.class, emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.Builder.class);
     }
 
-    public static final int IS_FINISHED_FIELD_NUMBER = 3;
-    private boolean isFinished_ = false;
+    public static final int ID_FIELD_NUMBER = 1;
+    private int id_ = 0;
     /**
-     * <code>bool is_finished = 3;</code>
-     * @return The isFinished.
+     * <code>uint32 id = 1;</code>
+     * @return The id.
      */
     @java.lang.Override
-    public boolean getIsFinished() {
-      return isFinished_;
+    public int getId() {
+      return id_;
     }
 
     public static final int OPEN_TIME_FIELD_NUMBER = 2;
@@ -112,15 +112,15 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
       return openTime_;
     }
 
-    public static final int ID_FIELD_NUMBER = 1;
-    private int id_ = 0;
+    public static final int IS_FINISHED_FIELD_NUMBER = 3;
+    private boolean isFinished_ = false;
     /**
-     * <code>uint32 id = 1;</code>
-     * @return The id.
+     * <code>bool is_finished = 3;</code>
+     * @return The isFinished.
      */
     @java.lang.Override
-    public int getId() {
-      return id_;
+    public boolean getIsFinished() {
+      return isFinished_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo other = (emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo) obj;
 
-      if (getIsFinished()
-          != other.getIsFinished()) return false;
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (getId()
           != other.getId()) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
+      if (getIsFinished()
+          != other.getIsFinished()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + ID_FIELD_NUMBER;
+      hash = (53 * hash) + getId();
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + IS_FINISHED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsFinished());
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
-      hash = (37 * hash) + ID_FIELD_NUMBER;
-      hash = (53 * hash) + getId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isFinished_ = false;
-        openTime_ = 0;
         id_ = 0;
+        openTime_ = 0;
+        isFinished_ = false;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
       private void buildPartial0(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isFinished_ = isFinished_;
+          result.id_ = id_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.openTime_ = openTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.id_ = id_;
+          result.isFinished_ = isFinished_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo other) {
         if (other == emu.grasscutter.net.proto.ExpeditionChallengeInfoOuterClass.ExpeditionChallengeInfo.getDefaultInstance()) return this;
-        if (other.getIsFinished() != false) {
-          setIsFinished(other.getIsFinished());
+        if (other.getId() != 0) {
+          setId(other.getId());
         }
         if (other.getOpenTime() != 0) {
           setOpenTime(other.getOpenTime());
         }
-        if (other.getId() != 0) {
-          setId(other.getId());
+        if (other.getIsFinished() != false) {
+          setIsFinished(other.getIsFinished());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,7 +435,7 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
                 break;
               case 8: {
                 id_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -445,7 +445,7 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
               } // case 16
               case 24: {
                 isFinished_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,34 +465,34 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private boolean isFinished_ ;
+      private int id_ ;
       /**
-       * <code>bool is_finished = 3;</code>
-       * @return The isFinished.
+       * <code>uint32 id = 1;</code>
+       * @return The id.
        */
       @java.lang.Override
-      public boolean getIsFinished() {
-        return isFinished_;
+      public int getId() {
+        return id_;
       }
       /**
-       * <code>bool is_finished = 3;</code>
-       * @param value The isFinished to set.
+       * <code>uint32 id = 1;</code>
+       * @param value The id to set.
        * @return This builder for chaining.
        */
-      public Builder setIsFinished(boolean value) {
+      public Builder setId(int value) {
 
-        isFinished_ = value;
+        id_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_finished = 3;</code>
+       * <code>uint32 id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsFinished() {
+      public Builder clearId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        isFinished_ = false;
+        id_ = 0;
         onChanged();
         return this;
       }
@@ -529,34 +529,34 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
         return this;
       }
 
-      private int id_ ;
+      private boolean isFinished_ ;
       /**
-       * <code>uint32 id = 1;</code>
-       * @return The id.
+       * <code>bool is_finished = 3;</code>
+       * @return The isFinished.
        */
       @java.lang.Override
-      public int getId() {
-        return id_;
+      public boolean getIsFinished() {
+        return isFinished_;
       }
       /**
-       * <code>uint32 id = 1;</code>
-       * @param value The id to set.
+       * <code>bool is_finished = 3;</code>
+       * @param value The isFinished to set.
        * @return This builder for chaining.
        */
-      public Builder setId(int value) {
+      public Builder setIsFinished(boolean value) {
 
-        id_ = value;
+        isFinished_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 id = 1;</code>
+       * <code>bool is_finished = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearId() {
+      public Builder clearIsFinished() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        id_ = 0;
+        isFinished_ = false;
         onChanged();
         return this;
       }
@@ -627,8 +627,8 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035ExpeditionChallengeInfo.proto\"M\n\027Exped" +
-      "itionChallengeInfo\022\023\n\013is_finished\030\003 \001(\010\022" +
-      "\021\n\topen_time\030\002 \001(\r\022\n\n\002id\030\001 \001(\rB\033\n\031emu.gr" +
+      "itionChallengeInfo\022\n\n\002id\030\001 \001(\r\022\021\n\topen_t" +
+      "ime\030\002 \001(\r\022\023\n\013is_finished\030\003 \001(\010B\033\n\031emu.gr" +
       "asscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -640,7 +640,7 @@ public final class ExpeditionChallengeInfoOuterClass extends com.google.protobuf
     internal_static_ExpeditionChallengeInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ExpeditionChallengeInfo_descriptor,
-        new java.lang.String[] { "IsFinished", "OpenTime", "Id", });
+        new java.lang.String[] { "Id", "OpenTime", "IsFinished", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

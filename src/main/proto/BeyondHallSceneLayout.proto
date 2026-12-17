@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondHallPlacement.proto";
+
+message BeyondHallSceneLayout {
+  BeyondHallPlacement placement = 14;
+}

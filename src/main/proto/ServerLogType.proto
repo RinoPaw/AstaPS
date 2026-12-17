@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum ServerLogType {
+  ServerLogType_SERVER_LOG_NONE = 0;
+  ServerLogType_SERVER_LOG_ABILITY = 1;
+  ServerLogType_SERVER_LOG_LEVEL = 2;
+  ServerLogType_SERVER_LOG_ENTITY = 3;
+  ServerLogType_SERVER_LOG_LUA = 4;
+  ServerLogType_SERVER_LOG_DAILYTASK = 5;
+  ServerLogType_SERVER_LOG_QUEST = 6;
+  ServerLogType_SERVER_LOG_ACTIVITY = 7;
+  ServerLogType_SERVER_LOG_LOCKSTEP = 8;
+  ServerLogType_SERVER_LOG_DAMAGE = 9;
+  ServerLogType_SERVER_LOG_DEFAULT = 10;
+  ServerLogType_SERVER_LOG_VERY_IMPORTANT = 11;
+}

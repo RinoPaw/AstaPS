@@ -5,25 +5,25 @@ import emu.grasscutter.net.proto.*;
 
 public class PacketMusicGameSettleRsp extends BasePacket {
 
-    public PacketMusicGameSettleRsp(int musicBasicId, long musicShareId, boolean isNewRecord) {
-        super(PacketOpcodes.MusicGameSettleRsp);
+    public PacketMusicGameSettleRsp(int beatmapId, long musicShareId, boolean isNewRecord) {
+        super(PacketOpcodes._MusicGameBookSettleRsp);
 
-        var proto = MusicGameSettleRspOuterClass.MusicGameSettleRsp.newBuilder();
+        var proto = MusicGameBookSettleRsp._MusicGameBookSettleRsp.newBuilder();
 
-        proto.setMusicBasicId(musicBasicId).setUgcGuid(musicShareId).setIsNewRecord(isNewRecord);
+        proto.setBeatmapId(beatmapId).setUgcGuid(musicShareId).setIsNewRecord(isNewRecord);
 
         this.setData(proto);
     }
 
     public PacketMusicGameSettleRsp(
             RetcodeOuterClass.Retcode errorCode,
-            MusicGameSettleReqOuterClass.MusicGameSettleReq req) {
-        super(PacketOpcodes.MusicGameSettleRsp);
+            MusicGameBookSettleReq._MusicGameBookSettleReq req) {
+        super(PacketOpcodes._MusicGameBookSettleRsp);
 
         var proto =
-                MusicGameSettleRspOuterClass.MusicGameSettleRsp.newBuilder()
+                MusicGameBookSettleRsp._MusicGameBookSettleRsp.newBuilder()
                         .setRetcode(errorCode.getNumber())
-                        .setMusicBasicId(req.getMusicBasicId())
+                        .setBeatmapId(req.getBeatmapId())
                         .setUgcGuid(req.getUgcGuid());
 
         this.setData(proto);

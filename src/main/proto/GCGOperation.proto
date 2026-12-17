@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GCGOperationAttack.proto";
+import "GCGOperationOnStageSelect.proto";
+import "GCGOperationPass.proto";
+import "GCGOperationPlayCard.proto";
+import "GCGOperationReboot.proto";
+import "GCGOperationRedraw.proto";
+import "GCGOperationReroll.proto";
+import "GCGOperationSurrender.proto";
+import "_GCGOperationChangeCharacterIndex.proto";
+import "_GCGOperationDiscover.proto";
+import "_GCGOperationDiscoverRefresh.proto";
+import "_GCGOperationVehicle.proto";
+
+message GCGOperation {
+  oneof detail {
+    GCGOperationPlayCard op_play_card = 2;
+    GCGOperationAttack op_attack = 3;
+    GCGOperationRedraw op_redraw = 6;
+    _GCGOperationDiscoverRefresh op_discover_refresh = 7;
+    GCGOperationReboot op_reboot = 8;
+    _GCGOperationDiscover op_discover = 9;
+    GCGOperationReroll op_reroll = 10;
+    _GCGOperationChangeCharacterIndex op_change_character_index = 11;
+    GCGOperationSurrender op_surrender = 12;
+    GCGOperationPass op_pass = 13;
+    GCGOperationOnStageSelect op_select_on_stage = 14;
+    _GCGOperationVehicle op_vehicle = 15;
+  }
+}

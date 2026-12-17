@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message KFAPFCJCIMC {
+  uint32 costume_id = 5;
+  uint32 avatar_type = 6;
+  uint32 avatar_id = 12;
+}

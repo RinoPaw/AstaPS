@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "CookRecipeData.proto";
 
+// CmdId: 29729
 message CookRecipeDataNotify {
-  CookRecipeData recipe_data = 9;
+  CookRecipeData recipe_data = 2;
 }

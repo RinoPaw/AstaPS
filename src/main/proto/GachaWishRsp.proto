@@ -1,13 +1,13 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
-option java_outer_classname = "GachaWishRspOuterClass";
 
+// CmdId: 7603
 message GachaWishRsp {
-  uint32 wish_item_id = 15;
-  uint32 gacha_schedule_id = 13;
-  int32 retcode = 7;
-  uint32 wish_progress = 1;
-  uint32 gacha_type = 10;
-  uint32 wish_max_progress = 6;
+  uint32 gacha_schedule_id = 4;
+  uint32 wish_item_id = 9;
+  uint32 wish_max_progress = 10;
+  uint32 gacha_type = 12;
+  int32 retcode = 13;
+  uint32 wish_progress = 14;
 }

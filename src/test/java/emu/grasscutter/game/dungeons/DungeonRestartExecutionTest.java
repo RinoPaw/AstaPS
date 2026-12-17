@@ -173,7 +173,7 @@ final class DungeonRestartExecutionTest {
 
     @Test
     void responseUsesTheNativeFieldNumbers() throws Exception {
-        var bytes = HexFormat.of().parseHex("1801487b5807");
+        var bytes = HexFormat.of().parseHex("2807587b7001");
         var response = DungeonRestartRsp.parseFrom(bytes);
         assertEquals(1, response.getRetcode());
         assertEquals(123, response.getDungeonId());
@@ -184,8 +184,8 @@ final class DungeonRestartExecutionTest {
     private DungeonRestartRsp request(byte[] payload) throws Exception {
         session.sent.clear();
         byte[] header = new byte[] {8, 42};
-        new GameServerPacketHandler(PacketHandler.class).handle(session, 7857, header, payload);
-        var replies = session.sent.stream().filter(packet -> packet.getOpcode() == 9666).toList();
+        new GameServerPacketHandler(PacketHandler.class).handle(session, 27338, header, payload);
+        var replies = session.sent.stream().filter(packet -> packet.getOpcode() == 23919).toList();
         assertEquals(1, replies.size());
         var packet = replies.getFirst();
         assertArrayEquals(header, packet.getHeader());

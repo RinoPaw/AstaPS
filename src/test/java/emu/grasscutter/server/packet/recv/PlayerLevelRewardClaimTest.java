@@ -30,10 +30,10 @@ import org.junit.jupiter.params.provider.CsvSource;
 import org.junit.jupiter.params.provider.ValueSource;
 import sun.misc.Unsafe;
 
-/** Routes 7.2 rank claims through the real router, with isolated resources and inventory. */
+/** Routes 7.3 rank claims through the real router, with isolated resources and inventory. */
 @ExtendWith(ServerResourceFixture.class)
 final class PlayerLevelRewardClaimTest {
-    private static final int REQUEST_OPCODE = 8154;
+    private static final int REQUEST_OPCODE = 1739;
     private RecordingPlayer player;
     private CaptureSession session;
     private GameServerPacketHandler router;
@@ -157,7 +157,7 @@ final class PlayerLevelRewardClaimTest {
     }
 
     @ParameterizedTest
-    @CsvSource({"4802, 2", "4803, 3", "4804, 4"})
+    @CsvSource({"0802, 2", "0803, 3", "0804, 4"})
     void rankRequestsRouteDecodeAndPayOnce(String hex, int level) throws Exception {
         route(hex);
         assertEquals(REQUEST_OPCODE, PacketOpcodes.TakePlayerLevelRewardReq);
@@ -174,7 +174,7 @@ final class PlayerLevelRewardClaimTest {
     }
 
     @ParameterizedTest
-    @ValueSource(strings = {"", "7805", "4a0105", "480580", "4c"})
+    @ValueSource(strings = {"", "7805", "0a0105", "080580", "0c"})
     void missingWrongWireTypeOrMalformedRankIsAnsweredWithoutPaying(String hex) throws Exception {
         route(hex);
         assertNotEquals(0, reply().getRetcode());
@@ -184,11 +184,11 @@ final class PlayerLevelRewardClaimTest {
 
     @Test
     void unknownFieldsAreSkippedAndLastRankWins() throws Exception {
-        route("08014805");
+        route("48010805");
         assertEquals(0, reply().getRetcode());
         assertEquals(5, reply().getLevel());
         session.sent.clear();
-        route("48054806");
+        route("08050806");
         assertNotEquals(0, reply().getRetcode());
         assertEquals(1, player.inventory.grants.size(), "A trailing future rank must not pay");
     }
@@ -196,7 +196,7 @@ final class PlayerLevelRewardClaimTest {
     private void claim(int level) throws Exception {
         var bytes = new ByteArrayOutputStream();
         var output = CodedOutputStream.newInstance(bytes);
-        output.writeUInt32(9, level);
+        output.writeUInt32(1, level);
         output.flush();
         router.handle(session, REQUEST_OPCODE, new byte[0], bytes.toByteArray());
     }

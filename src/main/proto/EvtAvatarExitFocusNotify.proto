@@ -5,8 +5,9 @@ option java_package = "emu.grasscutter.net.proto";
 import "ForwardType.proto";
 import "Vector.proto";
 
+// CmdId: 9480
 message EvtAvatarExitFocusNotify {
-  Vector finish_forward = 4;
+  Vector finish_forward = 1;
+  uint32 entity_id = 7;
   ForwardType forward_type = 14;
-  uint32 entity_id = 8;
 }

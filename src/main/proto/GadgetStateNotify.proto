@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 20205
 message GadgetStateNotify {
-  uint32 gadget_state = 3;
-  bool is_enable_interact = 7;
-  uint32 gadget_entity_id = 2;
+  uint32 gadget_entity_id = 8;
+  bool is_enable_interact = 11;
+  uint32 gadget_state = 14;
 }

@@ -5,6 +5,6 @@ option java_package = "emu.grasscutter.net.proto";
 import "InfernceWordInfo.proto";
 
 message InferencePageInfo {
-  repeated InfernceWordInfo unlock_word_list = 7;
-  uint32 page_id = 6;
+  repeated InfernceWordInfo unlock_word_list = 10;
+  uint32 page_id = 15;
 }

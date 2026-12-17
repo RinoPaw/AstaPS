@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondWorldKickReason {
+  BeyondWorldKickReason_NONE = 0;
+  BeyondWorldKickReason_BEYOND_WORLD_KICK_REASON_OWNER_LEAVE = 40001;
+  BeyondWorldKickReason_BEYOND_WORLD_KICK_REASON_SANDBOX = 40002;
+  BeyondWorldKickReason_BEYOND_WORLD_KICK_REASON_NOT_ALL_ENTER = 40003;
+  BeyondWorldKickReason_BEYOND_WORLD_KICK_REASON_FEATURE_SWITCH_CLOSE = 40004;
+  BeyondWorldKickReason_BEYOND_WORLD_KICK_REASON_OWNER = 40005;
+  BeyondWorldKickReason_BEYOND_WORLD_KICK_REASON_CLASSIC_MODE_NO_AVAILABLE_AVATAR = 40006;
+}

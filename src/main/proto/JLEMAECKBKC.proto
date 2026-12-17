@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondDungeonInfo.proto";
+
+message JLEMAECKBKC {
+  bool is_trial = 7;
+  string IGMHLMODDDL = 8;
+  BeyondDungeonInfo dungeon_info = 10;
+  string HBAELHJDFKJ = 12;
+}

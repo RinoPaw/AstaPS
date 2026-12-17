@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 2563
 message GetInvestigationMonsterReq {
-  repeated uint32 city_id_list = 13;
-  bool is_for_mark = 4;
+  repeated uint32 city_id_list = 8;
+  bool is_for_mark = 15;
 }

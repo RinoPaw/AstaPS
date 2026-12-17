@@ -31,16 +31,16 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 cell_id = 4;</code>
-     * @return The cellId.
-     */
-    int getCellId();
-
-    /**
      * <code>uint32 cell_config_id = 1;</code>
      * @return The cellConfigId.
      */
     int getCellConfigId();
+
+    /**
+     * <code>uint32 cell_type = 2;</code>
+     * @return The cellType.
+     */
+    int getCellType();
 
     /**
      * <code>uint32 cell_state = 3;</code>
@@ -49,10 +49,10 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
     int getCellState();
 
     /**
-     * <code>uint32 cell_type = 2;</code>
-     * @return The cellType.
+     * <code>uint32 cell_id = 4;</code>
+     * @return The cellId.
      */
-    int getCellType();
+    int getCellId();
   }
   /**
    * Protobuf type {@code RoguelikeGadgetInfo}
@@ -96,17 +96,6 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
               emu.grasscutter.net.proto.RoguelikeGadgetInfoOuterClass.RoguelikeGadgetInfo.class, emu.grasscutter.net.proto.RoguelikeGadgetInfoOuterClass.RoguelikeGadgetInfo.Builder.class);
     }
 
-    public static final int CELL_ID_FIELD_NUMBER = 4;
-    private int cellId_ = 0;
-    /**
-     * <code>uint32 cell_id = 4;</code>
-     * @return The cellId.
-     */
-    @java.lang.Override
-    public int getCellId() {
-      return cellId_;
-    }
-
     public static final int CELL_CONFIG_ID_FIELD_NUMBER = 1;
     private int cellConfigId_ = 0;
     /**
@@ -116,6 +105,17 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
     @java.lang.Override
     public int getCellConfigId() {
       return cellConfigId_;
+    }
+
+    public static final int CELL_TYPE_FIELD_NUMBER = 2;
+    private int cellType_ = 0;
+    /**
+     * <code>uint32 cell_type = 2;</code>
+     * @return The cellType.
+     */
+    @java.lang.Override
+    public int getCellType() {
+      return cellType_;
     }
 
     public static final int CELL_STATE_FIELD_NUMBER = 3;
@@ -129,15 +129,15 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
       return cellState_;
     }
 
-    public static final int CELL_TYPE_FIELD_NUMBER = 2;
-    private int cellType_ = 0;
+    public static final int CELL_ID_FIELD_NUMBER = 4;
+    private int cellId_ = 0;
     /**
-     * <code>uint32 cell_type = 2;</code>
-     * @return The cellType.
+     * <code>uint32 cell_id = 4;</code>
+     * @return The cellId.
      */
     @java.lang.Override
-    public int getCellType() {
-      return cellType_;
+    public int getCellId() {
+      return cellId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -210,14 +210,14 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
       }
       emu.grasscutter.net.proto.RoguelikeGadgetInfoOuterClass.RoguelikeGadgetInfo other = (emu.grasscutter.net.proto.RoguelikeGadgetInfoOuterClass.RoguelikeGadgetInfo) obj;
 
-      if (getCellId()
-          != other.getCellId()) return false;
       if (getCellConfigId()
           != other.getCellConfigId()) return false;
-      if (getCellState()
-          != other.getCellState()) return false;
       if (getCellType()
           != other.getCellType()) return false;
+      if (getCellState()
+          != other.getCellState()) return false;
+      if (getCellId()
+          != other.getCellId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,14 +229,14 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + CELL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCellId();
       hash = (37 * hash) + CELL_CONFIG_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCellConfigId();
-      hash = (37 * hash) + CELL_STATE_FIELD_NUMBER;
-      hash = (53 * hash) + getCellState();
       hash = (37 * hash) + CELL_TYPE_FIELD_NUMBER;
       hash = (53 * hash) + getCellType();
+      hash = (37 * hash) + CELL_STATE_FIELD_NUMBER;
+      hash = (53 * hash) + getCellState();
+      hash = (37 * hash) + CELL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCellId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,10 +368,10 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        cellId_ = 0;
         cellConfigId_ = 0;
-        cellState_ = 0;
         cellType_ = 0;
+        cellState_ = 0;
+        cellId_ = 0;
         return this;
       }
 
@@ -406,16 +406,16 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
       private void buildPartial0(emu.grasscutter.net.proto.RoguelikeGadgetInfoOuterClass.RoguelikeGadgetInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.cellId_ = cellId_;
+          result.cellConfigId_ = cellConfigId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.cellConfigId_ = cellConfigId_;
+          result.cellType_ = cellType_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.cellState_ = cellState_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.cellType_ = cellType_;
+          result.cellId_ = cellId_;
         }
       }
 
@@ -431,17 +431,17 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
 
       public Builder mergeFrom(emu.grasscutter.net.proto.RoguelikeGadgetInfoOuterClass.RoguelikeGadgetInfo other) {
         if (other == emu.grasscutter.net.proto.RoguelikeGadgetInfoOuterClass.RoguelikeGadgetInfo.getDefaultInstance()) return this;
-        if (other.getCellId() != 0) {
-          setCellId(other.getCellId());
-        }
         if (other.getCellConfigId() != 0) {
           setCellConfigId(other.getCellConfigId());
+        }
+        if (other.getCellType() != 0) {
+          setCellType(other.getCellType());
         }
         if (other.getCellState() != 0) {
           setCellState(other.getCellState());
         }
-        if (other.getCellType() != 0) {
-          setCellType(other.getCellType());
+        if (other.getCellId() != 0) {
+          setCellId(other.getCellId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -469,12 +469,12 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
                 break;
               case 8: {
                 cellConfigId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 cellType_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -484,7 +484,7 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
               } // case 24
               case 32: {
                 cellId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               default: {
@@ -504,38 +504,6 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
       }
       private int bitField0_;
 
-      private int cellId_ ;
-      /**
-       * <code>uint32 cell_id = 4;</code>
-       * @return The cellId.
-       */
-      @java.lang.Override
-      public int getCellId() {
-        return cellId_;
-      }
-      /**
-       * <code>uint32 cell_id = 4;</code>
-       * @param value The cellId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCellId(int value) {
-
-        cellId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 cell_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCellId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        cellId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int cellConfigId_ ;
       /**
        * <code>uint32 cell_config_id = 1;</code>
@@ -553,7 +521,7 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
       public Builder setCellConfigId(int value) {
 
         cellConfigId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -562,8 +530,40 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
        * @return This builder for chaining.
        */
       public Builder clearCellConfigId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         cellConfigId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int cellType_ ;
+      /**
+       * <code>uint32 cell_type = 2;</code>
+       * @return The cellType.
+       */
+      @java.lang.Override
+      public int getCellType() {
+        return cellType_;
+      }
+      /**
+       * <code>uint32 cell_type = 2;</code>
+       * @param value The cellType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCellType(int value) {
+
+        cellType_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cell_type = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCellType() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        cellType_ = 0;
         onChanged();
         return this;
       }
@@ -600,34 +600,34 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
         return this;
       }
 
-      private int cellType_ ;
+      private int cellId_ ;
       /**
-       * <code>uint32 cell_type = 2;</code>
-       * @return The cellType.
+       * <code>uint32 cell_id = 4;</code>
+       * @return The cellId.
        */
       @java.lang.Override
-      public int getCellType() {
-        return cellType_;
+      public int getCellId() {
+        return cellId_;
       }
       /**
-       * <code>uint32 cell_type = 2;</code>
-       * @param value The cellType to set.
+       * <code>uint32 cell_id = 4;</code>
+       * @param value The cellId to set.
        * @return This builder for chaining.
        */
-      public Builder setCellType(int value) {
+      public Builder setCellId(int value) {
 
-        cellType_ = value;
+        cellId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cell_type = 2;</code>
+       * <code>uint32 cell_id = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCellType() {
+      public Builder clearCellId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        cellType_ = 0;
+        cellId_ = 0;
         onChanged();
         return this;
       }
@@ -698,9 +698,9 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
   static {
     java.lang.String[] descriptorData = {
       "\n\031RoguelikeGadgetInfo.proto\"e\n\023Roguelike" +
-      "GadgetInfo\022\017\n\007cell_id\030\004 \001(\r\022\026\n\016cell_conf" +
-      "ig_id\030\001 \001(\r\022\022\n\ncell_state\030\003 \001(\r\022\021\n\tcell_" +
-      "type\030\002 \001(\rB\033\n\031emu.grasscutter.net.protob" +
+      "GadgetInfo\022\026\n\016cell_config_id\030\001 \001(\r\022\021\n\tce" +
+      "ll_type\030\002 \001(\r\022\022\n\ncell_state\030\003 \001(\r\022\017\n\007cel" +
+      "l_id\030\004 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -712,7 +712,7 @@ public final class RoguelikeGadgetInfoOuterClass extends com.google.protobuf.Gen
     internal_static_RoguelikeGadgetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_RoguelikeGadgetInfo_descriptor,
-        new java.lang.String[] { "CellId", "CellConfigId", "CellState", "CellType", });
+        new java.lang.String[] { "CellConfigId", "CellType", "CellState", "CellId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 4810
 message GetScenePointReq {
-  uint32 belong_uid = 4;
-  uint32 scene_id = 10;
-  bool is_relogin = 8;
+  uint32 belong_uid = 1;
+  uint32 scene_id = 5;
+  bool is_relogin = 6;
 }

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum AMCAODIKJNG {
+  AMCAODIKJNG_AVATAR = 0;
+  AMCAODIKJNG_GADGET = 1;
+  AMCAODIKJNG_MONSTER = 2;
+}

@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum KJLACALNKID {
+  KJLACALNKID_UNSPECIFIED = 0;
+  KJLACALNKID_EARLY = 1;
+  KJLACALNKID_NORMAL = 2;
+}

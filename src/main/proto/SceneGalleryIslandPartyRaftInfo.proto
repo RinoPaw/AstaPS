@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GalleryStartSource.proto";
+
+message SceneGalleryIslandPartyRaftInfo {
+  uint32 raft_entity_id = 1;
+  uint32 point_id = 3;
+  uint32 coin = 10;
+  uint32 OJJPONGLNBJ = 11;
+  uint32 AKFNJLLCCML = 12;
+  GalleryStartSource start_source = 13;
+}

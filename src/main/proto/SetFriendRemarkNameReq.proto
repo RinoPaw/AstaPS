@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 8740
+message SetFriendRemarkNameReq {
+  string remark_name = 1;
+  uint32 uid = 6;
+}

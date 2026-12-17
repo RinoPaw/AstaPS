@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 26663
+message BlessingRedeemRewardRsp {
+  map<uint32, uint32> pic_num_map = 2;
+  int32 retcode = 14;
+}

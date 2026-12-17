@@ -4,6 +4,8 @@ import emu.grasscutter.data.GameData;
 import emu.grasscutter.game.player.BeyondProfilePictureTable;
 import emu.grasscutter.game.player.Player;
 import emu.grasscutter.game.player.ProfilePictureHelper;
+import emu.grasscutter.net.proto.BeyondPlayerOnlineStateOuterClass.BeyondPlayerOnlineState;
+import emu.grasscutter.net.proto.BeyondPlayerWorldTypeOuterClass.BeyondPlayerWorldType;
 import emu.grasscutter.net.proto.BeyondPlayerInfo._BeyondPlayerInfo;
 import emu.grasscutter.net.proto.BeyondPlayerSocialInfo._BeyondPlayerSocialInfo;
 import emu.grasscutter.net.proto.BeyondProfilePicture._BeyondProfilePicture;
@@ -46,12 +48,12 @@ public final class BeyondPlayerProfiles {
                 .setUid(player.getUid())
                 .setOnlineState(
                         player.getSession() != null
-                                ? _BeyondPlayerInfo.OLNNFFJAAPM.OLNNFFJAAPM_ONLINE
-                                : _BeyondPlayerInfo.OLNNFFJAAPM.OLNNFFJAAPM_OFFLINE)
+                                ? BeyondPlayerOnlineState.BeyondPlayerOnlineState_ONLINE
+                                : BeyondPlayerOnlineState.BeyondPlayerOnlineState_OFFLINE)
                 .setWorldType(
                         inHall
-                                ? _BeyondPlayerInfo.EMLLHGLCCJJ.EMLLHGLCCJJ_BEYOND
-                                : _BeyondPlayerInfo.EMLLHGLCCJJ.EMLLHGLCCJJ_TEYVAT)
+                                ? BeyondPlayerWorldType.BeyondPlayerWorldType_BEYOND
+                                : BeyondPlayerWorldType.BeyondPlayerWorldType_TEYVAT)
                 .build();
     }
 }

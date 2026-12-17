@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum CBMFBIOLFLD {
+  CBMFBIOLFLD_SELF_DEFINE_AVATAR = 0;
+  CBMFBIOLFLD_PRIMITIVE_AVATAR = 1;
+}

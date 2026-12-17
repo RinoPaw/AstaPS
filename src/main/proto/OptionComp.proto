@@ -2,8 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "ICCPPEPMDEJ.proto";
+import "BeyondBaseColliderConfig.proto";
+import "BeyondOptionConfig.proto";
 
 message OptionComp {
-  repeated ICCPPEPMDEJ option_list = 1;
+  repeated BeyondBaseColliderConfig collider_list = 1;
+  repeated BeyondOptionConfig option_list = 2;
 }

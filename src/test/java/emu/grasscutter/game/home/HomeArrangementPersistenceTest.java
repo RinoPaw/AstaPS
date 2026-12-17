@@ -26,7 +26,7 @@ final class HomeArrangementPersistenceTest {
     void nativeSaveRetainsFurnitureRotationAndLayoutMetadataThroughBsonReload() throws Exception {
         // Replay the native wire slots observed in the user's realm 2008 save at 00:30:36.
         var input = nativeArrangement();
-        assertEquals(2, input.getBlockArrangementInfoList(0).getDeployFurniureListCount());
+        assertEquals(2, input.getBlockArrangementInfoList(0).getDeployFurnitureListCount());
         assertEquals(1, input.getBlockPlacePosListCount());
         var scene = emptyScene(2008);
         scene.update(input, null);
@@ -61,8 +61,8 @@ final class HomeArrangementPersistenceTest {
             assertEquals(input.getBornRot(), output.getBornRot());
             assertEquals(input.getMainHouse(), output.getMainHouse());
             assertEquals(
-                    input.getBlockArrangementInfoList(0).getDeployFurniureListList(),
-                    output.getBlockArrangementInfoList(0).getDeployFurniureListList());
+                    input.getBlockArrangementInfoList(0).getDeployFurnitureListList(),
+                    output.getBlockArrangementInfoList(0).getDeployFurnitureListList());
             assertEquals(
                     input.getBlockArrangementInfoList(0).getPersistentFurnitureListList(),
                     output.getBlockArrangementInfoList(0).getPersistentFurnitureListList());
@@ -74,7 +74,7 @@ final class HomeArrangementPersistenceTest {
             restored.getBlockItems().get(1).setDeployFurnitureList(List.of());
             assertEquals(
                     0,
-                    restored.toProto().getBlockArrangementInfoList(0).getDeployFurniureListCount());
+                    restored.toProto().getBlockArrangementInfoList(0).getDeployFurnitureListCount());
         }
     }
 
@@ -130,8 +130,8 @@ final class HomeArrangementPersistenceTest {
 
     @Test
     void rejectedSaveUsesTheNativeResponseRetcodeSlot() throws Exception {
-        assertArrayEquals(new byte[] {72, 1}, new PacketHomeUpdateArrangementInfoRsp(1).getData());
-        assertEquals(1, HomeUpdateArrangementInfoRsp.parseFrom(new byte[] {72, 1}).getRetcode());
+        assertArrayEquals(new byte[] {48, 1}, new PacketHomeUpdateArrangementInfoRsp(1).getData());
+        assertEquals(1, HomeUpdateArrangementInfoRsp.parseFrom(new byte[] {48, 1}).getRetcode());
     }
 
     static HomeSceneItem emptyScene(int sceneId) {
@@ -152,9 +152,9 @@ final class HomeArrangementPersistenceTest {
         var house = furniture(375103, 200801001);
         var block =
                 wire(out -> {
-                    out.writeByteArray(1, teleporter);
-                    out.writeByteArray(1, house);
-                    out.writeUInt32(4, 1);
+                    out.writeByteArray(15, teleporter);
+                    out.writeByteArray(15, house);
+                    out.writeUInt32(8, 1);
                     // A second native furniture list and an unmodeled block field must also
                     // survive.
                     out.writeByteArray(9, furniture(368134, 200801002));
@@ -162,18 +162,18 @@ final class HomeArrangementPersistenceTest {
                 });
         return HomeSceneArrangementInfo.parseFrom(
                 wire(out -> {
-                    out.writeUInt32(1, 2008);
-                    out.writeByteArray(3, vector(521, 445, 245));
-                    out.writeBool(4, true);
-                    out.writeByteArray(5, vector(515.203f, 444.43338f, 216.07352f));
-                    out.writeByteArray(6, furniture(375103, 0));
-                    out.writeByteArray(7, vector(0, 38, 0));
+                    out.writeUInt32(4, 2008);
+                    out.writeByteArray(8, vector(521, 445, 245));
+                    out.writeBool(6, true);
+                    out.writeByteArray(3, vector(515.203f, 444.43338f, 216.07352f));
+                    out.writeByteArray(13, furniture(375103, 0));
+                    out.writeByteArray(10, vector(0, 38, 0));
                     out.writeUInt32(12, 3);
-                    out.writeByteArray(14, vector(504.203f, 444.43338f, 211.57352f));
+                    out.writeByteArray(11, vector(504.203f, 444.43338f, 211.57352f));
                     out.writeByteArray(15, block);
                     out.writeByteArray(512, new byte[0]);
                     out.writeByteArray(
-                            1093,
+                            624,
                             wire(place -> {
                                 place.writeByteArray(1, vector(528.6f, 525.9f, 329.3f));
                                 place.writeByteArray(2, vector(512.9f, 444, 243));
@@ -184,11 +184,11 @@ final class HomeArrangementPersistenceTest {
 
     private static byte[] furniture(int id, int guid) throws IOException {
         return wire(out -> {
-            out.writeByteArray(2, new byte[0]);
-            out.writeByteArray(3, vector(512.9f, 444.43338f, 243.473f));
-            if (guid != 0) out.writeUInt32(7, guid);
-            out.writeUInt32(10, id);
-            out.writeUInt32(11, 2);
+            out.writeByteArray(7, new byte[0]);
+            out.writeByteArray(14, vector(512.9f, 444.43338f, 243.473f));
+            if (guid != 0) out.writeUInt32(8, guid);
+            out.writeUInt32(1, id);
+            out.writeUInt32(15, 2);
         });
     }
 

@@ -31,12 +31,6 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
-     */
-    int getOpenTime();
-
-    /**
      * <code>uint32 stage_id = 1;</code>
      * @return The stageId.
      */
@@ -47,6 +41,12 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
      * @return The isOpen.
      */
     boolean getIsOpen();
+
+    /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    int getOpenTime();
 
     /**
      * <code>uint32 best_score = 4;</code>
@@ -96,17 +96,6 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
               emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.class, emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.Builder.class);
     }
 
-    public static final int OPEN_TIME_FIELD_NUMBER = 3;
-    private int openTime_ = 0;
-    /**
-     * <code>uint32 open_time = 3;</code>
-     * @return The openTime.
-     */
-    @java.lang.Override
-    public int getOpenTime() {
-      return openTime_;
-    }
-
     public static final int STAGE_ID_FIELD_NUMBER = 1;
     private int stageId_ = 0;
     /**
@@ -127,6 +116,17 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
     @java.lang.Override
     public boolean getIsOpen() {
       return isOpen_;
+    }
+
+    public static final int OPEN_TIME_FIELD_NUMBER = 3;
+    private int openTime_ = 0;
+    /**
+     * <code>uint32 open_time = 3;</code>
+     * @return The openTime.
+     */
+    @java.lang.Override
+    public int getOpenTime() {
+      return openTime_;
     }
 
     public static final int BEST_SCORE_FIELD_NUMBER = 4;
@@ -210,12 +210,12 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
       }
       emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo other = (emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo) obj;
 
-      if (getOpenTime()
-          != other.getOpenTime()) return false;
       if (getStageId()
           != other.getStageId()) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (getOpenTime()
+          != other.getOpenTime()) return false;
       if (getBestScore()
           != other.getBestScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -229,13 +229,13 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + STAGE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getStageId();
       hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsOpen());
+      hash = (37 * hash) + OPEN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getOpenTime();
       hash = (37 * hash) + BEST_SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getBestScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -369,9 +369,9 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        openTime_ = 0;
         stageId_ = 0;
         isOpen_ = false;
+        openTime_ = 0;
         bestScore_ = 0;
         return this;
       }
@@ -407,13 +407,13 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
       private void buildPartial0(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.openTime_ = openTime_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.stageId_ = stageId_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.isOpen_ = isOpen_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.openTime_ = openTime_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
           result.bestScore_ = bestScore_;
@@ -432,14 +432,14 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo other) {
         if (other == emu.grasscutter.net.proto.SummerTimeV2BoatStageInfoOuterClass.SummerTimeV2BoatStageInfo.getDefaultInstance()) return this;
-        if (other.getOpenTime() != 0) {
-          setOpenTime(other.getOpenTime());
-        }
         if (other.getStageId() != 0) {
           setStageId(other.getStageId());
         }
         if (other.getIsOpen() != false) {
           setIsOpen(other.getIsOpen());
+        }
+        if (other.getOpenTime() != 0) {
+          setOpenTime(other.getOpenTime());
         }
         if (other.getBestScore() != 0) {
           setBestScore(other.getBestScore());
@@ -470,17 +470,17 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
                 break;
               case 8: {
                 stageId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 openTime_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
@@ -505,38 +505,6 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
       }
       private int bitField0_;
 
-      private int openTime_ ;
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @return The openTime.
-       */
-      @java.lang.Override
-      public int getOpenTime() {
-        return openTime_;
-      }
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @param value The openTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOpenTime(int value) {
-
-        openTime_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 open_time = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOpenTime() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        openTime_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int stageId_ ;
       /**
        * <code>uint32 stage_id = 1;</code>
@@ -554,7 +522,7 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
       public Builder setStageId(int value) {
 
         stageId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -563,7 +531,7 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearStageId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         stageId_ = 0;
         onChanged();
         return this;
@@ -586,7 +554,7 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
       public Builder setIsOpen(boolean value) {
 
         isOpen_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -595,8 +563,40 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
        * @return This builder for chaining.
        */
       public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int openTime_ ;
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return The openTime.
+       */
+      @java.lang.Override
+      public int getOpenTime() {
+        return openTime_;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @param value The openTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOpenTime(int value) {
+
+        openTime_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 open_time = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOpenTime() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        openTime_ = 0;
         onChanged();
         return this;
       }
@@ -699,10 +699,11 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
   static {
     java.lang.String[] descriptorData = {
       "\n\037SummerTimeV2BoatStageInfo.proto\"e\n\031Sum" +
-      "merTimeV2BoatStageInfo\022\021\n\topen_time\030\003 \001(" +
-      "\r\022\020\n\010stage_id\030\001 \001(\r\022\017\n\007is_open\030\002 \001(\010\022\022\n\n" +
-      "best_score\030\004 \001(\rB\033\n\031emu.grasscutter.net." +
-      "protob\006proto3"
+      "merTimeV2BoatStageInfo\022\020\n\010stage_id\030\001 \001(\r" +
+      "\022\017\n\007is_open\030\002 \001(\010\022\021\n\topen_time\030\003 \001(\r\022\022\n\n" +
+      "best_score\030\004 \001(\rB@\n\031emu.grasscutter.net." +
+      "protoB#SummerTimeV2BoatStageInfoOuterCla" +
+      "ssb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -713,7 +714,7 @@ public final class SummerTimeV2BoatStageInfoOuterClass extends com.google.protob
     internal_static_SummerTimeV2BoatStageInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SummerTimeV2BoatStageInfo_descriptor,
-        new java.lang.String[] { "OpenTime", "StageId", "IsOpen", "BestScore", });
+        new java.lang.String[] { "StageId", "IsOpen", "OpenTime", "BestScore", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

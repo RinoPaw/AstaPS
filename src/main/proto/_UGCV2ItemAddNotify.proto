@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_UGCV2ItemAddNotifyOuterClass";
+
+import "_UGCV2ItemCount.proto";
+
+// CmdId: 7201
+message _UGCV2ItemAddNotify {
+  repeated _UGCV2ItemCount _item_count_list = 3;
+}

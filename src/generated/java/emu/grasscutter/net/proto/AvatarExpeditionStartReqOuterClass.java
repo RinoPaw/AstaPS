@@ -31,30 +31,34 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo> 
         getBasicInfoListList();
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo getBasicInfoList(int index);
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     int getBasicInfoListCount();
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder> 
         getBasicInfoListOrBuilderList();
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder getBasicInfoListOrBuilder(
         int index);
   }
   /**
+   * <pre>
+   * CmdId: 21773
+   * </pre>
+   *
    * Protobuf type {@code AvatarExpeditionStartReq}
    */
   public static final class AvatarExpeditionStartReq extends
@@ -97,18 +101,18 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.AvatarExpeditionStartReqOuterClass.AvatarExpeditionStartReq.class, emu.grasscutter.net.proto.AvatarExpeditionStartReqOuterClass.AvatarExpeditionStartReq.Builder.class);
     }
 
-    public static final int _BASIC_INFO_LIST_FIELD_NUMBER = 14;
+    public static final int _BASIC_INFO_LIST_FIELD_NUMBER = 8;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo> BasicInfoList_;
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo> getBasicInfoListList() {
       return BasicInfoList_;
     }
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder> 
@@ -116,21 +120,21 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
       return BasicInfoList_;
     }
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     @java.lang.Override
     public int getBasicInfoListCount() {
       return BasicInfoList_.size();
     }
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo getBasicInfoList(int index) {
       return BasicInfoList_.get(index);
     }
     /**
-     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+     * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder getBasicInfoListOrBuilder(
@@ -153,7 +157,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < BasicInfoList_.size(); i++) {
-        output.writeMessage(14, BasicInfoList_.get(i));
+        output.writeMessage(8, BasicInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -307,6 +311,10 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 21773
+     * </pre>
+     *
      * Protobuf type {@code AvatarExpeditionStartReq}
      */
     public static final class Builder extends
@@ -457,7 +465,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
               case 0:
                 done = true;
                 break;
-              case 114: {
+              case 66: {
                 emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.parser(),
@@ -469,7 +477,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
                   BasicInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 114
+              } // case 66
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +508,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
           emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder> BasicInfoListBuilder_;
 
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo> getBasicInfoListList() {
         if (BasicInfoListBuilder_ == null) {
@@ -510,7 +518,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public int getBasicInfoListCount() {
         if (BasicInfoListBuilder_ == null) {
@@ -520,7 +528,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo getBasicInfoList(int index) {
         if (BasicInfoListBuilder_ == null) {
@@ -530,7 +538,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public Builder setBasicInfoList(
           int index, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo value) {
@@ -545,7 +553,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public Builder setBasicInfoList(
           int index, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder builderForValue) {
@@ -559,7 +567,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public Builder addBasicInfoList(emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo value) {
         if (BasicInfoListBuilder_ == null) {
@@ -573,7 +581,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public Builder addBasicInfoList(
           int index, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo value) {
@@ -588,7 +596,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public Builder addBasicInfoList(
           emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder builderForValue) {
@@ -602,7 +610,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public Builder addBasicInfoList(
           int index, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder builderForValue) {
@@ -616,7 +624,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public Builder addAllBasicInfoList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo> values) {
@@ -631,7 +639,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public Builder clearBasicInfoList() {
         if (BasicInfoListBuilder_ == null) {
@@ -644,7 +652,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public Builder removeBasicInfoList(int index) {
         if (BasicInfoListBuilder_ == null) {
@@ -657,14 +665,14 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         return this;
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder getBasicInfoListBuilder(
           int index) {
         return internalGetBasicInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder getBasicInfoListOrBuilder(
           int index) {
@@ -674,7 +682,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfoOrBuilder> 
            getBasicInfoListOrBuilderList() {
@@ -685,14 +693,14 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
         }
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder addBasicInfoListBuilder() {
         return internalGetBasicInfoListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder addBasicInfoListBuilder(
           int index) {
@@ -700,7 +708,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
             index, emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 14;</code>
+       * <code>repeated ._AvatarExpeditionBasicInfo _basic_info_list = 8;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.AvatarExpeditionBasicInfo._AvatarExpeditionBasicInfo.Builder> 
            getBasicInfoListBuilderList() {
@@ -788,7 +796,7 @@ public final class AvatarExpeditionStartReqOuterClass extends com.google.protobu
     java.lang.String[] descriptorData = {
       "\n\036AvatarExpeditionStartReq.proto\032 _Avata" +
       "rExpeditionBasicInfo.proto\"Q\n\030AvatarExpe" +
-      "ditionStartReq\0225\n\020_basic_info_list\030\016 \003(\013" +
+      "ditionStartReq\0225\n\020_basic_info_list\030\010 \003(\013" +
       "2\033._AvatarExpeditionBasicInfoB\033\n\031emu.gra" +
       "sscutter.net.protob\006proto3"
     };

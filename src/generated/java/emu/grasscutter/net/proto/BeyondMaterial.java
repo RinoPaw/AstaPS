@@ -31,6 +31,12 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 count = 1;</code>
+     * @return The count.
+     */
+    int getCount();
+
+    /**
      * <code>._BeyondMaterialDeleteInfo delete_info = 2;</code>
      * @return Whether the deleteInfo field is set.
      */
@@ -44,12 +50,6 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
      * <code>._BeyondMaterialDeleteInfo delete_info = 2;</code>
      */
     emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfoOrBuilder getDeleteInfoOrBuilder();
-
-    /**
-     * <code>uint32 count = 1;</code>
-     * @return The count.
-     */
-    int getCount();
   }
   /**
    * Protobuf type {@code _BeyondMaterial}
@@ -94,6 +94,17 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
     }
 
     private int bitField0_;
+    public static final int COUNT_FIELD_NUMBER = 1;
+    private int count_ = 0;
+    /**
+     * <code>uint32 count = 1;</code>
+     * @return The count.
+     */
+    @java.lang.Override
+    public int getCount() {
+      return count_;
+    }
+
     public static final int DELETE_INFO_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfo deleteInfo_;
     /**
@@ -118,17 +129,6 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfoOrBuilder getDeleteInfoOrBuilder() {
       return deleteInfo_ == null ? emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfo.getDefaultInstance() : deleteInfo_;
-    }
-
-    public static final int COUNT_FIELD_NUMBER = 1;
-    private int count_ = 0;
-    /**
-     * <code>uint32 count = 1;</code>
-     * @return The count.
-     */
-    @java.lang.Override
-    public int getCount() {
-      return count_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -187,13 +187,13 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
       }
       emu.grasscutter.net.proto.BeyondMaterial._BeyondMaterial other = (emu.grasscutter.net.proto.BeyondMaterial._BeyondMaterial) obj;
 
+      if (getCount()
+          != other.getCount()) return false;
       if (hasDeleteInfo() != other.hasDeleteInfo()) return false;
       if (hasDeleteInfo()) {
         if (!getDeleteInfo()
             .equals(other.getDeleteInfo())) return false;
       }
-      if (getCount()
-          != other.getCount()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + COUNT_FIELD_NUMBER;
+      hash = (53 * hash) + getCount();
       if (hasDeleteInfo()) {
         hash = (37 * hash) + DELETE_INFO_FIELD_NUMBER;
         hash = (53 * hash) + getDeleteInfo().hashCode();
       }
-      hash = (37 * hash) + COUNT_FIELD_NUMBER;
-      hash = (53 * hash) + getCount();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -348,12 +348,12 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        count_ = 0;
         deleteInfo_ = null;
         if (deleteInfoBuilder_ != null) {
           deleteInfoBuilder_.dispose();
           deleteInfoBuilder_ = null;
         }
-        count_ = 0;
         return this;
       }
 
@@ -387,15 +387,15 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
 
       private void buildPartial0(emu.grasscutter.net.proto.BeyondMaterial._BeyondMaterial result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.count_ = count_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.deleteInfo_ = deleteInfoBuilder_ == null
               ? deleteInfo_
               : deleteInfoBuilder_.build();
           to_bitField0_ |= 0x00000001;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.count_ = count_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -412,11 +412,11 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondMaterial._BeyondMaterial other) {
         if (other == emu.grasscutter.net.proto.BeyondMaterial._BeyondMaterial.getDefaultInstance()) return this;
-        if (other.hasDeleteInfo()) {
-          mergeDeleteInfo(other.getDeleteInfo());
-        }
         if (other.getCount() != 0) {
           setCount(other.getCount());
+        }
+        if (other.hasDeleteInfo()) {
+          mergeDeleteInfo(other.getDeleteInfo());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -444,14 +444,14 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
                 break;
               case 8: {
                 count_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetDeleteInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               default: {
@@ -471,6 +471,38 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
       }
       private int bitField0_;
 
+      private int count_ ;
+      /**
+       * <code>uint32 count = 1;</code>
+       * @return The count.
+       */
+      @java.lang.Override
+      public int getCount() {
+        return count_;
+      }
+      /**
+       * <code>uint32 count = 1;</code>
+       * @param value The count to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCount(int value) {
+
+        count_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 count = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCount() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        count_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfo deleteInfo_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfo, emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfo.Builder, emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfoOrBuilder> deleteInfoBuilder_;
@@ -479,7 +511,7 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
        * @return Whether the deleteInfo field is set.
        */
       public boolean hasDeleteInfo() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>._BeyondMaterialDeleteInfo delete_info = 2;</code>
@@ -502,7 +534,7 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
         } else {
           deleteInfoBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -516,7 +548,7 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
         } else {
           deleteInfoBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -525,7 +557,7 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
        */
       public Builder mergeDeleteInfo(emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfo value) {
         if (deleteInfoBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             deleteInfo_ != null &&
             deleteInfo_ != emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfo.getDefaultInstance()) {
             getDeleteInfoBuilder().mergeFrom(value);
@@ -536,7 +568,7 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
           deleteInfoBuilder_.mergeFrom(value);
         }
         if (deleteInfo_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -545,7 +577,7 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
        * <code>._BeyondMaterialDeleteInfo delete_info = 2;</code>
        */
       public Builder clearDeleteInfo() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         deleteInfo_ = null;
         if (deleteInfoBuilder_ != null) {
           deleteInfoBuilder_.dispose();
@@ -558,7 +590,7 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
        * <code>._BeyondMaterialDeleteInfo delete_info = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondMaterialDeleteInfo._BeyondMaterialDeleteInfo.Builder getDeleteInfoBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetDeleteInfoFieldBuilder().getBuilder();
       }
@@ -588,38 +620,6 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
           deleteInfo_ = null;
         }
         return deleteInfoBuilder_;
-      }
-
-      private int count_ ;
-      /**
-       * <code>uint32 count = 1;</code>
-       * @return The count.
-       */
-      @java.lang.Override
-      public int getCount() {
-        return count_;
-      }
-      /**
-       * <code>uint32 count = 1;</code>
-       * @param value The count to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCount(int value) {
-
-        count_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 count = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCount() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        count_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:_BeyondMaterial)
@@ -688,9 +688,9 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
   static {
     java.lang.String[] descriptorData = {
       "\n\025_BeyondMaterial.proto\032\037_BeyondMaterial" +
-      "DeleteInfo.proto\"Q\n\017_BeyondMaterial\022/\n\013d" +
-      "elete_info\030\002 \001(\0132\032._BeyondMaterialDelete" +
-      "Info\022\r\n\005count\030\001 \001(\rB\033\n\031emu.grasscutter.n" +
+      "DeleteInfo.proto\"Q\n\017_BeyondMaterial\022\r\n\005c" +
+      "ount\030\001 \001(\r\022/\n\013delete_info\030\002 \001(\0132\032._Beyon" +
+      "dMaterialDeleteInfoB\033\n\031emu.grasscutter.n" +
       "et.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -703,7 +703,7 @@ public final class BeyondMaterial extends com.google.protobuf.GeneratedFile {
     internal_static__BeyondMaterial_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondMaterial_descriptor,
-        new java.lang.String[] { "DeleteInfo", "Count", });
+        new java.lang.String[] { "Count", "DeleteInfo", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BeyondMaterialDeleteInfo.getDescriptor();
   }

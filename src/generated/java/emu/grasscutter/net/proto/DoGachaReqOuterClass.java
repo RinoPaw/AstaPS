@@ -31,12 +31,24 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>string gacha_tag = 12;</code>
+     * <code>uint32 gacha_times = 4;</code>
+     * @return The gachaTimes.
+     */
+    int getGachaTimes();
+
+    /**
+     * <code>uint32 gacha_type = 5;</code>
+     * @return The gachaType.
+     */
+    int getGachaType();
+
+    /**
+     * <code>string gacha_tag = 6;</code>
      * @return The gachaTag.
      */
     java.lang.String getGachaTag();
     /**
-     * <code>string gacha_tag = 12;</code>
+     * <code>string gacha_tag = 6;</code>
      * @return The bytes for gachaTag.
      */
     com.google.protobuf.ByteString
@@ -49,24 +61,16 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
     int getGachaRandom();
 
     /**
-     * <code>uint32 gacha_type = 5;</code>
-     * @return The gachaType.
-     */
-    int getGachaType();
-
-    /**
-     * <code>uint32 gacha_schedule_id = 7;</code>
+     * <code>uint32 gacha_schedule_id = 9;</code>
      * @return The gachaScheduleId.
      */
     int getGachaScheduleId();
-
-    /**
-     * <code>uint32 gacha_times = 4;</code>
-     * @return The gachaTimes.
-     */
-    int getGachaTimes();
   }
   /**
+   * <pre>
+   * CmdId: 23198
+   * </pre>
+   *
    * Protobuf type {@code DoGachaReq}
    */
   public static final class DoGachaReq extends
@@ -109,11 +113,33 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.DoGachaReqOuterClass.DoGachaReq.class, emu.grasscutter.net.proto.DoGachaReqOuterClass.DoGachaReq.Builder.class);
     }
 
-    public static final int GACHA_TAG_FIELD_NUMBER = 12;
+    public static final int GACHA_TIMES_FIELD_NUMBER = 4;
+    private int gachaTimes_ = 0;
+    /**
+     * <code>uint32 gacha_times = 4;</code>
+     * @return The gachaTimes.
+     */
+    @java.lang.Override
+    public int getGachaTimes() {
+      return gachaTimes_;
+    }
+
+    public static final int GACHA_TYPE_FIELD_NUMBER = 5;
+    private int gachaType_ = 0;
+    /**
+     * <code>uint32 gacha_type = 5;</code>
+     * @return The gachaType.
+     */
+    @java.lang.Override
+    public int getGachaType() {
+      return gachaType_;
+    }
+
+    public static final int GACHA_TAG_FIELD_NUMBER = 6;
     @SuppressWarnings("serial")
     private volatile java.lang.Object gachaTag_ = "";
     /**
-     * <code>string gacha_tag = 12;</code>
+     * <code>string gacha_tag = 6;</code>
      * @return The gachaTag.
      */
     @java.lang.Override
@@ -130,7 +156,7 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       }
     }
     /**
-     * <code>string gacha_tag = 12;</code>
+     * <code>string gacha_tag = 6;</code>
      * @return The bytes for gachaTag.
      */
     @java.lang.Override
@@ -159,37 +185,15 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       return gachaRandom_;
     }
 
-    public static final int GACHA_TYPE_FIELD_NUMBER = 5;
-    private int gachaType_ = 0;
-    /**
-     * <code>uint32 gacha_type = 5;</code>
-     * @return The gachaType.
-     */
-    @java.lang.Override
-    public int getGachaType() {
-      return gachaType_;
-    }
-
-    public static final int GACHA_SCHEDULE_ID_FIELD_NUMBER = 7;
+    public static final int GACHA_SCHEDULE_ID_FIELD_NUMBER = 9;
     private int gachaScheduleId_ = 0;
     /**
-     * <code>uint32 gacha_schedule_id = 7;</code>
+     * <code>uint32 gacha_schedule_id = 9;</code>
      * @return The gachaScheduleId.
      */
     @java.lang.Override
     public int getGachaScheduleId() {
       return gachaScheduleId_;
-    }
-
-    public static final int GACHA_TIMES_FIELD_NUMBER = 4;
-    private int gachaTimes_ = 0;
-    /**
-     * <code>uint32 gacha_times = 4;</code>
-     * @return The gachaTimes.
-     */
-    @java.lang.Override
-    public int getGachaTimes() {
-      return gachaTimes_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -212,14 +216,14 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       if (gachaType_ != 0) {
         output.writeUInt32(5, gachaType_);
       }
-      if (gachaScheduleId_ != 0) {
-        output.writeUInt32(7, gachaScheduleId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaTag_)) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 6, gachaTag_);
       }
       if (gachaRandom_ != 0) {
         output.writeUInt32(8, gachaRandom_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaTag_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 12, gachaTag_);
+      if (gachaScheduleId_ != 0) {
+        output.writeUInt32(9, gachaScheduleId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -233,16 +237,16 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(5, gachaType_);
       }
-      if (gachaScheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, gachaScheduleId_);
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaTag_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(6, gachaTag_);
       }
       if (gachaRandom_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeUInt32Size(8, gachaRandom_);
       }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(gachaTag_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(12, gachaTag_);
+      if (gachaScheduleId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, gachaScheduleId_);
       }
       return size;
     }
@@ -268,16 +272,16 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.DoGachaReqOuterClass.DoGachaReq other = (emu.grasscutter.net.proto.DoGachaReqOuterClass.DoGachaReq) obj;
 
+      if (getGachaTimes()
+          != other.getGachaTimes()) return false;
+      if (getGachaType()
+          != other.getGachaType()) return false;
       if (!getGachaTag()
           .equals(other.getGachaTag())) return false;
       if (getGachaRandom()
           != other.getGachaRandom()) return false;
-      if (getGachaType()
-          != other.getGachaType()) return false;
       if (getGachaScheduleId()
           != other.getGachaScheduleId()) return false;
-      if (getGachaTimes()
-          != other.getGachaTimes()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -289,16 +293,16 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + GACHA_TIMES_FIELD_NUMBER;
+      hash = (53 * hash) + getGachaTimes();
+      hash = (37 * hash) + GACHA_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getGachaType();
       hash = (37 * hash) + GACHA_TAG_FIELD_NUMBER;
       hash = (53 * hash) + getGachaTag().hashCode();
       hash = (37 * hash) + GACHA_RANDOM_FIELD_NUMBER;
       hash = (53 * hash) + getGachaRandom();
-      hash = (37 * hash) + GACHA_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + getGachaType();
       hash = (37 * hash) + GACHA_SCHEDULE_ID_FIELD_NUMBER;
       hash = (53 * hash) + getGachaScheduleId();
-      hash = (37 * hash) + GACHA_TIMES_FIELD_NUMBER;
-      hash = (53 * hash) + getGachaTimes();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -397,6 +401,10 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23198
+     * </pre>
+     *
      * Protobuf type {@code DoGachaReq}
      */
     public static final class Builder extends
@@ -430,11 +438,11 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        gachaTimes_ = 0;
+        gachaType_ = 0;
         gachaTag_ = "";
         gachaRandom_ = 0;
-        gachaType_ = 0;
         gachaScheduleId_ = 0;
-        gachaTimes_ = 0;
         return this;
       }
 
@@ -469,19 +477,19 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.DoGachaReqOuterClass.DoGachaReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.gachaTag_ = gachaTag_;
+          result.gachaTimes_ = gachaTimes_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.gachaRandom_ = gachaRandom_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.gachaType_ = gachaType_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.gachaTag_ = gachaTag_;
+        }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.gachaScheduleId_ = gachaScheduleId_;
+          result.gachaRandom_ = gachaRandom_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.gachaTimes_ = gachaTimes_;
+          result.gachaScheduleId_ = gachaScheduleId_;
         }
       }
 
@@ -497,22 +505,22 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DoGachaReqOuterClass.DoGachaReq other) {
         if (other == emu.grasscutter.net.proto.DoGachaReqOuterClass.DoGachaReq.getDefaultInstance()) return this;
+        if (other.getGachaTimes() != 0) {
+          setGachaTimes(other.getGachaTimes());
+        }
+        if (other.getGachaType() != 0) {
+          setGachaType(other.getGachaType());
+        }
         if (!other.getGachaTag().isEmpty()) {
           gachaTag_ = other.gachaTag_;
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         if (other.getGachaRandom() != 0) {
           setGachaRandom(other.getGachaRandom());
         }
-        if (other.getGachaType() != 0) {
-          setGachaType(other.getGachaType());
-        }
         if (other.getGachaScheduleId() != 0) {
           setGachaScheduleId(other.getGachaScheduleId());
-        }
-        if (other.getGachaTimes() != 0) {
-          setGachaTimes(other.getGachaTimes());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -540,29 +548,29 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
                 break;
               case 32: {
                 gachaTimes_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 32
               case 40: {
                 gachaType_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 40
-              case 56: {
-                gachaScheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 56
-              case 64: {
-                gachaRandom_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 98: {
+              } // case 40
+              case 50: {
                 gachaTag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 98
+              } // case 50
+              case 64: {
+                gachaRandom_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 64
+              case 72: {
+                gachaScheduleId_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 72
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -580,106 +588,34 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private java.lang.Object gachaTag_ = "";
+      private int gachaTimes_ ;
       /**
-       * <code>string gacha_tag = 12;</code>
-       * @return The gachaTag.
-       */
-      public java.lang.String getGachaTag() {
-        java.lang.Object ref = gachaTag_;
-        if (!(ref instanceof java.lang.String)) {
-          com.google.protobuf.ByteString bs =
-              (com.google.protobuf.ByteString) ref;
-          java.lang.String s = bs.toStringUtf8();
-          gachaTag_ = s;
-          return s;
-        } else {
-          return (java.lang.String) ref;
-        }
-      }
-      /**
-       * <code>string gacha_tag = 12;</code>
-       * @return The bytes for gachaTag.
-       */
-      public com.google.protobuf.ByteString
-          getGachaTagBytes() {
-        java.lang.Object ref = gachaTag_;
-        if (ref instanceof String) {
-          com.google.protobuf.ByteString b = 
-              com.google.protobuf.ByteString.copyFromUtf8(
-                  (java.lang.String) ref);
-          gachaTag_ = b;
-          return b;
-        } else {
-          return (com.google.protobuf.ByteString) ref;
-        }
-      }
-      /**
-       * <code>string gacha_tag = 12;</code>
-       * @param value The gachaTag to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGachaTag(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        gachaTag_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string gacha_tag = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGachaTag() {
-        gachaTag_ = getDefaultInstance().getGachaTag();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>string gacha_tag = 12;</code>
-       * @param value The bytes for gachaTag to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGachaTagBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        gachaTag_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-
-      private int gachaRandom_ ;
-      /**
-       * <code>uint32 gacha_random = 8;</code>
-       * @return The gachaRandom.
+       * <code>uint32 gacha_times = 4;</code>
+       * @return The gachaTimes.
        */
       @java.lang.Override
-      public int getGachaRandom() {
-        return gachaRandom_;
+      public int getGachaTimes() {
+        return gachaTimes_;
       }
       /**
-       * <code>uint32 gacha_random = 8;</code>
-       * @param value The gachaRandom to set.
+       * <code>uint32 gacha_times = 4;</code>
+       * @param value The gachaTimes to set.
        * @return This builder for chaining.
        */
-      public Builder setGachaRandom(int value) {
+      public Builder setGachaTimes(int value) {
 
-        gachaRandom_ = value;
-        bitField0_ |= 0x00000002;
+        gachaTimes_ = value;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 gacha_random = 8;</code>
+       * <code>uint32 gacha_times = 4;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGachaRandom() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        gachaRandom_ = 0;
+      public Builder clearGachaTimes() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        gachaTimes_ = 0;
         onChanged();
         return this;
       }
@@ -701,7 +637,7 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       public Builder setGachaType(int value) {
 
         gachaType_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -710,15 +646,119 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
        * @return This builder for chaining.
        */
       public Builder clearGachaType() {
-        bitField0_ = (bitField0_ & ~0x00000004);
+        bitField0_ = (bitField0_ & ~0x00000002);
         gachaType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private java.lang.Object gachaTag_ = "";
+      /**
+       * <code>string gacha_tag = 6;</code>
+       * @return The gachaTag.
+       */
+      public java.lang.String getGachaTag() {
+        java.lang.Object ref = gachaTag_;
+        if (!(ref instanceof java.lang.String)) {
+          com.google.protobuf.ByteString bs =
+              (com.google.protobuf.ByteString) ref;
+          java.lang.String s = bs.toStringUtf8();
+          gachaTag_ = s;
+          return s;
+        } else {
+          return (java.lang.String) ref;
+        }
+      }
+      /**
+       * <code>string gacha_tag = 6;</code>
+       * @return The bytes for gachaTag.
+       */
+      public com.google.protobuf.ByteString
+          getGachaTagBytes() {
+        java.lang.Object ref = gachaTag_;
+        if (ref instanceof String) {
+          com.google.protobuf.ByteString b = 
+              com.google.protobuf.ByteString.copyFromUtf8(
+                  (java.lang.String) ref);
+          gachaTag_ = b;
+          return b;
+        } else {
+          return (com.google.protobuf.ByteString) ref;
+        }
+      }
+      /**
+       * <code>string gacha_tag = 6;</code>
+       * @param value The gachaTag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGachaTag(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        gachaTag_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string gacha_tag = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGachaTag() {
+        gachaTag_ = getDefaultInstance().getGachaTag();
+        bitField0_ = (bitField0_ & ~0x00000004);
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>string gacha_tag = 6;</code>
+       * @param value The bytes for gachaTag to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGachaTagBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        gachaTag_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+
+      private int gachaRandom_ ;
+      /**
+       * <code>uint32 gacha_random = 8;</code>
+       * @return The gachaRandom.
+       */
+      @java.lang.Override
+      public int getGachaRandom() {
+        return gachaRandom_;
+      }
+      /**
+       * <code>uint32 gacha_random = 8;</code>
+       * @param value The gachaRandom to set.
+       * @return This builder for chaining.
+       */
+      public Builder setGachaRandom(int value) {
+
+        gachaRandom_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 gacha_random = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearGachaRandom() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        gachaRandom_ = 0;
         onChanged();
         return this;
       }
 
       private int gachaScheduleId_ ;
       /**
-       * <code>uint32 gacha_schedule_id = 7;</code>
+       * <code>uint32 gacha_schedule_id = 9;</code>
        * @return The gachaScheduleId.
        */
       @java.lang.Override
@@ -726,56 +766,24 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
         return gachaScheduleId_;
       }
       /**
-       * <code>uint32 gacha_schedule_id = 7;</code>
+       * <code>uint32 gacha_schedule_id = 9;</code>
        * @param value The gachaScheduleId to set.
        * @return This builder for chaining.
        */
       public Builder setGachaScheduleId(int value) {
 
         gachaScheduleId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 gacha_schedule_id = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearGachaScheduleId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        gachaScheduleId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int gachaTimes_ ;
-      /**
-       * <code>uint32 gacha_times = 4;</code>
-       * @return The gachaTimes.
-       */
-      @java.lang.Override
-      public int getGachaTimes() {
-        return gachaTimes_;
-      }
-      /**
-       * <code>uint32 gacha_times = 4;</code>
-       * @param value The gachaTimes to set.
-       * @return This builder for chaining.
-       */
-      public Builder setGachaTimes(int value) {
-
-        gachaTimes_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 gacha_times = 4;</code>
+       * <code>uint32 gacha_schedule_id = 9;</code>
        * @return This builder for chaining.
        */
-      public Builder clearGachaTimes() {
+      public Builder clearGachaScheduleId() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        gachaTimes_ = 0;
+        gachaScheduleId_ = 0;
         onChanged();
         return this;
       }
@@ -845,10 +853,10 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020DoGachaReq.proto\"y\n\nDoGachaReq\022\021\n\tgach" +
-      "a_tag\030\014 \001(\t\022\024\n\014gacha_random\030\010 \001(\r\022\022\n\ngac" +
-      "ha_type\030\005 \001(\r\022\031\n\021gacha_schedule_id\030\007 \001(\r" +
-      "\022\023\n\013gacha_times\030\004 \001(\rB\033\n\031emu.grasscutter" +
+      "\n\020DoGachaReq.proto\"y\n\nDoGachaReq\022\023\n\013gach" +
+      "a_times\030\004 \001(\r\022\022\n\ngacha_type\030\005 \001(\r\022\021\n\tgac" +
+      "ha_tag\030\006 \001(\t\022\024\n\014gacha_random\030\010 \001(\r\022\031\n\021ga" +
+      "cha_schedule_id\030\t \001(\rB\033\n\031emu.grasscutter" +
       ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -860,7 +868,7 @@ public final class DoGachaReqOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_DoGachaReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DoGachaReq_descriptor,
-        new java.lang.String[] { "GachaTag", "GachaRandom", "GachaType", "GachaScheduleId", "GachaTimes", });
+        new java.lang.String[] { "GachaTimes", "GachaType", "GachaTag", "GachaRandom", "GachaScheduleId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

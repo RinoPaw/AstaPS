@@ -31,27 +31,27 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
-    java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> 
+    java.util.List<emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry> 
         getLevelInfoListList();
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
-    emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC getLevelInfoList(int index);
+    emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry getLevelInfoList(int index);
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
     int getLevelInfoListCount();
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
-    java.util.List<? extends emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder> 
+    java.util.List<? extends emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList();
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
-    emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder getLevelInfoListOrBuilder(
+    emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index);
   }
   /**
@@ -97,43 +97,629 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
               emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.class, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.Builder.class);
     }
 
-    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 5;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> levelInfoList_;
+    public interface LevelInfoEntryOrBuilder extends
+        // @@protoc_insertion_point(interface_extends:_BoltbugAbyssDetailInfo.LevelInfoEntry)
+        com.google.protobuf.MessageOrBuilder {
+
+      /**
+       * <code>uint32 min_finish_time = 6;</code>
+       * @return The minFinishTime.
+       */
+      int getMinFinishTime();
+
+      /**
+       * <code>bool is_open = 8;</code>
+       * @return The isOpen.
+       */
+      boolean getIsOpen();
+
+      /**
+       * <code>uint32 level_id = 13;</code>
+       * @return The levelId.
+       */
+      int getLevelId();
+    }
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * Protobuf type {@code _BoltbugAbyssDetailInfo.LevelInfoEntry}
+     */
+    public static final class LevelInfoEntry extends
+        com.google.protobuf.GeneratedMessage implements
+        // @@protoc_insertion_point(message_implements:_BoltbugAbyssDetailInfo.LevelInfoEntry)
+        LevelInfoEntryOrBuilder {
+    private static final long serialVersionUID = 0L;
+      static {
+        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
+          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
+          /* major= */ 4,
+          /* minor= */ 36,
+          /* patch= */ 2,
+          /* suffix= */ "",
+          "LevelInfoEntry");
+      }
+      // Use LevelInfoEntry.newBuilder() to construct.
+      private LevelInfoEntry(com.google.protobuf.GeneratedMessage.Builder<?> builder) {
+        super(builder);
+      }
+      private LevelInfoEntry() {
+      }
+
+      public static final com.google.protobuf.Descriptors.Descriptor
+          getDescriptor() {
+        return emu.grasscutter.net.proto.BoltbugAbyssDetailInfo.internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Descriptors.Descriptor getDescriptorForType() {
+        return emu.grasscutter.net.proto.BoltbugAbyssDetailInfo.internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_descriptor;
+      }
+
+      @java.lang.Override
+      protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+          internalGetFieldAccessorTable() {
+        return emu.grasscutter.net.proto.BoltbugAbyssDetailInfo.internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_fieldAccessorTable
+            .ensureFieldAccessorsInitialized(
+                emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder.class);
+      }
+
+      public static final int MIN_FINISH_TIME_FIELD_NUMBER = 6;
+      private int minFinishTime_ = 0;
+      /**
+       * <code>uint32 min_finish_time = 6;</code>
+       * @return The minFinishTime.
+       */
+      @java.lang.Override
+      public int getMinFinishTime() {
+        return minFinishTime_;
+      }
+
+      public static final int IS_OPEN_FIELD_NUMBER = 8;
+      private boolean isOpen_ = false;
+      /**
+       * <code>bool is_open = 8;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+
+      public static final int LEVEL_ID_FIELD_NUMBER = 13;
+      private int levelId_ = 0;
+      /**
+       * <code>uint32 level_id = 13;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+
+      private byte memoizedIsInitialized = -1;
+      @java.lang.Override
+      public final boolean isInitialized() {
+        byte isInitialized = memoizedIsInitialized;
+        if (isInitialized == 1) return true;
+        if (isInitialized == 0) return false;
+
+        memoizedIsInitialized = 1;
+        return true;
+      }
+
+      @java.lang.Override
+      public void writeTo(com.google.protobuf.CodedOutputStream output)
+                          throws java.io.IOException {
+        if (minFinishTime_ != 0) {
+          output.writeUInt32(6, minFinishTime_);
+        }
+        if (isOpen_ != false) {
+          output.writeBool(8, isOpen_);
+        }
+        if (levelId_ != 0) {
+          output.writeUInt32(13, levelId_);
+        }
+        getUnknownFields().writeTo(output);
+      }
+      private int computeSerializedSize_0() {
+        int size = 0;
+        if (minFinishTime_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(6, minFinishTime_);
+        }
+        if (isOpen_ != false) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeBoolSize(8, isOpen_);
+        }
+        if (levelId_ != 0) {
+          size += com.google.protobuf.CodedOutputStream
+            .computeUInt32Size(13, levelId_);
+        }
+        return size;
+      }
+      @java.lang.Override
+      public int getSerializedSize() {
+        int size = memoizedSize;
+        if (size != -1) return size;
+
+        size = 0;
+        size += computeSerializedSize_0();
+        size += getUnknownFields().getSerializedSize();
+        memoizedSize = size;
+        return size;
+      }
+
+      @java.lang.Override
+      public boolean equals(final java.lang.Object obj) {
+        if (obj == this) {
+         return true;
+        }
+        if (!(obj instanceof emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry)) {
+          return super.equals(obj);
+        }
+        emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry other = (emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry) obj;
+
+        if (getMinFinishTime()
+            != other.getMinFinishTime()) return false;
+        if (getIsOpen()
+            != other.getIsOpen()) return false;
+        if (getLevelId()
+            != other.getLevelId()) return false;
+        if (!getUnknownFields().equals(other.getUnknownFields())) return false;
+        return true;
+      }
+
+      @java.lang.Override
+      public int hashCode() {
+        if (memoizedHashCode != 0) {
+          return memoizedHashCode;
+        }
+        int hash = 41;
+        hash = (19 * hash) + getDescriptor().hashCode();
+        hash = (37 * hash) + MIN_FINISH_TIME_FIELD_NUMBER;
+        hash = (53 * hash) + getMinFinishTime();
+        hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+        hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+            getIsOpen());
+        hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+        hash = (53 * hash) + getLevelId();
+        hash = (29 * hash) + getUnknownFields().hashCode();
+        memoizedHashCode = hash;
+        return hash;
+      }
+
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(
+          java.nio.ByteBuffer data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.ByteString data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(byte[] data)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data);
+      }
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(
+          byte[] data,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws com.google.protobuf.InvalidProtocolBufferException {
+        return PARSER.parseFrom(data, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseDelimitedFrom(java.io.InputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input);
+      }
+
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseDelimitedFrom(
+          java.io.InputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseDelimitedWithIOException(PARSER, input, extensionRegistry);
+      }
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input);
+      }
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry parseFrom(
+          com.google.protobuf.CodedInputStream input,
+          com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+          throws java.io.IOException {
+        return com.google.protobuf.GeneratedMessage
+            .parseWithIOException(PARSER, input, extensionRegistry);
+      }
+
+      @java.lang.Override
+      public Builder newBuilderForType() { return newBuilder(); }
+      public static Builder newBuilder() {
+        return DEFAULT_INSTANCE.toBuilder();
+      }
+      public static Builder newBuilder(emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry prototype) {
+        return DEFAULT_INSTANCE.toBuilder().mergeFrom(prototype);
+      }
+      @java.lang.Override
+      public Builder toBuilder() {
+        return this == DEFAULT_INSTANCE
+            ? new Builder() : new Builder().mergeFrom(this);
+      }
+
+      @java.lang.Override
+      protected Builder newBuilderForType(
+          com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+        Builder builder = new Builder(parent);
+        return builder;
+      }
+      /**
+       * Protobuf type {@code _BoltbugAbyssDetailInfo.LevelInfoEntry}
+       */
+      public static final class Builder extends
+          com.google.protobuf.GeneratedMessage.Builder<Builder> implements
+          // @@protoc_insertion_point(builder_implements:_BoltbugAbyssDetailInfo.LevelInfoEntry)
+          emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder {
+        public static final com.google.protobuf.Descriptors.Descriptor
+            getDescriptor() {
+          return emu.grasscutter.net.proto.BoltbugAbyssDetailInfo.internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        protected com.google.protobuf.GeneratedMessage.FieldAccessorTable
+            internalGetFieldAccessorTable() {
+          return emu.grasscutter.net.proto.BoltbugAbyssDetailInfo.internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_fieldAccessorTable
+              .ensureFieldAccessorsInitialized(
+                  emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.class, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder.class);
+        }
+
+        // Construct using emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.newBuilder()
+        private Builder() {
+
+        }
+
+        private Builder(
+            com.google.protobuf.GeneratedMessage.BuilderParent parent) {
+          super(parent);
+
+        }
+        @java.lang.Override
+        public Builder clear() {
+          super.clear();
+          bitField0_ = 0;
+          minFinishTime_ = 0;
+          isOpen_ = false;
+          levelId_ = 0;
+          return this;
+        }
+
+        @java.lang.Override
+        public com.google.protobuf.Descriptors.Descriptor
+            getDescriptorForType() {
+          return emu.grasscutter.net.proto.BoltbugAbyssDetailInfo.internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_descriptor;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+          return emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.getDefaultInstance();
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry build() {
+          emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry result = buildPartial();
+          if (!result.isInitialized()) {
+            throw newUninitializedMessageException(result);
+          }
+          return result;
+        }
+
+        @java.lang.Override
+        public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry buildPartial() {
+          emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry result = new emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry(this);
+          if (bitField0_ != 0) { buildPartial0(result); }
+          onBuilt();
+          return result;
+        }
+
+        private void buildPartial0(emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry result) {
+          int from_bitField0_ = bitField0_;
+          if (((from_bitField0_ & 0x00000001) != 0)) {
+            result.minFinishTime_ = minFinishTime_;
+          }
+          if (((from_bitField0_ & 0x00000002) != 0)) {
+            result.isOpen_ = isOpen_;
+          }
+          if (((from_bitField0_ & 0x00000004) != 0)) {
+            result.levelId_ = levelId_;
+          }
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(com.google.protobuf.Message other) {
+          if (other instanceof emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry) {
+            return mergeFrom((emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry)other);
+          } else {
+            super.mergeFrom(other);
+            return this;
+          }
+        }
+
+        public Builder mergeFrom(emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry other) {
+          if (other == emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.getDefaultInstance()) return this;
+          if (other.getMinFinishTime() != 0) {
+            setMinFinishTime(other.getMinFinishTime());
+          }
+          if (other.getIsOpen() != false) {
+            setIsOpen(other.getIsOpen());
+          }
+          if (other.getLevelId() != 0) {
+            setLevelId(other.getLevelId());
+          }
+          this.mergeUnknownFields(other.getUnknownFields());
+          onChanged();
+          return this;
+        }
+
+        @java.lang.Override
+        public final boolean isInitialized() {
+          return true;
+        }
+
+        @java.lang.Override
+        public Builder mergeFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws java.io.IOException {
+          java.util.Objects.requireNonNull(extensionRegistry);
+          try {
+            boolean done = false;
+            while (!done) {
+              int tag = input.readTag();
+              switch (tag) {
+                case 0:
+                  done = true;
+                  break;
+                case 48: {
+                  minFinishTime_ = input.readUInt32();
+                  bitField0_ |= 0x00000001;
+                  break;
+                } // case 48
+                case 64: {
+                  isOpen_ = input.readBool();
+                  bitField0_ |= 0x00000002;
+                  break;
+                } // case 64
+                case 104: {
+                  levelId_ = input.readUInt32();
+                  bitField0_ |= 0x00000004;
+                  break;
+                } // case 104
+                default: {
+                  if (!super.parseUnknownField(input, extensionRegistry, tag)) {
+                    done = true; // was an endgroup tag
+                  }
+                  break;
+                } // default:
+              } // switch (tag)
+            } // while (!done)
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.unwrapIOException();
+          } finally {
+            onChanged();
+          } // finally
+          return this;
+        }
+        private int bitField0_;
+
+        private int minFinishTime_ ;
+        /**
+         * <code>uint32 min_finish_time = 6;</code>
+         * @return The minFinishTime.
+         */
+        @java.lang.Override
+        public int getMinFinishTime() {
+          return minFinishTime_;
+        }
+        /**
+         * <code>uint32 min_finish_time = 6;</code>
+         * @param value The minFinishTime to set.
+         * @return This builder for chaining.
+         */
+        public Builder setMinFinishTime(int value) {
+
+          minFinishTime_ = value;
+          bitField0_ |= 0x00000001;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 min_finish_time = 6;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearMinFinishTime() {
+          bitField0_ = (bitField0_ & ~0x00000001);
+          minFinishTime_ = 0;
+          onChanged();
+          return this;
+        }
+
+        private boolean isOpen_ ;
+        /**
+         * <code>bool is_open = 8;</code>
+         * @return The isOpen.
+         */
+        @java.lang.Override
+        public boolean getIsOpen() {
+          return isOpen_;
+        }
+        /**
+         * <code>bool is_open = 8;</code>
+         * @param value The isOpen to set.
+         * @return This builder for chaining.
+         */
+        public Builder setIsOpen(boolean value) {
+
+          isOpen_ = value;
+          bitField0_ |= 0x00000002;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>bool is_open = 8;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearIsOpen() {
+          bitField0_ = (bitField0_ & ~0x00000002);
+          isOpen_ = false;
+          onChanged();
+          return this;
+        }
+
+        private int levelId_ ;
+        /**
+         * <code>uint32 level_id = 13;</code>
+         * @return The levelId.
+         */
+        @java.lang.Override
+        public int getLevelId() {
+          return levelId_;
+        }
+        /**
+         * <code>uint32 level_id = 13;</code>
+         * @param value The levelId to set.
+         * @return This builder for chaining.
+         */
+        public Builder setLevelId(int value) {
+
+          levelId_ = value;
+          bitField0_ |= 0x00000004;
+          onChanged();
+          return this;
+        }
+        /**
+         * <code>uint32 level_id = 13;</code>
+         * @return This builder for chaining.
+         */
+        public Builder clearLevelId() {
+          bitField0_ = (bitField0_ & ~0x00000004);
+          levelId_ = 0;
+          onChanged();
+          return this;
+        }
+
+        // @@protoc_insertion_point(builder_scope:_BoltbugAbyssDetailInfo.LevelInfoEntry)
+      }
+
+      // @@protoc_insertion_point(class_scope:_BoltbugAbyssDetailInfo.LevelInfoEntry)
+      private static final emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry DEFAULT_INSTANCE;
+      static {
+        DEFAULT_INSTANCE = new emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry();
+      }
+
+      public static emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry getDefaultInstance() {
+        return DEFAULT_INSTANCE;
+      }
+
+      private static final com.google.protobuf.Parser<LevelInfoEntry>
+          PARSER = new com.google.protobuf.AbstractParser<LevelInfoEntry>() {
+        @java.lang.Override
+        public LevelInfoEntry parsePartialFrom(
+            com.google.protobuf.CodedInputStream input,
+            com.google.protobuf.ExtensionRegistryLite extensionRegistry)
+            throws com.google.protobuf.InvalidProtocolBufferException {
+          Builder builder = newBuilder();
+          try {
+            builder.mergeFrom(input, extensionRegistry);
+          } catch (com.google.protobuf.InvalidProtocolBufferException e) {
+            throw e.setUnfinishedMessage(builder.buildPartial());
+          } catch (com.google.protobuf.UninitializedMessageException e) {
+            throw e.asInvalidProtocolBufferException().setUnfinishedMessage(builder.buildPartial());
+          } catch (java.io.IOException e) {
+            throw new com.google.protobuf.InvalidProtocolBufferException(e)
+                .setUnfinishedMessage(builder.buildPartial());
+          }
+          return builder.buildPartial();
+        }
+      };
+
+      public static com.google.protobuf.Parser<LevelInfoEntry> parser() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public com.google.protobuf.Parser<LevelInfoEntry> getParserForType() {
+        return PARSER;
+      }
+
+      @java.lang.Override
+      public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry getDefaultInstanceForType() {
+        return DEFAULT_INSTANCE;
+      }
+
+    }
+
+    public static final int LEVEL_INFO_LIST_FIELD_NUMBER = 14;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry> levelInfoList_;
+    /**
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
     @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> getLevelInfoListList() {
+    public java.util.List<emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry> getLevelInfoListList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
     @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder> 
+    public java.util.List<? extends emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder> 
         getLevelInfoListOrBuilderList() {
       return levelInfoList_;
     }
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
     @java.lang.Override
     public int getLevelInfoListCount() {
       return levelInfoList_.size();
     }
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC getLevelInfoList(int index) {
+    public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
       return levelInfoList_.get(index);
     }
     /**
-     * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+     * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder getLevelInfoListOrBuilder(
+    public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
         int index) {
       return levelInfoList_.get(index);
     }
@@ -153,7 +739,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < levelInfoList_.size(); i++) {
-        output.writeMessage(5, levelInfoList_.get(i));
+        output.writeMessage(14, levelInfoList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,10 +1043,10 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
               case 0:
                 done = true;
                 break;
-              case 42: {
-                emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC m =
+              case 114: {
+                emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry m =
                     input.readMessage(
-                        emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.parser(),
+                        emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.parser(),
                         extensionRegistry);
                 if (levelInfoListBuilder_ == null) {
                   ensureLevelInfoListIsMutable();
@@ -469,7 +1055,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
                   levelInfoListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 42
+              } // case 114
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -487,22 +1073,22 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
       }
       private int bitField0_;
 
-      private java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> levelInfoList_ =
+      private java.util.List<emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry> levelInfoList_ =
         java.util.Collections.emptyList();
       private void ensureLevelInfoListIsMutable() {
         if (!((bitField0_ & 0x00000001) != 0)) {
-          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC>(levelInfoList_);
+          levelInfoList_ = new java.util.ArrayList<emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry>(levelInfoList_);
           bitField0_ |= 0x00000001;
          }
       }
 
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder> levelInfoListBuilder_;
+          emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder> levelInfoListBuilder_;
 
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> getLevelInfoListList() {
+      public java.util.List<emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry> getLevelInfoListList() {
         if (levelInfoListBuilder_ == null) {
           return java.util.Collections.unmodifiableList(levelInfoList_);
         } else {
@@ -510,7 +1096,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
       public int getLevelInfoListCount() {
         if (levelInfoListBuilder_ == null) {
@@ -520,9 +1106,9 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC getLevelInfoList(int index) {
+      public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry getLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);
         } else {
@@ -530,10 +1116,10 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC value) {
+          int index, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -545,10 +1131,10 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
       public Builder setLevelInfoList(
-          int index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.set(index, builderForValue.build());
@@ -559,9 +1145,9 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
-      public Builder addLevelInfoList(emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC value) {
+      public Builder addLevelInfoList(emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -573,10 +1159,10 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC value) {
+          int index, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry value) {
         if (levelInfoListBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
           ensureLevelInfoListIsMutable();
@@ -588,10 +1174,10 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
       public Builder addLevelInfoList(
-          emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder builderForValue) {
+          emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(builderForValue.build());
@@ -602,10 +1188,10 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
       public Builder addLevelInfoList(
-          int index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder builderForValue) {
+          int index, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder builderForValue) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           levelInfoList_.add(index, builderForValue.build());
@@ -616,10 +1202,10 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
       public Builder addAllLevelInfoList(
-          java.lang.Iterable<? extends emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC> values) {
+          java.lang.Iterable<? extends emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry> values) {
         if (levelInfoListBuilder_ == null) {
           ensureLevelInfoListIsMutable();
           com.google.protobuf.AbstractMessageLite.Builder.addAll(
@@ -631,7 +1217,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
       public Builder clearLevelInfoList() {
         if (levelInfoListBuilder_ == null) {
@@ -644,7 +1230,7 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
       public Builder removeLevelInfoList(int index) {
         if (levelInfoListBuilder_ == null) {
@@ -657,16 +1243,16 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         return this;
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder getLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder getLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder getLevelInfoListOrBuilder(
+      public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder getLevelInfoListOrBuilder(
           int index) {
         if (levelInfoListBuilder_ == null) {
           return levelInfoList_.get(index);  } else {
@@ -674,9 +1260,9 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
-      public java.util.List<? extends emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder> 
+      public java.util.List<? extends emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder> 
            getLevelInfoListOrBuilderList() {
         if (levelInfoListBuilder_ != null) {
           return levelInfoListBuilder_.getMessageOrBuilderList();
@@ -685,33 +1271,33 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
         }
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder addLevelInfoListBuilder() {
+      public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder() {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.getDefaultInstance());
+            emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
-      public emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder addLevelInfoListBuilder(
+      public emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder addLevelInfoListBuilder(
           int index) {
         return internalGetLevelInfoListFieldBuilder().addBuilder(
-            index, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.getDefaultInstance());
+            index, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.getDefaultInstance());
       }
       /**
-       * <code>repeated .MNKIILLGHDC level_info_list = 5;</code>
+       * <code>repeated ._BoltbugAbyssDetailInfo.LevelInfoEntry level_info_list = 14;</code>
        */
-      public java.util.List<emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder> 
+      public java.util.List<emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder> 
            getLevelInfoListBuilderList() {
         return internalGetLevelInfoListFieldBuilder().getBuilderList();
       }
       private com.google.protobuf.RepeatedFieldBuilder<
-          emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder> 
+          emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder> 
           internalGetLevelInfoListFieldBuilder() {
         if (levelInfoListBuilder_ == null) {
           levelInfoListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
-              emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDC.Builder, emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.MNKIILLGHDCOrBuilder>(
+              emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntry.Builder, emu.grasscutter.net.proto.BoltbugAbyssDetailInfo._BoltbugAbyssDetailInfo.LevelInfoEntryOrBuilder>(
                   levelInfoList_,
                   ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
@@ -777,6 +1363,11 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static__BoltbugAbyssDetailInfo_fieldAccessorTable;
+  private static final com.google.protobuf.Descriptors.Descriptor
+    internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_descriptor;
+  private static final 
+    com.google.protobuf.GeneratedMessage.FieldAccessorTable
+      internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -786,15 +1377,16 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\035_BoltbugAbyssDetailInfo.proto\032\021MNKIILL" +
-      "GHDC.proto\"@\n\027_BoltbugAbyssDetailInfo\022%\n" +
-      "\017level_info_list\030\005 \003(\0132\014.MNKIILLGHDCB\033\n\031" +
-      "emu.grasscutter.net.protob\006proto3"
+      "\n\035_BoltbugAbyssDetailInfo.proto\"\251\001\n\027_Bol" +
+      "tbugAbyssDetailInfo\022@\n\017level_info_list\030\016" +
+      " \003(\0132\'._BoltbugAbyssDetailInfo.LevelInfo" +
+      "Entry\032L\n\016LevelInfoEntry\022\027\n\017min_finish_ti" +
+      "me\030\006 \001(\r\022\017\n\007is_open\030\010 \001(\010\022\020\n\010level_id\030\r " +
+      "\001(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.getDescriptor(),
         });
     internal_static__BoltbugAbyssDetailInfo_descriptor =
       getDescriptor().getMessageType(0);
@@ -802,8 +1394,13 @@ public final class BoltbugAbyssDetailInfo extends com.google.protobuf.GeneratedF
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BoltbugAbyssDetailInfo_descriptor,
         new java.lang.String[] { "LevelInfoList", });
+    internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_descriptor =
+      internal_static__BoltbugAbyssDetailInfo_descriptor.getNestedType(0);
+    internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_fieldAccessorTable = new
+      com.google.protobuf.GeneratedMessage.FieldAccessorTable(
+        internal_static__BoltbugAbyssDetailInfo_LevelInfoEntry_descriptor,
+        new java.lang.String[] { "MinFinishTime", "IsOpen", "LevelId", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.MNKIILLGHDCOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

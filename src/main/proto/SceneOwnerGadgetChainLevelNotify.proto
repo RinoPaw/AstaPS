@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 29371
 message SceneOwnerGadgetChainLevelNotify {
-  bool is_enter_world = 3;
-  map<uint32, uint32> gadget_chain_level_map = 11;
+  map<uint32, uint32> gadget_chain_level_map = 7;
+  bool is_enter_world = 12;
 }

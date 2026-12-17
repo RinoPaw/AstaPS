@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message CoinCollectGallerySettleNotify {
+  uint32 level_id = 1;
+  uint32 BGHLNHNCJIB = 2;
+  uint32 MBKDEFAKEPL = 3;
+  uint32 ICOPACCKEBA = 4;
+  bool is_new_record = 5;
+  uint32 KBHLFNBNDLN = 6;
+}

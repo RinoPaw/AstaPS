@@ -31,6 +31,12 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 _data_index = 1;</code>
+     * @return The dataIndex.
+     */
+    int getDataIndex();
+
+    /**
      * <code>._BeyondCostumeSetDetail _costume_set = 2;</code>
      * @return Whether the costumeSet field is set.
      */
@@ -59,12 +65,6 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
      * <code>._BeyondCostumeSetDetail _makeup_set = 3;</code>
      */
     emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetailOrBuilder getMakeupSetOrBuilder();
-
-    /**
-     * <code>uint32 _data_index = 1;</code>
-     * @return The dataIndex.
-     */
-    int getDataIndex();
   }
   /**
    * Protobuf type {@code _BeyondCostumeSetInfo}
@@ -109,6 +109,17 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
     }
 
     private int bitField0_;
+    public static final int _DATA_INDEX_FIELD_NUMBER = 1;
+    private int DataIndex_ = 0;
+    /**
+     * <code>uint32 _data_index = 1;</code>
+     * @return The dataIndex.
+     */
+    @java.lang.Override
+    public int getDataIndex() {
+      return DataIndex_;
+    }
+
     public static final int _COSTUME_SET_FIELD_NUMBER = 2;
     private emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail CostumeSet_;
     /**
@@ -159,17 +170,6 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetailOrBuilder getMakeupSetOrBuilder() {
       return MakeupSet_ == null ? emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail.getDefaultInstance() : MakeupSet_;
-    }
-
-    public static final int _DATA_INDEX_FIELD_NUMBER = 1;
-    private int DataIndex_ = 0;
-    /**
-     * <code>uint32 _data_index = 1;</code>
-     * @return The dataIndex.
-     */
-    @java.lang.Override
-    public int getDataIndex() {
-      return DataIndex_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -235,6 +235,8 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo other = (emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo) obj;
 
+      if (getDataIndex()
+          != other.getDataIndex()) return false;
       if (hasCostumeSet() != other.hasCostumeSet()) return false;
       if (hasCostumeSet()) {
         if (!getCostumeSet()
@@ -245,8 +247,6 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
         if (!getMakeupSet()
             .equals(other.getMakeupSet())) return false;
       }
-      if (getDataIndex()
-          != other.getDataIndex()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -258,6 +258,8 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + _DATA_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getDataIndex();
       if (hasCostumeSet()) {
         hash = (37 * hash) + _COSTUME_SET_FIELD_NUMBER;
         hash = (53 * hash) + getCostumeSet().hashCode();
@@ -266,8 +268,6 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
         hash = (37 * hash) + _MAKEUP_SET_FIELD_NUMBER;
         hash = (53 * hash) + getMakeupSet().hashCode();
       }
-      hash = (37 * hash) + _DATA_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getDataIndex();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -406,6 +406,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        DataIndex_ = 0;
         CostumeSet_ = null;
         if (CostumeSetBuilder_ != null) {
           CostumeSetBuilder_.dispose();
@@ -416,7 +417,6 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
           MakeupSetBuilder_.dispose();
           MakeupSetBuilder_ = null;
         }
-        DataIndex_ = 0;
         return this;
       }
 
@@ -450,21 +450,21 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
 
       private void buildPartial0(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo result) {
         int from_bitField0_ = bitField0_;
-        int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.DataIndex_ = DataIndex_;
+        }
+        int to_bitField0_ = 0;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.CostumeSet_ = CostumeSetBuilder_ == null
               ? CostumeSet_
               : CostumeSetBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.MakeupSet_ = MakeupSetBuilder_ == null
               ? MakeupSet_
               : MakeupSetBuilder_.build();
           to_bitField0_ |= 0x00000002;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.DataIndex_ = DataIndex_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -481,14 +481,14 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo other) {
         if (other == emu.grasscutter.net.proto.BeyondCostumeSetInfo._BeyondCostumeSetInfo.getDefaultInstance()) return this;
+        if (other.getDataIndex() != 0) {
+          setDataIndex(other.getDataIndex());
+        }
         if (other.hasCostumeSet()) {
           mergeCostumeSet(other.getCostumeSet());
         }
         if (other.hasMakeupSet()) {
           mergeMakeupSet(other.getMakeupSet());
-        }
-        if (other.getDataIndex() != 0) {
-          setDataIndex(other.getDataIndex());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -516,21 +516,21 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
                 break;
               case 8: {
                 DataIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
                 input.readMessage(
                     internalGetCostumeSetFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 18
               case 26: {
                 input.readMessage(
                     internalGetMakeupSetFieldBuilder().getBuilder(),
                     extensionRegistry);
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 26
               default: {
@@ -550,6 +550,38 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
+      private int DataIndex_ ;
+      /**
+       * <code>uint32 _data_index = 1;</code>
+       * @return The dataIndex.
+       */
+      @java.lang.Override
+      public int getDataIndex() {
+        return DataIndex_;
+      }
+      /**
+       * <code>uint32 _data_index = 1;</code>
+       * @param value The dataIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDataIndex(int value) {
+
+        DataIndex_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 _data_index = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDataIndex() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        DataIndex_ = 0;
+        onChanged();
+        return this;
+      }
+
       private emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail CostumeSet_;
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail, emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail.Builder, emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetailOrBuilder> CostumeSetBuilder_;
@@ -558,7 +590,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
        * @return Whether the costumeSet field is set.
        */
       public boolean hasCostumeSet() {
-        return ((bitField0_ & 0x00000001) != 0);
+        return ((bitField0_ & 0x00000002) != 0);
       }
       /**
        * <code>._BeyondCostumeSetDetail _costume_set = 2;</code>
@@ -581,7 +613,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
         } else {
           CostumeSetBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -595,7 +627,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
         } else {
           CostumeSetBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
@@ -604,7 +636,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
        */
       public Builder mergeCostumeSet(emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail value) {
         if (CostumeSetBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0) &&
+          if (((bitField0_ & 0x00000002) != 0) &&
             CostumeSet_ != null &&
             CostumeSet_ != emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail.getDefaultInstance()) {
             getCostumeSetBuilder().mergeFrom(value);
@@ -615,7 +647,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
           CostumeSetBuilder_.mergeFrom(value);
         }
         if (CostumeSet_ != null) {
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
           onChanged();
         }
         return this;
@@ -624,7 +656,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
        * <code>._BeyondCostumeSetDetail _costume_set = 2;</code>
        */
       public Builder clearCostumeSet() {
-        bitField0_ = (bitField0_ & ~0x00000001);
+        bitField0_ = (bitField0_ & ~0x00000002);
         CostumeSet_ = null;
         if (CostumeSetBuilder_ != null) {
           CostumeSetBuilder_.dispose();
@@ -637,7 +669,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
        * <code>._BeyondCostumeSetDetail _costume_set = 2;</code>
        */
       public emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail.Builder getCostumeSetBuilder() {
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return internalGetCostumeSetFieldBuilder().getBuilder();
       }
@@ -677,7 +709,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
        * @return Whether the makeupSet field is set.
        */
       public boolean hasMakeupSet() {
-        return ((bitField0_ & 0x00000002) != 0);
+        return ((bitField0_ & 0x00000004) != 0);
       }
       /**
        * <code>._BeyondCostumeSetDetail _makeup_set = 3;</code>
@@ -700,7 +732,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
         } else {
           MakeupSetBuilder_.setMessage(value);
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -714,7 +746,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
         } else {
           MakeupSetBuilder_.setMessage(builderForValue.build());
         }
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -723,7 +755,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
        */
       public Builder mergeMakeupSet(emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail value) {
         if (MakeupSetBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0) &&
+          if (((bitField0_ & 0x00000004) != 0) &&
             MakeupSet_ != null &&
             MakeupSet_ != emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail.getDefaultInstance()) {
             getMakeupSetBuilder().mergeFrom(value);
@@ -734,7 +766,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
           MakeupSetBuilder_.mergeFrom(value);
         }
         if (MakeupSet_ != null) {
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000004;
           onChanged();
         }
         return this;
@@ -743,7 +775,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
        * <code>._BeyondCostumeSetDetail _makeup_set = 3;</code>
        */
       public Builder clearMakeupSet() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000004);
         MakeupSet_ = null;
         if (MakeupSetBuilder_ != null) {
           MakeupSetBuilder_.dispose();
@@ -756,7 +788,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
        * <code>._BeyondCostumeSetDetail _makeup_set = 3;</code>
        */
       public emu.grasscutter.net.proto.BeyondCostumeSetDetail._BeyondCostumeSetDetail.Builder getMakeupSetBuilder() {
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000004;
         onChanged();
         return internalGetMakeupSetFieldBuilder().getBuilder();
       }
@@ -786,38 +818,6 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
           MakeupSet_ = null;
         }
         return MakeupSetBuilder_;
-      }
-
-      private int DataIndex_ ;
-      /**
-       * <code>uint32 _data_index = 1;</code>
-       * @return The dataIndex.
-       */
-      @java.lang.Override
-      public int getDataIndex() {
-        return DataIndex_;
-      }
-      /**
-       * <code>uint32 _data_index = 1;</code>
-       * @param value The dataIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDataIndex(int value) {
-
-        DataIndex_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 _data_index = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDataIndex() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        DataIndex_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:_BeyondCostumeSetInfo)
@@ -887,10 +887,10 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
     java.lang.String[] descriptorData = {
       "\n\033_BeyondCostumeSetInfo.proto\032\035_BeyondCo" +
       "stumeSetDetail.proto\"\213\001\n\025_BeyondCostumeS" +
-      "etInfo\022.\n\014_costume_set\030\002 \001(\0132\030._BeyondCo" +
-      "stumeSetDetail\022-\n\013_makeup_set\030\003 \001(\0132\030._B" +
-      "eyondCostumeSetDetail\022\023\n\013_data_index\030\001 \001" +
-      "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
+      "etInfo\022\023\n\013_data_index\030\001 \001(\r\022.\n\014_costume_" +
+      "set\030\002 \001(\0132\030._BeyondCostumeSetDetail\022-\n\013_" +
+      "makeup_set\030\003 \001(\0132\030._BeyondCostumeSetDeta" +
+      "ilB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -902,7 +902,7 @@ public final class BeyondCostumeSetInfo extends com.google.protobuf.GeneratedFil
     internal_static__BeyondCostumeSetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BeyondCostumeSetInfo_descriptor,
-        new java.lang.String[] { "CostumeSet", "MakeupSet", "DataIndex", });
+        new java.lang.String[] { "DataIndex", "CostumeSet", "MakeupSet", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.BeyondCostumeSetDetail.getDescriptor();
   }

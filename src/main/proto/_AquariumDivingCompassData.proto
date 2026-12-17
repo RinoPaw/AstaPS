@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "Vector.proto";
+
+message _AquariumDivingCompassData {
+  bool KMDBJINGGEO = 4;
+  uint32 level = 10;
+  Vector FOCCMCPODLK = 12;
+  Vector pos = 13;
+}

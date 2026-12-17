@@ -31,29 +31,33 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 area_list = 10;</code>
+     * <code>uint32 scene_id = 9;</code>
+     * @return The sceneId.
+     */
+    int getSceneId();
+
+    /**
+     * <code>repeated uint32 area_list = 13;</code>
      * @return A list containing the areaList.
      */
     java.util.List<java.lang.Integer> getAreaListList();
     /**
-     * <code>repeated uint32 area_list = 10;</code>
+     * <code>repeated uint32 area_list = 13;</code>
      * @return The count of areaList.
      */
     int getAreaListCount();
     /**
-     * <code>repeated uint32 area_list = 10;</code>
+     * <code>repeated uint32 area_list = 13;</code>
      * @param index The index of the element to return.
      * @return The areaList at the given index.
      */
     int getAreaList(int index);
-
-    /**
-     * <code>uint32 scene_id = 15;</code>
-     * @return The sceneId.
-     */
-    int getSceneId();
   }
   /**
+   * <pre>
+   * CmdId: 25115
+   * </pre>
+   *
    * Protobuf type {@code SceneAreaUnlockNotify}
    */
   public static final class SceneAreaUnlockNotify extends
@@ -96,12 +100,23 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.SceneAreaUnlockNotifyOuterClass.SceneAreaUnlockNotify.class, emu.grasscutter.net.proto.SceneAreaUnlockNotifyOuterClass.SceneAreaUnlockNotify.Builder.class);
     }
 
-    public static final int AREA_LIST_FIELD_NUMBER = 10;
+    public static final int SCENE_ID_FIELD_NUMBER = 9;
+    private int sceneId_ = 0;
+    /**
+     * <code>uint32 scene_id = 9;</code>
+     * @return The sceneId.
+     */
+    @java.lang.Override
+    public int getSceneId() {
+      return sceneId_;
+    }
+
+    public static final int AREA_LIST_FIELD_NUMBER = 13;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList areaList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 area_list = 10;</code>
+     * <code>repeated uint32 area_list = 13;</code>
      * @return A list containing the areaList.
      */
     @java.lang.Override
@@ -110,14 +125,14 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
       return areaList_;
     }
     /**
-     * <code>repeated uint32 area_list = 10;</code>
+     * <code>repeated uint32 area_list = 13;</code>
      * @return The count of areaList.
      */
     public int getAreaListCount() {
       return areaList_.size();
     }
     /**
-     * <code>repeated uint32 area_list = 10;</code>
+     * <code>repeated uint32 area_list = 13;</code>
      * @param index The index of the element to return.
      * @return The areaList at the given index.
      */
@@ -125,17 +140,6 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
       return areaList_.getInt(index);
     }
     private int areaListMemoizedSerializedSize = -1;
-
-    public static final int SCENE_ID_FIELD_NUMBER = 15;
-    private int sceneId_ = 0;
-    /**
-     * <code>uint32 scene_id = 15;</code>
-     * @return The sceneId.
-     */
-    @java.lang.Override
-    public int getSceneId() {
-      return sceneId_;
-    }
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -152,20 +156,24 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
+      if (sceneId_ != 0) {
+        output.writeUInt32(9, sceneId_);
+      }
       if (getAreaListList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(106);
         output.writeUInt32NoTag(areaListMemoizedSerializedSize);
       }
       for (int i = 0; i < areaList_.size(); i++) {
         output.writeUInt32NoTag(areaList_.getInt(i));
       }
-      if (sceneId_ != 0) {
-        output.writeUInt32(15, sceneId_);
-      }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (sceneId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, sceneId_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < areaList_.size(); i++) {
@@ -179,10 +187,6 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
               .computeInt32SizeNoTag(dataSize);
         }
         areaListMemoizedSerializedSize = dataSize;
-      }
-      if (sceneId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, sceneId_);
       }
       return size;
     }
@@ -208,10 +212,10 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.SceneAreaUnlockNotifyOuterClass.SceneAreaUnlockNotify other = (emu.grasscutter.net.proto.SceneAreaUnlockNotifyOuterClass.SceneAreaUnlockNotify) obj;
 
-      if (!getAreaListList()
-          .equals(other.getAreaListList())) return false;
       if (getSceneId()
           != other.getSceneId()) return false;
+      if (!getAreaListList()
+          .equals(other.getAreaListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -223,12 +227,12 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getSceneId();
       if (getAreaListCount() > 0) {
         hash = (37 * hash) + AREA_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAreaListList().hashCode();
       }
-      hash = (37 * hash) + SCENE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getSceneId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -327,6 +331,10 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 25115
+     * </pre>
+     *
      * Protobuf type {@code SceneAreaUnlockNotify}
      */
     public static final class Builder extends
@@ -360,8 +368,8 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        areaList_ = emptyIntList();
         sceneId_ = 0;
+        areaList_ = emptyIntList();
         return this;
       }
 
@@ -396,11 +404,11 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.SceneAreaUnlockNotifyOuterClass.SceneAreaUnlockNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          areaList_.makeImmutable();
-          result.areaList_ = areaList_;
+          result.sceneId_ = sceneId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.sceneId_ = sceneId_;
+          areaList_.makeImmutable();
+          result.areaList_ = areaList_;
         }
       }
 
@@ -416,19 +424,19 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.SceneAreaUnlockNotifyOuterClass.SceneAreaUnlockNotify other) {
         if (other == emu.grasscutter.net.proto.SceneAreaUnlockNotifyOuterClass.SceneAreaUnlockNotify.getDefaultInstance()) return this;
+        if (other.getSceneId() != 0) {
+          setSceneId(other.getSceneId());
+        }
         if (!other.areaList_.isEmpty()) {
           if (areaList_.isEmpty()) {
             areaList_ = other.areaList_;
             areaList_.makeImmutable();
-            bitField0_ |= 0x00000001;
+            bitField0_ |= 0x00000002;
           } else {
             ensureAreaListIsMutable();
             areaList_.addAll(other.areaList_);
           }
           onChanged();
-        }
-        if (other.getSceneId() != 0) {
-          setSceneId(other.getSceneId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -454,13 +462,18 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 80: {
+              case 72: {
+                sceneId_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 72
+              case 104: {
                 int v = input.readUInt32();
                 ensureAreaListIsMutable();
                 areaList_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 104
+              case 106: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAreaListIsMutable();
@@ -469,12 +482,7 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
-              case 120: {
-                sceneId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 120
+              } // case 106
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -492,15 +500,47 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
+      private int sceneId_ ;
+      /**
+       * <code>uint32 scene_id = 9;</code>
+       * @return The sceneId.
+       */
+      @java.lang.Override
+      public int getSceneId() {
+        return sceneId_;
+      }
+      /**
+       * <code>uint32 scene_id = 9;</code>
+       * @param value The sceneId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setSceneId(int value) {
+
+        sceneId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 scene_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearSceneId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        sceneId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private com.google.protobuf.Internal.IntList areaList_ = emptyIntList();
       private void ensureAreaListIsMutable() {
         if (!areaList_.isModifiable()) {
           areaList_ = makeMutableCopy(areaList_);
         }
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 area_list = 10;</code>
+       * <code>repeated uint32 area_list = 13;</code>
        * @return A list containing the areaList.
        */
       public java.util.List<java.lang.Integer>
@@ -509,14 +549,14 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
         return areaList_;
       }
       /**
-       * <code>repeated uint32 area_list = 10;</code>
+       * <code>repeated uint32 area_list = 13;</code>
        * @return The count of areaList.
        */
       public int getAreaListCount() {
         return areaList_.size();
       }
       /**
-       * <code>repeated uint32 area_list = 10;</code>
+       * <code>repeated uint32 area_list = 13;</code>
        * @param index The index of the element to return.
        * @return The areaList at the given index.
        */
@@ -524,7 +564,7 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
         return areaList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 area_list = 10;</code>
+       * <code>repeated uint32 area_list = 13;</code>
        * @param index The index to set the value at.
        * @param value The areaList to set.
        * @return This builder for chaining.
@@ -534,12 +574,12 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
 
         ensureAreaListIsMutable();
         areaList_.setInt(index, value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 area_list = 10;</code>
+       * <code>repeated uint32 area_list = 13;</code>
        * @param value The areaList to add.
        * @return This builder for chaining.
        */
@@ -547,12 +587,12 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
 
         ensureAreaListIsMutable();
         areaList_.addInt(value);
-        bitField0_ |= 0x00000001;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 area_list = 10;</code>
+       * <code>repeated uint32 area_list = 13;</code>
        * @param values The areaList to add.
        * @return This builder for chaining.
        */
@@ -561,49 +601,17 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
         ensureAreaListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, areaList_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 area_list = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAreaList() {
-        areaList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000001);
-        onChanged();
-        return this;
-      }
-
-      private int sceneId_ ;
-      /**
-       * <code>uint32 scene_id = 15;</code>
-       * @return The sceneId.
-       */
-      @java.lang.Override
-      public int getSceneId() {
-        return sceneId_;
-      }
-      /**
-       * <code>uint32 scene_id = 15;</code>
-       * @param value The sceneId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setSceneId(int value) {
-
-        sceneId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 scene_id = 15;</code>
+       * <code>repeated uint32 area_list = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearSceneId() {
+      public Builder clearAreaList() {
+        areaList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000002);
-        sceneId_ = 0;
         onChanged();
         return this;
       }
@@ -674,8 +682,8 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033SceneAreaUnlockNotify.proto\"<\n\025SceneAr" +
-      "eaUnlockNotify\022\021\n\tarea_list\030\n \003(\r\022\020\n\010sce" +
-      "ne_id\030\017 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "eaUnlockNotify\022\020\n\010scene_id\030\t \001(\r\022\021\n\tarea" +
+      "_list\030\r \003(\rB\033\n\031emu.grasscutter.net.proto" +
       "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -687,7 +695,7 @@ public final class SceneAreaUnlockNotifyOuterClass extends com.google.protobuf.G
     internal_static_SceneAreaUnlockNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_SceneAreaUnlockNotify_descriptor,
-        new java.lang.String[] { "AreaList", "SceneId", });
+        new java.lang.String[] { "SceneId", "AreaList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

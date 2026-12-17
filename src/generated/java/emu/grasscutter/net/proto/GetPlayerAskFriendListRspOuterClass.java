@@ -31,36 +31,40 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     java.util.List<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> 
         getAskFriendListList();
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief getAskFriendList(int index);
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     int getAskFriendListCount();
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder> 
         getAskFriendListOrBuilderList();
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder getAskFriendListOrBuilder(
         int index);
 
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 27401
+   * </pre>
+   *
    * Protobuf type {@code GetPlayerAskFriendListRsp}
    */
   public static final class GetPlayerAskFriendListRsp extends
@@ -103,18 +107,18 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
               emu.grasscutter.net.proto.GetPlayerAskFriendListRspOuterClass.GetPlayerAskFriendListRsp.class, emu.grasscutter.net.proto.GetPlayerAskFriendListRspOuterClass.GetPlayerAskFriendListRsp.Builder.class);
     }
 
-    public static final int ASK_FRIEND_LIST_FIELD_NUMBER = 7;
+    public static final int ASK_FRIEND_LIST_FIELD_NUMBER = 4;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> askFriendList_;
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> getAskFriendListList() {
       return askFriendList_;
     }
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder> 
@@ -122,21 +126,21 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
       return askFriendList_;
     }
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     @java.lang.Override
     public int getAskFriendListCount() {
       return askFriendList_.size();
     }
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief getAskFriendList(int index) {
       return askFriendList_.get(index);
     }
     /**
-     * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+     * <code>repeated .FriendBrief ask_friend_list = 4;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder getAskFriendListOrBuilder(
@@ -144,10 +148,10 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
       return askFriendList_.get(index);
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 1;
+    public static final int RETCODE_FIELD_NUMBER = 8;
     private int retcode_ = 0;
     /**
-     * <code>int32 retcode = 1;</code>
+     * <code>int32 retcode = 8;</code>
      * @return The retcode.
      */
     @java.lang.Override
@@ -169,20 +173,16 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (retcode_ != 0) {
-        output.writeInt32(1, retcode_);
-      }
       for (int i = 0; i < askFriendList_.size(); i++) {
-        output.writeMessage(7, askFriendList_.get(i));
+        output.writeMessage(4, askFriendList_.get(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(8, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (retcode_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(1, retcode_);
-      }
 
           {
             final int count = askFriendList_.size();
@@ -192,6 +192,10 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
             }
             size += 1 * count;
           }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(8, retcode_);
+      }
       return size;
     }
     @java.lang.Override
@@ -335,6 +339,10 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27401
+     * </pre>
+     *
      * Protobuf type {@code GetPlayerAskFriendListRsp}
      */
     public static final class Builder extends
@@ -492,12 +500,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
               case 0:
                 done = true;
                 break;
-              case 8: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 8
-              case 58: {
+              case 34: {
                 emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief m =
                     input.readMessage(
                         emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.parser(),
@@ -509,7 +512,12 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
                   askFriendListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
+              } // case 34
+              case 64: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -540,7 +548,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
           emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder> askFriendListBuilder_;
 
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> getAskFriendListList() {
         if (askFriendListBuilder_ == null) {
@@ -550,7 +558,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public int getAskFriendListCount() {
         if (askFriendListBuilder_ == null) {
@@ -560,7 +568,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief getAskFriendList(int index) {
         if (askFriendListBuilder_ == null) {
@@ -570,7 +578,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public Builder setAskFriendList(
           int index, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief value) {
@@ -585,7 +593,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public Builder setAskFriendList(
           int index, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder builderForValue) {
@@ -599,7 +607,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public Builder addAskFriendList(emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief value) {
         if (askFriendListBuilder_ == null) {
@@ -613,7 +621,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public Builder addAskFriendList(
           int index, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief value) {
@@ -628,7 +636,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public Builder addAskFriendList(
           emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder builderForValue) {
@@ -642,7 +650,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public Builder addAskFriendList(
           int index, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder builderForValue) {
@@ -656,7 +664,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public Builder addAllAskFriendList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief> values) {
@@ -671,7 +679,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public Builder clearAskFriendList() {
         if (askFriendListBuilder_ == null) {
@@ -684,7 +692,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public Builder removeAskFriendList(int index) {
         if (askFriendListBuilder_ == null) {
@@ -697,14 +705,14 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder getAskFriendListBuilder(
           int index) {
         return internalGetAskFriendListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder getAskFriendListOrBuilder(
           int index) {
@@ -714,7 +722,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBriefOrBuilder> 
            getAskFriendListOrBuilderList() {
@@ -725,14 +733,14 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         }
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder addAskFriendListBuilder() {
         return internalGetAskFriendListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.getDefaultInstance());
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder addAskFriendListBuilder(
           int index) {
@@ -740,7 +748,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
             index, emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.getDefaultInstance());
       }
       /**
-       * <code>repeated .FriendBrief ask_friend_list = 7;</code>
+       * <code>repeated .FriendBrief ask_friend_list = 4;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.FriendBriefOuterClass.FriendBrief.Builder> 
            getAskFriendListBuilderList() {
@@ -763,7 +771,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
 
       private int retcode_ ;
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @return The retcode.
        */
       @java.lang.Override
@@ -771,7 +779,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return retcode_;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @param value The retcode to set.
        * @return This builder for chaining.
        */
@@ -783,7 +791,7 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
         return this;
       }
       /**
-       * <code>int32 retcode = 1;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
@@ -860,8 +868,8 @@ public final class GetPlayerAskFriendListRspOuterClass extends com.google.protob
     java.lang.String[] descriptorData = {
       "\n\037GetPlayerAskFriendListRsp.proto\032\021Frien" +
       "dBrief.proto\"S\n\031GetPlayerAskFriendListRs" +
-      "p\022%\n\017ask_friend_list\030\007 \003(\0132\014.FriendBrief" +
-      "\022\017\n\007retcode\030\001 \001(\005B\033\n\031emu.grasscutter.net" +
+      "p\022%\n\017ask_friend_list\030\004 \003(\0132\014.FriendBrief" +
+      "\022\017\n\007retcode\030\010 \001(\005B\033\n\031emu.grasscutter.net" +
       ".protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

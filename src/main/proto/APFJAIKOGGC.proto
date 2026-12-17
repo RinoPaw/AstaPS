@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "NDHCOAAJLHI.proto";
+
+message APFJAIKOGGC {
+  string BIOKPAIKHCE = 1;
+  NDHCOAAJLHI OLMHCFCDIPI = 2;
+}

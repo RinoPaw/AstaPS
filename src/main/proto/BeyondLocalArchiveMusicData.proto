@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalArchiveMusicData {
+  uint32 music_id = 1;
+  float begin_time_ms = 2;
+  float end_time_ms = 3;
+  bool is_loop = 4;
+  float loop_interval = 5;
+  int32 volume = 6;
+  float playback_speed = 7;
+  bool DJBKCIKKMHH = 8;
+}

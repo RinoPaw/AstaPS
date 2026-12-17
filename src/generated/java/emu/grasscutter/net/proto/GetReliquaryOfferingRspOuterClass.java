@@ -31,59 +31,63 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 schedule_id = 4;</code>
-     * @return The scheduleId.
-     */
-    int getScheduleId();
-
-    /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> 
         getItemListList();
     /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index);
     /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     int getItemListCount();
     /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
         getItemListOrBuilderList();
     /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
         int index);
 
     /**
-     * <code>repeated uint64 reliquary_guid_list = 14;</code>
+     * <code>int32 retcode = 4;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
+
+    /**
+     * <code>repeated uint64 reliquary_guid_list = 9;</code>
      * @return A list containing the reliquaryGuidList.
      */
     java.util.List<java.lang.Long> getReliquaryGuidListList();
     /**
-     * <code>repeated uint64 reliquary_guid_list = 14;</code>
+     * <code>repeated uint64 reliquary_guid_list = 9;</code>
      * @return The count of reliquaryGuidList.
      */
     int getReliquaryGuidListCount();
     /**
-     * <code>repeated uint64 reliquary_guid_list = 14;</code>
+     * <code>repeated uint64 reliquary_guid_list = 9;</code>
      * @param index The index of the element to return.
      * @return The reliquaryGuidList at the given index.
      */
     long getReliquaryGuidList(int index);
 
     /**
-     * <code>int32 retcode = 15;</code>
-     * @return The retcode.
+     * <code>uint32 schedule_id = 13;</code>
+     * @return The scheduleId.
      */
-    int getRetcode();
+    int getScheduleId();
   }
   /**
+   * <pre>
+   * CmdId: 5894
+   * </pre>
+   *
    * Protobuf type {@code GetReliquaryOfferingRsp}
    */
   public static final class GetReliquaryOfferingRsp extends
@@ -127,29 +131,18 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
               emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryOfferingRsp.class, emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryOfferingRsp.Builder.class);
     }
 
-    public static final int SCHEDULE_ID_FIELD_NUMBER = 4;
-    private int scheduleId_ = 0;
-    /**
-     * <code>uint32 schedule_id = 4;</code>
-     * @return The scheduleId.
-     */
-    @java.lang.Override
-    public int getScheduleId() {
-      return scheduleId_;
-    }
-
-    public static final int ITEM_LIST_FIELD_NUMBER = 7;
+    public static final int ITEM_LIST_FIELD_NUMBER = 1;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_;
     /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
@@ -157,21 +150,21 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       return itemList_;
     }
     /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     @java.lang.Override
     public int getItemListCount() {
       return itemList_.size();
     }
     /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
       return itemList_.get(index);
     }
     /**
-     * <code>repeated .ItemParam item_list = 7;</code>
+     * <code>repeated .ItemParam item_list = 1;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
@@ -179,12 +172,23 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       return itemList_.get(index);
     }
 
-    public static final int RELIQUARY_GUID_LIST_FIELD_NUMBER = 14;
+    public static final int RETCODE_FIELD_NUMBER = 4;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 4;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
+    }
+
+    public static final int RELIQUARY_GUID_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.LongList reliquaryGuidList_ =
         emptyLongList();
     /**
-     * <code>repeated uint64 reliquary_guid_list = 14;</code>
+     * <code>repeated uint64 reliquary_guid_list = 9;</code>
      * @return A list containing the reliquaryGuidList.
      */
     @java.lang.Override
@@ -193,14 +197,14 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       return reliquaryGuidList_;
     }
     /**
-     * <code>repeated uint64 reliquary_guid_list = 14;</code>
+     * <code>repeated uint64 reliquary_guid_list = 9;</code>
      * @return The count of reliquaryGuidList.
      */
     public int getReliquaryGuidListCount() {
       return reliquaryGuidList_.size();
     }
     /**
-     * <code>repeated uint64 reliquary_guid_list = 14;</code>
+     * <code>repeated uint64 reliquary_guid_list = 9;</code>
      * @param index The index of the element to return.
      * @return The reliquaryGuidList at the given index.
      */
@@ -209,15 +213,15 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
     }
     private int reliquaryGuidListMemoizedSerializedSize = -1;
 
-    public static final int RETCODE_FIELD_NUMBER = 15;
-    private int retcode_ = 0;
+    public static final int SCHEDULE_ID_FIELD_NUMBER = 13;
+    private int scheduleId_ = 0;
     /**
-     * <code>int32 retcode = 15;</code>
-     * @return The retcode.
+     * <code>uint32 schedule_id = 13;</code>
+     * @return The scheduleId.
      */
     @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
+    public int getScheduleId() {
+      return scheduleId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -235,30 +239,26 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       getSerializedSize();
-      if (scheduleId_ != 0) {
-        output.writeUInt32(4, scheduleId_);
-      }
       for (int i = 0; i < itemList_.size(); i++) {
-        output.writeMessage(7, itemList_.get(i));
+        output.writeMessage(1, itemList_.get(i));
+      }
+      if (retcode_ != 0) {
+        output.writeInt32(4, retcode_);
       }
       if (getReliquaryGuidListList().size() > 0) {
-        output.writeUInt32NoTag(114);
+        output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(reliquaryGuidListMemoizedSerializedSize);
       }
       for (int i = 0; i < reliquaryGuidList_.size(); i++) {
         output.writeUInt64NoTag(reliquaryGuidList_.getLong(i));
       }
-      if (retcode_ != 0) {
-        output.writeInt32(15, retcode_);
+      if (scheduleId_ != 0) {
+        output.writeUInt32(13, scheduleId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (scheduleId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, scheduleId_);
-      }
 
           {
             final int count = itemList_.size();
@@ -268,6 +268,10 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
             }
             size += 1 * count;
           }
+      if (retcode_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeInt32Size(4, retcode_);
+      }
       {
         int dataSize = 0;
         for (int i = 0; i < reliquaryGuidList_.size(); i++) {
@@ -282,9 +286,9 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         }
         reliquaryGuidListMemoizedSerializedSize = dataSize;
       }
-      if (retcode_ != 0) {
+      if (scheduleId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(15, retcode_);
+          .computeUInt32Size(13, scheduleId_);
       }
       return size;
     }
@@ -310,14 +314,14 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       }
       emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryOfferingRsp other = (emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryOfferingRsp) obj;
 
-      if (getScheduleId()
-          != other.getScheduleId()) return false;
       if (!getItemListList()
           .equals(other.getItemListList())) return false;
-      if (!getReliquaryGuidListList()
-          .equals(other.getReliquaryGuidListList())) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (!getReliquaryGuidListList()
+          .equals(other.getReliquaryGuidListList())) return false;
+      if (getScheduleId()
+          != other.getScheduleId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -329,18 +333,18 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getScheduleId();
       if (getItemListCount() > 0) {
         hash = (37 * hash) + ITEM_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getItemListList().hashCode();
       }
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       if (getReliquaryGuidListCount() > 0) {
         hash = (37 * hash) + RELIQUARY_GUID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getReliquaryGuidListList().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + SCHEDULE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getScheduleId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -439,6 +443,10 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 5894
+     * </pre>
+     *
      * Protobuf type {@code GetReliquaryOfferingRsp}
      */
     public static final class Builder extends
@@ -472,16 +480,16 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        scheduleId_ = 0;
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
         } else {
           itemList_ = null;
           itemListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000002);
-        reliquaryGuidList_ = emptyLongList();
+        bitField0_ = (bitField0_ & ~0x00000001);
         retcode_ = 0;
+        reliquaryGuidList_ = emptyLongList();
+        scheduleId_ = 0;
         return this;
       }
 
@@ -516,9 +524,9 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryOfferingRsp result) {
         if (itemListBuilder_ == null) {
-          if (((bitField0_ & 0x00000002) != 0)) {
+          if (((bitField0_ & 0x00000001) != 0)) {
             itemList_ = java.util.Collections.unmodifiableList(itemList_);
-            bitField0_ = (bitField0_ & ~0x00000002);
+            bitField0_ = (bitField0_ & ~0x00000001);
           }
           result.itemList_ = itemList_;
         } else {
@@ -528,15 +536,15 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
 
       private void buildPartial0(emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryOfferingRsp result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.scheduleId_ = scheduleId_;
+        if (((from_bitField0_ & 0x00000002) != 0)) {
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           reliquaryGuidList_.makeImmutable();
           result.reliquaryGuidList_ = reliquaryGuidList_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.retcode_ = retcode_;
+          result.scheduleId_ = scheduleId_;
         }
       }
 
@@ -552,14 +560,11 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
 
       public Builder mergeFrom(emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryOfferingRsp other) {
         if (other == emu.grasscutter.net.proto.GetReliquaryOfferingRspOuterClass.GetReliquaryOfferingRsp.getDefaultInstance()) return this;
-        if (other.getScheduleId() != 0) {
-          setScheduleId(other.getScheduleId());
-        }
         if (itemListBuilder_ == null) {
           if (!other.itemList_.isEmpty()) {
             if (itemList_.isEmpty()) {
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
             } else {
               ensureItemListIsMutable();
               itemList_.addAll(other.itemList_);
@@ -572,7 +577,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
               itemListBuilder_.dispose();
               itemListBuilder_ = null;
               itemList_ = other.itemList_;
-              bitField0_ = (bitField0_ & ~0x00000002);
+              bitField0_ = (bitField0_ & ~0x00000001);
               itemListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetItemListFieldBuilder() : null;
@@ -580,6 +585,9 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
               itemListBuilder_.addAllMessages(other.itemList_);
             }
           }
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         if (!other.reliquaryGuidList_.isEmpty()) {
           if (reliquaryGuidList_.isEmpty()) {
@@ -592,8 +600,8 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
           }
           onChanged();
         }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (other.getScheduleId() != 0) {
+          setScheduleId(other.getScheduleId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -619,12 +627,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
               case 0:
                 done = true;
                 break;
-              case 32: {
-                scheduleId_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 32
-              case 58: {
+              case 10: {
                 emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.parser(),
@@ -636,14 +639,19 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
                   itemListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 58
-              case 112: {
+              } // case 10
+              case 32: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 32
+              case 72: {
                 long v = input.readUInt64();
                 ensureReliquaryGuidListIsMutable();
                 reliquaryGuidList_.addLong(v);
                 break;
-              } // case 112
-              case 114: {
+              } // case 72
+              case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureReliquaryGuidListIsMutable();
@@ -652,12 +660,12 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
                 }
                 input.popLimit(limit);
                 break;
-              } // case 114
-              case 120: {
-                retcode_ = input.readInt32();
+              } // case 74
+              case 104: {
+                scheduleId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 120
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -675,44 +683,12 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
       }
       private int bitField0_;
 
-      private int scheduleId_ ;
-      /**
-       * <code>uint32 schedule_id = 4;</code>
-       * @return The scheduleId.
-       */
-      @java.lang.Override
-      public int getScheduleId() {
-        return scheduleId_;
-      }
-      /**
-       * <code>uint32 schedule_id = 4;</code>
-       * @param value The scheduleId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScheduleId(int value) {
-
-        scheduleId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 schedule_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScheduleId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        scheduleId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> itemList_ =
         java.util.Collections.emptyList();
       private void ensureItemListIsMutable() {
-        if (!((bitField0_ & 0x00000002) != 0)) {
+        if (!((bitField0_ & 0x00000001) != 0)) {
           itemList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam>(itemList_);
-          bitField0_ |= 0x00000002;
+          bitField0_ |= 0x00000001;
          }
       }
 
@@ -720,7 +696,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> itemListBuilder_;
 
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> getItemListList() {
         if (itemListBuilder_ == null) {
@@ -730,7 +706,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public int getItemListCount() {
         if (itemListBuilder_ == null) {
@@ -740,7 +716,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam getItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -750,7 +726,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -765,7 +741,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public Builder setItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -779,7 +755,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public Builder addItemList(emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
         if (itemListBuilder_ == null) {
@@ -793,7 +769,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam value) {
@@ -808,7 +784,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public Builder addItemList(
           emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -822,7 +798,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public Builder addItemList(
           int index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder builderForValue) {
@@ -836,7 +812,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public Builder addAllItemList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam> values) {
@@ -851,12 +827,12 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public Builder clearItemList() {
         if (itemListBuilder_ == null) {
           itemList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000002);
+          bitField0_ = (bitField0_ & ~0x00000001);
           onChanged();
         } else {
           itemListBuilder_.clear();
@@ -864,7 +840,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public Builder removeItemList(int index) {
         if (itemListBuilder_ == null) {
@@ -877,14 +853,14 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder getItemListBuilder(
           int index) {
         return internalGetItemListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder getItemListOrBuilder(
           int index) {
@@ -894,7 +870,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder> 
            getItemListOrBuilderList() {
@@ -905,14 +881,14 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         }
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder() {
         return internalGetItemListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder addItemListBuilder(
           int index) {
@@ -920,7 +896,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
             index, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.getDefaultInstance());
       }
       /**
-       * <code>repeated .ItemParam item_list = 7;</code>
+       * <code>repeated .ItemParam item_list = 1;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder> 
            getItemListBuilderList() {
@@ -933,12 +909,44 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
           itemListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParam.Builder, emu.grasscutter.net.proto.ItemParamOuterClass.ItemParamOrBuilder>(
                   itemList_,
-                  ((bitField0_ & 0x00000002) != 0),
+                  ((bitField0_ & 0x00000001) != 0),
                   getParentForChildren(),
                   isClean());
           itemList_ = null;
         }
         return itemListBuilder_;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>int32 retcode = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRetcode() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        retcode_ = 0;
+        onChanged();
+        return this;
       }
 
       private com.google.protobuf.Internal.LongList reliquaryGuidList_ = emptyLongList();
@@ -949,7 +957,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         bitField0_ |= 0x00000004;
       }
       /**
-       * <code>repeated uint64 reliquary_guid_list = 14;</code>
+       * <code>repeated uint64 reliquary_guid_list = 9;</code>
        * @return A list containing the reliquaryGuidList.
        */
       public java.util.List<java.lang.Long>
@@ -958,14 +966,14 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return reliquaryGuidList_;
       }
       /**
-       * <code>repeated uint64 reliquary_guid_list = 14;</code>
+       * <code>repeated uint64 reliquary_guid_list = 9;</code>
        * @return The count of reliquaryGuidList.
        */
       public int getReliquaryGuidListCount() {
         return reliquaryGuidList_.size();
       }
       /**
-       * <code>repeated uint64 reliquary_guid_list = 14;</code>
+       * <code>repeated uint64 reliquary_guid_list = 9;</code>
        * @param index The index of the element to return.
        * @return The reliquaryGuidList at the given index.
        */
@@ -973,7 +981,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return reliquaryGuidList_.getLong(index);
       }
       /**
-       * <code>repeated uint64 reliquary_guid_list = 14;</code>
+       * <code>repeated uint64 reliquary_guid_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The reliquaryGuidList to set.
        * @return This builder for chaining.
@@ -988,7 +996,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint64 reliquary_guid_list = 14;</code>
+       * <code>repeated uint64 reliquary_guid_list = 9;</code>
        * @param value The reliquaryGuidList to add.
        * @return This builder for chaining.
        */
@@ -1001,7 +1009,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint64 reliquary_guid_list = 14;</code>
+       * <code>repeated uint64 reliquary_guid_list = 9;</code>
        * @param values The reliquaryGuidList to add.
        * @return This builder for chaining.
        */
@@ -1015,7 +1023,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
       /**
-       * <code>repeated uint64 reliquary_guid_list = 14;</code>
+       * <code>repeated uint64 reliquary_guid_list = 9;</code>
        * @return This builder for chaining.
        */
       public Builder clearReliquaryGuidList() {
@@ -1025,34 +1033,34 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
         return this;
       }
 
-      private int retcode_ ;
+      private int scheduleId_ ;
       /**
-       * <code>int32 retcode = 15;</code>
-       * @return The retcode.
+       * <code>uint32 schedule_id = 13;</code>
+       * @return The scheduleId.
        */
       @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
+      public int getScheduleId() {
+        return scheduleId_;
       }
       /**
-       * <code>int32 retcode = 15;</code>
-       * @param value The retcode to set.
+       * <code>uint32 schedule_id = 13;</code>
+       * @param value The scheduleId to set.
        * @return This builder for chaining.
        */
-      public Builder setRetcode(int value) {
+      public Builder setScheduleId(int value) {
 
-        retcode_ = value;
+        scheduleId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>int32 retcode = 15;</code>
+       * <code>uint32 schedule_id = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearRetcode() {
+      public Builder clearScheduleId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        retcode_ = 0;
+        scheduleId_ = 0;
         onChanged();
         return this;
       }
@@ -1123,10 +1131,10 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
   static {
     java.lang.String[] descriptorData = {
       "\n\035GetReliquaryOfferingRsp.proto\032\017ItemPar" +
-      "am.proto\"{\n\027GetReliquaryOfferingRsp\022\023\n\013s" +
-      "chedule_id\030\004 \001(\r\022\035\n\titem_list\030\007 \003(\0132\n.It" +
-      "emParam\022\033\n\023reliquary_guid_list\030\016 \003(\004\022\017\n\007" +
-      "retcode\030\017 \001(\005B\033\n\031emu.grasscutter.net.pro" +
+      "am.proto\"{\n\027GetReliquaryOfferingRsp\022\035\n\ti" +
+      "tem_list\030\001 \003(\0132\n.ItemParam\022\017\n\007retcode\030\004 " +
+      "\001(\005\022\033\n\023reliquary_guid_list\030\t \003(\004\022\023\n\013sche" +
+      "dule_id\030\r \001(\rB\033\n\031emu.grasscutter.net.pro" +
       "tob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -1139,7 +1147,7 @@ public final class GetReliquaryOfferingRspOuterClass extends com.google.protobuf
     internal_static_GetReliquaryOfferingRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_GetReliquaryOfferingRsp_descriptor,
-        new java.lang.String[] { "ScheduleId", "ItemList", "ReliquaryGuidList", "Retcode", });
+        new java.lang.String[] { "ItemList", "Retcode", "ReliquaryGuidList", "ScheduleId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.ItemParamOuterClass.getDescriptor();
   }

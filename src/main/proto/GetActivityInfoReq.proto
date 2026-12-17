@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 29645
 message GetActivityInfoReq {
-  repeated uint32 activity_id_list = 5;
+  repeated uint32 activity_id_list = 8;
 }

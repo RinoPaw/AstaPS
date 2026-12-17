@@ -31,44 +31,44 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint64 guid = 5;</code>
+     * <code>uint64 guid = 1;</code>
      * @return The guid.
      */
     long getGuid();
 
     /**
-     * <code>repeated uint32 append_prop_type_list = 7;</code>
-     * @return A list containing the appendPropTypeList.
-     */
-    java.util.List<java.lang.Integer> getAppendPropTypeListList();
-    /**
-     * <code>repeated uint32 append_prop_type_list = 7;</code>
-     * @return The count of appendPropTypeList.
-     */
-    int getAppendPropTypeListCount();
-    /**
-     * <code>repeated uint32 append_prop_type_list = 7;</code>
-     * @param index The index of the element to return.
-     * @return The appendPropTypeList at the given index.
-     */
-    int getAppendPropTypeList(int index);
-
-    /**
-     * <code>repeated uint32 append_prop_id_list = 10;</code>
+     * <code>repeated uint32 append_prop_id_list = 9;</code>
      * @return A list containing the appendPropIdList.
      */
     java.util.List<java.lang.Integer> getAppendPropIdListList();
     /**
-     * <code>repeated uint32 append_prop_id_list = 10;</code>
+     * <code>repeated uint32 append_prop_id_list = 9;</code>
      * @return The count of appendPropIdList.
      */
     int getAppendPropIdListCount();
     /**
-     * <code>repeated uint32 append_prop_id_list = 10;</code>
+     * <code>repeated uint32 append_prop_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The appendPropIdList at the given index.
      */
     int getAppendPropIdList(int index);
+
+    /**
+     * <code>repeated uint32 append_prop_type_list = 11;</code>
+     * @return A list containing the appendPropTypeList.
+     */
+    java.util.List<java.lang.Integer> getAppendPropTypeListList();
+    /**
+     * <code>repeated uint32 append_prop_type_list = 11;</code>
+     * @return The count of appendPropTypeList.
+     */
+    int getAppendPropTypeListCount();
+    /**
+     * <code>repeated uint32 append_prop_type_list = 11;</code>
+     * @param index The index of the element to return.
+     * @return The appendPropTypeList at the given index.
+     */
+    int getAppendPropTypeList(int index);
   }
   /**
    * Protobuf type {@code ReliquaryReforgeRecord}
@@ -92,8 +92,8 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
       super(builder);
     }
     private ReliquaryReforgeRecord() {
-      appendPropTypeList_ = emptyIntList();
       appendPropIdList_ = emptyIntList();
+      appendPropTypeList_ = emptyIntList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -114,10 +114,10 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
               emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.class, emu.grasscutter.net.proto.ReliquaryReforgeRecordOuterClass.ReliquaryReforgeRecord.Builder.class);
     }
 
-    public static final int GUID_FIELD_NUMBER = 5;
+    public static final int GUID_FIELD_NUMBER = 1;
     private long guid_ = 0L;
     /**
-     * <code>uint64 guid = 5;</code>
+     * <code>uint64 guid = 1;</code>
      * @return The guid.
      */
     @java.lang.Override
@@ -125,42 +125,12 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
       return guid_;
     }
 
-    public static final int APPEND_PROP_TYPE_LIST_FIELD_NUMBER = 7;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.Internal.IntList appendPropTypeList_ =
-        emptyIntList();
-    /**
-     * <code>repeated uint32 append_prop_type_list = 7;</code>
-     * @return A list containing the appendPropTypeList.
-     */
-    @java.lang.Override
-    public java.util.List<java.lang.Integer>
-        getAppendPropTypeListList() {
-      return appendPropTypeList_;
-    }
-    /**
-     * <code>repeated uint32 append_prop_type_list = 7;</code>
-     * @return The count of appendPropTypeList.
-     */
-    public int getAppendPropTypeListCount() {
-      return appendPropTypeList_.size();
-    }
-    /**
-     * <code>repeated uint32 append_prop_type_list = 7;</code>
-     * @param index The index of the element to return.
-     * @return The appendPropTypeList at the given index.
-     */
-    public int getAppendPropTypeList(int index) {
-      return appendPropTypeList_.getInt(index);
-    }
-    private int appendPropTypeListMemoizedSerializedSize = -1;
-
-    public static final int APPEND_PROP_ID_LIST_FIELD_NUMBER = 10;
+    public static final int APPEND_PROP_ID_LIST_FIELD_NUMBER = 9;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList appendPropIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 append_prop_id_list = 10;</code>
+     * <code>repeated uint32 append_prop_id_list = 9;</code>
      * @return A list containing the appendPropIdList.
      */
     @java.lang.Override
@@ -169,14 +139,14 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
       return appendPropIdList_;
     }
     /**
-     * <code>repeated uint32 append_prop_id_list = 10;</code>
+     * <code>repeated uint32 append_prop_id_list = 9;</code>
      * @return The count of appendPropIdList.
      */
     public int getAppendPropIdListCount() {
       return appendPropIdList_.size();
     }
     /**
-     * <code>repeated uint32 append_prop_id_list = 10;</code>
+     * <code>repeated uint32 append_prop_id_list = 9;</code>
      * @param index The index of the element to return.
      * @return The appendPropIdList at the given index.
      */
@@ -184,6 +154,36 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
       return appendPropIdList_.getInt(index);
     }
     private int appendPropIdListMemoizedSerializedSize = -1;
+
+    public static final int APPEND_PROP_TYPE_LIST_FIELD_NUMBER = 11;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.Internal.IntList appendPropTypeList_ =
+        emptyIntList();
+    /**
+     * <code>repeated uint32 append_prop_type_list = 11;</code>
+     * @return A list containing the appendPropTypeList.
+     */
+    @java.lang.Override
+    public java.util.List<java.lang.Integer>
+        getAppendPropTypeListList() {
+      return appendPropTypeList_;
+    }
+    /**
+     * <code>repeated uint32 append_prop_type_list = 11;</code>
+     * @return The count of appendPropTypeList.
+     */
+    public int getAppendPropTypeListCount() {
+      return appendPropTypeList_.size();
+    }
+    /**
+     * <code>repeated uint32 append_prop_type_list = 11;</code>
+     * @param index The index of the element to return.
+     * @return The appendPropTypeList at the given index.
+     */
+    public int getAppendPropTypeList(int index) {
+      return appendPropTypeList_.getInt(index);
+    }
+    private int appendPropTypeListMemoizedSerializedSize = -1;
 
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
@@ -201,21 +201,21 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
                         throws java.io.IOException {
       getSerializedSize();
       if (guid_ != 0L) {
-        output.writeUInt64(5, guid_);
-      }
-      if (getAppendPropTypeListList().size() > 0) {
-        output.writeUInt32NoTag(58);
-        output.writeUInt32NoTag(appendPropTypeListMemoizedSerializedSize);
-      }
-      for (int i = 0; i < appendPropTypeList_.size(); i++) {
-        output.writeUInt32NoTag(appendPropTypeList_.getInt(i));
+        output.writeUInt64(1, guid_);
       }
       if (getAppendPropIdListList().size() > 0) {
-        output.writeUInt32NoTag(82);
+        output.writeUInt32NoTag(74);
         output.writeUInt32NoTag(appendPropIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < appendPropIdList_.size(); i++) {
         output.writeUInt32NoTag(appendPropIdList_.getInt(i));
+      }
+      if (getAppendPropTypeListList().size() > 0) {
+        output.writeUInt32NoTag(90);
+        output.writeUInt32NoTag(appendPropTypeListMemoizedSerializedSize);
+      }
+      for (int i = 0; i < appendPropTypeList_.size(); i++) {
+        output.writeUInt32NoTag(appendPropTypeList_.getInt(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -223,21 +223,7 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
       int size = 0;
       if (guid_ != 0L) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt64Size(5, guid_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < appendPropTypeList_.size(); i++) {
-          dataSize += com.google.protobuf.CodedOutputStream
-            .computeUInt32SizeNoTag(appendPropTypeList_.getInt(i));
-        }
-        size += dataSize;
-        if (!getAppendPropTypeListList().isEmpty()) {
-          size += 1;
-          size += com.google.protobuf.CodedOutputStream
-              .computeInt32SizeNoTag(dataSize);
-        }
-        appendPropTypeListMemoizedSerializedSize = dataSize;
+          .computeUInt64Size(1, guid_);
       }
       {
         int dataSize = 0;
@@ -252,6 +238,20 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
               .computeInt32SizeNoTag(dataSize);
         }
         appendPropIdListMemoizedSerializedSize = dataSize;
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < appendPropTypeList_.size(); i++) {
+          dataSize += com.google.protobuf.CodedOutputStream
+            .computeUInt32SizeNoTag(appendPropTypeList_.getInt(i));
+        }
+        size += dataSize;
+        if (!getAppendPropTypeListList().isEmpty()) {
+          size += 1;
+          size += com.google.protobuf.CodedOutputStream
+              .computeInt32SizeNoTag(dataSize);
+        }
+        appendPropTypeListMemoizedSerializedSize = dataSize;
       }
       return size;
     }
@@ -279,10 +279,10 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
 
       if (getGuid()
           != other.getGuid()) return false;
-      if (!getAppendPropTypeListList()
-          .equals(other.getAppendPropTypeListList())) return false;
       if (!getAppendPropIdListList()
           .equals(other.getAppendPropIdListList())) return false;
+      if (!getAppendPropTypeListList()
+          .equals(other.getAppendPropTypeListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -297,13 +297,13 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
       hash = (37 * hash) + GUID_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashLong(
           getGuid());
-      if (getAppendPropTypeListCount() > 0) {
-        hash = (37 * hash) + APPEND_PROP_TYPE_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getAppendPropTypeListList().hashCode();
-      }
       if (getAppendPropIdListCount() > 0) {
         hash = (37 * hash) + APPEND_PROP_ID_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getAppendPropIdListList().hashCode();
+      }
+      if (getAppendPropTypeListCount() > 0) {
+        hash = (37 * hash) + APPEND_PROP_TYPE_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getAppendPropTypeListList().hashCode();
       }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
@@ -437,8 +437,8 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
         super.clear();
         bitField0_ = 0;
         guid_ = 0L;
-        appendPropTypeList_ = emptyIntList();
         appendPropIdList_ = emptyIntList();
+        appendPropTypeList_ = emptyIntList();
         return this;
       }
 
@@ -476,12 +476,12 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
           result.guid_ = guid_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          appendPropTypeList_.makeImmutable();
-          result.appendPropTypeList_ = appendPropTypeList_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
           appendPropIdList_.makeImmutable();
           result.appendPropIdList_ = appendPropIdList_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          appendPropTypeList_.makeImmutable();
+          result.appendPropTypeList_ = appendPropTypeList_;
         }
       }
 
@@ -500,25 +500,25 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
         if (other.getGuid() != 0L) {
           setGuid(other.getGuid());
         }
-        if (!other.appendPropTypeList_.isEmpty()) {
-          if (appendPropTypeList_.isEmpty()) {
-            appendPropTypeList_ = other.appendPropTypeList_;
-            appendPropTypeList_.makeImmutable();
-            bitField0_ |= 0x00000002;
-          } else {
-            ensureAppendPropTypeListIsMutable();
-            appendPropTypeList_.addAll(other.appendPropTypeList_);
-          }
-          onChanged();
-        }
         if (!other.appendPropIdList_.isEmpty()) {
           if (appendPropIdList_.isEmpty()) {
             appendPropIdList_ = other.appendPropIdList_;
             appendPropIdList_.makeImmutable();
-            bitField0_ |= 0x00000004;
+            bitField0_ |= 0x00000002;
           } else {
             ensureAppendPropIdListIsMutable();
             appendPropIdList_.addAll(other.appendPropIdList_);
+          }
+          onChanged();
+        }
+        if (!other.appendPropTypeList_.isEmpty()) {
+          if (appendPropTypeList_.isEmpty()) {
+            appendPropTypeList_ = other.appendPropTypeList_;
+            appendPropTypeList_.makeImmutable();
+            bitField0_ |= 0x00000004;
+          } else {
+            ensureAppendPropTypeListIsMutable();
+            appendPropTypeList_.addAll(other.appendPropTypeList_);
           }
           onChanged();
         }
@@ -546,34 +546,18 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 8: {
                 guid_ = input.readUInt64();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 56: {
-                int v = input.readUInt32();
-                ensureAppendPropTypeListIsMutable();
-                appendPropTypeList_.addInt(v);
-                break;
-              } // case 56
-              case 58: {
-                int length = input.readRawVarint32();
-                int limit = input.pushLimit(length);
-                ensureAppendPropTypeListIsMutable();
-                while (input.getBytesUntilLimit() > 0) {
-                  appendPropTypeList_.addInt(input.readUInt32());
-                }
-                input.popLimit(limit);
-                break;
-              } // case 58
-              case 80: {
+              } // case 8
+              case 72: {
                 int v = input.readUInt32();
                 ensureAppendPropIdListIsMutable();
                 appendPropIdList_.addInt(v);
                 break;
-              } // case 80
-              case 82: {
+              } // case 72
+              case 74: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureAppendPropIdListIsMutable();
@@ -582,7 +566,23 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
                 }
                 input.popLimit(limit);
                 break;
-              } // case 82
+              } // case 74
+              case 88: {
+                int v = input.readUInt32();
+                ensureAppendPropTypeListIsMutable();
+                appendPropTypeList_.addInt(v);
+                break;
+              } // case 88
+              case 90: {
+                int length = input.readRawVarint32();
+                int limit = input.pushLimit(length);
+                ensureAppendPropTypeListIsMutable();
+                while (input.getBytesUntilLimit() > 0) {
+                  appendPropTypeList_.addInt(input.readUInt32());
+                }
+                input.popLimit(limit);
+                break;
+              } // case 90
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -602,7 +602,7 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
 
       private long guid_ ;
       /**
-       * <code>uint64 guid = 5;</code>
+       * <code>uint64 guid = 1;</code>
        * @return The guid.
        */
       @java.lang.Override
@@ -610,7 +610,7 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
         return guid_;
       }
       /**
-       * <code>uint64 guid = 5;</code>
+       * <code>uint64 guid = 1;</code>
        * @param value The guid to set.
        * @return This builder for chaining.
        */
@@ -622,7 +622,7 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
         return this;
       }
       /**
-       * <code>uint64 guid = 5;</code>
+       * <code>uint64 guid = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearGuid() {
@@ -632,99 +632,15 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
         return this;
       }
 
-      private com.google.protobuf.Internal.IntList appendPropTypeList_ = emptyIntList();
-      private void ensureAppendPropTypeListIsMutable() {
-        if (!appendPropTypeList_.isModifiable()) {
-          appendPropTypeList_ = makeMutableCopy(appendPropTypeList_);
-        }
-        bitField0_ |= 0x00000002;
-      }
-      /**
-       * <code>repeated uint32 append_prop_type_list = 7;</code>
-       * @return A list containing the appendPropTypeList.
-       */
-      public java.util.List<java.lang.Integer>
-          getAppendPropTypeListList() {
-        appendPropTypeList_.makeImmutable();
-        return appendPropTypeList_;
-      }
-      /**
-       * <code>repeated uint32 append_prop_type_list = 7;</code>
-       * @return The count of appendPropTypeList.
-       */
-      public int getAppendPropTypeListCount() {
-        return appendPropTypeList_.size();
-      }
-      /**
-       * <code>repeated uint32 append_prop_type_list = 7;</code>
-       * @param index The index of the element to return.
-       * @return The appendPropTypeList at the given index.
-       */
-      public int getAppendPropTypeList(int index) {
-        return appendPropTypeList_.getInt(index);
-      }
-      /**
-       * <code>repeated uint32 append_prop_type_list = 7;</code>
-       * @param index The index to set the value at.
-       * @param value The appendPropTypeList to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAppendPropTypeList(
-          int index, int value) {
-
-        ensureAppendPropTypeListIsMutable();
-        appendPropTypeList_.setInt(index, value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 append_prop_type_list = 7;</code>
-       * @param value The appendPropTypeList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAppendPropTypeList(int value) {
-
-        ensureAppendPropTypeListIsMutable();
-        appendPropTypeList_.addInt(value);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 append_prop_type_list = 7;</code>
-       * @param values The appendPropTypeList to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllAppendPropTypeList(
-          java.lang.Iterable<? extends java.lang.Integer> values) {
-        ensureAppendPropTypeListIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, appendPropTypeList_);
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated uint32 append_prop_type_list = 7;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAppendPropTypeList() {
-        appendPropTypeList_ = emptyIntList();
-        bitField0_ = (bitField0_ & ~0x00000002);
-        onChanged();
-        return this;
-      }
-
       private com.google.protobuf.Internal.IntList appendPropIdList_ = emptyIntList();
       private void ensureAppendPropIdListIsMutable() {
         if (!appendPropIdList_.isModifiable()) {
           appendPropIdList_ = makeMutableCopy(appendPropIdList_);
         }
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
       }
       /**
-       * <code>repeated uint32 append_prop_id_list = 10;</code>
+       * <code>repeated uint32 append_prop_id_list = 9;</code>
        * @return A list containing the appendPropIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -733,14 +649,14 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
         return appendPropIdList_;
       }
       /**
-       * <code>repeated uint32 append_prop_id_list = 10;</code>
+       * <code>repeated uint32 append_prop_id_list = 9;</code>
        * @return The count of appendPropIdList.
        */
       public int getAppendPropIdListCount() {
         return appendPropIdList_.size();
       }
       /**
-       * <code>repeated uint32 append_prop_id_list = 10;</code>
+       * <code>repeated uint32 append_prop_id_list = 9;</code>
        * @param index The index of the element to return.
        * @return The appendPropIdList at the given index.
        */
@@ -748,7 +664,7 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
         return appendPropIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 append_prop_id_list = 10;</code>
+       * <code>repeated uint32 append_prop_id_list = 9;</code>
        * @param index The index to set the value at.
        * @param value The appendPropIdList to set.
        * @return This builder for chaining.
@@ -758,12 +674,12 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
 
         ensureAppendPropIdListIsMutable();
         appendPropIdList_.setInt(index, value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 append_prop_id_list = 10;</code>
+       * <code>repeated uint32 append_prop_id_list = 9;</code>
        * @param value The appendPropIdList to add.
        * @return This builder for chaining.
        */
@@ -771,12 +687,12 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
 
         ensureAppendPropIdListIsMutable();
         appendPropIdList_.addInt(value);
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 append_prop_id_list = 10;</code>
+       * <code>repeated uint32 append_prop_id_list = 9;</code>
        * @param values The appendPropIdList to add.
        * @return This builder for chaining.
        */
@@ -785,16 +701,100 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
         ensureAppendPropIdListIsMutable();
         com.google.protobuf.AbstractMessageLite.Builder.addAll(
             values, appendPropIdList_);
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 append_prop_id_list = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppendPropIdList() {
+        appendPropIdList_ = emptyIntList();
+        bitField0_ = (bitField0_ & ~0x00000002);
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.Internal.IntList appendPropTypeList_ = emptyIntList();
+      private void ensureAppendPropTypeListIsMutable() {
+        if (!appendPropTypeList_.isModifiable()) {
+          appendPropTypeList_ = makeMutableCopy(appendPropTypeList_);
+        }
+        bitField0_ |= 0x00000004;
+      }
+      /**
+       * <code>repeated uint32 append_prop_type_list = 11;</code>
+       * @return A list containing the appendPropTypeList.
+       */
+      public java.util.List<java.lang.Integer>
+          getAppendPropTypeListList() {
+        appendPropTypeList_.makeImmutable();
+        return appendPropTypeList_;
+      }
+      /**
+       * <code>repeated uint32 append_prop_type_list = 11;</code>
+       * @return The count of appendPropTypeList.
+       */
+      public int getAppendPropTypeListCount() {
+        return appendPropTypeList_.size();
+      }
+      /**
+       * <code>repeated uint32 append_prop_type_list = 11;</code>
+       * @param index The index of the element to return.
+       * @return The appendPropTypeList at the given index.
+       */
+      public int getAppendPropTypeList(int index) {
+        return appendPropTypeList_.getInt(index);
+      }
+      /**
+       * <code>repeated uint32 append_prop_type_list = 11;</code>
+       * @param index The index to set the value at.
+       * @param value The appendPropTypeList to set.
+       * @return This builder for chaining.
+       */
+      public Builder setAppendPropTypeList(
+          int index, int value) {
+
+        ensureAppendPropTypeListIsMutable();
+        appendPropTypeList_.setInt(index, value);
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated uint32 append_prop_id_list = 10;</code>
+       * <code>repeated uint32 append_prop_type_list = 11;</code>
+       * @param value The appendPropTypeList to add.
        * @return This builder for chaining.
        */
-      public Builder clearAppendPropIdList() {
-        appendPropIdList_ = emptyIntList();
+      public Builder addAppendPropTypeList(int value) {
+
+        ensureAppendPropTypeListIsMutable();
+        appendPropTypeList_.addInt(value);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 append_prop_type_list = 11;</code>
+       * @param values The appendPropTypeList to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllAppendPropTypeList(
+          java.lang.Iterable<? extends java.lang.Integer> values) {
+        ensureAppendPropTypeListIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, appendPropTypeList_);
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated uint32 append_prop_type_list = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearAppendPropTypeList() {
+        appendPropTypeList_ = emptyIntList();
         bitField0_ = (bitField0_ & ~0x00000004);
         onChanged();
         return this;
@@ -866,9 +866,9 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
   static {
     java.lang.String[] descriptorData = {
       "\n\034ReliquaryReforgeRecord.proto\"b\n\026Reliqu" +
-      "aryReforgeRecord\022\014\n\004guid\030\005 \001(\004\022\035\n\025append" +
-      "_prop_type_list\030\007 \003(\r\022\033\n\023append_prop_id_" +
-      "list\030\n \003(\rB\033\n\031emu.grasscutter.net.protob" +
+      "aryReforgeRecord\022\014\n\004guid\030\001 \001(\004\022\033\n\023append" +
+      "_prop_id_list\030\t \003(\r\022\035\n\025append_prop_type_" +
+      "list\030\013 \003(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -880,7 +880,7 @@ public final class ReliquaryReforgeRecordOuterClass extends com.google.protobuf.
     internal_static_ReliquaryReforgeRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_ReliquaryReforgeRecord_descriptor,
-        new java.lang.String[] { "Guid", "AppendPropTypeList", "AppendPropIdList", });
+        new java.lang.String[] { "Guid", "AppendPropIdList", "AppendPropTypeList", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

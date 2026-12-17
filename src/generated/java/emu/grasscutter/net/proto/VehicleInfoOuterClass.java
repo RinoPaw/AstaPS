@@ -55,6 +55,18 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
         int index);
 
     /**
+     * <code>uint32 owner_uid = 2;</code>
+     * @return The ownerUid.
+     */
+    int getOwnerUid();
+
+    /**
+     * <code>float cur_stamina = 3;</code>
+     * @return The curStamina.
+     */
+    float getCurStamina();
+
+    /**
      * <code>uint32 _transform_entity_id = 4;</code>
      * @return The transformEntityId.
      */
@@ -65,18 +77,6 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
      * @return The curPhlogiston.
      */
     float getCurPhlogiston();
-
-    /**
-     * <code>float cur_stamina = 3;</code>
-     * @return The curStamina.
-     */
-    float getCurStamina();
-
-    /**
-     * <code>uint32 owner_uid = 2;</code>
-     * @return The ownerUid.
-     */
-    int getOwnerUid();
 
     /**
      * <code>uint32 anim_hash = 6;</code>
@@ -168,6 +168,28 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
       return memberList_.get(index);
     }
 
+    public static final int OWNER_UID_FIELD_NUMBER = 2;
+    private int ownerUid_ = 0;
+    /**
+     * <code>uint32 owner_uid = 2;</code>
+     * @return The ownerUid.
+     */
+    @java.lang.Override
+    public int getOwnerUid() {
+      return ownerUid_;
+    }
+
+    public static final int CUR_STAMINA_FIELD_NUMBER = 3;
+    private float curStamina_ = 0F;
+    /**
+     * <code>float cur_stamina = 3;</code>
+     * @return The curStamina.
+     */
+    @java.lang.Override
+    public float getCurStamina() {
+      return curStamina_;
+    }
+
     public static final int _TRANSFORM_ENTITY_ID_FIELD_NUMBER = 4;
     private int TransformEntityId_ = 0;
     /**
@@ -188,28 +210,6 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public float getCurPhlogiston() {
       return CurPhlogiston_;
-    }
-
-    public static final int CUR_STAMINA_FIELD_NUMBER = 3;
-    private float curStamina_ = 0F;
-    /**
-     * <code>float cur_stamina = 3;</code>
-     * @return The curStamina.
-     */
-    @java.lang.Override
-    public float getCurStamina() {
-      return curStamina_;
-    }
-
-    public static final int OWNER_UID_FIELD_NUMBER = 2;
-    private int ownerUid_ = 0;
-    /**
-     * <code>uint32 owner_uid = 2;</code>
-     * @return The ownerUid.
-     */
-    @java.lang.Override
-    public int getOwnerUid() {
-      return ownerUid_;
     }
 
     public static final int ANIM_HASH_FIELD_NUMBER = 6;
@@ -314,16 +314,16 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
 
       if (!getMemberListList()
           .equals(other.getMemberListList())) return false;
+      if (getOwnerUid()
+          != other.getOwnerUid()) return false;
+      if (java.lang.Float.floatToIntBits(getCurStamina())
+          != java.lang.Float.floatToIntBits(
+              other.getCurStamina())) return false;
       if (getTransformEntityId()
           != other.getTransformEntityId()) return false;
       if (java.lang.Float.floatToIntBits(getCurPhlogiston())
           != java.lang.Float.floatToIntBits(
               other.getCurPhlogiston())) return false;
-      if (java.lang.Float.floatToIntBits(getCurStamina())
-          != java.lang.Float.floatToIntBits(
-              other.getCurStamina())) return false;
-      if (getOwnerUid()
-          != other.getOwnerUid()) return false;
       if (getAnimHash()
           != other.getAnimHash()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
@@ -341,16 +341,16 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
         hash = (37 * hash) + MEMBER_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getMemberListList().hashCode();
       }
+      hash = (37 * hash) + OWNER_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getOwnerUid();
+      hash = (37 * hash) + CUR_STAMINA_FIELD_NUMBER;
+      hash = (53 * hash) + java.lang.Float.floatToIntBits(
+          getCurStamina());
       hash = (37 * hash) + _TRANSFORM_ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getTransformEntityId();
       hash = (37 * hash) + _CUR_PHLOGISTON_FIELD_NUMBER;
       hash = (53 * hash) + java.lang.Float.floatToIntBits(
           getCurPhlogiston());
-      hash = (37 * hash) + CUR_STAMINA_FIELD_NUMBER;
-      hash = (53 * hash) + java.lang.Float.floatToIntBits(
-          getCurStamina());
-      hash = (37 * hash) + OWNER_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getOwnerUid();
       hash = (37 * hash) + ANIM_HASH_FIELD_NUMBER;
       hash = (53 * hash) + getAnimHash();
       hash = (29 * hash) + getUnknownFields().hashCode();
@@ -491,10 +491,10 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
           memberListBuilder_.clear();
         }
         bitField0_ = (bitField0_ & ~0x00000001);
+        ownerUid_ = 0;
+        curStamina_ = 0F;
         TransformEntityId_ = 0;
         CurPhlogiston_ = 0F;
-        curStamina_ = 0F;
-        ownerUid_ = 0;
         animHash_ = 0;
         return this;
       }
@@ -543,16 +543,16 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.VehicleInfoOuterClass.VehicleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.TransformEntityId_ = TransformEntityId_;
+          result.ownerUid_ = ownerUid_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.CurPhlogiston_ = CurPhlogiston_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.curStamina_ = curStamina_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.TransformEntityId_ = TransformEntityId_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.ownerUid_ = ownerUid_;
+          result.CurPhlogiston_ = CurPhlogiston_;
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
           result.animHash_ = animHash_;
@@ -597,17 +597,17 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
             }
           }
         }
+        if (other.getOwnerUid() != 0) {
+          setOwnerUid(other.getOwnerUid());
+        }
+        if (java.lang.Float.floatToRawIntBits(other.getCurStamina()) != 0) {
+          setCurStamina(other.getCurStamina());
+        }
         if (other.getTransformEntityId() != 0) {
           setTransformEntityId(other.getTransformEntityId());
         }
         if (java.lang.Float.floatToRawIntBits(other.getCurPhlogiston()) != 0) {
           setCurPhlogiston(other.getCurPhlogiston());
-        }
-        if (java.lang.Float.floatToRawIntBits(other.getCurStamina()) != 0) {
-          setCurStamina(other.getCurStamina());
-        }
-        if (other.getOwnerUid() != 0) {
-          setOwnerUid(other.getOwnerUid());
         }
         if (other.getAnimHash() != 0) {
           setAnimHash(other.getAnimHash());
@@ -651,22 +651,22 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
               } // case 10
               case 16: {
                 ownerUid_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 29: {
                 curStamina_ = input.readFloat();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 29
               case 32: {
                 TransformEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
               case 45: {
                 CurPhlogiston_ = input.readFloat();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000010;
                 break;
               } // case 45
               case 48: {
@@ -925,6 +925,70 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
         return memberListBuilder_;
       }
 
+      private int ownerUid_ ;
+      /**
+       * <code>uint32 owner_uid = 2;</code>
+       * @return The ownerUid.
+       */
+      @java.lang.Override
+      public int getOwnerUid() {
+        return ownerUid_;
+      }
+      /**
+       * <code>uint32 owner_uid = 2;</code>
+       * @param value The ownerUid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOwnerUid(int value) {
+
+        ownerUid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 owner_uid = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOwnerUid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        ownerUid_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private float curStamina_ ;
+      /**
+       * <code>float cur_stamina = 3;</code>
+       * @return The curStamina.
+       */
+      @java.lang.Override
+      public float getCurStamina() {
+        return curStamina_;
+      }
+      /**
+       * <code>float cur_stamina = 3;</code>
+       * @param value The curStamina to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCurStamina(float value) {
+
+        curStamina_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>float cur_stamina = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCurStamina() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        curStamina_ = 0F;
+        onChanged();
+        return this;
+      }
+
       private int TransformEntityId_ ;
       /**
        * <code>uint32 _transform_entity_id = 4;</code>
@@ -942,7 +1006,7 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
       public Builder setTransformEntityId(int value) {
 
         TransformEntityId_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -951,7 +1015,7 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearTransformEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000008);
         TransformEntityId_ = 0;
         onChanged();
         return this;
@@ -974,7 +1038,7 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
       public Builder setCurPhlogiston(float value) {
 
         CurPhlogiston_ = value;
-        bitField0_ |= 0x00000004;
+        bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
@@ -983,72 +1047,8 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
        * @return This builder for chaining.
        */
       public Builder clearCurPhlogiston() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        CurPhlogiston_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private float curStamina_ ;
-      /**
-       * <code>float cur_stamina = 3;</code>
-       * @return The curStamina.
-       */
-      @java.lang.Override
-      public float getCurStamina() {
-        return curStamina_;
-      }
-      /**
-       * <code>float cur_stamina = 3;</code>
-       * @param value The curStamina to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCurStamina(float value) {
-
-        curStamina_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>float cur_stamina = 3;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCurStamina() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        curStamina_ = 0F;
-        onChanged();
-        return this;
-      }
-
-      private int ownerUid_ ;
-      /**
-       * <code>uint32 owner_uid = 2;</code>
-       * @return The ownerUid.
-       */
-      @java.lang.Override
-      public int getOwnerUid() {
-        return ownerUid_;
-      }
-      /**
-       * <code>uint32 owner_uid = 2;</code>
-       * @param value The ownerUid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOwnerUid(int value) {
-
-        ownerUid_ = value;
-        bitField0_ |= 0x00000010;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 owner_uid = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOwnerUid() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        ownerUid_ = 0;
+        CurPhlogiston_ = 0F;
         onChanged();
         return this;
       }
@@ -1152,9 +1152,9 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
     java.lang.String[] descriptorData = {
       "\n\021VehicleInfo.proto\032\023VehicleMember.proto" +
       "\"\244\001\n\013VehicleInfo\022#\n\013member_list\030\001 \003(\0132\016." +
-      "VehicleMember\022\034\n\024_transform_entity_id\030\004 " +
-      "\001(\r\022\027\n\017_cur_phlogiston\030\005 \001(\002\022\023\n\013cur_stam" +
-      "ina\030\003 \001(\002\022\021\n\towner_uid\030\002 \001(\r\022\021\n\tanim_has" +
+      "VehicleMember\022\021\n\towner_uid\030\002 \001(\r\022\023\n\013cur_" +
+      "stamina\030\003 \001(\002\022\034\n\024_transform_entity_id\030\004 " +
+      "\001(\r\022\027\n\017_cur_phlogiston\030\005 \001(\002\022\021\n\tanim_has" +
       "h\030\006 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
       "oto3"
     };
@@ -1168,7 +1168,7 @@ public final class VehicleInfoOuterClass extends com.google.protobuf.GeneratedFi
     internal_static_VehicleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_VehicleInfo_descriptor,
-        new java.lang.String[] { "MemberList", "TransformEntityId", "CurPhlogiston", "CurStamina", "OwnerUid", "AnimHash", });
+        new java.lang.String[] { "MemberList", "OwnerUid", "CurStamina", "TransformEntityId", "CurPhlogiston", "AnimHash", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.VehicleMemberOuterClass.getDescriptor();
   }

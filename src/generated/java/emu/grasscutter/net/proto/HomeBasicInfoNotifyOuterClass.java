@@ -31,21 +31,25 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.HomeBasicInfo basic_info = 10;</code>
+     * <code>.HomeBasicInfo basic_info = 7;</code>
      * @return Whether the basicInfo field is set.
      */
     boolean hasBasicInfo();
     /**
-     * <code>.HomeBasicInfo basic_info = 10;</code>
+     * <code>.HomeBasicInfo basic_info = 7;</code>
      * @return The basicInfo.
      */
     emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo getBasicInfo();
     /**
-     * <code>.HomeBasicInfo basic_info = 10;</code>
+     * <code>.HomeBasicInfo basic_info = 7;</code>
      */
     emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfoOrBuilder getBasicInfoOrBuilder();
   }
   /**
+   * <pre>
+   * CmdId: 22454
+   * </pre>
+   *
    * Protobuf type {@code HomeBasicInfoNotify}
    */
   public static final class HomeBasicInfoNotify extends
@@ -88,10 +92,10 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
     }
 
     private int bitField0_;
-    public static final int BASIC_INFO_FIELD_NUMBER = 10;
+    public static final int BASIC_INFO_FIELD_NUMBER = 7;
     private emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo basicInfo_;
     /**
-     * <code>.HomeBasicInfo basic_info = 10;</code>
+     * <code>.HomeBasicInfo basic_info = 7;</code>
      * @return Whether the basicInfo field is set.
      */
     @java.lang.Override
@@ -99,7 +103,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.HomeBasicInfo basic_info = 10;</code>
+     * <code>.HomeBasicInfo basic_info = 7;</code>
      * @return The basicInfo.
      */
     @java.lang.Override
@@ -107,7 +111,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
       return basicInfo_ == null ? emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo.getDefaultInstance() : basicInfo_;
     }
     /**
-     * <code>.HomeBasicInfo basic_info = 10;</code>
+     * <code>.HomeBasicInfo basic_info = 7;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfoOrBuilder getBasicInfoOrBuilder() {
@@ -129,7 +133,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(10, getBasicInfo());
+        output.writeMessage(7, getBasicInfo());
       }
       getUnknownFields().writeTo(output);
     }
@@ -137,7 +141,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
       int size = 0;
       if (((bitField0_ & 0x00000001) != 0)) {
         size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(10, getBasicInfo());
+          .computeMessageSize(7, getBasicInfo());
       }
       return size;
     }
@@ -281,6 +285,10 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 22454
+     * </pre>
+     *
      * Protobuf type {@code HomeBasicInfoNotify}
      */
     public static final class Builder extends
@@ -407,13 +415,13 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
               case 0:
                 done = true;
                 break;
-              case 82: {
+              case 58: {
                 input.readMessage(
                     internalGetBasicInfoFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 82
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -435,14 +443,14 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo, emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo.Builder, emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfoOrBuilder> basicInfoBuilder_;
       /**
-       * <code>.HomeBasicInfo basic_info = 10;</code>
+       * <code>.HomeBasicInfo basic_info = 7;</code>
        * @return Whether the basicInfo field is set.
        */
       public boolean hasBasicInfo() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.HomeBasicInfo basic_info = 10;</code>
+       * <code>.HomeBasicInfo basic_info = 7;</code>
        * @return The basicInfo.
        */
       public emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo getBasicInfo() {
@@ -453,7 +461,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.HomeBasicInfo basic_info = 10;</code>
+       * <code>.HomeBasicInfo basic_info = 7;</code>
        */
       public Builder setBasicInfo(emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo value) {
         if (basicInfoBuilder_ == null) {
@@ -467,7 +475,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.HomeBasicInfo basic_info = 10;</code>
+       * <code>.HomeBasicInfo basic_info = 7;</code>
        */
       public Builder setBasicInfo(
           emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo.Builder builderForValue) {
@@ -481,7 +489,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.HomeBasicInfo basic_info = 10;</code>
+       * <code>.HomeBasicInfo basic_info = 7;</code>
        */
       public Builder mergeBasicInfo(emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo value) {
         if (basicInfoBuilder_ == null) {
@@ -502,7 +510,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.HomeBasicInfo basic_info = 10;</code>
+       * <code>.HomeBasicInfo basic_info = 7;</code>
        */
       public Builder clearBasicInfo() {
         bitField0_ = (bitField0_ & ~0x00000001);
@@ -515,7 +523,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
         return this;
       }
       /**
-       * <code>.HomeBasicInfo basic_info = 10;</code>
+       * <code>.HomeBasicInfo basic_info = 7;</code>
        */
       public emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo.Builder getBasicInfoBuilder() {
         bitField0_ |= 0x00000001;
@@ -523,7 +531,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
         return internalGetBasicInfoFieldBuilder().getBuilder();
       }
       /**
-       * <code>.HomeBasicInfo basic_info = 10;</code>
+       * <code>.HomeBasicInfo basic_info = 7;</code>
        */
       public emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfoOrBuilder getBasicInfoOrBuilder() {
         if (basicInfoBuilder_ != null) {
@@ -534,7 +542,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
         }
       }
       /**
-       * <code>.HomeBasicInfo basic_info = 10;</code>
+       * <code>.HomeBasicInfo basic_info = 7;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
           emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo, emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfo.Builder, emu.grasscutter.net.proto.HomeBasicInfoOuterClass.HomeBasicInfoOrBuilder> 
@@ -617,7 +625,7 @@ public final class HomeBasicInfoNotifyOuterClass extends com.google.protobuf.Gen
     java.lang.String[] descriptorData = {
       "\n\031HomeBasicInfoNotify.proto\032\023HomeBasicIn" +
       "fo.proto\"9\n\023HomeBasicInfoNotify\022\"\n\nbasic" +
-      "_info\030\n \001(\0132\016.HomeBasicInfoB\033\n\031emu.grass" +
+      "_info\030\007 \001(\0132\016.HomeBasicInfoB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

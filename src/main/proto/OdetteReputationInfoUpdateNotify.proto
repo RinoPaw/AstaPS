@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "OIJGKMBNIJH.proto";
+
+// CmdId: 28825
+message OdetteReputationInfoUpdateNotify {
+  OIJGKMBNIJH info = 11;
+}

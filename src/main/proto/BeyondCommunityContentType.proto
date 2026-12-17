@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondCommunityContentType {
+  BeyondCommunityContentType_CONTENT_TYPE_UNSPECIFIED = 0;
+  BeyondCommunityContentType_SHORT_COMMENT = 1;
+  BeyondCommunityContentType_LONG_POST = 2;
+  BeyondCommunityContentType_MEDIA_POST = 3;
+}

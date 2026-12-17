@@ -31,68 +31,16 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
      */
-    int getNKAHFKHPICECount();
-    /**
-     * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-     */
-    boolean containsNKAHFKHPICE(
-        int key);
-    /**
-     * Use {@link #getNKAHFKHPICEMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getNKAHFKHPICE();
-    /**
-     * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getNKAHFKHPICEMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-     */
-    int getNKAHFKHPICEOrDefault(
-        int key,
-        int defaultValue);
-    /**
-     * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-     */
-    int getNKAHFKHPICEOrThrow(
-        int key);
+    int getDayIndex();
 
     /**
-     * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
+     * <code>uint32 today_seed_reward_id = 2;</code>
+     * @return The todaySeedRewardId.
      */
-    int getJOIMIBFDKBACount();
-    /**
-     * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-     */
-    boolean containsJOIMIBFDKBA(
-        int key);
-    /**
-     * Use {@link #getJOIMIBFDKBAMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getJOIMIBFDKBA();
-    /**
-     * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getJOIMIBFDKBAMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-     */
-    int getJOIMIBFDKBAOrDefault(
-        int key,
-        int defaultValue);
-    /**
-     * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-     */
-    int getJOIMIBFDKBAOrThrow(
-        int key);
+    int getTodaySeedRewardId();
 
     /**
      * <code>bool is_today_has_awarded = 3;</code>
@@ -107,16 +55,68 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
     boolean getIsContentClosed();
 
     /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
+     * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
      */
-    int getDayIndex();
+    int getCGGDMLLEGDPCount();
+    /**
+     * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+     */
+    boolean containsCGGDMLLEGDP(
+        int key);
+    /**
+     * Use {@link #getCGGDMLLEGDPMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getCGGDMLLEGDP();
+    /**
+     * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+     */
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getCGGDMLLEGDPMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+     */
+    int getCGGDMLLEGDPOrDefault(
+        int key,
+        int defaultValue);
+    /**
+     * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+     */
+    int getCGGDMLLEGDPOrThrow(
+        int key);
 
     /**
-     * <code>uint32 today_seed_reward_id = 2;</code>
-     * @return The todaySeedRewardId.
+     * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
      */
-    int getTodaySeedRewardId();
+    int getMBEFCNHEHKPCount();
+    /**
+     * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+     */
+    boolean containsMBEFCNHEHKP(
+        int key);
+    /**
+     * Use {@link #getMBEFCNHEHKPMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getMBEFCNHEHKP();
+    /**
+     * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+     */
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getMBEFCNHEHKPMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+     */
+    int getMBEFCNHEHKPOrDefault(
+        int key,
+        int defaultValue);
+    /**
+     * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+     */
+    int getMBEFCNHEHKPOrThrow(
+        int key);
   }
   /**
    * Protobuf type {@code PlantFlowerActivityDetailInfo}
@@ -157,10 +157,10 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 20000:
-          return internalGetNKAHFKHPICE();
-        case 20001:
-          return internalGetJOIMIBFDKBA();
+        case 5:
+          return internalGetCGGDMLLEGDP();
+        case 6:
+          return internalGetMBEFCNHEHKP();
         default:
           throw new RuntimeException(
               "Invalid map field number: " + number);
@@ -174,158 +174,26 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
               emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.PlantFlowerActivityDetailInfo.class, emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.PlantFlowerActivityDetailInfo.Builder.class);
     }
 
-    public static final int NKAHFKHPICE_FIELD_NUMBER = 20000;
-    private static final class NKAHFKHPICEDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, java.lang.Integer> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.internal_static_PlantFlowerActivityDetailInfo_NKAHFKHPICEEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0);
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> nKAHFKHPICE_;
-    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetNKAHFKHPICE() {
-      if (nKAHFKHPICE_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            NKAHFKHPICEDefaultEntryHolder.defaultEntry);
-      }
-      return nKAHFKHPICE_;
-    }
-    public int getNKAHFKHPICECount() {
-      return internalGetNKAHFKHPICE().getMap().size();
-    }
+    public static final int DAY_INDEX_FIELD_NUMBER = 1;
+    private int dayIndex_ = 0;
     /**
-     * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
+     * <code>uint32 day_index = 1;</code>
+     * @return The dayIndex.
      */
     @java.lang.Override
-    public boolean containsNKAHFKHPICE(
-        int key) {
-
-      return internalGetNKAHFKHPICE().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getNKAHFKHPICEMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getNKAHFKHPICE() {
-      return getNKAHFKHPICEMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getNKAHFKHPICEMap() {
-      return internalGetNKAHFKHPICE().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-     */
-    @java.lang.Override
-    public int getNKAHFKHPICEOrDefault(
-        int key,
-        int defaultValue) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetNKAHFKHPICE().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-     */
-    @java.lang.Override
-    public int getNKAHFKHPICEOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetNKAHFKHPICE().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
+    public int getDayIndex() {
+      return dayIndex_;
     }
 
-    public static final int JOIMIBFDKBA_FIELD_NUMBER = 20001;
-    private static final class JOIMIBFDKBADefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, java.lang.Integer> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.internal_static_PlantFlowerActivityDetailInfo_JOIMIBFDKBAEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0);
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> jOIMIBFDKBA_;
-    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetJOIMIBFDKBA() {
-      if (jOIMIBFDKBA_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            JOIMIBFDKBADefaultEntryHolder.defaultEntry);
-      }
-      return jOIMIBFDKBA_;
-    }
-    public int getJOIMIBFDKBACount() {
-      return internalGetJOIMIBFDKBA().getMap().size();
-    }
+    public static final int TODAY_SEED_REWARD_ID_FIELD_NUMBER = 2;
+    private int todaySeedRewardId_ = 0;
     /**
-     * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
+     * <code>uint32 today_seed_reward_id = 2;</code>
+     * @return The todaySeedRewardId.
      */
     @java.lang.Override
-    public boolean containsJOIMIBFDKBA(
-        int key) {
-
-      return internalGetJOIMIBFDKBA().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getJOIMIBFDKBAMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getJOIMIBFDKBA() {
-      return getJOIMIBFDKBAMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getJOIMIBFDKBAMap() {
-      return internalGetJOIMIBFDKBA().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-     */
-    @java.lang.Override
-    public int getJOIMIBFDKBAOrDefault(
-        int key,
-        int defaultValue) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetJOIMIBFDKBA().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-     */
-    @java.lang.Override
-    public int getJOIMIBFDKBAOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetJOIMIBFDKBA().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
+    public int getTodaySeedRewardId() {
+      return todaySeedRewardId_;
     }
 
     public static final int IS_TODAY_HAS_AWARDED_FIELD_NUMBER = 3;
@@ -350,26 +218,158 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       return isContentClosed_;
     }
 
-    public static final int DAY_INDEX_FIELD_NUMBER = 1;
-    private int dayIndex_ = 0;
+    public static final int CGGDMLLEGDP_FIELD_NUMBER = 5;
+    private static final class CGGDMLLEGDPDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, java.lang.Integer> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
+                  emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.internal_static_PlantFlowerActivityDetailInfo_CGGDMLLEGDPEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, java.lang.Integer> cGGDMLLEGDP_;
+    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+    internalGetCGGDMLLEGDP() {
+      if (cGGDMLLEGDP_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            CGGDMLLEGDPDefaultEntryHolder.defaultEntry);
+      }
+      return cGGDMLLEGDP_;
+    }
+    public int getCGGDMLLEGDPCount() {
+      return internalGetCGGDMLLEGDP().getMap().size();
+    }
     /**
-     * <code>uint32 day_index = 1;</code>
-     * @return The dayIndex.
+     * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
      */
     @java.lang.Override
-    public int getDayIndex() {
-      return dayIndex_;
+    public boolean containsCGGDMLLEGDP(
+        int key) {
+
+      return internalGetCGGDMLLEGDP().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getCGGDMLLEGDPMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getCGGDMLLEGDP() {
+      return getCGGDMLLEGDPMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getCGGDMLLEGDPMap() {
+      return internalGetCGGDMLLEGDP().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+     */
+    @java.lang.Override
+    public int getCGGDMLLEGDPOrDefault(
+        int key,
+        int defaultValue) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetCGGDMLLEGDP().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+     */
+    @java.lang.Override
+    public int getCGGDMLLEGDPOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetCGGDMLLEGDP().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
     }
 
-    public static final int TODAY_SEED_REWARD_ID_FIELD_NUMBER = 2;
-    private int todaySeedRewardId_ = 0;
+    public static final int MBEFCNHEHKP_FIELD_NUMBER = 6;
+    private static final class MBEFCNHEHKPDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, java.lang.Integer> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
+                  emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.internal_static_PlantFlowerActivityDetailInfo_MBEFCNHEHKPEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, java.lang.Integer> mBEFCNHEHKP_;
+    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+    internalGetMBEFCNHEHKP() {
+      if (mBEFCNHEHKP_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            MBEFCNHEHKPDefaultEntryHolder.defaultEntry);
+      }
+      return mBEFCNHEHKP_;
+    }
+    public int getMBEFCNHEHKPCount() {
+      return internalGetMBEFCNHEHKP().getMap().size();
+    }
     /**
-     * <code>uint32 today_seed_reward_id = 2;</code>
-     * @return The todaySeedRewardId.
+     * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
      */
     @java.lang.Override
-    public int getTodaySeedRewardId() {
-      return todaySeedRewardId_;
+    public boolean containsMBEFCNHEHKP(
+        int key) {
+
+      return internalGetMBEFCNHEHKP().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getMBEFCNHEHKPMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getMBEFCNHEHKP() {
+      return getMBEFCNHEHKPMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getMBEFCNHEHKPMap() {
+      return internalGetMBEFCNHEHKP().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+     */
+    @java.lang.Override
+    public int getMBEFCNHEHKPOrDefault(
+        int key,
+        int defaultValue) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetMBEFCNHEHKP().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+     */
+    @java.lang.Override
+    public int getMBEFCNHEHKPOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetMBEFCNHEHKP().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
     }
 
     private byte memoizedIsInitialized = -1;
@@ -401,15 +401,15 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
-          internalGetNKAHFKHPICE(),
-          NKAHFKHPICEDefaultEntryHolder.defaultEntry,
-          20000);
+          internalGetCGGDMLLEGDP(),
+          CGGDMLLEGDPDefaultEntryHolder.defaultEntry,
+          5);
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
-          internalGetJOIMIBFDKBA(),
-          JOIMIBFDKBADefaultEntryHolder.defaultEntry,
-          20001);
+          internalGetMBEFCNHEHKP(),
+          MBEFCNHEHKPDefaultEntryHolder.defaultEntry,
+          6);
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
@@ -431,24 +431,24 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
           .computeBoolSize(4, isContentClosed_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetNKAHFKHPICE().getMap().entrySet()) {
+           : internalGetCGGDMLLEGDP().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        nKAHFKHPICE__ = NKAHFKHPICEDefaultEntryHolder.defaultEntry.newBuilderForType()
+        cGGDMLLEGDP__ = CGGDMLLEGDPDefaultEntryHolder.defaultEntry.newBuilderForType()
             .setKey(entry.getKey())
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20000, nKAHFKHPICE__);
+            .computeMessageSize(5, cGGDMLLEGDP__);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
-           : internalGetJOIMIBFDKBA().getMap().entrySet()) {
+           : internalGetMBEFCNHEHKP().getMap().entrySet()) {
         com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-        jOIMIBFDKBA__ = JOIMIBFDKBADefaultEntryHolder.defaultEntry.newBuilderForType()
+        mBEFCNHEHKP__ = MBEFCNHEHKPDefaultEntryHolder.defaultEntry.newBuilderForType()
             .setKey(entry.getKey())
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(20001, jOIMIBFDKBA__);
+            .computeMessageSize(6, mBEFCNHEHKP__);
       }
       return size;
     }
@@ -474,18 +474,18 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       }
       emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.PlantFlowerActivityDetailInfo other = (emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.PlantFlowerActivityDetailInfo) obj;
 
-      if (!internalGetNKAHFKHPICE().equals(
-          other.internalGetNKAHFKHPICE())) return false;
-      if (!internalGetJOIMIBFDKBA().equals(
-          other.internalGetJOIMIBFDKBA())) return false;
-      if (getIsTodayHasAwarded()
-          != other.getIsTodayHasAwarded()) return false;
-      if (getIsContentClosed()
-          != other.getIsContentClosed()) return false;
       if (getDayIndex()
           != other.getDayIndex()) return false;
       if (getTodaySeedRewardId()
           != other.getTodaySeedRewardId()) return false;
+      if (getIsTodayHasAwarded()
+          != other.getIsTodayHasAwarded()) return false;
+      if (getIsContentClosed()
+          != other.getIsContentClosed()) return false;
+      if (!internalGetCGGDMLLEGDP().equals(
+          other.internalGetCGGDMLLEGDP())) return false;
+      if (!internalGetMBEFCNHEHKP().equals(
+          other.internalGetMBEFCNHEHKP())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -497,24 +497,24 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (!internalGetNKAHFKHPICE().getMap().isEmpty()) {
-        hash = (37 * hash) + NKAHFKHPICE_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetNKAHFKHPICE().hashCode();
-      }
-      if (!internalGetJOIMIBFDKBA().getMap().isEmpty()) {
-        hash = (37 * hash) + JOIMIBFDKBA_FIELD_NUMBER;
-        hash = (53 * hash) + internalGetJOIMIBFDKBA().hashCode();
-      }
+      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
+      hash = (53 * hash) + getDayIndex();
+      hash = (37 * hash) + TODAY_SEED_REWARD_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getTodaySeedRewardId();
       hash = (37 * hash) + IS_TODAY_HAS_AWARDED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsTodayHasAwarded());
       hash = (37 * hash) + IS_CONTENT_CLOSED_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsContentClosed());
-      hash = (37 * hash) + DAY_INDEX_FIELD_NUMBER;
-      hash = (53 * hash) + getDayIndex();
-      hash = (37 * hash) + TODAY_SEED_REWARD_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getTodaySeedRewardId();
+      if (!internalGetCGGDMLLEGDP().getMap().isEmpty()) {
+        hash = (37 * hash) + CGGDMLLEGDP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetCGGDMLLEGDP().hashCode();
+      }
+      if (!internalGetMBEFCNHEHKP().getMap().isEmpty()) {
+        hash = (37 * hash) + MBEFCNHEHKP_FIELD_NUMBER;
+        hash = (53 * hash) + internalGetMBEFCNHEHKP().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -628,10 +628,10 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
-            return internalGetNKAHFKHPICE();
-          case 20001:
-            return internalGetJOIMIBFDKBA();
+          case 5:
+            return internalGetCGGDMLLEGDP();
+          case 6:
+            return internalGetMBEFCNHEHKP();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -641,10 +641,10 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 20000:
-            return internalGetMutableNKAHFKHPICE();
-          case 20001:
-            return internalGetMutableJOIMIBFDKBA();
+          case 5:
+            return internalGetMutableCGGDMLLEGDP();
+          case 6:
+            return internalGetMutableMBEFCNHEHKP();
           default:
             throw new RuntimeException(
                 "Invalid map field number: " + number);
@@ -672,12 +672,12 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        internalGetMutableNKAHFKHPICE().clear();
-        internalGetMutableJOIMIBFDKBA().clear();
-        isTodayHasAwarded_ = false;
-        isContentClosed_ = false;
         dayIndex_ = 0;
         todaySeedRewardId_ = 0;
+        isTodayHasAwarded_ = false;
+        isContentClosed_ = false;
+        internalGetMutableCGGDMLLEGDP().clear();
+        internalGetMutableMBEFCNHEHKP().clear();
         return this;
       }
 
@@ -712,12 +712,10 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       private void buildPartial0(emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.PlantFlowerActivityDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.nKAHFKHPICE_ = internalGetNKAHFKHPICE();
-          result.nKAHFKHPICE_.makeImmutable();
+          result.dayIndex_ = dayIndex_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.jOIMIBFDKBA_ = internalGetJOIMIBFDKBA();
-          result.jOIMIBFDKBA_.makeImmutable();
+          result.todaySeedRewardId_ = todaySeedRewardId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.isTodayHasAwarded_ = isTodayHasAwarded_;
@@ -726,10 +724,12 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
           result.isContentClosed_ = isContentClosed_;
         }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.dayIndex_ = dayIndex_;
+          result.cGGDMLLEGDP_ = internalGetCGGDMLLEGDP();
+          result.cGGDMLLEGDP_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.todaySeedRewardId_ = todaySeedRewardId_;
+          result.mBEFCNHEHKP_ = internalGetMBEFCNHEHKP();
+          result.mBEFCNHEHKP_.makeImmutable();
         }
       }
 
@@ -745,24 +745,24 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
 
       public Builder mergeFrom(emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.PlantFlowerActivityDetailInfo other) {
         if (other == emu.grasscutter.net.proto.PlantFlowerActivityDetailInfoOuterClass.PlantFlowerActivityDetailInfo.getDefaultInstance()) return this;
-        internalGetMutableNKAHFKHPICE().mergeFrom(
-            other.internalGetNKAHFKHPICE());
-        bitField0_ |= 0x00000001;
-        internalGetMutableJOIMIBFDKBA().mergeFrom(
-            other.internalGetJOIMIBFDKBA());
-        bitField0_ |= 0x00000002;
-        if (other.getIsTodayHasAwarded() != false) {
-          setIsTodayHasAwarded(other.getIsTodayHasAwarded());
-        }
-        if (other.getIsContentClosed() != false) {
-          setIsContentClosed(other.getIsContentClosed());
-        }
         if (other.getDayIndex() != 0) {
           setDayIndex(other.getDayIndex());
         }
         if (other.getTodaySeedRewardId() != 0) {
           setTodaySeedRewardId(other.getTodaySeedRewardId());
         }
+        if (other.getIsTodayHasAwarded() != false) {
+          setIsTodayHasAwarded(other.getIsTodayHasAwarded());
+        }
+        if (other.getIsContentClosed() != false) {
+          setIsContentClosed(other.getIsContentClosed());
+        }
+        internalGetMutableCGGDMLLEGDP().mergeFrom(
+            other.internalGetCGGDMLLEGDP());
+        bitField0_ |= 0x00000010;
+        internalGetMutableMBEFCNHEHKP().mergeFrom(
+            other.internalGetMBEFCNHEHKP());
+        bitField0_ |= 0x00000020;
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
         return this;
@@ -789,12 +789,12 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
                 break;
               case 8: {
                 dayIndex_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
                 todaySeedRewardId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
@@ -807,24 +807,24 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
                 bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 160002: {
+              case 42: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                nKAHFKHPICE__ = input.readMessage(
-                    NKAHFKHPICEDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableNKAHFKHPICE().getMutableMap().put(
-                    nKAHFKHPICE__.getKey(), nKAHFKHPICE__.getValue());
-                bitField0_ |= 0x00000001;
+                cGGDMLLEGDP__ = input.readMessage(
+                    CGGDMLLEGDPDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableCGGDMLLEGDP().getMutableMap().put(
+                    cGGDMLLEGDP__.getKey(), cGGDMLLEGDP__.getValue());
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 160002
-              case 160010: {
+              } // case 42
+              case 50: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
-                jOIMIBFDKBA__ = input.readMessage(
-                    JOIMIBFDKBADefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
-                internalGetMutableJOIMIBFDKBA().getMutableMap().put(
-                    jOIMIBFDKBA__.getKey(), jOIMIBFDKBA__.getValue());
-                bitField0_ |= 0x00000002;
+                mBEFCNHEHKP__ = input.readMessage(
+                    MBEFCNHEHKPDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
+                internalGetMutableMBEFCNHEHKP().getMutableMap().put(
+                    mBEFCNHEHKP__.getKey(), mBEFCNHEHKP__.getValue());
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 160010
+              } // case 50
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -842,253 +842,67 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       }
       private int bitField0_;
 
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> nKAHFKHPICE_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetNKAHFKHPICE() {
-        if (nKAHFKHPICE_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              NKAHFKHPICEDefaultEntryHolder.defaultEntry);
-        }
-        return nKAHFKHPICE_;
+      private int dayIndex_ ;
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @return The dayIndex.
+       */
+      @java.lang.Override
+      public int getDayIndex() {
+        return dayIndex_;
       }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableNKAHFKHPICE() {
-        if (nKAHFKHPICE_ == null) {
-          nKAHFKHPICE_ = com.google.protobuf.MapField.newMapField(
-              NKAHFKHPICEDefaultEntryHolder.defaultEntry);
-        }
-        if (!nKAHFKHPICE_.isMutable()) {
-          nKAHFKHPICE_ = nKAHFKHPICE_.copy();
-        }
+      /**
+       * <code>uint32 day_index = 1;</code>
+       * @param value The dayIndex to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDayIndex(int value) {
+
+        dayIndex_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
-        return nKAHFKHPICE_;
-      }
-      public int getNKAHFKHPICECount() {
-        return internalGetNKAHFKHPICE().getMap().size();
+        return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
+       * <code>uint32 day_index = 1;</code>
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      public boolean containsNKAHFKHPICE(
-          int key) {
-
-        return internalGetNKAHFKHPICE().getMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getNKAHFKHPICEMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getNKAHFKHPICE() {
-        return getNKAHFKHPICEMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getNKAHFKHPICEMap() {
-        return internalGetNKAHFKHPICE().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-       */
-      @java.lang.Override
-      public int getNKAHFKHPICEOrDefault(
-          int key,
-          int defaultValue) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetNKAHFKHPICE().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-       */
-      @java.lang.Override
-      public int getNKAHFKHPICEOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetNKAHFKHPICE().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearNKAHFKHPICE() {
+      public Builder clearDayIndex() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        internalGetMutableNKAHFKHPICE().getMutableMap()
-            .clear();
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-       */
-      public Builder removeNKAHFKHPICE(
-          int key) {
-
-        internalGetMutableNKAHFKHPICE().getMutableMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableNKAHFKHPICE() {
-        bitField0_ |= 0x00000001;
-        return internalGetMutableNKAHFKHPICE().getMutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-       */
-      public Builder putNKAHFKHPICE(
-          int key,
-          int value) {
-
-
-        internalGetMutableNKAHFKHPICE().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000001;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; NKAHFKHPICE = 20000;</code>
-       */
-      public Builder putAllNKAHFKHPICE(
-          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableNKAHFKHPICE().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000001;
+        dayIndex_ = 0;
+        onChanged();
         return this;
       }
 
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> jOIMIBFDKBA_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetJOIMIBFDKBA() {
-        if (jOIMIBFDKBA_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              JOIMIBFDKBADefaultEntryHolder.defaultEntry);
-        }
-        return jOIMIBFDKBA_;
+      private int todaySeedRewardId_ ;
+      /**
+       * <code>uint32 today_seed_reward_id = 2;</code>
+       * @return The todaySeedRewardId.
+       */
+      @java.lang.Override
+      public int getTodaySeedRewardId() {
+        return todaySeedRewardId_;
       }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutableJOIMIBFDKBA() {
-        if (jOIMIBFDKBA_ == null) {
-          jOIMIBFDKBA_ = com.google.protobuf.MapField.newMapField(
-              JOIMIBFDKBADefaultEntryHolder.defaultEntry);
-        }
-        if (!jOIMIBFDKBA_.isMutable()) {
-          jOIMIBFDKBA_ = jOIMIBFDKBA_.copy();
-        }
+      /**
+       * <code>uint32 today_seed_reward_id = 2;</code>
+       * @param value The todaySeedRewardId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTodaySeedRewardId(int value) {
+
+        todaySeedRewardId_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
-        return jOIMIBFDKBA_;
-      }
-      public int getJOIMIBFDKBACount() {
-        return internalGetJOIMIBFDKBA().getMap().size();
+        return this;
       }
       /**
-       * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
+       * <code>uint32 today_seed_reward_id = 2;</code>
+       * @return This builder for chaining.
        */
-      @java.lang.Override
-      public boolean containsJOIMIBFDKBA(
-          int key) {
-
-        return internalGetJOIMIBFDKBA().getMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getJOIMIBFDKBAMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getJOIMIBFDKBA() {
-        return getJOIMIBFDKBAMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getJOIMIBFDKBAMap() {
-        return internalGetJOIMIBFDKBA().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-       */
-      @java.lang.Override
-      public int getJOIMIBFDKBAOrDefault(
-          int key,
-          int defaultValue) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetJOIMIBFDKBA().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-       */
-      @java.lang.Override
-      public int getJOIMIBFDKBAOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetJOIMIBFDKBA().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearJOIMIBFDKBA() {
+      public Builder clearTodaySeedRewardId() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        internalGetMutableJOIMIBFDKBA().getMutableMap()
-            .clear();
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-       */
-      public Builder removeJOIMIBFDKBA(
-          int key) {
-
-        internalGetMutableJOIMIBFDKBA().getMutableMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutableJOIMIBFDKBA() {
-        bitField0_ |= 0x00000002;
-        return internalGetMutableJOIMIBFDKBA().getMutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-       */
-      public Builder putJOIMIBFDKBA(
-          int key,
-          int value) {
-
-
-        internalGetMutableJOIMIBFDKBA().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000002;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; JOIMIBFDKBA = 20001;</code>
-       */
-      public Builder putAllJOIMIBFDKBA(
-          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutableJOIMIBFDKBA().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000002;
+        todaySeedRewardId_ = 0;
+        onChanged();
         return this;
       }
 
@@ -1156,67 +970,253 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
         return this;
       }
 
-      private int dayIndex_ ;
-      /**
-       * <code>uint32 day_index = 1;</code>
-       * @return The dayIndex.
-       */
-      @java.lang.Override
-      public int getDayIndex() {
-        return dayIndex_;
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> cGGDMLLEGDP_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetCGGDMLLEGDP() {
+        if (cGGDMLLEGDP_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              CGGDMLLEGDPDefaultEntryHolder.defaultEntry);
+        }
+        return cGGDMLLEGDP_;
       }
-      /**
-       * <code>uint32 day_index = 1;</code>
-       * @param value The dayIndex to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDayIndex(int value) {
-
-        dayIndex_ = value;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableCGGDMLLEGDP() {
+        if (cGGDMLLEGDP_ == null) {
+          cGGDMLLEGDP_ = com.google.protobuf.MapField.newMapField(
+              CGGDMLLEGDPDefaultEntryHolder.defaultEntry);
+        }
+        if (!cGGDMLLEGDP_.isMutable()) {
+          cGGDMLLEGDP_ = cGGDMLLEGDP_.copy();
+        }
         bitField0_ |= 0x00000010;
         onChanged();
-        return this;
+        return cGGDMLLEGDP_;
+      }
+      public int getCGGDMLLEGDPCount() {
+        return internalGetCGGDMLLEGDP().getMap().size();
       }
       /**
-       * <code>uint32 day_index = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDayIndex() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        dayIndex_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int todaySeedRewardId_ ;
-      /**
-       * <code>uint32 today_seed_reward_id = 2;</code>
-       * @return The todaySeedRewardId.
+       * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
        */
       @java.lang.Override
-      public int getTodaySeedRewardId() {
-        return todaySeedRewardId_;
+      public boolean containsCGGDMLLEGDP(
+          int key) {
+
+        return internalGetCGGDMLLEGDP().getMap().containsKey(key);
       }
       /**
-       * <code>uint32 today_seed_reward_id = 2;</code>
-       * @param value The todaySeedRewardId to set.
-       * @return This builder for chaining.
+       * Use {@link #getCGGDMLLEGDPMap()} instead.
        */
-      public Builder setTodaySeedRewardId(int value) {
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getCGGDMLLEGDP() {
+        return getCGGDMLLEGDPMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getCGGDMLLEGDPMap() {
+        return internalGetCGGDMLLEGDP().getMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+       */
+      @java.lang.Override
+      public int getCGGDMLLEGDPOrDefault(
+          int key,
+          int defaultValue) {
 
-        todaySeedRewardId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetCGGDMLLEGDP().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+       */
+      @java.lang.Override
+      public int getCGGDMLLEGDPOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetCGGDMLLEGDP().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearCGGDMLLEGDP() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        internalGetMutableCGGDMLLEGDP().getMutableMap()
+            .clear();
         return this;
       }
       /**
-       * <code>uint32 today_seed_reward_id = 2;</code>
-       * @return This builder for chaining.
+       * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
        */
-      public Builder clearTodaySeedRewardId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        todaySeedRewardId_ = 0;
+      public Builder removeCGGDMLLEGDP(
+          int key) {
+
+        internalGetMutableCGGDMLLEGDP().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer>
+          getMutableCGGDMLLEGDP() {
+        bitField0_ |= 0x00000010;
+        return internalGetMutableCGGDMLLEGDP().getMutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+       */
+      public Builder putCGGDMLLEGDP(
+          int key,
+          int value) {
+
+
+        internalGetMutableCGGDMLLEGDP().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000010;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; CGGDMLLEGDP = 5;</code>
+       */
+      public Builder putAllCGGDMLLEGDP(
+          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
+        internalGetMutableCGGDMLLEGDP().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000010;
+        return this;
+      }
+
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> mBEFCNHEHKP_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMBEFCNHEHKP() {
+        if (mBEFCNHEHKP_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              MBEFCNHEHKPDefaultEntryHolder.defaultEntry);
+        }
+        return mBEFCNHEHKP_;
+      }
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutableMBEFCNHEHKP() {
+        if (mBEFCNHEHKP_ == null) {
+          mBEFCNHEHKP_ = com.google.protobuf.MapField.newMapField(
+              MBEFCNHEHKPDefaultEntryHolder.defaultEntry);
+        }
+        if (!mBEFCNHEHKP_.isMutable()) {
+          mBEFCNHEHKP_ = mBEFCNHEHKP_.copy();
+        }
+        bitField0_ |= 0x00000020;
         onChanged();
+        return mBEFCNHEHKP_;
+      }
+      public int getMBEFCNHEHKPCount() {
+        return internalGetMBEFCNHEHKP().getMap().size();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+       */
+      @java.lang.Override
+      public boolean containsMBEFCNHEHKP(
+          int key) {
+
+        return internalGetMBEFCNHEHKP().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getMBEFCNHEHKPMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getMBEFCNHEHKP() {
+        return getMBEFCNHEHKPMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getMBEFCNHEHKPMap() {
+        return internalGetMBEFCNHEHKP().getMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+       */
+      @java.lang.Override
+      public int getMBEFCNHEHKPOrDefault(
+          int key,
+          int defaultValue) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetMBEFCNHEHKP().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+       */
+      @java.lang.Override
+      public int getMBEFCNHEHKPOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetMBEFCNHEHKP().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearMBEFCNHEHKP() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        internalGetMutableMBEFCNHEHKP().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+       */
+      public Builder removeMBEFCNHEHKP(
+          int key) {
+
+        internalGetMutableMBEFCNHEHKP().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer>
+          getMutableMBEFCNHEHKP() {
+        bitField0_ |= 0x00000020;
+        return internalGetMutableMBEFCNHEHKP().getMutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+       */
+      public Builder putMBEFCNHEHKP(
+          int key,
+          int value) {
+
+
+        internalGetMutableMBEFCNHEHKP().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000020;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; MBEFCNHEHKP = 6;</code>
+       */
+      public Builder putAllMBEFCNHEHKP(
+          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
+        internalGetMutableMBEFCNHEHKP().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000020;
         return this;
       }
 
@@ -1277,15 +1277,15 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
       internal_static_PlantFlowerActivityDetailInfo_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_PlantFlowerActivityDetailInfo_NKAHFKHPICEEntry_descriptor;
+    internal_static_PlantFlowerActivityDetailInfo_CGGDMLLEGDPEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_PlantFlowerActivityDetailInfo_NKAHFKHPICEEntry_fieldAccessorTable;
+      internal_static_PlantFlowerActivityDetailInfo_CGGDMLLEGDPEntry_fieldAccessorTable;
   private static final com.google.protobuf.Descriptors.Descriptor
-    internal_static_PlantFlowerActivityDetailInfo_JOIMIBFDKBAEntry_descriptor;
+    internal_static_PlantFlowerActivityDetailInfo_MBEFCNHEHKPEntry_descriptor;
   private static final 
     com.google.protobuf.GeneratedMessage.FieldAccessorTable
-      internal_static_PlantFlowerActivityDetailInfo_JOIMIBFDKBAEntry_fieldAccessorTable;
+      internal_static_PlantFlowerActivityDetailInfo_MBEFCNHEHKPEntry_fieldAccessorTable;
 
   public static com.google.protobuf.Descriptors.FileDescriptor
       getDescriptor() {
@@ -1295,18 +1295,18 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n#PlantFlowerActivityDetailInfo.proto\"\201\003" +
-      "\n\035PlantFlowerActivityDetailInfo\022F\n\013NKAHF" +
-      "KHPICE\030\240\234\001 \003(\0132/.PlantFlowerActivityDeta" +
-      "ilInfo.NKAHFKHPICEEntry\022F\n\013JOIMIBFDKBA\030\241" +
-      "\234\001 \003(\0132/.PlantFlowerActivityDetailInfo.J" +
-      "OIMIBFDKBAEntry\022\034\n\024is_today_has_awarded\030" +
-      "\003 \001(\010\022\031\n\021is_content_closed\030\004 \001(\010\022\021\n\tday_" +
-      "index\030\001 \001(\r\022\034\n\024today_seed_reward_id\030\002 \001(" +
-      "\r\0322\n\020NKAHFKHPICEEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005va" +
-      "lue\030\002 \001(\r:\0028\001\0322\n\020JOIMIBFDKBAEntry\022\013\n\003key" +
-      "\030\001 \001(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\n#PlantFlowerActivityDetailInfo.proto\"\375\002" +
+      "\n\035PlantFlowerActivityDetailInfo\022\021\n\tday_i" +
+      "ndex\030\001 \001(\r\022\034\n\024today_seed_reward_id\030\002 \001(\r" +
+      "\022\034\n\024is_today_has_awarded\030\003 \001(\010\022\031\n\021is_con" +
+      "tent_closed\030\004 \001(\010\022D\n\013CGGDMLLEGDP\030\005 \003(\0132/" +
+      ".PlantFlowerActivityDetailInfo.CGGDMLLEG" +
+      "DPEntry\022D\n\013MBEFCNHEHKP\030\006 \003(\0132/.PlantFlow" +
+      "erActivityDetailInfo.MBEFCNHEHKPEntry\0322\n" +
+      "\020CGGDMLLEGDPEntry\022\013\n\003key\030\001 \001(\r\022\r\n\005value\030" +
+      "\002 \001(\r:\0028\001\0322\n\020MBEFCNHEHKPEntry\022\013\n\003key\030\001 \001" +
+      "(\r\022\r\n\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1317,18 +1317,18 @@ public final class PlantFlowerActivityDetailInfoOuterClass extends com.google.pr
     internal_static_PlantFlowerActivityDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_PlantFlowerActivityDetailInfo_descriptor,
-        new java.lang.String[] { "NKAHFKHPICE", "JOIMIBFDKBA", "IsTodayHasAwarded", "IsContentClosed", "DayIndex", "TodaySeedRewardId", });
-    internal_static_PlantFlowerActivityDetailInfo_NKAHFKHPICEEntry_descriptor =
+        new java.lang.String[] { "DayIndex", "TodaySeedRewardId", "IsTodayHasAwarded", "IsContentClosed", "CGGDMLLEGDP", "MBEFCNHEHKP", });
+    internal_static_PlantFlowerActivityDetailInfo_CGGDMLLEGDPEntry_descriptor =
       internal_static_PlantFlowerActivityDetailInfo_descriptor.getNestedType(0);
-    internal_static_PlantFlowerActivityDetailInfo_NKAHFKHPICEEntry_fieldAccessorTable = new
+    internal_static_PlantFlowerActivityDetailInfo_CGGDMLLEGDPEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_PlantFlowerActivityDetailInfo_NKAHFKHPICEEntry_descriptor,
+        internal_static_PlantFlowerActivityDetailInfo_CGGDMLLEGDPEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
-    internal_static_PlantFlowerActivityDetailInfo_JOIMIBFDKBAEntry_descriptor =
+    internal_static_PlantFlowerActivityDetailInfo_MBEFCNHEHKPEntry_descriptor =
       internal_static_PlantFlowerActivityDetailInfo_descriptor.getNestedType(1);
-    internal_static_PlantFlowerActivityDetailInfo_JOIMIBFDKBAEntry_fieldAccessorTable = new
+    internal_static_PlantFlowerActivityDetailInfo_MBEFCNHEHKPEntry_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
-        internal_static_PlantFlowerActivityDetailInfo_JOIMIBFDKBAEntry_descriptor,
+        internal_static_PlantFlowerActivityDetailInfo_MBEFCNHEHKPEntry_descriptor,
         new java.lang.String[] { "Key", "Value", });
     descriptor.resolveAllFeaturesImmutable();
   }

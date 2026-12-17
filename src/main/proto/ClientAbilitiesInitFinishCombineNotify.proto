@@ -4,6 +4,7 @@ option java_package = "emu.grasscutter.net.proto";
 
 import "EntityAbilityInvokeEntry.proto";
 
+// CmdId: 8821
 message ClientAbilitiesInitFinishCombineNotify {
-  repeated EntityAbilityInvokeEntry entity_invoke_list = 4;
+  repeated EntityAbilityInvokeEntry entity_invoke_list = 7;
 }

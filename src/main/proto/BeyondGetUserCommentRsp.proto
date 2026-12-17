@@ -1,0 +1,14 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "COFMPPAGJPB.proto";
+
+message BeyondGetUserCommentRsp {
+  int32 EPGMEJMHMCP = 1;
+  string message = 2;
+  string request_id = 3;
+  COFMPPAGJPB data = 4;
+  bytes JHCIDMDGNJM = 5;
+  string EEKAAODLNNE = 6;
+}

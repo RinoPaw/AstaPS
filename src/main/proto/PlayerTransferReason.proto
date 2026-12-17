@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum PlayerTransferReason {
+  PlayerTransferReason_NONE = 0;
+  PlayerTransferReason_BEYOND_PLAY = 1;
+  PlayerTransferReason_BEYOND_EDIT = 2;
+  PlayerTransferReason_HALL_MAIN = 3;
+  PlayerTransferReason_HALL_EDIT = 4;
+  PlayerTransferReason_BACK_PLAYER_WORLD = 5;
+  PlayerTransferReason_BACK_PLAYER_WORLD_DEFAULT = 6;
+  PlayerTransferReason_JOIN_PLAYER_WORLD = 7;
+  PlayerTransferReason_JOIN_HOME = 8;
+}

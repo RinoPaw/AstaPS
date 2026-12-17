@@ -31,6 +31,50 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>uint32 floor_id = 3;</code>
+     * @return The floorId.
+     */
+    int getFloorId();
+
+    /**
+     * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+     */
+    int getPassedLevelMapCount();
+    /**
+     * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+     */
+    boolean containsPassedLevelMap(
+        int key);
+    /**
+     * Use {@link #getPassedLevelMapMap()} instead.
+     */
+    @java.lang.Deprecated
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getPassedLevelMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+     */
+    java.util.Map<java.lang.Integer, java.lang.Integer>
+    getPassedLevelMapMap();
+    /**
+     * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+     */
+    int getPassedLevelMapOrDefault(
+        int key,
+        int defaultValue);
+    /**
+     * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+     */
+    int getPassedLevelMapOrThrow(
+        int key);
+
+    /**
+     * <code>uint32 floor_star_reward_progress = 12;</code>
+     * @return The floorStarRewardProgress.
+     */
+    int getFloorStarRewardProgress();
+
+    /**
      * <code>repeated .TowerLevelRecord passed_level_record_list = 14;</code>
      */
     java.util.List<emu.grasscutter.net.proto.TowerLevelRecordOuterClass.TowerLevelRecord> 
@@ -53,50 +97,6 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
      */
     emu.grasscutter.net.proto.TowerLevelRecordOuterClass.TowerLevelRecordOrBuilder getPassedLevelRecordListOrBuilder(
         int index);
-
-    /**
-     * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-     */
-    int getPassedLevelMapCount();
-    /**
-     * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-     */
-    boolean containsPassedLevelMap(
-        int key);
-    /**
-     * Use {@link #getPassedLevelMapMap()} instead.
-     */
-    @java.lang.Deprecated
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getPassedLevelMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-     */
-    java.util.Map<java.lang.Integer, java.lang.Integer>
-    getPassedLevelMapMap();
-    /**
-     * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-     */
-    int getPassedLevelMapOrDefault(
-        int key,
-        int defaultValue);
-    /**
-     * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-     */
-    int getPassedLevelMapOrThrow(
-        int key);
-
-    /**
-     * <code>uint32 floor_star_reward_progress = 4;</code>
-     * @return The floorStarRewardProgress.
-     */
-    int getFloorStarRewardProgress();
-
-    /**
-     * <code>uint32 floor_id = 2;</code>
-     * @return The floorId.
-     */
-    int getFloorId();
   }
   /**
    * Protobuf type {@code TowerFloorRecord}
@@ -138,7 +138,7 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
     protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
         int number) {
       switch (number) {
-        case 11:
+        case 4:
           return internalGetPassedLevelMap();
         default:
           throw new RuntimeException(
@@ -151,6 +151,105 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       return emu.grasscutter.net.proto.TowerFloorRecordOuterClass.internal_static_TowerFloorRecord_fieldAccessorTable
           .ensureFieldAccessorsInitialized(
               emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.class, emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.Builder.class);
+    }
+
+    public static final int FLOOR_ID_FIELD_NUMBER = 3;
+    private int floorId_ = 0;
+    /**
+     * <code>uint32 floor_id = 3;</code>
+     * @return The floorId.
+     */
+    @java.lang.Override
+    public int getFloorId() {
+      return floorId_;
+    }
+
+    public static final int PASSED_LEVEL_MAP_FIELD_NUMBER = 4;
+    private static final class PassedLevelMapDefaultEntryHolder {
+      static final com.google.protobuf.MapEntry<
+          java.lang.Integer, java.lang.Integer> defaultEntry =
+              com.google.protobuf.MapEntry
+              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
+                  emu.grasscutter.net.proto.TowerFloorRecordOuterClass.internal_static_TowerFloorRecord_PassedLevelMapEntry_descriptor, 
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0,
+                  com.google.protobuf.WireFormat.FieldType.UINT32,
+                  0);
+    }
+    @SuppressWarnings("serial")
+    private com.google.protobuf.MapField<
+        java.lang.Integer, java.lang.Integer> passedLevelMap_;
+    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+    internalGetPassedLevelMap() {
+      if (passedLevelMap_ == null) {
+        return com.google.protobuf.MapField.emptyMapField(
+            PassedLevelMapDefaultEntryHolder.defaultEntry);
+      }
+      return passedLevelMap_;
+    }
+    public int getPassedLevelMapCount() {
+      return internalGetPassedLevelMap().getMap().size();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+     */
+    @java.lang.Override
+    public boolean containsPassedLevelMap(
+        int key) {
+
+      return internalGetPassedLevelMap().getMap().containsKey(key);
+    }
+    /**
+     * Use {@link #getPassedLevelMapMap()} instead.
+     */
+    @java.lang.Override
+    @java.lang.Deprecated
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getPassedLevelMap() {
+      return getPassedLevelMapMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+     */
+    @java.lang.Override
+    public java.util.Map<java.lang.Integer, java.lang.Integer> getPassedLevelMapMap() {
+      return internalGetPassedLevelMap().getMap();
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+     */
+    @java.lang.Override
+    public int getPassedLevelMapOrDefault(
+        int key,
+        int defaultValue) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetPassedLevelMap().getMap();
+      return map.containsKey(key) ? map.get(key) : defaultValue;
+    }
+    /**
+     * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+     */
+    @java.lang.Override
+    public int getPassedLevelMapOrThrow(
+        int key) {
+
+      java.util.Map<java.lang.Integer, java.lang.Integer> map =
+          internalGetPassedLevelMap().getMap();
+      if (!map.containsKey(key)) {
+        throw new java.lang.IllegalArgumentException();
+      }
+      return map.get(key);
+    }
+
+    public static final int FLOOR_STAR_REWARD_PROGRESS_FIELD_NUMBER = 12;
+    private int floorStarRewardProgress_ = 0;
+    /**
+     * <code>uint32 floor_star_reward_progress = 12;</code>
+     * @return The floorStarRewardProgress.
+     */
+    @java.lang.Override
+    public int getFloorStarRewardProgress() {
+      return floorStarRewardProgress_;
     }
 
     public static final int PASSED_LEVEL_RECORD_LIST_FIELD_NUMBER = 14;
@@ -194,105 +293,6 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       return passedLevelRecordList_.get(index);
     }
 
-    public static final int PASSED_LEVEL_MAP_FIELD_NUMBER = 11;
-    private static final class PassedLevelMapDefaultEntryHolder {
-      static final com.google.protobuf.MapEntry<
-          java.lang.Integer, java.lang.Integer> defaultEntry =
-              com.google.protobuf.MapEntry
-              .<java.lang.Integer, java.lang.Integer>newDefaultInstance(
-                  emu.grasscutter.net.proto.TowerFloorRecordOuterClass.internal_static_TowerFloorRecord_PassedLevelMapEntry_descriptor, 
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0,
-                  com.google.protobuf.WireFormat.FieldType.UINT32,
-                  0);
-    }
-    @SuppressWarnings("serial")
-    private com.google.protobuf.MapField<
-        java.lang.Integer, java.lang.Integer> passedLevelMap_;
-    private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-    internalGetPassedLevelMap() {
-      if (passedLevelMap_ == null) {
-        return com.google.protobuf.MapField.emptyMapField(
-            PassedLevelMapDefaultEntryHolder.defaultEntry);
-      }
-      return passedLevelMap_;
-    }
-    public int getPassedLevelMapCount() {
-      return internalGetPassedLevelMap().getMap().size();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-     */
-    @java.lang.Override
-    public boolean containsPassedLevelMap(
-        int key) {
-
-      return internalGetPassedLevelMap().getMap().containsKey(key);
-    }
-    /**
-     * Use {@link #getPassedLevelMapMap()} instead.
-     */
-    @java.lang.Override
-    @java.lang.Deprecated
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getPassedLevelMap() {
-      return getPassedLevelMapMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-     */
-    @java.lang.Override
-    public java.util.Map<java.lang.Integer, java.lang.Integer> getPassedLevelMapMap() {
-      return internalGetPassedLevelMap().getMap();
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-     */
-    @java.lang.Override
-    public int getPassedLevelMapOrDefault(
-        int key,
-        int defaultValue) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetPassedLevelMap().getMap();
-      return map.containsKey(key) ? map.get(key) : defaultValue;
-    }
-    /**
-     * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-     */
-    @java.lang.Override
-    public int getPassedLevelMapOrThrow(
-        int key) {
-
-      java.util.Map<java.lang.Integer, java.lang.Integer> map =
-          internalGetPassedLevelMap().getMap();
-      if (!map.containsKey(key)) {
-        throw new java.lang.IllegalArgumentException();
-      }
-      return map.get(key);
-    }
-
-    public static final int FLOOR_STAR_REWARD_PROGRESS_FIELD_NUMBER = 4;
-    private int floorStarRewardProgress_ = 0;
-    /**
-     * <code>uint32 floor_star_reward_progress = 4;</code>
-     * @return The floorStarRewardProgress.
-     */
-    @java.lang.Override
-    public int getFloorStarRewardProgress() {
-      return floorStarRewardProgress_;
-    }
-
-    public static final int FLOOR_ID_FIELD_NUMBER = 2;
-    private int floorId_ = 0;
-    /**
-     * <code>uint32 floor_id = 2;</code>
-     * @return The floorId.
-     */
-    @java.lang.Override
-    public int getFloorId() {
-      return floorId_;
-    }
-
     private byte memoizedIsInitialized = -1;
     @java.lang.Override
     public final boolean isInitialized() {
@@ -308,17 +308,17 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (floorId_ != 0) {
-        output.writeUInt32(2, floorId_);
-      }
-      if (floorStarRewardProgress_ != 0) {
-        output.writeUInt32(4, floorStarRewardProgress_);
+        output.writeUInt32(3, floorId_);
       }
       com.google.protobuf.GeneratedMessage
         .serializeIntegerMapTo(
           output,
           internalGetPassedLevelMap(),
           PassedLevelMapDefaultEntryHolder.defaultEntry,
-          11);
+          4);
+      if (floorStarRewardProgress_ != 0) {
+        output.writeUInt32(12, floorStarRewardProgress_);
+      }
       for (int i = 0; i < passedLevelRecordList_.size(); i++) {
         output.writeMessage(14, passedLevelRecordList_.get(i));
       }
@@ -328,11 +328,7 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       int size = 0;
       if (floorId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, floorId_);
-      }
-      if (floorStarRewardProgress_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, floorStarRewardProgress_);
+          .computeUInt32Size(3, floorId_);
       }
       for (java.util.Map.Entry<java.lang.Integer, java.lang.Integer> entry
            : internalGetPassedLevelMap().getMap().entrySet()) {
@@ -342,7 +338,11 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
             .setValue(entry.getValue())
             .buildPartial();
         size += com.google.protobuf.CodedOutputStream
-            .computeMessageSize(11, passedLevelMap__);
+            .computeMessageSize(4, passedLevelMap__);
+      }
+      if (floorStarRewardProgress_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, floorStarRewardProgress_);
       }
 
           {
@@ -377,14 +377,14 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       }
       emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord other = (emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord) obj;
 
-      if (!getPassedLevelRecordListList()
-          .equals(other.getPassedLevelRecordListList())) return false;
+      if (getFloorId()
+          != other.getFloorId()) return false;
       if (!internalGetPassedLevelMap().equals(
           other.internalGetPassedLevelMap())) return false;
       if (getFloorStarRewardProgress()
           != other.getFloorStarRewardProgress()) return false;
-      if (getFloorId()
-          != other.getFloorId()) return false;
+      if (!getPassedLevelRecordListList()
+          .equals(other.getPassedLevelRecordListList())) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -396,18 +396,18 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getPassedLevelRecordListCount() > 0) {
-        hash = (37 * hash) + PASSED_LEVEL_RECORD_LIST_FIELD_NUMBER;
-        hash = (53 * hash) + getPassedLevelRecordListList().hashCode();
-      }
+      hash = (37 * hash) + FLOOR_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getFloorId();
       if (!internalGetPassedLevelMap().getMap().isEmpty()) {
         hash = (37 * hash) + PASSED_LEVEL_MAP_FIELD_NUMBER;
         hash = (53 * hash) + internalGetPassedLevelMap().hashCode();
       }
       hash = (37 * hash) + FLOOR_STAR_REWARD_PROGRESS_FIELD_NUMBER;
       hash = (53 * hash) + getFloorStarRewardProgress();
-      hash = (37 * hash) + FLOOR_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getFloorId();
+      if (getPassedLevelRecordListCount() > 0) {
+        hash = (37 * hash) + PASSED_LEVEL_RECORD_LIST_FIELD_NUMBER;
+        hash = (53 * hash) + getPassedLevelRecordListList().hashCode();
+      }
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -521,7 +521,7 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 4:
             return internalGetPassedLevelMap();
           default:
             throw new RuntimeException(
@@ -532,7 +532,7 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       protected com.google.protobuf.MapFieldReflectionAccessor internalGetMutableMapFieldReflection(
           int number) {
         switch (number) {
-          case 11:
+          case 4:
             return internalGetMutablePassedLevelMap();
           default:
             throw new RuntimeException(
@@ -561,16 +561,16 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        floorId_ = 0;
+        internalGetMutablePassedLevelMap().clear();
+        floorStarRewardProgress_ = 0;
         if (passedLevelRecordListBuilder_ == null) {
           passedLevelRecordList_ = java.util.Collections.emptyList();
         } else {
           passedLevelRecordList_ = null;
           passedLevelRecordListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        internalGetMutablePassedLevelMap().clear();
-        floorStarRewardProgress_ = 0;
-        floorId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000008);
         return this;
       }
 
@@ -605,9 +605,9 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord result) {
         if (passedLevelRecordListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000008) != 0)) {
             passedLevelRecordList_ = java.util.Collections.unmodifiableList(passedLevelRecordList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000008);
           }
           result.passedLevelRecordList_ = passedLevelRecordList_;
         } else {
@@ -617,15 +617,15 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
 
       private void buildPartial0(emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord result) {
         int from_bitField0_ = bitField0_;
+        if (((from_bitField0_ & 0x00000001) != 0)) {
+          result.floorId_ = floorId_;
+        }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.passedLevelMap_ = internalGetPassedLevelMap();
           result.passedLevelMap_.makeImmutable();
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.floorStarRewardProgress_ = floorStarRewardProgress_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.floorId_ = floorId_;
         }
       }
 
@@ -641,11 +641,20 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord other) {
         if (other == emu.grasscutter.net.proto.TowerFloorRecordOuterClass.TowerFloorRecord.getDefaultInstance()) return this;
+        if (other.getFloorId() != 0) {
+          setFloorId(other.getFloorId());
+        }
+        internalGetMutablePassedLevelMap().mergeFrom(
+            other.internalGetPassedLevelMap());
+        bitField0_ |= 0x00000002;
+        if (other.getFloorStarRewardProgress() != 0) {
+          setFloorStarRewardProgress(other.getFloorStarRewardProgress());
+        }
         if (passedLevelRecordListBuilder_ == null) {
           if (!other.passedLevelRecordList_.isEmpty()) {
             if (passedLevelRecordList_.isEmpty()) {
               passedLevelRecordList_ = other.passedLevelRecordList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000008);
             } else {
               ensurePassedLevelRecordListIsMutable();
               passedLevelRecordList_.addAll(other.passedLevelRecordList_);
@@ -658,7 +667,7 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
               passedLevelRecordListBuilder_.dispose();
               passedLevelRecordListBuilder_ = null;
               passedLevelRecordList_ = other.passedLevelRecordList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000008);
               passedLevelRecordListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetPassedLevelRecordListFieldBuilder() : null;
@@ -666,15 +675,6 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
               passedLevelRecordListBuilder_.addAllMessages(other.passedLevelRecordList_);
             }
           }
-        }
-        internalGetMutablePassedLevelMap().mergeFrom(
-            other.internalGetPassedLevelMap());
-        bitField0_ |= 0x00000002;
-        if (other.getFloorStarRewardProgress() != 0) {
-          setFloorStarRewardProgress(other.getFloorStarRewardProgress());
-        }
-        if (other.getFloorId() != 0) {
-          setFloorId(other.getFloorId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -700,17 +700,12 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 24: {
                 floorId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000001;
                 break;
-              } // case 16
-              case 32: {
-                floorStarRewardProgress_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 90: {
+              } // case 24
+              case 34: {
                 com.google.protobuf.MapEntry<java.lang.Integer, java.lang.Integer>
                 passedLevelMap__ = input.readMessage(
                     PassedLevelMapDefaultEntryHolder.defaultEntry.getParserForType(), extensionRegistry);
@@ -718,7 +713,12 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
                     passedLevelMap__.getKey(), passedLevelMap__.getValue());
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 90
+              } // case 34
+              case 96: {
+                floorStarRewardProgress_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 96
               case 114: {
                 emu.grasscutter.net.proto.TowerLevelRecordOuterClass.TowerLevelRecord m =
                     input.readMessage(
@@ -749,12 +749,201 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       }
       private int bitField0_;
 
+      private int floorId_ ;
+      /**
+       * <code>uint32 floor_id = 3;</code>
+       * @return The floorId.
+       */
+      @java.lang.Override
+      public int getFloorId() {
+        return floorId_;
+      }
+      /**
+       * <code>uint32 floor_id = 3;</code>
+       * @param value The floorId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFloorId(int value) {
+
+        floorId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 floor_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFloorId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        floorId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.MapField<
+          java.lang.Integer, java.lang.Integer> passedLevelMap_;
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetPassedLevelMap() {
+        if (passedLevelMap_ == null) {
+          return com.google.protobuf.MapField.emptyMapField(
+              PassedLevelMapDefaultEntryHolder.defaultEntry);
+        }
+        return passedLevelMap_;
+      }
+      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
+          internalGetMutablePassedLevelMap() {
+        if (passedLevelMap_ == null) {
+          passedLevelMap_ = com.google.protobuf.MapField.newMapField(
+              PassedLevelMapDefaultEntryHolder.defaultEntry);
+        }
+        if (!passedLevelMap_.isMutable()) {
+          passedLevelMap_ = passedLevelMap_.copy();
+        }
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return passedLevelMap_;
+      }
+      public int getPassedLevelMapCount() {
+        return internalGetPassedLevelMap().getMap().size();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+       */
+      @java.lang.Override
+      public boolean containsPassedLevelMap(
+          int key) {
+
+        return internalGetPassedLevelMap().getMap().containsKey(key);
+      }
+      /**
+       * Use {@link #getPassedLevelMapMap()} instead.
+       */
+      @java.lang.Override
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getPassedLevelMap() {
+        return getPassedLevelMapMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+       */
+      @java.lang.Override
+      public java.util.Map<java.lang.Integer, java.lang.Integer> getPassedLevelMapMap() {
+        return internalGetPassedLevelMap().getMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+       */
+      @java.lang.Override
+      public int getPassedLevelMapOrDefault(
+          int key,
+          int defaultValue) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetPassedLevelMap().getMap();
+        return map.containsKey(key) ? map.get(key) : defaultValue;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+       */
+      @java.lang.Override
+      public int getPassedLevelMapOrThrow(
+          int key) {
+
+        java.util.Map<java.lang.Integer, java.lang.Integer> map =
+            internalGetPassedLevelMap().getMap();
+        if (!map.containsKey(key)) {
+          throw new java.lang.IllegalArgumentException();
+        }
+        return map.get(key);
+      }
+      public Builder clearPassedLevelMap() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        internalGetMutablePassedLevelMap().getMutableMap()
+            .clear();
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+       */
+      public Builder removePassedLevelMap(
+          int key) {
+
+        internalGetMutablePassedLevelMap().getMutableMap()
+            .remove(key);
+        return this;
+      }
+      /**
+       * Use alternate mutation accessors instead.
+       */
+      @java.lang.Deprecated
+      public java.util.Map<java.lang.Integer, java.lang.Integer>
+          getMutablePassedLevelMap() {
+        bitField0_ |= 0x00000002;
+        return internalGetMutablePassedLevelMap().getMutableMap();
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+       */
+      public Builder putPassedLevelMap(
+          int key,
+          int value) {
+
+
+        internalGetMutablePassedLevelMap().getMutableMap()
+            .put(key, value);
+        bitField0_ |= 0x00000002;
+        return this;
+      }
+      /**
+       * <code>map&lt;uint32, uint32&gt; passed_level_map = 4;</code>
+       */
+      public Builder putAllPassedLevelMap(
+          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
+        internalGetMutablePassedLevelMap().getMutableMap()
+            .putAll(values);
+        bitField0_ |= 0x00000002;
+        return this;
+      }
+
+      private int floorStarRewardProgress_ ;
+      /**
+       * <code>uint32 floor_star_reward_progress = 12;</code>
+       * @return The floorStarRewardProgress.
+       */
+      @java.lang.Override
+      public int getFloorStarRewardProgress() {
+        return floorStarRewardProgress_;
+      }
+      /**
+       * <code>uint32 floor_star_reward_progress = 12;</code>
+       * @param value The floorStarRewardProgress to set.
+       * @return This builder for chaining.
+       */
+      public Builder setFloorStarRewardProgress(int value) {
+
+        floorStarRewardProgress_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 floor_star_reward_progress = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearFloorStarRewardProgress() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        floorStarRewardProgress_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.TowerLevelRecordOuterClass.TowerLevelRecord> passedLevelRecordList_ =
         java.util.Collections.emptyList();
       private void ensurePassedLevelRecordListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000008) != 0)) {
           passedLevelRecordList_ = new java.util.ArrayList<emu.grasscutter.net.proto.TowerLevelRecordOuterClass.TowerLevelRecord>(passedLevelRecordList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000008;
          }
       }
 
@@ -898,7 +1087,7 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
       public Builder clearPassedLevelRecordList() {
         if (passedLevelRecordListBuilder_ == null) {
           passedLevelRecordList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000008);
           onChanged();
         } else {
           passedLevelRecordListBuilder_.clear();
@@ -975,201 +1164,12 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
           passedLevelRecordListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.TowerLevelRecordOuterClass.TowerLevelRecord, emu.grasscutter.net.proto.TowerLevelRecordOuterClass.TowerLevelRecord.Builder, emu.grasscutter.net.proto.TowerLevelRecordOuterClass.TowerLevelRecordOrBuilder>(
                   passedLevelRecordList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000008) != 0),
                   getParentForChildren(),
                   isClean());
           passedLevelRecordList_ = null;
         }
         return passedLevelRecordListBuilder_;
-      }
-
-      private com.google.protobuf.MapField<
-          java.lang.Integer, java.lang.Integer> passedLevelMap_;
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetPassedLevelMap() {
-        if (passedLevelMap_ == null) {
-          return com.google.protobuf.MapField.emptyMapField(
-              PassedLevelMapDefaultEntryHolder.defaultEntry);
-        }
-        return passedLevelMap_;
-      }
-      private com.google.protobuf.MapField<java.lang.Integer, java.lang.Integer>
-          internalGetMutablePassedLevelMap() {
-        if (passedLevelMap_ == null) {
-          passedLevelMap_ = com.google.protobuf.MapField.newMapField(
-              PassedLevelMapDefaultEntryHolder.defaultEntry);
-        }
-        if (!passedLevelMap_.isMutable()) {
-          passedLevelMap_ = passedLevelMap_.copy();
-        }
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return passedLevelMap_;
-      }
-      public int getPassedLevelMapCount() {
-        return internalGetPassedLevelMap().getMap().size();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-       */
-      @java.lang.Override
-      public boolean containsPassedLevelMap(
-          int key) {
-
-        return internalGetPassedLevelMap().getMap().containsKey(key);
-      }
-      /**
-       * Use {@link #getPassedLevelMapMap()} instead.
-       */
-      @java.lang.Override
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getPassedLevelMap() {
-        return getPassedLevelMapMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-       */
-      @java.lang.Override
-      public java.util.Map<java.lang.Integer, java.lang.Integer> getPassedLevelMapMap() {
-        return internalGetPassedLevelMap().getMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-       */
-      @java.lang.Override
-      public int getPassedLevelMapOrDefault(
-          int key,
-          int defaultValue) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetPassedLevelMap().getMap();
-        return map.containsKey(key) ? map.get(key) : defaultValue;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-       */
-      @java.lang.Override
-      public int getPassedLevelMapOrThrow(
-          int key) {
-
-        java.util.Map<java.lang.Integer, java.lang.Integer> map =
-            internalGetPassedLevelMap().getMap();
-        if (!map.containsKey(key)) {
-          throw new java.lang.IllegalArgumentException();
-        }
-        return map.get(key);
-      }
-      public Builder clearPassedLevelMap() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        internalGetMutablePassedLevelMap().getMutableMap()
-            .clear();
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-       */
-      public Builder removePassedLevelMap(
-          int key) {
-
-        internalGetMutablePassedLevelMap().getMutableMap()
-            .remove(key);
-        return this;
-      }
-      /**
-       * Use alternate mutation accessors instead.
-       */
-      @java.lang.Deprecated
-      public java.util.Map<java.lang.Integer, java.lang.Integer>
-          getMutablePassedLevelMap() {
-        bitField0_ |= 0x00000002;
-        return internalGetMutablePassedLevelMap().getMutableMap();
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-       */
-      public Builder putPassedLevelMap(
-          int key,
-          int value) {
-
-
-        internalGetMutablePassedLevelMap().getMutableMap()
-            .put(key, value);
-        bitField0_ |= 0x00000002;
-        return this;
-      }
-      /**
-       * <code>map&lt;uint32, uint32&gt; passed_level_map = 11;</code>
-       */
-      public Builder putAllPassedLevelMap(
-          java.util.Map<java.lang.Integer, java.lang.Integer> values) {
-        internalGetMutablePassedLevelMap().getMutableMap()
-            .putAll(values);
-        bitField0_ |= 0x00000002;
-        return this;
-      }
-
-      private int floorStarRewardProgress_ ;
-      /**
-       * <code>uint32 floor_star_reward_progress = 4;</code>
-       * @return The floorStarRewardProgress.
-       */
-      @java.lang.Override
-      public int getFloorStarRewardProgress() {
-        return floorStarRewardProgress_;
-      }
-      /**
-       * <code>uint32 floor_star_reward_progress = 4;</code>
-       * @param value The floorStarRewardProgress to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFloorStarRewardProgress(int value) {
-
-        floorStarRewardProgress_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 floor_star_reward_progress = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFloorStarRewardProgress() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        floorStarRewardProgress_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int floorId_ ;
-      /**
-       * <code>uint32 floor_id = 2;</code>
-       * @return The floorId.
-       */
-      @java.lang.Override
-      public int getFloorId() {
-        return floorId_;
-      }
-      /**
-       * <code>uint32 floor_id = 2;</code>
-       * @param value The floorId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFloorId(int value) {
-
-        floorId_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 floor_id = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFloorId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        floorId_ = 0;
-        onChanged();
-        return this;
       }
 
       // @@protoc_insertion_point(builder_scope:TowerFloorRecord)
@@ -1243,12 +1243,12 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
   static {
     java.lang.String[] descriptorData = {
       "\n\026TowerFloorRecord.proto\032\026TowerLevelReco" +
-      "rd.proto\"\365\001\n\020TowerFloorRecord\0223\n\030passed_" +
-      "level_record_list\030\016 \003(\0132\021.TowerLevelReco" +
-      "rd\022?\n\020passed_level_map\030\013 \003(\0132%.TowerFloo" +
-      "rRecord.PassedLevelMapEntry\022\"\n\032floor_sta" +
-      "r_reward_progress\030\004 \001(\r\022\020\n\010floor_id\030\002 \001(" +
-      "\r\0325\n\023PassedLevelMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n" +
+      "rd.proto\"\365\001\n\020TowerFloorRecord\022\020\n\010floor_i" +
+      "d\030\003 \001(\r\022?\n\020passed_level_map\030\004 \003(\0132%.Towe" +
+      "rFloorRecord.PassedLevelMapEntry\022\"\n\032floo" +
+      "r_star_reward_progress\030\014 \001(\r\0223\n\030passed_l" +
+      "evel_record_list\030\016 \003(\0132\021.TowerLevelRecor" +
+      "d\0325\n\023PassedLevelMapEntry\022\013\n\003key\030\001 \001(\r\022\r\n" +
       "\005value\030\002 \001(\r:\0028\001B\033\n\031emu.grasscutter.net." +
       "protob\006proto3"
     };
@@ -1262,7 +1262,7 @@ public final class TowerFloorRecordOuterClass extends com.google.protobuf.Genera
     internal_static_TowerFloorRecord_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TowerFloorRecord_descriptor,
-        new java.lang.String[] { "PassedLevelRecordList", "PassedLevelMap", "FloorStarRewardProgress", "FloorId", });
+        new java.lang.String[] { "FloorId", "PassedLevelMap", "FloorStarRewardProgress", "PassedLevelRecordList", });
     internal_static_TowerFloorRecord_PassedLevelMapEntry_descriptor =
       internal_static_TowerFloorRecord_descriptor.getNestedType(0);
     internal_static_TowerFloorRecord_PassedLevelMapEntry_fieldAccessorTable = new

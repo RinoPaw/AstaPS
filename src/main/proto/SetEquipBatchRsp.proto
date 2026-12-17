@@ -1,7 +1,8 @@
 syntax = "proto3";
+
 option java_package = "emu.grasscutter.net.proto";
 
-
+// CmdId: 26735
 message SetEquipBatchRsp {
   int32 retcode = 13;
 }

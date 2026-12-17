@@ -1,0 +1,33 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalConfigReferenceData.proto";
+import "BeyondLocalNameplateBillboardData.proto";
+import "BeyondLocalNameplateIndicatorData.proto";
+import "BeyondLocalVector2Data.proto";
+import "BeyondVector3Config.proto";
+
+message BeyondLocalNameplateData {
+  BeyondLocalConfigReferenceData OLHFIEEJNLH = 17;
+  int32 index = 501;
+  bool is_active = 502;
+  string attach_point = 503;
+  BeyondLocalConfigReferenceData client_frogprint_reference = 504;
+  float visible_radius = 505;
+  BeyondLocalVector2Data indicator_offset = 506;
+  float indicator_max_radius = 507;
+  float indicator_min_radius = 508;
+  int32 priority = 509;
+  bool hide_indicator_on_billboard = 510;
+  repeated BeyondLocalNameplateIndicatorData indicator_list = 511;
+  repeated BeyondLocalNameplateBillboardData DGDJBEAAILL = 512;
+  int32 prefab_id = 513;
+  bool enable_indicator = 514;
+  BeyondVector3Config JEMHDHGPIDL = 515;
+  repeated int32 FFLBFKCEKNC = 516;
+  string nameplate_name = 602;
+  uint32 attach_point_slot_id = 603;
+  BeyondLocalConfigReferenceData config_reference = 604;
+  int32 filter_type = 605;
+}

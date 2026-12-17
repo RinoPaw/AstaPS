@@ -31,28 +31,28 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 score = 1;</code>
-     * @return The score.
+     * <code>bool is_new_record = 8;</code>
+     * @return The isNewRecord.
      */
-    int getScore();
+    boolean getIsNewRecord();
 
     /**
-     * <code>uint32 difficulty_id = 4;</code>
+     * <code>uint32 difficulty_id = 10;</code>
      * @return The difficultyId.
      */
     int getDifficultyId();
 
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 score = 13;</code>
+     * @return The score.
+     */
+    int getScore();
+
+    /**
+     * <code>uint32 level_id = 15;</code>
      * @return The levelId.
      */
     int getLevelId();
-
-    /**
-     * <code>bool is_new_record = 2;</code>
-     * @return The isNewRecord.
-     */
-    boolean getIsNewRecord();
   }
   /**
    * Protobuf type {@code _LoliBattleDungeonSettleInfo}
@@ -96,21 +96,21 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.LoliBattleDungeonSettleInfo._LoliBattleDungeonSettleInfo.class, emu.grasscutter.net.proto.LoliBattleDungeonSettleInfo._LoliBattleDungeonSettleInfo.Builder.class);
     }
 
-    public static final int SCORE_FIELD_NUMBER = 1;
-    private int score_ = 0;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 8;
+    private boolean isNewRecord_ = false;
     /**
-     * <code>uint32 score = 1;</code>
-     * @return The score.
+     * <code>bool is_new_record = 8;</code>
+     * @return The isNewRecord.
      */
     @java.lang.Override
-    public int getScore() {
-      return score_;
+    public boolean getIsNewRecord() {
+      return isNewRecord_;
     }
 
-    public static final int DIFFICULTY_ID_FIELD_NUMBER = 4;
+    public static final int DIFFICULTY_ID_FIELD_NUMBER = 10;
     private int difficultyId_ = 0;
     /**
-     * <code>uint32 difficulty_id = 4;</code>
+     * <code>uint32 difficulty_id = 10;</code>
      * @return The difficultyId.
      */
     @java.lang.Override
@@ -118,26 +118,26 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
       return difficultyId_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 8;
+    public static final int SCORE_FIELD_NUMBER = 13;
+    private int score_ = 0;
+    /**
+     * <code>uint32 score = 13;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public int getScore() {
+      return score_;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 15;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 8;</code>
+     * <code>uint32 level_id = 15;</code>
      * @return The levelId.
      */
     @java.lang.Override
     public int getLevelId() {
       return levelId_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 2;
-    private boolean isNewRecord_ = false;
-    /**
-     * <code>bool is_new_record = 2;</code>
-     * @return The isNewRecord.
-     */
-    @java.lang.Override
-    public boolean getIsNewRecord() {
-      return isNewRecord_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +154,37 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (score_ != 0) {
-        output.writeUInt32(1, score_);
-      }
       if (isNewRecord_ != false) {
-        output.writeBool(2, isNewRecord_);
+        output.writeBool(8, isNewRecord_);
       }
       if (difficultyId_ != 0) {
-        output.writeUInt32(4, difficultyId_);
+        output.writeUInt32(10, difficultyId_);
+      }
+      if (score_ != 0) {
+        output.writeUInt32(13, score_);
       }
       if (levelId_ != 0) {
-        output.writeUInt32(8, levelId_);
+        output.writeUInt32(15, levelId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (score_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, score_);
-      }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, isNewRecord_);
+          .computeBoolSize(8, isNewRecord_);
       }
       if (difficultyId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, difficultyId_);
+          .computeUInt32Size(10, difficultyId_);
+      }
+      if (score_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(13, score_);
       }
       if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, levelId_);
+          .computeUInt32Size(15, levelId_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.LoliBattleDungeonSettleInfo._LoliBattleDungeonSettleInfo other = (emu.grasscutter.net.proto.LoliBattleDungeonSettleInfo._LoliBattleDungeonSettleInfo) obj;
 
-      if (getScore()
-          != other.getScore()) return false;
-      if (getDifficultyId()
-          != other.getDifficultyId()) return false;
-      if (getLevelId()
-          != other.getLevelId()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
+      if (getDifficultyId()
+          != other.getDifficultyId()) return false;
+      if (getScore()
+          != other.getScore()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,15 +229,15 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
-      hash = (37 * hash) + DIFFICULTY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficultyId();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
+      hash = (37 * hash) + DIFFICULTY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficultyId();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -369,10 +369,10 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        score_ = 0;
-        difficultyId_ = 0;
-        levelId_ = 0;
         isNewRecord_ = false;
+        difficultyId_ = 0;
+        score_ = 0;
+        levelId_ = 0;
         return this;
       }
 
@@ -407,16 +407,16 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
       private void buildPartial0(emu.grasscutter.net.proto.LoliBattleDungeonSettleInfo._LoliBattleDungeonSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.score_ = score_;
+          result.isNewRecord_ = isNewRecord_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.difficultyId_ = difficultyId_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.levelId_ = levelId_;
+          result.score_ = score_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+          result.levelId_ = levelId_;
         }
       }
 
@@ -432,17 +432,17 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LoliBattleDungeonSettleInfo._LoliBattleDungeonSettleInfo other) {
         if (other == emu.grasscutter.net.proto.LoliBattleDungeonSettleInfo._LoliBattleDungeonSettleInfo.getDefaultInstance()) return this;
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
+        if (other.getIsNewRecord() != false) {
+          setIsNewRecord(other.getIsNewRecord());
         }
         if (other.getDifficultyId() != 0) {
           setDifficultyId(other.getDifficultyId());
         }
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
+        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
-        }
-        if (other.getIsNewRecord() != false) {
-          setIsNewRecord(other.getIsNewRecord());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -468,26 +468,26 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 8: {
-                score_ = input.readUInt32();
+              case 64: {
+                isNewRecord_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 16: {
-                isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 16
-              case 32: {
+              } // case 64
+              case 80: {
                 difficultyId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 32
-              case 64: {
-                levelId_ = input.readUInt32();
+              } // case 80
+              case 104: {
+                score_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 64
+              } // case 104
+              case 120: {
+                levelId_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 120
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -505,41 +505,41 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private int score_ ;
+      private boolean isNewRecord_ ;
       /**
-       * <code>uint32 score = 1;</code>
-       * @return The score.
+       * <code>bool is_new_record = 8;</code>
+       * @return The isNewRecord.
        */
       @java.lang.Override
-      public int getScore() {
-        return score_;
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
       }
       /**
-       * <code>uint32 score = 1;</code>
-       * @param value The score to set.
+       * <code>bool is_new_record = 8;</code>
+       * @param value The isNewRecord to set.
        * @return This builder for chaining.
        */
-      public Builder setScore(int value) {
+      public Builder setIsNewRecord(boolean value) {
 
-        score_ = value;
+        isNewRecord_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 score = 1;</code>
+       * <code>bool is_new_record = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearScore() {
+      public Builder clearIsNewRecord() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        score_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
 
       private int difficultyId_ ;
       /**
-       * <code>uint32 difficulty_id = 4;</code>
+       * <code>uint32 difficulty_id = 10;</code>
        * @return The difficultyId.
        */
       @java.lang.Override
@@ -547,7 +547,7 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
         return difficultyId_;
       }
       /**
-       * <code>uint32 difficulty_id = 4;</code>
+       * <code>uint32 difficulty_id = 10;</code>
        * @param value The difficultyId to set.
        * @return This builder for chaining.
        */
@@ -559,7 +559,7 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 difficulty_id = 4;</code>
+       * <code>uint32 difficulty_id = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearDifficultyId() {
@@ -569,9 +569,41 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
         return this;
       }
 
+      private int score_ ;
+      /**
+       * <code>uint32 score = 13;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+      /**
+       * <code>uint32 score = 13;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(int value) {
+
+        score_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 score = 13;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearScore() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        score_ = 0;
+        onChanged();
+        return this;
+      }
+
       private int levelId_ ;
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 15;</code>
        * @return The levelId.
        */
       @java.lang.Override
@@ -579,56 +611,24 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
         return levelId_;
       }
       /**
-       * <code>uint32 level_id = 8;</code>
+       * <code>uint32 level_id = 15;</code>
        * @param value The levelId to set.
        * @return This builder for chaining.
        */
       public Builder setLevelId(int value) {
 
         levelId_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 2;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 2;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_new_record = 2;</code>
+       * <code>uint32 level_id = 15;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsNewRecord() {
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        isNewRecord_ = false;
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -699,9 +699,9 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\"_LoliBattleDungeonSettleInfo.proto\"m\n\034" +
-      "_LoliBattleDungeonSettleInfo\022\r\n\005score\030\001 " +
-      "\001(\r\022\025\n\rdifficulty_id\030\004 \001(\r\022\020\n\010level_id\030\010" +
-      " \001(\r\022\025\n\ris_new_record\030\002 \001(\010B\033\n\031emu.grass" +
+      "_LoliBattleDungeonSettleInfo\022\025\n\ris_new_r" +
+      "ecord\030\010 \001(\010\022\025\n\rdifficulty_id\030\n \001(\r\022\r\n\005sc" +
+      "ore\030\r \001(\r\022\020\n\010level_id\030\017 \001(\rB\033\n\031emu.grass" +
       "cutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -713,7 +713,7 @@ public final class LoliBattleDungeonSettleInfo extends com.google.protobuf.Gener
     internal_static__LoliBattleDungeonSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__LoliBattleDungeonSettleInfo_descriptor,
-        new java.lang.String[] { "Score", "DifficultyId", "LevelId", "IsNewRecord", });
+        new java.lang.String[] { "IsNewRecord", "DifficultyId", "Score", "LevelId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

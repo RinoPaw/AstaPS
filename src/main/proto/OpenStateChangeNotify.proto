@@ -2,6 +2,7 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 22281
 message OpenStateChangeNotify {
-  map<uint32, uint32> open_state_map = 7;
+  map<uint32, uint32> open_state_map = 8;
 }

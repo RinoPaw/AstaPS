@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PlatformType.proto";
+
+// CmdId: 23911
+message DungeonPreloadMonsterNotify {
+  repeated PlatformType platform_list = 10;
+  repeated uint32 monster_id_list = 13;
+}

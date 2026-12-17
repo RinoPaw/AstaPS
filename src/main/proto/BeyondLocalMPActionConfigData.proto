@@ -1,0 +1,30 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondLocalMPActionConfigDetailTriggerAttackEventData.proto";
+import "BeyondMPActionType.proto";
+import "_AddRoleStatus.proto";
+import "_BulletFireEffect.proto";
+import "_BulletTriggerBullet.proto";
+import "_DamageByAttackVal.proto";
+import "_Heal.proto";
+import "_KillSelf.proto";
+import "_RemoveRoleStatus.proto";
+
+message BeyondLocalMPActionConfigData {
+  uint32 config_id = 1;
+  BeyondMPActionType action_type = 2;
+  repeated uint32 next_actions = 3;
+  string config_name = 4;
+  oneof detail {
+    BeyondLocalMPActionConfigDetailTriggerAttackEventData trigger_attack_event = 11;
+    _DamageByAttackVal damage_by_attack_val = 12;
+    _KillSelf kill_self = 13;
+    _BulletTriggerBullet bullet_trigger_bullet = 14;
+    _AddRoleStatus add_role_status = 15;
+    _RemoveRoleStatus remove_role_status = 16;
+    _BulletFireEffect bullet_fire_effect = 17;
+    _Heal heal = 18;
+  }
+}

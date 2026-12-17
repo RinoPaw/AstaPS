@@ -31,34 +31,34 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>uint32 collect_num = 2;</code>
+     * @return The collectNum.
      */
-    int getLevelId();
+    int getCollectNum();
 
     /**
-     * <code>uint32 score = 11;</code>
-     * @return The score.
-     */
-    int getScore();
-
-    /**
-     * <code>uint32 remain_time = 12;</code>
-     * @return The remainTime.
-     */
-    int getRemainTime();
-
-    /**
-     * <code>bool is_new_record = 9;</code>
+     * <code>bool is_new_record = 5;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 collect_num = 8;</code>
-     * @return The collectNum.
+     * <code>uint32 level_id = 7;</code>
+     * @return The levelId.
      */
-    int getCollectNum();
+    int getLevelId();
+
+    /**
+     * <code>uint32 remain_time = 10;</code>
+     * @return The remainTime.
+     */
+    int getRemainTime();
+
+    /**
+     * <code>uint32 score = 14;</code>
+     * @return The score.
+     */
+    int getScore();
   }
   /**
    * Protobuf type {@code _VineManRunSettleInfo}
@@ -102,43 +102,21 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.VineManRunSettleInfo._VineManRunSettleInfo.class, emu.grasscutter.net.proto.VineManRunSettleInfo._VineManRunSettleInfo.Builder.class);
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
+    public static final int COLLECT_NUM_FIELD_NUMBER = 2;
+    private int collectNum_ = 0;
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>uint32 collect_num = 2;</code>
+     * @return The collectNum.
      */
     @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
+    public int getCollectNum() {
+      return collectNum_;
     }
 
-    public static final int SCORE_FIELD_NUMBER = 11;
-    private int score_ = 0;
-    /**
-     * <code>uint32 score = 11;</code>
-     * @return The score.
-     */
-    @java.lang.Override
-    public int getScore() {
-      return score_;
-    }
-
-    public static final int REMAIN_TIME_FIELD_NUMBER = 12;
-    private int remainTime_ = 0;
-    /**
-     * <code>uint32 remain_time = 12;</code>
-     * @return The remainTime.
-     */
-    @java.lang.Override
-    public int getRemainTime() {
-      return remainTime_;
-    }
-
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 9;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 5;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 9;</code>
+     * <code>bool is_new_record = 5;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
@@ -146,15 +124,37 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
       return isNewRecord_;
     }
 
-    public static final int COLLECT_NUM_FIELD_NUMBER = 8;
-    private int collectNum_ = 0;
+    public static final int LEVEL_ID_FIELD_NUMBER = 7;
+    private int levelId_ = 0;
     /**
-     * <code>uint32 collect_num = 8;</code>
-     * @return The collectNum.
+     * <code>uint32 level_id = 7;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public int getCollectNum() {
-      return collectNum_;
+    public int getLevelId() {
+      return levelId_;
+    }
+
+    public static final int REMAIN_TIME_FIELD_NUMBER = 10;
+    private int remainTime_ = 0;
+    /**
+     * <code>uint32 remain_time = 10;</code>
+     * @return The remainTime.
+     */
+    @java.lang.Override
+    public int getRemainTime() {
+      return remainTime_;
+    }
+
+    public static final int SCORE_FIELD_NUMBER = 14;
+    private int score_ = 0;
+    /**
+     * <code>uint32 score = 14;</code>
+     * @return The score.
+     */
+    @java.lang.Override
+    public int getScore() {
+      return score_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -171,44 +171,44 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (levelId_ != 0) {
-        output.writeUInt32(1, levelId_);
-      }
       if (collectNum_ != 0) {
-        output.writeUInt32(8, collectNum_);
+        output.writeUInt32(2, collectNum_);
       }
       if (isNewRecord_ != false) {
-        output.writeBool(9, isNewRecord_);
+        output.writeBool(5, isNewRecord_);
       }
-      if (score_ != 0) {
-        output.writeUInt32(11, score_);
+      if (levelId_ != 0) {
+        output.writeUInt32(7, levelId_);
       }
       if (remainTime_ != 0) {
-        output.writeUInt32(12, remainTime_);
+        output.writeUInt32(10, remainTime_);
+      }
+      if (score_ != 0) {
+        output.writeUInt32(14, score_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, levelId_);
-      }
       if (collectNum_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, collectNum_);
+          .computeUInt32Size(2, collectNum_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(9, isNewRecord_);
+          .computeBoolSize(5, isNewRecord_);
       }
-      if (score_ != 0) {
+      if (levelId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(11, score_);
+          .computeUInt32Size(7, levelId_);
       }
       if (remainTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(12, remainTime_);
+          .computeUInt32Size(10, remainTime_);
+      }
+      if (score_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(14, score_);
       }
       return size;
     }
@@ -234,16 +234,16 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.VineManRunSettleInfo._VineManRunSettleInfo other = (emu.grasscutter.net.proto.VineManRunSettleInfo._VineManRunSettleInfo) obj;
 
-      if (getLevelId()
-          != other.getLevelId()) return false;
-      if (getScore()
-          != other.getScore()) return false;
-      if (getRemainTime()
-          != other.getRemainTime()) return false;
-      if (getIsNewRecord()
-          != other.getIsNewRecord()) return false;
       if (getCollectNum()
           != other.getCollectNum()) return false;
+      if (getIsNewRecord()
+          != other.getIsNewRecord()) return false;
+      if (getLevelId()
+          != other.getLevelId()) return false;
+      if (getRemainTime()
+          != other.getRemainTime()) return false;
+      if (getScore()
+          != other.getScore()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -255,17 +255,17 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + SCORE_FIELD_NUMBER;
-      hash = (53 * hash) + getScore();
-      hash = (37 * hash) + REMAIN_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getRemainTime();
+      hash = (37 * hash) + COLLECT_NUM_FIELD_NUMBER;
+      hash = (53 * hash) + getCollectNum();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + COLLECT_NUM_FIELD_NUMBER;
-      hash = (53 * hash) + getCollectNum();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + REMAIN_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getRemainTime();
+      hash = (37 * hash) + SCORE_FIELD_NUMBER;
+      hash = (53 * hash) + getScore();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -397,11 +397,11 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        levelId_ = 0;
-        score_ = 0;
-        remainTime_ = 0;
-        isNewRecord_ = false;
         collectNum_ = 0;
+        isNewRecord_ = false;
+        levelId_ = 0;
+        remainTime_ = 0;
+        score_ = 0;
         return this;
       }
 
@@ -436,19 +436,19 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.VineManRunSettleInfo._VineManRunSettleInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.levelId_ = levelId_;
+          result.collectNum_ = collectNum_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.score_ = score_;
-        }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.remainTime_ = remainTime_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.levelId_ = levelId_;
+        }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          result.remainTime_ = remainTime_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.collectNum_ = collectNum_;
+          result.score_ = score_;
         }
       }
 
@@ -464,20 +464,20 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.VineManRunSettleInfo._VineManRunSettleInfo other) {
         if (other == emu.grasscutter.net.proto.VineManRunSettleInfo._VineManRunSettleInfo.getDefaultInstance()) return this;
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
-        }
-        if (other.getScore() != 0) {
-          setScore(other.getScore());
-        }
-        if (other.getRemainTime() != 0) {
-          setRemainTime(other.getRemainTime());
+        if (other.getCollectNum() != 0) {
+          setCollectNum(other.getCollectNum());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getCollectNum() != 0) {
-          setCollectNum(other.getCollectNum());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
+        }
+        if (other.getRemainTime() != 0) {
+          setRemainTime(other.getRemainTime());
+        }
+        if (other.getScore() != 0) {
+          setScore(other.getScore());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -503,31 +503,31 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 8: {
-                levelId_ = input.readUInt32();
+              case 16: {
+                collectNum_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 64: {
-                collectNum_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 64
-              case 72: {
+              } // case 16
+              case 40: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 72
-              case 88: {
-                score_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 88
-              case 96: {
-                remainTime_ = input.readUInt32();
+              } // case 40
+              case 56: {
+                levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 96
+              } // case 56
+              case 80: {
+                remainTime_ = input.readUInt32();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 80
+              case 112: {
+                score_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -545,137 +545,9 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int score_ ;
-      /**
-       * <code>uint32 score = 11;</code>
-       * @return The score.
-       */
-      @java.lang.Override
-      public int getScore() {
-        return score_;
-      }
-      /**
-       * <code>uint32 score = 11;</code>
-       * @param value The score to set.
-       * @return This builder for chaining.
-       */
-      public Builder setScore(int value) {
-
-        score_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 score = 11;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        score_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int remainTime_ ;
-      /**
-       * <code>uint32 remain_time = 12;</code>
-       * @return The remainTime.
-       */
-      @java.lang.Override
-      public int getRemainTime() {
-        return remainTime_;
-      }
-      /**
-       * <code>uint32 remain_time = 12;</code>
-       * @param value The remainTime to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRemainTime(int value) {
-
-        remainTime_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 remain_time = 12;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRemainTime() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        remainTime_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 9;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 9;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000008;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
       private int collectNum_ ;
       /**
-       * <code>uint32 collect_num = 8;</code>
+       * <code>uint32 collect_num = 2;</code>
        * @return The collectNum.
        */
       @java.lang.Override
@@ -683,24 +555,152 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
         return collectNum_;
       }
       /**
-       * <code>uint32 collect_num = 8;</code>
+       * <code>uint32 collect_num = 2;</code>
        * @param value The collectNum to set.
        * @return This builder for chaining.
        */
       public Builder setCollectNum(int value) {
 
         collectNum_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 collect_num = 2;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCollectNum() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        collectNum_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 5;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 5;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_new_record = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsNewRecord() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        isNewRecord_ = false;
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 7;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 7;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int remainTime_ ;
+      /**
+       * <code>uint32 remain_time = 10;</code>
+       * @return The remainTime.
+       */
+      @java.lang.Override
+      public int getRemainTime() {
+        return remainTime_;
+      }
+      /**
+       * <code>uint32 remain_time = 10;</code>
+       * @param value The remainTime to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRemainTime(int value) {
+
+        remainTime_ = value;
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 remain_time = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearRemainTime() {
+        bitField0_ = (bitField0_ & ~0x00000008);
+        remainTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int score_ ;
+      /**
+       * <code>uint32 score = 14;</code>
+       * @return The score.
+       */
+      @java.lang.Override
+      public int getScore() {
+        return score_;
+      }
+      /**
+       * <code>uint32 score = 14;</code>
+       * @param value The score to set.
+       * @return This builder for chaining.
+       */
+      public Builder setScore(int value) {
+
+        score_ = value;
         bitField0_ |= 0x00000010;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 collect_num = 8;</code>
+       * <code>uint32 score = 14;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCollectNum() {
+      public Builder clearScore() {
         bitField0_ = (bitField0_ & ~0x00000010);
-        collectNum_ = 0;
+        score_ = 0;
         onChanged();
         return this;
       }
@@ -771,9 +771,9 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
   static {
     java.lang.String[] descriptorData = {
       "\n\033_VineManRunSettleInfo.proto\"y\n\025_VineMa" +
-      "nRunSettleInfo\022\020\n\010level_id\030\001 \001(\r\022\r\n\005scor" +
-      "e\030\013 \001(\r\022\023\n\013remain_time\030\014 \001(\r\022\025\n\ris_new_r" +
-      "ecord\030\t \001(\010\022\023\n\013collect_num\030\010 \001(\rB\033\n\031emu." +
+      "nRunSettleInfo\022\023\n\013collect_num\030\002 \001(\r\022\025\n\ri" +
+      "s_new_record\030\005 \001(\010\022\020\n\010level_id\030\007 \001(\r\022\023\n\013" +
+      "remain_time\030\n \001(\r\022\r\n\005score\030\016 \001(\rB\033\n\031emu." +
       "grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -785,7 +785,7 @@ public final class VineManRunSettleInfo extends com.google.protobuf.GeneratedFil
     internal_static__VineManRunSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__VineManRunSettleInfo_descriptor,
-        new java.lang.String[] { "LevelId", "Score", "RemainTime", "IsNewRecord", "CollectNum", });
+        new java.lang.String[] { "CollectNum", "IsNewRecord", "LevelId", "RemainTime", "Score", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

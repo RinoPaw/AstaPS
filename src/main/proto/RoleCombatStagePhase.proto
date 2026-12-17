@@ -1,0 +1,12 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum RoleCombatStagePhase {
+  RoleCombatStagePhase_NONE = 0;
+  RoleCombatStagePhase_READY_SELECT_AVATAR = 1;
+  RoleCombatStagePhase_READY_SELECT_CARD = 2;
+  RoleCombatStagePhase_READY_ENTER_FIGHT = 3;
+  RoleCombatStagePhase_ALL_FINISH = 4;
+  RoleCombatStagePhase_WAIT_ALL_FINISH = 5;
+}

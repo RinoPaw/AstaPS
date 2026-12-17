@@ -31,22 +31,22 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>bool COFJBBPPANA = 20000;</code>
-     * @return The cOFJBBPPANA.
+     * <code>bool is_self_killing = 2;</code>
+     * @return The isSelfKilling.
      */
-    boolean getCOFJBBPPANA();
+    boolean getIsSelfKilling();
 
     /**
-     * <code>bool MBNNMNHEDAB = 20001;</code>
-     * @return The mBNNMNHEDAB.
+     * <code>bool has_path_to_target = 12;</code>
+     * @return The hasPathToTarget.
      */
-    boolean getMBNNMNHEDAB();
+    boolean getHasPathToTarget();
   }
   /**
    * Protobuf type {@code AiSyncInfo}
@@ -90,10 +90,10 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.class, emu.grasscutter.net.proto.AiSyncInfoOuterClass.AiSyncInfo.Builder.class);
     }
 
-    public static final int ENTITY_ID_FIELD_NUMBER = 5;
+    public static final int ENTITY_ID_FIELD_NUMBER = 1;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 5;</code>
+     * <code>uint32 entity_id = 1;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -101,26 +101,26 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
       return entityId_;
     }
 
-    public static final int COFJBBPPANA_FIELD_NUMBER = 20000;
-    private boolean cOFJBBPPANA_ = false;
+    public static final int IS_SELF_KILLING_FIELD_NUMBER = 2;
+    private boolean isSelfKilling_ = false;
     /**
-     * <code>bool COFJBBPPANA = 20000;</code>
-     * @return The cOFJBBPPANA.
+     * <code>bool is_self_killing = 2;</code>
+     * @return The isSelfKilling.
      */
     @java.lang.Override
-    public boolean getCOFJBBPPANA() {
-      return cOFJBBPPANA_;
+    public boolean getIsSelfKilling() {
+      return isSelfKilling_;
     }
 
-    public static final int MBNNMNHEDAB_FIELD_NUMBER = 20001;
-    private boolean mBNNMNHEDAB_ = false;
+    public static final int HAS_PATH_TO_TARGET_FIELD_NUMBER = 12;
+    private boolean hasPathToTarget_ = false;
     /**
-     * <code>bool MBNNMNHEDAB = 20001;</code>
-     * @return The mBNNMNHEDAB.
+     * <code>bool has_path_to_target = 12;</code>
+     * @return The hasPathToTarget.
      */
     @java.lang.Override
-    public boolean getMBNNMNHEDAB() {
-      return mBNNMNHEDAB_;
+    public boolean getHasPathToTarget() {
+      return hasPathToTarget_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -138,13 +138,13 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (entityId_ != 0) {
-        output.writeUInt32(5, entityId_);
+        output.writeUInt32(1, entityId_);
       }
-      if (cOFJBBPPANA_ != false) {
-        output.writeBool(20000, cOFJBBPPANA_);
+      if (isSelfKilling_ != false) {
+        output.writeBool(2, isSelfKilling_);
       }
-      if (mBNNMNHEDAB_ != false) {
-        output.writeBool(20001, mBNNMNHEDAB_);
+      if (hasPathToTarget_ != false) {
+        output.writeBool(12, hasPathToTarget_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -152,15 +152,15 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
       int size = 0;
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(5, entityId_);
+          .computeUInt32Size(1, entityId_);
       }
-      if (cOFJBBPPANA_ != false) {
+      if (isSelfKilling_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, cOFJBBPPANA_);
+          .computeBoolSize(2, isSelfKilling_);
       }
-      if (mBNNMNHEDAB_ != false) {
+      if (hasPathToTarget_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20001, mBNNMNHEDAB_);
+          .computeBoolSize(12, hasPathToTarget_);
       }
       return size;
     }
@@ -188,10 +188,10 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       if (getEntityId()
           != other.getEntityId()) return false;
-      if (getCOFJBBPPANA()
-          != other.getCOFJBBPPANA()) return false;
-      if (getMBNNMNHEDAB()
-          != other.getMBNNMNHEDAB()) return false;
+      if (getIsSelfKilling()
+          != other.getIsSelfKilling()) return false;
+      if (getHasPathToTarget()
+          != other.getHasPathToTarget()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -205,12 +205,12 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getEntityId();
-      hash = (37 * hash) + COFJBBPPANA_FIELD_NUMBER;
+      hash = (37 * hash) + IS_SELF_KILLING_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getCOFJBBPPANA());
-      hash = (37 * hash) + MBNNMNHEDAB_FIELD_NUMBER;
+          getIsSelfKilling());
+      hash = (37 * hash) + HAS_PATH_TO_TARGET_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getMBNNMNHEDAB());
+          getHasPathToTarget());
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -343,8 +343,8 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
         super.clear();
         bitField0_ = 0;
         entityId_ = 0;
-        cOFJBBPPANA_ = false;
-        mBNNMNHEDAB_ = false;
+        isSelfKilling_ = false;
+        hasPathToTarget_ = false;
         return this;
       }
 
@@ -382,10 +382,10 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
           result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.cOFJBBPPANA_ = cOFJBBPPANA_;
+          result.isSelfKilling_ = isSelfKilling_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.mBNNMNHEDAB_ = mBNNMNHEDAB_;
+          result.hasPathToTarget_ = hasPathToTarget_;
         }
       }
 
@@ -404,11 +404,11 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
         }
-        if (other.getCOFJBBPPANA() != false) {
-          setCOFJBBPPANA(other.getCOFJBBPPANA());
+        if (other.getIsSelfKilling() != false) {
+          setIsSelfKilling(other.getIsSelfKilling());
         }
-        if (other.getMBNNMNHEDAB() != false) {
-          setMBNNMNHEDAB(other.getMBNNMNHEDAB());
+        if (other.getHasPathToTarget() != false) {
+          setHasPathToTarget(other.getHasPathToTarget());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -434,21 +434,21 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
               case 0:
                 done = true;
                 break;
-              case 40: {
+              case 8: {
                 entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 40
-              case 160000: {
-                cOFJBBPPANA_ = input.readBool();
+              } // case 8
+              case 16: {
+                isSelfKilling_ = input.readBool();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 160000
-              case 160008: {
-                mBNNMNHEDAB_ = input.readBool();
+              } // case 16
+              case 96: {
+                hasPathToTarget_ = input.readBool();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 160008
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -468,7 +468,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
 
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -476,7 +476,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
@@ -488,7 +488,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
       /**
-       * <code>uint32 entity_id = 5;</code>
+       * <code>uint32 entity_id = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearEntityId() {
@@ -498,66 +498,66 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
         return this;
       }
 
-      private boolean cOFJBBPPANA_ ;
+      private boolean isSelfKilling_ ;
       /**
-       * <code>bool COFJBBPPANA = 20000;</code>
-       * @return The cOFJBBPPANA.
+       * <code>bool is_self_killing = 2;</code>
+       * @return The isSelfKilling.
        */
       @java.lang.Override
-      public boolean getCOFJBBPPANA() {
-        return cOFJBBPPANA_;
+      public boolean getIsSelfKilling() {
+        return isSelfKilling_;
       }
       /**
-       * <code>bool COFJBBPPANA = 20000;</code>
-       * @param value The cOFJBBPPANA to set.
+       * <code>bool is_self_killing = 2;</code>
+       * @param value The isSelfKilling to set.
        * @return This builder for chaining.
        */
-      public Builder setCOFJBBPPANA(boolean value) {
+      public Builder setIsSelfKilling(boolean value) {
 
-        cOFJBBPPANA_ = value;
+        isSelfKilling_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool COFJBBPPANA = 20000;</code>
+       * <code>bool is_self_killing = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCOFJBBPPANA() {
+      public Builder clearIsSelfKilling() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        cOFJBBPPANA_ = false;
+        isSelfKilling_ = false;
         onChanged();
         return this;
       }
 
-      private boolean mBNNMNHEDAB_ ;
+      private boolean hasPathToTarget_ ;
       /**
-       * <code>bool MBNNMNHEDAB = 20001;</code>
-       * @return The mBNNMNHEDAB.
+       * <code>bool has_path_to_target = 12;</code>
+       * @return The hasPathToTarget.
        */
       @java.lang.Override
-      public boolean getMBNNMNHEDAB() {
-        return mBNNMNHEDAB_;
+      public boolean getHasPathToTarget() {
+        return hasPathToTarget_;
       }
       /**
-       * <code>bool MBNNMNHEDAB = 20001;</code>
-       * @param value The mBNNMNHEDAB to set.
+       * <code>bool has_path_to_target = 12;</code>
+       * @param value The hasPathToTarget to set.
        * @return This builder for chaining.
        */
-      public Builder setMBNNMNHEDAB(boolean value) {
+      public Builder setHasPathToTarget(boolean value) {
 
-        mBNNMNHEDAB_ = value;
+        hasPathToTarget_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>bool MBNNMNHEDAB = 20001;</code>
+       * <code>bool has_path_to_target = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearMBNNMNHEDAB() {
+      public Builder clearHasPathToTarget() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        mBNNMNHEDAB_ = false;
+        hasPathToTarget_ = false;
         onChanged();
         return this;
       }
@@ -627,10 +627,10 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\020AiSyncInfo.proto\"M\n\nAiSyncInfo\022\021\n\tenti" +
-      "ty_id\030\005 \001(\r\022\025\n\013COFJBBPPANA\030\240\234\001 \001(\010\022\025\n\013MB" +
-      "NNMNHEDAB\030\241\234\001 \001(\010B\033\n\031emu.grasscutter.net" +
-      ".protob\006proto3"
+      "\n\020AiSyncInfo.proto\"T\n\nAiSyncInfo\022\021\n\tenti" +
+      "ty_id\030\001 \001(\r\022\027\n\017is_self_killing\030\002 \001(\010\022\032\n\022" +
+      "has_path_to_target\030\014 \001(\010B\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +641,7 @@ public final class AiSyncInfoOuterClass extends com.google.protobuf.GeneratedFil
     internal_static_AiSyncInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AiSyncInfo_descriptor,
-        new java.lang.String[] { "EntityId", "COFJBBPPANA", "MBNNMNHEDAB", });
+        new java.lang.String[] { "EntityId", "IsSelfKilling", "HasPathToTarget", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

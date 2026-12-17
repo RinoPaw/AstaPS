@@ -31,10 +31,10 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 HKBMJEAPLJO = 10;</code>
-     * @return The hKBMJEAPLJO.
+     * <code>uint32 NPFPNAKOLFL = 3;</code>
+     * @return The nPFPNAKOLFL.
      */
-    int getHKBMJEAPLJO();
+    int getNPFPNAKOLFL();
   }
   /**
    * Protobuf type {@code _BubbleDramaDetailInfo}
@@ -78,15 +78,15 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
               emu.grasscutter.net.proto.BubbleDramaDetailInfo._BubbleDramaDetailInfo.class, emu.grasscutter.net.proto.BubbleDramaDetailInfo._BubbleDramaDetailInfo.Builder.class);
     }
 
-    public static final int HKBMJEAPLJO_FIELD_NUMBER = 10;
-    private int hKBMJEAPLJO_ = 0;
+    public static final int NPFPNAKOLFL_FIELD_NUMBER = 3;
+    private int nPFPNAKOLFL_ = 0;
     /**
-     * <code>uint32 HKBMJEAPLJO = 10;</code>
-     * @return The hKBMJEAPLJO.
+     * <code>uint32 NPFPNAKOLFL = 3;</code>
+     * @return The nPFPNAKOLFL.
      */
     @java.lang.Override
-    public int getHKBMJEAPLJO() {
-      return hKBMJEAPLJO_;
+    public int getNPFPNAKOLFL() {
+      return nPFPNAKOLFL_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (hKBMJEAPLJO_ != 0) {
-        output.writeUInt32(10, hKBMJEAPLJO_);
+      if (nPFPNAKOLFL_ != 0) {
+        output.writeUInt32(3, nPFPNAKOLFL_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (hKBMJEAPLJO_ != 0) {
+      if (nPFPNAKOLFL_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, hKBMJEAPLJO_);
+          .computeUInt32Size(3, nPFPNAKOLFL_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
       }
       emu.grasscutter.net.proto.BubbleDramaDetailInfo._BubbleDramaDetailInfo other = (emu.grasscutter.net.proto.BubbleDramaDetailInfo._BubbleDramaDetailInfo) obj;
 
-      if (getHKBMJEAPLJO()
-          != other.getHKBMJEAPLJO()) return false;
+      if (getNPFPNAKOLFL()
+          != other.getNPFPNAKOLFL()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + HKBMJEAPLJO_FIELD_NUMBER;
-      hash = (53 * hash) + getHKBMJEAPLJO();
+      hash = (37 * hash) + NPFPNAKOLFL_FIELD_NUMBER;
+      hash = (53 * hash) + getNPFPNAKOLFL();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        hKBMJEAPLJO_ = 0;
+        nPFPNAKOLFL_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
       private void buildPartial0(emu.grasscutter.net.proto.BubbleDramaDetailInfo._BubbleDramaDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.hKBMJEAPLJO_ = hKBMJEAPLJO_;
+          result.nPFPNAKOLFL_ = nPFPNAKOLFL_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BubbleDramaDetailInfo._BubbleDramaDetailInfo other) {
         if (other == emu.grasscutter.net.proto.BubbleDramaDetailInfo._BubbleDramaDetailInfo.getDefaultInstance()) return this;
-        if (other.getHKBMJEAPLJO() != 0) {
-          setHKBMJEAPLJO(other.getHKBMJEAPLJO());
+        if (other.getNPFPNAKOLFL() != 0) {
+          setNPFPNAKOLFL(other.getNPFPNAKOLFL());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
               case 0:
                 done = true;
                 break;
-              case 80: {
-                hKBMJEAPLJO_ = input.readUInt32();
+              case 24: {
+                nPFPNAKOLFL_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 80
+              } // case 24
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
       }
       private int bitField0_;
 
-      private int hKBMJEAPLJO_ ;
+      private int nPFPNAKOLFL_ ;
       /**
-       * <code>uint32 HKBMJEAPLJO = 10;</code>
-       * @return The hKBMJEAPLJO.
+       * <code>uint32 NPFPNAKOLFL = 3;</code>
+       * @return The nPFPNAKOLFL.
        */
       @java.lang.Override
-      public int getHKBMJEAPLJO() {
-        return hKBMJEAPLJO_;
+      public int getNPFPNAKOLFL() {
+        return nPFPNAKOLFL_;
       }
       /**
-       * <code>uint32 HKBMJEAPLJO = 10;</code>
-       * @param value The hKBMJEAPLJO to set.
+       * <code>uint32 NPFPNAKOLFL = 3;</code>
+       * @param value The nPFPNAKOLFL to set.
        * @return This builder for chaining.
        */
-      public Builder setHKBMJEAPLJO(int value) {
+      public Builder setNPFPNAKOLFL(int value) {
 
-        hKBMJEAPLJO_ = value;
+        nPFPNAKOLFL_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 HKBMJEAPLJO = 10;</code>
+       * <code>uint32 NPFPNAKOLFL = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearHKBMJEAPLJO() {
+      public Builder clearNPFPNAKOLFL() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        hKBMJEAPLJO_ = 0;
+        nPFPNAKOLFL_ = 0;
         onChanged();
         return this;
       }
@@ -482,7 +482,7 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
   static {
     java.lang.String[] descriptorData = {
       "\n\034_BubbleDramaDetailInfo.proto\"-\n\026_Bubbl" +
-      "eDramaDetailInfo\022\023\n\013HKBMJEAPLJO\030\n \001(\rB\033\n" +
+      "eDramaDetailInfo\022\023\n\013NPFPNAKOLFL\030\003 \001(\rB\033\n" +
       "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -494,7 +494,7 @@ public final class BubbleDramaDetailInfo extends com.google.protobuf.GeneratedFi
     internal_static__BubbleDramaDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__BubbleDramaDetailInfo_descriptor,
-        new java.lang.String[] { "HKBMJEAPLJO", });
+        new java.lang.String[] { "NPFPNAKOLFL", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

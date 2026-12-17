@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 21219
+message _ThemeParkSimFireEmployeeReq {
+  repeated uint32 _employee_id_list = 15;
+}

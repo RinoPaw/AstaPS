@@ -31,24 +31,28 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 compound_group_id = 4;</code>
-     * @return The compoundGroupId.
-     */
-    int getCompoundGroupId();
-
-    /**
-     * <code>bool _is_claim_all = 10;</code>
+     * <code>bool _is_claim_all = 2;</code>
      * @return The isClaimAll.
      */
     boolean getIsClaimAll();
 
     /**
-     * <code>uint32 compound_id = 13;</code>
+     * <code>uint32 compound_id = 6;</code>
      * @return The compoundId.
      */
     int getCompoundId();
+
+    /**
+     * <code>uint32 compound_group_id = 12;</code>
+     * @return The compoundGroupId.
+     */
+    int getCompoundGroupId();
   }
   /**
+   * <pre>
+   * CmdId: 4443
+   * </pre>
+   *
    * Protobuf type {@code TakeCompoundOutputReq}
    */
   public static final class TakeCompoundOutputReq extends
@@ -90,21 +94,10 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.TakeCompoundOutputReqOuterClass.TakeCompoundOutputReq.class, emu.grasscutter.net.proto.TakeCompoundOutputReqOuterClass.TakeCompoundOutputReq.Builder.class);
     }
 
-    public static final int COMPOUND_GROUP_ID_FIELD_NUMBER = 4;
-    private int compoundGroupId_ = 0;
-    /**
-     * <code>uint32 compound_group_id = 4;</code>
-     * @return The compoundGroupId.
-     */
-    @java.lang.Override
-    public int getCompoundGroupId() {
-      return compoundGroupId_;
-    }
-
-    public static final int _IS_CLAIM_ALL_FIELD_NUMBER = 10;
+    public static final int _IS_CLAIM_ALL_FIELD_NUMBER = 2;
     private boolean IsClaimAll_ = false;
     /**
-     * <code>bool _is_claim_all = 10;</code>
+     * <code>bool _is_claim_all = 2;</code>
      * @return The isClaimAll.
      */
     @java.lang.Override
@@ -112,15 +105,26 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
       return IsClaimAll_;
     }
 
-    public static final int COMPOUND_ID_FIELD_NUMBER = 13;
+    public static final int COMPOUND_ID_FIELD_NUMBER = 6;
     private int compoundId_ = 0;
     /**
-     * <code>uint32 compound_id = 13;</code>
+     * <code>uint32 compound_id = 6;</code>
      * @return The compoundId.
      */
     @java.lang.Override
     public int getCompoundId() {
       return compoundId_;
+    }
+
+    public static final int COMPOUND_GROUP_ID_FIELD_NUMBER = 12;
+    private int compoundGroupId_ = 0;
+    /**
+     * <code>uint32 compound_group_id = 12;</code>
+     * @return The compoundGroupId.
+     */
+    @java.lang.Override
+    public int getCompoundGroupId() {
+      return compoundGroupId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +141,30 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (compoundGroupId_ != 0) {
-        output.writeUInt32(4, compoundGroupId_);
-      }
       if (IsClaimAll_ != false) {
-        output.writeBool(10, IsClaimAll_);
+        output.writeBool(2, IsClaimAll_);
       }
       if (compoundId_ != 0) {
-        output.writeUInt32(13, compoundId_);
+        output.writeUInt32(6, compoundId_);
+      }
+      if (compoundGroupId_ != 0) {
+        output.writeUInt32(12, compoundGroupId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (compoundGroupId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, compoundGroupId_);
-      }
       if (IsClaimAll_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, IsClaimAll_);
+          .computeBoolSize(2, IsClaimAll_);
       }
       if (compoundId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, compoundId_);
+          .computeUInt32Size(6, compoundId_);
+      }
+      if (compoundGroupId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(12, compoundGroupId_);
       }
       return size;
     }
@@ -186,12 +190,12 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.TakeCompoundOutputReqOuterClass.TakeCompoundOutputReq other = (emu.grasscutter.net.proto.TakeCompoundOutputReqOuterClass.TakeCompoundOutputReq) obj;
 
-      if (getCompoundGroupId()
-          != other.getCompoundGroupId()) return false;
       if (getIsClaimAll()
           != other.getIsClaimAll()) return false;
       if (getCompoundId()
           != other.getCompoundId()) return false;
+      if (getCompoundGroupId()
+          != other.getCompoundGroupId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +207,13 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + COMPOUND_GROUP_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getCompoundGroupId();
       hash = (37 * hash) + _IS_CLAIM_ALL_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsClaimAll());
       hash = (37 * hash) + COMPOUND_ID_FIELD_NUMBER;
       hash = (53 * hash) + getCompoundId();
+      hash = (37 * hash) + COMPOUND_GROUP_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getCompoundGroupId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -308,6 +312,10 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 4443
+     * </pre>
+     *
      * Protobuf type {@code TakeCompoundOutputReq}
      */
     public static final class Builder extends
@@ -341,9 +349,9 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        compoundGroupId_ = 0;
         IsClaimAll_ = false;
         compoundId_ = 0;
+        compoundGroupId_ = 0;
         return this;
       }
 
@@ -378,13 +386,13 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.TakeCompoundOutputReqOuterClass.TakeCompoundOutputReq result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.compoundGroupId_ = compoundGroupId_;
-        }
-        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.IsClaimAll_ = IsClaimAll_;
         }
-        if (((from_bitField0_ & 0x00000004) != 0)) {
+        if (((from_bitField0_ & 0x00000002) != 0)) {
           result.compoundId_ = compoundId_;
+        }
+        if (((from_bitField0_ & 0x00000004) != 0)) {
+          result.compoundGroupId_ = compoundGroupId_;
         }
       }
 
@@ -400,14 +408,14 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.TakeCompoundOutputReqOuterClass.TakeCompoundOutputReq other) {
         if (other == emu.grasscutter.net.proto.TakeCompoundOutputReqOuterClass.TakeCompoundOutputReq.getDefaultInstance()) return this;
-        if (other.getCompoundGroupId() != 0) {
-          setCompoundGroupId(other.getCompoundGroupId());
-        }
         if (other.getIsClaimAll() != false) {
           setIsClaimAll(other.getIsClaimAll());
         }
         if (other.getCompoundId() != 0) {
           setCompoundId(other.getCompoundId());
+        }
+        if (other.getCompoundGroupId() != 0) {
+          setCompoundGroupId(other.getCompoundGroupId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -433,21 +441,21 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 32: {
-                compoundGroupId_ = input.readUInt32();
+              case 16: {
+                IsClaimAll_ = input.readBool();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 32
-              case 80: {
-                IsClaimAll_ = input.readBool();
+              } // case 16
+              case 48: {
+                compoundId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
-              case 104: {
-                compoundId_ = input.readUInt32();
+              } // case 48
+              case 96: {
+                compoundGroupId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 104
+              } // case 96
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -465,41 +473,9 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private int compoundGroupId_ ;
-      /**
-       * <code>uint32 compound_group_id = 4;</code>
-       * @return The compoundGroupId.
-       */
-      @java.lang.Override
-      public int getCompoundGroupId() {
-        return compoundGroupId_;
-      }
-      /**
-       * <code>uint32 compound_group_id = 4;</code>
-       * @param value The compoundGroupId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setCompoundGroupId(int value) {
-
-        compoundGroupId_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 compound_group_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearCompoundGroupId() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        compoundGroupId_ = 0;
-        onChanged();
-        return this;
-      }
-
       private boolean IsClaimAll_ ;
       /**
-       * <code>bool _is_claim_all = 10;</code>
+       * <code>bool _is_claim_all = 2;</code>
        * @return The isClaimAll.
        */
       @java.lang.Override
@@ -507,23 +483,23 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
         return IsClaimAll_;
       }
       /**
-       * <code>bool _is_claim_all = 10;</code>
+       * <code>bool _is_claim_all = 2;</code>
        * @param value The isClaimAll to set.
        * @return This builder for chaining.
        */
       public Builder setIsClaimAll(boolean value) {
 
         IsClaimAll_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool _is_claim_all = 10;</code>
+       * <code>bool _is_claim_all = 2;</code>
        * @return This builder for chaining.
        */
       public Builder clearIsClaimAll() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         IsClaimAll_ = false;
         onChanged();
         return this;
@@ -531,7 +507,7 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
 
       private int compoundId_ ;
       /**
-       * <code>uint32 compound_id = 13;</code>
+       * <code>uint32 compound_id = 6;</code>
        * @return The compoundId.
        */
       @java.lang.Override
@@ -539,24 +515,56 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
         return compoundId_;
       }
       /**
-       * <code>uint32 compound_id = 13;</code>
+       * <code>uint32 compound_id = 6;</code>
        * @param value The compoundId to set.
        * @return This builder for chaining.
        */
       public Builder setCompoundId(int value) {
 
         compoundId_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 compound_id = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCompoundId() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        compoundId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int compoundGroupId_ ;
+      /**
+       * <code>uint32 compound_group_id = 12;</code>
+       * @return The compoundGroupId.
+       */
+      @java.lang.Override
+      public int getCompoundGroupId() {
+        return compoundGroupId_;
+      }
+      /**
+       * <code>uint32 compound_group_id = 12;</code>
+       * @param value The compoundGroupId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setCompoundGroupId(int value) {
+
+        compoundGroupId_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 compound_id = 13;</code>
+       * <code>uint32 compound_group_id = 12;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCompoundId() {
+      public Builder clearCompoundGroupId() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        compoundId_ = 0;
+        compoundGroupId_ = 0;
         onChanged();
         return this;
       }
@@ -627,9 +635,9 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033TakeCompoundOutputReq.proto\"^\n\025TakeCom" +
-      "poundOutputReq\022\031\n\021compound_group_id\030\004 \001(" +
-      "\r\022\025\n\r_is_claim_all\030\n \001(\010\022\023\n\013compound_id\030" +
-      "\r \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "poundOutputReq\022\025\n\r_is_claim_all\030\002 \001(\010\022\023\n" +
+      "\013compound_id\030\006 \001(\r\022\031\n\021compound_group_id\030" +
+      "\014 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
       "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -641,7 +649,7 @@ public final class TakeCompoundOutputReqOuterClass extends com.google.protobuf.G
     internal_static_TakeCompoundOutputReq_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_TakeCompoundOutputReq_descriptor,
-        new java.lang.String[] { "CompoundGroupId", "IsClaimAll", "CompoundId", });
+        new java.lang.String[] { "IsClaimAll", "CompoundId", "CompoundGroupId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

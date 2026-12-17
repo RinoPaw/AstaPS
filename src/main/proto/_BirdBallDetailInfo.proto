@@ -2,10 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
-import "KOCMFKMIOLG.proto";
+import "OAMLOHLJCEJ.proto";
 
 message _BirdBallDetailInfo {
-  repeated KOCMFKMIOLG KCOEGOOMHFF = 20000;
-  repeated KOCMFKMIOLG HBAJAHIMHEA = 20001;
-  uint32 GAKBBPPDPEG = 20002;
+  repeated OAMLOHLJCEJ EKNNAHFIPPO = 1;
+  repeated OAMLOHLJCEJ DCMBFKAGCJD = 2;
+  uint32 LEGDIHAHOIP = 3;
 }

@@ -31,23 +31,27 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated uint32 mail_id_list = 15;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @return A list containing the mailIdList.
      */
     java.util.List<java.lang.Integer> getMailIdListList();
     /**
-     * <code>repeated uint32 mail_id_list = 15;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @return The count of mailIdList.
      */
     int getMailIdListCount();
     /**
-     * <code>repeated uint32 mail_id_list = 15;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The mailIdList at the given index.
      */
     int getMailIdList(int index);
   }
   /**
+   * <pre>
+   * CmdId: 23728
+   * </pre>
+   *
    * Protobuf type {@code GetMailItemReq}
    */
   public static final class GetMailItemReq extends
@@ -90,12 +94,12 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
               emu.grasscutter.net.proto.GetMailItemReqOuterClass.GetMailItemReq.class, emu.grasscutter.net.proto.GetMailItemReqOuterClass.GetMailItemReq.Builder.class);
     }
 
-    public static final int MAIL_ID_LIST_FIELD_NUMBER = 15;
+    public static final int MAIL_ID_LIST_FIELD_NUMBER = 7;
     @SuppressWarnings("serial")
     private com.google.protobuf.Internal.IntList mailIdList_ =
         emptyIntList();
     /**
-     * <code>repeated uint32 mail_id_list = 15;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @return A list containing the mailIdList.
      */
     @java.lang.Override
@@ -104,14 +108,14 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
       return mailIdList_;
     }
     /**
-     * <code>repeated uint32 mail_id_list = 15;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @return The count of mailIdList.
      */
     public int getMailIdListCount() {
       return mailIdList_.size();
     }
     /**
-     * <code>repeated uint32 mail_id_list = 15;</code>
+     * <code>repeated uint32 mail_id_list = 7;</code>
      * @param index The index of the element to return.
      * @return The mailIdList at the given index.
      */
@@ -136,7 +140,7 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
                         throws java.io.IOException {
       getSerializedSize();
       if (getMailIdListList().size() > 0) {
-        output.writeUInt32NoTag(122);
+        output.writeUInt32NoTag(58);
         output.writeUInt32NoTag(mailIdListMemoizedSerializedSize);
       }
       for (int i = 0; i < mailIdList_.size(); i++) {
@@ -299,6 +303,10 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 23728
+     * </pre>
+     *
      * Protobuf type {@code GetMailItemReq}
      */
     public static final class Builder extends
@@ -419,13 +427,13 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
               case 0:
                 done = true;
                 break;
-              case 120: {
+              case 56: {
                 int v = input.readUInt32();
                 ensureMailIdListIsMutable();
                 mailIdList_.addInt(v);
                 break;
-              } // case 120
-              case 122: {
+              } // case 56
+              case 58: {
                 int length = input.readRawVarint32();
                 int limit = input.pushLimit(length);
                 ensureMailIdListIsMutable();
@@ -434,7 +442,7 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
                 }
                 input.popLimit(limit);
                 break;
-              } // case 122
+              } // case 58
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -460,7 +468,7 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
         bitField0_ |= 0x00000001;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 15;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @return A list containing the mailIdList.
        */
       public java.util.List<java.lang.Integer>
@@ -469,14 +477,14 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
         return mailIdList_;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 15;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @return The count of mailIdList.
        */
       public int getMailIdListCount() {
         return mailIdList_.size();
       }
       /**
-       * <code>repeated uint32 mail_id_list = 15;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @param index The index of the element to return.
        * @return The mailIdList at the given index.
        */
@@ -484,7 +492,7 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
         return mailIdList_.getInt(index);
       }
       /**
-       * <code>repeated uint32 mail_id_list = 15;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @param index The index to set the value at.
        * @param value The mailIdList to set.
        * @return This builder for chaining.
@@ -499,7 +507,7 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 15;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @param value The mailIdList to add.
        * @return This builder for chaining.
        */
@@ -512,7 +520,7 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 15;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @param values The mailIdList to add.
        * @return This builder for chaining.
        */
@@ -526,7 +534,7 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
         return this;
       }
       /**
-       * <code>repeated uint32 mail_id_list = 15;</code>
+       * <code>repeated uint32 mail_id_list = 7;</code>
        * @return This builder for chaining.
        */
       public Builder clearMailIdList() {
@@ -602,7 +610,7 @@ public final class GetMailItemReqOuterClass extends com.google.protobuf.Generate
   static {
     java.lang.String[] descriptorData = {
       "\n\024GetMailItemReq.proto\"&\n\016GetMailItemReq" +
-      "\022\024\n\014mail_id_list\030\017 \003(\rB\033\n\031emu.grasscutte" +
+      "\022\024\n\014mail_id_list\030\007 \003(\rB\033\n\031emu.grasscutte" +
       "r.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

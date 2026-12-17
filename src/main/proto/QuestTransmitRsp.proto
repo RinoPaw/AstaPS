@@ -2,8 +2,9 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 1371
 message QuestTransmitRsp {
-  uint32 point_id = 12;
-  uint32 quest_id = 4;
-  int32 retcode = 3;
+  uint32 quest_id = 9;
+  uint32 point_id = 10;
+  int32 retcode = 15;
 }

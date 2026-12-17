@@ -31,28 +31,28 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 PGNJBNJCBLP = 20000;</code>
-     * @return The pGNJBNJCBLP.
+     * <code>uint32 expected_price = 2;</code>
+     * @return The expectedPrice.
      */
-    int getPGNJBNJCBLP();
+    int getExpectedPrice();
 
     /**
-     * <code>uint32 bargain_id = 8;</code>
-     * @return The bargainId.
+     * <code>uint32 lowest_price = 7;</code>
+     * @return The lowestPrice.
      */
-    int getBargainId();
+    int getLowestPrice();
 
     /**
-     * <code>int32 cur_mood = 11;</code>
+     * <code>int32 cur_mood = 10;</code>
      * @return The curMood.
      */
     int getCurMood();
 
     /**
-     * <code>uint32 FLCAIJFGLNP = 20001;</code>
-     * @return The fLCAIJFGLNP.
+     * <code>uint32 bargain_id = 13;</code>
+     * @return The bargainId.
      */
-    int getFLCAIJFGLNP();
+    int getBargainId();
   }
   /**
    * Protobuf type {@code BargainSnapshot}
@@ -96,32 +96,32 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.class, emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.Builder.class);
     }
 
-    public static final int PGNJBNJCBLP_FIELD_NUMBER = 20000;
-    private int pGNJBNJCBLP_ = 0;
+    public static final int EXPECTED_PRICE_FIELD_NUMBER = 2;
+    private int expectedPrice_ = 0;
     /**
-     * <code>uint32 PGNJBNJCBLP = 20000;</code>
-     * @return The pGNJBNJCBLP.
+     * <code>uint32 expected_price = 2;</code>
+     * @return The expectedPrice.
      */
     @java.lang.Override
-    public int getPGNJBNJCBLP() {
-      return pGNJBNJCBLP_;
+    public int getExpectedPrice() {
+      return expectedPrice_;
     }
 
-    public static final int BARGAIN_ID_FIELD_NUMBER = 8;
-    private int bargainId_ = 0;
+    public static final int LOWEST_PRICE_FIELD_NUMBER = 7;
+    private int lowestPrice_ = 0;
     /**
-     * <code>uint32 bargain_id = 8;</code>
-     * @return The bargainId.
+     * <code>uint32 lowest_price = 7;</code>
+     * @return The lowestPrice.
      */
     @java.lang.Override
-    public int getBargainId() {
-      return bargainId_;
+    public int getLowestPrice() {
+      return lowestPrice_;
     }
 
-    public static final int CUR_MOOD_FIELD_NUMBER = 11;
+    public static final int CUR_MOOD_FIELD_NUMBER = 10;
     private int curMood_ = 0;
     /**
-     * <code>int32 cur_mood = 11;</code>
+     * <code>int32 cur_mood = 10;</code>
      * @return The curMood.
      */
     @java.lang.Override
@@ -129,15 +129,15 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
       return curMood_;
     }
 
-    public static final int FLCAIJFGLNP_FIELD_NUMBER = 20001;
-    private int fLCAIJFGLNP_ = 0;
+    public static final int BARGAIN_ID_FIELD_NUMBER = 13;
+    private int bargainId_ = 0;
     /**
-     * <code>uint32 FLCAIJFGLNP = 20001;</code>
-     * @return The fLCAIJFGLNP.
+     * <code>uint32 bargain_id = 13;</code>
+     * @return The bargainId.
      */
     @java.lang.Override
-    public int getFLCAIJFGLNP() {
-      return fLCAIJFGLNP_;
+    public int getBargainId() {
+      return bargainId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -154,37 +154,37 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (bargainId_ != 0) {
-        output.writeUInt32(8, bargainId_);
+      if (expectedPrice_ != 0) {
+        output.writeUInt32(2, expectedPrice_);
+      }
+      if (lowestPrice_ != 0) {
+        output.writeUInt32(7, lowestPrice_);
       }
       if (curMood_ != 0) {
-        output.writeInt32(11, curMood_);
+        output.writeInt32(10, curMood_);
       }
-      if (pGNJBNJCBLP_ != 0) {
-        output.writeUInt32(20000, pGNJBNJCBLP_);
-      }
-      if (fLCAIJFGLNP_ != 0) {
-        output.writeUInt32(20001, fLCAIJFGLNP_);
+      if (bargainId_ != 0) {
+        output.writeUInt32(13, bargainId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (bargainId_ != 0) {
+      if (expectedPrice_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, bargainId_);
+          .computeUInt32Size(2, expectedPrice_);
+      }
+      if (lowestPrice_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(7, lowestPrice_);
       }
       if (curMood_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(11, curMood_);
+          .computeInt32Size(10, curMood_);
       }
-      if (pGNJBNJCBLP_ != 0) {
+      if (bargainId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, pGNJBNJCBLP_);
-      }
-      if (fLCAIJFGLNP_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, fLCAIJFGLNP_);
+          .computeUInt32Size(13, bargainId_);
       }
       return size;
     }
@@ -210,14 +210,14 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot other = (emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot) obj;
 
-      if (getPGNJBNJCBLP()
-          != other.getPGNJBNJCBLP()) return false;
-      if (getBargainId()
-          != other.getBargainId()) return false;
+      if (getExpectedPrice()
+          != other.getExpectedPrice()) return false;
+      if (getLowestPrice()
+          != other.getLowestPrice()) return false;
       if (getCurMood()
           != other.getCurMood()) return false;
-      if (getFLCAIJFGLNP()
-          != other.getFLCAIJFGLNP()) return false;
+      if (getBargainId()
+          != other.getBargainId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -229,14 +229,14 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + PGNJBNJCBLP_FIELD_NUMBER;
-      hash = (53 * hash) + getPGNJBNJCBLP();
-      hash = (37 * hash) + BARGAIN_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getBargainId();
+      hash = (37 * hash) + EXPECTED_PRICE_FIELD_NUMBER;
+      hash = (53 * hash) + getExpectedPrice();
+      hash = (37 * hash) + LOWEST_PRICE_FIELD_NUMBER;
+      hash = (53 * hash) + getLowestPrice();
       hash = (37 * hash) + CUR_MOOD_FIELD_NUMBER;
       hash = (53 * hash) + getCurMood();
-      hash = (37 * hash) + FLCAIJFGLNP_FIELD_NUMBER;
-      hash = (53 * hash) + getFLCAIJFGLNP();
+      hash = (37 * hash) + BARGAIN_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getBargainId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -368,10 +368,10 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pGNJBNJCBLP_ = 0;
-        bargainId_ = 0;
+        expectedPrice_ = 0;
+        lowestPrice_ = 0;
         curMood_ = 0;
-        fLCAIJFGLNP_ = 0;
+        bargainId_ = 0;
         return this;
       }
 
@@ -406,16 +406,16 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.pGNJBNJCBLP_ = pGNJBNJCBLP_;
+          result.expectedPrice_ = expectedPrice_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.bargainId_ = bargainId_;
+          result.lowestPrice_ = lowestPrice_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
           result.curMood_ = curMood_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.fLCAIJFGLNP_ = fLCAIJFGLNP_;
+          result.bargainId_ = bargainId_;
         }
       }
 
@@ -431,17 +431,17 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot other) {
         if (other == emu.grasscutter.net.proto.BargainSnapshotOuterClass.BargainSnapshot.getDefaultInstance()) return this;
-        if (other.getPGNJBNJCBLP() != 0) {
-          setPGNJBNJCBLP(other.getPGNJBNJCBLP());
+        if (other.getExpectedPrice() != 0) {
+          setExpectedPrice(other.getExpectedPrice());
         }
-        if (other.getBargainId() != 0) {
-          setBargainId(other.getBargainId());
+        if (other.getLowestPrice() != 0) {
+          setLowestPrice(other.getLowestPrice());
         }
         if (other.getCurMood() != 0) {
           setCurMood(other.getCurMood());
         }
-        if (other.getFLCAIJFGLNP() != 0) {
-          setFLCAIJFGLNP(other.getFLCAIJFGLNP());
+        if (other.getBargainId() != 0) {
+          setBargainId(other.getBargainId());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -467,26 +467,26 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 64: {
-                bargainId_ = input.readUInt32();
+              case 16: {
+                expectedPrice_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 16
+              case 56: {
+                lowestPrice_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
-              case 88: {
+              } // case 56
+              case 80: {
                 curMood_ = input.readInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 88
-              case 160000: {
-                pGNJBNJCBLP_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 160000
-              case 160008: {
-                fLCAIJFGLNP_ = input.readUInt32();
+              } // case 80
+              case 104: {
+                bargainId_ = input.readUInt32();
                 bitField0_ |= 0x00000008;
                 break;
-              } // case 160008
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -504,73 +504,73 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private int pGNJBNJCBLP_ ;
+      private int expectedPrice_ ;
       /**
-       * <code>uint32 PGNJBNJCBLP = 20000;</code>
-       * @return The pGNJBNJCBLP.
+       * <code>uint32 expected_price = 2;</code>
+       * @return The expectedPrice.
        */
       @java.lang.Override
-      public int getPGNJBNJCBLP() {
-        return pGNJBNJCBLP_;
+      public int getExpectedPrice() {
+        return expectedPrice_;
       }
       /**
-       * <code>uint32 PGNJBNJCBLP = 20000;</code>
-       * @param value The pGNJBNJCBLP to set.
+       * <code>uint32 expected_price = 2;</code>
+       * @param value The expectedPrice to set.
        * @return This builder for chaining.
        */
-      public Builder setPGNJBNJCBLP(int value) {
+      public Builder setExpectedPrice(int value) {
 
-        pGNJBNJCBLP_ = value;
+        expectedPrice_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PGNJBNJCBLP = 20000;</code>
+       * <code>uint32 expected_price = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPGNJBNJCBLP() {
+      public Builder clearExpectedPrice() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        pGNJBNJCBLP_ = 0;
+        expectedPrice_ = 0;
         onChanged();
         return this;
       }
 
-      private int bargainId_ ;
+      private int lowestPrice_ ;
       /**
-       * <code>uint32 bargain_id = 8;</code>
-       * @return The bargainId.
+       * <code>uint32 lowest_price = 7;</code>
+       * @return The lowestPrice.
        */
       @java.lang.Override
-      public int getBargainId() {
-        return bargainId_;
+      public int getLowestPrice() {
+        return lowestPrice_;
       }
       /**
-       * <code>uint32 bargain_id = 8;</code>
-       * @param value The bargainId to set.
+       * <code>uint32 lowest_price = 7;</code>
+       * @param value The lowestPrice to set.
        * @return This builder for chaining.
        */
-      public Builder setBargainId(int value) {
+      public Builder setLowestPrice(int value) {
 
-        bargainId_ = value;
+        lowestPrice_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 bargain_id = 8;</code>
+       * <code>uint32 lowest_price = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearBargainId() {
+      public Builder clearLowestPrice() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        bargainId_ = 0;
+        lowestPrice_ = 0;
         onChanged();
         return this;
       }
 
       private int curMood_ ;
       /**
-       * <code>int32 cur_mood = 11;</code>
+       * <code>int32 cur_mood = 10;</code>
        * @return The curMood.
        */
       @java.lang.Override
@@ -578,7 +578,7 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
         return curMood_;
       }
       /**
-       * <code>int32 cur_mood = 11;</code>
+       * <code>int32 cur_mood = 10;</code>
        * @param value The curMood to set.
        * @return This builder for chaining.
        */
@@ -590,7 +590,7 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
         return this;
       }
       /**
-       * <code>int32 cur_mood = 11;</code>
+       * <code>int32 cur_mood = 10;</code>
        * @return This builder for chaining.
        */
       public Builder clearCurMood() {
@@ -600,34 +600,34 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
         return this;
       }
 
-      private int fLCAIJFGLNP_ ;
+      private int bargainId_ ;
       /**
-       * <code>uint32 FLCAIJFGLNP = 20001;</code>
-       * @return The fLCAIJFGLNP.
+       * <code>uint32 bargain_id = 13;</code>
+       * @return The bargainId.
        */
       @java.lang.Override
-      public int getFLCAIJFGLNP() {
-        return fLCAIJFGLNP_;
+      public int getBargainId() {
+        return bargainId_;
       }
       /**
-       * <code>uint32 FLCAIJFGLNP = 20001;</code>
-       * @param value The fLCAIJFGLNP to set.
+       * <code>uint32 bargain_id = 13;</code>
+       * @param value The bargainId to set.
        * @return This builder for chaining.
        */
-      public Builder setFLCAIJFGLNP(int value) {
+      public Builder setBargainId(int value) {
 
-        fLCAIJFGLNP_ = value;
+        bargainId_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 FLCAIJFGLNP = 20001;</code>
+       * <code>uint32 bargain_id = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFLCAIJFGLNP() {
+      public Builder clearBargainId() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        fLCAIJFGLNP_ = 0;
+        bargainId_ = 0;
         onChanged();
         return this;
       }
@@ -698,9 +698,9 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025BargainSnapshot.proto\"e\n\017BargainSnapsh" +
-      "ot\022\025\n\013PGNJBNJCBLP\030\240\234\001 \001(\r\022\022\n\nbargain_id\030" +
-      "\010 \001(\r\022\020\n\010cur_mood\030\013 \001(\005\022\025\n\013FLCAIJFGLNP\030\241" +
-      "\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
+      "ot\022\026\n\016expected_price\030\002 \001(\r\022\024\n\014lowest_pri" +
+      "ce\030\007 \001(\r\022\020\n\010cur_mood\030\n \001(\005\022\022\n\nbargain_id" +
+      "\030\r \001(\rB\033\n\031emu.grasscutter.net.protob\006pro" +
       "to3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -712,7 +712,7 @@ public final class BargainSnapshotOuterClass extends com.google.protobuf.Generat
     internal_static_BargainSnapshot_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_BargainSnapshot_descriptor,
-        new java.lang.String[] { "PGNJBNJCBLP", "BargainId", "CurMood", "FLCAIJFGLNP", });
+        new java.lang.String[] { "ExpectedPrice", "LowestPrice", "CurMood", "BargainId", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

@@ -31,33 +31,33 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.GalleryStopReason reason = 2;</code>
+     * <code>.GalleryStopReason reason = 1;</code>
      * @return The enum numeric value on the wire for reason.
      */
     int getReasonValue();
     /**
-     * <code>.GalleryStopReason reason = 2;</code>
+     * <code>.GalleryStopReason reason = 1;</code>
      * @return The reason.
      */
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason();
 
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 cost_time = 4;</code>
+     * @return The costTime.
+     */
+    int getCostTime();
+
+    /**
+     * <code>uint32 level_id = 11;</code>
      * @return The levelId.
      */
     int getLevelId();
 
     /**
-     * <code>bool is_new_record = 10;</code>
+     * <code>bool is_new_record = 13;</code>
      * @return The isNewRecord.
      */
     boolean getIsNewRecord();
-
-    /**
-     * <code>uint32 cost_time = 6;</code>
-     * @return The costTime.
-     */
-    int getCostTime();
   }
   /**
    * Protobuf type {@code _LostSamachurlSneakSettleInfo}
@@ -102,17 +102,17 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.LostSamachurlSneakSettleInfo._LostSamachurlSneakSettleInfo.class, emu.grasscutter.net.proto.LostSamachurlSneakSettleInfo._LostSamachurlSneakSettleInfo.Builder.class);
     }
 
-    public static final int REASON_FIELD_NUMBER = 2;
+    public static final int REASON_FIELD_NUMBER = 1;
     private int reason_ = 0;
     /**
-     * <code>.GalleryStopReason reason = 2;</code>
+     * <code>.GalleryStopReason reason = 1;</code>
      * @return The enum numeric value on the wire for reason.
      */
     @java.lang.Override public int getReasonValue() {
       return reason_;
     }
     /**
-     * <code>.GalleryStopReason reason = 2;</code>
+     * <code>.GalleryStopReason reason = 1;</code>
      * @return The reason.
      */
     @java.lang.Override public emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason getReason() {
@@ -120,10 +120,21 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
       return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 4;
+    public static final int COST_TIME_FIELD_NUMBER = 4;
+    private int costTime_ = 0;
+    /**
+     * <code>uint32 cost_time = 4;</code>
+     * @return The costTime.
+     */
+    @java.lang.Override
+    public int getCostTime() {
+      return costTime_;
+    }
+
+    public static final int LEVEL_ID_FIELD_NUMBER = 11;
     private int levelId_ = 0;
     /**
-     * <code>uint32 level_id = 4;</code>
+     * <code>uint32 level_id = 11;</code>
      * @return The levelId.
      */
     @java.lang.Override
@@ -131,26 +142,15 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
       return levelId_;
     }
 
-    public static final int IS_NEW_RECORD_FIELD_NUMBER = 10;
+    public static final int IS_NEW_RECORD_FIELD_NUMBER = 13;
     private boolean isNewRecord_ = false;
     /**
-     * <code>bool is_new_record = 10;</code>
+     * <code>bool is_new_record = 13;</code>
      * @return The isNewRecord.
      */
     @java.lang.Override
     public boolean getIsNewRecord() {
       return isNewRecord_;
-    }
-
-    public static final int COST_TIME_FIELD_NUMBER = 6;
-    private int costTime_ = 0;
-    /**
-     * <code>uint32 cost_time = 6;</code>
-     * @return The costTime.
-     */
-    @java.lang.Override
-    public int getCostTime() {
-      return costTime_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -168,16 +168,16 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
-        output.writeEnum(2, reason_);
-      }
-      if (levelId_ != 0) {
-        output.writeUInt32(4, levelId_);
+        output.writeEnum(1, reason_);
       }
       if (costTime_ != 0) {
-        output.writeUInt32(6, costTime_);
+        output.writeUInt32(4, costTime_);
+      }
+      if (levelId_ != 0) {
+        output.writeUInt32(11, levelId_);
       }
       if (isNewRecord_ != false) {
-        output.writeBool(10, isNewRecord_);
+        output.writeBool(13, isNewRecord_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -185,19 +185,19 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
       int size = 0;
       if (reason_ != emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.GalleryStopReason_GALLERY_STOP_NONE.getNumber()) {
         size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(2, reason_);
-      }
-      if (levelId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, levelId_);
+          .computeEnumSize(1, reason_);
       }
       if (costTime_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(6, costTime_);
+          .computeUInt32Size(4, costTime_);
+      }
+      if (levelId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(11, levelId_);
       }
       if (isNewRecord_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(10, isNewRecord_);
+          .computeBoolSize(13, isNewRecord_);
       }
       return size;
     }
@@ -224,12 +224,12 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
       emu.grasscutter.net.proto.LostSamachurlSneakSettleInfo._LostSamachurlSneakSettleInfo other = (emu.grasscutter.net.proto.LostSamachurlSneakSettleInfo._LostSamachurlSneakSettleInfo) obj;
 
       if (reason_ != other.reason_) return false;
+      if (getCostTime()
+          != other.getCostTime()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
-      if (getCostTime()
-          != other.getCostTime()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -243,13 +243,13 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + REASON_FIELD_NUMBER;
       hash = (53 * hash) + reason_;
+      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getCostTime();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + COST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getCostTime();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -382,9 +382,9 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
         super.clear();
         bitField0_ = 0;
         reason_ = 0;
+        costTime_ = 0;
         levelId_ = 0;
         isNewRecord_ = false;
-        costTime_ = 0;
         return this;
       }
 
@@ -422,13 +422,13 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
           result.reason_ = reason_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.levelId_ = levelId_;
+          result.costTime_ = costTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.isNewRecord_ = isNewRecord_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000008) != 0)) {
-          result.costTime_ = costTime_;
+          result.isNewRecord_ = isNewRecord_;
         }
       }
 
@@ -447,14 +447,14 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
         if (other.reason_ != 0) {
           setReasonValue(other.getReasonValue());
         }
+        if (other.getCostTime() != 0) {
+          setCostTime(other.getCostTime());
+        }
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
-        }
-        if (other.getCostTime() != 0) {
-          setCostTime(other.getCostTime());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -480,26 +480,26 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 16: {
+              case 8: {
                 reason_ = input.readEnum();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 16
+              } // case 8
               case 32: {
-                levelId_ = input.readUInt32();
+                costTime_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
               } // case 32
-              case 48: {
-                costTime_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 48
-              case 80: {
-                isNewRecord_ = input.readBool();
+              case 88: {
+                levelId_ = input.readUInt32();
                 bitField0_ |= 0x00000004;
                 break;
-              } // case 80
+              } // case 88
+              case 104: {
+                isNewRecord_ = input.readBool();
+                bitField0_ |= 0x00000008;
+                break;
+              } // case 104
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -519,14 +519,14 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
 
       private int reason_ = 0;
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @return The enum numeric value on the wire for reason.
        */
       @java.lang.Override public int getReasonValue() {
         return reason_;
       }
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @param value The enum numeric value on the wire for reason to set.
        * @return This builder for chaining.
        */
@@ -537,7 +537,7 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @return The reason.
        */
       @java.lang.Override
@@ -546,7 +546,7 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
         return result == null ? emu.grasscutter.net.proto.GalleryStopReasonOuterClass.GalleryStopReason.UNRECOGNIZED : result;
       }
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @param value The reason to set.
        * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
@@ -559,7 +559,7 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>.GalleryStopReason reason = 2;</code>
+       * <code>.GalleryStopReason reason = 1;</code>
        * @return This builder for chaining.
        */
       public Builder clearReason() {
@@ -569,73 +569,9 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
         return this;
       }
 
-      private int levelId_ ;
-      /**
-       * <code>uint32 level_id = 4;</code>
-       * @return The levelId.
-       */
-      @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
-      }
-      /**
-       * <code>uint32 level_id = 4;</code>
-       * @param value The levelId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLevelId(int value) {
-
-        levelId_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 level_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLevelId() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        levelId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private boolean isNewRecord_ ;
-      /**
-       * <code>bool is_new_record = 10;</code>
-       * @return The isNewRecord.
-       */
-      @java.lang.Override
-      public boolean getIsNewRecord() {
-        return isNewRecord_;
-      }
-      /**
-       * <code>bool is_new_record = 10;</code>
-       * @param value The isNewRecord to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsNewRecord(boolean value) {
-
-        isNewRecord_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_new_record = 10;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        isNewRecord_ = false;
-        onChanged();
-        return this;
-      }
-
       private int costTime_ ;
       /**
-       * <code>uint32 cost_time = 6;</code>
+       * <code>uint32 cost_time = 4;</code>
        * @return The costTime.
        */
       @java.lang.Override
@@ -643,24 +579,88 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
         return costTime_;
       }
       /**
-       * <code>uint32 cost_time = 6;</code>
+       * <code>uint32 cost_time = 4;</code>
        * @param value The costTime to set.
        * @return This builder for chaining.
        */
       public Builder setCostTime(int value) {
 
         costTime_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 cost_time = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearCostTime() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        costTime_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int levelId_ ;
+      /**
+       * <code>uint32 level_id = 11;</code>
+       * @return The levelId.
+       */
+      @java.lang.Override
+      public int getLevelId() {
+        return levelId_;
+      }
+      /**
+       * <code>uint32 level_id = 11;</code>
+       * @param value The levelId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLevelId(int value) {
+
+        levelId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 level_id = 11;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLevelId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        levelId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private boolean isNewRecord_ ;
+      /**
+       * <code>bool is_new_record = 13;</code>
+       * @return The isNewRecord.
+       */
+      @java.lang.Override
+      public boolean getIsNewRecord() {
+        return isNewRecord_;
+      }
+      /**
+       * <code>bool is_new_record = 13;</code>
+       * @param value The isNewRecord to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsNewRecord(boolean value) {
+
+        isNewRecord_ = value;
         bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 cost_time = 6;</code>
+       * <code>bool is_new_record = 13;</code>
        * @return This builder for chaining.
        */
-      public Builder clearCostTime() {
+      public Builder clearIsNewRecord() {
         bitField0_ = (bitField0_ & ~0x00000008);
-        costTime_ = 0;
+        isNewRecord_ = false;
         onChanged();
         return this;
       }
@@ -732,9 +732,9 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n#_LostSamachurlSneakSettleInfo.proto\032\027G" +
       "alleryStopReason.proto\"\177\n\035_LostSamachurl" +
-      "SneakSettleInfo\022\"\n\006reason\030\002 \001(\0162\022.Galler" +
-      "yStopReason\022\020\n\010level_id\030\004 \001(\r\022\025\n\ris_new_" +
-      "record\030\n \001(\010\022\021\n\tcost_time\030\006 \001(\rB\033\n\031emu.g" +
+      "SneakSettleInfo\022\"\n\006reason\030\001 \001(\0162\022.Galler" +
+      "yStopReason\022\021\n\tcost_time\030\004 \001(\r\022\020\n\010level_" +
+      "id\030\013 \001(\r\022\025\n\ris_new_record\030\r \001(\010B\033\n\031emu.g" +
       "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -747,7 +747,7 @@ public final class LostSamachurlSneakSettleInfo extends com.google.protobuf.Gene
     internal_static__LostSamachurlSneakSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__LostSamachurlSneakSettleInfo_descriptor,
-        new java.lang.String[] { "Reason", "LevelId", "IsNewRecord", "CostTime", });
+        new java.lang.String[] { "Reason", "CostTime", "LevelId", "IsNewRecord", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.GalleryStopReasonOuterClass.getDescriptor();
   }

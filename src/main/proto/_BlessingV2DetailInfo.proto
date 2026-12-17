@@ -1,16 +1,17 @@
 syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
+option java_outer_classname = "_BlessingV2DetailInfoOuterClass";
 
-import "ADMKLIPHAHG.proto";
+import "CAKAMOGOHEJ.proto";
 
 message _BlessingV2DetailInfo {
-  repeated ADMKLIPHAHG OIJEHCLCPFN = 20000;
-  uint32 DKHOJDNIKGN = 20001;
-  bool ELCGFJCJMNN = 8;
   bool is_activated = 1;
+  uint32 ALFNIGMNILH = 2;
+  uint32 JOPFELKHEFC = 3;
+  uint32 PDNKDAKOFIN = 4;
   fixed32 next_refresh_time = 5;
-  uint32 HLGJOMHPMDA = 20003;
   fixed32 content_close_time = 6;
-  uint32 GFJBLFOFJIP = 20004;
+  repeated CAKAMOGOHEJ NPIEBLNJDKP = 7;
+  bool CHAPDDENFCD = 8;
 }

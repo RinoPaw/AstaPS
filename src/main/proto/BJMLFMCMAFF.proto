@@ -1,0 +1,22 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FICJDPPCJAH.proto";
+import "NGBGIANMKED.proto";
+import "OHHKDIDLAGI.proto";
+import "OLJONMIFJFH.proto";
+import "_AutoChessChess.proto";
+import "_AutoChessEquip.proto";
+
+message BJMLFMCMAFF {
+  uint32 FHBPEEFOPHB = 3;
+  uint32 level_id = 5;
+  repeated FICJDPPCJAH GHKMDMBHOCH = 6;
+  repeated uint32 GFOBKGBAOMK = 7;
+  repeated _AutoChessEquip equip_list = 8;
+  repeated OLJONMIFJFH KHDCCGDCHCC = 9;
+  repeated OHHKDIDLAGI route_list = 13;
+  NGBGIANMKED GPMICLOFBMD = 14;
+  repeated _AutoChessChess MLGMLJKDNIC = 15;
+}

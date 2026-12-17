@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondVector3Config.proto";
+
+message BeyondServerAttachPointConfig {
+  string name = 1;
+  BeyondVector3Config offset_position = 2;
+  BeyondVector3Config offset_rotation = 3;
+}

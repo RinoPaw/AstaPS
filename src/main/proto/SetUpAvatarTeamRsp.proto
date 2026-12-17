@@ -2,9 +2,10 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 1175
 message SetUpAvatarTeamRsp {
-  repeated uint64 avatar_team_guid_list = 15;
-  int32 retcode = 12;
-  uint32 team_id = 2;
-  uint64 cur_avatar_guid = 9;
+  uint32 team_id = 8;
+  uint64 cur_avatar_guid = 10;
+  repeated uint64 avatar_team_guid_list = 11;
+  int32 retcode = 14;
 }

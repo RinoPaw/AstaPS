@@ -31,10 +31,10 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 tower_level = 20000;</code>
-     * @return The towerLevel.
+     * <code>uint32 GDOPECLHDIN = 1;</code>
+     * @return The gDOPECLHDIN.
      */
-    int getTowerLevel();
+    int getGDOPECLHDIN();
   }
   /**
    * Protobuf type {@code _UgcTowerLevelUpGadgetInfo}
@@ -78,15 +78,15 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.UgcTowerLevelUpGadgetInfo._UgcTowerLevelUpGadgetInfo.class, emu.grasscutter.net.proto.UgcTowerLevelUpGadgetInfo._UgcTowerLevelUpGadgetInfo.Builder.class);
     }
 
-    public static final int TOWER_LEVEL_FIELD_NUMBER = 20000;
-    private int towerLevel_ = 0;
+    public static final int GDOPECLHDIN_FIELD_NUMBER = 1;
+    private int gDOPECLHDIN_ = 0;
     /**
-     * <code>uint32 tower_level = 20000;</code>
-     * @return The towerLevel.
+     * <code>uint32 GDOPECLHDIN = 1;</code>
+     * @return The gDOPECLHDIN.
      */
     @java.lang.Override
-    public int getTowerLevel() {
-      return towerLevel_;
+    public int getGDOPECLHDIN() {
+      return gDOPECLHDIN_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -103,16 +103,16 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (towerLevel_ != 0) {
-        output.writeUInt32(20000, towerLevel_);
+      if (gDOPECLHDIN_ != 0) {
+        output.writeUInt32(1, gDOPECLHDIN_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (towerLevel_ != 0) {
+      if (gDOPECLHDIN_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, towerLevel_);
+          .computeUInt32Size(1, gDOPECLHDIN_);
       }
       return size;
     }
@@ -138,8 +138,8 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.UgcTowerLevelUpGadgetInfo._UgcTowerLevelUpGadgetInfo other = (emu.grasscutter.net.proto.UgcTowerLevelUpGadgetInfo._UgcTowerLevelUpGadgetInfo) obj;
 
-      if (getTowerLevel()
-          != other.getTowerLevel()) return false;
+      if (getGDOPECLHDIN()
+          != other.getGDOPECLHDIN()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -151,8 +151,8 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TOWER_LEVEL_FIELD_NUMBER;
-      hash = (53 * hash) + getTowerLevel();
+      hash = (37 * hash) + GDOPECLHDIN_FIELD_NUMBER;
+      hash = (53 * hash) + getGDOPECLHDIN();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -284,7 +284,7 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        towerLevel_ = 0;
+        gDOPECLHDIN_ = 0;
         return this;
       }
 
@@ -319,7 +319,7 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.UgcTowerLevelUpGadgetInfo._UgcTowerLevelUpGadgetInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.towerLevel_ = towerLevel_;
+          result.gDOPECLHDIN_ = gDOPECLHDIN_;
         }
       }
 
@@ -335,8 +335,8 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.UgcTowerLevelUpGadgetInfo._UgcTowerLevelUpGadgetInfo other) {
         if (other == emu.grasscutter.net.proto.UgcTowerLevelUpGadgetInfo._UgcTowerLevelUpGadgetInfo.getDefaultInstance()) return this;
-        if (other.getTowerLevel() != 0) {
-          setTowerLevel(other.getTowerLevel());
+        if (other.getGDOPECLHDIN() != 0) {
+          setGDOPECLHDIN(other.getGDOPECLHDIN());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -362,11 +362,11 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 160000: {
-                towerLevel_ = input.readUInt32();
+              case 8: {
+                gDOPECLHDIN_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160000
+              } // case 8
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -384,34 +384,34 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       }
       private int bitField0_;
 
-      private int towerLevel_ ;
+      private int gDOPECLHDIN_ ;
       /**
-       * <code>uint32 tower_level = 20000;</code>
-       * @return The towerLevel.
+       * <code>uint32 GDOPECLHDIN = 1;</code>
+       * @return The gDOPECLHDIN.
        */
       @java.lang.Override
-      public int getTowerLevel() {
-        return towerLevel_;
+      public int getGDOPECLHDIN() {
+        return gDOPECLHDIN_;
       }
       /**
-       * <code>uint32 tower_level = 20000;</code>
-       * @param value The towerLevel to set.
+       * <code>uint32 GDOPECLHDIN = 1;</code>
+       * @param value The gDOPECLHDIN to set.
        * @return This builder for chaining.
        */
-      public Builder setTowerLevel(int value) {
+      public Builder setGDOPECLHDIN(int value) {
 
-        towerLevel_ = value;
+        gDOPECLHDIN_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 tower_level = 20000;</code>
+       * <code>uint32 GDOPECLHDIN = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearTowerLevel() {
+      public Builder clearGDOPECLHDIN() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        towerLevel_ = 0;
+        gDOPECLHDIN_ = 0;
         onChanged();
         return this;
       }
@@ -481,10 +481,10 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n _UgcTowerLevelUpGadgetInfo.proto\"3\n\032_U" +
-      "gcTowerLevelUpGadgetInfo\022\025\n\013tower_level\030" +
-      "\240\234\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006pr" +
-      "oto3"
+      "\n _UgcTowerLevelUpGadgetInfo.proto\"1\n\032_U" +
+      "gcTowerLevelUpGadgetInfo\022\023\n\013GDOPECLHDIN\030" +
+      "\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
+      "o3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -495,7 +495,7 @@ public final class UgcTowerLevelUpGadgetInfo extends com.google.protobuf.Generat
     internal_static__UgcTowerLevelUpGadgetInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__UgcTowerLevelUpGadgetInfo_descriptor,
-        new java.lang.String[] { "TowerLevel", });
+        new java.lang.String[] { "GDOPECLHDIN", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

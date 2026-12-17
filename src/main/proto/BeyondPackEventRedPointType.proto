@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum BeyondPackEventRedPointType {
+  BeyondPackEventRedPointType_TYPE_NONE = 0;
+  BeyondPackEventRedPointType_TYPE_PACK = 1;
+  BeyondPackEventRedPointType_TYPE_EVENT = 2;
+}

@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message BeyondLocalUiImageData {
+  int32 GMFNLKLIHJE = 501;
+  uint32 image_color = 502;
+  uint32 ODDANDNPEJB = 503;
+  int32 slice_type = 504;
+}

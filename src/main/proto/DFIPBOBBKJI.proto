@@ -1,0 +1,21 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "GMJHOJJKGNC.proto";
+import "_TemplatePotionInfo.proto";
+
+message DFIPBOBBKJI {
+  repeated _TemplatePotionInfo EPHHJBOJBCK = 1;
+  uint32 ICFJCMAGOPD = 2;
+  uint32 EJJJMLLHMAL = 3;
+  uint32 BBDECBIFLNG = 4;
+  uint32 DJKMJCJGMHF = 5;
+  uint32 GCMFJIMBLKL = 6;
+  _TemplatePotionInfo MEIDAAAGNCF = 7;
+  GMJHOJJKGNC ACOPEPCOGKN = 8;
+  uint32 PCCCJLLPMOG = 9;
+  uint32 MFMLMEJIPOK = 10;
+  uint32 DJKACOABIGA = 11;
+  bool KOHIFNCEBKA = 12;
+}

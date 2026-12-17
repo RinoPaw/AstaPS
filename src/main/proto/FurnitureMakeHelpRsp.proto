@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "FurnitureMakeHelpData.proto";
+
+// CmdId: 29716
+message FurnitureMakeHelpRsp {
+  int32 retcode = 6;
+  repeated FurnitureMakeHelpData help_data_list = 7;
+}

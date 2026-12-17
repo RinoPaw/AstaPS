@@ -3,7 +3,7 @@ package emu.grasscutter.server.packet.recv;
 import emu.grasscutter.net.packet.*;
 import emu.grasscutter.server.game.GameSession;
 
-@Opcodes(PacketOpcodes.UiSettingInputTypeNotify)
+@Opcodes(PacketOpcodes._UiSettingInputTypeNotify)
 public class HandlerUiSettingInputTypeNotify extends PacketHandler {
 
     @Override

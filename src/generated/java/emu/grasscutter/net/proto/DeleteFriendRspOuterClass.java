@@ -31,18 +31,22 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 target_uid = 8;</code>
-     * @return The targetUid.
-     */
-    int getTargetUid();
-
-    /**
      * <code>int32 retcode = 9;</code>
      * @return The retcode.
      */
     int getRetcode();
+
+    /**
+     * <code>uint32 target_uid = 10;</code>
+     * @return The targetUid.
+     */
+    int getTargetUid();
   }
   /**
+   * <pre>
+   * CmdId: 24897
+   * </pre>
+   *
    * Protobuf type {@code DeleteFriendRsp}
    */
   public static final class DeleteFriendRsp extends
@@ -84,17 +88,6 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
               emu.grasscutter.net.proto.DeleteFriendRspOuterClass.DeleteFriendRsp.class, emu.grasscutter.net.proto.DeleteFriendRspOuterClass.DeleteFriendRsp.Builder.class);
     }
 
-    public static final int TARGET_UID_FIELD_NUMBER = 8;
-    private int targetUid_ = 0;
-    /**
-     * <code>uint32 target_uid = 8;</code>
-     * @return The targetUid.
-     */
-    @java.lang.Override
-    public int getTargetUid() {
-      return targetUid_;
-    }
-
     public static final int RETCODE_FIELD_NUMBER = 9;
     private int retcode_ = 0;
     /**
@@ -104,6 +97,17 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public int getRetcode() {
       return retcode_;
+    }
+
+    public static final int TARGET_UID_FIELD_NUMBER = 10;
+    private int targetUid_ = 0;
+    /**
+     * <code>uint32 target_uid = 10;</code>
+     * @return The targetUid.
+     */
+    @java.lang.Override
+    public int getTargetUid() {
+      return targetUid_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -120,23 +124,23 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (targetUid_ != 0) {
-        output.writeUInt32(8, targetUid_);
-      }
       if (retcode_ != 0) {
         output.writeInt32(9, retcode_);
+      }
+      if (targetUid_ != 0) {
+        output.writeUInt32(10, targetUid_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (targetUid_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, targetUid_);
-      }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
           .computeInt32Size(9, retcode_);
+      }
+      if (targetUid_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(10, targetUid_);
       }
       return size;
     }
@@ -162,10 +166,10 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
       }
       emu.grasscutter.net.proto.DeleteFriendRspOuterClass.DeleteFriendRsp other = (emu.grasscutter.net.proto.DeleteFriendRspOuterClass.DeleteFriendRsp) obj;
 
-      if (getTargetUid()
-          != other.getTargetUid()) return false;
       if (getRetcode()
           != other.getRetcode()) return false;
+      if (getTargetUid()
+          != other.getTargetUid()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -177,10 +181,10 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
-      hash = (53 * hash) + getTargetUid();
       hash = (37 * hash) + RETCODE_FIELD_NUMBER;
       hash = (53 * hash) + getRetcode();
+      hash = (37 * hash) + TARGET_UID_FIELD_NUMBER;
+      hash = (53 * hash) + getTargetUid();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -279,6 +283,10 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 24897
+     * </pre>
+     *
      * Protobuf type {@code DeleteFriendRsp}
      */
     public static final class Builder extends
@@ -312,8 +320,8 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        targetUid_ = 0;
         retcode_ = 0;
+        targetUid_ = 0;
         return this;
       }
 
@@ -348,10 +356,10 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
       private void buildPartial0(emu.grasscutter.net.proto.DeleteFriendRspOuterClass.DeleteFriendRsp result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.targetUid_ = targetUid_;
+          result.retcode_ = retcode_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
+          result.targetUid_ = targetUid_;
         }
       }
 
@@ -367,11 +375,11 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
 
       public Builder mergeFrom(emu.grasscutter.net.proto.DeleteFriendRspOuterClass.DeleteFriendRsp other) {
         if (other == emu.grasscutter.net.proto.DeleteFriendRspOuterClass.DeleteFriendRsp.getDefaultInstance()) return this;
-        if (other.getTargetUid() != 0) {
-          setTargetUid(other.getTargetUid());
-        }
         if (other.getRetcode() != 0) {
           setRetcode(other.getRetcode());
+        }
+        if (other.getTargetUid() != 0) {
+          setTargetUid(other.getTargetUid());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -397,16 +405,16 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
               case 0:
                 done = true;
                 break;
-              case 64: {
-                targetUid_ = input.readUInt32();
-                bitField0_ |= 0x00000001;
-                break;
-              } // case 64
               case 72: {
                 retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 72
+              case 80: {
+                targetUid_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 80
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -423,38 +431,6 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
         return this;
       }
       private int bitField0_;
-
-      private int targetUid_ ;
-      /**
-       * <code>uint32 target_uid = 8;</code>
-       * @return The targetUid.
-       */
-      @java.lang.Override
-      public int getTargetUid() {
-        return targetUid_;
-      }
-      /**
-       * <code>uint32 target_uid = 8;</code>
-       * @param value The targetUid to set.
-       * @return This builder for chaining.
-       */
-      public Builder setTargetUid(int value) {
-
-        targetUid_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 target_uid = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearTargetUid() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        targetUid_ = 0;
-        onChanged();
-        return this;
-      }
 
       private int retcode_ ;
       /**
@@ -473,7 +449,7 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
       public Builder setRetcode(int value) {
 
         retcode_ = value;
-        bitField0_ |= 0x00000002;
+        bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
@@ -482,8 +458,40 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
        * @return This builder for chaining.
        */
       public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
+        bitField0_ = (bitField0_ & ~0x00000001);
         retcode_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int targetUid_ ;
+      /**
+       * <code>uint32 target_uid = 10;</code>
+       * @return The targetUid.
+       */
+      @java.lang.Override
+      public int getTargetUid() {
+        return targetUid_;
+      }
+      /**
+       * <code>uint32 target_uid = 10;</code>
+       * @param value The targetUid to set.
+       * @return This builder for chaining.
+       */
+      public Builder setTargetUid(int value) {
+
+        targetUid_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 target_uid = 10;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearTargetUid() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        targetUid_ = 0;
         onChanged();
         return this;
       }
@@ -554,7 +562,7 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
   static {
     java.lang.String[] descriptorData = {
       "\n\025DeleteFriendRsp.proto\"6\n\017DeleteFriendR" +
-      "sp\022\022\n\ntarget_uid\030\010 \001(\r\022\017\n\007retcode\030\t \001(\005B" +
+      "sp\022\017\n\007retcode\030\t \001(\005\022\022\n\ntarget_uid\030\n \001(\rB" +
       "\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
@@ -566,7 +574,7 @@ public final class DeleteFriendRspOuterClass extends com.google.protobuf.Generat
     internal_static_DeleteFriendRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_DeleteFriendRsp_descriptor,
-        new java.lang.String[] { "TargetUid", "Retcode", });
+        new java.lang.String[] { "Retcode", "TargetUid", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

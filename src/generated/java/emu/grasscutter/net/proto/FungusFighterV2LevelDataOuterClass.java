@@ -31,10 +31,10 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool is_level_open = 3;</code>
-     * @return The isLevelOpen.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
-    boolean getIsLevelOpen();
+    int getLevelId();
 
     /**
      * <code>uint32 best_cost_time = 2;</code>
@@ -43,10 +43,10 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
     int getBestCostTime();
 
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>bool is_level_open = 3;</code>
+     * @return The isLevelOpen.
      */
-    int getLevelId();
+    boolean getIsLevelOpen();
   }
   /**
    * Protobuf type {@code FungusFighterV2LevelData}
@@ -90,15 +90,15 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
               emu.grasscutter.net.proto.FungusFighterV2LevelDataOuterClass.FungusFighterV2LevelData.class, emu.grasscutter.net.proto.FungusFighterV2LevelDataOuterClass.FungusFighterV2LevelData.Builder.class);
     }
 
-    public static final int IS_LEVEL_OPEN_FIELD_NUMBER = 3;
-    private boolean isLevelOpen_ = false;
+    public static final int LEVEL_ID_FIELD_NUMBER = 1;
+    private int levelId_ = 0;
     /**
-     * <code>bool is_level_open = 3;</code>
-     * @return The isLevelOpen.
+     * <code>uint32 level_id = 1;</code>
+     * @return The levelId.
      */
     @java.lang.Override
-    public boolean getIsLevelOpen() {
-      return isLevelOpen_;
+    public int getLevelId() {
+      return levelId_;
     }
 
     public static final int BEST_COST_TIME_FIELD_NUMBER = 2;
@@ -112,15 +112,15 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
       return bestCostTime_;
     }
 
-    public static final int LEVEL_ID_FIELD_NUMBER = 1;
-    private int levelId_ = 0;
+    public static final int IS_LEVEL_OPEN_FIELD_NUMBER = 3;
+    private boolean isLevelOpen_ = false;
     /**
-     * <code>uint32 level_id = 1;</code>
-     * @return The levelId.
+     * <code>bool is_level_open = 3;</code>
+     * @return The isLevelOpen.
      */
     @java.lang.Override
-    public int getLevelId() {
-      return levelId_;
+    public boolean getIsLevelOpen() {
+      return isLevelOpen_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -186,12 +186,12 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
       }
       emu.grasscutter.net.proto.FungusFighterV2LevelDataOuterClass.FungusFighterV2LevelData other = (emu.grasscutter.net.proto.FungusFighterV2LevelDataOuterClass.FungusFighterV2LevelData) obj;
 
-      if (getIsLevelOpen()
-          != other.getIsLevelOpen()) return false;
-      if (getBestCostTime()
-          != other.getBestCostTime()) return false;
       if (getLevelId()
           != other.getLevelId()) return false;
+      if (getBestCostTime()
+          != other.getBestCostTime()) return false;
+      if (getIsLevelOpen()
+          != other.getIsLevelOpen()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,13 +203,13 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getLevelId();
+      hash = (37 * hash) + BEST_COST_TIME_FIELD_NUMBER;
+      hash = (53 * hash) + getBestCostTime();
       hash = (37 * hash) + IS_LEVEL_OPEN_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsLevelOpen());
-      hash = (37 * hash) + BEST_COST_TIME_FIELD_NUMBER;
-      hash = (53 * hash) + getBestCostTime();
-      hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getLevelId();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -341,9 +341,9 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        isLevelOpen_ = false;
-        bestCostTime_ = 0;
         levelId_ = 0;
+        bestCostTime_ = 0;
+        isLevelOpen_ = false;
         return this;
       }
 
@@ -378,13 +378,13 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
       private void buildPartial0(emu.grasscutter.net.proto.FungusFighterV2LevelDataOuterClass.FungusFighterV2LevelData result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.isLevelOpen_ = isLevelOpen_;
+          result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.bestCostTime_ = bestCostTime_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.levelId_ = levelId_;
+          result.isLevelOpen_ = isLevelOpen_;
         }
       }
 
@@ -400,14 +400,14 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FungusFighterV2LevelDataOuterClass.FungusFighterV2LevelData other) {
         if (other == emu.grasscutter.net.proto.FungusFighterV2LevelDataOuterClass.FungusFighterV2LevelData.getDefaultInstance()) return this;
-        if (other.getIsLevelOpen() != false) {
-          setIsLevelOpen(other.getIsLevelOpen());
+        if (other.getLevelId() != 0) {
+          setLevelId(other.getLevelId());
         }
         if (other.getBestCostTime() != 0) {
           setBestCostTime(other.getBestCostTime());
         }
-        if (other.getLevelId() != 0) {
-          setLevelId(other.getLevelId());
+        if (other.getIsLevelOpen() != false) {
+          setIsLevelOpen(other.getIsLevelOpen());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,7 +435,7 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
                 break;
               case 8: {
                 levelId_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 16: {
@@ -445,7 +445,7 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
               } // case 16
               case 24: {
                 isLevelOpen_ = input.readBool();
-                bitField0_ |= 0x00000001;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               default: {
@@ -465,34 +465,34 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
       }
       private int bitField0_;
 
-      private boolean isLevelOpen_ ;
+      private int levelId_ ;
       /**
-       * <code>bool is_level_open = 3;</code>
-       * @return The isLevelOpen.
+       * <code>uint32 level_id = 1;</code>
+       * @return The levelId.
        */
       @java.lang.Override
-      public boolean getIsLevelOpen() {
-        return isLevelOpen_;
+      public int getLevelId() {
+        return levelId_;
       }
       /**
-       * <code>bool is_level_open = 3;</code>
-       * @param value The isLevelOpen to set.
+       * <code>uint32 level_id = 1;</code>
+       * @param value The levelId to set.
        * @return This builder for chaining.
        */
-      public Builder setIsLevelOpen(boolean value) {
+      public Builder setLevelId(int value) {
 
-        isLevelOpen_ = value;
+        levelId_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool is_level_open = 3;</code>
+       * <code>uint32 level_id = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder clearIsLevelOpen() {
+      public Builder clearLevelId() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        isLevelOpen_ = false;
+        levelId_ = 0;
         onChanged();
         return this;
       }
@@ -529,34 +529,34 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
         return this;
       }
 
-      private int levelId_ ;
+      private boolean isLevelOpen_ ;
       /**
-       * <code>uint32 level_id = 1;</code>
-       * @return The levelId.
+       * <code>bool is_level_open = 3;</code>
+       * @return The isLevelOpen.
        */
       @java.lang.Override
-      public int getLevelId() {
-        return levelId_;
+      public boolean getIsLevelOpen() {
+        return isLevelOpen_;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
-       * @param value The levelId to set.
+       * <code>bool is_level_open = 3;</code>
+       * @param value The isLevelOpen to set.
        * @return This builder for chaining.
        */
-      public Builder setLevelId(int value) {
+      public Builder setIsLevelOpen(boolean value) {
 
-        levelId_ = value;
+        isLevelOpen_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 level_id = 1;</code>
+       * <code>bool is_level_open = 3;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLevelId() {
+      public Builder clearIsLevelOpen() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        levelId_ = 0;
+        isLevelOpen_ = false;
         onChanged();
         return this;
       }
@@ -627,10 +627,10 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
   static {
     java.lang.String[] descriptorData = {
       "\n\036FungusFighterV2LevelData.proto\"[\n\030Fung" +
-      "usFighterV2LevelData\022\025\n\ris_level_open\030\003 " +
-      "\001(\010\022\026\n\016best_cost_time\030\002 \001(\r\022\020\n\010level_id\030" +
-      "\001 \001(\rB\033\n\031emu.grasscutter.net.protob\006prot" +
-      "o3"
+      "usFighterV2LevelData\022\020\n\010level_id\030\001 \001(\r\022\026" +
+      "\n\016best_cost_time\030\002 \001(\r\022\025\n\ris_level_open\030" +
+      "\003 \001(\010B?\n\031emu.grasscutter.net.protoB\"Fung" +
+      "usFighterV2LevelDataOuterClassb\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +641,7 @@ public final class FungusFighterV2LevelDataOuterClass extends com.google.protobu
     internal_static_FungusFighterV2LevelData_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_FungusFighterV2LevelData_descriptor,
-        new java.lang.String[] { "IsLevelOpen", "BestCostTime", "LevelId", });
+        new java.lang.String[] { "LevelId", "BestCostTime", "IsLevelOpen", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

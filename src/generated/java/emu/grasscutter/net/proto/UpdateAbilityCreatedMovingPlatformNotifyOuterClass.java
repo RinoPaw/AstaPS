@@ -31,23 +31,27 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;</code>
+     * <code>uint32 entity_id = 3;</code>
+     * @return The entityId.
+     */
+    int getEntityId();
+
+    /**
+     * <code>.OpType op_type = 4;</code>
      * @return The enum numeric value on the wire for opType.
      */
     int getOpTypeValue();
     /**
-     * <code>.UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;</code>
+     * <code>.OpType op_type = 4;</code>
      * @return The opType.
      */
-    emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType getOpType();
-
-    /**
-     * <code>uint32 entity_id = 10;</code>
-     * @return The entityId.
-     */
-    int getEntityId();
+    emu.grasscutter.net.proto.OpTypeOuterClass.OpType getOpType();
   }
   /**
+   * <pre>
+   * CmdId: 29822
+   * </pre>
+   *
    * Protobuf type {@code UpdateAbilityCreatedMovingPlatformNotify}
    */
   public static final class UpdateAbilityCreatedMovingPlatformNotify extends
@@ -90,159 +94,33 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
               emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.class, emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.Builder.class);
     }
 
+    public static final int ENTITY_ID_FIELD_NUMBER = 3;
+    private int entityId_ = 0;
     /**
-     * Protobuf enum {@code UpdateAbilityCreatedMovingPlatformNotify.OpType}
+     * <code>uint32 entity_id = 3;</code>
+     * @return The entityId.
      */
-    public enum OpType
-        implements com.google.protobuf.ProtocolMessageEnum {
-      /**
-       * <code>OpType_OP_NONE = 0;</code>
-       */
-      OpType_OP_NONE(0),
-      /**
-       * <code>OpType_OP_ACTIVATE = 1;</code>
-       */
-      OpType_OP_ACTIVATE(1),
-      /**
-       * <code>OpType_OP_DEACTIVATE = 2;</code>
-       */
-      OpType_OP_DEACTIVATE(2),
-      UNRECOGNIZED(-1),
-      ;
-
-      static {
-        com.google.protobuf.RuntimeVersion.validateProtobufGencodeVersion(
-          com.google.protobuf.RuntimeVersion.RuntimeDomain.PUBLIC,
-          /* major= */ 4,
-          /* minor= */ 36,
-          /* patch= */ 2,
-          /* suffix= */ "",
-          "OpType");
-      }
-      /**
-       * <code>OpType_OP_NONE = 0;</code>
-       */
-      public static final int OpType_OP_NONE_VALUE = 0;
-      /**
-       * <code>OpType_OP_ACTIVATE = 1;</code>
-       */
-      public static final int OpType_OP_ACTIVATE_VALUE = 1;
-      /**
-       * <code>OpType_OP_DEACTIVATE = 2;</code>
-       */
-      public static final int OpType_OP_DEACTIVATE_VALUE = 2;
-
-
-      public final int getNumber() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalArgumentException(
-              "Can't get the number of an unknown enum value.");
-        }
-        return value;
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       * @deprecated Use {@link #forNumber(int)} instead.
-       */
-      @java.lang.Deprecated
-      public static OpType valueOf(int value) {
-        return forNumber(value);
-      }
-
-      /**
-       * @param value The numeric wire value of the corresponding enum entry.
-       * @return The enum associated with the given numeric wire value.
-       */
-      public static OpType forNumber(int value) {
-        switch (value) {
-          case 0: return OpType_OP_NONE;
-          case 1: return OpType_OP_ACTIVATE;
-          case 2: return OpType_OP_DEACTIVATE;
-          default: return null;
-        }
-      }
-
-      public static com.google.protobuf.Internal.EnumLiteMap<OpType>
-          internalGetValueMap() {
-        return internalValueMap;
-      }
-      private static final com.google.protobuf.Internal.EnumLiteMap<
-          OpType> internalValueMap =
-            new com.google.protobuf.Internal.EnumLiteMap<OpType>() {
-              public OpType findValueByNumber(int number) {
-                return OpType.forNumber(number);
-              }
-            };
-
-      public final com.google.protobuf.Descriptors.EnumValueDescriptor
-          getValueDescriptor() {
-        if (this == UNRECOGNIZED) {
-          throw new java.lang.IllegalStateException(
-              "Can't get the descriptor of an unrecognized enum value.");
-        }
-        return getDescriptor().getValue(ordinal());
-      }
-      public final com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptorForType() {
-        return getDescriptor();
-      }
-      public static com.google.protobuf.Descriptors.EnumDescriptor
-          getDescriptor() {
-        return emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.getDescriptor().getEnumType(0);
-      }
-
-      private static final OpType[] VALUES = values();
-
-      public static OpType valueOf(
-          com.google.protobuf.Descriptors.EnumValueDescriptor desc) {
-        if (desc.getType() != getDescriptor()) {
-          throw new java.lang.IllegalArgumentException(
-            "EnumValueDescriptor is not for this type.");
-        }
-        if (desc.getIndex() == -1) {
-          return UNRECOGNIZED;
-        }
-        return VALUES[desc.getIndex()];
-      }
-
-      private final int value;
-
-      private OpType(int value) {
-        this.value = value;
-      }
-
-      // @@protoc_insertion_point(enum_scope:UpdateAbilityCreatedMovingPlatformNotify.OpType)
+    @java.lang.Override
+    public int getEntityId() {
+      return entityId_;
     }
 
-    public static final int OP_TYPE_FIELD_NUMBER = 1;
+    public static final int OP_TYPE_FIELD_NUMBER = 4;
     private int opType_ = 0;
     /**
-     * <code>.UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;</code>
+     * <code>.OpType op_type = 4;</code>
      * @return The enum numeric value on the wire for opType.
      */
     @java.lang.Override public int getOpTypeValue() {
       return opType_;
     }
     /**
-     * <code>.UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;</code>
+     * <code>.OpType op_type = 4;</code>
      * @return The opType.
      */
-    @java.lang.Override public emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType getOpType() {
-      emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType result = emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType.forNumber(opType_);
-      return result == null ? emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType.UNRECOGNIZED : result;
-    }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 10;
-    private int entityId_ = 0;
-    /**
-     * <code>uint32 entity_id = 10;</code>
-     * @return The entityId.
-     */
-    @java.lang.Override
-    public int getEntityId() {
-      return entityId_;
+    @java.lang.Override public emu.grasscutter.net.proto.OpTypeOuterClass.OpType getOpType() {
+      emu.grasscutter.net.proto.OpTypeOuterClass.OpType result = emu.grasscutter.net.proto.OpTypeOuterClass.OpType.forNumber(opType_);
+      return result == null ? emu.grasscutter.net.proto.OpTypeOuterClass.OpType.UNRECOGNIZED : result;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -259,23 +137,23 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (opType_ != emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType.OpType_OP_NONE.getNumber()) {
-        output.writeEnum(1, opType_);
-      }
       if (entityId_ != 0) {
-        output.writeUInt32(10, entityId_);
+        output.writeUInt32(3, entityId_);
+      }
+      if (opType_ != emu.grasscutter.net.proto.OpTypeOuterClass.OpType.OpType_OP_NONE.getNumber()) {
+        output.writeEnum(4, opType_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (opType_ != emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType.OpType_OP_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(1, opType_);
-      }
       if (entityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, entityId_);
+          .computeUInt32Size(3, entityId_);
+      }
+      if (opType_ != emu.grasscutter.net.proto.OpTypeOuterClass.OpType.OpType_OP_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(4, opType_);
       }
       return size;
     }
@@ -301,9 +179,9 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
       }
       emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify other = (emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify) obj;
 
-      if (opType_ != other.opType_) return false;
       if (getEntityId()
           != other.getEntityId()) return false;
+      if (opType_ != other.opType_) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -315,10 +193,10 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + OP_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + opType_;
       hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getEntityId();
+      hash = (37 * hash) + OP_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + opType_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -417,6 +295,10 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 29822
+     * </pre>
+     *
      * Protobuf type {@code UpdateAbilityCreatedMovingPlatformNotify}
      */
     public static final class Builder extends
@@ -450,8 +332,8 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        opType_ = 0;
         entityId_ = 0;
+        opType_ = 0;
         return this;
       }
 
@@ -486,10 +368,10 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
       private void buildPartial0(emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.opType_ = opType_;
+          result.entityId_ = entityId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.entityId_ = entityId_;
+          result.opType_ = opType_;
         }
       }
 
@@ -505,11 +387,11 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
 
       public Builder mergeFrom(emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify other) {
         if (other == emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.getDefaultInstance()) return this;
-        if (other.opType_ != 0) {
-          setOpTypeValue(other.getOpTypeValue());
-        }
         if (other.getEntityId() != 0) {
           setEntityId(other.getEntityId());
+        }
+        if (other.opType_ != 0) {
+          setOpTypeValue(other.getOpTypeValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -535,16 +417,16 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
               case 0:
                 done = true;
                 break;
-              case 8: {
-                opType_ = input.readEnum();
+              case 24: {
+                entityId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 80: {
-                entityId_ = input.readUInt32();
+              } // case 24
+              case 32: {
+                opType_ = input.readEnum();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 80
+              } // case 32
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -562,61 +444,9 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
       }
       private int bitField0_;
 
-      private int opType_ = 0;
-      /**
-       * <code>.UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;</code>
-       * @return The enum numeric value on the wire for opType.
-       */
-      @java.lang.Override public int getOpTypeValue() {
-        return opType_;
-      }
-      /**
-       * <code>.UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;</code>
-       * @param value The enum numeric value on the wire for opType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setOpTypeValue(int value) {
-        opType_ = value;
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;</code>
-       * @return The opType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType getOpType() {
-        emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType result = emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType.forNumber(opType_);
-        return result == null ? emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;</code>
-       * @param value The opType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setOpType(emu.grasscutter.net.proto.UpdateAbilityCreatedMovingPlatformNotifyOuterClass.UpdateAbilityCreatedMovingPlatformNotify.OpType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000001;
-        opType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.UpdateAbilityCreatedMovingPlatformNotify.OpType op_type = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearOpType() {
-        bitField0_ = (bitField0_ & ~0x00000001);
-        opType_ = 0;
-        onChanged();
-        return this;
-      }
-
       private int entityId_ ;
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>uint32 entity_id = 3;</code>
        * @return The entityId.
        */
       @java.lang.Override
@@ -624,24 +454,76 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
         return entityId_;
       }
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>uint32 entity_id = 3;</code>
        * @param value The entityId to set.
        * @return This builder for chaining.
        */
       public Builder setEntityId(int value) {
 
         entityId_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 3;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int opType_ = 0;
+      /**
+       * <code>.OpType op_type = 4;</code>
+       * @return The enum numeric value on the wire for opType.
+       */
+      @java.lang.Override public int getOpTypeValue() {
+        return opType_;
+      }
+      /**
+       * <code>.OpType op_type = 4;</code>
+       * @param value The enum numeric value on the wire for opType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setOpTypeValue(int value) {
+        opType_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>.OpType op_type = 4;</code>
+       * @return The opType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.OpTypeOuterClass.OpType getOpType() {
+        emu.grasscutter.net.proto.OpTypeOuterClass.OpType result = emu.grasscutter.net.proto.OpTypeOuterClass.OpType.forNumber(opType_);
+        return result == null ? emu.grasscutter.net.proto.OpTypeOuterClass.OpType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.OpType op_type = 4;</code>
+       * @param value The opType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
        * @return This builder for chaining.
        */
-      public Builder clearEntityId() {
+      public Builder setOpType(emu.grasscutter.net.proto.OpTypeOuterClass.OpType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000002;
+        opType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.OpType op_type = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOpType() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        entityId_ = 0;
+        opType_ = 0;
         onChanged();
         return this;
       }
@@ -712,25 +594,24 @@ public final class UpdateAbilityCreatedMovingPlatformNotifyOuterClass extends co
   static {
     java.lang.String[] descriptorData = {
       "\n.UpdateAbilityCreatedMovingPlatformNoti" +
-      "fy.proto\"\320\001\n(UpdateAbilityCreatedMovingP" +
-      "latformNotify\022A\n\007op_type\030\001 \001(\01620.UpdateA" +
-      "bilityCreatedMovingPlatformNotify.OpType" +
-      "\022\021\n\tentity_id\030\n \001(\r\"N\n\006OpType\022\022\n\016OpType_" +
-      "OP_NONE\020\000\022\026\n\022OpType_OP_ACTIVATE\020\001\022\030\n\024OpT" +
-      "ype_OP_DEACTIVATE\020\002B\033\n\031emu.grasscutter.n" +
-      "et.protob\006proto3"
+      "fy.proto\032\014OpType.proto\"W\n(UpdateAbilityC" +
+      "reatedMovingPlatformNotify\022\021\n\tentity_id\030" +
+      "\003 \001(\r\022\030\n\007op_type\030\004 \001(\0162\007.OpTypeB\033\n\031emu.g" +
+      "rasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
+          emu.grasscutter.net.proto.OpTypeOuterClass.getDescriptor(),
         });
     internal_static_UpdateAbilityCreatedMovingPlatformNotify_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_UpdateAbilityCreatedMovingPlatformNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_UpdateAbilityCreatedMovingPlatformNotify_descriptor,
-        new java.lang.String[] { "OpType", "EntityId", });
+        new java.lang.String[] { "EntityId", "OpType", });
     descriptor.resolveAllFeaturesImmutable();
+    emu.grasscutter.net.proto.OpTypeOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

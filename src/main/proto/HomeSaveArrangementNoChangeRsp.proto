@@ -2,7 +2,8 @@ syntax = "proto3";
 
 option java_package = "emu.grasscutter.net.proto";
 
+// CmdId: 4061
 message HomeSaveArrangementNoChangeRsp {
-  uint32 scene_id = 3;
-  int32 retcode = 8;
+  uint32 scene_id = 5;
+  int32 retcode = 6;
 }

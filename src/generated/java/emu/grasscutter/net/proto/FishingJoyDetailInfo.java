@@ -31,22 +31,22 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>bool FPKBKGBKGEG = 20000;</code>
-     * @return The fPKBKGBKGEG.
+     * <code>bool ECMEMNPDPFG = 2;</code>
+     * @return The eCMEMNPDPFG.
      */
-    boolean getFPKBKGBKGEG();
+    boolean getECMEMNPDPFG();
 
     /**
-     * <code>bool LBCGNOOJDIC = 2;</code>
-     * @return The lBCGNOOJDIC.
+     * <code>bool CGDPDGIIDEI = 7;</code>
+     * @return The cGDPDGIIDEI.
      */
-    boolean getLBCGNOOJDIC();
+    boolean getCGDPDGIIDEI();
 
     /**
-     * <code>uint32 PLEDFNKONLB = 7;</code>
-     * @return The pLEDFNKONLB.
+     * <code>uint32 JANJAALKKPJ = 8;</code>
+     * @return The jANJAALKKPJ.
      */
-    int getPLEDFNKONLB();
+    int getJANJAALKKPJ();
   }
   /**
    * Protobuf type {@code _FishingJoyDetailInfo}
@@ -90,37 +90,37 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
               emu.grasscutter.net.proto.FishingJoyDetailInfo._FishingJoyDetailInfo.class, emu.grasscutter.net.proto.FishingJoyDetailInfo._FishingJoyDetailInfo.Builder.class);
     }
 
-    public static final int FPKBKGBKGEG_FIELD_NUMBER = 20000;
-    private boolean fPKBKGBKGEG_ = false;
+    public static final int ECMEMNPDPFG_FIELD_NUMBER = 2;
+    private boolean eCMEMNPDPFG_ = false;
     /**
-     * <code>bool FPKBKGBKGEG = 20000;</code>
-     * @return The fPKBKGBKGEG.
+     * <code>bool ECMEMNPDPFG = 2;</code>
+     * @return The eCMEMNPDPFG.
      */
     @java.lang.Override
-    public boolean getFPKBKGBKGEG() {
-      return fPKBKGBKGEG_;
+    public boolean getECMEMNPDPFG() {
+      return eCMEMNPDPFG_;
     }
 
-    public static final int LBCGNOOJDIC_FIELD_NUMBER = 2;
-    private boolean lBCGNOOJDIC_ = false;
+    public static final int CGDPDGIIDEI_FIELD_NUMBER = 7;
+    private boolean cGDPDGIIDEI_ = false;
     /**
-     * <code>bool LBCGNOOJDIC = 2;</code>
-     * @return The lBCGNOOJDIC.
+     * <code>bool CGDPDGIIDEI = 7;</code>
+     * @return The cGDPDGIIDEI.
      */
     @java.lang.Override
-    public boolean getLBCGNOOJDIC() {
-      return lBCGNOOJDIC_;
+    public boolean getCGDPDGIIDEI() {
+      return cGDPDGIIDEI_;
     }
 
-    public static final int PLEDFNKONLB_FIELD_NUMBER = 7;
-    private int pLEDFNKONLB_ = 0;
+    public static final int JANJAALKKPJ_FIELD_NUMBER = 8;
+    private int jANJAALKKPJ_ = 0;
     /**
-     * <code>uint32 PLEDFNKONLB = 7;</code>
-     * @return The pLEDFNKONLB.
+     * <code>uint32 JANJAALKKPJ = 8;</code>
+     * @return The jANJAALKKPJ.
      */
     @java.lang.Override
-    public int getPLEDFNKONLB() {
-      return pLEDFNKONLB_;
+    public int getJANJAALKKPJ() {
+      return jANJAALKKPJ_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -137,30 +137,30 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      if (lBCGNOOJDIC_ != false) {
-        output.writeBool(2, lBCGNOOJDIC_);
+      if (eCMEMNPDPFG_ != false) {
+        output.writeBool(2, eCMEMNPDPFG_);
       }
-      if (pLEDFNKONLB_ != 0) {
-        output.writeUInt32(7, pLEDFNKONLB_);
+      if (cGDPDGIIDEI_ != false) {
+        output.writeBool(7, cGDPDGIIDEI_);
       }
-      if (fPKBKGBKGEG_ != false) {
-        output.writeBool(20000, fPKBKGBKGEG_);
+      if (jANJAALKKPJ_ != 0) {
+        output.writeUInt32(8, jANJAALKKPJ_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
-      if (lBCGNOOJDIC_ != false) {
+      if (eCMEMNPDPFG_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(2, lBCGNOOJDIC_);
+          .computeBoolSize(2, eCMEMNPDPFG_);
       }
-      if (pLEDFNKONLB_ != 0) {
+      if (cGDPDGIIDEI_ != false) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, pLEDFNKONLB_);
+          .computeBoolSize(7, cGDPDGIIDEI_);
       }
-      if (fPKBKGBKGEG_ != false) {
+      if (jANJAALKKPJ_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeBoolSize(20000, fPKBKGBKGEG_);
+          .computeUInt32Size(8, jANJAALKKPJ_);
       }
       return size;
     }
@@ -186,12 +186,12 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       }
       emu.grasscutter.net.proto.FishingJoyDetailInfo._FishingJoyDetailInfo other = (emu.grasscutter.net.proto.FishingJoyDetailInfo._FishingJoyDetailInfo) obj;
 
-      if (getFPKBKGBKGEG()
-          != other.getFPKBKGBKGEG()) return false;
-      if (getLBCGNOOJDIC()
-          != other.getLBCGNOOJDIC()) return false;
-      if (getPLEDFNKONLB()
-          != other.getPLEDFNKONLB()) return false;
+      if (getECMEMNPDPFG()
+          != other.getECMEMNPDPFG()) return false;
+      if (getCGDPDGIIDEI()
+          != other.getCGDPDGIIDEI()) return false;
+      if (getJANJAALKKPJ()
+          != other.getJANJAALKKPJ()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -203,14 +203,14 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      hash = (37 * hash) + FPKBKGBKGEG_FIELD_NUMBER;
+      hash = (37 * hash) + ECMEMNPDPFG_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getFPKBKGBKGEG());
-      hash = (37 * hash) + LBCGNOOJDIC_FIELD_NUMBER;
+          getECMEMNPDPFG());
+      hash = (37 * hash) + CGDPDGIIDEI_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getLBCGNOOJDIC());
-      hash = (37 * hash) + PLEDFNKONLB_FIELD_NUMBER;
-      hash = (53 * hash) + getPLEDFNKONLB();
+          getCGDPDGIIDEI());
+      hash = (37 * hash) + JANJAALKKPJ_FIELD_NUMBER;
+      hash = (53 * hash) + getJANJAALKKPJ();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -342,9 +342,9 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        fPKBKGBKGEG_ = false;
-        lBCGNOOJDIC_ = false;
-        pLEDFNKONLB_ = 0;
+        eCMEMNPDPFG_ = false;
+        cGDPDGIIDEI_ = false;
+        jANJAALKKPJ_ = 0;
         return this;
       }
 
@@ -379,13 +379,13 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       private void buildPartial0(emu.grasscutter.net.proto.FishingJoyDetailInfo._FishingJoyDetailInfo result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.fPKBKGBKGEG_ = fPKBKGBKGEG_;
+          result.eCMEMNPDPFG_ = eCMEMNPDPFG_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.lBCGNOOJDIC_ = lBCGNOOJDIC_;
+          result.cGDPDGIIDEI_ = cGDPDGIIDEI_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.pLEDFNKONLB_ = pLEDFNKONLB_;
+          result.jANJAALKKPJ_ = jANJAALKKPJ_;
         }
       }
 
@@ -401,14 +401,14 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
 
       public Builder mergeFrom(emu.grasscutter.net.proto.FishingJoyDetailInfo._FishingJoyDetailInfo other) {
         if (other == emu.grasscutter.net.proto.FishingJoyDetailInfo._FishingJoyDetailInfo.getDefaultInstance()) return this;
-        if (other.getFPKBKGBKGEG() != false) {
-          setFPKBKGBKGEG(other.getFPKBKGBKGEG());
+        if (other.getECMEMNPDPFG() != false) {
+          setECMEMNPDPFG(other.getECMEMNPDPFG());
         }
-        if (other.getLBCGNOOJDIC() != false) {
-          setLBCGNOOJDIC(other.getLBCGNOOJDIC());
+        if (other.getCGDPDGIIDEI() != false) {
+          setCGDPDGIIDEI(other.getCGDPDGIIDEI());
         }
-        if (other.getPLEDFNKONLB() != 0) {
-          setPLEDFNKONLB(other.getPLEDFNKONLB());
+        if (other.getJANJAALKKPJ() != 0) {
+          setJANJAALKKPJ(other.getJANJAALKKPJ());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -435,20 +435,20 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
                 done = true;
                 break;
               case 16: {
-                lBCGNOOJDIC_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                eCMEMNPDPFG_ = input.readBool();
+                bitField0_ |= 0x00000001;
                 break;
               } // case 16
               case 56: {
-                pLEDFNKONLB_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+                cGDPDGIIDEI_ = input.readBool();
+                bitField0_ |= 0x00000002;
                 break;
               } // case 56
-              case 160000: {
-                fPKBKGBKGEG_ = input.readBool();
-                bitField0_ |= 0x00000001;
+              case 64: {
+                jANJAALKKPJ_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
                 break;
-              } // case 160000
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -466,98 +466,98 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       }
       private int bitField0_;
 
-      private boolean fPKBKGBKGEG_ ;
+      private boolean eCMEMNPDPFG_ ;
       /**
-       * <code>bool FPKBKGBKGEG = 20000;</code>
-       * @return The fPKBKGBKGEG.
+       * <code>bool ECMEMNPDPFG = 2;</code>
+       * @return The eCMEMNPDPFG.
        */
       @java.lang.Override
-      public boolean getFPKBKGBKGEG() {
-        return fPKBKGBKGEG_;
+      public boolean getECMEMNPDPFG() {
+        return eCMEMNPDPFG_;
       }
       /**
-       * <code>bool FPKBKGBKGEG = 20000;</code>
-       * @param value The fPKBKGBKGEG to set.
+       * <code>bool ECMEMNPDPFG = 2;</code>
+       * @param value The eCMEMNPDPFG to set.
        * @return This builder for chaining.
        */
-      public Builder setFPKBKGBKGEG(boolean value) {
+      public Builder setECMEMNPDPFG(boolean value) {
 
-        fPKBKGBKGEG_ = value;
+        eCMEMNPDPFG_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>bool FPKBKGBKGEG = 20000;</code>
+       * <code>bool ECMEMNPDPFG = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearFPKBKGBKGEG() {
+      public Builder clearECMEMNPDPFG() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        fPKBKGBKGEG_ = false;
+        eCMEMNPDPFG_ = false;
         onChanged();
         return this;
       }
 
-      private boolean lBCGNOOJDIC_ ;
+      private boolean cGDPDGIIDEI_ ;
       /**
-       * <code>bool LBCGNOOJDIC = 2;</code>
-       * @return The lBCGNOOJDIC.
+       * <code>bool CGDPDGIIDEI = 7;</code>
+       * @return The cGDPDGIIDEI.
        */
       @java.lang.Override
-      public boolean getLBCGNOOJDIC() {
-        return lBCGNOOJDIC_;
+      public boolean getCGDPDGIIDEI() {
+        return cGDPDGIIDEI_;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 2;</code>
-       * @param value The lBCGNOOJDIC to set.
+       * <code>bool CGDPDGIIDEI = 7;</code>
+       * @param value The cGDPDGIIDEI to set.
        * @return This builder for chaining.
        */
-      public Builder setLBCGNOOJDIC(boolean value) {
+      public Builder setCGDPDGIIDEI(boolean value) {
 
-        lBCGNOOJDIC_ = value;
+        cGDPDGIIDEI_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>bool LBCGNOOJDIC = 2;</code>
+       * <code>bool CGDPDGIIDEI = 7;</code>
        * @return This builder for chaining.
        */
-      public Builder clearLBCGNOOJDIC() {
+      public Builder clearCGDPDGIIDEI() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        lBCGNOOJDIC_ = false;
+        cGDPDGIIDEI_ = false;
         onChanged();
         return this;
       }
 
-      private int pLEDFNKONLB_ ;
+      private int jANJAALKKPJ_ ;
       /**
-       * <code>uint32 PLEDFNKONLB = 7;</code>
-       * @return The pLEDFNKONLB.
+       * <code>uint32 JANJAALKKPJ = 8;</code>
+       * @return The jANJAALKKPJ.
        */
       @java.lang.Override
-      public int getPLEDFNKONLB() {
-        return pLEDFNKONLB_;
+      public int getJANJAALKKPJ() {
+        return jANJAALKKPJ_;
       }
       /**
-       * <code>uint32 PLEDFNKONLB = 7;</code>
-       * @param value The pLEDFNKONLB to set.
+       * <code>uint32 JANJAALKKPJ = 8;</code>
+       * @param value The jANJAALKKPJ to set.
        * @return This builder for chaining.
        */
-      public Builder setPLEDFNKONLB(int value) {
+      public Builder setJANJAALKKPJ(int value) {
 
-        pLEDFNKONLB_ = value;
+        jANJAALKKPJ_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PLEDFNKONLB = 7;</code>
+       * <code>uint32 JANJAALKKPJ = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPLEDFNKONLB() {
+      public Builder clearJANJAALKKPJ() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        pLEDFNKONLB_ = 0;
+        jANJAALKKPJ_ = 0;
         onChanged();
         return this;
       }
@@ -627,10 +627,10 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\033_FishingJoyDetailInfo.proto\"X\n\025_Fishin" +
-      "gJoyDetailInfo\022\025\n\013FPKBKGBKGEG\030\240\234\001 \001(\010\022\023\n" +
-      "\013LBCGNOOJDIC\030\002 \001(\010\022\023\n\013PLEDFNKONLB\030\007 \001(\rB" +
-      "\033\n\031emu.grasscutter.net.protob\006proto3"
+      "\n\033_FishingJoyDetailInfo.proto\"V\n\025_Fishin" +
+      "gJoyDetailInfo\022\023\n\013ECMEMNPDPFG\030\002 \001(\010\022\023\n\013C" +
+      "GDPDGIIDEI\030\007 \001(\010\022\023\n\013JANJAALKKPJ\030\010 \001(\rB\033\n" +
+      "\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -641,7 +641,7 @@ public final class FishingJoyDetailInfo extends com.google.protobuf.GeneratedFil
     internal_static__FishingJoyDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__FishingJoyDetailInfo_descriptor,
-        new java.lang.String[] { "FPKBKGBKGEG", "LBCGNOOJDIC", "PLEDFNKONLB", });
+        new java.lang.String[] { "ECMEMNPDPFG", "CGDPDGIIDEI", "JANJAALKKPJ", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

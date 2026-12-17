@@ -31,6 +31,12 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
+     * <code>bool is_open = 1;</code>
+     * @return The isOpen.
+     */
+    boolean getIsOpen();
+
+    /**
      * <code>repeated .AsterMidCampInfo camp_list = 2;</code>
      */
     java.util.List<emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo> 
@@ -53,12 +59,6 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
      */
     emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfoOrBuilder getCampListOrBuilder(
         int index);
-
-    /**
-     * <code>bool is_open = 1;</code>
-     * @return The isOpen.
-     */
-    boolean getIsOpen();
 
     /**
      * <code>uint32 collect_count = 3;</code>
@@ -115,6 +115,17 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo.class, emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo.Builder.class);
     }
 
+    public static final int IS_OPEN_FIELD_NUMBER = 1;
+    private boolean isOpen_ = false;
+    /**
+     * <code>bool is_open = 1;</code>
+     * @return The isOpen.
+     */
+    @java.lang.Override
+    public boolean getIsOpen() {
+      return isOpen_;
+    }
+
     public static final int CAMP_LIST_FIELD_NUMBER = 2;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo> campList_;
@@ -154,17 +165,6 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
     public emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfoOrBuilder getCampListOrBuilder(
         int index) {
       return campList_.get(index);
-    }
-
-    public static final int IS_OPEN_FIELD_NUMBER = 1;
-    private boolean isOpen_ = false;
-    /**
-     * <code>bool is_open = 1;</code>
-     * @return The isOpen.
-     */
-    @java.lang.Override
-    public boolean getIsOpen() {
-      return isOpen_;
     }
 
     public static final int COLLECT_COUNT_FIELD_NUMBER = 3;
@@ -264,10 +264,10 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
       }
       emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo other = (emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo) obj;
 
-      if (!getCampListList()
-          .equals(other.getCampListList())) return false;
       if (getIsOpen()
           != other.getIsOpen()) return false;
+      if (!getCampListList()
+          .equals(other.getCampListList())) return false;
       if (getCollectCount()
           != other.getCollectCount()) return false;
       if (getBeginTime()
@@ -283,13 +283,13 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
+      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
+      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
+          getIsOpen());
       if (getCampListCount() > 0) {
         hash = (37 * hash) + CAMP_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getCampListList().hashCode();
       }
-      hash = (37 * hash) + IS_OPEN_FIELD_NUMBER;
-      hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
-          getIsOpen());
       hash = (37 * hash) + COLLECT_COUNT_FIELD_NUMBER;
       hash = (53 * hash) + getCollectCount();
       hash = (37 * hash) + BEGIN_TIME_FIELD_NUMBER;
@@ -425,14 +425,14 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
+        isOpen_ = false;
         if (campListBuilder_ == null) {
           campList_ = java.util.Collections.emptyList();
         } else {
           campList_ = null;
           campListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000001);
-        isOpen_ = false;
+        bitField0_ = (bitField0_ & ~0x00000002);
         collectCount_ = 0;
         beginTime_ = 0;
         return this;
@@ -469,9 +469,9 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo result) {
         if (campListBuilder_ == null) {
-          if (((bitField0_ & 0x00000001) != 0)) {
+          if (((bitField0_ & 0x00000002) != 0)) {
             campList_ = java.util.Collections.unmodifiableList(campList_);
-            bitField0_ = (bitField0_ & ~0x00000001);
+            bitField0_ = (bitField0_ & ~0x00000002);
           }
           result.campList_ = campList_;
         } else {
@@ -481,7 +481,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
 
       private void buildPartial0(emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo result) {
         int from_bitField0_ = bitField0_;
-        if (((from_bitField0_ & 0x00000002) != 0)) {
+        if (((from_bitField0_ & 0x00000001) != 0)) {
           result.isOpen_ = isOpen_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
@@ -504,11 +504,14 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
 
       public Builder mergeFrom(emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo other) {
         if (other == emu.grasscutter.net.proto.AsterMidDetailInfoOuterClass.AsterMidDetailInfo.getDefaultInstance()) return this;
+        if (other.getIsOpen() != false) {
+          setIsOpen(other.getIsOpen());
+        }
         if (campListBuilder_ == null) {
           if (!other.campList_.isEmpty()) {
             if (campList_.isEmpty()) {
               campList_ = other.campList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
             } else {
               ensureCampListIsMutable();
               campList_.addAll(other.campList_);
@@ -521,7 +524,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
               campListBuilder_.dispose();
               campListBuilder_ = null;
               campList_ = other.campList_;
-              bitField0_ = (bitField0_ & ~0x00000001);
+              bitField0_ = (bitField0_ & ~0x00000002);
               campListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetCampListFieldBuilder() : null;
@@ -529,9 +532,6 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
               campListBuilder_.addAllMessages(other.campList_);
             }
           }
-        }
-        if (other.getIsOpen() != false) {
-          setIsOpen(other.getIsOpen());
         }
         if (other.getCollectCount() != 0) {
           setCollectCount(other.getCollectCount());
@@ -565,7 +565,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
                 break;
               case 8: {
                 isOpen_ = input.readBool();
-                bitField0_ |= 0x00000002;
+                bitField0_ |= 0x00000001;
                 break;
               } // case 8
               case 18: {
@@ -608,12 +608,44 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
       }
       private int bitField0_;
 
+      private boolean isOpen_ ;
+      /**
+       * <code>bool is_open = 1;</code>
+       * @return The isOpen.
+       */
+      @java.lang.Override
+      public boolean getIsOpen() {
+        return isOpen_;
+      }
+      /**
+       * <code>bool is_open = 1;</code>
+       * @param value The isOpen to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIsOpen(boolean value) {
+
+        isOpen_ = value;
+        bitField0_ |= 0x00000001;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>bool is_open = 1;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIsOpen() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        isOpen_ = false;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo> campList_ =
         java.util.Collections.emptyList();
       private void ensureCampListIsMutable() {
-        if (!((bitField0_ & 0x00000001) != 0)) {
+        if (!((bitField0_ & 0x00000002) != 0)) {
           campList_ = new java.util.ArrayList<emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo>(campList_);
-          bitField0_ |= 0x00000001;
+          bitField0_ |= 0x00000002;
          }
       }
 
@@ -757,7 +789,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
       public Builder clearCampList() {
         if (campListBuilder_ == null) {
           campList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000001);
+          bitField0_ = (bitField0_ & ~0x00000002);
           onChanged();
         } else {
           campListBuilder_.clear();
@@ -834,44 +866,12 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
           campListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo, emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfo.Builder, emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.AsterMidCampInfoOrBuilder>(
                   campList_,
-                  ((bitField0_ & 0x00000001) != 0),
+                  ((bitField0_ & 0x00000002) != 0),
                   getParentForChildren(),
                   isClean());
           campList_ = null;
         }
         return campListBuilder_;
-      }
-
-      private boolean isOpen_ ;
-      /**
-       * <code>bool is_open = 1;</code>
-       * @return The isOpen.
-       */
-      @java.lang.Override
-      public boolean getIsOpen() {
-        return isOpen_;
-      }
-      /**
-       * <code>bool is_open = 1;</code>
-       * @param value The isOpen to set.
-       * @return This builder for chaining.
-       */
-      public Builder setIsOpen(boolean value) {
-
-        isOpen_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>bool is_open = 1;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearIsOpen() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        isOpen_ = false;
-        onChanged();
-        return this;
       }
 
       private int collectCount_ ;
@@ -1004,9 +1004,9 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
   static {
     java.lang.String[] descriptorData = {
       "\n\030AsterMidDetailInfo.proto\032\026AsterMidCamp" +
-      "Info.proto\"v\n\022AsterMidDetailInfo\022$\n\tcamp" +
-      "_list\030\002 \003(\0132\021.AsterMidCampInfo\022\017\n\007is_ope" +
-      "n\030\001 \001(\010\022\025\n\rcollect_count\030\003 \001(\r\022\022\n\nbegin_" +
+      "Info.proto\"v\n\022AsterMidDetailInfo\022\017\n\007is_o" +
+      "pen\030\001 \001(\010\022$\n\tcamp_list\030\002 \003(\0132\021.AsterMidC" +
+      "ampInfo\022\025\n\rcollect_count\030\003 \001(\r\022\022\n\nbegin_" +
       "time\030\004 \001(\rB\033\n\031emu.grasscutter.net.protob" +
       "\006proto3"
     };
@@ -1020,7 +1020,7 @@ public final class AsterMidDetailInfoOuterClass extends com.google.protobuf.Gene
     internal_static_AsterMidDetailInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_AsterMidDetailInfo_descriptor,
-        new java.lang.String[] { "CampList", "IsOpen", "CollectCount", "BeginTime", });
+        new java.lang.String[] { "IsOpen", "CampList", "CollectCount", "BeginTime", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.AsterMidCampInfoOuterClass.getDescriptor();
   }

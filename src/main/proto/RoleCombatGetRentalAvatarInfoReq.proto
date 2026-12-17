@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "RoleCombatRentalAvatarQuery.proto";
+
+// CmdId: 929
+message RoleCombatGetRentalAvatarInfoReq {
+  bool is_for_selection = 1;
+  repeated RoleCombatRentalAvatarQuery rental_avatar_query_list = 5;
+}

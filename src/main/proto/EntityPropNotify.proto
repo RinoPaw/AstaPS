@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "PropValue.proto";
+
+// CmdId: 29382
+message EntityPropNotify {
+  uint32 entity_id = 4;
+  map<uint32, PropValue> prop_map = 8;
+}

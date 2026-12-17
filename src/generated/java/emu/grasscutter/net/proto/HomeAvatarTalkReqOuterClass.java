@@ -31,18 +31,22 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>uint32 talk_id = 1;</code>
+     * <code>uint32 talk_id = 8;</code>
      * @return The talkId.
      */
     int getTalkId();
 
     /**
-     * <code>uint32 avatar_id = 8;</code>
+     * <code>uint32 avatar_id = 14;</code>
      * @return The avatarId.
      */
     int getAvatarId();
   }
   /**
+   * <pre>
+   * CmdId: 7849
+   * </pre>
+   *
    * Protobuf type {@code HomeAvatarTalkReq}
    */
   public static final class HomeAvatarTalkReq extends
@@ -84,10 +88,10 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
               emu.grasscutter.net.proto.HomeAvatarTalkReqOuterClass.HomeAvatarTalkReq.class, emu.grasscutter.net.proto.HomeAvatarTalkReqOuterClass.HomeAvatarTalkReq.Builder.class);
     }
 
-    public static final int TALK_ID_FIELD_NUMBER = 1;
+    public static final int TALK_ID_FIELD_NUMBER = 8;
     private int talkId_ = 0;
     /**
-     * <code>uint32 talk_id = 1;</code>
+     * <code>uint32 talk_id = 8;</code>
      * @return The talkId.
      */
     @java.lang.Override
@@ -95,10 +99,10 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
       return talkId_;
     }
 
-    public static final int AVATAR_ID_FIELD_NUMBER = 8;
+    public static final int AVATAR_ID_FIELD_NUMBER = 14;
     private int avatarId_ = 0;
     /**
-     * <code>uint32 avatar_id = 8;</code>
+     * <code>uint32 avatar_id = 14;</code>
      * @return The avatarId.
      */
     @java.lang.Override
@@ -121,10 +125,10 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       if (talkId_ != 0) {
-        output.writeUInt32(1, talkId_);
+        output.writeUInt32(8, talkId_);
       }
       if (avatarId_ != 0) {
-        output.writeUInt32(8, avatarId_);
+        output.writeUInt32(14, avatarId_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -132,11 +136,11 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
       int size = 0;
       if (talkId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(1, talkId_);
+          .computeUInt32Size(8, talkId_);
       }
       if (avatarId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, avatarId_);
+          .computeUInt32Size(14, avatarId_);
       }
       return size;
     }
@@ -279,6 +283,10 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 7849
+     * </pre>
+     *
      * Protobuf type {@code HomeAvatarTalkReq}
      */
     public static final class Builder extends
@@ -397,16 +405,16 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 8: {
+              case 64: {
                 talkId_ = input.readUInt32();
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 8
-              case 64: {
+              } // case 64
+              case 112: {
                 avatarId_ = input.readUInt32();
                 bitField0_ |= 0x00000002;
                 break;
-              } // case 64
+              } // case 112
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -426,7 +434,7 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
 
       private int talkId_ ;
       /**
-       * <code>uint32 talk_id = 1;</code>
+       * <code>uint32 talk_id = 8;</code>
        * @return The talkId.
        */
       @java.lang.Override
@@ -434,7 +442,7 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
         return talkId_;
       }
       /**
-       * <code>uint32 talk_id = 1;</code>
+       * <code>uint32 talk_id = 8;</code>
        * @param value The talkId to set.
        * @return This builder for chaining.
        */
@@ -446,7 +454,7 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 talk_id = 1;</code>
+       * <code>uint32 talk_id = 8;</code>
        * @return This builder for chaining.
        */
       public Builder clearTalkId() {
@@ -458,7 +466,7 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
 
       private int avatarId_ ;
       /**
-       * <code>uint32 avatar_id = 8;</code>
+       * <code>uint32 avatar_id = 14;</code>
        * @return The avatarId.
        */
       @java.lang.Override
@@ -466,7 +474,7 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
         return avatarId_;
       }
       /**
-       * <code>uint32 avatar_id = 8;</code>
+       * <code>uint32 avatar_id = 14;</code>
        * @param value The avatarId to set.
        * @return This builder for chaining.
        */
@@ -478,7 +486,7 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
         return this;
       }
       /**
-       * <code>uint32 avatar_id = 8;</code>
+       * <code>uint32 avatar_id = 14;</code>
        * @return This builder for chaining.
        */
       public Builder clearAvatarId() {
@@ -554,7 +562,7 @@ public final class HomeAvatarTalkReqOuterClass extends com.google.protobuf.Gener
   static {
     java.lang.String[] descriptorData = {
       "\n\027HomeAvatarTalkReq.proto\"7\n\021HomeAvatarT" +
-      "alkReq\022\017\n\007talk_id\030\001 \001(\r\022\021\n\tavatar_id\030\010 \001" +
+      "alkReq\022\017\n\007talk_id\030\010 \001(\r\022\021\n\tavatar_id\030\016 \001" +
       "(\rB\033\n\031emu.grasscutter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor

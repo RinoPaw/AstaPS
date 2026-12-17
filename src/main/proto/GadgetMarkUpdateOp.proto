@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum GadgetMarkUpdateOp {
+  GadgetMarkUpdateOp_GADGET_MARK_UPDATE_OP_NONE = 0;
+  GadgetMarkUpdateOp_GADGET_MARK_UPDATE_OP_ADD = 1;
+  GadgetMarkUpdateOp_GADGET_MARK_UPDATE_OP_REMOVE = 2;
+}

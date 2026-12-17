@@ -37,16 +37,10 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
     int getLevelId();
 
     /**
-     * <code>uint32 PFEPGBGJJMM = 20000;</code>
-     * @return The pFEPGBGJJMM.
+     * <code>uint32 difficulty = 2;</code>
+     * @return The difficulty.
      */
-    int getPFEPGBGJJMM();
-
-    /**
-     * <code>uint32 FFDJNIKMFFC = 20001;</code>
-     * @return The fFDJNIKMFFC.
-     */
-    int getFFDJNIKMFFC();
+    int getDifficulty();
 
     /**
      * <code>uint32 score = 3;</code>
@@ -61,10 +55,16 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
     boolean getIsNewRecord();
 
     /**
-     * <code>uint32 difficulty = 2;</code>
-     * @return The difficulty.
+     * <code>uint32 OLNHIJGKAGG = 5;</code>
+     * @return The oLNHIJGKAGG.
      */
-    int getDifficulty();
+    int getOLNHIJGKAGG();
+
+    /**
+     * <code>uint32 NHIGDLCNFLH = 6;</code>
+     * @return The nHIGDLCNFLH.
+     */
+    int getNHIGDLCNFLH();
   }
   /**
    * Protobuf type {@code _FilmfestBattleSettleInfo}
@@ -119,26 +119,15 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
       return levelId_;
     }
 
-    public static final int PFEPGBGJJMM_FIELD_NUMBER = 20000;
-    private int pFEPGBGJJMM_ = 0;
+    public static final int DIFFICULTY_FIELD_NUMBER = 2;
+    private int difficulty_ = 0;
     /**
-     * <code>uint32 PFEPGBGJJMM = 20000;</code>
-     * @return The pFEPGBGJJMM.
+     * <code>uint32 difficulty = 2;</code>
+     * @return The difficulty.
      */
     @java.lang.Override
-    public int getPFEPGBGJJMM() {
-      return pFEPGBGJJMM_;
-    }
-
-    public static final int FFDJNIKMFFC_FIELD_NUMBER = 20001;
-    private int fFDJNIKMFFC_ = 0;
-    /**
-     * <code>uint32 FFDJNIKMFFC = 20001;</code>
-     * @return The fFDJNIKMFFC.
-     */
-    @java.lang.Override
-    public int getFFDJNIKMFFC() {
-      return fFDJNIKMFFC_;
+    public int getDifficulty() {
+      return difficulty_;
     }
 
     public static final int SCORE_FIELD_NUMBER = 3;
@@ -163,15 +152,26 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
       return isNewRecord_;
     }
 
-    public static final int DIFFICULTY_FIELD_NUMBER = 2;
-    private int difficulty_ = 0;
+    public static final int OLNHIJGKAGG_FIELD_NUMBER = 5;
+    private int oLNHIJGKAGG_ = 0;
     /**
-     * <code>uint32 difficulty = 2;</code>
-     * @return The difficulty.
+     * <code>uint32 OLNHIJGKAGG = 5;</code>
+     * @return The oLNHIJGKAGG.
      */
     @java.lang.Override
-    public int getDifficulty() {
-      return difficulty_;
+    public int getOLNHIJGKAGG() {
+      return oLNHIJGKAGG_;
+    }
+
+    public static final int NHIGDLCNFLH_FIELD_NUMBER = 6;
+    private int nHIGDLCNFLH_ = 0;
+    /**
+     * <code>uint32 NHIGDLCNFLH = 6;</code>
+     * @return The nHIGDLCNFLH.
+     */
+    @java.lang.Override
+    public int getNHIGDLCNFLH() {
+      return nHIGDLCNFLH_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -200,11 +200,11 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
       if (isNewRecord_ != false) {
         output.writeBool(4, isNewRecord_);
       }
-      if (pFEPGBGJJMM_ != 0) {
-        output.writeUInt32(20000, pFEPGBGJJMM_);
+      if (oLNHIJGKAGG_ != 0) {
+        output.writeUInt32(5, oLNHIJGKAGG_);
       }
-      if (fFDJNIKMFFC_ != 0) {
-        output.writeUInt32(20001, fFDJNIKMFFC_);
+      if (nHIGDLCNFLH_ != 0) {
+        output.writeUInt32(6, nHIGDLCNFLH_);
       }
       getUnknownFields().writeTo(output);
     }
@@ -226,13 +226,13 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
         size += com.google.protobuf.CodedOutputStream
           .computeBoolSize(4, isNewRecord_);
       }
-      if (pFEPGBGJJMM_ != 0) {
+      if (oLNHIJGKAGG_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20000, pFEPGBGJJMM_);
+          .computeUInt32Size(5, oLNHIJGKAGG_);
       }
-      if (fFDJNIKMFFC_ != 0) {
+      if (nHIGDLCNFLH_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(20001, fFDJNIKMFFC_);
+          .computeUInt32Size(6, nHIGDLCNFLH_);
       }
       return size;
     }
@@ -260,16 +260,16 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
 
       if (getLevelId()
           != other.getLevelId()) return false;
-      if (getPFEPGBGJJMM()
-          != other.getPFEPGBGJJMM()) return false;
-      if (getFFDJNIKMFFC()
-          != other.getFFDJNIKMFFC()) return false;
+      if (getDifficulty()
+          != other.getDifficulty()) return false;
       if (getScore()
           != other.getScore()) return false;
       if (getIsNewRecord()
           != other.getIsNewRecord()) return false;
-      if (getDifficulty()
-          != other.getDifficulty()) return false;
+      if (getOLNHIJGKAGG()
+          != other.getOLNHIJGKAGG()) return false;
+      if (getNHIGDLCNFLH()
+          != other.getNHIGDLCNFLH()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -283,17 +283,17 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
       hash = (19 * hash) + getDescriptor().hashCode();
       hash = (37 * hash) + LEVEL_ID_FIELD_NUMBER;
       hash = (53 * hash) + getLevelId();
-      hash = (37 * hash) + PFEPGBGJJMM_FIELD_NUMBER;
-      hash = (53 * hash) + getPFEPGBGJJMM();
-      hash = (37 * hash) + FFDJNIKMFFC_FIELD_NUMBER;
-      hash = (53 * hash) + getFFDJNIKMFFC();
+      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
+      hash = (53 * hash) + getDifficulty();
       hash = (37 * hash) + SCORE_FIELD_NUMBER;
       hash = (53 * hash) + getScore();
       hash = (37 * hash) + IS_NEW_RECORD_FIELD_NUMBER;
       hash = (53 * hash) + com.google.protobuf.Internal.hashBoolean(
           getIsNewRecord());
-      hash = (37 * hash) + DIFFICULTY_FIELD_NUMBER;
-      hash = (53 * hash) + getDifficulty();
+      hash = (37 * hash) + OLNHIJGKAGG_FIELD_NUMBER;
+      hash = (53 * hash) + getOLNHIJGKAGG();
+      hash = (37 * hash) + NHIGDLCNFLH_FIELD_NUMBER;
+      hash = (53 * hash) + getNHIGDLCNFLH();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -426,11 +426,11 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
         super.clear();
         bitField0_ = 0;
         levelId_ = 0;
-        pFEPGBGJJMM_ = 0;
-        fFDJNIKMFFC_ = 0;
+        difficulty_ = 0;
         score_ = 0;
         isNewRecord_ = false;
-        difficulty_ = 0;
+        oLNHIJGKAGG_ = 0;
+        nHIGDLCNFLH_ = 0;
         return this;
       }
 
@@ -468,19 +468,19 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
           result.levelId_ = levelId_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.pFEPGBGJJMM_ = pFEPGBGJJMM_;
+          result.difficulty_ = difficulty_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.fFDJNIKMFFC_ = fFDJNIKMFFC_;
-        }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.score_ = score_;
         }
-        if (((from_bitField0_ & 0x00000010) != 0)) {
+        if (((from_bitField0_ & 0x00000008) != 0)) {
           result.isNewRecord_ = isNewRecord_;
         }
+        if (((from_bitField0_ & 0x00000010) != 0)) {
+          result.oLNHIJGKAGG_ = oLNHIJGKAGG_;
+        }
         if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.difficulty_ = difficulty_;
+          result.nHIGDLCNFLH_ = nHIGDLCNFLH_;
         }
       }
 
@@ -499,11 +499,8 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
         if (other.getLevelId() != 0) {
           setLevelId(other.getLevelId());
         }
-        if (other.getPFEPGBGJJMM() != 0) {
-          setPFEPGBGJJMM(other.getPFEPGBGJJMM());
-        }
-        if (other.getFFDJNIKMFFC() != 0) {
-          setFFDJNIKMFFC(other.getFFDJNIKMFFC());
+        if (other.getDifficulty() != 0) {
+          setDifficulty(other.getDifficulty());
         }
         if (other.getScore() != 0) {
           setScore(other.getScore());
@@ -511,8 +508,11 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
         if (other.getIsNewRecord() != false) {
           setIsNewRecord(other.getIsNewRecord());
         }
-        if (other.getDifficulty() != 0) {
-          setDifficulty(other.getDifficulty());
+        if (other.getOLNHIJGKAGG() != 0) {
+          setOLNHIJGKAGG(other.getOLNHIJGKAGG());
+        }
+        if (other.getNHIGDLCNFLH() != 0) {
+          setNHIGDLCNFLH(other.getNHIGDLCNFLH());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -545,29 +545,29 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
               } // case 8
               case 16: {
                 difficulty_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
+                bitField0_ |= 0x00000002;
                 break;
               } // case 16
               case 24: {
                 score_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
+                bitField0_ |= 0x00000004;
                 break;
               } // case 24
               case 32: {
                 isNewRecord_ = input.readBool();
-                bitField0_ |= 0x00000010;
+                bitField0_ |= 0x00000008;
                 break;
               } // case 32
-              case 160000: {
-                pFEPGBGJJMM_ = input.readUInt32();
-                bitField0_ |= 0x00000002;
+              case 40: {
+                oLNHIJGKAGG_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
                 break;
-              } // case 160000
-              case 160008: {
-                fFDJNIKMFFC_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
+              } // case 40
+              case 48: {
+                nHIGDLCNFLH_ = input.readUInt32();
+                bitField0_ |= 0x00000020;
                 break;
-              } // case 160008
+              } // case 48
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -617,66 +617,34 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
         return this;
       }
 
-      private int pFEPGBGJJMM_ ;
+      private int difficulty_ ;
       /**
-       * <code>uint32 PFEPGBGJJMM = 20000;</code>
-       * @return The pFEPGBGJJMM.
+       * <code>uint32 difficulty = 2;</code>
+       * @return The difficulty.
        */
       @java.lang.Override
-      public int getPFEPGBGJJMM() {
-        return pFEPGBGJJMM_;
+      public int getDifficulty() {
+        return difficulty_;
       }
       /**
-       * <code>uint32 PFEPGBGJJMM = 20000;</code>
-       * @param value The pFEPGBGJJMM to set.
+       * <code>uint32 difficulty = 2;</code>
+       * @param value The difficulty to set.
        * @return This builder for chaining.
        */
-      public Builder setPFEPGBGJJMM(int value) {
+      public Builder setDifficulty(int value) {
 
-        pFEPGBGJJMM_ = value;
+        difficulty_ = value;
         bitField0_ |= 0x00000002;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 PFEPGBGJJMM = 20000;</code>
+       * <code>uint32 difficulty = 2;</code>
        * @return This builder for chaining.
        */
-      public Builder clearPFEPGBGJJMM() {
+      public Builder clearDifficulty() {
         bitField0_ = (bitField0_ & ~0x00000002);
-        pFEPGBGJJMM_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int fFDJNIKMFFC_ ;
-      /**
-       * <code>uint32 FFDJNIKMFFC = 20001;</code>
-       * @return The fFDJNIKMFFC.
-       */
-      @java.lang.Override
-      public int getFFDJNIKMFFC() {
-        return fFDJNIKMFFC_;
-      }
-      /**
-       * <code>uint32 FFDJNIKMFFC = 20001;</code>
-       * @param value The fFDJNIKMFFC to set.
-       * @return This builder for chaining.
-       */
-      public Builder setFFDJNIKMFFC(int value) {
-
-        fFDJNIKMFFC_ = value;
-        bitField0_ |= 0x00000004;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 FFDJNIKMFFC = 20001;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearFFDJNIKMFFC() {
-        bitField0_ = (bitField0_ & ~0x00000004);
-        fFDJNIKMFFC_ = 0;
+        difficulty_ = 0;
         onChanged();
         return this;
       }
@@ -698,7 +666,7 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
       public Builder setScore(int value) {
 
         score_ = value;
-        bitField0_ |= 0x00000008;
+        bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
@@ -707,7 +675,7 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearScore() {
-        bitField0_ = (bitField0_ & ~0x00000008);
+        bitField0_ = (bitField0_ & ~0x00000004);
         score_ = 0;
         onChanged();
         return this;
@@ -730,7 +698,7 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
       public Builder setIsNewRecord(boolean value) {
 
         isNewRecord_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000008;
         onChanged();
         return this;
       }
@@ -739,40 +707,72 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
        * @return This builder for chaining.
        */
       public Builder clearIsNewRecord() {
-        bitField0_ = (bitField0_ & ~0x00000010);
+        bitField0_ = (bitField0_ & ~0x00000008);
         isNewRecord_ = false;
         onChanged();
         return this;
       }
 
-      private int difficulty_ ;
+      private int oLNHIJGKAGG_ ;
       /**
-       * <code>uint32 difficulty = 2;</code>
-       * @return The difficulty.
+       * <code>uint32 OLNHIJGKAGG = 5;</code>
+       * @return The oLNHIJGKAGG.
        */
       @java.lang.Override
-      public int getDifficulty() {
-        return difficulty_;
+      public int getOLNHIJGKAGG() {
+        return oLNHIJGKAGG_;
       }
       /**
-       * <code>uint32 difficulty = 2;</code>
-       * @param value The difficulty to set.
+       * <code>uint32 OLNHIJGKAGG = 5;</code>
+       * @param value The oLNHIJGKAGG to set.
        * @return This builder for chaining.
        */
-      public Builder setDifficulty(int value) {
+      public Builder setOLNHIJGKAGG(int value) {
 
-        difficulty_ = value;
+        oLNHIJGKAGG_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 OLNHIJGKAGG = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearOLNHIJGKAGG() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        oLNHIJGKAGG_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int nHIGDLCNFLH_ ;
+      /**
+       * <code>uint32 NHIGDLCNFLH = 6;</code>
+       * @return The nHIGDLCNFLH.
+       */
+      @java.lang.Override
+      public int getNHIGDLCNFLH() {
+        return nHIGDLCNFLH_;
+      }
+      /**
+       * <code>uint32 NHIGDLCNFLH = 6;</code>
+       * @param value The nHIGDLCNFLH to set.
+       * @return This builder for chaining.
+       */
+      public Builder setNHIGDLCNFLH(int value) {
+
+        nHIGDLCNFLH_ = value;
         bitField0_ |= 0x00000020;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 difficulty = 2;</code>
+       * <code>uint32 NHIGDLCNFLH = 6;</code>
        * @return This builder for chaining.
        */
-      public Builder clearDifficulty() {
+      public Builder clearNHIGDLCNFLH() {
         bitField0_ = (bitField0_ & ~0x00000020);
-        difficulty_ = 0;
+        nHIGDLCNFLH_ = 0;
         onChanged();
         return this;
       }
@@ -842,12 +842,12 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\037_FilmfestBattleSettleInfo.proto\"\225\001\n\031_F" +
+      "\n\037_FilmfestBattleSettleInfo.proto\"\221\001\n\031_F" +
       "ilmfestBattleSettleInfo\022\020\n\010level_id\030\001 \001(" +
-      "\r\022\025\n\013PFEPGBGJJMM\030\240\234\001 \001(\r\022\025\n\013FFDJNIKMFFC\030" +
-      "\241\234\001 \001(\r\022\r\n\005score\030\003 \001(\r\022\025\n\ris_new_record\030" +
-      "\004 \001(\010\022\022\n\ndifficulty\030\002 \001(\rB\033\n\031emu.grasscu" +
-      "tter.net.protob\006proto3"
+      "\r\022\022\n\ndifficulty\030\002 \001(\r\022\r\n\005score\030\003 \001(\r\022\025\n\r" +
+      "is_new_record\030\004 \001(\010\022\023\n\013OLNHIJGKAGG\030\005 \001(\r" +
+      "\022\023\n\013NHIGDLCNFLH\030\006 \001(\rB\033\n\031emu.grasscutter" +
+      ".net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -858,7 +858,7 @@ public final class FilmfestBattleSettleInfo extends com.google.protobuf.Generate
     internal_static__FilmfestBattleSettleInfo_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static__FilmfestBattleSettleInfo_descriptor,
-        new java.lang.String[] { "LevelId", "PFEPGBGJJMM", "FFDJNIKMFFC", "Score", "IsNewRecord", "Difficulty", });
+        new java.lang.String[] { "LevelId", "Difficulty", "Score", "IsNewRecord", "OLNHIJGKAGG", "NHIGDLCNFLH", });
     descriptor.resolveAllFeaturesImmutable();
   }
 

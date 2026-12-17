@@ -31,120 +31,124 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated string EEOIMNHKALK = 14;</code>
-     * @return A list containing the eEOIMNHKALK.
+     * <code>uint32 move_reliable_seq = 1;</code>
+     * @return The moveReliableSeq.
      */
-    java.util.List<java.lang.String>
-        getEEOIMNHKALKList();
-    /**
-     * <code>repeated string EEOIMNHKALK = 14;</code>
-     * @return The count of eEOIMNHKALK.
-     */
-    int getEEOIMNHKALKCount();
-    /**
-     * <code>repeated string EEOIMNHKALK = 14;</code>
-     * @param index The index of the element to return.
-     * @return The eEOIMNHKALK at the given index.
-     */
-    java.lang.String getEEOIMNHKALK(int index);
-    /**
-     * <code>repeated string EEOIMNHKALK = 14;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the eEOIMNHKALK at the given index.
-     */
-    com.google.protobuf.ByteString
-        getEEOIMNHKALKBytes(int index);
+    int getMoveReliableSeq();
 
     /**
-     * <code>string attack_tag = 11;</code>
+     * <code>string attack_tag = 3;</code>
      * @return The attackTag.
      */
     java.lang.String getAttackTag();
     /**
-     * <code>string attack_tag = 11;</code>
+     * <code>string attack_tag = 3;</code>
      * @return The bytes for attackTag.
      */
     com.google.protobuf.ByteString
         getAttackTagBytes();
 
     /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> 
-        getServerBuffListList();
-    /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index);
-    /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    int getServerBuffListCount();
-    /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
-        getServerBuffListOrBuilderList();
-    /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
-        int index);
-
-    /**
-     * <code>uint32 entity_id = 10;</code>
+     * <code>uint32 entity_id = 4;</code>
      * @return The entityId.
      */
     int getEntityId();
 
     /**
-     * <code>uint32 source_entity_id = 7;</code>
-     * @return The sourceEntityId.
+     * <code>repeated string IDPMHGPFMIG = 5;</code>
+     * @return A list containing the iDPMHGPFMIG.
      */
-    int getSourceEntityId();
+    java.util.List<java.lang.String>
+        getIDPMHGPFMIGList();
+    /**
+     * <code>repeated string IDPMHGPFMIG = 5;</code>
+     * @return The count of iDPMHGPFMIG.
+     */
+    int getIDPMHGPFMIGCount();
+    /**
+     * <code>repeated string IDPMHGPFMIG = 5;</code>
+     * @param index The index of the element to return.
+     * @return The iDPMHGPFMIG at the given index.
+     */
+    java.lang.String getIDPMHGPFMIG(int index);
+    /**
+     * <code>repeated string IDPMHGPFMIG = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the iDPMHGPFMIG at the given index.
+     */
+    com.google.protobuf.ByteString
+        getIDPMHGPFMIGBytes(int index);
 
     /**
-     * <code>uint32 client_sequence_id = 4;</code>
-     * @return The clientSequenceId.
-     */
-    int getClientSequenceId();
-
-    /**
-     * <code>uint32 move_reliable_seq = 2;</code>
-     * @return The moveReliableSeq.
-     */
-    int getMoveReliableSeq();
-
-    /**
-     * <code>uint32 life_state = 13;</code>
+     * <code>uint32 life_state = 6;</code>
      * @return The lifeState.
      */
     int getLifeState();
 
     /**
-     * <code>uint32 AFPBFDHCDNK = 8;</code>
-     * @return The aFPBFDHCDNK.
-     */
-    int getAFPBFDHCDNK();
-
-    /**
-     * <code>uint32 LDAODDFLPGB = 15;</code>
-     * @return The lDAODDFLPGB.
-     */
-    int getLDAODDFLPGB();
-
-    /**
-     * <code>.PlayerDieType die_type = 9;</code>
+     * <code>.PlayerDieType die_type = 8;</code>
      * @return The enum numeric value on the wire for dieType.
      */
     int getDieTypeValue();
     /**
-     * <code>.PlayerDieType die_type = 9;</code>
+     * <code>.PlayerDieType die_type = 8;</code>
      * @return The dieType.
      */
     emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType();
+
+    /**
+     * <code>uint32 client_sequence_id = 9;</code>
+     * @return The clientSequenceId.
+     */
+    int getClientSequenceId();
+
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> 
+        getServerBuffListList();
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index);
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    int getServerBuffListCount();
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
+        getServerBuffListOrBuilderList();
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
+        int index);
+
+    /**
+     * <code>uint32 hit_pos_type = 11;</code>
+     * @return The hitPosType.
+     */
+    int getHitPosType();
+
+    /**
+     * <code>uint32 JLOHONCHFPK = 12;</code>
+     * @return The jLOHONCHFPK.
+     */
+    int getJLOHONCHFPK();
+
+    /**
+     * <code>uint32 source_entity_id = 15;</code>
+     * @return The sourceEntityId.
+     */
+    int getSourceEntityId();
   }
   /**
+   * <pre>
+   * CmdId: 27852
+   * </pre>
+   *
    * Protobuf type {@code LifeStateChangeNotify}
    */
   public static final class LifeStateChangeNotify extends
@@ -166,11 +170,11 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       super(builder);
     }
     private LifeStateChangeNotify() {
-      eEOIMNHKALK_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
       attackTag_ = "";
-      serverBuffList_ = java.util.Collections.emptyList();
+      iDPMHGPFMIG_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
       dieType_ = 0;
+      serverBuffList_ = java.util.Collections.emptyList();
     }
 
     public static final com.google.protobuf.Descriptors.Descriptor
@@ -191,48 +195,22 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
               emu.grasscutter.net.proto.LifeStateChangeNotifyOuterClass.LifeStateChangeNotify.class, emu.grasscutter.net.proto.LifeStateChangeNotifyOuterClass.LifeStateChangeNotify.Builder.class);
     }
 
-    public static final int EEOIMNHKALK_FIELD_NUMBER = 14;
-    @SuppressWarnings("serial")
-    private com.google.protobuf.LazyStringArrayList eEOIMNHKALK_ =
-        com.google.protobuf.LazyStringArrayList.emptyList();
+    public static final int MOVE_RELIABLE_SEQ_FIELD_NUMBER = 1;
+    private int moveReliableSeq_ = 0;
     /**
-     * <code>repeated string EEOIMNHKALK = 14;</code>
-     * @return A list containing the eEOIMNHKALK.
+     * <code>uint32 move_reliable_seq = 1;</code>
+     * @return The moveReliableSeq.
      */
-    public com.google.protobuf.ProtocolStringList
-        getEEOIMNHKALKList() {
-      return eEOIMNHKALK_;
-    }
-    /**
-     * <code>repeated string EEOIMNHKALK = 14;</code>
-     * @return The count of eEOIMNHKALK.
-     */
-    public int getEEOIMNHKALKCount() {
-      return eEOIMNHKALK_.size();
-    }
-    /**
-     * <code>repeated string EEOIMNHKALK = 14;</code>
-     * @param index The index of the element to return.
-     * @return The eEOIMNHKALK at the given index.
-     */
-    public java.lang.String getEEOIMNHKALK(int index) {
-      return eEOIMNHKALK_.get(index);
-    }
-    /**
-     * <code>repeated string EEOIMNHKALK = 14;</code>
-     * @param index The index of the value to return.
-     * @return The bytes of the eEOIMNHKALK at the given index.
-     */
-    public com.google.protobuf.ByteString
-        getEEOIMNHKALKBytes(int index) {
-      return eEOIMNHKALK_.getByteString(index);
+    @java.lang.Override
+    public int getMoveReliableSeq() {
+      return moveReliableSeq_;
     }
 
-    public static final int ATTACK_TAG_FIELD_NUMBER = 11;
+    public static final int ATTACK_TAG_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private volatile java.lang.Object attackTag_ = "";
     /**
-     * <code>string attack_tag = 11;</code>
+     * <code>string attack_tag = 3;</code>
      * @return The attackTag.
      */
     @java.lang.Override
@@ -249,7 +227,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       }
     }
     /**
-     * <code>string attack_tag = 11;</code>
+     * <code>string attack_tag = 3;</code>
      * @return The bytes for attackTag.
      */
     @java.lang.Override
@@ -267,51 +245,10 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       }
     }
 
-    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 1;
-    @SuppressWarnings("serial")
-    private java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_;
-    /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
-      return serverBuffList_;
-    }
-    /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    @java.lang.Override
-    public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
-        getServerBuffListOrBuilderList() {
-      return serverBuffList_;
-    }
-    /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    @java.lang.Override
-    public int getServerBuffListCount() {
-      return serverBuffList_.size();
-    }
-    /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
-      return serverBuffList_.get(index);
-    }
-    /**
-     * <code>repeated .ServerBuff server_buff_list = 1;</code>
-     */
-    @java.lang.Override
-    public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
-        int index) {
-      return serverBuffList_.get(index);
-    }
-
-    public static final int ENTITY_ID_FIELD_NUMBER = 10;
+    public static final int ENTITY_ID_FIELD_NUMBER = 4;
     private int entityId_ = 0;
     /**
-     * <code>uint32 entity_id = 10;</code>
+     * <code>uint32 entity_id = 4;</code>
      * @return The entityId.
      */
     @java.lang.Override
@@ -319,43 +256,47 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       return entityId_;
     }
 
-    public static final int SOURCE_ENTITY_ID_FIELD_NUMBER = 7;
-    private int sourceEntityId_ = 0;
+    public static final int IDPMHGPFMIG_FIELD_NUMBER = 5;
+    @SuppressWarnings("serial")
+    private com.google.protobuf.LazyStringArrayList iDPMHGPFMIG_ =
+        com.google.protobuf.LazyStringArrayList.emptyList();
     /**
-     * <code>uint32 source_entity_id = 7;</code>
-     * @return The sourceEntityId.
+     * <code>repeated string IDPMHGPFMIG = 5;</code>
+     * @return A list containing the iDPMHGPFMIG.
      */
-    @java.lang.Override
-    public int getSourceEntityId() {
-      return sourceEntityId_;
+    public com.google.protobuf.ProtocolStringList
+        getIDPMHGPFMIGList() {
+      return iDPMHGPFMIG_;
+    }
+    /**
+     * <code>repeated string IDPMHGPFMIG = 5;</code>
+     * @return The count of iDPMHGPFMIG.
+     */
+    public int getIDPMHGPFMIGCount() {
+      return iDPMHGPFMIG_.size();
+    }
+    /**
+     * <code>repeated string IDPMHGPFMIG = 5;</code>
+     * @param index The index of the element to return.
+     * @return The iDPMHGPFMIG at the given index.
+     */
+    public java.lang.String getIDPMHGPFMIG(int index) {
+      return iDPMHGPFMIG_.get(index);
+    }
+    /**
+     * <code>repeated string IDPMHGPFMIG = 5;</code>
+     * @param index The index of the value to return.
+     * @return The bytes of the iDPMHGPFMIG at the given index.
+     */
+    public com.google.protobuf.ByteString
+        getIDPMHGPFMIGBytes(int index) {
+      return iDPMHGPFMIG_.getByteString(index);
     }
 
-    public static final int CLIENT_SEQUENCE_ID_FIELD_NUMBER = 4;
-    private int clientSequenceId_ = 0;
-    /**
-     * <code>uint32 client_sequence_id = 4;</code>
-     * @return The clientSequenceId.
-     */
-    @java.lang.Override
-    public int getClientSequenceId() {
-      return clientSequenceId_;
-    }
-
-    public static final int MOVE_RELIABLE_SEQ_FIELD_NUMBER = 2;
-    private int moveReliableSeq_ = 0;
-    /**
-     * <code>uint32 move_reliable_seq = 2;</code>
-     * @return The moveReliableSeq.
-     */
-    @java.lang.Override
-    public int getMoveReliableSeq() {
-      return moveReliableSeq_;
-    }
-
-    public static final int LIFE_STATE_FIELD_NUMBER = 13;
+    public static final int LIFE_STATE_FIELD_NUMBER = 6;
     private int lifeState_ = 0;
     /**
-     * <code>uint32 life_state = 13;</code>
+     * <code>uint32 life_state = 6;</code>
      * @return The lifeState.
      */
     @java.lang.Override
@@ -363,44 +304,107 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       return lifeState_;
     }
 
-    public static final int AFPBFDHCDNK_FIELD_NUMBER = 8;
-    private int aFPBFDHCDNK_ = 0;
-    /**
-     * <code>uint32 AFPBFDHCDNK = 8;</code>
-     * @return The aFPBFDHCDNK.
-     */
-    @java.lang.Override
-    public int getAFPBFDHCDNK() {
-      return aFPBFDHCDNK_;
-    }
-
-    public static final int LDAODDFLPGB_FIELD_NUMBER = 15;
-    private int lDAODDFLPGB_ = 0;
-    /**
-     * <code>uint32 LDAODDFLPGB = 15;</code>
-     * @return The lDAODDFLPGB.
-     */
-    @java.lang.Override
-    public int getLDAODDFLPGB() {
-      return lDAODDFLPGB_;
-    }
-
-    public static final int DIE_TYPE_FIELD_NUMBER = 9;
+    public static final int DIE_TYPE_FIELD_NUMBER = 8;
     private int dieType_ = 0;
     /**
-     * <code>.PlayerDieType die_type = 9;</code>
+     * <code>.PlayerDieType die_type = 8;</code>
      * @return The enum numeric value on the wire for dieType.
      */
     @java.lang.Override public int getDieTypeValue() {
       return dieType_;
     }
     /**
-     * <code>.PlayerDieType die_type = 9;</code>
+     * <code>.PlayerDieType die_type = 8;</code>
      * @return The dieType.
      */
     @java.lang.Override public emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType() {
       emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType result = emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.forNumber(dieType_);
       return result == null ? emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.UNRECOGNIZED : result;
+    }
+
+    public static final int CLIENT_SEQUENCE_ID_FIELD_NUMBER = 9;
+    private int clientSequenceId_ = 0;
+    /**
+     * <code>uint32 client_sequence_id = 9;</code>
+     * @return The clientSequenceId.
+     */
+    @java.lang.Override
+    public int getClientSequenceId() {
+      return clientSequenceId_;
+    }
+
+    public static final int SERVER_BUFF_LIST_FIELD_NUMBER = 10;
+    @SuppressWarnings("serial")
+    private java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_;
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
+      return serverBuffList_;
+    }
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    @java.lang.Override
+    public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
+        getServerBuffListOrBuilderList() {
+      return serverBuffList_;
+    }
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    @java.lang.Override
+    public int getServerBuffListCount() {
+      return serverBuffList_.size();
+    }
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
+      return serverBuffList_.get(index);
+    }
+    /**
+     * <code>repeated .ServerBuff server_buff_list = 10;</code>
+     */
+    @java.lang.Override
+    public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
+        int index) {
+      return serverBuffList_.get(index);
+    }
+
+    public static final int HIT_POS_TYPE_FIELD_NUMBER = 11;
+    private int hitPosType_ = 0;
+    /**
+     * <code>uint32 hit_pos_type = 11;</code>
+     * @return The hitPosType.
+     */
+    @java.lang.Override
+    public int getHitPosType() {
+      return hitPosType_;
+    }
+
+    public static final int JLOHONCHFPK_FIELD_NUMBER = 12;
+    private int jLOHONCHFPK_ = 0;
+    /**
+     * <code>uint32 JLOHONCHFPK = 12;</code>
+     * @return The jLOHONCHFPK.
+     */
+    @java.lang.Override
+    public int getJLOHONCHFPK() {
+      return jLOHONCHFPK_;
+    }
+
+    public static final int SOURCE_ENTITY_ID_FIELD_NUMBER = 15;
+    private int sourceEntityId_ = 0;
+    /**
+     * <code>uint32 source_entity_id = 15;</code>
+     * @return The sourceEntityId.
+     */
+    @java.lang.Override
+    public int getSourceEntityId() {
+      return sourceEntityId_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -417,43 +421,74 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
-      for (int i = 0; i < serverBuffList_.size(); i++) {
-        output.writeMessage(1, serverBuffList_.get(i));
-      }
       if (moveReliableSeq_ != 0) {
-        output.writeUInt32(2, moveReliableSeq_);
-      }
-      if (clientSequenceId_ != 0) {
-        output.writeUInt32(4, clientSequenceId_);
-      }
-      if (sourceEntityId_ != 0) {
-        output.writeUInt32(7, sourceEntityId_);
-      }
-      if (aFPBFDHCDNK_ != 0) {
-        output.writeUInt32(8, aFPBFDHCDNK_);
-      }
-      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
-        output.writeEnum(9, dieType_);
-      }
-      if (entityId_ != 0) {
-        output.writeUInt32(10, entityId_);
+        output.writeUInt32(1, moveReliableSeq_);
       }
       if (!com.google.protobuf.GeneratedMessage.isStringEmpty(attackTag_)) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 11, attackTag_);
+        com.google.protobuf.GeneratedMessage.writeString(output, 3, attackTag_);
+      }
+      if (entityId_ != 0) {
+        output.writeUInt32(4, entityId_);
+      }
+      for (int i = 0; i < iDPMHGPFMIG_.size(); i++) {
+        com.google.protobuf.GeneratedMessage.writeString(output, 5, iDPMHGPFMIG_.getRaw(i));
       }
       if (lifeState_ != 0) {
-        output.writeUInt32(13, lifeState_);
+        output.writeUInt32(6, lifeState_);
       }
-      for (int i = 0; i < eEOIMNHKALK_.size(); i++) {
-        com.google.protobuf.GeneratedMessage.writeString(output, 14, eEOIMNHKALK_.getRaw(i));
+      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
+        output.writeEnum(8, dieType_);
       }
-      if (lDAODDFLPGB_ != 0) {
-        output.writeUInt32(15, lDAODDFLPGB_);
+      if (clientSequenceId_ != 0) {
+        output.writeUInt32(9, clientSequenceId_);
+      }
+      for (int i = 0; i < serverBuffList_.size(); i++) {
+        output.writeMessage(10, serverBuffList_.get(i));
+      }
+      if (hitPosType_ != 0) {
+        output.writeUInt32(11, hitPosType_);
+      }
+      if (jLOHONCHFPK_ != 0) {
+        output.writeUInt32(12, jLOHONCHFPK_);
+      }
+      if (sourceEntityId_ != 0) {
+        output.writeUInt32(15, sourceEntityId_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (moveReliableSeq_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(1, moveReliableSeq_);
+      }
+      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(attackTag_)) {
+        size += com.google.protobuf.GeneratedMessage.computeStringSize(3, attackTag_);
+      }
+      if (entityId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(4, entityId_);
+      }
+      {
+        int dataSize = 0;
+        for (int i = 0; i < iDPMHGPFMIG_.size(); i++) {
+          dataSize += computeStringSizeNoTag(iDPMHGPFMIG_.getRaw(i));
+        }
+        size += dataSize;
+        size += 1 * getIDPMHGPFMIGList().size();
+      }
+      if (lifeState_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(6, lifeState_);
+      }
+      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeEnumSize(8, dieType_);
+      }
+      if (clientSequenceId_ != 0) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeUInt32Size(9, clientSequenceId_);
+      }
 
           {
             final int count = serverBuffList_.size();
@@ -463,48 +498,17 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
             }
             size += 1 * count;
           }
-      if (moveReliableSeq_ != 0) {
+      if (hitPosType_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(2, moveReliableSeq_);
+          .computeUInt32Size(11, hitPosType_);
       }
-      if (clientSequenceId_ != 0) {
+      if (jLOHONCHFPK_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, clientSequenceId_);
+          .computeUInt32Size(12, jLOHONCHFPK_);
       }
       if (sourceEntityId_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(7, sourceEntityId_);
-      }
-      if (aFPBFDHCDNK_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(8, aFPBFDHCDNK_);
-      }
-      if (dieType_ != emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.PlayerDieType_PLAYER_DIE_NONE.getNumber()) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeEnumSize(9, dieType_);
-      }
-      if (entityId_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(10, entityId_);
-      }
-      if (!com.google.protobuf.GeneratedMessage.isStringEmpty(attackTag_)) {
-        size += com.google.protobuf.GeneratedMessage.computeStringSize(11, attackTag_);
-      }
-      if (lifeState_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(13, lifeState_);
-      }
-      {
-        int dataSize = 0;
-        for (int i = 0; i < eEOIMNHKALK_.size(); i++) {
-          dataSize += computeStringSizeNoTag(eEOIMNHKALK_.getRaw(i));
-        }
-        size += dataSize;
-        size += 1 * getEEOIMNHKALKList().size();
-      }
-      if (lDAODDFLPGB_ != 0) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(15, lDAODDFLPGB_);
+          .computeUInt32Size(15, sourceEntityId_);
       }
       return size;
     }
@@ -530,27 +534,27 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       }
       emu.grasscutter.net.proto.LifeStateChangeNotifyOuterClass.LifeStateChangeNotify other = (emu.grasscutter.net.proto.LifeStateChangeNotifyOuterClass.LifeStateChangeNotify) obj;
 
-      if (!getEEOIMNHKALKList()
-          .equals(other.getEEOIMNHKALKList())) return false;
-      if (!getAttackTag()
-          .equals(other.getAttackTag())) return false;
-      if (!getServerBuffListList()
-          .equals(other.getServerBuffListList())) return false;
-      if (getEntityId()
-          != other.getEntityId()) return false;
-      if (getSourceEntityId()
-          != other.getSourceEntityId()) return false;
-      if (getClientSequenceId()
-          != other.getClientSequenceId()) return false;
       if (getMoveReliableSeq()
           != other.getMoveReliableSeq()) return false;
+      if (!getAttackTag()
+          .equals(other.getAttackTag())) return false;
+      if (getEntityId()
+          != other.getEntityId()) return false;
+      if (!getIDPMHGPFMIGList()
+          .equals(other.getIDPMHGPFMIGList())) return false;
       if (getLifeState()
           != other.getLifeState()) return false;
-      if (getAFPBFDHCDNK()
-          != other.getAFPBFDHCDNK()) return false;
-      if (getLDAODDFLPGB()
-          != other.getLDAODDFLPGB()) return false;
       if (dieType_ != other.dieType_) return false;
+      if (getClientSequenceId()
+          != other.getClientSequenceId()) return false;
+      if (!getServerBuffListList()
+          .equals(other.getServerBuffListList())) return false;
+      if (getHitPosType()
+          != other.getHitPosType()) return false;
+      if (getJLOHONCHFPK()
+          != other.getJLOHONCHFPK()) return false;
+      if (getSourceEntityId()
+          != other.getSourceEntityId()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -562,32 +566,32 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (getEEOIMNHKALKCount() > 0) {
-        hash = (37 * hash) + EEOIMNHKALK_FIELD_NUMBER;
-        hash = (53 * hash) + getEEOIMNHKALKList().hashCode();
-      }
+      hash = (37 * hash) + MOVE_RELIABLE_SEQ_FIELD_NUMBER;
+      hash = (53 * hash) + getMoveReliableSeq();
       hash = (37 * hash) + ATTACK_TAG_FIELD_NUMBER;
       hash = (53 * hash) + getAttackTag().hashCode();
+      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getEntityId();
+      if (getIDPMHGPFMIGCount() > 0) {
+        hash = (37 * hash) + IDPMHGPFMIG_FIELD_NUMBER;
+        hash = (53 * hash) + getIDPMHGPFMIGList().hashCode();
+      }
+      hash = (37 * hash) + LIFE_STATE_FIELD_NUMBER;
+      hash = (53 * hash) + getLifeState();
+      hash = (37 * hash) + DIE_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + dieType_;
+      hash = (37 * hash) + CLIENT_SEQUENCE_ID_FIELD_NUMBER;
+      hash = (53 * hash) + getClientSequenceId();
       if (getServerBuffListCount() > 0) {
         hash = (37 * hash) + SERVER_BUFF_LIST_FIELD_NUMBER;
         hash = (53 * hash) + getServerBuffListList().hashCode();
       }
-      hash = (37 * hash) + ENTITY_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getEntityId();
+      hash = (37 * hash) + HIT_POS_TYPE_FIELD_NUMBER;
+      hash = (53 * hash) + getHitPosType();
+      hash = (37 * hash) + JLOHONCHFPK_FIELD_NUMBER;
+      hash = (53 * hash) + getJLOHONCHFPK();
       hash = (37 * hash) + SOURCE_ENTITY_ID_FIELD_NUMBER;
       hash = (53 * hash) + getSourceEntityId();
-      hash = (37 * hash) + CLIENT_SEQUENCE_ID_FIELD_NUMBER;
-      hash = (53 * hash) + getClientSequenceId();
-      hash = (37 * hash) + MOVE_RELIABLE_SEQ_FIELD_NUMBER;
-      hash = (53 * hash) + getMoveReliableSeq();
-      hash = (37 * hash) + LIFE_STATE_FIELD_NUMBER;
-      hash = (53 * hash) + getLifeState();
-      hash = (37 * hash) + AFPBFDHCDNK_FIELD_NUMBER;
-      hash = (53 * hash) + getAFPBFDHCDNK();
-      hash = (37 * hash) + LDAODDFLPGB_FIELD_NUMBER;
-      hash = (53 * hash) + getLDAODDFLPGB();
-      hash = (37 * hash) + DIE_TYPE_FIELD_NUMBER;
-      hash = (53 * hash) + dieType_;
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -686,6 +690,10 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 27852
+     * </pre>
+     *
      * Protobuf type {@code LifeStateChangeNotify}
      */
     public static final class Builder extends
@@ -719,24 +727,24 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        eEOIMNHKALK_ =
-            com.google.protobuf.LazyStringArrayList.emptyList();
+        moveReliableSeq_ = 0;
         attackTag_ = "";
+        entityId_ = 0;
+        iDPMHGPFMIG_ =
+            com.google.protobuf.LazyStringArrayList.emptyList();
+        lifeState_ = 0;
+        dieType_ = 0;
+        clientSequenceId_ = 0;
         if (serverBuffListBuilder_ == null) {
           serverBuffList_ = java.util.Collections.emptyList();
         } else {
           serverBuffList_ = null;
           serverBuffListBuilder_.clear();
         }
-        bitField0_ = (bitField0_ & ~0x00000004);
-        entityId_ = 0;
+        bitField0_ = (bitField0_ & ~0x00000080);
+        hitPosType_ = 0;
+        jLOHONCHFPK_ = 0;
         sourceEntityId_ = 0;
-        clientSequenceId_ = 0;
-        moveReliableSeq_ = 0;
-        lifeState_ = 0;
-        aFPBFDHCDNK_ = 0;
-        lDAODDFLPGB_ = 0;
-        dieType_ = 0;
         return this;
       }
 
@@ -771,9 +779,9 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
 
       private void buildPartialRepeatedFields(emu.grasscutter.net.proto.LifeStateChangeNotifyOuterClass.LifeStateChangeNotify result) {
         if (serverBuffListBuilder_ == null) {
-          if (((bitField0_ & 0x00000004) != 0)) {
+          if (((bitField0_ & 0x00000080) != 0)) {
             serverBuffList_ = java.util.Collections.unmodifiableList(serverBuffList_);
-            bitField0_ = (bitField0_ & ~0x00000004);
+            bitField0_ = (bitField0_ & ~0x00000080);
           }
           result.serverBuffList_ = serverBuffList_;
         } else {
@@ -784,35 +792,35 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       private void buildPartial0(emu.grasscutter.net.proto.LifeStateChangeNotifyOuterClass.LifeStateChangeNotify result) {
         int from_bitField0_ = bitField0_;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          eEOIMNHKALK_.makeImmutable();
-          result.eEOIMNHKALK_ = eEOIMNHKALK_;
+          result.moveReliableSeq_ = moveReliableSeq_;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
           result.attackTag_ = attackTag_;
         }
-        if (((from_bitField0_ & 0x00000008) != 0)) {
+        if (((from_bitField0_ & 0x00000004) != 0)) {
           result.entityId_ = entityId_;
         }
+        if (((from_bitField0_ & 0x00000008) != 0)) {
+          iDPMHGPFMIG_.makeImmutable();
+          result.iDPMHGPFMIG_ = iDPMHGPFMIG_;
+        }
         if (((from_bitField0_ & 0x00000010) != 0)) {
-          result.sourceEntityId_ = sourceEntityId_;
-        }
-        if (((from_bitField0_ & 0x00000020) != 0)) {
-          result.clientSequenceId_ = clientSequenceId_;
-        }
-        if (((from_bitField0_ & 0x00000040) != 0)) {
-          result.moveReliableSeq_ = moveReliableSeq_;
-        }
-        if (((from_bitField0_ & 0x00000080) != 0)) {
           result.lifeState_ = lifeState_;
         }
+        if (((from_bitField0_ & 0x00000020) != 0)) {
+          result.dieType_ = dieType_;
+        }
+        if (((from_bitField0_ & 0x00000040) != 0)) {
+          result.clientSequenceId_ = clientSequenceId_;
+        }
         if (((from_bitField0_ & 0x00000100) != 0)) {
-          result.aFPBFDHCDNK_ = aFPBFDHCDNK_;
+          result.hitPosType_ = hitPosType_;
         }
         if (((from_bitField0_ & 0x00000200) != 0)) {
-          result.lDAODDFLPGB_ = lDAODDFLPGB_;
+          result.jLOHONCHFPK_ = jLOHONCHFPK_;
         }
         if (((from_bitField0_ & 0x00000400) != 0)) {
-          result.dieType_ = dieType_;
+          result.sourceEntityId_ = sourceEntityId_;
         }
       }
 
@@ -828,26 +836,41 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
 
       public Builder mergeFrom(emu.grasscutter.net.proto.LifeStateChangeNotifyOuterClass.LifeStateChangeNotify other) {
         if (other == emu.grasscutter.net.proto.LifeStateChangeNotifyOuterClass.LifeStateChangeNotify.getDefaultInstance()) return this;
-        if (!other.eEOIMNHKALK_.isEmpty()) {
-          if (eEOIMNHKALK_.isEmpty()) {
-            eEOIMNHKALK_ = other.eEOIMNHKALK_;
-            bitField0_ |= 0x00000001;
-          } else {
-            ensureEEOIMNHKALKIsMutable();
-            eEOIMNHKALK_.addAll(other.eEOIMNHKALK_);
-          }
-          onChanged();
+        if (other.getMoveReliableSeq() != 0) {
+          setMoveReliableSeq(other.getMoveReliableSeq());
         }
         if (!other.getAttackTag().isEmpty()) {
           attackTag_ = other.attackTag_;
           bitField0_ |= 0x00000002;
           onChanged();
         }
+        if (other.getEntityId() != 0) {
+          setEntityId(other.getEntityId());
+        }
+        if (!other.iDPMHGPFMIG_.isEmpty()) {
+          if (iDPMHGPFMIG_.isEmpty()) {
+            iDPMHGPFMIG_ = other.iDPMHGPFMIG_;
+            bitField0_ |= 0x00000008;
+          } else {
+            ensureIDPMHGPFMIGIsMutable();
+            iDPMHGPFMIG_.addAll(other.iDPMHGPFMIG_);
+          }
+          onChanged();
+        }
+        if (other.getLifeState() != 0) {
+          setLifeState(other.getLifeState());
+        }
+        if (other.dieType_ != 0) {
+          setDieTypeValue(other.getDieTypeValue());
+        }
+        if (other.getClientSequenceId() != 0) {
+          setClientSequenceId(other.getClientSequenceId());
+        }
         if (serverBuffListBuilder_ == null) {
           if (!other.serverBuffList_.isEmpty()) {
             if (serverBuffList_.isEmpty()) {
               serverBuffList_ = other.serverBuffList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000080);
             } else {
               ensureServerBuffListIsMutable();
               serverBuffList_.addAll(other.serverBuffList_);
@@ -860,7 +883,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
               serverBuffListBuilder_.dispose();
               serverBuffListBuilder_ = null;
               serverBuffList_ = other.serverBuffList_;
-              bitField0_ = (bitField0_ & ~0x00000004);
+              bitField0_ = (bitField0_ & ~0x00000080);
               serverBuffListBuilder_ = 
                 com.google.protobuf.GeneratedMessage.alwaysUseFieldBuilders ?
                    internalGetServerBuffListFieldBuilder() : null;
@@ -869,29 +892,14 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
             }
           }
         }
-        if (other.getEntityId() != 0) {
-          setEntityId(other.getEntityId());
+        if (other.getHitPosType() != 0) {
+          setHitPosType(other.getHitPosType());
+        }
+        if (other.getJLOHONCHFPK() != 0) {
+          setJLOHONCHFPK(other.getJLOHONCHFPK());
         }
         if (other.getSourceEntityId() != 0) {
           setSourceEntityId(other.getSourceEntityId());
-        }
-        if (other.getClientSequenceId() != 0) {
-          setClientSequenceId(other.getClientSequenceId());
-        }
-        if (other.getMoveReliableSeq() != 0) {
-          setMoveReliableSeq(other.getMoveReliableSeq());
-        }
-        if (other.getLifeState() != 0) {
-          setLifeState(other.getLifeState());
-        }
-        if (other.getAFPBFDHCDNK() != 0) {
-          setAFPBFDHCDNK(other.getAFPBFDHCDNK());
-        }
-        if (other.getLDAODDFLPGB() != 0) {
-          setLDAODDFLPGB(other.getLDAODDFLPGB());
-        }
-        if (other.dieType_ != 0) {
-          setDieTypeValue(other.getDieTypeValue());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -917,7 +925,42 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
               case 0:
                 done = true;
                 break;
-              case 10: {
+              case 8: {
+                moveReliableSeq_ = input.readUInt32();
+                bitField0_ |= 0x00000001;
+                break;
+              } // case 8
+              case 26: {
+                attackTag_ = input.readStringRequireUtf8();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 26
+              case 32: {
+                entityId_ = input.readUInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 32
+              case 42: {
+                ensureIDPMHGPFMIGIsMutable();
+                iDPMHGPFMIG_.add(input.readStringRequireUtf8());
+                break;
+              } // case 42
+              case 48: {
+                lifeState_ = input.readUInt32();
+                bitField0_ |= 0x00000010;
+                break;
+              } // case 48
+              case 64: {
+                dieType_ = input.readEnum();
+                bitField0_ |= 0x00000020;
+                break;
+              } // case 64
+              case 72: {
+                clientSequenceId_ = input.readUInt32();
+                bitField0_ |= 0x00000040;
+                break;
+              } // case 72
+              case 82: {
                 emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.parser(),
@@ -929,55 +972,20 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
                   serverBuffListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 10
-              case 16: {
-                moveReliableSeq_ = input.readUInt32();
-                bitField0_ |= 0x00000040;
-                break;
-              } // case 16
-              case 32: {
-                clientSequenceId_ = input.readUInt32();
-                bitField0_ |= 0x00000020;
-                break;
-              } // case 32
-              case 56: {
-                sourceEntityId_ = input.readUInt32();
-                bitField0_ |= 0x00000010;
-                break;
-              } // case 56
-              case 64: {
-                aFPBFDHCDNK_ = input.readUInt32();
+              } // case 82
+              case 88: {
+                hitPosType_ = input.readUInt32();
                 bitField0_ |= 0x00000100;
                 break;
-              } // case 64
-              case 72: {
-                dieType_ = input.readEnum();
-                bitField0_ |= 0x00000400;
-                break;
-              } // case 72
-              case 80: {
-                entityId_ = input.readUInt32();
-                bitField0_ |= 0x00000008;
-                break;
-              } // case 80
-              case 90: {
-                attackTag_ = input.readStringRequireUtf8();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 90
-              case 104: {
-                lifeState_ = input.readUInt32();
-                bitField0_ |= 0x00000080;
-                break;
-              } // case 104
-              case 114: {
-                ensureEEOIMNHKALKIsMutable();
-                eEOIMNHKALK_.add(input.readStringRequireUtf8());
-                break;
-              } // case 114
-              case 120: {
-                lDAODDFLPGB_ = input.readUInt32();
+              } // case 88
+              case 96: {
+                jLOHONCHFPK_ = input.readUInt32();
                 bitField0_ |= 0x00000200;
+                break;
+              } // case 96
+              case 120: {
+                sourceEntityId_ = input.readUInt32();
+                bitField0_ |= 0x00000400;
                 break;
               } // case 120
               default: {
@@ -997,120 +1005,41 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
       }
       private int bitField0_;
 
-      private com.google.protobuf.LazyStringArrayList eEOIMNHKALK_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-      private void ensureEEOIMNHKALKIsMutable() {
-        if (!eEOIMNHKALK_.isModifiable()) {
-          eEOIMNHKALK_ = new com.google.protobuf.LazyStringArrayList(eEOIMNHKALK_);
-        }
-        bitField0_ |= 0x00000001;
-      }
+      private int moveReliableSeq_ ;
       /**
-       * <code>repeated string EEOIMNHKALK = 14;</code>
-       * @return A list containing the eEOIMNHKALK.
+       * <code>uint32 move_reliable_seq = 1;</code>
+       * @return The moveReliableSeq.
        */
-      public com.google.protobuf.ProtocolStringList
-          getEEOIMNHKALKList() {
-        eEOIMNHKALK_.makeImmutable();
-        return eEOIMNHKALK_;
+      @java.lang.Override
+      public int getMoveReliableSeq() {
+        return moveReliableSeq_;
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 14;</code>
-       * @return The count of eEOIMNHKALK.
-       */
-      public int getEEOIMNHKALKCount() {
-        return eEOIMNHKALK_.size();
-      }
-      /**
-       * <code>repeated string EEOIMNHKALK = 14;</code>
-       * @param index The index of the element to return.
-       * @return The eEOIMNHKALK at the given index.
-       */
-      public java.lang.String getEEOIMNHKALK(int index) {
-        return eEOIMNHKALK_.get(index);
-      }
-      /**
-       * <code>repeated string EEOIMNHKALK = 14;</code>
-       * @param index The index of the value to return.
-       * @return The bytes of the eEOIMNHKALK at the given index.
-       */
-      public com.google.protobuf.ByteString
-          getEEOIMNHKALKBytes(int index) {
-        return eEOIMNHKALK_.getByteString(index);
-      }
-      /**
-       * <code>repeated string EEOIMNHKALK = 14;</code>
-       * @param index The index to set the value at.
-       * @param value The eEOIMNHKALK to set.
+       * <code>uint32 move_reliable_seq = 1;</code>
+       * @param value The moveReliableSeq to set.
        * @return This builder for chaining.
        */
-      public Builder setEEOIMNHKALK(
-          int index, java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        ensureEEOIMNHKALKIsMutable();
-        eEOIMNHKALK_.set(index, value);
+      public Builder setMoveReliableSeq(int value) {
+
+        moveReliableSeq_ = value;
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>repeated string EEOIMNHKALK = 14;</code>
-       * @param value The eEOIMNHKALK to add.
+       * <code>uint32 move_reliable_seq = 1;</code>
        * @return This builder for chaining.
        */
-      public Builder addEEOIMNHKALK(
-          java.lang.String value) {
-        java.util.Objects.requireNonNull(value);
-        ensureEEOIMNHKALKIsMutable();
-        eEOIMNHKALK_.add(value);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string EEOIMNHKALK = 14;</code>
-       * @param values The eEOIMNHKALK to add.
-       * @return This builder for chaining.
-       */
-      public Builder addAllEEOIMNHKALK(
-          java.lang.Iterable<java.lang.String> values) {
-        ensureEEOIMNHKALKIsMutable();
-        com.google.protobuf.AbstractMessageLite.Builder.addAll(
-            values, eEOIMNHKALK_);
-        bitField0_ |= 0x00000001;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string EEOIMNHKALK = 14;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearEEOIMNHKALK() {
-        eEOIMNHKALK_ =
-          com.google.protobuf.LazyStringArrayList.emptyList();
-        bitField0_ = (bitField0_ & ~0x00000001);;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>repeated string EEOIMNHKALK = 14;</code>
-       * @param value The bytes of the eEOIMNHKALK to add.
-       * @return This builder for chaining.
-       */
-      public Builder addEEOIMNHKALKBytes(
-          com.google.protobuf.ByteString value) {
-        java.util.Objects.requireNonNull(value);
-        checkByteStringIsUtf8(value);
-        ensureEEOIMNHKALKIsMutable();
-        eEOIMNHKALK_.add(value);
-        bitField0_ |= 0x00000001;
+      public Builder clearMoveReliableSeq() {
+        bitField0_ = (bitField0_ & ~0x00000001);
+        moveReliableSeq_ = 0;
         onChanged();
         return this;
       }
 
       private java.lang.Object attackTag_ = "";
       /**
-       * <code>string attack_tag = 11;</code>
+       * <code>string attack_tag = 3;</code>
        * @return The attackTag.
        */
       public java.lang.String getAttackTag() {
@@ -1126,7 +1055,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>string attack_tag = 11;</code>
+       * <code>string attack_tag = 3;</code>
        * @return The bytes for attackTag.
        */
       public com.google.protobuf.ByteString
@@ -1143,7 +1072,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>string attack_tag = 11;</code>
+       * <code>string attack_tag = 3;</code>
        * @param value The attackTag to set.
        * @return This builder for chaining.
        */
@@ -1156,7 +1085,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>string attack_tag = 11;</code>
+       * <code>string attack_tag = 3;</code>
        * @return This builder for chaining.
        */
       public Builder clearAttackTag() {
@@ -1166,7 +1095,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>string attack_tag = 11;</code>
+       * <code>string attack_tag = 3;</code>
        * @param value The bytes for attackTag to set.
        * @return This builder for chaining.
        */
@@ -1180,12 +1109,271 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
 
+      private int entityId_ ;
+      /**
+       * <code>uint32 entity_id = 4;</code>
+       * @return The entityId.
+       */
+      @java.lang.Override
+      public int getEntityId() {
+        return entityId_;
+      }
+      /**
+       * <code>uint32 entity_id = 4;</code>
+       * @param value The entityId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setEntityId(int value) {
+
+        entityId_ = value;
+        bitField0_ |= 0x00000004;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 entity_id = 4;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEntityId() {
+        bitField0_ = (bitField0_ & ~0x00000004);
+        entityId_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private com.google.protobuf.LazyStringArrayList iDPMHGPFMIG_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+      private void ensureIDPMHGPFMIGIsMutable() {
+        if (!iDPMHGPFMIG_.isModifiable()) {
+          iDPMHGPFMIG_ = new com.google.protobuf.LazyStringArrayList(iDPMHGPFMIG_);
+        }
+        bitField0_ |= 0x00000008;
+      }
+      /**
+       * <code>repeated string IDPMHGPFMIG = 5;</code>
+       * @return A list containing the iDPMHGPFMIG.
+       */
+      public com.google.protobuf.ProtocolStringList
+          getIDPMHGPFMIGList() {
+        iDPMHGPFMIG_.makeImmutable();
+        return iDPMHGPFMIG_;
+      }
+      /**
+       * <code>repeated string IDPMHGPFMIG = 5;</code>
+       * @return The count of iDPMHGPFMIG.
+       */
+      public int getIDPMHGPFMIGCount() {
+        return iDPMHGPFMIG_.size();
+      }
+      /**
+       * <code>repeated string IDPMHGPFMIG = 5;</code>
+       * @param index The index of the element to return.
+       * @return The iDPMHGPFMIG at the given index.
+       */
+      public java.lang.String getIDPMHGPFMIG(int index) {
+        return iDPMHGPFMIG_.get(index);
+      }
+      /**
+       * <code>repeated string IDPMHGPFMIG = 5;</code>
+       * @param index The index of the value to return.
+       * @return The bytes of the iDPMHGPFMIG at the given index.
+       */
+      public com.google.protobuf.ByteString
+          getIDPMHGPFMIGBytes(int index) {
+        return iDPMHGPFMIG_.getByteString(index);
+      }
+      /**
+       * <code>repeated string IDPMHGPFMIG = 5;</code>
+       * @param index The index to set the value at.
+       * @param value The iDPMHGPFMIG to set.
+       * @return This builder for chaining.
+       */
+      public Builder setIDPMHGPFMIG(
+          int index, java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        ensureIDPMHGPFMIGIsMutable();
+        iDPMHGPFMIG_.set(index, value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string IDPMHGPFMIG = 5;</code>
+       * @param value The iDPMHGPFMIG to add.
+       * @return This builder for chaining.
+       */
+      public Builder addIDPMHGPFMIG(
+          java.lang.String value) {
+        java.util.Objects.requireNonNull(value);
+        ensureIDPMHGPFMIGIsMutable();
+        iDPMHGPFMIG_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string IDPMHGPFMIG = 5;</code>
+       * @param values The iDPMHGPFMIG to add.
+       * @return This builder for chaining.
+       */
+      public Builder addAllIDPMHGPFMIG(
+          java.lang.Iterable<java.lang.String> values) {
+        ensureIDPMHGPFMIGIsMutable();
+        com.google.protobuf.AbstractMessageLite.Builder.addAll(
+            values, iDPMHGPFMIG_);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string IDPMHGPFMIG = 5;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearIDPMHGPFMIG() {
+        iDPMHGPFMIG_ =
+          com.google.protobuf.LazyStringArrayList.emptyList();
+        bitField0_ = (bitField0_ & ~0x00000008);;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>repeated string IDPMHGPFMIG = 5;</code>
+       * @param value The bytes of the iDPMHGPFMIG to add.
+       * @return This builder for chaining.
+       */
+      public Builder addIDPMHGPFMIGBytes(
+          com.google.protobuf.ByteString value) {
+        java.util.Objects.requireNonNull(value);
+        checkByteStringIsUtf8(value);
+        ensureIDPMHGPFMIGIsMutable();
+        iDPMHGPFMIG_.add(value);
+        bitField0_ |= 0x00000008;
+        onChanged();
+        return this;
+      }
+
+      private int lifeState_ ;
+      /**
+       * <code>uint32 life_state = 6;</code>
+       * @return The lifeState.
+       */
+      @java.lang.Override
+      public int getLifeState() {
+        return lifeState_;
+      }
+      /**
+       * <code>uint32 life_state = 6;</code>
+       * @param value The lifeState to set.
+       * @return This builder for chaining.
+       */
+      public Builder setLifeState(int value) {
+
+        lifeState_ = value;
+        bitField0_ |= 0x00000010;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 life_state = 6;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearLifeState() {
+        bitField0_ = (bitField0_ & ~0x00000010);
+        lifeState_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int dieType_ = 0;
+      /**
+       * <code>.PlayerDieType die_type = 8;</code>
+       * @return The enum numeric value on the wire for dieType.
+       */
+      @java.lang.Override public int getDieTypeValue() {
+        return dieType_;
+      }
+      /**
+       * <code>.PlayerDieType die_type = 8;</code>
+       * @param value The enum numeric value on the wire for dieType to set.
+       * @return This builder for chaining.
+       */
+      public Builder setDieTypeValue(int value) {
+        dieType_ = value;
+        bitField0_ |= 0x00000020;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.PlayerDieType die_type = 8;</code>
+       * @return The dieType.
+       */
+      @java.lang.Override
+      public emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType() {
+        emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType result = emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.forNumber(dieType_);
+        return result == null ? emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.UNRECOGNIZED : result;
+      }
+      /**
+       * <code>.PlayerDieType die_type = 8;</code>
+       * @param value The dieType to set.
+       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
+       * @return This builder for chaining.
+       */
+      public Builder setDieType(emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType value) {
+        java.util.Objects.requireNonNull(value);
+        bitField0_ |= 0x00000020;
+        dieType_ = value.getNumber();
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>.PlayerDieType die_type = 8;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearDieType() {
+        bitField0_ = (bitField0_ & ~0x00000020);
+        dieType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int clientSequenceId_ ;
+      /**
+       * <code>uint32 client_sequence_id = 9;</code>
+       * @return The clientSequenceId.
+       */
+      @java.lang.Override
+      public int getClientSequenceId() {
+        return clientSequenceId_;
+      }
+      /**
+       * <code>uint32 client_sequence_id = 9;</code>
+       * @param value The clientSequenceId to set.
+       * @return This builder for chaining.
+       */
+      public Builder setClientSequenceId(int value) {
+
+        clientSequenceId_ = value;
+        bitField0_ |= 0x00000040;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 client_sequence_id = 9;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearClientSequenceId() {
+        bitField0_ = (bitField0_ & ~0x00000040);
+        clientSequenceId_ = 0;
+        onChanged();
+        return this;
+      }
+
       private java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> serverBuffList_ =
         java.util.Collections.emptyList();
       private void ensureServerBuffListIsMutable() {
-        if (!((bitField0_ & 0x00000004) != 0)) {
+        if (!((bitField0_ & 0x00000080) != 0)) {
           serverBuffList_ = new java.util.ArrayList<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff>(serverBuffList_);
-          bitField0_ |= 0x00000004;
+          bitField0_ |= 0x00000080;
          }
       }
 
@@ -1193,7 +1381,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> serverBuffListBuilder_;
 
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> getServerBuffListList() {
         if (serverBuffListBuilder_ == null) {
@@ -1203,7 +1391,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public int getServerBuffListCount() {
         if (serverBuffListBuilder_ == null) {
@@ -1213,7 +1401,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff getServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -1223,7 +1411,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -1238,7 +1426,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public Builder setServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1252,7 +1440,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public Builder addServerBuffList(emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
         if (serverBuffListBuilder_ == null) {
@@ -1266,7 +1454,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff value) {
@@ -1281,7 +1469,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public Builder addServerBuffList(
           emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1295,7 +1483,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public Builder addServerBuffList(
           int index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder builderForValue) {
@@ -1309,7 +1497,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public Builder addAllServerBuffList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff> values) {
@@ -1324,12 +1512,12 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public Builder clearServerBuffList() {
         if (serverBuffListBuilder_ == null) {
           serverBuffList_ = java.util.Collections.emptyList();
-          bitField0_ = (bitField0_ & ~0x00000004);
+          bitField0_ = (bitField0_ & ~0x00000080);
           onChanged();
         } else {
           serverBuffListBuilder_.clear();
@@ -1337,7 +1525,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public Builder removeServerBuffList(int index) {
         if (serverBuffListBuilder_ == null) {
@@ -1350,14 +1538,14 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return this;
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder getServerBuffListBuilder(
           int index) {
         return internalGetServerBuffListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder getServerBuffListOrBuilder(
           int index) {
@@ -1367,7 +1555,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder> 
            getServerBuffListOrBuilderList() {
@@ -1378,14 +1566,14 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         }
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder() {
         return internalGetServerBuffListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder addServerBuffListBuilder(
           int index) {
@@ -1393,7 +1581,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
             index, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.getDefaultInstance());
       }
       /**
-       * <code>repeated .ServerBuff server_buff_list = 1;</code>
+       * <code>repeated .ServerBuff server_buff_list = 10;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder> 
            getServerBuffListBuilderList() {
@@ -1406,7 +1594,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
           serverBuffListBuilder_ = new com.google.protobuf.RepeatedFieldBuilder<
               emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuff.Builder, emu.grasscutter.net.proto.ServerBuffOuterClass.ServerBuffOrBuilder>(
                   serverBuffList_,
-                  ((bitField0_ & 0x00000004) != 0),
+                  ((bitField0_ & 0x00000080) != 0),
                   getParentForChildren(),
                   isClean());
           serverBuffList_ = null;
@@ -1414,41 +1602,73 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return serverBuffListBuilder_;
       }
 
-      private int entityId_ ;
+      private int hitPosType_ ;
       /**
-       * <code>uint32 entity_id = 10;</code>
-       * @return The entityId.
+       * <code>uint32 hit_pos_type = 11;</code>
+       * @return The hitPosType.
        */
       @java.lang.Override
-      public int getEntityId() {
-        return entityId_;
+      public int getHitPosType() {
+        return hitPosType_;
       }
       /**
-       * <code>uint32 entity_id = 10;</code>
-       * @param value The entityId to set.
+       * <code>uint32 hit_pos_type = 11;</code>
+       * @param value The hitPosType to set.
        * @return This builder for chaining.
        */
-      public Builder setEntityId(int value) {
+      public Builder setHitPosType(int value) {
 
-        entityId_ = value;
-        bitField0_ |= 0x00000008;
+        hitPosType_ = value;
+        bitField0_ |= 0x00000100;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 entity_id = 10;</code>
+       * <code>uint32 hit_pos_type = 11;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000008);
-        entityId_ = 0;
+      public Builder clearHitPosType() {
+        bitField0_ = (bitField0_ & ~0x00000100);
+        hitPosType_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int jLOHONCHFPK_ ;
+      /**
+       * <code>uint32 JLOHONCHFPK = 12;</code>
+       * @return The jLOHONCHFPK.
+       */
+      @java.lang.Override
+      public int getJLOHONCHFPK() {
+        return jLOHONCHFPK_;
+      }
+      /**
+       * <code>uint32 JLOHONCHFPK = 12;</code>
+       * @param value The jLOHONCHFPK to set.
+       * @return This builder for chaining.
+       */
+      public Builder setJLOHONCHFPK(int value) {
+
+        jLOHONCHFPK_ = value;
+        bitField0_ |= 0x00000200;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 JLOHONCHFPK = 12;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearJLOHONCHFPK() {
+        bitField0_ = (bitField0_ & ~0x00000200);
+        jLOHONCHFPK_ = 0;
         onChanged();
         return this;
       }
 
       private int sourceEntityId_ ;
       /**
-       * <code>uint32 source_entity_id = 7;</code>
+       * <code>uint32 source_entity_id = 15;</code>
        * @return The sourceEntityId.
        */
       @java.lang.Override
@@ -1456,236 +1676,24 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
         return sourceEntityId_;
       }
       /**
-       * <code>uint32 source_entity_id = 7;</code>
+       * <code>uint32 source_entity_id = 15;</code>
        * @param value The sourceEntityId to set.
        * @return This builder for chaining.
        */
       public Builder setSourceEntityId(int value) {
 
         sourceEntityId_ = value;
-        bitField0_ |= 0x00000010;
+        bitField0_ |= 0x00000400;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 source_entity_id = 7;</code>
+       * <code>uint32 source_entity_id = 15;</code>
        * @return This builder for chaining.
        */
       public Builder clearSourceEntityId() {
-        bitField0_ = (bitField0_ & ~0x00000010);
-        sourceEntityId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int clientSequenceId_ ;
-      /**
-       * <code>uint32 client_sequence_id = 4;</code>
-       * @return The clientSequenceId.
-       */
-      @java.lang.Override
-      public int getClientSequenceId() {
-        return clientSequenceId_;
-      }
-      /**
-       * <code>uint32 client_sequence_id = 4;</code>
-       * @param value The clientSequenceId to set.
-       * @return This builder for chaining.
-       */
-      public Builder setClientSequenceId(int value) {
-
-        clientSequenceId_ = value;
-        bitField0_ |= 0x00000020;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 client_sequence_id = 4;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearClientSequenceId() {
-        bitField0_ = (bitField0_ & ~0x00000020);
-        clientSequenceId_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int moveReliableSeq_ ;
-      /**
-       * <code>uint32 move_reliable_seq = 2;</code>
-       * @return The moveReliableSeq.
-       */
-      @java.lang.Override
-      public int getMoveReliableSeq() {
-        return moveReliableSeq_;
-      }
-      /**
-       * <code>uint32 move_reliable_seq = 2;</code>
-       * @param value The moveReliableSeq to set.
-       * @return This builder for chaining.
-       */
-      public Builder setMoveReliableSeq(int value) {
-
-        moveReliableSeq_ = value;
-        bitField0_ |= 0x00000040;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 move_reliable_seq = 2;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearMoveReliableSeq() {
-        bitField0_ = (bitField0_ & ~0x00000040);
-        moveReliableSeq_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int lifeState_ ;
-      /**
-       * <code>uint32 life_state = 13;</code>
-       * @return The lifeState.
-       */
-      @java.lang.Override
-      public int getLifeState() {
-        return lifeState_;
-      }
-      /**
-       * <code>uint32 life_state = 13;</code>
-       * @param value The lifeState to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLifeState(int value) {
-
-        lifeState_ = value;
-        bitField0_ |= 0x00000080;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 life_state = 13;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLifeState() {
-        bitField0_ = (bitField0_ & ~0x00000080);
-        lifeState_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int aFPBFDHCDNK_ ;
-      /**
-       * <code>uint32 AFPBFDHCDNK = 8;</code>
-       * @return The aFPBFDHCDNK.
-       */
-      @java.lang.Override
-      public int getAFPBFDHCDNK() {
-        return aFPBFDHCDNK_;
-      }
-      /**
-       * <code>uint32 AFPBFDHCDNK = 8;</code>
-       * @param value The aFPBFDHCDNK to set.
-       * @return This builder for chaining.
-       */
-      public Builder setAFPBFDHCDNK(int value) {
-
-        aFPBFDHCDNK_ = value;
-        bitField0_ |= 0x00000100;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 AFPBFDHCDNK = 8;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearAFPBFDHCDNK() {
-        bitField0_ = (bitField0_ & ~0x00000100);
-        aFPBFDHCDNK_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int lDAODDFLPGB_ ;
-      /**
-       * <code>uint32 LDAODDFLPGB = 15;</code>
-       * @return The lDAODDFLPGB.
-       */
-      @java.lang.Override
-      public int getLDAODDFLPGB() {
-        return lDAODDFLPGB_;
-      }
-      /**
-       * <code>uint32 LDAODDFLPGB = 15;</code>
-       * @param value The lDAODDFLPGB to set.
-       * @return This builder for chaining.
-       */
-      public Builder setLDAODDFLPGB(int value) {
-
-        lDAODDFLPGB_ = value;
-        bitField0_ |= 0x00000200;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>uint32 LDAODDFLPGB = 15;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearLDAODDFLPGB() {
-        bitField0_ = (bitField0_ & ~0x00000200);
-        lDAODDFLPGB_ = 0;
-        onChanged();
-        return this;
-      }
-
-      private int dieType_ = 0;
-      /**
-       * <code>.PlayerDieType die_type = 9;</code>
-       * @return The enum numeric value on the wire for dieType.
-       */
-      @java.lang.Override public int getDieTypeValue() {
-        return dieType_;
-      }
-      /**
-       * <code>.PlayerDieType die_type = 9;</code>
-       * @param value The enum numeric value on the wire for dieType to set.
-       * @return This builder for chaining.
-       */
-      public Builder setDieTypeValue(int value) {
-        dieType_ = value;
-        bitField0_ |= 0x00000400;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PlayerDieType die_type = 9;</code>
-       * @return The dieType.
-       */
-      @java.lang.Override
-      public emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType getDieType() {
-        emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType result = emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.forNumber(dieType_);
-        return result == null ? emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType.UNRECOGNIZED : result;
-      }
-      /**
-       * <code>.PlayerDieType die_type = 9;</code>
-       * @param value The dieType to set.
-       * @throws IllegalArgumentException if UNRECOGNIZED is provided.
-       * @return This builder for chaining.
-       */
-      public Builder setDieType(emu.grasscutter.net.proto.PlayerDieTypeOuterClass.PlayerDieType value) {
-        java.util.Objects.requireNonNull(value);
-        bitField0_ |= 0x00000400;
-        dieType_ = value.getNumber();
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>.PlayerDieType die_type = 9;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearDieType() {
         bitField0_ = (bitField0_ & ~0x00000400);
-        dieType_ = 0;
+        sourceEntityId_ = 0;
         onChanged();
         return this;
       }
@@ -1756,16 +1764,16 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
   static {
     java.lang.String[] descriptorData = {
       "\n\033LifeStateChangeNotify.proto\032\023PlayerDie" +
-      "Type.proto\032\020ServerBuff.proto\"\253\002\n\025LifeSta" +
-      "teChangeNotify\022\023\n\013EEOIMNHKALK\030\016 \003(\t\022\022\n\na" +
-      "ttack_tag\030\013 \001(\t\022%\n\020server_buff_list\030\001 \003(" +
-      "\0132\013.ServerBuff\022\021\n\tentity_id\030\n \001(\r\022\030\n\020sou" +
-      "rce_entity_id\030\007 \001(\r\022\032\n\022client_sequence_i" +
-      "d\030\004 \001(\r\022\031\n\021move_reliable_seq\030\002 \001(\r\022\022\n\nli" +
-      "fe_state\030\r \001(\r\022\023\n\013AFPBFDHCDNK\030\010 \001(\r\022\023\n\013L" +
-      "DAODDFLPGB\030\017 \001(\r\022 \n\010die_type\030\t \001(\0162\016.Pla" +
-      "yerDieTypeB\033\n\031emu.grasscutter.net.protob" +
-      "\006proto3"
+      "Type.proto\032\020ServerBuff.proto\"\254\002\n\025LifeSta" +
+      "teChangeNotify\022\031\n\021move_reliable_seq\030\001 \001(" +
+      "\r\022\022\n\nattack_tag\030\003 \001(\t\022\021\n\tentity_id\030\004 \001(\r" +
+      "\022\023\n\013IDPMHGPFMIG\030\005 \003(\t\022\022\n\nlife_state\030\006 \001(" +
+      "\r\022 \n\010die_type\030\010 \001(\0162\016.PlayerDieType\022\032\n\022c" +
+      "lient_sequence_id\030\t \001(\r\022%\n\020server_buff_l" +
+      "ist\030\n \003(\0132\013.ServerBuff\022\024\n\014hit_pos_type\030\013" +
+      " \001(\r\022\023\n\013JLOHONCHFPK\030\014 \001(\r\022\030\n\020source_enti" +
+      "ty_id\030\017 \001(\rB\033\n\031emu.grasscutter.net.proto" +
+      "b\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
@@ -1778,7 +1786,7 @@ public final class LifeStateChangeNotifyOuterClass extends com.google.protobuf.G
     internal_static_LifeStateChangeNotify_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_LifeStateChangeNotify_descriptor,
-        new java.lang.String[] { "EEOIMNHKALK", "AttackTag", "ServerBuffList", "EntityId", "SourceEntityId", "ClientSequenceId", "MoveReliableSeq", "LifeState", "AFPBFDHCDNK", "LDAODDFLPGB", "DieType", });
+        new java.lang.String[] { "MoveReliableSeq", "AttackTag", "EntityId", "IDPMHGPFMIG", "LifeState", "DieType", "ClientSequenceId", "ServerBuffList", "HitPosType", "JLOHONCHFPK", "SourceEntityId", });
     descriptor.resolveAllFeaturesImmutable();
     emu.grasscutter.net.proto.PlayerDieTypeOuterClass.getDescriptor();
     emu.grasscutter.net.proto.ServerBuffOuterClass.getDescriptor();

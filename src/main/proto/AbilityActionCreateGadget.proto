@@ -5,7 +5,7 @@ option java_package = "emu.grasscutter.net.proto";
 import "Vector.proto";
 
 message AbilityActionCreateGadget {
-  Vector pos = 13;
-  Vector rot = 3;
-  uint32 room_id = 1;
+  uint32 room_id = 7;
+  Vector pos = 12;
+  Vector rot = 14;
 }

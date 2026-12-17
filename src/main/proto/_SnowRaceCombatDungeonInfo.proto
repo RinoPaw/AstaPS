@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _SnowRaceCombatDungeonInfo {
+  uint32 level_id = 11;
+  repeated uint32 _combat_badge_id_list = 12;
+  uint32 difficulty = 15;
+}

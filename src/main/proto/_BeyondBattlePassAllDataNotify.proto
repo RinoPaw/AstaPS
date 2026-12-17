@@ -6,10 +6,11 @@ import "_BeyondBattlePassMission.proto";
 import "_BeyondBattlePassProduct.proto";
 import "_BeyondBattlePassSchedule.proto";
 
+// CmdId: 29787
 message _BeyondBattlePassAllDataNotify {
-  _BeyondBattlePassSchedule cur_schedule = 15;
-  _BeyondBattlePassProduct product_info = 11;
-  repeated _BeyondBattlePassMission mission_list = 2;
-  bool _have_cur_beyond_schedule = 8;
-  uint32 GOKJFDPPOHF = 6;
+  repeated _BeyondBattlePassMission mission_list = 7;
+  _BeyondBattlePassProduct product_info = 10;
+  uint32 battle_pass_id = 11;
+  bool _have_cur_beyond_schedule = 12;
+  _BeyondBattlePassSchedule cur_schedule = 14;
 }

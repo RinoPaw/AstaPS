@@ -31,25 +31,25 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> 
         getAvatarListList();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index);
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     int getAvatarListCount();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
         getAvatarListOrBuilderList();
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
         int index);
@@ -97,18 +97,18 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
               emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.class, emu.grasscutter.net.proto.HolidayResortBattleLevelInfo._HolidayResortBattleLevelInfo.Builder.class);
     }
 
-    public static final int AVATAR_LIST_FIELD_NUMBER = 12;
+    public static final int AVATAR_LIST_FIELD_NUMBER = 3;
     @SuppressWarnings("serial")
     private java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> avatarList_;
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getAvatarListList() {
       return avatarList_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     @java.lang.Override
     public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
@@ -116,21 +116,21 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
       return avatarList_;
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     @java.lang.Override
     public int getAvatarListCount() {
       return avatarList_.size();
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index) {
       return avatarList_.get(index);
     }
     /**
-     * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+     * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
      */
     @java.lang.Override
     public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
@@ -153,7 +153,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
       for (int i = 0; i < avatarList_.size(); i++) {
-        output.writeMessage(12, avatarList_.get(i));
+        output.writeMessage(3, avatarList_.get(i));
       }
       getUnknownFields().writeTo(output);
     }
@@ -457,7 +457,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
               case 0:
                 done = true;
                 break;
-              case 98: {
+              case 26: {
                 emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo m =
                     input.readMessage(
                         emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.parser(),
@@ -469,7 +469,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
                   avatarListBuilder_.addMessage(m);
                 }
                 break;
-              } // case 98
+              } // case 26
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -500,7 +500,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> avatarListBuilder_;
 
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> getAvatarListList() {
         if (avatarListBuilder_ == null) {
@@ -510,7 +510,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public int getAvatarListCount() {
         if (avatarListBuilder_ == null) {
@@ -520,7 +520,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo getAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -530,7 +530,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -545,7 +545,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public Builder setAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -559,7 +559,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public Builder addAvatarList(emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
         if (avatarListBuilder_ == null) {
@@ -573,7 +573,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo value) {
@@ -588,7 +588,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public Builder addAvatarList(
           emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -602,7 +602,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public Builder addAvatarList(
           int index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder builderForValue) {
@@ -616,7 +616,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public Builder addAllAvatarList(
           java.lang.Iterable<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo> values) {
@@ -631,7 +631,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public Builder clearAvatarList() {
         if (avatarListBuilder_ == null) {
@@ -644,7 +644,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public Builder removeAvatarList(int index) {
         if (avatarListBuilder_ == null) {
@@ -657,14 +657,14 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         return this;
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder getAvatarListBuilder(
           int index) {
         return internalGetAvatarListFieldBuilder().getBuilder(index);
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder getAvatarListOrBuilder(
           int index) {
@@ -674,7 +674,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public java.util.List<? extends emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfoOrBuilder> 
            getAvatarListOrBuilderList() {
@@ -685,14 +685,14 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
         }
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addAvatarListBuilder() {
         return internalGetAvatarListFieldBuilder().addBuilder(
             emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder addAvatarListBuilder(
           int index) {
@@ -700,7 +700,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
             index, emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.getDefaultInstance());
       }
       /**
-       * <code>repeated ._ActivityAvatarInfo avatar_list = 12;</code>
+       * <code>repeated ._ActivityAvatarInfo avatar_list = 3;</code>
        */
       public java.util.List<emu.grasscutter.net.proto.ActivityAvatarInfo._ActivityAvatarInfo.Builder> 
            getAvatarListBuilderList() {
@@ -788,7 +788,7 @@ public final class HolidayResortBattleLevelInfo extends com.google.protobuf.Gene
     java.lang.String[] descriptorData = {
       "\n#_HolidayResortBattleLevelInfo.proto\032\031_" +
       "ActivityAvatarInfo.proto\"J\n\035_HolidayReso" +
-      "rtBattleLevelInfo\022)\n\013avatar_list\030\014 \003(\0132\024" +
+      "rtBattleLevelInfo\022)\n\013avatar_list\030\003 \003(\0132\024" +
       "._ActivityAvatarInfoB\033\n\031emu.grasscutter." +
       "net.protob\006proto3"
     };

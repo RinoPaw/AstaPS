@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+enum TransmitReason {
+  TransmitReason_TRANSMIT_NONE = 0;
+  TransmitReason_TRANSMIT_QUEST = 1;
+}

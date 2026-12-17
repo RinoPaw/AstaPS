@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message IFGGCPHDMLJ {
+  int32 index = 1;
+  repeated uint32 CAKFBGAKOKK = 2;
+}

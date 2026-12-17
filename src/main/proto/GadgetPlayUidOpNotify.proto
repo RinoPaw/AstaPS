@@ -1,0 +1,13 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+// CmdId: 29556
+message GadgetPlayUidOpNotify {
+  repeated uint32 uid_list = 1;
+  uint32 entity_id = 2;
+  uint32 op = 3;
+  string param_str = 12;
+  repeated uint32 param_list = 13;
+  uint32 play_type = 14;
+}

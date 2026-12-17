@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BeyondTierRank.proto";
+
+message _TierUp {
+  BeyondTierRank OOKIGHJMNDL = 1;
+  int64 GJJHGDOAGBJ = 2;
+  int64 progress = 3;
+}

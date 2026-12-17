@@ -31,33 +31,37 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
       com.google.protobuf.MessageOrBuilder {
 
     /**
-     * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
-     * @return Whether the pPKIKFGEINK field is set.
+     * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
+     * @return Whether the pJEAPEBGLHC field is set.
      */
-    boolean hasPPKIKFGEINK();
+    boolean hasPJEAPEBGLHC();
     /**
-     * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
-     * @return The pPKIKFGEINK.
+     * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
+     * @return The pJEAPEBGLHC.
      */
-    emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA getPPKIKFGEINK();
+    emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB getPJEAPEBGLHC();
     /**
-     * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
+     * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
      */
-    emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJAOrBuilder getPPKIKFGEINKOrBuilder();
+    emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPBOrBuilder getPJEAPEBGLHCOrBuilder();
 
     /**
-     * <code>int32 retcode = 6;</code>
-     * @return The retcode.
-     */
-    int getRetcode();
-
-    /**
-     * <code>uint32 enter_scene_token = 4;</code>
+     * <code>uint32 enter_scene_token = 7;</code>
      * @return The enterSceneToken.
      */
     int getEnterSceneToken();
+
+    /**
+     * <code>int32 retcode = 8;</code>
+     * @return The retcode.
+     */
+    int getRetcode();
   }
   /**
+   * <pre>
+   * CmdId: 8167
+   * </pre>
+   *
    * Protobuf type {@code EnterSceneDoneRsp}
    */
   public static final class EnterSceneDoneRsp extends
@@ -100,52 +104,52 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
     }
 
     private int bitField0_;
-    public static final int PPKIKFGEINK_FIELD_NUMBER = 20000;
-    private emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA pPKIKFGEINK_;
+    public static final int PJEAPEBGLHC_FIELD_NUMBER = 4;
+    private emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB pJEAPEBGLHC_;
     /**
-     * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
-     * @return Whether the pPKIKFGEINK field is set.
+     * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
+     * @return Whether the pJEAPEBGLHC field is set.
      */
     @java.lang.Override
-    public boolean hasPPKIKFGEINK() {
+    public boolean hasPJEAPEBGLHC() {
       return ((bitField0_ & 0x00000001) != 0);
     }
     /**
-     * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
-     * @return The pPKIKFGEINK.
+     * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
+     * @return The pJEAPEBGLHC.
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA getPPKIKFGEINK() {
-      return pPKIKFGEINK_ == null ? emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.getDefaultInstance() : pPKIKFGEINK_;
+    public emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB getPJEAPEBGLHC() {
+      return pJEAPEBGLHC_ == null ? emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.getDefaultInstance() : pJEAPEBGLHC_;
     }
     /**
-     * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
+     * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
      */
     @java.lang.Override
-    public emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJAOrBuilder getPPKIKFGEINKOrBuilder() {
-      return pPKIKFGEINK_ == null ? emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.getDefaultInstance() : pPKIKFGEINK_;
+    public emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPBOrBuilder getPJEAPEBGLHCOrBuilder() {
+      return pJEAPEBGLHC_ == null ? emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.getDefaultInstance() : pJEAPEBGLHC_;
     }
 
-    public static final int RETCODE_FIELD_NUMBER = 6;
-    private int retcode_ = 0;
-    /**
-     * <code>int32 retcode = 6;</code>
-     * @return The retcode.
-     */
-    @java.lang.Override
-    public int getRetcode() {
-      return retcode_;
-    }
-
-    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 4;
+    public static final int ENTER_SCENE_TOKEN_FIELD_NUMBER = 7;
     private int enterSceneToken_ = 0;
     /**
-     * <code>uint32 enter_scene_token = 4;</code>
+     * <code>uint32 enter_scene_token = 7;</code>
      * @return The enterSceneToken.
      */
     @java.lang.Override
     public int getEnterSceneToken() {
       return enterSceneToken_;
+    }
+
+    public static final int RETCODE_FIELD_NUMBER = 8;
+    private int retcode_ = 0;
+    /**
+     * <code>int32 retcode = 8;</code>
+     * @return The retcode.
+     */
+    @java.lang.Override
+    public int getRetcode() {
+      return retcode_;
     }
 
     private byte memoizedIsInitialized = -1;
@@ -162,30 +166,30 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
     @java.lang.Override
     public void writeTo(com.google.protobuf.CodedOutputStream output)
                         throws java.io.IOException {
+      if (((bitField0_ & 0x00000001) != 0)) {
+        output.writeMessage(4, getPJEAPEBGLHC());
+      }
       if (enterSceneToken_ != 0) {
-        output.writeUInt32(4, enterSceneToken_);
+        output.writeUInt32(7, enterSceneToken_);
       }
       if (retcode_ != 0) {
-        output.writeInt32(6, retcode_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        output.writeMessage(20000, getPPKIKFGEINK());
+        output.writeInt32(8, retcode_);
       }
       getUnknownFields().writeTo(output);
     }
     private int computeSerializedSize_0() {
       int size = 0;
+      if (((bitField0_ & 0x00000001) != 0)) {
+        size += com.google.protobuf.CodedOutputStream
+          .computeMessageSize(4, getPJEAPEBGLHC());
+      }
       if (enterSceneToken_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeUInt32Size(4, enterSceneToken_);
+          .computeUInt32Size(7, enterSceneToken_);
       }
       if (retcode_ != 0) {
         size += com.google.protobuf.CodedOutputStream
-          .computeInt32Size(6, retcode_);
-      }
-      if (((bitField0_ & 0x00000001) != 0)) {
-        size += com.google.protobuf.CodedOutputStream
-          .computeMessageSize(20000, getPPKIKFGEINK());
+          .computeInt32Size(8, retcode_);
       }
       return size;
     }
@@ -211,15 +215,15 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
       }
       emu.grasscutter.net.proto.EnterSceneDoneRspOuterClass.EnterSceneDoneRsp other = (emu.grasscutter.net.proto.EnterSceneDoneRspOuterClass.EnterSceneDoneRsp) obj;
 
-      if (hasPPKIKFGEINK() != other.hasPPKIKFGEINK()) return false;
-      if (hasPPKIKFGEINK()) {
-        if (!getPPKIKFGEINK()
-            .equals(other.getPPKIKFGEINK())) return false;
+      if (hasPJEAPEBGLHC() != other.hasPJEAPEBGLHC()) return false;
+      if (hasPJEAPEBGLHC()) {
+        if (!getPJEAPEBGLHC()
+            .equals(other.getPJEAPEBGLHC())) return false;
       }
-      if (getRetcode()
-          != other.getRetcode()) return false;
       if (getEnterSceneToken()
           != other.getEnterSceneToken()) return false;
+      if (getRetcode()
+          != other.getRetcode()) return false;
       if (!getUnknownFields().equals(other.getUnknownFields())) return false;
       return true;
     }
@@ -231,14 +235,14 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
       }
       int hash = 41;
       hash = (19 * hash) + getDescriptor().hashCode();
-      if (hasPPKIKFGEINK()) {
-        hash = (37 * hash) + PPKIKFGEINK_FIELD_NUMBER;
-        hash = (53 * hash) + getPPKIKFGEINK().hashCode();
+      if (hasPJEAPEBGLHC()) {
+        hash = (37 * hash) + PJEAPEBGLHC_FIELD_NUMBER;
+        hash = (53 * hash) + getPJEAPEBGLHC().hashCode();
       }
-      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
-      hash = (53 * hash) + getRetcode();
       hash = (37 * hash) + ENTER_SCENE_TOKEN_FIELD_NUMBER;
       hash = (53 * hash) + getEnterSceneToken();
+      hash = (37 * hash) + RETCODE_FIELD_NUMBER;
+      hash = (53 * hash) + getRetcode();
       hash = (29 * hash) + getUnknownFields().hashCode();
       memoizedHashCode = hash;
       return hash;
@@ -337,6 +341,10 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
       return builder;
     }
     /**
+     * <pre>
+     * CmdId: 8167
+     * </pre>
+     *
      * Protobuf type {@code EnterSceneDoneRsp}
      */
     public static final class Builder extends
@@ -369,20 +377,20 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
       private void maybeForceBuilderInitialization() {
         if (com.google.protobuf.GeneratedMessage
                 .alwaysUseFieldBuilders) {
-          internalGetPPKIKFGEINKFieldBuilder();
+          internalGetPJEAPEBGLHCFieldBuilder();
         }
       }
       @java.lang.Override
       public Builder clear() {
         super.clear();
         bitField0_ = 0;
-        pPKIKFGEINK_ = null;
-        if (pPKIKFGEINKBuilder_ != null) {
-          pPKIKFGEINKBuilder_.dispose();
-          pPKIKFGEINKBuilder_ = null;
+        pJEAPEBGLHC_ = null;
+        if (pJEAPEBGLHCBuilder_ != null) {
+          pJEAPEBGLHCBuilder_.dispose();
+          pJEAPEBGLHCBuilder_ = null;
         }
-        retcode_ = 0;
         enterSceneToken_ = 0;
+        retcode_ = 0;
         return this;
       }
 
@@ -418,16 +426,16 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
         int from_bitField0_ = bitField0_;
         int to_bitField0_ = 0;
         if (((from_bitField0_ & 0x00000001) != 0)) {
-          result.pPKIKFGEINK_ = pPKIKFGEINKBuilder_ == null
-              ? pPKIKFGEINK_
-              : pPKIKFGEINKBuilder_.build();
+          result.pJEAPEBGLHC_ = pJEAPEBGLHCBuilder_ == null
+              ? pJEAPEBGLHC_
+              : pJEAPEBGLHCBuilder_.build();
           to_bitField0_ |= 0x00000001;
         }
         if (((from_bitField0_ & 0x00000002) != 0)) {
-          result.retcode_ = retcode_;
+          result.enterSceneToken_ = enterSceneToken_;
         }
         if (((from_bitField0_ & 0x00000004) != 0)) {
-          result.enterSceneToken_ = enterSceneToken_;
+          result.retcode_ = retcode_;
         }
         result.bitField0_ |= to_bitField0_;
       }
@@ -444,14 +452,14 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
 
       public Builder mergeFrom(emu.grasscutter.net.proto.EnterSceneDoneRspOuterClass.EnterSceneDoneRsp other) {
         if (other == emu.grasscutter.net.proto.EnterSceneDoneRspOuterClass.EnterSceneDoneRsp.getDefaultInstance()) return this;
-        if (other.hasPPKIKFGEINK()) {
-          mergePPKIKFGEINK(other.getPPKIKFGEINK());
-        }
-        if (other.getRetcode() != 0) {
-          setRetcode(other.getRetcode());
+        if (other.hasPJEAPEBGLHC()) {
+          mergePJEAPEBGLHC(other.getPJEAPEBGLHC());
         }
         if (other.getEnterSceneToken() != 0) {
           setEnterSceneToken(other.getEnterSceneToken());
+        }
+        if (other.getRetcode() != 0) {
+          setRetcode(other.getRetcode());
         }
         this.mergeUnknownFields(other.getUnknownFields());
         onChanged();
@@ -477,23 +485,23 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
               case 0:
                 done = true;
                 break;
-              case 32: {
-                enterSceneToken_ = input.readUInt32();
-                bitField0_ |= 0x00000004;
-                break;
-              } // case 32
-              case 48: {
-                retcode_ = input.readInt32();
-                bitField0_ |= 0x00000002;
-                break;
-              } // case 48
-              case 160002: {
+              case 34: {
                 input.readMessage(
-                    internalGetPPKIKFGEINKFieldBuilder().getBuilder(),
+                    internalGetPJEAPEBGLHCFieldBuilder().getBuilder(),
                     extensionRegistry);
                 bitField0_ |= 0x00000001;
                 break;
-              } // case 160002
+              } // case 34
+              case 56: {
+                enterSceneToken_ = input.readUInt32();
+                bitField0_ |= 0x00000002;
+                break;
+              } // case 56
+              case 64: {
+                retcode_ = input.readInt32();
+                bitField0_ |= 0x00000004;
+                break;
+              } // case 64
               default: {
                 if (!super.parseUnknownField(input, extensionRegistry, tag)) {
                   done = true; // was an endgroup tag
@@ -511,160 +519,128 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
       }
       private int bitField0_;
 
-      private emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA pPKIKFGEINK_;
+      private emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB pJEAPEBGLHC_;
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA, emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.Builder, emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJAOrBuilder> pPKIKFGEINKBuilder_;
+          emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB, emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.Builder, emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPBOrBuilder> pJEAPEBGLHCBuilder_;
       /**
-       * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
-       * @return Whether the pPKIKFGEINK field is set.
+       * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
+       * @return Whether the pJEAPEBGLHC field is set.
        */
-      public boolean hasPPKIKFGEINK() {
+      public boolean hasPJEAPEBGLHC() {
         return ((bitField0_ & 0x00000001) != 0);
       }
       /**
-       * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
-       * @return The pPKIKFGEINK.
+       * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
+       * @return The pJEAPEBGLHC.
        */
-      public emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA getPPKIKFGEINK() {
-        if (pPKIKFGEINKBuilder_ == null) {
-          return pPKIKFGEINK_ == null ? emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.getDefaultInstance() : pPKIKFGEINK_;
+      public emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB getPJEAPEBGLHC() {
+        if (pJEAPEBGLHCBuilder_ == null) {
+          return pJEAPEBGLHC_ == null ? emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.getDefaultInstance() : pJEAPEBGLHC_;
         } else {
-          return pPKIKFGEINKBuilder_.getMessage();
+          return pJEAPEBGLHCBuilder_.getMessage();
         }
       }
       /**
-       * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
+       * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
        */
-      public Builder setPPKIKFGEINK(emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA value) {
-        if (pPKIKFGEINKBuilder_ == null) {
+      public Builder setPJEAPEBGLHC(emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB value) {
+        if (pJEAPEBGLHCBuilder_ == null) {
           java.util.Objects.requireNonNull(value);
-          pPKIKFGEINK_ = value;
+          pJEAPEBGLHC_ = value;
         } else {
-          pPKIKFGEINKBuilder_.setMessage(value);
+          pJEAPEBGLHCBuilder_.setMessage(value);
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
+       * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
        */
-      public Builder setPPKIKFGEINK(
-          emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.Builder builderForValue) {
-        if (pPKIKFGEINKBuilder_ == null) {
-          pPKIKFGEINK_ = builderForValue.build();
+      public Builder setPJEAPEBGLHC(
+          emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.Builder builderForValue) {
+        if (pJEAPEBGLHCBuilder_ == null) {
+          pJEAPEBGLHC_ = builderForValue.build();
         } else {
-          pPKIKFGEINKBuilder_.setMessage(builderForValue.build());
+          pJEAPEBGLHCBuilder_.setMessage(builderForValue.build());
         }
         bitField0_ |= 0x00000001;
         onChanged();
         return this;
       }
       /**
-       * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
+       * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
        */
-      public Builder mergePPKIKFGEINK(emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA value) {
-        if (pPKIKFGEINKBuilder_ == null) {
+      public Builder mergePJEAPEBGLHC(emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB value) {
+        if (pJEAPEBGLHCBuilder_ == null) {
           if (((bitField0_ & 0x00000001) != 0) &&
-            pPKIKFGEINK_ != null &&
-            pPKIKFGEINK_ != emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.getDefaultInstance()) {
-            getPPKIKFGEINKBuilder().mergeFrom(value);
+            pJEAPEBGLHC_ != null &&
+            pJEAPEBGLHC_ != emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.getDefaultInstance()) {
+            getPJEAPEBGLHCBuilder().mergeFrom(value);
           } else {
-            pPKIKFGEINK_ = value;
+            pJEAPEBGLHC_ = value;
           }
         } else {
-          pPKIKFGEINKBuilder_.mergeFrom(value);
+          pJEAPEBGLHCBuilder_.mergeFrom(value);
         }
-        if (pPKIKFGEINK_ != null) {
+        if (pJEAPEBGLHC_ != null) {
           bitField0_ |= 0x00000001;
           onChanged();
         }
         return this;
       }
       /**
-       * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
+       * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
        */
-      public Builder clearPPKIKFGEINK() {
+      public Builder clearPJEAPEBGLHC() {
         bitField0_ = (bitField0_ & ~0x00000001);
-        pPKIKFGEINK_ = null;
-        if (pPKIKFGEINKBuilder_ != null) {
-          pPKIKFGEINKBuilder_.dispose();
-          pPKIKFGEINKBuilder_ = null;
+        pJEAPEBGLHC_ = null;
+        if (pJEAPEBGLHCBuilder_ != null) {
+          pJEAPEBGLHCBuilder_.dispose();
+          pJEAPEBGLHCBuilder_ = null;
         }
         onChanged();
         return this;
       }
       /**
-       * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
+       * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
        */
-      public emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.Builder getPPKIKFGEINKBuilder() {
+      public emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.Builder getPJEAPEBGLHCBuilder() {
         bitField0_ |= 0x00000001;
         onChanged();
-        return internalGetPPKIKFGEINKFieldBuilder().getBuilder();
+        return internalGetPJEAPEBGLHCFieldBuilder().getBuilder();
       }
       /**
-       * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
+       * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
        */
-      public emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJAOrBuilder getPPKIKFGEINKOrBuilder() {
-        if (pPKIKFGEINKBuilder_ != null) {
-          return pPKIKFGEINKBuilder_.getMessageOrBuilder();
+      public emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPBOrBuilder getPJEAPEBGLHCOrBuilder() {
+        if (pJEAPEBGLHCBuilder_ != null) {
+          return pJEAPEBGLHCBuilder_.getMessageOrBuilder();
         } else {
-          return pPKIKFGEINK_ == null ?
-              emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.getDefaultInstance() : pPKIKFGEINK_;
+          return pJEAPEBGLHC_ == null ?
+              emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.getDefaultInstance() : pJEAPEBGLHC_;
         }
       }
       /**
-       * <code>.GFFKODENHJA PPKIKFGEINK = 20000;</code>
+       * <code>.IDNHENHKHPB PJEAPEBGLHC = 4;</code>
        */
       private com.google.protobuf.SingleFieldBuilder<
-          emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA, emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.Builder, emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJAOrBuilder> 
-          internalGetPPKIKFGEINKFieldBuilder() {
-        if (pPKIKFGEINKBuilder_ == null) {
-          pPKIKFGEINKBuilder_ = new com.google.protobuf.SingleFieldBuilder<
-              emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA, emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJA.Builder, emu.grasscutter.net.proto.GFFKODENHJAOuterClass.GFFKODENHJAOrBuilder>(
-                  getPPKIKFGEINK(),
+          emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB, emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.Builder, emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPBOrBuilder> 
+          internalGetPJEAPEBGLHCFieldBuilder() {
+        if (pJEAPEBGLHCBuilder_ == null) {
+          pJEAPEBGLHCBuilder_ = new com.google.protobuf.SingleFieldBuilder<
+              emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB, emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPB.Builder, emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.IDNHENHKHPBOrBuilder>(
+                  getPJEAPEBGLHC(),
                   getParentForChildren(),
                   isClean());
-          pPKIKFGEINK_ = null;
+          pJEAPEBGLHC_ = null;
         }
-        return pPKIKFGEINKBuilder_;
-      }
-
-      private int retcode_ ;
-      /**
-       * <code>int32 retcode = 6;</code>
-       * @return The retcode.
-       */
-      @java.lang.Override
-      public int getRetcode() {
-        return retcode_;
-      }
-      /**
-       * <code>int32 retcode = 6;</code>
-       * @param value The retcode to set.
-       * @return This builder for chaining.
-       */
-      public Builder setRetcode(int value) {
-
-        retcode_ = value;
-        bitField0_ |= 0x00000002;
-        onChanged();
-        return this;
-      }
-      /**
-       * <code>int32 retcode = 6;</code>
-       * @return This builder for chaining.
-       */
-      public Builder clearRetcode() {
-        bitField0_ = (bitField0_ & ~0x00000002);
-        retcode_ = 0;
-        onChanged();
-        return this;
+        return pJEAPEBGLHCBuilder_;
       }
 
       private int enterSceneToken_ ;
       /**
-       * <code>uint32 enter_scene_token = 4;</code>
+       * <code>uint32 enter_scene_token = 7;</code>
        * @return The enterSceneToken.
        */
       @java.lang.Override
@@ -672,24 +648,56 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
         return enterSceneToken_;
       }
       /**
-       * <code>uint32 enter_scene_token = 4;</code>
+       * <code>uint32 enter_scene_token = 7;</code>
        * @param value The enterSceneToken to set.
        * @return This builder for chaining.
        */
       public Builder setEnterSceneToken(int value) {
 
         enterSceneToken_ = value;
+        bitField0_ |= 0x00000002;
+        onChanged();
+        return this;
+      }
+      /**
+       * <code>uint32 enter_scene_token = 7;</code>
+       * @return This builder for chaining.
+       */
+      public Builder clearEnterSceneToken() {
+        bitField0_ = (bitField0_ & ~0x00000002);
+        enterSceneToken_ = 0;
+        onChanged();
+        return this;
+      }
+
+      private int retcode_ ;
+      /**
+       * <code>int32 retcode = 8;</code>
+       * @return The retcode.
+       */
+      @java.lang.Override
+      public int getRetcode() {
+        return retcode_;
+      }
+      /**
+       * <code>int32 retcode = 8;</code>
+       * @param value The retcode to set.
+       * @return This builder for chaining.
+       */
+      public Builder setRetcode(int value) {
+
+        retcode_ = value;
         bitField0_ |= 0x00000004;
         onChanged();
         return this;
       }
       /**
-       * <code>uint32 enter_scene_token = 4;</code>
+       * <code>int32 retcode = 8;</code>
        * @return This builder for chaining.
        */
-      public Builder clearEnterSceneToken() {
+      public Builder clearRetcode() {
         bitField0_ = (bitField0_ & ~0x00000004);
-        enterSceneToken_ = 0;
+        retcode_ = 0;
         onChanged();
         return this;
       }
@@ -759,25 +767,25 @@ public final class EnterSceneDoneRspOuterClass extends com.google.protobuf.Gener
       descriptor;
   static {
     java.lang.String[] descriptorData = {
-      "\n\027EnterSceneDoneRsp.proto\032\021GFFKODENHJA.p" +
-      "roto\"d\n\021EnterSceneDoneRsp\022#\n\013PPKIKFGEINK" +
-      "\030\240\234\001 \001(\0132\014.GFFKODENHJA\022\017\n\007retcode\030\006 \001(\005\022" +
-      "\031\n\021enter_scene_token\030\004 \001(\rB\033\n\031emu.grassc" +
-      "utter.net.protob\006proto3"
+      "\n\027EnterSceneDoneRsp.proto\032\021IDNHENHKHPB.p" +
+      "roto\"b\n\021EnterSceneDoneRsp\022!\n\013PJEAPEBGLHC" +
+      "\030\004 \001(\0132\014.IDNHENHKHPB\022\031\n\021enter_scene_toke" +
+      "n\030\007 \001(\r\022\017\n\007retcode\030\010 \001(\005B\033\n\031emu.grasscut" +
+      "ter.net.protob\006proto3"
     };
     descriptor = com.google.protobuf.Descriptors.FileDescriptor
       .internalBuildGeneratedFileFrom(descriptorData,
         new com.google.protobuf.Descriptors.FileDescriptor[] {
-          emu.grasscutter.net.proto.GFFKODENHJAOuterClass.getDescriptor(),
+          emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.getDescriptor(),
         });
     internal_static_EnterSceneDoneRsp_descriptor =
       getDescriptor().getMessageType(0);
     internal_static_EnterSceneDoneRsp_fieldAccessorTable = new
       com.google.protobuf.GeneratedMessage.FieldAccessorTable(
         internal_static_EnterSceneDoneRsp_descriptor,
-        new java.lang.String[] { "PPKIKFGEINK", "Retcode", "EnterSceneToken", });
+        new java.lang.String[] { "PJEAPEBGLHC", "EnterSceneToken", "Retcode", });
     descriptor.resolveAllFeaturesImmutable();
-    emu.grasscutter.net.proto.GFFKODENHJAOuterClass.getDescriptor();
+    emu.grasscutter.net.proto.IDNHENHKHPBOuterClass.getDescriptor();
   }
 
   // @@protoc_insertion_point(outer_class_scope)

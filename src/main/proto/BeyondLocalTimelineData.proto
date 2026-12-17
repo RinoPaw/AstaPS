@@ -1,0 +1,59 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+import "BCOHJDIDHHK.proto";
+import "BeyondCustomSkillStateCustomData.proto";
+import "DCDAMNLHIIF.proto";
+import "GCFPKNMFINN.proto";
+import "JMPGNMKDNPF.proto";
+import "NOOEONGICEP.proto";
+import "PBMCNMKIPDL.proto";
+import "PPBKFOFNBHK.proto";
+
+message BeyondLocalTimelineData {
+  message BranchEvent {
+    BeyondCustomSkillStateCustomData custom_data = 21;
+  }
+  message Slots {
+    int32 slot_index = 1;
+    uint32 clip_id = 2;
+    float n_loops = 3;
+    bool hierarchy_collapsed = 4;
+    uint32 MNDPFBOOCCL = 5;
+    uint32 FGIFHIPMBIP = 6;
+    float IGGIEGHPDGN = 7;
+    float EJBDJGPCCGP = 8;
+    bool KBJPHHFMNEL = 9;
+  }
+  message Tracks {
+    string name = 1;
+    int32 type = 2;
+    bool is_active = 3;
+    bool is_show = 4;
+    bool hierarchy_collapsed = 5;
+    uint32 FGIFHIPMBIP = 6;
+    bool is_loop = 7;
+    float loop_start_time_ms = 8;
+    float loop_period_ms = 9;
+    bool is_infinity_loop = 10;
+    uint32 n_loops = 11;
+  }
+  uint32 guid = 1;
+  repeated BeyondLocalTimelineData.Tracks tracks = 2;
+  repeated BeyondLocalTimelineData.Slots slots = 3;
+  repeated BCOHJDIDHHK JIGGGBMACFF = 4;
+  repeated BCOHJDIDHHK HIHIDFHHNGC = 5;
+  repeated PPBKFOFNBHK EHJKEPJCDJJ = 6;
+  repeated NOOEONGICEP JEGIFCNJMOP = 7;
+  repeated JMPGNMKDNPF BDHINMIPBLL = 8;
+  DCDAMNLHIIF start_track = 9;
+  DCDAMNLHIIF KMLPICGIDKB = 10;
+  repeated GCFPKNMFINN OCBJJANPHFA = 11;
+  DCDAMNLHIIF ECJOAOHBHHD = 12;
+  repeated PBMCNMKIPDL PPFAILONABB = 13;
+  BeyondLocalTimelineData.BranchEvent branch_event = 14;
+  repeated NOOEONGICEP PLLEHCIHKBO = 15;
+  int32 GBLBFOAFOLC = 16;
+  uint32 AEDEOKMFAIC = 17;
+}

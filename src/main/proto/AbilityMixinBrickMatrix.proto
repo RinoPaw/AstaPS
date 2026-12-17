@@ -1,0 +1,8 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message AbilityMixinBrickMatrix {
+  repeated uint32 data_list = 7;
+  uint32 sync_type = 9;
+}

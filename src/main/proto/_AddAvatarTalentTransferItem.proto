@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+option java_package = "emu.grasscutter.net.proto";
+
+message _AddAvatarTalentTransferItem {
+  uint32 count = 2;
+  uint32 item_id = 6;
+  bool is_new = 13;
+}
